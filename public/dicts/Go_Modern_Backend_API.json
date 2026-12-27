@@ -1,0 +1,1856 @@
+[
+  {
+    "name": "context.Background()",
+    "trans": [
+      "返回空的根上下文，用于入口处"
+    ]
+  },
+  {
+    "name": "context.TODO()",
+    "trans": [
+      "尚未确定上下文时的占位根上下文"
+    ]
+  },
+  {
+    "name": "context.WithCancel(ctx)",
+    "trans": [
+      "派生可手动取消的子上下文"
+    ]
+  },
+  {
+    "name": "context.WithTimeout(ctx, d)",
+    "trans": [
+      "派生超时后自动取消的子上下文"
+    ]
+  },
+  {
+    "name": "context.WithDeadline(ctx, t)",
+    "trans": [
+      "派生到指定时间点取消的上下文"
+    ]
+  },
+  {
+    "name": "context.WithValue(ctx, key, val)",
+    "trans": [
+      "派生携带请求级键值的上下文"
+    ]
+  },
+  {
+    "name": "context.WithCancelCause(ctx)",
+    "trans": [
+      "派生可附带取消原因的上下文"
+    ]
+  },
+  {
+    "name": "context.Cause(ctx)",
+    "trans": [
+      "获取上下文被取消的具体原因"
+    ]
+  },
+  {
+    "name": "context.WithTimeoutCause(ctx, d, err)",
+    "trans": [
+      "设置超时并指定超时原因错误"
+    ]
+  },
+  {
+    "name": "context.WithDeadlineCause(ctx, t, err)",
+    "trans": [
+      "设置截止时间并指定到期原因"
+    ]
+  },
+  {
+    "name": "context.WithoutCancel(ctx)",
+    "trans": [
+      "保留值但不随父级取消的上下文"
+    ]
+  },
+  {
+    "name": "context.AfterFunc(ctx, f)",
+    "trans": [
+      "上下文取消后异步执行回调函数"
+    ]
+  },
+  {
+    "name": "ctx.Done()",
+    "trans": [
+      "返回取消时被关闭的通知通道"
+    ]
+  },
+  {
+    "name": "ctx.Err()",
+    "trans": [
+      "返回上下文结束的错误原因"
+    ]
+  },
+  {
+    "name": "ctx.Value(key)",
+    "trans": [
+      "读取上下文中指定键对应的值"
+    ]
+  },
+  {
+    "name": "ctx.Deadline()",
+    "trans": [
+      "返回截止时间及是否已设置"
+    ]
+  },
+  {
+    "name": "context.Canceled",
+    "trans": [
+      "上下文被主动取消时的哨兵错误"
+    ]
+  },
+  {
+    "name": "context.DeadlineExceeded",
+    "trans": [
+      "上下文超过截止时间的哨兵错误"
+    ]
+  },
+  {
+    "name": "context.CancelFunc",
+    "trans": [
+      "用于取消上下文的函数类型"
+    ]
+  },
+  {
+    "name": "context.CancelCauseFunc",
+    "trans": [
+      "可传入原因错误的取消函数类型"
+    ]
+  },
+  {
+    "name": "errors.New(\"not found\")",
+    "trans": [
+      "用文本创建一个新的错误值"
+    ]
+  },
+  {
+    "name": "errors.Is(err, target)",
+    "trans": [
+      "判断错误链中是否匹配目标错误"
+    ]
+  },
+  {
+    "name": "errors.As(err, &target)",
+    "trans": [
+      "从错误链中提取指定类型的错误"
+    ]
+  },
+  {
+    "name": "errors.Join(err1, err2)",
+    "trans": [
+      "将多个错误合并为一个错误"
+    ]
+  },
+  {
+    "name": "errors.Unwrap(err)",
+    "trans": [
+      "解开一层包装，返回内部错误"
+    ]
+  },
+  {
+    "name": "errors.ErrUnsupported",
+    "trans": [
+      "表示操作不受支持的哨兵错误"
+    ]
+  },
+  {
+    "name": "fmt.Errorf(\"read: %w\", err)",
+    "trans": [
+      "添加上下文信息并包装原始错误"
+    ]
+  },
+  {
+    "name": "err.Error()",
+    "trans": [
+      "返回错误的字符串描述信息"
+    ]
+  },
+  {
+    "name": "Unwrap() []error",
+    "trans": [
+      "多错误包装类型的解包方法签名"
+    ]
+  },
+  {
+    "name": "fmt.Sprintf(\"%+v\", v)",
+    "trans": [
+      "按格式生成字符串，含字段名"
+    ]
+  },
+  {
+    "name": "fmt.Fprintf(w, \"%s\", s)",
+    "trans": [
+      "将格式化内容写入指定写入器"
+    ]
+  },
+  {
+    "name": "fmt.Println(v)",
+    "trans": [
+      "向标准输出打印一行内容"
+    ]
+  },
+  {
+    "name": "fmt.Fprintln(os.Stderr, err)",
+    "trans": [
+      "将错误按行写到标准错误输出"
+    ]
+  },
+  {
+    "name": "slog.Any(\"error\", err)",
+    "trans": [
+      "构造携带任意值的日志属性"
+    ]
+  },
+  {
+    "name": "slog.ErrorContext(ctx, msg)",
+    "trans": [
+      "携带上下文记录错误级别日志"
+    ]
+  },
+  {
+    "name": "signal.NotifyContext(ctx, os.Interrupt)",
+    "trans": [
+      "收到系统信号时取消上下文"
+    ]
+  },
+  {
+    "name": "r.Context()",
+    "trans": [
+      "获取当前HTTP请求的上下文"
+    ]
+  },
+  {
+    "name": "r.WithContext(ctx)",
+    "trans": [
+      "返回替换了上下文的请求副本"
+    ]
+  },
+  {
+    "name": "http.NewRequestWithContext()",
+    "trans": [
+      "创建绑定上下文的HTTP请求"
+    ]
+  },
+  {
+    "name": "http.Error(w, msg, code)",
+    "trans": [
+      "向客户端返回纯文本错误响应"
+    ]
+  },
+  {
+    "name": "http.NewServeMux()",
+    "trans": [
+      "创建新的请求路由多路复用器"
+    ]
+  },
+  {
+    "name": "mux.HandleFunc(\"GET /{id}\", h)",
+    "trans": [
+      "按方法和路径模式注册处理函数"
+    ]
+  },
+  {
+    "name": "mux.Handle(\"/api/\", h)",
+    "trans": [
+      "为路径模式注册Handler接口实现"
+    ]
+  },
+  {
+    "name": "http.ListenAndServe(\":8080\", mux)",
+    "trans": [
+      "监听TCP地址并启动HTTP服务"
+    ]
+  },
+  {
+    "name": "http.Server{}",
+    "trans": [
+      "可配置超时等参数的服务器结构体"
+    ]
+  },
+  {
+    "name": "srv.ListenAndServeTLS()",
+    "trans": [
+      "使用证书和私钥启动HTTPS服务"
+    ]
+  },
+  {
+    "name": "srv.Shutdown(ctx)",
+    "trans": [
+      "优雅关闭服务器并等待请求完成"
+    ]
+  },
+  {
+    "name": "http.ErrServerClosed",
+    "trans": [
+      "服务器被关闭后返回的哨兵错误"
+    ]
+  },
+  {
+    "name": "ReadHeaderTimeout",
+    "trans": [
+      "服务器读取请求头的超时时间"
+    ]
+  },
+  {
+    "name": "http.Handler",
+    "trans": [
+      "定义ServeHTTP方法的处理器接口"
+    ]
+  },
+  {
+    "name": "http.HandlerFunc(fn)",
+    "trans": [
+      "将普通函数适配为Handler接口"
+    ]
+  },
+  {
+    "name": "next.ServeHTTP(w, r)",
+    "trans": [
+      "中间件中调用下一个处理器"
+    ]
+  },
+  {
+    "name": "http.ResponseWriter",
+    "trans": [
+      "用于构造HTTP响应的写入接口"
+    ]
+  },
+  {
+    "name": "*http.Request",
+    "trans": [
+      "表示收到或待发送的HTTP请求"
+    ]
+  },
+  {
+    "name": "r.PathValue(\"id\")",
+    "trans": [
+      "获取路由通配符匹配的路径参数"
+    ]
+  },
+  {
+    "name": "r.URL.Query()",
+    "trans": [
+      "解析并返回URL查询参数集合"
+    ]
+  },
+  {
+    "name": "r.Header.Get(\"Authorization\")",
+    "trans": [
+      "读取指定请求头的第一个值"
+    ]
+  },
+  {
+    "name": "w.Header().Set(k, v)",
+    "trans": [
+      "设置响应头，需在写入前调用"
+    ]
+  },
+  {
+    "name": "w.WriteHeader(201)",
+    "trans": [
+      "发送指定状态码的响应头"
+    ]
+  },
+  {
+    "name": "r.FormValue(\"name\")",
+    "trans": [
+      "获取查询串或表单中的字段值"
+    ]
+  },
+  {
+    "name": "r.FormFile(\"file\")",
+    "trans": [
+      "获取上传表单中的首个文件"
+    ]
+  },
+  {
+    "name": "r.Cookie(\"session\")",
+    "trans": [
+      "按名称读取请求中的Cookie"
+    ]
+  },
+  {
+    "name": "http.SetCookie(w, c)",
+    "trans": [
+      "向响应添加Set-Cookie头"
+    ]
+  },
+  {
+    "name": "http.MaxBytesReader(w, r.Body, n)",
+    "trans": [
+      "限制请求体最大读取字节数"
+    ]
+  },
+  {
+    "name": "http.Redirect(w, r, url, 302)",
+    "trans": [
+      "向客户端返回重定向响应"
+    ]
+  },
+  {
+    "name": "http.StatusOK",
+    "trans": [
+      "状态码 200，表示请求成功"
+    ]
+  },
+  {
+    "name": "http.StatusBadRequest",
+    "trans": [
+      "状态码 400，表示请求格式错误"
+    ]
+  },
+  {
+    "name": "http.StatusNotFound",
+    "trans": [
+      "状态码 404，表示资源不存在"
+    ]
+  },
+  {
+    "name": "http.StatusInternalServerError",
+    "trans": [
+      "状态码 500，表示服务器内部错误"
+    ]
+  },
+  {
+    "name": "http.FileServerFS(fsys)",
+    "trans": [
+      "基于fs.FS提供静态文件服务"
+    ]
+  },
+  {
+    "name": "http.StripPrefix(\"/static/\", h)",
+    "trans": [
+      "去除路径前缀后交给处理器"
+    ]
+  },
+  {
+    "name": "http.TimeoutHandler(h, d, msg)",
+    "trans": [
+      "为处理器添加执行时间限制"
+    ]
+  },
+  {
+    "name": "http.Client{Timeout: d}",
+    "trans": [
+      "创建带整体超时的HTTP客户端"
+    ]
+  },
+  {
+    "name": "client.Do(req)",
+    "trans": [
+      "发送请求并返回HTTP响应"
+    ]
+  },
+  {
+    "name": "httptest.NewRecorder()",
+    "trans": [
+      "创建记录响应内容的测试写入器"
+    ]
+  },
+  {
+    "name": "httptest.NewServer(h)",
+    "trans": [
+      "启动用于测试的本地HTTP服务器"
+    ]
+  },
+  {
+    "name": "strings.Builder",
+    "trans": [
+      "高效拼接字符串的构建器类型"
+    ]
+  },
+  {
+    "name": "strings.Split()",
+    "trans": [
+      "按分隔符切割字符串为切片"
+    ]
+  },
+  {
+    "name": "strings.SplitSeq()",
+    "trans": [
+      "Go 1.24 按分隔符惰性迭代子串"
+    ]
+  },
+  {
+    "name": "strings.Join()",
+    "trans": [
+      "用分隔符连接字符串切片"
+    ]
+  },
+  {
+    "name": "strings.Fields()",
+    "trans": [
+      "按连续空白字符切分字符串"
+    ]
+  },
+  {
+    "name": "strings.TrimSpace()",
+    "trans": [
+      "去除首尾所有空白字符"
+    ]
+  },
+  {
+    "name": "strings.TrimPrefix()",
+    "trans": [
+      "移除指定的前缀字符串"
+    ]
+  },
+  {
+    "name": "strings.TrimSuffix()",
+    "trans": [
+      "移除指定的后缀字符串"
+    ]
+  },
+  {
+    "name": "strings.HasPrefix()",
+    "trans": [
+      "判断是否以指定前缀开头"
+    ]
+  },
+  {
+    "name": "strings.HasSuffix()",
+    "trans": [
+      "判断是否以指定后缀结尾"
+    ]
+  },
+  {
+    "name": "strings.Contains()",
+    "trans": [
+      "判断是否包含指定子串"
+    ]
+  },
+  {
+    "name": "strings.ReplaceAll()",
+    "trans": [
+      "替换所有匹配的子串"
+    ]
+  },
+  {
+    "name": "strings.Cut()",
+    "trans": [
+      "在首个分隔符处一分为二"
+    ]
+  },
+  {
+    "name": "strings.CutPrefix()",
+    "trans": [
+      "移除前缀并返回是否匹配"
+    ]
+  },
+  {
+    "name": "strings.EqualFold()",
+    "trans": [
+      "忽略大小写比较字符串是否相等"
+    ]
+  },
+  {
+    "name": "strings.ToLower()",
+    "trans": [
+      "将字符串转换为小写"
+    ]
+  },
+  {
+    "name": "strings.NewReader()",
+    "trans": [
+      "从字符串创建只读的 Reader"
+    ]
+  },
+  {
+    "name": "strings.NewReplacer()",
+    "trans": [
+      "创建可复用的多组字符串替换器"
+    ]
+  },
+  {
+    "name": "strconv.Atoi()",
+    "trans": [
+      "将十进制字符串转换为 int"
+    ]
+  },
+  {
+    "name": "strconv.Itoa()",
+    "trans": [
+      "将 int 转换为十进制字符串"
+    ]
+  },
+  {
+    "name": "strconv.ParseInt()",
+    "trans": [
+      "按进制和位宽解析有符号整数"
+    ]
+  },
+  {
+    "name": "strconv.ParseFloat()",
+    "trans": [
+      "将字符串解析为浮点数"
+    ]
+  },
+  {
+    "name": "strconv.ParseBool()",
+    "trans": [
+      "将字符串解析为布尔值"
+    ]
+  },
+  {
+    "name": "strconv.FormatBool()",
+    "trans": [
+      "将布尔值格式化为字符串"
+    ]
+  },
+  {
+    "name": "strconv.FormatInt()",
+    "trans": [
+      "按指定进制格式化整数"
+    ]
+  },
+  {
+    "name": "strconv.Quote()",
+    "trans": [
+      "生成带引号并转义的 Go 字符串"
+    ]
+  },
+  {
+    "name": "regexp.MustCompile()",
+    "trans": [
+      "编译正则表达式，失败则 panic"
+    ]
+  },
+  {
+    "name": "re.FindStringSubmatch()",
+    "trans": [
+      "返回首个匹配及其捕获分组"
+    ]
+  },
+  {
+    "name": "re.MatchString()",
+    "trans": [
+      "判断字符串是否匹配正则"
+    ]
+  },
+  {
+    "name": "os.ReadFile()",
+    "trans": [
+      "一次性读取整个文件内容"
+    ]
+  },
+  {
+    "name": "os.WriteFile()",
+    "trans": [
+      "将字节数据一次性写入文件"
+    ]
+  },
+  {
+    "name": "os.Getenv()",
+    "trans": [
+      "读取环境变量，未设置返回空串"
+    ]
+  },
+  {
+    "name": "os.LookupEnv()",
+    "trans": [
+      "读取环境变量并返回是否存在"
+    ]
+  },
+  {
+    "name": "os.MkdirAll()",
+    "trans": [
+      "递归创建多级目录"
+    ]
+  },
+  {
+    "name": "os.OpenRoot()",
+    "trans": [
+      "Go 1.24 打开受限的根目录访问"
+    ]
+  },
+  {
+    "name": "filepath.Join()",
+    "trans": [
+      "按系统分隔符拼接路径"
+    ]
+  },
+  {
+    "name": "filepath.WalkDir()",
+    "trans": [
+      "递归遍历目录树中的条目"
+    ]
+  },
+  {
+    "name": "filepath.Ext()",
+    "trans": [
+      "获取路径中的文件扩展名"
+    ]
+  },
+  {
+    "name": "embed.FS",
+    "trans": [
+      "编译时嵌入文件的只读文件系统"
+    ]
+  },
+  {
+    "name": "fs.Sub()",
+    "trans": [
+      "截取子目录作为新的文件系统"
+    ]
+  },
+  {
+    "name": "sql.Open()",
+    "trans": [
+      "按驱动名和DSN创建数据库连接池句柄"
+    ]
+  },
+  {
+    "name": "db.PingContext()",
+    "trans": [
+      "带上下文检测数据库连接是否可用"
+    ]
+  },
+  {
+    "name": "db.QueryContext()",
+    "trans": [
+      "带上下文执行返回多行的查询"
+    ]
+  },
+  {
+    "name": "db.QueryRowContext()",
+    "trans": [
+      "带上下文查询最多一行结果"
+    ]
+  },
+  {
+    "name": "db.ExecContext()",
+    "trans": [
+      "带上下文执行不返回行的语句"
+    ]
+  },
+  {
+    "name": "db.BeginTx()",
+    "trans": [
+      "按指定隔离级别等选项开启事务"
+    ]
+  },
+  {
+    "name": "tx.Commit()",
+    "trans": [
+      "提交当前数据库事务"
+    ]
+  },
+  {
+    "name": "tx.Rollback()",
+    "trans": [
+      "回滚当前数据库事务"
+    ]
+  },
+  {
+    "name": "rows.Next()",
+    "trans": [
+      "将游标移到下一行结果"
+    ]
+  },
+  {
+    "name": "rows.Scan()",
+    "trans": [
+      "将当前行各列读入目标变量"
+    ]
+  },
+  {
+    "name": "rows.Close()",
+    "trans": [
+      "关闭结果集并归还连接"
+    ]
+  },
+  {
+    "name": "rows.Err()",
+    "trans": [
+      "返回遍历结果集时遇到的错误"
+    ]
+  },
+  {
+    "name": "sql.ErrNoRows",
+    "trans": [
+      "单行查询无结果时的哨兵错误"
+    ]
+  },
+  {
+    "name": "sql.NullString",
+    "trans": [
+      "可表示数据库NULL的字符串类型"
+    ]
+  },
+  {
+    "name": "sql.Null[T]",
+    "trans": [
+      "Go 1.22泛型可空值类型"
+    ]
+  },
+  {
+    "name": "sql.TxOptions",
+    "trans": [
+      "事务隔离级别与只读选项结构体"
+    ]
+  },
+  {
+    "name": "db.SetMaxOpenConns()",
+    "trans": [
+      "设置连接池最大打开连接数"
+    ]
+  },
+  {
+    "name": "db.SetMaxIdleConns()",
+    "trans": [
+      "设置连接池最大空闲连接数"
+    ]
+  },
+  {
+    "name": "db.SetConnMaxLifetime()",
+    "trans": [
+      "设置连接可复用的最长时间"
+    ]
+  },
+  {
+    "name": "db.PrepareContext()",
+    "trans": [
+      "带上下文创建预编译语句"
+    ]
+  },
+  {
+    "name": "time.Now()",
+    "trans": [
+      "获取当前本地时间"
+    ]
+  },
+  {
+    "name": "time.Since()",
+    "trans": [
+      "计算从指定时间到现在的耗时"
+    ]
+  },
+  {
+    "name": "time.Until()",
+    "trans": [
+      "计算距指定时间还剩多久"
+    ]
+  },
+  {
+    "name": "time.Parse()",
+    "trans": [
+      "按布局字符串解析时间"
+    ]
+  },
+  {
+    "name": "t.Format()",
+    "trans": [
+      "按布局将时间格式化为字符串"
+    ]
+  },
+  {
+    "name": "time.RFC3339",
+    "trans": [
+      "RFC3339标准时间布局常量"
+    ]
+  },
+  {
+    "name": "time.Duration",
+    "trans": [
+      "以纳秒为单位的时间段类型"
+    ]
+  },
+  {
+    "name": "time.NewTicker()",
+    "trans": [
+      "创建周期性触发的定时器"
+    ]
+  },
+  {
+    "name": "url.Parse()",
+    "trans": [
+      "将字符串解析为URL结构"
+    ]
+  },
+  {
+    "name": "url.Values",
+    "trans": [
+      "查询参数与表单的键值映射类型"
+    ]
+  },
+  {
+    "name": "u.Query()",
+    "trans": [
+      "解析URL中的查询参数"
+    ]
+  },
+  {
+    "name": "url.QueryEscape()",
+    "trans": [
+      "转义字符串以安全放入查询参数"
+    ]
+  },
+  {
+    "name": "url.JoinPath()",
+    "trans": [
+      "在基础URL后拼接路径片段"
+    ]
+  },
+  {
+    "name": "sha256.Sum256()",
+    "trans": [
+      "一次性计算数据的SHA-256摘要"
+    ]
+  },
+  {
+    "name": "rand.Read()",
+    "trans": [
+      "用安全随机字节填充切片"
+    ]
+  },
+  {
+    "name": "hmac.New()",
+    "trans": [
+      "用哈希函数和密钥创建HMAC"
+    ]
+  },
+  {
+    "name": "hmac.Equal()",
+    "trans": [
+      "恒定时间比较两个消息认证码"
+    ]
+  },
+  {
+    "name": "subtle.ConstantTimeCompare()",
+    "trans": [
+      "恒定时间比较字节切片防时序攻击"
+    ]
+  },
+  {
+    "name": "base64.StdEncoding",
+    "trans": [
+      "标准Base64编解码器"
+    ]
+  },
+  {
+    "name": "base64.RawURLEncoding",
+    "trans": [
+      "无填充的URL安全Base64编解码器"
+    ]
+  },
+  {
+    "name": "slices.Sort(s)",
+    "trans": [
+      "对有序类型切片原地升序排序"
+    ]
+  },
+  {
+    "name": "slices.SortFunc(s, cmpFn)",
+    "trans": [
+      "按自定义比较函数原地排序"
+    ]
+  },
+  {
+    "name": "slices.SortStableFunc(s, cmpFn)",
+    "trans": [
+      "按比较函数稳定排序，保留相等项顺序"
+    ]
+  },
+  {
+    "name": "slices.Contains(s, v)",
+    "trans": [
+      "判断切片是否包含指定元素"
+    ]
+  },
+  {
+    "name": "slices.ContainsFunc(s, pred)",
+    "trans": [
+      "判断是否有元素满足谓词函数"
+    ]
+  },
+  {
+    "name": "slices.Index(s, v)",
+    "trans": [
+      "返回元素首次出现下标，无则-1"
+    ]
+  },
+  {
+    "name": "slices.IndexFunc(s, pred)",
+    "trans": [
+      "返回首个满足条件元素的下标"
+    ]
+  },
+  {
+    "name": "slices.Clone(s)",
+    "trans": [
+      "浅拷贝出一个新切片"
+    ]
+  },
+  {
+    "name": "slices.Compact(s)",
+    "trans": [
+      "去除相邻的重复元素"
+    ]
+  },
+  {
+    "name": "slices.Delete(s, i, j)",
+    "trans": [
+      "删除下标区间[i,j)内的元素"
+    ]
+  },
+  {
+    "name": "slices.DeleteFunc(s, pred)",
+    "trans": [
+      "删除切片中所有满足条件的元素"
+    ]
+  },
+  {
+    "name": "slices.Insert(s, i, v)",
+    "trans": [
+      "在指定下标处插入元素"
+    ]
+  },
+  {
+    "name": "slices.BinarySearch(s, v)",
+    "trans": [
+      "在有序切片中二分查找目标值"
+    ]
+  },
+  {
+    "name": "slices.Equal(a, b)",
+    "trans": [
+      "逐元素比较两个切片是否相等"
+    ]
+  },
+  {
+    "name": "slices.Reverse(s)",
+    "trans": [
+      "原地反转切片元素顺序"
+    ]
+  },
+  {
+    "name": "slices.Max(s)",
+    "trans": [
+      "返回非空切片中的最大值"
+    ]
+  },
+  {
+    "name": "slices.MinFunc(s, cmpFn)",
+    "trans": [
+      "按比较函数返回最小元素"
+    ]
+  },
+  {
+    "name": "slices.Chunk(s, n)",
+    "trans": [
+      "按固定大小分块返回迭代器"
+    ]
+  },
+  {
+    "name": "slices.Collect(seq)",
+    "trans": [
+      "将迭代器序列收集为切片"
+    ]
+  },
+  {
+    "name": "slices.Sorted(seq)",
+    "trans": [
+      "收集迭代器元素并排序为切片"
+    ]
+  },
+  {
+    "name": "slices.All(s)",
+    "trans": [
+      "返回下标与元素的迭代器"
+    ]
+  },
+  {
+    "name": "maps.Clone(m)",
+    "trans": [
+      "浅拷贝一个映射"
+    ]
+  },
+  {
+    "name": "maps.Keys(m)",
+    "trans": [
+      "返回映射所有键的迭代器"
+    ]
+  },
+  {
+    "name": "maps.Values(m)",
+    "trans": [
+      "返回映射所有值的迭代器"
+    ]
+  },
+  {
+    "name": "maps.DeleteFunc(m, pred)",
+    "trans": [
+      "删除满足条件的键值对"
+    ]
+  },
+  {
+    "name": "maps.Equal(a, b)",
+    "trans": [
+      "判断两个映射键值是否一致"
+    ]
+  },
+  {
+    "name": "maps.Copy(dst, src)",
+    "trans": [
+      "将源映射键值对写入目标映射"
+    ]
+  },
+  {
+    "name": "maps.Collect(seq2)",
+    "trans": [
+      "将键值对迭代器收集为映射"
+    ]
+  },
+  {
+    "name": "cmp.Compare(a, b)",
+    "trans": [
+      "三路比较，返回-1、0或1"
+    ]
+  },
+  {
+    "name": "cmp.Or(a, b)",
+    "trans": [
+      "返回参数中首个非零值"
+    ]
+  },
+  {
+    "name": "iter.Seq[V]",
+    "trans": [
+      "单值迭代器函数类型"
+    ]
+  },
+  {
+    "name": "iter.Pull(seq)",
+    "trans": [
+      "将推式迭代器转为拉式迭代"
+    ]
+  },
+  {
+    "name": "slog.Info(msg, args...)",
+    "trans": [
+      "记录Info级别结构化日志"
+    ]
+  },
+  {
+    "name": "slog.New(handler)",
+    "trans": [
+      "用指定Handler创建日志记录器"
+    ]
+  },
+  {
+    "name": "slog.NewJSONHandler(os.Stdout, nil)",
+    "trans": [
+      "创建输出JSON格式的日志处理器"
+    ]
+  },
+  {
+    "name": "slog.SetDefault(logger)",
+    "trans": [
+      "设置全局默认日志记录器"
+    ]
+  },
+  {
+    "name": "slog.String(key, val)",
+    "trans": [
+      "构造字符串类型日志属性"
+    ]
+  },
+  {
+    "name": "slog.Group(key, args...)",
+    "trans": [
+      "将多个属性归组为嵌套字段"
+    ]
+  },
+  {
+    "name": "json.Marshal(v)",
+    "trans": [
+      "将Go值序列化为JSON字节切片"
+    ]
+  },
+  {
+    "name": "json.MarshalIndent(v, \"\", \"  \")",
+    "trans": [
+      "序列化为带缩进的易读JSON"
+    ]
+  },
+  {
+    "name": "json.Unmarshal(data, &v)",
+    "trans": [
+      "将JSON字节解析到目标变量"
+    ]
+  },
+  {
+    "name": "json.NewDecoder(r.Body)",
+    "trans": [
+      "创建从输入流读取的JSON解码器"
+    ]
+  },
+  {
+    "name": "json.NewEncoder(w)",
+    "trans": [
+      "创建写入输出流的JSON编码器"
+    ]
+  },
+  {
+    "name": "dec.Decode(&v)",
+    "trans": [
+      "从流中解码下一个JSON值"
+    ]
+  },
+  {
+    "name": "enc.Encode(v)",
+    "trans": [
+      "编码JSON写入流并追加换行"
+    ]
+  },
+  {
+    "name": "dec.DisallowUnknownFields()",
+    "trans": [
+      "遇到未知字段时返回解码错误"
+    ]
+  },
+  {
+    "name": "dec.UseNumber()",
+    "trans": [
+      "将数字解码为Number保留精度"
+    ]
+  },
+  {
+    "name": "dec.More()",
+    "trans": [
+      "判断数组或对象中是否还有元素"
+    ]
+  },
+  {
+    "name": "dec.Token()",
+    "trans": [
+      "逐个读取下一个JSON语法标记"
+    ]
+  },
+  {
+    "name": "enc.SetIndent(\"\", \"\\t\")",
+    "trans": [
+      "设置编码器输出的缩进格式"
+    ]
+  },
+  {
+    "name": "enc.SetEscapeHTML(false)",
+    "trans": [
+      "关闭HTML特殊字符的转义"
+    ]
+  },
+  {
+    "name": "json.RawMessage",
+    "trans": [
+      "保存原始JSON以便延迟解析"
+    ]
+  },
+  {
+    "name": "json.Valid(data)",
+    "trans": [
+      "检查字节是否为合法JSON"
+    ]
+  },
+  {
+    "name": "json.Marshaler",
+    "trans": [
+      "自定义JSON序列化行为的接口"
+    ]
+  },
+  {
+    "name": "json.Unmarshaler",
+    "trans": [
+      "自定义JSON反序列化行为的接口"
+    ]
+  },
+  {
+    "name": "*json.SyntaxError",
+    "trans": [
+      "JSON语法错误类型，含出错偏移"
+    ]
+  },
+  {
+    "name": "*json.UnmarshalTypeError",
+    "trans": [
+      "JSON值与目标类型不匹配错误"
+    ]
+  },
+  {
+    "name": "io.Reader",
+    "trans": [
+      "定义Read方法的基础读取接口"
+    ]
+  },
+  {
+    "name": "io.Writer",
+    "trans": [
+      "定义Write方法的基础写入接口"
+    ]
+  },
+  {
+    "name": "io.ReadCloser",
+    "trans": [
+      "组合读取与关闭的接口"
+    ]
+  },
+  {
+    "name": "io.ReadAll(r)",
+    "trans": [
+      "读取全部数据直到流结束"
+    ]
+  },
+  {
+    "name": "io.Copy(dst, src)",
+    "trans": [
+      "流式复制数据直到源结束"
+    ]
+  },
+  {
+    "name": "io.LimitReader(r, 1<<20)",
+    "trans": [
+      "限制最多可读取的字节数"
+    ]
+  },
+  {
+    "name": "io.MultiWriter(f, os.Stdout)",
+    "trans": [
+      "将写入同时分发到多个目标"
+    ]
+  },
+  {
+    "name": "io.TeeReader(r, &buf)",
+    "trans": [
+      "读取时同步写入另一个目标"
+    ]
+  },
+  {
+    "name": "io.Pipe()",
+    "trans": [
+      "创建内存中的同步读写管道"
+    ]
+  },
+  {
+    "name": "io.ReadFull(r, buf)",
+    "trans": [
+      "读取数据直到填满整个缓冲区"
+    ]
+  },
+  {
+    "name": "io.NopCloser(r)",
+    "trans": [
+      "为Reader包装一个空Close方法"
+    ]
+  },
+  {
+    "name": "io.Discard",
+    "trans": [
+      "丢弃所有写入数据的写入器"
+    ]
+  },
+  {
+    "name": "io.EOF",
+    "trans": [
+      "表示输入流正常结束的错误值"
+    ]
+  },
+  {
+    "name": "bytes.Buffer",
+    "trans": [
+      "可读写的可变长字节缓冲区"
+    ]
+  },
+  {
+    "name": "bytes.NewReader(data)",
+    "trans": [
+      "将字节切片包装为可定位读取器"
+    ]
+  },
+  {
+    "name": "bytes.TrimSpace(b)",
+    "trans": [
+      "去除字节切片首尾空白字符"
+    ]
+  },
+  {
+    "name": "bufio.NewScanner(r)",
+    "trans": [
+      "创建按行或按词扫描的扫描器"
+    ]
+  },
+  {
+    "name": "scanner.Scan()",
+    "trans": [
+      "读取下一个标记，结束返回false"
+    ]
+  },
+  {
+    "name": "bufio.NewReader(conn)",
+    "trans": [
+      "创建带缓冲的读取器"
+    ]
+  },
+  {
+    "name": "bufio.NewWriter(w)",
+    "trans": [
+      "创建带缓冲的写入器"
+    ]
+  },
+  {
+    "name": "bw.Flush()",
+    "trans": [
+      "将缓冲数据写入底层写入器"
+    ]
+  },
+  {
+    "name": "testing.T",
+    "trans": [
+      "单元测试上下文与结果报告类型"
+    ]
+  },
+  {
+    "name": "testing.B",
+    "trans": [
+      "基准测试上下文类型"
+    ]
+  },
+  {
+    "name": "testing.F",
+    "trans": [
+      "模糊测试上下文类型"
+    ]
+  },
+  {
+    "name": "t.Run()",
+    "trans": [
+      "运行具名子测试"
+    ]
+  },
+  {
+    "name": "t.Parallel()",
+    "trans": [
+      "标记测试可与其他测试并行执行"
+    ]
+  },
+  {
+    "name": "t.Helper()",
+    "trans": [
+      "标记辅助函数，修正报错行号定位"
+    ]
+  },
+  {
+    "name": "t.Fatal()",
+    "trans": [
+      "记录错误并立即终止当前测试"
+    ]
+  },
+  {
+    "name": "t.Fatalf()",
+    "trans": [
+      "格式化记录错误并立即终止测试"
+    ]
+  },
+  {
+    "name": "t.Errorf()",
+    "trans": [
+      "格式化记录错误但继续执行测试"
+    ]
+  },
+  {
+    "name": "t.Logf()",
+    "trans": [
+      "格式化输出测试日志"
+    ]
+  },
+  {
+    "name": "t.Skip()",
+    "trans": [
+      "跳过当前测试并记录原因"
+    ]
+  },
+  {
+    "name": "t.Cleanup()",
+    "trans": [
+      "注册测试结束时执行的清理函数"
+    ]
+  },
+  {
+    "name": "t.TempDir()",
+    "trans": [
+      "创建测试后自动删除的临时目录"
+    ]
+  },
+  {
+    "name": "t.Setenv()",
+    "trans": [
+      "临时设置环境变量，结束后自动还原"
+    ]
+  },
+  {
+    "name": "testing.Short()",
+    "trans": [
+      "判断是否启用了短测试模式"
+    ]
+  },
+  {
+    "name": "b.ResetTimer()",
+    "trans": [
+      "重置基准计时器，排除准备耗时"
+    ]
+  },
+  {
+    "name": "b.ReportAllocs()",
+    "trans": [
+      "在基准结果中报告内存分配"
+    ]
+  },
+  {
+    "name": "b.RunParallel()",
+    "trans": [
+      "多协程并行执行基准测试"
+    ]
+  },
+  {
+    "name": "b.ReportMetric()",
+    "trans": [
+      "上报自定义基准测试指标"
+    ]
+  },
+  {
+    "name": "f.Fuzz()",
+    "trans": [
+      "定义模糊测试的目标函数"
+    ]
+  },
+  {
+    "name": "f.Add()",
+    "trans": [
+      "向模糊测试添加种子语料"
+    ]
+  },
+  {
+    "name": "httptest.NewRequest()",
+    "trans": [
+      "构造用于处理器测试的入站请求"
+    ]
+  },
+  {
+    "name": "signal.Notify()",
+    "trans": [
+      "将系统信号转发到指定通道"
+    ]
+  },
+  {
+    "name": "syscall.SIGTERM",
+    "trans": [
+      "进程终止信号，常用于优雅停机"
+    ]
+  },
+  {
+    "name": "flag.String()",
+    "trans": [
+      "定义字符串类型命令行参数"
+    ]
+  },
+  {
+    "name": "flag.Int()",
+    "trans": [
+      "定义整数类型命令行参数"
+    ]
+  },
+  {
+    "name": "flag.Bool()",
+    "trans": [
+      "定义布尔类型命令行参数"
+    ]
+  },
+  {
+    "name": "flag.DurationVar()",
+    "trans": [
+      "将时长参数绑定到指定变量"
+    ]
+  },
+  {
+    "name": "flag.Parse()",
+    "trans": [
+      "解析命令行参数"
+    ]
+  },
+  {
+    "name": "flag.NewFlagSet()",
+    "trans": [
+      "创建独立参数集，常用于子命令"
+    ]
+  },
+  {
+    "name": "go test -race ./...",
+    "trans": [
+      "启用竞态检测运行全部测试"
+    ]
+  },
+  {
+    "name": "go test -bench=. -benchmem",
+    "trans": [
+      "运行全部基准测试并统计内存分配"
+    ]
+  },
+  {
+    "name": "go test -coverprofile=cover.out",
+    "trans": [
+      "运行测试并生成覆盖率文件"
+    ]
+  },
+  {
+    "name": "go mod tidy",
+    "trans": [
+      "补齐缺失依赖并移除无用依赖"
+    ]
+  },
+  {
+    "name": "go vet ./...",
+    "trans": [
+      "静态检查全部包中的可疑代码"
+    ]
+  },
+  {
+    "name": "go build -ldflags=\"-s -w\"",
+    "trans": [
+      "去除符号表和调试信息以缩小体积"
+    ]
+  },
+  {
+    "name": "go tool pprof",
+    "trans": [
+      "分析 CPU 与内存性能剖析数据"
+    ]
+  },
+  {
+    "name": "sync.WaitGroup",
+    "trans": [
+      "等待一组协程全部完成的计数器"
+    ]
+  },
+  {
+    "name": "wg.Add(1)",
+    "trans": [
+      "启动协程前增加等待计数"
+    ]
+  },
+  {
+    "name": "wg.Done()",
+    "trans": [
+      "协程结束时将等待计数减一"
+    ]
+  },
+  {
+    "name": "wg.Wait()",
+    "trans": [
+      "阻塞直到等待计数归零"
+    ]
+  },
+  {
+    "name": "wg.Go(task)",
+    "trans": [
+      "Go 1.25 启动并自动计数的协程"
+    ]
+  },
+  {
+    "name": "sync.Mutex",
+    "trans": [
+      "互斥锁，保护共享数据"
+    ]
+  },
+  {
+    "name": "mu.Lock()",
+    "trans": [
+      "获取互斥锁，已占用则阻塞"
+    ]
+  },
+  {
+    "name": "mu.Unlock()",
+    "trans": [
+      "释放已持有的互斥锁"
+    ]
+  },
+  {
+    "name": "mu.TryLock()",
+    "trans": [
+      "非阻塞尝试加锁，返回是否成功"
+    ]
+  },
+  {
+    "name": "sync.RWMutex",
+    "trans": [
+      "读写锁，允许多读单写"
+    ]
+  },
+  {
+    "name": "mu.RLock()",
+    "trans": [
+      "获取读锁，可被多个读者共享"
+    ]
+  },
+  {
+    "name": "mu.RUnlock()",
+    "trans": [
+      "释放已持有的读锁"
+    ]
+  },
+  {
+    "name": "sync.Once",
+    "trans": [
+      "保证某操作只执行一次"
+    ]
+  },
+  {
+    "name": "once.Do(initFn)",
+    "trans": [
+      "仅首次调用时执行初始化函数"
+    ]
+  },
+  {
+    "name": "sync.OnceFunc(fn)",
+    "trans": [
+      "包装函数使其只执行一次"
+    ]
+  },
+  {
+    "name": "sync.OnceValue(fn)",
+    "trans": [
+      "惰性计算一次并缓存单个返回值"
+    ]
+  },
+  {
+    "name": "sync.OnceValues(fn)",
+    "trans": [
+      "惰性计算一次并缓存两个返回值"
+    ]
+  },
+  {
+    "name": "sync.Map",
+    "trans": [
+      "适合读多写少场景的并发安全映射"
+    ]
+  },
+  {
+    "name": "m.LoadOrStore(key, val)",
+    "trans": [
+      "键存在则读取，否则写入新值"
+    ]
+  },
+  {
+    "name": "m.Range(visit)",
+    "trans": [
+      "遍历并发映射中的键值对"
+    ]
+  },
+  {
+    "name": "sync.Pool",
+    "trans": [
+      "临时对象池，减少内存分配压力"
+    ]
+  },
+  {
+    "name": "pool.Get()",
+    "trans": [
+      "从对象池取出一个对象"
+    ]
+  },
+  {
+    "name": "pool.Put(buf)",
+    "trans": [
+      "将用完的对象放回对象池"
+    ]
+  },
+  {
+    "name": "sync.NewCond(&mu)",
+    "trans": [
+      "创建绑定指定锁的条件变量"
+    ]
+  },
+  {
+    "name": "cond.Broadcast()",
+    "trans": [
+      "唤醒所有等待条件变量的协程"
+    ]
+  },
+  {
+    "name": "atomic.Int64",
+    "trans": [
+      "支持原子操作的 int64 类型"
+    ]
+  },
+  {
+    "name": "atomic.Bool",
+    "trans": [
+      "支持原子读写的布尔类型"
+    ]
+  },
+  {
+    "name": "atomic.Pointer[Config]",
+    "trans": [
+      "泛型原子指针，常用于配置热更新"
+    ]
+  },
+  {
+    "name": "counter.CompareAndSwap(old, next)",
+    "trans": [
+      "当前值等于旧值时原子替换"
+    ]
+  },
+  {
+    "name": "errgroup.WithContext(ctx)",
+    "trans": [
+      "创建带取消上下文的并发错误组（golang.org/x/sync）"
+    ]
+  },
+  {
+    "name": "g.Go(task)",
+    "trans": [
+      "在协程组中启动返回错误的任务"
+    ]
+  },
+  {
+    "name": "g.Wait()",
+    "trans": [
+      "等待组内任务结束并返回首个错误"
+    ]
+  },
+  {
+    "name": "g.SetLimit(10)",
+    "trans": [
+      "限制协程组的最大并发数"
+    ]
+  },
+  {
+    "name": "g.TryGo(task)",
+    "trans": [
+      "未达并发上限时才启动任务"
+    ]
+  },
+  {
+    "name": "runtime.GOMAXPROCS(0)",
+    "trans": [
+      "查询可并行执行 Go 代码的线程数"
+    ]
+  },
+  {
+    "name": "runtime.NumCPU()",
+    "trans": [
+      "返回当前进程可用的逻辑 CPU 数"
+    ]
+  },
+  {
+    "name": "runtime.NumGoroutine()",
+    "trans": [
+      "返回当前存在的协程数量"
+    ]
+  },
+  {
+    "name": "time.After(timeout)",
+    "trans": [
+      "返回超时后发送时间的通道"
+    ]
+  }
+]

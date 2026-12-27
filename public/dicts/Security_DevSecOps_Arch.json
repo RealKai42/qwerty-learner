@@ -1,0 +1,2959 @@
+[
+  {
+    "name": "authentication",
+    "trans": [
+      "身份验证",
+      "认证"
+    ],
+    "usphone": "ɔːˌθɛntɪˈkeɪʃən",
+    "ukphone": "ɔːˌθɛntɪˈkeɪʃən"
+  },
+  {
+    "name": "authorization",
+    "trans": [
+      "授权"
+    ],
+    "usphone": "ˌɔːθərəˈzeɪʃən",
+    "ukphone": "ˌɔːθəraɪˈzeɪʃən"
+  },
+  {
+    "name": "OAuth",
+    "trans": [
+      "开放授权协议"
+    ],
+    "usphone": "ˈoʊˌɔːθ",
+    "ukphone": "ˈəʊˌɔːθ"
+  },
+  {
+    "name": "OIDC",
+    "trans": [
+      "OpenID Connect 身份认证协议"
+    ],
+    "usphone": "ˌoʊ aɪ diː ˈsiː",
+    "ukphone": "ˌəʊ aɪ diː ˈsiː"
+  },
+  {
+    "name": "SAML",
+    "trans": [
+      "安全断言标记语言"
+    ],
+    "usphone": "ˈsæməl",
+    "ukphone": "ˈsæməl"
+  },
+  {
+    "name": "single sign-on",
+    "trans": [
+      "单点登录"
+    ],
+    "usphone": "ˌsɪŋɡəl ˈsaɪn ɑːn",
+    "ukphone": "ˌsɪŋɡəl ˈsaɪn ɒn"
+  },
+  {
+    "name": "multi-factor authentication",
+    "trans": [
+      "多因素认证"
+    ],
+    "usphone": "ˌmʌltiˈfæktər ɔːˌθɛntɪˈkeɪʃən",
+    "ukphone": "ˌmʌltiˈfæktər ɔːˌθɛntɪˈkeɪʃən"
+  },
+  {
+    "name": "passkey",
+    "trans": [
+      "通行密钥"
+    ],
+    "usphone": "ˈpæsˌkiː",
+    "ukphone": "ˈpɑːsˌkiː"
+  },
+  {
+    "name": "passwordless login",
+    "trans": [
+      "无密码登录"
+    ],
+    "usphone": "ˈpæswɜːrdləs ˈlɔːɡɪn",
+    "ukphone": "ˈpɑːswɜːdləs ˈlɒɡɪn"
+  },
+  {
+    "name": "one-time password",
+    "trans": [
+      "一次性密码"
+    ],
+    "usphone": "ˌwʌn taɪm ˈpæswɜːrd",
+    "ukphone": "ˌwʌn taɪm ˈpɑːswɜːd"
+  },
+  {
+    "name": "biometrics",
+    "trans": [
+      "生物特征识别"
+    ],
+    "usphone": "ˌbaɪoʊˈmɛtrɪks",
+    "ukphone": "ˌbaɪəʊˈmɛtrɪks"
+  },
+  {
+    "name": "credential",
+    "trans": [
+      "凭据",
+      "凭证"
+    ],
+    "usphone": "krəˈdɛnʃəl",
+    "ukphone": "krɪˈdɛnʃəl"
+  },
+  {
+    "name": "identity provider",
+    "trans": [
+      "身份提供商"
+    ],
+    "usphone": "aɪˈdɛntəti prəˈvaɪdər",
+    "ukphone": "aɪˈdɛntɪti prəˈvaɪdə"
+  },
+  {
+    "name": "service provider",
+    "trans": [
+      "服务提供方"
+    ],
+    "usphone": "ˈsɜːrvəs prəˈvaɪdər",
+    "ukphone": "ˈsɜːvɪs prəˈvaɪdə"
+  },
+  {
+    "name": "relying party",
+    "trans": [
+      "依赖方"
+    ],
+    "usphone": "rɪˈlaɪɪŋ ˈpɑːrti",
+    "ukphone": "rɪˈlaɪɪŋ ˈpɑːti"
+  },
+  {
+    "name": "federated identity",
+    "trans": [
+      "联合身份"
+    ],
+    "usphone": "ˈfɛdəˌreɪtəd aɪˈdɛntəti",
+    "ukphone": "ˈfɛdəreɪtɪd aɪˈdɛntɪti"
+  },
+  {
+    "name": "access token",
+    "trans": [
+      "访问令牌"
+    ],
+    "usphone": "ˈæksɛs ˈtoʊkən",
+    "ukphone": "ˈæksɛs ˈtəʊkən"
+  },
+  {
+    "name": "refresh token",
+    "trans": [
+      "刷新令牌"
+    ],
+    "usphone": "rɪˈfrɛʃ ˈtoʊkən",
+    "ukphone": "rɪˈfrɛʃ ˈtəʊkən"
+  },
+  {
+    "name": "bearer token",
+    "trans": [
+      "持有者令牌"
+    ],
+    "usphone": "ˈbɛrər ˈtoʊkən",
+    "ukphone": "ˈbeərə ˈtəʊkən"
+  },
+  {
+    "name": "ID token",
+    "trans": [
+      "身份令牌"
+    ],
+    "usphone": "ˌaɪ ˈdiː ˈtoʊkən",
+    "ukphone": "ˌaɪ ˈdiː ˈtəʊkən"
+  },
+  {
+    "name": "JSON Web Token",
+    "trans": [
+      "JSON 网络令牌"
+    ],
+    "usphone": "ˈdʒeɪsən wɛb ˈtoʊkən",
+    "ukphone": "ˈdʒeɪsən wɛb ˈtəʊkən"
+  },
+  {
+    "name": "claim",
+    "trans": [
+      "声明",
+      "令牌中的属性断言"
+    ],
+    "usphone": "kleɪm",
+    "ukphone": "kleɪm"
+  },
+  {
+    "name": "scope",
+    "trans": [
+      "权限范围"
+    ],
+    "usphone": "skoʊp",
+    "ukphone": "skəʊp"
+  },
+  {
+    "name": "consent screen",
+    "trans": [
+      "授权同意页面"
+    ],
+    "usphone": "kənˈsɛnt skriːn",
+    "ukphone": "kənˈsɛnt skriːn"
+  },
+  {
+    "name": "authorization code",
+    "trans": [
+      "授权码"
+    ],
+    "usphone": "ˌɔːθərəˈzeɪʃən koʊd",
+    "ukphone": "ˌɔːθəraɪˈzeɪʃən kəʊd"
+  },
+  {
+    "name": "client credentials",
+    "trans": [
+      "客户端凭据"
+    ],
+    "usphone": "ˈklaɪənt krəˈdɛnʃəlz",
+    "ukphone": "ˈklaɪənt krɪˈdɛnʃəlz"
+  },
+  {
+    "name": "client secret",
+    "trans": [
+      "客户端密钥"
+    ],
+    "usphone": "ˈklaɪənt ˈsiːkrət",
+    "ukphone": "ˈklaɪənt ˈsiːkrət"
+  },
+  {
+    "name": "redirect URI",
+    "trans": [
+      "重定向地址"
+    ],
+    "usphone": "ˌriːdəˈrɛkt ˌjuː ɑːr ˈaɪ",
+    "ukphone": "ˌriːdaɪˈrɛkt ˌjuː ɑːr ˈaɪ"
+  },
+  {
+    "name": "session cookie",
+    "trans": [
+      "会话 Cookie"
+    ],
+    "usphone": "ˈsɛʃən ˈkʊki",
+    "ukphone": "ˈsɛʃən ˈkʊki"
+  },
+  {
+    "name": "session hijacking",
+    "trans": [
+      "会话劫持"
+    ],
+    "usphone": "ˈsɛʃən ˈhaɪˌdʒækɪŋ",
+    "ukphone": "ˈsɛʃən ˈhaɪdʒækɪŋ"
+  },
+  {
+    "name": "replay attack",
+    "trans": [
+      "重放攻击"
+    ],
+    "usphone": "ˈriːpleɪ əˈtæk",
+    "ukphone": "ˈriːpleɪ əˈtæk"
+  },
+  {
+    "name": "credential stuffing",
+    "trans": [
+      "撞库攻击"
+    ],
+    "usphone": "krəˈdɛnʃəl ˈstʌfɪŋ",
+    "ukphone": "krɪˈdɛnʃəl ˈstʌfɪŋ"
+  },
+  {
+    "name": "brute force",
+    "trans": [
+      "暴力破解"
+    ],
+    "usphone": "ˌbruːt ˈfɔːrs",
+    "ukphone": "ˌbruːt ˈfɔːs"
+  },
+  {
+    "name": "phishing",
+    "trans": [
+      "网络钓鱼"
+    ],
+    "usphone": "ˈfɪʃɪŋ",
+    "ukphone": "ˈfɪʃɪŋ"
+  },
+  {
+    "name": "token revocation",
+    "trans": [
+      "令牌撤销"
+    ],
+    "usphone": "ˈtoʊkən ˌrɛvəˈkeɪʃən",
+    "ukphone": "ˈtəʊkən ˌrɛvəˈkeɪʃən"
+  },
+  {
+    "name": "key rotation",
+    "trans": [
+      "密钥轮换"
+    ],
+    "usphone": "ˈkiː roʊˌteɪʃən",
+    "ukphone": "ˈkiː rəʊˌteɪʃən"
+  },
+  {
+    "name": "salted hash",
+    "trans": [
+      "加盐哈希"
+    ],
+    "usphone": "ˈsɔːltəd hæʃ",
+    "ukphone": "ˈsɔːltɪd hæʃ"
+  },
+  {
+    "name": "mutual TLS",
+    "trans": [
+      "双向 TLS 认证"
+    ],
+    "usphone": "ˈmjuːtʃuəl ˌtiː ɛl ˈɛs",
+    "ukphone": "ˈmjuːtʃuəl ˌtiː ɛl ˈɛs"
+  },
+  {
+    "name": "digital certificate",
+    "trans": [
+      "数字证书"
+    ],
+    "usphone": "ˈdɪdʒətəl sərˈtɪfɪkət",
+    "ukphone": "ˈdɪdʒɪtəl səˈtɪfɪkət"
+  },
+  {
+    "name": "user provisioning",
+    "trans": [
+      "用户账户开通",
+      "账户配置"
+    ],
+    "usphone": "ˈjuːzər prəˈvɪʒənɪŋ",
+    "ukphone": "ˈjuːzə prəˈvɪʒənɪŋ"
+  },
+  {
+    "name": "least privilege",
+    "trans": [
+      "最小权限原则"
+    ],
+    "usphone": "ˌliːst ˈprɪvəlɪdʒ",
+    "ukphone": "ˌliːst ˈprɪvəlɪdʒ"
+  },
+  {
+    "name": "zero trust",
+    "trans": [
+      "零信任"
+    ],
+    "usphone": "ˌzɪroʊ ˈtrʌst",
+    "ukphone": "ˌzɪərəʊ ˈtrʌst"
+  },
+  {
+    "name": "role-based access",
+    "trans": [
+      "基于角色的访问"
+    ],
+    "usphone": "ˌroʊl beɪst ˈækses",
+    "ukphone": "ˌrəʊl beɪst ˈækses"
+  },
+  {
+    "name": "attribute-based access",
+    "trans": [
+      "基于属性的访问"
+    ],
+    "usphone": "ˈætrɪbjuːt beɪst ˈækses",
+    "ukphone": "ˈætrɪbjuːt beɪst ˈækses"
+  },
+  {
+    "name": "permission boundary",
+    "trans": [
+      "权限边界"
+    ],
+    "usphone": "pərˈmɪʃən ˈbaʊndəri",
+    "ukphone": "pəˈmɪʃən ˈbaʊndəri"
+  },
+  {
+    "name": "privilege escalation",
+    "trans": [
+      "权限提升"
+    ],
+    "usphone": "ˈprɪvəlɪdʒ ˌɛskəˈleɪʃən",
+    "ukphone": "ˈprɪvəlɪdʒ ˌɛskəˈleɪʃən"
+  },
+  {
+    "name": "service account",
+    "trans": [
+      "服务账号"
+    ],
+    "usphone": "ˈsɜːrvɪs əˌkaʊnt",
+    "ukphone": "ˈsɜːvɪs əˌkaʊnt"
+  },
+  {
+    "name": "blast radius",
+    "trans": [
+      "爆炸半径",
+      "影响范围"
+    ],
+    "usphone": "ˈblæst ˌreɪdiəs",
+    "ukphone": "ˈblɑːst ˌreɪdiəs"
+  },
+  {
+    "name": "access control list",
+    "trans": [
+      "访问控制列表"
+    ],
+    "usphone": "ˈækses kənˌtroʊl ˌlɪst",
+    "ukphone": "ˈækses kənˌtrəʊl ˌlɪst"
+  },
+  {
+    "name": "policy engine",
+    "trans": [
+      "策略引擎"
+    ],
+    "usphone": "ˈpɑːləsi ˌɛndʒɪn",
+    "ukphone": "ˈpɒləsi ˌɛndʒɪn"
+  },
+  {
+    "name": "policy enforcement point",
+    "trans": [
+      "策略执行点"
+    ],
+    "usphone": "ˈpɑːləsi ɪnˈfɔːrsmənt pɔɪnt",
+    "ukphone": "ˈpɒləsi ɪnˈfɔːsmənt pɔɪnt"
+  },
+  {
+    "name": "microsegmentation",
+    "trans": [
+      "微隔离",
+      "微分段"
+    ],
+    "usphone": "ˌmaɪkroʊˌsɛɡmɛnˈteɪʃən",
+    "ukphone": "ˌmaɪkrəʊˌsɛɡmɛnˈteɪʃən"
+  },
+  {
+    "name": "lateral movement",
+    "trans": [
+      "横向移动"
+    ],
+    "usphone": "ˈlætərəl ˈmuːvmənt",
+    "ukphone": "ˈlætərəl ˈmuːvmənt"
+  },
+  {
+    "name": "implicit deny",
+    "trans": [
+      "默认隐式拒绝"
+    ],
+    "usphone": "ɪmˈplɪsɪt dɪˈnaɪ",
+    "ukphone": "ɪmˈplɪsɪt dɪˈnaɪ"
+  },
+  {
+    "name": "separation of duties",
+    "trans": [
+      "职责分离"
+    ],
+    "usphone": "ˌsɛpəˈreɪʃən əv ˈduːtiz",
+    "ukphone": "ˌsɛpəˈreɪʃən əv ˈdjuːtiz"
+  },
+  {
+    "name": "just-in-time access",
+    "trans": [
+      "即时访问授权"
+    ],
+    "usphone": "ˌdʒʌst ɪn ˈtaɪm ˈækses",
+    "ukphone": "ˌdʒʌst ɪn ˈtaɪm ˈækses"
+  },
+  {
+    "name": "break-glass account",
+    "trans": [
+      "应急特权账号"
+    ],
+    "usphone": "ˈbreɪk ɡlæs əˌkaʊnt",
+    "ukphone": "ˈbreɪk ɡlɑːs əˌkaʊnt"
+  },
+  {
+    "name": "session token",
+    "trans": [
+      "会话令牌"
+    ],
+    "usphone": "ˈsɛʃən ˌtoʊkən",
+    "ukphone": "ˈsɛʃən ˌtəʊkən"
+  },
+  {
+    "name": "credential rotation",
+    "trans": [
+      "凭证轮换"
+    ],
+    "usphone": "krəˈdɛnʃəl roʊˈteɪʃən",
+    "ukphone": "krəˈdɛnʃəl rəʊˈteɪʃən"
+  },
+  {
+    "name": "secrets management",
+    "trans": [
+      "密钥与机密管理"
+    ],
+    "usphone": "ˈsiːkrəts ˌmænɪdʒmənt",
+    "ukphone": "ˈsiːkrəts ˌmænɪdʒmənt"
+  },
+  {
+    "name": "client certificate",
+    "trans": [
+      "客户端证书"
+    ],
+    "usphone": "ˈklaɪənt sərˌtɪfɪkət",
+    "ukphone": "ˈklaɪənt səˌtɪfɪkət"
+  },
+  {
+    "name": "workload identity",
+    "trans": [
+      "工作负载身份"
+    ],
+    "usphone": "ˈwɜːrkloʊd aɪˈdɛntəti",
+    "ukphone": "ˈwɜːkləʊd aɪˈdɛntəti"
+  },
+  {
+    "name": "conditional access",
+    "trans": [
+      "条件访问"
+    ],
+    "usphone": "kənˈdɪʃənəl ˈækses",
+    "ukphone": "kənˈdɪʃənəl ˈækses"
+  },
+  {
+    "name": "device posture",
+    "trans": [
+      "设备安全状态"
+    ],
+    "usphone": "dɪˈvaɪs ˌpɑːstʃər",
+    "ukphone": "dɪˈvaɪs ˌpɒstʃə"
+  },
+  {
+    "name": "continuous verification",
+    "trans": [
+      "持续验证"
+    ],
+    "usphone": "kənˈtɪnjuəs ˌvɛrɪfɪˈkeɪʃən",
+    "ukphone": "kənˈtɪnjuəs ˌvɛrɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "identity-aware proxy",
+    "trans": [
+      "身份感知代理"
+    ],
+    "usphone": "aɪˈdɛntəti əˌwɛr ˈprɑːksi",
+    "ukphone": "aɪˈdɛntəti əˌweə ˈprɒksi"
+  },
+  {
+    "name": "trust boundary",
+    "trans": [
+      "信任边界"
+    ],
+    "usphone": "ˈtrʌst ˌbaʊndəri",
+    "ukphone": "ˈtrʌst ˌbaʊndəri"
+  },
+  {
+    "name": "access review",
+    "trans": [
+      "访问权限审查"
+    ],
+    "usphone": "ˈækses rɪˌvjuː",
+    "ukphone": "ˈækses rɪˌvjuː"
+  },
+  {
+    "name": "audit trail",
+    "trans": [
+      "审计轨迹"
+    ],
+    "usphone": "ˈɔːdɪt ˌtreɪl",
+    "ukphone": "ˈɔːdɪt ˌtreɪl"
+  },
+  {
+    "name": "deprovisioning",
+    "trans": [
+      "账号与权限回收"
+    ],
+    "usphone": "ˌdiːprəˈvɪʒənɪŋ",
+    "ukphone": "ˌdiːprəˈvɪʒənɪŋ"
+  },
+  {
+    "name": "cross-site scripting",
+    "trans": [
+      "跨站脚本攻击"
+    ],
+    "usphone": "ˌkrɔːs saɪt ˈskrɪptɪŋ",
+    "ukphone": "ˌkrɒs saɪt ˈskrɪptɪŋ"
+  },
+  {
+    "name": "request forgery",
+    "trans": [
+      "请求伪造"
+    ],
+    "usphone": "rɪˈkwɛst ˈfɔːrdʒəri",
+    "ukphone": "rɪˈkwɛst ˈfɔːdʒəri"
+  },
+  {
+    "name": "content security policy",
+    "trans": [
+      "内容安全策略"
+    ],
+    "usphone": "ˈkɑːntɛnt sɪˈkjʊrəti ˈpɑːləsi",
+    "ukphone": "ˈkɒntɛnt sɪˈkjʊərəti ˈpɒləsi"
+  },
+  {
+    "name": "same-origin policy",
+    "trans": [
+      "同源策略"
+    ],
+    "usphone": "ˌseɪm ˈɔːrɪdʒɪn ˈpɑːləsi",
+    "ukphone": "ˌseɪm ˈɒrɪdʒɪn ˈpɒləsi"
+  },
+  {
+    "name": "clickjacking",
+    "trans": [
+      "点击劫持"
+    ],
+    "usphone": "ˈklɪkˌdʒækɪŋ",
+    "ukphone": "ˈklɪkˌdʒækɪŋ"
+  },
+  {
+    "name": "cookie flag",
+    "trans": [
+      "Cookie 属性标志"
+    ],
+    "usphone": "ˈkʊki flæɡ",
+    "ukphone": "ˈkʊki flæɡ"
+  },
+  {
+    "name": "HttpOnly",
+    "trans": [
+      "仅限 HTTP 访问属性"
+    ],
+    "usphone": "ˌeɪtʃ tiː tiː piː ˈoʊnli",
+    "ukphone": "ˌeɪtʃ tiː tiː piː ˈəʊnli"
+  },
+  {
+    "name": "Secure attribute",
+    "trans": [
+      "安全传输属性"
+    ],
+    "usphone": "sɪˈkjʊr ˈætrɪbjuːt",
+    "ukphone": "sɪˈkjʊə ˈætrɪbjuːt"
+  },
+  {
+    "name": "SameSite",
+    "trans": [
+      "同站限制属性"
+    ],
+    "usphone": "ˌseɪm ˈsaɪt",
+    "ukphone": "ˌseɪm ˈsaɪt"
+  },
+  {
+    "name": "CORS",
+    "trans": [
+      "跨源资源共享"
+    ],
+    "usphone": "kɔːrz",
+    "ukphone": "kɔːz"
+  },
+  {
+    "name": "preflight request",
+    "trans": [
+      "预检请求"
+    ],
+    "usphone": "ˈpriːflaɪt rɪˈkwɛst",
+    "ukphone": "ˈpriːflaɪt rɪˈkwɛst"
+  },
+  {
+    "name": "input sanitization",
+    "trans": [
+      "输入净化"
+    ],
+    "usphone": "ˈɪnpʊt ˌsænətəˈzeɪʃən",
+    "ukphone": "ˈɪnpʊt ˌsænɪtaɪˈzeɪʃən"
+  },
+  {
+    "name": "input validation",
+    "trans": [
+      "输入验证"
+    ],
+    "usphone": "ˈɪnpʊt ˌvæləˈdeɪʃən",
+    "ukphone": "ˈɪnpʊt ˌvælɪˈdeɪʃən"
+  },
+  {
+    "name": "output encoding",
+    "trans": [
+      "输出编码"
+    ],
+    "usphone": "ˈaʊtpʊt ɪnˈkoʊdɪŋ",
+    "ukphone": "ˈaʊtpʊt ɪnˈkəʊdɪŋ"
+  },
+  {
+    "name": "HTML escaping",
+    "trans": [
+      "HTML 转义"
+    ],
+    "usphone": "ˌeɪtʃ tiː ɛm ˈɛl ɪˈskeɪpɪŋ",
+    "ukphone": "ˌeɪtʃ tiː ɛm ˈɛl ɪˈskeɪpɪŋ"
+  },
+  {
+    "name": "reflected XSS",
+    "trans": [
+      "反射型跨站脚本"
+    ],
+    "usphone": "rɪˈflɛktɪd ˌɛks ɛs ˈɛs",
+    "ukphone": "rɪˈflɛktɪd ˌɛks ɛs ˈɛs"
+  },
+  {
+    "name": "stored XSS",
+    "trans": [
+      "存储型跨站脚本"
+    ],
+    "usphone": "stɔːrd ˌɛks ɛs ˈɛs",
+    "ukphone": "stɔːd ˌɛks ɛs ˈɛs"
+  },
+  {
+    "name": "DOM-based XSS",
+    "trans": [
+      "DOM 型跨站脚本"
+    ],
+    "usphone": "ˈdɑːm beɪst ˌɛks ɛs ˈɛs",
+    "ukphone": "ˈdɒm beɪst ˌɛks ɛs ˈɛs"
+  },
+  {
+    "name": "CSRF token",
+    "trans": [
+      "跨站请求伪造防护令牌"
+    ],
+    "usphone": "ˌsiː ɛs ɑːr ˈɛf ˈtoʊkən",
+    "ukphone": "ˌsiː ɛs ɑːr ˈɛf ˈtəʊkən"
+  },
+  {
+    "name": "session fixation",
+    "trans": [
+      "会话固定攻击"
+    ],
+    "usphone": "ˈsɛʃən fɪkˈseɪʃən",
+    "ukphone": "ˈsɛʃən fɪkˈseɪʃən"
+  },
+  {
+    "name": "open redirect",
+    "trans": [
+      "开放重定向"
+    ],
+    "usphone": "ˈoʊpən ˌriːdəˈrɛkt",
+    "ukphone": "ˈəʊpən ˌriːdaɪˈrɛkt"
+  },
+  {
+    "name": "SQL injection",
+    "trans": [
+      "SQL 注入"
+    ],
+    "usphone": "ˈsiːkwəl ɪnˈdʒɛkʃən",
+    "ukphone": "ˈsiːkwəl ɪnˈdʒɛkʃən"
+  },
+  {
+    "name": "server-side request forgery",
+    "trans": [
+      "服务端请求伪造"
+    ],
+    "usphone": "ˈsɜːrvər saɪd rɪˈkwɛst ˈfɔːrdʒəri",
+    "ukphone": "ˈsɜːvə saɪd rɪˈkwɛst ˈfɔːdʒəri"
+  },
+  {
+    "name": "mixed content",
+    "trans": [
+      "混合内容"
+    ],
+    "usphone": "mɪkst ˈkɑːntɛnt",
+    "ukphone": "mɪkst ˈkɒntɛnt"
+  },
+  {
+    "name": "strict transport security",
+    "trans": [
+      "严格传输安全"
+    ],
+    "usphone": "strɪkt ˈtrænspɔːrt sɪˈkjʊrəti",
+    "ukphone": "strɪkt ˈtrænspɔːt sɪˈkjʊərəti"
+  },
+  {
+    "name": "security headers",
+    "trans": [
+      "安全响应头"
+    ],
+    "usphone": "sɪˈkjʊrəti ˈhɛdərz",
+    "ukphone": "sɪˈkjʊərəti ˈhɛdəz"
+  },
+  {
+    "name": "subresource integrity",
+    "trans": [
+      "子资源完整性校验"
+    ],
+    "usphone": "ˌsʌbˈriːsɔːrs ɪnˈtɛɡrəti",
+    "ukphone": "ˌsʌbrɪˈzɔːs ɪnˈtɛɡrəti"
+  },
+  {
+    "name": "iframe sandbox",
+    "trans": [
+      "内嵌框架沙箱"
+    ],
+    "usphone": "ˈaɪfreɪm ˈsændbɑːks",
+    "ukphone": "ˈaɪfreɪm ˈsændbɒks"
+  },
+  {
+    "name": "site isolation",
+    "trans": [
+      "站点隔离"
+    ],
+    "usphone": "saɪt ˌaɪsəˈleɪʃən",
+    "ukphone": "saɪt ˌaɪsəˈleɪʃən"
+  },
+  {
+    "name": "nonce",
+    "trans": [
+      "一次性随机数"
+    ],
+    "usphone": "nɑːns",
+    "ukphone": "nɒns"
+  },
+  {
+    "name": "inline script",
+    "trans": [
+      "内联脚本"
+    ],
+    "usphone": "ˈɪnlaɪn skrɪpt",
+    "ukphone": "ˈɪnlaɪn skrɪpt"
+  },
+  {
+    "name": "allowlist",
+    "trans": [
+      "允许列表",
+      "白名单"
+    ],
+    "usphone": "əˈlaʊlɪst",
+    "ukphone": "əˈlaʊlɪst"
+  },
+  {
+    "name": "prototype pollution",
+    "trans": [
+      "原型链污染"
+    ],
+    "usphone": "ˈproʊtətaɪp pəˈluːʃən",
+    "ukphone": "ˈprəʊtətaɪp pəˈluːʃən"
+  },
+  {
+    "name": "certificate pinning",
+    "trans": [
+      "证书锁定"
+    ],
+    "usphone": "sərˈtɪfɪkət ˈpɪnɪŋ",
+    "ukphone": "səˈtɪfɪkət ˈpɪnɪŋ"
+  },
+  {
+    "name": "phishing site",
+    "trans": [
+      "钓鱼网站"
+    ],
+    "usphone": "ˈfɪʃɪŋ saɪt",
+    "ukphone": "ˈfɪʃɪŋ saɪt"
+  },
+  {
+    "name": "drive-by download",
+    "trans": [
+      "路过式下载攻击"
+    ],
+    "usphone": "ˈdraɪv baɪ ˈdaʊnloʊd",
+    "ukphone": "ˈdraɪv baɪ ˈdaʊnləʊd"
+  },
+  {
+    "name": "browser fingerprinting",
+    "trans": [
+      "浏览器指纹识别"
+    ],
+    "usphone": "ˈbraʊzər ˈfɪŋɡərˌprɪntɪŋ",
+    "ukphone": "ˈbraʊzə ˈfɪŋɡəˌprɪntɪŋ"
+  },
+  {
+    "name": "web application firewall",
+    "trans": [
+      "Web 应用防火墙"
+    ],
+    "usphone": "wɛb ˌæplɪˈkeɪʃən ˈfaɪərwɔːl",
+    "ukphone": "wɛb ˌæplɪˈkeɪʃən ˈfaɪəwɔːl"
+  },
+  {
+    "name": "command injection",
+    "trans": [
+      "命令注入"
+    ],
+    "usphone": "kəˈmænd ɪnˈdʒɛkʃən",
+    "ukphone": "kəˈmɑːnd ɪnˈdʒekʃən"
+  },
+  {
+    "name": "code injection",
+    "trans": [
+      "代码注入"
+    ],
+    "usphone": "koʊd ɪnˈdʒɛkʃən",
+    "ukphone": "kəʊd ɪnˈdʒekʃən"
+  },
+  {
+    "name": "server-side forgery",
+    "trans": [
+      "服务端请求伪造"
+    ],
+    "usphone": "ˌsɜːrvər saɪd ˈfɔːrdʒəri",
+    "ukphone": "ˌsɜːvə saɪd ˈfɔːdʒəri"
+  },
+  {
+    "name": "path traversal",
+    "trans": [
+      "路径遍历"
+    ],
+    "usphone": "pæθ trəˈvɜːrsəl",
+    "ukphone": "pɑːθ trəˈvɜːsəl"
+  },
+  {
+    "name": "mass assignment",
+    "trans": [
+      "批量赋值漏洞"
+    ],
+    "usphone": "mæs əˈsaɪnmənt",
+    "ukphone": "mæs əˈsaɪnmənt"
+  },
+  {
+    "name": "race condition",
+    "trans": [
+      "竞态条件"
+    ],
+    "usphone": "reɪs kənˈdɪʃən",
+    "ukphone": "reɪs kənˈdɪʃən"
+  },
+  {
+    "name": "buffer overflow",
+    "trans": [
+      "缓冲区溢出"
+    ],
+    "usphone": "ˈbʌfər ˈoʊvərfloʊ",
+    "ukphone": "ˈbʌfər ˈəʊvəfləʊ"
+  },
+  {
+    "name": "integer overflow",
+    "trans": [
+      "整数溢出"
+    ],
+    "usphone": "ˈɪntɪdʒər ˈoʊvərfloʊ",
+    "ukphone": "ˈɪntɪdʒər ˈəʊvəfləʊ"
+  },
+  {
+    "name": "memory leak",
+    "trans": [
+      "内存泄漏"
+    ],
+    "usphone": "ˈmɛməri liːk",
+    "ukphone": "ˈmeməri liːk"
+  },
+  {
+    "name": "use-after-free",
+    "trans": [
+      "释放后使用漏洞"
+    ],
+    "usphone": "ˌjuːz æftər ˈfriː",
+    "ukphone": "ˌjuːz ɑːftə ˈfriː"
+  },
+  {
+    "name": "broken access control",
+    "trans": [
+      "访问控制失效"
+    ],
+    "usphone": "ˈbroʊkən ˈæksɛs kənˈtroʊl",
+    "ukphone": "ˈbrəʊkən ˈækses kənˈtrəʊl"
+  },
+  {
+    "name": "broken authentication",
+    "trans": [
+      "身份认证失效"
+    ],
+    "usphone": "ˈbroʊkən ɔːˌθɛntɪˈkeɪʃən",
+    "ukphone": "ˈbrəʊkən ɔːˌθentɪˈkeɪʃən"
+  },
+  {
+    "name": "object-level authorization",
+    "trans": [
+      "对象级授权"
+    ],
+    "usphone": "ˈɑːbdʒɛkt ˌlɛvəl ˌɔːθərəˈzeɪʃən",
+    "ukphone": "ˈɒbdʒɪkt ˌlevəl ˌɔːθəraɪˈzeɪʃən"
+  },
+  {
+    "name": "rate limiting",
+    "trans": [
+      "速率限制"
+    ],
+    "usphone": "reɪt ˈlɪmɪtɪŋ",
+    "ukphone": "reɪt ˈlɪmɪtɪŋ"
+  },
+  {
+    "name": "parameterized query",
+    "trans": [
+      "参数化查询"
+    ],
+    "usphone": "pəˈræmətəraɪzd ˈkwɪri",
+    "ukphone": "pəˈræmɪtəraɪzd ˈkwɪəri"
+  },
+  {
+    "name": "insecure deserialization",
+    "trans": [
+      "不安全的反序列化"
+    ],
+    "usphone": "ˌɪnsɪˈkjʊr diːˌsɪriələˈzeɪʃən",
+    "ukphone": "ˌɪnsɪˈkjʊə diːˌsɪəriəlaɪˈzeɪʃən"
+  },
+  {
+    "name": "file inclusion",
+    "trans": [
+      "文件包含漏洞"
+    ],
+    "usphone": "faɪl ɪnˈkluːʒən",
+    "ukphone": "faɪl ɪnˈkluːʒən"
+  },
+  {
+    "name": "unrestricted file upload",
+    "trans": [
+      "任意文件上传"
+    ],
+    "usphone": "ˌʌnrɪˈstrɪktɪd faɪl ˈʌploʊd",
+    "ukphone": "ˌʌnrɪˈstrɪktɪd faɪl ˈʌpləʊd"
+  },
+  {
+    "name": "remote code execution",
+    "trans": [
+      "远程代码执行"
+    ],
+    "usphone": "rɪˈmoʊt koʊd ˌɛksɪˈkjuːʃən",
+    "ukphone": "rɪˈməʊt kəʊd ˌeksɪˈkjuːʃən"
+  },
+  {
+    "name": "denial of service",
+    "trans": [
+      "拒绝服务"
+    ],
+    "usphone": "dɪˈnaɪəl əv ˈsɜːrvɪs",
+    "ukphone": "dɪˈnaɪəl əv ˈsɜːvɪs"
+  },
+  {
+    "name": "template injection",
+    "trans": [
+      "模板注入"
+    ],
+    "usphone": "ˈtɛmplət ɪnˈdʒɛkʃən",
+    "ukphone": "ˈtempleɪt ɪnˈdʒekʃən"
+  },
+  {
+    "name": "XML external entity",
+    "trans": [
+      "XML 外部实体"
+    ],
+    "usphone": "ˌɛks ɛm ˈɛl ɪkˈstɜːrnəl ˈɛntəti",
+    "ukphone": "ˌeks em ˈel ɪkˈstɜːnəl ˈentəti"
+  },
+  {
+    "name": "information disclosure",
+    "trans": [
+      "信息泄露"
+    ],
+    "usphone": "ˌɪnfərˈmeɪʃən dɪsˈkloʊʒər",
+    "ukphone": "ˌɪnfəˈmeɪʃən dɪsˈkləʊʒə"
+  },
+  {
+    "name": "security misconfiguration",
+    "trans": [
+      "安全配置错误"
+    ],
+    "usphone": "sɪˈkjʊrəti ˌmɪskənˌfɪɡjəˈreɪʃən",
+    "ukphone": "sɪˈkjʊərəti ˌmɪskənˌfɪɡəˈreɪʃən"
+  },
+  {
+    "name": "hardcoded secret",
+    "trans": [
+      "硬编码密钥"
+    ],
+    "usphone": "ˈhɑːrdˌkoʊdɪd ˈsiːkrət",
+    "ukphone": "ˈhɑːdˌkəʊdɪd ˈsiːkrət"
+  },
+  {
+    "name": "zero-day vulnerability",
+    "trans": [
+      "零日漏洞"
+    ],
+    "usphone": "ˌzɪroʊ deɪ ˌvʌlnərəˈbɪləti",
+    "ukphone": "ˌzɪərəʊ deɪ ˌvʌlnərəˈbɪləti"
+  },
+  {
+    "name": "symmetric encryption",
+    "trans": [
+      "对称加密"
+    ],
+    "usphone": "sɪˈmɛtrɪk ɪnˈkrɪpʃən",
+    "ukphone": "sɪˈmɛtrɪk ɪnˈkrɪpʃən"
+  },
+  {
+    "name": "asymmetric key",
+    "trans": [
+      "非对称密钥"
+    ],
+    "usphone": "ˌeɪsɪˈmɛtrɪk kiː",
+    "ukphone": "ˌeɪsɪˈmɛtrɪk kiː"
+  },
+  {
+    "name": "public key",
+    "trans": [
+      "公钥"
+    ],
+    "usphone": "ˈpʌblɪk kiː",
+    "ukphone": "ˈpʌblɪk kiː"
+  },
+  {
+    "name": "private key",
+    "trans": [
+      "私钥"
+    ],
+    "usphone": "ˈpraɪvət kiː",
+    "ukphone": "ˈpraɪvət kiː"
+  },
+  {
+    "name": "digital signature",
+    "trans": [
+      "数字签名"
+    ],
+    "usphone": "ˈdɪdʒɪtəl ˈsɪɡnətʃər",
+    "ukphone": "ˈdɪdʒɪtəl ˈsɪɡnətʃə"
+  },
+  {
+    "name": "cryptographic hash",
+    "trans": [
+      "密码学哈希"
+    ],
+    "usphone": "ˌkrɪptəˈɡræfɪk hæʃ",
+    "ukphone": "ˌkrɪptəˈɡræfɪk hæʃ"
+  },
+  {
+    "name": "password salting",
+    "trans": [
+      "密码加盐"
+    ],
+    "usphone": "ˈpæswɜːrd ˈsɔːltɪŋ",
+    "ukphone": "ˈpɑːswɜːd ˈsɔːltɪŋ"
+  },
+  {
+    "name": "key derivation",
+    "trans": [
+      "密钥派生"
+    ],
+    "usphone": "kiː ˌdɛrɪˈveɪʃən",
+    "ukphone": "kiː ˌdɛrɪˈveɪʃən"
+  },
+  {
+    "name": "certificate authority",
+    "trans": [
+      "证书颁发机构"
+    ],
+    "usphone": "sərˈtɪfɪkət əˈθɔːrəti",
+    "ukphone": "səˈtɪfɪkət ɔːˈθɒrəti"
+  },
+  {
+    "name": "TLS handshake",
+    "trans": [
+      "TLS握手"
+    ],
+    "usphone": "ˌtiː ˌɛl ˈɛs ˈhændʃeɪk",
+    "ukphone": "ˌtiː ˌɛl ˈɛs ˈhændʃeɪk"
+  },
+  {
+    "name": "cipher suite",
+    "trans": [
+      "密码套件"
+    ],
+    "usphone": "ˈsaɪfər swiːt",
+    "ukphone": "ˈsaɪfə swiːt"
+  },
+  {
+    "name": "plaintext",
+    "trans": [
+      "明文"
+    ],
+    "usphone": "ˈpleɪntɛkst",
+    "ukphone": "ˈpleɪntɛkst"
+  },
+  {
+    "name": "ciphertext",
+    "trans": [
+      "密文"
+    ],
+    "usphone": "ˈsaɪfərtɛkst",
+    "ukphone": "ˈsaɪfətɛkst"
+  },
+  {
+    "name": "decryption",
+    "trans": [
+      "解密"
+    ],
+    "usphone": "diːˈkrɪpʃən",
+    "ukphone": "diːˈkrɪpʃən"
+  },
+  {
+    "name": "block cipher",
+    "trans": [
+      "分组密码"
+    ],
+    "usphone": "blɑːk ˈsaɪfər",
+    "ukphone": "blɒk ˈsaɪfə"
+  },
+  {
+    "name": "stream cipher",
+    "trans": [
+      "流密码"
+    ],
+    "usphone": "striːm ˈsaɪfər",
+    "ukphone": "striːm ˈsaɪfə"
+  },
+  {
+    "name": "initialization vector",
+    "trans": [
+      "初始化向量"
+    ],
+    "usphone": "ɪˌnɪʃələˈzeɪʃən ˈvɛktər",
+    "ukphone": "ɪˌnɪʃəlaɪˈzeɪʃən ˈvɛktə"
+  },
+  {
+    "name": "entropy",
+    "trans": [
+      "密码学熵",
+      "随机性度量"
+    ],
+    "usphone": "ˈɛntrəpi",
+    "ukphone": "ˈɛntrəpi"
+  },
+  {
+    "name": "random number generator",
+    "trans": [
+      "随机数生成器"
+    ],
+    "usphone": "ˈrændəm ˈnʌmbər ˈdʒɛnəreɪtər",
+    "ukphone": "ˈrændəm ˈnʌmbə ˈdʒɛnəreɪtə"
+  },
+  {
+    "name": "key exchange",
+    "trans": [
+      "密钥交换"
+    ],
+    "usphone": "kiː ɪksˈtʃeɪndʒ",
+    "ukphone": "kiː ɪksˈtʃeɪndʒ"
+  },
+  {
+    "name": "forward secrecy",
+    "trans": [
+      "前向保密"
+    ],
+    "usphone": "ˈfɔːrwərd ˈsiːkrəsi",
+    "ukphone": "ˈfɔːwəd ˈsiːkrəsi"
+  },
+  {
+    "name": "elliptic curve",
+    "trans": [
+      "椭圆曲线"
+    ],
+    "usphone": "ɪˈlɪptɪk kɜːrv",
+    "ukphone": "ɪˈlɪptɪk kɜːv"
+  },
+  {
+    "name": "message authentication code",
+    "trans": [
+      "消息认证码"
+    ],
+    "usphone": "ˈmɛsɪdʒ ɔːˌθɛntɪˈkeɪʃən koʊd",
+    "ukphone": "ˈmɛsɪdʒ ɔːˌθɛntɪˈkeɪʃən kəʊd"
+  },
+  {
+    "name": "authenticated encryption",
+    "trans": [
+      "认证加密"
+    ],
+    "usphone": "ɔːˈθɛntɪkeɪtɪd ɪnˈkrɪpʃən",
+    "ukphone": "ɔːˈθɛntɪkeɪtɪd ɪnˈkrɪpʃən"
+  },
+  {
+    "name": "collision resistance",
+    "trans": [
+      "抗碰撞性"
+    ],
+    "usphone": "kəˈlɪʒən rɪˈzɪstəns",
+    "ukphone": "kəˈlɪʒən rɪˈzɪstəns"
+  },
+  {
+    "name": "root certificate",
+    "trans": [
+      "根证书"
+    ],
+    "usphone": "ruːt sərˈtɪfɪkət",
+    "ukphone": "ruːt səˈtɪfɪkət"
+  },
+  {
+    "name": "intermediate certificate",
+    "trans": [
+      "中间证书"
+    ],
+    "usphone": "ˌɪntərˈmiːdiət sərˈtɪfɪkət",
+    "ukphone": "ˌɪntəˈmiːdiət səˈtɪfɪkət"
+  },
+  {
+    "name": "certificate chain",
+    "trans": [
+      "证书链"
+    ],
+    "usphone": "sərˈtɪfɪkət tʃeɪn",
+    "ukphone": "səˈtɪfɪkət tʃeɪn"
+  },
+  {
+    "name": "chain of trust",
+    "trans": [
+      "信任链"
+    ],
+    "usphone": "tʃeɪn əv trʌst",
+    "ukphone": "tʃeɪn əv trʌst"
+  },
+  {
+    "name": "self-signed certificate",
+    "trans": [
+      "自签名证书"
+    ],
+    "usphone": "ˌsɛlf ˈsaɪnd sərˈtɪfɪkət",
+    "ukphone": "ˌsɛlf ˈsaɪnd səˈtɪfɪkət"
+  },
+  {
+    "name": "certificate signing request",
+    "trans": [
+      "证书签名请求"
+    ],
+    "usphone": "sərˈtɪfɪkət ˈsaɪnɪŋ rɪˈkwɛst",
+    "ukphone": "səˈtɪfɪkət ˈsaɪnɪŋ rɪˈkwɛst"
+  },
+  {
+    "name": "certificate revocation list",
+    "trans": [
+      "证书吊销列表"
+    ],
+    "usphone": "sərˈtɪfɪkət ˌrɛvəˈkeɪʃən lɪst",
+    "ukphone": "səˈtɪfɪkət ˌrɛvəˈkeɪʃən lɪst"
+  },
+  {
+    "name": "key management service",
+    "trans": [
+      "密钥管理服务"
+    ],
+    "usphone": "kiː ˈmænɪdʒmənt ˈsɜːrvɪs",
+    "ukphone": "kiː ˈmænɪdʒmənt ˈsɜːvɪs"
+  },
+  {
+    "name": "hardware security module",
+    "trans": [
+      "硬件安全模块"
+    ],
+    "usphone": "ˈhɑːrdwɛr sɪˈkjʊrəti ˈmɑːdʒuːl",
+    "ukphone": "ˈhɑːdweə sɪˈkjʊərəti ˈmɒdjuːl"
+  },
+  {
+    "name": "envelope encryption",
+    "trans": [
+      "信封加密"
+    ],
+    "usphone": "ˈɛnvəloʊp ɪnˈkrɪpʃən",
+    "ukphone": "ˈɛnvələʊp ɪnˈkrɪpʃən"
+  },
+  {
+    "name": "end-to-end encryption",
+    "trans": [
+      "端到端加密"
+    ],
+    "usphone": "ˌɛnd tə ˈɛnd ɪnˈkrɪpʃən",
+    "ukphone": "ˌɛnd tu ˈɛnd ɪnˈkrɪpʃən"
+  },
+  {
+    "name": "secret rotation",
+    "trans": [
+      "密钥轮换",
+      "机密凭据轮换"
+    ],
+    "usphone": "ˈsiːkrət roʊˈteɪʃən",
+    "ukphone": "ˈsiːkrət rəʊˈteɪʃən"
+  },
+  {
+    "name": "key management",
+    "trans": [
+      "密钥管理"
+    ],
+    "usphone": "ˈkiː ˌmænɪdʒmənt",
+    "ukphone": "ˈkiː ˌmænɪdʒmənt"
+  },
+  {
+    "name": "encryption at rest",
+    "trans": [
+      "静态数据加密"
+    ],
+    "usphone": "ɪnˈkrɪpʃən ət ˈrɛst",
+    "ukphone": "ɪnˈkrɪpʃən ət ˈrɛst"
+  },
+  {
+    "name": "encryption in transit",
+    "trans": [
+      "传输中加密"
+    ],
+    "usphone": "ɪnˈkrɪpʃən ɪn ˈtrænzɪt",
+    "ukphone": "ɪnˈkrɪpʃən ɪn ˈtrænzɪt"
+  },
+  {
+    "name": "data masking",
+    "trans": [
+      "数据脱敏",
+      "数据掩码"
+    ],
+    "usphone": "ˈdeɪtə ˈmæskɪŋ",
+    "ukphone": "ˈdeɪtə ˈmɑːskɪŋ"
+  },
+  {
+    "name": "tokenization",
+    "trans": [
+      "令牌化"
+    ],
+    "usphone": "ˌtoʊkənəˈzeɪʃən",
+    "ukphone": "ˌtəʊkənaɪˈzeɪʃən"
+  },
+  {
+    "name": "secrets vault",
+    "trans": [
+      "机密保管库"
+    ],
+    "usphone": "ˈsiːkrəts vɔːlt",
+    "ukphone": "ˈsiːkrəts vɔːlt"
+  },
+  {
+    "name": "asymmetric encryption",
+    "trans": [
+      "非对称加密"
+    ],
+    "usphone": "ˌeɪsɪˈmɛtrɪk ɪnˈkrɪpʃən",
+    "ukphone": "ˌeɪsɪˈmɛtrɪk ɪnˈkrɪpʃən"
+  },
+  {
+    "name": "data encryption key",
+    "trans": [
+      "数据加密密钥"
+    ],
+    "usphone": "ˈdeɪtə ɪnˈkrɪpʃən kiː",
+    "ukphone": "ˈdeɪtə ɪnˈkrɪpʃən kiː"
+  },
+  {
+    "name": "master key",
+    "trans": [
+      "主密钥"
+    ],
+    "usphone": "ˈmæstər kiː",
+    "ukphone": "ˈmɑːstə kiː"
+  },
+  {
+    "name": "key revocation",
+    "trans": [
+      "密钥吊销"
+    ],
+    "usphone": "kiː ˌrɛvəˈkeɪʃən",
+    "ukphone": "kiː ˌrɛvəˈkeɪʃən"
+  },
+  {
+    "name": "key escrow",
+    "trans": [
+      "密钥托管"
+    ],
+    "usphone": "kiː ˈɛskroʊ",
+    "ukphone": "kiː ˈɛskrəʊ"
+  },
+  {
+    "name": "key lifecycle",
+    "trans": [
+      "密钥生命周期"
+    ],
+    "usphone": "kiː ˈlaɪfˌsaɪkəl",
+    "ukphone": "kiː ˈlaɪfˌsaɪkəl"
+  },
+  {
+    "name": "hashing",
+    "trans": [
+      "哈希处理",
+      "散列"
+    ],
+    "usphone": "ˈhæʃɪŋ",
+    "ukphone": "ˈhæʃɪŋ"
+  },
+  {
+    "name": "salt",
+    "trans": [
+      "盐值"
+    ],
+    "usphone": "sɔːlt",
+    "ukphone": "sɔːlt"
+  },
+  {
+    "name": "hardcoded credentials",
+    "trans": [
+      "硬编码凭据"
+    ],
+    "usphone": "ˈhɑːrdˌkoʊdəd krəˈdɛnʃəlz",
+    "ukphone": "ˈhɑːdˌkəʊdɪd krɪˈdɛnʃəlz"
+  },
+  {
+    "name": "secret scanning",
+    "trans": [
+      "密钥扫描"
+    ],
+    "usphone": "ˈsiːkrət ˈskænɪŋ",
+    "ukphone": "ˈsiːkrət ˈskænɪŋ"
+  },
+  {
+    "name": "ephemeral credentials",
+    "trans": [
+      "临时凭据"
+    ],
+    "usphone": "ɪˈfɛmərəl krəˈdɛnʃəlz",
+    "ukphone": "ɪˈfɛmərəl krɪˈdɛnʃəlz"
+  },
+  {
+    "name": "data classification",
+    "trans": [
+      "数据分类分级"
+    ],
+    "usphone": "ˈdeɪtə ˌklæsəfəˈkeɪʃən",
+    "ukphone": "ˈdeɪtə ˌklæsɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "data loss prevention",
+    "trans": [
+      "数据防泄漏"
+    ],
+    "usphone": "ˈdeɪtə lɔːs prɪˈvɛnʃən",
+    "ukphone": "ˈdeɪtə lɒs prɪˈvɛnʃən"
+  },
+  {
+    "name": "anonymization",
+    "trans": [
+      "匿名化"
+    ],
+    "usphone": "əˌnɑːnəməˈzeɪʃən",
+    "ukphone": "əˌnɒnɪmaɪˈzeɪʃən"
+  },
+  {
+    "name": "pseudonymization",
+    "trans": [
+      "假名化"
+    ],
+    "usphone": "suːˌdɑːnəməˈzeɪʃən",
+    "ukphone": "sjuːˌdɒnɪmaɪˈzeɪʃən"
+  },
+  {
+    "name": "redaction",
+    "trans": [
+      "敏感信息遮盖",
+      "编辑删除"
+    ],
+    "usphone": "rɪˈdækʃən",
+    "ukphone": "rɪˈdækʃən"
+  },
+  {
+    "name": "crypto-shredding",
+    "trans": [
+      "加密擦除",
+      "密钥销毁式删除"
+    ],
+    "usphone": "ˈkrɪptoʊ ˈʃrɛdɪŋ",
+    "ukphone": "ˈkrɪptəʊ ˈʃrɛdɪŋ"
+  },
+  {
+    "name": "static analysis",
+    "trans": [
+      "静态分析"
+    ],
+    "usphone": "ˈstætɪk əˈnæləsɪs",
+    "ukphone": "ˈstætɪk əˈnæləsɪs"
+  },
+  {
+    "name": "dynamic testing",
+    "trans": [
+      "动态测试"
+    ],
+    "usphone": "daɪˈnæmɪk ˈtɛstɪŋ",
+    "ukphone": "daɪˈnæmɪk ˈtɛstɪŋ"
+  },
+  {
+    "name": "software bill of materials",
+    "trans": [
+      "软件物料清单"
+    ],
+    "usphone": "ˈsɔːftwɛr bɪl əv məˈtɪriəlz",
+    "ukphone": "ˈsɒftweə bɪl əv məˈtɪəriəlz"
+  },
+  {
+    "name": "dependency scanning",
+    "trans": [
+      "依赖项扫描"
+    ],
+    "usphone": "dɪˈpɛndənsi ˈskænɪŋ",
+    "ukphone": "dɪˈpɛndənsi ˈskænɪŋ"
+  },
+  {
+    "name": "container hardening",
+    "trans": [
+      "容器加固"
+    ],
+    "usphone": "kənˈteɪnər ˈhɑːrdənɪŋ",
+    "ukphone": "kənˈteɪnə ˈhɑːdənɪŋ"
+  },
+  {
+    "name": "threat modeling",
+    "trans": [
+      "威胁建模"
+    ],
+    "usphone": "θrɛt ˈmɑːdəlɪŋ",
+    "ukphone": "θrɛt ˈmɒdəlɪŋ"
+  },
+  {
+    "name": "penetration test",
+    "trans": [
+      "渗透测试"
+    ],
+    "usphone": "ˌpɛnəˈtreɪʃən tɛst",
+    "ukphone": "ˌpɛnɪˈtreɪʃən tɛst"
+  },
+  {
+    "name": "zero-day",
+    "trans": [
+      "零日漏洞"
+    ],
+    "usphone": "ˌzɪroʊ ˈdeɪ",
+    "ukphone": "ˌzɪərəʊ ˈdeɪ"
+  },
+  {
+    "name": "incident response",
+    "trans": [
+      "事件响应",
+      "应急响应"
+    ],
+    "usphone": "ˈɪnsɪdənt rɪˈspɑːns",
+    "ukphone": "ˈɪnsɪdənt rɪˈspɒns"
+  },
+  {
+    "name": "supply chain attack",
+    "trans": [
+      "供应链攻击"
+    ],
+    "usphone": "səˈplaɪ tʃeɪn əˈtæk",
+    "ukphone": "səˈplaɪ tʃeɪn əˈtæk"
+  },
+  {
+    "name": "vulnerability",
+    "trans": [
+      "安全漏洞",
+      "系统脆弱性"
+    ],
+    "usphone": "ˌvʌlnərəˈbɪləti",
+    "ukphone": "ˌvʌlnərəˈbɪləti"
+  },
+  {
+    "name": "remediation",
+    "trans": [
+      "漏洞修复",
+      "安全整改"
+    ],
+    "usphone": "rɪˌmiːdiˈeɪʃən",
+    "ukphone": "rɪˌmiːdiˈeɪʃən"
+  },
+  {
+    "name": "mitigation",
+    "trans": [
+      "安全缓解措施",
+      "风险缓释"
+    ],
+    "usphone": "ˌmɪtɪˈɡeɪʃən",
+    "ukphone": "ˌmɪtɪˈɡeɪʃən"
+  },
+  {
+    "name": "patch management",
+    "trans": [
+      "补丁管理"
+    ],
+    "usphone": "pætʃ ˈmænɪdʒmənt",
+    "ukphone": "pætʃ ˈmænɪdʒmənt"
+  },
+  {
+    "name": "exploit",
+    "trans": [
+      "漏洞利用程序",
+      "利用漏洞"
+    ],
+    "usphone": "ˈɛksplɔɪt",
+    "ukphone": "ˈɛksplɔɪt"
+  },
+  {
+    "name": "attack surface",
+    "trans": [
+      "攻击面"
+    ],
+    "usphone": "əˈtæk ˈsɜːrfɪs",
+    "ukphone": "əˈtæk ˈsɜːfɪs"
+  },
+  {
+    "name": "code signing",
+    "trans": [
+      "代码签名"
+    ],
+    "usphone": "koʊd ˈsaɪnɪŋ",
+    "ukphone": "kəʊd ˈsaɪnɪŋ"
+  },
+  {
+    "name": "provenance",
+    "trans": [
+      "构建溯源",
+      "供应链来源证明"
+    ],
+    "usphone": "ˈprɑːvənəns",
+    "ukphone": "ˈprɒvənəns"
+  },
+  {
+    "name": "attestation",
+    "trans": [
+      "证明声明",
+      "认证"
+    ],
+    "usphone": "ˌætɛˈsteɪʃən",
+    "ukphone": "ˌætɛˈsteɪʃən"
+  },
+  {
+    "name": "artifact repository",
+    "trans": [
+      "制品仓库"
+    ],
+    "usphone": "ˈɑːrtəfækt rɪˈpɑːzətɔːri",
+    "ukphone": "ˈɑːtɪfækt rɪˈpɒzɪtəri"
+  },
+  {
+    "name": "security gate",
+    "trans": [
+      "安全门禁"
+    ],
+    "usphone": "sɪˈkjʊrəti ɡeɪt",
+    "ukphone": "sɪˈkjʊərəti ɡeɪt"
+  },
+  {
+    "name": "shift left",
+    "trans": [
+      "安全左移",
+      "测试左移"
+    ],
+    "usphone": "ʃɪft lɛft",
+    "ukphone": "ʃɪft lɛft"
+  },
+  {
+    "name": "fuzz testing",
+    "trans": [
+      "模糊测试"
+    ],
+    "usphone": "fʌz ˈtɛstɪŋ",
+    "ukphone": "fʌz ˈtɛstɪŋ"
+  },
+  {
+    "name": "code review",
+    "trans": [
+      "代码审查"
+    ],
+    "usphone": "koʊd rɪˈvjuː",
+    "ukphone": "kəʊd rɪˈvjuː"
+  },
+  {
+    "name": "false positive",
+    "trans": [
+      "误报"
+    ],
+    "usphone": "fɔːls ˈpɑːzətɪv",
+    "ukphone": "fɔːls ˈpɒzətɪv"
+  },
+  {
+    "name": "severity score",
+    "trans": [
+      "严重性评分"
+    ],
+    "usphone": "sɪˈvɛrəti skɔːr",
+    "ukphone": "sɪˈvɛrəti skɔː"
+  },
+  {
+    "name": "triage",
+    "trans": [
+      "分类研判",
+      "分级处理"
+    ],
+    "usphone": "triˈɑːʒ",
+    "ukphone": "ˈtriːɑːʒ"
+  },
+  {
+    "name": "malicious package",
+    "trans": [
+      "恶意软件包"
+    ],
+    "usphone": "məˈlɪʃəs ˈpækɪdʒ",
+    "ukphone": "məˈlɪʃəs ˈpækɪdʒ"
+  },
+  {
+    "name": "typosquatting",
+    "trans": [
+      "仿冒拼写抢注"
+    ],
+    "usphone": "ˈtaɪpoʊˌskwɑːtɪŋ",
+    "ukphone": "ˈtaɪpəʊˌskwɒtɪŋ"
+  },
+  {
+    "name": "base image",
+    "trans": [
+      "基础镜像"
+    ],
+    "usphone": "beɪs ˈɪmɪdʒ",
+    "ukphone": "beɪs ˈɪmɪdʒ"
+  },
+  {
+    "name": "runtime protection",
+    "trans": [
+      "运行时防护"
+    ],
+    "usphone": "ˈrʌntaɪm prəˈtɛkʃən",
+    "ukphone": "ˈrʌntaɪm prəˈtɛkʃən"
+  },
+  {
+    "name": "misconfiguration",
+    "trans": [
+      "错误配置"
+    ],
+    "usphone": "ˌmɪskənˌfɪɡjəˈreɪʃən",
+    "ukphone": "ˌmɪskənˌfɪɡəˈreɪʃən"
+  },
+  {
+    "name": "root cause analysis",
+    "trans": [
+      "根本原因分析"
+    ],
+    "usphone": "ruːt kɔːz əˈnæləsɪs",
+    "ukphone": "ruːt kɔːz əˈnæləsɪs"
+  },
+  {
+    "name": "security advisory",
+    "trans": [
+      "安全公告"
+    ],
+    "usphone": "sɪˈkjʊrəti ədˈvaɪzəri",
+    "ukphone": "sɪˈkjʊərəti ədˈvaɪzəri"
+  },
+  {
+    "name": "circuit breaker",
+    "trans": [
+      "熔断器",
+      "断路保护机制"
+    ],
+    "usphone": "ˈsɜːrkət ˌbreɪkər",
+    "ukphone": "ˈsɜːkɪt ˌbreɪkə"
+  },
+  {
+    "name": "bulkhead",
+    "trans": [
+      "舱壁隔离",
+      "资源隔离模式"
+    ],
+    "usphone": "ˈbʌlkhɛd",
+    "ukphone": "ˈbʌlkhɛd"
+  },
+  {
+    "name": "backpressure",
+    "trans": [
+      "背压",
+      "反向压力控制"
+    ],
+    "usphone": "ˈbækˌprɛʃər",
+    "ukphone": "ˈbækˌprɛʃə"
+  },
+  {
+    "name": "idempotency",
+    "trans": [
+      "幂等性"
+    ],
+    "usphone": "ˌaɪdəmˈpoʊtənsi",
+    "ukphone": "ˌaɪdəmˈpəʊtənsi"
+  },
+  {
+    "name": "eventual consistency",
+    "trans": [
+      "最终一致性"
+    ],
+    "usphone": "ɪˈvɛntʃuəl kənˈsɪstənsi",
+    "ukphone": "ɪˈvɛntʃuəl kənˈsɪstənsi"
+  },
+  {
+    "name": "strong consistency",
+    "trans": [
+      "强一致性"
+    ],
+    "usphone": "ˈstrɔːŋ kənˈsɪstənsi",
+    "ukphone": "ˈstrɒŋ kənˈsɪstənsi"
+  },
+  {
+    "name": "consensus algorithm",
+    "trans": [
+      "共识算法"
+    ],
+    "usphone": "kənˈsɛnsəs ˈælɡəˌrɪðəm",
+    "ukphone": "kənˈsɛnsəs ˈælɡəˌrɪðəm"
+  },
+  {
+    "name": "split brain",
+    "trans": [
+      "脑裂"
+    ],
+    "usphone": "ˌsplɪt ˈbreɪn",
+    "ukphone": "ˌsplɪt ˈbreɪn"
+  },
+  {
+    "name": "quorum",
+    "trans": [
+      "法定票数",
+      "仲裁多数派"
+    ],
+    "usphone": "ˈkwɔːrəm",
+    "ukphone": "ˈkwɔːrəm"
+  },
+  {
+    "name": "distributed lock",
+    "trans": [
+      "分布式锁"
+    ],
+    "usphone": "dɪˈstrɪbjətəd ˈlɑːk",
+    "ukphone": "dɪˈstrɪbjuːtɪd ˈlɒk"
+  },
+  {
+    "name": "leader election",
+    "trans": [
+      "领导者选举",
+      "主节点选举"
+    ],
+    "usphone": "ˈliːdər ɪˈlɛkʃən",
+    "ukphone": "ˈliːdər ɪˈlɛkʃən"
+  },
+  {
+    "name": "failover",
+    "trans": [
+      "故障转移"
+    ],
+    "usphone": "ˈfeɪlˌoʊvər",
+    "ukphone": "ˈfeɪlˌəʊvə"
+  },
+  {
+    "name": "failback",
+    "trans": [
+      "故障回切"
+    ],
+    "usphone": "ˈfeɪlˌbæk",
+    "ukphone": "ˈfeɪlˌbæk"
+  },
+  {
+    "name": "redundancy",
+    "trans": [
+      "冗余"
+    ],
+    "usphone": "rɪˈdʌndənsi",
+    "ukphone": "rɪˈdʌndənsi"
+  },
+  {
+    "name": "replication lag",
+    "trans": [
+      "复制延迟"
+    ],
+    "usphone": "ˌrɛpləˈkeɪʃən ˈlæɡ",
+    "ukphone": "ˌrɛplɪˈkeɪʃən ˈlæɡ"
+  },
+  {
+    "name": "sharding",
+    "trans": [
+      "分片"
+    ],
+    "usphone": "ˈʃɑːrdɪŋ",
+    "ukphone": "ˈʃɑːdɪŋ"
+  },
+  {
+    "name": "consistent hashing",
+    "trans": [
+      "一致性哈希"
+    ],
+    "usphone": "kənˈsɪstənt ˈhæʃɪŋ",
+    "ukphone": "kənˈsɪstənt ˈhæʃɪŋ"
+  },
+  {
+    "name": "network partition",
+    "trans": [
+      "网络分区"
+    ],
+    "usphone": "ˈnɛtwɜːrk pɑːrˈtɪʃən",
+    "ukphone": "ˈnɛtwɜːk pɑːˈtɪʃən"
+  },
+  {
+    "name": "fault tolerance",
+    "trans": [
+      "容错能力"
+    ],
+    "usphone": "ˈfɔːlt ˌtɑːlərəns",
+    "ukphone": "ˈfɔːlt ˌtɒlərəns"
+  },
+  {
+    "name": "high availability",
+    "trans": [
+      "高可用性"
+    ],
+    "usphone": "ˈhaɪ əˌveɪləˈbɪləti",
+    "ukphone": "ˈhaɪ əˌveɪləˈbɪlɪti"
+  },
+  {
+    "name": "graceful degradation",
+    "trans": [
+      "优雅降级"
+    ],
+    "usphone": "ˈɡreɪsfəl ˌdɛɡrəˈdeɪʃən",
+    "ukphone": "ˈɡreɪsfəl ˌdɛɡrəˈdeɪʃən"
+  },
+  {
+    "name": "load shedding",
+    "trans": [
+      "负载削减",
+      "过载丢弃"
+    ],
+    "usphone": "ˈloʊd ˌʃɛdɪŋ",
+    "ukphone": "ˈləʊd ˌʃɛdɪŋ"
+  },
+  {
+    "name": "throttling",
+    "trans": [
+      "节流",
+      "流量限制"
+    ],
+    "usphone": "ˈθrɑːtəlɪŋ",
+    "ukphone": "ˈθrɒtəlɪŋ"
+  },
+  {
+    "name": "exponential backoff",
+    "trans": [
+      "指数退避"
+    ],
+    "usphone": "ˌɛkspəˈnɛnʃəl ˈbækˌɔːf",
+    "ukphone": "ˌɛkspəˈnɛnʃəl ˈbækˌɒf"
+  },
+  {
+    "name": "jitter",
+    "trans": [
+      "随机抖动"
+    ],
+    "usphone": "ˈdʒɪtər",
+    "ukphone": "ˈdʒɪtə"
+  },
+  {
+    "name": "retry storm",
+    "trans": [
+      "重试风暴"
+    ],
+    "usphone": "ˈriːtraɪ ˌstɔːrm",
+    "ukphone": "ˈriːtraɪ ˌstɔːm"
+  },
+  {
+    "name": "cascading failure",
+    "trans": [
+      "级联故障",
+      "雪崩效应"
+    ],
+    "usphone": "kæˈskeɪdɪŋ ˈfeɪljər",
+    "ukphone": "kæˈskeɪdɪŋ ˈfeɪljə"
+  },
+  {
+    "name": "thundering herd",
+    "trans": [
+      "惊群效应"
+    ],
+    "usphone": "ˈθʌndərɪŋ ˈhɜːrd",
+    "ukphone": "ˈθʌndərɪŋ ˈhɜːd"
+  },
+  {
+    "name": "single point of failure",
+    "trans": [
+      "单点故障"
+    ],
+    "usphone": "ˈsɪŋɡəl ˈpɔɪnt əv ˈfeɪljər",
+    "ukphone": "ˈsɪŋɡəl ˈpɔɪnt əv ˈfeɪljə"
+  },
+  {
+    "name": "health check",
+    "trans": [
+      "健康检查"
+    ],
+    "usphone": "ˈhɛlθ ˌtʃɛk",
+    "ukphone": "ˈhɛlθ ˌtʃɛk"
+  },
+  {
+    "name": "heartbeat",
+    "trans": [
+      "心跳检测"
+    ],
+    "usphone": "ˈhɑːrtˌbiːt",
+    "ukphone": "ˈhɑːtˌbiːt"
+  },
+  {
+    "name": "service discovery",
+    "trans": [
+      "服务发现"
+    ],
+    "usphone": "ˈsɜːrvəs dɪˈskʌvəri",
+    "ukphone": "ˈsɜːvɪs dɪˈskʌvəri"
+  },
+  {
+    "name": "two-phase commit",
+    "trans": [
+      "两阶段提交"
+    ],
+    "usphone": "ˌtuː ˌfeɪz kəˈmɪt",
+    "ukphone": "ˌtuː ˌfeɪz kəˈmɪt"
+  },
+  {
+    "name": "saga pattern",
+    "trans": [
+      "Saga 模式",
+      "长事务补偿模式"
+    ],
+    "usphone": "ˈsɑːɡə ˌpætərn",
+    "ukphone": "ˈsɑːɡə ˌpætən"
+  },
+  {
+    "name": "compensating transaction",
+    "trans": [
+      "补偿事务"
+    ],
+    "usphone": "ˈkɑːmpənˌseɪtɪŋ trænˈzækʃən",
+    "ukphone": "ˈkɒmpənˌseɪtɪŋ trænˈzækʃən"
+  },
+  {
+    "name": "dead letter queue",
+    "trans": [
+      "死信队列"
+    ],
+    "usphone": "ˌdɛd ˈlɛtər ˌkjuː",
+    "ukphone": "ˌdɛd ˈlɛtə ˌkjuː"
+  },
+  {
+    "name": "exactly-once delivery",
+    "trans": [
+      "精确一次投递"
+    ],
+    "usphone": "ɪɡˈzæktli ˌwʌns dɪˈlɪvəri",
+    "ukphone": "ɪɡˈzæktli ˌwʌns dɪˈlɪvəri"
+  },
+  {
+    "name": "vector clock",
+    "trans": [
+      "向量时钟"
+    ],
+    "usphone": "ˈvɛktər ˌklɑːk",
+    "ukphone": "ˈvɛktə ˌklɒk"
+  },
+  {
+    "name": "fencing token",
+    "trans": [
+      "防护令牌",
+      "栅栏令牌"
+    ],
+    "usphone": "ˈfɛnsɪŋ ˌtoʊkən",
+    "ukphone": "ˈfɛnsɪŋ ˌtəʊkən"
+  },
+  {
+    "name": "domain-driven design",
+    "trans": [
+      "领域驱动设计"
+    ],
+    "usphone": "doʊˈmeɪn ˈdrɪvən dɪˈzaɪn",
+    "ukphone": "dəˈmeɪn ˈdrɪvən dɪˈzaɪn"
+  },
+  {
+    "name": "bounded context",
+    "trans": [
+      "限界上下文"
+    ],
+    "usphone": "ˈbaʊndɪd ˈkɑːntɛkst",
+    "ukphone": "ˈbaʊndɪd ˈkɒntɛkst"
+  },
+  {
+    "name": "ubiquitous language",
+    "trans": [
+      "通用语言",
+      "统一语言"
+    ],
+    "usphone": "juːˈbɪkwɪtəs ˈlæŋɡwɪdʒ",
+    "ukphone": "juːˈbɪkwɪtəs ˈlæŋɡwɪdʒ"
+  },
+  {
+    "name": "aggregate root",
+    "trans": [
+      "聚合根"
+    ],
+    "usphone": "ˈæɡrɪɡət ruːt",
+    "ukphone": "ˈæɡrɪɡət ruːt"
+  },
+  {
+    "name": "value object",
+    "trans": [
+      "值对象"
+    ],
+    "usphone": "ˈvæljuː ˈɑːbdʒɛkt",
+    "ukphone": "ˈvæljuː ˈɒbdʒɛkt"
+  },
+  {
+    "name": "domain entity",
+    "trans": [
+      "领域实体"
+    ],
+    "usphone": "doʊˈmeɪn ˈɛntəti",
+    "ukphone": "dəˈmeɪn ˈɛntəti"
+  },
+  {
+    "name": "domain event",
+    "trans": [
+      "领域事件"
+    ],
+    "usphone": "doʊˈmeɪn ɪˈvɛnt",
+    "ukphone": "dəˈmeɪn ɪˈvɛnt"
+  },
+  {
+    "name": "domain model",
+    "trans": [
+      "领域模型"
+    ],
+    "usphone": "doʊˈmeɪn ˈmɑːdəl",
+    "ukphone": "dəˈmeɪn ˈmɒdəl"
+  },
+  {
+    "name": "subdomain",
+    "trans": [
+      "子域"
+    ],
+    "usphone": "ˈsʌbdoʊˌmeɪn",
+    "ukphone": "ˈsʌbdəˌmeɪn"
+  },
+  {
+    "name": "context map",
+    "trans": [
+      "上下文映射图"
+    ],
+    "usphone": "ˈkɑːntɛkst mæp",
+    "ukphone": "ˈkɒntɛkst mæp"
+  },
+  {
+    "name": "anti-corruption layer",
+    "trans": [
+      "防腐层"
+    ],
+    "usphone": "ˌæntaɪ kəˈrʌpʃən ˈleɪər",
+    "ukphone": "ˌænti kəˈrʌpʃən ˈleɪə"
+  },
+  {
+    "name": "repository pattern",
+    "trans": [
+      "仓储模式"
+    ],
+    "usphone": "rɪˈpɑːzəˌtɔːri ˈpætərn",
+    "ukphone": "rɪˈpɒzɪtəri ˈpætən"
+  },
+  {
+    "name": "event storming",
+    "trans": [
+      "事件风暴"
+    ],
+    "usphone": "ɪˈvɛnt ˈstɔːrmɪŋ",
+    "ukphone": "ɪˈvɛnt ˈstɔːmɪŋ"
+  },
+  {
+    "name": "event-driven architecture",
+    "trans": [
+      "事件驱动架构"
+    ],
+    "usphone": "ɪˈvɛnt ˈdrɪvən ˈɑːrkəˌtɛktʃər",
+    "ukphone": "ɪˈvɛnt ˈdrɪvən ˈɑːkɪtɛktʃə"
+  },
+  {
+    "name": "event sourcing",
+    "trans": [
+      "事件溯源"
+    ],
+    "usphone": "ɪˈvɛnt ˈsɔːrsɪŋ",
+    "ukphone": "ɪˈvɛnt ˈsɔːsɪŋ"
+  },
+  {
+    "name": "event store",
+    "trans": [
+      "事件存储库"
+    ],
+    "usphone": "ɪˈvɛnt stɔːr",
+    "ukphone": "ɪˈvɛnt stɔː"
+  },
+  {
+    "name": "command query separation",
+    "trans": [
+      "命令查询分离"
+    ],
+    "usphone": "kəˈmænd ˈkwɪri ˌsɛpəˈreɪʃən",
+    "ukphone": "kəˈmɑːnd ˈkwɪəri ˌsɛpəˈreɪʃən"
+  },
+  {
+    "name": "CQRS",
+    "trans": [
+      "命令查询职责分离"
+    ],
+    "usphone": "ˌsiː kjuː ɑːr ˈɛs",
+    "ukphone": "ˌsiː kjuː ɑːr ˈɛs"
+  },
+  {
+    "name": "read model",
+    "trans": [
+      "读模型"
+    ],
+    "usphone": "riːd ˈmɑːdəl",
+    "ukphone": "riːd ˈmɒdəl"
+  },
+  {
+    "name": "materialized view",
+    "trans": [
+      "物化视图"
+    ],
+    "usphone": "məˈtɪriəˌlaɪzd vjuː",
+    "ukphone": "məˈtɪəriəlaɪzd vjuː"
+  },
+  {
+    "name": "orchestration",
+    "trans": [
+      "编排",
+      "集中式协调"
+    ],
+    "usphone": "ˌɔːrkɪˈstreɪʃən",
+    "ukphone": "ˌɔːkɪˈstreɪʃən"
+  },
+  {
+    "name": "choreography",
+    "trans": [
+      "协同编舞",
+      "去中心化协作"
+    ],
+    "usphone": "ˌkɔːriˈɑːɡrəfi",
+    "ukphone": "ˌkɒriˈɒɡrəfi"
+  },
+  {
+    "name": "outbox pattern",
+    "trans": [
+      "发件箱模式"
+    ],
+    "usphone": "ˈaʊtˌbɑːks ˈpætərn",
+    "ukphone": "ˈaʊtbɒks ˈpætən"
+  },
+  {
+    "name": "change data capture",
+    "trans": [
+      "变更数据捕获"
+    ],
+    "usphone": "tʃeɪndʒ ˈdeɪtə ˈkæptʃər",
+    "ukphone": "tʃeɪndʒ ˈdeɪtə ˈkæptʃə"
+  },
+  {
+    "name": "message broker",
+    "trans": [
+      "消息代理",
+      "消息中间件"
+    ],
+    "usphone": "ˈmɛsɪdʒ ˈbroʊkər",
+    "ukphone": "ˈmɛsɪdʒ ˈbrəʊkə"
+  },
+  {
+    "name": "message queue",
+    "trans": [
+      "消息队列"
+    ],
+    "usphone": "ˈmɛsɪdʒ kjuː",
+    "ukphone": "ˈmɛsɪdʒ kjuː"
+  },
+  {
+    "name": "dead-letter queue",
+    "trans": [
+      "死信队列"
+    ],
+    "usphone": "ˌdɛd ˈlɛtər kjuː",
+    "ukphone": "ˌdɛd ˈlɛtə kjuː"
+  },
+  {
+    "name": "publish-subscribe",
+    "trans": [
+      "发布订阅"
+    ],
+    "usphone": "ˈpʌblɪʃ səbˈskraɪb",
+    "ukphone": "ˈpʌblɪʃ səbˈskraɪb"
+  },
+  {
+    "name": "event bus",
+    "trans": [
+      "事件总线"
+    ],
+    "usphone": "ɪˈvɛnt bʌs",
+    "ukphone": "ɪˈvɛnt bʌs"
+  },
+  {
+    "name": "event stream",
+    "trans": [
+      "事件流"
+    ],
+    "usphone": "ɪˈvɛnt striːm",
+    "ukphone": "ɪˈvɛnt striːm"
+  },
+  {
+    "name": "consumer group",
+    "trans": [
+      "消费者组"
+    ],
+    "usphone": "kənˈsuːmər ɡruːp",
+    "ukphone": "kənˈsjuːmə ɡruːp"
+  },
+  {
+    "name": "partition key",
+    "trans": [
+      "分区键"
+    ],
+    "usphone": "pɑːrˈtɪʃən kiː",
+    "ukphone": "pɑːˈtɪʃən kiː"
+  },
+  {
+    "name": "idempotent consumer",
+    "trans": [
+      "幂等消费者"
+    ],
+    "usphone": "ˌaɪdəmˈpoʊtənt kənˈsuːmər",
+    "ukphone": "ˌaɪdəmˈpəʊtənt kənˈsjuːmə"
+  },
+  {
+    "name": "at-least-once delivery",
+    "trans": [
+      "至少一次投递"
+    ],
+    "usphone": "ət ˈliːst wʌns dɪˈlɪvəri",
+    "ukphone": "ət ˈliːst wʌns dɪˈlɪvəri"
+  },
+  {
+    "name": "schema registry",
+    "trans": [
+      "模式注册表"
+    ],
+    "usphone": "ˈskiːmə ˈrɛdʒɪstri",
+    "ukphone": "ˈskiːmə ˈrɛdʒɪstri"
+  },
+  {
+    "name": "hexagonal architecture",
+    "trans": [
+      "六边形架构"
+    ],
+    "usphone": "hɛkˈsæɡənəl ˈɑːrkəˌtɛktʃər",
+    "ukphone": "hɛkˈsæɡənəl ˈɑːkɪtɛktʃə"
+  },
+  {
+    "name": "dependency injection",
+    "trans": [
+      "依赖注入"
+    ],
+    "usphone": "dɪˈpɛndənsi ɪnˈdʒɛkʃən",
+    "ukphone": "dɪˈpɛndənsi ɪnˈdʒɛkʃən"
+  },
+  {
+    "name": "inversion of control",
+    "trans": [
+      "控制反转"
+    ],
+    "usphone": "ɪnˈvɜːrʒən əv kənˈtroʊl",
+    "ukphone": "ɪnˈvɜːʃən əv kənˈtrəʊl"
+  },
+  {
+    "name": "single responsibility",
+    "trans": [
+      "单一职责"
+    ],
+    "usphone": "ˈsɪŋɡəl rɪˌspɑːnsəˈbɪləti",
+    "ukphone": "ˈsɪŋɡəl rɪˌspɒnsəˈbɪləti"
+  },
+  {
+    "name": "open-closed principle",
+    "trans": [
+      "开闭原则"
+    ],
+    "usphone": "ˌoʊpən ˈkloʊzd ˈprɪnsəpəl",
+    "ukphone": "ˌəʊpən ˈkləʊzd ˈprɪnsəpəl"
+  },
+  {
+    "name": "Liskov substitution",
+    "trans": [
+      "里氏替换"
+    ],
+    "usphone": "ˈlɪskɔːv ˌsʌbstɪˈtuːʃən",
+    "ukphone": "ˈlɪskɒv ˌsʌbstɪˈtjuːʃən"
+  },
+  {
+    "name": "interface segregation",
+    "trans": [
+      "接口隔离"
+    ],
+    "usphone": "ˈɪntərfeɪs ˌsɛɡrɪˈɡeɪʃən",
+    "ukphone": "ˈɪntəfeɪs ˌsɛɡrɪˈɡeɪʃən"
+  },
+  {
+    "name": "dependency inversion",
+    "trans": [
+      "依赖倒置"
+    ],
+    "usphone": "dɪˈpɛndənsi ɪnˈvɜːrʒən",
+    "ukphone": "dɪˈpɛndənsi ɪnˈvɜːʃən"
+  },
+  {
+    "name": "separation of concerns",
+    "trans": [
+      "关注点分离"
+    ],
+    "usphone": "ˌsɛpəˈreɪʃən əv kənˈsɜːrnz",
+    "ukphone": "ˌsɛpəˈreɪʃən əv kənˈsɜːnz"
+  },
+  {
+    "name": "loose coupling",
+    "trans": [
+      "松耦合"
+    ],
+    "usphone": "ˌluːs ˈkʌplɪŋ",
+    "ukphone": "ˌluːs ˈkʌplɪŋ"
+  },
+  {
+    "name": "high cohesion",
+    "trans": [
+      "高内聚"
+    ],
+    "usphone": "ˌhaɪ koʊˈhiːʒən",
+    "ukphone": "ˌhaɪ kəʊˈhiːʒən"
+  },
+  {
+    "name": "encapsulation",
+    "trans": [
+      "封装"
+    ],
+    "usphone": "ɪnˌkæpsəˈleɪʃən",
+    "ukphone": "ɪnˌkæpsjʊˈleɪʃən"
+  },
+  {
+    "name": "abstraction",
+    "trans": [
+      "系统抽象",
+      "抽象层"
+    ],
+    "usphone": "æbˈstrækʃən",
+    "ukphone": "æbˈstrækʃən"
+  },
+  {
+    "name": "polymorphism",
+    "trans": [
+      "编程多态性",
+      "多态"
+    ],
+    "usphone": "ˌpɑːliˈmɔːrfɪzəm",
+    "ukphone": "ˌpɒliˈmɔːfɪzəm"
+  },
+  {
+    "name": "inheritance",
+    "trans": [
+      "类继承",
+      "面向对象继承"
+    ],
+    "usphone": "ɪnˈhɛrɪtəns",
+    "ukphone": "ɪnˈhɛrɪtəns"
+  },
+  {
+    "name": "composition over inheritance",
+    "trans": [
+      "组合优于继承"
+    ],
+    "usphone": "ˌkɑːmpəˈzɪʃən ˈoʊvər ɪnˈhɛrɪtəns",
+    "ukphone": "ˌkɒmpəˈzɪʃən ˈəʊvər ɪnˈhɛrɪtəns"
+  },
+  {
+    "name": "law of Demeter",
+    "trans": [
+      "迪米特法则",
+      "最少知识原则"
+    ],
+    "usphone": "ˈlɔː əv dɪˈmiːtər",
+    "ukphone": "ˈlɔːr əv dɪˈmiːtə"
+  },
+  {
+    "name": "factory pattern",
+    "trans": [
+      "工厂模式"
+    ],
+    "usphone": "ˈfæktəri ˈpætərn",
+    "ukphone": "ˈfæktəri ˈpætən"
+  },
+  {
+    "name": "abstract factory",
+    "trans": [
+      "抽象工厂"
+    ],
+    "usphone": "ˈæbstrækt ˈfæktəri",
+    "ukphone": "ˈæbstrækt ˈfæktəri"
+  },
+  {
+    "name": "builder pattern",
+    "trans": [
+      "建造者模式"
+    ],
+    "usphone": "ˈbɪldər ˈpætərn",
+    "ukphone": "ˈbɪldə ˈpætən"
+  },
+  {
+    "name": "singleton",
+    "trans": [
+      "单例"
+    ],
+    "usphone": "ˈsɪŋɡəltən",
+    "ukphone": "ˈsɪŋɡəltən"
+  },
+  {
+    "name": "prototype pattern",
+    "trans": [
+      "原型模式"
+    ],
+    "usphone": "ˈproʊtətaɪp ˈpætərn",
+    "ukphone": "ˈprəʊtətaɪp ˈpætən"
+  },
+  {
+    "name": "strategy pattern",
+    "trans": [
+      "策略模式"
+    ],
+    "usphone": "ˈstrætədʒi ˈpætərn",
+    "ukphone": "ˈstrætədʒi ˈpætən"
+  },
+  {
+    "name": "observer pattern",
+    "trans": [
+      "观察者模式"
+    ],
+    "usphone": "əbˈzɜːrvər ˈpætərn",
+    "ukphone": "əbˈzɜːvə ˈpætən"
+  },
+  {
+    "name": "adapter pattern",
+    "trans": [
+      "适配器模式"
+    ],
+    "usphone": "əˈdæptər ˈpætərn",
+    "ukphone": "əˈdæptə ˈpætən"
+  },
+  {
+    "name": "facade",
+    "trans": [
+      "外观模式",
+      "门面接口"
+    ],
+    "usphone": "fəˈsɑːd",
+    "ukphone": "fəˈsɑːd"
+  },
+  {
+    "name": "decorator",
+    "trans": [
+      "装饰器",
+      "装饰者模式"
+    ],
+    "usphone": "ˈdɛkəreɪtər",
+    "ukphone": "ˈdɛkəreɪtə"
+  },
+  {
+    "name": "proxy pattern",
+    "trans": [
+      "代理模式"
+    ],
+    "usphone": "ˈprɑːksi ˈpætərn",
+    "ukphone": "ˈprɒksi ˈpætən"
+  },
+  {
+    "name": "command pattern",
+    "trans": [
+      "命令模式"
+    ],
+    "usphone": "kəˈmænd ˈpætərn",
+    "ukphone": "kəˈmɑːnd ˈpætən"
+  },
+  {
+    "name": "iterator",
+    "trans": [
+      "迭代器"
+    ],
+    "usphone": "ˈɪtəreɪtər",
+    "ukphone": "ˈɪtəreɪtə"
+  },
+  {
+    "name": "mediator",
+    "trans": [
+      "中介者模式"
+    ],
+    "usphone": "ˈmiːdieɪtər",
+    "ukphone": "ˈmiːdieɪtə"
+  },
+  {
+    "name": "state machine",
+    "trans": [
+      "状态机"
+    ],
+    "usphone": "ˈsteɪt məˌʃiːn",
+    "ukphone": "ˈsteɪt məˌʃiːn"
+  },
+  {
+    "name": "template method",
+    "trans": [
+      "模板方法"
+    ],
+    "usphone": "ˈtɛmplət ˈmɛθəd",
+    "ukphone": "ˈtɛmpleɪt ˈmɛθəd"
+  },
+  {
+    "name": "chain of responsibility",
+    "trans": [
+      "责任链模式"
+    ],
+    "usphone": "ˈtʃeɪn əv rɪˌspɑːnsəˈbɪləti",
+    "ukphone": "ˈtʃeɪn əv rɪˌspɒnsəˈbɪləti"
+  },
+  {
+    "name": "middleware",
+    "trans": [
+      "中间件"
+    ],
+    "usphone": "ˈmɪdəlwɛr",
+    "ukphone": "ˈmɪdəlweə"
+  },
+  {
+    "name": "anti-pattern",
+    "trans": [
+      "反模式"
+    ],
+    "usphone": "ˈæntaɪˌpætərn",
+    "ukphone": "ˈæntiˌpætən"
+  },
+  {
+    "name": "refactoring",
+    "trans": [
+      "代码重构"
+    ],
+    "usphone": "ˌriːˈfæktərɪŋ",
+    "ukphone": "ˌriːˈfæktərɪŋ"
+  },
+  {
+    "name": "technical debt",
+    "trans": [
+      "技术债务"
+    ],
+    "usphone": "ˈtɛknɪkəl dɛt",
+    "ukphone": "ˈtɛknɪkəl dɛt"
+  },
+  {
+    "name": "immutability",
+    "trans": [
+      "不可变性"
+    ],
+    "usphone": "ɪˌmjuːtəˈbɪləti",
+    "ukphone": "ɪˌmjuːtəˈbɪləti"
+  },
+  {
+    "name": "thread safety",
+    "trans": [
+      "线程安全"
+    ],
+    "usphone": "θrɛd ˈseɪfti",
+    "ukphone": "θrɛd ˈseɪfti"
+  },
+  {
+    "name": "deadlock",
+    "trans": [
+      "死锁"
+    ],
+    "usphone": "ˈdɛdlɑːk",
+    "ukphone": "ˈdɛdlɒk"
+  },
+  {
+    "name": "livelock",
+    "trans": [
+      "活锁"
+    ],
+    "usphone": "ˈlaɪvlɑːk",
+    "ukphone": "ˈlaɪvlɒk"
+  },
+  {
+    "name": "optimistic locking",
+    "trans": [
+      "乐观锁"
+    ],
+    "usphone": "ˌɑːptɪˈmɪstɪk ˈlɑːkɪŋ",
+    "ukphone": "ˌɒptɪˈmɪstɪk ˈlɒkɪŋ"
+  },
+  {
+    "name": "pessimistic locking",
+    "trans": [
+      "悲观锁"
+    ],
+    "usphone": "ˌpɛsəˈmɪstɪk ˈlɑːkɪŋ",
+    "ukphone": "ˌpɛsɪˈmɪstɪk ˈlɒkɪŋ"
+  },
+  {
+    "name": "mutex",
+    "trans": [
+      "互斥锁"
+    ],
+    "usphone": "ˈmjuːtɛks",
+    "ukphone": "ˈmjuːtɛks"
+  },
+  {
+    "name": "semaphore",
+    "trans": [
+      "信号量"
+    ],
+    "usphone": "ˈsɛməfɔːr",
+    "ukphone": "ˈsɛməfɔː"
+  },
+  {
+    "name": "critical section",
+    "trans": [
+      "临界区"
+    ],
+    "usphone": "ˈkrɪtɪkəl ˈsɛkʃən",
+    "ukphone": "ˈkrɪtɪkəl ˈsɛkʃən"
+  },
+  {
+    "name": "atomic operation",
+    "trans": [
+      "原子操作"
+    ],
+    "usphone": "əˈtɑːmɪk ˌɑːpəˈreɪʃən",
+    "ukphone": "əˈtɒmɪk ˌɒpəˈreɪʃən"
+  },
+  {
+    "name": "thread pool",
+    "trans": [
+      "线程池"
+    ],
+    "usphone": "θrɛd puːl",
+    "ukphone": "θrɛd puːl"
+  },
+  {
+    "name": "context switching",
+    "trans": [
+      "上下文切换"
+    ],
+    "usphone": "ˈkɑːntɛkst ˈswɪtʃɪŋ",
+    "ukphone": "ˈkɒntɛkst ˈswɪtʃɪŋ"
+  },
+  {
+    "name": "starvation",
+    "trans": [
+      "线程饥饿",
+      "资源饥饿"
+    ],
+    "usphone": "stɑːrˈveɪʃən",
+    "ukphone": "stɑːˈveɪʃən"
+  },
+  {
+    "name": "lock contention",
+    "trans": [
+      "锁竞争"
+    ],
+    "usphone": "lɑːk kənˈtɛnʃən",
+    "ukphone": "lɒk kənˈtɛnʃən"
+  },
+  {
+    "name": "asynchronous",
+    "trans": [
+      "异步的"
+    ],
+    "usphone": "eɪˈsɪŋkrənəs",
+    "ukphone": "eɪˈsɪŋkrənəs"
+  },
+  {
+    "name": "code smell",
+    "trans": [
+      "代码异味"
+    ],
+    "usphone": "koʊd smɛl",
+    "ukphone": "kəʊd smɛl"
+  },
+  {
+    "name": "legacy code",
+    "trans": [
+      "遗留代码"
+    ],
+    "usphone": "ˈlɛɡəsi koʊd",
+    "ukphone": "ˈlɛɡəsi kəʊd"
+  },
+  {
+    "name": "dead code",
+    "trans": [
+      "死代码",
+      "无用代码"
+    ],
+    "usphone": "dɛd koʊd",
+    "ukphone": "dɛd kəʊd"
+  },
+  {
+    "name": "maintainability",
+    "trans": [
+      "可维护性"
+    ],
+    "usphone": "meɪnˌteɪnəˈbɪləti",
+    "ukphone": "meɪnˌteɪnəˈbɪləti"
+  },
+  {
+    "name": "scalability",
+    "trans": [
+      "可扩展性"
+    ],
+    "usphone": "ˌskeɪləˈbɪləti",
+    "ukphone": "ˌskeɪləˈbɪləti"
+  },
+  {
+    "name": "extensibility",
+    "trans": [
+      "可扩充性"
+    ],
+    "usphone": "ɪkˌstɛnsəˈbɪləti",
+    "ukphone": "ɪkˌstɛnsəˈbɪləti"
+  },
+  {
+    "name": "observability",
+    "trans": [
+      "可观测性"
+    ],
+    "usphone": "əbˌzɜːrvəˈbɪləti",
+    "ukphone": "əbˌzɜːvəˈbɪləti"
+  },
+  {
+    "name": "resilience",
+    "trans": [
+      "系统韧性",
+      "弹性恢复能力"
+    ],
+    "usphone": "rɪˈzɪljəns",
+    "ukphone": "rɪˈzɪliəns"
+  },
+  {
+    "name": "single responsibility principle",
+    "trans": [
+      "单一职责原则"
+    ],
+    "usphone": "ˈsɪŋɡəl rɪˌspɑːnsəˈbɪləti ˈprɪnsəpəl",
+    "ukphone": "ˈsɪŋɡəl rɪˌspɒnsəˈbɪləti ˈprɪnsəpəl"
+  }
+]

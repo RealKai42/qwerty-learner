@@ -1,0 +1,1844 @@
+[
+  {
+    "name": "std::runtime_error",
+    "trans": [
+      "运行时错误异常类，携带说明信息"
+    ]
+  },
+  {
+    "name": "std::invalid_argument",
+    "trans": [
+      "参数无效时抛出的逻辑错误异常"
+    ]
+  },
+  {
+    "name": "std::out_of_range",
+    "trans": [
+      "访问越界时抛出的异常类型"
+    ]
+  },
+  {
+    "name": "std::logic_error",
+    "trans": [
+      "程序逻辑错误的异常基类"
+    ]
+  },
+  {
+    "name": "std::system_error",
+    "trans": [
+      "封装系统错误码的运行时异常"
+    ]
+  },
+  {
+    "name": "std::error_code",
+    "trans": [
+      "轻量错误码对象，可不抛异常报错"
+    ]
+  },
+  {
+    "name": "std::bad_alloc",
+    "trans": [
+      "内存分配失败时抛出的异常"
+    ]
+  },
+  {
+    "name": "std::exception_ptr",
+    "trans": [
+      "可跨线程传递的异常智能指针"
+    ]
+  },
+  {
+    "name": "std::current_exception()",
+    "trans": [
+      "捕获当前正在处理的异常指针"
+    ]
+  },
+  {
+    "name": "std::rethrow_exception(ep)",
+    "trans": [
+      "重新抛出异常指针所指的异常"
+    ]
+  },
+  {
+    "name": "std::make_exception_ptr(e)",
+    "trans": [
+      "由异常对象直接构造异常指针"
+    ]
+  },
+  {
+    "name": "std::throw_with_nested(e)",
+    "trans": [
+      "抛出新异常，并嵌套保存当前异常"
+    ]
+  },
+  {
+    "name": "std::uncaught_exceptions()",
+    "trans": [
+      "返回当前尚未捕获的异常数量"
+    ]
+  },
+  {
+    "name": "noexcept",
+    "trans": [
+      "声明函数不抛异常，利于移动优化"
+    ]
+  },
+  {
+    "name": "static_cast<T>(x)",
+    "trans": [
+      "编译期检查的常规类型转换"
+    ]
+  },
+  {
+    "name": "dynamic_cast<T*>(p)",
+    "trans": [
+      "运行时安全向下转型，失败得空指针"
+    ]
+  },
+  {
+    "name": "reinterpret_cast<T*>(p)",
+    "trans": [
+      "按底层位模式重新解释指针类型"
+    ]
+  },
+  {
+    "name": "const_cast<T&>(x)",
+    "trans": [
+      "添加或移除类型的常量限定"
+    ]
+  },
+  {
+    "name": "std::bit_cast<T>(x)",
+    "trans": [
+      "按位复制转换类型，可用于常量求值"
+    ]
+  },
+  {
+    "name": "std::byte",
+    "trans": [
+      "表示原始内存字节的强类型枚举"
+    ]
+  },
+  {
+    "name": "std::addressof(obj)",
+    "trans": [
+      "取对象真实地址，绕过重载运算符"
+    ]
+  },
+  {
+    "name": "std::launder(p)",
+    "trans": [
+      "获取原位重建对象的有效指针"
+    ]
+  },
+  {
+    "name": "std::construct_at(p, args)",
+    "trans": [
+      "在指定地址原位构造对象"
+    ]
+  },
+  {
+    "name": "std::destroy_at(p)",
+    "trans": [
+      "调用指定地址上对象的析构函数"
+    ]
+  },
+  {
+    "name": "std::to_address(p)",
+    "trans": [
+      "从指针或类指针对象提取裸地址"
+    ]
+  },
+  {
+    "name": "std::back_inserter(c)",
+    "trans": [
+      "生成向容器尾部追加的插入迭代器"
+    ]
+  },
+  {
+    "name": "std::advance(it, n)",
+    "trans": [
+      "将迭代器原地移动指定步数"
+    ]
+  },
+  {
+    "name": "std::distance(first, last)",
+    "trans": [
+      "计算两个迭代器之间的元素个数"
+    ]
+  },
+  {
+    "name": "std::next(it)",
+    "trans": [
+      "返回后移指定步数的迭代器副本"
+    ]
+  },
+  {
+    "name": "std::prev(it)",
+    "trans": [
+      "返回前移指定步数的迭代器副本"
+    ]
+  },
+  {
+    "name": "std::begin(c)",
+    "trans": [
+      "获取容器或数组的起始迭代器"
+    ]
+  },
+  {
+    "name": "std::end(c)",
+    "trans": [
+      "获取容器或数组的尾后迭代器"
+    ]
+  },
+  {
+    "name": "std::size(c)",
+    "trans": [
+      "统一获取容器或数组的元素数量"
+    ]
+  },
+  {
+    "name": "std::empty(c)",
+    "trans": [
+      "统一判断容器或数组是否为空"
+    ]
+  },
+  {
+    "name": "std::data(c)",
+    "trans": [
+      "获取底层连续存储的首元素指针"
+    ]
+  },
+  {
+    "name": "std::unordered_map",
+    "trans": [
+      "哈希映射容器，平均常数时间查找"
+    ]
+  },
+  {
+    "name": "std::unordered_set",
+    "trans": [
+      "哈希集合，存储唯一元素且无序"
+    ]
+  },
+  {
+    "name": "std::map",
+    "trans": [
+      "有序键值映射，按键排序存储"
+    ]
+  },
+  {
+    "name": "std::set",
+    "trans": [
+      "有序集合，元素唯一且自动排序"
+    ]
+  },
+  {
+    "name": "std::multimap",
+    "trans": [
+      "有序映射，允许重复的键"
+    ]
+  },
+  {
+    "name": "std::deque",
+    "trans": [
+      "双端队列，首尾插入删除高效"
+    ]
+  },
+  {
+    "name": "std::priority_queue",
+    "trans": [
+      "优先队列，默认大顶堆适配器"
+    ]
+  },
+  {
+    "name": "std::array",
+    "trans": [
+      "定长数组容器，大小编译期确定"
+    ]
+  },
+  {
+    "name": "std::string_view",
+    "trans": [
+      "只读字符串视图，不拥有数据"
+    ]
+  },
+  {
+    "name": "std::span",
+    "trans": [
+      "连续内存的非拥有视图，C++20 引入"
+    ]
+  },
+  {
+    "name": "std::mdspan",
+    "trans": [
+      "多维数组的非拥有视图，C++23 引入"
+    ]
+  },
+  {
+    "name": "std::bitset",
+    "trans": [
+      "定长位集合，支持按位运算"
+    ]
+  },
+  {
+    "name": "std::flat_map",
+    "trans": [
+      "基于连续存储的有序映射，C++23"
+    ]
+  },
+  {
+    "name": "std::format",
+    "trans": [
+      "类型安全的格式化，返回字符串"
+    ]
+  },
+  {
+    "name": "std::println",
+    "trans": [
+      "格式化输出并换行，C++23 引入"
+    ]
+  },
+  {
+    "name": "std::format_to",
+    "trans": [
+      "将格式化结果写入输出迭代器"
+    ]
+  },
+  {
+    "name": "std::vformat",
+    "trans": [
+      "使用运行期格式串进行格式化"
+    ]
+  },
+  {
+    "name": "std::to_string",
+    "trans": [
+      "将数值转换为字符串"
+    ]
+  },
+  {
+    "name": "std::stoi",
+    "trans": [
+      "将字符串解析为整数，失败抛异常"
+    ]
+  },
+  {
+    "name": "std::stod",
+    "trans": [
+      "将字符串解析为双精度浮点数"
+    ]
+  },
+  {
+    "name": "std::from_chars",
+    "trans": [
+      "无异常、无区域依赖的数值解析"
+    ]
+  },
+  {
+    "name": "std::to_chars",
+    "trans": [
+      "将数值高效写入字符缓冲区"
+    ]
+  },
+  {
+    "name": "emplace_back()",
+    "trans": [
+      "在容器尾部原地构造元素"
+    ]
+  },
+  {
+    "name": "try_emplace()",
+    "trans": [
+      "键不存在时才原地构造值"
+    ]
+  },
+  {
+    "name": "insert_or_assign()",
+    "trans": [
+      "键存在则赋值，否则插入新元素"
+    ]
+  },
+  {
+    "name": "contains()",
+    "trans": [
+      "判断容器或字符串是否包含目标"
+    ]
+  },
+  {
+    "name": "reserve()",
+    "trans": [
+      "预分配容量，减少重新分配次数"
+    ]
+  },
+  {
+    "name": "shrink_to_fit()",
+    "trans": [
+      "请求释放多余容量，不保证生效"
+    ]
+  },
+  {
+    "name": "extract()",
+    "trans": [
+      "摘出关联容器节点，避免拷贝元素"
+    ]
+  },
+  {
+    "name": "starts_with()",
+    "trans": [
+      "判断字符串是否以指定前缀开头"
+    ]
+  },
+  {
+    "name": "ends_with()",
+    "trans": [
+      "判断字符串是否以指定后缀结尾"
+    ]
+  },
+  {
+    "name": "remove_prefix()",
+    "trans": [
+      "将字符串视图的起点向后移动"
+    ]
+  },
+  {
+    "name": "subspan()",
+    "trans": [
+      "从现有视图中截取子区间视图"
+    ]
+  },
+  {
+    "name": "std::erase_if",
+    "trans": [
+      "按条件删除容器元素，C++20 引入"
+    ]
+  },
+  {
+    "name": "std::ssize",
+    "trans": [
+      "返回有符号类型的元素个数"
+    ]
+  },
+  {
+    "name": "std::as_bytes",
+    "trans": [
+      "将视图转为只读字节视图"
+    ]
+  },
+  {
+    "name": "std::views::filter",
+    "trans": [
+      "惰性筛选满足条件的元素"
+    ]
+  },
+  {
+    "name": "std::views::transform",
+    "trans": [
+      "惰性地对每个元素做映射变换"
+    ]
+  },
+  {
+    "name": "std::views::split",
+    "trans": [
+      "按分隔符将范围切分为多个子范围"
+    ]
+  },
+  {
+    "name": "std::ranges::to",
+    "trans": [
+      "将范围物化为指定容器，C++23"
+    ]
+  },
+  {
+    "name": "std::unique_ptr",
+    "trans": [
+      "独占所有权的智能指针，离开作用域自动释放"
+    ]
+  },
+  {
+    "name": "std::shared_ptr",
+    "trans": [
+      "引用计数的共享所有权智能指针"
+    ]
+  },
+  {
+    "name": "std::weak_ptr",
+    "trans": [
+      "不增加引用计数的弱引用，可打破循环引用"
+    ]
+  },
+  {
+    "name": "std::make_unique",
+    "trans": [
+      "安全构造对象并返回独占智能指针"
+    ]
+  },
+  {
+    "name": "std::make_shared",
+    "trans": [
+      "一次分配对象与控制块，返回共享指针"
+    ]
+  },
+  {
+    "name": "std::allocate_shared",
+    "trans": [
+      "用自定义分配器创建共享指针"
+    ]
+  },
+  {
+    "name": "std::make_unique_for_overwrite",
+    "trans": [
+      "默认初始化分配，省去清零开销"
+    ]
+  },
+  {
+    "name": "std::enable_shared_from_this",
+    "trans": [
+      "基类，让对象安全获取自身的共享指针"
+    ]
+  },
+  {
+    "name": "weak_from_this()",
+    "trans": [
+      "从对象内部获取指向自身的弱指针"
+    ]
+  },
+  {
+    "name": "std::static_pointer_cast",
+    "trans": [
+      "对共享指针做静态类型转换"
+    ]
+  },
+  {
+    "name": "std::dynamic_pointer_cast",
+    "trans": [
+      "对共享指针做运行时向下转型"
+    ]
+  },
+  {
+    "name": "std::out_ptr",
+    "trans": [
+      "适配智能指针接收输出型指针参数"
+    ]
+  },
+  {
+    "name": "std::default_delete",
+    "trans": [
+      "独占指针默认使用的删除器"
+    ]
+  },
+  {
+    "name": "std::move",
+    "trans": [
+      "将对象转为右值，以启用移动语义"
+    ]
+  },
+  {
+    "name": "std::forward",
+    "trans": [
+      "完美转发，保留实参的值类别"
+    ]
+  },
+  {
+    "name": "std::move_if_noexcept",
+    "trans": [
+      "仅当移动不抛异常时才转为右值"
+    ]
+  },
+  {
+    "name": "std::exchange",
+    "trans": [
+      "赋予新值并返回旧值，常用于移动构造"
+    ]
+  },
+  {
+    "name": "std::as_const",
+    "trans": [
+      "获取左值的常量引用视图"
+    ]
+  },
+  {
+    "name": "std::move_only_function",
+    "trans": [
+      "只可移动的可调用对象包装器"
+    ]
+  },
+  {
+    "name": "std::optional",
+    "trans": [
+      "表示可能有值或无值的类型"
+    ]
+  },
+  {
+    "name": "std::nullopt",
+    "trans": [
+      "表示可选值为空的常量标记"
+    ]
+  },
+  {
+    "name": "value_or()",
+    "trans": [
+      "有值则返回该值，否则返回给定默认值"
+    ]
+  },
+  {
+    "name": "and_then()",
+    "trans": [
+      "有值时链式调用返回包装类型的函数"
+    ]
+  },
+  {
+    "name": "std::variant",
+    "trans": [
+      "类型安全的联合体，持有多种类型之一"
+    ]
+  },
+  {
+    "name": "std::visit",
+    "trans": [
+      "按变体当前类型分派调用访问器"
+    ]
+  },
+  {
+    "name": "std::get_if",
+    "trans": [
+      "类型匹配时返回指针，否则返回空指针"
+    ]
+  },
+  {
+    "name": "std::holds_alternative",
+    "trans": [
+      "判断变体当前是否持有指定类型"
+    ]
+  },
+  {
+    "name": "std::monostate",
+    "trans": [
+      "空占位类型，使变体可表示无值状态"
+    ]
+  },
+  {
+    "name": "std::any",
+    "trans": [
+      "可存放任意可拷贝类型的类型擦除容器"
+    ]
+  },
+  {
+    "name": "std::any_cast",
+    "trans": [
+      "按指定类型安全提取任意值容器内容"
+    ]
+  },
+  {
+    "name": "std::expected",
+    "trans": [
+      "持有期望值或错误信息的结果类型"
+    ]
+  },
+  {
+    "name": "std::unexpected",
+    "trans": [
+      "包装错误值，用于构造失败结果"
+    ]
+  },
+  {
+    "name": "std::pair",
+    "trans": [
+      "存放两个可不同类型值的简单组合"
+    ]
+  },
+  {
+    "name": "std::tuple",
+    "trans": [
+      "固定大小的异构值集合"
+    ]
+  },
+  {
+    "name": "std::make_tuple",
+    "trans": [
+      "根据实参推导类型并创建元组"
+    ]
+  },
+  {
+    "name": "std::tie",
+    "trans": [
+      "绑定左值引用元组，用于解包或比较"
+    ]
+  },
+  {
+    "name": "std::forward_as_tuple",
+    "trans": [
+      "构造保留值类别的引用元组"
+    ]
+  },
+  {
+    "name": "std::apply",
+    "trans": [
+      "将元组元素展开为参数调用函数"
+    ]
+  },
+  {
+    "name": "std::reference_wrapper",
+    "trans": [
+      "可拷贝可赋值的引用包装器"
+    ]
+  },
+  {
+    "name": "std::ref",
+    "trans": [
+      "生成引用包装器，以便按引用传递"
+    ]
+  },
+  {
+    "name": "cmake_minimum_required()",
+    "trans": [
+      "指定构建项目所需的最低构建工具版本"
+    ]
+  },
+  {
+    "name": "project()",
+    "trans": [
+      "声明项目名称，版本号与所用语言"
+    ]
+  },
+  {
+    "name": "add_executable()",
+    "trans": [
+      "用指定源文件添加可执行文件目标"
+    ]
+  },
+  {
+    "name": "add_library()",
+    "trans": [
+      "添加静态库，动态库或接口库目标"
+    ]
+  },
+  {
+    "name": "target_link_libraries()",
+    "trans": [
+      "为目标链接依赖库，并传递使用要求"
+    ]
+  },
+  {
+    "name": "target_include_directories()",
+    "trans": [
+      "为指定目标添加头文件搜索路径"
+    ]
+  },
+  {
+    "name": "target_compile_features()",
+    "trans": [
+      "声明目标所需特性，如 cxx_std_20"
+    ]
+  },
+  {
+    "name": "target_compile_options()",
+    "trans": [
+      "为指定目标添加编译器命令行选项"
+    ]
+  },
+  {
+    "name": "target_compile_definitions()",
+    "trans": [
+      "为指定目标添加预处理器宏定义"
+    ]
+  },
+  {
+    "name": "target_sources()",
+    "trans": [
+      "向已有目标追加源文件或文件集"
+    ]
+  },
+  {
+    "name": "find_package()",
+    "trans": [
+      "查找外部依赖包并导入其目标"
+    ]
+  },
+  {
+    "name": "FetchContent_Declare()",
+    "trans": [
+      "声明依赖的下载来源与版本信息"
+    ]
+  },
+  {
+    "name": "FetchContent_MakeAvailable()",
+    "trans": [
+      "下载已声明的依赖，并加入当前构建"
+    ]
+  },
+  {
+    "name": "include(CTest)",
+    "trans": [
+      "引入测试模块，提供测试构建开关"
+    ]
+  },
+  {
+    "name": "enable_testing()",
+    "trans": [
+      "启用当前目录及子目录的测试支持"
+    ]
+  },
+  {
+    "name": "add_test()",
+    "trans": [
+      "向 CTest 注册一个可运行的测试用例"
+    ]
+  },
+  {
+    "name": "gtest_discover_tests()",
+    "trans": [
+      "运行测试程序，自动发现并注册用例"
+    ]
+  },
+  {
+    "name": "add_subdirectory()",
+    "trans": [
+      "将子目录中的 CMake 脚本纳入构建"
+    ]
+  },
+  {
+    "name": "set_target_properties()",
+    "trans": [
+      "批量设置一个或多个目标的属性"
+    ]
+  },
+  {
+    "name": "install(TARGETS)",
+    "trans": [
+      "定义构建目标的安装规则与位置"
+    ]
+  },
+  {
+    "name": "option()",
+    "trans": [
+      "定义可由用户开关的布尔缓存选项"
+    ]
+  },
+  {
+    "name": "add_custom_command()",
+    "trans": [
+      "定义生成文件或构建前后的自定义命令"
+    ]
+  },
+  {
+    "name": "CMAKE_CXX_STANDARD",
+    "trans": [
+      "设置目标默认使用的 C++ 标准版本"
+    ]
+  },
+  {
+    "name": "CMAKE_EXPORT_COMPILE_COMMANDS",
+    "trans": [
+      "导出编译数据库，供静态分析工具使用"
+    ]
+  },
+  {
+    "name": "cmake -B build",
+    "trans": [
+      "在构建目录中配置并生成构建系统"
+    ]
+  },
+  {
+    "name": "cmake --build build",
+    "trans": [
+      "调用底层工具编译构建目录中的项目"
+    ]
+  },
+  {
+    "name": "cmake --install build",
+    "trans": [
+      "按安装规则部署已构建好的项目产物"
+    ]
+  },
+  {
+    "name": "cmake --preset",
+    "trans": [
+      "按预设文件中的命名配置生成项目"
+    ]
+  },
+  {
+    "name": "ctest --test-dir build",
+    "trans": [
+      "在指定构建目录中运行已注册的测试"
+    ]
+  },
+  {
+    "name": "-fsanitize=address",
+    "trans": [
+      "启用地址检查，捕获越界与释放后使用"
+    ]
+  },
+  {
+    "name": "-fsanitize=undefined",
+    "trans": [
+      "启用未定义行为检查，如有符号整数溢出"
+    ]
+  },
+  {
+    "name": "-fsanitize=thread",
+    "trans": [
+      "启用线程检查器，检测数据竞争问题"
+    ]
+  },
+  {
+    "name": "-fno-omit-frame-pointer",
+    "trans": [
+      "保留帧指针，使调用栈回溯更完整"
+    ]
+  },
+  {
+    "name": "-Wall -Wextra",
+    "trans": [
+      "开启常用及额外的编译器警告"
+    ]
+  },
+  {
+    "name": "-Werror",
+    "trans": [
+      "将所有编译警告视为错误处理"
+    ]
+  },
+  {
+    "name": "clang-format -i",
+    "trans": [
+      "按代码风格配置原地格式化源文件"
+    ]
+  },
+  {
+    "name": "clang-tidy -p build",
+    "trans": [
+      "依据编译数据库对代码做静态检查"
+    ]
+  },
+  {
+    "name": "TEST_F()",
+    "trans": [
+      "定义使用测试夹具类的 GoogleTest 用例"
+    ]
+  },
+  {
+    "name": "EXPECT_EQ()",
+    "trans": [
+      "断言两值相等，失败后继续执行当前测试"
+    ]
+  },
+  {
+    "name": "ASSERT_TRUE()",
+    "trans": [
+      "断言条件为真，失败时立即退出当前函数"
+    ]
+  },
+  {
+    "name": "std::thread",
+    "trans": [
+      "可移动的线程对象，须手动汇合或分离"
+    ]
+  },
+  {
+    "name": "std::jthread",
+    "trans": [
+      "自动汇合的线程，支持协作式停止"
+    ]
+  },
+  {
+    "name": "std::stop_token",
+    "trans": [
+      "查询是否收到停止请求的令牌"
+    ]
+  },
+  {
+    "name": "std::stop_source",
+    "trans": [
+      "发出停止请求的控制端对象"
+    ]
+  },
+  {
+    "name": "std::stop_callback",
+    "trans": [
+      "收到停止请求时执行注册的回调"
+    ]
+  },
+  {
+    "name": "std::this_thread::sleep_for",
+    "trans": [
+      "让当前线程休眠指定时长"
+    ]
+  },
+  {
+    "name": "std::this_thread::sleep_until",
+    "trans": [
+      "让当前线程休眠到指定时间点"
+    ]
+  },
+  {
+    "name": "std::this_thread::yield",
+    "trans": [
+      "提示调度器让出当前时间片"
+    ]
+  },
+  {
+    "name": "std::this_thread::get_id",
+    "trans": [
+      "获取当前线程的唯一标识符"
+    ]
+  },
+  {
+    "name": "hardware_concurrency()",
+    "trans": [
+      "返回硬件支持的并发线程数估计值"
+    ]
+  },
+  {
+    "name": "std::mutex",
+    "trans": [
+      "基本互斥量，保护共享数据"
+    ]
+  },
+  {
+    "name": "std::recursive_mutex",
+    "trans": [
+      "允许同一线程重复加锁的互斥量"
+    ]
+  },
+  {
+    "name": "std::timed_mutex",
+    "trans": [
+      "支持超时尝试加锁的互斥量"
+    ]
+  },
+  {
+    "name": "std::shared_mutex",
+    "trans": [
+      "读写锁：多读共享，单写独占"
+    ]
+  },
+  {
+    "name": "std::lock_guard",
+    "trans": [
+      "作用域内自动加锁与解锁的轻量封装"
+    ]
+  },
+  {
+    "name": "std::unique_lock",
+    "trans": [
+      "可延迟、手动解锁和移动的独占锁"
+    ]
+  },
+  {
+    "name": "std::scoped_lock",
+    "trans": [
+      "一次锁定多个互斥量，避免死锁"
+    ]
+  },
+  {
+    "name": "std::shared_lock",
+    "trans": [
+      "以共享模式持有锁，用于读者"
+    ]
+  },
+  {
+    "name": "std::defer_lock",
+    "trans": [
+      "构造锁对象时暂不加锁的标签"
+    ]
+  },
+  {
+    "name": "std::adopt_lock",
+    "trans": [
+      "接管当前线程已持有锁的标签"
+    ]
+  },
+  {
+    "name": "std::condition_variable",
+    "trans": [
+      "配合独占锁实现线程等待与唤醒"
+    ]
+  },
+  {
+    "name": "cv.notify_one()",
+    "trans": [
+      "唤醒一个正在等待的线程"
+    ]
+  },
+  {
+    "name": "cv.notify_all()",
+    "trans": [
+      "唤醒所有正在等待的线程"
+    ]
+  },
+  {
+    "name": "std::call_once",
+    "trans": [
+      "保证函数在多线程下只成功执行一次"
+    ]
+  },
+  {
+    "name": "std::once_flag",
+    "trans": [
+      "配合单次调用使用的状态标志"
+    ]
+  },
+  {
+    "name": "std::atomic<T>",
+    "trans": [
+      "提供无数据竞争的原子读写类型"
+    ]
+  },
+  {
+    "name": "std::atomic_ref",
+    "trans": [
+      "对普通对象施加原子操作的引用"
+    ]
+  },
+  {
+    "name": "std::atomic_flag",
+    "trans": [
+      "保证无锁的原子布尔标志"
+    ]
+  },
+  {
+    "name": "compare_exchange_weak",
+    "trans": [
+      "比较并交换，允许伪失败，常用于循环"
+    ]
+  },
+  {
+    "name": "fetch_add",
+    "trans": [
+      "原子加法，返回修改前的旧值"
+    ]
+  },
+  {
+    "name": "std::memory_order_relaxed",
+    "trans": [
+      "仅保证原子性，不提供同步顺序"
+    ]
+  },
+  {
+    "name": "std::memory_order_acquire",
+    "trans": [
+      "获取语义：后续读写不可重排到其前"
+    ]
+  },
+  {
+    "name": "std::memory_order_release",
+    "trans": [
+      "释放语义：此前读写不可重排到其后"
+    ]
+  },
+  {
+    "name": "std::memory_order_seq_cst",
+    "trans": [
+      "默认内存序，保证全局一致的顺序"
+    ]
+  },
+  {
+    "name": "std::future",
+    "trans": [
+      "获取异步任务结果或异常的句柄"
+    ]
+  },
+  {
+    "name": "std::promise",
+    "trans": [
+      "向关联的期值写入结果或异常"
+    ]
+  },
+  {
+    "name": "std::async",
+    "trans": [
+      "异步运行函数并返回期值"
+    ]
+  },
+  {
+    "name": "std::latch",
+    "trans": [
+      "一次性倒计数门闩，归零后放行"
+    ]
+  },
+  {
+    "name": "std::barrier",
+    "trans": [
+      "可重复使用的线程阶段同步屏障"
+    ]
+  },
+  {
+    "name": "std::counting_semaphore",
+    "trans": [
+      "计数信号量，限制并发访问数量"
+    ]
+  },
+  {
+    "name": "std::filesystem::path",
+    "trans": [
+      "跨平台路径对象，封装路径拼接与解析"
+    ]
+  },
+  {
+    "name": "std::filesystem::exists",
+    "trans": [
+      "检查路径指向的文件或目录是否存在"
+    ]
+  },
+  {
+    "name": "std::filesystem::create_directories",
+    "trans": [
+      "递归创建多级目录，已存在则忽略"
+    ]
+  },
+  {
+    "name": "std::filesystem::directory_iterator",
+    "trans": [
+      "遍历目录下的直接子项，不递归"
+    ]
+  },
+  {
+    "name": "std::filesystem::recursive_directory_iterator",
+    "trans": [
+      "递归遍历目录树中的所有条目"
+    ]
+  },
+  {
+    "name": "std::filesystem::remove_all",
+    "trans": [
+      "递归删除目录及内容，返回删除数量"
+    ]
+  },
+  {
+    "name": "std::filesystem::copy_file",
+    "trans": [
+      "复制单个文件，可指定覆盖策略"
+    ]
+  },
+  {
+    "name": "std::filesystem::rename",
+    "trans": [
+      "重命名或移动文件与目录"
+    ]
+  },
+  {
+    "name": "std::filesystem::file_size",
+    "trans": [
+      "获取普通文件的字节大小"
+    ]
+  },
+  {
+    "name": "std::filesystem::is_regular_file",
+    "trans": [
+      "判断路径是否为普通文件"
+    ]
+  },
+  {
+    "name": "std::filesystem::is_directory",
+    "trans": [
+      "判断路径是否为目录"
+    ]
+  },
+  {
+    "name": "std::filesystem::current_path",
+    "trans": [
+      "获取或设置当前工作目录"
+    ]
+  },
+  {
+    "name": "std::filesystem::temp_directory_path",
+    "trans": [
+      "返回系统临时文件目录路径"
+    ]
+  },
+  {
+    "name": "std::filesystem::weakly_canonical",
+    "trans": [
+      "规范化路径，允许尾部部分不存在"
+    ]
+  },
+  {
+    "name": "std::filesystem::relative",
+    "trans": [
+      "计算相对于基准目录的相对路径"
+    ]
+  },
+  {
+    "name": "std::filesystem::last_write_time",
+    "trans": [
+      "读取或修改文件的最后写入时间"
+    ]
+  },
+  {
+    "name": "std::filesystem::filesystem_error",
+    "trans": [
+      "文件系统异常类型，携带路径与错误码"
+    ]
+  },
+  {
+    "name": "path.extension()",
+    "trans": [
+      "提取文件扩展名，包含前导点号"
+    ]
+  },
+  {
+    "name": "path.stem()",
+    "trans": [
+      "提取去掉扩展名后的文件名"
+    ]
+  },
+  {
+    "name": "path.parent_path()",
+    "trans": [
+      "返回路径的父目录部分"
+    ]
+  },
+  {
+    "name": "std::chrono::steady_clock",
+    "trans": [
+      "单调递增时钟，适合测量耗时"
+    ]
+  },
+  {
+    "name": "std::chrono::system_clock",
+    "trans": [
+      "系统墙上时钟，可转换为日历时间"
+    ]
+  },
+  {
+    "name": "std::chrono::duration_cast",
+    "trans": [
+      "在不同时间单位之间显式转换时长"
+    ]
+  },
+  {
+    "name": "std::chrono::milliseconds",
+    "trans": [
+      "毫秒精度的时长类型"
+    ]
+  },
+  {
+    "name": "std::chrono::seconds",
+    "trans": [
+      "秒精度的时长类型"
+    ]
+  },
+  {
+    "name": "std::chrono::floor",
+    "trans": [
+      "将时间点或时长向下取整到指定精度"
+    ]
+  },
+  {
+    "name": "std::chrono::year_month_day",
+    "trans": [
+      "C++20 日历日期类型，表示年月日"
+    ]
+  },
+  {
+    "name": "std::chrono::zoned_time",
+    "trans": [
+      "C++20 带时区的时间点表示"
+    ]
+  },
+  {
+    "name": "using namespace std::chrono_literals",
+    "trans": [
+      "启用时间字面量后缀，如毫秒与秒"
+    ]
+  },
+  {
+    "name": "std::ifstream",
+    "trans": [
+      "文件输入流，用于读取文件内容"
+    ]
+  },
+  {
+    "name": "std::ofstream",
+    "trans": [
+      "文件输出流，用于写入文件内容"
+    ]
+  },
+  {
+    "name": "std::stringstream",
+    "trans": [
+      "内存字符串读写流，便于解析拼接"
+    ]
+  },
+  {
+    "name": "std::getline",
+    "trans": [
+      "按分隔符从输入流读取一整行"
+    ]
+  },
+  {
+    "name": "std::ios::binary",
+    "trans": [
+      "以二进制模式打开，禁止换行转换"
+    ]
+  },
+  {
+    "name": "std::ios::app",
+    "trans": [
+      "追加模式，每次写入前定位到文件末尾"
+    ]
+  },
+  {
+    "name": "std::istreambuf_iterator<char>",
+    "trans": [
+      "逐字符读取流缓冲区，常用于读全文件"
+    ]
+  },
+  {
+    "name": "std::osyncstream",
+    "trans": [
+      "C++20 同步输出流，避免多线程输出交错"
+    ]
+  },
+  {
+    "name": "std::quoted",
+    "trans": [
+      "读写带引号字符串，自动处理转义"
+    ]
+  },
+  {
+    "name": "std::setprecision",
+    "trans": [
+      "设置浮点数输出的精度位数"
+    ]
+  },
+  {
+    "name": "std::sort",
+    "trans": [
+      "对区间进行不稳定排序，平均复杂度为线性对数级"
+    ]
+  },
+  {
+    "name": "std::stable_sort",
+    "trans": [
+      "稳定排序，保持相等元素原有的相对顺序"
+    ]
+  },
+  {
+    "name": "std::partial_sort",
+    "trans": [
+      "部分排序，使前若干个最小元素有序排列"
+    ]
+  },
+  {
+    "name": "std::nth_element",
+    "trans": [
+      "使第 n 个位置就位，两侧按其大小划分"
+    ]
+  },
+  {
+    "name": "std::binary_search",
+    "trans": [
+      "在有序区间中二分判断目标值是否存在"
+    ]
+  },
+  {
+    "name": "std::lower_bound",
+    "trans": [
+      "查找有序区间中首个不小于目标值的位置"
+    ]
+  },
+  {
+    "name": "std::upper_bound",
+    "trans": [
+      "查找有序区间中首个大于目标值的位置"
+    ]
+  },
+  {
+    "name": "std::equal_range",
+    "trans": [
+      "返回有序区间中等于目标值的上下界范围"
+    ]
+  },
+  {
+    "name": "std::find_if",
+    "trans": [
+      "查找首个满足谓词条件的元素"
+    ]
+  },
+  {
+    "name": "std::count_if",
+    "trans": [
+      "统计区间内满足谓词条件的元素个数"
+    ]
+  },
+  {
+    "name": "std::all_of",
+    "trans": [
+      "判断是否所有元素都满足谓词，空区间为真"
+    ]
+  },
+  {
+    "name": "std::any_of",
+    "trans": [
+      "判断是否至少有一个元素满足谓词条件"
+    ]
+  },
+  {
+    "name": "std::none_of",
+    "trans": [
+      "判断是否没有任何元素满足谓词条件"
+    ]
+  },
+  {
+    "name": "std::transform",
+    "trans": [
+      "对元素逐个映射变换，并写入输出区间"
+    ]
+  },
+  {
+    "name": "std::copy_if",
+    "trans": [
+      "仅将满足谓词的元素复制到目标区间"
+    ]
+  },
+  {
+    "name": "std::remove_if",
+    "trans": [
+      "将保留元素前移，返回新的逻辑末尾"
+    ]
+  },
+  {
+    "name": "std::unique",
+    "trans": [
+      "去除相邻重复元素，返回新的逻辑末尾"
+    ]
+  },
+  {
+    "name": "std::reverse",
+    "trans": [
+      "原地反转区间内元素的排列顺序"
+    ]
+  },
+  {
+    "name": "std::rotate",
+    "trans": [
+      "循环移动元素，使指定位置成为新起点"
+    ]
+  },
+  {
+    "name": "std::accumulate",
+    "trans": [
+      "从初始值开始，按从左到右顺序累积求值"
+    ]
+  },
+  {
+    "name": "std::reduce",
+    "trans": [
+      "可乱序归约求值，支持并行执行策略"
+    ]
+  },
+  {
+    "name": "std::transform_reduce",
+    "trans": [
+      "先变换再归约，常用于并行内积计算"
+    ]
+  },
+  {
+    "name": "std::inclusive_scan",
+    "trans": [
+      "计算包含当前元素的前缀累积结果"
+    ]
+  },
+  {
+    "name": "std::exclusive_scan",
+    "trans": [
+      "计算不含当前元素的前缀累积结果"
+    ]
+  },
+  {
+    "name": "std::iota",
+    "trans": [
+      "用从初始值递增的序列填充整个区间"
+    ]
+  },
+  {
+    "name": "std::clamp",
+    "trans": [
+      "将数值限制在给定的上下界之内"
+    ]
+  },
+  {
+    "name": "std::midpoint",
+    "trans": [
+      "安全计算两数中点，避免中间结果溢出"
+    ]
+  },
+  {
+    "name": "std::gcd",
+    "trans": [
+      "计算两个整数的最大公约数"
+    ]
+  },
+  {
+    "name": "std::ranges::sort",
+    "trans": [
+      "直接对整个范围排序，支持投影参数"
+    ]
+  },
+  {
+    "name": "std::ranges::find_if",
+    "trans": [
+      "在范围中按谓词查找，支持成员投影"
+    ]
+  },
+  {
+    "name": "std::ranges::fold_left",
+    "trans": [
+      "从左向右折叠范围中的元素，C++23 引入"
+    ]
+  },
+  {
+    "name": "std::views::take",
+    "trans": [
+      "截取范围开头最多指定数量的元素"
+    ]
+  },
+  {
+    "name": "std::views::drop",
+    "trans": [
+      "跳过开头指定数量的元素，保留其余部分"
+    ]
+  },
+  {
+    "name": "std::views::iota",
+    "trans": [
+      "惰性生成递增序列视图，可有界或无界"
+    ]
+  },
+  {
+    "name": "std::views::zip",
+    "trans": [
+      "将多个范围按位置组合为元组视图，C++23"
+    ]
+  },
+  {
+    "name": "constexpr",
+    "trans": [
+      "声明可在编译期求值的变量或函数"
+    ]
+  },
+  {
+    "name": "consteval",
+    "trans": [
+      "立即函数，强制在编译期求值"
+    ]
+  },
+  {
+    "name": "constinit",
+    "trans": [
+      "保证静态变量进行常量初始化"
+    ]
+  },
+  {
+    "name": "override",
+    "trans": [
+      "显式标记重写基类虚函数，编译器检查"
+    ]
+  },
+  {
+    "name": "final",
+    "trans": [
+      "禁止类被继承或虚函数被再次重写"
+    ]
+  },
+  {
+    "name": "explicit",
+    "trans": [
+      "禁止构造函数或转换运算符隐式转换"
+    ]
+  },
+  {
+    "name": "nullptr",
+    "trans": [
+      "类型安全的空指针字面量"
+    ]
+  },
+  {
+    "name": "decltype(auto)",
+    "trans": [
+      "推导类型时保留引用和值类别"
+    ]
+  },
+  {
+    "name": "static_assert",
+    "trans": [
+      "编译期断言，失败则终止编译"
+    ]
+  },
+  {
+    "name": "[[nodiscard]]",
+    "trans": [
+      "返回值被忽略时提示编译警告"
+    ]
+  },
+  {
+    "name": "[[maybe_unused]]",
+    "trans": [
+      "抑制未使用实体的编译警告"
+    ]
+  },
+  {
+    "name": "[[likely]]",
+    "trans": [
+      "提示编译器该分支更可能执行"
+    ]
+  },
+  {
+    "name": "[[unlikely]]",
+    "trans": [
+      "提示编译器该分支很少执行"
+    ]
+  },
+  {
+    "name": "[[fallthrough]]",
+    "trans": [
+      "表明分支贯穿是有意为之"
+    ]
+  },
+  {
+    "name": "[[deprecated]]",
+    "trans": [
+      "标记实体已弃用，使用时发出警告"
+    ]
+  },
+  {
+    "name": "[[no_unique_address]]",
+    "trans": [
+      "允许空成员不占用额外存储空间"
+    ]
+  },
+  {
+    "name": "template<typename T>",
+    "trans": [
+      "声明带类型参数的模板"
+    ]
+  },
+  {
+    "name": "typename... Args",
+    "trans": [
+      "声明可变参数模板的类型参数包"
+    ]
+  },
+  {
+    "name": "sizeof...(Args)",
+    "trans": [
+      "在编译期获取参数包的元素个数"
+    ]
+  },
+  {
+    "name": "if constexpr",
+    "trans": [
+      "编译期条件分支，丢弃不成立的分支"
+    ]
+  },
+  {
+    "name": "requires",
+    "trans": [
+      "为模板添加约束条件或编写约束表达式"
+    ]
+  },
+  {
+    "name": "concept",
+    "trans": [
+      "定义可复用的具名模板约束"
+    ]
+  },
+  {
+    "name": "std::same_as",
+    "trans": [
+      "概念：要求两个类型完全相同"
+    ]
+  },
+  {
+    "name": "std::integral",
+    "trans": [
+      "概念：要求类型为整数类型"
+    ]
+  },
+  {
+    "name": "std::floating_point",
+    "trans": [
+      "概念：要求类型为浮点类型"
+    ]
+  },
+  {
+    "name": "std::convertible_to",
+    "trans": [
+      "概念：要求类型可转换为目标类型"
+    ]
+  },
+  {
+    "name": "std::derived_from",
+    "trans": [
+      "概念：要求类型公开派生自指定基类"
+    ]
+  },
+  {
+    "name": "std::invocable",
+    "trans": [
+      "概念：要求可用给定参数调用"
+    ]
+  },
+  {
+    "name": "std::enable_if_t",
+    "trans": [
+      "按条件启用模板重载，用于替换失败"
+    ]
+  },
+  {
+    "name": "std::decay_t",
+    "trans": [
+      "移除引用和限定符，数组函数退化为指针"
+    ]
+  },
+  {
+    "name": "std::is_same_v",
+    "trans": [
+      "编译期判断两个类型是否相同"
+    ]
+  },
+  {
+    "name": "std::remove_cvref_t",
+    "trans": [
+      "移除类型的引用与常量易变限定"
+    ]
+  },
+  {
+    "name": "std::conditional_t",
+    "trans": [
+      "根据编译期布尔值在两种类型间选择"
+    ]
+  },
+  {
+    "name": "std::void_t",
+    "trans": [
+      "将任意类型映射为空类型，用于检测成员"
+    ]
+  },
+  {
+    "name": "std::invoke",
+    "trans": [
+      "统一调用函数、成员指针等可调用对象"
+    ]
+  },
+  {
+    "name": "std::function",
+    "trans": [
+      "类型擦除的通用可调用对象包装器"
+    ]
+  },
+  {
+    "name": "std::bind_front",
+    "trans": [
+      "预先绑定前几个参数生成新可调用对象"
+    ]
+  },
+  {
+    "name": "co_await",
+    "trans": [
+      "挂起协程，等待可等待对象完成"
+    ]
+  }
+]

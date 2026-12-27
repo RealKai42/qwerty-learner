@@ -94,7 +94,8 @@ function Example({ word, words, showTrans, isWordHidden, onHide, onLook }: Examp
 
   // The place is kept while the examples load, and for the words of a mixed list, so that the word does not move.
   const hasExamples = exampleUrl || words.some((item) => getExampleUrl((item as Partial<PracticeWord>).dict ?? ''))
-  const showSentence = Boolean(example && !(isWordHidden && example.ja && !example.en))
+  const plainExampleText = example && !example.en ? example.ja || example.text : undefined
+  const showSentence = Boolean(example && !(isWordHidden && plainExampleText))
 
   if (!hasExamples && !notesUrl) return null
 
@@ -161,16 +162,26 @@ export function ExampleText({
   onLook,
 }: ExampleTextProps) {
   const { t } = useTranslation()
-  // In dictation, Japanese sentences contain the kanji/kana answer directly and cannot be masked by Latin word splitting.
-  if (isWordHidden && example.ja && !example.en) return null
+  // In dictation, non-English/code sentences cannot be safely masked by English Latin word splitting.
+  const plainText = !example.en ? example.ja || example.text : undefined
+  if (isWordHidden && plainText) return null
 
   const hasNotesDict = Boolean(dictId && getNotesUrl(dictId))
+  const textLang = example.ja ? 'ja' : example.lang && example.lang !== 'code' ? example.lang : undefined
+  const isCodeExample = !example.ja && example.lang === 'code'
 
   return (
     <>
-      {example.ja && !example.en ? (
-        <p key={example.ja} lang="ja" translate="no" className="text-[0.95em] leading-normal text-secondary-foreground phone:text-[1em]">
-          {example.ja}
+      {plainText ? (
+        <p
+          key={plainText}
+          lang={textLang}
+          translate="no"
+          className={`leading-normal text-secondary-foreground ${
+            isCodeExample ? 'font-mono text-[0.88em] phone:text-[0.92em]' : 'text-[0.95em] phone:text-[1em]'
+          }`}
+        >
+          {plainText}
         </p>
       ) : (
         /* The translator of a browser puts its own elements in place of the text. React then fails to change a part of the sentence, so another sentence is another element. */

@@ -38,7 +38,8 @@ function WordDetails({ word, isDictation, isTransVisible, scale }: WordDetailsPr
     setIsNotesOpen(false)
   }, [word.name, word.notation])
 
-  const showExample = Boolean(isShowExample && example && !(isDictation && example.ja && !example.en))
+  const plainExampleText = example && !example.en ? example.ja || example.text : undefined
+  const showExample = Boolean(isShowExample && example && !(isDictation && plainExampleText))
   const canOpenNotes = Boolean(notesUrl && !(notesLoaded && !note))
   const showStandaloneNotes = Boolean(
     !showExample && isShowExample && (!exampleUrl || examplesLoaded) && canOpenNotes && isTransVisible && !isDictation,

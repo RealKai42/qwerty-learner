@@ -323,7 +323,9 @@
     "name": "noTone",
     "trans": [
       "无音调; 停止声音生成"
-    ]
+    ],
+    "usphone": "ˌnoʊˈtoʊn",
+    "ukphone": "ˌnəʊˈtəʊn"
   },
   {
     "name": "millis",
@@ -601,7 +603,9 @@
     "name": "detachInterrupt",
     "trans": [
       "分离中断; 禁用引脚上的中断"
-    ]
+    ],
+    "usphone": "dɪˌtætʃ ˌɪntəˈrʌpt",
+    "ukphone": "dɪˌtætʃ ˌɪntəˈrʌpt"
   },
   {
     "name": "attachInterrupt",

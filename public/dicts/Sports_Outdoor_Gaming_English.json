@@ -1,0 +1,2510 @@
+[
+  {
+    "name": "bouldering",
+    "trans": [
+      "抱石攀岩",
+      "抱石运动"
+    ],
+    "usphone": "ˈboʊldərɪŋ",
+    "ukphone": "ˈbəʊldərɪŋ"
+  },
+  {
+    "name": "top-rope",
+    "trans": [
+      "顶绳攀登",
+      "顶绳保护"
+    ],
+    "usphone": "ˈtɑːp roʊp",
+    "ukphone": "ˈtɒp rəʊp"
+  },
+  {
+    "name": "lead climbing",
+    "trans": [
+      "先锋攀登",
+      "难度攀岩"
+    ],
+    "usphone": "ˈliːd ˌklaɪmɪŋ",
+    "ukphone": "ˈliːd ˌklaɪmɪŋ"
+  },
+  {
+    "name": "carabiner",
+    "trans": [
+      "登山扣",
+      "主锁"
+    ],
+    "usphone": "ˌkærəˈbiːnər",
+    "ukphone": "ˌkærəˈbiːnə"
+  },
+  {
+    "name": "belay",
+    "trans": [
+      "保护",
+      "做保护"
+    ],
+    "usphone": "bɪˈleɪ",
+    "ukphone": "bɪˈleɪ"
+  },
+  {
+    "name": "harness",
+    "trans": [
+      "安全带",
+      "坐式安全吊带"
+    ],
+    "usphone": "ˈhɑːrnɪs",
+    "ukphone": "ˈhɑːnɪs"
+  },
+  {
+    "name": "chalk bag",
+    "trans": [
+      "镁粉袋"
+    ],
+    "usphone": "ˈtʃɔːk bæɡ",
+    "ukphone": "ˈtʃɔːk bæɡ"
+  },
+  {
+    "name": "crux",
+    "trans": [
+      "难点",
+      "最难路段"
+    ],
+    "usphone": "krʌks",
+    "ukphone": "krʌks"
+  },
+  {
+    "name": "pitch",
+    "trans": [
+      "绳距",
+      "一段攀登路程"
+    ],
+    "usphone": "pɪtʃ",
+    "ukphone": "pɪtʃ"
+  },
+  {
+    "name": "quickdraw",
+    "trans": [
+      "快挂"
+    ],
+    "usphone": "ˈkwɪkdrɔː",
+    "ukphone": "ˈkwɪkdrɔː"
+  },
+  {
+    "name": "crampons",
+    "trans": [
+      "冰爪"
+    ],
+    "usphone": "ˈkræmpɑːnz",
+    "ukphone": "ˈkræmpɒnz"
+  },
+  {
+    "name": "ice axe",
+    "trans": [
+      "冰镐"
+    ],
+    "usphone": "ˈaɪs æks",
+    "ukphone": "ˈaɪs æks"
+  },
+  {
+    "name": "powder snow",
+    "trans": [
+      "粉雪"
+    ],
+    "usphone": "ˈpaʊdər snoʊ",
+    "ukphone": "ˈpaʊdə snəʊ"
+  },
+  {
+    "name": "groomed run",
+    "trans": [
+      "压雪道",
+      "机压雪道"
+    ],
+    "usphone": "ˈɡruːmd rʌn",
+    "ukphone": "ˈɡruːmd rʌn"
+  },
+  {
+    "name": "backcountry skiing",
+    "trans": [
+      "野雪滑行",
+      "野外滑雪"
+    ],
+    "usphone": "ˈbækˌkʌntri ˈskiːɪŋ",
+    "ukphone": "ˈbækˌkʌntri ˈskiːɪŋ"
+  },
+  {
+    "name": "ski lift",
+    "trans": [
+      "滑雪缆车",
+      "雪场索道"
+    ],
+    "usphone": "ˈskiː lɪft",
+    "ukphone": "ˈskiː lɪft"
+  },
+  {
+    "name": "gondola",
+    "trans": [
+      "厢式缆车",
+      "吊厢索道"
+    ],
+    "usphone": "ˈɡɑːndələ",
+    "ukphone": "ˈɡɒndələ"
+  },
+  {
+    "name": "carving turn",
+    "trans": [
+      "刻滑转弯",
+      "卡宾转弯"
+    ],
+    "usphone": "ˈkɑːrvɪŋ tɜːrn",
+    "ukphone": "ˈkɑːvɪŋ tɜːn"
+  },
+  {
+    "name": "bindings",
+    "trans": [
+      "固定器"
+    ],
+    "usphone": "ˈbaɪndɪŋz",
+    "ukphone": "ˈbaɪndɪŋz"
+  },
+  {
+    "name": "snowplow",
+    "trans": [
+      "犁式滑行",
+      "内八字刹车"
+    ],
+    "usphone": "ˈsnoʊplaʊ",
+    "ukphone": "ˈsnəʊplaʊ"
+  },
+  {
+    "name": "mogul",
+    "trans": [
+      "雪包",
+      "猫跳"
+    ],
+    "usphone": "ˈmoʊɡəl",
+    "ukphone": "ˈməʊɡəl"
+  },
+  {
+    "name": "halfpipe",
+    "trans": [
+      "半管",
+      "U型场地"
+    ],
+    "usphone": "ˈhæfpaɪp",
+    "ukphone": "ˈhɑːfpaɪp"
+  },
+  {
+    "name": "avalanche beacon",
+    "trans": [
+      "雪崩信标",
+      "雪崩收发器"
+    ],
+    "usphone": "ˈævəlæntʃ ˌbiːkən",
+    "ukphone": "ˈævəlɑːnʃ ˌbiːkən"
+  },
+  {
+    "name": "gravel bike",
+    "trans": [
+      "砾石公路车",
+      "瓜车"
+    ],
+    "usphone": "ˈɡrævəl baɪk",
+    "ukphone": "ˈɡrævəl baɪk"
+  },
+  {
+    "name": "peloton",
+    "trans": [
+      "主车群",
+      "大集团"
+    ],
+    "usphone": "ˈpelətɑːn",
+    "ukphone": "ˈpelətɒn"
+  },
+  {
+    "name": "drafting",
+    "trans": [
+      "跟风骑行",
+      "尾流跟随"
+    ],
+    "usphone": "ˈdræftɪŋ",
+    "ukphone": "ˈdrɑːftɪŋ"
+  },
+  {
+    "name": "cadence",
+    "trans": [
+      "踏频"
+    ],
+    "usphone": "ˈkeɪdəns",
+    "ukphone": "ˈkeɪdəns"
+  },
+  {
+    "name": "derailleur",
+    "trans": [
+      "变速器",
+      "拨链器"
+    ],
+    "usphone": "dɪˈreɪlər",
+    "ukphone": "dɪˈreɪljə"
+  },
+  {
+    "name": "breakaway",
+    "trans": [
+      "突围",
+      "突围集团"
+    ],
+    "usphone": "ˈbreɪkəweɪ",
+    "ukphone": "ˈbreɪkəweɪ"
+  },
+  {
+    "name": "time trial",
+    "trans": [
+      "计时赛",
+      "个人计时"
+    ],
+    "usphone": "ˈtaɪm ˌtraɪəl",
+    "ukphone": "ˈtaɪm ˌtraɪəl"
+  },
+  {
+    "name": "kayaking",
+    "trans": [
+      "皮划艇运动",
+      "划皮艇"
+    ],
+    "usphone": "ˈkaɪækɪŋ",
+    "ukphone": "ˈkaɪækɪŋ"
+  },
+  {
+    "name": "paddleboarding",
+    "trans": [
+      "桨板运动",
+      "站立划板"
+    ],
+    "usphone": "ˈpædəlˌbɔːrdɪŋ",
+    "ukphone": "ˈpædəlˌbɔːdɪŋ"
+  },
+  {
+    "name": "surfing",
+    "trans": [
+      "冲浪"
+    ],
+    "usphone": "ˈsɜːrfɪŋ",
+    "ukphone": "ˈsɜːfɪŋ"
+  },
+  {
+    "name": "swell",
+    "trans": [
+      "涌浪",
+      "长浪"
+    ],
+    "usphone": "swel",
+    "ukphone": "swel"
+  },
+  {
+    "name": "snorkeling",
+    "trans": [
+      "浮潜"
+    ],
+    "usphone": "ˈsnɔːrkəlɪŋ",
+    "ukphone": "ˈsnɔːkəlɪŋ"
+  },
+  {
+    "name": "scuba diving",
+    "trans": [
+      "水肺潜水"
+    ],
+    "usphone": "ˈskuːbə ˌdaɪvɪŋ",
+    "ukphone": "ˈskuːbə ˌdaɪvɪŋ"
+  },
+  {
+    "name": "wetsuit",
+    "trans": [
+      "湿式潜水服",
+      "防寒泳衣"
+    ],
+    "usphone": "ˈwetsuːt",
+    "ukphone": "ˈwetsuːt"
+  },
+  {
+    "name": "life jacket",
+    "trans": [
+      "救生衣"
+    ],
+    "usphone": "ˈlaɪf ˌdʒækɪt",
+    "ukphone": "ˈlaɪf ˌdʒækɪt"
+  },
+  {
+    "name": "rapids",
+    "trans": [
+      "急流",
+      "激流险滩"
+    ],
+    "usphone": "ˈræpɪdz",
+    "ukphone": "ˈræpɪdz"
+  },
+  {
+    "name": "windsurfing",
+    "trans": [
+      "帆板运动"
+    ],
+    "usphone": "ˈwɪndˌsɜːrfɪŋ",
+    "ukphone": "ˈwɪndˌsɜːfɪŋ"
+  },
+  {
+    "name": "matchmaking",
+    "trans": [
+      "匹配机制",
+      "对局匹配"
+    ],
+    "usphone": "ˈmætʃˌmeɪkɪŋ",
+    "ukphone": "ˈmætʃˌmeɪkɪŋ"
+  },
+  {
+    "name": "ranked match",
+    "trans": [
+      "排位赛",
+      "天梯对局"
+    ],
+    "usphone": "ræŋkt mætʃ",
+    "ukphone": "ræŋkt mætʃ"
+  },
+  {
+    "name": "cooldown",
+    "trans": [
+      "冷却时间",
+      "技能冷却"
+    ],
+    "usphone": "ˈkuːlˌdaʊn",
+    "ukphone": "ˈkuːldaʊn"
+  },
+  {
+    "name": "hitbox",
+    "trans": [
+      "受击判定框",
+      "碰撞判定区"
+    ],
+    "usphone": "ˈhɪtˌbɑːks",
+    "ukphone": "ˈhɪtbɒks"
+  },
+  {
+    "name": "aggro",
+    "trans": [
+      "仇恨值",
+      "敌方注意力"
+    ],
+    "usphone": "ˈæɡroʊ",
+    "ukphone": "ˈæɡrəʊ"
+  },
+  {
+    "name": "nerf",
+    "trans": [
+      "削弱",
+      "下调强度"
+    ],
+    "usphone": "nɜːrf",
+    "ukphone": "nɜːf"
+  },
+  {
+    "name": "buff",
+    "trans": [
+      "增益效果",
+      "增强"
+    ],
+    "usphone": "bʌf",
+    "ukphone": "bʌf"
+  },
+  {
+    "name": "respawn",
+    "trans": [
+      "重生",
+      "复活刷新"
+    ],
+    "usphone": "ˌriːˈspɔːn",
+    "ukphone": "ˌriːˈspɔːn"
+  },
+  {
+    "name": "permadeath",
+    "trans": [
+      "永久死亡机制"
+    ],
+    "usphone": "ˈpɜːrməˌdeθ",
+    "ukphone": "ˈpɜːmədeθ"
+  },
+  {
+    "name": "critical hit",
+    "trans": [
+      "暴击",
+      "会心一击"
+    ],
+    "usphone": "ˈkrɪtɪkəl hɪt",
+    "ukphone": "ˈkrɪtɪkəl hɪt"
+  },
+  {
+    "name": "damage over time",
+    "trans": [
+      "持续伤害"
+    ],
+    "usphone": "ˈdæmɪdʒ ˈoʊvər taɪm",
+    "ukphone": "ˈdæmɪdʒ ˈəʊvə taɪm"
+  },
+  {
+    "name": "crowd control",
+    "trans": [
+      "控制技能",
+      "群体控制"
+    ],
+    "usphone": "kraʊd kənˈtroʊl",
+    "ukphone": "kraʊd kənˈtrəʊl"
+  },
+  {
+    "name": "area of effect",
+    "trans": [
+      "范围效果",
+      "作用范围"
+    ],
+    "usphone": "ˈeriə əv ɪˈfekt",
+    "ukphone": "ˈeəriə əv ɪˈfekt"
+  },
+  {
+    "name": "tank role",
+    "trans": [
+      "坦克定位",
+      "前排承伤位"
+    ],
+    "usphone": "tæŋk roʊl",
+    "ukphone": "tæŋk rəʊl"
+  },
+  {
+    "name": "healer role",
+    "trans": [
+      "治疗位",
+      "奶妈定位"
+    ],
+    "usphone": "ˈhiːlər roʊl",
+    "ukphone": "ˈhiːlə rəʊl"
+  },
+  {
+    "name": "support role",
+    "trans": [
+      "辅助位",
+      "支援定位"
+    ],
+    "usphone": "səˈpɔːrt roʊl",
+    "ukphone": "səˈpɔːt rəʊl"
+  },
+  {
+    "name": "carry",
+    "trans": [
+      "核心输出位",
+      "大哥位"
+    ],
+    "usphone": "ˈkæri",
+    "ukphone": "ˈkæri"
+  },
+  {
+    "name": "glass cannon",
+    "trans": [
+      "玻璃大炮",
+      "高攻脆皮角色"
+    ],
+    "usphone": "ɡlæs ˈkænən",
+    "ukphone": "ɡlɑːs ˈkænən"
+  },
+  {
+    "name": "cheese strategy",
+    "trans": [
+      "投机打法",
+      "阴招战术"
+    ],
+    "usphone": "tʃiːz ˈstrætədʒi",
+    "ukphone": "tʃiːz ˈstrætədʒi"
+  },
+  {
+    "name": "meta shift",
+    "trans": [
+      "版本环境变化",
+      "主流打法更替"
+    ],
+    "usphone": "ˈmetə ʃɪft",
+    "ukphone": "ˈmetə ʃɪft"
+  },
+  {
+    "name": "patch notes",
+    "trans": [
+      "更新日志",
+      "补丁说明"
+    ],
+    "usphone": "pætʃ noʊts",
+    "ukphone": "pætʃ nəʊts"
+  },
+  {
+    "name": "hotfix",
+    "trans": [
+      "热修复",
+      "紧急补丁"
+    ],
+    "usphone": "ˈhɑːtˌfɪks",
+    "ukphone": "ˈhɒtfɪks"
+  },
+  {
+    "name": "microtransaction",
+    "trans": [
+      "小额内购",
+      "游戏内付费"
+    ],
+    "usphone": "ˌmaɪkroʊtrænˈzækʃən",
+    "ukphone": "ˌmaɪkrəʊtrænˈzækʃən"
+  },
+  {
+    "name": "battle pass",
+    "trans": [
+      "赛季通行证",
+      "战令"
+    ],
+    "usphone": "ˈbætəl pæs",
+    "ukphone": "ˈbætəl pɑːs"
+  },
+  {
+    "name": "skill tree",
+    "trans": [
+      "技能树"
+    ],
+    "usphone": "skɪl triː",
+    "ukphone": "skɪl triː"
+  },
+  {
+    "name": "loot drop",
+    "trans": [
+      "战利品掉落"
+    ],
+    "usphone": "luːt drɑːp",
+    "ukphone": "luːt drɒp"
+  },
+  {
+    "name": "friendly fire",
+    "trans": [
+      "友军伤害",
+      "误伤队友"
+    ],
+    "usphone": "ˈfrendli ˈfaɪər",
+    "ukphone": "ˈfrendli ˈfaɪə"
+  },
+  {
+    "name": "spawn camping",
+    "trans": [
+      "蹲守复活点",
+      "堵出生点"
+    ],
+    "usphone": "spɔːn ˈkæmpɪŋ",
+    "ukphone": "spɔːn ˈkæmpɪŋ"
+  },
+  {
+    "name": "kill streak",
+    "trans": [
+      "连续击杀",
+      "连杀纪录"
+    ],
+    "usphone": "kɪl striːk",
+    "ukphone": "kɪl striːk"
+  },
+  {
+    "name": "frame rate",
+    "trans": [
+      "帧率"
+    ],
+    "usphone": "freɪm reɪt",
+    "ukphone": "freɪm reɪt"
+  },
+  {
+    "name": "input lag",
+    "trans": [
+      "输入延迟",
+      "操作延迟"
+    ],
+    "usphone": "ˈɪnˌpʊt læɡ",
+    "ukphone": "ˈɪnpʊt læɡ"
+  },
+  {
+    "name": "esports tournament",
+    "trans": [
+      "电子竞技锦标赛",
+      "电竞大赛"
+    ],
+    "usphone": "ˈiːˌspɔːrts ˈtʊrnəmənt",
+    "ukphone": "ˈiːspɔːts ˈtʊənəmənt"
+  },
+  {
+    "name": "loadout",
+    "trans": [
+      "出战配置",
+      "装备搭配"
+    ],
+    "usphone": "ˈloʊdˌaʊt",
+    "ukphone": "ˈləʊdaʊt"
+  },
+  {
+    "name": "kiting",
+    "trans": [
+      "风筝战术",
+      "边退边打"
+    ],
+    "usphone": "ˈkaɪtɪŋ",
+    "ukphone": "ˈkaɪtɪŋ"
+  },
+  {
+    "name": "skill ceiling",
+    "trans": [
+      "操作上限",
+      "技术天花板"
+    ],
+    "usphone": "skɪl ˈsiːlɪŋ",
+    "ukphone": "skɪl ˈsiːlɪŋ"
+  },
+  {
+    "name": "burst damage",
+    "trans": [
+      "爆发伤害"
+    ],
+    "usphone": "bɜːrst ˈdæmɪdʒ",
+    "ukphone": "bɜːst ˈdæmɪdʒ"
+  },
+  {
+    "name": "stun lock",
+    "trans": [
+      "连续眩晕",
+      "控到无法行动"
+    ],
+    "usphone": "stʌn lɑːk",
+    "ukphone": "stʌn lɒk"
+  },
+  {
+    "name": "ganking",
+    "trans": [
+      "抓人",
+      "偷袭包抄"
+    ],
+    "usphone": "ˈɡæŋkɪŋ",
+    "ukphone": "ˈɡæŋkɪŋ"
+  },
+  {
+    "name": "last hit",
+    "trans": [
+      "补刀",
+      "最后一击"
+    ],
+    "usphone": "læst hɪt",
+    "ukphone": "lɑːst hɪt"
+  },
+  {
+    "name": "fog of war",
+    "trans": [
+      "战争迷雾"
+    ],
+    "usphone": "fɑːɡ əv wɔːr",
+    "ukphone": "fɒɡ əv wɔː"
+  },
+  {
+    "name": "underdog",
+    "trans": [
+      "处于劣势的一方；不被看好者"
+    ],
+    "usphone": "ˈʌndərdɔːɡ",
+    "ukphone": "ˈʌndədɒɡ"
+  },
+  {
+    "name": "dark horse",
+    "trans": [
+      "黑马；实力出人意料的竞争者"
+    ],
+    "usphone": "ˌdɑːrk ˈhɔːrs",
+    "ukphone": "ˌdɑːk ˈhɔːs"
+  },
+  {
+    "name": "title contender",
+    "trans": [
+      "冠军争夺者；夺冠热门"
+    ],
+    "usphone": "ˈtaɪtəl kənˈtendər",
+    "ukphone": "ˈtaɪtəl kənˈtendə"
+  },
+  {
+    "name": "defending champion",
+    "trans": [
+      "卫冕冠军"
+    ],
+    "usphone": "dɪˈfendɪŋ ˈtʃæmpiən",
+    "ukphone": "dɪˈfendɪŋ ˈtʃæmpiən"
+  },
+  {
+    "name": "winning streak",
+    "trans": [
+      "连胜纪录；连胜势头"
+    ],
+    "usphone": "ˈwɪnɪŋ striːk",
+    "ukphone": "ˈwɪnɪŋ striːk"
+  },
+  {
+    "name": "losing streak",
+    "trans": [
+      "连败；连败纪录"
+    ],
+    "usphone": "ˈluːzɪŋ striːk",
+    "ukphone": "ˈluːzɪŋ striːk"
+  },
+  {
+    "name": "comeback win",
+    "trans": [
+      "逆转胜利"
+    ],
+    "usphone": "ˈkʌmbæk wɪn",
+    "ukphone": "ˈkʌmbæk wɪn"
+  },
+  {
+    "name": "upset victory",
+    "trans": [
+      "爆冷胜利；冷门获胜"
+    ],
+    "usphone": "ˈʌpset ˈvɪktəri",
+    "ukphone": "ˈʌpset ˈvɪktəri"
+  },
+  {
+    "name": "blowout",
+    "trans": [
+      "大比分胜利；一边倒的比赛"
+    ],
+    "usphone": "ˈbloʊaʊt",
+    "ukphone": "ˈbləʊaʊt"
+  },
+  {
+    "name": "home-field advantage",
+    "trans": [
+      "主场优势"
+    ],
+    "usphone": "ˌhoʊm fiːld ədˈvæntɪdʒ",
+    "ukphone": "ˌhəʊm fiːld ədˈvɑːntɪdʒ"
+  },
+  {
+    "name": "away game",
+    "trans": [
+      "客场比赛"
+    ],
+    "usphone": "əˈweɪ ɡeɪm",
+    "ukphone": "əˈweɪ ɡeɪm"
+  },
+  {
+    "name": "knockout stage",
+    "trans": [
+      "淘汰赛阶段"
+    ],
+    "usphone": "ˈnɑːkaʊt steɪdʒ",
+    "ukphone": "ˈnɒkaʊt steɪdʒ"
+  },
+  {
+    "name": "group stage",
+    "trans": [
+      "小组赛阶段"
+    ],
+    "usphone": "ˈɡruːp steɪdʒ",
+    "ukphone": "ˈɡruːp steɪdʒ"
+  },
+  {
+    "name": "round robin",
+    "trans": [
+      "循环赛制"
+    ],
+    "usphone": "ˌraʊnd ˈrɑːbɪn",
+    "ukphone": "ˌraʊnd ˈrɒbɪn"
+  },
+  {
+    "name": "seed",
+    "trans": [
+      "种子选手；种子队"
+    ],
+    "usphone": "siːd",
+    "ukphone": "siːd"
+  },
+  {
+    "name": "wildcard",
+    "trans": [
+      "外卡；破格参赛资格"
+    ],
+    "usphone": "ˈwaɪldkɑːrd",
+    "ukphone": "ˈwaɪldkɑːd"
+  },
+  {
+    "name": "roster",
+    "trans": [
+      "球员名单；队伍阵容"
+    ],
+    "usphone": "ˈrɑːstər",
+    "ukphone": "ˈrɒstə"
+  },
+  {
+    "name": "starting lineup",
+    "trans": [
+      "首发阵容"
+    ],
+    "usphone": "ˈstɑːrtɪŋ ˈlaɪnʌp",
+    "ukphone": "ˈstɑːtɪŋ ˈlaɪnʌp"
+  },
+  {
+    "name": "bench player",
+    "trans": [
+      "替补球员"
+    ],
+    "usphone": "ˈbentʃ ˌpleɪər",
+    "ukphone": "ˈbentʃ ˌpleɪə"
+  },
+  {
+    "name": "transfer window",
+    "trans": [
+      "转会窗口期"
+    ],
+    "usphone": "ˈtrænsfɜːr ˌwɪndoʊ",
+    "ukphone": "ˈtrænsfɜː ˌwɪndəʊ"
+  },
+  {
+    "name": "draft pick",
+    "trans": [
+      "选秀签位；选秀中选球员"
+    ],
+    "usphone": "ˈdræft pɪk",
+    "ukphone": "ˈdrɑːft pɪk"
+  },
+  {
+    "name": "sportsmanship",
+    "trans": [
+      "体育精神；运动员风度"
+    ],
+    "usphone": "ˈspɔːrtsmənʃɪp",
+    "ukphone": "ˈspɔːtsmənʃɪp"
+  },
+  {
+    "name": "referee",
+    "trans": [
+      "裁判员"
+    ],
+    "usphone": "ˌrefəˈriː",
+    "ukphone": "ˌrefəˈriː"
+  },
+  {
+    "name": "instant replay",
+    "trans": [
+      "即时回放"
+    ],
+    "usphone": "ˌɪnstənt ˈriːpleɪ",
+    "ukphone": "ˌɪnstənt ˈriːpleɪ"
+  },
+  {
+    "name": "penalty shootout",
+    "trans": [
+      "点球大战"
+    ],
+    "usphone": "ˈpenəlti ˈʃuːtaʊt",
+    "ukphone": "ˈpenəlti ˈʃuːtaʊt"
+  },
+  {
+    "name": "sudden death",
+    "trans": [
+      "突然死亡法；一球决胜"
+    ],
+    "usphone": "ˌsʌdən ˈdeθ",
+    "ukphone": "ˌsʌdən ˈdeθ"
+  },
+  {
+    "name": "man-to-man marking",
+    "trans": [
+      "人盯人防守"
+    ],
+    "usphone": "ˌmæn tə ˌmæn ˈmɑːrkɪŋ",
+    "ukphone": "ˌmæn tə ˌmæn ˈmɑːkɪŋ"
+  },
+  {
+    "name": "zone defense",
+    "trans": [
+      "区域联防"
+    ],
+    "usphone": "ˈzoʊn dɪˌfens",
+    "ukphone": "ˈzəʊn dɪˌfens"
+  },
+  {
+    "name": "counterattack",
+    "trans": [
+      "反击；防守反击"
+    ],
+    "usphone": "ˈkaʊntərəˌtæk",
+    "ukphone": "ˈkaʊntərəˌtæk"
+  },
+  {
+    "name": "set piece",
+    "trans": [
+      "定位球战术"
+    ],
+    "usphone": "ˌset ˈpiːs",
+    "ukphone": "ˌset ˈpiːs"
+  },
+  {
+    "name": "offside trap",
+    "trans": [
+      "造越位战术"
+    ],
+    "usphone": "ˌɔːfˈsaɪd træp",
+    "ukphone": "ˌɒfˈsaɪd træp"
+  },
+  {
+    "name": "tiebreaker",
+    "trans": [
+      "平分决胜办法；决胜局"
+    ],
+    "usphone": "ˈtaɪˌbreɪkər",
+    "ukphone": "ˈtaɪˌbreɪkə"
+  },
+  {
+    "name": "aggregate score",
+    "trans": [
+      "两回合总比分"
+    ],
+    "usphone": "ˈæɡrɪɡət skɔːr",
+    "ukphone": "ˈæɡrɪɡət skɔː"
+  },
+  {
+    "name": "clean sheet",
+    "trans": [
+      "零封；不失球"
+    ],
+    "usphone": "ˌkliːn ˈʃiːt",
+    "ukphone": "ˌkliːn ˈʃiːt"
+  },
+  {
+    "name": "hat trick",
+    "trans": [
+      "帽子戏法；单场独中三元"
+    ],
+    "usphone": "ˈhæt trɪk",
+    "ukphone": "ˈhæt trɪk"
+  },
+  {
+    "name": "season ticket",
+    "trans": [
+      "赛季套票"
+    ],
+    "usphone": "ˈsiːzən ˌtɪkɪt",
+    "ukphone": "ˈsiːzən ˌtɪkɪt"
+  },
+  {
+    "name": "mascot",
+    "trans": [
+      "吉祥物"
+    ],
+    "usphone": "ˈmæskɑːt",
+    "ukphone": "ˈmæskɒt"
+  },
+  {
+    "name": "standing ovation",
+    "trans": [
+      "全场起立鼓掌"
+    ],
+    "usphone": "ˌstændɪŋ oʊˈveɪʃən",
+    "ukphone": "ˌstændɪŋ əʊˈveɪʃən"
+  },
+  {
+    "name": "derby",
+    "trans": [
+      "同城德比；宿敌对决"
+    ],
+    "usphone": "ˈdɜːrbi",
+    "ukphone": "ˈdɑːbi"
+  },
+  {
+    "name": "full-court press",
+    "trans": [
+      "全场紧逼"
+    ],
+    "usphone": "ˌfʊl kɔːrt ˈpres",
+    "ukphone": "ˌfʊl kɔːt ˈpres"
+  },
+  {
+    "name": "trailhead",
+    "trans": [
+      "步道起点",
+      "登山口"
+    ],
+    "usphone": "ˈtreɪlhed",
+    "ukphone": "ˈtreɪlhed"
+  },
+  {
+    "name": "elevation gain",
+    "trans": [
+      "累计爬升",
+      "爬升高度"
+    ],
+    "usphone": "ˌeləˈveɪʃən ɡeɪn",
+    "ukphone": "ˌelɪˈveɪʃən ɡeɪn"
+  },
+  {
+    "name": "switchback",
+    "trans": [
+      "之字形弯道",
+      "盘山折返路"
+    ],
+    "usphone": "ˈswɪtʃbæk",
+    "ukphone": "ˈswɪtʃbæk"
+  },
+  {
+    "name": "ridge line",
+    "trans": [
+      "山脊线"
+    ],
+    "usphone": "ˈrɪdʒ laɪn",
+    "ukphone": "ˈrɪdʒ laɪn"
+  },
+  {
+    "name": "summit",
+    "trans": [
+      "山顶",
+      "顶峰",
+      "登顶"
+    ],
+    "usphone": "ˈsʌmɪt",
+    "ukphone": "ˈsʌmɪt"
+  },
+  {
+    "name": "cairn",
+    "trans": [
+      "石堆路标",
+      "玛尼堆状石标"
+    ],
+    "usphone": "kern",
+    "ukphone": "keən"
+  },
+  {
+    "name": "backcountry",
+    "trans": [
+      "偏远山野",
+      "荒野地带"
+    ],
+    "usphone": "ˈbækˌkʌntri",
+    "ukphone": "ˈbækˌkʌntri"
+  },
+  {
+    "name": "day hike",
+    "trans": [
+      "单日徒步",
+      "当日往返远足"
+    ],
+    "usphone": "ˈdeɪ haɪk",
+    "ukphone": "ˈdeɪ haɪk"
+  },
+  {
+    "name": "thru-hike",
+    "trans": [
+      "长距离全程穿越"
+    ],
+    "usphone": "ˈθruː haɪk",
+    "ukphone": "ˈθruː haɪk"
+  },
+  {
+    "name": "trekking pole",
+    "trans": [
+      "登山杖",
+      "徒步手杖"
+    ],
+    "usphone": "ˈtrekɪŋ poʊl",
+    "ukphone": "ˈtrekɪŋ pəʊl"
+  },
+  {
+    "name": "campsite",
+    "trans": [
+      "露营地",
+      "营位"
+    ],
+    "usphone": "ˈkæmpsaɪt",
+    "ukphone": "ˈkæmpsaɪt"
+  },
+  {
+    "name": "tent stake",
+    "trans": [
+      "帐篷地钉"
+    ],
+    "usphone": "ˈtent steɪk",
+    "ukphone": "ˈtent steɪk"
+  },
+  {
+    "name": "sleeping pad",
+    "trans": [
+      "防潮垫",
+      "睡垫"
+    ],
+    "usphone": "ˈsliːpɪŋ pæd",
+    "ukphone": "ˈsliːpɪŋ pæd"
+  },
+  {
+    "name": "headlamp",
+    "trans": [
+      "头灯"
+    ],
+    "usphone": "ˈhedlæmp",
+    "ukphone": "ˈhedlæmp"
+  },
+  {
+    "name": "camp stove",
+    "trans": [
+      "露营炉",
+      "户外炉具"
+    ],
+    "usphone": "ˈkæmp stoʊv",
+    "ukphone": "ˈkæmp stəʊv"
+  },
+  {
+    "name": "water filter",
+    "trans": [
+      "净水器",
+      "滤水器"
+    ],
+    "usphone": "ˈwɔːtər ˌfɪltər",
+    "ukphone": "ˈwɔːtə ˌfɪltə"
+  },
+  {
+    "name": "bear canister",
+    "trans": [
+      "防熊食物罐"
+    ],
+    "usphone": "ˈber ˌkænəstər",
+    "ukphone": "ˈbeə ˌkænɪstə"
+  },
+  {
+    "name": "leave no trace",
+    "trans": [
+      "无痕山野",
+      "不留痕迹原则"
+    ],
+    "usphone": "ˌliːv noʊ ˈtreɪs",
+    "ukphone": "ˌliːv nəʊ ˈtreɪs"
+  },
+  {
+    "name": "bushwhacking",
+    "trans": [
+      "穿越灌木丛",
+      "无路径穿林"
+    ],
+    "usphone": "ˈbʊʃˌwækɪŋ",
+    "ukphone": "ˈbʊʃˌwækɪŋ"
+  },
+  {
+    "name": "scrambling",
+    "trans": [
+      "手脚并用攀爬"
+    ],
+    "usphone": "ˈskræmblɪŋ",
+    "ukphone": "ˈskræmblɪŋ"
+  },
+  {
+    "name": "trail marker",
+    "trans": [
+      "步道标记",
+      "路标"
+    ],
+    "usphone": "ˈtreɪl ˌmɑːrkər",
+    "ukphone": "ˈtreɪl ˌmɑːkə"
+  },
+  {
+    "name": "bivouac",
+    "trans": [
+      "露宿",
+      "简易野营"
+    ],
+    "usphone": "ˈbɪvuæk",
+    "ukphone": "ˈbɪvuæk"
+  },
+  {
+    "name": "base camp",
+    "trans": [
+      "大本营"
+    ],
+    "usphone": "ˈbeɪs kæmp",
+    "ukphone": "ˈbeɪs kæmp"
+  },
+  {
+    "name": "windbreak",
+    "trans": [
+      "挡风屏障",
+      "防风墙"
+    ],
+    "usphone": "ˈwɪndbreɪk",
+    "ukphone": "ˈwɪndbreɪk"
+  },
+  {
+    "name": "sleeping bag",
+    "trans": [
+      "睡袋"
+    ],
+    "usphone": "ˈsliːpɪŋ bæɡ",
+    "ukphone": "ˈsliːpɪŋ bæɡ"
+  },
+  {
+    "name": "rain fly",
+    "trans": [
+      "帐篷外帐",
+      "防雨罩"
+    ],
+    "usphone": "ˈreɪn flaɪ",
+    "ukphone": "ˈreɪn flaɪ"
+  },
+  {
+    "name": "guy line",
+    "trans": [
+      "防风绳",
+      "帐篷拉绳"
+    ],
+    "usphone": "ˈɡaɪ laɪn",
+    "ukphone": "ˈɡaɪ laɪn"
+  },
+  {
+    "name": "topographic map",
+    "trans": [
+      "地形图",
+      "等高线地图"
+    ],
+    "usphone": "ˌtɑːpəˈɡræfɪk mæp",
+    "ukphone": "ˌtɒpəˈɡræfɪk mæp"
+  },
+  {
+    "name": "compass bearing",
+    "trans": [
+      "罗盘方位角"
+    ],
+    "usphone": "ˈkʌmpəs ˌberɪŋ",
+    "ukphone": "ˈkʌmpəs ˌbeərɪŋ"
+  },
+  {
+    "name": "tree line",
+    "trans": [
+      "林木线",
+      "树线"
+    ],
+    "usphone": "ˈtriː laɪn",
+    "ukphone": "ˈtriː laɪn"
+  },
+  {
+    "name": "scree",
+    "trans": [
+      "碎石坡",
+      "岩屑堆"
+    ],
+    "usphone": "skriː",
+    "ukphone": "skriː"
+  },
+  {
+    "name": "saddle",
+    "trans": [
+      "鞍部",
+      "山坳"
+    ],
+    "usphone": "ˈsædəl",
+    "ukphone": "ˈsædəl"
+  },
+  {
+    "name": "river crossing",
+    "trans": [
+      "涉水过河",
+      "渡河点"
+    ],
+    "usphone": "ˈrɪvər ˌkrɔːsɪŋ",
+    "ukphone": "ˈrɪvə ˌkrɒsɪŋ"
+  },
+  {
+    "name": "gaiters",
+    "trans": [
+      "雪套",
+      "护腿套"
+    ],
+    "usphone": "ˈɡeɪtərz",
+    "ukphone": "ˈɡeɪtəz"
+  },
+  {
+    "name": "hip belt",
+    "trans": [
+      "背包腰带",
+      "髋部承重带"
+    ],
+    "usphone": "ˈhɪp belt",
+    "ukphone": "ˈhɪp belt"
+  },
+  {
+    "name": "dry bag",
+    "trans": [
+      "防水袋"
+    ],
+    "usphone": "ˈdraɪ bæɡ",
+    "ukphone": "ˈdraɪ bæɡ"
+  },
+  {
+    "name": "fire ring",
+    "trans": [
+      "营火圈",
+      "固定火塘"
+    ],
+    "usphone": "ˈfaɪər rɪŋ",
+    "ukphone": "ˈfaɪə rɪŋ"
+  },
+  {
+    "name": "tinder",
+    "trans": [
+      "引火物",
+      "火绒"
+    ],
+    "usphone": "ˈtɪndər",
+    "ukphone": "ˈtɪndə"
+  },
+  {
+    "name": "water source",
+    "trans": [
+      "水源",
+      "取水点"
+    ],
+    "usphone": "ˈwɔːtər sɔːrs",
+    "ukphone": "ˈwɔːtə sɔːs"
+  },
+  {
+    "name": "space blanket",
+    "trans": [
+      "应急保温毯",
+      "救生毯"
+    ],
+    "usphone": "ˈspeɪs ˌblæŋkɪt",
+    "ukphone": "ˈspeɪs ˌblæŋkɪt"
+  },
+  {
+    "name": "esports",
+    "trans": [
+      "电子竞技",
+      "电竞运动"
+    ],
+    "usphone": "ˈiːspɔːrts",
+    "ukphone": "ˈiːspɔːts"
+  },
+  {
+    "name": "tournament bracket",
+    "trans": [
+      "赛事对阵图",
+      "淘汰赛签表"
+    ],
+    "usphone": "ˈtʊrnəmənt ˈbrækɪt",
+    "ukphone": "ˈtʊənəmənt ˈbrækɪt"
+  },
+  {
+    "name": "grand finals",
+    "trans": [
+      "总决赛"
+    ],
+    "usphone": "ˌɡrænd ˈfaɪnəlz",
+    "ukphone": "ˌɡrænd ˈfaɪnəlz"
+  },
+  {
+    "name": "clutch play",
+    "trans": [
+      "关键时刻的神操作",
+      "制胜表现"
+    ],
+    "usphone": "ˌklʌtʃ ˈpleɪ",
+    "ukphone": "ˌklʌtʃ ˈpleɪ"
+  },
+  {
+    "name": "comeback",
+    "trans": [
+      "逆转翻盘",
+      "东山再起"
+    ],
+    "usphone": "ˈkʌmbæk",
+    "ukphone": "ˈkʌmbæk"
+  },
+  {
+    "name": "sweep",
+    "trans": [
+      "横扫",
+      "零封系列赛"
+    ],
+    "usphone": "swiːp",
+    "ukphone": "swiːp"
+  },
+  {
+    "name": "ban phase",
+    "trans": [
+      "禁用阶段",
+      "禁选环节"
+    ],
+    "usphone": "ˈbæn feɪz",
+    "ukphone": "ˈbæn feɪz"
+  },
+  {
+    "name": "scrimmage",
+    "trans": [
+      "训练赛",
+      "队内对抗赛"
+    ],
+    "usphone": "ˈskrɪmɪdʒ",
+    "ukphone": "ˈskrɪmɪdʒ"
+  },
+  {
+    "name": "shot caller",
+    "trans": [
+      "场上指挥",
+      "决策者"
+    ],
+    "usphone": "ˈʃɑːt ˌkɔːlər",
+    "ukphone": "ˈʃɒt ˌkɔːlə"
+  },
+  {
+    "name": "team fight",
+    "trans": [
+      "团战",
+      "团队混战"
+    ],
+    "usphone": "ˈtiːm faɪt",
+    "ukphone": "ˈtiːm faɪt"
+  },
+  {
+    "name": "map control",
+    "trans": [
+      "地图控制权",
+      "视野与区域掌控"
+    ],
+    "usphone": "ˈmæp kənˌtroʊl",
+    "ukphone": "ˈmæp kənˌtrəʊl"
+  },
+  {
+    "name": "split push",
+    "trans": [
+      "分路带线",
+      "分推牵制"
+    ],
+    "usphone": "ˈsplɪt pʊʃ",
+    "ukphone": "ˈsplɪt pʊʃ"
+  },
+  {
+    "name": "speedrun",
+    "trans": [
+      "速通",
+      "竞速通关"
+    ],
+    "usphone": "ˈspiːdrʌn",
+    "ukphone": "ˈspiːdrʌn"
+  },
+  {
+    "name": "glitch",
+    "trans": [
+      "游戏漏洞",
+      "小故障"
+    ],
+    "usphone": "ɡlɪtʃ",
+    "ukphone": "ɡlɪtʃ"
+  },
+  {
+    "name": "world record",
+    "trans": [
+      "世界纪录"
+    ],
+    "usphone": "ˌwɜːrld ˈrekərd",
+    "ukphone": "ˌwɜːld ˈrekɔːd"
+  },
+  {
+    "name": "livestream",
+    "trans": [
+      "网络直播"
+    ],
+    "usphone": "ˈlaɪvstriːm",
+    "ukphone": "ˈlaɪvstriːm"
+  },
+  {
+    "name": "co-op mode",
+    "trans": [
+      "合作模式"
+    ],
+    "usphone": "ˈkoʊɑːp moʊd",
+    "ukphone": "ˈkəʊɒp məʊd"
+  },
+  {
+    "name": "cross-play",
+    "trans": [
+      "跨平台联机"
+    ],
+    "usphone": "ˈkrɔːspleɪ",
+    "ukphone": "ˈkrɒspleɪ"
+  },
+  {
+    "name": "ping spike",
+    "trans": [
+      "网络延迟骤增",
+      "延迟飙升"
+    ],
+    "usphone": "ˈpɪŋ spaɪk",
+    "ukphone": "ˈpɪŋ spaɪk"
+  },
+  {
+    "name": "controller",
+    "trans": [
+      "游戏手柄",
+      "控制器"
+    ],
+    "usphone": "kənˈtroʊlər",
+    "ukphone": "kənˈtrəʊlə"
+  },
+  {
+    "name": "mechanical keyboard",
+    "trans": [
+      "机械键盘"
+    ],
+    "usphone": "məˈkænɪkəl ˈkiːbɔːrd",
+    "ukphone": "məˈkænɪkəl ˈkiːbɔːd"
+  },
+  {
+    "name": "refresh rate",
+    "trans": [
+      "刷新率"
+    ],
+    "usphone": "rɪˈfreʃ reɪt",
+    "ukphone": "rɪˈfreʃ reɪt"
+  },
+  {
+    "name": "response time",
+    "trans": [
+      "响应时间",
+      "反应用时"
+    ],
+    "usphone": "rɪˈspɑːns taɪm",
+    "ukphone": "rɪˈspɒns taɪm"
+  },
+  {
+    "name": "gaming headset",
+    "trans": [
+      "游戏耳麦",
+      "电竞耳机"
+    ],
+    "usphone": "ˈɡeɪmɪŋ ˈhedset",
+    "ukphone": "ˈɡeɪmɪŋ ˈhedset"
+  },
+  {
+    "name": "graphics card",
+    "trans": [
+      "显卡"
+    ],
+    "usphone": "ˈɡræfɪks kɑːrd",
+    "ukphone": "ˈɡræfɪks kɑːd"
+  },
+  {
+    "name": "ranked ladder",
+    "trans": [
+      "排位天梯"
+    ],
+    "usphone": "ˌræŋkt ˈlædər",
+    "ukphone": "ˌræŋkt ˈlædə"
+  },
+  {
+    "name": "spawn point",
+    "trans": [
+      "出生点",
+      "重生点"
+    ],
+    "usphone": "ˈspɔːn pɔɪnt",
+    "ukphone": "ˈspɔːn pɔɪnt"
+  },
+  {
+    "name": "save file",
+    "trans": [
+      "游戏存档文件"
+    ],
+    "usphone": "ˈseɪv faɪl",
+    "ukphone": "ˈseɪv faɪl"
+  },
+  {
+    "name": "stream overlay",
+    "trans": [
+      "直播画面叠加层",
+      "直播界面装饰"
+    ],
+    "usphone": "ˈstriːm ˌoʊvərleɪ",
+    "ukphone": "ˈstriːm ˌəʊvəleɪ"
+  },
+  {
+    "name": "chat moderator",
+    "trans": [
+      "聊天室管理员",
+      "直播房管"
+    ],
+    "usphone": "ˈtʃæt ˌmɑːdəreɪtər",
+    "ukphone": "ˈtʃæt ˌmɒdəreɪtə"
+  },
+  {
+    "name": "personal best",
+    "trans": [
+      "个人最佳成绩"
+    ],
+    "usphone": "ˌpɜːrsənəl ˈbest",
+    "ukphone": "ˌpɜːsənəl ˈbest"
+  },
+  {
+    "name": "dead zone",
+    "trans": [
+      "摇杆死区",
+      "无响应区域"
+    ],
+    "usphone": "ˈded zoʊn",
+    "ukphone": "ˈded zəʊn"
+  },
+  {
+    "name": "key binding",
+    "trans": [
+      "按键绑定",
+      "键位设置"
+    ],
+    "usphone": "ˈkiː ˌbaɪndɪŋ",
+    "ukphone": "ˈkiː ˌbaɪndɪŋ"
+  },
+  {
+    "name": "match point",
+    "trans": [
+      "赛点"
+    ],
+    "usphone": "ˌmætʃ ˈpɔɪnt",
+    "ukphone": "ˌmætʃ ˈpɔɪnt"
+  },
+  {
+    "name": "break point",
+    "trans": [
+      "破发点"
+    ],
+    "usphone": "ˈbreɪk pɔɪnt",
+    "ukphone": "ˈbreɪk pɔɪnt"
+  },
+  {
+    "name": "deuce",
+    "trans": [
+      "局末平分"
+    ],
+    "usphone": "duːs",
+    "ukphone": "djuːs"
+  },
+  {
+    "name": "ace",
+    "trans": [
+      "发球直接得分"
+    ],
+    "usphone": "eɪs",
+    "ukphone": "eɪs"
+  },
+  {
+    "name": "grand slam",
+    "trans": [
+      "大满贯"
+    ],
+    "usphone": "ˌɡrænd ˈslæm",
+    "ukphone": "ˌɡrænd ˈslæm"
+  },
+  {
+    "name": "rally",
+    "trans": [
+      "多拍回合",
+      "连续对打"
+    ],
+    "usphone": "ˈræli",
+    "ukphone": "ˈræli"
+  },
+  {
+    "name": "baseline",
+    "trans": [
+      "底线"
+    ],
+    "usphone": "ˈbeɪsˌlaɪn",
+    "ukphone": "ˈbeɪslaɪn"
+  },
+  {
+    "name": "volley",
+    "trans": [
+      "截击",
+      "凌空球"
+    ],
+    "usphone": "ˈvɑːli",
+    "ukphone": "ˈvɒli"
+  },
+  {
+    "name": "double fault",
+    "trans": [
+      "双误"
+    ],
+    "usphone": "ˌdʌbəl ˈfɔːlt",
+    "ukphone": "ˌdʌbl ˈfɔːlt"
+  },
+  {
+    "name": "drop shot",
+    "trans": [
+      "放小球",
+      "网前轻吊"
+    ],
+    "usphone": "ˈdrɑːp ʃɑːt",
+    "ukphone": "ˈdrɒp ʃɒt"
+  },
+  {
+    "name": "pole position",
+    "trans": [
+      "杆位",
+      "头排首发位置"
+    ],
+    "usphone": "ˈpoʊl pəˌzɪʃən",
+    "ukphone": "ˈpəʊl pəˌzɪʃn"
+  },
+  {
+    "name": "pit stop",
+    "trans": [
+      "进站",
+      "维修区停车"
+    ],
+    "usphone": "ˈpɪt stɑːp",
+    "ukphone": "ˈpɪt stɒp"
+  },
+  {
+    "name": "qualifying lap",
+    "trans": [
+      "排位赛飞驰圈"
+    ],
+    "usphone": "ˈkwɑːləˌfaɪɪŋ læp",
+    "ukphone": "ˈkwɒlɪfaɪɪŋ læp"
+  },
+  {
+    "name": "safety car",
+    "trans": [
+      "安全车"
+    ],
+    "usphone": "ˈseɪfti kɑːr",
+    "ukphone": "ˈseɪfti kɑː"
+  },
+  {
+    "name": "overtaking",
+    "trans": [
+      "超车"
+    ],
+    "usphone": "ˌoʊvərˈteɪkɪŋ",
+    "ukphone": "ˌəʊvəˈteɪkɪŋ"
+  },
+  {
+    "name": "podium finish",
+    "trans": [
+      "登上领奖台的名次",
+      "前三名完赛"
+    ],
+    "usphone": "ˈpoʊdiəm ˌfɪnɪʃ",
+    "ukphone": "ˈpəʊdiəm ˌfɪnɪʃ"
+  },
+  {
+    "name": "checkered flag",
+    "trans": [
+      "方格旗",
+      "终点旗"
+    ],
+    "usphone": "ˌtʃekərd ˈflæɡ",
+    "ukphone": "ˌtʃekəd ˈflæɡ"
+  },
+  {
+    "name": "slipstream",
+    "trans": [
+      "尾流"
+    ],
+    "usphone": "ˈslɪpˌstriːm",
+    "ukphone": "ˈslɪpstriːm"
+  },
+  {
+    "name": "hairpin bend",
+    "trans": [
+      "发卡弯"
+    ],
+    "usphone": "ˈherˌpɪn bend",
+    "ukphone": "ˈheəpɪn bend"
+  },
+  {
+    "name": "home run",
+    "trans": [
+      "本垒打",
+      "全垒打"
+    ],
+    "usphone": "ˌhoʊm ˈrʌn",
+    "ukphone": "ˌhəʊm ˈrʌn"
+  },
+  {
+    "name": "strikeout",
+    "trans": [
+      "三振出局"
+    ],
+    "usphone": "ˈstraɪkˌaʊt",
+    "ukphone": "ˈstraɪkaʊt"
+  },
+  {
+    "name": "inning",
+    "trans": [
+      "棒球的一局"
+    ],
+    "usphone": "ˈɪnɪŋ",
+    "ukphone": "ˈɪnɪŋ"
+  },
+  {
+    "name": "bullpen",
+    "trans": [
+      "牛棚",
+      "后援投手群"
+    ],
+    "usphone": "ˈbʊlˌpen",
+    "ukphone": "ˈbʊlpen"
+  },
+  {
+    "name": "stolen base",
+    "trans": [
+      "盗垒成功"
+    ],
+    "usphone": "ˌstoʊlən ˈbeɪs",
+    "ukphone": "ˌstəʊlən ˈbeɪs"
+  },
+  {
+    "name": "double play",
+    "trans": [
+      "双杀"
+    ],
+    "usphone": "ˌdʌbəl ˈpleɪ",
+    "ukphone": "ˌdʌbl ˈpleɪ"
+  },
+  {
+    "name": "birdie",
+    "trans": [
+      "小鸟球",
+      "低于标准杆一杆"
+    ],
+    "usphone": "ˈbɜːrdi",
+    "ukphone": "ˈbɜːdi"
+  },
+  {
+    "name": "par",
+    "trans": [
+      "标准杆"
+    ],
+    "usphone": "pɑːr",
+    "ukphone": "pɑː"
+  },
+  {
+    "name": "hole-in-one",
+    "trans": [
+      "一杆进洞"
+    ],
+    "usphone": "ˌhoʊl ɪn ˈwʌn",
+    "ukphone": "ˌhəʊl ɪn ˈwʌn"
+  },
+  {
+    "name": "bogey",
+    "trans": [
+      "柏忌",
+      "高于标准杆一杆"
+    ],
+    "usphone": "ˈboʊɡi",
+    "ukphone": "ˈbəʊɡi"
+  },
+  {
+    "name": "fairway",
+    "trans": [
+      "球道"
+    ],
+    "usphone": "ˈferˌweɪ",
+    "ukphone": "ˈfeəweɪ"
+  },
+  {
+    "name": "putting green",
+    "trans": [
+      "果岭",
+      "推杆练习区"
+    ],
+    "usphone": "ˈpʌtɪŋ ɡriːn",
+    "ukphone": "ˈpʌtɪŋ ɡriːn"
+  },
+  {
+    "name": "caddie",
+    "trans": [
+      "球童"
+    ],
+    "usphone": "ˈkædi",
+    "ukphone": "ˈkædi"
+  },
+  {
+    "name": "photo finish",
+    "trans": [
+      "需照相判定的冲线",
+      "险胜结局"
+    ],
+    "usphone": "ˌfoʊtoʊ ˈfɪnɪʃ",
+    "ukphone": "ˌfəʊtəʊ ˈfɪnɪʃ"
+  },
+  {
+    "name": "false start",
+    "trans": [
+      "抢跑"
+    ],
+    "usphone": "ˌfɔːls ˈstɑːrt",
+    "ukphone": "ˌfɔːls ˈstɑːt"
+  },
+  {
+    "name": "torch relay",
+    "trans": [
+      "火炬接力"
+    ],
+    "usphone": "ˈtɔːrtʃ ˌriːleɪ",
+    "ukphone": "ˈtɔːtʃ ˌriːleɪ"
+  },
+  {
+    "name": "opening ceremony",
+    "trans": [
+      "开幕式"
+    ],
+    "usphone": "ˈoʊpənɪŋ ˌserəmoʊni",
+    "ukphone": "ˈəʊpənɪŋ ˌserəməni"
+  },
+  {
+    "name": "gold medalist",
+    "trans": [
+      "金牌得主"
+    ],
+    "usphone": "ˌɡoʊld ˈmedəlɪst",
+    "ukphone": "ˌɡəʊld ˈmedəlɪst"
+  },
+  {
+    "name": "anchor leg",
+    "trans": [
+      "接力最后一棒"
+    ],
+    "usphone": "ˈæŋkər leɡ",
+    "ukphone": "ˈæŋkə leɡ"
+  },
+  {
+    "name": "open world",
+    "trans": [
+      "开放世界"
+    ],
+    "usphone": "ˈoʊpən wɜːrld",
+    "ukphone": "ˈəʊpən wɜːld"
+  },
+  {
+    "name": "sandbox game",
+    "trans": [
+      "沙盒游戏"
+    ],
+    "usphone": "ˈsændbɑːks ɡeɪm",
+    "ukphone": "ˈsændbɒks ɡeɪm"
+  },
+  {
+    "name": "roguelike",
+    "trans": [
+      "肉鸽游戏",
+      "随机地牢类游戏"
+    ],
+    "usphone": "ˈroʊɡlaɪk",
+    "ukphone": "ˈrəʊɡlaɪk"
+  },
+  {
+    "name": "role-playing game",
+    "trans": [
+      "角色扮演游戏"
+    ],
+    "usphone": "ˈroʊl pleɪɪŋ ɡeɪm",
+    "ukphone": "ˈrəʊl pleɪɪŋ ɡeɪm"
+  },
+  {
+    "name": "first-person shooter",
+    "trans": [
+      "第一人称射击游戏"
+    ],
+    "usphone": "ˌfɜːrst pɜːrsən ˈʃuːtər",
+    "ukphone": "ˌfɜːst pɜːsən ˈʃuːtə"
+  },
+  {
+    "name": "real-time strategy",
+    "trans": [
+      "即时战略"
+    ],
+    "usphone": "ˌriːl taɪm ˈstrætədʒi",
+    "ukphone": "ˌrɪəl taɪm ˈstrætədʒi"
+  },
+  {
+    "name": "turn-based",
+    "trans": [
+      "回合制的"
+    ],
+    "usphone": "ˈtɜːrn beɪst",
+    "ukphone": "ˈtɜːn beɪst"
+  },
+  {
+    "name": "platformer",
+    "trans": [
+      "平台跳跃游戏"
+    ],
+    "usphone": "ˈplætfɔːrmər",
+    "ukphone": "ˈplætfɔːmə"
+  },
+  {
+    "name": "metroidvania",
+    "trans": [
+      "银河恶魔城类游戏"
+    ],
+    "usphone": "mɪˌtrɔɪdˈveɪniə",
+    "ukphone": "mɪˌtrɔɪdˈveɪniə"
+  },
+  {
+    "name": "stealth mission",
+    "trans": [
+      "潜行任务"
+    ],
+    "usphone": "stelθ ˈmɪʃən",
+    "ukphone": "stelθ ˈmɪʃən"
+  },
+  {
+    "name": "side quest",
+    "trans": [
+      "支线任务"
+    ],
+    "usphone": "saɪd kwest",
+    "ukphone": "saɪd kwest"
+  },
+  {
+    "name": "main storyline",
+    "trans": [
+      "主线剧情"
+    ],
+    "usphone": "meɪn ˈstɔːrilaɪn",
+    "ukphone": "meɪn ˈstɔːrilaɪn"
+  },
+  {
+    "name": "boss fight",
+    "trans": [
+      "首领战",
+      "头目战"
+    ],
+    "usphone": "bɔːs faɪt",
+    "ukphone": "bɒs faɪt"
+  },
+  {
+    "name": "crafting system",
+    "trans": [
+      "制作系统",
+      "合成系统"
+    ],
+    "usphone": "ˈkræftɪŋ ˈsɪstəm",
+    "ukphone": "ˈkrɑːftɪŋ ˈsɪstəm"
+  },
+  {
+    "name": "inventory slot",
+    "trans": [
+      "背包格子",
+      "物品栏位"
+    ],
+    "usphone": "ˈɪnvəntɔːri slɑːt",
+    "ukphone": "ˈɪnvəntri slɒt"
+  },
+  {
+    "name": "checkpoint",
+    "trans": [
+      "检查点",
+      "存档点"
+    ],
+    "usphone": "ˈtʃekpɔɪnt",
+    "ukphone": "ˈtʃekpɔɪnt"
+  },
+  {
+    "name": "fast travel",
+    "trans": [
+      "快速移动",
+      "快速传送"
+    ],
+    "usphone": "fæst ˈtrævəl",
+    "ukphone": "fɑːst ˈtrævəl"
+  },
+  {
+    "name": "difficulty curve",
+    "trans": [
+      "难度曲线"
+    ],
+    "usphone": "ˈdɪfɪkəlti kɜːrv",
+    "ukphone": "ˈdɪfɪkəlti kɜːv"
+  },
+  {
+    "name": "replayability",
+    "trans": [
+      "重玩价值",
+      "可重复游玩性"
+    ],
+    "usphone": "ˌriːpleɪəˈbɪləti",
+    "ukphone": "ˌriːpleɪəˈbɪləti"
+  },
+  {
+    "name": "game loop",
+    "trans": [
+      "游戏循环"
+    ],
+    "usphone": "ɡeɪm luːp",
+    "ukphone": "ɡeɪm luːp"
+  },
+  {
+    "name": "cut-scene",
+    "trans": [
+      "过场动画"
+    ],
+    "usphone": "ˈkʌt siːn",
+    "ukphone": "ˈkʌt siːn"
+  },
+  {
+    "name": "soundtrack",
+    "trans": [
+      "原声音乐",
+      "配乐"
+    ],
+    "usphone": "ˈsaʊndtræk",
+    "ukphone": "ˈsaʊndtræk"
+  },
+  {
+    "name": "hit points",
+    "trans": [
+      "生命值"
+    ],
+    "usphone": "hɪt pɔɪnts",
+    "ukphone": "hɪt pɔɪnts"
+  },
+  {
+    "name": "experience points",
+    "trans": [
+      "经验值"
+    ],
+    "usphone": "ɪkˈspɪriəns pɔɪnts",
+    "ukphone": "ɪkˈspɪəriəns pɔɪnts"
+  },
+  {
+    "name": "cooldown timer",
+    "trans": [
+      "冷却计时器"
+    ],
+    "usphone": "ˈkuːldaʊn ˈtaɪmər",
+    "ukphone": "ˈkuːldaʊn ˈtaɪmə"
+  },
+  {
+    "name": "status effect",
+    "trans": [
+      "状态效果",
+      "异常状态"
+    ],
+    "usphone": "ˈsteɪtəs ɪˈfekt",
+    "ukphone": "ˈsteɪtəs ɪˈfekt"
+  },
+  {
+    "name": "non-player character",
+    "trans": [
+      "非玩家角色"
+    ],
+    "usphone": "ˌnɑːn pleɪər ˈkerəktər",
+    "ukphone": "ˌnɒn pleɪə ˈkærəktə"
+  },
+  {
+    "name": "dialogue tree",
+    "trans": [
+      "对话树",
+      "分支对话"
+    ],
+    "usphone": "ˈdaɪəlɔːɡ triː",
+    "ukphone": "ˈdaɪəlɒɡ triː"
+  },
+  {
+    "name": "level design",
+    "trans": [
+      "关卡设计"
+    ],
+    "usphone": "ˈlevəl dɪˈzaɪn",
+    "ukphone": "ˈlevəl dɪˈzaɪn"
+  },
+  {
+    "name": "procedural generation",
+    "trans": [
+      "程序化生成"
+    ],
+    "usphone": "prəˈsiːdʒərəl ˌdʒenəˈreɪʃən",
+    "ukphone": "prəˈsiːdʒərəl ˌdʒenəˈreɪʃən"
+  },
+  {
+    "name": "resource management",
+    "trans": [
+      "资源管理"
+    ],
+    "usphone": "ˈriːsɔːrs ˈmænɪdʒmənt",
+    "ukphone": "rɪˈzɔːs ˈmænɪdʒmənt"
+  },
+  {
+    "name": "tower defense",
+    "trans": [
+      "塔防"
+    ],
+    "usphone": "ˈtaʊər dɪˈfens",
+    "ukphone": "ˈtaʊə dɪˈfens"
+  },
+  {
+    "name": "battle royale",
+    "trans": [
+      "大逃杀模式",
+      "生存竞技"
+    ],
+    "usphone": "ˈbætəl rɔɪˈæl",
+    "ukphone": "ˈbætəl rɔɪˈæl"
+  },
+  {
+    "name": "quick-time event",
+    "trans": [
+      "快速反应事件"
+    ],
+    "usphone": "ˌkwɪk taɪm ɪˈvent",
+    "ukphone": "ˌkwɪk taɪm ɪˈvent"
+  },
+  {
+    "name": "playoffs",
+    "trans": [
+      "季后赛"
+    ],
+    "usphone": "ˈpleɪɔːfs",
+    "ukphone": "ˈpleɪɒfs"
+  },
+  {
+    "name": "overtime",
+    "trans": [
+      "加时赛"
+    ],
+    "usphone": "ˈoʊvərtaɪm",
+    "ukphone": "ˈəʊvətaɪm"
+  },
+  {
+    "name": "buzzer beater",
+    "trans": [
+      "压哨球",
+      "绝杀球"
+    ],
+    "usphone": "ˈbʌzər ˌbiːtər",
+    "ukphone": "ˈbʌzə ˌbiːtə"
+  },
+  {
+    "name": "three-pointer",
+    "trans": [
+      "三分球"
+    ],
+    "usphone": "ˌθriː ˈpɔɪntər",
+    "ukphone": "ˌθriː ˈpɔɪntə"
+  },
+  {
+    "name": "slam dunk",
+    "trans": [
+      "大力扣篮"
+    ],
+    "usphone": "ˌslæm ˈdʌŋk",
+    "ukphone": "ˌslæm ˈdʌŋk"
+  },
+  {
+    "name": "pick and roll",
+    "trans": [
+      "挡拆配合"
+    ],
+    "usphone": "ˌpɪk ən ˈroʊl",
+    "ukphone": "ˌpɪk ən ˈrəʊl"
+  },
+  {
+    "name": "fast break",
+    "trans": [
+      "快攻"
+    ],
+    "usphone": "ˌfæst ˈbreɪk",
+    "ukphone": "ˌfɑːst ˈbreɪk"
+  },
+  {
+    "name": "free throw",
+    "trans": [
+      "罚球"
+    ],
+    "usphone": "ˌfriː ˈθroʊ",
+    "ukphone": "ˌfriː ˈθrəʊ"
+  },
+  {
+    "name": "rebound",
+    "trans": [
+      "篮板球"
+    ],
+    "usphone": "ˈriːbaʊnd",
+    "ukphone": "ˈriːbaʊnd"
+  },
+  {
+    "name": "assist",
+    "trans": [
+      "助攻"
+    ],
+    "usphone": "əˈsɪst",
+    "ukphone": "əˈsɪst"
+  },
+  {
+    "name": "foul trouble",
+    "trans": [
+      "犯规麻烦"
+    ],
+    "usphone": "ˈfaʊl ˌtrʌbəl",
+    "ukphone": "ˈfaʊl ˌtrʌbəl"
+  },
+  {
+    "name": "turnover",
+    "trans": [
+      "失误丢球"
+    ],
+    "usphone": "ˈtɜːrnˌoʊvər",
+    "ukphone": "ˈtɜːnˌəʊvə"
+  },
+  {
+    "name": "shot clock",
+    "trans": [
+      "进攻计时器"
+    ],
+    "usphone": "ˈʃɑːt ˌklɑːk",
+    "ukphone": "ˈʃɒt ˌklɒk"
+  },
+  {
+    "name": "jump ball",
+    "trans": [
+      "跳球"
+    ],
+    "usphone": "ˈdʒʌmp ˌbɔːl",
+    "ukphone": "ˈdʒʌmp ˌbɔːl"
+  },
+  {
+    "name": "triple-double",
+    "trans": [
+      "三双"
+    ],
+    "usphone": "ˌtrɪpəl ˈdʌbəl",
+    "ukphone": "ˌtrɪpəl ˈdʌbəl"
+  },
+  {
+    "name": "technical foul",
+    "trans": [
+      "技术犯规"
+    ],
+    "usphone": "ˌteknɪkəl ˈfaʊl",
+    "ukphone": "ˌteknɪkəl ˈfaʊl"
+  },
+  {
+    "name": "offside",
+    "trans": [
+      "越位"
+    ],
+    "usphone": "ˌɔːfˈsaɪd",
+    "ukphone": "ˌɒfˈsaɪd"
+  },
+  {
+    "name": "penalty kick",
+    "trans": [
+      "点球"
+    ],
+    "usphone": "ˈpenəlti ˌkɪk",
+    "ukphone": "ˈpenəlti ˌkɪk"
+  },
+  {
+    "name": "free kick",
+    "trans": [
+      "任意球"
+    ],
+    "usphone": "ˌfriː ˈkɪk",
+    "ukphone": "ˌfriː ˈkɪk"
+  },
+  {
+    "name": "corner kick",
+    "trans": [
+      "角球"
+    ],
+    "usphone": "ˈkɔːrnər ˌkɪk",
+    "ukphone": "ˈkɔːnə ˌkɪk"
+  },
+  {
+    "name": "yellow card",
+    "trans": [
+      "黄牌"
+    ],
+    "usphone": "ˌjeloʊ ˈkɑːrd",
+    "ukphone": "ˌjeləʊ ˈkɑːd"
+  },
+  {
+    "name": "red card",
+    "trans": [
+      "红牌"
+    ],
+    "usphone": "ˌred ˈkɑːrd",
+    "ukphone": "ˌred ˈkɑːd"
+  },
+  {
+    "name": "stoppage time",
+    "trans": [
+      "伤停补时"
+    ],
+    "usphone": "ˈstɑːpɪdʒ ˌtaɪm",
+    "ukphone": "ˈstɒpɪdʒ ˌtaɪm"
+  },
+  {
+    "name": "extra time",
+    "trans": [
+      "足球加时赛"
+    ],
+    "usphone": "ˌekstrə ˈtaɪm",
+    "ukphone": "ˌekstrə ˈtaɪm"
+  },
+  {
+    "name": "relegation",
+    "trans": [
+      "降级"
+    ],
+    "usphone": "ˌreləˈɡeɪʃən",
+    "ukphone": "ˌrelɪˈɡeɪʃən"
+  },
+  {
+    "name": "own goal",
+    "trans": [
+      "乌龙球"
+    ],
+    "usphone": "ˌoʊn ˈɡoʊl",
+    "ukphone": "ˌəʊn ˈɡəʊl"
+  },
+  {
+    "name": "throw-in",
+    "trans": [
+      "掷界外球"
+    ],
+    "usphone": "ˈθroʊ ɪn",
+    "ukphone": "ˈθrəʊ ɪn"
+  },
+  {
+    "name": "goal kick",
+    "trans": [
+      "球门球"
+    ],
+    "usphone": "ˈɡoʊl ˌkɪk",
+    "ukphone": "ˈɡəʊl ˌkɪk"
+  },
+  {
+    "name": "video review",
+    "trans": [
+      "录像回看",
+      "视频复核"
+    ],
+    "usphone": "ˈvɪdioʊ rɪˌvjuː",
+    "ukphone": "ˈvɪdiəʊ rɪˌvjuː"
+  },
+  {
+    "name": "substitution",
+    "trans": [
+      "换人"
+    ],
+    "usphone": "ˌsʌbstəˈtuːʃən",
+    "ukphone": "ˌsʌbstɪˈtjuːʃən"
+  },
+  {
+    "name": "play-by-play",
+    "trans": [
+      "实况解说"
+    ],
+    "usphone": "ˌpleɪ baɪ ˈpleɪ",
+    "ukphone": "ˌpleɪ baɪ ˈpleɪ"
+  }
+]

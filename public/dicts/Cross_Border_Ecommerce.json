@@ -1,0 +1,2632 @@
+[
+  {
+    "name": "storefront",
+    "trans": [
+      "网店门面；线上店铺"
+    ],
+    "usphone": "ˈstɔːrfrʌnt",
+    "ukphone": "ˈstɔːfrʌnt"
+  },
+  {
+    "name": "SKU",
+    "trans": [
+      "库存单位；单品编码"
+    ],
+    "usphone": "ˌɛs keɪ ˈjuː",
+    "ukphone": "ˌes keɪ ˈjuː"
+  },
+  {
+    "name": "product listing",
+    "trans": [
+      "商品详情页；产品上架信息"
+    ],
+    "usphone": "ˈprɑːdʌkt ˈlɪstɪŋ",
+    "ukphone": "ˈprɒdʌkt ˈlɪstɪŋ"
+  },
+  {
+    "name": "bullet points",
+    "trans": [
+      "五点描述；要点列表"
+    ],
+    "usphone": "ˈbʊlɪt pɔɪnts",
+    "ukphone": "ˈbʊlɪt pɔɪnts"
+  },
+  {
+    "name": "A+ content",
+    "trans": [
+      "亚马逊图文版详情内容"
+    ],
+    "usphone": "ˌeɪ ˈplʌs ˈkɑːntent",
+    "ukphone": "ˌeɪ ˈplʌs ˈkɒntent"
+  },
+  {
+    "name": "hero image",
+    "trans": [
+      "首屏主视觉图；主打大图"
+    ],
+    "usphone": "ˈhɪroʊ ˈɪmɪdʒ",
+    "ukphone": "ˈhɪərəʊ ˈɪmɪdʒ"
+  },
+  {
+    "name": "alt text",
+    "trans": [
+      "图片替代文本"
+    ],
+    "usphone": "ˈɔːlt tekst",
+    "ukphone": "ˈɒlt tekst"
+  },
+  {
+    "name": "keyword ranking",
+    "trans": [
+      "关键词排名"
+    ],
+    "usphone": "ˈkiːwɜːrd ˈræŋkɪŋ",
+    "ukphone": "ˈkiːwɜːd ˈræŋkɪŋ"
+  },
+  {
+    "name": "organic traffic",
+    "trans": [
+      "自然流量"
+    ],
+    "usphone": "ɔːrˈɡænɪk ˈtræfɪk",
+    "ukphone": "ɔːˈɡænɪk ˈtræfɪk"
+  },
+  {
+    "name": "storefront theme",
+    "trans": [
+      "店铺主题模板"
+    ],
+    "usphone": "ˈstɔːrfrʌnt θiːm",
+    "ukphone": "ˈstɔːfrʌnt θiːm"
+  },
+  {
+    "name": "merchandising",
+    "trans": [
+      "商品陈列与营销策划"
+    ],
+    "usphone": "ˈmɜːrtʃəndaɪzɪŋ",
+    "ukphone": "ˈmɜːtʃəndaɪzɪŋ"
+  },
+  {
+    "name": "private label",
+    "trans": [
+      "自有品牌；贴牌"
+    ],
+    "usphone": "ˈpraɪvət ˈleɪbəl",
+    "ukphone": "ˈpraɪvət ˈleɪbəl"
+  },
+  {
+    "name": "white label",
+    "trans": [
+      "白标产品；通用贴牌"
+    ],
+    "usphone": "ˌwaɪt ˈleɪbəl",
+    "ukphone": "ˌwaɪt ˈleɪbəl"
+  },
+  {
+    "name": "brand story",
+    "trans": [
+      "品牌故事"
+    ],
+    "usphone": "brænd ˈstɔːri",
+    "ukphone": "brænd ˈstɔːri"
+  },
+  {
+    "name": "brand identity",
+    "trans": [
+      "品牌识别体系；品牌形象"
+    ],
+    "usphone": "brænd aɪˈdentəti",
+    "ukphone": "brænd aɪˈdentəti"
+  },
+  {
+    "name": "brand voice",
+    "trans": [
+      "品牌语调；话术风格"
+    ],
+    "usphone": "brænd vɔɪs",
+    "ukphone": "brænd vɔɪs"
+  },
+  {
+    "name": "brand registry",
+    "trans": [
+      "平台品牌备案"
+    ],
+    "usphone": "brænd ˈredʒɪstri",
+    "ukphone": "brænd ˈredʒɪstri"
+  },
+  {
+    "name": "value proposition",
+    "trans": [
+      "价值主张；核心卖点"
+    ],
+    "usphone": "ˈvæljuː ˌprɑːpəˈzɪʃən",
+    "ukphone": "ˈvæljuː ˌprɒpəˈzɪʃən"
+  },
+  {
+    "name": "unique selling point",
+    "trans": [
+      "独特卖点"
+    ],
+    "usphone": "juˈniːk ˈselɪŋ pɔɪnt",
+    "ukphone": "juˈniːk ˈselɪŋ pɔɪnt"
+  },
+  {
+    "name": "target audience",
+    "trans": [
+      "目标受众"
+    ],
+    "usphone": "ˈtɑːrɡɪt ˈɔːdiəns",
+    "ukphone": "ˈtɑːɡɪt ˈɔːdiəns"
+  },
+  {
+    "name": "buyer persona",
+    "trans": [
+      "买家画像"
+    ],
+    "usphone": "ˈbaɪər pərˈsoʊnə",
+    "ukphone": "ˈbaɪə pəˈsəʊnə"
+  },
+  {
+    "name": "niche market",
+    "trans": [
+      "细分市场；利基市场"
+    ],
+    "usphone": "niːʃ ˈmɑːrkɪt",
+    "ukphone": "niːʃ ˈmɑːkɪt"
+  },
+  {
+    "name": "product page",
+    "trans": [
+      "产品页面"
+    ],
+    "usphone": "ˈprɑːdʌkt peɪdʒ",
+    "ukphone": "ˈprɒdʌkt peɪdʒ"
+  },
+  {
+    "name": "landing page",
+    "trans": [
+      "落地页"
+    ],
+    "usphone": "ˈlændɪŋ peɪdʒ",
+    "ukphone": "ˈlændɪŋ peɪdʒ"
+  },
+  {
+    "name": "collection page",
+    "trans": [
+      "商品系列页；分类聚合页"
+    ],
+    "usphone": "kəˈlekʃən peɪdʒ",
+    "ukphone": "kəˈlekʃən peɪdʒ"
+  },
+  {
+    "name": "site navigation",
+    "trans": [
+      "网站导航"
+    ],
+    "usphone": "saɪt ˌnævɪˈɡeɪʃən",
+    "ukphone": "saɪt ˌnævɪˈɡeɪʃən"
+  },
+  {
+    "name": "breadcrumb trail",
+    "trans": [
+      "面包屑导航路径"
+    ],
+    "usphone": "ˈbredkrʌm treɪl",
+    "ukphone": "ˈbredkrʌm treɪl"
+  },
+  {
+    "name": "mega menu",
+    "trans": [
+      "大型下拉菜单"
+    ],
+    "usphone": "ˈmeɡə ˈmenjuː",
+    "ukphone": "ˈmeɡə ˈmenjuː"
+  },
+  {
+    "name": "call to action",
+    "trans": [
+      "行动号召按钮或文案"
+    ],
+    "usphone": "ˌkɔːl tu ˈækʃən",
+    "ukphone": "ˌkɔːl tu ˈækʃən"
+  },
+  {
+    "name": "above the fold",
+    "trans": [
+      "首屏区域"
+    ],
+    "usphone": "əˈbʌv ðə foʊld",
+    "ukphone": "əˈbʌv ðə fəʊld"
+  },
+  {
+    "name": "add to cart",
+    "trans": [
+      "加入购物车"
+    ],
+    "usphone": "ˌæd tə ˈkɑːrt",
+    "ukphone": "ˌæd tə ˈkɑːt"
+  },
+  {
+    "name": "checkout flow",
+    "trans": [
+      "结账流程"
+    ],
+    "usphone": "ˈtʃekaʊt floʊ",
+    "ukphone": "ˈtʃekaʊt fləʊ"
+  },
+  {
+    "name": "conversion rate",
+    "trans": [
+      "转化率"
+    ],
+    "usphone": "kənˈvɜːrʒən reɪt",
+    "ukphone": "kənˈvɜːʃən reɪt"
+  },
+  {
+    "name": "bounce rate",
+    "trans": [
+      "跳出率"
+    ],
+    "usphone": "baʊns reɪt",
+    "ukphone": "baʊns reɪt"
+  },
+  {
+    "name": "click-through rate",
+    "trans": [
+      "点击率"
+    ],
+    "usphone": "ˈklɪk θruː reɪt",
+    "ukphone": "ˈklɪk θruː reɪt"
+  },
+  {
+    "name": "search intent",
+    "trans": [
+      "搜索意图"
+    ],
+    "usphone": "sɜːrtʃ ɪnˈtent",
+    "ukphone": "sɜːtʃ ɪnˈtent"
+  },
+  {
+    "name": "search volume",
+    "trans": [
+      "搜索量"
+    ],
+    "usphone": "sɜːrtʃ ˈvɑːljuːm",
+    "ukphone": "sɜːtʃ ˈvɒljuːm"
+  },
+  {
+    "name": "long-tail keyword",
+    "trans": [
+      "长尾关键词"
+    ],
+    "usphone": "ˌlɔːŋ teɪl ˈkiːwɜːrd",
+    "ukphone": "ˌlɒŋ teɪl ˈkiːwɜːd"
+  },
+  {
+    "name": "backend keywords",
+    "trans": [
+      "后台搜索关键词"
+    ],
+    "usphone": "ˈbækend ˈkiːwɜːrdz",
+    "ukphone": "ˈbækend ˈkiːwɜːdz"
+  },
+  {
+    "name": "keyword stuffing",
+    "trans": [
+      "关键词堆砌"
+    ],
+    "usphone": "ˈkiːwɜːrd ˈstʌfɪŋ",
+    "ukphone": "ˈkiːwɜːd ˈstʌfɪŋ"
+  },
+  {
+    "name": "meta description",
+    "trans": [
+      "元描述；搜索结果摘要"
+    ],
+    "usphone": "ˈmetə dɪˈskrɪpʃən",
+    "ukphone": "ˈmetə dɪˈskrɪpʃən"
+  },
+  {
+    "name": "ROAS",
+    "trans": [
+      "广告支出回报率"
+    ],
+    "usphone": "ˈroʊæs",
+    "ukphone": "ˈrəʊæs"
+  },
+  {
+    "name": "CPA",
+    "trans": [
+      "单次获客成本",
+      "单次行动成本"
+    ],
+    "usphone": "ˌsiː piː ˈeɪ",
+    "ukphone": "ˌsiː piː ˈeɪ"
+  },
+  {
+    "name": "CPC",
+    "trans": [
+      "单次点击费用"
+    ],
+    "usphone": "ˌsiː piː ˈsiː",
+    "ukphone": "ˌsiː piː ˈsiː"
+  },
+  {
+    "name": "CTR",
+    "trans": [
+      "点击率"
+    ],
+    "usphone": "ˌsiː tiː ˈɑːr",
+    "ukphone": "ˌsiː tiː ˈɑː"
+  },
+  {
+    "name": "CPM",
+    "trans": [
+      "千次展示费用"
+    ],
+    "usphone": "ˌsiː piː ˈem",
+    "ukphone": "ˌsiː piː ˈem"
+  },
+  {
+    "name": "ad spend",
+    "trans": [
+      "广告花费",
+      "广告支出"
+    ],
+    "usphone": "ˈæd spend",
+    "ukphone": "ˈæd spend"
+  },
+  {
+    "name": "lookalike audience",
+    "trans": [
+      "相似受众",
+      "类似人群"
+    ],
+    "usphone": "ˈlʊkəlaɪk ˈɔːdiəns",
+    "ukphone": "ˈlʊkəlaɪk ˈɔːdiəns"
+  },
+  {
+    "name": "retargeting",
+    "trans": [
+      "再营销",
+      "重定向广告"
+    ],
+    "usphone": "ˌriːˈtɑːrɡɪtɪŋ",
+    "ukphone": "ˌriːˈtɑːɡɪtɪŋ"
+  },
+  {
+    "name": "attribution window",
+    "trans": [
+      "归因窗口期"
+    ],
+    "usphone": "ˌætrɪˈbjuːʃən ˈwɪndoʊ",
+    "ukphone": "ˌætrɪˈbjuːʃən ˈwɪndəʊ"
+  },
+  {
+    "name": "creative fatigue",
+    "trans": [
+      "素材疲劳",
+      "创意衰退"
+    ],
+    "usphone": "kriˈeɪtɪv fəˈtiːɡ",
+    "ukphone": "kriˈeɪtɪv fəˈtiːɡ"
+  },
+  {
+    "name": "split test",
+    "trans": [
+      "拆分测试",
+      "对照实验"
+    ],
+    "usphone": "ˈsplɪt test",
+    "ukphone": "ˈsplɪt test"
+  },
+  {
+    "name": "affiliate marketing",
+    "trans": [
+      "联盟营销"
+    ],
+    "usphone": "əˈfɪliət ˈmɑːrkɪtɪŋ",
+    "ukphone": "əˈfɪliət ˈmɑːkɪtɪŋ"
+  },
+  {
+    "name": "influencer seeding",
+    "trans": [
+      "达人寄样种草"
+    ],
+    "usphone": "ˈɪnfluənsər ˈsiːdɪŋ",
+    "ukphone": "ˈɪnfluənsə ˈsiːdɪŋ"
+  },
+  {
+    "name": "impression share",
+    "trans": [
+      "展示份额",
+      "曝光占比"
+    ],
+    "usphone": "ɪmˈpreʃən ʃer",
+    "ukphone": "ɪmˈpreʃən ʃeə"
+  },
+  {
+    "name": "frequency cap",
+    "trans": [
+      "频次上限"
+    ],
+    "usphone": "ˈfriːkwənsi kæp",
+    "ukphone": "ˈfriːkwənsi kæp"
+  },
+  {
+    "name": "ad creative",
+    "trans": [
+      "广告素材",
+      "广告创意"
+    ],
+    "usphone": "ˈæd kriˌeɪtɪv",
+    "ukphone": "ˈæd kriˌeɪtɪv"
+  },
+  {
+    "name": "bid strategy",
+    "trans": [
+      "出价策略"
+    ],
+    "usphone": "ˈbɪd ˌstrætədʒi",
+    "ukphone": "ˈbɪd ˌstrætədʒi"
+  },
+  {
+    "name": "daily budget",
+    "trans": [
+      "每日预算",
+      "日预算"
+    ],
+    "usphone": "ˈdeɪli ˈbʌdʒɪt",
+    "ukphone": "ˈdeɪli ˈbʌdʒɪt"
+  },
+  {
+    "name": "custom audience",
+    "trans": [
+      "自定义受众"
+    ],
+    "usphone": "ˈkʌstəm ˈɔːdiəns",
+    "ukphone": "ˈkʌstəm ˈɔːdiəns"
+  },
+  {
+    "name": "cold traffic",
+    "trans": [
+      "冷流量",
+      "陌生流量"
+    ],
+    "usphone": "ˈkoʊld ˈtræfɪk",
+    "ukphone": "ˈkəʊld ˈtræfɪk"
+  },
+  {
+    "name": "first-party data",
+    "trans": [
+      "第一方数据"
+    ],
+    "usphone": "ˌfɜːrst ˈpɑːrti ˈdeɪtə",
+    "ukphone": "ˌfɜːst ˈpɑːti ˈdeɪtə"
+  },
+  {
+    "name": "tracking pixel",
+    "trans": [
+      "追踪像素"
+    ],
+    "usphone": "ˈtrækɪŋ ˈpɪksəl",
+    "ukphone": "ˈtrækɪŋ ˈpɪksəl"
+  },
+  {
+    "name": "conversions API",
+    "trans": [
+      "转化接口",
+      "服务端转化回传"
+    ],
+    "usphone": "kənˈvɜːrʒənz ˌeɪ piː ˈaɪ",
+    "ukphone": "kənˈvɜːʃənz ˌeɪ piː ˈaɪ"
+  },
+  {
+    "name": "UTM parameters",
+    "trans": [
+      "链接追踪参数"
+    ],
+    "usphone": "ˌjuː tiː ˈem pəˈræmɪtərz",
+    "ukphone": "ˌjuː tiː ˈem pəˈræmɪtəz"
+  },
+  {
+    "name": "last-click attribution",
+    "trans": [
+      "末次点击归因"
+    ],
+    "usphone": "ˌlæst ˈklɪk ˌætrɪˈbjuːʃən",
+    "ukphone": "ˌlɑːst ˈklɪk ˌætrɪˈbjuːʃən"
+  },
+  {
+    "name": "incrementality",
+    "trans": [
+      "增量效果",
+      "增量性"
+    ],
+    "usphone": "ˌɪŋkrəmenˈtæləti",
+    "ukphone": "ˌɪŋkrəmenˈtæləti"
+  },
+  {
+    "name": "customer acquisition cost",
+    "trans": [
+      "获客成本"
+    ],
+    "usphone": "ˈkʌstəmər ˌækwɪˈzɪʃən kɔːst",
+    "ukphone": "ˈkʌstəmə ˌækwɪˈzɪʃən kɒst"
+  },
+  {
+    "name": "lifetime value",
+    "trans": [
+      "客户终身价值"
+    ],
+    "usphone": "ˈlaɪftaɪm ˈvæljuː",
+    "ukphone": "ˈlaɪftaɪm ˈvæljuː"
+  },
+  {
+    "name": "average order value",
+    "trans": [
+      "平均订单金额",
+      "客单价"
+    ],
+    "usphone": "ˈævərɪdʒ ˈɔːrdər ˈvæljuː",
+    "ukphone": "ˈævərɪdʒ ˈɔːdə ˈvæljuː"
+  },
+  {
+    "name": "click fraud",
+    "trans": [
+      "点击欺诈",
+      "恶意点击"
+    ],
+    "usphone": "ˈklɪk frɔːd",
+    "ukphone": "ˈklɪk frɔːd"
+  },
+  {
+    "name": "negative keywords",
+    "trans": [
+      "否定关键词"
+    ],
+    "usphone": "ˈneɡətɪv ˈkiːwɜːrdz",
+    "ukphone": "ˈneɡətɪv ˈkiːwɜːdz"
+  },
+  {
+    "name": "quality score",
+    "trans": [
+      "质量得分"
+    ],
+    "usphone": "ˈkwɑːləti skɔːr",
+    "ukphone": "ˈkwɒləti skɔː"
+  },
+  {
+    "name": "sales funnel",
+    "trans": [
+      "销售漏斗"
+    ],
+    "usphone": "seɪlz ˈfʌnəl",
+    "ukphone": "seɪlz ˈfʌnəl"
+  },
+  {
+    "name": "cart abandonment",
+    "trans": [
+      "弃购；加购未付款"
+    ],
+    "usphone": "kɑrt əˈbændənmənt",
+    "ukphone": "kɑːt əˈbændənmənt"
+  },
+  {
+    "name": "checkout friction",
+    "trans": [
+      "结账阻力"
+    ],
+    "usphone": "ˈtʃɛkaʊt ˈfrɪkʃən",
+    "ukphone": "ˈtʃekaʊt ˈfrɪkʃən"
+  },
+  {
+    "name": "upsell",
+    "trans": [
+      "向上销售；升级推销"
+    ],
+    "usphone": "ˈʌpˌsɛl",
+    "ukphone": "ˈʌpˌsel"
+  },
+  {
+    "name": "cross-sell",
+    "trans": [
+      "交叉销售；搭配推荐"
+    ],
+    "usphone": "ˈkrɔsˌsɛl",
+    "ukphone": "ˈkrɒsˌsel"
+  },
+  {
+    "name": "bundle pricing",
+    "trans": [
+      "组合定价"
+    ],
+    "usphone": "ˈbʌndəl ˈpraɪsɪŋ",
+    "ukphone": "ˈbʌndəl ˈpraɪsɪŋ"
+  },
+  {
+    "name": "flash sale",
+    "trans": [
+      "限时抢购；秒杀"
+    ],
+    "usphone": "flæʃ seɪl",
+    "ukphone": "flæʃ seɪl"
+  },
+  {
+    "name": "promo code",
+    "trans": [
+      "优惠码；促销代码"
+    ],
+    "usphone": "ˈproʊmoʊ koʊd",
+    "ukphone": "ˈprəʊməʊ kəʊd"
+  },
+  {
+    "name": "repeat purchase",
+    "trans": [
+      "复购"
+    ],
+    "usphone": "rɪˈpit ˈpɝtʃəs",
+    "ukphone": "rɪˈpiːt ˈpɜːtʃəs"
+  },
+  {
+    "name": "churn",
+    "trans": [
+      "客户流失"
+    ],
+    "usphone": "tʃɝn",
+    "ukphone": "tʃɜːn"
+  },
+  {
+    "name": "customer retention",
+    "trans": [
+      "客户留存"
+    ],
+    "usphone": "ˈkʌstəmər rɪˈtɛnʃən",
+    "ukphone": "ˈkʌstəmə rɪˈtenʃən"
+  },
+  {
+    "name": "loyalty program",
+    "trans": [
+      "会员忠诚计划"
+    ],
+    "usphone": "ˈlɔɪəlti ˈproʊɡræm",
+    "ukphone": "ˈlɔɪəlti ˈprəʊɡræm"
+  },
+  {
+    "name": "free shipping threshold",
+    "trans": [
+      "包邮门槛"
+    ],
+    "usphone": "fri ˈʃɪpɪŋ ˈθrɛʃˌhoʊld",
+    "ukphone": "friː ˈʃɪpɪŋ ˈθreʃhəʊld"
+  },
+  {
+    "name": "dynamic pricing",
+    "trans": [
+      "动态定价"
+    ],
+    "usphone": "daɪˈnæmɪk ˈpraɪsɪŋ",
+    "ukphone": "daɪˈnæmɪk ˈpraɪsɪŋ"
+  },
+  {
+    "name": "price anchoring",
+    "trans": [
+      "价格锚定"
+    ],
+    "usphone": "praɪs ˈæŋkərɪŋ",
+    "ukphone": "praɪs ˈæŋkərɪŋ"
+  },
+  {
+    "name": "charm pricing",
+    "trans": [
+      "尾数定价；魅力定价"
+    ],
+    "usphone": "tʃɑrm ˈpraɪsɪŋ",
+    "ukphone": "tʃɑːm ˈpraɪsɪŋ"
+  },
+  {
+    "name": "tiered discount",
+    "trans": [
+      "阶梯折扣"
+    ],
+    "usphone": "tɪrd ˈdɪskaʊnt",
+    "ukphone": "tɪəd ˈdɪskaʊnt"
+  },
+  {
+    "name": "markdown",
+    "trans": [
+      "降价；减价幅度"
+    ],
+    "usphone": "ˈmɑrkˌdaʊn",
+    "ukphone": "ˈmɑːkdaʊn"
+  },
+  {
+    "name": "profit margin",
+    "trans": [
+      "利润率"
+    ],
+    "usphone": "ˈprɑfət ˈmɑrdʒən",
+    "ukphone": "ˈprɒfɪt ˈmɑːdʒɪn"
+  },
+  {
+    "name": "landed cost",
+    "trans": [
+      "到岸总成本"
+    ],
+    "usphone": "ˈlændɪd kɔst",
+    "ukphone": "ˈlændɪd kɒst"
+  },
+  {
+    "name": "limited-time offer",
+    "trans": [
+      "限时优惠"
+    ],
+    "usphone": "ˈlɪmətəd taɪm ˈɔfər",
+    "ukphone": "ˈlɪmɪtɪd taɪm ˈɒfə"
+  },
+  {
+    "name": "countdown timer",
+    "trans": [
+      "倒计时器"
+    ],
+    "usphone": "ˈkaʊntˌdaʊn ˈtaɪmər",
+    "ukphone": "ˈkaʊntdaʊn ˈtaɪmə"
+  },
+  {
+    "name": "scarcity",
+    "trans": [
+      "稀缺感；稀缺营销"
+    ],
+    "usphone": "ˈskɛrsəti",
+    "ukphone": "ˈskeəsəti"
+  },
+  {
+    "name": "social proof",
+    "trans": [
+      "社会认同；从众背书"
+    ],
+    "usphone": "ˈsoʊʃəl pruf",
+    "ukphone": "ˈsəʊʃəl pruːf"
+  },
+  {
+    "name": "trust badge",
+    "trans": [
+      "信任标识"
+    ],
+    "usphone": "trʌst bædʒ",
+    "ukphone": "trʌst bædʒ"
+  },
+  {
+    "name": "add-to-cart rate",
+    "trans": [
+      "加购率"
+    ],
+    "usphone": "ˌæd tə ˈkɑrt reɪt",
+    "ukphone": "ˌæd tə ˈkɑːt reɪt"
+  },
+  {
+    "name": "one-click checkout",
+    "trans": [
+      "一键结账"
+    ],
+    "usphone": "ˌwʌn klɪk ˈtʃɛkaʊt",
+    "ukphone": "ˌwʌn klɪk ˈtʃekaʊt"
+  },
+  {
+    "name": "buy now, pay later",
+    "trans": [
+      "先买后付"
+    ],
+    "usphone": "baɪ naʊ peɪ ˈleɪtər",
+    "ukphone": "baɪ naʊ peɪ ˈleɪtə"
+  },
+  {
+    "name": "abandoned cart email",
+    "trans": [
+      "弃购挽回邮件"
+    ],
+    "usphone": "əˈbændənd kɑrt ˈiˌmeɪl",
+    "ukphone": "əˈbændənd kɑːt ˈiːmeɪl"
+  },
+  {
+    "name": "win-back campaign",
+    "trans": [
+      "流失客户召回活动"
+    ],
+    "usphone": "ˈwɪn bæk kæmˈpeɪn",
+    "ukphone": "ˈwɪn bæk kæmˈpeɪn"
+  },
+  {
+    "name": "email segmentation",
+    "trans": [
+      "邮件受众分层"
+    ],
+    "usphone": "ˈiˌmeɪl ˌsɛɡmənˈteɪʃən",
+    "ukphone": "ˈiːmeɪl ˌseɡmenˈteɪʃən"
+  },
+  {
+    "name": "personalized recommendations",
+    "trans": [
+      "个性化推荐"
+    ],
+    "usphone": "ˈpɝsənəˌlaɪzd ˌrɛkəmɛnˈdeɪʃənz",
+    "ukphone": "ˈpɜːsənəlaɪzd ˌrekəmenˈdeɪʃənz"
+  },
+  {
+    "name": "subscribe and save",
+    "trans": [
+      "订阅省（定期购优惠）"
+    ],
+    "usphone": "səbˈskraɪb ənd seɪv",
+    "ukphone": "səbˈskraɪb ənd seɪv"
+  },
+  {
+    "name": "referral program",
+    "trans": [
+      "推荐奖励计划；老带新"
+    ],
+    "usphone": "rɪˈfɝəl ˈproʊɡræm",
+    "ukphone": "rɪˈfɜːrəl ˈprəʊɡræm"
+  },
+  {
+    "name": "store credit",
+    "trans": [
+      "店铺余额；购物金"
+    ],
+    "usphone": "stɔr ˈkrɛdət",
+    "ukphone": "stɔː ˈkredɪt"
+  },
+  {
+    "name": "MOQ",
+    "trans": [
+      "最小起订量"
+    ],
+    "usphone": "ˌɛm oʊ ˈkju",
+    "ukphone": "ˌem əʊ ˈkjuː"
+  },
+  {
+    "name": "lead time",
+    "trans": [
+      "交货周期；备货提前期"
+    ],
+    "usphone": "ˈlid ˌtaɪm",
+    "ukphone": "ˈliːd ˌtaɪm"
+  },
+  {
+    "name": "factory audit",
+    "trans": [
+      "验厂；工厂审核"
+    ],
+    "usphone": "ˈfæktəri ˈɔdɪt",
+    "ukphone": "ˈfæktəri ˈɔːdɪt"
+  },
+  {
+    "name": "quality inspection",
+    "trans": [
+      "质量检验；验货"
+    ],
+    "usphone": "ˈkwɑləti ɪnˈspɛkʃən",
+    "ukphone": "ˈkwɒləti ɪnˈspekʃn"
+  },
+  {
+    "name": "defect rate",
+    "trans": [
+      "不良率；缺陷率"
+    ],
+    "usphone": "ˈdiˌfɛkt ˌreɪt",
+    "ukphone": "ˈdiːfekt ˌreɪt"
+  },
+  {
+    "name": "safety stock",
+    "trans": [
+      "安全库存"
+    ],
+    "usphone": "ˈseɪfti ˌstɑk",
+    "ukphone": "ˈseɪfti ˌstɒk"
+  },
+  {
+    "name": "stockout",
+    "trans": [
+      "缺货；断货"
+    ],
+    "usphone": "ˈstɑkˌaʊt",
+    "ukphone": "ˈstɒkaʊt"
+  },
+  {
+    "name": "dead stock",
+    "trans": [
+      "呆滞库存；死库存"
+    ],
+    "usphone": "ˌdɛd ˈstɑk",
+    "ukphone": "ˌded ˈstɒk"
+  },
+  {
+    "name": "SKU rationalization",
+    "trans": [
+      "产品型号精简；品项优化"
+    ],
+    "usphone": "ˌɛs keɪ ˈju ˌræʃənələˈzeɪʃən",
+    "ukphone": "ˌes keɪ ˈjuː ˌræʃnəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "bill of materials",
+    "trans": [
+      "物料清单（BOM）"
+    ],
+    "usphone": "ˌbɪl əv məˈtɪriəlz",
+    "ukphone": "ˌbɪl əv məˈtɪəriəlz"
+  },
+  {
+    "name": "tooling cost",
+    "trans": [
+      "开模费；工装费用"
+    ],
+    "usphone": "ˈtulɪŋ ˌkɔst",
+    "ukphone": "ˈtuːlɪŋ ˌkɒst"
+  },
+  {
+    "name": "OEM",
+    "trans": [
+      "代工生产；原始设备制造商"
+    ],
+    "usphone": "ˌoʊ i ˈɛm",
+    "ukphone": "ˌəʊ iː ˈem"
+  },
+  {
+    "name": "ODM",
+    "trans": [
+      "原始设计制造商；贴牌设计生产"
+    ],
+    "usphone": "ˌoʊ di ˈɛm",
+    "ukphone": "ˌəʊ diː ˈem"
+  },
+  {
+    "name": "golden sample",
+    "trans": [
+      "金样；封样"
+    ],
+    "usphone": "ˌɡoʊldən ˈsæmpəl",
+    "ukphone": "ˌɡəʊldən ˈsɑːmpl"
+  },
+  {
+    "name": "prototype",
+    "trans": [
+      "原型样机；手板"
+    ],
+    "usphone": "ˈproʊtəˌtaɪp",
+    "ukphone": "ˈprəʊtətaɪp"
+  },
+  {
+    "name": "mass production",
+    "trans": [
+      "量产；大货生产"
+    ],
+    "usphone": "ˌmæs prəˈdʌkʃən",
+    "ukphone": "ˌmæs prəˈdʌkʃn"
+  },
+  {
+    "name": "pilot run",
+    "trans": [
+      "试产；小批量试制"
+    ],
+    "usphone": "ˈpaɪlət ˌrʌn",
+    "ukphone": "ˈpaɪlət ˌrʌn"
+  },
+  {
+    "name": "injection mold",
+    "trans": [
+      "注塑模具"
+    ],
+    "usphone": "ɪnˈdʒɛkʃən ˌmoʊld",
+    "ukphone": "ɪnˈdʒekʃn ˌməʊld"
+  },
+  {
+    "name": "sourcing agent",
+    "trans": [
+      "采购代理"
+    ],
+    "usphone": "ˈsɔrsɪŋ ˌeɪdʒənt",
+    "ukphone": "ˈsɔːsɪŋ ˌeɪdʒənt"
+  },
+  {
+    "name": "supplier vetting",
+    "trans": [
+      "供应商审查筛选"
+    ],
+    "usphone": "səˈplaɪər ˌvɛtɪŋ",
+    "ukphone": "səˈplaɪə ˌvetɪŋ"
+  },
+  {
+    "name": "request for quotation",
+    "trans": [
+      "询价单（RFQ）"
+    ],
+    "usphone": "rɪˈkwɛst fər kwoʊˈteɪʃən",
+    "ukphone": "rɪˈkwest fə kwəʊˈteɪʃn"
+  },
+  {
+    "name": "unit price",
+    "trans": [
+      "单价"
+    ],
+    "usphone": "ˈjunɪt ˌpraɪs",
+    "ukphone": "ˈjuːnɪt ˌpraɪs"
+  },
+  {
+    "name": "purchase order",
+    "trans": [
+      "采购订单（PO）"
+    ],
+    "usphone": "ˈpɜrtʃəs ˌɔrdər",
+    "ukphone": "ˈpɜːtʃəs ˌɔːdə"
+  },
+  {
+    "name": "proforma invoice",
+    "trans": [
+      "形式发票（PI）"
+    ],
+    "usphone": "proʊˈfɔrmə ˈɪnˌvɔɪs",
+    "ukphone": "prəʊˈfɔːmə ˈɪnvɔɪs"
+  },
+  {
+    "name": "payment terms",
+    "trans": [
+      "付款条件；账期"
+    ],
+    "usphone": "ˈpeɪmənt ˌtɜrmz",
+    "ukphone": "ˈpeɪmənt ˌtɜːmz"
+  },
+  {
+    "name": "production capacity",
+    "trans": [
+      "产能"
+    ],
+    "usphone": "prəˈdʌkʃən kəˈpæsəti",
+    "ukphone": "prəˈdʌkʃn kəˈpæsəti"
+  },
+  {
+    "name": "contract manufacturer",
+    "trans": [
+      "代工制造商"
+    ],
+    "usphone": "ˈkɑnˌtrækt ˌmænjəˈfæktʃərər",
+    "ukphone": "ˈkɒntrækt ˌmænjuˈfæktʃərə"
+  },
+  {
+    "name": "raw material",
+    "trans": [
+      "原材料"
+    ],
+    "usphone": "ˌrɔ məˈtɪriəl",
+    "ukphone": "ˌrɔː məˈtɪəriəl"
+  },
+  {
+    "name": "AQL",
+    "trans": [
+      "可接受质量限"
+    ],
+    "usphone": "ˌeɪ kju ˈɛl",
+    "ukphone": "ˌeɪ kjuː ˈel"
+  },
+  {
+    "name": "rework",
+    "trans": [
+      "返工"
+    ],
+    "usphone": "ˈriˌwɜrk",
+    "ukphone": "ˈriːwɜːk"
+  },
+  {
+    "name": "corrective action",
+    "trans": [
+      "纠正措施"
+    ],
+    "usphone": "kəˈrɛktɪv ˈækʃən",
+    "ukphone": "kəˈrektɪv ˈækʃn"
+  },
+  {
+    "name": "compliance testing",
+    "trans": [
+      "合规检测"
+    ],
+    "usphone": "kəmˈplaɪəns ˌtɛstɪŋ",
+    "ukphone": "kəmˈplaɪəns ˌtestɪŋ"
+  },
+  {
+    "name": "packaging spec",
+    "trans": [
+      "包装规格书"
+    ],
+    "usphone": "ˈpækɪdʒɪŋ ˌspɛk",
+    "ukphone": "ˈpækɪdʒɪŋ ˌspek"
+  },
+  {
+    "name": "inventory turnover",
+    "trans": [
+      "库存周转率"
+    ],
+    "usphone": "ˈɪnvənˌtɔri ˈtɜrnˌoʊvər",
+    "ukphone": "ˈɪnvəntri ˈtɜːnˌəʊvə"
+  },
+  {
+    "name": "reorder point",
+    "trans": [
+      "再订货点；补货点"
+    ],
+    "usphone": "riˈɔrdər ˌpɔɪnt",
+    "ukphone": "riːˈɔːdə ˌpɔɪnt"
+  },
+  {
+    "name": "replenishment",
+    "trans": [
+      "补货"
+    ],
+    "usphone": "rɪˈplɛnɪʃmənt",
+    "ukphone": "rɪˈplenɪʃmənt"
+  },
+  {
+    "name": "demand forecasting",
+    "trans": [
+      "需求预测"
+    ],
+    "usphone": "dɪˈmænd ˌfɔrˌkæstɪŋ",
+    "ukphone": "dɪˈmɑːnd ˌfɔːkɑːstɪŋ"
+  },
+  {
+    "name": "overstock",
+    "trans": [
+      "库存积压；超量库存"
+    ],
+    "usphone": "ˈoʊvərˌstɑk",
+    "ukphone": "ˈəʊvəstɒk"
+  },
+  {
+    "name": "backorder",
+    "trans": [
+      "缺货预订；延期交货订单"
+    ],
+    "usphone": "ˈbækˌɔrdər",
+    "ukphone": "ˈbækˌɔːdə"
+  },
+  {
+    "name": "sell-through rate",
+    "trans": [
+      "售罄率；动销率"
+    ],
+    "usphone": "ˈsɛl θru ˌreɪt",
+    "ukphone": "ˈsel θruː ˌreɪt"
+  },
+  {
+    "name": "freight forwarder",
+    "trans": [
+      "货运代理；货代"
+    ],
+    "usphone": "ˈfreɪt ˌfɔrwərdər",
+    "ukphone": "ˈfreɪt ˌfɔːwədə"
+  },
+  {
+    "name": "air freight",
+    "trans": [
+      "空运；空运费"
+    ],
+    "usphone": "ˈer ˌfreɪt",
+    "ukphone": "ˈeə ˌfreɪt"
+  },
+  {
+    "name": "ocean freight",
+    "trans": [
+      "海运；海运费"
+    ],
+    "usphone": "ˈoʊʃən ˌfreɪt",
+    "ukphone": "ˈəʊʃən ˌfreɪt"
+  },
+  {
+    "name": "customs clearance",
+    "trans": [
+      "清关；通关"
+    ],
+    "usphone": "ˈkʌstəmz ˌklɪrəns",
+    "ukphone": "ˈkʌstəmz ˌklɪərəns"
+  },
+  {
+    "name": "HS code",
+    "trans": [
+      "海关编码；协调制度编码"
+    ],
+    "usphone": "ˌeɪtʃ ˈes koʊd",
+    "ukphone": "ˌeɪtʃ ˈes kəʊd"
+  },
+  {
+    "name": "Incoterms",
+    "trans": [
+      "国际贸易术语解释通则"
+    ],
+    "usphone": "ˈɪnkoʊˌtɜrmz",
+    "ukphone": "ˈɪnkəʊˌtɜːmz"
+  },
+  {
+    "name": "FOB",
+    "trans": [
+      "装运港船上交货"
+    ],
+    "usphone": "ˌef oʊ ˈbi",
+    "ukphone": "ˌef əʊ ˈbiː"
+  },
+  {
+    "name": "DDP",
+    "trans": [
+      "完税后交货"
+    ],
+    "usphone": "ˌdi di ˈpi",
+    "ukphone": "ˌdiː diː ˈpiː"
+  },
+  {
+    "name": "CIF",
+    "trans": [
+      "成本加保险费加运费"
+    ],
+    "usphone": "ˌsi aɪ ˈef",
+    "ukphone": "ˌsiː aɪ ˈef"
+  },
+  {
+    "name": "3PL",
+    "trans": [
+      "第三方物流服务商"
+    ],
+    "usphone": "ˌθri pi ˈel",
+    "ukphone": "ˌθriː piː ˈel"
+  },
+  {
+    "name": "last-mile delivery",
+    "trans": [
+      "末端配送；最后一公里配送"
+    ],
+    "usphone": "ˌlæst ˈmaɪl dɪˈlɪvəri",
+    "ukphone": "ˌlɑːst ˈmaɪl dɪˈlɪvəri"
+  },
+  {
+    "name": "fulfillment center",
+    "trans": [
+      "履约中心；订单配送仓"
+    ],
+    "usphone": "fʊlˈfɪlmənt ˌsentər",
+    "ukphone": "fʊlˈfɪlmənt ˌsentə"
+  },
+  {
+    "name": "tracking number",
+    "trans": [
+      "物流追踪号；运单号"
+    ],
+    "usphone": "ˈtrækɪŋ ˌnʌmbər",
+    "ukphone": "ˈtrækɪŋ ˌnʌmbə"
+  },
+  {
+    "name": "demurrage",
+    "trans": [
+      "滞期费；滞港费"
+    ],
+    "usphone": "dɪˈmɜrɪdʒ",
+    "ukphone": "dɪˈmʌrɪdʒ"
+  },
+  {
+    "name": "detention fee",
+    "trans": [
+      "滞箱费"
+    ],
+    "usphone": "dɪˈtenʃən fi",
+    "ukphone": "dɪˈtenʃən fiː"
+  },
+  {
+    "name": "bill of lading",
+    "trans": [
+      "提单"
+    ],
+    "usphone": "ˌbɪl əv ˈleɪdɪŋ",
+    "ukphone": "ˌbɪl əv ˈleɪdɪŋ"
+  },
+  {
+    "name": "air waybill",
+    "trans": [
+      "航空运单"
+    ],
+    "usphone": "ˈer ˌweɪbɪl",
+    "ukphone": "ˈeə ˌweɪbɪl"
+  },
+  {
+    "name": "commercial invoice",
+    "trans": [
+      "商业发票"
+    ],
+    "usphone": "kəˈmɜrʃəl ˈɪnvɔɪs",
+    "ukphone": "kəˈmɜːʃəl ˈɪnvɔɪs"
+  },
+  {
+    "name": "packing list",
+    "trans": [
+      "装箱单"
+    ],
+    "usphone": "ˈpækɪŋ lɪst",
+    "ukphone": "ˈpækɪŋ lɪst"
+  },
+  {
+    "name": "certificate of origin",
+    "trans": [
+      "原产地证书"
+    ],
+    "usphone": "sərˈtɪfɪkət əv ˈɔrɪdʒɪn",
+    "ukphone": "səˈtɪfɪkət əv ˈɒrɪdʒɪn"
+  },
+  {
+    "name": "import duty",
+    "trans": [
+      "进口关税"
+    ],
+    "usphone": "ˈɪmpɔrt ˌduti",
+    "ukphone": "ˈɪmpɔːt ˌdjuːti"
+  },
+  {
+    "name": "tariff",
+    "trans": [
+      "关税；关税税率"
+    ],
+    "usphone": "ˈtærɪf",
+    "ukphone": "ˈtærɪf"
+  },
+  {
+    "name": "de minimis threshold",
+    "trans": [
+      "小额免税门槛"
+    ],
+    "usphone": "ˌdeɪ ˈmɪnəmɪs ˈθreʃhoʊld",
+    "ukphone": "ˌdeɪ ˈmɪnɪmɪs ˈθreʃhəʊld"
+  },
+  {
+    "name": "customs broker",
+    "trans": [
+      "报关行；报关代理"
+    ],
+    "usphone": "ˈkʌstəmz ˌbroʊkər",
+    "ukphone": "ˈkʌstəmz ˌbrəʊkə"
+  },
+  {
+    "name": "customs declaration",
+    "trans": [
+      "报关单；海关申报"
+    ],
+    "usphone": "ˈkʌstəmz ˌdekləˈreɪʃən",
+    "ukphone": "ˈkʌstəmz ˌdekləˈreɪʃən"
+  },
+  {
+    "name": "importer of record",
+    "trans": [
+      "登记进口商；进口责任人"
+    ],
+    "usphone": "ɪmˈpɔrtər əv ˈrekərd",
+    "ukphone": "ɪmˈpɔːtər əv ˈrekɔːd"
+  },
+  {
+    "name": "bonded warehouse",
+    "trans": [
+      "保税仓库"
+    ],
+    "usphone": "ˈbɑndɪd ˈwerhaʊs",
+    "ukphone": "ˈbɒndɪd ˈweəhaʊs"
+  },
+  {
+    "name": "overseas warehouse",
+    "trans": [
+      "海外仓"
+    ],
+    "usphone": "ˌoʊvərˈsiz ˈwerhaʊs",
+    "ukphone": "ˌəʊvəˈsiːz ˈweəhaʊs"
+  },
+  {
+    "name": "cross-docking",
+    "trans": [
+      "越库作业；直接转运"
+    ],
+    "usphone": "ˈkrɔs ˌdɑkɪŋ",
+    "ukphone": "ˈkrɒs ˌdɒkɪŋ"
+  },
+  {
+    "name": "pick and pack",
+    "trans": [
+      "拣货打包"
+    ],
+    "usphone": "ˌpɪk ən ˈpæk",
+    "ukphone": "ˌpɪk ən ˈpæk"
+  },
+  {
+    "name": "inbound shipment",
+    "trans": [
+      "入库货件；到货批次"
+    ],
+    "usphone": "ˈɪnbaʊnd ˈʃɪpmənt",
+    "ukphone": "ˈɪnbaʊnd ˈʃɪpmənt"
+  },
+  {
+    "name": "transit time",
+    "trans": [
+      "运输时长；在途时间"
+    ],
+    "usphone": "ˈtrænzɪt ˌtaɪm",
+    "ukphone": "ˈtrænzɪt ˌtaɪm"
+  },
+  {
+    "name": "consolidation",
+    "trans": [
+      "拼货；集运"
+    ],
+    "usphone": "kənˌsɑləˈdeɪʃən",
+    "ukphone": "kənˌsɒlɪˈdeɪʃən"
+  },
+  {
+    "name": "full container load",
+    "trans": [
+      "整箱货"
+    ],
+    "usphone": "ˌfʊl kənˈteɪnər loʊd",
+    "ukphone": "ˌfʊl kənˈteɪnə ləʊd"
+  },
+  {
+    "name": "less than container load",
+    "trans": [
+      "拼箱货"
+    ],
+    "usphone": "ˌles ðən kənˈteɪnər loʊd",
+    "ukphone": "ˌles ðən kənˈteɪnə ləʊd"
+  },
+  {
+    "name": "dimensional weight",
+    "trans": [
+      "体积重量；抛重"
+    ],
+    "usphone": "dɪˈmenʃənəl weɪt",
+    "ukphone": "daɪˈmenʃənəl weɪt"
+  },
+  {
+    "name": "palletize",
+    "trans": [
+      "打托；码垛装盘"
+    ],
+    "usphone": "ˈpælətaɪz",
+    "ukphone": "ˈpælətaɪz"
+  },
+  {
+    "name": "drayage",
+    "trans": [
+      "港口短途拖车运输"
+    ],
+    "usphone": "ˈdreɪɪdʒ",
+    "ukphone": "ˈdreɪɪdʒ"
+  },
+  {
+    "name": "port congestion",
+    "trans": [
+      "港口拥堵"
+    ],
+    "usphone": "ˈpɔrt kənˌdʒestʃən",
+    "ukphone": "ˈpɔːt kənˌdʒestʃən"
+  },
+  {
+    "name": "FBA",
+    "trans": [
+      "亚马逊物流配送（平台代仓代发）"
+    ],
+    "usphone": "ˌɛf biː ˈeɪ",
+    "ukphone": "ˌef biː ˈeɪ"
+  },
+  {
+    "name": "FBM",
+    "trans": [
+      "卖家自发货"
+    ],
+    "usphone": "ˌɛf biː ˈɛm",
+    "ukphone": "ˌef biː ˈem"
+  },
+  {
+    "name": "Buy Box",
+    "trans": [
+      "黄金购物车（默认购买框）"
+    ],
+    "usphone": "ˈbaɪ bɑks",
+    "ukphone": "ˈbaɪ bɒks"
+  },
+  {
+    "name": "ASIN",
+    "trans": [
+      "亚马逊标准识别号"
+    ],
+    "usphone": "ˈeɪsɪn",
+    "ukphone": "ˈeɪsɪn"
+  },
+  {
+    "name": "Seller Central",
+    "trans": [
+      "卖家后台"
+    ],
+    "usphone": "ˈsɛlər ˈsɛntrəl",
+    "ukphone": "ˈselə ˈsentrəl"
+  },
+  {
+    "name": "Vendor Central",
+    "trans": [
+      "供应商后台（自营供货）"
+    ],
+    "usphone": "ˈvɛndər ˈsɛntrəl",
+    "ukphone": "ˈvendə ˈsentrəl"
+  },
+  {
+    "name": "storage fee",
+    "trans": [
+      "仓储费"
+    ],
+    "usphone": "ˈstɔrɪdʒ fi",
+    "ukphone": "ˈstɔːrɪdʒ fiː"
+  },
+  {
+    "name": "fulfillment fee",
+    "trans": [
+      "配送费（订单履约费）"
+    ],
+    "usphone": "fʊlˈfɪlmənt fi",
+    "ukphone": "fʊlˈfɪlmənt fiː"
+  },
+  {
+    "name": "referral fee",
+    "trans": [
+      "销售佣金"
+    ],
+    "usphone": "rɪˈfɜrəl fi",
+    "ukphone": "rɪˈfɜːrəl fiː"
+  },
+  {
+    "name": "inventory performance index",
+    "trans": [
+      "库存绩效指标（IPI分数）"
+    ],
+    "usphone": "ˈɪnvənˌtɔri pərˈfɔrməns ˈɪndɛks",
+    "ukphone": "ˈɪnvəntri pəˈfɔːməns ˈɪndeks"
+  },
+  {
+    "name": "listing hijacker",
+    "trans": [
+      "跟卖者（恶意抢占商品页的卖家）"
+    ],
+    "usphone": "ˈlɪstɪŋ ˈhaɪˌdʒækər",
+    "ukphone": "ˈlɪstɪŋ ˈhaɪdʒækə"
+  },
+  {
+    "name": "Sponsored Products",
+    "trans": [
+      "商品推广广告"
+    ],
+    "usphone": "ˈspɑnsərd ˈprɑdʌkts",
+    "ukphone": "ˈspɒnsəd ˈprɒdʌkts"
+  },
+  {
+    "name": "Sponsored Brands",
+    "trans": [
+      "品牌推广广告"
+    ],
+    "usphone": "ˈspɑnsərd ˈbrændz",
+    "ukphone": "ˈspɒnsəd ˈbrændz"
+  },
+  {
+    "name": "Lightning Deal",
+    "trans": [
+      "限时秒杀"
+    ],
+    "usphone": "ˈlaɪtnɪŋ dil",
+    "ukphone": "ˈlaɪtnɪŋ diːl"
+  },
+  {
+    "name": "Best Deal",
+    "trans": [
+      "周期促销活动（原七天秒杀类）"
+    ],
+    "usphone": "ˈbɛst dil",
+    "ukphone": "ˈbest diːl"
+  },
+  {
+    "name": "Prime Day",
+    "trans": [
+      "亚马逊会员日大促"
+    ],
+    "usphone": "ˈpraɪm deɪ",
+    "ukphone": "ˈpraɪm deɪ"
+  },
+  {
+    "name": "coupon",
+    "trans": [
+      "优惠券"
+    ],
+    "usphone": "ˈkupɑn",
+    "ukphone": "ˈkuːpɒn"
+  },
+  {
+    "name": "detail page",
+    "trans": [
+      "商品详情页"
+    ],
+    "usphone": "ˈditeɪl peɪdʒ",
+    "ukphone": "ˈdiːteɪl peɪdʒ"
+  },
+  {
+    "name": "Best Sellers Rank",
+    "trans": [
+      "热销排名（BSR）"
+    ],
+    "usphone": "ˈbɛst ˈsɛlərz ræŋk",
+    "ukphone": "ˈbest ˈseləz ræŋk"
+  },
+  {
+    "name": "Account Health",
+    "trans": [
+      "账户健康状况"
+    ],
+    "usphone": "əˈkaʊnt hɛlθ",
+    "ukphone": "əˈkaʊnt helθ"
+  },
+  {
+    "name": "order defect rate",
+    "trans": [
+      "订单缺陷率（ODR）"
+    ],
+    "usphone": "ˈɔrdər ˈdifɛkt reɪt",
+    "ukphone": "ˈɔːdə ˈdiːfekt reɪt"
+  },
+  {
+    "name": "late shipment rate",
+    "trans": [
+      "迟发率"
+    ],
+    "usphone": "leɪt ˈʃɪpmənt reɪt",
+    "ukphone": "leɪt ˈʃɪpmənt reɪt"
+  },
+  {
+    "name": "suspension",
+    "trans": [
+      "账户停用（封号）"
+    ],
+    "usphone": "səˈspɛnʃən",
+    "ukphone": "səˈspenʃn"
+  },
+  {
+    "name": "plan of action",
+    "trans": [
+      "整改行动计划（申诉书）"
+    ],
+    "usphone": "ˈplæn əv ˈækʃən",
+    "ukphone": "ˈplæn əv ˈækʃn"
+  },
+  {
+    "name": "A-to-z claim",
+    "trans": [
+      "亚马逊商城交易保障索赔"
+    ],
+    "usphone": "ˌeɪ tə ˈzi kleɪm",
+    "ukphone": "ˌeɪ tə ˈzed kleɪm"
+  },
+  {
+    "name": "chargeback",
+    "trans": [
+      "信用卡拒付"
+    ],
+    "usphone": "ˈtʃɑrdʒˌbæk",
+    "ukphone": "ˈtʃɑːdʒbæk"
+  },
+  {
+    "name": "reimbursement",
+    "trans": [
+      "赔偿款（费用返还）"
+    ],
+    "usphone": "ˌriɪmˈbɜrsmənt",
+    "ukphone": "ˌriːɪmˈbɜːsmənt"
+  },
+  {
+    "name": "removal order",
+    "trans": [
+      "库存移除订单"
+    ],
+    "usphone": "rɪˈmuvəl ˈɔrdər",
+    "ukphone": "rɪˈmuːvl ˈɔːdə"
+  },
+  {
+    "name": "stranded inventory",
+    "trans": [
+      "无在售信息的滞留库存"
+    ],
+    "usphone": "ˈstrændɪd ˈɪnvənˌtɔri",
+    "ukphone": "ˈstrændɪd ˈɪnvəntri"
+  },
+  {
+    "name": "restock limit",
+    "trans": [
+      "补货限额"
+    ],
+    "usphone": "ˈriˌstɑk ˈlɪmɪt",
+    "ukphone": "ˈriːstɒk ˈlɪmɪt"
+  },
+  {
+    "name": "FNSKU",
+    "trans": [
+      "亚马逊仓配商品条码编号"
+    ],
+    "usphone": "ˌɛf ˌɛn ˈɛs keɪ ˌju",
+    "ukphone": "ˌef ˌen ˈes keɪ ˌjuː"
+  },
+  {
+    "name": "commingled inventory",
+    "trans": [
+      "混合库存（混仓）"
+    ],
+    "usphone": "kəˈmɪŋɡəld ˈɪnvənˌtɔri",
+    "ukphone": "kəˈmɪŋɡld ˈɪnvəntri"
+  },
+  {
+    "name": "Multi-Channel Fulfillment",
+    "trans": [
+      "多渠道配送服务"
+    ],
+    "usphone": "ˌmʌlti ˈtʃænəl fʊlˈfɪlmənt",
+    "ukphone": "ˌmʌlti ˈtʃænl fʊlˈfɪlmənt"
+  },
+  {
+    "name": "payment gateway",
+    "trans": [
+      "支付网关"
+    ],
+    "usphone": "ˈpeɪmənt ˈɡeɪtweɪ",
+    "ukphone": "ˈpeɪmənt ˈɡeɪtweɪ"
+  },
+  {
+    "name": "fraud screening",
+    "trans": [
+      "欺诈筛查"
+    ],
+    "usphone": "frɔːd ˈskriːnɪŋ",
+    "ukphone": "frɔːd ˈskriːnɪŋ"
+  },
+  {
+    "name": "settlement cycle",
+    "trans": [
+      "结算周期"
+    ],
+    "usphone": "ˈsetəlmənt ˈsaɪkəl",
+    "ukphone": "ˈsetəlmənt ˈsaɪkəl"
+  },
+  {
+    "name": "foreign exchange",
+    "trans": [
+      "外汇；货币兑换"
+    ],
+    "usphone": "ˈfɔːrən ɪksˈtʃeɪndʒ",
+    "ukphone": "ˈfɒrən ɪksˈtʃeɪndʒ"
+  },
+  {
+    "name": "VAT",
+    "trans": [
+      "增值税"
+    ],
+    "usphone": "ˌviː eɪ ˈtiː",
+    "ukphone": "ˌviː eɪ ˈtiː"
+  },
+  {
+    "name": "sales tax",
+    "trans": [
+      "销售税"
+    ],
+    "usphone": "ˈseɪlz tæks",
+    "ukphone": "ˈseɪlz tæks"
+  },
+  {
+    "name": "duty drawback",
+    "trans": [
+      "关税退税"
+    ],
+    "usphone": "ˈduːti ˈdrɔːbæk",
+    "ukphone": "ˈdjuːti ˈdrɔːbæk"
+  },
+  {
+    "name": "checkout currency",
+    "trans": [
+      "结账币种"
+    ],
+    "usphone": "ˈtʃekaʊt ˈkɜːrənsi",
+    "ukphone": "ˈtʃekaʊt ˈkʌrənsi"
+  },
+  {
+    "name": "payout",
+    "trans": [
+      "打款；提现到账"
+    ],
+    "usphone": "ˈpeɪaʊt",
+    "ukphone": "ˈpeɪaʊt"
+  },
+  {
+    "name": "reserve hold",
+    "trans": [
+      "准备金冻结"
+    ],
+    "usphone": "rɪˈzɜːrv hoʊld",
+    "ukphone": "rɪˈzɜːv həʊld"
+  },
+  {
+    "name": "gross margin",
+    "trans": [
+      "毛利率；毛利"
+    ],
+    "usphone": "ɡroʊs ˈmɑːrdʒən",
+    "ukphone": "ɡrəʊs ˈmɑːdʒɪn"
+  },
+  {
+    "name": "acquiring bank",
+    "trans": [
+      "收单银行"
+    ],
+    "usphone": "əˈkwaɪərɪŋ bæŋk",
+    "ukphone": "əˈkwaɪərɪŋ bæŋk"
+  },
+  {
+    "name": "issuing bank",
+    "trans": [
+      "发卡银行"
+    ],
+    "usphone": "ˈɪʃuːɪŋ bæŋk",
+    "ukphone": "ˈɪʃuːɪŋ bæŋk"
+  },
+  {
+    "name": "authorization rate",
+    "trans": [
+      "授权成功率"
+    ],
+    "usphone": "ˌɔːθərəˈzeɪʃən reɪt",
+    "ukphone": "ˌɔːθəraɪˈzeɪʃən reɪt"
+  },
+  {
+    "name": "interchange fee",
+    "trans": [
+      "交换费（付给发卡行）"
+    ],
+    "usphone": "ˈɪntərtʃeɪndʒ fiː",
+    "ukphone": "ˈɪntətʃeɪndʒ fiː"
+  },
+  {
+    "name": "processing fee",
+    "trans": [
+      "支付处理费"
+    ],
+    "usphone": "ˈprɑːsesɪŋ fiː",
+    "ukphone": "ˈprəʊsesɪŋ fiː"
+  },
+  {
+    "name": "merchant of record",
+    "trans": [
+      "登记商户；名义销售方"
+    ],
+    "usphone": "ˈmɜːrtʃənt əv ˈrekərd",
+    "ukphone": "ˈmɜːtʃənt əv ˈrekɔːd"
+  },
+  {
+    "name": "exchange rate",
+    "trans": [
+      "汇率"
+    ],
+    "usphone": "ɪksˈtʃeɪndʒ reɪt",
+    "ukphone": "ɪksˈtʃeɪndʒ reɪt"
+  },
+  {
+    "name": "currency conversion",
+    "trans": [
+      "货币兑换；换汇"
+    ],
+    "usphone": "ˈkɜːrənsi kənˈvɜːrʒən",
+    "ukphone": "ˈkʌrənsi kənˈvɜːʃən"
+  },
+  {
+    "name": "hedging",
+    "trans": [
+      "套期保值；对冲"
+    ],
+    "usphone": "ˈhedʒɪŋ",
+    "ukphone": "ˈhedʒɪŋ"
+  },
+  {
+    "name": "forward contract",
+    "trans": [
+      "远期合约"
+    ],
+    "usphone": "ˈfɔːrwərd ˈkɑːntrækt",
+    "ukphone": "ˈfɔːwəd ˈkɒntrækt"
+  },
+  {
+    "name": "mid-market rate",
+    "trans": [
+      "中间市场汇率"
+    ],
+    "usphone": "ˌmɪd ˈmɑːrkɪt reɪt",
+    "ukphone": "ˌmɪd ˈmɑːkɪt reɪt"
+  },
+  {
+    "name": "FX markup",
+    "trans": [
+      "汇兑加价"
+    ],
+    "usphone": "ˌef ˈeks ˈmɑːrkʌp",
+    "ukphone": "ˌef ˈeks ˈmɑːkʌp"
+  },
+  {
+    "name": "cross-border transaction",
+    "trans": [
+      "跨境交易"
+    ],
+    "usphone": "ˌkrɔːs ˈbɔːrdər trænˈzækʃən",
+    "ukphone": "ˌkrɒs ˈbɔːdə trænˈzækʃən"
+  },
+  {
+    "name": "virtual account",
+    "trans": [
+      "虚拟账户"
+    ],
+    "usphone": "ˈvɜːrtʃuəl əˈkaʊnt",
+    "ukphone": "ˈvɜːtʃuəl əˈkaʊnt"
+  },
+  {
+    "name": "wire transfer",
+    "trans": [
+      "电汇"
+    ],
+    "usphone": "ˈwaɪər ˈtrænsfɜːr",
+    "ukphone": "ˈwaɪə ˈtrænsfɜː"
+  },
+  {
+    "name": "digital wallet",
+    "trans": [
+      "数字钱包"
+    ],
+    "usphone": "ˈdɪdʒɪtəl ˈwɑːlɪt",
+    "ukphone": "ˈdɪdʒɪtəl ˈwɒlɪt"
+  },
+  {
+    "name": "cash on delivery",
+    "trans": [
+      "货到付款"
+    ],
+    "usphone": "kæʃ ɑːn dɪˈlɪvəri",
+    "ukphone": "kæʃ ɒn dɪˈlɪvəri"
+  },
+  {
+    "name": "refund",
+    "trans": [
+      "退款"
+    ],
+    "usphone": "ˈriːfʌnd",
+    "ukphone": "ˈriːfʌnd"
+  },
+  {
+    "name": "dispute window",
+    "trans": [
+      "争议申诉期限"
+    ],
+    "usphone": "dɪˈspjuːt ˈwɪndoʊ",
+    "ukphone": "dɪˈspjuːt ˈwɪndəʊ"
+  },
+  {
+    "name": "friendly fraud",
+    "trans": [
+      "友好欺诈（恶意拒付）"
+    ],
+    "usphone": "ˈfrendli frɔːd",
+    "ukphone": "ˈfrendli frɔːd"
+  },
+  {
+    "name": "card testing",
+    "trans": [
+      "盗卡测试"
+    ],
+    "usphone": "kɑːrd ˈtestɪŋ",
+    "ukphone": "kɑːd ˈtestɪŋ"
+  },
+  {
+    "name": "account takeover",
+    "trans": [
+      "账户盗用"
+    ],
+    "usphone": "əˈkaʊnt ˈteɪkoʊvər",
+    "ukphone": "əˈkaʊnt ˈteɪkəʊvə"
+  },
+  {
+    "name": "risk score",
+    "trans": [
+      "风险评分"
+    ],
+    "usphone": "rɪsk skɔːr",
+    "ukphone": "rɪsk skɔː"
+  },
+  {
+    "name": "manual review",
+    "trans": [
+      "人工审核"
+    ],
+    "usphone": "ˈmænjuəl rɪˈvjuː",
+    "ukphone": "ˈmænjuəl rɪˈvjuː"
+  },
+  {
+    "name": "velocity check",
+    "trans": [
+      "交易频次校验"
+    ],
+    "usphone": "vəˈlɑːsəti tʃek",
+    "ukphone": "vəˈlɒsəti tʃek"
+  },
+  {
+    "name": "two-factor authentication",
+    "trans": [
+      "双重身份验证"
+    ],
+    "usphone": "ˌtuː ˈfæktər ɔːˌθentɪˈkeɪʃən",
+    "ukphone": "ˌtuː ˈfæktə ɔːˌθentɪˈkeɪʃən"
+  },
+  {
+    "name": "KYC",
+    "trans": [
+      "了解你的客户；实名认证"
+    ],
+    "usphone": "ˌkeɪ waɪ ˈsiː",
+    "ukphone": "ˌkeɪ waɪ ˈsiː"
+  },
+  {
+    "name": "anti-money laundering",
+    "trans": [
+      "反洗钱"
+    ],
+    "usphone": "ˌænti ˈmʌni ˈlɔːndərɪŋ",
+    "ukphone": "ˌænti ˈmʌni ˈlɔːndərɪŋ"
+  },
+  {
+    "name": "PCI compliance",
+    "trans": [
+      "支付卡行业安全合规"
+    ],
+    "usphone": "ˌpiː siː ˈaɪ kəmˈplaɪəns",
+    "ukphone": "ˌpiː siː ˈaɪ kəmˈplaɪəns"
+  },
+  {
+    "name": "return merchandise authorization",
+    "trans": [
+      "退货授权（RMA）"
+    ],
+    "usphone": "rɪˈtɝn ˈmɝtʃənˌdaɪs ˌɔθərəˈzeɪʃən",
+    "ukphone": "rɪˈtɜːn ˈmɜːtʃəndaɪs ˌɔːθəraɪˈzeɪʃən"
+  },
+  {
+    "name": "restocking fee",
+    "trans": [
+      "重新上架费；退货手续费"
+    ],
+    "usphone": "ˌriˈstɑkɪŋ fi",
+    "ukphone": "ˌriːˈstɒkɪŋ fiː"
+  },
+  {
+    "name": "partial refund",
+    "trans": [
+      "部分退款"
+    ],
+    "usphone": "ˈpɑrʃəl ˈrifʌnd",
+    "ukphone": "ˈpɑːʃəl ˈriːfʌnd"
+  },
+  {
+    "name": "replacement unit",
+    "trans": [
+      "更换件；替换机"
+    ],
+    "usphone": "rɪˈpleɪsmənt ˈjunɪt",
+    "ukphone": "rɪˈpleɪsmənt ˈjuːnɪt"
+  },
+  {
+    "name": "shipping damage",
+    "trans": [
+      "运输损坏"
+    ],
+    "usphone": "ˈʃɪpɪŋ ˈdæmɪdʒ",
+    "ukphone": "ˈʃɪpɪŋ ˈdæmɪdʒ"
+  },
+  {
+    "name": "negative review",
+    "trans": [
+      "差评"
+    ],
+    "usphone": "ˈnɛɡətɪv rɪˈvju",
+    "ukphone": "ˈneɡətɪv rɪˈvjuː"
+  },
+  {
+    "name": "verified purchase",
+    "trans": [
+      "已验证购买（评论标识）"
+    ],
+    "usphone": "ˈvɛrəˌfaɪd ˈpɝtʃəs",
+    "ukphone": "ˈverɪfaɪd ˈpɜːtʃəs"
+  },
+  {
+    "name": "escalation ticket",
+    "trans": [
+      "升级工单"
+    ],
+    "usphone": "ˌɛskəˈleɪʃən ˈtɪkɪt",
+    "ukphone": "ˌeskəˈleɪʃən ˈtɪkɪt"
+  },
+  {
+    "name": "response SLA",
+    "trans": [
+      "响应时效承诺（服务等级协议）"
+    ],
+    "usphone": "rɪˈspɑns ˌɛs ɛl ˈeɪ",
+    "ukphone": "rɪˈspɒns ˌes el ˈeɪ"
+  },
+  {
+    "name": "warranty claim",
+    "trans": [
+      "保修申请；质保索赔"
+    ],
+    "usphone": "ˈwɔrənti kleɪm",
+    "ukphone": "ˈwɒrənti kleɪm"
+  },
+  {
+    "name": "return window",
+    "trans": [
+      "退货期限"
+    ],
+    "usphone": "rɪˈtɝn ˈwɪndoʊ",
+    "ukphone": "rɪˈtɜːn ˈwɪndəʊ"
+  },
+  {
+    "name": "prepaid label",
+    "trans": [
+      "预付运费面单"
+    ],
+    "usphone": "ˌpriˈpeɪd ˈleɪbəl",
+    "ukphone": "ˌpriːˈpeɪd ˈleɪbəl"
+  },
+  {
+    "name": "proof of delivery",
+    "trans": [
+      "签收证明"
+    ],
+    "usphone": "pruf əv dɪˈlɪvəri",
+    "ukphone": "pruːf əv dɪˈlɪvəri"
+  },
+  {
+    "name": "defective item",
+    "trans": [
+      "缺陷商品"
+    ],
+    "usphone": "dɪˈfɛktɪv ˈaɪtəm",
+    "ukphone": "dɪˈfektɪv ˈaɪtəm"
+  },
+  {
+    "name": "wrong item",
+    "trans": [
+      "错发商品"
+    ],
+    "usphone": "rɔŋ ˈaɪtəm",
+    "ukphone": "rɒŋ ˈaɪtəm"
+  },
+  {
+    "name": "missing parts",
+    "trans": [
+      "缺件；配件缺失"
+    ],
+    "usphone": "ˈmɪsɪŋ pɑrts",
+    "ukphone": "ˈmɪsɪŋ pɑːts"
+  },
+  {
+    "name": "order cancellation",
+    "trans": [
+      "订单取消"
+    ],
+    "usphone": "ˈɔrdər ˌkænsəˈleɪʃən",
+    "ukphone": "ˈɔːdə ˌkænsəˈleɪʃən"
+  },
+  {
+    "name": "goodwill gesture",
+    "trans": [
+      "善意补偿"
+    ],
+    "usphone": "ˌɡʊdˈwɪl ˈdʒɛstʃər",
+    "ukphone": "ˌɡʊdˈwɪl ˈdʒestʃə"
+  },
+  {
+    "name": "return rate",
+    "trans": [
+      "退货率"
+    ],
+    "usphone": "rɪˈtɝn reɪt",
+    "ukphone": "rɪˈtɜːn reɪt"
+  },
+  {
+    "name": "refund status",
+    "trans": [
+      "退款进度"
+    ],
+    "usphone": "ˈrifʌnd ˈstætəs",
+    "ukphone": "ˈriːfʌnd ˈsteɪtəs"
+  },
+  {
+    "name": "exchange request",
+    "trans": [
+      "换货申请"
+    ],
+    "usphone": "ɪksˈtʃeɪndʒ rɪˈkwɛst",
+    "ukphone": "ɪksˈtʃeɪndʒ rɪˈkwest"
+  },
+  {
+    "name": "seller feedback",
+    "trans": [
+      "卖家反馈评分"
+    ],
+    "usphone": "ˈsɛlər ˈfidˌbæk",
+    "ukphone": "ˈselə ˈfiːdbæk"
+  },
+  {
+    "name": "product review",
+    "trans": [
+      "商品评论"
+    ],
+    "usphone": "ˈprɑdʌkt rɪˈvju",
+    "ukphone": "ˈprɒdʌkt rɪˈvjuː"
+  },
+  {
+    "name": "star rating",
+    "trans": [
+      "星级评分"
+    ],
+    "usphone": "stɑr ˈreɪtɪŋ",
+    "ukphone": "stɑː ˈreɪtɪŋ"
+  },
+  {
+    "name": "review removal",
+    "trans": [
+      "评论移除"
+    ],
+    "usphone": "rɪˈvju rɪˈmuvəl",
+    "ukphone": "rɪˈvjuː rɪˈmuːvəl"
+  },
+  {
+    "name": "incentivized review",
+    "trans": [
+      "有偿诱导评论"
+    ],
+    "usphone": "ɪnˈsɛntəˌvaɪzd rɪˈvju",
+    "ukphone": "ɪnˈsentɪvaɪzd rɪˈvjuː"
+  },
+  {
+    "name": "return abuse",
+    "trans": [
+      "恶意退货；滥用退货政策"
+    ],
+    "usphone": "rɪˈtɝn əˈbjus",
+    "ukphone": "rɪˈtɜːn əˈbjuːs"
+  },
+  {
+    "name": "return fraud",
+    "trans": [
+      "退货欺诈"
+    ],
+    "usphone": "rɪˈtɝn frɔd",
+    "ukphone": "rɪˈtɜːn frɔːd"
+  },
+  {
+    "name": "live chat",
+    "trans": [
+      "在线实时客服"
+    ],
+    "usphone": "laɪv tʃæt",
+    "ukphone": "laɪv tʃæt"
+  },
+  {
+    "name": "help center",
+    "trans": [
+      "帮助中心"
+    ],
+    "usphone": "hɛlp ˈsɛntər",
+    "ukphone": "help ˈsentə"
+  },
+  {
+    "name": "canned response",
+    "trans": [
+      "预设回复话术"
+    ],
+    "usphone": "kænd rɪˈspɑns",
+    "ukphone": "kænd rɪˈspɒns"
+  },
+  {
+    "name": "first response time",
+    "trans": [
+      "首次响应时间"
+    ],
+    "usphone": "fɝst rɪˈspɑns taɪm",
+    "ukphone": "fɜːst rɪˈspɒns taɪm"
+  },
+  {
+    "name": "resolution rate",
+    "trans": [
+      "问题解决率"
+    ],
+    "usphone": "ˌrɛzəˈluʃən reɪt",
+    "ukphone": "ˌrezəˈluːʃən reɪt"
+  },
+  {
+    "name": "customer satisfaction score",
+    "trans": [
+      "客户满意度评分"
+    ],
+    "usphone": "ˈkʌstəmər ˌsætɪsˈfækʃən skɔr",
+    "ukphone": "ˈkʌstəmə ˌsætɪsˈfækʃən skɔː"
+  },
+  {
+    "name": "payment dispute",
+    "trans": [
+      "支付争议"
+    ],
+    "usphone": "ˈpeɪmənt dɪˈspjut",
+    "ukphone": "ˈpeɪmənt dɪˈspjuːt"
+  },
+  {
+    "name": "reverse logistics",
+    "trans": [
+      "逆向物流"
+    ],
+    "usphone": "rɪˈvɝs ləˈdʒɪstɪks",
+    "ukphone": "rɪˈvɜːs ləˈdʒɪstɪks"
+  },
+  {
+    "name": "local return address",
+    "trans": [
+      "本地退货地址"
+    ],
+    "usphone": "ˈloʊkəl rɪˈtɝn əˈdrɛs",
+    "ukphone": "ˈləʊkəl rɪˈtɜːn əˈdres"
+  },
+  {
+    "name": "CE marking",
+    "trans": [
+      "CE标志（欧盟合格标志）"
+    ],
+    "usphone": "ˌsiː ˈiː ˈmɑːrkɪŋ",
+    "ukphone": "ˌsiː ˈiː ˈmɑːkɪŋ"
+  },
+  {
+    "name": "FCC compliance",
+    "trans": [
+      "美国联邦通信委员会合规"
+    ],
+    "usphone": "ˌef siː ˈsiː kəmˈplaɪəns",
+    "ukphone": "ˌef siː ˈsiː kəmˈplaɪəns"
+  },
+  {
+    "name": "trademark infringement",
+    "trans": [
+      "商标侵权"
+    ],
+    "usphone": "ˈtreɪdmɑːrk ɪnˈfrɪndʒmənt",
+    "ukphone": "ˈtreɪdmɑːk ɪnˈfrɪndʒmənt"
+  },
+  {
+    "name": "counterfeit",
+    "trans": [
+      "假冒的；假货"
+    ],
+    "usphone": "ˈkaʊntərfɪt",
+    "ukphone": "ˈkaʊntəfɪt"
+  },
+  {
+    "name": "takedown notice",
+    "trans": [
+      "下架通知；侵权删除通知"
+    ],
+    "usphone": "ˈteɪkdaʊn ˈnoʊtɪs",
+    "ukphone": "ˈteɪkdaʊn ˈnəʊtɪs"
+  },
+  {
+    "name": "GDPR",
+    "trans": [
+      "《通用数据保护条例》"
+    ],
+    "usphone": "ˌdʒiː diː piː ˈɑːr",
+    "ukphone": "ˌdʒiː diː piː ˈɑː"
+  },
+  {
+    "name": "localization",
+    "trans": [
+      "本地化"
+    ],
+    "usphone": "ˌloʊkələˈzeɪʃn",
+    "ukphone": "ˌləʊkəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "sizing chart",
+    "trans": [
+      "尺码表"
+    ],
+    "usphone": "ˈsaɪzɪŋ tʃɑːrt",
+    "ukphone": "ˈsaɪzɪŋ tʃɑːt"
+  },
+  {
+    "name": "packaging compliance",
+    "trans": [
+      "包装合规"
+    ],
+    "usphone": "ˈpækɪdʒɪŋ kəmˈplaɪəns",
+    "ukphone": "ˈpækɪdʒɪŋ kəmˈplaɪəns"
+  },
+  {
+    "name": "restricted category",
+    "trans": [
+      "受限类目"
+    ],
+    "usphone": "rɪˈstrɪktɪd ˈkætəɡɔːri",
+    "ukphone": "rɪˈstrɪktɪd ˈkætəɡəri"
+  },
+  {
+    "name": "recall",
+    "trans": [
+      "召回（产品）"
+    ],
+    "usphone": "ˈriːkɔːl",
+    "ukphone": "ˈriːkɔːl"
+  },
+  {
+    "name": "patent troll",
+    "trans": [
+      "专利流氓"
+    ],
+    "usphone": "ˈpætnt troʊl",
+    "ukphone": "ˈpeɪtnt trəʊl"
+  },
+  {
+    "name": "copyright",
+    "trans": [
+      "版权；著作权"
+    ],
+    "usphone": "ˈkɑːpiraɪt",
+    "ukphone": "ˈkɒpiraɪt"
+  },
+  {
+    "name": "intellectual property",
+    "trans": [
+      "知识产权"
+    ],
+    "usphone": "ˌɪntəˈlektʃuəl ˈprɑːpərti",
+    "ukphone": "ˌɪntəˈlektʃuəl ˈprɒpəti"
+  },
+  {
+    "name": "gray market",
+    "trans": [
+      "灰色市场；水货市场"
+    ],
+    "usphone": "ˌɡreɪ ˈmɑːrkɪt",
+    "ukphone": "ˌɡreɪ ˈmɑːkɪt"
+  },
+  {
+    "name": "cease and desist",
+    "trans": [
+      "停止侵权（警告函）"
+    ],
+    "usphone": "ˌsiːs ən dɪˈzɪst",
+    "ukphone": "ˌsiːs ən dɪˈzɪst"
+  },
+  {
+    "name": "counter-notice",
+    "trans": [
+      "反通知；申诉通知"
+    ],
+    "usphone": "ˈkaʊntər ˌnoʊtɪs",
+    "ukphone": "ˈkaʊntə ˌnəʊtɪs"
+  },
+  {
+    "name": "design patent",
+    "trans": [
+      "外观设计专利"
+    ],
+    "usphone": "dɪˈzaɪn ˌpætnt",
+    "ukphone": "dɪˈzaɪn ˌpeɪtnt"
+  },
+  {
+    "name": "utility patent",
+    "trans": [
+      "发明专利；实用专利"
+    ],
+    "usphone": "juːˈtɪləti ˌpætnt",
+    "ukphone": "juːˈtɪləti ˌpeɪtnt"
+  },
+  {
+    "name": "prior art",
+    "trans": [
+      "现有技术"
+    ],
+    "usphone": "ˌpraɪər ˈɑːrt",
+    "ukphone": "ˌpraɪər ˈɑːt"
+  },
+  {
+    "name": "UKCA mark",
+    "trans": [
+      "英国合格评定标志"
+    ],
+    "usphone": "ˌjuː keɪ siː ˈeɪ mɑːrk",
+    "ukphone": "ˌjuː keɪ siː ˈeɪ mɑːk"
+  },
+  {
+    "name": "RoHS directive",
+    "trans": [
+      "有害物质限制指令"
+    ],
+    "usphone": "ˌɑːr oʊ eɪtʃ ˈes dɪˈrɛktɪv",
+    "ukphone": "ˌɑːr əʊ eɪtʃ ˈes dɪˈrektɪv"
+  },
+  {
+    "name": "REACH compliance",
+    "trans": [
+      "欧盟化学品法规合规"
+    ],
+    "usphone": "riːtʃ kəmˈplaɪəns",
+    "ukphone": "riːtʃ kəmˈplaɪəns"
+  },
+  {
+    "name": "CPSIA",
+    "trans": [
+      "《消费品安全改进法案》"
+    ],
+    "usphone": "ˌsiː piː es aɪ ˈeɪ",
+    "ukphone": "ˌsiː piː es aɪ ˈeɪ"
+  },
+  {
+    "name": "UL certification",
+    "trans": [
+      "UL安全认证"
+    ],
+    "usphone": "ˌjuː ˈel ˌsɜːrtɪfɪˈkeɪʃn",
+    "ukphone": "ˌjuː ˈel ˌsɜːtɪfɪˈkeɪʃn"
+  },
+  {
+    "name": "test report",
+    "trans": [
+      "检测报告"
+    ],
+    "usphone": "ˈtest rɪˌpɔːrt",
+    "ukphone": "ˈtest rɪˌpɔːt"
+  },
+  {
+    "name": "declaration of conformity",
+    "trans": [
+      "符合性声明"
+    ],
+    "usphone": "ˌdekləˈreɪʃn əv kənˈfɔːrməti",
+    "ukphone": "ˌdekləˈreɪʃn əv kənˈfɔːməti"
+  },
+  {
+    "name": "warning label",
+    "trans": [
+      "警示标签"
+    ],
+    "usphone": "ˈwɔːrnɪŋ ˌleɪbl",
+    "ukphone": "ˈwɔːnɪŋ ˌleɪbl"
+  },
+  {
+    "name": "choking hazard",
+    "trans": [
+      "窒息危险"
+    ],
+    "usphone": "ˈtʃoʊkɪŋ ˌhæzərd",
+    "ukphone": "ˈtʃəʊkɪŋ ˌhæzəd"
+  },
+  {
+    "name": "country of origin",
+    "trans": [
+      "原产国"
+    ],
+    "usphone": "ˈkʌntri əv ˈɔːrɪdʒɪn",
+    "ukphone": "ˈkʌntri əv ˈɒrɪdʒɪn"
+  }
+]

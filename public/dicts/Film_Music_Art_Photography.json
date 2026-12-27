@@ -1,0 +1,2450 @@
+[
+  {
+    "name": "color grading",
+    "trans": [
+      "调色",
+      "色彩风格化"
+    ],
+    "usphone": "ˈkʌlɚ ˈɡreɪdɪŋ",
+    "ukphone": "ˈkʌlə ˈɡreɪdɪŋ"
+  },
+  {
+    "name": "color correction",
+    "trans": [
+      "校色",
+      "色彩校正"
+    ],
+    "usphone": "ˈkʌlɚ kəˈrɛkʃən",
+    "ukphone": "ˈkʌlə kəˈrɛkʃən"
+  },
+  {
+    "name": "white balance",
+    "trans": [
+      "白平衡"
+    ],
+    "usphone": "ˌwaɪt ˈbæləns",
+    "ukphone": "ˌwaɪt ˈbæləns"
+  },
+  {
+    "name": "histogram",
+    "trans": [
+      "直方图"
+    ],
+    "usphone": "ˈhɪstəɡræm",
+    "ukphone": "ˈhɪstəɡræm"
+  },
+  {
+    "name": "saturation",
+    "trans": [
+      "色彩饱和度"
+    ],
+    "usphone": "ˌsætʃəˈreɪʃən",
+    "ukphone": "ˌsætʃəˈreɪʃən"
+  },
+  {
+    "name": "contrast",
+    "trans": [
+      "对比度",
+      "反差"
+    ],
+    "usphone": "ˈkɑːntræst",
+    "ukphone": "ˈkɒntrɑːst"
+  },
+  {
+    "name": "highlights",
+    "trans": [
+      "高光",
+      "亮部"
+    ],
+    "usphone": "ˈhaɪlaɪts",
+    "ukphone": "ˈhaɪlaɪts"
+  },
+  {
+    "name": "shadows",
+    "trans": [
+      "阴影",
+      "暗部"
+    ],
+    "usphone": "ˈʃædoʊz",
+    "ukphone": "ˈʃædəʊz"
+  },
+  {
+    "name": "exposure compensation",
+    "trans": [
+      "曝光补偿"
+    ],
+    "usphone": "ɪkˈspoʊʒɚ ˌkɑːmpənˈseɪʃən",
+    "ukphone": "ɪkˈspəʊʒə ˌkɒmpɛnˈseɪʃən"
+  },
+  {
+    "name": "tint",
+    "trans": [
+      "色调偏移",
+      "淡色调"
+    ],
+    "usphone": "tɪnt",
+    "ukphone": "tɪnt"
+  },
+  {
+    "name": "hue",
+    "trans": [
+      "色相"
+    ],
+    "usphone": "hjuː",
+    "ukphone": "hjuː"
+  },
+  {
+    "name": "vignette",
+    "trans": [
+      "暗角",
+      "晕影"
+    ],
+    "usphone": "vɪnˈjɛt",
+    "ukphone": "vɪnˈjɛt"
+  },
+  {
+    "name": "noise reduction",
+    "trans": [
+      "降噪"
+    ],
+    "usphone": "ˈnɔɪz rɪˌdʌkʃən",
+    "ukphone": "ˈnɔɪz rɪˌdʌkʃən"
+  },
+  {
+    "name": "sharpening",
+    "trans": [
+      "锐化"
+    ],
+    "usphone": "ˈʃɑːrpənɪŋ",
+    "ukphone": "ˈʃɑːpənɪŋ"
+  },
+  {
+    "name": "cropping",
+    "trans": [
+      "裁剪",
+      "裁切构图"
+    ],
+    "usphone": "ˈkrɑːpɪŋ",
+    "ukphone": "ˈkrɒpɪŋ"
+  },
+  {
+    "name": "retouching",
+    "trans": [
+      "修图",
+      "精修"
+    ],
+    "usphone": "ˌriːˈtʌtʃɪŋ",
+    "ukphone": "ˌriːˈtʌtʃɪŋ"
+  },
+  {
+    "name": "raw format",
+    "trans": [
+      "原始数据格式"
+    ],
+    "usphone": "ˈrɔː ˌfɔːrmæt",
+    "ukphone": "ˈrɔː ˌfɔːmæt"
+  },
+  {
+    "name": "lookup table",
+    "trans": [
+      "颜色查找表"
+    ],
+    "usphone": "ˈlʊkʌp ˌteɪbəl",
+    "ukphone": "ˈlʊkʌp ˌteɪbəl"
+  },
+  {
+    "name": "color space",
+    "trans": [
+      "色彩空间"
+    ],
+    "usphone": "ˈkʌlɚ speɪs",
+    "ukphone": "ˈkʌlə speɪs"
+  },
+  {
+    "name": "keyframe",
+    "trans": [
+      "关键帧"
+    ],
+    "usphone": "ˈkiːfreɪm",
+    "ukphone": "ˈkiːfreɪm"
+  },
+  {
+    "name": "masking",
+    "trans": [
+      "蒙版处理",
+      "遮罩"
+    ],
+    "usphone": "ˈmæskɪŋ",
+    "ukphone": "ˈmɑːskɪŋ"
+  },
+  {
+    "name": "rotoscoping",
+    "trans": [
+      "逐帧抠像",
+      "动态遮罩描摹"
+    ],
+    "usphone": "ˈroʊtəˌskoʊpɪŋ",
+    "ukphone": "ˈrəʊtəˌskəʊpɪŋ"
+  },
+  {
+    "name": "compositing",
+    "trans": [
+      "合成"
+    ],
+    "usphone": "kəmˈpɑːzɪtɪŋ",
+    "ukphone": "ˈkɒmpəzɪtɪŋ"
+  },
+  {
+    "name": "export preset",
+    "trans": [
+      "导出预设"
+    ],
+    "usphone": "ˈɛkspɔːrt ˌpriːsɛt",
+    "ukphone": "ˈɛkspɔːt ˌpriːsɛt"
+  },
+  {
+    "name": "color temperature",
+    "trans": [
+      "色温"
+    ],
+    "usphone": "ˈkʌlɚ ˌtɛmprətʃɚ",
+    "ukphone": "ˈkʌlə ˌtɛmprətʃə"
+  },
+  {
+    "name": "tone curve",
+    "trans": [
+      "色调曲线"
+    ],
+    "usphone": "ˈtoʊn kɜːrv",
+    "ukphone": "ˈtəʊn kɜːv"
+  },
+  {
+    "name": "dynamic range",
+    "trans": [
+      "动态范围"
+    ],
+    "usphone": "daɪˈnæmɪk reɪndʒ",
+    "ukphone": "daɪˈnæmɪk reɪndʒ"
+  },
+  {
+    "name": "luminance",
+    "trans": [
+      "亮度",
+      "明度值"
+    ],
+    "usphone": "ˈluːmənəns",
+    "ukphone": "ˈluːmɪnəns"
+  },
+  {
+    "name": "vibrance",
+    "trans": [
+      "自然饱和度"
+    ],
+    "usphone": "ˈvaɪbrəns",
+    "ukphone": "ˈvaɪbrəns"
+  },
+  {
+    "name": "chromatic aberration",
+    "trans": [
+      "色差",
+      "色散像差"
+    ],
+    "usphone": "kroʊˈmætɪk ˌæbəˈreɪʃən",
+    "ukphone": "krəʊˈmætɪk ˌæbəˈreɪʃən"
+  },
+  {
+    "name": "lens distortion",
+    "trans": [
+      "镜头畸变"
+    ],
+    "usphone": "ˈlɛnz dɪˌstɔːrʃən",
+    "ukphone": "ˈlɛnz dɪˌstɔːʃən"
+  },
+  {
+    "name": "clone stamp",
+    "trans": [
+      "仿制图章"
+    ],
+    "usphone": "ˈkloʊn stæmp",
+    "ukphone": "ˈkləʊn stæmp"
+  },
+  {
+    "name": "healing brush",
+    "trans": [
+      "修复画笔"
+    ],
+    "usphone": "ˈhiːlɪŋ brʌʃ",
+    "ukphone": "ˈhiːlɪŋ brʌʃ"
+  },
+  {
+    "name": "adjustment layer",
+    "trans": [
+      "调整图层"
+    ],
+    "usphone": "əˈdʒʌstmənt ˌleɪɚ",
+    "ukphone": "əˈdʒʌstmənt ˌleɪə"
+  },
+  {
+    "name": "blend mode",
+    "trans": [
+      "混合模式"
+    ],
+    "usphone": "ˈblɛnd moʊd",
+    "ukphone": "ˈblɛnd məʊd"
+  },
+  {
+    "name": "chroma key",
+    "trans": [
+      "色度键控",
+      "绿幕抠像"
+    ],
+    "usphone": "ˈkroʊmə kiː",
+    "ukphone": "ˈkrəʊmə kiː"
+  },
+  {
+    "name": "motion tracking",
+    "trans": [
+      "运动跟踪"
+    ],
+    "usphone": "ˈmoʊʃən ˌtrækɪŋ",
+    "ukphone": "ˈməʊʃən ˌtrækɪŋ"
+  },
+  {
+    "name": "frame rate",
+    "trans": [
+      "帧率"
+    ],
+    "usphone": "ˈfreɪm reɪt",
+    "ukphone": "ˈfreɪm reɪt"
+  },
+  {
+    "name": "bit depth",
+    "trans": [
+      "位深",
+      "色彩深度"
+    ],
+    "usphone": "ˈbɪt dɛpθ",
+    "ukphone": "ˈbɪt dɛpθ"
+  },
+  {
+    "name": "proxy file",
+    "trans": [
+      "代理文件"
+    ],
+    "usphone": "ˈprɑːksi faɪl",
+    "ukphone": "ˈprɒksi faɪl"
+  },
+  {
+    "name": "chord progression",
+    "trans": [
+      "和弦进行"
+    ],
+    "usphone": "kɔːrd prəˈɡreʃən",
+    "ukphone": "kɔːd prəˈɡreʃən"
+  },
+  {
+    "name": "arpeggio",
+    "trans": [
+      "琶音",
+      "分解和弦"
+    ],
+    "usphone": "ɑːrˈpedʒioʊ",
+    "ukphone": "ɑːˈpedʒiəʊ"
+  },
+  {
+    "name": "melody",
+    "trans": [
+      "旋律",
+      "曲调"
+    ],
+    "usphone": "ˈmelədi",
+    "ukphone": "ˈmelədi"
+  },
+  {
+    "name": "harmony",
+    "trans": [
+      "和声",
+      "和谐"
+    ],
+    "usphone": "ˈhɑːrməni",
+    "ukphone": "ˈhɑːməni"
+  },
+  {
+    "name": "counterpoint",
+    "trans": [
+      "对位法",
+      "对位旋律"
+    ],
+    "usphone": "ˈkaʊntərpɔɪnt",
+    "ukphone": "ˈkaʊntəpɔɪnt"
+  },
+  {
+    "name": "syncopation",
+    "trans": [
+      "切分节奏",
+      "切分音"
+    ],
+    "usphone": "ˌsɪŋkəˈpeɪʃən",
+    "ukphone": "ˌsɪŋkəˈpeɪʃən"
+  },
+  {
+    "name": "tempo",
+    "trans": [
+      "速度",
+      "节拍快慢"
+    ],
+    "usphone": "ˈtempoʊ",
+    "ukphone": "ˈtempəʊ"
+  },
+  {
+    "name": "time signature",
+    "trans": [
+      "拍号"
+    ],
+    "usphone": "taɪm ˈsɪɡnətʃər",
+    "ukphone": "taɪm ˈsɪɡnətʃə"
+  },
+  {
+    "name": "key signature",
+    "trans": [
+      "调号"
+    ],
+    "usphone": "kiː ˈsɪɡnətʃər",
+    "ukphone": "kiː ˈsɪɡnətʃə"
+  },
+  {
+    "name": "major scale",
+    "trans": [
+      "大调音阶"
+    ],
+    "usphone": "ˈmeɪdʒər skeɪl",
+    "ukphone": "ˈmeɪdʒə skeɪl"
+  },
+  {
+    "name": "minor scale",
+    "trans": [
+      "小调音阶"
+    ],
+    "usphone": "ˈmaɪnər skeɪl",
+    "ukphone": "ˈmaɪnə skeɪl"
+  },
+  {
+    "name": "octave",
+    "trans": [
+      "八度"
+    ],
+    "usphone": "ˈɑːktɪv",
+    "ukphone": "ˈɒktɪv"
+  },
+  {
+    "name": "interval",
+    "trans": [
+      "音程"
+    ],
+    "usphone": "ˈɪntərvəl",
+    "ukphone": "ˈɪntəvəl"
+  },
+  {
+    "name": "crescendo",
+    "trans": [
+      "渐强"
+    ],
+    "usphone": "krəˈʃendoʊ",
+    "ukphone": "krəˈʃendəʊ"
+  },
+  {
+    "name": "diminuendo",
+    "trans": [
+      "渐弱"
+    ],
+    "usphone": "dɪˌmɪnjuˈendoʊ",
+    "ukphone": "dɪˌmɪnjuˈendəʊ"
+  },
+  {
+    "name": "staccato",
+    "trans": [
+      "断奏",
+      "跳音"
+    ],
+    "usphone": "stəˈkɑːtoʊ",
+    "ukphone": "stəˈkɑːtəʊ"
+  },
+  {
+    "name": "legato",
+    "trans": [
+      "连奏",
+      "圆滑地"
+    ],
+    "usphone": "lɪˈɡɑːtoʊ",
+    "ukphone": "lɪˈɡɑːtəʊ"
+  },
+  {
+    "name": "vibrato",
+    "trans": [
+      "揉音",
+      "颤音效果"
+    ],
+    "usphone": "vɪˈbrɑːtoʊ",
+    "ukphone": "vɪˈbrɑːtəʊ"
+  },
+  {
+    "name": "pitch",
+    "trans": [
+      "乐音音高"
+    ],
+    "usphone": "pɪtʃ",
+    "ukphone": "pɪtʃ"
+  },
+  {
+    "name": "timbre",
+    "trans": [
+      "音色"
+    ],
+    "usphone": "ˈtæmbər",
+    "ukphone": "ˈtæmbə"
+  },
+  {
+    "name": "resonance",
+    "trans": [
+      "共鸣",
+      "共振"
+    ],
+    "usphone": "ˈrezənəns",
+    "ukphone": "ˈrezənəns"
+  },
+  {
+    "name": "cadence",
+    "trans": [
+      "终止式",
+      "收束进行"
+    ],
+    "usphone": "ˈkeɪdəns",
+    "ukphone": "ˈkeɪdəns"
+  },
+  {
+    "name": "modulation",
+    "trans": [
+      "转调"
+    ],
+    "usphone": "ˌmɑːdʒəˈleɪʃən",
+    "ukphone": "ˌmɒdjʊˈleɪʃən"
+  },
+  {
+    "name": "improvisation",
+    "trans": [
+      "即兴演奏",
+      "即兴创作"
+    ],
+    "usphone": "ɪmˌprɑːvəˈzeɪʃən",
+    "ukphone": "ˌɪmprəvaɪˈzeɪʃən"
+  },
+  {
+    "name": "motif",
+    "trans": [
+      "动机",
+      "核心乐思"
+    ],
+    "usphone": "moʊˈtiːf",
+    "ukphone": "məʊˈtiːf"
+  },
+  {
+    "name": "dissonance",
+    "trans": [
+      "不协和音",
+      "不协和"
+    ],
+    "usphone": "ˈdɪsənəns",
+    "ukphone": "ˈdɪsənəns"
+  },
+  {
+    "name": "consonance",
+    "trans": [
+      "协和音",
+      "协和"
+    ],
+    "usphone": "ˈkɑːnsənəns",
+    "ukphone": "ˈkɒnsənəns"
+  },
+  {
+    "name": "triad",
+    "trans": [
+      "三和弦"
+    ],
+    "usphone": "ˈtraɪæd",
+    "ukphone": "ˈtraɪæd"
+  },
+  {
+    "name": "downbeat",
+    "trans": [
+      "强拍",
+      "小节首拍"
+    ],
+    "usphone": "ˈdaʊnbiːt",
+    "ukphone": "ˈdaʊnbiːt"
+  },
+  {
+    "name": "treble clef",
+    "trans": [
+      "高音谱号"
+    ],
+    "usphone": "ˈtrebəl klef",
+    "ukphone": "ˈtrebəl klef"
+  },
+  {
+    "name": "bass clef",
+    "trans": [
+      "低音谱号"
+    ],
+    "usphone": "beɪs klef",
+    "ukphone": "beɪs klef"
+  },
+  {
+    "name": "semitone",
+    "trans": [
+      "半音"
+    ],
+    "usphone": "ˈsemitoʊn",
+    "ukphone": "ˈsemitəʊn"
+  },
+  {
+    "name": "fermata",
+    "trans": [
+      "延长记号",
+      "自由延长"
+    ],
+    "usphone": "fərˈmɑːtə",
+    "ukphone": "fəˈmɑːtə"
+  },
+  {
+    "name": "ostinato",
+    "trans": [
+      "固定音型"
+    ],
+    "usphone": "ˌɑːstɪˈnɑːtoʊ",
+    "ukphone": "ˌɒstɪˈnɑːtəʊ"
+  },
+  {
+    "name": "polyrhythm",
+    "trans": [
+      "复节奏",
+      "多重节奏"
+    ],
+    "usphone": "ˈpɑːliˌrɪðəm",
+    "ukphone": "ˈpɒliˌrɪðəm"
+  },
+  {
+    "name": "overtone",
+    "trans": [
+      "泛音"
+    ],
+    "usphone": "ˈoʊvərtoʊn",
+    "ukphone": "ˈəʊvətəʊn"
+  },
+  {
+    "name": "tonic",
+    "trans": [
+      "主音"
+    ],
+    "usphone": "ˈtɑːnɪk",
+    "ukphone": "ˈtɒnɪk"
+  },
+  {
+    "name": "dotted note",
+    "trans": [
+      "附点音符"
+    ],
+    "usphone": "ˈdɑːtɪd noʊt",
+    "ukphone": "ˈdɒtɪd nəʊt"
+  },
+  {
+    "name": "accidental",
+    "trans": [
+      "临时变音记号"
+    ],
+    "usphone": "ˌæksɪˈdentəl",
+    "ukphone": "ˌæksɪˈdentəl"
+  },
+  {
+    "name": "transposition",
+    "trans": [
+      "移调"
+    ],
+    "usphone": "ˌtrænspəˈzɪʃən",
+    "ukphone": "ˌtrænspəˈzɪʃən"
+  },
+  {
+    "name": "montage",
+    "trans": [
+      "蒙太奇",
+      "组合剪辑段落"
+    ],
+    "usphone": "mɑːnˈtɑːʒ",
+    "ukphone": "ˈmɒntɑːʒ"
+  },
+  {
+    "name": "jump cut",
+    "trans": [
+      "跳切"
+    ],
+    "usphone": "ˈdʒʌmp kʌt",
+    "ukphone": "ˈdʒʌmp kʌt"
+  },
+  {
+    "name": "match cut",
+    "trans": [
+      "匹配剪辑",
+      "匹配转场"
+    ],
+    "usphone": "ˈmætʃ kʌt",
+    "ukphone": "ˈmætʃ kʌt"
+  },
+  {
+    "name": "cross-cutting",
+    "trans": [
+      "交叉剪辑"
+    ],
+    "usphone": "ˈkrɔːs ˌkʌtɪŋ",
+    "ukphone": "ˈkrɒs ˌkʌtɪŋ"
+  },
+  {
+    "name": "fade-out",
+    "trans": [
+      "淡出",
+      "渐隐"
+    ],
+    "usphone": "ˈfeɪd aʊt",
+    "ukphone": "ˈfeɪd aʊt"
+  },
+  {
+    "name": "dissolve",
+    "trans": [
+      "叠化",
+      "溶接转场"
+    ],
+    "usphone": "dɪˈzɑːlv",
+    "ukphone": "dɪˈzɒlv"
+  },
+  {
+    "name": "pacing",
+    "trans": [
+      "叙事节奏"
+    ],
+    "usphone": "ˈpeɪsɪŋ",
+    "ukphone": "ˈpeɪsɪŋ"
+  },
+  {
+    "name": "continuity editing",
+    "trans": [
+      "连贯性剪辑"
+    ],
+    "usphone": "ˌkɑːntəˈnuːəti ˈedɪtɪŋ",
+    "ukphone": "ˌkɒntɪˈnjuːəti ˈedɪtɪŋ"
+  },
+  {
+    "name": "rough cut",
+    "trans": [
+      "粗剪版"
+    ],
+    "usphone": "ˈrʌf kʌt",
+    "ukphone": "ˈrʌf kʌt"
+  },
+  {
+    "name": "director's cut",
+    "trans": [
+      "导演剪辑版"
+    ],
+    "usphone": "dəˈrektərz kʌt",
+    "ukphone": "dəˈrektəz kʌt"
+  },
+  {
+    "name": "final cut",
+    "trans": [
+      "最终剪辑版",
+      "定剪"
+    ],
+    "usphone": "ˈfaɪnəl kʌt",
+    "ukphone": "ˈfaɪnəl kʌt"
+  },
+  {
+    "name": "foreshadowing",
+    "trans": [
+      "伏笔",
+      "预示手法"
+    ],
+    "usphone": "fɔːrˈʃædoʊɪŋ",
+    "ukphone": "fɔːˈʃædəʊɪŋ"
+  },
+  {
+    "name": "flashback",
+    "trans": [
+      "闪回",
+      "倒叙片段"
+    ],
+    "usphone": "ˈflæʃbæk",
+    "ukphone": "ˈflæʃbæk"
+  },
+  {
+    "name": "flash-forward",
+    "trans": [
+      "闪前",
+      "预叙片段"
+    ],
+    "usphone": "ˈflæʃ ˌfɔːrwərd",
+    "ukphone": "ˈflæʃ ˌfɔːwəd"
+  },
+  {
+    "name": "plot twist",
+    "trans": [
+      "情节反转"
+    ],
+    "usphone": "ˈplɑːt twɪst",
+    "ukphone": "ˈplɒt twɪst"
+  },
+  {
+    "name": "cliffhanger",
+    "trans": [
+      "悬念结尾"
+    ],
+    "usphone": "ˈklɪfˌhæŋər",
+    "ukphone": "ˈklɪfˌhæŋə"
+  },
+  {
+    "name": "protagonist",
+    "trans": [
+      "主人公",
+      "主角"
+    ],
+    "usphone": "proʊˈtæɡənɪst",
+    "ukphone": "prəˈtæɡənɪst"
+  },
+  {
+    "name": "antagonist",
+    "trans": [
+      "对立角色",
+      "反派"
+    ],
+    "usphone": "ænˈtæɡənɪst",
+    "ukphone": "ænˈtæɡənɪst"
+  },
+  {
+    "name": "character arc",
+    "trans": [
+      "人物弧光",
+      "角色成长轨迹"
+    ],
+    "usphone": "ˈkærəktər ɑːrk",
+    "ukphone": "ˈkærəktər ɑːk"
+  },
+  {
+    "name": "inciting incident",
+    "trans": [
+      "激励事件",
+      "触发事件"
+    ],
+    "usphone": "ɪnˈsaɪtɪŋ ˈɪnsɪdənt",
+    "ukphone": "ɪnˈsaɪtɪŋ ˈɪnsɪdənt"
+  },
+  {
+    "name": "climax",
+    "trans": [
+      "高潮"
+    ],
+    "usphone": "ˈklaɪmæks",
+    "ukphone": "ˈklaɪmæks"
+  },
+  {
+    "name": "denouement",
+    "trans": [
+      "结局收束",
+      "尾声"
+    ],
+    "usphone": "ˌdeɪnuːˈmɑːn",
+    "ukphone": "deɪˈnuːmɒ̃"
+  },
+  {
+    "name": "unreliable narrator",
+    "trans": [
+      "不可靠叙述者"
+    ],
+    "usphone": "ˌʌnrɪˈlaɪəbəl ˈnæreɪtər",
+    "ukphone": "ˌʌnrɪˈlaɪəbəl nəˈreɪtə"
+  },
+  {
+    "name": "film noir",
+    "trans": [
+      "黑色电影"
+    ],
+    "usphone": "ˌfɪlm ˈnwɑːr",
+    "ukphone": "ˌfɪlm ˈnwɑː"
+  },
+  {
+    "name": "documentary",
+    "trans": [
+      "纪录片"
+    ],
+    "usphone": "ˌdɑːkjəˈmentəri",
+    "ukphone": "ˌdɒkjuˈmentri"
+  },
+  {
+    "name": "anthology",
+    "trans": [
+      "单元剧集",
+      "选集作品"
+    ],
+    "usphone": "ænˈθɑːlədʒi",
+    "ukphone": "ænˈθɒlədʒi"
+  },
+  {
+    "name": "indie film",
+    "trans": [
+      "独立电影"
+    ],
+    "usphone": "ˈɪndi fɪlm",
+    "ukphone": "ˈɪndi fɪlm"
+  },
+  {
+    "name": "establishing shot",
+    "trans": [
+      "定场镜头",
+      "交代环境的镜头"
+    ],
+    "usphone": "ɪˈstæblɪʃɪŋ ʃɑːt",
+    "ukphone": "ɪˈstæblɪʃɪŋ ʃɒt"
+  },
+  {
+    "name": "reaction shot",
+    "trans": [
+      "反应镜头"
+    ],
+    "usphone": "riˈækʃən ʃɑːt",
+    "ukphone": "riˈækʃən ʃɒt"
+  },
+  {
+    "name": "cutaway",
+    "trans": [
+      "切出镜头",
+      "插入旁景"
+    ],
+    "usphone": "ˈkʌtəˌweɪ",
+    "ukphone": "ˈkʌtəweɪ"
+  },
+  {
+    "name": "long take",
+    "trans": [
+      "长镜头"
+    ],
+    "usphone": "ˌlɔːŋ ˈteɪk",
+    "ukphone": "ˌlɒŋ ˈteɪk"
+  },
+  {
+    "name": "voice-over",
+    "trans": [
+      "画外音",
+      "旁白"
+    ],
+    "usphone": "ˈvɔɪs ˌoʊvər",
+    "ukphone": "ˈvɔɪs ˌəʊvə"
+  },
+  {
+    "name": "backstory",
+    "trans": [
+      "人物前史",
+      "背景故事"
+    ],
+    "usphone": "ˈbækˌstɔːri",
+    "ukphone": "ˈbækˌstɔːri"
+  },
+  {
+    "name": "subplot",
+    "trans": [
+      "副线情节",
+      "支线"
+    ],
+    "usphone": "ˈsʌbˌplɑːt",
+    "ukphone": "ˈsʌbplɒt"
+  },
+  {
+    "name": "exposition",
+    "trans": [
+      "背景交代",
+      "叙事铺陈"
+    ],
+    "usphone": "ˌekspəˈzɪʃən",
+    "ukphone": "ˌekspəˈzɪʃən"
+  },
+  {
+    "name": "nonlinear narrative",
+    "trans": [
+      "非线性叙事"
+    ],
+    "usphone": "ˌnɑːnˈlɪniər ˈnærətɪv",
+    "ukphone": "ˌnɒnˈlɪniə ˈnærətɪv"
+  },
+  {
+    "name": "mockumentary",
+    "trans": [
+      "伪纪录片"
+    ],
+    "usphone": "ˌmɑːkjəˈmentəri",
+    "ukphone": "ˌmɒkjuˈmentri"
+  },
+  {
+    "name": "biopic",
+    "trans": [
+      "传记片"
+    ],
+    "usphone": "ˈbaɪoʊˌpɪk",
+    "ukphone": "ˈbaɪəʊpɪk"
+  },
+  {
+    "name": "slapstick",
+    "trans": [
+      "闹剧式喜剧",
+      "肢体滑稽表演"
+    ],
+    "usphone": "ˈslæpˌstɪk",
+    "ukphone": "ˈslæpstɪk"
+  },
+  {
+    "name": "equalizer",
+    "trans": [
+      "均衡器"
+    ],
+    "usphone": "ˈiːkwəˌlaɪzər",
+    "ukphone": "ˈiːkwəlaɪzə"
+  },
+  {
+    "name": "reverb",
+    "trans": [
+      "混响"
+    ],
+    "usphone": "ˈriːvɜːrb",
+    "ukphone": "ˈriːvɜːb"
+  },
+  {
+    "name": "delay effect",
+    "trans": [
+      "延迟效果",
+      "回声效果"
+    ],
+    "usphone": "dɪˈleɪ ɪˌfekt",
+    "ukphone": "dɪˈleɪ ɪˌfekt"
+  },
+  {
+    "name": "distortion",
+    "trans": [
+      "失真",
+      "失真音色"
+    ],
+    "usphone": "dɪˈstɔːrʃən",
+    "ukphone": "dɪˈstɔːʃən"
+  },
+  {
+    "name": "gain staging",
+    "trans": [
+      "增益分级",
+      "增益结构设置"
+    ],
+    "usphone": "ˈɡeɪn ˌsteɪdʒɪŋ",
+    "ukphone": "ˈɡeɪn ˌsteɪdʒɪŋ"
+  },
+  {
+    "name": "mixing console",
+    "trans": [
+      "调音台",
+      "混音台"
+    ],
+    "usphone": "ˈmɪksɪŋ ˌkɑːnsoʊl",
+    "ukphone": "ˈmɪksɪŋ ˌkɒnsəʊl"
+  },
+  {
+    "name": "mastering",
+    "trans": [
+      "母带处理"
+    ],
+    "usphone": "ˈmæstərɪŋ",
+    "ukphone": "ˈmɑːstərɪŋ"
+  },
+  {
+    "name": "track stem",
+    "trans": [
+      "分轨组",
+      "分组音轨"
+    ],
+    "usphone": "ˈtræk ˌstem",
+    "ukphone": "ˈtræk ˌstem"
+  },
+  {
+    "name": "synthesizer",
+    "trans": [
+      "合成器"
+    ],
+    "usphone": "ˈsɪnθəˌsaɪzər",
+    "ukphone": "ˈsɪnθəsaɪzə"
+  },
+  {
+    "name": "acoustic guitar",
+    "trans": [
+      "木吉他",
+      "原声吉他"
+    ],
+    "usphone": "əˈkuːstɪk ɡɪˈtɑːr",
+    "ukphone": "əˈkuːstɪk ɡɪˈtɑː"
+  },
+  {
+    "name": "percussion",
+    "trans": [
+      "打击乐器",
+      "打击乐"
+    ],
+    "usphone": "pərˈkʌʃən",
+    "ukphone": "pəˈkʌʃən"
+  },
+  {
+    "name": "strings section",
+    "trans": [
+      "弦乐组",
+      "弦乐声部"
+    ],
+    "usphone": "ˈstrɪŋz ˌsekʃən",
+    "ukphone": "ˈstrɪŋz ˌsekʃən"
+  },
+  {
+    "name": "brass section",
+    "trans": [
+      "铜管组",
+      "铜管声部"
+    ],
+    "usphone": "ˈbræs ˌsekʃən",
+    "ukphone": "ˈbrɑːs ˌsekʃən"
+  },
+  {
+    "name": "woodwind",
+    "trans": [
+      "木管乐器"
+    ],
+    "usphone": "ˈwʊdˌwɪnd",
+    "ukphone": "ˈwʊdwɪnd"
+  },
+  {
+    "name": "conductor",
+    "trans": [
+      "乐队指挥"
+    ],
+    "usphone": "kənˈdʌktər",
+    "ukphone": "kənˈdʌktə"
+  },
+  {
+    "name": "symphony",
+    "trans": [
+      "交响曲"
+    ],
+    "usphone": "ˈsɪmfəni",
+    "ukphone": "ˈsɪmfəni"
+  },
+  {
+    "name": "concerto",
+    "trans": [
+      "协奏曲"
+    ],
+    "usphone": "kənˈtʃertoʊ",
+    "ukphone": "kənˈtʃeətəʊ"
+  },
+  {
+    "name": "soloist",
+    "trans": [
+      "独奏者",
+      "独唱者"
+    ],
+    "usphone": "ˈsoʊloʊɪst",
+    "ukphone": "ˈsəʊləʊɪst"
+  },
+  {
+    "name": "ensemble",
+    "trans": [
+      "合奏团",
+      "重奏组"
+    ],
+    "usphone": "ɑːnˈsɑːmbəl",
+    "ukphone": "ɒnˈsɒmbəl"
+  },
+  {
+    "name": "encore",
+    "trans": [
+      "返场加演",
+      "安可"
+    ],
+    "usphone": "ˈɑːnkɔːr",
+    "ukphone": "ˈɒŋkɔː"
+  },
+  {
+    "name": "soundcheck",
+    "trans": [
+      "试音",
+      "演前调音"
+    ],
+    "usphone": "ˈsaʊndˌtʃek",
+    "ukphone": "ˈsaʊndtʃek"
+  },
+  {
+    "name": "acoustics",
+    "trans": [
+      "音响效果",
+      "声学特性"
+    ],
+    "usphone": "əˈkuːstɪks",
+    "ukphone": "əˈkuːstɪks"
+  },
+  {
+    "name": "studio monitor",
+    "trans": [
+      "监听音箱"
+    ],
+    "usphone": "ˈstuːdioʊ ˌmɑːnɪtər",
+    "ukphone": "ˈstjuːdiəʊ ˌmɒnɪtə"
+  },
+  {
+    "name": "condenser microphone",
+    "trans": [
+      "电容话筒",
+      "电容麦克风"
+    ],
+    "usphone": "kənˈdensər ˌmaɪkrəfoʊn",
+    "ukphone": "kənˈdensə ˌmaɪkrəfəʊn"
+  },
+  {
+    "name": "dynamic microphone",
+    "trans": [
+      "动圈话筒",
+      "动圈麦克风"
+    ],
+    "usphone": "daɪˈnæmɪk ˈmaɪkrəfoʊn",
+    "ukphone": "daɪˈnæmɪk ˈmaɪkrəfəʊn"
+  },
+  {
+    "name": "pop filter",
+    "trans": [
+      "防喷罩"
+    ],
+    "usphone": "ˈpɑːp ˌfɪltər",
+    "ukphone": "ˈpɒp ˌfɪltə"
+  },
+  {
+    "name": "phantom power",
+    "trans": [
+      "幻象供电",
+      "幻象电源"
+    ],
+    "usphone": "ˈfæntəm ˌpaʊər",
+    "ukphone": "ˈfæntəm ˌpaʊə"
+  },
+  {
+    "name": "headroom",
+    "trans": [
+      "动态余量",
+      "峰值余量"
+    ],
+    "usphone": "ˈhedˌruːm",
+    "ukphone": "ˈhedruːm"
+  },
+  {
+    "name": "audio interface",
+    "trans": [
+      "声卡",
+      "音频接口设备"
+    ],
+    "usphone": "ˈɔːdioʊ ˌɪntərfeɪs",
+    "ukphone": "ˈɔːdiəʊ ˌɪntəfeɪs"
+  },
+  {
+    "name": "overdub",
+    "trans": [
+      "叠录",
+      "叠加录音"
+    ],
+    "usphone": "ˈoʊvərˌdʌb",
+    "ukphone": "ˈəʊvədʌb"
+  },
+  {
+    "name": "metronome",
+    "trans": [
+      "节拍器"
+    ],
+    "usphone": "ˈmetrəˌnoʊm",
+    "ukphone": "ˈmetrənəʊm"
+  },
+  {
+    "name": "feedback squeal",
+    "trans": [
+      "啸叫声",
+      "回授啸叫"
+    ],
+    "usphone": "ˈfiːdbæk ˌskwiːl",
+    "ukphone": "ˈfiːdbæk ˌskwiːl"
+  },
+  {
+    "name": "sidechain",
+    "trans": [
+      "侧链"
+    ],
+    "usphone": "ˈsaɪdˌtʃeɪn",
+    "ukphone": "ˈsaɪdtʃeɪn"
+  },
+  {
+    "name": "panning",
+    "trans": [
+      "声像调节",
+      "声像定位"
+    ],
+    "usphone": "ˈpænɪŋ",
+    "ukphone": "ˈpænɪŋ"
+  },
+  {
+    "name": "amplifier",
+    "trans": [
+      "放大器",
+      "功放"
+    ],
+    "usphone": "ˈæmpləˌfaɪər",
+    "ukphone": "ˈæmplɪfaɪə"
+  },
+  {
+    "name": "drum kit",
+    "trans": [
+      "架子鼓",
+      "套鼓"
+    ],
+    "usphone": "ˈdrʌm ˌkɪt",
+    "ukphone": "ˈdrʌm ˌkɪt"
+  },
+  {
+    "name": "rehearsal",
+    "trans": [
+      "排练",
+      "彩排"
+    ],
+    "usphone": "rɪˈhɜːrsəl",
+    "ukphone": "rɪˈhɜːsəl"
+  },
+  {
+    "name": "allegory",
+    "trans": [
+      "寓言",
+      "讽喻"
+    ],
+    "usphone": "ˈæləɡɔːri",
+    "ukphone": "ˈæləɡəri"
+  },
+  {
+    "name": "simile",
+    "trans": [
+      "明喻"
+    ],
+    "usphone": "ˈsɪməli",
+    "ukphone": "ˈsɪmɪli"
+  },
+  {
+    "name": "symbolism",
+    "trans": [
+      "象征手法",
+      "象征主义"
+    ],
+    "usphone": "ˈsɪmbəlɪzəm",
+    "ukphone": "ˈsɪmbəlɪzəm"
+  },
+  {
+    "name": "irony",
+    "trans": [
+      "反讽",
+      "讽刺性的反差"
+    ],
+    "usphone": "ˈaɪrəni",
+    "ukphone": "ˈaɪrəni"
+  },
+  {
+    "name": "satire",
+    "trans": [
+      "讽刺作品",
+      "讽刺文学"
+    ],
+    "usphone": "ˈsætaɪər",
+    "ukphone": "ˈsætaɪə"
+  },
+  {
+    "name": "juxtaposition",
+    "trans": [
+      "并置",
+      "对照排列"
+    ],
+    "usphone": "ˌdʒʌkstəpəˈzɪʃən",
+    "ukphone": "ˌdʒʌkstəpəˈzɪʃən"
+  },
+  {
+    "name": "oxymoron",
+    "trans": [
+      "矛盾修饰法"
+    ],
+    "usphone": "ˌɑːksɪˈmɔːrɑːn",
+    "ukphone": "ˌɒksɪˈmɔːrɒn"
+  },
+  {
+    "name": "hyperbole",
+    "trans": [
+      "夸张法"
+    ],
+    "usphone": "haɪˈpɜːrbəli",
+    "ukphone": "haɪˈpɜːbəli"
+  },
+  {
+    "name": "personification",
+    "trans": [
+      "拟人",
+      "拟人化手法"
+    ],
+    "usphone": "pərˌsɑːnɪfɪˈkeɪʃən",
+    "ukphone": "pəˌsɒnɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "alliteration",
+    "trans": [
+      "头韵"
+    ],
+    "usphone": "əˌlɪtəˈreɪʃən",
+    "ukphone": "əˌlɪtəˈreɪʃən"
+  },
+  {
+    "name": "imagery",
+    "trans": [
+      "意象",
+      "形象化描写"
+    ],
+    "usphone": "ˈɪmɪdʒəri",
+    "ukphone": "ˈɪmɪdʒəri"
+  },
+  {
+    "name": "tone",
+    "trans": [
+      "语气",
+      "基调"
+    ],
+    "usphone": "toʊn",
+    "ukphone": "təʊn"
+  },
+  {
+    "name": "canon",
+    "trans": [
+      "经典作品体系",
+      "正典"
+    ],
+    "usphone": "ˈkænən",
+    "ukphone": "ˈkænən"
+  },
+  {
+    "name": "memoir",
+    "trans": [
+      "回忆录"
+    ],
+    "usphone": "ˈmemwɑːr",
+    "ukphone": "ˈmemwɑː"
+  },
+  {
+    "name": "soliloquy",
+    "trans": [
+      "内心独白",
+      "戏剧自白"
+    ],
+    "usphone": "səˈlɪləkwi",
+    "ukphone": "səˈlɪləkwi"
+  },
+  {
+    "name": "monologue",
+    "trans": [
+      "长段独白",
+      "独角戏台词"
+    ],
+    "usphone": "ˈmɑːnəlɔːɡ",
+    "ukphone": "ˈmɒnəlɒɡ"
+  },
+  {
+    "name": "curatorial",
+    "trans": [
+      "策展的",
+      "馆藏管理的"
+    ],
+    "usphone": "ˌkjʊrəˈtɔːriəl",
+    "ukphone": "ˌkjʊərəˈtɔːriəl"
+  },
+  {
+    "name": "exhibition",
+    "trans": [
+      "展览",
+      "展览会"
+    ],
+    "usphone": "ˌeksɪˈbɪʃən",
+    "ukphone": "ˌeksɪˈbɪʃən"
+  },
+  {
+    "name": "provenance",
+    "trans": [
+      "流传记录",
+      "来源出处"
+    ],
+    "usphone": "ˈprɑːvənəns",
+    "ukphone": "ˈprɒvənəns"
+  },
+  {
+    "name": "conservation",
+    "trans": [
+      "文物保护修复"
+    ],
+    "usphone": "ˌkɑːnsərˈveɪʃən",
+    "ukphone": "ˌkɒnsəˈveɪʃən"
+  },
+  {
+    "name": "patronage",
+    "trans": [
+      "赞助",
+      "资助扶持"
+    ],
+    "usphone": "ˈpeɪtrənɪdʒ",
+    "ukphone": "ˈpætrənɪdʒ"
+  },
+  {
+    "name": "understatement",
+    "trans": [
+      "轻描淡写",
+      "低调陈述"
+    ],
+    "usphone": "ˈʌndərˌsteɪtmənt",
+    "ukphone": "ˈʌndəˌsteɪtmənt"
+  },
+  {
+    "name": "euphemism",
+    "trans": [
+      "委婉语"
+    ],
+    "usphone": "ˈjuːfəmɪzəm",
+    "ukphone": "ˈjuːfəmɪzəm"
+  },
+  {
+    "name": "onomatopoeia",
+    "trans": [
+      "拟声法",
+      "拟声词"
+    ],
+    "usphone": "ˌɑːnəˌmætəˈpiːə",
+    "ukphone": "ˌɒnəˌmætəˈpiːə"
+  },
+  {
+    "name": "parody",
+    "trans": [
+      "戏仿作品",
+      "滑稽模仿"
+    ],
+    "usphone": "ˈpærədi",
+    "ukphone": "ˈpærədi"
+  },
+  {
+    "name": "pastiche",
+    "trans": [
+      "仿作",
+      "风格拼贴"
+    ],
+    "usphone": "pæˈstiːʃ",
+    "ukphone": "pæˈstiːʃ"
+  },
+  {
+    "name": "narrator",
+    "trans": [
+      "叙述者",
+      "旁白者"
+    ],
+    "usphone": "ˈnæreɪtər",
+    "ukphone": "nəˈreɪtə"
+  },
+  {
+    "name": "stanza",
+    "trans": [
+      "诗节"
+    ],
+    "usphone": "ˈstænzə",
+    "ukphone": "ˈstænzə"
+  },
+  {
+    "name": "acquisition",
+    "trans": [
+      "入藏",
+      "征集所得藏品"
+    ],
+    "usphone": "ˌækwɪˈzɪʃən",
+    "ukphone": "ˌækwɪˈzɪʃən"
+  },
+  {
+    "name": "artifact",
+    "trans": [
+      "文物",
+      "人工制品"
+    ],
+    "usphone": "ˈɑːrtɪfækt",
+    "ukphone": "ˈɑːtɪfækt"
+  },
+  {
+    "name": "loan agreement",
+    "trans": [
+      "借展协议"
+    ],
+    "usphone": "loʊn əˈɡriːmənt",
+    "ukphone": "ləʊn əˈɡriːmənt"
+  },
+  {
+    "name": "permanent collection",
+    "trans": [
+      "常设馆藏",
+      "永久收藏"
+    ],
+    "usphone": "ˈpɜːrmənənt kəˈlekʃən",
+    "ukphone": "ˈpɜːmənənt kəˈlekʃən"
+  },
+  {
+    "name": "wall text",
+    "trans": [
+      "展墙说明文字"
+    ],
+    "usphone": "wɔːl tekst",
+    "ukphone": "wɔːl tekst"
+  },
+  {
+    "name": "cinematography",
+    "trans": [
+      "电影摄影艺术",
+      "摄影指导手法"
+    ],
+    "usphone": "ˌsɪnəməˈtɑːɡrəfi",
+    "ukphone": "ˌsɪnəməˈtɒɡrəfi"
+  },
+  {
+    "name": "storyboard",
+    "trans": [
+      "分镜头脚本",
+      "故事板"
+    ],
+    "usphone": "ˈstɔːribɔːrd",
+    "ukphone": "ˈstɔːribɔːd"
+  },
+  {
+    "name": "mise-en-scene",
+    "trans": [
+      "场面调度",
+      "舞台与画面布局"
+    ],
+    "usphone": "ˌmiːz ɑːn ˈsen",
+    "ukphone": "ˌmiːz ɒn ˈsen"
+  },
+  {
+    "name": "tracking shot",
+    "trans": [
+      "跟踪镜头",
+      "移动摄影镜头"
+    ],
+    "usphone": "ˈtrækɪŋ ʃɑːt",
+    "ukphone": "ˈtrækɪŋ ʃɒt"
+  },
+  {
+    "name": "dolly zoom",
+    "trans": [
+      "滑动变焦",
+      "眩晕变焦镜头"
+    ],
+    "usphone": "ˈdɑːli zuːm",
+    "ukphone": "ˈdɒli zuːm"
+  },
+  {
+    "name": "panning shot",
+    "trans": [
+      "摇摄镜头",
+      "横摇镜头"
+    ],
+    "usphone": "ˈpænɪŋ ʃɑːt",
+    "ukphone": "ˈpænɪŋ ʃɒt"
+  },
+  {
+    "name": "close-up",
+    "trans": [
+      "特写镜头",
+      "近景特写"
+    ],
+    "usphone": "ˈkloʊs ʌp",
+    "ukphone": "ˈkləʊs ʌp"
+  },
+  {
+    "name": "wide shot",
+    "trans": [
+      "全景镜头",
+      "大景别画面"
+    ],
+    "usphone": "ˈwaɪd ʃɑːt",
+    "ukphone": "ˈwaɪd ʃɒt"
+  },
+  {
+    "name": "Dutch angle",
+    "trans": [
+      "倾斜构图",
+      "斜角镜头"
+    ],
+    "usphone": "ˌdʌtʃ ˈæŋɡəl",
+    "ukphone": "ˌdʌtʃ ˈæŋɡəl"
+  },
+  {
+    "name": "handheld camera",
+    "trans": [
+      "手持摄影机",
+      "手持拍摄设备"
+    ],
+    "usphone": "ˈhændheld ˈkæmərə",
+    "ukphone": "ˈhændheld ˈkæmərə"
+  },
+  {
+    "name": "aspect ratio",
+    "trans": [
+      "画幅比",
+      "宽高比"
+    ],
+    "usphone": "ˈæspekt ˌreɪʃioʊ",
+    "ukphone": "ˈæspekt ˌreɪʃiəʊ"
+  },
+  {
+    "name": "lighting setup",
+    "trans": [
+      "布光方案",
+      "灯光布置"
+    ],
+    "usphone": "ˈlaɪtɪŋ ˌsetʌp",
+    "ukphone": "ˈlaɪtɪŋ ˌsetʌp"
+  },
+  {
+    "name": "key light",
+    "trans": [
+      "主光",
+      "主光源"
+    ],
+    "usphone": "ˈkiː laɪt",
+    "ukphone": "ˈkiː laɪt"
+  },
+  {
+    "name": "backlight",
+    "trans": [
+      "逆光",
+      "轮廓光"
+    ],
+    "usphone": "ˈbæklaɪt",
+    "ukphone": "ˈbæklaɪt"
+  },
+  {
+    "name": "silhouette",
+    "trans": [
+      "剪影",
+      "轮廓"
+    ],
+    "usphone": "ˌsɪluˈet",
+    "ukphone": "ˌsɪluˈet"
+  },
+  {
+    "name": "green screen",
+    "trans": [
+      "绿幕",
+      "抠像背景布"
+    ],
+    "usphone": "ˌɡriːn ˈskriːn",
+    "ukphone": "ˌɡriːn ˈskriːn"
+  },
+  {
+    "name": "practical effects",
+    "trans": [
+      "实拍特效",
+      "现场物理特效"
+    ],
+    "usphone": "ˈpræktɪkəl ɪˈfekts",
+    "ukphone": "ˈpræktɪkəl ɪˈfekts"
+  },
+  {
+    "name": "visual effects",
+    "trans": [
+      "视觉特效",
+      "后期合成特效"
+    ],
+    "usphone": "ˈvɪʒuəl ɪˈfekts",
+    "ukphone": "ˈvɪʒuəl ɪˈfekts"
+  },
+  {
+    "name": "location scouting",
+    "trans": [
+      "勘景",
+      "外景选址"
+    ],
+    "usphone": "loʊˈkeɪʃən ˌskaʊtɪŋ",
+    "ukphone": "ləʊˈkeɪʃən ˌskaʊtɪŋ"
+  },
+  {
+    "name": "blocking",
+    "trans": [
+      "走位设计",
+      "演员调度"
+    ],
+    "usphone": "ˈblɑːkɪŋ",
+    "ukphone": "ˈblɒkɪŋ"
+  },
+  {
+    "name": "screenwriting",
+    "trans": [
+      "编剧",
+      "电影剧本创作"
+    ],
+    "usphone": "ˈskriːnˌraɪtɪŋ",
+    "ukphone": "ˈskriːnˌraɪtɪŋ"
+  },
+  {
+    "name": "depth of field",
+    "trans": [
+      "景深",
+      "清晰成像范围"
+    ],
+    "usphone": "ˌdepθ əv ˈfiːld",
+    "ukphone": "ˌdepθ əv ˈfiːld"
+  },
+  {
+    "name": "rack focus",
+    "trans": [
+      "移焦",
+      "焦点转换"
+    ],
+    "usphone": "ˌræk ˈfoʊkəs",
+    "ukphone": "ˌræk ˈfəʊkəs"
+  },
+  {
+    "name": "fill light",
+    "trans": [
+      "补光",
+      "辅助光"
+    ],
+    "usphone": "ˈfɪl laɪt",
+    "ukphone": "ˈfɪl laɪt"
+  },
+  {
+    "name": "shot list",
+    "trans": [
+      "镜头清单",
+      "拍摄镜头表"
+    ],
+    "usphone": "ˈʃɑːt lɪst",
+    "ukphone": "ˈʃɒt lɪst"
+  },
+  {
+    "name": "call sheet",
+    "trans": [
+      "拍摄通告单",
+      "每日通告"
+    ],
+    "usphone": "ˈkɔːl ʃiːt",
+    "ukphone": "ˈkɔːl ʃiːt"
+  },
+  {
+    "name": "slow motion",
+    "trans": [
+      "慢动作",
+      "慢镜头"
+    ],
+    "usphone": "ˌsloʊ ˈmoʊʃən",
+    "ukphone": "ˌsləʊ ˈməʊʃən"
+  },
+  {
+    "name": "continuity",
+    "trans": [
+      "连贯性",
+      "场记衔接"
+    ],
+    "usphone": "ˌkɑːntəˈnuːəti",
+    "ukphone": "ˌkɒntɪˈnjuːəti"
+  },
+  {
+    "name": "focal length",
+    "trans": [
+      "焦距"
+    ],
+    "usphone": "ˈfoʊkəl leŋθ",
+    "ukphone": "ˈfəʊkəl leŋθ"
+  },
+  {
+    "name": "clapperboard",
+    "trans": [
+      "场记板",
+      "打板器"
+    ],
+    "usphone": "ˈklæpərbɔːrd",
+    "ukphone": "ˈklæpəbɔːd"
+  },
+  {
+    "name": "low-angle shot",
+    "trans": [
+      "仰拍镜头",
+      "低机位仰角画面"
+    ],
+    "usphone": "ˌloʊ ˈæŋɡəl ʃɑːt",
+    "ukphone": "ˌləʊ ˈæŋɡəl ʃɒt"
+  },
+  {
+    "name": "chiaroscuro",
+    "trans": [
+      "明暗对照法"
+    ],
+    "usphone": "kiˌɑːrəˈskʊroʊ",
+    "ukphone": "kiˌɑːrəˈskʊərəʊ"
+  },
+  {
+    "name": "linear perspective",
+    "trans": [
+      "线性透视"
+    ],
+    "usphone": "ˈlɪniər pərˈspektɪv",
+    "ukphone": "ˈlɪniə pəˈspektɪv"
+  },
+  {
+    "name": "vanishing point",
+    "trans": [
+      "消失点",
+      "灭点"
+    ],
+    "usphone": "ˈvænɪʃɪŋ pɔɪnt",
+    "ukphone": "ˈvænɪʃɪŋ pɔɪnt"
+  },
+  {
+    "name": "rule of thirds",
+    "trans": [
+      "三分法构图"
+    ],
+    "usphone": "ˌruːl əv ˈθɜːrdz",
+    "ukphone": "ˌruːl əv ˈθɜːdz"
+  },
+  {
+    "name": "negative space",
+    "trans": [
+      "负空间",
+      "留白"
+    ],
+    "usphone": "ˈneɡətɪv speɪs",
+    "ukphone": "ˈneɡətɪv speɪs"
+  },
+  {
+    "name": "focal point",
+    "trans": [
+      "视觉焦点",
+      "画面重心"
+    ],
+    "usphone": "ˈfoʊkəl pɔɪnt",
+    "ukphone": "ˈfəʊkəl pɔɪnt"
+  },
+  {
+    "name": "brushwork",
+    "trans": [
+      "笔触",
+      "笔法"
+    ],
+    "usphone": "ˈbrʌʃwɜːrk",
+    "ukphone": "ˈbrʌʃwɜːk"
+  },
+  {
+    "name": "impasto",
+    "trans": [
+      "厚涂法"
+    ],
+    "usphone": "ɪmˈpæstoʊ",
+    "ukphone": "ɪmˈpæstəʊ"
+  },
+  {
+    "name": "watercolor",
+    "trans": [
+      "水彩画",
+      "水彩颜料"
+    ],
+    "usphone": "ˈwɔːtərˌkʌlər",
+    "ukphone": "ˈwɔːtəˌkʌlə"
+  },
+  {
+    "name": "oil painting",
+    "trans": [
+      "油画"
+    ],
+    "usphone": "ˈɔɪl ˌpeɪntɪŋ",
+    "ukphone": "ˈɔɪl ˌpeɪntɪŋ"
+  },
+  {
+    "name": "charcoal sketch",
+    "trans": [
+      "炭笔速写",
+      "木炭素描"
+    ],
+    "usphone": "ˈtʃɑːrkoʊl sketʃ",
+    "ukphone": "ˈtʃɑːkəʊl sketʃ"
+  },
+  {
+    "name": "lithography",
+    "trans": [
+      "石版画",
+      "平版印刷术"
+    ],
+    "usphone": "lɪˈθɑːɡrəfi",
+    "ukphone": "lɪˈθɒɡrəfi"
+  },
+  {
+    "name": "woodcut",
+    "trans": [
+      "木刻版画"
+    ],
+    "usphone": "ˈwʊdkʌt",
+    "ukphone": "ˈwʊdkʌt"
+  },
+  {
+    "name": "sculpture",
+    "trans": [
+      "雕塑",
+      "雕刻艺术"
+    ],
+    "usphone": "ˈskʌlptʃər",
+    "ukphone": "ˈskʌlptʃə"
+  },
+  {
+    "name": "fresco",
+    "trans": [
+      "湿壁画"
+    ],
+    "usphone": "ˈfreskoʊ",
+    "ukphone": "ˈfreskəʊ"
+  },
+  {
+    "name": "mosaic",
+    "trans": [
+      "马赛克镶嵌画"
+    ],
+    "usphone": "moʊˈzeɪɪk",
+    "ukphone": "məʊˈzeɪɪk"
+  },
+  {
+    "name": "Impressionism",
+    "trans": [
+      "印象派",
+      "印象主义"
+    ],
+    "usphone": "ɪmˈpreʃəˌnɪzəm",
+    "ukphone": "ɪmˈpreʃənɪzəm"
+  },
+  {
+    "name": "Expressionism",
+    "trans": [
+      "表现主义"
+    ],
+    "usphone": "ɪkˈspreʃəˌnɪzəm",
+    "ukphone": "ɪkˈspreʃənɪzəm"
+  },
+  {
+    "name": "Cubism",
+    "trans": [
+      "立体主义",
+      "立体派"
+    ],
+    "usphone": "ˈkjuːbɪzəm",
+    "ukphone": "ˈkjuːbɪzəm"
+  },
+  {
+    "name": "Surrealism",
+    "trans": [
+      "超现实主义"
+    ],
+    "usphone": "səˈriːəˌlɪzəm",
+    "ukphone": "səˈriːəlɪzəm"
+  },
+  {
+    "name": "Minimalism",
+    "trans": [
+      "极简主义"
+    ],
+    "usphone": "ˈmɪnɪməˌlɪzəm",
+    "ukphone": "ˈmɪnɪməlɪzəm"
+  },
+  {
+    "name": "Pop Art",
+    "trans": [
+      "波普艺术"
+    ],
+    "usphone": "ˈpɑːp ɑːrt",
+    "ukphone": "ˈpɒp ɑːt"
+  },
+  {
+    "name": "avant-garde",
+    "trans": [
+      "先锋派",
+      "前卫的"
+    ],
+    "usphone": "ˌævɑːntˈɡɑːrd",
+    "ukphone": "ˌævɒŋˈɡɑːd"
+  },
+  {
+    "name": "still life",
+    "trans": [
+      "静物画"
+    ],
+    "usphone": "ˌstɪl ˈlaɪf",
+    "ukphone": "ˌstɪl ˈlaɪf"
+  },
+  {
+    "name": "complementary colors",
+    "trans": [
+      "互补色"
+    ],
+    "usphone": "ˌkɑːmpləˈmentəri ˈkʌlərz",
+    "ukphone": "ˌkɒmplɪˈmentəri ˈkʌləz"
+  },
+  {
+    "name": "golden ratio",
+    "trans": [
+      "黄金比例"
+    ],
+    "usphone": "ˈɡoʊldən ˈreɪʃioʊ",
+    "ukphone": "ˈɡəʊldən ˈreɪʃiəʊ"
+  },
+  {
+    "name": "foreground",
+    "trans": [
+      "前景"
+    ],
+    "usphone": "ˈfɔːrɡraʊnd",
+    "ukphone": "ˈfɔːɡraʊnd"
+  },
+  {
+    "name": "etching",
+    "trans": [
+      "蚀刻版画"
+    ],
+    "usphone": "ˈetʃɪŋ",
+    "ukphone": "ˈetʃɪŋ"
+  },
+  {
+    "name": "tempera",
+    "trans": [
+      "蛋彩画",
+      "蛋彩颜料"
+    ],
+    "usphone": "ˈtempərə",
+    "ukphone": "ˈtempərə"
+  },
+  {
+    "name": "collage",
+    "trans": [
+      "拼贴画"
+    ],
+    "usphone": "kəˈlɑːʒ",
+    "ukphone": "ˈkɒlɑːʒ"
+  },
+  {
+    "name": "Rococo",
+    "trans": [
+      "洛可可风格"
+    ],
+    "usphone": "rəˈkoʊkoʊ",
+    "ukphone": "rəˈkəʊkəʊ"
+  },
+  {
+    "name": "Romanticism",
+    "trans": [
+      "浪漫主义"
+    ],
+    "usphone": "roʊˈmæntəˌsɪzəm",
+    "ukphone": "rəʊˈmæntɪsɪzəm"
+  },
+  {
+    "name": "Art Nouveau",
+    "trans": [
+      "新艺术运动"
+    ],
+    "usphone": "ˌɑːrt nuːˈvoʊ",
+    "ukphone": "ˌɑː nuːˈvəʊ"
+  },
+  {
+    "name": "self-portrait",
+    "trans": [
+      "自画像",
+      "自拍肖像"
+    ],
+    "usphone": "ˌself ˈpɔːrtrət",
+    "ukphone": "ˌself ˈpɔːtrət"
+  },
+  {
+    "name": "aperture",
+    "trans": [
+      "光圈",
+      "孔径"
+    ],
+    "usphone": "ˈæpərtʃər",
+    "ukphone": "ˈæpətʃə"
+  },
+  {
+    "name": "shutter speed",
+    "trans": [
+      "快门速度"
+    ],
+    "usphone": "ˈʃʌtər spiːd",
+    "ukphone": "ˈʃʌtə spiːd"
+  },
+  {
+    "name": "exposure triangle",
+    "trans": [
+      "曝光三角",
+      "曝光三要素"
+    ],
+    "usphone": "ɪkˈspoʊʒər ˈtraɪæŋɡəl",
+    "ukphone": "ɪkˈspəʊʒə ˈtraɪæŋɡəl"
+  },
+  {
+    "name": "bokeh",
+    "trans": [
+      "焦外虚化",
+      "散景"
+    ],
+    "usphone": "ˈboʊkeɪ",
+    "ukphone": "ˈbəʊkeɪ"
+  },
+  {
+    "name": "prime lens",
+    "trans": [
+      "定焦镜头"
+    ],
+    "usphone": "praɪm lenz",
+    "ukphone": "praɪm lenz"
+  },
+  {
+    "name": "telephoto lens",
+    "trans": [
+      "长焦镜头",
+      "远摄镜头"
+    ],
+    "usphone": "ˈteləfoʊtoʊ lenz",
+    "ukphone": "ˈtelɪfəʊtəʊ lenz"
+  },
+  {
+    "name": "wide-angle lens",
+    "trans": [
+      "广角镜头"
+    ],
+    "usphone": "ˌwaɪd ˈæŋɡəl lenz",
+    "ukphone": "ˌwaɪd ˈæŋɡəl lenz"
+  },
+  {
+    "name": "zoom lens",
+    "trans": [
+      "变焦镜头"
+    ],
+    "usphone": "zuːm lenz",
+    "ukphone": "zuːm lenz"
+  },
+  {
+    "name": "viewfinder",
+    "trans": [
+      "取景器"
+    ],
+    "usphone": "ˈvjuːfaɪndər",
+    "ukphone": "ˈvjuːfaɪndə"
+  },
+  {
+    "name": "tripod",
+    "trans": [
+      "三脚架"
+    ],
+    "usphone": "ˈtraɪpɑːd",
+    "ukphone": "ˈtraɪpɒd"
+  },
+  {
+    "name": "lens hood",
+    "trans": [
+      "遮光罩"
+    ],
+    "usphone": "ˈlenz hʊd",
+    "ukphone": "ˈlenz hʊd"
+  },
+  {
+    "name": "polarizing filter",
+    "trans": [
+      "偏振镜",
+      "偏光滤镜"
+    ],
+    "usphone": "ˈpoʊləraɪzɪŋ ˈfɪltər",
+    "ukphone": "ˈpəʊləraɪzɪŋ ˈfɪltə"
+  },
+  {
+    "name": "neutral density filter",
+    "trans": [
+      "中性灰度滤镜",
+      "减光镜"
+    ],
+    "usphone": "ˈnuːtrəl ˈdensəti ˈfɪltər",
+    "ukphone": "ˈnjuːtrəl ˈdensəti ˈfɪltə"
+  },
+  {
+    "name": "long exposure",
+    "trans": [
+      "长时间曝光",
+      "慢门拍摄"
+    ],
+    "usphone": "ˌlɔːŋ ɪkˈspoʊʒər",
+    "ukphone": "ˌlɒŋ ɪkˈspəʊʒə"
+  },
+  {
+    "name": "burst mode",
+    "trans": [
+      "连拍模式"
+    ],
+    "usphone": "ˈbɜːrst moʊd",
+    "ukphone": "ˈbɜːst məʊd"
+  },
+  {
+    "name": "autofocus",
+    "trans": [
+      "自动对焦"
+    ],
+    "usphone": "ˈɔːtoʊfoʊkəs",
+    "ukphone": "ˈɔːtəʊfəʊkəs"
+  },
+  {
+    "name": "manual focus",
+    "trans": [
+      "手动对焦"
+    ],
+    "usphone": "ˈmænjuəl ˈfoʊkəs",
+    "ukphone": "ˈmænjuəl ˈfəʊkəs"
+  },
+  {
+    "name": "metering",
+    "trans": [
+      "测光"
+    ],
+    "usphone": "ˈmiːtərɪŋ",
+    "ukphone": "ˈmiːtərɪŋ"
+  },
+  {
+    "name": "overexposure",
+    "trans": [
+      "曝光过度",
+      "过曝"
+    ],
+    "usphone": "ˌoʊvərɪkˈspoʊʒər",
+    "ukphone": "ˌəʊvərɪkˈspəʊʒə"
+  },
+  {
+    "name": "underexposure",
+    "trans": [
+      "曝光不足",
+      "欠曝"
+    ],
+    "usphone": "ˌʌndərɪkˈspoʊʒər",
+    "ukphone": "ˌʌndərɪkˈspəʊʒə"
+  },
+  {
+    "name": "lens flare",
+    "trans": [
+      "镜头眩光",
+      "光晕"
+    ],
+    "usphone": "ˈlenz fler",
+    "ukphone": "ˈlenz fleə"
+  },
+  {
+    "name": "vignetting",
+    "trans": [
+      "暗角",
+      "边缘失光"
+    ],
+    "usphone": "vɪnˈjetɪŋ",
+    "ukphone": "vɪˈnjetɪŋ"
+  },
+  {
+    "name": "ISO sensitivity",
+    "trans": [
+      "感光度"
+    ],
+    "usphone": "ˌaɪ es ˈoʊ ˌsensəˈtɪvəti",
+    "ukphone": "ˌaɪ es ˈəʊ ˌsensəˈtɪvəti"
+  },
+  {
+    "name": "macro lens",
+    "trans": [
+      "微距镜头"
+    ],
+    "usphone": "ˈmækroʊ lenz",
+    "ukphone": "ˈmækrəʊ lenz"
+  },
+  {
+    "name": "fisheye lens",
+    "trans": [
+      "鱼眼镜头"
+    ],
+    "usphone": "ˈfɪʃaɪ lenz",
+    "ukphone": "ˈfɪʃaɪ lenz"
+  },
+  {
+    "name": "image stabilization",
+    "trans": [
+      "图像防抖",
+      "影像稳定"
+    ],
+    "usphone": "ˈɪmɪdʒ ˌsteɪbələˈzeɪʃən",
+    "ukphone": "ˈɪmɪdʒ ˌsteɪbəlaɪˈzeɪʃən"
+  },
+  {
+    "name": "image sensor",
+    "trans": [
+      "图像传感器",
+      "感光元件"
+    ],
+    "usphone": "ˈɪmɪdʒ ˈsensər",
+    "ukphone": "ˈɪmɪdʒ ˈsensə"
+  },
+  {
+    "name": "crop factor",
+    "trans": [
+      "裁切系数",
+      "等效焦距系数"
+    ],
+    "usphone": "ˈkrɑːp ˌfæktər",
+    "ukphone": "ˈkrɒp ˌfæktə"
+  },
+  {
+    "name": "hot shoe",
+    "trans": [
+      "热靴"
+    ],
+    "usphone": "ˈhɑːt ʃuː",
+    "ukphone": "ˈhɒt ʃuː"
+  },
+  {
+    "name": "remote shutter release",
+    "trans": [
+      "快门遥控器",
+      "遥控快门"
+    ],
+    "usphone": "rɪˈmoʊt ˈʃʌtər rɪˈliːs",
+    "ukphone": "rɪˈməʊt ˈʃʌtə rɪˈliːs"
+  },
+  {
+    "name": "light meter",
+    "trans": [
+      "测光表"
+    ],
+    "usphone": "ˈlaɪt ˌmiːtər",
+    "ukphone": "ˈlaɪt ˌmiːtə"
+  },
+  {
+    "name": "minimum focusing distance",
+    "trans": [
+      "最近对焦距离"
+    ],
+    "usphone": "ˈmɪnɪməm ˈfoʊkəsɪŋ ˈdɪstəns",
+    "ukphone": "ˈmɪnɪməm ˈfəʊkəsɪŋ ˈdɪstəns"
+  }
+]

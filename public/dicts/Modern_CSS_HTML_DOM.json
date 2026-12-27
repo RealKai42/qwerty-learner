@@ -1,0 +1,2084 @@
+[
+  {
+    "name": "transform: translateX(10px)",
+    "trans": [
+      "沿水平方向平移元素"
+    ]
+  },
+  {
+    "name": "transform: translateY(-50%)",
+    "trans": [
+      "沿垂直方向按自身高度平移"
+    ]
+  },
+  {
+    "name": "transform: scale(1.05)",
+    "trans": [
+      "按比例缩放元素大小"
+    ]
+  },
+  {
+    "name": "transform: rotate(45deg)",
+    "trans": [
+      "在平面内旋转元素"
+    ]
+  },
+  {
+    "name": "transform: skewX(10deg)",
+    "trans": [
+      "沿水平方向倾斜元素"
+    ]
+  },
+  {
+    "name": "translate3d(0, 0, 0)",
+    "trans": [
+      "三维平移函数，常用于硬件加速"
+    ]
+  },
+  {
+    "name": "rotateY(180deg)",
+    "trans": [
+      "绕Y轴进行三维翻转"
+    ]
+  },
+  {
+    "name": "transform-origin: top left",
+    "trans": [
+      "设置变换的基准原点位置"
+    ]
+  },
+  {
+    "name": "transform-style: preserve-3d",
+    "trans": [
+      "让子元素保留三维空间效果"
+    ]
+  },
+  {
+    "name": "perspective: 1000px",
+    "trans": [
+      "设置三维场景的透视距离"
+    ]
+  },
+  {
+    "name": "perspective-origin: center",
+    "trans": [
+      "设置透视观察点的位置"
+    ]
+  },
+  {
+    "name": "backface-visibility: hidden",
+    "trans": [
+      "元素背面朝向观察者时隐藏"
+    ]
+  },
+  {
+    "name": "transition-property: opacity",
+    "trans": [
+      "指定参与过渡的CSS属性"
+    ]
+  },
+  {
+    "name": "transition-duration: 300ms",
+    "trans": [
+      "设置过渡动画持续时间"
+    ]
+  },
+  {
+    "name": "transition-timing-function: ease",
+    "trans": [
+      "设置过渡的速度变化曲线"
+    ]
+  },
+  {
+    "name": "transition-delay: 100ms",
+    "trans": [
+      "设置过渡开始前的延迟"
+    ]
+  },
+  {
+    "name": "transition-behavior: allow-discrete",
+    "trans": [
+      "允许离散属性参与过渡"
+    ]
+  },
+  {
+    "name": "cubic-bezier(0.4, 0, 0.2, 1)",
+    "trans": [
+      "用贝塞尔曲线自定义缓动"
+    ]
+  },
+  {
+    "name": "steps(4, end)",
+    "trans": [
+      "分步跳变的阶梯缓动函数"
+    ]
+  },
+  {
+    "name": "@starting-style",
+    "trans": [
+      "定义元素首次渲染时的过渡起始样式"
+    ]
+  },
+  {
+    "name": "@keyframes fadeIn",
+    "trans": [
+      "声明名为fadeIn的关键帧动画"
+    ]
+  },
+  {
+    "name": "animation-name: fadeIn",
+    "trans": [
+      "指定要应用的关键帧名称"
+    ]
+  },
+  {
+    "name": "animation-duration: 2s",
+    "trans": [
+      "设置动画单个周期的时长"
+    ]
+  },
+  {
+    "name": "animation-fill-mode: forwards",
+    "trans": [
+      "动画结束后保持最后一帧样式"
+    ]
+  },
+  {
+    "name": "animation-iteration-count: infinite",
+    "trans": [
+      "让动画无限次循环播放"
+    ]
+  },
+  {
+    "name": "animation-direction: alternate",
+    "trans": [
+      "动画正向与反向交替播放"
+    ]
+  },
+  {
+    "name": "animation-play-state: paused",
+    "trans": [
+      "暂停正在运行的动画"
+    ]
+  },
+  {
+    "name": "animation-timeline: scroll()",
+    "trans": [
+      "用滚动进度驱动动画播放"
+    ]
+  },
+  {
+    "name": "animation-range: entry",
+    "trans": [
+      "限定时间线中动画生效的区间"
+    ]
+  },
+  {
+    "name": "view-transition-name: hero",
+    "trans": [
+      "为元素命名以参与视图过渡"
+    ]
+  },
+  {
+    "name": "will-change: transform",
+    "trans": [
+      "提前告知浏览器即将变化的属性"
+    ]
+  },
+  {
+    "name": "scroll-behavior: smooth",
+    "trans": [
+      "让页面滚动跳转变得平滑"
+    ]
+  },
+  {
+    "name": "scroll-snap-type: x mandatory",
+    "trans": [
+      "在水平方向启用强制滚动吸附"
+    ]
+  },
+  {
+    "name": "scroll-snap-align: start",
+    "trans": [
+      "设置子元素吸附时的对齐位置"
+    ]
+  },
+  {
+    "name": "scroll-margin-top: 4rem",
+    "trans": [
+      "滚动定位时预留顶部间距"
+    ]
+  },
+  {
+    "name": "overscroll-behavior: contain",
+    "trans": [
+      "阻止滚动穿透到外层容器"
+    ]
+  },
+  {
+    "name": "pointer-events: none",
+    "trans": [
+      "使元素不响应鼠标与触摸事件"
+    ]
+  },
+  {
+    "name": "user-select: none",
+    "trans": [
+      "禁止用户选中元素中的文本"
+    ]
+  },
+  {
+    "name": "cursor: pointer",
+    "trans": [
+      "鼠标悬停时显示手型指针"
+    ]
+  },
+  {
+    "name": "touch-action: manipulation",
+    "trans": [
+      "仅允许平移缩放，禁用双击缩放"
+    ]
+  },
+  {
+    "name": "box-sizing: border-box",
+    "trans": [
+      "宽高计算包含内边距和边框"
+    ]
+  },
+  {
+    "name": "position: sticky",
+    "trans": [
+      "滚动到阈值时吸附定位"
+    ]
+  },
+  {
+    "name": "position: fixed",
+    "trans": [
+      "相对视口固定定位"
+    ]
+  },
+  {
+    "name": "position: relative",
+    "trans": [
+      "相对自身原位置偏移定位"
+    ]
+  },
+  {
+    "name": "position: absolute",
+    "trans": [
+      "相对最近定位祖先绝对定位"
+    ]
+  },
+  {
+    "name": "inset: 0",
+    "trans": [
+      "四个方向偏移量的简写"
+    ]
+  },
+  {
+    "name": "z-index",
+    "trans": [
+      "控制定位元素的层叠顺序"
+    ]
+  },
+  {
+    "name": "aspect-ratio: 16 / 9",
+    "trans": [
+      "设定元素的首选宽高比"
+    ]
+  },
+  {
+    "name": "min-width",
+    "trans": [
+      "限制元素的最小宽度"
+    ]
+  },
+  {
+    "name": "max-width",
+    "trans": [
+      "限制元素的最大宽度"
+    ]
+  },
+  {
+    "name": "min-height: 100dvh",
+    "trans": [
+      "最小高度随动态视口高度变化"
+    ]
+  },
+  {
+    "name": "max-height",
+    "trans": [
+      "限制元素的最大高度"
+    ]
+  },
+  {
+    "name": "width: fit-content",
+    "trans": [
+      "宽度随内容收缩且不超可用空间"
+    ]
+  },
+  {
+    "name": "height: max-content",
+    "trans": [
+      "高度取内容的最大固有尺寸"
+    ]
+  },
+  {
+    "name": "inline-size",
+    "trans": [
+      "逻辑属性：行内方向尺寸"
+    ]
+  },
+  {
+    "name": "block-size",
+    "trans": [
+      "逻辑属性：块方向尺寸"
+    ]
+  },
+  {
+    "name": "min-inline-size",
+    "trans": [
+      "行内方向的最小尺寸"
+    ]
+  },
+  {
+    "name": "max-block-size",
+    "trans": [
+      "块方向的最大尺寸"
+    ]
+  },
+  {
+    "name": "padding-inline",
+    "trans": [
+      "行内方向两侧内边距简写"
+    ]
+  },
+  {
+    "name": "padding-block",
+    "trans": [
+      "块方向两侧内边距简写"
+    ]
+  },
+  {
+    "name": "margin-inline: auto",
+    "trans": [
+      "行内方向自动外边距实现居中"
+    ]
+  },
+  {
+    "name": "margin-block",
+    "trans": [
+      "块方向两侧外边距简写"
+    ]
+  },
+  {
+    "name": "inset-inline-start",
+    "trans": [
+      "行内起始边的定位偏移"
+    ]
+  },
+  {
+    "name": "inset-block-end",
+    "trans": [
+      "块结束边的定位偏移"
+    ]
+  },
+  {
+    "name": "border-inline",
+    "trans": [
+      "行内方向两侧边框简写"
+    ]
+  },
+  {
+    "name": "overflow-x: auto",
+    "trans": [
+      "水平溢出时按需显示滚动条"
+    ]
+  },
+  {
+    "name": "overflow-y: scroll",
+    "trans": [
+      "垂直方向始终提供滚动机制"
+    ]
+  },
+  {
+    "name": "overflow: clip",
+    "trans": [
+      "裁剪溢出内容且禁止滚动"
+    ]
+  },
+  {
+    "name": "overflow-clip-margin",
+    "trans": [
+      "扩展溢出裁剪的外延边界"
+    ]
+  },
+  {
+    "name": "scrollbar-gutter: stable",
+    "trans": [
+      "预留滚动条空间避免布局抖动"
+    ]
+  },
+  {
+    "name": "scrollbar-width: thin",
+    "trans": [
+      "使用较细的滚动条样式"
+    ]
+  },
+  {
+    "name": "contain: layout paint",
+    "trans": [
+      "隔离元素的布局与绘制影响"
+    ]
+  },
+  {
+    "name": "content-visibility: auto",
+    "trans": [
+      "跳过屏幕外内容的渲染"
+    ]
+  },
+  {
+    "name": "contain-intrinsic-size",
+    "trans": [
+      "为尺寸受限元素设置占位大小"
+    ]
+  },
+  {
+    "name": "isolation: isolate",
+    "trans": [
+      "强制创建新的层叠上下文"
+    ]
+  },
+  {
+    "name": "display: flow-root",
+    "trans": [
+      "创建块格式化上下文以包含浮动"
+    ]
+  },
+  {
+    "name": "margin-trim: block",
+    "trans": [
+      "裁掉容器边缘处子元素的外边距"
+    ]
+  },
+  {
+    "name": "text-overflow: ellipsis",
+    "trans": [
+      "溢出文本以省略号显示"
+    ]
+  },
+  {
+    "name": "field-sizing: content",
+    "trans": [
+      "表单控件尺寸随内容自适应"
+    ]
+  },
+  {
+    "name": "display: flex",
+    "trans": [
+      "将元素设为块级弹性容器"
+    ]
+  },
+  {
+    "name": "display: inline-flex",
+    "trans": [
+      "将元素设为行内弹性容器"
+    ]
+  },
+  {
+    "name": "display: grid",
+    "trans": [
+      "将元素设为块级网格容器"
+    ]
+  },
+  {
+    "name": "display: inline-grid",
+    "trans": [
+      "将元素设为行内网格容器"
+    ]
+  },
+  {
+    "name": "display: contents",
+    "trans": [
+      "忽略自身盒子，子元素参与父级布局"
+    ]
+  },
+  {
+    "name": "flex-direction: column",
+    "trans": [
+      "主轴改为纵向，项目自上而下排列"
+    ]
+  },
+  {
+    "name": "flex-wrap: wrap",
+    "trans": [
+      "空间不足时弹性项目换行排列"
+    ]
+  },
+  {
+    "name": "flex-flow: row wrap",
+    "trans": [
+      "简写同时设置主轴方向与换行"
+    ]
+  },
+  {
+    "name": "flex-grow: 1",
+    "trans": [
+      "按比例分配主轴剩余空间"
+    ]
+  },
+  {
+    "name": "flex-shrink: 0",
+    "trans": [
+      "禁止项目在空间不足时收缩"
+    ]
+  },
+  {
+    "name": "flex-basis: auto",
+    "trans": [
+      "设置项目分配空间前的初始尺寸"
+    ]
+  },
+  {
+    "name": "flex: 1 1 0%",
+    "trans": [
+      "简写设置放大、缩小与基准尺寸"
+    ]
+  },
+  {
+    "name": "justify-content: space-between",
+    "trans": [
+      "首尾贴边，项目间距均分"
+    ]
+  },
+  {
+    "name": "align-items: center",
+    "trans": [
+      "项目在交叉轴方向居中对齐"
+    ]
+  },
+  {
+    "name": "align-content: space-around",
+    "trans": [
+      "多行轨道在交叉轴上环绕分布"
+    ]
+  },
+  {
+    "name": "align-self: flex-end",
+    "trans": [
+      "单个项目对齐到交叉轴末端"
+    ]
+  },
+  {
+    "name": "justify-items: stretch",
+    "trans": [
+      "网格项在单元格内水平拉伸"
+    ]
+  },
+  {
+    "name": "justify-self: start",
+    "trans": [
+      "单个网格项靠行内起点对齐"
+    ]
+  },
+  {
+    "name": "place-items: center",
+    "trans": [
+      "简写设置项目两个方向的对齐"
+    ]
+  },
+  {
+    "name": "place-content: space-evenly",
+    "trans": [
+      "简写让内容在两个轴上均匀分布"
+    ]
+  },
+  {
+    "name": "place-self: end",
+    "trans": [
+      "简写设置单个项目两轴末端对齐"
+    ]
+  },
+  {
+    "name": "gap: 1rem",
+    "trans": [
+      "同时设置行与列之间的间距"
+    ]
+  },
+  {
+    "name": "row-gap: 8px",
+    "trans": [
+      "单独设置行与行之间的间距"
+    ]
+  },
+  {
+    "name": "column-gap: 2em",
+    "trans": [
+      "单独设置列与列之间的间距"
+    ]
+  },
+  {
+    "name": "order: -1",
+    "trans": [
+      "调整项目视觉顺序使其靠前"
+    ]
+  },
+  {
+    "name": "grid-template-columns: 1fr 2fr",
+    "trans": [
+      "按一比二的比例定义两列轨道"
+    ]
+  },
+  {
+    "name": "grid-template-rows: subgrid",
+    "trans": [
+      "子网格沿用父级的行轨道"
+    ]
+  },
+  {
+    "name": "grid-template-areas: \"nav main\"",
+    "trans": [
+      "用命名区域描述网格版面结构"
+    ]
+  },
+  {
+    "name": "grid-template: auto 1fr / 200px",
+    "trans": [
+      "简写同时定义网格的行与列"
+    ]
+  },
+  {
+    "name": "grid-auto-flow: row dense",
+    "trans": [
+      "按行自动放置并回填空隙"
+    ]
+  },
+  {
+    "name": "grid-auto-rows: minmax(100px, auto)",
+    "trans": [
+      "设置隐式行的最小高度并可增高"
+    ]
+  },
+  {
+    "name": "grid-auto-columns: 1fr",
+    "trans": [
+      "设置隐式创建列的轨道尺寸"
+    ]
+  },
+  {
+    "name": "grid-column: 1 / -1",
+    "trans": [
+      "让项目横跨全部显式列"
+    ]
+  },
+  {
+    "name": "grid-row: span 2",
+    "trans": [
+      "让项目纵向跨越两行"
+    ]
+  },
+  {
+    "name": "grid-area: header",
+    "trans": [
+      "将项目放入指定的命名网格区域"
+    ]
+  },
+  {
+    "name": "grid-column-start: 2",
+    "trans": [
+      "指定项目起始的列网格线"
+    ]
+  },
+  {
+    "name": "grid-row-end: -1",
+    "trans": [
+      "让项目结束于最后一条行网格线"
+    ]
+  },
+  {
+    "name": "repeat(auto-fit, minmax(15rem, 1fr))",
+    "trans": [
+      "自适应列数并折叠多余空轨道"
+    ]
+  },
+  {
+    "name": "repeat(auto-fill, 200px)",
+    "trans": [
+      "尽量填充固定宽轨道并保留空位"
+    ]
+  },
+  {
+    "name": "fit-content(300px)",
+    "trans": [
+      "轨道随内容伸缩但受上限限制"
+    ]
+  },
+  {
+    "name": "font-family: system-ui",
+    "trans": [
+      "指定字体族，使用系统界面字体"
+    ]
+  },
+  {
+    "name": "font-weight: 600",
+    "trans": [
+      "设置字体粗细为半粗体"
+    ]
+  },
+  {
+    "name": "font-size: clamp(1rem, 2vw, 2rem)",
+    "trans": [
+      "流式字号，限定最小与最大值"
+    ]
+  },
+  {
+    "name": "line-height: 1.5",
+    "trans": [
+      "设置行高为字号的1.5倍"
+    ]
+  },
+  {
+    "name": "letter-spacing: 0.05em",
+    "trans": [
+      "调整字符之间的间距"
+    ]
+  },
+  {
+    "name": "text-align: center",
+    "trans": [
+      "行内内容水平居中对齐"
+    ]
+  },
+  {
+    "name": "white-space: nowrap",
+    "trans": [
+      "禁止文本自动换行"
+    ]
+  },
+  {
+    "name": "word-break: break-all",
+    "trans": [
+      "允许在任意字符处断行"
+    ]
+  },
+  {
+    "name": "overflow-wrap: anywhere",
+    "trans": [
+      "超长单词可在任意位置换行"
+    ]
+  },
+  {
+    "name": "text-wrap: balance",
+    "trans": [
+      "均衡各行长度，适合标题排版"
+    ]
+  },
+  {
+    "name": "line-clamp: 3",
+    "trans": [
+      "限制显示行数，多需加webkit前缀"
+    ]
+  },
+  {
+    "name": "text-transform: uppercase",
+    "trans": [
+      "将文本转换为全大写显示"
+    ]
+  },
+  {
+    "name": "text-decoration-thickness: 2px",
+    "trans": [
+      "设置文本装饰线的粗细"
+    ]
+  },
+  {
+    "name": "text-underline-offset: 4px",
+    "trans": [
+      "调整下划线与文字的距离"
+    ]
+  },
+  {
+    "name": "text-shadow: 0 1px 2px #0006",
+    "trans": [
+      "为文字添加阴影效果"
+    ]
+  },
+  {
+    "name": "font-variant-numeric: tabular-nums",
+    "trans": [
+      "数字等宽排列，便于表格对齐"
+    ]
+  },
+  {
+    "name": "font-optical-sizing: auto",
+    "trans": [
+      "按字号自动优化可变字体字形"
+    ]
+  },
+  {
+    "name": "color: oklch(60% 0.15 250)",
+    "trans": [
+      "用感知均匀色彩空间设置颜色"
+    ]
+  },
+  {
+    "name": "color-mix(in srgb, red 50%, blue)",
+    "trans": [
+      "在指定色彩空间中混合两种颜色"
+    ]
+  },
+  {
+    "name": "light-dark(#000, #fff)",
+    "trans": [
+      "按明暗配色方案自动选择颜色"
+    ]
+  },
+  {
+    "name": "color-scheme: light dark",
+    "trans": [
+      "声明页面支持明暗两种配色"
+    ]
+  },
+  {
+    "name": "accent-color: rebeccapurple",
+    "trans": [
+      "设置复选框等表单控件强调色"
+    ]
+  },
+  {
+    "name": "caret-color: tomato",
+    "trans": [
+      "设置输入光标的颜色"
+    ]
+  },
+  {
+    "name": "background-size: cover",
+    "trans": [
+      "背景图等比缩放铺满容器"
+    ]
+  },
+  {
+    "name": "background-position: center",
+    "trans": [
+      "设置背景图像居中定位"
+    ]
+  },
+  {
+    "name": "background-repeat: no-repeat",
+    "trans": [
+      "背景图像不重复平铺"
+    ]
+  },
+  {
+    "name": "background-clip: text",
+    "trans": [
+      "将背景裁剪到文字形状内"
+    ]
+  },
+  {
+    "name": "linear-gradient(to right, red, blue)",
+    "trans": [
+      "创建沿直线方向的渐变图像"
+    ]
+  },
+  {
+    "name": "conic-gradient(red, yellow, red)",
+    "trans": [
+      "创建绕中心旋转的锥形渐变"
+    ]
+  },
+  {
+    "name": "object-fit: cover",
+    "trans": [
+      "替换元素裁剪填满内容框"
+    ]
+  },
+  {
+    "name": "object-position: top",
+    "trans": [
+      "设置替换内容在框内的对齐位置"
+    ]
+  },
+  {
+    "name": "border-radius: 9999px",
+    "trans": [
+      "大圆角，常用于胶囊形按钮"
+    ]
+  },
+  {
+    "name": "box-shadow: 0 4px 12px #0002",
+    "trans": [
+      "为元素盒子添加柔和投影"
+    ]
+  },
+  {
+    "name": "filter: blur(4px)",
+    "trans": [
+      "对元素自身应用高斯模糊"
+    ]
+  },
+  {
+    "name": "backdrop-filter: saturate(180%)",
+    "trans": [
+      "提高元素背后区域的饱和度"
+    ]
+  },
+  {
+    "name": "clip-path: circle(50%)",
+    "trans": [
+      "将元素裁剪为圆形可见区域"
+    ]
+  },
+  {
+    "name": "mix-blend-mode: multiply",
+    "trans": [
+      "元素与下层内容正片叠底混合"
+    ]
+  },
+  {
+    "name": "mask-image: url(mask.svg)",
+    "trans": [
+      "用图像作为遮罩控制可见部分"
+    ]
+  },
+  {
+    "name": "opacity: 0.5",
+    "trans": [
+      "设置元素整体为半透明"
+    ]
+  },
+  {
+    "name": "document.querySelector()",
+    "trans": [
+      "按CSS选择器获取首个匹配元素"
+    ]
+  },
+  {
+    "name": "document.querySelectorAll()",
+    "trans": [
+      "获取所有匹配选择器的静态节点列表"
+    ]
+  },
+  {
+    "name": "document.getElementById()",
+    "trans": [
+      "按id属性获取唯一元素"
+    ]
+  },
+  {
+    "name": "document.createElement()",
+    "trans": [
+      "创建指定标签名的元素节点"
+    ]
+  },
+  {
+    "name": "document.createTextNode()",
+    "trans": [
+      "创建一个纯文本节点"
+    ]
+  },
+  {
+    "name": "document.createDocumentFragment()",
+    "trans": [
+      "创建文档片段用于批量插入节点"
+    ]
+  },
+  {
+    "name": "element.append()",
+    "trans": [
+      "在元素末尾追加节点或字符串"
+    ]
+  },
+  {
+    "name": "element.prepend()",
+    "trans": [
+      "在元素开头插入节点或字符串"
+    ]
+  },
+  {
+    "name": "element.before()",
+    "trans": [
+      "在当前元素之前插入兄弟节点"
+    ]
+  },
+  {
+    "name": "element.after()",
+    "trans": [
+      "在当前元素之后插入兄弟节点"
+    ]
+  },
+  {
+    "name": "element.remove()",
+    "trans": [
+      "将元素从文档树中移除"
+    ]
+  },
+  {
+    "name": "element.replaceWith()",
+    "trans": [
+      "用新节点替换当前元素"
+    ]
+  },
+  {
+    "name": "element.replaceChildren()",
+    "trans": [
+      "清空并替换元素的全部子节点"
+    ]
+  },
+  {
+    "name": "element.cloneNode(true)",
+    "trans": [
+      "深度复制节点及其全部后代"
+    ]
+  },
+  {
+    "name": "element.closest()",
+    "trans": [
+      "向上查找最近的匹配祖先或自身"
+    ]
+  },
+  {
+    "name": "element.matches()",
+    "trans": [
+      "判断元素是否匹配给定选择器"
+    ]
+  },
+  {
+    "name": "node.contains()",
+    "trans": [
+      "判断某节点是否为其自身或后代"
+    ]
+  },
+  {
+    "name": "element.classList.add()",
+    "trans": [
+      "给元素添加一个或多个类名"
+    ]
+  },
+  {
+    "name": "element.classList.remove()",
+    "trans": [
+      "从元素上移除指定类名"
+    ]
+  },
+  {
+    "name": "element.classList.toggle()",
+    "trans": [
+      "切换类名的存在与否"
+    ]
+  },
+  {
+    "name": "element.classList.contains()",
+    "trans": [
+      "检查元素是否含有某个类名"
+    ]
+  },
+  {
+    "name": "element.setAttribute()",
+    "trans": [
+      "设置元素的属性值"
+    ]
+  },
+  {
+    "name": "element.getAttribute()",
+    "trans": [
+      "读取元素指定属性的值"
+    ]
+  },
+  {
+    "name": "element.toggleAttribute()",
+    "trans": [
+      "添加或移除布尔类型属性"
+    ]
+  },
+  {
+    "name": "element.dataset",
+    "trans": [
+      "读写元素的data-*自定义属性"
+    ]
+  },
+  {
+    "name": "element.textContent",
+    "trans": [
+      "读写节点及后代的纯文本内容"
+    ]
+  },
+  {
+    "name": "element.style.setProperty()",
+    "trans": [
+      "设置内联样式或CSS变量"
+    ]
+  },
+  {
+    "name": "element.getBoundingClientRect()",
+    "trans": [
+      "获取元素相对视口的尺寸与位置"
+    ]
+  },
+  {
+    "name": "element.scrollIntoView()",
+    "trans": [
+      "滚动页面使元素进入可视区域"
+    ]
+  },
+  {
+    "name": "element.focus()",
+    "trans": [
+      "让元素获得键盘焦点"
+    ]
+  },
+  {
+    "name": "addEventListener()",
+    "trans": [
+      "为目标注册事件监听函数"
+    ]
+  },
+  {
+    "name": "removeEventListener()",
+    "trans": [
+      "移除已注册的事件监听函数"
+    ]
+  },
+  {
+    "name": "element.dispatchEvent()",
+    "trans": [
+      "在目标上手动派发事件对象"
+    ]
+  },
+  {
+    "name": "event.preventDefault()",
+    "trans": [
+      "阻止事件的浏览器默认行为"
+    ]
+  },
+  {
+    "name": "event.stopPropagation()",
+    "trans": [
+      "阻止事件继续冒泡或捕获传播"
+    ]
+  },
+  {
+    "name": "event.currentTarget",
+    "trans": [
+      "当前正在执行监听器的绑定对象"
+    ]
+  },
+  {
+    "name": "event.target",
+    "trans": [
+      "最初触发事件的目标节点"
+    ]
+  },
+  {
+    "name": "window.getComputedStyle()",
+    "trans": [
+      "获取元素最终计算后的样式值"
+    ]
+  },
+  {
+    "name": "window.matchMedia()",
+    "trans": [
+      "用脚本检测CSS媒体查询是否匹配"
+    ]
+  },
+  {
+    "name": "document.activeElement",
+    "trans": [
+      "返回当前拥有焦点的元素"
+    ]
+  },
+  {
+    "name": "<header>",
+    "trans": [
+      "页面或区块的页眉，放标题与导航"
+    ]
+  },
+  {
+    "name": "<nav>",
+    "trans": [
+      "主要导航链接区域的语义容器"
+    ]
+  },
+  {
+    "name": "<main>",
+    "trans": [
+      "文档主体内容，页面应唯一可见"
+    ]
+  },
+  {
+    "name": "<article>",
+    "trans": [
+      "可独立分发的完整内容单元"
+    ]
+  },
+  {
+    "name": "<section>",
+    "trans": [
+      "按主题划分的区块，通常带标题"
+    ]
+  },
+  {
+    "name": "<aside>",
+    "trans": [
+      "与主内容间接相关的侧栏内容"
+    ]
+  },
+  {
+    "name": "<footer>",
+    "trans": [
+      "页面或区块的页脚信息区"
+    ]
+  },
+  {
+    "name": "<figure>",
+    "trans": [
+      "自包含的插图、图表或代码块"
+    ]
+  },
+  {
+    "name": "<figcaption>",
+    "trans": [
+      "为figure元素提供说明文字"
+    ]
+  },
+  {
+    "name": "<dialog>",
+    "trans": [
+      "原生对话框，支持模态与非模态"
+    ]
+  },
+  {
+    "name": "<details>",
+    "trans": [
+      "可展开和收起的原生折叠组件"
+    ]
+  },
+  {
+    "name": "<summary>",
+    "trans": [
+      "details折叠组件的可点击标题"
+    ]
+  },
+  {
+    "name": "<template>",
+    "trans": [
+      "惰性HTML模板，加载时不渲染"
+    ]
+  },
+  {
+    "name": "<slot>",
+    "trans": [
+      "Web组件中接收外部内容的插槽"
+    ]
+  },
+  {
+    "name": "<picture>",
+    "trans": [
+      "按条件提供多种图片资源的容器"
+    ]
+  },
+  {
+    "name": "<source>",
+    "trans": [
+      "为媒体或图片指定备选资源"
+    ]
+  },
+  {
+    "name": "<fieldset>",
+    "trans": [
+      "将相关表单控件分组"
+    ]
+  },
+  {
+    "name": "<legend>",
+    "trans": [
+      "为fieldset分组提供标题"
+    ]
+  },
+  {
+    "name": "<datalist>",
+    "trans": [
+      "为输入框提供候选建议列表"
+    ]
+  },
+  {
+    "name": "<output>",
+    "trans": [
+      "显示计算或用户操作的结果"
+    ]
+  },
+  {
+    "name": "<search>",
+    "trans": [
+      "包裹搜索或筛选功能的语义元素"
+    ]
+  },
+  {
+    "name": "<progress>",
+    "trans": [
+      "显示任务完成进度的进度条"
+    ]
+  },
+  {
+    "name": "<meter>",
+    "trans": [
+      "显示已知范围内的度量值"
+    ]
+  },
+  {
+    "name": "<time datetime=\"2025-01-01\">",
+    "trans": [
+      "以机器可读格式标记日期时间"
+    ]
+  },
+  {
+    "name": "<mark>",
+    "trans": [
+      "高亮标记与上下文相关的文本"
+    ]
+  },
+  {
+    "name": "loading=\"lazy\"",
+    "trans": [
+      "延迟加载视口外的图片或框架"
+    ]
+  },
+  {
+    "name": "decoding=\"async\"",
+    "trans": [
+      "提示浏览器异步解码图片"
+    ]
+  },
+  {
+    "name": "fetchpriority=\"high\"",
+    "trans": [
+      "提示浏览器优先加载该资源"
+    ]
+  },
+  {
+    "name": "autocomplete=\"one-time-code\"",
+    "trans": [
+      "提示自动填充短信等一次性验证码"
+    ]
+  },
+  {
+    "name": "inputmode=\"numeric\"",
+    "trans": [
+      "让移动端弹出数字虚拟键盘"
+    ]
+  },
+  {
+    "name": "enterkeyhint=\"search\"",
+    "trans": [
+      "将虚拟键盘回车键提示为搜索"
+    ]
+  },
+  {
+    "name": "novalidate",
+    "trans": [
+      "提交表单时跳过原生校验"
+    ]
+  },
+  {
+    "name": "contenteditable",
+    "trans": [
+      "使元素内容可被用户直接编辑"
+    ]
+  },
+  {
+    "name": "popover=\"auto\"",
+    "trans": [
+      "声明弹出层，支持点击外部关闭"
+    ]
+  },
+  {
+    "name": "popovertarget=\"menu\"",
+    "trans": [
+      "让按钮控制指定ID的弹出层"
+    ]
+  },
+  {
+    "name": "inert",
+    "trans": [
+      "使子树不可交互且无法获得焦点"
+    ]
+  },
+  {
+    "name": "required",
+    "trans": [
+      "规定表单字段提交前必须填写"
+    ]
+  },
+  {
+    "name": "pattern=\"[0-9]{6}\"",
+    "trans": [
+      "用正则表达式约束输入值格式"
+    ]
+  },
+  {
+    "name": "formnovalidate",
+    "trans": [
+      "让特定提交按钮跳过表单校验"
+    ]
+  },
+  {
+    "name": "srcset=\"a.jpg 1x, b.jpg 2x\"",
+    "trans": [
+      "按像素密度提供多张候选图片"
+    ]
+  },
+  {
+    "name": "var(--color)",
+    "trans": [
+      "读取自定义属性（CSS 变量）的值"
+    ]
+  },
+  {
+    "name": "calc(100% - 2rem)",
+    "trans": [
+      "混合单位进行数学运算"
+    ]
+  },
+  {
+    "name": "clamp(1rem, 2vw, 2rem)",
+    "trans": [
+      "将值限制在最小与最大之间"
+    ]
+  },
+  {
+    "name": "min(90vw, 600px)",
+    "trans": [
+      "取多个值中的最小值"
+    ]
+  },
+  {
+    "name": "max(1rem, 3vh)",
+    "trans": [
+      "取多个值中的最大值"
+    ]
+  },
+  {
+    "name": "minmax(200px, 1fr)",
+    "trans": [
+      "定义网格轨道的尺寸范围"
+    ]
+  },
+  {
+    "name": "oklch(70% 0.15 200)",
+    "trans": [
+      "感知均匀的亮度彩度色相颜色"
+    ]
+  },
+  {
+    "name": "oklab(60% 0.1 -0.1)",
+    "trans": [
+      "感知均匀的直角坐标颜色"
+    ]
+  },
+  {
+    "name": "hsl(210 50% 40%)",
+    "trans": [
+      "按色相饱和度亮度定义颜色"
+    ]
+  },
+  {
+    "name": "rgb(0 0 0 / 50%)",
+    "trans": [
+      "现代语法定义带透明度的颜色"
+    ]
+  },
+  {
+    "name": "radial-gradient(circle, #fff, #000)",
+    "trans": [
+      "从中心向外的径向渐变"
+    ]
+  },
+  {
+    "name": "env(safe-area-inset-bottom)",
+    "trans": [
+      "读取设备安全区域等环境变量"
+    ]
+  },
+  {
+    "name": "drop-shadow(0 2px 4px #0003)",
+    "trans": [
+      "沿图形轮廓添加投影滤镜"
+    ]
+  },
+  {
+    "name": "blur(8px)",
+    "trans": [
+      "高斯模糊滤镜函数"
+    ]
+  },
+  {
+    "name": "@media (width >= 768px)",
+    "trans": [
+      "范围语法的视口宽度媒体查询"
+    ]
+  },
+  {
+    "name": "@container (width > 400px)",
+    "trans": [
+      "依据容器尺寸应用样式"
+    ]
+  },
+  {
+    "name": "@layer base, components",
+    "trans": [
+      "声明级联层及其优先顺序"
+    ]
+  },
+  {
+    "name": "@supports (display: grid)",
+    "trans": [
+      "检测浏览器是否支持某特性"
+    ]
+  },
+  {
+    "name": "@view-transition",
+    "trans": [
+      "启用跨文档视图过渡动画规则"
+    ]
+  },
+  {
+    "name": "@property --angle",
+    "trans": [
+      "注册带类型与初始值的自定义属性"
+    ]
+  },
+  {
+    "name": "@font-face",
+    "trans": [
+      "声明并加载自定义网页字体"
+    ]
+  },
+  {
+    "name": "@import url(\"base.css\") layer(base)",
+    "trans": [
+      "导入样式表并归入级联层"
+    ]
+  },
+  {
+    "name": "@scope (.card) to (.content)",
+    "trans": [
+      "将样式限定在指定DOM范围内"
+    ]
+  },
+  {
+    "name": "container-type: inline-size",
+    "trans": [
+      "将元素设为行向尺寸查询容器"
+    ]
+  },
+  {
+    "name": "prefers-color-scheme: dark",
+    "trans": [
+      "检测用户是否偏好深色主题"
+    ]
+  },
+  {
+    "name": "prefers-reduced-motion: reduce",
+    "trans": [
+      "检测用户是否希望减少动画"
+    ]
+  },
+  {
+    "name": "prefers-contrast: more",
+    "trans": [
+      "检测用户是否偏好更高对比度"
+    ]
+  },
+  {
+    "name": "anchor(bottom)",
+    "trans": [
+      "按锚点元素边缘定位浮层"
+    ]
+  },
+  {
+    "name": "@page",
+    "trans": [
+      "设置打印页面的尺寸与边距"
+    ]
+  },
+  {
+    "name": "aria-label",
+    "trans": [
+      "为元素直接提供无障碍名称文本"
+    ]
+  },
+  {
+    "name": "aria-labelledby",
+    "trans": [
+      "引用其他元素ID作为无障碍名称"
+    ]
+  },
+  {
+    "name": "aria-describedby",
+    "trans": [
+      "引用其他元素ID作为补充描述"
+    ]
+  },
+  {
+    "name": "aria-hidden=\"true\"",
+    "trans": [
+      "对辅助技术隐藏元素及其子内容"
+    ]
+  },
+  {
+    "name": "aria-expanded=\"false\"",
+    "trans": [
+      "表示可折叠内容当前是否展开"
+    ]
+  },
+  {
+    "name": "aria-controls",
+    "trans": [
+      "指明当前元素所控制的目标元素"
+    ]
+  },
+  {
+    "name": "aria-selected=\"true\"",
+    "trans": [
+      "标记标签页或选项处于选中状态"
+    ]
+  },
+  {
+    "name": "aria-checked=\"mixed\"",
+    "trans": [
+      "复选框处于部分选中的混合状态"
+    ]
+  },
+  {
+    "name": "aria-disabled=\"true\"",
+    "trans": [
+      "声明控件禁用但仍可被感知"
+    ]
+  },
+  {
+    "name": "aria-current=\"page\"",
+    "trans": [
+      "标记导航中代表当前页面的项"
+    ]
+  },
+  {
+    "name": "aria-live=\"polite\"",
+    "trans": [
+      "内容更新时在空闲时礼貌播报"
+    ]
+  },
+  {
+    "name": "aria-atomic=\"true\"",
+    "trans": [
+      "区域变化时整体播报全部内容"
+    ]
+  },
+  {
+    "name": "aria-busy=\"true\"",
+    "trans": [
+      "表示区域正在更新，暂缓播报"
+    ]
+  },
+  {
+    "name": "aria-invalid=\"true\"",
+    "trans": [
+      "标记输入值未通过校验"
+    ]
+  },
+  {
+    "name": "aria-required=\"true\"",
+    "trans": [
+      "声明表单字段为必填项"
+    ]
+  },
+  {
+    "name": "aria-modal=\"true\"",
+    "trans": [
+      "向辅助技术声明对话框为模态（需配合 inert 或 showModal）"
+    ]
+  },
+  {
+    "name": "aria-haspopup=\"menu\"",
+    "trans": [
+      "提示控件会弹出一个菜单"
+    ]
+  },
+  {
+    "name": "aria-pressed=\"false\"",
+    "trans": [
+      "表示切换按钮当前是否按下"
+    ]
+  },
+  {
+    "name": "aria-activedescendant",
+    "trans": [
+      "指明复合控件中当前活动子项"
+    ]
+  },
+  {
+    "name": "aria-errormessage",
+    "trans": [
+      "关联无效字段的错误提示元素"
+    ]
+  },
+  {
+    "name": "aria-autocomplete=\"list\"",
+    "trans": [
+      "说明输入时会提供候选列表补全"
+    ]
+  },
+  {
+    "name": "aria-valuenow",
+    "trans": [
+      "范围控件的当前数值"
+    ]
+  },
+  {
+    "name": "aria-valuemin",
+    "trans": [
+      "范围控件允许的最小值"
+    ]
+  },
+  {
+    "name": "aria-valuemax",
+    "trans": [
+      "范围控件允许的最大值"
+    ]
+  },
+  {
+    "name": "aria-valuetext",
+    "trans": [
+      "为当前数值提供可读文本表述"
+    ]
+  },
+  {
+    "name": "aria-sort=\"ascending\"",
+    "trans": [
+      "标记表格列当前按升序排列"
+    ]
+  },
+  {
+    "name": "aria-level=\"2\"",
+    "trans": [
+      "指定标题或树节点的层级"
+    ]
+  },
+  {
+    "name": "role=\"dialog\"",
+    "trans": [
+      "对话框角色，承载独立交互内容"
+    ]
+  },
+  {
+    "name": "role=\"alertdialog\"",
+    "trans": [
+      "需用户响应的警告对话框角色"
+    ]
+  },
+  {
+    "name": "role=\"tablist\"",
+    "trans": [
+      "标签页按钮的容器角色"
+    ]
+  },
+  {
+    "name": "role=\"tab\"",
+    "trans": [
+      "用于切换面板的单个标签角色"
+    ]
+  },
+  {
+    "name": "role=\"tabpanel\"",
+    "trans": [
+      "与标签对应的内容面板角色"
+    ]
+  },
+  {
+    "name": "role=\"alert\"",
+    "trans": [
+      "立即打断播报的重要提示区域"
+    ]
+  },
+  {
+    "name": "role=\"status\"",
+    "trans": [
+      "礼貌播报状态信息的实时区域"
+    ]
+  },
+  {
+    "name": "role=\"combobox\"",
+    "trans": [
+      "带弹出候选项的组合框角色"
+    ]
+  },
+  {
+    "name": "role=\"listbox\"",
+    "trans": [
+      "可从中选择选项的列表框角色"
+    ]
+  },
+  {
+    "name": "role=\"menuitem\"",
+    "trans": [
+      "菜单中可执行操作的菜单项"
+    ]
+  },
+  {
+    "name": "role=\"switch\"",
+    "trans": [
+      "表示开与关两种状态的开关角色"
+    ]
+  },
+  {
+    "name": "role=\"tooltip\"",
+    "trans": [
+      "悬停或聚焦时显示的提示框"
+    ]
+  },
+  {
+    "name": "tabindex=\"0\"",
+    "trans": [
+      "让元素按文档顺序可键盘聚焦"
+    ]
+  },
+  {
+    "name": ":has()",
+    "trans": [
+      "匹配包含指定后代或兄弟的元素"
+    ]
+  },
+  {
+    "name": ":is()",
+    "trans": [
+      "匹配列表中任一选择器，取最高优先级"
+    ]
+  },
+  {
+    "name": ":where()",
+    "trans": [
+      "同 :is()，但优先级恒为零"
+    ]
+  },
+  {
+    "name": ":not()",
+    "trans": [
+      "排除匹配指定选择器的元素"
+    ]
+  },
+  {
+    "name": ":nth-child()",
+    "trans": [
+      "按在兄弟中的序号匹配元素"
+    ]
+  },
+  {
+    "name": ":nth-last-child()",
+    "trans": [
+      "从末尾倒数序号匹配子元素"
+    ]
+  },
+  {
+    "name": ":nth-of-type()",
+    "trans": [
+      "按同类型兄弟中的序号匹配"
+    ]
+  },
+  {
+    "name": ":first-child",
+    "trans": [
+      "匹配父元素的第一个子元素"
+    ]
+  },
+  {
+    "name": ":last-child",
+    "trans": [
+      "匹配父元素的最后一个子元素"
+    ]
+  },
+  {
+    "name": ":only-child",
+    "trans": [
+      "匹配没有任何兄弟的唯一子元素"
+    ]
+  },
+  {
+    "name": ":first-of-type",
+    "trans": [
+      "匹配同类型兄弟中的第一个"
+    ]
+  },
+  {
+    "name": ":last-of-type",
+    "trans": [
+      "匹配同类型兄弟中的最后一个"
+    ]
+  },
+  {
+    "name": ":focus-visible",
+    "trans": [
+      "需要显示焦点指示时匹配"
+    ]
+  },
+  {
+    "name": ":focus-within",
+    "trans": [
+      "自身或后代获得焦点时匹配"
+    ]
+  },
+  {
+    "name": ":hover",
+    "trans": [
+      "指针悬停在元素上时匹配"
+    ]
+  },
+  {
+    "name": ":active",
+    "trans": [
+      "元素被按下激活时匹配"
+    ]
+  },
+  {
+    "name": ":disabled",
+    "trans": [
+      "匹配被禁用的表单控件"
+    ]
+  },
+  {
+    "name": ":checked",
+    "trans": [
+      "匹配已选中的单选框或复选框"
+    ]
+  },
+  {
+    "name": ":indeterminate",
+    "trans": [
+      "匹配处于不确定状态的控件"
+    ]
+  },
+  {
+    "name": ":placeholder-shown",
+    "trans": [
+      "输入框正显示占位文字时匹配"
+    ]
+  },
+  {
+    "name": ":user-valid",
+    "trans": [
+      "用户交互后校验通过时匹配"
+    ]
+  },
+  {
+    "name": ":user-invalid",
+    "trans": [
+      "用户交互后校验失败时匹配"
+    ]
+  },
+  {
+    "name": ":required",
+    "trans": [
+      "匹配带required的必填控件"
+    ]
+  },
+  {
+    "name": ":read-only",
+    "trans": [
+      "匹配用户不可编辑的元素"
+    ]
+  },
+  {
+    "name": ":empty",
+    "trans": [
+      "匹配没有任何子节点的元素"
+    ]
+  },
+  {
+    "name": ":target",
+    "trans": [
+      "匹配URL锚点指向的目标元素"
+    ]
+  },
+  {
+    "name": ":popover-open",
+    "trans": [
+      "匹配处于打开状态的弹出层"
+    ]
+  },
+  {
+    "name": ":modal",
+    "trans": [
+      "匹配以模态方式显示的元素"
+    ]
+  },
+  {
+    "name": "::before",
+    "trans": [
+      "在元素内容前插入生成的伪元素"
+    ]
+  },
+  {
+    "name": "::after",
+    "trans": [
+      "在元素内容后插入生成的伪元素"
+    ]
+  },
+  {
+    "name": "::placeholder",
+    "trans": [
+      "设置输入框占位文字的样式"
+    ]
+  },
+  {
+    "name": "::selection",
+    "trans": [
+      "设置用户选中文本的高亮样式"
+    ]
+  },
+  {
+    "name": "::backdrop",
+    "trans": [
+      "设置模态框或全屏背后的遮罩层"
+    ]
+  },
+  {
+    "name": "::marker",
+    "trans": [
+      "设置列表项标记符号的样式"
+    ]
+  },
+  {
+    "name": "::file-selector-button",
+    "trans": [
+      "设置文件输入框中按钮的样式"
+    ]
+  },
+  {
+    "name": ":root",
+    "trans": [
+      "匹配文档根元素，常定义全局变量"
+    ]
+  },
+  {
+    "name": "& .child",
+    "trans": [
+      "原生嵌套中选取父规则的后代"
+    ]
+  },
+  {
+    "name": "ul > li",
+    "trans": [
+      "子代组合器，仅匹配直接子元素"
+    ]
+  },
+  {
+    "name": "h2 + p",
+    "trans": [
+      "相邻兄弟组合器，匹配紧随元素"
+    ]
+  },
+  {
+    "name": "h2 ~ p",
+    "trans": [
+      "后续兄弟组合器，匹配其后同级"
+    ]
+  }
+]

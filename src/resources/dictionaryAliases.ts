@@ -163,9 +163,23 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['Go 语言'], tags: ['golang'] },
   { words: ['数据库'], tags: ['SQL'] },
   { words: ['信奥', '信息学竞赛', '算法竞赛'], ids: ['oi-xcpc'] },
+  { words: ['PyTorch', 'Pandas', 'NumPy', 'FastAPI', 'Python API', '数据分析'], ids: ['python-data-ai-api'] },
+  { words: ['算法', '数据结构', 'LeetCode', '刷题', 'DSA', '动态规划'], ids: ['algorithm-dsa-english'] },
+  { words: ['CSS', 'HTML', 'DOM', 'ARIA', 'Grid', 'Flexbox', '前端样式'], ids: ['modern-css-html-dom'] },
+  { words: ['Spring', 'Spring Boot', 'Java API', 'Stream', 'JUC', 'JPA'], ids: ['java-spring-backend-api'] },
+  { words: ['Golang', 'Go 后端', 'Go 标准库', 'goroutine', 'slog'], ids: ['go-modern-backend-api'] },
+
+  // 职场与专业
+  { words: ['求职', '面试', '谈薪', '职场晋升', 'STAR', '行为面'], ids: ['job-interview-career'] },
+  { words: ['跨境电商', '出海', '亚马逊', 'Amazon', 'Shopify', '独立站', 'FBA', 'ROAS'], ids: ['cross-border-ecommerce'] },
+  { words: ['半导体', '芯片', '嵌入式', 'PCB', '新能源', '智驾', '机器人', 'FPGA', 'BMS'], ids: ['hardware-semiconductor-ev'] },
+  { words: ['生物医药', '制药', '临床试验', '基因编辑', 'CRISPR', '抗体', '分子实验'], ids: ['biotech-pharma-clinical'] },
+  { words: ['心理学', '认知偏差', '行为经济学', '神经科学', '心理'], ids: ['psychology-cognitive-science'] },
 
   // 其他语言
   { words: ['日语', '日文', 'JLPT', '日语能力考', 'riyu'], categories: ['日语学习'] },
+  { words: ['日剧', '日漫', '二次元', '日本生活', '日语口语', '租房日语'], ids: ['ja-anime-daily-spoken'] },
+  { words: ['日语语法', '接续词', '機能語', '日语副词', 'N1语法', 'N2语法', 'N3语法'], ids: ['ja-jlpt-grammar-connectors'] },
   ...['一', '二', '三', '四', '五'].map((level, index) => ({
     words: [`日语${level}级`, `日语 N${index + 1}`],
     text: new RegExp(`N${index + 1}`),
@@ -362,4 +376,20 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['日本旅游', '日本旅行', '旅日', '旅行日语'], ids: ['ja-travel-survival'] },
   { words: ['日本IT', '日本职场', '日语敬语', '商务日语', '对日开发'], ids: ['ja-it-workplace'] },
   { words: ['拟声词', '拟态词', '拟声拟态词', 'オノマトペ'], ids: ['ja-onomatopoeia-300'] },
+  { words: ['旅行英语', '出国旅游', '机场', '点餐', '自由行'], ids: ['travel-survival-english'] },
+  { words: ['留学生活', '校园英语', '海外租房', '实习求职'], ids: ['study-abroad-campus-life'] },
+  { words: ['看病英语', '就医', '健身英语', '诊所', '医保'], ids: ['health-clinic-fitness'] },
+  { words: ['外刊', '经济学人', '习语', '播客英语', 'Economist'], ids: ['global-media-idioms'] },
+  { words: ['SQL', 'PostgreSQL', '数据库', '窗口函数', 'MySQL'], ids: ['modern-sql-databases', 'sql-lower-case', 'sql-upper-case'] },
+  { words: ['网络安全', '信息安全', 'DevSecOps', '零信任', 'OAuth', '架构'], ids: ['security-devsecops-arch'] },
+  {
+    words: ['Rust', 'Tokio', 'Serde', 'Cargo', '系统编程'],
+    ids: ['rust-modern-systems-api', 'rustKeyword', 'rustString', 'rustVector', 'rustHashMap'],
+  },
+  { words: ['C++', 'STL', 'CMake', '现代C++', 'cpp'], ids: ['cpp-modern-stl-api', 'childCode003', 'oi-xcpc'] },
+  { words: ['数学', '物理', '微积分', '线性代数', '概率统计', 'STEM', '理工科'], ids: ['math-physics-stem-english'] },
+  { words: ['影视', '电影', '摄影', '音乐', '乐理', '美术', '艺术'], ids: ['film-music-art-photography'] },
+  { words: ['新能源', '光伏', '储能', '碳中和', 'ESG', '气候', '氢能'], ids: ['climate-clean-energy-esg'] },
+  { words: ['体育', '篮球', '足球', '户外', '徒步', '露营', '游戏', '电竞'], ids: ['sports-outdoor-gaming-english'] },
+  { words: ['复合动词', '日语惯用句', '日语成语', '惯用表达'], ids: ['ja-compound-verbs-idioms'] },
 ]

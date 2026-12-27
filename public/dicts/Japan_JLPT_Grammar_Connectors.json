@@ -1,0 +1,1970 @@
+[
+  {
+    "name": "wakenihaikanai",
+    "notation": "わけにはいかない",
+    "trans": [
+      "（情理上）不能……（N2）"
+    ]
+  },
+  {
+    "name": "naiwakenihaikanai",
+    "notation": "ないわけにはいかない",
+    "trans": [
+      "不能不……；必须……（N2）"
+    ]
+  },
+  {
+    "name": "zaruwoenai",
+    "notation": "ざるを得(え)ない",
+    "trans": [
+      "不得不……（N2）"
+    ]
+  },
+  {
+    "name": "hokanai",
+    "notation": "ほかない",
+    "trans": [
+      "只好……；只有……（N2）"
+    ]
+  },
+  {
+    "name": "yorihokanai",
+    "notation": "よりほかない",
+    "trans": [
+      "除了……别无他法（N2）"
+    ]
+  },
+  {
+    "name": "nichigainai",
+    "notation": "に違(ちが)いない",
+    "trans": [
+      "一定是……；肯定……（N3）"
+    ]
+  },
+  {
+    "name": "nisouinai",
+    "notation": "に相違(そうい)ない",
+    "trans": [
+      "无疑是……（N1，书面语）"
+    ]
+  },
+  {
+    "name": "nikimatteiru",
+    "notation": "に決(き)まっている",
+    "trans": [
+      "肯定是……；当然……（N2）"
+    ]
+  },
+  {
+    "name": "tohakagiranai",
+    "notation": "とは限(かぎ)らない",
+    "trans": [
+      "未必……；不一定……（N3）"
+    ]
+  },
+  {
+    "name": "wakedehanai",
+    "notation": "わけではない",
+    "trans": [
+      "并非……；并不是说……（N3）"
+    ]
+  },
+  {
+    "name": "wakeganai",
+    "notation": "わけがない",
+    "trans": [
+      "不可能……；不会……（N3）"
+    ]
+  },
+  {
+    "name": "mononara",
+    "notation": "ものなら",
+    "trans": [
+      "要是能……的话（N2）"
+    ]
+  },
+  {
+    "name": "monodakara",
+    "notation": "ものだから",
+    "trans": [
+      "因为……（辩解语气）（N2）"
+    ]
+  },
+  {
+    "name": "kotokara",
+    "notation": "ことから",
+    "trans": [
+      "由于……；从……来看（N2）"
+    ]
+  },
+  {
+    "name": "nisuginai",
+    "notation": "にすぎない",
+    "trans": [
+      "只不过是……（N2）"
+    ]
+  },
+  {
+    "name": "nihokanaranai",
+    "notation": "にほかならない",
+    "trans": [
+      "无非是……；正是……（N1）"
+    ]
+  },
+  {
+    "name": "nikoshitakotohanai",
+    "notation": "に越(こ)したことはない",
+    "trans": [
+      "最好是……；……再好不过（N1）"
+    ]
+  },
+  {
+    "name": "nikagiru",
+    "notation": "に限(かぎ)る",
+    "trans": [
+      "最好是……；……最棒（N2）"
+    ]
+  },
+  {
+    "name": "bekida",
+    "notation": "べきだ",
+    "trans": [
+      "应该……（N3）"
+    ]
+  },
+  {
+    "name": "bekidehanai",
+    "notation": "べきではない",
+    "trans": [
+      "不应该……（N3）"
+    ]
+  },
+  {
+    "name": "mai",
+    "notation": "まい",
+    "trans": [
+      "决不……；大概不会……（N2）"
+    ]
+  },
+  {
+    "name": "osoregaaru",
+    "notation": "恐(おそ)れがある",
+    "trans": [
+      "恐怕会……；有……的危险（N2）"
+    ]
+  },
+  {
+    "name": "kanenai",
+    "notation": "かねない",
+    "trans": [
+      "很可能会……（坏结果）（N2）"
+    ]
+  },
+  {
+    "name": "kaneru",
+    "notation": "かねる",
+    "trans": [
+      "难以……；无法……（N2，郑重）"
+    ]
+  },
+  {
+    "name": "youganai",
+    "notation": "ようがない",
+    "trans": [
+      "无法……；没办法……（N2）"
+    ]
+  },
+  {
+    "name": "zunihairarenai",
+    "notation": "ずにはいられない",
+    "trans": [
+      "不禁……；忍不住……（N2）"
+    ]
+  },
+  {
+    "name": "naidehairarenai",
+    "notation": "ないではいられない",
+    "trans": [
+      "忍不住要……（N2）"
+    ]
+  },
+  {
+    "name": "zunihasumanai",
+    "notation": "ずにはすまない",
+    "trans": [
+      "非……不可；不……说不过去（N1）"
+    ]
+  },
+  {
+    "name": "naidehaokanai",
+    "notation": "ないではおかない",
+    "trans": [
+      "必定使……；非……不可（N1）"
+    ]
+  },
+  {
+    "name": "woyoginakusareru",
+    "notation": "を余儀(よぎ)なくされる",
+    "trans": [
+      "被迫……；不得不……（N1）"
+    ]
+  },
+  {
+    "name": "tehanaranai",
+    "notation": "てはならない",
+    "trans": [
+      "不得……；不可以……（N3）"
+    ]
+  },
+  {
+    "name": "kotohanai",
+    "notation": "ことはない",
+    "trans": [
+      "不必……；用不着……（N3）"
+    ]
+  },
+  {
+    "name": "mademonai",
+    "notation": "までもない",
+    "trans": [
+      "无需……；用不着……（N1）"
+    ]
+  },
+  {
+    "name": "nihaoyobanai",
+    "notation": "には及(およ)ばない",
+    "trans": [
+      "不必……；比不上……（N1）"
+    ]
+  },
+  {
+    "name": "monodehanai",
+    "notation": "ものではない",
+    "trans": [
+      "不该……（常理训诫）（N2）"
+    ]
+  },
+  {
+    "name": "kotoninatteiru",
+    "notation": "ことになっている",
+    "trans": [
+      "规定……；按惯例……（N3）"
+    ]
+  },
+  {
+    "name": "naikotoniha",
+    "notation": "ないことには",
+    "trans": [
+      "如果不……就无法……（N2）"
+    ]
+  },
+  {
+    "name": "niataisuru",
+    "notation": "に値(あたい)する",
+    "trans": [
+      "值得……（N1）"
+    ]
+  },
+  {
+    "name": "nitaru",
+    "notation": "に足(た)る",
+    "trans": [
+      "足以……；值得……（N1）"
+    ]
+  },
+  {
+    "name": "sonoue",
+    "notation": "そのうえ",
+    "trans": [
+      "而且，再加上（N3，递进添加）"
+    ]
+  },
+  {
+    "name": "sarani",
+    "notation": "さらに",
+    "trans": [
+      "进一步，更加；并且（N3）"
+    ]
+  },
+  {
+    "name": "shikamo",
+    "notation": "しかも",
+    "trans": [
+      "而且；并且还（N3，强调追加）"
+    ]
+  },
+  {
+    "name": "nao",
+    "notation": "なお",
+    "trans": [
+      "另外，再者；仍然（N2）"
+    ]
+  },
+  {
+    "name": "tadashi",
+    "notation": "ただし",
+    "trans": [
+      "但是，不过（N2，附加限制条件）"
+    ]
+  },
+  {
+    "name": "mottomo",
+    "notation": "もっとも",
+    "trans": [
+      "话虽如此，不过（N1，补充修正）"
+    ]
+  },
+  {
+    "name": "aruiha",
+    "notation": "あるいは",
+    "trans": [
+      "或者；或许（N2）"
+    ]
+  },
+  {
+    "name": "moshikuha",
+    "notation": "もしくは",
+    "trans": [
+      "或者（N1，正式的二选一）"
+    ]
+  },
+  {
+    "name": "naishi",
+    "notation": "ないし",
+    "trans": [
+      "至，到；或者（N1）"
+    ]
+  },
+  {
+    "name": "mataha",
+    "notation": "または",
+    "trans": [
+      "或者，或是（N3）"
+    ]
+  },
+  {
+    "name": "narabini",
+    "notation": "ならびに",
+    "trans": [
+      "以及，和（N1，郑重并列）"
+    ]
+  },
+  {
+    "name": "oyobi",
+    "notation": "および",
+    "trans": [
+      "以及，及（N2，书面并列）"
+    ]
+  },
+  {
+    "name": "mata",
+    "notation": "また",
+    "trans": [
+      "并且，另外；又（N3）"
+    ]
+  },
+  {
+    "name": "chinamini",
+    "notation": "ちなみに",
+    "trans": [
+      "顺便一提（N2）"
+    ]
+  },
+  {
+    "name": "naokatsu",
+    "notation": "なおかつ",
+    "trans": [
+      "而且还；即便如此仍（N1）"
+    ]
+  },
+  {
+    "name": "mashite",
+    "notation": "まして",
+    "trans": [
+      "何况，更不用说（N1）"
+    ]
+  },
+  {
+    "name": "iwan'ya",
+    "notation": "いわんや",
+    "trans": [
+      "何况，更不必说（N1，文言）"
+    ]
+  },
+  {
+    "name": "sate",
+    "notation": "さて",
+    "trans": [
+      "那么，且说（N2，转换话题）"
+    ]
+  },
+  {
+    "name": "sorehasouto",
+    "notation": "それはそうと",
+    "trans": [
+      "话说回来，对了（N2，岔开话题）"
+    ]
+  },
+  {
+    "name": "sorehatomokaku",
+    "notation": "それはともかく",
+    "trans": [
+      "那个暂且不谈（N2）"
+    ]
+  },
+  {
+    "name": "izureniseyo",
+    "notation": "いずれにせよ",
+    "trans": [
+      "无论如何，总之（N1）"
+    ]
+  },
+  {
+    "name": "izurenishitemo",
+    "notation": "いずれにしても",
+    "trans": [
+      "不管怎样，反正（N2）"
+    ]
+  },
+  {
+    "name": "tomoare",
+    "notation": "ともあれ",
+    "trans": [
+      "总之，不管怎样（N1）"
+    ]
+  },
+  {
+    "name": "nikuwaete",
+    "notation": "に加(くわ)えて",
+    "trans": [
+      "加上，除……之外还（N2）"
+    ]
+  },
+  {
+    "name": "soreni",
+    "notation": "それに",
+    "trans": [
+      "而且，再说（N3）"
+    ]
+  },
+  {
+    "name": "soredokoroka",
+    "notation": "それどころか",
+    "trans": [
+      "岂止如此，反而（N2）"
+    ]
+  },
+  {
+    "name": "nominarazu",
+    "notation": "のみならず",
+    "trans": [
+      "不仅，不但（N1）"
+    ]
+  },
+  {
+    "name": "hamotoyori",
+    "notation": "はもとより",
+    "trans": [
+      "不用说，当然（N1）"
+    ]
+  },
+  {
+    "name": "hamochiron",
+    "notation": "はもちろん",
+    "trans": [
+      "当然，不用说（N3）"
+    ]
+  },
+  {
+    "name": "ueni",
+    "notation": "上(うえ)に",
+    "trans": [
+      "不仅……而且（N2）"
+    ]
+  },
+  {
+    "name": "hiiteha",
+    "notation": "ひいては",
+    "trans": [
+      "进而，乃至（N1）"
+    ]
+  },
+  {
+    "name": "soretomo",
+    "notation": "それとも",
+    "trans": [
+      "还是（N3，疑问句中的选择）"
+    ]
+  },
+  {
+    "name": "tokini",
+    "notation": "ときに",
+    "trans": [
+      "我说，话说（N1，转换话题）"
+    ]
+  },
+  {
+    "name": "samonaito",
+    "notation": "さもないと",
+    "trans": [
+      "否则，不然的话（N1）"
+    ]
+  },
+  {
+    "name": "samonakereba",
+    "notation": "さもなければ",
+    "trans": [
+      "要不然，否则就（N1）"
+    ]
+  },
+  {
+    "name": "sousureba",
+    "notation": "そうすれば",
+    "trans": [
+      "这样一来，那样的话就（N3）"
+    ]
+  },
+  {
+    "name": "tonaruto",
+    "notation": "となると",
+    "trans": [
+      "要是那样，一旦涉及（N2）"
+    ]
+  },
+  {
+    "name": "datosuruto",
+    "notation": "だとすると",
+    "trans": [
+      "如果是那样的话（N2）"
+    ]
+  },
+  {
+    "name": "sorenara",
+    "notation": "それなら",
+    "trans": [
+      "那样的话，那么（N3）"
+    ]
+  },
+  {
+    "name": "todoujini",
+    "notation": "と同時(どうじ)に",
+    "trans": [
+      "与……同时；既……又（N2）"
+    ]
+  },
+  {
+    "name": "somosomo",
+    "notation": "そもそも",
+    "trans": [
+      "说到底；本来；从一开始（N1）"
+    ]
+  },
+  {
+    "name": "akumade",
+    "notation": "あくまで",
+    "trans": [
+      "终究只是；彻底，坚持到底（N2）"
+    ]
+  },
+  {
+    "name": "akumademo",
+    "notation": "あくまでも",
+    "trans": [
+      "说到底也只是；无论如何都（N2）"
+    ]
+  },
+  {
+    "name": "aete",
+    "notation": "あえて",
+    "trans": [
+      "敢于；特意；（否定）并不必（N1）"
+    ]
+  },
+  {
+    "name": "arakajime",
+    "notation": "あらかじめ",
+    "trans": [
+      "预先，事先（N2）"
+    ]
+  },
+  {
+    "name": "ainiku",
+    "notation": "あいにく",
+    "trans": [
+      "不巧，偏偏（N2）"
+    ]
+  },
+  {
+    "name": "hitomazu",
+    "notation": "ひとまず",
+    "trans": [
+      "暂且，姑且先（N1）"
+    ]
+  },
+  {
+    "name": "iwaba",
+    "notation": "いわば",
+    "trans": [
+      "可以说是，打个比方（N1）"
+    ]
+  },
+  {
+    "name": "izure",
+    "notation": "いずれ",
+    "trans": [
+      "迟早；不久，改日（N2）"
+    ]
+  },
+  {
+    "name": "ittai",
+    "notation": "いったい",
+    "trans": [
+      "到底，究竟（N3）"
+    ]
+  },
+  {
+    "name": "imasara",
+    "notation": "いまさら",
+    "trans": [
+      "事到如今，现在才（N2）"
+    ]
+  },
+  {
+    "name": "imadani",
+    "notation": "いまだに",
+    "trans": [
+      "至今仍然（N2）"
+    ]
+  },
+  {
+    "name": "itsushika",
+    "notation": "いつしか",
+    "trans": [
+      "不知不觉，不知何时（N1）"
+    ]
+  },
+  {
+    "name": "youyaku",
+    "notation": "ようやく",
+    "trans": [
+      "终于，好不容易（N3）"
+    ]
+  },
+  {
+    "name": "tsuini",
+    "notation": "ついに",
+    "trans": [
+      "终于；最终（未能）（N3）"
+    ]
+  },
+  {
+    "name": "yagate",
+    "notation": "やがて",
+    "trans": [
+      "不久；终将（N2）"
+    ]
+  },
+  {
+    "name": "mamonaku",
+    "notation": "まもなく",
+    "trans": [
+      "不久，即将（N3）"
+    ]
+  },
+  {
+    "name": "tachimachi",
+    "notation": "たちまち",
+    "trans": [
+      "转眼间，立刻（N1）"
+    ]
+  },
+  {
+    "name": "sudeni",
+    "notation": "すでに",
+    "trans": [
+      "已经（N3）"
+    ]
+  },
+  {
+    "name": "mohaya",
+    "notation": "もはや",
+    "trans": [
+      "事到如今已经（N1）"
+    ]
+  },
+  {
+    "name": "kanarazushimo",
+    "notation": "かならずしも",
+    "trans": [
+      "（后接否定）未必，不一定（N2）"
+    ]
+  },
+  {
+    "name": "mettani",
+    "notation": "めったに",
+    "trans": [
+      "（后接否定）很少，难得（N3）"
+    ]
+  },
+  {
+    "name": "rokuni",
+    "notation": "ろくに",
+    "trans": [
+      "（后接否定）没好好地（N1）"
+    ]
+  },
+  {
+    "name": "seizei",
+    "notation": "せいぜい",
+    "trans": [
+      "顶多，充其量；尽量（N1）"
+    ]
+  },
+  {
+    "name": "sazo",
+    "notation": "さぞ",
+    "trans": [
+      "想必一定（N1）"
+    ]
+  },
+  {
+    "name": "masashiku",
+    "notation": "まさしく",
+    "trans": [
+      "的确是，正是（N1）"
+    ]
+  },
+  {
+    "name": "masani",
+    "notation": "まさに",
+    "trans": [
+      "正是，恰恰；正要（N2）"
+    ]
+  },
+  {
+    "name": "osoraku",
+    "notation": "おそらく",
+    "trans": [
+      "恐怕，大概（N3）"
+    ]
+  },
+  {
+    "name": "kanarazu",
+    "notation": "必(かなら)ず",
+    "trans": [
+      "一定，务必；总是（N3）"
+    ]
+  },
+  {
+    "name": "zettaini",
+    "notation": "絶対(ぜったい)に",
+    "trans": [
+      "绝对，无论如何（N3）"
+    ]
+  },
+  {
+    "name": "ichigaini",
+    "notation": "一概(いちがい)に",
+    "trans": [
+      "（后接否定）不能一概（N1）"
+    ]
+  },
+  {
+    "name": "toutei",
+    "notation": "とうてい",
+    "trans": [
+      "（后接否定）无论如何也不（N1）"
+    ]
+  },
+  {
+    "name": "naosara",
+    "notation": "なおさら",
+    "trans": [
+      "更加，越发（N1）"
+    ]
+  },
+  {
+    "name": "tabitabi",
+    "notation": "たびたび",
+    "trans": [
+      "屡次，再三（N2）"
+    ]
+  },
+  {
+    "name": "shocchuu",
+    "notation": "しょっちゅう",
+    "trans": [
+      "经常，动不动就（N2口语）"
+    ]
+  },
+  {
+    "name": "mushiro",
+    "notation": "むしろ",
+    "trans": [
+      "反倒，与其说……不如（N2）"
+    ]
+  },
+  {
+    "name": "ikanimo",
+    "notation": "いかにも",
+    "trans": [
+      "实在，十足像是；的确（N1）"
+    ]
+  },
+  {
+    "name": "shitagatte",
+    "notation": "従(したが)って",
+    "trans": [
+      "因此；所以（N2，书面语）"
+    ]
+  },
+  {
+    "name": "yueni",
+    "notation": "ゆえに",
+    "trans": [
+      "故；因此（N1，文言色彩）"
+    ]
+  },
+  {
+    "name": "soreyue",
+    "notation": "それゆえ",
+    "trans": [
+      "正因如此；因而（N1，书面语）"
+    ]
+  },
+  {
+    "name": "sonotame",
+    "notation": "そのため",
+    "trans": [
+      "因此；为此（N3）"
+    ]
+  },
+  {
+    "name": "sokode",
+    "notation": "そこで",
+    "trans": [
+      "于是；因此（采取行动）（N3）"
+    ]
+  },
+  {
+    "name": "sunawachi",
+    "notation": "すなわち",
+    "trans": [
+      "即；也就是（N1，书面语）"
+    ]
+  },
+  {
+    "name": "yousuruni",
+    "notation": "要(よう)するに",
+    "trans": [
+      "总之；简而言之（N2）"
+    ]
+  },
+  {
+    "name": "iikaereba",
+    "notation": "言(い)い換(か)えれば",
+    "trans": [
+      "换言之；换句话说（N2）"
+    ]
+  },
+  {
+    "name": "nazenara",
+    "notation": "なぜなら",
+    "trans": [
+      "因为；原因是（N3）"
+    ]
+  },
+  {
+    "name": "toiunomo",
+    "notation": "というのも",
+    "trans": [
+      "之所以这么说是因为（N2）"
+    ]
+  },
+  {
+    "name": "seide",
+    "notation": "せいで",
+    "trans": [
+      "都怪；由于（不良结果）（N3）"
+    ]
+  },
+  {
+    "name": "okagede",
+    "notation": "おかげで",
+    "trans": [
+      "多亏；托……的福（N3）"
+    ]
+  },
+  {
+    "name": "bakarini",
+    "notation": "ばかりに",
+    "trans": [
+      "只因为……（导致坏结果）（N2）"
+    ]
+  },
+  {
+    "name": "nitsuki",
+    "notation": "につき",
+    "trans": [
+      "因为（告示用语）；每（N2）"
+    ]
+  },
+  {
+    "name": "dakeni",
+    "notation": "だけに",
+    "trans": [
+      "正因为……所以更加（N2）"
+    ]
+  },
+  {
+    "name": "karakoso",
+    "notation": "からこそ",
+    "trans": [
+      "正因为（N3强调理由）"
+    ]
+  },
+  {
+    "name": "ijouha",
+    "notation": "以上(いじょう)は",
+    "trans": [
+      "既然……就（N2）"
+    ]
+  },
+  {
+    "name": "ueha",
+    "notation": "上(うえ)は",
+    "trans": [
+      "既然……就只好/必须（N1）"
+    ]
+  },
+  {
+    "name": "sonokekka",
+    "notation": "その結果(けっか)",
+    "trans": [
+      "结果；其结果是（N3）"
+    ]
+  },
+  {
+    "name": "tokoroga",
+    "notation": "ところが",
+    "trans": [
+      "可是；没想到（N3逆接）"
+    ]
+  },
+  {
+    "name": "sorenanoni",
+    "notation": "それなのに",
+    "trans": [
+      "尽管如此却（N3逆接）"
+    ]
+  },
+  {
+    "name": "nimokakawarazu",
+    "notation": "にもかかわらず",
+    "trans": [
+      "尽管……却（N2逆接）"
+    ]
+  },
+  {
+    "name": "kotodashi",
+    "notation": "ことだし",
+    "trans": [
+      "由于……（就）（N1口语理由）"
+    ]
+  },
+  {
+    "name": "amari",
+    "notation": "あまり",
+    "trans": [
+      "过于……以至于（N2）"
+    ]
+  },
+  {
+    "name": "niyotte",
+    "notation": "によって",
+    "trans": [
+      "由于；通过；因……而异（N3）"
+    ]
+  },
+  {
+    "name": "dakaratoitte",
+    "notation": "だからといって",
+    "trans": [
+      "虽说如此，也不能因此（N2）"
+    ]
+  },
+  {
+    "name": "karaniha",
+    "notation": "からには",
+    "trans": [
+      "既然……就（N2）"
+    ]
+  },
+  {
+    "name": "toatte",
+    "notation": "とあって",
+    "trans": [
+      "由于是……（特殊情况）（N1）"
+    ]
+  },
+  {
+    "name": "dakeatte",
+    "notation": "だけあって",
+    "trans": [
+      "不愧是；到底是（N2）"
+    ]
+  },
+  {
+    "name": "yotte",
+    "notation": "よって",
+    "trans": [
+      "因此；据此（N1，公文用语）"
+    ]
+  },
+  {
+    "name": "temae",
+    "notation": "手前(てまえ)",
+    "trans": [
+      "既然在……面前（就得）（N1）"
+    ]
+  },
+  {
+    "name": "gayueni",
+    "notation": "がゆえに",
+    "trans": [
+      "正因为……（N1文语）"
+    ]
+  },
+  {
+    "name": "soredakeni",
+    "notation": "それだけに",
+    "trans": [
+      "正因如此，更加（N2）"
+    ]
+  },
+  {
+    "name": "sonoshoukoni",
+    "notation": "その証拠(しょうこ)に",
+    "trans": [
+      "证据就是（N2论证表达）"
+    ]
+  },
+  {
+    "name": "tatoeba",
+    "notation": "例(たと)えば",
+    "trans": [
+      "例如，比如（N3）",
+      "假如，打个比方"
+    ]
+  },
+  {
+    "name": "kotoni",
+    "notation": "殊(こと)に",
+    "trans": [
+      "尤其，格外（N1书面语）"
+    ]
+  },
+  {
+    "name": "tokuni",
+    "notation": "特(とく)に",
+    "trans": [
+      "特别，尤其（N3）"
+    ]
+  },
+  {
+    "name": "toriwake",
+    "notation": "とりわけ",
+    "trans": [
+      "尤其，格外（N1）"
+    ]
+  },
+  {
+    "name": "nakademo",
+    "notation": "中(なか)でも",
+    "trans": [
+      "其中尤其，在……当中也（N3）"
+    ]
+  },
+  {
+    "name": "oomune",
+    "notation": "概(おおむ)ね",
+    "trans": [
+      "大体上，大致（N1书面语）"
+    ]
+  },
+  {
+    "name": "ooyoso",
+    "notation": "おおよそ",
+    "trans": [
+      "大约，大致（N2）"
+    ]
+  },
+  {
+    "name": "hobo",
+    "notation": "ほぼ",
+    "trans": [
+      "几乎，基本上（N2）"
+    ]
+  },
+  {
+    "name": "hotondo",
+    "notation": "ほとんど",
+    "trans": [
+      "几乎，大部分（N3）"
+    ]
+  },
+  {
+    "name": "wazuka",
+    "notation": "僅(わず)か",
+    "trans": [
+      "仅仅，少许（N2）"
+    ]
+  },
+  {
+    "name": "wazukani",
+    "notation": "僅(わず)かに",
+    "trans": [
+      "略微，勉强（N2）"
+    ]
+  },
+  {
+    "name": "karoujite",
+    "notation": "辛(かろ)うじて",
+    "trans": [
+      "好不容易才，勉强（N1）"
+    ]
+  },
+  {
+    "name": "dounika",
+    "notation": "どうにか",
+    "trans": [
+      "总算，设法（N2）"
+    ]
+  },
+  {
+    "name": "nantoka",
+    "notation": "なんとか",
+    "trans": [
+      "设法，总算（N3）"
+    ]
+  },
+  {
+    "name": "jitsuni",
+    "notation": "実(じつ)に",
+    "trans": [
+      "实在，的确（N2）"
+    ]
+  },
+  {
+    "name": "kiwamete",
+    "notation": "極(きわ)めて",
+    "trans": [
+      "极其，非常（N1）"
+    ]
+  },
+  {
+    "name": "hanahada",
+    "notation": "甚(はなは)だ",
+    "trans": [
+      "非常，极其（N1，多含贬义）"
+    ]
+  },
+  {
+    "name": "sukoburu",
+    "notation": "すこぶる",
+    "trans": [
+      "颇为，非常（N1旧式书面语）"
+    ]
+  },
+  {
+    "name": "itatte",
+    "notation": "至(いた)って",
+    "trans": [
+      "极其，非常（N1）"
+    ]
+  },
+  {
+    "name": "hitasura",
+    "notation": "ひたすら",
+    "trans": [
+      "一味，一个劲儿地（N1）"
+    ]
+  },
+  {
+    "name": "moppara",
+    "notation": "専(もっぱ)ら",
+    "trans": [
+      "专门，主要，净（N1）"
+    ]
+  },
+  {
+    "name": "tanni",
+    "notation": "単(たん)に",
+    "trans": [
+      "只是，仅仅（N2）"
+    ]
+  },
+  {
+    "name": "tadachini",
+    "notation": "直(ただ)ちに",
+    "trans": [
+      "立即，马上（N1）"
+    ]
+  },
+  {
+    "name": "sumiyakani",
+    "notation": "速(すみ)やかに",
+    "trans": [
+      "迅速地，尽快（N1）"
+    ]
+  },
+  {
+    "name": "shibashiba",
+    "notation": "しばしば",
+    "trans": [
+      "屡次，常常（N2）"
+    ]
+  },
+  {
+    "name": "tsuneni",
+    "notation": "常(つね)に",
+    "trans": [
+      "经常，总是（N2）"
+    ]
+  },
+  {
+    "name": "mareni",
+    "notation": "稀(まれ)に",
+    "trans": [
+      "偶尔，极少（N1）"
+    ]
+  },
+  {
+    "name": "futo",
+    "notation": "ふと",
+    "trans": [
+      "忽然，偶然，不经意（N2）"
+    ]
+  },
+  {
+    "name": "ikinari",
+    "notation": "いきなり",
+    "trans": [
+      "突然，冷不防（N3口语）"
+    ]
+  },
+  {
+    "name": "totsuzen",
+    "notation": "突然(とつぜん)",
+    "trans": [
+      "突然，忽然（N3）"
+    ]
+  },
+  {
+    "name": "shiite",
+    "notation": "強(し)いて",
+    "trans": [
+      "硬要，勉强（N1）"
+    ]
+  },
+  {
+    "name": "kaette",
+    "notation": "かえって",
+    "trans": [
+      "反而，倒（N2）"
+    ]
+  },
+  {
+    "name": "issou",
+    "notation": "一層(いっそう)",
+    "trans": [
+      "更加，越发（N2）"
+    ]
+  },
+  {
+    "name": "shidaini",
+    "notation": "次第(しだい)に",
+    "trans": [
+      "逐渐，渐渐（N2）"
+    ]
+  },
+  {
+    "name": "jojoni",
+    "notation": "徐々(じょじょ)に",
+    "trans": [
+      "慢慢地，逐步（N2）"
+    ]
+  },
+  {
+    "name": "nikanshite",
+    "notation": "に関(かん)して",
+    "trans": [
+      "关于，有关（N3，较郑重）"
+    ]
+  },
+  {
+    "name": "nitsuite",
+    "notation": "について",
+    "trans": [
+      "关于，就……（N3）"
+    ]
+  },
+  {
+    "name": "nitaishite",
+    "notation": "に対(たい)して",
+    "trans": [
+      "对，对于；与……相对（N3）"
+    ]
+  },
+  {
+    "name": "nitotte",
+    "notation": "にとって",
+    "trans": [
+      "对……来说（N3）"
+    ]
+  },
+  {
+    "name": "nioite",
+    "notation": "において",
+    "trans": [
+      "在，于（N2，书面语）"
+    ]
+  },
+  {
+    "name": "niokeru",
+    "notation": "における",
+    "trans": [
+      "在……的，……中的（N2）"
+    ]
+  },
+  {
+    "name": "womegutte",
+    "notation": "をめぐって",
+    "trans": [
+      "围绕着（争议、议论）（N2）"
+    ]
+  },
+  {
+    "name": "wohajime",
+    "notation": "をはじめ",
+    "trans": [
+      "以……为首，以及（N2）"
+    ]
+  },
+  {
+    "name": "wotsuujite",
+    "notation": "を通(つう)じて",
+    "trans": [
+      "通过；在整个期间（N2）"
+    ]
+  },
+  {
+    "name": "wotooshite",
+    "notation": "を通(とお)して",
+    "trans": [
+      "通过（经验、中介）（N2）"
+    ]
+  },
+  {
+    "name": "womotoni",
+    "notation": "をもとに",
+    "trans": [
+      "以……为素材，在……基础上（N2）"
+    ]
+  },
+  {
+    "name": "nimotoduite",
+    "notation": "に基(もと)づいて",
+    "trans": [
+      "基于，按照（N2）"
+    ]
+  },
+  {
+    "name": "nisotte",
+    "notation": "に沿(そ)って",
+    "trans": [
+      "沿着；按照（方针等）（N2）"
+    ]
+  },
+  {
+    "name": "nioujite",
+    "notation": "に応(おう)じて",
+    "trans": [
+      "根据，按照……相应地（N2）"
+    ]
+  },
+  {
+    "name": "nikakete",
+    "notation": "にかけて",
+    "trans": [
+      "从……到……一带；在……方面（N3）"
+    ]
+  },
+  {
+    "name": "niwatatte",
+    "notation": "にわたって",
+    "trans": [
+      "历经，遍及（N2）"
+    ]
+  },
+  {
+    "name": "nikakawarazu",
+    "notation": "にかかわらず",
+    "trans": [
+      "无论，不管（N2）"
+    ]
+  },
+  {
+    "name": "wotowazu",
+    "notation": "を問(と)わず",
+    "trans": [
+      "不问，不限（N2，书面语）"
+    ]
+  },
+  {
+    "name": "wonukinishite",
+    "notation": "を抜(ぬ)きにして",
+    "trans": [
+      "撇开，去掉；没有……就（N1）"
+    ]
+  },
+  {
+    "name": "wonozoite",
+    "notation": "を除(のぞ)いて",
+    "trans": [
+      "除了……之外（N3）"
+    ]
+  },
+  {
+    "name": "wokagirini",
+    "notation": "を限(かぎ)りに",
+    "trans": [
+      "以……为限，从……起不再（N1）"
+    ]
+  },
+  {
+    "name": "nisaishite",
+    "notation": "に際(さい)して",
+    "trans": [
+      "在……之际（N2，郑重）"
+    ]
+  },
+  {
+    "name": "niatatte",
+    "notation": "にあたって",
+    "trans": [
+      "值此……之时，在……之前（N2）"
+    ]
+  },
+  {
+    "name": "nisakidatte",
+    "notation": "に先立(さきだ)って",
+    "trans": [
+      "在……之前，先行（N1）"
+    ]
+  },
+  {
+    "name": "nitomonatte",
+    "notation": "に伴(ともな)って",
+    "trans": [
+      "伴随着，随着（N2）"
+    ]
+  },
+  {
+    "name": "nitsurete",
+    "notation": "につれて",
+    "trans": [
+      "随着……逐渐（N2）"
+    ]
+  },
+  {
+    "name": "totomoni",
+    "notation": "とともに",
+    "trans": [
+      "和……一起；随着；同时（N2）"
+    ]
+  },
+  {
+    "name": "nihanshite",
+    "notation": "に反(はん)して",
+    "trans": [
+      "与……相反（N2）"
+    ]
+  },
+  {
+    "name": "nikurabete",
+    "notation": "に比(くら)べて",
+    "trans": [
+      "与……相比（N3）"
+    ]
+  },
+  {
+    "name": "nomotode",
+    "notation": "のもとで",
+    "trans": [
+      "在……之下（指导、条件）（N1）"
+    ]
+  },
+  {
+    "name": "wochuushinni",
+    "notation": "を中心(ちゅうしん)に",
+    "trans": [
+      "以……为中心（N2）"
+    ]
+  },
+  {
+    "name": "wokikkakeni",
+    "notation": "をきっかけに",
+    "trans": [
+      "以……为契机（N2）"
+    ]
+  },
+  {
+    "name": "wokeikini",
+    "notation": "を契機(けいき)に",
+    "trans": [
+      "以……为转折点（N1，书面语）"
+    ]
+  },
+  {
+    "name": "nikakawaru",
+    "notation": "に関(かか)わる",
+    "trans": [
+      "关系到，涉及（N1）"
+    ]
+  },
+  {
+    "name": "nikagirazu",
+    "notation": "に限(かぎ)らず",
+    "trans": [
+      "不限于，不仅（N2）"
+    ]
+  },
+  {
+    "name": "woyosoni",
+    "notation": "をよそに",
+    "trans": [
+      "不顾，无视（N1）"
+    ]
+  },
+  {
+    "name": "wofumaete",
+    "notation": "を踏(ふ)まえて",
+    "trans": [
+      "在考虑……的基础上（N1）"
+    ]
+  },
+  {
+    "name": "shikashinagara",
+    "notation": "しかしながら",
+    "trans": [
+      "然而；但是（N2书面语）"
+    ]
+  },
+  {
+    "name": "ippoude",
+    "notation": "一方(いっぽう)で",
+    "trans": [
+      "另一方面；一面……一面（N2）"
+    ]
+  },
+  {
+    "name": "hanmen",
+    "notation": "反面(はんめん)",
+    "trans": [
+      "另一面；虽……但反过来（N2）"
+    ]
+  },
+  {
+    "name": "soredemo",
+    "notation": "それでも",
+    "trans": [
+      "即使如此还是；尽管这样（N3）"
+    ]
+  },
+  {
+    "name": "tohaie",
+    "notation": "とはいえ",
+    "trans": [
+      "虽说……但是（N1）"
+    ]
+  },
+  {
+    "name": "monono",
+    "notation": "ものの",
+    "trans": [
+      "虽然……但是（N2）"
+    ]
+  },
+  {
+    "name": "nagaramo",
+    "notation": "ながらも",
+    "trans": [
+      "虽然……却（N2）"
+    ]
+  },
+  {
+    "name": "tsutsumo",
+    "notation": "つつも",
+    "trans": [
+      "虽然……却还是（N2）"
+    ]
+  },
+  {
+    "name": "gyakuni",
+    "notation": "逆(ぎゃく)に",
+    "trans": [
+      "反过来；相反地（N3）"
+    ]
+  },
+  {
+    "name": "dokoroka",
+    "notation": "どころか",
+    "trans": [
+      "别说……就连；岂止（N2）"
+    ]
+  },
+  {
+    "name": "bakarika",
+    "notation": "ばかりか",
+    "trans": [
+      "不仅……而且（N2）"
+    ]
+  },
+  {
+    "name": "warini",
+    "notation": "わりに",
+    "trans": [
+      "虽然……但出乎意料；比较起来（N3）"
+    ]
+  },
+  {
+    "name": "nishiteha",
+    "notation": "にしては",
+    "trans": [
+      "就……而言却（N2）"
+    ]
+  },
+  {
+    "name": "toshitemo",
+    "notation": "としても",
+    "trans": [
+      "即使；就算（N3）"
+    ]
+  },
+  {
+    "name": "tatoe",
+    "notation": "たとえ",
+    "trans": [
+      "即使；哪怕（N3）"
+    ]
+  },
+  {
+    "name": "daga",
+    "notation": "だが",
+    "trans": [
+      "但是；然而（N3书面语）"
+    ]
+  },
+  {
+    "name": "keredomo",
+    "notation": "けれども",
+    "trans": [
+      "可是；虽然（N3）"
+    ]
+  },
+  {
+    "name": "sorenishitemo",
+    "notation": "それにしても",
+    "trans": [
+      "话虽如此；即便那样也（N2）"
+    ]
+  },
+  {
+    "name": "toittemo",
+    "notation": "といっても",
+    "trans": [
+      "虽说……其实（N3）"
+    ]
+  },
+  {
+    "name": "karatoitte",
+    "notation": "からといって",
+    "trans": [
+      "不能因为……就（N2）"
+    ]
+  },
+  {
+    "name": "niseyo",
+    "notation": "にせよ",
+    "trans": [
+      "即使；无论是……（N1）"
+    ]
+  },
+  {
+    "name": "nishiro",
+    "notation": "にしろ",
+    "trans": [
+      "就算；不管是……（N1）"
+    ]
+  },
+  {
+    "name": "tokorowo",
+    "notation": "ところを",
+    "trans": [
+      "正当……之时却；本该……却（N1）"
+    ]
+  },
+  {
+    "name": "tohaiumonono",
+    "notation": "とはいうものの",
+    "trans": [
+      "话虽这么说，可是（N1）"
+    ]
+  },
+  {
+    "name": "sorenitaishite",
+    "notation": "それに対(たい)して",
+    "trans": [
+      "与此相对（N3）"
+    ]
+  },
+  {
+    "name": "tahou",
+    "notation": "他方(たほう)",
+    "trans": [
+      "另一方面（N1书面语）"
+    ]
+  },
+  {
+    "name": "ikura",
+    "notation": "いくら",
+    "trans": [
+      "无论怎么……也（N3）"
+    ]
+  },
+  {
+    "name": "mokamawazu",
+    "notation": "もかまわず",
+    "trans": [
+      "不顾；不在乎（N1）"
+    ]
+  },
+  {
+    "name": "nishitagatte",
+    "notation": "に従(したが)って",
+    "trans": [
+      "随着……；按照……（N2）"
+    ]
+  },
+  {
+    "name": "shidaide",
+    "notation": "次第(しだい)で",
+    "trans": [
+      "取决于……；全看……（N2）"
+    ]
+  },
+  {
+    "name": "tabigotoni",
+    "notation": "度(たび)ごとに",
+    "trans": [
+      "每当……之时；每次（N2）"
+    ]
+  },
+  {
+    "name": "tabini",
+    "notation": "たびに",
+    "trans": [
+      "每当……就……（N3）"
+    ]
+  },
+  {
+    "name": "totanni",
+    "notation": "とたんに",
+    "trans": [
+      "刚一……就……（N2）"
+    ]
+  },
+  {
+    "name": "katoomouto",
+    "notation": "かと思(おも)うと",
+    "trans": [
+      "刚以为……就……（N2）"
+    ]
+  },
+  {
+    "name": "yasakini",
+    "notation": "矢先(やさき)に",
+    "trans": [
+      "正要……的时候（N1）"
+    ]
+  },
+  {
+    "name": "saichuuni",
+    "notation": "最中(さいちゅう)に",
+    "trans": [
+      "正在……之中（N3）"
+    ]
+  },
+  {
+    "name": "uchini",
+    "notation": "うちに",
+    "trans": [
+      "趁……；在……过程中（N3）"
+    ]
+  },
+  {
+    "name": "mamani",
+    "notation": "ままに",
+    "trans": [
+      "任凭……；照着……（N2）"
+    ]
+  },
+  {
+    "name": "kiride",
+    "notation": "きりで",
+    "trans": [
+      "只有……（N2）"
+    ]
+  },
+  {
+    "name": "kkiri",
+    "notation": "っきり",
+    "trans": [
+      "一直……；只……（N2口语）"
+    ]
+  },
+  {
+    "name": "kakeno",
+    "notation": "かけの",
+    "trans": [
+      "做到一半的……（N3）"
+    ]
+  },
+  {
+    "name": "tsutsuaru",
+    "notation": "つつある",
+    "trans": [
+      "正在逐渐……（N2）"
+    ]
+  },
+  {
+    "name": "bakarida",
+    "notation": "ばかりだ",
+    "trans": [
+      "越来越……；一味……（N2）"
+    ]
+  },
+  {
+    "name": "ippouda",
+    "notation": "一方(いっぽう)だ",
+    "trans": [
+      "一直……；越来越……（N2）"
+    ]
+  },
+  {
+    "name": "kiwamaru",
+    "notation": "極(きわ)まる",
+    "trans": [
+      "极其……；……之极（N1）"
+    ]
+  },
+  {
+    "name": "kagirida",
+    "notation": "限(かぎ)りだ",
+    "trans": [
+      "非常……；……之至（N1）"
+    ]
+  },
+  {
+    "name": "shidai",
+    "notation": "次第(しだい)",
+    "trans": [
+      "一……就立即（N2）"
+    ]
+  },
+  {
+    "name": "gahayaika",
+    "notation": "が早(はや)いか",
+    "trans": [
+      "刚一……就……（N1）"
+    ]
+  },
+  {
+    "name": "yainaya",
+    "notation": "や否(いな)や",
+    "trans": [
+      "一……就立刻（N1）"
+    ]
+  },
+  {
+    "name": "nari",
+    "notation": "なり",
+    "trans": [
+      "刚一……就（立刻做）（N1）"
+    ]
+  },
+  {
+    "name": "sobakara",
+    "notation": "そばから",
+    "trans": [
+      "刚……就又……（N1）"
+    ]
+  },
+  {
+    "name": "wosakaini",
+    "notation": "を境(さかい)に",
+    "trans": [
+      "以……为分界（N1）"
+    ]
+  },
+  {
+    "name": "niitarumade",
+    "notation": "に至(いた)るまで",
+    "trans": [
+      "直到……；甚至连……（N1）"
+    ]
+  },
+  {
+    "name": "noitarida",
+    "notation": "の至(いた)りだ",
+    "trans": [
+      "无比……；……之至（N1）"
+    ]
+  },
+  {
+    "name": "konouenai",
+    "notation": "この上(うえ)ない",
+    "trans": [
+      "无比的；无上的（N1）"
+    ]
+  },
+  {
+    "name": "tetamaranai",
+    "notation": "てたまらない",
+    "trans": [
+      "……得不得了（N3）"
+    ]
+  },
+  {
+    "name": "tenaranai",
+    "notation": "てならない",
+    "trans": [
+      "……得不得了；不禁（N2）"
+    ]
+  },
+  {
+    "name": "teshouganai",
+    "notation": "てしょうがない",
+    "trans": [
+      "……得没办法（N2口语）"
+    ]
+  },
+  {
+    "name": "nimomashite",
+    "notation": "にも増(ま)して",
+    "trans": [
+      "比……更加（N1）"
+    ]
+  }
+]
