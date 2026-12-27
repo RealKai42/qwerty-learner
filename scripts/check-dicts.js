@@ -296,6 +296,7 @@ const KANA_2CHAR_VERBS = {
   はく: ['はく', 'はき', 'はい', 'はけ'],
   がる: ['がる', 'がり', 'がっ', 'がれ'],
   すく: ['すく', 'すき', 'すい', 'すけ'],
+  おる: ['おる', 'おり', 'おっ', 'おれ'],
 }
 
 /** Whether a Japanese sentence contains the target word (exact form or standard verb/adjective stem). */

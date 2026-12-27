@@ -367,4 +367,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['金融', '财会', 'CFA', '财报', '会计', '投行'], ids: ['finance-accounting-core'] },
   { words: ['产品经理', 'PM', '增长黑客', 'UX', 'SaaS', '运营'], ids: ['product-design-growth'] },
   { words: ['法务', '合同', '合规', 'NDA', 'GDPR', '法律英语'], ids: ['legal-contracts-compliance'] },
+  { words: ['日本旅游', '日本旅行', '旅日', '旅行日语'], ids: ['ja-travel-survival'] },
+  { words: ['日本IT', '日本职场', '日语敬语', '商务日语', '对日开发'], ids: ['ja-it-workplace'] },
+  { words: ['拟声词', '拟态词', '拟声拟态词', 'オノマトペ'], ids: ['ja-onomatopoeia-300'] },
 ]
