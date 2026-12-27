@@ -97,7 +97,7 @@ Qwerty Learner is also helpful for developers. It has built-in dictionaries of w
 
 ### 600+ Built-in Dictionaries & Custom Import
 
-Qwerty Learner includes **600+ built-in dictionaries (640,000+ entries)** organized on purpose-based shelves with smart search and sequential textbook progression — covering K-12 textbooks, college & graduate exams, international exams, everyday & domain English, coding & APIs, and multiple other languages. You can also import your own word lists locally by pasting text or dragging in `.xlsx`, `.xls`, `.csv`, `.tsv`, `.txt`, or `.md` files. Community dictionary contributions are always welcome.
+Qwerty Learner includes **600+ built-in dictionaries (650,000+ entries)** organized on purpose-based shelves with smart search and sequential textbook progression — covering K-12 textbooks, college & graduate exams, international exams, everyday & domain English, coding & APIs, and multiple other languages. You can also import your own word lists locally by pasting text or dragging in `.xlsx`, `.xls`, `.csv`, `.tsv`, `.txt`, or `.md` files. Community dictionary contributions are always welcome.
 
 <div align="center">
   <img src="./gallery.png" alt="Qwerty Learner Dictionary Gallery" width="100%" />
@@ -198,7 +198,7 @@ Environment check & one-click install scripts:
 
 ## 📕 Dictionaries & API Thesaurus
 
-Browse all **600+ dictionaries (640,000+ entries)** directly on the site's Dictionary Gallery:
+Browse all **600+ dictionaries (650,000+ entries)** directly on the site's Dictionary Gallery:
 
 | Category                 | Coverage                                                                                                                         |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
@@ -314,9 +314,15 @@ Thanks to [libregd][libregd] for designing the icon, contributing several lovely
 [asrframe]: https://github.com/sailist/ASRFrame
 [chengluyu]: https://github.com/chengluyu
 
-## 🌟 Stargazers over time
+## 🌟 Star History
 
-[![Stargazers over time](https://starchart.cc/RealKai42/qwerty-learner.svg)](https://starchart.cc/RealKai42/qwerty-learner)
+<a href="https://star-history.com/#RealKai42/qwerty-learner&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=realkai42/qwerty-learner&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=realkai42/qwerty-learner&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=realkai42/qwerty-learner&type=Date" />
+  </picture>
+</a>
 
 ## 📄 License
 

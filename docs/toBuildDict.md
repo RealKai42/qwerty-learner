@@ -1,6 +1,6 @@
 # 如何导入新的词典 📚
 
-> 💡 如果只是想**自己练习个人生词表**，无需修改代码或提交 PR，可以直接在网站的「词库 → 导入词库」页面粘贴文本，或拖拽导入 `.xlsx` / `.csv` / `.tsv` / `.txt` / `.md` 文件。
+> 💡 如果只是想**自己练习个人生词表**，无需修改代码或提交 PR，可以直接在网站的「词库 → 导入词库」页面粘贴文本，或拖拽导入 `.xlsx` / `.xls` / `.csv` / `.tsv` / `.txt` / `.md` 文件。
 
 如果你希望将词典贡献给所有用户，请继续阅读下方步骤。我们的词典主要来源于社区贡献，当你想要贡献新的词典时，最好准备好词典的源文件，以便我们能够更好地帮助你。
 
@@ -76,7 +76,7 @@
   description: 'xxx',
   category: 'xxx',
   tags: ['xxx'],
-  url: './dicts/xxx.json',
+  url: '/dicts/xxx.json',
   length: 100,
   language: 'en',
   languageCategory: 'en',
@@ -92,7 +92,7 @@
     description: '大学英语四级词库',
     category: '中国考试',
     tags: ['大学英语'],
-    url: './dicts/CET4_T.json',
+    url: '/dicts/CET4_T.json',
     length: 2607,
     language: 'en',
     languageCategory: 'en',

@@ -93,7 +93,7 @@ docker compose up -d
 
 ### 辞書 & カスタム辞書のインポート
 
-**600+ 種類・64 万語以上**の辞書を内蔵し、学習目的別の本棚ビューと検索機能を備えています。小中高校の教科書、CET-4 / CET-6、大学院入試、IELTS / TOEFL / GRE / GMAT / SAT / PTE、日常・専門英語、プログラマー向け英単語や各種プログラミング言語の API、さらには日本語・ドイツ語・カザフ語・インドネシア語など多言語に対応。テキスト貼り付けや `.xlsx` / `.xls` / `.csv` / `.tsv` / `.txt` / `.md` のドラッグ＆ドロップで自分だけの辞書をインポートすることもできます。
+**600+ 種類・65 万語以上**の辞書を内蔵し、学習目的別の本棚ビューと検索機能を備えています。小中高校の教科書、CET-4 / CET-6、大学院入試、IELTS / TOEFL / GRE / GMAT / SAT / PTE、日常・専門英語、プログラマー向け英単語や各種プログラミング言語の API、さらには日本語・ドイツ語・カザフ語・インドネシア語など多言語に対応。テキスト貼り付けや `.xlsx` / `.xls` / `.csv` / `.tsv` / `.txt` / `.md` のドラッグ＆ドロップで自分だけの辞書をインポートすることもできます。
 
 <div align="center">
   <img src="./gallery.png" alt="Qwerty Learner 辞書ギャラリー" width="100%" />
@@ -204,7 +204,7 @@ macOS ユーザーの場合、[install.sh](../scripts/install.sh) スクリプ�
 
 ## 📕 辞書一覧 & API 辞書
 
-現在 **600+ 辞書・64 万+ 語**を収録しています：
+現在 **600+ 辞書・65 万+ 語**を収録しています：
 
 | カテゴリ             | 収録内容                                                                                                                                  |
 | -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
@@ -316,9 +316,15 @@ JS API は [react-code-game](https://github.com/webzhd/react-code-game) から�
 
 [Luyu Cheng](https://github.com/chengluyu) に感謝します。私が知っている最もクールなフロントエンドの達人であり、プロジェクトと私のフロントエンド自学に無限の助けを提供してくれました。プロジェクトの初期段階で技術スタックの選定を手伝い、開発段階で技術的な問題を解決し、実装方法がわからない機能に技術的なアイデアを提供し、プロジェクトに多くの非常に人気のある機能を貢献してくれました。
 
-## 🌟 時間経過によるスターゲイザー
+## 🌟 Star History
 
-[![Stargazers over time](https://starchart.cc/RealKai42/qwerty-learner.svg)](https://starchart.cc/RealKai42/qwerty-learner)
+<a href="https://star-history.com/#RealKai42/qwerty-learner&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=realkai42/qwerty-learner&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=realkai42/qwerty-learner&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=realkai42/qwerty-learner&type=Date" />
+  </picture>
+</a>
 
 ## 📄 License
 

@@ -1,4 +1,4 @@
-﻿# 定义函数
+# 定义函数
 function Test-CommandInstalled([string]$CommandName) {
     $command = Get-Command $CommandName -ErrorAction SilentlyContinue
     if ($command) {

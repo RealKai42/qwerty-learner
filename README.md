@@ -93,7 +93,7 @@ docker compose up -d
 
 ### 词库 & 导入自定义词库
 
-内置 **600+ 本词典、64 万+ 词条**，覆盖中小学新旧教材、CET-4 / CET-6、考研、专四 / 专八、IELTS、TOEFL、GRE、GMAT、SAT、PTE、BEC、新概念、分级阅读、程序员常用词、多种编程语言 API，以及日语、德语、哈萨克语、印尼语等多语种词库。
+内置 **600+ 本词典、65 万+ 词条**，覆盖中小学新旧教材、CET-4 / CET-6、考研、专四 / 专八、IELTS、TOEFL、GRE、GMAT、SAT、PTE、BEC、新概念、分级阅读、程序员常用词、多种编程语言 API，以及日语、德语、哈萨克语、印尼语等多语种词库。
 
 全新词库页按学习用途分架整理，支持别名搜索（如「红宝书」「雅思」「人教版三年级」），成套课本练完自动衔接下一册；同时也支持粘贴文本或拖拽 `.xlsx` / `.xls` / `.csv` / `.tsv` / `.txt` / `.md` 文件，直接导入自己的专属词库，也非常欢迎社区贡献更多的词库。
 
@@ -243,7 +243,7 @@ yarn build         # 生产环境构建（输出至 build/）
 
 ## 📕 词库概览与 API 词库
 
-目前内置 **600+ 本词典、64 万+ 词条**，完整列表可在网站「词库」页按分类浏览与搜索：
+目前内置 **600+ 本词典、65 万+ 词条**，完整列表可在网站「词库」页按分类浏览与搜索：
 
 | 分类              | 收录范围                                                                                                                |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
@@ -368,9 +368,15 @@ JS API 来自于 [react-code-game](https://github.com/webzhd/react-code-game)，
 
 感谢 [Luyu Cheng](https://github.com/chengluyu)，我认识的最酷的前端大佬，给项目与我的前端自学提供了无尽的帮助。在项目初期帮助我进行技术选型，在开发阶段帮我解决技术问题，为我不知道如何实现的 feature 提供技术思路，也为项目贡献了很多非常受欢迎的 feature。
 
-## 🌟 Stargazers over time
+## 🌟 Star History
 
-[![Stargazers over time](https://starchart.cc/RealKai42/qwerty-learner.svg)](https://starchart.cc/RealKai42/qwerty-learner)
+<a href="https://star-history.com/#RealKai42/qwerty-learner&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=realkai42/qwerty-learner&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=realkai42/qwerty-learner&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=realkai42/qwerty-learner&type=Date" />
+  </picture>
+</a>
 
 ## 📄 License
 
