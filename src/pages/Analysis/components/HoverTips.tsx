@@ -91,12 +91,12 @@ function TipBox({ x, y, tip: { title, detail, word, sentence } }: { x: number; y
     <div
       ref={ref}
       role="tooltip"
-      className="pointer-events-none fixed z-50 max-w-[20rem] rounded-md bg-gray-800 px-2.5 py-1.5 text-[13px] leading-5 text-white shadow-md dark:bg-gray-700"
+      className="pointer-events-none fixed z-50 max-w-[20rem] rounded-md bg-tip px-2.5 py-1.5 text-[13px] leading-5 text-tip-foreground shadow-lg"
     >
       <p className="font-medium">{text?.en ?? title}</p>
       {translation && <p className="line-clamp-2">{translation}</p>}
       {text && <p>{text.zh}</p>}
-      {detail && <p className="whitespace-pre-line text-gray-300">{detail}</p>}
+      {detail && <p className="whitespace-pre-line text-tip-foreground/75">{detail}</p>}
     </div>
   )
 }

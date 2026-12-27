@@ -160,7 +160,7 @@ test('the keyboard has its picture only while it shows the mistakes', async ({ p
   await openAll(page)
   const keyboard = page.locator('#stats-keyboard')
   await expect(icon(page, 'I 最容易打错')).toBeVisible()
-  await keyboard.getByRole('button', { name: '打得慢' }).click()
+  await keyboard.getByRole('radio', { name: '打得慢' }).click()
   await expect(keyboard.getByRole('heading').first()).not.toHaveText('I 最容易打错')
   // The one of the mixed up keys is still there.
   await expect(keyboard.getByRole('button', { name: /^分享「/ })).toHaveCount(1)

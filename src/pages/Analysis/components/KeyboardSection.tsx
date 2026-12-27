@@ -4,8 +4,9 @@ import type { KeyStat } from '../stats/summarize'
 import { getFingerStats, getKeyStats, getMistakenWords, getMixUps, getWorst, hasKeyboardStats } from '../stats/summarize'
 import Bars from './Bars'
 import { useShowTip } from './HoverTips'
-import { Figure, Section, Switch } from './Section'
+import { Figure, Section } from './Section'
 import { Button } from '@/components/ui/button'
+import { Segmented } from '@/components/ui/segmented'
 import { useIsOpenRef } from '@/hooks/useIsOpenRef'
 import { useListPractice } from '@/hooks/useListPractice'
 import { loadPracticeWords } from '@/pages/ErrorBook/loadPracticeWords'
@@ -52,7 +53,7 @@ function Keyboard({ keys, mode }: { keys: Map<string, KeyStat>; mode: Mode }) {
                 key={letter}
                 data-tip={`${name}\n${tip}`}
                 className={`relative flex aspect-square w-[9%] items-center justify-center overflow-hidden rounded-md bg-muted text-sm select-none ${
-                  strength > 0.8 ? 'text-white dark:text-gray-900' : 'text-gray-900 dark:text-gray-100'
+                  strength > 0.8 ? 'text-white dark:text-gray-900' : 'text-foreground'
                 }`}
               >
                 <span className="absolute inset-0" style={{ background: 'var(--series)', opacity: strength }} />
@@ -201,7 +202,7 @@ export default function KeyboardSection({ stats }: { stats: Stats }) {
         stats.hasDictation ? t('analysis.keys.noDictation') : ''
       }`}
       actions={
-        <Switch
+        <Segmented
           label={t('analysis.keys.mode')}
           value={mode}
           options={[

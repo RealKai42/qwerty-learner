@@ -72,9 +72,9 @@ test('old and broken records do not stop the page', async ({ page }) => {
   await expect(page.getByText('NaN')).toHaveCount(0)
   expect(errors).toEqual([])
   // The first years can still be seen.
-  const range = group(page, 'practice').getByRole('group', { name: '时间范围' })
-  await range.getByRole('button').last().click()
-  await expect(range.getByRole('button').last()).toHaveAttribute('aria-pressed', 'true')
+  const range = group(page, 'practice').getByRole('radiogroup', { name: '时间范围' })
+  await range.getByRole('radio').last().click()
+  await expect(range.getByRole('radio').last()).toBeChecked()
   await expect(group(page, 'practice').getByRole('status')).toContainText('1 个单词')
 })
 
@@ -248,7 +248,7 @@ test('the keyboard marks the key that should have been pressed, by how often it 
     await keyboard.getByText('C', { exact: true }).hover()
     await expect(tip(page)).toContainText('打错 13.0%', { timeout: 500 })
   }).toPass()
-  await keyboard.getByRole('button', { name: '打得慢' }).click()
+  await keyboard.getByRole('radio', { name: '打得慢' }).click()
   await expect(keyboard.getByRole('heading', { name: /找得最慢/ })).toBeVisible()
 })
 
