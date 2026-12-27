@@ -436,6 +436,9 @@ for (const [width, height] of [
     const dialog = page.getByRole('dialog')
     const picture = dialog.getByRole('img', { name: /^分享图/ })
     await expect(picture).toBeInViewport({ ratio: 0.99 })
+    // All of the small ones next to it can be seen as well.
+    const row = dialog.getByRole('group')
+    expect(await row.evaluate((element) => element.scrollWidth - element.clientWidth)).toBeLessThanOrEqual(1)
     await expect(dialog.getByRole('button', { name: '保存或分享' })).toBeInViewport({ ratio: 0.99 })
     await dialog.getByRole('button', { name: '保存或分享' }).tap()
     await expect(page).toHaveTitle(/^1 /)
