@@ -160,11 +160,11 @@ for (const rel of ['opener', 'noreferrer']) {
     const tab = await openInNewTab(amounts(page).nth(1))
     await expect(tab.getByRole('dialog').getByRole('radio', { name: '12 元', exact: true })).toBeChecked()
     await tab.keyboard.press('Escape')
-    await expect(heading(tab)).toBeVisible()
+    await expect(amounts(tab).nth(0)).toBeInViewport()
     await amounts(tab).nth(0).click()
     await expect(tab.getByRole('dialog').getByRole('radio', { name: '6 元', exact: true })).toBeChecked()
     await tab.keyboard.press('Escape')
-    await expect(heading(tab)).toBeVisible()
+    await expect(tab).toHaveURL(/\/about\/#support$/)
     await expect(amounts(tab).nth(0)).toBeInViewport()
   })
 }

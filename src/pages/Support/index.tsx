@@ -13,8 +13,8 @@ const FADE_TIME = 250
 function leave() {
   if (!isFromIntroduction()) window.location.replace(SITE_URL)
   else if (isIntroductionBehind()) window.history.back()
-  // The amount was opened in a tab of its own.
-  else window.location.replace(INTRODUCTION_URL)
+  // The amount was opened in a tab of its own. The amounts are in this part of the introduction.
+  else window.location.replace(`${INTRODUCTION_URL}#support`)
 }
 
 /** Only the invitation, so that it is there at once. It leads back to the introduction, or to the practice. */
