@@ -136,11 +136,11 @@ test('keeps the languages apart', async ({ page }) => {
     { word: 'cancel', dict: 'cet4', wrongCount: 1 },
   ])
   // The language of the current dictionary comes first.
-  await expect(page.getByRole('button', { name: '英语' })).toHaveAttribute('aria-pressed', 'true')
+  await expect(page.getByRole('radio', { name: '英语' })).toBeChecked()
   await expect(page.getByRole('listitem')).toHaveCount(1)
   await expect(page.getByRole('listitem')).toContainText('cancel')
 
-  await page.getByRole('button', { name: '日语（罗马音）' }).click()
+  await page.getByRole('radio', { name: '日语（罗马音）' }).click()
   await expect(page.getByRole('listitem')).toHaveCount(1)
   await startButton(page).click()
   await startTyping(page, japanese)

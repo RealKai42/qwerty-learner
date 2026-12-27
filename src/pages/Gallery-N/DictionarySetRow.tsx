@@ -1,4 +1,5 @@
 import type { DictPractice } from './hooks/useDictPractices'
+import { CARD_OFF, CARD_ON, FOCUS_RING } from '@/components/ui/styles'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { getDictionaryName, getShelfText } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
@@ -81,10 +82,8 @@ export default function DictionarySetRow({ set, practices, currentDictId, onOpen
               tabIndex={index === focusedIndex ? 0 : -1}
               onFocus={() => setFocusedIndex(index)}
               onClick={() => onOpen(id)}
-              className={`relative flex h-9.5 items-center justify-center gap-1 overflow-hidden rounded-lg border px-0.5 text-sm transition-colors hover:bg-accent focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring phone:h-11 ${
-                isCurrent
-                  ? 'border-indigo-300 font-medium text-indigo-700 dark:border-indigo-500/60 dark:text-indigo-200'
-                  : 'border-gray-200 text-gray-800 dark:border-gray-700 dark:text-gray-200'
+              className={`relative flex h-9.5 items-center justify-center gap-1 overflow-hidden rounded-lg border px-0.5 text-sm phone:h-11 ${FOCUS_RING} ${
+                isCurrent ? `${CARD_ON} font-medium text-brand-strong` : `${CARD_OFF} text-foreground`
               }`}
             >
               {practice?.isFinished && <IconCheck className="h-3.5 w-3.5 shrink-0 text-brand" aria-hidden />}

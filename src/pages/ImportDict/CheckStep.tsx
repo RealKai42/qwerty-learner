@@ -6,7 +6,8 @@ import { MAX_WORDS } from './limits'
 import type { ParsedList } from './parseWordList'
 import { findIssue, normalizeName } from './parseWordList'
 import { Button } from '@/components/ui/button'
-import { ICON_BUTTON } from '@/components/ui/styles'
+import { Checkbox } from '@/components/ui/checkbox'
+import { CELL_FIELD, CHIP, FIELD, ROW_ICON_BUTTON } from '@/components/ui/styles'
 import { useVisibleRows } from '@/hooks/useVisibleRows'
 import type { NewWord } from '@/utils/db/custom-dicts'
 import { createCustomDict, toNameKey } from '@/utils/db/custom-dicts'
@@ -212,17 +213,12 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
             value={name}
             maxLength={40}
             onChange={(event) => setName(event.target.value)}
-            className="h-9 w-full max-w-xs rounded-md border border-border bg-background px-3 text-sm text-foreground focus:ring-2 focus:ring-ring focus:outline-hidden"
+            className={`${FIELD} h-9 w-full max-w-xs px-3 text-sm`}
           />
         </label>
         {hasGroups && (
-          <label className="flex items-center gap-2 text-sm text-secondary-foreground">
-            <input
-              type="checkbox"
-              checked={isByGroups}
-              onChange={(event) => setIsByGroups(event.target.checked)}
-              className="h-4 w-4 rounded-sm border-gray-300 text-indigo-600 focus:ring-ring"
-            />
+          <label className="flex cursor-pointer items-center gap-2 text-sm text-secondary-foreground">
+            <Checkbox checked={isByGroups} onChange={setIsByGroups} />
             {t('importDict.check.byGroups', { count: list.titles.length })}
           </label>
         )}
@@ -237,11 +233,7 @@ export default function CheckStep({ list, suggestedName, onBack, onSaved }: Chec
               type="button"
               aria-pressed={filter.kind === kind}
               onClick={() => chooseFilter(kind)}
-              className={`rounded-md px-2.5 py-1 whitespace-nowrap tabular-nums transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring ${
-                filter.kind === kind
-                  ? 'bg-indigo-50 font-medium text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-200'
-                  : 'text-gray-600 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-800'
-              }`}
+              className={`${CHIP} tabular-nums`}
             >
               {t(`importDict.check.filter.${kind}`, { count })}
             </button>
@@ -313,8 +305,7 @@ type RowProps = {
   onNameDone: (key: number) => void
 }
 
-const CELL =
-  'h-8 min-w-0 rounded-md border border-transparent bg-transparent px-2 py-0 text-sm text-foreground hover:border-border focus:border-indigo-400 focus:bg-background focus:outline-hidden focus:ring-1 focus:ring-ring disabled:text-faint-foreground disabled:line-through disabled:hover:border-transparent'
+const CELL = `${CELL_FIELD} disabled:text-faint-foreground disabled:line-through disabled:hover:border-transparent`
 
 const DOUBTFUL = 'border-amber-400! dark:border-amber-500/70!'
 
@@ -337,7 +328,7 @@ const Row = memo(function Row({ row, position, note, onChange, onNameDone }: Row
 
   return (
     <li
-      className="absolute inset-x-0 flex items-center gap-1.5 border-b border-border pr-1.5 pl-1"
+      className="group absolute inset-x-0 flex items-center gap-1.5 border-b border-border pr-1.5 pl-1"
       style={{ top: position * ROW_HEIGHT, height: ROW_HEIGHT }}
     >
       <span className="w-12 shrink-0 pr-1 text-right text-xs text-faint-foreground tabular-nums">{key + 1}</span>
@@ -358,19 +349,14 @@ const Row = memo(function Row({ row, position, note, onChange, onNameDone }: Row
         aria-label={t('importDict.check.meaningOf', { word: shownName })}
         onChange={(event) => onChange(key, { trans: event.target.value })}
         aria-invalid={isAboutMeaning}
-        className={`${CELL} flex-1 ${filled ? 'text-gray-600 dark:text-gray-300' : ''} ${isAboutMeaning ? DOUBTFUL : ''}`}
+        className={`${CELL} flex-1 ${filled ? 'text-secondary-foreground' : ''} ${isAboutMeaning ? DOUBTFUL : ''}`}
       />
-      <span
-        className={`w-24 shrink-0 truncate text-right text-xs ${
-          note ? 'text-amber-700 dark:text-amber-400' : 'text-gray-400 dark:text-gray-500'
-        }`}
-        title={remark}
-      >
+      <span className={`w-24 shrink-0 truncate text-right text-xs ${note ? 'text-warning' : 'text-faint-foreground'}`} title={remark}>
         {remark}
       </span>
       <button
         type="button"
-        className={ICON_BUTTON}
+        className={ROW_ICON_BUTTON}
         aria-label={t(isRemoved ? 'importDict.check.restore' : 'importDict.check.remove', { word: shownName })}
         title={t(isRemoved ? 'importDict.check.restoreTitle' : 'importDict.check.removeTitle')}
         onClick={() => onChange(key, { isRemoved: !isRemoved })}
