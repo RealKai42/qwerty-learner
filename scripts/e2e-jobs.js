@@ -30,7 +30,10 @@ const CHROMIUM = split('chromium', 4)
 /** All browsers run before the merge. Before 2026-12-25 only Chromium did, and releases failed in the others afterwards. */
 // WebKit is the slowest. With one machine more, all end at about the same time.
 const ALL = [
-  ...[1, 2, 3, 4, 5, 6, 7, 8].map((n) => ({ name: `firefox ${n}`, args: 'e2e/about.spec.ts --project=firefox --repeat-each=40 --retries=0 -g "a.year.after|the.demo.types.on|a.click.on.the.demo"' })),
+  ...[1, 2, 3, 4, 5, 6, 7, 8].map((n) => ({
+    name: `webkit ${n} ${n % 2 ? 'old' : 'new'}`,
+    args: `--version ${n % 2 ? '&& git config --global --add safe.directory "*" && git fetch --depth 1 origin master && git checkout FETCH_HEAD -- src' : ''} && yarn test:e2e e2e/missed-practice.spec.ts e2e/known-words.spec.ts --project=webkit --workers=5 --repeat-each=40 --retries=0 -g "a.change.of.the.words.keeps|can.be.taken.back.at.once"`,
+  })),
 ]
 
 /** Words are the same in every browser, so the others open only the pages that show what is new. After the merge, master runs all. */
