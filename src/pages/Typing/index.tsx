@@ -45,6 +45,7 @@ import { moveMisfiledRecords } from '@/utils/review/moveMisfiledRecords'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import type React from 'react'
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { flushSync } from 'react-dom'
 import { useTranslation } from 'react-i18next'
 import { useImmerReducer } from 'use-immer'
 
@@ -174,10 +175,13 @@ const App: React.FC = () => {
     // With other words than here, this tab is about to hear of them, and sets up the chapter then.
     if (!saved || saved.isChanged) return
     isFollowingRef.current = true
-    dispatch({
-      type: TypingStateActionType.SETUP_CHAPTER,
-      payload: { words: saved.words, shouldShuffle: false, initialIndex: saved.index, stats: saved.stats },
-    })
+    // At once. React would do it after the next key, and the word would lose the letter that was typed by then.
+    flushSync(() =>
+      dispatch({
+        type: TypingStateActionType.SETUP_CHAPTER,
+        payload: { words: saved.words, shouldShuffle: false, initialIndex: saved.index, stats: saved.stats },
+      }),
+    )
   }
   useEffect(() => {
     const onStorage = ({ key }: StorageEvent) => {
