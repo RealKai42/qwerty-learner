@@ -363,4 +363,8 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['形近词', '易混词', '近形词'], ids: ['confusable-words-pairs'] },
   { words: ['词根', '词缀', '词根家族'], ids: ['word-roots-families'] },
   { words: ['雅思写作', '托福写作', '写作句型'], ids: ['ielts-toefl-writing-sentences'] },
+  { words: ['论文', '学术写作', 'SCI', '审稿', '科研英语'], ids: ['academic-paper-writing'] },
+  { words: ['金融', '财会', 'CFA', '财报', '会计', '投行'], ids: ['finance-accounting-core'] },
+  { words: ['产品经理', 'PM', '增长黑客', 'UX', 'SaaS', '运营'], ids: ['product-design-growth'] },
+  { words: ['法务', '合同', '合规', 'NDA', 'GDPR', '法律英语'], ids: ['legal-contracts-compliance'] },
 ]

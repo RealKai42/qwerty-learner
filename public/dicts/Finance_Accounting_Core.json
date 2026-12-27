@@ -1,0 +1,4455 @@
+[
+  {
+    "name": "revenue",
+    "trans": [
+      "营业收入",
+      "营收"
+    ],
+    "usphone": "ˈrɛvənuː",
+    "ukphone": "ˈrɛvənjuː"
+  },
+  {
+    "name": "net sales",
+    "trans": [
+      "销售净额"
+    ],
+    "usphone": "ˌnɛt ˈseɪlz",
+    "ukphone": "ˌnɛt ˈseɪlz"
+  },
+  {
+    "name": "gross sales",
+    "trans": [
+      "销售总额"
+    ],
+    "usphone": "ˌɡroʊs ˈseɪlz",
+    "ukphone": "ˌɡrəʊs ˈseɪlz"
+  },
+  {
+    "name": "turnover",
+    "trans": [
+      "营业额"
+    ],
+    "usphone": "ˈtɜːrnˌoʊvər",
+    "ukphone": "ˈtɜːnˌəʊvə"
+  },
+  {
+    "name": "income statement",
+    "trans": [
+      "利润表",
+      "损益表"
+    ],
+    "usphone": "ˈɪnkʌm ˌsteɪtmənt",
+    "ukphone": "ˈɪnkʌm ˌsteɪtmənt"
+  },
+  {
+    "name": "cost of goods sold",
+    "trans": [
+      "销货成本"
+    ],
+    "usphone": "ˌkɔːst əv ˌɡʊdz ˈsoʊld",
+    "ukphone": "ˌkɒst əv ˌɡʊdz ˈsəʊld"
+  },
+  {
+    "name": "cost of sales",
+    "trans": [
+      "销售成本"
+    ],
+    "usphone": "ˌkɔːst əv ˈseɪlz",
+    "ukphone": "ˌkɒst əv ˈseɪlz"
+  },
+  {
+    "name": "gross profit",
+    "trans": [
+      "毛利润"
+    ],
+    "usphone": "ˌɡroʊs ˈprɑːfɪt",
+    "ukphone": "ˌɡrəʊs ˈprɒfɪt"
+  },
+  {
+    "name": "gross margin",
+    "trans": [
+      "毛利率"
+    ],
+    "usphone": "ˌɡroʊs ˈmɑːrdʒɪn",
+    "ukphone": "ˌɡrəʊs ˈmɑːdʒɪn"
+  },
+  {
+    "name": "operating expenses",
+    "trans": [
+      "营业费用",
+      "运营开支"
+    ],
+    "usphone": "ˈɑːpəreɪtɪŋ ɪkˌspɛnsɪz",
+    "ukphone": "ˈɒpəreɪtɪŋ ɪkˌspɛnsɪz"
+  },
+  {
+    "name": "overhead",
+    "trans": [
+      "间接费用",
+      "管理开销"
+    ],
+    "usphone": "ˈoʊvərhɛd",
+    "ukphone": "ˈəʊvəhɛd"
+  },
+  {
+    "name": "selling expenses",
+    "trans": [
+      "销售费用"
+    ],
+    "usphone": "ˈsɛlɪŋ ɪkˌspɛnsɪz",
+    "ukphone": "ˈsɛlɪŋ ɪkˌspɛnsɪz"
+  },
+  {
+    "name": "administrative expenses",
+    "trans": [
+      "管理费用"
+    ],
+    "usphone": "ədˈmɪnəstreɪtɪv ɪkˌspɛnsɪz",
+    "ukphone": "ədˈmɪnɪstrətɪv ɪkˌspɛnsɪz"
+  },
+  {
+    "name": "research and development",
+    "trans": [
+      "研究与开发"
+    ],
+    "usphone": "ˈriːsɜːrtʃ ənd dɪˈvɛləpmənt",
+    "ukphone": "rɪˈsɜːtʃ ənd dɪˈvɛləpmənt"
+  },
+  {
+    "name": "depreciation",
+    "trans": [
+      "折旧"
+    ],
+    "usphone": "dɪˌpriːʃiˈeɪʃən",
+    "ukphone": "dɪˌpriːʃiˈeɪʃən"
+  },
+  {
+    "name": "amortization",
+    "trans": [
+      "摊销"
+    ],
+    "usphone": "ˌæmərtəˈzeɪʃən",
+    "ukphone": "əˌmɔːtaɪˈzeɪʃən"
+  },
+  {
+    "name": "impairment loss",
+    "trans": [
+      "减值损失"
+    ],
+    "usphone": "ɪmˈpɛrmənt ˌlɔːs",
+    "ukphone": "ɪmˈpeəmənt ˌlɒs"
+  },
+  {
+    "name": "operating income",
+    "trans": [
+      "营业利润",
+      "经营收益"
+    ],
+    "usphone": "ˈɑːpəreɪtɪŋ ˌɪnkʌm",
+    "ukphone": "ˈɒpəreɪtɪŋ ˌɪnkʌm"
+  },
+  {
+    "name": "operating margin",
+    "trans": [
+      "营业利润率"
+    ],
+    "usphone": "ˈɑːpəreɪtɪŋ ˌmɑːrdʒɪn",
+    "ukphone": "ˈɒpəreɪtɪŋ ˌmɑːdʒɪn"
+  },
+  {
+    "name": "EBIT",
+    "trans": [
+      "息税前利润"
+    ],
+    "usphone": "ˈiːbɪt",
+    "ukphone": "ˈiːbɪt"
+  },
+  {
+    "name": "EBITDA",
+    "trans": [
+      "息税折旧摊销前利润"
+    ],
+    "usphone": "ˈiːbɪtdɑː",
+    "ukphone": "ˈiːbɪtdɑː"
+  },
+  {
+    "name": "interest expense",
+    "trans": [
+      "利息费用"
+    ],
+    "usphone": "ˈɪntrəst ɪkˌspɛns",
+    "ukphone": "ˈɪntrəst ɪkˌspɛns"
+  },
+  {
+    "name": "interest income",
+    "trans": [
+      "利息收入"
+    ],
+    "usphone": "ˈɪntrəst ˌɪnkʌm",
+    "ukphone": "ˈɪntrəst ˌɪnkʌm"
+  },
+  {
+    "name": "non-operating income",
+    "trans": [
+      "营业外收入"
+    ],
+    "usphone": "ˌnɑːn ˈɑːpəreɪtɪŋ ˌɪnkʌm",
+    "ukphone": "ˌnɒn ˈɒpəreɪtɪŋ ˌɪnkʌm"
+  },
+  {
+    "name": "pretax income",
+    "trans": [
+      "税前利润"
+    ],
+    "usphone": "ˌpriːˈtæks ˌɪnkʌm",
+    "ukphone": "ˌpriːˈtæks ˌɪnkʌm"
+  },
+  {
+    "name": "income tax expense",
+    "trans": [
+      "所得税费用"
+    ],
+    "usphone": "ˈɪnkʌm ˌtæks ɪkˌspɛns",
+    "ukphone": "ˈɪnkʌm ˌtæks ɪkˌspɛns"
+  },
+  {
+    "name": "effective tax rate",
+    "trans": [
+      "实际税率"
+    ],
+    "usphone": "ɪˌfɛktɪv ˈtæks ˌreɪt",
+    "ukphone": "ɪˌfɛktɪv ˈtæks ˌreɪt"
+  },
+  {
+    "name": "net profit",
+    "trans": [
+      "净利润"
+    ],
+    "usphone": "ˌnɛt ˈprɑːfɪt",
+    "ukphone": "ˌnɛt ˈprɒfɪt"
+  },
+  {
+    "name": "net loss",
+    "trans": [
+      "净亏损"
+    ],
+    "usphone": "ˌnɛt ˈlɔːs",
+    "ukphone": "ˌnɛt ˈlɒs"
+  },
+  {
+    "name": "net margin",
+    "trans": [
+      "净利率"
+    ],
+    "usphone": "ˌnɛt ˈmɑːrdʒɪn",
+    "ukphone": "ˌnɛt ˈmɑːdʒɪn"
+  },
+  {
+    "name": "bottom line",
+    "trans": [
+      "净利润",
+      "最终盈亏"
+    ],
+    "usphone": "ˌbɑːtəm ˈlaɪn",
+    "ukphone": "ˌbɒtəm ˈlaɪn"
+  },
+  {
+    "name": "top line",
+    "trans": [
+      "营业总收入"
+    ],
+    "usphone": "ˌtɑːp ˈlaɪn",
+    "ukphone": "ˌtɒp ˈlaɪn"
+  },
+  {
+    "name": "earnings per share",
+    "trans": [
+      "每股收益"
+    ],
+    "usphone": "ˌɜːrnɪŋz pər ˈʃɛr",
+    "ukphone": "ˌɜːnɪŋz pə ˈʃeə"
+  },
+  {
+    "name": "diluted earnings",
+    "trans": [
+      "稀释收益"
+    ],
+    "usphone": "daɪˌluːtɪd ˈɜːrnɪŋz",
+    "ukphone": "daɪˌluːtɪd ˈɜːnɪŋz"
+  },
+  {
+    "name": "contribution margin",
+    "trans": [
+      "边际贡献"
+    ],
+    "usphone": "ˌkɑːntrɪˈbjuːʃən ˌmɑːrdʒɪn",
+    "ukphone": "ˌkɒntrɪˈbjuːʃən ˌmɑːdʒɪn"
+  },
+  {
+    "name": "break-even point",
+    "trans": [
+      "盈亏平衡点"
+    ],
+    "usphone": "ˌbreɪk ˈiːvən ˌpɔɪnt",
+    "ukphone": "ˌbreɪk ˈiːvən ˌpɔɪnt"
+  },
+  {
+    "name": "profitability",
+    "trans": [
+      "盈利能力"
+    ],
+    "usphone": "ˌprɑːfɪtəˈbɪləti",
+    "ukphone": "ˌprɒfɪtəˈbɪləti"
+  },
+  {
+    "name": "fixed costs",
+    "trans": [
+      "固定成本"
+    ],
+    "usphone": "ˌfɪkst ˈkɔːsts",
+    "ukphone": "ˌfɪkst ˈkɒsts"
+  },
+  {
+    "name": "variable costs",
+    "trans": [
+      "变动成本"
+    ],
+    "usphone": "ˌvɛriəbəl ˈkɔːsts",
+    "ukphone": "ˌveəriəbəl ˈkɒsts"
+  },
+  {
+    "name": "retained earnings",
+    "trans": [
+      "留存收益"
+    ],
+    "usphone": "rɪˌteɪnd ˈɜːrnɪŋz",
+    "ukphone": "rɪˌteɪnd ˈɜːnɪŋz"
+  },
+  {
+    "name": "balance sheet",
+    "trans": [
+      "资产负债表"
+    ],
+    "usphone": "ˈbæləns ʃiːt",
+    "ukphone": "ˈbæləns ʃiːt"
+  },
+  {
+    "name": "cash flow",
+    "trans": [
+      "现金流量"
+    ],
+    "usphone": "ˈkæʃ floʊ",
+    "ukphone": "ˈkæʃ fləʊ"
+  },
+  {
+    "name": "current assets",
+    "trans": [
+      "流动资产"
+    ],
+    "usphone": "ˈkɜːrənt ˈæsɛts",
+    "ukphone": "ˈkʌrənt ˈæsɛts"
+  },
+  {
+    "name": "non-current assets",
+    "trans": [
+      "非流动资产"
+    ],
+    "usphone": "ˌnɑːn ˈkɜːrənt ˈæsɛts",
+    "ukphone": "ˌnɒn ˈkʌrənt ˈæsɛts"
+  },
+  {
+    "name": "fixed assets",
+    "trans": [
+      "固定资产"
+    ],
+    "usphone": "ˌfɪkst ˈæsɛts",
+    "ukphone": "ˌfɪkst ˈæsɛts"
+  },
+  {
+    "name": "intangible assets",
+    "trans": [
+      "无形资产"
+    ],
+    "usphone": "ɪnˈtændʒəbəl ˈæsɛts",
+    "ukphone": "ɪnˈtændʒəbəl ˈæsɛts"
+  },
+  {
+    "name": "liabilities",
+    "trans": [
+      "负债"
+    ],
+    "usphone": "ˌlaɪəˈbɪlətiz",
+    "ukphone": "ˌlaɪəˈbɪlətiz"
+  },
+  {
+    "name": "current liabilities",
+    "trans": [
+      "流动负债"
+    ],
+    "usphone": "ˈkɜːrənt ˌlaɪəˈbɪlətiz",
+    "ukphone": "ˈkʌrənt ˌlaɪəˈbɪlətiz"
+  },
+  {
+    "name": "long-term debt",
+    "trans": [
+      "长期债务"
+    ],
+    "usphone": "ˌlɔːŋ tɜːrm ˈdɛt",
+    "ukphone": "ˌlɒŋ tɜːm ˈdɛt"
+  },
+  {
+    "name": "shareholder equity",
+    "trans": [
+      "股东权益"
+    ],
+    "usphone": "ˈʃɛrˌhoʊldər ˈɛkwəti",
+    "ukphone": "ˈʃeəˌhəʊldər ˈɛkwəti"
+  },
+  {
+    "name": "share capital",
+    "trans": [
+      "股本"
+    ],
+    "usphone": "ˈʃɛr ˌkæpɪtəl",
+    "ukphone": "ˈʃeə ˌkæpɪtəl"
+  },
+  {
+    "name": "treasury stock",
+    "trans": [
+      "库存股"
+    ],
+    "usphone": "ˈtrɛʒəri stɑːk",
+    "ukphone": "ˈtrɛʒəri stɒk"
+  },
+  {
+    "name": "working capital",
+    "trans": [
+      "营运资本"
+    ],
+    "usphone": "ˌwɜːrkɪŋ ˈkæpɪtəl",
+    "ukphone": "ˌwɜːkɪŋ ˈkæpɪtəl"
+  },
+  {
+    "name": "free cash flow",
+    "trans": [
+      "自由现金流"
+    ],
+    "usphone": "ˌfriː ˈkæʃ floʊ",
+    "ukphone": "ˌfriː ˈkæʃ fləʊ"
+  },
+  {
+    "name": "operating cash flow",
+    "trans": [
+      "经营现金流"
+    ],
+    "usphone": "ˈɑːpəreɪtɪŋ ˈkæʃ floʊ",
+    "ukphone": "ˈɒpəreɪtɪŋ ˈkæʃ fləʊ"
+  },
+  {
+    "name": "investing activities",
+    "trans": [
+      "投资活动"
+    ],
+    "usphone": "ɪnˈvɛstɪŋ ækˈtɪvətiz",
+    "ukphone": "ɪnˈvɛstɪŋ ækˈtɪvətiz"
+  },
+  {
+    "name": "financing activities",
+    "trans": [
+      "筹资活动"
+    ],
+    "usphone": "ˈfaɪnænsɪŋ ækˈtɪvətiz",
+    "ukphone": "ˈfaɪnænsɪŋ ækˈtɪvətiz"
+  },
+  {
+    "name": "capital expenditure",
+    "trans": [
+      "资本支出"
+    ],
+    "usphone": "ˈkæpɪtəl ɪkˈspɛndɪtʃər",
+    "ukphone": "ˈkæpɪtəl ɪkˈspɛndɪtʃə"
+  },
+  {
+    "name": "cash equivalents",
+    "trans": [
+      "现金等价物"
+    ],
+    "usphone": "ˈkæʃ ɪˈkwɪvələnts",
+    "ukphone": "ˈkæʃ ɪˈkwɪvələnts"
+  },
+  {
+    "name": "accounts receivable",
+    "trans": [
+      "应收账款"
+    ],
+    "usphone": "əˈkaʊnts rɪˈsiːvəbəl",
+    "ukphone": "əˈkaʊnts rɪˈsiːvəbəl"
+  },
+  {
+    "name": "accounts payable",
+    "trans": [
+      "应付账款"
+    ],
+    "usphone": "əˈkaʊnts ˈpeɪəbəl",
+    "ukphone": "əˈkaʊnts ˈpeɪəbəl"
+  },
+  {
+    "name": "notes payable",
+    "trans": [
+      "应付票据"
+    ],
+    "usphone": "ˈnoʊts ˈpeɪəbəl",
+    "ukphone": "ˈnəʊts ˈpeɪəbəl"
+  },
+  {
+    "name": "accrued expenses",
+    "trans": [
+      "应计费用",
+      "预提费用"
+    ],
+    "usphone": "əˈkruːd ɪkˈspɛnsɪz",
+    "ukphone": "əˈkruːd ɪkˈspɛnsɪz"
+  },
+  {
+    "name": "deferred revenue",
+    "trans": [
+      "递延收入"
+    ],
+    "usphone": "dɪˈfɜːrd ˈrɛvənuː",
+    "ukphone": "dɪˈfɜːd ˈrɛvənjuː"
+  },
+  {
+    "name": "prepaid expenses",
+    "trans": [
+      "预付费用"
+    ],
+    "usphone": "ˌpriːˈpeɪd ɪkˈspɛnsɪz",
+    "ukphone": "ˌpriːˈpeɪd ɪkˈspɛnsɪz"
+  },
+  {
+    "name": "inventory",
+    "trans": [
+      "存货",
+      "库存"
+    ],
+    "usphone": "ˈɪnvəntɔːri",
+    "ukphone": "ˈɪnvəntri"
+  },
+  {
+    "name": "goodwill",
+    "trans": [
+      "商誉"
+    ],
+    "usphone": "ˌɡʊdˈwɪl",
+    "ukphone": "ˌɡʊdˈwɪl"
+  },
+  {
+    "name": "impairment",
+    "trans": [
+      "资产减值"
+    ],
+    "usphone": "ɪmˈpɛrmənt",
+    "ukphone": "ɪmˈpeəmənt"
+  },
+  {
+    "name": "liquidity",
+    "trans": [
+      "流动性",
+      "变现能力"
+    ],
+    "usphone": "lɪˈkwɪdəti",
+    "ukphone": "lɪˈkwɪdəti"
+  },
+  {
+    "name": "solvency",
+    "trans": [
+      "偿付能力"
+    ],
+    "usphone": "ˈsɑːlvənsi",
+    "ukphone": "ˈsɒlvənsi"
+  },
+  {
+    "name": "current ratio",
+    "trans": [
+      "流动比率"
+    ],
+    "usphone": "ˈkɜːrənt ˈreɪʃioʊ",
+    "ukphone": "ˈkʌrənt ˈreɪʃiəʊ"
+  },
+  {
+    "name": "quick ratio",
+    "trans": [
+      "速动比率"
+    ],
+    "usphone": "ˈkwɪk ˈreɪʃioʊ",
+    "ukphone": "ˈkwɪk ˈreɪʃiəʊ"
+  },
+  {
+    "name": "debt-to-equity ratio",
+    "trans": [
+      "债务权益比"
+    ],
+    "usphone": "ˌdɛt tu ˈɛkwəti ˈreɪʃioʊ",
+    "ukphone": "ˌdɛt tu ˈɛkwəti ˈreɪʃiəʊ"
+  },
+  {
+    "name": "book value",
+    "trans": [
+      "账面价值"
+    ],
+    "usphone": "ˈbʊk ˌvæljuː",
+    "ukphone": "ˈbʊk ˌvæljuː"
+  },
+  {
+    "name": "net debt",
+    "trans": [
+      "净债务"
+    ],
+    "usphone": "ˌnɛt ˈdɛt",
+    "ukphone": "ˌnɛt ˈdɛt"
+  },
+  {
+    "name": "bad debt",
+    "trans": [
+      "坏账"
+    ],
+    "usphone": "ˌbæd ˈdɛt",
+    "ukphone": "ˌbæd ˈdɛt"
+  },
+  {
+    "name": "dividends paid",
+    "trans": [
+      "已付股利"
+    ],
+    "usphone": "ˈdɪvɪdɛndz peɪd",
+    "ukphone": "ˈdɪvɪdɛndz peɪd"
+  },
+  {
+    "name": "accrual basis",
+    "trans": [
+      "权责发生制"
+    ],
+    "usphone": "əˈkruːəl ˈbeɪsɪs",
+    "ukphone": "əˈkruːəl ˈbeɪsɪs"
+  },
+  {
+    "name": "cash basis",
+    "trans": [
+      "收付实现制"
+    ],
+    "usphone": "ˈkæʃ ˌbeɪsɪs",
+    "ukphone": "ˈkæʃ ˌbeɪsɪs"
+  },
+  {
+    "name": "double-entry",
+    "trans": [
+      "复式记账"
+    ],
+    "usphone": "ˌdʌbəl ˈɛntri",
+    "ukphone": "ˌdʌbəl ˈɛntri"
+  },
+  {
+    "name": "GAAP",
+    "trans": [
+      "公认会计准则"
+    ],
+    "usphone": "ɡæp",
+    "ukphone": "ɡæp"
+  },
+  {
+    "name": "IFRS",
+    "trans": [
+      "国际财务报告准则"
+    ],
+    "usphone": "ˌaɪ ˌɛf ˌɑːr ˈɛs",
+    "ukphone": "ˌaɪ ˌɛf ˌɑːr ˈɛs"
+  },
+  {
+    "name": "bookkeeping",
+    "trans": [
+      "簿记",
+      "记账"
+    ],
+    "usphone": "ˈbʊkˌkiːpɪŋ",
+    "ukphone": "ˈbʊkˌkiːpɪŋ"
+  },
+  {
+    "name": "general ledger",
+    "trans": [
+      "总分类账"
+    ],
+    "usphone": "ˌdʒɛnərəl ˈlɛdʒər",
+    "ukphone": "ˌdʒɛnərəl ˈlɛdʒə"
+  },
+  {
+    "name": "subsidiary ledger",
+    "trans": [
+      "明细分类账"
+    ],
+    "usphone": "səbˈsɪdiˌɛri ˈlɛdʒər",
+    "ukphone": "səbˈsɪdiəri ˈlɛdʒə"
+  },
+  {
+    "name": "journal entry",
+    "trans": [
+      "会计分录"
+    ],
+    "usphone": "ˈdʒɜːrnəl ˌɛntri",
+    "ukphone": "ˈdʒɜːnəl ˌɛntri"
+  },
+  {
+    "name": "chart of accounts",
+    "trans": [
+      "会计科目表"
+    ],
+    "usphone": "ˌtʃɑːrt əv əˈkaʊnts",
+    "ukphone": "ˌtʃɑːt əv əˈkaʊnts"
+  },
+  {
+    "name": "debit",
+    "trans": [
+      "借方",
+      "记入借方"
+    ],
+    "usphone": "ˈdɛbɪt",
+    "ukphone": "ˈdɛbɪt"
+  },
+  {
+    "name": "credit",
+    "trans": [
+      "贷方",
+      "记入贷方"
+    ],
+    "usphone": "ˈkrɛdɪt",
+    "ukphone": "ˈkrɛdɪt"
+  },
+  {
+    "name": "trial balance",
+    "trans": [
+      "试算平衡表"
+    ],
+    "usphone": "ˈtraɪəl ˌbæləns",
+    "ukphone": "ˈtraɪəl ˌbæləns"
+  },
+  {
+    "name": "posting",
+    "trans": [
+      "过账"
+    ],
+    "usphone": "ˈpoʊstɪŋ",
+    "ukphone": "ˈpəʊstɪŋ"
+  },
+  {
+    "name": "reconciliation",
+    "trans": [
+      "对账",
+      "调节"
+    ],
+    "usphone": "ˌrɛkənˌsɪliˈeɪʃən",
+    "ukphone": "ˌrɛkənˌsɪliˈeɪʃən"
+  },
+  {
+    "name": "accrued expense",
+    "trans": [
+      "应计费用"
+    ],
+    "usphone": "əˌkruːd ɪkˈspɛns",
+    "ukphone": "əˌkruːd ɪkˈspɛns"
+  },
+  {
+    "name": "accrued revenue",
+    "trans": [
+      "应计收入"
+    ],
+    "usphone": "əˌkruːd ˈrɛvəˌnuː",
+    "ukphone": "əˌkruːd ˈrɛvənjuː"
+  },
+  {
+    "name": "prepaid expense",
+    "trans": [
+      "预付费用"
+    ],
+    "usphone": "ˌpriːˈpeɪd ɪkˈspɛns",
+    "ukphone": "ˌpriːˈpeɪd ɪkˈspɛns"
+  },
+  {
+    "name": "salvage value",
+    "trans": [
+      "残值"
+    ],
+    "usphone": "ˈsælvɪdʒ ˌvæljuː",
+    "ukphone": "ˈsælvɪdʒ ˌvæljuː"
+  },
+  {
+    "name": "straight-line method",
+    "trans": [
+      "直线法",
+      "年限平均法"
+    ],
+    "usphone": "ˌstreɪt ˈlaɪn ˌmɛθəd",
+    "ukphone": "ˌstreɪt ˈlaɪn ˌmɛθəd"
+  },
+  {
+    "name": "fair value",
+    "trans": [
+      "公允价值"
+    ],
+    "usphone": "ˌfɛr ˈvæljuː",
+    "ukphone": "ˌfeə ˈvæljuː"
+  },
+  {
+    "name": "historical cost",
+    "trans": [
+      "历史成本"
+    ],
+    "usphone": "hɪˌstɔːrɪkəl ˈkɔːst",
+    "ukphone": "hɪˌstɒrɪkəl ˈkɒst"
+  },
+  {
+    "name": "matching principle",
+    "trans": [
+      "配比原则"
+    ],
+    "usphone": "ˈmætʃɪŋ ˌprɪnsəpəl",
+    "ukphone": "ˈmætʃɪŋ ˌprɪnsəpəl"
+  },
+  {
+    "name": "revenue recognition",
+    "trans": [
+      "收入确认"
+    ],
+    "usphone": "ˈrɛvəˌnuː ˌrɛkəɡˈnɪʃən",
+    "ukphone": "ˈrɛvənjuː ˌrɛkəɡˈnɪʃən"
+  },
+  {
+    "name": "going concern",
+    "trans": [
+      "持续经营"
+    ],
+    "usphone": "ˌɡoʊɪŋ kənˈsɜːrn",
+    "ukphone": "ˌɡəʊɪŋ kənˈsɜːn"
+  },
+  {
+    "name": "materiality",
+    "trans": [
+      "重要性"
+    ],
+    "usphone": "məˌtɪriˈæləti",
+    "ukphone": "məˌtɪəriˈæləti"
+  },
+  {
+    "name": "conservatism principle",
+    "trans": [
+      "稳健性原则",
+      "谨慎性原则"
+    ],
+    "usphone": "kənˈsɜːrvəˌtɪzəm ˌprɪnsəpəl",
+    "ukphone": "kənˈsɜːvətɪzəm ˌprɪnsəpəl"
+  },
+  {
+    "name": "fiscal year",
+    "trans": [
+      "财政年度",
+      "会计年度"
+    ],
+    "usphone": "ˌfɪskəl ˈjɪr",
+    "ukphone": "ˌfɪskəl ˈjɪə"
+  },
+  {
+    "name": "closing entries",
+    "trans": [
+      "结账分录"
+    ],
+    "usphone": "ˈkloʊzɪŋ ˌɛntriz",
+    "ukphone": "ˈkləʊzɪŋ ˌɛntriz"
+  },
+  {
+    "name": "adjusting entries",
+    "trans": [
+      "调整分录"
+    ],
+    "usphone": "əˈdʒʌstɪŋ ˌɛntriz",
+    "ukphone": "əˈdʒʌstɪŋ ˌɛntriz"
+  },
+  {
+    "name": "contra account",
+    "trans": [
+      "备抵账户",
+      "抵销账户"
+    ],
+    "usphone": "ˈkɑːntrə əˌkaʊnt",
+    "ukphone": "ˈkɒntrə əˌkaʊnt"
+  },
+  {
+    "name": "write-off",
+    "trans": [
+      "核销",
+      "注销"
+    ],
+    "usphone": "ˈraɪt ˌɔːf",
+    "ukphone": "ˈraɪt ˌɒf"
+  },
+  {
+    "name": "discounted cash flow",
+    "trans": [
+      "现金流折现",
+      "折现现金流法"
+    ],
+    "usphone": "ˈdɪskaʊntɪd kæʃ floʊ",
+    "ukphone": "ˈdɪskaʊntɪd kæʃ fləʊ"
+  },
+  {
+    "name": "enterprise value",
+    "trans": [
+      "企业价值"
+    ],
+    "usphone": "ˈɛntərpraɪz ˈvæljuː",
+    "ukphone": "ˈɛntəpraɪz ˈvæljuː"
+  },
+  {
+    "name": "equity value",
+    "trans": [
+      "股权价值"
+    ],
+    "usphone": "ˈɛkwəti ˈvæljuː",
+    "ukphone": "ˈɛkwəti ˈvæljuː"
+  },
+  {
+    "name": "P/E ratio",
+    "trans": [
+      "市盈率"
+    ],
+    "usphone": "ˌpiː ˈiː ˈreɪʃioʊ",
+    "ukphone": "ˌpiː ˈiː ˈreɪʃiəʊ"
+  },
+  {
+    "name": "intrinsic value",
+    "trans": [
+      "内在价值"
+    ],
+    "usphone": "ɪnˈtrɪnzɪk ˈvæljuː",
+    "ukphone": "ɪnˈtrɪnzɪk ˈvæljuː"
+  },
+  {
+    "name": "terminal value",
+    "trans": [
+      "终值",
+      "永续期价值"
+    ],
+    "usphone": "ˈtɜːrmɪnəl ˈvæljuː",
+    "ukphone": "ˈtɜːmɪnəl ˈvæljuː"
+  },
+  {
+    "name": "WACC",
+    "trans": [
+      "加权平均资本成本"
+    ],
+    "usphone": "wæk",
+    "ukphone": "wæk"
+  },
+  {
+    "name": "valuation multiple",
+    "trans": [
+      "估值倍数"
+    ],
+    "usphone": "ˌvæljuˈeɪʃən ˈmʌltəpəl",
+    "ukphone": "ˌvæljuˈeɪʃən ˈmʌltɪpəl"
+  },
+  {
+    "name": "cost of capital",
+    "trans": [
+      "资本成本"
+    ],
+    "usphone": "kɔːst əv ˈkæpətəl",
+    "ukphone": "kɒst əv ˈkæpɪtəl"
+  },
+  {
+    "name": "cost of equity",
+    "trans": [
+      "股权成本"
+    ],
+    "usphone": "kɔːst əv ˈɛkwəti",
+    "ukphone": "kɒst əv ˈɛkwəti"
+  },
+  {
+    "name": "cost of debt",
+    "trans": [
+      "债务成本"
+    ],
+    "usphone": "kɔːst əv dɛt",
+    "ukphone": "kɒst əv dɛt"
+  },
+  {
+    "name": "discount rate",
+    "trans": [
+      "折现率"
+    ],
+    "usphone": "ˈdɪskaʊnt reɪt",
+    "ukphone": "ˈdɪskaʊnt reɪt"
+  },
+  {
+    "name": "present value",
+    "trans": [
+      "现值"
+    ],
+    "usphone": "ˈprɛzənt ˈvæljuː",
+    "ukphone": "ˈprɛzənt ˈvæljuː"
+  },
+  {
+    "name": "net present value",
+    "trans": [
+      "净现值"
+    ],
+    "usphone": "nɛt ˈprɛzənt ˈvæljuː",
+    "ukphone": "nɛt ˈprɛzənt ˈvæljuː"
+  },
+  {
+    "name": "perpetuity growth rate",
+    "trans": [
+      "永续增长率"
+    ],
+    "usphone": "ˌpɜːrpəˈtuːəti ɡroʊθ reɪt",
+    "ukphone": "ˌpɜːpɪˈtjuːəti ɡrəʊθ reɪt"
+  },
+  {
+    "name": "exit multiple",
+    "trans": [
+      "退出倍数"
+    ],
+    "usphone": "ˈɛɡzɪt ˈmʌltəpəl",
+    "ukphone": "ˈɛksɪt ˈmʌltɪpəl"
+  },
+  {
+    "name": "comparable company analysis",
+    "trans": [
+      "可比公司分析"
+    ],
+    "usphone": "ˈkɑːmpərəbəl ˈkʌmpəni əˈnæləsɪs",
+    "ukphone": "ˈkɒmpərəbəl ˈkʌmpəni əˈnæləsɪs"
+  },
+  {
+    "name": "precedent transactions",
+    "trans": [
+      "先例交易",
+      "可比交易法"
+    ],
+    "usphone": "ˈprɛsɪdənt trænˈzækʃənz",
+    "ukphone": "ˈprɛsɪdənt trænˈzækʃənz"
+  },
+  {
+    "name": "peer group",
+    "trans": [
+      "同业可比组"
+    ],
+    "usphone": "pɪr ɡruːp",
+    "ukphone": "pɪə ɡruːp"
+  },
+  {
+    "name": "EV/EBITDA multiple",
+    "trans": [
+      "企业价值倍数"
+    ],
+    "usphone": "ˌiː viː iːˈbɪtdɑː ˈmʌltəpəl",
+    "ukphone": "ˌiː viː iːˈbɪtdɑː ˈmʌltɪpəl"
+  },
+  {
+    "name": "price-to-book ratio",
+    "trans": [
+      "市净率"
+    ],
+    "usphone": "ˌpraɪs tə ˈbʊk ˈreɪʃioʊ",
+    "ukphone": "ˌpraɪs tə ˈbʊk ˈreɪʃiəʊ"
+  },
+  {
+    "name": "price-to-sales ratio",
+    "trans": [
+      "市销率"
+    ],
+    "usphone": "ˌpraɪs tə ˈseɪlz ˈreɪʃioʊ",
+    "ukphone": "ˌpraɪs tə ˈseɪlz ˈreɪʃiəʊ"
+  },
+  {
+    "name": "PEG ratio",
+    "trans": [
+      "市盈率相对盈利增长比率"
+    ],
+    "usphone": "pɛɡ ˈreɪʃioʊ",
+    "ukphone": "pɛɡ ˈreɪʃiəʊ"
+  },
+  {
+    "name": "dividend yield",
+    "trans": [
+      "股息率"
+    ],
+    "usphone": "ˈdɪvɪdɛnd jiːld",
+    "ukphone": "ˈdɪvɪdɛnd jiːld"
+  },
+  {
+    "name": "market capitalization",
+    "trans": [
+      "市值"
+    ],
+    "usphone": "ˈmɑːrkɪt ˌkæpətələˈzeɪʃən",
+    "ukphone": "ˈmɑːkɪt ˌkæpɪtəlaɪˈzeɪʃən"
+  },
+  {
+    "name": "minority interest",
+    "trans": [
+      "少数股东权益"
+    ],
+    "usphone": "məˈnɔːrəti ˈɪntrəst",
+    "ukphone": "maɪˈnɒrəti ˈɪntrəst"
+  },
+  {
+    "name": "equity risk premium",
+    "trans": [
+      "股权风险溢价"
+    ],
+    "usphone": "ˈɛkwəti rɪsk ˈpriːmiəm",
+    "ukphone": "ˈɛkwəti rɪsk ˈpriːmiəm"
+  },
+  {
+    "name": "risk-free rate",
+    "trans": [
+      "无风险利率"
+    ],
+    "usphone": "ˌrɪsk ˈfriː reɪt",
+    "ukphone": "ˌrɪsk ˈfriː reɪt"
+  },
+  {
+    "name": "beta coefficient",
+    "trans": [
+      "贝塔系数"
+    ],
+    "usphone": "ˈbeɪtə ˌkoʊɪˈfɪʃənt",
+    "ukphone": "ˈbiːtə ˌkəʊɪˈfɪʃənt"
+  },
+  {
+    "name": "control premium",
+    "trans": [
+      "控制权溢价"
+    ],
+    "usphone": "kənˈtroʊl ˈpriːmiəm",
+    "ukphone": "kənˈtrəʊl ˈpriːmiəm"
+  },
+  {
+    "name": "liquidity discount",
+    "trans": [
+      "流动性折价"
+    ],
+    "usphone": "lɪˈkwɪdəti ˈdɪskaʊnt",
+    "ukphone": "lɪˈkwɪdəti ˈdɪskaʊnt"
+  },
+  {
+    "name": "sensitivity analysis",
+    "trans": [
+      "敏感性分析"
+    ],
+    "usphone": "ˌsɛnsəˈtɪvəti əˈnæləsɪs",
+    "ukphone": "ˌsɛnsɪˈtɪvəti əˈnæləsɪs"
+  },
+  {
+    "name": "sum-of-the-parts valuation",
+    "trans": [
+      "分部加总估值"
+    ],
+    "usphone": "ˌsʌm əv ðə ˈpɑːrts ˌvæljuˈeɪʃən",
+    "ukphone": "ˌsʌm əv ðə ˈpɑːts ˌvæljuˈeɪʃən"
+  },
+  {
+    "name": "dividend discount model",
+    "trans": [
+      "股利折现模型"
+    ],
+    "usphone": "ˈdɪvɪdɛnd ˈdɪskaʊnt ˈmɑːdəl",
+    "ukphone": "ˈdɪvɪdɛnd ˈdɪskaʊnt ˈmɒdəl"
+  },
+  {
+    "name": "margin of safety",
+    "trans": [
+      "安全边际"
+    ],
+    "usphone": "ˈmɑːrdʒən əv ˈseɪfti",
+    "ukphone": "ˈmɑːdʒɪn əv ˈseɪfti"
+  },
+  {
+    "name": "capital allocation",
+    "trans": [
+      "资本配置"
+    ],
+    "usphone": "ˈkæpɪtəl ˌæləˈkeɪʃən",
+    "ukphone": "ˈkæpɪtəl ˌæləˈkeɪʃən"
+  },
+  {
+    "name": "capital structure",
+    "trans": [
+      "资本结构"
+    ],
+    "usphone": "ˈkæpɪtəl ˈstrʌktʃər",
+    "ukphone": "ˈkæpɪtəl ˈstrʌktʃə"
+  },
+  {
+    "name": "leverage",
+    "trans": [
+      "杠杆",
+      "财务杠杆"
+    ],
+    "usphone": "ˈlɛvərɪdʒ",
+    "ukphone": "ˈliːvərɪdʒ"
+  },
+  {
+    "name": "debt-to-equity",
+    "trans": [
+      "债务股本比"
+    ],
+    "usphone": "ˌdɛt tu ˈɛkwəti",
+    "ukphone": "ˌdet tu ˈekwəti"
+  },
+  {
+    "name": "share buyback",
+    "trans": [
+      "股票回购"
+    ],
+    "usphone": "ˈʃɛr ˌbaɪbæk",
+    "ukphone": "ˈʃeə ˌbaɪbæk"
+  },
+  {
+    "name": "dilution",
+    "trans": [
+      "股权稀释"
+    ],
+    "usphone": "daɪˈluːʃən",
+    "ukphone": "daɪˈluːʃən"
+  },
+  {
+    "name": "equity financing",
+    "trans": [
+      "股权融资"
+    ],
+    "usphone": "ˈɛkwəti ˈfaɪnænsɪŋ",
+    "ukphone": "ˈekwəti ˈfaɪnænsɪŋ"
+  },
+  {
+    "name": "debt financing",
+    "trans": [
+      "债务融资"
+    ],
+    "usphone": "ˈdɛt ˌfaɪnænsɪŋ",
+    "ukphone": "ˈdet ˌfaɪnænsɪŋ"
+  },
+  {
+    "name": "hurdle rate",
+    "trans": [
+      "最低预期回报率",
+      "门槛收益率"
+    ],
+    "usphone": "ˈhɜːrdəl reɪt",
+    "ukphone": "ˈhɜːdəl reɪt"
+  },
+  {
+    "name": "internal rate of return",
+    "trans": [
+      "内部收益率"
+    ],
+    "usphone": "ɪnˈtɜːrnəl ˌreɪt əv rɪˈtɜːrn",
+    "ukphone": "ɪnˈtɜːnəl ˌreɪt əv rɪˈtɜːn"
+  },
+  {
+    "name": "payout ratio",
+    "trans": [
+      "股利支付率"
+    ],
+    "usphone": "ˈpeɪaʊt ˈreɪʃioʊ",
+    "ukphone": "ˈpeɪaʊt ˈreɪʃiəʊ"
+  },
+  {
+    "name": "interest coverage",
+    "trans": [
+      "利息保障倍数"
+    ],
+    "usphone": "ˈɪntrəst ˈkʌvərɪdʒ",
+    "ukphone": "ˈɪntrəst ˈkʌvərɪdʒ"
+  },
+  {
+    "name": "tax shield",
+    "trans": [
+      "税盾"
+    ],
+    "usphone": "ˈtæks ʃiːld",
+    "ukphone": "ˈtæks ʃiːld"
+  },
+  {
+    "name": "shareholder value",
+    "trans": [
+      "股东价值"
+    ],
+    "usphone": "ˈʃɛrˌhoʊldər ˈvæljuː",
+    "ukphone": "ˈʃeəˌhəʊldə ˈvæljuː"
+  },
+  {
+    "name": "preferred stock",
+    "trans": [
+      "优先股"
+    ],
+    "usphone": "prɪˈfɜːrd stɑːk",
+    "ukphone": "prɪˈfɜːd stɒk"
+  },
+  {
+    "name": "common stock",
+    "trans": [
+      "普通股"
+    ],
+    "usphone": "ˈkɑːmən stɑːk",
+    "ukphone": "ˈkɒmən stɒk"
+  },
+  {
+    "name": "convertible bond",
+    "trans": [
+      "可转换债券"
+    ],
+    "usphone": "kənˈvɜːrtəbəl bɑːnd",
+    "ukphone": "kənˈvɜːtəbəl bɒnd"
+  },
+  {
+    "name": "rights issue",
+    "trans": [
+      "配股"
+    ],
+    "usphone": "ˈraɪts ˌɪʃuː",
+    "ukphone": "ˈraɪts ˌɪʃuː"
+  },
+  {
+    "name": "secondary offering",
+    "trans": [
+      "增发",
+      "二次发售"
+    ],
+    "usphone": "ˈsɛkənˌdɛri ˈɔːfərɪŋ",
+    "ukphone": "ˈsekəndəri ˈɒfərɪŋ"
+  },
+  {
+    "name": "stock split",
+    "trans": [
+      "股票拆分"
+    ],
+    "usphone": "ˈstɑːk splɪt",
+    "ukphone": "ˈstɒk splɪt"
+  },
+  {
+    "name": "debt covenant",
+    "trans": [
+      "债务契约条款"
+    ],
+    "usphone": "ˈdɛt ˌkʌvənənt",
+    "ukphone": "ˈdet ˌkʌvənənt"
+  },
+  {
+    "name": "refinancing",
+    "trans": [
+      "再融资"
+    ],
+    "usphone": "ˌriːˈfaɪnænsɪŋ",
+    "ukphone": "ˌriːˈfaɪnænsɪŋ"
+  },
+  {
+    "name": "deleveraging",
+    "trans": [
+      "去杠杆化"
+    ],
+    "usphone": "ˌdiːˈlɛvərɪdʒɪŋ",
+    "ukphone": "ˌdiːˈliːvərɪdʒɪŋ"
+  },
+  {
+    "name": "recapitalization",
+    "trans": [
+      "资本重组"
+    ],
+    "usphone": "ˌriːˌkæpɪtələˈzeɪʃən",
+    "ukphone": "ˌriːˌkæpɪtəlaɪˈzeɪʃən"
+  },
+  {
+    "name": "leveraged buyout",
+    "trans": [
+      "杠杆收购"
+    ],
+    "usphone": "ˈlɛvərɪdʒd ˈbaɪaʊt",
+    "ukphone": "ˈliːvərɪdʒd ˈbaɪaʊt"
+  },
+  {
+    "name": "credit rating",
+    "trans": [
+      "信用评级"
+    ],
+    "usphone": "ˈkrɛdɪt ˌreɪtɪŋ",
+    "ukphone": "ˈkredɪt ˌreɪtɪŋ"
+  },
+  {
+    "name": "mezzanine financing",
+    "trans": [
+      "夹层融资"
+    ],
+    "usphone": "ˈmɛzəˌniːn ˈfaɪnænsɪŋ",
+    "ukphone": "ˈmezəniːn ˈfaɪnænsɪŋ"
+  },
+  {
+    "name": "return on equity",
+    "trans": [
+      "净资产收益率"
+    ],
+    "usphone": "rɪˈtɜːrn ɑːn ˈɛkwəti",
+    "ukphone": "rɪˈtɜːn ɒn ˈekwəti"
+  },
+  {
+    "name": "market cap",
+    "trans": [
+      "市值"
+    ],
+    "usphone": "ˈmɑːrkɪt kæp",
+    "ukphone": "ˈmɑːkɪt kæp"
+  },
+  {
+    "name": "blue chip",
+    "trans": [
+      "蓝筹股"
+    ],
+    "usphone": "ˌbluː ˈtʃɪp",
+    "ukphone": "ˌbluː ˈtʃɪp"
+  },
+  {
+    "name": "bull market",
+    "trans": [
+      "牛市"
+    ],
+    "usphone": "ˈbʊl ˌmɑːrkɪt",
+    "ukphone": "ˈbʊl ˌmɑːkɪt"
+  },
+  {
+    "name": "bear market",
+    "trans": [
+      "熊市"
+    ],
+    "usphone": "ˈber ˌmɑːrkɪt",
+    "ukphone": "ˈbeə ˌmɑːkɪt"
+  },
+  {
+    "name": "bid-ask spread",
+    "trans": [
+      "买卖价差"
+    ],
+    "usphone": "ˌbɪd ˈæsk spred",
+    "ukphone": "ˌbɪd ˈɑːsk spred"
+  },
+  {
+    "name": "market order",
+    "trans": [
+      "市价单"
+    ],
+    "usphone": "ˈmɑːrkɪt ˌɔːrdər",
+    "ukphone": "ˈmɑːkɪt ˌɔːdə"
+  },
+  {
+    "name": "limit order",
+    "trans": [
+      "限价单"
+    ],
+    "usphone": "ˈlɪmɪt ˌɔːrdər",
+    "ukphone": "ˈlɪmɪt ˌɔːdə"
+  },
+  {
+    "name": "short selling",
+    "trans": [
+      "卖空",
+      "做空"
+    ],
+    "usphone": "ˌʃɔːrt ˈselɪŋ",
+    "ukphone": "ˌʃɔːt ˈselɪŋ"
+  },
+  {
+    "name": "long position",
+    "trans": [
+      "多头头寸"
+    ],
+    "usphone": "ˌlɔːŋ pəˈzɪʃən",
+    "ukphone": "ˌlɒŋ pəˈzɪʃən"
+  },
+  {
+    "name": "stop-loss order",
+    "trans": [
+      "止损单"
+    ],
+    "usphone": "ˌstɑːp ˈlɔːs ˌɔːrdər",
+    "ukphone": "ˌstɒp ˈlɒs ˌɔːdə"
+  },
+  {
+    "name": "shareholder",
+    "trans": [
+      "股东"
+    ],
+    "usphone": "ˈʃerˌhoʊldər",
+    "ukphone": "ˈʃeəˌhəʊldə"
+  },
+  {
+    "name": "stock exchange",
+    "trans": [
+      "证券交易所"
+    ],
+    "usphone": "ˈstɑːk ɪksˌtʃeɪndʒ",
+    "ukphone": "ˈstɒk ɪksˌtʃeɪndʒ"
+  },
+  {
+    "name": "ticker symbol",
+    "trans": [
+      "股票代码"
+    ],
+    "usphone": "ˈtɪkər ˌsɪmbəl",
+    "ukphone": "ˈtɪkə ˌsɪmbəl"
+  },
+  {
+    "name": "initial public offering",
+    "trans": [
+      "首次公开募股"
+    ],
+    "usphone": "ɪˌnɪʃəl ˌpʌblɪk ˈɔːfərɪŋ",
+    "ukphone": "ɪˌnɪʃəl ˌpʌblɪk ˈɒfərɪŋ"
+  },
+  {
+    "name": "secondary market",
+    "trans": [
+      "二级市场"
+    ],
+    "usphone": "ˈsekənderi ˌmɑːrkɪt",
+    "ukphone": "ˈsekəndri ˌmɑːkɪt"
+  },
+  {
+    "name": "price-earnings ratio",
+    "trans": [
+      "市盈率"
+    ],
+    "usphone": "ˌpraɪs ˈɜːrnɪŋz ˌreɪʃioʊ",
+    "ukphone": "ˌpraɪs ˈɜːnɪŋz ˌreɪʃiəʊ"
+  },
+  {
+    "name": "stock index",
+    "trans": [
+      "股票指数"
+    ],
+    "usphone": "ˈstɑːk ˌɪndeks",
+    "ukphone": "ˈstɒk ˌɪndeks"
+  },
+  {
+    "name": "index fund",
+    "trans": [
+      "指数基金"
+    ],
+    "usphone": "ˈɪndeks fʌnd",
+    "ukphone": "ˈɪndeks fʌnd"
+  },
+  {
+    "name": "exchange-traded fund",
+    "trans": [
+      "交易所交易基金"
+    ],
+    "usphone": "ɪksˌtʃeɪndʒ ˌtreɪdɪd ˈfʌnd",
+    "ukphone": "ɪksˌtʃeɪndʒ ˌtreɪdɪd ˈfʌnd"
+  },
+  {
+    "name": "portfolio",
+    "trans": [
+      "投资组合"
+    ],
+    "usphone": "pɔːrtˈfoʊlioʊ",
+    "ukphone": "pɔːtˈfəʊliəʊ"
+  },
+  {
+    "name": "volatility",
+    "trans": [
+      "波动性"
+    ],
+    "usphone": "ˌvɑːləˈtɪləti",
+    "ukphone": "ˌvɒləˈtɪləti"
+  },
+  {
+    "name": "trading volume",
+    "trans": [
+      "成交量"
+    ],
+    "usphone": "ˈtreɪdɪŋ ˌvɑːljuːm",
+    "ukphone": "ˈtreɪdɪŋ ˌvɒljuːm"
+  },
+  {
+    "name": "broker",
+    "trans": [
+      "经纪人",
+      "券商"
+    ],
+    "usphone": "ˈbroʊkər",
+    "ukphone": "ˈbrəʊkə"
+  },
+  {
+    "name": "market maker",
+    "trans": [
+      "做市商"
+    ],
+    "usphone": "ˈmɑːrkɪt ˌmeɪkər",
+    "ukphone": "ˈmɑːkɪt ˌmeɪkə"
+  },
+  {
+    "name": "margin call",
+    "trans": [
+      "追加保证金通知"
+    ],
+    "usphone": "ˈmɑːrdʒɪn kɔːl",
+    "ukphone": "ˈmɑːdʒɪn kɔːl"
+  },
+  {
+    "name": "day trading",
+    "trans": [
+      "日内交易"
+    ],
+    "usphone": "ˈdeɪ ˌtreɪdɪŋ",
+    "ukphone": "ˈdeɪ ˌtreɪdɪŋ"
+  },
+  {
+    "name": "insider trading",
+    "trans": [
+      "内幕交易"
+    ],
+    "usphone": "ˌɪnsaɪdər ˈtreɪdɪŋ",
+    "ukphone": "ˌɪnsaɪdə ˈtreɪdɪŋ"
+  },
+  {
+    "name": "circuit breaker",
+    "trans": [
+      "熔断机制"
+    ],
+    "usphone": "ˈsɜːrkɪt ˌbreɪkər",
+    "ukphone": "ˈsɜːkɪt ˌbreɪkə"
+  },
+  {
+    "name": "market correction",
+    "trans": [
+      "市场回调"
+    ],
+    "usphone": "ˈmɑːrkɪt kəˌrekʃən",
+    "ukphone": "ˈmɑːkɪt kəˌrekʃən"
+  },
+  {
+    "name": "rally",
+    "trans": [
+      "反弹",
+      "大幅上涨"
+    ],
+    "usphone": "ˈræli",
+    "ukphone": "ˈræli"
+  },
+  {
+    "name": "growth stock",
+    "trans": [
+      "成长股"
+    ],
+    "usphone": "ˈɡroʊθ stɑːk",
+    "ukphone": "ˈɡrəʊθ stɒk"
+  },
+  {
+    "name": "value stock",
+    "trans": [
+      "价值股"
+    ],
+    "usphone": "ˈvæljuː stɑːk",
+    "ukphone": "ˈvæljuː stɒk"
+  },
+  {
+    "name": "diversification",
+    "trans": [
+      "分散投资",
+      "多元化"
+    ],
+    "usphone": "daɪˌvɜːrsɪfɪˈkeɪʃən",
+    "ukphone": "daɪˌvɜːsɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "asset allocation",
+    "trans": [
+      "资产配置"
+    ],
+    "usphone": "ˈæsɛt ˌæləˈkeɪʃən",
+    "ukphone": "ˈæsɛt ˌæləˈkeɪʃən"
+  },
+  {
+    "name": "rebalancing",
+    "trans": [
+      "再平衡"
+    ],
+    "usphone": "ˌriːˈbælənsɪŋ",
+    "ukphone": "ˌriːˈbælənsɪŋ"
+  },
+  {
+    "name": "Sharpe ratio",
+    "trans": [
+      "夏普比率"
+    ],
+    "usphone": "ˈʃɑːrp ˌreɪʃioʊ",
+    "ukphone": "ˈʃɑːp ˌreɪʃiəʊ"
+  },
+  {
+    "name": "Sortino ratio",
+    "trans": [
+      "索提诺比率"
+    ],
+    "usphone": "sɔːrˈtiːnoʊ ˌreɪʃioʊ",
+    "ukphone": "sɔːˈtiːnəʊ ˌreɪʃiəʊ"
+  },
+  {
+    "name": "Treynor ratio",
+    "trans": [
+      "特雷诺比率"
+    ],
+    "usphone": "ˈtreɪnər ˌreɪʃioʊ",
+    "ukphone": "ˈtreɪnə ˌreɪʃiəʊ"
+  },
+  {
+    "name": "information ratio",
+    "trans": [
+      "信息比率"
+    ],
+    "usphone": "ˌɪnfərˈmeɪʃən ˌreɪʃioʊ",
+    "ukphone": "ˌɪnfəˈmeɪʃən ˌreɪʃiəʊ"
+  },
+  {
+    "name": "alpha",
+    "trans": [
+      "阿尔法系数",
+      "超额收益"
+    ],
+    "usphone": "ˈælfə",
+    "ukphone": "ˈælfə"
+  },
+  {
+    "name": "beta",
+    "trans": [
+      "贝塔系数"
+    ],
+    "usphone": "ˈbeɪtə",
+    "ukphone": "ˈbiːtə"
+  },
+  {
+    "name": "standard deviation",
+    "trans": [
+      "标准差"
+    ],
+    "usphone": "ˈstændərd ˌdiːviˈeɪʃən",
+    "ukphone": "ˈstændəd ˌdiːviˈeɪʃən"
+  },
+  {
+    "name": "variance",
+    "trans": [
+      "方差"
+    ],
+    "usphone": "ˈvɛriəns",
+    "ukphone": "ˈveəriəns"
+  },
+  {
+    "name": "covariance",
+    "trans": [
+      "协方差"
+    ],
+    "usphone": "koʊˈvɛriəns",
+    "ukphone": "kəʊˈveəriəns"
+  },
+  {
+    "name": "correlation",
+    "trans": [
+      "相关性"
+    ],
+    "usphone": "ˌkɔːrəˈleɪʃən",
+    "ukphone": "ˌkɒrəˈleɪʃən"
+  },
+  {
+    "name": "drawdown",
+    "trans": [
+      "回撤"
+    ],
+    "usphone": "ˈdrɔːdaʊn",
+    "ukphone": "ˈdrɔːdaʊn"
+  },
+  {
+    "name": "maximum drawdown",
+    "trans": [
+      "最大回撤"
+    ],
+    "usphone": "ˈmæksɪməm ˈdrɔːdaʊn",
+    "ukphone": "ˈmæksɪməm ˈdrɔːdaʊn"
+  },
+  {
+    "name": "risk-adjusted return",
+    "trans": [
+      "风险调整后收益"
+    ],
+    "usphone": "ˈrɪsk əˌdʒʌstɪd rɪˈtɜːrn",
+    "ukphone": "ˈrɪsk əˌdʒʌstɪd rɪˈtɜːn"
+  },
+  {
+    "name": "expected return",
+    "trans": [
+      "预期收益"
+    ],
+    "usphone": "ɪkˈspɛktɪd rɪˈtɜːrn",
+    "ukphone": "ɪkˈspɛktɪd rɪˈtɜːn"
+  },
+  {
+    "name": "excess return",
+    "trans": [
+      "超额收益"
+    ],
+    "usphone": "ˈɛksɛs rɪˈtɜːrn",
+    "ukphone": "ˈɛksɛs rɪˈtɜːn"
+  },
+  {
+    "name": "risk premium",
+    "trans": [
+      "风险溢价"
+    ],
+    "usphone": "ˈrɪsk ˌpriːmiəm",
+    "ukphone": "ˈrɪsk ˌpriːmiəm"
+  },
+  {
+    "name": "risk tolerance",
+    "trans": [
+      "风险承受能力"
+    ],
+    "usphone": "ˈrɪsk ˌtɑːlərəns",
+    "ukphone": "ˈrɪsk ˌtɒlərəns"
+  },
+  {
+    "name": "risk appetite",
+    "trans": [
+      "风险偏好"
+    ],
+    "usphone": "ˈrɪsk ˌæpɪtaɪt",
+    "ukphone": "ˈrɪsk ˌæpɪtaɪt"
+  },
+  {
+    "name": "systematic risk",
+    "trans": [
+      "系统性风险"
+    ],
+    "usphone": "ˌsɪstəˈmætɪk rɪsk",
+    "ukphone": "ˌsɪstəˈmætɪk rɪsk"
+  },
+  {
+    "name": "idiosyncratic risk",
+    "trans": [
+      "特质风险",
+      "个别风险"
+    ],
+    "usphone": "ˌɪdioʊsɪŋˈkrætɪk rɪsk",
+    "ukphone": "ˌɪdiəʊsɪŋˈkrætɪk rɪsk"
+  },
+  {
+    "name": "tracking error",
+    "trans": [
+      "跟踪误差"
+    ],
+    "usphone": "ˈtrækɪŋ ˌɛrər",
+    "ukphone": "ˈtrækɪŋ ˌɛrə"
+  },
+  {
+    "name": "value at risk",
+    "trans": [
+      "风险价值"
+    ],
+    "usphone": "ˌvæljuː ət ˈrɪsk",
+    "ukphone": "ˌvæljuː ət ˈrɪsk"
+  },
+  {
+    "name": "expected shortfall",
+    "trans": [
+      "预期亏损"
+    ],
+    "usphone": "ɪkˈspɛktɪd ˈʃɔːrtfɔːl",
+    "ukphone": "ɪkˈspɛktɪd ˈʃɔːtfɔːl"
+  },
+  {
+    "name": "tail risk",
+    "trans": [
+      "尾部风险"
+    ],
+    "usphone": "ˈteɪl rɪsk",
+    "ukphone": "ˈteɪl rɪsk"
+  },
+  {
+    "name": "stress testing",
+    "trans": [
+      "压力测试"
+    ],
+    "usphone": "ˈstrɛs ˌtɛstɪŋ",
+    "ukphone": "ˈstrɛs ˌtɛstɪŋ"
+  },
+  {
+    "name": "efficient frontier",
+    "trans": [
+      "有效前沿"
+    ],
+    "usphone": "ɪˈfɪʃənt frʌnˈtɪr",
+    "ukphone": "ɪˈfɪʃənt ˈfrʌntɪə"
+  },
+  {
+    "name": "benchmark",
+    "trans": [
+      "业绩基准"
+    ],
+    "usphone": "ˈbɛntʃmɑːrk",
+    "ukphone": "ˈbɛntʃmɑːk"
+  },
+  {
+    "name": "hedging",
+    "trans": [
+      "对冲",
+      "套期保值"
+    ],
+    "usphone": "ˈhɛdʒɪŋ",
+    "ukphone": "ˈhɛdʒɪŋ"
+  },
+  {
+    "name": "liquidity risk",
+    "trans": [
+      "流动性风险"
+    ],
+    "usphone": "lɪˈkwɪdəti rɪsk",
+    "ukphone": "lɪˈkwɪdəti rɪsk"
+  },
+  {
+    "name": "concentration risk",
+    "trans": [
+      "集中度风险"
+    ],
+    "usphone": "ˌkɑːnsənˈtreɪʃən rɪsk",
+    "ukphone": "ˌkɒnsənˈtreɪʃən rɪsk"
+  },
+  {
+    "name": "active management",
+    "trans": [
+      "主动管理"
+    ],
+    "usphone": "ˈæktɪv ˈmænɪdʒmənt",
+    "ukphone": "ˈæktɪv ˈmænɪdʒmənt"
+  },
+  {
+    "name": "passive investing",
+    "trans": [
+      "被动投资"
+    ],
+    "usphone": "ˈpæsɪv ɪnˈvɛstɪŋ",
+    "ukphone": "ˈpæsɪv ɪnˈvɛstɪŋ"
+  },
+  {
+    "name": "performance attribution",
+    "trans": [
+      "业绩归因"
+    ],
+    "usphone": "pərˈfɔːrməns ˌætrɪˈbjuːʃən",
+    "ukphone": "pəˈfɔːməns ˌætrɪˈbjuːʃən"
+  },
+  {
+    "name": "treasury bond",
+    "trans": [
+      "长期国债"
+    ],
+    "usphone": "ˈtrɛʒəri bɑːnd",
+    "ukphone": "ˈtrɛʒəri bɒnd"
+  },
+  {
+    "name": "treasury bill",
+    "trans": [
+      "短期国库券"
+    ],
+    "usphone": "ˈtrɛʒəri bɪl",
+    "ukphone": "ˈtrɛʒəri bɪl"
+  },
+  {
+    "name": "treasury note",
+    "trans": [
+      "中期国债"
+    ],
+    "usphone": "ˈtrɛʒəri noʊt",
+    "ukphone": "ˈtrɛʒəri nəʊt"
+  },
+  {
+    "name": "corporate bond",
+    "trans": [
+      "公司债券"
+    ],
+    "usphone": "ˈkɔːrpərət bɑːnd",
+    "ukphone": "ˈkɔːpərət bɒnd"
+  },
+  {
+    "name": "municipal bond",
+    "trans": [
+      "市政债券"
+    ],
+    "usphone": "mjuːˈnɪsɪpəl bɑːnd",
+    "ukphone": "mjuːˈnɪsɪpəl bɒnd"
+  },
+  {
+    "name": "sovereign debt",
+    "trans": [
+      "主权债务"
+    ],
+    "usphone": "ˈsɑːvrən dɛt",
+    "ukphone": "ˈsɒvrɪn dɛt"
+  },
+  {
+    "name": "junk bond",
+    "trans": [
+      "垃圾债券"
+    ],
+    "usphone": "dʒʌŋk bɑːnd",
+    "ukphone": "dʒʌŋk bɒnd"
+  },
+  {
+    "name": "investment grade",
+    "trans": [
+      "投资级"
+    ],
+    "usphone": "ɪnˈvɛstmənt ɡreɪd",
+    "ukphone": "ɪnˈvɛstmənt ɡreɪd"
+  },
+  {
+    "name": "high-yield bond",
+    "trans": [
+      "高收益债券"
+    ],
+    "usphone": "ˌhaɪ ˈjiːld bɑːnd",
+    "ukphone": "ˌhaɪ ˈjiːld bɒnd"
+  },
+  {
+    "name": "zero-coupon bond",
+    "trans": [
+      "零息债券"
+    ],
+    "usphone": "ˌzɪroʊ ˈkuːpɑːn bɑːnd",
+    "ukphone": "ˌzɪərəʊ ˈkuːpɒn bɒnd"
+  },
+  {
+    "name": "callable bond",
+    "trans": [
+      "可赎回债券"
+    ],
+    "usphone": "ˈkɔːləbəl bɑːnd",
+    "ukphone": "ˈkɔːləbəl bɒnd"
+  },
+  {
+    "name": "perpetual bond",
+    "trans": [
+      "永续债券"
+    ],
+    "usphone": "pərˈpɛtʃuəl bɑːnd",
+    "ukphone": "pəˈpɛtʃuəl bɒnd"
+  },
+  {
+    "name": "coupon rate",
+    "trans": [
+      "票面利率"
+    ],
+    "usphone": "ˈkuːpɑːn reɪt",
+    "ukphone": "ˈkuːpɒn reɪt"
+  },
+  {
+    "name": "face value",
+    "trans": [
+      "票面价值",
+      "面值"
+    ],
+    "usphone": "ˌfeɪs ˈvæljuː",
+    "ukphone": "ˌfeɪs ˈvæljuː"
+  },
+  {
+    "name": "maturity",
+    "trans": [
+      "到期日",
+      "期限"
+    ],
+    "usphone": "məˈtʃʊrəti",
+    "ukphone": "məˈtʃʊərəti"
+  },
+  {
+    "name": "yield curve",
+    "trans": [
+      "收益率曲线"
+    ],
+    "usphone": "jiːld kɜːrv",
+    "ukphone": "jiːld kɜːv"
+  },
+  {
+    "name": "yield to maturity",
+    "trans": [
+      "到期收益率"
+    ],
+    "usphone": "ˌjiːld tə məˈtʃʊrəti",
+    "ukphone": "ˌjiːld tə məˈtʃʊərəti"
+  },
+  {
+    "name": "current yield",
+    "trans": [
+      "当期收益率"
+    ],
+    "usphone": "ˌkɜːrənt ˈjiːld",
+    "ukphone": "ˌkʌrənt ˈjiːld"
+  },
+  {
+    "name": "inverted yield curve",
+    "trans": [
+      "倒挂收益率曲线"
+    ],
+    "usphone": "ɪnˈvɜːrtɪd jiːld kɜːrv",
+    "ukphone": "ɪnˈvɜːtɪd jiːld kɜːv"
+  },
+  {
+    "name": "duration",
+    "trans": [
+      "久期"
+    ],
+    "usphone": "dʊˈreɪʃən",
+    "ukphone": "djuˈreɪʃən"
+  },
+  {
+    "name": "convexity",
+    "trans": [
+      "凸性"
+    ],
+    "usphone": "kənˈvɛksəti",
+    "ukphone": "kɒnˈvɛksəti"
+  },
+  {
+    "name": "credit spread",
+    "trans": [
+      "信用利差"
+    ],
+    "usphone": "ˈkrɛdɪt sprɛd",
+    "ukphone": "ˈkrɛdɪt sprɛd"
+  },
+  {
+    "name": "basis point",
+    "trans": [
+      "基点"
+    ],
+    "usphone": "ˈbeɪsɪs pɔɪnt",
+    "ukphone": "ˈbeɪsɪs pɔɪnt"
+  },
+  {
+    "name": "default risk",
+    "trans": [
+      "违约风险"
+    ],
+    "usphone": "dɪˈfɔːlt rɪsk",
+    "ukphone": "dɪˈfɔːlt rɪsk"
+  },
+  {
+    "name": "interest rate risk",
+    "trans": [
+      "利率风险"
+    ],
+    "usphone": "ˈɪntrəst reɪt rɪsk",
+    "ukphone": "ˈɪntrəst reɪt rɪsk"
+  },
+  {
+    "name": "bond issuer",
+    "trans": [
+      "债券发行人"
+    ],
+    "usphone": "bɑːnd ˈɪʃuər",
+    "ukphone": "bɒnd ˈɪʃuːə"
+  },
+  {
+    "name": "bondholder",
+    "trans": [
+      "债券持有人"
+    ],
+    "usphone": "ˈbɑːndˌhoʊldər",
+    "ukphone": "ˈbɒndˌhəʊldə"
+  },
+  {
+    "name": "underwriter",
+    "trans": [
+      "承销商"
+    ],
+    "usphone": "ˈʌndərˌraɪtər",
+    "ukphone": "ˈʌndəˌraɪtə"
+  },
+  {
+    "name": "primary market",
+    "trans": [
+      "一级市场",
+      "发行市场"
+    ],
+    "usphone": "ˈpraɪmeri ˈmɑːrkɪt",
+    "ukphone": "ˈpraɪməri ˈmɑːkɪt"
+  },
+  {
+    "name": "accrued interest",
+    "trans": [
+      "应计利息"
+    ],
+    "usphone": "əˈkruːd ˈɪntrəst",
+    "ukphone": "əˈkruːd ˈɪntrəst"
+  },
+  {
+    "name": "clean price",
+    "trans": [
+      "净价"
+    ],
+    "usphone": "kliːn praɪs",
+    "ukphone": "kliːn praɪs"
+  },
+  {
+    "name": "dirty price",
+    "trans": [
+      "全价"
+    ],
+    "usphone": "ˈdɜːrti praɪs",
+    "ukphone": "ˈdɜːti praɪs"
+  },
+  {
+    "name": "par value",
+    "trans": [
+      "票面平价"
+    ],
+    "usphone": "ˌpɑːr ˈvæljuː",
+    "ukphone": "ˌpɑː ˈvæljuː"
+  },
+  {
+    "name": "discount bond",
+    "trans": [
+      "折价债券"
+    ],
+    "usphone": "ˈdɪskaʊnt bɑːnd",
+    "ukphone": "ˈdɪskaʊnt bɒnd"
+  },
+  {
+    "name": "sinking fund",
+    "trans": [
+      "偿债基金"
+    ],
+    "usphone": "ˈsɪŋkɪŋ fʌnd",
+    "ukphone": "ˈsɪŋkɪŋ fʌnd"
+  },
+  {
+    "name": "bond covenant",
+    "trans": [
+      "债券契约条款"
+    ],
+    "usphone": "bɑːnd ˈkʌvənənt",
+    "ukphone": "bɒnd ˈkʌvənənt"
+  },
+  {
+    "name": "repurchase agreement",
+    "trans": [
+      "回购协议"
+    ],
+    "usphone": "riːˈpɜːrtʃəs əˈɡriːmənt",
+    "ukphone": "riːˈpɜːtʃəs əˈɡriːmənt"
+  },
+  {
+    "name": "derivative",
+    "trans": [
+      "衍生品",
+      "衍生工具"
+    ],
+    "usphone": "dɪˈrɪvətɪv",
+    "ukphone": "dɪˈrɪvətɪv"
+  },
+  {
+    "name": "underlying asset",
+    "trans": [
+      "标的资产"
+    ],
+    "usphone": "ˌʌndərˈlaɪɪŋ ˈæsɛt",
+    "ukphone": "ˌʌndəˈlaɪɪŋ ˈæsɛt"
+  },
+  {
+    "name": "call option",
+    "trans": [
+      "看涨期权",
+      "认购期权"
+    ],
+    "usphone": "ˈkɔːl ˌɑːpʃən",
+    "ukphone": "ˈkɔːl ˌɒpʃən"
+  },
+  {
+    "name": "put option",
+    "trans": [
+      "看跌期权",
+      "认沽期权"
+    ],
+    "usphone": "ˈpʊt ˌɑːpʃən",
+    "ukphone": "ˈpʊt ˌɒpʃən"
+  },
+  {
+    "name": "strike price",
+    "trans": [
+      "行权价",
+      "执行价格"
+    ],
+    "usphone": "ˈstraɪk praɪs",
+    "ukphone": "ˈstraɪk praɪs"
+  },
+  {
+    "name": "option premium",
+    "trans": [
+      "期权费",
+      "权利金"
+    ],
+    "usphone": "ˈɑːpʃən ˌpriːmiəm",
+    "ukphone": "ˈɒpʃən ˌpriːmiəm"
+  },
+  {
+    "name": "expiration date",
+    "trans": [
+      "到期日"
+    ],
+    "usphone": "ˌɛkspəˈreɪʃən deɪt",
+    "ukphone": "ˌɛkspɪˈreɪʃən deɪt"
+  },
+  {
+    "name": "futures contract",
+    "trans": [
+      "期货合约"
+    ],
+    "usphone": "ˈfjuːtʃərz ˌkɑːntrækt",
+    "ukphone": "ˈfjuːtʃəz ˌkɒntrækt"
+  },
+  {
+    "name": "forward contract",
+    "trans": [
+      "远期合约"
+    ],
+    "usphone": "ˈfɔːrwərd ˌkɑːntrækt",
+    "ukphone": "ˈfɔːwəd ˌkɒntrækt"
+  },
+  {
+    "name": "swap",
+    "trans": [
+      "互换",
+      "掉期"
+    ],
+    "usphone": "swɑːp",
+    "ukphone": "swɒp"
+  },
+  {
+    "name": "interest rate swap",
+    "trans": [
+      "利率互换"
+    ],
+    "usphone": "ˈɪntrəst reɪt swɑːp",
+    "ukphone": "ˈɪntrəst reɪt swɒp"
+  },
+  {
+    "name": "currency swap",
+    "trans": [
+      "货币互换"
+    ],
+    "usphone": "ˈkɜːrənsi swɑːp",
+    "ukphone": "ˈkʌrənsi swɒp"
+  },
+  {
+    "name": "credit default swap",
+    "trans": [
+      "信用违约互换"
+    ],
+    "usphone": "ˈkrɛdɪt dɪˈfɔːlt swɑːp",
+    "ukphone": "ˈkrɛdɪt dɪˈfɔːlt swɒp"
+  },
+  {
+    "name": "hedge ratio",
+    "trans": [
+      "对冲比率"
+    ],
+    "usphone": "ˈhɛdʒ ˌreɪʃioʊ",
+    "ukphone": "ˈhɛdʒ ˌreɪʃiəʊ"
+  },
+  {
+    "name": "hedge accounting",
+    "trans": [
+      "套期会计"
+    ],
+    "usphone": "ˈhɛdʒ əˌkaʊntɪŋ",
+    "ukphone": "ˈhɛdʒ əˌkaʊntɪŋ"
+  },
+  {
+    "name": "implied volatility",
+    "trans": [
+      "隐含波动率"
+    ],
+    "usphone": "ɪmˈplaɪd ˌvɑːləˈtɪləti",
+    "ukphone": "ɪmˈplaɪd ˌvɒləˈtɪləti"
+  },
+  {
+    "name": "historical volatility",
+    "trans": [
+      "历史波动率"
+    ],
+    "usphone": "hɪˈstɔːrɪkəl ˌvɑːləˈtɪləti",
+    "ukphone": "hɪˈstɒrɪkəl ˌvɒləˈtɪləti"
+  },
+  {
+    "name": "initial margin",
+    "trans": [
+      "初始保证金"
+    ],
+    "usphone": "ɪˈnɪʃəl ˈmɑːrdʒən",
+    "ukphone": "ɪˈnɪʃəl ˈmɑːdʒɪn"
+  },
+  {
+    "name": "maintenance margin",
+    "trans": [
+      "维持保证金"
+    ],
+    "usphone": "ˈmeɪntənəns ˌmɑːrdʒən",
+    "ukphone": "ˈmeɪntənəns ˌmɑːdʒɪn"
+  },
+  {
+    "name": "mark-to-market",
+    "trans": [
+      "按市值计价",
+      "盯市"
+    ],
+    "usphone": "ˌmɑːrk tə ˈmɑːrkɪt",
+    "ukphone": "ˌmɑːk tə ˈmɑːkɪt"
+  },
+  {
+    "name": "short position",
+    "trans": [
+      "空头头寸"
+    ],
+    "usphone": "ˈʃɔːrt pəˌzɪʃən",
+    "ukphone": "ˈʃɔːt pəˌzɪʃən"
+  },
+  {
+    "name": "in the money",
+    "trans": [
+      "实值",
+      "价内"
+    ],
+    "usphone": "ˌɪn ðə ˈmʌni",
+    "ukphone": "ˌɪn ðə ˈmʌni"
+  },
+  {
+    "name": "out of the money",
+    "trans": [
+      "虚值",
+      "价外"
+    ],
+    "usphone": "ˌaʊt əv ðə ˈmʌni",
+    "ukphone": "ˌaʊt əv ðə ˈmʌni"
+  },
+  {
+    "name": "at the money",
+    "trans": [
+      "平值",
+      "平价"
+    ],
+    "usphone": "ˌæt ðə ˈmʌni",
+    "ukphone": "ˌæt ðə ˈmʌni"
+  },
+  {
+    "name": "time value",
+    "trans": [
+      "时间价值"
+    ],
+    "usphone": "ˈtaɪm ˌvæljuː",
+    "ukphone": "ˈtaɪm ˌvæljuː"
+  },
+  {
+    "name": "time decay",
+    "trans": [
+      "时间价值损耗"
+    ],
+    "usphone": "ˈtaɪm dɪˌkeɪ",
+    "ukphone": "ˈtaɪm dɪˌkeɪ"
+  },
+  {
+    "name": "delta",
+    "trans": [
+      "德尔塔值",
+      "价格敏感度"
+    ],
+    "usphone": "ˈdɛltə",
+    "ukphone": "ˈdɛltə"
+  },
+  {
+    "name": "gamma",
+    "trans": [
+      "伽马值"
+    ],
+    "usphone": "ˈɡæmə",
+    "ukphone": "ˈɡæmə"
+  },
+  {
+    "name": "vega",
+    "trans": [
+      "维加值",
+      "波动率敏感度"
+    ],
+    "usphone": "ˈveɪɡə",
+    "ukphone": "ˈveɪɡə"
+  },
+  {
+    "name": "theta",
+    "trans": [
+      "西塔值",
+      "时间敏感度"
+    ],
+    "usphone": "ˈθeɪtə",
+    "ukphone": "ˈθiːtə"
+  },
+  {
+    "name": "arbitrage",
+    "trans": [
+      "套利"
+    ],
+    "usphone": "ˈɑːrbəˌtrɑːʒ",
+    "ukphone": "ˈɑːbɪtrɑːʒ"
+  },
+  {
+    "name": "counterparty risk",
+    "trans": [
+      "交易对手风险"
+    ],
+    "usphone": "ˈkaʊntərˌpɑːrti rɪsk",
+    "ukphone": "ˈkaʊntəˌpɑːti rɪsk"
+  },
+  {
+    "name": "basis risk",
+    "trans": [
+      "基差风险"
+    ],
+    "usphone": "ˈbeɪsɪs rɪsk",
+    "ukphone": "ˈbeɪsɪs rɪsk"
+  },
+  {
+    "name": "notional amount",
+    "trans": [
+      "名义本金"
+    ],
+    "usphone": "ˈnoʊʃənəl əˈmaʊnt",
+    "ukphone": "ˈnəʊʃənəl əˈmaʊnt"
+  },
+  {
+    "name": "clearing house",
+    "trans": [
+      "清算所"
+    ],
+    "usphone": "ˈklɪrɪŋ haʊs",
+    "ukphone": "ˈklɪərɪŋ haʊs"
+  },
+  {
+    "name": "open interest",
+    "trans": [
+      "未平仓合约量"
+    ],
+    "usphone": "ˌoʊpən ˈɪntrəst",
+    "ukphone": "ˌəʊpən ˈɪntrəst"
+  },
+  {
+    "name": "inflation",
+    "trans": [
+      "通货膨胀"
+    ],
+    "usphone": "ɪnˈfleɪʃən",
+    "ukphone": "ɪnˈfleɪʃən"
+  },
+  {
+    "name": "deflation",
+    "trans": [
+      "通货紧缩"
+    ],
+    "usphone": "ˌdiːˈfleɪʃən",
+    "ukphone": "ˌdiːˈfleɪʃən"
+  },
+  {
+    "name": "disinflation",
+    "trans": [
+      "反通胀",
+      "通胀减缓"
+    ],
+    "usphone": "ˌdɪsɪnˈfleɪʃən",
+    "ukphone": "ˌdɪsɪnˈfleɪʃən"
+  },
+  {
+    "name": "hyperinflation",
+    "trans": [
+      "恶性通货膨胀"
+    ],
+    "usphone": "ˌhaɪpərɪnˈfleɪʃən",
+    "ukphone": "ˌhaɪpərɪnˈfleɪʃən"
+  },
+  {
+    "name": "stagflation",
+    "trans": [
+      "滞胀"
+    ],
+    "usphone": "ˌstæɡˈfleɪʃən",
+    "ukphone": "ˌstæɡˈfleɪʃən"
+  },
+  {
+    "name": "GDP",
+    "trans": [
+      "国内生产总值"
+    ],
+    "usphone": "ˌdʒiː diː ˈpiː",
+    "ukphone": "ˌdʒiː diː ˈpiː"
+  },
+  {
+    "name": "CPI",
+    "trans": [
+      "消费者价格指数"
+    ],
+    "usphone": "ˌsiː piː ˈaɪ",
+    "ukphone": "ˌsiː piː ˈaɪ"
+  },
+  {
+    "name": "PPI",
+    "trans": [
+      "生产者价格指数"
+    ],
+    "usphone": "ˌpiː piː ˈaɪ",
+    "ukphone": "ˌpiː piː ˈaɪ"
+  },
+  {
+    "name": "central bank",
+    "trans": [
+      "中央银行"
+    ],
+    "usphone": "ˌsɛntrəl ˈbæŋk",
+    "ukphone": "ˌsɛntrəl ˈbæŋk"
+  },
+  {
+    "name": "Federal Reserve",
+    "trans": [
+      "美联储"
+    ],
+    "usphone": "ˌfɛdərəl rɪˈzɜːrv",
+    "ukphone": "ˌfɛdərəl rɪˈzɜːv"
+  },
+  {
+    "name": "monetary policy",
+    "trans": [
+      "货币政策"
+    ],
+    "usphone": "ˈmɑːnəˌtɛri ˈpɑːləsi",
+    "ukphone": "ˈmʌnɪtəri ˈpɒləsi"
+  },
+  {
+    "name": "fiscal policy",
+    "trans": [
+      "财政政策"
+    ],
+    "usphone": "ˌfɪskəl ˈpɑːləsi",
+    "ukphone": "ˌfɪskəl ˈpɒləsi"
+  },
+  {
+    "name": "interest rate",
+    "trans": [
+      "利率"
+    ],
+    "usphone": "ˈɪntrəst reɪt",
+    "ukphone": "ˈɪntrəst reɪt"
+  },
+  {
+    "name": "benchmark rate",
+    "trans": [
+      "基准利率"
+    ],
+    "usphone": "ˈbɛntʃmɑːrk reɪt",
+    "ukphone": "ˈbɛntʃmɑːk reɪt"
+  },
+  {
+    "name": "real interest rate",
+    "trans": [
+      "实际利率"
+    ],
+    "usphone": "ˌriːəl ˈɪntrəst reɪt",
+    "ukphone": "ˌrɪəl ˈɪntrəst reɪt"
+  },
+  {
+    "name": "rate hike",
+    "trans": [
+      "加息"
+    ],
+    "usphone": "ˈreɪt haɪk",
+    "ukphone": "ˈreɪt haɪk"
+  },
+  {
+    "name": "rate cut",
+    "trans": [
+      "降息"
+    ],
+    "usphone": "ˈreɪt kʌt",
+    "ukphone": "ˈreɪt kʌt"
+  },
+  {
+    "name": "quantitative easing",
+    "trans": [
+      "量化宽松"
+    ],
+    "usphone": "ˈkwɑːntəˌteɪtɪv ˈiːzɪŋ",
+    "ukphone": "ˈkwɒntɪtətɪv ˈiːzɪŋ"
+  },
+  {
+    "name": "quantitative tightening",
+    "trans": [
+      "量化紧缩"
+    ],
+    "usphone": "ˈkwɑːntəˌteɪtɪv ˈtaɪtənɪŋ",
+    "ukphone": "ˈkwɒntɪtətɪv ˈtaɪtənɪŋ"
+  },
+  {
+    "name": "open market operations",
+    "trans": [
+      "公开市场操作"
+    ],
+    "usphone": "ˌoʊpən ˈmɑːrkɪt ˌɑːpəˈreɪʃənz",
+    "ukphone": "ˌəʊpən ˈmɑːkɪt ˌɒpəˈreɪʃənz"
+  },
+  {
+    "name": "reserve requirement",
+    "trans": [
+      "存款准备金要求"
+    ],
+    "usphone": "rɪˈzɜːrv rɪˈkwaɪərmənt",
+    "ukphone": "rɪˈzɜːv rɪˈkwaɪəmənt"
+  },
+  {
+    "name": "money supply",
+    "trans": [
+      "货币供应量"
+    ],
+    "usphone": "ˈmʌni səˌplaɪ",
+    "ukphone": "ˈmʌni səˌplaɪ"
+  },
+  {
+    "name": "forward guidance",
+    "trans": [
+      "前瞻性指引"
+    ],
+    "usphone": "ˌfɔːrwərd ˈɡaɪdəns",
+    "ukphone": "ˌfɔːwəd ˈɡaɪdəns"
+  },
+  {
+    "name": "recession",
+    "trans": [
+      "经济衰退"
+    ],
+    "usphone": "rɪˈsɛʃən",
+    "ukphone": "rɪˈsɛʃən"
+  },
+  {
+    "name": "economic recovery",
+    "trans": [
+      "经济复苏"
+    ],
+    "usphone": "ˌɛkəˈnɑːmɪk rɪˈkʌvəri",
+    "ukphone": "ˌiːkəˈnɒmɪk rɪˈkʌvəri"
+  },
+  {
+    "name": "business cycle",
+    "trans": [
+      "经济周期",
+      "商业周期"
+    ],
+    "usphone": "ˈbɪznəs ˌsaɪkəl",
+    "ukphone": "ˈbɪznəs ˌsaɪkəl"
+  },
+  {
+    "name": "soft landing",
+    "trans": [
+      "软着陆"
+    ],
+    "usphone": "ˌsɔːft ˈlændɪŋ",
+    "ukphone": "ˌsɒft ˈlændɪŋ"
+  },
+  {
+    "name": "unemployment rate",
+    "trans": [
+      "失业率"
+    ],
+    "usphone": "ˌʌnɪmˈplɔɪmənt reɪt",
+    "ukphone": "ˌʌnɪmˈplɔɪmənt reɪt"
+  },
+  {
+    "name": "aggregate demand",
+    "trans": [
+      "总需求"
+    ],
+    "usphone": "ˌæɡrɪɡət dɪˈmænd",
+    "ukphone": "ˌæɡrɪɡət dɪˈmɑːnd"
+  },
+  {
+    "name": "aggregate supply",
+    "trans": [
+      "总供给"
+    ],
+    "usphone": "ˌæɡrɪɡət səˈplaɪ",
+    "ukphone": "ˌæɡrɪɡət səˈplaɪ"
+  },
+  {
+    "name": "budget deficit",
+    "trans": [
+      "预算赤字"
+    ],
+    "usphone": "ˈbʌdʒɪt ˌdɛfəsɪt",
+    "ukphone": "ˈbʌdʒɪt ˌdɛfɪsɪt"
+  },
+  {
+    "name": "national debt",
+    "trans": [
+      "国债",
+      "国家债务"
+    ],
+    "usphone": "ˌnæʃənəl ˈdɛt",
+    "ukphone": "ˌnæʃənəl ˈdɛt"
+  },
+  {
+    "name": "trade surplus",
+    "trans": [
+      "贸易顺差"
+    ],
+    "usphone": "ˈtreɪd ˌsɜːrpləs",
+    "ukphone": "ˈtreɪd ˌsɜːpləs"
+  },
+  {
+    "name": "balance of payments",
+    "trans": [
+      "国际收支"
+    ],
+    "usphone": "ˌbæləns əv ˈpeɪmənts",
+    "ukphone": "ˌbæləns əv ˈpeɪmənts"
+  },
+  {
+    "name": "exchange rate",
+    "trans": [
+      "汇率"
+    ],
+    "usphone": "ɪksˈtʃeɪndʒ reɪt",
+    "ukphone": "ɪksˈtʃeɪndʒ reɪt"
+  },
+  {
+    "name": "currency depreciation",
+    "trans": [
+      "货币贬值"
+    ],
+    "usphone": "ˈkɜːrənsi dɪˌpriːʃiˈeɪʃən",
+    "ukphone": "ˈkʌrənsi dɪˌpriːʃiˈeɪʃən"
+  },
+  {
+    "name": "stimulus package",
+    "trans": [
+      "经济刺激方案"
+    ],
+    "usphone": "ˈstɪmjələs ˌpækɪdʒ",
+    "ukphone": "ˈstɪmjʊləs ˌpækɪdʒ"
+  },
+  {
+    "name": "currency peg",
+    "trans": [
+      "货币挂钩",
+      "钉住汇率"
+    ],
+    "usphone": "ˈkɜːrənsi pɛɡ",
+    "ukphone": "ˈkʌrənsi pɛɡ"
+  },
+  {
+    "name": "trade deficit",
+    "trans": [
+      "贸易逆差"
+    ],
+    "usphone": "treɪd ˈdɛfəsɪt",
+    "ukphone": "treɪd ˈdɛfɪsɪt"
+  },
+  {
+    "name": "current account",
+    "trans": [
+      "经常账户"
+    ],
+    "usphone": "ˈkɜːrənt əˈkaʊnt",
+    "ukphone": "ˈkʌrənt əˈkaʊnt"
+  },
+  {
+    "name": "capital account",
+    "trans": [
+      "资本账户"
+    ],
+    "usphone": "ˈkæpətəl əˈkaʊnt",
+    "ukphone": "ˈkæpɪtəl əˈkaʊnt"
+  },
+  {
+    "name": "tariff",
+    "trans": [
+      "关税"
+    ],
+    "usphone": "ˈtærɪf",
+    "ukphone": "ˈtærɪf"
+  },
+  {
+    "name": "import quota",
+    "trans": [
+      "进口配额"
+    ],
+    "usphone": "ˈɪmpɔːrt ˈkwoʊtə",
+    "ukphone": "ˈɪmpɔːt ˈkwəʊtə"
+  },
+  {
+    "name": "customs duty",
+    "trans": [
+      "关税",
+      "进口税"
+    ],
+    "usphone": "ˈkʌstəmz ˈduːti",
+    "ukphone": "ˈkʌstəmz ˈdjuːti"
+  },
+  {
+    "name": "customs clearance",
+    "trans": [
+      "清关"
+    ],
+    "usphone": "ˈkʌstəmz ˈklɪrəns",
+    "ukphone": "ˈkʌstəmz ˈklɪərəns"
+  },
+  {
+    "name": "purchasing power",
+    "trans": [
+      "购买力"
+    ],
+    "usphone": "ˈpɜːrtʃəsɪŋ ˈpaʊər",
+    "ukphone": "ˈpɜːtʃəsɪŋ ˈpaʊə"
+  },
+  {
+    "name": "remittance",
+    "trans": [
+      "汇款"
+    ],
+    "usphone": "rɪˈmɪtəns",
+    "ukphone": "rɪˈmɪtəns"
+  },
+  {
+    "name": "foreign reserves",
+    "trans": [
+      "外汇储备"
+    ],
+    "usphone": "ˈfɔːrən rɪˈzɜːrvz",
+    "ukphone": "ˈfɒrən rɪˈzɜːvz"
+  },
+  {
+    "name": "hard currency",
+    "trans": [
+      "硬通货"
+    ],
+    "usphone": "hɑːrd ˈkɜːrənsi",
+    "ukphone": "hɑːd ˈkʌrənsi"
+  },
+  {
+    "name": "reserve currency",
+    "trans": [
+      "储备货币"
+    ],
+    "usphone": "rɪˈzɜːrv ˈkɜːrənsi",
+    "ukphone": "rɪˈzɜːv ˈkʌrənsi"
+  },
+  {
+    "name": "devaluation",
+    "trans": [
+      "货币贬值",
+      "法定贬值"
+    ],
+    "usphone": "ˌdiːvæljuˈeɪʃən",
+    "ukphone": "ˌdiːvæljuˈeɪʃən"
+  },
+  {
+    "name": "revaluation",
+    "trans": [
+      "货币升值",
+      "重新估值"
+    ],
+    "usphone": "ˌriːvæljuˈeɪʃən",
+    "ukphone": "ˌriːvæljuˈeɪʃən"
+  },
+  {
+    "name": "appreciation",
+    "trans": [
+      "升值"
+    ],
+    "usphone": "əˌpriːʃiˈeɪʃən",
+    "ukphone": "əˌpriːʃiˈeɪʃən"
+  },
+  {
+    "name": "spot rate",
+    "trans": [
+      "即期汇率"
+    ],
+    "usphone": "spɑːt reɪt",
+    "ukphone": "spɒt reɪt"
+  },
+  {
+    "name": "carry trade",
+    "trans": [
+      "套息交易"
+    ],
+    "usphone": "ˈkæri treɪd",
+    "ukphone": "ˈkæri treɪd"
+  },
+  {
+    "name": "floating rate",
+    "trans": [
+      "浮动汇率",
+      "浮动利率"
+    ],
+    "usphone": "ˈfloʊtɪŋ reɪt",
+    "ukphone": "ˈfləʊtɪŋ reɪt"
+  },
+  {
+    "name": "capital controls",
+    "trans": [
+      "资本管制"
+    ],
+    "usphone": "ˈkæpətəl kənˈtroʊlz",
+    "ukphone": "ˈkæpɪtəl kənˈtrəʊlz"
+  },
+  {
+    "name": "letter of credit",
+    "trans": [
+      "信用证"
+    ],
+    "usphone": "ˈlɛtər əv ˈkrɛdɪt",
+    "ukphone": "ˈlɛtər əv ˈkrɛdɪt"
+  },
+  {
+    "name": "bill of lading",
+    "trans": [
+      "提单"
+    ],
+    "usphone": "bɪl əv ˈleɪdɪŋ",
+    "ukphone": "bɪl əv ˈleɪdɪŋ"
+  },
+  {
+    "name": "wire transfer",
+    "trans": [
+      "电汇"
+    ],
+    "usphone": "ˈwaɪər ˈtrænsfɜːr",
+    "ukphone": "ˈwaɪə ˈtrænsfɜː"
+  },
+  {
+    "name": "free trade agreement",
+    "trans": [
+      "自由贸易协定"
+    ],
+    "usphone": "friː treɪd əˈɡriːmənt",
+    "ukphone": "friː treɪd əˈɡriːmənt"
+  },
+  {
+    "name": "protectionism",
+    "trans": [
+      "贸易保护主义"
+    ],
+    "usphone": "prəˈtɛkʃəˌnɪzəm",
+    "ukphone": "prəˈtɛkʃəˌnɪzəm"
+  },
+  {
+    "name": "trade barrier",
+    "trans": [
+      "贸易壁垒"
+    ],
+    "usphone": "treɪd ˈbæriər",
+    "ukphone": "treɪd ˈbæriə"
+  },
+  {
+    "name": "embargo",
+    "trans": [
+      "禁运"
+    ],
+    "usphone": "ɪmˈbɑːrɡoʊ",
+    "ukphone": "ɪmˈbɑːɡəʊ"
+  },
+  {
+    "name": "anti-dumping duty",
+    "trans": [
+      "反倾销税"
+    ],
+    "usphone": "ˌæntiˈdʌmpɪŋ ˈduːti",
+    "ukphone": "ˌæntiˈdʌmpɪŋ ˈdjuːti"
+  },
+  {
+    "name": "terms of trade",
+    "trans": [
+      "贸易条件"
+    ],
+    "usphone": "tɜːrmz əv treɪd",
+    "ukphone": "tɜːmz əv treɪd"
+  },
+  {
+    "name": "comparative advantage",
+    "trans": [
+      "比较优势"
+    ],
+    "usphone": "kəmˈpærətɪv ədˈvæntɪdʒ",
+    "ukphone": "kəmˈpærətɪv ədˈvɑːntɪdʒ"
+  },
+  {
+    "name": "offshore market",
+    "trans": [
+      "离岸市场"
+    ],
+    "usphone": "ˌɔːfˈʃɔːr ˈmɑːrkɪt",
+    "ukphone": "ˌɒfˈʃɔː ˈmɑːkɪt"
+  },
+  {
+    "name": "cross-border payment",
+    "trans": [
+      "跨境支付"
+    ],
+    "usphone": "ˌkrɔːs ˈbɔːrdər ˈpeɪmənt",
+    "ukphone": "ˌkrɒs ˈbɔːdə ˈpeɪmənt"
+  },
+  {
+    "name": "seed round",
+    "trans": [
+      "种子轮融资"
+    ],
+    "usphone": "ˈsiːd raʊnd",
+    "ukphone": "ˈsiːd raʊnd"
+  },
+  {
+    "name": "angel investor",
+    "trans": [
+      "天使投资人"
+    ],
+    "usphone": "ˈeɪndʒəl ɪnˈvɛstər",
+    "ukphone": "ˈeɪndʒəl ɪnˈvɛstə"
+  },
+  {
+    "name": "venture capital",
+    "trans": [
+      "风险投资",
+      "创业投资"
+    ],
+    "usphone": "ˈvɛntʃər ˈkæpɪtəl",
+    "ukphone": "ˈvɛntʃə ˈkæpɪtəl"
+  },
+  {
+    "name": "private equity",
+    "trans": [
+      "私募股权"
+    ],
+    "usphone": "ˈpraɪvət ˈɛkwəti",
+    "ukphone": "ˈpraɪvət ˈɛkwəti"
+  },
+  {
+    "name": "term sheet",
+    "trans": [
+      "投资条款清单"
+    ],
+    "usphone": "ˈtɜːrm ʃiːt",
+    "ukphone": "ˈtɜːm ʃiːt"
+  },
+  {
+    "name": "cap table",
+    "trans": [
+      "股权结构表"
+    ],
+    "usphone": "ˈkæp ˌteɪbəl",
+    "ukphone": "ˈkæp ˌteɪbəl"
+  },
+  {
+    "name": "liquidation preference",
+    "trans": [
+      "优先清算权"
+    ],
+    "usphone": "ˌlɪkwɪˈdeɪʃən ˈprɛfərəns",
+    "ukphone": "ˌlɪkwɪˈdeɪʃən ˈprɛfərəns"
+  },
+  {
+    "name": "carried interest",
+    "trans": [
+      "附带权益",
+      "业绩分成"
+    ],
+    "usphone": "ˈkærid ˈɪntrəst",
+    "ukphone": "ˈkærid ˈɪntrəst"
+  },
+  {
+    "name": "dry powder",
+    "trans": [
+      "待投资金"
+    ],
+    "usphone": "ˈdraɪ ˈpaʊdər",
+    "ukphone": "ˈdraɪ ˈpaʊdə"
+  },
+  {
+    "name": "unicorn",
+    "trans": [
+      "独角兽企业"
+    ],
+    "usphone": "ˈjuːnɪkɔːrn",
+    "ukphone": "ˈjuːnɪkɔːn"
+  },
+  {
+    "name": "exit strategy",
+    "trans": [
+      "退出策略"
+    ],
+    "usphone": "ˈɛɡzɪt ˈstrætədʒi",
+    "ukphone": "ˈɛksɪt ˈstrætədʒi"
+  },
+  {
+    "name": "limited partner",
+    "trans": [
+      "有限合伙人"
+    ],
+    "usphone": "ˈlɪmɪtɪd ˈpɑːrtnər",
+    "ukphone": "ˈlɪmɪtɪd ˈpɑːtnə"
+  },
+  {
+    "name": "general partner",
+    "trans": [
+      "普通合伙人"
+    ],
+    "usphone": "ˈdʒɛnərəl ˈpɑːrtnər",
+    "ukphone": "ˈdʒɛnərəl ˈpɑːtnə"
+  },
+  {
+    "name": "management fee",
+    "trans": [
+      "管理费"
+    ],
+    "usphone": "ˈmænɪdʒmənt fiː",
+    "ukphone": "ˈmænɪdʒmənt fiː"
+  },
+  {
+    "name": "capital call",
+    "trans": [
+      "出资缴款通知"
+    ],
+    "usphone": "ˈkæpɪtəl kɔːl",
+    "ukphone": "ˈkæpɪtəl kɔːl"
+  },
+  {
+    "name": "due diligence",
+    "trans": [
+      "尽职调查"
+    ],
+    "usphone": "ˌduː ˈdɪlɪdʒəns",
+    "ukphone": "ˌdjuː ˈdɪlɪdʒəns"
+  },
+  {
+    "name": "pre-money valuation",
+    "trans": [
+      "投前估值"
+    ],
+    "usphone": "ˌpriː ˈmʌni ˌvæljuˈeɪʃən",
+    "ukphone": "ˌpriː ˈmʌni ˌvæljuˈeɪʃən"
+  },
+  {
+    "name": "post-money valuation",
+    "trans": [
+      "投后估值"
+    ],
+    "usphone": "ˌpoʊst ˈmʌni ˌvæljuˈeɪʃən",
+    "ukphone": "ˌpəʊst ˈmʌni ˌvæljuˈeɪʃən"
+  },
+  {
+    "name": "anti-dilution",
+    "trans": [
+      "反稀释"
+    ],
+    "usphone": "ˌænti daɪˈluːʃən",
+    "ukphone": "ˌænti daɪˈluːʃən"
+  },
+  {
+    "name": "convertible note",
+    "trans": [
+      "可转换票据"
+    ],
+    "usphone": "kənˈvɜːrtəbəl noʊt",
+    "ukphone": "kənˈvɜːtəbəl nəʊt"
+  },
+  {
+    "name": "vesting schedule",
+    "trans": [
+      "股权归属时间表"
+    ],
+    "usphone": "ˈvɛstɪŋ ˈskɛdʒuːl",
+    "ukphone": "ˈvɛstɪŋ ˈʃɛdjuːl"
+  },
+  {
+    "name": "vesting cliff",
+    "trans": [
+      "归属悬崖期"
+    ],
+    "usphone": "ˈvɛstɪŋ klɪf",
+    "ukphone": "ˈvɛstɪŋ klɪf"
+  },
+  {
+    "name": "option pool",
+    "trans": [
+      "期权池"
+    ],
+    "usphone": "ˈɑːpʃən puːl",
+    "ukphone": "ˈɒpʃən puːl"
+  },
+  {
+    "name": "lead investor",
+    "trans": [
+      "领投方"
+    ],
+    "usphone": "ˈliːd ɪnˈvɛstər",
+    "ukphone": "ˈliːd ɪnˈvɛstə"
+  },
+  {
+    "name": "bridge financing",
+    "trans": [
+      "过桥融资"
+    ],
+    "usphone": "ˈbrɪdʒ ˈfaɪnænsɪŋ",
+    "ukphone": "ˈbrɪdʒ ˈfaɪnænsɪŋ"
+  },
+  {
+    "name": "down round",
+    "trans": [
+      "降价融资轮"
+    ],
+    "usphone": "ˈdaʊn raʊnd",
+    "ukphone": "ˈdaʊn raʊnd"
+  },
+  {
+    "name": "burn rate",
+    "trans": [
+      "烧钱速度"
+    ],
+    "usphone": "ˈbɜːrn reɪt",
+    "ukphone": "ˈbɜːn reɪt"
+  },
+  {
+    "name": "cash runway",
+    "trans": [
+      "现金可支撑期"
+    ],
+    "usphone": "ˈkæʃ ˈrʌnweɪ",
+    "ukphone": "ˈkæʃ ˈrʌnweɪ"
+  },
+  {
+    "name": "management buyout",
+    "trans": [
+      "管理层收购"
+    ],
+    "usphone": "ˈmænɪdʒmənt ˈbaɪaʊt",
+    "ukphone": "ˈmænɪdʒmənt ˈbaɪaʊt"
+  },
+  {
+    "name": "portfolio company",
+    "trans": [
+      "被投企业"
+    ],
+    "usphone": "pɔːrtˈfoʊlioʊ ˈkʌmpəni",
+    "ukphone": "pɔːtˈfəʊliəʊ ˈkʌmpəni"
+  },
+  {
+    "name": "deal flow",
+    "trans": [
+      "项目来源",
+      "交易流量"
+    ],
+    "usphone": "ˈdiːl floʊ",
+    "ukphone": "ˈdiːl fləʊ"
+  },
+  {
+    "name": "secondary sale",
+    "trans": [
+      "老股转让"
+    ],
+    "usphone": "ˈsɛkənˌdɛri seɪl",
+    "ukphone": "ˈsɛkəndəri seɪl"
+  },
+  {
+    "name": "drag-along rights",
+    "trans": [
+      "领售权",
+      "强制随售权"
+    ],
+    "usphone": "ˈdræɡ əˌlɔːŋ raɪts",
+    "ukphone": "ˈdræɡ əˌlɒŋ raɪts"
+  },
+  {
+    "name": "tag-along rights",
+    "trans": [
+      "随售权",
+      "跟售权"
+    ],
+    "usphone": "ˈtæɡ əˌlɔːŋ raɪts",
+    "ukphone": "ˈtæɡ əˌlɒŋ raɪts"
+  },
+  {
+    "name": "merger",
+    "trans": [
+      "合并",
+      "兼并"
+    ],
+    "usphone": "ˈmɜːrdʒər",
+    "ukphone": "ˈmɜːdʒə"
+  },
+  {
+    "name": "acquisition",
+    "trans": [
+      "收购",
+      "并购"
+    ],
+    "usphone": "ˌækwɪˈzɪʃən",
+    "ukphone": "ˌækwɪˈzɪʃən"
+  },
+  {
+    "name": "underwriting",
+    "trans": [
+      "承销",
+      "包销"
+    ],
+    "usphone": "ˈʌndərˌraɪtɪŋ",
+    "ukphone": "ˈʌndəˌraɪtɪŋ"
+  },
+  {
+    "name": "prospectus",
+    "trans": [
+      "招股说明书"
+    ],
+    "usphone": "prəˈspɛktəs",
+    "ukphone": "prəˈspɛktəs"
+  },
+  {
+    "name": "roadshow",
+    "trans": [
+      "路演"
+    ],
+    "usphone": "ˈroʊdʃoʊ",
+    "ukphone": "ˈrəʊdʃəʊ"
+  },
+  {
+    "name": "hostile takeover",
+    "trans": [
+      "敌意收购"
+    ],
+    "usphone": "ˌhɑːstəl ˈteɪkoʊvər",
+    "ukphone": "ˌhɒstaɪl ˈteɪkəʊvə"
+  },
+  {
+    "name": "synergy",
+    "trans": [
+      "协同效应"
+    ],
+    "usphone": "ˈsɪnərdʒi",
+    "ukphone": "ˈsɪnədʒi"
+  },
+  {
+    "name": "investment bank",
+    "trans": [
+      "投资银行"
+    ],
+    "usphone": "ɪnˈvɛstmənt bæŋk",
+    "ukphone": "ɪnˈvɛstmənt bæŋk"
+  },
+  {
+    "name": "valuation",
+    "trans": [
+      "估值"
+    ],
+    "usphone": "ˌvæljuˈeɪʃən",
+    "ukphone": "ˌvæljuˈeɪʃən"
+  },
+  {
+    "name": "tender offer",
+    "trans": [
+      "要约收购"
+    ],
+    "usphone": "ˈtɛndər ˌɔːfər",
+    "ukphone": "ˈtɛndər ˌɒfə"
+  },
+  {
+    "name": "poison pill",
+    "trans": [
+      "毒丸计划"
+    ],
+    "usphone": "ˌpɔɪzən ˈpɪl",
+    "ukphone": "ˌpɔɪzən ˈpɪl"
+  },
+  {
+    "name": "white knight",
+    "trans": [
+      "白衣骑士",
+      "善意收购方"
+    ],
+    "usphone": "ˌwaɪt ˈnaɪt",
+    "ukphone": "ˌwaɪt ˈnaɪt"
+  },
+  {
+    "name": "letter of intent",
+    "trans": [
+      "意向书"
+    ],
+    "usphone": "ˌlɛtər əv ɪnˈtɛnt",
+    "ukphone": "ˌlɛtər əv ɪnˈtɛnt"
+  },
+  {
+    "name": "non-disclosure agreement",
+    "trans": [
+      "保密协议"
+    ],
+    "usphone": "ˌnɑːn dɪsˈkloʊʒər əˌɡriːmənt",
+    "ukphone": "ˌnɒn dɪsˈkləʊʒər əˌɡriːmənt"
+  },
+  {
+    "name": "divestiture",
+    "trans": [
+      "资产剥离"
+    ],
+    "usphone": "daɪˈvɛstɪtʃər",
+    "ukphone": "daɪˈvɛstɪtʃə"
+  },
+  {
+    "name": "spin-off",
+    "trans": [
+      "分拆上市",
+      "分拆"
+    ],
+    "usphone": "ˈspɪn ɔːf",
+    "ukphone": "ˈspɪn ɒf"
+  },
+  {
+    "name": "carve-out",
+    "trans": [
+      "股权切离",
+      "业务分割"
+    ],
+    "usphone": "ˈkɑːrv aʊt",
+    "ukphone": "ˈkɑːv aʊt"
+  },
+  {
+    "name": "joint venture",
+    "trans": [
+      "合资企业"
+    ],
+    "usphone": "ˌdʒɔɪnt ˈvɛntʃər",
+    "ukphone": "ˌdʒɔɪnt ˈvɛntʃə"
+  },
+  {
+    "name": "book building",
+    "trans": [
+      "簿记建档"
+    ],
+    "usphone": "ˈbʊk ˌbɪldɪŋ",
+    "ukphone": "ˈbʊk ˌbɪldɪŋ"
+  },
+  {
+    "name": "offer price",
+    "trans": [
+      "发行价",
+      "要约价"
+    ],
+    "usphone": "ˈɔːfər praɪs",
+    "ukphone": "ˈɒfə praɪs"
+  },
+  {
+    "name": "oversubscription",
+    "trans": [
+      "超额认购"
+    ],
+    "usphone": "ˌoʊvərsəbˈskrɪpʃən",
+    "ukphone": "ˌəʊvəsəbˈskrɪpʃən"
+  },
+  {
+    "name": "greenshoe option",
+    "trans": [
+      "绿鞋机制",
+      "超额配售选择权"
+    ],
+    "usphone": "ˈɡriːnʃuː ˌɑːpʃən",
+    "ukphone": "ˈɡriːnʃuː ˌɒpʃən"
+  },
+  {
+    "name": "lock-up period",
+    "trans": [
+      "锁定期",
+      "禁售期"
+    ],
+    "usphone": "ˈlɑːk ʌp ˌpɪriəd",
+    "ukphone": "ˈlɒk ʌp ˌpɪəriəd"
+  },
+  {
+    "name": "private placement",
+    "trans": [
+      "私募配售",
+      "定向增发"
+    ],
+    "usphone": "ˌpraɪvət ˈpleɪsmənt",
+    "ukphone": "ˌpraɪvət ˈpleɪsmənt"
+  },
+  {
+    "name": "direct listing",
+    "trans": [
+      "直接上市"
+    ],
+    "usphone": "dəˈrɛkt ˈlɪstɪŋ",
+    "ukphone": "daɪˈrɛkt ˈlɪstɪŋ"
+  },
+  {
+    "name": "pitch book",
+    "trans": [
+      "推介手册",
+      "融资演示材料"
+    ],
+    "usphone": "ˈpɪtʃ bʊk",
+    "ukphone": "ˈpɪtʃ bʊk"
+  },
+  {
+    "name": "fairness opinion",
+    "trans": [
+      "公平意见书"
+    ],
+    "usphone": "ˈfɛrnəs əˌpɪnjən",
+    "ukphone": "ˈfeənəs əˌpɪnjən"
+  },
+  {
+    "name": "earn-out",
+    "trans": [
+      "盈利支付条款",
+      "对赌付款"
+    ],
+    "usphone": "ˈɜːrn aʊt",
+    "ukphone": "ˈɜːn aʊt"
+  },
+  {
+    "name": "escrow account",
+    "trans": [
+      "托管账户",
+      "共管账户"
+    ],
+    "usphone": "ˈɛskroʊ əˌkaʊnt",
+    "ukphone": "ˈɛskrəʊ əˌkaʊnt"
+  },
+  {
+    "name": "share swap",
+    "trans": [
+      "换股"
+    ],
+    "usphone": "ˈʃɛr swɑːp",
+    "ukphone": "ˈʃeə swɒp"
+  },
+  {
+    "name": "post-merger integration",
+    "trans": [
+      "并购后整合"
+    ],
+    "usphone": "ˌpoʊst ˈmɜːrdʒər ˌɪntɪˈɡreɪʃən",
+    "ukphone": "ˌpəʊst ˈmɜːdʒər ˌɪntɪˈɡreɪʃən"
+  },
+  {
+    "name": "earnings call",
+    "trans": [
+      "财报电话会议"
+    ],
+    "usphone": "ˈɜːrnɪŋz kɔːl",
+    "ukphone": "ˈɜːnɪŋz kɔːl"
+  },
+  {
+    "name": "investor relations",
+    "trans": [
+      "投资者关系"
+    ],
+    "usphone": "ɪnˈvɛstər rɪˈleɪʃənz",
+    "ukphone": "ɪnˈvɛstə rɪˈleɪʃənz"
+  },
+  {
+    "name": "earnings guidance",
+    "trans": [
+      "业绩指引",
+      "盈利预期指引"
+    ],
+    "usphone": "ˈɜːrnɪŋz ˈɡaɪdəns",
+    "ukphone": "ˈɜːnɪŋz ˈɡaɪdəns"
+  },
+  {
+    "name": "consensus estimate",
+    "trans": [
+      "市场一致预期"
+    ],
+    "usphone": "kənˈsɛnsəs ˈɛstəmət",
+    "ukphone": "kənˈsɛnsəs ˈɛstɪmət"
+  },
+  {
+    "name": "beat expectations",
+    "trans": [
+      "超出预期"
+    ],
+    "usphone": "biːt ˌɛkspɛkˈteɪʃənz",
+    "ukphone": "biːt ˌɛkspɛkˈteɪʃənz"
+  },
+  {
+    "name": "miss estimates",
+    "trans": [
+      "未达预期"
+    ],
+    "usphone": "mɪs ˈɛstəməts",
+    "ukphone": "mɪs ˈɛstɪməts"
+  },
+  {
+    "name": "headwind",
+    "trans": [
+      "不利因素",
+      "逆风"
+    ],
+    "usphone": "ˈhɛdˌwɪnd",
+    "ukphone": "ˈhɛdwɪnd"
+  },
+  {
+    "name": "tailwind",
+    "trans": [
+      "有利因素",
+      "顺风"
+    ],
+    "usphone": "ˈteɪlˌwɪnd",
+    "ukphone": "ˈteɪlwɪnd"
+  },
+  {
+    "name": "year-over-year",
+    "trans": [
+      "同比"
+    ],
+    "usphone": "ˌjɪr oʊvər ˈjɪr",
+    "ukphone": "ˌjɪər əʊvə ˈjɪə"
+  },
+  {
+    "name": "quarter-over-quarter",
+    "trans": [
+      "环比",
+      "季度环比"
+    ],
+    "usphone": "ˌkwɔːrtər oʊvər ˈkwɔːrtər",
+    "ukphone": "ˌkwɔːtər əʊvə ˈkwɔːtə"
+  },
+  {
+    "name": "quarterly filing",
+    "trans": [
+      "季度申报文件"
+    ],
+    "usphone": "ˈkwɔːrtərli ˈfaɪlɪŋ",
+    "ukphone": "ˈkwɔːtəli ˈfaɪlɪŋ"
+  },
+  {
+    "name": "annual report",
+    "trans": [
+      "年度报告",
+      "年报"
+    ],
+    "usphone": "ˈænjuəl rɪˈpɔːrt",
+    "ukphone": "ˈænjuəl rɪˈpɔːt"
+  },
+  {
+    "name": "press release",
+    "trans": [
+      "新闻稿"
+    ],
+    "usphone": "ˈprɛs rɪˌliːs",
+    "ukphone": "ˈprɛs rɪˌliːs"
+  },
+  {
+    "name": "prepared remarks",
+    "trans": [
+      "事先准备的发言"
+    ],
+    "usphone": "prɪˈpɛrd rɪˈmɑːrks",
+    "ukphone": "prɪˈpɛəd rɪˈmɑːks"
+  },
+  {
+    "name": "forward-looking statement",
+    "trans": [
+      "前瞻性陈述"
+    ],
+    "usphone": "ˌfɔːrwərd ˈlʊkɪŋ ˈsteɪtmənt",
+    "ukphone": "ˌfɔːwəd ˈlʊkɪŋ ˈsteɪtmənt"
+  },
+  {
+    "name": "safe harbor",
+    "trans": [
+      "安全港条款"
+    ],
+    "usphone": "ˌseɪf ˈhɑːrbər",
+    "ukphone": "ˌseɪf ˈhɑːbə"
+  },
+  {
+    "name": "revenue growth",
+    "trans": [
+      "营收增长"
+    ],
+    "usphone": "ˈrɛvəˌnuː ɡroʊθ",
+    "ukphone": "ˈrɛvənjuː ɡrəʊθ"
+  },
+  {
+    "name": "organic growth",
+    "trans": [
+      "内生增长"
+    ],
+    "usphone": "ɔːrˈɡænɪk ɡroʊθ",
+    "ukphone": "ɔːˈɡænɪk ɡrəʊθ"
+  },
+  {
+    "name": "margin expansion",
+    "trans": [
+      "利润率扩张"
+    ],
+    "usphone": "ˈmɑːrdʒən ɪkˈspænʃən",
+    "ukphone": "ˈmɑːdʒɪn ɪkˈspænʃən"
+  },
+  {
+    "name": "margin compression",
+    "trans": [
+      "利润率收窄"
+    ],
+    "usphone": "ˈmɑːrdʒən kəmˈprɛʃən",
+    "ukphone": "ˈmɑːdʒɪn kəmˈprɛʃən"
+  },
+  {
+    "name": "run rate",
+    "trans": [
+      "年化运行率"
+    ],
+    "usphone": "ˈrʌn reɪt",
+    "ukphone": "ˈrʌn reɪt"
+  },
+  {
+    "name": "backlog",
+    "trans": [
+      "积压订单",
+      "未交付订单"
+    ],
+    "usphone": "ˈbækˌlɔːɡ",
+    "ukphone": "ˈbæklɒɡ"
+  },
+  {
+    "name": "outlook",
+    "trans": [
+      "业绩展望",
+      "前景"
+    ],
+    "usphone": "ˈaʊtˌlʊk",
+    "ukphone": "ˈaʊtlʊk"
+  },
+  {
+    "name": "raise guidance",
+    "trans": [
+      "上调业绩指引"
+    ],
+    "usphone": "reɪz ˈɡaɪdəns",
+    "ukphone": "reɪz ˈɡaɪdəns"
+  },
+  {
+    "name": "reaffirm guidance",
+    "trans": [
+      "重申业绩指引"
+    ],
+    "usphone": "ˌriːəˈfɜːrm ˈɡaɪdəns",
+    "ukphone": "ˌriːəˈfɜːm ˈɡaɪdəns"
+  },
+  {
+    "name": "earnings surprise",
+    "trans": [
+      "盈利意外"
+    ],
+    "usphone": "ˈɜːrnɪŋz sərˈpraɪz",
+    "ukphone": "ˈɜːnɪŋz səˈpraɪz"
+  },
+  {
+    "name": "analyst coverage",
+    "trans": [
+      "分析师覆盖"
+    ],
+    "usphone": "ˈænəlɪst ˈkʌvərɪdʒ",
+    "ukphone": "ˈænəlɪst ˈkʌvərɪdʒ"
+  },
+  {
+    "name": "price target",
+    "trans": [
+      "目标价"
+    ],
+    "usphone": "ˈpraɪs ˌtɑːrɡət",
+    "ukphone": "ˈpraɪs ˌtɑːɡɪt"
+  },
+  {
+    "name": "dividend payout",
+    "trans": [
+      "股息派发"
+    ],
+    "usphone": "ˈdɪvəˌdɛnd ˈpeɪˌaʊt",
+    "ukphone": "ˈdɪvɪdɛnd ˈpeɪaʊt"
+  },
+  {
+    "name": "material information",
+    "trans": [
+      "重大信息"
+    ],
+    "usphone": "məˈtɪriəl ˌɪnfərˈmeɪʃən",
+    "ukphone": "məˈtɪəriəl ˌɪnfəˈmeɪʃən"
+  },
+  {
+    "name": "quiet period",
+    "trans": [
+      "静默期"
+    ],
+    "usphone": "ˈkwaɪət ˈpɪriəd",
+    "ukphone": "ˈkwaɪət ˈpɪəriəd"
+  },
+  {
+    "name": "investor day",
+    "trans": [
+      "投资者日"
+    ],
+    "usphone": "ɪnˈvɛstər deɪ",
+    "ukphone": "ɪnˈvɛstə deɪ"
+  },
+  {
+    "name": "proxy statement",
+    "trans": [
+      "股东委托书"
+    ],
+    "usphone": "ˈprɑːksi ˈsteɪtmənt",
+    "ukphone": "ˈprɒksi ˈsteɪtmənt"
+  },
+  {
+    "name": "one-time charge",
+    "trans": [
+      "一次性费用"
+    ],
+    "usphone": "ˌwʌn taɪm ˈtʃɑːrdʒ",
+    "ukphone": "ˌwʌn taɪm ˈtʃɑːdʒ"
+  },
+  {
+    "name": "collateral",
+    "trans": [
+      "抵押品",
+      "担保物"
+    ],
+    "usphone": "kəˈlætərəl",
+    "ukphone": "kəˈlætərəl"
+  },
+  {
+    "name": "Basel accord",
+    "trans": [
+      "巴塞尔协议"
+    ],
+    "usphone": "ˈbɑːzəl əˈkɔːrd",
+    "ukphone": "ˈbɑːzəl əˈkɔːd"
+  },
+  {
+    "name": "stress test",
+    "trans": [
+      "压力测试"
+    ],
+    "usphone": "ˈstrɛs tɛst",
+    "ukphone": "ˈstrɛs tɛst"
+  },
+  {
+    "name": "non-performing loan",
+    "trans": [
+      "不良贷款"
+    ],
+    "usphone": "ˌnɑːn pərˈfɔːrmɪŋ loʊn",
+    "ukphone": "ˌnɒn pəˈfɔːmɪŋ ləʊn"
+  },
+  {
+    "name": "KYC",
+    "trans": [
+      "了解你的客户",
+      "客户身份识别"
+    ],
+    "usphone": "ˌkeɪ waɪ ˈsiː",
+    "ukphone": "ˌkeɪ waɪ ˈsiː"
+  },
+  {
+    "name": "anti-money laundering",
+    "trans": [
+      "反洗钱"
+    ],
+    "usphone": "ˌænti ˈmʌni ˌlɔːndərɪŋ",
+    "ukphone": "ˌænti ˈmʌni ˌlɔːndərɪŋ"
+  },
+  {
+    "name": "credit score",
+    "trans": [
+      "信用评分"
+    ],
+    "usphone": "ˈkrɛdɪt skɔːr",
+    "ukphone": "ˈkrɛdɪt skɔː"
+  },
+  {
+    "name": "credit limit",
+    "trans": [
+      "信用额度"
+    ],
+    "usphone": "ˈkrɛdɪt ˌlɪmɪt",
+    "ukphone": "ˈkrɛdɪt ˌlɪmɪt"
+  },
+  {
+    "name": "creditworthiness",
+    "trans": [
+      "信用状况",
+      "资信"
+    ],
+    "usphone": "ˈkrɛdɪtˌwɜːrðinəs",
+    "ukphone": "ˈkrɛdɪtˌwɜːðinəs"
+  },
+  {
+    "name": "borrower",
+    "trans": [
+      "借款人"
+    ],
+    "usphone": "ˈbɑːroʊər",
+    "ukphone": "ˈbɒrəʊə"
+  },
+  {
+    "name": "lender",
+    "trans": [
+      "贷款人",
+      "放贷机构"
+    ],
+    "usphone": "ˈlɛndər",
+    "ukphone": "ˈlɛndə"
+  },
+  {
+    "name": "mortgage",
+    "trans": [
+      "按揭贷款",
+      "抵押贷款"
+    ],
+    "usphone": "ˈmɔːrɡɪdʒ",
+    "ukphone": "ˈmɔːɡɪdʒ"
+  },
+  {
+    "name": "overdraft",
+    "trans": [
+      "透支"
+    ],
+    "usphone": "ˈoʊvərˌdræft",
+    "ukphone": "ˈəʊvəˌdrɑːft"
+  },
+  {
+    "name": "syndicated loan",
+    "trans": [
+      "银团贷款"
+    ],
+    "usphone": "ˈsɪndɪˌkeɪtɪd loʊn",
+    "ukphone": "ˈsɪndɪˌkeɪtɪd ləʊn"
+  },
+  {
+    "name": "line of credit",
+    "trans": [
+      "信贷额度"
+    ],
+    "usphone": "ˌlaɪn əv ˈkrɛdɪt",
+    "ukphone": "ˌlaɪn əv ˈkrɛdɪt"
+  },
+  {
+    "name": "guarantor",
+    "trans": [
+      "担保人"
+    ],
+    "usphone": "ˌɡærənˈtɔːr",
+    "ukphone": "ˌɡærənˈtɔː"
+  },
+  {
+    "name": "lien",
+    "trans": [
+      "留置权"
+    ],
+    "usphone": "liːn",
+    "ukphone": "ˈliːən"
+  },
+  {
+    "name": "foreclosure",
+    "trans": [
+      "止赎",
+      "取消抵押赎回权"
+    ],
+    "usphone": "fɔːrˈkloʊʒər",
+    "ukphone": "fɔːˈkləʊʒə"
+  },
+  {
+    "name": "delinquency",
+    "trans": [
+      "逾期拖欠"
+    ],
+    "usphone": "dɪˈlɪŋkwənsi",
+    "ukphone": "dɪˈlɪŋkwənsi"
+  },
+  {
+    "name": "loan loss provision",
+    "trans": [
+      "贷款损失准备金"
+    ],
+    "usphone": "loʊn lɔːs prəˈvɪʒən",
+    "ukphone": "ləʊn lɒs prəˈvɪʒən"
+  },
+  {
+    "name": "capital adequacy ratio",
+    "trans": [
+      "资本充足率"
+    ],
+    "usphone": "ˈkæpɪtəl ˈædɪkwəsi ˈreɪʃioʊ",
+    "ukphone": "ˈkæpɪtəl ˈædɪkwəsi ˈreɪʃiəʊ"
+  },
+  {
+    "name": "credit risk",
+    "trans": [
+      "信用风险"
+    ],
+    "usphone": "ˈkrɛdɪt rɪsk",
+    "ukphone": "ˈkrɛdɪt rɪsk"
+  },
+  {
+    "name": "market risk",
+    "trans": [
+      "市场风险"
+    ],
+    "usphone": "ˈmɑːrkɪt rɪsk",
+    "ukphone": "ˈmɑːkɪt rɪsk"
+  },
+  {
+    "name": "operational risk",
+    "trans": [
+      "操作风险"
+    ],
+    "usphone": "ˌɑːpəˈreɪʃənəl rɪsk",
+    "ukphone": "ˌɒpəˈreɪʃənəl rɪsk"
+  },
+  {
+    "name": "counterparty",
+    "trans": [
+      "交易对手方"
+    ],
+    "usphone": "ˈkaʊntərˌpɑːrti",
+    "ukphone": "ˈkaʊntəˌpɑːti"
+  },
+  {
+    "name": "risk exposure",
+    "trans": [
+      "风险敞口"
+    ],
+    "usphone": "rɪsk ɪkˈspoʊʒər",
+    "ukphone": "rɪsk ɪkˈspəʊʒə"
+  },
+  {
+    "name": "bank run",
+    "trans": [
+      "银行挤兑"
+    ],
+    "usphone": "ˈbæŋk rʌn",
+    "ukphone": "ˈbæŋk rʌn"
+  },
+  {
+    "name": "deposit insurance",
+    "trans": [
+      "存款保险"
+    ],
+    "usphone": "dɪˈpɑːzɪt ɪnˈʃʊrəns",
+    "ukphone": "dɪˈpɒzɪt ɪnˈʃʊərəns"
+  },
+  {
+    "name": "fraud detection",
+    "trans": [
+      "欺诈检测"
+    ],
+    "usphone": "ˈfrɔːd dɪˌtɛkʃən",
+    "ukphone": "ˈfrɔːd dɪˌtɛkʃən"
+  },
+  {
+    "name": "internal audit",
+    "trans": [
+      "内部审计"
+    ],
+    "usphone": "ɪnˈtɜːrnəl ˈɔːdɪt",
+    "ukphone": "ɪnˈtɜːnəl ˈɔːdɪt"
+  },
+  {
+    "name": "external auditor",
+    "trans": [
+      "外部审计师"
+    ],
+    "usphone": "ɪkˈstɜːrnəl ˈɔːdɪtər",
+    "ukphone": "ɪkˈstɜːnəl ˈɔːdɪtə"
+  },
+  {
+    "name": "audit trail",
+    "trans": [
+      "审计轨迹",
+      "审计线索"
+    ],
+    "usphone": "ˈɔːdɪt treɪl",
+    "ukphone": "ˈɔːdɪt treɪl"
+  },
+  {
+    "name": "audit opinion",
+    "trans": [
+      "审计意见"
+    ],
+    "usphone": "ˈɔːdɪt əˈpɪnjən",
+    "ukphone": "ˈɔːdɪt əˈpɪnjən"
+  },
+  {
+    "name": "unqualified opinion",
+    "trans": [
+      "无保留意见"
+    ],
+    "usphone": "ʌnˈkwɑːlɪfaɪd əˈpɪnjən",
+    "ukphone": "ʌnˈkwɒlɪfaɪd əˈpɪnjən"
+  },
+  {
+    "name": "material weakness",
+    "trans": [
+      "重大缺陷"
+    ],
+    "usphone": "məˈtɪriəl ˈwiːknəs",
+    "ukphone": "məˈtɪəriəl ˈwiːknəs"
+  },
+  {
+    "name": "significant deficiency",
+    "trans": [
+      "重要缺陷"
+    ],
+    "usphone": "sɪɡˈnɪfɪkənt dɪˈfɪʃənsi",
+    "ukphone": "sɪɡˈnɪfɪkənt dɪˈfɪʃənsi"
+  },
+  {
+    "name": "restatement",
+    "trans": [
+      "财务重述"
+    ],
+    "usphone": "ˌriːˈsteɪtmənt",
+    "ukphone": "ˌriːˈsteɪtmənt"
+  },
+  {
+    "name": "internal control",
+    "trans": [
+      "内部控制"
+    ],
+    "usphone": "ɪnˈtɜːrnəl kənˈtroʊl",
+    "ukphone": "ɪnˈtɜːnəl kənˈtrəʊl"
+  },
+  {
+    "name": "segregation of duties",
+    "trans": [
+      "职责分离"
+    ],
+    "usphone": "ˌsɛɡrɪˈɡeɪʃən əv ˈduːtiz",
+    "ukphone": "ˌsɛɡrɪˈɡeɪʃən əv ˈdjuːtiz"
+  },
+  {
+    "name": "substantive testing",
+    "trans": [
+      "实质性测试"
+    ],
+    "usphone": "ˈsʌbstəntɪv ˈtɛstɪŋ",
+    "ukphone": "səbˈstæntɪv ˈtɛstɪŋ"
+  },
+  {
+    "name": "sampling risk",
+    "trans": [
+      "抽样风险"
+    ],
+    "usphone": "ˈsæmplɪŋ rɪsk",
+    "ukphone": "ˈsɑːmplɪŋ rɪsk"
+  },
+  {
+    "name": "fiduciary duty",
+    "trans": [
+      "信义义务",
+      "受托责任"
+    ],
+    "usphone": "fɪˈduːʃiˌɛri ˈduːti",
+    "ukphone": "fɪˈdjuːʃiəri ˈdjuːti"
+  },
+  {
+    "name": "compliance",
+    "trans": [
+      "合规"
+    ],
+    "usphone": "kəmˈplaɪəns",
+    "ukphone": "kəmˈplaɪəns"
+  },
+  {
+    "name": "whistleblower",
+    "trans": [
+      "举报人",
+      "吹哨人"
+    ],
+    "usphone": "ˈwɪsəlˌbloʊər",
+    "ukphone": "ˈwɪsəlˌbləʊə"
+  },
+  {
+    "name": "embezzlement",
+    "trans": [
+      "挪用公款",
+      "侵占"
+    ],
+    "usphone": "ɪmˈbɛzəlmənt",
+    "ukphone": "ɪmˈbɛzəlmənt"
+  },
+  {
+    "name": "money laundering",
+    "trans": [
+      "洗钱"
+    ],
+    "usphone": "ˈmʌni ˈlɔːndərɪŋ",
+    "ukphone": "ˈmʌni ˈlɔːndərɪŋ"
+  },
+  {
+    "name": "forensic accounting",
+    "trans": [
+      "法务会计"
+    ],
+    "usphone": "fəˈrɛnsɪk əˈkaʊntɪŋ",
+    "ukphone": "fəˈrɛnsɪk əˈkaʊntɪŋ"
+  },
+  {
+    "name": "tax deduction",
+    "trans": [
+      "税收扣除"
+    ],
+    "usphone": "tæks dɪˈdʌkʃən",
+    "ukphone": "tæks dɪˈdʌkʃən"
+  },
+  {
+    "name": "tax credit",
+    "trans": [
+      "税收抵免"
+    ],
+    "usphone": "tæks ˈkrɛdɪt",
+    "ukphone": "tæks ˈkrɛdɪt"
+  },
+  {
+    "name": "tax exemption",
+    "trans": [
+      "免税"
+    ],
+    "usphone": "tæks ɪɡˈzɛmpʃən",
+    "ukphone": "tæks ɪɡˈzɛmpʃən"
+  },
+  {
+    "name": "taxable income",
+    "trans": [
+      "应纳税所得额"
+    ],
+    "usphone": "ˈtæksəbəl ˈɪnkʌm",
+    "ukphone": "ˈtæksəbəl ˈɪnkʌm"
+  },
+  {
+    "name": "tax return",
+    "trans": [
+      "纳税申报表"
+    ],
+    "usphone": "tæks rɪˈtɜːrn",
+    "ukphone": "tæks rɪˈtɜːn"
+  },
+  {
+    "name": "tax liability",
+    "trans": [
+      "纳税义务",
+      "应纳税额"
+    ],
+    "usphone": "ˈtæks ˌlaɪəˈbɪləti",
+    "ukphone": "tæks ˌlaɪəˈbɪləti"
+  },
+  {
+    "name": "withholding tax",
+    "trans": [
+      "预提税",
+      "代扣代缴税"
+    ],
+    "usphone": "wɪðˈhoʊldɪŋ tæks",
+    "ukphone": "wɪðˈhəʊldɪŋ tæks"
+  },
+  {
+    "name": "value-added tax",
+    "trans": [
+      "增值税"
+    ],
+    "usphone": "ˌvæljuː ˈædɪd tæks",
+    "ukphone": "ˌvæljuː ˈædɪd tæks"
+  },
+  {
+    "name": "capital gains",
+    "trans": [
+      "资本利得"
+    ],
+    "usphone": "ˈkæpɪtəl ɡeɪnz",
+    "ukphone": "ˈkæpɪtəl ɡeɪnz"
+  },
+  {
+    "name": "deferred tax",
+    "trans": [
+      "递延所得税"
+    ],
+    "usphone": "dɪˈfɜːrd tæks",
+    "ukphone": "dɪˈfɜːd tæks"
+  },
+  {
+    "name": "transfer pricing",
+    "trans": [
+      "转让定价"
+    ],
+    "usphone": "ˈtrænsfɜːr ˈpraɪsɪŋ",
+    "ukphone": "ˈtrænsfɜː ˈpraɪsɪŋ"
+  },
+  {
+    "name": "tax haven",
+    "trans": [
+      "避税天堂"
+    ],
+    "usphone": "tæks ˈheɪvən",
+    "ukphone": "tæks ˈheɪvən"
+  },
+  {
+    "name": "tax avoidance",
+    "trans": [
+      "避税"
+    ],
+    "usphone": "tæks əˈvɔɪdəns",
+    "ukphone": "tæks əˈvɔɪdəns"
+  },
+  {
+    "name": "tax evasion",
+    "trans": [
+      "逃税",
+      "偷税"
+    ],
+    "usphone": "tæks ɪˈveɪʒən",
+    "ukphone": "tæks ɪˈveɪʒən"
+  },
+  {
+    "name": "statutory audit",
+    "trans": [
+      "法定审计"
+    ],
+    "usphone": "ˈstætʃəˌtɔːri ˈɔːdɪt",
+    "ukphone": "ˈstætʃətəri ˈɔːdɪt"
+  },
+  {
+    "name": "engagement letter",
+    "trans": [
+      "业务约定书"
+    ],
+    "usphone": "ɪnˈɡeɪdʒmənt ˈlɛtər",
+    "ukphone": "ɪnˈɡeɪdʒmənt ˈlɛtə"
+  },
+  {
+    "name": "audit committee",
+    "trans": [
+      "审计委员会"
+    ],
+    "usphone": "ˈɔːdɪt kəˈmɪti",
+    "ukphone": "ˈɔːdɪt kəˈmɪti"
+  }
+]
