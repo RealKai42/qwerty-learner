@@ -33,6 +33,8 @@ export type Word = {
 
 export type WordExample = {
   en: string
+  /** Japanese sentence for Japanese dictionaries (when set, `en` is empty). */
+  ja?: string
   zh: string
   /** How the word is written in the sentence, in lower case, when it is not the word itself. */
   form?: string
@@ -45,6 +47,10 @@ export type WordExample = {
     /** Whether the sentence or its translation was changed here. */
     edited?: boolean
   }
+  /** High-frequency collocations: [expression, chinese]. */
+  collocations?: [string, string][]
+  /** Concise Chinese memory, etymology, or usage note. */
+  note?: string
 }
 
 /** The examples of a dictionary by word. */

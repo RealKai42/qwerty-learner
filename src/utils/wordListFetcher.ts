@@ -28,8 +28,10 @@ export async function fetchJson<T>(url: string): Promise<T> {
 /** The example sentences of a dictionary. The build makes these files, see examples/README.md. */
 export function getExampleUrl(dictId: string): string | undefined {
   const dictionary = idDictionaryMap[dictId]
+  const supportsExamples =
+    dictionary?.language === 'en' || dictionary?.language === 'romaji' || dictionary?.language === 'ja' || dictionary?.id === 'coder'
   // The dictionaries of the user are not in the build.
-  if (dictionary?.language !== 'en' || dictionary.url.startsWith(CUSTOM_URL) || EXAMPLES.without.includes(dictId)) return undefined
+  if (!supportsExamples || dictionary.url.startsWith(CUSTOM_URL) || EXAMPLES.without.includes(dictId)) return undefined
   return `/examples/${encodeURIComponent(dictId)}.${EXAMPLES.version}.json`
 }
 

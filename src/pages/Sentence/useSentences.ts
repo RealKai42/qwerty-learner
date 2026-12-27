@@ -25,6 +25,7 @@ function getChapterOf(dictId: string, index: number): number {
 
 /** The sentences of a dictionary in the order of its words. Words without a sentence are left out. */
 export async function loadSentences(dictId: string): Promise<Map<string, Sentence>> {
+  if (idDictionaryMap[dictId]?.language !== 'en') return new Map()
   const url = getExampleUrl(dictId)
   if (!url) return new Map()
   const [words, examples] = await Promise.all([wordListFetcher(idDictionaryMap[dictId].url), examplesFetcher(url)])
@@ -33,7 +34,7 @@ export async function loadSentences(dictId: string): Promise<Map<string, Sentenc
   words.forEach((word, index) => {
     const example = Object.prototype.hasOwnProperty.call(examples, word.name) ? examples[word.name] : undefined
     // Some dictionaries have a word twice, and some words share a sentence.
-    if (!example || sentences.has(word.name) || texts.has(example.en)) return
+    if (!example || !example.en || sentences.has(word.name) || texts.has(example.en)) return
     texts.add(example.en)
     sentences.set(word.name, { ...example, word, chapter: getChapterOf(dictId, index) })
   })
