@@ -48,7 +48,7 @@ export default function DictionaryCard({ dictionary, practice, isCurrent, descri
         </span>
       )}
       <span className="mt-auto flex w-full items-center gap-3 text-[13px] leading-5 text-muted-foreground tabular-nums phone:pt-1.5">
-        <span>{t(dictionary.content ? 'common.sentenceCount' : 'common.wordCount', { total: dictionary.length })}</span>
+        <span>{t('common.wordCount', { total: dictionary.length })}</span>
         {practice?.isFinished ? (
           <span className="ml-auto flex items-center gap-1 text-brand-strong">
             <IconCheck className="h-3.5 w-3.5" aria-hidden />

@@ -24,8 +24,6 @@ export type DictionaryResource = {
   languageCategory: LanguageCategoryType
   // The chapters of the book. Without them, every 20 words are a chapter.
   chapters?: DictionaryChapter[]
-  /** Whole sentences instead of words. They are practiced with the sentences. */
-  content?: 'sentences'
   //override default pronunciation when not undefined
   defaultPronIndex?: number
 }
@@ -42,7 +40,6 @@ export type Dictionary = {
   languageCategory: LanguageCategoryType
   // calculated in the store
   chapterCount: number
-  content?: 'sentences'
   sections?: DictionarySection[]
   //override default pronunciation when not undefined
   defaultPronIndex?: number

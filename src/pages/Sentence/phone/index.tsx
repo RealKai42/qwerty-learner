@@ -151,7 +151,7 @@ function Practice({ later, getAction, ...props }: PhonePracticeProps) {
       getLine={(line) => {
         const { key, mode, part, indexInPart } = items[line]
         const sentence = sentences[line]
-        const { word, zh, en, tatoeba, isEntry } = sentence
+        const { word, zh, en, tatoeba } = sentence
         return {
           text: en,
           mode,
@@ -162,14 +162,12 @@ function Practice({ later, getAction, ...props }: PhonePracticeProps) {
           isPast: !!results[key],
           note: (
             <>
-              {!isEntry && (
-                <span className="min-w-0 truncate">
-                  <strong lang="en" translate="no" className="mr-2 font-mono text-[15px] font-semibold text-brand">
-                    {word.name}
-                  </strong>
-                  {word.trans.join('；')}
-                </span>
-              )}
+              <span className="min-w-0 truncate">
+                <strong lang="en" translate="no" className="mr-2 font-mono text-[15px] font-semibold text-brand">
+                  {word.name}
+                </strong>
+                {word.trans.join('；')}
+              </span>
               <span className="ml-auto shrink-0">
                 <SentenceSource tatoeba={tatoeba} />
               </span>

@@ -6877,7 +6877,6 @@ const programming: DictionaryResource[] = [
     length: 356,
     language: 'en',
     languageCategory: 'code',
-    content: 'sentences',
   },
   {
     id: 'tech-standup-meetings',
@@ -6889,7 +6888,6 @@ const programming: DictionaryResource[] = [
     length: 359,
     language: 'en',
     languageCategory: 'code',
-    content: 'sentences',
   },
   {
     id: 'tech-interview-system-design',
@@ -6901,7 +6899,6 @@ const programming: DictionaryResource[] = [
     length: 415,
     language: 'en',
     languageCategory: 'code',
-    content: 'sentences',
   },
   {
     id: 'modern-dev-cli',
@@ -7784,7 +7781,6 @@ const curatedEnglish: DictionaryResource[] = [
     length: 418,
     language: 'en',
     languageCategory: 'en',
-    content: 'sentences',
   },
   {
     id: 'authentic-spoken-sentences',
@@ -7796,7 +7792,6 @@ const curatedEnglish: DictionaryResource[] = [
     length: 522,
     language: 'en',
     languageCategory: 'en',
-    content: 'sentences',
   },
   {
     id: 'confusable-words-pairs',
@@ -7830,7 +7825,6 @@ const curatedEnglish: DictionaryResource[] = [
     length: 420,
     language: 'en',
     languageCategory: 'en',
-    content: 'sentences',
   },
   {
     id: 'academic-paper-writing',

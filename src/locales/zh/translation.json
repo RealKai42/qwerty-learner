@@ -18,8 +18,7 @@
     "pageFailed": "页面加载失败",
     "pageFailedDetail": "请检查网络，然后刷新。练习记录不会丢失。",
     "reload": "刷新",
-    "goPractice": "去练习",
-    "sentenceCount": "{{total}} 句"
+    "goPractice": "去练习"
   },
   "donate": {
     "reasons": {
@@ -617,10 +616,7 @@
     "deletedDicts": "已删除的词库（{{total}}）",
     "restore": "恢复",
     "restoreName": "恢复 {{name}}",
-    "noWordsLeft": "没有词了",
-    "sentenceTotal": "{{words}} 句，{{chapters}} 章",
-    "typedAsSentences": "在「句子」里练",
-    "firstSentence": "第一句："
+    "noWordsLeft": "没有词了"
   },
   "language": {
     "en": "英语",
@@ -1213,9 +1209,7 @@
       "retry": "再打出错的 {{total}} 句",
       "finishedDictionary": "这本词典的例句已全部练习。",
       "earlier": "这是最后一组。接下来练习前面未打过的例句。"
-    },
-    "listHint": "整句词典：去「句子」里练，打错只重打一个词",
-    "listHintOnPhone": "去「句子」里练整句"
+    }
   },
   "autoSave": {
     "title": "自动保存",
