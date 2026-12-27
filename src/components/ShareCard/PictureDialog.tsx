@@ -182,7 +182,7 @@ export default function PictureDialog<T extends string>({
                     ref={groupRef}
                     role="group"
                     aria-label={groupLabel}
-                    className="relative -mx-9 -mb-1 mt-[18px] flex min-h-[108px] gap-3.5 overflow-x-auto px-9 pb-1 pt-1 [scrollbar-width:none] phone:-mx-gutter phone:px-gutter low:phone:mx-0 low:phone:mt-0 low:phone:px-1 tight:phone:mr-10 [&::-webkit-scrollbar]:hidden"
+                    className="relative -mx-9 -mb-1 mt-[18px] flex min-h-[108px] gap-3.5 overflow-x-auto px-9 pb-1 pt-1 [scrollbar-width:none] phone:-mx-gutter phone:px-gutter low:phone:mx-0 low:phone:mt-0 low:phone:gap-2 low:phone:px-1 tight:phone:mr-10 tight:phone:gap-1.5 [&::-webkit-scrollbar]:hidden"
                   >
                     {assets &&
                       options.map(({ id, name, card }) => (
