@@ -1872,7 +1872,7 @@
     ]
   },
   {
-    "name": "hoshuunyou",
+    "name": "hoshuun'you",
     "notation": "保守運用(ほしゅうんよう)",
     "trans": [
       "运行维护"
@@ -1931,7 +1931,7 @@
     ]
   },
   {
-    "name": "genninchousa",
+    "name": "gen'inchousa",
     "notation": "原因調査(げんいんちょうさ)",
     "trans": [
       "原因调查"
@@ -1968,7 +1968,7 @@
     ]
   },
   {
-    "name": "eikyouhanni",
+    "name": "eikyouhan'i",
     "notation": "影響範囲(えいきょうはんい)",
     "trans": [
       "影响范围"
@@ -2005,7 +2005,7 @@
     ]
   },
   {
-    "name": "konpongenin",
+    "name": "konpongen'in",
     "notation": "根本原因(こんぽんげんいん)",
     "trans": [
       "根本原因"
@@ -2069,10 +2069,11 @@
     ]
   },
   {
-    "name": "boutsuki",
-    "notation": "棒付(ぼうつ)き",
+    "name": "hanguappu",
+    "notation": "ハングアップ",
     "trans": [
-      "卡死无响应"
+      "卡死无响应",
+      "程序挂起"
     ]
   },
   {
