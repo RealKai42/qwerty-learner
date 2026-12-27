@@ -504,6 +504,50 @@ test.describe('on a phone', () => {
     await expect.poll(() => readTyped(page)).toBe(word[0])
   })
 
+  for (const [place, label] of [
+    ['the first screen', /^小练习/],
+    ['the picture of a phone', /^手机版/],
+  ] as const) {
+    test(`the keys follow two fast thumbs, and not a finger that scrolls: ${place}`, async ({ page }) => {
+      await page.goto('/about/')
+      const practice = page.getByRole('group', { name: label })
+      const keyOf = (letter: string) => practice.locator('button', { hasText: new RegExp(`^${letter}$`) })
+      const word = practice.locator('p.font-mono')
+      const typed = word.locator('span').first()
+      await practice.evaluate((element) => element.scrollIntoView({ block: 'center', behavior: 'instant' }))
+      await expect.poll(() => typed.innerText()).not.toBe('')
+      await keyOf('z').tap()
+      await expect.poll(() => typed.innerText()).toBe('')
+      // Keys do not count while a mistake is on show.
+      await page.waitForTimeout(500)
+
+      const client = await page.context().newCDPSession(page)
+      const touch = (type: 'touchStart' | 'touchMove' | 'touchEnd', touchPoints: { x: number; y: number }[]) =>
+        client.send('Input.dispatchTouchEvent', { type, touchPoints: touchPoints.map((point, id) => ({ ...point, id })) })
+      const letters = (await word.innerText()).slice(0, 5)
+      const points: { x: number; y: number }[] = []
+      for (const letter of letters) {
+        const { x, y, width, height } = (await keyOf(letter).boundingBox()) as { x: number; y: number; width: number; height: number }
+        points.push({ x: x + width / 2, y: y + height / 2 })
+      }
+
+      // The second thumb comes down before the first one is up.
+      for (const pair of [points.slice(0, 2), points.slice(2, 4)]) {
+        await touch('touchStart', pair.slice(0, 1))
+        await touch('touchStart', pair)
+        await touch('touchEnd', [])
+      }
+      await expect.poll(() => typed.innerText()).toBe(letters.slice(0, 4))
+
+      const { x, y } = points[4]
+      await touch('touchStart', [{ x, y }])
+      for (let i = 1; i <= 6; i++) await touch('touchMove', [{ x, y: y - i * 20 }])
+      await touch('touchEnd', [])
+      await page.waitForTimeout(300)
+      expect(await typed.innerText()).toBe(letters.slice(0, 4))
+    })
+  }
+
   test('the practice starts without the script of the introduction, and without storage', async ({ page }) => {
     await page.route('**/about/assets/*.js', (route) => route.abort())
     await page.addInitScript(() => {
