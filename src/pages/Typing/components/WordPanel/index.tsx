@@ -11,8 +11,8 @@ import WordComponent from './components/Word'
 import RestoreHint from '@/components/BackupFolder/RestoreHint'
 import UndoToast from '@/components/UndoToast'
 import { getPronunciationText } from '@/components/WordPronunciationIcon'
+import { Button } from '@/components/ui/button'
 import { useFadeOnChange } from '@/components/ui/motion'
-import { OUTLINE_BUTTON } from '@/components/ui/styles'
 import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
@@ -140,7 +140,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
             {!isTyping && (
               <div className="absolute flex h-full w-full justify-center">
                 <div className="z-10 flex w-full items-center bg-white/60 backdrop-blur-xs dark:bg-gray-900/60">
-                  <p className="w-full text-center text-lg text-gray-600 select-none dark:text-gray-200">
+                  <p className="w-full text-center text-lg text-secondary-foreground select-none">
                     {t(hasStarted ? 'practice.continue' : 'practice.start')}
                   </p>
                 </div>
@@ -175,9 +175,9 @@ function WordPanel({ skippedCount }: WordPanelProps) {
       </div>
       <div className="flex h-12 shrink-0 items-start justify-center gap-3">
         {isShowSkip && (
-          <button type="button" className={OUTLINE_BUTTON} onClick={() => dispatch({ type: TypingStateActionType.SKIP_WORD })}>
+          <Button type="button" variant="outline" onClick={() => dispatch({ type: TypingStateActionType.SKIP_WORD })}>
             {t('practice.skip')}
-          </button>
+          </Button>
         )}
         {/* The next word at the top can be long, so the notes for the start are down here. */}
         {index === 0 && !isShowSkip && !markedWord && !isExampleJustHidden && (

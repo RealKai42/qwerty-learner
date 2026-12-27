@@ -34,7 +34,7 @@ export default function Notice() {
           type="button"
           onClick={() => setNotice(null)}
           aria-label={t('common.close')}
-          className="shrink-0 rounded-md p-1.5 text-gray-300 hover:bg-white/10 hover:text-white focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400"
+          className="shrink-0 rounded-md p-1.5 text-gray-300 hover:bg-white/10 hover:text-white focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
         >
           <IconX className="h-4 w-4" />
         </button>

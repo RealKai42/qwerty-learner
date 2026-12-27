@@ -1,7 +1,8 @@
 import type { Amount } from './amounts'
 import { ALIPAY_LINKS } from './amounts'
 import { CopyLinkButton, SITE_URL } from '@/components/CopyLink'
-import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { Button, buttonVariants } from '@/components/ui/button'
+import { cn } from '@/utils/ui'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconAlipay from '~icons/tabler/brand-alipay'
@@ -36,9 +37,9 @@ export default function PayOnPhone({ amount, codes, onAction }: PayOnPhoneProps)
   }, [showsWeChat])
 
   return (
-    <div className="mt-4 text-sm leading-6 text-gray-600 dark:text-gray-300">
+    <div className="mt-4 text-sm leading-6 text-secondary-foreground">
       <a
-        className={`h-12! gap-2 rounded-xl! text-base! ${PRIMARY_BUTTON}`}
+        className={cn(buttonVariants(), 'h-12 gap-2 rounded-xl text-base')}
         href={ALIPAY_LINKS[amount]}
         target="_blank"
         rel="noreferrer"
@@ -51,9 +52,10 @@ export default function PayOnPhone({ amount, codes, onAction }: PayOnPhoneProps)
         {t(amount === 'custom' ? 'donate.phone.openAlipay' : 'donate.phone.payWithAlipay', { amount })}
       </a>
       {hasOpened && <p className="mt-1.5 text-[13px] leading-5">{t('donate.phone.otherBrowser')}</p>}
-      <button
+      <Button
         type="button"
-        className={`mt-2.5 h-12! w-full gap-2 rounded-xl! text-base! sm:hidden ${OUTLINE_BUTTON}`}
+        variant="outline"
+        className="mt-2.5 h-12 w-full gap-2 rounded-xl text-base sm:hidden"
         aria-expanded={showsWeChat}
         onClick={() => {
           hasAskedRef.current = true
@@ -63,7 +65,7 @@ export default function PayOnPhone({ amount, codes, onAction }: PayOnPhoneProps)
         <IconWechat className="h-5 w-5 shrink-0 text-[#07c160]" aria-hidden />
         {t('donate.phone.payWithWeChat')}
         <IconChevronDown className={`h-4 w-4 shrink-0 text-gray-500 ${showsWeChat ? 'rotate-180' : ''}`} aria-hidden />
-      </button>
+      </Button>
       {/* A tablet has the room for the codes, and often a phone beside it. */}
       <div className={`mt-4 ${showsWeChat ? '' : 'hidden sm:block'}`}>
         <div className="mb-4 sm:hidden">

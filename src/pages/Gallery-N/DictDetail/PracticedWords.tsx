@@ -52,9 +52,9 @@ export default function PracticedWords({ dictionary: { url, length, language } }
   return (
     <div
       data-testid="practiced-words"
-      className="mt-3 flex h-5 items-center gap-3 text-sm text-gray-700 dark:text-gray-200 phone:h-8 phone:flex-col-reverse phone:items-stretch phone:gap-1.5"
+      className="mt-3 flex h-5 items-center gap-3 text-sm text-secondary-foreground phone:h-8 phone:flex-col-reverse phone:items-stretch phone:gap-1.5"
     >
-      <span className="h-1.5 w-40 shrink overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700 phone:w-full" aria-hidden>
+      <span className="h-1.5 w-40 shrink overflow-hidden rounded-full bg-border phone:w-full" aria-hidden>
         <span className="block h-full rounded-full bg-indigo-500 dark:bg-indigo-400" style={{ width: `${(done / words.length) * 100}%` }} />
       </span>
       <span className="shrink-0 tabular-nums phone:text-[13px]">

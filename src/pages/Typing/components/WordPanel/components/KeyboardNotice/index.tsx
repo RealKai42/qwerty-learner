@@ -1,5 +1,5 @@
 import CopyLink from '@/components/CopyLink'
-import { PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
 import { isLargeScreen } from '@/hooks/useIsPhone'
 import { hasStartedOnPhoneAtom } from '@/store/phoneAtom'
 import { useSetAtom } from 'jotai'
@@ -15,24 +15,20 @@ export default function KeyboardNotice({ onBrowse }: { onBrowse?: () => void }) 
   return (
     <div className="flex max-w-lg flex-col items-center px-6 text-center">
       <IconKeyboard className="h-9 w-9 text-indigo-500 dark:text-indigo-400" aria-hidden />
-      <h2 className="mt-2 text-xl font-semibold text-gray-900 dark:text-gray-100">{t('keyboard.title')}</h2>
-      <p className="mt-1.5 mb-5 text-balance text-gray-600 dark:text-gray-300">
+      <h2 className="mt-2 text-xl font-semibold text-foreground">{t('keyboard.title')}</h2>
+      <p className="mt-1.5 mb-5 text-balance text-secondary-foreground">
         {t(canTypeOnScreen ? 'keyboard.detailWithScreen' : 'keyboard.detail')}
       </p>
       {canTypeOnScreen && (
-        <button
-          type="button"
-          className={`${PRIMARY_BUTTON} mb-2.5 h-11! min-w-60 rounded-lg! px-5! text-base!`}
-          onClick={() => setHasStartedOnPhone(true)}
-        >
+        <Button type="button" className="mb-2.5 h-11 min-w-60 rounded-lg px-5 text-base" onClick={() => setHasStartedOnPhone(true)}>
           {t('keyboard.onScreen')}
-        </button>
+        </Button>
       )}
       <CopyLink>
         {onBrowse && (
-          <button type="button" className={`${SECONDARY_BUTTON} h-11! rounded-lg! px-5! text-base!`} onClick={onBrowse}>
+          <Button type="button" variant="secondary" className="h-11 rounded-lg px-5 text-base" onClick={onBrowse}>
             {t('keyboard.browse')}
-          </button>
+          </Button>
         )}
       </CopyLink>
     </div>

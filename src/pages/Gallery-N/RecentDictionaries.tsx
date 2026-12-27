@@ -62,15 +62,15 @@ export default function RecentDictionaries({ practices, currentDictId, onOpen }:
               <button
                 type="button"
                 onClick={() => onOpen(id)}
-                className="min-w-0 flex-1 rounded-lg py-3 pl-4 text-left focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400"
+                className="min-w-0 flex-1 rounded-lg py-3 pl-4 text-left focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
               >
                 <span
-                  className="block truncate text-[15px] leading-5 font-medium text-gray-900 dark:text-gray-100 phone:line-clamp-2 phone:text-[17px] phone:leading-snug phone:whitespace-normal"
+                  className="block truncate text-[15px] leading-5 font-medium text-foreground phone:line-clamp-2 phone:text-[17px] phone:leading-snug phone:whitespace-normal"
                   title={name}
                 >
                   {name}
                 </span>
-                <span className="mt-0.5 block truncate text-[13px] leading-5 text-gray-500 tabular-nums dark:text-gray-300">{status}</span>
+                <span className="mt-0.5 block truncate text-[13px] leading-5 text-muted-foreground tabular-nums">{status}</span>
               </button>
               {isPhone ? (
                 <RowButton isMain={isCurrent} label={label} className="mx-3 flex shrink-0" onClick={onContinue}>
@@ -81,7 +81,7 @@ export default function RecentDictionaries({ practices, currentDictId, onOpen }:
                   type="button"
                   aria-label={label}
                   onClick={onContinue}
-                  className={`mx-3 h-8 shrink-0 rounded-md px-3.5 text-sm font-medium whitespace-nowrap transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-900 ${
+                  className={`mx-3 h-8 shrink-0 rounded-md px-3.5 text-sm font-medium whitespace-nowrap transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-900 ${
                     isCurrent
                       ? 'bg-indigo-600 text-white hover:bg-indigo-700 dark:bg-indigo-500 dark:hover:bg-indigo-400'
                       : 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'

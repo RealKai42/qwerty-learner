@@ -22,15 +22,12 @@ export default function PhoneFrame({ children, hasKeys = false }: PhoneFrameProp
   }, [])
 
   return (
-    <main className="fixed inset-0 flex h-dvh flex-col bg-white pt-[env(safe-area-inset-top)] pr-[env(safe-area-inset-right)] pl-[env(safe-area-inset-left)] dark:bg-gray-900">
+    <main className="fixed inset-0 flex h-dvh flex-col bg-background pt-[env(safe-area-inset-top)] pr-[env(safe-area-inset-right)] pl-[env(safe-area-inset-left)]">
       {children}
       {isTooLow && (
-        <div
-          className="absolute inset-0 z-20 flex flex-col items-center justify-center gap-1 bg-white text-center dark:bg-gray-900"
-          role="alert"
-        >
-          <p className="text-lg font-medium text-gray-900 dark:text-gray-100">{t('phone.turn')}</p>
-          <p className="text-[15px] text-gray-500 dark:text-gray-400">{t('phone.turnDetail')}</p>
+        <div className="absolute inset-0 z-20 flex flex-col items-center justify-center gap-1 bg-background text-center" role="alert">
+          <p className="text-lg font-medium text-foreground">{t('phone.turn')}</p>
+          <p className="text-[15px] text-muted-foreground">{t('phone.turnDetail')}</p>
         </div>
       )}
       <DonationDialog />

@@ -92,7 +92,7 @@ export default function PhoneSettingsPage() {
         <SoundSetting />
         <ViewSetting />
         <section ref={dataRef} id="data" className="scroll-mt-2">
-          <h2 className="mb-3 text-[17px] font-semibold text-gray-900 dark:text-gray-100">{t('phone.records')}</h2>
+          <h2 className="mb-3 text-[17px] font-semibold text-foreground">{t('phone.records')}</h2>
           <DataSetting />
         </section>
       </div>

@@ -22,7 +22,7 @@ export default function UndoToast({ text, action, onUndo }: UndoToastProps) {
         <button
           type="button"
           onClick={onUndo}
-          className="shrink-0 rounded-md px-2 py-1 font-medium text-indigo-300 hover:bg-white/10 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 phone:-my-2 phone:h-11 phone:px-3"
+          className="shrink-0 rounded-md px-2 py-1 font-medium text-indigo-300 hover:bg-white/10 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring phone:-my-2 phone:h-11 phone:px-3"
         >
           {action ?? t('wordBook.undo')}
         </button>

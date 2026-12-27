@@ -53,7 +53,7 @@ export default function PhoneResults() {
       <section aria-label={t('result.label')} className={`flex min-h-0 flex-1 flex-col ${style.rise}`}>
         <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-column pt-5">
           <div className="flex items-start gap-2">
-            <h2 className="min-w-0 flex-1 text-[22px] leading-snug font-semibold text-balance text-gray-900 dark:text-gray-100">
+            <h2 className="min-w-0 flex-1 text-[22px] leading-snug font-semibold text-balance text-foreground">
               <Phrases text={summary} />
             </h2>
             {canRepeat && <ShareButton className={PHONE_ICON_BUTTON} />}
@@ -64,22 +64,20 @@ export default function PhoneResults() {
             <Number name="WPM">{practicedCount === 0 ? '–' : state.timerData.wpm}</Number>
           </dl>
           {isDailyReview && results.reviewResult && (
-            <p className="mt-3 text-sm text-gray-500 dark:text-gray-400">
+            <p className="mt-3 text-sm text-muted-foreground">
               {t('dailyReview.today', { total: results.reviewResult.todayCount, days: results.reviewResult.streak })}
             </p>
           )}
           {listedWords.length > 0 && (
             <div className="mt-4 flex h-11 items-center justify-between gap-3">
-              <h3 className="min-w-0 truncate text-[15px] font-semibold text-gray-900 dark:text-gray-100">
-                {t('sentence.result.trouble')}
-              </h3>
+              <h3 className="min-w-0 truncate text-[15px] font-semibold text-foreground">{t('sentence.result.trouble')}</h3>
               {canPracticeMissed && (
                 <RowButton onClick={results.practiceMissed}>{t('missedPractice.start', { total: missedWords.length })}</RowButton>
               )}
             </div>
           )}
           {listedWords.length > 0 && (
-            <ul className="mt-1 divide-y divide-gray-200 border-t border-gray-200 dark:divide-gray-700 dark:border-gray-700">
+            <ul className="mt-1 divide-y divide-border border-t border-border">
               {listedWords.map(({ word, wrongCount, isPeeked }) => (
                 <li key={word.name} className="py-2.5">
                   <div className="flex flex-wrap items-baseline gap-x-2.5">
@@ -87,12 +85,12 @@ export default function PhoneResults() {
                       {word.name}
                     </p>
                     {(wrongCount > 0 || isPeeked) && (
-                      <p className="text-sm text-gray-500 dark:text-gray-400">
+                      <p className="text-sm text-muted-foreground">
                         {wrongCount > 0 ? t('errorBook.mistakeCount', { count: wrongCount }) : t('sentence.result.peeked')}
                       </p>
                     )}
                   </div>
-                  <p className="mt-0.5 line-clamp-2 text-sm leading-snug text-gray-600 dark:text-gray-300">{word.trans.join('；')}</p>
+                  <p className="mt-0.5 line-clamp-2 text-sm leading-snug text-secondary-foreground">{word.trans.join('；')}</p>
                 </li>
               ))}
             </ul>
@@ -101,7 +99,7 @@ export default function PhoneResults() {
           <BackupReminder className="mt-4" />
           <SupportButton />
         </div>
-        <div className="shrink-0 border-t border-gray-200 px-column pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] dark:border-gray-700">
+        <div className="shrink-0 border-t border-border px-column pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
           <div className="grid grid-cols-2 gap-2.5 low:flex low:*:flex-1">
             {others.map(({ id, text, action }, i) => (
               <button
@@ -144,8 +142,8 @@ function Phrases({ text }: { text: string }) {
 function Number({ name, children }: { name: string; children: ReactNode }) {
   return (
     <div className="flex flex-col-reverse">
-      <dt className="text-[13px] text-gray-500 dark:text-gray-400">{name}</dt>
-      <dd className="text-[22px] leading-tight font-semibold text-gray-900 tabular-nums dark:text-gray-100">{children}</dd>
+      <dt className="text-[13px] text-muted-foreground">{name}</dt>
+      <dd className="text-[22px] leading-tight font-semibold text-foreground tabular-nums">{children}</dd>
     </div>
   )
 }

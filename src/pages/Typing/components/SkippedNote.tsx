@@ -12,7 +12,7 @@ type SkippedNoteProps = {
 export default function SkippedNote({ total, skippedCount, className = '' }: SkippedNoteProps) {
   const { t } = useTranslation()
   return (
-    <Link to="/known-words" className={`text-sm text-gray-500 dark:text-gray-400 ${TEXT_LINK} ${className}`}>
+    <Link to="/known-words" className={`text-sm text-muted-foreground ${TEXT_LINK} ${className}`}>
       {t('knownWords.skipped', { total, skipped: skippedCount })}
     </Link>
   )

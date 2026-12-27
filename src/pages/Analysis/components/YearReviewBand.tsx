@@ -25,7 +25,7 @@ export default function YearReviewBand({ days }: Pick<Stats, 'days'>) {
         state={nextPageState}
         onPointerEnter={() => YearReviewPage.preload().catch(() => undefined)}
         style={{ backgroundColor: getPosterGround('year') }}
-        className="flex items-center gap-7 rounded-xl py-5 pr-6 pl-7 text-[#fff6e6] transition-[filter] hover:brightness-95 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-900"
+        className="flex items-center gap-7 rounded-xl py-5 pr-6 pl-7 text-[#fff6e6] transition-[filter] hover:brightness-95 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-900"
       >
         <svg viewBox="0 0 38 15" className="h-[58px] shrink-0" aria-hidden="true">
           {getYearCells().map(([x, y], index) => (

@@ -26,15 +26,15 @@ export default function ChapterNumbers({ actions, tip, toast }: ChapterNumbersPr
       actions={actions}
       toast={toast}
       progress={
-        <div className="h-[3px] bg-gray-200 dark:bg-gray-700">
+        <div className="h-[3px] bg-border">
           <div
-            className="h-full bg-indigo-600 transition-[width] duration-300 motion-reduce:transition-none dark:bg-indigo-400"
+            className="h-full bg-primary transition-[width] duration-300 motion-reduce:transition-none"
             style={{ width: `${(index / words.length) * 100}%` }}
           />
         </div>
       }
     >
-      <div className="min-w-0 text-right text-[13px] leading-[17px] text-balance text-gray-500 dark:text-gray-400">
+      <div className="min-w-0 text-right text-[13px] leading-[17px] text-balance text-muted-foreground">
         <div role="status">{tip}</div>
         {!tip && (
           <p data-testid="chapter-numbers" className="whitespace-nowrap tabular-nums">

@@ -3,7 +3,9 @@ import { useRepeatChapter } from '../../hooks/useRepeatChapter'
 import { PracticeStatusContext, TypingDispatchContext, TypingStateActionType } from '../../store'
 import type { TypingState } from '../../store/type'
 import UndoToast from '@/components/UndoToast'
-import { PANEL, PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
+import { Kbd } from '@/components/ui/kbd'
+import { PANEL } from '@/components/ui/styles'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, missedPracticeAtom, randomConfigAtom } from '@/store'
@@ -105,8 +107,9 @@ export default function StartButton({ isLoading, getState, resumedIndex }: Start
   return (
     <>
       <div className="group relative">
-        <button
-          className={`w-16 ${isTyping ? SECONDARY_BUTTON : PRIMARY_BUTTON}`}
+        <Button
+          variant={isTyping ? 'secondary' : 'default'}
+          className="w-16"
           type="button"
           disabled={isDisabled}
           onClick={(e) => {
@@ -116,17 +119,17 @@ export default function StartButton({ isLoading, getState, resumedIndex }: Start
           aria-label={label}
         >
           {label}
-        </button>
+        </Button>
         {/* Restart also starts practice, so the panel waits with the button. The padding joins the panel to the button, so that the pointer can move between them. */}
         {!isDisabled && (
           <div className="invisible absolute top-full right-0 z-30 pt-1.5 opacity-0 transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
             <div className={`${PANEL} w-36 p-1.5 text-sm`}>
-              <p className="flex items-center justify-between px-2.5 py-1.5 text-gray-500 dark:text-gray-400">
+              <p className="flex items-center justify-between px-2.5 py-1.5 text-muted-foreground">
                 <span>{label}</span>
-                <kbd className="font-sans text-xs">Enter</kbd>
+                <Kbd>Enter</Kbd>
               </p>
               <button
-                className="flex h-9 w-full items-center rounded-md px-2.5 text-gray-800 hover:bg-gray-100 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-100 dark:hover:bg-gray-700"
+                className="flex h-9 w-full items-center rounded-md px-2.5 text-foreground hover:bg-accent focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
                 type="button"
                 onClick={(e) => {
                   onClickRestart()

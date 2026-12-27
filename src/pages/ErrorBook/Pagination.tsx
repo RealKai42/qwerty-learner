@@ -18,7 +18,7 @@ const Pagination: FC<IPaginationProps> = ({ className = '', page, setPage, total
   return (
     <nav
       aria-label={t('wordBook.pagination')}
-      className={`flex items-center justify-center gap-2 text-sm text-gray-600 tabular-nums dark:text-gray-300 ${className}`}
+      className={`flex items-center justify-center gap-2 text-sm text-secondary-foreground tabular-nums ${className}`}
     >
       <button
         type="button"

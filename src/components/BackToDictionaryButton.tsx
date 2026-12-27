@@ -1,4 +1,4 @@
-import { GHOST_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
 import { useTranslation } from 'react-i18next'
 
 type BackToDictionaryButtonProps = {
@@ -13,9 +13,9 @@ export default function BackToDictionaryButton({ name, shortText, onClick }: Bac
   const { t } = useTranslation()
   const text = t('wordBook.backTo', { name })
   return (
-    <button type="button" className={`min-w-0 ${GHOST_BUTTON}`} title={text} aria-label={text} onClick={onClick}>
+    <Button type="button" variant="ghost" className="min-w-0" title={text} aria-label={text} onClick={onClick}>
       <span className={`max-w-[16rem] truncate ${shortText ? 'hidden lg:inline' : ''}`}>{text}</span>
       {shortText && <span className="lg:hidden">{shortText}</span>}
-    </button>
+    </Button>
   )
 }

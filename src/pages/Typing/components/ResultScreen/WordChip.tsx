@@ -26,7 +26,7 @@ export default function WordChip({ word, wrongCount, index, isPeeked }: WordChip
     <li className={`max-w-full ${styles.chip}`} style={{ animationDelay: `${150 + Math.min(index, MAX_DELAYED_CARDS) * 40}ms` }}>
       <button
         type="button"
-        className="flex max-w-full flex-col items-start rounded-lg border-2 border-indigo-300 bg-white px-3.5 py-2 text-left transition duration-150 hover:border-indigo-400 hover:shadow-md focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 active:translate-y-0 active:shadow-none motion-safe:hover:-translate-y-0.5 dark:border-gray-600 dark:bg-gray-800 dark:hover:border-indigo-400"
+        className="flex max-w-full flex-col items-start rounded-lg border-2 border-indigo-300 bg-card px-3.5 py-2 text-left transition duration-150 hover:border-indigo-400 hover:shadow-md focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring active:translate-y-0 active:shadow-none motion-safe:hover:-translate-y-0.5 dark:border-gray-600 dark:hover:border-indigo-400"
         title={t('result.readWord', { word: word.name })}
         onClick={(e) => {
           stop()
@@ -35,10 +35,10 @@ export default function WordChip({ word, wrongCount, index, isPeeked }: WordChip
         }}
       >
         <span className="flex max-w-full items-baseline gap-2.5">
-          <span className="min-w-0 font-mono text-[22px] leading-8 wrap-break-word text-gray-700 dark:text-gray-100">{word.name}</span>
-          <span className="shrink-0 text-xs text-indigo-500 tabular-nums dark:text-indigo-300">{reason}</span>
+          <span className="min-w-0 font-mono text-[22px] leading-8 wrap-break-word text-foreground">{word.name}</span>
+          <span className="shrink-0 text-xs text-brand tabular-nums">{reason}</span>
         </span>
-        <span className="line-clamp-2 max-w-60 text-[13px] leading-5 text-gray-500 dark:text-gray-400" title={trans}>
+        <span className="line-clamp-2 max-w-60 text-[13px] leading-5 text-muted-foreground" title={trans}>
           {trans}
         </span>
       </button>

@@ -11,8 +11,9 @@ import type { PasteDraft } from '../pasteDraft'
 import { EMPTY_DRAFT, findOwnName, readEditDraft, readPasteDraft, saveEditDraft, savePasteDraft, toPasteDraft } from '../pasteDraft'
 import type { DraftEditorHandle } from './DraftEditor'
 import DraftEditor from './DraftEditor'
+import { Button } from '@/components/ui/button'
 import { DialogContent, Dialog as DialogRoot, DialogTitle } from '@/components/ui/dialog'
-import { PRIMARY_BUTTON } from '@/components/ui/styles'
+import { Shortcut } from '@/components/ui/kbd'
 import { CTRL } from '@/utils'
 import { formatHotkey } from '@/utils/hotkeys'
 import type { ReactNode } from 'react'
@@ -25,8 +26,7 @@ const MAX_NAME_LENGTH = 60
 /** What was removed is looked up in the original, which takes too long for a book. */
 const MAX_COMPARED_LENGTH = 60_000
 
-const LINK =
-  'shrink-0 rounded-sm font-medium text-indigo-600 hover:underline focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-indigo-300'
+const LINK = 'shrink-0 rounded-sm font-medium text-brand hover:underline focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring'
 
 /** What the dialog is opened with: a new text, or an article that the user has pasted before. */
 export type PasteSession = {
@@ -69,8 +69,7 @@ function Content(props: ContentProps) {
   const { session } = props
   return (
     <DialogContent
-      aria-describedby={undefined}
-      className="flex h-[min(42rem,calc(100vh-3rem))] w-[calc(100%-2rem)] max-w-3xl flex-col gap-0 overflow-hidden p-0 sm:rounded-xl"
+      className="flex h-[min(42rem,calc(100vh-3rem))] max-w-3xl flex-col overflow-hidden p-0"
       onOpenAutoFocus={(event) => {
         event.preventDefault()
         // Enter starts at once. Only an empty field has to have the caret.
@@ -245,13 +244,13 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
             value={name}
             maxLength={MAX_NAME_LENGTH}
             aria-label={t('article.name')}
-            className="peer block w-full truncate border-0 bg-transparent p-0 text-xl leading-8 font-semibold text-gray-900 focus:ring-0 focus:outline-hidden dark:text-gray-100"
+            className="peer block w-full truncate border-0 bg-transparent p-0 text-xl leading-8 font-semibold text-foreground focus:ring-0 focus:outline-hidden"
             onChange={(e) => keep({ ...draftRef.current, name: e.target.value })}
           />
           {/* A placeholder that changes would end the undo of the browser with each letter. */}
           <span
             translate="no"
-            className={`pointer-events-none absolute inset-0 truncate text-gray-900 peer-focus:text-gray-400 dark:text-gray-100 dark:peer-focus:text-gray-500 ${
+            className={`pointer-events-none absolute inset-0 truncate text-foreground peer-focus:text-faint-foreground ${
               name ? 'invisible' : ''
             }`}
           >
@@ -261,7 +260,7 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
       </div>
 
       {(infos.length > 0 || canCompare || message) && !isEmpty && (
-        <div className="flex shrink-0 items-center gap-4 pr-6 pb-3 pl-12 text-[13px] leading-5 text-gray-500 dark:text-gray-400">
+        <div className="flex shrink-0 items-center gap-4 pr-6 pb-3 pl-12 text-[13px] leading-5 text-muted-foreground">
           <p role="status" className="min-w-0 flex-1">
             {message && (
               <>
@@ -282,7 +281,7 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
                   key={value}
                   type="button"
                   aria-pressed={view === value}
-                  className={`h-6 rounded px-2.5 text-[13px] focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 ${
+                  className={`h-6 rounded px-2.5 text-[13px] focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring ${
                     view === value
                       ? 'bg-white font-medium text-gray-900 shadow-xs dark:bg-gray-700 dark:text-gray-100'
                       : 'hover:text-gray-900 dark:hover:text-gray-100'
@@ -301,7 +300,7 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
       )}
 
       {clutter.size > 0 && view === 'text' && (
-        <div className="mx-6 mb-2 flex shrink-0 items-center gap-4 rounded-lg bg-gray-100 py-2 pr-4 pl-6 text-[13px] text-gray-700 dark:bg-gray-900 dark:text-gray-200">
+        <div className="mx-6 mb-2 flex shrink-0 items-center gap-4 rounded-lg bg-gray-100 py-2 pr-4 pl-6 text-[13px] text-secondary-foreground dark:bg-gray-900">
           <span className="min-w-0 flex-1">{t('article.paste.clutter', { total: clutter.size })}</span>
           <button
             type="button"
@@ -331,17 +330,17 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
         </div>
       )}
 
-      <div data-scroll className="relative min-h-0 flex-1 overflow-y-auto border-t border-gray-100 pt-2 dark:border-gray-700">
+      <div data-scroll className="relative min-h-0 flex-1 overflow-y-auto border-t border-border pt-2">
         {isEmpty && (
-          <div className="pointer-events-none absolute inset-x-0 top-3 pr-6 pl-12 text-[15px] leading-7 text-gray-500 dark:text-gray-400">
+          <div className="pointer-events-none absolute inset-x-0 top-3 pr-6 pl-12 text-[15px] leading-7 text-muted-foreground">
             {hasNothing ? (
-              <p role="alert" className="text-red-600 dark:text-red-400">
+              <p role="alert" className="text-destructive">
                 {t('article.box.nothing')}
               </p>
             ) : (
               <>
                 <p>{t('article.paste.placeholder', { key: formatHotkey(PASTE_KEY) })}</p>
-                <p className="text-[13px] leading-6 text-gray-400 dark:text-gray-500">{t('article.paste.detail')}</p>
+                <p className="text-[13px] leading-6 text-faint-foreground">{t('article.paste.detail')}</p>
               </>
             )}
           </div>
@@ -352,8 +351,8 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
         {view === 'original' && original && <Original original={original} lines={lines} />}
       </div>
 
-      <div className="flex shrink-0 items-center gap-3 border-t border-gray-100 py-3 pr-6 pl-12 dark:border-gray-700">
-        <p className="min-w-0 flex-1 truncate text-[13px] text-gray-500 tabular-nums dark:text-gray-400">
+      <div className="flex shrink-0 items-center gap-3 border-t border-border py-3 pr-6 pl-12">
+        <p className="min-w-0 flex-1 truncate text-[13px] text-muted-foreground tabular-nums">
           {lines.length > 0 &&
             [
               t('article.paste.size', { words: wordCount.toLocaleString(), sentences: lines.length.toLocaleString() }),
@@ -363,15 +362,15 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
               .join(t('article.paste.comma'))}
         </p>
         {!isInText && !isEmpty && view === 'text' && (
-          <span className="flex items-center gap-1 text-[13px] text-gray-400 dark:text-gray-500">
+          <span className="flex items-center gap-1 text-[13px] text-faint-foreground">
             <IconPencil className="h-3.5 w-3.5" />
             {t('article.paste.canEdit')}
           </span>
         )}
-        <button type="button" className={`h-9! gap-2 ${PRIMARY_BUTTON}`} disabled={lines.length === 0} onClick={done}>
+        <Button type="button" className="h-9 gap-2" disabled={lines.length === 0} onClick={done}>
           {t(article ? 'article.edit.save' : sameId !== undefined ? 'article.paste.goOn' : 'article.paste.start')}
-          <kbd className="font-sans text-xs font-normal opacity-75">{kbd}</kbd>
-        </button>
+          <Shortcut keys={kbd} isOnColor />
+        </Button>
       </div>
     </div>
   )
@@ -382,10 +381,10 @@ function Original({ original, lines }: { original: string; lines: CleanLine[] })
   const { t } = useTranslation()
   const parts = useMemo(() => compareWithOriginal(original.slice(0, MAX_COMPARED_LENGTH), lines), [original, lines])
   return (
-    <div className="px-12 pt-1 pb-6 text-[15px] leading-7 wrap-break-word whitespace-pre-wrap text-gray-900 dark:text-gray-100">
+    <div className="px-12 pt-1 pb-6 text-[15px] leading-7 wrap-break-word whitespace-pre-wrap text-foreground">
       {parts.map(({ text, isRemoved }, index) =>
         isRemoved ? (
-          <s key={index} className="text-gray-400 decoration-gray-300 dark:text-gray-500 dark:decoration-gray-600">
+          <s key={index} className="text-faint-foreground decoration-gray-300 dark:decoration-gray-600">
             {text}
           </s>
         ) : (

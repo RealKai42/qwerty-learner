@@ -1,6 +1,7 @@
 import InfoPanel from '@/components/InfoPanel'
-import { GHOST_BUTTON, OUTLINE_BUTTON } from '@/components/ui/styles'
+import { Button, buttonVariants } from '@/components/ui/button'
 import { trackPromotionEvent } from '@/utils/trackEvent'
+import { cn } from '@/utils/ui'
 import { useCallback, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -32,7 +33,7 @@ export default function DictRequest() {
         <InfoPanel openState={showPanel} title={t('gallery.request.title')} onClose={onClosePanel}>
           <p>{t('gallery.request.description')}</p>
           <a
-            className={`mt-4 w-fit ${OUTLINE_BUTTON}`}
+            className={cn(buttonVariants({ variant: 'outline' }), 'mt-4 w-fit')}
             href="https://github.com/RealKai42/qwerty-learner/blob/master/docs/toBuildDict.md"
             target="_blank"
             rel="noreferrer"
@@ -41,9 +42,9 @@ export default function DictRequest() {
           </a>
         </InfoPanel>
       )}
-      <button type="button" onClick={onOpenPanel} className={GHOST_BUTTON}>
+      <Button type="button" onClick={onOpenPanel} variant="ghost">
         {t('gallery.request.button')}
-      </button>
+      </Button>
     </>
   )
 }

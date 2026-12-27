@@ -8,7 +8,7 @@ const repositories = Array.from(new Set(libraryArticles.map(({ source }) => sour
 export default function LibrarySources() {
   const { t } = useTranslation()
   return (
-    <div className="mt-6 text-[13px] leading-relaxed text-gray-500 dark:text-gray-400">
+    <div className="mt-6 text-[13px] leading-relaxed text-muted-foreground">
       <p>{t('article.sources')}</p>
       <details className="mt-1.5">
         <summary className={`w-fit cursor-pointer ${TEXT_LINK}`}>{t('article.repositories', { total: repositories.length })}</summary>

@@ -1,4 +1,5 @@
-import { ICON_BUTTON, OUTLINE_BUTTON, PANEL } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
+import { ICON_BUTTON, PANEL } from '@/components/ui/styles'
 import { db } from '@/utils/db'
 import { exportDatabase } from '@/utils/db/data-export'
 import { useFailedWordCount } from '@/utils/db/saveFailure'
@@ -48,17 +49,16 @@ function SaveFailureNotice() {
       <div role="alert" className={`${PANEL} pointer-events-auto flex max-w-xl items-center gap-3 py-2.5 pr-2 pl-4`}>
         <IconAlert className="h-5 w-5 shrink-0 text-amber-500" aria-hidden />
         <div className="text-sm">
-          <p className="font-medium text-gray-900 dark:text-gray-100">
+          <p className="font-medium text-foreground">
             {hasFailedWords ? t('saveFailure.words', { total: failedWordCount }) : t('saveFailure.place')}
           </p>
-          <p className="mt-0.5 text-gray-500 dark:text-gray-400">
-            {t(hasExportFailed ? 'settings.data.exportFailed' : 'saveFailure.detail')}
-          </p>
+          <p className="mt-0.5 text-muted-foreground">{t(hasExportFailed ? 'settings.data.exportFailed' : 'saveFailure.detail')}</p>
         </div>
         {canExport && (
-          <button
+          <Button
             type="button"
-            className={`${OUTLINE_BUTTON} shrink-0`}
+            variant="outline"
+            className="shrink-0"
             onClick={(e) => {
               // The next Space belongs to the word.
               e.currentTarget.blur()
@@ -66,7 +66,7 @@ function SaveFailureNotice() {
             }}
           >
             {t('settings.data.exportButton')}
-          </button>
+          </Button>
         )}
         <button type="button" className={ICON_BUTTON} aria-label={t('common.close')} onClick={() => setIsClosed(true)}>
           <IconX className="h-4 w-4" />

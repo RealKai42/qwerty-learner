@@ -1,6 +1,6 @@
 import SettingScroll from './SettingScroll'
+import { Button } from '@/components/ui/button'
 import { SettingChoice, SettingGroup, SettingSlider, SettingSwitch } from '@/components/ui/setting-row'
-import { OUTLINE_BUTTON } from '@/components/ui/styles'
 import { defaultFontSizeConfig } from '@/constants'
 import type { InterfaceLanguage } from '@/i18n'
 import { changeInterfaceLanguage } from '@/i18n'
@@ -51,9 +51,9 @@ export default function ViewSetting() {
           onChange={(translateFont) => setFontsizeConfig((old) => ({ ...old, translateFont }))}
         />
       </SettingGroup>
-      <button type="button" className={`${OUTLINE_BUTTON} self-start`} onClick={() => setFontsizeConfig({ ...defaultFontSizeConfig })}>
+      <Button type="button" variant="outline" className="self-start" onClick={() => setFontsizeConfig({ ...defaultFontSizeConfig })}>
         {t('settings.view.reset')}
-      </button>
+      </Button>
     </SettingScroll>
   )
 }

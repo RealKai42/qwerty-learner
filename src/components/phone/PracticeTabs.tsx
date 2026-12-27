@@ -33,7 +33,7 @@ export default function PracticeTabs({ current, onCurrent }: PracticeTabsProps) 
     goBack(navigate, 1)
   }
   return (
-    <nav aria-label={t('sentence.switch.label')} className="mr-0.5 ml-1 flex shrink-0 rounded-lg bg-gray-100 px-0.5 dark:bg-gray-800">
+    <nav aria-label={t('sentence.switch.label')} className="mr-0.5 ml-1 flex shrink-0 rounded-lg bg-muted px-0.5">
       {TABS.map(({ id, path }) => (
         <button
           key={id}

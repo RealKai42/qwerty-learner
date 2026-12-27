@@ -2,8 +2,8 @@ import SettingScroll from './SettingScroll'
 import AutoSavePanel from '@/components/BackupFolder/AutoSavePanel'
 import MergeSection, { ProgressRow } from '@/components/BackupFolder/MergeSection'
 import { useBackupMerge } from '@/components/BackupFolder/useBackupMerge'
+import { Button } from '@/components/ui/button'
 import { SettingGroup, SettingRow } from '@/components/ui/setting-row'
-import { OUTLINE_BUTTON } from '@/components/ui/styles'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { backupInfoAtom } from '@/store/backupInfoAtom'
 import { folderStateAtom, saveToFolder } from '@/utils/backup-folder'
@@ -87,13 +87,13 @@ export default function DataSetting() {
 
   return (
     <SettingScroll>
-      <div className="flex w-full items-center gap-3 rounded-xl bg-gray-50 px-4 py-3 text-left dark:bg-gray-700/50">
-        <StatusIcon className="h-6 w-6 shrink-0 text-indigo-500 dark:text-indigo-300" />
+      <div className="flex w-full items-center gap-3 rounded-xl bg-muted/60 px-4 py-3 text-left">
+        <StatusIcon className="h-6 w-6 shrink-0 text-brand" />
         <div>
-          <p className="h-6 text-[15px] font-medium text-gray-900 dark:text-gray-100">
+          <p className="h-6 text-[15px] font-medium text-foreground">
             {recordCount !== undefined && t('settings.data.recordCount', { total: recordCount.toLocaleString() })}
           </p>
-          <p className="text-[13px] text-gray-500 dark:text-gray-400">
+          <p className="text-[13px] text-muted-foreground">
             {folder.status === 'on'
               ? t('autoSave.on', { folder: folder.folderName })
               : `${t('settings.data.onlyHere')} · ${
@@ -113,15 +113,15 @@ export default function DataSetting() {
       )}
       <SettingGroup title={t('settings.data.backup')}>
         <SettingRow label={t('settings.data.exportLabel')} description={t('settings.data.exportDescription')}>
-          <button type="button" className={`${OUTLINE_BUTTON} shrink-0`} onClick={onClickExport} disabled={isBusy}>
+          <Button type="button" variant="outline" className="shrink-0" onClick={onClickExport} disabled={isBusy}>
             {t('settings.data.exportButton')}
-          </button>
+          </Button>
         </SettingRow>
         {exportProgress !== undefined && <ProgressRow label={t('settings.data.exportProgress')} progress={exportProgress} />}
         <SettingRow label={t('settings.data.importLabel')} description={t('settings.data.importDescription')}>
-          <button type="button" className={`${OUTLINE_BUTTON} shrink-0`} onClick={() => pickBackupFile(onPickBackup)} disabled={isBusy}>
+          <Button type="button" variant="outline" className="shrink-0" onClick={() => pickBackupFile(onPickBackup)} disabled={isBusy}>
             {t('settings.data.importButton')}
-          </button>
+          </Button>
         </SettingRow>
         <MergeSection merge={merge} isBusy={isBusy} onConfirm={onConfirmImport} onUndo={onUndo} />
       </SettingGroup>

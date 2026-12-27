@@ -37,8 +37,7 @@ export default function DictDialog({ dictId, openerRef, onChange }: DictDialogPr
   return (
     <Dialog open={!!dictId} onOpenChange={(isOpen) => !isOpen && onChange(undefined)}>
       <DialogContent
-        className="w-4xl max-w-[calc(100vw-2rem)] rounded-xl! p-7"
-        aria-describedby={undefined}
+        className="max-w-4xl p-7"
         onCloseAutoFocus={(event) => {
           event.preventDefault()
           if (openerRef.current instanceof HTMLElement) openerRef.current.focus({ preventScroll: true })

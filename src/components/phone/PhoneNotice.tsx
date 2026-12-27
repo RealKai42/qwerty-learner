@@ -14,8 +14,8 @@ export default function PhoneNotice({ title, detail, actions }: NoticeProps) {
       className="flex min-h-0 flex-1 flex-col justify-end px-column pb-[calc(1.25rem+env(safe-area-inset-bottom))] text-center"
     >
       <div className="flex flex-1 flex-col justify-center">
-        <p className="text-xl font-semibold text-gray-900 dark:text-gray-100">{title}</p>
-        <p className="mt-1.5 text-[15px] leading-relaxed text-balance text-gray-500 dark:text-gray-400">{detail}</p>
+        <p className="text-xl font-semibold text-foreground">{title}</p>
+        <p className="mt-1.5 text-[15px] leading-relaxed text-balance text-muted-foreground">{detail}</p>
       </div>
       <div className="flex flex-col gap-2.5">
         {actions.map(({ text, onClick }, i) => (

@@ -2,7 +2,7 @@ import AiPrompt from './AiPrompt'
 import type { FileProblem } from './readFile'
 import { readFile } from './readFile'
 import type { ReadingNotes } from './sheetsToText'
-import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import type { ChangeEvent } from 'react'
 import { useEffect, useRef, useState } from 'react'
@@ -102,7 +102,7 @@ export default function InputStep({ text, notes, onNotes, onChange, onNext }: In
 
   return (
     <div className="customized-scrollbar -mx-3 mt-3 flex min-h-0 flex-1 flex-col overflow-y-auto px-3 pb-4">
-      <p className="text-sm leading-6 text-gray-600 dark:text-gray-300">{t('importDict.input.lead')}</p>
+      <p className="text-sm leading-6 text-secondary-foreground">{t('importDict.input.lead')}</p>
       <textarea
         ref={textRef}
         value={text}
@@ -120,17 +120,17 @@ export default function InputStep({ text, notes, onNotes, onChange, onNext }: In
         onKeyDown={(event) => {
           if (event.key === 'Enter' && (event.metaKey || event.ctrlKey) && hasText) onNext()
         }}
-        className={`mt-3 min-h-48 w-full flex-1 resize-none rounded-lg border bg-white px-4 py-3 font-mono text-sm leading-6 text-gray-900 placeholder:text-gray-400 focus:ring-2 focus:ring-indigo-400 focus:outline-hidden dark:bg-gray-900 dark:text-gray-100 dark:placeholder:text-gray-500 ${
+        className={`mt-3 min-h-48 w-full flex-1 resize-none rounded-lg border bg-background px-4 py-3 font-mono text-sm leading-6 text-foreground placeholder:text-faint-foreground focus:ring-2 focus:ring-ring focus:outline-hidden ${
           isOver ? 'border-indigo-400 ring-2 ring-indigo-400' : 'border-gray-200 dark:border-gray-700'
         }`}
       />
       {problem && (
-        <p role="alert" className="mt-2 text-sm text-red-600 dark:text-red-400">
+        <p role="alert" className="mt-2 text-sm text-destructive">
           {t(`importDict.input.problem.${problem}`)}
         </p>
       )}
       {remarks.length > 0 && (
-        <ul role="status" className="mt-2 text-sm leading-6 text-gray-600 dark:text-gray-300">
+        <ul role="status" className="mt-2 text-sm leading-6 text-secondary-foreground">
           {remarks.map((remark) => (
             <li key={remark}>{remark}</li>
           ))}
@@ -144,19 +144,17 @@ export default function InputStep({ text, notes, onNotes, onChange, onNext }: In
           className="hidden"
           onChange={onChoose}
         />
-        <button type="button" className={OUTLINE_BUTTON} onClick={() => fileRef.current?.click()}>
+        <Button type="button" variant="outline" onClick={() => fileRef.current?.click()}>
           <IconFileText className="mr-1.5 -ml-0.5 h-4 w-4" aria-hidden />
           {t('importDict.input.chooseFile')}
-        </button>
-        <span className="text-[13px] text-gray-500 dark:text-gray-400">
-          {t(isReading ? 'importDict.input.reading' : 'importDict.input.fileHint')}
-        </span>
-        <span className="ml-auto text-[13px] text-gray-500 tabular-nums dark:text-gray-400">
+        </Button>
+        <span className="text-[13px] text-muted-foreground">{t(isReading ? 'importDict.input.reading' : 'importDict.input.fileHint')}</span>
+        <span className="ml-auto text-[13px] text-muted-foreground tabular-nums">
           {lineCount > 0 && t('importDict.input.lines', { count: lineCount })}
         </span>
-        <button type="button" className={PRIMARY_BUTTON} disabled={!hasText} onClick={onNext}>
+        <Button type="button" disabled={!hasText} onClick={onNext}>
           {t('importDict.input.next')}
-        </button>
+        </Button>
       </div>
       <AiPrompt />
     </div>

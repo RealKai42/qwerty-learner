@@ -25,7 +25,7 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
         <Figure title={t('analysis.pairs.title', { fast: pairs.fast[0].pair, slow: pairs.slow[0].pair })} note={t('analysis.pairs.note')}>
           {(['fast', 'slow'] as const).map((kind) => (
             <div key={kind} className="mb-3">
-              <p className="mb-1 text-sm text-gray-500 dark:text-gray-400">{t(`analysis.pairs.${kind}`)}</p>
+              <p className="mb-1 text-sm text-muted-foreground">{t(`analysis.pairs.${kind}`)}</p>
               <Bars
                 bars={pairs[kind].map(({ pair, time }) => ({ name: pair, value: time, text: formatSeconds(time) }))}
                 max={pairs.slow[0].time}
@@ -37,7 +37,7 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
       )}
       {words.length > 0 && (
         <Figure title={t('analysis.pauses.title')} note={t('analysis.pauses.note')} share="pauses">
-          <ul className="text-[22px] leading-10 text-gray-900 dark:text-gray-100">
+          <ul className="text-[22px] leading-10 text-foreground">
             {words.map(({ word, times, usual, longest }) => (
               <li key={word} data-tip={`${word}\n${t('analysis.pauses.tip', { time: formatSeconds(longest) })}`}>
                 {Array.from(word).map((letter, i) => (

@@ -93,15 +93,10 @@ export function ExampleText({ example, word, showTrans, isWordHidden }: ExampleT
   return (
     <>
       {/* The translator of a browser puts its own elements in place of the text. React then fails to change a part of the sentence, so another sentence is another element. */}
-      <p
-        key={example.en}
-        lang="en"
-        translate="no"
-        className="text-[0.95em] leading-normal text-gray-600 dark:text-gray-300 phone:text-[1em]"
-      >
+      <p key={example.en} lang="en" translate="no" className="text-[0.95em] leading-normal text-secondary-foreground phone:text-[1em]">
         <Sentence example={example} word={word} isWordHidden={isWordHidden} />
       </p>
-      <p className="mt-0.5 text-[0.8em] leading-normal text-gray-500 dark:text-gray-400 phone:text-[0.867em]">
+      <p className="mt-0.5 text-[0.8em] leading-normal text-muted-foreground phone:text-[0.867em]">
         {showTrans && <span className="mr-2.5">{example.zh}</span>}
         <Source example={example} />
       </p>
@@ -117,7 +112,7 @@ function Sentence({ example, word, isWordHidden }: { example: WordExample; word:
         if (!isWord) return text
         if (isWordHidden) return <span key={index} className="mx-0.5 inline-block w-[4em] border-b border-current" />
         return (
-          <strong key={index} className="font-semibold text-gray-900 dark:text-white">
+          <strong key={index} className="font-semibold text-foreground">
             {text}
           </strong>
         )

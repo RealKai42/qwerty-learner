@@ -100,6 +100,16 @@ window.addEventListener(
   true,
 )
 window.addEventListener('focusin', ({ target }) => isTabbing && target && tabbedControls.add(target))
+let lastLeft: { element: EventTarget | null; at: number } = { element: null, at: -Infinity }
+window.addEventListener('focusout', ({ target }) => (lastLeft = { element: target, at: performance.now() }))
+
+/** What gets the focus back when a dialog closes. Many buttons give up the focus as they open one. */
+export function findOpener(): Element | null {
+  const { activeElement: element } = document
+  if (element && element !== document.body) return element
+  const { element: left, at } = lastLeft
+  return left instanceof Element && tabbedControls.has(left) && performance.now() - at < 200 ? left : null
+}
 
 /**
  * Whether the user went to a button or link with Tab. One that has the focus for another reason, such as the button of

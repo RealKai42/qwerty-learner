@@ -1,12 +1,13 @@
 import type { groupedWordRecords } from './type'
-import { GHOST_BUTTON, MENU_ITEM, PANEL } from '@/components/ui/styles'
+import { buttonVariants } from '@/components/ui/button'
+import { Menu, MenuContent, MenuItem, MenuTrigger } from '@/components/ui/menu'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { toLookupUrl } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { showNotice } from '@/store/noticeAtom'
 import type { Word } from '@/typings'
+import { cn } from '@/utils/ui'
 import { wordListFetcher } from '@/utils/wordListFetcher'
-import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
 import type { FC } from 'react'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -117,21 +118,15 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
   }
 
   return (
-    <DropdownMenu.Root>
-      <DropdownMenu.Trigger className={`phone:px-3! ${GHOST_BUTTON}`} disabled={isExporting}>
+    <Menu>
+      <MenuTrigger className={cn(buttonVariants({ variant: 'ghost' }), 'phone:px-3')} disabled={isExporting}>
         {t(isExporting ? 'errorBook.exporting' : 'errorBook.export')}
-      </DropdownMenu.Trigger>
-      <DropdownMenu.Portal>
-        <DropdownMenu.Content align="end" sideOffset={6} className={`${PANEL} z-40 w-40 p-1.5`}>
-          <DropdownMenu.Item className={MENU_ITEM} onSelect={() => handleExport('xlsx')}>
-            {t('wordBook.format.xlsx')}
-          </DropdownMenu.Item>
-          <DropdownMenu.Item className={MENU_ITEM} onSelect={() => handleExport('csv')}>
-            {t('wordBook.format.csv')}
-          </DropdownMenu.Item>
-        </DropdownMenu.Content>
-      </DropdownMenu.Portal>
-    </DropdownMenu.Root>
+      </MenuTrigger>
+      <MenuContent align="end" className="w-40">
+        <MenuItem onSelect={() => handleExport('xlsx')}>{t('wordBook.format.xlsx')}</MenuItem>
+        <MenuItem onSelect={() => handleExport('csv')}>{t('wordBook.format.csv')}</MenuItem>
+      </MenuContent>
+    </Menu>
   )
 }
 

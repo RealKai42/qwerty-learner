@@ -17,10 +17,10 @@ export function Section({ id, title, note, actions, share, children }: HeadingPr
       <div className="flex flex-wrap items-start gap-x-4 gap-y-3">
         <div className="min-w-[16rem] flex-1">
           <div className="flex items-start">
-            <h2 className="text-xl leading-7 font-semibold text-gray-900 dark:text-gray-100">{title}</h2>
+            <h2 className="text-xl leading-7 font-semibold text-foreground">{title}</h2>
             {share && <ShareButton kind={share} title={title} />}
           </div>
-          {note && <p className="mt-0.5 text-sm text-gray-500 dark:text-gray-400">{note}</p>}
+          {note && <p className="mt-0.5 text-sm text-muted-foreground">{note}</p>}
         </div>
         {actions}
       </div>
@@ -36,10 +36,10 @@ export function Figure({ title, note, actions, share, children }: HeadingProps &
       <div className="flex items-start gap-4">
         <div className="min-w-0 flex-1">
           <div className="flex items-start">
-            <h3 className="text-[15px] leading-6 font-semibold text-gray-900 dark:text-gray-100">{title}</h3>
+            <h3 className="text-[15px] leading-6 font-semibold text-foreground">{title}</h3>
             {share && <ShareButton kind={share} title={title} className="-my-0.5" />}
           </div>
-          {note && <p className="text-sm text-gray-500 dark:text-gray-400">{note}</p>}
+          {note && <p className="text-sm text-muted-foreground">{note}</p>}
         </div>
         {actions}
       </div>
@@ -56,8 +56,8 @@ export function Totals({ totals }: { totals: Total[] }) {
     <dl className="mt-6 flex flex-wrap gap-x-12 gap-y-3 phone:justify-between phone:gap-x-6">
       {totals.map(({ name, value, unit }) => (
         <div key={name} className="flex flex-col-reverse">
-          <dt className="text-sm text-gray-500 dark:text-gray-400">{name}</dt>
-          <dd className="flex items-baseline text-[28px] leading-9 font-semibold text-gray-900 tabular-nums dark:text-gray-100">
+          <dt className="text-sm text-muted-foreground">{name}</dt>
+          <dd className="flex items-baseline text-[28px] leading-9 font-semibold text-foreground tabular-nums">
             {value}
             {unit && <span className="ml-1 text-[15px] leading-none font-medium">{unit}</span>}
           </dd>
@@ -75,14 +75,14 @@ type SwitchProps<T> = { label: string; value: T; options: { value: T; name: stri
 
 export function Switch<T extends string | number>({ label, value, options, onChange }: SwitchProps<T>) {
   return (
-    <div role="group" aria-label={label} className="flex shrink-0 gap-0.5 rounded-lg bg-gray-100 p-0.5 dark:bg-gray-800">
+    <div role="group" aria-label={label} className="flex shrink-0 gap-0.5 rounded-lg bg-muted p-0.5">
       {options.map((option) => (
         <button
           key={option.value}
           type="button"
           aria-pressed={option.value === value}
           onClick={() => onChange(option.value)}
-          className="h-7 rounded-md px-3 text-sm whitespace-nowrap text-gray-600 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 aria-pressed:bg-white aria-pressed:font-medium aria-pressed:text-gray-900 aria-pressed:shadow-xs dark:text-gray-300 dark:aria-pressed:bg-gray-700 dark:aria-pressed:text-gray-100 phone:h-11 phone:px-4 phone:text-[15px]"
+          className="h-7 rounded-md px-3 text-sm whitespace-nowrap text-secondary-foreground focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring aria-pressed:bg-white aria-pressed:font-medium aria-pressed:text-foreground aria-pressed:shadow-xs dark:aria-pressed:bg-gray-700 phone:h-11 phone:px-4 phone:text-[15px]"
         >
           {option.name}
         </button>

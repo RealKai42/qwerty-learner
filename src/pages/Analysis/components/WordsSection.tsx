@@ -6,7 +6,7 @@ import GrowthChart from './GrowthChart'
 import RecallChart, { getRecallPoints } from './RecallChart'
 import { Columns, Section, Totals } from './Section'
 import WordDots from './WordDots'
-import { PRIMARY_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
 import { useReviewCount, useStartReview } from '@/pages/Typing/components/DailyReview/useDailyReview'
 import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -26,9 +26,9 @@ function ReviewButton() {
     if (!(await startReview())) setRevision((old) => old + 1)
   }
   return (
-    <button type="button" className={`phone:-ml-1.5 ${PRIMARY_BUTTON}`} onClick={start}>
+    <Button type="button" className="phone:-ml-1.5" onClick={start}>
       {t('dailyReview.start', { total: count })}
-    </button>
+    </Button>
   )
 }
 
@@ -74,15 +74,15 @@ export default function WordsSection({ stats, today }: { stats: Stats; today: nu
             aria-pressed={stage === selectedStage}
             data-tip={t(`analysis.stageDetail.${stage}`)}
             onClick={() => setSelectedStage((old) => (old === stage ? undefined : stage))}
-            className="flex h-8 items-center gap-2 rounded-md px-2 text-sm text-gray-600 hover:bg-gray-100 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 aria-pressed:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-800 dark:aria-pressed:bg-gray-800 phone:h-11"
+            className="flex h-8 items-center gap-2 rounded-md px-2 text-sm text-secondary-foreground hover:bg-accent focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring aria-pressed:bg-accent phone:h-11"
           >
             <span className="h-2.5 w-2.5 rounded-full" style={{ background: `var(--stage-${stage})` }} />
             {t(`analysis.stage.${stage}`)}
-            <span className="font-medium text-gray-900 tabular-nums dark:text-gray-100">{formatNumber(counts[stage])}</span>
+            <span className="font-medium text-foreground tabular-nums">{formatNumber(counts[stage])}</span>
           </button>
         ))}
       </div>
-      <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">{t('analysis.words.stages')}</p>
+      <p className="mt-1 text-sm text-muted-foreground">{t('analysis.words.stages')}</p>
 
       <Totals totals={totals} />
 

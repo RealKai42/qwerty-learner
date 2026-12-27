@@ -5,6 +5,7 @@ import WordRow, { getWrittenWord } from './WordRow'
 import { useLoadPastRecords, useOftenWrong } from './useOftenWrong'
 import Drawer from '@/components/Drawer'
 import { SidebarButton } from '@/components/PracticeSidebar'
+import { DialogTitle } from '@/components/ui/dialog'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { getDictionaryName } from '@/i18n/dictionary'
@@ -13,7 +14,6 @@ import type { WordWithIndex } from '@/typings'
 import { getChapterName } from '@/utils'
 import { useWordsInWordBook } from '@/utils/db/word-book'
 import { isControlChosenByKeyboard } from '@/utils/hotkeys'
-import { Dialog } from '@headlessui/react'
 import { useAtomValue } from 'jotai'
 import type { RefObject } from 'react'
 import { useContext, useEffect, useRef, useState } from 'react'
@@ -57,11 +57,8 @@ export default function WordList({ skippedCount, emptyText }: WordListProps) {
     <>
       <SidebarButton Icon={ListIcon} text={t('sidebar.wordList')} label={t('header.wordList')} onClick={openModal} />
 
-      <Drawer open={isOpen} onClose={closeModal} initialFocus={focusRef} classNames="max-w-[calc(100vw-3rem)] bg-white dark:bg-gray-800">
-        <Dialog.Title
-          as="h3"
-          className="flex items-center justify-between py-3 pr-3 pl-5 text-[17px] leading-6 font-semibold text-gray-900 dark:text-gray-100"
-        >
+      <Drawer open={isOpen} onClose={closeModal} initialFocus={focusRef}>
+        <DialogTitle className="flex items-center justify-between py-3 pr-3 pl-5">
           {title}
           <button
             type="button"
@@ -72,7 +69,7 @@ export default function WordList({ skippedCount, emptyText }: WordListProps) {
           >
             <IconX className="h-5 w-5" />
           </button>
-        </Dialog.Title>
+        </DialogTitle>
         <List skippedCount={skippedCount} emptyText={emptyText} focusRef={focusRef} />
       </Drawer>
     </>
@@ -168,11 +165,7 @@ export function List({ skippedCount, emptyText, focusRef, isNarrow = false }: Li
 
   if (isEmpty) {
     return (
-      <div
-        ref={focusRef as RefObject<HTMLDivElement>}
-        tabIndex={-1}
-        className="px-5 text-sm text-gray-500 focus:outline-hidden dark:text-gray-400"
-      >
+      <div ref={focusRef as RefObject<HTMLDivElement>} tabIndex={-1} className="px-5 text-sm text-muted-foreground focus:outline-hidden">
         {emptyText}
       </div>
     )
@@ -180,11 +173,11 @@ export function List({ skippedCount, emptyText, focusRef, isNarrow = false }: Li
 
   return (
     <>
-      <div className="-mt-1 flex flex-wrap items-center gap-x-3 px-5 text-[13px] leading-5 text-gray-500 dark:text-gray-400">
+      <div className="-mt-1 flex flex-wrap items-center gap-x-3 px-5 text-[13px] leading-5 text-muted-foreground">
         <span>{t('wordList.place', { number: currentIndex + 1, total: words.length })}</span>
         {wrongCount > 0 && (
           <span className="flex items-center gap-1.5">
-            <span className="h-1.5 w-1.5 rounded-full bg-red-500 dark:bg-red-400" />
+            <span className="h-1.5 w-1.5 rounded-full bg-destructive" />
             {t('wordList.mistakes', { wrong: wrongCount })}
           </span>
         )}

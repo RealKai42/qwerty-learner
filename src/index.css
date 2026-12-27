@@ -3,11 +3,11 @@
 @import 'tailwindcss/theme.css' layer(theme);
 @import 'tailwindcss/preflight.css' layer(base);
 @import './styles/theme.css';
+@import './styles/tokens.css';
 @import 'tw-animate-css';
 /* In the same layer as the utilities, and before them: a utility on the element wins, unless the selector here is more specific. */
 @import './styles/components.css' layer(utilities);
 
-@plugin '@headlessui/tailwindcss';
 @plugin '@tailwindcss/forms';
 
 @source './**/*.{ts,tsx}';
@@ -24,7 +24,7 @@
   ::after,
   ::backdrop,
   ::file-selector-button {
-    border-color: var(--color-gray-200);
+    border-color: var(--color-border);
   }
   ::placeholder {
     color: var(--color-gray-400);
@@ -41,13 +41,9 @@
       sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    background-color: #fff;
+    background-color: var(--color-background);
     color: #000;
     user-select: none;
-  }
-
-  html.dark body {
-    @apply bg-gray-900;
   }
 
   /* Theme follows the `dark` class, not the OS. A dark OS otherwise paints
@@ -74,9 +70,16 @@
   }
 
   /* On a phone, only what is in the page scrolls, so that the bars of the browser stay where they are. */
+  html.phone-page {
+    /* Not on the body too. Everything in it is fixed, so it has no height, and an iPhone would cut off the windows over the page. */
+    overflow: hidden;
+  }
+  html.phone-page body[data-scroll-locked] {
+    /* An open window of Radix would hide it there again. */
+    overflow: visible !important;
+  }
   html.phone-page,
   html.phone-page body {
-    overflow: hidden;
     overscroll-behavior: none;
   }
   html.phone {

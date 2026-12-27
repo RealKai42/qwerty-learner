@@ -8,7 +8,7 @@ test.beforeEach(async ({ page }) => {
 
 test('opens the list of the words in the chapter', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'CET-4 第 1 章' })).toBeVisible()
-  await expect(page.locator('#headlessui-portal-root').getByText('cancel', { exact: true })).toBeVisible()
+  await expect(page.getByRole('dialog').getByText('cancel', { exact: true })).toBeVisible()
 })
 
 test('closes the list', async ({ page }) => {

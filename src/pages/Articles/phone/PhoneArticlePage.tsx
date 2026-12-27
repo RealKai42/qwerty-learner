@@ -174,10 +174,10 @@ function Practice({ later, action, notice, onListen, ...props }: PracticeProps) 
         isWhole &&
         heading && (
           <>
-            <h1 translate="no" className="text-[17px] leading-snug font-semibold wrap-break-word text-gray-900 dark:text-gray-100">
+            <h1 translate="no" className="text-[17px] leading-snug font-semibold wrap-break-word text-foreground">
               {heading}
             </h1>
-            {library && <p className="text-[13px] text-gray-500 dark:text-gray-400">{getByline(library, i18n.language === 'en')}</p>}
+            {library && <p className="text-[13px] text-muted-foreground">{getByline(library, i18n.language === 'en')}</p>}
           </>
         )
       }
@@ -196,9 +196,7 @@ function Practice({ later, action, notice, onListen, ...props }: PracticeProps) 
           isPast: results.has(id),
           note: end && (
             <>
-              <span className="shrink-0 font-medium text-green-700 dark:text-green-400">
-                {t('article.partDone', { number: end.number })}
-              </span>
+              <span className="shrink-0 font-medium text-success">{t('article.partDone', { number: end.number })}</span>
               <span className="truncate">
                 {`${end.wpm} WPM · ${end.accuracy}%`}
                 {end.words.length > 0 && ` · ${t('article.stuck')} `}

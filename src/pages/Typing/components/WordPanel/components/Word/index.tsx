@@ -42,7 +42,7 @@ import { keepInterruptedWord } from '@/utils/db/interruptedWords'
 import type { IWordRecord } from '@/utils/db/record'
 import type { WordDraft } from '@/utils/db/wordDraft'
 import { createWordDraft } from '@/utils/db/wordDraft'
-import { formatHotkey, isControlChosenByKeyboard, withHotkey } from '@/utils/hotkeys'
+import { formatHotkey, isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { readImePunctuation } from '@/utils/inputMethod'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
 import { useAtomValue } from 'jotai'
@@ -764,7 +764,8 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
               canUsePreloaded
               ref={wordPronunciationIconRef}
               label={t('common.playPronunciation')}
-              tooltip={withHotkey(t('common.playPronunciation'), hotkeyConfig.pronounce)}
+              tooltip={t('common.playPronunciation')}
+              hotkey={hotkeyConfig.pronounce}
               className={ICON_BUTTON}
               iconClassName="h-[18px] w-[18px]"
             />

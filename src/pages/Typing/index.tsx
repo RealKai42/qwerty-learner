@@ -17,7 +17,7 @@ import TypingProvider from './store/TypingProvider'
 import { donationDialogAtom, useChapterInvite } from '@/components/Donation'
 import PageContent from '@/components/PageContent'
 import PracticeSidebar from '@/components/PracticeSidebar'
-import { PRIMARY_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { preloadPages } from '@/pages'
@@ -292,11 +292,11 @@ const App: React.FC = () => {
                 <AllKnown key={currentChapter} total={chapterWords.length} />
               ) : isLoading && error ? (
                 <div role="alert" className="flex flex-col items-center gap-2 text-center">
-                  <p className="text-lg font-medium text-gray-700 dark:text-gray-200">{t('practice.loadFailed')}</p>
-                  <p className="text-sm text-gray-500 dark:text-gray-400">{t('practice.loadFailedDetail')}</p>
-                  <button type="button" className={`mt-2 ${PRIMARY_BUTTON}`} onClick={retry}>
+                  <p className="text-lg font-medium text-secondary-foreground">{t('practice.loadFailed')}</p>
+                  <p className="text-sm text-muted-foreground">{t('practice.loadFailedDetail')}</p>
+                  <Button type="button" className="mt-2" onClick={retry}>
                     {t('common.retry')}
-                  </button>
+                  </Button>
                 </div>
               ) : isLoading ? (
                 <div className="flex flex-col items-center justify-center">

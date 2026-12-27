@@ -35,10 +35,10 @@ export default function HomeScreenTip() {
   }
 
   return (
-    <section className="mt-5 rounded-xl bg-gray-50 p-4 dark:bg-gray-800">
-      <h3 className="text-[15px] font-semibold text-gray-900 dark:text-gray-100">{t('phone.homeScreen.title')}</h3>
-      <p className="mt-1 text-sm leading-relaxed text-gray-600 dark:text-gray-300">{t('phone.homeScreen.detail')}</p>
-      {hasFailed && <p className="mt-1 text-sm text-red-600 dark:text-red-400">{t('settings.data.exportFailed')}</p>}
+    <section className="mt-5 rounded-xl bg-muted/60 p-4">
+      <h3 className="text-[15px] font-semibold text-foreground">{t('phone.homeScreen.title')}</h3>
+      <p className="mt-1 text-sm leading-relaxed text-secondary-foreground">{t('phone.homeScreen.detail')}</p>
+      {hasFailed && <p className="mt-1 text-sm text-destructive">{t('settings.data.exportFailed')}</p>}
       <div className="mt-3 grid grid-cols-2 gap-2">
         <button
           type="button"

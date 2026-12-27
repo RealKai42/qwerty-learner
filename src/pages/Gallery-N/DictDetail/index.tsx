@@ -12,10 +12,10 @@ import PracticedWords from './PracticedWords'
 import { SheetBody } from '@/components/phone/Sheet'
 import SheetChoice from '@/components/phone/SheetChoice'
 import { PHONE_BUTTON, PHONE_PRIMARY_BUTTON, toPill } from '@/components/phone/styles'
+import { Button, buttonVariants } from '@/components/ui/button'
 import { DialogTitle } from '@/components/ui/dialog'
-import { FOCUS_RING, GHOST_BUTTON, PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
-import { Tabs, TabsContent } from '@/components/ui/tabs'
-import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group'
+import { Segmented } from '@/components/ui/segmented'
+import { FOCUS_RING } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { getDictionaryName } from '@/i18n/dictionary'
@@ -23,6 +23,7 @@ import type { Dictionary } from '@/typings'
 import { getChapterName } from '@/utils'
 import { isCustomDictId } from '@/utils/db/custom-dict-db'
 import range from '@/utils/range'
+import { cn } from '@/utils/ui'
 import { wordListFetcher } from '@/utils/wordListFetcher'
 import { useCallback, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -79,19 +80,10 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
   const startChosen = (index: number) => openChapter(dict.id, { chapter: index, progress: place?.progress ?? null }, true)
   const hasTabs = errorWordData.length > 0
 
-  const handleTabChange = useCallback(
-    (value: Tab) => {
-      if (value !== curTab) {
-        setCurTab(value)
-      }
-    },
-    [curTab],
-  )
-
   const bodyRef = useRef<HTMLDivElement>(null)
   const [height, setHeight] = useState<number>()
-  const primary = isPhone ? PHONE_PRIMARY_BUTTON : PRIMARY_BUTTON
-  const secondary = isPhone ? PHONE_BUTTON : SECONDARY_BUTTON
+  const primary = isPhone ? PHONE_PRIMARY_BUTTON : buttonVariants()
+  const secondary = isPhone ? PHONE_BUTTON : buttonVariants({ variant: 'secondary' })
   const actions = !isPlaceLoading && curTab === Tab.Chapters && (
     <>
       {isAtEnd && (
@@ -118,26 +110,28 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
   const neighbors = (previous || next) && (
     <div className="-my-0.5 flex">
       {previous && (
-        <button
+        <Button
           type="button"
-          className={`gap-1! px-2! ${GHOST_BUTTON}`}
+          variant="ghost"
+          className="gap-1 px-2"
           title={getDictionaryName(previous.dictionary)}
           onClick={() => onOpen(previous.dictionary.id)}
         >
           <IconChevronLeft className="h-4 w-4" aria-hidden />
           {previous.name}
-        </button>
+        </Button>
       )}
       {next && (
-        <button
+        <Button
           type="button"
-          className={`gap-1! px-2! ${GHOST_BUTTON}`}
+          variant="ghost"
+          className="gap-1 px-2"
           title={getDictionaryName(next.dictionary)}
           onClick={() => onOpen(next.dictionary.id)}
         >
           {next.name}
           <IconChevronRight className="h-4 w-4" aria-hidden />
-        </button>
+        </Button>
       )}
     </div>
   )
@@ -150,7 +144,7 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
     return (
       <div ref={bodyRef} className="flex min-h-0 flex-1 flex-col" style={{ flexBasis: height }}>
         <SheetBody footer={actions}>
-          <p className="text-[15px] leading-6 text-gray-500 dark:text-gray-400">{summary}</p>
+          <p className="text-[15px] leading-6 text-muted-foreground">{summary}</p>
           <FirstWords dictionary={dict} />
           <PracticedWords dictionary={dict} />
           {neighbors && <div className="mt-2 -ml-2">{neighbors}</div>}
@@ -186,44 +180,38 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
   return (
     <div className="flex min-w-0 flex-col text-gray-800 dark:text-gray-300">
       <div className="flex flex-wrap items-start gap-x-3 pr-8">
-        <DialogTitle className="mr-auto text-[22px] leading-8 font-semibold text-gray-900 dark:text-gray-100">
-          {getDictionaryName(dict)}
-        </DialogTitle>
+        <DialogTitle className="mr-auto text-[22px] leading-8 font-semibold text-foreground">{getDictionaryName(dict)}</DialogTitle>
         {neighbors}
       </div>
       {isCustomDictId(dict.id) && (
-        <Link to={`/own-dict?id=${dict.id}`} state={nextPageState} className={`absolute top-3.5 right-14 ${GHOST_BUTTON}`}>
+        <Link
+          to={`/own-dict?id=${dict.id}`}
+          state={nextPageState}
+          className={cn(buttonVariants({ variant: 'ghost' }), 'absolute top-3.5 right-14')}
+        >
           <IconPencil className="mr-1.5 -ml-0.5 h-4 w-4" aria-hidden />
           {t('gallery.edit')}
         </Link>
       )}
-      <p className="mt-0.5 text-[15px] text-gray-500 dark:text-gray-400">{summary}</p>
+      <p className="mt-0.5 text-[15px] text-muted-foreground">{summary}</p>
       <FirstWords dictionary={dict} />
       <PracticedWords dictionary={dict} />
       <div className="mt-4 mb-3.5 flex items-center justify-between gap-3">
-        <ToggleGroup
-          type="single"
-          value={curTab}
-          onValueChange={handleTabChange}
-          aria-label={t('gallery.content')}
-          className="shrink-0 justify-start gap-1"
-        >
-          {(hasTabs ? tabs : tabs.slice(0, 1)).map(({ value, name }) => (
-            <ToggleGroupItem
-              key={value}
-              value={value}
-              disabled={curTab === value}
-              className="h-8 px-3 text-gray-600 disabled:opacity-100 data-[state=on]:text-gray-900 dark:text-gray-300 dark:data-[state=on]:bg-gray-700 dark:data-[state=on]:text-gray-100"
-            >
-              {t(name)}
-            </ToggleGroupItem>
-          ))}
-        </ToggleGroup>
+        {hasTabs ? (
+          <Segmented
+            label={t('gallery.content')}
+            options={tabs.map(({ value, name }) => ({ value, name: t(name) }))}
+            value={curTab}
+            onChange={setCurTab}
+          />
+        ) : (
+          <h3 className="text-[15px] font-medium text-foreground">{t('gallery.chapters')}</h3>
+        )}
         {actions && <div className="flex min-w-0 gap-2">{actions}</div>}
       </div>
       {/* With tabs, the height stays the same in each of them. */}
-      <Tabs value={curTab} className={`w-full ${hasTabs ? 'h-[min(30rem,60vh)]' : ''}`}>
-        <TabsContent value={Tab.Chapters} className="mt-0 h-full">
+      <div className={`w-full ${hasTabs ? 'h-[min(30rem,60vh)]' : ''}`}>
+        {curTab === Tab.Chapters && (
           <ChapterList
             dictionary={dict}
             current={chapter}
@@ -231,14 +219,10 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
             className={hasTabs ? 'max-h-full' : 'max-h-[min(30rem,60vh)]'}
             onOpen={startChosen}
           />
-        </TabsContent>
-        <TabsContent value={Tab.Errors} className="mt-0 h-full">
-          {mistakes}
-        </TabsContent>
-        <TabsContent value={Tab.Review} className="mt-0 h-full">
-          <ReviewDetail errorData={errorWordData} dict={dict} />
-        </TabsContent>
-      </Tabs>
+        )}
+        {curTab === Tab.Errors && mistakes}
+        {curTab === Tab.Review && <ReviewDetail errorData={errorWordData} dict={dict} />}
+      </div>
     </div>
   )
 }
@@ -282,10 +266,10 @@ function FirstWords({ dictionary: { url } }: { dictionary: Dictionary }) {
     .join(t('gallery.wordSeparator'))
 
   return (
-    <p className="mt-2 h-5 truncate text-sm leading-5 text-gray-700 dark:text-gray-200">
+    <p className="mt-2 h-5 truncate text-sm leading-5 text-secondary-foreground">
       {text && (
         <>
-          <span className="text-gray-500 dark:text-gray-400">{t('gallery.firstWords')}</span>
+          <span className="text-muted-foreground">{t('gallery.firstWords')}</span>
           {text}
         </>
       )}

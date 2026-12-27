@@ -1,7 +1,7 @@
 import DictionaryCard, { getOwnDescription } from './DictionaryCard'
 import type { DictPractice } from './hooks/useDictPractices'
 import { findKnownNames } from './searchDictionaries'
-import { SECONDARY_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
 import { getDictionaryName, getTagName } from '@/i18n/dictionary'
 import type { Dictionary } from '@/typings'
 import type { KeyboardEvent } from 'react'
@@ -68,17 +68,17 @@ const DictSearchResults = forwardRef<HTMLDivElement, DictSearchResultsProps>(fun
     const names = knownNames.length > 0 ? knownNames : t('gallery.search.examples').split('|')
     return (
       <div className="flex flex-col items-center gap-2 px-4 pt-20 pb-16 text-center">
-        <p role="status" className="max-w-full text-lg font-medium wrap-break-word text-gray-700 dark:text-gray-200">
+        <p role="status" className="max-w-full text-lg font-medium wrap-break-word text-secondary-foreground">
           {t('gallery.search.noResults', { query: query.trim() })}
         </p>
-        <p className="text-sm text-gray-500 dark:text-gray-400">
+        <p className="text-sm text-muted-foreground">
           {t(knownNames.length > 0 ? 'gallery.search.tryKnownName' : 'gallery.search.tryExample')}
         </p>
         <div className="mt-2 flex flex-wrap justify-center gap-2">
           {names.map((name) => (
-            <button key={name} type="button" className={SECONDARY_BUTTON} onClick={() => onSearch(name)}>
+            <Button key={name} type="button" variant="secondary" onClick={() => onSearch(name)}>
               {name}
-            </button>
+            </Button>
           ))}
         </div>
       </div>
@@ -87,7 +87,7 @@ const DictSearchResults = forwardRef<HTMLDivElement, DictSearchResultsProps>(fun
 
   return (
     <div className="pt-1 pb-6">
-      <div className="flex items-center justify-between gap-4 text-[13px] text-gray-500 dark:text-gray-400">
+      <div className="flex items-center justify-between gap-4 text-[13px] text-muted-foreground">
         <p role="status">{t('gallery.search.count', { count: results.length })}</p>
         <p className="hidden sm:block">{t('gallery.search.keys')}</p>
       </div>

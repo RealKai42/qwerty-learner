@@ -7,7 +7,7 @@ import { useTranslation } from 'react-i18next'
 export default function ArticleSource({ library, className = '' }: { library: LibraryArticle; className?: string }) {
   const { t, i18n } = useTranslation()
   return (
-    <p className={`text-[13px] text-gray-500 dark:text-gray-400 ${className}`}>
+    <p className={`text-[13px] text-muted-foreground ${className}`}>
       {t('article.result.source', { by: getByline(library, i18n.language === 'en') })}{' '}
       <a href={library.source} target="_blank" rel="noreferrer" className={`underline underline-offset-2 ${TEXT_LINK}`}>
         {library.source.replace('https://github.com/', '')}

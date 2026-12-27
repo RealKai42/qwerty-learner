@@ -105,8 +105,9 @@ test('the list of chapters ends with a whole row', async ({ page }) => {
   await expect(list).toBeVisible()
   const cut = await list.evaluate((element) => {
     const bottom = element.getBoundingClientRect().bottom - element.clientTop
-    return [...element.children].map((row) => row.getBoundingClientRect()).filter((box) => box.top < bottom - 1 && box.bottom > bottom + 1)
-      .length
+    return [...element.querySelectorAll('[role="option"]')]
+      .map((row) => row.getBoundingClientRect())
+      .filter((box) => box.top < bottom - 1 && box.bottom > bottom + 1).length
   })
   expect(cut).toBe(0)
 })

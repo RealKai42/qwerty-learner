@@ -35,7 +35,7 @@ export default function Switcher() {
       <PronunciationSwitcher />
       <LoopWordSwitcher />
       <WordDictationSwitcher />
-      <Tooltip content={translationLabel} placement="bottom">
+      <Tooltip content={t('hotkeys.actions.toggleTranslation')} hotkey={hotkeyConfig.toggleTranslation} placement="bottom">
         <button
           className={`${TOOL_BUTTON} ${status?.isTransVisible ? TOOL_ON : TOOL_OFF}`}
           type="button"
@@ -50,7 +50,7 @@ export default function Switcher() {
           <span className={TOOL_LABEL}>{t('header.translation')}</span>
         </button>
       </Tooltip>
-      <span aria-hidden="true" className="mx-1 hidden h-4 w-px bg-gray-200 md:block dark:bg-gray-700" />
+      <span aria-hidden="true" className="mx-1 hidden h-4 w-px bg-border md:block" />
       <MoreMenu />
       <Tooltip content={t('settings.title')} placement="bottom">
         <Setting />

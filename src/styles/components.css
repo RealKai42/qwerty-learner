@@ -16,10 +16,14 @@
   mask-image: linear-gradient(#000 calc(100% - 24px), transparent);
 }
 
-/* The list of chapters ends with a whole row. Browsers without round() keep the plain height. */
-.chapter-options {
-  max-height: 60vh !important;
-  max-height: calc(round(down, 60vh - 6px, 2rem) + 6px) !important;
+/* A list to choose from ends with a whole row, below 6px of padding and the border. Browsers without round() keep the plain height. */
+.select-list {
+  max-height: min(60vh, var(--radix-select-content-available-height));
+  max-height: calc(round(down, min(60vh, var(--radix-select-content-available-height)) - 8px, 2rem) + 8px);
+}
+/* Radix hides the scrollbar. */
+.select-list > [data-radix-select-viewport] {
+  scrollbar-width: thin !important;
 }
 
 .icon {
@@ -27,42 +31,20 @@
 }
 
 .tooltip {
-  @apply rounded-md bg-gray-800 px-2 py-1 text-xs whitespace-nowrap text-white shadow-md dark:bg-gray-700 dark:text-gray-100;
+  @apply flex items-center gap-2 rounded-md bg-gray-800 px-2 py-1 text-xs whitespace-nowrap text-white shadow-lg dark:bg-gray-700 dark:text-gray-100;
 }
 
 .switch-root {
-  @apply relative inline-flex h-[22px] w-[38px] shrink-0 cursor-pointer items-center rounded-full bg-gray-300 transition-colors duration-200 ease-in-out focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 dark:bg-gray-600 dark:focus-visible:ring-offset-gray-800;
+  @apply relative inline-flex h-[22px] w-[38px] shrink-0 cursor-pointer items-center rounded-full bg-gray-300 transition-colors duration-200 ease-in-out focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 dark:bg-gray-600 dark:focus-visible:ring-offset-gray-800;
 }
-.switch-root[data-headlessui-state='checked'] {
-  @apply bg-indigo-600 dark:bg-indigo-500;
+.switch-root[data-state='checked'] {
+  @apply bg-primary;
 }
 .switch-thumb {
   @apply pointer-events-none inline-block h-[18px] w-[18px] translate-x-0.5 transform rounded-full bg-white shadow-sm ring-0 transition duration-200 ease-in-out;
 }
-[data-headlessui-state='checked'] .switch-thumb {
+.switch-thumb[data-state='checked'] {
   @apply translate-x-[18px];
-}
-
-.listbox-button {
-  @apply relative h-8 w-full cursor-pointer rounded-md border border-gray-200 bg-white pr-9 pl-3 text-left text-sm focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:border-gray-600 dark:bg-gray-700;
-}
-.listbox-button span:nth-of-type(1) {
-  @apply block truncate text-gray-800 dark:text-gray-100;
-}
-.listbox-button span:nth-of-type(2) {
-  @apply pointer-events-none absolute inset-y-0 right-0 flex items-center pr-2 text-gray-500 focus:outline-hidden dark:text-gray-300;
-}
-.listbox-options {
-  @apply absolute mt-1 max-h-60 w-full overflow-auto rounded-lg border border-gray-200 bg-white p-1 text-sm shadow-lg focus:outline-hidden dark:border-gray-600 dark:bg-gray-700;
-}
-.listbox-options > li {
-  @apply relative cursor-pointer rounded-md py-1.5 pr-3 pl-8 text-gray-700 select-none dark:text-gray-200 ui-active:bg-gray-100 dark:ui-active:bg-gray-600;
-}
-.listbox-options > li > span:first-child {
-  @apply block truncate font-normal ui-selected:font-medium;
-}
-.listbox-options-icon {
-  @apply absolute inset-y-0 left-0 flex items-center pl-2 text-indigo-600 dark:text-indigo-300;
 }
 
 .slider {
@@ -73,13 +55,13 @@
   @apply pointer-events-none opacity-40;
 }
 .slider > span:nth-child(1) {
-  @apply relative h-1 grow rounded-full bg-gray-200 dark:bg-gray-600;
+  @apply relative h-1 grow rounded-full bg-border;
 }
 .slider > span:nth-child(1) > span:nth-child(1) {
-  @apply absolute h-full rounded-full bg-indigo-600 dark:bg-indigo-400;
+  @apply absolute h-full rounded-full bg-primary;
 }
 .slider > span:nth-child(2) {
-  @apply block h-[18px] w-[18px] cursor-pointer rounded-full border border-gray-300 bg-white shadow-[0_1px_3px_rgb(0_0_0/0.25)] focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:border-transparent;
+  @apply block h-[18px] w-[18px] cursor-pointer rounded-full border border-gray-300 bg-white shadow-[0_1px_3px_rgb(0_0_0/0.25)] focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring dark:border-transparent;
 }
 
 /* A finger needs 44 pixels. */
@@ -101,4 +83,40 @@ html.phone .slider {
 }
 html.phone .slider:not([data-disabled]) > span:nth-child(2) {
   @apply pointer-events-auto touch-none;
+}
+
+/* What is behind a window over the page. */
+.window-overlay[data-state='open'] {
+  @apply animate-in duration-200 ease-out fade-in-0;
+}
+.window-overlay[data-state='closed'] {
+  @apply animate-out duration-150 ease-in fade-out-0;
+}
+
+/*
+ * A sheet of a phone comes up a little and leaves the same way. It moves with `translate`, because a finger that pulls it
+ * down has moved it with `transform`.
+ */
+.sheet[data-state='open'] {
+  animation: sheet-in 200ms ease-out;
+}
+.sheet[data-state='closed'] {
+  animation: sheet-out 150ms ease-in forwards;
+}
+@keyframes sheet-in {
+  from {
+    opacity: 0;
+    translate: 0 var(--sheet-way, 2rem);
+  }
+}
+@keyframes sheet-out {
+  to {
+    opacity: 0;
+    translate: 0 var(--sheet-way, 2rem);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sheet {
+    --sheet-way: 0px;
+  }
 }

@@ -54,25 +54,25 @@ export default function TextResults(props: TextResultsProps) {
     >
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-column pt-4 pb-3">
         <div className="flex items-start gap-2">
-          <h2 className="min-w-0 flex-1 text-[22px] leading-snug font-semibold text-balance text-gray-900 dark:text-gray-100">{title}</h2>
+          <h2 className="min-w-0 flex-1 text-[22px] leading-snug font-semibold text-balance text-foreground">{title}</h2>
           {shareSource && <ShareResultButton source={shareSource} isIcon className={PHONE_ICON_BUTTON} />}
         </div>
-        <p className="mt-0.5 text-sm wrap-break-word text-gray-500 dark:text-gray-400">{place}</p>
+        <p className="mt-0.5 text-sm wrap-break-word text-muted-foreground">{place}</p>
         {facts.length > 0 && (
           <dl className="mt-4 flex justify-between gap-2 pr-2">
             {facts.map(({ value, name, before }) => (
               <div key={name} className="flex flex-col">
-                <dt className="order-2 text-[13px] text-gray-500 dark:text-gray-400">{name}</dt>
-                <dd className="order-1 text-[22px] leading-8 font-semibold text-gray-900 tabular-nums dark:text-gray-100">{value}</dd>
-                {before && <dd className="order-3 text-[13px] text-gray-500 tabular-nums dark:text-gray-400">{before}</dd>}
+                <dt className="order-2 text-[13px] text-muted-foreground">{name}</dt>
+                <dd className="order-1 text-[22px] leading-8 font-semibold text-foreground tabular-nums">{value}</dd>
+                {before && <dd className="order-3 text-[13px] text-muted-foreground tabular-nums">{before}</dd>}
               </div>
             ))}
           </dl>
         )}
         {troubleWords.length > 0 && (
           <>
-            <h3 className="mt-5 text-[15px] font-semibold text-gray-900 dark:text-gray-100">{t('sentence.result.trouble')}</h3>
-            <ul className="mt-1.5 divide-y divide-gray-200 border-y border-gray-200 dark:divide-gray-700 dark:border-gray-700">
+            <h3 className="mt-5 text-[15px] font-semibold text-foreground">{t('sentence.result.trouble')}</h3>
+            <ul className="mt-1.5 divide-y divide-border border-y border-border">
               {troubleWords.map((word) => (
                 <TroubleWordRow key={word.word} {...word} known={findMeaning?.(word.word)} />
               ))}
@@ -80,7 +80,7 @@ export default function TextResults(props: TextResultsProps) {
           </>
         )}
         {notes.some(Boolean) && (
-          <div className="mt-4 flex flex-col gap-1 text-[15px] leading-relaxed text-gray-700 dark:text-gray-300">
+          <div className="mt-4 flex flex-col gap-1 text-[15px] leading-relaxed text-secondary-foreground">
             {notes.map((note, index) => note && <p key={index}>{note}</p>)}
           </div>
         )}
@@ -89,7 +89,7 @@ export default function TextResults(props: TextResultsProps) {
         <BackupReminder className="mt-4" />
         <SupportButton />
       </div>
-      <div className="shrink-0 border-t border-gray-200 px-column pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] dark:border-gray-700">
+      <div className="shrink-0 border-t border-border px-column pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
         <div className="grid grid-cols-2 gap-2.5 low:flex low:*:flex-1">
           {others.map(({ text, onClick }, i) => (
             <button
@@ -128,11 +128,11 @@ function TroubleWordRow({ word, count, isPeeked, known }: TroubleWord & { known?
           >
             {word}
           </p>
-          <p className="text-sm text-gray-500 dark:text-gray-400">
+          <p className="text-sm text-muted-foreground">
             {count > 0 ? t('sentence.result.mistakes', { total: count }) : t(isPeeked ? 'sentence.result.peeked' : 'sentence.result.slow')}
           </p>
         </div>
-        {found && <p className="mt-0.5 line-clamp-2 text-sm leading-snug text-gray-600 dark:text-gray-300">{found.text}</p>}
+        {found && <p className="mt-0.5 line-clamp-2 text-sm leading-snug text-secondary-foreground">{found.text}</p>}
       </div>
       {found && (
         <span className="-my-1 -mr-2 [&_button]:h-11 [&_button]:w-11">

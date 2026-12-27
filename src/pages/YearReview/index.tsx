@@ -4,7 +4,7 @@ import { loadShareFonts } from '@/components/ShareCard/fonts'
 import type { Assets } from '@/components/ShareCard/paint'
 import { loadLogo, measure } from '@/components/ShareCard/paint'
 import { usePicture } from '@/components/ShareCard/usePicture'
-import { OUTLINE_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
@@ -81,13 +81,13 @@ export default function YearReview() {
   if (!isTime || (stats && !hasEnoughDays)) return <Navigate to="/analysis" replace />
   if (posters && assets) return <Pictures posters={posters} assets={assets} now={now} onClose={close} />
   return (
-    <main className="flex h-screen flex-col items-center justify-center gap-5 text-gray-600 dark:text-gray-300">
+    <main className="flex h-screen flex-col items-center justify-center gap-5 text-secondary-foreground">
       {stats === null || hasFailed ? (
         <>
           <p role="alert">{t(stats === null ? 'errorBook.loadFailed' : 'share.failed')}</p>
-          <button type="button" className={OUTLINE_BUTTON} onClick={close}>
+          <Button type="button" variant="outline" onClick={close}>
             {t('common.close')}
-          </button>
+          </Button>
         </>
       ) : (
         <p role="status" className="animate-[fadeIn_0.2s_0.3s_both] text-sm">

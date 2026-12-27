@@ -67,7 +67,7 @@ const DraftEditor = forwardRef<DraftEditorHandle, DraftEditorProps>(function Dra
 
   return (
     <div className="relative min-h-full pt-1 pb-6">
-      <div ref={layerRef} aria-hidden className={`${textStyle} pointer-events-none text-gray-900 select-none dark:text-gray-100`}>
+      <div ref={layerRef} aria-hidden className={`${textStyle} pointer-events-none text-foreground select-none`}>
         {texts.map((row, index) => (
           <Row key={index} text={row} kind={rows[index]?.kind ?? 'empty'} number={rows[index]?.number} isMarked={marked.has(index)} />
         ))}
@@ -95,7 +95,7 @@ const DraftEditor = forwardRef<DraftEditorHandle, DraftEditorProps>(function Dra
 export default DraftEditor
 
 /** What is not, or may not be, in the practice. */
-const GONE = 'text-gray-400 dark:text-gray-500'
+const GONE = 'text-faint-foreground'
 
 type RowProps = DraftRow & { text: string; isMarked: boolean }
 

@@ -265,7 +265,7 @@ for (const [width, height] of [
     // It comes in from above.
     await page.waitForTimeout(1200)
     const { sheet, text, area, lowest } = await name.evaluate((text) => {
-      const sheet = text.closest('[id^="headlessui-dialog-panel"]') as HTMLElement
+      const sheet = text.closest('[role="dialog"]') as HTMLElement
       const group = sheet.querySelector('[role="radiogroup"]') as HTMLElement
       return {
         sheet: sheet.getBoundingClientRect().top,

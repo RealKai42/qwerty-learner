@@ -44,9 +44,7 @@ export default function SheetChoice({ isCurrent, isDone, isWide, disabled, label
       } ${FOCUS_RING}`}
     >
       <span className="truncate">{children}</span>
-      {isDone && (
-        <IconCheck role="img" aria-label={t('phone.practiced')} className="h-3.5 w-3.5 shrink-0 text-green-700 dark:text-green-400" />
-      )}
+      {isDone && <IconCheck role="img" aria-label={t('phone.practiced')} className="h-3.5 w-3.5 shrink-0 text-success" />}
     </button>
   )
 }

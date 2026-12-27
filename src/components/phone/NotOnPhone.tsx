@@ -17,10 +17,8 @@ export default function NotOnPhone({ page }: NotOnPhoneProps) {
     <PageFrame title={t(`phone.notHere.${page}.title`)} onClose={practice}>
       <div className="flex min-h-0 flex-1 flex-col pb-[calc(1rem+env(safe-area-inset-bottom))]">
         <div className="flex flex-1 flex-col justify-center px-3 text-center">
-          <p className="text-xl font-semibold text-gray-900 dark:text-gray-100">{t(`phone.notHere.${page}.reason`)}</p>
-          <p className="mt-2 text-[15px] leading-relaxed text-balance text-gray-500 dark:text-gray-400">
-            {t(`phone.notHere.${page}.detail`)}
-          </p>
+          <p className="text-xl font-semibold text-foreground">{t(`phone.notHere.${page}.reason`)}</p>
+          <p className="mt-2 text-[15px] leading-relaxed text-balance text-muted-foreground">{t(`phone.notHere.${page}.detail`)}</p>
         </div>
         <div className="flex flex-col gap-2.5">
           <CopyAddress

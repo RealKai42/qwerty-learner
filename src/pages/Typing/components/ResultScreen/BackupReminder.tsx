@@ -1,7 +1,8 @@
 import { autoSaveDialogAtom } from '@/components/BackupFolder/AutoSaveDialog'
 import { daysBetween } from '@/components/Donation/rules'
 import { donationHistoryAtom, inviteStateAtom } from '@/components/Donation/store'
-import { OUTLINE_BUTTON, TEXT_LINK } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
+import { TEXT_LINK } from '@/components/ui/styles'
 import type { BackupInfo } from '@/store/backupInfoAtom'
 import { backupInfoAtom, readBackupInfo } from '@/store/backupInfoAtom'
 import { folderStateAtom, isFolderSupported, resumeFolder } from '@/utils/backup-folder'
@@ -30,7 +31,7 @@ function isBackupDue(count: number, { backupAt, backupCount = 0, remindAfter, is
   return backupAt === undefined || (daysBetween(backupAt, now) >= DAYS_AFTER_BACKUP && count - backupCount >= RECORDS_AFTER_BACKUP)
 }
 
-const LINE = 'flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-gray-500 dark:text-gray-400'
+const LINE = 'flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-muted-foreground'
 
 /** Enter still goes to the next chapter. */
 const leaveButton = (event: React.MouseEvent<HTMLButtonElement>) => event.currentTarget.blur()
@@ -58,9 +59,9 @@ function FolderLine({ className }: { className: string }) {
     <div role="status" data-backup-line className={`${LINE} ${className}`}>
       <IconFolder className="h-[18px] w-[18px] shrink-0" />
       <span>{t(status === 'paused' ? 'result.folderPaused' : 'result.folderFailed', { folder: folderName })}</span>
-      <button
+      <Button
         type="button"
-        className={OUTLINE_BUTTON}
+        variant="outline"
         disabled={isAsking}
         onClick={(event) => {
           leaveButton(event)
@@ -68,7 +69,7 @@ function FolderLine({ className }: { className: string }) {
         }}
       >
         {t(status === 'paused' ? 'autoSave.resume' : 'result.folderLook')}
-      </button>
+      </Button>
     </div>
   )
 }
@@ -139,9 +140,9 @@ function Reminder({ className }: { className: string }) {
       </span>
       {status !== 'saved' && (
         <>
-          <button
+          <Button
             type="button"
-            className={OUTLINE_BUTTON}
+            variant="outline"
             disabled={status === 'saving'}
             onClick={(event) => {
               leaveButton(event)
@@ -149,7 +150,7 @@ function Reminder({ className }: { className: string }) {
             }}
           >
             {t(hasFolder ? 'result.setUpAutoSave' : 'result.turnOnAutoDownload')}
-          </button>
+          </Button>
           <button
             type="button"
             className={TEXT_LINK}

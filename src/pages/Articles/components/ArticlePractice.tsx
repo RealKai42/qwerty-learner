@@ -39,12 +39,12 @@ export default function ArticlePractice(props: ArticlePracticeProps) {
     if (!end) return <GoOnKey text={t(line === indexes.length - 1 ? 'sentence.showResult' : 'sentence.nextLine')} />
     return (
       <>
-        <span className="shrink-0 font-medium text-green-700 dark:text-green-400">{t('article.partDone', { number: end.number })}</span>
+        <span className="shrink-0 font-medium text-success">{t('article.partDone', { number: end.number })}</span>
         <span className="truncate">{`${end.wpm} WPM · ${end.accuracy}%`}</span>
         {end.words.length > 0 && (
           <span className="truncate">
             {t('article.stuck')}{' '}
-            <strong lang="en" translate="no" className="font-mono font-semibold text-gray-900 dark:text-gray-100">
+            <strong lang="en" translate="no" className="font-mono font-semibold text-foreground">
               {end.words.join(', ')}
             </strong>
           </span>

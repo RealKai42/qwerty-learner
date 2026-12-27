@@ -28,25 +28,25 @@ export default function DictionaryCard({ dictionary, practice, isCurrent, descri
       aria-current={isCurrent}
       onClick={() => onOpen(dictionary.id)}
       // A search can find hundreds. The ones out of view are not laid out until they are scrolled to.
-      className={`flex h-23 flex-col rounded-lg border border-gray-200 px-4 py-3 text-left transition-colors [content-visibility:auto] hover:bg-gray-100 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:border-gray-700 dark:hover:bg-gray-800 phone:h-auto ${
+      className={`flex h-23 flex-col rounded-lg border px-4 py-3 text-left [content-visibility:auto] hover:bg-accent focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring active:bg-accent phone:h-auto ${
         isMarked ? 'ring-2 ring-indigo-400' : ''
       }`}
     >
       <span
-        className="w-full truncate text-[15px] leading-5 font-medium text-gray-900 dark:text-gray-100 phone:line-clamp-2 phone:text-[17px] phone:leading-snug phone:whitespace-normal"
+        className="w-full truncate text-[15px] leading-5 font-medium text-foreground phone:line-clamp-2 phone:text-[17px] phone:leading-snug phone:whitespace-normal"
         title={name}
       >
         {name}
       </span>
       {shownDescription && (
         <span
-          className="mt-0.5 w-full truncate text-[13px] leading-5 text-gray-500 dark:text-gray-400 phone:line-clamp-2 phone:whitespace-normal"
+          className="mt-0.5 w-full truncate text-[13px] leading-5 text-muted-foreground phone:line-clamp-2 phone:whitespace-normal"
           title={shownDescription}
         >
           {shownDescription}
         </span>
       )}
-      <span className="mt-auto flex w-full items-center gap-3 text-[13px] leading-5 text-gray-500 tabular-nums dark:text-gray-400 phone:pt-1.5">
+      <span className="mt-auto flex w-full items-center gap-3 text-[13px] leading-5 text-muted-foreground tabular-nums phone:pt-1.5">
         <span>{t('common.wordCount', { total: dictionary.length })}</span>
         {practice?.isFinished ? (
           <span className="ml-auto flex items-center gap-1 text-indigo-700 dark:text-indigo-200">
@@ -58,12 +58,12 @@ export default function DictionaryCard({ dictionary, practice, isCurrent, descri
             {isCurrent && practice && <span className="text-indigo-700 dark:text-indigo-200">{t('gallery.current')}</span>}
             {progress > 0 && (
               <span
-                className="ml-auto h-1 w-16 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700"
+                className="ml-auto h-1 w-16 overflow-hidden rounded-full bg-border"
                 role="img"
                 aria-label={t('gallery.progress', { done: practice?.practicedChapterCount, total: chapterCount })}
                 title={t('gallery.progress', { done: practice?.practicedChapterCount, total: chapterCount })}
               >
-                <span className="block h-full rounded-full bg-indigo-600 dark:bg-indigo-400" style={{ width: `${progress}%` }} />
+                <span className="block h-full rounded-full bg-primary" style={{ width: `${progress}%` }} />
               </span>
             )}
           </>

@@ -1,11 +1,13 @@
 import { TypingDispatchContext, TypingStateActionType } from '../store'
 import Tooltip from '@/components/Tooltip'
+import { focusAtFirst } from '@/components/ui/dialog'
+import { GROW } from '@/components/ui/menu'
 import { PANEL, TOOL_BUTTON, TOOL_OFF, TOOL_ON } from '@/components/ui/styles'
 import { classNames } from '@/utils'
-import { blurUnlessTabbed } from '@/utils/hotkeys'
-import { Popover, Transition } from '@headlessui/react'
+import { blurUnlessTabbed, returnFocusIfTabbed } from '@/utils/hotkeys'
+import { Popover } from 'radix-ui'
 import type { ReactNode } from 'react'
-import { Fragment, useContext, useEffect } from 'react'
+import { useContext, useEffect, useRef, useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 
 type ToolPopoverProps = {
@@ -21,46 +23,37 @@ type ToolPopoverProps = {
 
 /** A toolbar button that opens a small panel of settings. */
 export default function ToolPopover({ label, button, isOn = false, buttonClassName, align = 'center', children }: ToolPopoverProps) {
+  const [isOpen, setIsOpen] = useState(false)
+  const triggerRef = useRef<HTMLButtonElement>(null)
   return (
-    <Popover className="relative">
-      {({ open, close }) => (
-        <>
-          <Tooltip content={label} placement="bottom">
-            <Popover.Button
-              className={classNames(
-                TOOL_BUTTON,
-                isOn ? TOOL_ON : TOOL_OFF,
-                open ? 'bg-gray-100 dark:bg-gray-800' : '',
-                buttonClassName ?? '',
-              )}
-              // A focused button would take the next Space from the word.
-              onFocus={(e) => blurUnlessTabbed(e.currentTarget)}
-              aria-label={label}
-            >
-              {button}
-            </Popover.Button>
-          </Tooltip>
-          {open && <PanelKeyboard onClose={close} />}
-          <Transition
-            as={Fragment}
-            enter="transition ease-out duration-150"
-            enterFrom="opacity-0 motion-safe:-translate-y-1"
-            enterTo="opacity-100 translate-y-0"
-            leave="transition ease-in duration-100"
-            leaveFrom="opacity-100 translate-y-0"
-            leaveTo="opacity-0 motion-safe:-translate-y-1"
-          >
-            <Popover.Panel
-              role="dialog"
-              aria-label={label}
-              className={`absolute top-full z-30 mt-1.5 ${align === 'end' ? 'right-0' : 'left-1/2 -translate-x-1/2'}`}
-            >
-              <div className={`${PANEL} w-72 px-4 py-1.5 select-none`}>{children}</div>
-            </Popover.Panel>
-          </Transition>
-        </>
-      )}
-    </Popover>
+    <Popover.Root open={isOpen} onOpenChange={setIsOpen}>
+      <Tooltip content={label} placement="bottom">
+        <Popover.Trigger
+          ref={triggerRef}
+          className={classNames(TOOL_BUTTON, isOn ? TOOL_ON : TOOL_OFF, isOpen ? 'bg-accent' : '', buttonClassName ?? '')}
+          // A focused button would take the next Space from the word.
+          onFocus={(e) => blurUnlessTabbed(e.currentTarget)}
+          aria-label={label}
+        >
+          {button}
+        </Popover.Trigger>
+      </Tooltip>
+      {isOpen && <PanelKeyboard onClose={() => setIsOpen(false)} />}
+      <Popover.Portal>
+        <Popover.Content
+          aria-label={label}
+          align={align}
+          sideOffset={6}
+          collisionPadding={8}
+          // The panel has the focus, and Tab goes on from there. A switch would take the next Space.
+          onOpenAutoFocus={(event) => focusAtFirst(event, 'window')}
+          onCloseAutoFocus={(event) => returnFocusIfTabbed(event, triggerRef.current)}
+          className={`${PANEL} ${GROW} z-40 w-72 px-4 py-1.5 select-none focus:outline-hidden`}
+        >
+          {children}
+        </Popover.Content>
+      </Popover.Portal>
+    </Popover.Root>
   )
 }
 

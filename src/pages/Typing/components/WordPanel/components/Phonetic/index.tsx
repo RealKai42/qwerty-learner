@@ -18,7 +18,7 @@ function Phonetic({ word }: PhoneticProps) {
   const ukphone = stripPhoneticMarks(word.ukphone)
 
   return (
-    <div className={`text-center text-[15px] font-normal text-gray-500 dark:text-gray-400 ${isTextSelectable && 'select-text'}`}>
+    <div className={`text-center text-[15px] font-normal text-muted-foreground ${isTextSelectable && 'select-text'}`}>
       {phoneticConfig.type === 'us' && usphone && <span>{`${t('phonetic.us')} [${usphone}]`}</span>}
       {phoneticConfig.type === 'uk' && ukphone && <span>{`${t('phonetic.uk')} [${ukphone}]`}</span>}
     </div>

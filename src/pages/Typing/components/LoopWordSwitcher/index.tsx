@@ -1,12 +1,11 @@
 import ToolPopover from '../ToolPopover'
+import { RadioList } from '@/components/ui/radio-list'
 import { TOOL_ICON } from '@/components/ui/styles'
 import { loopWordConfigAtom } from '@/store'
 import type { LoopWordTimesOption } from '@/typings'
-import { RadioGroup } from '@headlessui/react'
 import type { TFunction } from 'i18next'
 import { useAtom } from 'jotai'
 import { useTranslation } from 'react-i18next'
-import IconCheck from '~icons/tabler/check'
 import IconRepeat from '~icons/tabler/repeat'
 
 export const LOOP_TIMES: LoopWordTimesOption[] = [1, 3, 5, 8, Number.MAX_SAFE_INTEGER]
@@ -32,21 +31,12 @@ export default function LoopWordSwitcher() {
         </>
       }
     >
-      <RadioGroup value={loopTimes} onChange={(times: number) => setLoopWordConfig((old) => ({ ...old, times }))}>
-        <RadioGroup.Label className="block py-2 text-[13px] font-medium text-gray-500 dark:text-gray-400">
-          {t('header.loopTimes')}
-        </RadioGroup.Label>
-        {LOOP_TIMES.map((times) => (
-          <RadioGroup.Option
-            key={times}
-            value={times}
-            className="-mx-2 flex h-9 cursor-pointer items-center justify-between rounded-md px-2 text-[15px] text-gray-800 hover:bg-gray-100 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 dark:text-gray-100 dark:hover:bg-gray-700"
-          >
-            {getLoopName(t, times)}
-            <IconCheck className="hidden h-4 w-4 text-indigo-600 dark:text-indigo-300 ui-checked:block" />
-          </RadioGroup.Option>
-        ))}
-      </RadioGroup>
+      <RadioList
+        title={t('header.loopTimes')}
+        options={LOOP_TIMES.map((value) => ({ value, name: getLoopName(t, value) }))}
+        value={loopTimes}
+        onChange={(times) => setLoopWordConfig((old) => ({ ...old, times }))}
+      />
     </ToolPopover>
   )
 }

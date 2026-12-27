@@ -13,7 +13,7 @@ test('changes a hotkey, and the old one stops working', async ({ page }) => {
   await openHotkeySettings(page)
   await recorder(page, '开关默写模式').click()
   await page.keyboard.press('Alt+d')
-  await expect(recorder(page, '开关默写模式')).toHaveText(/^(Alt|Option) \+ D$/)
+  await expect(recorder(page, '开关默写模式')).toHaveAccessibleName(/当前为 (Alt|Option) \+ D$/)
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
 
@@ -35,7 +35,7 @@ test('rejects a plain letter and a hotkey in use, and Esc keeps the dialog open'
   await expect(page.getByRole('alert')).toContainText('由浏览器使用')
   await page.keyboard.press('Escape')
   await expect(page.getByRole('alert')).toHaveCount(0)
-  await expect(recorder(page, '播放发音')).toHaveText(/ \+ J$/)
+  await expect(recorder(page, '播放发音')).toHaveAccessibleName(/ \+ J$/)
 })
 
 test('clears a hotkey and restores the defaults', async ({ page }) => {
@@ -43,7 +43,7 @@ test('clears a hotkey and restores the defaults', async ({ page }) => {
   await page.getByRole('button', { name: '清除快捷键：上一个单词' }).click()
   await expect(recorder(page, '上一个单词')).toHaveText('未设置')
   await page.getByRole('button', { name: '恢复默认快捷键' }).click()
-  await expect(recorder(page, '上一个单词')).toHaveText(/Shift \+ ←$/)
+  await expect(recorder(page, '上一个单词')).toHaveAccessibleName(/Shift \+ ←$/)
 })
 
 test('shows the hidden word only while the hotkey is held', async ({ page }) => {

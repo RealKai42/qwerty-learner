@@ -88,13 +88,13 @@ function Place({ name, detail, shortDetail, onClick }: PracticePlace & { onClick
       disabled={!onClick}
       onClick={onClick}
       aria-label={[name, detail].filter(Boolean).join(' ')}
-      className={`flex h-[52px] min-w-0 flex-1 flex-col items-start justify-center rounded-lg px-2 text-left enabled:active:bg-gray-100 dark:enabled:active:bg-gray-800 low:h-11 ${FOCUS_RING}`}
+      className={`flex h-[52px] min-w-0 flex-1 flex-col items-start justify-center rounded-lg px-2 text-left enabled:active:bg-accent low:h-11 ${FOCUS_RING}`}
     >
-      <span ref={nameRef} className={`${look} text-gray-900 dark:text-gray-100`}>
+      <span ref={nameRef} className={`${look} text-foreground`}>
         {name}
       </span>
       {detail && (
-        <span className="flex max-w-full items-center gap-0.5 text-[13px] leading-4 text-gray-500 dark:text-gray-400">
+        <span className="flex max-w-full items-center gap-0.5 text-[13px] leading-4 text-muted-foreground">
           <span ref={detailRef} className="truncate">
             {(isDetailLong && shortDetail) || detail}
           </span>

@@ -17,8 +17,9 @@ import PageContent from '@/components/PageContent'
 import { PageLoading } from '@/components/PageShell'
 import PracticeSidebar from '@/components/PracticeSidebar'
 import Tooltip from '@/components/Tooltip'
+import { Button } from '@/components/ui/button'
 import { SettingSwitch } from '@/components/ui/setting-row'
-import { OUTLINE_BUTTON, PRIMARY_BUTTON, TOOL_BUTTON, TOOL_ICON, TOOL_OFF } from '@/components/ui/styles'
+import { TOOL_BUTTON, TOOL_ICON, TOOL_OFF } from '@/components/ui/styles'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import BrandMenu from '@/pages/Typing/components/BrandMenu'
@@ -100,15 +101,15 @@ export default function ArticlePage({ id }: { id: string }) {
         <PageContent className="flex min-h-0 w-full flex-1 flex-col items-center" isReady={!page.isLoading}>
           {status === 'failed' ? (
             <div role="alert" className="flex flex-1 flex-col items-center justify-center gap-2 pb-16 text-center">
-              <p className="text-lg font-medium text-gray-700 dark:text-gray-200">{t('article.loadFailed')}</p>
-              <p className="text-sm text-gray-500 dark:text-gray-400">{t('practice.loadFailedDetail')}</p>
+              <p className="text-lg font-medium text-secondary-foreground">{t('article.loadFailed')}</p>
+              <p className="text-sm text-muted-foreground">{t('practice.loadFailedDetail')}</p>
               <div className="mt-2 flex gap-2">
-                <button type="button" className={PRIMARY_BUTTON} onClick={page.reload}>
+                <Button type="button" onClick={page.reload}>
                   {t('common.retry')}
-                </button>
-                <button type="button" className={OUTLINE_BUTTON} onClick={() => leave()}>
+                </Button>
+                <Button type="button" variant="outline" onClick={() => leave()}>
                   {t('article.back')}
-                </button>
+                </Button>
               </div>
             </div>
           ) : page.isLoading || !article || !practice ? (

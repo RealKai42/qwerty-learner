@@ -86,17 +86,17 @@ export default function WeChatStep({ amount, onClose, onDrawn, onSaved, others }
             )}
           </div>
         </div>
-        <ol className="space-y-2.5 pt-4 pb-1 text-[15px] leading-[22px] text-gray-800 dark:text-gray-200 low:my-auto low:pt-0">
+        <ol className="space-y-2.5 pt-4 pb-1 text-[15px] leading-[22px] text-foreground low:my-auto low:pt-0">
           {[first, 'donate.phone.stepScan', 'donate.phone.stepReturn'].map((step, index) => (
             <li key={index} className="flex gap-2.5">
               <span
                 aria-hidden
-                className="flex h-[22px] w-[22px] shrink-0 items-center justify-center rounded-full bg-indigo-50 text-[13px] font-semibold text-indigo-600 dark:bg-indigo-500/20 dark:text-indigo-300"
+                className="flex h-[22px] w-[22px] shrink-0 items-center justify-center rounded-full bg-brand-soft text-[13px] font-semibold text-brand"
               >
                 {index + 1}
               </span>
               {index === 0 ? (
-                <span role="status" className={saving === 'idle' ? '' : 'font-medium text-indigo-600 dark:text-indigo-300'}>
+                <span role="status" className={saving === 'idle' ? '' : 'font-medium text-brand'}>
                   {t(step)}
                 </span>
               ) : (

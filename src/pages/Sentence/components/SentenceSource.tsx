@@ -12,7 +12,7 @@ export default function SentenceSource({ tatoeba }: Pick<WordExample, 'tatoeba'>
       target="_blank"
       rel="noreferrer"
       title={t(edited ? 'example.tatoebaEdited' : 'example.tatoeba', { author, zhAuthor })}
-      className="rounded-sm hover:underline focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400"
+      className="rounded-sm hover:underline focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
       onClick={(e) => e.currentTarget.blur()}
     >
       {`Tatoeba · ${author}`}

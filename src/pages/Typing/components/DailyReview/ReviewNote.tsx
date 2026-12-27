@@ -15,7 +15,7 @@ export default function ReviewNote({ className = '' }: { className?: string }) {
   const texts = isMissedPractice ? 'missedPractice' : 'dailyReview'
 
   return (
-    <p className={`pointer-events-none text-sm text-gray-500 dark:text-gray-400 ${className}`}>
+    <p className={`pointer-events-none text-sm text-muted-foreground ${className}`}>
       {peek ? t(`${texts}.note`, { key: formatHotkey(peek) }) : t(`${texts}.noteWithoutHotkey`)}
     </p>
   )

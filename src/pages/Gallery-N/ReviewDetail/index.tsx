@@ -1,6 +1,7 @@
 import type { TErrorWordData } from '../hooks/useErrorWords'
 import { PHONE_BUTTON, PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
-import { OUTLINE_BUTTON, PRIMARY_BUTTON } from '@/components/ui/styles'
+import { buttonVariants } from '@/components/ui/button'
+import { Progress } from '@/components/ui/progress'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
 import { currentPlaceAtom } from '@/store/dictPlaceAtom'
@@ -8,7 +9,6 @@ import type { Dictionary } from '@/typings'
 import { timeStamp2String } from '@/utils'
 import type { ReviewRecord } from '@/utils/db/record'
 import { REVIEW_LENGTH, generateNewWordReviewRecord, useGetLatestReviewRecord } from '@/utils/db/review-record'
-import * as Progress from '@radix-ui/react-progress'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
@@ -40,26 +40,17 @@ export function ReviewDetail({ errorData, dict }: { errorData: TErrorWordData[];
   const continueReview = () => openReview(latestReviewRecord)
 
   const isPhone = useIsPhone()
-  const primary = isPhone ? PHONE_PRIMARY_BUTTON : PRIMARY_BUTTON
-  const secondary = isPhone ? PHONE_BUTTON : OUTLINE_BUTTON
+  const primary = isPhone ? PHONE_PRIMARY_BUTTON : buttonVariants()
+  const secondary = isPhone ? PHONE_BUTTON : buttonVariants({ variant: 'outline' })
 
   return (
     <div className="mx-auto flex h-full max-w-md flex-col items-center justify-center gap-5 pb-10 text-center phone:h-auto phone:pt-6 phone:pb-2">
-      <p className="text-lg font-medium text-gray-900 dark:text-gray-100">{t('gallery.reviewMistakeCount', { total: errorData.length })}</p>
-      <p className="text-sm leading-relaxed text-gray-500 dark:text-gray-400">{t('gallery.reviewDescription', { total: REVIEW_LENGTH })}</p>
+      <p className="text-lg font-medium text-foreground">{t('gallery.reviewMistakeCount', { total: errorData.length })}</p>
+      <p className="text-sm leading-relaxed text-muted-foreground">{t('gallery.reviewDescription', { total: REVIEW_LENGTH })}</p>
       {latestReviewRecord && (
-        <div className="flex w-full flex-col items-center gap-2 text-[13px] text-gray-500 tabular-nums dark:text-gray-400">
+        <div className="flex w-full flex-col items-center gap-2 text-[13px] text-muted-foreground tabular-nums">
           <div className="flex w-full items-center gap-3">
-            <Progress.Root
-              value={latestReviewRecord.index + 1}
-              max={latestReviewRecord.words.length}
-              className="h-1 flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700"
-            >
-              <Progress.Indicator
-                className="h-full rounded-full bg-indigo-600 dark:bg-indigo-400"
-                style={{ width: `${((latestReviewRecord.index + 1) / latestReviewRecord.words.length) * 100}%` }}
-              />
-            </Progress.Root>
+            <Progress value={latestReviewRecord.index + 1} max={latestReviewRecord.words.length} />
             {latestReviewRecord.index + 1} / {latestReviewRecord.words.length}
           </div>
           {t('gallery.reviewCreatedAt', { time: timeStamp2String(latestReviewRecord.createTime) })}

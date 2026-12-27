@@ -7,7 +7,7 @@ export default function CopyAddress({ url, className }: { url: string; className
   return (
     <div>
       <CopyLinkButton url={url} className={`w-full rounded-xl! ${className}`} onCopy={(isCopied) => setHasFailed(!isCopied)} />
-      {hasFailed && <p className="mt-1.5 text-center text-[15px] break-all text-gray-500 select-all dark:text-gray-400">{url}</p>}
+      {hasFailed && <p className="mt-1.5 text-center text-[15px] break-all text-muted-foreground select-all">{url}</p>}
     </div>
   )
 }

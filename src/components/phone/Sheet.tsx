@@ -1,6 +1,6 @@
 import SheetFrame from './SheetFrame'
 import { FOCUS_RING } from '@/components/ui/styles'
-import { Dialog } from '@headlessui/react'
+import { Dialog } from 'radix-ui'
 import type { ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconX from '~icons/tabler/x'
@@ -39,7 +39,7 @@ export function SheetBody({ children, footer }: SheetBodyProps) {
         {children}
       </div>
       {footer && (
-        <div className="flex shrink-0 gap-2.5 border-t border-gray-200 px-gutter pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] dark:border-gray-700">
+        <div className="flex shrink-0 gap-2.5 border-t border-border px-gutter pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
           {footer}
         </div>
       )}
@@ -58,7 +58,7 @@ export function SheetHeader({ title, titleClassName = 'py-2.5 text-[17px] font-s
         type="button"
         onClick={onClose}
         aria-label={t('common.close')}
-        className={`flex h-11 w-11 items-center justify-center rounded-lg text-gray-500 active:bg-gray-100 dark:text-gray-400 dark:active:bg-gray-800 ${FOCUS_RING}`}
+        className={`flex h-11 w-11 items-center justify-center rounded-lg text-muted-foreground active:bg-accent ${FOCUS_RING}`}
       >
         <IconX className="h-5 w-5" />
       </button>

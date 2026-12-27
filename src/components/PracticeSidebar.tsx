@@ -18,11 +18,11 @@ import IconWords from '~icons/tabler/letter-case'
 import IconNotebook from '~icons/tabler/notebook'
 
 const ITEM =
-  'relative flex h-[52px] w-full shrink-0 flex-col items-center justify-center gap-1 rounded-lg text-[11px] leading-none transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 max-lg:[&:lang(en)]:text-[10px] lg:text-xs lg:leading-none'
-const ITEM_OFF = 'text-gray-500 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-gray-100'
-const ITEM_ON = 'font-semibold text-gray-900 dark:text-gray-100'
+  'relative flex h-[52px] w-full shrink-0 flex-col items-center justify-center gap-1 rounded-lg text-[11px] leading-none transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring max-lg:[&:lang(en)]:text-[10px] lg:text-xs lg:leading-none'
+const ITEM_OFF = 'text-muted-foreground hover:bg-accent hover:text-foreground'
+const ITEM_ON = 'font-semibold text-foreground'
 const ICON = 'h-5 w-5 shrink-0'
-const SEPARATOR = 'my-1 h-px w-8 shrink-0 bg-gray-200 dark:bg-gray-700'
+const SEPARATOR = 'my-1 h-px w-8 shrink-0 bg-border'
 
 const PRACTICES = [
   { name: 'words', path: '/', Icon: IconWords, preload: undefined },

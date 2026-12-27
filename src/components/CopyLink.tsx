@@ -1,4 +1,4 @@
-import { PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/ui/styles'
+import { Button } from '@/components/ui/button'
 import type { PropsWithChildren } from 'react'
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -46,7 +46,7 @@ type CopyLinkButtonProps = {
 /** Copies the address of the home page, or another one. */
 export function CopyLinkButton({
   compact = false,
-  className = 'h-11! min-w-60 rounded-lg! px-5! text-base!',
+  className = 'h-11 min-w-60 rounded-lg px-5 text-base',
   url = SITE_URL,
   onCopy,
 }: CopyLinkButtonProps) {
@@ -68,9 +68,10 @@ export function CopyLinkButton({
   const Icon = result === 'copied' ? IconCheck : IconCopy
 
   return (
-    <button
+    <Button
       type="button"
-      className={`gap-2 ${compact ? SECONDARY_BUTTON : `${PRIMARY_BUTTON} ${className}`}`}
+      variant={compact ? 'secondary' : 'default'}
+      className={`gap-2 ${compact ? '' : className}`}
       onClick={async () => {
         const isCopied = await copyText(url)
         setResult(isCopied ? 'copied' : 'failed')
@@ -79,7 +80,7 @@ export function CopyLinkButton({
     >
       <Icon className={`shrink-0 ${compact ? 'h-4 w-4' : 'h-5 w-5'}`} aria-hidden />
       <span aria-live="polite">{label}</span>
-    </button>
+    </Button>
   )
 }
 
@@ -91,7 +92,7 @@ export default function CopyLink({ children }: PropsWithChildren) {
         <CopyLinkButton />
         {children}
       </div>
-      <span className="text-sm break-all text-gray-500 select-all dark:text-gray-400">{SITE_URL}</span>
+      <span className="text-sm break-all text-muted-foreground select-all">{SITE_URL}</span>
     </div>
   )
 }

@@ -6,7 +6,6 @@ import { hotkeyConfigAtom } from '@/store'
 import { showNotice } from '@/store/noticeAtom'
 import type { Word } from '@/typings'
 import { addKnownWord, removeKnownWord, useIsKnownWord } from '@/utils/db/known-words'
-import { withHotkey } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
 import { memo, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -60,7 +59,7 @@ function KnownWord(props: KnownWordProps) {
   const hotkey = useAtomValue(hotkeyConfigAtom).toggleKnown
 
   return (
-    <Tooltip content={withHotkey(isKnown ? label : t('knownWords.addHint'), hotkey)}>
+    <Tooltip content={isKnown ? label : t('knownWords.addHint')} hotkey={hotkey}>
       <button
         type="button"
         onClick={(e) => {

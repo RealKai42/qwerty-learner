@@ -51,14 +51,14 @@ export default function ChapterList({ dictionary, current, progress, className =
             type="button"
             aria-current={isCurrent}
             disabled={isEmpty}
-            className={`flex h-11 items-center justify-between gap-2 rounded-lg border px-3 text-left transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-indigo-400 ${
+            className={`flex h-11 items-center justify-between gap-2 rounded-lg border px-3 text-left transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring ${
               isCurrent
                 ? 'border-indigo-300 bg-indigo-50 dark:border-indigo-500/60 dark:bg-indigo-500/20'
                 : 'border-gray-200 hover:bg-gray-100 dark:border-gray-700 dark:hover:bg-gray-700'
             }`}
             onClick={() => onOpen(index)}
           >
-            <span className="truncate text-sm text-gray-900 dark:text-gray-100" title={name}>
+            <span className="truncate text-sm text-foreground" title={name}>
               {name}
             </span>
             {status && (

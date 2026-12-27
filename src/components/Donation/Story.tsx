@@ -5,9 +5,9 @@ import type { Reason } from './reasons'
 import type { PracticeStats } from './rules'
 import { PROJECT_START } from '@/constants'
 import { isOpenDarkModeAtom } from '@/store'
-import { Dialog } from '@headlessui/react'
 import dayjs from 'dayjs'
 import { useAtomValue } from 'jotai'
+import { Dialog } from 'radix-ui'
 import type { CSSProperties } from 'react'
 import { Fragment, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -129,7 +129,7 @@ export default function Story({ title, hasName, reason, supportedDays, stats, to
         />
         {!isShort && (
           <p
-            className={`mt-2 text-[15px] leading-[1.7] whitespace-pre-line text-gray-600 min-[850px]:mt-3 dark:text-gray-300 ${
+            className={`mt-2 text-[15px] leading-[1.7] whitespace-pre-line text-secondary-foreground min-[850px]:mt-3 ${
               isNight ? 'min-[850px]:text-white/80' : 'min-[850px]:text-[#3d3c66]'
             } ${hasReceipt ? 'min-[850px]:hidden' : ''}`}
           >
