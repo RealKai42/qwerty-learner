@@ -6,7 +6,7 @@ import { useLeaveWithoutAnimationEnd } from '@/hooks/useLeaveWithoutAnimationEnd
 import { useOwnTouchOutside } from '@/hooks/useOwnTouchOutside'
 import { Dialog } from 'radix-ui'
 import type { MouseEvent, ReactNode, RefObject } from 'react'
-import { useCallback, useRef } from 'react'
+import { useCallback, useLayoutEffect, useRef } from 'react'
 
 type SheetFrameProps = {
   isOpen: boolean
@@ -64,6 +64,10 @@ export default function SheetFrame(props: SheetFrameProps) {
     },
     [swipeRef, panelRef],
   )
+  useLayoutEffect(() => {
+    // A sheet that opens again before it is gone is the same one, and still where the finger sent it.
+    if (isOpen && panelRef.current) Object.assign(panelRef.current.style, { transition: '', transform: '' })
+  }, [isOpen, panelRef])
 
   return (
     <Dialog.Root open={isOpen} onOpenChange={(isOpen) => !isOpen && onClose()}>
