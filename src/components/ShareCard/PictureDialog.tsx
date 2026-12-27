@@ -127,7 +127,7 @@ export default function PictureDialog<T extends string>({
   const waiting = isWaitingForPicture ? 'cursor-default opacity-40' : ''
 
   return (
-    <Transition.Root appear show={isOpen} as={Fragment}>
+    <Transition.Root show={isOpen}>
       <Dialog as="div" className="relative z-50" onClose={onClose} initialFocus={primaryRef}>
         <Transition.Child as={Fragment} {...BACKDROP_TRANSITION}>
           <div className="fixed inset-0 bg-black/25 dark:bg-black/50" />

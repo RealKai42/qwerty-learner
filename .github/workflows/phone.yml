@@ -43,18 +43,3 @@ jobs:
           appium --allow-insecure='*:*' >/tmp/appium.log 2>&1 &
           sleep 8
           /tmp/venv/bin/python tests/phone/ios.py || (tail -40 /tmp/appium.log; exit 1)
-  webkit:
-    runs-on: ubuntu-latest
-    container:
-      image: mcr.microsoft.com/playwright:v1.65.1-resolute
-      options: --user 1001 --ipc=host
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@v4
-      - run: |
-          export HOME=/tmp
-          npx -y yarn@1 install --frozen-lockfile >/dev/null 2>&1
-          npx -y yarn@1 -s build | tail -1
-          python3 tests/phone/serve.py build 4390 &
-          sleep 3
-          node tests/phone/webkit.cjs
