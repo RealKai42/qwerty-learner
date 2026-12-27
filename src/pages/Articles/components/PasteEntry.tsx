@@ -24,7 +24,7 @@ export default function PasteEntry({ draft, onOpen, onDiscard }: PasteEntryProps
   const lines = useMemo(() => (draft ? parseDraft(draft.text, draft.isTypedByHand).lines : []), [draft])
   const name = useMemo(() => (draft && lines.length > 0 ? draft.name || findOwnName(draft) : undefined), [draft, lines])
   return (
-    <div className="flex items-center rounded-lg border border-input pr-2 transition-colors focus-within:border-indigo-400 hover:border-gray-400 dark:hover:border-gray-500">
+    <div className="flex items-center rounded-lg border border-input pr-2 transition-colors hover:border-input-hover hover:bg-accent has-[[data-row]:active]:bg-accent-press">
       <button
         type="button"
         data-row

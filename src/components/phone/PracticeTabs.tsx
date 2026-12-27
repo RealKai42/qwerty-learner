@@ -44,9 +44,7 @@ export default function PracticeTabs({ current, onCurrent }: PracticeTabsProps) 
         >
           <span
             className={`rounded-md py-1 text-center leading-5 ${size} ${
-              id === current
-                ? 'bg-white font-semibold text-gray-900 shadow-xs dark:bg-gray-600 dark:text-gray-100'
-                : 'text-gray-600 dark:text-gray-300'
+              id === current ? 'bg-white font-semibold text-foreground shadow-xs dark:bg-gray-600' : 'text-secondary-foreground'
             }`}
           >
             {t(`sentence.switch.${id}`)}

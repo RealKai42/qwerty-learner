@@ -37,11 +37,7 @@ export default function SheetChoice({ isCurrent, isDone, isWide, disabled, label
       onClick={onClick}
       className={`flex h-11 items-center gap-0.5 rounded-lg text-[15px] disabled:opacity-40 ${
         isWide ? 'justify-between px-3' : 'justify-center px-0.5'
-      } ${
-        isCurrent
-          ? 'bg-indigo-50 font-semibold text-indigo-600 dark:bg-indigo-500/20 dark:text-indigo-300'
-          : 'bg-gray-50 text-gray-700 active:bg-gray-100 dark:bg-gray-800 dark:text-gray-200 dark:active:bg-gray-700'
-      } ${FOCUS_RING}`}
+      } ${isCurrent ? 'bg-brand-soft font-semibold text-brand' : 'bg-muted text-secondary-foreground active:bg-border'} ${FOCUS_RING}`}
     >
       <span className="truncate">{children}</span>
       {isDone && <IconCheck role="img" aria-label={t('phone.practiced')} className="h-3.5 w-3.5 shrink-0 text-success" />}

@@ -26,7 +26,7 @@ export function ArticleNameButton({ article, onLeave }: { article: Article; onLe
         }}
       >
         <span className="max-w-36 truncate lg:max-w-[16rem]">{name}</span>
-        <IconChevronDown className="hidden h-3.5 w-3.5 shrink-0 text-gray-400 md:block" />
+        <IconChevronDown className="hidden h-3.5 w-3.5 shrink-0 text-faint-foreground md:block" />
       </button>
     </Tooltip>
   )

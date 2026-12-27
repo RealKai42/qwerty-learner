@@ -105,7 +105,7 @@ const Row = memo(function Row({ text, kind, number, isMarked }: RowProps) {
       {number !== undefined && (
         <span
           className={`absolute top-0 -left-12 w-9 text-right text-xs leading-7 tabular-nums ${
-            isMarked ? 'text-gray-300 dark:text-gray-600' : 'text-gray-400 dark:text-gray-500'
+            isMarked ? 'text-gray-300 dark:text-gray-600' : 'text-faint-foreground'
           }`}
         >
           {number}

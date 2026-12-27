@@ -23,7 +23,7 @@ export default function NotOnPhone({ page }: NotOnPhoneProps) {
         <div className="flex flex-col gap-2.5">
           <CopyAddress
             url={window.location.href}
-            className="h-[52px]! bg-gray-100! text-[17px]! font-semibold! text-gray-900! active:bg-gray-200! dark:bg-gray-800! dark:text-gray-100!"
+            className="h-[52px]! bg-muted! text-[17px]! font-semibold! text-foreground! active:bg-border!"
           />
           <button type="button" className={openHere ? PHONE_BUTTON : PHONE_PRIMARY_BUTTON} onClick={practice}>
             {t('phone.notHere.practice')}

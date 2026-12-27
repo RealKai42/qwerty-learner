@@ -14,6 +14,7 @@ import DraftEditor from './DraftEditor'
 import { Button } from '@/components/ui/button'
 import { DialogContent, Dialog as DialogRoot, DialogTitle } from '@/components/ui/dialog'
 import { Shortcut } from '@/components/ui/kbd'
+import { Segmented } from '@/components/ui/segmented'
 import { CTRL } from '@/utils'
 import { formatHotkey } from '@/utils/hotkeys'
 import type { ReactNode } from 'react'
@@ -275,32 +276,22 @@ function Body({ session, closeRef, onClose, onDone, rootRef, focusTextRef }: Bod
             {(!message || message.isKept) && infos.join(' ')}
           </p>
           {canCompare && (
-            <div role="group" className="flex shrink-0 rounded-md bg-gray-100 p-0.5 dark:bg-gray-900">
-              {(['text', 'original'] as const).map((value) => (
-                <button
-                  key={value}
-                  type="button"
-                  aria-pressed={view === value}
-                  className={`h-6 rounded px-2.5 text-[13px] focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring ${
-                    view === value
-                      ? 'bg-white font-medium text-gray-900 shadow-xs dark:bg-gray-700 dark:text-gray-100'
-                      : 'hover:text-gray-900 dark:hover:text-gray-100'
-                  }`}
-                  onClick={() => {
-                    setView(value)
-                    rootRef.current?.focus({ preventScroll: true })
-                  }}
-                >
-                  {t(`article.paste.views.${value}`)}
-                </button>
-              ))}
-            </div>
+            <Segmented
+              label={t('article.paste.view')}
+              size="sm"
+              options={(['text', 'original'] as const).map((value) => ({ value, name: t(`article.paste.views.${value}`) }))}
+              value={view}
+              onChange={(view) => {
+                setView(view)
+                rootRef.current?.focus({ preventScroll: true })
+              }}
+            />
           )}
         </div>
       )}
 
       {clutter.size > 0 && view === 'text' && (
-        <div className="mx-6 mb-2 flex shrink-0 items-center gap-4 rounded-lg bg-gray-100 py-2 pr-4 pl-6 text-[13px] text-secondary-foreground dark:bg-gray-900">
+        <div className="mx-6 mb-2 flex shrink-0 items-center gap-4 rounded-lg bg-muted py-2 pr-4 pl-6 text-[13px] text-secondary-foreground">
           <span className="min-w-0 flex-1">{t('article.paste.clutter', { total: clutter.size })}</span>
           <button
             type="button"
@@ -391,7 +382,7 @@ function Original({ original, lines }: { original: string; lines: CleanLine[] })
           text
         ),
       )}
-      {original.length > MAX_COMPARED_LENGTH && <p className="mt-4 text-[13px] text-gray-500">{t('article.paste.originalCut')}</p>}
+      {original.length > MAX_COMPARED_LENGTH && <p className="mt-4 text-[13px] text-muted-foreground">{t('article.paste.originalCut')}</p>}
     </div>
   )
 }
