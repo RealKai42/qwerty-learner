@@ -764,6 +764,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'IELTSXDF7000',
           'IELTS-oral-900',
           'ielts-phrases',
+          'ielts-toefl-writing-sentences',
           {
             name: '雅思 real 词汇',
             note: '按考过的次数分',
@@ -1060,7 +1061,14 @@ export const dictionaryTabs: DictionaryTab[] = [
           'ReadingExplorer3',
         ],
       },
-      { name: '词根词缀', items: ['word roots1', 'suffix word', 'Merriam_Webster_sVocabularyBuilder'] },
+      {
+        name: '短语 · 句型',
+        items: ['phrasal-verbs-core', 'golden-collocations', 'workplace-slack-email', 'authentic-spoken-sentences'],
+      },
+      {
+        name: '词根词缀',
+        items: ['word-roots-families', 'confusable-words-pairs', 'word roots1', 'suffix word', 'Merriam_Webster_sVocabularyBuilder'],
+      },
       {
         name: '专业词汇',
         accepts: (dict) => hasTag('专业英语')(dict) || dict.category === '专业词汇',
@@ -1077,6 +1085,13 @@ export const dictionaryTabs: DictionaryTab[] = [
         accepts: (dict) => dict.languageCategory === 'code',
         items: [
           'coder',
+          'ai-llm-agent',
+          'modern-fullstack-cloud',
+          'code-review-github',
+          'tech-standup-meetings',
+          'tech-interview-system-design',
+          'modern-dev-cli',
+          'typescript-react-api',
           'linuxCommand',
           'oi-xcpc',
           {

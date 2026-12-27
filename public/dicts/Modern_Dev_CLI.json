@@ -1,0 +1,1797 @@
+[
+  {
+    "name": "git status",
+    "trans": [
+      "查看工作区和暂存区的当前状态"
+    ]
+  },
+  {
+    "name": "git status -sb",
+    "trans": [
+      "以简洁格式显示状态，并附带分支信息"
+    ]
+  },
+  {
+    "name": "git add -p",
+    "trans": [
+      "按代码块交互式选择要暂存的改动"
+    ]
+  },
+  {
+    "name": "git add -u",
+    "trans": [
+      "暂存所有已跟踪文件的修改和删除，不含新文件"
+    ]
+  },
+  {
+    "name": "git add -A",
+    "trans": [
+      "暂存全部改动，包括新增、修改和删除"
+    ]
+  },
+  {
+    "name": "git restore --staged .",
+    "trans": [
+      "取消暂存当前目录下的所有改动，保留工作区内容"
+    ]
+  },
+  {
+    "name": "git restore -p",
+    "trans": [
+      "按代码块交互式丢弃工作区中未暂存的改动"
+    ]
+  },
+  {
+    "name": "git diff",
+    "trans": [
+      "查看工作区中尚未暂存的改动"
+    ]
+  },
+  {
+    "name": "git diff --staged",
+    "trans": [
+      "查看已暂存、即将提交的改动"
+    ]
+  },
+  {
+    "name": "git diff HEAD",
+    "trans": [
+      "对比工作区与最近一次提交，含已暂存和未暂存的改动"
+    ]
+  },
+  {
+    "name": "git diff --stat",
+    "trans": [
+      "按文件统计改动行数"
+    ]
+  },
+  {
+    "name": "git diff --word-diff",
+    "trans": [
+      "以单词为单位高亮显示差异"
+    ]
+  },
+  {
+    "name": "git diff main...HEAD",
+    "trans": [
+      "查看当前分支自与 main 分叉以来的改动"
+    ]
+  },
+  {
+    "name": "git commit -m \"fix: handle empty input\"",
+    "trans": [
+      "使用指定的提交说明直接提交暂存内容"
+    ]
+  },
+  {
+    "name": "git commit -v",
+    "trans": [
+      "编写提交说明时在编辑器中显示本次差异"
+    ]
+  },
+  {
+    "name": "git commit -am \"chore: update config\"",
+    "trans": [
+      "自动暂存已跟踪文件的改动并提交"
+    ]
+  },
+  {
+    "name": "git commit --amend",
+    "trans": [
+      "修改最近一次提交的内容或说明"
+    ]
+  },
+  {
+    "name": "git commit --amend --no-edit",
+    "trans": [
+      "将暂存改动并入上次提交，沿用原提交说明"
+    ]
+  },
+  {
+    "name": "git commit --fixup HEAD~2",
+    "trans": [
+      "为指定的历史提交创建 fixup 提交，便于之后自动合并"
+    ]
+  },
+  {
+    "name": "git log --oneline",
+    "trans": [
+      "每个提交用一行简要显示历史"
+    ]
+  },
+  {
+    "name": "git log --oneline --graph --all",
+    "trans": [
+      "以图形方式显示所有分支的提交历史"
+    ]
+  },
+  {
+    "name": "git log -p -2",
+    "trans": [
+      "查看最近两次提交及其具体改动"
+    ]
+  },
+  {
+    "name": "git log --follow -p -- README.md",
+    "trans": [
+      "追踪单个文件的修改历史，包括重命名之前的记录"
+    ]
+  },
+  {
+    "name": "git log --since=\"1 week ago\"",
+    "trans": [
+      "查看最近一周内的提交记录"
+    ]
+  },
+  {
+    "name": "git show HEAD",
+    "trans": [
+      "查看最近一次提交的详细信息和差异"
+    ]
+  },
+  {
+    "name": "git stash push -m \"wip: login form\"",
+    "trans": [
+      "将当前改动暂存到 stash 并附上备注"
+    ]
+  },
+  {
+    "name": "git stash -u",
+    "trans": [
+      "储藏改动时一并包含未跟踪的新文件"
+    ]
+  },
+  {
+    "name": "git stash list",
+    "trans": [
+      "列出所有储藏记录"
+    ]
+  },
+  {
+    "name": "git stash show -p stash@{0}",
+    "trans": [
+      "查看最新一条储藏记录的具体差异"
+    ]
+  },
+  {
+    "name": "git stash pop",
+    "trans": [
+      "恢复最近的储藏，成功后将其从列表中移除"
+    ]
+  },
+  {
+    "name": "git switch -c feature/login",
+    "trans": [
+      "创建并切换到新分支 feature/login"
+    ]
+  },
+  {
+    "name": "git switch -",
+    "trans": [
+      "切换回上一个所在分支"
+    ]
+  },
+  {
+    "name": "git branch -vv",
+    "trans": [
+      "查看本地分支及其跟踪的上游分支与领先落后状态"
+    ]
+  },
+  {
+    "name": "git branch -m new-name",
+    "trans": [
+      "将当前分支重命名为 new-name"
+    ]
+  },
+  {
+    "name": "git branch -d feature/login",
+    "trans": [
+      "删除已合并的本地分支"
+    ]
+  },
+  {
+    "name": "git branch --merged main",
+    "trans": [
+      "列出已合并到 main 的分支"
+    ]
+  },
+  {
+    "name": "git branch --contains HEAD~3",
+    "trans": [
+      "列出包含指定提交的所有分支"
+    ]
+  },
+  {
+    "name": "git push origin --delete feature/login",
+    "trans": [
+      "删除远程仓库上的分支"
+    ]
+  },
+  {
+    "name": "git merge --no-ff feature/login",
+    "trans": [
+      "合并分支并强制生成合并提交，保留分支历史"
+    ]
+  },
+  {
+    "name": "git merge --abort",
+    "trans": [
+      "中止发生冲突的合并，恢复到合并前状态"
+    ]
+  },
+  {
+    "name": "git rebase main",
+    "trans": [
+      "将当前分支变基到 main 之上"
+    ]
+  },
+  {
+    "name": "git rebase -i HEAD~3",
+    "trans": [
+      "交互式变基，整理最近 3 个提交"
+    ]
+  },
+  {
+    "name": "git rebase --onto main dev feature",
+    "trans": [
+      "将 feature 中不属于 dev 的提交移植到 main 上"
+    ]
+  },
+  {
+    "name": "git rebase --continue",
+    "trans": [
+      "解决冲突并暂存后，继续执行变基"
+    ]
+  },
+  {
+    "name": "git rebase --abort",
+    "trans": [
+      "中止变基，回到变基前状态"
+    ]
+  },
+  {
+    "name": "git rebase -i --autosquash main",
+    "trans": [
+      "交互式变基时自动排列并合并 fixup 提交"
+    ]
+  },
+  {
+    "name": "git cherry-pick a1b2c3d",
+    "trans": [
+      "将指定提交应用到当前分支"
+    ]
+  },
+  {
+    "name": "git cherry-pick -x a1b2c3d",
+    "trans": [
+      "拣选提交，并在提交信息中记录来源提交哈希"
+    ]
+  },
+  {
+    "name": "git cherry-pick -n a1b2c3d",
+    "trans": [
+      "拣选提交的改动但不自动提交"
+    ]
+  },
+  {
+    "name": "git cherry-pick --continue",
+    "trans": [
+      "解决冲突后继续拣选操作"
+    ]
+  },
+  {
+    "name": "git reset --soft HEAD~1",
+    "trans": [
+      "撤销最近一次提交，改动保留在暂存区"
+    ]
+  },
+  {
+    "name": "git reset HEAD~1",
+    "trans": [
+      "撤销最近一次提交，改动保留在工作区但不暂存"
+    ]
+  },
+  {
+    "name": "git reset --hard ORIG_HEAD",
+    "trans": [
+      "回退到合并或变基等操作前的位置，会丢弃未提交的改动"
+    ]
+  },
+  {
+    "name": "git reflog",
+    "trans": [
+      "查看 HEAD 移动记录，用于找回丢失的提交"
+    ]
+  },
+  {
+    "name": "git bisect start",
+    "trans": [
+      "开始二分查找引入问题的提交"
+    ]
+  },
+  {
+    "name": "git bisect bad",
+    "trans": [
+      "将当前提交标记为有问题"
+    ]
+  },
+  {
+    "name": "git bisect good v1.0.0",
+    "trans": [
+      "将 v1.0.0 标记为正常版本"
+    ]
+  },
+  {
+    "name": "git bisect run npm test",
+    "trans": [
+      "运行测试脚本，自动二分定位问题提交"
+    ]
+  },
+  {
+    "name": "git bisect reset",
+    "trans": [
+      "结束二分查找，回到原来的分支"
+    ]
+  },
+  {
+    "name": "docker build -t myapp:latest .",
+    "trans": [
+      "使用当前目录的 Dockerfile 构建镜像并打上标签"
+    ]
+  },
+  {
+    "name": "docker build --no-cache -t myapp .",
+    "trans": [
+      "不使用缓存，完整重新构建镜像"
+    ]
+  },
+  {
+    "name": "docker build -f Dockerfile.dev -t myapp:dev .",
+    "trans": [
+      "指定 Dockerfile 文件构建开发环境镜像"
+    ]
+  },
+  {
+    "name": "docker build --target builder -t myapp:build .",
+    "trans": [
+      "在多阶段构建中只构建到指定阶段"
+    ]
+  },
+  {
+    "name": "docker buildx build --platform linux/amd64,linux/arm64 .",
+    "trans": [
+      "使用 Buildx 构建多平台架构镜像"
+    ]
+  },
+  {
+    "name": "docker run -d -p 8080:80 nginx",
+    "trans": [
+      "后台运行 Nginx 容器，并将主机 8080 端口映射到容器 80 端口"
+    ]
+  },
+  {
+    "name": "docker run --rm -it alpine sh",
+    "trans": [
+      "启动临时交互式 Alpine 容器，退出后自动删除"
+    ]
+  },
+  {
+    "name": "docker run -d --name web nginx",
+    "trans": [
+      "后台运行容器并指定容器名称"
+    ]
+  },
+  {
+    "name": "docker run -v \"$(pwd)\":/app -w /app node npm test",
+    "trans": [
+      "挂载当前目录到容器并在其中运行测试"
+    ]
+  },
+  {
+    "name": "docker run --env-file .env myapp",
+    "trans": [
+      "从 .env 文件加载环境变量并运行容器"
+    ]
+  },
+  {
+    "name": "docker run -d --restart unless-stopped redis",
+    "trans": [
+      "运行 Redis 容器，除非手动停止，否则自动重启"
+    ]
+  },
+  {
+    "name": "docker run --memory 512m --cpus 1 myapp",
+    "trans": [
+      "限制容器可用的内存和 CPU 后运行"
+    ]
+  },
+  {
+    "name": "docker exec -it web sh",
+    "trans": [
+      "进入运行中容器的交互式终端"
+    ]
+  },
+  {
+    "name": "docker exec web env",
+    "trans": [
+      "查看运行中容器的环境变量"
+    ]
+  },
+  {
+    "name": "docker exec -u root -it web bash",
+    "trans": [
+      "以 root 用户身份进入容器的 Bash 终端"
+    ]
+  },
+  {
+    "name": "docker logs -f web",
+    "trans": [
+      "实时跟踪容器日志输出"
+    ]
+  },
+  {
+    "name": "docker logs --tail 100 web",
+    "trans": [
+      "查看容器最后 100 行日志"
+    ]
+  },
+  {
+    "name": "docker logs --since 10m -t web",
+    "trans": [
+      "查看最近 10 分钟的日志并显示时间戳"
+    ]
+  },
+  {
+    "name": "docker container prune",
+    "trans": [
+      "删除所有已停止的容器"
+    ]
+  },
+  {
+    "name": "docker image prune -a",
+    "trans": [
+      "删除所有未被任何容器使用的镜像"
+    ]
+  },
+  {
+    "name": "docker builder prune",
+    "trans": [
+      "清理构建缓存"
+    ]
+  },
+  {
+    "name": "docker system prune",
+    "trans": [
+      "清理已停止容器、未使用网络、悬空镜像和构建缓存"
+    ]
+  },
+  {
+    "name": "docker compose up -d",
+    "trans": [
+      "在后台创建并启动 Compose 中的所有服务"
+    ]
+  },
+  {
+    "name": "docker compose up -d --build",
+    "trans": [
+      "重新构建镜像后在后台启动服务"
+    ]
+  },
+  {
+    "name": "docker compose down",
+    "trans": [
+      "停止并删除 Compose 创建的容器和网络"
+    ]
+  },
+  {
+    "name": "docker compose logs -f api",
+    "trans": [
+      "实时跟踪 api 服务的日志"
+    ]
+  },
+  {
+    "name": "docker compose exec api sh",
+    "trans": [
+      "进入运行中的 api 服务容器终端"
+    ]
+  },
+  {
+    "name": "docker compose run --rm api npm test",
+    "trans": [
+      "启动一次性服务容器运行测试，结束后删除"
+    ]
+  },
+  {
+    "name": "docker compose ps",
+    "trans": [
+      "查看当前 Compose 项目的容器状态"
+    ]
+  },
+  {
+    "name": "docker compose config",
+    "trans": [
+      "校验并显示解析合并后的 Compose 配置"
+    ]
+  },
+  {
+    "name": "kubectl get pods",
+    "trans": [
+      "列出当前命名空间中的 Pod"
+    ]
+  },
+  {
+    "name": "kubectl get pods -A",
+    "trans": [
+      "列出所有命名空间中的 Pod"
+    ]
+  },
+  {
+    "name": "kubectl get pods -o wide",
+    "trans": [
+      "列出 Pod 并显示 IP、所在节点等扩展信息"
+    ]
+  },
+  {
+    "name": "kubectl get pods -w",
+    "trans": [
+      "持续监听 Pod 的状态变化"
+    ]
+  },
+  {
+    "name": "kubectl get pods -l app=nginx",
+    "trans": [
+      "按标签筛选 Pod"
+    ]
+  },
+  {
+    "name": "kubectl get pods --field-selector=status.phase=Pending",
+    "trans": [
+      "筛选处于 Pending 阶段的 Pod"
+    ]
+  },
+  {
+    "name": "kubectl get deploy,svc,ingress",
+    "trans": [
+      "同时查看 Deployment、Service 和 Ingress"
+    ]
+  },
+  {
+    "name": "kubectl get pod my-pod -o yaml",
+    "trans": [
+      "以 YAML 格式输出 Pod 的完整定义与状态"
+    ]
+  },
+  {
+    "name": "kubectl describe pod my-pod",
+    "trans": [
+      "查看 Pod 详细信息及相关事件，常用于排查启动失败"
+    ]
+  },
+  {
+    "name": "kubectl describe node my-node",
+    "trans": [
+      "查看节点的状态、容量与资源分配情况"
+    ]
+  },
+  {
+    "name": "kubectl get events --sort-by=.lastTimestamp",
+    "trans": [
+      "按最后发生时间排序查看集群事件"
+    ]
+  },
+  {
+    "name": "kubectl top pods",
+    "trans": [
+      "查看 Pod 的 CPU 和内存用量（需安装 Metrics Server）"
+    ]
+  },
+  {
+    "name": "kubectl top nodes",
+    "trans": [
+      "查看各节点的 CPU 和内存用量（需安装 Metrics Server）"
+    ]
+  },
+  {
+    "name": "kubectl explain deployment.spec",
+    "trans": [
+      "查看 Deployment 的 spec 字段说明文档"
+    ]
+  },
+  {
+    "name": "kubectl logs my-pod",
+    "trans": [
+      "查看 Pod 的日志"
+    ]
+  },
+  {
+    "name": "kubectl logs -f my-pod",
+    "trans": [
+      "实时跟踪 Pod 的日志输出"
+    ]
+  },
+  {
+    "name": "kubectl logs my-pod -c my-container",
+    "trans": [
+      "查看 Pod 中指定容器的日志"
+    ]
+  },
+  {
+    "name": "kubectl logs my-pod --previous",
+    "trans": [
+      "查看容器上一次运行实例的日志，常用于排查崩溃重启"
+    ]
+  },
+  {
+    "name": "kubectl logs my-pod --tail=100",
+    "trans": [
+      "仅查看日志的最后 100 行"
+    ]
+  },
+  {
+    "name": "kubectl logs my-pod --since=1h",
+    "trans": [
+      "查看最近 1 小时内的日志"
+    ]
+  },
+  {
+    "name": "kubectl logs -l app=nginx --all-containers=true",
+    "trans": [
+      "查看匹配标签的 Pod 中所有容器的日志"
+    ]
+  },
+  {
+    "name": "kubectl rollout status deployment/my-app",
+    "trans": [
+      "查看 Deployment 滚动更新的进度"
+    ]
+  },
+  {
+    "name": "kubectl rollout history deployment/my-app",
+    "trans": [
+      "查看 Deployment 的历史版本记录"
+    ]
+  },
+  {
+    "name": "kubectl rollout undo deployment/my-app",
+    "trans": [
+      "将 Deployment 回滚到上一个版本"
+    ]
+  },
+  {
+    "name": "kubectl rollout undo deployment/my-app --to-revision=2",
+    "trans": [
+      "将 Deployment 回滚到指定的第 2 版"
+    ]
+  },
+  {
+    "name": "kubectl rollout restart deployment/my-app",
+    "trans": [
+      "触发 Deployment 滚动重启"
+    ]
+  },
+  {
+    "name": "kubectl rollout pause deployment/my-app",
+    "trans": [
+      "暂停 Deployment 的滚动更新"
+    ]
+  },
+  {
+    "name": "kubectl rollout resume deployment/my-app",
+    "trans": [
+      "恢复已暂停的 Deployment 滚动更新"
+    ]
+  },
+  {
+    "name": "kubectl port-forward pod/my-pod 8080:80",
+    "trans": [
+      "将本地 8080 端口转发到 Pod 的 80 端口"
+    ]
+  },
+  {
+    "name": "kubectl port-forward svc/my-service 8080:80",
+    "trans": [
+      "将本地 8080 端口转发到 Service 的 80 端口对应的某个后端 Pod"
+    ]
+  },
+  {
+    "name": "rg \"TODO\"",
+    "trans": [
+      "在当前目录递归搜索包含 TODO 的行"
+    ]
+  },
+  {
+    "name": "rg -i \"error\" logs/",
+    "trans": [
+      "忽略大小写，在 logs 目录中搜索 error"
+    ]
+  },
+  {
+    "name": "rg -t py \"def main\"",
+    "trans": [
+      "仅在 Python 文件中搜索 def main"
+    ]
+  },
+  {
+    "name": "rg -l \"deprecated\"",
+    "trans": [
+      "只列出包含 deprecated 的文件名"
+    ]
+  },
+  {
+    "name": "rg -C 3 \"panic\"",
+    "trans": [
+      "搜索 panic 并显示匹配行前后各 3 行"
+    ]
+  },
+  {
+    "name": "rg --hidden -g \"!.git\" \"API_URL\"",
+    "trans": [
+      "搜索时包含隐藏文件，但排除 .git"
+    ]
+  },
+  {
+    "name": "fd config",
+    "trans": [
+      "按名称递归查找包含 config 的文件和目录"
+    ]
+  },
+  {
+    "name": "fd -e md",
+    "trans": [
+      "查找所有扩展名为 md 的文件"
+    ]
+  },
+  {
+    "name": "fd -t d node_modules",
+    "trans": [
+      "只查找名称匹配 node_modules 的目录"
+    ]
+  },
+  {
+    "name": "fd -H -I \"\\.env\"",
+    "trans": [
+      "查找 .env 文件，包含隐藏文件和被忽略的文件"
+    ]
+  },
+  {
+    "name": "fd -e log -x gzip",
+    "trans": [
+      "查找所有 log 文件并逐个用 gzip 压缩"
+    ]
+  },
+  {
+    "name": "find . -name \"*.js\"",
+    "trans": [
+      "在当前目录递归查找 js 文件"
+    ]
+  },
+  {
+    "name": "find . -type f -size +100M",
+    "trans": [
+      "查找大于 100 MiB 的文件"
+    ]
+  },
+  {
+    "name": "find . -type f -mtime -7",
+    "trans": [
+      "查找最近 7 天内修改过的文件"
+    ]
+  },
+  {
+    "name": "find . -type d -empty",
+    "trans": [
+      "查找所有空目录"
+    ]
+  },
+  {
+    "name": "find . -name \"*.sh\" -exec chmod +x {} +",
+    "trans": [
+      "批量为 sh 脚本添加可执行权限"
+    ]
+  },
+  {
+    "name": "find . -type f -print0 | xargs -0 wc -l",
+    "trans": [
+      "统计所有文件行数，并安全处理含空格的文件名"
+    ]
+  },
+  {
+    "name": "grep -rn \"FIXME\" src/",
+    "trans": [
+      "递归搜索 src 目录中的 FIXME 并显示行号"
+    ]
+  },
+  {
+    "name": "grep -v \"^#\" config.ini",
+    "trans": [
+      "过滤掉以 # 开头的注释行"
+    ]
+  },
+  {
+    "name": "grep -E \"WARN|ERROR\" app.log",
+    "trans": [
+      "用扩展正则匹配 WARN 或 ERROR 日志"
+    ]
+  },
+  {
+    "name": "grep -c \"404\" access.log",
+    "trans": [
+      "统计包含 404 的行数"
+    ]
+  },
+  {
+    "name": "grep -oE \"[0-9]+ms\" app.log",
+    "trans": [
+      "只提取日志中以 ms 为单位的耗时"
+    ]
+  },
+  {
+    "name": "sed -n \"10,20p\" main.go",
+    "trans": [
+      "打印文件第 10 到 20 行"
+    ]
+  },
+  {
+    "name": "sed \"s/http:/https:/g\" urls.txt",
+    "trans": [
+      "将 http: 全部替换为 https: 并输出，不修改原文件"
+    ]
+  },
+  {
+    "name": "sed -i.bak \"s/foo/bar/g\" app.conf",
+    "trans": [
+      "原地替换 foo 为 bar，并保留 .bak 备份"
+    ]
+  },
+  {
+    "name": "sed \"/^$/d\" notes.txt",
+    "trans": [
+      "删除输出中的空行，不修改原文件"
+    ]
+  },
+  {
+    "name": "awk '{print $1}' access.log",
+    "trans": [
+      "打印每行的第一列"
+    ]
+  },
+  {
+    "name": "awk -F, '{print $2}' data.csv",
+    "trans": [
+      "以逗号为分隔符打印第二列，适用于简单 CSV"
+    ]
+  },
+  {
+    "name": "awk '$9 >= 500' access.log",
+    "trans": [
+      "筛选第 9 列不小于 500 的行，常用于查找服务端错误"
+    ]
+  },
+  {
+    "name": "awk '{sum += $1} END {print sum}' nums.txt",
+    "trans": [
+      "对第一列数值求和"
+    ]
+  },
+  {
+    "name": "ps aux",
+    "trans": [
+      "列出系统中所有进程及其 CPU、内存占用"
+    ]
+  },
+  {
+    "name": "ps -ef",
+    "trans": [
+      "以完整格式列出所有进程(含父进程 PID)"
+    ]
+  },
+  {
+    "name": "ps aux --sort=-%cpu | head",
+    "trans": [
+      "按 CPU 占用降序查看前几个进程"
+    ]
+  },
+  {
+    "name": "ps aux --sort=-%mem | head",
+    "trans": [
+      "按内存占用降序查看前几个进程"
+    ]
+  },
+  {
+    "name": "ps -o pid,ppid,rss,etime,cmd -p 1234",
+    "trans": [
+      "查看指定进程的父进程、常驻内存、运行时长和命令"
+    ]
+  },
+  {
+    "name": "pgrep -af nginx",
+    "trans": [
+      "按名称匹配进程,显示 PID 和完整命令行"
+    ]
+  },
+  {
+    "name": "pstree -p",
+    "trans": [
+      "以树状结构显示进程父子关系及 PID"
+    ]
+  },
+  {
+    "name": "top",
+    "trans": [
+      "实时监控进程及系统资源占用"
+    ]
+  },
+  {
+    "name": "top -H -p 1234",
+    "trans": [
+      "实时查看指定进程内各线程的资源占用"
+    ]
+  },
+  {
+    "name": "htop",
+    "trans": [
+      "交互式彩色进程监视器(通常需另行安装)"
+    ]
+  },
+  {
+    "name": "uptime",
+    "trans": [
+      "查看系统运行时长和平均负载"
+    ]
+  },
+  {
+    "name": "nproc",
+    "trans": [
+      "显示当前可用的 CPU 核心数"
+    ]
+  },
+  {
+    "name": "lscpu",
+    "trans": [
+      "查看 CPU 架构、核心数、缓存等信息"
+    ]
+  },
+  {
+    "name": "mpstat -P ALL 1",
+    "trans": [
+      "每秒输出各 CPU 核心的使用率"
+    ]
+  },
+  {
+    "name": "pidstat -u -r -d 1",
+    "trans": [
+      "每秒报告各进程的 CPU、内存和磁盘 I/O"
+    ]
+  },
+  {
+    "name": "free -h",
+    "trans": [
+      "以易读单位查看内存和交换分区使用情况"
+    ]
+  },
+  {
+    "name": "vmstat 1",
+    "trans": [
+      "每秒输出内存、交换、I/O 和 CPU 统计"
+    ]
+  },
+  {
+    "name": "cat /proc/meminfo",
+    "trans": [
+      "查看内核提供的详细内存信息"
+    ]
+  },
+  {
+    "name": "pmap -x 1234",
+    "trans": [
+      "查看指定进程的内存映射明细"
+    ]
+  },
+  {
+    "name": "df -h",
+    "trans": [
+      "以易读单位查看各文件系统的磁盘使用情况"
+    ]
+  },
+  {
+    "name": "df -i",
+    "trans": [
+      "查看各文件系统的 inode 使用情况"
+    ]
+  },
+  {
+    "name": "du -sh *",
+    "trans": [
+      "统计当前目录下各非隐藏文件和目录的大小"
+    ]
+  },
+  {
+    "name": "du -h --max-depth=1 | sort -hr",
+    "trans": [
+      "按大小降序列出当前目录下一级子目录占用"
+    ]
+  },
+  {
+    "name": "lsblk -f",
+    "trans": [
+      "查看块设备、文件系统类型及挂载点"
+    ]
+  },
+  {
+    "name": "iostat -xz 1",
+    "trans": [
+      "每秒输出活跃磁盘的扩展 I/O 统计"
+    ]
+  },
+  {
+    "name": "sudo iotop -o",
+    "trans": [
+      "实时查看正在进行磁盘读写的进程或线程"
+    ]
+  },
+  {
+    "name": "lsof -i :8080",
+    "trans": [
+      "查看占用 8080 端口的进程"
+    ]
+  },
+  {
+    "name": "lsof -p 1234",
+    "trans": [
+      "列出指定进程打开的所有文件"
+    ]
+  },
+  {
+    "name": "sudo lsof +L1",
+    "trans": [
+      "查找已删除但仍被进程占用的文件"
+    ]
+  },
+  {
+    "name": "strace -p 1234",
+    "trans": [
+      "跟踪运行中进程的系统调用,排查卡顿或报错"
+    ]
+  },
+  {
+    "name": "curl -I https://example.com",
+    "trans": [
+      "发送 HEAD 请求，仅查看响应头"
+    ]
+  },
+  {
+    "name": "curl -v https://example.com",
+    "trans": [
+      "显示详细通信过程，包括 TLS 握手和请求头、响应头"
+    ]
+  },
+  {
+    "name": "curl -fsSL https://example.com/install.sh -o install.sh",
+    "trans": [
+      "静默下载脚本并跟随重定向，HTTP 状态码出错时返回失败"
+    ]
+  },
+  {
+    "name": "curl -X POST -H 'Content-Type: application/json' -d '{\"name\":\"test\"}' http://localhost:8080/api",
+    "trans": [
+      "向本地接口发送 JSON 格式的 POST 请求"
+    ]
+  },
+  {
+    "name": "curl -o /dev/null -s -w '%{http_code}\\n' https://example.com",
+    "trans": [
+      "丢弃响应体，只输出 HTTP 状态码"
+    ]
+  },
+  {
+    "name": "curl -o /dev/null -s -w '%{time_total}\\n' https://example.com",
+    "trans": [
+      "测量一次请求的总耗时（秒）"
+    ]
+  },
+  {
+    "name": "curl --resolve example.com:443:127.0.0.1 https://example.com",
+    "trans": [
+      "临时指定域名解析到某个 IP，无需修改 hosts 文件"
+    ]
+  },
+  {
+    "name": "curl --connect-timeout 5 --max-time 10 https://example.com",
+    "trans": [
+      "设置连接超时 5 秒、整个请求最长 10 秒"
+    ]
+  },
+  {
+    "name": "curl --retry 3 -O https://example.com/file.tar.gz",
+    "trans": [
+      "下载文件并保留原文件名，遇到临时错误时最多重试 3 次"
+    ]
+  },
+  {
+    "name": "curl --unix-socket /var/run/docker.sock http://localhost/version",
+    "trans": [
+      "通过 Unix 套接字调用 Docker API 查询版本"
+    ]
+  },
+  {
+    "name": "ss -tulnp",
+    "trans": [
+      "列出正在监听的 TCP 和 UDP 端口及对应进程"
+    ]
+  },
+  {
+    "name": "ss -tan state established",
+    "trans": [
+      "查看所有已建立的 TCP 连接"
+    ]
+  },
+  {
+    "name": "ss -ltnp 'sport = :8080'",
+    "trans": [
+      "查找监听 8080 端口的进程"
+    ]
+  },
+  {
+    "name": "ss -s",
+    "trans": [
+      "显示套接字使用情况的汇总统计"
+    ]
+  },
+  {
+    "name": "lsof -i :3000",
+    "trans": [
+      "查看占用 3000 端口的进程"
+    ]
+  },
+  {
+    "name": "dig example.com",
+    "trans": [
+      "查询域名的 DNS A 记录及详细应答信息"
+    ]
+  },
+  {
+    "name": "dig +short example.com",
+    "trans": [
+      "简洁输出域名解析结果"
+    ]
+  },
+  {
+    "name": "dig @8.8.8.8 example.com",
+    "trans": [
+      "指定 8.8.8.8 作为 DNS 服务器进行查询"
+    ]
+  },
+  {
+    "name": "dig example.com MX",
+    "trans": [
+      "查询域名的邮件交换记录"
+    ]
+  },
+  {
+    "name": "dig +trace example.com",
+    "trans": [
+      "从根服务器开始逐级追踪 DNS 解析过程"
+    ]
+  },
+  {
+    "name": "dig -x 8.8.8.8 +short",
+    "trans": [
+      "反向解析 IP 地址对应的域名"
+    ]
+  },
+  {
+    "name": "resolvectl status",
+    "trans": [
+      "查看 systemd-resolved 当前使用的 DNS 配置"
+    ]
+  },
+  {
+    "name": "nc -zv localhost 5432",
+    "trans": [
+      "测试本机 5432 端口是否可连接"
+    ]
+  },
+  {
+    "name": "nc -l 9000",
+    "trans": [
+      "在 9000 端口临时监听，用于测试连通性（部分 netcat 版本需用 -l -p）"
+    ]
+  },
+  {
+    "name": "ping -c 4 example.com",
+    "trans": [
+      "发送 4 个 ICMP 包测试网络连通性和延迟"
+    ]
+  },
+  {
+    "name": "traceroute example.com",
+    "trans": [
+      "追踪到目标主机经过的路由节点"
+    ]
+  },
+  {
+    "name": "mtr -rw example.com",
+    "trans": [
+      "以报告模式统计各路由节点的丢包率和延迟"
+    ]
+  },
+  {
+    "name": "ip addr show",
+    "trans": [
+      "查看网络接口及其 IP 地址"
+    ]
+  },
+  {
+    "name": "ip route get 8.8.8.8",
+    "trans": [
+      "查看访问指定 IP 时使用的路由、网卡和源地址"
+    ]
+  },
+  {
+    "name": "sudo tcpdump -i any -nn port 80",
+    "trans": [
+      "抓取所有网卡上 80 端口的数据包，不解析主机名和端口名"
+    ]
+  },
+  {
+    "name": "ssh user@host",
+    "trans": [
+      "以指定用户身份登录远程主机"
+    ]
+  },
+  {
+    "name": "ssh -p 2222 user@host",
+    "trans": [
+      "通过指定端口 2222 登录远程主机"
+    ]
+  },
+  {
+    "name": "ssh -i ~/.ssh/id_ed25519 user@host",
+    "trans": [
+      "使用指定私钥文件登录远程主机"
+    ]
+  },
+  {
+    "name": "ssh-keygen -t ed25519",
+    "trans": [
+      "生成 Ed25519 类型的 SSH 密钥对"
+    ]
+  },
+  {
+    "name": "ssh-copy-id user@host",
+    "trans": [
+      "将本地公钥添加到远程主机以实现免密登录"
+    ]
+  },
+  {
+    "name": "ssh-add ~/.ssh/id_ed25519",
+    "trans": [
+      "将私钥添加到 ssh-agent,避免重复输入口令"
+    ]
+  },
+  {
+    "name": "ssh -L 8080:localhost:80 user@host",
+    "trans": [
+      "本地端口转发:把本机 8080 端口映射到远程主机的 80 端口"
+    ]
+  },
+  {
+    "name": "ssh -J user@jump user@target",
+    "trans": [
+      "经由跳板机登录目标主机"
+    ]
+  },
+  {
+    "name": "ssh user@host 'df -h'",
+    "trans": [
+      "在远程主机上执行单条命令并返回结果",
+      "此处用于查看磁盘使用情况"
+    ]
+  },
+  {
+    "name": "scp app.log user@host:/tmp/",
+    "trans": [
+      "将本地文件复制到远程主机的 /tmp 目录"
+    ]
+  },
+  {
+    "name": "scp user@host:/var/log/syslog .",
+    "trans": [
+      "将远程主机上的文件下载到当前目录"
+    ]
+  },
+  {
+    "name": "scp -r dist/ user@host:/srv/www/",
+    "trans": [
+      "递归复制整个目录到远程主机"
+    ]
+  },
+  {
+    "name": "scp -P 2222 backup.sql user@host:~/",
+    "trans": [
+      "通过指定端口传输文件,注意 scp 使用大写 -P"
+    ]
+  },
+  {
+    "name": "rsync -avz src/ user@host:/srv/app/",
+    "trans": [
+      "以归档模式压缩传输,将目录内容增量同步到远程主机"
+    ]
+  },
+  {
+    "name": "rsync -avn --delete src/ dest/",
+    "trans": [
+      "试运行镜像同步,仅预览将复制和删除的内容,不实际修改"
+    ]
+  },
+  {
+    "name": "rsync -avP large.iso user@host:~/",
+    "trans": [
+      "传输大文件时显示进度,并保留部分文件以便续传"
+    ]
+  },
+  {
+    "name": "rsync -av --exclude='node_modules' ./ backup/",
+    "trans": [
+      "同步当前目录时排除 node_modules"
+    ]
+  },
+  {
+    "name": "rsync -avz -e 'ssh -p 2222' user@host:~/data/ ./data/",
+    "trans": [
+      "经指定 SSH 端口将远程数据同步到本地"
+    ]
+  },
+  {
+    "name": "tar -czvf app.tar.gz app/",
+    "trans": [
+      "将目录打包并用 gzip 压缩,显示处理过程"
+    ]
+  },
+  {
+    "name": "tar -xzvf app.tar.gz",
+    "trans": [
+      "解压 .tar.gz 归档到当前目录"
+    ]
+  },
+  {
+    "name": "tar -xzf app.tar.gz -C /opt/app",
+    "trans": [
+      "将归档解压到指定的已有目录"
+    ]
+  },
+  {
+    "name": "tar -tzf app.tar.gz",
+    "trans": [
+      "列出压缩归档中的文件而不解压"
+    ]
+  },
+  {
+    "name": "tar -cJf logs.tar.xz logs/",
+    "trans": [
+      "使用 xz 算法打包压缩目录,压缩率较高"
+    ]
+  },
+  {
+    "name": "chmod +x deploy.sh",
+    "trans": [
+      "为脚本添加可执行权限"
+    ]
+  },
+  {
+    "name": "chmod 600 ~/.ssh/id_ed25519",
+    "trans": [
+      "将私钥设为仅所有者可读写"
+    ]
+  },
+  {
+    "name": "chmod 644 index.html",
+    "trans": [
+      "设置所有者可读写,其他人只读"
+    ]
+  },
+  {
+    "name": "chmod -R u=rwX,go=rX public/",
+    "trans": [
+      "递归设置权限,仅为目录和原本可执行的文件添加执行权限"
+    ]
+  },
+  {
+    "name": "sudo chown -R $USER:$USER .",
+    "trans": [
+      "将当前目录及其内容的属主和属组递归改为当前用户"
+    ]
+  },
+  {
+    "name": "sudo chown www-data:www-data uploads/",
+    "trans": [
+      "将上传目录的属主和属组改为 Web 服务用户"
+    ]
+  },
+  {
+    "name": "ls -l",
+    "trans": [
+      "以长格式列出文件,查看权限、属主和属组"
+    ]
+  },
+  {
+    "name": "node --version",
+    "trans": [
+      "查看当前 Node.js 版本"
+    ]
+  },
+  {
+    "name": "node --watch server.js",
+    "trans": [
+      "运行脚本，并在文件变更时自动重启"
+    ]
+  },
+  {
+    "name": "node --env-file=.env app.js",
+    "trans": [
+      "从 .env 文件加载环境变量后运行脚本"
+    ]
+  },
+  {
+    "name": "npm init -y",
+    "trans": [
+      "使用默认配置快速生成 package.json"
+    ]
+  },
+  {
+    "name": "npm ci",
+    "trans": [
+      "严格按锁文件全新安装依赖，常用于 CI 环境"
+    ]
+  },
+  {
+    "name": "npm install -D typescript",
+    "trans": [
+      "将 TypeScript 安装为开发依赖"
+    ]
+  },
+  {
+    "name": "npm run dev",
+    "trans": [
+      "运行 package.json 中定义的 dev 脚本"
+    ]
+  },
+  {
+    "name": "npm outdated",
+    "trans": [
+      "列出有新版本可用的依赖包"
+    ]
+  },
+  {
+    "name": "npm audit fix",
+    "trans": [
+      "自动修复依赖中可兼容升级的安全漏洞"
+    ]
+  },
+  {
+    "name": "npm ls --depth=0",
+    "trans": [
+      "仅列出项目的顶层依赖"
+    ]
+  },
+  {
+    "name": "npx tsc --noEmit",
+    "trans": [
+      "只做 TypeScript 类型检查，不输出编译文件"
+    ]
+  },
+  {
+    "name": "yarn install --immutable",
+    "trans": [
+      "安装依赖且禁止修改锁文件（Yarn 2 及以上）"
+    ]
+  },
+  {
+    "name": "yarn add -D vitest",
+    "trans": [
+      "将 Vitest 添加为开发依赖"
+    ]
+  },
+  {
+    "name": "yarn why lodash",
+    "trans": [
+      "查明项目为何安装了 lodash"
+    ]
+  },
+  {
+    "name": "corepack enable",
+    "trans": [
+      "启用 Corepack，以便按项目配置使用 yarn 或 pnpm"
+    ]
+  },
+  {
+    "name": "pnpm install --frozen-lockfile",
+    "trans": [
+      "按现有锁文件安装依赖，锁文件过期则报错"
+    ]
+  },
+  {
+    "name": "pnpm add zod",
+    "trans": [
+      "添加 zod 到生产依赖"
+    ]
+  },
+  {
+    "name": "pnpm dlx create-vite",
+    "trans": [
+      "临时下载并运行 create-vite 脚手架"
+    ]
+  },
+  {
+    "name": "pnpm -r build",
+    "trans": [
+      "在工作区的所有子包中递归执行 build 脚本"
+    ]
+  },
+  {
+    "name": "python -m venv .venv",
+    "trans": [
+      "在当前目录创建名为 .venv 的虚拟环境"
+    ]
+  },
+  {
+    "name": "source .venv/bin/activate",
+    "trans": [
+      "在 Linux 或 macOS 上激活虚拟环境"
+    ]
+  },
+  {
+    "name": "deactivate",
+    "trans": [
+      "退出当前 Python 虚拟环境"
+    ]
+  },
+  {
+    "name": "python -m pip install -r requirements.txt",
+    "trans": [
+      "按 requirements.txt 安装依赖"
+    ]
+  },
+  {
+    "name": "uv init",
+    "trans": [
+      "初始化一个新的 uv Python 项目"
+    ]
+  },
+  {
+    "name": "uv add requests",
+    "trans": [
+      "添加 requests 依赖，并更新锁文件和环境"
+    ]
+  },
+  {
+    "name": "uv sync",
+    "trans": [
+      "按项目配置和锁文件同步虚拟环境"
+    ]
+  },
+  {
+    "name": "uv run python main.py",
+    "trans": [
+      "在 uv 管理的项目环境中运行脚本"
+    ]
+  },
+  {
+    "name": "pytest -q",
+    "trans": [
+      "以简洁输出模式运行测试"
+    ]
+  },
+  {
+    "name": "pytest -k login -v",
+    "trans": [
+      "只运行名称匹配 login 的测试，并显示详细结果"
+    ]
+  },
+  {
+    "name": "pytest --lf",
+    "trans": [
+      "只重新运行上次失败的测试"
+    ]
+  },
+  {
+    "name": "jq . data.json",
+    "trans": [
+      "格式化并高亮输出 JSON 文件"
+    ]
+  },
+  {
+    "name": "jq -r '.name' package.json",
+    "trans": [
+      "提取 name 字段，并以不带引号的原始字符串输出"
+    ]
+  },
+  {
+    "name": "jq '.items[].id' data.json",
+    "trans": [
+      "遍历 items 数组，逐个输出元素的 id"
+    ]
+  },
+  {
+    "name": "jq '.[] | select(.active == true)' users.json",
+    "trans": [
+      "从数组中筛选出 active 为 true 的对象"
+    ]
+  },
+  {
+    "name": "jq 'map({id, name})' users.json",
+    "trans": [
+      "将数组中每个对象精简为只含 id 和 name"
+    ]
+  },
+  {
+    "name": "jq '.items | length' data.json",
+    "trans": [
+      "统计 items 数组的元素个数"
+    ]
+  },
+  {
+    "name": "jq 'keys' config.json",
+    "trans": [
+      "列出 JSON 对象的所有键名（按字母排序）"
+    ]
+  },
+  {
+    "name": "jq -c '.[]' data.json",
+    "trans": [
+      "将数组元素逐行输出为紧凑 JSON"
+    ]
+  },
+  {
+    "name": "jq 'sort_by(.created_at) | reverse' data.json",
+    "trans": [
+      "按 created_at 字段对数组倒序排列"
+    ]
+  },
+  {
+    "name": "jq 'group_by(.status)' tasks.json",
+    "trans": [
+      "按 status 字段对数组元素分组"
+    ]
+  },
+  {
+    "name": "jq -r '.[] | [.id, .name] | @csv' data.json",
+    "trans": [
+      "将 JSON 数组中的指定字段导出为 CSV 格式"
+    ]
+  },
+  {
+    "name": "jq --arg v \"$VERSION\" '.version = $v' package.json",
+    "trans": [
+      "将 shell 变量传入 jq，修改 version 字段后输出结果"
+    ]
+  },
+  {
+    "name": "jq -s 'add' a.json b.json",
+    "trans": [
+      "读入多个 JSON 文件并合并（对象的同名键以后者为准）"
+    ]
+  },
+  {
+    "name": "curl -s https://api.github.com/repos/jqlang/jq | jq '.stargazers_count'",
+    "trans": [
+      "请求 GitHub API 并提取仓库的星标数"
+    ]
+  },
+  {
+    "name": "docker inspect web | jq '.[0].NetworkSettings.Networks'",
+    "trans": [
+      "查看 web 容器的网络配置详情"
+    ]
+  },
+  {
+    "name": "find . -name '*.log' -print0 | xargs -0 ls -lh",
+    "trans": [
+      "查找日志文件并查看大小，可安全处理含空格的文件名"
+    ]
+  },
+  {
+    "name": "cat urls.txt | xargs -n 1 -P 4 curl -sO",
+    "trans": [
+      "以 4 个并发进程批量下载列表中的 URL"
+    ]
+  },
+  {
+    "name": "ls *.png | xargs -I {} cp {} backup/",
+    "trans": [
+      "用占位符将每个 PNG 文件复制到 backup 目录"
+    ]
+  },
+  {
+    "name": "git branch --merged main | grep -v main | xargs -r git branch -d",
+    "trans": [
+      "批量删除已合并到 main 的本地分支"
+    ]
+  },
+  {
+    "name": "grep -rl 'TODO' src | xargs wc -l",
+    "trans": [
+      "统计所有包含 TODO 的文件行数"
+    ]
+  },
+  {
+    "name": "history | awk '{print $2}' | sort | uniq -c | sort -rn | head",
+    "trans": [
+      "统计最常使用的前 10 个命令"
+    ]
+  },
+  {
+    "name": "npm run build 2>&1 | tee build.log",
+    "trans": [
+      "构建时同时在终端显示并保存全部输出（含错误信息）"
+    ]
+  },
+  {
+    "name": "set -euo pipefail",
+    "trans": [
+      "脚本严格模式：出错即退出、禁用未定义变量、管道中任一失败即视为失败"
+    ]
+  },
+  {
+    "name": "diff <(sort a.txt) <(sort b.txt)",
+    "trans": [
+      "利用进程替换比较两个文件排序后的差异"
+    ]
+  },
+  {
+    "name": "mkdir -p my-app && cd \"$_\"",
+    "trans": [
+      "创建目录并立即进入（$_ 表示上一条命令的最后一个参数）"
+    ]
+  },
+  {
+    "name": "sudo !!",
+    "trans": [
+      "以 sudo 权限重新执行上一条命令"
+    ]
+  },
+  {
+    "name": "while read -r line; do echo \"$line\"; done < hosts.txt",
+    "trans": [
+      "逐行读取文件并处理每一行"
+    ]
+  },
+  {
+    "name": "for f in *.json; do jq empty \"$f\" || echo \"$f\"; done",
+    "trans": [
+      "批量校验 JSON 文件语法，打印不合法的文件名"
+    ]
+  },
+  {
+    "name": "watch -n 2 'docker ps'",
+    "trans": [
+      "每 2 秒刷新一次容器运行状态"
+    ]
+  },
+  {
+    "name": "nohup ./server.sh > server.log 2>&1 &",
+    "trans": [
+      "让脚本在后台持续运行，退出终端后不中断，并记录日志"
+    ]
+  }
+]

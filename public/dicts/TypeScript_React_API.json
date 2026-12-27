@@ -1,0 +1,1361 @@
+[
+  {
+    "name": "Partial<T>",
+    "trans": [
+      "将 T 的所有属性变为可选（浅层）"
+    ]
+  },
+  {
+    "name": "Required<T>",
+    "trans": [
+      "将 T 的所有属性变为必选"
+    ]
+  },
+  {
+    "name": "Readonly<T>",
+    "trans": [
+      "将 T 的所有属性变为只读（浅层）"
+    ]
+  },
+  {
+    "name": "Record<K, T>",
+    "trans": [
+      "构造键类型为 K、值类型为 T 的对象类型"
+    ]
+  },
+  {
+    "name": "Pick<T, K>",
+    "trans": [
+      "从 T 中挑选属性 K 组成新类型"
+    ]
+  },
+  {
+    "name": "Omit<T, K>",
+    "trans": [
+      "从 T 中剔除属性 K 组成新类型"
+    ]
+  },
+  {
+    "name": "Exclude<T, U>",
+    "trans": [
+      "从联合类型 T 中排除可赋值给 U 的成员"
+    ]
+  },
+  {
+    "name": "Extract<T, U>",
+    "trans": [
+      "从联合类型 T 中提取可赋值给 U 的成员"
+    ]
+  },
+  {
+    "name": "NonNullable<T>",
+    "trans": [
+      "从 T 中排除 null 和 undefined"
+    ]
+  },
+  {
+    "name": "Parameters<T>",
+    "trans": [
+      "以元组形式获取函数类型 T 的参数类型"
+    ]
+  },
+  {
+    "name": "ConstructorParameters<T>",
+    "trans": [
+      "获取构造函数类型 T 的参数类型元组"
+    ]
+  },
+  {
+    "name": "ReturnType<T>",
+    "trans": [
+      "获取函数类型 T 的返回值类型"
+    ]
+  },
+  {
+    "name": "InstanceType<T>",
+    "trans": [
+      "获取构造函数类型 T 的实例类型"
+    ]
+  },
+  {
+    "name": "NoInfer<T>",
+    "trans": [
+      "阻止在该位置对类型参数进行推断（TS 5.4 新增）"
+    ]
+  },
+  {
+    "name": "ThisParameterType<T>",
+    "trans": [
+      "提取函数类型的 this 参数类型，未声明时为 unknown"
+    ]
+  },
+  {
+    "name": "OmitThisParameter<T>",
+    "trans": [
+      "移除函数类型中的 this 参数"
+    ]
+  },
+  {
+    "name": "ThisType<T>",
+    "trans": [
+      "标记对象字面量中 this 的上下文类型",
+      "需启用 noImplicitThis"
+    ]
+  },
+  {
+    "name": "Uppercase<S>",
+    "trans": [
+      "将字符串字面量类型转为全大写"
+    ]
+  },
+  {
+    "name": "Lowercase<S>",
+    "trans": [
+      "将字符串字面量类型转为全小写"
+    ]
+  },
+  {
+    "name": "Capitalize<S>",
+    "trans": [
+      "将字符串字面量类型的首字母大写"
+    ]
+  },
+  {
+    "name": "Uncapitalize<S>",
+    "trans": [
+      "将字符串字面量类型的首字母小写"
+    ]
+  },
+  {
+    "name": "Awaited<T>",
+    "trans": [
+      "递归解包 Promise，获取 await 后的结果类型"
+    ]
+  },
+  {
+    "name": "ReadonlyArray<T>",
+    "trans": [
+      "只读数组类型，不提供 push 等修改方法"
+    ]
+  },
+  {
+    "name": "ReadonlyMap<K, V>",
+    "trans": [
+      "只读 Map 类型，不提供 set 和 delete 方法"
+    ]
+  },
+  {
+    "name": "ReadonlySet<T>",
+    "trans": [
+      "只读 Set 类型，不提供 add 和 delete 方法"
+    ]
+  },
+  {
+    "name": "PropertyKey",
+    "trans": [
+      "属性键类型，即 string、number 与 symbol 的联合"
+    ]
+  },
+  {
+    "name": "ArrayLike<T>",
+    "trans": [
+      "类数组类型，具有 length 属性和数字索引"
+    ]
+  },
+  {
+    "name": "PromiseLike<T>",
+    "trans": [
+      "类 Promise 类型，仅要求具有 then 方法"
+    ]
+  },
+  {
+    "name": "Iterable<T>",
+    "trans": [
+      "可迭代对象类型，可用于 for...of 遍历"
+    ]
+  },
+  {
+    "name": "AsyncIterable<T>",
+    "trans": [
+      "异步可迭代对象类型，可用于 for await...of 遍历"
+    ]
+  },
+  {
+    "name": "keyof",
+    "trans": [
+      "索引类型查询运算符，获取对象类型所有键组成的联合类型"
+    ]
+  },
+  {
+    "name": "typeof",
+    "trans": [
+      "在类型位置获取变量或属性的类型；在表达式中用于类型收窄"
+    ]
+  },
+  {
+    "name": "instanceof",
+    "trans": [
+      "按原型链判断实例归属，用于将联合类型收窄为类实例类型"
+    ]
+  },
+  {
+    "name": "in",
+    "trans": [
+      "判断属性是否存在以收窄类型；也用于映射类型中遍历键"
+    ]
+  },
+  {
+    "name": "satisfies",
+    "trans": [
+      "校验表达式是否符合指定类型，同时保留其推断出的具体类型"
+    ]
+  },
+  {
+    "name": "infer",
+    "trans": [
+      "在条件类型的 extends 子句中声明待推断的类型变量"
+    ]
+  },
+  {
+    "name": "extends",
+    "trans": [
+      "用于泛型约束、条件类型判断以及接口或类的继承"
+    ]
+  },
+  {
+    "name": "as const",
+    "trans": [
+      "常量断言，将值推断为只读的最窄字面量类型"
+    ]
+  },
+  {
+    "name": "as",
+    "trans": [
+      "类型断言，手动指定表达式类型；也用于映射类型的键重映射"
+    ]
+  },
+  {
+    "name": "is",
+    "trans": [
+      "类型谓词关键字，用于自定义类型守卫，如 value is string"
+    ]
+  },
+  {
+    "name": "asserts",
+    "trans": [
+      "声明断言函数，函数正常返回后即收窄参数类型"
+    ]
+  },
+  {
+    "name": "unknown",
+    "trans": [
+      "类型安全的顶层类型，使用前必须先收窄或断言"
+    ]
+  },
+  {
+    "name": "never",
+    "trans": [
+      "底层类型，表示不可能出现的值，常用于穷尽性检查"
+    ]
+  },
+  {
+    "name": "any",
+    "trans": [
+      "放弃类型检查的任意类型，应尽量避免使用"
+    ]
+  },
+  {
+    "name": "void",
+    "trans": [
+      "表示函数没有有意义的返回值"
+    ]
+  },
+  {
+    "name": "object",
+    "trans": [
+      "表示所有非原始值的类型"
+    ]
+  },
+  {
+    "name": "unique symbol",
+    "trans": [
+      "唯一符号类型，每个声明对应一个独立的类型标识"
+    ]
+  },
+  {
+    "name": "readonly",
+    "trans": [
+      "将属性、数组或元组标记为只读，仅在编译期检查"
+    ]
+  },
+  {
+    "name": "type",
+    "trans": [
+      "声明类型别名，可表示联合、元组、条件类型等"
+    ]
+  },
+  {
+    "name": "interface",
+    "trans": [
+      "声明对象结构的接口，支持继承和声明合并"
+    ]
+  },
+  {
+    "name": "declare",
+    "trans": [
+      "声明在别处存在的变量、模块或类型，不生成运行时代码"
+    ]
+  },
+  {
+    "name": "import type",
+    "trans": [
+      "仅导入类型，编译后该语句会被完全移除"
+    ]
+  },
+  {
+    "name": "const T",
+    "trans": [
+      "const 类型参数，让泛型实参按最窄的字面量类型推断"
+    ]
+  },
+  {
+    "name": "out T",
+    "trans": [
+      "型变标注，声明类型参数为协变"
+    ]
+  },
+  {
+    "name": "accessor",
+    "trans": [
+      "类字段修饰关键字，自动生成私有存储及 getter 和 setter"
+    ]
+  },
+  {
+    "name": "using",
+    "trans": [
+      "显式资源管理声明，离开作用域时自动调用释放方法"
+    ]
+  },
+  {
+    "name": "override",
+    "trans": [
+      "显式标记子类成员重写了父类成员"
+    ]
+  },
+  {
+    "name": "?.",
+    "trans": [
+      "可选链运算符，左侧为 null 或 undefined 时短路返回 undefined"
+    ]
+  },
+  {
+    "name": "??",
+    "trans": [
+      "空值合并运算符，仅当左侧为 null 或 undefined 时取右侧值"
+    ]
+  },
+  {
+    "name": "useState",
+    "trans": [
+      "声明状态变量的 Hook，返回当前值与更新函数"
+    ]
+  },
+  {
+    "name": "useEffect",
+    "trans": [
+      "副作用 Hook，用于让组件与外部系统同步"
+    ]
+  },
+  {
+    "name": "useRef",
+    "trans": [
+      "创建可变引用，修改其值不会触发重新渲染"
+    ]
+  },
+  {
+    "name": "useMemo",
+    "trans": [
+      "缓存计算结果，依赖变化时才重新计算"
+    ]
+  },
+  {
+    "name": "useCallback",
+    "trans": [
+      "缓存函数引用，依赖不变时返回同一函数"
+    ]
+  },
+  {
+    "name": "useReducer",
+    "trans": [
+      "用 reducer 函数集中管理复杂状态逻辑"
+    ]
+  },
+  {
+    "name": "useContext",
+    "trans": [
+      "读取并订阅最近的上层 Context 值"
+    ]
+  },
+  {
+    "name": "useLayoutEffect",
+    "trans": [
+      "在浏览器绘制前同步执行的副作用，常用于测量布局"
+    ]
+  },
+  {
+    "name": "useInsertionEffect",
+    "trans": [
+      "在布局副作用之前执行，主要供 CSS-in-JS 库注入样式"
+    ]
+  },
+  {
+    "name": "useImperativeHandle",
+    "trans": [
+      "自定义通过 ref 暴露给父组件的实例接口"
+    ]
+  },
+  {
+    "name": "createContext",
+    "trans": [
+      "创建 Context 对象，并指定默认值"
+    ]
+  },
+  {
+    "name": "use(context)",
+    "trans": [
+      "React 19 的 use API 读取 Context，可在条件语句中调用"
+    ]
+  },
+  {
+    "name": "useEffectEvent",
+    "trans": [
+      "React 19.2 Hook，在副作用中读取最新值而不将其列为依赖"
+    ]
+  },
+  {
+    "name": "useDebugValue",
+    "trans": [
+      "在 React DevTools 中为自定义 Hook 添加调试标签"
+    ]
+  },
+  {
+    "name": "useId",
+    "trans": [
+      "生成稳定的唯一 ID，常用于无障碍属性关联"
+    ]
+  },
+  {
+    "name": "useSyncExternalStore",
+    "trans": [
+      "订阅外部数据源，避免并发渲染时数据撕裂"
+    ]
+  },
+  {
+    "name": "setState(prev => next)",
+    "trans": [
+      "函数式更新，基于排队中的前一状态计算新状态"
+    ]
+  },
+  {
+    "name": "useState(() => initialValue)",
+    "trans": [
+      "惰性初始化，初始值函数仅用于初次渲染"
+    ]
+  },
+  {
+    "name": "dispatch(action)",
+    "trans": [
+      "向 reducer 派发动作以请求更新状态"
+    ]
+  },
+  {
+    "name": "(state, action) => newState",
+    "trans": [
+      "reducer 函数签名，应为无副作用的纯函数"
+    ]
+  },
+  {
+    "name": "ref.current",
+    "trans": [
+      "ref 对象的当前值，可指向 DOM 节点或任意可变数据"
+    ]
+  },
+  {
+    "name": "dependencies",
+    "trans": [
+      "依赖项数组，决定副作用或缓存何时更新"
+    ]
+  },
+  {
+    "name": "return () => cleanup()",
+    "trans": [
+      "副作用清理函数，在重新执行前和组件卸载时调用"
+    ]
+  },
+  {
+    "name": "Object.is",
+    "trans": [
+      "React 比较状态与依赖项是否变化所用的方法"
+    ]
+  },
+  {
+    "name": "Dispatch<SetStateAction<S>>",
+    "trans": [
+      "useState 更新函数的 TypeScript 类型"
+    ]
+  },
+  {
+    "name": "SetStateAction<S>",
+    "trans": [
+      "状态更新参数类型，可为新值或更新函数"
+    ]
+  },
+  {
+    "name": "RefObject<T>",
+    "trans": [
+      "ref 对象类型，包含类型为 T 的 current 属性"
+    ]
+  },
+  {
+    "name": "ActionDispatch<A>",
+    "trans": [
+      "React 19 类型定义中 useReducer 派发函数的类型"
+    ]
+  },
+  {
+    "name": "React.memo",
+    "trans": [
+      "记忆化组件，props 未变化时通常跳过重新渲染"
+    ]
+  },
+  {
+    "name": "<StrictMode>",
+    "trans": [
+      "严格模式，开发环境下重复调用部分逻辑以发现问题"
+    ]
+  },
+  {
+    "name": "useTransition",
+    "trans": [
+      "将状态更新标记为非阻塞过渡，并返回 isPending 与 startTransition"
+    ]
+  },
+  {
+    "name": "startTransition",
+    "trans": [
+      "独立 API，将其中的状态更新标记为低优先级过渡"
+    ]
+  },
+  {
+    "name": "useDeferredValue",
+    "trans": [
+      "延迟更新某个值，让紧急渲染优先完成"
+    ]
+  },
+  {
+    "name": "useActionState",
+    "trans": [
+      "根据 Action 的返回值管理状态，并提供待定标志（React 19）"
+    ]
+  },
+  {
+    "name": "useOptimistic",
+    "trans": [
+      "在异步操作完成前先显示乐观更新的界面状态（React 19）"
+    ]
+  },
+  {
+    "name": "useFormStatus",
+    "trans": [
+      "读取父级表单的提交状态，从 react-dom 导入（React 19）"
+    ]
+  },
+  {
+    "name": "use",
+    "trans": [
+      "在渲染中读取 Promise 或 Context，可在条件语句中调用（React 19）"
+    ]
+  },
+  {
+    "name": "createRoot",
+    "trans": [
+      "创建客户端渲染根节点，启用 React 18 并发特性"
+    ]
+  },
+  {
+    "name": "hydrateRoot",
+    "trans": [
+      "在服务端生成的 HTML 上进行水合并接管交互"
+    ]
+  },
+  {
+    "name": "flushSync",
+    "trans": [
+      "强制同步刷新其中的状态更新到 DOM"
+    ]
+  },
+  {
+    "name": "Suspense",
+    "trans": [
+      "在子组件尚未就绪时显示后备内容的组件"
+    ]
+  },
+  {
+    "name": "StrictMode",
+    "trans": [
+      "开发环境下通过重复调用等方式检查潜在问题的组件"
+    ]
+  },
+  {
+    "name": "lazy",
+    "trans": [
+      "延迟加载组件代码，需配合 Suspense 使用"
+    ]
+  },
+  {
+    "name": "cache",
+    "trans": [
+      "在服务器组件中缓存数据请求或计算结果"
+    ]
+  },
+  {
+    "name": "act",
+    "trans": [
+      "测试中确保渲染与副作用处理完毕后再进行断言"
+    ]
+  },
+  {
+    "name": "preload",
+    "trans": [
+      "提前下载样式、字体或脚本等资源（React 19）"
+    ]
+  },
+  {
+    "name": "preinit",
+    "trans": [
+      "提前下载并执行脚本或插入样式表（React 19）"
+    ]
+  },
+  {
+    "name": "preconnect",
+    "trans": [
+      "提前与目标服务器建立连接（React 19）"
+    ]
+  },
+  {
+    "name": "prefetchDNS",
+    "trans": [
+      "提前解析目标域名的 DNS（React 19）"
+    ]
+  },
+  {
+    "name": "renderToPipeableStream",
+    "trans": [
+      "在 Node.js 中将组件树流式渲染为 HTML"
+    ]
+  },
+  {
+    "name": "renderToReadableStream",
+    "trans": [
+      "基于 Web Streams 进行流式服务端渲染"
+    ]
+  },
+  {
+    "name": "onRecoverableError",
+    "trans": [
+      "根节点选项，在 React 从错误中自动恢复时回调"
+    ]
+  },
+  {
+    "name": "onCaughtError",
+    "trans": [
+      "根节点选项，在错误边界捕获到错误时回调（React 19）"
+    ]
+  },
+  {
+    "name": "fallback",
+    "trans": [
+      "Suspense 的后备内容:等待期间渲染的占位界面"
+    ]
+  },
+  {
+    "name": "memo",
+    "trans": [
+      "记忆化组件:props 未变化时通常跳过重新渲染"
+    ]
+  },
+  {
+    "name": "arePropsEqual",
+    "trans": [
+      "memo 的可选比较函数:判断新旧 props 是否相等"
+    ]
+  },
+  {
+    "name": "forwardRef",
+    "trans": [
+      "转发 ref:让父组件获取子组件内部节点(React 19 起可直接用 ref 属性)"
+    ]
+  },
+  {
+    "name": "createPortal",
+    "trans": [
+      "创建传送门:将子节点渲染到其他 DOM 节点中"
+    ]
+  },
+  {
+    "name": "ErrorBoundary",
+    "trans": [
+      "错误边界:捕获子组件树渲染错误并显示降级界面"
+    ]
+  },
+  {
+    "name": "static getDerivedStateFromError",
+    "trans": [
+      "类组件静态方法:根据捕获的错误更新状态以显示降级界面"
+    ]
+  },
+  {
+    "name": "componentDidCatch",
+    "trans": [
+      "类组件生命周期方法:捕获错误后记录日志或上报"
+    ]
+  },
+  {
+    "name": "Fragment",
+    "trans": [
+      "片段:组合多个子元素而不添加额外 DOM 节点"
+    ]
+  },
+  {
+    "name": "Profiler",
+    "trans": [
+      "性能分析组件:测量组件树的渲染耗时"
+    ]
+  },
+  {
+    "name": "Activity",
+    "trans": [
+      "活动组件(React 19.2):隐藏子树时保留其状态"
+    ]
+  },
+  {
+    "name": "Component",
+    "trans": [
+      "类组件基类:通过继承它定义 React 类组件"
+    ]
+  },
+  {
+    "name": "PureComponent",
+    "trans": [
+      "纯组件基类:浅比较 props 和 state 以跳过渲染"
+    ]
+  },
+  {
+    "name": "createRef",
+    "trans": [
+      "创建 ref 对象,主要用于类组件"
+    ]
+  },
+  {
+    "name": "cloneElement",
+    "trans": [
+      "基于现有元素克隆新元素,并可覆盖 props"
+    ]
+  },
+  {
+    "name": "isValidElement",
+    "trans": [
+      "判断某个值是否为 React 元素"
+    ]
+  },
+  {
+    "name": "Children.map",
+    "trans": [
+      "遍历并转换 children 中的每个子节点"
+    ]
+  },
+  {
+    "name": "ReactNode",
+    "trans": [
+      "类型:可被 React 渲染的任意内容"
+    ]
+  },
+  {
+    "name": "ReactElement",
+    "trans": [
+      "类型:React 元素对象,包含 type、props 和 key"
+    ]
+  },
+  {
+    "name": "PropsWithChildren<P>",
+    "trans": [
+      "工具类型:为 props 类型添加可选的 children"
+    ]
+  },
+  {
+    "name": "ComponentProps<T>",
+    "trans": [
+      "工具类型:提取组件或原生标签的 props 类型"
+    ]
+  },
+  {
+    "name": "FunctionComponent<P>",
+    "trans": [
+      "类型:函数组件,常用别名为 FC"
+    ]
+  },
+  {
+    "name": "LazyExoticComponent<T>",
+    "trans": [
+      "类型:lazy 返回的懒加载组件类型"
+    ]
+  },
+  {
+    "name": "Array.prototype.at()",
+    "trans": [
+      "按索引读取元素，支持负数从末尾倒数"
+    ]
+  },
+  {
+    "name": "Array.prototype.flatMap()",
+    "trans": [
+      "先映射每个元素，再将结果扁平化一层"
+    ]
+  },
+  {
+    "name": "Array.prototype.findLast()",
+    "trans": [
+      "从后向前查找首个满足条件的元素"
+    ]
+  },
+  {
+    "name": "Array.prototype.findLastIndex()",
+    "trans": [
+      "从后向前查找首个满足条件元素的索引，未找到返回 -1"
+    ]
+  },
+  {
+    "name": "Array.prototype.toSorted()",
+    "trans": [
+      "返回排序后的新数组，不修改原数组"
+    ]
+  },
+  {
+    "name": "Array.prototype.toReversed()",
+    "trans": [
+      "返回反转后的新数组，不修改原数组"
+    ]
+  },
+  {
+    "name": "Array.prototype.toSpliced()",
+    "trans": [
+      "返回删除、插入或替换元素后的新数组，原数组不变"
+    ]
+  },
+  {
+    "name": "Array.prototype.with()",
+    "trans": [
+      "返回替换指定索引元素后的新数组"
+    ]
+  },
+  {
+    "name": "Array.fromAsync()",
+    "trans": [
+      "从异步可迭代对象、可迭代对象或类数组创建数组，返回 Promise"
+    ]
+  },
+  {
+    "name": "Object.fromEntries()",
+    "trans": [
+      "将键值对的可迭代对象转换为普通对象"
+    ]
+  },
+  {
+    "name": "Object.hasOwn()",
+    "trans": [
+      "判断对象自身是否拥有指定属性，不查原型链"
+    ]
+  },
+  {
+    "name": "Object.groupBy()",
+    "trans": [
+      "按回调返回的键将元素分组为无原型对象"
+    ]
+  },
+  {
+    "name": "Map.groupBy()",
+    "trans": [
+      "按回调返回值将元素分组为 Map，键可为任意类型"
+    ]
+  },
+  {
+    "name": "Map.prototype.getOrInsert()",
+    "trans": [
+      "键存在时返回其值，否则插入默认值并返回"
+    ]
+  },
+  {
+    "name": "Map.prototype.getOrInsertComputed()",
+    "trans": [
+      "键不存在时调用回调计算值，插入并返回"
+    ]
+  },
+  {
+    "name": "Set.prototype.union()",
+    "trans": [
+      "返回两个集合的并集"
+    ]
+  },
+  {
+    "name": "Set.prototype.intersection()",
+    "trans": [
+      "返回两个集合的交集"
+    ]
+  },
+  {
+    "name": "Set.prototype.difference()",
+    "trans": [
+      "返回差集：在当前集合中但不在参数集合中的元素"
+    ]
+  },
+  {
+    "name": "Set.prototype.symmetricDifference()",
+    "trans": [
+      "返回对称差集：仅存在于其中一个集合的元素"
+    ]
+  },
+  {
+    "name": "Set.prototype.isSubsetOf()",
+    "trans": [
+      "判断当前集合是否为参数集合的子集"
+    ]
+  },
+  {
+    "name": "Set.prototype.isSupersetOf()",
+    "trans": [
+      "判断当前集合是否为参数集合的超集"
+    ]
+  },
+  {
+    "name": "Set.prototype.isDisjointFrom()",
+    "trans": [
+      "判断两个集合是否没有任何公共元素"
+    ]
+  },
+  {
+    "name": "Promise.allSettled()",
+    "trans": [
+      "等待所有 Promise 敲定，返回各自的状态与结果"
+    ]
+  },
+  {
+    "name": "Promise.any()",
+    "trans": [
+      "返回首个兑现的结果；全部拒绝时抛出 AggregateError"
+    ]
+  },
+  {
+    "name": "Promise.withResolvers()",
+    "trans": [
+      "同时返回 promise 及其 resolve、reject 函数"
+    ]
+  },
+  {
+    "name": "Promise.try()",
+    "trans": [
+      "执行同步或异步函数，并将结果或异常统一包装为 Promise"
+    ]
+  },
+  {
+    "name": "Promise.prototype.finally()",
+    "trans": [
+      "无论兑现或拒绝都执行回调，常用于清理工作"
+    ]
+  },
+  {
+    "name": "Iterator.from()",
+    "trans": [
+      "将可迭代对象或迭代器包装为支持辅助方法的迭代器"
+    ]
+  },
+  {
+    "name": "Iterator.prototype.take()",
+    "trans": [
+      "惰性获取迭代器的前若干项"
+    ]
+  },
+  {
+    "name": "Math.sumPrecise()",
+    "trans": [
+      "对可迭代对象中的数值进行高精度求和"
+    ]
+  },
+  {
+    "name": "fetch()",
+    "trans": [
+      "发起网络请求，返回解析为 Response 的 Promise"
+    ]
+  },
+  {
+    "name": "Response.json()",
+    "trans": [
+      "读取响应体并解析为 JSON，返回 Promise"
+    ]
+  },
+  {
+    "name": "Request",
+    "trans": [
+      "表示一个资源请求的对象，可传给 fetch"
+    ]
+  },
+  {
+    "name": "Headers",
+    "trans": [
+      "用于读取和操作 HTTP 请求头与响应头的接口"
+    ]
+  },
+  {
+    "name": "AbortController",
+    "trans": [
+      "中止控制器，用于取消请求等异步操作"
+    ]
+  },
+  {
+    "name": "AbortSignal.timeout()",
+    "trans": [
+      "创建在指定毫秒后自动中止的信号"
+    ]
+  },
+  {
+    "name": "AbortSignal.any()",
+    "trans": [
+      "组合多个信号，任一中止则结果信号中止"
+    ]
+  },
+  {
+    "name": "URL",
+    "trans": [
+      "解析、构造和修改网址的接口"
+    ]
+  },
+  {
+    "name": "URLSearchParams",
+    "trans": [
+      "读取和操作 URL 查询字符串参数"
+    ]
+  },
+  {
+    "name": "FormData",
+    "trans": [
+      "构造表单键值对数据，支持文件上传"
+    ]
+  },
+  {
+    "name": "Blob",
+    "trans": [
+      "表示不可变原始二进制数据的对象"
+    ]
+  },
+  {
+    "name": "URL.createObjectURL()",
+    "trans": [
+      "为 Blob 或 File 生成临时访问地址"
+    ]
+  },
+  {
+    "name": "ReadableStream",
+    "trans": [
+      "可读流，用于分块读取数据"
+    ]
+  },
+  {
+    "name": "TextDecoder",
+    "trans": [
+      "将二进制字节解码为字符串"
+    ]
+  },
+  {
+    "name": "IntersectionObserver",
+    "trans": [
+      "异步观察元素与视口或祖先元素的交叉状态，常用于懒加载"
+    ]
+  },
+  {
+    "name": "ResizeObserver",
+    "trans": [
+      "监听元素尺寸变化的观察器"
+    ]
+  },
+  {
+    "name": "MutationObserver",
+    "trans": [
+      "监听 DOM 树变化的观察器"
+    ]
+  },
+  {
+    "name": "requestAnimationFrame()",
+    "trans": [
+      "在下一次重绘前执行回调，用于流畅动画"
+    ]
+  },
+  {
+    "name": "requestIdleCallback()",
+    "trans": [
+      "在浏览器空闲时段执行低优先级任务"
+    ]
+  },
+  {
+    "name": "queueMicrotask()",
+    "trans": [
+      "将回调加入微任务队列"
+    ]
+  },
+  {
+    "name": "structuredClone()",
+    "trans": [
+      "使用结构化克隆算法深拷贝值"
+    ]
+  },
+  {
+    "name": "crypto.randomUUID()",
+    "trans": [
+      "在安全上下文中生成随机的 v4 UUID"
+    ]
+  },
+  {
+    "name": "localStorage",
+    "trans": [
+      "按源持久保存字符串键值对的本地存储"
+    ]
+  },
+  {
+    "name": "BroadcastChannel",
+    "trans": [
+      "在同源的标签页、框架或 Worker 间广播消息"
+    ]
+  },
+  {
+    "name": "WebSocket",
+    "trans": [
+      "与服务器建立全双工持久通信连接"
+    ]
+  },
+  {
+    "name": "EventSource",
+    "trans": [
+      "接收服务器发送事件（SSE）的接口"
+    ]
+  },
+  {
+    "name": "navigator.clipboard.writeText()",
+    "trans": [
+      "异步将文本写入系统剪贴板"
+    ]
+  },
+  {
+    "name": "Intl.DateTimeFormat",
+    "trans": [
+      "按语言区域格式化日期和时间"
+    ]
+  },
+  {
+    "name": "Intl.NumberFormat",
+    "trans": [
+      "按语言区域格式化数字、货币和百分比"
+    ]
+  },
+  {
+    "name": "Intl.RelativeTimeFormat",
+    "trans": [
+      "格式化相对时间，如“3 天前”"
+    ]
+  },
+  {
+    "name": "useRouter",
+    "trans": [
+      "Next.js 客户端路由钩子",
+      "App Router 中从 next/navigation 导入，用于编程式跳转"
+    ]
+  },
+  {
+    "name": "usePathname",
+    "trans": [
+      "读取当前 URL 路径名的客户端钩子"
+    ]
+  },
+  {
+    "name": "useSearchParams",
+    "trans": [
+      "读取 URL 查询参数的钩子",
+      "React Router 中还可用于更新参数"
+    ]
+  },
+  {
+    "name": "useParams",
+    "trans": [
+      "获取动态路由参数的钩子"
+    ]
+  },
+  {
+    "name": "redirect",
+    "trans": [
+      "在渲染或服务端逻辑中中断执行并重定向"
+    ]
+  },
+  {
+    "name": "notFound",
+    "trans": [
+      "触发最近的 not-found 页面，返回未找到状态"
+    ]
+  },
+  {
+    "name": "revalidatePath",
+    "trans": [
+      "按路径使 Next.js 缓存失效并重新验证"
+    ]
+  },
+  {
+    "name": "revalidateTag",
+    "trans": [
+      "按缓存标签使 Next.js 数据缓存失效"
+    ]
+  },
+  {
+    "name": "generateStaticParams",
+    "trans": [
+      "为动态路由预生成静态参数列表"
+    ]
+  },
+  {
+    "name": "generateMetadata",
+    "trans": [
+      "根据参数或数据动态生成页面元数据"
+    ]
+  },
+  {
+    "name": "NextRequest",
+    "trans": [
+      "扩展标准 Request 的请求对象",
+      "提供 cookies 和 nextUrl 等便捷属性"
+    ]
+  },
+  {
+    "name": "NextResponse",
+    "trans": [
+      "扩展标准 Response 的响应对象",
+      "支持重定向、重写和设置 Cookie"
+    ]
+  },
+  {
+    "name": "use server",
+    "trans": [
+      "声明服务器函数的指令",
+      "使函数可从客户端调用并在服务端执行"
+    ]
+  },
+  {
+    "name": "use client",
+    "trans": [
+      "声明客户端组件模块边界的指令"
+    ]
+  },
+  {
+    "name": "createBrowserRouter",
+    "trans": [
+      "创建基于 History API 的 React Router 数据路由器"
+    ]
+  },
+  {
+    "name": "RouterProvider",
+    "trans": [
+      "接收路由器对象并渲染应用路由的组件"
+    ]
+  },
+  {
+    "name": "Outlet",
+    "trans": [
+      "父路由中渲染匹配子路由的占位组件"
+    ]
+  },
+  {
+    "name": "NavLink",
+    "trans": [
+      "可感知激活和待定状态的导航链接组件"
+    ]
+  },
+  {
+    "name": "useNavigate",
+    "trans": [
+      "返回编程式导航函数的 React Router 钩子"
+    ]
+  },
+  {
+    "name": "useLoaderData",
+    "trans": [
+      "读取当前路由 loader 返回的数据"
+    ]
+  },
+  {
+    "name": "useActionData",
+    "trans": [
+      "读取当前路由 action 提交后返回的数据"
+    ]
+  },
+  {
+    "name": "useFetcher",
+    "trans": [
+      "在不触发页面导航的情况下加载或提交数据"
+    ]
+  },
+  {
+    "name": "useRouteError",
+    "trans": [
+      "在错误边界中获取路由抛出的错误"
+    ]
+  },
+  {
+    "name": "render",
+    "trans": [
+      "Testing Library 中将组件渲染到测试 DOM 的函数"
+    ]
+  },
+  {
+    "name": "screen",
+    "trans": [
+      "提供针对 document.body 的全局查询方法"
+    ]
+  },
+  {
+    "name": "getByRole",
+    "trans": [
+      "按无障碍角色同步查询单个元素",
+      "无匹配或多个匹配时抛错"
+    ]
+  },
+  {
+    "name": "queryByText",
+    "trans": [
+      "按文本查询单个元素",
+      "无匹配时返回 null，常用于断言元素不存在"
+    ]
+  },
+  {
+    "name": "findByRole",
+    "trans": [
+      "按角色异步查询元素",
+      "返回 Promise，并等待元素出现"
+    ]
+  },
+  {
+    "name": "waitFor",
+    "trans": [
+      "反复执行回调直到断言通过或超时"
+    ]
+  },
+  {
+    "name": "userEvent.setup",
+    "trans": [
+      "创建用户交互会话，用于更真实地模拟点击和输入"
+    ]
+  }
+]

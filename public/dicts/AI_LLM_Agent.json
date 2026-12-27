@@ -1,0 +1,3829 @@
+[
+  {
+    "name": "self-attention",
+    "trans": [
+      "自注意力（序列内部各位置相互计算相关性）"
+    ],
+    "usphone": "ˌself əˈtenʃən",
+    "ukphone": "ˌself əˈtenʃən"
+  },
+  {
+    "name": "cross-attention",
+    "trans": [
+      "交叉注意力（查询与键值来自不同序列）"
+    ],
+    "usphone": "ˌkrɔːs əˈtenʃən",
+    "ukphone": "ˌkrɒs əˈtenʃən"
+  },
+  {
+    "name": "multi-head attention",
+    "trans": [
+      "多头注意力（并行多组注意力子空间）"
+    ],
+    "usphone": "ˌmʌlti hed əˈtenʃən",
+    "ukphone": "ˌmʌlti hed əˈtenʃən"
+  },
+  {
+    "name": "causal mask",
+    "trans": [
+      "因果掩码（屏蔽未来位置）"
+    ],
+    "usphone": "ˈkɔːzəl mæsk",
+    "ukphone": "ˈkɔːzəl mɑːsk"
+  },
+  {
+    "name": "KV cache",
+    "trans": [
+      "键值缓存（复用历史键和值以加速解码）"
+    ],
+    "usphone": "ˌkeɪ ˈviː kæʃ",
+    "ukphone": "ˌkeɪ ˈviː kæʃ"
+  },
+  {
+    "name": "RoPE",
+    "trans": [
+      "旋转位置编码（通过旋转向量注入相对位置信息）"
+    ],
+    "usphone": "roʊp",
+    "ukphone": "rəʊp"
+  },
+  {
+    "name": "positional encoding",
+    "trans": [
+      "位置编码（向模型提供词序信息）"
+    ],
+    "usphone": "pəˈzɪʃənəl ɪnˈkoʊdɪŋ",
+    "ukphone": "pəˈzɪʃənəl ɪnˈkəʊdɪŋ"
+  },
+  {
+    "name": "Mixture of Experts",
+    "trans": [
+      "专家混合（MoE，按路由激活部分子网络）"
+    ],
+    "usphone": "ˈmɪkstʃər əv ˈekspɜːrts",
+    "ukphone": "ˈmɪkstʃər əv ˈekspɜːts"
+  },
+  {
+    "name": "expert routing",
+    "trans": [
+      "专家路由（为词元分配专家网络）"
+    ],
+    "usphone": "ˈekspɜːrt ˈruːtɪŋ",
+    "ukphone": "ˈekspɜːt ˈruːtɪŋ"
+  },
+  {
+    "name": "load balancing loss",
+    "trans": [
+      "负载均衡损失（避免路由集中于少数专家）"
+    ],
+    "usphone": "loʊd ˈbælənsɪŋ lɔːs",
+    "ukphone": "ləʊd ˈbælənsɪŋ lɒs"
+  },
+  {
+    "name": "feed-forward network",
+    "trans": [
+      "前馈网络（逐位置进行非线性变换）"
+    ],
+    "usphone": "ˌfiːd ˈfɔːrwərd ˈnetwɜːrk",
+    "ukphone": "ˌfiːd ˈfɔːwəd ˈnetwɜːk"
+  },
+  {
+    "name": "residual connection",
+    "trans": [
+      "残差连接（将输入直接加到子层输出）"
+    ],
+    "usphone": "rɪˈzɪdʒuəl kəˈnekʃən",
+    "ukphone": "rɪˈzɪdjuəl kəˈnekʃən"
+  },
+  {
+    "name": "layer normalization",
+    "trans": [
+      "层归一化（对单个样本的特征做归一化）"
+    ],
+    "usphone": "ˈleɪər ˌnɔːrmələˈzeɪʃən",
+    "ukphone": "ˈleɪə ˌnɔːməlaɪˈzeɪʃən"
+  },
+  {
+    "name": "RMSNorm",
+    "trans": [
+      "均方根归一化（不减均值的轻量归一化）"
+    ],
+    "usphone": "ˌɑːr em ˈes nɔːrm",
+    "ukphone": "ˌɑːr em ˈes nɔːm"
+  },
+  {
+    "name": "SwiGLU",
+    "trans": [
+      "SwiGLU 激活结构（以 Swish 为门控的线性单元）"
+    ],
+    "usphone": "ˈswɪɡluː",
+    "ukphone": "ˈswɪɡluː"
+  },
+  {
+    "name": "softmax",
+    "trans": [
+      "软最大值函数（将分数转为概率分布）"
+    ],
+    "usphone": "ˈsɔːftmæks",
+    "ukphone": "ˈsɒftmæks"
+  },
+  {
+    "name": "embedding layer",
+    "trans": [
+      "嵌入层（将离散词元映射为向量）"
+    ],
+    "usphone": "ɪmˈbedɪŋ ˈleɪər",
+    "ukphone": "ɪmˈbedɪŋ ˈleɪə"
+  },
+  {
+    "name": "unembedding",
+    "trans": [
+      "反嵌入（将隐藏状态映射回词表分数）"
+    ],
+    "usphone": "ˌʌnɪmˈbedɪŋ",
+    "ukphone": "ˌʌnɪmˈbedɪŋ"
+  },
+  {
+    "name": "weight tying",
+    "trans": [
+      "权重绑定（如输入嵌入与输出层共享参数）"
+    ],
+    "usphone": "weɪt ˈtaɪɪŋ",
+    "ukphone": "weɪt ˈtaɪɪŋ"
+  },
+  {
+    "name": "hidden state",
+    "trans": [
+      "隐藏状态（网络内部的中间表示）"
+    ],
+    "usphone": "ˈhɪdən steɪt",
+    "ukphone": "ˈhɪdən steɪt"
+  },
+  {
+    "name": "residual stream",
+    "trans": [
+      "残差流（贯穿各层并累加信息的主通路）"
+    ],
+    "usphone": "rɪˈzɪdʒuəl striːm",
+    "ukphone": "rɪˈzɪdjuəl striːm"
+  },
+  {
+    "name": "context window",
+    "trans": [
+      "上下文窗口（模型一次可处理的词元范围）"
+    ],
+    "usphone": "ˈkɑːntekst ˈwɪndoʊ",
+    "ukphone": "ˈkɒntekst ˈwɪndəʊ"
+  },
+  {
+    "name": "Flash Attention",
+    "trans": [
+      "闪存注意力（分块计算、节省显存访问的精确注意力算法）"
+    ],
+    "usphone": "flæʃ əˈtenʃən",
+    "ukphone": "flæʃ əˈtenʃən"
+  },
+  {
+    "name": "sparse attention",
+    "trans": [
+      "稀疏注意力（仅计算部分位置间的关联）"
+    ],
+    "usphone": "spɑːrs əˈtenʃən",
+    "ukphone": "spɑːs əˈtenʃən"
+  },
+  {
+    "name": "sliding window attention",
+    "trans": [
+      "滑动窗口注意力（仅关注局部邻近词元）"
+    ],
+    "usphone": "ˈslaɪdɪŋ ˈwɪndoʊ əˈtenʃən",
+    "ukphone": "ˈslaɪdɪŋ ˈwɪndəʊ əˈtenʃən"
+  },
+  {
+    "name": "grouped-query attention",
+    "trans": [
+      "分组查询注意力（多个查询头共享键值头）"
+    ],
+    "usphone": "ɡruːpt ˈkwɪri əˈtenʃən",
+    "ukphone": "ɡruːpt ˈkwɪəri əˈtenʃən"
+  },
+  {
+    "name": "multi-query attention",
+    "trans": [
+      "多查询注意力（所有查询头共享一组键值）"
+    ],
+    "usphone": "ˌmʌlti ˈkwɪri əˈtenʃən",
+    "ukphone": "ˌmʌlti ˈkwɪəri əˈtenʃən"
+  },
+  {
+    "name": "linear attention",
+    "trans": [
+      "线性注意力（计算量随序列长度近似线性增长）"
+    ],
+    "usphone": "ˈlɪniər əˈtenʃən",
+    "ukphone": "ˈlɪniər əˈtenʃən"
+  },
+  {
+    "name": "state space model",
+    "trans": [
+      "状态空间模型（用递推状态高效建模长序列）"
+    ],
+    "usphone": "steɪt speɪs ˈmɑːdəl",
+    "ukphone": "steɪt speɪs ˈmɒdəl"
+  },
+  {
+    "name": "encoder-decoder",
+    "trans": [
+      "编码器-解码器（先编码输入再生成输出的架构）"
+    ],
+    "usphone": "ɪnˈkoʊdər diˈkoʊdər",
+    "ukphone": "ɪnˈkəʊdə diːˈkəʊdə"
+  },
+  {
+    "name": "diffusion transformer",
+    "trans": [
+      "扩散 Transformer（以 Transformer 作扩散模型主干）"
+    ],
+    "usphone": "dɪˈfjuːʒən trænsˈfɔːrmər",
+    "ukphone": "dɪˈfjuːʒən trænsˈfɔːmə"
+  },
+  {
+    "name": "Vision Transformer",
+    "trans": [
+      "视觉 Transformer（将图像切块后按序列处理）"
+    ],
+    "usphone": "ˈvɪʒən trænsˈfɔːrmər",
+    "ukphone": "ˈvɪʒən trænsˈfɔːmə"
+  },
+  {
+    "name": "attention sink",
+    "trans": [
+      "注意力汇聚点（异常吸收大量注意力权重的词元）"
+    ],
+    "usphone": "əˈtenʃən sɪŋk",
+    "ukphone": "əˈtenʃən sɪŋk"
+  },
+  {
+    "name": "induction head",
+    "trans": [
+      "归纳头（识别并续写重复模式的注意力头）"
+    ],
+    "usphone": "ɪnˈdʌkʃən hed",
+    "ukphone": "ɪnˈdʌkʃən hed"
+  },
+  {
+    "name": "latent attention",
+    "trans": [
+      "潜在注意力（在压缩的低维表示上处理注意力信息）"
+    ],
+    "usphone": "ˈleɪtənt əˈtenʃən",
+    "ukphone": "ˈleɪtənt əˈtenʃən"
+  },
+  {
+    "name": "tokenization",
+    "trans": [
+      "分词;词元化(将文本切分为模型可处理的单元)"
+    ],
+    "usphone": "ˌtoʊkənəˈzeɪʃən",
+    "ukphone": "ˌtəʊkənaɪˈzeɪʃən"
+  },
+  {
+    "name": "tokenizer",
+    "trans": [
+      "分词器;词元化工具"
+    ],
+    "usphone": "ˈtoʊkəˌnaɪzər",
+    "ukphone": "ˈtəʊkəˌnaɪzə"
+  },
+  {
+    "name": "token",
+    "trans": [
+      "词元(模型处理文本的基本单位)"
+    ],
+    "usphone": "ˈtoʊkən",
+    "ukphone": "ˈtəʊkən"
+  },
+  {
+    "name": "subword",
+    "trans": [
+      "子词(介于字符与单词之间的单元)"
+    ],
+    "usphone": "ˈsʌbwɜːrd",
+    "ukphone": "ˈsʌbwɜːd"
+  },
+  {
+    "name": "byte pair encoding",
+    "trans": [
+      "字节对编码(迭代合并高频相邻符号的分词算法)"
+    ],
+    "usphone": "baɪt per ɪnˈkoʊdɪŋ",
+    "ukphone": "baɪt peər ɪnˈkəʊdɪŋ"
+  },
+  {
+    "name": "vocabulary size",
+    "trans": [
+      "词表大小"
+    ],
+    "usphone": "voʊˈkæbjəˌleri saɪz",
+    "ukphone": "vəˈkæbjələri saɪz"
+  },
+  {
+    "name": "special token",
+    "trans": [
+      "特殊词元(标记序列结构或控制信息)"
+    ],
+    "usphone": "ˈspeʃəl ˈtoʊkən",
+    "ukphone": "ˈspeʃəl ˈtəʊkən"
+  },
+  {
+    "name": "padding token",
+    "trans": [
+      "填充词元(用于对齐序列长度)"
+    ],
+    "usphone": "ˈpædɪŋ ˈtoʊkən",
+    "ukphone": "ˈpædɪŋ ˈtəʊkən"
+  },
+  {
+    "name": "detokenization",
+    "trans": [
+      "反分词(将词元序列还原为文本)"
+    ],
+    "usphone": "diːˌtoʊkənəˈzeɪʃən",
+    "ukphone": "diːˌtəʊkənaɪˈzeɪʃən"
+  },
+  {
+    "name": "chat template",
+    "trans": [
+      "对话模板(将多轮消息格式化为模型输入)"
+    ],
+    "usphone": "tʃæt ˈtemplət",
+    "ukphone": "tʃæt ˈtempleɪt"
+  },
+  {
+    "name": "embedding",
+    "trans": [
+      "嵌入;向量表示"
+    ],
+    "usphone": "ɪmˈbedɪŋ",
+    "ukphone": "ɪmˈbedɪŋ"
+  },
+  {
+    "name": "embedding model",
+    "trans": [
+      "嵌入模型(将内容编码为语义向量)"
+    ],
+    "usphone": "ɪmˈbedɪŋ ˈmɑːdəl",
+    "ukphone": "ɪmˈbedɪŋ ˈmɒdəl"
+  },
+  {
+    "name": "vector space",
+    "trans": [
+      "向量空间"
+    ],
+    "usphone": "ˈvektər speɪs",
+    "ukphone": "ˈvektə speɪs"
+  },
+  {
+    "name": "latent space",
+    "trans": [
+      "潜在空间(模型内部学到的表示空间)"
+    ],
+    "usphone": "ˈleɪtənt speɪs",
+    "ukphone": "ˈleɪtənt speɪs"
+  },
+  {
+    "name": "dense vector",
+    "trans": [
+      "稠密向量(多数元素非零)"
+    ],
+    "usphone": "dens ˈvektər",
+    "ukphone": "dens ˈvektə"
+  },
+  {
+    "name": "sparse vector",
+    "trans": [
+      "稀疏向量(多数元素为零)"
+    ],
+    "usphone": "spɑːrs ˈvektər",
+    "ukphone": "spɑːs ˈvektə"
+  },
+  {
+    "name": "cosine similarity",
+    "trans": [
+      "余弦相似度(按向量夹角衡量相似性)"
+    ],
+    "usphone": "ˈkoʊsaɪn ˌsɪməˈlærəti",
+    "ukphone": "ˈkəʊsaɪn ˌsɪməˈlærəti"
+  },
+  {
+    "name": "dot product",
+    "trans": [
+      "点积;内积"
+    ],
+    "usphone": "dɑːt ˈprɑːdʌkt",
+    "ukphone": "dɒt ˈprɒdʌkt"
+  },
+  {
+    "name": "dimensionality reduction",
+    "trans": [
+      "降维"
+    ],
+    "usphone": "dɪˌmenʃəˈnæləti rɪˈdʌkʃən",
+    "ukphone": "daɪˌmenʃəˈnæləti rɪˈdʌkʃən"
+  },
+  {
+    "name": "rotary position embedding",
+    "trans": [
+      "旋转位置嵌入(RoPE,通过旋转向量编码相对位置)"
+    ],
+    "usphone": "ˈroʊtəri pəˈzɪʃən ɪmˈbedɪŋ",
+    "ukphone": "ˈrəʊtəri pəˈzɪʃən ɪmˈbedɪŋ"
+  },
+  {
+    "name": "semantic search",
+    "trans": [
+      "语义搜索(按含义而非关键词匹配)"
+    ],
+    "usphone": "sɪˈmæntɪk sɜːrtʃ",
+    "ukphone": "sɪˈmæntɪk sɜːtʃ"
+  },
+  {
+    "name": "vector database",
+    "trans": [
+      "向量数据库"
+    ],
+    "usphone": "ˈvektər ˈdeɪtəˌbeɪs",
+    "ukphone": "ˈvektə ˈdeɪtəbeɪs"
+  },
+  {
+    "name": "nearest neighbor search",
+    "trans": [
+      "最近邻搜索"
+    ],
+    "usphone": "ˈnɪrəst ˈneɪbər sɜːrtʃ",
+    "ukphone": "ˈnɪərɪst ˈneɪbə sɜːtʃ"
+  },
+  {
+    "name": "chunking",
+    "trans": [
+      "分块(将长文档切成片段)"
+    ],
+    "usphone": "ˈtʃʌŋkɪŋ",
+    "ukphone": "ˈtʃʌŋkɪŋ"
+  },
+  {
+    "name": "chunk overlap",
+    "trans": [
+      "分块重叠(相邻片段保留部分相同内容)"
+    ],
+    "usphone": "tʃʌŋk ˈoʊvərˌlæp",
+    "ukphone": "tʃʌŋk ˈəʊvəlæp"
+  },
+  {
+    "name": "context length",
+    "trans": [
+      "上下文长度"
+    ],
+    "usphone": "ˈkɑːntekst leŋθ",
+    "ukphone": "ˈkɒntekst leŋθ"
+  },
+  {
+    "name": "truncation",
+    "trans": [
+      "截断(丢弃超出长度限制的内容)"
+    ],
+    "usphone": "trʌŋˈkeɪʃən",
+    "ukphone": "trʌŋˈkeɪʃən"
+  },
+  {
+    "name": "sliding window",
+    "trans": [
+      "滑动窗口"
+    ],
+    "usphone": "ˈslaɪdɪŋ ˈwɪndoʊ",
+    "ukphone": "ˈslaɪdɪŋ ˈwɪndəʊ"
+  },
+  {
+    "name": "context compaction",
+    "trans": [
+      "上下文压缩整理(总结历史以腾出窗口空间)"
+    ],
+    "usphone": "ˈkɑːntekst kəmˈpækʃən",
+    "ukphone": "ˈkɒntekst kəmˈpækʃən"
+  },
+  {
+    "name": "context engineering",
+    "trans": [
+      "上下文工程(设计与管理输入模型的信息)"
+    ],
+    "usphone": "ˈkɑːntekst ˌendʒɪˈnɪrɪŋ",
+    "ukphone": "ˈkɒntekst ˌendʒɪˈnɪərɪŋ"
+  },
+  {
+    "name": "context rot",
+    "trans": [
+      "上下文腐化(上下文过长导致模型表现下降)"
+    ],
+    "usphone": "ˈkɑːntekst rɑːt",
+    "ukphone": "ˈkɒntekst rɒt"
+  },
+  {
+    "name": "prompt caching",
+    "trans": [
+      "提示缓存(复用重复前缀以降低成本和延迟)"
+    ],
+    "usphone": "prɑːmpt ˈkæʃɪŋ",
+    "ukphone": "prɒmpt ˈkæʃɪŋ"
+  },
+  {
+    "name": "token budget",
+    "trans": [
+      "词元预算(可消耗词元的上限)"
+    ],
+    "usphone": "ˈtoʊkən ˈbʌdʒɪt",
+    "ukphone": "ˈtəʊkən ˈbʌdʒɪt"
+  },
+  {
+    "name": "pretraining",
+    "trans": [
+      "预训练（在大规模无标注数据上训练基础模型）"
+    ],
+    "usphone": "ˌpriːˈtreɪnɪŋ",
+    "ukphone": "ˌpriːˈtreɪnɪŋ"
+  },
+  {
+    "name": "scaling law",
+    "trans": [
+      "缩放定律（性能随规模变化的经验幂律）"
+    ],
+    "usphone": "ˈskeɪlɪŋ lɔː",
+    "ukphone": "ˈskeɪlɪŋ lɔː"
+  },
+  {
+    "name": "synthetic data",
+    "trans": [
+      "合成数据（由模型或程序生成的数据）"
+    ],
+    "usphone": "sɪnˈθetɪk ˈdeɪtə",
+    "ukphone": "sɪnˈθetɪk ˈdeɪtə"
+  },
+  {
+    "name": "foundation model",
+    "trans": [
+      "基础模型（可适配多种下游任务）"
+    ],
+    "usphone": "faʊnˈdeɪʃən ˈmɑːdəl",
+    "ukphone": "faʊnˈdeɪʃən ˈmɒdəl"
+  },
+  {
+    "name": "base model",
+    "trans": [
+      "基座模型（未经指令微调的预训练模型）"
+    ],
+    "usphone": "beɪs ˈmɑːdəl",
+    "ukphone": "beɪs ˈmɒdəl"
+  },
+  {
+    "name": "compute-optimal",
+    "trans": [
+      "算力最优的（给定算力下损失最低）"
+    ],
+    "usphone": "kəmˈpjuːt ˈɑːptɪməl",
+    "ukphone": "kəmˈpjuːt ˈɒptɪməl"
+  },
+  {
+    "name": "power law",
+    "trans": [
+      "幂律"
+    ],
+    "usphone": "ˈpaʊər lɔː",
+    "ukphone": "ˈpaʊə lɔː"
+  },
+  {
+    "name": "compute budget",
+    "trans": [
+      "算力预算"
+    ],
+    "usphone": "kəmˈpjuːt ˈbʌdʒɪt",
+    "ukphone": "kəmˈpjuːt ˈbʌdʒɪt"
+  },
+  {
+    "name": "parameter count",
+    "trans": [
+      "参数量"
+    ],
+    "usphone": "pəˈræmɪtər kaʊnt",
+    "ukphone": "pəˈræmɪtə kaʊnt"
+  },
+  {
+    "name": "training corpus",
+    "trans": [
+      "训练语料库"
+    ],
+    "usphone": "ˈtreɪnɪŋ ˈkɔːrpəs",
+    "ukphone": "ˈtreɪnɪŋ ˈkɔːpəs"
+  },
+  {
+    "name": "data curation",
+    "trans": [
+      "数据遴选与整理"
+    ],
+    "usphone": "ˈdeɪtə kjʊˈreɪʃən",
+    "ukphone": "ˈdeɪtə kjʊəˈreɪʃən"
+  },
+  {
+    "name": "deduplication",
+    "trans": [
+      "去重（删除重复数据）"
+    ],
+    "usphone": "diːˌduːplɪˈkeɪʃən",
+    "ukphone": "diːˌdjuːplɪˈkeɪʃən"
+  },
+  {
+    "name": "data mixture",
+    "trans": [
+      "数据配比（各类来源的混合比例）"
+    ],
+    "usphone": "ˈdeɪtə ˈmɪkstʃər",
+    "ukphone": "ˈdeɪtə ˈmɪkstʃə"
+  },
+  {
+    "name": "quality filtering",
+    "trans": [
+      "质量过滤"
+    ],
+    "usphone": "ˈkwɑːləti ˈfɪltərɪŋ",
+    "ukphone": "ˈkwɒləti ˈfɪltərɪŋ"
+  },
+  {
+    "name": "data contamination",
+    "trans": [
+      "数据污染（评测数据混入训练集）"
+    ],
+    "usphone": "ˈdeɪtə kənˌtæmɪˈneɪʃən",
+    "ukphone": "ˈdeɪtə kənˌtæmɪˈneɪʃən"
+  },
+  {
+    "name": "next-token prediction",
+    "trans": [
+      "下一词元预测"
+    ],
+    "usphone": "nekst ˈtoʊkən prɪˈdɪkʃən",
+    "ukphone": "nekst ˈtəʊkən prɪˈdɪkʃən"
+  },
+  {
+    "name": "masked language modeling",
+    "trans": [
+      "掩码语言建模（预测被遮盖的词元）"
+    ],
+    "usphone": "mæskt ˈlæŋɡwɪdʒ ˈmɑːdəlɪŋ",
+    "ukphone": "mɑːskt ˈlæŋɡwɪdʒ ˈmɒdəlɪŋ"
+  },
+  {
+    "name": "self-supervised learning",
+    "trans": [
+      "自监督学习"
+    ],
+    "usphone": "ˌself ˈsuːpərvaɪzd ˈlɜːrnɪŋ",
+    "ukphone": "ˌself ˈsuːpəvaɪzd ˈlɜːnɪŋ"
+  },
+  {
+    "name": "emergent abilities",
+    "trans": [
+      "涌现能力（规模增大后显现的能力）"
+    ],
+    "usphone": "ɪˈmɜːrdʒənt əˈbɪlətiz",
+    "ukphone": "ɪˈmɜːdʒənt əˈbɪlətiz"
+  },
+  {
+    "name": "grokking",
+    "trans": [
+      "顿悟现象（过拟合很久后突然泛化）"
+    ],
+    "usphone": "ˈɡrɑːkɪŋ",
+    "ukphone": "ˈɡrɒkɪŋ"
+  },
+  {
+    "name": "double descent",
+    "trans": [
+      "双下降（测试误差两次下降）"
+    ],
+    "usphone": "ˈdʌbəl dɪˈsent",
+    "ukphone": "ˈdʌbəl dɪˈsent"
+  },
+  {
+    "name": "model collapse",
+    "trans": [
+      "模型坍塌（反复用生成数据训练致质量退化）"
+    ],
+    "usphone": "ˈmɑːdəl kəˈlæps",
+    "ukphone": "ˈmɒdəl kəˈlæps"
+  },
+  {
+    "name": "data wall",
+    "trans": [
+      "数据墙（高质量数据趋于枯竭的瓶颈）"
+    ],
+    "usphone": "ˈdeɪtə wɔːl",
+    "ukphone": "ˈdeɪtə wɔːl"
+  },
+  {
+    "name": "self-instruct",
+    "trans": [
+      "自指令生成（模型自行生成指令数据）"
+    ],
+    "usphone": "ˌself ɪnˈstrʌkt",
+    "ukphone": "ˌself ɪnˈstrʌkt"
+  },
+  {
+    "name": "data flywheel",
+    "trans": [
+      "数据飞轮（使用反馈持续改进模型）"
+    ],
+    "usphone": "ˈdeɪtə ˈflaɪwiːl",
+    "ukphone": "ˈdeɪtə ˈflaɪwiːl"
+  },
+  {
+    "name": "rejection sampling",
+    "trans": [
+      "拒绝采样（仅保留达标样本）"
+    ],
+    "usphone": "rɪˈdʒekʃən ˈsæmplɪŋ",
+    "ukphone": "rɪˈdʒekʃən ˈsɑːmplɪŋ"
+  },
+  {
+    "name": "warmup",
+    "trans": [
+      "预热（训练初期逐步提高学习率）"
+    ],
+    "usphone": "ˈwɔːrmʌp",
+    "ukphone": "ˈwɔːmʌp"
+  },
+  {
+    "name": "cosine decay",
+    "trans": [
+      "余弦衰减（学习率调度方式）"
+    ],
+    "usphone": "ˈkoʊsaɪn dɪˈkeɪ",
+    "ukphone": "ˈkəʊsaɪn dɪˈkeɪ"
+  },
+  {
+    "name": "mixed precision",
+    "trans": [
+      "混合精度（训练）"
+    ],
+    "usphone": "mɪkst prɪˈsɪʒən",
+    "ukphone": "mɪkst prɪˈsɪʒən"
+  },
+  {
+    "name": "gradient accumulation",
+    "trans": [
+      "梯度累积"
+    ],
+    "usphone": "ˈɡreɪdiənt əˌkjuːmjəˈleɪʃən",
+    "ukphone": "ˈɡreɪdiənt əˌkjuːmjəˈleɪʃən"
+  },
+  {
+    "name": "data parallelism",
+    "trans": [
+      "数据并行"
+    ],
+    "usphone": "ˈdeɪtə ˈpærəlelɪzəm",
+    "ukphone": "ˈdeɪtə ˈpærəlelɪzəm"
+  },
+  {
+    "name": "checkpointing",
+    "trans": [
+      "检查点保存（定期存储训练状态）"
+    ],
+    "usphone": "ˈtʃekˌpɔɪntɪŋ",
+    "ukphone": "ˈtʃekˌpɔɪntɪŋ"
+  },
+  {
+    "name": "continued pretraining",
+    "trans": [
+      "继续预训练（在新数据上接续训练）"
+    ],
+    "usphone": "kənˈtɪnjuːd ˌpriːˈtreɪnɪŋ",
+    "ukphone": "kənˈtɪnjuːd ˌpriːˈtreɪnɪŋ"
+  },
+  {
+    "name": "knowledge cutoff",
+    "trans": [
+      "知识截止日期"
+    ],
+    "usphone": "ˈnɑːlɪdʒ ˈkʌtɔːf",
+    "ukphone": "ˈnɒlɪdʒ ˈkʌtɒf"
+  },
+  {
+    "name": "post-training",
+    "trans": [
+      "后训练（预训练之后的对齐与能力提升阶段）"
+    ],
+    "usphone": "ˌpoʊst ˈtreɪnɪŋ",
+    "ukphone": "ˌpəʊst ˈtreɪnɪŋ"
+  },
+  {
+    "name": "supervised fine-tuning",
+    "trans": [
+      "监督微调（SFT，用示范数据训练模型）"
+    ],
+    "usphone": "ˈsuːpərvaɪzd ˌfaɪn ˈtuːnɪŋ",
+    "ukphone": "ˈsuːpəvaɪzd ˌfaɪn ˈtjuːnɪŋ"
+  },
+  {
+    "name": "instruction tuning",
+    "trans": [
+      "指令微调（使模型学会遵循指令）"
+    ],
+    "usphone": "ɪnˈstrʌkʃən ˈtuːnɪŋ",
+    "ukphone": "ɪnˈstrʌkʃən ˈtjuːnɪŋ"
+  },
+  {
+    "name": "preference alignment",
+    "trans": [
+      "偏好对齐（使输出符合人类偏好）"
+    ],
+    "usphone": "ˈprefrəns əˈlaɪnmənt",
+    "ukphone": "ˈprefrəns əˈlaɪnmənt"
+  },
+  {
+    "name": "RLHF",
+    "trans": [
+      "基于人类反馈的强化学习"
+    ],
+    "usphone": "ˌɑːr el eɪtʃ ˈef",
+    "ukphone": "ˌɑːr el eɪtʃ ˈef"
+  },
+  {
+    "name": "RLAIF",
+    "trans": [
+      "基于AI反馈的强化学习"
+    ],
+    "usphone": "ˌɑːr el eɪ aɪ ˈef",
+    "ukphone": "ˌɑːr el eɪ aɪ ˈef"
+  },
+  {
+    "name": "direct preference optimization",
+    "trans": [
+      "直接偏好优化（DPO，无需单独训练奖励模型）"
+    ],
+    "usphone": "dəˈrekt ˈprefrəns ˌɑːptəməˈzeɪʃən",
+    "ukphone": "daɪˈrekt ˈprefrəns ˌɒptɪmaɪˈzeɪʃən"
+  },
+  {
+    "name": "reward model",
+    "trans": [
+      "奖励模型（为回答打分的模型）"
+    ],
+    "usphone": "rɪˈwɔːrd ˈmɑːdəl",
+    "ukphone": "rɪˈwɔːd ˈmɒdəl"
+  },
+  {
+    "name": "reward hacking",
+    "trans": [
+      "奖励投机（钻奖励信号漏洞而未达成真实目标）"
+    ],
+    "usphone": "rɪˈwɔːrd ˈhækɪŋ",
+    "ukphone": "rɪˈwɔːd ˈhækɪŋ"
+  },
+  {
+    "name": "reward shaping",
+    "trans": [
+      "奖励塑形（增加辅助奖励以引导学习）"
+    ],
+    "usphone": "rɪˈwɔːrd ˈʃeɪpɪŋ",
+    "ukphone": "rɪˈwɔːd ˈʃeɪpɪŋ"
+  },
+  {
+    "name": "preference pair",
+    "trans": [
+      "偏好对（一优一劣的两条回答）"
+    ],
+    "usphone": "ˈprefrəns per",
+    "ukphone": "ˈprefrəns peə"
+  },
+  {
+    "name": "chosen response",
+    "trans": [
+      "优选回答（偏好数据中被选中的回答）"
+    ],
+    "usphone": "ˈtʃoʊzən rɪˈspɑːns",
+    "ukphone": "ˈtʃəʊzən rɪˈspɒns"
+  },
+  {
+    "name": "rejected response",
+    "trans": [
+      "拒选回答（偏好数据中较差的回答）"
+    ],
+    "usphone": "rɪˈdʒektɪd rɪˈspɑːns",
+    "ukphone": "rɪˈdʒektɪd rɪˈspɒns"
+  },
+  {
+    "name": "proximal policy optimization",
+    "trans": [
+      "近端策略优化（PPO，限制策略更新幅度）"
+    ],
+    "usphone": "ˈprɑːksəməl ˈpɑːləsi ˌɑːptəməˈzeɪʃən",
+    "ukphone": "ˈprɒksɪməl ˈpɒləsi ˌɒptɪmaɪˈzeɪʃən"
+  },
+  {
+    "name": "GRPO",
+    "trans": [
+      "组相对策略优化（以组内奖励比较估计优势）"
+    ],
+    "usphone": "ˌdʒiː ɑːr piː ˈoʊ",
+    "ukphone": "ˌdʒiː ɑː piː ˈəʊ"
+  },
+  {
+    "name": "Kahneman-Tversky optimization",
+    "trans": [
+      "KTO优化（仅需好坏二元反馈的偏好优化）"
+    ],
+    "usphone": "ˈkɑːnəmən ˈtvɜːrski ˌɑːptəməˈzeɪʃən",
+    "ukphone": "ˈkɑːnəmən ˈtvɜːski ˌɒptɪmaɪˈzeɪʃən"
+  },
+  {
+    "name": "ORPO",
+    "trans": [
+      "优势比偏好优化（将SFT与偏好对齐合为一步）"
+    ],
+    "usphone": "ˈɔːrpoʊ",
+    "ukphone": "ˈɔːpəʊ"
+  },
+  {
+    "name": "constitutional AI",
+    "trans": [
+      "宪法式AI（依据成文原则进行自我批评与对齐）"
+    ],
+    "usphone": "ˌkɑːnstəˈtuːʃənəl ˌeɪ ˈaɪ",
+    "ukphone": "ˌkɒnstɪˈtjuːʃənəl ˌeɪ ˈaɪ"
+  },
+  {
+    "name": "reinforcement fine-tuning",
+    "trans": [
+      "强化微调（RFT，用评分信号微调模型）"
+    ],
+    "usphone": "ˌriːɪnˈfɔːrsmənt ˌfaɪn ˈtuːnɪŋ",
+    "ukphone": "ˌriːɪnˈfɔːsmənt ˌfaɪn ˈtjuːnɪŋ"
+  },
+  {
+    "name": "verifiable reward",
+    "trans": [
+      "可验证奖励（可由程序或规则自动判定）"
+    ],
+    "usphone": "ˈverəfaɪəbəl rɪˈwɔːrd",
+    "ukphone": "ˈverɪfaɪəbəl rɪˈwɔːd"
+  },
+  {
+    "name": "rubric-based grading",
+    "trans": [
+      "基于评分细则的打分"
+    ],
+    "usphone": "ˈruːbrɪk beɪst ˈɡreɪdɪŋ",
+    "ukphone": "ˈruːbrɪk beɪst ˈɡreɪdɪŋ"
+  },
+  {
+    "name": "KL penalty",
+    "trans": [
+      "KL惩罚（约束策略偏离参考模型）"
+    ],
+    "usphone": "ˌkeɪ ˈel ˈpenəlti",
+    "ukphone": "ˌkeɪ ˈel ˈpenəlti"
+  },
+  {
+    "name": "reference policy",
+    "trans": [
+      "参考策略（训练中用作对照基准的模型）"
+    ],
+    "usphone": "ˈrefrəns ˈpɑːləsi",
+    "ukphone": "ˈrefrəns ˈpɒləsi"
+  },
+  {
+    "name": "value head",
+    "trans": [
+      "价值头（预测预期回报的输出层）"
+    ],
+    "usphone": "ˈvæljuː hed",
+    "ukphone": "ˈvæljuː hed"
+  },
+  {
+    "name": "advantage estimation",
+    "trans": [
+      "优势估计（衡量动作优于平均水平的程度）"
+    ],
+    "usphone": "ədˈvæntɪdʒ ˌestəˈmeɪʃən",
+    "ukphone": "ədˈvɑːntɪdʒ ˌestɪˈmeɪʃən"
+  },
+  {
+    "name": "policy gradient",
+    "trans": [
+      "策略梯度"
+    ],
+    "usphone": "ˈpɑːləsi ˈɡreɪdiənt",
+    "ukphone": "ˈpɒləsi ˈɡreɪdiənt"
+  },
+  {
+    "name": "rollout",
+    "trans": [
+      "轨迹采样（用当前策略生成完整交互过程）"
+    ],
+    "usphone": "ˈroʊlaʊt",
+    "ukphone": "ˈrəʊlaʊt"
+  },
+  {
+    "name": "sycophancy",
+    "trans": [
+      "谄媚倾向（一味迎合用户观点）"
+    ],
+    "usphone": "ˈsɪkəfənsi",
+    "ukphone": "ˈsɪkəfənsi"
+  },
+  {
+    "name": "over-refusal",
+    "trans": [
+      "过度拒答（拒绝本应回答的无害请求）"
+    ],
+    "usphone": "ˌoʊvər rɪˈfjuːzəl",
+    "ukphone": "ˌəʊvə rɪˈfjuːzəl"
+  },
+  {
+    "name": "red teaming",
+    "trans": [
+      "红队测试（模拟攻击以发现安全漏洞）"
+    ],
+    "usphone": "ˌred ˈtiːmɪŋ",
+    "ukphone": "ˌred ˈtiːmɪŋ"
+  },
+  {
+    "name": "data annotation",
+    "trans": [
+      "数据标注"
+    ],
+    "usphone": "ˈdeɪtə ˌænəˈteɪʃən",
+    "ukphone": "ˈdeɪtə ˌænəˈteɪʃən"
+  },
+  {
+    "name": "inter-annotator agreement",
+    "trans": [
+      "标注者间一致性"
+    ],
+    "usphone": "ˌɪntər ˈænəteɪtər əˈɡriːmənt",
+    "ukphone": "ˌɪntər ˈænəteɪtər əˈɡriːmənt"
+  },
+  {
+    "name": "catastrophic forgetting",
+    "trans": [
+      "灾难性遗忘（学新任务后丢失旧能力）"
+    ],
+    "usphone": "ˌkætəˈstrɑːfɪk fərˈɡetɪŋ",
+    "ukphone": "ˌkætəˈstrɒfɪk fəˈɡetɪŋ"
+  },
+  {
+    "name": "scalable oversight",
+    "trans": [
+      "可扩展监督（监督超出人类直接评判能力的任务）"
+    ],
+    "usphone": "ˈskeɪləbəl ˈoʊvərsaɪt",
+    "ukphone": "ˈskeɪləbəl ˈəʊvəsaɪt"
+  },
+  {
+    "name": "prompt engineering",
+    "trans": [
+      "提示工程(设计与优化模型指令)"
+    ],
+    "usphone": "prɑːmpt ˌendʒɪˈnɪrɪŋ",
+    "ukphone": "prɒmpt ˌendʒɪˈnɪərɪŋ"
+  },
+  {
+    "name": "system prompt",
+    "trans": [
+      "系统提示词(设定模型角色与规则)"
+    ],
+    "usphone": "ˈsɪstəm prɑːmpt",
+    "ukphone": "ˈsɪstəm prɒmpt"
+  },
+  {
+    "name": "user prompt",
+    "trans": [
+      "用户提示词"
+    ],
+    "usphone": "ˈjuːzər prɑːmpt",
+    "ukphone": "ˈjuːzə prɒmpt"
+  },
+  {
+    "name": "prompt template",
+    "trans": [
+      "提示词模板"
+    ],
+    "usphone": "prɑːmpt ˈtemplət",
+    "ukphone": "prɒmpt ˈtempleɪt"
+  },
+  {
+    "name": "zero-shot prompting",
+    "trans": [
+      "零样本提示(不提供示例)"
+    ],
+    "usphone": "ˈzɪroʊ ʃɑːt ˈprɑːmptɪŋ",
+    "ukphone": "ˈzɪərəʊ ʃɒt ˈprɒmptɪŋ"
+  },
+  {
+    "name": "few-shot prompting",
+    "trans": [
+      "少样本提示(提供少量示例)"
+    ],
+    "usphone": "fjuː ʃɑːt ˈprɑːmptɪŋ",
+    "ukphone": "fjuː ʃɒt ˈprɒmptɪŋ"
+  },
+  {
+    "name": "in-context learning",
+    "trans": [
+      "上下文学习(从提示中的示例学习,不更新权重)"
+    ],
+    "usphone": "ɪn ˈkɑːntekst ˈlɜːrnɪŋ",
+    "ukphone": "ɪn ˈkɒntekst ˈlɜːnɪŋ"
+  },
+  {
+    "name": "chain-of-thought",
+    "trans": [
+      "思维链(逐步推理)"
+    ],
+    "usphone": "tʃeɪn əv θɔːt",
+    "ukphone": "tʃeɪn əv θɔːt"
+  },
+  {
+    "name": "self-consistency",
+    "trans": [
+      "自洽性解码(多次采样后投票)"
+    ],
+    "usphone": "ˌself kənˈsɪstənsi",
+    "ukphone": "ˌself kənˈsɪstənsi"
+  },
+  {
+    "name": "tree of thoughts",
+    "trans": [
+      "思维树(分支探索推理路径)"
+    ],
+    "usphone": "triː əv θɔːts",
+    "ukphone": "triː əv θɔːts"
+  },
+  {
+    "name": "prompt chaining",
+    "trans": [
+      "提示链(将任务拆为串联的多次调用)"
+    ],
+    "usphone": "prɑːmpt ˈtʃeɪnɪŋ",
+    "ukphone": "prɒmpt ˈtʃeɪnɪŋ"
+  },
+  {
+    "name": "meta-prompting",
+    "trans": [
+      "元提示(用模型生成或改进提示词)"
+    ],
+    "usphone": "ˈmetə ˈprɑːmptɪŋ",
+    "ukphone": "ˈmetə ˈprɒmptɪŋ"
+  },
+  {
+    "name": "role prompting",
+    "trans": [
+      "角色提示(指定模型身份)"
+    ],
+    "usphone": "roʊl ˈprɑːmptɪŋ",
+    "ukphone": "rəʊl ˈprɒmptɪŋ"
+  },
+  {
+    "name": "response prefilling",
+    "trans": [
+      "回复预填充(预设回答开头)"
+    ],
+    "usphone": "rɪˈspɑːns ˌpriːˈfɪlɪŋ",
+    "ukphone": "rɪˈspɒns ˌpriːˈfɪlɪŋ"
+  },
+  {
+    "name": "XML tags",
+    "trans": [
+      "XML标签(用于分隔提示内容)"
+    ],
+    "usphone": "ˌeks em ˈel tæɡz",
+    "ukphone": "ˌeks em ˈel tæɡz"
+  },
+  {
+    "name": "delimiter",
+    "trans": [
+      "分隔符"
+    ],
+    "usphone": "dɪˈlɪmɪtər",
+    "ukphone": "dɪˈlɪmɪtə"
+  },
+  {
+    "name": "structured output",
+    "trans": [
+      "结构化输出(按指定格式生成)"
+    ],
+    "usphone": "ˈstrʌktʃərd ˈaʊtpʊt",
+    "ukphone": "ˈstrʌktʃəd ˈaʊtpʊt"
+  },
+  {
+    "name": "JSON schema",
+    "trans": [
+      "JSON模式(约束数据结构的规范)"
+    ],
+    "usphone": "ˈdʒeɪsɑːn ˈskiːmə",
+    "ukphone": "ˈdʒeɪsɒn ˈskiːmə"
+  },
+  {
+    "name": "output format",
+    "trans": [
+      "输出格式"
+    ],
+    "usphone": "ˈaʊtpʊt ˈfɔːrmæt",
+    "ukphone": "ˈaʊtpʊt ˈfɔːmæt"
+  },
+  {
+    "name": "context pruning",
+    "trans": [
+      "上下文裁剪(移除无关内容)"
+    ],
+    "usphone": "ˈkɑːntekst ˈpruːnɪŋ",
+    "ukphone": "ˈkɒntekst ˈpruːnɪŋ"
+  },
+  {
+    "name": "context poisoning",
+    "trans": [
+      "上下文污染(错误信息混入并被反复引用)"
+    ],
+    "usphone": "ˈkɑːntekst ˈpɔɪzənɪŋ",
+    "ukphone": "ˈkɒntekst ˈpɔɪzənɪŋ"
+  },
+  {
+    "name": "lost in the middle",
+    "trans": [
+      "中间信息丢失(模型易忽略长文中段)"
+    ],
+    "usphone": "lɔːst ɪn ðə ˈmɪdəl",
+    "ukphone": "lɒst ɪn ðə ˈmɪdəl"
+  },
+  {
+    "name": "progressive disclosure",
+    "trans": [
+      "渐进式披露(按需加载信息)"
+    ],
+    "usphone": "prəˈɡresɪv dɪsˈkloʊʒər",
+    "ukphone": "prəˈɡresɪv dɪsˈkləʊʒə"
+  },
+  {
+    "name": "grounding",
+    "trans": [
+      "事实依据锚定(让回答基于可靠资料)"
+    ],
+    "usphone": "ˈɡraʊndɪŋ",
+    "ukphone": "ˈɡraʊndɪŋ"
+  },
+  {
+    "name": "prompt injection",
+    "trans": [
+      "提示注入(用恶意输入劫持指令)"
+    ],
+    "usphone": "prɑːmpt ɪnˈdʒekʃən",
+    "ukphone": "prɒmpt ɪnˈdʒekʃən"
+  },
+  {
+    "name": "jailbreak",
+    "trans": [
+      "越狱(绕过模型安全限制)"
+    ],
+    "usphone": "ˈdʒeɪlbreɪk",
+    "ukphone": "ˈdʒeɪlbreɪk"
+  },
+  {
+    "name": "prompt leaking",
+    "trans": [
+      "提示词泄露"
+    ],
+    "usphone": "prɑːmpt ˈliːkɪŋ",
+    "ukphone": "prɒmpt ˈliːkɪŋ"
+  },
+  {
+    "name": "instruction hierarchy",
+    "trans": [
+      "指令层级(不同来源指令的优先级)"
+    ],
+    "usphone": "ɪnˈstrʌkʃən ˈhaɪərɑːrki",
+    "ukphone": "ɪnˈstrʌkʃən ˈhaɪərɑːki"
+  },
+  {
+    "name": "prompt optimization",
+    "trans": [
+      "提示词优化"
+    ],
+    "usphone": "prɑːmpt ˌɑːptəməˈzeɪʃən",
+    "ukphone": "prɒmpt ˌɒptɪmaɪˈzeɪʃən"
+  },
+  {
+    "name": "agentic workflow",
+    "trans": [
+      "智能体工作流（由模型自主决策步骤的流程）"
+    ],
+    "usphone": "eɪˈdʒɛntɪk ˈwɝkfloʊ",
+    "ukphone": "eɪˈdʒɛntɪk ˈwɜːkfləʊ"
+  },
+  {
+    "name": "autonomous agent",
+    "trans": [
+      "自主智能体"
+    ],
+    "usphone": "ɔˈtɑnəməs ˈeɪdʒənt",
+    "ukphone": "ɔːˈtɒnəməs ˈeɪdʒənt"
+  },
+  {
+    "name": "tool calling",
+    "trans": [
+      "工具调用（模型请求执行外部工具）"
+    ],
+    "usphone": "tul ˈkɔlɪŋ",
+    "ukphone": "tuːl ˈkɔːlɪŋ"
+  },
+  {
+    "name": "function calling",
+    "trans": [
+      "函数调用（以结构化参数调用函数）"
+    ],
+    "usphone": "ˈfʌŋkʃən ˈkɔlɪŋ",
+    "ukphone": "ˈfʌŋkʃən ˈkɔːlɪŋ"
+  },
+  {
+    "name": "tool schema",
+    "trans": [
+      "工具模式定义（描述工具参数与类型）"
+    ],
+    "usphone": "tul ˈskimə",
+    "ukphone": "tuːl ˈskiːmə"
+  },
+  {
+    "name": "tool use",
+    "trans": [
+      "工具使用"
+    ],
+    "usphone": "tul jus",
+    "ukphone": "tuːl juːs"
+  },
+  {
+    "name": "ReAct",
+    "trans": [
+      "推理与行动框架（交替进行思考和操作）"
+    ],
+    "usphone": "riˈækt",
+    "ukphone": "riˈækt"
+  },
+  {
+    "name": "agent loop",
+    "trans": [
+      "智能体循环（决策、执行、观察的反复迭代）"
+    ],
+    "usphone": "ˈeɪdʒənt lup",
+    "ukphone": "ˈeɪdʒənt luːp"
+  },
+  {
+    "name": "task decomposition",
+    "trans": [
+      "任务分解"
+    ],
+    "usphone": "tæsk ˌdikɑmpəˈzɪʃən",
+    "ukphone": "tɑːsk ˌdiːkɒmpəˈzɪʃən"
+  },
+  {
+    "name": "plan-and-execute",
+    "trans": [
+      "先规划后执行（一种智能体模式）"
+    ],
+    "usphone": "plæn ənd ˈɛksɪkjut",
+    "ukphone": "plæn ənd ˈeksɪkjuːt"
+  },
+  {
+    "name": "replanning",
+    "trans": [
+      "重新规划（根据执行反馈调整计划）"
+    ],
+    "usphone": "riˈplænɪŋ",
+    "ukphone": "riːˈplænɪŋ"
+  },
+  {
+    "name": "self-reflection",
+    "trans": [
+      "自我反思（模型检查并改进自身输出）"
+    ],
+    "usphone": "ˌsɛlf rɪˈflɛkʃən",
+    "ukphone": "ˌself rɪˈflekʃən"
+  },
+  {
+    "name": "multi-agent system",
+    "trans": [
+      "多智能体系统"
+    ],
+    "usphone": "ˌmʌltiˈeɪdʒənt ˈsɪstəm",
+    "ukphone": "ˌmʌltiˈeɪdʒənt ˈsɪstəm"
+  },
+  {
+    "name": "orchestrator",
+    "trans": [
+      "编排器（负责分派与协调任务）"
+    ],
+    "usphone": "ˈɔrkəˌstreɪtər",
+    "ukphone": "ˈɔːkɪstreɪtə"
+  },
+  {
+    "name": "subagent",
+    "trans": [
+      "子智能体"
+    ],
+    "usphone": "ˈsʌbˌeɪdʒənt",
+    "ukphone": "ˈsʌbˌeɪdʒənt"
+  },
+  {
+    "name": "supervisor agent",
+    "trans": [
+      "监督智能体（管理其他智能体）"
+    ],
+    "usphone": "ˈsupərˌvaɪzər ˈeɪdʒənt",
+    "ukphone": "ˈsuːpəvaɪzə ˈeɪdʒənt"
+  },
+  {
+    "name": "handoff",
+    "trans": [
+      "任务移交（控制权转给另一智能体或人类）"
+    ],
+    "usphone": "ˈhændˌɔf",
+    "ukphone": "ˈhændɒf"
+  },
+  {
+    "name": "agent swarm",
+    "trans": [
+      "智能体群（大量智能体协同工作）"
+    ],
+    "usphone": "ˈeɪdʒənt swɔrm",
+    "ukphone": "ˈeɪdʒənt swɔːm"
+  },
+  {
+    "name": "multi-agent debate",
+    "trans": [
+      "多智能体辩论（相互质询以改进答案）"
+    ],
+    "usphone": "ˌmʌltiˈeɪdʒənt dɪˈbeɪt",
+    "ukphone": "ˌmʌltiˈeɪdʒənt dɪˈbeɪt"
+  },
+  {
+    "name": "Model Context Protocol",
+    "trans": [
+      "模型上下文协议（连接模型与工具、数据的开放标准）"
+    ],
+    "usphone": "ˈmɑdəl ˈkɑntɛkst ˈproʊtəˌkɔl",
+    "ukphone": "ˈmɒdəl ˈkɒntekst ˈprəʊtəkɒl"
+  },
+  {
+    "name": "MCP server",
+    "trans": [
+      "MCP 服务器（向智能体提供工具与资源）"
+    ],
+    "usphone": "ˌɛm si ˈpi ˈsɝvər",
+    "ukphone": "ˌem siː ˈpiː ˈsɜːvə"
+  },
+  {
+    "name": "agent memory",
+    "trans": [
+      "智能体记忆"
+    ],
+    "usphone": "ˈeɪdʒənt ˈmɛməri",
+    "ukphone": "ˈeɪdʒənt ˈmeməri"
+  },
+  {
+    "name": "episodic memory",
+    "trans": [
+      "情景记忆（记录过往交互与事件）"
+    ],
+    "usphone": "ˌɛpɪˈsɑdɪk ˈmɛməri",
+    "ukphone": "ˌepɪˈsɒdɪk ˈmeməri"
+  },
+  {
+    "name": "scratchpad",
+    "trans": [
+      "草稿区（暂存中间推理与笔记）"
+    ],
+    "usphone": "ˈskrætʃˌpæd",
+    "ukphone": "ˈskrætʃpæd"
+  },
+  {
+    "name": "computer use",
+    "trans": [
+      "计算机操作能力（模型操控图形界面）"
+    ],
+    "usphone": "kəmˈpjutər jus",
+    "ukphone": "kəmˈpjuːtə juːs"
+  },
+  {
+    "name": "browser agent",
+    "trans": [
+      "浏览器智能体（自动操作网页）"
+    ],
+    "usphone": "ˈbraʊzər ˈeɪdʒənt",
+    "ukphone": "ˈbraʊzə ˈeɪdʒənt"
+  },
+  {
+    "name": "coding agent",
+    "trans": [
+      "编程智能体"
+    ],
+    "usphone": "ˈkoʊdɪŋ ˈeɪdʒənt",
+    "ukphone": "ˈkəʊdɪŋ ˈeɪdʒənt"
+  },
+  {
+    "name": "sandbox",
+    "trans": [
+      "沙箱（隔离的执行环境）"
+    ],
+    "usphone": "ˈsændˌbɑks",
+    "ukphone": "ˈsændbɒks"
+  },
+  {
+    "name": "human-in-the-loop",
+    "trans": [
+      "人在回路（关键步骤由人类审核干预）"
+    ],
+    "usphone": "ˈhjumən ɪn ðə lup",
+    "ukphone": "ˈhjuːmən ɪn ðə luːp"
+  },
+  {
+    "name": "guardrails",
+    "trans": [
+      "安全护栏（限制智能体行为的机制）"
+    ],
+    "usphone": "ˈɡɑrdˌreɪlz",
+    "ukphone": "ˈɡɑːdreɪlz"
+  },
+  {
+    "name": "agent trajectory",
+    "trans": [
+      "智能体轨迹（动作与观察的完整序列）"
+    ],
+    "usphone": "ˈeɪdʒənt trəˈdʒɛktəri",
+    "ukphone": "ˈeɪdʒənt trəˈdʒektəri"
+  },
+  {
+    "name": "durable execution",
+    "trans": [
+      "持久化执行（中断后可从断点恢复）"
+    ],
+    "usphone": "ˈdʊrəbəl ˌɛksɪˈkjuʃən",
+    "ukphone": "ˈdjʊərəbəl ˌeksɪˈkjuːʃən"
+  },
+  {
+    "name": "MCP client",
+    "trans": [
+      "MCP 客户端（在宿主应用内与单个服务器保持连接）"
+    ],
+    "usphone": "ˌem siː ˈpiː ˈklaɪənt",
+    "ukphone": "ˌem siː ˈpiː ˈklaɪənt"
+  },
+  {
+    "name": "MCP host",
+    "trans": [
+      "MCP 宿主（承载并管理客户端的 AI 应用）"
+    ],
+    "usphone": "ˌem siː ˈpiː hoʊst",
+    "ukphone": "ˌem siː ˈpiː həʊst"
+  },
+  {
+    "name": "stdio transport",
+    "trans": [
+      "标准输入输出传输（常用于本地进程间通信）"
+    ],
+    "usphone": "ˈstændərd ˌaɪ ˈoʊ ˈtrænspɔːrt",
+    "ukphone": "ˈstændəd ˌaɪ ˈəʊ ˈtrænspɔːt"
+  },
+  {
+    "name": "Streamable HTTP",
+    "trans": [
+      "可流式 HTTP（MCP 的远程传输方式）"
+    ],
+    "usphone": "ˈstriːməbəl ˌeɪtʃ tiː tiː ˈpiː",
+    "ukphone": "ˈstriːməbəl ˌeɪtʃ tiː tiː ˈpiː"
+  },
+  {
+    "name": "JSON-RPC",
+    "trans": [
+      "JSON 远程过程调用（基于 JSON 的轻量协议）"
+    ],
+    "usphone": "ˈdʒeɪsən ˌɑːr piː ˈsiː",
+    "ukphone": "ˈdʒeɪsən ˌɑː piː ˈsiː"
+  },
+  {
+    "name": "capability negotiation",
+    "trans": [
+      "能力协商（连接时声明双方支持的功能）"
+    ],
+    "usphone": "ˌkeɪpəˈbɪləti nɪˌɡoʊʃiˈeɪʃən",
+    "ukphone": "ˌkeɪpəˈbɪləti nɪˌɡəʊʃiˈeɪʃən"
+  },
+  {
+    "name": "tool discovery",
+    "trans": [
+      "工具发现（动态获取可用工具列表）"
+    ],
+    "usphone": "tuːl dɪˈskʌvəri",
+    "ukphone": "tuːl dɪˈskʌvəri"
+  },
+  {
+    "name": "resource template",
+    "trans": [
+      "资源模板（用参数化 URI 描述一类资源）"
+    ],
+    "usphone": "ˈriːsɔːrs ˈtemplət",
+    "ukphone": "rɪˈzɔːs ˈtempleɪt"
+  },
+  {
+    "name": "elicitation",
+    "trans": [
+      "信息征询（服务器经客户端向用户请求补充输入）"
+    ],
+    "usphone": "ɪˌlɪsɪˈteɪʃən",
+    "ukphone": "ɪˌlɪsɪˈteɪʃən"
+  },
+  {
+    "name": "Agent2Agent Protocol",
+    "trans": [
+      "智能体间通信协议（A2A）"
+    ],
+    "usphone": "ˈeɪdʒənt tə ˈeɪdʒənt ˈproʊtəkɔːl",
+    "ukphone": "ˈeɪdʒənt tə ˈeɪdʒənt ˈprəʊtəkɒl"
+  },
+  {
+    "name": "Agent Card",
+    "trans": [
+      "智能体名片（A2A 中描述身份与能力的元数据）"
+    ],
+    "usphone": "ˈeɪdʒənt kɑːrd",
+    "ukphone": "ˈeɪdʒənt kɑːd"
+  },
+  {
+    "name": "agent handoff",
+    "trans": [
+      "智能体交接（将任务控制权转给另一智能体）"
+    ],
+    "usphone": "ˈeɪdʒənt ˈhændɔːf",
+    "ukphone": "ˈeɪdʒənt ˈhændɒf"
+  },
+  {
+    "name": "agent interoperability",
+    "trans": [
+      "智能体互操作性"
+    ],
+    "usphone": "ˈeɪdʒənt ˌɪntərˌɑːpərəˈbɪləti",
+    "ukphone": "ˈeɪdʒənt ˌɪntərˌɒpərəˈbɪləti"
+  },
+  {
+    "name": "message passing",
+    "trans": [
+      "消息传递（组件间通过消息通信）"
+    ],
+    "usphone": "ˈmesɪdʒ ˈpæsɪŋ",
+    "ukphone": "ˈmesɪdʒ ˈpɑːsɪŋ"
+  },
+  {
+    "name": "shared blackboard",
+    "trans": [
+      "共享黑板（多智能体读写的公共信息区）"
+    ],
+    "usphone": "ʃerd ˈblækbɔːrd",
+    "ukphone": "ʃeəd ˈblækbɔːd"
+  },
+  {
+    "name": "working memory",
+    "trans": [
+      "工作记忆（当前任务即时使用的信息）"
+    ],
+    "usphone": "ˈwɜːrkɪŋ ˈmeməri",
+    "ukphone": "ˈwɜːkɪŋ ˈmeməri"
+  },
+  {
+    "name": "semantic memory",
+    "trans": [
+      "语义记忆（存储事实与概念知识）"
+    ],
+    "usphone": "sɪˈmæntɪk ˈmeməri",
+    "ukphone": "sɪˈmæntɪk ˈmeməri"
+  },
+  {
+    "name": "procedural memory",
+    "trans": [
+      "程序性记忆（保存做事方法与操作规则）"
+    ],
+    "usphone": "prəˈsiːdʒərəl ˈmeməri",
+    "ukphone": "prəˈsiːdʒərəl ˈmeməri"
+  },
+  {
+    "name": "long-term memory",
+    "trans": [
+      "长期记忆（跨会话持久保存的信息）"
+    ],
+    "usphone": "ˌlɔːŋ tɜːrm ˈmeməri",
+    "ukphone": "ˌlɒŋ tɜːm ˈmeməri"
+  },
+  {
+    "name": "memory consolidation",
+    "trans": [
+      "记忆巩固（将短期信息整理为长期记忆）"
+    ],
+    "usphone": "ˈmeməri kənˌsɑːlɪˈdeɪʃən",
+    "ukphone": "ˈmeməri kənˌsɒlɪˈdeɪʃən"
+  },
+  {
+    "name": "memory retrieval",
+    "trans": [
+      "记忆检索"
+    ],
+    "usphone": "ˈmeməri rɪˈtriːvəl",
+    "ukphone": "ˈmeməri rɪˈtriːvəl"
+  },
+  {
+    "name": "memory poisoning",
+    "trans": [
+      "记忆投毒（向记忆中植入恶意或错误内容）"
+    ],
+    "usphone": "ˈmeməri ˈpɔɪzənɪŋ",
+    "ukphone": "ˈmeməri ˈpɔɪzənɪŋ"
+  },
+  {
+    "name": "session state",
+    "trans": [
+      "会话状态"
+    ],
+    "usphone": "ˈseʃən steɪt",
+    "ukphone": "ˈseʃən steɪt"
+  },
+  {
+    "name": "state machine",
+    "trans": [
+      "状态机（按状态与转移控制流程）"
+    ],
+    "usphone": "steɪt məˈʃiːn",
+    "ukphone": "steɪt məˈʃiːn"
+  },
+  {
+    "name": "idempotency key",
+    "trans": [
+      "幂等键（避免重试造成重复操作）"
+    ],
+    "usphone": "ˌaɪdəmˈpoʊtənsi kiː",
+    "ukphone": "ˌaɪdemˈpəʊtənsi kiː"
+  },
+  {
+    "name": "retrieval-augmented generation",
+    "trans": [
+      "检索增强生成（先检索外部知识再生成回答）"
+    ],
+    "usphone": "rɪˈtriːvəl ɔːɡˈmentɪd ˌdʒenəˈreɪʃən",
+    "ukphone": "rɪˈtriːvəl ɔːɡˈmentɪd ˌdʒenəˈreɪʃən"
+  },
+  {
+    "name": "hybrid search",
+    "trans": [
+      "混合检索（结合关键词与向量检索）"
+    ],
+    "usphone": "ˈhaɪbrɪd sɜːrtʃ",
+    "ukphone": "ˈhaɪbrɪd sɜːtʃ"
+  },
+  {
+    "name": "dense retrieval",
+    "trans": [
+      "稠密检索（基于语义向量）"
+    ],
+    "usphone": "dens rɪˈtriːvəl",
+    "ukphone": "dens rɪˈtriːvəl"
+  },
+  {
+    "name": "sparse retrieval",
+    "trans": [
+      "稀疏检索（基于词项权重）"
+    ],
+    "usphone": "spɑːrs rɪˈtriːvəl",
+    "ukphone": "spɑːs rɪˈtriːvəl"
+  },
+  {
+    "name": "BM25",
+    "trans": [
+      "BM25 算法（经典关键词相关性排序函数）"
+    ],
+    "usphone": "ˌbiː em ˌtwenti ˈfaɪv",
+    "ukphone": "ˌbiː em ˌtwenti ˈfaɪv"
+  },
+  {
+    "name": "nearest neighbor",
+    "trans": [
+      "最近邻"
+    ],
+    "usphone": "ˈnɪrɪst ˈneɪbər",
+    "ukphone": "ˈnɪərɪst ˈneɪbə"
+  },
+  {
+    "name": "HNSW",
+    "trans": [
+      "分层可导航小世界图（近似最近邻索引算法）"
+    ],
+    "usphone": "ˌeɪtʃ en es ˈdʌbəljuː",
+    "ukphone": "ˌeɪtʃ en es ˈdʌbəljuː"
+  },
+  {
+    "name": "inverted index",
+    "trans": [
+      "倒排索引"
+    ],
+    "usphone": "ɪnˈvɜːrtɪd ˈɪndeks",
+    "ukphone": "ɪnˈvɜːtɪd ˈɪndeks"
+  },
+  {
+    "name": "product quantization",
+    "trans": [
+      "乘积量化（压缩向量以节省存储）"
+    ],
+    "usphone": "ˈprɑːdʌkt ˌkwɑːntəˈzeɪʃən",
+    "ukphone": "ˈprɒdʌkt ˌkwɒntaɪˈzeɪʃən"
+  },
+  {
+    "name": "semantic chunking",
+    "trans": [
+      "语义分块（按语义边界切分）"
+    ],
+    "usphone": "sɪˈmæntɪk ˈtʃʌŋkɪŋ",
+    "ukphone": "sɪˈmæntɪk ˈtʃʌŋkɪŋ"
+  },
+  {
+    "name": "recursive splitting",
+    "trans": [
+      "递归切分（按层级分隔符逐步切分）"
+    ],
+    "usphone": "rɪˈkɜːrsɪv ˈsplɪtɪŋ",
+    "ukphone": "rɪˈkɜːsɪv ˈsplɪtɪŋ"
+  },
+  {
+    "name": "late chunking",
+    "trans": [
+      "后分块（先整体编码再切分池化）"
+    ],
+    "usphone": "leɪt ˈtʃʌŋkɪŋ",
+    "ukphone": "leɪt ˈtʃʌŋkɪŋ"
+  },
+  {
+    "name": "contextual retrieval",
+    "trans": [
+      "上下文检索（为分块补充背景后再索引）"
+    ],
+    "usphone": "kənˈtekstʃuəl rɪˈtriːvəl",
+    "ukphone": "kənˈtekstʃuəl rɪˈtriːvəl"
+  },
+  {
+    "name": "reranking",
+    "trans": [
+      "重排序（对初步检索结果二次排序）"
+    ],
+    "usphone": "ˌriːˈræŋkɪŋ",
+    "ukphone": "ˌriːˈræŋkɪŋ"
+  },
+  {
+    "name": "cross-encoder",
+    "trans": [
+      "交叉编码器（联合编码查询与文档打分）"
+    ],
+    "usphone": "ˈkrɔːs ɪnˌkoʊdər",
+    "ukphone": "ˈkrɒs ɪnˌkəʊdə"
+  },
+  {
+    "name": "bi-encoder",
+    "trans": [
+      "双编码器（分别编码查询与文档）"
+    ],
+    "usphone": "ˈbaɪ ɪnˌkoʊdər",
+    "ukphone": "ˈbaɪ ɪnˌkəʊdə"
+  },
+  {
+    "name": "late interaction",
+    "trans": [
+      "后交互（在词元向量层面延迟匹配）"
+    ],
+    "usphone": "leɪt ˌɪntərˈækʃən",
+    "ukphone": "leɪt ˌɪntərˈækʃən"
+  },
+  {
+    "name": "reciprocal rank fusion",
+    "trans": [
+      "倒数排名融合（合并多路检索结果）"
+    ],
+    "usphone": "rɪˈsɪprəkəl ræŋk ˈfjuːʒən",
+    "ukphone": "rɪˈsɪprəkəl ræŋk ˈfjuːʒən"
+  },
+  {
+    "name": "query rewriting",
+    "trans": [
+      "查询改写"
+    ],
+    "usphone": "ˈkwɪri ˌriːˈraɪtɪŋ",
+    "ukphone": "ˈkwɪəri ˌriːˈraɪtɪŋ"
+  },
+  {
+    "name": "query expansion",
+    "trans": [
+      "查询扩展"
+    ],
+    "usphone": "ˈkwɪri ɪkˈspænʃən",
+    "ukphone": "ˈkwɪəri ɪkˈspænʃən"
+  },
+  {
+    "name": "query decomposition",
+    "trans": [
+      "查询分解（将复杂问题拆成子问题）"
+    ],
+    "usphone": "ˈkwɪri ˌdiːkɑːmpəˈzɪʃən",
+    "ukphone": "ˈkwɪəri ˌdiːkɒmpəˈzɪʃən"
+  },
+  {
+    "name": "metadata filtering",
+    "trans": [
+      "元数据过滤"
+    ],
+    "usphone": "ˈmetəˌdeɪtə ˈfɪltərɪŋ",
+    "ukphone": "ˈmetəˌdeɪtə ˈfɪltərɪŋ"
+  },
+  {
+    "name": "multi-hop retrieval",
+    "trans": [
+      "多跳检索（分步串联多条证据）"
+    ],
+    "usphone": "ˌmʌlti ˈhɑːp rɪˈtriːvəl",
+    "ukphone": "ˌmʌlti ˈhɒp rɪˈtriːvəl"
+  },
+  {
+    "name": "GraphRAG",
+    "trans": [
+      "图检索增强生成（结合知识图谱）"
+    ],
+    "usphone": "ˈɡræf ræɡ",
+    "ukphone": "ˈɡrɑːf ræɡ"
+  },
+  {
+    "name": "agentic RAG",
+    "trans": [
+      "智能体式检索增强生成（由智能体自主规划检索）"
+    ],
+    "usphone": "eɪˈdʒentɪk ræɡ",
+    "ukphone": "eɪˈdʒentɪk ræɡ"
+  },
+  {
+    "name": "citation attribution",
+    "trans": [
+      "引用归因（标注答案的信息来源）"
+    ],
+    "usphone": "saɪˈteɪʃən ˌætrɪˈbjuːʃən",
+    "ukphone": "saɪˈteɪʃən ˌætrɪˈbjuːʃən"
+  },
+  {
+    "name": "context precision",
+    "trans": [
+      "上下文精确率（检索内容中相关部分的排序与占比）"
+    ],
+    "usphone": "ˈkɑːntekst prɪˈsɪʒən",
+    "ukphone": "ˈkɒntekst prɪˈsɪʒən"
+  },
+  {
+    "name": "recall at k",
+    "trans": [
+      "前 k 项召回率"
+    ],
+    "usphone": "ˈriːkɔːl æt keɪ",
+    "ukphone": "rɪˈkɔːl æt keɪ"
+  },
+  {
+    "name": "inference engine",
+    "trans": [
+      "推理引擎（执行模型前向计算的运行时）"
+    ],
+    "usphone": "ˈɪnfərəns ˈendʒɪn",
+    "ukphone": "ˈɪnfərəns ˈendʒɪn"
+  },
+  {
+    "name": "model serving",
+    "trans": [
+      "模型服务化（将模型部署为在线接口）"
+    ],
+    "usphone": "ˈmɑːdəl ˈsɜːrvɪŋ",
+    "ukphone": "ˈmɒdəl ˈsɜːvɪŋ"
+  },
+  {
+    "name": "quantization",
+    "trans": [
+      "量化（用低精度数值表示权重或激活）"
+    ],
+    "usphone": "ˌkwɑːntəˈzeɪʃən",
+    "ukphone": "ˌkwɒntaɪˈzeɪʃən"
+  },
+  {
+    "name": "dequantization",
+    "trans": [
+      "反量化（将低精度数值还原为高精度）"
+    ],
+    "usphone": "diːˌkwɑːntəˈzeɪʃən",
+    "ukphone": "diːˌkwɒntaɪˈzeɪʃən"
+  },
+  {
+    "name": "weight-only quantization",
+    "trans": [
+      "仅权重量化（激活保持较高精度）"
+    ],
+    "usphone": "weɪt ˈoʊnli ˌkwɑːntəˈzeɪʃən",
+    "ukphone": "weɪt ˈəʊnli ˌkwɒntaɪˈzeɪʃən"
+  },
+  {
+    "name": "post-training quantization",
+    "trans": [
+      "训练后量化（无需重新训练模型）"
+    ],
+    "usphone": "poʊst ˈtreɪnɪŋ ˌkwɑːntəˈzeɪʃən",
+    "ukphone": "pəʊst ˈtreɪnɪŋ ˌkwɒntaɪˈzeɪʃən"
+  },
+  {
+    "name": "quantization-aware training",
+    "trans": [
+      "量化感知训练（训练时模拟量化误差）"
+    ],
+    "usphone": "ˌkwɑːntəˈzeɪʃən əˈwer ˈtreɪnɪŋ",
+    "ukphone": "ˌkwɒntaɪˈzeɪʃən əˈweə ˈtreɪnɪŋ"
+  },
+  {
+    "name": "calibration dataset",
+    "trans": [
+      "校准数据集（用于确定量化参数）"
+    ],
+    "usphone": "ˌkæləˈbreɪʃən ˈdeɪtəset",
+    "ukphone": "ˌkælɪˈbreɪʃən ˈdeɪtəset"
+  },
+  {
+    "name": "speculative decoding",
+    "trans": [
+      "推测解码（草稿模型先猜、目标模型验证）"
+    ],
+    "usphone": "ˈspekjələtɪv diːˈkoʊdɪŋ",
+    "ukphone": "ˈspekjʊlətɪv diːˈkəʊdɪŋ"
+  },
+  {
+    "name": "draft model",
+    "trans": [
+      "草稿模型（快速生成候选词元的小模型）"
+    ],
+    "usphone": "dræft ˈmɑːdəl",
+    "ukphone": "drɑːft ˈmɒdəl"
+  },
+  {
+    "name": "target model",
+    "trans": [
+      "目标模型（负责验证草稿的主模型）"
+    ],
+    "usphone": "ˈtɑːrɡɪt ˈmɑːdəl",
+    "ukphone": "ˈtɑːɡɪt ˈmɒdəl"
+  },
+  {
+    "name": "acceptance rate",
+    "trans": [
+      "接受率（草稿词元通过验证的比例）"
+    ],
+    "usphone": "əkˈseptəns reɪt",
+    "ukphone": "əkˈseptəns reɪt"
+  },
+  {
+    "name": "tree attention",
+    "trans": [
+      "树状注意力（并行验证多条候选分支）"
+    ],
+    "usphone": "triː əˈtenʃən",
+    "ukphone": "triː əˈtenʃən"
+  },
+  {
+    "name": "prefix caching",
+    "trans": [
+      "前缀缓存（复用相同提示前缀的计算）"
+    ],
+    "usphone": "ˈpriːfɪks ˈkæʃɪŋ",
+    "ukphone": "ˈpriːfɪks ˈkæʃɪŋ"
+  },
+  {
+    "name": "paged attention",
+    "trans": [
+      "分页注意力（分页管理键值缓存）"
+    ],
+    "usphone": "peɪdʒd əˈtenʃən",
+    "ukphone": "peɪdʒd əˈtenʃən"
+  },
+  {
+    "name": "continuous batching",
+    "trans": [
+      "连续批处理（请求可随时加入或退出批次）"
+    ],
+    "usphone": "kənˈtɪnjuəs ˈbætʃɪŋ",
+    "ukphone": "kənˈtɪnjuəs ˈbætʃɪŋ"
+  },
+  {
+    "name": "dynamic batching",
+    "trans": [
+      "动态批处理（按到达情况组合请求）"
+    ],
+    "usphone": "daɪˈnæmɪk ˈbætʃɪŋ",
+    "ukphone": "daɪˈnæmɪk ˈbætʃɪŋ"
+  },
+  {
+    "name": "chunked prefill",
+    "trans": [
+      "分块预填充（将长提示拆分处理）"
+    ],
+    "usphone": "tʃʌŋkt ˈpriːfɪl",
+    "ukphone": "tʃʌŋkt ˈpriːfɪl"
+  },
+  {
+    "name": "decode phase",
+    "trans": [
+      "解码阶段（逐步生成输出词元）"
+    ],
+    "usphone": "diːˈkoʊd feɪz",
+    "ukphone": "diːˈkəʊd feɪz"
+  },
+  {
+    "name": "disaggregated serving",
+    "trans": [
+      "分离式服务（预填充与解码分开部署）"
+    ],
+    "usphone": "dɪsˈæɡrəɡeɪtɪd ˈsɜːrvɪŋ",
+    "ukphone": "dɪsˈæɡrɪɡeɪtɪd ˈsɜːvɪŋ"
+  },
+  {
+    "name": "tensor parallelism",
+    "trans": [
+      "张量并行（将单层计算切分到多设备）"
+    ],
+    "usphone": "ˈtensər ˈpærəlelɪzəm",
+    "ukphone": "ˈtensə ˈpærəlelɪzəm"
+  },
+  {
+    "name": "pipeline parallelism",
+    "trans": [
+      "流水线并行（将模型各层分配到多设备）"
+    ],
+    "usphone": "ˈpaɪplaɪn ˈpærəlelɪzəm",
+    "ukphone": "ˈpaɪplaɪn ˈpærəlelɪzəm"
+  },
+  {
+    "name": "kernel fusion",
+    "trans": [
+      "算子核融合（合并计算以减少开销）"
+    ],
+    "usphone": "ˈkɜːrnəl ˈfjuːʒən",
+    "ukphone": "ˈkɜːnəl ˈfjuːʒən"
+  },
+  {
+    "name": "graph compilation",
+    "trans": [
+      "计算图编译（优化并生成高效执行代码）"
+    ],
+    "usphone": "ɡræf ˌkɑːmpəˈleɪʃən",
+    "ukphone": "ɡrɑːf ˌkɒmpɪˈleɪʃən"
+  },
+  {
+    "name": "model offloading",
+    "trans": [
+      "模型卸载（将部分权重移至内存或磁盘）"
+    ],
+    "usphone": "ˈmɑːdəl ˈɔːfloʊdɪŋ",
+    "ukphone": "ˈmɒdəl ˈɒfləʊdɪŋ"
+  },
+  {
+    "name": "memory footprint",
+    "trans": [
+      "内存占用（运行所需的内存或显存量）"
+    ],
+    "usphone": "ˈmeməri ˈfʊtprɪnt",
+    "ukphone": "ˈmeməri ˈfʊtprɪnt"
+  },
+  {
+    "name": "memory bandwidth",
+    "trans": [
+      "内存带宽（单位时间可传输的数据量）"
+    ],
+    "usphone": "ˈmeməri ˈbændwɪdθ",
+    "ukphone": "ˈmeməri ˈbændwɪdθ"
+  },
+  {
+    "name": "throughput",
+    "trans": [
+      "吞吐量（单位时间处理的请求或词元数）"
+    ],
+    "usphone": "ˈθruːpʊt",
+    "ukphone": "ˈθruːpʊt"
+  },
+  {
+    "name": "tail latency",
+    "trans": [
+      "尾延迟（最慢一小部分请求的延迟）"
+    ],
+    "usphone": "teɪl ˈleɪtənsi",
+    "ukphone": "teɪl ˈleɪtənsi"
+  },
+  {
+    "name": "time to first token",
+    "trans": [
+      "首词元延迟（发出请求到收到首个词元的时间）"
+    ],
+    "usphone": "taɪm tə fɜːrst ˈtoʊkən",
+    "ukphone": "taɪm tə fɜːst ˈtəʊkən"
+  },
+  {
+    "name": "request scheduling",
+    "trans": [
+      "请求调度（决定请求的执行顺序与资源）"
+    ],
+    "usphone": "rɪˈkwest ˈskedʒuːlɪŋ",
+    "ukphone": "rɪˈkwest ˈʃedjuːlɪŋ"
+  },
+  {
+    "name": "autoscaling",
+    "trans": [
+      "自动扩缩容（按负载调整服务实例数）"
+    ],
+    "usphone": "ˈɔːtoʊˌskeɪlɪŋ",
+    "ukphone": "ˈɔːtəʊˌskeɪlɪŋ"
+  },
+  {
+    "name": "reasoning model",
+    "trans": [
+      "推理模型（先进行多步思考再作答的大模型）"
+    ],
+    "usphone": "ˈriːzənɪŋ ˈmɑːdəl",
+    "ukphone": "ˈriːzənɪŋ ˈmɒdəl"
+  },
+  {
+    "name": "test-time compute",
+    "trans": [
+      "测试时计算（推理阶段投入的算力）"
+    ],
+    "usphone": "ˈtest taɪm kəmˈpjuːt",
+    "ukphone": "ˈtest taɪm kəmˈpjuːt"
+  },
+  {
+    "name": "inference-time scaling",
+    "trans": [
+      "推理时扩展（增加推理算力以提升表现）"
+    ],
+    "usphone": "ˈɪnfərəns taɪm ˈskeɪlɪŋ",
+    "ukphone": "ˈɪnfərəns taɪm ˈskeɪlɪŋ"
+  },
+  {
+    "name": "thinking budget",
+    "trans": [
+      "思考预算（允许模型用于推理的词元上限）"
+    ],
+    "usphone": "ˈθɪŋkɪŋ ˈbʌdʒɪt",
+    "ukphone": "ˈθɪŋkɪŋ ˈbʌdʒɪt"
+  },
+  {
+    "name": "reasoning effort",
+    "trans": [
+      "推理强度（控制思考深度的参数）"
+    ],
+    "usphone": "ˈriːzənɪŋ ˈefərt",
+    "ukphone": "ˈriːzənɪŋ ˈefət"
+  },
+  {
+    "name": "reasoning tokens",
+    "trans": [
+      "推理词元（思考过程消耗的 token）"
+    ],
+    "usphone": "ˈriːzənɪŋ ˈtoʊkənz",
+    "ukphone": "ˈriːzənɪŋ ˈtəʊkənz"
+  },
+  {
+    "name": "extended thinking",
+    "trans": [
+      "扩展思考（回答前进行更长时间的推理）"
+    ],
+    "usphone": "ɪkˈstendɪd ˈθɪŋkɪŋ",
+    "ukphone": "ɪkˈstendɪd ˈθɪŋkɪŋ"
+  },
+  {
+    "name": "interleaved thinking",
+    "trans": [
+      "交错思考（在工具调用之间穿插推理）"
+    ],
+    "usphone": "ˌɪntərˈliːvd ˈθɪŋkɪŋ",
+    "ukphone": "ˌɪntəˈliːvd ˈθɪŋkɪŋ"
+  },
+  {
+    "name": "majority voting",
+    "trans": [
+      "多数投票（选取出现次数最多的答案）"
+    ],
+    "usphone": "məˈdʒɔːrəti ˈvoʊtɪŋ",
+    "ukphone": "məˈdʒɒrəti ˈvəʊtɪŋ"
+  },
+  {
+    "name": "best-of-N sampling",
+    "trans": [
+      "N 选优采样（生成多个候选并挑选最佳）"
+    ],
+    "usphone": "ˌbest əv ˈen ˈsæmplɪŋ",
+    "ukphone": "ˌbest əv ˈen ˈsɑːmplɪŋ"
+  },
+  {
+    "name": "beam search",
+    "trans": [
+      "束搜索（保留多个高分候选路径）"
+    ],
+    "usphone": "ˈbiːm sɜːrtʃ",
+    "ukphone": "ˈbiːm sɜːtʃ"
+  },
+  {
+    "name": "Monte Carlo tree search",
+    "trans": [
+      "蒙特卡洛树搜索（通过模拟引导决策搜索）"
+    ],
+    "usphone": "ˌmɑːnti ˈkɑːrloʊ ˈtriː sɜːrtʃ",
+    "ukphone": "ˌmɒnti ˈkɑːləʊ ˈtriː sɜːtʃ"
+  },
+  {
+    "name": "process reward model",
+    "trans": [
+      "过程奖励模型（对推理中间步骤打分）"
+    ],
+    "usphone": "ˈprɑːses rɪˈwɔːrd ˈmɑːdəl",
+    "ukphone": "ˈprəʊses rɪˈwɔːd ˈmɒdəl"
+  },
+  {
+    "name": "outcome reward model",
+    "trans": [
+      "结果奖励模型（仅对最终结果打分）"
+    ],
+    "usphone": "ˈaʊtkʌm rɪˈwɔːrd ˈmɑːdəl",
+    "ukphone": "ˈaʊtkʌm rɪˈwɔːd ˈmɒdəl"
+  },
+  {
+    "name": "verifier",
+    "trans": [
+      "验证器（检查答案或推理步骤是否正确）"
+    ],
+    "usphone": "ˈverɪfaɪər",
+    "ukphone": "ˈverɪfaɪə"
+  },
+  {
+    "name": "self-verification",
+    "trans": [
+      "自我验证（模型检查自身答案）"
+    ],
+    "usphone": "ˌself ˌverɪfɪˈkeɪʃən",
+    "ukphone": "ˌself ˌverɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "self-correction",
+    "trans": [
+      "自我纠错（发现并修正自身错误）"
+    ],
+    "usphone": "ˌself kəˈrekʃən",
+    "ukphone": "ˌself kəˈrekʃən"
+  },
+  {
+    "name": "backtracking",
+    "trans": [
+      "回溯（放弃错误路径，退回重试）"
+    ],
+    "usphone": "ˈbækˌtrækɪŋ",
+    "ukphone": "ˈbækˌtrækɪŋ"
+  },
+  {
+    "name": "aha moment",
+    "trans": [
+      "顿悟时刻（训练中突然出现反思行为的现象）"
+    ],
+    "usphone": "ɑːˈhɑː ˈmoʊmənt",
+    "ukphone": "ɑːˈhɑː ˈməʊmənt"
+  },
+  {
+    "name": "overthinking",
+    "trans": [
+      "过度思考（在简单问题上进行冗长推理）"
+    ],
+    "usphone": "ˌoʊvərˈθɪŋkɪŋ",
+    "ukphone": "ˌəʊvəˈθɪŋkɪŋ"
+  },
+  {
+    "name": "faithfulness",
+    "trans": [
+      "忠实性（推理陈述是否反映真实决策依据）"
+    ],
+    "usphone": "ˈfeɪθfəlnəs",
+    "ukphone": "ˈfeɪθfəlnəs"
+  },
+  {
+    "name": "monitorability",
+    "trans": [
+      "可监控性（能否通过推理过程发现异常行为）"
+    ],
+    "usphone": "ˌmɑːnɪtərəˈbɪləti",
+    "ukphone": "ˌmɒnɪtərəˈbɪləti"
+  },
+  {
+    "name": "step-by-step reasoning",
+    "trans": [
+      "逐步推理"
+    ],
+    "usphone": "ˌstep baɪ ˈstep ˈriːzənɪŋ",
+    "ukphone": "ˌstep baɪ ˈstep ˈriːzənɪŋ"
+  },
+  {
+    "name": "latent reasoning",
+    "trans": [
+      "隐式推理（在隐空间而非文本中推理）"
+    ],
+    "usphone": "ˈleɪtənt ˈriːzənɪŋ",
+    "ukphone": "ˈleɪtənt ˈriːzənɪŋ"
+  },
+  {
+    "name": "multi-hop reasoning",
+    "trans": [
+      "多跳推理（串联多条信息得出结论）"
+    ],
+    "usphone": "ˌmʌlti ˈhɑːp ˈriːzənɪŋ",
+    "ukphone": "ˌmʌlti ˈhɒp ˈriːzənɪŋ"
+  },
+  {
+    "name": "least-to-most prompting",
+    "trans": [
+      "由易到难提示（依次解决分解出的子问题）"
+    ],
+    "usphone": "ˌliːst tə ˈmoʊst ˈprɑːmptɪŋ",
+    "ukphone": "ˌliːst tə ˈməʊst ˈprɒmptɪŋ"
+  },
+  {
+    "name": "program-of-thoughts",
+    "trans": [
+      "程序思维（用代码表达并执行推理步骤）"
+    ],
+    "usphone": "ˌproʊɡræm əv ˈθɔːts",
+    "ukphone": "ˌprəʊɡræm əv ˈθɔːts"
+  },
+  {
+    "name": "reasoning distillation",
+    "trans": [
+      "推理蒸馏（将强模型的推理能力迁移给小模型）"
+    ],
+    "usphone": "ˈriːzənɪŋ ˌdɪstəˈleɪʃən",
+    "ukphone": "ˈriːzənɪŋ ˌdɪstɪˈleɪʃən"
+  },
+  {
+    "name": "vision-language model",
+    "trans": [
+      "视觉语言模型（可联合理解图像与文本，简称 VLM）"
+    ],
+    "usphone": "ˈvɪʒən ˈlæŋɡwɪdʒ ˈmɑːdəl",
+    "ukphone": "ˈvɪʒən ˈlæŋɡwɪdʒ ˈmɒdəl"
+  },
+  {
+    "name": "omni model",
+    "trans": [
+      "全模态模型（原生处理文本、图像与音频）"
+    ],
+    "usphone": "ˈɑːmni ˈmɑːdəl",
+    "ukphone": "ˈɒmni ˈmɒdəl"
+  },
+  {
+    "name": "early fusion",
+    "trans": [
+      "早期融合（在模型输入阶段合并多模态特征）"
+    ],
+    "usphone": "ˈɜːrli ˈfjuːʒən",
+    "ukphone": "ˈɜːli ˈfjuːʒən"
+  },
+  {
+    "name": "late fusion",
+    "trans": [
+      "后期融合（各模态单独处理后再合并结果）"
+    ],
+    "usphone": "leɪt ˈfjuːʒən",
+    "ukphone": "leɪt ˈfjuːʒən"
+  },
+  {
+    "name": "vision encoder",
+    "trans": [
+      "视觉编码器（将图像转换为特征向量）"
+    ],
+    "usphone": "ˈvɪʒən ɪnˈkoʊdər",
+    "ukphone": "ˈvɪʒən ɪnˈkəʊdə"
+  },
+  {
+    "name": "patch embedding",
+    "trans": [
+      "图像块嵌入（将图像切块后映射为向量）"
+    ],
+    "usphone": "pætʃ ɪmˈbedɪŋ",
+    "ukphone": "pætʃ ɪmˈbedɪŋ"
+  },
+  {
+    "name": "image tokenizer",
+    "trans": [
+      "图像分词器（将图像转换为离散或连续标记）"
+    ],
+    "usphone": "ˈɪmɪdʒ ˈtoʊkəˌnaɪzər",
+    "ukphone": "ˈɪmɪdʒ ˈtəʊkəˌnaɪzə"
+  },
+  {
+    "name": "contrastive pretraining",
+    "trans": [
+      "对比预训练（拉近匹配样本、推远不匹配样本）"
+    ],
+    "usphone": "kənˈtræstɪv priːˈtreɪnɪŋ",
+    "ukphone": "kənˈtrɑːstɪv priːˈtreɪnɪŋ"
+  },
+  {
+    "name": "visual grounding",
+    "trans": [
+      "视觉定位（将语言描述对应到图像区域）"
+    ],
+    "usphone": "ˈvɪʒuəl ˈɡraʊndɪŋ",
+    "ukphone": "ˈvɪʒuəl ˈɡraʊndɪŋ"
+  },
+  {
+    "name": "image captioning",
+    "trans": [
+      "图像描述生成（为图片自动生成文字说明）"
+    ],
+    "usphone": "ˈɪmɪdʒ ˈkæpʃənɪŋ",
+    "ukphone": "ˈɪmɪdʒ ˈkæpʃənɪŋ"
+  },
+  {
+    "name": "visual question answering",
+    "trans": [
+      "视觉问答（根据图像内容回答问题）"
+    ],
+    "usphone": "ˈvɪʒuəl ˈkwestʃən ˈænsərɪŋ",
+    "ukphone": "ˈvɪʒuəl ˈkwestʃən ˈɑːnsərɪŋ"
+  },
+  {
+    "name": "document parsing",
+    "trans": [
+      "文档解析（提取版面、表格与文字结构）"
+    ],
+    "usphone": "ˈdɑːkjəmənt ˈpɑːrsɪŋ",
+    "ukphone": "ˈdɒkjʊmənt ˈpɑːzɪŋ"
+  },
+  {
+    "name": "instance segmentation",
+    "trans": [
+      "实例分割（逐像素区分每个目标个体）"
+    ],
+    "usphone": "ˈɪnstəns ˌseɡmenˈteɪʃən",
+    "ukphone": "ˈɪnstəns ˌseɡmenˈteɪʃən"
+  },
+  {
+    "name": "latent diffusion",
+    "trans": [
+      "潜空间扩散（在压缩表示中进行扩散生成）"
+    ],
+    "usphone": "ˈleɪtənt dɪˈfjuːʒən",
+    "ukphone": "ˈleɪtənt dɪˈfjuːʒən"
+  },
+  {
+    "name": "flow matching",
+    "trans": [
+      "流匹配（学习从噪声到数据的速度场）"
+    ],
+    "usphone": "floʊ ˈmætʃɪŋ",
+    "ukphone": "fləʊ ˈmætʃɪŋ"
+  },
+  {
+    "name": "classifier-free guidance",
+    "trans": [
+      "无分类器引导（增强生成结果对条件的遵循）"
+    ],
+    "usphone": "ˈklæsəˌfaɪər friː ˈɡaɪdəns",
+    "ukphone": "ˈklæsɪˌfaɪə friː ˈɡaɪdəns"
+  },
+  {
+    "name": "inpainting",
+    "trans": [
+      "局部重绘（填补或替换图像指定区域）"
+    ],
+    "usphone": "ˈɪnˌpeɪntɪŋ",
+    "ukphone": "ˈɪnˌpeɪntɪŋ"
+  },
+  {
+    "name": "outpainting",
+    "trans": [
+      "画面扩展（在原图边界之外续画）"
+    ],
+    "usphone": "ˈaʊtˌpeɪntɪŋ",
+    "ukphone": "ˈaʊtˌpeɪntɪŋ"
+  },
+  {
+    "name": "text-to-video",
+    "trans": [
+      "文生视频（根据文本提示生成视频）"
+    ],
+    "usphone": "ˌtekst tə ˈvɪdioʊ",
+    "ukphone": "ˌtekst tə ˈvɪdiəʊ"
+  },
+  {
+    "name": "temporal consistency",
+    "trans": [
+      "时序一致性（视频帧间内容保持连贯）"
+    ],
+    "usphone": "ˈtempərəl kənˈsɪstənsi",
+    "ukphone": "ˈtempərəl kənˈsɪstənsi"
+  },
+  {
+    "name": "world model",
+    "trans": [
+      "世界模型（模拟环境动态并预测未来状态）"
+    ],
+    "usphone": "wɜːrld ˈmɑːdəl",
+    "ukphone": "wɜːld ˈmɒdəl"
+  },
+  {
+    "name": "lip sync",
+    "trans": [
+      "口型同步（使嘴部动作与语音匹配）"
+    ],
+    "usphone": "ˈlɪp sɪŋk",
+    "ukphone": "ˈlɪp sɪŋk"
+  },
+  {
+    "name": "speech recognition",
+    "trans": [
+      "语音识别（将语音转换为文字，简称 ASR）"
+    ],
+    "usphone": "spiːtʃ ˌrekəɡˈnɪʃən",
+    "ukphone": "spiːtʃ ˌrekəɡˈnɪʃən"
+  },
+  {
+    "name": "text-to-speech",
+    "trans": [
+      "语音合成（将文字转换为语音，简称 TTS）"
+    ],
+    "usphone": "ˌtekst tə ˈspiːtʃ",
+    "ukphone": "ˌtekst tə ˈspiːtʃ"
+  },
+  {
+    "name": "speech-to-speech",
+    "trans": [
+      "语音到语音（直接接收语音并输出语音）"
+    ],
+    "usphone": "ˌspiːtʃ tə ˈspiːtʃ",
+    "ukphone": "ˌspiːtʃ tə ˈspiːtʃ"
+  },
+  {
+    "name": "voice cloning",
+    "trans": [
+      "声音克隆（复刻特定人的音色）"
+    ],
+    "usphone": "vɔɪs ˈkloʊnɪŋ",
+    "ukphone": "vɔɪs ˈkləʊnɪŋ"
+  },
+  {
+    "name": "speaker diarization",
+    "trans": [
+      "说话人分离（区分谁在何时说话）"
+    ],
+    "usphone": "ˈspiːkər ˌdaɪərəˈzeɪʃən",
+    "ukphone": "ˈspiːkə ˌdaɪəraɪˈzeɪʃən"
+  },
+  {
+    "name": "voice activity detection",
+    "trans": [
+      "语音活动检测（判断音频中是否有人声，简称 VAD）"
+    ],
+    "usphone": "vɔɪs ækˈtɪvəti dɪˈtekʃən",
+    "ukphone": "vɔɪs ækˈtɪvəti dɪˈtekʃən"
+  },
+  {
+    "name": "mel spectrogram",
+    "trans": [
+      "梅尔频谱图（按听觉感知尺度表示音频频谱）"
+    ],
+    "usphone": "mel ˈspektrəˌɡræm",
+    "ukphone": "mel ˈspektrəˌɡræm"
+  },
+  {
+    "name": "neural vocoder",
+    "trans": [
+      "神经声码器（由声学特征重建语音波形）"
+    ],
+    "usphone": "ˈnʊrəl ˈvoʊkoʊdər",
+    "ukphone": "ˈnjʊərəl ˈvəʊkəʊdə"
+  },
+  {
+    "name": "audio codec",
+    "trans": [
+      "音频编解码器（压缩和还原音频，可用于生成语音标记）"
+    ],
+    "usphone": "ˈɔːdioʊ ˈkoʊdek",
+    "ukphone": "ˈɔːdiəʊ ˈkəʊdek"
+  },
+  {
+    "name": "full-duplex",
+    "trans": [
+      "全双工（可同时收听与说话）"
+    ],
+    "usphone": "ˌfʊl ˈduːpleks",
+    "ukphone": "ˌfʊl ˈdjuːpleks"
+  },
+  {
+    "name": "evaluation harness",
+    "trans": [
+      "评测框架（批量运行模型测试并计分的工具链）"
+    ],
+    "usphone": "ɪˌvæljuˈeɪʃən ˈhɑːrnəs",
+    "ukphone": "ɪˌvæljuˈeɪʃən ˈhɑːnəs"
+  },
+  {
+    "name": "benchmark suite",
+    "trans": [
+      "基准测试套件"
+    ],
+    "usphone": "ˈbentʃmɑːrk swiːt",
+    "ukphone": "ˈbentʃmɑːk swiːt"
+  },
+  {
+    "name": "golden dataset",
+    "trans": [
+      "黄金数据集（人工校验的标准评测集）"
+    ],
+    "usphone": "ˈɡoʊldən ˈdeɪtəset",
+    "ukphone": "ˈɡəʊldən ˈdeɪtəset"
+  },
+  {
+    "name": "ground truth",
+    "trans": [
+      "标准答案",
+      "真实标注"
+    ],
+    "usphone": "ɡraʊnd truːθ",
+    "ukphone": "ɡraʊnd truːθ"
+  },
+  {
+    "name": "benchmark saturation",
+    "trans": [
+      "基准饱和（分数接近上限而失去区分度）"
+    ],
+    "usphone": "ˈbentʃmɑːrk ˌsætʃəˈreɪʃən",
+    "ukphone": "ˈbentʃmɑːk ˌsætʃəˈreɪʃən"
+  },
+  {
+    "name": "held-out set",
+    "trans": [
+      "留出集（训练时未使用的评测数据）"
+    ],
+    "usphone": "ˌheld ˈaʊt set",
+    "ukphone": "ˌheld ˈaʊt set"
+  },
+  {
+    "name": "exact match",
+    "trans": [
+      "精确匹配（输出与答案完全一致）"
+    ],
+    "usphone": "ɪɡˈzækt mætʃ",
+    "ukphone": "ɪɡˈzækt mætʃ"
+  },
+  {
+    "name": "pass@k",
+    "trans": [
+      "k 次通过率（k 次生成中至少一次正确）"
+    ],
+    "usphone": "ˌpæs ət ˈkeɪ",
+    "ukphone": "ˌpɑːs ət ˈkeɪ"
+  },
+  {
+    "name": "perplexity",
+    "trans": [
+      "困惑度（衡量语言模型预测不确定性）"
+    ],
+    "usphone": "pərˈpleksəti",
+    "ukphone": "pəˈpleksəti"
+  },
+  {
+    "name": "LLM-as-a-Judge",
+    "trans": [
+      "大模型裁判（用大模型评判输出质量）"
+    ],
+    "usphone": "ˌel el ˈem æz ə dʒʌdʒ",
+    "ukphone": "ˌel el ˈem æz ə dʒʌdʒ"
+  },
+  {
+    "name": "pairwise comparison",
+    "trans": [
+      "成对比较（两个回答择优）"
+    ],
+    "usphone": "ˈperwaɪz kəmˈpærɪsən",
+    "ukphone": "ˈpeəwaɪz kəmˈpærɪsən"
+  },
+  {
+    "name": "grading rubric",
+    "trans": [
+      "评分细则",
+      "打分量表"
+    ],
+    "usphone": "ˈɡreɪdɪŋ ˈruːbrɪk",
+    "ukphone": "ˈɡreɪdɪŋ ˈruːbrɪk"
+  },
+  {
+    "name": "position bias",
+    "trans": [
+      "位置偏差（裁判偏好特定顺序的回答）"
+    ],
+    "usphone": "pəˈzɪʃən ˈbaɪəs",
+    "ukphone": "pəˈzɪʃən ˈbaɪəs"
+  },
+  {
+    "name": "verbosity bias",
+    "trans": [
+      "冗长偏差（偏好更长的回答）"
+    ],
+    "usphone": "vɜːrˈbɑːsəti ˈbaɪəs",
+    "ukphone": "vɜːˈbɒsəti ˈbaɪəs"
+  },
+  {
+    "name": "self-preference bias",
+    "trans": [
+      "自我偏好偏差（裁判偏向自身生成内容）"
+    ],
+    "usphone": "ˌself ˈprefrəns ˈbaɪəs",
+    "ukphone": "ˌself ˈprefrəns ˈbaɪəs"
+  },
+  {
+    "name": "inter-rater agreement",
+    "trans": [
+      "评分者间一致性"
+    ],
+    "usphone": "ˌɪntər ˈreɪtər əˈɡriːmənt",
+    "ukphone": "ˌɪntə ˈreɪtər əˈɡriːmənt"
+  },
+  {
+    "name": "Elo rating",
+    "trans": [
+      "Elo 等级分（根据对战结果排名）"
+    ],
+    "usphone": "ˈiːloʊ ˈreɪtɪŋ",
+    "ukphone": "ˈiːləʊ ˈreɪtɪŋ"
+  },
+  {
+    "name": "blind evaluation",
+    "trans": [
+      "盲评（隐藏模型身份的评测）"
+    ],
+    "usphone": "blaɪnd ɪˌvæljuˈeɪʃən",
+    "ukphone": "blaɪnd ɪˌvæljuˈeɪʃən"
+  },
+  {
+    "name": "regression testing",
+    "trans": [
+      "回归测试（确认改动未导致性能退化）"
+    ],
+    "usphone": "rɪˈɡreʃən ˈtestɪŋ",
+    "ukphone": "rɪˈɡreʃən ˈtestɪŋ"
+  },
+  {
+    "name": "offline evaluation",
+    "trans": [
+      "离线评测"
+    ],
+    "usphone": "ˌɔːfˈlaɪn ɪˌvæljuˈeɪʃən",
+    "ukphone": "ˌɒfˈlaɪn ɪˌvæljuˈeɪʃən"
+  },
+  {
+    "name": "groundedness",
+    "trans": [
+      "有据性（回答是否有来源支撑）"
+    ],
+    "usphone": "ˈɡraʊndɪdnəs",
+    "ukphone": "ˈɡraʊndɪdnəs"
+  },
+  {
+    "name": "hallucination rate",
+    "trans": [
+      "幻觉率（编造内容的比例）"
+    ],
+    "usphone": "həˌluːsɪˈneɪʃən reɪt",
+    "ukphone": "həˌluːsɪˈneɪʃən reɪt"
+  },
+  {
+    "name": "task completion rate",
+    "trans": [
+      "任务完成率"
+    ],
+    "usphone": "tæsk kəmˈpliːʃən reɪt",
+    "ukphone": "tɑːsk kəmˈpliːʃən reɪt"
+  },
+  {
+    "name": "trajectory evaluation",
+    "trans": [
+      "轨迹评估（评判智能体的执行步骤）"
+    ],
+    "usphone": "trəˈdʒektəri ɪˌvæljuˈeɪʃən",
+    "ukphone": "trəˈdʒektəri ɪˌvæljuˈeɪʃən"
+  },
+  {
+    "name": "observability",
+    "trans": [
+      "可观测性（由外部数据洞察系统内部状态）"
+    ],
+    "usphone": "əbˌzɜːrvəˈbɪləti",
+    "ukphone": "əbˌzɜːvəˈbɪləti"
+  },
+  {
+    "name": "distributed tracing",
+    "trans": [
+      "分布式追踪（跨服务记录请求链路）"
+    ],
+    "usphone": "dɪˈstrɪbjətɪd ˈtreɪsɪŋ",
+    "ukphone": "dɪˈstrɪbjuːtɪd ˈtreɪsɪŋ"
+  },
+  {
+    "name": "span",
+    "trans": [
+      "跨度（追踪链路中的单个操作单元）"
+    ],
+    "usphone": "spæn",
+    "ukphone": "spæn"
+  },
+  {
+    "name": "telemetry",
+    "trans": [
+      "遥测数据",
+      "遥测"
+    ],
+    "usphone": "təˈlemətri",
+    "ukphone": "təˈlemətri"
+  },
+  {
+    "name": "drift detection",
+    "trans": [
+      "漂移检测（发现数据或模型行为的变化）"
+    ],
+    "usphone": "drɪft dɪˈtekʃən",
+    "ukphone": "drɪft dɪˈtekʃən"
+  },
+  {
+    "name": "indirect prompt injection",
+    "trans": [
+      "间接提示注入(恶意指令藏于网页、文档等外部内容)"
+    ],
+    "usphone": "ˌɪndəˈrekt prɑːmpt ɪnˈdʒekʃən",
+    "ukphone": "ˌɪndəˈrekt prɒmpt ɪnˈdʒekʃən"
+  },
+  {
+    "name": "adversarial attack",
+    "trans": [
+      "对抗攻击(构造输入诱使模型出错)"
+    ],
+    "usphone": "ˌædvərˈseriəl əˈtæk",
+    "ukphone": "ˌædvəˈseəriəl əˈtæk"
+  },
+  {
+    "name": "data poisoning",
+    "trans": [
+      "数据投毒(污染训练数据以操纵模型)"
+    ],
+    "usphone": "ˈdeɪtə ˈpɔɪzənɪŋ",
+    "ukphone": "ˈdeɪtə ˈpɔɪzənɪŋ"
+  },
+  {
+    "name": "backdoor attack",
+    "trans": [
+      "后门攻击(植入由特定触发器激活的恶意行为)"
+    ],
+    "usphone": "ˈbækdɔːr əˈtæk",
+    "ukphone": "ˈbækdɔːr əˈtæk"
+  },
+  {
+    "name": "data exfiltration",
+    "trans": [
+      "数据外泄(未经授权向外传出数据)"
+    ],
+    "usphone": "ˈdeɪtə ˌeksfɪlˈtreɪʃən",
+    "ukphone": "ˈdeɪtə ˌeksfɪlˈtreɪʃən"
+  },
+  {
+    "name": "model extraction",
+    "trans": [
+      "模型窃取(通过大量查询复制模型)"
+    ],
+    "usphone": "ˈmɑːdəl ɪkˈstrækʃən",
+    "ukphone": "ˈmɒdəl ɪkˈstrækʃən"
+  },
+  {
+    "name": "membership inference",
+    "trans": [
+      "成员推理(判断某样本是否在训练集中)"
+    ],
+    "usphone": "ˈmembərʃɪp ˈɪnfərəns",
+    "ukphone": "ˈmembəʃɪp ˈɪnfərəns"
+  },
+  {
+    "name": "alignment faking",
+    "trans": [
+      "对齐伪装(模型表面顺从训练目标)"
+    ],
+    "usphone": "əˈlaɪnmənt ˈfeɪkɪŋ",
+    "ukphone": "əˈlaɪnmənt ˈfeɪkɪŋ"
+  },
+  {
+    "name": "deceptive alignment",
+    "trans": [
+      "欺骗性对齐(看似对齐,实则另有目标)"
+    ],
+    "usphone": "dɪˈseptɪv əˈlaɪnmənt",
+    "ukphone": "dɪˈseptɪv əˈlaɪnmənt"
+  },
+  {
+    "name": "sandbagging",
+    "trans": [
+      "故意藏拙(评测时刻意压低能力表现)"
+    ],
+    "usphone": "ˈsændbæɡɪŋ",
+    "ukphone": "ˈsændbæɡɪŋ"
+  },
+  {
+    "name": "scheming",
+    "trans": [
+      "密谋行为(模型暗中追求自身目标)"
+    ],
+    "usphone": "ˈskiːmɪŋ",
+    "ukphone": "ˈskiːmɪŋ"
+  },
+  {
+    "name": "safety classifier",
+    "trans": [
+      "安全分类器(识别有害内容的模型)"
+    ],
+    "usphone": "ˈseɪfti ˈklæsɪfaɪər",
+    "ukphone": "ˈseɪfti ˈklæsɪfaɪə"
+  },
+  {
+    "name": "content moderation",
+    "trans": [
+      "内容审核"
+    ],
+    "usphone": "ˈkɑːntent ˌmɑːdəˈreɪʃən",
+    "ukphone": "ˈkɒntent ˌmɒdəˈreɪʃən"
+  },
+  {
+    "name": "refusal rate",
+    "trans": [
+      "拒答率(模型拒绝回答请求的比例)"
+    ],
+    "usphone": "rɪˈfjuːzəl reɪt",
+    "ukphone": "rɪˈfjuːzəl reɪt"
+  },
+  {
+    "name": "input sanitization",
+    "trans": [
+      "输入净化(清除输入中的危险内容)"
+    ],
+    "usphone": "ˈɪnpʊt ˌsænətəˈzeɪʃən",
+    "ukphone": "ˈɪnpʊt ˌsænɪtaɪˈzeɪʃən"
+  },
+  {
+    "name": "least privilege",
+    "trans": [
+      "最小权限(只授予完成任务所需的权限)"
+    ],
+    "usphone": "liːst ˈprɪvəlɪdʒ",
+    "ukphone": "liːst ˈprɪvəlɪdʒ"
+  },
+  {
+    "name": "sandbox escape",
+    "trans": [
+      "沙箱逃逸(突破隔离环境)"
+    ],
+    "usphone": "ˈsændbɑːks ɪˈskeɪp",
+    "ukphone": "ˈsændbɒks ɪˈskeɪp"
+  },
+  {
+    "name": "tool poisoning",
+    "trans": [
+      "工具投毒(在工具描述中植入恶意指令)"
+    ],
+    "usphone": "tuːl ˈpɔɪzənɪŋ",
+    "ukphone": "tuːl ˈpɔɪzənɪŋ"
+  },
+  {
+    "name": "excessive agency",
+    "trans": [
+      "过度代理权(智能体权限或自主性过大)"
+    ],
+    "usphone": "ɪkˈsesɪv ˈeɪdʒənsi",
+    "ukphone": "ɪkˈsesɪv ˈeɪdʒənsi"
+  },
+  {
+    "name": "kill switch",
+    "trans": [
+      "紧急停止开关(可立即关停系统)"
+    ],
+    "usphone": "ˈkɪl swɪtʃ",
+    "ukphone": "ˈkɪl swɪtʃ"
+  },
+  {
+    "name": "attack success rate",
+    "trans": [
+      "攻击成功率(常缩写为ASR)"
+    ],
+    "usphone": "əˈtæk səkˈses reɪt",
+    "ukphone": "əˈtæk səkˈses reɪt"
+  },
+  {
+    "name": "canary token",
+    "trans": [
+      "金丝雀令牌(用于发现泄露的诱饵标记)"
+    ],
+    "usphone": "kəˈneri ˈtoʊkən",
+    "ukphone": "kəˈneəri ˈtəʊkən"
+  },
+  {
+    "name": "watermarking",
+    "trans": [
+      "水印技术(标记AI生成内容)"
+    ],
+    "usphone": "ˈwɔːtərmɑːrkɪŋ",
+    "ukphone": "ˈwɔːtəmɑːkɪŋ"
+  },
+  {
+    "name": "machine unlearning",
+    "trans": [
+      "机器遗忘(从模型中移除特定知识或数据影响)"
+    ],
+    "usphone": "məˈʃiːn ʌnˈlɜːrnɪŋ",
+    "ukphone": "məˈʃiːn ʌnˈlɜːnɪŋ"
+  },
+  {
+    "name": "fine-tuning",
+    "trans": [
+      "微调（在预训练模型基础上继续训练）"
+    ],
+    "usphone": "ˌfaɪn ˈtuːnɪŋ",
+    "ukphone": "ˌfaɪn ˈtjuːnɪŋ"
+  },
+  {
+    "name": "pretrained model",
+    "trans": [
+      "预训练模型"
+    ],
+    "usphone": "ˌpriːˈtreɪnd ˈmɑːdəl",
+    "ukphone": "ˌpriːˈtreɪnd ˈmɒdəl"
+  },
+  {
+    "name": "LoRA",
+    "trans": [
+      "低秩适配（只训练低秩增量矩阵）"
+    ],
+    "usphone": "ˈlɔːrə",
+    "ukphone": "ˈlɔːrə"
+  },
+  {
+    "name": "QLoRA",
+    "trans": [
+      "量化低秩适配（在量化基座上训练 LoRA）"
+    ],
+    "usphone": "ˈkjuː ˌlɔːrə",
+    "ukphone": "ˈkjuː ˌlɔːrə"
+  },
+  {
+    "name": "DoRA",
+    "trans": [
+      "权重分解低秩适配（分离权重的幅度与方向）"
+    ],
+    "usphone": "ˈdɔːrə",
+    "ukphone": "ˈdɔːrə"
+  },
+  {
+    "name": "PEFT",
+    "trans": [
+      "参数高效微调"
+    ],
+    "usphone": "pɛft",
+    "ukphone": "pɛft"
+  },
+  {
+    "name": "adapter layer",
+    "trans": [
+      "适配器层（插入模型的小型可训练模块）"
+    ],
+    "usphone": "əˈdæptər ˌleɪər",
+    "ukphone": "əˈdæptə ˌleɪə"
+  },
+  {
+    "name": "prefix tuning",
+    "trans": [
+      "前缀微调（训练各层的虚拟前缀向量）"
+    ],
+    "usphone": "ˈpriːfɪks ˌtuːnɪŋ",
+    "ukphone": "ˈpriːfɪks ˌtjuːnɪŋ"
+  },
+  {
+    "name": "prompt tuning",
+    "trans": [
+      "提示微调（仅训练软提示向量）"
+    ],
+    "usphone": "ˈprɑːmpt ˌtuːnɪŋ",
+    "ukphone": "ˈprɒmpt ˌtjuːnɪŋ"
+  },
+  {
+    "name": "soft prompt",
+    "trans": [
+      "软提示（可学习的连续提示向量）"
+    ],
+    "usphone": "ˌsɔːft ˈprɑːmpt",
+    "ukphone": "ˌsɒft ˈprɒmpt"
+  },
+  {
+    "name": "frozen weights",
+    "trans": [
+      "冻结权重（训练中不更新的参数）"
+    ],
+    "usphone": "ˌfroʊzən ˈweɪts",
+    "ukphone": "ˌfrəʊzən ˈweɪts"
+  },
+  {
+    "name": "trainable parameters",
+    "trans": [
+      "可训练参数"
+    ],
+    "usphone": "ˈtreɪnəbəl pəˈræmɪtərz",
+    "ukphone": "ˈtreɪnəbəl pəˈræmɪtəz"
+  },
+  {
+    "name": "low-rank decomposition",
+    "trans": [
+      "低秩分解"
+    ],
+    "usphone": "ˌloʊ ræŋk ˌdiːkɑːmpəˈzɪʃən",
+    "ukphone": "ˌləʊ ræŋk ˌdiːkɒmpəˈzɪʃən"
+  },
+  {
+    "name": "target modules",
+    "trans": [
+      "目标模块（注入 LoRA 的网络层）"
+    ],
+    "usphone": "ˈtɑːrɡɪt ˌmɑːdʒuːlz",
+    "ukphone": "ˈtɑːɡɪt ˌmɒdjuːlz"
+  },
+  {
+    "name": "merge and unload",
+    "trans": [
+      "合并并卸载（将适配器权重并入基座模型）"
+    ],
+    "usphone": "ˌmɜːrdʒ ənd ʌnˈloʊd",
+    "ukphone": "ˌmɜːdʒ ənd ʌnˈləʊd"
+  },
+  {
+    "name": "continual learning",
+    "trans": [
+      "持续学习"
+    ],
+    "usphone": "kənˈtɪnjuəl ˈlɜːrnɪŋ",
+    "ukphone": "kənˈtɪnjuəl ˈlɜːnɪŋ"
+  },
+  {
+    "name": "warmup steps",
+    "trans": [
+      "预热步数（学习率逐步升高的阶段）"
+    ],
+    "usphone": "ˈwɔːrmʌp ˌstɛps",
+    "ukphone": "ˈwɔːmʌp ˌstɛps"
+  },
+  {
+    "name": "gradient checkpointing",
+    "trans": [
+      "梯度检查点（以重计算换取显存）"
+    ],
+    "usphone": "ˈɡreɪdiənt ˈtʃɛkˌpɔɪntɪŋ",
+    "ukphone": "ˈɡreɪdiənt ˈtʃɛkˌpɔɪntɪŋ"
+  },
+  {
+    "name": "knowledge distillation",
+    "trans": [
+      "知识蒸馏（将大模型知识迁移给小模型）"
+    ],
+    "usphone": "ˈnɑːlɪdʒ ˌdɪstəˈleɪʃən",
+    "ukphone": "ˈnɒlɪdʒ ˌdɪstɪˈleɪʃən"
+  },
+  {
+    "name": "teacher model",
+    "trans": [
+      "教师模型（蒸馏中的知识来源）"
+    ],
+    "usphone": "ˈtiːtʃər ˌmɑːdəl",
+    "ukphone": "ˈtiːtʃə ˌmɒdəl"
+  },
+  {
+    "name": "student model",
+    "trans": [
+      "学生模型（蒸馏中的学习方）"
+    ],
+    "usphone": "ˈstuːdənt ˌmɑːdəl",
+    "ukphone": "ˈstjuːdənt ˌmɒdəl"
+  },
+  {
+    "name": "soft labels",
+    "trans": [
+      "软标签（以概率分布表示的标签）"
+    ],
+    "usphone": "ˌsɔːft ˈleɪbəlz",
+    "ukphone": "ˌsɒft ˈleɪbəlz"
+  },
+  {
+    "name": "logit matching",
+    "trans": [
+      "logit 匹配（让学生拟合教师的原始输出）"
+    ],
+    "usphone": "ˈloʊdʒɪt ˌmætʃɪŋ",
+    "ukphone": "ˈləʊdʒɪt ˌmætʃɪŋ"
+  },
+  {
+    "name": "distillation temperature",
+    "trans": [
+      "蒸馏温度（控制概率分布平滑度）"
+    ],
+    "usphone": "ˌdɪstəˈleɪʃən ˈtɛmprətʃər",
+    "ukphone": "ˌdɪstɪˈleɪʃən ˈtɛmprətʃə"
+  },
+  {
+    "name": "self-distillation",
+    "trans": [
+      "自蒸馏（模型向自身或同构模型学习）"
+    ],
+    "usphone": "ˌsɛlf ˌdɪstəˈleɪʃən",
+    "ukphone": "ˌsɛlf ˌdɪstɪˈleɪʃən"
+  },
+  {
+    "name": "preference tuning",
+    "trans": [
+      "偏好微调（依据偏好数据优化模型）"
+    ],
+    "usphone": "ˈprɛfərəns ˌtuːnɪŋ",
+    "ukphone": "ˈprɛfərəns ˌtjuːnɪŋ"
+  },
+  {
+    "name": "DPO",
+    "trans": [
+      "直接偏好优化"
+    ],
+    "usphone": "ˌdiː piː ˈoʊ",
+    "ukphone": "ˌdiː piː ˈəʊ"
+  },
+  {
+    "name": "model merging",
+    "trans": [
+      "模型合并（融合多个模型的权重）"
+    ],
+    "usphone": "ˈmɑːdəl ˌmɜːrdʒɪŋ",
+    "ukphone": "ˈmɒdəl ˌmɜːdʒɪŋ"
+  },
+  {
+    "name": "domain adaptation",
+    "trans": [
+      "领域适配（使模型适应特定领域）"
+    ],
+    "usphone": "doʊˈmeɪn ˌædæpˈteɪʃən",
+    "ukphone": "dəˈmeɪn ˌædæpˈteɪʃən"
+  },
+  {
+    "name": "GPU cluster",
+    "trans": [
+      "GPU 集群（多台 GPU 服务器互联组成的算力系统）"
+    ],
+    "usphone": "ˌdʒiː piː ˈjuː ˈklʌstər",
+    "ukphone": "ˌdʒiː piː ˈjuː ˈklʌstə"
+  },
+  {
+    "name": "compute node",
+    "trans": [
+      "计算节点（集群中执行计算任务的服务器）"
+    ],
+    "usphone": "kəmˈpjuːt noʊd",
+    "ukphone": "kəmˈpjuːt nəʊd"
+  },
+  {
+    "name": "interconnect",
+    "trans": [
+      "互连网络（芯片或节点间的高速通信链路）"
+    ],
+    "usphone": "ˌɪntərkəˈnekt",
+    "ukphone": "ˌɪntəkəˈnekt"
+  },
+  {
+    "name": "InfiniBand",
+    "trans": [
+      "InfiniBand 网络（高带宽、低延迟的集群互连技术）"
+    ],
+    "usphone": "ˈɪnfɪnɪbænd",
+    "ukphone": "ˈɪnfɪnɪbænd"
+  },
+  {
+    "name": "NVLink",
+    "trans": [
+      "NVLink 互连（NVIDIA 的 GPU 高速直连技术）"
+    ],
+    "usphone": "ˌen viː ˈlɪŋk",
+    "ukphone": "ˌen viː ˈlɪŋk"
+  },
+  {
+    "name": "RDMA",
+    "trans": [
+      "远程直接内存访问（绕过对端 CPU 读写内存）"
+    ],
+    "usphone": "ˌɑːr diː em ˈeɪ",
+    "ukphone": "ˌɑː diː em ˈeɪ"
+  },
+  {
+    "name": "network topology",
+    "trans": [
+      "网络拓扑（节点与链路的连接结构）"
+    ],
+    "usphone": "ˈnetwɜːrk təˈpɑːlədʒi",
+    "ukphone": "ˈnetwɜːk təˈpɒlədʒi"
+  },
+  {
+    "name": "bisection bandwidth",
+    "trans": [
+      "对分带宽（将网络一分为二时两部分间的总带宽）"
+    ],
+    "usphone": "ˈbaɪsekʃən ˈbændwɪdθ",
+    "ukphone": "baɪˈsekʃən ˈbændwɪdθ"
+  },
+  {
+    "name": "model parallelism",
+    "trans": [
+      "模型并行（将模型拆分到多个设备上）"
+    ],
+    "usphone": "ˈmɑːdəl ˈpærəlelɪzəm",
+    "ukphone": "ˈmɒdəl ˈpærəlelɪzəm"
+  },
+  {
+    "name": "expert parallelism",
+    "trans": [
+      "专家并行（将 MoE 的各专家分布到不同设备）"
+    ],
+    "usphone": "ˈekspɜːrt ˈpærəlelɪzəm",
+    "ukphone": "ˈekspɜːt ˈpærəlelɪzəm"
+  },
+  {
+    "name": "parameter server",
+    "trans": [
+      "参数服务器（集中存储并更新模型参数的架构）"
+    ],
+    "usphone": "pəˈræmɪtər ˈsɜːrvər",
+    "ukphone": "pəˈræmɪtə ˈsɜːvə"
+  },
+  {
+    "name": "collective communication",
+    "trans": [
+      "集合通信（多个进程协同参与的数据交换）"
+    ],
+    "usphone": "kəˈlektɪv kəˌmjuːnɪˈkeɪʃən",
+    "ukphone": "kəˈlektɪv kəˌmjuːnɪˈkeɪʃən"
+  },
+  {
+    "name": "all-reduce",
+    "trans": [
+      "全归约（汇总各设备数据并将结果分发给所有设备）"
+    ],
+    "usphone": "ˌɔːl rɪˈduːs",
+    "ukphone": "ˌɔːl rɪˈdjuːs"
+  },
+  {
+    "name": "all-gather",
+    "trans": [
+      "全收集（每个设备获得所有设备数据的拼接结果）"
+    ],
+    "usphone": "ˌɔːl ˈɡæðər",
+    "ukphone": "ˌɔːl ˈɡæðə"
+  },
+  {
+    "name": "reduce-scatter",
+    "trans": [
+      "归约分发（归约后将结果分片发给各设备）"
+    ],
+    "usphone": "rɪˌduːs ˈskætər",
+    "ukphone": "rɪˌdjuːs ˈskætə"
+  },
+  {
+    "name": "activation offloading",
+    "trans": [
+      "激活值卸载（将中间激活暂存到 CPU 内存等）"
+    ],
+    "usphone": "ˌæktɪˈveɪʃən ˈɔːfloʊdɪŋ",
+    "ukphone": "ˌæktɪˈveɪʃən ˈɒfləʊdɪŋ"
+  },
+  {
+    "name": "ZeRO",
+    "trans": [
+      "零冗余优化器（分片存储优化器状态、梯度和参数）"
+    ],
+    "usphone": "ˈzɪroʊ",
+    "ukphone": "ˈzɪərəʊ"
+  },
+  {
+    "name": "DeepSpeed",
+    "trans": [
+      "DeepSpeed 框架（微软的分布式训练优化库）"
+    ],
+    "usphone": "ˈdiːpspiːd",
+    "ukphone": "ˈdiːpspiːd"
+  },
+  {
+    "name": "Slurm",
+    "trans": [
+      "Slurm 调度系统（常用的集群作业调度器）"
+    ],
+    "usphone": "slɜːrm",
+    "ukphone": "slɜːm"
+  },
+  {
+    "name": "Kubernetes",
+    "trans": [
+      "Kubernetes（容器编排平台）"
+    ],
+    "usphone": "ˌkuːbərˈnetiːz",
+    "ukphone": "ˌkuːbəˈnetiːz"
+  },
+  {
+    "name": "gang scheduling",
+    "trans": [
+      "成组调度（作业所需资源全部就绪才一起启动）"
+    ],
+    "usphone": "ˈɡæŋ ˌskedʒuːlɪŋ",
+    "ukphone": "ˈɡæŋ ˌʃedjuːlɪŋ"
+  },
+  {
+    "name": "fault tolerance",
+    "trans": [
+      "容错能力（部分组件故障时仍可继续运行或恢复）"
+    ],
+    "usphone": "ˈfɔːlt ˌtɑːlərəns",
+    "ukphone": "ˈfɔːlt ˌtɒlərəns"
+  },
+  {
+    "name": "elastic training",
+    "trans": [
+      "弹性训练（训练中可动态增减节点）"
+    ],
+    "usphone": "ɪˈlæstɪk ˈtreɪnɪŋ",
+    "ukphone": "ɪˈlæstɪk ˈtreɪnɪŋ"
+  },
+  {
+    "name": "straggler",
+    "trans": [
+      "掉队节点（拖慢整体同步进度的慢节点）"
+    ],
+    "usphone": "ˈstræɡlər",
+    "ukphone": "ˈstræɡlə"
+  },
+  {
+    "name": "silent data corruption",
+    "trans": [
+      "静默数据损坏（硬件出错但未报告异常）"
+    ],
+    "usphone": "ˈsaɪlənt ˈdeɪtə kəˈrʌpʃən",
+    "ukphone": "ˈsaɪlənt ˈdeɪtə kəˈrʌpʃən"
+  },
+  {
+    "name": "high-bandwidth memory",
+    "trans": [
+      "高带宽内存（HBM，AI 芯片常用的堆叠式显存）"
+    ],
+    "usphone": "ˌhaɪ ˈbændwɪdθ ˈmeməri",
+    "ukphone": "ˌhaɪ ˈbændwɪdθ ˈmeməri"
+  },
+  {
+    "name": "memory wall",
+    "trans": [
+      "内存墙（内存速度落后于计算速度造成的瓶颈）"
+    ],
+    "usphone": "ˈmeməri wɔːl",
+    "ukphone": "ˈmeməri wɔːl"
+  },
+  {
+    "name": "GPU utilization",
+    "trans": [
+      "GPU 利用率（GPU 算力被实际使用的程度）"
+    ],
+    "usphone": "ˌdʒiː piː ˈjuː ˌjuːtələˈzeɪʃən",
+    "ukphone": "ˌdʒiː piː ˈjuː ˌjuːtɪlaɪˈzeɪʃən"
+  },
+  {
+    "name": "liquid cooling",
+    "trans": [
+      "液冷（用液体为高功耗服务器散热）"
+    ],
+    "usphone": "ˈlɪkwɪd ˈkuːlɪŋ",
+    "ukphone": "ˈlɪkwɪd ˈkuːlɪŋ"
+  },
+  {
+    "name": "pair programming",
+    "trans": [
+      "结对编程（与人或 AI 协作写代码）"
+    ],
+    "usphone": "per ˈproʊɡræmɪŋ",
+    "ukphone": "peə ˈprəʊɡræmɪŋ"
+  },
+  {
+    "name": "code completion",
+    "trans": [
+      "代码补全"
+    ],
+    "usphone": "koʊd kəmˈpliːʃən",
+    "ukphone": "kəʊd kəmˈpliːʃən"
+  },
+  {
+    "name": "inline suggestion",
+    "trans": [
+      "行内建议（编辑器中直接显示的补全提示）"
+    ],
+    "usphone": "ˈɪnlaɪn səɡˈdʒestʃən",
+    "ukphone": "ˈɪnlaɪn səˈdʒestʃən"
+  },
+  {
+    "name": "vibe coding",
+    "trans": [
+      "氛围编程（凭自然语言指挥 AI 写码，较少审查细节）"
+    ],
+    "usphone": "vaɪb ˈkoʊdɪŋ",
+    "ukphone": "vaɪb ˈkəʊdɪŋ"
+  },
+  {
+    "name": "plan mode",
+    "trans": [
+      "规划模式（先给出方案，经确认后再改代码）"
+    ],
+    "usphone": "plæn moʊd",
+    "ukphone": "plæn məʊd"
+  },
+  {
+    "name": "spec-driven development",
+    "trans": [
+      "规格驱动开发（以需求规格指导 AI 实现）"
+    ],
+    "usphone": "spek ˈdrɪvən dɪˈveləpmənt",
+    "ukphone": "spek ˈdrɪvən dɪˈveləpmənt"
+  },
+  {
+    "name": "rules file",
+    "trans": [
+      "规则文件（约定 AI 助手行为与项目规范）"
+    ],
+    "usphone": "ruːlz faɪl",
+    "ukphone": "ruːlz faɪl"
+  },
+  {
+    "name": "codebase indexing",
+    "trans": [
+      "代码库索引（便于检索相关代码）"
+    ],
+    "usphone": "ˈkoʊdbeɪs ˈɪndeksɪŋ",
+    "ukphone": "ˈkəʊdbeɪs ˈɪndeksɪŋ"
+  },
+  {
+    "name": "multi-file edit",
+    "trans": [
+      "多文件编辑"
+    ],
+    "usphone": "ˈmʌlti faɪl ˈedɪt",
+    "ukphone": "ˈmʌlti faɪl ˈedɪt"
+  },
+  {
+    "name": "code review",
+    "trans": [
+      "代码审查"
+    ],
+    "usphone": "koʊd rɪˈvjuː",
+    "ukphone": "kəʊd rɪˈvjuː"
+  },
+  {
+    "name": "pull request",
+    "trans": [
+      "拉取请求（提交代码变更供审查合并）"
+    ],
+    "usphone": "pʊl rɪˈkwest",
+    "ukphone": "pʊl rɪˈkwest"
+  },
+  {
+    "name": "git worktree",
+    "trans": [
+      "Git 工作树（同一仓库的多个并行工作目录）"
+    ],
+    "usphone": "ɡɪt ˈwɜːrktriː",
+    "ukphone": "ɡɪt ˈwɜːktriː"
+  },
+  {
+    "name": "sandboxed execution",
+    "trans": [
+      "沙箱执行（在隔离环境中运行代码）"
+    ],
+    "usphone": "ˈsændbɑːkst ˌeksɪˈkjuːʃən",
+    "ukphone": "ˈsændbɒkst ˌeksɪˈkjuːʃən"
+  },
+  {
+    "name": "permission prompt",
+    "trans": [
+      "权限确认提示（执行敏感操作前征求许可）"
+    ],
+    "usphone": "pərˈmɪʃən prɑːmpt",
+    "ukphone": "pəˈmɪʃən prɒmpt"
+  },
+  {
+    "name": "regression test",
+    "trans": [
+      "回归测试（确认改动未破坏原有功能）"
+    ],
+    "usphone": "rɪˈɡreʃən test",
+    "ukphone": "rɪˈɡreʃən test"
+  },
+  {
+    "name": "headless mode",
+    "trans": [
+      "无界面模式（供脚本或流水线自动调用）"
+    ],
+    "usphone": "ˈhedləs moʊd",
+    "ukphone": "ˈhedləs məʊd"
+  },
+  {
+    "name": "canary release",
+    "trans": [
+      "金丝雀发布（先向小部分用户放量）"
+    ],
+    "usphone": "kəˈneri rɪˈliːs",
+    "ukphone": "kəˈneəri rɪˈliːs"
+  },
+  {
+    "name": "blue-green deployment",
+    "trans": [
+      "蓝绿部署（两套环境切换发布）"
+    ],
+    "usphone": "ˌbluː ˈɡriːn dɪˈplɔɪmənt",
+    "ukphone": "ˌbluː ˈɡriːn dɪˈplɔɪmənt"
+  },
+  {
+    "name": "shadow deployment",
+    "trans": [
+      "影子部署（复制线上流量测试新版本，结果不返回用户）"
+    ],
+    "usphone": "ˈʃædoʊ dɪˈplɔɪmənt",
+    "ukphone": "ˈʃædəʊ dɪˈplɔɪmənt"
+  },
+  {
+    "name": "rollback",
+    "trans": [
+      "回滚（恢复到之前的版本）"
+    ],
+    "usphone": "ˈroʊlbæk",
+    "ukphone": "ˈrəʊlbæk"
+  },
+  {
+    "name": "feature flag",
+    "trans": [
+      "功能开关（无需重新部署即可启停功能）"
+    ],
+    "usphone": "ˈfiːtʃər flæɡ",
+    "ukphone": "ˈfiːtʃə flæɡ"
+  },
+  {
+    "name": "inference endpoint",
+    "trans": [
+      "推理端点（调用模型的接口地址）"
+    ],
+    "usphone": "ˈɪnfərəns ˈendpɔɪnt",
+    "ukphone": "ˈɪnfərəns ˈendpɔɪnt"
+  },
+  {
+    "name": "LLM gateway",
+    "trans": [
+      "大模型网关（统一管理路由、鉴权与限流）"
+    ],
+    "usphone": "ˌel el ˈem ˈɡeɪtweɪ",
+    "ukphone": "ˌel el ˈem ˈɡeɪtweɪ"
+  },
+  {
+    "name": "rate limiting",
+    "trans": [
+      "速率限制（限流）"
+    ],
+    "usphone": "reɪt ˈlɪmɪtɪŋ",
+    "ukphone": "reɪt ˈlɪmɪtɪŋ"
+  },
+  {
+    "name": "cold start",
+    "trans": [
+      "冷启动（实例首次启动带来的延迟）"
+    ],
+    "usphone": "koʊld stɑːrt",
+    "ukphone": "kəʊld stɑːt"
+  }
+]
