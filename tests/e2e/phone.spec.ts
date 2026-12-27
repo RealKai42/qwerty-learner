@@ -424,6 +424,33 @@ test('a sheet follows the finger down and closes, but not from the middle of its
   await expect(page.getByTestId('phone-word')).toBeVisible()
 })
 
+test('a word can go on while a sheet is still leaving', async ({ page }) => {
+  await openWords(page, ['cancel', 'remote', 'govern', 'silly'])
+  // The keys have no name for a test while a sheet is open.
+  const places = new Map<string, { x: number; y: number }>()
+  for (const letter of 'canelrmotgv') {
+    const box = await getKey(page, letter).boundingBox()
+    if (box) places.set(letter, { x: box.x + box.width / 2, y: box.y + box.height / 2 })
+  }
+  const dialog = page.getByRole('dialog')
+  for (const [close, word, next] of [
+    ['swipe', 'cancel', 'remote'],
+    ['button', 'remote', 'govern'],
+  ]) {
+    await expect.poll(() => readPhoneWord(page)).toBe(word)
+    await openMenu(page)
+    await page.waitForTimeout(400)
+    const title = dialog.getByRole('heading').first()
+    if (close === 'button') await dialog.getByRole('button', { name: '关闭', exact: true }).tap()
+    else await swipe(page, { x: 180, y: ((await title.boundingBox())?.y ?? 0) + 10 }, 250, title)
+    for (const letter of word) {
+      const place = places.get(letter)
+      if (place) await page.touchscreen.tap(place.x, place.y)
+    }
+    await expect.poll(() => readPhoneWord(page)).toBe(next)
+  }
+})
+
 test('a second tap on a chapter does not reach the one that slides past', async ({ page }) => {
   await emulatePhone(page)
   await setBefore(page, { hasStartedOnPhone: true })

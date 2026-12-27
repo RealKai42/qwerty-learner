@@ -104,6 +104,8 @@ html.phone .slider:not([data-disabled]) > span:nth-child(2) {
 }
 .sheet[data-state='closed'] {
   animation: sheet-out 150ms ease-in forwards;
+  /* The keyboard below it can be used at once. */
+  pointer-events: none !important;
 }
 .sheet-place[data-state='closed'] {
   animation: sheet-stay 150ms;

@@ -68,7 +68,8 @@ export function useSwipeDown(onClose: () => void): RefCallback<HTMLElement> {
         if (isClosing && !canMove()) return close()
         sheet.style.transition = `transform ${CLOSE_TIME}ms cubic-bezier(0.2, 0.8, 0.2, 1)`
         sheet.style.transform = isClosing ? `translateY(${window.innerHeight - sheet.getBoundingClientRect().top + pull}px)` : ''
-        if (isClosing) window.setTimeout(close, CLOSE_TIME)
+        // It fades on its way down, and the next tap is for the page already.
+        if (isClosing) close()
       }
 
       // React listens passively, and could not keep the page from scrolling along.

@@ -79,6 +79,10 @@
     /* An open window of Radix would hide it there again. */
     overflow: visible !important;
   }
+  html.phone-page #root {
+    /* Radix makes the body deaf until a window is gone. What lies over the page while it is open covers all of it anyway. */
+    pointer-events: auto;
+  }
   html.phone-page,
   html.phone-page body {
     overscroll-behavior: none;
