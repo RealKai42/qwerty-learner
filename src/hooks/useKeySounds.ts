@@ -1,11 +1,25 @@
+import { isPhone } from './useIsPhone'
 import { KEY_SOUND_URL_PREFIX, SOUND_URL_PREFIX, keySoundResources } from '@/resources/soundResource'
 import { hintSoundsConfigAtom, keySoundsConfigAtom } from '@/store'
 import noop from '@/utils/noop'
+import { loadPhoneSound, playPhoneSound } from '@/utils/sounds/phoneSounds'
 import { useAtomValue, useSetAtom } from 'jotai'
-import { useEffect, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import useSound from 'use-sound'
 
-export type PlayFunction = ReturnType<typeof useSound>[0]
+export type PlayFunction = () => void
+
+function useComputerSound(url: string, volume: number): PlayFunction {
+  const [play] = useSound(url, { volume, interrupt: true })
+  return play
+}
+
+function usePhoneSound(url: string, volume: number): PlayFunction {
+  useEffect(() => {
+    loadPhoneSound(url).catch(() => undefined)
+  }, [url])
+  return useCallback(() => playPhoneSound(url, volume), [url, volume])
+}
 
 export default function useKeySound(): [PlayFunction, PlayFunction, PlayFunction] {
   const { isOpen: isKeyOpen, isOpenClickSound, volume: keyVolume, resource: keyResource } = useAtomValue(keySoundsConfigAtom)
@@ -29,18 +43,11 @@ export default function useKeySound(): [PlayFunction, PlayFunction, PlayFunction
     }
   }, [keyResource, setKeySoundsConfig])
 
-  const [playClickSound] = useSound(keySoundUrl, {
-    volume: keyVolume,
-    interrupt: true,
-  })
-  const [playWrongSound] = useSound(`${SOUND_URL_PREFIX}${wrongResource.filename}`, {
-    volume: hintVolume,
-    interrupt: true,
-  })
-  const [playCorrectSound] = useSound(`${SOUND_URL_PREFIX}${correctResource.filename}`, {
-    volume: hintVolume,
-    interrupt: true,
-  })
+  // The pages of a phone and of a computer do not share a component that types, so this never changes.
+  const [useOneSound] = useState(() => (isPhone() ? usePhoneSound : useComputerSound))
+  const playClickSound = useOneSound(keySoundUrl, keyVolume)
+  const playWrongSound = useOneSound(`${SOUND_URL_PREFIX}${wrongResource.filename}`, hintVolume)
+  const playCorrectSound = useOneSound(`${SOUND_URL_PREFIX}${correctResource.filename}`, hintVolume)
 
   return [
     isKeyOpen && isOpenClickSound ? playClickSound : noop,

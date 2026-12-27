@@ -12,7 +12,7 @@ import {
   swipe,
   typePhoneWord,
 } from './phone-helpers'
-import { type Locator, expect, test } from './setup'
+import { type Browser, type Locator, expect, test } from './setup'
 
 test.use(PHONE_OPTIONS)
 
@@ -302,23 +302,101 @@ test('the share picture can be saved on a phone', async ({ page }) => {
   await expect(page).toHaveURL(/\/analysis$/)
 })
 
-test('an iPhone hands the share picture to its apps', async ({ browser }) => {
-  const context = await browser.newContext({ ...PHONE_OPTIONS, userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 26_1 like Mac OS X)' })
+/** An iPhone whose list of apps does what `share` says. The number of times it was asked for is the title of the page. */
+async function openShareOnIPhone(browser: Browser, share: 'works' | 'is late once' | 'fails', viewport = PHONE) {
+  const userAgent = 'Mozilla/5.0 (iPhone; CPU iPhone OS 26_1 like Mac OS X)'
+  const context = await browser.newContext({ ...PHONE_OPTIONS, viewport, userAgent })
   const page = await context.newPage()
   await emulatePhone(page)
   await setBefore(page, { hasStartedOnPhone: true })
-  await page.addInitScript(() => {
+  await page.addInitScript((share) => {
+    let count = 0
     navigator.canShare = () => true
     navigator.share = async (data) => {
-      document.title = `${data?.files?.[0].type} ${data?.files?.[0].name}`
+      count += 1
+      document.title = `${count} ${data?.files?.[0].type} ${data?.files?.[0].name}`
+      if (share === 'is late once' && count === 1) throw new DOMException('', 'NotAllowedError')
+      // Some browsers inside other apps say at once that the user has closed it.
+      if (share === 'fails') throw new DOMException('', 'AbortError')
     }
-  })
+  }, share)
+  return { context, page }
+}
+
+test('an iPhone hands the share picture to its apps', async ({ browser }) => {
+  const { context, page } = await openShareOnIPhone(browser, 'works')
   await openWithRecords(page, typed(true))
   await page.getByRole('button', { name: '分享', exact: true }).tap()
   await page.getByRole('button', { name: '保存或分享' }).tap()
-  await expect(page).toHaveTitle(/^image\/png .+\.png$/)
+  await expect(page).toHaveTitle(/^1 image\/png .+\.png$/)
   await context.close()
 })
+
+test('a tap before the share picture is drawn is not lost', async ({ browser }) => {
+  const { context, page } = await openShareOnIPhone(browser, 'works')
+  let letGo: (() => void) | undefined
+  const isLetGo = new Promise<void>((resolve) => (letGo = resolve))
+  // The font of its numbers.
+  await page.route(/share-number[^/]*\.woff2$/, async (route) => {
+    await isLetGo
+    await route.continue()
+  })
+  await openWithRecords(page, typed(true))
+  await page.getByRole('button', { name: '分享', exact: true }).tap()
+  const dialog = page.getByRole('dialog')
+  await dialog.getByRole('button', { name: '保存或分享' }).tap()
+  await expect(dialog.getByRole('button', { name: '正在画图片…' })).toBeVisible()
+  letGo?.()
+  await expect(page).toHaveTitle(/^1 image\/png .+\.png$/)
+  await expect(dialog.getByRole('button', { name: '保存或分享' })).toBeVisible()
+  await context.close()
+})
+
+test('an iPhone that finds the tap too old asks for another one', async ({ browser }) => {
+  const { context, page } = await openShareOnIPhone(browser, 'is late once')
+  await openWithRecords(page, typed(true))
+  await page.getByRole('button', { name: '分享', exact: true }).tap()
+  const dialog = page.getByRole('dialog')
+  await dialog.getByRole('button', { name: '保存或分享' }).tap()
+  await expect(dialog.getByText('图片画好了，请再点一次。')).toBeInViewport()
+  await dialog.getByRole('button', { name: '保存或分享' }).tap()
+  await expect(page).toHaveTitle(/^2 /)
+  await expect(dialog.getByText('图片画好了，请再点一次。')).toBeHidden()
+  await context.close()
+})
+
+test('an iPhone without its list of apps says how to keep the picture', async ({ browser }) => {
+  const { context, page } = await openShareOnIPhone(browser, 'fails')
+  let hasDownload = false
+  page.on('download', () => (hasDownload = true))
+  await openWithRecords(page, typed(true))
+  await page.getByRole('button', { name: '分享', exact: true }).tap()
+  const dialog = page.getByRole('dialog')
+  await dialog.getByRole('button', { name: '保存或分享' }).tap()
+  await expect(dialog.getByText('这里存不了图片。请长按上面的图片，存到相册。')).toBeInViewport()
+  expect(hasDownload).toBe(false)
+  await context.close()
+})
+
+// A closed iPhone Duo, a small iPhone and the smallest one, all on their side.
+for (const [width, height] of [
+  [594, 368],
+  [667, 331],
+  [568, 300],
+]) {
+  test(`the button of the share picture is in view on a phone of ${width} by ${height}`, async ({ browser }) => {
+    const { context, page } = await openShareOnIPhone(browser, 'works', { width, height })
+    await openWithRecords(page, typed(true))
+    await page.getByRole('button', { name: '分享', exact: true }).tap()
+    const dialog = page.getByRole('dialog')
+    const picture = dialog.getByRole('img', { name: /^分享图/ })
+    await expect(picture).toBeInViewport({ ratio: 1 })
+    await expect(dialog.getByRole('button', { name: '保存或分享' })).toBeInViewport({ ratio: 1 })
+    await dialog.getByRole('button', { name: '保存或分享' }).tap()
+    await expect(page).toHaveTitle(/^1 /)
+    await context.close()
+  })
+}
 
 test('the speed only compares weeks of the same device', async ({ page }) => {
   await emulatePhone(page)
