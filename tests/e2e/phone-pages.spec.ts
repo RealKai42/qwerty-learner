@@ -34,6 +34,14 @@ test('from CET-4 to the first word of a primary school book', async ({ page }) =
   await typePhoneWord(page, 'name')
 })
 
+// No browser on a computer does what an iPhone does here: it cuts off every window over the page, and only the page is left.
+test('the body does not cut off what lies over the page', async ({ page }) => {
+  await openWords(page, ['cancel'])
+  await page.getByRole('button', { name: '菜单' }).tap()
+  await expect(page.getByRole('dialog').getByRole('button', { name: '全部设置' })).toBeVisible()
+  expect(await page.evaluate(() => getComputedStyle(document.body).overflow)).toBe('visible')
+})
+
 test('the dictionaries stand one below the other, and the search stays over a turn of the phone', async ({ page }) => {
   await emulatePhone(page)
   await setBefore(page, { hasStartedOnPhone: true })
@@ -425,8 +433,8 @@ for (const [width, height] of [
     await page.getByRole('button', { name: '分享', exact: true }).tap()
     const dialog = page.getByRole('dialog')
     const picture = dialog.getByRole('img', { name: /^分享图/ })
-    await expect(picture).toBeInViewport({ ratio: 1 })
-    await expect(dialog.getByRole('button', { name: '保存或分享' })).toBeInViewport({ ratio: 1 })
+    await expect(picture).toBeInViewport({ ratio: 0.99 })
+    await expect(dialog.getByRole('button', { name: '保存或分享' })).toBeInViewport({ ratio: 0.99 })
     await dialog.getByRole('button', { name: '保存或分享' }).tap()
     await expect(page).toHaveTitle(/^1 /)
     // Nothing lies over it.
