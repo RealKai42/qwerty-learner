@@ -83,8 +83,6 @@ export const test = base.extend<Fixtures>({
         rate: 1,
       })
       store('wordDictationConfig', { isOpen: false, type: 'hideAll', openBy: 'auto' })
-      store('dismissStartCardDate', '2020-01-01T00:00:00.000Z')
-      store('hasSeenEnhancedPromotion', true)
 
       const plays: string[] = []
       ;(window as Window & { __pronPlays?: string[] }).__pronPlays = plays

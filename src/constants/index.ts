@@ -2,8 +2,6 @@ export const EXPLICIT_SPACE = '␣'
 
 export const CHAPTER_LENGTH = 20
 
-export const DISMISS_START_CARD_DATE_KEY = 'dismissStartCardDate'
-
 export const DONATE_DATE = 'donateDate'
 
 /** The repository was created, and the site was deployed for the first time, on this day. */

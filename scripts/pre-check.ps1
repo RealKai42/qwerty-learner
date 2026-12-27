@@ -47,8 +47,8 @@ if (!(Test-CommandInstalled git)) {
 
 # 检测Yarn命令是否存在
 if (!(Test-CommandInstalled yarn)) {
-    Write-Host "未检测到 yarn 环境，尝试使用winget安装..."
-    # 检测winget是否存在
+    Write-Host "未检测到 yarn 环境，尝试使用 npm 安装..."
+    # 检测 npm 是否存在
     if (!(Test-CommandInstalled npm)) {
         Write-Host "未检测到 npm，请尝试手动下载 NodeJS (https://nodejs.org/en/download)"
     }
