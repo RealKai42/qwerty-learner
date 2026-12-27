@@ -135,24 +135,31 @@ notes()
 picture('结算')
 
 SHARE = "[...document.querySelectorAll('button')].find(b => /分享/.test(b.ariaLabel || b.title || ''))"
+CHAIN = """(() => { const out = []; const b = [...document.querySelectorAll('button')].find(b => /保存或分享|保存图片/.test(b.textContent)); if (!b) return 'no dialog';
+  const r = b.getBoundingClientRect(); const at = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2);
+  for (let e = b; e; e = e.parentElement) { const s = getComputedStyle(e); out.push([e.tagName, e.id, String(e.className).slice(0, 80), 'op ' + s.opacity, 'tf ' + s.transform, s.visibility, s.display, s.position, 'z ' + s.zIndex, 'an ' + e.getAnimations().map(a => a.playState + ':' + (a.transitionProperty || a.animationName) + ':' + a.currentTime).join('|'), [e.offsetWidth, e.offsetHeight].join('x')].join(' ; ')) }
+  return { at: at && at.textContent.slice(0, 20), html: document.documentElement.className, scroll: [scrollX, scrollY, visualViewport.offsetTop, visualViewport.pageTop, visualViewport.height], out } })()"""
+def dump(name):
+    found = js(CHAIN)
+    print('样式', name, flush=True)
+    if isinstance(found, dict):
+        for line in found.pop('out'): print('   ', line, flush=True)
+    print('   ', found, flush=True)
 print('分享按钮', middle(SHARE), flush=True)
-for round in ('等图画好再点', '马上点', '再点一次'):
-    print('=== 分享', round, flush=True)
-    if round != '再点一次': (tap(*middle(SHARE)[:2]))
-    time.sleep(5 if round == '等图画好再点' else 0)
-    print('canShare', js("[typeof navigator.canShare, navigator.canShare && navigator.canShare({files: [new File(['x'], 'a.png', {type: 'image/png'})]})]"), flush=True)
-    press('保存或分享') or press('保存图片')
-    time.sleep(4)
-    picture('分享-' + round)
-    seen = on_screen() or []
-    print('有没有分享面板', [n for n in seen if any(w in n for w in ('Save Image', '存储图像', 'Copy', 'AirDrop', 'ActivityList', 'Add to', 'Save to Files'))], flush=True)
-    notes()
-    driver.execute_script('mobile: swipe', dict(direction='down'))
-    time.sleep(2)
-    notes()
-    picture('关掉-' + round)
-    if round == '等图画好再点':
-        press('关闭对话框')
-        time.sleep(1)
-
+tap(*middle(SHARE)[:2])
+picture('刚点')
+dump('刚点')
+time.sleep(3)
+picture('过3秒')
+dump('过3秒')
+js("(document.body.style.transform = 'translateZ(0)', 1)"); time.sleep(1); picture('强制重画'); js("(document.body.style.transform = '', 1)")
+js("(document.querySelector('[id^=headlessui-dialog]').style.outline = '6px solid red', document.querySelector('[id^=headlessui-dialog]').style.background = 'yellow', 1)"); time.sleep(1); picture('描边')
+js("(document.body.insertAdjacentHTML('beforeend', '<div style=\"position:fixed;left:20px;top:300px;width:100px;height:100px;background:red;z-index:99\"></div>'), 1)"); time.sleep(1); picture('红方块')
+print('根', js("[...document.body.children].map(e => [e.tagName, e.id, e.className, getComputedStyle(e).position, e.getBoundingClientRect().height, e.innerHTML.length].join(' '))"), flush=True)
+press('关闭对话框')
+time.sleep(2)
+picture('关了')
+press('菜单')
+time.sleep(2)
+picture('菜单')
 driver.quit()
