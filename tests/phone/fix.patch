@@ -1,13 +1,17 @@
-diff --git a/src/components/ShareCard/PictureDialog.tsx b/src/components/ShareCard/PictureDialog.tsx
-index bb3e79e3..21428b3a 100644
---- a/src/components/ShareCard/PictureDialog.tsx
-+++ b/src/components/ShareCard/PictureDialog.tsx
-@@ -127,7 +127,7 @@ export default function PictureDialog<T extends string>({
-   const waiting = isWaitingForPicture ? 'cursor-default opacity-40' : ''
+diff --git a/src/index.css b/src/index.css
+index 047f1e0d..8f3fce33 100644
+--- a/src/index.css
++++ b/src/index.css
+@@ -47,9 +47,11 @@ body,
+ }
  
-   return (
--    <Transition.Root show={isOpen}>
-+    <Transition.Root appear show={isOpen} as={Fragment}>
-       <Dialog as="div" className="relative z-50" onClose={onClose} initialFocus={primaryRef}>
-         <Transition.Child as={Fragment} {...BACKDROP_TRANSITION}>
-           <div className="fixed inset-0 bg-black/25 dark:bg-black/50" />
+ /* On a phone, only what is in the page scrolls, so that the bars of the browser stay where they are. */
++html.phone-page {
++  overflow: hidden;
++}
+ html.phone-page,
+ html.phone-page body {
+-  overflow: hidden;
+   overscroll-behavior: none;
+ }
+ html.phone {
