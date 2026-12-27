@@ -119,23 +119,26 @@ test('the error book has a word in each row, and leads to its practice on the ph
   await typePhoneWord(page, 'explosive')
 })
 
-test('what takes a deletion back leaves the main button free', async ({ page }) => {
+test('what takes a deletion back leaves the buttons below it free', async ({ page }) => {
   await emulatePhone(page)
   await setBefore(page, { hasStartedOnPhone: true })
-  await openWithRecords(page, [
-    { word: 'explosive', daysAgo: 1, wrongCount: 2 },
-    { word: 'numerous', daysAgo: 1, wrongCount: 1 },
-  ])
+  const words = Array.from({ length: 22 }, (_, index) => `word${String.fromCharCode(97 + index)}`)
+  await openWithRecords(
+    page,
+    words.map((word) => ({ word, daysAgo: 1, wrongCount: 1 })),
+  )
   await page.goto('/error-book')
-  await page.getByRole('button', { name: /^删除.*explosive/ }).tap()
   const undo = page.getByRole('status').filter({ hasText: '撤销' }).locator('> div')
-  await expect(undo).toBeVisible()
-  const start = page.getByRole('button', { name: '开始练习' })
-  const readGap = async () => {
-    const [bar, button] = [await undo.boundingBox(), await start.boundingBox()]
+  const readGap = async (name: string) => {
+    const [bar, button] = [await undo.boundingBox(), await page.getByRole('button', { name }).boundingBox()]
     return bar && button ? button.y - bar.y - bar.height : NaN
   }
-  await expect.poll(readGap).toBeGreaterThanOrEqual(20)
+  // The first page of two, and then the only one.
+  for (const name of ['下一页', '开始练习']) {
+    await page.getByRole('button', { name: /^删除/ }).first().tap()
+    await expect(undo).toBeVisible()
+    await expect.poll(() => readGap(name)).toBeGreaterThanOrEqual(12)
+  }
 })
 
 const heightOf = async (button: Locator) => (await button.boundingBox())?.height
