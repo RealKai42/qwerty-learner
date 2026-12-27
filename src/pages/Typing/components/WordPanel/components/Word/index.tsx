@@ -778,7 +778,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
         // Placed below the translation by the word panel, so that the word does not move.
         <p
           role="status"
-          className="absolute top-full left-1/2 mt-3 w-max max-w-[calc(100vw-4rem)] -translate-x-1/2 text-center text-sm text-gray-500 dark:text-gray-400"
+          className="absolute top-full left-1/2 mt-3 w-max max-w-[calc(100vw-4rem)] -translate-x-1/2 text-center text-sm text-muted-foreground"
         >
           {hint}
         </p>

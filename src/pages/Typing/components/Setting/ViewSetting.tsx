@@ -20,15 +20,13 @@ export default function ViewSetting() {
 
   return (
     <SettingScroll>
-      <SettingGroup>
+      <SettingGroup title={t('settings.view.theme')}>
         <SettingChoice
           label={t('settings.view.language')}
           options={languages}
           value={i18n.language as InterfaceLanguage}
           onChange={changeInterfaceLanguage}
         />
-      </SettingGroup>
-      <SettingGroup title={t('settings.view.theme')}>
         <SettingSwitch label={t('header.darkMode')} checked={isOpenDarkMode} onChange={setIsOpenDarkMode} />
       </SettingGroup>
       <SettingGroup title={t('settings.view.font')}>

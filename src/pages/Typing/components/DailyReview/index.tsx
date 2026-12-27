@@ -38,7 +38,7 @@ export default function DailyReviewButton() {
             e.currentTarget.blur()
             start()
           }}
-          className="flex h-8 items-center rounded-md bg-brand-soft px-1.5 text-sm font-medium whitespace-nowrap text-brand tabular-nums transition-colors hover:bg-indigo-100 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring lg:px-3 dark:hover:bg-indigo-500/30"
+          className="flex h-8 items-center rounded-md bg-brand-soft px-1.5 text-sm font-medium whitespace-nowrap text-brand tabular-nums transition-colors hover:bg-brand-soft-hover focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring lg:px-3"
         >
           <span className="flex items-center gap-1 lg:hidden lg:[&:lang(en)]:flex xl:[&:lang(en)]:hidden">
             <IconReview className="h-4 w-4" />

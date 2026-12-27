@@ -79,7 +79,7 @@ export const DictChapterButton = () => {
             {note && <span className="hidden min-w-0 shrink-99 truncate md:block">{note}</span>}
           </span>
           {isReviewMode && <span className="shrink-0">{t('header.reviewMode')}</span>}
-          <IconChevronDown className="hidden h-3.5 w-3.5 shrink-0 text-gray-400 md:block" />
+          <IconChevronDown className="hidden h-3.5 w-3.5 shrink-0 text-faint-foreground md:block" />
         </NavLink>
       </Tooltip>
       {previous && <BackToDictionaryButton name={previous.name} shortText={t('dailyReview.back')} onClick={goBack} />}

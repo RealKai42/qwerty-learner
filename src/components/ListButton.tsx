@@ -20,7 +20,7 @@ const ListButton = forwardRef<HTMLButtonElement, ListButtonProps>(function ListB
         className={`${TOOL_BUTTON} text-foreground data-[state=open]:bg-accent`}
       >
         <span>{children}</span>
-        <IconChevronDown className="hidden h-3.5 w-3.5 text-gray-400 transition-transform duration-150 in-data-[state=open]:rotate-180 md:block" />
+        <IconChevronDown className="hidden h-3.5 w-3.5 text-faint-foreground transition-transform duration-150 in-data-[state=open]:rotate-180 md:block" />
       </button>
     </Tooltip>
   )

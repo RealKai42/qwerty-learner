@@ -1,5 +1,5 @@
 import { findIssue, normalizeName } from '../ImportDict/parseWordList'
-import { ICON_BUTTON } from '@/components/ui/styles'
+import { CELL_FIELD, ROW_ICON_BUTTON } from '@/components/ui/styles'
 import { showNotice } from '@/store/noticeAtom'
 import type { ICustomWord } from '@/utils/db/custom-dict-db'
 import { finishRename, renameCustomWord, updateCustomWord } from '@/utils/db/custom-dicts'
@@ -8,8 +8,6 @@ import { memo, useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconX from '~icons/tabler/x'
 
-const CELL =
-  'h-8 min-w-0 rounded-md border border-transparent bg-transparent px-2 py-0 text-sm text-foreground hover:border-border focus:border-indigo-400 focus:bg-background focus:outline-hidden focus:ring-1 focus:ring-ring'
 /** A closing page does not wait for a write, so a meaning is saved while it is typed. */
 const SAVE_DELAY = 500
 
@@ -92,7 +90,7 @@ function WordRow({ row, top, height, chapterName, isTaken, onRemove }: WordRowPr
   useEffect(() => () => saveAllRef.current?.(), [])
 
   return (
-    <li className="absolute inset-x-0 flex items-center gap-1.5 border-b border-border px-1.5" style={{ top, height }}>
+    <li className="group absolute inset-x-0 flex items-center gap-1.5 border-b border-border px-1.5" style={{ top, height }}>
       <input
         value={name}
         spellCheck={false}
@@ -113,7 +111,7 @@ function WordRow({ row, top, height, chapterName, isTaken, onRemove }: WordRowPr
             setName(row.name)
           }
         }}
-        className={`${CELL} w-[30%] shrink-0 font-medium ${issue ? 'border-amber-400! dark:border-amber-500/70!' : ''}`}
+        className={`${CELL_FIELD} w-[30%] shrink-0 font-medium ${issue ? 'border-amber-400! dark:border-amber-500/70!' : ''}`}
       />
       <input
         value={trans ?? savedTrans}
@@ -124,13 +122,11 @@ function WordRow({ row, top, height, chapterName, isTaken, onRemove }: WordRowPr
           setTrans(undefined)
         }}
         onKeyDown={(event) => event.key === 'Enter' && !event.nativeEvent.isComposing && event.currentTarget.blur()}
-        className={`${CELL} flex-1`}
+        className={`${CELL_FIELD} flex-1`}
       />
       <span
         role={issue ? 'alert' : undefined}
-        className={`w-40 shrink-0 truncate text-right text-xs ${
-          issue ? 'text-amber-700 dark:text-amber-400' : 'text-gray-400 dark:text-gray-500'
-        }`}
+        className={`w-40 shrink-0 truncate text-right text-xs ${issue ? 'text-warning' : 'text-faint-foreground'}`}
         title={issue ? undefined : chapterName}
       >
         {issue
@@ -139,7 +135,7 @@ function WordRow({ row, top, height, chapterName, isTaken, onRemove }: WordRowPr
       </span>
       <button
         type="button"
-        className={ICON_BUTTON}
+        className={ROW_ICON_BUTTON}
         aria-label={t('ownDict.remove', { word: row.name })}
         title={t('ownDict.removeTitle')}
         onClick={() => onRemove(row)}

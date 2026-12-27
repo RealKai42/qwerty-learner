@@ -9,12 +9,13 @@
 @media (hover: hover) {
   @supports (color: color-mix(in srgb, red, blue)) {
     .spotlight {
+      --ground: var(--background);
       border-color: transparent;
       background:
         radial-gradient(
             15rem circle at var(--spotlight-x, 50%) var(--spotlight-y, 50%),
-            color-mix(in srgb, var(--primary) calc(var(--spotlight) * 0.12), var(--background)),
-            var(--background)
+            color-mix(in srgb, var(--primary) calc(var(--spotlight) * 0.12), var(--ground)),
+            var(--ground)
           )
           padding-box,
         radial-gradient(
@@ -27,6 +28,9 @@
     }
     .spotlight:hover {
       --spotlight: 75%;
+    }
+    .spotlight:active {
+      --ground: color-mix(in srgb, var(--foreground) 7%, var(--background));
     }
   }
 }

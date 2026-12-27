@@ -69,7 +69,7 @@ function ArticleRow({ article, today }: { article: ArticleStats; today: number }
         type="button"
         disabled={name === undefined}
         onClick={() => navigate(getArticleUrl(id), { state: { ...state, isFromList: false } })}
-        className="grid w-full grid-cols-[minmax(0,1fr)_auto] items-center gap-x-6 gap-y-1 rounded-lg px-2 py-2.5 text-left transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset enabled:hover:bg-accent md:grid-cols-[minmax(0,1fr)_9rem_3rem_5.5rem_3.5rem]"
+        className="grid w-full grid-cols-[minmax(0,1fr)_auto] items-center gap-x-6 gap-y-1 rounded-lg px-2 py-2.5 text-left transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset enabled:hover:bg-accent enabled:active:bg-accent-press md:grid-cols-[minmax(0,1fr)_9rem_3rem_5.5rem_3.5rem]"
       >
         <span className="min-w-0">
           <span className="block truncate text-[15px] font-medium text-foreground">{title ?? t('analysis.articles.deleted')}</span>

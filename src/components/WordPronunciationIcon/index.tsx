@@ -87,7 +87,7 @@ const Icon = React.forwardRef<
     <SoundIcon
       animated={isPlaying}
       onClick={playSound}
-      className={`cursor-pointer text-gray-500 ${className}`}
+      className={`cursor-pointer text-muted-foreground ${className}`}
       iconClassName={iconClassName}
       error={hasFailed ? t('common.pronunciationFailed') : undefined}
       label={label}

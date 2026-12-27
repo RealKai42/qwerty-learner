@@ -38,7 +38,7 @@ export default function ChapterSheet({ isOpen, onClose }: { isOpen: boolean; onC
           }}
         >
           {t('phone.otherDictionary')}
-          <IconChevronRight className="-mr-1.5 h-5 w-5 text-gray-400" />
+          <IconChevronRight className="-mr-1.5 h-5 w-5 text-faint-foreground" />
         </button>
         {previous && (
           <button

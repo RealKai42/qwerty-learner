@@ -84,23 +84,3 @@ export function Totals({ totals }: { totals: Total[] }) {
 export function Columns({ children }: { children: ReactNode }) {
   return <div className="mt-9 grid grid-cols-1 gap-x-12 gap-y-9 md:grid-cols-2">{children}</div>
 }
-
-type SwitchProps<T> = { label: string; value: T; options: { value: T; name: string }[]; onChange: (value: T) => void }
-
-export function Switch<T extends string | number>({ label, value, options, onChange }: SwitchProps<T>) {
-  return (
-    <div role="group" aria-label={label} className="flex shrink-0 gap-0.5 rounded-lg bg-muted p-0.5">
-      {options.map((option) => (
-        <button
-          key={option.value}
-          type="button"
-          aria-pressed={option.value === value}
-          onClick={() => onChange(option.value)}
-          className="h-7 rounded-md px-3 text-sm whitespace-nowrap text-secondary-foreground focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring aria-pressed:bg-white aria-pressed:font-medium aria-pressed:text-foreground aria-pressed:shadow-xs dark:aria-pressed:bg-gray-700 phone:h-11 phone:px-4 phone:text-[15px]"
-        >
-          {option.name}
-        </button>
-      ))}
-    </div>
-  )
-}

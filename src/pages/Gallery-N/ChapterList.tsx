@@ -1,4 +1,5 @@
 import { useChapterPracticeCounts } from './hooks/useChapterPracticeCounts'
+import { CARD_OFF, CARD_ON, FOCUS_RING } from '@/components/ui/styles'
 import type { DictPlace } from '@/store/dictPlaceAtom'
 import type { Dictionary } from '@/typings'
 import { getChapterName } from '@/utils'
@@ -51,24 +52,14 @@ export default function ChapterList({ dictionary, current, progress, className =
             type="button"
             aria-current={isCurrent}
             disabled={isEmpty}
-            className={`flex h-11 items-center justify-between gap-2 rounded-lg border px-3 text-left transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring ${
-              isCurrent
-                ? 'border-indigo-300 bg-indigo-50 dark:border-indigo-500/60 dark:bg-indigo-500/20'
-                : 'border-gray-200 hover:bg-gray-100 dark:border-gray-700 dark:hover:bg-gray-700'
-            }`}
+            className={`flex h-11 items-center justify-between gap-2 rounded-lg border px-3 text-left disabled:pointer-events-none disabled:opacity-50 ${FOCUS_RING} ${isCurrent ? CARD_ON : CARD_OFF}`}
             onClick={() => onOpen(index)}
           >
             <span className="truncate text-sm text-foreground" title={name}>
               {name}
             </span>
             {status && (
-              <span
-                className={`shrink-0 text-xs tabular-nums ${
-                  isCurrent ? 'text-indigo-700 dark:text-indigo-200' : 'text-gray-500 dark:text-gray-400'
-                }`}
-              >
-                {status}
-              </span>
+              <span className={`shrink-0 text-xs tabular-nums ${isCurrent ? 'text-brand-strong' : 'text-muted-foreground'}`}>{status}</span>
             )}
           </button>
         )

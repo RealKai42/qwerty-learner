@@ -128,9 +128,7 @@ export default function DataSetting() {
       {message && (
         <p
           role={message.isError ? 'alert' : 'status'}
-          className={`text-left text-sm wrap-break-word ${
-            message.isError ? 'text-red-600 dark:text-red-400' : 'text-gray-600 dark:text-gray-300'
-          }`}
+          className={`text-left text-sm wrap-break-word ${message.isError ? 'text-destructive' : 'text-secondary-foreground'}`}
         >
           {message.text}
         </p>

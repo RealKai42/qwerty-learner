@@ -22,15 +22,29 @@
   --faint-foreground: var(--color-gray-400);
   /* See-through, so that it can lie on a page, a card and a colored ground. */
   --accent: rgb(24 24 48 / 0.055);
+  /* Under a finger or a mouse button that is down. */
+  --accent-press: rgb(24 24 48 / 0.1);
   --accent-foreground: var(--color-gray-900);
   --brand: var(--color-indigo-600);
   --brand-soft: var(--color-indigo-50);
+  --brand-soft-hover: var(--color-indigo-100);
+  /* Around something on the soft ground, and the text on it. */
+  --brand-line: var(--color-indigo-300);
+  --brand-strong: var(--color-indigo-700);
   --destructive: var(--color-red-600);
   --success: var(--color-green-700);
+  --warning: var(--color-amber-700);
   --border: var(--color-gray-200);
   --input: #dcdce2;
+  --input-hover: #bcbcc7;
   --ring: var(--color-indigo-400);
+  /* What lies on the chosen one of a few options. */
+  --segment: var(--color-white);
   --overlay: rgb(20 20 32 / 0.28);
+  /* A short message over the page. It is dark in both themes. */
+  --tip: var(--color-gray-800);
+  --tip-foreground: var(--color-white);
+  --tip-brand: var(--color-indigo-300);
 
   /* A button is a key: light falls on its upper edge, and its lower edge is in the shade. */
   --key-light: rgb(255 255 255 / 0.22);
@@ -62,14 +76,22 @@
   --muted-foreground: var(--color-gray-400);
   --faint-foreground: var(--color-gray-500);
   --accent: rgb(255 255 255 / 0.075);
+  --accent-press: rgb(255 255 255 / 0.13);
   --accent-foreground: var(--color-gray-100);
   --brand: var(--color-indigo-300);
   --brand-soft: rgb(99 102 241 / 0.2);
+  --brand-soft-hover: rgb(99 102 241 / 0.3);
+  --brand-line: rgb(99 102 241 / 0.6);
+  --brand-strong: var(--color-indigo-200);
   --destructive: var(--color-red-400);
   --success: var(--color-green-400);
+  --warning: var(--color-amber-400);
   --border: rgb(255 255 255 / 0.115);
   --input: rgb(255 255 255 / 0.17);
+  --segment: var(--color-gray-600);
+  --input-hover: rgb(255 255 255 / 0.32);
   --overlay: rgb(0 0 0 / 0.55);
+  --tip: var(--color-gray-700);
 
   --key-light: rgb(255 255 255 / 0.2);
   --key-shade: rgb(20 14 80 / 0.5);
@@ -105,15 +127,25 @@ html.phone {
   --color-muted-foreground: var(--muted-foreground);
   --color-faint-foreground: var(--faint-foreground);
   --color-accent: var(--accent);
+  --color-accent-press: var(--accent-press);
   --color-accent-foreground: var(--accent-foreground);
   --color-brand: var(--brand);
   --color-brand-soft: var(--brand-soft);
+  --color-brand-soft-hover: var(--brand-soft-hover);
+  --color-brand-line: var(--brand-line);
+  --color-brand-strong: var(--brand-strong);
   --color-destructive: var(--destructive);
   --color-success: var(--success);
+  --color-warning: var(--warning);
   --color-border: var(--border);
   --color-input: var(--input);
+  --color-input-hover: var(--input-hover);
   --color-ring: var(--ring);
+  --color-segment: var(--segment);
   --color-overlay: var(--overlay);
+  --color-tip: var(--tip);
+  --color-tip-foreground: var(--tip-foreground);
+  --color-tip-brand: var(--tip-brand);
 
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);

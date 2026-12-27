@@ -129,7 +129,7 @@ export default function StartButton({ isLoading, getState, resumedIndex }: Start
                 <Kbd>Enter</Kbd>
               </p>
               <button
-                className="flex h-9 w-full items-center rounded-md px-2.5 text-foreground hover:bg-accent focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
+                className="flex h-9 w-full items-center rounded-md px-2.5 text-foreground transition-colors hover:bg-accent focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring active:bg-accent-press"
                 type="button"
                 onClick={(e) => {
                   onClickRestart()

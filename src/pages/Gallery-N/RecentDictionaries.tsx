@@ -3,6 +3,8 @@ import type { DictPractice } from './hooks/useDictPractices'
 import useOpenChapter from './hooks/useOpenChapter'
 import { getNeighbor } from './shelves'
 import { RowButton } from '@/components/phone/KeyRow'
+import { Button } from '@/components/ui/button'
+import { CARD_ON, FOCUS_RING } from '@/components/ui/styles'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
@@ -53,16 +55,17 @@ export default function RecentDictionaries({ practices, currentDictId, onOpen }:
           return (
             <div
               key={id}
-              className={`items-center rounded-lg border transition-colors ${position === 2 ? 'hidden lg:flex' : 'flex'} ${
+              className={`items-center rounded-lg border ${position === 2 ? 'hidden lg:flex' : 'flex'} ${
                 isCurrent
-                  ? 'border-indigo-300 bg-indigo-50 dark:border-indigo-500/60 dark:bg-indigo-500/20'
-                  : 'border-gray-200 hover:bg-gray-100 dark:border-gray-700 dark:hover:bg-gray-800'
+                  ? CARD_ON
+                  : 'border-border transition-colors hover:border-input hover:bg-accent has-[[data-open]:active]:bg-accent-press'
               }`}
             >
               <button
                 type="button"
+                data-open
                 onClick={() => onOpen(id)}
-                className="min-w-0 flex-1 rounded-lg py-3 pl-4 text-left focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
+                className={`min-w-0 flex-1 rounded-lg py-3 pl-4 text-left ${FOCUS_RING}`}
               >
                 <span
                   className="block truncate text-[15px] leading-5 font-medium text-foreground phone:line-clamp-2 phone:text-[17px] phone:leading-snug phone:whitespace-normal"
@@ -77,18 +80,9 @@ export default function RecentDictionaries({ practices, currentDictId, onOpen }:
                   {action}
                 </RowButton>
               ) : (
-                <button
-                  type="button"
-                  aria-label={label}
-                  onClick={onContinue}
-                  className={`mx-3 h-8 shrink-0 rounded-md px-3.5 text-sm font-medium whitespace-nowrap transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-900 ${
-                    isCurrent
-                      ? 'bg-indigo-600 text-white hover:bg-indigo-700 dark:bg-indigo-500 dark:hover:bg-indigo-400'
-                      : 'bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600'
-                  }`}
-                >
+                <Button type="button" variant={isCurrent ? 'default' : 'outline'} aria-label={label} className="mx-3" onClick={onContinue}>
                   {action}
-                </button>
+                </Button>
               )}
             </div>
           )

@@ -1,4 +1,5 @@
 import SidebarMark from './SidebarMark'
+import { SURFACE } from '@/components/ui/styles'
 import { useNextPageState, usePracticePath } from '@/hooks/useBackToPractice'
 import { useLeaveArticle } from '@/hooks/useLeaveArticle'
 import { seenReviewAtom, useYearReview } from '@/hooks/useYearReview'
@@ -19,7 +20,7 @@ import IconNotebook from '~icons/tabler/notebook'
 
 const ITEM =
   'relative flex h-[52px] w-full shrink-0 flex-col items-center justify-center gap-1 rounded-lg text-[11px] leading-none transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring max-lg:[&:lang(en)]:text-[10px] lg:text-xs lg:leading-none'
-const ITEM_OFF = 'text-muted-foreground hover:bg-accent hover:text-foreground'
+const ITEM_OFF = `text-muted-foreground hover:text-foreground ${SURFACE}`
 const ITEM_ON = 'font-semibold text-foreground'
 const ICON = 'h-5 w-5 shrink-0'
 const SEPARATOR = 'my-1 h-px w-8 shrink-0 bg-border'
@@ -166,7 +167,7 @@ function SidebarLink({ to, Icon, text, label, current, isNew = false, state, pre
     >
       {current && <SidebarMark path={to} />}
       {isNew && <span aria-hidden="true" className="absolute top-[7px] left-[calc(50%+7px)] h-[7px] w-[7px] rounded-full bg-[#d9351e]" />}
-      <Icon className={`${ICON} ${current ? 'text-indigo-600 dark:text-indigo-300' : ''}`} />
+      <Icon className={`${ICON} ${current ? 'text-brand' : ''}`} />
       <span>{text}</span>
     </Link>
   )

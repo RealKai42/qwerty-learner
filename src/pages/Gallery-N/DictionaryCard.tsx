@@ -1,5 +1,6 @@
 import type { DictPractice } from './hooks/useDictPractices'
 import { followPointer } from '@/components/magicui/spotlight'
+import { FOCUS_RING } from '@/components/ui/styles'
 import { getDictionaryDescription, getDictionaryName } from '@/i18n/dictionary'
 import type { Dictionary } from '@/typings'
 import { useTranslation } from 'react-i18next'
@@ -30,9 +31,7 @@ export default function DictionaryCard({ dictionary, practice, isCurrent, descri
       onClick={() => onOpen(dictionary.id)}
       onPointerMove={followPointer}
       // A search can find hundreds. The ones out of view are not laid out until they are scrolled to.
-      className={`spotlight flex h-23 flex-col rounded-lg border px-4 py-3 text-left [content-visibility:auto] focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring active:bg-accent phone:h-auto ${
-        isMarked ? 'ring-2 ring-indigo-400' : ''
-      }`}
+      className={`spotlight flex h-23 flex-col rounded-lg border px-4 py-3 text-left [content-visibility:auto] active:bg-accent-press phone:h-auto ${FOCUS_RING} ${isMarked ? 'ring-2 ring-ring' : ''}`}
     >
       <span
         className="w-full truncate text-[15px] leading-5 font-medium text-foreground phone:line-clamp-2 phone:text-[17px] phone:leading-snug phone:whitespace-normal"
@@ -51,13 +50,13 @@ export default function DictionaryCard({ dictionary, practice, isCurrent, descri
       <span className="mt-auto flex w-full items-center gap-3 text-[13px] leading-5 text-muted-foreground tabular-nums phone:pt-1.5">
         <span>{t('common.wordCount', { total: dictionary.length })}</span>
         {practice?.isFinished ? (
-          <span className="ml-auto flex items-center gap-1 text-indigo-700 dark:text-indigo-200">
+          <span className="ml-auto flex items-center gap-1 text-brand-strong">
             <IconCheck className="h-3.5 w-3.5" aria-hidden />
             {t('gallery.finished')}
           </span>
         ) : (
           <>
-            {isCurrent && practice && <span className="text-indigo-700 dark:text-indigo-200">{t('gallery.current')}</span>}
+            {isCurrent && practice && <span className="text-brand-strong">{t('gallery.current')}</span>}
             {progress > 0 && (
               <span
                 className="ml-auto h-1 w-16 overflow-hidden rounded-full bg-border"

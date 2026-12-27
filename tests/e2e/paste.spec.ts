@@ -54,10 +54,13 @@ test.describe('a pasted text', () => {
     await expect(field(page)).toHaveValue([FIRST, SECOND, THIRD, FOURTH].join('\n'))
     await expect(info(page)).toContainText('已移除中文 1 处、网址 1 个、表情 1 个。')
     await expect(dialog(page)).toContainText('24 词，4 句')
-    await button(page, '原文').click()
+    await page.getByRole('radio', { name: '原文' }).click()
     await expect(dialog(page).locator('s')).toHaveText(['你好 https://example.com 😀'])
     await expect(field(page)).toBeHidden()
 
+    // The second click is on the one that is chosen already.
+    await page.getByRole('radio', { name: '整理后' }).click()
+    await page.getByRole('radio', { name: '整理后' }).click()
     await page.keyboard.press('Enter')
     await type(page, [FIRST])
     await expect(currentText(page)).toHaveText(SECOND)
@@ -195,9 +198,9 @@ test.describe('the text in the dialog', () => {
     await expect(dialog(page)).toContainText('粘贴，或直接输入英文。')
     await page.keyboard.press('Control+z')
     await expect(field(page)).toHaveValue(/^One day/)
-    await expect(button(page, '原文')).toBeVisible()
+    await expect(page.getByRole('radio', { name: '原文' })).toBeVisible()
 
-    await button(page, '整理后').focus()
+    await page.getByRole('radio', { name: '整理后' }).focus()
     await paste(page, 'This is another text. It is quite new.')
     await expect(field(page)).toHaveValue('This is another text.\nIt is quite new.')
     await expect(info(page)).toContainText('已换成新粘贴的内容。')
@@ -435,7 +438,7 @@ test.describe('someone who pasted an article before there was a dialog', () => {
     await page.reload()
     await pasteEntry(page).click()
     await expect(field(page)).toHaveValue('My own words.\nThey wait here.')
-    await button(page, '原文').click()
+    await page.getByRole('radio', { name: '原文' }).click()
     await expect(dialog(page).locator('s')).toHaveText(['我的话 https://a.com'])
     await close(page)
 

@@ -3,7 +3,9 @@ import type { FileProblem } from './readFile'
 import { readFile } from './readFile'
 import type { ReadingNotes } from './sheetsToText'
 import { Button } from '@/components/ui/button'
+import { FIELD } from '@/components/ui/styles'
 import { useStableCallback } from '@/hooks/useStableCallback'
+import { cn } from '@/utils/ui'
 import type { ChangeEvent } from 'react'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -120,9 +122,11 @@ export default function InputStep({ text, notes, onNotes, onChange, onNext }: In
         onKeyDown={(event) => {
           if (event.key === 'Enter' && (event.metaKey || event.ctrlKey) && hasText) onNext()
         }}
-        className={`mt-3 min-h-48 w-full flex-1 resize-none rounded-lg border bg-background px-4 py-3 font-mono text-sm leading-6 text-foreground placeholder:text-faint-foreground focus:ring-2 focus:ring-ring focus:outline-hidden ${
-          isOver ? 'border-indigo-400 ring-2 ring-indigo-400' : 'border-gray-200 dark:border-gray-700'
-        }`}
+        className={cn(
+          FIELD,
+          'mt-3 min-h-48 w-full flex-1 resize-none rounded-lg px-4 py-3 font-mono text-sm leading-6',
+          isOver && 'border-ring bg-brand-soft ring-3 ring-ring/25',
+        )}
       />
       {problem && (
         <p role="alert" className="mt-2 text-sm text-destructive">

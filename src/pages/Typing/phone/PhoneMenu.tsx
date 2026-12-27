@@ -151,7 +151,7 @@ function Row({ text, onClick }: Pick<ItemProps, 'text' | 'onClick'>) {
       className={`flex min-h-12 w-full items-center justify-between py-2.5 text-left text-[17px] text-foreground ${FOCUS_RING}`}
     >
       {text}
-      <IconChevronRight className="-mr-1.5 h-5 w-5 text-gray-400" />
+      <IconChevronRight className="-mr-1.5 h-5 w-5 text-faint-foreground" />
     </button>
   )
 }

@@ -4,8 +4,10 @@ import MyDictionaries from './MyDictionaries'
 import type { DictPractice } from './hooks/useDictPractices'
 import type { ArrangedShelf, ShelfPosition } from './shelves'
 import { MY_TAB, arrangedTabs, isListed } from './shelves'
+import { toPill } from '@/components/phone/styles'
 import { useIndicator } from '@/components/ui/indicator'
-import { FOCUS_RING } from '@/components/ui/styles'
+import { CHIP, FOCUS_RING } from '@/components/ui/styles'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import { getShelfText } from '@/i18n/dictionary'
 import type { DictionaryTab } from '@/resources/dictionaryShelves'
 import { RadioGroup } from 'radix-ui'
@@ -59,6 +61,7 @@ const TAB_ICON = 'hidden h-[18px] w-[18px] transition-colors group-data-[state=c
 
 export default function ShelfBrowser({ position, onChangePosition, ...listProps }: ShelfBrowserProps) {
   const { t } = useTranslation()
+  const isPhone = useIsPhone()
   const isMine = position.tab === MY_TAB
   const [tabsRef, line] = useIndicator<HTMLDivElement>(position.tab)
   const shelvesRef = useRef<HTMLDivElement>(null)
@@ -108,9 +111,9 @@ export default function ShelfBrowser({ position, onChangePosition, ...listProps 
             <RadioGroup.Item
               key={name}
               value={`${index}`}
-              className={`rounded-md px-2.5 py-1 text-sm whitespace-nowrap text-secondary-foreground transition-colors not-data-[state=checked]:hover:bg-accent data-[state=checked]:bg-brand-soft data-[state=checked]:font-medium data-[state=checked]:text-brand phone:py-3 ${FOCUS_RING}`}
+              className={isPhone ? `flex h-11 shrink-0 items-center rounded-full whitespace-nowrap ${FOCUS_RING}` : CHIP}
             >
-              {getShelfText(name)}
+              {isPhone ? <span className={toPill(index === position.shelf)}>{getShelfText(name)}</span> : getShelfText(name)}
             </RadioGroup.Item>
           ))}
         </RadioGroup.Root>
