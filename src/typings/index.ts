@@ -47,14 +47,21 @@ export type WordExample = {
     /** Whether the sentence or its translation was changed here. */
     edited?: boolean
   }
+}
+
+/** AI-generated collocations and concise memory/usage tip for a word, loaded lazily from /notes/. */
+export type WordNote = {
   /** High-frequency collocations: [expression, chinese]. */
-  collocations?: [string, string][]
+  c?: [string, string][]
   /** Concise Chinese memory, etymology, or usage note. */
-  note?: string
+  m?: string
 }
 
 /** The examples of a dictionary by word. */
 export type WordExamples = Record<string, WordExample | undefined>
+
+/** The AI collocations & memory notes of a dictionary by word. */
+export type WordNotes = Record<string, WordNote | undefined>
 
 export type WordWithIndex = Word & {
   // 在 chapter 中的原始索引
