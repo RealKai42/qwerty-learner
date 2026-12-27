@@ -30,6 +30,7 @@ import { REVIEW_PATH } from './utils/yearReview'
 import AutoSaveDialog from '@/components/BackupFolder/AutoSaveDialog'
 import AutoSaveWatcher from '@/components/BackupFolder/AutoSaveWatcher'
 import Notice from '@/components/Notice'
+import SoundTrial from '@/components/SoundTrial'
 import { currentChapterAtom, currentDictIdAtom, isOpenDarkModeAtom } from '@/store'
 import { hasUncheckedPlace } from '@/store/chapterPlaces'
 import { isAtFinishedAtom, leaveFinishedAtom } from '@/store/leaveFinishedAtom'
@@ -116,6 +117,7 @@ function Root() {
       <AutoSaveDialog />
       <AutoSaveWatcher />
       <Notice />
+      <SoundTrial />
     </React.StrictMode>
   )
 }
