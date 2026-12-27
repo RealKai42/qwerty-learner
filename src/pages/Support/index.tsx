@@ -33,6 +33,13 @@ export default function SupportPage() {
     setDialog({ source: 'about', amount: AMOUNTS.find((amount) => String(amount) === asked) })
   }, [setDialog])
 
+  // A browser can keep the page as it was left, without the invitation, and show it again on the way forward.
+  useEffect(() => {
+    const onPageShow = ({ persisted }: PageTransitionEvent) => persisted && !dialog && window.location.reload()
+    window.addEventListener('pageshow', onPageShow)
+    return () => window.removeEventListener('pageshow', onPageShow)
+  }, [dialog])
+
   useEffect(() => {
     if (dialog) wasOpenRef.current = true
     if (dialog || !wasOpenRef.current) return
