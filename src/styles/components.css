@@ -131,10 +131,11 @@ html.phone .slider:not([data-disabled]) > span:nth-child(2) {
   /* The keyboard below it can be used at once. */
   pointer-events: none !important;
 }
-.sheet-place[data-state='closed'] {
-  animation: sheet-stay 150ms;
+/* Radix takes it away at once with all that is in it, unless it has an animation of its own to wait for. */
+.dialog-layer[data-state='closed'] {
+  animation: dialog-layer-stay 200ms;
 }
-@keyframes sheet-stay {
+@keyframes dialog-layer-stay {
   to {
     visibility: visible;
   }
