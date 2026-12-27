@@ -16,15 +16,6 @@ import { atom, useAtomValue } from 'jotai'
 import mixpanel from 'mixpanel-browser'
 import { useCallback } from 'react'
 
-export type starAction = 'star' | 'dismiss'
-
-export function recordStarAction(action: starAction) {
-  const props = {
-    action,
-  }
-  mixpanel.track('star', props)
-}
-
 export type openInfoPanelLocation = 'footer' | 'resultScreen'
 export function recordOpenInfoPanelAction(type: InfoPanelType, location: openInfoPanelLocation) {
   const props = {
