@@ -3,12 +3,14 @@ import type { Session, SessionPart } from './session'
 import type { Sentence, SentenceBook } from './useSentences'
 import { loadSentences } from './useSentences'
 import { idDictionaryMap } from '@/resources/dictionary'
+import { savedPlaceAtom } from '@/store/dictPlaceAtom'
 import { typedPlaceAtom } from '@/store/leaveFinishedAtom'
 import type { SentenceHint } from '@/store/sentenceAtom'
 import { readSentences } from '@/utils/db/sentences'
 import { recordFinishedText } from '@/utils/mixpanel'
 import type { SentenceHistory } from '@/utils/review/sentences'
 import { toHistory } from '@/utils/review/sentences'
+import { isSentenceList } from '@/utils/sentenceList'
 import { useAtomValue } from 'jotai'
 import { useCallback, useEffect, useRef, useState } from 'react'
 
@@ -102,7 +104,10 @@ type SessionOptions = {
 
 export function useSession({ dictId, book, hint, chosenChapter }: SessionOptions) {
   const wordPlace = useAtomValue(typedPlaceAtom)
-  const wordChapter = wordPlace?.dictId === dictId ? wordPlace.chapter : undefined
+  const savedPlace = useAtomValue(savedPlaceAtom)
+  // A list of sentences was once typed word by word. Without sentences typed yet, they go on from that place.
+  const listChapter = isSentenceList(dictId) ? savedPlace(dictId)?.chapter : undefined
+  const wordChapter = wordPlace?.dictId === dictId ? wordPlace.chapter : listChapter
   const [state, setState] = useState<{ dictId: string; group: number; history: SentenceHistory; prepared: PreparedSession }>()
 
   const open = useCallback(

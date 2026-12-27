@@ -66,6 +66,15 @@ const checkKeys = (position, { id }, { name }) => {
   if (missing.length > 0 && !UNTYPEABLE[id]?.includes(name)) errors.push(`${position} cannot be typed: ${name} has ${missing.join(' ')}`)
 }
 
+/** A list of sentences is practiced with the sentences, where an entry is known by its text and needs its translation. */
+const checkSentenceList = (id, words) => {
+  const names = words.map(({ name }) => name)
+  if (new Set(names).size !== names.length) errors.push(`${id}: a list of sentences has a sentence twice`)
+  words.forEach(({ name, trans }) => {
+    if (![trans].flat().join('').trim()) errors.push(`${id}: ${name} has no translation`)
+  })
+}
+
 const urlById = new Map()
 const namesById = new Map()
 const spellingsById = new Map()
@@ -95,6 +104,7 @@ entries.forEach((entry) => {
     const total = chapterLengths.reduce((sum, chapterLength) => sum + chapterLength, 0)
     if (total !== length) errors.push(`${id}: the chapters add up to ${total} words, not ${length}`)
   }
+  if (entry.content === 'sentences') checkSentenceList(id, words)
   words.forEach((word, index) => {
     const position = `${id}: word ${index + 1} in ${url}`
     if (typeof word?.name !== 'string' || word.name.trim() === '') errors.push(`${position} has no name`)
