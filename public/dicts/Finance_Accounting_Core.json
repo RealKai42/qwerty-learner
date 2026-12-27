@@ -2329,8 +2329,8 @@
   {
     "name": "swap",
     "trans": [
-      "互换",
-      "掉期"
+      "金融互换",
+      "掉期合约"
     ],
     "usphone": "swɑːp",
     "ukphone": "swɒp"
@@ -2479,6 +2479,7 @@
   {
     "name": "gamma",
     "trans": [
+      "期权伽马值",
       "伽马值"
     ],
     "usphone": "ˈɡæmə",
@@ -3700,8 +3701,8 @@
   {
     "name": "headwind",
     "trans": [
-      "不利因素",
-      "逆风"
+      "市场不利因素",
+      "逆风因素"
     ],
     "usphone": "ˈhɛdˌwɪnd",
     "ukphone": "ˈhɛdwɪnd"
