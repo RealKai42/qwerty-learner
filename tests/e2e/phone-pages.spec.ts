@@ -40,6 +40,8 @@ test('the body does not cut off what lies over the page', async ({ page }) => {
   await page.getByRole('button', { name: '菜单' }).tap()
   await expect(page.getByRole('dialog').getByRole('button', { name: '全部设置' })).toBeVisible()
   expect(await page.evaluate(() => getComputedStyle(document.body).overflow)).toBe('visible')
+  // An iPhone shows a ring around a button that gets the focus by itself.
+  await expect(page.locator('[id^=headlessui-dialog-panel]')).toBeFocused()
 })
 
 test('the dictionaries stand one below the other, and the search stays over a turn of the phone', async ({ page }) => {

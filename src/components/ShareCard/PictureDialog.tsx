@@ -80,6 +80,7 @@ export default function PictureDialog<T extends string>({
   useCloseOnBack(isPhone && isOpen, onClose)
   const [canShare] = useState(canSharePicture)
   const primaryRef = useRef<HTMLButtonElement>(null)
+  const panelRef = useRef<HTMLDivElement>(null)
   const groupRef = useRef<HTMLDivElement>(null)
   const statusRef = useRef<HTMLParagraphElement>(null)
 
@@ -128,7 +129,7 @@ export default function PictureDialog<T extends string>({
 
   return (
     <Transition.Root show={isOpen}>
-      <Dialog as="div" className="relative z-50" onClose={onClose} initialFocus={primaryRef}>
+      <Dialog as="div" className="relative z-50" onClose={onClose} initialFocus={isPhone ? panelRef : primaryRef}>
         <Transition.Child as={Fragment} {...BACKDROP_TRANSITION}>
           <div className="fixed inset-0 bg-black/25 dark:bg-black/50" />
         </Transition.Child>
@@ -137,7 +138,9 @@ export default function PictureDialog<T extends string>({
           <div className="flex min-h-full items-center justify-center p-4">
             <Transition.Child as={Fragment} {...DIALOG_TRANSITION}>
               <Dialog.Panel
-                className="relative w-full max-w-[520px] rounded-2xl bg-white px-9 pb-3 pt-8 shadow-2xl phone:px-gutter phone:pt-12 low:phone:flex low:phone:max-w-[640px] low:phone:items-center low:phone:gap-6 low:phone:py-4 dark:bg-gray-800"
+                ref={panelRef}
+                tabIndex={-1}
+                className="relative w-full max-w-[520px] rounded-2xl bg-white px-9 pb-3 pt-8 shadow-2xl focus:outline-none phone:px-gutter phone:pt-12 low:phone:flex low:phone:max-w-[640px] low:phone:items-center low:phone:gap-6 low:phone:py-4 dark:bg-gray-800"
                 onKeyDown={onKeyDown}
               >
                 <Dialog.Title className="sr-only">{title}</Dialog.Title>
@@ -209,7 +212,6 @@ export default function PictureDialog<T extends string>({
                   <div className="mt-5 flex flex-wrap items-center justify-center gap-2.5 low:phone:mt-3">
                     {isPhone && (
                       <button
-                        ref={primaryRef}
                         type="button"
                         className={`${PHONE_PRIMARY_BUTTON} ${waiting}`}
                         aria-disabled={isWaitingForPicture}
