@@ -119,6 +119,25 @@ test('the error book has a word in each row, and leads to its practice on the ph
   await typePhoneWord(page, 'explosive')
 })
 
+test('what takes a deletion back leaves the main button free', async ({ page }) => {
+  await emulatePhone(page)
+  await setBefore(page, { hasStartedOnPhone: true })
+  await openWithRecords(page, [
+    { word: 'explosive', daysAgo: 1, wrongCount: 2 },
+    { word: 'numerous', daysAgo: 1, wrongCount: 1 },
+  ])
+  await page.goto('/error-book')
+  await page.getByRole('button', { name: /^删除.*explosive/ }).tap()
+  const undo = page.getByRole('status').filter({ hasText: '撤销' }).locator('> div')
+  await expect(undo).toBeVisible()
+  const start = page.getByRole('button', { name: '开始练习' })
+  const readGap = async () => {
+    const [bar, button] = [await undo.boundingBox(), await start.boundingBox()]
+    return bar && button ? button.y - bar.y - bar.height : NaN
+  }
+  await expect.poll(readGap).toBeGreaterThanOrEqual(20)
+})
+
 const heightOf = async (button: Locator) => (await button.boundingBox())?.height
 
 test('a dictionary is a sheet with its chapters, which a finger closes', async ({ page }) => {
