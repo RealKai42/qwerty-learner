@@ -195,7 +195,7 @@ export default function PhoneDonation(props: PhoneDonationProps) {
                 <RadioGroup.Item
                   key={option}
                   value={`${option}`}
-                  className="flex h-12 items-center justify-center rounded-xl bg-gray-100 text-[17px] font-semibold whitespace-nowrap text-gray-700 transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-primary data-[state=checked]:bg-[#FFC94D] data-[state=checked]:text-[#3a2a00] dark:bg-gray-800 dark:text-gray-200 [@media(max-height:600px)]:h-11"
+                  className="flex h-12 items-center justify-center rounded-xl bg-gray-100 text-[17px] font-semibold whitespace-nowrap text-gray-700 transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-primary data-[state=checked]:bg-[#FFC94D] data-[state=checked]:text-[#3a2a00] dark:data-[state=unchecked]:bg-gray-800 dark:data-[state=unchecked]:text-gray-200 [@media(max-height:600px)]:h-11"
                 >
                   {option === 'custom' ? t('donate.custom') : <Yuan amount={option} />}
                 </RadioGroup.Item>

@@ -87,6 +87,20 @@ async function finishChapter(page: Page, history: Record<string, unknown> = {}) 
   await expect(phoneResults(page)).toBeVisible()
 }
 
+for (const scheme of ['light', 'dark'] as const) {
+  test(`the chosen amount stands out, with the ${scheme} theme`, async ({ page }) => {
+    await page.emulateMedia({ colorScheme: scheme })
+    await openOnPhone(page)
+    const colorOf = (state: string) =>
+      dialogOf(page)
+        .locator(`[role=radio][data-state=${state}]`)
+        .first()
+        .evaluate((element) => getComputedStyle(element).backgroundColor)
+    await expect.poll(() => colorOf('checked')).toBe('rgb(255, 201, 77)')
+    expect(await colorOf('unchecked')).not.toBe('rgb(255, 201, 77)')
+  })
+}
+
 for (const { width, height } of [
   { width: 320, height: 568 },
   { width: 360, height: 640 },
