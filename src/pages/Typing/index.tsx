@@ -71,7 +71,8 @@ const App: React.FC = () => {
   const [missedPractice, setMissedPractice] = useAtom(missedPracticeAtom)
   const chapterLogUploader = useMixPanelChapterLogUploader(state)
   const saveChapterRecord = useSaveChapterRecord()
-  const getSavedProgress = useChapterProgress(words, chapterWords, state)
+  const isFollowingRef = useRef(false)
+  const getSavedProgress = useChapterProgress(words, chapterWords, state, isFollowingRef)
 
   // The word that a chapter goes on with, when the user has come back to it from another one.
   const [resumedIndex, setResumedIndex] = useState<number>()
@@ -172,6 +173,7 @@ const App: React.FC = () => {
     const saved = getSavedProgress()
     // With other words than here, this tab is about to hear of them, and sets up the chapter then.
     if (!saved || saved.isChanged) return
+    isFollowingRef.current = true
     dispatch({
       type: TypingStateActionType.SETUP_CHAPTER,
       payload: { words: saved.words, shouldShuffle: false, initialIndex: saved.index, stats: saved.stats },

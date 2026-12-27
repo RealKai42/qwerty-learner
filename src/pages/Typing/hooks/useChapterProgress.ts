@@ -9,6 +9,7 @@ import { isCustomDictId } from '@/utils/db/custom-dict-db'
 import { changeReviewRecord } from '@/utils/db/review-record'
 import { getCurrentName } from '@/utils/renamedWords'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
+import type { MutableRefObject } from 'react'
 import { useCallback, useEffect, useRef } from 'react'
 
 /** The words in the saved order, or null when the order does not fit them. */
@@ -72,7 +73,13 @@ function toChangedChapter(progress: ChapterProgress, chapterWords: WordWithIndex
  * The order of the words is saved too, because a shuffled chapter would come back in another order,
  * and a chapter without the known words would come back without the ones marked since.
  */
-export function useChapterProgress(words: WordWithIndex[], chapterWords: WordWithIndex[], state: TypingState) {
+export function useChapterProgress(
+  words: WordWithIndex[],
+  chapterWords: WordWithIndex[],
+  state: TypingState,
+  /** Set when the chapter is about to be set up as another tab has just saved it. */
+  isFollowingRef: MutableRefObject<boolean>,
+) {
   const dictId = useAtomValue(currentDictIdAtom)
   const chapter = useAtomValue(currentChapterAtom)
   const { isReviewMode, reviewRecord } = useAtomValue(reviewModeInfoAtom)
@@ -86,6 +93,11 @@ export function useChapterProgress(words: WordWithIndex[], chapterWords: WordWit
   const { isFinished, isPhone } = state
 
   useEffect(() => {
+    // The other tab has saved this place itself. By now it can have a later one, or have finished the chapter.
+    if (isFollowingRef.current) {
+      isFollowingRef.current = false
+      return
+    }
     // Right after a switch, the state still holds the words of the previous chapter.
     // The chapter itself is done, and a refresh must not come back to a chapter of the missed words only.
     if (isReviewMode || isMissedPractice || !chapterWords.includes(practiceWords[0])) return

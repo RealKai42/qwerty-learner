@@ -248,6 +248,37 @@ test('a place that another tab saved is not lost', async ({ page, context }) => 
   expect(places.cet6.chapter).toBe(4)
 })
 
+test('a tab that only follows another one does not save its place', async ({ page, context }) => {
+  const other = await context.newPage()
+  await other.route('**/dict.youdao.com/**', (route) => route.abort())
+  // It would come a moment later, when the first tab can already have finished the chapter.
+  await other.addInitScript(() => {
+    const saved: string[] = []
+    Object.assign(window, { __saved: saved })
+    const setItem = Storage.prototype.setItem
+    Storage.prototype.setItem = function (this: Storage, key: string, value: string) {
+      if (key === 'chapterProgress' && value !== 'null') saved.push(value)
+      setItem.call(this, key, value)
+    }
+  })
+  const countSaved = () => other.evaluate(() => (window as Window & { __saved?: string[] }).__saved?.length)
+  await other.goto('/')
+  await expect.poll(() => readWord(other)).not.toBe('')
+
+  await page.bringToFront()
+  await page.goto('/')
+  const word = await typeWords(page, 3)
+  await expect.poll(() => readWord(other)).toBe(word)
+  await other.waitForTimeout(300)
+  expect(await countSaved()).toBe(0)
+
+  // Once the user types there, it does.
+  await page.close()
+  await typeWords(other, 1)
+  await expect.poll(countSaved).toBeGreaterThan(0)
+  expect((await readStorage(other, 'chapterProgress')).index).toBe(4)
+})
+
 test('a removed dictionary does not change the place in the one before the last word list', async ({ page }) => {
   await setStorage(page, {
     currentDict: 'removed-dictionary',
