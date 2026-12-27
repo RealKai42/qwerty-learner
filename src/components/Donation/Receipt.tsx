@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next'
 
 function Rows({ rows }: { rows: [string, string][] }) {
   return (
-    <dl className="space-y-0.5 text-sm big:space-y-1">
+    <dl className="flex flex-col gap-0.5 text-sm big:gap-1">
       {rows.map(([name, value], index) => (
         // A small phone has room for one line above the total.
         <div

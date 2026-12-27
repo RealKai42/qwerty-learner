@@ -9,7 +9,7 @@ import { useTranslation } from 'react-i18next'
 import IconX from '~icons/tabler/x'
 
 const CELL =
-  'h-8 min-w-0 rounded-md border border-transparent bg-transparent px-2 text-sm text-gray-900 hover:border-gray-200 focus:border-indigo-400 focus:bg-white focus:outline-hidden focus:ring-1 focus:ring-indigo-400 dark:text-gray-100 dark:hover:border-gray-700 dark:focus:bg-gray-900'
+  'h-8 min-w-0 rounded-md border border-transparent bg-transparent px-2 py-0 text-sm text-gray-900 hover:border-gray-200 focus:border-indigo-400 focus:bg-white focus:outline-hidden focus:ring-1 focus:ring-indigo-400 dark:text-gray-100 dark:hover:border-gray-700 dark:focus:bg-gray-900'
 /** A closing page does not wait for a write, so a meaning is saved while it is typed. */
 const SAVE_DELAY = 500
 

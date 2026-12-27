@@ -313,7 +313,7 @@ type RowProps = {
 }
 
 const CELL =
-  'h-8 min-w-0 rounded-md border border-transparent bg-transparent px-2 text-sm text-gray-900 hover:border-gray-200 focus:border-indigo-400 focus:bg-white focus:outline-hidden focus:ring-1 focus:ring-indigo-400 disabled:text-gray-400 disabled:line-through disabled:hover:border-transparent dark:text-gray-100 dark:hover:border-gray-700 dark:focus:bg-gray-900 dark:disabled:text-gray-500'
+  'h-8 min-w-0 rounded-md border border-transparent bg-transparent px-2 py-0 text-sm text-gray-900 hover:border-gray-200 focus:border-indigo-400 focus:bg-white focus:outline-hidden focus:ring-1 focus:ring-indigo-400 disabled:text-gray-400 disabled:line-through disabled:hover:border-transparent dark:text-gray-100 dark:hover:border-gray-700 dark:focus:bg-gray-900 dark:disabled:text-gray-500'
 
 const DOUBTFUL = 'border-amber-400! dark:border-amber-500/70!'
 
