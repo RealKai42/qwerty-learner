@@ -47,7 +47,7 @@ let leftFrom: { rowId: string; top: number } | undefined
 export default function ArticleList() {
   const { t } = useTranslation()
   const navigate = useNavigate()
-  useDocumentTitle(t('sentence.switch.articles'))
+  useDocumentTitle(t('article.tabTitle'))
   const { hasFailed, retry } = useArticleSaving()
   const data = useArticleListData()
 

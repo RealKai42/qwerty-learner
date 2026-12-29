@@ -332,10 +332,10 @@ test('the link to pay from a computer opens the codes in English too', async ({ 
 })
 
 test.describe('in English', () => {
-  test.use({ locale: 'en-US' })
+  test.beforeEach(({ page }) => page.addInitScript(() => localStorage.setItem('interfaceLanguage', 'en')))
   const start = (page: Page) => page.getByRole('main').getByRole('link', { name: 'Start practicing' }).first()
 
-  test('a browser in English gets the introduction in English, and the invitation too', async ({ page }) => {
+  test('the introduction is in English, and the invitation too', async ({ page }) => {
     await page.goto('/')
     await page.getByRole('button', { name: 'About Qwerty Learner' }).click()
     await expect(page).toHaveURL(/\/about\/$/)
@@ -364,23 +364,14 @@ test.describe('in English', () => {
     await first.click()
     await expect(page.getByRole('dialog').getByRole('heading', { name })).toBeVisible()
   })
+})
 
-  test('people who used the site when it was only in Chinese keep it', async ({ page }) => {
-    await page.addInitScript(() => localStorage.setItem('phoneticConfig', JSON.stringify({ isOpen: true, type: 'us' })))
-    await page.goto('/about/')
-    await expect(heading(page)).toBeVisible()
-  })
-
-  test('a phone starts with it, and goes on to the practice', async ({ browser }) => {
-    const page = await (await browser.newContext({ ...PHONE_OPTIONS, locale: 'en-US' })).newPage()
-    await emulatePhone(page)
-    await page.goto('/')
-    await expect(englishHeading(page)).toBeVisible()
-    await expect(page).toHaveURL(/\/about\/$/)
-    await start(page).click()
-    await expect.poll(() => readPhoneWord(page)).toBe('cancel')
-    await expect(page.locator('html')).toHaveAttribute('lang', 'en')
-  })
+test('a phone without Chinese starts in Chinese', async ({ browser }) => {
+  const page = await (await browser.newContext({ ...PHONE_OPTIONS, locale: 'en-US' })).newPage()
+  await emulatePhone(page)
+  await page.goto('/')
+  await expect(heading(page)).toBeVisible()
+  await expect(page).toHaveURL(/4173\/$/)
 })
 
 test('the introduction and the practice share the language', async ({ page }) => {
@@ -500,7 +491,7 @@ test.describe('on a phone', () => {
   test('the button to pay is in view at once, with the amount that was chosen', async ({ page }) => {
     // An iPhone SE while Safari shows its bars.
     await page.setViewportSize({ width: 375, height: 553 })
-    await page.goto('/')
+    await page.goto('/about/')
     const dialog = page.getByRole('dialog')
     for (const amount of ['6 元', '50 元', '随意']) {
       await amounts(page)
@@ -534,16 +525,24 @@ test.describe('on a phone', () => {
     })
   }
 
-  test('the first visit starts with the introduction, before the app has loaded', async ({ page }) => {
-    // The app itself would go by /mobile.
+  test('the first visit says what this is, at its own address', async ({ page }) => {
+    // A search engine comes as a phone too. If this address led elsewhere, it would drop the page that it has for it.
     const addresses: string[] = []
     page.on('framenavigated', (frame) => addresses.push(new URL(frame.url()).pathname))
     await page.goto('/')
     await expect(heading(page)).toBeVisible()
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://qwerty.kaiyi.cool/')
+    await expect(page.getByRole('link', { name: '词库' })).toHaveAttribute('href', '/gallery')
+    expect(new Set(addresses)).toEqual(new Set(['/']))
+
+    await page.getByRole('link', { name: '看看介绍' }).tap()
     await expect(page).toHaveURL(/\/about\/$/)
-    expect(addresses).toEqual(['/', '/about/'])
-    // Back leads out of the site, and not to the same page again.
-    expect(await page.evaluate(() => history.length)).toBe(2)
+    await expect(page.getByText('需要注册吗？')).toBeVisible()
+    await page.goBack()
+    await page.getByRole('button', { name: '开始练习' }).tap()
+    await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+    await page.goto('/')
+    await expect.poll(() => readPhoneWord(page)).toBe('cancel')
   })
 
   test('the invitation in a tab of its own leads to the introduction', async ({ page }) => {
@@ -636,7 +635,7 @@ test.describe('on a phone', () => {
         throw new DOMException('Full', 'QuotaExceededError')
       }
     })
-    await page.goto('/')
+    await page.goto('/about/')
     await expect(heading(page)).toBeVisible()
     await page.getByRole('main').getByRole('link', { name: '开始练习' }).first().click()
     await expect.poll(() => readPhoneWord(page)).toBe('cancel')

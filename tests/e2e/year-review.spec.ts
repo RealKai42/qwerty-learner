@@ -399,7 +399,7 @@ test('when the pictures cannot be painted, it says so and lets the user out', as
 })
 
 test.describe('in English', () => {
-  test.use({ locale: 'en-US' })
+  test.beforeEach(({ page }) => page.addInitScript(() => localStorage.setItem('interfaceLanguage', 'en')))
   test('the review has its words', async ({ page }) => {
     await recordTexts(page)
     await openYear(page)

@@ -18,9 +18,7 @@
         try {
           var saved = localStorage.getItem('interfaceLanguage')
           if (!language && (saved === 'zh' || saved === 'en')) language = saved
-          if (!language && localStorage.getItem('phoneticConfig')) language = 'zh'
         } catch (error) {}
-        if (!language) language = /(^|,)zh/i.test(navigator.languages || navigator.language) ? 'zh' : 'en'
         document.documentElement.lang = language === 'en' ? 'en' : 'zh-Hans'
       })()
     </script>

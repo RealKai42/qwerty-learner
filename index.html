@@ -38,23 +38,7 @@
       })(window.location)
     </script>
 
-    <!-- Before the script that needs the width of the window: a phone has 980 pixels until it knows this. -->
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <script>
-      // The first visit on a phone starts with the introduction. The app would lead there too (PhoneRoutes and useIsPhone have the
-      // same conditions), but only after a phone has loaded all of it.
-      ;(function (l) {
-        if (!/^\/(qwerty-learner\/)?$/.test(l.pathname) || /[?&](support|start)\b/.test(l.search)) return
-        if (!window.matchMedia('(pointer: coarse)').matches) return
-        var isLarge = Math.min(screen.width, screen.height) > 600
-        if (innerWidth > 600 && (isLarge || innerWidth >= 980)) return
-        try {
-          if (localStorage.getItem('hasStartedOnPhone') !== 'true') l.replace('about/')
-        } catch (error) {
-          // The browser blocks the storage. The app decides.
-        }
-      })(window.location)
-    </script>
 
     <title>Qwerty Learner 官网 — 为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件</title>
     <meta
@@ -157,13 +141,7 @@
         ],
         "screenshot": "https://qwerty.kaiyi.cool/og-image.png",
         "softwareVersion": "latest",
-        "dateModified": "2026-12-27",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "ratingCount": "2156",
-          "reviewCount": "486"
-        },
+        "dateModified": "2026-12-29",
         "creator": {
           "@type": "Person",
           "name": "Kaiyi",
@@ -207,8 +185,9 @@
   </head>
   <body>
     <noscript>
-      <div>You need to enable JavaScript to run QWERTY Learner.</div>
-      <div>你需要启用 JavaScript 来运行 QWERTY Learner。</div>
+      <h1>Qwerty Learner：为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件</h1>
+      <p>练习要用到 JavaScript，请在浏览器里打开它，再刷新。You need to enable JavaScript to run Qwerty Learner.</p>
+      <p><a href="about/">介绍</a> <a href="gallery">词库</a> <a href="articles">文章</a></p>
     </noscript>
     <div id="root"></div>
     <script type="module" src="/src/index.tsx"></script>

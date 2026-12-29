@@ -1,0 +1,45 @@
+import { expect, test } from './setup'
+
+/** What the server sends, before any script runs. */
+const HEADS = [
+  { path: '/', title: /^Qwerty Learner 官网/, canonical: 'https://qwerty.kaiyi.cool/' },
+  { path: '/gallery', title: /^词库：.*· Qwerty Learner$/, canonical: 'https://qwerty.kaiyi.cool/gallery' },
+  { path: '/articles', title: /^英语文章打字练习.*· Qwerty Learner$/, canonical: 'https://qwerty.kaiyi.cool/articles' },
+]
+
+test.describe('without scripts', () => {
+  test.use({ javaScriptEnabled: false })
+
+  for (const { path, title, canonical } of HEADS) {
+    test(`${path} has its own title and address`, async ({ page }) => {
+      await page.goto(path)
+      await expect(page).toHaveTitle(title)
+      await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', canonical)
+      await expect(page.locator('meta[property="og:url"]')).toHaveAttribute('content', canonical)
+      await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+    })
+  }
+})
+
+test('the title in the app is the title in the file', async ({ page }) => {
+  for (const { path, title } of HEADS.slice(1, 3)) {
+    await page.goto(path)
+    await expect(page.getByRole('button').first()).toBeVisible()
+    await expect(page).toHaveTitle(title)
+  }
+})
+
+test('the sitemap has pages that exist', async ({ request }) => {
+  expect(await (await request.get('/robots.txt')).text()).toContain('Sitemap: https://qwerty.kaiyi.cool/sitemap.xml')
+  const sitemap = await (await request.get('/sitemap.xml')).text()
+  const addresses = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, address]) => address)
+  expect(addresses).toHaveLength(4)
+  for (const address of addresses) {
+    const html = await (await request.get(new URL(address).pathname)).text()
+    expect(html).toContain(`<link rel="canonical" href="${address}"`)
+  }
+})
+
+test('no page has a rating in its data', async ({ request }) => {
+  for (const { path } of HEADS) expect(await (await request.get(path)).text()).not.toContain('aggregateRating')
+})

@@ -6,6 +6,20 @@
       "master": true
     }
   },
+  "rewrites": [
+    {
+      "source": "/gallery",
+      "destination": "/gallery.html"
+    },
+    {
+      "source": "/articles",
+      "destination": "/articles.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
   "headers": [
     {
       "source": "/(examples|notes|meanings)/(.*)",

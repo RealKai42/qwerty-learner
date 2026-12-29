@@ -1,0 +1,76 @@
+// What search engines need besides the app: the list pages with a title and an address of their own, and the
+// sitemap.
+const fs = require('fs')
+const path = require('path')
+const { readJson } = require('./dictionaries')
+
+const SITE = 'https://qwerty.kaiyi.cool/'
+
+const texts = readJson('src/locales/zh/translation.json')
+
+/**
+ * Pages of the app that get their own HTML file, which is index.html with another head. The file is beside index.html and not in
+ * a folder, so that the address has no slash at the end and the relative paths in it stay right. vercel.json leads to the files.
+ * The titles are those that the pages have in the app, see `useDocumentTitle`.
+ */
+const APP_PAGES = {
+  gallery: {
+    title: `${texts.gallery.tabTitle} · Qwerty Learner`,
+    description:
+      '600 多本词典，免费：四级、六级、考研、专四专八、雅思、托福、GRE，中小学课本，程序员和各行业词汇。选一本就能打字练习，带音标、发音和例句，也可以导入自己的词库。',
+  },
+  articles: {
+    title: `${texts.article.tabTitle} · Qwerty Learner`,
+    description: '300 多篇中英对照的英语文章，可以按题材和难度挑选，照着打字练习，也可以粘贴自己的文章。免费，不用注册。',
+  },
+}
+
+const escapeAttribute = (text) => text.replace(/&/g, '&amp;').replace(/"/g, '&quot;')
+
+const createAppPage = (indexHtml, name) => {
+  const { title, description } = APP_PAGES[name]
+  const replace = (html, pattern, value) => {
+    if (!pattern.test(html)) throw new Error(`index.html has nothing like ${pattern}`)
+    return html.replace(pattern, (_match, before, after) => before + escapeAttribute(value) + after)
+  }
+  const url = SITE + name
+  return [
+    [/(<title>)[^<]*(<\/title>)/, title],
+    [/(<meta\s+name="description"\s+content=")[^"]*(")/, description],
+    [/(<link rel="canonical" href=")[^"]*(")/, url],
+    ...['og', 'twitter'].flatMap((prefix) => [
+      [new RegExp(`(<meta\\s+property="${prefix}:url"\\s+content=")[^"]*(")`), url],
+      [new RegExp(`(<meta\\s+property="${prefix}:title"\\s+content=")[^"]*(")`), title],
+      [new RegExp(`(<meta\\s+property="${prefix}:description"\\s+content=")[^"]*(")`), description],
+    ]),
+  ].reduce((html, [pattern, value]) => replace(html, pattern, value), indexHtml)
+}
+
+const createSitemap = () => {
+  const addresses = ['', 'about/', ...Object.keys(APP_PAGES)]
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${addresses.map((address) => `  <url><loc>${SITE}${address}</loc></url>`).join('\n')}
+</urlset>
+`
+}
+
+const searchPagesPlugin = () => {
+  let outDir
+  return {
+    name: 'search-pages',
+    configResolved: (config) => {
+      outDir = path.resolve(config.root, config.build.outDir)
+    },
+    writeBundle: () => {
+      const write = (file, text) => {
+        fs.writeFileSync(path.join(outDir, file), text)
+      }
+      const indexHtml = fs.readFileSync(path.join(outDir, 'index.html'), 'utf-8')
+      Object.keys(APP_PAGES).forEach((name) => write(`${name}.html`, createAppPage(indexHtml, name)))
+      write('sitemap.xml', createSitemap())
+    },
+  }
+}
+
+module.exports = { APP_PAGES, createAppPage, createSitemap, searchPagesPlugin }
