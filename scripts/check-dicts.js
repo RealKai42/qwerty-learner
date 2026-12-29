@@ -23,6 +23,7 @@ const {
   listKazakhDictionaries,
   listPhraseDictionaries,
   meaningKey,
+  pickNote,
 } = require('./examples')
 
 const root = path.join(__dirname, '..')
@@ -433,6 +434,65 @@ Object.entries(readJson(NOTES)).forEach(([key, note]) => {
   if (!note || typeof note !== 'object') errors.push(`${position} is not an object`)
   else checkNoteFields(position, note, true)
 })
+
+/** Only a person or a place, with nothing else: "n. 约翰（男子名）", "n. 鲍勃（人名，Robert的昵称）", "n. 上海（中国东部港市）". */
+const PROPER_NAME =
+  /^(?:n\.)?\s*[\u4e00-\u9fff·]{1,12}\s*[（(][^（）()]*(?:人名|男子?名|女子?名|姓氏?|名字|昵称|地名|国名|州名|城市|港市|首都)[）)]$/
+// "n. 港口（城市）" is still the common word.
+const isProperName = (text) => PROPER_NAME.test(text.trim()) && !text.includes('港口')
+const isAbbreviation = (name, text) => /^[A-Z]{2,}$/.test(name) && /abbr|缩写|也作/.test(text)
+
+// The note of a word in capitals can come from the word without them, which has another meaning: John is not "the john".
+const notesLibrary = readJson(NOTES)
+const otherMeaningsLibrary = readJson(OTHER_MEANINGS)
+const phrasesLibrary = readJson(PHRASES)
+entries
+  .filter(({ id, language }) => language === 'en' || id === 'coder')
+  .forEach(({ id, url }) =>
+    readWords(url).forEach((word) => {
+      const name = word.name.trim()
+      const text = [].concat(word.trans).join('；')
+      const isAbbr = isAbbreviation(name, text)
+      if (/\s/.test(name) || !(isAbbr || isProperName(text))) return
+      const spelling = isAbbr ? name : name[0].toUpperCase() + name.slice(1)
+      const collocations = pickNote(notesLibrary, otherMeaningsLibrary, word, phrasesLibrary)?.c
+      // "a PhD student" is fine for PHD, "I am sorry" is not for AM.
+      const isSame = (part) => part === spelling || (isAbbr && part.toUpperCase() === name && /[A-Z].*[A-Z]/.test(part))
+      if (!collocations || collocations.some(([en]) => en.split(/[^A-Za-z]+/).some(isSame))) return
+      errors.push(
+        `the note of ${name} in ${id} is for another word: ${text} has "${collocations[0].join(' ')}". ` +
+          `Add ${spelling} to ${NOTES}, or this meaning to ${OTHER_MEANINGS}`,
+      )
+    }),
+  )
+
+/** Whether a translation only repeats the definition, or a part of it, instead of translating the sentence. */
+const repeatsMeaning = (zh, definitions) => {
+  const translation = zh.replace(/[^\u4e00-\u9fff]/g, '')
+  return definitions.some((definition) => meaningKey(definition).includes(translation))
+}
+
+/** The definitions of the words of these dictionaries. */
+const definitionsOf = (dictionaries, keyOf) => {
+  const definitions = new Map()
+  dictionaries.forEach(({ url }) =>
+    readWords(url).forEach((word) => definitions.set(keyOf(word), [...(definitions.get(keyOf(word)) ?? []), word.trans])),
+  )
+  return definitions
+}
+
+const checkTranslations = (relativePath, definitions) => {
+  Object.entries(readJson(relativePath)).forEach(([key, entry]) => {
+    ;[entry, ...(entry.other ?? [])]
+      .filter(({ zh }) => /[\u4e00-\u9fff]/.test(zh ?? '') && repeatsMeaning(zh, definitions.get(key) ?? []))
+      .forEach(({ zh }) => errors.push(`the example of ${key} in ${relativePath} translates only the word, not the sentence: ${zh}`))
+  })
+}
+const trimmedName = ({ name }) => name.trim()
+checkTranslations(JA_LIBRARY, definitionsOf(listJapaneseDictionaries(), jaWordKey))
+checkTranslations(DE_LIBRARY, definitionsOf(listGermanDictionaries(), trimmedName))
+checkTranslations(ID_LIBRARY, definitionsOf(listIndonesianDictionaries(), trimmedName))
+checkTranslations(KK_LIBRARY, definitionsOf(listKazakhDictionaries(), trimmedName))
 
 const checkSimpleLibrary = (relativePath, validKeys, label) => {
   if (!fs.existsSync(path.join(root, relativePath))) return
