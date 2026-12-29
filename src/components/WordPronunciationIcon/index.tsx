@@ -53,7 +53,8 @@ const Icon = React.forwardRef<
     const { t } = useTranslation()
     const { play, playAgain, stop, isPlaying, hasFailed, reload, isReady } = usePronunciationSound(
       canLoad ? getPronunciationText(word, lang) : '',
-      undefined,
+      // Beside other words, nothing would stop it.
+      canUsePreloaded ? undefined : false,
       word.notation,
       canUsePreloaded,
     )
