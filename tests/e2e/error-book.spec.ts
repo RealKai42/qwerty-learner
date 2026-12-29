@@ -199,6 +199,55 @@ test('an answer on a card counts like the typing on that day', async ({ page }) 
   await expect.poll(names).toEqual(['cancel', 'numerous', 'explosive', 'govern'])
 })
 
+test('the list does not wait for the words that go last, and does not move under the pointer', async ({ page }) => {
+  // Keeps the database busy with the practice records, as many of them do, until the test lets go.
+  await page.addInitScript(() => {
+    const getAll = IDBObjectStore.prototype.getAll
+    IDBObjectStore.prototype.getAll = function (this: IDBObjectStore, ...args) {
+      if (this.name !== 'wordRecords' || !sessionStorage.getItem('isSlow')) return getAll.apply(this, args)
+      const request = {} as IDBRequest
+      const next = () => {
+        const isSlow = sessionStorage.getItem('isSlow')
+        const step = isSlow ? this.count() : getAll.apply(this, args)
+        step.onsuccess = (event) => (isSlow ? next() : request.onsuccess?.call(request, event))
+      }
+      next()
+      return request
+    }
+  })
+  const day = (daysAgo: number) => Math.floor(Date.now() / 1000) - daysAgo * 86_400
+  const cancel = { word: 'cancel', dict: 'cet4' }
+  await openErrorBook(page, [
+    { ...cancel, wrongCount: 9, timeStamp: day(10) },
+    { word: 'explosive', dict: 'cet4', wrongCount: 5, timeStamp: day(10) },
+    { ...cancel, wrongCount: 0, timeStamp: day(9) },
+    { ...cancel, wrongCount: 0, timeStamp: day(5) },
+  ])
+  const names = () => page.getByRole('button', { name: /的详细记录$/ }).allTextContents()
+  const setSlow = (isSlow: boolean) =>
+    page.evaluate((isSlow) => (isSlow ? sessionStorage.setItem('isSlow', 'true') : sessionStorage.removeItem('isSlow')), isSlow)
+  await expect.poll(names).toEqual(['explosive', 'cancel'])
+
+  // Nobody is at the list.
+  await page.mouse.move(0, 0)
+  await setSlow(true)
+  await page.reload()
+  await expect.poll(names).toEqual(['cancel', 'explosive'])
+  await setSlow(false)
+  await expect.poll(names).toEqual(['explosive', 'cancel'])
+
+  // The pointer is at the first row, and it may click there at any time.
+  await setSlow(true)
+  await page.reload()
+  await expect.poll(names).toEqual(['cancel', 'explosive'])
+  await page.getByRole('listitem').first().hover()
+  await setSlow(false)
+  await page.waitForTimeout(1000)
+  expect(await names()).toEqual(['cancel', 'explosive'])
+  await page.mouse.move(0, 0)
+  await expect.poll(names).toEqual(['explosive', 'cancel'])
+})
+
 test('splits many mistakes into chapters, and continues after a refresh', async ({ page }) => {
   const words = Array.from(new Set(wordsOf('CET4_T.json'))).slice(40, 65)
   await openErrorBook(
