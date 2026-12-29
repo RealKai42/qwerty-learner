@@ -2,6 +2,7 @@ import DropdownExport from './DropdownExport'
 import ErrorRow from './ErrorRow'
 import Pagination, { ITEM_PER_PAGE } from './Pagination'
 import RowDetail from './RowDetail'
+import { useRememberedWords } from './hooks/useRememberedWords'
 import { loadPracticeWords } from './loadPracticeWords'
 import { currentRowDetailAtom } from './store'
 import type { groupedWordRecords } from './type'
@@ -24,7 +25,6 @@ import type { LanguageType } from '@/typings'
 import { db, subscribeToLateMistakes, useDeleteMistakes } from '@/utils/db'
 import type { IWordRecord, WordRecord } from '@/utils/db/record'
 import { getCurrentName } from '@/utils/renamedWords'
-import { readRememberedWords } from '@/utils/review'
 import { getScheduleKey } from '@/utils/review/schedule'
 import { useAtom, useAtomValue } from 'jotai'
 import { Fragment, useCallback, useEffect, useMemo, useState } from 'react'
@@ -53,6 +53,12 @@ export default function ErrorBook() {
     [groupedRecords, language],
   )
 
+  const { words: rememberedWords, load: loadRemembered, apply: applyRemembered, listRef, listProps } = useRememberedWords()
+  const isRemembered = useCallback(
+    (group: groupedWordRecords) => rememberedWords.has(getScheduleKey(getLanguage(group), group.word)),
+    [rememberedWords],
+  )
+
   const [currentPage, setCurrentPage] = usePageMemory('error-book/page', 1)
   const totalPages = Math.ceil(languageRecords.length / ITEM_PER_PAGE)
   const [sortType, setSortType] = usePageMemory<ISortType>('error-book/sort', 'desc')
@@ -75,9 +81,10 @@ export default function ErrorBook() {
   const setPage = useCallback(
     (page: number) => {
       if (page < 1 || page > totalPages) return
+      applyRemembered()
       setCurrentPage(page)
     },
-    [setCurrentPage, totalPages],
+    [applyRemembered, setCurrentPage, totalPages],
   )
 
   const setSort = useCallback(
@@ -90,8 +97,10 @@ export default function ErrorBook() {
 
   const sortedRecords = useMemo(() => {
     const direction = { asc: 1, desc: -1, none: 0 }[sortType]
-    return [...languageRecords].sort((a, b) => Number(a.isRemembered) - Number(b.isRemembered) || direction * (a.wrongCount - b.wrongCount))
-  }, [languageRecords, sortType])
+    return [...languageRecords].sort(
+      (a, b) => Number(isRemembered(a)) - Number(isRemembered(b)) || direction * (a.wrongCount - b.wrongCount),
+    )
+  }, [isRemembered, languageRecords, sortType])
 
   const renderRecords = useMemo(() => {
     const start = (currentPage - 1) * ITEM_PER_PAGE
@@ -113,37 +122,45 @@ export default function ErrorBook() {
 
   const scrollRef = useScrollMemory<HTMLUListElement>('error-book', `${language}-${sortType}-${currentPage}`)
 
+  const setList = useCallback(
+    (element: HTMLUListElement | null) => {
+      listRef.current = element
+      scrollRef(element)
+    },
+    [listRef, scrollRef],
+  )
+
   const loadRecords = useCallback(() => {
-    Promise.all([
-      db.wordRecords.where('wrongCount').above(0).toArray(),
-      // Without it, the list is still there, only in the order of the mistakes.
-      readRememberedWords().catch(() => new Set<string>()),
-    ]).then(([records, rememberedWords]) => {
-      const groupsByKey = new Map<string, groupedWordRecords>()
+    db.wordRecords
+      .where('wrongCount')
+      .above(0)
+      .toArray()
+      .then(async (records) => {
+        const groupsByKey = new Map<string, groupedWordRecords>()
 
-      records.forEach((record) => {
-        const word = getCurrentName(record.dict, record.word)
-        const key = JSON.stringify([word, record.dict])
-        let group = groupsByKey.get(key)
-        if (!group) {
-          group = { word, dict: record.dict, records: [], wrongCount: 0, isRemembered: false }
-          groupsByKey.set(key, group)
-        }
-        group.records.push(record as WordRecord)
+        records.forEach((record) => {
+          const word = getCurrentName(record.dict, record.word)
+          const key = JSON.stringify([word, record.dict])
+          let group = groupsByKey.get(key)
+          if (!group) {
+            group = { word, dict: record.dict, records: [], wrongCount: 0 }
+            groupsByKey.set(key, group)
+          }
+          group.records.push(record as WordRecord)
+        })
+
+        const groups = Array.from(groupsByKey.values())
+        groups.forEach((group) => {
+          group.wrongCount = group.records.reduce((acc, cur) => {
+            acc += cur.wrongCount
+            return acc
+          }, 0)
+        })
+
+        await loadRemembered()
+        setGroupedRecords(groups)
       })
-
-      const groups = Array.from(groupsByKey.values())
-      groups.forEach((group) => {
-        group.wrongCount = group.records.reduce((acc, cur) => {
-          acc += cur.wrongCount
-          return acc
-        }, 0)
-        group.isRemembered = rememberedWords.has(getScheduleKey(getLanguage(group), group.word))
-      })
-
-      setGroupedRecords(groups)
-    })
-  }, [])
+  }, [loadRemembered])
 
   useEffect(() => {
     loadRecords()
@@ -219,6 +236,7 @@ export default function ErrorBook() {
           languages={languages}
           value={language}
           onChange={(item) => {
+            applyRemembered()
             setSelectedLanguage(item)
             setCurrentPage(1)
           }}
@@ -230,13 +248,14 @@ export default function ErrorBook() {
           // The key returns to the top when the page changes.
           <ul
             key={`${language}-${sortType}-${currentPage}`}
-            ref={scrollRef}
+            ref={setList}
+            {...listProps}
             tabIndex={-1}
             className="customized-scrollbar -mx-2.5 mt-5 flex-1 overflow-y-auto scroll-fade pb-6 outline-hidden select-text phone:-mx-column phone:mt-0 phone:overscroll-contain phone:px-column"
           >
             {renderRecords.map((record, index) => (
               <Fragment key={`${record.dict}-${record.word}`}>
-                {record.isRemembered && !renderRecords[index - 1]?.isRemembered && (
+                {isRemembered(record) && (index === 0 || !isRemembered(renderRecords[index - 1])) && (
                   // Not one of the words.
                   <li role="presentation" className="px-2.5 pt-6 pb-2 text-[13px] text-muted-foreground first:pt-2 phone:px-0">
                     {t('errorBook.remembered')}
