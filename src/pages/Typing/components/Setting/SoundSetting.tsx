@@ -40,6 +40,14 @@ export default function SoundSetting() {
         />
         {pronunciationConfig.isOpen && isPhone && <AccentRow />}
         {pronunciationConfig.isOpen && <DictationSoundSwitch />}
+        {pronunciationConfig.isOpen && (
+          <SettingSwitch
+            label={t('pronunciation.afterMistake')}
+            description={pronunciationConfig.isAutoPlayInDictation ? undefined : t('pronunciation.afterMistakeInDictation')}
+            checked={pronunciationConfig.isAutoPlayAfterMistake}
+            onChange={(isAutoPlayAfterMistake) => setPronunciationConfig((old) => ({ ...old, isAutoPlayAfterMistake }))}
+          />
+        )}
         <SettingSlider
           label={t('settings.sound.volume')}
           value={pronunciationConfig.volume * 100}
