@@ -239,6 +239,23 @@ test('turning it off in the middle shows the results at once, and it stays off',
   expect(await readTable(page, 'chapterRecords')).toHaveLength(2)
 })
 
+test('in a narrow window, the switch is in the menu', async ({ page }) => {
+  await prepare(page)
+  await page.setViewportSize({ width: 819, height: 720 })
+  await page.goto('/')
+  const item = page.getByRole('menuitemcheckbox', { name: '自动复习' })
+  await expect(page.getByRole('button', { name: '更多' })).toBeVisible()
+  await expect(switchButton(page)).toBeHidden()
+  await page.getByRole('button', { name: '更多' }).click()
+  await expect(item).toBeChecked()
+  await item.click()
+  await expect(item).not.toBeChecked()
+  await page.setViewportSize({ width: 820, height: 720 })
+  await expect(item).toBeHidden()
+  await page.keyboard.press('Escape')
+  await expect(switchButton(page)).toHaveAttribute('aria-pressed', 'false')
+})
+
 test('turned on in the middle of a chapter, it begins at its end, and nothing starts over', async ({ page }) => {
   await prepare(page, { config: { isOpen: false, isTipDue: false } })
   await seed(page, { due: ['banner'] })

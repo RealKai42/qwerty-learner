@@ -25,7 +25,7 @@ export default function Switcher() {
 
   return (
     // In a narrow window, the name of the dictionary needs the space more.
-    <div className="flex items-center gap-0.5 max-[820px]:gap-0 lg:gap-1.5 max-[820px]:[&_button]:min-w-7 max-[820px]:[&_button]:px-1">
+    <div className="flex items-center gap-0.5 max-md:gap-0 lg:gap-1.5 max-md:[&_button]:min-w-7 max-md:[&_button]:px-1">
       <AutoReviewSwitch />
       <PronunciationSwitcher />
       <LoopWordSwitcher />

@@ -5,10 +5,12 @@ import { Menu, MenuCheckboxItem, MenuContent, MenuItem, MenuSeparator, MenuTrigg
 import { TOOL_BUTTON, TOOL_ICON, TOOL_OFF } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { changeInterfaceLanguage } from '@/i18n'
-import { hintSoundsConfigAtom, isOpenDarkModeAtom, keySoundsConfigAtom } from '@/store'
+import { chapterReviewAtom, hintSoundsConfigAtom, isOpenDarkModeAtom, keySoundsConfigAtom } from '@/store'
+import { canAutoReviewAtom, isAutoReviewAtom } from '@/store/autoReviewAtom'
 import { returnFocusIfTabbed } from '@/utils/hotkeys'
 import { openIntroduction } from '@/utils/introduction'
-import { useAtom } from 'jotai'
+import { recordAutoReviewSwitch } from '@/utils/mixpanel'
+import { useAtom, useAtomValue } from 'jotai'
 import type { ComponentType } from 'react'
 import { useContext, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -17,6 +19,7 @@ import IconBell from '~icons/tabler/bell'
 import IconKnown from '~icons/tabler/circle-check'
 import IconDots from '~icons/tabler/dots'
 import IconHandFinger from '~icons/tabler/hand-finger'
+import IconAutoReview from '~icons/tabler/history'
 import IconInfo from '~icons/tabler/info-circle'
 import IconKeyboard from '~icons/tabler/keyboard'
 import IconMoon from '~icons/tabler/moon'
@@ -34,6 +37,9 @@ export default function MoreMenu() {
   const [keySoundsConfig, setKeySoundsConfig] = useAtom(keySoundsConfigAtom)
   const [hintSoundsConfig, setHintSoundsConfig] = useAtom(hintSoundsConfigAtom)
   const [isOpenDarkMode, setIsOpenDarkMode] = useAtom(isOpenDarkModeAtom)
+  const [isAutoReview, setIsAutoReview] = useAtom(isAutoReviewAtom)
+  const canAutoReview = useAtomValue(canAutoReviewAtom)
+  const isInReview = useAtomValue(chapterReviewAtom) !== null
   const [isHandPositionOpen, setIsHandPositionOpen] = useState(false)
 
   const triggerRef = useRef<HTMLButtonElement>(null)
@@ -56,6 +62,19 @@ export default function MoreMenu() {
           className="w-52"
           onCloseAutoFocus={(e) => returnFocusIfTabbed(e, triggerRef.current)}
         >
+          {canAutoReview && (
+            <ToggleItem
+              // A wider window has a button for it.
+              className="min-[820px]:hidden"
+              label={t('autoReview.title')}
+              icon={IconAutoReview}
+              checked={isAutoReview}
+              onChange={(isOpen) => {
+                recordAutoReviewSwitch(isOpen, 'header', isInReview)
+                setIsAutoReview(isOpen)
+              }}
+            />
+          )}
           <ToggleItem
             label={t('header.keySound')}
             icon={IconKeyboard}
@@ -98,11 +117,13 @@ type ToggleItemProps = {
   icon: ComponentType<{ className?: string }>
   checked: boolean
   onChange: (checked: boolean) => void
+  className?: string
 }
 
-function ToggleItem({ label, icon: Icon, checked, onChange }: ToggleItemProps) {
+function ToggleItem({ label, icon: Icon, checked, onChange, className }: ToggleItemProps) {
   return (
     <MenuCheckboxItem
+      className={className}
       checked={checked}
       onCheckedChange={onChange}
       // Keep the menu open, so that the change is visible and easy to take back.

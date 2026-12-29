@@ -19,7 +19,8 @@ export default function AutoReviewSwitch() {
     <Tooltip content={t(isAutoReview ? 'autoReview.tooltipOn' : 'autoReview.tooltipOff')} placement="bottom">
       <button
         type="button"
-        className={`${TOOL_BUTTON} ${isAutoReview ? TOOL_ON : TOOL_OFF}`}
+        // In a narrow window it is in the menu.
+        className={`${TOOL_BUTTON} ${isAutoReview ? TOOL_ON : TOOL_OFF} max-[820px]:hidden`}
         onClick={(e) => {
           recordAutoReviewSwitch(!isAutoReview, 'header', isInReview)
           setIsAutoReview(!isAutoReview)

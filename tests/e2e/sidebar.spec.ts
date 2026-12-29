@@ -20,7 +20,7 @@ for (const language of ['zh', 'en']) {
           const name = Array.from(document.querySelectorAll('header h1 span')).find(({ textContent }) => textContent === 'Qwerty Learner')
           const items = Array.from(document.querySelectorAll('header a, header button'), (item) => item.getBoundingClientRect())
             // The button to start over opens below the header.
-            .filter(({ bottom }) => bottom <= 56)
+            .filter(({ bottom, width }) => bottom <= 56 && width > 0)
             .sort((a, b) => a.left - b.left)
           return {
             name: !name || name.scrollWidth > name.clientWidth + 1 || name.getBoundingClientRect().right > items[1].left,
