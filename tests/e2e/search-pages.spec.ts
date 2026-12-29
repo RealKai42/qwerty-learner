@@ -24,7 +24,9 @@ test.describe('without scripts', () => {
 test('the title in the app is the title in the file', async ({ page }) => {
   for (const { path, title } of HEADS.slice(1, 3)) {
     await page.goto(path)
-    await expect(page.getByRole('button').first()).toBeVisible()
+    // The heading comes with the list, which arrives later than the page. It must not bring a title of its own.
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+    await page.waitForTimeout(300)
     await expect(page).toHaveTitle(title)
   }
 })

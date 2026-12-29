@@ -240,6 +240,7 @@ function List({ data, onOpen }: ListProps) {
   return (
     <PageFrame
       title={t('sentence.switch.articles')}
+      tabTitle={t('article.tabTitle')}
       onClose={leave}
       actions={
         // Outside the part that scrolls, so that it is always there. Its keys lead to the list below.
