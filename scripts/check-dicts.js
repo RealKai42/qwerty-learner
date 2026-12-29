@@ -490,7 +490,7 @@ const isMostlyTheWord = (sentence, key) => {
     .split('\t')
     .pop()
     .replace(/[（(].*?[）)]/g, '')
-  return letters(sentence).length <= letters(word).length * 2
+  return letters(sentence).length <= letters(word).length * 1.6
 }
 
 const checkTranslations = (relativePath, definitions) => {
