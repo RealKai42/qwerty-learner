@@ -316,3 +316,49 @@ test.describe('on a phone', () => {
     })
   }
 })
+
+test('a round that was changed to another tier at once counts for that tier', async ({ page }) => {
+  await open(page)
+  await page.getByRole('radio', { name: '挑战' }).click()
+  await play(page, FIRST)
+  await expect(results(page)).toHaveText('猜出 5 个')
+  await expect(page.getByText(/^挑战，/)).toBeVisible()
+})
+
+for (const [name, size, isPhone] of [
+  ['a low window', { width: 1280, height: 640 }, false],
+  ['a phone', { width: 390, height: 664 }, true],
+] as const) {
+  test.describe(`in ${name}`, () => {
+    if (isPhone) test.use(PHONE_OPTIONS)
+
+    test('a hint only adds below, and the Chinese stays on the ground of the gaps', async ({ page }) => {
+      if (isPhone) await emulatePhone(page)
+      else await page.setViewportSize(size)
+      // Its Chinese is longer than the gaps are wide.
+      const day = bank.daily.findIndex((words) => words[0] === 'invade')
+      await page.clock.setFixedTime(new Date(FIRST_DAY.getTime() + day * 24 * 60 * 60 * 1000))
+      await setBefore(page, { clueGuessTier: 'hard' })
+      await page.goto('/daily-words')
+      const top = async () => (await page.getByTestId('gap').first().locator('xpath=../..').boundingBox())?.y ?? 0
+      await expect(page.getByTestId('gap')).toHaveCount(1)
+      const before = await top()
+      for (const name of ['再看一条', '再看一条', '看例句', '看中文和首字母', '给一半字母', '看答案']) {
+        await page.getByRole('button', { name }).click()
+        // It takes a moment to come in.
+        await expect.poll(async () => Math.abs((await top()) - before), name).toBeLessThan(8)
+      }
+      const outside = await page.getByTestId('clue-translation').evaluateAll(
+        (lines) =>
+          lines.filter((line) => {
+            const range = document.createRange()
+            range.selectNodeContents(line)
+            const text = range.getBoundingClientRect()
+            const ground = line.getBoundingClientRect()
+            return text.left < ground.left + 5 || text.right > ground.right - 5
+          }).length,
+      )
+      expect(outside).toBe(0)
+    })
+  })
+}
