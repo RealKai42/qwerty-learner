@@ -348,7 +348,9 @@ test.describe('on a phone', () => {
     await touchKey(page, 'x')
     await touchKeys(page, 'cancel')
     await expect.poll(async () => (await readTable(page, 'wordRecords')).length, { intervals: [50] }).toBe(1)
-    expect(await readPhoneWord(page)).toBe('cancel')
+    // Now and then it has gone on in WebKit already. The place that was saved tells whether that was the next word.
+    const shown = await readPhoneWord(page)
+    expect(shown, JSON.stringify(await readStored(page, 'chapterProgress'))).toBe('cancel')
     await page.reload()
     await expect.poll(() => readPhoneWord(page)).toBe(hidden('remote'))
     expect(await readTable(page, 'wordRecords')).toHaveLength(1)
