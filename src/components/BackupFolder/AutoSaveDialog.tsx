@@ -19,7 +19,12 @@ export default function AutoSaveDialog() {
 
   return (
     <Dialog open={!!mode} onOpenChange={(isOpen) => !isOpen && setMode(false)}>
-      <DialogContent className="max-w-xl px-7 pt-6 pb-5" initialFocus="window" closeLabel={t('common.closeDialog')}>
+      <DialogContent
+        className="max-w-xl px-7 pt-6 pb-5"
+        initialFocus="window"
+        closeLabel={t('common.closeDialog')}
+        closeClassName="top-5 right-5"
+      >
         <DialogTitle>{t(isRestore ? 'autoSave.restoreTitle' : 'autoSave.title')}</DialogTitle>
         <DialogDescription className="mt-1 pr-6 text-[13px] leading-relaxed">
           {t(!isRestore ? 'autoSave.intro' : isFolderSupported() ? 'autoSave.restoreIntro' : 'autoSave.restoreIntroFile')}

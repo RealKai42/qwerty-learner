@@ -71,6 +71,7 @@ function Content(props: ContentProps) {
   return (
     <DialogContent
       className="flex h-[min(42rem,calc(100vh-3rem))] max-w-3xl flex-col overflow-hidden p-0"
+      closeClassName="top-4 right-4"
       onOpenAutoFocus={(event) => {
         event.preventDefault()
         // Enter starts at once. Only an empty field has to have the caret.
