@@ -1,6 +1,7 @@
 import { VolumeHighIcon, VolumeIcon, VolumeLowIcon, VolumeMediumIcon } from './VolumeIcon'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { blurUnlessTabbed } from '@/utils/hotkeys'
+import { cn } from '@/utils/ui'
 import type { MouseEventHandler } from 'react'
 import { useEffect, useState } from 'react'
 import IconVolume from '~icons/tabler/volume'
@@ -30,7 +31,8 @@ export const SoundPicture = ({ duration = 500, animated = false, error, classNam
 
   // The lists of a phone have the same loudspeaker.
   const Icon = error ? IconVolumeOff : isPhone && !animated ? IconVolume : volumeIcons[animationFrameIndex]
-  return <Icon className={className} />
+  // While it plays, each picture replaces the last one. A pointer on it would lose its click or its way out of the button.
+  return <Icon className={cn('pointer-events-none', className)} />
 }
 
 export const SoundIcon = ({ duration, animated, onClick, iconClassName, className, label, error }: SoundIconProps) => {
