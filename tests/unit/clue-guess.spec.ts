@@ -203,35 +203,48 @@ test.describe('the questions', () => {
     expect(rounds.every((round) => round.length === ROUND_LENGTH)).toBe(true)
     expect([...rounds.flat()].sort()).toEqual([...words].sort())
     expect(new Set(words).size).toBe(words.length)
-    expect(words.length).toBeGreaterThanOrEqual(200)
+    expect(words.length).toBeGreaterThanOrEqual(1000)
   })
 
   test('every question can be played on every tier', () => {
+    // One `expect` for each of the thousands of checks would take half a minute.
+    const problems: string[] = []
+    const check = (isRight: unknown, word: string, what: string) => !isRight && problems.push(`${word}: ${what}`)
     for (const question of bank.questions) {
       const { word, clues, sentence, options, also = {}, meaning, dict, trans } = question
-      expect(word, word).toMatch(/^[a-z]{4,12}$/)
-      expect(clues, word).toHaveLength(3)
+      check(/^[a-z]{4,12}$/.test(word), word, 'the word')
+      check(clues.length === 3, word, 'three clues')
       for (const [en, zh] of [...clues, sentence]) {
-        expect(en.split('_'), `${word}: ${en}`).toHaveLength(2)
-        expect(en.toLowerCase().split(/[^a-z]+/), `${word}: ${en}`).not.toContain(word)
-        expect(zh.toLowerCase(), word).not.toContain(word)
+        check(en.split('_').length === 2, word, `one gap in ${en}`)
+        check(
+          !en
+            .toLowerCase()
+            .split(/[^a-z]+/)
+            .includes(word),
+          word,
+          `the word is in ${en}`,
+        )
+        check(!zh.toLowerCase().includes(word), word, `the word is in ${zh}`)
       }
-      expect(new Set([word, ...options]).size, word).toBe(4)
-      expect(getOptions(question), word).toHaveLength(4)
+      check(new Set([word, ...options]).size === 4 && getOptions(question).length === 4, word, 'four options')
       // The number of letters in the gap must not tell which option it is.
-      expect(
+      check(
         options.some((option) => option.length === word.length),
         word,
-      ).toBe(true)
-      for (const other of Object.keys(also)) expect(other.length, `${word}: ${other}`).toBe(word.length)
-      expect(meaning && dict && trans.length > 0, word).toBeTruthy()
-      for (const tier of ['standard', 'hard'] as const) expect(guess(startGame(question, tier), word).result, word).toBe('guessed')
+        'an option of the same length',
+      )
+      for (const other of Object.keys(also)) check(other.length === word.length, word, `the length of ${other}`)
+      check(meaning && dict && trans.length > 0, word, 'the data for the word book')
+      for (const tier of ['standard', 'hard'] as const) {
+        check(guess(startGame(question, tier), word).result === 'guessed', word, `the word is right on ${tier}`)
+      }
       // After the letters that are given, the rest is enough. It must not look like the word from the start.
       for (const step of [0, 2]) {
         const game = { ...startGame(question, 'standard'), step }
-        expect(guess(game, word.slice(getView(game).given.length)).result, word).toBe('guessed')
+        check(guess(game, word.slice(getView(game).given.length)).result === 'guessed', word, `the rest is right at step ${step}`)
       }
     }
+    expect(problems).toEqual([])
   })
 
   test('the right option is not always in the same place', () => {
