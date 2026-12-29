@@ -2,10 +2,7 @@
     {
         "name": "sport",
         "trans": [
-            "n. 运动；游戏；娱乐；运动会；玩笑",
-            "adj. 运动的",
-            "vt. 游戏；参加体育运动；夸耀",
-            "vi. 游戏"
+            "n. 运动；游戏"
         ],
         "usphone": "[spɔːrt]",
         "ukphone": "[spɔːt]"
@@ -22,9 +19,8 @@
     {
         "name": "any",
         "trans": [
-            "adj. 任何的；所有的；丝毫",
-            "pron. 任何；任何一个；若干",
-            "adv. 稍微；少许"
+            "adj. & pron. 任何；一些",
+            "adv. 稍微"
         ],
         "usphone": "[ˈeni]",
         "ukphone": "[ˈeni]"
@@ -32,9 +28,8 @@
     {
         "name": "some",
         "trans": [
-            "adj. 一些；某个；大约；相当多的",
-            "pron. 一些；若干；其中的一部分；（数量不确切时用）有些人",
-            "adv. 非常；相当；<美>稍微"
+            "adj. 一些；某个",
+            "pron. 一些；有些人"
         ],
         "usphone": "[sʌm; səm]",
         "ukphone": "[sʌm]"
@@ -42,8 +37,7 @@
     {
         "name": "wear",
         "trans": [
-            "n. 衣物；磨损；耐久性",
-            "v. 穿着；用旧；耗损；面露"
+            "v. 穿；戴；磨损"
         ],
         "usphone": "[wer]",
         "ukphone": "[weə(r)]"
@@ -67,9 +61,8 @@
     {
         "name": "try",
         "trans": [
-            "n. 尝试；努力；试验",
-            "vt. 试图，努力；试验；审判；考验",
-            "vi. 尝试；努力；试验"
+            "v. 尝试；努力",
+            "n. 尝试"
         ],
         "usphone": "[traɪ]",
         "ukphone": "[traɪ]"
@@ -77,9 +70,7 @@
     {
         "name": "heavy",
         "trans": [
-            "n. 重物；严肃角色",
-            "adj. 沉重的；繁重的，巨大的；拥挤的；阴沉的",
-            "adv. 大量地；笨重地"
+            "adj. 重的；沉重的；繁重的；大量的"
         ],
         "usphone": "[ˈhevi]",
         "ukphone": "[ˈhevi]"
@@ -95,10 +86,7 @@
     {
         "name": "easy",
         "trans": [
-            "adj. 容易的；舒适的",
-            "vt. 发出停划命令",
-            "adv. 不费力地，从容地",
-            "vi. 停止划桨"
+            "adj. 容易的；轻松的"
         ],
         "usphone": "[ˈiːzi]",
         "ukphone": "[ˈiːzi]"
@@ -106,8 +94,8 @@
     {
         "name": "hand",
         "trans": [
-            "n. 手，手艺；帮助；指针；插手",
-            "vt. 传递，交给；支持；搀扶"
+            "n. 手",
+            "v. 传递"
         ],
         "usphone": "[hænd]",
         "ukphone": "[hænd]"
@@ -125,8 +113,7 @@
     {
         "name": "ask",
         "trans": [
-            "vt. 问，询问；要求；需要；邀请；讨价",
-            "vi. 问，询问；要求"
+            "v. 问；询问；要求"
         ],
         "usphone": "[æsk]",
         "ukphone": "[ɑːsk]"
@@ -134,8 +121,8 @@
     {
         "name": "very",
         "trans": [
-            "adv. 非常，很；完全",
-            "adj. 恰好是，正是；甚至；十足的；特有的"
+            "adv. 非常；很",
+            "adj. 正是的；恰好的"
         ],
         "usphone": "[ˈveri]",
         "ukphone": "[ˈveri]"
@@ -143,9 +130,8 @@
     {
         "name": "answer",
         "trans": [
-            "n. 回答；答案；答辩",
-            "vt. 回答；符合",
-            "vi. 回答；符合"
+            "v. 回答；答复",
+            "n. 答案"
         ],
         "usphone": "[ˈænsər]",
         "ukphone": "[ˈɑːnsə(r)]"
@@ -169,8 +155,7 @@
     {
         "name": "strong",
         "trans": [
-            "adj. 坚强的；强壮的；牢固的；擅长的",
-            "adv. 强劲地；猛烈地"
+            "adj. 强壮的；牢固的；结实的"
         ],
         "usphone": "[strɔːŋ]",
         "ukphone": "[strɒŋ]"
@@ -178,9 +163,9 @@
     {
         "name": "before",
         "trans": [
-            "prep. 在…之前，先于",
-            "conj. 在…以前；在…之前",
-            "adv. 以前；在前"
+            "prep. 在…之前",
+            "conj. 在…以前",
+            "adv. 以前"
         ],
         "usphone": "[bɪˈfɔːr]",
         "ukphone": "[bɪˈfɔː(r)]"
@@ -199,9 +184,7 @@
     {
         "name": "bad",
         "trans": [
-            "n. 坏事；坏人",
-            "adj. 坏的；严重的；劣质的",
-            "adv. 很，非常；坏地；邪恶地"
+            "adj. 坏的；不好的；严重的；糟糕的"
         ],
         "usphone": "[bæd]",
         "ukphone": "[bæd]"
@@ -209,10 +192,8 @@
     {
         "name": "next",
         "trans": [
-            "adv. 然后；下次；其次",
-            "adj. 下一个的；其次的；贴近的",
-            "n. 下一个",
-            "prep. 靠近；居于…之后"
+            "adj. 下一个的",
+            "adv. 接下来"
         ],
         "usphone": "[nekst]",
         "ukphone": "[nekst]"
@@ -228,9 +209,8 @@
     {
         "name": "exercise",
         "trans": [
-            "n. 运动；练习；运用；操练；礼拜；典礼",
-            "vt. 锻炼；练习；使用；使忙碌；使惊恐",
-            "vi. 运动；练习"
+            "n. 运动；练习",
+            "v. 锻炼"
         ],
         "usphone": "[ˈeksərsaɪz]",
         "ukphone": "[ˈeksəsaɪz]"
@@ -238,9 +218,7 @@
     {
         "name": "minute",
         "trans": [
-            "n. 分，分钟；片刻，一会儿；备忘录，笔记；会议记录",
-            "vt. 将…记录下来",
-            "adj. 微小的，详细的 [maɪˈnjuːt; US -ˈnuːt; maɪˋnut]"
+            "n. 分钟；片刻；一会儿"
         ],
         "usphone": "[ˈmɪnɪt]",
         "ukphone": "[ˈmɪnɪt]"
@@ -256,9 +234,8 @@
     {
         "name": "high",
         "trans": [
-            "n. 高水平；天空；高压地带",
-            "adj. 高的；高级的；崇高的；高音调的",
-            "adv. 高；奢侈地"
+            "adj. 高的；高级的",
+            "adv. 高"
         ],
         "usphone": "[haɪ]",
         "ukphone": "[haɪ]"
@@ -266,9 +243,7 @@
     {
         "name": "fan",
         "trans": [
-            "n. 迷；风扇；爱好者",
-            "vt. 煽动；刺激；吹拂",
-            "vi. 成扇形散开；飘动"
+            "n. 风扇；迷；爱好者"
         ],
         "usphone": "[fæn]",
         "ukphone": "[fæn]"
@@ -276,11 +251,9 @@
     {
         "name": "close",
         "trans": [
-            "n. 结束",
-            "adj. 紧密的；亲密的；亲近的",
-            "vt. 关；结束；使靠近",
-            "vi. 关；结束；关闭",
-            "adv. 紧密地"
+            "v. 关；关闭",
+            "adj. 亲密的；近的",
+            "adv. 靠近"
         ],
         "usphone": "[kloʊz; kloʊs]",
         "ukphone": "[kləʊz]"
@@ -296,9 +269,7 @@
     {
         "name": "lake",
         "trans": [
-            "n. 湖；深红色颜料；胭脂红",
-            "vt. （使）血球溶解",
-            "vi. （使）血球溶解"
+            "n. 湖"
         ],
         "usphone": "[leɪk]",
         "ukphone": "[leɪk]"
@@ -306,10 +277,8 @@
     {
         "name": "swim",
         "trans": [
-            "n. 游泳；漂浮；眩晕",
-            "adj. 游泳时穿戴的",
-            "vi. 游泳；漂浮；浸；眩晕",
-            "vt. 游过；使浮起"
+            "v. 游泳；漂浮",
+            "n. 游泳"
         ],
         "usphone": "[swɪm]",
         "ukphone": "[swɪm]"
@@ -325,9 +294,8 @@
     {
         "name": "ship",
         "trans": [
-            "n. 船；舰；太空船",
-            "vt. 运送，乘船；以船运送",
-            "vi. 上船；乘船旅行；当船员"
+            "n. 船；舰",
+            "v. 运送；装运"
         ],
         "usphone": "[ʃɪp]",
         "ukphone": "[ʃɪp]"
@@ -335,9 +303,7 @@
     {
         "name": "visit",
         "trans": [
-            "n. 访问；参观；逗留",
-            "vt. 访问；参观；视察",
-            "vi. 访问；暂住；闲谈"
+            "v. & n. 参观；拜访"
         ],
         "usphone": "[ˈvɪzɪt]",
         "ukphone": "[ˈvɪzɪt]"
@@ -354,9 +320,8 @@
     {
         "name": "find",
         "trans": [
-            "n. 发现",
-            "vi. 裁决",
-            "vt. 查找，找到；发现；认为；感到；获得"
+            "v. 找到；发现；觉得",
+            "n. 发现"
         ],
         "usphone": "[faɪnd]",
         "ukphone": "[faɪnd]"
@@ -373,9 +338,7 @@
     {
         "name": "get",
         "trans": [
-            "n. 生殖；幼兽",
-            "vi. 成为；变得；到达",
-            "vt. 使得；获得；受到；变成"
+            "v. 获得；收到；变得；到达"
         ],
         "usphone": "[ɡet]",
         "ukphone": "[ɡet]"
@@ -391,8 +354,7 @@
     {
         "name": "party",
         "trans": [
-            "n. 政党，党派；聚会，派对；当事人 [复数 parties]",
-            "vi. 参加社交聚会 [ 过去式 partied 过去分词 partied 现在分词 partying ]"
+            "n. 聚会；派对；政党"
         ],
         "usphone": "[ˈpɑːrti]",
         "ukphone": "[ˈpɑːti]"
@@ -400,8 +362,7 @@
     {
         "name": "tell",
         "trans": [
-            "vt. 告诉，说；辨别；吩咐；断定",
-            "vi. 讲述；告发，泄密；识别"
+            "v. 告诉；吩咐；叫"
         ],
         "usphone": "[tel]",
         "ukphone": "[tel]"
@@ -418,8 +379,8 @@
     {
         "name": "late",
         "trans": [
-            "adj. 晚的；迟的；已故的；最近的",
-            "adv. 晚；迟；最近；在晚期"
+            "adv. 晚；迟",
+            "adj. 晚的；迟的"
         ],
         "usphone": "[leɪt]",
         "ukphone": "[leɪt]"
@@ -474,8 +435,7 @@
     {
         "name": "hear",
         "trans": [
-            "vi. 听；听见",
-            "vt. 听到，听；听说；审理"
+            "v. 听到；听见；听说"
         ],
         "usphone": "[hɪr]",
         "ukphone": "[hɪə(r)]"

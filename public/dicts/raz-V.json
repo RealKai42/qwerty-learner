@@ -18,7 +18,8 @@
   {
     "name": "advocate",
     "trans": [
-      "v. 提倡，拥护；为……辩护 n. 拥护者；辩护者；辩护律师，出庭律师；律师；为（某团体）谋利益者"
+      "v. 提倡；主张",
+      "n. 拥护者；倡导者"
     ],
     "usphone": "'ædvəkeɪt；-ət",
     "ukphone": "'ædvəkeɪt；-ət"
@@ -26,7 +27,8 @@
   {
     "name": "ban",
     "trans": [
-      "v. 禁止，取缔；（官方）把（某人）逐出某地 n. 禁止，禁令，禁忌；剥夺公民权的判决；诅咒；巴尼（罗马尼亚货币单位）"
+      "v. 禁止；取缔",
+      "n. 禁令；禁止"
     ],
     "usphone": "bæn",
     "ukphone": "bæn"
@@ -42,7 +44,7 @@
   {
     "name": "represent",
     "trans": [
-      "vt. 代表；表现；描绘；回忆；再赠送 vi. 代表；提出异议"
+      "v. 代表；表示；描绘；表现"
     ],
     "usphone": "ˌreprɪˈzent",
     "ukphone": "ˌreprɪˈzent"
@@ -82,7 +84,7 @@
   {
     "name": "artifact",
     "trans": [
-      "n. 人工制品，手工艺品；非自然存在物体（artefact 的另一种拼法）"
+      "n. 文物；人工制品"
     ],
     "usphone": "ˈɑːtɪfækt",
     "ukphone": "ˈɑːtɪfækt"
@@ -98,7 +100,7 @@
   {
     "name": "pueblo",
     "trans": [
-      "n. 普韦布洛（美国科罗拉多州中部一城市）；印第安人村庄"
+      "n. 印第安人村庄"
     ],
     "usphone": "ˈpwebləʊ",
     "ukphone": "ˈpwebləʊ"
@@ -146,7 +148,7 @@
   {
     "name": "vocal",
     "trans": [
-      "adj. 歌唱的；声音的，有声的 adj. 直言不讳的 n. 声乐作品；元音"
+      "adj. 直言不讳的；嗓音的；声乐的"
     ],
     "usphone": "ˈvəʊkl",
     "ukphone": "ˈvəʊkl"
@@ -162,7 +164,9 @@
   {
     "name": "compound",
     "trans": [
-      "n. [化学] 化合物；混合物；复合词 adj. 复合的；混合的 v. 合成；混合；恶化，加重；和解，妥协"
+      "n. 化合物；混合物",
+      "adj. 复合的",
+      "v. 加重"
     ],
     "usphone": "ˈkɒmpaʊnd",
     "ukphone": "ˈkɒmpaʊnd"
@@ -186,7 +190,7 @@
   {
     "name": "siege",
     "trans": [
-      "n. 围攻；包围；围城；不断袭击；长期努力 vt. 围攻；包围"
+      "n. 围困；包围"
     ],
     "usphone": "siːdʒ",
     "ukphone": "siːdʒ"
@@ -218,7 +222,7 @@
   {
     "name": "dialect",
     "trans": [
-      "n. 方言，土话；同源语；行话；个人用语特征 adj. 方言的"
+      "n. 方言"
     ],
     "usphone": "ˈdaɪəlekt",
     "ukphone": "ˈdaɪəlekt"
@@ -226,7 +230,7 @@
   {
     "name": "pistachio",
     "trans": [
-      "n. 开心果；阿月浑子果实；阿月浑子树；淡草绿色"
+      "n. 开心果"
     ],
     "usphone": "pɪˈstæʃiəʊ; pɪˈstɑːʃiəʊ",
     "ukphone": "pɪˈstæʃiəʊ; pɪˈstɑːʃiəʊ"
@@ -266,7 +270,8 @@
   {
     "name": "clot",
     "trans": [
-      "n. 凝块，黏团（尤指血块）；（非正式）笨蛋，傻瓜 v. （使）凝结成块；覆以粘性物质"
+      "n. 凝块；血块",
+      "v. 凝结；结块"
     ],
     "usphone": "klɒt",
     "ukphone": "klɒt"
@@ -306,7 +311,7 @@
   {
     "name": "cruel",
     "trans": [
-      "adj. 残酷的，残忍的；使人痛苦的，让人受难的；无情的，严酷的"
+      "adj. 残忍的；残酷的"
     ],
     "usphone": "ˈkruːəl",
     "ukphone": "ˈkruːəl"
@@ -338,7 +343,8 @@
   {
     "name": "witness",
     "trans": [
-      "n. 证人；目击者；证据 vt. 目击；证明；为…作证 vi. 作证人"
+      "n. 目击者；证人",
+      "v. 目击；见证"
     ],
     "usphone": "ˈwɪtnəs",
     "ukphone": "ˈwɪtnəs"
@@ -354,7 +360,8 @@
   {
     "name": "fray",
     "trans": [
-      "v. 磨损，磨松；紧张，烦躁；用头磨 n. 争论；打架；磨损处"
+      "n. 争吵；打架",
+      "v. 磨损；磨破"
     ],
     "usphone": "freɪ",
     "ukphone": "freɪ"
@@ -370,7 +377,7 @@
   {
     "name": "pummel",
     "trans": [
-      "vt. 击；打；用拳头连续揍 n. （马鞍的）前鞍桥；球状末端；（刀把或剑柄的）圆头（等于pommel）"
+      "v. 连续猛击"
     ],
     "usphone": "ˈpʌml",
     "ukphone": "ˈpʌml"
@@ -442,7 +449,7 @@
   {
     "name": "decipher",
     "trans": [
-      "v. 破译，译解；辨认，解释，理解 n. 密电（或密信的）译文"
+      "v. 破译；辨认"
     ],
     "usphone": "dɪˈsaɪfə(r)",
     "ukphone": "dɪˈsaɪfə(r)"
@@ -482,7 +489,8 @@
   {
     "name": "comment",
     "trans": [
-      "n. 评论；意见；批评；描述 vt. 发表评论；发表意见 vi. 为……作评语"
+      "n. 评论；意见",
+      "v. 发表评论"
     ],
     "usphone": "ˈkɒment",
     "ukphone": "ˈkɒment"
@@ -490,7 +498,8 @@
   {
     "name": "post",
     "trans": [
-      "n. 岗位；邮件；标杆 vt. 张贴；公布；邮递；布置 vi. 快速行进"
+      "v. 寄；邮寄",
+      "n. 岗位；职位"
     ],
     "usphone": "pəʊst",
     "ukphone": "pəʊst"
@@ -546,7 +555,8 @@
   {
     "name": "veteran",
     "trans": [
-      "n. 老兵；老手；富有经验的人；老运动员 adj. 经验丰富的；老兵的"
+      "adj. 经验丰富的；资深的",
+      "n. 老兵；老手"
     ],
     "usphone": "ˈvetərən",
     "ukphone": "ˈvetərən"
@@ -610,7 +620,7 @@
   {
     "name": "obscured",
     "trans": [
-      "v. 隐藏，遮蔽；（使）费解；（使）相形见绌（obscure 的过去式及过去分词） adj. 遮蔽的，湮没的"
+      "v. 遮住（obscure 的过去式）"
     ],
     "usphone": "əb'skjuəd",
     "ukphone": "əb'skjuəd"
@@ -618,7 +628,8 @@
   {
     "name": "orbit",
     "trans": [
-      "n. 轨道；眼眶；势力范围；生活常规 vi. 盘旋；绕轨道运行 vt. 绕…轨道而行"
+      "n. 轨道",
+      "v. 绕轨道运行"
     ],
     "usphone": "ˈɔːbɪt",
     "ukphone": "ˈɔːbɪt"
@@ -650,7 +661,7 @@
   {
     "name": "invest",
     "trans": [
-      "vt. 投资；覆盖；耗费；授予；包围 vi. 投资，入股；花钱买"
+      "v. 投资；投入；耗费"
     ],
     "usphone": "ɪnˈvest",
     "ukphone": "ɪnˈvest"
@@ -674,7 +685,8 @@
   {
     "name": "steel",
     "trans": [
-      "n. 钢铁；钢制品；坚固 vt. 钢化；使冷酷 adj. 钢制的；钢铁业的；坚强的"
+      "n. 钢铁",
+      "adj. 钢制的"
     ],
     "usphone": "stiːl",
     "ukphone": "stiːl"
@@ -698,7 +710,7 @@
   {
     "name": "dominate",
     "trans": [
-      "vt. 控制；支配；占优势；在…中占主要地位 vi. 占优势；处于支配地位"
+      "v. 支配；主导；耸立于；俯视"
     ],
     "usphone": "ˈdɒmɪneɪt",
     "ukphone": "ˈdɒmɪneɪt"
@@ -770,7 +782,7 @@
   {
     "name": "precipitation",
     "trans": [
-      "n. [化学] 沉淀，[化学] 沉淀物；降水；冰雹；坠落；鲁莽"
+      "n. 降水"
     ],
     "usphone": "prɪˌsɪpɪˈteɪʃn",
     "ukphone": "prɪˌsɪpɪˈteɪʃn"
@@ -786,7 +798,8 @@
   {
     "name": "cycle",
     "trans": [
-      "n. 循环；周期；自行车；整套；一段时间 vt. 使循环；使轮转 vi. 循环；骑自行车；轮转"
+      "v. 骑自行车",
+      "n. 周期；循环"
     ],
     "usphone": "ˈsaɪkl",
     "ukphone": "ˈsaɪkl"
@@ -810,7 +823,7 @@
   {
     "name": "wildfire",
     "trans": [
-      "n. 野火，烈火；希腊火；高度易燃物质，燃烧剂；鬼火"
+      "n. 野火"
     ],
     "usphone": "ˈwaɪldfaɪə(r)",
     "ukphone": "ˈwaɪldfaɪə(r)"
@@ -842,7 +855,8 @@
   {
     "name": "fugitive",
     "trans": [
-      "adj. 逃亡的；无常的；易变的 n. 逃亡者；难捕捉之物"
+      "n. 逃犯；逃亡者",
+      "adj. 逃亡的"
     ],
     "usphone": "ˈfjuːdʒətɪv",
     "ukphone": "ˈfjuːdʒətɪv"
@@ -890,7 +904,7 @@
   {
     "name": "reproduce",
     "trans": [
-      "vt. 复制；再生；生殖；使…在脑海中重现 vi. 复制；繁殖"
+      "v. 繁殖；生育；复制；翻印"
     ],
     "usphone": "ˌriːprəˈdjuːs",
     "ukphone": "ˌriːprəˈdjuːs"
@@ -938,7 +952,7 @@
   {
     "name": "telescope",
     "trans": [
-      "n. 望远镜 v. 叠套缩短；精简，压缩；（车）相撞而嵌进"
+      "n. 望远镜"
     ],
     "usphone": "ˈtelɪskəʊp",
     "ukphone": "ˈtelɪskəʊp"
@@ -954,7 +968,7 @@
   {
     "name": "safari",
     "trans": [
-      "n. 狩猎远征，游猎；长途旅行；旅游期间；外出期间"
+      "n. 游猎；狩猎旅行"
     ],
     "usphone": "səˈfɑːri",
     "ukphone": "səˈfɑːri"
@@ -1002,7 +1016,8 @@
   {
     "name": "gossip",
     "trans": [
-      "n. 小道传闻；随笔；爱说长道短的人 vi. 闲聊；传播流言蜚语"
+      "n. 闲话；流言",
+      "v. 闲聊；议论"
     ],
     "usphone": "ˈɡɒsɪp",
     "ukphone": "ˈɡɒsɪp"
@@ -1106,7 +1121,8 @@
   {
     "name": "uniform",
     "trans": [
-      "adj. 统一的；一致的；相同的；均衡的；始终如一的 n. 制服 vt. 使穿制服；使成一样"
+      "n. 制服",
+      "adj. 统一的；一致的"
     ],
     "usphone": "ˈjuːnɪfɔːm",
     "ukphone": "ˈjuːnɪfɔːm"
@@ -1114,7 +1130,8 @@
   {
     "name": "wind",
     "trans": [
-      "n. 风；呼吸；气味；卷绕 vt. 缠绕；上发条；使弯曲；吹号角；绕住或缠住某人 vi. 缠绕；上发条；吹响号角"
+      "n. 风",
+      "v. 缠绕；卷绕"
     ],
     "usphone": "wɪnd",
     "ukphone": "wɪnd"
@@ -1130,7 +1147,7 @@
   {
     "name": "crisis",
     "trans": [
-      "n. 危机；危险期；决定性时刻 adj. 危机的；用于处理危机的"
+      "n. 危机；危险期"
     ],
     "usphone": "ˈkraɪsɪs",
     "ukphone": "ˈkraɪsɪs"
@@ -1178,7 +1195,7 @@
   {
     "name": "festival",
     "trans": [
-      "n. 节日；庆祝，纪念活动；欢乐 adj. 节日的，喜庆的；快乐的"
+      "n. 节日；音乐节；艺术节"
     ],
     "usphone": "ˈfestɪvl",
     "ukphone": "ˈfestɪvl"
@@ -1194,7 +1211,7 @@
   {
     "name": "plot",
     "trans": [
-      "n. 情节；图；阴谋 vt. 密谋；绘图；划分；标绘 vi. 密谋；策划；绘制"
+      "n. 故事情节；密谋；计划"
     ],
     "usphone": "plɒt",
     "ukphone": "plɒt"
@@ -1242,7 +1259,8 @@
   {
     "name": "parched",
     "trans": [
-      "adj. 焦的；炎热的；炒过的；干透的；非常口渴的 v. 烘干；使极渴（parch的过去分词）"
+      "adj. 口渴的",
+      "v. 烘干（parch 的过去分词）"
     ],
     "usphone": "pɑːtʃt",
     "ukphone": "pɑːtʃt"
@@ -1266,7 +1284,7 @@
   {
     "name": "desolation",
     "trans": [
-      "n. 孤寂；悲哀，忧伤；荒芜，荒凉；废墟；凄凉"
+      "n. 孤寂；忧伤；荒芜"
     ],
     "usphone": "ˌdesəˈleɪʃn",
     "ukphone": "ˌdesəˈleɪʃn"
@@ -1274,7 +1292,7 @@
   {
     "name": "meander",
     "trans": [
-      "v. （河流、道路等）蜿蜒，曲折前行；漫步，闲逛，徘徊；漫谈，闲聊；（文章）行文散漫 n. 河流（或道路）弯道，河曲；漫游"
+      "v. 蜿蜒；漫步"
     ],
     "usphone": "miˈændə(r)",
     "ukphone": "miˈændə(r)"
@@ -1282,7 +1300,7 @@
   {
     "name": "radiant",
     "trans": [
-      "adj. 辐射的；容光焕发的；光芒四射的 n. 光点；发光的物体"
+      "adj. 容光焕发的；光辉灿烂的；明亮的；耀眼的"
     ],
     "usphone": "ˈreɪdiənt",
     "ukphone": "ˈreɪdiənt"
@@ -1298,7 +1316,8 @@
   {
     "name": "vagabond",
     "trans": [
-      "n. 流浪者；无业游民；（旧）流氓，无赖 adj. 流浪的；流浪者的；浪荡的；漂泊的 v. 到处流浪"
+      "n. 流浪汉；流浪者",
+      "adj. 流浪的"
     ],
     "usphone": "ˈvæɡəbɒnd",
     "ukphone": "ˈvæɡəbɒnd"
@@ -1322,7 +1341,7 @@
   {
     "name": "appeal",
     "trans": [
-      "n. 呼吁，恳求；上诉，申诉；吸引力，感染力，魅力；启发，打动 v. 呼吁，恳求；上诉，申诉，诉请裁决；对……有吸引力，有感染力；启发，劝说，打动"
+      "n. 呼吁；请求；吸引力；感染力"
     ],
     "usphone": "əˈpiːl",
     "ukphone": "əˈpiːl"
@@ -1354,7 +1373,8 @@
   {
     "name": "epidemic",
     "trans": [
-      "adj. 流行的；传染性的 n. 传染病；流行病；风尚等的流行"
+      "n. 流行病；传染病",
+      "adj. 流行的"
     ],
     "usphone": "ˌepɪˈdemɪk",
     "ukphone": "ˌepɪˈdemɪk"
@@ -1410,7 +1430,8 @@
   {
     "name": "ultimate",
     "trans": [
-      "adj. 最终的；极限的；根本的 n. 终极；根本；基本原则"
+      "adj. 最终的；根本的",
+      "n. 终极"
     ],
     "usphone": "ˈʌltɪmət",
     "ukphone": "ˈʌltɪmət"
@@ -1426,7 +1447,7 @@
   {
     "name": "improvise",
     "trans": [
-      "vt. 即兴创作；即兴表演；临时做；临时提供 vi. 即兴创作；即兴表演；临时凑合"
+      "v. 即兴发挥；临时凑合"
     ],
     "usphone": "ˈɪmprəvaɪz",
     "ukphone": "ˈɪmprəvaɪz"
@@ -1450,7 +1471,8 @@
   {
     "name": "scat",
     "trans": [
-      "v. 走开，离开；用拟声唱法唱 n. 拟声唱法；（尤指食肉动物的）粪便；金钱鱼 int. 嘘（赶猫等的呼声）"
+      "int. 去去；嘘",
+      "v. 走开"
     ],
     "usphone": "skæt",
     "ukphone": "skæt"
@@ -1466,7 +1488,7 @@
   {
     "name": "eloquent",
     "trans": [
-      "adj. 意味深长的；雄辩的，有口才的；有说服力的；动人的"
+      "adj. 雄辩的；有口才的"
     ],
     "usphone": "ˈeləkwənt",
     "ukphone": "ˈeləkwənt"
@@ -1482,7 +1504,7 @@
   {
     "name": "naturalist",
     "trans": [
-      "n. 自然主义者；博物学者；（英）动物标本剥制者；买卖玩赏动物的商人 adj. 自然的（等于naturalistic）；自然主义的；博物学的"
+      "n. 博物学家"
     ],
     "usphone": "ˈnætʃrəlɪst",
     "ukphone": "ˈnætʃrəlɪst"
@@ -1506,7 +1528,7 @@
   {
     "name": "federal",
     "trans": [
-      "adj. 联邦的；同盟的；联邦政府的； 联邦制的 adv. 联邦政府地"
+      "adj. 联邦的；联邦政府的"
     ],
     "usphone": "ˈfedərəl",
     "ukphone": "ˈfedərəl"
@@ -1538,7 +1560,8 @@
   {
     "name": "ruling",
     "trans": [
-      "n. （尤指法庭的）裁定；统治，支配 adj. 统治的，支配的；主导的；流行的，普遍的"
+      "n. 裁决；裁定",
+      "adj. 统治的；执政的"
     ],
     "usphone": "ˈruːlɪŋ",
     "ukphone": "ˈruːlɪŋ"
@@ -1578,7 +1601,8 @@
   {
     "name": "labor",
     "trans": [
-      "n. 劳动；工作；劳工；分娩 vi. 劳动；努力；苦干 vt. 详细分析；使厌烦"
+      "n. & v. 劳动",
+      "n. 分娩"
     ],
     "usphone": "'leɪbə(r)",
     "ukphone": "'leɪbə(r)"
@@ -1594,7 +1618,9 @@
   {
     "name": "right",
     "trans": [
-      "adj. 正确的；直接的；右方的 vi. 复正；恢复平稳 n. 正确；右边；正义；权利 adv. 正确地；恰当地；彻底地 vt. 纠正"
+      "adj. 正确的；右边的",
+      "adv. 向右；正好",
+      "n. 权利；右边"
     ],
     "usphone": "raɪt",
     "ukphone": "raɪt"
@@ -1602,7 +1628,8 @@
   {
     "name": "strike",
     "trans": [
-      "v. 撞击；打；踢（球等）；突击；罢工；使打动；侵袭；突然想到；照射；击出（火星）；擦（火柴）；触发（电弧）；鸣；弹奏；开采出；行进；铸造（硬币）；（电影摄影术）复刻；达到（平衡）；（金融）结算；闯出新的事业；撤（营）；给……印象；把……迷住；摆出（姿态） n. 罢工；抗拒；袭击；殴打；（体育中得分的）击球；（十柱保龄球）一投全倒；（尤指石油的）发现；打击；（对上钩的鱼）急拉钓线；（投球）未击中；（投出的）好球；败坏名声的事"
+      "n. 罢工",
+      "v. 撞；突然想到"
     ],
     "usphone": "straɪk",
     "ukphone": "straɪk"
@@ -1610,7 +1637,7 @@
   {
     "name": "wage",
     "trans": [
-      "n. 工资；报酬；代价；报应 v. 进行，发动（运动、战争等）；开展"
+      "n. 工资；报酬"
     ],
     "usphone": "weɪdʒ",
     "ukphone": "weɪdʒ"
@@ -1762,7 +1789,7 @@
   {
     "name": "factor",
     "trans": [
-      "n. 因素；要素；[物] 因数；代理人 vi. 做代理商 vt. 把…作为因素计入；代理经营；把…分解成"
+      "n. 因素；要素"
     ],
     "usphone": "ˈfæktə(r)",
     "ukphone": "ˈfæktə(r)"
@@ -1770,7 +1797,8 @@
   {
     "name": "mature",
     "trans": [
-      "adj. 成熟的；充分考虑的；到期的；成年人的 vi. 成熟；到期 vt. 使…成熟；使…长成；慎重作出"
+      "adj. 成熟的；成年人的",
+      "v. 成熟"
     ],
     "usphone": "məˈtʃʊə(r); məˈtjʊə(r)",
     "ukphone": "məˈtʃʊə(r); məˈtjʊə(r)"
@@ -1778,7 +1806,8 @@
   {
     "name": "ideal",
     "trans": [
-      "adj. 理想的；完美的；想象的；不切实际的 n. 理想；典范"
+      "adj. 理想的；完美的",
+      "n. 理想"
     ],
     "usphone": "aɪˈdiːəl",
     "ukphone": "aɪˈdiːəl"
@@ -1794,7 +1823,7 @@
   {
     "name": "mesmerizing",
     "trans": [
-      "adj. 施催眠术 迷惑（mesmerize的现在分词） 有吸引力的，有魅力的"
+      "adj. 迷人的；有魅力的"
     ],
     "usphone": "ˈmezməraɪzɪŋ",
     "ukphone": "ˈmezməraɪzɪŋ"
@@ -1818,7 +1847,7 @@
   {
     "name": "skeptic",
     "trans": [
-      "n. （对一切都）持怀疑态度的人；怀疑论者，不可知论者；无神论者（等于 sceptic）"
+      "n. 持怀疑态度的人"
     ],
     "usphone": "ˈskeptɪk",
     "ukphone": "ˈskeptɪk"
@@ -1851,7 +1880,7 @@
   {
     "name": "terrace",
     "trans": [
-      "n. 平台；梯田；阳台 vt. 使成梯田，使成阶地；使有平台屋顶 vi. 成阶地；成梯田；筑成坛 adj. （女服）叠层式的"
+      "n. 露台；阳台；梯田"
     ],
     "usphone": "ˈterəs",
     "ukphone": "ˈterəs"
@@ -1867,7 +1896,8 @@
   {
     "name": "cloak",
     "trans": [
-      "n. （尤指旧时的）披风，斗篷；遮盖物；伪装，幌子；（复数）衣帽间，行李寄存处，盥洗室；（承担的）主要角色 v. 遮掩；隐匿；掩盖（事实、情感等）；给……披斗篷"
+      "n. 斗篷；宽大外衣",
+      "v. 掩盖；掩饰"
     ],
     "usphone": "kləʊk",
     "ukphone": "kləʊk"
@@ -1883,7 +1913,7 @@
   {
     "name": "invisible",
     "trans": [
-      "adj. 无形的，看不见的；无形的；不显眼的，暗藏的"
+      "adj. 看不见的"
     ],
     "usphone": "ɪnˈvɪzəbl",
     "ukphone": "ɪnˈvɪzəbl"
@@ -1891,7 +1921,7 @@
   {
     "name": "mount",
     "trans": [
-      "vt. 增加；爬上；使骑上马；安装，架置；镶嵌，嵌入；准备上演；成立（军队等） vi. 爬；增加；上升 n. 山峰；底座；乘骑用马；攀，登；运载工具；底座 n. （英）芒特（人名） v. 登上；骑上"
+      "v. 骑上；攀登；安装"
     ],
     "usphone": "maʊnt",
     "ukphone": "maʊnt"
@@ -1971,7 +2001,8 @@
   {
     "name": "compromise",
     "trans": [
-      "n. 妥协，和解；妥协（或折中）方案；达成妥协 v. 妥协，折中；违背（原则），达不到（标准）；（因行为不当）使陷入危险，名誉受损"
+      "n. 妥协；和解",
+      "v. 妥协"
     ],
     "usphone": "ˈkɒmprəmaɪz",
     "ukphone": "ˈkɒmprəmaɪz"
@@ -2027,7 +2058,7 @@
   {
     "name": "fantasy",
     "trans": [
-      "n. 幻想；白日梦；幻觉 adj. 虚幻的 vt. 空想；想像 vi. 耽于幻想；奏幻想曲（等于phantasy）"
+      "n. 幻想；白日梦"
     ],
     "usphone": "ˈfæntəsi",
     "ukphone": "ˈfæntəsi"
@@ -2075,7 +2106,8 @@
   {
     "name": "lift",
     "trans": [
-      "v. 举起；抬头（看）；提高（嗓子）音量；抬高（价格）；空运；被抬起；散开；做美容手术；挖；拿起来放到；使摆脱不愉快的心情；晋级；赢得；解除禁令；顺手牵羊；抄袭；逮捕 n. 电梯；上下山缆车；后跟垫；举起；（价格）上涨；（音量）提高；剽窃；提升力；（板球）高飞；搭便车；起重机；鼓舞"
+      "v. 举起；抬起",
+      "n. 电梯"
     ],
     "usphone": "lɪft",
     "ukphone": "lɪft"
@@ -2099,7 +2131,7 @@
   {
     "name": "chamber",
     "trans": [
-      "n. （身体或器官内的）室，膛；房间；会所 adj. 室内的；私人的，秘密的 vt. 把…关在室内；装填（弹药等）"
+      "n. 议会厅；房间"
     ],
     "usphone": "ˈtʃeɪmbə(r)",
     "ukphone": "ˈtʃeɪmbə(r)"
@@ -2147,7 +2179,7 @@
   {
     "name": "disheveled",
     "trans": [
-      "adj. 不整洁的；凌乱的 v. 使（头发等）蓬松（dishevel的过去分词）"
+      "adj. 衣衫不整的；凌乱的"
     ],
     "usphone": "di'ʃevəld",
     "ukphone": "di'ʃevəld"
@@ -2171,7 +2203,7 @@
   {
     "name": "sodden",
     "trans": [
-      "adj. 浸透的；浑身湿透的；浸过酒的 vt. 使浸透；使迷糊"
+      "adj. 湿透的"
     ],
     "usphone": "ˈsɒdn",
     "ukphone": "ˈsɒdn"
@@ -2179,7 +2211,8 @@
   {
     "name": "twitch",
     "trans": [
-      "v. 抽搐；猛拉；扯绳勒（马） n. 抽搐；晃动；急拉；（一阵）感觉；马勒"
+      "v. 抽动；抽搐",
+      "n. 抽搐"
     ],
     "usphone": "twɪtʃ",
     "ukphone": "twɪtʃ"
@@ -2203,7 +2236,7 @@
   {
     "name": "salvage",
     "trans": [
-      "n. 打捞；海上救助；抢救财货；救难的奖金 vt. 抢救；海上救助"
+      "v. 抢救；打捞"
     ],
     "usphone": "ˈsælvɪdʒ",
     "ukphone": "ˈsælvɪdʒ"
@@ -2235,7 +2268,8 @@
   {
     "name": "defeat",
     "trans": [
-      "v. 击败；挫败（某人）；阻止达成（目的）；反对（动议或提议）；（使）无法理解；（使）无效 n. 失败；战胜"
+      "v. 击败；战胜",
+      "n. 失败；败北"
     ],
     "usphone": "dɪˈfiːt",
     "ukphone": "dɪˈfiːt"
@@ -2259,7 +2293,7 @@
   {
     "name": "symbolize",
     "trans": [
-      "vt. 象征；用符号表现 vi. 采用象征；使用符号；作为…的象征"
+      "v. 象征；代表"
     ],
     "usphone": "ˈsɪmbəlaɪz",
     "ukphone": "ˈsɪmbəlaɪz"
@@ -2283,7 +2317,8 @@
   {
     "name": "protest",
     "trans": [
-      "n. 抗议，反对；（多来自公证人）拒付证书 v. 抗议，反对；坚决表示，断言；拒付"
+      "n. 抗议",
+      "v. 抗议"
     ],
     "usphone": "ˈprəʊtest; prəˈtest",
     "ukphone": "ˈprəʊtest; prəˈtest"
@@ -2307,7 +2342,7 @@
   {
     "name": "gender",
     "trans": [
-      "n. 性；性别 vt. 生（过去式gendered，过去分词gendered，现在分词gendering，第三人称单数genders，形容词genderless）"
+      "n. 性别"
     ],
     "usphone": "ˈdʒendə(r)",
     "ukphone": "ˈdʒendə(r)"
@@ -2387,7 +2422,8 @@
   {
     "name": "trade",
     "trans": [
-      "n. 贸易，交易；行业；职业 vi. 交易，买卖；以物易物 vt. 用……进行交换"
+      "n. 贸易",
+      "v. 交换"
     ],
     "usphone": "treɪd",
     "ukphone": "treɪd"
@@ -2435,7 +2471,8 @@
   {
     "name": "improvised",
     "trans": [
-      "v. 即席创作表演；凑合出……；临时做；临时提供（improvise 的过去式及过去分词） adj. 即兴的"
+      "adj. 即兴的",
+      "v. 即兴发挥（improvise 的过去式）"
     ],
     "usphone": "'ɪmprəvaɪzd",
     "ukphone": "'ɪmprəvaɪzd"
@@ -2451,7 +2488,7 @@
   {
     "name": "unconscious",
     "trans": [
-      "adj. 无意识的；失去知觉的；不省人事的；未发觉的"
+      "adj. 失去知觉的；无意识的；无意的"
     ],
     "usphone": "ʌnˈkɒnʃəs",
     "ukphone": "ʌnˈkɒnʃəs"
@@ -2459,7 +2496,7 @@
   {
     "name": "ally",
     "trans": [
-      "n. 同盟国；伙伴；同盟者；助手 vt. 使联盟；使联合 vi. 联合；结盟"
+      "n. 同盟国；伙伴"
     ],
     "usphone": "ˈælaɪ",
     "ukphone": "ˈælaɪ"
@@ -2467,7 +2504,8 @@
   {
     "name": "barbarian",
     "trans": [
-      "n. 野蛮人；未开化的人；无教养的人 adj. 野蛮的；未开化的"
+      "n. 野蛮人；没教养的人",
+      "adj. 野蛮的"
     ],
     "usphone": "bɑːˈbeəriən",
     "ukphone": "bɑːˈbeəriən"
@@ -2491,7 +2529,8 @@
   {
     "name": "rampage",
     "trans": [
-      "v. 横冲直撞；狂暴；乱闹；发怒 n. 横冲直撞；暴怒；暴跳，狂暴的行为；乱闹"
+      "v. 横冲直撞",
+      "n. 乱闹"
     ],
     "usphone": "ræm'peɪdʒ",
     "ukphone": "ræm'peɪdʒ"
@@ -2555,7 +2594,8 @@
   {
     "name": "disguise",
     "trans": [
-      "vt. 掩饰；假装；隐瞒 n. 伪装；假装；用作伪装的东西"
+      "v. 假扮；伪装",
+      "n. 伪装；掩饰"
     ],
     "usphone": "dɪsˈɡaɪz",
     "ukphone": "dɪsˈɡaɪz"
@@ -2563,7 +2603,8 @@
   {
     "name": "moor",
     "trans": [
-      "n. 沼泽，荒野；高沼地的草原；猎场 v. 系住；使停泊"
+      "n. 荒野",
+      "v. 停泊；系泊"
     ],
     "usphone": "mɔː(r); mʊə(r)",
     "ukphone": "mɔː(r); mʊə(r)"
@@ -2627,7 +2668,7 @@
   {
     "name": "trainee",
     "trans": [
-      "n. 练习生，实习生；受训者；新兵；训练中的动物"
+      "n. 实习生；受训者"
     ],
     "usphone": "ˌtreɪˈniː",
     "ukphone": "ˌtreɪˈniː"
@@ -2643,7 +2684,7 @@
   {
     "name": "Norse",
     "trans": [
-      "adj. 挪威的；挪威人的；斯堪的纳维亚语的 n. 挪威人；挪威语"
+      "adj. 北欧的"
     ],
     "usphone": "nɔːs",
     "ukphone": "nɔːs"
@@ -2651,7 +2692,7 @@
   {
     "name": "prank",
     "trans": [
-      "n. 恶作剧，开玩笑；戏谑 vt. 装饰；打扮 vi. 炫耀自己；胡闹"
+      "n. 恶作剧"
     ],
     "usphone": "præŋk",
     "ukphone": "præŋk"
@@ -2699,7 +2740,8 @@
   {
     "name": "demand",
     "trans": [
-      "n. （坚决的或困难的）要求；（顾客的）需求 v. 强烈要求；需要；逼问；查问，查询"
+      "v. 要求；坚持",
+      "n. 需求；需要"
     ],
     "usphone": "dɪˈmɑːnd",
     "ukphone": "dɪˈmɑːnd"
@@ -2715,7 +2757,8 @@
   {
     "name": "intertwined",
     "trans": [
-      "adj. 缠绕的；错综复杂的 v. 使缠结，缠绕（intertwine的过去式）"
+      "adj. 交织的；缠绕的",
+      "v. 缠结（intertwine 的过去式）"
     ],
     "usphone": ",ɪntɜː'twaɪnd",
     "ukphone": ",ɪntɜː'twaɪnd"
@@ -2731,7 +2774,8 @@
   {
     "name": "supply",
     "trans": [
-      "n. 供给，补给；供应品 vt. 供给，提供；补充 vi. 供给；替代"
+      "v. 供给；提供",
+      "n. 供应；供应量"
     ],
     "usphone": "səˈplaɪ",
     "ukphone": "səˈplaɪ"
@@ -2763,7 +2807,8 @@
   {
     "name": "stress",
     "trans": [
-      "n. 压力；强调；紧张；重要性；重读 vt. 强调；使紧张；加压力于；用重音读"
+      "n. 压力；紧张",
+      "v. 强调"
     ],
     "usphone": "stres",
     "ukphone": "stres"
@@ -2779,7 +2824,7 @@
   {
     "name": "imperial",
     "trans": [
-      "adj. 帝国的；皇帝的；至高无上的；威严的 n. 纸张尺寸；特等品"
+      "adj. 皇帝的；帝国的"
     ],
     "usphone": "ɪmˈpɪəriəl",
     "ukphone": "ɪmˈpɪəriəl"
@@ -2835,7 +2880,8 @@
   {
     "name": "limp",
     "trans": [
-      "adj. 柔软的，无力的；软弱的 vi. 跛行，一拐一拐地走；缓慢费力地前进 n. 跛行"
+      "v. 一瘸一拐地走",
+      "adj. 无力的"
     ],
     "usphone": "lɪmp",
     "ukphone": "lɪmp"
@@ -2851,7 +2897,7 @@
   {
     "name": "terms",
     "trans": [
-      "n. 地位，关系；[法] 条款；术语；措辞；价钱（term的复数形式） v. 把…称为（term的三单形式）"
+      "n. 关系；条款；术语"
     ],
     "usphone": "tɜːmz",
     "ukphone": "tɜːmz"
@@ -2907,7 +2953,8 @@
   {
     "name": "executive",
     "trans": [
-      "adj. 经营管理的；有执行权的；高级的；供重要人物使用的 n. 主管；行政领导；（政府的）行政部门；执行委员会"
+      "adj. 执行的；行政的",
+      "n. 总经理；管理人员"
     ],
     "usphone": "ɪɡˈzekjətɪv",
     "ukphone": "ɪɡˈzekjətɪv"
@@ -2915,7 +2962,8 @@
   {
     "name": "expert",
     "trans": [
-      "n. 专家；行家；能手 adj. 熟练的；内行的；老练的 v. 当专家"
+      "n. 专家",
+      "adj. 熟练的；内行的"
     ],
     "usphone": "ˈekspɜːt",
     "ukphone": "ˈekspɜːt"
@@ -2923,7 +2971,7 @@
   {
     "name": "security",
     "trans": [
-      "n. 安全，安全性；保证；证券；抵押品 adj. 安全的；保安的；保密的"
+      "n. 安全；安检"
     ],
     "usphone": "sɪˈkjʊərəti",
     "ukphone": "sɪˈkjʊərəti"
@@ -2955,7 +3003,7 @@
   {
     "name": "opaque",
     "trans": [
-      "adj. 不透明的；不传热的；迟钝的 n. 不透明物 vt. 使不透明；使不反光"
+      "adj. 不透明的"
     ],
     "usphone": "əʊˈpeɪk",
     "ukphone": "əʊˈpeɪk"
@@ -3003,7 +3051,7 @@
   {
     "name": "colonial",
     "trans": [
-      "adj. 殖民的，殖民地的；（建筑，家具）殖民地时期式样的；（动物，植物）群体的；受英国殖民统治时期的 n. 殖民地居民；殖民地时期式样的房屋"
+      "adj. 殖民的；殖民地的"
     ],
     "usphone": "kəˈləʊniəl",
     "ukphone": "kəˈləʊniəl"
@@ -3011,7 +3059,7 @@
   {
     "name": "fort",
     "trans": [
-      "n. 堡垒；要塞；（美）边界贸易站 vt. 设要塞保卫 vi. 构筑要塞"
+      "n. 堡垒；要塞"
     ],
     "usphone": "fɔːt",
     "ukphone": "fɔːt"
@@ -3019,7 +3067,7 @@
   {
     "name": "invade",
     "trans": [
-      "vt. 侵略；侵袭；侵扰；涌入 vi. 侵略；侵入；侵袭；侵犯"
+      "v. 侵略；入侵；涌入"
     ],
     "usphone": "ɪnˈveɪd",
     "ukphone": "ɪnˈveɪd"
@@ -3027,7 +3075,7 @@
   {
     "name": "surrender",
     "trans": [
-      "vt. 使投降；放弃；交出；听任 vi. 投降；屈服；自首 n. 投降；放弃；交出；屈服"
+      "v. 投降；屈服；交出"
     ],
     "usphone": "səˈrendə(r)",
     "ukphone": "səˈrendə(r)"
@@ -3051,7 +3099,8 @@
   {
     "name": "dispute",
     "trans": [
-      "n. 辩论；争吵；意见不同 v. 辩论；对……进行质疑；争夺；抵抗（进攻）"
+      "v. 争论",
+      "n. 争端"
     ],
     "usphone": "dɪ'spjuːt; 'dɪspjuːt",
     "ukphone": "dɪ'spjuːt; 'dɪspjuːt"
@@ -3067,7 +3116,7 @@
   {
     "name": "route",
     "trans": [
-      "n. 路线，航线；道路，公路；（交通工具的）固定路线；巡访；途径，渠道；（北美）递送路线；用于美国干线公路号码前 v. 按特定路线发送，为……规定路线"
+      "n. 路线；道路"
     ],
     "usphone": "ruːt",
     "ukphone": "ruːt"
@@ -3075,7 +3124,8 @@
   {
     "name": "function",
     "trans": [
-      "n. 功能；[数] 函数；职责；盛大的集会 vi. 运行；活动；行使职责"
+      "n. 功能；职务；函数",
+      "v. 运行"
     ],
     "usphone": "ˈfʌŋkʃn",
     "ukphone": "ˈfʌŋkʃn"
@@ -3091,7 +3141,8 @@
   {
     "name": "schedule",
     "trans": [
-      "n. 计划（表）；时间表；一览表；（电视或广播）节目表；课程表；报税单；附件（尤指表格、单据等） v. 安排，预定；将……列入计划表或清单；把（建筑物）列为文物保护单位"
+      "n. 时刻表",
+      "v. 安排；排定"
     ],
     "usphone": "ˈʃedjuːl",
     "ukphone": "ˈʃedjuːl"
@@ -3107,7 +3158,7 @@
   {
     "name": "fashion",
     "trans": [
-      "n. 时尚；时装；样式；方式；时髦人物 vt. 使用；改变；做成…的形状"
+      "n. 时尚；流行式样；方式；样式"
     ],
     "usphone": "ˈfæʃn",
     "ukphone": "ˈfæʃn"
@@ -3155,7 +3206,7 @@
   {
     "name": "Constitution",
     "trans": [
-      "n. 宪法；体制；章程；构造；建立，组成；体格"
+      "n. 宪法；体质"
     ],
     "usphone": "ˌkɒnstɪˈtjuːʃn",
     "ukphone": "ˌkɒnstɪˈtjuːʃn"
@@ -3219,7 +3270,8 @@
   {
     "name": "pun",
     "trans": [
-      "n. 双关语，俏皮话 v. 说双关语，说俏皮话；把（泥土，碎石等）击打成团"
+      "n. 双关语；俏皮话",
+      "v. 说双关语"
     ],
     "usphone": "pʌn",
     "ukphone": "pʌn"
@@ -3259,7 +3311,8 @@
   {
     "name": "preserve",
     "trans": [
-      "vt. 保存；保护；维持；腌；禁猎 n. 保护区；禁猎地；加工成的食品；（某人或群体的）专门活动"
+      "v. 保存；保护",
+      "n. 保护区"
     ],
     "usphone": "prɪˈzɜːv",
     "ukphone": "prɪˈzɜːv"

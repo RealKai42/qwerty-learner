@@ -2,9 +2,8 @@
     {
         "name": "farm",
         "trans": [
-            "n. 农场；农家；畜牧场",
-            "vt. 养殖；耕种；佃出（土地）",
-            "vi. 种田，务农；经营农场"
+            "n. 农场",
+            "v. 务农"
         ],
         "usphone": "[fɑːrm]",
         "ukphone": "[fɑːm]"
@@ -20,9 +19,7 @@
     {
         "name": "pig",
         "trans": [
-            "n. 猪；猪肉",
-            "vi. 生小猪；像猪一样过活",
-            "n. 警察（俚语，带有攻击性）"
+            "n. 猪"
         ],
         "usphone": "[pɪɡ]",
         "ukphone": "[pɪɡ]"
@@ -47,8 +44,7 @@
     {
         "name": "a",
         "trans": [
-            "n. 字母A；第一流的；学业成绩达最高标准的评价符号",
-            "abbr. [物]安（ampere）"
+            "art. 一（个）；每一"
         ],
         "usphone": "[ə; eɪ]",
         "ukphone": "[ə]"
@@ -81,9 +77,8 @@
     {
         "name": "duck",
         "trans": [
-            "n. 鸭子；鸭肉；（英）宝贝儿；零分",
-            "vt. 躲避；猛按…入水",
-            "vi. 闪避；没入水中"
+            "n. 鸭子",
+            "v. 闪避"
         ],
         "usphone": "[dʌk]",
         "ukphone": "[dʌk]"
@@ -91,9 +86,8 @@
     {
         "name": "fish",
         "trans": [
-            "n. 鱼，鱼类",
-            "vt. 钓鱼，捕鱼；搜寻",
-            "vi. 捕鱼，钓鱼；用钩捞取"
+            "n. 鱼",
+            "v. 钓鱼；捕鱼"
         ],
         "usphone": "[fɪʃ]",
         "ukphone": "[fɪʃ]"
@@ -101,9 +95,7 @@
     {
         "name": "bird",
         "trans": [
-            "n. 鸟；家伙；羽毛球",
-            "vt. 向…喝倒彩；起哄",
-            "vi. 猎鸟；观察研究野鸟"
+            "n. 鸟"
         ],
         "usphone": "[bɜːrd]",
         "ukphone": "[bɜːd]"
@@ -120,9 +112,7 @@
     {
         "name": "horse",
         "trans": [
-            "n. 马；骑兵；脚架",
-            "vt. 使骑马；系马于；捉弄",
-            "vi. 骑马；作弄人"
+            "n. 马"
         ],
         "usphone": "[hɔːrs]",
         "ukphone": "[hɔːs]"
@@ -139,10 +129,8 @@
     {
         "name": "no",
         "trans": [
-            "adv. 不",
-            "adj. 没有；不是",
-            "n. 不；否决票",
-            "abbr. 数字（number）；元素锘（nobelium）的符号"
+            "adj. 没有的",
+            "adv. 不"
         ],
         "usphone": "[noʊ]",
         "ukphone": "[nəʊ]"
@@ -150,10 +138,8 @@
     {
         "name": "in",
         "trans": [
-            "prep. 按照（表示方式）；从事于；在…之内",
-            "n. 执政者；门路；知情者",
-            "adj. 在里面的；时髦的",
-            "adv. 进入；当选；（服装等）时髦；在屋里"
+            "prep. 在…里",
+            "adv. 在家"
         ],
         "usphone": "[ɪn]",
         "ukphone": "[ɪn]"
@@ -161,9 +147,8 @@
     {
         "name": "on",
         "trans": [
-            "adv. 向前地；作用中，行动中；继续着",
-            "prep. 向，朝……；关于；在……之上；在……时候",
-            "adj. 开着的；发生着的，正在进行中"
+            "prep. 在…上；关于",
+            "adv. 开着"
         ],
         "usphone": "[ɑːn]",
         "ukphone": "[ɒn]"
@@ -171,9 +156,8 @@
     {
         "name": "under",
         "trans": [
-            "prep. 低于，少于；在...之下",
-            "adj. 下面的；从属的",
-            "adv. 在下面；在下方"
+            "prep. 在…下面；低于",
+            "adv. 在下面"
         ],
         "usphone": "[ˈʌndər]",
         "ukphone": "[ˈʌndə(r)]"
@@ -181,9 +165,8 @@
     {
         "name": "box",
         "trans": [
-            "n. 箱，盒子；包厢；一拳",
-            "vt. 拳击；装…入盒中；打耳光",
-            "vi. 拳击"
+            "n. 箱子；盒子",
+            "v. 装箱"
         ],
         "usphone": "[bɑːks]",
         "ukphone": "[bɒks]"
@@ -191,7 +174,7 @@
     {
         "name": "zoo",
         "trans": [
-            "n. 动物园; <美俚>（铁路货车的最后一节）守车; <美俚>核粒子园"
+            "n. 动物园"
         ],
         "usphone": "[zuː]",
         "ukphone": "[zuː]"
@@ -225,8 +208,7 @@
     {
         "name": "big",
         "trans": [
-            "adj. 大的；重要的；量大的",
-            "adv. 大量地；顺利；夸大地"
+            "adj. 大的；巨大的；重要的；重大的"
         ],
         "usphone": "[bɪɡ]",
         "ukphone": "[bɪɡ]"
@@ -234,9 +216,7 @@
     {
         "name": "small",
         "trans": [
-            "n. 小件物品；矮小的人",
-            "adj. 少的，小的；微弱的；几乎没有的；不重要的；幼小的",
-            "adv. 小小地；卑鄙地"
+            "adj. 小的；少的"
         ],
         "usphone": "[smɔːl]",
         "ukphone": "[smɔːl]"
@@ -253,8 +233,7 @@
         "name": "bear",
         "trans": [
             "n. 熊",
-            "vt. 结果实，开花（正式）",
-            "vt. 忍受；承受；具有；支撑"
+            "v. 忍受；承担"
         ],
         "usphone": "[ber]",
         "ukphone": "[beə(r)]"
@@ -262,10 +241,9 @@
     {
         "name": "long",
         "trans": [
-            "n. 长时间；[语] 长音节；（服装的）长尺寸；长裤",
-            "adj. 长的；过长的；做多头的；长时间的；冗长的，长音",
-            "vi. 渴望；热望",
-            "adv. 长期地；始终"
+            "adj. 长的",
+            "adv. 长久地",
+            "v. 渴望"
         ],
         "usphone": "[lɔːŋ]",
         "ukphone": "[lɒŋ]"
@@ -273,9 +251,7 @@
     {
         "name": "short",
         "trans": [
-            "n. 短；缺乏；短路；短裤",
-            "adj. 短的；不足的；矮的，低的",
-            "adv. 不足；突然；唐突地"
+            "adj. 短的；矮的"
         ],
         "usphone": "[ʃɔːrt]",
         "ukphone": "[ʃɔːt]"
@@ -283,10 +259,9 @@
     {
         "name": "one",
         "trans": [
-            "pron. 一个人；任何人",
-            "adj. 一的；唯一的",
-            "n. 一",
-            "num. 一；一个"
+            "num. 一；一个",
+            "pron. 一个人",
+            "adj. 唯一的"
         ],
         "usphone": "[wʌn]",
         "ukphone": "[wʌn]"
@@ -323,9 +298,7 @@
     {
         "name": "five",
         "trans": [
-            "num. 五，五个",
-            "n. 五，五个；五美元钞票",
-            "adj. 五的；五个的"
+            "num. 五；五个"
         ],
         "usphone": "[faɪv]",
         "ukphone": "[faɪv]"
@@ -342,9 +315,7 @@
     {
         "name": "seven",
         "trans": [
-            "num. 七个，七",
-            "n. 七个，七",
-            "adj. 七的；七个的"
+            "num. 七"
         ],
         "usphone": "[ˈsev(ə)n]",
         "ukphone": "[ˈsev(ə)n]"
@@ -362,9 +333,7 @@
     {
         "name": "nine",
         "trans": [
-            "n. 九，九个",
-            "num. 九；九个",
-            "adj. 九的，九个的"
+            "num. 九"
         ],
         "usphone": "[naɪn]",
         "ukphone": "[naɪn]"
@@ -388,9 +357,7 @@
     {
         "name": "tree",
         "trans": [
-            "n. 树；木料；树状物",
-            "vt. 把...赶上树",
-            "vi. 爬上树；逃上树"
+            "n. 树"
         ],
         "usphone": "[triː]",
         "ukphone": "[triː]"
@@ -398,9 +365,7 @@
     {
         "name": "grass",
         "trans": [
-            "n. 草；草地，草坪",
-            "vt. 放牧；使……长满草；使……吃草",
-            "vi. 长草"
+            "n. 草；草地"
         ],
         "usphone": "[ɡræs]",
         "ukphone": "[ɡrɑːs]"
@@ -424,8 +389,7 @@
     {
         "name": "eat",
         "trans": [
-            "vt. 吃，喝；腐蚀；烦扰",
-            "vi. 进食；腐蚀，侵蚀"
+            "v. 吃"
         ],
         "usphone": "[iːt]",
         "ukphone": "[iːt]"
@@ -433,9 +397,8 @@
     {
         "name": "drink",
         "trans": [
-            "n. 酒，饮料；喝酒",
-            "vt. 喝，饮；吸收；举杯庆贺",
-            "vi. 喝酒；饮水；干杯"
+            "v. 喝；饮",
+            "n. 饮料；酒"
         ],
         "usphone": "[drɪŋk]",
         "ukphone": "[drɪŋk]"
@@ -486,8 +449,7 @@
     {
         "name": "chicken",
         "trans": [
-            "n. 鸡肉；小鸡；胆小鬼，懦夫",
-            "adj. 鸡肉的；胆怯的；幼小的"
+            "n. 鸡肉；鸡；小鸡"
         ],
         "usphone": "[ˈtʃɪkɪn]",
         "ukphone": "[ˈtʃɪkɪn]"
@@ -514,13 +476,8 @@
     {
         "name": "like",
         "trans": [
-            "vt. 喜欢；想；愿意",
-            "vi. 喜欢；希望",
-            "prep. 像；如同",
-            "adj. 同样的；相似的",
-            "n. 爱好；同样的人或物",
-            "adv. 可能",
-            "conj. 好像"
+            "v. 喜欢",
+            "prep. 像"
         ],
         "usphone": "[laɪk]",
         "ukphone": "[laɪk]"
@@ -528,9 +485,8 @@
     {
         "name": "good",
         "trans": [
-            "n. 好处；善行；慷慨的行为",
-            "adj. 好的；优良的；愉快的；虔诚的",
-            "adv. 好"
+            "adj. 好的；有益的",
+            "n. 好处；利益"
         ],
         "usphone": "[ɡʊd]",
         "ukphone": "[ɡʊd]"
@@ -548,8 +504,7 @@
     {
         "name": "egg",
         "trans": [
-            "n. 蛋；卵子；家伙；鸡蛋",
-            "vt. 煽动；怂恿"
+            "n. 蛋；鸡蛋"
         ],
         "usphone": "[eɡ]",
         "ukphone": "[eɡ]"
@@ -566,7 +521,7 @@
     {
         "name": "apple",
         "trans": [
-            "n. 苹果，苹果树，苹果似的东西；[美俚]炸弹，手榴弹，（棒球的）球；[美俚]人，家伙。"
+            "n. 苹果"
         ],
         "usphone": "[ˈæpl]",
         "ukphone": "[ˈæp(ə)l]"
@@ -583,9 +538,7 @@
     {
         "name": "eleven",
         "trans": [
-            "num. 十一；十一个",
-            "n. 十一；十一个",
-            "adj. 十一的；十一个的"
+            "num. 十一；十一个"
         ],
         "usphone": "[ɪˈlevn]",
         "ukphone": "[ɪˈlev(ə)n]"
@@ -593,9 +546,7 @@
     {
         "name": "twelve",
         "trans": [
-            "num. 十二；十二个",
-            "n. 十二；十二个",
-            "adj. 十二的；十二个的"
+            "num. 十二；十二个"
         ],
         "usphone": "[twelv]",
         "ukphone": "[twelv]"
@@ -603,9 +554,7 @@
     {
         "name": "thirteen",
         "trans": [
-            "n. 十三；十三岁；十三个",
-            "num. 十三",
-            "adj. 十三的；十三个的"
+            "num. 十三"
         ],
         "usphone": "[ˌθɜːrˈtiːn]",
         "ukphone": "[ˌθɜːˈtiːn]"
@@ -613,8 +562,7 @@
     {
         "name": "fourteen",
         "trans": [
-            "num. 十四；十四个；第十四",
-            "n. 十四的记号；十四岁；十四点钟；十五世纪"
+            "num. 十四；十四个"
         ],
         "usphone": "[ˌfɔːrˈtiːn]",
         "ukphone": "[ˌfɔːˈtiːn]"
@@ -622,9 +570,7 @@
     {
         "name": "fifteen",
         "trans": [
-            "n. 十五；十五个；十五人组成的橄榄球队",
-            "num. 十五",
-            "adj. 十五的"
+            "num. 十五；十五个"
         ],
         "usphone": "[ˌfɪfˈtiːn]",
         "ukphone": "[ˌfɪfˈtiːn]"
@@ -649,9 +595,7 @@
     {
         "name": "seventeen",
         "trans": [
-            "n. 十七，十七个",
-            "num. 十七",
-            "adj. 十七岁的；十七的，十七个的"
+            "num. 十七"
         ],
         "usphone": "[ˌsevnˈtiːn]",
         "ukphone": "[ˌsev(ə)nˈtiːn]"
@@ -687,9 +631,8 @@
     {
         "name": "please",
         "trans": [
-            "int. 请（礼貌用语）",
-            "vt. 使喜欢；使高兴，使满意",
-            "vi. 讨人喜欢；令人高兴"
+            "int. 请",
+            "v. 使满意；使高兴"
         ],
         "usphone": "[pliːz]",
         "ukphone": "[pliːz]"

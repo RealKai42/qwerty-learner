@@ -136,7 +136,8 @@
   {
     "name": "mass",
     "trans": [
-      "n. 大量；团，块，堆；一大群 adj.大批的，广泛的"
+      "n. 一大堆；块；质量",
+      "adj. 大众的"
     ],
     "usphone": "mæs",
     "ukphone": "mæs"
@@ -160,7 +161,8 @@
   {
     "name": "living",
     "trans": [
-      "adj. 活着的，活的；在使用的 n.生计，谋生；生活方式"
+      "n. 生计；生活",
+      "adj. 活的；现存的"
     ],
     "usphone": "ˈlɪvɪŋ",
     "ukphone": "ˈlɪvɪŋ"
@@ -476,7 +478,8 @@
   {
     "name": "track",
     "trans": [
-      "vt. & vi. 跟踪，追踪 n.足迹，踪迹；小道；轨道；跑道；路线"
+      "n. 足迹；踪迹；轨道",
+      "v. 追踪"
     ],
     "usphone": "træk",
     "ukphone": "træk"
@@ -572,7 +575,7 @@
   {
     "name": "defence",
     "trans": [
-      "(AmE defense) n. 辩护；防御，保护；防御物；国防；防守"
+      "n. 辩护；防御；国防"
     ],
     "usphone": "dɪˈfens",
     "ukphone": "dɪˈfens"
@@ -748,7 +751,8 @@
   {
     "name": "crash",
     "trans": [
-      "n. 碰撞声，破裂声；碰撞；崩溃 vi. & vt. 碰撞，撞击；崩溃"
+      "v. 碰撞；冲撞",
+      "n. 故障；崩溃"
     ],
     "usphone": "kræʃ",
     "ukphone": "kræʃ"
@@ -756,7 +760,8 @@
   {
     "name": "signal",
     "trans": [
-      "vi. & vt. 发信号，示意；标志 n.信号，暗号；标志；信号灯"
+      "n. 信号；暗号",
+      "v. 示意"
     ],
     "usphone": "ˈsɪɡnəl",
     "ukphone": "ˈsɪɡnəl"
@@ -764,7 +769,8 @@
   {
     "name": "exit",
     "trans": [
-      "vt. & vi. 出去，离去，退场；退出 n.出口，通道；离开"
+      "n. 出口；通道",
+      "v. 退出；离开"
     ],
     "usphone": "ˈeksɪt；ˈegzɪt",
     "ukphone": "ˈeksɪt；ˈegzɪt"
@@ -788,7 +794,8 @@
   {
     "name": "roll",
     "trans": [
-      "n. 名单；卷；一管；翻滚 vi. & vt. 翻滚，滚动；翻身；卷起"
+      "v. 滚动；转动",
+      "n. 卷；小圆面包"
     ],
     "usphone": "rəʊl",
     "ukphone": "rəʊl"
@@ -952,7 +959,7 @@
   {
     "name": "power",
     "trans": [
-      "n. 电，电力；权力；政权；控制力；能力；能量；力量"
+      "n. 力量；能力；电力；权力"
     ],
     "usphone": "ˈpaʊə(r)",
     "ukphone": "ˈpaʊə(r)"
@@ -968,7 +975,8 @@
   {
     "name": "supply",
     "trans": [
-      "n. 补给，补给品；供应；供应量，储备 vt.供应，供给，提供"
+      "v. 供给；提供",
+      "n. 供应；供应量"
     ],
     "usphone": "səˈplaɪ",
     "ukphone": "səˈplaɪ"
@@ -1016,7 +1024,8 @@
   {
     "name": "flood",
     "trans": [
-      "n. 洪水，水灾；大量 vt. & vi. 淹没，泛滥；大量涌入；充满"
+      "n. 洪水；大量",
+      "v. 淹没"
     ],
     "usphone": "flʌd",
     "ukphone": "flʌd"
@@ -1096,7 +1105,7 @@
   {
     "name": "bar",
     "trans": [
-      "n. 酒吧；小馆子；吧台；条，块；栏杆；障碍 vt.封；阻挡；阻止"
+      "n. 酒吧；吧台；条；块"
     ],
     "usphone": "bɑː(r)",
     "ukphone": "bɑː(r)"
@@ -1190,7 +1199,8 @@
   {
     "name": "beyond",
     "trans": [
-      "adv. 在（或向）较远处；在另一边 prep.在（或向）更远处；超出；晚于；无法；超出…之外"
+      "prep. 在…那边；超出",
+      "adv. 在更远处"
     ],
     "usphone": "bɪˈjɒnd",
     "ukphone": "bɪˈjɒnd"
@@ -1220,7 +1230,7 @@
   {
     "name": "column",
     "trans": [
-      "n. 柱，圆柱；柱状物；栏；专栏；队，列"
+      "n. 柱子；支柱；专栏"
     ],
     "usphone": "ˈkɒləm",
     "ukphone": "ˈkɒləm"
@@ -1236,7 +1246,7 @@
   {
     "name": "sharp",
     "trans": [
-      "adj. 灵敏的；锋利的；急剧的；明显的；尖锐的；强烈的"
+      "adj. 锋利的；急剧的"
     ],
     "usphone": "ʃɑːp",
     "ukphone": "ʃɑːp"
@@ -1324,7 +1334,8 @@
   {
     "name": "access",
     "trans": [
-      "n. 机会，权利；路径，通道 vt.到达，进入，使用"
+      "n. 进入；接近",
+      "v. 访问；存取"
     ],
     "usphone": "ˈækses",
     "ukphone": "ˈækses"
@@ -1352,7 +1363,8 @@
   {
     "name": "click",
     "trans": [
-      "n. 点击，单击；咔哒声 vi. & vt. 使发出咔哒声；点击，单击"
+      "v. 点击；单击",
+      "n. 咔哒声"
     ],
     "usphone": "klɪk",
     "ukphone": "klɪk"
@@ -1470,7 +1482,7 @@
   {
     "name": "establish",
     "trans": [
-      "vt. 建立（关系或联系）；设立；确立；使得到认可；查实，确定"
+      "v. 建立；设立；确立；证实"
     ],
     "usphone": "ɪˈstæblɪʃ",
     "ukphone": "ɪˈstæblɪʃ"
@@ -1486,7 +1498,8 @@
   {
     "name": "instant",
     "trans": [
-      "adj. 立即的，立刻的；方便的 n.瞬间，片刻；某一时刻"
+      "adj. 立即的；紧急的；速食的",
+      "n. 瞬间"
     ],
     "usphone": "ˈɪnstənt",
     "ukphone": "ˈɪnstənt"
@@ -1614,7 +1627,8 @@
   {
     "name": "mobile",
     "trans": [
-      "adj. 可移动的，非固定的；行动方便的；流动的 n.手机"
+      "n. 移动电话；手机",
+      "adj. 可移动的"
     ],
     "usphone": "ˈməʊbaɪl",
     "ukphone": "ˈməʊbaɪl"
@@ -1660,7 +1674,7 @@
   {
     "name": "quit",
     "trans": [
-      "vt. & vi. (quit，quit；quitted，quitted) 停止，戒掉；离开"
+      "v. 戒掉；停止；辞职"
     ],
     "usphone": "kwɪt",
     "ukphone": "kwɪt"
@@ -1838,7 +1852,8 @@
   {
     "name": "experiment",
     "trans": [
-      "n. 实验，试验；尝试，实践 vi.做试验，进行实验；尝试"
+      "n. 实验；试验",
+      "v. 尝试；做实验"
     ],
     "usphone": "ɪkˈsperɪmənt",
     "ukphone": "ɪkˈsperɪmənt"
@@ -1846,7 +1861,7 @@
   {
     "name": "trial",
     "trans": [
-      "n. 试用，试验；审讯，审判；考验 vi. & vt. 测试，试验"
+      "n. 审判；审讯；试验；试用"
     ],
     "usphone": "ˈtraɪəl",
     "ukphone": "ˈtraɪəl"
@@ -2028,7 +2043,8 @@
   {
     "name": "favour",
     "trans": [
-      "(AmE favor) vt. 较喜欢；偏袒；有助于 n.帮助，好事；赞同；偏袒"
+      "n. 帮忙；恩惠",
+      "v. 偏爱；偏袒"
     ],
     "usphone": "ˈfeɪvə(r)",
     "ukphone": "ˈfeɪvə(r)"
@@ -2092,7 +2108,8 @@
   {
     "name": "charge",
     "trans": [
-      "vt. & vi. 充电；收费；控告；谴责；使…承担责任；使充满 n.收费；控告；谴责；掌管"
+      "v. 收费；充电",
+      "n. 费用；价钱"
     ],
     "usphone": "tʃɑːdʒ",
     "ukphone": "tʃɑːdʒ"
@@ -2108,7 +2125,8 @@
   {
     "name": "bang",
     "trans": [
-      "n. 突然的巨响；猛敲，猛击 vi. & vt. 砸；砰地关上；猛摔；碰撞"
+      "v. 猛击；砰地关上",
+      "n. 巨响；砰的一声"
     ],
     "usphone": "bæŋ",
     "ukphone": "bæŋ"
@@ -2146,7 +2164,8 @@
   {
     "name": "evil",
     "trans": [
-      "n. 罪恶，罪行；害处，坏处 adj.恶毒的；有害的；恶魔的"
+      "adj. 邪恶的；有害的",
+      "n. 罪恶；邪恶"
     ],
     "usphone": "ˈiːvl",
     "ukphone": "ˈiːvl"
@@ -2178,7 +2197,8 @@
   {
     "name": "moral",
     "trans": [
-      "adj. 道德的；道义上的；品行端正的 n.品行，道德；寓意"
+      "adj. 道德的；道义的",
+      "n. 寓意；教育意义"
     ],
     "usphone": "ˈmɒrəl",
     "ukphone": "ˈmɒrəl"
@@ -2202,7 +2222,8 @@
   {
     "name": "intellectual",
     "trans": [
-      "adj. 脑力的；有才智的，智力发达的 n.知识分子，脑力劳动者"
+      "adj. 智力的；理智的",
+      "n. 知识分子"
     ],
     "usphone": "ˌɪntəˈlektʃuəl",
     "ukphone": "ˌɪntəˈlektʃuəl"
