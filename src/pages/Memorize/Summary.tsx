@@ -1,4 +1,5 @@
 import Bottom from './Bottom'
+import LearnedLink from './LearnedLink'
 import ProgressLine from './ProgressLine'
 import { CLICK_PAUSE } from './useCards'
 import { useEnter } from './useEnter'
@@ -25,13 +26,15 @@ type SummaryProps = {
   settings: PlanSettings
   /** Returns whether there were more words. */
   onMore: () => Promise<boolean>
+  /** The last word, when it was marked as known. */
+  known?: string
   /** Takes back the last answer. Missing when there is none to take back. */
   onUndo?: () => void
   onClose: () => void
 }
 
 /** All of today is done, or there was nothing to do. */
-export default function Summary({ summary, settings, onMore, onUndo, onClose }: SummaryProps) {
+export default function Summary({ summary, settings, known, onMore, onUndo, onClose }: SummaryProps) {
   const { t, i18n } = useTranslation()
   const isPhone = useIsPhone()
   const setConfig = useSetAtom(memorizeConfigAtom)
@@ -85,22 +88,32 @@ export default function Summary({ summary, settings, onMore, onUndo, onClose }: 
         ? { text: t('memorize.done.gallery'), onClick: openGallery }
         : undefined
 
-  const buttons = !isPhone && (
-    <div className="mt-7 flex gap-3">
-      <Button type="button" size="lg" onClick={onClick(onClose)} className="gap-2">
-        {t('memorize.done.back')}
-        <Kbd isOnColor>Enter</Kbd>
-      </Button>
-      {other && (
-        <Button type="button" size="lg" variant="outline" onClick={onClick(other.onClick)}>
-          {other.text}
+  const knownNote = known && (
+    <p role="status" className="mt-3 text-[13px] text-muted-foreground">
+      {t('memorize.knownDone', { word: known })}
+    </p>
+  )
+  const buttons = isPhone ? (
+    knownNote
+  ) : (
+    <div className="mt-7">
+      <div className="flex gap-3">
+        <Button type="button" size="lg" onClick={onClick(onClose)} className="gap-2">
+          {t('memorize.done.back')}
+          <Kbd isOnColor>Enter</Kbd>
         </Button>
-      )}
-      {onUndo && (
-        <Button type="button" size="lg" variant="ghost" onClick={onClick(onUndo)} className="text-muted-foreground">
-          {t('memorize.undoLast')}
-        </Button>
-      )}
+        {other && (
+          <Button type="button" size="lg" variant="outline" onClick={onClick(other.onClick)}>
+            {other.text}
+          </Button>
+        )}
+        {onUndo && (
+          <Button type="button" size="lg" variant="ghost" onClick={onClick(onUndo)} className="text-muted-foreground">
+            {t('memorize.undoLast')}
+          </Button>
+        )}
+      </div>
+      {knownNote}
     </div>
   )
 
@@ -111,6 +124,7 @@ export default function Summary({ summary, settings, onMore, onUndo, onClose }: 
           <div className="mx-auto my-auto w-full max-w-[560px] py-4">
             <h2 className="text-3xl font-semibold text-foreground phone:text-[28px]">{t('memorize.done.titleNone')}</h2>
             <p className="mt-3 text-[15px] leading-relaxed text-secondary-foreground">{note ?? tomorrow}</p>
+            {summary.hasLearned && <LearnedLink className="mt-3 text-[15px]" />}
             {buttons}
           </div>
         ) : (
@@ -155,6 +169,7 @@ export default function Summary({ summary, settings, onMore, onUndo, onClose }: 
                 className="mt-2 text-[15px] leading-relaxed text-muted-foreground tabular-nums"
               />
             )}
+            {summary.hasLearned && <LearnedLink className="mt-2 text-[15px]" />}
             {buttons}
           </div>
         )}

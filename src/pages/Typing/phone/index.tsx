@@ -107,6 +107,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const loopCountRef = useRef(0)
   const isTypingRef = useRef(isTyping)
   isTypingRef.current = isTyping
+  /** From the touch that starts the practice until the page knows of it. A render in between still has the old state. */
+  const isStartingRef = useRef(false)
   const [version, draw] = useReducer((old: number) => old + 1, 0)
   const [isPeeking, setIsPeeking] = useState(false)
 
@@ -326,12 +328,15 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const hasBegunRef = useRef(false)
   const onTouch = useStableCallback((now: number) => {
     hasBegunRef.current = true
-    if (!isTypingRef.current) {
+    if (!isTypingRef.current && !isStartingRef.current) {
       isStartTouchRef.current = isListening && attemptRef.current?.typing.times.length === 0
-      isTypingRef.current = true
+      isStartingRef.current = true
       // Before the time of this key is noted, not when the page knows that the practice goes on.
       endBreak(now)
-      later.add(() => dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true }))
+      later.add(() => {
+        isStartingRef.current = false
+        dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true })
+      })
     }
     later.add(() => {
       playKeySound()
@@ -417,7 +422,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const skippedChapters = useSkippedChapters()
   const isFirstRecall = isDictation && !hasPeeked
   const toast = markedWord ? (
-    <UndoToast text={t('knownWords.added', { word: markedWord.name })} onUndo={undoMarked} />
+    <UndoToast text={t('knownWords.addedShort', { word: markedWord.name })} onUndo={undoMarked} />
   ) : movedOn && !isRevealed ? (
     <UndoToast text={movedOn.text} action={movedOn.back?.text} onUndo={movedOn.back?.goBack} />
   ) : skippedChapters ? (

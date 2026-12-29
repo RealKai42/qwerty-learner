@@ -20,6 +20,7 @@ import {
   waitForResults,
 } from './phone-helpers'
 import { type Page, expect, test } from './setup'
+import { expectClear } from './toast-helpers'
 import { readFileSync } from 'node:fs'
 
 test.use(PHONE_OPTIONS)
@@ -301,6 +302,7 @@ test('a text of the user is cleaned, typed, deleted and brought back', async ({ 
   await page.getByRole('button', { name: 'My sun：更多' }).tap()
   await sheet(page).getByRole('button', { name: '删除' }).tap()
   await expect(goOnCard(page)).toHaveCount(0)
+  await expectClear(page, '撤销')
   await page.getByRole('button', { name: '撤销' }).tap()
   await expect(goOnCard(page)).toContainText('My sun')
   expect((await readRecords(page)).length).toBe(1)
