@@ -316,6 +316,19 @@ test.describe('on a phone', () => {
     await expect.poll(async () => (await readTable(page, 'wordRecords')).map(({ wrongCount }) => wrongCount)).toEqual([0])
   })
 
+  test('only the first touch starts the sound, also when the next one comes before the page is drawn', async ({ page }) => {
+    await openWords(page, WORDS, { isListening: true })
+    await expect.poll(() => readPhoneWord(page)).toBe(hidden('cancel'))
+    // A slow phone.
+    await page.evaluate(() => {
+      const { requestAnimationFrame } = window
+      window.requestAnimationFrame = (run) => window.setTimeout(() => requestAnimationFrame(run), 300)
+    })
+    await touchKey(page, 'x')
+    await touchKeys(page, 'cancel')
+    await expect.poll(() => readTable(page, 'wordRecords')).toMatchObject([{ word: 'cancel', wrongCount: 0 }])
+  })
+
   test('a mistake brings the meaning, and the third one the word', async ({ page }) => {
     await openWords(page, WORDS, { isListening: true })
     // A touch before the words are there is lost.

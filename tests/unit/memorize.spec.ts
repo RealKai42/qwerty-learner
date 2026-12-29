@@ -1,5 +1,6 @@
 import type { ICardRecord } from '@/utils/db/cards'
 import { readGivenAnswers } from '@/utils/memorize/answers'
+import { listLearned, searchLearned } from '@/utils/memorize/learned'
 import type { StudiedWord } from '@/utils/memorize/plan'
 import { countNewWords, estimateDays, makePlan, pickReviews, putBack } from '@/utils/memorize/plan'
 import type { DayResult } from '@/utils/memorize/schedule'
@@ -283,5 +284,50 @@ test.describe('how long a dictionary takes', () => {
     expect(estimateDays(learned(800, 801, 999, 1000), 300, 10, 1000)).toEqual({ days: 30, isMeasured: false })
     // Ten words, a week ago.
     expect(estimateDays(learned(...Array(10).fill(992)), 300, 10, 1000)).toEqual({ days: 30, isMeasured: false })
+  })
+})
+
+test.describe('the list of the learned words', () => {
+  const word = (name: string, lastDay: number, dueDay: number, today?: StudiedWord['today']): StudiedWord => ({
+    word: name,
+    dict: 'cet4',
+    mistakeCount: 0,
+    state: { ...(replay([right(lastDay)]) as NonNullable<ReturnType<typeof replay>>), dueDay },
+    today,
+  })
+
+  test('the next ones come first, and a word that was never asked is not there', () => {
+    const studied = [
+      word('later', TODAY - 1, TODAY + 40),
+      { word: 'copied', dict: 'cet4', mistakeCount: 0 },
+      word('soon', TODAY - 3, TODAY + 1),
+      word('soonToo', TODAY - 1, TODAY + 1),
+      word('overdue', TODAY - 20, TODAY - 10),
+      word('forgotten', TODAY, TODAY + 1, { isRecalled: false, askedAs: 'look', isFirstDay: true }),
+      word('done', TODAY, TODAY + 2, { isRecalled: true, askedAs: 'look', isFirstDay: true }),
+    ]
+    expect(listLearned(studied, TODAY).map(({ word, days }) => [word, days])).toEqual([
+      ['forgotten', 0],
+      ['overdue', 0],
+      ['soonToo', 1],
+      ['soon', 1],
+      ['done', 2],
+      ['later', 40],
+    ])
+  })
+
+  test('a search looks at the start of the words first, and then at the meanings', () => {
+    const rows = [
+      { word: 'unable', meaning: '不能的' },
+      { word: 'skill', meaning: '能力' },
+      { word: 'ability', meaning: '能力，able 的名词' },
+      { word: 'ablest', meaning: '' },
+      { word: 'Able', meaning: '能干的' },
+    ]
+    const find = (query: string) => searchLearned(rows, query).map(({ word }) => word)
+    expect(find(' able ')).toEqual(['Able', 'ablest', 'unable', 'ability'])
+    expect(find('能力')).toEqual(['skill', 'ability'])
+    expect(find(' ')).toHaveLength(5)
+    expect(find('xyz')).toEqual([])
   })
 })

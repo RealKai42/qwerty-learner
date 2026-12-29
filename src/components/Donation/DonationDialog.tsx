@@ -16,9 +16,11 @@ import { donationDialogAtom, donationHistoryAtom } from './store'
 import { toTown } from './town'
 import type { Donation, DonationProps } from './useDonation'
 import { useDonation } from './useDonation'
+import { useIsLow } from '@/components/phone/useIsLow'
 import { Button } from '@/components/ui/button'
 import { Dialog, DialogContent as WindowContent } from '@/components/ui/dialog'
 import { ICON_BUTTON } from '@/components/ui/styles'
+import { useFreePlace } from '@/hooks/useFreePlace'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { useIsTouchDevice } from '@/hooks/useNeedsKeyboard'
 import { useAtom, useAtomValue, useStore } from 'jotai'
@@ -258,9 +260,15 @@ function ComputerDonation({ source, scene, amount: chosenAmount, stats, isOpen, 
 function Goodbye({ stats }: { stats: PracticeStats }) {
   const { t } = useTranslation()
   const art = useMemo(() => townArt(toTown(stats), { night: true, beacon: true }), [stats])
+  const isPhone = useIsPhone()
+  const isLow = useIsLow()
+  const ref = useRef<HTMLDivElement>(null)
+  const top = useFreePlace(ref, isPhone ? (isLow ? 96 : 176) : 24, true)
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-6 z-50 flex justify-center px-4 phone:bottom-44 low:phone:bottom-24">
+    <div className="pointer-events-none fixed inset-x-0 top-0 z-50 flex justify-center px-4" style={{ top }}>
       <div
+        ref={ref}
+        data-toast
         role="status"
         className={`${styles.goodbye} flex items-center gap-3 rounded-2xl bg-card py-2.5 pr-[22px] pl-3.5 text-[15px] text-foreground shadow-[0_10px_34px_rgb(16_12_50/0.24)]`}
       >

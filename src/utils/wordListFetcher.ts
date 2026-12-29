@@ -1,6 +1,6 @@
 import { CUSTOM_URL, parseCustomUrl } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
-import type { Word, WordExamples, WordNotes } from '@/typings'
+import type { Word, WordExamples, WordNotes, WordSenses } from '@/typings'
 
 /**
  * A full-width mark such as ， or ； has its own blank half. Many dictionaries put a space after it as well, and the gap
@@ -47,8 +47,15 @@ export function getNotesUrl(dictId: string): string | undefined {
   return `/notes/${encodeURIComponent(dictId)}.${WORD_NOTES.version}.json`
 }
 
+/** The common meanings of the words of a dictionary, with a sentence each. */
+export function getSensesUrl(dictId: string): string | undefined {
+  if (!supportsExampleResources(dictId) || WORD_SENSES.without.includes(dictId)) return undefined
+  return `/senses/${encodeURIComponent(dictId)}.${WORD_SENSES.version}.json`
+}
+
 export const examplesFetcher = (url: string) => fetchJson<WordExamples>(url)
 export const notesFetcher = (url: string) => fetchJson<WordNotes>(url)
+export const sensesFetcher = (url: string) => fetchJson<WordSenses>(url)
 
 export async function wordListFetcher(url: string): Promise<Word[]> {
   // The words of a dictionary of the user are in this browser.

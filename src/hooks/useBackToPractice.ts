@@ -13,7 +13,7 @@ export type PageLocationState = {
   from?: PracticePath
   /** How many steps the practice lies behind in the history. Unknown when the address was typed in. */
   depth?: number
-  /** How many steps the cards lie behind, for the gallery that was opened from them to choose another dictionary. */
+  /** How many steps the cards lie behind, for a page that was opened from them: the gallery, or the list of the learned words. */
   cardsDepth?: number
 }
 

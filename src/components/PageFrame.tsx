@@ -24,12 +24,25 @@ type PageFrameProps = {
   /** One small button after the other actions. On a phone, it is at the end of the line of the title. */
   sideAction?: ReactNode
   onClose: () => void
+  /** Where the button that closes the page leads, unless it is the practice. */
+  closeText?: string
   children: ReactNode
 }
 
 /** The title and the content of a page in the shell, beside the sidebar. */
-export default function PageFrame({ title, tabTitle = title, meta, actions, sideAction, mainAction, onClose, children }: PageFrameProps) {
+export default function PageFrame({
+  title,
+  tabTitle = title,
+  meta,
+  actions,
+  sideAction,
+  mainAction,
+  onClose,
+  closeText,
+  children,
+}: PageFrameProps) {
   const { t } = useTranslation()
+  const closeLabel = closeText ?? t('common.backToPractice')
   useDocumentTitle(tabTitle)
   const isPhone = useIsPhone()
 
@@ -38,7 +51,7 @@ export default function PageFrame({ title, tabTitle = title, meta, actions, side
       <div className="relative flex min-h-0 w-full flex-1 flex-col px-column">
         {/* The arrow does not fill its button, and is what stands at the edge. */}
         <header className="-mx-column flex h-12 shrink-0 items-center pr-[calc(var(--gutter)-11px)] pl-[calc(var(--gutter)-17px)]">
-          <button type="button" aria-label={t('common.backToPractice')} onClick={onClose} className={PHONE_ICON_BUTTON}>
+          <button type="button" aria-label={closeLabel} onClick={onClose} className={PHONE_ICON_BUTTON}>
             <IconChevronLeft className="h-6 w-6" />
           </button>
           <h1 className="min-w-0 truncate text-[17px] font-semibold text-foreground">{title}</h1>
@@ -66,8 +79,8 @@ export default function PageFrame({ title, tabTitle = title, meta, actions, side
           {actions}
           {sideAction}
           {mainAction}
-          <Tooltip content={t('common.backToPractice')} hotkey="esc" placement="bottom" className="ml-1">
-            <button type="button" aria-label={t('common.backToPractice')} onClick={onClose} className={ICON_BUTTON}>
+          <Tooltip content={closeLabel} hotkey="esc" placement="bottom" className="ml-1">
+            <button type="button" aria-label={closeLabel} onClick={onClose} className={ICON_BUTTON}>
               <IconX className="h-5 w-5" />
             </button>
           </Tooltip>
@@ -83,11 +96,13 @@ type EmptyMessageProps = {
   detail: string
   /** With it, the page offers the way to the practice that fills it. */
   onPractice?: () => void
+  /** The name of the button for it, where it leads to another kind of practice. */
+  practiceText?: string
   /** The picture above the text. */
   art?: EmptyArtKind
 }
 
-export function EmptyMessage({ title, detail, onPractice, art }: EmptyMessageProps) {
+export function EmptyMessage({ title, detail, onPractice, practiceText, art }: EmptyMessageProps) {
   const { t } = useTranslation()
   const isPhone = useIsPhone()
   return (
@@ -112,7 +127,7 @@ export function EmptyMessage({ title, detail, onPractice, art }: EmptyMessagePro
       {isPhone && <ImportHint />}
       {onPractice && (
         <Button type="button" onClick={onPractice} variant="secondary" className="mt-3 phone:h-11 phone:px-6 phone:text-[17px]">
-          {t('common.goPractice')}
+          {practiceText ?? t('common.goPractice')}
         </Button>
       )}
     </div>

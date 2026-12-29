@@ -1872,6 +1872,26 @@
       "months_one": "1 month",
       "months_other": "{{count}} months",
       "learnedOnly": "{{learned}} / {{total}} words learned"
-    }
+    },
+    "list": {
+      "title": "Learned words",
+      "sorted": "Sorted by next review",
+      "search": "Search words or meanings",
+      "clear": "Clear the search",
+      "found": "{{total}} found",
+      "none": "Nothing found for “{{query}}”",
+      "noneDetail": "Only words that you were asked for on cards or typed from memory are here.",
+      "due": "Due now",
+      "tomorrow": "Tomorrow",
+      "inDays_one": "In {{count}} day",
+      "inDays_other": "In {{count}} days",
+      "next": "Next review: {{date}}",
+      "empty": "No learned words yet",
+      "emptyDetail": "The words that you were asked for on cards come here, with the day of their next review.",
+      "begin": "Go to the cards",
+      "back": "Back to the cards",
+      "unavailable": "The records could not be read"
+    },
+    "senses": "Common meanings"
   }
 }

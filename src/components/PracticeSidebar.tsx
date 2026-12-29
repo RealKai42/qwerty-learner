@@ -115,7 +115,8 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
         Icon={IconMemorize}
         text={t('sidebar.memorize')}
         label={t('memorize.title')}
-        current={isAtMemorize ? 'page' : undefined}
+        // The list of the learned words belongs to it.
+        current={isAtMemorize ? 'page' : pathname === '/learned-words' ? 'true' : undefined}
         state={isAtMemorize ? state : nextPageState}
         preload={MemorizePage.preload}
       />

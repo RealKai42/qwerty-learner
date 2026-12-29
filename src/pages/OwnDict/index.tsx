@@ -2,6 +2,7 @@ import AddWord from './AddWord'
 import ExportMenu from './ExportMenu'
 import WordRow from './WordRow'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
+import ToastRow from '@/components/ToastRow'
 import UndoToast from '@/components/UndoToast'
 import { Button } from '@/components/ui/button'
 import { SearchField } from '@/components/ui/search-field'
@@ -157,14 +158,7 @@ function Editor({ id, name, rows, onClose }: { id: string; name: string; rows: I
           </ol>
         )}
       </div>
-      <div className="flex flex-wrap items-center gap-3 pt-3 pb-2">
-        <Button type="button" variant="ghost" onClick={() => navigate('/gallery', { state: { ...nextPageState, shelfOf: id } })}>
-          {t('ownDict.toGallery')}
-        </Button>
-        <span className="text-[13px] text-muted-foreground">{t('ownDict.savedAtOnce')}</span>
-        <DeleteDict id={id} name={name} />
-      </div>
-      <div role="status" className="pointer-events-none absolute inset-x-0 bottom-16 flex justify-center">
+      <ToastRow>
         {removed && (
           <UndoToast
             text={t('ownDict.removed', { word: removed.name })}
@@ -174,6 +168,13 @@ function Editor({ id, name, rows, onClose }: { id: string; name: string; rows: I
             }}
           />
         )}
+      </ToastRow>
+      <div className="flex flex-wrap items-center gap-3 pt-3 pb-2">
+        <Button type="button" variant="ghost" onClick={() => navigate('/gallery', { state: { ...nextPageState, shelfOf: id } })}>
+          {t('ownDict.toGallery')}
+        </Button>
+        <span className="text-[13px] text-muted-foreground">{t('ownDict.savedAtOnce')}</span>
+        <DeleteDict id={id} name={name} />
       </div>
     </PageFrame>
   )

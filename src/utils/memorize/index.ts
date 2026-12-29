@@ -1,4 +1,6 @@
 import { readGivenAnswers } from './answers'
+import type { LearnedWord } from './learned'
+import { listLearned } from './learned'
 import type { AskedAs, Plan, PlanWord, StudiedWord } from './plan'
 import { estimateDays, makePlan, pickReviews } from './plan'
 import type { CardState, DayResult } from './schedule'
@@ -234,7 +236,16 @@ export async function loadReviews(count: number, exclude: ReadonlySet<string>): 
   return words
 }
 
+/** Every word that was asked, on the cards or from memory in a chapter, with the day that it comes back. */
+export async function readLearned(): Promise<{ today: number; words: LearnedWord[] }> {
+  const today = toDay(new Date())
+  const { studied } = await readStudied(today)
+  return { today, words: listLearned(studied, today) }
+}
+
 export type DaySummary = {
+  /** Whether there is a word for the list of the learned ones. */
+  hasLearned: boolean
   /** Words that were asked today, and how many of them were remembered at the first try. */
   todayCount: number
   recalledCount: number
@@ -284,6 +295,7 @@ export async function readSummary(settings: PlanSettings): Promise<DaySummary> {
       }
     : undefined
   return {
+    hasLearned: learned.size > 0,
     progress,
     todayCount: asked.length,
     recalledCount: asked.filter(isRecalled).length,

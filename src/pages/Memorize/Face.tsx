@@ -16,9 +16,11 @@ import { hotkeyConfigAtom, phoneticConfigAtom, pronunciationConfigAtom } from '@
 import { useIsInWordBook, useToggleWordBook } from '@/utils/db/word-book'
 import type { CardWord } from '@/utils/memorize'
 import noop from '@/utils/noop'
+import { getSensesUrl, sensesFetcher } from '@/utils/wordListFetcher'
 import { useAtomValue } from 'jotai'
 import { useMemo, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
+import useSWR from 'swr'
 
 /** The word is as wide as this at most, on a computer. */
 const WIDTH = 640
@@ -33,6 +35,14 @@ type FaceProps = {
   onFlip: () => void
 }
 
+/** The common meanings of a word, when it has several. The file comes with the front, so that it is there for the back. */
+function useSenses(dictId: string, name: string) {
+  const { data } = useSWR(getSensesUrl(dictId) ?? null, sensesFetcher, { revalidateOnFocus: false })
+  const senses = data?.[name]
+  // Every object has a "constructor", also without such a word.
+  return Array.isArray(senses) ? senses : undefined
+}
+
 /** One card. The word keeps its place in all phases, and the rest comes below it. */
 export default function Face({ word, phase, typed, status, isRight, onFlip }: FaceProps) {
   const { t } = useTranslation()
@@ -40,6 +50,7 @@ export default function Face({ word, phase, typed, status, isRight, onFlip }: Fa
   const isLow = useIsLow()
   const { typing, version, wrong, shakeCount } = typed
   const { example } = useDictExample(word.dict, word.name)
+  const senses = useSenses(word.dict, word.name)
   const { note } = useDictNote(word.dict, word.name, undefined, true)
   const isPhoneticOpen = useAtomValue(phoneticConfigAtom).isOpen
   const isAutoPlay = useAtomValue(pronunciationConfigAtom).isOpen
@@ -69,7 +80,7 @@ export default function Face({ word, phase, typed, status, isRight, onFlip }: Fa
   const kind = word.again ? 'again' : word.kind
   return (
     <div
-      className={`mx-auto w-full max-w-[640px] flex-1 pb-3 text-center low:flex low:flex-col low:pb-1 ${isTyping && isPhone ? 'pt-1' : 'pt-[clamp(8px,calc((100vh-640px)*0.4),96px)] phone:pt-[clamp(4px,calc((100svh-600px)*0.35),64px)]'}`}
+      className={`mx-auto w-full max-w-[640px] flex-1 text-center low:flex low:flex-col ${isTyping && isPhone ? 'pt-1 pb-3 low:pb-1' : 'pt-[clamp(8px,calc((100vh-640px)*0.4),96px)] pb-6 phone:pt-[clamp(4px,calc((100svh-600px)*0.35),64px)]'}`}
       // On a phone, the whole card is a button. A reader of the screen has the one below it.
       onClick={isPhone && isFront ? onFlip : undefined}
     >
@@ -135,7 +146,29 @@ export default function Face({ word, phase, typed, status, isRight, onFlip }: Fa
           ))}
         </div>
       )}
-      {example && (
+      {isOpen && senses && (
+        <ul
+          aria-label={t('memorize.senses')}
+          className="mx-auto mt-4 flex max-w-[560px] flex-col gap-4 text-left text-lg phone:mt-3 phone:gap-3 phone:px-5 phone:text-[17px] low:phone:mt-1 low:phone:px-0 low:phone:text-base"
+        >
+          {senses.map(({ pos, zh, enZh, ...sentence }) => (
+            <li key={sentence.en}>
+              <p lang="zh-CN" className="mb-0.5 text-[0.8em] font-medium text-foreground">
+                {pos} {zh}
+              </p>
+              <ExampleText
+                example={{ ...sentence, zh: enZh }}
+                word={word.name}
+                showTrans
+                isWordHidden={false}
+                inlineNotes={false}
+                action={sentence.en === example?.en ? exampleButton : undefined}
+              />
+            </li>
+          ))}
+        </ul>
+      )}
+      {example && !(isOpen && senses) && (
         <div className="mx-auto mt-4 max-w-[560px] text-lg phone:mt-3 phone:px-5 phone:text-[17px] low:phone:mt-1 low:phone:px-0 low:phone:text-base">
           <ExampleText
             example={example}
