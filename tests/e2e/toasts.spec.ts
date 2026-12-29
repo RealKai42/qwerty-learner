@@ -1,6 +1,6 @@
 import { START, addData, entry, wordRecord } from './backup-helpers'
 import { ID, dict, words, writeDicts } from './custom-dict-helpers'
-import { PHONE, PHONE_OPTIONS, emulatePhone, openWords, setBefore } from './phone-helpers'
+import { PHONE, PHONE_OPTIONS, currentLine, emulatePhone, openWords, setBefore } from './phone-helpers'
 import { type Page, expect, readWord, test } from './setup'
 import { expectClear, findCovered, toast } from './toast-helpers'
 
@@ -114,6 +114,21 @@ for (const { name, size, isPhone } of devices) {
         await openWords(page, ['cancel', 'remote', 'govern'])
         await page.getByRole('button', { name: '标为熟悉' }).tap()
         await expectClear(page, '撤销')
+      })
+
+      test('the hint for a hidden word in the sentences', async ({ page }) => {
+        const examples = {
+          cancel: { en: "I can't cancel it.", zh: '我取消不了。' },
+          explosive: { en: 'It is explosive.', zh: '它会爆炸。' },
+          numerous: { en: 'We made numerous calls.', zh: '我们打了很多电话。' },
+        }
+        await setBefore(page, { sentenceConfig: { hint: 'cloze' } })
+        await page.route('**/examples/cet4.*.json', (route) => route.fulfill({ json: examples }))
+        await page.goto('/sentences')
+        await expectClear(page, '按住横线看一眼')
+        // Its usual place is above the buttons, where there is room for it.
+        const line = (await currentLine(page).boundingBox())!
+        if (size.height > size.width) expect((await toast(page).boundingBox())!.y).toBeGreaterThan(line.y + line.height)
       })
     } else {
       test('a word that is removed from an own dictionary', async ({ page }) => {

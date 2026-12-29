@@ -172,6 +172,8 @@ export default function PhoneFlow({ typer, getLine, heading, onNext, onPeek }: P
                 data-testid="sentence"
                 data-mode={mode}
                 aria-current={isCurrent || undefined}
+                data-keep-clear={isCurrent || undefined}
+                data-may-cover={isCurrent ? undefined : true}
                 className={classNames(styles.line, {
                   [styles.now]: isCurrent,
                   [styles.next]: isNext,
