@@ -130,6 +130,16 @@ async function readKnown(): Promise<ICardRecord[]> {
 
 let pendingRead: Promise<unknown> = Promise.resolve()
 
+/** After a merge, or when one is taken back. As many other records can have come instead, so their number does not tell. */
+function forgetKnown() {
+  // A read that is on its way would put back what it has read.
+  pendingRead = pendingRead
+    .catch(() => undefined)
+    .then(() => {
+      known = []
+    })
+}
+
 /** All records, also those that could not be saved yet. Throws when the database can't be read. */
 export async function readAllCards(): Promise<ICardRecord[]> {
   // One after the other, or a slower reader would put back what it has read.
@@ -165,12 +175,14 @@ export async function findMissingCards(records: ICardRecord[]): Promise<ICardRec
 
 /** Adds the records that are not here yet, all or none, and returns their ids. The current ones are never changed. */
 export async function addMissingCards(records: ICardRecord[]): Promise<string[]> {
-  return cardDB.transaction('rw', cardDB.records, async () => {
+  const ids = await cardDB.transaction('rw', cardDB.records, async () => {
     const missing = await findMissingCards(records)
     await cardDB.records.bulkAdd(missing)
     if (missing.length > 0) noteRemaining({ cards: await cardDB.records.count() })
     return missing.map(({ id }) => id)
   })
+  forgetKnown()
+  return ids
 }
 
 /** Takes the records away again. A second time changes nothing. */
@@ -179,5 +191,6 @@ export async function removeCards(ids: string[]) {
     await cardDB.records.bulkDelete(ids)
     return cardDB.records.count()
   })
+  forgetKnown()
   noteRemaining({ cards: left })
 }
