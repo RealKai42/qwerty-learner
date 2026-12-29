@@ -50,7 +50,7 @@ export default function WordDictationSwitcher() {
         label={t('dictation.mode')}
         isOn={isOpen}
         buttonClassName="w-4! min-w-0! px-0!"
-        button={<IconChevronDown className="h-3.5 w-3.5" />}
+        button={<IconChevronDown className={`h-3.5 w-3.5 ${isOpen ? '' : 'text-faint-foreground'}`} />}
       >
         <RadioList
           title={t('dictation.mode')}

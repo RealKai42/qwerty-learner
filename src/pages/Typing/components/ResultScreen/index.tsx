@@ -1,5 +1,6 @@
 import { useResults } from '../../hooks/useResults'
 import { beginIgnoringRepeatSpace } from '../../repeatSpace'
+import { getAccuracy } from '../../store'
 import ShareButton from '../ShareButton'
 import { MissedWordNotesSource } from '../WordPanel/components/Example'
 import BackupReminder from './BackupReminder'
@@ -137,15 +138,16 @@ const ResultScreen = () => {
           aria-label={t('result.label')}
           className="relative w-full max-w-4xl rounded-3xl bg-card px-9 pt-8 pb-9 text-foreground shadow-2xl shadow-indigo-200/60 has-data-backup-line:[--line-below:3.5rem] dark:shadow-black/40"
         >
-          <button
-            type="button"
-            className={`absolute top-5 right-5 ${ICON_BUTTON}`}
-            onClick={exit}
-            aria-label={t('common.close')}
-            title={isDailyReview ? t('common.close') : t(isReviewMode ? 'result.exitReview' : 'result.closeHint')}
+          <Tooltip
+            content={isDailyReview ? t('common.close') : t(isReviewMode ? 'result.exitReview' : 'result.closeHint')}
+            hotkey="esc"
+            placement="bottom"
+            className="absolute top-5 right-5"
           >
-            <IconX className="h-5 w-5" />
-          </button>
+            <button type="button" className={ICON_BUTTON} onClick={exit} aria-label={t('common.close')}>
+              <IconX className="h-5 w-5" />
+            </button>
+          </Tooltip>
 
           <h2 className="px-10 text-center text-[22px] leading-8 text-balance">
             {getDictionaryName(currentDictInfo)}{' '}
@@ -163,10 +165,10 @@ const ResultScreen = () => {
           <div className="mt-7 flex gap-3 [--panel-height:clamp(15.5rem,calc(100vh-14.5rem-var(--line-below,0rem)),26rem)]">
             <dl className="flex shrink-0 flex-col justify-between gap-3">
               <RemarkRing
-                value={practicedCount === 0 ? '–' : state.timerData.accuracy}
+                value={practicedCount === 0 ? '–' : getAccuracy(state.chapterData)}
                 format={(value) => `${Math.round(value)}%`}
                 name={t('result.accuracy')}
-                percentage={practicedCount === 0 ? 0 : state.timerData.accuracy}
+                percentage={practicedCount === 0 ? 0 : getAccuracy(state.chapterData)}
               />
               <RemarkRing value={state.timerData.time} format={(value) => formatDuration(Math.round(value))} name={t('result.time')} />
               <RemarkRing value={state.timerData.wpm} name="WPM" />

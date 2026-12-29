@@ -59,7 +59,7 @@ export default function Setting() {
           isClosingRef.current = false
         }}
         className={`${TOOL_BUTTON} ${TOOL_OFF}`}
-        title={t('settings.open')}
+        aria-label={t('settings.open')}
       >
         <IconSettings className={TOOL_ICON} />
       </button>

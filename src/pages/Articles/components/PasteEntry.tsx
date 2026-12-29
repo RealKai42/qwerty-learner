@@ -2,6 +2,7 @@ import { countWords } from '../cleanText'
 import { parseDraft } from '../draft'
 import type { PasteDraft } from '../pasteDraft'
 import { findOwnName } from '../pasteDraft'
+import Tooltip from '@/components/Tooltip'
 import { Shortcut } from '@/components/ui/kbd'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { CTRL } from '@/utils'
@@ -49,15 +50,11 @@ export default function PasteEntry({ draft, onOpen, onDiscard }: PasteEntryProps
         )}
       </button>
       {name && (
-        <button
-          type="button"
-          className={ICON_BUTTON}
-          aria-label={t('article.paste.discard')}
-          title={t('article.paste.discard')}
-          onClick={onDiscard}
-        >
-          <IconX className="h-4 w-4" />
-        </button>
+        <Tooltip content={t('article.paste.discard')}>
+          <button type="button" className={ICON_BUTTON} aria-label={t('article.paste.discard')} onClick={onDiscard}>
+            <IconX className="h-4 w-4" />
+          </button>
+        </Tooltip>
       )}
     </div>
   )
