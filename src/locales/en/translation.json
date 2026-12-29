@@ -1093,6 +1093,7 @@
     "add": "Mark as known",
     "addHint": "Mark as known and skip from now on",
     "remove": "No longer known",
+    "addedShort": "“{{word}}” is marked as known",
     "added": "Marked “{{word}}” as known. Later chapters will skip it",
     "removed": "“{{word}}” is no longer known",
     "skipped": "{{total}} words, {{skipped}} known ones skipped",

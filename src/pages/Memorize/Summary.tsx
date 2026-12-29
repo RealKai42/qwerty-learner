@@ -89,11 +89,13 @@ export default function Summary({ summary, settings, known, onMore, onUndo, onCl
         : undefined
 
   const knownNote = known && (
-    <p role="status" className="mt-3 text-[13px] text-muted-foreground phone:mt-0 phone:mb-2 phone:text-center low:mb-1">
+    <p role="status" className="mt-3 text-[13px] text-muted-foreground">
       {t('memorize.knownDone', { word: known })}
     </p>
   )
-  const buttons = !isPhone && (
+  const buttons = isPhone ? (
+    knownNote
+  ) : (
     <div className="mt-7">
       <div className="flex gap-3">
         <Button type="button" size="lg" onClick={onClick(onClose)} className="gap-2">
@@ -174,7 +176,6 @@ export default function Summary({ summary, settings, known, onMore, onUndo, onCl
       </div>
       {isPhone && (
         <Bottom>
-          {knownNote}
           <div className="flex gap-2.5">
             {other && (
               <button type="button" className={PHONE_BUTTON} onClick={onClick(other.onClick)}>

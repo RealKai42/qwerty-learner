@@ -422,7 +422,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const skippedChapters = useSkippedChapters()
   const isFirstRecall = isDictation && !hasPeeked
   const toast = markedWord ? (
-    <UndoToast text={t('knownWords.added', { word: markedWord.name })} onUndo={undoMarked} />
+    <UndoToast text={t('knownWords.addedShort', { word: markedWord.name })} onUndo={undoMarked} />
   ) : movedOn && !isRevealed ? (
     <UndoToast text={movedOn.text} action={movedOn.back?.text} onUndo={movedOn.back?.goBack} />
   ) : skippedChapters ? (
