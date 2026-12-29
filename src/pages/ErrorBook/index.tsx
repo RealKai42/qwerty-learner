@@ -10,6 +10,7 @@ import BackToDictionaryButton from '@/components/BackToDictionaryButton'
 import LanguageTabs from '@/components/LanguageTabs'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
 import PracticeListButtons from '@/components/PracticeListButtons'
+import ToastRow from '@/components/ToastRow'
 import UndoToast from '@/components/UndoToast'
 import SelectBox from '@/components/ui/select-box'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
@@ -266,18 +267,8 @@ export default function ErrorBook() {
             ))}
           </ul>
         )}
+        <ToastRow>{deleted && <UndoToast text={t('errorBook.deleted', { word: deleted.group.word })} onUndo={undoDelete} />}</ToastRow>
         {totalPages > 1 && <Pagination className="pt-2" page={currentPage} setPage={setPage} totalPages={totalPages} />}
-        {/* On a phone, over the line of the main button, and of the buttons that turn the page. */}
-        <div
-          role="status"
-          className={`pointer-events-none absolute inset-x-0 bottom-16 flex justify-center ${
-            totalPages > 1
-              ? 'phone:bottom-[calc(141px+env(safe-area-inset-bottom))]'
-              : 'phone:bottom-[calc(89px+env(safe-area-inset-bottom))]'
-          }`}
-        >
-          {deleted && <UndoToast text={t('errorBook.deleted', { word: deleted.group.word })} onUndo={undoDelete} />}
-        </div>
       </PageFrame>
       <RowDetail currentRowDetail={currentRowDetail} allRecords={sortedRecords} />
     </>

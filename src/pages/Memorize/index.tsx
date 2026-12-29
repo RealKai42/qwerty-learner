@@ -106,7 +106,14 @@ export default function MemorizePage() {
           }}
         />
       ) : (
-        <Summary summary={session.summary} settings={settings} onMore={more} onUndo={lastStep && undoLast} onClose={close} />
+        <Summary
+          summary={session.summary}
+          settings={settings}
+          onMore={more}
+          known={lastStep?.known?.name}
+          onUndo={lastStep && undoLast}
+          onClose={close}
+        />
       )}
     </PageFrame>
   )

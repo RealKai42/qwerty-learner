@@ -1,5 +1,6 @@
 import { closeData, merge, openData, openDevice, saveBackup, undoButton } from './backup-helpers'
 import { type Page, expect, readWord, test } from './setup'
+import { expectClear } from './toast-helpers'
 
 const readStorage = (page: Page, key: string) => page.evaluate((key) => JSON.parse(localStorage.getItem(key) ?? 'null'), key)
 
@@ -151,6 +152,7 @@ test('the message comes only after a change of the chapter, and starting over ca
   await chooseChapter(page, 2)
   await chooseChapter(page, 1)
   await expect.poll(() => readWord(page)).toBe(first)
+  await expectClear(page, '从头开始')
   await page.getByRole('button', { name: '从头开始' }).click()
   await expect.poll(() => readWord(page)).toBe('cancel')
   await page.getByRole('button', { name: '撤销' }).click()

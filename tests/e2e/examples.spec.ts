@@ -1,4 +1,5 @@
 import { type Page, expect, readWord, test } from './setup'
+import { expectClear } from './toast-helpers'
 import { readFileSync } from 'node:fs'
 
 const cet4Words: { name: string }[] = JSON.parse(readFileSync('public/dicts/CET4_T.json', 'utf8'))
@@ -154,6 +155,7 @@ test('examples can be hidden from the practice, taken back, and changed in the s
   await example(page).hover()
   await page.getByRole('button', { name: '隐藏例句' }).click()
   await expect(example(page)).toHaveCount(0)
+  await expectClear(page, '已隐藏例句')
   await page.getByRole('button', { name: '撤销' }).click()
   await expect(example(page)).toBeVisible()
 

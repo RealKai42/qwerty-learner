@@ -125,15 +125,18 @@ function CardOnShow({ session, cards, word }: CardProps) {
   }, [onKeyDown])
 
   const status =
-    phase === 'copy'
-      ? t('memorize.copy')
-      : phase === 'spell'
-        ? t(typing.isShown ? 'memorize.shown' : 'memorize.spell')
-        : phase === 'spelled'
-          ? isRight
-            ? t('memorize.spelled', { when: inDays(days.recalled) })
-            : t('memorize.missed')
-          : undefined
+    // Not over the page, where it would cover the buttons.
+    cards.marked && typing.at === 0 && !(phase === 'spell' && typing.isShown)
+      ? t('memorize.knownDone', { word: cards.marked })
+      : phase === 'copy'
+        ? t('memorize.copy')
+        : phase === 'spell'
+          ? t(typing.isShown ? 'memorize.shown' : 'memorize.spell')
+          : phase === 'spelled'
+            ? isRight
+              ? t('memorize.spelled', { when: inDays(days.recalled) })
+              : t('memorize.missed')
+            : undefined
   const face = <Face key={turn} word={word} phase={phase} typed={typed} status={status} isRight={isRight} onFlip={onClick(flip)} />
 
   if (isPhone && isTyping)
@@ -174,7 +177,10 @@ function CardOnShow({ session, cards, word }: CardProps) {
   return (
     <>
       <Progress label={t('memorize.progress')} value={doneCount} max={total} className="mt-3 flex-none phone:mt-0" />
-      <div ref={scrollRef} className="-mx-column flex min-h-0 flex-1 flex-col overflow-y-auto px-column not-phone:mx-0 not-phone:px-0">
+      <div
+        ref={scrollRef}
+        className="-mx-column flex min-h-0 flex-1 flex-col overflow-y-auto scroll-fade px-column not-phone:mx-0 not-phone:px-0"
+      >
         {face}
       </div>
       <Bottom>

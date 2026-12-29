@@ -32,6 +32,8 @@ type Cards = {
   undo?: LastStep
   /** How many new words are still on their way, in place of ones that the user has known. */
   comingCount: number
+  /** The word that was just marked as known. The page says so for a while. */
+  marked?: string
   /** Another number for every card, also when the same word comes again. */
   turn: number
 }
@@ -40,6 +42,8 @@ type Cards = {
 export const CLICK_PAUSE = 350
 /** A key that comes so soon after the last letter of a word, or after an answer, was not meant for the next card. */
 const KEY_PAUSE = 400
+/** How long the page says that a word is known now, in ms. */
+const MARKED_DURATION = 4000
 
 const hasLetters = ({ name }: CardWord) => /[a-z]/i.test(name)
 
@@ -122,7 +126,7 @@ export function useCards(
   const isTooSoon = (by: 'click' | 'key') => performance.now() - changedAtRef.current < (by === 'click' ? CLICK_PAUSE : KEY_PAUSE)
 
   const open = (queue: readonly CardWord[], change: Partial<Cards> = {}) => {
-    update({ queue, phase: firstPhase(queue), isRight: undefined, turn: cardsRef.current.turn + 1, ...change })
+    update({ queue, phase: firstPhase(queue), isRight: undefined, marked: undefined, turn: cardsRef.current.turn + 1, ...change })
     openedAtRef.current = performance.now()
     // The last answer can be taken back too, from the page that comes next.
     if (queue.length === 0 && cardsRef.current.comingCount === 0) finish(cardsRef.current.undo)
@@ -135,7 +139,7 @@ export function useCards(
     again: askedAs,
   })
 
-  const flip = () => cardsRef.current.phase === 'front' && update({ phase: 'back' })
+  const flip = () => cardsRef.current.phase === 'front' && update({ phase: 'back', marked: undefined })
 
   /** The answer to a card with the word in view. */
   const judge = (isRecalled: boolean) => {
@@ -186,6 +190,13 @@ export function useCards(
     }
   }, [])
 
+  const { marked, turn } = cards
+  useEffect(() => {
+    if (!marked) return
+    const timer = window.setTimeout(() => update({ marked: undefined }), MARKED_DURATION)
+    return () => window.clearTimeout(timer)
+  }, [marked, turn])
+
   /** Another new word in place of the one that the user has known. */
   const addNewWord = (known: CardWord) => {
     waitingRef.current.add(known)
@@ -210,7 +221,7 @@ export function useCards(
       cameRef.current.set(known, word.name)
       // It is still there when a later answer is taken back.
       const nextUndo = undo && undo.known !== known ? { ...undo, queue: [...undo.queue, word] } : undo
-      const change = { comingCount, undo: nextUndo }
+      const change = { comingCount, undo: nextUndo, marked: cardsRef.current.marked }
       if (queue.length === 0) open([word], change)
       else update({ queue: [...queue, word], ...change })
     })
@@ -229,10 +240,10 @@ export function useCards(
         const isNew = word.kind !== 'review'
         // A new word may have come in the meantime.
         const { queue } = cardsRef.current
-        open(queue.slice(1), { undo: { queue, known: word }, comingCount: cardsRef.current.comingCount + (isNew ? 1 : 0) })
+        const comingCount = cardsRef.current.comingCount + (isNew ? 1 : 0)
+        open(queue.slice(1), { undo: { queue, known: word }, comingCount, marked: word.name })
         if (isNew) addNewWord(word)
       }
-      showNotice(t('memorize.knownDone', { word: word.name }))
     } catch (error) {
       console.error('更新熟词时出错：', error)
       showNotice(t('wordBook.saveFailed'))

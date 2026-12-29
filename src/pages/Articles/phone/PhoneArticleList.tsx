@@ -13,6 +13,7 @@ import type { ArticleItem, ArticleListData } from '../useArticleList'
 import { hasPlace, isDone, useArticleList, useArticleListData } from '../useArticleList'
 import { useArticleSaving } from '../useArticleSaving'
 import PasteSheet from './PasteSheet'
+import ToastRow from '@/components/ToastRow'
 import UndoToast from '@/components/UndoToast'
 import PhoneFrame from '@/components/phone/PhoneFrame'
 import PhoneWaiting from '@/components/phone/PhoneWaiting'
@@ -257,8 +258,8 @@ function List({ data }: { data: ArticleListData }) {
           </>
         )}
       </div>
-      {message && (
-        <div className="pointer-events-none absolute inset-x-0 bottom-[calc(1rem+env(safe-area-inset-bottom))] z-10 flex justify-center px-column">
+      <ToastRow className="px-column not-empty:pb-[calc(0.5rem+env(safe-area-inset-bottom))]">
+        {message && (
           <UndoToast
             text={message.text}
             onUndo={() => {
@@ -266,8 +267,8 @@ function List({ data }: { data: ArticleListData }) {
               setMessage(undefined)
             }}
           />
-        </div>
-      )}
+        )}
+      </ToastRow>
       <PasteSheet
         isOpen={isPasting}
         onClose={() => setIsPasting(false)}

@@ -80,7 +80,7 @@ export default function Face({ word, phase, typed, status, isRight, onFlip }: Fa
   const kind = word.again ? 'again' : word.kind
   return (
     <div
-      className={`mx-auto w-full max-w-[640px] flex-1 pb-3 text-center low:flex low:flex-col low:pb-1 ${isTyping && isPhone ? 'pt-1' : 'pt-[clamp(8px,calc((100vh-640px)*0.4),96px)] phone:pt-[clamp(4px,calc((100svh-600px)*0.35),64px)]'}`}
+      className={`mx-auto w-full max-w-[640px] flex-1 text-center low:flex low:flex-col ${isTyping && isPhone ? 'pt-1 pb-3 low:pb-1' : 'pt-[clamp(8px,calc((100vh-640px)*0.4),96px)] pb-6 phone:pt-[clamp(4px,calc((100svh-600px)*0.35),64px)]'}`}
       // On a phone, the whole card is a button. A reader of the screen has the one below it.
       onClick={isPhone && isFront ? onFlip : undefined}
     >

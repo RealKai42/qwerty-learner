@@ -55,7 +55,8 @@ type SettingChoiceProps<T extends string> = {
 export function SettingChoice<T extends string>({ label, description, options, value, onChange }: SettingChoiceProps<T>) {
   return (
     <div className="py-2.5">
-      <div className="flex min-h-7 items-center justify-between gap-4">
+      {/* On a narrow phone, many options go under the name. */}
+      <div className="flex min-h-7 flex-wrap items-center justify-between gap-x-4 gap-y-2">
         <p className="text-[15px] text-foreground phone:text-[17px]">{label}</p>
         <Segmented label={label} options={options} value={value} onChange={onChange} />
       </div>
