@@ -3,6 +3,7 @@
 // Japanese examples & notes live in examples/ja.json (keyed by "name\tnotation" to separate homophones).
 // Code, German, Indonesian, and Kazakh examples & notes live in examples/code.json, de.json, id.json, and kk.json.
 // AI-generated default collocations & typed memory tips live in examples/notes.json, served lazily from /notes/.
+// Words with several common meanings have a sentence for each of them in examples/senses.json, served lazily from /senses/.
 // The app downloads only the files of the dictionary in use. See examples/README.md.
 const fs = require('fs')
 const path = require('path')
@@ -13,6 +14,7 @@ const LIBRARY = 'examples/en.json'
 const OTHER_MEANINGS = 'examples/other-meanings.json'
 const PHRASES = 'examples/phrases.json'
 const NOTES = 'examples/notes.json'
+const SENSES = 'examples/senses.json'
 const JA_LIBRARY = 'examples/ja.json'
 const CODE_LIBRARY = 'examples/code.json'
 const DE_LIBRARY = 'examples/de.json'
@@ -200,6 +202,58 @@ const pickSimpleLangNotes = (library, { id, url }, useDictPrefix = false, useNot
   return json === '{}' ? undefined : json
 }
 
+/** Characters that say nothing about a meaning. */
+const FILLERS = new Set('的地得使人物事者或等被把一不有在')
+const toMeaningCharacters = (text) => new Set([...text].filter((character) => /[\u4e00-\u9fff]/.test(character) && !FILLERS.has(character)))
+
+/**
+ * The common meanings of the words of a dictionary with a sentence each, as JSON, or nothing when no word has them.
+ * Only what the dictionary itself explains is there, so that a card has no meaning that its word list does not have.
+ */
+const pickSenses = (senses, library, otherMeanings, { url }) => {
+  /** The words, with all that the dictionary says about them. */
+  const words = new Map()
+  readWords(url).forEach((word) => {
+    if (!Object.hasOwn(senses, word.name)) return
+    const { trans, isShared } = words.get(word.name) ?? { trans: '', isShared: true }
+    const example = pickExample(library, otherMeanings, undefined, word)
+    words.set(word.name, {
+      trans: trans + [].concat(word.trans || []).join('；'),
+      // Otherwise the dictionary explains the word in a way that the sentence in the library does not fit.
+      isShared: isShared && example !== undefined && example.en === library[word.name]?.en,
+    })
+  })
+  const picked = {}
+  words.forEach(({ trans, isShared }, name) => {
+    if (!isShared) return
+    const known = toMeaningCharacters(trans)
+    const list = senses[name].filter(({ zh }) => [...toMeaningCharacters(zh)].some((character) => known.has(character)))
+    if (list.length < 2) return
+    picked[name] = list.map(({ pos, zh, en, enZh, form }) => {
+      if (en) return { pos, zh, en, enZh, form }
+      const example = library[name]
+      return { pos, zh, en: example.en, enZh: example.zh, form: example.form, tatoeba: example.tatoeba }
+    })
+  })
+  const json = JSON.stringify(picked)
+  return json === '{}' ? undefined : json
+}
+
+/** Vite plugin that serves lazy-loaded /senses/<dictionary id>.<version>.json for the common meanings of a word. */
+const sensesPlugin = () => {
+  const senses = readJson(SENSES)
+  const library = readJson(LIBRARY)
+  const otherMeanings = readJson(OTHER_MEANINGS)
+  const files = new Map()
+  const without = []
+  listEnglishDictionaries().forEach((dictionary) => {
+    const json = pickSenses(senses, library, otherMeanings, dictionary)
+    if (json) files.set(dictionary.id, json)
+    else without.push(dictionary.id)
+  })
+  return generatedFilesPlugin('senses', files, (version) => ({ WORD_SENSES: JSON.stringify({ version, without }) }))
+}
+
 /** Vite plugin that serves lean /examples/<dictionary id>.<version>.json, and tells the app the version. */
 const examplesPlugin = () => {
   const library = readJson(LIBRARY)
@@ -280,6 +334,7 @@ module.exports = {
   OTHER_MEANINGS,
   PHRASES,
   NOTES,
+  SENSES,
   JA_LIBRARY,
   CODE_LIBRARY,
   DE_LIBRARY,
@@ -302,4 +357,6 @@ module.exports = {
   listKazakhDictionaries,
   examplesPlugin,
   notesPlugin,
+  pickSenses,
+  sensesPlugin,
 }
