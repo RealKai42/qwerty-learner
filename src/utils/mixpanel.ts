@@ -11,6 +11,7 @@ import {
 } from '@/store'
 import type { InfoPanelType } from '@/typings'
 import type { PronunciationType } from '@/typings'
+import type { WordResult } from '@/utils/clueGuess/game'
 import { isCustomDictId } from '@/utils/db/custom-dict-db'
 import { atom, useAtomValue } from 'jotai'
 import mixpanel from 'mixpanel-browser'
@@ -42,6 +43,22 @@ export function recordMissedPracticeAction(total: number) {
  */
 export function recordFinishedText(type: 'sentences' | 'article') {
   mixpanel.track(type === 'article' ? 'Article' : 'Sentences', { $current_url: window.location.origin + window.location.pathname })
+}
+
+/**
+ * One word of the daily words is over: which question, how much help it took, and whether it was guessed. The questions are
+ * the same for everyone, and this shows which of them are too hard. It never says who plays.
+ */
+export function recordClueGuess({ word, isGuessed, hints, tier }: WordResult, isDaily: boolean) {
+  mixpanel.track('clue-guess', {
+    question: word,
+    isGuessed,
+    // The clue at which the word was guessed or given up, from 1.
+    step: hints + 1,
+    tier,
+    isDaily,
+    $current_url: window.location.origin + window.location.pathname,
+  })
 }
 
 export type analysisType = 'open'

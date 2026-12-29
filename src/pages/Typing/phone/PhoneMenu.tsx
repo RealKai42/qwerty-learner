@@ -7,8 +7,10 @@ import { SettingGroup, SettingSwitch } from '@/components/ui/setting-row'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { currentDictIdAtom, hintSoundsConfigAtom, keySoundsConfigAtom, pronunciationConfigAtom } from '@/store'
+import { clueGuessRoundsAtom } from '@/store/clueGuessAtom'
 import { sentenceConfigAtom } from '@/store/sentenceAtom'
 import { recordAnalysisAction, recordErrorBookAction } from '@/utils'
+import { ROUND_LENGTH, getDay } from '@/utils/clueGuess/rounds'
 import { INTRODUCTION_URL } from '@/utils/introduction'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import type { ComponentType } from 'react'
@@ -24,6 +26,7 @@ import IconChevronRight from '~icons/tabler/chevron-right'
 import IconKnown from '~icons/tabler/circle-check'
 import IconList from '~icons/tabler/list'
 import IconNotebook from '~icons/tabler/notebook'
+import IconDailyWords from '~icons/tabler/puzzle'
 
 /** The pages beside the practice, and the switches that are needed most. */
 export default function PhoneMenu({ isOpen, ...props }: ContentProps & { isOpen: boolean }) {
@@ -67,6 +70,7 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
 
   return (
     <>
+      <DailyWordsLink onClick={open('/daily-words')} />
       <nav className="-mx-2 grid grid-cols-4 gap-y-1">
         <Item
           Icon={IconReview}
@@ -140,6 +144,29 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
         </SettingGroup>
       </div>
     </>
+  )
+}
+
+/** On a line of its own: it is something to play, not a page about the practice. */
+function DailyWordsLink({ onClick }: { onClick: () => void }) {
+  const { t } = useTranslation()
+  const rounds = useAtomValue(clueGuessRoundsAtom)
+  const count = rounds[getDay(Date.now())]?.length ?? 0
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      className={`mb-2 flex min-h-14 w-full items-center gap-3 rounded-xl bg-brand-soft px-4 py-2 text-left active:bg-brand-soft-hover ${FOCUS_RING}`}
+    >
+      <IconDailyWords className="h-6 w-6 shrink-0 text-brand" />
+      <span className="min-w-0 flex-1">
+        <span className="block text-[17px] font-medium text-foreground">{t('dailyWords.title')}</span>
+        <span className="block text-[13px] text-muted-foreground">
+          {t(count === 0 ? 'dailyWords.menu.new' : count < ROUND_LENGTH ? 'dailyWords.menu.started' : 'dailyWords.menu.done')}
+        </span>
+      </span>
+      <IconChevronRight className="-mr-1.5 h-5 w-5 shrink-0 text-faint-foreground" />
+    </button>
   )
 }
 

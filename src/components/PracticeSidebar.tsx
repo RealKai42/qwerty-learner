@@ -3,7 +3,8 @@ import { SURFACE } from '@/components/ui/styles'
 import { useNextPageState, usePracticePath } from '@/hooks/useBackToPractice'
 import { useLeaveArticle } from '@/hooks/useLeaveArticle'
 import { seenReviewAtom, useYearReview } from '@/hooks/useYearReview'
-import { AnalysisPage, ArticlesPage, ErrorBookPage, SentencePage, WordBookPage, YearReviewPage } from '@/pages'
+import { AnalysisPage, ArticlesPage, DailyWordsPage, ErrorBookPage, SentencePage, WordBookPage, YearReviewPage } from '@/pages'
+import { hasSeenDailyWordsAtom } from '@/store/clueGuessAtom'
 import { recordAnalysisAction, recordErrorBookAction } from '@/utils'
 import { REVIEW_PATH, REVIEW_YEAR } from '@/utils/yearReview'
 import { useAtomValue } from 'jotai'
@@ -17,6 +18,7 @@ import IconChartBar from '~icons/tabler/chart-bar'
 import IconArticles from '~icons/tabler/file-text'
 import IconWords from '~icons/tabler/letter-case'
 import IconNotebook from '~icons/tabler/notebook'
+import IconDailyWords from '~icons/tabler/puzzle'
 
 const ITEM =
   'relative flex h-[52px] w-full shrink-0 flex-col items-center justify-center gap-1 rounded-lg text-[11px] leading-none transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring max-lg:[&:lang(en)]:text-[10px] lg:text-xs lg:leading-none'
@@ -74,6 +76,8 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
   const nextPageState = useNextPageState()
   const hasYearReview = useYearReview()
   const seenReview = useAtomValue(seenReviewAtom)
+  const hasSeenDailyWords = useAtomValue(hasSeenDailyWordsAtom)
+  const isAtDailyWords = pathname === '/daily-words'
 
   return (
     <div className="absolute inset-y-0 left-0 z-20 flex w-12 scrollbar-none flex-col items-center gap-1 overflow-y-auto px-0.5 pt-2 lg:w-[76px] lg:px-2 max-lg:[&:lang(en)]:w-14">
@@ -97,6 +101,18 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
           />
         ))}
       </nav>
+      <span aria-hidden="true" className={SEPARATOR} />
+      {/* Something to play beside the practice. It leads back to it, as the pages below do. */}
+      <SidebarLink
+        to="/daily-words"
+        Icon={IconDailyWords}
+        text={t('sidebar.dailyWords')}
+        label={t('dailyWords.title')}
+        current={isAtDailyWords ? 'page' : undefined}
+        isNew={!hasSeenDailyWords}
+        state={isAtDailyWords ? state : nextPageState}
+        preload={DailyWordsPage.preload}
+      />
       <span aria-hidden="true" className={SEPARATOR} />
       <nav aria-label={t('sidebar.pages')} className="flex w-full shrink-0 flex-col gap-1">
         {PAGES.map(({ path, Icon, text, label, preload, record }) => (
@@ -168,7 +184,8 @@ function SidebarLink({ to, Icon, text, label, current, isNew = false, state, pre
       {current && <SidebarMark path={to} />}
       {isNew && <span aria-hidden="true" className="absolute top-[7px] left-[calc(50%+7px)] h-[7px] w-[7px] rounded-full bg-[#d9351e]" />}
       <Icon className={`${ICON} ${current ? 'text-brand' : ''}`} />
-      <span>{text}</span>
+      {/* Four characters in bold are as wide as the narrow bar. */}
+      <span className={text.length > 3 ? 'whitespace-nowrap max-lg:text-[10px]' : ''}>{text}</span>
     </Link>
   )
 }
