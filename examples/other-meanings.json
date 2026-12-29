@@ -99453,6 +99453,20 @@
       ],
       "k": "use",
       "m": "铁匠常说 blacksmith。"
+    },
+    {
+      "for": [
+        "n. 史密斯（男子姓氏）"
+      ],
+      "en": "That tall man is Mr Smith.",
+      "zh": "那个高个男人是史密斯先生。",
+      "tatoeba": {
+        "id": 67865,
+        "author": "sundown",
+        "zhId": 1672009,
+        "zhAuthor": "sadhen"
+      },
+      "none": "专有名词"
     }
   ],
   "smoke": [
@@ -131678,6 +131692,117 @@
         "n. 无耻"
       ],
       "none": "原释义异常或与词条不匹配"
+    }
+  ],
+  "PET": [
+    {
+      "for": [
+        "n. 宠物；宠儿；生气；v. 宠爱；爱抚；adj. 宠爱的",
+        "n. 宠物；生气；受宠爱的人"
+      ],
+      "en": "My sister wants a rabbit as a pet.",
+      "zh": "我妹妹想养一只兔子当宠物。",
+      "c": [
+        [
+          "keep a pet",
+          "养宠物"
+        ],
+        [
+          "pet peeve",
+          "特别讨厌的事"
+        ],
+        [
+          "pet project",
+          "个人偏爱的项目"
+        ]
+      ]
+    }
+  ],
+  "PIN": [
+    {
+      "for": [
+        "n. 大头针，针；栓；琐碎物；vt. 钉住；压住；将……用针别住"
+      ],
+      "en": "She used a pin to fix the note to the wall.",
+      "zh": "她用一枚大头针把便条固定在墙上。",
+      "c": [
+        [
+          "safety pin",
+          "安全别针"
+        ],
+        [
+          "pin to the wall",
+          "钉在墙上"
+        ],
+        [
+          "pin down",
+          "确定；查明"
+        ]
+      ],
+      "k": "spell",
+      "m": "过去式和分词双写 n：pinned, pinning"
+    }
+  ],
+  "Northern": [
+    {
+      "for": [
+        "n. 北爱尔兰"
+      ],
+      "en": "My uncle lives in Northern Ireland.",
+      "zh": "我叔叔住在北爱尔兰。",
+      "c": [
+        [
+          "Northern Ireland",
+          "北爱尔兰"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "adj. 北方的"
+      ],
+      "en": "It often snows in the northern part of the country.",
+      "zh": "这个国家的北部经常下雪。",
+      "c": [
+        [
+          "northern hemisphere",
+          "北半球"
+        ],
+        [
+          "northern lights",
+          "北极光"
+        ]
+      ],
+      "k": "spell",
+      "m": "north 读 /θ/，northern 读 /ð/。"
+    }
+  ],
+  "shanghai": [
+    {
+      "for": [
+        "n. 上海（中国东部港市）"
+      ],
+      "en": "She went to Shanghai by train.",
+      "zh": "她是坐火车去上海的。",
+      "tatoeba": {
+        "id": 2737525,
+        "author": "sundown",
+        "zhId": 2737428,
+        "zhAuthor": "egg0073",
+        "edited": true
+      },
+      "c": [
+        [
+          "in Shanghai",
+          "在上海"
+        ],
+        [
+          "Shanghai Disneyland",
+          "上海迪士尼乐园"
+        ]
+      ],
+      "k": "spell",
+      "m": "城市名首字母要大写。"
     }
   ]
 }

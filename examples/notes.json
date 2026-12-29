@@ -21582,6 +21582,20 @@
     "k": "use",
     "m": "否定疑问常说aren't I?"
   },
+  "AM": {
+    "c": [
+      [
+        "AM radio",
+        "调幅广播"
+      ],
+      [
+        "an AM station",
+        "调幅电台"
+      ]
+    ],
+    "k": "diff",
+    "m": "AM 是调幅，FM 是调频。"
+  },
   "amalgam": {
     "c": [
       [
@@ -25118,6 +25132,10 @@
     ],
     "k": "diff",
     "m": "小写指锚地；大写指城市安克雷奇"
+  },
+  "Anchorage": {
+    "k": "diff",
+    "m": "大写指城市安克雷奇；小写 anchorage 指锚地。"
   },
   "anchoring effect": {
     "k": "split",
@@ -49886,6 +49904,9 @@
       ]
     ]
   },
+  "Baker": {
+    "none": "专有名词"
+  },
   "bakery": {
     "c": [
       [
@@ -64162,6 +64183,9 @@
     "k": "use",
     "m": "美式常指警棍(billy club)，澳新指野营水壶"
   },
+  "Billy": {
+    "none": "专有名词"
+  },
   "billy goat": {
     "k": "diff",
     "m": "公山羊 billy goat；母山羊 nanny goat。"
@@ -70411,6 +70435,10 @@
     ],
     "k": "diff",
     "m": "Bob 人名；bob 上下摆动/齐短发"
+  },
+  "Bob": {
+    "k": "use",
+    "m": "Bob 是 Robert 的昵称。"
   },
   "bob dylan": {
     "none": "专有名词"
@@ -87592,6 +87620,9 @@
       ]
     ]
   },
+  "Candy": {
+    "none": "专有名词"
+  },
   "candy bar": {
     "k": "use",
     "m": "美式常用；英式多说 chocolate bar。"
@@ -97643,6 +97674,16 @@
     ],
     "k": "diff",
     "m": "challenger挑战者；champion冠军"
+  },
+  "Challenger": {
+    "c": [
+      [
+        "the Challenger disaster",
+        "挑战者号事故"
+      ]
+    ],
+    "k": "spell",
+    "m": "航天器名首字母要大写。"
   },
   "challenging": {
     "c": [
@@ -115567,6 +115608,14 @@
       ]
     ]
   },
+  "Combined": {
+    "c": [
+      [
+        "a combined ticket",
+        "联合票"
+      ]
+    ]
+  },
   "combined heat and power": {
     "k": "use",
     "m": "缩写 CHP，也称 cogeneration。"
@@ -131119,6 +131168,9 @@
       ]
     ]
   },
+  "Cooper": {
+    "none": "专有名词"
+  },
   "cooperate": {
     "c": [
       [
@@ -137492,6 +137544,9 @@
     ],
     "k": "use",
     "m": "书面贬义词，比 cowardly 语气更强烈。"
+  },
+  "Craven": {
+    "none": "专有名词"
   },
   "craving": {
     "c": [
@@ -146383,6 +146438,9 @@
         "精神饱满"
       ]
     ]
+  },
+  "Daisy": {
+    "none": "专有名词"
   },
   "dale": {
     "c": [
@@ -202020,6 +202078,20 @@
     "k": "diff",
     "m": "er 表迟疑；大写 ER 指急诊室。"
   },
+  "ER": {
+    "c": [
+      [
+        "in the ER",
+        "在急诊室"
+      ],
+      [
+        "be taken to the ER",
+        "被送往急诊室"
+      ]
+    ],
+    "k": "use",
+    "m": "emergency room 的缩写；英式多用 A&E。"
+  },
   "era": {
     "c": [
       [
@@ -219857,6 +219929,9 @@
     "k": "use",
     "m": "正式用语：幸福；措辞贴切"
   },
+  "Felicity": {
+    "none": "专有名词"
+  },
   "feline": {
     "c": [
       [
@@ -229288,6 +229363,9 @@
       ]
     ]
   },
+  "Flora": {
+    "none": "专有名词"
+  },
   "floral": {
     "c": [
       [
@@ -232189,6 +232267,20 @@
     ],
     "k": "diff",
     "m": "美式 football 指橄榄球，足球叫 soccer"
+  },
+  "Football": {
+    "c": [
+      [
+        "American football",
+        "美式橄榄球"
+      ],
+      [
+        "a football team",
+        "橄榄球队"
+      ]
+    ],
+    "k": "diff",
+    "m": "美式 football 指橄榄球，足球叫 soccer。"
   },
   "football club": {
     "k": "use",
@@ -236053,6 +236145,9 @@
         "寄养家庭"
       ]
     ]
+  },
+  "Foster": {
+    "none": "专有名词"
   },
   "foster collaboration": {
     "k": "use",
@@ -259737,6 +259832,9 @@
     "k": "diff",
     "m": "绿道；大写多作专有名称"
   },
+  "Greenway": {
+    "none": "专有名词"
+  },
   "greenwich": {
     "k": "spell",
     "m": "读作 /ˈɡrenɪtʃ/，w 不发音。"
@@ -268512,6 +268610,10 @@
         "显得疲于应付"
       ]
     ]
+  },
+  "Harry": {
+    "k": "spell",
+    "m": "两个 r，结尾是 y。"
   },
   "harry emerson fosdick": {
     "none": "专有名词"
@@ -280787,6 +280889,9 @@
       ]
     ]
   },
+  "Holly": {
+    "none": "专有名词"
+  },
   "hollywood": {
     "none": "专有名词"
   },
@@ -286718,6 +286823,9 @@
     ],
     "k": "use",
     "m": "构词：job hunter 求职者"
+  },
+  "Hunter": {
+    "none": "专有名词"
   },
   "hunting": {
     "c": [
@@ -321144,6 +321252,20 @@
     "k": "diff",
     "m": "its 是所有格；it's=it is/has"
   },
+  "IT": {
+    "c": [
+      [
+        "the IT industry",
+        "信息技术行业"
+      ],
+      [
+        "the IT department",
+        "信息技术部门"
+      ]
+    ],
+    "k": "use",
+    "m": "information technology 的缩写，逐字母读。"
+  },
   "it appears that": {
     "k": "use",
     "m": "it 为形式主语，语气比直接断言委婉"
@@ -321812,6 +321934,9 @@
     ],
     "k": "use",
     "m": "日常指千斤顶或插孔，扑克中指 J（杰克）"
+  },
+  "Jack": {
+    "none": "专有名词"
   },
   "jack up": {
     "k": "split",
@@ -322671,6 +322796,10 @@
     ],
     "k": "use",
     "m": "斜纹布；牛仔裤（复数）"
+  },
+  "Jean": {
+    "k": "use",
+    "m": "女名 Jean 读作 /dʒiːn/。"
   },
   "jeans": {
     "c": [
@@ -323917,6 +324046,10 @@
     ],
     "k": "use",
     "m": "小写加 the（the john）在美式俚语中指厕所"
+  },
+  "John": {
+    "k": "spell",
+    "m": "h 不发音，拼写时别漏。"
   },
   "john a. logan": {
     "none": "专有名词"
@@ -327294,6 +327427,9 @@
     "k": "use",
     "m": "多用于 beyond/within one's ken"
   },
+  "Ken": {
+    "none": "专有名词"
+  },
   "kennel": {
     "c": [
       [
@@ -329568,6 +329704,9 @@
         "凑份子钱"
       ]
     ]
+  },
+  "Kitty": {
+    "none": "专有名词"
   },
   "kituro": {
     "none": "专有名词"
@@ -337344,6 +337483,9 @@
     "k": "use",
     "m": "航海术语指背风处、庇护；常说 in the lee of"
   },
+  "Lee": {
+    "none": "专有名词"
+  },
   "leech": {
     "c": [
       [
@@ -342352,6 +342494,9 @@
         "白百合"
       ]
     ]
+  },
+  "Lily": {
+    "none": "专有名词"
   },
   "lima": {
     "none": "专有名词"
@@ -364639,6 +364784,16 @@
     "k": "diff",
     "m": "Medusa 美杜莎；小写 medusa 水母体"
   },
+  "Medusa": {
+    "c": [
+      [
+        "the head of Medusa",
+        "美杜莎的头"
+      ]
+    ],
+    "k": "spell",
+    "m": "神话人物，首字母要大写。"
+  },
   "medvedev-sponheuer-karnik [intensity] scale, msk [intensity] scale": {
     "k": "split",
     "m": "MSK 取自三位学者姓氏首字母。"
@@ -371366,6 +371521,9 @@
     "k": "use",
     "m": "话筒（口语）"
   },
+  "Mike": {
+    "none": "专有名词"
+  },
   "milan": {
     "none": "专有名词"
   },
@@ -371929,6 +372087,9 @@
         "磨坊主的女儿"
       ]
     ]
+  },
+  "Miller": {
+    "none": "专有名词"
   },
   "millet": {
     "c": [
@@ -382586,6 +382747,16 @@
   "mr": {
     "k": "use",
     "m": "Mr 接姓氏或全名，一般不单接名字。"
+  },
+  "MR": {
+    "c": [
+      [
+        "an MR headset",
+        "混合现实头显"
+      ]
+    ],
+    "k": "diff",
+    "m": "VR 是虚拟现实，MR 是混合现实。"
   },
   "mr.": {
     "k": "use",
@@ -421467,6 +421638,9 @@
     "k": "use",
     "m": "（纸牌）梅花J"
   },
+  "Pam": {
+    "none": "专有名词"
+  },
   "pamper": {
     "c": [
       [
@@ -435148,6 +435322,14 @@
       ]
     ]
   },
+  "PET": {
+    "c": [
+      [
+        "a PET scan",
+        "PET 扫描"
+      ]
+    ]
+  },
   "pet meat": {
     "k": "use",
     "m": "指喂宠物的肉，不是宠物身上的肉"
@@ -435428,6 +435610,16 @@
     ],
     "k": "use",
     "m": "全大写 PETS 指公共英语等级考试。"
+  },
+  "PETS": {
+    "c": [
+      [
+        "the PETS exam",
+        "公共英语等级考试"
+      ]
+    ],
+    "k": "diff",
+    "m": "大写 PETS 是考试名，小写 pets 是宠物。"
   },
   "pets not allowed": {
     "k": "use",
@@ -439888,6 +440080,20 @@
     ],
     "k": "spell",
     "m": "过去式和分词双写 n：pinned, pinning"
+  },
+  "PIN": {
+    "c": [
+      [
+        "enter your PIN",
+        "输入密码"
+      ],
+      [
+        "forget your PIN",
+        "忘记密码"
+      ]
+    ],
+    "k": "use",
+    "m": "personal identification number 的缩写。"
   },
   "pin down": {
     "k": "split",
@@ -444689,6 +444895,16 @@
   "pm": {
     "k": "diff",
     "m": "p.m. 指下午；PM 常指首相或总理。"
+  },
+  "PM": {
+    "c": [
+      [
+        "at 3 PM",
+        "在下午三点"
+      ]
+    ],
+    "k": "diff",
+    "m": "AM 指上午，PM 指下午。"
   },
   "pneumatic": {
     "c": [
@@ -496621,6 +496837,10 @@
     "k": "diff",
     "m": "revere敬畏尊崇；reverse颠倒"
   },
+  "Revere": {
+    "k": "diff",
+    "m": "美国地名，首字母大写；小写 revere 是“尊敬”。"
+  },
   "revered": {
     "c": [
       [
@@ -498277,6 +498497,9 @@
     ],
     "k": "use",
     "m": "草垛；（英）扭伤"
+  },
+  "Rick": {
+    "none": "专有名词"
   },
   "rickets": {
     "c": [
@@ -514116,6 +514339,9 @@
       ]
     ]
   },
+  "Scout": {
+    "none": "专有名词"
+  },
   "scowl": {
     "c": [
       [
@@ -526506,6 +526732,20 @@
     ],
     "k": "diff",
     "m": "Shanghai上海；shanghai诱骗胁迫"
+  },
+  "Shanghai": {
+    "c": [
+      [
+        "in Shanghai",
+        "在上海"
+      ],
+      [
+        "Shanghai Disneyland",
+        "上海迪士尼乐园"
+      ]
+    ],
+    "k": "spell",
+    "m": "城市名首字母要大写。"
   },
   "shanghai ballet": {
     "k": "spell",
@@ -539537,6 +539777,9 @@
         "手艺好的金属匠"
       ]
     ]
+  },
+  "Smith": {
+    "none": "专有名词"
   },
   "smith brothers": {
     "k": "use",
@@ -576086,6 +576329,16 @@
     "k": "use",
     "m": "英式口语“谢谢”，非正式"
   },
+  "TA": {
+    "c": [
+      [
+        "work as a TA",
+        "当助教"
+      ]
+    ],
+    "k": "use",
+    "m": "teaching assistant 的缩写。"
+  },
   "tab": {
     "c": [
       [
@@ -585606,6 +585859,9 @@
         "毛圈毛巾"
       ]
     ]
+  },
+  "Terry": {
+    "none": "专有名词"
   },
   "terse": {
     "c": [
@@ -595493,6 +595749,16 @@
     "k": "split",
     "m": "源自希腊神话巨神族 Titan + -ic：巨大的"
   },
+  "Titanic": {
+    "c": [
+      [
+        "aboard the Titanic",
+        "在泰坦尼克号上"
+      ]
+    ],
+    "k": "use",
+    "m": "船名前加 the：the Titanic。"
+  },
   "titanium": {
     "c": [
       [
@@ -597819,6 +598085,9 @@
     ],
     "k": "diff",
     "m": "tom cat 公猫；queen 母猫"
+  },
+  "Tom": {
+    "none": "专有名词"
   },
   "tom crean": {
     "none": "专有名词"
@@ -610344,6 +610613,9 @@
     ],
     "k": "diff",
     "m": "Turner 大写是姓氏；turner 是车工"
+  },
+  "Turner": {
+    "none": "专有名词"
   },
   "turning": {
     "c": [
@@ -631443,6 +631715,20 @@
     "k": "diff",
     "m": "大写 VAT 增值税；小写 vat 大桶"
   },
+  "VAT": {
+    "c": [
+      [
+        "pay VAT",
+        "缴纳增值税"
+      ],
+      [
+        "including VAT",
+        "含增值税"
+      ]
+    ],
+    "k": "diff",
+    "m": "大写 VAT 是增值税，小写 vat 是大桶。"
+  },
   "vaudeville": {
     "c": [
       [
@@ -634560,6 +634846,9 @@
       ]
     ]
   },
+  "Victor": {
+    "none": "专有名词"
+  },
   "victor hugo": {
     "k": "spell",
     "m": "英语中Hugo读/ˈhjuːɡəʊ/，H发音"
@@ -635793,6 +636082,14 @@
     "k": "use",
     "m": "除处女外，作形容词常指未开发的或初榨油"
   },
+  "Virgin": {
+    "c": [
+      [
+        "the Virgin Islands",
+        "维尔京群岛"
+      ]
+    ]
+  },
   "virgin forest": {
     "k": "split",
     "m": "virgin指“未开发的”。"
@@ -636170,6 +636467,20 @@
     ],
     "k": "diff",
     "m": "小写指签证；大写 Visa 是银行卡品牌"
+  },
+  "VISA": {
+    "c": [
+      [
+        "a VISA card",
+        "维萨卡"
+      ],
+      [
+        "pay by VISA",
+        "用维萨卡付款"
+      ]
+    ],
+    "k": "diff",
+    "m": "大写指信用卡品牌，小写 visa 是签证。"
   },
   "visa extension": {
     "k": "diff",
@@ -638469,6 +638780,20 @@
       ]
     ]
   },
+  "Voyager": {
+    "c": [
+      [
+        "the Voyager spacecraft",
+        "旅行者号探测器"
+      ],
+      [
+        "Voyager 1",
+        "旅行者1号"
+      ]
+    ],
+    "k": "spell",
+    "m": "航天器名首字母要大写。"
+  },
   "voyager 1": {
     "k": "split",
     "m": "voyage（航行）+ -r → 旅行者"
@@ -639653,6 +639978,9 @@
         "使用助行器"
       ]
     ]
+  },
+  "Walker": {
+    "none": "专有名词"
   },
   "walkie-talkie": {
     "c": [
@@ -641433,6 +641761,10 @@
     ],
     "k": "diff",
     "m": "wasp 是黄蜂、胡蜂；bee 是蜜蜂类。"
+  },
+  "WASP": {
+    "k": "use",
+    "m": "White Anglo-Saxon Protestant 的首字母缩写。"
   },
   "waspish": {
     "c": [
@@ -647581,6 +647913,20 @@
     "k": "use",
     "m": "who 作主语；宾语用 whom，口语常用 who"
   },
+  "WHO": {
+    "c": [
+      [
+        "the WHO",
+        "世界卫生组织"
+      ],
+      [
+        "WHO guidelines",
+        "世卫组织指南"
+      ]
+    ],
+    "k": "use",
+    "m": "World Health Organization 的缩写，前面加 the。"
+  },
   "who is there ?": {
     "k": "use",
     "m": "常用于问敲门者；对方多答 It's me."
@@ -651846,6 +652192,9 @@
     ],
     "k": "use",
     "m": "木材；树林（常用 woods）"
+  },
+  "Wood": {
+    "none": "专有名词"
   },
   "wood curve": {
     "k": "use",
