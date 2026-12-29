@@ -262,6 +262,48 @@ test('the speed of sentences only compares weeks of the same device', async ({ p
   await expect(page.getByRole('tooltip')).toBeHidden()
 })
 
+test('a tap right after the page has scrolled shows its tip, and the next scroll takes it away', async ({ page }) => {
+  await emulatePhone(page)
+  await setBefore(page, { hasStartedOnPhone: true })
+  await openWithRecords(page, typed(true))
+  await expect(page.getByText('这部手机上的记录')).toBeVisible()
+  const targets = [
+    { target: page.locator('button[data-tip]').last(), text: /./ },
+    { target: page.getByRole('img', { name: '单词图，每个点是一个练过的单词' }), text: 'cancel' },
+  ]
+  for (const { target, text } of targets) {
+    const scroller = await target.evaluateHandle((element) => {
+      let parent = element.parentElement!
+      while (!/auto|scroll/.test(getComputedStyle(parent).overflowY) || parent.scrollHeight <= parent.clientHeight)
+        parent = parent.parentElement!
+      return parent
+    })
+    // The scroll and the tap in one go: the browser tells of the scroll only after the tap.
+    const scrollCount = await target.evaluate(async (element, scroller) => {
+      const wait = () => new Promise((resolve) => setTimeout(resolve, 300))
+      const send = (type: string) => {
+        const { left, top } = element.getBoundingClientRect()
+        const place = { clientX: left + 10, clientY: top + 10 }
+        element.dispatchEvent(new PointerEvent(type, { ...place, pointerType: 'touch', bubbles: true, cancelable: true }))
+      }
+      element.scrollIntoView({ block: 'center', behavior: 'instant' })
+      scroller.scrollBy({ top: scroller.scrollTop > 60 ? -60 : 60, behavior: 'instant' })
+      await wait()
+      let count = 0
+      scroller.addEventListener('scroll', () => count++)
+      scroller.scrollBy({ top: scroller.scrollTop > 60 ? -30 : 30, behavior: 'instant' })
+      send('pointerdown')
+      send('pointerup')
+      await wait()
+      return count
+    }, scroller)
+    expect(scrollCount).toBeGreaterThan(0)
+    await expect(page.getByRole('tooltip')).toContainText(text)
+    await scroller.evaluate((element) => element.scrollBy({ top: element.scrollTop > 40 ? -40 : 40, behavior: 'instant' }))
+    await expect(page.getByRole('tooltip')).toBeHidden()
+  }
+})
+
 for (const width of [320, 390]) {
   test(`every dictionary has its whole name on a screen of ${width}`, async ({ page }) => {
     await page.setViewportSize({ width, height: 664 })

@@ -19,8 +19,17 @@ type ShowTip = (event: PointerEvent, tip: Tip) => void
 /** A finger that has just come down may be about to scroll. Its tap counts when it leaves the glass again. */
 export const isUnsureTouch = ({ pointerType, type }: PointerEvent) => pointerType === 'touch' && type !== 'pointerup'
 
+/**
+ * Whether the page has moved since `start`. The event of a scroll comes a moment later, sometimes only after a tap on what
+ * has just come into view, and must not take away what this tap has shown.
+ */
+export const hasMoved = (element: Element, start: DOMRect) => {
+  const { left, top } = element.getBoundingClientRect()
+  return Math.abs(left - start.left) >= 1 || Math.abs(top - start.top) >= 1
+}
+
 /** What a tap has shown stays until the next touch, or until the page scrolls. */
-export function useHideOnTouch(isShown: boolean, hide: () => void, onScroll = hide) {
+export function useHideOnTouch(isShown: boolean, hide: () => void, onScroll: () => void) {
   useEffect(() => {
     if (!isShown) return
     window.addEventListener('pointerdown', hide, true)
@@ -49,13 +58,16 @@ export default function HoverTips({ children }: { children: ReactNode }) {
   const [state, setState] = useState<{ x: number; y: number; tip: Tip }>()
   /** What the keyboard has gone to. Its tip stays with it, because the page often scrolls to it. */
   const focusedRef = useRef<HTMLElement>()
+  /** What the pointer has shown the tip of, and where it was. */
+  const pointedRef = useRef<{ element: Element; start: DOMRect }>()
   const hide = useCallback(() => {
     focusedRef.current = undefined
     setState(undefined)
   }, [])
   const onScroll = useCallback(() => {
     const focused = focusedRef.current
-    if (!focused) return hide()
+    const pointed = pointedRef.current
+    if (!focused) return !pointed || hasMoved(pointed.element, pointed.start) ? hide() : undefined
     setState((state) => state && { ...state, ...getPlace(focused) })
   }, [hide])
   useHideOnTouch(state !== undefined, hide, onScroll)
@@ -64,6 +76,8 @@ export default function HoverTips({ children }: { children: ReactNode }) {
     // The parent would hide it again.
     event.stopPropagation()
     focusedRef.current = undefined
+    const element = event.target as Element
+    pointedRef.current = { element, start: element.getBoundingClientRect() }
     setState({ x: event.clientX, y: event.clientY, tip })
   }, [])
 
