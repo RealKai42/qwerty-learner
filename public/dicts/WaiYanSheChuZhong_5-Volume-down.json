@@ -2,8 +2,8 @@
   {
     "name": "drive",
     "trans": [
-      "v. 开车",
-      "n. 驾车；兜风"
+      "v. 开车；驾驶；驱使",
+      "n. 驾车；干劲"
     ],
     "usphone": "[draɪv]",
     "ukphone": "[draɪv]"
@@ -116,8 +116,8 @@
   {
     "name": "show",
     "trans": [
-      "n. 表演",
-      "v. 显示"
+      "v. 给…看；展示；显示",
+      "n. 表演；节目"
     ],
     "usphone": "[ʃoʊ]",
     "ukphone": "[ʃəʊ]"
@@ -193,7 +193,7 @@
     "name": "light",
     "trans": [
       "n. 光；灯",
-      "adj. 轻的；明亮的",
+      "adj. 轻的；明亮的；浅色的",
       "v. 点燃"
     ],
     "usphone": "[laɪt]",
@@ -210,7 +210,7 @@
   {
     "name": "carry",
     "trans": [
-      "v. 拿；携带"
+      "v. 拿；提；搬运；携带"
     ],
     "usphone": "[ˈkæri]",
     "ukphone": "[ˈkæri]"
@@ -218,7 +218,7 @@
   {
     "name": "pound",
     "trans": [
-      "n. 英镑",
+      "n. 磅；英镑",
       "v. 猛击"
     ],
     "usphone": "[paʊnd]",
@@ -227,9 +227,10 @@
   {
     "name": "back",
     "trans": [
-      "n. 背部；后背",
+      "n. 背部；后面",
       "adv. 回来",
-      "adj. 后面的"
+      "adj. 后面的",
+      "v. 支持"
     ],
     "usphone": "[bæk]",
     "ukphone": "[bæk]"
@@ -264,8 +265,8 @@
   {
     "name": "place",
     "trans": [
-      "n. 地方；住处",
-      "v. 放置；名列前茅"
+      "n. 地方；场所；名次",
+      "v. 放置"
     ],
     "usphone": "[pleɪs]",
     "ukphone": "[pleɪs]"
@@ -283,7 +284,7 @@
     "name": "circle",
     "trans": [
       "n. 圆；圆圈；圈子",
-      "v. 盘旋"
+      "v. 绕…转；圈出"
     ],
     "usphone": "[ˈsɜːrkl]",
     "ukphone": "[ˈsɜːk(ə)l]"
@@ -291,7 +292,7 @@
   {
     "name": "answer",
     "trans": [
-      "v. 回答；答复",
+      "v. 回答；接（电话）",
       "n. 答案"
     ],
     "usphone": "[ˈænsər]",
@@ -318,7 +319,7 @@
   {
     "name": "get",
     "trans": [
-      "v. 获得；收到；变得；到达"
+      "v. 得到；收到；去取；变得；到达"
     ],
     "usphone": "[ɡet]",
     "ukphone": "[ɡet]"
@@ -343,7 +344,7 @@
   {
     "name": "take",
     "trans": [
-      "v. 花费；耗费；拿；采取（行动）"
+      "v. 拿；带走；乘坐；花费（时间）"
     ],
     "usphone": "[teɪk]",
     "ukphone": "[teɪk]"
@@ -417,7 +418,7 @@
   {
     "name": "piece",
     "trans": [
-      "n. 块；片；一首；一篇"
+      "n. 块；片；张；段；件"
     ],
     "usphone": "[piːs]",
     "ukphone": "[piːs]"
@@ -441,8 +442,8 @@
   {
     "name": "stick",
     "trans": [
-      "v. 坚持；粘贴",
-      "n. 棍子"
+      "n. 棍子；枝条",
+      "v. 粘贴；刺；坚持"
     ],
     "usphone": "[stɪk]",
     "ukphone": "[stɪk]"
@@ -509,7 +510,7 @@
   {
     "name": "funny",
     "trans": [
-      "adj. 有趣的；好笑的；奇怪的；古怪的"
+      "adj. 有趣的；滑稽的；奇怪的"
     ],
     "usphone": "[ˈfʌni]",
     "ukphone": "[ˈfʌni]"
@@ -517,8 +518,8 @@
   {
     "name": "show",
     "trans": [
-      "n. 表演",
-      "v. 显示"
+      "v. 给…看；展示；显示",
+      "n. 表演；节目"
     ],
     "usphone": "[ʃoʊ]",
     "ukphone": "[ʃəʊ]"
@@ -542,7 +543,7 @@
   {
     "name": "subject",
     "trans": [
-      "n. 科目；学科；主题；话题"
+      "n. 科目；主题；主语"
     ],
     "usphone": "[ˈsʌbdʒɪkt; ˈsʌbdʒekt]",
     "ukphone": "[ˈsʌbdʒɪkt; ˈsʌbdʒekt]"
@@ -550,7 +551,7 @@
   {
     "name": "ticket",
     "trans": [
-      "n. 票；罚单"
+      "n. 票；入场券；罚单"
     ],
     "usphone": "[ˈtɪkɪt]",
     "ukphone": "[ˈtɪkɪt]"
@@ -566,7 +567,7 @@
   {
     "name": "leave",
     "trans": [
-      "v. 离开；出发；留下",
+      "v. 离开；留下；落下",
       "n. 假期"
     ],
     "usphone": "[liːv]",

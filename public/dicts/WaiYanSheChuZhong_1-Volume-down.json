@@ -127,8 +127,8 @@
   {
     "name": "in",
     "trans": [
-      "prep. 在…里",
-      "adv. 在家"
+      "prep. 在…里；用；穿着",
+      "adv. 在家；进入"
     ],
     "usphone": "[ɪn]",
     "ukphone": "[ɪn]"
@@ -137,7 +137,7 @@
     "name": "on",
     "trans": [
       "prep. 在…上；关于",
-      "adv. 开着"
+      "adv. 开着；继续"
     ],
     "usphone": "[ɑːn]",
     "ukphone": "[ɒn]"
@@ -189,7 +189,7 @@
     "name": "bear",
     "trans": [
       "n. 熊",
-      "v. 忍受；承担"
+      "v. 忍受；承担；生（孩子）"
     ],
     "usphone": "[ber]",
     "ukphone": "[beə(r)]"
@@ -230,7 +230,7 @@
   {
     "name": "know",
     "trans": [
-      "v. 知道；了解；熟悉"
+      "v. 知道；认识；了解"
     ],
     "usphone": "[noʊ]",
     "ukphone": "[nəʊ]"
@@ -281,7 +281,7 @@
   {
     "name": "touch",
     "trans": [
-      "v. 接触；触摸",
+      "v. 触摸；碰；使感动",
       "n. 触感"
     ],
     "usphone": "[tʌtʃ]",
@@ -356,8 +356,8 @@
   {
     "name": "hand",
     "trans": [
-      "n. 手",
-      "v. 传递"
+      "n. 手；指针",
+      "v. 传递；交给"
     ],
     "usphone": "[hænd]",
     "ukphone": "[hænd]"
@@ -373,7 +373,7 @@
   {
     "name": "baby",
     "trans": [
-      "n. 婴儿"
+      "n. 婴儿；动物幼崽"
     ],
     "usphone": "[ˈbeɪbi]",
     "ukphone": "[ˈbeɪbi]"
@@ -456,7 +456,7 @@
   {
     "name": "thin",
     "trans": [
-      "adj. 瘦的；薄的"
+      "adj. 瘦的；薄的；细的；稀的"
     ],
     "usphone": "[θɪn]",
     "ukphone": "[θɪn]"
@@ -490,7 +490,7 @@
   {
     "name": "little",
     "trans": [
-      "adj. 小的；很少的",
+      "adj. 小的；年幼的；少的",
       "adv. 很少",
       "pron. 少量"
     ],
@@ -532,8 +532,7 @@
   {
     "name": "go",
     "trans": [
-      "v. 去；走；进行",
-      "n. 尝试"
+      "v. 去；走；开始；进行"
     ],
     "usphone": "[ɡoʊ]",
     "ukphone": "[ɡəʊ]"
@@ -641,8 +640,8 @@
   {
     "name": "can",
     "trans": [
-      "aux. 能；能够",
-      "n. 罐头；罐"
+      "aux. 能；会；可以",
+      "n. 罐头"
     ],
     "usphone": "[kən; kæn]",
     "ukphone": "[kən; kæn]"
@@ -650,7 +649,7 @@
   {
     "name": "see",
     "trans": [
-      "v. 看见；看；明白；领会"
+      "v. 看见；明白；理解；拜访"
     ],
     "usphone": "[siː]",
     "ukphone": "[siː]"
@@ -666,8 +665,8 @@
   {
     "name": "help",
     "trans": [
-      "n. 帮助",
-      "v. 帮助；有用"
+      "n. & v. 帮助",
+      "int. 救命"
     ],
     "usphone": "[help]",
     "ukphone": "[help]"
@@ -766,7 +765,7 @@
     "name": "OK",
     "trans": [
       "int. 好；可以",
-      "adj. 好的；不错的"
+      "adj. 好的；没事的"
     ],
     "usphone": "[ˌoʊ'keɪ]",
     "ukphone": "[əʊˈkeɪ]"
@@ -834,7 +833,7 @@
     "name": "like",
     "trans": [
       "v. 喜欢",
-      "prep. 像"
+      "prep. 像；例如"
     ],
     "usphone": "[laɪk]",
     "ukphone": "[laɪk]"
@@ -869,7 +868,7 @@
   {
     "name": "play",
     "trans": [
-      "v. 玩；玩耍；演奏",
+      "v. 玩；打（球）；演奏；播放",
       "n. 戏剧"
     ],
     "usphone": "[pleɪ]",
@@ -911,8 +910,7 @@
   {
     "name": "guess",
     "trans": [
-      "v. 猜；猜想；认为",
-      "n. 猜测"
+      "v. & n. 猜；估计"
     ],
     "usphone": "[ɡes]",
     "ukphone": "[ɡes]"

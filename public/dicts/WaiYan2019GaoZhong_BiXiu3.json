@@ -70,8 +70,8 @@
   {
     "name": "sink",
     "trans": [
-      "n. 水槽",
-      "v. 下沉；沉没"
+      "v. 下沉；沉没；下陷",
+      "n. 水槽"
     ],
     "usphone": "sɪŋk",
     "ukphone": "sɪŋk"
@@ -87,8 +87,7 @@
   {
     "name": "fault",
     "trans": [
-      "n. 缺点；毛病；过错",
-      "v. 挑剔"
+      "n. 过错；责任；缺点"
     ],
     "usphone": "fɔːlt",
     "ukphone": "fɔːlt"
@@ -417,7 +416,7 @@
   {
     "name": "earn",
     "trans": [
-      "v. 挣；赚；获得；博得"
+      "v. 挣；赚；赢得"
     ],
     "usphone": "ɜːrn",
     "ukphone": "ɜːn"
@@ -547,7 +546,7 @@
   {
     "name": "royal",
     "trans": [
-      "adj. 皇家的；盛大的；隆重的"
+      "adj. 皇家的；王室的"
     ],
     "usphone": "ˈrɔɪəl",
     "ukphone": "ˈrɔɪəl"
@@ -724,8 +723,8 @@
   {
     "name": "press",
     "trans": [
-      "v. 按；压",
-      "n. 新闻媒体"
+      "v. 按；压；敦促",
+      "n. 新闻界；报刊"
     ],
     "usphone": "pres",
     "ukphone": "pres"
@@ -733,7 +732,8 @@
   {
     "name": "shoot",
     "trans": [
-      "v. 拍摄；射击；射中"
+      "v. 射击；投篮；拍摄；飞奔",
+      "n. 嫩芽"
     ],
     "usphone": "ʃuːt",
     "ukphone": "ʃuːt"
@@ -758,7 +758,7 @@
   {
     "name": "virtual",
     "trans": [
-      "adj. 实际上的；事实上的；虚拟的"
+      "adj. 虚拟的；实际上的"
     ],
     "usphone": "ˈvɜːrtʃuəl",
     "ukphone": "ˈvɜːtʃuəl"
@@ -992,7 +992,7 @@
   {
     "name": "brilliant",
     "trans": [
-      "adj. 绝妙的；精彩的；灿烂的；明亮的"
+      "adj. 杰出的；聪明的；精彩的；明亮的"
     ],
     "usphone": "ˈbrɪliənt",
     "ukphone": "ˈbrɪliənt"
@@ -1113,8 +1113,8 @@
   {
     "name": "conduct",
     "trans": [
-      "n. 行为；品行",
-      "v. 进行；实施"
+      "v. 进行；指挥；引导",
+      "n. 行为；品行"
     ],
     "usphone": "kənˈdʌkt",
     "ukphone": "kənˈdʌkt"
@@ -1146,7 +1146,7 @@
   {
     "name": "account",
     "trans": [
-      "n. 账户；账目；叙述；说明"
+      "n. 账户；叙述；解释"
     ],
     "usphone": "əˈkaʊnt",
     "ukphone": "əˈkaʊnt"
@@ -1279,8 +1279,8 @@
   {
     "name": "seal",
     "trans": [
-      "v. 密封；封好",
-      "n. 海豹"
+      "n. 海豹；印章",
+      "v. 密封"
     ],
     "usphone": "siːl",
     "ukphone": "siːl"
@@ -1372,8 +1372,7 @@
   {
     "name": "lack",
     "trans": [
-      "v. 缺乏；缺少",
-      "n. 缺乏"
+      "v. & n. 缺乏；没有；不足"
     ],
     "usphone": "læk",
     "ukphone": "læk"
@@ -1568,8 +1567,8 @@
   {
     "name": "crowd",
     "trans": [
-      "n. 人群；一群人",
-      "v. 挤满；拥挤"
+      "n. 人群；观众",
+      "v. 挤满"
     ],
     "usphone": "kraʊd",
     "ukphone": "kraʊd"
@@ -1753,8 +1752,8 @@
   {
     "name": "stretch",
     "trans": [
-      "v. 伸展；伸长",
-      "n. 一段路程"
+      "v. 伸展；拉长",
+      "n. 一片；一段"
     ],
     "usphone": "stretʃ",
     "ukphone": "stretʃ"
@@ -1786,8 +1785,8 @@
   {
     "name": "charge",
     "trans": [
-      "v. 收费；充电",
-      "n. 费用；价钱"
+      "v. 收费；充电；指控",
+      "n. 费用；负责"
     ],
     "usphone": "tʃɑːrdʒ",
     "ukphone": "tʃɑːdʒ"
@@ -2020,7 +2019,7 @@
   {
     "name": "tube",
     "trans": [
-      "n. 管；软管"
+      "n. 管；软管；地铁"
     ],
     "usphone": "tuːb",
     "ukphone": "tjuːb"
@@ -2103,7 +2102,7 @@
   {
     "name": "grab",
     "trans": [
-      "v. 抓住；赶紧做"
+      "v. 抓住；抢夺"
     ],
     "usphone": "ɡræb",
     "ukphone": "ɡræb"
@@ -2137,8 +2136,8 @@
   {
     "name": "emergency",
     "trans": [
-      "n. 紧急情况",
-      "adj. 紧急的；备用的"
+      "n. 突发事件；紧急情况",
+      "adj. 紧急的"
     ],
     "usphone": "ɪˈmɜːrdʒənsi",
     "ukphone": "ɪˈmɜːdʒənsi"
@@ -2181,7 +2180,7 @@
   {
     "name": "claim",
     "trans": [
-      "v. 声称；主张",
+      "v. 声称；认领",
       "n. 索赔；要求"
     ],
     "usphone": "kleɪm",
@@ -2347,8 +2346,8 @@
   {
     "name": "shelter",
     "trans": [
-      "v. 躲避",
-      "n. 避难所"
+      "n. 庇护；避难所",
+      "v. 躲避；庇护"
     ],
     "usphone": "ˈʃeltər",
     "ukphone": "ˈʃeltə(r)"

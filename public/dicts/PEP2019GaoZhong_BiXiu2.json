@@ -59,7 +59,7 @@
   {
     "name": "clue",
     "trans": [
-      "n. 线索"
+      "n. 线索；提示"
     ],
     "usphone": "kluː",
     "ukphone": "kluː"
@@ -67,7 +67,7 @@
   {
     "name": "preserve",
     "trans": [
-      "v. 保存；保护",
+      "v. 保存；保护；维持",
       "n. 保护区"
     ],
     "usphone": "prɪˈzɜːrv",
@@ -76,7 +76,7 @@
   {
     "name": "promote",
     "trans": [
-      "v. 推销；宣传；提升"
+      "v. 促进；提升；推销"
     ],
     "usphone": "prəˈmoʊt",
     "ukphone": "prəˈməʊt"
@@ -301,8 +301,8 @@
   {
     "name": "issue",
     "trans": [
-      "v. 发行；发布",
-      "n. 问题；争议"
+      "n. 问题；（杂志）一期",
+      "v. 发行；发布"
     ],
     "usphone": "ˈɪʃuː",
     "ukphone": "ˈɪʃuː"
@@ -310,8 +310,8 @@
   {
     "name": "conduct",
     "trans": [
-      "n. 行为；品行",
-      "v. 进行；实施"
+      "v. 进行；指挥；引导",
+      "n. 行为；品行"
     ],
     "usphone": "kənˈdʌkt",
     "ukphone": "kənˈdʌkt"
@@ -613,8 +613,8 @@
   {
     "name": "quote",
     "trans": [
-      "v. 引用；引述",
-      "n. 名言"
+      "v. 引用；报价",
+      "n. 引文"
     ],
     "usphone": "kwoʊt",
     "ukphone": "kwəʊt"
@@ -648,7 +648,7 @@
   {
     "name": "identify",
     "trans": [
-      "v. 辨认；识别；查明"
+      "v. 辨认；鉴定；确定"
     ],
     "usphone": "aɪˈdentɪfaɪ",
     "ukphone": "aɪˈdentɪfaɪ"
@@ -793,8 +793,8 @@
   {
     "name": "hunt",
     "trans": [
-      "v. 搜寻；寻找",
-      "n. 打猎；狩猎"
+      "v. 打猎；搜寻",
+      "n. 打猎"
     ],
     "usphone": "hʌnt",
     "ukphone": "hʌnt"
@@ -871,7 +871,7 @@
   {
     "name": "alarm",
     "trans": [
-      "n. 警报；报警器；惊恐"
+      "n. 警报；闹钟；惊恐"
     ],
     "usphone": "əˈlɑːrm",
     "ukphone": "əˈlɑːm"
@@ -879,7 +879,7 @@
   {
     "name": "rate",
     "trans": [
-      "n. 速度；速率；价格",
+      "n. 比率；速度；价格",
       "v. 评价"
     ],
     "usphone": "reɪt",
@@ -914,7 +914,7 @@
   {
     "name": "mass",
     "trans": [
-      "n. 一大堆；块；质量",
+      "n. 大量；团；质量",
       "adj. 大众的"
     ],
     "usphone": "mæs",
@@ -1013,8 +1013,8 @@
   {
     "name": "living",
     "trans": [
-      "n. 生计；生活",
-      "adj. 活的；现存的"
+      "adj. 活着的；居住的",
+      "n. 生计；生活"
     ],
     "usphone": "ˈlɪvɪŋ",
     "ukphone": "ˈlɪvɪŋ"
@@ -1098,8 +1098,8 @@
   {
     "name": "reserve",
     "trans": [
-      "v. 预订",
-      "n. 储备"
+      "v. 预订；保留",
+      "n. 储备；保护区"
     ],
     "usphone": "rɪˈzɜːrv",
     "ukphone": "rɪˈzɜːv"
@@ -1107,7 +1107,7 @@
   {
     "name": "plain",
     "trans": [
-      "adj. 朴素的；家常的",
+      "adj. 简单的；朴素的；清楚的",
       "n. 平原"
     ],
     "usphone": "pleɪn",
@@ -1133,7 +1133,7 @@
   {
     "name": "observe",
     "trans": [
-      "v. 观察；遵守"
+      "v. 观察；注意到；遵守"
     ],
     "usphone": "əbˈzɜːrv",
     "ukphone": "əbˈzɜːv"
@@ -1189,7 +1189,8 @@
   {
     "name": "shoot",
     "trans": [
-      "v. 拍摄；射击；射中"
+      "v. 射击；投篮；拍摄；飞奔",
+      "n. 嫩芽"
     ],
     "usphone": "ʃuːt",
     "ukphone": "ʃuːt"
@@ -1249,7 +1250,7 @@
   {
     "name": "recover",
     "trans": [
-      "v. 恢复；康复；找回；收回"
+      "v. 恢复；痊愈；找回"
     ],
     "usphone": "rɪˈkʌvər",
     "ukphone": "rɪˈkʌvə(r)"
@@ -1339,7 +1340,7 @@
   {
     "name": "reduce",
     "trans": [
-      "v. 减少；降低"
+      "v. 减少；降低；缩小"
     ],
     "usphone": "rɪˈduːs",
     "ukphone": "rɪˈdjuːs"
@@ -1347,7 +1348,7 @@
   {
     "name": "due",
     "trans": [
-      "adj. 预期的；到期的；应有的；应得的"
+      "adj. 到期的；预期的；由于…的"
     ],
     "usphone": "duː",
     "ukphone": "djuː"
@@ -1680,7 +1681,7 @@
   {
     "name": "access",
     "trans": [
-      "n. 进入；接近",
+      "n. 进入；通道；使用机会",
       "v. 访问；存取"
     ],
     "usphone": "ˈækses",
@@ -1697,7 +1698,7 @@
   {
     "name": "go through",
     "trans": [
-      "仔细检查；通过"
+      "经历；仔细检查；通过"
     ],
     "usphone": "ˌɡoʊ ˈθru",
     "ukphone": "ˌɡəʊ ˈθruː"
@@ -1705,7 +1706,7 @@
   {
     "name": "tough",
     "trans": [
-      "adj. 坚韧的；老硬的；困难的；艰难的"
+      "adj. 困难的；坚强的；结实的；严厉的"
     ],
     "usphone": "tʌf",
     "ukphone": "tʌf"
@@ -1747,8 +1748,8 @@
   {
     "name": "function",
     "trans": [
-      "n. 功能；职务；函数",
-      "v. 运行"
+      "n. 功能；作用；函数",
+      "v. 运行；起作用"
     ],
     "usphone": "ˈfʌŋkʃn",
     "ukphone": "ˈfʌŋkʃ(ə)n"
@@ -1782,8 +1783,8 @@
   {
     "name": "press",
     "trans": [
-      "v. 按；压",
-      "n. 新闻媒体"
+      "v. 按；压；敦促",
+      "n. 新闻界；报刊"
     ],
     "usphone": "pres",
     "ukphone": "pres"
@@ -1833,7 +1834,7 @@
   {
     "name": "account",
     "trans": [
-      "n. 账户；账目；叙述；说明"
+      "n. 账户；叙述；解释"
     ],
     "usphone": "əˈkaʊnt",
     "ukphone": "əˈkaʊnt"
@@ -1934,8 +1935,8 @@
   {
     "name": "upset",
     "trans": [
-      "adj. 心烦的；苦恼的",
-      "v. 使心烦；使烦恼"
+      "adj. 难过的；沮丧的；心烦的",
+      "v. 使难过"
     ],
     "usphone": "ˌʌpˈset",
     "ukphone": "ˌʌpˈset"
@@ -1961,7 +1962,7 @@
   {
     "name": "tip",
     "trans": [
-      "n. 尖端；小费；建议"
+      "n. 尖端；小费；指点；窍门"
     ],
     "usphone": "tɪp",
     "ukphone": "tɪp"
@@ -2323,8 +2324,8 @@
   {
     "name": "charge",
     "trans": [
-      "v. 收费；充电",
-      "n. 费用；价钱"
+      "v. 收费；充电；指控",
+      "n. 费用；负责"
     ],
     "usphone": "tʃɑːrdʒ",
     "ukphone": "tʃɑːdʒ"
@@ -2415,7 +2416,7 @@
   {
     "name": "position",
     "trans": [
-      "n. 位置；地点；职位；立场"
+      "n. 位置；姿势；职位；立场"
     ],
     "usphone": "pəˈzɪʃn",
     "ukphone": "pəˈzɪʃn"
@@ -2431,7 +2432,7 @@
   {
     "name": "snack",
     "trans": [
-      "n. 小吃",
+      "n. 点心；小吃",
       "v. 吃零食"
     ],
     "usphone": "snæk",
@@ -2473,7 +2474,7 @@
   {
     "name": "roll",
     "trans": [
-      "v. 滚动；转动",
+      "v. 滚动；摇摆",
       "n. 卷；小圆面包"
     ],
     "usphone": "roʊl",
@@ -2603,8 +2604,8 @@
   {
     "name": "crowd",
     "trans": [
-      "n. 人群；一群人",
-      "v. 挤满；拥挤"
+      "n. 人群；观众",
+      "v. 挤满"
     ],
     "usphone": "kraʊd",
     "ukphone": "kraʊd"
@@ -2777,7 +2778,7 @@
   {
     "name": "virtual",
     "trans": [
-      "adj. 实际上的；事实上的；虚拟的"
+      "adj. 虚拟的；实际上的"
     ],
     "usphone": "ˈvɜːrtʃuəl",
     "ukphone": "ˈvɜːtʃuəl"
@@ -2793,7 +2794,7 @@
   {
     "name": "composition",
     "trans": [
-      "n. 作文；作品；构成；成分"
+      "n. 作文；作品；作曲；构成"
     ],
     "usphone": "ˌkɑːmpəˈzɪʃn",
     "ukphone": "ˌkɒmpəˈzɪʃ(ə)n"
@@ -2809,7 +2810,7 @@
   {
     "name": "perform",
     "trans": [
-      "v. 表演；演出；施行；完成"
+      "v. 表演；执行；完成"
     ],
     "usphone": "pərˈfɔːrm",
     "ukphone": "pəˈfɔːm"
@@ -3069,7 +3070,7 @@
     "name": "aim",
     "trans": [
       "n. 目标；目的",
-      "v. 瞄准；对准"
+      "v. 瞄准；力争"
     ],
     "usphone": "eɪm",
     "ukphone": "eɪm"
@@ -3117,7 +3118,7 @@
   {
     "name": "assume",
     "trans": [
-      "v. 假定；假设；承担；担任"
+      "v. 假定；认为；承担"
     ],
     "usphone": "əˈsuːm",
     "ukphone": "əˈsjuːm"

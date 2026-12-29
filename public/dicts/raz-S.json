@@ -27,7 +27,7 @@
   {
     "name": "humble",
     "trans": [
-      "adj. 谦逊的；谦虚的；简陋的；朴素的"
+      "adj. 谦虚的；卑微的；简陋的"
     ],
     "usphone": "ˈhʌmbl",
     "ukphone": "ˈhʌmbl"
@@ -212,7 +212,7 @@
   {
     "name": "festival",
     "trans": [
-      "n. 节日；音乐节；艺术节"
+      "n. 节日；艺术节；会演"
     ],
     "usphone": "ˈfestɪvl",
     "ukphone": "ˈfestɪvl"
@@ -473,7 +473,7 @@
   {
     "name": "division",
     "trans": [
-      "n. 除法；部门"
+      "n. 分开；部门；除法；分歧"
     ],
     "usphone": "dɪˈvɪʒn",
     "ukphone": "dɪˈvɪʒn"
@@ -918,8 +918,8 @@
   {
     "name": "break",
     "trans": [
-      "v. 打破；弄坏",
-      "n. 休息；间歇"
+      "v. 打破；弄坏；中断；违反",
+      "n. 休息"
     ],
     "usphone": "breɪk",
     "ukphone": "breɪk"
@@ -1275,7 +1275,7 @@
   {
     "name": "character",
     "trans": [
-      "n. 性格；品质；角色；人物"
+      "n. 性格；人物；角色；文字"
     ],
     "usphone": "ˈkærəktə(r)",
     "ukphone": "ˈkærəktə(r)"
@@ -1488,7 +1488,8 @@
   {
     "name": "plot",
     "trans": [
-      "n. 故事情节；密谋；计划"
+      "n. 情节；密谋",
+      "v. 密谋；绘制"
     ],
     "usphone": "plɒt",
     "ukphone": "plɒt"
@@ -1839,8 +1840,8 @@
   {
     "name": "strike",
     "trans": [
-      "n. 罢工",
-      "v. 撞；突然想到"
+      "v. 敲；打；撞；突然想到",
+      "n. 罢工"
     ],
     "usphone": "straɪk",
     "ukphone": "straɪk"
@@ -1944,7 +1945,7 @@
   {
     "name": "boil",
     "trans": [
-      "v. 沸腾；煮沸"
+      "v. 沸腾；烧开；煮"
     ],
     "usphone": "bɔɪl",
     "ukphone": "bɔɪl"
@@ -2074,7 +2075,7 @@
   {
     "name": "stroke",
     "trans": [
-      "n. 中风；突然发作；划水",
+      "n. 笔画；划水；击；中风",
       "v. 抚摸"
     ],
     "usphone": "strəʊk",
@@ -2141,7 +2142,7 @@
   {
     "name": "march",
     "trans": [
-      "v. 行进；前进",
+      "v. 行进；行军",
       "n. 游行；示威"
     ],
     "usphone": "mɑːtʃ",
@@ -2798,7 +2799,7 @@
   {
     "name": "fetch",
     "trans": [
-      "v. 去拿；去接"
+      "v. 去拿；去接；卖得"
     ],
     "usphone": "fetʃ",
     "ukphone": "fetʃ"
@@ -2806,8 +2807,8 @@
   {
     "name": "master",
     "trans": [
-      "v. 精通；掌握",
-      "n. 大师；硕士"
+      "v. 掌握；精通",
+      "n. 主人；能手；大师"
     ],
     "usphone": "ˈmɑːstə(r)",
     "ukphone": "ˈmɑːstə(r)"
@@ -3020,7 +3021,7 @@
   {
     "name": "influence",
     "trans": [
-      "n. 影响；势力",
+      "n. 影响；作用",
       "v. 影响"
     ],
     "usphone": "ˈɪnfluəns",
@@ -3142,8 +3143,7 @@
   {
     "name": "fault",
     "trans": [
-      "n. 缺点；毛病；过错",
-      "v. 挑剔"
+      "n. 过错；责任；缺点"
     ],
     "usphone": "fɔːlt",
     "ukphone": "fɔːlt"
@@ -3408,8 +3408,8 @@
   {
     "name": "function",
     "trans": [
-      "n. 功能；职务；函数",
-      "v. 运行"
+      "n. 功能；作用；函数",
+      "v. 运行；起作用"
     ],
     "usphone": "ˈfʌŋkʃn",
     "ukphone": "ˈfʌŋkʃn"

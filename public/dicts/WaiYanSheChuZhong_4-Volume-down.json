@@ -115,8 +115,8 @@
   {
     "name": "cost",
     "trans": [
-      "n. 费用；成本",
-      "v. 花费"
+      "n. 费用；代价",
+      "v. 花费；价钱为"
     ],
     "usphone": "[kɔːst]",
     "ukphone": "[kɒst]"
@@ -214,7 +214,8 @@
   {
     "name": "lie",
     "trans": [
-      "v. 说谎；躺；卧"
+      "v. 躺；位于；说谎",
+      "n. 谎言"
     ],
     "usphone": "[laɪ]",
     "ukphone": "[laɪ]"
@@ -321,7 +322,8 @@
   {
     "name": "end",
     "trans": [
-      "n. 结束；末尾；尽头；末端"
+      "n. 结束；末尾；尽头",
+      "v. 结束"
     ],
     "usphone": "[end]",
     "ukphone": "[end]"
@@ -370,7 +372,7 @@
   {
     "name": "message",
     "trans": [
-      "n. 消息；信息"
+      "n. 消息；信息；主题思想"
     ],
     "usphone": "[ˈmesɪdʒ]",
     "ukphone": "[ˈmesɪdʒ]"
@@ -378,7 +380,7 @@
   {
     "name": "great",
     "trans": [
-      "adj. 伟大的；极好的"
+      "adj. 伟大的；很棒的；巨大的"
     ],
     "usphone": "[ɡreɪt]",
     "ukphone": "[ɡreɪt]"
@@ -395,8 +397,8 @@
   {
     "name": "stick",
     "trans": [
-      "v. 坚持；粘贴",
-      "n. 棍子"
+      "n. 棍子；枝条",
+      "v. 粘贴；刺；坚持"
     ],
     "usphone": "[stɪk]",
     "ukphone": "[stɪk]"
@@ -404,7 +406,7 @@
   {
     "name": "fantastic",
     "trans": [
-      "adj. 极好的；奇异的"
+      "adj. 极好的；了不起的；奇异的"
     ],
     "usphone": "[fænˈtæstɪk]",
     "ukphone": "[fænˈtæstɪk]"
@@ -421,7 +423,8 @@
   {
     "name": "meet",
     "trans": [
-      "v. 遇见；满足"
+      "v. 遇见；会面；认识；满足",
+      "n. 运动会"
     ],
     "usphone": "[miːt]",
     "ukphone": "[miːt]"
@@ -457,7 +460,7 @@
   {
     "name": "time",
     "trans": [
-      "n. 时间；次数；时代"
+      "n. 时间；次数；回；时代"
     ],
     "usphone": "[taɪm]",
     "ukphone": "[taɪm]"
@@ -564,7 +567,7 @@
   {
     "name": "capital",
     "trans": [
-      "n. 首都；省会；资金"
+      "n. 首都；省会；大写字母；资金"
     ],
     "usphone": "[ˈkæpɪt(ə)l]",
     "ukphone": "[ˈkæpɪt(ə)l]"
@@ -623,9 +626,10 @@
   {
     "name": "back",
     "trans": [
-      "n. 背部；后背",
+      "n. 背部；后面",
       "adv. 回来",
-      "adj. 后面的"
+      "adj. 后面的",
+      "v. 支持"
     ],
     "usphone": "[bæk]",
     "ukphone": "[bæk]"

@@ -44,7 +44,7 @@
   {
     "name": "hard",
     "trans": [
-      "adj. 硬的；困难的",
+      "adj. 硬的；困难的；努力的",
       "adv. 努力地；猛烈地"
     ],
     "usphone": "[hɑːrd]",
@@ -176,7 +176,7 @@
   {
     "name": "lovely",
     "trans": [
-      "adj. 可爱的；令人愉快的"
+      "adj. 可爱的；美好的"
     ],
     "usphone": "[ˈlʌvli]",
     "ukphone": "[ˈlʌvli]"
@@ -192,7 +192,7 @@
   {
     "name": "paper",
     "trans": [
-      "n. 纸；纸张；论文；报纸"
+      "n. 纸；报纸；试卷；论文"
     ],
     "usphone": "[ˈpeɪpər]",
     "ukphone": "[ˈpeɪpə(r)]"
@@ -320,7 +320,7 @@
   {
     "name": "fly",
     "trans": [
-      "v. 飞；飞行；飘扬",
+      "v. 飞；放（风筝）；飘扬",
       "n. 苍蝇"
     ],
     "usphone": "[flaɪ]",
@@ -399,8 +399,7 @@
   {
     "name": "worry",
     "trans": [
-      "v. 担心；发愁",
-      "n. 担心"
+      "v. & n. 担心；焦虑"
     ],
     "usphone": "[ˈwɜːri]",
     "ukphone": "[ˈwʌri]"
@@ -509,7 +508,7 @@
   {
     "name": "class",
     "trans": [
-      "n. 班级；课；等级"
+      "n. 班级；课；全班同学；等级"
     ],
     "usphone": "[klæs]",
     "ukphone": "[klɑːs]"
@@ -552,7 +551,7 @@
   {
     "name": "get",
     "trans": [
-      "v. 获得；收到；变得；到达"
+      "v. 得到；收到；去取；变得；到达"
     ],
     "usphone": "[ɡet]",
     "ukphone": "[ɡet]"
@@ -665,7 +664,7 @@
   {
     "name": "visit",
     "trans": [
-      "v. & n. 参观；拜访"
+      "v. & n. 参观；拜访；看望"
     ],
     "usphone": "[ˈvɪzɪt]",
     "ukphone": "[ˈvɪzɪt]"
@@ -681,7 +680,8 @@
   {
     "name": "film",
     "trans": [
-      "n. 电影；胶卷"
+      "n. 电影；胶卷；薄膜",
+      "v. 拍摄"
     ],
     "usphone": "[fɪlm]",
     "ukphone": "[fɪlm]"

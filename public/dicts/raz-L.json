@@ -11,7 +11,7 @@
   {
     "name": "celebrate",
     "trans": [
-      "v. 庆祝"
+      "v. 庆祝；颂扬"
     ],
     "usphone": "ˈselɪbreɪt",
     "ukphone": "ˈselɪbreɪt"
@@ -43,8 +43,8 @@
   {
     "name": "project",
     "trans": [
-      "n. 项目；课题",
-      "v. 投射；放映"
+      "n. 项目；工程；课题",
+      "v. 投射"
     ],
     "usphone": "ˈprɒdʒekt",
     "ukphone": "ˈprɒdʒekt"
@@ -198,7 +198,7 @@
     "name": "fair",
     "trans": [
       "adj. 公平的；合理的；白皙的",
-      "n. 集市"
+      "n. 集市；展览会"
     ],
     "usphone": "feə(r)",
     "ukphone": "feə(r)"
@@ -256,7 +256,7 @@
   {
     "name": "tough",
     "trans": [
-      "adj. 坚韧的；老硬的；困难的；艰难的"
+      "adj. 困难的；坚强的；结实的；严厉的"
     ],
     "usphone": "tʌf",
     "ukphone": "tʌf"
@@ -371,7 +371,8 @@
     "name": "mine",
     "trans": [
       "pron. 我的",
-      "n. 矿；矿山"
+      "n. 矿；矿山",
+      "v. 开采"
     ],
     "usphone": "maɪn",
     "ukphone": "maɪn"
@@ -387,7 +388,7 @@
   {
     "name": "vehicle",
     "trans": [
-      "n. 车辆；媒介；手段"
+      "n. 车辆；交通工具；媒介"
     ],
     "usphone": "ˈviːəkl",
     "ukphone": "ˈviːəkl"
@@ -435,8 +436,8 @@
   {
     "name": "shelter",
     "trans": [
-      "v. 躲避",
-      "n. 避难所"
+      "n. 庇护；避难所",
+      "v. 躲避；庇护"
     ],
     "usphone": "ˈʃeltə(r)",
     "ukphone": "ˈʃeltə(r)"
@@ -608,9 +609,10 @@
   {
     "name": "well",
     "trans": [
-      "adv. 很好地；充分地",
-      "int. 好吧",
-      "adj. 健康的"
+      "adv. 很好地",
+      "int. 好吧；嗯",
+      "adj. 健康的",
+      "n. 井"
     ],
     "usphone": "wel",
     "ukphone": "wel"
@@ -1003,7 +1005,7 @@
   {
     "name": "capital",
     "trans": [
-      "n. 首都；省会；资金"
+      "n. 首都；省会；大写字母；资金"
     ],
     "usphone": "ˈkæpɪtl",
     "ukphone": "ˈkæpɪtl"
@@ -1053,7 +1055,7 @@
   {
     "name": "mild",
     "trans": [
-      "adj. 温和的；轻微的"
+      "adj. 温和的；暖和的；轻微的；味淡的"
     ],
     "usphone": "maɪld",
     "ukphone": "maɪld"
@@ -1174,7 +1176,7 @@
   {
     "name": "answer",
     "trans": [
-      "v. 回答；答复",
+      "v. 回答；接（电话）",
       "n. 答案"
     ],
     "usphone": "ˈɑːnsə(r)",
@@ -1192,8 +1194,8 @@
   {
     "name": "knock",
     "trans": [
-      "v. 敲；敲门",
-      "n. 敲门声；敲击"
+      "v. 敲；碰撞；撞倒",
+      "n. 敲门声"
     ],
     "usphone": "nɒk",
     "ukphone": "nɒk"
@@ -1308,7 +1310,7 @@
   {
     "name": "preserve",
     "trans": [
-      "v. 保存；保护",
+      "v. 保存；保护；维持",
       "n. 保护区"
     ],
     "usphone": "prɪˈzɜːv",
@@ -1358,7 +1360,7 @@
   {
     "name": "tank",
     "trans": [
-      "n. 坦克；水箱；水槽"
+      "n. 罐；水箱；坦克"
     ],
     "usphone": "tæŋk",
     "ukphone": "tæŋk"
@@ -1406,8 +1408,8 @@
   {
     "name": "sign",
     "trans": [
-      "n. 标志；迹象",
-      "v. 签名；签署"
+      "n. 标志；符号；迹象",
+      "v. 签名"
     ],
     "usphone": "saɪn",
     "ukphone": "saɪn"
@@ -1968,8 +1970,7 @@
   {
     "name": "crop",
     "trans": [
-      "n. 农作物；庄稼",
-      "v. 修剪；剪短"
+      "n. 庄稼；收成"
     ],
     "usphone": "krɒp",
     "ukphone": "krɒp"
@@ -1985,7 +1986,7 @@
   {
     "name": "rare",
     "trans": [
-      "adj. 稀有的；杰出的；出众的"
+      "adj. 罕见的；稀有的"
     ],
     "usphone": "reə(r)",
     "ukphone": "reə(r)"
@@ -2138,7 +2139,7 @@
   {
     "name": "lost",
     "trans": [
-      "adj. 迷路的；丢失的",
+      "adj. 迷路的；丢失的；不复存在的",
       "v. 失去（lose 的过去式）"
     ],
     "usphone": "lɒst",
@@ -2163,7 +2164,7 @@
   {
     "name": "attend",
     "trans": [
-      "v. 出席；参加；上（大学）；就读"
+      "v. 出席；参加；上（学）；护理"
     ],
     "usphone": "əˈtend",
     "ukphone": "əˈtend"
@@ -2254,7 +2255,7 @@
   {
     "name": "festival",
     "trans": [
-      "n. 节日；音乐节；艺术节"
+      "n. 节日；艺术节；会演"
     ],
     "usphone": "ˈfestɪvl",
     "ukphone": "ˈfestɪvl"
@@ -2354,7 +2355,7 @@
   {
     "name": "spirit",
     "trans": [
-      "n. 情绪；心情；精神；斗志"
+      "n. 精神；情绪；勇气；风气"
     ],
     "usphone": "ˈspɪrɪt",
     "ukphone": "ˈspɪrɪt"
@@ -2553,7 +2554,7 @@
   {
     "name": "story",
     "trans": [
-      "n. 故事；新闻报道"
+      "n. 故事；小说；新闻报道"
     ],
     "usphone": "ˈstɔːri",
     "ukphone": "ˈstɔːri"
@@ -2586,7 +2587,7 @@
   {
     "name": "range",
     "trans": [
-      "n. 一系列；种类；山脉",
+      "n. 范围；一系列；山脉",
       "v. 在…之间变动"
     ],
     "usphone": "reɪndʒ",
@@ -2678,7 +2679,7 @@
   {
     "name": "sense",
     "trans": [
-      "n. 道理；意义；感官",
+      "n. 感觉；感官；意义；道理",
       "v. 察觉"
     ],
     "usphone": "sens",
@@ -2759,7 +2760,7 @@
   {
     "name": "fail",
     "trans": [
-      "v. 不及格；失败；衰退；减弱"
+      "v. 失败；不及格；未能"
     ],
     "usphone": "feɪl",
     "ukphone": "feɪl"
@@ -2842,7 +2843,7 @@
   {
     "name": "course",
     "trans": [
-      "n. 课程；过程；进程"
+      "n. 课程；过程；一道菜"
     ],
     "usphone": "kɔːs",
     "ukphone": "kɔːs"
@@ -3201,7 +3202,7 @@
   {
     "name": "adventure",
     "trans": [
-      "n. 冒险；冒险精神"
+      "n. 冒险；奇遇"
     ],
     "usphone": "ədˈventʃə(r)",
     "ukphone": "ədˈventʃə(r)"
@@ -3233,7 +3234,7 @@
   {
     "name": "suggest",
     "trans": [
-      "v. 提议；建议；暗示"
+      "v. 建议；表明；暗示"
     ],
     "usphone": "səˈdʒest",
     "ukphone": "səˈdʒest"

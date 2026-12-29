@@ -105,8 +105,8 @@
   {
     "name": "no",
     "trans": [
-      "adj. 没有的",
-      "adv. 不"
+      "adv. 不；不是",
+      "adj. 没有"
     ],
     "usphone": "[noʊ]",
     "ukphone": "[nəʊ]"
@@ -123,7 +123,7 @@
   {
     "name": "sorry",
     "trans": [
-      "adj. 抱歉的；遗憾的",
+      "adj. 抱歉的；难过的；遗憾的",
       "int. 对不起"
     ],
     "usphone": "[ˈsɑːri]",
@@ -132,8 +132,7 @@
   {
     "name": "fine",
     "trans": [
-      "adj. 好的；健康的",
-      "adv. 很好地",
+      "adj. 好的；晴朗的；健康的",
       "n. 罚款"
     ],
     "usphone": "[faɪn]",
@@ -212,7 +211,7 @@
     "name": "please",
     "trans": [
       "int. 请",
-      "v. 使满意；使高兴"
+      "v. 使高兴；使满意"
     ],
     "usphone": "[pliːz]",
     "ukphone": "[pliːz]"
@@ -228,7 +227,7 @@
   {
     "name": "good",
     "trans": [
-      "adj. 好的；有益的",
+      "adj. 好的；擅长的",
       "n. 好处；利益"
     ],
     "usphone": "[ɡʊd]",
@@ -362,7 +361,7 @@
   {
     "name": "up",
     "trans": [
-      "adv. 向上；上涨",
+      "adv. 向上；起床",
       "prep. 沿着…往上"
     ],
     "usphone": "[ʌp]",
@@ -411,7 +410,7 @@
   {
     "name": "point",
     "trans": [
-      "n. 要点；论点；得分",
+      "n. 点；要点；得分；时刻",
       "v. 指"
     ],
     "usphone": "[pɔɪnt]",
@@ -420,7 +419,7 @@
   {
     "name": "to",
     "trans": [
-      "prep. 到；向；给；对"
+      "prep. 到；向；朝；给；对"
     ],
     "usphone": "[tə; tu; tuː]",
     "ukphone": "[tə]"
@@ -545,7 +544,7 @@
   {
     "name": "now",
     "trans": [
-      "adv. 现在；立刻",
+      "adv. 现在；目前；立刻",
       "conj. 既然"
     ],
     "usphone": "[naʊ]",
@@ -606,8 +605,8 @@
   {
     "name": "look",
     "trans": [
-      "v. 看；注视；看起来",
-      "n. 样子"
+      "v. 看；看起来",
+      "n. 样子；外表"
     ],
     "usphone": "[lʊk]",
     "ukphone": "[lʊk]"
@@ -789,7 +788,7 @@
   {
     "name": "not",
     "trans": [
-      "adv. 不"
+      "adv. 不；没有"
     ],
     "usphone": "[nɑːt]",
     "ukphone": "[nɒt]"
@@ -832,8 +831,8 @@
   {
     "name": "help",
     "trans": [
-      "n. 帮助",
-      "v. 帮助；有用"
+      "n. & v. 帮助",
+      "int. 救命"
     ],
     "usphone": "[help]",
     "ukphone": "[help]"
@@ -906,7 +905,7 @@
   {
     "name": "count",
     "trans": [
-      "v. 数；计算",
+      "v. 数；计算；有价值",
       "n. 总数"
     ],
     "usphone": "[kaʊnt]",
@@ -915,7 +914,7 @@
   {
     "name": "say",
     "trans": [
-      "v. 说；表示；假设"
+      "v. 说；讲；表示"
     ],
     "usphone": "[seɪ]",
     "ukphone": "[seɪ]"
@@ -1037,7 +1036,7 @@
   {
     "name": "too",
     "trans": [
-      "adv. 太；过于；也；同样"
+      "adv. 太；过于；也；还"
     ],
     "usphone": "[tuː]",
     "ukphone": "[tuː]"
@@ -1070,7 +1069,7 @@
   {
     "name": "for",
     "trans": [
-      "prep. 为了；为；对于",
+      "prep. 为了；给；对于",
       "conj. 因为"
     ],
     "usphone": "[fər; fɔːr]",

@@ -27,7 +27,7 @@
   {
     "name": "humble",
     "trans": [
-      "adj. 谦逊的；谦虚的；简陋的；朴素的"
+      "adj. 谦虚的；卑微的；简陋的"
     ],
     "usphone": "ˈhʌmbl",
     "ukphone": "ˈhʌmbl"
@@ -142,7 +142,7 @@
   {
     "name": "celebrate",
     "trans": [
-      "v. 庆祝"
+      "v. 庆祝；颂扬"
     ],
     "usphone": "ˈselɪbreɪt",
     "ukphone": "ˈselɪbreɪt"
@@ -305,8 +305,8 @@
   {
     "name": "shelter",
     "trans": [
-      "v. 躲避",
-      "n. 避难所"
+      "n. 庇护；避难所",
+      "v. 躲避；庇护"
     ],
     "usphone": "ˈʃeltə(r)",
     "ukphone": "ˈʃeltə(r)"
@@ -362,8 +362,7 @@
   {
     "name": "guess",
     "trans": [
-      "v. 猜；猜想；认为",
-      "n. 猜测"
+      "v. & n. 猜；估计"
     ],
     "usphone": "ɡes",
     "ukphone": "ɡes"
@@ -420,8 +419,7 @@
   {
     "name": "raise",
     "trans": [
-      "v. 提高；涨价；筹集",
-      "n. 加薪"
+      "v. 举起；提高；筹集；抚养"
     ],
     "usphone": "reɪz",
     "ukphone": "reɪz"
@@ -501,7 +499,8 @@
   {
     "name": "spread",
     "trans": [
-      "v. & n. 传播；展开"
+      "v. 传播；展开；涂抹",
+      "n. 传播"
     ],
     "usphone": "spred",
     "ukphone": "spred"
@@ -533,7 +532,7 @@
   {
     "name": "represent",
     "trans": [
-      "v. 代表；表示；描绘；表现"
+      "v. 代表；表示；象征"
     ],
     "usphone": "ˌreprɪˈzent",
     "ukphone": "ˌreprɪˈzent"
@@ -541,8 +540,8 @@
   {
     "name": "sign",
     "trans": [
-      "n. 标志；迹象",
-      "v. 签名；签署"
+      "n. 标志；符号；迹象",
+      "v. 签名"
     ],
     "usphone": "saɪn",
     "ukphone": "saɪn"
@@ -962,8 +961,8 @@
   {
     "name": "trade",
     "trans": [
-      "n. 贸易",
-      "v. 交换"
+      "n. 贸易；行业",
+      "v. 做买卖；交换"
     ],
     "usphone": "treɪd",
     "ukphone": "treɪd"
@@ -1046,7 +1045,7 @@
   {
     "name": "mortar",
     "trans": [
-      "n. 灰浆；研钵；石臼"
+      "n. 砂浆；研钵；迫击炮"
     ],
     "usphone": "ˈmɔːtə(r)",
     "ukphone": "ˈmɔːtə(r)"
@@ -1283,8 +1282,8 @@
   {
     "name": "trouble",
     "trans": [
-      "n. & v. 麻烦；打扰",
-      "n. 故障"
+      "n. 困难；麻烦；烦恼",
+      "v. 打扰"
     ],
     "usphone": "ˈtrʌbl",
     "ukphone": "ˈtrʌbl"
@@ -1380,8 +1379,8 @@
   {
     "name": "audition",
     "trans": [
-      "n. 试听",
-      "v. 试唱；面试"
+      "n. 试演；试镜",
+      "v. 参加试演"
     ],
     "usphone": "ɔːˈdɪʃn",
     "ukphone": "ɔːˈdɪʃn"
@@ -1480,7 +1479,8 @@
   {
     "name": "tour",
     "trans": [
-      "n. 旅游；旅行；巡回演出"
+      "n. & v. 旅行；参观",
+      "n. 巡回演出"
     ],
     "usphone": "tʊə(r); tɔː(r)",
     "ukphone": "tʊə(r); tɔː(r)"
@@ -1513,7 +1513,7 @@
     "name": "magic",
     "trans": [
       "n. 魔法；魔术",
-      "adj. 魔术的"
+      "adj. 有魔力的；神奇的"
     ],
     "usphone": "ˈmædʒɪk",
     "ukphone": "ˈmædʒɪk"
@@ -1521,7 +1521,7 @@
   {
     "name": "advantage",
     "trans": [
-      "n. 好处；优势"
+      "n. 优势；好处；有利条件"
     ],
     "usphone": "ədˈvɑːntɪdʒ",
     "ukphone": "ədˈvɑːntɪdʒ"
@@ -1545,7 +1545,7 @@
   {
     "name": "handsome",
     "trans": [
-      "adj. 英俊的；帅气的；可观的；相当多的"
+      "adj. 英俊的；漂亮的；可观的"
     ],
     "usphone": "ˈhænsəm",
     "ukphone": "ˈhænsəm"
@@ -1570,7 +1570,7 @@
     "name": "fire",
     "trans": [
       "n. 火；火灾",
-      "v. 解雇；开除"
+      "v. 开火；解雇"
     ],
     "usphone": "ˈfaɪə(r)",
     "ukphone": "ˈfaɪə(r)"
@@ -1727,7 +1727,7 @@
   {
     "name": "spring",
     "trans": [
-      "n. 春天；弹簧",
+      "n. 春天；泉水；弹簧",
       "v. 跳起"
     ],
     "usphone": "sprɪŋ",
@@ -1784,7 +1784,7 @@
   {
     "name": "march",
     "trans": [
-      "v. 行进；前进",
+      "v. 行进；行军",
       "n. 游行；示威"
     ],
     "usphone": "mɑːtʃ",
@@ -1891,7 +1891,7 @@
   {
     "name": "adventure",
     "trans": [
-      "n. 冒险；冒险精神"
+      "n. 冒险；奇遇"
     ],
     "usphone": "ədˈventʃə(r)",
     "ukphone": "ədˈventʃə(r)"
@@ -1907,7 +1907,7 @@
   {
     "name": "course",
     "trans": [
-      "n. 课程；过程；进程"
+      "n. 课程；过程；一道菜"
     ],
     "usphone": "kɔːs",
     "ukphone": "kɔːs"
@@ -1931,8 +1931,8 @@
   {
     "name": "emergency",
     "trans": [
-      "n. 紧急情况",
-      "adj. 紧急的；备用的"
+      "n. 突发事件；紧急情况",
+      "adj. 紧急的"
     ],
     "usphone": "ɪˈmɜːdʒənsi",
     "ukphone": "ɪˈmɜːdʒənsi"
@@ -1957,8 +1957,8 @@
   {
     "name": "shift",
     "trans": [
-      "v. 移动",
-      "n. 轮班"
+      "v. 移动；转变",
+      "n. 改变；轮班"
     ],
     "usphone": "ʃɪft",
     "ukphone": "ʃɪft"
@@ -2105,7 +2105,7 @@
   {
     "name": "bill",
     "trans": [
-      "n. 账单；纸币；法案"
+      "n. 账单；钞票；法案"
     ],
     "usphone": "bɪl",
     "ukphone": "bɪl"
@@ -2223,8 +2223,8 @@
   {
     "name": "cheer",
     "trans": [
-      "n. & v. 欢呼；喝彩",
-      "v. 使高兴；使振奋"
+      "v. 欢呼；加油；使振奋",
+      "n. 欢呼声"
     ],
     "usphone": "tʃɪə(r)",
     "ukphone": "tʃɪə(r)"
@@ -2387,7 +2387,7 @@
   {
     "name": "reflect",
     "trans": [
-      "v. 映出；反省；深思"
+      "v. 反映；反射；深思"
     ],
     "usphone": "rɪˈflekt",
     "ukphone": "rɪˈflekt"
@@ -2395,8 +2395,8 @@
   {
     "name": "care",
     "trans": [
-      "n. 照料；关心",
-      "v. 在乎；关心"
+      "n. 照料；护理；小心",
+      "v. 关心；在乎"
     ],
     "usphone": "keə(r)",
     "ukphone": "keə(r)"
@@ -2447,7 +2447,7 @@
   {
     "name": "pattern",
     "trans": [
-      "n. 图案；模式"
+      "n. 图案；花样；模式"
     ],
     "usphone": "ˈpætn",
     "ukphone": "ˈpætn"
@@ -2554,7 +2554,7 @@
     "trans": [
       "adj. 相反的；对面的",
       "prep. 在…对面",
-      "n. 反义词"
+      "n. 对立的人或物"
     ],
     "usphone": "ˈɒpəzɪt; ˈɒpəsɪt",
     "ukphone": "ˈɒpəzɪt; ˈɒpəsɪt"
@@ -2570,8 +2570,8 @@
   {
     "name": "pitch",
     "trans": [
-      "v. 搭帐篷；扎营",
-      "n. 音高"
+      "n. 球场；音高",
+      "v. 投球；搭（帐篷）"
     ],
     "usphone": "pɪtʃ",
     "ukphone": "pɪtʃ"
@@ -2595,7 +2595,7 @@
   {
     "name": "volume",
     "trans": [
-      "n. 音量；体积"
+      "n. 音量；体积；（书的）卷"
     ],
     "usphone": "ˈvɒljuːm",
     "ukphone": "ˈvɒljuːm"
@@ -2718,7 +2718,7 @@
   {
     "name": "tablet",
     "trans": [
-      "n. 药片；平板电脑"
+      "n. 药片；平板电脑；碑"
     ],
     "usphone": "ˈtæblət",
     "ukphone": "ˈtæblət"
@@ -2775,8 +2775,7 @@
   {
     "name": "worry",
     "trans": [
-      "v. 担心；发愁",
-      "n. 担心"
+      "v. & n. 担心；焦虑"
     ],
     "usphone": "ˈwʌri",
     "ukphone": "ˈwʌri"
@@ -2947,8 +2946,8 @@
   {
     "name": "strike",
     "trans": [
-      "n. 罢工",
-      "v. 撞；突然想到"
+      "v. 敲；打；撞；突然想到",
+      "n. 罢工"
     ],
     "usphone": "straɪk",
     "ukphone": "straɪk"
@@ -3005,8 +3004,8 @@
   {
     "name": "handle",
     "trans": [
-      "v. 处理",
-      "n. 把手"
+      "v. 处理；操作",
+      "n. 把手；柄"
     ],
     "usphone": "ˈhændl",
     "ukphone": "ˈhændl"
@@ -3022,7 +3021,7 @@
   {
     "name": "pour",
     "trans": [
-      "v. 倒；斟；倾泻；涌出"
+      "v. 倒；灌；倾泻"
     ],
     "usphone": "pɔː(r)",
     "ukphone": "pɔː(r)"
@@ -3103,8 +3102,8 @@
   {
     "name": "ring",
     "trans": [
-      "n. 戒指",
-      "v. 响"
+      "n. 戒指；铃声",
+      "v. 响；打电话"
     ],
     "usphone": "rɪŋ",
     "ukphone": "rɪŋ"
@@ -3128,7 +3127,7 @@
   {
     "name": "capital",
     "trans": [
-      "n. 首都；省会；资金"
+      "n. 首都；省会；大写字母；资金"
     ],
     "usphone": "ˈkæpɪtl",
     "ukphone": "ˈkæpɪtl"
@@ -3168,7 +3167,7 @@
   {
     "name": "change",
     "trans": [
-      "v. 改变",
+      "v. 改变；更换",
       "n. 变化；零钱"
     ],
     "usphone": "tʃeɪndʒ",
@@ -3185,7 +3184,7 @@
   {
     "name": "fall",
     "trans": [
-      "v. 落下；掉落；跌倒",
+      "v. 落下；跌倒；变成",
       "n. 秋天；下降"
     ],
     "usphone": "fɔːl",

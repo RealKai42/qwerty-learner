@@ -2,8 +2,7 @@
   {
     "name": "stomach",
     "trans": [
-      "n. 胃；肚子",
-      "v. 忍受；忍耐"
+      "n. 胃；肚子；腹部"
     ],
     "usphone": "[ˈstʌmək]",
     "ukphone": "[ˈstʌmək]"
@@ -60,8 +59,8 @@
   {
     "name": "pardon",
     "trans": [
-      "v. 原谅；饶恕",
-      "int. 请再说一遍"
+      "int. 请再说一遍；对不起",
+      "v. 原谅"
     ],
     "usphone": "[ˈpɑːrd(ə)n]",
     "ukphone": "[ˈpɑːd(ə)n]"
@@ -69,8 +68,8 @@
   {
     "name": "X-ray",
     "trans": [
-      "n. X光；X光照片",
-      "v. 用X光检查"
+      "n. X射线；X光片",
+      "v. 用 X光检查"
     ],
     "usphone": "[ˈeks reɪ]",
     "ukphone": "[ˈeks reɪ]"
@@ -87,7 +86,7 @@
   {
     "name": "refuse",
     "trans": [
-      "v. 拒绝；回绝",
+      "v. 拒绝；不愿",
       "n. 垃圾"
     ],
     "usphone": "[rɪˈfjuːz; ˈrefjuːs]",
@@ -254,7 +253,7 @@
   {
     "name": "contain",
     "trans": [
-      "v. 含有；包含；控制；遏制"
+      "v. 包含；容纳；控制"
     ],
     "usphone": "[kənˈteɪn]",
     "ukphone": "[kənˈteɪn]"
@@ -425,8 +424,8 @@
   {
     "name": "control",
     "trans": [
-      "v. 控制；抑制",
-      "n. 操纵装置"
+      "v. 控制；掌管",
+      "n. 控制"
     ],
     "usphone": "[kənˈtroʊl]",
     "ukphone": "[kənˈtrəʊl]"
@@ -451,8 +450,8 @@
   {
     "name": "cheer",
     "trans": [
-      "n. & v. 欢呼；喝彩",
-      "v. 使高兴；使振奋"
+      "v. 欢呼；加油；使振奋",
+      "n. 欢呼声"
     ],
     "usphone": "[tʃɪr]",
     "ukphone": "[tʃɪə(r)]"
@@ -460,7 +459,7 @@
   {
     "name": "kick",
     "trans": [
-      "v. 踢；踢腿",
+      "v. 踢；蹬",
       "n. 踢"
     ],
     "usphone": "[kɪk]",
@@ -563,8 +562,8 @@
   {
     "name": "survey",
     "trans": [
-      "n. 调查",
-      "v. 俯瞰"
+      "n. 调查；勘测；概述",
+      "v. 调查；审视"
     ],
     "usphone": "[ˈsɜːrveɪ]",
     "ukphone": "[ˈsɜːveɪ]"
@@ -745,7 +744,7 @@
   {
     "name": "produce",
     "trans": [
-      "v. 生产；引起",
+      "v. 生产；制造；引起",
       "n. 农产品"
     ],
     "usphone": "[prəˈduːs]",
@@ -886,7 +885,7 @@
   {
     "name": "remain",
     "trans": [
-      "v. 剩下；残存；保持；依然是"
+      "v. 保持；仍然是；剩下；继续"
     ],
     "usphone": "[rɪˈmeɪn]",
     "ukphone": "[rɪˈmeɪn]"
@@ -921,7 +920,7 @@
   {
     "name": "condition",
     "trans": [
-      "n. 状况；状态；条件"
+      "n. 状况；条件；环境"
     ],
     "usphone": "[kənˈdɪʃn]",
     "ukphone": "[kənˈdɪʃn]"
@@ -929,7 +928,7 @@
   {
     "name": "operate",
     "trans": [
-      "v. 操作；运转；做手术"
+      "v. 操作；运转；经营；做手术"
     ],
     "usphone": "[ˈɑːpəreɪt]",
     "ukphone": "[ˈɒpəreɪt]"
@@ -1045,7 +1044,8 @@
   {
     "name": "lie",
     "trans": [
-      "v. 说谎；躺；卧"
+      "v. 躺；位于；说谎",
+      "n. 谎言"
     ],
     "usphone": "[laɪ]",
     "ukphone": "[laɪ]"
@@ -1118,7 +1118,7 @@
   {
     "name": "roll",
     "trans": [
-      "v. 滚动；转动",
+      "v. 滚动；摇摆",
       "n. 卷；小圆面包"
     ],
     "usphone": "[roʊl]",
@@ -1135,8 +1135,7 @@
   {
     "name": "fault",
     "trans": [
-      "n. 缺点；毛病；过错",
-      "v. 挑剔"
+      "n. 过错；责任；缺点"
     ],
     "usphone": "[fɔːlt]",
     "ukphone": "[fɔːlt]"
@@ -1179,7 +1178,7 @@
   {
     "name": "recover",
     "trans": [
-      "v. 恢复；康复；找回；收回"
+      "v. 恢复；痊愈；找回"
     ],
     "usphone": "[rɪˈkʌvər]",
     "ukphone": "[rɪˈkʌvə(r)]"
@@ -1187,7 +1186,7 @@
   {
     "name": "expect",
     "trans": [
-      "v. 预计；期望；等待；期待"
+      "v. 预计；期待；要求"
     ],
     "usphone": "[ɪkˈspekt]",
     "ukphone": "[ɪkˈspekt]"
@@ -1249,7 +1248,7 @@
   {
     "name": "sharp",
     "trans": [
-      "adj. 锋利的；急剧的"
+      "adj. 锋利的；急剧的；敏锐的"
     ],
     "usphone": "[ʃɑːrp]",
     "ukphone": "[ʃɑːp]"
@@ -1265,8 +1264,8 @@
   {
     "name": "stick",
     "trans": [
-      "v. 坚持；粘贴",
-      "n. 棍子"
+      "n. 棍子；枝条",
+      "v. 粘贴；刺；坚持"
     ],
     "usphone": "[stɪk]",
     "ukphone": "[stɪk]"
@@ -1274,7 +1273,7 @@
   {
     "name": "scary",
     "trans": [
-      "adj. 吓人的；可怕的"
+      "adj. 可怕的；恐怖的"
     ],
     "usphone": "[ˈskeri]",
     "ukphone": "[ˈskeəri]"
@@ -1316,7 +1315,7 @@
   {
     "name": "certain",
     "trans": [
-      "adj. 确信的；有把握的；某些的"
+      "adj. 某些；某个；肯定的；确信的"
     ],
     "usphone": "[ˈsɜːrtn]",
     "ukphone": "[ˈsɜːt(ə)n]"
@@ -1350,7 +1349,7 @@
     "name": "salt",
     "trans": [
       "n. 盐",
-      "v. 腌"
+      "adj. 咸的"
     ],
     "usphone": "[sɔːlt]",
     "ukphone": "[sɔːlt]"
@@ -1435,8 +1434,8 @@
   {
     "name": "object",
     "trans": [
-      "v. 反对",
-      "n. 物体"
+      "n. 物体；目标；宾语",
+      "v. 反对"
     ],
     "usphone": "[ˈɑːbdʒɪkt]",
     "ukphone": "[ˈɒbdʒɪkt]"
@@ -1560,7 +1559,7 @@
   {
     "name": "line",
     "trans": [
-      "n. 排队；队列；线；路线"
+      "n. 线；队列；路线；便条"
     ],
     "usphone": "[laɪn]",
     "ukphone": "[laɪn]"
@@ -1611,8 +1610,8 @@
   {
     "name": "stretch",
     "trans": [
-      "v. 伸展；伸长",
-      "n. 一段路程"
+      "v. 伸展；拉长",
+      "n. 一片；一段"
     ],
     "usphone": "[stretʃ]",
     "ukphone": "[stretʃ]"
@@ -1629,7 +1628,7 @@
   {
     "name": "state",
     "trans": [
-      "n. 状态；州",
+      "n. 状态；国家；州",
       "v. 陈述"
     ],
     "usphone": "[steɪt]",
@@ -1724,7 +1723,7 @@
   {
     "name": "loud",
     "trans": [
-      "adj. 大声的",
+      "adj. 大声的；喧闹的",
       "adv. 大声地"
     ],
     "usphone": "[laʊd]",
@@ -1741,7 +1740,7 @@
   {
     "name": "board",
     "trans": [
-      "n. 木板；板子；董事会",
+      "n. 木板；布告牌；董事会",
       "v. 登上（飞机、车、船）"
     ],
     "usphone": "[bɔːrd]",
@@ -1767,7 +1766,7 @@
   {
     "name": "perhaps",
     "trans": [
-      "adv. 或许；也许"
+      "adv. 也许；大概；可能"
     ],
     "usphone": "[pərˈhæps]",
     "ukphone": "[pəˈhæps]"
@@ -1816,8 +1815,8 @@
   {
     "name": "knock",
     "trans": [
-      "v. 敲；敲门",
-      "n. 敲门声；敲击"
+      "v. 敲；碰撞；撞倒",
+      "n. 敲门声"
     ],
     "usphone": "[nɑːk]",
     "ukphone": "[nɒk]"
@@ -1825,7 +1824,8 @@
   {
     "name": "spread",
     "trans": [
-      "v. & n. 传播；展开"
+      "v. 传播；展开；涂抹",
+      "n. 传播"
     ],
     "usphone": "[spred]",
     "ukphone": "[spred]"
@@ -1868,7 +1868,7 @@
   {
     "name": "character",
     "trans": [
-      "n. 性格；品质；角色；人物"
+      "n. 性格；人物；角色；文字"
     ],
     "usphone": "[ˈkærəktər]",
     "ukphone": "[ˈkærəktə(r)]"
@@ -1876,7 +1876,8 @@
   {
     "name": "plot",
     "trans": [
-      "n. 故事情节；密谋；计划"
+      "n. 情节；密谋",
+      "v. 密谋；绘制"
     ],
     "usphone": "[plɑːt]",
     "ukphone": "[plɒt]"
@@ -1918,7 +1919,7 @@
   {
     "name": "pour",
     "trans": [
-      "v. 倒；斟；倾泻；涌出"
+      "v. 倒；灌；倾泻"
     ],
     "usphone": "[pɔːr]",
     "ukphone": "[pɔː(r)]"
@@ -1926,8 +1927,8 @@
   {
     "name": "correct",
     "trans": [
-      "adj. 正确的；恰当的",
-      "v. 改正；纠正"
+      "adj. 正确的；得体的",
+      "v. 改正"
     ],
     "usphone": "[kəˈrekt]",
     "ukphone": "[kəˈrekt]"
@@ -2004,7 +2005,7 @@
     "name": "lighter",
     "trans": [
       "n. 打火机",
-      "adj. 明亮的"
+      "adj. 更轻的；更亮的"
     ],
     "usphone": "[ˈlaɪtər]",
     "ukphone": "[ˈlaɪtə(r)]"
@@ -2070,7 +2071,7 @@
   {
     "name": "double",
     "trans": [
-      "adj. 两倍的",
+      "adj. 两倍的；双的",
       "v. 加倍"
     ],
     "usphone": "[ˈdʌbl]",
@@ -2120,7 +2121,7 @@
   {
     "name": "fantastic",
     "trans": [
-      "adj. 极好的；奇异的"
+      "adj. 极好的；了不起的；奇异的"
     ],
     "usphone": "[fænˈtæstɪk]",
     "ukphone": "[fænˈtæstɪk]"
@@ -2195,7 +2196,7 @@
   {
     "name": "general",
     "trans": [
-      "adj. 一般的；普通的；普遍的",
+      "adj. 总的；一般的；普遍的",
       "n. 将军"
     ],
     "usphone": "[ˈdʒen(ə)rəl]",
@@ -2222,7 +2223,7 @@
   {
     "name": "repeat",
     "trans": [
-      "v. 重复；重复发生"
+      "v. 重复；跟读"
     ],
     "usphone": "[rɪˈpiːt]",
     "ukphone": "[rɪˈpiːt]"
@@ -2230,7 +2231,7 @@
   {
     "name": "pattern",
     "trans": [
-      "n. 图案；模式"
+      "n. 图案；花样；模式"
     ],
     "usphone": "[ˈpætərn]",
     "ukphone": "[ˈpæt(ə)n]"
@@ -2238,7 +2239,7 @@
   {
     "name": "identify",
     "trans": [
-      "v. 辨认；识别；查明"
+      "v. 辨认；鉴定；确定"
     ],
     "usphone": "[aɪˈdentɪfaɪ]",
     "ukphone": "[aɪˈdentɪfaɪ]"
@@ -2286,7 +2287,7 @@
   {
     "name": "suggest",
     "trans": [
-      "v. 提议；建议；暗示"
+      "v. 建议；表明；暗示"
     ],
     "usphone": "[səˈdʒestˌsəɡˈdʒest]",
     "ukphone": "[səˈdʒest]"
@@ -2590,7 +2591,7 @@
   {
     "name": "serve",
     "trans": [
-      "v. 供应；招待；服役"
+      "v. 服务；端上；供应；服役"
     ],
     "usphone": "[sɜːrv]",
     "ukphone": "[sɜːv]"
@@ -2607,8 +2608,8 @@
   {
     "name": "crash",
     "trans": [
-      "v. 碰撞；冲撞",
-      "n. 故障；崩溃"
+      "v. & n. 碰撞；坠毁",
+      "n. 崩溃"
     ],
     "usphone": "[kræʃ]",
     "ukphone": "[kræʃ]"
@@ -2616,7 +2617,7 @@
   {
     "name": "handsome",
     "trans": [
-      "adj. 英俊的；帅气的；可观的；相当多的"
+      "adj. 英俊的；漂亮的；可观的"
     ],
     "usphone": "[ˈhænsəm]",
     "ukphone": "[ˈhænsəm]"
@@ -2680,7 +2681,8 @@
   {
     "name": "beat",
     "trans": [
-      "v. 打败；胜过；敲打；击打"
+      "v. 打败；敲打；跳动",
+      "n. 节拍"
     ],
     "usphone": "[biːt]",
     "ukphone": "[biːt]"
@@ -2697,8 +2699,7 @@
   {
     "name": "service",
     "trans": [
-      "n. 服务；招待；公共设施",
-      "v. 维修"
+      "n. 服务；公共设施；班次"
     ],
     "usphone": "[ˈsɜːrvɪs]",
     "ukphone": "[ˈsɜːvɪs]"
@@ -2706,7 +2707,7 @@
   {
     "name": "message",
     "trans": [
-      "n. 消息；信息"
+      "n. 消息；信息；主题思想"
     ],
     "usphone": "[ˈmesɪdʒ]",
     "ukphone": "[ˈmesɪdʒ]"
@@ -2749,8 +2750,8 @@
   {
     "name": "separate",
     "trans": [
-      "v. 使分开；划分",
-      "adj. 单独的"
+      "adj. 单独的；不同的",
+      "v. 使分开"
     ],
     "usphone": "[ˈseprət]",
     "ukphone": "[ˈseprət]"
@@ -2857,7 +2858,7 @@
     "name": "flood",
     "trans": [
       "n. 洪水；大量",
-      "v. 淹没"
+      "v. 淹没；泛滥"
     ],
     "usphone": "[flʌd]",
     "ukphone": "[flʌd]"
@@ -2882,7 +2883,7 @@
   {
     "name": "suffer",
     "trans": [
-      "v. 受苦；忍受；遭受；患病"
+      "v. 受苦；遭受；患病；变差"
     ],
     "usphone": "[ˈsʌfər]",
     "ukphone": "[ˈsʌfə(r)]"
@@ -3024,7 +3025,7 @@
   {
     "name": "spoon",
     "trans": [
-      "n. 勺子",
+      "n. 勺子；匙",
       "v. 用勺子舀"
     ],
     "usphone": "[spuːn]",
@@ -3117,7 +3118,7 @@
   {
     "name": "pound",
     "trans": [
-      "n. 英镑",
+      "n. 磅；英镑",
       "v. 猛击"
     ],
     "usphone": "[paʊnd]",
@@ -3160,8 +3161,8 @@
   {
     "name": "though",
     "trans": [
-      "conj. 虽然",
-      "adv. 不过；可是"
+      "conj. 虽然；尽管",
+      "adv. 不过"
     ],
     "usphone": "[ðoʊ]",
     "ukphone": "[ðəʊ]"
@@ -3238,7 +3239,7 @@
   {
     "name": "tip",
     "trans": [
-      "n. 尖端；小费；建议"
+      "n. 尖端；小费；指点；窍门"
     ],
     "usphone": "[tɪp]",
     "ukphone": "[tɪp]"
@@ -3365,7 +3366,7 @@
   {
     "name": "gun",
     "trans": [
-      "n. 枪；枪支"
+      "n. 枪；炮"
     ],
     "usphone": "[ɡʌn]",
     "ukphone": "[ɡʌn]"
@@ -3373,7 +3374,7 @@
   {
     "name": "doll",
     "trans": [
-      "n. 洋娃娃"
+      "n. 洋娃娃；玩偶"
     ],
     "usphone": "[dɑːl]",
     "ukphone": "[dɒl]"
@@ -3472,8 +3473,7 @@
   {
     "name": "contact",
     "trans": [
-      "n. 联系；交往",
-      "v. 联系"
+      "n. & v. 联系；接触"
     ],
     "usphone": "[ˈkɑːntækt]",
     "ukphone": "[ˈkɒntækt]"
@@ -3490,7 +3490,7 @@
   {
     "name": "cancel",
     "trans": [
-      "v. 取消"
+      "v. 取消；撤销"
     ],
     "usphone": "[ˈkænsl]",
     "ukphone": "[ˈkæns(ə)l]"
@@ -3498,7 +3498,7 @@
   {
     "name": "figure",
     "trans": [
-      "n. 数字；人物；体形",
+      "n. 数字；人物；身材；图形",
       "v. 认为"
     ],
     "usphone": "[ˈfɪɡjər]",
@@ -3565,8 +3565,8 @@
   {
     "name": "trouble",
     "trans": [
-      "n. & v. 麻烦；打扰",
-      "n. 故障"
+      "n. 困难；麻烦；烦恼",
+      "v. 打扰"
     ],
     "usphone": "[ˈtrʌbl]",
     "ukphone": "[ˈtrʌb(ə)l]"
@@ -3609,8 +3609,8 @@
   {
     "name": "boss",
     "trans": [
-      "n. 老板；领导",
-      "v. 指挥；指使"
+      "n. 老板；上司",
+      "v. 指使"
     ],
     "usphone": "[bɔːs]",
     "ukphone": "[bɒs]"
@@ -3693,7 +3693,7 @@
   {
     "name": "review",
     "trans": [
-      "v. 复习",
+      "v. 复习；回顾",
       "n. 评论"
     ],
     "usphone": "[rɪˈvjuː]",
@@ -3769,7 +3769,7 @@
   {
     "name": "achieve",
     "trans": [
-      "v. 取得；获得；实现；达到"
+      "v. 实现；达到；取得（成功）"
     ],
     "usphone": "[əˈtʃiːv]",
     "ukphone": "[əˈtʃiːv]"

@@ -168,7 +168,7 @@
   {
     "name": "attain",
     "trans": [
-      "v. 达到；实现"
+      "v. 达到；获得；实现"
     ],
     "usphone": "əˈteɪn",
     "ukphone": "əˈteɪn"
@@ -352,7 +352,7 @@
   {
     "name": "leave",
     "trans": [
-      "v. 离开；出发；留下",
+      "v. 离开；留下；落下",
       "n. 假期"
     ],
     "usphone": "liːv",
@@ -417,9 +417,8 @@
   {
     "name": "mean",
     "trans": [
-      "v. 意味着；意思是",
-      "adj. 卑鄙的",
-      "n. 平均数"
+      "v. 意思是；打算",
+      "adj. 吝啬的；刻薄的"
     ],
     "usphone": "miːn",
     "ukphone": "miːn"
@@ -725,7 +724,8 @@
   {
     "name": "slaughter",
     "trans": [
-      "v. 惨败；大败；屠宰；宰杀"
+      "v. 屠宰；屠杀；使惨败",
+      "n. 屠杀"
     ],
     "usphone": "ˈslɔːtər",
     "ukphone": "ˈslɔːtə(r)"
@@ -1348,7 +1348,7 @@
   {
     "name": "account",
     "trans": [
-      "n. 账户；账目；叙述；说明"
+      "n. 账户；叙述；解释"
     ],
     "usphone": "əˈkaʊnt",
     "ukphone": "əˈkaʊnt"
@@ -1462,7 +1462,7 @@
   {
     "name": "boring",
     "trans": [
-      "adj. 无聊的；令人厌烦的"
+      "adj. 无聊的；乏味的"
     ],
     "usphone": "ˈbɔːrɪŋ",
     "ukphone": "ˈbɔːrɪŋ"
@@ -1730,7 +1730,7 @@
   {
     "name": "positive",
     "trans": [
-      "adj. 积极的；有信心的；肯定的；确定的"
+      "adj. 积极的；正面的；肯定的"
     ],
     "usphone": "ˈpɑːzətɪv",
     "ukphone": "ˈpɒzətɪv"
@@ -2683,8 +2683,8 @@
   {
     "name": "Indian",
     "trans": [
-      "adj. 印度的",
-      "n. 印度人"
+      "adj. 印度的；印第安人的",
+      "n. 印度人；印第安人"
     ],
     "usphone": "ˈɪndiən",
     "ukphone": "ˈɪndiən"
@@ -2965,7 +2965,7 @@
     "name": "like",
     "trans": [
       "v. 喜欢",
-      "prep. 像"
+      "prep. 像；例如"
     ],
     "usphone": "laɪk",
     "ukphone": "laɪk"
@@ -2982,7 +2982,7 @@
     "name": "utter",
     "trans": [
       "v. 说出；发出",
-      "adj. 彻底的"
+      "adj. 完全的"
     ],
     "usphone": "ˈʌtər",
     "ukphone": "ˈʌtə(r)"
@@ -3790,8 +3790,8 @@
   {
     "name": "ring",
     "trans": [
-      "n. 戒指",
-      "v. 响"
+      "n. 戒指；铃声",
+      "v. 响；打电话"
     ],
     "usphone": "rɪŋ",
     "ukphone": "rɪŋ"
@@ -4773,7 +4773,7 @@
   {
     "name": "virtual",
     "trans": [
-      "adj. 实际上的；事实上的；虚拟的"
+      "adj. 虚拟的；实际上的"
     ],
     "usphone": "ˈvɜːrtʃuəl",
     "ukphone": "ˈvɜːtʃuəl"
@@ -5239,7 +5239,7 @@
   {
     "name": "tough",
     "trans": [
-      "adj. 坚韧的；老硬的；困难的；艰难的"
+      "adj. 困难的；坚强的；结实的；严厉的"
     ],
     "usphone": "tʌf",
     "ukphone": "tʌf"
@@ -5296,7 +5296,7 @@
   {
     "name": "keep",
     "trans": [
-      "v. 保持；遵守"
+      "v. 保持；继续；保留；遵守"
     ],
     "usphone": "kiːp",
     "ukphone": "kiːp"
@@ -5471,7 +5471,7 @@
   {
     "name": "delicate",
     "trans": [
-      "adj. 易碎的；娇弱的；微妙的"
+      "adj. 精致的；易碎的；娇弱的；微妙的"
     ],
     "usphone": "ˈdelɪkət",
     "ukphone": "ˈdelɪkət"

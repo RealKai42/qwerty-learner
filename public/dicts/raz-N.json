@@ -76,7 +76,7 @@
   {
     "name": "shock",
     "trans": [
-      "n. 震惊；休克",
+      "n. 震惊；电击",
       "v. 使震惊"
     ],
     "usphone": "ʃɒk",
@@ -298,7 +298,7 @@
   {
     "name": "point",
     "trans": [
-      "n. 要点；论点；得分",
+      "n. 点；要点；得分；时刻",
       "v. 指"
     ],
     "usphone": "pɔɪnt",
@@ -612,8 +612,8 @@
   {
     "name": "crash",
     "trans": [
-      "v. 碰撞；冲撞",
-      "n. 故障；崩溃"
+      "v. & n. 碰撞；坠毁",
+      "n. 崩溃"
     ],
     "usphone": "kræʃ",
     "ukphone": "kræʃ"
@@ -743,7 +743,7 @@
   {
     "name": "vehicle",
     "trans": [
-      "n. 车辆；媒介；手段"
+      "n. 车辆；交通工具；媒介"
     ],
     "usphone": "ˈviːəkl",
     "ukphone": "ˈviːəkl"
@@ -909,7 +909,7 @@
   {
     "name": "spirit",
     "trans": [
-      "n. 情绪；心情；精神；斗志"
+      "n. 精神；情绪；勇气；风气"
     ],
     "usphone": "ˈspɪrɪt",
     "ukphone": "ˈspɪrɪt"
@@ -1007,7 +1007,7 @@
   {
     "name": "boil",
     "trans": [
-      "v. 沸腾；煮沸"
+      "v. 沸腾；烧开；煮"
     ],
     "usphone": "bɔɪl",
     "ukphone": "bɔɪl"
@@ -1320,8 +1320,8 @@
   {
     "name": "conflict",
     "trans": [
-      "n. 冲突；矛盾",
-      "v. 相抵触；冲突"
+      "n. 冲突；矛盾；争论",
+      "v. 抵触"
     ],
     "usphone": "ˈkɒnflɪkt",
     "ukphone": "ˈkɒnflɪkt"
@@ -1419,7 +1419,7 @@
   {
     "name": "festival",
     "trans": [
-      "n. 节日；音乐节；艺术节"
+      "n. 节日；艺术节；会演"
     ],
     "usphone": "ˈfestɪvl",
     "ukphone": "ˈfestɪvl"
@@ -1525,8 +1525,8 @@
   {
     "name": "native",
     "trans": [
-      "n. 本地人",
-      "adj. 与生俱来的；天赋的"
+      "adj. 本地的；母语的",
+      "n. 本地人"
     ],
     "usphone": "ˈneɪtɪv",
     "ukphone": "ˈneɪtɪv"
@@ -1624,8 +1624,8 @@
   {
     "name": "blank",
     "trans": [
-      "adj. 空白的；空的",
-      "n. 空格；空白"
+      "adj. 空白的；茫然的",
+      "n. 空格"
     ],
     "usphone": "blæŋk",
     "ukphone": "blæŋk"
@@ -1714,7 +1714,7 @@
   {
     "name": "condition",
     "trans": [
-      "n. 状况；状态；条件"
+      "n. 状况；条件；环境"
     ],
     "usphone": "kənˈdɪʃn",
     "ukphone": "kənˈdɪʃn"
@@ -1877,7 +1877,7 @@
   {
     "name": "delicate",
     "trans": [
-      "adj. 易碎的；娇弱的；微妙的"
+      "adj. 精致的；易碎的；娇弱的；微妙的"
     ],
     "usphone": "ˈdelɪkət",
     "ukphone": "ˈdelɪkət"
@@ -1975,7 +1975,7 @@
     "name": "flood",
     "trans": [
       "n. 洪水；大量",
-      "v. 淹没"
+      "v. 淹没；泛滥"
     ],
     "usphone": "flʌd",
     "ukphone": "flʌd"
@@ -2026,7 +2026,7 @@
   {
     "name": "preserve",
     "trans": [
-      "v. 保存；保护",
+      "v. 保存；保护；维持",
       "n. 保护区"
     ],
     "usphone": "prɪˈzɜːv",
@@ -2520,7 +2520,7 @@
   {
     "name": "embarrassed",
     "trans": [
-      "adj. 尴尬的；窘迫的"
+      "adj. 尴尬的；难为情的"
     ],
     "usphone": "ɪmˈbærəst",
     "ukphone": "ɪmˈbærəst"
@@ -2642,7 +2642,7 @@
   {
     "name": "interest",
     "trans": [
-      "n. 兴趣；利息",
+      "n. 兴趣；爱好；利息",
       "v. 使感兴趣"
     ],
     "usphone": "ˈɪntrəst; ˈɪntrest",

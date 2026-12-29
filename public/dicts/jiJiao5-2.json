@@ -11,7 +11,7 @@
     {
         "name": "sorry",
         "trans": [
-            "adj. 抱歉的；遗憾的",
+            "adj. 抱歉的；难过的；遗憾的",
             "int. 对不起"
         ],
         "usphone": "[ˈsɑːri]",
@@ -73,7 +73,7 @@
     {
         "name": "up",
         "trans": [
-            "adv. 向上；上涨",
+            "adv. 向上；起床",
             "prep. 沿着…往上"
         ],
         "usphone": "[ʌp]",
@@ -82,7 +82,7 @@
     {
         "name": "see",
         "trans": [
-            "v. 看见；看；明白；领会"
+            "v. 看见；明白；理解；拜访"
         ],
         "usphone": "[siː]",
         "ukphone": "[siː]"
@@ -99,8 +99,8 @@
     {
         "name": "look",
         "trans": [
-            "v. 看；注视；看起来",
-            "n. 样子"
+            "v. 看；看起来",
+            "n. 样子；外表"
         ],
         "usphone": "[lʊk]",
         "ukphone": "[lʊk]"
@@ -138,7 +138,7 @@
     {
         "name": "now",
         "trans": [
-            "adv. 现在；立刻",
+            "adv. 现在；目前；立刻",
             "conj. 既然"
         ],
         "usphone": "[naʊ]",
@@ -147,7 +147,7 @@
     {
         "name": "draw",
         "trans": [
-            "v. 画画；描绘；吸引",
+            "v. 画；拉；吸引；抽（签）",
             "n. 平局"
         ],
         "usphone": "[drɔː]",
@@ -173,7 +173,7 @@
     {
         "name": "baby",
         "trans": [
-            "n. 婴儿"
+            "n. 婴儿；动物幼崽"
         ],
         "usphone": "[ˈbeɪbi]",
         "ukphone": "[ˈbeɪbi]"
@@ -322,7 +322,7 @@
     {
         "name": "say",
         "trans": [
-            "v. 说；表示；假设"
+            "v. 说；讲；表示"
         ],
         "usphone": "[seɪ]",
         "ukphone": "[seɪ]"
@@ -330,8 +330,8 @@
     {
         "name": "help",
         "trans": [
-            "n. 帮助",
-            "v. 帮助；有用"
+            "n. & v. 帮助",
+            "int. 救命"
         ],
         "usphone": "[help]",
         "ukphone": "[help]"
@@ -339,8 +339,7 @@
     {
         "name": "worry",
         "trans": [
-            "v. 担心；发愁",
-            "n. 担心"
+            "v. & n. 担心；焦虑"
         ],
         "usphone": "[ˈwɜːri]",
         "ukphone": "[ˈwʌri]"
@@ -356,7 +355,7 @@
     {
         "name": "take",
         "trans": [
-            "v. 花费；耗费；拿；采取（行动）"
+            "v. 拿；带走；乘坐；花费（时间）"
         ],
         "usphone": "[teɪk]",
         "ukphone": "[teɪk]"
@@ -370,7 +369,7 @@
     {
         "name": "be",
         "trans": [
-            "v. 成为；当；是；有"
+            "v. 是；成为；有；在"
         ],
         "usphone": "[bi; biː]",
         "ukphone": "[bi]"
@@ -447,7 +446,7 @@
     {
         "name": "for",
         "trans": [
-            "prep. 为了；为；对于",
+            "prep. 为了；给；对于",
             "conj. 因为"
         ],
         "usphone": "[fər; fɔːr]",
@@ -507,8 +506,7 @@
     {
         "name": "dear",
         "trans": [
-            "adj. 亲爱的",
-            "n. 亲爱的人",
+            "adj. 亲爱的；昂贵的",
             "int. 哎呀"
         ],
         "usphone": "[dɪr]",
@@ -517,8 +515,7 @@
     {
         "name": "fine",
         "trans": [
-            "adj. 好的；健康的",
-            "adv. 很好地",
+            "adj. 好的；晴朗的；健康的",
             "n. 罚款"
         ],
         "usphone": "[faɪn]",
@@ -548,8 +545,8 @@
     {
         "name": "turn",
         "trans": [
-            "v. 转弯；转向；转动",
-            "n. 轮流"
+            "v. 转动；转弯；变成",
+            "n. 轮流；机会"
         ],
         "usphone": "[tɜːrn]",
         "ukphone": "[tɜːn]"
@@ -557,9 +554,9 @@
     {
         "name": "wrong",
         "trans": [
-            "adj. 错误的；不对的",
+            "adj. 错误的；有问题的",
             "adv. 错误地",
-            "n. 坏事；错事"
+            "n. 坏事"
         ],
         "usphone": "[rɔːŋ]",
         "ukphone": "[rɒŋ]"
@@ -626,7 +623,7 @@
     {
         "name": "story",
         "trans": [
-            "n. 故事；新闻报道"
+            "n. 故事；小说；新闻报道"
         ],
         "usphone": "[ˈstɔːri]",
         "ukphone": "[ˈstɔːri]"
@@ -678,7 +675,7 @@
     {
         "name": "have",
         "trans": [
-            "v. 有；吃；让",
+            "v. 有；吃；喝；让",
             "aux. 已经"
         ],
         "usphone": "[həv; əv; hæv]",
@@ -695,8 +692,7 @@
     {
         "name": "go",
         "trans": [
-            "v. 去；走；进行",
-            "n. 尝试"
+            "v. 去；走；开始；进行"
         ],
         "usphone": "[ɡoʊ]",
         "ukphone": "[ɡəʊ]"
@@ -713,7 +709,7 @@
     {
         "name": "see",
         "trans": [
-            "v. 看见；看；明白；领会"
+            "v. 看见；明白；理解；拜访"
         ],
         "usphone": "[siː]",
         "ukphone": "[siː]"
@@ -813,9 +809,10 @@
     {
         "name": "back",
         "trans": [
-            "n. 背部；后背",
+            "n. 背部；后面",
             "adv. 回来",
-            "adj. 后面的"
+            "adj. 后面的",
+            "v. 支持"
         ],
         "usphone": "[bæk]",
         "ukphone": "[bæk]"

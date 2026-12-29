@@ -43,8 +43,7 @@
   {
     "name": "bridge",
     "trans": [
-      "n. 桥",
-      "v. 架桥"
+      "n. 桥；纽带"
     ],
     "usphone": "brɪdʒ",
     "ukphone": "brɪdʒ"
@@ -60,7 +59,7 @@
   {
     "name": "really",
     "trans": [
-      "adv. 真的；确实；真正地"
+      "adv. 真的；确实；非常"
     ],
     "usphone": "ˈriːəli",
     "ukphone": "ˈriːəli"
@@ -68,7 +67,7 @@
   {
     "name": "pass",
     "trans": [
-      "v. 及格；通过；传递"
+      "v. 通过；及格；传递；经过；（时间）流逝"
     ],
     "usphone": "pæs",
     "ukphone": "pɑːs"
@@ -285,7 +284,7 @@
   {
     "name": "take",
     "trans": [
-      "v. 花费；耗费；拿；采取（行动）"
+      "v. 拿；带走；乘坐；花费（时间）"
     ],
     "usphone": "teɪk",
     "ukphone": "teɪk"
@@ -317,8 +316,8 @@
   {
     "name": "drive",
     "trans": [
-      "v. 开车",
-      "n. 驾车；兜风"
+      "v. 开车；驾驶；驱使",
+      "n. 驾车；干劲"
     ],
     "usphone": "draɪv",
     "ukphone": "draɪv"
@@ -326,8 +325,8 @@
   {
     "name": "ride",
     "trans": [
-      "v. 骑",
-      "n. 搭乘；一程"
+      "v. 骑；乘坐",
+      "n. 短途旅行；游乐设施"
     ],
     "usphone": "raɪd",
     "ukphone": "raɪd"
@@ -351,8 +350,8 @@
   {
     "name": "cook",
     "trans": [
-      "n. 厨师",
-      "v. 做饭；烹调"
+      "v. 做饭；烹调；煮",
+      "n. 厨师"
     ],
     "usphone": "kʊk",
     "ukphone": "kʊk"
@@ -368,8 +367,8 @@
   {
     "name": "help",
     "trans": [
-      "n. 帮助",
-      "v. 帮助；有用"
+      "n. & v. 帮助",
+      "int. 救命"
     ],
     "usphone": "help",
     "ukphone": "help"
@@ -420,7 +419,7 @@
   {
     "name": "spoon",
     "trans": [
-      "n. 勺子",
+      "n. 勺子；匙",
       "v. 用勺子舀"
     ],
     "usphone": "spuːn",
@@ -429,7 +428,7 @@
   {
     "name": "get",
     "trans": [
-      "v. 获得；收到；变得；到达"
+      "v. 得到；收到；去取；变得；到达"
     ],
     "usphone": "ɡet",
     "ukphone": "ɡet"
@@ -454,8 +453,8 @@
   {
     "name": "hand",
     "trans": [
-      "n. 手",
-      "v. 传递"
+      "n. 手；指针",
+      "v. 传递；交给"
     ],
     "usphone": "hænd",
     "ukphone": "hænd"
@@ -505,7 +504,7 @@
   {
     "name": "must",
     "trans": [
-      "aux. 必须；应当"
+      "aux. 必须；一定"
     ],
     "usphone": "mʌst",
     "ukphone": "mʌst"
@@ -933,7 +932,7 @@
   {
     "name": "then",
     "trans": [
-      "adv. 然后；接着；那么；于是"
+      "adv. 然后；那时；当时；那么"
     ],
     "usphone": "ðen",
     "ukphone": "ðen"
@@ -982,8 +981,7 @@
   {
     "name": "stomach",
     "trans": [
-      "n. 胃；肚子",
-      "v. 忍受；忍耐"
+      "n. 胃；肚子；腹部"
     ],
     "usphone": "ˈstʌmək",
     "ukphone": "ˈstʌmək"
@@ -1007,7 +1005,7 @@
   {
     "name": "pot",
     "trans": [
-      "n. 花盆；盆；壶"
+      "n. 锅；壶；罐；花盆"
     ],
     "usphone": "pɑːt",
     "ukphone": "pɒt"
@@ -1095,7 +1093,7 @@
   {
     "name": "paper",
     "trans": [
-      "n. 纸；纸张；论文；报纸"
+      "n. 纸；报纸；试卷；论文"
     ],
     "usphone": "ˈpeɪpər",
     "ukphone": "ˈpeɪpə(r)"
@@ -1119,8 +1117,8 @@
   {
     "name": "spare",
     "trans": [
-      "adj. 空闲的；多余的",
-      "n. 备用品；备胎"
+      "adj. 空闲的；多余的；备用的",
+      "v. 抽出（时间）；饶恕"
     ],
     "usphone": "sper",
     "ukphone": "speə(r)"
@@ -1144,7 +1142,7 @@
   {
     "name": "shy",
     "trans": [
-      "adj. 害羞的；胆怯的"
+      "adj. 害羞的；腼腆的"
     ],
     "usphone": "ʃaɪ",
     "ukphone": "ʃaɪ"
@@ -1169,7 +1167,7 @@
   {
     "name": "to",
     "trans": [
-      "prep. 到；向；给；对"
+      "prep. 到；向；朝；给；对"
     ],
     "usphone": "tuː",
     "ukphone": "tuː"
@@ -1186,7 +1184,7 @@
   {
     "name": "true",
     "trans": [
-      "adj. 真的；正确的",
+      "adj. 真的；正确的；忠诚的",
       "adv. 真实地"
     ],
     "usphone": "truː",
@@ -1219,7 +1217,7 @@
   {
     "name": "jacket",
     "trans": [
-      "n. 夹克；外套"
+      "n. 夹克；短上衣；外套"
     ],
     "usphone": "ˈdʒækɪt",
     "ukphone": "ˈdʒækɪt"
@@ -1305,7 +1303,7 @@
   {
     "name": "remember",
     "trans": [
-      "v. 记得；记起；代……问好"
+      "v. 记得；记起；纪念"
     ],
     "usphone": "rɪˈmembər",
     "ukphone": "rɪˈmembə(r)"
@@ -1339,7 +1337,7 @@
     "name": "like",
     "trans": [
       "v. 喜欢",
-      "prep. 像"
+      "prep. 像；例如"
     ],
     "usphone": "laɪk",
     "ukphone": "laɪk"
@@ -1458,8 +1456,7 @@
   {
     "name": "love",
     "trans": [
-      "n. & v. 爱；热爱",
-      "n. 亲爱的"
+      "n. & v. 爱；热爱；喜欢"
     ],
     "usphone": "lʌv",
     "ukphone": "lʌv"
@@ -1475,7 +1472,7 @@
   {
     "name": "piece",
     "trans": [
-      "n. 块；片；一首；一篇"
+      "n. 块；片；张；段；件"
     ],
     "usphone": "piːs",
     "ukphone": "piːs"
@@ -1516,7 +1513,7 @@
   {
     "name": "fantastic",
     "trans": [
-      "adj. 极好的；奇异的"
+      "adj. 极好的；了不起的；奇异的"
     ],
     "usphone": "fænˈtæstɪk",
     "ukphone": "fænˈtæstɪk"
@@ -1524,7 +1521,7 @@
   {
     "name": "pick",
     "trans": [
-      "v. 采摘；摘；挑选"
+      "v. 采摘；挑选；拿起"
     ],
     "usphone": "pɪk",
     "ukphone": "pɪk"
@@ -1565,8 +1562,7 @@
   {
     "name": "worry",
     "trans": [
-      "v. 担心；发愁",
-      "n. 担心"
+      "v. & n. 担心；焦虑"
     ],
     "usphone": "ˈwɜːri",
     "ukphone": "ˈwʌri"
@@ -1591,8 +1587,8 @@
   {
     "name": "hate",
     "trans": [
-      "n. 憎恨；反感",
-      "v. 讨厌；憎恨"
+      "v. 讨厌；憎恨；不喜欢",
+      "n. 憎恨"
     ],
     "usphone": "heɪt",
     "ukphone": "heɪt"
@@ -1600,7 +1596,7 @@
   {
     "name": "sweet",
     "trans": [
-      "adj. 甜的；甜美的；亲切的",
+      "adj. 甜的；可爱的；芳香的；贴心的",
       "n. 糖果"
     ],
     "usphone": "swiːt",
@@ -1693,7 +1689,7 @@
   {
     "name": "boring",
     "trans": [
-      "adj. 无聊的；令人厌烦的"
+      "adj. 无聊的；乏味的"
     ],
     "usphone": "ˈbɔːrɪŋ",
     "ukphone": "ˈbɔːrɪŋ"
@@ -1734,7 +1730,7 @@
   {
     "name": "bar",
     "trans": [
-      "n. 酒吧；吧台；条；块"
+      "n. 酒吧；条；块；栅栏"
     ],
     "usphone": "bɑːr",
     "ukphone": "bɑː(r)"
@@ -1890,8 +1886,8 @@
   {
     "name": "look",
     "trans": [
-      "v. 看；注视；看起来",
-      "n. 样子"
+      "v. 看；看起来",
+      "n. 样子；外表"
     ],
     "usphone": "lʊk",
     "ukphone": "lʊk"
@@ -1933,8 +1929,8 @@
   {
     "name": "emergency",
     "trans": [
-      "n. 紧急情况",
-      "adj. 紧急的；备用的"
+      "n. 突发事件；紧急情况",
+      "adj. 紧急的"
     ],
     "usphone": "ɪˈmɜːrdʒənsi",
     "ukphone": "ɪˈmɜːdʒənsi"
@@ -2113,9 +2109,8 @@
   {
     "name": "mean",
     "trans": [
-      "v. 意味着；意思是",
-      "adj. 卑鄙的",
-      "n. 平均数"
+      "v. 意思是；打算",
+      "adj. 吝啬的；刻薄的"
     ],
     "usphone": "miːn",
     "ukphone": "miːn"
@@ -2232,7 +2227,7 @@
   {
     "name": "cool",
     "trans": [
-      "adj. 凉爽的；凉快的；冷静的；沉着的"
+      "adj. 凉爽的；酷的；冷静的"
     ],
     "usphone": "kuːl",
     "ukphone": "kuːl"
@@ -2248,7 +2243,7 @@
   {
     "name": "change",
     "trans": [
-      "v. 改变",
+      "v. 改变；更换",
       "n. 变化；零钱"
     ],
     "usphone": "tʃeɪndʒ",
@@ -2282,7 +2277,7 @@
   {
     "name": "spring",
     "trans": [
-      "n. 春天；弹簧",
+      "n. 春天；泉水；弹簧",
       "v. 跳起"
     ],
     "usphone": "sprɪŋ",
@@ -2426,7 +2421,7 @@
   {
     "name": "year",
     "trans": [
-      "n. 年；年度；年级；学年"
+      "n. 年；年级；岁"
     ],
     "usphone": "jɪr",
     "ukphone": "jɪə(r)"
@@ -2434,8 +2429,9 @@
   {
     "name": "present",
     "trans": [
-      "n. 礼物",
-      "v. 展示；提出"
+      "n. 礼物；现在",
+      "adj. 出席的；现在的",
+      "v. 展示；赠送；颁发"
     ],
     "usphone": "ˈpreznt",
     "ukphone": "ˈprez(ə)nt"
@@ -2460,7 +2456,7 @@
   {
     "name": "traffic",
     "trans": [
-      "n. 交通；运输"
+      "n. 交通；来往车辆"
     ],
     "usphone": "ˈtræfɪk",
     "ukphone": "ˈtræfɪk"
@@ -2478,7 +2474,7 @@
     "name": "about",
     "trans": [
       "prep. 关于",
-      "adv. 大约"
+      "adv. 大约；到处"
     ],
     "usphone": "əˈbaʊt",
     "ukphone": "əˈbaʊt"
@@ -2513,7 +2509,7 @@
   {
     "name": "ask",
     "trans": [
-      "v. 问；询问；要求"
+      "v. 问；询问；请求；邀请"
     ],
     "usphone": "æsk",
     "ukphone": "ɑːsk"
@@ -2553,10 +2549,9 @@
   {
     "name": "last",
     "trans": [
-      "adj. 上一次的；最后的",
+      "adj. 最后的；上一个的",
       "adv. 最后",
-      "v. 持续",
-      "n. 最后"
+      "v. 持续"
     ],
     "usphone": "læst",
     "ukphone": "lɑːst"
@@ -2731,8 +2726,8 @@
   {
     "name": "rank",
     "trans": [
-      "n. 等级；职位",
-      "v. 排名；列为"
+      "n. 等级；军衔",
+      "v. 排名"
     ],
     "usphone": "ræŋk",
     "ukphone": "ræŋk"
@@ -2749,7 +2744,7 @@
   {
     "name": "practice",
     "trans": [
-      "n. 实践；实行",
+      "n. 练习；实践",
       "v. 练习"
     ],
     "usphone": "ˈpræktɪs",

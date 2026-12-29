@@ -185,7 +185,7 @@
   {
     "name": "really",
     "trans": [
-      "adv. 真的；确实；真正地"
+      "adv. 真的；确实；非常"
     ],
     "usphone": "[ˈriːəli]",
     "ukphone": "[ˈriːəli]"
@@ -252,7 +252,7 @@
   {
     "name": "too",
     "trans": [
-      "adv. 太；过于；也；同样"
+      "adv. 太；过于；也；还"
     ],
     "usphone": "[tuː]",
     "ukphone": "[tuː]"
@@ -326,7 +326,7 @@
   {
     "name": "have",
     "trans": [
-      "v. 有；吃；让",
+      "v. 有；吃；喝；让",
       "aux. 已经"
     ],
     "usphone": "[həv; əv; hæv]",
@@ -396,7 +396,7 @@
     "name": "on",
     "trans": [
       "prep. 在…上；关于",
-      "adv. 开着"
+      "adv. 开着；继续"
     ],
     "usphone": "[ɑːn]",
     "ukphone": "[ɒn]"
@@ -421,7 +421,7 @@
   {
     "name": "great",
     "trans": [
-      "adj. 伟大的；极好的"
+      "adj. 伟大的；很棒的；巨大的"
     ],
     "usphone": "[ɡreɪt]",
     "ukphone": "[ɡreɪt]"
@@ -482,7 +482,7 @@
   {
     "name": "how",
     "trans": [
-      "adv. 如何；多么"
+      "adv. 怎样；如何；多么"
     ],
     "usphone": "[haʊ]",
     "ukphone": "[haʊ]"
@@ -526,8 +526,7 @@
   {
     "name": "by",
     "trans": [
-      "prep. 通过；凭借；在…之前；在…旁边",
-      "adv. 经过"
+      "prep. 被；由；通过；乘坐；在…旁边；在…之前"
     ],
     "usphone": "[baɪ]",
     "ukphone": "[baɪ]"
@@ -535,8 +534,8 @@
   {
     "name": "walk",
     "trans": [
-      "n. 散步",
-      "v. 走；步行"
+      "v. 走；步行；遛",
+      "n. 散步"
     ],
     "usphone": "[wɔːk]",
     "ukphone": "[wɔːk]"
@@ -559,6 +558,7 @@
     "name": "work",
     "trans": [
       "n. & v. 工作；上班",
+      "n. 作品",
       "v. 起作用；运转"
     ],
     "usphone": "[wɜːrk]",
@@ -616,7 +616,7 @@
   {
     "name": "then",
     "trans": [
-      "adv. 然后；接着；那么；于是"
+      "adv. 然后；那时；当时；那么"
     ],
     "usphone": "[ðen]",
     "ukphone": "[ðen]"
@@ -641,8 +641,7 @@
   {
     "name": "love",
     "trans": [
-      "n. & v. 爱；热爱",
-      "n. 亲爱的"
+      "n. & v. 爱；热爱；喜欢"
     ],
     "usphone": "[lʌv]",
     "ukphone": "[lʌv]"
@@ -684,7 +683,7 @@
   {
     "name": "play",
     "trans": [
-      "v. 玩；玩耍；演奏",
+      "v. 玩；打（球）；演奏；播放",
       "n. 戏剧"
     ],
     "usphone": "[pleɪ]",
@@ -749,7 +748,7 @@
   {
     "name": "fly",
     "trans": [
-      "v. 飞；飞行；飘扬",
+      "v. 飞；放（风筝）；飘扬",
       "n. 苍蝇"
     ],
     "usphone": "[flaɪ]",
@@ -758,8 +757,8 @@
   {
     "name": "in",
     "trans": [
-      "prep. 在…里",
-      "adv. 在家"
+      "prep. 在…里；用；穿着",
+      "adv. 在家；进入"
     ],
     "usphone": "[ɪn]",
     "ukphone": "[ɪn]"
@@ -767,7 +766,7 @@
   {
     "name": "spring",
     "trans": [
-      "n. 春天；弹簧",
+      "n. 春天；泉水；弹簧",
       "v. 跳起"
     ],
     "usphone": "[sprɪŋ]",
@@ -829,7 +828,7 @@
   {
     "name": "jacket",
     "trans": [
-      "n. 夹克；外套"
+      "n. 夹克；短上衣；外套"
     ],
     "usphone": "[ˈdʒækɪt]",
     "ukphone": "[ˈdʒækɪt]"
@@ -845,7 +844,7 @@
   {
     "name": "cool",
     "trans": [
-      "adj. 凉爽的；凉快的；冷静的；沉着的"
+      "adj. 凉爽的；酷的；冷静的"
     ],
     "usphone": "[kuːl]",
     "ukphone": "[kuːl]"
@@ -888,7 +887,7 @@
   {
     "name": "year",
     "trans": [
-      "n. 年；年度；年级；学年"
+      "n. 年；年级；岁"
     ],
     "usphone": "[jɪr]",
     "ukphone": "[jɪə(r)]"
@@ -910,8 +909,9 @@
   {
     "name": "present",
     "trans": [
-      "n. 礼物",
-      "v. 展示；提出"
+      "n. 礼物；现在",
+      "adj. 出席的；现在的",
+      "v. 展示；赠送；颁发"
     ],
     "usphone": "[ˈpreznt]",
     "ukphone": "[ˈprez(ə)nt]"
@@ -960,7 +960,7 @@
   {
     "name": "have",
     "trans": [
-      "v. 有；吃；让",
+      "v. 有；吃；喝；让",
       "aux. 已经"
     ],
     "usphone": "[həv; əv; hæv]",

@@ -10,7 +10,7 @@
   {
     "name": "spring",
     "trans": [
-      "n. 春天；弹簧",
+      "n. 春天；泉水；弹簧",
       "v. 跳起"
     ],
     "usphone": "sprɪŋ",
@@ -291,7 +291,7 @@
   {
     "name": "positive",
     "trans": [
-      "adj. 积极的；有信心的；肯定的；确定的"
+      "adj. 积极的；正面的；肯定的"
     ],
     "usphone": "ˈpɑːzətɪv",
     "ukphone": "ˈpɒzətɪv"
@@ -299,7 +299,7 @@
   {
     "name": "negative",
     "trans": [
-      "adj. 消极的；否定的"
+      "adj. 消极的；负面的；否定的"
     ],
     "usphone": "ˈneɡətɪv",
     "ukphone": "ˈneɡətɪv"
@@ -431,8 +431,7 @@
   {
     "name": "wire",
     "trans": [
-      "n. 电线",
-      "v. 接线；装线路"
+      "n. 电线；金属丝"
     ],
     "usphone": "ˈwaɪər",
     "ukphone": "ˈwaɪə(r)"
@@ -661,7 +660,8 @@
     "name": "mine",
     "trans": [
       "pron. 我的",
-      "n. 矿；矿山"
+      "n. 矿；矿山",
+      "v. 开采"
     ],
     "usphone": "maɪn",
     "ukphone": "maɪn"
@@ -843,7 +843,7 @@
   {
     "name": "course",
     "trans": [
-      "n. 课程；过程；进程"
+      "n. 课程；过程；一道菜"
     ],
     "usphone": "kɔːrs",
     "ukphone": "kɔːs"
@@ -1123,7 +1123,7 @@
   {
     "name": "claim",
     "trans": [
-      "v. 声称；主张",
+      "v. 声称；认领",
       "n. 索赔；要求"
     ],
     "usphone": "kleɪm",
@@ -1233,8 +1233,8 @@
   {
     "name": "press",
     "trans": [
-      "v. 按；压",
-      "n. 新闻媒体"
+      "v. 按；压；敦促",
+      "n. 新闻界；报刊"
     ],
     "usphone": "pres",
     "ukphone": "pres"
@@ -1260,7 +1260,7 @@
   {
     "name": "develop",
     "trans": [
-      "v. 开发；研发；发展；冲洗"
+      "v. 发展；开发；培养；冲洗（胶卷）"
     ],
     "usphone": "dɪˈveləp",
     "ukphone": "dɪˈveləp"
@@ -1528,8 +1528,8 @@
   {
     "name": "control",
     "trans": [
-      "v. 控制；抑制",
-      "n. 操纵装置"
+      "v. 控制；掌管",
+      "n. 控制"
     ],
     "usphone": "kənˈtroʊl",
     "ukphone": "kənˈtrəʊl"
@@ -1563,7 +1563,7 @@
     "name": "flood",
     "trans": [
       "n. 洪水；大量",
-      "v. 淹没"
+      "v. 淹没；泛滥"
     ],
     "usphone": "flʌd",
     "ukphone": "flʌd"
@@ -1713,7 +1713,7 @@
     "name": "circle",
     "trans": [
       "n. 圆；圆圈；圈子",
-      "v. 盘旋"
+      "v. 绕…转；圈出"
     ],
     "usphone": "ˈsɜːrkl",
     "ukphone": "ˈsɜːk(ə)l"
@@ -1738,7 +1738,7 @@
   {
     "name": "close",
     "trans": [
-      "v. 关；关闭",
+      "v. 关；合上",
       "adj. 亲密的；近的",
       "adv. 靠近"
     ],
@@ -2092,8 +2092,8 @@
   {
     "name": "crash",
     "trans": [
-      "v. 碰撞；冲撞",
-      "n. 故障；崩溃"
+      "v. & n. 碰撞；坠毁",
+      "n. 崩溃"
     ],
     "usphone": "kræʃ",
     "ukphone": "kræʃ"
@@ -2185,7 +2185,7 @@
   {
     "name": "preserve",
     "trans": [
-      "v. 保存；保护",
+      "v. 保存；保护；维持",
       "n. 保护区"
     ],
     "usphone": "prɪˈzɜːrv",
@@ -2430,8 +2430,8 @@
   {
     "name": "fancy",
     "trans": [
-      "adj. 高档的；昂贵的",
-      "v. 喜欢"
+      "v. 想要；喜欢",
+      "adj. 昂贵的；花哨的"
     ],
     "usphone": "ˈfænsi",
     "ukphone": "ˈfænsi"
@@ -2447,7 +2447,7 @@
   {
     "name": "figure",
     "trans": [
-      "n. 数字；人物；体形",
+      "n. 数字；人物；身材；图形",
       "v. 认为"
     ],
     "usphone": "ˈfɪɡjər",
@@ -2656,8 +2656,8 @@
   {
     "name": "ring",
     "trans": [
-      "n. 戒指",
-      "v. 响"
+      "n. 戒指；铃声",
+      "v. 响；打电话"
     ],
     "usphone": "rɪŋ",
     "ukphone": "rɪŋ"
@@ -2731,8 +2731,8 @@
   {
     "name": "charge",
     "trans": [
-      "v. 收费；充电",
-      "n. 费用；价钱"
+      "v. 收费；充电；指控",
+      "n. 费用；负责"
     ],
     "usphone": "tʃɑːrdʒ",
     "ukphone": "tʃɑːdʒ"
@@ -2756,8 +2756,8 @@
   {
     "name": "bow",
     "trans": [
-      "v. 鞠躬；弯腰",
-      "n. 弓"
+      "v. 鞠躬；点头",
+      "n. 弓；蝴蝶结"
     ],
     "usphone": "baʊ",
     "ukphone": "bəʊ"
@@ -2980,7 +2980,7 @@
   {
     "name": "inferior",
     "trans": [
-      "adj. 自卑的；较差的；低劣的"
+      "adj. 较差的；低等的；自卑的"
     ],
     "usphone": "ɪnˈfɪriər",
     "ukphone": "ɪnˈfɪəriə(r)"
@@ -3168,7 +3168,7 @@
   {
     "name": "general",
     "trans": [
-      "adj. 一般的；普通的；普遍的",
+      "adj. 总的；一般的；普遍的",
       "n. 将军"
     ],
     "usphone": "ˈdʒen(ə)rəl",

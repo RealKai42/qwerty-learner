@@ -77,7 +77,7 @@
   {
     "name": "subject",
     "trans": [
-      "n. 科目；学科；主题；话题"
+      "n. 科目；主题；主语"
     ],
     "usphone": "[ˈsʌbdʒɪkt; ˈsʌbdʒekt]",
     "ukphone": "[ˈsʌbdʒɪkt; ˈsʌbdʒekt]"
@@ -237,7 +237,7 @@
     "name": "light",
     "trans": [
       "n. 光；灯",
-      "adj. 轻的；明亮的",
+      "adj. 轻的；明亮的；浅色的",
       "v. 点燃"
     ],
     "usphone": "[laɪt]",
@@ -255,7 +255,7 @@
     "name": "pretty",
     "trans": [
       "adj. 漂亮的；可爱的",
-      "adv. 相当；颇"
+      "adv. 相当；非常"
     ],
     "usphone": "[ˈprɪti]",
     "ukphone": "[ˈprɪti]"
@@ -298,7 +298,7 @@
   {
     "name": "answer",
     "trans": [
-      "v. 回答；答复",
+      "v. 回答；接（电话）",
       "n. 答案"
     ],
     "usphone": "[ˈænsər]",
@@ -307,7 +307,7 @@
   {
     "name": "Miss",
     "trans": [
-      "n. 小姐",
+      "n. 小姐；（女）老师",
       "v. 错过；想念"
     ],
     "usphone": "mɪs",
@@ -505,8 +505,9 @@
   {
     "name": "cross",
     "trans": [
-      "v. 横穿；穿过",
-      "n. 十字架"
+      "v. 穿过；横穿",
+      "n. 十字架；叉号",
+      "adj. 生气的"
     ],
     "usphone": "[krɔːs]",
     "ukphone": "[krɒs]"

@@ -214,7 +214,7 @@
   {
     "name": "interest",
     "trans": [
-      "n. 兴趣；利息",
+      "n. 兴趣；爱好；利息",
       "v. 使感兴趣"
     ],
     "usphone": "ˈɪntrəst; ˈɪntrest",
@@ -223,8 +223,8 @@
   {
     "name": "object",
     "trans": [
-      "v. 反对",
-      "n. 物体"
+      "n. 物体；目标；宾语",
+      "v. 反对"
     ],
     "usphone": "ˈɒbdʒɪkt",
     "ukphone": "ˈɒbdʒɪkt"
@@ -350,7 +350,7 @@
   {
     "name": "line",
     "trans": [
-      "n. 排队；队列；线；路线"
+      "n. 线；队列；路线；便条"
     ],
     "usphone": "laɪn",
     "ukphone": "laɪn"
@@ -358,8 +358,8 @@
   {
     "name": "seal",
     "trans": [
-      "v. 密封；封好",
-      "n. 海豹"
+      "n. 海豹；印章",
+      "v. 密封"
     ],
     "usphone": "siːl",
     "ukphone": "siːl"
@@ -441,7 +441,7 @@
   {
     "name": "keep",
     "trans": [
-      "v. 保持；遵守"
+      "v. 保持；继续；保留；遵守"
     ],
     "usphone": "kiːp",
     "ukphone": "kiːp"
@@ -489,7 +489,7 @@
   {
     "name": "figure",
     "trans": [
-      "n. 数字；人物；体形",
+      "n. 数字；人物；身材；图形",
       "v. 认为"
     ],
     "usphone": "ˈfɪɡə(r)",
@@ -515,7 +515,7 @@
   {
     "name": "passage",
     "trans": [
-      "n. 段落；文段；走廊；通道"
+      "n. 段落；章节；通道"
     ],
     "usphone": "ˈpæsɪdʒ",
     "ukphone": "ˈpæsɪdʒ"
@@ -531,7 +531,7 @@
   {
     "name": "condition",
     "trans": [
-      "n. 状况；状态；条件"
+      "n. 状况；条件；环境"
     ],
     "usphone": "kənˈdɪʃn",
     "ukphone": "kənˈdɪʃn"
@@ -547,7 +547,7 @@
   {
     "name": "organize",
     "trans": [
-      "v. 组织；整理"
+      "v. 组织；安排；整理"
     ],
     "usphone": "ˈɔːɡənaɪz",
     "ukphone": "ˈɔːɡənaɪz"
@@ -555,8 +555,8 @@
   {
     "name": "strike",
     "trans": [
-      "n. 罢工",
-      "v. 撞；突然想到"
+      "v. 敲；打；撞；突然想到",
+      "n. 罢工"
     ],
     "usphone": "straɪk",
     "ukphone": "straɪk"
@@ -744,7 +744,7 @@
   {
     "name": "spirit",
     "trans": [
-      "n. 情绪；心情；精神；斗志"
+      "n. 精神；情绪；勇气；风气"
     ],
     "usphone": "ˈspɪrɪt",
     "ukphone": "ˈspɪrɪt"
@@ -768,8 +768,7 @@
   {
     "name": "fault",
     "trans": [
-      "n. 缺点；毛病；过错",
-      "v. 挑剔"
+      "n. 过错；责任；缺点"
     ],
     "usphone": "fɔːlt",
     "ukphone": "fɔːlt"
@@ -1067,7 +1066,7 @@
   {
     "name": "mortar",
     "trans": [
-      "n. 灰浆；研钵；石臼"
+      "n. 砂浆；研钵；迫击炮"
     ],
     "usphone": "ˈmɔːtə(r)",
     "ukphone": "ˈmɔːtə(r)"
@@ -1167,8 +1166,8 @@
   {
     "name": "conflict",
     "trans": [
-      "n. 冲突；矛盾",
-      "v. 相抵触；冲突"
+      "n. 冲突；矛盾；争论",
+      "v. 抵触"
     ],
     "usphone": "ˈkɒnflɪkt",
     "ukphone": "ˈkɒnflɪkt"
@@ -1290,7 +1289,7 @@
   {
     "name": "sense",
     "trans": [
-      "n. 道理；意义；感官",
+      "n. 感觉；感官；意义；道理",
       "v. 察觉"
     ],
     "usphone": "sens",
@@ -1498,7 +1497,7 @@
   {
     "name": "expression",
     "trans": [
-      "n. 表情；神色；表达；措辞"
+      "n. 表情；表达；词语"
     ],
     "usphone": "ɪkˈspreʃn",
     "ukphone": "ɪkˈspreʃn"
@@ -1613,7 +1612,7 @@
   {
     "name": "repeat",
     "trans": [
-      "v. 重复；重复发生"
+      "v. 重复；跟读"
     ],
     "usphone": "rɪˈpiːt",
     "ukphone": "rɪˈpiːt"
@@ -1645,7 +1644,7 @@
   {
     "name": "festival",
     "trans": [
-      "n. 节日；音乐节；艺术节"
+      "n. 节日；艺术节；会演"
     ],
     "usphone": "ˈfestɪvl",
     "ukphone": "ˈfestɪvl"
@@ -1760,7 +1759,7 @@
   {
     "name": "character",
     "trans": [
-      "n. 性格；品质；角色；人物"
+      "n. 性格；人物；角色；文字"
     ],
     "usphone": "ˈkærəktə(r)",
     "ukphone": "ˈkærəktə(r)"
@@ -2065,8 +2064,8 @@
   {
     "name": "upset",
     "trans": [
-      "adj. 心烦的；苦恼的",
-      "v. 使心烦；使烦恼"
+      "adj. 难过的；沮丧的；心烦的",
+      "v. 使难过"
     ],
     "usphone": "ʌpˈset",
     "ukphone": "ʌpˈset"
@@ -2360,7 +2359,7 @@
     "name": "fair",
     "trans": [
       "adj. 公平的；合理的；白皙的",
-      "n. 集市"
+      "n. 集市；展览会"
     ],
     "usphone": "feə(r)",
     "ukphone": "feə(r)"
@@ -2400,7 +2399,7 @@
   {
     "name": "celebrate",
     "trans": [
-      "v. 庆祝"
+      "v. 庆祝；颂扬"
     ],
     "usphone": "ˈselɪbreɪt",
     "ukphone": "ˈselɪbreɪt"
@@ -2644,7 +2643,8 @@
   {
     "name": "plot",
     "trans": [
-      "n. 故事情节；密谋；计划"
+      "n. 情节；密谋",
+      "v. 密谋；绘制"
     ],
     "usphone": "plɒt",
     "ukphone": "plɒt"
@@ -2669,8 +2669,8 @@
   {
     "name": "control",
     "trans": [
-      "v. 控制；抑制",
-      "n. 操纵装置"
+      "v. 控制；掌管",
+      "n. 控制"
     ],
     "usphone": "kənˈtrəʊl",
     "ukphone": "kənˈtrəʊl"
@@ -2711,8 +2711,8 @@
   {
     "name": "decline",
     "trans": [
-      "n. & v. 下降；减少",
-      "v. 拒绝；谢绝"
+      "v. & n. 下降；衰退",
+      "v. 谢绝"
     ],
     "usphone": "dɪˈklaɪn",
     "ukphone": "dɪˈklaɪn"
@@ -2949,7 +2949,7 @@
   {
     "name": "advantage",
     "trans": [
-      "n. 好处；优势"
+      "n. 优势；好处；有利条件"
     ],
     "usphone": "ədˈvɑːntɪdʒ",
     "ukphone": "ədˈvɑːntɪdʒ"
@@ -2982,7 +2982,8 @@
   {
     "name": "shoot",
     "trans": [
-      "v. 拍摄；射击；射中"
+      "v. 射击；投篮；拍摄；飞奔",
+      "n. 嫩芽"
     ],
     "usphone": "ʃuːt",
     "ukphone": "ʃuːt"
@@ -3097,7 +3098,7 @@
   {
     "name": "stroke",
     "trans": [
-      "n. 中风；突然发作；划水",
+      "n. 笔画；划水；击；中风",
       "v. 抚摸"
     ],
     "usphone": "strəʊk",
@@ -3255,7 +3256,7 @@
   {
     "name": "reduce",
     "trans": [
-      "v. 减少；降低"
+      "v. 减少；降低；缩小"
     ],
     "usphone": "rɪˈdjuːs",
     "ukphone": "rɪˈdjuːs"
@@ -3466,7 +3467,7 @@
   {
     "name": "hazard",
     "trans": [
-      "n. 危险；风险",
+      "n. 危险；隐患",
       "v. 冒险"
     ],
     "usphone": "ˈhæzəd",

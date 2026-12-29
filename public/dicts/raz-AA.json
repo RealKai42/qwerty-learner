@@ -120,7 +120,7 @@
   {
     "name": "base",
     "trans": [
-      "n. 基础；根基",
+      "n. 基础；底部；总部",
       "v. 以…为基础"
     ],
     "usphone": "beɪs",
@@ -263,7 +263,7 @@
     "name": "tie",
     "trans": [
       "n. 领带；平局",
-      "v. 系好"
+      "v. 系；绑；拴"
     ],
     "usphone": "taɪ",
     "ukphone": "taɪ"
@@ -404,7 +404,7 @@
   {
     "name": "snack",
     "trans": [
-      "n. 小吃",
+      "n. 点心；小吃",
       "v. 吃零食"
     ],
     "usphone": "snæk",
@@ -413,7 +413,7 @@
   {
     "name": "story",
     "trans": [
-      "n. 故事；新闻报道"
+      "n. 故事；小说；新闻报道"
     ],
     "usphone": "ˈstɔːri",
     "ukphone": "ˈstɔːri"
@@ -503,7 +503,7 @@
     "name": "light",
     "trans": [
       "n. 光；灯",
-      "adj. 轻的；明亮的",
+      "adj. 轻的；明亮的；浅色的",
       "v. 点燃"
     ],
     "usphone": "laɪt",
@@ -520,8 +520,9 @@
   {
     "name": "present",
     "trans": [
-      "n. 礼物",
-      "v. 展示；提出"
+      "n. 礼物；现在",
+      "adj. 出席的；现在的",
+      "v. 展示；赠送；颁发"
     ],
     "usphone": "ˈpreznt",
     "ukphone": "ˈpreznt"
@@ -577,7 +578,8 @@
   {
     "name": "step",
     "trans": [
-      "n. 步骤；步；台阶"
+      "n. 步骤；步；台阶",
+      "v. 踩；踏"
     ],
     "usphone": "step",
     "ukphone": "step"
@@ -668,7 +670,7 @@
   {
     "name": "paper",
     "trans": [
-      "n. 纸；纸张；论文；报纸"
+      "n. 纸；报纸；试卷；论文"
     ],
     "usphone": "ˈpeɪpə(r)",
     "ukphone": "ˈpeɪpə(r)"
@@ -733,8 +735,8 @@
   {
     "name": "wave",
     "trans": [
-      "v. 挥手；示意",
-      "n. 波浪"
+      "v. 挥手；飘动",
+      "n. 波浪；热潮"
     ],
     "usphone": "weɪv",
     "ukphone": "weɪv"
@@ -759,7 +761,7 @@
   {
     "name": "orange",
     "trans": [
-      "n. 橙子；橙色",
+      "n. 橙子；柑橘；橙色",
       "adj. 橙色的"
     ],
     "usphone": "ˈɒrɪndʒ",
@@ -945,7 +947,7 @@
     "name": "mask",
     "trans": [
       "n. 口罩；面具",
-      "v. 掩饰"
+      "v. 伪装；掩饰"
     ],
     "usphone": "mɑːsk",
     "ukphone": "mɑːsk"
@@ -953,7 +955,7 @@
   {
     "name": "scarf",
     "trans": [
-      "n. 围巾"
+      "n. 围巾；披肩"
     ],
     "usphone": "skɑːf",
     "ukphone": "skɑːf"
@@ -1090,8 +1092,7 @@
   {
     "name": "go",
     "trans": [
-      "v. 去；走；进行",
-      "n. 尝试"
+      "v. 去；走；开始；进行"
     ],
     "usphone": "ɡəʊ",
     "ukphone": "ɡəʊ"
@@ -1198,8 +1199,8 @@
   {
     "name": "in",
     "trans": [
-      "prep. 在…里",
-      "adv. 在家"
+      "prep. 在…里；用；穿着",
+      "adv. 在家；进入"
     ],
     "usphone": "ɪn; ˈɪn ðət",
     "ukphone": "ɪn; ˈɪn ðət"
@@ -1248,7 +1249,7 @@
   {
     "name": "jacket",
     "trans": [
-      "n. 夹克；外套"
+      "n. 夹克；短上衣；外套"
     ],
     "usphone": "ˈdʒækɪt",
     "ukphone": "ˈdʒækɪt"
@@ -1339,7 +1340,7 @@
   {
     "name": "baby",
     "trans": [
-      "n. 婴儿"
+      "n. 婴儿；动物幼崽"
     ],
     "usphone": "ˈbeɪbi",
     "ukphone": "ˈbeɪbi"
@@ -1347,7 +1348,7 @@
   {
     "name": "little",
     "trans": [
-      "adj. 小的；很少的",
+      "adj. 小的；年幼的；少的",
       "adv. 很少",
       "pron. 少量"
     ],
@@ -1463,8 +1464,8 @@
   {
     "name": "help",
     "trans": [
-      "n. 帮助",
-      "v. 帮助；有用"
+      "n. & v. 帮助",
+      "int. 救命"
     ],
     "usphone": "help",
     "ukphone": "help"
@@ -1472,8 +1473,7 @@
   {
     "name": "love",
     "trans": [
-      "n. & v. 爱；热爱",
-      "n. 亲爱的"
+      "n. & v. 爱；热爱；喜欢"
     ],
     "usphone": "lʌv",
     "ukphone": "lʌv"
@@ -1506,7 +1506,7 @@
   {
     "name": "line",
     "trans": [
-      "n. 排队；队列；线；路线"
+      "n. 线；队列；路线；便条"
     ],
     "usphone": "laɪn",
     "ukphone": "laɪn"
@@ -1548,7 +1548,7 @@
   {
     "name": "ticket",
     "trans": [
-      "n. 票；罚单"
+      "n. 票；入场券；罚单"
     ],
     "usphone": "ˈtɪkɪt",
     "ukphone": "ˈtɪkɪt"
@@ -1648,7 +1648,7 @@
   {
     "name": "basket",
     "trans": [
-      "n. 篮子；篮球得分"
+      "n. 篮子；筐"
     ],
     "usphone": "ˈbɑːskɪt",
     "ukphone": "ˈbɑːskɪt"
@@ -1771,7 +1771,7 @@
   {
     "name": "seed",
     "trans": [
-      "n. 种子",
+      "n. 种子；籽",
       "v. 播种"
     ],
     "usphone": "siːd",
@@ -1789,8 +1789,8 @@
   {
     "name": "bow",
     "trans": [
-      "v. 鞠躬；弯腰",
-      "n. 弓"
+      "v. 鞠躬；点头",
+      "n. 弓；蝴蝶结"
     ],
     "usphone": "baʊ",
     "ukphone": "baʊ"
@@ -1889,8 +1889,8 @@
   {
     "name": "walk",
     "trans": [
-      "n. 散步",
-      "v. 走；步行"
+      "v. 走；步行；遛",
+      "n. 散步"
     ],
     "usphone": "wɔːk",
     "ukphone": "wɔːk"
@@ -1964,7 +1964,7 @@
     "name": "bear",
     "trans": [
       "n. 熊",
-      "v. 忍受；承担"
+      "v. 忍受；承担；生（孩子）"
     ],
     "usphone": "beə(r)",
     "ukphone": "beə(r)"
@@ -2060,7 +2060,7 @@
   {
     "name": "spoon",
     "trans": [
-      "n. 勺子",
+      "n. 勺子；匙",
       "v. 用勺子舀"
     ],
     "usphone": "spuːn",
@@ -2181,8 +2181,8 @@
   {
     "name": "stick",
     "trans": [
-      "v. 坚持；粘贴",
-      "n. 棍子"
+      "n. 棍子；枝条",
+      "v. 粘贴；刺；坚持"
     ],
     "usphone": "stɪk",
     "ukphone": "stɪk"
@@ -2379,7 +2379,7 @@
     "name": "on",
     "trans": [
       "prep. 在…上；关于",
-      "adv. 开着"
+      "adv. 开着；继续"
     ],
     "usphone": "ɒn",
     "ukphone": "ɒn"
@@ -2436,7 +2436,7 @@
   {
     "name": "field",
     "trans": [
-      "n. 领域；方面；田野；农田"
+      "n. 田野；场地；领域"
     ],
     "usphone": "fiːld",
     "ukphone": "fiːld"
@@ -2452,7 +2452,7 @@
   {
     "name": "out",
     "trans": [
-      "adv. 在外；外出；熄灭"
+      "adv. 在外；出来；熄灭"
     ],
     "usphone": "aʊt",
     "ukphone": "aʊt"
@@ -2460,7 +2460,7 @@
   {
     "name": "doll",
     "trans": [
-      "n. 洋娃娃"
+      "n. 洋娃娃；玩偶"
     ],
     "usphone": "dɒl",
     "ukphone": "dɒl"
@@ -2526,7 +2526,7 @@
   {
     "name": "thin",
     "trans": [
-      "adj. 瘦的；薄的"
+      "adj. 瘦的；薄的；细的；稀的"
     ],
     "usphone": "θɪn",
     "ukphone": "θɪn"
@@ -2535,7 +2535,7 @@
     "name": "wide",
     "trans": [
       "adj. 宽的；广阔的",
-      "adv. 大大地"
+      "adv. 充分张开地"
     ],
     "usphone": "waɪd",
     "ukphone": "waɪd"
@@ -2728,7 +2728,7 @@
   {
     "name": "scale",
     "trans": [
-      "n. 规模；鳞片",
+      "n. 规模；比例；刻度；秤",
       "v. 攀登"
     ],
     "usphone": "skeɪl",
@@ -2900,7 +2900,7 @@
   {
     "name": "spring",
     "trans": [
-      "n. 春天；弹簧",
+      "n. 春天；泉水；弹簧",
       "v. 跳起"
     ],
     "usphone": "sprɪŋ",
@@ -3037,7 +3037,7 @@
       "adj. 圆的",
       "prep. 围绕",
       "adv. 转过来",
-      "n. 回合"
+      "n. 一圈；回合"
     ],
     "usphone": "raʊnd",
     "ukphone": "raʊnd"
@@ -3138,8 +3138,8 @@
   {
     "name": "sink",
     "trans": [
-      "n. 水槽",
-      "v. 下沉；沉没"
+      "v. 下沉；沉没；下陷",
+      "n. 水槽"
     ],
     "usphone": "sɪŋk",
     "ukphone": "sɪŋk"
@@ -3187,8 +3187,8 @@
   {
     "name": "block",
     "trans": [
-      "n. 街区；一排房屋",
-      "v. 阻塞；阻止"
+      "n. 街区；大块",
+      "v. 堵住；阻止"
     ],
     "usphone": "blɒk",
     "ukphone": "blɒk"
@@ -3380,8 +3380,8 @@
   {
     "name": "drive",
     "trans": [
-      "v. 开车",
-      "n. 驾车；兜风"
+      "v. 开车；驾驶；驱使",
+      "n. 驾车；干劲"
     ],
     "usphone": "draɪv",
     "ukphone": "draɪv"
@@ -3390,7 +3390,7 @@
     "name": "spot",
     "trans": [
       "n. 斑点；地点",
-      "v. 发现；认出"
+      "v. 看见；发现"
     ],
     "usphone": "spɒt",
     "ukphone": "spɒt"
@@ -3414,8 +3414,8 @@
   {
     "name": "seal",
     "trans": [
-      "v. 密封；封好",
-      "n. 海豹"
+      "n. 海豹；印章",
+      "v. 密封"
     ],
     "usphone": "siːl",
     "ukphone": "siːl"
@@ -3432,7 +3432,7 @@
     "name": "fire",
     "trans": [
       "n. 火；火灾",
-      "v. 解雇；开除"
+      "v. 开火；解雇"
     ],
     "usphone": "ˈfaɪə(r)",
     "ukphone": "ˈfaɪə(r)"
@@ -3481,8 +3481,8 @@
   {
     "name": "sign",
     "trans": [
-      "n. 标志；迹象",
-      "v. 签名；签署"
+      "n. 标志；符号；迹象",
+      "v. 签名"
     ],
     "usphone": "saɪn",
     "ukphone": "saɪn"

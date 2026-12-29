@@ -10,9 +10,9 @@
   {
     "name": "wrong",
     "trans": [
-      "adj. 错误的；不对的",
+      "adj. 错误的；有问题的",
       "adv. 错误地",
-      "n. 坏事；错事"
+      "n. 坏事"
     ],
     "usphone": "rɔːŋ",
     "ukphone": "rɒŋ"
@@ -45,8 +45,8 @@
   {
     "name": "drive",
     "trans": [
-      "v. 开车",
-      "n. 驾车；兜风"
+      "v. 开车；驾驶；驱使",
+      "n. 驾车；干劲"
     ],
     "usphone": "draɪv",
     "ukphone": "draɪv"
@@ -120,7 +120,7 @@
   {
     "name": "keep",
     "trans": [
-      "v. 保持；遵守"
+      "v. 保持；继续；保留；遵守"
     ],
     "usphone": "kiːp",
     "ukphone": "kiːp"
@@ -347,8 +347,7 @@
   {
     "name": "push",
     "trans": [
-      "n. & v. 推；推开",
-      "v. 催促；逼迫"
+      "v. & n. 推；按；挤"
     ],
     "usphone": "pʊʃ",
     "ukphone": "pʊʃ"
@@ -388,8 +387,8 @@
   {
     "name": "show",
     "trans": [
-      "n. 表演",
-      "v. 显示"
+      "v. 给…看；展示；显示",
+      "n. 表演；节目"
     ],
     "usphone": "ʃoʊ",
     "ukphone": "ʃəʊ"
@@ -413,7 +412,7 @@
   {
     "name": "count",
     "trans": [
-      "v. 数；计算",
+      "v. 数；计算；有价值",
       "n. 总数"
     ],
     "usphone": "kaʊnt",
@@ -487,8 +486,8 @@
   {
     "name": "knock",
     "trans": [
-      "v. 敲；敲门",
-      "n. 敲门声；敲击"
+      "v. 敲；碰撞；撞倒",
+      "n. 敲门声"
     ],
     "usphone": "nɑːk",
     "ukphone": "nɒk"
@@ -538,7 +537,8 @@
   {
     "name": "miss",
     "trans": [
-      "v. 错过；漏掉；想念；怀念"
+      "v. 错过；想念",
+      "n. 小姐；（女）老师"
     ],
     "usphone": "mɪs",
     "ukphone": "mɪs"
@@ -714,8 +714,8 @@
   {
     "name": "break",
     "trans": [
-      "v. 打破；弄坏",
-      "n. 休息；间歇"
+      "v. 打破；弄坏；中断；违反",
+      "n. 休息"
     ],
     "usphone": "breɪk",
     "ukphone": "breɪk"
@@ -793,7 +793,8 @@
   {
     "name": "wild",
     "trans": [
-      "adj. 野生的；狂热的"
+      "adj. 野生的；荒凉的；狂热的",
+      "n. 自然环境"
     ],
     "usphone": "waɪld",
     "ukphone": "waɪld"
@@ -879,8 +880,8 @@
   {
     "name": "will",
     "trans": [
-      "aux. 将会；将要",
-      "n. 遗嘱"
+      "aux. 将会；愿意",
+      "n. 意志；遗嘱"
     ],
     "usphone": "wɪl",
     "ukphone": "wɪl"
@@ -904,7 +905,7 @@
   {
     "name": "regular",
     "trans": [
-      "adj. 定期的；有规律的",
+      "adj. 有规律的；定期的；普通的",
       "n. 常客"
     ],
     "usphone": "ˈreɡjələr",
@@ -913,7 +914,7 @@
   {
     "name": "wonderful",
     "trans": [
-      "adj. 精彩的；美妙的"
+      "adj. 极好的；精彩的"
     ],
     "usphone": "ˈwʌndərf(ə)l",
     "ukphone": "ˈwʌndəf(ə)l"
@@ -946,7 +947,7 @@
   {
     "name": "ticket",
     "trans": [
-      "n. 票；罚单"
+      "n. 票；入场券；罚单"
     ],
     "usphone": "ˈtɪkɪt",
     "ukphone": "ˈtɪkɪt"
@@ -1030,8 +1031,8 @@
   {
     "name": "blow",
     "trans": [
-      "n. 打击；挫折",
-      "v. 吹；吹灭"
+      "v. 吹；刮",
+      "n. 打击"
     ],
     "usphone": "bloʊ",
     "ukphone": "bləʊ"
@@ -1081,7 +1082,7 @@
   {
     "name": "rise",
     "trans": [
-      "v. 上升；增加；起立",
+      "v. 上升；增加；起立；发源",
       "n. 上升；增加"
     ],
     "usphone": "raɪz",
@@ -1098,7 +1099,7 @@
   {
     "name": "fall",
     "trans": [
-      "v. 落下；掉落；跌倒",
+      "v. 落下；跌倒；变成",
       "n. 秋天；下降"
     ],
     "usphone": "fɔːl",
@@ -1132,10 +1133,9 @@
   {
     "name": "last",
     "trans": [
-      "adj. 上一次的；最后的",
+      "adj. 最后的；上一个的",
       "adv. 最后",
-      "v. 持续",
-      "n. 最后"
+      "v. 持续"
     ],
     "usphone": "læst",
     "ukphone": "lɑːst"
@@ -1177,8 +1177,8 @@
     "name": "sound",
     "trans": [
       "n. 声音",
-      "adj. 健全的",
-      "v. 听起来"
+      "v. 听起来",
+      "adj. 完好的；健全的"
     ],
     "usphone": "saʊnd",
     "ukphone": "saʊnd"
@@ -1204,7 +1204,7 @@
   {
     "name": "sharp",
     "trans": [
-      "adj. 锋利的；急剧的"
+      "adj. 锋利的；急剧的；敏锐的"
     ],
     "usphone": "ʃɑːrp",
     "ukphone": "ʃɑːp"
@@ -1213,7 +1213,7 @@
     "name": "clear",
     "trans": [
       "adj. 清楚的；晴朗的",
-      "v. 清除"
+      "v. 清除；移走"
     ],
     "usphone": "klɪr",
     "ukphone": "klɪə(r)"
@@ -1406,7 +1406,7 @@
     "name": "wide",
     "trans": [
       "adj. 宽的；广阔的",
-      "adv. 大大地"
+      "adv. 充分张开地"
     ],
     "usphone": "waɪd",
     "ukphone": "waɪd"
@@ -1422,7 +1422,7 @@
   {
     "name": "deep",
     "trans": [
-      "adj. 深的",
+      "adj. 深的；厚的",
       "adv. 深深地"
     ],
     "usphone": "diːp",
@@ -1472,7 +1472,8 @@
   {
     "name": "end",
     "trans": [
-      "n. 结束；末尾；尽头；末端"
+      "n. 结束；末尾；尽头",
+      "v. 结束"
     ],
     "usphone": "end",
     "ukphone": "end"
@@ -1522,9 +1523,8 @@
   {
     "name": "low",
     "trans": [
-      "adj. 低的；低声的",
-      "adv. 低",
-      "n. 低点"
+      "adj. 低的；矮的；少的；低声的",
+      "adv. 低"
     ],
     "usphone": "loʊ",
     "ukphone": "ləʊ"
@@ -1573,7 +1573,7 @@
   {
     "name": "answer",
     "trans": [
-      "v. 回答；答复",
+      "v. 回答；接（电话）",
       "n. 答案"
     ],
     "usphone": "ˈænsər",
@@ -1632,7 +1632,7 @@
   {
     "name": "save",
     "trans": [
-      "v. 节省；救；解救"
+      "v. 救；节省；储蓄；保存"
     ],
     "usphone": "seɪv",
     "ukphone": "seɪv"
@@ -1761,8 +1761,8 @@
   {
     "name": "age",
     "trans": [
-      "n. 年龄",
-      "v. 成熟；变老"
+      "n. 年龄；时代",
+      "v. 变老"
     ],
     "usphone": "eɪdʒ",
     "ukphone": "eɪdʒ"
@@ -1828,7 +1828,7 @@
     "name": "enough",
     "trans": [
       "adj. 足够的",
-      "adv. 足够地",
+      "adv. 足够地；充分地",
       "pron. 足够"
     ],
     "usphone": "ɪˈnʌf",
@@ -1922,7 +1922,7 @@
   {
     "name": "pound",
     "trans": [
-      "n. 英镑",
+      "n. 磅；英镑",
       "v. 猛击"
     ],
     "usphone": "paʊnd",
@@ -1974,8 +1974,8 @@
   {
     "name": "cost",
     "trans": [
-      "n. 费用；成本",
-      "v. 花费"
+      "n. 费用；代价",
+      "v. 花费；价钱为"
     ],
     "usphone": "kɔːst",
     "ukphone": "kɒst"
@@ -1983,8 +1983,8 @@
   {
     "name": "even",
     "trans": [
-      "adv. 甚至；连",
-      "adj. 偶数的；平坦的"
+      "adv. 甚至；更加；连",
+      "adj. 平坦的；偶数的"
     ],
     "usphone": "ˈiːvn",
     "ukphone": "ˈiːv(ə)n"
@@ -2049,8 +2049,8 @@
   {
     "name": "care",
     "trans": [
-      "n. 照料；关心",
-      "v. 在乎；关心"
+      "n. 照料；护理；小心",
+      "v. 关心；在乎"
     ],
     "usphone": "ker",
     "ukphone": "keə(r)"

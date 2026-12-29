@@ -28,8 +28,8 @@
   {
     "name": "lead",
     "trans": [
-      "v. 领导；带领",
-      "n. 领先；领先地位"
+      "v. 带领；领导；通向",
+      "n. 领先"
     ],
     "usphone": "[liːd; led]",
     "ukphone": "[liːd]"
@@ -45,7 +45,8 @@
   {
     "name": "note",
     "trans": [
-      "n. 笔记；注解；便条；纸条"
+      "n. 笔记；便条；音符；钞票",
+      "v. 注意；指出"
     ],
     "usphone": "[noʊt]",
     "ukphone": "[nəʊt]"
@@ -133,7 +134,7 @@
   {
     "name": "leave",
     "trans": [
-      "v. 离开；出发；留下",
+      "v. 离开；留下；落下",
       "n. 假期"
     ],
     "usphone": "[liːv]",
@@ -148,7 +149,7 @@
   {
     "name": "hit",
     "trans": [
-      "v. 撞；碰撞；袭击",
+      "v. 打；撞；袭击",
       "n. 成功之作"
     ],
     "usphone": "[hɪt]",
@@ -174,8 +175,8 @@
   {
     "name": "ring",
     "trans": [
-      "n. 戒指",
-      "v. 响"
+      "n. 戒指；铃声",
+      "v. 响；打电话"
     ],
     "usphone": "[rɪŋ]",
     "ukphone": "[rɪŋ]"
@@ -207,7 +208,8 @@
   {
     "name": "tour",
     "trans": [
-      "n. 旅游；旅行；巡回演出"
+      "n. & v. 旅行；参观",
+      "n. 巡回演出"
     ],
     "usphone": "[tʊr]",
     "ukphone": "[tʊə(r)]"
@@ -241,8 +243,8 @@
   {
     "name": "sign",
     "trans": [
-      "n. 标志；迹象",
-      "v. 签名；签署"
+      "n. 标志；符号；迹象",
+      "v. 签名"
     ],
     "usphone": "[saɪn]",
     "ukphone": "[saɪn]"
@@ -250,7 +252,7 @@
   {
     "name": "group",
     "trans": [
-      "n. 小组；团体",
+      "n. 组；群；团体",
       "v. 分组"
     ],
     "usphone": "[ɡruːp]",
@@ -259,8 +261,7 @@
   {
     "name": "bridge",
     "trans": [
-      "n. 桥",
-      "v. 架桥"
+      "n. 桥；纽带"
     ],
     "usphone": "[brɪdʒ]",
     "ukphone": "[brɪdʒ]"
@@ -268,8 +269,9 @@
   {
     "name": "cross",
     "trans": [
-      "v. 横穿；穿过",
-      "n. 十字架"
+      "v. 穿过；横穿",
+      "n. 十字架；叉号",
+      "adj. 生气的"
     ],
     "usphone": "[krɔːs]",
     "ukphone": "[krɒs]"
@@ -278,7 +280,7 @@
     "name": "wide",
     "trans": [
       "adj. 宽的；广阔的",
-      "adv. 大大地"
+      "adv. 充分张开地"
     ],
     "usphone": "[waɪd]",
     "ukphone": "[waɪd]"
@@ -379,7 +381,7 @@
   {
     "name": "fall",
     "trans": [
-      "v. 落下；掉落；跌倒",
+      "v. 落下；跌倒；变成",
       "n. 秋天；下降"
     ],
     "usphone": "[fɔːl]",
@@ -413,10 +415,9 @@
   {
     "name": "last",
     "trans": [
-      "adj. 上一次的；最后的",
+      "adj. 最后的；上一个的",
       "adv. 最后",
-      "v. 持续",
-      "n. 最后"
+      "v. 持续"
     ],
     "usphone": "[læst]",
     "ukphone": "[lɑːst]"
@@ -461,7 +462,7 @@
   {
     "name": "hold",
     "trans": [
-      "v. 拿着；抓住；拘留；扣留"
+      "v. 拿着；抓住；举行；容纳"
     ],
     "usphone": "[hoʊld]",
     "ukphone": "[həʊld]"
@@ -502,8 +503,8 @@
   {
     "name": "project",
     "trans": [
-      "n. 项目；课题",
-      "v. 投射；放映"
+      "n. 项目；工程；课题",
+      "v. 投射"
     ],
     "usphone": "[ˈprɑːdʒekt]",
     "ukphone": "[ˈprɒdʒekt]"
@@ -511,7 +512,7 @@
   {
     "name": "interest",
     "trans": [
-      "n. 兴趣；利息",
+      "n. 兴趣；爱好；利息",
       "v. 使感兴趣"
     ],
     "usphone": "[ˈɪntrəst; ˈɪntrest]",
@@ -520,8 +521,8 @@
   {
     "name": "still",
     "trans": [
-      "adv. 仍然",
-      "adj. 静止的；不动的"
+      "adv. 还；仍然",
+      "adj. 静止的"
     ],
     "usphone": "[stɪl]",
     "ukphone": "[stɪl]"
@@ -556,8 +557,8 @@
   {
     "name": "age",
     "trans": [
-      "n. 年龄",
-      "v. 成熟；变老"
+      "n. 年龄；时代",
+      "v. 变老"
     ],
     "usphone": "[eɪdʒ]",
     "ukphone": "[eɪdʒ]"
@@ -598,7 +599,7 @@
   {
     "name": "king",
     "trans": [
-      "n. 国王"
+      "n. 国王；君主"
     ],
     "usphone": "[kɪŋ]",
     "ukphone": "[kɪŋ]"
@@ -740,7 +741,7 @@
   {
     "name": "rich",
     "trans": [
-      "adj. 富有的；油腻的"
+      "adj. 富有的；丰富的；油腻的；肥沃的"
     ],
     "usphone": "[rɪtʃ]",
     "ukphone": "[rɪtʃ]"
@@ -799,7 +800,8 @@
   {
     "name": "end",
     "trans": [
-      "n. 结束；末尾；尽头；末端"
+      "n. 结束；末尾；尽头",
+      "v. 结束"
     ],
     "usphone": "[end]",
     "ukphone": "[end]"
@@ -832,8 +834,8 @@
   {
     "name": "taste",
     "trans": [
-      "n. 味道",
-      "v. 品尝；尝起来"
+      "n. 味道；品味",
+      "v. 尝；品尝；尝起来"
     ],
     "usphone": "[teɪst]",
     "ukphone": "[teɪst]"
@@ -857,7 +859,7 @@
   {
     "name": "true",
     "trans": [
-      "adj. 真的；正确的",
+      "adj. 真的；正确的；忠诚的",
       "adv. 真实地"
     ],
     "usphone": "[truː]",
@@ -1054,7 +1056,7 @@
   {
     "name": "middle",
     "trans": [
-      "n. 中间；中央",
+      "n. 中间；中部",
       "adj. 中间的"
     ],
     "usphone": "[ˈmɪd(ə)l]",
@@ -1107,7 +1109,7 @@
     "name": "fair",
     "trans": [
       "adj. 公平的；合理的；白皙的",
-      "n. 集市"
+      "n. 集市；展览会"
     ],
     "usphone": "[fer]",
     "ukphone": "[feə(r)]"
@@ -1163,8 +1165,8 @@
   {
     "name": "drop",
     "trans": [
-      "n. 水滴；一滴",
-      "v. 下降；掉落"
+      "v. 落下；掉落；下降；放弃",
+      "n. 水滴；一滴"
     ],
     "usphone": "[drɑːp]",
     "ukphone": "[drɒp]"
@@ -1237,7 +1239,7 @@
     "name": "fire",
     "trans": [
       "n. 火；火灾",
-      "v. 解雇；开除"
+      "v. 开火；解雇"
     ],
     "usphone": "[ˈfaɪər]",
     "ukphone": "[ˈfaɪə(r)]"
@@ -1245,8 +1247,7 @@
   {
     "name": "raise",
     "trans": [
-      "v. 提高；涨价；筹集",
-      "n. 加薪"
+      "v. 举起；提高；筹集；抚养"
     ],
     "usphone": "[reɪz]",
     "ukphone": "[reɪz]"
@@ -1272,7 +1273,7 @@
   {
     "name": "piece",
     "trans": [
-      "n. 块；片；一首；一篇"
+      "n. 块；片；张；段；件"
     ],
     "usphone": "[piːs]",
     "ukphone": "[piːs]"
@@ -1360,7 +1361,7 @@
   {
     "name": "practice",
     "trans": [
-      "n. 实践；实行",
+      "n. 练习；实践",
       "v. 练习"
     ],
     "usphone": "[ˈpræktɪs]",
@@ -1422,7 +1423,7 @@
   {
     "name": "join",
     "trans": [
-      "v. 参加；加入"
+      "v. 参加；加入；连接"
     ],
     "usphone": "[dʒɔɪn]",
     "ukphone": "[dʒɔɪn]"
@@ -1472,8 +1473,8 @@
   {
     "name": "act",
     "trans": [
-      "v. 行动；采取行动；扮演",
-      "n. 行为"
+      "v. 行动；表演；起作用",
+      "n. 行为；（戏剧）一幕"
     ],
     "usphone": "[ækt]",
     "ukphone": "[ækt]"
@@ -1516,9 +1517,8 @@
   {
     "name": "level",
     "trans": [
-      "n. 水平；程度",
-      "adj. 水平的",
-      "v. 弄平"
+      "n. 水平；级别；程度",
+      "adj. 水平的"
     ],
     "usphone": "[ˈlevl]",
     "ukphone": "[ˈlev(ə)l]"
@@ -1526,7 +1526,7 @@
   {
     "name": "pool",
     "trans": [
-      "n. 游泳池；共同资金；公共基金"
+      "n. 水池；水塘；游泳池"
     ],
     "usphone": "[puːl]",
     "ukphone": "[puːl]"
@@ -1544,7 +1544,7 @@
     "name": "following",
     "trans": [
       "adj. 下面的；接着的",
-      "n. 下列事物"
+      "prep. 在…以后"
     ],
     "usphone": "[ˈfɑːloʊɪŋ]",
     "ukphone": "[ˈfɒləʊɪŋ]"
@@ -1562,7 +1562,7 @@
     "name": "circle",
     "trans": [
       "n. 圆；圆圈；圈子",
-      "v. 盘旋"
+      "v. 绕…转；圈出"
     ],
     "usphone": "[ˈsɜːrkl]",
     "ukphone": "[ˈsɜːk(ə)l]"
@@ -1578,8 +1578,8 @@
   {
     "name": "score",
     "trans": [
-      "n. 分数；得分",
-      "v. 得分；进球"
+      "n. 分数；成绩；得分",
+      "v. 得分"
     ],
     "usphone": "[skɔːr]",
     "ukphone": "[skɔː(r)]"
@@ -1605,7 +1605,7 @@
     "name": "mind",
     "trans": [
       "v. 介意；当心",
-      "n. 思想"
+      "n. 头脑；想法"
     ],
     "usphone": "[maɪnd]",
     "ukphone": "[maɪnd]"
@@ -1629,7 +1629,7 @@
   {
     "name": "must",
     "trans": [
-      "aux. 必须；应当"
+      "aux. 必须；一定"
     ],
     "usphone": "[məst; mʌst]",
     "ukphone": "[məst]"
@@ -1637,7 +1637,7 @@
   {
     "name": "without",
     "trans": [
-      "prep. 没有；不带"
+      "prep. 没有；不带；缺乏"
     ],
     "usphone": "[wɪˈðaʊt]",
     "ukphone": "[wɪˈðaʊt]"
@@ -1809,7 +1809,7 @@
   {
     "name": "understand",
     "trans": [
-      "v. 理解；懂；明白"
+      "v. 理解；懂；领会"
     ],
     "usphone": "[ˌʌndərˈstænd]",
     "ukphone": "[ˌʌndəˈstænd]"
@@ -1983,8 +1983,8 @@
   {
     "name": "even",
     "trans": [
-      "adv. 甚至；连",
-      "adj. 偶数的；平坦的"
+      "adv. 甚至；更加；连",
+      "adj. 平坦的；偶数的"
     ],
     "usphone": "[ˈiːvn]",
     "ukphone": "[ˈiːv(ə)n]"
@@ -2077,7 +2077,7 @@
   {
     "name": "article",
     "trans": [
-      "n. 文章；物品；衣物"
+      "n. 文章；物品；冠词"
     ],
     "usphone": "[ˈɑːrtɪk(ə)l]",
     "ukphone": "[ˈɑːtɪk(ə)l]"
@@ -2159,7 +2159,8 @@
   {
     "name": "wild",
     "trans": [
-      "adj. 野生的；狂热的"
+      "adj. 野生的；荒凉的；狂热的",
+      "n. 自然环境"
     ],
     "usphone": "[waɪld]",
     "ukphone": "[waɪld]"
@@ -2175,7 +2176,7 @@
   {
     "name": "surprised",
     "trans": [
-      "adj. 惊讶的（surprise 的过去分词）"
+      "adj. 惊讶的；觉得奇怪的"
     ],
     "usphone": "[sərˈpraɪzd]",
     "ukphone": "[səˈpraɪzd]"
@@ -2261,7 +2262,7 @@
     "name": "clear",
     "trans": [
       "adj. 清楚的；晴朗的",
-      "v. 清除"
+      "v. 清除；移走"
     ],
     "usphone": "[klɪr]",
     "ukphone": "[klɪə(r)]"
@@ -2378,7 +2379,8 @@
   {
     "name": "reach",
     "trans": [
-      "v. 达到；抵达；够到；伸手"
+      "v. 到达；达到；够到；伸手",
+      "n. 河段"
     ],
     "usphone": "[riːtʃ]",
     "ukphone": "[riːtʃ]"
@@ -2461,7 +2463,7 @@
   {
     "name": "change",
     "trans": [
-      "v. 改变",
+      "v. 改变；更换",
       "n. 变化；零钱"
     ],
     "usphone": "[tʃeɪndʒ]",
@@ -2512,7 +2514,7 @@
   {
     "name": "remember",
     "trans": [
-      "v. 记得；记起；代……问好"
+      "v. 记得；记起；纪念"
     ],
     "usphone": "[rɪˈmembər]",
     "ukphone": "[rɪˈmembə(r)]"
@@ -2528,7 +2530,7 @@
   {
     "name": "keep",
     "trans": [
-      "v. 保持；遵守"
+      "v. 保持；继续；保留；遵守"
     ],
     "usphone": "[kiːp]",
     "ukphone": "[kiːp]"
@@ -2569,7 +2571,7 @@
   {
     "name": "throw",
     "trans": [
-      "v. 扔；投掷",
+      "v. 扔；抛；举办",
       "n. 投掷"
     ],
     "usphone": "[θroʊ]",
@@ -2653,7 +2655,7 @@
   {
     "name": "side",
     "trans": [
-      "n. 身边；旁边；方面；一面"
+      "n. 侧；边；方面；一方"
     ],
     "usphone": "[saɪd]",
     "ukphone": "[saɪd]"
@@ -2677,8 +2679,8 @@
   {
     "name": "hunt",
     "trans": [
-      "v. 搜寻；寻找",
-      "n. 打猎；狩猎"
+      "v. 打猎；搜寻",
+      "n. 打猎"
     ],
     "usphone": "[hʌnt]",
     "ukphone": "[hʌnt]"
@@ -2711,7 +2713,8 @@
   {
     "name": "step",
     "trans": [
-      "n. 步骤；步；台阶"
+      "n. 步骤；步；台阶",
+      "v. 踩；踏"
     ],
     "usphone": "[step]",
     "ukphone": "[step]"
@@ -2727,8 +2730,8 @@
   {
     "name": "brush",
     "trans": [
-      "v. 刷；刷牙",
-      "n. 刷子"
+      "n. 刷子；画笔",
+      "v. 刷"
     ],
     "usphone": "[brʌʃ]",
     "ukphone": "[brʌʃ]"
@@ -2763,7 +2766,7 @@
   {
     "name": "develop",
     "trans": [
-      "v. 开发；研发；发展；冲洗"
+      "v. 发展；开发；培养；冲洗（胶卷）"
     ],
     "usphone": "[dɪˈveləp]",
     "ukphone": "[dɪˈveləp]"
@@ -2772,7 +2775,7 @@
     "name": "final",
     "trans": [
       "adj. 最后的；最终的",
-      "n. 期末考试"
+      "n. 决赛；期末考试"
     ],
     "usphone": "[ˈfaɪnl]",
     "ukphone": "[ˈfaɪn(ə)l]"
@@ -2804,8 +2807,8 @@
   {
     "name": "care",
     "trans": [
-      "n. 照料；关心",
-      "v. 在乎；关心"
+      "n. 照料；护理；小心",
+      "v. 关心；在乎"
     ],
     "usphone": "[ker]",
     "ukphone": "[keə(r)]"
@@ -2848,7 +2851,7 @@
   {
     "name": "field",
     "trans": [
-      "n. 领域；方面；田野；农田"
+      "n. 田野；场地；领域"
     ],
     "usphone": "[fiːld]",
     "ukphone": "[fiːld]"
@@ -2872,7 +2875,7 @@
   {
     "name": "snack",
     "trans": [
-      "n. 小吃",
+      "n. 点心；小吃",
       "v. 吃零食"
     ],
     "usphone": "[snæk]",
@@ -2980,7 +2983,7 @@
   {
     "name": "organize",
     "trans": [
-      "v. 组织；整理"
+      "v. 组织；安排；整理"
     ],
     "usphone": "[ˈɔːrɡənaɪz]",
     "ukphone": "[ˈɔːɡənaɪz]"
@@ -2998,7 +3001,7 @@
   {
     "name": "share",
     "trans": [
-      "v. 分享；分担",
+      "v. 分享；共用；分担",
       "n. 份额；股份"
     ],
     "usphone": "[ʃer]",
@@ -3128,7 +3131,7 @@
   {
     "name": "work on",
     "trans": [
-      "致力于；对…起作用"
+      "致力于；从事；对…起作用"
     ],
     "usphone": "ˈwɝk ɑn",
     "ukphone": "ˈwɜːk ɒn"

@@ -213,7 +213,7 @@
   {
     "name": "population",
     "trans": [
-      "n. 人口"
+      "n. 人口；全体居民"
     ],
     "usphone": "ˌpɒpjuˈleɪʃn",
     "ukphone": "ˌpɒpjuˈleɪʃn"
@@ -221,7 +221,7 @@
   {
     "name": "rare",
     "trans": [
-      "adj. 稀有的；杰出的；出众的"
+      "adj. 罕见的；稀有的"
     ],
     "usphone": "reə(r)",
     "ukphone": "reə(r)"
@@ -879,7 +879,7 @@
   {
     "name": "shock",
     "trans": [
-      "n. 震惊；休克",
+      "n. 震惊；电击",
       "v. 使震惊"
     ],
     "usphone": "ʃɒk",
@@ -904,7 +904,7 @@
   {
     "name": "access",
     "trans": [
-      "n. 进入；接近",
+      "n. 进入；通道；使用机会",
       "v. 访问；存取"
     ],
     "usphone": "ˈækses",
@@ -1607,7 +1607,7 @@
   {
     "name": "cap",
     "trans": [
-      "n. 帽子",
+      "n. 帽子；盖子",
       "v. 限制"
     ],
     "usphone": "kæp",
@@ -1680,8 +1680,8 @@
   {
     "name": "pitch",
     "trans": [
-      "v. 搭帐篷；扎营",
-      "n. 音高"
+      "n. 球场；音高",
+      "v. 投球；搭（帐篷）"
     ],
     "usphone": "pɪtʃ",
     "ukphone": "pɪtʃ"
@@ -1922,8 +1922,8 @@
   {
     "name": "reserve",
     "trans": [
-      "v. 预订",
-      "n. 储备"
+      "v. 预订；保留",
+      "n. 储备；保护区"
     ],
     "usphone": "rɪˈzɜːv",
     "ukphone": "rɪˈzɜːv"
@@ -2149,7 +2149,8 @@
     "name": "mine",
     "trans": [
       "pron. 我的",
-      "n. 矿；矿山"
+      "n. 矿；矿山",
+      "v. 开采"
     ],
     "usphone": "maɪn",
     "ukphone": "maɪn"
@@ -2280,7 +2281,7 @@
   {
     "name": "article",
     "trans": [
-      "n. 文章；物品；衣物"
+      "n. 文章；物品；冠词"
     ],
     "usphone": "ˈɑːtɪkl",
     "ukphone": "ˈɑːtɪkl"
@@ -2288,8 +2289,8 @@
   {
     "name": "copy",
     "trans": [
-      "v. 复制；复印",
-      "n. 副本"
+      "v. 复制；抄写；模仿",
+      "n. 副本；一份"
     ],
     "usphone": "ˈkɒpi",
     "ukphone": "ˈkɒpi"
@@ -2638,8 +2639,8 @@
   {
     "name": "spare",
     "trans": [
-      "adj. 空闲的；多余的",
-      "n. 备用品；备胎"
+      "adj. 空闲的；多余的；备用的",
+      "v. 抽出（时间）；饶恕"
     ],
     "usphone": "speə(r)",
     "ukphone": "speə(r)"
@@ -2753,7 +2754,7 @@
   {
     "name": "interest",
     "trans": [
-      "n. 兴趣；利息",
+      "n. 兴趣；爱好；利息",
       "v. 使感兴趣"
     ],
     "usphone": "ˈɪntrəst; ˈɪntrest",
@@ -3353,7 +3354,7 @@
   {
     "name": "preserve",
     "trans": [
-      "v. 保存；保护",
+      "v. 保存；保护；维持",
       "n. 保护区"
     ],
     "usphone": "prɪˈzɜːv",

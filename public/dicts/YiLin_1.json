@@ -215,7 +215,7 @@
   {
     "name": "character",
     "trans": [
-      "n. 性格；品质；角色；人物"
+      "n. 性格；人物；角色；文字"
     ],
     "usphone": "ˈkærəktər",
     "ukphone": "ˈkærəktə(r)"
@@ -239,8 +239,8 @@
   {
     "name": "junior",
     "trans": [
-      "adj. 资历浅的；下级的",
-      "n. 晚辈；年少者"
+      "adj. 初级的；年少的；地位低的",
+      "n. 年少者"
     ],
     "usphone": "ˈdʒuːniər",
     "ukphone": "ˈdʒuːniə(r)"
@@ -303,7 +303,7 @@
   {
     "name": "base",
     "trans": [
-      "n. 基础；根基",
+      "n. 基础；底部；总部",
       "v. 以…为基础"
     ],
     "usphone": "beɪs",
@@ -452,7 +452,7 @@
   {
     "name": "alarm",
     "trans": [
-      "n. 警报；报警器；惊恐"
+      "n. 警报；闹钟；惊恐"
     ],
     "usphone": "əˈlɑːm",
     "ukphone": "əˈlɑːm"
@@ -601,7 +601,8 @@
   {
     "name": "shoot",
     "trans": [
-      "v. 拍摄；射击；射中"
+      "v. 射击；投篮；拍摄；飞奔",
+      "n. 嫩芽"
     ],
     "usphone": "ʃuːt",
     "ukphone": "ʃuːt"
@@ -862,8 +863,8 @@
   {
     "name": "press",
     "trans": [
-      "v. 按；压",
-      "n. 新闻媒体"
+      "v. 按；压；敦促",
+      "n. 新闻界；报刊"
     ],
     "usphone": "pres",
     "ukphone": "pres"
@@ -1156,7 +1157,7 @@
   {
     "name": "recover",
     "trans": [
-      "v. 恢复；康复；找回；收回"
+      "v. 恢复；痊愈；找回"
     ],
     "usphone": "rɪˈkʌvər",
     "ukphone": "rɪˈkʌvə(r)"
@@ -1624,8 +1625,8 @@
   {
     "name": "crowd",
     "trans": [
-      "n. 人群；一群人",
-      "v. 挤满；拥挤"
+      "n. 人群；观众",
+      "v. 挤满"
     ],
     "usphone": "kraʊd",
     "ukphone": "kraʊd"
@@ -1805,8 +1806,8 @@
   {
     "name": "function",
     "trans": [
-      "n. 功能；职务；函数",
-      "v. 运行"
+      "n. 功能；作用；函数",
+      "v. 运行；起作用"
     ],
     "usphone": "ˈfʌŋkʃn",
     "ukphone": "ˈfʌŋkʃn"
@@ -1852,7 +1853,7 @@
   {
     "name": "within",
     "trans": [
-      "prep. 在…之内"
+      "prep. 在…之内；在…里面"
     ],
     "usphone": "wɪˈðɪn",
     "ukphone": "wɪˈðɪn"

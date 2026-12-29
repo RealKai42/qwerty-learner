@@ -37,7 +37,7 @@
     {
         "name": "have",
         "trans": [
-            "v. 有；吃；让",
+            "v. 有；吃；喝；让",
             "aux. 已经"
         ],
         "usphone": "[həv; əv; hæv]",
@@ -129,7 +129,7 @@
     {
         "name": "thin",
         "trans": [
-            "adj. 瘦的；薄的"
+            "adj. 瘦的；薄的；细的；稀的"
         ],
         "usphone": "[θɪn]",
         "ukphone": "[θɪn]"
@@ -138,6 +138,7 @@
         "name": "work",
         "trans": [
             "n. & v. 工作；上班",
+            "n. 作品",
             "v. 起作用；运转"
         ],
         "usphone": "[wɜːrk]",
@@ -179,8 +180,8 @@
     {
         "name": "walk",
         "trans": [
-            "n. 散步",
-            "v. 走；步行"
+            "v. 走；步行；遛",
+            "n. 散步"
         ],
         "usphone": "[wɔːk]",
         "ukphone": "[wɔːk]"
@@ -212,8 +213,8 @@
     {
         "name": "cook",
         "trans": [
-            "n. 厨师",
-            "v. 做饭；烹调"
+            "v. 做饭；烹调；煮",
+            "n. 厨师"
         ],
         "usphone": "[kʊk]",
         "ukphone": "[kʊk]"
@@ -238,7 +239,8 @@
     {
         "name": "film",
         "trans": [
-            "n. 电影；胶卷"
+            "n. 电影；胶卷；薄膜",
+            "v. 拍摄"
         ],
         "usphone": "[fɪlm]",
         "ukphone": "[fɪlm]"
@@ -278,7 +280,7 @@
     {
         "name": "know",
         "trans": [
-            "v. 知道；了解；熟悉"
+            "v. 知道；认识；了解"
         ],
         "usphone": "[noʊ]",
         "ukphone": "[nəʊ]"
@@ -287,7 +289,7 @@
         "name": "about",
         "trans": [
             "prep. 关于",
-            "adv. 大约"
+            "adv. 大约；到处"
         ],
         "usphone": "[əˈbaʊt]",
         "ukphone": "[əˈbaʊt]"
@@ -342,8 +344,7 @@
     {
         "name": "love",
         "trans": [
-            "n. & v. 爱；热爱",
-            "n. 亲爱的"
+            "n. & v. 爱；热爱；喜欢"
         ],
         "usphone": "[lʌv]",
         "ukphone": "[lʌv]"
@@ -368,8 +369,8 @@
     {
         "name": "place",
         "trans": [
-            "n. 地方；住处",
-            "v. 放置；名列前茅"
+            "n. 地方；场所；名次",
+            "v. 放置"
         ],
         "usphone": "[pleɪs]",
         "ukphone": "[pleɪs]"
@@ -402,7 +403,7 @@
     {
         "name": "great",
         "trans": [
-            "adj. 伟大的；极好的"
+            "adj. 伟大的；很棒的；巨大的"
         ],
         "usphone": "[ɡreɪt]",
         "ukphone": "[ɡreɪt]"
@@ -410,7 +411,7 @@
     {
         "name": "call",
         "trans": [
-            "v. 打电话；叫做；称呼",
+            "v. 打电话；叫做；喊；拜访",
             "n. 电话"
         ],
         "usphone": "[kɔːl]",
@@ -541,7 +542,8 @@
     {
         "name": "meet",
         "trans": [
-            "v. 遇见；满足"
+            "v. 遇见；会面；认识；满足",
+            "n. 运动会"
         ],
         "usphone": "[miːt]",
         "ukphone": "[miːt]"
@@ -606,7 +608,7 @@
     {
         "name": "year",
         "trans": [
-            "n. 年；年度；年级；学年"
+            "n. 年；年级；岁"
         ],
         "usphone": "[jɪr]",
         "ukphone": "[jɪə(r)]"
@@ -639,7 +641,7 @@
     {
         "name": "wonderful",
         "trans": [
-            "adj. 精彩的；美妙的"
+            "adj. 极好的；精彩的"
         ],
         "usphone": "[ˈwʌndərf(ə)l]",
         "ukphone": "[ˈwʌndəf(ə)l]"

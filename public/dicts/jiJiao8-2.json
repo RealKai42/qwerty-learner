@@ -44,7 +44,7 @@
   {
     "name": "rise",
     "trans": [
-      "v. 上升；增加；起立",
+      "v. 上升；增加；起立；发源",
       "n. 上升；增加"
     ],
     "usphone": "[raɪz]",
@@ -53,8 +53,7 @@
   {
     "name": "set",
     "trans": [
-      "v. 树立；设立",
-      "adj. 规定的",
+      "v. 放置；设定；（日）落",
       "n. 一套"
     ],
     "usphone": "[set]",
@@ -231,7 +230,7 @@
   {
     "name": "bar",
     "trans": [
-      "n. 酒吧；吧台；条；块"
+      "n. 酒吧；条；块；栅栏"
     ],
     "usphone": "[bɑːr]",
     "ukphone": "[bɑː(r)]"
@@ -247,8 +246,7 @@
   {
     "name": "push",
     "trans": [
-      "n. & v. 推；推开",
-      "v. 催促；逼迫"
+      "v. & n. 推；按；挤"
     ],
     "usphone": "[pʊʃ]",
     "ukphone": "[pʊʃ]"
@@ -282,9 +280,8 @@
   {
     "name": "low",
     "trans": [
-      "adj. 低的；低声的",
-      "adv. 低",
-      "n. 低点"
+      "adj. 低的；矮的；少的；低声的",
+      "adv. 低"
     ],
     "usphone": "[loʊ]",
     "ukphone": "[ləʊ]"
@@ -375,8 +372,8 @@
   {
     "name": "cover",
     "trans": [
-      "v. 盖住；覆盖；报道",
-      "n. 封面"
+      "v. 覆盖；盖住；报道；足够支付",
+      "n. 封面；罩子"
     ],
     "usphone": "[ˈkʌvər]",
     "ukphone": "[ˈkʌvə(r)]"
@@ -401,7 +398,7 @@
     "name": "pack",
     "trans": [
       "v. 打包；收拾",
-      "n. 包；一包"
+      "n. 包；一包；盒"
     ],
     "usphone": "[pæk]",
     "ukphone": "[pæk]"
@@ -444,8 +441,8 @@
   {
     "name": "bottom",
     "trans": [
-      "n. 底部",
-      "adj. 底部的"
+      "n. 底部；下端",
+      "adj. 最后的；底部的"
     ],
     "usphone": "[ˈbɑːtəm]",
     "ukphone": "[ˈbɒtəm]"
@@ -453,7 +450,7 @@
   {
     "name": "pleasant",
     "trans": [
-      "adj. 令人愉快的；和蔼可亲的"
+      "adj. 令人愉快的；友好的"
     ],
     "usphone": "[ˈpleznt]",
     "ukphone": "[ˈplez(ə)nt]"
@@ -614,7 +611,7 @@
   {
     "name": "shy",
     "trans": [
-      "adj. 害羞的；胆怯的"
+      "adj. 害羞的；腼腆的"
     ],
     "usphone": "[ʃaɪ]",
     "ukphone": "[ʃaɪ]"
@@ -649,8 +646,8 @@
   {
     "name": "living",
     "trans": [
-      "n. 生计；生活",
-      "adj. 活的；现存的"
+      "adj. 活着的；居住的",
+      "n. 生计；生活"
     ],
     "usphone": "[ˈlɪvɪŋ]",
     "ukphone": "[ˈlɪvɪŋ]"
@@ -666,7 +663,7 @@
   {
     "name": "seed",
     "trans": [
-      "n. 种子",
+      "n. 种子；籽",
       "v. 播种"
     ],
     "usphone": "[siːd]",
@@ -675,7 +672,7 @@
   {
     "name": "pot",
     "trans": [
-      "n. 花盆；盆；壶"
+      "n. 锅；壶；罐；花盆"
     ],
     "usphone": "[pɑːt]",
     "ukphone": "[pɒt]"
@@ -692,8 +689,8 @@
   {
     "name": "stem",
     "trans": [
-      "n. 茎",
-      "v. 源于；起因于"
+      "n. 茎；梗",
+      "v. 源于；阻止"
     ],
     "usphone": "[stem]",
     "ukphone": "[stem]"
@@ -833,7 +830,7 @@
   {
     "name": "lay",
     "trans": [
-      "v. 下蛋；产卵；放置；铺放"
+      "v. 放置；铺放；搁；下（蛋）"
     ],
     "usphone": "[leɪ]",
     "ukphone": "[leɪ]"
@@ -950,7 +947,7 @@
   {
     "name": "fool",
     "trans": [
-      "n. 傻瓜",
+      "n. 傻瓜；蠢人",
       "v. 愚弄；欺骗"
     ],
     "usphone": "[fuːl]",
@@ -1042,7 +1039,7 @@
   {
     "name": "cut",
     "trans": [
-      "v. 切；割；削减",
+      "v. 切；剪；割；削减",
       "n. 伤口"
     ],
     "usphone": "[kʌt]",
@@ -1183,7 +1180,7 @@
   {
     "name": "tablet",
     "trans": [
-      "n. 药片；平板电脑"
+      "n. 药片；平板电脑；碑"
     ],
     "usphone": "[ˈtæblət]",
     "ukphone": "[ˈtæblət]"
@@ -1240,7 +1237,8 @@
   {
     "name": "key",
     "trans": [
-      "n. 钥匙；关键；要点"
+      "n. 钥匙；关键；答案",
+      "adj. 关键的"
     ],
     "usphone": "[kiː]",
     "ukphone": "[kiː]"
@@ -1289,8 +1287,8 @@
   {
     "name": "press",
     "trans": [
-      "v. 按；压",
-      "n. 新闻媒体"
+      "v. 按；压；敦促",
+      "n. 新闻界；报刊"
     ],
     "usphone": "[pres]",
     "ukphone": "[pres]"
@@ -1306,7 +1304,7 @@
   {
     "name": "modern",
     "trans": [
-      "adj. 现代的；时髦的"
+      "adj. 现代的；新式的"
     ],
     "usphone": "[ˈmɑːdərn]",
     "ukphone": "[ˈmɒdn]"
@@ -1372,7 +1370,7 @@
   {
     "name": "advantage",
     "trans": [
-      "n. 好处；优势"
+      "n. 优势；好处；有利条件"
     ],
     "usphone": "[ədˈvæntɪdʒ]",
     "ukphone": "[ədˈvɑːntɪdʒ]"
@@ -1475,8 +1473,8 @@
   {
     "name": "pay",
     "trans": [
-      "v. 支付；付款",
-      "n. 工资；薪水"
+      "v. 付款；支付；给予",
+      "n. 工资"
     ],
     "usphone": "[peɪ]",
     "ukphone": "[peɪ]"
@@ -1552,7 +1550,7 @@
     "name": "tie",
     "trans": [
       "n. 领带；平局",
-      "v. 系好"
+      "v. 系；绑；拴"
     ],
     "usphone": "[taɪ]",
     "ukphone": "[taɪ]"
@@ -1560,7 +1558,7 @@
   {
     "name": "while",
     "trans": [
-      "conj. 当……的时候；虽然",
+      "conj. 当…的时候；然而；虽然",
       "n. 一会儿"
     ],
     "usphone": "[waɪl]",
@@ -1602,7 +1600,7 @@
   {
     "name": "position",
     "trans": [
-      "n. 位置；地点；职位；立场"
+      "n. 位置；姿势；职位；立场"
     ],
     "usphone": "[pəˈzɪʃn]",
     "ukphone": "[pəˈzɪʃn]"
@@ -1626,7 +1624,7 @@
   {
     "name": "account",
     "trans": [
-      "n. 账户；账目；叙述；说明"
+      "n. 账户；叙述；解释"
     ],
     "usphone": "[əˈkaʊnt]",
     "ukphone": "[əˈkaʊnt]"
@@ -1652,7 +1650,7 @@
   {
     "name": "appreciate",
     "trans": [
-      "v. 感激；感谢；欣赏；赏识"
+      "v. 感激；欣赏；理解"
     ],
     "usphone": "[əˈpriːʃieɪt]",
     "ukphone": "[əˈpriːʃieɪt]"
@@ -1804,7 +1802,7 @@
   {
     "name": "succeed",
     "trans": [
-      "v. 成功；接替；继承"
+      "v. 成功；达到目标；接替"
     ],
     "usphone": "[səkˈsiːd]",
     "ukphone": "[səkˈsiːd]"
@@ -1846,7 +1844,7 @@
   {
     "name": "thick",
     "trans": [
-      "adj. 厚的；粗的；浓的"
+      "adj. 厚的；粗的；浓的；茂密的"
     ],
     "usphone": "[θɪk]",
     "ukphone": "[θɪk]"
@@ -1864,7 +1862,7 @@
     "name": "lift",
     "trans": [
       "v. 举起；抬起",
-      "n. 电梯"
+      "n. 电梯；搭便车"
     ],
     "usphone": "[lɪft]",
     "ukphone": "[lɪft]"
@@ -1971,7 +1969,7 @@
   {
     "name": "spirit",
     "trans": [
-      "n. 情绪；心情；精神；斗志"
+      "n. 精神；情绪；勇气；风气"
     ],
     "usphone": "[ˈspɪrɪt]",
     "ukphone": "[ˈspɪrɪt]"
@@ -1979,7 +1977,7 @@
   {
     "name": "represent",
     "trans": [
-      "v. 代表；表示；描绘；表现"
+      "v. 代表；表示；象征"
     ],
     "usphone": "[ˌreprɪˈzent]",
     "ukphone": "[ˌreprɪˈzent]"
@@ -2028,7 +2026,7 @@
   {
     "name": "reflect",
     "trans": [
-      "v. 映出；反省；深思"
+      "v. 反映；反射；深思"
     ],
     "usphone": "[rɪˈflekt]",
     "ukphone": "[rɪˈflekt]"
@@ -2087,7 +2085,7 @@
   {
     "name": "influence",
     "trans": [
-      "n. 影响；势力",
+      "n. 影响；作用",
       "v. 影响"
     ],
     "usphone": "[ˈɪnfluəns]",
@@ -2174,7 +2172,7 @@
   {
     "name": "none",
     "trans": [
-      "pron. 没有人；一个也没有"
+      "pron. 没有人；一个也没有；毫无"
     ],
     "usphone": "[nʌn]",
     "ukphone": "[nʌn]"
@@ -2294,8 +2292,8 @@
   {
     "name": "Indian",
     "trans": [
-      "adj. 印度的",
-      "n. 印度人"
+      "adj. 印度的；印第安人的",
+      "n. 印度人；印第安人"
     ],
     "usphone": "[ˈɪndiən]",
     "ukphone": "[ˈɪndiən]"
@@ -2346,8 +2344,8 @@
   {
     "name": "spell",
     "trans": [
-      "v. 拼写；拼出",
-      "n. 一阵；一段时间"
+      "v. 拼写",
+      "n. 咒语；一段时间"
     ],
     "usphone": "[spel]",
     "ukphone": "[spel]"
@@ -2601,7 +2599,7 @@
     "name": "square",
     "trans": [
       "n. 广场；正方形；平方",
-      "adj. 正方形的"
+      "adj. 正方形的；平方的"
     ],
     "usphone": "[skwer]",
     "ukphone": "[skweə(r)]"
@@ -2685,7 +2683,7 @@
   {
     "name": "reduce",
     "trans": [
-      "v. 减少；降低"
+      "v. 减少；降低；缩小"
     ],
     "usphone": "[rɪˈduːs]",
     "ukphone": "[rɪˈdjuːs]"
@@ -2743,8 +2741,8 @@
   {
     "name": "waste",
     "trans": [
-      "v. 浪费；消耗",
-      "n. 废物"
+      "v. 浪费",
+      "n. 垃圾；废物；浪费"
     ],
     "usphone": "[weɪst]",
     "ukphone": "[weɪst]"
@@ -2760,8 +2758,8 @@
   {
     "name": "sink",
     "trans": [
-      "n. 水槽",
-      "v. 下沉；沉没"
+      "v. 下沉；沉没；下陷",
+      "n. 水槽"
     ],
     "usphone": "[sɪŋk]",
     "ukphone": "[sɪŋk]"
@@ -2777,7 +2775,7 @@
   {
     "name": "shut",
     "trans": [
-      "v. 关上；关闭",
+      "v. 关上；合上",
       "adj. 关闭的"
     ],
     "usphone": "[ʃʌt]",
@@ -2787,7 +2785,7 @@
     "name": "sort",
     "trans": [
       "n. 种类",
-      "v. 分类"
+      "v. 整理；分类"
     ],
     "usphone": "[sɔːrt]",
     "ukphone": "[sɔːt]"
@@ -2840,8 +2838,8 @@
   {
     "name": "litter",
     "trans": [
-      "v. 乱扔垃圾；乱丢",
-      "n. 垃圾；废弃物"
+      "n. 垃圾；猫砂",
+      "v. 乱扔垃圾"
     ],
     "usphone": "[ˈlɪtər]",
     "ukphone": "[ˈlɪtə(r)]"
@@ -2943,7 +2941,7 @@
   {
     "name": "die",
     "trans": [
-      "v. 死亡；去世；凋谢；枯萎"
+      "v. 死亡；消失；凋谢"
     ],
     "usphone": "[daɪ]",
     "ukphone": "[daɪ]"
@@ -3607,7 +3605,7 @@
   {
     "name": "go over to",
     "trans": [
-      "转向；投向"
+      "走到…那边；转向"
     ]
   },
   {

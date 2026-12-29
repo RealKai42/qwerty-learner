@@ -11,7 +11,7 @@
   {
     "name": "time",
     "trans": [
-      "n. 时间；次数；时代"
+      "n. 时间；次数；回；时代"
     ],
     "usphone": "[taɪm]",
     "ukphone": "[taɪm]"
@@ -54,7 +54,7 @@
   {
     "name": "toilet",
     "trans": [
-      "n. 厕所；盥洗室"
+      "n. 厕所；卫生间；马桶"
     ],
     "usphone": "[ˈtɔɪlət]",
     "ukphone": "[ˈtɔɪlət]"
@@ -241,9 +241,10 @@
   {
     "name": "well",
     "trans": [
-      "adv. 很好地；充分地",
-      "int. 好吧",
-      "adj. 健康的"
+      "adv. 很好地",
+      "int. 好吧；嗯",
+      "adj. 健康的",
+      "n. 井"
     ],
     "usphone": "[wel]",
     "ukphone": "[wel]"
@@ -251,7 +252,7 @@
   {
     "name": "class",
     "trans": [
-      "n. 班级；课；等级"
+      "n. 班级；课；全班同学；等级"
     ],
     "usphone": "[klæs]",
     "ukphone": "[klɑːs]"
@@ -259,7 +260,7 @@
   {
     "name": "ill",
     "trans": [
-      "adj. 生病的"
+      "adj. 生病的；不舒服的"
     ],
     "usphone": "[ɪl]",
     "ukphone": "[ɪl]"
@@ -284,7 +285,7 @@
   {
     "name": "word",
     "trans": [
-      "n. 单词；诺言"
+      "n. 单词；字；话；诺言"
     ],
     "usphone": "[wɜːrd]",
     "ukphone": "[wɜːd]"
@@ -317,7 +318,7 @@
   {
     "name": "spring",
     "trans": [
-      "n. 春天；弹簧",
+      "n. 春天；泉水；弹簧",
       "v. 跳起"
     ],
     "usphone": "[sprɪŋ]",
@@ -444,7 +445,7 @@
   {
     "name": "think",
     "trans": [
-      "v. 认为；觉得；考虑"
+      "v. 想；认为；考虑"
     ],
     "usphone": "[θɪŋk]",
     "ukphone": "[θɪŋk]"
@@ -452,8 +453,8 @@
   {
     "name": "can",
     "trans": [
-      "aux. 能；能够",
-      "n. 罐头；罐"
+      "aux. 能；会；可以",
+      "n. 罐头"
     ],
     "usphone": "[kən; kæn]",
     "ukphone": "[kən; kæn]"
@@ -504,7 +505,7 @@
   {
     "name": "give",
     "trans": [
-      "v. 给；捐赠"
+      "v. 给；送；提供"
     ],
     "usphone": "[ɡɪv]",
     "ukphone": "[ɡɪv]"
@@ -529,7 +530,7 @@
   {
     "name": "then",
     "trans": [
-      "adv. 然后；接着；那么；于是"
+      "adv. 然后；那时；当时；那么"
     ],
     "usphone": "[ðen]",
     "ukphone": "[ðen]"
@@ -537,7 +538,7 @@
   {
     "name": "put up",
     "trans": [
-      "提供；建造；举起；提高"
+      "举起；张贴；搭建；提供"
     ],
     "usphone": "ˌpʊt ˈʌp",
     "ukphone": "ˌpʊt ˈʌp"
@@ -554,7 +555,7 @@
   {
     "name": "little",
     "trans": [
-      "adj. 小的；很少的",
+      "adj. 小的；年幼的；少的",
       "adv. 很少",
       "pron. 少量"
     ],

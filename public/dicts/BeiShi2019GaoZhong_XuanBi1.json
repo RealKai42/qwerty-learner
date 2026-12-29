@@ -43,7 +43,7 @@
   {
     "name": "outgoing",
     "trans": [
-      "adj. 外向的；开朗的；即将卸任的"
+      "adj. 外向的；爱交际的"
     ],
     "usphone": "ˈaʊtɡoʊɪŋ",
     "ukphone": "ˈaʊtɡəʊɪŋ"
@@ -166,7 +166,7 @@
   {
     "name": "pour",
     "trans": [
-      "v. 倒；斟；倾泻；涌出"
+      "v. 倒；灌；倾泻"
     ],
     "usphone": "pɔːr",
     "ukphone": "pɔː(r)"
@@ -191,8 +191,7 @@
   {
     "name": "lack",
     "trans": [
-      "v. 缺乏；缺少",
-      "n. 缺乏"
+      "v. & n. 缺乏；没有；不足"
     ],
     "usphone": "læk",
     "ukphone": "læk"
@@ -258,7 +257,7 @@
   {
     "name": "access",
     "trans": [
-      "n. 进入；接近",
+      "n. 进入；通道；使用机会",
       "v. 访问；存取"
     ],
     "usphone": "ˈækses",
@@ -291,8 +290,8 @@
   {
     "name": "handle",
     "trans": [
-      "v. 处理",
-      "n. 把手"
+      "v. 处理；操作",
+      "n. 把手；柄"
     ],
     "usphone": "ˈhændl",
     "ukphone": "ˈhænd(ə)l"
@@ -308,8 +307,8 @@
   {
     "name": "upset",
     "trans": [
-      "adj. 心烦的；苦恼的",
-      "v. 使心烦；使烦恼"
+      "adj. 难过的；沮丧的；心烦的",
+      "v. 使难过"
     ],
     "usphone": "ˌʌpˈset",
     "ukphone": "ˌʌpˈset"
@@ -350,8 +349,7 @@
   {
     "name": "raise",
     "trans": [
-      "v. 提高；涨价；筹集",
-      "n. 加薪"
+      "v. 举起；提高；筹集；抚养"
     ],
     "usphone": "reɪz",
     "ukphone": "reɪz"
@@ -719,7 +717,7 @@
   {
     "name": "organise",
     "trans": [
-      "v. 组织；筹办"
+      "v. 组织；安排；筹办"
     ],
     "usphone": "ˈɔːrɡənaɪz",
     "ukphone": "ˈɔːɡənaɪz"
@@ -1088,7 +1086,7 @@
   {
     "name": "appreciate",
     "trans": [
-      "v. 感激；感谢；欣赏；赏识"
+      "v. 感激；欣赏；理解"
     ],
     "usphone": "əˈpriːʃieɪt",
     "ukphone": "əˈpriːʃieɪt"
@@ -1196,8 +1194,8 @@
   {
     "name": "reject",
     "trans": [
-      "v. 拒绝；驳回",
-      "n. 次品；废品"
+      "v. 拒绝；不接受",
+      "n. 次品"
     ],
     "usphone": "rɪˈdʒekt",
     "ukphone": "rɪˈdʒekt"
@@ -1381,7 +1379,7 @@
   {
     "name": "boil",
     "trans": [
-      "v. 沸腾；煮沸"
+      "v. 沸腾；烧开；煮"
     ],
     "usphone": "bɔɪl",
     "ukphone": "bɔɪl"
@@ -1477,7 +1475,7 @@
   {
     "name": "outstanding",
     "trans": [
-      "adj. 杰出的；突出的"
+      "adj. 杰出的；优秀的；突出的"
     ],
     "usphone": "aʊtˈstændɪŋ",
     "ukphone": "aʊtˈstændɪŋ"
@@ -1494,8 +1492,7 @@
   {
     "name": "normal",
     "trans": [
-      "adj. 正常的；标准的",
-      "n. 正常状态"
+      "adj. 正常的；一般的；标准的"
     ],
     "usphone": "ˈnɔːrml",
     "ukphone": "ˈnɔːm(ə)l"
@@ -1619,7 +1616,7 @@
   {
     "name": "discipline",
     "trans": [
-      "n. 纪律；自律；学科"
+      "n. 纪律；训练；学科"
     ],
     "usphone": "ˈdɪsəplɪn",
     "ukphone": "ˈdɪsəplɪn"
@@ -1825,8 +1822,8 @@
   {
     "name": "hunt",
     "trans": [
-      "v. 搜寻；寻找",
-      "n. 打猎；狩猎"
+      "v. 打猎；搜寻",
+      "n. 打猎"
     ],
     "usphone": "hʌnt",
     "ukphone": "hʌnt"
@@ -1909,7 +1906,7 @@
   {
     "name": "mass",
     "trans": [
-      "n. 一大堆；块；质量",
+      "n. 大量；团；质量",
       "adj. 大众的"
     ],
     "usphone": "mæs",
@@ -2061,8 +2058,8 @@
   {
     "name": "wrap",
     "trans": [
-      "v. 包；裹",
-      "n. 披肩；围巾"
+      "v. 包；裹；缠绕",
+      "n. 披肩"
     ],
     "usphone": "ræp",
     "ukphone": "ræp"
@@ -2310,7 +2307,7 @@
   {
     "name": "regular",
     "trans": [
-      "adj. 定期的；有规律的",
+      "adj. 有规律的；定期的；普通的",
       "n. 常客"
     ],
     "usphone": "ˈreɡjələr",
@@ -2415,7 +2412,7 @@
   {
     "name": "claim",
     "trans": [
-      "v. 声称；主张",
+      "v. 声称；认领",
       "n. 索赔；要求"
     ],
     "usphone": "kleɪm",

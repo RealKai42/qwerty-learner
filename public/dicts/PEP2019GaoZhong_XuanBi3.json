@@ -140,8 +140,8 @@
   {
     "name": "rank",
     "trans": [
-      "n. 等级；职位",
-      "v. 排名；列为"
+      "n. 等级；军衔",
+      "v. 排名"
     ],
     "usphone": "ræŋk",
     "ukphone": "ræŋk"
@@ -348,7 +348,7 @@
   {
     "name": "humble",
     "trans": [
-      "adj. 谦逊的；谦虚的；简陋的；朴素的"
+      "adj. 谦虚的；卑微的；简陋的"
     ],
     "usphone": "ˈhʌmbl",
     "ukphone": "ˈhʌmb(ə)l"
@@ -422,8 +422,8 @@
   {
     "name": "decline",
     "trans": [
-      "n. & v. 下降；减少",
-      "v. 拒绝；谢绝"
+      "v. & n. 下降；衰退",
+      "v. 谢绝"
     ],
     "usphone": "dɪˈklaɪn",
     "ukphone": "dɪˈklaɪn"
@@ -723,8 +723,7 @@
   {
     "name": "abuse",
     "trans": [
-      "n. 虐待；伤害",
-      "v. 滥用；妄用"
+      "n. & v. 虐待；滥用；辱骂"
     ],
     "usphone": "əˈbjuːs",
     "ukphone": "əˈbjuːs"
@@ -732,8 +731,7 @@
   {
     "name": "physical",
     "trans": [
-      "adj. 身体的；肉体的",
-      "n. 体检"
+      "adj. 身体的；物质的；物理的"
     ],
     "usphone": "ˈfɪzɪkl",
     "ukphone": "ˈfɪzɪk(ə)l"
@@ -823,7 +821,7 @@
   {
     "name": "negative",
     "trans": [
-      "adj. 消极的；否定的"
+      "adj. 消极的；负面的；否定的"
     ],
     "usphone": "ˈneɡətɪv",
     "ukphone": "ˈneɡətɪv"
@@ -855,7 +853,7 @@
   {
     "name": "discipline",
     "trans": [
-      "n. 纪律；自律；学科"
+      "n. 纪律；训练；学科"
     ],
     "usphone": "ˈdɪsəplɪn",
     "ukphone": "ˈdɪsəplɪn"
@@ -1207,8 +1205,8 @@
   {
     "name": "seal",
     "trans": [
-      "v. 密封；封好",
-      "n. 海豹"
+      "n. 海豹；印章",
+      "v. 密封"
     ],
     "usphone": "siːl",
     "ukphone": "siːl"
@@ -1332,7 +1330,7 @@
   {
     "name": "trend",
     "trans": [
-      "n. 潮流；趋势"
+      "n. 趋势；倾向；潮流"
     ],
     "usphone": "trend",
     "ukphone": "trend"
@@ -1564,7 +1562,7 @@
   {
     "name": "volume",
     "trans": [
-      "n. 音量；体积"
+      "n. 音量；体积；（书的）卷"
     ],
     "usphone": "ˈvɑːljuːm",
     "ukphone": "ˈvɒljuːm"
@@ -1647,8 +1645,7 @@
   {
     "name": "fine",
     "trans": [
-      "adj. 好的；健康的",
-      "adv. 很好地",
+      "adj. 好的；晴朗的；健康的",
       "n. 罚款"
     ],
     "usphone": "faɪn",
@@ -1836,8 +1833,8 @@
   {
     "name": "sink",
     "trans": [
-      "n. 水槽",
-      "v. 下沉；沉没"
+      "v. 下沉；沉没；下陷",
+      "n. 水槽"
     ],
     "usphone": "sɪŋk",
     "ukphone": "sɪŋk"
@@ -2126,7 +2123,7 @@
   {
     "name": "rough",
     "trans": [
-      "adj. 粗糙的；粗略的；大致的"
+      "adj. 粗糙的；崎岖的；粗略的；艰难的"
     ],
     "usphone": "rʌf",
     "ukphone": "rʌf"
@@ -2576,7 +2573,7 @@
   {
     "name": "delicate",
     "trans": [
-      "adj. 易碎的；娇弱的；微妙的"
+      "adj. 精致的；易碎的；娇弱的；微妙的"
     ],
     "usphone": "ˈdelɪkət",
     "ukphone": "ˈdelɪkət"
@@ -2601,7 +2598,7 @@
     "name": "utter",
     "trans": [
       "v. 说出；发出",
-      "adj. 彻底的"
+      "adj. 完全的"
     ],
     "usphone": "ˈʌtər",
     "ukphone": "ˈʌtə(r)"
@@ -2650,8 +2647,8 @@
   {
     "name": "blank",
     "trans": [
-      "adj. 空白的；空的",
-      "n. 空格；空白"
+      "adj. 空白的；茫然的",
+      "n. 空格"
     ],
     "usphone": "blæŋk",
     "ukphone": "blæŋk"
@@ -2759,7 +2756,7 @@
   {
     "name": "seed",
     "trans": [
-      "n. 种子",
+      "n. 种子；籽",
       "v. 播种"
     ],
     "usphone": "siːd",
@@ -2802,7 +2799,7 @@
   {
     "name": "polish",
     "trans": [
-      "v. 擦亮",
+      "v. 擦亮；润色",
       "n. 上光剂"
     ],
     "usphone": "ˈpoʊlɪʃ",

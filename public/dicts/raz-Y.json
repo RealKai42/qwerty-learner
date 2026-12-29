@@ -176,8 +176,8 @@
   {
     "name": "upset",
     "trans": [
-      "adj. 心烦的；苦恼的",
-      "v. 使心烦；使烦恼"
+      "adj. 难过的；沮丧的；心烦的",
+      "v. 使难过"
     ],
     "usphone": "ʌpˈset",
     "ukphone": "ʌpˈset"
@@ -217,8 +217,8 @@
   {
     "name": "fancy",
     "trans": [
-      "adj. 高档的；昂贵的",
-      "v. 喜欢"
+      "v. 想要；喜欢",
+      "adj. 昂贵的；花哨的"
     ],
     "usphone": "ˈfænsi",
     "ukphone": "ˈfænsi"
@@ -226,7 +226,7 @@
   {
     "name": "message",
     "trans": [
-      "n. 消息；信息"
+      "n. 消息；信息；主题思想"
     ],
     "usphone": "ˈmesɪdʒ",
     "ukphone": "ˈmesɪdʒ"
@@ -372,7 +372,7 @@
   {
     "name": "humble",
     "trans": [
-      "adj. 谦逊的；谦虚的；简陋的；朴素的"
+      "adj. 谦虚的；卑微的；简陋的"
     ],
     "usphone": "ˈhʌmbl",
     "ukphone": "ˈhʌmbl"
@@ -617,7 +617,7 @@
   {
     "name": "composition",
     "trans": [
-      "n. 作文；作品；构成；成分"
+      "n. 作文；作品；作曲；构成"
     ],
     "usphone": "ˌkɒmpəˈzɪʃn",
     "ukphone": "ˌkɒmpəˈzɪʃn"
@@ -988,8 +988,8 @@
   {
     "name": "reserve",
     "trans": [
-      "v. 预订",
-      "n. 储备"
+      "v. 预订；保留",
+      "n. 储备；保护区"
     ],
     "usphone": "rɪˈzɜːv",
     "ukphone": "rɪˈzɜːv"
@@ -1141,7 +1141,7 @@
   {
     "name": "spirit",
     "trans": [
-      "n. 情绪；心情；精神；斗志"
+      "n. 精神；情绪；勇气；风气"
     ],
     "usphone": "ˈspɪrɪt",
     "ukphone": "ˈspɪrɪt"
@@ -1247,7 +1247,7 @@
   {
     "name": "preserve",
     "trans": [
-      "v. 保存；保护",
+      "v. 保存；保护；维持",
       "n. 保护区"
     ],
     "usphone": "prɪˈzɜːv",
@@ -1442,7 +1442,7 @@
   {
     "name": "unsustainable",
     "trans": [
-      "adj. 站不住脚的"
+      "adj. 不可持续的；难以维持的"
     ],
     "usphone": "ˌʌnsəˈsteɪnəbl",
     "ukphone": "ˌʌnsəˈsteɪnəbl"
@@ -1466,7 +1466,8 @@
   {
     "name": "plot",
     "trans": [
-      "n. 故事情节；密谋；计划"
+      "n. 情节；密谋",
+      "v. 密谋；绘制"
     ],
     "usphone": "plɒt",
     "ukphone": "plɒt"
@@ -2327,7 +2328,7 @@
   {
     "name": "play",
     "trans": [
-      "v. 玩；玩耍；演奏",
+      "v. 玩；打（球）；演奏；播放",
       "n. 戏剧"
     ],
     "usphone": "pleɪ",
@@ -3217,8 +3218,9 @@
   {
     "name": "cross",
     "trans": [
-      "v. 横穿；穿过",
-      "n. 十字架"
+      "v. 穿过；横穿",
+      "n. 十字架；叉号",
+      "adj. 生气的"
     ],
     "usphone": "krɒs",
     "ukphone": "krɒs"
@@ -3324,8 +3326,8 @@
   {
     "name": "survey",
     "trans": [
-      "n. 调查",
-      "v. 俯瞰"
+      "n. 调查；勘测；概述",
+      "v. 调查；审视"
     ],
     "usphone": "ˈsɜːveɪ",
     "ukphone": "ˈsɜːveɪ"
@@ -3392,7 +3394,7 @@
   {
     "name": "rush",
     "trans": [
-      "v. 冲；奔",
+      "v. 冲；奔；急促",
       "n. 匆忙"
     ],
     "usphone": "rʌʃ",

@@ -75,7 +75,7 @@
   {
     "name": "preserve",
     "trans": [
-      "v. 保存；保护",
+      "v. 保存；保护；维持",
       "n. 保护区"
     ],
     "usphone": "prɪˈzɜːv",
@@ -657,7 +657,8 @@
     "name": "mine",
     "trans": [
       "pron. 我的",
-      "n. 矿；矿山"
+      "n. 矿；矿山",
+      "v. 开采"
     ],
     "usphone": "maɪn",
     "ukphone": "maɪn"
@@ -682,7 +683,7 @@
   {
     "name": "vehicle",
     "trans": [
-      "n. 车辆；媒介；手段"
+      "n. 车辆；交通工具；媒介"
     ],
     "usphone": "ˈviːəkl",
     "ukphone": "ˈviːəkl"
@@ -730,8 +731,8 @@
   {
     "name": "object",
     "trans": [
-      "v. 反对",
-      "n. 物体"
+      "n. 物体；目标；宾语",
+      "v. 反对"
     ],
     "usphone": "ˈɒbdʒɪkt",
     "ukphone": "ˈɒbdʒɪkt"
@@ -739,8 +740,8 @@
   {
     "name": "pitch",
     "trans": [
-      "v. 搭帐篷；扎营",
-      "n. 音高"
+      "n. 球场；音高",
+      "v. 投球；搭（帐篷）"
     ],
     "usphone": "pɪtʃ",
     "ukphone": "pɪtʃ"
@@ -990,7 +991,7 @@
   {
     "name": "shock",
     "trans": [
-      "n. 震惊；休克",
+      "n. 震惊；电击",
       "v. 使震惊"
     ],
     "usphone": "ʃɒk",
@@ -1031,7 +1032,7 @@
   {
     "name": "mild",
     "trans": [
-      "adj. 温和的；轻微的"
+      "adj. 温和的；暖和的；轻微的；味淡的"
     ],
     "usphone": "maɪld",
     "ukphone": "maɪld"
@@ -1192,7 +1193,7 @@
   {
     "name": "claim",
     "trans": [
-      "v. 声称；主张",
+      "v. 声称；认领",
       "n. 索赔；要求"
     ],
     "usphone": "kleɪm",
@@ -1340,7 +1341,7 @@
   {
     "name": "program",
     "trans": [
-      "n. 程序；计划；方案"
+      "n. 程序；节目；计划"
     ],
     "usphone": "ˈprəʊɡræm",
     "ukphone": "ˈprəʊɡræm"
@@ -1566,7 +1567,7 @@
   {
     "name": "discipline",
     "trans": [
-      "n. 纪律；自律；学科"
+      "n. 纪律；训练；学科"
     ],
     "usphone": "ˈdɪsəplɪn",
     "ukphone": "ˈdɪsəplɪn"
@@ -1614,7 +1615,7 @@
   {
     "name": "observe",
     "trans": [
-      "v. 观察；遵守"
+      "v. 观察；注意到；遵守"
     ],
     "usphone": "əbˈzɜːv",
     "ukphone": "əbˈzɜːv"
@@ -1654,8 +1655,8 @@
   {
     "name": "sign",
     "trans": [
-      "n. 标志；迹象",
-      "v. 签名；签署"
+      "n. 标志；符号；迹象",
+      "v. 签名"
     ],
     "usphone": "saɪn",
     "ukphone": "saɪn"
@@ -1946,7 +1947,7 @@
   {
     "name": "lost",
     "trans": [
-      "adj. 迷路的；丢失的",
+      "adj. 迷路的；丢失的；不复存在的",
       "v. 失去（lose 的过去式）"
     ],
     "usphone": "lɒst",
@@ -2516,7 +2517,7 @@
   {
     "name": "account",
     "trans": [
-      "n. 账户；账目；叙述；说明"
+      "n. 账户；叙述；解释"
     ],
     "usphone": "əˈkaʊnt",
     "ukphone": "əˈkaʊnt"
@@ -2540,7 +2541,7 @@
   {
     "name": "interest",
     "trans": [
-      "n. 兴趣；利息",
+      "n. 兴趣；爱好；利息",
       "v. 使感兴趣"
     ],
     "usphone": "ˈɪntrəst; ˈɪntrest",
@@ -2631,7 +2632,7 @@
   {
     "name": "range",
     "trans": [
-      "n. 一系列；种类；山脉",
+      "n. 范围；一系列；山脉",
       "v. 在…之间变动"
     ],
     "usphone": "reɪndʒ",
@@ -2754,7 +2755,7 @@
   {
     "name": "double",
     "trans": [
-      "adj. 两倍的",
+      "adj. 两倍的；双的",
       "v. 加倍"
     ],
     "usphone": "ˈdʌbl",
@@ -2853,7 +2854,7 @@
   {
     "name": "fail",
     "trans": [
-      "v. 不及格；失败；衰退；减弱"
+      "v. 失败；不及格；未能"
     ],
     "usphone": "feɪl",
     "ukphone": "feɪl"
@@ -2917,8 +2918,7 @@
   {
     "name": "crop",
     "trans": [
-      "n. 农作物；庄稼",
-      "v. 修剪；剪短"
+      "n. 庄稼；收成"
     ],
     "usphone": "krɒp",
     "ukphone": "krɒp"
@@ -3328,7 +3328,7 @@
     "name": "utter",
     "trans": [
       "v. 说出；发出",
-      "adj. 彻底的"
+      "adj. 完全的"
     ],
     "usphone": "ˈʌtə(r)",
     "ukphone": "ˈʌtə(r)"

@@ -129,8 +129,8 @@
     {
         "name": "no",
         "trans": [
-            "adj. 没有的",
-            "adv. 不"
+            "adv. 不；不是",
+            "adj. 没有"
         ],
         "usphone": "[noʊ]",
         "ukphone": "[nəʊ]"
@@ -138,8 +138,8 @@
     {
         "name": "in",
         "trans": [
-            "prep. 在…里",
-            "adv. 在家"
+            "prep. 在…里；用；穿着",
+            "adv. 在家；进入"
         ],
         "usphone": "[ɪn]",
         "ukphone": "[ɪn]"
@@ -148,7 +148,7 @@
         "name": "on",
         "trans": [
             "prep. 在…上；关于",
-            "adv. 开着"
+            "adv. 开着；继续"
         ],
         "usphone": "[ɑːn]",
         "ukphone": "[ɒn]"
@@ -233,7 +233,7 @@
         "name": "bear",
         "trans": [
             "n. 熊",
-            "v. 忍受；承担"
+            "v. 忍受；承担；生（孩子）"
         ],
         "usphone": "[ber]",
         "ukphone": "[beə(r)]"
@@ -477,7 +477,7 @@
         "name": "like",
         "trans": [
             "v. 喜欢",
-            "prep. 像"
+            "prep. 像；例如"
         ],
         "usphone": "[laɪk]",
         "ukphone": "[laɪk]"
@@ -485,7 +485,7 @@
     {
         "name": "good",
         "trans": [
-            "adj. 好的；有益的",
+            "adj. 好的；擅长的",
             "n. 好处；利益"
         ],
         "usphone": "[ɡʊd]",
@@ -632,7 +632,7 @@
         "name": "please",
         "trans": [
             "int. 请",
-            "v. 使满意；使高兴"
+            "v. 使高兴；使满意"
         ],
         "usphone": "[pliːz]",
         "ukphone": "[pliːz]"

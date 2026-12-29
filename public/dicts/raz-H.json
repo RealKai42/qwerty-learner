@@ -51,8 +51,8 @@
   {
     "name": "score",
     "trans": [
-      "n. 分数；得分",
-      "v. 得分；进球"
+      "n. 分数；成绩；得分",
+      "v. 得分"
     ],
     "usphone": "skɔː(r)",
     "ukphone": "skɔː(r)"
@@ -231,8 +231,7 @@
   {
     "name": "normal",
     "trans": [
-      "adj. 正常的；标准的",
-      "n. 正常状态"
+      "adj. 正常的；一般的；标准的"
     ],
     "usphone": "ˈnɔːml",
     "ukphone": "ˈnɔːml"
@@ -396,7 +395,7 @@
   {
     "name": "organize",
     "trans": [
-      "v. 组织；整理"
+      "v. 组织；安排；整理"
     ],
     "usphone": "ˈɔːɡənaɪz",
     "ukphone": "ˈɔːɡənaɪz"
@@ -461,8 +460,8 @@
   {
     "name": "shelter",
     "trans": [
-      "v. 躲避",
-      "n. 避难所"
+      "n. 庇护；避难所",
+      "v. 躲避；庇护"
     ],
     "usphone": "ˈʃeltə(r)",
     "ukphone": "ˈʃeltə(r)"
@@ -660,7 +659,7 @@
   {
     "name": "hiking",
     "trans": [
-      "n. 徒步旅行（hike 的 ing 形式）"
+      "n. 徒步旅行；远足"
     ],
     "usphone": "ˈhaɪkɪŋ",
     "ukphone": "ˈhaɪkɪŋ"
@@ -676,7 +675,7 @@
   {
     "name": "practice",
     "trans": [
-      "n. 实践；实行",
+      "n. 练习；实践",
       "v. 练习"
     ],
     "usphone": "ˈpræktɪs",
@@ -761,7 +760,7 @@
   {
     "name": "lost",
     "trans": [
-      "adj. 迷路的；丢失的",
+      "adj. 迷路的；丢失的；不复存在的",
       "v. 失去（lose 的过去式）"
     ],
     "usphone": "lɒst",
@@ -770,8 +769,8 @@
   {
     "name": "trick",
     "trans": [
-      "v. 欺骗；哄骗",
-      "n. 花招；窍门"
+      "n. 诡计；戏法；窍门",
+      "v. 欺骗"
     ],
     "usphone": "trɪk",
     "ukphone": "trɪk"
@@ -887,7 +886,7 @@
     "name": "fair",
     "trans": [
       "adj. 公平的；合理的；白皙的",
-      "n. 集市"
+      "n. 集市；展览会"
     ],
     "usphone": "feə(r)",
     "ukphone": "feə(r)"
@@ -903,7 +902,7 @@
   {
     "name": "march",
     "trans": [
-      "v. 行进；前进",
+      "v. 行进；行军",
       "n. 游行；示威"
     ],
     "usphone": "mɑːtʃ",
@@ -929,8 +928,8 @@
   {
     "name": "separate",
     "trans": [
-      "v. 使分开；划分",
-      "adj. 单独的"
+      "adj. 单独的；不同的",
+      "v. 使分开"
     ],
     "usphone": "ˈseprət",
     "ukphone": "ˈseprət"
@@ -970,8 +969,8 @@
   {
     "name": "struggle",
     "trans": [
-      "v. 挣扎；吃力地努力",
-      "n. 斗争；奋斗"
+      "v. 挣扎；奋斗；努力",
+      "n. 斗争"
     ],
     "usphone": "ˈstrʌɡl",
     "ukphone": "ˈstrʌɡl"
@@ -1062,7 +1061,7 @@
   {
     "name": "boil",
     "trans": [
-      "v. 沸腾；煮沸"
+      "v. 沸腾；烧开；煮"
     ],
     "usphone": "bɔɪl",
     "ukphone": "bɔɪl"
@@ -1104,9 +1103,10 @@
   {
     "name": "well",
     "trans": [
-      "adv. 很好地；充分地",
-      "int. 好吧",
-      "adj. 健康的"
+      "adv. 很好地",
+      "int. 好吧；嗯",
+      "adj. 健康的",
+      "n. 井"
     ],
     "usphone": "wel",
     "ukphone": "wel"
@@ -1473,7 +1473,7 @@
   {
     "name": "tube",
     "trans": [
-      "n. 管；软管"
+      "n. 管；软管；地铁"
     ],
     "usphone": "tjuːb",
     "ukphone": "tjuːb"
@@ -1490,7 +1490,7 @@
   {
     "name": "base",
     "trans": [
-      "n. 基础；根基",
+      "n. 基础；底部；总部",
       "v. 以…为基础"
     ],
     "usphone": "beɪs",
@@ -1516,7 +1516,8 @@
   {
     "name": "meet",
     "trans": [
-      "v. 遇见；满足"
+      "v. 遇见；会面；认识；满足",
+      "n. 运动会"
     ],
     "usphone": "miːt",
     "ukphone": "miːt"
@@ -1541,7 +1542,7 @@
   {
     "name": "capital",
     "trans": [
-      "n. 首都；省会；资金"
+      "n. 首都；省会；大写字母；资金"
     ],
     "usphone": "ˈkæpɪtl",
     "ukphone": "ˈkæpɪtl"
@@ -1793,7 +1794,7 @@
     "name": "flood",
     "trans": [
       "n. 洪水；大量",
-      "v. 淹没"
+      "v. 淹没；泛滥"
     ],
     "usphone": "flʌd",
     "ukphone": "flʌd"
@@ -1834,8 +1835,8 @@
   {
     "name": "cheer",
     "trans": [
-      "n. & v. 欢呼；喝彩",
-      "v. 使高兴；使振奋"
+      "v. 欢呼；加油；使振奋",
+      "n. 欢呼声"
     ],
     "usphone": "tʃɪə(r)",
     "ukphone": "tʃɪə(r)"
@@ -1851,7 +1852,7 @@
   {
     "name": "sweet",
     "trans": [
-      "adj. 甜的；甜美的；亲切的",
+      "adj. 甜的；可爱的；芳香的；贴心的",
       "n. 糖果"
     ],
     "usphone": "swiːt",
@@ -1869,7 +1870,7 @@
   {
     "name": "traffic",
     "trans": [
-      "n. 交通；运输"
+      "n. 交通；来往车辆"
     ],
     "usphone": "ˈtræfɪk",
     "ukphone": "ˈtræfɪk"
@@ -1926,8 +1927,7 @@
   {
     "name": "love",
     "trans": [
-      "n. & v. 爱；热爱",
-      "n. 亲爱的"
+      "n. & v. 爱；热爱；喜欢"
     ],
     "usphone": "lʌv",
     "ukphone": "lʌv"
@@ -1983,7 +1983,7 @@
   {
     "name": "understand",
     "trans": [
-      "v. 理解；懂；明白"
+      "v. 理解；懂；领会"
     ],
     "usphone": "ˌʌndəˈstænd",
     "ukphone": "ˌʌndəˈstænd"
@@ -1991,8 +1991,8 @@
   {
     "name": "upset",
     "trans": [
-      "adj. 心烦的；苦恼的",
-      "v. 使心烦；使烦恼"
+      "adj. 难过的；沮丧的；心烦的",
+      "v. 使难过"
     ],
     "usphone": "ʌpˈset",
     "ukphone": "ʌpˈset"
@@ -2033,8 +2033,8 @@
   {
     "name": "support",
     "trans": [
-      "n. 支持；帮助",
-      "v. 支撑；资助"
+      "n. & v. 支持；帮助",
+      "v. 支撑；供养"
     ],
     "usphone": "səˈpɔːt",
     "ukphone": "səˈpɔːt"
@@ -2082,7 +2082,7 @@
   {
     "name": "check out",
     "trans": [
-      "检查；结账离开"
+      "查看；结账离开；借出"
     ],
     "usphone": "tʃek aʊt",
     "ukphone": "tʃek aʊt"
@@ -2090,7 +2090,7 @@
   {
     "name": "due",
     "trans": [
-      "adj. 预期的；到期的；应有的；应得的"
+      "adj. 到期的；预期的；由于…的"
     ],
     "usphone": "djuː",
     "ukphone": "djuː"
@@ -2115,7 +2115,7 @@
   {
     "name": "clue",
     "trans": [
-      "n. 线索"
+      "n. 线索；提示"
     ],
     "usphone": "kluː",
     "ukphone": "kluː"
@@ -2211,7 +2211,7 @@
   {
     "name": "smell",
     "trans": [
-      "n. 气味；臭味",
+      "n. 气味；嗅觉",
       "v. 闻；散发气味"
     ],
     "usphone": "smel",
@@ -2353,8 +2353,8 @@
   {
     "name": "fancy",
     "trans": [
-      "adj. 高档的；昂贵的",
-      "v. 喜欢"
+      "v. 想要；喜欢",
+      "adj. 昂贵的；花哨的"
     ],
     "usphone": "ˈfænsi",
     "ukphone": "ˈfænsi"
@@ -2444,7 +2444,7 @@
   {
     "name": "lot",
     "trans": [
-      "n. 许多"
+      "n. 许多；大量"
     ],
     "usphone": "lɒt",
     "ukphone": "lɒt"
@@ -2501,8 +2501,8 @@
   {
     "name": "spell",
     "trans": [
-      "v. 拼写；拼出",
-      "n. 一阵；一段时间"
+      "v. 拼写",
+      "n. 咒语；一段时间"
     ],
     "usphone": "spel",
     "ukphone": "spel"
@@ -2690,7 +2690,8 @@
   {
     "name": "reach",
     "trans": [
-      "v. 达到；抵达；够到；伸手"
+      "v. 到达；达到；够到；伸手",
+      "n. 河段"
     ],
     "usphone": "riːtʃ",
     "ukphone": "riːtʃ"
@@ -2715,7 +2716,7 @@
   {
     "name": "fan",
     "trans": [
-      "n. 风扇；迷；爱好者"
+      "n. 迷；粉丝；风扇"
     ],
     "usphone": "fæn",
     "ukphone": "fæn"
@@ -2765,7 +2766,8 @@
   {
     "name": "shoot",
     "trans": [
-      "v. 拍摄；射击；射中"
+      "v. 射击；投篮；拍摄；飞奔",
+      "n. 嫩芽"
     ],
     "usphone": "ʃuːt",
     "ukphone": "ʃuːt"
@@ -2855,7 +2857,7 @@
   {
     "name": "spirit",
     "trans": [
-      "n. 情绪；心情；精神；斗志"
+      "n. 精神；情绪；勇气；风气"
     ],
     "usphone": "ˈspɪrɪt",
     "ukphone": "ˈspɪrɪt"
@@ -2904,7 +2906,7 @@
   {
     "name": "stroke",
     "trans": [
-      "n. 中风；突然发作；划水",
+      "n. 笔画；划水；击；中风",
       "v. 抚摸"
     ],
     "usphone": "strəʊk",
@@ -3120,7 +3122,7 @@
   {
     "name": "line",
     "trans": [
-      "n. 排队；队列；线；路线"
+      "n. 线；队列；路线；便条"
     ],
     "usphone": "laɪn",
     "ukphone": "laɪn"
@@ -3152,8 +3154,8 @@
   {
     "name": "control",
     "trans": [
-      "v. 控制；抑制",
-      "n. 操纵装置"
+      "v. 控制；掌管",
+      "n. 控制"
     ],
     "usphone": "kənˈtrəʊl",
     "ukphone": "kənˈtrəʊl"
@@ -3161,8 +3163,9 @@
   {
     "name": "cross",
     "trans": [
-      "v. 横穿；穿过",
-      "n. 十字架"
+      "v. 穿过；横穿",
+      "n. 十字架；叉号",
+      "adj. 生气的"
     ],
     "usphone": "krɒs",
     "ukphone": "krɒs"

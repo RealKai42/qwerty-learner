@@ -2,7 +2,7 @@
   {
     "name": "for",
     "trans": [
-      "prep. 为了；为；对于",
+      "prep. 为了；给；对于",
       "conj. 因为"
     ],
     "usphone": "[fər; fɔːr]",
@@ -27,7 +27,7 @@
   {
     "name": "then",
     "trans": [
-      "adv. 然后；接着；那么；于是"
+      "adv. 然后；那时；当时；那么"
     ],
     "usphone": "[ðen]",
     "ukphone": "[ðen]"
@@ -90,7 +90,7 @@
   {
     "name": "give",
     "trans": [
-      "v. 给；捐赠"
+      "v. 给；送；提供"
     ],
     "usphone": "[ɡɪv]",
     "ukphone": "[ɡɪv]"
@@ -98,7 +98,7 @@
   {
     "name": "festival",
     "trans": [
-      "n. 节日；音乐节；艺术节"
+      "n. 节日；艺术节；会演"
     ],
     "usphone": "[ˈfestɪvl]",
     "ukphone": "[ˈfestɪv(ə)l]"
@@ -106,7 +106,7 @@
   {
     "name": "scary",
     "trans": [
-      "adj. 吓人的；可怕的"
+      "adj. 可怕的；恐怖的"
     ],
     "usphone": "[ˈskeri]",
     "ukphone": "[ˈskeəri]"
@@ -115,7 +115,7 @@
     "name": "mask",
     "trans": [
       "n. 口罩；面具",
-      "v. 掩饰"
+      "v. 伪装；掩饰"
     ],
     "usphone": "[mæsk]",
     "ukphone": "[mɑːsk]"
@@ -206,7 +206,7 @@
   {
     "name": "to",
     "trans": [
-      "prep. 到；向；给；对"
+      "prep. 到；向；朝；给；对"
     ],
     "usphone": "[tə; tu; tuː]",
     "ukphone": "[tə]"
@@ -224,7 +224,8 @@
     "name": "mine",
     "trans": [
       "pron. 我的",
-      "n. 矿；矿山"
+      "n. 矿；矿山",
+      "v. 开采"
     ],
     "usphone": "[maɪn]",
     "ukphone": "[maɪn]"
@@ -296,8 +297,8 @@
   {
     "name": "still",
     "trans": [
-      "adv. 仍然",
-      "adj. 静止的；不动的"
+      "adv. 还；仍然",
+      "adj. 静止的"
     ],
     "usphone": "[stɪl]",
     "ukphone": "[stɪl]"
@@ -305,9 +306,10 @@
   {
     "name": "well",
     "trans": [
-      "adv. 很好地；充分地",
-      "int. 好吧",
-      "adj. 健康的"
+      "adv. 很好地",
+      "int. 好吧；嗯",
+      "adj. 健康的",
+      "n. 井"
     ],
     "usphone": "[wel]",
     "ukphone": "[wel]"
@@ -324,7 +326,7 @@
   {
     "name": "true",
     "trans": [
-      "adj. 真的；正确的",
+      "adj. 真的；正确的；忠诚的",
       "adv. 真实地"
     ],
     "usphone": "[truː]",
@@ -349,7 +351,7 @@
   {
     "name": "point",
     "trans": [
-      "n. 要点；论点；得分",
+      "n. 点；要点；得分；时刻",
       "v. 指"
     ],
     "usphone": "[pɔɪnt]",
@@ -358,7 +360,7 @@
   {
     "name": "fan",
     "trans": [
-      "n. 风扇；迷；爱好者"
+      "n. 迷；粉丝；风扇"
     ],
     "usphone": "[fæn]",
     "ukphone": "[fæn]"
@@ -390,8 +392,8 @@
   {
     "name": "show",
     "trans": [
-      "n. 表演",
-      "v. 显示"
+      "v. 给…看；展示；显示",
+      "n. 表演；节目"
     ],
     "usphone": "[ʃoʊ]",
     "ukphone": "[ʃəʊ]"
@@ -434,7 +436,7 @@
     "name": "fire",
     "trans": [
       "n. 火；火灾",
-      "v. 解雇；开除"
+      "v. 开火；解雇"
     ],
     "usphone": "[ˈfaɪər]",
     "ukphone": "[ˈfaɪə(r)]"
@@ -502,7 +504,7 @@
   {
     "name": "line",
     "trans": [
-      "n. 排队；队列；线；路线"
+      "n. 线；队列；路线；便条"
     ],
     "usphone": "[laɪn]",
     "ukphone": "[laɪn]"
@@ -521,7 +523,7 @@
     "trans": [
       "n. 过去",
       "adj. 过去的",
-      "prep. 经过；超过",
+      "prep. 经过；晚于",
       "adv. 经过"
     ],
     "usphone": "[pæst]",
@@ -530,7 +532,8 @@
   {
     "name": "miss",
     "trans": [
-      "v. 错过；漏掉；想念；怀念"
+      "v. 错过；想念",
+      "n. 小姐；（女）老师"
     ],
     "usphone": "[mɪs]",
     "ukphone": "[mɪs]"
@@ -572,8 +575,8 @@
   {
     "name": "break",
     "trans": [
-      "v. 打破；弄坏",
-      "n. 休息；间歇"
+      "v. 打破；弄坏；中断；违反",
+      "n. 休息"
     ],
     "usphone": "[breɪk]",
     "ukphone": "[breɪk]"
@@ -590,7 +593,7 @@
   {
     "name": "think",
     "trans": [
-      "v. 认为；觉得；考虑"
+      "v. 想；认为；考虑"
     ],
     "usphone": "[θɪŋk]",
     "ukphone": "[θɪŋk]"

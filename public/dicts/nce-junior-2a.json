@@ -172,7 +172,7 @@
   {
     "name": "visit",
     "trans": [
-      "v. & n. 参观；拜访"
+      "v. & n. 参观；拜访；看望"
     ],
     "usphone": "ˈvɪzɪt",
     "ukphone": "ˈvɪzɪt"
@@ -270,7 +270,7 @@
   {
     "name": "spirit",
     "trans": [
-      "n. 情绪；心情；精神；斗志"
+      "n. 精神；情绪；勇气；风气"
     ],
     "usphone": "ˈspɪrɪt",
     "ukphone": "ˈspɪrɪt"
@@ -278,7 +278,8 @@
   {
     "name": "film",
     "trans": [
-      "n. 电影；胶卷"
+      "n. 电影；胶卷；薄膜",
+      "v. 拍摄"
     ],
     "usphone": "fɪlm",
     "ukphone": "fɪlm"
@@ -286,7 +287,7 @@
   {
     "name": "say",
     "trans": [
-      "v. 说；表示；假设"
+      "v. 说；讲；表示"
     ],
     "usphone": "seɪ",
     "ukphone": "seɪ"
@@ -378,7 +379,8 @@
   {
     "name": "note",
     "trans": [
-      "n. 笔记；注解；便条；纸条"
+      "n. 笔记；便条；音符；钞票",
+      "v. 注意；指出"
     ],
     "usphone": "noʊt",
     "ukphone": "nəʊt"
@@ -396,7 +398,8 @@
     "name": "mine",
     "trans": [
       "pron. 我的",
-      "n. 矿；矿山"
+      "n. 矿；矿山",
+      "v. 开采"
     ],
     "usphone": "maɪn",
     "ukphone": "maɪn"
@@ -461,9 +464,10 @@
   {
     "name": "back",
     "trans": [
-      "n. 背部；后背",
+      "n. 背部；后面",
       "adv. 回来",
-      "adj. 后面的"
+      "adj. 后面的",
+      "v. 支持"
     ],
     "usphone": "bæk",
     "ukphone": "bæk"
@@ -570,8 +574,8 @@
   {
     "name": "walk",
     "trans": [
-      "n. 散步",
-      "v. 走；步行"
+      "v. 走；步行；遛",
+      "n. 散步"
     ],
     "usphone": "wɔːk",
     "ukphone": "wɔːk"
@@ -635,7 +639,7 @@
   {
     "name": "put up",
     "trans": [
-      "提供；建造；举起；提高"
+      "举起；张贴；搭建；提供"
     ],
     "usphone": "ˌpʊt ˈʌp",
     "ukphone": "ˌpʊt ˈʌp"
@@ -718,8 +722,8 @@
   {
     "name": "place",
     "trans": [
-      "n. 地方；住处",
-      "v. 放置；名列前茅"
+      "n. 地方；场所；名次",
+      "v. 放置"
     ],
     "usphone": "pleɪs",
     "ukphone": "pleɪs"
@@ -751,8 +755,8 @@
   {
     "name": "stretch",
     "trans": [
-      "v. 伸展；伸长",
-      "n. 一段路程"
+      "v. 伸展；拉长",
+      "n. 一片；一段"
     ],
     "usphone": "stretʃ",
     "ukphone": "stretʃ"
@@ -846,6 +850,7 @@
     "name": "work",
     "trans": [
       "n. & v. 工作；上班",
+      "n. 作品",
       "v. 起作用；运转"
     ],
     "usphone": "wɜːrk",
@@ -927,7 +932,7 @@
   {
     "name": "perfect",
     "trans": [
-      "adj. 完美的；理想的；完全的；十足的"
+      "adj. 完美的；极好的；正合适的"
     ],
     "usphone": "ˈpɜːrfɪkt",
     "ukphone": "ˈpɜːfɪkt"
@@ -992,7 +997,7 @@
   {
     "name": "stay",
     "trans": [
-      "v. 停留；保持",
+      "v. 停留；待；暂住；保持",
       "n. 停留"
     ],
     "usphone": "steɪ",
@@ -1010,7 +1015,8 @@
   {
     "name": "lie",
     "trans": [
-      "v. 说谎；躺；卧"
+      "v. 躺；位于；说谎",
+      "n. 谎言"
     ],
     "usphone": "laɪ",
     "ukphone": "laɪ"
@@ -1027,7 +1033,7 @@
   {
     "name": "fly",
     "trans": [
-      "v. 飞；飞行；飘扬",
+      "v. 飞；放（风筝）；飘扬",
       "n. 苍蝇"
     ],
     "usphone": "flaɪ",
@@ -1062,7 +1068,7 @@
   {
     "name": "hard",
     "trans": [
-      "adj. 硬的；困难的",
+      "adj. 硬的；困难的；努力的",
       "adv. 努力地；猛烈地"
     ],
     "usphone": "hɑːrd",
@@ -1096,7 +1102,7 @@
   {
     "name": "rush",
     "trans": [
-      "v. 冲；奔",
+      "v. 冲；奔；急促",
       "n. 匆忙"
     ],
     "usphone": "rʌʃ",
@@ -1198,7 +1204,7 @@
   {
     "name": "double",
     "trans": [
-      "adj. 两倍的",
+      "adj. 两倍的；双的",
       "v. 加倍"
     ],
     "usphone": "ˈdʌbl",
@@ -1259,8 +1265,8 @@
   {
     "name": "through",
     "trans": [
-      "prep. & adv. 穿过",
-      "prep. 凭借；经由"
+      "prep. & adv. 穿过；从头到尾",
+      "prep. 凭借"
     ],
     "usphone": "θruː",
     "ukphone": "θruː"
@@ -1268,7 +1274,7 @@
   {
     "name": "have",
     "trans": [
-      "v. 有；吃；让",
+      "v. 有；吃；喝；让",
       "aux. 已经"
     ],
     "usphone": "hæv",
@@ -1353,7 +1359,7 @@
   {
     "name": "leave",
     "trans": [
-      "v. 离开；出发；留下",
+      "v. 离开；留下；落下",
       "n. 假期"
     ],
     "usphone": "liːv",
@@ -1363,7 +1369,7 @@
     "name": "about",
     "trans": [
       "prep. 关于",
-      "adv. 大约"
+      "adv. 大约；到处"
     ],
     "usphone": "əˈbaʊt",
     "ukphone": "əˈbaʊt"
@@ -1649,8 +1655,7 @@
   {
     "name": "normal",
     "trans": [
-      "adj. 正常的；标准的",
-      "n. 正常状态"
+      "adj. 正常的；一般的；标准的"
     ],
     "usphone": "ˈnɔːrm(ə)l",
     "ukphone": "ˈnɔːm(ə)l"
@@ -1674,8 +1679,8 @@
   {
     "name": "trouble",
     "trans": [
-      "n. & v. 麻烦；打扰",
-      "n. 故障"
+      "n. 困难；麻烦；烦恼",
+      "v. 打扰"
     ],
     "usphone": "ˈtrʌbl",
     "ukphone": "ˈtrʌb(ə)l"
@@ -1765,7 +1770,7 @@
   {
     "name": "class",
     "trans": [
-      "n. 班级；课；等级"
+      "n. 班级；课；全班同学；等级"
     ],
     "usphone": "klæs",
     "ukphone": "klɑːs"
@@ -1830,7 +1835,7 @@
   {
     "name": "modern",
     "trans": [
-      "adj. 现代的；时髦的"
+      "adj. 现代的；新式的"
     ],
     "usphone": "ˈmɑːdərn",
     "ukphone": "ˈmɒdn"
@@ -2029,8 +2034,8 @@
   {
     "name": "above",
     "trans": [
-      "prep. 在…上方；高于",
-      "adv. 在上文；在上面"
+      "prep. 在…上方；超过",
+      "adv. 在上面"
     ],
     "usphone": "əˈbʌv",
     "ukphone": "əˈbʌv"
@@ -2139,7 +2144,7 @@
   {
     "name": "none",
     "trans": [
-      "pron. 没有人；一个也没有"
+      "pron. 没有人；一个也没有；毫无"
     ],
     "usphone": "nʌn",
     "ukphone": "nʌn"
@@ -2179,7 +2184,7 @@
   {
     "name": "programme",
     "trans": [
-      "n. 节目；计划"
+      "n. 节目；计划；课程"
     ],
     "usphone": "ˈproʊɡræm",
     "ukphone": "ˈprəʊɡræm"
@@ -2203,7 +2208,7 @@
   {
     "name": "share",
     "trans": [
-      "v. 分享；分担",
+      "v. 分享；共用；分担",
       "n. 份额；股份"
     ],
     "usphone": "ʃer",
@@ -2221,8 +2226,8 @@
   {
     "name": "fancy",
     "trans": [
-      "adj. 高档的；昂贵的",
-      "v. 喜欢"
+      "v. 想要；喜欢",
+      "adj. 昂贵的；花哨的"
     ],
     "usphone": "ˈfænsi",
     "ukphone": "ˈfænsi"
@@ -2230,7 +2235,7 @@
   {
     "name": "contain",
     "trans": [
-      "v. 含有；包含；控制；遏制"
+      "v. 包含；容纳；控制"
     ],
     "usphone": "kənˈteɪn",
     "ukphone": "kənˈteɪn"
@@ -2396,7 +2401,7 @@
   {
     "name": "baby",
     "trans": [
-      "n. 婴儿"
+      "n. 婴儿；动物幼崽"
     ],
     "usphone": "ˈbeɪbi",
     "ukphone": "ˈbeɪbi"
@@ -2504,7 +2509,7 @@
   {
     "name": "understand",
     "trans": [
-      "v. 理解；懂；明白"
+      "v. 理解；懂；领会"
     ],
     "usphone": "ˌʌndərˈstænd",
     "ukphone": "ˌʌndəˈstænd"
@@ -2530,8 +2535,8 @@
   {
     "name": "ride",
     "trans": [
-      "v. 骑",
-      "n. 搭乘；一程"
+      "v. 骑；乘坐",
+      "n. 短途旅行；游乐设施"
     ],
     "usphone": "raɪd",
     "ukphone": "raɪd"

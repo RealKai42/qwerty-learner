@@ -35,7 +35,7 @@
   {
     "name": "scale",
     "trans": [
-      "n. 规模；鳞片",
+      "n. 规模；比例；刻度；秤",
       "v. 攀登"
     ],
     "usphone": "skeɪl",
@@ -158,7 +158,7 @@
     "name": "light",
     "trans": [
       "n. 光；灯",
-      "adj. 轻的；明亮的",
+      "adj. 轻的；明亮的；浅色的",
       "v. 点燃"
     ],
     "usphone": "laɪt",
@@ -175,8 +175,8 @@
   {
     "name": "support",
     "trans": [
-      "n. 支持；帮助",
-      "v. 支撑；资助"
+      "n. & v. 支持；帮助",
+      "v. 支撑；供养"
     ],
     "usphone": "səˈpɔːt",
     "ukphone": "səˈpɔːt"
@@ -193,7 +193,7 @@
   {
     "name": "capital",
     "trans": [
-      "n. 首都；省会；资金"
+      "n. 首都；省会；大写字母；资金"
     ],
     "usphone": "ˈkæpɪtl",
     "ukphone": "ˈkæpɪtl"
@@ -201,8 +201,8 @@
   {
     "name": "control",
     "trans": [
-      "v. 控制；抑制",
-      "n. 操纵装置"
+      "v. 控制；掌管",
+      "n. 控制"
     ],
     "usphone": "kənˈtrəʊl",
     "ukphone": "kənˈtrəʊl"
@@ -210,8 +210,7 @@
   {
     "name": "crop",
     "trans": [
-      "n. 农作物；庄稼",
-      "v. 修剪；剪短"
+      "n. 庄稼；收成"
     ],
     "usphone": "krɒp",
     "ukphone": "krɒp"
@@ -342,7 +341,7 @@
   {
     "name": "business",
     "trans": [
-      "n. 生意；企业；事情；事务"
+      "n. 生意；公司；事情"
     ],
     "usphone": "ˈbɪznəs",
     "ukphone": "ˈbɪznəs"
@@ -350,7 +349,7 @@
   {
     "name": "earn",
     "trans": [
-      "v. 挣；赚；获得；博得"
+      "v. 挣；赚；赢得"
     ],
     "usphone": "ɜːn",
     "ukphone": "ɜːn"
@@ -531,7 +530,7 @@
   {
     "name": "rare",
     "trans": [
-      "adj. 稀有的；杰出的；出众的"
+      "adj. 罕见的；稀有的"
     ],
     "usphone": "reə(r)",
     "ukphone": "reə(r)"
@@ -539,7 +538,7 @@
   {
     "name": "celebrate",
     "trans": [
-      "v. 庆祝"
+      "v. 庆祝；颂扬"
     ],
     "usphone": "ˈselɪbreɪt",
     "ukphone": "ˈselɪbreɪt"
@@ -547,7 +546,7 @@
   {
     "name": "festival",
     "trans": [
-      "n. 节日；音乐节；艺术节"
+      "n. 节日；艺术节；会演"
     ],
     "usphone": "ˈfestɪvl",
     "ukphone": "ˈfestɪvl"
@@ -580,7 +579,7 @@
   {
     "name": "change",
     "trans": [
-      "v. 改变",
+      "v. 改变；更换",
       "n. 变化；零钱"
     ],
     "usphone": "tʃeɪndʒ",
@@ -695,7 +694,8 @@
   {
     "name": "spread",
     "trans": [
-      "v. & n. 传播；展开"
+      "v. 传播；展开；涂抹",
+      "n. 传播"
     ],
     "usphone": "spred",
     "ukphone": "spred"
@@ -735,8 +735,8 @@
   {
     "name": "sign",
     "trans": [
-      "n. 标志；迹象",
-      "v. 签名；签署"
+      "n. 标志；符号；迹象",
+      "v. 签名"
     ],
     "usphone": "saɪn",
     "ukphone": "saɪn"
@@ -836,7 +836,7 @@
   {
     "name": "tough",
     "trans": [
-      "adj. 坚韧的；老硬的；困难的；艰难的"
+      "adj. 困难的；坚强的；结实的；严厉的"
     ],
     "usphone": "tʌf",
     "ukphone": "tʌf"
@@ -1239,7 +1239,7 @@
   {
     "name": "traffic",
     "trans": [
-      "n. 交通；运输"
+      "n. 交通；来往车辆"
     ],
     "usphone": "ˈtræfɪk",
     "ukphone": "ˈtræfɪk"
@@ -1379,7 +1379,7 @@
   {
     "name": "general",
     "trans": [
-      "adj. 一般的；普通的；普遍的",
+      "adj. 总的；一般的；普遍的",
       "n. 将军"
     ],
     "usphone": "ˈdʒenrəl",
@@ -1397,7 +1397,8 @@
     "name": "mine",
     "trans": [
       "pron. 我的",
-      "n. 矿；矿山"
+      "n. 矿；矿山",
+      "v. 开采"
     ],
     "usphone": "maɪn",
     "ukphone": "maɪn"
@@ -1429,8 +1430,8 @@
   {
     "name": "project",
     "trans": [
-      "n. 项目；课题",
-      "v. 投射；放映"
+      "n. 项目；工程；课题",
+      "v. 投射"
     ],
     "usphone": "ˈprɒdʒekt",
     "ukphone": "ˈprɒdʒekt"
@@ -1496,8 +1497,8 @@
   {
     "name": "trick",
     "trans": [
-      "v. 欺骗；哄骗",
-      "n. 花招；窍门"
+      "n. 诡计；戏法；窍门",
+      "v. 欺骗"
     ],
     "usphone": "trɪk",
     "ukphone": "trɪk"
@@ -1513,8 +1514,8 @@
   {
     "name": "emergency",
     "trans": [
-      "n. 紧急情况",
-      "adj. 紧急的；备用的"
+      "n. 突发事件；紧急情况",
+      "adj. 紧急的"
     ],
     "usphone": "ɪˈmɜːdʒənsi",
     "ukphone": "ɪˈmɜːdʒənsi"
@@ -1647,7 +1648,8 @@
   {
     "name": "step",
     "trans": [
-      "n. 步骤；步；台阶"
+      "n. 步骤；步；台阶",
+      "v. 踩；踏"
     ],
     "usphone": "step",
     "ukphone": "step"
@@ -1663,7 +1665,7 @@
   {
     "name": "character",
     "trans": [
-      "n. 性格；品质；角色；人物"
+      "n. 性格；人物；角色；文字"
     ],
     "usphone": "ˈkærəktə(r)",
     "ukphone": "ˈkærəktə(r)"
@@ -1763,7 +1765,7 @@
   {
     "name": "practice",
     "trans": [
-      "n. 实践；实行",
+      "n. 练习；实践",
       "v. 练习"
     ],
     "usphone": "ˈpræktɪs",
@@ -1790,8 +1792,8 @@
   {
     "name": "charge",
     "trans": [
-      "v. 收费；充电",
-      "n. 费用；价钱"
+      "v. 收费；充电；指控",
+      "n. 费用；负责"
     ],
     "usphone": "tʃɑːdʒ",
     "ukphone": "tʃɑːdʒ"
@@ -1799,8 +1801,8 @@
   {
     "name": "cheer",
     "trans": [
-      "n. & v. 欢呼；喝彩",
-      "v. 使高兴；使振奋"
+      "v. 欢呼；加油；使振奋",
+      "n. 欢呼声"
     ],
     "usphone": "tʃɪə(r)",
     "ukphone": "tʃɪə(r)"
@@ -1858,7 +1860,8 @@
   {
     "name": "tour",
     "trans": [
-      "n. 旅游；旅行；巡回演出"
+      "n. & v. 旅行；参观",
+      "n. 巡回演出"
     ],
     "usphone": "tʊə(r); tɔː(r)",
     "ukphone": "tʊə(r); tɔː(r)"
@@ -1924,7 +1927,7 @@
   {
     "name": "settle",
     "trans": [
-      "v. 解决；定居；结账"
+      "v. 解决；定居；安顿"
     ],
     "usphone": "ˈsetl",
     "ukphone": "ˈsetl"
@@ -2164,7 +2167,7 @@
   {
     "name": "fetch",
     "trans": [
-      "v. 去拿；去接"
+      "v. 去拿；去接；卖得"
     ],
     "usphone": "fetʃ",
     "ukphone": "fetʃ"
@@ -2256,7 +2259,7 @@
   {
     "name": "adventure",
     "trans": [
-      "n. 冒险；冒险精神"
+      "n. 冒险；奇遇"
     ],
     "usphone": "ədˈventʃə(r)",
     "ukphone": "ədˈventʃə(r)"
@@ -2264,7 +2267,7 @@
   {
     "name": "course",
     "trans": [
-      "n. 课程；过程；进程"
+      "n. 课程；过程；一道菜"
     ],
     "usphone": "kɔːs",
     "ukphone": "kɔːs"
@@ -2360,8 +2363,8 @@
   {
     "name": "shift",
     "trans": [
-      "v. 移动",
-      "n. 轮班"
+      "v. 移动；转变",
+      "n. 改变；轮班"
     ],
     "usphone": "ʃɪft",
     "ukphone": "ʃɪft"
@@ -2483,7 +2486,8 @@
   {
     "name": "wild",
     "trans": [
-      "adj. 野生的；狂热的"
+      "adj. 野生的；荒凉的；狂热的",
+      "n. 自然环境"
     ],
     "usphone": "waɪld",
     "ukphone": "waɪld"
@@ -2687,7 +2691,7 @@
   {
     "name": "snack",
     "trans": [
-      "n. 小吃",
+      "n. 点心；小吃",
       "v. 吃零食"
     ],
     "usphone": "snæk",
@@ -2745,7 +2749,7 @@
   {
     "name": "reflect",
     "trans": [
-      "v. 映出；反省；深思"
+      "v. 反映；反射；深思"
     ],
     "usphone": "rɪˈflekt",
     "ukphone": "rɪˈflekt"
@@ -2761,8 +2765,8 @@
   {
     "name": "care",
     "trans": [
-      "n. 照料；关心",
-      "v. 在乎；关心"
+      "n. 照料；护理；小心",
+      "v. 关心；在乎"
     ],
     "usphone": "keə(r)",
     "ukphone": "keə(r)"
@@ -2796,7 +2800,7 @@
   {
     "name": "stroke",
     "trans": [
-      "n. 中风；突然发作；划水",
+      "n. 笔画；划水；击；中风",
       "v. 抚摸"
     ],
     "usphone": "strəʊk",
@@ -2961,7 +2965,7 @@
   {
     "name": "tablet",
     "trans": [
-      "n. 药片；平板电脑"
+      "n. 药片；平板电脑；碑"
     ],
     "usphone": "ˈtæblət",
     "ukphone": "ˈtæblət"
@@ -3085,8 +3089,8 @@
   {
     "name": "strike",
     "trans": [
-      "n. 罢工",
-      "v. 撞；突然想到"
+      "v. 敲；打；撞；突然想到",
+      "n. 罢工"
     ],
     "usphone": "straɪk",
     "ukphone": "straɪk"
@@ -3150,7 +3154,7 @@
   {
     "name": "pass",
     "trans": [
-      "v. 及格；通过；传递"
+      "v. 通过；及格；传递；经过；（时间）流逝"
     ],
     "usphone": "pɑːs",
     "ukphone": "pɑːs"
@@ -3158,8 +3162,8 @@
   {
     "name": "punt",
     "trans": [
-      "n. 平底船",
-      "v. 用篙撑（船）"
+      "v. 踢（悬空球）；撑（船）",
+      "n. 平底船"
     ],
     "usphone": "pʌnt",
     "ukphone": "pʌnt"
@@ -3324,7 +3328,7 @@
   {
     "name": "understand",
     "trans": [
-      "v. 理解；懂；明白"
+      "v. 理解；懂；领会"
     ],
     "usphone": "ˌʌndəˈstænd",
     "ukphone": "ˌʌndəˈstænd"
@@ -3422,7 +3426,7 @@
   {
     "name": "fall",
     "trans": [
-      "v. 落下；掉落；跌倒",
+      "v. 落下；跌倒；变成",
       "n. 秋天；下降"
     ],
     "usphone": "fɔːl",
@@ -3474,8 +3478,8 @@
   {
     "name": "excuse",
     "trans": [
-      "n. 借口；理由",
-      "v. 原谅"
+      "v. 原谅；宽恕",
+      "n. 借口；理由"
     ],
     "usphone": "ɪkˈskjuːs",
     "ukphone": "ɪkˈskjuːs"
@@ -3515,7 +3519,7 @@
   {
     "name": "tube",
     "trans": [
-      "n. 管；软管"
+      "n. 管；软管；地铁"
     ],
     "usphone": "tjuːb",
     "ukphone": "tjuːb"
@@ -3523,8 +3527,8 @@
   {
     "name": "waste",
     "trans": [
-      "v. 浪费；消耗",
-      "n. 废物"
+      "v. 浪费",
+      "n. 垃圾；废物；浪费"
     ],
     "usphone": "weɪst",
     "ukphone": "weɪst"

@@ -12,7 +12,7 @@
     "name": "like",
     "trans": [
       "v. 喜欢",
-      "prep. 像"
+      "prep. 像；例如"
     ],
     "usphone": "[laɪk]",
     "ukphone": "[laɪk]"
@@ -36,7 +36,7 @@
   {
     "name": "take",
     "trans": [
-      "v. 花费；耗费；拿；采取（行动）"
+      "v. 拿；带走；乘坐；花费（时间）"
     ],
     "usphone": "[teɪk]",
     "ukphone": "[teɪk]"
@@ -44,7 +44,7 @@
   {
     "name": "cap",
     "trans": [
-      "n. 帽子",
+      "n. 帽子；盖子",
       "v. 限制"
     ],
     "usphone": "[kæp]",
@@ -125,7 +125,7 @@
   {
     "name": "little",
     "trans": [
-      "adj. 小的；很少的",
+      "adj. 小的；年幼的；少的",
       "adv. 很少",
       "pron. 少量"
     ],
@@ -153,7 +153,7 @@
   {
     "name": "draw",
     "trans": [
-      "v. 画画；描绘；吸引",
+      "v. 画；拉；吸引；抽（签）",
       "n. 平局"
     ],
     "usphone": "[drɔː]",
@@ -283,7 +283,7 @@
   {
     "name": "call",
     "trans": [
-      "v. 打电话；叫做；称呼",
+      "v. 打电话；叫做；喊；拜访",
       "n. 电话"
     ],
     "usphone": "[kɔːl]",
@@ -400,8 +400,8 @@
   {
     "name": "no",
     "trans": [
-      "adj. 没有的",
-      "adv. 不"
+      "adv. 不；不是",
+      "adj. 没有"
     ],
     "usphone": "[noʊ]",
     "ukphone": "[nəʊ]"
@@ -445,9 +445,10 @@
   {
     "name": "well",
     "trans": [
-      "adv. 很好地；充分地",
-      "int. 好吧",
-      "adj. 健康的"
+      "adv. 很好地",
+      "int. 好吧；嗯",
+      "adj. 健康的",
+      "n. 井"
     ],
     "usphone": "[wel]",
     "ukphone": "[wel]"
@@ -464,8 +465,7 @@
   {
     "name": "catch",
     "trans": [
-      "v. 赶上；赶（车）；感染",
-      "n. 捕获物"
+      "v. 抓住；接住；赶上；感染"
     ],
     "usphone": "[kætʃ]",
     "ukphone": "[kætʃ]"
@@ -497,8 +497,8 @@
   {
     "name": "ride",
     "trans": [
-      "v. 骑",
-      "n. 搭乘；一程"
+      "v. 骑；乘坐",
+      "n. 短途旅行；游乐设施"
     ],
     "usphone": "[raɪd]",
     "ukphone": "[raɪd]"
@@ -514,7 +514,7 @@
   {
     "name": "ill",
     "trans": [
-      "adj. 生病的"
+      "adj. 生病的；不舒服的"
     ],
     "usphone": "[ɪl]",
     "ukphone": "[ɪl]"
@@ -522,8 +522,8 @@
   {
     "name": "cook",
     "trans": [
-      "n. 厨师",
-      "v. 做饭；烹调"
+      "v. 做饭；烹调；煮",
+      "n. 厨师"
     ],
     "usphone": "[kʊk]",
     "ukphone": "[kʊk]"
@@ -571,7 +571,7 @@
   {
     "name": "play",
     "trans": [
-      "v. 玩；玩耍；演奏",
+      "v. 玩；打（球）；演奏；播放",
       "n. 戏剧"
     ],
     "usphone": "[pleɪ]",
@@ -580,7 +580,7 @@
   {
     "name": "say",
     "trans": [
-      "v. 说；表示；假设"
+      "v. 说；讲；表示"
     ],
     "usphone": "[seɪ]",
     "ukphone": "[seɪ]"
@@ -650,7 +650,7 @@
     "trans": [
       "n. 过去",
       "adj. 过去的",
-      "prep. 经过；超过",
+      "prep. 经过；晚于",
       "adv. 经过"
     ],
     "usphone": "[pæst]",
@@ -684,8 +684,8 @@
   {
     "name": "turn",
     "trans": [
-      "v. 转弯；转向；转动",
-      "n. 轮流"
+      "v. 转动；转弯；变成",
+      "n. 轮流；机会"
     ],
     "usphone": "[tɜːrn]",
     "ukphone": "[tɜːn]"
@@ -736,9 +736,10 @@
   {
     "name": "back",
     "trans": [
-      "n. 背部；后背",
+      "n. 背部；后面",
       "adv. 回来",
-      "adj. 后面的"
+      "adj. 后面的",
+      "v. 支持"
     ],
     "usphone": "[bæk]",
     "ukphone": "[bæk]"
@@ -822,7 +823,7 @@
   {
     "name": "lost",
     "trans": [
-      "adj. 迷路的；丢失的",
+      "adj. 迷路的；丢失的；不复存在的",
       "v. 失去（lose 的过去式）"
     ],
     "usphone": "[lɔːst]",
@@ -831,7 +832,7 @@
   {
     "name": "out",
     "trans": [
-      "adv. 在外；外出；熄灭"
+      "adv. 在外；出来；熄灭"
     ],
     "usphone": "[aʊt]",
     "ukphone": "[aʊt]"
@@ -871,9 +872,9 @@
   {
     "name": "wrong",
     "trans": [
-      "adj. 错误的；不对的",
+      "adj. 错误的；有问题的",
       "adv. 错误地",
-      "n. 坏事；错事"
+      "n. 坏事"
     ],
     "usphone": "[rɔːŋ]",
     "ukphone": "[rɒŋ]"
@@ -914,9 +915,10 @@
   {
     "name": "well",
     "trans": [
-      "adv. 很好地；充分地",
-      "int. 好吧",
-      "adj. 健康的"
+      "adv. 很好地",
+      "int. 好吧；嗯",
+      "adj. 健康的",
+      "n. 井"
     ],
     "usphone": "[wel]",
     "ukphone": "[wel]"

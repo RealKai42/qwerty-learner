@@ -70733,12 +70733,16 @@
         "行军，游行 (vi.)",
         "行进，行军；示威游行；抗议游行",
         "（坚定地向某地）前进；行军，进军；游行示威；进展，进行；行进，前进；行军；游行示威；进行曲",
-        "v. 行进；前进；n. 游行；示威"
+        "v. 行进；行军；n. 游行；示威"
       ],
       "en": "The soldiers marched through the town.",
       "zh": "士兵们列队走过小镇。",
       "form": "marched",
       "c": [
+        [
+          "march forward",
+          "向前行进"
+        ],
         [
           "march through town",
           "列队穿过小镇"
@@ -70746,10 +70750,6 @@
         [
           "on the march",
           "在行军中"
-        ],
-        [
-          "march forward",
-          "向前行进"
         ]
       ],
       "k": "diff",
