@@ -388,6 +388,30 @@ test.describe('in a browser in English', () => {
   })
 })
 
+for (const language of ['zh', 'en']) {
+  test(`the word lists open from the introduction: ${language}`, async ({ page, request }) => {
+    await page.goto(`/about/?lang=${language}`)
+    const links = page.locator('#dictionaries li a[href*="wordlist/"]')
+    await expect(links).toHaveCount(12)
+    const all = page.locator('#dictionaries a[href="../wordlist/"]')
+    const count = (await (await request.get('/sitemap.xml')).text()).match(/\/wordlist\/[^/<]+\//g)?.length
+    await expect(all).toHaveText(new RegExp(`\\b${count}\\b`))
+    // In the page of the server too, for those who come without a script.
+    const source = await (await request.get('/about/')).text()
+    const addresses = await links.evaluateAll((elements) => elements.map((element) => element.getAttribute('href') ?? ''))
+    for (const address of addresses) {
+      expect(address).toMatch(/^\.\.\/wordlist\/[a-z0-9]+\/$/)
+      expect(source.split(`href="${address}"`)).toHaveLength(3)
+      expect(await (await request.get(address.slice(2))).text(), address).toContain('单词表</')
+    }
+    await links.first().click()
+    await expect(page).toHaveURL(/\/wordlist\/cet4\/$/)
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('四级')
+    await page.goBack()
+    await expect(links.first()).toBeInViewport()
+  })
+}
+
 test('the figures lead to where they come from', async ({ page }) => {
   await page.goto('/about/')
   const main = page.getByRole('main')
