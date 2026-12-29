@@ -56,6 +56,7 @@ export default function MergeSection({ merge, isBusy, confirmLabel, onConfirm, o
             {pending.preview.customDicts.newDicts > 0 &&
               `${t('settings.data.newOwnDicts', { total: pending.preview.customDicts.newDicts })} `}
             {changedOwnWords > 0 && `${t('settings.data.changedOwnWords', { total: changedOwnWords })} `}
+            {pending.preview.newClueRounds > 0 && `${t('settings.data.newClueRounds', { total: pending.preview.newClueRounds })} `}
             {t('settings.data.deletedComeBack')}
           </p>
           {pending.backups.some(({ state }) => state) && (

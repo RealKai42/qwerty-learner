@@ -332,6 +332,8 @@ yarn build         # 生产环境构建（输出至 build/）
 
 CEFR C1、C2 词汇选自 Octanove Learning Inc. 的 [Octanove Vocabulary Profile C1/C2 1.0](https://github.com/openlanguageprofiles/olp-en-cefrj)，按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 使用：去掉了一部分词，改了几处拼写，释义和音标是另外配的。这两本词典也按同样的协议提供。
 
+「每日五词」的题目由 AI 编写、另由 AI 审过，单词的难度级别来自 CEFR-J Wordlist 1.5（东京外国语大学投野由纪夫研究室编制，可免费用于研究和商业用途，需注明出处），说明见 [src/resources/clueGuess](./src/resources/clueGuess/README.md)。
+
 文章库收录公版作品及按 MIT / CC BY / CC0 等许可发布的开源文章，详细来源、许可协议与改动说明见 [docs/articles.md](./docs/articles.md) 及 [public/article-licenses.txt](./public/article-licenses.txt)。
 
 ### 开源项目

@@ -778,7 +778,8 @@
       "undoFailed": "撤销没有完成，请再试一次。",
       "invalidFile": "无法读取「{{file}}」。请选择从这里存的备份文件（.gz）。现在的数据没有改变。",
       "importFailed": "合并没有完成，原来的记录都还在。请再试一次。",
-      "withoutDicts": "自己的词库没能读出来，这份备份里没有词库，练习记录都在。"
+      "withoutDicts": "自己的词库没能读出来，这份备份里没有词库，练习记录都在。",
+      "newClueRounds": "每日五词的成绩会多 {{total}} 组。"
     },
     "sound": {
       "word": "单词发音",
@@ -1111,7 +1112,8 @@
     "wordBook": "生词本",
     "statistics": "统计",
     "wordList": "词表",
-    "yearReview": "年度回顾"
+    "yearReview": "年度回顾",
+    "dailyWords": "每日五词"
   },
   "sentence": {
     "switch": {
@@ -1644,5 +1646,86 @@
         "detail": "它用的是那台电脑上的练习记录。复制这个链接，到电脑上打开就是这一页。"
       }
     }
+  },
+  "dailyWords": {
+    "title": "每日五词",
+    "place": "第 {{number}} 个，共 {{total}} 个",
+    "more": "继续玩",
+    "menu": {
+      "new": "看搭配，猜单词。今天的五个还没猜",
+      "started": "今天的还没猜完，接着来",
+      "done": "今天的猜完了，还可以继续玩"
+    },
+    "tier": {
+      "label": "难度",
+      "easy": "轻松",
+      "standard": "标准",
+      "hard": "挑战",
+      "easyDetail": "看两条搭配，从四个词里选",
+      "standardDetail": "有中文和首字母，把词打出来",
+      "hardDetail": "从少见的搭配猜起，只看英文",
+      "current": "难度：{{name}}"
+    },
+    "start": {
+      "easy": "哪个词能同时填进这几个空？",
+      "standard": "这些空是同一个词，首字母给你了",
+      "hard": "看搭配，想出空里的词，直接打出来"
+    },
+    "take": {
+      "clue": "再看一条",
+      "translation": "看中文",
+      "sentence": "看例句",
+      "letters": "给一半字母",
+      "options": "四选一",
+      "translationAndLetter": "看中文和首字母",
+      "answer": "看答案"
+    },
+    "given": {
+      "clue": "再给你一条",
+      "translation": "再给你中文",
+      "sentence": "再给你一个例句",
+      "letters": "给你一半字母",
+      "options": "从这四个里选",
+      "translationAndLetter": "给你中文和首字母"
+    },
+    "wrong": "不是 {{word}}。",
+    "alsoFits": "{{word}} 也说得通，但不是它。",
+    "tryAgain": "再想想",
+    "spelling": "差一点，拼写再看看：{{letters}}",
+    "check": "猜这个",
+    "erase": "删除",
+    "keySpace": "空格",
+    "gap": "{{total}} 个字母的空",
+    "tried": "猜过的词",
+    "options": "从四个词里选一个",
+    "guessedAtOnce": "一次提示都没用",
+    "guessed": "猜出来了，用了 {{count}} 次提示",
+    "missed": "这个词先记下来",
+    "otherUse": "还能这么用",
+    "next": "下一个",
+    "showResults": "看结果",
+    "result": {
+      "title": "猜出 {{count}} 个",
+      "detail": "{{tier}}，一共用了 {{hints}} 次提示。",
+      "tryHarder": "很轻松？下次试试「{{tier}}」。",
+      "tryEasier": "有点难的话，换成「{{tier}}」。",
+      "noHint": "没用提示",
+      "hints": "{{count}} 次提示",
+      "missed": "没猜出来",
+      "addWord": "加入生词本",
+      "added": "已加入",
+      "addLabel": "把 {{word}} 加入生词本",
+      "removeLabel": "把 {{word}} 移出生词本",
+      "tomorrow": "明天有新的五个词。还想玩的话，后面都是四级词。",
+      "allPlayed": "题库里的词都猜过了，明天再来。",
+      "more": "再来五个",
+      "copy": "复制成绩",
+      "copied": "已复制，里面没有答案",
+      "copyFailed": "没有复制成功",
+      "copyText": "{{title}} · {{tier}}\n猜出 {{count}}/{{total}}，用了 {{hints}} 次提示\n{{marks}}",
+      "detailNone": "{{tier}}。"
+    },
+    "loadFailed": "题目没有加载出来",
+    "loadFailedDetail": "请检查网络，再试一次。"
   }
 }

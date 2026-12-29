@@ -10,6 +10,7 @@ import './index.css'
 import {
   AnalysisPage,
   ArticlesPage,
+  DailyWordsPage,
   ErrorBookPage,
   GalleryPage,
   ImportDictPage,
@@ -114,6 +115,7 @@ function Root() {
                       {/* With the id behind the question mark: the files are found relative to the address. */}
                       <Route path="/own-dict" element={<OwnDictPage />} />
                       <Route path="/analysis" element={<AnalysisPage />} />
+                      <Route path="/daily-words" element={<DailyWordsPage />} />
                       <Route path="/error-book" element={<ErrorBookPage />} />
                       <Route path="/word-book" element={<WordBookPage />} />
                       <Route path="/known-words" element={<KnownWordsPage />} />

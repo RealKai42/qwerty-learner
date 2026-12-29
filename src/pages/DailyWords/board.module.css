@@ -1,0 +1,45 @@
+/* Each letter has its own place, so that the gaps of all phrases have the same width. */
+.board {
+  --slot: 29px;
+  --gap-edge: 28px;
+  --column: calc(var(--letters) * var(--slot) + var(--gap-edge));
+}
+
+:global(html.phone) .board {
+  --slot: min(17px, calc(46vw / var(--letters)));
+  --gap-edge: 16px;
+  /* Room for the Chinese below a short word. */
+  --column: max(116px, calc(var(--letters) * var(--slot) + var(--gap-edge)));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .phrase {
+    animation: phrase-in 0.28s ease-out;
+  }
+
+  .wrong {
+    animation: shake 0.3s;
+  }
+
+  /* Only what is new comes in. */
+  .wrong .phrase:not(:last-child) {
+    animation: none;
+  }
+}
+
+@keyframes phrase-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+@keyframes shake {
+  25% {
+    transform: translateX(-6px);
+  }
+
+  75% {
+    transform: translateX(6px);
+  }
+}
