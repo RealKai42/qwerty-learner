@@ -13,13 +13,14 @@ import { useTranslation } from 'react-i18next'
 type WordDetailsProps = {
   word: Word
   isDictation: boolean
+  isListening: boolean
   isTransVisible: boolean
   /** The size that the user has set, for a usual size of 1. */
   scale: number
 }
 
 /** The meaning, and the example as long as there is room for all of it. */
-function WordDetails({ word, isDictation, isTransVisible, scale }: WordDetailsProps) {
+function WordDetails({ word, isDictation, isListening, isTransVisible, scale }: WordDetailsProps) {
   const { t } = useTranslation()
   const isShowExample = useAtomValue(isShowExampleAtom)
   const { translateFont } = useAtomValue(fontSizeConfigAtom)
@@ -39,7 +40,7 @@ function WordDetails({ word, isDictation, isTransVisible, scale }: WordDetailsPr
   }, [word.name, word.notation])
 
   const plainExampleText = example && !example.en ? example.ja || example.text : undefined
-  const showExample = Boolean(isShowExample && example && !(isDictation && plainExampleText))
+  const showExample = Boolean(isShowExample && !isListening && example && !(isDictation && plainExampleText))
   const canOpenNotes = Boolean(notesUrl && !(notesLoaded && !note))
   const showStandaloneNotes = Boolean(
     !showExample && isShowExample && (!exampleUrl || examplesLoaded) && canOpenNotes && isTransVisible && !isDictation,

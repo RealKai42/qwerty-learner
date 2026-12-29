@@ -12,7 +12,7 @@ for (const language of ['zh', 'en']) {
     for (const path of ['/', '/sentences', '/articles?id=gettysburg']) {
       await page.goto(path)
       await expect(path === '/' ? page.getByText(/^(按任意键开始|Press any key to start)/) : current(page)).toBeVisible()
-      for (const width of [640, 800, 1024, 1280, 1440]) {
+      for (const width of [640, 800, 820, 900, 1024, 1280, 1440]) {
         await page.setViewportSize({ width, height: 720 })
         await expect(page.locator('header').getByText('Qwerty Learner', { exact: true })).toBeVisible()
         await expect(sidebar(page).getByRole('link')).toHaveCount(3)

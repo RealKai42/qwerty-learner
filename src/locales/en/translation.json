@@ -943,6 +943,18 @@
     "autoPlayTip": "When off, press {{key}} to hear a word",
     "autoPlayTipWithoutHotkey": "When off, click the speaker to hear a word"
   },
+  "listening": {
+    "name": "Listen",
+    "toggle": "Listen and spell the words",
+    "start": "Press any key to listen",
+    "tip": "Space to hear it again. Hold {{key}} for the answer",
+    "tipWithoutHotkey": "Space to hear it again. Point at the word for the answer",
+    "tipOnPhone": "Tap the speaker, or hold the line to look",
+    "startOnPhone": "Tap any letter to listen",
+    "noSound": "This word cannot be read aloud. Spell it from its meaning",
+    "answer": "Copy it once, then listen to the next one",
+    "allRight": "All {{total}} right by ear"
+  },
   "about": {
     "welcome": {
       "lead": "Free and open source, with meanings in Chinese. Just open it and type.",
@@ -1099,7 +1111,7 @@
     "tooltip": "Words you have practiced, due today: {{total}}",
     "note": "Type the word from its meaning. Hold {{key}} to see the answer, and the word comes back tomorrow",
     "noteWithoutHotkey": "Type the word from its meaning. Point at the word to see the answer, and it comes back tomorrow",
-    "noteOnPhone": "Type the word from its meaning. Can't remember? Hold the line to look, and the word comes back tomorrow",
+    "noteOnPhone": "Type the word from its meaning. Hold the line to look, and the word comes back tomorrow",
     "introTitle": "Review what you have learned",
     "introDetail": "Words you have practiced come back after {{days}} days, and start over after a mistake or a look at the answer. Each review has up to 20 words, typed from their meaning. Your earlier practice counts too.",
     "introKnown": "For a word you know well, click the check mark next to it, and it will not come back.",
@@ -1584,7 +1596,7 @@
     "start": "Practice these {{total}} again",
     "note": "Type from memory. Hold {{key}} to see the answer",
     "noteWithoutHotkey": "Type from memory. Point at the word to see the answer",
-    "noteOnPhone": "Type from memory. Can't remember? Hold the line to look",
+    "noteOnPhone": "Type from memory. Hold the line to look",
     "allRight": "All {{total}} right from memory",
     "allTyped": "All {{total}} typed right",
     "left": "{{right}} right, {{total}} to go",
@@ -1607,6 +1619,7 @@
     "about": "About",
     "computerPage": "Use the page for computers",
     "row": {
+      "dictation": "Recall",
       "listen": "Listen",
       "prev": "Back",
       "saved": "Save",
@@ -1618,7 +1631,7 @@
     "typingSounds": "Key and result sounds",
     "listenAgain": "Listen again",
     "typeRevealed": "Copy it once, then go on",
-    "recallTip": "Can't remember? Hold the line to look",
+    "recallTip": "Hold the line to look",
     "resumed": "Going on from word {{number}}",
     "prevWord": "Previous word",
     "nextWord": "Next word",

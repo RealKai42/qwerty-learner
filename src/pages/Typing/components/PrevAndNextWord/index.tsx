@@ -57,7 +57,9 @@ export default function PrevAndNextWord({ type }: LastAndNextWordProps) {
               >
                 {headWord}
               </p>
-              {isTransVisible && <p className="line-clamp-1 max-w-full text-sm font-normal">{word.trans.join('；')}</p>}
+              {isTransVisible && !(type === 'next' && wordDictationConfig.isListening) && (
+                <p className="line-clamp-1 max-w-full text-sm font-normal">{word.trans.join('；')}</p>
+              )}
             </div>
             {type === 'next' && <IconNext className="ml-3 shrink-0 grow-0 text-xl" />}
           </div>

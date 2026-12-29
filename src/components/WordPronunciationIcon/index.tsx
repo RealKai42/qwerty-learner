@@ -32,6 +32,8 @@ const Icon = React.forwardRef<
     tooltip?: string
     hotkey?: string
     tooltipPlace?: Pick<TooltipProps, 'placement' | 'gap'>
+    /** Told when the word cannot be read aloud, and when it can after all. Stays the same function. */
+    onFailedChange?: (hasFailed: boolean) => void
   }
 >(
   (
@@ -47,11 +49,12 @@ const Icon = React.forwardRef<
       tooltip,
       hotkey,
       tooltipPlace,
+      onFailedChange,
     },
     ref,
   ) => {
     const { t } = useTranslation()
-    const { play, playAgain, stop, isPlaying, hasFailed, reload, isReady } = usePronunciationSound(
+    const { play, playAgain, stop, isPlaying, isLoaded, hasFailed, reload, isReady } = usePronunciationSound(
       canLoad ? getPronunciationText(word, lang) : '',
       // Beside other words, nothing would stop it.
       canUsePreloaded ? undefined : false,
@@ -93,14 +96,17 @@ const Icon = React.forwardRef<
       if (isPlaying || hasFailed) isWaitingRef.current = false
     }, [isPlaying, hasFailed])
 
+    useEffect(() => onFailedChange?.(hasFailed), [hasFailed, onFailedChange])
+
     useImperativeHandle(
       ref,
       () => ({
         play: playSound,
         playAgain,
         isPlaying: () => isPlaying,
+        isLoaded,
       }),
-      [playSound, playAgain, isPlaying],
+      [playSound, playAgain, isPlaying, isLoaded],
     )
 
     const icon = (
@@ -129,7 +135,8 @@ export const WordPronunciationIcon = React.memo(Icon)
 
 export type WordPronunciationIconRef = {
   play: () => void
-  /** For a mistake. Does nothing while the word is still read. */
-  playAgain: () => void
+  /** For a mistake. Does nothing while the word is still read, or not loaded, and then returns false. */
+  playAgain: () => boolean
   isPlaying: () => boolean
+  isLoaded: () => boolean
 }

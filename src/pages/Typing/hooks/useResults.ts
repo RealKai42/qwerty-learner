@@ -11,6 +11,7 @@ import {
   currentChapterAtom,
   currentDictIdAtom,
   currentDictInfoAtom,
+  isListeningAtom,
   isReviewModeAtom,
   randomConfigAtom,
   reviewModeInfoAtom,
@@ -50,6 +51,7 @@ export function useResults() {
   const { previous, goBack } = useListPractice()
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
+  const isListening = useAtomValue(isListeningAtom)
   const navigate = useNavigate()
   const nextPageState = useNextPageState()
 
@@ -148,7 +150,9 @@ export function useResults() {
   if (isMissedPractice && missedWords.length > 0) {
     missedSummary = t('missedPractice.left', { right: wordsToLearn.length - missedWords.length, total: missedWords.length })
   } else if (isMissedPractice && wordsToLearn.length > 0) {
-    missedSummary = t(isMissedDictation ? 'missedPractice.allRight' : 'missedPractice.allTyped', { total: wordsToLearn.length })
+    missedSummary = t(isListening ? 'listening.allRight' : isMissedDictation ? 'missedPractice.allRight' : 'missedPractice.allTyped', {
+      total: wordsToLearn.length,
+    })
   } else if (wrongWords.length === 0 && missedWords.length > 0) {
     missedSummary = t('missedPractice.peeked', { total: missedWords.length })
   }

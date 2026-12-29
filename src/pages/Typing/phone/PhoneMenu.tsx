@@ -12,6 +12,7 @@ import {
   currentDictIdAtom,
   currentDictInfoAtom,
   hintSoundsConfigAtom,
+  isListeningAtom,
   keySoundsConfigAtom,
   pronunciationConfigAtom,
 } from '@/store'
@@ -70,6 +71,8 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
   const [hintSounds, setHintSounds] = useAtom(hintSoundsConfigAtom)
   const status = useContext(PracticeStatusContext)
   const [isTransVisible, setIsTransVisible] = useAtom(activeTransVisibleAtom)
+  // The meaning comes by itself then, at the end of each word.
+  const isListening = useAtomValue(isListeningAtom)
   const currentDictId = useAtomValue(currentDictIdAtom)
   const [isAutoReview, setIsAutoReview] = useAtom(isAutoReviewAtom)
   const canAutoReview = useAtomValue(canAutoReviewAtom)
@@ -159,7 +162,14 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
               setHintSounds((old) => ({ ...old, isOpen }))
             }}
           />
-          {status && <SettingSwitch label={t('header.translation')} checked={isTransVisible} onChange={setIsTransVisible} />}
+          {status && (
+            <SettingSwitch
+              label={t('header.translation')}
+              checked={isTransVisible && !isListening}
+              disabled={isListening}
+              onChange={setIsTransVisible}
+            />
+          )}
           <Row text={t('phone.allSettings')} onClick={open('/settings')} />
           {openComputerPage && <Row text={t('phone.computerPage')} onClick={openComputerPage} />}
           <Row text={t('phone.about')} onClick={() => window.location.replace(INTRODUCTION_URL)} />

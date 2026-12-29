@@ -237,7 +237,7 @@ for (const language of ['zh', 'en']) {
     await page.getByRole('button', { name: /^(第 1 章|Chapter 1)$/ }).click()
     await page.getByRole('option', { name: /\b100\b/ }).click()
     await expect(page.getByRole('listbox')).toBeHidden()
-    for (const width of [640, 660, 700, 767, 768, 800, 1024]) {
+    for (const width of [640, 660, 700, 767, 768, 800, 820, 900, 1024, 1279, 1280]) {
       await page.setViewportSize({ width, height: 720 })
       const overlaps = await page.evaluate(() => {
         const items = Array.from(document.querySelectorAll('header a, header button'), (item) => ({

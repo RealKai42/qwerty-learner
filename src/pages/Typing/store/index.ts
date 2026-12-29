@@ -4,6 +4,7 @@ import type { LetterMistakes } from '@/utils/db/record'
 import '@/utils/db/review-record'
 import { mergeLetterMistake } from '@/utils/db/utils'
 import shuffle from '@/utils/shuffle'
+import { produce } from 'immer'
 import { createContext } from 'react'
 
 export const initialState: TypingState = {
@@ -27,6 +28,7 @@ export const initialState: TypingState = {
   isLoopSingleWord: false,
   isSavingRecord: false,
   isWordOnShow: false,
+  willRepeatWord: false,
   isMissingStats: false,
   isPhone: false,
 }
@@ -120,7 +122,7 @@ export type TypingStateAction =
   | { type: TypingStateActionType.TICK_TIMER; addTime?: number }
   | { type: TypingStateActionType.ADD_WORD_RECORD_ID; payload: { id: number; practiceId: number } }
   | { type: TypingStateActionType.SET_IS_SAVING_RECORD; payload: boolean }
-  | { type: TypingStateActionType.SET_IS_WORD_ON_SHOW; payload: boolean }
+  | { type: TypingStateActionType.SET_IS_WORD_ON_SHOW; payload: boolean; willRepeat?: boolean }
   | { type: TypingStateActionType.SET_IS_LOOP_SINGLE_WORD; payload: boolean }
   | { type: TypingStateActionType.TOGGLE_IS_LOOP_SINGLE_WORD }
 
@@ -213,6 +215,7 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
     }
     case TypingStateActionType.NEXT_WORD: {
       markFinished(state)
+      state.isWordOnShow = false
       state.chapterData.index += 1
       state.chapterData.wordCount += 1
       state.isShowSkip = false
@@ -220,15 +223,18 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
     }
     case TypingStateActionType.LOOP_CURRENT_WORD:
       markFinished(state)
+      state.isWordOnShow = false
       state.isShowSkip = false
       state.chapterData.wordCount += 1
       break
     case TypingStateActionType.FINISH_CHAPTER:
       markFinished(state)
+      state.isWordOnShow = false
       state.chapterData.wordCount += 1
       finish(state)
       break
     case TypingStateActionType.SKIP_WORD: {
+      state.isWordOnShow = false
       const newIndex = state.chapterData.index + 1
       if (newIndex >= state.chapterData.words.length) {
         finish(state)
@@ -241,6 +247,7 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
     case TypingStateActionType.STEP_WORD: {
       // Move from the index at this dispatch. A rendered "next index" stays
       // put on the last word, and a second press before paint repeats it.
+      state.isWordOnShow = false
       const delta = action.direction === 'next' ? 1 : -1
       const newIndex = state.chapterData.index + delta
       if (action.direction === 'next' && newIndex >= state.chapterData.words.length) {
@@ -303,6 +310,7 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
     }
     case TypingStateActionType.SET_IS_WORD_ON_SHOW: {
       state.isWordOnShow = action.payload
+      state.willRepeatWord = action.willRepeat ?? false
       break
     }
     case TypingStateActionType.SET_IS_LOOP_SINGLE_WORD: {
@@ -317,6 +325,19 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       return state
     }
   }
+}
+
+/**
+ * What is saved of the practice. A finished word that is still on show is done: who leaves then goes on with the next one,
+ * or has finished the chapter.
+ */
+export function getStateToSave(state: TypingState): TypingState {
+  const { index, words } = state.chapterData
+  if (!state.isWordOnShow || state.willRepeatWord || !words[index]) return state
+  const type = index < words.length - 1 ? TypingStateActionType.NEXT_WORD : TypingStateActionType.FINISH_CHAPTER
+  return produce(state, (draft) => {
+    typingReducer(draft, { type })
+  })
 }
 
 /** Everything about the practice. It changes with every key and every second, so only what shows the numbers reads it. */

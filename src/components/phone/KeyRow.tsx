@@ -58,7 +58,7 @@ export function RowButton({ onClick, isOn, isMain, disabled, label, className = 
       className={`group h-11 items-center rounded-full disabled:opacity-40 ${FOCUS_RING} ${className}`}
     >
       <span
-        className={`flex h-8 items-center gap-1 rounded-full px-3 text-[15px] font-medium whitespace-nowrap [@media(max-width:359px)]:px-2 ${
+        className={`flex h-8 items-center gap-1 rounded-full px-3 text-[15px] font-medium whitespace-nowrap [@media(max-width:429px)]:px-2 [@media(max-width:429px)]:[&:lang(en)]:text-[13px] ${
           isMain
             ? 'bg-indigo-600 text-white group-active:bg-indigo-700 dark:bg-indigo-500 dark:group-active:bg-indigo-400'
             : isOn

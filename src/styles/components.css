@@ -55,6 +55,9 @@
 .switch-root[data-state='checked'] {
   @apply bg-primary;
 }
+.switch-root[data-disabled] {
+  @apply cursor-default opacity-40;
+}
 .switch-thumb {
   @apply pointer-events-none inline-block h-[18px] w-[18px] translate-x-0.5 transform rounded-full bg-white shadow-sm ring-0 transition duration-200 ease-in-out;
 }

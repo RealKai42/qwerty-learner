@@ -1,4 +1,5 @@
 import { chooseRandomLetters, isLetterHidden } from '../../../../hiddenLetters'
+import { LISTENING_PAUSE, MISTAKES_TO_ANSWER, MISTAKES_TO_MEANING, useLateSound, useListeningRepeat } from '../../../../listening'
 import type { WordUpdateAction } from '../InputHandler'
 import InputHandler from '../InputHandler'
 import Phonetic from '../Phonetic'
@@ -90,11 +91,15 @@ function getHeadword(word: Word, isKunreiShiki: boolean): string {
 
 type WordComponentProps = {
   word: Word
+  /** Whether the word comes once more after this time. */
+  willRepeat: boolean
   onFinish: () => void
   onMarkedKnown: (word: Word) => void
+  /** While the user listens: the meaning may be on show now. Stays the same function. */
+  onMeaningDue: (word: Word) => void
 }
 
-export default function WordComponent({ word, onFinish, onMarkedKnown }: WordComponentProps) {
+export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnown, onMeaningDue }: WordComponentProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { practiceId, index: wordIndex, isTyping, isFinished: isChapterFinished, startKey } = useContext(CurrentWordContext)!
@@ -105,10 +110,19 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
 
   const wordDictationConfig = useAtomValue(activeDictationConfigAtom)
   const isReviewing = useAtomValue(chapterReviewAtom) !== null
+  const { isListening } = wordDictationConfig
   const isTextSelectable = useAtomValue(isTextSelectableAtom)
   const isIgnoreCase = useAtomValue(isIgnoreCaseAtom)
   const canCorrectInput = useAtomValue(errorHandleConfigAtom).type === 'continue'
-  const completionPauseConfig = useAtomValue(wordCompletionPauseConfigAtom)
+  const ownPauseConfig = useAtomValue(wordCompletionPauseConfigAtom)
+  // A word that was only heard is seen with its meaning before the next one is read.
+  const completionPauseConfig = isListening
+    ? {
+        isOpen: true,
+        duration: Math.max(ownPauseConfig.isOpen ? ownPauseConfig.duration : 0, LISTENING_PAUSE),
+        isOpenPronunciation: ownPauseConfig.isOpen && ownPauseConfig.isOpenPronunciation,
+      }
+    : ownPauseConfig
   const isShowAnswerOnHover = useAtomValue(isShowAnswerOnHoverAtom)
   const hotkeyConfig = useAtomValue(hotkeyConfigAtom)
   const createWordRecord = useCreateWordRecord()
@@ -157,6 +171,12 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
   const appearedAtRef = useRef<number>()
   const firstKeyTimeRef = useRef<number>()
   const getDictation = () => (wordDictationConfig.isOpen && !wasShownRef.current ? wordDictationConfig.type : undefined)
+  const [silentWord, setSilentWord] = useState<Word>()
+  const hasNoSound = silentWord === word
+  // The meaning stays, even when the sound comes after all.
+  const onSoundFailedChange = useStableCallback((hasFailed: boolean) => {
+    if (hasFailed) setSilentWord(word)
+  })
   const pendingRecordRef = useRef({
     word,
     createRecord: createWordRecord,
@@ -165,13 +185,15 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     letterTimeArray: [] as number[],
     letterMistake: {} as WordState['letterMistake'],
     dictation: undefined as IWordRecord['dictation'],
+    isListening: false,
     firstKeyTime: undefined as number | undefined,
     saved: false,
     draft: undefined as WordDraft | undefined,
   })
   /** The mistakes in a word that is not finished. */
   const createPendingRecord = useCallback(() => {
-    const { word, saved, createRecord, wrongCount, letterTimeArray, letterMistake, dictation, firstKeyTime } = pendingRecordRef.current
+    const { word, saved, createRecord, wrongCount, letterTimeArray, letterMistake, dictation, isListening, firstKeyTime } =
+      pendingRecordRef.current
     if (saved || wrongCount <= 0) return undefined
     return createRecord({
       word: word.name,
@@ -179,6 +201,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
       letterTimeArray: letterTimeArray.slice(),
       letterMistake: structuredClone(letterMistake),
       dictation,
+      isListening,
       firstKeyTime,
     })
   }, [])
@@ -226,6 +249,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
         letterTimeArray: [],
         letterMistake: {},
         dictation: undefined,
+        isListening: false,
         firstKeyTime: undefined,
         saved: false,
         draft: undefined,
@@ -241,6 +265,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
       letterTimeArray: wordState.letterTimeArray,
       letterMistake: wordState.letterMistake,
       dictation: getDictation(),
+      isListening: isListening && !hasNoSound,
       firstKeyTime: firstKeyTimeRef.current,
       saved: pending.saved,
       draft: pending.draft,
@@ -301,6 +326,10 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
   /** The letter that both started practice and was typed, until another letter follows. */
   const startLetterRef = useRef<string>()
 
+  const hearAgain = useStableCallback(() => {
+    if (!wordPronunciationIconRef.current?.isPlaying()) wordPronunciationIconRef.current?.play()
+  })
+
   const updateInput = useCallback(
     (updateAction: WordUpdateAction) => {
       switch (updateAction.type) {
@@ -317,6 +346,12 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
               updateAction.event.preventDefault()
               finishPauseRef.current?.()
             }
+            return
+          }
+
+          if (isListening && updateAction.value === ' ' && wordState.displayWord[wordState.inputWord.length] !== EXPLICIT_SPACE) {
+            updateAction.event.preventDefault()
+            hearAgain()
             return
           }
 
@@ -370,6 +405,8 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     [
       canCorrectInput,
       completionPauseConfig.isOpen,
+      hearAgain,
+      isListening,
       isWaitingForCorrection,
       playBeepSound,
       wordState.hasWrong,
@@ -441,6 +478,8 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     if (!isStarting) return
     startLetterRef.current = undefined
     if (!startKey || startKey === ' ') return
+    // The word has not been heard yet.
+    if (isListening && wordState.inputWord.length === 0) return
     const text = straightenQuotes(startKey)
     const letter = readImePunctuation(text, wordState.displayWord[wordState.inputWord.length]) ?? text
     if (!isNextLetter(letter)) return
@@ -502,19 +541,68 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     if (isTyping) wordPronunciationIconRef.current?.play()
   })
 
-  const canAutoPlay = isTyping && (isAutoPlayInDictation || !wordDictationConfig.isOpen)
+  const canAutoPlay = isTyping && (isListening || isAutoPlayInDictation || !wordDictationConfig.isOpen)
   const readAfterMistake = useStableCallback(() => {
-    if (canAutoPlay && isAutoPlayAfterMistake) wordPronunciationIconRef.current?.playAgain()
+    if (canAutoPlay && (isListening || isAutoPlayAfterMistake)) wordPronunciationIconRef.current?.playAgain()
   })
+
+  // The user begins to listen in the middle of the practice: from the first letter, and with the sound.
+  const couldPlayRef = useRef(canAutoPlay)
+  const wasListeningRef = useRef(isListening)
+  useEffect(() => {
+    const isBeginning = isListening && !wasListeningRef.current
+    const couldPlay = couldPlayRef.current
+    wasListeningRef.current = isListening
+    couldPlayRef.current = canAutoPlay
+    if (!isBeginning) return
+    if (!wordState.isFinished) {
+      setWordState((state) => {
+        state.inputWord = ''
+        state.letterStates = state.letterStates.map(() => 'normal')
+        state.letterTimeArray = []
+        state.hasWrong = false
+      })
+    }
+    // Otherwise the icon reads it by itself.
+    if (couldPlay) wordPronunciationIconRef.current?.play()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [isListening, canAutoPlay])
+
+  const isWaitingForFirstKey = isTyping && wordState.inputWord.length === 0 && wordState.wrongCount === 0 && !wordState.isFinished
+  useLateSound(word, {
+    isWaiting: isListening && canAutoPlay && !hasNoSound,
+    isLoaded: () => wordPronunciationIconRef.current?.isLoaded() ?? false,
+    onLate: () => setSilentWord(word),
+  })
+  useListeningRepeat(word, {
+    isWaiting: isListening && isWaitingForFirstKey,
+    isPlaying: () => wordPronunciationIconRef.current?.isPlaying() ?? false,
+    playAgain: () => wordPronunciationIconRef.current?.playAgain() ?? false,
+  })
+
+  const isMeaningDue = isListening && (wordState.wrongCount >= MISTAKES_TO_MEANING || wordState.isFinished || hasNoSound)
+  const seenWordRef = useRef<Word>()
+  useLayoutEffect(() => {
+    // Right after a switch, the state is still the one of the word before.
+    const isStateOld = seenWordRef.current !== word
+    seenWordRef.current = word
+    if (isMeaningDue && !isStateOld) onMeaningDue(word)
+  }, [isMeaningDue, onMeaningDue, word, wordState])
+
+  const isAnswerDue = isListening && wordState.wrongCount >= MISTAKES_TO_ANSWER
+  useLayoutEffect(() => {
+    if (isAnswerDue) isPeekedRef.current = true
+  }, [isAnswerDue])
 
   const getLetterVisible = useCallback(
     (index: number) => {
       if (wordState.letterStates[index] === 'correct' || (isShowAnswerOnHover && isHoveringWord)) return true
 
-      if (!wordDictationConfig.isOpen || (isReviewing && wordState.wrongCount >= MAX_REVIEW_MISTAKES)) return true
+      if (!wordDictationConfig.isOpen || isAnswerDue || (isReviewing && wordState.wrongCount >= MAX_REVIEW_MISTAKES)) return true
       return !isLetterHidden(wordDictationConfig.type, wordState.displayWord[index], wordState.randomLetterVisible[index])
     },
     [
+      isAnswerDue,
       isHoveringWord,
       isReviewing,
       isShowAnswerOnHover,
@@ -674,6 +762,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
           letterMistake: wordState.letterMistake,
           isPeeked,
           dictation: getDictation(),
+          isListening: isListening && !hasNoSound,
           firstKeyTime: firstKeyTimeRef.current,
         }),
         pending.draft ?? createWordDraft(),
@@ -686,7 +775,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     }
 
     isPausedOnFinishRef.current = true
-    dispatch({ type: TypingStateActionType.SET_IS_WORD_ON_SHOW, payload: true })
+    dispatch({ type: TypingStateActionType.SET_IS_WORD_ON_SHOW, payload: true, willRepeat })
     if (completionPauseConfig.isOpenPronunciation) wordPronunciationIconRef.current?.play()
     return () => {
       isPausedOnFinishRef.current = false
@@ -733,7 +822,12 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
   let hint = ''
   if (isWaitingForCorrection) hint = t('practice.correctMistake')
   else if (showImeTip) hint = t('practice.imeTip')
+  else if (isListening && hasNoSound) hint = t('listening.noSound')
+  else if (isAnswerDue && !wordState.isFinished) hint = t('listening.answer')
   else if (isOftenWrong && !wordState.isFinished) hint = t('practice.wrongRepeatedly')
+  else if (isListening && wordIndex === 0 && !isMeaningDue) {
+    hint = hotkeyConfig.peek ? t('listening.tip', { key: formatHotkey(hotkeyConfig.peek) }) : t('listening.tipWithoutHotkey')
+  }
 
   return (
     <>
@@ -742,7 +836,11 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
         lang={currentLanguageCategory !== 'code' ? currentLanguageCategory : 'en'}
         className="flex flex-col items-center justify-center pt-4 pb-1"
       >
-        {['romaji', 'hapin'].includes(currentLanguage) && word.notation && <Notation notation={word.notation} />}
+        {['romaji', 'hapin'].includes(currentLanguage) && word.notation && (
+          <div className={isListening && !isMeaningDue && !isHoveringWord ? 'invisible' : undefined}>
+            <Notation notation={word.notation} />
+          </div>
+        )}
         <div
           className={`tooltip-info relative w-fit bg-transparent p-0 leading-normal shadow-none dark:bg-transparent ${
             wordDictationConfig.isOpen && isShowAnswerOnHover ? 'tooltip' : ''
@@ -776,13 +874,15 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
           </div>
         </div>
         <div ref={detailsRef} className="flex min-h-8 items-center justify-center gap-1.5">
-          {phoneticConfig.isOpen && <Phonetic word={word} />}
+          {/* The phonetic gives away much of the spelling. */}
+          {phoneticConfig.isOpen && (!isListening || isMeaningDue || isHoveringWord) && <Phonetic word={word} />}
           {pronunciationIsOpen && (
             <WordPronunciationIcon
               word={word}
               lang={currentLanguage}
               autoPlay={canAutoPlay}
               canUsePreloaded
+              onFailedChange={onSoundFailedChange}
               ref={wordPronunciationIconRef}
               label={t('common.playPronunciation')}
               tooltip={t('common.playPronunciation')}

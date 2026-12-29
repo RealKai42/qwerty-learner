@@ -65,7 +65,7 @@ export default function MoreMenu() {
           {canAutoReview && (
             <ToggleItem
               // A wider window has a button for it.
-              className="min-[820px]:hidden"
+              className="min-[900px]:hidden"
               label={t('autoReview.title')}
               icon={IconAutoReview}
               checked={isAutoReview}

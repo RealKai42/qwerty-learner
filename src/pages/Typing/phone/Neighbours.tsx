@@ -28,7 +28,7 @@ function Neighbour({ direction, onStep }: NeighboursProps & { direction: 'prev' 
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { words, index, isTransVisible } = useContext(CurrentWordContext)!
   const isNamed = useAtomValue(isShowPrevAndNextWordAtom)
-  const { isOpen: isDictation } = useAtomValue(activeDictationConfigAtom)
+  const { isOpen: isDictation, isListening } = useAtomValue(activeDictationConfigAtom)
   const isNext = direction === 'next'
   const word = words[index + (isNext ? 1 : -1)]
   if (!word) return <span />
@@ -50,7 +50,9 @@ function Neighbour({ direction, onStep }: NeighboursProps & { direction: 'prev' 
             {isNext && isDictation ? word.name.replace(/./g, '_') : word.name}
           </span>
           {/* Half of a phone has no room for a meaning, only for its first words. */}
-          {isTransVisible && <span className="hidden truncate text-[13px] leading-4 wide:block">{word.trans.join('；')}</span>}
+          {isTransVisible && !(isNext && isListening) && (
+            <span className="hidden truncate text-[13px] leading-4 wide:block">{word.trans.join('；')}</span>
+          )}
         </span>
       )}
     </button>

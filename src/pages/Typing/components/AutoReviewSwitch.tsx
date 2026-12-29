@@ -20,7 +20,7 @@ export default function AutoReviewSwitch() {
       <button
         type="button"
         // In a narrow window it is in the menu.
-        className={`${TOOL_BUTTON} ${isAutoReview ? TOOL_ON : TOOL_OFF} max-[820px]:hidden`}
+        className={`${TOOL_BUTTON} ${isAutoReview ? TOOL_ON : TOOL_OFF} max-[900px]:hidden`}
         onClick={(e) => {
           recordAutoReviewSwitch(!isAutoReview, 'header', isInReview)
           setIsAutoReview(!isAutoReview)

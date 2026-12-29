@@ -241,7 +241,7 @@ test('turning it off in the middle shows the results at once, and it stays off',
 
 test('in a narrow window, the switch is in the menu', async ({ page }) => {
   await prepare(page)
-  await page.setViewportSize({ width: 819, height: 720 })
+  await page.setViewportSize({ width: 899, height: 720 })
   await page.goto('/')
   const item = page.getByRole('menuitemcheckbox', { name: '自动复习' })
   await expect(page.getByRole('button', { name: '更多' })).toBeVisible()
@@ -250,7 +250,7 @@ test('in a narrow window, the switch is in the menu', async ({ page }) => {
   await expect(item).toBeChecked()
   await item.click()
   await expect(item).not.toBeChecked()
-  await page.setViewportSize({ width: 820, height: 720 })
+  await page.setViewportSize({ width: 900, height: 720 })
   await expect(item).toBeHidden()
   await page.keyboard.press('Escape')
   await expect(switchButton(page)).toHaveAttribute('aria-pressed', 'false')
@@ -277,6 +277,48 @@ test('the switches of the chapter do not change the review', async ({ page }) =>
   await typeReview(page, ['banner', 'dinner'])
   await expect(result(page).getByText(/复习 2 个，全想起来了/)).toBeVisible()
   expect(await readStorage(page, 'isTransVisible')).toBe(false)
+})
+
+test('someone who listens gets the review by its meaning, and the chapter is counted once', async ({ page }) => {
+  const events: string[] = []
+  await page.route('https://*.mixpanel.com/**', async (route) => {
+    const data = new URLSearchParams(route.request().postData() ?? '').get('data')
+    if (data) {
+      const text = /^[[{]/.test(data) ? data : Buffer.from(data, 'base64').toString()
+      events.push(...[JSON.parse(text)].flat().map(({ event }) => event))
+    }
+    await route.fulfill({ status: 200, json: { status: 1, error: null } })
+  })
+  await prepare(page, { storage: { isListening: true } })
+  await page.goto('/')
+  const listen = page.getByRole('button', { name: /^听写/ })
+  await expect(listen).toHaveAttribute('aria-pressed', 'true')
+  await page.waitForTimeout(1200)
+  await page.keyboard.press('Enter')
+  for (const word of CHAPTER) {
+    await expect.poll(() => readWord(page)).toBe('_'.repeat(word.length))
+    if (word === 'remote') await typeMistake(page, '9')
+    await page.keyboard.type(word, { delay: 20 })
+    // The word stays with its meaning for a moment.
+    await expect.poll(() => readWord(page)).not.toBe(word)
+  }
+
+  await expect(page.getByText('第 1 章的新词打完了，把打错的 1 个再打一遍，看中文打出来。')).toBeVisible()
+  await expect(meaning(page, 'remote')).toBeVisible()
+  await expect(listen).toBeHidden()
+  await typeReview(page, ['remote'])
+  await expect(result(page).getByText('复习 1 个，全想起来了')).toBeVisible()
+  expect(await readStorage(page, 'isListening')).toBe(true)
+  expect(await readTable(page, 'chapterRecords')).toHaveLength(1)
+  const rows = await readTable<Row & { isListening?: boolean }>(page, 'wordRecords')
+  expect(rows.map(({ word, isListening }) => `${word} ${isListening ?? false}`)).toEqual([
+    ...CHAPTER.map((word) => `${word} true`),
+    'remote false',
+  ])
+  // They are sent every five seconds.
+  await expect.poll(() => events.includes('chapter-review'), { timeout: 10_000 }).toBe(true)
+  await page.waitForTimeout(1000)
+  expect(events.filter((event) => event === 'Chapter')).toHaveLength(1)
 })
 
 test('a word that is marked as known in the review stays away, also after an undo of nothing', async ({ page }) => {

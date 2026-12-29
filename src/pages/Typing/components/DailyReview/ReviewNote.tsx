@@ -17,7 +17,7 @@ import { useTranslation } from 'react-i18next'
 export default function ReviewNote({ className = '' }: { className?: string }) {
   const { t } = useTranslation()
   const isDailyReview = useAtomValue(currentDictIdAtom) === DAILY_REVIEW_ID
-  const { isOpen: isDictation } = useAtomValue(activeDictationConfigAtom)
+  const { isOpen: isDictation, isListening } = useAtomValue(activeDictationConfigAtom)
   const { peek } = useAtomValue(hotkeyConfigAtom)
   const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
   const chapterReview = useAtomValue(chapterReviewAtom)
@@ -37,7 +37,7 @@ export default function ReviewNote({ className = '' }: { className?: string }) {
       </p>
     )
   }
-  if (!(isDailyReview || isMissedPractice) || !isDictation) return null
+  if (!(isDailyReview || isMissedPractice) || !isDictation || isListening) return null
   const texts = isMissedPractice ? 'missedPractice' : 'dailyReview'
 
   return (
