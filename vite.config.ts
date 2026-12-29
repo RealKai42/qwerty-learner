@@ -1,5 +1,5 @@
 import { articleWordsPlugin } from './scripts/articleWords'
-import { examplesPlugin, notesPlugin } from './scripts/examples'
+import { examplesPlugin, notesPlugin, sensesPlugin } from './scripts/examples'
 import { introductionPlugin } from './scripts/introduction'
 import { meaningsPlugin } from './scripts/meanings'
 import { searchPagesPlugin } from './scripts/searchPages'
@@ -37,6 +37,7 @@ export default defineConfig(async ({ mode }) => {
       visualizer() as PluginOption,
       examplesPlugin() as PluginOption,
       notesPlugin() as PluginOption,
+      sensesPlugin() as PluginOption,
       meaningsPlugin() as PluginOption,
       wordLibraryPlugin() as PluginOption,
       articleWordsPlugin() as PluginOption,

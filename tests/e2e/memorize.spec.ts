@@ -1005,7 +1005,7 @@ test.describe('on a phone', () => {
     await expect(page.getByText(/^打对了/)).toBeInViewport({ ratio: 1 })
     await press(page, '下一个')
     await press(page, '看答案')
-    await expect(page.getByText(/爆炸的/)).toBeInViewport({ ratio: 1 })
+    await expect(page.getByText(/爆炸的/).first()).toBeInViewport({ ratio: 1 })
   })
 
   test('a tablet without a keyboard never asks to type', async ({ page }) => {
@@ -1139,6 +1139,80 @@ test.describe('the learned words', () => {
       await expect(list(page)).toHaveCount(5)
       await button(page, '返回记单词').tap()
       await expect(button(page, '开始')).toBeVisible()
+    })
+  })
+})
+
+test.describe('a word with several meanings', () => {
+  const senses = (page: Page) => page.getByRole('list', { name: '常用意思' }).getByRole('listitem')
+
+  test('has a sentence for each of them on the back, with the one of the front among them', async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 640 })
+    await useVoice(page)
+    await openWith(page, { cards: [cardRecord('commission', daysAgo(30))] }, {}, '/memorize?review')
+    await expect(word(page, 'commission')).toBeVisible()
+    const front = page.locator('p[lang=en]')
+    await expect(front).toHaveCount(1)
+    const sentence = (await front.textContent()) ?? ''
+    // The meanings would be the answer.
+    await expect(senses(page)).toHaveCount(0)
+
+    await page.keyboard.press(' ')
+    await expect(senses(page)).toHaveCount(3)
+    await expect(senses(page).nth(0)).toContainText('委员会')
+    await expect(senses(page).nth(1)).toContainText('佣金')
+    await expect(senses(page).filter({ hasText: 'AI 生成' }).first()).toBeVisible()
+    await expect(page.locator('p[lang=en]')).toHaveCount(3)
+    await expect(page.getByRole('button', { name: '朗读例句' })).toHaveCount(1)
+    await expect(senses(page).filter({ has: page.getByRole('button', { name: '朗读例句' }) })).toContainText(sentence.trim())
+    await expect.poll(() => spokenTexts(page)).toEqual([sentence.trim()])
+
+    // It is longer than this window, and the arrow keys show the rest.
+    await expect(senses(page).last()).not.toBeInViewport({ ratio: 1 })
+    for (let i = 0; i < 8; i++) await page.keyboard.press('ArrowDown')
+    await expect(senses(page).last()).toBeInViewport({ ratio: 1 })
+    await page.waitForTimeout(PAUSE)
+    await page.keyboard.press('f')
+    // The word is copied with one sentence, from the top of the card.
+    await expect(page.getByText('照着打一遍，记得更牢')).toBeInViewport()
+    await expect(senses(page)).toHaveCount(0)
+  })
+
+  test('has the sentence of the front while they do not load, and a word with one meaning always', async ({ page }) => {
+    await page.route(/\/senses\//, (route) => route.abort())
+    await openWith(page, { cards: [cardRecord('commission', daysAgo(30))] }, {}, '/memorize?review')
+    await expect(word(page, 'commission')).toBeVisible()
+    await page.keyboard.press(' ')
+    await expect(button(page, /^想起来了/)).toBeVisible()
+    await expect(page.locator('p[lang=en]')).toHaveCount(1)
+    await expect(senses(page)).toHaveCount(0)
+    await page.unroute(/\/senses\//)
+    await openWith(page, { cards: [cardRecord('cancel', daysAgo(40))] })
+    await button(page, /^开始/).click()
+    await expect(word(page, 'cancel')).toBeVisible()
+    await page.waitForTimeout(PAUSE)
+    await page.keyboard.press(' ')
+    await expect(button(page, /^想起来了/)).toBeVisible()
+    await expect(page.locator('p[lang=en]')).toHaveCount(1)
+  })
+
+  test.describe('on a phone', () => {
+    test.use(PHONE_OPTIONS)
+    test('they fit, and scroll above the buttons', async ({ page }) => {
+      await emulatePhone(page)
+      await setBefore(page, { hasStartedOnPhone: true })
+      await page.goto('/memorize')
+      await expect(button(page, '开始')).toBeVisible()
+      await addData(page, { cards: [cardRecord('commission', daysAgo(30))] })
+      await page.goto('/memorize?review')
+      await expect(word(page, 'commission')).toBeVisible()
+      await press(page, '看答案', 'tap')
+      await expect(senses(page)).toHaveCount(3)
+      await expectToFitPhone(page)
+      await senses(page).last().scrollIntoViewIfNeeded()
+      // The browser scrolls by whole pixels.
+      await expect(senses(page).last()).toBeInViewport({ ratio: 0.95 })
+      await expect(button(page, /^想起来了/)).toBeInViewport({ ratio: 1 })
     })
   })
 })

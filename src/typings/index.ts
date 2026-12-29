@@ -69,6 +69,12 @@ export type WordNote = {
 /** The examples of a dictionary by word. */
 export type WordExamples = Record<string, WordExample | undefined>
 
+/** One of the common meanings of a word, with a sentence of its own. Without `tatoeba`, the sentence is written by AI. */
+export type WordSense = Pick<WordExample, 'en' | 'form' | 'tatoeba'> & { pos: string; zh: string; enZh: string }
+
+/** The common meanings of the words of a dictionary, the most common one first. Words with only one are not there. */
+export type WordSenses = Record<string, WordSense[] | undefined>
+
 /** The AI collocations & memory notes of a dictionary by word. */
 export type WordNotes = Record<string, WordNote | undefined>
 

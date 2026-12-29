@@ -19,8 +19,11 @@ import { isKeyForControl, isKeyTaken } from '@/utils/hotkeys'
 import type { CardWord } from '@/utils/memorize'
 import { previewDays } from '@/utils/memorize/schedule'
 import type { ReactNode } from 'react'
-import { useEffect, useLayoutEffect } from 'react'
+import { useEffect, useLayoutEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
+
+/** In px, for each press of an arrow key. */
+const SCROLL_STEP = 80
 
 type PlayProps = {
   session: LoadedSession
@@ -63,6 +66,8 @@ function CardOnShow({ session, cards, word }: CardProps) {
     word.again && word.state ? { forgotten: 0, recalled: word.state.dueDay - session.today } : previewDays(word.state, session.today)
   const inDays = (count: number) => (count === 1 ? t('memorize.tomorrow') : t('memorize.inDays', { count }))
 
+  const scrollRef = useRef<HTMLDivElement>(null)
+
   /** For the buttons: not for the second click of a double click, which was for the one before. */
   const onClick = (action: () => void) => () => {
     if (!cards.isTooSoon('click')) action()
@@ -89,6 +94,12 @@ function CardOnShow({ session, cards, word }: CardProps) {
         playKeySound()
         type(key, performance.now())
       }
+      return
+    }
+    if ((key === 'arrowdown' || key === 'arrowup') && !event.shiftKey) {
+      // The back of a word with several meanings can be longer than the window.
+      event.preventDefault()
+      scrollRef.current?.scrollBy({ top: key === 'arrowdown' ? SCROLL_STEP : -SCROLL_STEP })
       return
     }
     if (!isEnter && !['f', 'j', 'k', 'z'].includes(key)) return
@@ -163,7 +174,9 @@ function CardOnShow({ session, cards, word }: CardProps) {
   return (
     <>
       <Progress label={t('memorize.progress')} value={doneCount} max={total} className="mt-3 flex-none phone:mt-0" />
-      <div className="-mx-column flex min-h-0 flex-1 flex-col overflow-y-auto px-column not-phone:mx-0 not-phone:px-0">{face}</div>
+      <div ref={scrollRef} className="-mx-column flex min-h-0 flex-1 flex-col overflow-y-auto px-column not-phone:mx-0 not-phone:px-0">
+        {face}
+      </div>
       <Bottom>
         {buttons}
         <div className="mt-2 flex h-8 items-center justify-center gap-2 phone:h-11 phone:low:mt-0 phone:low:empty:hidden">

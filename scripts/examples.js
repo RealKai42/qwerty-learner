@@ -229,6 +229,8 @@ const pickSenses = (senses, library, otherMeanings, { url }) => {
     const known = toMeaningCharacters(trans)
     const list = senses[name].filter(({ zh }) => [...toMeaningCharacters(zh)].some((character) => known.has(character)))
     if (list.length < 2) return
+    // The sentence on the front of a card, which is also the one that is read aloud, must be among them.
+    if (!list.some(({ en }) => !en || en === library[name].en)) return
     picked[name] = list.map(({ pos, zh, en, enZh, form }) => {
       if (en) return { pos, zh, en, enZh, form }
       const example = library[name]
