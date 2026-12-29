@@ -3,8 +3,18 @@ import { SURFACE } from '@/components/ui/styles'
 import { useNextPageState, usePracticePath } from '@/hooks/useBackToPractice'
 import { useLeaveArticle } from '@/hooks/useLeaveArticle'
 import { seenReviewAtom, useYearReview } from '@/hooks/useYearReview'
-import { AnalysisPage, ArticlesPage, DailyWordsPage, ErrorBookPage, SentencePage, WordBookPage, YearReviewPage } from '@/pages'
+import {
+  AnalysisPage,
+  ArticlesPage,
+  DailyWordsPage,
+  ErrorBookPage,
+  MemorizePage,
+  SentencePage,
+  WordBookPage,
+  YearReviewPage,
+} from '@/pages'
 import { hasSeenDailyWordsAtom } from '@/store/clueGuessAtom'
+import { hasSeenMemorizeAtom } from '@/store/memorizeAtom'
 import { recordAnalysisAction, recordErrorBookAction } from '@/utils'
 import { REVIEW_PATH, REVIEW_YEAR } from '@/utils/yearReview'
 import { useAtomValue } from 'jotai'
@@ -14,6 +24,7 @@ import { Link, useLocation } from 'react-router-dom'
 import IconSentences from '~icons/tabler/align-left'
 import IconBookmarks from '~icons/tabler/bookmarks'
 import IconYear from '~icons/tabler/calendar-star'
+import IconMemorize from '~icons/tabler/cards'
 import IconChartBar from '~icons/tabler/chart-bar'
 import IconArticles from '~icons/tabler/file-text'
 import IconWords from '~icons/tabler/letter-case'
@@ -77,6 +88,8 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
   const hasYearReview = useYearReview()
   const seenReview = useAtomValue(seenReviewAtom)
   const hasSeenDailyWords = useAtomValue(hasSeenDailyWordsAtom)
+  const hasSeenMemorize = useAtomValue(hasSeenMemorizeAtom)
+  const isAtMemorize = pathname === '/memorize'
   const isAtDailyWords = pathname === '/daily-words'
 
   return (
@@ -102,7 +115,18 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
         ))}
       </nav>
       <span aria-hidden="true" className={SEPARATOR} />
-      {/* Something to play beside the practice. It leads back to it, as the pages below do. */}
+      {/* The words to remember, over all chapters. It leads back to the practice, as the pages below do. */}
+      <SidebarLink
+        to="/memorize"
+        Icon={IconMemorize}
+        text={t('sidebar.memorize')}
+        label={t('memorize.title')}
+        current={isAtMemorize ? 'page' : undefined}
+        isNew={!hasSeenMemorize}
+        state={isAtMemorize ? state : nextPageState}
+        preload={MemorizePage.preload}
+      />
+      {/* Something to play beside the practice. */}
       <SidebarLink
         to="/daily-words"
         Icon={IconDailyWords}

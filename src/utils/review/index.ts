@@ -8,6 +8,8 @@ import type { LanguageType } from '@/typings'
 import { db } from '@/utils/db'
 import { isKnownWord } from '@/utils/db/known-words'
 import type { IWordRecord } from '@/utils/db/record'
+import type { WordHistory } from '@/utils/memorize/schedule'
+import { addPractice } from '@/utils/memorize/schedule'
 import { getAllNames, getCurrentName } from '@/utils/renamedWords'
 import { safeStorage } from '@/utils/safeStorage'
 
@@ -23,6 +25,8 @@ const STORAGE_KEY = 'dailyReview'
  */
 type Schedule = {
   words: Map<string, WordSchedule>
+  /** What the practice says about the English words, for the cards. */
+  histories: Map<string, WordHistory>
   practiceDays: Set<number>
   lastId: number
   lastTime?: number
@@ -31,7 +35,7 @@ type Schedule = {
 
 type SavedRecord = IWordRecord & { id: number }
 
-const createSchedule = (): Schedule => ({ words: new Map(), practiceDays: new Set(), lastId: 0, recordCount: 0 })
+const createSchedule = (): Schedule => ({ words: new Map(), histories: new Map(), practiceDays: new Set(), lastId: 0, recordCount: 0 })
 
 let schedule = createSchedule()
 let pendingRead: Promise<unknown> = Promise.resolve()
@@ -54,6 +58,8 @@ async function readNewRecords() {
       const word = getCurrentName(record.dict, record.word)
       const key = getScheduleKey(language, word)
       schedule.words.set(key, addRecord(schedule.words.get(key), { ...record, word, timeStamp }, language))
+      if (language === 'en')
+        schedule.histories.set(word, addPractice(schedule.histories.get(word), record, toDay(new Date(timeStamp * 1000))))
     })
     if (records.length < CHUNK_LENGTH) return
   }
@@ -71,6 +77,15 @@ async function getSchedule(): Promise<Schedule> {
 /** Call after records are merged or taken away. */
 export function resetSchedule() {
   schedule = createSchedule()
+}
+
+/** What the practice says about each English word, and the days of all practice. */
+export async function readEnglishPractice() {
+  const { words, histories, practiceDays } = await getSchedule()
+  return {
+    practiceDays,
+    words: Array.from(histories, ([word, history]) => ({ history, schedule: words.get(getScheduleKey('en', word)) as WordSchedule })),
+  }
 }
 
 /** Every word that the user has practiced in any dictionary of the language, as the dictionary spells it now. */
@@ -98,6 +113,15 @@ function readSavedReview(today: number): SavedReview {
 
 function saveReview(review: SavedReview) {
   safeStorage.setItem(STORAGE_KEY, JSON.stringify(review))
+}
+
+/** Words that their dictionary no longer has. */
+export const readMissingWords = (): ReadonlySet<string> => new Set(readSavedReview(toDay(new Date())).missing)
+
+export function addMissingWords(language: LanguageType, words: string[]) {
+  const saved = readSavedReview(toDay(new Date()))
+  const missing = [...saved.missing, ...words.map((word) => getScheduleKey(language, word))]
+  saveReview({ ...saved, missing: Array.from(new Set(missing)) })
 }
 
 async function getDueWords(language: LanguageType) {

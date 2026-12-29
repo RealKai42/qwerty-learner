@@ -86,7 +86,7 @@ test.describe('the spelling of a word', () => {
     await expect(page.getByText('释义 biopsy')).toBeVisible()
     await page.goto('/')
     await page.getByRole('button', { name: '今日复习 1 词' }).click()
-    await expect.poll(() => readWord(page)).toBe('_'.repeat('biospy'.length))
+    await expect(page.getByRole('heading', { name: 'biospy', level: 2 })).toBeVisible()
   })
 
   test('back to the first spelling, nothing is renamed any more', async ({ page }) => {
@@ -429,7 +429,8 @@ test('a word that is also practiced in a dictionary of the site is still reviewe
   await expect(page).toHaveURL(/\/gallery/)
   await page.getByRole('button', { name: '返回练习' }).click()
   await page.getByRole('button', { name: '今日复习 1 词' }).click()
-  await expect.poll(() => readWord(page)).toBe('_'.repeat('cancel'.length))
+  await expect(page.getByRole('heading', { name: 'cancel', level: 2 })).toBeVisible()
+  await page.keyboard.press(' ')
   await expect(page.getByText(/取消/).first()).toBeVisible()
 })
 

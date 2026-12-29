@@ -1,0 +1,91 @@
+import Play from './Play'
+import Settings from './Settings'
+import Start from './Start'
+import Summary from './Summary'
+import { useSession } from './useSession'
+import PageFrame, { EmptyMessage } from '@/components/PageFrame'
+import { PageLoading } from '@/components/PageShell'
+import PhoneFrame from '@/components/phone/PhoneFrame'
+import { usePhonePractice } from '@/components/phone/usePhonePractice'
+import { Button } from '@/components/ui/button'
+import { useBackToPractice } from '@/hooks/useBackToPractice'
+import { useIsPhone } from '@/hooks/useIsPhone'
+import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
+import { usePlanSettings } from '@/pages/Typing/components/DailyReview/useDailyReview'
+import { hasSeenMemorizeAtom, memorizeConfigAtom } from '@/store/memorizeAtom'
+import { useAreKnownWordsReady } from '@/utils/db/known-words'
+import { useSetAtom } from 'jotai'
+import type { ReactNode } from 'react'
+import { useEffect, useState } from 'react'
+import { useTranslation } from 'react-i18next'
+import { useSearchParams } from 'react-router-dom'
+
+/** What every page with keys on a phone does. */
+function PhonePractice({ children }: { children: ReactNode }) {
+  usePhonePractice()
+  return <PhoneFrame hasKeys>{children}</PhoneFrame>
+}
+
+/** The words of today on cards: the ones that are due, and some new ones. */
+export default function MemorizePage() {
+  const { t } = useTranslation()
+  const isPhone = useIsPhone()
+  const close = useBackToPractice()
+  useLeaveOnEscape(close)
+  const setHasSeen = useSetAtom(hasSeenMemorizeAtom)
+  useEffect(() => setHasSeen(true), [setHasSeen])
+
+  // The review of today begins at once. It has no new words for those who have never asked for them.
+  const [params] = useSearchParams()
+  const [isDirect] = useState(() => params.has('review'))
+  const setConfig = useSetAtom(memorizeConfigAtom)
+  const settings = usePlanSettings(!isDirect)
+  const [isPlaying, setIsPlaying] = useState(isDirect)
+  const { session, hasFailed, load, clear } = useSession(settings, useAreKnownWordsReady(), isPlaying)
+  const [progress, setProgress] = useState<string>()
+
+  const finish = () => {
+    clear()
+    setIsPlaying(false)
+    load()
+  }
+  const more = async () => {
+    const next = await load(true)
+    const hasMore = !!next && next.words.length > 0
+    if (hasMore) setIsPlaying(true)
+    // After a failure, the page says so itself.
+    return hasMore || !next
+  }
+
+  const isShowingCards = isPlaying && !!session && session.words.length > 0
+  const content = (
+    <PageFrame title={t('memorize.title')} meta={isShowingCards ? progress : undefined} sideAction={<Settings />} onClose={close}>
+      {hasFailed ? (
+        <div className="flex min-h-0 flex-1 flex-col items-center justify-center pb-16">
+          <div role="alert">
+            <EmptyMessage title={t('memorize.loadFailed')} detail={t('memorize.loadFailedDetail')} />
+          </div>
+          <Button type="button" variant="secondary" onClick={() => load()} className="-mt-12">
+            {t('common.retry')}
+          </Button>
+        </div>
+      ) : !session ? (
+        <PageLoading />
+      ) : isShowingCards ? (
+        <Play key={session.words.map(({ name }) => name).join()} session={session} onProgress={setProgress} onFinish={finish} />
+      ) : session.words.length > 0 ? (
+        <Start
+          session={session}
+          settings={settings}
+          onStart={() => {
+            setConfig({ hasStarted: true })
+            setIsPlaying(true)
+          }}
+        />
+      ) : (
+        <Summary summary={session.summary} settings={settings} onMore={more} onClose={close} />
+      )}
+    </PageFrame>
+  )
+  return isPhone ? <PhonePractice>{content}</PhonePractice> : content
+}

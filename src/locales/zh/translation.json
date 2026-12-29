@@ -782,7 +782,8 @@
       "invalidFile": "无法读取「{{file}}」。请选择从这里存的备份文件（.gz）。现在的数据没有改变。",
       "importFailed": "合并没有完成，原来的记录都还在。请再试一次。",
       "withoutDicts": "自己的词库没能读出来，这份备份里没有词库，练习记录都在。",
-      "newClueRounds": "每日五词的成绩会多 {{total}} 组。"
+      "newClueRounds": "每日五词的成绩会多 {{total}} 组。",
+      "newCards": "记单词会多 {{total}} 条记录。"
     },
     "sound": {
       "word": "单词发音",
@@ -1103,7 +1104,8 @@
     "learned": "{{total}} 个已经记牢",
     "left": "{{total}} 个还没复习",
     "today": "今天练了 {{total}} 词 · 连续 {{days}} 天",
-    "continue": "继续 {{name}}"
+    "continue": "继续 {{name}}",
+    "introCards": "练过的词，会在快忘的时候再来一次。先看英文想意思，熟一点以后看中文打出来，想不起来的隔天就再来。以前的练习记录也算在内。"
   },
   "phonetic": {
     "us": "美",
@@ -1116,7 +1118,8 @@
     "statistics": "统计",
     "wordList": "词表",
     "yearReview": "年度回顾",
-    "dailyWords": "每日五词"
+    "dailyWords": "每日五词",
+    "memorize": "记单词"
   },
   "sentence": {
     "switch": {
@@ -1732,5 +1735,80 @@
     },
     "loadFailed": "题目没有加载出来",
     "loadFailedDetail": "请检查网络，再试一次。"
+  },
+  "memorize": {
+    "title": "记单词",
+    "loadFailed": "单词没有加载出来",
+    "loadFailedDetail": "请检查网络，再试一次。已经记过的不会丢。",
+    "saveFailed": "浏览器没能存下刚才的记录，会在下一个词时再试一次",
+    "start": {
+      "title": "今天 {{total}} 个词",
+      "reviews": "复习 {{total}} 个",
+      "news": "新词 {{total}} 个",
+      "minutes": "大约 {{total}} 分钟",
+      "how": "先看英文，想一想意思，再翻开对答案。没想起来的过一会儿、明天再来，想起来的隔几天再来，越记得牢，隔得越久。",
+      "howSpell": "熟一点以后，改成看着中文把词打出来。",
+      "source": "新词来自「{{name}}」",
+      "behind": "到期的词比较多，先把它们复习好，今天不加新词。",
+      "go": "开始"
+    },
+    "kind": {
+      "fresh": "新词",
+      "met": "练过的词",
+      "review": "复习",
+      "again": "再来一次"
+    },
+    "flip": "看答案",
+    "keySpace": "空格",
+    "forgotten": "没想起来",
+    "recalled": "想起来了",
+    "againSoon": "过几个词再来",
+    "tomorrow": "明天再来",
+    "inDays": "{{count}} 天后再来",
+    "copy": "照着打一遍，记得更牢",
+    "spell": "看着中文，把词打出来",
+    "giveUp": "想不起来",
+    "shown": "照着打完，过几个词再来",
+    "spelled": "打对了，{{when}}",
+    "missed": "没记住也没关系，过几个词再来",
+    "next": "下一个",
+    "known": "早就会了",
+    "knownDone": "「{{word}}」已标为熟词，不再出现",
+    "undo": "撤销",
+    "progress": "今天的进度",
+    "done": {
+      "title": "今天的 {{total}} 个词记完了",
+      "titleNone": "今天没有要记的词",
+      "detail": "{{recalled}} 个一次就想起来",
+      "detailNew": "新词 {{total}} 个",
+      "streak": "连续 {{total}} 天",
+      "tomorrow": "明天有 {{total}} 个词要复习。",
+      "tomorrowNone": "明天没有到期的词。",
+      "left": "还有 {{total}} 个到期的词，今天有空可以接着复习。",
+      "forgotten": "第一次没想起来的",
+      "more": "再来 {{total}} 个",
+      "moreReviews": "接着复习",
+      "back": "回到练习",
+      "noMore": "这本词典的词都学过了，可以去词库换一本。",
+      "noMoreWordBook": "生词本里没有新的英语单词了。",
+      "notEnglish": "记单词现在只支持英语。你正在练的不是英语词典，换一本英语词典就有新词了。",
+      "gallery": "去词库"
+    },
+    "settings": {
+      "title": "记单词设置",
+      "newPerDay": "每天新词",
+      "load5": "平均每天复习 25 个左右，大约 4 分钟。",
+      "load10": "平均每天复习 50 个左右，大约 8 分钟。",
+      "load20": "平均每天复习 100 个左右，大约 16 分钟。",
+      "goal": "要记到",
+      "know": "认识",
+      "spell": "会拼写",
+      "knowDetail": "一直是看英文想意思。适合主要为了阅读的人。",
+      "spellDetail": "先看英文想意思，熟一点以后看中文打出来。",
+      "source": "新词来自",
+      "dict": "正在练的词典",
+      "wordBook": "生词本",
+      "sourceDetail": "在章节里打过的词会排在前面。"
+    }
   }
 }

@@ -112,7 +112,7 @@ for (const file of readdirSync(FOLDER)) {
 
       await page.goto('/')
       await expect(page.getByText(/按任意键(开始|继续)/)).toBeVisible()
-      expect(await readData(page)).toEqual(oldData)
+      expect(await readData(page)).toEqual({ ...oldData, cards: [] })
     })
 
     test('goes on in the same chapter, and the new records join the old ones', async ({ browser }) => {

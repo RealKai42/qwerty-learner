@@ -2,6 +2,7 @@ import { articleConfigAtom } from './articleAtom'
 import { keepChapterPlace, removeChapterPlace } from './chapterPlaces'
 import type { SavedPlace } from './dictPlaceAtom'
 import { allPlacesAtom, currentPlaceAtom, openChapterAtom } from './dictPlaceAtom'
+import { storedMemorizeConfigAtom } from './memorizeAtom'
 import { sentenceConfigAtom } from './sentenceAtom'
 import type { InterfaceLanguage } from '@/i18n'
 import i18n, { changeInterfaceLanguage } from '@/i18n'
@@ -65,6 +66,7 @@ const SETTINGS = {
   isShowExample: isShowExampleAtom,
   sentenceConfig: sentenceConfigAtom,
   articleConfig: articleConfigAtom,
+  memorizeConfig: storedMemorizeConfigAtom,
 } as unknown as Record<string, SettingAtom>
 const LANGUAGE_KEY = 'interfaceLanguage'
 

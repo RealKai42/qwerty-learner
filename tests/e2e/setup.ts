@@ -107,6 +107,31 @@ export const test = base.extend<Fixtures>({
   },
 })
 
+/**
+ * A review as the versions before the cards have left it for English words: the list is open, in place of a chapter. Other
+ * languages still have it. Opens the page with it.
+ */
+export async function openOldReview(page: Page, words: { name: string; trans: string[]; dict: string }[], chapter = 0) {
+  await page.addInitScript(
+    ({ words, chapter }) => {
+      if (sessionStorage.getItem('old-review')) return
+      sessionStorage.setItem('old-review', 'true')
+      const store = (key: string, value: unknown) => localStorage.setItem(key, JSON.stringify(value))
+      store('wordBookPractice', {
+        words: words.map((word) => ({ ...word, usphone: '', ukphone: '', language: 'en', languageCategory: 'en' })),
+        previous: { dictId: 'cet4', chapter, name: `CET-4 第 ${chapter + 1} 章`, progress: null },
+      })
+      store('currentDict', 'daily-review')
+      store('currentChapter', 0)
+      const now = new Date()
+      const day = Math.floor(now.getTime() / 86_400_000 - now.getTimezoneOffset() / 1440)
+      store('dailyReview', { day, words: { en: words.map(({ name }) => name) }, missing: [] })
+    },
+    { words, chapter },
+  )
+  await page.goto('/')
+}
+
 export async function readWord(page: Page): Promise<string> {
   return page.evaluate(() => {
     return [...document.querySelectorAll('span.font-mono')]

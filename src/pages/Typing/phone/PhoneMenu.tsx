@@ -6,7 +6,7 @@ import { useComputerPage } from '@/components/phone/useComputerPage'
 import { SettingGroup, SettingSwitch } from '@/components/ui/setting-row'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
-import { currentDictIdAtom, hintSoundsConfigAtom, keySoundsConfigAtom, pronunciationConfigAtom } from '@/store'
+import { currentDictIdAtom, currentDictInfoAtom, hintSoundsConfigAtom, keySoundsConfigAtom, pronunciationConfigAtom } from '@/store'
 import { clueGuessRoundsAtom } from '@/store/clueGuessAtom'
 import { sentenceConfigAtom } from '@/store/sentenceAtom'
 import { recordAnalysisAction, recordErrorBookAction } from '@/utils'
@@ -21,6 +21,7 @@ import IconDonationHouse from '~icons/my-icons/donation-house'
 import IconBookmarks from '~icons/tabler/bookmarks'
 import IconBooks from '~icons/tabler/books'
 import IconReview from '~icons/tabler/calendar-repeat'
+import IconMemorize from '~icons/tabler/cards'
 import IconChartBar from '~icons/tabler/chart-bar'
 import IconChevronRight from '~icons/tabler/chevron-right'
 import IconKnown from '~icons/tabler/circle-check'
@@ -61,6 +62,8 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
   const dispatch = useContext(TypingDispatchContext)
   const currentDictId = useAtomValue(currentDictIdAtom)
   const reviewCount = useReviewCount(`${currentDictId}/${status?.isFinished}`)
+  // English words come on cards, and the page has more to do than what is due.
+  const isEnglish = useAtomValue(currentDictInfoAtom).language === 'en'
   const openComputerPage = useComputerPage()
 
   const open = (path: string) => () => {
@@ -73,11 +76,12 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
       <DailyWordsLink onClick={open('/daily-words')} />
       <nav className="-mx-2 grid grid-cols-4 gap-y-1">
         <Item
-          Icon={IconReview}
-          text={t('phone.review')}
+          Icon={isEnglish ? IconMemorize : IconReview}
+          text={t(isEnglish ? 'memorize.title' : 'phone.review')}
           badge={reviewCount}
-          disabled={reviewCount === 0}
+          disabled={!isEnglish && reviewCount === 0}
           onClick={() => {
+            if (isEnglish) return open('/memorize')()
             onClose()
             onStartReview()
           }}

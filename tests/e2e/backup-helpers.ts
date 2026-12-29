@@ -19,6 +19,7 @@ export type Data = {
   reviewRecords: Row[]
   wordBook: Row[]
   knownWords: Row[]
+  cards: Row[]
 }
 
 export const DAY = 86_400
@@ -33,6 +34,17 @@ export const wordRecord = (word: string, timeStamp: number, more: Row = {}): Row
   timing: [100, 120],
   wrongCount: 0,
   mistakes: {},
+  ...more,
+})
+/** An answer on a card. */
+export const cardRecord = (word: string, timeStamp: number, more: Row = {}): Row => ({
+  // As the site makes them: in the order of the time.
+  id: `${(timeStamp * 1000).toString(36).padStart(9, '0')}-${word}`,
+  word,
+  dict: 'cet4',
+  timeStamp,
+  isRecalled: true,
+  askedAs: 'look',
   ...more,
 })
 export const chapterRecord = (timeStamp: number, wordRecordIds: number[], more: Row = {}): Row => ({
@@ -73,8 +85,11 @@ export async function openDevice(browser: Browser, path = '/'): Promise<Page> {
 
 export async function readData(page: Page): Promise<Data> {
   return page.evaluate(async () => {
+    // Each one is made by the first page that asks for it.
+    const made = new Set((await indexedDB.databases()).map(({ name }) => name))
     const read = (name: string, tables: string[]) =>
       new Promise<Row[][]>((resolve, reject) => {
+        if (!made.has(name)) return resolve(tables.map(() => []))
         const open = indexedDB.open(name)
         open.onerror = () => reject(open.error)
         open.onsuccess = async () => {
@@ -96,7 +111,8 @@ export async function readData(page: Page): Promise<Data> {
     const [wordRecords, chapterRecords, reviewRecords] = await read('RecordDB', ['wordRecords', 'chapterRecords', 'reviewRecords'])
     const [wordBook] = await read('WordBookDB', ['words'])
     const [knownWords] = await read('KnownWordsDB', ['words'])
-    return { wordRecords, chapterRecords, reviewRecords, wordBook, knownWords }
+    const [cards] = await read('CardDB', ['records'])
+    return { wordRecords, chapterRecords, reviewRecords, wordBook, knownWords, cards }
   })
 }
 
@@ -128,6 +144,7 @@ export async function addData(page: Page, data: Partial<Data>) {
       reviewRecords: ['RecordDB', 'reviewRecords'],
       wordBook: ['WordBookDB', 'words'],
       knownWords: ['KnownWordsDB', 'words'],
+      cards: ['CardDB', 'records'],
     }
     for (const [key, rows] of Object.entries(data)) {
       const [name, table] = stores[key]

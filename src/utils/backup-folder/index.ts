@@ -7,6 +7,7 @@ import { readSettings } from '@/store/backupStateAtom'
 import { readRounds } from '@/store/clueGuessAtom'
 import { db } from '@/utils/db'
 import { articleDB } from '@/utils/db/articles'
+import { cardDB } from '@/utils/db/cards'
 import { describeCustomDicts } from '@/utils/db/custom-dict-db'
 import type { Backup } from '@/utils/db/data-export'
 import { readBackup, readBackupExtras, readPlaces } from '@/utils/db/data-export'
@@ -222,7 +223,7 @@ async function describeRecords(): Promise<{
     db.chapterRecords.toCollection().reverse().limit(1).primaryKeys(),
   ])
   const ends = { words: toId((lastWord as { id?: unknown } | undefined)?.id), chapters: toId(lastChapters[0]) }
-  const [words, chapters, reviews, sentences, articles, texts, articlePlaces, savedWords, knownWords, places] = await Promise.all([
+  const [words, chapters, reviews, sentences, articles, texts, articlePlaces, savedWords, knownWords, cards, places] = await Promise.all([
     countUpTo(db.wordRecords, ends.words),
     countUpTo(db.chapterRecords, ends.chapters),
     db.reviewRecords.count(),
@@ -232,6 +233,7 @@ async function describeRecords(): Promise<{
     articleDB.progress.toArray().catch(() => []),
     wordBookDB.words.count().catch(() => 0),
     knownWordsDB.words.count().catch(() => 0),
+    cardDB.records.count().catch(() => 0),
     readPlaces().catch(() => ({})),
   ])
   // When these can't be read, nothing is written: a file without them would look like a whole one.
@@ -241,12 +243,12 @@ async function describeRecords(): Promise<{
     hash(JSON.stringify(value) ?? ''),
   )
   return {
-    description: [words, chapters, reviews, sentences, articles, texts, savedWords, knownWords, ...changing].join(','),
-    counts: { words, chapters, sentences, articles },
+    description: [words, chapters, reviews, sentences, articles, texts, savedWords, knownWords, cards, ...changing].join(','),
+    counts: { words, chapters, sentences, articles, cards },
     ends,
     dictRows,
     isEmpty:
-      words + chapters + reviews + sentences + articles + texts + savedWords + knownWords === 0 &&
+      words + chapters + reviews + sentences + articles + texts + savedWords + knownWords + cards === 0 &&
       Object.keys(dictRows).length + Object.keys(clueRounds).length === 0,
   }
 }

@@ -1,0 +1,151 @@
+import Bottom from './Bottom'
+import { useEnter } from './useEnter'
+import { PHONE_BUTTON, PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
+import { Button } from '@/components/ui/button'
+import { Kbd } from '@/components/ui/kbd'
+import { useNextPageState } from '@/hooks/useBackToPractice'
+import { useIsPhone } from '@/hooks/useIsPhone'
+import { loadPracticeWords } from '@/pages/ErrorBook/loadPracticeWords'
+import type { PracticeWord } from '@/store/wordBookAtom'
+import type { DaySummary, PlanSettings } from '@/utils/memorize'
+import { isEnglish } from '@/utils/memorize'
+import { MORE_NEW_WORDS } from '@/utils/memorize/plan'
+import { useEffect, useRef, useState } from 'react'
+import { useTranslation } from 'react-i18next'
+import { useNavigate } from 'react-router-dom'
+
+type SummaryProps = {
+  summary: DaySummary
+  settings: PlanSettings
+  /** Returns whether there were more words. */
+  onMore: () => Promise<boolean>
+  onClose: () => void
+}
+
+/** All of today is done, or there was nothing to do. */
+export default function Summary({ summary, settings, onMore, onClose }: SummaryProps) {
+  const { t, i18n } = useTranslation()
+  const isPhone = useIsPhone()
+  const navigate = useNavigate()
+  const nextPageState = useNextPageState()
+  const [hasNoMore, setHasNoMore] = useState(false)
+  const forgotten = useForgotten(summary.forgotten)
+  const { todayCount, recalledCount, newCount, tomorrowCount, streak, leftCount } = summary
+  const gap = i18n.language === 'zh' ? '' : ' '
+
+  const canHaveNew = settings.source === 'wordBook' || isEnglish(settings.place?.dictId)
+  const canHaveMore = leftCount > 0 || (canHaveNew && !hasNoMore)
+  const isLoadingRef = useRef(false)
+  const more = async () => {
+    if (isLoadingRef.current) return
+    isLoadingRef.current = true
+    if (!(await onMore())) setHasNoMore(true)
+    isLoadingRef.current = false
+  }
+  const openGallery = () => navigate('/gallery', { replace: true, state: nextPageState })
+  useEnter(onClose)
+
+  const parts = [
+    t('memorize.done.detail', { recalled: recalledCount }),
+    newCount > 0 && t('memorize.done.detailNew', { total: newCount }),
+    streak > 1 && t('memorize.done.streak', { total: streak }),
+  ].filter(Boolean)
+  const note =
+    leftCount > 0
+      ? t('memorize.done.left', { total: leftCount })
+      : !canHaveNew
+        ? t('memorize.done.notEnglish')
+        : hasNoMore
+          ? t(settings.source === 'wordBook' ? 'memorize.done.noMoreWordBook' : 'memorize.done.noMore')
+          : undefined
+  const tomorrow = tomorrowCount > 0 ? t('memorize.done.tomorrow', { total: tomorrowCount }) : t('memorize.done.tomorrowNone')
+  const isGalleryOffered = settings.source === 'dict' && !canHaveMore
+  const moreText = leftCount > 0 ? t('memorize.done.moreReviews') : t('memorize.done.more', { total: MORE_NEW_WORDS })
+  const other = canHaveMore
+    ? { text: moreText, onClick: more }
+    : isGalleryOffered
+      ? { text: t('memorize.done.gallery'), onClick: openGallery }
+      : undefined
+
+  const buttons = !isPhone && (
+    <div className="mt-7 flex gap-3">
+      <Button type="button" size="lg" onClick={onClose} className="gap-2">
+        {t('memorize.done.back')}
+        <Kbd isOnColor>Enter</Kbd>
+      </Button>
+      {other && (
+        <Button type="button" size="lg" variant="outline" onClick={other.onClick}>
+          {other.text}
+        </Button>
+      )}
+    </div>
+  )
+
+  return (
+    <>
+      <div className="flex min-h-0 flex-1 flex-col overflow-y-auto">
+        {todayCount === 0 ? (
+          <div className="mx-auto my-auto w-full max-w-[560px] py-4">
+            <h2 className="text-3xl font-semibold text-foreground phone:text-[28px]">{t('memorize.done.titleNone')}</h2>
+            <p className="mt-3 text-[15px] leading-relaxed text-secondary-foreground">{note ?? tomorrow}</p>
+            {buttons}
+          </div>
+        ) : (
+          <div className="mx-auto my-auto w-full max-w-[560px] py-4">
+            <h2 className="text-3xl font-semibold text-foreground phone:text-[28px]">{t('memorize.done.title', { total: todayCount })}</h2>
+            <p className="mt-2 text-[15px] text-secondary-foreground tabular-nums">{parts.join(' · ')}</p>
+            {forgotten.length > 0 && (
+              <section className="mt-6">
+                <h3 className="text-[13px] font-medium text-muted-foreground">{t('memorize.done.forgotten')}</h3>
+                <ul className="mt-1.5 divide-y divide-border border-y border-border">
+                  {forgotten.map(({ name, trans }) => (
+                    <li key={name} className="flex items-baseline gap-4 py-2 text-[15px]">
+                      <span lang="en" translate="no" className="w-40 shrink-0 font-medium wrap-break-word text-foreground phone:w-32">
+                        {name}
+                      </span>
+                      <span className="line-clamp-2 min-w-0 text-muted-foreground">{trans.join('；')}</span>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+            <p className="mt-5 text-[15px] leading-relaxed text-secondary-foreground">
+              {tomorrow}
+              {note && `${gap}${note}`}
+            </p>
+            {buttons}
+          </div>
+        )}
+      </div>
+      {isPhone && (
+        <Bottom>
+          <div className="flex gap-2.5">
+            {other && (
+              <button type="button" className={PHONE_BUTTON} onClick={other.onClick}>
+                {other.text}
+              </button>
+            )}
+            <button type="button" className={PHONE_PRIMARY_BUTTON} onClick={onClose}>
+              {t('memorize.done.back')}
+            </button>
+          </div>
+        </Bottom>
+      )}
+    </>
+  )
+}
+
+/** The words with their meanings. Without a connection, there is no list. */
+function useForgotten(words: DaySummary['forgotten']): PracticeWord[] {
+  const [loaded, setLoaded] = useState<PracticeWord[]>([])
+  useEffect(() => {
+    let isStale = false
+    loadPracticeWords(words)
+      .then((list) => !isStale && setLoaded(list))
+      .catch((error) => console.error('Failed to load the forgotten words:', error))
+    return () => {
+      isStale = true
+    }
+  }, [words])
+  return loaded
+}

@@ -3,7 +3,7 @@ import { useReviewCount, useStartReview } from './useDailyReview'
 import Tooltip from '@/components/Tooltip'
 import { Button } from '@/components/ui/button'
 import { PANEL, TOOL_LABEL } from '@/components/ui/styles'
-import { currentDictIdAtom, hasSeenReviewIntroAtom } from '@/store'
+import { currentDictIdAtom, currentDictInfoAtom, hasSeenReviewIntroAtom } from '@/store'
 import { REVIEW_INTERVALS } from '@/utils/review/schedule'
 import { useAtom, useAtomValue } from 'jotai'
 import { useContext, useEffect, useState } from 'react'
@@ -56,6 +56,7 @@ export default function DailyReviewButton() {
 function Intro({ onStart, isTyping }: { onStart: () => void; isTyping: boolean }) {
   const { t } = useTranslation()
   const [hasSeen, setHasSeen] = useAtom(hasSeenReviewIntroAtom)
+  const isEnglish = useAtomValue(currentDictInfoAtom).language === 'en'
   // It stays for this visit, hidden while the user types, but does not come back on the next one.
   const [isOpen, setIsOpen] = useState(!hasSeen)
   useEffect(() => {
@@ -76,7 +77,9 @@ function Intro({ onStart, isTyping }: { onStart: () => void; isTyping: boolean }
     >
       <h2 className="text-[15px] font-medium text-foreground">{t('dailyReview.introTitle')}</h2>
       <p className="mt-1.5 text-[13px] leading-relaxed text-secondary-foreground">
-        {t('dailyReview.introDetail', { days: REVIEW_INTERVALS.join(t('dailyReview.separator')) })}
+        {isEnglish
+          ? t('dailyReview.introCards')
+          : t('dailyReview.introDetail', { days: REVIEW_INTERVALS.join(t('dailyReview.separator')) })}
       </p>
       <p className="mt-1.5 text-[13px] leading-relaxed text-secondary-foreground">{t('dailyReview.introKnown')}</p>
       <div className="mt-3 flex justify-end gap-1.5">

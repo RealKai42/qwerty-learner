@@ -782,7 +782,8 @@
       "invalidFile": "“{{file}}” could not be read. Choose a backup file saved from here (.gz). Your current data has not changed.",
       "importFailed": "The merge did not finish. Your records are all still here. Please try again.",
       "withoutDicts": "Your own dictionaries could not be read. This backup has your records, but not the dictionaries.",
-      "newClueRounds": "Rounds of the daily five to add: {{total}}."
+      "newClueRounds": "Rounds of the daily five to add: {{total}}.",
+      "newCards": "Adds {{total}} answers from the cards."
     },
     "sound": {
       "word": "Word pronunciation",
@@ -1103,7 +1104,8 @@
     "learned": "{{total}} learned",
     "left": "{{total}} not reviewed yet",
     "today": "Words today: {{total}} · Days in a row: {{days}}",
-    "continue": "Continue {{name}}"
+    "continue": "Continue {{name}}",
+    "introCards": "Words you have practiced come back when you are about to forget them. You see the word and think of its meaning, and once you know it better you type it. A forgotten word is back the next day. Your earlier practice counts too."
   },
   "phonetic": {
     "us": "US",
@@ -1116,7 +1118,8 @@
     "statistics": "Stats",
     "wordList": "List",
     "yearReview": "Year",
-    "dailyWords": "Daily 5"
+    "dailyWords": "Daily 5",
+    "memorize": "Cards"
   },
   "sentence": {
     "switch": {
@@ -1732,5 +1735,80 @@
     "loadFailed": "The words could not be loaded",
     "loadFailedDetail": "Check the connection, and try again.",
     "guessed": "Guessed. Hints used: {{count}}"
+  },
+  "memorize": {
+    "title": "Memorize",
+    "loadFailed": "The words did not load",
+    "loadFailedDetail": "Check your connection and try again. What you have done is kept.",
+    "saveFailed": "The browser could not save the last answer. It will be tried again with the next word",
+    "start": {
+      "title": "Words today: {{total}}",
+      "reviews": "{{total}} to review",
+      "news": "{{total}} new",
+      "minutes": "about {{total}} min",
+      "how": "Look at the word and think of its meaning, then check. A word you forgot comes back in a moment and again tomorrow. A word you remembered comes back in some days, and later each time.",
+      "howSpell": "Once you know a word better, you type it from its meaning.",
+      "source": "New words from “{{name}}”",
+      "behind": "Many words are due. Review them first; no new words today.",
+      "go": "Start"
+    },
+    "kind": {
+      "fresh": "New",
+      "met": "Practiced",
+      "review": "Review",
+      "again": "Once more"
+    },
+    "flip": "Show answer",
+    "keySpace": "Space",
+    "forgotten": "Forgot",
+    "recalled": "Got it",
+    "againSoon": "back in a moment",
+    "tomorrow": "back tomorrow",
+    "inDays": "back in {{count}} days",
+    "copy": "Type it once while you see it",
+    "spell": "Type the word from its meaning",
+    "giveUp": "Can't remember",
+    "shown": "Type it to the end. It comes back in a moment",
+    "spelled": "Right, {{when}}",
+    "missed": "Never mind, it comes back in a moment",
+    "next": "Next",
+    "known": "I know this well",
+    "knownDone": "“{{word}}” is marked as known and will not come back",
+    "undo": "Undo",
+    "progress": "Progress today",
+    "done": {
+      "title": "Done for today: {{total}} words",
+      "titleNone": "No words for today",
+      "detail": "{{recalled}} remembered at once",
+      "detailNew": "{{total}} new",
+      "streak": "Days in a row: {{total}}",
+      "tomorrow": "Words due tomorrow: {{total}}.",
+      "tomorrowNone": "Nothing is due tomorrow.",
+      "left": "{{total}} more words are due. Go on if you have time.",
+      "forgotten": "Forgotten at first",
+      "more": "{{total}} more",
+      "moreReviews": "Review more",
+      "back": "Back to practice",
+      "noMore": "You have been through this dictionary. Choose another one in the library.",
+      "noMoreWordBook": "There are no more new English words in your word book.",
+      "notEnglish": "This page is for English words only, and you are practicing another language. Choose an English dictionary to get new words.",
+      "gallery": "Open the library"
+    },
+    "settings": {
+      "title": "Settings",
+      "newPerDay": "New words a day",
+      "load5": "About 25 reviews a day, or 4 minutes.",
+      "load10": "About 50 reviews a day, or 8 minutes.",
+      "load20": "About 100 reviews a day, or 16 minutes.",
+      "goal": "Goal",
+      "know": "Recognize",
+      "spell": "Spell",
+      "knowDetail": "You always see the word and think of its meaning. For those who mostly read.",
+      "spellDetail": "At first you see the word. Once you know it better, you type it from its meaning.",
+      "source": "New words from",
+      "dict": "Current dictionary",
+      "wordBook": "Word book",
+      "sourceDetail": "Words you have typed in the chapters come first."
+    }
   }
 }
