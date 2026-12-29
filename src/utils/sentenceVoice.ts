@@ -1,5 +1,5 @@
 import { hasEnglishVoice, speakEnglish, stopSpeaking } from './englishVoice'
-import { hasLoadedWords, playWord, stopWord, unloadWords } from './wordSounds'
+import { hasLoadedWords, playText, playWord, preloadWords, stopWord, unloadWords } from './wordSounds'
 
 /**
  * How sentences are read: as a whole by a voice of the system, or else word by word with the sounds
@@ -7,7 +7,7 @@ import { hasLoadedWords, playWord, stopWord, unloadWords } from './wordSounds'
  */
 export type VoiceMode = 'unknown' | 'sentences' | 'words' | 'unavailable'
 
-type ReadOptions = { volume: number; rate: number; isBritish: boolean }
+type ReadOptions = { volume: number; rate: number; isBritish: boolean; onEnd?: () => void }
 
 /** In milliseconds. Browsers fill the list of voices only some time after it is asked for. */
 const VOICES_TIMEOUT = 1000
@@ -102,6 +102,17 @@ export function readSentence(text: string, options: ReadOptions, onNoVoice: () =
       setMode('words')
       onNoVoice()
     },
+  })
+}
+
+/**
+ * Reads a sentence that nobody types. Without a voice for it, its words come one after the other. `onEnd` tells whether there was
+ * any sound, and is not called when something else is read instead.
+ */
+export function readText(text: string, options: Omit<ReadOptions, 'onEnd'>, onEnd: (hasSound: boolean) => void) {
+  readSentence(text, { ...options, onEnd: () => onEnd(true) }, () => {
+    preloadWords(text, options.isBritish)
+    playText(text, options, onEnd)
   })
 }
 

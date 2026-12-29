@@ -11,7 +11,7 @@ import type { AskedAs } from '@/utils/memorize/plan'
 import { putBack } from '@/utils/memorize/plan'
 import { answer, isReadyToSpell } from '@/utils/memorize/schedule'
 import { useAtomValue } from 'jotai'
-import { useCallback, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 /**
@@ -30,6 +30,8 @@ type Cards = {
   isRight?: boolean
   /** The way back from the last answer. */
   undo?: LastStep
+  /** How many new words are still on their way, in place of ones that the user has known. */
+  comingCount: number
   /** Another number for every card, also when the same word comes again. */
   turn: number
 }
@@ -45,8 +47,8 @@ const hasLetters = ({ name }: CardWord) => /[a-z]/i.test(name)
 export function useSaveCard() {
   const { t } = useTranslation()
   return useCallback(
-    (word: CardWord, isRecalled: boolean, askedAs: AskedAs, undoes?: string) => {
-      const { id, saving } = saveCard({ word: word.name, dict: word.dict, isRecalled, askedAs, ...(undoes && { undoes }) })
+    (word: CardWord, isRecalled: boolean, askedAs: AskedAs, more: { duration?: number; undoes?: string }) => {
+      const { id, saving } = saveCard({ word: word.name, dict: word.dict, isRecalled, askedAs, ...more })
       saving.catch((error) => {
         console.error('保存记单词的记录时出错：', error)
         showNotice(t('memorize.saveFailed'))
@@ -63,7 +65,7 @@ export function useTakeBack() {
   const save = useSaveCard()
   return useCallback(
     async ({ queue, id, known }: LastStep) => {
-      if (id) save(queue[0], false, 'look', id)
+      if (id) save(queue[0], false, 'look', { undoes: id })
       if (!known) return
       await removeKnownWord(known, known.language).catch((error) => {
         console.error('更新熟词时出错：', error)
@@ -75,7 +77,11 @@ export function useTakeBack() {
 }
 
 /** The cards that are left, and what the answers do to them. */
-export function useCards(session: LoadedSession, onFinish: (undo?: LastStep) => void) {
+export function useCards(
+  session: LoadedSession,
+  onFinish: (undo?: LastStep) => void,
+  loadNewWord: (exclude: ReadonlySet<string>) => Promise<CardWord | undefined>,
+) {
   const { t } = useTranslation()
   const { goal } = useAtomValue(memorizeConfigAtom)
   // A tablet without a keyboard can't type here. There, every word is only looked at.
@@ -86,11 +92,19 @@ export function useCards(session: LoadedSession, onFinish: (undo?: LastStep) => 
     canType && goal === 'spell' && hasLetters(word) && (word.again ? word.again === 'spell' : isReadyToSpell(word.state)) ? 'spell' : 'look'
   const firstPhase = (queue: readonly CardWord[]): Phase => (queue[0] && askAs(queue[0]) === 'spell' ? 'spell' : 'front')
 
-  const [cards, setCards] = useState<Cards>(() => ({ queue: session.words, phase: firstPhase(session.words), turn: 0 }))
+  const [cards, setCards] = useState<Cards>(() => ({
+    queue: session.words,
+    phase: firstPhase(session.words),
+    turn: 0,
+    comingCount: 0,
+  }))
   /** Two keys can come before the page is drawn again, so each one goes on from what the one before has left. */
   const cardsRef = useRef(cards)
   /** When the buttons on the page were last others. */
   const changedAtRef = useRef(performance.now())
+  /** When the card came. */
+  const openedAtRef = useRef(performance.now())
+  const getDuration = () => Math.round(performance.now() - openedAtRef.current)
   const update = (change: Partial<Cards>) => {
     const { phase, turn } = cardsRef.current
     cardsRef.current = { ...cardsRef.current, ...change }
@@ -98,6 +112,8 @@ export function useCards(session: LoadedSession, onFinish: (undo?: LastStep) => 
     setCards(cardsRef.current)
   }
 
+  const finish = useStableCallback(onFinish)
+  const loadAnother = useStableCallback(loadNewWord)
   const save = useSaveCard()
   const takeBack = useTakeBack()
 
@@ -106,8 +122,9 @@ export function useCards(session: LoadedSession, onFinish: (undo?: LastStep) => 
 
   const open = (queue: readonly CardWord[], change: Partial<Cards> = {}) => {
     update({ queue, phase: firstPhase(queue), isRight: undefined, turn: cardsRef.current.turn + 1, ...change })
+    openedAtRef.current = performance.now()
     // The last answer can be taken back too, from the page that comes next.
-    if (queue.length === 0) onFinish(cardsRef.current.undo)
+    if (queue.length === 0 && cardsRef.current.comingCount === 0) finish(cardsRef.current.undo)
   }
 
   /** The word as it comes back after a mistake. Only the first answer of the day moves the next day. */
@@ -124,10 +141,11 @@ export function useCards(session: LoadedSession, onFinish: (undo?: LastStep) => 
     const { queue, phase } = cardsRef.current
     const [word] = queue
     if (phase !== 'back' || !word) return
-    const undo = { queue, id: save(word, isRecalled, 'look') }
+    const undo = { queue, id: save(word, isRecalled, 'look', { duration: getDuration() }) }
     if (isRecalled) return open(queue.slice(1), { undo })
     const nextQueue = putBack(queue, toForgotten(word, 'look'))
-    if (canType && hasLetters(word)) update({ queue: [word, ...nextQueue], phase: 'copy', undo })
+    // Who only wants to know the word has no need to write it.
+    if (canType && goal === 'spell' && hasLetters(word)) update({ queue: [word, ...nextQueue], phase: 'copy', undo })
     else open(nextQueue, { undo })
   }
 
@@ -141,7 +159,7 @@ export function useCards(session: LoadedSession, onFinish: (undo?: LastStep) => 
   const noteSpelling = (isRight: boolean) => {
     const { queue, isRight: old } = cardsRef.current
     if (old !== undefined || !queue[0]) return
-    save(queue[0], isRight, 'spell')
+    save(queue[0], isRight, 'spell', { duration: getDuration() })
     update({ isRight, undo: undefined })
   }
   const finishSpelling = () => cardsRef.current.phase === 'spell' && update({ phase: 'spelled' })
@@ -150,6 +168,50 @@ export function useCards(session: LoadedSession, onFinish: (undo?: LastStep) => 
     const { queue, phase, isRight } = cardsRef.current
     if (phase !== 'spelled') return
     open(isRight ? queue.slice(1) : putBack(queue, toForgotten(queue[0], 'spell')))
+  }
+
+  /** The words of this session, which must not come a second time. */
+  const namesRef = useRef(new Set(session.words.map(({ name }) => name)))
+  const loadingRef = useRef<Promise<void>>(Promise.resolve())
+  /** The steps that still wait for their new word, and the words that have come for the others. */
+  const waitingRef = useRef(new Set<LastStep>())
+  const cameRef = useRef(new WeakMap<LastStep, string>())
+  const isGoneRef = useRef(false)
+  useEffect(() => {
+    isGoneRef.current = false
+    return () => {
+      isGoneRef.current = true
+    }
+  }, [])
+
+  /** Another new word in place of the one that the user has known. */
+  const addNewWord = (step: LastStep) => {
+    waitingRef.current.add(step)
+    // One after the other, or two would get the same word.
+    loadingRef.current = loadingRef.current.then(async () => {
+      if (!waitingRef.current.has(step)) return
+      const word = await loadAnother(namesRef.current).catch((error) => {
+        console.error('Failed to load another word:', error)
+        return undefined
+      })
+      // The step was taken back in the meantime.
+      if (isGoneRef.current || !waitingRef.current.delete(step)) return
+      const { queue, undo } = cardsRef.current
+      const comingCount = cardsRef.current.comingCount - 1
+      if (!word) {
+        update({ comingCount })
+        // The user was waiting for it.
+        if (queue.length === 0 && comingCount === 0) finish(undo)
+        return
+      }
+      namesRef.current.add(word.name)
+      cameRef.current.set(step, word.name)
+      // It is still there when a later answer is taken back.
+      const nextUndo = undo && undo !== step ? { ...undo, queue: [...undo.queue, word] } : undo
+      const change = { comingCount, undo: nextUndo }
+      if (queue.length === 0) open([word], change)
+      else update({ queue: [...queue, word], ...change })
+    })
   }
 
   const isMarkingRef = useRef(false)
@@ -161,7 +223,13 @@ export function useCards(session: LoadedSession, onFinish: (undo?: LastStep) => 
     isMarkingRef.current = true
     try {
       await addKnownWord(word, { id: word.dict, language: word.language, languageCategory: word.languageCategory })
-      if (cardsRef.current.turn === turn) open(queue.slice(1), { undo: { queue, known: word } })
+      if (cardsRef.current.turn === turn) {
+        const step: LastStep = { queue, known: word }
+        // The words that are due are as many as they are.
+        const isNew = word.kind !== 'review'
+        open(queue.slice(1), { undo: step, comingCount: cardsRef.current.comingCount + (isNew ? 1 : 0) })
+        if (isNew) addNewWord(step)
+      }
       showNotice(t('memorize.knownDone', { word: word.name }))
     } catch (error) {
       console.error('更新熟词时出错：', error)
@@ -175,7 +243,11 @@ export function useCards(session: LoadedSession, onFinish: (undo?: LastStep) => 
     const { undo, phase } = cardsRef.current
     if (!undo || phase === 'spelled') return
     takeBack(undo)
-    open(undo.queue, { undo: undefined })
+    // The new word that has come for a known one goes again.
+    const came = cameRef.current.get(undo)
+    if (came) namesRef.current.delete(came)
+    const comingCount = cardsRef.current.comingCount - (waitingRef.current.delete(undo) ? 1 : 0)
+    open(undo.queue, { undo: undefined, comingCount })
   }
 
   return {
@@ -185,7 +257,7 @@ export function useCards(session: LoadedSession, onFinish: (undo?: LastStep) => 
     word: cards.queue[0] as CardWord | undefined,
     total: session.words.length,
     // The word that is copied is in the queue twice.
-    doneCount: session.words.length - cards.queue.length + (cards.phase === 'copy' ? 1 : 0),
+    doneCount: session.words.length - cards.queue.length - cards.comingCount + (cards.phase === 'copy' ? 1 : 0),
     flip: useStableCallback(flip),
     judge: useStableCallback(judge),
     finishCopy: useStableCallback(finishCopy),

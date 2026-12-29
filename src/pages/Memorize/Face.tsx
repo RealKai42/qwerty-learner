@@ -1,18 +1,23 @@
 import type { Phase } from './useCards'
+import { useExampleSound } from './useExampleSound'
 import type { useTypedWord } from './useTypedWord'
+import Tooltip from '@/components/Tooltip'
+import { WordBookButton } from '@/components/WordBookButton'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
+import { SoundIcon } from '@/components/WordPronunciationIcon/SoundIcon'
 import { useIsLow } from '@/components/phone/useIsLow'
 import { useActionHotkey } from '@/hooks/useActionHotkey'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { ExampleText, StudyNotesCard, useDictExample, useDictNote } from '@/pages/Typing/components/WordPanel/components/Example'
 import Phonetic from '@/pages/Typing/components/WordPanel/components/Phonetic'
 import PhoneWord from '@/pages/Typing/phone/PhoneWord'
-import { phoneticConfigAtom, pronunciationConfigAtom } from '@/store'
+import { hotkeyConfigAtom, phoneticConfigAtom, pronunciationConfigAtom } from '@/store'
+import { useIsInWordBook, useToggleWordBook } from '@/utils/db/word-book'
 import type { CardWord } from '@/utils/memorize'
 import noop from '@/utils/noop'
 import { useAtomValue } from 'jotai'
-import { useRef } from 'react'
+import { useMemo, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 
 /** The word is as wide as this at most, on a computer. */
@@ -45,7 +50,39 @@ export default function Face({ word, phase, typed, status, isRight, onFlip }: Fa
   // Its sound or its phonetic would tell the word.
   const isHidden = phase === 'spell' && !typing.isShown
   const isOpen = phase === 'back' || phase === 'spelled'
-  useActionHotkey('pronounce', () => !isHidden && soundRef.current?.play())
+  const exampleSound = useExampleSound({ text: example?.en, isHidden, isTyping, isOpen, wordRef: soundRef })
+  useActionHotkey('pronounce', () => {
+    if (isHidden) return
+    exampleSound.stop()
+    soundRef.current?.play()
+  })
+
+  const { hasFailed } = exampleSound
+  const exampleButton = example?.en && !isHidden && (
+    <span className="inline-block align-middle" onClick={(event) => event.stopPropagation()}>
+      <Tooltip
+        content={hasFailed ? t('memorize.readExampleFailed') : t('memorize.readExample')}
+        hotkey={hasFailed || isTyping ? undefined : 'S'}
+        placement="bottom"
+      >
+        <SoundIcon
+          animated={exampleSound.isReading}
+          onClick={exampleSound.toggle}
+          label={t('memorize.readExample')}
+          error={hasFailed ? t('memorize.readExampleFailed') : undefined}
+          className="-my-1.5 block h-8 w-8 cursor-pointer text-muted-foreground phone:-my-2.5 phone:h-11 phone:w-11"
+          iconClassName="mx-auto h-[18px] w-[18px]"
+        />
+      </Tooltip>
+    </span>
+  )
+
+  const isSaved = useIsInWordBook(word, word.language)
+  const { dict: id, language, languageCategory } = word
+  const source = useMemo(() => ({ id, language, languageCategory }), [id, language, languageCategory])
+  const toggleSaved = useToggleWordBook(word, source)
+  useActionHotkey('toggleWordBook', (event) => isOpen && !event.repeat && toggleSaved())
+  const saveHotkey = useAtomValue(hotkeyConfigAtom).toggleWordBook
 
   const kind = word.again ? 'again' : word.kind
   return (
@@ -81,7 +118,12 @@ export default function Face({ word, phase, typed, status, isRight, onFlip }: Fa
         {!isHidden && (
           <>
             {isPhoneticOpen && <Phonetic word={word} />}
-            <span onClick={(event) => event.stopPropagation()}>
+            <span
+              onClick={(event) => {
+                event.stopPropagation()
+                exampleSound.stop()
+              }}
+            >
               <WordPronunciationIcon
                 ref={soundRef}
                 word={word}
@@ -93,6 +135,14 @@ export default function Face({ word, phase, typed, status, isRight, onFlip }: Fa
                 iconClassName="mx-auto h-5 w-5"
               />
             </span>
+            {isOpen && (
+              // Space still belongs to the card.
+              <span onClick={() => (document.activeElement as HTMLElement | null)?.blur()}>
+                <Tooltip content={t(isSaved ? 'wordBook.remove' : 'wordBook.add')} hotkey={saveHotkey} placement="bottom">
+                  <WordBookButton isSaved={isSaved} onToggle={toggleSaved} />
+                </Tooltip>
+              </span>
+            )}
           </>
         )}
       </div>
@@ -104,8 +154,15 @@ export default function Face({ word, phase, typed, status, isRight, onFlip }: Fa
         </div>
       )}
       {example && (
-        <div className="mx-auto mt-4 max-w-[560px] text-lg phone:mt-3 phone:text-[17px] low:mt-1 low:text-base">
-          <ExampleText example={example} word={word.name} showTrans={!isFront} isWordHidden={isHidden} inlineNotes={false} />
+        <div className="mx-auto mt-4 max-w-[560px] text-lg phone:mt-3 phone:text-[17px] low:phone:mt-1 low:phone:text-base">
+          <ExampleText
+            example={example}
+            word={word.name}
+            showTrans={!isFront}
+            isWordHidden={isHidden}
+            inlineNotes={false}
+            action={exampleButton}
+          />
         </div>
       )}
       {isOpen && note && (

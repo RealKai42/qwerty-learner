@@ -188,7 +188,15 @@
     "loading": "Reading your practice records…",
     "loadFailedDetail": "Refresh the page to try again.",
     "seconds": "{{value}} s",
-    "weekdays": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "weekdays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
     "groups": {
       "words": "Words",
       "practice": "Practice",
@@ -230,8 +238,22 @@
     "recall": {
       "title": "After {{gap}}, {{share}} are still right",
       "note": "How often a word was right at once after some days without it, typed by sight or from memory.",
-      "gaps": ["1 day", "2 to 3 days", "4 to 7 days", "8 to 15 days", "16 to 30 days", "over a month"],
-      "shortGaps": ["1 d", "2–3 d", "4–7 d", "8–15 d", "16–30 d", "30+ d"],
+      "gaps": [
+        "1 day",
+        "2 to 3 days",
+        "4 to 7 days",
+        "8 to 15 days",
+        "16 to 30 days",
+        "over a month"
+      ],
+      "shortGaps": [
+        "1 d",
+        "2–3 d",
+        "4–7 d",
+        "8–15 d",
+        "16–30 d",
+        "30+ d"
+      ],
       "tip": "After {{gap}}\n{{share}} of {{total}} were right at once"
     },
     "chapters": {
@@ -305,7 +327,16 @@
       "0": "Left ",
       "1": "Right "
     },
-    "fingers": ["pinky", "ring", "middle", "index", "index", "middle", "ring", "pinky"],
+    "fingers": [
+      "pinky",
+      "ring",
+      "middle",
+      "index",
+      "index",
+      "middle",
+      "ring",
+      "pinky"
+    ],
     "keys": {
       "mode": "What the keyboard shows",
       "missRate": "Mistakes",
@@ -427,7 +458,10 @@
         "month": "{{name}}"
       },
       "hours": {
-        "title": ["{{start}}:00 to {{end}}:00", "is my keyboard time"],
+        "title": [
+          "{{start}}:00 to {{end}}:00",
+          "is my keyboard time"
+        ],
         "note": "{{share}} of my letters are from these hours",
         "parts": {
           "dawn": "",
@@ -453,11 +487,17 @@
         "note": "About {{total}} misses in 100 tries"
       },
       "mix": {
-        "title": ["Going for {{expected}},", "I hit {{typed}}"],
+        "title": [
+          "Going for {{expected}},",
+          "I hit {{typed}}"
+        ],
         "note": "{{total}} times so far"
       },
       "pauses": {
-        "title": ["These words always", "make me stop halfway"]
+        "title": [
+          "These words always",
+          "make me stop halfway"
+        ]
       },
       "books": {
         "unit": "English texts",
@@ -1759,7 +1799,8 @@
       "howSpell": "Once you know a word better, you type it from its meaning.",
       "source": "New words from “{{name}}”",
       "behind": "Many words are due. Review them first; no new words today.",
-      "go": "Start"
+      "go": "Start",
+      "change": "Change dictionary"
     },
     "kind": {
       "fresh": "New",
@@ -1802,7 +1843,10 @@
       "noMore": "You have been through this dictionary. Choose another one in the library.",
       "noMoreWordBook": "There are no more new English words in your word book.",
       "notEnglish": "This page is for English words only, and you are practicing another language. Choose an English dictionary to get new words.",
-      "gallery": "Open the library"
+      "gallery": "Open the library",
+      "open": "Details of {{word}}",
+      "wordBookEmpty": "There are no English words in the word book yet. Words that you save during practice go there. Until then, new words can come from a dictionary.",
+      "useDict": "Use the dictionary"
     },
     "settings": {
       "title": "Settings",
@@ -1818,7 +1862,26 @@
       "source": "New words from",
       "dict": "Current dictionary",
       "wordBook": "Word book",
-      "sourceDetail": "Words you have typed in the chapters come first."
+      "sourceDetail": "Words you have typed in the chapters come first.",
+      "load30": "If you come every day, about 180 reviews a day after two months, or 36 minutes. With many reviews, there are fewer new words.",
+      "load50": "If you come every day, about 300 reviews a day after two months, or an hour. With many reviews, there are fewer new words.",
+      "sound": "Read aloud",
+      "soundDetail": "First the word, and then the example with the answer. The practice has the same setting."
+    },
+    "readExample": "Read the example aloud",
+    "readExampleFailed": "The example cannot be read aloud right now. Check the network, or add an English voice in the system settings.",
+    "pace": {
+      "learned": "{{learned}} / {{total}} words of {{name}} learned",
+      "measured": "About {{time}} to go at this speed",
+      "planned": "With {{count}} new words a day, and fewer later on, it takes about {{time}}",
+      "finished": "All of them are learned",
+      "days_one": "1 day",
+      "days_other": "{{count}} days",
+      "months_one": "1 month",
+      "months_other": "{{count}} months",
+      "years_one": "1 year",
+      "years_other": "{{count}} years",
+      "learnedOnly": "{{learned}} / {{total}} words learned"
     }
   }
 }

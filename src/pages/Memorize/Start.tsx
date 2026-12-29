@@ -1,9 +1,12 @@
 import Bottom from './Bottom'
+import ProgressLine from './ProgressLine'
 import { useEnter } from './useEnter'
+import { useOpenGallery } from './useOpenGallery'
 import type { LoadedSession } from './useSession'
 import { PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
 import { Button } from '@/components/ui/button'
 import { Kbd } from '@/components/ui/kbd'
+import { TEXT_LINK } from '@/components/ui/styles'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
@@ -24,9 +27,20 @@ export default function Start({ session, settings, onStart }: StartProps) {
   const { goal, source } = useAtomValue(memorizeConfigAtom)
   const { words, reviewCount, newCount, isBehind } = session
   useEnter(onStart)
+  const openGallery = useOpenGallery()
 
   const dict = words.some(({ kind }) => kind === 'fresh') && settings.place ? idDictionaryMap[settings.place.dictId] : undefined
   const sourceName = source === 'wordBook' ? t('memorize.settings.wordBook') : dict && getDictionaryName(dict)
+  const hasSource = !isBehind && newCount > 0 && !!sourceName
+  const changeButton = source === 'dict' && (
+    <button
+      type="button"
+      onClick={openGallery}
+      className={`${TEXT_LINK} shrink-0 text-brand hover:underline phone:-my-3 phone:min-h-11 phone:px-2`}
+    >
+      {t('memorize.start.change')}
+    </button>
+  )
   const minutes = Math.max(1, Math.round((reviewCount * SECONDS.review + newCount * SECONDS.new) / 60))
   const parts = [
     reviewCount > 0 && t('memorize.start.reviews', { total: reviewCount }),
@@ -46,10 +60,18 @@ export default function Start({ session, settings, onStart }: StartProps) {
               {t('memorize.start.how')}
               {goal === 'spell' && `${gap}${t('memorize.start.howSpell')}`}
             </p>
-            {isBehind ? (
-              <p>{t('memorize.start.behind')}</p>
-            ) : (
-              newCount > 0 && sourceName && <p className="text-muted-foreground">{t('memorize.start.source', { name: sourceName })}</p>
+            {isBehind && <p>{t('memorize.start.behind')}</p>}
+            {hasSource && (
+              <div className="flex items-center gap-3">
+                <p>{t('memorize.start.source', { name: sourceName })}</p>
+                {changeButton}
+              </div>
+            )}
+            {session.summary.progress && (
+              <div className="flex items-start gap-3 text-muted-foreground tabular-nums">
+                <ProgressLine progress={session.summary.progress} settings={settings} hasName={!hasSource} />
+                {!hasSource && !isBehind && changeButton}
+              </div>
             )}
           </div>
           {!isPhone && (

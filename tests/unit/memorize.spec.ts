@@ -1,7 +1,7 @@
 import type { ICardRecord } from '@/utils/db/cards'
 import { readGivenAnswers } from '@/utils/memorize/answers'
 import type { StudiedWord } from '@/utils/memorize/plan'
-import { countNewWords, makePlan, pickReviews, putBack } from '@/utils/memorize/plan'
+import { countNewWords, estimateDays, makePlan, pickReviews, putBack } from '@/utils/memorize/plan'
 import type { DayResult } from '@/utils/memorize/schedule'
 import {
   addPractice,
@@ -260,5 +260,23 @@ test.describe('the words of a day', () => {
     expect(putBack(['a', 'b', 'c', 'd', 'e'], 'a')).toEqual(['b', 'c', 'd', 'a', 'e'])
     expect(putBack(['a', 'b'], 'a')).toEqual(['b', 'a'])
     expect(putBack(['a'], 'a')).toEqual(['a'])
+  })
+})
+
+test.describe('how long a dictionary takes', () => {
+  const learned = (...days: number[]): StudiedWord[] =>
+    days.map((learnedDay, i) => ({ word: `w${i}`, dict: 'cet4', mistakeCount: 0, learnedDay }))
+
+  test('at first with what the user has chosen, and fewer new words later on', () => {
+    expect(estimateDays([], 300, 10, 1000)).toEqual({ days: 30, isMeasured: false })
+    expect(estimateDays(learned(999, 1000), 2600, 10, 1000).days).toBeGreaterThan(260)
+    expect(estimateDays([], 0, 10, 1000).days).toBe(0)
+  })
+  test('after a week, with the speed of the last days', () => {
+    // 10 words in 10 days.
+    expect(estimateDays(learned(...Array.from({ length: 10 }, (_, i) => 991 + i)), 50, 20, 1000)).toEqual({ days: 50, isMeasured: true })
+  })
+  test('a break is no slow week', () => {
+    expect(estimateDays(learned(800, 801, 999, 1000), 300, 10, 1000)).toEqual({ days: 30, isMeasured: false })
   })
 })

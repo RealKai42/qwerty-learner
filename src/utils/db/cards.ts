@@ -19,6 +19,8 @@ export interface ICardRecord {
   isRecalled: boolean
   /** Whether the user looked at the word and said whether they knew it, or typed it from memory. */
   askedAs: AskedAs
+  /** From the moment that the card was there until the answer, in ms. Nothing uses it yet, but it can't be found out later. */
+  duration?: number
   /** The user has taken back the answer with this id, and this record is no answer itself. */
   undoes?: string
 }
@@ -35,6 +37,7 @@ export function isCardRecord(value: unknown): value is ICardRecord {
     record.timeStamp >= 0 &&
     typeof record.isRecalled === 'boolean' &&
     (record.askedAs === 'look' || record.askedAs === 'spell') &&
+    (record.duration === undefined || (typeof record.duration === 'number' && record.duration >= 0)) &&
     (record.undoes === undefined || typeof record.undoes === 'string')
   )
 }

@@ -14,8 +14,10 @@ import { useBackToPractice } from '@/hooks/useBackToPractice'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { usePlanSettings } from '@/pages/Typing/components/DailyReview/useDailyReview'
+import { useCorrectAccent } from '@/pages/Typing/hooks/useCorrectAccent'
 import { hasSeenMemorizeAtom, memorizeConfigAtom } from '@/store/memorizeAtom'
 import { useAreKnownWordsReady } from '@/utils/db/known-words'
+import { loadNewWord } from '@/utils/memorize'
 import { useSetAtom } from 'jotai'
 import type { ReactNode } from 'react'
 import { useEffect, useState } from 'react'
@@ -34,6 +36,7 @@ export default function MemorizePage() {
   const isPhone = useIsPhone()
   const close = useBackToPractice()
   useLeaveOnEscape(close)
+  useCorrectAccent()
   const setHasSeen = useSetAtom(hasSeenMemorizeAtom)
   useEffect(() => setHasSeen(true), [setHasSeen])
 
@@ -87,7 +90,13 @@ export default function MemorizePage() {
       ) : !session ? (
         <PageLoading />
       ) : isShowingCards ? (
-        <Play key={session.words.map(({ name }) => name).join()} session={session} onProgress={setProgress} onFinish={finish} />
+        <Play
+          key={session.words.map(({ name }) => name).join()}
+          session={session}
+          onProgress={setProgress}
+          onFinish={finish}
+          loadNewWord={(exclude) => loadNewWord(session.isMore ? { ...settings, hasFresh: true } : settings, session.isMore, exclude)}
+        />
       ) : session.words.length > 0 ? (
         <Start
           session={session}

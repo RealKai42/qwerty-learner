@@ -1,6 +1,6 @@
 import { readGivenAnswers } from './answers'
 import type { AskedAs, Plan, PlanWord, StudiedWord } from './plan'
-import { makePlan, pickReviews } from './plan'
+import { estimateDays, makePlan, pickReviews } from './plan'
 import type { CardState, DayResult } from './schedule'
 import { getPracticeResults, replay, uniteResults } from './schedule'
 import { CHAPTER_LENGTH } from '@/constants'
@@ -102,6 +102,7 @@ async function readStudied(today: number) {
       dict,
       otherDicts,
       ...rest,
+      learnedDay: results[0]?.day,
       state: getState(word, results),
       dictated: last ? undefined : readDictated(results, today),
       today: last && { isRecalled: last.isRecalled, askedAs: last.askedAs, isFirstDay: results[0].day >= today },
@@ -186,7 +187,7 @@ async function readPlan({ newPerDay, source, place, hasFresh }: PlanSettings, is
 export const countToday = async (settings: PlanSettings): Promise<number> => (await readPlan(settings)).words.length
 
 export type CardWord = PracticeWord & Pick<PlanWord, 'kind' | 'state' | 'again'>
-export type Session = Omit<Plan, 'words'> & { words: CardWord[]; today: number }
+export type Session = Omit<Plan, 'words'> & { words: CardWord[]; today: number; isMore: boolean }
 
 /** How often the words are chosen again without the ones that their dictionary no longer has. */
 const MAX_TRIES = 5
@@ -209,7 +210,16 @@ async function loadChosen<T extends { words: PlanWord[] }>(choose: () => Promise
 
 /** The words to do now. Throws when a dictionary can't be loaded. */
 export const loadSession = (settings: PlanSettings, { isMore = false } = {}): Promise<Session> =>
-  loadChosen(() => readPlan(settings, isMore))
+  loadChosen(async () => ({ ...(await readPlan(settings, isMore)), isMore }))
+
+/** One more new word, in place of one that the user has known before. There is none when the day has enough, or no word is left. */
+export async function loadNewWord(settings: PlanSettings, isMore: boolean, exclude: ReadonlySet<string>): Promise<CardWord | undefined> {
+  const { words } = await loadChosen(async () => {
+    const plan = await readPlan(settings, isMore)
+    return { words: plan.words.filter(({ word, kind }) => kind !== 'review' && !exclude.has(word)).slice(0, 1) }
+  })
+  return words[0]
+}
 
 /**
  * Words to review after a chapter: the ones that are due first, and then the ones that were only copied so far. The limits of the
@@ -235,15 +245,46 @@ export type DaySummary = {
   streak: number
   /** Words that are still due after the ones of today. */
   leftCount: number
+  /** How far the user is in the dictionary, or in the word book. Missing when there are no new words to learn. */
+  progress?: DictProgress
+}
+
+export type DictProgress = {
+  learnedCount: number
+  totalCount: number
+  /** In how many days the rest is learned. */
+  days: number
+  /** Whether that is the speed of the last days, and not only what the settings say. */
+  isMeasured: boolean
 }
 
 /** What the user has done today. */
 export async function readSummary(settings: PlanSettings): Promise<DaySummary> {
   const today = toDay(new Date())
-  const [{ studied, days }, { answers }] = await Promise.all([readStudied(today), readAnswers()])
+  const [{ studied, days }, { answers }, wanted] = await Promise.all([readStudied(today), readAnswers(), readWanted(settings)])
   const asked = studied.filter((word) => word.today)
   const isRecalled = ({ word }: StudiedWord) => answers.get(word)?.results.find(({ day }) => day === today)?.isRecalled === true
+
+  const learned = new Set(studied.flatMap(({ word, state }) => (state ? [word] : [])))
+  const total = wanted.words.filter(({ word }) => /[a-z]/i.test(word))
+  const names = new Set(total.map(({ word }) => word))
+  const learnedCount = total.filter(({ word }) => learned.has(word) || isKnown(word)).length
+  const hasProgress = settings.hasFresh && (settings.source === 'wordBook' || isEnglish(settings.place?.dictId))
+  const progress = hasProgress
+    ? {
+        learnedCount,
+        totalCount: total.length,
+        // Other dictionaries say nothing about the speed in this one.
+        ...estimateDays(
+          studied.filter(({ word }) => names.has(word)),
+          total.length - learnedCount,
+          settings.newPerDay,
+          today,
+        ),
+      }
+    : undefined
   return {
+    progress,
     todayCount: asked.length,
     recalledCount: asked.filter(isRecalled).length,
     newCount: asked.filter(({ today }) => today?.isFirstDay).length,

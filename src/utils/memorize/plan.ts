@@ -20,6 +20,8 @@ export type StudiedWord = NamedWord & {
   /** The last day of practice in a chapter. */
   lastPracticeDay?: number
   mistakeCount: number
+  /** The first day that the user was asked for it. */
+  learnedDay?: number
   /** Whether it is one of the words that the user has chosen to learn: of the dictionary, or of the word book. */
   isWanted?: boolean
   /** The last answer of today on a card. */
@@ -87,6 +89,37 @@ export function countNewWords(newPerDay: number, reviewCount: number): number {
   if (load > TOO_MANY_REVIEWS_PER_NEW_WORD) return 0
   const share = (REVIEWS_PER_NEW_WORD - load) / (REVIEWS_PER_NEW_WORD - USUAL_REVIEWS_PER_NEW_WORD)
   return Math.max(Math.ceil(newPerDay * MIN_SHARE), Math.min(newPerDay, Math.round(newPerDay * share)))
+}
+
+/** How much of the new words a day is left after so many days, for a user who comes every day. It comes from a simulation of a year. */
+const NEW_WORD_SHARES = [
+  { until: 30, share: 1 },
+  { until: 60, share: 0.85 },
+  { until: 90, share: 0.72 },
+  { until: 210, share: 0.57 },
+  { until: Infinity, share: 0.4 },
+]
+/** The speed is the one of so many days, once there are enough of them. */
+const SPEED_DAYS = 14
+const MIN_SPEED_DAYS = 7
+
+/** In how many days all words are learned. `isMeasured` says that it goes on as in the last days. */
+export function estimateDays(studied: readonly StudiedWord[], leftCount: number, newPerDay: number, today: number) {
+  const days = studied.flatMap(({ learnedDay }) => (learnedDay !== undefined && learnedDay > today - SPEED_DAYS ? [learnedDay] : []))
+  // After a break, the speed is the one since the user has come back.
+  const length = days.reduce((max, day) => Math.max(max, today - day + 1), 0)
+  const recentCount = days.length
+  if (length >= MIN_SPEED_DAYS) return { days: Math.ceil((leftCount * length) / recentCount), isMeasured: true }
+
+  let left = leftCount
+  let start = 0
+  for (const { until, share } of NEW_WORD_SHARES) {
+    const perDay = newPerDay * share
+    if (left <= perDay * (until - start)) return { days: Math.ceil(start + left / perDay), isMeasured: false }
+    left -= perDay * (until - start)
+    start = until
+  }
+  return { days: 0, isMeasured: false }
 }
 
 /** The new words spread over the reviews, so that neither comes in one block. */

@@ -3,7 +3,7 @@ import atomWithSafeStorage from './atomWithSafeStorage'
 import { readStoredValue } from './readStoredValue'
 import { atom } from 'jotai'
 
-export const NEW_WORD_COUNTS = [5, 10, 20] as const
+export const NEW_WORD_COUNTS = [5, 10, 20, 30, 50] as const
 export type NewWordCount = (typeof NEW_WORD_COUNTS)[number]
 /** `know`: the user wants to know the word when they see it. `spell`: they also want to write it. */
 export type MemorizeGoal = 'know' | 'spell'

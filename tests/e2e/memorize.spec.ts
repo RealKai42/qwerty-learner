@@ -15,7 +15,17 @@ import {
   wordRecord,
 } from './backup-helpers'
 import { choose, dict, words, writeDicts } from './custom-dict-helpers'
-import { PHONE_OPTIONS, emulatePhone, expectToFitPhone, openMenu, readPhoneWord, setBefore, touchKeys } from './phone-helpers'
+import {
+  PHONE_OPTIONS,
+  emulatePhone,
+  expectToFitPhone,
+  openMenu,
+  readPhoneWord,
+  setBefore,
+  spokenTexts,
+  touchKeys,
+  useVoice,
+} from './phone-helpers'
 import { type Page, expect, test } from './setup'
 
 /** The first words of CET-4. */
@@ -322,6 +332,188 @@ test.describe('a key or a click too many', () => {
     await answer(page, last, true)
     await expect(page.getByRole('heading', { name: '今天的 15 个词记完了' })).toBeVisible()
   })
+})
+
+test.describe('the example is read aloud', () => {
+  const played = (page: Page) => page.evaluate(() => (window as Window & { __pronPlays?: string[] }).__pronPlays ?? [])
+  const speaker = (page: Page) => button(page, '朗读例句')
+
+  test('when the card is turned over, with the key and with the button', async ({ page }) => {
+    await useVoice(page)
+    await openWith(page)
+    await begin(page)
+    await expect(speaker(page)).toBeVisible()
+    expect(await spokenTexts(page)).toEqual([])
+    await page.keyboard.press(' ')
+    await expect.poll(() => spokenTexts(page)).toHaveLength(1)
+    const [text] = await spokenTexts(page)
+    await expect(page.locator('p[lang=en]')).toHaveText(text)
+
+    // The first press ends the reading, and the next one starts it again.
+    await page.keyboard.press('s')
+    await page.keyboard.press('s')
+    await expect.poll(() => spokenTexts(page)).toEqual([text, text])
+    await speaker(page).click()
+    await speaker(page).click()
+    await expect.poll(() => spokenTexts(page)).toEqual([text, text, text])
+    // The keys still belong to the card.
+    await page.keyboard.press('j')
+    await expect(word(page, 'explosive')).toBeVisible()
+  })
+
+  test('not by itself when that is off, and never while the word is hidden', async ({ page }) => {
+    await useVoice(page)
+    await openWith(page, { cards: familiar('cancel') })
+    await button(page, '记单词设置').click()
+    await page.getByRole('switch', { name: '自动发音' }).click()
+    await page.keyboard.press('Escape')
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    await page.goto('/memorize?review')
+    await isAsked(page)
+    await expect(speaker(page)).toHaveCount(0)
+    await page.keyboard.type('cancel', { delay: 30 })
+    await expect(page.getByText(/^打对了/)).toBeVisible()
+    await expect(speaker(page)).toBeVisible()
+    await page.goto('/memorize')
+    await begin(page)
+    await page.keyboard.press(' ')
+    await expect(button(page, /想起来了/)).toBeVisible()
+    await page.waitForTimeout(500)
+    expect(await spokenTexts(page)).toEqual([])
+    await page.keyboard.press('s')
+    await expect.poll(() => spokenTexts(page)).toHaveLength(1)
+  })
+
+  test('once the word is typed', async ({ page }) => {
+    await useVoice(page)
+    await openWith(page, { cards: familiar('cancel') }, {}, '/memorize?review')
+    await isAsked(page)
+    await page.keyboard.type('cancel', { delay: 30 })
+    await expect(page.getByText(/^打对了/)).toBeVisible()
+    await expect.poll(() => spokenTexts(page)).toHaveLength(1)
+    // The word came first.
+    expect(await played(page)).toContain('cancel')
+  })
+
+  test('word by word without an English voice', async ({ page }) => {
+    await page.addInitScript(() => {
+      const synth: SpeechSynthesis = Object.getPrototypeOf(window.speechSynthesis)
+      synth.getVoices = () => [{ name: 'Tingting', lang: 'zh-CN', voiceURI: 'Tingting', localService: true, default: true }]
+    })
+    await openWith(page)
+    await begin(page)
+    await expect(speaker(page)).toBeVisible()
+    const sentence = (await page.locator('p[lang=en]').textContent()) ?? ''
+    await page.keyboard.press(' ')
+    const names = sentence.match(/[A-Za-z']+/g)?.map((name) => (name === 'I' ? name : name.toLowerCase()))
+    // One after the other, which takes some seconds.
+    await expect.poll(async () => (await played(page)).slice(-(names?.length ?? 0)), { timeout: 20_000 }).toEqual(names)
+  })
+})
+
+test.describe('a new word that the user knows makes room for another one', () => {
+  const start = async (page: Page) => {
+    await openWith(page, {}, { memorizeConfig: { newPerDay: 5, goal: 'know', source: 'dict', hasStarted: false } })
+    await begin(page)
+  }
+  const know = async (page: Page, name: string) => {
+    await expect(word(page, name)).toBeVisible()
+    await page.waitForTimeout(PAUSE)
+    await page.keyboard.press('k')
+  }
+
+  test('also when the user knows all of them', async ({ page }) => {
+    await start(page)
+    for (const name of WORDS.slice(0, 7)) await know(page, name)
+    await expect(page.getByText('1 / 5')).toBeVisible()
+    for (const name of WORDS.slice(7, 12)) await answer(page, name, true)
+    await expect(page.getByRole('heading', { name: '今天的 5 个词记完了' })).toBeVisible()
+    await expect(page.getByText(/已学 12 \/ \d+ 个词/)).toBeVisible()
+    expect((await answers(page)).map(([name]) => name)).toEqual(WORDS.slice(7, 12))
+  })
+
+  test('and the other one goes again with undo', async ({ page }) => {
+    await start(page)
+    await know(page, WORDS[0])
+    await expect(word(page, WORDS[1])).toBeVisible()
+    await press(page, /^撤销/)
+    for (const name of WORDS.slice(0, 5)) await answer(page, name, true)
+    await expect(page.getByRole('heading', { name: '今天的 5 个词记完了' })).toBeVisible()
+  })
+
+  test('and it stays when a later answer is taken back', async ({ page }) => {
+    await start(page)
+    await know(page, WORDS[0])
+    await answer(page, WORDS[1], true)
+    await expect(word(page, WORDS[2])).toBeVisible()
+    await press(page, /^撤销/)
+    for (const name of WORDS.slice(1, 6)) await answer(page, name, true)
+    await expect(page.getByRole('heading', { name: '今天的 5 个词记完了' })).toBeVisible()
+  })
+})
+
+test('another dictionary is chosen from the start page, and leads back to it', async ({ page }) => {
+  await openWith(page)
+  await expect(page.getByText(/已学 0 \/ \d+ 个词，每天 10 个新词，后面会逐步减少，大约要 \d+ 个月/)).toBeVisible()
+  await button(page, '换词典').click()
+  await expect(page).toHaveURL(/\/gallery/)
+  await page.keyboard.press('Escape')
+  await expect(page).toHaveURL(/\/memorize$/)
+
+  await button(page, '换词典').click()
+  await page
+    .getByRole('button', { name: /^CET-6/ })
+    .first()
+    .click()
+  await page
+    .getByRole('button', { name: /第 1 章/ })
+    .first()
+    .click()
+  await expect(page).toHaveURL(/\/memorize$/)
+  await expect(page.getByText('新词来自「CET-6」')).toBeVisible()
+  // The way back is still the one to the practice.
+  await page.keyboard.press('Escape')
+  await expect(page).toHaveURL(/\/$/)
+})
+
+test('the back of the card saves a word, Space remembers it, and the last page opens the forgotten ones', async ({ page }) => {
+  await openWith(page, {}, { memorizeConfig: { newPerDay: 5, goal: 'know', source: 'dict', hasStarted: false } })
+  await begin(page)
+  await expect(button(page, /收藏|生词本/)).toHaveCount(0)
+  await page.keyboard.press(' ')
+  await button(page, '加入生词本').click()
+  await expect(button(page, '移出生词本')).toBeVisible()
+  await expect.poll(async () => (await readData(page)).wordBook).toMatchObject([{ name: 'cancel' }])
+  // Who only wants to know the words does not type it.
+  await page.keyboard.press('f')
+  for (const name of [...WORDS.slice(1, 4), WORDS[0], WORDS[4]]) {
+    await expect(word(page, name)).toBeVisible()
+    await page.keyboard.press(' ')
+    await expect(button(page, /想起来了/)).toBeVisible()
+    await page.waitForTimeout(PAUSE)
+    await page.keyboard.press(' ')
+  }
+  await expect(page.getByRole('heading', { name: '今天的 5 个词记完了' })).toBeVisible()
+  const durations = (await cards(page)).map(({ duration }) => duration as number)
+  expect(durations).toHaveLength(6)
+  expect(Math.min(...durations.slice(1))).toBeGreaterThan(PAUSE)
+
+  // One Space too many does not leave the page.
+  await page.waitForTimeout(PAUSE)
+  await page.keyboard.press(' ')
+  await expect(page).toHaveURL(/\/memorize$/)
+  await button(page, 'cancel 的详情').click()
+  await expect(page.getByRole('dialog')).toContainText('取消')
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(page).toHaveURL(/\/memorize$/)
+})
+
+test('an empty word book says so, and the dictionary is one click away', async ({ page }) => {
+  await openWith(page, {}, { memorizeConfig: { newPerDay: 5, goal: 'know', source: 'wordBook', hasStarted: false } })
+  await expect(page.getByText('生词本里还没有英语单词')).toBeVisible()
+  await press(page, '从词典里选新词')
+  await expect(page.getByRole('heading', { name: '今天 5 个词' })).toBeVisible()
 })
 
 test.describe('the new words come from where the user says', () => {
