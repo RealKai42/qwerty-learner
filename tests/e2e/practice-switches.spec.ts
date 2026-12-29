@@ -165,7 +165,11 @@ test.describe('on a phone', () => {
       // Without the hint for the hidden words, which takes the place of the numbers.
       await openWords(page, WORDS, { hasPeekedOnPhone: true })
       await expect.poll(() => readPhoneWord(page)).toBe('cancel')
-      if (state !== 'not started') await touchKey(page, 'c')
+      if (state !== 'not started') {
+        await touchKey(page, 'c')
+        // A slow sound must not count for a switch.
+        await expect.poll(() => played(page)).toHaveLength(1)
+      }
       if (state === 'paused') {
         await openMenu(page)
         await page.keyboard.press('Escape')
@@ -205,6 +209,7 @@ test.describe('on a phone', () => {
       await expect.poll(() => readPhoneWord(page)).toBe('cancel')
       if (state !== 'not started') {
         await touchKeys(page, state === 'paused' ? 'cancel' : 'can')
+        await expect.poll(async () => (await played(page)).at(-1)).toBe(state === 'paused' ? 'remote' : 'cancel')
         await openMenu(page)
         await page.keyboard.press('Escape')
         await expect(page.getByRole('dialog')).toBeHidden()
