@@ -28,10 +28,11 @@ const readScreen = (page: Page) =>
     }),
   )
 
-/** With the styles, which would show it. */
+/** With the styles, which would show it. The element itself has no height, because the page in it is fixed. */
 async function expectNoWelcome(page: Page) {
   await page.waitForFunction(() => document.getElementById('welcome') && document.styleSheets.length > 0)
-  await expect(page.locator('#welcome')).toBeHidden()
+  await expect(page.locator('#welcome main')).toBeAttached()
+  await expect(page.locator('#welcome main')).toBeHidden()
 }
 
 test.describe('on a phone', () => {
