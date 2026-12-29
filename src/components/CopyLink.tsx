@@ -1,3 +1,4 @@
+import { PHONE_BUTTON } from '@/components/phone/styles'
 import { Button } from '@/components/ui/button'
 import type { PropsWithChildren } from 'react'
 import { useEffect, useState } from 'react'
@@ -37,19 +38,14 @@ export async function copyText(text: string): Promise<boolean> {
 
 type CopyLinkButtonProps = {
   compact?: boolean
-  /** The size of the large button. */
-  className?: string
+  /** As large as the other buttons of a page on a phone. */
+  isPhone?: boolean
   url?: string
   onCopy?: (isCopied: boolean) => void
 }
 
 /** Copies the address of the home page, or another one. */
-export function CopyLinkButton({
-  compact = false,
-  className = 'h-11 min-w-60 rounded-lg px-5 text-base',
-  url = SITE_URL,
-  onCopy,
-}: CopyLinkButtonProps) {
+export function CopyLinkButton({ compact = false, isPhone = false, url = SITE_URL, onCopy }: CopyLinkButtonProps) {
   const { t } = useTranslation()
   const [result, setResult] = useState<'copied' | 'failed'>()
 
@@ -67,19 +63,32 @@ export function CopyLinkButton({
         : t(compact ? 'keyboard.copyShort' : 'keyboard.copyLink')
   const Icon = result === 'copied' ? IconCheck : IconCopy
 
+  const onClick = async () => {
+    const isCopied = await copyText(url)
+    setResult(isCopied ? 'copied' : 'failed')
+    onCopy?.(isCopied)
+  }
+  const content = (
+    <>
+      <Icon className={`shrink-0 ${compact ? 'h-4 w-4' : 'h-5 w-5'}`} aria-hidden />
+      <span aria-live="polite">{label}</span>
+    </>
+  )
+  if (isPhone) {
+    return (
+      <button type="button" className={`gap-2 ${PHONE_BUTTON}`} onClick={onClick}>
+        {content}
+      </button>
+    )
+  }
   return (
     <Button
       type="button"
       variant={compact ? 'secondary' : 'default'}
-      className={`gap-2 ${compact ? '' : className}`}
-      onClick={async () => {
-        const isCopied = await copyText(url)
-        setResult(isCopied ? 'copied' : 'failed')
-        onCopy?.(isCopied)
-      }}
+      className={compact ? 'gap-2' : 'h-11 min-w-60 gap-2 rounded-lg px-5 text-base'}
+      onClick={onClick}
     >
-      <Icon className={`shrink-0 ${compact ? 'h-4 w-4' : 'h-5 w-5'}`} aria-hidden />
-      <span aria-live="polite">{label}</span>
+      {content}
     </Button>
   )
 }
