@@ -413,7 +413,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   })
   // In a break, a user who does not know the word yet starts its sound with the next touch. That one is no letter of it.
   const [heardWord, setHeardWord] = useState<Word>()
-  const onAskForSound = useStableCallback(() => setHeardWord(!isTyping && isListening ? word : undefined))
+  const onAskForSound = useStableCallback(() => setHeardWord(!isTyping && isListening ? settledWord : undefined))
   // Another break can be a long one.
   useEffect(() => {
     if (!isTyping) setHeardWord(undefined)
@@ -479,8 +479,9 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
               ref={soundRef}
               word={settledWord}
               // Who has just asked for it does not get it twice.
-              canAutoPlay={canAutoPlay && !(isListening && hasHeard)}
+              canAutoPlay={canAutoPlay && !(isListening && heardWord === settledWord)}
               onAsk={onAskForSound}
+              isPaused={!isTyping}
               isPhoneticHidden={isListening && !isExplained}
               onFailedChange={onSoundFailedChange}
             />

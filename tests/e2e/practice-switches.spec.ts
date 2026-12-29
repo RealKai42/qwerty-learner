@@ -1,6 +1,6 @@
 import { readTable } from './backup-helpers'
 import { PHONE_OPTIONS, openMenu, openWords, phoneResults, readPhoneWord, touchKey, touchKeys } from './phone-helpers'
-import { type Page, expect, readWord, test } from './setup'
+import { type Page, createSilence, expect, readWord, test } from './setup'
 
 /** No switch starts the practice or stops it. Only a panel or a menu stops it, because it takes the keyboard. */
 
@@ -131,6 +131,90 @@ for (const state of ['not started', 'paused', 'paused in a word'] as const) {
   })
 }
 
+/** Each sound comes `delays` after it is asked for, in this order, and the last one stays. */
+async function delaySounds(page: Page, delays: number[], body = createSilence(0.3)) {
+  let count = 0
+  await page.route('https://dict.youdao.com/**', async (route) => {
+    const delay = delays[Math.min(count, delays.length - 1)]
+    count += 1
+    await new Promise((resolve) => setTimeout(resolve, delay))
+    await route.fulfill({ status: 200, contentType: 'audio/wav', body })
+  })
+}
+const repeatSounds = (page: Page) =>
+  page.addInitScript(() => {
+    const config = JSON.parse(localStorage.getItem('pronunciation') ?? '{}')
+    localStorage.setItem('pronunciation', JSON.stringify({ ...config, isLoop: true }))
+  })
+
+// The first key loads a sound once more that was there already.
+for (const [name, delays] of [
+  ['loads', [800]],
+  ['loads once more', [0, 800]],
+] as const) {
+  test(`on a computer, a sound that still ${name} when a break begins is only read once the user goes on`, async ({ page }) => {
+    await delaySounds(page, [...delays])
+    await openComputer(page)
+    await page.waitForTimeout(300)
+    await page.keyboard.press('Enter')
+    await expect(pauseButton(page)).toBeVisible()
+    await page.keyboard.press('Enter')
+    await expect(startButton(page)).toBeVisible()
+    await page.waitForTimeout(1500)
+    expect(await played(page)).toEqual([])
+    await page.keyboard.press('Enter')
+    await expect.poll(() => played(page)).toEqual(['cancel'])
+    await page.waitForTimeout(500)
+    expect(await played(page)).toEqual(['cancel'])
+  })
+}
+
+for (const [name, delay] of [
+  ['goes on', 0],
+  ['is about to begin', 500],
+] as const) {
+  test(`on a computer, a break ends a reading that ${name}, and the word is read again after it`, async ({ page }) => {
+    await delaySounds(page, [0], createSilence(5))
+    // The elements are not in the document.
+    await page.addInitScript((delay) => {
+      const elements: HTMLAudioElement[] = []
+      Object.assign(window, { countSounding: () => elements.filter(({ paused }) => !paused).length })
+      const play = HTMLAudioElement.prototype.play
+      HTMLAudioElement.prototype.play = async function (this: HTMLAudioElement) {
+        if (this.src.includes('dictvoice') && !elements.includes(this)) elements.push(this)
+        await play.call(this)
+        await new Promise((resolve) => setTimeout(resolve, delay))
+      }
+    }, delay)
+    const countSounding = () => page.evaluate(() => (window as unknown as { countSounding: () => number }).countSounding())
+    await openComputer(page)
+    await page.keyboard.press('Enter')
+    await expect.poll(countSounding).toBe(1)
+    await page.keyboard.press('Enter')
+    await expect(startButton(page)).toBeVisible()
+    await expect.poll(countSounding, { timeout: 2000 }).toBe(0)
+    await page.keyboard.press('Enter')
+    await expect.poll(countSounding).toBe(1)
+    expect(await played(page)).toEqual(['cancel', 'cancel'])
+  })
+}
+
+test('on a computer, a word that is repeated is quiet in a break, and repeated again after it', async ({ page }) => {
+  await repeatSounds(page)
+  await delaySounds(page, [0])
+  await openComputer(page)
+  await page.keyboard.press('Enter')
+  await expect.poll(async () => (await played(page)).length).toBeGreaterThan(1)
+  await page.keyboard.press('Enter')
+  await expect(startButton(page)).toBeVisible()
+  await settle(page)
+  const count = (await played(page)).length
+  await page.waitForTimeout(1500)
+  expect(await played(page)).toHaveLength(count)
+  await page.keyboard.press('Enter')
+  await expect.poll(async () => (await played(page)).length).toBeGreaterThan(count + 1)
+})
+
 test('on a computer, the keys of the switches start nothing behind the results', async ({ page }) => {
   await openComputer(page)
   await page.keyboard.press('Enter')
@@ -257,6 +341,41 @@ test.describe('on a phone', () => {
       if (way === 'heard') expect((await played(page)).slice(0, 2)).toEqual(['cancel', 'remote'])
     })
   }
+
+  test('a sound that comes in a break is not read, but the user can ask for it', async ({ page }) => {
+    await openWords(page, WORDS)
+    await delaySounds(page, [800])
+    await page.reload()
+    await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+    await touchKey(page, 'c')
+    await openMenu(page)
+    await page.waitForTimeout(1500)
+    expect(await played(page)).toEqual([])
+    await page.keyboard.press('Escape')
+    await expect(page.getByRole('dialog')).toBeHidden()
+    await page.getByRole('button', { name: '播放发音' }).tap()
+    await expect.poll(() => played(page)).toEqual(['cancel'])
+  })
+
+  test('a word that is repeated is quiet in a break, and read once when the user asks for it', async ({ page }) => {
+    await repeatSounds(page)
+    await openWords(page, WORDS)
+    await delaySounds(page, [0])
+    await page.reload()
+    await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+    await touchKey(page, 'c')
+    await expect.poll(async () => (await played(page)).length).toBeGreaterThan(1)
+    await openMenu(page)
+    await settle(page)
+    const count = (await played(page)).length
+    await page.waitForTimeout(1500)
+    expect(await played(page)).toHaveLength(count)
+    await page.keyboard.press('Escape')
+    await expect(page.getByRole('dialog')).toBeHidden()
+    await page.getByRole('button', { name: '播放发音' }).tap()
+    await page.waitForTimeout(1500)
+    expect(await played(page)).toHaveLength(count + 1)
+  })
 
   test('听写 that is turned on during a break waits for a letter, and then reads the word', async ({ page }) => {
     await openWords(page, WORDS)
