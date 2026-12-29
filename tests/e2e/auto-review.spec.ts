@@ -1,4 +1,4 @@
-import { readTable } from './backup-helpers'
+import { readData, readTable } from './backup-helpers'
 import { PHONE_OPTIONS, emulatePhone, touchKeys, typePhoneWord } from './phone-helpers'
 import { type Page, expect, readWord, test, typeMistake } from './setup'
 
@@ -354,6 +354,19 @@ test('a word that is marked as known in the review stays away, also after an und
   await typeReview(page, [second])
   // A skipped word was not reviewed.
   await expect(result(page).getByText(/复习 1 个，全想起来了/)).toBeVisible()
+})
+
+test('a word that is saved or marked as known in the review keeps the dictionary it came from', async ({ page }) => {
+  await prepare(page)
+  await seed(page, { due: ['banner', 'dinner'] })
+  await start(page)
+  await typeChapter(page)
+  await expect(page.getByText(/接着复习 2 个词/)).toBeVisible()
+  const first = (await meaning(page, 'banner').isVisible()) ? 'banner' : 'dinner'
+  await page.getByRole('main').getByRole('button', { name: '加入生词本' }).first().click()
+  await expect.poll(async () => (await readData(page)).wordBook).toMatchObject([{ name: first, dict: 'cet4' }])
+  await page.keyboard.press('Control+k')
+  await expect.poll(async () => (await readData(page)).knownWords).toMatchObject([{ name: first, dict: 'cet4' }])
 })
 
 test('starting the review over keeps the results of the chapter', async ({ page }) => {
