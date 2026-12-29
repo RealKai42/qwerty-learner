@@ -125,14 +125,7 @@ function FolderPanel({ isRestoring }: { isRestoring: boolean }) {
         })
   const folder = folderName ?? ''
   const description = {
-    off: isRestoring ? (
-      t('autoSave.restoreDescription')
-    ) : (
-      <>
-        {t('autoSave.offDescription')}
-        <span className="mt-1.5 block">{t('autoSave.howTo')}</span>
-      </>
-    ),
+    off: isRestoring ? t('autoSave.restoreDescription') : t('autoSave.offDescription'),
     on: isSaving ? t('autoSave.saving') : savedTime ? t('autoSave.savedAt', { time: savedTime }) : t('autoSave.notSavedYet'),
     paused: t('autoSave.pausedHint'),
     missing: t('autoSave.missing'),

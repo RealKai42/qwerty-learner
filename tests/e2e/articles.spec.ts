@@ -216,7 +216,7 @@ test.describe('the library', () => {
     for (let i = 0; i < FOX.length; i++) await page.keyboard.press('Enter')
     await expect(results(page)).toContainText('本篇已全部跳过')
     await backToList(page)
-    await expect(place(page, '狐狸和葡萄')).toHaveText('简单 · 116 词')
+    await expect(place(page, '狐狸和葡萄')).toHaveText('简单，116 词')
 
     await openArticle(page)
     for (let i = 0; i < FOX.length - 1; i++) await page.keyboard.press('ArrowDown')
@@ -454,7 +454,7 @@ test.describe('the library', () => {
     expect(count).toBe(readdirSync('public/article-texts').length)
     // The headings of the levels add up to the same.
     const headings = await library(page).getByRole('heading', { level: 3 }).allTextContents()
-    expect(headings.map((text) => text.split(' · ')[0])).toEqual(['简单', '中等', '较难'])
+    expect(headings.map((text) => text.split('，')[0])).toEqual(['简单', '中等', '较难'])
     expect(headings.reduce((sum, text) => sum + Number(text.match(/\d+/)), 0)).toBe(count)
   })
 
@@ -545,7 +545,7 @@ test.describe('the search', () => {
     await search(page).fill('  Mark   TWAIN ')
     await expect(rows(page)).toContainText(['哈克贝利·费恩', '工作和玩耍'])
     // The row says whose it is.
-    await expect(rows(page).filter({ hasText: '工作和玩耍' })).toContainText('Mark Twain · 越难得到的东西，越想要')
+    await expect(rows(page).filter({ hasText: '工作和玩耍' })).toContainText('Mark Twain：越难得到的东西，越想要')
     // Chinese is typed without spaces.
     await search(page).fill('王尔德童话')
     await expect(rows(page)).toContainText(['自私的巨人', '快乐王子'])
@@ -1116,7 +1116,7 @@ test.describe('what is saved', () => {
     await expect(third.getByText('已恢复到合并之前')).toBeVisible()
     await closeData(third)
     await third.getByRole('link', { name: '文章', exact: true }).click()
-    await expect(place(third, '狐狸和葡萄')).toHaveText('简单 · 116 词')
+    await expect(place(third, '狐狸和葡萄')).toHaveText('简单，116 词')
     await expect(own(third)).toHaveCount(0)
     await expect(goOnCard(third)).toHaveCount(0)
   })

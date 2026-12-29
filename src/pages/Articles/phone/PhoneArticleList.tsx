@@ -112,7 +112,7 @@ function List({ data }: { data: ArticleListData }) {
             >
               {isPlaceShown
                 ? `${isDone(item) ? '✓ ' : ''}${getPlace(item)}`
-                : `${t(`article.levels.${library.level}`)} · ${t('common.wordCount', { total: library.wordCount.toLocaleString() })}`}
+                : `${t(`article.levels.${library.level}`)}${t('common.comma')}${t('common.wordCount', { total: library.wordCount.toLocaleString() })}`}
             </span>
           )}
         </button>

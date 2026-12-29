@@ -199,7 +199,7 @@ function Results({ page, result, dictionaryName }: ResultsProps) {
   return (
     <TextResults
       title={title}
-      place={[dictionaryName, group !== undefined && t('sentence.group', { number: group + 1 })].filter(Boolean).join(' · ')}
+      place={[dictionaryName, group !== undefined && t('sentence.group', { number: group + 1 })].filter(Boolean).join(t('common.comma'))}
       facts={facts}
       troubleWords={troubleWords.slice(0, MAX_TROUBLE_WORDS)}
       findMeaning={(text) => {

@@ -23,7 +23,7 @@ export default function GrowthChart({ stats: { growth, days }, today }: { stats:
 
   const title = added > 0 ? t('analysis.growth.added', { total: formatNumber(added) }) : t('analysis.growth.title')
   return (
-    <Figure title={title} note={t('analysis.growth.note')}>
+    <Figure title={title}>
       <Plot label={title} height={HEIGHT}>
         {(width) => <Areas points={points} width={width} today={today} />}
       </Plot>

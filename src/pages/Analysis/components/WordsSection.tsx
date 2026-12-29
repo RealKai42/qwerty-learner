@@ -58,7 +58,8 @@ export default function WordsSection({ stats, today }: { stats: Stats; today: nu
       id="stats-words"
       share="words"
       title={t('analysis.words.title', { total: formatNumber(words.length) })}
-      note={`${remembered > 0 ? t('analysis.words.remembered', { total: formatNumber(remembered) }) : ''}${t('analysis.words.note')}`}
+      note={remembered > 0 ? t('analysis.words.remembered', { total: formatNumber(remembered) }) : undefined}
+      info={t('analysis.words.stages')}
       actions={<ReviewButton />}
     >
       <WordDots
@@ -83,7 +84,6 @@ export default function WordsSection({ stats, today }: { stats: Stats; today: nu
           </button>
         ))}
       </div>
-      <p className="mt-1 text-sm text-muted-foreground">{t('analysis.words.stages')}</p>
 
       {/* A user of the cards may not have typed anything yet. */}
       {stats.letterCount > 0 && <Totals totals={totals} />}

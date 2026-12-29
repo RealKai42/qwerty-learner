@@ -1,7 +1,7 @@
 import { useSentenceText } from '../hooks/useSentenceText'
 import { useWordTranslation } from '../hooks/useWordTranslation'
 import type { WordSchedule } from '@/utils/review/schedule'
-import type { PointerEvent, ReactNode } from 'react'
+import type { FocusEvent, PointerEvent, ReactNode } from 'react'
 import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 
@@ -36,7 +36,8 @@ const TipContext = createContext<ShowTip>(() => undefined)
 export const useShowTip = () => useContext(TipContext)
 
 /**
- * One tip for all charts below it. It shows the `data-tip` of the element under the pointer, where the first line is the title.
+ * One tip for all charts below it. It shows the `data-tip` of the element under the pointer, where the first line is the title,
+ * which can be empty. The keyboard shows it as well.
  * A chart with its own tips calls `useShowTip`.
  */
 export default function HoverTips({ children }: { children: ReactNode }) {
@@ -58,6 +59,14 @@ export default function HoverTips({ children }: { children: ReactNode }) {
     show(event, { title, detail: detail.join('\n') })
   }
 
+  const onFocus = ({ target }: FocusEvent<HTMLElement>) => {
+    const text = target.getAttribute('data-tip')
+    if (!text || !target.matches(':focus-visible')) return
+    const [title, ...detail] = text.split('\n')
+    const { left, top, width } = target.getBoundingClientRect()
+    setState({ x: left + width / 2, y: top, tip: { title, detail: detail.join('\n') } })
+  }
+
   return (
     <TipContext.Provider value={show}>
       <div
@@ -67,6 +76,9 @@ export default function HoverTips({ children }: { children: ReactNode }) {
         onPointerUp={onPointerMove}
         onPointerLeave={(event) => event.pointerType !== 'touch' && hide()}
         onScrollCapture={hide}
+        onFocus={onFocus}
+        // A tap on a button takes the focus from the page itself, right after its tip has come.
+        onBlur={({ target }) => target.hasAttribute('data-tip') && hide()}
       >
         {children}
       </div>
@@ -93,10 +105,10 @@ function TipBox({ x, y, tip: { title, detail, word, sentence } }: { x: number; y
       role="tooltip"
       className="pointer-events-none fixed z-50 max-w-[20rem] rounded-md bg-tip px-2.5 py-1.5 text-[13px] leading-5 text-tip-foreground shadow-lg"
     >
-      <p className="font-medium">{text?.en ?? title}</p>
+      {(text || title) && <p className="font-medium">{text?.en ?? title}</p>}
       {translation && <p className="line-clamp-2">{translation}</p>}
       {text && <p>{text.zh}</p>}
-      {detail && <p className="whitespace-pre-line text-tip-foreground/75">{detail}</p>}
+      {detail && <p className={`whitespace-pre-line ${title ? 'text-tip-foreground/75' : ''}`}>{detail}</p>}
     </div>
   )
 }

@@ -22,7 +22,7 @@ type StartProps = { session: LoadedSession; settings: PlanSettings; onStart: () 
 
 /** What there is to do today, before the first card. */
 export default function Start({ session, settings, onStart }: StartProps) {
-  const { t, i18n } = useTranslation()
+  const { t } = useTranslation()
   const isPhone = useIsPhone()
   const { goal, source } = useAtomValue(memorizeConfigAtom)
   const { words, reviewCount, newCount, isBehind } = session
@@ -36,7 +36,7 @@ export default function Start({ session, settings, onStart }: StartProps) {
     <button
       type="button"
       onClick={openGallery}
-      className={`${TEXT_LINK} shrink-0 text-brand hover:underline phone:-my-3 phone:min-h-11 phone:px-2`}
+      className={`${TEXT_LINK} shrink-0 text-brand hover:underline phone:-mx-2 phone:-my-3 phone:min-h-11 phone:px-2`}
     >
       {t('memorize.start.change')}
     </button>
@@ -47,28 +47,24 @@ export default function Start({ session, settings, onStart }: StartProps) {
     newCount > 0 && t('memorize.start.news', { total: newCount }),
     t('memorize.start.minutes', { total: minutes }),
   ].filter(Boolean)
-  const gap = i18n.language === 'zh' ? '' : ' '
 
   return (
     <>
       <div className="flex min-h-0 flex-1 flex-col overflow-y-auto">
         <div className="mx-auto my-auto w-full max-w-[560px] py-4">
-          <h2 className="text-3xl font-semibold text-foreground phone:text-[28px]">{t('memorize.start.title', { total: words.length })}</h2>
-          <p className="mt-2 text-[15px] text-secondary-foreground tabular-nums">{parts.join(' · ')}</p>
+          <h2 className="text-[28px] leading-9 font-semibold text-foreground">{t('memorize.start.title', { total: words.length })}</h2>
+          <p className="mt-2 text-[15px] text-secondary-foreground tabular-nums">{parts.join(t('common.comma'))}</p>
           <div className="mt-6 space-y-3 border-t border-border pt-5 text-[15px] leading-relaxed text-secondary-foreground">
-            <p>
-              {t('memorize.start.how')}
-              {goal === 'spell' && `${gap}${t('memorize.start.howSpell')}`}
-            </p>
+            <p>{t(goal === 'spell' ? 'memorize.start.howSpell' : 'memorize.start.how')}</p>
             {isBehind && <p>{t('memorize.start.behind')}</p>}
             {hasSource && (
-              <div className="flex items-center gap-3">
+              <div className="flex flex-wrap items-center gap-x-3">
                 <p>{t('memorize.start.source', { name: sourceName })}</p>
                 {changeButton}
               </div>
             )}
             {session.summary.progress && (
-              <div className="flex items-start gap-3 text-muted-foreground tabular-nums">
+              <div className="space-y-1 text-muted-foreground tabular-nums">
                 <ProgressLine progress={session.summary.progress} settings={settings} hasName={!hasSource} />
                 {!hasSource && !isBehind && changeButton}
               </div>

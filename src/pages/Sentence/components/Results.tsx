@@ -47,16 +47,16 @@ export default function Results(props: ResultsProps) {
   )
 
   return (
-    <div className="scroll-fade flex w-full flex-1 overflow-y-auto px-16">
+    <div className="flex w-full flex-1 overflow-y-auto scroll-fade px-16">
       <section aria-label={t('result.label')} className="m-auto w-full max-w-2xl py-6">
-        <h2 className="text-[26px] leading-9 font-semibold text-foreground">{results.title}</h2>
+        <h2 className="text-[28px] leading-9 font-semibold text-foreground">{results.title}</h2>
         <p className="mt-0.5 text-[15px] text-muted-foreground">{title}</p>
         {results.facts.length > 0 && (
           <dl className="mt-6 flex gap-9">
             {results.facts.map(({ value, name }) => (
               <div key={name} className="flex flex-col-reverse">
                 <dt className="text-[13px] text-muted-foreground">{name}</dt>
-                <dd className="text-[26px] leading-9 font-semibold text-foreground tabular-nums">{value}</dd>
+                <dd className="text-[28px] leading-9 font-semibold text-foreground tabular-nums">{value}</dd>
               </div>
             ))}
           </dl>

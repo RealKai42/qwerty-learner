@@ -129,7 +129,7 @@ function MistakenWords({ words }: { words: WordSchedule[] }) {
 
   return (
     <div className="mt-9">
-      <Figure title={t('analysis.mistakes.title')} note={t('analysis.mistakes.note')}>
+      <Figure title={t('analysis.mistakes.title')}>
         <ul className="flex flex-wrap gap-2">
           {words.map((word) => {
             const show = (event: PointerEvent) =>
@@ -198,9 +198,8 @@ export default function KeyboardSection({ stats }: { stats: Stats }) {
       // The picture is about the mistakes.
       share={mode === 'missRate' ? 'key' : undefined}
       title={title}
-      note={`${note}${textsNote}${stats.hasPhone ? t('analysis.keys.noPhone') : ''}${
-        stats.hasDictation ? t('analysis.keys.noDictation') : ''
-      }`}
+      note={note}
+      info={`${textsNote}${stats.hasPhone ? t('analysis.keys.noPhone') : ''}${stats.hasDictation ? t('analysis.keys.noDictation') : ''}`.trim()}
       actions={
         <Segmented
           label={t('analysis.keys.mode')}

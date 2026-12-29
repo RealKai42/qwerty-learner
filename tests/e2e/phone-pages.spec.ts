@@ -254,7 +254,12 @@ test('the speed of sentences only compares weeks of the same device', async ({ p
   await openWithTexts(page, { sentences: [...[35, 28, 21, 14].flatMap((day) => typed(day)), ...typed(7, true)] })
   const speed = page.locator('#stats-sentences dl > div').filter({ hasText: '电脑上看着打的速度' })
   await expect(speed).toContainText('60WPM')
-  await expect(page.getByText(/只算看着打的.*只算在电脑上打的。/)).toBeVisible()
+  await expect(page.getByText('只算在电脑上打的。')).toBeVisible()
+  // How it is counted is one tap away, and goes with the next touch.
+  await page.getByRole('button', { name: '句子和文章：每周的速度：怎么算的' }).tap()
+  await expect(page.getByRole('tooltip')).toContainText('只算看着打的')
+  await page.getByRole('heading', { name: '句子和文章：每周的速度' }).tap()
+  await expect(page.getByRole('tooltip')).toBeHidden()
 })
 
 for (const width of [320, 390]) {

@@ -501,7 +501,6 @@ test.describe('articles', () => {
     })
     const articles = group(page, 'articles')
     await expect(articles.getByRole('heading', { name: '打完 1 篇文章' })).toBeVisible()
-    await expect(articles).toContainText('每一行是一篇，最近打的在前面')
     await expect(articles).toContainText('打完 3 遍')
     await expect(articles).toContainText('51 WPM')
     await expect(articles).not.toContainText('比第一遍')

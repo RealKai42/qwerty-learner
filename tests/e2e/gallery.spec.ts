@@ -47,7 +47,7 @@ test('a new user sees no recent practice, and starts a dictionary with one butto
   await expect(page.getByText('正在练习')).toHaveCount(0)
 
   await page.getByRole('radio', { name: '中小学' }).click()
-  await page.getByRole('button', { name: /^人教版 旧版 三上 · / }).click()
+  await page.getByRole('button', { name: /^人教版 旧版 三上，/ }).click()
   await expect(dialog(page)).toContainText('ruler、pencil、eraser')
   await dialog(page).getByRole('button', { name: '开始练习' }).click()
   await expect.poll(() => readWord(page)).toBe('ruler')
@@ -86,7 +86,7 @@ test('leads from a finished textbook to the next volume', async ({ page }) => {
 
   await expect(page.getByRole('radio', { name: '小学', exact: true })).toBeChecked()
   await expect(recent(page)).toContainText('练完了')
-  const volume = page.getByRole('button', { name: /^人教版 旧版 三上 · / })
+  const volume = page.getByRole('button', { name: /^人教版 旧版 三上，/ })
   await expect(volume).toHaveAccessibleName(/练完了/)
 
   await volume.click()
@@ -108,7 +108,7 @@ test('leads from a finished textbook to the next volume', async ({ page }) => {
 test('opens a next volume that is finished as well at its first chapter', async ({ page }) => {
   await setStorage(page, { currentDict: 'san1', currentChapter: 3 })
   await addFinishedChapters(page, [...chapters('san2', 4, 1000), ...chapters('san1', 4, 2000)])
-  await page.getByRole('button', { name: /^人教版 旧版 三上 · / }).click()
+  await page.getByRole('button', { name: /^人教版 旧版 三上，/ }).click()
   await expect(dialog(page).getByRole('button', { name: /^下一册/ })).toBeVisible()
   await closeNewDialog(page)
   await recent(page)
@@ -122,7 +122,7 @@ test('offers no next volume where the set has no order', async ({ page }) => {
   await setStorage(page, { currentDict: 'jsArray', currentChapter: 1 })
   await addFinishedChapters(page, chapters('jsArray', 2, 1000))
   await expect(recent(page).getByRole('button', { name: 'JavaScript Array 再练一遍' })).toBeVisible()
-  await page.getByRole('button', { name: /^JavaScript Array · / }).click()
+  await page.getByRole('button', { name: /^JavaScript Array，/ }).click()
   await expect(dialog(page).getByRole('button', { name: '再练一遍' })).toBeVisible()
   await expect(dialog(page).getByRole('button', { name: /^下一/ })).toHaveCount(0)
 })
@@ -130,7 +130,7 @@ test('offers no next volume where the set has no order', async ({ page }) => {
 test('a set takes one stop of the Tab key, and the arrow keys move in it', async ({ page }) => {
   await page.goto('/gallery')
   await page.getByRole('radio', { name: '日语', exact: true }).click()
-  const volume = (name: string) => page.getByRole('button', { name: new RegExp(`^${name} · `) })
+  const volume = (name: string) => page.getByRole('button', { name: new RegExp(`^${name}，`) })
   await volume('五十音 平假名').focus()
   await page.keyboard.press('ArrowRight')
   await expect(volume('五十音 片假名')).toBeFocused()

@@ -23,7 +23,7 @@ export default function RecallChart({ points }: { points: NonNullable<ReturnType
   const title = t('analysis.recall.title', { gap: gapNames[last.gap], share: formatPercent(last.share) })
 
   return (
-    <Figure title={title} note={t('analysis.recall.note')}>
+    <Figure title={title} info={t('analysis.recall.note')}>
       <LineChart
         label={title}
         range={[0, 1]}

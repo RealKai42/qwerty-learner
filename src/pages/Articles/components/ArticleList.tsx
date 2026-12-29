@@ -228,7 +228,7 @@ function List({ data, onOpen }: ListProps) {
             >
               {isPlaceShown
                 ? `${isDone(item) ? '✓ ' : ''}${getPlace(item)}`
-                : `${t(`article.levels.${library.level}`)} · ${t('common.wordCount', { total: library.wordCount.toLocaleString() })}`}
+                : `${t(`article.levels.${library.level}`)}${t('common.comma')}${t('common.wordCount', { total: library.wordCount.toLocaleString() })}`}
             </span>
           )}
         </button>
@@ -275,7 +275,7 @@ function List({ data, onOpen }: ListProps) {
         className="-mx-2 mt-1 min-h-0 flex-1 overflow-y-auto scroll-fade px-2 outline-hidden"
         onKeyDown={onKeyDown}
       >
-        <div ref={listRef} className="w-full max-w-2xl pb-10">
+        <div ref={listRef} className="w-full pb-10">
           <p className="mb-5 text-[15px] text-muted-foreground">{t('article.intro')}</p>
           <PasteEntry
             draft={draft}

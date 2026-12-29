@@ -109,14 +109,14 @@ export default function Summary({ summary, settings, onMore, onUndo, onClose }: 
       <div className="flex min-h-0 flex-1 flex-col overflow-y-auto">
         {todayCount === 0 ? (
           <div className="mx-auto my-auto w-full max-w-[560px] py-4">
-            <h2 className="text-3xl font-semibold text-foreground phone:text-[28px]">{t('memorize.done.titleNone')}</h2>
+            <h2 className="text-[28px] leading-9 font-semibold text-foreground">{t('memorize.done.titleNone')}</h2>
             <p className="mt-3 text-[15px] leading-relaxed text-secondary-foreground">{note ?? tomorrow}</p>
             {buttons}
           </div>
         ) : (
           <div className="mx-auto my-auto w-full max-w-[560px] py-4">
-            <h2 className="text-3xl font-semibold text-foreground phone:text-[28px]">{t('memorize.done.title', { total: todayCount })}</h2>
-            <p className="mt-2 text-[15px] text-secondary-foreground tabular-nums">{parts.join(' · ')}</p>
+            <h2 className="text-[28px] leading-9 font-semibold text-foreground">{t('memorize.done.title', { total: todayCount })}</h2>
+            <p className="mt-2 text-[15px] text-secondary-foreground tabular-nums">{parts.join(t('common.comma'))}</p>
             {forgotten.length > 0 && (
               <section className="mt-6">
                 <h3 className="text-[13px] font-medium text-muted-foreground">{t('memorize.done.forgotten')}</h3>

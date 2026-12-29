@@ -18,7 +18,8 @@
     "pageFailed": "This page could not be loaded",
     "pageFailedDetail": "Check your connection, then refresh. Your practice records are safe.",
     "reload": "Refresh",
-    "goPractice": "Go to practice"
+    "goPractice": "Go to practice",
+    "comma": ", "
   },
   "donate": {
     "reasons": {
@@ -211,7 +212,6 @@
     "words": {
       "title": "Words practiced: {{total}}",
       "remembered": "{{total}} were right again on a later day. ",
-      "note": "Every dot is a word, in the order you first practiced them.",
       "stages": "A word is learned once it was right at once after at least 1, 2, 4 and 7 days in turn. A mistake or a look at the answer starts it over. Typing a word you can see counts too, and so do your answers on the cards."
     },
     "totals": {
@@ -224,7 +224,6 @@
     "growth": {
       "title": "How your words added up",
       "added": "New words in the past four weeks: {{total}}",
-      "note": "The lower layer is the words that were right again on a later day.",
       "tip": "{{date}}\nPracticed: {{total}}\nLearning: {{learning}}, learned: {{remembered}}"
     },
     "recall": {
@@ -236,7 +235,7 @@
     },
     "chapters": {
       "title": "Your dictionaries",
-      "note": "Every square is a chapter. The stronger the color, the more words were right at once. Click one to practice it.",
+      "note": "Every square is a chapter. The stronger the color, the more words were right at once.",
       "count": "{{done}} / {{total}} chapters",
       "unfinished": "Not finished yet",
       "share": "{{share}} of the words right at once",
@@ -268,7 +267,7 @@
     "hours": {
       "mostly": "You mostly practice from {{start}} to {{end}}",
       "most": "Your busiest hours: {{start}} to {{end}}",
-      "note": "{{share}} of your letters are from these hours. A larger circle means more letters.",
+      "note": "{{share}} of your letters are from these hours.",
       "letters": "Letters typed: {{total}}"
     },
     "speed": {
@@ -279,10 +278,11 @@
       "change": "{{first}} on average in your first {{weeks}} weeks, {{recent}} in the latest {{weeks}}. ",
       "note": "WPM is words per minute, as on the results screen.",
       "weekly": "Speed by week",
-      "best": "Your best week had {{value}} WPM. Weeks with fewer than 20 words are left out.",
+      "best": "Your best week had {{value}} WPM.",
       "onComputer": " Only what you typed on a computer counts.",
       "onPhone": " Only what you typed on a phone counts.",
-      "week": "Week of {{date}}"
+      "week": "Week of {{date}}",
+      "bestInfo": " Weeks with fewer than 20 words are left out."
     },
     "accuracy": {
       "title": "Accuracy",
@@ -333,14 +333,12 @@
     },
     "mistakes": {
       "title": "Words you mistyped",
-      "note": "Most mistakes first, without the words you have learned.",
       "tip": "Mistakes: {{total}}",
       "practice": "Practice these {{total}}"
     },
     "sentences": {
       "title": "Sentences practiced: {{total}}",
       "remembered": "{{total}} were right without their English in a review on a later day. ",
-      "note": "Every dot is a sentence, in the order you first practiced them.",
       "dotsLabel": "A dot for every sentence you have practiced",
       "review": "Review {{total}} sentences",
       "stageDetail": {
@@ -360,9 +358,7 @@
     "articles": {
       "title": "Texts finished: {{total}}",
       "started": "Texts started: {{total}}",
-      "note": "One row for each text, the latest first.",
       "again": "You copied {{total}} texts more than once, and {{faster}} were faster than the first time.",
-      "openRow": " Click a row to go on.",
       "finished": "Finished {{total}}×",
       "inRound": "{{share}} of this round",
       "gain": "+{{value}} since round 1",
@@ -380,7 +376,6 @@
       "copySpeedOnComputer": "Speed when copying, on a computer",
       "copySpeedOnPhone": "Speed when copying, on a phone",
       "peeked": ", looked at",
-      "mistakesNote": "Most mistakes first.",
       "comma": ", "
     },
     "textSpeed": {
@@ -464,7 +459,8 @@
         "note": "Typed to the end, letter by letter",
         "recent": "The shelf has the last {{total}}"
       }
-    }
+    },
+    "howCounted": "{{title}}: how it is counted"
   },
   "yearReview": {
     "title": "{{year}} in review",
@@ -1125,7 +1121,7 @@
     "laterRange": "{{total}} back in {{min}}–{{max}} days",
     "learned": "{{total}} learned",
     "left": "{{total}} not reviewed yet",
-    "today": "Words today: {{total}} · Days in a row: {{days}}",
+    "today": "Words today: {{total}}, days in a row: {{days}}",
     "continue": "Continue {{name}}",
     "introCards": "Words you have practiced come back when you are about to forget them. You see the word and think of its meaning, and once you know it better you type it. A forgotten word is back the next day. Your earlier practice counts too."
   },
@@ -1248,8 +1244,7 @@
     "title": "Auto-save",
     "intro": "Your practice records live in the browser, and are gone when it is cleared or reinstalled. Keep them in a folder on your computer as well, and they are safe.",
     "label": "Save to a folder automatically",
-    "offDescription": "Saved after every chapter. After clearing or reinstalling the browser, choose the folder again and everything is back.",
-    "howTo": "Create a new folder inside Documents, for example \"Qwerty Learner\", and select it. The browser does not allow Documents, Desktop or Downloads themselves.",
+    "offDescription": "Saved after every chapter, and still there after you reinstall the browser. Create a new folder inside Documents for it.",
     "pick": "Choose folder",
     "change": "Change",
     "stop": "Stop",
@@ -1323,7 +1318,7 @@
       "2": "Medium",
       "3": "Hard"
     },
-    "levelCount": "{{level}} · {{total}} articles",
+    "levelCount": "{{level}}, {{total}} articles",
     "part": "Part {{number}}",
     "partOf": "Part {{number}} of {{total}}",
     "sentenceOf": "Sentence {{number}} of {{total}}",
@@ -1616,7 +1611,6 @@
     "shareAgain": "The picture is ready. Press the button again.",
     "pressImageInstead": "It cannot be saved here. Press and hold the large picture.",
     "pressImage": "You can also press and hold the picture to save it.",
-    "chapterSquares": "Tap a square to see its chapter.",
     "keyboard": "Keyboard",
     "about": "About",
     "computerPage": "Use the page for computers",
@@ -1795,8 +1789,8 @@
       "reviews": "{{total}} to review",
       "news": "{{total}} new",
       "minutes": "about {{total}} min",
-      "how": "Look at the word and think of its meaning, then check. A word you forgot comes back in a moment and again tomorrow. A word you remembered comes back in some days, and later each time.",
-      "howSpell": "Once you know a word better, you type it from its meaning.",
+      "how": "Look at the word and think of its meaning. A word you forgot comes back sooner.",
+      "howSpell": "Look at the word and think of its meaning, and type it once you know it better. A word you forgot comes back sooner.",
       "source": "New words from “{{name}}”",
       "behind": "Many words are due. Review them first; no new words today.",
       "go": "Start",
@@ -1871,7 +1865,7 @@
     "pace": {
       "learned": "{{learned}} / {{total}} words of {{name}} learned",
       "measured": "About {{time}} to go at this speed",
-      "planned": "With {{count}} new words a day, and fewer later on, it takes about {{time}}",
+      "planned": "With {{count}} new words a day, it takes about {{time}}",
       "finished": "All of them are learned",
       "days_one": "1 day",
       "days_other": "{{count}} days",

@@ -18,7 +18,8 @@
     "pageFailed": "页面加载失败",
     "pageFailedDetail": "请检查网络，然后刷新。练习记录不会丢失。",
     "reload": "刷新",
-    "goPractice": "去练习"
+    "goPractice": "去练习",
+    "comma": "，"
   },
   "donate": {
     "reasons": {
@@ -211,7 +212,6 @@
     "words": {
       "title": "练过 {{total}} 个单词",
       "remembered": "其中 {{total}} 个隔天还能打对。",
-      "note": "每个点是一个单词，按第一次练的先后排列。",
       "stages": "先后至少隔 1、2、4、7 天再练，每次都一次打对，算记牢。打错或看了答案，就回到待巩固。看着单词打的也算，记单词时的选择也算。"
     },
     "totals": {
@@ -224,7 +224,6 @@
     "growth": {
       "title": "单词是这样攒起来的",
       "added": "最近四周多了 {{total}} 个单词",
-      "note": "下面一层是隔天还能打对的，越高越好。",
       "tip": "{{date}}\n练过 {{total}} 个\n在记 {{learning}}，记牢 {{remembered}}"
     },
     "recall": {
@@ -236,7 +235,7 @@
     },
     "chapters": {
       "title": "词典练到哪了",
-      "note": "每一格是一章，颜色越突出，一次打对的词越多。点一格就去练那一章。",
+      "note": "每一格是一章。颜色越突出，一次打对的词越多。",
       "count": "{{done}} / {{total}} 章",
       "unfinished": "还没练完",
       "share": "{{share}} 的词一次打对",
@@ -268,7 +267,7 @@
     "hours": {
       "mostly": "多半在 {{start}} 到 {{end}} 练",
       "most": "{{start}} 到 {{end}} 练得最多",
-      "note": "{{share}} 的字母是这段时间打的。圆越大，打得越多。",
+      "note": "{{share}} 的字母是这段时间打的。",
       "letters": "打了 {{total}} 个字母"
     },
     "speed": {
@@ -279,10 +278,11 @@
       "change": "头 {{weeks}} 周平均 {{first}}，最近练的 {{weeks}} 周平均 {{recent}}。",
       "note": "WPM 是每分钟打的单词数，和结算页的算法一样。",
       "weekly": "每周的速度",
-      "best": "最快的一周是 {{value}} WPM。不到 20 个词的周不算。",
+      "best": "最快的一周是 {{value}} WPM。",
       "onComputer": "只算在电脑上打的。",
       "onPhone": "只算在手机上打的。",
-      "week": "{{date}}那一周"
+      "week": "{{date}}那一周",
+      "bestInfo": "不到 20 个词的周不算。"
     },
     "accuracy": {
       "title": "正确率",
@@ -333,14 +333,12 @@
     },
     "mistakes": {
       "title": "打错过的词",
-      "note": "错得最多的排在前面，已经记牢的不算。",
       "tip": "错过 {{total}} 次",
       "practice": "练这 {{total}} 个词"
     },
     "sentences": {
       "title": "练过 {{total}} 句",
       "remembered": "其中 {{total}} 句隔天复习时不看英文也打对了。",
-      "note": "每个点是一句，按第一次练的先后排列。",
       "dotsLabel": "句子图，每个点是一个练过的句子",
       "review": "今日复习 {{total}} 句",
       "stageDetail": {
@@ -360,9 +358,7 @@
     "articles": {
       "title": "打完 {{total}} 篇文章",
       "started": "打过 {{total}} 篇文章",
-      "note": "每一行是一篇，最近打的在前面。",
       "again": "有 {{total}} 篇看着打完了不止一遍，其中 {{faster}} 篇比第一遍快了。",
-      "openRow": "点一行接着打。",
       "finished": "打完 {{total}} 遍",
       "inRound": "这一遍打到 {{share}}",
       "gain": "比第一遍 +{{value}}",
@@ -380,7 +376,6 @@
       "copySpeedOnComputer": "电脑上看着打的速度",
       "copySpeedOnPhone": "手机上看着打的速度",
       "peeked": "，看过答案",
-      "mistakesNote": "错得最多的排在前面。",
       "comma": "，"
     },
     "textSpeed": {
@@ -464,7 +459,8 @@
         "note": "都是一个字母一个字母打完的",
         "recent": "书架上是最近打完的 {{total}} 篇"
       }
-    }
+    },
+    "howCounted": "{{title}}：怎么算的"
   },
   "yearReview": {
     "title": "{{year}} 年度回顾",
@@ -1125,7 +1121,7 @@
     "laterRange": "{{total}} 个 {{min}}–{{max}} 天后再见",
     "learned": "{{total}} 个已经记牢",
     "left": "{{total}} 个还没复习",
-    "today": "今天练了 {{total}} 词 · 连续 {{days}} 天",
+    "today": "今天练了 {{total}} 词，连续 {{days}} 天",
     "continue": "继续 {{name}}",
     "introCards": "练过的词，会在快忘的时候再来一次。先看英文想意思，熟一点以后看中文打出来，想不起来的隔天就再来。以前的练习记录也算在内。"
   },
@@ -1248,8 +1244,7 @@
     "title": "自动保存",
     "intro": "练习记录平时存在浏览器里，清空或重装浏览器就没了。让它们同时存进电脑上的一个文件夹，就不怕丢。",
     "label": "自动保存到文件夹",
-    "offDescription": "每练完一章自动存一次。清空或重装浏览器后，再选一次这个文件夹，记录就都回来了。",
-    "howTo": "请在「文档」里新建一个文件夹再选中它，比如叫 Qwerty Learner。「文档」「桌面」「下载」本身，浏览器不让选。",
+    "offDescription": "每练完一章自动存一次，重装浏览器也不怕丢。请在「文档」里新建一个文件夹。",
     "pick": "选择文件夹",
     "change": "更换",
     "stop": "停止",
@@ -1323,7 +1318,7 @@
       "2": "中等",
       "3": "较难"
     },
-    "levelCount": "{{level}} · {{total}} 篇",
+    "levelCount": "{{level}}，{{total}} 篇",
     "part": "第 {{number}} 段",
     "partOf": "第 {{number}} / {{total}} 段",
     "sentenceOf": "第 {{number}} / {{total}} 句",
@@ -1616,7 +1611,6 @@
     "shareAgain": "图片画好了，请再点一次。",
     "pressImageInstead": "这里存不了。请长按大图，存到相册。",
     "pressImage": "也可以长按图片，存到相册。",
-    "chapterSquares": "点小方块看这一章。",
     "keyboard": "键盘",
     "about": "关于",
     "computerPage": "换成电脑版页面",
@@ -1795,8 +1789,8 @@
       "reviews": "复习 {{total}} 个",
       "news": "新词 {{total}} 个",
       "minutes": "大约 {{total}} 分钟",
-      "how": "先看英文，想一想意思，再翻开对答案。没想起来的过一会儿、明天再来，想起来的隔几天再来，越记得牢，隔得越久。",
-      "howSpell": "熟一点以后，改成看着中文把词打出来。",
+      "how": "看英文想意思，没想起来的会早点再来。",
+      "howSpell": "看英文想意思，熟了以后看着中文打出来，没想起来的会早点再来。",
       "source": "新词来自「{{name}}」",
       "behind": "到期的词比较多，先把它们复习好，今天不加新词。",
       "go": "开始",
@@ -1871,7 +1865,7 @@
     "pace": {
       "learned": "「{{name}}」已学 {{learned}} / {{total}} 个词",
       "measured": "照现在的速度，大约还要 {{time}}",
-      "planned": "每天 {{count}} 个新词，后面会逐步减少，大约要 {{time}}",
+      "planned": "每天 {{count}} 个新词，大约要 {{time}}",
       "finished": "全部学过了",
       "days_one": "{{count}} 天",
       "days_other": "{{count}} 天",

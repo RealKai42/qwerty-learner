@@ -159,7 +159,7 @@ const ResultScreen = () => {
           <h2 className="px-10 text-center text-[22px] leading-8 text-balance">
             {getDictionaryName(currentDictInfo)}{' '}
             {isReviewMode ? t('header.reviewMode') : !isDailyReview && getChapterName(currentDictInfo, currentChapter)}
-            {isMissedPractice && ` · ${t('missedPractice.title')}`}
+            {isMissedPractice && `${t('common.comma')}${t('missedPractice.title')}`}
           </h2>
           {isDailyReview && (
             // The line keeps its height until the numbers are known.
