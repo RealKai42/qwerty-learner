@@ -281,6 +281,8 @@ test.describe('on a phone', () => {
     await openWords(page, WORDS, { isListening: true })
     await touchKey(page, 'x')
     await touchKeys(page, 'cancel')
+    await expect.poll(async () => (await readTable(page, 'wordRecords')).length, { intervals: [50] }).toBe(1)
+    expect(await readPhoneWord(page)).toBe('cancel')
     await page.reload()
     await expect.poll(() => readPhoneWord(page)).toBe(hidden('remote'))
     expect(await readTable(page, 'wordRecords')).toHaveLength(1)
