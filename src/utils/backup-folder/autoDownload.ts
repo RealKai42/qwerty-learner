@@ -1,6 +1,7 @@
 import { folderDB } from '.'
 import type { BackupInfo } from '@/store/backupInfoAtom'
 import { readBackupInfo } from '@/store/backupInfoAtom'
+import { countGuesses } from '@/store/clueGuessAtom'
 import { countRecords } from '@/utils/db/count'
 import { exportDatabase } from '@/utils/db/data-export'
 
@@ -26,7 +27,8 @@ export async function downloadBackupIfDue(isAsked = false) {
     const last = download && timeOf(download) > timeOf(info) ? download : info
     if (!info.isAutoDownload || now - timeOf(last) < WEEK) return
     const count = await countRecords()
-    if (count === 0 || count === last.backupCount) return
+    const guessCount = countGuesses()
+    if (count + guessCount === 0 || (count === last.backupCount && guessCount === (last.guessCount ?? 0))) return
     await folderDB.folders.put(await exportDatabase(() => true), DOWNLOAD_KEY)
   }
   try {

@@ -1,6 +1,7 @@
 import { finishChapter, seed } from './auto-save-helpers'
 import { closeData, openData, readData, readStorage } from './backup-helpers'
 import { type Page, expect, test } from './setup'
+import { readFileSync } from 'fs'
 
 const DAY = 86_400_000
 const now = Date.now()
@@ -44,6 +45,61 @@ test('a sentence counts as well, for someone who practices no chapters', async (
   await page.keyboard.type((await sentence.textContent())?.trim() ?? '', { delay: 20 })
   await expect.poll(() => names).toHaveLength(1)
   expect(await info(page)).toMatchObject({ backupCount: 251 })
+})
+
+/** Guesses the next words of the day. */
+async function guess(page: Page, count: number) {
+  const words: string[] = JSON.parse(readFileSync('src/resources/clueGuess/questions.json', 'utf8')).daily[0]
+  await page.goto('/daily-words')
+  const gap = page.getByTestId('gap').first().locator('.sr-only')
+  const done = await page.evaluate(
+    () => (Object.values(JSON.parse(localStorage.getItem('clueGuessRounds') ?? '{}')) as unknown[][]).flat().length,
+  )
+  for (const word of words.slice(done, done + count)) {
+    await expect(gap).toContainText('个字母的空')
+    await page.keyboard.type(word)
+    await page.keyboard.press('Enter')
+    await expect(gap).toHaveText(word)
+    await page.keyboard.press('Enter')
+  }
+}
+
+test('someone who only guesses the daily words gets a backup every week', async ({ page }) => {
+  const day = Date.parse('2027-01-01T04:00:00Z')
+  await page.clock.setFixedTime(day)
+  await page.goto('/')
+  await page.evaluate((info) => localStorage.setItem('backupInfo', info), JSON.stringify({ isAutoDownload: true, backupAt: day - 8 * DAY }))
+  const names = watchDownloads(page)
+  await guess(page, 1)
+  await expect.poll(() => names).toHaveLength(1)
+  expect(await info(page)).toMatchObject({ backupCount: 0, guessCount: 1 })
+
+  // Not again in the same week.
+  await guess(page, 1)
+  await page.waitForTimeout(1500)
+  expect(names).toHaveLength(1)
+})
+
+test('words guessed before they were counted bring no download by themselves', async ({ page }) => {
+  const result = { word: 'lively', isGuessed: true, hints: 0, tier: 'standard' }
+  await seed(page, 250, {
+    clueGuessRounds: { '2026-12-28': [result] },
+    // As the version before has saved it.
+    backupInfo: { isAutoDownload: true, backupAt: now - 8 * DAY, backupCount: 250 },
+  })
+  const names = watchDownloads(page)
+  for (const path of ['/', '/daily-words', '/']) {
+    await page.goto(path)
+    await page.waitForTimeout(1500)
+  }
+  expect(names).toEqual([])
+  // They come with the next one, which is once a week as before.
+  await finishChapter(page)
+  await expect.poll(() => names).toHaveLength(1)
+  expect(await info(page)).toMatchObject({ backupCount: 252, guessCount: 1 })
+  await finishChapter(page)
+  await page.waitForTimeout(2000)
+  expect(names).toHaveLength(1)
 })
 
 for (const [name, backupInfo] of [

@@ -67,15 +67,17 @@ export default function AutoSaveWatcher() {
 
   // The guessed words are not in a database.
   useEffect(() => {
-    if (!isFolderOn) return
+    if (!isFolderOn && !isDownloadOn) return
     let last = JSON.stringify(readRounds())
     return getDefaultStore().sub(clueGuessRoundsAtom, () => {
       const current = JSON.stringify(readRounds())
       if (current === last) return
       last = current
-      requestSave(DELAY_AFTER_OTHERS)
+      if (isFolderOn) requestSave(DELAY_AFTER_OTHERS)
+      // The answer is on show until the user goes on.
+      else downloadBackupIfDue()
     })
-  }, [isFolderOn])
+  }, [isFolderOn, isDownloadOn])
 
   return null
 }
