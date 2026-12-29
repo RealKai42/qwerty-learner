@@ -14,6 +14,7 @@ import {
   undoButton,
   wordRecord,
 } from './backup-helpers'
+import { choose, dict, words, writeDicts } from './custom-dict-helpers'
 import { PHONE_OPTIONS, emulatePhone, expectToFitPhone, openMenu, readPhoneWord, setBefore, touchKeys } from './phone-helpers'
 import { type Page, expect, test } from './setup'
 
@@ -357,6 +358,38 @@ test.describe('the new words come from where the user says', () => {
     const cet6 = new Set(await list(page, '/dicts/CET6_T.json'))
     expect((await readAsked(page, 10)).filter((name) => !cet6.has(name))).toEqual([])
   })
+
+  test('the chapter of the user, also when the chapters are not of one length', async ({ page }) => {
+    // Unit 1 has 86 words, so its last section is a short one, and the sixth one is the first of Unit 2.
+    const names = await list(page, '/dicts/PEP2019GaoZhong_XuanBi3.json')
+    await page.addInitScript(() => {
+      localStorage.setItem('currentDict', '"pep-2019-xuanbi3"')
+      localStorage.setItem('currentChapter', '5')
+    })
+    await openWith(page)
+    await begin(page)
+    expect((await readAsked(page, 3)).map((name) => names.indexOf(name))).toEqual([86, 87, 88])
+  })
+
+  test('the chapter of the user in a dictionary of their own', async ({ page }) => {
+    await writeDicts(page, { dicts: [dict()], words: words() })
+    await choose(page, 1)
+    await page.goto('/memorize')
+    await begin(page)
+    expect(await readAsked(page, 5)).toEqual(['sepsis', 'triage', 'edema', 'biopsy', 'suture'])
+  })
+
+  test('the word book, without the words that their dictionary no longer has', async ({ page }) => {
+    const gone = Array.from({ length: 12 }, (_, i) => entry(`gone${'abcdefghijkl'[i]}`, { addedAt: 1_700_000_001_000 + i }))
+    await openWith(
+      page,
+      { wordBook: [...gone, entry('kettle'), entry('salary', { addedAt: 1_600_000_000_000 })] },
+      { memorizeConfig: { newPerDay: 5, goal: 'spell', source: 'wordBook', hasStarted: true } },
+    )
+    await expect(page.getByRole('heading', { name: '今天 2 个词' })).toBeVisible()
+    await begin(page)
+    expect(await readAsked(page, 2)).toEqual(['kettle', 'salary'])
+  })
 })
 
 test.describe('the statistics know the cards', () => {
@@ -414,6 +447,26 @@ test('the words that were typed from memory in a chapter today are part of the w
     ],
   })
   await expect(page.getByText('复习 1 个 · 新词 7 个')).toBeVisible()
+})
+
+test('a review that goes on after midnight does not ask for new words', async ({ page }) => {
+  const time = (value: string) => new Date(value).getTime() / 1000
+  await page.clock.install({ time: new Date('2026-12-28T23:55:00') })
+  await openWith(page, { cards: [cardRecord('remote', time('2026-12-24T12:00:00'))] }, {}, '/memorize?review')
+  await answer(page, 'remote', false)
+  await expect(page.getByText('照着打一遍')).toBeVisible()
+  await page.keyboard.type('remote', { delay: 30 })
+  await expect(page.getByText('再来一次')).toBeVisible()
+  await page.clock.setSystemTime(new Date('2026-12-29T00:05:00'))
+  // The keys wait for a moment after the last letter.
+  await page.waitForTimeout(PAUSE)
+  await answer(page, 'remote', true)
+  // It was forgotten the day before, so it is due again.
+  await expect(page.getByRole('heading', { name: '今天 1 个词' })).toBeVisible()
+  await begin(page)
+  await expect(page.getByText('1 / 1')).toBeVisible()
+  await answer(page, 'remote', true)
+  await expect(page.getByRole('heading', { name: '今天的 1 个词记完了' })).toBeVisible()
 })
 
 test('a clock that was a year ahead does not use up the new words', async ({ page }) => {
