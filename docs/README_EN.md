@@ -81,7 +81,7 @@ In order to consolidate English skills, you have to keep memorizing words. Qwert
 
 To avoid forming incorrect muscle memory, the software requires re-entering the entire word on a typo by default (which can also be adjusted in Settings).
 
-Qwerty Learner is very useful for people preparing for computer-based English tests such as TOEFL, IELTS, and GRE. Today it connects **words → sentences → full articles** with spaced-repetition reviews to form a complete practice loop.
+Qwerty Learner is very useful for people preparing for computer-based English tests such as TOEFL, IELTS, and GRE. Besides words, you can now practice sentences and articles, and the words you have typed come back for review on their own.
 
 **For Coders**:
 
@@ -95,59 +95,72 @@ Qwerty Learner is also helpful for developers. It has built-in dictionaries of w
 
 ## 🛠 Features
 
-### 600+ Built-in Dictionaries & Custom Import
+Pick a dictionary and type through its chapters. The words you have typed come back for review when it is time, and you meet them again in sentences and articles. Everything else is optional.
 
-Qwerty Learner includes **600+ built-in dictionaries (650,000+ entries)** organized on purpose-based shelves with smart search and sequential textbook progression — covering K-12 textbooks, college & graduate exams, international exams, everyday & domain English, coding & APIs, and multiple other languages. You can also import your own word lists locally by pasting text or dragging in `.xlsx`, `.xls`, `.csv`, `.tsv`, `.txt`, or `.md` files. Community dictionary contributions are always welcome.
+### Type Words
 
-<div align="center">
-  <img src="./gallery.png" alt="Qwerty Learner Dictionary Gallery" width="100%" />
-</div>
+**IPA, pronunciation and examples**: While typing, Qwerty Learner shows the [IPA][ipa] of the current word and reads it aloud, in American or British English and at the speed you like. Over 90% of the English entries have an example sentence with a Chinese translation. Hold `Tab` to see common phrases and tips.
 
-### IPA, Pronunciation & Example Sentences
+**Dictation mode**: After finishing a chapter, Qwerty Learner asks if you want to dictate it, to consolidate the words you learned. You can also switch it on at any time and hide all letters, the vowels, the consonants, or some at random.
 
-While typing, Qwerty Learner shows the [IPA][ipa] of the current word and reads it aloud (US/UK and multi-language voices with adjustable speed). Over 90% of English entries and core Japanese dictionaries also include bilingual example sentences, parts of speech, and on-demand collocations & memory tips.
+**Listen**: Hear only the sound and spell the word. The meaning appears when you are done.
 
 [ipa]: https://en.wikipedia.org/wiki/International_Phonetic_Alphabet
 
-### Dictation Mode & Spaced-Repetition Loop
+### Remember Them
 
-After finishing a chapter, Qwerty Learner invites you to dictate the chapter to consolidate what you learned. You can also toggle dictation anytime across **4 modes** (hide all, hide vowels, hide consonants, random hide) and re-practice only missed words at the end of a chapter.
+- **Auto review**: Each chapter ends with a few words from earlier, typed from their meaning. The better you know a word, the longer it stays away; the ones you forgot are back tomorrow. It is on for new users and can be turned off at any time.
+- **Memorize**: Flashcards. As in Anki, see the word, recall the meaning, and turn the card. Once you know a word well, you spell it. You choose how many new words a day, and the [FSRS](https://github.com/open-spaced-repetition/ts-fsrs) algorithm plans the reviews. A word with several common meanings has an example for each of them, and a list of the words you have learned shows when each one comes back. For English dictionaries.
+- **Error book, saved words and known words**: Mistakes are recorded for you, and any word can be saved with one click. Both lists can be practiced and exported. Words you mark as known are skipped in every dictionary.
 
-Built-in retention tools include:
+<div align="center">
+  <img src="./memorize.png" alt="Qwerty Learner Memorize Page" width="100%" />
+</div>
 
-- **Daily Spaced Repetition**: Automatically schedules due words at expanding intervals (1, 2, 4, 7+ days).
-- **Error Book**: Records mistakes and counts, supports Excel export and direct re-practice.
-- **Word Book**: Bookmark words for dedicated review and export.
-- **Known Words**: Mark familiar words to skip across all dictionaries, with independent progress per dictionary.
+### Use Them: Sentences, Articles and Daily Five
 
-### Sentences & Full Articles
-
-- **Sentence Practice**: Pulls example sentences from your active dictionary in 10-sentence sets across three stages — copy, cloze (fill-in-the-blank), and next-day recall from translation — with whole-sentence or word-by-word speech.
-- **Article Practice**: Includes **300+ curated public-domain and open-licensed articles** (fables, classic excerpts, speeches, poetry, technical guides, etc.) with search, recommendations based on words you have practiced, and a **paste-your-own-article** editor.
+- **Sentences**: The example sentences of your dictionary. Type them as you see them, then with blanks, and the next day from the Chinese alone.
+- **Articles**: **300+ articles** with Chinese translations: fables, classics, speeches, poems and technical writing. You can also paste in your own.
+- **Daily Five**: Five words a day. Guess each word from the phrases it is used in, at one of three levels.
 
 <div align="center">
   <img src="./articles.png" alt="Qwerty Learner Article Practice" width="100%" />
 </div>
 
-### Speed, Accuracy & Analytics
+### Dictionaries & Custom Import
+
+**650+ built-in dictionaries (about 650,000 entries)**, from school textbooks and Chinese college exams to IELTS, TOEFL and GRE, plus words for developers, programming APIs, Japanese, German and other languages. See [the full range below](#-dictionaries--api-thesaurus).
+
+If yours is missing, import your own list by pasting text or dragging in an Excel, CSV, TXT or Markdown file. Contributions of more dictionaries are always welcome.
+
+21 of the dictionaries, such as CET-4, CET-6 and IELTS, also have a [word list page](https://qwerty.kaiyi.cool/wordlist/) to test yourself, print, or download as a table.
+
+<div align="center">
+  <img src="./gallery.png" alt="Qwerty Learner Dictionary Gallery" width="100%" />
+</div>
+
+### Speed, Accuracy & Statistics
 
 Qwerty Learner counts strokes and displays real-time speed and accuracy so you can feel your improvement immediately.
 
-The redesigned Statistics page visualizes every word's retention state, sentence and article totals, a daily practice heatmap, speed trends, and error-prone key & finger analysis — plus shareable result/stats cards and a year-in-review around New Year.
+The statistics show how well you know each word, how much you practiced each day, whether you got faster, and which keys and fingers slip most. You can share them as a picture.
 
 <div align="center">
   <img src="./analysis.png" alt="Qwerty Learner Statistics" width="100%" />
 </div>
 
-### Mobile Version, Local Auto-Backup & Customization
+### On Your Phone
 
-- **Full Mobile Experience**: Built-in touch-friendly keyboard for practicing words, sentences, and articles on phones (and external keyboards on tablets).
-- **Local-First & Auto-Backup**: Zero accounts — records live in your browser's IndexedDB, with **automatic backup to a local folder** and merge/undo import across devices.
-- **Personalization**: English & Chinese UI, Dark Mode, 14 mechanical keyboard sound profiles, word loop, shuffle, finger-position guide, custom hotkeys, and adjustable font sizes.
+The phone version has its own keyboard for words, sentences and articles. A tablet with a keyboard works as well.
 
 <div align="center">
-  <img src="./mobile.png" alt="Qwerty Learner Mobile Showcase" width="100%" />
+  <img src="./mobile.png" alt="Qwerty Learner on a Phone" width="100%" />
 </div>
+
+### Your Records & Settings
+
+- **Your records are yours**: They are kept in your own browser, with no account. They can be saved to a folder on your computer automatically, so that clearing the browser loses nothing. Import a backup on another device, and the records of both are merged.
+- **Settings**: Dark mode, 14 keyboard sounds, word loop, shuffle, finger positions, custom hotkeys, font size, and an interface in Chinese or English.
 
 ## 🤝 How to Contribute
 
@@ -198,7 +211,7 @@ Environment check & one-click install scripts:
 
 ## 📕 Dictionaries & API Thesaurus
 
-Browse all **600+ dictionaries (650,000+ entries)** directly on the site's Dictionary Gallery:
+Browse all **650+ dictionaries (about 650,000 entries)** directly on the site's Dictionary Gallery:
 
 | Category                 | Coverage                                                                                                                         |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
