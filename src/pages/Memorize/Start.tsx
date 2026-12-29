@@ -1,4 +1,5 @@
 import Bottom from './Bottom'
+import LearnedLink from './LearnedLink'
 import ProgressLine from './ProgressLine'
 import { useEnter } from './useEnter'
 import { useOpenGallery } from './useOpenGallery'
@@ -73,6 +74,7 @@ export default function Start({ session, settings, onStart }: StartProps) {
                 {!hasSource && !isBehind && changeButton}
               </div>
             )}
+            {session.summary.hasLearned && <LearnedLink />}
           </div>
           {!isPhone && (
             <Button type="button" size="lg" onClick={onStart} className="mt-7 gap-2">

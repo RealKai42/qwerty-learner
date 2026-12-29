@@ -1012,3 +1012,121 @@ test.describe('on a phone', () => {
     await expect(word(page, 'cancel')).toBeVisible()
   })
 })
+
+test.describe('the learned words', () => {
+  const list = (page: Page) => page.getByRole('list', { name: '背过的词' }).getByRole('listitem')
+  const link = (page: Page) => page.getByRole('link', { name: '背过的词' })
+  const search = (page: Page) => page.getByRole('searchbox', { name: '搜索单词或释义' })
+  /** Due since long ago, due tomorrow, and in some days. */
+  const learned = () => [
+    cardRecord('govern', daysAgo(1), { isRecalled: false }),
+    cardRecord('cancel', daysAgo(30)),
+    cardRecord('explosive', daysAgo(0)),
+    cardRecord('numerous', daysAgo(0), { isRecalled: false }),
+    cardRecord('numerous', daysAgo(0) + 1),
+  ]
+
+  test('there is no way to an empty list', async ({ page }) => {
+    await openWith(page)
+    await expect(button(page, /^开始/)).toBeVisible()
+    await expect(link(page)).toHaveCount(0)
+    await page.goto('/learned-words')
+    await expect(page.getByText('还没有背过的词')).toBeVisible()
+    await button(page, '去记单词').click()
+    await expect(button(page, /^开始/)).toBeVisible()
+  })
+
+  test('each one says when it comes back, and the way leads back to the cards and to the practice', async ({ page }) => {
+    await openWith(page, { cards: learned() })
+    await link(page).click()
+    await expect(page).toHaveURL(/learned-words$/)
+    await expect(page).toHaveTitle(/背过的词/)
+    await expect(list(page)).toHaveCount(4)
+    await expect(list(page).nth(0)).toContainText('该复习了')
+    await expect(list(page).nth(1)).toContainText('该复习了')
+    await expect(list(page).nth(2)).toContainText(/numerous.*众多的.*明天/s)
+    await expect(list(page).nth(3)).toContainText(/explosive.*\d 天后/s)
+    await expect(page.getByRole('link', { name: '记单词' })).toHaveAttribute('aria-current', 'true')
+
+    // Only the window closes at first.
+    await button(page, 'numerous 的详情').click()
+    await expect(page.getByRole('dialog', { name: 'numerous 的详情' })).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    await expect(list(page)).toHaveCount(4)
+    await page.reload()
+    await expect(list(page)).toHaveCount(4)
+    await page.keyboard.press('Escape')
+    await expect(button(page, /^开始/)).toBeVisible()
+    await expect(page).toHaveURL(/memorize$/)
+  })
+
+  test('a search finds a word or a meaning, and Esc empties it before it leaves', async ({ page }) => {
+    await openWith(page, { cards: learned() })
+    await link(page).click()
+    await expect(list(page)).toHaveCount(4)
+    await search(page).fill('Expl')
+    await expect(list(page)).toHaveCount(1)
+    await expect(page.getByRole('status').filter({ hasText: '找到 1 个' })).toBeVisible()
+    await search(page).fill('取消')
+    await expect(list(page)).toHaveText(/cancel/)
+    await search(page).fill('zzz')
+    await expect(page.getByText('没有找到「zzz」')).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(search(page)).toHaveValue('')
+    await expect(list(page)).toHaveCount(4)
+    await page.keyboard.press('Escape')
+    await expect(button(page, /^开始/)).toBeVisible()
+  })
+
+  test('without a connection to the dictionary, the words and the days are there', async ({ page }) => {
+    await openWith(page, { cards: learned() })
+    await expect(link(page)).toBeVisible()
+    await page.route(/dicts\/CET4/, (route) => route.abort())
+    await link(page).click()
+    await expect(list(page)).toHaveCount(4)
+    await expect(list(page).nth(2)).toContainText(/numerous.*明天/s)
+  })
+
+  test('known words are not in the list, and the last cards of the day lead to it', async ({ page }) => {
+    await openWith(page, { cards: familiar('cancel'), knownWords: [entry('cancel')] })
+    await expect(button(page, /^开始/)).toBeVisible()
+    await expect(link(page)).toHaveCount(0)
+    await openWith(page, { cards: learned() }, {}, '/memorize?review')
+    await answer(page, 'govern', true)
+    await expect(page.getByRole('heading', { name: '今天的 3 个词记完了' })).toBeVisible()
+    await link(page).click()
+    await expect(list(page)).toHaveCount(3)
+    await expect(list(page).filter({ hasText: 'cancel' })).toHaveCount(0)
+    await page.goBack()
+    await expect(page.getByRole('heading', { name: '今天的 3 个词记完了' })).toBeVisible()
+  })
+
+  test.describe('on a phone', () => {
+    test.use(PHONE_OPTIONS)
+    test('the list fits, and has pages', async ({ page }) => {
+      await emulatePhone(page)
+      await setBefore(page, { hasStartedOnPhone: true })
+      await page.goto('/memorize')
+      await expect(button(page, '开始')).toBeVisible()
+      const names = await page.evaluate(async () =>
+        (await (await fetch('/dicts/CET4_T.json')).json()).map(({ name }: { name: string }) => name),
+      )
+      await addData(page, { cards: names.slice(0, 45).map((name: string, i: number) => cardRecord(name, daysAgo(i % 9))) })
+      await page.reload()
+      await link(page).tap()
+      await expect(list(page)).toHaveCount(20)
+      await expectToFitPhone(page)
+      await button(page, '下一页').tap()
+      await button(page, '下一页').tap()
+      await expect(list(page)).toHaveCount(5)
+      await list(page).first().getByRole('button').first().tap()
+      await expect(page.getByRole('dialog')).toBeVisible()
+      await page.goBack()
+      await expect(page.getByRole('dialog')).toHaveCount(0)
+      await expect(list(page)).toHaveCount(5)
+      await button(page, '返回记单词').tap()
+      await expect(button(page, '开始')).toBeVisible()
+    })
+  })
+})

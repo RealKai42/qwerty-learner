@@ -1878,6 +1878,25 @@
       "months_one": "{{count}} 个月",
       "months_other": "{{count}} 个月",
       "learnedOnly": "已学 {{learned}} / {{total}} 个词"
+    },
+    "list": {
+      "title": "背过的词",
+      "sorted": "按下次复习的时间排列",
+      "search": "搜索单词或释义",
+      "clear": "清除搜索",
+      "found": "找到 {{total}} 个",
+      "none": "没有找到「{{query}}」",
+      "noneDetail": "这里只有记单词或默写时考过的词。",
+      "due": "该复习了",
+      "tomorrow": "明天",
+      "inDays_one": "{{count}} 天后",
+      "inDays_other": "{{count}} 天后",
+      "next": "下次复习：{{date}}",
+      "empty": "还没有背过的词",
+      "emptyDetail": "在「记单词」里考过的词会排在这里，能看到每个词下次什么时候复习。",
+      "begin": "去记单词",
+      "back": "返回记单词",
+      "unavailable": "记录没有读出来"
     }
   }
 }

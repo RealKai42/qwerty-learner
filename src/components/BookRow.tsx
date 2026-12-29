@@ -24,7 +24,8 @@ type BookRowProps = {
   value: ReactNode
   /** Opens more about the word. The whole row takes the click. */
   open?: { label: string; onClick: () => void }
-  remove: { label: string; title: string; onClick: () => void }
+  /** Missing in a list that the user does not make. */
+  remove?: { label: string; title: string; onClick: () => void }
 }
 
 // Shared by all rows, so a new word stops the one still playing.
@@ -93,12 +94,19 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
           </span>
           {isExpanded && <span className="mt-0.5 block text-[13px] text-muted-foreground">{note}</span>}
         </button>
-        <button type="button" onClick={play} aria-label={t('wordBook.playWord', { word })} className={`mt-1 ${ICON_BUTTON}`}>
+        <button
+          type="button"
+          onClick={play}
+          aria-label={t('wordBook.playWord', { word })}
+          className={`mt-1 ${ICON_BUTTON} ${remove ? '' : '-mr-3'}`}
+        >
           <IconVolume className="h-5 w-5" />
         </button>
-        <button type="button" onClick={remove.onClick} aria-label={remove.label} className={`mt-1 -mr-3 ${ICON_BUTTON}`}>
-          <IconTrash className="h-5 w-5" />
-        </button>
+        {remove && (
+          <button type="button" onClick={remove.onClick} aria-label={remove.label} className={`mt-1 -mr-3 ${ICON_BUTTON}`}>
+            <IconTrash className="h-5 w-5" />
+          </button>
+        )}
       </li>
     )
   }
@@ -106,7 +114,9 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
   return (
     // The line over a row is straight and as wide as the text. Only the colour under the pointer has round corners.
     <li className="relative py-px before:absolute before:inset-x-2.5 before:top-0 before:h-px before:bg-border">
-      <div className="group relative flex min-h-12 items-center gap-4 rounded-md py-1.5 pr-1 pl-2.5 transition-colors hover:bg-accent has-[[data-open]:active]:bg-accent-press">
+      <div
+        className={`group relative flex min-h-12 items-center gap-4 rounded-md py-1.5 pl-2.5 ${remove ? 'pr-1' : 'pr-2.5'} transition-colors hover:bg-accent has-[[data-open]:active]:bg-accent-press`}
+      >
         <span className="flex w-1/4 min-w-0 shrink-0 items-center gap-1">
           {open ? (
             <button
@@ -132,11 +142,13 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
           {note}
         </span>
         <span className="w-24 shrink-0 text-right text-sm text-muted-foreground tabular-nums">{value}</span>
-        <Tooltip content={remove.title}>
-          <button type="button" onClick={remove.onClick} aria-label={remove.label} className={ROW_ICON_BUTTON}>
-            <IconTrash className="h-[18px] w-[18px]" />
-          </button>
-        </Tooltip>
+        {remove && (
+          <Tooltip content={remove.title}>
+            <button type="button" onClick={remove.onClick} aria-label={remove.label} className={ROW_ICON_BUTTON}>
+              <IconTrash className="h-[18px] w-[18px]" />
+            </button>
+          </Tooltip>
+        )}
       </div>
     </li>
   )

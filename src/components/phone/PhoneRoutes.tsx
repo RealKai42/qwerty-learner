@@ -10,6 +10,7 @@ import {
   ErrorBookPage,
   GalleryPage,
   KnownWordsPage,
+  LearnedWordsPage,
   MemorizePage,
   PhoneArticlesPage,
   PhoneSentencePage,
@@ -62,6 +63,7 @@ export function renderPhoneRoutes() {
         <Route path="/error-book" element={<ErrorBookPage />} />
         <Route path="/word-book" element={<WordBookPage />} />
         <Route path="/known-words" element={<KnownWordsPage />} />
+        <Route path="/learned-words" element={<LearnedWordsPage />} />
         <Route path="/analysis" element={<AnalysisPage />} />
         <Route path="/friend-links" element={<FriendLinks />} />
         <Route path="/settings" element={<PhoneSettingsPage />} />

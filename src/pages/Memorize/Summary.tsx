@@ -1,4 +1,5 @@
 import Bottom from './Bottom'
+import LearnedLink from './LearnedLink'
 import ProgressLine from './ProgressLine'
 import { CLICK_PAUSE } from './useCards'
 import { useEnter } from './useEnter'
@@ -111,6 +112,7 @@ export default function Summary({ summary, settings, onMore, onUndo, onClose }: 
           <div className="mx-auto my-auto w-full max-w-[560px] py-4">
             <h2 className="text-3xl font-semibold text-foreground phone:text-[28px]">{t('memorize.done.titleNone')}</h2>
             <p className="mt-3 text-[15px] leading-relaxed text-secondary-foreground">{note ?? tomorrow}</p>
+            {summary.hasLearned && <LearnedLink className="mt-3 text-[15px]" />}
             {buttons}
           </div>
         ) : (
@@ -155,6 +157,7 @@ export default function Summary({ summary, settings, onMore, onUndo, onClose }: 
                 className="mt-2 text-[15px] leading-relaxed text-muted-foreground tabular-nums"
               />
             )}
+            {summary.hasLearned && <LearnedLink className="mt-2 text-[15px]" />}
             {buttons}
           </div>
         )}
