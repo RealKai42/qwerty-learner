@@ -10,6 +10,7 @@ import { idDictionaryMap } from '@/resources/dictionary'
 import type { MemorizeConfig } from '@/store/memorizeAtom'
 import type { PracticeWord } from '@/store/wordBookAtom'
 import { readCards } from '@/utils/db/cards'
+import { isCustomDictId } from '@/utils/db/custom-dict-db'
 import { isKnownWord } from '@/utils/db/known-words'
 import { toCurrentEntries, wordBookDB } from '@/utils/db/word-book'
 import { getCurrentName } from '@/utils/renamedWords'
@@ -141,7 +142,11 @@ type Wanted = {
 async function readWanted({ source, place, hasFresh }: Pick<PlanSettings, 'source' | 'place' | 'hasFresh'>): Promise<Wanted> {
   if (source === 'wordBook') {
     const entries = toCurrentEntries(await wordBookDB.words.orderBy('addedAt').reverse().toArray())
-    const words = entries.filter(({ language }) => language === 'en').map(({ name, dict }) => ({ word: name, dict }))
+    // One that its dictionary no longer has would take the place of another word every day.
+    const missing = readMissingWords()
+    const isThere = ({ name, language }: { name: string; language: string }) =>
+      language === 'en' && !missing.has(getScheduleKey('en', name))
+    const words = entries.filter(isThere).map(({ name, dict }) => ({ word: name, dict }))
     const names = new Set(words.map(({ word }) => word))
     return { has: ({ word }) => names.has(word), words }
   }
@@ -149,9 +154,15 @@ async function readWanted({ source, place, hasFresh }: Pick<PlanSettings, 'sourc
   const { dictId, chapter } = place
   // Without new words, the records are enough, and nothing is loaded only to count.
   if (!hasFresh) return { has: ({ dict, otherDicts }) => dict === dictId || !!otherDicts?.includes(dictId), words: [] }
-  const list = await wordListFetcher(idDictionaryMap[dictId].url)
+  const { url, sections } = idDictionaryMap[dictId]
+  const list = await wordListFetcher(url)
   // On from the chapter of the user, and then the ones that were skipped before it.
-  const start = Math.max(0, chapter) * CHAPTER_LENGTH
+  const start = isCustomDictId(dictId)
+    ? Math.max(
+        0,
+        list.findIndex((word) => (word.chapter ?? 0) >= chapter),
+      )
+    : (sections?.[chapter]?.start ?? Math.max(0, chapter) * CHAPTER_LENGTH)
   const names = new Set([...list.slice(start), ...list.slice(0, start)].map(({ name }) => name))
   return { has: ({ word }) => names.has(word), words: Array.from(names, (word) => ({ word, dict: dictId })) }
 }

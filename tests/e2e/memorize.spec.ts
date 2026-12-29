@@ -14,6 +14,7 @@ import {
   undoButton,
   wordRecord,
 } from './backup-helpers'
+import { choose, dict, words, writeDicts } from './custom-dict-helpers'
 import { PHONE_OPTIONS, emulatePhone, expectToFitPhone, openMenu, readPhoneWord, setBefore, touchKeys } from './phone-helpers'
 import { type Page, expect, test } from './setup'
 
@@ -356,6 +357,38 @@ test.describe('the new words come from where the user says', () => {
     await begin(page)
     const cet6 = new Set(await list(page, '/dicts/CET6_T.json'))
     expect((await readAsked(page, 10)).filter((name) => !cet6.has(name))).toEqual([])
+  })
+
+  test('the chapter of the user, also when the chapters are not of one length', async ({ page }) => {
+    // Unit 1 has 86 words, so its last section is a short one, and the sixth one is the first of Unit 2.
+    const names = await list(page, '/dicts/PEP2019GaoZhong_XuanBi3.json')
+    await page.addInitScript(() => {
+      localStorage.setItem('currentDict', '"pep-2019-xuanbi3"')
+      localStorage.setItem('currentChapter', '5')
+    })
+    await openWith(page)
+    await begin(page)
+    expect((await readAsked(page, 3)).map((name) => names.indexOf(name))).toEqual([86, 87, 88])
+  })
+
+  test('the chapter of the user in a dictionary of their own', async ({ page }) => {
+    await writeDicts(page, { dicts: [dict()], words: words() })
+    await choose(page, 1)
+    await page.goto('/memorize')
+    await begin(page)
+    expect(await readAsked(page, 5)).toEqual(['sepsis', 'triage', 'edema', 'biopsy', 'suture'])
+  })
+
+  test('the word book, without the words that their dictionary no longer has', async ({ page }) => {
+    const gone = Array.from({ length: 12 }, (_, i) => entry(`gone${'abcdefghijkl'[i]}`, { addedAt: 1_700_000_001_000 + i }))
+    await openWith(
+      page,
+      { wordBook: [...gone, entry('kettle'), entry('salary', { addedAt: 1_600_000_000_000 })] },
+      { memorizeConfig: { newPerDay: 5, goal: 'spell', source: 'wordBook', hasStarted: true } },
+    )
+    await expect(page.getByRole('heading', { name: '今天 2 个词' })).toBeVisible()
+    await begin(page)
+    expect(await readAsked(page, 2)).toEqual(['kettle', 'salary'])
   })
 })
 
