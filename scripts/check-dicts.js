@@ -665,8 +665,10 @@ Object.keys(articleNames.articleWords).forEach((id) => {
 Object.entries(readJson('examples/forms.json')).forEach(([name, { v, n, a, m, ...rest }]) => {
   const position = `the forms of ${name} in examples/forms.json`
   if (!meanings.has(name)) errors.push(`${position} belong to no word`)
-  if ([v, a].some((pair) => pair && pair.length !== 2) || !(v || n || a) || Object.keys(rest).length > 0) errors.push(`${position} are malformed`)
-  if (![v, n, a].flat().every((form) => form === undefined || /^[a-z]+(\/[a-z]+)*$/.test(form))) errors.push(`${position} have a wrong spelling`)
+  if ([v, a].some((pair) => pair && pair.length !== 2) || !(v || n || a) || Object.keys(rest).length > 0)
+    errors.push(`${position} are malformed`)
+  if (![v, n, a].flat().every((form) => form === undefined || /^[a-z]+(\/[a-z]+)*$/.test(form)))
+    errors.push(`${position} have a wrong spelling`)
   if (m !== undefined && !/[\u4e00-\u9fff]/.test(m)) errors.push(`${position} have an empty note`)
 })
 
