@@ -29,6 +29,19 @@ test('the title in the app is the title in the file', async ({ page }) => {
   }
 })
 
+test('the address for search engines follows the page', async ({ page }) => {
+  await page.goto('/gallery')
+  for (const [name, path, address] of [
+    ['查看数据统计', '/analysis', ''],
+    ['文章', '/articles', 'articles'],
+    ['单词', '/', ''],
+  ]) {
+    await page.getByRole('link', { name, exact: true }).first().click()
+    await expect(page).toHaveURL((url) => url.pathname === path)
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://qwerty.kaiyi.cool/${address}`)
+  }
+})
+
 test('the sitemap has pages that exist', async ({ request }) => {
   expect(await (await request.get('/robots.txt')).text()).toContain('Sitemap: https://qwerty.kaiyi.cool/sitemap.xml')
   const sitemap = await (await request.get('/sitemap.xml')).text()

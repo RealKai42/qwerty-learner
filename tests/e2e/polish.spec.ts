@@ -284,6 +284,8 @@ test('Safari gets the new files too when the server answers with the page in pla
     isOld
       ? route.fulfill({
           contentType: 'text/javascript',
+          // The files of a new release have other names. Here they have the same, so the browser must not keep the old one.
+          headers: { 'cache-control': 'no-store' },
           body: `throw new TypeError("'text/html' is not a valid JavaScript MIME type for module script '${route.request().url()}'.")`,
         })
       : route.continue(),

@@ -1,3 +1,4 @@
+import CanonicalAddress from './components/CanonicalAddress'
 import Loading from './components/Loading'
 import PageErrorBoundary from './components/PageErrorBoundary'
 import PageShellRoute, { PageLoading, PageShell } from './components/PageShell'
@@ -76,6 +77,7 @@ function Root() {
   return (
     <React.StrictMode>
       <BrowserRouter basename={REACT_APP_DEPLOY_ENV === 'pages' ? '/qwerty-learner' : ''}>
+        <CanonicalAddress />
         <PageErrorBoundary>
           <Suspense fallback={<Loading />}>
             {isSupportLink() ? (
