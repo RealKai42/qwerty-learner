@@ -15,7 +15,7 @@ export function useMissedPractice() {
   // Each of these changes the words and the atom at once. In between, a word would belong to the wrong practice.
   const start = useCallback(
     (missedWords: WordWithIndex[]) => {
-      setMissedPractice((old) => old ?? { isDictation: true, chapterWords: words })
+      setMissedPractice((old) => old ?? { isDictation: true, isTransVisible: true, chapterWords: words })
       // In the same order, the words would come from the order and not from memory.
       repeatChapter(true, missedWords)
     },

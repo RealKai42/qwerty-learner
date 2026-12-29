@@ -1,25 +1,5 @@
 import { PHONE_OPTIONS, openWords, touchKey, touchKeys } from './phone-helpers'
-import { type Page, expect, readWord, test, typeMistake } from './setup'
-
-/** Every browser of the tests can play it, and it says how long it is. */
-function createSilence(seconds: number): Buffer {
-  const rate = 8000
-  const size = Math.round(rate * seconds)
-  const file = Buffer.alloc(44 + size, 128)
-  file.write('RIFF', 0)
-  file.writeUInt32LE(36 + size, 4)
-  file.write('WAVEfmt ', 8)
-  file.writeUInt32LE(16, 16)
-  file.writeUInt16LE(1, 20)
-  file.writeUInt16LE(1, 22)
-  file.writeUInt32LE(rate, 24)
-  file.writeUInt32LE(rate, 28)
-  file.writeUInt16LE(1, 32)
-  file.writeUInt16LE(8, 34)
-  file.write('data', 36)
-  file.writeUInt32LE(size, 40)
-  return file
-}
+import { type Page, createSilence, expect, readWord, test, typeMistake } from './setup'
 
 const SHORT = 0.2
 /** Longer than a test, so that the word is still read at every mistake. */

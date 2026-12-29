@@ -61,12 +61,13 @@ export type TypingState = {
   startKey?: string
   isFinished: boolean
   isShowSkip: boolean
-  isTransVisible: boolean
   isLoopSingleWord: boolean
   // 是否正在保存数据
   isSavingRecord: boolean
   /** A finished word stays on show before the next one. */
   isWordOnShow: boolean
+  /** It comes once more after that. */
+  willRepeatWord: boolean
   /** The chapter goes on after a refresh, and the results from before it are not known. */
   isMissingStats: boolean
   /** Some of the words were typed on the screen of a phone. */

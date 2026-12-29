@@ -8,6 +8,9 @@ export const MISTAKES_TO_ANSWER = 3
 /** How long a finished word stays with its meaning before the next one is read, in milliseconds. */
 export const LISTENING_PAUSE = 1000
 
+/** A sound that takes longer does not come in time, in milliseconds. The word is asked for by its meaning then. */
+const MAX_SOUND_LOAD = 5000
+
 /** The silence before a word is read once more by itself, in milliseconds. After the last one, the user asks for it. */
 const REPEAT_GAPS = [3000, 6000]
 const CHECK_TIME = 250
@@ -43,4 +46,23 @@ export function useListeningRepeat(turn: unknown, { isWaiting, ...voice }: Repea
     }, CHECK_TIME)
     return () => window.clearInterval(timer)
   }, [turn, isWaiting, isPlaying, playAgain])
+}
+
+type LateSoundOptions = {
+  /** Whether the word should be read by now. */
+  isWaiting: boolean
+  isLoaded: () => boolean
+  onLate: () => void
+}
+
+/** Tells when the sound of a word does not come, although the request has not failed. `turn` is another value for each word. */
+export function useLateSound(turn: unknown, { isWaiting, ...sound }: LateSoundOptions) {
+  const isLoaded = useStableCallback(sound.isLoaded)
+  const onLate = useStableCallback(sound.onLate)
+
+  useEffect(() => {
+    if (!isWaiting) return
+    const timer = window.setTimeout(() => !isLoaded() && onLate(), MAX_SOUND_LOAD)
+    return () => window.clearTimeout(timer)
+  }, [turn, isWaiting, isLoaded, onLate])
 }

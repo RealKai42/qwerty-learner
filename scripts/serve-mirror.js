@@ -1,4 +1,5 @@
-// Serves build-mirror like GitHub Pages serves the mirror: below /qwerty-learner, and with 404.html for every address without a file.
+// Serves build-mirror like GitHub Pages serves the mirror: below /qwerty-learner, with gallery.html for /gallery, and with 404.html
+// for every address without a file.
 const http = require('http')
 const fs = require('fs')
 const path = require('path')
@@ -19,8 +20,10 @@ http
   .createServer((request, response) => {
     const { pathname } = new URL(request.url, 'http://localhost')
     const name = decodeURIComponent(pathname)
-    const file = path.join(root, name.slice(BASE.length), name.endsWith('/') ? 'index.html' : '')
-    const isFound = name.startsWith(`${BASE}/`) && file.startsWith(root) && fs.existsSync(file) && fs.statSync(file).isFile()
+    const base = path.join(root, name.slice(BASE.length))
+    const isFile = (file) => file.startsWith(root) && fs.existsSync(file) && fs.statSync(file).isFile()
+    const file = (name.endsWith('/') ? [path.join(base, 'index.html')] : [base, `${base}.html`]).find(isFile)
+    const isFound = name.startsWith(`${BASE}/`) && file !== undefined
     const shown = isFound ? file : path.join(root, '404.html')
     response.writeHead(isFound ? 200 : 404, { 'Content-Type': TYPES[path.extname(shown)] ?? 'application/octet-stream' })
     fs.createReadStream(shown).pipe(response)

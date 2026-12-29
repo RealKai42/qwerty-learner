@@ -1,5 +1,5 @@
 import { chooseRandomLetters, isLetterHidden } from '../../../../hiddenLetters'
-import { LISTENING_PAUSE, MISTAKES_TO_ANSWER, MISTAKES_TO_MEANING, useListeningRepeat } from '../../../../listening'
+import { LISTENING_PAUSE, MISTAKES_TO_ANSWER, MISTAKES_TO_MEANING, useLateSound, useListeningRepeat } from '../../../../listening'
 import type { WordUpdateAction } from '../InputHandler'
 import InputHandler from '../InputHandler'
 import Phonetic from '../Phonetic'
@@ -86,13 +86,15 @@ function getHeadword(word: Word, isKunreiShiki: boolean): string {
 
 type WordComponentProps = {
   word: Word
+  /** Whether the word comes once more after this time. */
+  willRepeat: boolean
   onFinish: () => void
   onMarkedKnown: (word: Word) => void
   /** While the user listens: the meaning may be on show now. Stays the same function. */
   onMeaningDue: (word: Word) => void
 }
 
-export default function WordComponent({ word, onFinish, onMarkedKnown, onMeaningDue }: WordComponentProps) {
+export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnown, onMeaningDue }: WordComponentProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { practiceId, index: wordIndex, isTyping, isFinished: isChapterFinished, startKey } = useContext(CurrentWordContext)!
@@ -165,7 +167,10 @@ export default function WordComponent({ word, onFinish, onMarkedKnown, onMeaning
   const getDictation = () => (wordDictationConfig.isOpen && !wasShownRef.current ? wordDictationConfig.type : undefined)
   const [silentWord, setSilentWord] = useState<Word>()
   const hasNoSound = silentWord === word
-  const onSoundFailedChange = useStableCallback((hasFailed: boolean) => setSilentWord(hasFailed ? word : undefined))
+  // The meaning stays, even when the sound comes after all.
+  const onSoundFailedChange = useStableCallback((hasFailed: boolean) => {
+    if (hasFailed) setSilentWord(word)
+  })
   const pendingRecordRef = useRef({
     word,
     createRecord: createWordRecord,
@@ -554,6 +559,11 @@ export default function WordComponent({ word, onFinish, onMarkedKnown, onMeaning
   }, [isListening, canAutoPlay])
 
   const isWaitingForFirstKey = isTyping && wordState.inputWord.length === 0 && wordState.wrongCount === 0 && !wordState.isFinished
+  useLateSound(word, {
+    isWaiting: isListening && canAutoPlay && !hasNoSound,
+    isLoaded: () => wordPronunciationIconRef.current?.isLoaded() ?? false,
+    onLate: () => setSilentWord(word),
+  })
   useListeningRepeat(word, {
     isWaiting: isListening && isWaitingForFirstKey,
     isPlaying: () => wordPronunciationIconRef.current?.isPlaying() ?? false,
@@ -753,7 +763,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown, onMeaning
     }
 
     isPausedOnFinishRef.current = true
-    dispatch({ type: TypingStateActionType.SET_IS_WORD_ON_SHOW, payload: true })
+    dispatch({ type: TypingStateActionType.SET_IS_WORD_ON_SHOW, payload: true, willRepeat })
     if (completionPauseConfig.isOpenPronunciation) wordPronunciationIconRef.current?.play()
     return () => {
       isPausedOnFinishRef.current = false

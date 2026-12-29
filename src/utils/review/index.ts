@@ -79,6 +79,15 @@ export async function readPracticedWords(language: LanguageType): Promise<Set<st
   return new Set(Array.from(words.values()).flatMap((item) => (item.language === language ? [item.word] : [])))
 }
 
+/** Reviews in a row without a mistake, each on a later day, after which a word no longer stands before the other mistakes. */
+const REMEMBERED_STEP = 2
+
+/** The words, see `getScheduleKey`, that were right again on several days since the last mistake. */
+export async function readRememberedWords(): Promise<Set<string>> {
+  const { words } = await getSchedule()
+  return new Set(Array.from(words).flatMap(([key, { step }]) => (step >= REMEMBERED_STEP ? [key] : [])))
+}
+
 type SavedReview = {
   day: number
   /** The words of the last review of today, for each language. */

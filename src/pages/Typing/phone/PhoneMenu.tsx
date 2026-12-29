@@ -1,12 +1,19 @@
 import { useReviewCount, useStartReview } from '../components/DailyReview/useDailyReview'
-import { PracticeStatusContext, TypingDispatchContext, TypingStateActionType } from '../store'
+import { PracticeStatusContext } from '../store'
 import { donationDialogAtom } from '@/components/Donation'
 import Sheet from '@/components/phone/Sheet'
 import { useComputerPage } from '@/components/phone/useComputerPage'
 import { SettingGroup, SettingSwitch } from '@/components/ui/setting-row'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
-import { currentDictIdAtom, hintSoundsConfigAtom, keySoundsConfigAtom, pronunciationConfigAtom } from '@/store'
+import {
+  activeTransVisibleAtom,
+  currentDictIdAtom,
+  hintSoundsConfigAtom,
+  isListeningAtom,
+  keySoundsConfigAtom,
+  pronunciationConfigAtom,
+} from '@/store'
 import { clueGuessRoundsAtom } from '@/store/clueGuessAtom'
 import { sentenceConfigAtom } from '@/store/sentenceAtom'
 import { recordAnalysisAction, recordErrorBookAction } from '@/utils'
@@ -58,7 +65,9 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
   const [keySounds, setKeySounds] = useAtom(keySoundsConfigAtom)
   const [hintSounds, setHintSounds] = useAtom(hintSoundsConfigAtom)
   const status = useContext(PracticeStatusContext)
-  const dispatch = useContext(TypingDispatchContext)
+  const [isTransVisible, setIsTransVisible] = useAtom(activeTransVisibleAtom)
+  // The meaning comes by itself then, at the end of each word.
+  const isListening = useAtomValue(isListeningAtom)
   const currentDictId = useAtomValue(currentDictIdAtom)
   const reviewCount = useReviewCount(`${currentDictId}/${status?.isFinished}`)
   const openComputerPage = useComputerPage()
@@ -131,11 +140,12 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
               setHintSounds((old) => ({ ...old, isOpen }))
             }}
           />
-          {status && dispatch && (
+          {status && (
             <SettingSwitch
               label={t('header.translation')}
-              checked={status.isTransVisible}
-              onChange={() => dispatch({ type: TypingStateActionType.TOGGLE_TRANS_VISIBLE })}
+              checked={isTransVisible && !isListening}
+              disabled={isListening}
+              onChange={setIsTransVisible}
             />
           )}
           <Row text={t('phone.allSettings')} onClick={open('/settings')} />

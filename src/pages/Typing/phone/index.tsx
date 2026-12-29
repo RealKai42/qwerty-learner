@@ -1,6 +1,6 @@
 import { useMarkedWord } from '../hooks/useMarkedWord'
 import { useMovedOn } from '../hooks/useMovedOn'
-import { LISTENING_PAUSE, MISTAKES_TO_MEANING, useListeningRepeat } from '../listening'
+import { LISTENING_PAUSE, MISTAKES_TO_MEANING, useLateSound, useListeningRepeat } from '../listening'
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../store'
 import { AfterPaint } from './AfterPaint'
 import ChapterNumbers from './ChapterNumbers'
@@ -256,10 +256,9 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     later.add(() => {
       save()
       // It is not typing time.
-      dispatch({ type: TypingStateActionType.SET_IS_WORD_ON_SHOW, payload: true })
+      dispatch({ type: TypingStateActionType.SET_IS_WORD_ON_SHOW, payload: true, willRepeat: isLoop })
     })
     goOnRef.current = () => {
-      dispatch({ type: TypingStateActionType.SET_IS_WORD_ON_SHOW, payload: false })
       goOn()
       showNext()
     }
@@ -380,7 +379,10 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
 
   const { word, typing } = attemptRef.current
   const [silentWord, setSilentWord] = useState<Word>()
-  const onSoundFailedChange = useStableCallback((hasFailed: boolean) => setSilentWord(hasFailed ? settledWord : undefined))
+  // The meaning stays, even when the sound comes after all.
+  const onSoundFailedChange = useStableCallback((hasFailed: boolean) => {
+    if (hasFailed) setSilentWord(settledWord)
+  })
   const hasNoSound = isListening && silentWord === word
   useEffect(() => {
     if (hasNoSound && attemptRef.current) attemptRef.current.isListening = false
@@ -394,6 +396,11 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     wasReadyRef.current = { canAutoPlay, isListening }
     if (isListening && !before.isListening && before.canAutoPlay && !soundRef.current?.isPlaying()) soundRef.current?.play()
   }, [canAutoPlay, isListening])
+  useLateSound(settledWord, {
+    isWaiting: isListening && canAutoPlay && !hasNoSound,
+    isLoaded: () => soundRef.current?.isLoaded() ?? false,
+    onLate: () => setSilentWord(settledWord),
+  })
   useListeningRepeat(word, {
     isWaiting: isListening && canAutoPlay && word === settledWord && typing.times.length === 0 && typing.wrongCount === 0 && !typing.isDone,
     isPlaying: () => soundRef.current?.isPlaying() ?? false,

@@ -12,7 +12,7 @@ import { useNewestReviewRecord } from './hooks/useNewestReviewRecord'
 import { useWordList } from './hooks/useWordList'
 import PhoneTyping from './phone/PhoneTyping'
 import { showChapter } from './shownChapter'
-import { TypingStateActionType, initialState, typingReducer } from './store'
+import { TypingStateActionType, getStateToSave, initialState, typingReducer } from './store'
 import TypingProvider from './store/TypingProvider'
 import { donationDialogAtom, useChapterInvite } from '@/components/Donation'
 import { LoadingUI } from '@/components/Loading'
@@ -73,7 +73,8 @@ const App: React.FC = () => {
   const chapterLogUploader = useMixPanelChapterLogUploader(state)
   const saveChapterRecord = useSaveChapterRecord()
   const isFollowingRef = useRef(false)
-  const getSavedProgress = useChapterProgress(words, chapterWords, state, isFollowingRef)
+  const stateToSave = useMemo(() => getStateToSave(state), [state])
+  const getSavedProgress = useChapterProgress(words, chapterWords, stateToSave, isFollowingRef)
 
   // The word that a chapter goes on with, when the user has come back to it from another one.
   const [resumedIndex, setResumedIndex] = useState<number>()
@@ -170,7 +171,7 @@ const App: React.FC = () => {
   // The user went on with this chapter in another tab. Going on from the old word here would lose that place.
   const followOtherTabRef = useRef<() => void>()
   followOtherTabRef.current = () => {
-    if (state.isTyping || state.isFinished || missedPractice) return
+    if (state.isTyping || stateToSave.isFinished || missedPractice) return
     const saved = getSavedProgress()
     // With other words than here, this tab is about to hear of them, and sets up the chapter then.
     if (!saved || saved.isChanged) return
@@ -191,16 +192,23 @@ const App: React.FC = () => {
     return () => window.removeEventListener('storage', onStorage)
   }, [])
 
+  // The last word can be on show for a moment before the results. The user can step back from it, and finish the chapter again.
+  const recordedPracticeRef = useRef<number>()
   // A layout effect, so that Enter right after the last letter does not open the next chapter first.
   useLayoutEffect(() => {
-    if (!state.isFinished) return
-    saveChapterRecord(state)
-    if (!missedPractice) chapterLogUploader()
+    if (!stateToSave.isFinished || recordedPracticeRef.current === stateToSave.practiceId) return
+    recordedPracticeRef.current = stateToSave.practiceId
+    saveChapterRecord(stateToSave)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [stateToSave.isFinished])
+
+  useLayoutEffect(() => {
+    if (state.isFinished && !missedPractice) chapterLogUploader()
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state.isFinished])
 
   // Until the results are gone, this tab stays where it is, and so do the others.
-  const hasResults = state.isFinished || missedPractice !== null
+  const hasResults = stateToSave.isFinished || missedPractice !== null
   useEffect(() => (hasResults ? holdResults() : undefined), [hasResults])
   const leaveFinished = useSetAtom(leaveFinishedAtom)
   const hasResultsRef = useRef(false)

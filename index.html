@@ -38,25 +38,9 @@
       })(window.location)
     </script>
 
-    <!-- Before the script that needs the width of the window: a phone has 980 pixels until it knows this. -->
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <script>
-      // The first visit on a phone starts with the introduction. The app would lead there too (PhoneRoutes and useIsPhone have the
-      // same conditions), but only after a phone has loaded all of it.
-      ;(function (l) {
-        if (!/^\/(qwerty-learner\/)?$/.test(l.pathname) || /[?&](support|start)\b/.test(l.search)) return
-        if (!window.matchMedia('(pointer: coarse)').matches) return
-        var isLarge = Math.min(screen.width, screen.height) > 600
-        if (innerWidth > 600 && (isLarge || innerWidth >= 980)) return
-        try {
-          if (localStorage.getItem('hasStartedOnPhone') !== 'true') l.replace('about/')
-        } catch (error) {
-          // The browser blocks the storage. The app decides.
-        }
-      })(window.location)
-    </script>
 
-    <title>Qwerty Learner 官网 — 为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件</title>
+    <title>Qwerty Learner 官网 — 英文打字练习与单词记忆</title>
     <meta
       name="description"
       content="Qwerty Learner 官网 — 免费开源的英语打字与单词记忆软件，内置 600+ 词典，支持自定义导入、音标发音、双语例句、句子与文章练习、默写、间隔重复复习及数据统计，电脑与手机打开即用。"
@@ -72,7 +56,7 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://qwerty.kaiyi.cool/" />
-    <meta property="og:title" content="Qwerty Learner 官网 — 为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件" />
+    <meta property="og:title" content="Qwerty Learner 官网 — 英文打字练习与单词记忆" />
     <meta
       property="og:description"
       content="专为键盘工作者设计的免费开源单词记忆与英语肌肉记忆锻炼软件，内置 600+ 词典（65 万+ 词条）与 300+ 篇文章，支持自定义导入、音标发音、双语例句、默写模式、间隔重复复习、错题本/生词本/熟词本、数据统计、完整手机版与本地自动备份。"
@@ -84,7 +68,7 @@
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image" />
     <meta property="twitter:url" content="https://qwerty.kaiyi.cool/" />
-    <meta property="twitter:title" content="Qwerty Learner 官网 — 为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件" />
+    <meta property="twitter:title" content="Qwerty Learner 官网 — 英文打字练习与单词记忆" />
     <meta
       property="twitter:description"
       content="专为键盘工作者设计的免费开源单词记忆与英语肌肉记忆锻炼软件，内置 600+ 词典（65 万+ 词条）与 300+ 篇文章，支持自定义导入、音标发音、双语例句、默写模式、间隔重复复习、错题本/生词本/熟词本、数据统计、完整手机版与本地自动备份。"
@@ -157,13 +141,7 @@
         ],
         "screenshot": "https://qwerty.kaiyi.cool/og-image.png",
         "softwareVersion": "latest",
-        "dateModified": "2026-12-27",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "ratingCount": "2156",
-          "reviewCount": "486"
-        },
+        "dateModified": "2026-12-29",
         "creator": {
           "@type": "Person",
           "name": "Kaiyi",
@@ -204,13 +182,196 @@
         }
       })()
     </script>
+    <script>
+      // The first screen of a first visit on a phone does not wait for the app. The conditions are those of PhoneRoutes and useIsPhone.
+      ;(function (l) {
+        if (!/^\/(qwerty-learner\/)?$/.test(l.pathname) || /[?&](support|start)\b/.test(l.search)) return
+        if (!window.matchMedia('(pointer: coarse)').matches) return
+        if (innerWidth > 600 && (Math.min(screen.width, screen.height) > 600 || innerWidth >= 980)) return
+        // The person was inside of the app, and has loaded the page again.
+        if (history.state && history.state.key) return
+        try {
+          if (localStorage.getItem('hasStartedOnPhone') === 'true' || localStorage.getItem('interfaceLanguage') === 'en') return
+        } catch (error) {
+          // The browser blocks the storage, so this is a first visit each time.
+        }
+        document.documentElement.classList.add('welcome', 'phone')
+      })(window.location)
+    </script>
   </head>
   <body>
     <noscript>
-      <div>You need to enable JavaScript to run QWERTY Learner.</div>
-      <div>你需要启用 JavaScript 来运行 QWERTY Learner。</div>
+      <h1>Qwerty Learner：为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件</h1>
+      <p>练习要用到 JavaScript，请在浏览器里打开它，再刷新。You need to enable JavaScript to run Qwerty Learner.</p>
+      <p><a href="about/">介绍</a> <a href="gallery">词库</a> <a href="articles">文章</a> <a href="wordlist/">单词表</a></p>
     </noscript>
     <div id="root"></div>
+    <!-- welcome: what a first visit on a phone sees before the app is there, see PhoneWelcome. It is hidden for everybody else. -->
+    <div id="welcome" style="display: none">
+      <main
+        class="fixed inset-0 flex h-dvh flex-col bg-background pt-[env(safe-area-inset-top)] pr-[env(safe-area-inset-right)] pl-[env(safe-area-inset-left)]"
+      >
+        <div class="welcome-page absolute inset-0 overflow-x-hidden overflow-y-auto pt-[env(safe-area-inset-top)]">
+          <div class="mx-auto max-w-[30rem] px-5">
+            <header class="flex h-[76px] items-center">
+              <img src="/src/assets/logo.svg" class="h-8 w-8" alt="" />
+              <span class="mr-auto ml-2.5 font-semibold text-foreground">Qwerty Learner</span>
+              <nav class="-mr-2 flex">
+                <a
+                  href="gallery"
+                  class="flex h-11 items-center rounded-md px-2 text-[15px] text-secondary-foreground focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
+                  >词库</a
+                >
+                <a
+                  href="articles"
+                  class="flex h-11 items-center rounded-md px-2 text-[15px] text-secondary-foreground focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
+                  >文章</a
+                >
+              </nav>
+            </header>
+            <div class="pt-9 text-center [@media(max-height:480px)]:pt-0">
+              <h1
+                class="-mx-2 text-[min(8.7vw,40px)] leading-[1.22] font-semibold tracking-[-0.015em] text-foreground [@media(max-height:480px)]:text-[28px]"
+              >
+                <span class="inline-block">为键盘工作者设计的</span><span class="inline-block">单词记忆与</span
+                ><span class="inline-block">英语肌肉记忆</span><span class="inline-block">锻炼软件</span>
+              </h1>
+              <p class="mt-4 text-[17px] leading-relaxed text-balance text-secondary-foreground">免费，开源，打开就能用。</p>
+              <div class="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-1">
+                <button
+                  type="button"
+                  class="flex h-[54px] items-center rounded-full bg-primary px-9 text-[17px] font-semibold text-primary-foreground focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring active:bg-primary-hover"
+                  data-start
+                >
+                  开始练习
+                </button>
+                <a
+                  href="about/"
+                  class="flex h-11 items-center rounded-md px-2 text-[15px] text-[17px] font-medium text-secondary-foreground focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
+                  >看看介绍</a
+                >
+              </div>
+              <p class="mt-1 flex items-center justify-center text-[15px] text-muted-foreground">
+                在电脑上练过？<a
+                  href="settings#data"
+                  class="flex h-11 items-center rounded-md px-1 font-medium text-brand focus:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
+                  >导入备份</a
+                >
+              </p>
+            </div>
+            <div
+              aria-hidden="true"
+              class="welcome-card mt-6 mb-[calc(1.25rem+env(safe-area-inset-bottom))] cursor-pointer overflow-hidden rounded-[28px] border border-border text-center shadow-lg select-none"
+              data-start
+            >
+              <p class="pt-8 font-mono text-[min(12.6vw,52px)] leading-[1.15] tracking-[0.02em] text-foreground/75">
+                <span class="text-success">can</span>cel
+              </p>
+              <p class="mt-1.5 text-[15px] text-muted-foreground">美 ['kænsl]</p>
+              <p class="mt-2 text-[17px] text-foreground">vt. 取消，撤销；删去</p>
+              <div class="mt-7 space-y-2 border-t border-border bg-muted px-2 pt-3 pb-4">
+                <div class="flex justify-center gap-[5px]">
+                  <span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >Q</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >W</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >E</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >R</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >T</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >Y</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >U</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >I</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >O</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >P</span
+                  >
+                </div>
+                <div class="flex justify-center gap-[5px]">
+                  <span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >A</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >S</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >D</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >F</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >G</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >H</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >J</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >K</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >L</span
+                  >
+                </div>
+                <div class="flex justify-center gap-[5px]">
+                  <span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >Z</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >X</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >C</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >V</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >B</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >N</span
+                  ><span
+                    class="flex h-11 w-[calc((100%_-_45px)/10)] items-center justify-center rounded-lg key-cap text-[15px] text-foreground"
+                    >M</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script>
+      // The app may still be on its way. It takes over what was pressed here, see takeWelcome.
+      document.getElementById('welcome').addEventListener('click', function (event) {
+        if (!event.target.closest('[data-start]')) return
+        this.dataset.started = 'true'
+        this.querySelector('button').textContent = '正在打开…'
+      })
+    </script>
+    <!-- /welcome -->
     <script type="module" src="/src/index.tsx"></script>
   </body>
 </html>

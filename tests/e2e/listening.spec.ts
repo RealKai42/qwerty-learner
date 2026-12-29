@@ -169,6 +169,58 @@ test.describe('on a computer', () => {
       .toEqual([{ dictation: 'hideAll' }, { dictation: 'hideAll' }])
   })
 
+  test('a word whose sound does not come is asked for by its meaning after a while', async ({ page }) => {
+    // The request neither fails nor ends.
+    await page.route('https://dict.youdao.com/**', () => undefined)
+    await openComputer(page)
+    await listenButton(page).click()
+    await expect.poll(() => readWord(page)).toBe(hidden('cancel'))
+    await page.waitForTimeout(2000)
+    await expect(meaning(page, 'cancel')).toBeHidden()
+    await expect(meaning(page, 'cancel')).toBeVisible()
+    await expect(page.getByText('这个词的读音放不出来，先看释义拼')).toBeVisible()
+    await page.keyboard.type('cancel', { delay: 20 })
+    await expect.poll(async () => (await readTable(page, 'wordRecords')).length).toBe(1)
+    expect((await readTable(page, 'wordRecords'))[0].isListening).toBeUndefined()
+  })
+
+  for (const way of ['a refresh', 'another page'] as const) {
+    test(`leaving while a finished word is on show does not ask for it again: ${way}`, async ({ page }) => {
+      const leave = async () => {
+        if (way === 'a refresh') return page.reload()
+        const sidebar = page.getByRole('navigation', { name: '练习内容' })
+        await sidebar.getByRole('link', { name: '句子' }).click()
+        await expect(page).toHaveURL(/sentences$/)
+        await sidebar.getByRole('link', { name: '单词' }).click()
+      }
+      const recordCount = (table: string) => async () => (await readTable(page, table)).length
+      await openComputer(page)
+      await listenButton(page).click()
+      await expect.poll(() => played(page)).toHaveLength(1)
+      await page.keyboard.type('cancel', { delay: 20 })
+      await expect.poll(recordCount('wordRecords'), { intervals: [50] }).toBe(1)
+      expect(await readWord(page)).toBe('cancel')
+      await leave()
+      await expect.poll(() => readWord(page)).toBe(hidden('remote'))
+
+      await page.keyboard.press('Enter')
+      await page.keyboard.type('remote', { delay: 20 })
+      await expect.poll(() => readWord(page)).toBe(hidden('govern'))
+      await page.keyboard.type('govern', { delay: 20 })
+      await expect.poll(recordCount('chapterRecords'), { intervals: [50] }).toBe(1)
+      expect(await readWord(page)).toBe('govern')
+      await leave()
+      await expect.poll(() => readStored(page, 'chapterProgress')).toBeNull()
+      // As from the results: on to the next chapter.
+      await expect.poll(() => readStored(page, 'currentChapter')).toBe(1)
+      expect(await recordCount('wordRecords')()).toBe(3)
+      const chapters = await readTable(page, 'chapterRecords')
+      expect(chapters).toHaveLength(1)
+      expect(chapters[0]).toMatchObject({ wordCount: 3, correctCount: 18, wrongCount: 0, wordNumber: 3 })
+      expect(chapters[0].wordRecordIds).toHaveLength(3)
+    })
+  }
+
   test('the missed words are listened to again, and a dictation from the results is for one time only', async ({ page }) => {
     await openComputer(page)
     await listenButton(page).click()
@@ -286,6 +338,44 @@ test.describe('on a phone', () => {
     await page.reload()
     await expect.poll(() => readPhoneWord(page)).toBe(hidden('remote'))
     expect(await readTable(page, 'wordRecords')).toHaveLength(1)
+  })
+
+  test('another page while a finished word is on show keeps the place, and the end of the chapter', async ({ page }) => {
+    await openWords(page, WORDS, { isListening: true })
+    const visitSentences = async () => {
+      await page.getByRole('button', { name: '句子', exact: true }).tap()
+      await expect(page).toHaveURL(/sentences$/)
+      await page.getByRole('button', { name: '单词', exact: true }).tap()
+    }
+    await touchKey(page, 'x')
+    await touchKeys(page, 'cancel')
+    await expect.poll(async () => (await readTable(page, 'wordRecords')).length, { intervals: [50] }).toBe(1)
+    await visitSentences()
+    await expect.poll(() => readPhoneWord(page)).toBe(hidden('remote'))
+    await touchKey(page, 'x')
+    await touchKeys(page, 'remote')
+    await expect.poll(() => readPhoneWord(page)).toBe(hidden('govern'))
+    await touchKeys(page, 'govern')
+    await expect.poll(async () => (await readTable(page, 'chapterRecords')).length, { intervals: [50] }).toBe(1)
+    await visitSentences()
+    // As from the results: on to the next chapter.
+    await expect.poll(() => readStored(page, 'currentChapter')).toBe(1)
+    expect(await readTable(page, 'wordRecords')).toHaveLength(3)
+    expect(await readTable(page, 'chapterRecords')).toHaveLength(1)
+  })
+
+  test('the switch for the meaning is off while the user listens', async ({ page }) => {
+    await openWords(page, WORDS)
+    const translation = page.getByRole('switch', { name: '释义' })
+    await phoneListen(page).tap()
+    await page.getByRole('button', { name: /菜单|更多/ }).tap()
+    await expect(translation).toBeDisabled()
+    await expect(translation).not.toBeChecked()
+    await page.keyboard.press('Escape')
+    await expect(translation).toBeHidden()
+    await phoneListen(page).tap()
+    await page.getByRole('button', { name: /菜单|更多/ }).tap()
+    await expect(translation).toBeChecked()
   })
 
   test('the arrow to the next word does not skip one while a finished word is on show', async ({ page }) => {

@@ -54,9 +54,10 @@ const Icon = React.forwardRef<
     ref,
   ) => {
     const { t } = useTranslation()
-    const { play, playAgain, stop, isPlaying, hasFailed, reload, isReady } = usePronunciationSound(
+    const { play, playAgain, stop, isPlaying, isLoaded, hasFailed, reload, isReady } = usePronunciationSound(
       canLoad ? getPronunciationText(word, lang) : '',
-      undefined,
+      // Beside other words, nothing would stop it.
+      canUsePreloaded ? undefined : false,
       word.notation,
       canUsePreloaded,
     )
@@ -103,8 +104,9 @@ const Icon = React.forwardRef<
         play: playSound,
         playAgain,
         isPlaying: () => isPlaying,
+        isLoaded,
       }),
-      [playSound, playAgain, isPlaying],
+      [playSound, playAgain, isPlaying, isLoaded],
     )
 
     const icon = (
@@ -136,4 +138,5 @@ export type WordPronunciationIconRef = {
   /** For a mistake. Does nothing while the word is still read, or not loaded, and then returns false. */
   playAgain: () => boolean
   isPlaying: () => boolean
+  isLoaded: () => boolean
 }

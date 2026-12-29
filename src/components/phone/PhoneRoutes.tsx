@@ -1,5 +1,6 @@
 import NotOnPhone from './NotOnPhone'
 import PhoneFrame from './PhoneFrame'
+import PhoneWelcome from './PhoneWelcome'
 import PageErrorBoundary from '@/components/PageErrorBoundary'
 import { PageLoading } from '@/components/PageShell'
 import ToIntroduction from '@/components/ToIntroduction'
@@ -22,11 +23,14 @@ import { useAtomValue } from 'jotai'
 import { Suspense } from 'react'
 import { Navigate, Outlet, Route, useLocation } from 'react-router-dom'
 
-/** The introduction comes first, until the user has started once. A link of the site to the practice is a start. */
+/**
+ * A first visit starts with a few words about the site, until the user has started once. A link of the site to the practice is a
+ * start. The address must not change here: a search engine that comes as a phone would drop the page that it has for this address.
+ */
 function Practice() {
   const hasStarted = useAtomValue(hasStartedOnPhoneAtom)
   const { key } = useLocation()
-  return hasStarted || key !== 'default' ? <TypingPage /> : <Navigate to="/mobile" replace />
+  return hasStarted || key !== 'default' ? <TypingPage /> : <PhoneWelcome />
 }
 
 /** The pages beside the practice. */

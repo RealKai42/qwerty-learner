@@ -29,13 +29,14 @@ type SettingSwitchProps = {
   label: string
   description?: ReactNode
   checked: boolean
+  disabled?: boolean
   onChange: (checked: boolean) => void
 }
 
-export function SettingSwitch({ label, description, checked, onChange }: SettingSwitchProps) {
+export function SettingSwitch({ label, description, checked, disabled, onChange }: SettingSwitchProps) {
   return (
     <SettingRow label={label} description={description}>
-      <Switch.Root checked={checked} onCheckedChange={onChange} aria-label={label} className="switch-root">
+      <Switch.Root checked={checked} disabled={disabled} onCheckedChange={onChange} aria-label={label} className="switch-root">
         <Switch.Thumb className="switch-thumb" />
       </Switch.Root>
     </SettingRow>

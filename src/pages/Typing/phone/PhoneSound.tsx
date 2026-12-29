@@ -23,6 +23,7 @@ export type PhoneSoundRef = {
   /** For a mistake. Does nothing while the word is still read, or not loaded, and then returns false. */
   playAgain: () => boolean
   isPlaying: () => boolean
+  isLoaded: () => boolean
 }
 
 /** How the word sounds. One large button, because it is the one that the thumb goes to most. */
@@ -31,14 +32,14 @@ const PhoneSound = forwardRef<PhoneSoundRef, PhoneSoundProps>(({ word, canAutoPl
   const { language } = useAtomValue(currentDictInfoAtom)
   const phoneticConfig = useAtomValue(phoneticConfigAtom)
   const isOpen = useAtomValue(pronunciationIsOpenAtom)
-  const { play, playAgain, stop, isPlaying, hasFailed, reload, isReady } = usePronunciationSound(
+  const { play, playAgain, stop, isPlaying, isLoaded, hasFailed, reload, isReady } = usePronunciationSound(
     isOpen ? getPronunciationText(word, language) : '',
     undefined,
     word.notation,
     true,
   )
 
-  useImperativeHandle(ref, () => ({ play, playAgain, isPlaying: () => isPlaying }), [play, playAgain, isPlaying])
+  useImperativeHandle(ref, () => ({ play, playAgain, isPlaying: () => isPlaying, isLoaded }), [play, playAgain, isPlaying, isLoaded])
   useEffect(() => onFailedChange(hasFailed), [hasFailed, onFailedChange])
 
   useEffect(() => stop, [word, stop])

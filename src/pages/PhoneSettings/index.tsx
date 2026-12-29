@@ -13,6 +13,7 @@ import {
   isShowExampleAtom,
   isShowPrevAndNextWordAtom,
   loopWordConfigAtom,
+  phoneticConfigAtom,
   randomConfigAtom,
   wordDictationConfigAtom,
 } from '@/store'
@@ -31,6 +32,7 @@ export default function PhoneSettingsPage() {
   const [{ type: hiddenType }, setDictationConfig] = useAtom(wordDictationConfigAtom)
   const [isShowExample, setIsShowExample] = useAtom(isShowExampleAtom)
   const [isShowPrevAndNextWord, setIsShowPrevAndNextWord] = useAtom(isShowPrevAndNextWordAtom)
+  const [phonetic, setPhonetic] = useAtom(phoneticConfigAtom)
   const [random, setRandom] = useAtom(randomConfigAtom)
   const [loop, setLoop] = useAtom(loopWordConfigAtom)
   const [article, setArticle] = useAtom(articleConfigAtom)
@@ -72,6 +74,11 @@ export default function PhoneSettingsPage() {
               onChange={(times) => setLoop((old) => ({ ...old, times: Number(times) as LoopWordTimesOption }))}
             />
           </SettingRow>
+          <SettingSwitch
+            label={t('pronunciation.togglePhonetic')}
+            checked={phonetic.isOpen}
+            onChange={(isOpen) => setPhonetic((old) => ({ ...old, isOpen }))}
+          />
           <SettingSwitch
             label={t('settings.advanced.example')}
             description={t('settings.advanced.exampleDescription')}

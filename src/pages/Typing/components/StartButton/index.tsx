@@ -109,7 +109,7 @@ export default function StartButton({ isLoading, getState, resumedIndex }: Start
       <div className="group relative">
         <Button
           variant={isTyping ? 'secondary' : 'default'}
-          className="w-16"
+          className="w-16 max-[700px]:w-14 max-[700px]:px-1"
           type="button"
           disabled={isDisabled}
           onClick={(e) => {

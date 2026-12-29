@@ -167,12 +167,14 @@ export default function usePronunciationSound(word: string, isLoop?: boolean, no
     return true
   }, [sound])
 
+  const isLoaded = useCallback(() => sound?.state() === 'loaded', [sound])
+
   const hasFailed = src !== '' && failedSrc === src
   // Howler does not load a failed file again when it is played.
   const reload = useCallback(() => sound?.load(), [sound])
 
   /** `play` does nothing before the sound is there, which is one render after it is asked for. */
-  return { play, playAgain, stop, isPlaying, hasFailed, reload, isReady: sound !== null }
+  return { play, playAgain, stop, isPlaying, isLoaded, hasFailed, reload, isReady: sound !== null }
 }
 
 /**

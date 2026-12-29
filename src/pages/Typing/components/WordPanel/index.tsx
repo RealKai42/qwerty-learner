@@ -180,6 +180,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
               <WordComponent
                 key={`${practiceId}-${wordComponentKey}`}
                 word={currentWord}
+                willRepeat={currentWordExerciseCount < loopWordTimes - 1}
                 onFinish={onFinish}
                 onMarkedKnown={onMarkedKnown}
                 onMeaningDue={setExplainedWord}
