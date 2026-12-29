@@ -416,6 +416,26 @@ test('the words that were typed from memory in a chapter today are part of the w
   await expect(page.getByText('复习 1 个 · 新词 7 个')).toBeVisible()
 })
 
+test('a review that goes on after midnight does not ask for new words', async ({ page }) => {
+  const time = (value: string) => new Date(value).getTime() / 1000
+  await page.clock.install({ time: new Date('2026-12-28T23:55:00') })
+  await openWith(page, { cards: [cardRecord('remote', time('2026-12-24T12:00:00'))] }, {}, '/memorize?review')
+  await answer(page, 'remote', false)
+  await expect(page.getByText('照着打一遍')).toBeVisible()
+  await page.keyboard.type('remote', { delay: 30 })
+  await expect(page.getByText('再来一次')).toBeVisible()
+  await page.clock.setSystemTime(new Date('2026-12-29T00:05:00'))
+  // The keys wait for a moment after the last letter.
+  await page.waitForTimeout(PAUSE)
+  await answer(page, 'remote', true)
+  // It was forgotten the day before, so it is due again.
+  await expect(page.getByRole('heading', { name: '今天 1 个词' })).toBeVisible()
+  await begin(page)
+  await expect(page.getByText('1 / 1')).toBeVisible()
+  await answer(page, 'remote', true)
+  await expect(page.getByRole('heading', { name: '今天的 1 个词记完了' })).toBeVisible()
+})
+
 test('a clock that was a year ahead does not use up the new words', async ({ page }) => {
   const list: { name: string }[] = await (await page.request.get('/dicts/CET4_T.json')).json()
   const future = list.slice(0, 10).map(({ name }, i) => cardRecord(name, now() + 365 * DAY + i))

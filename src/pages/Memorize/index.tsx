@@ -93,7 +93,8 @@ export default function MemorizePage() {
           session={session}
           settings={settings}
           onStart={() => {
-            setConfig({ hasStarted: true })
+            // Only a start on this page asks for new words, not one in the review of today that goes on after midnight.
+            if (!isDirect) setConfig({ hasStarted: true })
             setIsPlaying(true)
           }}
         />
