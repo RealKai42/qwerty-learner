@@ -267,7 +267,7 @@ test.describe('records', () => {
       // The numbers are there at once, instead of counting up.
       await device.emulateMedia({ reducedMotion: 'reduce' })
       await device.goto('/analysis')
-      await expect(device.getByText('记牢', { exact: true }).first()).toBeVisible()
+      await expect(device.getByRole('button', { name: /^记牢/ })).toBeVisible()
       await expect(device.getByRole('button', { name: /今日复习/ })).toBeVisible()
       results.push(await device.locator('main').innerText())
     }
