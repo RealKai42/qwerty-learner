@@ -2,6 +2,9 @@ import { readTable } from './backup-helpers'
 import { PHONE_OPTIONS, expectToFitPhone, openWords, phoneResults, readPhoneWord, touchKey, touchKeys } from './phone-helpers'
 import { type Page, expect, readWord, test, typeMistake } from './setup'
 
+/** How long a finished word stays, in milliseconds. */
+const LISTENING_PAUSE = 1000
+
 const WORDS = ['cancel', 'remote', 'govern']
 const hidden = (word: string) => '_'.repeat(word.length)
 const played = (page: Page) => page.evaluate(() => (window as Window & { __pronPlays?: string[] }).__pronPlays ?? [])
@@ -10,7 +13,7 @@ const dictationButton = (page: Page) => page.getByRole('button', { name: /^默�
 const meaning = (page: Page, word: string) => page.getByText(`${word} 的释义`, { exact: true })
 const readStored = (page: Page, key: string) => page.evaluate((key) => JSON.parse(localStorage.getItem(key) ?? 'null'), key)
 
-async function openComputer(page: Page, storage: Record<string, unknown> = {}) {
+async function openComputer(page: Page, storage: Record<string, unknown> = {}, waitUntil: 'load' | 'domcontentloaded' = 'load') {
   await page.addInitScript((storage) => {
     localStorage.setItem('currentDict', '"cet6"')
     Object.entries(storage).forEach(([key, value]) => {
@@ -21,7 +24,7 @@ async function openComputer(page: Page, storage: Record<string, unknown> = {}) {
   await page.route('**/dicts/CET6_T.json', (route) =>
     route.fulfill({ json: WORDS.map((name) => ({ name, trans: [`${name} 的释义`], usphone: `ipa-${name}`, ukphone: '' })) }),
   )
-  await page.goto('/')
+  await page.goto('/', { waitUntil })
   await expect.poll(() => readWord(page)).not.toBe('')
 }
 
@@ -172,7 +175,8 @@ test.describe('on a computer', () => {
   test('a word whose sound does not come is asked for by its meaning after a while', async ({ page }) => {
     // The request neither fails nor ends.
     await page.route('https://dict.youdao.com/**', () => undefined)
-    await openComputer(page)
+    // WebKit waits for the sound before it calls the page loaded.
+    await openComputer(page, {}, 'domcontentloaded')
     await listenButton(page).click()
     await expect.poll(() => readWord(page)).toBe(hidden('cancel'))
     await page.waitForTimeout(2000)
@@ -314,6 +318,8 @@ test.describe('on a phone', () => {
 
   test('a mistake brings the meaning, and the third one the word', async ({ page }) => {
     await openWords(page, WORDS, { isListening: true })
+    // A touch before the words are there is lost.
+    await expect.poll(() => readPhoneWord(page)).toBe(hidden('cancel'))
     await touchKey(page, 'x')
     for (const count of [1, 2, 3]) {
       await touchKey(page, 'm')
@@ -330,7 +336,15 @@ test.describe('on a phone', () => {
   })
 
   test('leaving while a finished word is on show keeps the place', async ({ page }) => {
+    // Long enough for a slow computer to leave in time.
+    await page.addInitScript((pause) => {
+      const { setTimeout } = window
+      window.setTimeout = ((run: TimerHandler, delay?: number, ...rest: unknown[]) =>
+        setTimeout(run, delay === pause ? 30_000 : delay, ...rest)) as typeof window.setTimeout
+    }, LISTENING_PAUSE)
     await openWords(page, WORDS, { isListening: true })
+    // A touch before the words are there is lost.
+    await expect.poll(() => readPhoneWord(page)).toBe(hidden('cancel'))
     await touchKey(page, 'x')
     await touchKeys(page, 'cancel')
     await expect.poll(async () => (await readTable(page, 'wordRecords')).length, { intervals: [50] }).toBe(1)
@@ -347,6 +361,8 @@ test.describe('on a phone', () => {
       await expect(page).toHaveURL(/sentences$/)
       await page.getByRole('button', { name: '单词', exact: true }).tap()
     }
+    // A touch before the words are there is lost.
+    await expect.poll(() => readPhoneWord(page)).toBe(hidden('cancel'))
     await touchKey(page, 'x')
     await touchKeys(page, 'cancel')
     await expect.poll(async () => (await readTable(page, 'wordRecords')).length, { intervals: [50] }).toBe(1)
@@ -380,6 +396,8 @@ test.describe('on a phone', () => {
 
   test('the arrow to the next word does not skip one while a finished word is on show', async ({ page }) => {
     await openWords(page, WORDS, { isListening: true })
+    // A touch before the words are there is lost.
+    await expect.poll(() => readPhoneWord(page)).toBe(hidden('cancel'))
     await touchKey(page, 'x')
     await touchKeys(page, 'cancel')
     await page.getByRole('button', { name: '下一个词' }).tap()
