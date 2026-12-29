@@ -1117,6 +1117,28 @@ test.describe('the learned words', () => {
     await expect(list(page).nth(2)).toContainText(/numerous.*明天/s)
   })
 
+  test('a word that is opened before its dictionary is there gets its meaning when it arrives', async ({ page }) => {
+    await openWith(page, { cards: learned() })
+    await expect(link(page)).toBeVisible()
+    let arrive = () => undefined as void
+    const isThere = new Promise<void>((resolve) => (arrive = resolve))
+    await page.route(/dicts\/CET4/, async (route) => {
+      await isThere
+      await route.fallback()
+    })
+    await page.goto('/learned-words')
+    await button(page, 'numerous 的详情').click()
+    const dialog = page.getByRole('dialog', { name: 'numerous 的详情' })
+    await expect(dialog).toBeVisible()
+    await expect(dialog.getByText(/众多的/)).toHaveCount(0)
+    arrive()
+    await expect(dialog.getByText(/众多的/)).toBeVisible()
+    await expect(dialog.getByText(/^[美英] \[.+\]/)).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    await expect(list(page).nth(2)).toContainText('众多的')
+  })
+
   test('known words are not in the list, and the last cards of the day lead to it', async ({ page }) => {
     await openWith(page, { cards: familiar('cancel'), knownWords: [entry('cancel')] })
     await expect(button(page, /^开始/)).toBeVisible()
