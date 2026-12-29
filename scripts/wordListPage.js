@@ -1,0 +1,477 @@
+// The page of a dictionary for people who search for its words. It has every word in its HTML and needs no script to be read,
+// unlike the app, so it is written by a build and shares nothing with the app but the colors.
+const fs = require('fs')
+const path = require('path')
+const { listDictionaries, readJson, readWords } = require('./dictionaries')
+const { LIBRARY, OTHER_MEANINGS, PHRASES, pickExample } = require('./examples')
+
+const root = path.join(__dirname, '..')
+const SITE = 'https://qwerty.kaiyi.cool/'
+/** The same as CHAPTER_LENGTH in src/constants. */
+const CHAPTER_LENGTH = 20
+/** The chapters with example sentences. The rest are in the practice. */
+const CHAPTERS_WITH_EXAMPLES = 5
+
+/**
+ * What a page says that is not in src/resources/dictionary.ts. The key is the address, below /wordlist/, and stays as it is once a
+ * search engine knows it. `outline` is a dictionary of a syllabus, to say how many words are in both. `related` are the dictionaries
+ * for the same exam. No textbooks and no word books that are sold.
+ */
+const WORD_LISTS = {
+  cet4: {
+    dict: 'cet4',
+    exam: '四级',
+    title: '大学英语四级单词表（CET-4）',
+    introduction: '四级常考词，顺序打乱，不含 the、school 这类基础词。',
+    outline: 'cet4-outline',
+    related: ['cet4-outline', 'cet4-common', 'cet4-sub', 'cet4-word-families'],
+  },
+  cet6: {
+    dict: 'cet6',
+    exam: '六级',
+    title: '大学英语六级单词表（CET-6）',
+    introduction: '六级常考词，顺序打乱，近一半和四级单词表重复。',
+    outline: 'cet6-outline',
+    related: ['cet6-outline', 'cet6-common', 'cet6-sub', 'cet4'],
+  },
+  'cet-phrases': {
+    dict: 'cet-phrases',
+    exam: '四六级词组',
+    heading: '四六级还有这几本',
+    title: '四六级核心词组表',
+    introduction: '四六级常考的词组和固定搭配，按字母排列。',
+    isPhrases: true,
+    related: ['cet4', 'cet6', 'cet4-outline', 'cet6-outline'],
+  },
+  kaoyan: {
+    dict: 'kaoyan',
+    exam: '考研',
+    title: '考研英语单词表',
+    introduction: '考研常考词，顺序打乱，不含基础词。',
+    outline: 'kaoyan-outline',
+    related: ['kaoyan-outline', 'kaoyan-common', 'kaoyan-phrases', 'kaoyan-rare-senses'],
+  },
+  'kaoyan-phrases': {
+    dict: 'kaoyan-phrases',
+    exam: '考研词组',
+    heading: '考研还有这几本',
+    title: '考研英语词组表',
+    introduction: '考研常考的词组和固定搭配，按字母排列。',
+    isPhrases: true,
+    related: ['kaoyan', 'kaoyan-rare-senses', 'kaoyan-outline'],
+  },
+  'kaoyan-rare-senses': {
+    dict: 'kaoyan-rare-senses',
+    exam: '考研熟词僻义',
+    heading: '考研还有这几本',
+    title: '考研英语熟词僻义表',
+    introduction: '词都认识，这里写的是它们在考研里常考的另一个意思，按字母排列。',
+    // The sentences of the library are about the common meaning.
+    hasExamples: false,
+    related: ['kaoyan', 'kaoyan-phrases', 'kaoyan-outline'],
+  },
+  tem4: {
+    dict: 'level4',
+    exam: '专四',
+    title: '英语专业四级单词表（专四）',
+    introduction: '英语专业四级词，顺序打乱，不含基础词。',
+    outline: 'tem4-outline',
+    related: ['tem4-outline', 'tem8-words'],
+  },
+  tem8: {
+    dict: 'tem8-words',
+    exam: '专八',
+    title: '英语专业八级核心单词表（专八）',
+    introduction: '专八的重点词。',
+    related: ['level8', 'level4'],
+  },
+  gaokao: {
+    dict: 'gaokao3500',
+    exam: '高考',
+    title: '高考英语单词表（3500 词）',
+    introduction: '就是常说的「高考 3500 词」，含基础词，按字母排列。加上词组，所以比 3500 多一些。',
+    related: ['gaokaozhentihexin', 'gaokao-yuedu-gaopin', 'zhongkaohexin'],
+  },
+  zhongkao: {
+    dict: 'zhongkaohexin',
+    exam: '中考',
+    title: '中考英语核心单词表',
+    introduction: '中考核心词，含基础词，顺序打乱。',
+    related: ['gaokao3500', 'pets1'],
+  },
+  ielts: {
+    dict: 'ielts',
+    exam: '雅思',
+    title: '雅思单词表（IELTS）',
+    introduction: '雅思常考词，不含基础词，顺序打乱。',
+    related: ['ielts-phrases', 'ielts_order', 'ielts-reading-topics'],
+  },
+  'ielts-phrases': {
+    dict: 'ielts-phrases',
+    exam: '雅思词组',
+    heading: '雅思还有这几本',
+    title: '雅思常用词组表（IELTS）',
+    introduction: '雅思听说读写常用的词组和搭配，按字母排列。',
+    isPhrases: true,
+    related: ['ielts', 'ielts_order', 'ielts-reading-topics'],
+  },
+  toefl: {
+    dict: 'toefl',
+    exam: '托福',
+    title: '托福单词表（TOEFL）',
+    introduction: '托福常考词，顺序打乱。',
+    related: ['toefl-order', 'toefl-writing', 'toeflad'],
+  },
+  gre: {
+    dict: 'gre',
+    exam: 'GRE',
+    title: 'GRE 单词表',
+    introduction: 'GRE 常考词，收词多，顺序打乱。',
+    related: ['gre1500', 'GRE_equivalent', 'gmat'],
+  },
+  gmat: {
+    dict: 'gmat',
+    exam: 'GMAT',
+    heading: '出国考试还有这几本',
+    title: 'GMAT 单词表',
+    introduction: 'GMAT 常考词，顺序打乱。',
+    related: ['gre', 'toefl', 'ielts'],
+  },
+  sat: {
+    dict: 'sat',
+    exam: 'SAT',
+    heading: 'SAT 和 ACT 还有这几本',
+    title: 'SAT 单词表',
+    introduction: 'SAT 常考词，顺序打乱。',
+    related: ['sat-1700-2025-day-grouped', 'act-words', 'toefl'],
+  },
+  bec: {
+    dict: 'bec3',
+    exam: 'BEC',
+    title: '剑桥商务英语单词表（BEC）',
+    introduction: '商务英语考试常考词，顺序打乱。',
+    related: ['bec-preliminary', 'bec-vantage', 'bec-higher'],
+  },
+  toeic: {
+    dict: 'toeic-3500',
+    exam: '托业',
+    heading: '职场和商务英语还有这几本',
+    title: '托业单词表（TOEIC）',
+    introduction: '托业考试的词和少量短语，按字母排列。',
+    related: ['bec3', 'bec-preliminary', 'bec-vantage'],
+  },
+  zhuanshengben: {
+    dict: '3000_ClassRoom_English_Words',
+    exam: '专升本',
+    title: '专升本英语单词表',
+    introduction: '专升本词汇，含 a、the 这类基础词，按字母排列。',
+    related: ['adult self-study examination', 'zhuan-cha-ben-ying-yu', 'zhuan-sheng-ben-xue-shi'],
+  },
+  xuewei: {
+    dict: 'adult-bachelor-english',
+    exam: '学位英语',
+    title: '成人学士学位英语单词表',
+    introduction: '成人本科学士学位英语水平考试大纲词汇，含基础词和短语。',
+    related: ['zhuan-sheng-ben-xue-shi', 'self-taught-english1', '3000_ClassRoom_English_Words'],
+  },
+  programmer: {
+    dict: 'coder',
+    exam: '程序员',
+    title: '程序员常用英语单词表',
+    introduction: '编程里常见的英文单词，从最常见的排起。',
+    related: ['itVocabulary', 'algorithm-dsa-english', 'modern-dev-cli'],
+  },
+}
+
+const addressOfDict = new Map(Object.entries(WORD_LISTS).map(([address, { dict }]) => [dict, address]))
+
+/** Reads what every page needs once. A server for development reads it again after a restart. */
+let shared
+const readShared = () =>
+  (shared ??= {
+    dictionaries: new Map(listDictionaries().map((dictionary) => [dictionary.id, dictionary])),
+    examples: [LIBRARY, OTHER_MEANINGS, PHRASES].map(readJson),
+    colors: readColors(),
+  })
+
+const escapeHtml = (text) =>
+  String(text).replace(/[&<>"]/g, (character) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[character])
+/** The dictionaries have a space after some of the Chinese punctuation, which is wide already. */
+const toMeaning = ({ trans }) => trans.map((text) => escapeHtml(text.replace(/([，；、。]) +/g, '$1'))).join('&emsp;')
+
+/** The colors of the site, as they are in src/styles, without what only Tailwind understands. */
+const readColors = () => {
+  const read = (name) => fs.readFileSync(path.join(root, 'src/styles', name), 'utf-8')
+  const palette = read('theme.css').match(/--color-(gray|indigo)-\d+: [^;]+;/g)
+  const tokens = read('tokens.css').split('@theme')[0]
+  return `:root{--color-white:#fff;${palette.join('')}}${tokens}`
+    .replace(/\/\*[\s\S]*?\*\//g, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
+const STYLE = `
+*{box-sizing:border-box}
+html{color-scheme:light;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+html.dark{color-scheme:dark}
+body{margin:0;background:var(--background);color:var(--foreground);font:16px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
+a{color:var(--brand);text-underline-offset:3px;text-decoration-color:var(--brand-line)}
+:focus-visible{outline:2px solid var(--ring);outline-offset:2px;border-radius:4px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header.wrap{display:flex;align-items:center;gap:24px;height:56px}
+header a{color:var(--muted-foreground);text-decoration:none;font-size:14px}
+header a:hover{color:var(--foreground)}
+header .brand{display:flex;align-items:center;gap:10px;margin-right:auto;color:var(--foreground);font-weight:600;font-size:15px;white-space:nowrap}
+.crumbs{margin:28px 0 0;font-size:13px;color:var(--muted-foreground)}
+.crumbs a{color:inherit;text-decoration:none}
+.crumbs a:hover{color:var(--foreground)}
+h1{margin:8px 0 0;font-size:34px;line-height:1.25;letter-spacing:-.01em;text-wrap:balance}
+h2{margin:0;font-size:20px;line-height:1.4}
+h1 span,.chapter i span{display:inline-block}
+.lead{max-width:40em;margin:12px 0 0;color:var(--muted-foreground);text-wrap:pretty}
+.go{display:inline-flex;align-items:center;height:40px;margin:24px 0 0;padding:0 20px;border-radius:8px;background:linear-gradient(to bottom,rgb(255 255 255/.1),transparent 60%) var(--primary);box-shadow:inset 0 1px 0 var(--key-light),inset 0 -2px 0 var(--key-shade),0 1px 2px var(--shadow-far);color:var(--primary-foreground);font-size:15px;font-weight:500;text-decoration:none}
+.go:hover{background-color:var(--primary-hover)}
+.go:active{translate:0 1px}
+section{margin-top:48px}
+.books{margin:12px 0 0;padding:0;list-style:none}
+.books li{display:grid;grid-template-columns:13em 5em 1fr;gap:0 16px;padding:10px 0;border-top:1px solid var(--border);font-size:15px}
+.books span{color:var(--muted-foreground)}
+.books .count{text-align:right;font-variant-numeric:tabular-nums}
+.tools{position:sticky;top:0;z-index:1;margin-top:48px;background:var(--background);border-bottom:1px solid var(--border)}
+.tools .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;min-height:56px;padding-top:8px;padding-bottom:8px}
+.cover{display:none;margin:0;padding:3px;border:0;border-radius:8px;background:var(--muted)}
+.js .cover{display:flex}
+.cover label{position:relative;padding:3px 12px;border-radius:6px;color:var(--muted-foreground);font-size:14px;cursor:pointer}
+.cover label:has(:checked){background:var(--segment);color:var(--foreground);box-shadow:0 1px 2px var(--shadow-far)}
+.cover label:has(:focus-visible){outline:2px solid var(--ring)}
+.cover input{position:absolute;opacity:0}
+.jump{margin-left:auto;font-size:14px;color:var(--muted-foreground)}
+.jump select{height:32px;margin-left:8px;padding:0 8px;border:1px solid var(--input);border-radius:8px;background:var(--popover);color:var(--foreground);font:inherit}
+html:not(.js) .jump{display:none}
+.chapter{margin-top:40px;content-visibility:auto;contain-intrinsic-size:auto 960px}
+.chapter ol{margin:8px 0 0;padding:0;list-style:none}
+.chapter li{display:grid;grid-template-columns:12em 15em 1fr;gap:0 16px;padding:9px 0;border-top:1px solid var(--border)}
+.chapter b{font-weight:600;overflow-wrap:anywhere}
+.chapter i{color:var(--muted-foreground);font-style:normal;font-size:14px;line-height:26px}
+.chapter p{margin:4px 0 0;grid-column:3;font-size:14px;color:var(--muted-foreground)}
+.chapter p span{display:block}
+.cover-meaning .m,.cover-word .w{border-radius:4px;background:var(--muted);color:transparent;cursor:pointer;-webkit-user-select:none;user-select:none}
+.cover-meaning .m.on,.cover-word .w.on{background:none;color:inherit;-webkit-user-select:auto;user-select:auto}
+.others{display:flex;flex-wrap:wrap;gap:8px 20px;margin:12px 0 0;font-size:15px}
+.note{margin:24px 0 0;font-size:13px;color:var(--muted-foreground)}
+details{margin-top:12px;font-size:13px;color:var(--muted-foreground)}
+details ul{padding-left:1.4em}
+footer{margin-top:72px;border-top:1px solid var(--border);font-size:13px;color:var(--muted-foreground)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;padding-top:24px;padding-bottom:40px}
+footer a{color:inherit}
+@media (max-width:760px){
+h1{font-size:27px}
+header.wrap{gap:18px}
+.go{height:44px}
+.books li{grid-template-columns:1fr auto}
+.books .about{grid-column:1/-1}
+.tools .wrap{justify-content:space-between;gap:8px}
+.cover label{padding:6px 8px}
+.jump{margin-left:0}
+.jump select{width:88px;height:40px;font-size:16px;margin-left:0}
+.jump span{position:absolute;clip-path:inset(50%)}
+.chapter li{grid-template-columns:auto 1fr;gap:0 12px}
+.chapter .m,.chapter p{grid-column:1/-1}
+}
+@media print{header,.tools,.go,footer,.crumbs{display:none!important}.chapter{content-visibility:visible}}
+`
+
+/** Covers one side of the list, and leads to a chapter. The page is complete without it. */
+const SCRIPT = `
+(function(d){
+var root=d.documentElement
+var list=d.getElementById('words')
+d.querySelector('.cover').addEventListener('change',function(event){
+root.classList.remove('cover-meaning','cover-word')
+if(event.target.value)root.classList.add('cover-'+event.target.value)
+list.querySelectorAll('.on').forEach(function(shown){shown.classList.remove('on')})
+})
+list.addEventListener('click',function(event){
+var item=event.target.closest('li')
+var covered=root.classList.contains('cover-word')?'.w':root.classList.contains('cover-meaning')?'.m':''
+if(item&&covered&&event.target.closest(covered))item.querySelectorAll(covered).forEach(function(part){part.classList.toggle('on')})
+})
+d.querySelector('.jump select').addEventListener('change',function(event){
+if(event.target.value)location.hash='chapter-'+event.target.value
+})
+})(document)
+`
+
+const DARK_MODE = `
+(function(){
+var saved=null
+try{saved=localStorage.getItem('isOpenDarkModeAtom')}catch(error){}
+var root=document.documentElement
+root.classList.add('js')
+if(saved==='true'||(saved!=='false'&&matchMedia('(prefers-color-scheme: dark)').matches))root.classList.add('dark')
+})()
+`
+
+const toPhonetic = ({ usphone, ukphone }) => {
+  const phones =
+    usphone && ukphone && usphone !== ukphone
+      ? [`美 /${usphone}/`, `英 /${ukphone}/`]
+      : [usphone || ukphone].filter(Boolean).map((phone) => `/${phone}/`)
+  return phones.map((phone) => `<span>${escapeHtml(phone)}</span>`).join(' ')
+}
+
+const createWordListPage = (address) => {
+  const { dict: dictId, exam, heading, title, introduction, outline, related, isPhrases = false, hasExamples = true } = WORD_LISTS[address]
+  const { dictionaries, examples, colors } = readShared()
+  const getDictionary = (id) => {
+    const dictionary = dictionaries.get(id)
+    if (!dictionary) throw new Error(`The page /wordlist/${address}/ needs the dictionary ${id}, which does not exist`)
+    return dictionary
+  }
+  const dict = getDictionary(dictId)
+  const words = readWords(dict.url)
+  const chapterCount = Math.ceil(words.length / CHAPTER_LENGTH)
+  const url = `${SITE}wordlist/${address}/`
+  const practice = (id) => `../../gallery?dict=${encodeURIComponent(id)}`
+
+  const [count, item] = isPhrases ? [`${words.length} 个词组`, '词组'] : [`${words.length} 个词`, '单词']
+  const missing = words.filter((word) => !toPhonetic(word)).length
+  /** Most phrases have no phonetics. */
+  const hasPhonetics = missing < words.length / 4
+  const content = hasPhonetics ? '音标和中文释义' : '中文释义'
+  const description = `${title}：${count}，附${content}，分成 ${chapterCount} 章，可以遮住释义或${item}自测，也可以直接打字练习。免费，不用注册。`
+  const createLead = () => {
+    const text = `一共 ${count}，${missing ? '附' : '每个都有'}${content}，分成 ${chapterCount} 章。${escapeHtml(introduction)}`
+    if (!outline) return text
+    const outlineWords = new Set(readWords(getDictionary(outline).url).map(({ name }) => name))
+    const inOutline = words.filter(({ name }) => outlineWords.has(name)).length
+    return `${text}其中 ${inOutline} 个也在<a href="${practice(outline)}">${escapeHtml(getDictionary(outline).name)}</a>里。`
+  }
+
+  const sources = []
+  let exampleCount = 0
+  const renderExample = (word) => {
+    const example = pickExample(...examples, word)
+    if (!example?.zh) return ''
+    exampleCount += 1
+    if (example.tatoeba) sources.push({ word: word.name, ...example.tatoeba })
+    return `<p><span lang="en" class="w">${escapeHtml(example.en)}</span><span class="m">${escapeHtml(example.zh)}</span></p>`
+  }
+  const renderWord = (word, hasExample) =>
+    `<li><b lang="en" class="w">${escapeHtml(word.name)}</b><i>${toPhonetic(word)}</i><span class="m">${toMeaning(word)}</span>${hasExample ? renderExample(word) : ''}</li>`
+  const chapters = Array.from({ length: chapterCount }, (_, index) => {
+    const items = words.slice(index * CHAPTER_LENGTH, (index + 1) * CHAPTER_LENGTH)
+    return `<section class="chapter" id="chapter-${index + 1}"><h2>第 ${index + 1} 章</h2><ol>
+${items.map((word) => renderWord(word, hasExamples && index < CHAPTERS_WITH_EXAMPLES)).join('\n')}
+</ol></section>`
+  })
+
+  const books = related.map((id) => {
+    const { name, length, description } = getDictionary(id)
+    const href = addressOfDict.has(id) ? `../${addressOfDict.get(id)}/` : practice(id)
+    return `<li><a href="${href}">${escapeHtml(name)}</a><span class="count">${length} 词</span><span class="about">${escapeHtml(description)}</span></li>`
+  })
+  const others = Object.entries(WORD_LISTS)
+    .filter(([other]) => other !== address)
+    .map(([other, list]) => `<a href="../${other}/">${escapeHtml(list.exam)}</a>`)
+  const link = (id, text) => `<a href="https://tatoeba.org/zh-cn/sentences/show/${id}">${escapeHtml(text)}</a>`
+  const credits = sources.map(
+    ({ word, id, author, zhId, zhAuthor, edited }) =>
+      `<li>${escapeHtml(word)}：英文 ${link(id, author)}，中文 ${zhId ? link(zhId, zhAuthor) : escapeHtml(zhAuthor)}${
+        edited ? '，有修改' : ''
+      }</li>`,
+  )
+  const examplesNote = sources.length
+    ? `<details><summary>例句来源</summary>
+<p>前 ${CHAPTERS_WITH_EXAMPLES} 章的例句，下面列出的来自 Tatoeba（CC BY 2.0 FR），其余由 AI 生成。</p>
+<ul>
+${credits.join('\n')}
+</ul>
+</details>`
+    : exampleCount
+      ? `<p class="note">前 ${CHAPTERS_WITH_EXAMPLES} 章的例句由 AI 生成。</p>`
+      : ''
+  const breadcrumbs = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Qwerty Learner', item: SITE },
+      { '@type': 'ListItem', position: 2, name: '词库', item: `${SITE}gallery` },
+      { '@type': 'ListItem', position: 3, name: title },
+    ],
+  }
+
+  return `<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>${escapeHtml(title)}：${count}，带${hasPhonetics ? '音标和释义' : '释义'} · Qwerty Learner</title>
+<meta name="description" content="${escapeHtml(description)}" />
+<link rel="canonical" href="${url}" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="${url}" />
+<meta property="og:title" content="${escapeHtml(title)}" />
+<meta property="og:description" content="${escapeHtml(description)}" />
+<meta property="og:image" content="${SITE}og-image.png" />
+<meta property="og:site_name" content="Qwerty Learner" />
+<meta property="og:locale" content="zh_CN" />
+<meta name="format-detection" content="telephone=no" />
+<link rel="icon" href="../../favicon.ico" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3FTEQXFKNF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-3FTEQXFKNF')</script>
+<script>${DARK_MODE}</script>
+<script type="application/ld+json">${JSON.stringify(breadcrumbs)}</script>
+<style>${colors}${STYLE}</style>
+</head>
+<body>
+<header class="wrap">
+<a class="brand" href="../../"><img src="../../about/logo.svg" width="28" height="28" alt="" />Qwerty Learner</a>
+<a href="../../gallery">词库</a>
+<a href="../../articles">文章</a>
+<a href="../../about/">介绍</a>
+</header>
+<main>
+<div class="wrap">
+<nav class="crumbs" aria-label="当前位置"><a href="../../gallery">词库</a> / ${escapeHtml(exam)}</nav>
+<h1>${title.replace(/（.*）$/, '<span>$&</span>')}</h1>
+<p class="lead">${createLead()}</p>
+<a class="go" href="${practice(dictId)}">打字练这本词典</a>
+<section>
+<h2>${escapeHtml(heading ?? `${exam}还有这几本`)}</h2>
+<ul class="books">
+${books.join('\n')}
+</ul>
+</section>
+</div>
+<div class="tools"><div class="wrap">
+<fieldset class="cover" aria-label="自测">
+<label><input type="radio" name="cover" value="" checked autocomplete="off" />全部显示</label>
+<label><input type="radio" name="cover" value="meaning" autocomplete="off" />遮住释义</label>
+<label><input type="radio" name="cover" value="word" autocomplete="off" />遮住${item}</label>
+</fieldset>
+<label class="jump"><span>跳到</span><select autocomplete="off"><option value="">选一章</option>${chapters
+    .map((_, index) => `<option value="${index + 1}">第 ${index + 1} 章</option>`)
+    .join('')}</select></label>
+</div></div>
+<div class="wrap" id="words">
+${chapters.join('\n')}
+${examplesNote}
+<section>
+<h2>其他单词表</h2>
+<p class="others">${others.join('\n')}</p>
+</section>
+</div>
+</main>
+<footer><div class="wrap">
+<a href="../../">Qwerty Learner</a>
+<a href="https://github.com/RealKai42/qwerty-learner">GitHub</a>
+<a href="https://beian.miit.gov.cn">鲁ICP备2022030649号</a>
+</div></footer>
+<script>${SCRIPT}</script>
+</body>
+</html>
+`
+}
+
+module.exports = { SITE, WORD_LISTS, createWordListPage }
