@@ -35,6 +35,7 @@ async function goTo(page: Page, state: State) {
   if (state === 'not started') return
   await page.keyboard.press('Enter')
   await expect(pauseButton(page)).toBeVisible()
+  await expect.poll(() => played(page)).toHaveLength(1)
   if (state === 'running') return
   if (state === 'paused in a word') await page.keyboard.type('can', { delay: 20 })
   await page.keyboard.press('Enter')
@@ -154,7 +155,9 @@ test.describe('on a phone', () => {
   /** In a break, the place in the chapter stands where the speed is while the practice runs. */
   const expectRunning = async (page: Page, isRunning: boolean, what?: string) => {
     await settle(page)
-    await expect(page.getByTestId('chapter-numbers'), what).toHaveText(isRunning ? /WPM/ : /^\d \/ 3$/)
+    // Or how to start.
+    const place = page.getByTestId('chapter-numbers').or(page.getByText('点任意字母，开始听写'))
+    await expect(place, what).toHaveText(isRunning ? /WPM/ : /^\d \/ 3$|开始听写/)
   }
 
   for (const state of ['not started', 'paused', 'running'] as const) {
@@ -192,6 +195,61 @@ test.describe('on a phone', () => {
       await page.keyboard.press('Escape')
       await expect(page.getByRole('dialog')).toBeHidden()
       await expectRunning(page, false)
+    })
+  }
+
+  for (const state of ['not started', 'paused', 'paused in a word'] as const) {
+    test(`听写 says how to start it, also to who has looked at an answer before: ${state}`, async ({ page }) => {
+      await page.setViewportSize({ width: 390, height: 664 })
+      await openWords(page, WORDS, { hasPeekedOnPhone: true })
+      await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+      if (state !== 'not started') {
+        await touchKeys(page, state === 'paused' ? 'cancel' : 'can')
+        await openMenu(page)
+        await page.keyboard.press('Escape')
+        await expect(page.getByRole('dialog')).toBeHidden()
+      }
+      const words = state === 'paused' ? WORDS.slice(1) : WORDS
+      const playedBefore = (await played(page)).length
+      const tip = page.getByText('点任意字母，开始听写')
+      await phoneSwitch(page, '听写').tap()
+      await expect(tip).toBeVisible()
+      await touchKey(page, 'x')
+      await expect(tip).toBeHidden()
+      await expect.poll(() => played(page)).toHaveLength(playedBefore + 1)
+      for (const word of words) {
+        await expect.poll(() => readPhoneWord(page)).toBe(hidden(word))
+        await touchKeys(page, word)
+      }
+      await expect.poll(async () => (await readTable(page, 'wordRecords')).map(({ wrongCount }) => wrongCount)).toEqual([0, 0, 0])
+    })
+  }
+
+  for (const way of ['heard', 'looked at', 'without a sound'] as const) {
+    test(`in a break, the first letter of a word counts that the user knows already: ${way}`, async ({ page }) => {
+      if (way === 'without a sound') await page.route('https://dict.youdao.com/**', (route) => route.fulfill({ status: 500 }))
+      await openWords(page, WORDS, { hasPeekedOnPhone: true })
+      await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+      await phoneSwitch(page, '听写').tap()
+      const tip = page.getByText('点任意字母，开始听写')
+      if (way === 'heard') {
+        await expect(tip).toBeVisible()
+        await page.getByRole('button', { name: '播放发音' }).tap()
+        await expect.poll(() => played(page)).toEqual(['cancel'])
+      } else if (way === 'looked at') {
+        const word = await page.getByTestId('phone-word').boundingBox()
+        if (!word) throw new Error('There is no word')
+        await page.mouse.move(word.x + word.width / 2, word.y + word.height / 2)
+        await page.mouse.down()
+        await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+        await page.mouse.up()
+      }
+      await expect(tip).toBeHidden()
+      await expect.poll(() => readPhoneWord(page)).toBe(hidden('cancel'))
+      await touchKeys(page, 'cancel')
+      await expect.poll(() => readPhoneWord(page)).toBe(hidden('remote'))
+      expect((await readTable(page, 'wordRecords')).map(({ wrongCount }) => wrongCount)).toEqual([0])
+      if (way === 'heard') expect((await played(page)).slice(0, 2)).toEqual(['cancel', 'remote'])
     })
   }
 

@@ -16,6 +16,8 @@ type PhoneSoundProps = {
   isPhoneticHidden: boolean
   /** Told when the word cannot be read aloud, and when it can after all. Stays the same function. */
   onFailedChange: (hasFailed: boolean) => void
+  /** The user asks for the sound. */
+  onAsk: () => void
 }
 
 export type PhoneSoundRef = {
@@ -27,7 +29,7 @@ export type PhoneSoundRef = {
 }
 
 /** How the word sounds. One large button, because it is the one that the thumb goes to most. */
-const PhoneSound = forwardRef<PhoneSoundRef, PhoneSoundProps>(({ word, canAutoPlay, isPhoneticHidden, onFailedChange }, ref) => {
+const PhoneSound = forwardRef<PhoneSoundRef, PhoneSoundProps>(({ word, canAutoPlay, isPhoneticHidden, onFailedChange, onAsk }, ref) => {
   const { t } = useTranslation()
   const { language } = useAtomValue(currentDictInfoAtom)
   const phoneticConfig = useAtomValue(phoneticConfigAtom)
@@ -65,6 +67,7 @@ const PhoneSound = forwardRef<PhoneSoundRef, PhoneSoundProps>(({ word, canAutoPl
       aria-description={hasFailed ? t('common.pronunciationFailed') : undefined}
       className={`${look} active:bg-accent ${FOCUS_RING}`}
       onClick={() => {
+        onAsk()
         stop()
         if (hasFailed) reload()
         play()
