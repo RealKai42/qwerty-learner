@@ -173,9 +173,9 @@ export function useCards(
   /** The words of this session, which must not come a second time. */
   const namesRef = useRef(new Set(session.words.map(({ name }) => name)))
   const loadingRef = useRef<Promise<void>>(Promise.resolve())
-  /** The steps that still wait for their new word, and the words that have come for the others. */
-  const waitingRef = useRef(new Set<LastStep>())
-  const cameRef = useRef(new WeakMap<LastStep, string>())
+  /** The known words that still wait for the new one in their place, and what has come for the others. */
+  const waitingRef = useRef(new Set<CardWord>())
+  const cameRef = useRef(new Map<CardWord, string>())
   const isGoneRef = useRef(false)
   useEffect(() => {
     isGoneRef.current = false
@@ -185,17 +185,17 @@ export function useCards(
   }, [])
 
   /** Another new word in place of the one that the user has known. */
-  const addNewWord = (step: LastStep) => {
-    waitingRef.current.add(step)
+  const addNewWord = (known: CardWord) => {
+    waitingRef.current.add(known)
     // One after the other, or two would get the same word.
     loadingRef.current = loadingRef.current.then(async () => {
-      if (!waitingRef.current.has(step)) return
+      if (!waitingRef.current.has(known)) return
       const word = await loadAnother(namesRef.current).catch((error) => {
         console.error('Failed to load another word:', error)
         return undefined
       })
       // The step was taken back in the meantime.
-      if (isGoneRef.current || !waitingRef.current.delete(step)) return
+      if (isGoneRef.current || !waitingRef.current.delete(known)) return
       const { queue, undo } = cardsRef.current
       const comingCount = cardsRef.current.comingCount - 1
       if (!word) {
@@ -205,9 +205,9 @@ export function useCards(
         return
       }
       namesRef.current.add(word.name)
-      cameRef.current.set(step, word.name)
+      cameRef.current.set(known, word.name)
       // It is still there when a later answer is taken back.
-      const nextUndo = undo && undo !== step ? { ...undo, queue: [...undo.queue, word] } : undo
+      const nextUndo = undo && undo.known !== known ? { ...undo, queue: [...undo.queue, word] } : undo
       const change = { comingCount, undo: nextUndo }
       if (queue.length === 0) open([word], change)
       else update({ queue: [...queue, word], ...change })
@@ -224,11 +224,10 @@ export function useCards(
     try {
       await addKnownWord(word, { id: word.dict, language: word.language, languageCategory: word.languageCategory })
       if (cardsRef.current.turn === turn) {
-        const step: LastStep = { queue, known: word }
         // The words that are due are as many as they are.
         const isNew = word.kind !== 'review'
-        open(queue.slice(1), { undo: step, comingCount: cardsRef.current.comingCount + (isNew ? 1 : 0) })
-        if (isNew) addNewWord(step)
+        open(queue.slice(1), { undo: { queue, known: word }, comingCount: cardsRef.current.comingCount + (isNew ? 1 : 0) })
+        if (isNew) addNewWord(word)
       }
       showNotice(t('memorize.knownDone', { word: word.name }))
     } catch (error) {
@@ -244,9 +243,11 @@ export function useCards(
     if (!undo || phase === 'spelled') return
     takeBack(undo)
     // The new word that has come for a known one goes again.
-    const came = cameRef.current.get(undo)
+    const { known } = undo
+    const came = known && cameRef.current.get(known)
     if (came) namesRef.current.delete(came)
-    const comingCount = cardsRef.current.comingCount - (waitingRef.current.delete(undo) ? 1 : 0)
+    if (known) cameRef.current.delete(known)
+    const comingCount = cardsRef.current.comingCount - (known && waitingRef.current.delete(known) ? 1 : 0)
     open(undo.queue, { undo: undefined, comingCount })
   }
 

@@ -476,6 +476,29 @@ test('another dictionary is chosen from the start page, and leads back to it', a
   await expect(page).toHaveURL(/\/$/)
 })
 
+test('the dictionary of the cards is chosen, also by who came from the sentences', async ({ page }) => {
+  await openWith(page, {}, {}, '/sentences')
+  await page.getByRole('link', { name: '记单词' }).click()
+  await button(page, '换词典').click()
+  await page
+    .getByRole('button', { name: /^CET-6/ })
+    .first()
+    .click()
+  await page
+    .getByRole('button', { name: /第 1 章/ })
+    .first()
+    .click()
+  await expect(page).toHaveURL(/\/memorize$/)
+  await expect(page.getByText('新词来自「CET-6」')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page).toHaveURL(/\/sentences/)
+})
+
+test('a time of many years is not shown', async ({ page }) => {
+  await openWith(page, {}, { memorizeConfig: { newPerDay: 5, goal: 'know', source: 'dict', hasStarted: false } })
+  await expect(page.getByText(/^已学 0 \/ \d+ 个词$/)).toBeVisible()
+})
+
 test('the back of the card saves a word, Space remembers it, and the last page opens the forgotten ones', async ({ page }) => {
   await openWith(page, {}, { memorizeConfig: { newPerDay: 5, goal: 'know', source: 'dict', hasStarted: false } })
   await begin(page)

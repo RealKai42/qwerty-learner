@@ -281,5 +281,7 @@ test.describe('how long a dictionary takes', () => {
   })
   test('a break is no slow week', () => {
     expect(estimateDays(learned(800, 801, 999, 1000), 300, 10, 1000)).toEqual({ days: 30, isMeasured: false })
+    // Ten words, a week ago.
+    expect(estimateDays(learned(...Array(10).fill(992)), 300, 10, 1000)).toEqual({ days: 30, isMeasured: false })
   })
 })

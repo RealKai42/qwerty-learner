@@ -1,12 +1,11 @@
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
+import { useExampleReader } from '@/hooks/useExampleReader'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { pronunciationConfigAtom } from '@/store'
 import { isKeyTaken } from '@/utils/hotkeys'
-import { readText, setIsWordChosen, stopReading, unloadSounds } from '@/utils/sentenceVoice'
-import { unlockWordSounds } from '@/utils/wordSounds'
 import { useAtomValue } from 'jotai'
 import type { RefObject } from 'react'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef } from 'react'
 
 /** In ms. How often to look whether the word has been read, and how long to wait for it at most. */
 const WORD_CHECK = 100
@@ -26,41 +25,19 @@ type ExampleSoundOptions = {
 
 /** Reads the example of a card: with its button, with the key S, and by itself with the answer, until the user has judged it. */
 export function useExampleSound({ text, isHidden, isTyping, isOpen, wordRef }: ExampleSoundOptions) {
-  const { type, volume, rate, isOpen: isAutoPlay } = useAtomValue(pronunciationConfigAtom)
-  const [isReading, setIsReading] = useState(false)
-  const [hasFailed, setHasFailed] = useState(false)
+  const { isOpen: isAutoPlay } = useAtomValue(pronunciationConfigAtom)
+  const reader = useExampleReader(isHidden ? undefined : text, wordRef)
+  const { read } = reader
   const timerRef = useRef(0)
-
+  // Whatever the user does with a sound, the example does not come by itself any more.
   const stop = useStableCallback(() => {
     window.clearTimeout(timerRef.current)
-    stopReading()
-    setIsReading(false)
+    reader.stop()
   })
-  const read = useStableCallback(() => {
-    if (!text || isHidden) return
+  const toggle = useStableCallback(() => {
     window.clearTimeout(timerRef.current)
-    // Two voices at once can't be understood.
-    wordRef.current?.stop()
-    setHasFailed(false)
-    setIsReading(true)
-    readText(text, { volume, rate, isBritish: type === 'uk' }, (hasSound) => {
-      setIsReading(false)
-      setHasFailed(!hasSound)
-    })
+    reader.toggle()
   })
-  const toggle = useStableCallback(() => (isReading ? stop() : read()))
-
-  useEffect(() => {
-    // That choice is for the typing of sentences. Here, a sentence is always read as a whole.
-    setIsWordChosen(false)
-    unlockWordSounds()
-    return () => {
-      window.clearTimeout(timerRef.current)
-      stopReading()
-    }
-  }, [])
-  // Another accent has other sounds.
-  useEffect(() => unloadSounds, [type])
 
   const isWaiting = isOpen && isAutoPlay && text !== undefined
   useEffect(() => {
@@ -87,5 +64,5 @@ export function useExampleSound({ text, isHidden, isTyping, isOpen, wordRef }: E
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [onKeyDown])
 
-  return { isReading, hasFailed, stop, toggle }
+  return { ...reader, stop, toggle }
 }
