@@ -275,6 +275,29 @@ test('a tab from before a release gets the new files by itself, once', async ({ 
   expect(loads).toBe(1)
 })
 
+test('Safari gets the new files too when the server answers with the page in place of an old script', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  let isOld = true
+  let reloads = 0
+  await page.route('**/assets/**/*.js', (route) =>
+    isOld
+      ? route.fulfill({
+          contentType: 'text/javascript',
+          body: `throw new TypeError("'text/html' is not a valid JavaScript MIME type for module script '${route.request().url()}'.")`,
+        })
+      : route.continue(),
+  )
+  await page.route('**/analysis', (route) => {
+    reloads++
+    isOld = false
+    return route.continue()
+  })
+  await page.getByRole('link', { name: '查看数据统计' }).click()
+  await expect(page.getByRole('heading', { name: '数据统计' })).toBeVisible()
+  expect(reloads).toBe(1)
+})
+
 test('the footer names its icons for the mouse and the keyboard', async ({ page }) => {
   await page.goto('/')
   await expect.poll(() => readWord(page)).toBe('cancel')

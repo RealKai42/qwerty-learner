@@ -16,7 +16,7 @@
       "destination": "/articles.html"
     },
     {
-      "source": "/(.*)",
+      "source": "/((?!(?:about|article-texts|article-words|assets|dicts|examples|meanings|notes|sounds|word-library)/).*)",
       "destination": "/index.html"
     }
   ],
