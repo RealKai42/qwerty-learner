@@ -910,6 +910,23 @@ test.describe('the answers are not lost', () => {
     expect((await cards(third)).map(({ id }) => id).sort()).toEqual(own.map(({ id }) => id).sort())
   })
 
+  test('a merge that was taken back is not in the next backup, also when another one brought as many answers', async ({ browser }) => {
+    const page = await openDevice(browser)
+    const own = cardRecord('salary', daysAgo(9))
+    await addData(page, { cards: [own] })
+    await openData(page)
+    const save = async () => (await saveBackup(page)) as Awaited<ReturnType<typeof saveBackup>> & { cards: Row[] }
+    const backup = await save()
+    const wrong = cardRecord('cancel', daysAgo(1))
+    const right = cardRecord('remote', daysAgo(3))
+    await merge(page, { ...backup, cards: [wrong] } as typeof backup)
+    expect((await save()).cards).toEqual([own, wrong])
+    await undoButton(page).click()
+    await expect(undoButton(page)).toHaveCount(0)
+    await merge(page, { ...backup, cards: [right] } as typeof backup)
+    expect((await save()).cards).toEqual([own, right])
+  })
+
   test('a backup from before the cards can be merged, and one with a broken answer changes nothing', async ({ browser }) => {
     const other = await openDevice(browser)
     await addData(other, { wordRecords: [wordRecord('cancel', daysAgo(5))] })
