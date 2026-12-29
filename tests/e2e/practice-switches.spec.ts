@@ -119,7 +119,9 @@ for (const state of ['not started', 'paused', 'paused in a word'] as const) {
     await goTo(page, state)
     const playedBefore = (await played(page)).length
     await button(page, /^听写/).click()
-    await expect(page.getByText('按任意键，开始听写')).toBeVisible()
+    await expect(button(page, /^听写/)).toHaveAttribute('aria-pressed', 'true')
+    // The other one comes once the practice has run for a second.
+    await expect(page.getByText(/按任意键(，开始听写|继续)/)).toBeVisible()
     await settle(page)
     expect(await played(page)).toHaveLength(playedBefore)
     // The first key only starts it: the word has not been heard before.
