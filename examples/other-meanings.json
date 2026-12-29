@@ -89966,29 +89966,6 @@
   "prey": [
     {
       "for": [
-        "猎物；捕食"
-      ],
-      "en": "Owls prey on mice at night.",
-      "zh": "猫头鹰晚上捕食老鼠。",
-      "c": [
-        [
-          "prey on mice",
-          "捕食老鼠"
-        ],
-        [
-          "bird of prey",
-          "猛禽"
-        ],
-        [
-          "fall prey to",
-          "沦为牺牲品"
-        ]
-      ],
-      "k": "spell",
-      "m": "与pray（祈祷）同音，猎物义拼作prey"
-    },
-    {
-      "for": [
         "v. 捕食；猎获"
       ],
       "en": "Owls prey on mice and other small animals at night.",
@@ -91008,6 +90985,29 @@
       ],
       "k": "diff",
       "m": "与prophet（先知）同音，拼写不同"
+    },
+    {
+      "for": [
+        "n. 利润，收益；益处；v. 得益；v. 有益于，有利于"
+      ],
+      "en": "The company made a large profit on overseas sales last year.",
+      "zh": "公司去年在海外销售上赚取了丰厚的利润。",
+      "c": [
+        [
+          "make a large profit",
+          "赚取丰厚利润"
+        ],
+        [
+          "profit from",
+          "从中获益"
+        ],
+        [
+          "profit on sales",
+          "销售利润"
+        ]
+      ],
+      "k": "use",
+      "m": "“从…获益”用profit from或by"
     }
   ],
   "program": [
@@ -109732,6 +109732,23 @@
         [
           "human skeleton",
           "人体骨骼"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 骨骼；骨架"
+      ],
+      "en": "We saw a dinosaur skeleton at the museum.",
+      "zh": "我们在博物馆看到了一具恐龙骨架。",
+      "c": [
+        [
+          "human skeleton",
+          "人体骨骼"
+        ],
+        [
+          "a dinosaur skeleton",
+          "恐龙骨架"
         ]
       ]
     }
