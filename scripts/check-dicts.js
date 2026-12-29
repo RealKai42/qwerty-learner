@@ -12,6 +12,7 @@ const {
   LIBRARY,
   NOTES,
   OTHER_MEANINGS,
+  SENSES,
   PHRASES,
   codeWordKey,
   jaWordKey,
@@ -156,6 +157,22 @@ Object.entries(readJson(LIBRARY)).forEach(([name, example]) => {
   const position = `the example of ${name} in ${LIBRARY}`
   if (!meanings.has(name)) errors.push(`${position} belongs to no word`)
   checkExample(position, name, example)
+})
+
+// Words with several common meanings. The most common one is first, and the app keeps the order.
+const library = readJson(LIBRARY)
+Object.entries(readJson(SENSES)).forEach(([name, senses]) => {
+  const position = `the meanings of ${name} in ${SENSES}`
+  if (!meanings.has(name)) errors.push(`${position} belong to no word`)
+  if (senses.length < 2 || senses.length > 3) errors.push(`${position} are not two or three`)
+  if (new Set(senses.map(({ pos, zh }) => `${pos} ${zh}`)).size !== senses.length) errors.push(`${position} have one twice`)
+  if (new Set(senses.map(({ en }) => en ?? library[name]?.en)).size !== senses.length) errors.push(`${position} have a sentence twice`)
+  senses.forEach(({ pos, zh, en, enZh, form, ...rest }) => {
+    if (!pos || !/[\u4e00-\u9fff]/.test(zh ?? '') || Object.keys(rest).length > 0) errors.push(`${position} are malformed`)
+    if (en) checkExample(`the sentence for ${zh} in ${position}`, name, { en, zh: enZh, form })
+    else if (enZh || form) errors.push(`${position} have a translation or a form without a sentence`)
+    else if (!Object.hasOwn(library, name)) errors.push(`${position} need a sentence that ${LIBRARY} does not have`)
+  })
 })
 
 /** What kind of help a tip is. The app has a name for each of them. */
