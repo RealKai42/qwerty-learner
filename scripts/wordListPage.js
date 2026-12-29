@@ -361,13 +361,22 @@ var wasDark=false
 addEventListener('beforeprint',function(){wasDark=root.classList.contains('dark');root.classList.remove('dark')})
 addEventListener('afterprint',function(){if(wasDark)root.classList.add('dark')})
 d.getElementById('download').addEventListener('click',function(){
-var rows=[['章','单词','音标','释义','例句','例句翻译']]
+var rows=[['章','单词','音标','释义','例句','例句翻译','例句来源']]
+var sources={}
+d.querySelectorAll('.credits li').forEach(function(credit){
+var text=''
+credit.childNodes.forEach(function(part){text+=part.textContent+(part.href?'（'+part.href+'）':'')})
+var end=text.indexOf('：')
+sources[' '+text.slice(0,end)]='Tatoeba，'+text.slice(end+1)+'，CC BY 2.0 FR'
+})
 list.querySelectorAll('.chapter').forEach(function(chapter,index){
 chapter.querySelectorAll('li').forEach(function(item){
-rows.push([index+1].concat(['b','i','li>.m','p .w','p .m'].map(function(part){
+var row=[index+1].concat(['b','i','li>.m','p .w','p .m'].map(function(part){
 var found=item.querySelector(part)
 return found?found.textContent.replace(/\\s+/g,' ').trim():''
-})))
+}))
+row.push(row[4]?sources[' '+row[1]]||'AI 生成':'')
+rows.push(row)
 })
 })
 var used=rows[0].map(function(_,column){return rows.slice(1).some(function(row){return row[column]})})
@@ -532,11 +541,11 @@ ${items.map((word) => renderWord(word, index < chaptersWithExamples)).join('\n')
         edited ? '，有修改' : ''
       }</li>`,
   )
-  const place = hasAllExamples ? '' : `前 ${chaptersWithExamples} 章的`
+  const place = hasAllExamples || chaptersWithExamples === Infinity ? '' : `前 ${chaptersWithExamples} 章的`
   const examplesNote = sources.length
     ? `<details><summary>例句来源</summary>
 <p>${place}例句，下面列出的来自 Tatoeba（CC BY 2.0 FR），其余由 AI 生成。</p>
-<ul>
+<ul class="credits">
 ${credits.join('\n')}
 </ul>
 </details>`

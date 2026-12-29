@@ -32,7 +32,6 @@ test.describe('without scripts', () => {
     await page.goto('/wordlist/cet4/')
     await expect(page.locator('#words li b')).toHaveCount(2607)
     await expect(page.locator('#words .chapter')).toHaveCount(131)
-    await expect(page.locator('#words li p')).toHaveCount(2607)
     for (const name of ['打印', '下载表格']) await expect(page.getByText(name, { exact: true })).toBeHidden()
     await expect(page.getByRole('radio', { name: '遮住释义' })).toBeHidden()
   })
@@ -85,6 +84,13 @@ test('every word list is complete, and leads to dictionaries that exist', async 
     const [, title, count] = /<title>(.+)：(\d+) 个/.exec(html) ?? []
     titles.add(title)
     expect(html.match(/<li><b lang="en"/g), path).toHaveLength(Number(count))
+    // Only a list without a sentence for every word says which chapters have them.
+    const chapters = /前 (\S+) 章的例句/.exec(html)?.[1]
+    if (/cet[46]\//.test(path)) {
+      expect(chapters, path).toBeUndefined()
+      // A sentence may be taken out because it is wrong.
+      expect(html.match(/<p><span lang="en"/g)?.length, path).toBeGreaterThan(Number(count) * 0.95)
+    } else if (chapters) expect(chapters, path).toBe('5')
     // `undefined` is also a word for programmers.
     expect(html.split('id="words"')[0], path).not.toMatch(/undefined|NaN|\[object/)
     for (const [, id] of html.matchAll(/gallery\?dict=([^"]+)"/g)) expect(ids, path).toContain(decodeURIComponent(id))
@@ -159,9 +165,17 @@ test('the word list can be printed and downloaded', async ({ page }) => {
   expect(download.suggestedFilename()).toMatch(/^(大学英语四级单词表（CET-4）\.csv|download)$/)
   const lines = readFileSync(await download.path(), 'utf-8').split('\r\n')
   expect(lines).toHaveLength(2608)
-  expect(lines[0]).toBe('\ufeff"章","单词","音标","释义","例句","例句翻译"')
-  expect(lines[1]).toMatch(/^"1","cancel","[^"]+","[^"]*取消[^"]*","[^"]*cancel[^"]*","[^"]+"$/)
+  expect(lines[0]).toBe('\ufeff"章","单词","音标","释义","例句","例句翻译","例句来源"')
+  expect(lines[1]).toMatch(/^"1","cancel","[^"]+","[^"]*取消[^"]*","[^"]*cancel[^"]*","[^"]+","[^"]+"$/)
   expect(lines[2607]).toMatch(/^"131",/)
+  // The license of the sentences from Tatoeba asks for their authors.
+  const sources = lines.slice(1).map((line) => line.slice(line.lastIndexOf(',"') + 2, -1))
+  const fromTatoeba = sources.filter((source) => source !== 'AI 生成')
+  expect(fromTatoeba).toHaveLength(await page.locator('.credits li').count())
+  expect(fromTatoeba.length).toBeGreaterThan(100)
+  for (const source of fromTatoeba) {
+    expect(source).toMatch(/^Tatoeba，英文 .+（https:\/\/tatoeba\.org\/zh-cn\/sentences\/show\/\d+），中文 .+，CC BY 2\.0 FR$/)
+  }
 })
 
 test('no page has a rating in its data', async ({ request }) => {
