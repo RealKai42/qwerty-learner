@@ -271,6 +271,17 @@ html:not(.js) .jump{display:none}
 .cover-meaning .m,.cover-word .w{border-radius:4px;background:var(--muted);color:transparent;cursor:pointer;-webkit-user-select:none;user-select:none}
 .cover-meaning .m.on,.cover-word .w.on{background:none;color:inherit;-webkit-user-select:auto;user-select:auto}
 .others{display:flex;flex-wrap:wrap;gap:8px 20px;margin:12px 0 0;font-size:15px}
+.top{margin-top:44px}
+.top+.lead{max-width:none}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.card{display:grid;grid-template:auto 1fr auto/1fr auto;gap:4px 12px;padding:16px 18px;border:1px solid var(--border);border-radius:12px;color:inherit;text-decoration:none;transition:background-color .15s,border-color .15s}
+.card:hover{border-color:var(--input);background:var(--accent)}
+.card:active{background:var(--accent-press)}
+.card:focus-visible{border-radius:12px}
+.card b{font-size:17px;font-weight:600}
+.card .count{color:var(--muted-foreground);font-size:14px;line-height:28px;font-variant-numeric:tabular-nums}
+.card .about,.card .samples{grid-column:1/-1;font-size:14px;color:var(--muted-foreground)}
+.card .samples{margin-top:6px;color:var(--secondary-foreground);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .note{margin:24px 0 0;font-size:13px;color:var(--muted-foreground)}
 details{margin-top:12px;font-size:13px;color:var(--muted-foreground)}
 details ul{padding-left:1.4em}
@@ -278,6 +289,8 @@ footer{margin-top:72px;border-top:1px solid var(--border);font-size:13px;color:v
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;padding-top:24px;padding-bottom:40px}
 footer a{color:inherit}
 @media (max-width:760px){
+.top{margin-top:28px}
+.cards{grid-template-columns:1fr;gap:8px}
 h1{font-size:27px}
 header.wrap{gap:18px}
 .go,.actions button{height:44px}
@@ -381,6 +394,59 @@ const toPhonetic = (word) => {
   return phones.map((phone) => `<span>${escapeHtml(phone)}</span>`).join(' ')
 }
 
+/** A page with the head, the links and the colors that all of them have. `up` leads to the root of the site. */
+const renderPage = ({ title, name, description, url, up, data, main, script = '' }) => `<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>${escapeHtml(title)} · Qwerty Learner</title>
+<meta name="description" content="${escapeHtml(description)}" />
+<link rel="canonical" href="${url}" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="${url}" />
+<meta property="og:title" content="${escapeHtml(name)}" />
+<meta property="og:description" content="${escapeHtml(description)}" />
+<meta property="og:image" content="${SITE}og-image.png" />
+<meta property="og:site_name" content="Qwerty Learner" />
+<meta property="og:locale" content="zh_CN" />
+<meta name="format-detection" content="telephone=no" />
+<link rel="icon" href="${up}favicon.ico" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3FTEQXFKNF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-3FTEQXFKNF')</script>
+<script>${DARK_MODE}</script>
+<script type="application/ld+json">${JSON.stringify(data)}</script>
+<style>${readShared().colors}${STYLE}</style>
+</head>
+<body>
+<header class="wrap">
+<a class="brand" href="${up}"><img src="${up}about/logo.svg" width="28" height="28" alt="" />Qwerty Learner</a>
+<a href="${up}gallery">词库</a>
+<a href="${up}articles">文章</a>
+<a href="${up}about/">介绍</a>
+</header>
+${main}
+<footer><div class="wrap">
+<a href="${up}">Qwerty Learner</a>
+<a href="https://github.com/RealKai42/qwerty-learner">GitHub</a>
+<a href="https://beian.miit.gov.cn">鲁ICP备2022030649号</a>
+</div></footer>
+${script && `<script>${script}</script>`}
+</body>
+</html>
+`
+
+const createBreadcrumbs = (steps) => ({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [['Qwerty Learner', SITE], ...steps].map(([name, item], index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    name,
+    item,
+  })),
+})
+
 const createWordListPage = (address) => {
   const {
     dict: dictId,
@@ -393,7 +459,7 @@ const createWordListPage = (address) => {
     isPhrases = false,
     chaptersWithExamples = CHAPTERS_WITH_EXAMPLES,
   } = WORD_LISTS[address]
-  const { dictionaries, examples, colors } = readShared()
+  const { dictionaries, examples } = readShared()
   const getDictionary = (id) => {
     const dictionary = dictionaries.get(id)
     if (!dictionary) throw new Error(`The page /wordlist/${address}/ needs the dictionary ${id}, which does not exist`)
@@ -465,49 +531,19 @@ ${credits.join('\n')}
     : exampleCount
       ? `<p class="note">${place}例句由 AI 生成。</p>`
       : ''
-  const breadcrumbs = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Qwerty Learner', item: SITE },
-      { '@type': 'ListItem', position: 2, name: '词库', item: `${SITE}gallery` },
-      { '@type': 'ListItem', position: 3, name: title },
-    ],
-  }
+  const breadcrumbs = createBreadcrumbs([['单词表', `${SITE}wordlist/`], [title]])
 
-  return `<!doctype html>
-<html lang="zh-Hans">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>${escapeHtml(title)}可打印下载：${count}，带${content.replace('中文', '')} · Qwerty Learner</title>
-<meta name="description" content="${escapeHtml(description)}" />
-<link rel="canonical" href="${url}" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="${url}" />
-<meta property="og:title" content="${escapeHtml(title)}" />
-<meta property="og:description" content="${escapeHtml(description)}" />
-<meta property="og:image" content="${SITE}og-image.png" />
-<meta property="og:site_name" content="Qwerty Learner" />
-<meta property="og:locale" content="zh_CN" />
-<meta name="format-detection" content="telephone=no" />
-<link rel="icon" href="../../favicon.ico" />
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-3FTEQXFKNF"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-3FTEQXFKNF')</script>
-<script>${DARK_MODE}</script>
-<script type="application/ld+json">${JSON.stringify(breadcrumbs)}</script>
-<style>${colors}${STYLE}</style>
-</head>
-<body>
-<header class="wrap">
-<a class="brand" href="../../"><img src="../../about/logo.svg" width="28" height="28" alt="" />Qwerty Learner</a>
-<a href="../../gallery">词库</a>
-<a href="../../articles">文章</a>
-<a href="../../about/">介绍</a>
-</header>
-<main>
+  return renderPage({
+    title: `${title}可打印下载：${count}，带${content.replace('中文', '')}`,
+    name: title,
+    description,
+    url,
+    up: '../../',
+    data: breadcrumbs,
+    script: SCRIPT,
+    main: `<main>
 <div class="wrap">
-<nav class="crumbs" aria-label="当前位置"><a href="../../gallery">词库</a> / ${escapeHtml(exam)}</nav>
+<nav class="crumbs" aria-label="当前位置"><a href="../../wordlist/">单词表</a> / ${escapeHtml(exam)}</nav>
 <h1>${title.replace(/（.*）$|单词表|词组表|熟词僻义表/g, '<span>$&</span>')}</h1>
 <p class="lead">${createLead()}</p>
 <p class="actions"><a class="go" href="${practice(dictId)}">打字练这本词典</a><button type="button" id="print">打印</button><button type="button" id="download">下载表格</button></p>
@@ -525,8 +561,8 @@ ${books.join('\n')}
 <label><input type="radio" name="cover" value="word" autocomplete="off" />遮住${item}</label>
 </fieldset>
 <label class="jump"><span>跳到</span><select autocomplete="off"><option value="">选一章</option>${chapters
-    .map((_, index) => `<option value="${index + 1}">第 ${index + 1} 章</option>`)
-    .join('')}</select></label>
+      .map((_, index) => `<option value="${index + 1}">第 ${index + 1} 章</option>`)
+      .join('')}</select></label>
 </div></div>
 <div class="wrap" id="words">
 ${chapters.join('\n')}
@@ -536,16 +572,43 @@ ${examplesNote}
 <p class="others">${others.join('\n')}</p>
 </section>
 </div>
-</main>
-<footer><div class="wrap">
-<a href="../../">Qwerty Learner</a>
-<a href="https://github.com/RealKai42/qwerty-learner">GitHub</a>
-<a href="https://beian.miit.gov.cn">鲁ICP备2022030649号</a>
-</div></footer>
-<script>${SCRIPT}</script>
-</body>
-</html>
-`
+</main>`,
+  })
 }
 
-module.exports = { SITE, WORD_LISTS, createWordListPage }
+/** The way to all word lists, for people and for search engines. */
+const GROUPS = [
+  ['四六级和考研', ['cet4', 'cet6', 'cet-phrases', 'kaoyan', 'kaoyan-phrases', 'kaoyan-rare-senses']],
+  ['升学和英语专业', ['zhongkao', 'gaokao', 'zhuanshengben', 'xuewei', 'tem4', 'tem8']],
+  ['出国', ['ielts', 'ielts-phrases', 'toefl', 'sat', 'gre', 'gmat']],
+  ['工作', ['bec', 'toeic', 'programmer']],
+]
+
+const createWordListIndex = () => {
+  const { dictionaries } = readShared()
+  const missing = Object.keys(WORD_LISTS).filter((address) => !GROUPS.some(([, addresses]) => addresses.includes(address)))
+  if (missing.length) throw new Error(`The page /wordlist/ does not lead to ${missing}`)
+  const total = Object.keys(WORD_LISTS).length
+  const url = `${SITE}wordlist/`
+  const renderCard = (address) => {
+    const { dict, exam, introduction, isPhrases } = WORD_LISTS[address]
+    const { length, url: file } = dictionaries.get(dict)
+    const samples = readWords(file).slice(0, isPhrases ? 2 : 3)
+    return `<a class="card" href="../wordlist/${address}/"><b>${escapeHtml(exam)}</b><span class="count">${length} ${isPhrases ? '个' : '词'}</span><span class="about">${escapeHtml(introduction)}</span><span class="samples" lang="en">${samples.map(({ name }) => escapeHtml(name)).join(' · ')}</span></a>`
+  }
+  return renderPage({
+    title: `英语单词表：四六级、考研、雅思等 ${total} 份，可打印下载`,
+    name: '英语单词表',
+    description: `${total} 份英语单词表：四级、六级、考研、专四、专八、中考、高考、雅思、托福、GRE、商务英语、程序员英语。每个词都有中文释义，可以遮住自测、打印、下载，也可以直接打字练习。免费，不用注册。`,
+    url,
+    up: '../',
+    data: createBreadcrumbs([['单词表']]),
+    main: `<main class="wrap">
+<h1 class="top">英语单词表</h1>
+<p class="lead">每个词都有中文释义，可以遮住一边自测、打印，或者下载成表格。想练的时候，点一下就能打字。</p>
+${GROUPS.map(([name, addresses]) => `<section>\n<h2>${name}</h2>\n<div class="cards">\n${addresses.map(renderCard).join('\n')}\n</div>\n</section>`).join('\n')}
+</main>`,
+  })
+}
+
+module.exports = { SITE, WORD_LISTS, createWordListIndex, createWordListPage }

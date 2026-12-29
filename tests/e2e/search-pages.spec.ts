@@ -7,6 +7,7 @@ const HEADS = [
   { path: '/', title: 'Qwerty Learner 官网 — 英文打字练习与单词记忆', canonical: 'https://qwerty.kaiyi.cool/' },
   { path: '/gallery', heading: '词库', title: /^词库：.*· Qwerty Learner$/, canonical: 'https://qwerty.kaiyi.cool/gallery' },
   { path: '/articles', heading: '文章', title: /^英语文章打字练习.*· Qwerty Learner$/, canonical: 'https://qwerty.kaiyi.cool/articles' },
+  { path: '/wordlist/', title: /^英语单词表：.*21 份.*· Qwerty Learner$/, canonical: 'https://qwerty.kaiyi.cool/wordlist/' },
   {
     path: '/wordlist/cet4/',
     title: /^大学英语四级单词表（CET-4）.*· Qwerty Learner$/,
@@ -67,7 +68,7 @@ test('the sitemap has pages that exist', async ({ request }) => {
   expect(await (await request.get('/robots.txt')).text()).toContain('Sitemap: https://qwerty.kaiyi.cool/sitemap.xml')
   const sitemap = await (await request.get('/sitemap.xml')).text()
   const addresses = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, address]) => address)
-  expect(addresses).toHaveLength(25)
+  expect(addresses).toHaveLength(26)
   for (const address of addresses) {
     const html = await (await request.get(new URL(address).pathname)).text()
     expect(html).toContain(`<link rel="canonical" href="${address}"`)
@@ -92,10 +93,19 @@ test('every word list is complete, and leads to dictionaries that exist', async 
     for (const address of [path, path.slice(0, -1)]) {
       const targets = links.map((href) => new URL(href, `http://127.0.0.1${address}`).pathname)
       expect(targets, address).toEqual(expect.arrayContaining(lists.filter((other) => other !== path)))
-      for (const target of targets) expect(['/', '/gallery', '/articles', '/about/', ...lists], address).toContain(target)
+      for (const target of targets) expect(['/', '/gallery', '/articles', '/about/', '/wordlist/', ...lists], address).toContain(target)
     }
   }
   expect(titles.size).toBe(lists.length)
+})
+
+test('the page of all word lists leads to each of them, also without the slash at the end', async ({ request }) => {
+  const lists = [...(await (await request.get('/sitemap.xml')).text()).matchAll(/\/wordlist\/[\w-]+\//g)].map(([path]) => path)
+  const html = await (await request.get('/wordlist/')).text()
+  const links = [...html.matchAll(/<a class="card" href="([^"]+)"/g)].map(([, href]) => href)
+  for (const address of ['/wordlist/', '/wordlist']) {
+    expect(links.map((href) => new URL(href, `http://127.0.0.1${address}`).pathname).sort()).toEqual([...lists].sort())
+  }
 })
 
 test('the word list covers the meanings or the words, and leads to the practice', async ({ page }) => {

@@ -3,7 +3,7 @@
 const fs = require('fs')
 const path = require('path')
 const { readJson } = require('./dictionaries')
-const { SITE, WORD_LISTS, createWordListPage } = require('./wordListPage')
+const { SITE, WORD_LISTS, createWordListIndex, createWordListPage } = require('./wordListPage')
 
 const texts = readJson('src/locales/zh/translation.json')
 
@@ -53,7 +53,13 @@ const createAppPage = (indexHtml, name) => {
 }
 
 const createSitemap = () => {
-  const addresses = ['', 'about/', ...Object.keys(APP_PAGES), ...Object.keys(WORD_LISTS).map((address) => `wordlist/${address}/`)]
+  const addresses = [
+    '',
+    'about/',
+    ...Object.keys(APP_PAGES),
+    'wordlist/',
+    ...Object.keys(WORD_LISTS).map((address) => `wordlist/${address}/`),
+  ]
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${addresses.map((address) => `  <url><loc>${SITE}${address}</loc></url>`).join('\n')}
@@ -70,10 +76,10 @@ const searchPagesPlugin = () => {
     },
     configureServer: ({ middlewares }) => {
       middlewares.use((request, response, next) => {
-        const address = request.url.match(/^\/wordlist\/([^/?]+)\/(?=$|\?)/)?.[1]
-        if (!address || !Object.hasOwn(WORD_LISTS, address)) return next()
+        const match = request.url.match(/^\/wordlist\/(?:([^/?]+)\/)?(?=$|\?)/)
+        if (!match || (match[1] && !Object.hasOwn(WORD_LISTS, match[1]))) return next()
         response.setHeader('Content-Type', 'text/html; charset=utf-8')
-        response.end(createWordListPage(address))
+        response.end(match[1] ? createWordListPage(match[1]) : createWordListIndex())
       })
     },
     writeBundle: () => {
@@ -84,6 +90,7 @@ const searchPagesPlugin = () => {
       const indexHtml = fs.readFileSync(path.join(outDir, 'index.html'), 'utf-8')
       Object.keys(APP_PAGES).forEach((name) => write(`${name}.html`, createAppPage(indexHtml, name)))
       Object.keys(WORD_LISTS).forEach((address) => write(`wordlist/${address}/index.html`, createWordListPage(address)))
+      write('wordlist/index.html', createWordListIndex())
       write('sitemap.xml', createSitemap())
     },
   }
