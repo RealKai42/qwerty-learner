@@ -1,4 +1,5 @@
 import { backupInfoAtom } from '@/store/backupInfoAtom'
+import { clueGuessRoundsAtom, readRounds } from '@/store/clueGuessAtom'
 import { folderStateAtom, initFolderBackup, isFolderSupported, requestSave } from '@/utils/backup-folder'
 import { downloadBackupIfDue } from '@/utils/backup-folder/autoDownload'
 import { db } from '@/utils/db'
@@ -8,7 +9,7 @@ import { knownWordsDB } from '@/utils/db/known-words'
 import { sentenceDB } from '@/utils/db/sentences'
 import { wordBookDB } from '@/utils/db/word-book'
 import { liveQuery } from 'dexie'
-import { useAtomValue } from 'jotai'
+import { getDefaultStore, useAtomValue } from 'jotai'
 import { useEffect } from 'react'
 
 /** After a chapter, the file follows soon. Other changes can wait, because they come one after the other. */
@@ -62,6 +63,20 @@ export default function AutoSaveWatcher() {
       error: (error) => console.error('Failed to watch the records:', error),
     })
     return () => subscription.unsubscribe()
+  }, [isFolderOn, isDownloadOn])
+
+  // The guessed words are not in a database.
+  useEffect(() => {
+    if (!isFolderOn && !isDownloadOn) return
+    let last = JSON.stringify(readRounds())
+    return getDefaultStore().sub(clueGuessRoundsAtom, () => {
+      const current = JSON.stringify(readRounds())
+      if (current === last) return
+      last = current
+      if (isFolderOn) requestSave(DELAY_AFTER_OTHERS)
+      // The answer is on show until the user goes on.
+      else downloadBackupIfDue()
+    })
   }, [isFolderOn, isDownloadOn])
 
   return null

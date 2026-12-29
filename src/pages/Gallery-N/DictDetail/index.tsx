@@ -209,17 +209,9 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
         )}
         {actions && <div className="flex min-w-0 gap-2">{actions}</div>}
       </div>
-      {/* With tabs, the height stays the same in each of them. */}
-      <div className={`w-full ${hasTabs ? 'h-[min(30rem,60vh)]' : ''}`}>
-        {curTab === Tab.Chapters && (
-          <ChapterList
-            dictionary={dict}
-            current={chapter}
-            progress={place?.progress}
-            className={hasTabs ? 'max-h-full' : 'max-h-[min(30rem,60vh)]'}
-            onOpen={startChosen}
-          />
-        )}
+      {/* With tabs, the height stays the same in each of them. The lists fade out into the space below them. */}
+      <div className={`@container -mb-6 max-h-[calc(min(30rem,60vh)+1.5rem)] w-full ${hasTabs ? 'h-[calc(min(30rem,60vh)+1.5rem)]' : ''}`}>
+        {curTab === Tab.Chapters && <ChapterList dictionary={dict} current={chapter} progress={place?.progress} onOpen={startChosen} />}
         {curTab === Tab.Errors && mistakes}
         {curTab === Tab.Review && <ReviewDetail errorData={errorWordData} dict={dict} />}
       </div>

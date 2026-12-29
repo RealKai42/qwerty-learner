@@ -7,15 +7,6 @@
     0 2px 4px rgba(0, 0, 0, 0.04);
 }
 
-/*
- * A page that scrolls ends at the footer. Its last line fades out there, so that half a line of text does not look cut.
- * The area needs 24px of padding at its end, for the last line to be clear once the page is scrolled to it.
- */
-.scroll-fade {
-  -webkit-mask-image: linear-gradient(#000 calc(100% - 24px), transparent);
-  mask-image: linear-gradient(#000 calc(100% - 24px), transparent);
-}
-
 /* A list to choose from ends with a whole row, below 6px of padding and the border. Browsers without round() keep the plain height. */
 .select-list {
   max-height: min(60vh, var(--radix-select-content-available-height));

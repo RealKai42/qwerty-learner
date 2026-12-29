@@ -142,7 +142,14 @@ function SaveWord({ question, isGuessed }: { question: ReturnType<Bank['get']>; 
   const entry = useMemo<Word>(() => ({ name: word, trans, usphone, ukphone }), [word, trans, usphone, ukphone])
   const isSaved = useIsInWordBook(entry, 'en')
   const toggle = useToggleWordBook(entry, { id: dict, language: 'en', languageCategory: 'en' })
-  if (isGuessed) return <WordBookButton isSaved={isSaved} onToggle={toggle} />
+  if (isGuessed) {
+    return (
+      // The icon ends where the line does, not the room around it.
+      <span className="-mr-[7px] phone:-mr-[13px]">
+        <WordBookButton isSaved={isSaved} onToggle={toggle} />
+      </span>
+    )
+  }
   return (
     <Button
       type="button"
@@ -150,7 +157,8 @@ function SaveWord({ question, isGuessed }: { question: ReturnType<Bank['get']>; 
       aria-pressed={isSaved}
       aria-label={t(isSaved ? 'dailyWords.result.removeLabel' : 'dailyWords.result.addLabel', { word })}
       onClick={toggle}
-      className="gap-1.5"
+      // What a finger can press is larger than what is seen.
+      className="gap-1.5 phone:-mr-1.5"
     >
       {isSaved ? <IconCheck className="h-4 w-4 text-success" /> : <IconBookmark className="h-4 w-4" />}
       {t(isSaved ? 'dailyWords.result.added' : 'dailyWords.result.addWord')}

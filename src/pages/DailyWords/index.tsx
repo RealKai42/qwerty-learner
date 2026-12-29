@@ -13,7 +13,7 @@ import { Segmented } from '@/components/ui/segmented'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
-import { clueGuessRoundsAtom, clueGuessTierAtom, hasSeenDailyWordsAtom } from '@/store/clueGuessAtom'
+import { clueGuessRoundsAtom, clueGuessTierAtom, hasSeenDailyWordsAtom, readRounds } from '@/store/clueGuessAtom'
 import type { Tier } from '@/utils/clueGuess/game'
 import { TIERS } from '@/utils/clueGuess/game'
 import type { Round } from '@/utils/clueGuess/rounds'
@@ -69,9 +69,11 @@ function Rounds({ bank, onClose }: { bank: Bank; onClose: () => void }) {
 
   const [round, setRound] = useState<Round>(() => getDailyRound(bank, today))
   const doneCount = rounds[round.key]?.length ?? 0
+  // The atom learns only after the first render what another tab has saved while no page showed it.
+  const [firstRounds] = useState(readRounds)
   // The last word stays on show until the user goes on, and it is done by then.
-  const [isPlaying, setIsPlaying] = useState(() => !isDone(round, rounds))
-  const [index, setIndex] = useState(doneCount)
+  const [isPlaying, setIsPlaying] = useState(() => !isDone(round, firstRounds))
+  const [index, setIndex] = useState(() => firstRounds[round.key]?.length ?? 0)
 
   const open = (next: Round) => {
     setRound(next)

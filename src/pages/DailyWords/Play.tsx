@@ -140,7 +140,7 @@ export default function Play({ bank, round, firstIndex, onIndex, onFinish }: Pla
       <Board game={game} />
       <p
         role="status"
-        className={`mt-4 min-h-6 text-center text-[15px] phone:mt-2 ${game.result === 'guessed' ? 'text-success' : game.feedback?.kind === 'wrong' || game.feedback?.kind === 'spelling' ? 'text-destructive' : 'text-muted-foreground'}`}
+        className={`mt-4 min-h-6 text-center text-[15px] phone:mt-2 [@media(max-height:760px)]:mt-2 ${game.result === 'guessed' ? 'text-success' : game.feedback?.kind === 'wrong' || game.feedback?.kind === 'spelling' ? 'text-destructive' : 'text-muted-foreground'}`}
       >
         <Message game={game} />
       </p>
@@ -151,8 +151,9 @@ export default function Play({ bank, round, firstIndex, onIndex, onFinish }: Pla
   if (isPhone) {
     return (
       <>
-        <div ref={scrollRef} className="-mx-column flex min-h-0 flex-1 flex-col overflow-y-auto px-column pb-2">
-          <div className="my-auto pt-1">{content}</div>
+        <div ref={scrollRef} className="-mx-column flex min-h-0 flex-1 flex-col overflow-y-auto px-column">
+          {/* Its top is at the same height for every word, with or without the keys, so that a hint only adds below. */}
+          <div className="pt-[max(0px,calc((100svh-640px)*0.4))]">{content}</div>
         </div>
         {game.result ? (
           <PhoneBottom>
@@ -202,7 +203,8 @@ export default function Play({ bank, round, firstIndex, onIndex, onFinish }: Pla
 
   return (
     <div ref={scrollRef} className="flex min-h-0 flex-1 flex-col overflow-y-auto">
-      <div className="mx-auto my-auto w-full max-w-[760px] py-4">
+      {/* The top stays where it is, and what a hint adds goes below. The room above leaves enough for the answer. */}
+      <div className="mx-auto w-full max-w-[760px] pt-[max(8px,calc((100vh-700px)/2))] pb-2">
         {content}
         {!game.result && hasOptions && (
           <div role="group" aria-label={t('dailyWords.options')} className="mx-auto mt-3 grid max-w-[480px] grid-cols-2 gap-3">
@@ -225,7 +227,7 @@ export default function Play({ bank, round, firstIndex, onIndex, onFinish }: Pla
             ))}
           </div>
         )}
-        <div className="mt-5 flex justify-center gap-3">
+        <div className="mt-5 flex justify-center gap-3 [@media(max-height:760px)]:mt-3">
           {game.result ? (
             <Button type="button" size="lg" onClick={goOn} className="gap-2">
               {t(isLast ? 'dailyWords.showResults' : 'dailyWords.next')}
@@ -290,7 +292,7 @@ function Dots({ total, index }: { total: number; index: number }) {
     <div
       role="img"
       aria-label={t('dailyWords.place', { number: index + 1, total })}
-      className="mb-5 flex justify-center gap-1.5 phone:mb-3 low:hidden"
+      className="mb-5 flex justify-center gap-1.5 phone:mb-3 low:hidden [@media(max-height:760px)]:mb-3"
     >
       {Array.from({ length: total }, (_, place) => (
         <span
@@ -346,20 +348,22 @@ function Answer({ game: { question, tier } }: { game: Game }) {
           iconClassName="mx-auto h-5 w-5"
         />
       </p>
-      <div className="mx-auto mt-3 max-w-[560px] space-y-1 border-t border-border pt-3 text-[15px] leading-relaxed text-secondary-foreground phone:mt-1 phone:pt-2">
-        {tier !== 'hard' && (
-          <p>
-            <span className="text-muted-foreground">{t('dailyWords.otherUse')}</span>{' '}
-            <span lang="en" className="font-medium text-foreground">
-              {before}
-              <span className="text-brand">{word}</span>
-              {after}
-            </span>{' '}
-            {clues[0][1]}
-          </p>
-        )}
-        {note && <p>{note}</p>}
-      </div>
+      {(tier !== 'hard' || note) && (
+        <div className="mx-auto mt-3 max-w-[560px] space-y-1 border-t border-border pt-3 text-[15px] leading-relaxed text-secondary-foreground phone:mt-1 phone:pt-2">
+          {tier !== 'hard' && (
+            <p>
+              <span className="text-muted-foreground">{t('dailyWords.otherUse')}</span>{' '}
+              <span lang="en" className="font-medium text-foreground">
+                {before}
+                <span className="text-brand">{word}</span>
+                {after}
+              </span>{' '}
+              {clues[0][1]}
+            </p>
+          )}
+          {note && <p>{note}</p>}
+        </div>
+      )}
     </div>
   )
 }

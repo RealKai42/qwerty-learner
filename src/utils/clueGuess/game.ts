@@ -72,6 +72,8 @@ export type Game = {
   tier: Tier
   /** The easiest tier that this word was on. */
   easiestTier: Tier
+  /** Whether a hint or a guess was made on an earlier tier. */
+  wasTried: boolean
   /** From 0, as an index of the steps of the tier. */
   step: number
   /** The hints from before the tier was changed. */
@@ -91,6 +93,7 @@ export const startGame = (question: Question, tier: Tier): Game => ({
   question,
   tier,
   easiestTier: tier,
+  wasTried: false,
   step: 0,
   earlierHints: 0,
   typed: '',
@@ -210,11 +213,15 @@ export function choose(game: Game, option: string): Game {
   return { ...(nextHint ? takeHint(wrong) : wrong), feedback: { kind: 'wrong', word: option, hint: nextHint } }
 }
 
-/** Starts the word over on another tier. The hints so far still count. */
+/**
+ * Starts the word over on another tier. The hints so far still count, and so does the easiest tier. Before the first hint
+ * or guess, the user is only choosing: the tier that is there when the page opens must not stand in the results.
+ */
 export function changeTier(game: Game, tier: Tier): Game {
   if (game.result || tier === game.tier) return game
-  const easiest = TIERS[Math.min(TIERS.indexOf(tier), TIERS.indexOf(game.easiestTier))]
-  return { ...startGame(game.question, tier), easiestTier: easiest, earlierHints: countHints(game) }
+  const wasTried = game.wasTried || countHints(game) > 0 || game.tried.length > 0 || game.crossed.length > 0
+  const easiestTier = wasTried ? TIERS[Math.min(TIERS.indexOf(tier), TIERS.indexOf(game.easiestTier))] : tier
+  return { ...startGame(game.question, tier), easiestTier, wasTried, earlierHints: countHints(game) }
 }
 
 /** What is kept of a word, and saved. */

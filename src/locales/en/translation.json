@@ -577,6 +577,7 @@
     "search": {
       "label": "Search dictionaries",
       "placeholder": "Search dictionaries, such as IELTS or CET-4",
+      "shortPlaceholder": "Search, such as IELTS or CET-4",
       "clear": "Esc to clear",
       "count_one": "{{count}} dictionary",
       "count_other": "{{count}} dictionaries",

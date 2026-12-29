@@ -29,7 +29,7 @@ import {
   readSettings,
 } from '@/store/backupStateAtom'
 import { rememberChapterPlaces } from '@/store/chapterPlaces'
-import { mergeClueRoundsAtom, readRounds } from '@/store/clueGuessAtom'
+import { countGuesses, mergeClueRoundsAtom, readRounds } from '@/store/clueGuessAtom'
 import { showNotice } from '@/store/noticeAtom'
 import type { Rounds } from '@/utils/clueGuess/rounds'
 import { findNewRounds, parseRounds } from '@/utils/clueGuess/rounds'
@@ -114,7 +114,7 @@ export async function exportDatabase(callback: (exportProgress: ExportProgress) 
   const currentDate = getCurrentDate()
   saveAs(compressedBlob, `Qwerty-Learner-User-Data-${currentDate}${areDictsMissing ? '-without-dictionaries' : ''}.gz`)
   if (areDictsMissing) showNotice(i18n.t('settings.data.withoutDicts'))
-  const info = { backupAt: extras.exportedAt, backupCount }
+  const info = { backupAt: extras.exportedAt, backupCount, guessCount: Object.values(extras.clueGuess).flat().length }
   getDefaultStore().set(backupInfoAtom, info)
   recordDataAction({ type: 'export', size: compressedBlob.size, wordCount, chapterCount })
   return info
@@ -269,7 +269,7 @@ function withNewIds(state: BackupState, wordIds: Map<unknown, number>): BackupSt
  */
 export async function mergeBackup(backup: Backup, { isTakingPlace, isTakingSettings, onProgress }: MergeOptions): Promise<MergeResult> {
   const store = getDefaultStore()
-  const wasEmpty = (await countRecords()) === 0
+  const wasEmpty = (await countRecords()) + countGuesses() === 0
   const undos: (() => unknown)[] = []
   // The last change first. Each step can run twice, so a failed undo can be tried again.
   const undo = async () => {
@@ -322,10 +322,11 @@ export async function mergeBackup(backup: Backup, { isTakingPlace, isTakingSetti
 
     const [total, wordCount, chapterCount] = await Promise.all([countRecords(), db.wordRecords.count(), db.chapterRecords.count()])
     // The file is then a backup of everything that is here.
-    if (wasEmpty && total > 0 && backup.exportedAt) {
-      const { backupAt, backupCount } = store.get(backupInfoAtom)
-      store.set(backupInfoAtom, { backupAt: backup.exportedAt, backupCount: total })
-      undos.push(() => store.set(backupInfoAtom, { backupAt, backupCount }))
+    const guessCount = countGuesses()
+    if (wasEmpty && total + guessCount > 0 && backup.exportedAt) {
+      const { backupAt, backupCount, guessCount: oldGuessCount } = store.get(backupInfoAtom)
+      store.set(backupInfoAtom, { backupAt: backup.exportedAt, backupCount: total, guessCount })
+      undos.push(() => store.set(backupInfoAtom, { backupAt, backupCount, guessCount: oldGuessCount }))
     }
     recordDataAction({ type: 'import', size: backup.size, wordCount, chapterCount })
     return {

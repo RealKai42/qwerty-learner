@@ -14,7 +14,12 @@ const InfoPanel: React.FC<InfoPanelProps> = ({ openState, title, onClose, childr
   const { t } = useTranslation()
   return (
     <Dialog open={openState} onOpenChange={(isOpen) => !isOpen && onClose()}>
-      <DialogContent className="max-w-md px-6 pt-5" initialFocus="window" closeLabel={t('common.closeDialog')}>
+      <DialogContent
+        className="max-w-md px-6 pt-5"
+        initialFocus="window"
+        closeLabel={t('common.closeDialog')}
+        closeClassName="top-4 right-4"
+      >
         <DialogTitle className="pr-8">{title}</DialogTitle>
         <div className="mt-2 text-sm leading-6 text-secondary-foreground">{children}</div>
       </DialogContent>

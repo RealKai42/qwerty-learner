@@ -1,4 +1,5 @@
 /* eslint-disable react/prop-types */
+import Tooltip from '@/components/Tooltip'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { useLeaveWithoutAnimationEnd } from '@/hooks/useLeaveWithoutAnimationEnd'
 import { useOwnTouchOutside } from '@/hooks/useOwnTouchOutside'
@@ -155,16 +156,17 @@ const DialogContent = React.forwardRef<HTMLDivElement, DialogContentProps>(funct
             {...props}
           >
             {children}
-            <DialogPrimitive.Close
-              ref={closeRef}
-              type="button"
-              aria-label={closeLabel ?? t('common.close')}
-              title={t('hotkeys.tooltip', { text: t('common.close'), key: 'Esc' })}
-              hidden={closeLabel === null}
-              className={cn(ICON_BUTTON, 'absolute top-3 right-3', closeClassName)}
-            >
-              <IconX className="h-5 w-5" />
-            </DialogPrimitive.Close>
+            <Tooltip content={t('common.close')} hotkey="esc" placement="bottom" className={cn('absolute top-3 right-3', closeClassName)}>
+              <DialogPrimitive.Close
+                ref={closeRef}
+                type="button"
+                aria-label={closeLabel ?? t('common.close')}
+                hidden={closeLabel === null}
+                className={ICON_BUTTON}
+              >
+                <IconX className="h-5 w-5" />
+              </DialogPrimitive.Close>
+            </Tooltip>
             {onLeft && <LeaveListener onLeft={onLeft} />}
           </DialogPrimitive.Content>
         </div>

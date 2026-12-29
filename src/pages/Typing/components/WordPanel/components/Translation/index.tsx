@@ -42,7 +42,8 @@ function Translation({ word, trans, showTrans = true, onHoverChange }: Translati
   return (
     <div
       ref={ref}
-      className={`flex items-center justify-center pt-5 pb-4`}
+      // The space above it is as high as a tooltip of the buttons there.
+      className="flex items-center justify-center pt-[22px] pb-4"
       onMouseEnter={() => onHoverChange?.(true)}
       onMouseLeave={() => onHoverChange?.(false)}
     >

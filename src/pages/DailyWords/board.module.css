@@ -1,15 +1,29 @@
 /* Each letter has its own place, so that the gaps of all phrases have the same width. */
 .board {
   --slot: 29px;
+  --letter: 38px;
+  --phrase: 24px;
   --gap-edge: 28px;
   --column: calc(var(--letters) * var(--slot) + var(--gap-edge));
 }
 
 :global(html.phone) .board {
-  --slot: min(17px, calc(46vw / var(--letters)));
+  /* A long word has narrower letters, so that the phrases beside it keep their room. */
+  --slot: min(17px, calc(42vw / var(--letters)));
+  --letter: calc(var(--slot) * 1.35);
   --gap-edge: 16px;
   /* Room for the Chinese below a short word. */
   --column: max(116px, calc(var(--letters) * var(--slot) + var(--gap-edge)));
+  /* The longest word beside the gap has to fit on one line. A letter is up to 0.64 of the size wide. */
+  --side: calc((100vw - 2 * var(--gutter) - var(--column)) / 2 - 8px);
+  --phrase: clamp(12px, calc(var(--side) / (var(--longest) * 0.64)), 17px);
+}
+
+/* On its side, a phone has room beside the gaps but not below, so the Chinese stays on one line. */
+@media (orientation: landscape) and (max-height: 480px) {
+  :global(html.phone) .board {
+    --column: max(232px, calc(var(--letters) * var(--slot) + var(--gap-edge)));
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {

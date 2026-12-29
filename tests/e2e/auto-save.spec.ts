@@ -19,6 +19,7 @@ import {
 import type { BackupFile } from './backup-helpers'
 import { START, closeData, merge, openData, readData, readStorage, rowsOf, undoButton, wordRecord, writeData } from './backup-helpers'
 import { type Page, expect, readWord, test } from './setup'
+import { readFileSync } from 'node:fs'
 
 /** Saving to a folder is in the browsers with the engine of Chrome only. */
 test.skip(({ browserName }) => browserName !== 'chromium')
@@ -626,6 +627,35 @@ test('a record that changes in place and other settings reach the file', async (
     .poll(async () => ((await backupsIn(page))[0].backup as { settings?: { fontsize?: { foreignFont: number } } }).settings?.fontsize)
     .toMatchObject({ foreignFont: 60 })
   expect(await sizesOf(page)).toEqual([250])
+})
+
+test('someone who only guesses the daily words is saved too', async ({ page }) => {
+  const words: string[] = JSON.parse(readFileSync('src/resources/clueGuess/questions.json', 'utf8')).daily[0]
+  await page.clock.install({ time: new Date('2027-01-01T04:00:00Z') })
+  await stubPicker(page)
+  await page.goto('/')
+  await connect(page)
+  await expect(savedLabel(page).first()).toBeVisible()
+  await closeData(page)
+  expect(await backupsIn(page)).toEqual([])
+
+  await page.getByRole('link', { name: '每日五词' }).click()
+  const saved = async () => {
+    const [file] = await backupsIn(page)
+    const rounds = (file?.backup as { clueGuess?: Record<string, { word: string }[]> } | undefined)?.clueGuess
+    return rounds?.['2027-01-01']?.map(({ word }) => word)
+  }
+  const gap = page.getByTestId('gap').first().locator('.sr-only')
+  for (const count of [1, 2]) {
+    await expect(gap).toContainText('个字母的空')
+    await page.keyboard.type(words[count - 1])
+    await page.keyboard.press('Enter')
+    await expect(gap).toHaveText(words[count - 1])
+    // Without leaving the page, which would save as well.
+    await page.clock.fastForward('01:05')
+    await expect.poll(saved).toEqual(words.slice(0, count))
+    await page.keyboard.press('Enter')
+  }
 })
 
 test('a write that hangs is given up, and the other tabs save', async ({ page, context }) => {

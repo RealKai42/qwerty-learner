@@ -1,4 +1,5 @@
 import { SoundIcon } from './SoundIcon'
+import type { TooltipProps } from '@/components/Tooltip'
 import Tooltip from '@/components/Tooltip'
 import usePronunciationSound from '@/hooks/usePronunciation'
 import type { Word } from '@/typings'
@@ -30,78 +31,96 @@ const Icon = React.forwardRef<
     label?: string
     tooltip?: string
     hotkey?: string
+    tooltipPlace?: Pick<TooltipProps, 'placement' | 'gap'>
   }
->(({ word, lang, className, iconClassName, autoPlay = false, canUsePreloaded = false, canLoad = true, label, tooltip, hotkey }, ref) => {
-  const { t } = useTranslation()
-  const { play, playAgain, stop, isPlaying, hasFailed, reload, isReady } = usePronunciationSound(
-    canLoad ? getPronunciationText(word, lang) : '',
-    undefined,
-    word.notation,
-    canUsePreloaded,
-  )
-
-  // On a slow computer, a click can come before the sound that the pointer has asked for. The service may also turn that
-  // sound down after the click, and then another one takes its place.
-  const isWaitingRef = useRef(false)
-  const playSound = useCallback(() => {
-    isWaitingRef.current = true
-    if (!isReady) return
-    stop()
-    if (hasFailed) reload()
-    play()
-  }, [hasFailed, isReady, play, reload, stop])
-
-  useEffect(() => {
-    return stop
-  }, [word, stop])
-
-  useEffect(() => {
-    return () => {
-      isWaitingRef.current = false
-    }
-  }, [word])
-
-  useEffect(() => {
-    if (!isReady) return
-    const isWaiting = isWaitingRef.current
-    isWaitingRef.current = false
-    // `play` is recreated when this word's Howl exists. Calling it then
-    // queues playback if the file is still downloading.
-    if (autoPlay || isWaiting) play()
-  }, [autoPlay, isReady, play])
-
-  useEffect(() => {
-    if (isPlaying || hasFailed) isWaitingRef.current = false
-  }, [isPlaying, hasFailed])
-
-  useImperativeHandle(
+>(
+  (
+    {
+      word,
+      lang,
+      className,
+      iconClassName,
+      autoPlay = false,
+      canUsePreloaded = false,
+      canLoad = true,
+      label,
+      tooltip,
+      hotkey,
+      tooltipPlace,
+    },
     ref,
-    () => ({
-      play: playSound,
-      playAgain,
-      isPlaying: () => isPlaying,
-    }),
-    [playSound, playAgain, isPlaying],
-  )
+  ) => {
+    const { t } = useTranslation()
+    const { play, playAgain, stop, isPlaying, hasFailed, reload, isReady } = usePronunciationSound(
+      canLoad ? getPronunciationText(word, lang) : '',
+      undefined,
+      word.notation,
+      canUsePreloaded,
+    )
 
-  const icon = (
-    <SoundIcon
-      animated={isPlaying}
-      onClick={playSound}
-      className={`cursor-pointer text-muted-foreground ${className}`}
-      iconClassName={iconClassName}
-      error={hasFailed ? t('common.pronunciationFailed') : undefined}
-      label={label}
-    />
-  )
-  return tooltip ? (
-    <Tooltip content={hasFailed ? t('common.pronunciationFailed') : tooltip} hotkey={hotkey}>
-      {icon}
-    </Tooltip>
-  ) : (
-    icon
-  )
-})
+    // On a slow computer, a click can come before the sound that the pointer has asked for. The service may also turn that
+    // sound down after the click, and then another one takes its place.
+    const isWaitingRef = useRef(false)
+    const playSound = useCallback(() => {
+      isWaitingRef.current = true
+      if (!isReady) return
+      stop()
+      if (hasFailed) reload()
+      play()
+    }, [hasFailed, isReady, play, reload, stop])
+
+    useEffect(() => {
+      return stop
+    }, [word, stop])
+
+    useEffect(() => {
+      return () => {
+        isWaitingRef.current = false
+      }
+    }, [word])
+
+    useEffect(() => {
+      if (!isReady) return
+      const isWaiting = isWaitingRef.current
+      isWaitingRef.current = false
+      // `play` is recreated when this word's Howl exists. Calling it then
+      // queues playback if the file is still downloading.
+      if (autoPlay || isWaiting) play()
+    }, [autoPlay, isReady, play])
+
+    useEffect(() => {
+      if (isPlaying || hasFailed) isWaitingRef.current = false
+    }, [isPlaying, hasFailed])
+
+    useImperativeHandle(
+      ref,
+      () => ({
+        play: playSound,
+        playAgain,
+        isPlaying: () => isPlaying,
+      }),
+      [playSound, playAgain, isPlaying],
+    )
+
+    const icon = (
+      <SoundIcon
+        animated={isPlaying}
+        onClick={playSound}
+        className={`cursor-pointer text-muted-foreground ${className}`}
+        iconClassName={iconClassName}
+        error={hasFailed ? t('common.pronunciationFailed') : undefined}
+        label={label}
+      />
+    )
+    return tooltip ? (
+      <Tooltip content={hasFailed ? t('common.pronunciationFailed') : tooltip} hotkey={hotkey} {...tooltipPlace}>
+        {icon}
+      </Tooltip>
+    ) : (
+      icon
+    )
+  },
+)
 
 Icon.displayName = 'WordPronunciationIcon'
 

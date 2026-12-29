@@ -75,7 +75,7 @@ test('saves and practices words in English', async ({ page }) => {
 test('shows and changes the shortcuts in English', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('interfaceLanguage', 'en'))
   await page.goto('/')
-  await page.getByTitle('Open settings').click()
+  await page.getByRole('button', { name: 'Open settings' }).click()
   await page.getByRole('tab', { name: 'Shortcuts' }).click()
   const recorder = page.getByRole('button', { name: 'Change shortcut: Dictation mode' })
   await recorder.click()
@@ -87,7 +87,7 @@ test('shows and changes the shortcuts in English', async ({ page }) => {
 
 test('switches the language from the settings', async ({ page }) => {
   await page.goto('/')
-  await page.getByTitle('打开设置对话框').click()
+  await page.getByRole('button', { name: '打开设置对话框' }).click()
   await page.getByRole('tab', { name: '外观' }).click()
   await page.getByRole('radio', { name: 'English' }).click()
   await expect(page.getByRole('tab', { name: 'Appearance' })).toBeVisible()
