@@ -25839,7 +25839,6 @@
     {
       "for": [
         "n.含量，容量，内容",
-        "n. 内容，目录",
         "n. 容纳的东西；目录"
       ],
       "en": "What were the contents of the letter?",
@@ -25863,6 +25862,37 @@
       ],
       "k": "spell",
       "m": "名词“内容”重音在前；形容词“满足”在后"
+    },
+    {
+      "for": [
+        "n. 内容，目录",
+        "adj.满足的（satisfied, complacent）；n.内容；目录"
+      ],
+      "en": "What were the contents of the letter?",
+      "zh": "信的内容是什么？",
+      "form": "contents",
+      "tatoeba": {
+        "id": 5313679,
+        "author": "csmjj",
+        "zhId": 3693875,
+        "zhAuthor": "katshi94"
+      },
+      "c": [
+        [
+          "table of contents",
+          "目录"
+        ],
+        [
+          "online content",
+          "网络内容"
+        ],
+        [
+          "be content with",
+          "对……满足"
+        ]
+      ],
+      "m": "名词“内容”重音在前；形容词“满足”在后",
+      "k": "spell"
     }
   ],
   "contest": [
@@ -29369,20 +29399,30 @@
     },
     {
       "for": [
-        "v. 交错"
+        "v. 交错",
+        "vt. 穿过（某条街道）；也作 over"
       ],
+      "en": "You must be careful of the traffic when you cross the street.",
+      "zh": "你过马路时要小心车辆。",
+      "tatoeba": {
+        "id": 280490,
+        "author": "CM",
+        "zhId": 5624973,
+        "zhAuthor": "verdastelo9604",
+        "edited": true
+      },
       "c": [
-        [
-          "cross one's legs",
-          "翘起二郎腿"
-        ],
         [
           "cross the road",
           "过马路"
+        ],
+        [
+          "cross one's legs",
+          "翘起二郎腿"
         ]
       ],
-      "k": "diff",
-      "m": "cross 常作动词；across 是介词或副词。"
+      "m": "cross 常作动词；across 是介词或副词。",
+      "k": "diff"
     }
   ],
   "crosstalk": [
@@ -33265,8 +33305,7 @@
     },
     {
       "for": [
-        "导数；微商",
-        "n. 导数"
+        "导数；微商"
       ],
       "en": "The derivative of a function shows how fast the function changes.",
       "zh": "函数的导数表示函数变化的快慢。",
@@ -33274,6 +33313,29 @@
         [
           "the derivative of f(x)",
           "f(x)的导数"
+        ],
+        [
+          "take the derivative",
+          "求导"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 衍生物",
+        "n. 派生物；衍生物；adj. 模仿他人的；缺乏创意的",
+        "n. 导数"
+      ],
+      "en": "The derivative of a function shows how fast the function changes.",
+      "zh": "函数的导数表示函数变化的快慢。",
+      "c": [
+        [
+          "a derivative of",
+          "……的衍生物"
+        ],
+        [
+          "a derivative work",
+          "演绎作品"
         ],
         [
           "take the derivative",
@@ -46728,30 +46790,6 @@
     },
     {
       "for": [
-        "v. 使固定，安装"
-      ],
-      "en": "I got him to fix my bicycle.",
-      "zh": "我让他修理了我的自行车。",
-      "tatoeba": {
-        "id": 260412,
-        "author": "CK",
-        "zhId": 804548,
-        "zhAuthor": "Martha",
-        "edited": true
-      },
-      "c": [
-        [
-          "fix a shelf to a wall",
-          "把架子固定在墙上"
-        ],
-        [
-          "fix your eyes on",
-          "盯着…看"
-        ]
-      ]
-    },
-    {
-      "for": [
         "v. 定位"
       ],
       "en": "The pilot used the stars to fix his position.",
@@ -46778,6 +46816,35 @@
         [
           "fix one's position",
           "确定方位"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "v. 使固定，安装",
+        "v. 修理；使固定"
+      ],
+      "en": "I got him to fix my bicycle.",
+      "zh": "我让他修理了我的自行车。",
+      "tatoeba": {
+        "id": 260412,
+        "author": "CK",
+        "zhId": 804548,
+        "zhAuthor": "Martha",
+        "edited": true
+      },
+      "c": [
+        [
+          "fix a bike",
+          "修自行车"
+        ],
+        [
+          "fix a shelf to a wall",
+          "把架子固定在墙上"
+        ],
+        [
+          "fix the problem",
+          "解决问题"
         ]
       ]
     }
@@ -54206,66 +54273,6 @@
     },
     {
       "for": [
-        "v. 操作",
-        "vt. 操作，操纵"
-      ],
-      "en": "Tom, I want you to handle this one.",
-      "zh": "汤姆，我想让你来处理这件事。",
-      "tatoeba": {
-        "id": 2016968,
-        "author": "CK",
-        "zhId": 5091722,
-        "zhAuthor": "mirrorvan",
-        "edited": true
-      },
-      "c": [
-        [
-          "handle with care",
-          "小心轻放"
-        ],
-        [
-          "handle a machine",
-          "操作机器"
-        ]
-      ]
-    },
-    {
-      "for": [
-        "抓取"
-      ],
-      "en": "Tom, I want you to handle this one.",
-      "zh": "汤姆，我想让你来处理这件事。",
-      "tatoeba": {
-        "id": 2016968,
-        "author": "CK",
-        "zhId": 5091722,
-        "zhAuthor": "mirrorvan",
-        "edited": true
-      },
-      "none": "没有合适的搭配"
-    },
-    {
-      "for": [
-        "手持噪音"
-      ],
-      "en": "Tom, I want you to handle this one.",
-      "zh": "汤姆，我想让你来处理这件事。",
-      "tatoeba": {
-        "id": 2016968,
-        "author": "CK",
-        "zhId": 5091722,
-        "zhAuthor": "mirrorvan",
-        "edited": true
-      },
-      "c": [
-        [
-          "handling noise",
-          "手持噪音"
-        ]
-      ]
-    },
-    {
-      "for": [
         "v. 对付；处理",
         "v. 处理, 应对"
       ],
@@ -54334,6 +54341,57 @@
         [
           "handle a problem",
           "处理问题"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "v. 处理",
+        "vt. 操作，操纵"
+      ],
+      "en": "Tom, I want you to handle this one.",
+      "zh": "汤姆，我想让你来处理这件事。",
+      "tatoeba": {
+        "id": 2016968,
+        "author": "CK",
+        "zhId": 5091722,
+        "zhAuthor": "mirrorvan",
+        "edited": true
+      },
+      "c": [
+        [
+          "handle a problem",
+          "处理问题"
+        ],
+        [
+          "handle a machine",
+          "操作机器"
+        ],
+        [
+          "handle with care",
+          "小心轻放"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "v. 操作",
+        "抓取",
+        "手持噪音"
+      ],
+      "en": "Tom, I want you to handle this one.",
+      "zh": "汤姆，我想让你来处理这件事。",
+      "tatoeba": {
+        "id": 2016968,
+        "author": "CK",
+        "zhId": 5091722,
+        "zhAuthor": "mirrorvan",
+        "edited": true
+      },
+      "c": [
+        [
+          "handle with care",
+          "小心轻放"
         ]
       ]
     }
@@ -73828,8 +73886,6 @@
     },
     {
       "for": [
-        "vt. 想念",
-        "v.想念，思念",
         "v. 惦念；怀念；想念",
         "vt. 想念, 惦记"
       ],
@@ -73854,6 +73910,36 @@
       ],
       "k": "diff",
       "m": "小写指错过/想念；大写 Miss 称呼未婚女性"
+    },
+    {
+      "for": [
+        "v.想念，思念",
+        "v.错",
+        "vt. 想念， 错过",
+        "v.错过",
+        "vt. 想念"
+      ],
+      "en": "I don't want to miss my train.",
+      "zh": "我不想错过火车。",
+      "tatoeba": {
+        "id": 1553477,
+        "author": "CK",
+        "zhId": 1783798,
+        "zhAuthor": "sadhen",
+        "edited": true
+      },
+      "c": [
+        [
+          "miss home",
+          "想家"
+        ],
+        [
+          "miss a deadline",
+          "错过截止日期"
+        ]
+      ],
+      "m": "小写指错过/想念；大写 Miss 称呼未婚女性",
+      "k": "diff"
     }
   ],
   "mitigation": [
@@ -77340,7 +77426,6 @@
     },
     {
       "for": [
-        "v.注意到",
         "v. 看到; 听到; 感觉到; 注意到"
       ],
       "en": "I noticed that she was wearing new glasses.",
@@ -77362,6 +77447,33 @@
           "注意到变化"
         ]
       ]
+    },
+    {
+      "for": [
+        "v.注意到",
+        "n. & v. 注意"
+      ],
+      "en": "I noticed that she was wearing new glasses.",
+      "zh": "我注意到她戴着新眼镜。",
+      "form": "noticed",
+      "tatoeba": {
+        "id": 261051,
+        "author": "CK",
+        "zhId": 5613609,
+        "zhAuthor": "verdastelo9604"
+      },
+      "c": [
+        [
+          "take notice of",
+          "注意到，理会"
+        ],
+        [
+          "notice a change",
+          "注意到变化"
+        ]
+      ],
+      "m": "指“预先通知”不可数，指“布告”可数。",
+      "k": "use"
     }
   ],
   "nourishment": [
@@ -93191,8 +93303,7 @@
     },
     {
       "for": [
-        "vi. 用拳猛击",
-        "vt. 重击"
+        "vi. 用拳猛击"
       ],
       "en": "He punched the man on the nose.",
       "zh": "他一拳打在那个人的鼻子上。",
@@ -93209,6 +93320,27 @@
       ],
       "k": "diff",
       "m": "作“打人”时：punch 用拳打，slap 用掌掴。"
+    },
+    {
+      "for": [
+        "vt. 重击",
+        "vt.打孔；用拳猛击"
+      ],
+      "en": "He punched the man on the nose.",
+      "zh": "他一拳打在那个人的鼻子上。",
+      "form": "punched",
+      "c": [
+        [
+          "punch sb in the face",
+          "打某人的脸"
+        ],
+        [
+          "punch a hole",
+          "打孔"
+        ]
+      ],
+      "m": "作“打人”时：punch 用拳打，slap 用掌掴。",
+      "k": "diff"
     }
   ],
   "punctuate": [
@@ -98582,7 +98714,6 @@
     },
     {
       "for": [
-        "vt.使得,致使",
         "v.使成为;造成",
         "v. 【高频好拼动词（万能工具箱）】致使，呈现",
         "v. 使成为，使变得"
@@ -98596,6 +98727,27 @@
           "使某物失效"
         ]
       ]
+    },
+    {
+      "for": [
+        "vt.使得,致使",
+        "vt.呈递,归还,汇报，致使，放弃，表演，实施 vi.给予补偿 n.交纳,粉刷，打底"
+      ],
+      "en": "The shock rendered him speechless.",
+      "zh": "这个打击让他说不出话来。",
+      "form": "rendered",
+      "c": [
+        [
+          "render something useless",
+          "使某物失效"
+        ],
+        [
+          "render assistance",
+          "提供援助"
+        ]
+      ],
+      "m": "“使成为”义较正式，后接宾语+形容词",
+      "k": "use"
     }
   ],
   "rendezvous": [
@@ -99838,7 +99990,6 @@
     },
     {
       "for": [
-        "n. 旅游胜地",
         "n. 度假胜地"
       ],
       "en": "We spent a week at a seaside resort.",
@@ -99853,6 +100004,26 @@
           "海滨度假地"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 旅游胜地",
+        "n. 胜地"
+      ],
+      "en": "We spent a week at a seaside resort.",
+      "zh": "我们在一个海滨度假胜地待了一周。",
+      "c": [
+        [
+          "ski resort",
+          "滑雪胜地"
+        ],
+        [
+          "a seaside resort",
+          "海滨度假地"
+        ]
+      ],
+      "m": "resort to 的 to 是介词，接名词或动名词。",
+      "k": "use"
     }
   ],
   "resource": [
@@ -102387,7 +102558,8 @@
     },
     {
       "for": [
-        "n. 环岛"
+        "n. 环岛",
+        "n. 环形交叉路口"
       ],
       "en": "The traffic was backed up at the roundabout.",
       "zh": "环岛那里堵车了。",
@@ -102396,7 +102568,9 @@
           "at the roundabout",
           "在环岛处"
         ]
-      ]
+      ],
+      "m": "名词指环岛，英式常用",
+      "k": "use"
     }
   ],
   "route": [
@@ -113746,6 +113920,7 @@
     {
       "for": [
         "vt. 看出；认出",
+        "v. 发现",
         "v. 发觉"
       ],
       "en": "She spotted a mouse in the kitchen.",
@@ -130154,37 +130329,23 @@
     },
     {
       "for": [
-        "n.徒劳,白费"
-      ],
-      "en": "All his efforts were in vain.",
-      "zh": "他所有的努力都白费了。",
-      "c": [
-        [
-          "in vain",
-          "徒劳地；白费"
-        ]
-      ],
-      "k": "diff",
-      "m": "同音词：vein 静脉，vane 风向标。"
-    },
-    {
-      "for": [
+        "n.徒劳,白费",
         "adj.徒劳的,无效的"
       ],
       "en": "All his efforts were in vain.",
       "zh": "他所有的努力都白费了。",
       "c": [
         [
-          "a vain attempt",
-          "徒劳的尝试"
-        ],
-        [
           "in vain",
           "徒劳地；白费"
+        ],
+        [
+          "a vain attempt",
+          "徒劳的尝试"
         ]
       ],
-      "k": "diff",
-      "m": "同音词：vein 静脉，vane 风向标。"
+      "m": "同音词：vein 静脉，vane 风向标。",
+      "k": "diff"
     }
   ],
   "valid": [
@@ -130236,18 +130397,23 @@
     },
     {
       "for": [
-        "adj.有效的"
+        "adj.有效的",
+        "adj.正当的；有效的；有根据的"
       ],
       "en": "Your ticket is valid for three days.",
       "zh": "你的票三天内有效。",
       "c": [
         [
-          "a valid password",
-          "有效的密码"
-        ],
-        [
           "a valid passport",
           "有效护照"
+        ],
+        [
+          "valid point",
+          "有道理的观点"
+        ],
+        [
+          "a valid password",
+          "有效的密码"
         ]
       ]
     }
@@ -132917,25 +133083,6 @@
     },
     {
       "for": [
-        "int. 嗯；好吧"
-      ],
-      "en": "The children were well looked after.",
-      "zh": "孩子们被照顾得很好。",
-      "tatoeba": {
-        "id": 47550,
-        "author": "CM",
-        "zhId": 5911665,
-        "zhAuthor": "verdastelo9604"
-      },
-      "c": [
-        [
-          "Well, let me see.",
-          "嗯，让我想想。"
-        ]
-      ]
-    },
-    {
-      "for": [
         "To well is to rise to the surface or overflow, often in reference to a liquid."
       ],
       "en": "Tears welled up in her eyes.",
@@ -132951,6 +133098,36 @@
           "眼泪涌上来"
         ]
       ]
+    },
+    {
+      "for": [
+        "int. 嗯；好吧",
+        "adv. 好；令人满意地"
+      ],
+      "en": "The children were well looked after.",
+      "zh": "孩子们被照顾得很好。",
+      "tatoeba": {
+        "id": 47550,
+        "author": "CM",
+        "zhId": 5911665,
+        "zhAuthor": "verdastelo9604"
+      },
+      "c": [
+        [
+          "play well",
+          "打得好"
+        ],
+        [
+          "Well, let me see.",
+          "嗯，让我想想。"
+        ],
+        [
+          "do well in",
+          "在……方面表现好"
+        ]
+      ],
+      "m": "well常作good的副词；形容词指身体好。",
+      "k": "use"
     }
   ],
   "west": [
@@ -147065,22 +147242,23 @@
   "chemist": [
     {
       "for": [
-        "n.化学家"
+        "n.化学家",
+        "n. 药剂师"
       ],
       "en": "The chemist mixed the two liquids.",
       "zh": "那位化学家把两种液体混合在一起。",
       "c": [
         [
-          "research chemist",
-          "研究化学家"
+          "at the chemist's",
+          "在药店"
         ],
         [
-          "an organic chemist",
-          "有机化学家"
+          "research chemist",
+          "研究化学家"
         ]
       ],
-      "k": "use",
-      "m": "“药剂师、药店”是英式；美式用pharmacist"
+      "m": "“药剂师、药店”是英式；美式用pharmacist",
+      "k": "use"
     }
   ],
   "circuit": [
@@ -147336,7 +147514,8 @@
   "elemental": [
     {
       "for": [
-        "精灵生物"
+        "精灵生物",
+        "元素"
       ],
       "en": "Food and water are elemental needs for every living thing.",
       "zh": "食物和水是所有生物最基本的需求。",
@@ -147346,8 +147525,8 @@
           "水元素精灵"
         ],
         [
-          "fire elemental",
-          "火元素精灵"
+          "elemental forces",
+          "自然力量"
         ]
       ]
     }
@@ -147355,11 +147534,23 @@
   "ethereal": [
     {
       "for": [
-        "鬼魂"
+        "鬼魂",
+        "鬼魅飘渺"
       ],
       "en": "The ethereal music filled the quiet hall.",
       "zh": "空灵的音乐充满了安静的大厅。",
-      "none": "没有合适的搭配"
+      "c": [
+        [
+          "an ethereal voice",
+          "空灵的嗓音"
+        ],
+        [
+          "ethereal light",
+          "缥缈的光"
+        ]
+      ],
+      "m": "ether（苍穹、以太）+ -eal：空灵缥缈",
+      "k": "split"
     }
   ],
   "ex": [
@@ -148968,7 +149159,8 @@
   "splat": [
     {
       "for": [
-        "啪嗒"
+        "啪嗒",
+        "洒溅"
       ],
       "en": "The tomato hit the wall with a loud splat.",
       "zh": "番茄啪的一声砸在墙上。",
@@ -148981,20 +149173,9 @@
           "go splat",
           "啪地摔扁"
         ]
-      ]
-    },
-    {
-      "for": [
-        "洒溅"
       ],
-      "en": "The tomato hit the wall with a loud splat.",
-      "zh": "番茄啪的一声砸在墙上。",
-      "c": [
-        [
-          "with a splat",
-          "啪的一声"
-        ]
-      ]
+      "m": "splat 可指椅背中央纵板；slat 是细板条。",
+      "k": "diff"
     }
   ],
   "striker": [
@@ -149190,7 +149371,8 @@
   "took": [
     {
       "for": [
-        "v. （take的过去式）搭乘"
+        "v. （take的过去式）搭乘",
+        "v. （take的过去式）拿（走），取（走）"
       ],
       "en": "She took the book back to the library.",
       "zh": "她把书还到了图书馆。",
@@ -149207,38 +149389,12 @@
           "坐了公共汽车"
         ],
         [
-          "took a taxi",
-          "坐了出租车"
-        ]
-      ],
-      "k": "use",
-      "m": "take 的过去式，过去分词是 taken。"
-    },
-    {
-      "for": [
-        "v. （take的过去式）拿（走），取（走）"
-      ],
-      "en": "She took the book back to the library.",
-      "zh": "她把书还到了图书馆。",
-      "tatoeba": {
-        "id": 270692,
-        "author": "CK",
-        "zhId": 1793796,
-        "zhAuthor": "sadhen",
-        "edited": true
-      },
-      "c": [
-        [
           "took an umbrella",
           "拿了一把伞"
-        ],
-        [
-          "took out a book",
-          "拿出一本书"
         ]
       ],
-      "k": "use",
-      "m": "take 的过去式，过去分词是 taken。"
+      "m": "take 的过去式，过去分词是 taken。",
+      "k": "use"
     }
   ],
   "torch": [
@@ -149517,29 +149673,6 @@
   "when": [
     {
       "for": [
-        "adv. & pron.什么时候"
-      ],
-      "en": "It was dark when I reached the hotel.",
-      "zh": "我到旅馆的时候，天已经黑了。",
-      "tatoeba": {
-        "id": 33380,
-        "author": "CK",
-        "zhId": 1695592,
-        "zhAuthor": "sadhen"
-      },
-      "c": [
-        [
-          "When is the party?",
-          "聚会是什么时候？"
-        ],
-        [
-          "since when",
-          "从什么时候起"
-        ]
-      ]
-    },
-    {
-      "for": [
         "adv. 在什么时候"
       ],
       "en": "It was dark when I reached the hotel.",
@@ -149556,6 +149689,32 @@
           "你什么时候起床？"
         ]
       ]
+    },
+    {
+      "for": [
+        "adv. & pron.什么时候",
+        "conj. 当…时候"
+      ],
+      "en": "It was dark when I reached the hotel.",
+      "zh": "我到旅馆的时候，天已经黑了。",
+      "tatoeba": {
+        "id": 33380,
+        "author": "CK",
+        "zhId": 1695592,
+        "zhAuthor": "sadhen"
+      },
+      "c": [
+        [
+          "When is the party?",
+          "聚会是什么时候？"
+        ],
+        [
+          "when necessary",
+          "必要时"
+        ]
+      ],
+      "m": "时间状语从句中用一般现在时表将来",
+      "k": "use"
     }
   ],
   "won't": [
@@ -149799,20 +149958,27 @@
     },
     {
       "for": [
+        "n. 背景",
         "n. 文脉"
       ],
-      "en": "The new building fits well into its urban context.",
-      "zh": "这座新建筑很好地融入了城市文脉。",
+      "en": "You need to understand the context of the situation.",
+      "zh": "你需要了解事情的来龙去脉。",
       "c": [
         [
-          "urban context",
-          "城市文脉"
+          "in the context of",
+          "在……背景下"
         ],
         [
           "historical context",
           "历史背景"
+        ],
+        [
+          "urban context",
+          "城市文脉"
         ]
-      ]
+      ],
+      "m": "勿与 contest（比赛）混淆",
+      "k": "diff"
     }
   ],
   "significant": [
@@ -149858,22 +150024,30 @@
   "ceiling": [
     {
       "for": [
+        "n.天花板",
         "n. 吊顶"
       ],
-      "en": "The lights are fixed to the suspended ceiling.",
-      "zh": "灯具固定在吊顶上。",
+      "en": "A fly can walk on the ceiling.",
+      "zh": "苍蝇能在天花板上爬。",
+      "tatoeba": {
+        "id": 35496,
+        "author": "CK",
+        "zhId": 798176,
+        "zhAuthor": "Martha",
+        "edited": true
+      },
       "c": [
-        [
-          "suspended ceiling",
-          "吊顶"
-        ],
         [
           "high ceiling",
           "高天花板"
+        ],
+        [
+          "suspended ceiling",
+          "吊顶"
         ]
       ],
-      "k": "spell",
-      "m": "c 后面写 ei：ceiling"
+      "m": "c 后面写 ei：ceiling",
+      "k": "spell"
     }
   ],
   "layering": [
@@ -150540,8 +150714,7 @@
     {
       "for": [
         "adv. 太",
-        "adv. 太，过于",
-        "adv. 太，过分"
+        "adv. 太，过于"
       ],
       "en": "This coffee is too hot to drink.",
       "zh": "这杯咖啡太烫，没法喝。",
@@ -150557,6 +150730,30 @@
       ],
       "k": "use",
       "m": "表“也”时用于肯定句，否定句用 either。"
+    },
+    {
+      "for": [
+        "adv. 也，还",
+        "adv. 太，过分"
+      ],
+      "en": "This coffee is too hot to drink.",
+      "zh": "这杯咖啡太烫，没法喝。",
+      "c": [
+        [
+          "me too",
+          "我也是"
+        ],
+        [
+          "too much",
+          "太多；过分"
+        ],
+        [
+          "too ... to ...",
+          "太……而不能"
+        ]
+      ],
+      "m": "表“也”时用于肯定句，否定句用 either。",
+      "k": "use"
     }
   ],
   "central": [
