@@ -295,6 +295,23 @@ test.describe('the practice from before', () => {
     expect((await readData(page)).wordRecords).toHaveLength(15)
   })
 
+  test('a word from the cards that was typed from memory in a chapter is not asked again on that day', async ({ page }) => {
+    const known = (name: string) => cardRecord(name, daysAgo(5))
+    await openWith(page, { cards: [known('cancel'), known('remote'), known('salary')] }, {}, '/')
+    await expect(reviewButton(page, 3)).toBeVisible()
+    await addData(page, {
+      wordRecords: [
+        wordRecord('cancel', now(), { dictation: 'hideAll' }),
+        wordRecord('remote', now(), { dictation: 'hideAll', wrongCount: 3 }),
+        // In view, so it says nothing.
+        wordRecord('salary', now()),
+      ],
+    })
+    await expect(reviewButton(page, 1)).toBeVisible()
+    await reviewButton(page, 1).click()
+    await expect(word(page, 'salary')).toBeVisible()
+  })
+
   test('once the user has begun with the cards, the button of the practice has the new words too', async ({ page }) => {
     await openWith(page)
     await begin(page)

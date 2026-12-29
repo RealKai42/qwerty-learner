@@ -116,7 +116,7 @@ async function readStudied(today: number) {
       word,
       Array.from(new Set(dicts)),
       { firstDay: history.firstDay, lastPracticeDay: history.lastDay, mistakeCount },
-      getPracticeResults(history),
+      getPracticeResults(history, answers.get(word)?.results[0]?.day),
     )
   }
   answers.forEach(({ dicts }, word) => {

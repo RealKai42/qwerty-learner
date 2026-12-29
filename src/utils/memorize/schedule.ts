@@ -80,8 +80,12 @@ export function addPractice(old: WordHistory | undefined, record: PracticeRecord
   return { ...history, results: [...results.slice(0, place), { day, isRecalled }, ...results.slice(place)] }
 }
 
-/** The results that count. On the day that the user has met the word, it was in view a moment before. */
-export const getPracticeResults = ({ firstDay, results }: WordHistory): DayResult[] => results.filter(({ day }) => day > firstDay)
+/**
+ * The results that count. On the day that the user has met the word, it was in view a moment before. `firstCardDay` is the first
+ * day that it was on a card, which can be before the first typing.
+ */
+export const getPracticeResults = ({ firstDay, results }: WordHistory, firstCardDay = firstDay): DayResult[] =>
+  results.filter(({ day }) => day > Math.min(firstDay, firstCardDay))
 
 /** The results of both places. The answer on a card counts more than the typing in a chapter on the same day. */
 export function uniteResults(practiced: readonly DayResult[], graded: readonly DayResult[]): DayResult[] {
