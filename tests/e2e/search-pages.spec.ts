@@ -1,9 +1,10 @@
 import { listDictionaries } from '../../scripts/dictionaries'
-import { expect, test } from './setup'
+import { expect, readWord, test } from './setup'
+import { readFileSync } from 'node:fs'
 
 /** What the server sends, before any script runs. */
 const HEADS = [
-  { path: '/', title: /^Qwerty Learner 官网/, canonical: 'https://qwerty.kaiyi.cool/' },
+  { path: '/', title: 'Qwerty Learner 官网 — 英文打字练习与单词记忆', canonical: 'https://qwerty.kaiyi.cool/' },
   { path: '/gallery', heading: '词库', title: /^词库：.*· Qwerty Learner$/, canonical: 'https://qwerty.kaiyi.cool/gallery' },
   { path: '/articles', heading: '文章', title: /^英语文章打字练习.*· Qwerty Learner$/, canonical: 'https://qwerty.kaiyi.cool/articles' },
   {
@@ -30,11 +31,16 @@ test.describe('without scripts', () => {
     await page.goto('/wordlist/cet4/')
     await expect(page.locator('#words li b')).toHaveCount(2607)
     await expect(page.locator('#words .chapter')).toHaveCount(131)
+    await expect(page.locator('#words li p')).toHaveCount(2607)
+    for (const name of ['打印', '下载表格']) await expect(page.getByText(name, { exact: true })).toBeHidden()
     await expect(page.getByRole('radio', { name: '遮住释义' })).toBeHidden()
   })
 })
 
 test('the title in the app is the title in the file', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await expect(page).toHaveTitle(HEADS[0].title)
   for (const { path, title, heading } of HEADS.slice(1, 3)) {
     await page.goto(path)
     // The heading comes with the list, which arrives later than the page. It must not bring a title of its own.
@@ -115,6 +121,37 @@ test('the word list covers the meanings or the words, and leads to the practice'
   await page.getByRole('link', { name: '打字练这本词典' }).click()
   await expect(page).toHaveURL(/\/gallery/)
   await expect(page.getByRole('dialog').getByRole('heading', { name: 'CET-4' })).toBeVisible()
+})
+
+test('the word list can be printed and downloaded', async ({ page }) => {
+  await page.emulateMedia({ colorScheme: 'dark' })
+  await page.addInitScript(() => {
+    window.print = () => document.documentElement.setAttribute('data-printed', '')
+  })
+  await page.goto('/wordlist/cet4/')
+  await page.getByRole('button', { name: '打印' }).click()
+  await expect(page.locator('html')).toHaveAttribute('data-printed', '')
+
+  // Dark text on white paper, also for somebody who reads the page in the dark.
+  await expect(page.locator('html')).toHaveClass(/dark/)
+  await page.evaluate(() => window.dispatchEvent(new Event('beforeprint')))
+  await expect(page.locator('html')).not.toHaveClass(/dark/)
+  await page.emulateMedia({ media: 'print' })
+  await expect(page.getByRole('button', { name: '打印' })).toBeHidden()
+  await expect(page.locator('#chapter-1 li').first()).toBeVisible()
+  await page.evaluate(() => window.dispatchEvent(new Event('afterprint')))
+  await expect(page.locator('html')).toHaveClass(/dark/)
+  await page.emulateMedia({ media: 'screen' })
+
+  const downloading = page.waitForEvent('download')
+  await page.getByRole('button', { name: '下载表格' }).click()
+  const download = await downloading
+  expect(download.suggestedFilename()).toMatch(/^(大学英语四级单词表（CET-4）\.csv|download)$/)
+  const lines = readFileSync(await download.path(), 'utf-8').split('\r\n')
+  expect(lines).toHaveLength(2608)
+  expect(lines[0]).toBe('\ufeff"章","单词","音标","释义","例句","例句翻译"')
+  expect(lines[1]).toMatch(/^"1","cancel","[^"]+","[^"]*取消[^"]*","[^"]*cancel[^"]*","[^"]+"$/)
+  expect(lines[2607]).toMatch(/^"131",/)
 })
 
 test('no page has a rating in its data', async ({ request }) => {
