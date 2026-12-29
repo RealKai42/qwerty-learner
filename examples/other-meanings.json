@@ -19612,8 +19612,8 @@
         "n. 炸薯条",
         "n. 炸土豆条；炸薯条"
       ],
-      "en": "I ate a bag of chips.",
-      "zh": "我吃了一袋薯片。",
+      "en": "I had fish and chips for lunch.",
+      "zh": "我午饭吃了炸鱼薯条。",
       "form": "chips",
       "c": [
         [
@@ -19627,6 +19627,23 @@
       ],
       "k": "diff",
       "m": "chips 美式指薯片，英式指薯条"
+    },
+    {
+      "for": [
+        "n. 芯片"
+      ],
+      "en": "The new phone uses a faster chip.",
+      "zh": "这款新手机用了一块更快的芯片。",
+      "c": [
+        [
+          "computer chip",
+          "电脑芯片"
+        ],
+        [
+          "chip maker",
+          "芯片制造商"
+        ]
+      ]
     }
   ],
   "chop": [
@@ -23000,15 +23017,8 @@
       "for": [
         "n.带镜的化妆盒"
       ],
-      "en": "I want a compact car with an air conditioner.",
-      "zh": "我想要一辆带空调的小型车。",
-      "tatoeba": {
-        "id": 65394,
-        "author": "CK",
-        "zhId": 616124,
-        "zhAuthor": "nickyeow",
-        "edited": true
-      },
+      "en": "She took a compact out of her bag and checked her makeup.",
+      "zh": "她从包里拿出带镜的化妆盒，看了看自己的妆。",
       "c": [
         [
           "a powder compact",
@@ -48289,15 +48299,8 @@
       "for": [
         "for 型循环"
       ],
-      "en": "We're both here for the same reason.",
-      "zh": "我们俩来这里是为了同一个原因。",
-      "tatoeba": {
-        "id": 2712792,
-        "author": "CK",
-        "zhId": 6134989,
-        "zhAuthor": "verdastelo9604",
-        "edited": true
-      },
+      "en": "Use a for loop to print the numbers from 1 to 10.",
+      "zh": "用循环语句打印从 1 到 10 的数字。",
       "c": [
         [
           "a for loop",
@@ -48314,15 +48317,8 @@
         "一种循环语句",
         "循环; 循环结构"
       ],
-      "en": "We're both here for the same reason.",
-      "zh": "我们俩来这里是为了同一个原因。",
-      "tatoeba": {
-        "id": 2712792,
-        "author": "CK",
-        "zhId": 6134989,
-        "zhAuthor": "verdastelo9604",
-        "edited": true
-      },
+      "en": "Use a for loop to print the numbers from 1 to 10.",
+      "zh": "用循环语句打印从 1 到 10 的数字。",
       "c": [
         [
           "a for loop",
@@ -54389,6 +54385,10 @@
         "edited": true
       },
       "c": [
+        [
+          "handle a machine",
+          "操作机器"
+        ],
         [
           "handle with care",
           "小心轻放"
@@ -73930,12 +73930,12 @@
       },
       "c": [
         [
-          "miss home",
-          "想家"
-        ],
-        [
           "miss a deadline",
           "错过截止日期"
+        ],
+        [
+          "miss home",
+          "想家"
         ]
       ],
       "m": "小写指错过/想念；大写 Miss 称呼未婚女性",
@@ -147249,12 +147249,12 @@
       "zh": "那位化学家把两种液体混合在一起。",
       "c": [
         [
-          "at the chemist's",
-          "在药店"
-        ],
-        [
           "research chemist",
           "研究化学家"
+        ],
+        [
+          "at the chemist's",
+          "在药店"
         ]
       ],
       "m": "“药剂师、药店”是英式；美式用pharmacist",
@@ -149579,8 +149579,6 @@
       "for": [
         "adj. 第一流的；巨大的，高大的；令人喜爱的；好的"
       ],
-      "en": "I felt like a right wally when I pushed the pull door.",
-      "zh": "我推了那扇要拉的门，觉得自己真是个傻瓜。",
       "none": "没有合适的搭配"
     }
   ],
