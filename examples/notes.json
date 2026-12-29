@@ -71343,9 +71343,7 @@
         "debt bondage",
         "债役"
       ]
-    ],
-    "k": "use",
-    "m": "另可指性虐中的捆绑，注意语境。"
+    ]
   },
   "bonded": {
     "c": [
@@ -72476,9 +72474,7 @@
         "share the booty",
         "分赃"
       ]
-    ],
-    "k": "use",
-    "m": "俚语中还指臀部，使用时注意场合。"
+    ]
   },
   "booze": {
     "c": [
@@ -166757,12 +166753,12 @@
   "dirty": {
     "c": [
       [
-        "a dirty joke",
-        "下流笑话"
-      ],
-      [
         "dirty dishes",
         "脏碗碟"
+      ],
+      [
+        "dirty clothes",
+        "脏衣服"
       ],
       [
         "dirty work",
@@ -260930,9 +260926,7 @@
         "grope in the dark",
         "在黑暗中摸索"
       ]
-    ],
-    "k": "use",
-    "m": "另有“猥亵地乱摸”之意，指人时须注意。"
+    ]
   },
   "gross": {
     "c": [
@@ -287233,10 +287227,6 @@
     "k": "use",
     "m": "作形容词指沙哑或壮实，作名词指哈士奇"
   },
-  "hussey": {
-    "k": "diff",
-    "m": "Hussey 是姓氏；hussy 是贬义的“荡妇”。"
-  },
   "hustle": {
     "c": [
       [
@@ -296561,10 +296551,6 @@
       [
         "political impotency",
         "政治上的无能"
-      ],
-      [
-        "treat impotency",
-        "治疗阳痿"
       ]
     ],
     "k": "use",
@@ -352060,8 +352046,8 @@
         "有光泽的表面"
       ]
     ],
-    "k": "diff",
-    "m": "lustrous有光泽；lustful好色的"
+    "k": "spell",
+    "m": "lustre（光泽）去 e 加 -ous"
   },
   "lusty": {
     "c": [
@@ -388588,8 +388574,8 @@
         "热衷研究自然的人"
       ]
     ],
-    "k": "diff",
-    "m": "勿与 naturist（裸体主义者）混淆。"
+    "k": "spell",
+    "m": "natural（自然的）+ -ist（人）"
   },
   "naturalistic": {
     "c": [
@@ -401302,8 +401288,8 @@
         "隔夜燕麦"
       ],
       [
-        "sow one's wild oats",
-        "年轻时放荡不羁"
+        "a bowl of oats",
+        "一碗燕麦"
       ]
     ],
     "k": "diff",

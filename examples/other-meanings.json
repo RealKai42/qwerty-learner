@@ -46162,7 +46162,7 @@
         ]
       ],
       "k": "diff",
-      "m": "filter是过滤器；philtre是春药"
+      "m": "filter 过滤器；filler 填充物。"
     },
     {
       "for": [
@@ -68805,8 +68805,8 @@
           "随便乱说的话"
         ],
         [
-          "loose morals",
-          "放荡的品行"
+          "a loose translation",
+          "不严谨的翻译"
         ]
       ],
       "k": "spell",
@@ -118519,8 +118519,8 @@
     },
     {
       "for": [
-        "v./n. 脱光衣服;脱掉大部分衣服;扒光…的衣服;进行脱衣表演;表演脱衣舞;除去，剥去(一层);(尤指)剥光",
-        "脱衣，剥去"
+        "脱衣，剥去",
+        "v. & n. 脱光衣服;脱掉大部分衣服;扒光…的衣服;除去，剥去(一层);(尤指)剥光"
       ],
       "en": "He had to strip off his wet clothes immediately.",
       "zh": "他不得不立刻脱掉湿衣服。",
@@ -152799,6 +152799,31 @@
       ],
       "k": "use",
       "m": "指人迟迟不走，或气味、感觉久久不散。"
+    }
+  ],
+  "std": [
+    {
+      "for": [
+        "标准的缩写"
+      ],
+      "en": "You can use std::cout to print text on the screen.",
+      "zh": "你可以用这条语句把文字显示到屏幕上。",
+      "c": [
+        [
+          "std namespace",
+          "std 命名空间"
+        ],
+        [
+          "std::vector",
+          "标准库动态数组"
+        ],
+        [
+          "std dev",
+          "标准差（缩写）"
+        ]
+      ],
+      "k": "use",
+      "m": "std 是 standard（标准）的缩写。"
     }
   ]
 }
