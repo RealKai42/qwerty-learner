@@ -2,6 +2,7 @@ import { articleWordsPlugin } from './scripts/articleWords'
 import { examplesPlugin, notesPlugin } from './scripts/examples'
 import { introductionPlugin } from './scripts/introduction'
 import { meaningsPlugin } from './scripts/meanings'
+import { searchPagesPlugin } from './scripts/searchPages'
 import { wordLibraryPlugin } from './scripts/wordLibrary'
 import react from '@vitejs/plugin-react'
 import { promises as fs } from 'fs'
@@ -40,6 +41,7 @@ export default defineConfig(async ({ mode }) => {
       wordLibraryPlugin() as PluginOption,
       articleWordsPlugin() as PluginOption,
       introductionPlugin() as PluginOption,
+      searchPagesPlugin() as PluginOption,
       plainPreviewPlugin(),
       Icons({
         compiler: 'jsx',

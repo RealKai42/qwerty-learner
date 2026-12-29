@@ -10,9 +10,12 @@ const RELOADED_AT_KEY = 'pageReloadedAt'
 /** A page that fails again this soon after a reload is not fixed by another one, in milliseconds. */
 const RELOAD_INTERVAL = 60_000
 
-/** Every browser has its own words for a script or a style that did not arrive. */
+/**
+ * Every browser has its own words for a script or a style that did not arrive.
+ * A server that answers with the page in its place makes Safari speak of a MIME type.
+ */
 const isMissingFile = (error: unknown) =>
-  /dynamically imported module|importing a module script|preload css|loading (css )?chunk/i.test(
+  /dynamically imported module|importing a module script|preload css|loading (css )?chunk|valid javascript mime type/i.test(
     error instanceof Error ? error.message : '',
   )
 

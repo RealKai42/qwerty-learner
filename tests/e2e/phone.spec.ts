@@ -36,8 +36,7 @@ test.use(PHONE_OPTIONS)
 test('a new visitor types the first word after one tap', async ({ page }) => {
   await emulatePhone(page)
   await page.goto('/')
-  await expect(page).toHaveURL(/\/about\/$/)
-  await page.getByRole('main').getByRole('link', { name: '开始练习' }).first().click()
+  await page.getByRole('button', { name: '开始练习' }).click()
   await typePhoneWord(page, 'cancel')
   await expect.poll(() => readPhoneWord(page)).toBe('explosive')
 

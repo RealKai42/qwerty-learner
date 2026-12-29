@@ -349,7 +349,7 @@ test('the picture is painted in the fonts that come with it', async ({ page }) =
 })
 
 test.describe('in English', () => {
-  test.use({ locale: 'en-US' })
+  test.beforeEach(({ page }) => page.addInitScript(() => localStorage.setItem('interfaceLanguage', 'en')))
   test('the pictures have their words', async ({ page }) => {
     await recordTexts(page)
     const errors = await openAll(page)

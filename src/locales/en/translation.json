@@ -548,6 +548,7 @@
     "contact": "Want to add your link? Email "
   },
   "gallery": {
+    "tabTitle": "Dictionaries: CET, IELTS, TOEFL, GRE and schoolbooks",
     "continue": "Continue {{name}}",
     "practiced": "{{times}}×",
     "inProgress": "Word {{word}}",
@@ -941,6 +942,12 @@
     "autoPlayTipWithoutHotkey": "When off, click the speaker to hear a word"
   },
   "about": {
+    "welcome": {
+      "lead": "Free and open source, with meanings in Chinese. Just open it and type.",
+      "introduction": "About Qwerty Learner",
+      "hasRecords": "Practiced on a computer?",
+      "import": "Import a backup"
+    },
     "start": "Start practicing",
     "slogan": "Words learning and English muscle memory training software designed for keyboard workers",
     "freeFor": "Open source, non-profit, and free for {{days, number}} days."
@@ -1272,6 +1279,7 @@
     "showWord": "Show word {{number}}"
   },
   "article": {
+    "tabTitle": "Articles to type, in English and Chinese",
     "intro": "Choose an article, or paste some English of your own.",
     "goOn": "Go on",
     "own": "Pasted",

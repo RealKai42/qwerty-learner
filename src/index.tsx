@@ -1,3 +1,4 @@
+import CanonicalAddress from './components/CanonicalAddress'
 import Loading from './components/Loading'
 import PageErrorBoundary from './components/PageErrorBoundary'
 import PageShellRoute, { PageLoading, PageShell } from './components/PageShell'
@@ -28,6 +29,7 @@ import { dropFinishedChapterPlaces } from './utils/db/chapterPlaces'
 import { areResultsOpen } from './utils/openResults'
 import { loadPolyfills } from './utils/polyfills'
 import { isSupportLink } from './utils/supportLink'
+import { takeWelcome } from './utils/takeWelcome'
 import { REVIEW_PATH } from './utils/yearReview'
 import AutoSaveDialog from '@/components/BackupFolder/AutoSaveDialog'
 import AutoSaveWatcher from '@/components/BackupFolder/AutoSaveWatcher'
@@ -68,11 +70,14 @@ function Root() {
   const isPhone = useIsPhone()
   // For the styles of a phone, before the first paint.
   useLayoutEffect(() => void document.documentElement.classList.toggle('phone', isPhone), [isPhone])
+  // After the class above, and before the first paint of the app.
+  useLayoutEffect(takeWelcome, [])
   const isPhoneWidth = useIsPhoneWidth()
 
   return (
     <React.StrictMode>
       <BrowserRouter basename={REACT_APP_DEPLOY_ENV === 'pages' ? '/qwerty-learner' : ''}>
+        <CanonicalAddress />
         <PageErrorBoundary>
           <Suspense fallback={<Loading />}>
             {isSupportLink() ? (

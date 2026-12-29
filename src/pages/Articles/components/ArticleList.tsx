@@ -47,7 +47,7 @@ let leftFrom: { rowId: string; top: number } | undefined
 export default function ArticleList() {
   const { t } = useTranslation()
   const navigate = useNavigate()
-  useDocumentTitle(t('sentence.switch.articles'))
+  useDocumentTitle(t('article.tabTitle'))
   const { hasFailed, retry } = useArticleSaving()
   const data = useArticleListData()
 
@@ -240,6 +240,7 @@ function List({ data, onOpen }: ListProps) {
   return (
     <PageFrame
       title={t('sentence.switch.articles')}
+      tabTitle={t('article.tabTitle')}
       onClose={leave}
       actions={
         // Outside the part that scrolls, so that it is always there. Its keys lead to the list below.
