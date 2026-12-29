@@ -226,7 +226,7 @@ a{color:var(--brand);text-underline-offset:3px;text-decoration-color:var(--brand
 :focus-visible{outline:2px solid var(--ring);outline-offset:2px;border-radius:4px}
 .wrap{max-width:960px;margin:0 auto;padding:0 20px}
 header.wrap{display:flex;align-items:center;gap:24px;height:56px}
-header a{color:var(--muted-foreground);text-decoration:none;font-size:14px}
+header a{white-space:nowrap;color:var(--muted-foreground);text-decoration:none;font-size:14px}
 header a:hover{color:var(--foreground)}
 header .brand{display:flex;align-items:center;gap:10px;margin-right:auto;color:var(--foreground);font-weight:600;font-size:15px;white-space:nowrap}
 .crumbs{margin:28px 0 0;font-size:13px;color:var(--muted-foreground)}
@@ -247,7 +247,7 @@ h1 span,.chapter i span{display:inline-block}
 section{margin-top:48px}
 .books{margin:12px 0 0;padding:0;list-style:none}
 .books li{display:grid;grid-template-columns:13em 5em 1fr;gap:0 16px;padding:10px 0;border-top:1px solid var(--border);font-size:15px}
-.books span{color:var(--muted-foreground)}
+.books span{color:var(--muted-foreground);text-wrap:pretty}
 .books .count{text-align:right;font-variant-numeric:tabular-nums}
 .tools{position:sticky;top:0;z-index:1;margin-top:48px;background:var(--background);border-bottom:1px solid var(--border)}
 .tools .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;min-height:56px;padding-top:8px;padding-bottom:8px}
@@ -280,14 +280,19 @@ html:not(.js) .jump{display:none}
 .card:focus-visible{border-radius:12px}
 .card b{font-size:17px;font-weight:600}
 .card .count{color:var(--muted-foreground);font-size:14px;line-height:28px;font-variant-numeric:tabular-nums}
-.card .about,.card .samples{grid-column:1/-1;font-size:14px;color:var(--muted-foreground)}
-.card .samples{margin-top:6px;color:var(--secondary-foreground);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.card .about{grid-column:1/-1;text-wrap:pretty;font-size:14px;color:var(--muted-foreground)}
 .note{margin:24px 0 0;font-size:13px;color:var(--muted-foreground)}
 details{margin-top:12px;font-size:13px;color:var(--muted-foreground)}
 details ul{padding-left:1.4em}
 footer{margin-top:72px;border-top:1px solid var(--border);font-size:13px;color:var(--muted-foreground)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;padding-top:24px;padding-bottom:40px}
 footer a{color:inherit}
+@media screen and (min-width:761px){
+.chapter li{grid-template-rows:auto 1fr}
+.chapter .m{grid-area:1/3}
+.chapter b{grid-area:1/1}
+.chapter i{grid-area:1/2/3}
+}
 @media (max-width:760px){
 .top{margin-top:28px}
 .cards{grid-template-columns:1fr;gap:8px}
@@ -303,6 +308,13 @@ header.wrap{gap:18px}
 .jump span{position:absolute;clip-path:inset(50%)}
 .chapter li{grid-template-columns:auto 1fr;gap:0 12px}
 .chapter .m,.chapter p{grid-column:1/-1}
+}
+@media (max-width:359px){
+header.wrap{gap:12px}
+header .brand{gap:6px}
+.actions{gap:4px}
+.go{padding:0 14px}
+.actions button{padding:0 9px}
 }
 @page{margin:14mm 12mm}
 @media print{
@@ -592,9 +604,8 @@ const createWordListIndex = () => {
   const url = `${SITE}wordlist/`
   const renderCard = (address) => {
     const { dict, exam, introduction, isPhrases } = WORD_LISTS[address]
-    const { length, url: file } = dictionaries.get(dict)
-    const samples = readWords(file).slice(0, isPhrases ? 2 : 3)
-    return `<a class="card" href="../wordlist/${address}/"><b>${escapeHtml(exam)}</b><span class="count">${length} ${isPhrases ? '个' : '词'}</span><span class="about">${escapeHtml(introduction)}</span><span class="samples" lang="en">${samples.map(({ name }) => escapeHtml(name)).join(' · ')}</span></a>`
+    const { length } = dictionaries.get(dict)
+    return `<a class="card" href="../wordlist/${address}/"><b>${escapeHtml(exam)}</b><span class="count">${length} ${isPhrases ? '个' : '词'}</span><span class="about">${escapeHtml(introduction)}</span></a>`
   }
   return renderPage({
     title: `英语单词表：四六级、考研、雅思等 ${total} 份，可打印下载`,
