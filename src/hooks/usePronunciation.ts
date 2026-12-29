@@ -157,12 +157,20 @@ export default function usePronunciationSound(word: string, isLoop?: boolean, no
     sound?.stop()
   }, [sound])
 
+  /**
+   * Reads the word once more, for a mistake. A reading that is still going on, or still loading, is not cut off:
+   * several mistakes in a row would only play the beginning again and again.
+   */
+  const playAgain = useCallback(() => {
+    if (sound?.state() === 'loaded' && !sound.playing()) sound.play()
+  }, [sound])
+
   const hasFailed = src !== '' && failedSrc === src
   // Howler does not load a failed file again when it is played.
   const reload = useCallback(() => sound?.load(), [sound])
 
   /** `play` does nothing before the sound is there, which is one render after it is asked for. */
-  return { play, stop, isPlaying, hasFailed, reload, isReady: sound !== null }
+  return { play, playAgain, stop, isPlaying, hasFailed, reload, isReady: sound !== null }
 }
 
 /**

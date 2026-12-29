@@ -70,6 +70,8 @@ export const pronunciationConfigAtom = atomForConfig('pronunciation', {
   isLoop: false,
   /** Whether a hidden word is read aloud when it is its turn. The key and the button for it always work. */
   isAutoPlayInDictation: true,
+  /** Whether a word is read aloud again after a mistake in it. */
+  isAutoPlayAfterMistake: true,
   isTransRead: false,
   transVolume: 1,
   rate: 1,
