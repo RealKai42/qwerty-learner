@@ -1,4 +1,4 @@
-import type { DaySummary, PlanSettings, Session } from '@/utils/memorize'
+import type { CardWord, DaySummary, PlanSettings, Session } from '@/utils/memorize'
 import { loadSession, readSummary } from '@/utils/memorize'
 import { toDay } from '@/utils/review/schedule'
 import { useCallback, useEffect, useRef, useState } from 'react'
@@ -40,6 +40,15 @@ export function useSession(settings: PlanSettings, isReady: boolean, isPlaying: 
     return cancel
   }, [isReady, load, cancel])
 
+  /** Goes back to these words. Chosen again, they could be others, because more were asked than the day has. */
+  const reopen = useCallback(
+    (words: readonly CardWord[]) => {
+      cancel()
+      setSession((session) => session && { ...session, words: [...words], today: toDay(new Date()) })
+    },
+    [cancel],
+  )
+
   const day = session?.today
   useEffect(() => {
     if (isPlaying || day === undefined) return
@@ -50,5 +59,5 @@ export function useSession(settings: PlanSettings, isReady: boolean, isPlaying: 
     return () => document.removeEventListener('visibilitychange', onVisible)
   }, [isPlaying, day, load])
 
-  return { session, hasFailed, load, clear }
+  return { session, hasFailed, load, clear, reopen }
 }

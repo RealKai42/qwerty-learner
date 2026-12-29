@@ -43,7 +43,7 @@ export default function MemorizePage() {
   const setConfig = useSetAtom(memorizeConfigAtom)
   const settings = usePlanSettings(!isDirect)
   const [isPlaying, setIsPlaying] = useState(isDirect)
-  const { session, hasFailed, load, clear } = useSession(settings, useAreKnownWordsReady(), isPlaying)
+  const { session, hasFailed, load, clear, reopen } = useSession(settings, useAreKnownWordsReady(), isPlaying)
   const [progress, setProgress] = useState<string>()
 
   const takeBack = useTakeBack()
@@ -57,10 +57,9 @@ export default function MemorizePage() {
   const undoLast = async () => {
     if (!lastStep) return
     setLastStep(undefined)
-    clear()
     await takeBack(lastStep)
+    reopen(lastStep.queue)
     setIsPlaying(true)
-    load()
   }
   const more = async () => {
     const next = await load(true)

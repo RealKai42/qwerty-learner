@@ -24,6 +24,8 @@ export type StudiedWord = NamedWord & {
   isWanted?: boolean
   /** The last answer of today on a card. */
   today?: { isRecalled: boolean; askedAs: AskedAs; isFirstDay: boolean }
+  /** What the typing from memory in a chapter has done of the work of today: a new word, or one that was due. */
+  dictated?: 'new' | 'review'
 }
 
 export type PlanWord = NamedWord & {
@@ -128,8 +130,12 @@ export function makePlan({ studied, fresh, today, newPerDay, isMore = false }: P
   const due = sortDue(studied, today)
   const met = sortMet(studied, today)
   const answered = studied.filter((word) => word.today)
-  const newToday = answered.filter((word) => word.today?.isFirstDay).length
-  const reviewedToday = answered.length - newToday
+  // A word that was typed from memory in a chapter is done too. When it was wrong, it comes back tomorrow and not today.
+  const dictated = studied.filter((word) => !word.today && word.dictated)
+  const isNewToday = ({ today, dictated }: StudiedWord) => (today ? today.isFirstDay : dictated === 'new')
+  const doneToday = [...answered, ...dictated]
+  const newToday = doneToday.filter(isNewToday).length
+  const reviewedToday = doneToday.length - newToday
 
   const maxReviews = newPerDay * REVIEWS_PER_NEW_WORD
   const newWords = countNewWords(newPerDay, due.length + reviewedToday)

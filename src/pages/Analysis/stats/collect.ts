@@ -11,6 +11,7 @@ import type { IChapterRecord, IWordRecord, LetterMistakes } from '@/utils/db/rec
 import type { WordKeys } from '@/utils/db/sentences'
 import type { GivenAnswer } from '@/utils/memorize/answers'
 import { readGivenAnswers } from '@/utils/memorize/answers'
+import { readForgottenDays } from '@/utils/memorize/forgottenDays'
 import { getCurrentName } from '@/utils/renamedWords'
 import type { WordSchedule } from '@/utils/review/schedule'
 import { addRecord, correctTime, getScheduleKey, toDay } from '@/utils/review/schedule'
@@ -228,7 +229,11 @@ class WordCollector {
   private stages: [number, number, number] = [0, 0, 0]
   private week?: number
 
-  constructor(private stats: Stats) {}
+  /** `forgottenDays` has the days on which each English word was on a card, see `readForgottenDays`. */
+  constructor(
+    private stats: Stats,
+    private forgottenDays: ReadonlyMap<string, ReadonlyMap<number, boolean>>,
+  ) {}
 
   /**
    * An answer on a card. It says how well the user knows the word, and that they were here, but nothing about their typing.
@@ -241,7 +246,7 @@ class WordCollector {
     dayStats.answers += 1
     getOrCreate(dayStats.chapters, dict, () => new Set()).add(-1)
     this.moveTo(day)
-    this.follow({ word, dict, timeStamp, wrongCount: 0, isPeeked: !isRecalled }, dayStats)
+    this.follow({ word, dict, timeStamp, wrongCount: 0, isPeeked: !isRecalled }, dayStats, day)
   }
 
   add(record: IWordRecord) {
@@ -267,7 +272,7 @@ class WordCollector {
     stats.letterCount += record.timing.length === letterCount - 1 ? letterCount : record.timing.length
 
     this.moveTo(day)
-    const old = this.follow({ ...record, word }, dayStats)
+    const old = this.follow({ ...record, word }, dayStats, day)
     if (old && day > old.lastDay) {
       const recall = stats.recall[GAP_LIMITS.findIndex((limit) => day - old.lastDay <= limit)]
       recall.total += 1
@@ -282,14 +287,14 @@ class WordCollector {
   }
 
   /** Returns what was known about the word before. */
-  private follow(record: Parameters<typeof addRecord>[1], dayStats: DayStats): WordSchedule | undefined {
+  private follow(record: Parameters<typeof addRecord>[1], dayStats: DayStats, day: number): WordSchedule | undefined {
     const { word, dict } = record
     // A dictionary that was removed has no language any more. Its words stay with the English ones, as in the error book.
     const language: LanguageType = idDictionaryMap[dict]?.language ?? 'en'
     const key = getScheduleKey(language, word)
     const old = this.words.get(key)
     if (!old) dayStats.newWordCount += 1
-    const schedule = addRecord(old, record, language)
+    const schedule = addRecord(old, record, language, language === 'en' ? this.forgottenDays.get(word)?.get(day) : undefined)
     this.words.set(key, schedule)
     if (old) this.stages[getStage(old)] -= 1
     this.stages[getStage(schedule)] += 1
@@ -340,10 +345,10 @@ function addChapter(
 export async function collectStats(year?: number): Promise<Stats> {
   const isCounted = (timeStamp: number) => year === undefined || new Date(timeStamp * 1000).getFullYear() === year
   const stats = createStats()
-  const collector = new WordCollector(stats)
 
   // Both kinds of records come in the order of the time. Without the database of the cards, the rest is still there.
   const answers = readGivenAnswers(await readAllCards().catch(() => [])).filter(({ timeStamp }) => isCounted(timeStamp))
+  const collector = new WordCollector(stats, readForgottenDays(answers))
   let nextAnswer = 0
   const addAnswersUntil = (time: number) => {
     while (nextAnswer < answers.length && answers[nextAnswer].timeStamp <= time) collector.addAnswer(answers[nextAnswer++])

@@ -1,13 +1,16 @@
 import type { WordSchedule } from './schedule'
-import { addRecord, correctTime, countStreak, getScheduleKey, sortDueWords, toDay } from './schedule'
+import { addRecord, correctTime, countStreak, getScheduleKey, getStep, sortDueWords, toDay } from './schedule'
 import { loadPracticeWords } from '@/pages/ErrorBook/loadPracticeWords'
 import { isTakenOut } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { PracticeWord } from '@/store/wordBookAtom'
 import type { LanguageType } from '@/typings'
 import { db } from '@/utils/db'
+import { readCards } from '@/utils/db/cards'
 import { isKnownWord } from '@/utils/db/known-words'
 import type { IWordRecord } from '@/utils/db/record'
+import { readGivenAnswers } from '@/utils/memorize/answers'
+import { readForgottenDays } from '@/utils/memorize/forgottenDays'
 import type { WordHistory } from '@/utils/memorize/schedule'
 import { addPractice } from '@/utils/memorize/schedule'
 import { getAllNames, getCurrentName } from '@/utils/renamedWords'
@@ -27,6 +30,8 @@ type Schedule = {
   words: Map<string, WordSchedule>
   /** What the practice says about the English words, for the cards. */
   histories: Map<string, WordHistory>
+  /** Whether each English word had a mistake, or a look at the answer, on each day of its practice. */
+  failures: Map<string, Map<number, boolean>>
   practiceDays: Set<number>
   lastId: number
   lastTime?: number
@@ -35,7 +40,14 @@ type Schedule = {
 
 type SavedRecord = IWordRecord & { id: number }
 
-const createSchedule = (): Schedule => ({ words: new Map(), histories: new Map(), practiceDays: new Set(), lastId: 0, recordCount: 0 })
+const createSchedule = (): Schedule => ({
+  words: new Map(),
+  histories: new Map(),
+  failures: new Map(),
+  practiceDays: new Set(),
+  lastId: 0,
+  recordCount: 0,
+})
 
 let schedule = createSchedule()
 let pendingRead: Promise<unknown> = Promise.resolve()
@@ -58,8 +70,11 @@ async function readNewRecords() {
       const word = getCurrentName(record.dict, record.word)
       const key = getScheduleKey(language, word)
       schedule.words.set(key, addRecord(schedule.words.get(key), { ...record, word, timeStamp }, language))
-      if (language === 'en')
-        schedule.histories.set(word, addPractice(schedule.histories.get(word), record, toDay(new Date(timeStamp * 1000))))
+      if (language !== 'en') return
+      const day = toDay(new Date(timeStamp * 1000))
+      schedule.histories.set(word, addPractice(schedule.histories.get(word), record, day))
+      const failures = schedule.failures.get(word) ?? new Map<number, boolean>()
+      schedule.failures.set(word, failures.set(day, failures.get(day) === true || record.wrongCount > 0 || !!record.isPeeked))
     })
     if (records.length < CHUNK_LENGTH) return
   }
@@ -99,8 +114,19 @@ const REMEMBERED_STEP = 2
 
 /** The words, see `getScheduleKey`, that were right again on several days since the last mistake. */
 export async function readRememberedWords(): Promise<Set<string>> {
-  const { words } = await getSchedule()
-  return new Set(Array.from(words).flatMap(([key, { step }]) => (step >= REMEMBERED_STEP ? [key] : [])))
+  const [{ words, failures }, cards] = await Promise.all([getSchedule(), readCards().catch(() => [])])
+  // A forgotten card is a mistake too, and a remembered one is practice, though only the typing is in the records above.
+  const steps = new Map(Array.from(words, ([key, { step }]) => [key, step]))
+  readForgottenDays(readGivenAnswers(cards)).forEach((days, word) => {
+    const typed = failures.get(word)
+    // Only a word with a mistake in its typing has a place among the mistakes.
+    if (!typed) return
+    // As in the statistics, the card counts more than the typing on the same day.
+    const all = new Map([...Array.from(typed), ...Array.from(days)])
+    const inOrder = Array.from(all, ([day, hasFailed]) => ({ day, hasFailed })).sort((a, b) => a.day - b.day)
+    steps.set(getScheduleKey('en', word), getStep(inOrder))
+  })
+  return new Set(Array.from(steps).flatMap(([key, step]) => (step >= REMEMBERED_STEP ? [key] : [])))
 }
 
 type SavedReview = {

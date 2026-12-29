@@ -64,6 +64,14 @@ function getState(word: string, results: DayResult[]): CardState | undefined {
   return known.state
 }
 
+/** What the typing from memory of today has done for the plan. A word that was not due yet is no work of today. */
+function readDictated(results: DayResult[], today: number): StudiedWord['dictated'] {
+  if (results[results.length - 1]?.day !== today) return undefined
+  const before = replay(results.slice(0, -1))
+  if (!before) return 'new'
+  return before.dueDay <= today ? 'review' : undefined
+}
+
 /** How long the words are worked on at once, in ms, so that the keys of a long-time user do not wait. */
 const WORK_TIME = 12
 
@@ -94,6 +102,7 @@ async function readStudied(today: number) {
       otherDicts,
       ...rest,
       state: getState(word, results),
+      dictated: last ? undefined : readDictated(results, today),
       today: last && { isRecalled: last.isRecalled, askedAs: last.askedAs, isFirstDay: results[0].day >= today },
     })
   }

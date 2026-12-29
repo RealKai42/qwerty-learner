@@ -213,6 +213,16 @@ test.describe('the words of a day', () => {
     expect(plan.newCount).toBe(3)
   })
 
+  test('what was typed from memory in a chapter today is taken off, and a wrong one waits until tomorrow', () => {
+    const typed = (word: string, dictated: StudiedWord['dictated']) => ({ ...due(word, TODAY, TODAY + 1), dictated })
+    const studied = [typed('new', 'new'), typed('due', 'review'), typed('early', undefined)]
+    const plan = makePlan({ studied, fresh, today: TODAY, newPerDay: 5 })
+    expect(plan).toMatchObject({ newCount: 4, reviewCount: 0 })
+    const reviewed = Array.from({ length: 34 }, (_, i) => typed(`done${i}`, 'review'))
+    const more = [due('a', TODAY - 3), due('b', TODAY - 3)]
+    expect(makePlan({ studied: [...reviewed, ...more], fresh, today: TODAY, newPerDay: 5 })).toMatchObject({ reviewCount: 1, leftCount: 1 })
+  })
+
   test('after a chapter, the due words come before the copied ones, without those of the chapter or of the cards of today', () => {
     const studied = [
       met('copied', TODAY - 2),

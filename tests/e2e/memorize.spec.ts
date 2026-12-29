@@ -302,6 +302,25 @@ test.describe('a key or a click too many', () => {
     await answer(page, 'remote', true)
     await expect(page.getByText('0 个一次就想起来')).toBeVisible()
   })
+
+  test('the last answer of the extra words can be taken back', async ({ page }) => {
+    await openWith(page, {}, { memorizeConfig: { newPerDay: 5, goal: 'spell', source: 'dict', hasStarted: true } })
+    await begin(page)
+    for (const name of WORDS.slice(0, 5)) await answer(page, name, true)
+    await press(page, '再来 10 个')
+    for (const name of WORDS.slice(5)) await answer(page, name, true)
+    for (let i = WORDS.length - 5; i < 10; i++) {
+      await expect(page.getByText(`${i + 1} / 10`)).toBeVisible()
+      await page.keyboard.press(' ')
+      await page.keyboard.press('j')
+    }
+    await expect(page.getByRole('heading', { name: '今天的 15 个词记完了' })).toBeVisible()
+    const last = (await cards(page)).sort((a, b) => (`${a.id}` < `${b.id}` ? 1 : -1))[0].word as string
+    await press(page, '撤销最后一个')
+    await expect(page.getByText('1 / 1')).toBeVisible()
+    await answer(page, last, true)
+    await expect(page.getByRole('heading', { name: '今天的 15 个词记完了' })).toBeVisible()
+  })
 })
 
 test.describe('the new words come from where the user says', () => {
@@ -364,6 +383,37 @@ test.describe('the statistics know the cards', () => {
     await expect(page.getByRole('button', { name: /^待巩固/ })).toContainText('1')
     await expect(page.getByRole('button', { name: /^在记/ })).toContainText('0')
   })
+
+  test('a slip in a word that was right on the card does not make it a forgotten one', async ({ page }) => {
+    await openWith(page, { cards: familiar('cancel') }, {}, '/memorize?review')
+    await isAsked(page)
+    await page.keyboard.type('x')
+    await page.waitForTimeout(700)
+    await page.keyboard.type('cancel', { delay: 30 })
+    await expect(page.getByText(/^打对了，\d+ 天后再来$/)).toBeVisible()
+    await expect.poll(async () => (await readData(page)).wordRecords).toMatchObject([{ word: 'cancel', wrongCount: 1 }])
+    await page.goto('/analysis')
+    await expect(page.getByRole('button', { name: /^在记/ })).toContainText('1')
+    await expect(page.getByRole('button', { name: /^待巩固/ })).toContainText('0')
+  })
+})
+
+test('the words that were typed from memory in a chapter today are part of the work of the day', async ({ page }) => {
+  const typed = { dictation: 'hideAll' }
+  await openWith(page, {
+    cards: [cardRecord('remote', daysAgo(4)), cardRecord('salary', daysAgo(4)), cardRecord('pretend', daysAgo(1))],
+    wordRecords: [
+      ...WORDS.slice(0, 5).map((name) => wordRecord(name, daysAgo(3))),
+      // Three that were only copied before, one of them wrong now, one that is due, and one that is not due yet.
+      ...['cancel', 'explosive'].map((name) => wordRecord(name, now() - 9, typed)),
+      wordRecord('numerous', now() - 8, { ...typed, wrongCount: 5 }),
+      wordRecord('remote', now() - 7, typed),
+      wordRecord('pretend', now() - 6, typed),
+      // In view, so it says nothing.
+      wordRecord('govern', now() - 5),
+    ],
+  })
+  await expect(page.getByText('复习 1 个 · 新词 7 个')).toBeVisible()
 })
 
 test('a clock that was a year ahead does not use up the new words', async ({ page }) => {
