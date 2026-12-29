@@ -5,6 +5,7 @@ import { PageLoading } from '@/components/PageShell'
 import ToIntroduction from '@/components/ToIntroduction'
 import {
   AnalysisPage,
+  DailyWordsPage,
   ErrorBookPage,
   GalleryPage,
   KnownWordsPage,
@@ -49,6 +50,7 @@ export function renderPhoneRoutes() {
       <Route path="/mobile" element={<ToIntroduction />} />
       <Route path="/sentences" element={<PhoneSentencePage />} />
       <Route path="/articles" element={<PhoneArticlesPage />} />
+      <Route path="/daily-words" element={<DailyWordsPage />} />
       <Route element={<Shell />}>
         <Route path="/gallery" element={<GalleryPage />} />
         <Route path="/error-book" element={<ErrorBookPage />} />

@@ -29,7 +29,10 @@ import {
   readSettings,
 } from '@/store/backupStateAtom'
 import { rememberChapterPlaces } from '@/store/chapterPlaces'
+import { mergeClueRoundsAtom, readRounds } from '@/store/clueGuessAtom'
 import { showNotice } from '@/store/noticeAtom'
+import type { Rounds } from '@/utils/clueGuess/rounds'
+import { findNewRounds, parseRounds } from '@/utils/clueGuess/rounds'
 import { resetSchedule } from '@/utils/review'
 import { getDefaultStore } from 'jotai'
 
@@ -73,7 +76,17 @@ async function readExtras<T>(readDicts: () => Promise<T>) {
     readDicts(),
     readPlaces(),
   ])
-  return { wordBook, knownWords, sentences, articles, customDicts, ...places, settings: readSettings(), exportedAt: Date.now() }
+  return {
+    wordBook,
+    knownWords,
+    sentences,
+    articles,
+    customDicts,
+    clueGuess: readRounds(),
+    ...places,
+    settings: readSettings(),
+    exportedAt: Date.now(),
+  }
 }
 
 export async function exportDatabase(callback: (exportProgress: ExportProgress) => boolean) {
@@ -116,6 +129,8 @@ export type Backup = {
   sentences: ISentenceRecord[]
   articles: ArticleBackup
   customDicts: CustomDictBackup
+  /** The guessed words. Empty in an older backup. */
+  clueGuess: Rounds
   /** Missing in a backup from before the places and settings were part of it. */
   state?: BackupState
   /** In milliseconds. Missing in an older backup. */
@@ -166,6 +181,7 @@ export async function readBackup(file: File): Promise<Backup> {
     sentences: parseSentences(content.sentences),
     articles: parseArticles(content.articles),
     customDicts,
+    clueGuess: parseRounds(content.clueGuess),
     state: parseBackupState(content, new Set(customDicts.dicts.map((dict) => dict.id))),
     exportedAt: typeof content.exportedAt === 'number' ? content.exportedAt : undefined,
   }
@@ -181,10 +197,20 @@ export type MergePreview = RecordCounts & {
   /** The ones that the user has pasted. */
   newArticles: number
   customDicts: CustomDictPreview
+  /** The rounds of guessed words. */
+  newClueRounds: number
 }
 
 /** What the backup would bring, without changing anything. */
-export async function previewMerge({ records, wordBook, knownWords, sentences, articles, customDicts }: Backup): Promise<MergePreview> {
+export async function previewMerge({
+  records,
+  wordBook,
+  knownWords,
+  sentences,
+  articles,
+  customDicts,
+  clueGuess,
+}: Backup): Promise<MergePreview> {
   const countMissing = async (table: typeof wordBookDB.words, entries: IWordBookEntry[]) => {
     const keys = new Set((await table.toCollection().primaryKeys()).map((key) => JSON.stringify(key)))
     return new Set(entries.map((entry) => JSON.stringify(entryKey(entry.language, entry))).filter((key) => !keys.has(key))).size
@@ -206,6 +232,7 @@ export async function previewMerge({ records, wordBook, knownWords, sentences, a
     newSentences: missingSentences.length + missingArticles.sentenceCount,
     newArticles: missingArticles.articleCount,
     customDicts: await previewCustomDicts(customDicts),
+    newClueRounds: Object.keys(findNewRounds(readRounds(), clueGuess)).length,
   }
 }
 
@@ -278,6 +305,9 @@ export async function mergeBackup(backup: Backup, { isTakingPlace, isTakingSetti
     const mergedDicts = await mergeCustomDictBackup(backup.customDicts)
     if (mergedDicts.undo) undos.push(mergedDicts.undo)
 
+    const undoClueRounds = store.set(mergeClueRoundsAtom, backup.clueGuess)
+    if (undoClueRounds) undos.push(undoClueRounds)
+
     if (backup.state) {
       const state = withNewIds(backup.state, wordIds)
       const restoreChapterPlaces = rememberChapterPlaces()
@@ -343,6 +373,7 @@ export async function previewBackups(backups: Backup[]): Promise<MergePreview> {
       records: uniqueById(backups.flatMap(({ articles }) => articles.records)),
     },
     customDicts: uniteCustomDicts(backups.map(({ customDicts }) => customDicts)),
+    clueGuess: backups.reduce<Rounds>((all, { clueGuess }) => ({ ...all, ...findNewRounds(all, clueGuess) }), {}),
   })
 }
 

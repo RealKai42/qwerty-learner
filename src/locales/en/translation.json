@@ -781,7 +781,8 @@
       "undoFailed": "The merge is not completely undone. Please try again.",
       "invalidFile": "“{{file}}” could not be read. Choose a backup file saved from here (.gz). Your current data has not changed.",
       "importFailed": "The merge did not finish. Your records are all still here. Please try again.",
-      "withoutDicts": "Your own dictionaries could not be read. This backup has your records, but not the dictionaries."
+      "withoutDicts": "Your own dictionaries could not be read. This backup has your records, but not the dictionaries.",
+      "newClueRounds": "Rounds of the daily five to add: {{total}}."
     },
     "sound": {
       "word": "Word pronunciation",
@@ -1114,7 +1115,8 @@
     "wordBook": "Saved",
     "statistics": "Stats",
     "wordList": "List",
-    "yearReview": "Year"
+    "yearReview": "Year",
+    "dailyWords": "Daily 5"
   },
   "sentence": {
     "switch": {
@@ -1647,5 +1649,88 @@
         "detail": "It uses the records of that computer. Copy this link to open the page there."
       }
     }
+  },
+  "dailyWords": {
+    "title": "Daily Five",
+    "place": "Word {{number}} of {{total}}",
+    "more": "More words",
+    "menu": {
+      "new": "Guess the word from its phrases",
+      "started": "Go on with today's words",
+      "done": "Done for today. There is more to play"
+    },
+    "tier": {
+      "label": "Difficulty",
+      "easy": "Easy",
+      "standard": "Standard",
+      "hard": "Hard",
+      "easyDetail": "Two phrases, and four words to choose from",
+      "standardDetail": "With the Chinese and the first letter",
+      "hardDetail": "Only English, from the least common use on",
+      "current": "Difficulty: {{name}}"
+    },
+    "start": {
+      "easy": "Which word fits into all of the gaps?",
+      "standard": "The gaps are the same word. Here is its first letter",
+      "hard": "Think of the word in the gap, and type it"
+    },
+    "take": {
+      "clue": "Another phrase",
+      "translation": "Show the Chinese",
+      "sentence": "Show a sentence",
+      "letters": "Half of the letters",
+      "options": "Four choices",
+      "translationAndLetter": "Chinese and first letter",
+      "answer": "Show the answer"
+    },
+    "given": {
+      "clue": "Here is another phrase",
+      "translation": "Here is the Chinese",
+      "sentence": "Here is a sentence",
+      "letters": "Here are half of the letters",
+      "options": "Choose one of these four",
+      "translationAndLetter": "Here are the Chinese and the first letter"
+    },
+    "wrong": "It is not {{word}}.",
+    "alsoFits": "{{word}} fits too, but it is another word.",
+    "tryAgain": "Try again",
+    "spelling": "Almost. Check the spelling: {{letters}}",
+    "check": "Check",
+    "erase": "Delete",
+    "keySpace": "Space",
+    "gap": "A gap of {{total}} letters",
+    "tried": "Words you tried",
+    "options": "Choose one of four words",
+    "guessedAtOnce": "Without a single hint",
+    "missed": "One to remember",
+    "otherUse": "Another use",
+    "next": "Next word",
+    "showResults": "Results",
+    "result": {
+      "title": "{{count}} guessed",
+      "detail": "{{tier}}, hints used: {{hints}}.",
+      "tryHarder": "Too easy? Try \"{{tier}}\" next time.",
+      "tryEasier": "If that was hard, try \"{{tier}}\".",
+      "noHint": "No hint",
+      "missed": "Not guessed",
+      "addWord": "Add to word book",
+      "added": "Added",
+      "addLabel": "Add {{word}} to the word book",
+      "removeLabel": "Remove {{word}} from the word book",
+      "tomorrow": "Five new words come tomorrow. Until then, there are more words of CET-4.",
+      "newDay": "It is a new day, with five new words.",
+      "today": "Today's five words",
+      "allPlayed": "You have played all the words. Come back tomorrow.",
+      "more": "Five more",
+      "copy": "Copy the result",
+      "copied": "Copied, without the answers",
+      "copyFailed": "It could not be copied",
+      "copyText": "{{title}} · {{tier}}\n{{count}}/{{total}} guessed, hints used: {{hints}}\n{{marks}}",
+      "hints": "Hints: {{count}}",
+      "detailNone": "{{tier}}."
+    },
+    "loadFailed": "The words could not be loaded",
+    "loadFailedDetail": "Check the connection, and try again.",
+    "guessed": "Guessed. Hints used: {{count}}"
   }
 }
