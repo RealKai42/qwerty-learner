@@ -300,11 +300,16 @@ function List({ data, onOpen }: ListProps) {
           {last && !isSearching && (
             <section aria-label={t('article.goOn')} className="mt-7">
               <h2 className={`mb-2.5 ${HEADING}`}>{t('article.goOn')}</h2>
-              <div className="flex items-center gap-1.5 rounded-lg border border-border px-1.5 py-0.5">
+              <div
+                className={`relative flex items-center gap-2 rounded-lg border border-input transition-colors hover:border-input-hover hover:bg-accent has-[[data-row]:active]:bg-accent-press ${
+                  last.text ? 'pr-2' : 'pr-4'
+                }`}
+              >
+                {/* The whole card is the button, but for what is on top of it. */}
                 <button
                   type="button"
                   data-row
-                  className={ROW}
+                  className="flex min-w-0 flex-1 items-center py-3.5 pr-2 pl-4 text-left after:absolute after:-inset-px after:rounded-lg focus:outline-hidden focus-visible:after:ring-2 focus-visible:after:ring-ring"
                   onClick={goOn}
                   onPointerEnter={() => preloadArticle(last.id)}
                   onFocus={() => preloadArticle(last.id)}
@@ -314,11 +319,11 @@ function List({ data, onOpen }: ListProps) {
                   )}
                 </button>
                 {/* The same as the row, for those who look for a button. */}
-                <Button type="button" tabIndex={-1} className="gap-2" onClick={goOn}>
+                <Button type="button" tabIndex={-1} className="relative gap-2" onClick={goOn}>
                   {t('article.goOn')}
                   <Kbd isOnColor>Enter</Kbd>
                 </Button>
-                {renderMenu(last)}
+                {last.text && <div className="relative">{renderMenu(last)}</div>}
               </div>
             </section>
           )}

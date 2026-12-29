@@ -181,7 +181,9 @@ function List({ data }: { data: ArticleListData }) {
                     </span>
                     <span className="block truncate text-[13px] leading-5 text-muted-foreground">{getPlace(last)}</span>
                   </span>
-                  <span className="shrink-0 rounded-lg bg-primary px-3.5 py-2 text-[15px] font-medium text-white">{t('article.goOn')}</span>
+                  <span className="flex h-8 shrink-0 items-center rounded-full bg-primary px-3 text-[15px] font-medium text-primary-foreground">
+                    {t('article.goOn')}
+                  </span>
                 </button>
                 {last.text && renderMore(last)}
               </section>
