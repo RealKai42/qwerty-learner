@@ -1,5 +1,5 @@
 import Tooltip from '@/components/Tooltip'
-import { TOOL_BUTTON, TOOL_ICON, TOOL_LABEL, TOOL_OFF, TOOL_ON } from '@/components/ui/styles'
+import { TOOL_BUTTON, TOOL_ICON, TOOL_OFF, TOOL_ON } from '@/components/ui/styles'
 import { chapterReviewAtom } from '@/store'
 import { canAutoReviewAtom, isAutoReviewAtom } from '@/store/autoReviewAtom'
 import { blurUnlessTabbed } from '@/utils/hotkeys'
@@ -31,7 +31,8 @@ export default function AutoReviewSwitch() {
         aria-label={t('autoReview.title')}
       >
         <IconAutoReview className={TOOL_ICON} />
-        <span className={TOOL_LABEL}>{t('autoReview.title')}</span>
+        {/* The buttons that were here before keep their names in a window that has no room for all. */}
+        <span className="hidden xl:inline">{t('autoReview.title')}</span>
       </button>
     </Tooltip>
   )
