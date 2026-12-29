@@ -275,30 +275,47 @@ test('a tab from before a release gets the new files by itself, once', async ({ 
   expect(loads).toBe(1)
 })
 
-test('Safari gets the new files too when the server answers with the page in place of an old script', async ({ page }) => {
-  await page.goto('/')
-  await expect.poll(() => readWord(page)).toBe('cancel')
-  let isOld = true
-  let reloads = 0
-  await page.route('**/assets/**/*.js', (route) =>
-    isOld
-      ? route.fulfill({
-          contentType: 'text/javascript',
-          // The files of a new release have other names. Here they have the same, so the browser must not keep the old one.
-          headers: { 'cache-control': 'no-store' },
-          body: `throw new TypeError("'text/html' is not a valid JavaScript MIME type for module script '${route.request().url()}'.")`,
-        })
-      : route.continue(),
-  )
-  await page.route('**/analysis', (route) => {
-    reloads++
-    isOld = false
-    return route.continue()
+for (const [name, contentType, body] of [
+  // What a server does that answers every address with the app. Every browser says it in its own words.
+  ['the page', 'text/html', '<!doctype html><title>Qwerty Learner</title>'],
+  // What Safari says then.
+  [
+    'the error of Safari',
+    'text/javascript',
+    `throw new TypeError("'text/html' is not a valid JavaScript MIME type for module script 'http://127.0.0.1/old.js'.")`,
+  ],
+]) {
+  test(`a tab from before a release gets the new files when it gets ${name} for an old script`, async ({ page }) => {
+    const log: string[] = []
+    page.on('console', (message) => log.push(`${message.type()}: ${message.text()}`))
+    page.on('response', (response) => {
+      if (/\.js$|analysis$/.test(response.url())) log.push(`${response.status()} ${response.url()} ${response.headers()['content-type']}`)
+    })
+    await page.goto('/')
+    await expect.poll(() => readWord(page)).toBe('cancel')
+    await page.route('**/assets/**/*.js', (route) => route.fulfill({ contentType, body }))
+    // The files of the new release have other addresses, so a browser cannot take an old one that it has kept.
+    await page.route('**/new-release/assets/**', async (route) => {
+      await route.fulfill({ response: await route.fetch({ url: route.request().url().replace('/new-release', '') }) })
+    })
+    let reloads = 0
+    await page.route('**/analysis', async (route) => {
+      reloads += 1
+      const response = await route.fetch()
+      await route.fulfill({ response, body: (await response.text()).replaceAll('"./assets/', '"./new-release/assets/') })
+    })
+    await page.getByRole('link', { name: '查看数据统计' }).click()
+    try {
+      await expect(page.getByRole('heading', { name: '数据统计' })).toBeVisible()
+    } catch (error) {
+      log.push(`storage: ${await page.evaluate(() => JSON.stringify(sessionStorage))}`, `page: ${await page.locator('body').innerText()}`)
+      // GitHub shows this beside the test, where the browser is one that few people have.
+      console.log(`\n::error title=${test.info().project.name}, ${name}::${log.join('%0A').replace(/\n/g, '%0A')}`)
+      throw error
+    }
+    expect(reloads).toBe(1)
   })
-  await page.getByRole('link', { name: '查看数据统计' }).click()
-  await expect(page.getByRole('heading', { name: '数据统计' })).toBeVisible()
-  expect(reloads).toBe(1)
-})
+}
 
 test('the footer names its icons for the mouse and the keyboard', async ({ page }) => {
   await page.goto('/')
