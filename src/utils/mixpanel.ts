@@ -2,6 +2,7 @@ import type { TypingState } from '@/pages/Typing/store/type'
 import {
   currentChapterAtom,
   currentDictInfoAtom,
+  isListeningAtom,
   isOpenDarkModeAtom,
   keySoundsConfigAtom,
   phoneticConfigAtom,
@@ -115,6 +116,7 @@ export function recordDonationAction(event: DonationEvent) {
  */
 export type ModeInfo = {
   modeDictation: boolean
+  modeListening: boolean
   modeDark: boolean
   modeShuffle: boolean
 
@@ -163,6 +165,7 @@ export function useMixPanelWordLogUploader(typingState: TypingState) {
   const pronunciationConfig = useAtomValue(pronunciationConfigAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
   const wordDictationConfig = useAtomValue(wordDictationConfigAtom)
+  const isListening = useAtomValue(isListeningAtom)
 
   const wordLogUploader = useCallback(
     (wordLog: { headword: string; timeStart: string; timeEnd: string; countInput: number; countCorrect: number; countTypo: number }) => {
@@ -172,6 +175,7 @@ export function useMixPanelWordLogUploader(typingState: TypingState) {
         chapter: (currentChapter + 1).toString(),
         wordlist: dictName,
         modeDictation: wordDictationConfig.isOpen,
+        modeListening: isListening,
         modeDark: isDarkMode,
         modeShuffle: randomConfig.isOpen,
         enabledKeyboardSound: keySoundsConfig.isOpen,
@@ -193,6 +197,7 @@ export function useMixPanelWordLogUploader(typingState: TypingState) {
       pronunciationConfig.type,
       randomConfig.isOpen,
       wordDictationConfig.isOpen,
+      isListening,
     ],
   )
 
@@ -209,6 +214,7 @@ export function useMixPanelChapterLogUploader(typingState: TypingState) {
   const pronunciationConfig = useAtomValue(pronunciationConfigAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
   const wordDictationConfig = useAtomValue(wordDictationConfigAtom)
+  const isListening = useAtomValue(isListeningAtom)
 
   const chapterLogUploader = useCallback(() => {
     const props: ChapterLogUpload = {
@@ -220,6 +226,7 @@ export function useMixPanelChapterLogUploader(typingState: TypingState) {
       chapter: (currentChapter + 1).toString(),
       wordlist: dictName,
       modeDictation: wordDictationConfig.isOpen,
+      modeListening: isListening,
       modeDark: isDarkMode,
       modeShuffle: randomConfig.isOpen,
       enabledKeyboardSound: keySoundsConfig.isOpen,
@@ -240,6 +247,7 @@ export function useMixPanelChapterLogUploader(typingState: TypingState) {
     pronunciationConfig.type,
     randomConfig.isOpen,
     wordDictationConfig.isOpen,
+    isListening,
   ])
   return chapterLogUploader
 }

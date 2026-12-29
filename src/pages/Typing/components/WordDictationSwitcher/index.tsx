@@ -20,7 +20,8 @@ export default function WordDictationSwitcher() {
   const setWordDictationConfig = useSetAtom(wordDictationConfigAtom)
   const hotkey = useAtomValue(hotkeyConfigAtom).toggleDictation
   const isPronunciationOpen = useAtomValue(pronunciationIsOpenAtom)
-  const { isOpen } = wordDictationConfig
+  // Listening hides the words too, and has a button of its own.
+  const isOpen = wordDictationConfig.isOpen && !wordDictationConfig.isListening
   const label = withHotkey(t('dictation.toggle'), hotkey)
 
   const onToggleWordDictation = () => setIsOpen(!isOpen)

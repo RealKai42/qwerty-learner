@@ -159,10 +159,12 @@ export default function usePronunciationSound(word: string, isLoop?: boolean, no
 
   /**
    * Reads the word once more, for a mistake. A reading that is still going on, or still loading, is not cut off:
-   * several mistakes in a row would only play the beginning again and again.
+   * several mistakes in a row would only play the beginning again and again. Returns whether it has been read.
    */
   const playAgain = useCallback(() => {
-    if (sound?.state() === 'loaded' && !sound.playing()) sound.play()
+    if (sound?.state() !== 'loaded' || sound.playing()) return false
+    sound.play()
+    return true
   }, [sound])
 
   const hasFailed = src !== '' && failedSrc === src

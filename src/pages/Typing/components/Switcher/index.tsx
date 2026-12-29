@@ -1,4 +1,5 @@
 import { PracticeStatusContext, TypingDispatchContext, TypingStateActionType } from '../../store'
+import ListeningSwitch from '../ListeningSwitch'
 import LoopWordSwitcher from '../LoopWordSwitcher'
 import MoreMenu from '../MoreMenu'
 import PronunciationSwitcher from '../PronunciationSwitcher'
@@ -7,7 +8,7 @@ import WordDictationSwitcher from '../WordDictationSwitcher'
 import Tooltip from '@/components/Tooltip'
 import { TOOL_BUTTON, TOOL_ICON, TOOL_LABEL, TOOL_OFF, TOOL_ON } from '@/components/ui/styles'
 import { useActionHotkey } from '@/hooks/useActionHotkey'
-import { hotkeyConfigAtom } from '@/store'
+import { hotkeyConfigAtom, isListeningAtom } from '@/store'
 import { withHotkey } from '@/utils/hotkeys'
 import { useAtomValue } from 'jotai'
 import { useContext } from 'react'
@@ -21,8 +22,12 @@ export default function Switcher() {
   const status = useContext(PracticeStatusContext)
   const translationLabel = withHotkey(t('hotkeys.actions.toggleTranslation'), hotkeyConfig.toggleTranslation)
 
+  // The meaning would give the words away. It comes by itself, at the end of each.
+  const isListening = useAtomValue(isListeningAtom)
+  const isTransVisible = status?.isTransVisible && !isListening
+
   const changeTransVisibleState = () => {
-    if (dispatch) {
+    if (dispatch && !isListening) {
       dispatch({ type: TypingStateActionType.TOGGLE_TRANS_VISIBLE })
     }
   }
@@ -35,15 +40,17 @@ export default function Switcher() {
       <PronunciationSwitcher />
       <LoopWordSwitcher />
       <WordDictationSwitcher />
+      <ListeningSwitch />
       <Tooltip content={t('hotkeys.actions.toggleTranslation')} hotkey={hotkeyConfig.toggleTranslation} placement="bottom">
         <button
-          className={`${TOOL_BUTTON} ${status?.isTransVisible ? TOOL_ON : TOOL_OFF}`}
+          className={`${TOOL_BUTTON} ${isTransVisible ? TOOL_ON : TOOL_OFF} disabled:pointer-events-none disabled:opacity-40`}
           type="button"
+          disabled={isListening}
           onClick={(e) => {
             changeTransVisibleState()
             e.currentTarget.blur()
           }}
-          aria-pressed={status?.isTransVisible}
+          aria-pressed={isTransVisible}
           aria-label={translationLabel}
         >
           <IconLanguage className={TOOL_ICON} />

@@ -12,15 +12,21 @@ import { useTranslation } from 'react-i18next'
 type PhoneSoundProps = {
   word: Word
   canAutoPlay: boolean
+  /** The phonetic gives away much of the spelling. */
+  isPhoneticHidden: boolean
+  /** Told when the word cannot be read aloud, and when it can after all. Stays the same function. */
+  onFailedChange: (hasFailed: boolean) => void
 }
 
 export type PhoneSoundRef = {
-  /** For a mistake. Does nothing while the word is still read. */
-  playAgain: () => void
+  play: () => void
+  /** For a mistake. Does nothing while the word is still read, or not loaded, and then returns false. */
+  playAgain: () => boolean
+  isPlaying: () => boolean
 }
 
 /** How the word sounds. One large button, because it is the one that the thumb goes to most. */
-const PhoneSound = forwardRef<PhoneSoundRef, PhoneSoundProps>(({ word, canAutoPlay }, ref) => {
+const PhoneSound = forwardRef<PhoneSoundRef, PhoneSoundProps>(({ word, canAutoPlay, isPhoneticHidden, onFailedChange }, ref) => {
   const { t } = useTranslation()
   const { language } = useAtomValue(currentDictInfoAtom)
   const phoneticConfig = useAtomValue(phoneticConfigAtom)
@@ -32,14 +38,16 @@ const PhoneSound = forwardRef<PhoneSoundRef, PhoneSoundProps>(({ word, canAutoPl
     true,
   )
 
-  useImperativeHandle(ref, () => ({ playAgain }), [playAgain])
+  useImperativeHandle(ref, () => ({ play, playAgain, isPlaying: () => isPlaying }), [play, playAgain, isPlaying])
+  useEffect(() => onFailedChange(hasFailed), [hasFailed, onFailedChange])
 
   useEffect(() => stop, [word, stop])
   useEffect(() => {
     if (isReady && canAutoPlay) play()
   }, [isReady, canAutoPlay, play])
 
-  const phonetic = phoneticConfig.isOpen && stripPhoneticMarks(phoneticConfig.type === 'uk' ? word.ukphone : word.usphone)
+  const phonetic =
+    phoneticConfig.isOpen && !isPhoneticHidden && stripPhoneticMarks(phoneticConfig.type === 'uk' ? word.ukphone : word.usphone)
   const text = (
     <span className="truncate">
       {phonetic ? `${t(phoneticConfig.type === 'uk' ? 'phonetic.uk' : 'phonetic.us')} [${phonetic}]` : isOpen ? t('phone.listenAgain') : ''}

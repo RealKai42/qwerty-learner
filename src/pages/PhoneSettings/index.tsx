@@ -18,7 +18,7 @@ import {
 } from '@/store'
 import { articleConfigAtom } from '@/store/articleAtom'
 import type { LoopWordTimesOption } from '@/typings'
-import { useAtom, useSetAtom } from 'jotai'
+import { useAtom } from 'jotai'
 import { useLayoutEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useLocation } from 'react-router-dom'
@@ -28,7 +28,7 @@ export default function PhoneSettingsPage() {
   const { t } = useTranslation()
   const { hash } = useLocation()
   const [dictation, setDictation] = useAtom(activeDictationConfigAtom)
-  const setDictationConfig = useSetAtom(wordDictationConfigAtom)
+  const [{ type: hiddenType }, setDictationConfig] = useAtom(wordDictationConfigAtom)
   const [isShowExample, setIsShowExample] = useAtom(isShowExampleAtom)
   const [isShowPrevAndNextWord, setIsShowPrevAndNextWord] = useAtom(isShowPrevAndNextWordAtom)
   const [random, setRandom] = useAtom(randomConfigAtom)
@@ -47,13 +47,13 @@ export default function PhoneSettingsPage() {
           <SettingSwitch
             label={t('header.dictation')}
             description={t('phone.dictationDetail')}
-            checked={dictation.isOpen}
+            checked={dictation.isOpen && !dictation.isListening}
             onChange={setDictation}
           />
           <SettingRow label={t('dictation.mode')}>
             <SelectBox
               label={t('dictation.mode')}
-              value={dictation.type}
+              value={hiddenType}
               options={DICTATION_TYPES.map((type) => ({ value: type, name: t(`dictation.${type}`) }))}
               onChange={(type) => setDictationConfig((old) => ({ ...old, type }))}
             />

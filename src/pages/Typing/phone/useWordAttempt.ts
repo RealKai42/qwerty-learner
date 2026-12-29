@@ -1,4 +1,5 @@
 import { chooseRandomLetters, isLetterHidden } from '../hiddenLetters'
+import { MISTAKES_TO_ANSWER } from '../listening'
 import { takeShown } from '../shownWords'
 import { TypingDispatchContext, TypingStateActionType } from '../store'
 import type { AfterPaint } from './AfterPaint'
@@ -20,6 +21,8 @@ export type WordAttempt = {
   typing: WordTyping
   /** What was hidden. Missing when the word was on show. */
   dictation: WordDictationType | undefined
+  /** Whether it was asked for by its sound alone. */
+  isListening: boolean
   /** Whether a key of the screen was used. A keyboard can be connected to a phone. */
   isTouched: boolean
   /** When the word came into view. Missing when practice was not running all the time since then. */
@@ -72,7 +75,7 @@ export function useWordAttempts(later: AfterPaint) {
   }, [later])
 
   return useMemo(() => {
-    const toRecord = ({ word, typing, dictation, isTouched, firstKeyTime, createRecord }: WordAttempt, isPeeked = false) => {
+    const toRecord = ({ word, typing, dictation, isListening, isTouched, firstKeyTime, createRecord }: WordAttempt, isPeeked = false) => {
       const record = createRecord({
         word: word.name,
         wrongCount: typing.wrongCount,
@@ -80,6 +83,7 @@ export function useWordAttempts(later: AfterPaint) {
         letterMistake: structuredClone(typing.mistakes),
         isPeeked,
         dictation,
+        isListening,
         firstKeyTime,
       })
       if (isTouched) record.isPhone = true
@@ -102,14 +106,21 @@ export function useWordAttempts(later: AfterPaint) {
     return {
       open(
         word: Word,
-        options: { practiceId: number; dictation: WordDictationType | undefined; isTyping: boolean; rhythm: Rhythm },
+        options: { practiceId: number; dictation: WordDictationType | undefined; isListening: boolean; isTyping: boolean; rhythm: Rhythm },
       ): WordAttempt {
-        const { practiceId, dictation, isTyping, rhythm } = options
+        const { practiceId, dictation, isListening, isTyping, rhythm } = options
         currentRef.current = {
           word,
           practiceId,
-          typing: new WordTyping(word.name, !dictation, rhythm, dictation && hideLetters(word.name, dictation)),
+          typing: new WordTyping(
+            word.name,
+            !dictation,
+            rhythm,
+            dictation && hideLetters(word.name, dictation),
+            isListening ? MISTAKES_TO_ANSWER : undefined,
+          ),
           dictation,
+          isListening,
           isTouched: false,
           appearedAt: isTyping ? performance.now() : undefined,
           createRecord: latestRef.current.createRecord,

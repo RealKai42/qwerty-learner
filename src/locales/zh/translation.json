@@ -940,6 +940,18 @@
     "autoPlayTip": "关掉后，按 {{key}} 才朗读",
     "autoPlayTipWithoutHotkey": "关掉后，点喇叭才朗读"
   },
+  "listening": {
+    "name": "听写",
+    "toggle": "听写：听读音，拼出单词",
+    "start": "按任意键，开始听写",
+    "tip": "空格再听一遍，按住 {{key}} 看答案",
+    "tipWithoutHotkey": "空格再听一遍，把鼠标移到单词上看答案",
+    "tipOnPhone": "点喇叭再听一遍，按住横线看答案",
+    "startOnPhone": "点任意字母，开始听写",
+    "noSound": "这个词的读音放不出来，先看释义拼",
+    "answer": "看着打一遍，再听下一个",
+    "allRight": "这 {{total}} 个词都听写对了"
+  },
   "about": {
     "start": "开始练习",
     "slogan": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件",
@@ -1570,6 +1582,7 @@
     "about": "关于",
     "computerPage": "换成电脑版页面",
     "row": {
+      "dictation": "默写",
       "listen": "朗读",
       "prev": "上一句",
       "saved": "生词",
