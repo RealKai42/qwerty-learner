@@ -1,3 +1,4 @@
+import { BELOW_WORD } from './belowWord'
 import Tooltip from '@/components/Tooltip'
 import { useWordSource } from '@/components/WordBookButton'
 import { ICON_BUTTON } from '@/components/ui/styles'
@@ -59,7 +60,7 @@ function KnownWord(props: KnownWordProps) {
   const hotkey = useAtomValue(hotkeyConfigAtom).toggleKnown
 
   return (
-    <Tooltip content={isKnown ? label : t('knownWords.addHint')} hotkey={hotkey}>
+    <Tooltip content={isKnown ? label : t('knownWords.addHint')} hotkey={hotkey} {...BELOW_WORD}>
       <button
         type="button"
         onClick={(e) => {

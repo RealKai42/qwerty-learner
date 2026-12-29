@@ -14,6 +14,8 @@ export type TooltipProps = {
   hotkey?: string
   /** 位置 */
   placement?: 'top' | 'bottom' | 'left'
+  /** Pixels between the tooltip and what it is about. */
+  gap?: number
   className?: string
 }
 
@@ -70,7 +72,13 @@ export default function Tooltip({ children, className, ...rest }: TooltipProps) 
   )
 }
 
-function Bubble({ content, hotkey, placement = 'top', onClose }: Omit<TooltipProps, 'children' | 'className'> & { onClose: () => void }) {
+function Bubble({
+  content,
+  hotkey,
+  placement = 'top',
+  gap = 6,
+  onClose,
+}: Omit<TooltipProps, 'children' | 'className'> & { onClose: () => void }) {
   // Radix would take Esc for the tooltip alone, but the key is meant for the dialog or the page. So the tooltip is gone
   // before Radix hears of the key.
   useLayoutEffect(() => {
@@ -91,7 +99,7 @@ function Bubble({ content, hotkey, placement = 'top', onClose }: Omit<TooltipPro
           {/* A tap would leave it on show, and there it mostly names keys. */}
           <TooltipPrimitive.Content
             side={placement}
-            sideOffset={6}
+            sideOffset={gap}
             collisionPadding={8}
             className="tooltip pointer-events-none z-50 origin-(--radix-tooltip-content-transform-origin) animate-in duration-100 fade-in-0 motion-safe:zoom-in-95 [@media(hover:none)]:hidden"
           >

@@ -215,7 +215,8 @@ function WordPanel({ skippedCount }: WordPanelProps) {
             {!isTyping && !hasStarted && !isWaitingForKeyboard && <RestoreHint />}
           </>
         )}
-        <div role="status" className="z-20">
+        {/* A little higher than this row, so that it does not stand on the progress bar. In a low window, the notes need the place. */}
+        <div role="status" className={`z-20 -translate-y-4 ${isLooking ? '[@media(max-height:760px)]:invisible' : ''}`}>
           {markedWord && <UndoToast text={t('knownWords.added', { word: markedWord.name })} onUndo={undoMarked} />}
           {isExampleJustHidden && <UndoToast text={t('example.hidden')} onUndo={() => toggleExample(true)} />}
         </div>
