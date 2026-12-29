@@ -271,7 +271,7 @@ function List({ data, onOpen }: ListProps) {
         ref={scrollRef}
         data-scroll
         tabIndex={-1}
-        className="scroll-fade -mx-2 mt-1 min-h-0 flex-1 overflow-y-auto px-2 outline-hidden"
+        className="-mx-2 mt-1 min-h-0 flex-1 overflow-y-auto scroll-fade px-2 outline-hidden"
         onKeyDown={onKeyDown}
       >
         <div ref={listRef} className="w-full max-w-2xl pb-10">

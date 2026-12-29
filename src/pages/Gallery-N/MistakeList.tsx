@@ -29,7 +29,7 @@ export default function MistakeList({ dictionary, words, isLoading, error, onDel
   }
 
   return (
-    <ul className="customized-scrollbar not-phone:scroll-fade -mx-2.5 h-full overflow-y-auto select-text not-phone:pb-6 phone:mx-0 phone:h-auto phone:overflow-visible">
+    <ul className="customized-scrollbar -mx-2.5 h-full overflow-y-auto select-text not-phone:scroll-fade not-phone:pb-6 phone:mx-0 phone:h-auto phone:overflow-visible">
       {sorted.map(({ word, originData, errorCount, errorChar }) => (
         <BookRow
           key={word}
