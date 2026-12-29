@@ -4,7 +4,7 @@ import { toEnglishAccent } from '@/utils/englishAccent'
 import { kanaReading } from '@/utils/kana'
 import { Howl } from 'howler'
 import { useAtomValue } from 'jotai'
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 
 const pronunciationApi = 'https://dict.youdao.com/dictvoice?audio='
 
@@ -59,6 +59,16 @@ export function generateWordSoundSrc(word: string, pronunciation: Exclude<Pronun
   }
 }
 
+/** Howler has no other way to them. */
+const getElements = (howl: Howl) =>
+  (howl as unknown as { _sounds: { _node?: HTMLAudioElement }[] })._sounds.flatMap(({ _node }) => (_node ? [_node] : []))
+
+const isReadyToPlay = (howl: Howl) =>
+  howl.state() === 'loaded' && getElements(howl).some(({ readyState }) => readyState >= HTMLMediaElement.HAVE_FUTURE_DATA)
+
+/** Howler does not always stop a sound that is just about to begin. */
+const isAboutToPlay = (howl: Howl) => howl.state() !== 'loaded' || (howl as unknown as { _playLock: boolean })._playLock
+
 function createSound(src: string): Howl {
   return new Howl({ src: [src], html5: true, format: ['mp3'] })
 }
@@ -97,6 +107,8 @@ function takePreloadedSound(src: string): Howl | null {
 /**
  * `canUsePreloaded` is for the word in practice only. Elsewhere, it would take the sound away from that word.
  * `isEnglish` is for words that may be on show while another language is practiced.
+ * `isPaused` is for a break in the practice of the word. It ends a reading, also one that still waits for its sound. A user
+ * who asks for the word during the break hears it once, even when words are repeated.
  */
 export default function usePronunciationSound(
   word: string,
@@ -104,10 +116,11 @@ export default function usePronunciationSound(
   notation?: string,
   canUsePreloaded = false,
   isEnglish = false,
+  isPaused = false,
 ) {
   const pronunciationConfig = useAtomValue(pronunciationConfigAtom)
   const type = isEnglish ? toEnglishAccent(pronunciationConfig.type) : pronunciationConfig.type
-  const loop = useMemo(() => (typeof isLoop === 'boolean' ? isLoop : pronunciationConfig.isLoop), [isLoop, pronunciationConfig.isLoop])
+  const loop = !isPaused && (typeof isLoop === 'boolean' ? isLoop : pronunciationConfig.isLoop)
   const [isPlaying, setIsPlaying] = useState(false)
 
   // Youdao has らけっと but not ラケット. Retry a rejected notation as romaji.
@@ -117,6 +130,10 @@ export default function usePronunciationSound(
   const src = notationSrc === rejectedSrc ? generateWordSoundSrc(word, type) : notationSrc
 
   const [sound, setSound] = useState<Howl | null>(null)
+  /** Read the word as soon as its sound is there. */
+  const isWantedRef = useRef(false)
+  /** Stop the sound as soon as it begins. */
+  const isUnwantedRef = useRef(false)
 
   // Every word gets its sound at once. Waiting for the first one to load would leave
   // the page silent when that request is slow or fails.
@@ -125,12 +142,29 @@ export default function usePronunciationSound(
 
     const howl = (canUsePreloaded && takePreloadedSound(src)) || createSound(src)
     const onStopped = () => setIsPlaying(false)
-    howl.on('play', () => setIsPlaying(true))
+    howl.on('play', () => {
+      isWantedRef.current = false
+      if (isUnwantedRef.current) howl.stop()
+      else setIsPlaying(true)
+    })
     howl.on('end', onStopped)
     howl.on('pause', onStopped)
     howl.on('stop', onStopped)
     howl.on('playerror', onStopped)
-    howl.on('load', () => setFailedSrc(''))
+    isWantedRef.current = false
+    isUnwantedRef.current = false
+    const playIfWanted = () => {
+      if (!isWantedRef.current || !isReadyToPlay(howl)) return
+      isWantedRef.current = false
+      howl.play()
+    }
+    howl.on('load', () => {
+      setFailedSrc('')
+      playIfWanted()
+    })
+    // The first key or touch makes Howler load the file once more, and it does not report that.
+    const [element] = getElements(howl)
+    element?.addEventListener('canplaythrough', playIfWanted)
     howl.on('loaderror', () => {
       // Howler also reports errors of the audio device here, after the file has loaded.
       if (howl.state() === 'loaded') return
@@ -142,6 +176,7 @@ export default function usePronunciationSound(
     setSound(howl)
 
     return () => {
+      element?.removeEventListener('canplaythrough', playIfWanted)
       howl.off()
       howl.unload()
       setSound(null)
@@ -161,12 +196,29 @@ export default function usePronunciationSound(
   }, [pronunciationConfig.volume, pronunciationConfig.rate, sound])
 
   const play = useCallback(() => {
-    sound?.play()
+    if (!sound) return
+    isUnwantedRef.current = false
+    // Howler would wait by itself, and then nothing could take it back when a break begins.
+    if (isReadyToPlay(sound)) sound.play()
+    else isWantedRef.current = true
   }, [sound])
 
   const stop = useCallback(() => {
-    sound?.stop()
+    isWantedRef.current = false
+    if (!sound) return
+    isUnwantedRef.current = isAboutToPlay(sound)
+    if (!isUnwantedRef.current) sound.stop()
   }, [sound])
+
+  useEffect(() => {
+    if (isPaused) stop()
+  }, [isPaused, stop])
+
+  /** When the practice begins or goes on. The user may have asked for the word just before, and a second reading would echo it. */
+  const playUnlessPlaying = useCallback(() => {
+    if (sound?.playing()) isUnwantedRef.current = false
+    else play()
+  }, [sound, play])
 
   /**
    * Reads the word once more, for a mistake. A reading that is still going on, or still loading, is not cut off:
@@ -185,7 +237,7 @@ export default function usePronunciationSound(
   const reload = useCallback(() => sound?.load(), [sound])
 
   /** `play` does nothing before the sound is there, which is one render after it is asked for. */
-  return { play, playAgain, stop, isPlaying, isLoaded, hasFailed, reload, isReady: sound !== null }
+  return { play, playUnlessPlaying, playAgain, stop, isPlaying, isLoaded, hasFailed, reload, isReady: sound !== null }
 }
 
 /**

@@ -329,7 +329,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const onTouch = useStableCallback((now: number) => {
     hasBegunRef.current = true
     if (!isTypingRef.current && !isStartingRef.current) {
-      isStartTouchRef.current = isListening && attemptRef.current?.typing.times.length === 0
+      isStartTouchRef.current = isWaitingToHear
       isStartingRef.current = true
       // Before the time of this key is noted, not when the page knows that the practice goes on.
       endBreak(now)
@@ -411,6 +411,16 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     isPlaying: () => soundRef.current?.isPlaying() ?? false,
     playAgain: () => soundRef.current?.playAgain() ?? false,
   })
+  // In a break, a user who does not know the word yet starts its sound with the next touch. That one is no letter of it.
+  const [heardWord, setHeardWord] = useState<Word>()
+  const onAskForSound = useStableCallback(() => setHeardWord(!isTyping && isListening ? settledWord : undefined))
+  // Another break can be a long one.
+  useEffect(() => {
+    if (!isTyping) setHeardWord(undefined)
+  }, [isTyping, isListening])
+  const hasHeard = heardWord === word
+  const isWaitingToHear =
+    isListening && !isTyping && typing.times.length === 0 && !typing.isShown && !typing.isPeeked && !hasNoSound && !hasHeard
   const isRevealed = isDictation && typing.isShown
   const movedOn = useMovedOn()
   const skippedChapters = useSkippedChapters()
@@ -433,11 +443,13 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
       ? t('phone.typeRevealed')
       : hasNoSound
         ? t('listening.noSound')
-        : !isTyping && !movedOn && (resumedIndex === index || (index > 0 && !hasBegunRef.current))
-          ? t('phone.resumed', { number: index + 1 })
-          : isFirstRecall && !toast
-            ? t(!isListening ? 'phone.recallTip' : isTyping ? 'listening.tipOnPhone' : 'listening.startOnPhone')
-            : null
+        : isWaitingToHear
+          ? t('listening.startOnPhone')
+          : !isTyping && !movedOn && (resumedIndex === index || (index > 0 && !hasBegunRef.current))
+            ? t('phone.resumed', { number: index + 1 })
+            : isFirstRecall && !toast
+              ? t(isListening ? 'listening.tipOnPhone' : 'phone.recallTip')
+              : null
 
   return (
     <div
@@ -466,7 +478,10 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
             <PhoneSound
               ref={soundRef}
               word={settledWord}
-              canAutoPlay={canAutoPlay}
+              // Who has just asked for it does not get it twice.
+              canAutoPlay={canAutoPlay && !(isListening && heardWord === settledWord)}
+              onAsk={onAskForSound}
+              isPaused={!isTyping}
               isPhoneticHidden={isListening && !isExplained}
               onFailedChange={onSoundFailedChange}
             />
