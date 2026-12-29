@@ -18,6 +18,8 @@ const DISTANCE_COST = 10
 const MARGIN_COST = 0.01
 /** How often the page is looked at, in ms, because it goes on under the message. */
 const INTERVAL = 250
+/** How long the page may still find its own places after the message has come, in ms. Until then, no place is kept. */
+const SETTLING = 600
 
 const getArea = (a: Box, b: Box) =>
   Math.max(0, Math.min(a.right, b.right) - Math.max(a.left, b.left)) * Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top))
@@ -40,6 +42,10 @@ function measure({ left, top, right, bottom }: Box, parent: Element | null) {
   return { box, scrolls }
 }
 
+/** Lines that were typed can still be there without being seen. An old browser does not say so. */
+type Checkable = Element & { checkVisibility?: (options: { opacityProperty: boolean }) => boolean }
+const isTransparent = (element: Checkable | null) => element?.checkVisibility?.({ opacityProperty: true }) === false
+
 /** What the message could cover in this part of the page. */
 function findObstacles(root: Element, toast: Element) {
   const obstacles: { box: Box; cost: number }[] = []
@@ -56,7 +62,9 @@ function findObstacles(root: Element, toast: Element) {
   const range = document.createRange()
   while (texts.nextNode()) {
     const text = texts.currentNode
-    if (!text.nodeValue?.trim() || toast.contains(text)) continue
+    if (!text.nodeValue?.trim() || toast.contains(text) || isTransparent(text.parentElement)) continue
+    // Lines that come later, which are pale.
+    if (text.parentElement?.closest('[data-may-cover]')) continue
     range.selectNodeContents(text)
     add(range.getBoundingClientRect(), text.parentElement, false)
   }
@@ -110,7 +118,9 @@ export function useFreePlace(ref: RefObject<HTMLElement>, distance: number | Ref
   useLayoutEffect(() => {
     if (!key) return
     let current: number | undefined
+    const startedAt = performance.now()
     const place = () => {
+      if (performance.now() - startedAt < SETTLING) current = undefined
       if (ref.current) {
         const above = typeof distance === 'number' ? distance : window.innerHeight - (distance.current?.getBoundingClientRect().top ?? 0)
         current = findPlace(ref.current, above, current)
@@ -118,9 +128,12 @@ export function useFreePlace(ref: RefObject<HTMLElement>, distance: number | Ref
       setTop(current)
     }
     place()
+    // What came together with the message may only now be where it belongs.
+    const frame = requestAnimationFrame(place)
     const timer = window.setInterval(place, INTERVAL)
     window.addEventListener('resize', place)
     return () => {
+      cancelAnimationFrame(frame)
       window.clearInterval(timer)
       window.removeEventListener('resize', place)
     }
