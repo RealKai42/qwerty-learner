@@ -1089,6 +1089,7 @@
     "add": "标为熟悉",
     "addHint": "标为熟悉，以后跳过",
     "remove": "取消熟悉",
+    "addedShort": "「{{word}}」已标为熟悉",
     "added": "已标为熟悉「{{word}}」，以后的章节会跳过",
     "removed": "已取消熟悉「{{word}}」",
     "skipped": "本章 {{total}} 词，跳过 {{skipped}} 个熟词",

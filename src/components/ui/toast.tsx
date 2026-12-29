@@ -14,7 +14,7 @@ export function Toast({ className, children }: { className?: string; children: R
     <div
       data-toast
       className={cn(
-        'pointer-events-auto flex min-h-12 max-w-md animate-in items-center gap-3 rounded-xl bg-tip py-2 pr-2 pl-4 text-sm text-tip-foreground shadow-lg duration-200 fade-in motion-safe:slide-in-from-bottom-2',
+        'pointer-events-auto flex min-h-12 max-w-md animate-in items-center gap-3 rounded-xl bg-tip py-2 pr-2 pl-4 text-sm text-tip-foreground shadow-lg duration-200 fade-in motion-safe:slide-in-from-bottom-2 low:phone:min-h-10 low:phone:py-1',
         className,
       )}
     >

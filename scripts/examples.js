@@ -208,7 +208,8 @@ const toMeaningCharacters = (text) => new Set([...text].filter((character) => /[
 
 /**
  * The common meanings of the words of a dictionary with a sentence each, as JSON, or nothing when no word has them.
- * Only what the dictionary itself explains is there, so that a card has no meaning that its word list does not have.
+ * A meaning is left out when it has nothing in common with what the dictionary says about the word. The comparison is a loose
+ * one: a strict one leaves out many that are right but worded in another way, such as 远程的 for 遥远的.
  */
 const pickSenses = (senses, library, otherMeanings, { url }) => {
   /** The words, with all that the dictionary says about them. */

@@ -3,17 +3,19 @@ import { useLayoutEffect, useState } from 'react'
 
 type Box = { left: number; top: number; right: number; bottom: number }
 
-/** What a message must not cover, as it takes the clicks. */
+/** What a message must not cover: it takes the clicks, and the word that is typed has to stay in view. */
 const CONTROLS =
-  'button, a[href], input, select, textarea, [contenteditable=true], [role=button], [role=radio], [role=switch], [role=slider]'
+  'button, a[href], input, select, textarea, [contenteditable=true], [role=button], [role=radio], [role=switch], [role=slider], [data-keep-clear]'
 
 /** In px, to the edges of the window and to what is around it. */
 const MARGIN = 8
 const STEP = 4
 /** What a px² of these counts when it is covered: a button stays where it is, what scrolls can be moved out, and text is only read. */
-const COST = { control: 1000, scrolling: 10, text: 1 }
+const COST = { control: 1000, scrolling: 200, text: 20 }
 /** What a px away from the usual place counts, so that it does not go far for a little of a long text. */
 const DISTANCE_COST = 10
+/** What the space around the message counts, next to the message itself. */
+const MARGIN_COST = 0.01
 /** How often the page is looked at, in ms, because it goes on under the message. */
 const INTERVAL = 250
 
@@ -24,7 +26,8 @@ const getArea = (a: Box, b: Box) =>
 function measure({ left, top, right, bottom }: Box, parent: Element | null) {
   const box = { left, top, right, bottom }
   let scrolls = false
-  for (let area = parent; area; area = area.parentElement) {
+  // The page itself does not cut anything. On a phone, it has no height, because all of it is fixed.
+  for (let area = parent; area && area !== document.body; area = area.parentElement) {
     const { overflowY } = getComputedStyle(area)
     if (overflowY === 'visible') continue
     if (overflowY !== 'hidden' && overflowY !== 'clip') scrolls ||= area.scrollHeight > area.clientHeight
@@ -66,17 +69,18 @@ function findPlace(toast: HTMLElement, distance: number, current: number | undef
   const height = toast.offsetHeight
   const lowest = window.innerHeight - height - MARGIN
   const preferred = Math.min(lowest, Math.max(MARGIN, window.innerHeight - distance - height))
-  const toBox = (top: number): Box => ({
-    left: left - MARGIN,
-    top: top - MARGIN,
-    right: left + width + MARGIN,
-    bottom: top + height + MARGIN,
+  const toBox = (top: number, margin: number): Box => ({
+    left: left - margin,
+    top: top - margin,
+    right: left + width + margin,
+    bottom: top + height + margin,
   })
 
   // An open dialog takes the page behind it away from the clicks.
   const dialogs = document.querySelectorAll('[role=dialog]:not([data-state=closed])')
   const obstacles = findObstacles(dialogs[dialogs.length - 1] ?? document.body, toast)
-  const getCovered = (top: number) => obstacles.reduce((sum, { box, cost }) => sum + getArea(toBox(top), box) * cost, 0)
+  const getCovered = (top: number) =>
+    obstacles.reduce((sum, { box, cost }) => sum + (getArea(toBox(top, 0), box) + getArea(toBox(top, MARGIN), box) * MARGIN_COST) * cost, 0)
   const getCost = (top: number) => getCovered(top) + Math.abs(top - preferred) * DISTANCE_COST
 
   // It does not move without a reason.
@@ -99,15 +103,18 @@ function findPlace(toast: HTMLElement, distance: number, current: number | undef
 
 /**
  * Finds a place for a message that can come up on any page: the nearest one to `distance` px over the lower edge of the
- * window where it covers nothing that can be pressed. Returns its `top`.
+ * window, or to the upper edge of an element, where it covers nothing that can be pressed. Returns its `top`.
  */
-export function useFreePlace(ref: RefObject<HTMLElement>, distance: number, key: unknown) {
+export function useFreePlace(ref: RefObject<HTMLElement>, distance: number | RefObject<HTMLElement>, key: unknown) {
   const [top, setTop] = useState<number>()
   useLayoutEffect(() => {
     if (!key) return
     let current: number | undefined
     const place = () => {
-      if (ref.current) current = findPlace(ref.current, distance, current)
+      if (ref.current) {
+        const above = typeof distance === 'number' ? distance : window.innerHeight - (distance.current?.getBoundingClientRect().top ?? 0)
+        current = findPlace(ref.current, above, current)
+      }
       setTop(current)
     }
     place()

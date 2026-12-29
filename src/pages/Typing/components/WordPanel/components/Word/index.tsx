@@ -842,6 +842,7 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
           </div>
         )}
         <div
+          data-keep-clear
           className={`tooltip-info relative w-fit bg-transparent p-0 leading-normal shadow-none dark:bg-transparent ${
             wordDictationConfig.isOpen && isShowAnswerOnHover ? 'tooltip' : ''
           }`}

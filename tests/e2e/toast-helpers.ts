@@ -14,16 +14,19 @@ export const findCovered = (page: Page) =>
       bottom: Math.min(a.bottom, b.bottom),
     })
     const isThere = ({ left, top, right, bottom }: Box) => right - left > 1 && bottom - top > 1
-    /** Without what a list has scrolled away. */
+    /** Without what a list has scrolled away. The page itself cuts nothing: on a phone, it has no height. */
     const toVisible = (element: Element) => {
       let box: Box = element.getBoundingClientRect()
-      for (let parent = element.parentElement; parent; parent = parent.parentElement) {
+      for (let parent = element.parentElement; parent && parent !== document.body; parent = parent.parentElement) {
         if (/auto|scroll|hidden|clip/.test(getComputedStyle(parent).overflowY)) box = cut(box, parent.getBoundingClientRect())
       }
       return box
     }
-    const controls = 'button, a[href], input, select, textarea, [role=button], [role=radio], [role=switch]'
-    return Array.from(document.querySelectorAll('[data-toast]')).flatMap((toast) =>
+    const controls = 'button, a[href], input, select, textarea, [role=button], [role=radio], [role=switch], [data-keep-clear]'
+    const toasts = Array.from(document.querySelectorAll('[data-toast]'))
+    // It may have gone, and then this says nothing.
+    if (toasts.length === 0) return ['There is no message']
+    return toasts.flatMap((toast) =>
       Array.from(document.querySelectorAll(controls)).flatMap((control) => {
         if (toast.contains(control) || !control.checkVisibility({ opacityProperty: true, visibilityProperty: true })) return []
         // A dialog takes the page behind it away from the clicks.

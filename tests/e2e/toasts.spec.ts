@@ -82,7 +82,6 @@ for (const { name, size, isPhone } of devices) {
       await page.getByRole('button', { name: /^没想起来/ }).click()
       await expect(page.getByText('照着打一遍')).toBeAttached()
       await expect.poll(() => findCovered(page)).toEqual([])
-      await expect(toast(page)).toBeVisible()
     })
 
     test('a word that is removed from a list', async ({ page }) => {
