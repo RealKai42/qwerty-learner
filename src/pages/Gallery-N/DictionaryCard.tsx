@@ -44,7 +44,12 @@ export default function DictionaryCard({ dictionary, practice, isCurrent, descri
           className="mt-0.5 w-full truncate text-[13px] leading-5 text-muted-foreground phone:line-clamp-2 phone:whitespace-normal"
           title={shownDescription}
         >
-          {shownDescription}
+          {/* On a phone, a line ends after a comma where it can, so that no lone character is left for the next one. */}
+          {shownDescription.match(/[^，]*(，|$)/g)?.map((phrase, i) => (
+            <span key={i} className="phone:inline-block phone:text-pretty">
+              {phrase}
+            </span>
+          ))}
         </span>
       )}
       <span className="mt-auto flex w-full items-center gap-3 text-[13px] leading-5 text-muted-foreground tabular-nums phone:pt-1.5">

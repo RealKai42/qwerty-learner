@@ -18,7 +18,7 @@ export function SettingRow({ label, description, children }: { label: string; de
     <div className="relative flex min-h-12 items-center justify-between gap-6 py-2.5">
       <div>
         <p className="text-[15px] text-foreground phone:text-[17px]">{label}</p>
-        {description && <p className="mt-0.5 text-[13px] leading-snug text-muted-foreground">{description}</p>}
+        {description && <p className="mt-0.5 text-[13px] leading-snug text-pretty text-muted-foreground">{description}</p>}
       </div>
       {children}
     </div>
@@ -59,7 +59,7 @@ export function SettingChoice<T extends string>({ label, description, options, v
         <Segmented label={label} options={options} value={value} onChange={onChange} />
       </div>
       {/* Under both, because it would have little room beside the options. */}
-      {description && <p className="mt-1.5 text-[13px] leading-snug text-muted-foreground">{description}</p>}
+      {description && <p className="mt-1.5 text-[13px] leading-snug text-pretty text-muted-foreground">{description}</p>}
     </div>
   )
 }
