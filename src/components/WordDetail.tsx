@@ -91,7 +91,7 @@ export function WordDetail({ word, dictId, language, fallback }: WordDetailProps
       <div className="mt-2 flex min-h-8 items-center gap-1.5 phone:mt-0">
         {word ? (
           <>
-            <Phonetic word={word} />
+            <Phonetic word={word} isEnglish={language === 'en'} />
             <span onClickCapture={exampleSound.stop}>
               <WordPronunciationIcon
                 lang={language}
