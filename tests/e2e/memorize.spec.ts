@@ -494,22 +494,21 @@ test('the dictionary of the cards is chosen, also by who came from the sentences
   await expect(page).toHaveURL(/\/sentences/)
 })
 
-test('English cards sound English, also for who practices Japanese, which keeps its sounds', async ({ page }) => {
+test('English cards sound English, also for who practices Japanese, which keeps its sounds', async ({ page, context }) => {
   const sounds: string[] = []
-  page.on('request', (request) => request.url().includes('dictvoice') && sounds.push(request.url()))
+  context.on('request', (request) => request.url().includes('audio=cancel') && sounds.push(request.url()))
   const readAccent = () => page.evaluate(() => JSON.parse(localStorage.getItem('pronunciation') ?? '{}').type as string)
   await page.addInitScript(() => localStorage.setItem('currentDict', '"japanese001"'))
   await openWith(page, { cards: [cardRecord('cancel', daysAgo(5))] }, {}, '/')
-  await expect.poll(readAccent).not.toBe('us')
-  const accent = await readAccent()
+  await expect.poll(readAccent).toBe('romaji')
   await page.getByRole('link', { name: '记单词' }).click()
   await begin(page)
   await expect(word(page, 'cancel')).toBeVisible()
-  await expect.poll(() => sounds.filter((url) => url.includes('audio=cancel')).at(-1)).toContain('type=2')
-  expect(sounds.filter((url) => url.includes('audio=cancel') && !url.includes('type=2'))).toEqual([])
-  await page.keyboard.press('Escape')
-  await expect(page).toHaveURL(/\/$/)
-  await expect.poll(readAccent).toBe(accent)
+  await expect(page.getByText(/^美 \[/)).toBeVisible()
+  await expect.poll(() => sounds.length).toBeGreaterThan(0)
+  expect(sounds.filter((url) => !url.includes('type=2'))).toEqual([])
+  // Another tab may be on the practice, so the setting stays.
+  expect(await readAccent()).toBe('romaji')
 })
 
 test('a time of many years is not shown', async ({ page }) => {

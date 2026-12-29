@@ -57,6 +57,7 @@ const Icon = React.forwardRef<
       canUsePreloaded ? undefined : false,
       word.notation,
       canUsePreloaded,
+      lang === 'en',
     )
 
     // On a slow computer, a click can come before the sound that the pointer has asked for. The service may also turn that

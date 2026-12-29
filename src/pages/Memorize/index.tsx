@@ -4,7 +4,6 @@ import Start from './Start'
 import Summary from './Summary'
 import type { LastStep } from './useCards'
 import { useTakeBack } from './useCards'
-import { useEnglishAccent } from './useEnglishAccent'
 import { useSession } from './useSession'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
 import { PageLoading } from '@/components/PageShell'
@@ -15,6 +14,7 @@ import { useBackToPractice } from '@/hooks/useBackToPractice'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { usePlanSettings } from '@/pages/Typing/components/DailyReview/useDailyReview'
+import { useCorrectAccent } from '@/pages/Typing/hooks/useCorrectAccent'
 import { hasSeenMemorizeAtom, memorizeConfigAtom } from '@/store/memorizeAtom'
 import { useAreKnownWordsReady } from '@/utils/db/known-words'
 import { loadNewWord } from '@/utils/memorize'
@@ -36,7 +36,7 @@ export default function MemorizePage() {
   const isPhone = useIsPhone()
   const close = useBackToPractice()
   useLeaveOnEscape(close)
-  useEnglishAccent()
+  useCorrectAccent()
   const setHasSeen = useSetAtom(hasSeenMemorizeAtom)
   useEffect(() => setHasSeen(true), [setHasSeen])
 

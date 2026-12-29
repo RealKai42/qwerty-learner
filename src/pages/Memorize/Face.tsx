@@ -99,7 +99,7 @@ export default function Face({ word, phase, typed, status, isRight, onFlip }: Fa
       >
         {!isHidden && (
           <>
-            {isPhoneticOpen && <Phonetic word={word} />}
+            {isPhoneticOpen && <Phonetic word={word} isEnglish />}
             <span
               onClick={(event) => {
                 event.stopPropagation()

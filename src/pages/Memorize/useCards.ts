@@ -104,6 +104,7 @@ export function useCards(
   const changedAtRef = useRef(performance.now())
   /** When the card came. */
   const openedAtRef = useRef(performance.now())
+  const isMarkingRef = useRef(false)
   const getDuration = () => Math.round(performance.now() - openedAtRef.current)
   const update = (change: Partial<Cards>) => {
     const { phase, turn } = cardsRef.current
@@ -140,7 +141,8 @@ export function useCards(
   const judge = (isRecalled: boolean) => {
     const { queue, phase } = cardsRef.current
     const [word] = queue
-    if (phase !== 'back' || !word) return
+    // The word may be on its way out, as one that the user knows well.
+    if (phase !== 'back' || !word || isMarkingRef.current) return
     const undo = { queue, id: save(word, isRecalled, 'look', { duration: getDuration() }) }
     if (isRecalled) return open(queue.slice(1), { undo })
     const nextQueue = putBack(queue, toForgotten(word, 'look'))
@@ -214,7 +216,6 @@ export function useCards(
     })
   }
 
-  const isMarkingRef = useRef(false)
   /** Takes a word away that the user knows well. */
   const markKnown = async () => {
     const { queue, phase, turn } = cardsRef.current
