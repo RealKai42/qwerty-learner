@@ -24,7 +24,6 @@ export const initialState: TypingState = {
   isTyping: false,
   isFinished: false,
   isShowSkip: false,
-  isTransVisible: true,
   isLoopSingleWord: false,
   isSavingRecord: false,
   isWordOnShow: false,
@@ -67,7 +66,6 @@ export enum TypingStateActionType {
   RESTORE_CHAPTER = 'RESTORE_CHAPTER',
   NEXT_CHAPTER = 'NEXT_CHAPTER',
   TOGGLE_WORD_VISIBLE = 'TOGGLE_WORD_VISIBLE',
-  TOGGLE_TRANS_VISIBLE = 'TOGGLE_TRANS_VISIBLE',
   TICK_TIMER = 'TICK_TIMER',
   ADD_WORD_RECORD_ID = 'ADD_WORD_RECORD_ID',
   SET_IS_SAVING_RECORD = 'SET_IS_SAVING_RECORD',
@@ -97,7 +95,6 @@ export type TypingStateAction =
   | { type: TypingStateActionType.REPEAT_CHAPTER; shouldShuffle: boolean; words: WordWithIndex[] }
   | { type: TypingStateActionType.RESTORE_CHAPTER; state: TypingState }
   | { type: TypingStateActionType.NEXT_CHAPTER }
-  | { type: TypingStateActionType.TOGGLE_TRANS_VISIBLE }
   | { type: TypingStateActionType.TICK_TIMER; addTime?: number }
   | { type: TypingStateActionType.ADD_WORD_RECORD_ID; payload: { id: number; practiceId: number } }
   | { type: TypingStateActionType.SET_IS_SAVING_RECORD; payload: boolean }
@@ -240,7 +237,6 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       newState.chapterData.userInputLogs = action.words.map((_, index) => ({ ...structuredClone(initialUserInputLog), index }))
       newState.isTyping = true
       newState.chapterData.words = action.shouldShuffle ? shuffle(action.words) : action.words
-      newState.isTransVisible = state.isTransVisible
       return newState
     }
     case TypingStateActionType.RESTORE_CHAPTER:
@@ -249,12 +245,8 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       const newState = createState(action)
       newState.chapterData.userInputLogs = state.chapterData.words.map((_, index) => ({ ...structuredClone(initialUserInputLog), index }))
       newState.isTyping = true
-      newState.isTransVisible = state.isTransVisible
       return newState
     }
-    case TypingStateActionType.TOGGLE_TRANS_VISIBLE:
-      state.isTransVisible = !state.isTransVisible
-      break
     case TypingStateActionType.TICK_TIMER: {
       // Showing a finished word is not typing time. Counting it would lower the speed.
       if (state.isWordOnShow) break
@@ -296,7 +288,8 @@ export const TypingContext = createContext<{ state: TypingState; dispatch: Typin
 export const TypingDispatchContext = createContext<TypingDispatch | null>(null)
 
 /** What changes when the practice starts, stops or gets other words. */
-export type PracticeStatus = Pick<TypingState, 'isTyping' | 'isFinished' | 'isTransVisible'> & {
+export type PracticeStatus = Pick<TypingState, 'isTyping' | 'isFinished'> & {
+  isTransVisible: boolean
   words: WordWithIndex[]
   /** The chapter is over, and its last word is not in the database yet. */
   isSavingLastWord: boolean
@@ -305,7 +298,8 @@ export type PracticeStatus = Pick<TypingState, 'isTyping' | 'isFinished' | 'isTr
 export const PracticeStatusContext = createContext<PracticeStatus | null>(null)
 
 /** What the word on show depends on. It changes with the word, not with its letters. */
-export type CurrentWordState = Pick<TypingState, 'isTyping' | 'startKey' | 'isFinished' | 'isTransVisible' | 'isShowSkip'> & {
+export type CurrentWordState = Pick<TypingState, 'isTyping' | 'startKey' | 'isFinished' | 'isShowSkip'> & {
+  isTransVisible: boolean
   practiceId: number
   words: WordWithIndex[]
   index: number

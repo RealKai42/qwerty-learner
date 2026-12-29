@@ -38,7 +38,17 @@ export default function SoundSetting() {
           checked={pronunciationConfig.isOpen}
           onChange={(isOpen) => setPronunciationConfig((old) => ({ ...old, isOpen }))}
         />
-        {pronunciationConfig.isOpen && isPhone && <AccentRow />}
+        {pronunciationConfig.isOpen && isPhone && (
+          // On a computer, these are at the top of the practice.
+          <>
+            <AccentRow />
+            <SettingSwitch
+              label={t('pronunciation.toggleLoop')}
+              checked={pronunciationConfig.isLoop}
+              onChange={(isLoop) => setPronunciationConfig((old) => ({ ...old, isLoop }))}
+            />
+          </>
+        )}
         {pronunciationConfig.isOpen && <DictationSoundSwitch />}
         {pronunciationConfig.isOpen && (
           <SettingSwitch

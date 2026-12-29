@@ -192,7 +192,7 @@ test('turning the dictation off in a review lasts, and does not change the chapt
   await expect.poll(() => readWord(page)).toBe(hidden('remote'))
   await page.keyboard.press('Control+v')
   await expect.poll(() => readWord(page)).toBe('remote')
-  expect(await page.evaluate(() => localStorage.getItem('dailyReviewConfig'))).toBe('{"isDictation":false}')
+  expect(await page.evaluate(() => localStorage.getItem('dailyReviewConfig'))).toBe('{"isDictation":false,"isTransVisible":true}')
   expect(await page.evaluate(() => localStorage.getItem('wordDictationConfig'))).toContain('"isOpen":true')
 })
 
