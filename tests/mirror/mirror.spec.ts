@@ -65,6 +65,14 @@ test('the sentences and an article load their texts on the mirror', async ({ pag
   expect(missing).toEqual([])
 })
 
+test('the lists have their own page on the mirror, which names the main site as the original', async ({ request }) => {
+  for (const name of ['gallery', 'articles']) {
+    const response = await request.get(ROOT + name)
+    expect(response.status()).toBe(200)
+    expect(await response.text()).toContain(`<link rel="canonical" href="https://qwerty.kaiyi.cool/${name}"`)
+  }
+})
+
 test('the introduction of the mirror stays on the mirror', async ({ page }) => {
   const missing = watchMissing(page)
   const title = page.getByRole('heading', { name: /键盘工作者/, level: 1 })

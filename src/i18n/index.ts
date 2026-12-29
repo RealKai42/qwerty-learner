@@ -11,27 +11,16 @@ const STORAGE_KEY = 'interfaceLanguage'
 // Both files must have the same keys, so a missing translation fails the type check.
 const translations: Record<InterfaceLanguage, typeof zh & typeof en> = { zh, en }
 
-function getInitialLanguage(): InterfaceLanguage {
-  const saved = safeStorage.getItem(STORAGE_KEY)
-  if (saved === 'zh' || saved === 'en') return saved
-
-  // Every visit to the practice page saves this key. The site was only in Chinese for these people,
-  // so an update must not change the language under them.
-  if (safeStorage.getItem('phoneticConfig')) return 'zh'
-
-  // Many Chinese users run an English system with Chinese as the second language.
-  const languages = navigator.languages?.length ? navigator.languages : [navigator.language]
-  return languages.some((language) => language?.toLowerCase().startsWith('zh')) ? 'zh' : 'en'
-}
+/**
+ * The site is for people who speak Chinese, so it starts in Chinese, whatever the language of the browser is. Many of them run an
+ * English system, and a search engine has no Chinese either. English is a choice, and only a choice is saved.
+ */
+const getInitialLanguage = (): InterfaceLanguage => (safeStorage.getItem(STORAGE_KEY) === 'en' ? 'en' : 'zh')
 
 function updateDocument(language: string) {
   document.documentElement.lang = language === 'en' ? 'en' : 'zh-Hans'
   document.title = i18n.t('app.pageTitle')
 }
-
-const initialLanguage = getInitialLanguage()
-// Saved so that the next visit does not mistake a new user for one from before the English interface.
-safeStorage.setItem(STORAGE_KEY, initialLanguage)
 
 i18n.on('languageChanged', updateDocument)
 
@@ -40,7 +29,7 @@ i18n.use(initReactI18next).init({
     zh: { translation: translations.zh },
     en: { translation: translations.en },
   },
-  lng: initialLanguage,
+  lng: getInitialLanguage(),
   fallbackLng: 'zh',
   // The resources are bundled, so there is nothing to wait for.
   initImmediate: false,

@@ -3,37 +3,33 @@ import { expect, readWord, test } from './setup'
 test.describe('with an English browser', () => {
   test.use({ locale: 'en-US' })
 
-  test('shows the interface in English', async ({ page }) => {
+  test('starts in Chinese, and does not save that as a choice', async ({ page }) => {
     await page.goto('/')
-    await expect(page.locator('html')).toHaveAttribute('lang', 'en')
-    await expect(page).toHaveTitle(/Words learning and English muscle memory training software/)
-    await expect(page.getByText('Press any key to start')).toBeVisible()
-    await expect(page.getByRole('button', { name: 'Chapter 1', exact: true })).toBeVisible()
+    await expect(page.locator('html')).toHaveAttribute('lang', 'zh-Hans')
+    await expect(page).toHaveTitle('Qwerty Learner 官网 — 英文打字练习与单词记忆')
+    await expect(page.getByText('按任意键开始')).toBeVisible()
+    expect(await page.evaluate(() => localStorage.getItem('interfaceLanguage'))).toBeNull()
+    await page.goto('/about/')
+    await expect(page.locator('html')).toHaveAttribute('lang', 'zh-Hans')
+  })
 
+  test('remembers a switch to English, and one back to Chinese', async ({ page }) => {
+    await page.goto('/')
+    await page.getByRole('button', { name: '更多' }).click()
+    await page.getByRole('menuitem', { name: 'Switch to English' }).click()
+    await expect(page.getByText('Press any key to start')).toBeVisible()
+    await expect(page).toHaveTitle(/Words learning and English muscle memory training software/)
+    await page.reload()
+    await expect(page.getByText('Press any key to start')).toBeVisible()
+    await expect(page.locator('html')).toHaveAttribute('lang', 'en')
+    await expect(page.getByRole('button', { name: 'Chapter 1', exact: true })).toBeVisible()
     await page.getByText('CET-4').click()
     await expect(page.getByRole('radio', { name: 'College exams', exact: true })).toBeChecked()
     await expect(page.getByRole('button', { name: /CET-6 memory tricks/ })).toBeVisible()
-  })
 
-  test('keeps Chinese for people who used the site before', async ({ page }) => {
-    await page.addInitScript(() => localStorage.setItem('phoneticConfig', JSON.stringify({ isOpen: true, type: 'us' })))
-    await page.goto('/')
-    await expect(page.getByText('按任意键开始')).toBeVisible()
-  })
-
-  test('stays in English on the next visit', async ({ page }) => {
-    await page.goto('/')
-    await expect(page.getByText('Press any key to start')).toBeVisible()
-    await page.reload()
-    await expect(page.getByText('Press any key to start')).toBeVisible()
-  })
-
-  test('remembers a switch to Chinese', async ({ page }) => {
     await page.goto('/')
     await page.getByRole('button', { name: 'More', exact: true }).click()
     await page.getByRole('menuitem', { name: '切换为中文' }).click()
-    await expect(page.getByText('按任意键开始')).toBeVisible()
-
     await page.reload()
     await expect(page.getByText('按任意键开始')).toBeVisible()
   })

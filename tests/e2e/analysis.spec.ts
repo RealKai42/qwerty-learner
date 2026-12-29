@@ -729,7 +729,7 @@ test.describe('words, sentences and articles together', () => {
   })
 
   test.describe('in English', () => {
-    test.use({ locale: 'en-US' })
+    test.beforeEach(({ page }) => page.addInitScript(() => localStorage.setItem('interfaceLanguage', 'en')))
 
     test('the page has its words', async ({ page }) => {
       await openWithTexts(page, {

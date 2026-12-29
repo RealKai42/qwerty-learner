@@ -1,6 +1,8 @@
 import { CurrentWordContext, PracticeStatusContext, TypingContext, TypingDispatchContext } from '.'
 import type { TypingDispatch } from '.'
 import type { TypingState } from './type'
+import { activeTransVisibleAtom } from '@/store'
+import { useAtomValue } from 'jotai'
 import type { ReactNode } from 'react'
 import { useMemo } from 'react'
 
@@ -8,7 +10,8 @@ type TypingProviderProps = { state: TypingState; dispatch: TypingDispatch; child
 
 /** Splits the state by how often it changes. Typing a letter must not render the header, the sidebar and the footer. */
 export default function TypingProvider({ state, dispatch, children }: TypingProviderProps) {
-  const { practiceId, isTyping, startKey, isFinished, isTransVisible, isShowSkip } = state
+  const { practiceId, isTyping, startKey, isFinished, isShowSkip } = state
+  const isTransVisible = useAtomValue(activeTransVisibleAtom)
   const { words, index } = state.chapterData
   const isSavingLastWord = isFinished && state.isSavingRecord
   const hasStarted = state.timerData.time > 0 || index > 0

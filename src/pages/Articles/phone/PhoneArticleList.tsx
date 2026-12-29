@@ -42,7 +42,7 @@ const MESSAGE_TIME = 8000
 /** The articles on a phone: the one to go on with, those of the user, and the library. */
 export default function PhoneArticleList() {
   const { t } = useTranslation()
-  useDocumentTitle(t('sentence.switch.articles'))
+  useDocumentTitle(t('article.tabTitle'))
   const { hasFailed, retry } = useArticleSaving()
   const data = useArticleListData()
   const [isMenuOpen, setIsMenuOpen] = useState(false)

@@ -174,3 +174,23 @@ export async function closeNewDialog(page: Page) {
 }
 
 export { expect, type Page } from '@playwright/test'
+
+/** Every browser of the tests can play it, and it says how long it is. */
+export function createSilence(seconds: number): Buffer {
+  const rate = 8000
+  const size = Math.round(rate * seconds)
+  const file = Buffer.alloc(44 + size, 128)
+  file.write('RIFF', 0)
+  file.writeUInt32LE(36 + size, 4)
+  file.write('WAVEfmt ', 8)
+  file.writeUInt32LE(16, 16)
+  file.writeUInt16LE(1, 20)
+  file.writeUInt16LE(1, 22)
+  file.writeUInt32LE(rate, 24)
+  file.writeUInt32LE(rate, 28)
+  file.writeUInt16LE(1, 32)
+  file.writeUInt16LE(8, 34)
+  file.write('data', 36)
+  file.writeUInt32LE(size, 40)
+  return file
+}
