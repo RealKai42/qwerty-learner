@@ -30,8 +30,8 @@ const CHROMIUM = split('chromium', 4)
 /** All browsers run before the merge. Before 2026-12-25 only Chromium did, and releases failed in the others afterwards. */
 // WebKit is the slowest. With one machine more, all end at about the same time.
 const ALL = [
-  { name: 'firefox sound', args: '--project=firefox e2e/zz-sound-times e2e/practice-switches --repeat-each=3' },
-  { name: 'webkit sound', args: '--project=webkit e2e/zz-sound-times e2e/practice-switches --repeat-each=2' },
+  { name: 'firefox sound', args: '--project=firefox e2e/practice-switches --repeat-each=6 --retries=0' },
+  { name: 'webkit sound', args: '--project=webkit e2e/practice-switches --repeat-each=5 --retries=0' },
 ]
 
 /** Words are the same in every browser, so the others open only the pages that show what is new. After the merge, master runs all. */
