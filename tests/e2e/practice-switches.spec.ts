@@ -131,15 +131,19 @@ for (const state of ['not started', 'paused', 'paused in a word'] as const) {
   })
 }
 
-/** Each sound comes `delays` after it is asked for, in this order, and the last one stays. */
-async function delaySounds(page: Page, delays: number[], body = createSilence(0.3)) {
+/** The first sounds, `free` of them, come at once. The others come when the returned function is called. */
+async function holdSounds(page: Page, free: number, seconds = 0.3) {
+  let release: () => void
+  const isReleased = new Promise<void>((resolve) => (release = resolve))
+  const body = createSilence(seconds)
   let count = 0
   await page.route('https://dict.youdao.com/**', async (route) => {
-    const delay = delays[Math.min(count, delays.length - 1)]
     count += 1
-    await new Promise((resolve) => setTimeout(resolve, delay))
-    await route.fulfill({ status: 200, contentType: 'audio/wav', body })
+    if (count > free) await isReleased
+    // The page may have asked for the same sound again.
+    await route.fulfill({ status: 200, contentType: 'audio/wav', body }).catch(() => undefined)
   })
+  return () => release()
 }
 const repeatSounds = (page: Page) =>
   page.addInitScript(() => {
@@ -148,18 +152,19 @@ const repeatSounds = (page: Page) =>
   })
 
 // The first key loads a sound once more that was there already.
-for (const [name, delays] of [
-  ['loads', [800]],
-  ['loads once more', [0, 800]],
+for (const [name, free] of [
+  ['loads', 0],
+  ['loads once more', 1],
 ] as const) {
   test(`on a computer, a sound that still ${name} when a break begins is only read once the user goes on`, async ({ page }) => {
-    await delaySounds(page, [...delays])
+    const release = await holdSounds(page, free)
     await openComputer(page)
     await page.waitForTimeout(300)
     await page.keyboard.press('Enter')
     await expect(pauseButton(page)).toBeVisible()
     await page.keyboard.press('Enter')
     await expect(startButton(page)).toBeVisible()
+    release()
     await page.waitForTimeout(1500)
     expect(await played(page)).toEqual([])
     await page.keyboard.press('Enter')
@@ -174,7 +179,7 @@ for (const [name, delay] of [
   ['is about to begin', 500],
 ] as const) {
   test(`on a computer, a break ends a reading that ${name}, and the word is read again after it`, async ({ page }) => {
-    await delaySounds(page, [0], createSilence(5))
+    await holdSounds(page, Infinity, 5)
     // The elements are not in the document.
     await page.addInitScript((delay) => {
       const elements: HTMLAudioElement[] = []
@@ -201,7 +206,7 @@ for (const [name, delay] of [
 
 test('on a computer, a word that is repeated is quiet in a break, and repeated again after it', async ({ page }) => {
   await repeatSounds(page)
-  await delaySounds(page, [0])
+  await holdSounds(page, Infinity)
   await openComputer(page)
   await page.keyboard.press('Enter')
   await expect.poll(async () => (await played(page)).length).toBeGreaterThan(1)
@@ -344,11 +349,12 @@ test.describe('on a phone', () => {
 
   test('a sound that comes in a break is not read, but the user can ask for it', async ({ page }) => {
     await openWords(page, WORDS)
-    await delaySounds(page, [800])
+    const release = await holdSounds(page, 0)
     await page.reload()
     await expect.poll(() => readPhoneWord(page)).toBe('cancel')
     await touchKey(page, 'c')
     await openMenu(page)
+    release()
     await page.waitForTimeout(1500)
     expect(await played(page)).toEqual([])
     await page.keyboard.press('Escape')
@@ -360,7 +366,7 @@ test.describe('on a phone', () => {
   test('a word that is repeated is quiet in a break, and read once when the user asks for it', async ({ page }) => {
     await repeatSounds(page)
     await openWords(page, WORDS)
-    await delaySounds(page, [0])
+    await holdSounds(page, Infinity)
     await page.reload()
     await expect.poll(() => readPhoneWord(page)).toBe('cancel')
     await touchKey(page, 'c')
