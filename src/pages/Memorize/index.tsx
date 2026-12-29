@@ -14,11 +14,11 @@ import { useBackToPractice } from '@/hooks/useBackToPractice'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { usePlanSettings } from '@/pages/Typing/components/DailyReview/useDailyReview'
-import { hasSeenMemorizeAtom, memorizeConfigAtom } from '@/store/memorizeAtom'
+import { memorizeConfigAtom } from '@/store/memorizeAtom'
 import { useAreKnownWordsReady } from '@/utils/db/known-words'
 import { useSetAtom } from 'jotai'
 import type { ReactNode } from 'react'
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useSearchParams } from 'react-router-dom'
 
@@ -34,8 +34,6 @@ export default function MemorizePage() {
   const isPhone = useIsPhone()
   const close = useBackToPractice()
   useLeaveOnEscape(close)
-  const setHasSeen = useSetAtom(hasSeenMemorizeAtom)
-  useEffect(() => setHasSeen(true), [setHasSeen])
 
   // The review of today begins at once. It has no new words for those who have never asked for them.
   const [params] = useSearchParams()

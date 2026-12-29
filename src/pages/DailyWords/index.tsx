@@ -13,14 +13,14 @@ import { Segmented } from '@/components/ui/segmented'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
-import { clueGuessRoundsAtom, clueGuessTierAtom, hasSeenDailyWordsAtom, readRounds } from '@/store/clueGuessAtom'
+import { clueGuessRoundsAtom, clueGuessTierAtom, readRounds } from '@/store/clueGuessAtom'
 import type { Tier } from '@/utils/clueGuess/game'
 import { TIERS } from '@/utils/clueGuess/game'
 import type { Round } from '@/utils/clueGuess/rounds'
 import { getDailyRound, getNextRound, isDone } from '@/utils/clueGuess/rounds'
-import { useAtom, useAtomValue, useSetAtom } from 'jotai'
+import { useAtom, useAtomValue } from 'jotai'
 import type { ReactNode } from 'react'
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 /** Five words to guess from their phrases, the same for everyone on a day, and more for those who want them. */
@@ -28,8 +28,6 @@ export default function DailyWordsPage() {
   const isPhone = useIsPhone()
   const { t } = useTranslation()
   const { bank, hasFailed, reload } = useBank()
-  const setHasSeen = useSetAtom(hasSeenDailyWordsAtom)
-  useEffect(() => setHasSeen(true), [setHasSeen])
 
   const close = useBackToPractice()
   useLeaveOnEscape(close)

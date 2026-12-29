@@ -10,7 +10,6 @@ import { useBackToPractice } from '@/hooks/useBackToPractice'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { useStableCallback } from '@/hooks/useStableCallback'
-import { seenReviewAtom } from '@/hooks/useYearReview'
 import { useStats } from '@/pages/Analysis/hooks/useStats'
 import { getYearPosters } from '@/pages/Analysis/share/getYearPosters'
 import type { Poster } from '@/pages/Analysis/share/posters'
@@ -101,16 +100,14 @@ export default function YearReview() {
 
 function Pictures({ posters, assets, now, onClose }: { posters: Poster[]; assets: Assets; now: Date; onClose: () => void }) {
   const { t } = useTranslation()
-  const setSeenReview = useSetAtom(seenReviewAtom)
   const setDonationDialog = useSetAtom(donationDialogAtom)
   const [index, setIndex] = useState(0)
   const poster = posters[index]
   const isLast = index === posters.length - 1
 
   useEffect(() => {
-    setSeenReview(REVIEW_YEAR)
     recordShareAction('open', 'year')
-  }, [setSeenReview])
+  }, [])
 
   const cards = useMemo(() => {
     const date = new Date(getReviewDay(toDay(now)) * 86_400_000).toISOString().slice(0, 10).replace(/-/g, '.')

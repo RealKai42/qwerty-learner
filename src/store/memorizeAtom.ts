@@ -1,6 +1,4 @@
 import atomForConfig from './atomForConfig'
-import atomWithSafeStorage from './atomWithSafeStorage'
-import { readStoredValue } from './readStoredValue'
 import { atom } from 'jotai'
 
 export const NEW_WORD_COUNTS = [5, 10, 20] as const
@@ -36,7 +34,3 @@ export const memorizeConfigAtom = atom(
   (get) => toConfig(get(storedConfigAtom)),
   (_get, set, update: Partial<MemorizeConfig>) => set(storedConfigAtom, (old) => ({ ...toConfig(old), ...update })),
 )
-
-const SEEN_KEY = 'hasSeenMemorize'
-/** Whether the page was opened once. Until then, its link has a dot. */
-export const hasSeenMemorizeAtom = atomWithSafeStorage(SEEN_KEY, readStoredValue(SEEN_KEY, false))

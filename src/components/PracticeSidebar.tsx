@@ -2,7 +2,7 @@ import SidebarMark from './SidebarMark'
 import { SURFACE } from '@/components/ui/styles'
 import { useNextPageState, usePracticePath } from '@/hooks/useBackToPractice'
 import { useLeaveArticle } from '@/hooks/useLeaveArticle'
-import { seenReviewAtom, useYearReview } from '@/hooks/useYearReview'
+import { useYearReview } from '@/hooks/useYearReview'
 import {
   AnalysisPage,
   ArticlesPage,
@@ -13,11 +13,8 @@ import {
   WordBookPage,
   YearReviewPage,
 } from '@/pages'
-import { hasSeenDailyWordsAtom } from '@/store/clueGuessAtom'
-import { hasSeenMemorizeAtom } from '@/store/memorizeAtom'
 import { recordAnalysisAction, recordErrorBookAction } from '@/utils'
 import { REVIEW_PATH, REVIEW_YEAR } from '@/utils/yearReview'
-import { useAtomValue } from 'jotai'
 import type { ComponentType, MouseEvent, ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useLocation } from 'react-router-dom'
@@ -86,9 +83,6 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
   const practicePath = usePracticePath()
   const nextPageState = useNextPageState()
   const hasYearReview = useYearReview()
-  const seenReview = useAtomValue(seenReviewAtom)
-  const hasSeenDailyWords = useAtomValue(hasSeenDailyWordsAtom)
-  const hasSeenMemorize = useAtomValue(hasSeenMemorizeAtom)
   const isAtMemorize = pathname === '/memorize'
   const isAtDailyWords = pathname === '/daily-words'
 
@@ -122,7 +116,6 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
         text={t('sidebar.memorize')}
         label={t('memorize.title')}
         current={isAtMemorize ? 'page' : undefined}
-        isNew={!hasSeenMemorize}
         state={isAtMemorize ? state : nextPageState}
         preload={MemorizePage.preload}
       />
@@ -133,7 +126,6 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
         text={t('sidebar.dailyWords')}
         label={t('dailyWords.title')}
         current={isAtDailyWords ? 'page' : undefined}
-        isNew={!hasSeenDailyWords}
         state={isAtDailyWords ? state : nextPageState}
         preload={DailyWordsPage.preload}
       />
@@ -160,7 +152,6 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
             text={t('sidebar.yearReview')}
             label={t('yearReview.title', { year: REVIEW_YEAR })}
             current={undefined}
-            isNew={seenReview !== REVIEW_YEAR}
             state={nextPageState}
             preload={YearReviewPage.preload}
           />
@@ -180,15 +171,13 @@ type SidebarLinkProps = {
   text: string
   label?: string
   current: 'page' | 'true' | undefined
-  /** Has a dot until it is opened. */
-  isNew?: boolean
   state?: object
   preload?: () => Promise<unknown>
   /** A click that opens a new tab does not call it. */
   onClick?: (event: MouseEvent) => void
 }
 
-function SidebarLink({ to, Icon, text, label, current, isNew = false, state, preload, onClick }: SidebarLinkProps) {
+function SidebarLink({ to, Icon, text, label, current, state, preload, onClick }: SidebarLinkProps) {
   return (
     <Link
       to={to}
@@ -205,7 +194,6 @@ function SidebarLink({ to, Icon, text, label, current, isNew = false, state, pre
       className={`${ITEM} ${current ? ITEM_ON : ITEM_OFF}`}
     >
       {current && <SidebarMark path={to} />}
-      {isNew && <span aria-hidden="true" className="absolute top-[7px] left-[calc(50%+7px)] h-[7px] w-[7px] rounded-full bg-[#d9351e]" />}
       <Icon className={`${ICON} ${current ? 'text-brand' : ''}`} />
       {/* Four characters in bold are as wide as the narrow bar. */}
       <span className={text.length > 3 ? 'whitespace-nowrap max-lg:text-[10px]' : ''}>{text}</span>

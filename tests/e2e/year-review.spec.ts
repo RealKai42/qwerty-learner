@@ -19,7 +19,6 @@ const button = (page: Page, name: string) => view(page).getByRole('button', { na
 const entry = (page: Page) => page.getByRole('link', { name: '2026 年度回顾', exact: true })
 const band = (page: Page) => page.getByRole('link', { name: /你的 2026 年度回顾/ })
 const donation = (page: Page) => page.getByRole('dialog').getByText('选个金额')
-const dot = (page: Page) => entry(page).locator('span[aria-hidden="true"]')
 
 /** Goes on with the key, and waits for the picture of this kind. */
 async function goTo(page: Page, key: string, kind: string) {
@@ -82,7 +81,6 @@ const KINDS = ['days', 'words', 'hours', 'dict', 'speed', 'books', 'mix', 'year'
 test('from the sidebar, the keys go through the pictures, and Esc leads back to the practice', async ({ page }) => {
   const errors = await openYear(page)
   await page.goto('/sentences')
-  await expect(dot(page)).toBeVisible()
   await entry(page).click()
   await expect(page).toHaveURL(/\/2026$/)
   await expect(page).toHaveTitle('2026 年度回顾 · Qwerty Learner')
@@ -107,12 +105,7 @@ test('from the sidebar, the keys go through the pictures, and Esc leads back to 
 
   await page.keyboard.press('Escape')
   await expect(page).toHaveURL(/\/sentences$/)
-  // It has been opened, so the dot is gone, also after a refresh.
   await expect(entry(page)).toBeVisible()
-  await expect(dot(page)).toHaveCount(0)
-  await page.reload()
-  await expect(entry(page)).toBeVisible()
-  await expect(dot(page)).toHaveCount(0)
   expect(errors).toEqual([])
 })
 
