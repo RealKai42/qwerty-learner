@@ -481,10 +481,23 @@ const definitionsOf = (dictionaries, keyOf) => {
   return definitions
 }
 
+const letters = (text) => text.replace(/[^\p{L}\p{M}]/gu, '')
+
+/** Whether the sentence is little more than the word: the definition of a whole expression, such as a greeting, can translate it. */
+const isMostlyTheWord = (sentence, key) => {
+  // The key of a Japanese word is its romaji and its notation, which can end with the reading in brackets.
+  const word = key
+    .split('\t')
+    .pop()
+    .replace(/[（(].*?[）)]/g, '')
+  return letters(sentence).length <= letters(word).length * 2
+}
+
 const checkTranslations = (relativePath, definitions) => {
   Object.entries(readJson(relativePath)).forEach(([key, entry]) => {
     ;[entry, ...(entry.other ?? [])]
       .filter(({ zh }) => /[\u4e00-\u9fff]/.test(zh ?? '') && repeatsMeaning(zh, definitions.get(key) ?? []))
+      .filter(({ ja, text }) => !isMostlyTheWord(ja ?? text ?? '', key))
       .forEach(({ zh }) => errors.push(`the example of ${key} in ${relativePath} translates only the word, not the sentence: ${zh}`))
   })
 }
