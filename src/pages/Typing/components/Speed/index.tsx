@@ -20,7 +20,7 @@ export default function Speed() {
 
   return (
     // The space below keeps the names of the footer icons off the numbers.
-    <div className="flex items-baseline justify-center gap-4 pb-5 md:gap-8">
+    <div data-below-word className="flex items-baseline justify-center gap-4 pb-5 md:gap-8">
       <InfoBox info={formatDuration(state.timerData.time)} description={t('speed.time')} widest="00:00" />
       <InfoBox info={`${correctCount + wrongCount}`} description={t('speed.input')} widest={widestCount} />
       <InfoBox info={state.timerData.wpm + ''} description="WPM" widest="000" />

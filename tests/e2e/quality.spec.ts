@@ -420,3 +420,24 @@ test('the chapters of a dictionary end where the button above them does', async 
   await expect(dialog.getByRole('button', { name: '第 5 章', exact: true })).toBeVisible()
   await expect.poll(async () => Math.abs((await right('第 5 章')) - (await right('开始练习')))).toBeLessThan(1)
 })
+
+test('a low window hides what the usage of the word would cut through', async ({ page }) => {
+  const progress = page.locator('.max-w-lg.bg-border')
+  const numbers = page.getByText('WPM', { exact: true })
+  const notes = page.getByTestId('notes')
+  for (const [height, isProgressLeft, areNumbersLeft] of [
+    [900, true, true],
+    [640, false, false],
+  ] as const) {
+    await page.setViewportSize({ width: 1366, height })
+    await start(page)
+    await page.keyboard.down('Tab')
+    await expect(notes).toBeVisible()
+    await expect(progress).toBeVisible({ visible: isProgressLeft })
+    await expect(numbers).toBeVisible({ visible: areNumbersLeft })
+    await page.keyboard.up('Tab')
+    await expect(notes).toHaveCount(0)
+    await expect(progress).toBeVisible()
+    await expect(numbers).toBeVisible()
+  }
+})

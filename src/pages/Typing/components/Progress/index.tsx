@@ -7,7 +7,7 @@ export default function Progress({ className }: { className?: string }) {
   const progress = Math.floor((index / words.length) * 100)
 
   return (
-    <div className={`h-1 w-1/3 max-w-lg overflow-hidden rounded-full bg-border transition-opacity ${className}`}>
+    <div data-below-word className={`h-1 w-1/3 max-w-lg overflow-hidden rounded-full bg-border transition-opacity ${className}`}>
       <div
         style={{ width: `${progress}%` }}
         className="h-full rounded-full bg-primary transition-[width] duration-300 motion-reduce:transition-none"

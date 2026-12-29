@@ -338,6 +338,13 @@ export function StudyNotesPeek({ word, isOpen }: { word: Word; isOpen: boolean }
     element.style.marginTop = ''
     const overflow = element.getBoundingClientRect().bottom + 8 - window.innerHeight
     if (overflow > 0) element.style.marginTop = `${-overflow}px`
+    // What it would cut through, or nearly touch, goes out of sight as a whole until it is gone.
+    const bottom = element.getBoundingClientRect().bottom + 8
+    const covered = Array.from(document.querySelectorAll<HTMLElement>('[data-below-word]')).filter(
+      (row) => row.getBoundingClientRect().top < bottom,
+    )
+    covered.forEach((row) => (row.style.visibility = 'hidden'))
+    return () => covered.forEach((row) => (row.style.visibility = ''))
   }, [isOpen, note])
   if (!isOpen || !note) return null
   return (
