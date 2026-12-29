@@ -78,11 +78,13 @@ function Rounds({ bank, onClose }: { bank: Bank; onClose: () => void }) {
     setIsPlaying(!isDone(next, rounds))
     setIndex(rounds[next.key]?.length ?? 0)
   }
-  // A round that was begun before midnight can be finished.
-  const isOver = round.isDaily && round.key !== today && (!isPlaying || doneCount === 0)
-  if (isOver) open(getDailyRound(bank, today))
+  const todayRound = getDailyRound(bank, today)
+  // A round that was begun before midnight can be finished, and its results stay until the user goes on.
+  const isOver = round.isDaily && round.key !== today && doneCount === 0
+  if (isOver) open(todayRound)
 
-  const next = getNextRound(bank, today, rounds)
+  const hasNewDay = round.key !== today && !isDone(todayRound, rounds)
+  const next = hasNewDay ? todayRound : getNextRound(bank, today, rounds)
   const total = round.words.length
   const isShowingWords = isPlaying && index < total
   const content = (
@@ -106,7 +108,14 @@ function Rounds({ bank, onClose }: { bank: Bank; onClose: () => void }) {
       {isShowingWords ? (
         <Play key={round.key} bank={bank} round={round} firstIndex={index} onIndex={setIndex} onFinish={() => setIsPlaying(false)} />
       ) : (
-        <Results key={round.key} bank={bank} round={round} results={rounds[round.key] ?? []} onMore={next && (() => open(next))} />
+        <Results
+          key={round.key}
+          bank={bank}
+          round={round}
+          results={rounds[round.key] ?? []}
+          onMore={next && (() => open(next))}
+          hasNewDay={hasNewDay}
+        />
       )}
     </PageFrame>
   )

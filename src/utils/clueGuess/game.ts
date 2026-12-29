@@ -132,6 +132,10 @@ export function typeLetter(game: Game, letter: string): Game {
   if (game.result || getView(game).hasOptions) return game
   const { given } = getView(game)
   const typed = game.typed + letter
+  // `honour` has no place in the gap of `honor`. With its last letter, it becomes the word that is asked for.
+  const { word, alt } = game.question
+  if (alt?.some((other) => other.length > word.length && other === getLetters(game) + letter))
+    return { ...game, typed: word, feedback: undefined }
   if (getLetters(game).length >= game.question.word.length && !given.startsWith(typed)) return game
   return { ...game, typed, feedback: undefined }
 }
@@ -163,11 +167,14 @@ export function takeHint(game: Game): Game {
 
 const isAnswer = ({ word, alt }: Question, guess: string) => guess === word || !!alt?.includes(guess)
 
+/** Whether there is a word to submit. Another spelling can be shorter, like `enrol`. */
+export const canSubmit = (game: Game) => getLetters(game).length >= game.question.word.length || isAnswer(game.question, getLetters(game))
+
 /** The word that is in the gap now. */
 export function submit(game: Game): Game {
   const guess = getLetters(game)
   const { question, tier, step } = game
-  if (game.result || getView(game).hasOptions || guess.length < question.word.length) return game
+  if (game.result || getView(game).hasOptions || !canSubmit(game)) return game
   if (isAnswer(question, guess)) return { ...game, typed: '', feedback: undefined, result: 'guessed' }
 
   const { nextHint } = getView(game)

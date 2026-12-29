@@ -127,8 +127,34 @@ test('the words change at midnight in Beijing, but not in the middle of a round'
   await expect(page.getByText('2 / 5')).toBeVisible()
   await play(page, SECOND.slice(1))
   expect((await readRounds(page))['2027-01-02']).toHaveLength(5)
+  // The results are not taken away.
+  await expect(results(page)).toBeVisible()
+  await expect(page.getByRole('listitem').filter({ hasText: SECOND[4] })).toBeVisible()
+  await page.getByRole('button', { name: '猜今天的五个词' }).click()
   await expect(page.getByText('1 / 5')).toBeVisible()
   await expect(gap(page)).toHaveText(`${bank.daily[2][0].length} 个字母的空 ${bank.daily[2][0][0]}`)
+})
+
+test('midnight does not take the results away', async ({ page }) => {
+  await page.clock.install({ time: new Date('2027-01-01T15:50:00Z') })
+  await page.goto('/daily-words')
+  await play(page, FIRST)
+  await expect(page.getByRole('button', { name: '再来五个' })).toBeVisible()
+  await page.clock.fastForward('20:00')
+  await expect(page.getByText('已经是新的一天，今天的五个词来了。')).toBeVisible()
+  await expect(results(page)).toBeVisible()
+  await page.keyboard.press('Enter')
+  await expect(gap(page)).toHaveText(`${SECOND[0].length} 个字母的空 ${SECOND[0][0]}`)
+})
+
+test('a word that is no longer in the questions is still in the results', async ({ page }) => {
+  await setBefore(page, {
+    clueGuessRounds: { '2027-01-01': ['gone', ...FIRST.slice(1)].map((word) => ({ word, isGuessed: false, hints: 0, tier: 'standard' })) },
+  })
+  await page.clock.setFixedTime(FIRST_DAY)
+  await page.goto('/daily-words')
+  await expect(page.getByText('gone', { exact: true })).toBeVisible()
+  await expect(page.getByRole('button', { name: /^把 .+ 加入生词本$/ })).toHaveCount(4)
 })
 
 test('the difficulty can change in the middle of a word, and is kept', async ({ page }) => {
@@ -188,6 +214,28 @@ test('a backup has the results, and a merge adds them and can be undone', async 
   await undoButton(page).click()
   await expect.poll(() => readRounds(page)).toEqual(rounds)
   await closeData(page)
+})
+
+test('a backup has the words that were guessed in another tab', async ({ page, context }) => {
+  const rounds = { '2026-12-31': [{ word: 'satisfy', isGuessed: true, hints: 1, tier: 'standard' }] }
+  await setBefore(page, { clueGuessRounds: rounds })
+  await page.goto('/')
+  await expect(page.getByText('按任意键开始')).toBeVisible()
+
+  const other = await context.newPage()
+  await open(other)
+  await guess(other, FIRST[0])
+  await expect(gap(other)).toHaveText(FIRST[0])
+  const now = await readRounds(other)
+  expect(Object.keys(now)).toEqual(['2026-12-31', '2027-01-01'])
+  await other.close()
+
+  await openData(page)
+  const backup: BackupFile & { clueGuess?: unknown } = await saveBackup(page)
+  expect(backup.clueGuess).toEqual(now)
+  // There is nothing new in it for this browser.
+  await chooseBackup(page, backup)
+  await expect(page.getByText(/每日五词的成绩会多/)).toHaveCount(0)
 })
 
 test('the questions are downloaded only by this page', async ({ page }) => {

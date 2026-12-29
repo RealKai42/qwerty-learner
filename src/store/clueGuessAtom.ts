@@ -17,8 +17,8 @@ export const clueGuessTierAtom = atom(
 
 const ROUNDS_KEY = 'clueGuessRounds'
 const storage = createSafeJSONStorage<unknown>()
-/** Another tab may have saved since. */
-const readRounds = () => parseRounds(storage.getItem(ROUNDS_KEY, {}))
+/** The results as they are saved now. An atom that no page shows does not hear what another tab has saved. */
+export const readRounds = () => parseRounds(storage.getItem(ROUNDS_KEY, {}))
 const storedRoundsAtom = atomWithSafeStorage<unknown>(ROUNDS_KEY, readStoredValue<unknown>(ROUNDS_KEY, {}))
 
 /**

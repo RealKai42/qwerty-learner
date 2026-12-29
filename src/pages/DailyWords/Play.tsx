@@ -17,11 +17,11 @@ import { addClueResultAtom, clueGuessTierAtom } from '@/store/clueGuessAtom'
 import type { Game } from '@/utils/clueGuess/game'
 import {
   TIER_STEPS,
+  canSubmit,
   changeTier,
   choose,
   countHints,
   eraseLetter,
-  getLetters,
   getOptions,
   getView,
   startGame,
@@ -133,7 +133,7 @@ export default function Play({ bank, round, firstIndex, onIndex, onFinish }: Pla
   }, [onKeyDown])
 
   const hintText = t(`dailyWords.take.${nextHint ?? 'answer'}`)
-  const isFull = getLetters(game).length >= game.question.word.length
+  const isReady = canSubmit(game)
   const content = (
     <>
       <Dots total={round.words.length} index={index} />
@@ -190,7 +190,7 @@ export default function Play({ bank, round, firstIndex, onIndex, onFinish }: Pla
               <RowButton label={t('dailyWords.erase')} onClick={() => update(eraseLetter)}>
                 <IconBackspace className="h-5 w-5" />
               </RowButton>
-              <RowButton isMain disabled={!isFull} onClick={() => update(submit)}>
+              <RowButton isMain disabled={!isReady} onClick={() => update(submit)}>
                 {t('dailyWords.check')}
               </RowButton>
             </div>
@@ -238,7 +238,7 @@ export default function Play({ bank, round, firstIndex, onIndex, onFinish }: Pla
                 <Kbd>{t('dailyWords.keySpace')}</Kbd>
               </Button>
               {!hasOptions && (
-                <Button type="button" size="lg" disabled={!isFull} onClick={() => update(submit)} className="gap-2">
+                <Button type="button" size="lg" disabled={!isReady} onClick={() => update(submit)} className="gap-2">
                   {t('dailyWords.check')}
                   <Kbd isOnColor>Enter</Kbd>
                 </Button>

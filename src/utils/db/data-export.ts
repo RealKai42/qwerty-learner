@@ -29,7 +29,7 @@ import {
   readSettings,
 } from '@/store/backupStateAtom'
 import { rememberChapterPlaces } from '@/store/chapterPlaces'
-import { clueGuessRoundsAtom, mergeClueRoundsAtom } from '@/store/clueGuessAtom'
+import { mergeClueRoundsAtom, readRounds } from '@/store/clueGuessAtom'
 import { showNotice } from '@/store/noticeAtom'
 import type { Rounds } from '@/utils/clueGuess/rounds'
 import { findNewRounds, parseRounds } from '@/utils/clueGuess/rounds'
@@ -82,7 +82,7 @@ async function readExtras<T>(readDicts: () => Promise<T>) {
     sentences,
     articles,
     customDicts,
-    clueGuess: getDefaultStore().get(clueGuessRoundsAtom),
+    clueGuess: readRounds(),
     ...places,
     settings: readSettings(),
     exportedAt: Date.now(),
@@ -232,7 +232,7 @@ export async function previewMerge({
     newSentences: missingSentences.length + missingArticles.sentenceCount,
     newArticles: missingArticles.articleCount,
     customDicts: await previewCustomDicts(customDicts),
-    newClueRounds: Object.keys(findNewRounds(getDefaultStore().get(clueGuessRoundsAtom), clueGuess)).length,
+    newClueRounds: Object.keys(findNewRounds(readRounds(), clueGuess)).length,
   }
 }
 

@@ -1,7 +1,14 @@
 import type { QuestionBank } from '@/utils/clueGuess/rounds'
 import { useCallback, useEffect, useState } from 'react'
 
-export type Bank = QuestionBank & { get: (word: string) => QuestionBank['questions'][number] }
+type BankQuestion = QuestionBank['questions'][number]
+
+export type Bank = QuestionBank & {
+  /** For a word of a round, which always has a question. */
+  get: (word: string) => BankQuestion
+  /** For a word of the results, which may be from another version of the questions. */
+  find: (word: string) => BankQuestion | undefined
+}
 
 let loaded: Bank | undefined
 
@@ -13,6 +20,7 @@ async function loadBank(): Promise<Bank> {
   const questions = new Map(bank.questions.map((question) => [question.word, question]))
   loaded = {
     ...bank,
+    find: (word) => questions.get(word),
     get: (word) => {
       const question = questions.get(word)
       if (!question) throw new Error(`There is no question for ${word}`)

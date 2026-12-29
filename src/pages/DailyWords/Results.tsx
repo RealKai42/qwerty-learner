@@ -22,9 +22,11 @@ type ResultsProps = {
   results: WordResult[]
   /** Missing when all rounds are played. */
   onMore?: () => void
+  /** The day has changed, and `onMore` opens its words. */
+  hasNewDay: boolean
 }
 
-export default function Results({ bank, round, results, onMore }: ResultsProps) {
+export default function Results({ bank, round, results, onMore, hasNewDay }: ResultsProps) {
   const { t, i18n } = useTranslation()
   const isPhone = useIsPhone()
   const [copyState, setCopyState] = useState<'copied' | 'copyFailed'>()
@@ -32,6 +34,7 @@ export default function Results({ bank, round, results, onMore }: ResultsProps) 
   const hints = results.reduce((sum, result) => sum + (result.isGuessed ? result.hints : 0), 0)
   const tier = t(`dailyWords.tier.${getRoundTier(results)}`)
   const suggestion = suggestTier(results)
+  const moreText = t(hasNewDay ? 'dailyWords.result.today' : 'dailyWords.result.more')
 
   const copy = async () => {
     const marks = results.map(({ isGuessed, hints }) => (!isGuessed ? '○' : hints === 0 ? '●' : '◐')).join('')
@@ -71,12 +74,14 @@ export default function Results({ bank, round, results, onMore }: ResultsProps) 
               <ResultRow key={result.word} bank={bank} result={result} />
             ))}
           </ul>
-          <p className="mt-4 text-sm text-muted-foreground">{t(onMore ? 'dailyWords.result.tomorrow' : 'dailyWords.result.allPlayed')}</p>
+          <p className="mt-4 text-sm text-muted-foreground">
+            {t(hasNewDay ? 'dailyWords.result.newDay' : onMore ? 'dailyWords.result.tomorrow' : 'dailyWords.result.allPlayed')}
+          </p>
           {!isPhone && (
             <div className="mt-4 flex items-center gap-3">
               {onMore && (
                 <Button type="button" size="lg" onClick={onMore}>
-                  {t('dailyWords.result.more')}
+                  {moreText}
                 </Button>
               )}
               <Button type="button" size="lg" variant="outline" onClick={copy}>
@@ -96,7 +101,7 @@ export default function Results({ bank, round, results, onMore }: ResultsProps) 
             </button>
             {onMore && (
               <button type="button" className={PHONE_PRIMARY_BUTTON} onClick={onMore}>
-                {t('dailyWords.result.more')}
+                {moreText}
               </button>
             )}
           </div>
@@ -108,13 +113,7 @@ export default function Results({ bank, round, results, onMore }: ResultsProps) 
 
 function ResultRow({ bank, result: { word, isGuessed, hints } }: { bank: Bank; result: WordResult }) {
   const { t } = useTranslation()
-  const question = bank.get(word)
-  const entry = useMemo<Word>(
-    () => ({ name: word, trans: question.trans, usphone: question.usphone, ukphone: question.ukphone }),
-    [word, question],
-  )
-  const isSaved = useIsInWordBook(entry, 'en')
-  const toggle = useToggleWordBook(entry, { id: question.dict, language: 'en', languageCategory: 'en' })
+  const question = bank.find(word)
   return (
     <li className="flex min-h-16 items-center gap-3 py-2">
       <div className="min-w-0 flex-1">
@@ -130,23 +129,31 @@ function ResultRow({ bank, result: { word, isGuessed, hints } }: { bank: Bank; r
                 : t('dailyWords.result.hints', { count: hints })}
           </span>
         </p>
-        <p className="text-sm text-muted-foreground">{question.meaning}</p>
+        {question && <p className="text-sm text-muted-foreground">{question.meaning}</p>}
       </div>
-      {isGuessed ? (
-        <WordBookButton isSaved={isSaved} onToggle={toggle} />
-      ) : (
-        <Button
-          type="button"
-          variant="outline"
-          aria-pressed={isSaved}
-          aria-label={t(isSaved ? 'dailyWords.result.removeLabel' : 'dailyWords.result.addLabel', { word })}
-          onClick={toggle}
-          className="gap-1.5"
-        >
-          {isSaved ? <IconCheck className="h-4 w-4 text-success" /> : <IconBookmark className="h-4 w-4" />}
-          {t(isSaved ? 'dailyWords.result.added' : 'dailyWords.result.addWord')}
-        </Button>
-      )}
+      {question && <SaveWord question={question} isGuessed={isGuessed} />}
     </li>
+  )
+}
+
+function SaveWord({ question, isGuessed }: { question: ReturnType<Bank['get']>; isGuessed: boolean }) {
+  const { t } = useTranslation()
+  const { word, dict, trans, usphone, ukphone } = question
+  const entry = useMemo<Word>(() => ({ name: word, trans, usphone, ukphone }), [word, trans, usphone, ukphone])
+  const isSaved = useIsInWordBook(entry, 'en')
+  const toggle = useToggleWordBook(entry, { id: dict, language: 'en', languageCategory: 'en' })
+  if (isGuessed) return <WordBookButton isSaved={isSaved} onToggle={toggle} />
+  return (
+    <Button
+      type="button"
+      variant="outline"
+      aria-pressed={isSaved}
+      aria-label={t(isSaved ? 'dailyWords.result.removeLabel' : 'dailyWords.result.addLabel', { word })}
+      onClick={toggle}
+      className="gap-1.5"
+    >
+      {isSaved ? <IconCheck className="h-4 w-4 text-success" /> : <IconBookmark className="h-4 w-4" />}
+      {t(isSaved ? 'dailyWords.result.added' : 'dailyWords.result.addWord')}
+    </Button>
   )
 }

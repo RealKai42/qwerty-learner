@@ -115,6 +115,28 @@ test.describe('the guessing', () => {
     expect(guess(startGame(fiber, 'hard'), 'fibre').result).toBe('guessed')
   })
 
+  test('another spelling can be longer or shorter, with and without the letters that are given', () => {
+    const all = bank.questions.flatMap((question) => (question.alt ?? []).map((other) => ({ question, other })))
+    expect(all.filter(({ question, other }) => question.word.length !== other.length).length).toBeGreaterThanOrEqual(10)
+    for (const { question, other } of all) {
+      for (const tier of ['standard', 'hard'] as const) {
+        for (let game = startGame(question, tier); !game.result && !getView(game).hasOptions; game = takeHint(game)) {
+          const { given } = getView(game)
+          expect(guess(game, other).result, other).toBe('guessed')
+          if (other.startsWith(given)) expect(guess(game, other.slice(given.length)).result, other).toBe('guessed')
+        }
+      }
+    }
+    const honor = { ...contract, word: 'honor', alt: ['honour'] }
+    const unfinished = type(startGame(honor, 'hard'), 'honou')
+    expect(getLetters(unfinished)).toBe('honou')
+    expect(getLetters(typeLetter(unfinished, 'r'))).toBe('honor')
+    expect(getLetters(typeLetter(unfinished, 's'))).toBe('honou')
+    const enroll = startGame({ ...contract, word: 'enroll', alt: ['enrol'] }, 'hard')
+    expect(submit(type(enroll, 'enro')).result).toBeUndefined()
+    expect(guess(enroll, 'enroll').result).toBe('guessed')
+  })
+
   test('the options: a wrong one is crossed out, and the third one ends the word', () => {
     let game = choose(start('easy'), 'contest')
     expect(game).toMatchObject({ step: 1, crossed: ['contest'] })
