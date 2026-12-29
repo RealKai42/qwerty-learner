@@ -19,7 +19,8 @@ async function openComputer(page: Page, storage: Record<string, unknown> = {}) {
   await page.route('**/dicts/CET6_T.json', (route) =>
     route.fulfill({ json: WORDS.map((name) => ({ name, trans: [`${name} 的释义`], usphone: '', ukphone: '' })) }),
   )
-  await page.goto('/')
+  // Firefox and WebKit wait for a sound too before they report that the page has loaded, and a test may hold it.
+  await page.goto('/', { waitUntil: 'domcontentloaded' })
   await expect.poll(() => readWord(page)).toBe('cancel')
 }
 
@@ -350,7 +351,7 @@ test.describe('on a phone', () => {
   test('a sound that comes in a break is not read, but the user can ask for it', async ({ page }) => {
     await openWords(page, WORDS)
     const release = await holdSounds(page, 0)
-    await page.reload()
+    await page.reload({ waitUntil: 'domcontentloaded' })
     await expect.poll(() => readPhoneWord(page)).toBe('cancel')
     await touchKey(page, 'c')
     await openMenu(page)
