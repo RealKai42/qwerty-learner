@@ -304,6 +304,32 @@ test('a tap right after the page has scrolled shows its tip, and the next scroll
   }
 })
 
+test('each tap in a row shows its own tip', async ({ page }) => {
+  await emulatePhone(page)
+  await setBefore(page, { hasStartedOnPhone: true })
+  const words = 'cancel explosive numerous govern analyse discourage resemble remote salary pollution pretend kettle'.split(' ')
+  await openWithRecords(
+    page,
+    [60, 45, 30, 20, 10, 3, 1, 0].flatMap((daysAgo) =>
+      words.map((word, i) => ({ word, daysAgo, isPhone: true as const, ...(i % 3 === 0 && { wrongCount: 1, mistakes: { 0: ['h'] } }) })),
+    ),
+    [30, 20, 10, 3, 1, 0].map((daysAgo) => ({ daysAgo, chapter: 0, time: 60, isPhone: true as const })),
+  )
+  await expect(page.getByRole('heading', { name: '练过 12 个单词' })).toBeVisible()
+  const tip = page.getByRole('tooltip')
+  const infos = page.locator('button[aria-describedby][data-tip]')
+  await expect.poll(() => infos.count()).toBeGreaterThan(2)
+  for (const info of await infos.all()) {
+    await info.tap()
+    // Nothing takes it away a moment later.
+    await page.waitForTimeout(150)
+    await expect(tip).toHaveText((await info.getAttribute('data-tip'))!.trim())
+  }
+  await page.getByRole('img', { name: '单词图，每个点是一个练过的单词' }).tap({ position: { x: 10, y: 10 } })
+  await page.waitForTimeout(150)
+  await expect(tip).toContainText('cancel')
+})
+
 for (const width of [320, 390]) {
   test(`every dictionary has its whole name on a screen of ${width}`, async ({ page }) => {
     await page.setViewportSize({ width, height: 664 })

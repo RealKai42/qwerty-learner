@@ -109,8 +109,8 @@ export default function HoverTips({ children }: { children: ReactNode }) {
         onPointerLeave={(event) => event.pointerType !== 'touch' && hide()}
         onScrollCapture={onScroll}
         onFocus={onFocus}
-        // A tap on a button takes the focus from the page itself, right after its tip has come.
-        onBlur={({ target }) => target.hasAttribute('data-tip') && hide()}
+        // Only for the keyboard: a tap takes the focus away from the last button right after the tip of the next one has come.
+        onBlur={({ target }) => target === focusedRef.current && hide()}
       >
         {children}
       </div>
