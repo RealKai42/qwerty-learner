@@ -3,6 +3,8 @@ import { getCurrentDate, recordDataAction } from '..'
 import type { ArticleBackup } from './articles'
 import { addMissingArticles, articleDB, countMissingArticles, parseArticles, readArticleBackup } from './articles'
 import { readRows } from './backup-rows'
+import type { ICardRecord } from './cards'
+import { addMissingCards, findMissingCards, parseCards, readAllCards, removeCards } from './cards'
 import { countRecords } from './count'
 import type { CustomDictBackup, CustomDictPreview } from './custom-dict-db'
 import { parseCustomDicts, previewCustomDicts, readCustomDictBackup, uniteCustomDicts } from './custom-dict-db'
@@ -68,12 +70,13 @@ export async function readPlaces() {
 export const readBackupExtras = () => readExtras(readCustomDictBackup)
 
 async function readExtras<T>(readDicts: () => Promise<T>) {
-  const [wordBook, knownWords, sentences, articles, customDicts, places] = await Promise.all([
+  const [wordBook, knownWords, sentences, articles, customDicts, cards, places] = await Promise.all([
     wordBookDB.words.toArray(),
     knownWordsDB.words.toArray(),
     readAllSentences(),
     readArticleBackup(),
     readDicts(),
+    readAllCards(),
     readPlaces(),
   ])
   return {
@@ -82,6 +85,7 @@ async function readExtras<T>(readDicts: () => Promise<T>) {
     sentences,
     articles,
     customDicts,
+    cards,
     clueGuess: readRounds(),
     ...places,
     settings: readSettings(),
@@ -129,6 +133,8 @@ export type Backup = {
   sentences: ISentenceRecord[]
   articles: ArticleBackup
   customDicts: CustomDictBackup
+  /** The answers on the cards. Empty in an older backup. */
+  cards: ICardRecord[]
   /** The guessed words. Empty in an older backup. */
   clueGuess: Rounds
   /** Missing in a backup from before the places and settings were part of it. */
@@ -181,6 +187,7 @@ export async function readBackup(file: File): Promise<Backup> {
     sentences: parseSentences(content.sentences),
     articles: parseArticles(content.articles),
     customDicts,
+    cards: parseCards(content.cards),
     clueGuess: parseRounds(content.clueGuess),
     state: parseBackupState(content, new Set(customDicts.dicts.map((dict) => dict.id))),
     exportedAt: typeof content.exportedAt === 'number' ? content.exportedAt : undefined,
@@ -199,6 +206,7 @@ export type MergePreview = RecordCounts & {
   customDicts: CustomDictPreview
   /** The rounds of guessed words. */
   newClueRounds: number
+  newCards: number
 }
 
 /** What the backup would bring, without changing anything. */
@@ -209,19 +217,21 @@ export async function previewMerge({
   sentences,
   articles,
   customDicts,
+  cards,
   clueGuess,
 }: Backup): Promise<MergePreview> {
   const countMissing = async (table: typeof wordBookDB.words, entries: IWordBookEntry[]) => {
     const keys = new Set((await table.toCollection().primaryKeys()).map((key) => JSON.stringify(key)))
     return new Set(entries.map((entry) => JSON.stringify(entryKey(entry.language, entry))).filter((key) => !keys.has(key))).size
   }
-  const [counts, total, newSavedWords, newKnownWords, missingSentences, missingArticles, pastedCount] = await Promise.all([
+  const [counts, total, newSavedWords, newKnownWords, missingSentences, missingArticles, missingCards, pastedCount] = await Promise.all([
     countNewRecords(records),
     countRecords(),
     countMissing(wordBookDB.words, wordBook),
     countMissing(knownWordsDB.words, knownWords),
     findMissingSentences(sentences),
     countMissingArticles(articles),
+    findMissingCards(cards),
     articleDB.texts.count(),
   ])
   return {
@@ -233,6 +243,7 @@ export async function previewMerge({
     newArticles: missingArticles.articleCount,
     customDicts: await previewCustomDicts(customDicts),
     newClueRounds: Object.keys(findNewRounds(readRounds(), clueGuess)).length,
+    newCards: missingCards.length,
   }
 }
 
@@ -297,6 +308,9 @@ export async function mergeBackup(backup: Backup, { isTakingPlace, isTakingSetti
 
     const addedSentences = await addMissingSentences(backup.sentences)
     if (addedSentences.length > 0) undos.push(() => removeSentences(addedSentences))
+
+    const addedCards = await addMissingCards(backup.cards)
+    if (addedCards.length > 0) undos.push(() => removeCards(addedCards))
 
     const addedArticles = await addMissingArticles(backup.articles)
     if (addedArticles.undo) undos.push(addedArticles.undo)
@@ -373,6 +387,7 @@ export async function previewBackups(backups: Backup[]): Promise<MergePreview> {
       progress: [],
       records: uniqueById(backups.flatMap(({ articles }) => articles.records)),
     },
+    cards: uniqueById(backups.flatMap(({ cards }) => cards)),
     customDicts: uniteCustomDicts(backups.map(({ customDicts }) => customDicts)),
     clueGuess: backups.reduce<Rounds>((all, { clueGuess }) => ({ ...all, ...findNewRounds(all, clueGuess) }), {}),
   })

@@ -1,7 +1,9 @@
 import { TypingContext } from '../../store'
+import { usePlanSettings } from '../DailyReview/useDailyReview'
 import { currentDictInfoAtom } from '@/store'
 import type { PracticeWord } from '@/store/wordBookAtom'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
+import { countToday } from '@/utils/memorize'
 import { getCurrentName } from '@/utils/renamedWords'
 import type { ReviewResult } from '@/utils/review'
 import { getReviewResult } from '@/utils/review'
@@ -16,6 +18,7 @@ export function useReviewResult(): ReviewResult | undefined {
   const { id, language } = useAtomValue(currentDictInfoAtom)
   const { isSavingRecord } = state
   const { words } = state.chapterData
+  const settings = usePlanSettings()
   const [result, setResult] = useState<ReviewResult>()
 
   useEffect(() => {
@@ -23,15 +26,16 @@ export function useReviewResult(): ReviewResult | undefined {
     let isStale = false
     // The words were copied when the review started, maybe before the spelling of one was corrected.
     const names = (words as Partial<PracticeWord>[]).map(({ name = '', dict = '' }) => getCurrentName(dict, name))
-    getReviewResult(names, language)
-      .then((newResult) => {
-        if (!isStale) setResult(newResult)
+    // What is left goes on with the cards.
+    Promise.all([getReviewResult(names, language), language === 'en' ? countToday(settings) : undefined])
+      .then(([newResult, cardCount]) => {
+        if (!isStale) setResult({ ...newResult, moreCount: cardCount ?? newResult.moreCount })
       })
       .catch((error) => console.error('读取复习结果时出错：', error))
     return () => {
       isStale = true
     }
-  }, [id, language, isSavingRecord, words])
+  }, [id, language, isSavingRecord, words, settings])
 
   return result
 }

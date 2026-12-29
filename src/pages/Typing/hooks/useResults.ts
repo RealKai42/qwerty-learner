@@ -1,5 +1,6 @@
 import { useReviewResult, useReviewSummary } from '../components/ResultScreen/useReviewResult'
 import { TypingContext, TypingStateActionType } from '../store'
+import { useChapterReviewSummary } from './useChapterReviewSummary'
 import { useIsSkippingKnown } from './useIsSkippingKnown'
 import { useMissedPractice } from './useMissedPractice'
 import { useRepeatChapter } from './useRepeatChapter'
@@ -10,6 +11,7 @@ import {
   currentChapterAtom,
   currentDictIdAtom,
   currentDictInfoAtom,
+  isListeningAtom,
   isReviewModeAtom,
   randomConfigAtom,
   reviewModeInfoAtom,
@@ -49,6 +51,7 @@ export function useResults() {
   const { previous, goBack } = useListPractice()
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
+  const isListening = useAtomValue(isListeningAtom)
   const navigate = useNavigate()
   const nextPageState = useNextPageState()
 
@@ -147,7 +150,9 @@ export function useResults() {
   if (isMissedPractice && missedWords.length > 0) {
     missedSummary = t('missedPractice.left', { right: wordsToLearn.length - missedWords.length, total: missedWords.length })
   } else if (isMissedPractice && wordsToLearn.length > 0) {
-    missedSummary = t(isMissedDictation ? 'missedPractice.allRight' : 'missedPractice.allTyped', { total: wordsToLearn.length })
+    missedSummary = t(isListening ? 'listening.allRight' : isMissedDictation ? 'missedPractice.allRight' : 'missedPractice.allTyped', {
+      total: wordsToLearn.length,
+    })
   } else if (wrongWords.length === 0 && missedWords.length > 0) {
     missedSummary = t('missedPractice.peeked', { total: missedWords.length })
   }
@@ -155,6 +160,7 @@ export function useResults() {
   const canRepeat = isChapter && !isMissedPractice
   const canPracticeMissed = missedWords.length > 0
   const repeatChapter = useRepeatChapter()
+  const chapterReview = useChapterReviewSummary(state.review, state.isSavingRecord, listedWords)
 
   /** Dictation from the results is for one chapter only. */
   const closeAutoDictation = useCallback(() => {
@@ -266,6 +272,7 @@ export function useResults() {
     isLastChapter,
     isPartial,
     reviewResult,
+    chapterReview,
     practicedCount,
     wrongWords,
     missedWords,

@@ -1,5 +1,8 @@
+import { useSkippedChapters } from '../hooks/useKnownChapters'
 import { useMarkedWord } from '../hooks/useMarkedWord'
 import { useMovedOn } from '../hooks/useMovedOn'
+import { LISTENING_PAUSE, MISTAKES_TO_MEANING, useLateSound, useListeningRepeat } from '../listening'
+import { isReviewJustStarted } from '../reviewStart'
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../store'
 import { AfterPaint } from './AfterPaint'
 import ChapterNumbers from './ChapterNumbers'
@@ -30,6 +33,7 @@ import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import {
   activeDictationConfigAtom,
+  chapterReviewAtom,
   currentDictInfoAtom,
   fontSizeConfigAtom,
   isShowExampleAtom,
@@ -40,6 +44,7 @@ import {
 } from '@/store'
 import { hasPeekedOnPhoneAtom } from '@/store/phoneAtom'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
+import type { Word } from '@/typings'
 import { useAtom, useAtomValue } from 'jotai'
 import { useContext, useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
@@ -69,18 +74,20 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const { practiceId, words, index, isTyping, isFinished, isTransVisible } = useContext(CurrentWordContext)!
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const dispatch = useContext(TypingDispatchContext)!
-  const { isOpen: isDictation, type: dictationType } = useAtomValue(activeDictationConfigAtom)
+  const { isOpen: isDictation, type: dictationType, isListening } = useAtomValue(activeDictationConfigAtom)
   const dictation = isDictation ? dictationType : undefined
   const { id: dictId, language } = useAtomValue(currentDictInfoAtom)
   const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
-  const hasReviewNote = isDictation && (dictId === DAILY_REVIEW_ID || isMissedPractice)
-  const { times: loopTimes } = useAtomValue(loopWordConfigAtom)
+  const hasReviewNote = isDictation && !isListening && (dictId === DAILY_REVIEW_ID || isMissedPractice)
+  const chapterReview = useAtomValue(chapterReviewAtom)
+  const loopConfig = useAtomValue(loopWordConfigAtom)
+  const loopTimes = chapterReview ? 1 : loopConfig.times
   const { isAutoPlayInDictation, isAutoPlayAfterMistake } = useAtomValue(pronunciationConfigAtom)
   const { isOpen: isKeySoundOpen, isOpenClickSound } = useAtomValue(keySoundsConfigAtom)
   const [playKeySound, playWrongSound, playRightSound] = useKeySounds()
   const { foreignFont, translateFont } = useAtomValue(fontSizeConfigAtom)
   const canPlaySound = useCanPlaySound()
-  const canAutoPlay = isTyping && canPlaySound && (isAutoPlayInDictation || !isDictation)
+  const canAutoPlay = isTyping && canPlaySound && (isListening || isAutoPlayInDictation || !isDictation)
   const soundRef = useRef<PhoneSoundRef>(null)
   const isLow = useIsLow()
   const isTight = useIsTight()
@@ -92,7 +99,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const [later] = useState(() => new AfterPaint())
   const attempts = useWordAttempts(later)
   const [rhythm] = useState(createRhythm)
-  const openAttempt = (place: number) => attempts.open(words[place], { practiceId, dictation, isTyping, rhythm })
+  const openAttempt = (place: number) => attempts.open(words[place], { practiceId, dictation, isListening, isTyping, rhythm })
   // The word on show can be ahead of the state of the chapter, which follows once the word is painted.
   const attemptRef = useRef<WordAttempt>()
   attemptRef.current ??= openAttempt(index)
@@ -123,9 +130,26 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     draw()
   }
 
+  /** While the user listens, a finished word stays with its meaning. This goes on from it. */
+  const goOnRef = useRef<() => void>()
+  const goOnTimerRef = useRef(0)
+  const takeGoOn = () => {
+    window.clearTimeout(goOnTimerRef.current)
+    const goOn = goOnRef.current
+    goOnRef.current = undefined
+    return goOn
+  }
+  /** Everything that a key has begun. */
+  const settle = useStableCallback(() => {
+    later.flush()
+    takeGoOn()?.()
+  })
+
   // Another chapter, or a step that was not made by typing.
   useLayoutEffect(() => {
     const attempt = attemptRef.current
+    // Its chapter is gone, and so is what comes after the word.
+    if (attempt?.practiceId !== practiceId) takeGoOn()
     if (!later.isEmpty || !attempt || isFinished || !words[index]) return
     if (attempt.practiceId === practiceId && attempt.word === words[index]) return
     const isSameChapter = attempt.practiceId === practiceId && attempt.word === words[placeRef.current]
@@ -137,21 +161,29 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
 
   // In the middle of a word, what is typed stays. The word was on show then, or it was looked up.
   const dictationRef = useRef(dictation)
+  const wasListeningRef = useRef(isListening)
   useLayoutEffect(() => {
     const attempt = attemptRef.current
     const before = dictationRef.current
-    if (before === dictation || !attempt) return
+    const wasListening = wasListeningRef.current
+    if ((before === dictation && wasListening === isListening) || !attempt) return
     dictationRef.current = dictation
+    wasListeningRef.current = isListening
     const { typing } = attempt
     if (typing.times.length === 0 && typing.wrongCount === 0) attemptRef.current = openAttempt(placeRef.current)
-    else if (!before || !dictation) {
-      typing.setShown(!dictation)
-      attempt.dictation = undefined
+    else {
+      if (!before || !dictation) {
+        typing.setShown(!dictation)
+        attempt.dictation = undefined
+      }
+      attempt.isListening = false
+      // Who begins to listen spells the word from its first letter.
+      if (isListening && !typing.isDone) typing.restart()
     }
     clearWrong()
     draw()
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [dictation])
+  }, [dictation, isListening])
 
   // The time of a break is not typing time.
   const stoppedAtRef = useRef<number>()
@@ -178,34 +210,37 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
       if (!document.hidden) return
       // Without a frame, nothing would come after it. The place is only saved once the page is drawn again.
       flushSync(() => {
-        later.flush()
+        settle()
         dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
       })
     }
     document.addEventListener('visibilitychange', onHide)
     return () => {
       document.removeEventListener('visibilitychange', onHide)
-      later.flush()
+      settle()
       const attempt = attemptRef.current
       if (attempt) attempts.leave(attempt)
       window.clearTimeout(wrongTimerRef.current)
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [later, attempts, dispatch])
+  }, [settle, attempts, dispatch])
 
   const finishWord = (attempt: WordAttempt) => {
     const isLoop = loopCountRef.current < loopTimes - 1
     const place = placeRef.current
     const isLast = place >= words.length - 1
     loopCountRef.current = isLoop ? loopCountRef.current + 1 : 0
-    if (isLoop) showWord(place)
-    else if (!isLast) showWord(place + 1)
-    else draw()
-
-    later.add(() => {
+    const showNext = () => {
+      if (isLoop) showWord(place)
+      else if (!isLast) showWord(place + 1)
+      else draw()
+    }
+    const save = () => {
       playRightSound()
       learn()
       attempts.finish(attempt)
+    }
+    const goOn = () =>
       dispatch({
         type: isLoop
           ? TypingStateActionType.LOOP_CURRENT_WORD
@@ -213,7 +248,26 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
             ? TypingStateActionType.FINISH_CHAPTER
             : TypingStateActionType.NEXT_WORD,
       })
+
+    if (!isListening) {
+      showNext()
+      later.add(() => {
+        save()
+        goOn()
+      })
+      return
+    }
+    draw()
+    later.add(() => {
+      save()
+      // It is not typing time.
+      dispatch({ type: TypingStateActionType.SET_IS_WORD_ON_SHOW, payload: true, willRepeat: isLoop })
     })
+    goOnRef.current = () => {
+      goOn()
+      showNext()
+    }
+    goOnTimerRef.current = window.setTimeout(settle, LISTENING_PAUSE)
   }
 
   const showMistake = (result: Extract<TypeResult, { kind: 'wrong' | 'back' }>, key: string | null) => {
@@ -229,11 +283,15 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     wrongTimerRef.current = window.setTimeout(clearWrong, WRONG_TIME)
   }
 
+  // The finger that starts to listen comes down before the word is heard.
+  const isStartTouchRef = useRef(false)
   const onPress = (press: Press, now: number) => {
+    if (isStartTouchRef.current) return
     const attempt = attemptRef.current
     if (!attempt) return
     const { typing } = attempt
     const { due } = typing
+    if (chapterReview && placeRef.current === 0 && typing.times.length === 0 && press.letter !== due && isReviewJustStarted()) return
     if (!press.isHardware) attempt.isTouched = true
     const result = typing.type(press.letter, now, press)
     if (result.kind === 'none') return
@@ -257,7 +315,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     const { at, letter } = result
     later.add(() => {
       playWrongSound()
-      if (canAutoPlay && isAutoPlayAfterMistake) soundRef.current?.playAgain()
+      if (canAutoPlay && (isListening || isAutoPlayAfterMistake)) soundRef.current?.playAgain()
       navigator.vibrate?.(24)
       attempts.noteMistake(attempt, at, letter)
     })
@@ -269,6 +327,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const onTouch = useStableCallback((now: number) => {
     hasBegunRef.current = true
     if (!isTypingRef.current) {
+      isStartTouchRef.current = isListening && attemptRef.current?.typing.times.length === 0
       isTypingRef.current = true
       // Before the time of this key is noted, not when the page knows that the practice goes on.
       endBreak(now)
@@ -280,13 +339,26 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     })
   })
 
-  const step = useStableCallback((direction: 'prev' | 'next') => {
-    later.flush()
+  const onRelease = useStableCallback(() => {
+    isStartTouchRef.current = false
+    allowSound()
+  })
+
+  const listen = useStableCallback(() => {
+    allowSound()
     hasBegunRef.current = true
+    dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true })
+  })
+
+  const step = useStableCallback((direction: 'prev' | 'next') => {
+    // The finished word is on show while the user listens. The next one is the one that comes anyway.
+    const isGoingOn = goOnRef.current !== undefined
+    settle()
+    hasBegunRef.current = true
+    if (isGoingOn && direction === 'next') return
     loopCountRef.current = 0
     dispatch({ type: TypingStateActionType.STEP_WORD, direction })
   })
-  const settle = useStableCallback(() => later.flush())
   const { markedWord, onMarkedKnown, undoMarked } = useMarkedWord(step)
 
   const [hasPeeked, setHasPeeked] = useAtom(hasPeekedOnPhoneAtom)
@@ -312,23 +384,61 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   usePreloadPronunciationSound(nextWord && getPronunciationText(nextWord, language), nextWord?.notation, isTyping)
 
   const { word, typing } = attemptRef.current
+  const [silentWord, setSilentWord] = useState<Word>()
+  // The meaning stays, even when the sound comes after all.
+  const onSoundFailedChange = useStableCallback((hasFailed: boolean) => {
+    if (hasFailed) setSilentWord(settledWord)
+  })
+  const hasNoSound = isListening && silentWord === word
+  useEffect(() => {
+    if (hasNoSound && attemptRef.current) attemptRef.current.isListening = false
+  }, [hasNoSound])
+  const isExplained = typing.wrongCount >= MISTAKES_TO_MEANING || typing.isShown || typing.isDone || hasNoSound || isPeeking
+
+  // Who begins to listen in the middle of the practice hears the word again.
+  const wasReadyRef = useRef({ canAutoPlay, isListening })
+  useEffect(() => {
+    const before = wasReadyRef.current
+    wasReadyRef.current = { canAutoPlay, isListening }
+    if (isListening && !before.isListening && before.canAutoPlay && !soundRef.current?.isPlaying()) soundRef.current?.play()
+  }, [canAutoPlay, isListening])
+  useLateSound(settledWord, {
+    isWaiting: isListening && canAutoPlay && !hasNoSound,
+    isLoaded: () => soundRef.current?.isLoaded() ?? false,
+    onLate: () => setSilentWord(settledWord),
+  })
+  useListeningRepeat(word, {
+    isWaiting: isListening && canAutoPlay && word === settledWord && typing.times.length === 0 && typing.wrongCount === 0 && !typing.isDone,
+    isPlaying: () => soundRef.current?.isPlaying() ?? false,
+    playAgain: () => soundRef.current?.playAgain() ?? false,
+  })
   const isRevealed = isDictation && typing.isShown
   const movedOn = useMovedOn()
+  const skippedChapters = useSkippedChapters()
   const isFirstRecall = isDictation && !hasPeeked
   const toast = markedWord ? (
     <UndoToast text={t('knownWords.added', { word: markedWord.name })} onUndo={undoMarked} />
   ) : movedOn && !isRevealed ? (
     <UndoToast text={movedOn.text} action={movedOn.back?.text} onUndo={movedOn.back?.goBack} />
+  ) : skippedChapters ? (
+    <UndoToast text={skippedChapters.text} action={t('autoReview.practiceAnyway')} onUndo={skippedChapters.goBack} />
+  ) : chapterReview && index === 0 && !isRevealed ? (
+    <UndoToast
+      text={t(chapterReview.earlierCount > 0 ? 'autoReview.noteOnPhone' : 'autoReview.noteMissedOnPhone', { total: words.length })}
+    />
   ) : !isTyping && index === 0 && hasReviewNote ? (
     <UndoToast text={t(isMissedPractice ? 'missedPractice.noteOnPhone' : 'dailyReview.noteOnPhone')} />
   ) : null
-  const tip = isRevealed
-    ? t('phone.typeRevealed')
-    : !isTyping && !movedOn && (resumedIndex === index || (index > 0 && !hasBegunRef.current))
-      ? t('phone.resumed', { number: index + 1 })
-      : isFirstRecall && !toast
-        ? t('phone.recallTip')
-        : null
+  const tip =
+    isRevealed && !typing.isDone
+      ? t('phone.typeRevealed')
+      : hasNoSound
+        ? t('listening.noSound')
+        : !isTyping && !movedOn && (resumedIndex === index || (index > 0 && !hasBegunRef.current))
+          ? t('phone.resumed', { number: index + 1 })
+          : isFirstRecall && !toast
+            ? t(!isListening ? 'phone.recallTip' : isTyping ? 'listening.tipOnPhone' : 'listening.startOnPhone')
+            : null
 
   return (
     <div
@@ -354,12 +464,26 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
             onPeek={onPeek}
           />
           <div className="flex shrink-0 justify-center px-gutter low:-my-1.5 tight:-my-2.5">
-            <PhoneSound ref={soundRef} word={settledWord} canAutoPlay={canAutoPlay} />
+            <PhoneSound
+              ref={soundRef}
+              word={settledWord}
+              canAutoPlay={canAutoPlay}
+              isPhoneticHidden={isListening && !isExplained}
+              onFailedChange={onSoundFailedChange}
+            />
           </div>
-          <WordDetails word={word} isDictation={isDictation} isTransVisible={isTransVisible} scale={textScale} />
+          <WordDetails
+            word={word}
+            isDictation={isDictation}
+            isListening={isListening}
+            isTransVisible={isListening ? isExplained : isTransVisible}
+            scale={textScale}
+          />
         </div>
         <ChapterNumbers
-          actions={<WordButtons word={settledWord} isTyping={isTyping} onMarkedKnown={onMarkedKnown} beforeChange={settle} />}
+          actions={
+            <WordButtons word={settledWord} isTyping={isTyping} onMarkedKnown={onMarkedKnown} onListen={listen} beforeChange={settle} />
+          }
           tip={tip}
           toast={toast}
         />
@@ -370,7 +494,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
         getWord={() => (attemptRef.current as WordAttempt).typing}
         onPress={onPress}
         onTouch={onTouch}
-        onRelease={allowSound}
+        onRelease={onRelease}
       />
     </div>
   )

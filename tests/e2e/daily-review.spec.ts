@@ -1,12 +1,22 @@
 import { type Page, expect, readWord, test } from './setup'
 import { readFileSync } from 'node:fs'
 
+// English words are reviewed on cards, see memorize.spec.ts. The other languages have this review. Here, a dictionary for programmers
+// has the words of CET-4.
+const DICT = 'coder'
+const DICT_NAME = '程序员常用词'
+
 const cet4Words: { name: string }[] = JSON.parse(readFileSync('public/dicts/CET4_T.json', 'utf-8'))
 
 type PracticeRecord = { word: string; daysAgo: number; wrongCount?: number; dict?: string }
 
 /** Opens the practice page with these practice records, oldest first. */
-async function openWithRecords(page: Page, records: PracticeRecord[], storage: Record<string, unknown> = {}) {
+async function openWithRecords(page: Page, records: PracticeRecord[], storage: Record<string, unknown> = {}, dictId = DICT) {
+  await page.route('**/dicts/it-words.json', (route) => route.fulfill({ json: cet4Words }))
+  // The fixture chooses CET-4 on every load.
+  await page.addInitScript((dictId) => {
+    if (localStorage.getItem('currentDict') === '"cet4"') localStorage.setItem('currentDict', JSON.stringify(dictId))
+  }, dictId)
   await page.addInitScript((storage) => {
     Object.entries({ hasSeenReviewIntro: true, ...storage }).forEach(([key, value]) => {
       // The fixture sets some keys on every load. These are only the state from before the first visit.
@@ -18,12 +28,12 @@ async function openWithRecords(page: Page, records: PracticeRecord[], storage: R
   await page.goto('/error-book')
   await expect(page.getByText('还没有错词')).toBeVisible()
   await page.evaluate(
-    (records) =>
+    ({ records, DICT_ID }) =>
       new Promise<void>((resolve) => {
         const open = indexedDB.open('RecordDB')
         open.onsuccess = () => {
           const transaction = open.result.transaction('wordRecords', 'readwrite')
-          records.forEach(({ word, daysAgo, wrongCount = 0, dict = 'cet4' }) => {
+          records.forEach(({ word, daysAgo, wrongCount = 0, dict = DICT_ID }) => {
             const time = new Date()
             time.setDate(time.getDate() - daysAgo)
             transaction
@@ -36,7 +46,7 @@ async function openWithRecords(page: Page, records: PracticeRecord[], storage: R
           }
         }
       }),
-    records,
+    { records, DICT_ID: dictId },
   )
   await page.goto('/')
 }
@@ -99,7 +109,7 @@ test('the words that are due today are reviewed in dictation, and the chapter go
   await expect(page.getByRole('button', { name: '重复本章' })).toBeHidden()
 
   await page.keyboard.press('Enter')
-  await expect(page.getByRole('link', { name: 'CET-4' })).toBeVisible()
+  await expect(page.getByRole('link', { name: DICT_NAME })).toBeVisible()
   await expect(page.getByRole('button', { name: /^第 \d 章/ })).toBeVisible()
   await expect(anyReviewButton(page)).toBeHidden()
   // The dictation belongs to the review only.
@@ -120,7 +130,7 @@ test('a review that is left halfway keeps the place in the chapter, and offers i
   await typeHiddenWord(page, 'remote')
   await expect.poll(() => readWord(page)).toBe(hidden('salary'))
 
-  await page.getByRole('button', { name: '回到 CET-4 第 1 章' }).click()
+  await page.getByRole('button', { name: `回到 ${DICT_NAME} 第 1 章` }).click()
   await expect.poll(() => readWord(page)).toBe('explosive')
   await reviewButton(page, 1).click()
   await expect.poll(() => readWord(page)).toBe(hidden('salary'))
@@ -129,17 +139,17 @@ test('a review that is left halfway keeps the place in the chapter, and offers i
 test('a review whose dictionary loads slowly does not open after the user has left', async ({ page }) => {
   let release: () => void = () => undefined
   const isReleased = new Promise<void>((resolve) => (release = resolve))
-  await page.route('**/dicts/CET6_T.json', async (route) => {
+  await page.route('**/dicts/Modern_Dev_CLI.json', async (route) => {
     await isReleased
     await route.fallback()
   })
-  await openWithRecords(page, [{ word: 'numerous', daysAgo: 1, dict: 'cet6' }])
-  const requested = page.waitForRequest('**/dicts/CET6_T.json')
+  await openWithRecords(page, [{ word: 'numerous', daysAgo: 1, dict: 'modern-dev-cli' }])
+  const requested = page.waitForRequest('**/dicts/Modern_Dev_CLI.json')
   await reviewButton(page, 1).click()
   await requested
-  await page.getByRole('link', { name: 'CET-4' }).click()
+  await page.getByRole('link', { name: DICT_NAME }).click()
   await expect(page).toHaveURL(/\/gallery/)
-  const loaded = page.waitForResponse('**/dicts/CET6_T.json')
+  const loaded = page.waitForResponse('**/dicts/Modern_Dev_CLI.json')
   release()
   await loaded
   await page.waitForTimeout(500)
@@ -170,16 +180,16 @@ test('a review has at most 20 words, and more on request', async ({ page }) => {
 test('known words and words that left their dictionary are not reviewed', async ({ page }) => {
   await openWithRecords(page, [
     { word: 'notaword', daysAgo: 1, wrongCount: 5 },
-    { word: 'kettle', daysAgo: 1, dict: 'cet6' },
+    { word: 'kettle', daysAgo: 1, dict: 'modern-dev-cli' },
     { word: 'salary', daysAgo: 1 },
   ])
   await reviewButton(page, 3).click()
-  // "kettle" is not in CET-6.
+  // "kettle" is not in the other dictionary.
   await expect.poll(() => readWord(page)).toBe(hidden('salary'))
   await page.keyboard.press('Enter')
   await expect(page.getByText(/按任意键/)).toBeHidden()
   await page.keyboard.press('Control+k')
-  await expect(page.getByRole('button', { name: '继续 CET-4 第 1 章' })).toBeVisible()
+  await expect(page.getByRole('button', { name: `继续 ${DICT_NAME} 第 1 章` })).toBeVisible()
   await page.keyboard.press('Escape')
   await expect.poll(() => readWord(page)).toBe('cancel')
   await expect(anyReviewButton(page)).toBeHidden()
@@ -219,15 +229,15 @@ test('someone without anything to review sees nothing new', async ({ page }) => 
 for (const language of ['zh', 'en']) {
   test(`nothing in the header overlaps in a narrow window (${language})`, async ({ page }) => {
     const words = Array.from(cet4Words.slice(0, 20), ({ name }) => ({ word: name, daysAgo: 2, wrongCount: 1 }))
-    await openWithRecords(page, words, { interfaceLanguage: language })
+    await openWithRecords(page, words, { interfaceLanguage: language }, 'cet4')
     await page.evaluate((language) => localStorage.setItem('interfaceLanguage', language), language)
     await page.reload()
-    await expect(page.getByRole('button', { name: /^(今日复习|Review) .*20/ })).toBeVisible()
+    await expect(page.getByRole('button', { name: /^(今日复习|Review) .*10/ })).toBeVisible()
     // The longer the number, the less space is left.
     await page.getByRole('button', { name: /^(第 1 章|Chapter 1)$/ }).click()
     await page.getByRole('option', { name: /\b100\b/ }).click()
     await expect(page.getByRole('listbox')).toBeHidden()
-    for (const width of [640, 660, 700, 767, 768, 800, 1024]) {
+    for (const width of [640, 660, 700, 767, 768, 800, 820, 900, 1024, 1279, 1280]) {
       await page.setViewportSize({ width, height: 720 })
       const overlaps = await page.evaluate(() => {
         const items = Array.from(document.querySelectorAll('header a, header button'), (item) => ({
@@ -253,7 +263,7 @@ test('the place in the dictionary is saved when a review starts', async ({ page 
   await reviewButton(page, 1).click()
   await expect.poll(() => readWord(page)).toBe(hidden('remote'))
   // Versions without the daily review only know this copy of the place.
-  const place = await page.evaluate(() => JSON.parse(localStorage.getItem('dictPlaces') ?? '{}').cet4)
+  const place = await page.evaluate(() => JSON.parse(localStorage.getItem('dictPlaces') ?? '{}').coder)
   expect(place).toMatchObject({ chapter: 0, progress: { index: 1 } })
 })
 
@@ -265,15 +275,13 @@ test('a review on a tablet asks for a keyboard, without the hint for hidden word
   await page.setViewportSize({ width: 820, height: 1180 })
   await openWithRecords(page, [{ word: 'explosive', daysAgo: 3 }])
   const notice = page.getByRole('heading', { name: '练习需要键盘', exact: true })
-  await expect(page.getByRole('button', { name: '先翻看单词' })).toBeVisible()
+  await expect(notice).toBeVisible()
 
   // A click of the mouse would count as a computer.
   await reviewButton(page, 1).dispatchEvent('click')
   await expect(anyReviewButton(page)).toHaveCount(0)
   await expect(notice).toBeVisible()
   await expect(page.getByText(/按住 .* 看/)).toHaveCount(0)
-  // Dictation hides the words, so there is nothing to read through.
-  await expect(page.getByRole('button', { name: '先翻看单词' })).toHaveCount(0)
 
   await page.keyboard.press('Enter')
   await expect(notice).toBeHidden()

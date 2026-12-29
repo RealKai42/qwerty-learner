@@ -1,13 +1,35 @@
+import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useIsOpenRef } from '@/hooks/useIsOpenRef'
 import { useListPractice } from '@/hooks/useListPractice'
 import { currentDictInfoAtom } from '@/store'
 import { customDictsVersionAtom } from '@/store/customDictsAtom'
+import { currentPlaceAtom } from '@/store/dictPlaceAtom'
+import { memorizeConfigAtom } from '@/store/memorizeAtom'
 import { showNotice } from '@/store/noticeAtom'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
+import type { PlanSettings } from '@/utils/memorize'
+import { countToday } from '@/utils/memorize'
 import { countTodaysReview, startTodaysReview } from '@/utils/review'
 import { useAtomValue } from 'jotai'
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { useNavigate } from 'react-router-dom'
+
+/** What the cards need to know to choose the words of today. `isOnPage` is false for the review that the practice offers. */
+export function usePlanSettings(isOnPage = false): PlanSettings {
+  const { newPerDay, source, hasStarted } = useAtomValue(memorizeConfigAtom)
+  const place = useAtomValue(currentPlaceAtom)
+  const dictId = place?.dictId
+  const chapter = place?.chapter ?? 0
+  const hasFresh = isOnPage || hasStarted
+  return useMemo(
+    () => ({ newPerDay, source, hasFresh, place: dictId === undefined ? undefined : { dictId, chapter } }),
+    [newPerDay, source, hasFresh, dictId, chapter],
+  )
+}
+
+/** The address of the cards that begins with the first one, without the page before it. */
+export const START_CARDS_PATH = '/memorize?review'
 
 /** How many words are left to review today. Pass something that changes when there may be new records. */
 export function useReviewCount(revision: unknown) {
@@ -15,13 +37,16 @@ export function useReviewCount(revision: unknown) {
   // The user may have taken a word out of a dictionary of their own.
   const dictsVersion = useAtomValue(customDictsVersionAtom)
   const [count, setCount] = useState(0)
+  const settings = usePlanSettings()
 
   useEffect(() => {
     let isStale = false
     const update = () => {
       // The page can stay open until the next day.
       if (document.visibilityState === 'hidden') return
-      countTodaysReview(language)
+      // English words are reviewed on cards.
+      const counting = language === 'en' ? countToday(settings) : countTodaysReview(language)
+      counting
         .then((newCount) => {
           if (!isStale) setCount(newCount)
         })
@@ -33,22 +58,51 @@ export function useReviewCount(revision: unknown) {
       isStale = true
       document.removeEventListener('visibilitychange', update)
     }
-  }, [language, revision, dictsVersion])
+  }, [language, revision, dictsVersion, settings])
 
   return count
 }
 
-/** Opens the review of today in place of the current chapter. */
+/** How many words are left to review today, read once, as soon as `isReady`. */
+export function useLeftReviewCount(isReady: boolean): number | undefined {
+  const { language } = useAtomValue(currentDictInfoAtom)
+  const [count, setCount] = useState<number>()
+  const settings = usePlanSettings()
+
+  useEffect(() => {
+    if (!isReady) return
+    let isStale = false
+    const counting = language === 'en' ? countToday(settings) : countTodaysReview(language)
+    counting
+      .then((newCount) => {
+        if (!isStale) setCount(newCount)
+      })
+      .catch((error) => console.error('读取今日复习时出错：', error))
+    return () => {
+      isStale = true
+    }
+  }, [isReady, language, settings])
+
+  return count
+}
+
+/** Opens the review of today: the cards for English, and for other languages a list in place of the current chapter. */
 export function useStartReview() {
   const { t } = useTranslation()
   const { language } = useAtomValue(currentDictInfoAtom)
   const { start } = useListPractice()
+  const navigate = useNavigate()
+  const nextPageState = useNextPageState()
   const isLoadingRef = useRef(false)
   const isOpenRef = useIsOpenRef()
 
   /** Returns whether there was a word to review. */
   return useCallback(
     async (options?: { isMore: boolean }): Promise<boolean> => {
+      if (language === 'en') {
+        navigate(START_CARDS_PATH, { state: nextPageState })
+        return true
+      }
       if (isLoadingRef.current) return true
       isLoadingRef.current = true
       try {
@@ -63,6 +117,6 @@ export function useStartReview() {
         isLoadingRef.current = false
       }
     },
-    [isOpenRef, language, start, t],
+    [isOpenRef, language, navigate, nextPageState, start, t],
   )
 }

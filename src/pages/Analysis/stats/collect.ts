@@ -5,9 +5,13 @@ import { MIN_WEEK_WORDS } from './summarize'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { LanguageType } from '@/typings'
 import { db } from '@/utils/db'
+import { readAllCards } from '@/utils/db/cards'
 import { isCustomDictId } from '@/utils/db/custom-dict-db'
 import type { IChapterRecord, IWordRecord, LetterMistakes } from '@/utils/db/record'
 import type { WordKeys } from '@/utils/db/sentences'
+import type { GivenAnswer } from '@/utils/memorize/answers'
+import { readGivenAnswers } from '@/utils/memorize/answers'
+import { readForgottenDays } from '@/utils/memorize/forgottenDays'
 import { getCurrentName } from '@/utils/renamedWords'
 import type { WordSchedule } from '@/utils/review/schedule'
 import { addRecord, correctTime, getScheduleKey, toDay } from '@/utils/review/schedule'
@@ -36,6 +40,8 @@ export type DayStats = {
   articles: Map<string, number>
   /** The letters of the words, and the right keys of the sentences. */
   letters: number
+  /** How many times the user has answered a card. */
+  answers: number
   /** How many words were practiced for the first time. */
   newWordCount: number
   /** Of the finished chapters and of all sentences. */
@@ -126,6 +132,7 @@ const createDay = (): DayStats => ({
   sentences: new Set(),
   articles: new Map(),
   letters: 0,
+  answers: 0,
   newWordCount: 0,
   seconds: 0,
   chapters: new Map(),
@@ -222,7 +229,25 @@ class WordCollector {
   private stages: [number, number, number] = [0, 0, 0]
   private week?: number
 
-  constructor(private stats: Stats) {}
+  /** `forgottenDays` has the days on which each English word was on a card, see `readForgottenDays`. */
+  constructor(
+    private stats: Stats,
+    private forgottenDays: ReadonlyMap<string, ReadonlyMap<number, boolean>>,
+  ) {}
+
+  /**
+   * An answer on a card. It says how well the user knows the word, and that they were here, but nothing about their typing.
+   * A forgotten word is typed while it is in view right after it, and that does not make the day a good one.
+   */
+  addAnswer({ word: name, dict, timeStamp, day, isRecalled }: GivenAnswer) {
+    const word = getCurrentName(dict, name)
+    const dayStats = getDay(this.stats, day)
+    dayStats.words.add(word)
+    dayStats.answers += 1
+    getOrCreate(dayStats.chapters, dict, () => new Set()).add(-1)
+    this.moveTo(day)
+    this.follow({ word, dict, timeStamp, wrongCount: 0, isPeeked: !isRecalled }, dayStats, day)
+  }
 
   add(record: IWordRecord) {
     const { stats } = this
@@ -246,24 +271,34 @@ class WordCollector {
     const letterCount = record.word.toLowerCase().length
     stats.letterCount += record.timing.length === letterCount - 1 ? letterCount : record.timing.length
 
-    const week = getMonday(day)
-    if (this.week !== undefined && week > this.week) this.finishWeek()
-    this.week = Math.max(week, this.week ?? week)
-
-    // A dictionary that was removed has no language any more. Its words stay with the English ones, as in the error book.
-    const language: LanguageType = idDictionaryMap[dict]?.language ?? 'en'
-    const key = getScheduleKey(language, word)
-    const old = this.words.get(key)
+    this.moveTo(day)
+    const old = this.follow({ ...record, word }, dayStats, day)
     if (old && day > old.lastDay) {
       const recall = stats.recall[GAP_LIMITS.findIndex((limit) => day - old.lastDay <= limit)]
       recall.total += 1
       if (wrongCount === 0 && !isPeeked) recall.right += 1
     }
+  }
+
+  private moveTo(day: number) {
+    const week = getMonday(day)
+    if (this.week !== undefined && week > this.week) this.finishWeek()
+    this.week = Math.max(week, this.week ?? week)
+  }
+
+  /** Returns what was known about the word before. */
+  private follow(record: Parameters<typeof addRecord>[1], dayStats: DayStats, day: number): WordSchedule | undefined {
+    const { word, dict } = record
+    // A dictionary that was removed has no language any more. Its words stay with the English ones, as in the error book.
+    const language: LanguageType = idDictionaryMap[dict]?.language ?? 'en'
+    const key = getScheduleKey(language, word)
+    const old = this.words.get(key)
     if (!old) dayStats.newWordCount += 1
-    const schedule = addRecord(old, { ...record, word }, language)
+    const schedule = addRecord(old, record, language, language === 'en' ? this.forgottenDays.get(word)?.get(day) : undefined)
     this.words.set(key, schedule)
     if (old) this.stages[getStage(old)] -= 1
     this.stages[getStage(schedule)] += 1
+    return old
   }
 
   private finishWeek() {
@@ -310,7 +345,14 @@ function addChapter(
 export async function collectStats(year?: number): Promise<Stats> {
   const isCounted = (timeStamp: number) => year === undefined || new Date(timeStamp * 1000).getFullYear() === year
   const stats = createStats()
-  const collector = new WordCollector(stats)
+
+  // Both kinds of records come in the order of the time. Without the database of the cards, the rest is still there.
+  const answers = readGivenAnswers(await readAllCards().catch(() => [])).filter(({ timeStamp }) => isCounted(timeStamp))
+  const collector = new WordCollector(stats, readForgottenDays(answers))
+  let nextAnswer = 0
+  const addAnswersUntil = (time: number) => {
+    while (nextAnswer < answers.length && answers[nextAnswer].timeStamp <= time) collector.addAnswer(answers[nextAnswer++])
+  }
 
   let lastTime: number | undefined
   for (let lastId = 0; ;) {
@@ -319,11 +361,14 @@ export async function collectStats(year?: number): Promise<Stats> {
       const repaired = repairWordRecord(record)
       if (!repaired) return
       lastTime = correctTime(repaired.timeStamp, lastTime)
-      if (lastTime !== undefined && isCounted(lastTime)) collector.add({ ...repaired, timeStamp: lastTime })
+      if (lastTime === undefined || !isCounted(lastTime)) return
+      addAnswersUntil(lastTime)
+      collector.add({ ...repaired, timeStamp: lastTime })
     })
     if (records.length < CHUNK_LENGTH) break
     lastId = records[records.length - 1].id
   }
+  addAnswersUntil(Infinity)
   collector.finish()
 
   const weeks: Record<'computer' | 'phone', Weeks> = { computer: stats.weeks, phone: new Map() }

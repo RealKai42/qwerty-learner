@@ -45,17 +45,21 @@ export function getScheduleKey(language: LanguageType, word: string): string {
   return `${language}/${word}`
 }
 
-/** The schedule of a word after one more practice record. */
+/**
+ * The schedule of a word after one more practice record. `hasFailedDay` is the answer on a card of that day. It counts more than
+ * the typing, where one wrong key can be a slip of the finger.
+ */
 export function addRecord(
   old: WordSchedule | undefined,
   { word, dict, timeStamp, wrongCount, isPeeked }: Pick<IWordRecord, 'word' | 'dict' | 'timeStamp' | 'wrongCount' | 'isPeeked'>,
   language: LanguageType,
+  hasFailedDay?: boolean,
 ): WordSchedule {
   const day = toDay(new Date(timeStamp * 1000))
   const isSameDay = old !== undefined && day <= old.lastDay
   const before = isSameDay ? old.before : old && { step: old.step, dueDay: old.dueDay }
   const lastDay = isSameDay ? old.lastDay : day
-  const hasFailed = wrongCount > 0 || !!isPeeked || (isSameDay && old.hasFailed)
+  const hasFailed = hasFailedDay ?? (wrongCount > 0 || !!isPeeked || (isSameDay && old.hasFailed))
 
   return {
     ...getNextStep(before, lastDay, hasFailed),
@@ -76,6 +80,13 @@ function getNextStep(before: Step | undefined, day: number, hasFailed: boolean):
   if (day < before.dueDay) return before
   const step = before.step + 1
   return { step, dueDay: step < REVIEW_INTERVALS.length ? day + REVIEW_INTERVALS[step] : Infinity }
+}
+
+/** The step of a word after all days that it was practiced on, in their order, see `WordSchedule`. */
+export function getStep(days: readonly { day: number; hasFailed: boolean }[]): number {
+  let step: Step | undefined
+  for (const { day, hasFailed } of days) step = getNextStep(step, day, hasFailed)
+  return step?.step ?? 0
 }
 
 /** A failed word goes before the other words that were due up to this many days later. */

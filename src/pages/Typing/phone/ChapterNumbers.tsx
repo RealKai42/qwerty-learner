@@ -37,15 +37,15 @@ export default function ChapterNumbers({ actions, tip, toast }: ChapterNumbersPr
       <div className="min-w-0 text-right text-[13px] leading-[17px] text-balance text-muted-foreground">
         <div role="status">{tip}</div>
         {!tip && (
-          <p data-testid="chapter-numbers" className="whitespace-nowrap tabular-nums">
+          <p data-testid="chapter-numbers" className="whitespace-nowrap tabular-nums [@media(max-width:359px)]:[&:lang(en)]:hidden">
             {isTyping ? (
               <>
                 {/* The first to give way to the buttons on a narrow phone. */}
-                <span className="[@media(max-width:374px)]:hidden">
+                <span className="[@media(max-width:399px)]:hidden [@media(max-width:429px)]:[&:lang(en)]:hidden">
                   <span className="sr-only">{t('speed.time')} </span>
                   {`${formatDuration(time)} · `}
                 </span>
-                {`${wpm} WPM · `}
+                <span className="[@media(max-width:340px)]:hidden">{`${wpm} WPM · `}</span>
                 <span className="sr-only">{t('result.accuracy')} </span>
                 {`${getAccuracy(chapterData)}%`}
               </>

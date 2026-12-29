@@ -85,7 +85,8 @@ export default function WordsSection({ stats, today }: { stats: Stats; today: nu
       </div>
       <p className="mt-1 text-sm text-muted-foreground">{t('analysis.words.stages')}</p>
 
-      <Totals totals={totals} />
+      {/* A user of the cards may not have typed anything yet. */}
+      {stats.letterCount > 0 && <Totals totals={totals} />}
 
       {(hasGrowth || recallPoints) && (
         <Columns>

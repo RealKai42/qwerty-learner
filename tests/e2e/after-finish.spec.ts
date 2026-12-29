@@ -1,6 +1,6 @@
 import { DAY, START, entry, merge, openData, openDevice, saveBackup, wordRecord, writeData } from './backup-helpers'
 import { PHONE_OPTIONS, emulatePhone, phoneResults, readPhoneWord, setBefore, touchKeys, typePhoneWord } from './phone-helpers'
-import { type Page, expect, readWord, test } from './setup'
+import { type Page, expect, openOldReview, readWord, test } from './setup'
 import { readFileSync } from 'node:fs'
 
 const WORDS: string[] = JSON.parse(readFileSync('public/dicts/CET4_T.json', 'utf-8')).map(({ name }: { name: string }) => name)
@@ -218,7 +218,7 @@ test('after a finished chapter and a daily review, the next visit opens the chap
   await writeData(page, { wordRecords: [wordRecord('remote', START + 57 * DAY, { id: 100 })] })
   await reopen(page)
   await expect(chapterButton(page, 2)).toBeVisible()
-  await page.getByRole('button', { name: '今日复习 1 词' }).click()
+  await openOldReview(page, [{ name: 'remote', trans: ['遥远的'], dict: 'cet4' }], 1)
   await start(page)
   await typeWord(page, 'remote', true)
   await expect(results(page)).toBeVisible()

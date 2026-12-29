@@ -1,7 +1,6 @@
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { currentDictInfoAtom } from '@/store'
 import type { PracticeWord } from '@/store/wordBookAtom'
-import { isPracticeListId } from '@/store/wordBookAtom'
 import type { Word } from '@/typings'
 import { useIsInWordBook, useToggleWordBook } from '@/utils/db/word-book'
 import { useAtomValue } from 'jotai'
@@ -12,8 +11,8 @@ import IconBookmarkFilled from '~icons/tabler/bookmark-filled'
 /** The dictionary that a word of the current practice belongs to. */
 export function useWordSource(word: Word) {
   const { id, language, languageCategory } = useAtomValue(currentDictInfoAtom)
-  // A word practiced from the word book or the error book keeps the dictionary it came from.
-  const dict = isPracticeListId(id) ? ((word as Word & Partial<PracticeWord>).dict ?? id) : id
+  // Words of the word book, the error book and the review after a chapter keep the dictionary they came from.
+  const { dict = id } = word as Word & Partial<PracticeWord>
   return { id: dict, language, languageCategory }
 }
 

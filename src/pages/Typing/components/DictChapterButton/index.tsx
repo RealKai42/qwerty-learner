@@ -1,4 +1,4 @@
-import { useMissedPractice } from '../../hooks/useMissedPractice'
+import { useLeaveExtraPractice } from '../../hooks/useMissedPractice'
 import { PracticeStatusContext, TypingDispatchContext, TypingStateActionType } from '../../store'
 import BackToDictionaryButton from '@/components/BackToDictionaryButton'
 import ListButton from '@/components/ListButton'
@@ -40,12 +40,12 @@ export const DictChapterButton = () => {
   const isReviewMode = useAtomValue(isReviewModeAtom)
   const nextPageState = useNextPageState()
 
-  const { isMissedPractice, leave: leaveMissedPractice } = useMissedPractice()
+  const leaveExtraPractice = useLeaveExtraPractice()
 
   const chooseChapter = (chapter: number) => {
     setCurrentChapter(chapter)
-    if (chapter === currentChapter && isMissedPractice) {
-      leaveMissedPractice()
+    if (chapter === currentChapter && leaveExtraPractice) {
+      leaveExtraPractice()
       dispatch?.({ type: TypingStateActionType.SET_IS_TYPING, payload: wasTypingRef.current })
       return
     }

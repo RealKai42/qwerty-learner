@@ -151,7 +151,7 @@ export default function Analysis() {
               ref={scrollRef}
               onScroll={isPhone ? followScroll : undefined}
               tabIndex={-1}
-              className={`${styles.page} customized-scrollbar scroll-fade -mx-3 flex-1 divide-y divide-border overflow-x-hidden overflow-y-auto px-3 outline-hidden phone:-mx-column phone:overscroll-contain phone:px-column`}
+              className={`${styles.page} customized-scrollbar -mx-3 flex-1 divide-y divide-border overflow-x-hidden overflow-y-auto scroll-fade px-3 outline-hidden phone:-mx-column phone:overscroll-contain phone:px-column`}
             >
               <YearReviewBand days={stats.days} />
               {has.words && <WordsSection stats={stats} today={today} />}

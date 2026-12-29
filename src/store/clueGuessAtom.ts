@@ -55,7 +55,3 @@ export const mergeClueRoundsAtom = atom(null, (_get, set, other: Rounds) => {
     set(storedRoundsAtom, now)
   }
 })
-
-const SEEN_KEY = 'hasSeenDailyWords'
-/** Whether the page was opened once. Until then, its link has a dot. */
-export const hasSeenDailyWordsAtom = atomWithSafeStorage(SEEN_KEY, readStoredValue(SEEN_KEY, false))

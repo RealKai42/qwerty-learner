@@ -10,6 +10,7 @@ import { splitAtWord } from '@/utils/exampleWord'
 import { formatHotkey } from '@/utils/hotkeys'
 import { examplesFetcher, getExampleUrl, getNotesUrl, getWordLookupKey, notesFetcher } from '@/utils/wordListFetcher'
 import { useAtomValue } from 'jotai'
+import type { ReactNode } from 'react'
 import { memo, useLayoutEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import useSWR from 'swr'
@@ -150,6 +151,8 @@ type ExampleTextProps = {
   /** Optional mobile tap handler to open notes in a bottom sheet. */
   onOpenNotes?: () => void
   onLook?: (isLooking: boolean) => void
+  /** A button right after the last word of the sentence. It reaches over the edge, so there must be room for it at the side. */
+  action?: ReactNode
 } & Pick<ExampleProps, 'showTrans' | 'isWordHidden'>
 
 export function ExampleText({
@@ -162,6 +165,7 @@ export function ExampleText({
   inlineNotes = true,
   onOpenNotes,
   onLook,
+  action,
 }: ExampleTextProps) {
   const { t } = useTranslation()
   // In dictation, non-English/code sentences cannot be safely masked by English Latin word splitting.
@@ -189,6 +193,8 @@ export function ExampleText({
         /* The translator of a browser puts its own elements in place of the text. React then fails to change a part of the sentence, so another sentence is another element. */
         <p key={example.en} lang="en" translate="no" className="text-[0.95em] leading-normal text-secondary-foreground phone:text-[1em]">
           <Sentence example={example} word={word} isWordHidden={isWordHidden} />
+          {/* It takes no room, or it could go to a line of its own. */}
+          {action && <span className="-mr-8 inline-block align-middle phone:-mr-11">{action}</span>}
         </p>
       )}
       <p className="mt-0.5 text-[0.8em] leading-normal text-muted-foreground phone:text-[0.867em]">
@@ -394,16 +400,18 @@ export function MissedWordNotesSource({ className = '' }: { className?: string }
   return <p className={`hidden text-xs text-muted-foreground group-has-data-note:block ${className}`}>{t('example.notesAi')}</p>
 }
 
+type StudyNotesCardProps = { example?: WordExample; note?: WordNote; word: string; action?: ReactNode }
+
 /** The example and the notes in a dialog, or only the notes in a sheet of a phone. */
-export function StudyNotesCard({ example, note, word }: { example?: WordExample; note?: WordNote; word: string }) {
+export function StudyNotesCard({ example, note, word, action }: StudyNotesCardProps) {
   const hasNote = Boolean((note?.c && note.c.length > 0) || note?.m)
   if (!example && !hasNote) return null
 
   return (
     <div className="mt-4 w-full rounded-lg bg-muted px-4 py-3 text-sm">
       {example && (
-        <div className="text-center phone:text-left">
-          <ExampleText example={example} word={word} showTrans isWordHidden={false} inlineNotes={false} />
+        <div className={`text-center phone:text-left ${action ? 'px-4 phone:pr-7 phone:pl-0' : ''}`}>
+          <ExampleText example={example} word={word} showTrans isWordHidden={false} inlineNotes={false} action={action} />
         </div>
       )}
       {note && hasNote && (

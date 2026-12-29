@@ -108,8 +108,7 @@ test('a mistake before the daily review belongs to its dictionary', async ({ pag
   await start(page, 'cancel')
   await mistype(page)
   await reviewButton(page).click()
-  // The review hides its word.
-  await expect.poll(() => readWord(page)).toBe('______')
+  await expect(page.getByRole('heading', { name: 'salary', level: 2 })).toBeVisible()
   await expect.poll(async () => (await readTable(page, 'wordRecords')).length).toBe(2)
   expect((await readTable(page, 'wordRecords'))[1]).toMatchObject({ word: 'cancel', dict: 'cet4', chapter: 0, wrongCount: 1 })
 })

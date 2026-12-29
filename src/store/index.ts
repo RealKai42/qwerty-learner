@@ -3,6 +3,7 @@ import atomWithSafeStorage from './atomWithSafeStorage'
 import { customDictsVersionAtom } from './customDictsAtom'
 import { readStoredValue } from './readStoredValue'
 import { reviewInfoAtom } from './reviewInfoAtom'
+import type { PracticeWord } from './wordBookAtom'
 import { DAILY_REVIEW_ID, isPracticeListId, toPracticeListDictionary, wordBookPracticeAtom } from './wordBookAtom'
 import { defaultFontSizeConfig } from '@/constants'
 import { idDictionaryMap } from '@/resources/dictionary'
@@ -79,7 +80,8 @@ export const pronunciationConfigAtom = atomForConfig('pronunciation', {
 
 export const fontSizeConfigAtom = atomForConfig('fontsize', defaultFontSizeConfig)
 
-export const pronunciationIsOpenAtom = atom((get) => get(pronunciationConfigAtom).isOpen)
+/** Whether the words are read aloud. While the user listens to them, they are in any case. */
+export const pronunciationIsOpenAtom = atom((get) => get(pronunciationConfigAtom).isOpen || get(isListeningAtom))
 
 export const pronunciationIsTransReadAtom = atom((get) => get(pronunciationConfigAtom).isTransRead)
 
@@ -166,15 +168,61 @@ export const dailyReviewConfigAtom = atomForConfig('dailyReviewConfig', {
  */
 export const missedPracticeAtom = atom<{ isDictation: boolean; isTransVisible: boolean; chapterWords: WordWithIndex[] } | null>(null)
 
-/** The dictation as it applies to the current practice. */
+/**
+ * Set while words from earlier are typed after a chapter, see `isAutoReviewAtom`. A change to a switch lasts until the end of
+ * them, and the next ones are typed from memory again. `chapterWords` leads back to the whole chapter.
+ */
+export const chapterReviewAtom = atom<{
+  isDictation: boolean
+  isTransVisible: boolean
+  /** The words with the dictionaries that they came from. */
+  words: PracticeWord[]
+  /** How many of them were not missed in the chapter itself. */
+  earlierCount: number
+  chapterWords: WordWithIndex[]
+} | null>(null)
+
+/** The languages whose words are read aloud as they are spelled, and typed with letters. */
+const LISTENING_LANGUAGES = ['en', 'de', 'id', 'romaji']
+
+/** The daily review asks for the meaning. A word that is only heard does not show that the user knows it. */
+export const canListenAtom = atom(
+  (get) =>
+    get(currentDictIdAtom) !== DAILY_REVIEW_ID &&
+    !get(chapterReviewAtom) &&
+    LISTENING_LANGUAGES.includes(get(currentDictInfoAtom).language),
+)
+
+/**
+ * The choice of the user to spell the words from their sound. It is not a part of `wordDictationConfig`: a version that does not
+ * know it would hide the words without the user having asked for that.
+ */
+export const listeningChoiceAtom = atomWithSafeStorage('isListening', readStoredValue('isListening', false))
+
+/** The dictation as it applies to the current practice. With `isListening`, the word comes from its sound and not from its meaning. */
 export const activeDictationConfigAtom = atom(
   (get) => {
     const config = get(wordDictationConfigAtom)
+    const review = get(chapterReviewAtom)
+    if (review) return { ...config, isOpen: review.isDictation, type: 'hideAll' as WordDictationType, isListening: false }
     const missedPractice = get(missedPracticeAtom)
-    if (missedPractice) return { ...config, isOpen: missedPractice.isDictation }
-    return get(currentDictIdAtom) === DAILY_REVIEW_ID ? { ...config, isOpen: get(dailyReviewConfigAtom).isDictation } : config
+    // The dictation from the results comes first. It is for one chapter only, and then the user listens again.
+    const isFromMemory = missedPractice ? missedPractice.isDictation : !(config.isOpen && config.openBy === 'auto')
+    if (get(listeningChoiceAtom) && get(canListenAtom) && isFromMemory) {
+      return { ...config, type: 'hideAll' as WordDictationType, isOpen: true, isListening: true }
+    }
+    const active = { ...config, isListening: false }
+    if (missedPractice) return { ...active, isOpen: missedPractice.isDictation }
+    return get(currentDictIdAtom) === DAILY_REVIEW_ID ? { ...active, isOpen: get(dailyReviewConfigAtom).isDictation } : active
   },
   (get, set, isOpen: boolean) => {
+    const review = get(chapterReviewAtom)
+    if (review) {
+      set(chapterReviewAtom, { ...review, isDictation: isOpen })
+      return
+    }
+    // The review has a choice of its own.
+    if (get(currentDictIdAtom) !== DAILY_REVIEW_ID) set(listeningChoiceAtom, false)
     const missedPractice = get(missedPracticeAtom)
     if (missedPractice) {
       set(missedPracticeAtom, { ...missedPractice, isDictation: isOpen })
@@ -185,16 +233,32 @@ export const activeDictationConfigAtom = atom(
   },
 )
 
+/** Whether the user spells the words from their sound. The words are on show, asked for by their meaning, or read aloud: one of the three. */
+export const isListeningAtom = atom(
+  (get) => get(activeDictationConfigAtom).isListening,
+  (get, set, isListening: boolean) => {
+    // Without the other one, so that the words are on show once the user has enough of listening.
+    set(activeDictationConfigAtom, false)
+    set(listeningChoiceAtom, isListening)
+    const missedPractice = get(missedPracticeAtom)
+    if (isListening && missedPractice) set(missedPracticeAtom, { ...missedPractice, isDictation: true })
+  },
+)
+
 /** The translation as it applies to the current practice. */
 export const activeTransVisibleAtom = atom(
   (get) => {
+    const review = get(chapterReviewAtom)
+    if (review) return review.isTransVisible
     const missedPractice = get(missedPracticeAtom)
     if (missedPractice) return missedPractice.isTransVisible
     return get(currentDictIdAtom) === DAILY_REVIEW_ID ? get(dailyReviewConfigAtom).isTransVisible : get(isTransVisibleAtom)
   },
   (get, set, isTransVisible: boolean) => {
+    const review = get(chapterReviewAtom)
     const missedPractice = get(missedPracticeAtom)
-    if (missedPractice) set(missedPracticeAtom, { ...missedPractice, isTransVisible })
+    if (review) set(chapterReviewAtom, { ...review, isTransVisible })
+    else if (missedPractice) set(missedPracticeAtom, { ...missedPractice, isTransVisible })
     else if (get(currentDictIdAtom) === DAILY_REVIEW_ID) set(dailyReviewConfigAtom, (old) => ({ ...old, isTransVisible }))
     else set(isTransVisibleAtom, isTransVisible)
   },

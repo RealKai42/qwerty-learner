@@ -78,7 +78,8 @@ export default function PracticeSection({ stats, today }: { stats: Stats; today:
         <PracticeCalendar days={days} range={range} today={today} selectedDay={selectedDay} onSelect={setSelectedDay} />
         <DayDetail day={selectedDay} today={today} stats={days.get(selectedDay)} articleNames={articleNames} />
       </div>
-      {days.size >= MIN_HABIT_DAYS && <HoursChart stats={stats} />}
+      {/* The hours are those of the typing. */}
+      {days.size >= MIN_HABIT_DAYS && stats.hours.some((hours) => hours.some((letters) => letters > 0)) && <HoursChart stats={stats} />}
     </Section>
   )
 }

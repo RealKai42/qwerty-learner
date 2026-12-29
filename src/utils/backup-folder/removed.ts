@@ -7,7 +7,7 @@ import type { Table } from 'dexie'
  * not make up for a loss. The few places where the user takes records away, or brings older ones in, say here how
  * many there are afterwards, and from then on that is the number that must still be there.
  */
-export const RECORD_KINDS = ['words', 'chapters', 'sentences', 'articles'] as const
+export const RECORD_KINDS = ['words', 'chapters', 'sentences', 'articles', 'cards'] as const
 export type RecordKind = (typeof RECORD_KINDS)[number]
 export type RecordCounts = Record<RecordKind, number>
 

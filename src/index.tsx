@@ -16,6 +16,7 @@ import {
   GalleryPage,
   ImportDictPage,
   KnownWordsPage,
+  MemorizePage,
   OwnDictPage,
   SentencePage,
   SupportPage,
@@ -121,6 +122,7 @@ function Root() {
                       <Route path="/own-dict" element={<OwnDictPage />} />
                       <Route path="/analysis" element={<AnalysisPage />} />
                       <Route path="/daily-words" element={<DailyWordsPage />} />
+                      <Route path="/memorize" element={<MemorizePage />} />
                       <Route path="/error-book" element={<ErrorBookPage />} />
                       <Route path="/word-book" element={<WordBookPage />} />
                       <Route path="/known-words" element={<KnownWordsPage />} />

@@ -19,6 +19,7 @@ import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import {
   activeDictationConfigAtom,
+  chapterReviewAtom,
   currentDictInfoAtom,
   isShowAnswerOnHoverAtom,
   isShowExampleAtom,
@@ -29,7 +30,7 @@ import type { Word } from '@/typings'
 import { isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { usesTextArea } from '@/utils/inputMethod'
 import { useAtom, useAtomValue } from 'jotai'
-import { memo, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react'
+import { memo, useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 type WordPanelProps = {
@@ -48,7 +49,10 @@ function WordPanel({ skippedCount }: WordPanelProps) {
   const [wordComponentKey, setWordComponentKey] = useState(0)
   const [currentWordExerciseCount, setCurrentWordExerciseCount] = useState(0)
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
-  const { times: loopWordTimes } = useAtomValue(loopWordConfigAtom)
+  const isReviewing = useAtomValue(chapterReviewAtom) !== null
+  const loopConfig = useAtomValue(loopWordConfigAtom)
+  // A word that was just typed shows nothing about the memory.
+  const loopWordTimes = isReviewing ? 1 : loopConfig.times
   // Looping the same word keeps this index. Skip, previous, and a new chapter do not.
   useEffect(() => {
     setCurrentWordExerciseCount(0)
@@ -110,7 +114,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
 
   // Without a keyboard, people still read through the words with the arrows, unless dictation hides them.
   // A text area starts from the start button instead.
-  const { isOpen: isDictation } = useAtomValue(activeDictationConfigAtom)
+  const { isOpen: isDictation, isListening } = useAtomValue(activeDictationConfigAtom)
   const canBrowse = isShowPrevAndNextWord && !isDictation && !usesTextArea(currentLanguage)
   const onBrowse = useCallback(() => dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true }), [dispatch])
 
@@ -145,9 +149,10 @@ function WordPanel({ skippedCount }: WordPanelProps) {
   // In dictation, the answer can be shown before the first key too.
   useHoldHotkey('peek', handlePeek, () => isTyping || (isDictation && !isControlChosenByKeyboard()))
 
-  const shouldShowTranslation = useMemo(() => {
-    return isShowTranslation || isTransVisible
-  }, [isShowTranslation, isTransVisible])
+  // While the user listens, the meaning comes with the end of the word, or as a help after a mistake.
+  const [explainedWord, setExplainedWord] = useState<Word>()
+  useLayoutEffect(() => setExplainedWord(undefined), [index, wordComponentKey, isListening])
+  const shouldShowTranslation = isShowTranslation || (isListening ? explainedWord === currentWord : isTransVisible)
 
   return (
     <div className="flex h-full w-full flex-col items-center justify-center">
@@ -167,7 +172,9 @@ function WordPanel({ skippedCount }: WordPanelProps) {
               <div className="absolute flex h-full w-full justify-center">
                 <div className="z-10 flex w-full items-center bg-white/60 backdrop-blur-xs dark:bg-gray-900/60">
                   <p className="w-full text-center text-lg text-secondary-foreground select-none">
-                    <span className="shiny-text">{t(hasStarted ? 'practice.continue' : 'practice.start')}</span>
+                    <span className="shiny-text">
+                      {t(hasStarted ? 'practice.continue' : isListening ? 'listening.start' : 'practice.start')}
+                    </span>
                   </p>
                 </div>
               </div>
@@ -177,8 +184,10 @@ function WordPanel({ skippedCount }: WordPanelProps) {
               <WordComponent
                 key={`${practiceId}-${wordComponentKey}`}
                 word={currentWord}
+                willRepeat={currentWordExerciseCount < loopWordTimes - 1}
                 onFinish={onFinish}
                 onMarkedKnown={onMarkedKnown}
+                onMeaningDue={setExplainedWord}
               />
               <Translation
                 word={currentWord}
@@ -186,7 +195,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
                 showTrans={shouldShowTranslation}
                 onHoverChange={handleShowTranslation}
               />
-              {isShowExample && (
+              {isShowExample && !isListening && (
                 <Example
                   word={currentWord}
                   words={words}

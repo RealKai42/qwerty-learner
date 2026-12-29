@@ -1,13 +1,9 @@
-import atomWithSafeStorage from '@/store/atomWithSafeStorage'
 import { db } from '@/utils/db'
 import { readArticleRecords } from '@/utils/db/articles'
 import { readSentences } from '@/utils/db/sentences'
 import { toDay } from '@/utils/review/schedule'
 import { MIN_REVIEW_DAYS, REVIEW_YEAR, findDays, isReviewTime } from '@/utils/yearReview'
 import { useEffect, useState } from 'react'
-
-/** The year of the review that the user has opened last. Until then, its entry has a dot. */
-export const seenReviewAtom = atomWithSafeStorage<number>('seenYearReview', 0)
 
 /** Whether there are enough days. They do not get fewer, so a yes is kept while the site is open. */
 let hasEnoughDays = false

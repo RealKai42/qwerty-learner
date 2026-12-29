@@ -1,6 +1,6 @@
 import { readTable } from './backup-helpers'
 import { ID, choose, dict, words as ownWords, writeDicts } from './custom-dict-helpers'
-import { type Page, expect, readWord, test } from './setup'
+import { type Page, expect, openOldReview, readWord, test } from './setup'
 
 /** The words of the only chapter. The first letters differ, so a letter for the wrong word is a mistake. */
 const MEANINGS: Record<string, string> = { cancel: '取消', remote: '遥远', salary: '薪水', kettle: '水壶' }
@@ -458,8 +458,7 @@ test('the daily review brings a missed word back the next day, also when it was 
         }
       }),
   )
-  await page.goto('/')
-  await page.getByRole('button', { name: '今日复习 1 词' }).click()
+  await openOldReview(page, [{ name: 'kettle', trans: [MEANINGS.kettle], dict: 'cet6' }])
   await expect.poll(() => readHiddenWord(page)).toBe('kettle')
   // A review is for the words of the day, and has no such practice.
   await start(page)

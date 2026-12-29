@@ -5,7 +5,7 @@ import WordListSheet from './WordListSheet'
 import type { PracticePlace } from '@/components/phone/PracticeHeader'
 import PracticeHeader from '@/components/phone/PracticeHeader'
 import { getDictionaryName } from '@/i18n/dictionary'
-import { currentChapterAtom, currentDictInfoAtom, isReviewModeAtom, missedPracticeAtom } from '@/store'
+import { chapterReviewAtom, currentChapterAtom, currentDictInfoAtom, isReviewModeAtom, missedPracticeAtom } from '@/store'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import { getChapterName, getShortChapterName } from '@/utils'
 import { useAtomValue } from 'jotai'
@@ -49,9 +49,16 @@ function usePlace(): PracticePlace {
   const chapter = useAtomValue(currentChapterAtom)
   const isReviewMode = useAtomValue(isReviewModeAtom)
   const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
+  const isReviewing = useAtomValue(chapterReviewAtom) !== null
   const name = getDictionaryName(dictionary)
   if (isMissedPractice) return { name, detail: t('missedPractice.title'), shortDetail: t('phone.short.again') }
   if (isReviewMode) return { name, detail: t('header.reviewMode'), shortDetail: t('phone.short.review') }
+  if (isReviewing)
+    return {
+      name,
+      detail: `${getChapterName(dictionary, chapter)} · ${t('autoReview.part')}`,
+      shortDetail: t('phone.short.review'),
+    }
   if (dictionary.id === DAILY_REVIEW_ID) return { name }
   return { name, detail: getChapterName(dictionary, chapter), shortDetail: getShortChapterName(dictionary, chapter) }
 }

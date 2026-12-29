@@ -54,7 +54,7 @@ export function AllKnownOnPhone({ total }: { total: number }) {
       title={t('knownWords.allKnown', { total })}
       detail={t('knownWords.allKnownDetail')}
       actions={[
-        { text: t('knownWords.practiceAnyway'), onClick: practiceWholeChapter },
+        { text: t('knownWords.practiceAnyway'), onClick: () => practiceWholeChapter() },
         {
           text: t(isLastChapter ? 'result.otherDictionary' : 'result.next'),
           onClick: () => {

@@ -77,7 +77,7 @@ export default function PracticeCalendar({ days, range: [first, last], today, se
               width={size}
               height={size}
               rx={size * 0.22}
-              fill={`var(--level-${getDayLevel(stats?.letters ?? 0)})`}
+              fill={`var(--level-${getDayLevel(stats)})`}
               stroke={day === selectedDay ? 'var(--series)' : 'transparent'}
               strokeWidth={2}
               data-day={day}

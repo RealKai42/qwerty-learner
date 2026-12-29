@@ -112,17 +112,30 @@ export function stopWord() {
 }
 
 /** Plays a word of a sentence. The word before gets a moment to end. `onSettled` tells whether Youdao has the word. */
-export function playWord(word: string, { volume, rate, isBritish }: PlayOptions, onSettled: (hasSound: boolean) => void) {
+export function playWord(word: string, options: PlayOptions, onSettled: (hasSound: boolean) => void) {
+  playParts(getSpokenWords(word), options, onSettled)
+}
+
+/** Plays all words of a text. `onEnd` tells whether Youdao has any of them, unless something else was played before the end. */
+export function playText(text: string, options: PlayOptions, onEnd: (hasSound: boolean) => void) {
+  let hasAny = false
+  const onSettled = (hasSound: boolean) => {
+    hasAny ||= hasSound
+  }
+  playParts(text.split(/\s+/).flatMap(getSpokenWords), options, onSettled, () => onEnd(hasAny))
+}
+
+function playParts(parts: string[], { volume, rate, isBritish }: PlayOptions, onSettled: (hasSound: boolean) => void, onEnd?: () => void) {
   playId += 1
   const id = playId
-  const parts = getSpokenWords(word)
   const last = playing
   if (last) last.audio.onended = null
   playing = undefined
   waiting = undefined
 
   const playFrom = (index: number): void => {
-    if (index >= parts.length || playId !== id) return
+    if (playId !== id) return
+    if (index >= parts.length) return onEnd?.()
     const clip = getClip(parts[index], isBritish)
     const { audio } = clip
     if (clip.isLoaded === undefined) {

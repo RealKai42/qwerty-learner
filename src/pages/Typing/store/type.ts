@@ -51,6 +51,9 @@ export type WrongWordData = {
   }>
 }
 
+/** What came out of the words from earlier after a chapter. */
+export type ChapterReview = Pick<ChapterData, 'words' | 'userInputLogs'>
+
 export type TypingState = {
   /** Another number for each start of a chapter, also of the same one. A word that is saved late still belongs to its own. */
   practiceId: number
@@ -66,8 +69,16 @@ export type TypingState = {
   isSavingRecord: boolean
   /** A finished word stays on show before the next one. */
   isWordOnShow: boolean
+  /** It comes once more after that. */
+  willRepeatWord: boolean
   /** The chapter goes on after a refresh, and the results from before it are not known. */
   isMissingStats: boolean
   /** Some of the words were typed on the screen of a phone. */
   isPhone: boolean
+  /** The finished chapter, while words from earlier are typed after it. Its results come once they are done. */
+  reviewedChapter?: TypingState
+  /** The words from earlier, once they are done. */
+  review?: ChapterReview
+  /** The last chapter was left for this one, which has not shown a word yet. */
+  isGoingOn?: boolean
 }

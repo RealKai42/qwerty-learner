@@ -1,5 +1,6 @@
 import { pronunciationConfigAtom, pronunciationIsOpenAtom } from '@/store'
 import type { PronunciationType } from '@/typings'
+import { toEnglishAccent } from '@/utils/englishAccent'
 import { kanaReading } from '@/utils/kana'
 import { Howl } from 'howler'
 import { useAtomValue } from 'jotai'
@@ -93,17 +94,27 @@ function takePreloadedSound(src: string): Howl | null {
   return howl
 }
 
-/** `canUsePreloaded` is for the word in practice only. Elsewhere, it would take the sound away from that word. */
-export default function usePronunciationSound(word: string, isLoop?: boolean, notation?: string, canUsePreloaded = false) {
+/**
+ * `canUsePreloaded` is for the word in practice only. Elsewhere, it would take the sound away from that word.
+ * `isEnglish` is for words that may be on show while another language is practiced.
+ */
+export default function usePronunciationSound(
+  word: string,
+  isLoop?: boolean,
+  notation?: string,
+  canUsePreloaded = false,
+  isEnglish = false,
+) {
   const pronunciationConfig = useAtomValue(pronunciationConfigAtom)
+  const type = isEnglish ? toEnglishAccent(pronunciationConfig.type) : pronunciationConfig.type
   const loop = useMemo(() => (typeof isLoop === 'boolean' ? isLoop : pronunciationConfig.isLoop), [isLoop, pronunciationConfig.isLoop])
   const [isPlaying, setIsPlaying] = useState(false)
 
   // Youdao has らけっと but not ラケット. Retry a rejected notation as romaji.
   const [rejectedSrc, setRejectedSrc] = useState('')
   const [failedSrc, setFailedSrc] = useState('')
-  const notationSrc = generateWordSoundSrc(word, pronunciationConfig.type, notation)
-  const src = notationSrc === rejectedSrc ? generateWordSoundSrc(word, pronunciationConfig.type) : notationSrc
+  const notationSrc = generateWordSoundSrc(word, type, notation)
+  const src = notationSrc === rejectedSrc ? generateWordSoundSrc(word, type) : notationSrc
 
   const [sound, setSound] = useState<Howl | null>(null)
 
@@ -159,18 +170,22 @@ export default function usePronunciationSound(word: string, isLoop?: boolean, no
 
   /**
    * Reads the word once more, for a mistake. A reading that is still going on, or still loading, is not cut off:
-   * several mistakes in a row would only play the beginning again and again.
+   * several mistakes in a row would only play the beginning again and again. Returns whether it has been read.
    */
   const playAgain = useCallback(() => {
-    if (sound?.state() === 'loaded' && !sound.playing()) sound.play()
+    if (sound?.state() !== 'loaded' || sound.playing()) return false
+    sound.play()
+    return true
   }, [sound])
+
+  const isLoaded = useCallback(() => sound?.state() === 'loaded', [sound])
 
   const hasFailed = src !== '' && failedSrc === src
   // Howler does not load a failed file again when it is played.
   const reload = useCallback(() => sound?.load(), [sound])
 
   /** `play` does nothing before the sound is there, which is one render after it is asked for. */
-  return { play, playAgain, stop, isPlaying, hasFailed, reload, isReady: sound !== null }
+  return { play, playAgain, stop, isPlaying, isLoaded, hasFailed, reload, isReady: sound !== null }
 }
 
 /**

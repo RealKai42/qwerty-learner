@@ -12,7 +12,7 @@ for (const language of ['zh', 'en']) {
     for (const path of ['/', '/sentences', '/articles?id=gettysburg']) {
       await page.goto(path)
       await expect(path === '/' ? page.getByText(/^(按任意键开始|Press any key to start)/) : current(page)).toBeVisible()
-      for (const width of [640, 800, 1024, 1280, 1440]) {
+      for (const width of [640, 800, 820, 900, 1024, 1280, 1440]) {
         await page.setViewportSize({ width, height: 720 })
         await expect(page.locator('header').getByText('Qwerty Learner', { exact: true })).toBeVisible()
         await expect(sidebar(page).getByRole('link')).toHaveCount(3)
@@ -20,7 +20,7 @@ for (const language of ['zh', 'en']) {
           const name = Array.from(document.querySelectorAll('header h1 span')).find(({ textContent }) => textContent === 'Qwerty Learner')
           const items = Array.from(document.querySelectorAll('header a, header button'), (item) => item.getBoundingClientRect())
             // The button to start over opens below the header.
-            .filter(({ bottom }) => bottom <= 56)
+            .filter(({ bottom, width }) => bottom <= 56 && width > 0)
             .sort((a, b) => a.left - b.left)
           return {
             name: !name || name.scrollWidth > name.clientWidth + 1 || name.getBoundingClientRect().right > items[1].left,

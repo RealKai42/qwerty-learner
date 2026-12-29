@@ -387,7 +387,9 @@ test('each book has its title from top to bottom, and one without a title is onl
 })
 
 test('the levels of the days, the chapters and the pauses change where the page says', () => {
-  expect([0, 1, 139, 140, 349, 350, 699, 700].map(getDayLevel)).toEqual([0, 1, 1, 2, 2, 3, 3, 4])
+  expect([0, 1, 139, 140, 349, 350, 699, 700].map((letters) => getDayLevel({ letters }))).toEqual([0, 1, 1, 2, 2, 3, 3, 4])
+  // A day with cards only is a day too.
+  expect([undefined, { letters: 0, answers: 1 }, { letters: 0, answers: 20 }].map(getDayLevel)).toEqual([0, 1, 2])
   expect([0, 0.64, 0.65, 0.84, 0.85, 1].map(getChapterLevel)).toEqual([0, 0, 1, 1, 2, 2])
   expect(isPause(401, 200)).toBe(true)
   expect(isPause(400, 100)).toBe(false)

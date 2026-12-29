@@ -377,7 +377,7 @@ test('what comes up beside the word leaves the word and the progress in view', a
   await expect
     .poll(async () => {
       const bar = (await undo.boundingBox())!
-      const progress = (await page.locator('.max-w-lg.bg-border').boundingBox())!
+      const progress = (await page.locator('[data-below-word].max-w-lg').boundingBox())!
       return progress.y - bar.y - bar.height
     })
     .toBeGreaterThanOrEqual(12)
@@ -422,7 +422,7 @@ test('the chapters of a dictionary end where the button above them does', async 
 })
 
 test('a low window hides what the usage of the word would cut through', async ({ page }) => {
-  const progress = page.locator('.max-w-lg.bg-border')
+  const progress = page.locator('[data-below-word].max-w-lg')
   const numbers = page.getByText('WPM', { exact: true })
   const notes = page.getByTestId('notes')
   for (const [height, isProgressLeft, areNumbersLeft] of [

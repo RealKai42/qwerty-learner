@@ -49,7 +49,7 @@ function getYearPoster(stats: Stats, lastDay: number, t: TFunction, dictId?: str
     summary: [REVIEW_YEAR, ...figures.map(({ value, unit }) => `${value} ${unit}`), most && `${most.label} ${most.name}`]
       .filter(Boolean)
       .join(' '),
-    levels: Array.from({ length: YEAR_END - YEAR_START + 1 }, (_, index) => getDayLevel(stats.days.get(YEAR_START + index)?.letters ?? 0)),
+    levels: Array.from({ length: YEAR_END - YEAR_START + 1 }, (_, index) => getDayLevel(stats.days.get(YEAR_START + index))),
     futureFrom: lastDay - YEAR_START + 1,
     note,
     figures,

@@ -3,6 +3,7 @@ import { beginIgnoringRepeatSpace } from '../../repeatSpace'
 import { getAccuracy } from '../../store'
 import ShareButton from '../ShareButton'
 import { MissedWordNotesSource } from '../WordPanel/components/Example'
+import AutoReviewTip, { useIsAutoReviewTipOn } from './AutoReviewTip'
 import BackupReminder from './BackupReminder'
 import MoreReviewButton from './MoreReviewButton'
 import RemarkRing from './RemarkRing'
@@ -22,6 +23,7 @@ import { useEffect, useRef } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import IconDonationHouse from '~icons/my-icons/donation-house'
+import IconReview from '~icons/tabler/calendar-repeat'
 import IconDownload from '~icons/tabler/download'
 import IconX from '~icons/tabler/x'
 
@@ -63,6 +65,7 @@ const ResultScreen = () => {
     isLastChapter,
     isPartial,
     reviewResult,
+    chapterReview,
     practicedCount,
     wrongWords,
     missedWords,
@@ -78,6 +81,8 @@ const ResultScreen = () => {
     goNext,
     exit,
   } = useResults()
+
+  const isAutoReviewTipOn = useIsAutoReviewTipOn()
 
   useHotkeys(
     'enter',
@@ -130,6 +135,8 @@ const ResultScreen = () => {
     { preventDefault: true, ignoreEventWhen: isKeyTaken },
   )
 
+  const forgotten = chapterReview?.forgotten ?? []
+
   return (
     <div className="fixed inset-0 z-30 overflow-y-auto">
       <div className="fixed inset-0 animate-in bg-indigo-50/80 backdrop-blur-[2px] duration-200 fade-in dark:bg-gray-900/80"></div>
@@ -175,19 +182,43 @@ const ResultScreen = () => {
             </dl>
 
             <div className="ml-4 flex h-(--panel-height) min-w-0 flex-1 flex-col overflow-hidden rounded-2xl bg-indigo-50 dark:bg-gray-700/50">
-              {listedWords.length > 0 ? (
+              {listedWords.length + forgotten.length > 0 ? (
                 <div className="customized-scrollbar group min-h-0 flex-1 overflow-y-auto p-4">
-                  <ul className="grid grid-cols-2 gap-3">
-                    {listedWords.map(({ word, wrongCount, isPeeked }, index) => (
-                      <WordChip key={`${index}-${word.name}`} word={word} wrongCount={wrongCount} isPeeked={isPeeked} index={index} />
-                    ))}
-                  </ul>
+                  {listedWords.length > 0 && (
+                    <ul className="grid grid-cols-2 gap-3">
+                      {listedWords.map(({ word, wrongCount, isPeeked }, index) => (
+                        <WordChip key={`${index}-${word.name}`} word={word} wrongCount={wrongCount} isPeeked={isPeeked} index={index} />
+                      ))}
+                    </ul>
+                  )}
+                  {forgotten.length > 0 && (
+                    <section aria-label={t('autoReview.forgotten')} className="not-first:mt-5">
+                      <h3 className="mb-2 px-1 text-[13px] font-medium text-secondary-foreground">{t('autoReview.forgotten')}</h3>
+                      <ul className="grid grid-cols-2 gap-3">
+                        {forgotten.map(({ word, wrongCount, isPeeked }, index) => (
+                          <WordChip
+                            key={`${index}-${word.name}`}
+                            word={word}
+                            wrongCount={wrongCount}
+                            isPeeked={isPeeked}
+                            index={listedWords.length + index}
+                          />
+                        ))}
+                      </ul>
+                    </section>
+                  )}
                   <MissedWordNotesSource className="mt-3 px-1" />
                 </div>
               ) : (
                 <div className="flex flex-1 items-center justify-center">
                   <SummaryIcon className={`h-24 w-24 text-indigo-200 dark:text-indigo-400/40 ${styles.chip}`} />
                 </div>
+              )}
+              {chapterReview && (
+                <p className="flex shrink-0 items-center gap-2 border-t border-indigo-200 py-2.5 pr-2.5 pl-5 text-[15px] text-secondary-foreground dark:border-indigo-400/20">
+                  <IconReview className="h-5 w-5 shrink-0 text-brand" />
+                  {chapterReview.text}
+                </p>
               )}
               <div className="flex min-h-12 shrink-0 items-center gap-3 bg-indigo-200 py-2 pr-2.5 pl-5 text-[15px] font-medium text-foreground dark:bg-indigo-500/30">
                 <p className="flex min-w-0 flex-1 items-center gap-2">
@@ -279,7 +310,7 @@ const ResultScreen = () => {
               </Button>
             )}
           </div>
-          <BackupReminder />
+          {isAutoReviewTipOn ? <AutoReviewTip /> : <BackupReminder />}
         </section>
       </div>
     </div>

@@ -1,6 +1,6 @@
 import type { Data, Row } from './backup-helpers'
 import { DAY, START, entry, merge, openData, openDevice, readData, saveBackup, wordRecord, writeData } from './backup-helpers'
-import { expect, readWord, test } from './setup'
+import { expect, openOldReview, readWord, test } from './setup'
 import type { Browser, Page } from '@playwright/test'
 
 // "achive" became "achieve" in this dictionary, which also had the word in the right spelling.
@@ -55,24 +55,16 @@ test('the practice of the mistakes has the corrected word', async ({ browser }) 
 test('the daily review asks for the corrected word, once', async ({ browser }) => {
   const page = await openWith(browser, { wordRecords: [old(), current()] })
   await page.getByRole('button', { name: '今日复习 1 词' }).click()
-  await page.keyboard.press('Enter')
-  await expect(page.getByText(/按任意键/)).toBeHidden()
-  await expect.poll(() => readWord(page)).toBe('_'.repeat('achieve'.length))
-  await page.keyboard.type('achieve', { delay: 40 })
-  await expect(page.getByRole('region', { name: '练习结果' })).toBeVisible()
-  await expect.poll(async () => (await readRecords(page)).map(({ word }) => word)).toEqual(['achive', 'achieve', 'achieve'])
+  await expect(page.getByRole('heading', { name: 'achieve', level: 2 })).toBeVisible()
+  await expect(page.getByText('1 / 1')).toBeVisible()
+  await page.keyboard.press(' ')
+  await page.keyboard.press('j')
+  await expect(page.getByRole('heading', { name: '今天的 1 个词记完了' })).toBeVisible()
 })
 
 test('a daily review from before the correction ends as finished', async ({ browser }) => {
   const page = await openWith(browser, { wordRecords: [current()] })
-  await page.getByRole('button', { name: '今日复习 1 词' }).click()
-  await expect.poll(() => readWord(page)).toBe('_'.repeat('achieve'.length))
-  await page.evaluate(() =>
-    ['wordBookPractice', 'dailyReview'].forEach((key) =>
-      localStorage.setItem(key, (localStorage.getItem(key) ?? '').replaceAll('"achieve"', '"achive"')),
-    ),
-  )
-  await page.reload()
+  await openOldReview(page, [{ name: 'achive', trans: ['完成'], dict: DICT }])
   await expect.poll(() => readWord(page)).toBe('_'.repeat('achive'.length))
   await page.keyboard.press('Enter')
   await expect(page.getByText(/按任意键/)).toBeHidden()

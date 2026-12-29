@@ -6,12 +6,23 @@ import { useComputerPage } from '@/components/phone/useComputerPage'
 import { SettingGroup, SettingSwitch } from '@/components/ui/setting-row'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
-import { activeTransVisibleAtom, currentDictIdAtom, hintSoundsConfigAtom, keySoundsConfigAtom, pronunciationConfigAtom } from '@/store'
+import {
+  activeTransVisibleAtom,
+  chapterReviewAtom,
+  currentDictIdAtom,
+  currentDictInfoAtom,
+  hintSoundsConfigAtom,
+  isListeningAtom,
+  keySoundsConfigAtom,
+  pronunciationConfigAtom,
+} from '@/store'
+import { canAutoReviewAtom, isAutoReviewAtom } from '@/store/autoReviewAtom'
 import { clueGuessRoundsAtom } from '@/store/clueGuessAtom'
 import { sentenceConfigAtom } from '@/store/sentenceAtom'
 import { recordAnalysisAction, recordErrorBookAction } from '@/utils'
 import { ROUND_LENGTH, getDay } from '@/utils/clueGuess/rounds'
 import { INTRODUCTION_URL } from '@/utils/introduction'
+import { recordAutoReviewSwitch } from '@/utils/mixpanel'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import type { ComponentType } from 'react'
 import { useContext } from 'react'
@@ -21,6 +32,7 @@ import IconDonationHouse from '~icons/my-icons/donation-house'
 import IconBookmarks from '~icons/tabler/bookmarks'
 import IconBooks from '~icons/tabler/books'
 import IconReview from '~icons/tabler/calendar-repeat'
+import IconMemorize from '~icons/tabler/cards'
 import IconChartBar from '~icons/tabler/chart-bar'
 import IconChevronRight from '~icons/tabler/chevron-right'
 import IconKnown from '~icons/tabler/circle-check'
@@ -59,8 +71,15 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
   const [hintSounds, setHintSounds] = useAtom(hintSoundsConfigAtom)
   const status = useContext(PracticeStatusContext)
   const [isTransVisible, setIsTransVisible] = useAtom(activeTransVisibleAtom)
+  // The meaning comes by itself then, at the end of each word.
+  const isListening = useAtomValue(isListeningAtom)
   const currentDictId = useAtomValue(currentDictIdAtom)
+  const [isAutoReview, setIsAutoReview] = useAtom(isAutoReviewAtom)
+  const canAutoReview = useAtomValue(canAutoReviewAtom)
+  const isInReview = useAtomValue(chapterReviewAtom) !== null
   const reviewCount = useReviewCount(`${currentDictId}/${status?.isFinished}`)
+  // English words come on cards, and the page has more to do than what is due.
+  const isEnglish = useAtomValue(currentDictInfoAtom).language === 'en'
   const openComputerPage = useComputerPage()
 
   const open = (path: string) => () => {
@@ -73,11 +92,12 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
       <DailyWordsLink onClick={open('/daily-words')} />
       <nav className="-mx-2 grid grid-cols-4 gap-y-1">
         <Item
-          Icon={IconReview}
-          text={t('phone.review')}
+          Icon={isEnglish ? IconMemorize : IconReview}
+          text={t(isEnglish ? 'memorize.title' : 'phone.review')}
           badge={reviewCount}
-          disabled={reviewCount === 0}
+          disabled={!isEnglish && reviewCount === 0}
           onClick={() => {
+            if (isEnglish) return open('/memorize')()
             onClose()
             onStartReview()
           }}
@@ -113,6 +133,17 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
       </nav>
       <div className="mt-2 border-t border-border pt-1">
         <SettingGroup>
+          {status && canAutoReview && (
+            <SettingSwitch
+              label={t('autoReview.title')}
+              description={t('autoReview.description')}
+              checked={isAutoReview}
+              onChange={(isOpen) => {
+                recordAutoReviewSwitch(isOpen, 'phone', isInReview)
+                setIsAutoReview(isOpen)
+              }}
+            />
+          )}
           <SettingSwitch
             label={t(isText ? 'sentence.settings.readAloud' : 'pronunciation.toggleWord')}
             description={t('phone.muteTip')}
@@ -131,7 +162,14 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
               setHintSounds((old) => ({ ...old, isOpen }))
             }}
           />
-          {status && <SettingSwitch label={t('header.translation')} checked={isTransVisible} onChange={setIsTransVisible} />}
+          {status && (
+            <SettingSwitch
+              label={t('header.translation')}
+              checked={isTransVisible && !isListening}
+              disabled={isListening}
+              onChange={setIsTransVisible}
+            />
+          )}
           <Row text={t('phone.allSettings')} onClick={open('/settings')} />
           {openComputerPage && <Row text={t('phone.computerPage')} onClick={openComputerPage} />}
           <Row text={t('phone.about')} onClick={() => window.location.replace(INTRODUCTION_URL)} />

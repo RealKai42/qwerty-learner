@@ -29,15 +29,7 @@ export default function YearReviewBand({ days }: Pick<Stats, 'days'>) {
       >
         <svg viewBox="0 0 38 15" className="h-[58px] shrink-0" aria-hidden="true">
           {getYearCells().map(([x, y], index) => (
-            <rect
-              key={index}
-              x={x}
-              y={y}
-              width=".84"
-              height=".84"
-              rx=".2"
-              fill={YEAR_COLORS[getDayLevel(days.get(YEAR_START + index)?.letters ?? 0)]}
-            />
+            <rect key={index} x={x} y={y} width=".84" height=".84" rx=".2" fill={YEAR_COLORS[getDayLevel(days.get(YEAR_START + index))]} />
           ))}
         </svg>
         <span className="min-w-0 flex-1">

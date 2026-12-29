@@ -32,8 +32,9 @@ export const hasSomethingNew = ({
   newArticles,
   customDicts,
   newClueRounds,
+  newCards,
 }: MergePreview) =>
-  added + newSavedWords + newKnownWords + newSentences + newArticles + countCustomDictChanges(customDicts) + newClueRounds > 0
+  added + newSavedWords + newKnownWords + newSentences + newArticles + countCustomDictChanges(customDicts) + newClueRounds + newCards > 0
 
 export const countCustomDictChanges = ({ newDicts, changedDicts, newWords, changedWords }: MergePreview['customDicts']) =>
   newDicts + changedDicts + newWords + changedWords

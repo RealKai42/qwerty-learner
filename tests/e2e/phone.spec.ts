@@ -172,7 +172,7 @@ test('the right keys of a word that is skipped count as much as its mistakes', a
 
 test('the review of today opens from the menu, also when its dictionary loads slowly', async ({ page }) => {
   await emulatePhone(page)
-  await setBefore(page, { hasStartedOnPhone: true, hasSeenReviewIntro: true, dailyReviewConfig: { isDictation: false } })
+  await setBefore(page, { hasStartedOnPhone: true, hasSeenReviewIntro: true })
   // This visit creates the database.
   await page.goto('/error-book')
   await expect(page.getByText('还没有错词')).toBeVisible()
@@ -184,8 +184,9 @@ test('the review of today opens from the menu, also when its dictionary loads sl
   await page.goto('/')
   await expect.poll(() => readPhoneWord(page)).toBe('cancel')
   await openMenu(page)
-  await page.getByRole('dialog').getByRole('button', { name: '今日复习' }).click()
+  await page.getByRole('dialog').getByRole('button', { name: '记单词' }).click()
   await expect(page.getByRole('dialog')).toHaveCount(0)
+  await page.getByRole('button', { name: '开始' }).click()
   await expect.poll(() => readPhoneWord(page)).toBe('numerous')
 })
 
@@ -1035,12 +1036,13 @@ test('nothing on a phone names a key of a keyboard', async ({ page }) => {
   await expect.poll(() => readPhoneWord(page)).toBe('cancel')
   await addData(page, { wordRecords: [wordRecord('remote', START, { id: 1, wrongCount: 1 })] })
   await page.getByRole('button', { name: '今日复习 1 词' }).click()
-  await expect(page.getByText('看释义默写。想不起来，按住横线看一眼，这个词明天会再来')).toBeVisible()
+  await page.getByRole('button', { name: '看答案' }).click()
   expect(await findKeys()).toEqual([])
+  await page.goto('/')
   await openMenu(page)
   expect(await findKeys()).toEqual([])
 
-  for (const path of ['/settings', '/gallery', '/error-book', '/word-book', '/known-words', '/analysis']) {
+  for (const path of ['/settings', '/gallery', '/error-book', '/word-book', '/known-words', '/memorize', '/analysis']) {
     await page.goto(path)
     await expect(page.getByRole('button').first()).toBeVisible()
     await page.waitForTimeout(300)
@@ -1237,5 +1239,5 @@ test('today and the place are in sight on the next day', async ({ page }) => {
   await page.reload()
   await expect(page.getByText('接着上次，从第 2 个词开始')).toBeVisible()
   await page.getByRole('button', { name: '今日复习 1 词' }).click()
-  await expect.poll(() => readPhoneWord(page)).toBe('______')
+  await expect(page.getByRole('heading', { name: 'cancel', level: 2 })).toBeVisible()
 })

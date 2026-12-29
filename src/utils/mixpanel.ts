@@ -2,6 +2,7 @@ import type { TypingState } from '@/pages/Typing/store/type'
 import {
   currentChapterAtom,
   currentDictInfoAtom,
+  isListeningAtom,
   isOpenDarkModeAtom,
   keySoundsConfigAtom,
   phoneticConfigAtom,
@@ -9,6 +10,7 @@ import {
   randomConfigAtom,
   wordDictationConfigAtom,
 } from '@/store'
+import { isAutoReviewAtom } from '@/store/autoReviewAtom'
 import type { InfoPanelType } from '@/typings'
 import type { PronunciationType } from '@/typings'
 import type { WordResult } from '@/utils/clueGuess/game'
@@ -35,6 +37,16 @@ export function recordShareAction(type: shareType, style?: string) {
 /** How many missed words of a chapter are practiced once more. It never names a word or a dictionary. */
 export function recordMissedPracticeAction(total: number) {
   mixpanel.track('missed-practice', { total })
+}
+
+/** The words from earlier after a chapter: how many there were, and how many were typed and remembered. It never names a word. */
+export function recordChapterReview(counts: { total: number; typed: number; recalled: number }) {
+  mixpanel.track('chapter-review', counts)
+}
+
+/** `isInReview`: turned off in the middle of the words from earlier. */
+export function recordAutoReviewSwitch(isOpen: boolean, source: 'header' | 'phone' | 'results' | 'settings', isInReview = false) {
+  mixpanel.track('auto-review', { isOpen, source, isInReview })
 }
 
 /**
@@ -115,6 +127,7 @@ export function recordDonationAction(event: DonationEvent) {
  */
 export type ModeInfo = {
   modeDictation: boolean
+  modeListening: boolean
   modeDark: boolean
   modeShuffle: boolean
 
@@ -146,6 +159,7 @@ export type ChapterLogUpload = ModeInfo & {
   countInput: number
   countCorrect: number
   countTypo: number
+  modeAutoReview: boolean
 }
 
 const reportedDictNameAtom = atom((get) => {
@@ -163,6 +177,7 @@ export function useMixPanelWordLogUploader(typingState: TypingState) {
   const pronunciationConfig = useAtomValue(pronunciationConfigAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
   const wordDictationConfig = useAtomValue(wordDictationConfigAtom)
+  const isListening = useAtomValue(isListeningAtom)
 
   const wordLogUploader = useCallback(
     (wordLog: { headword: string; timeStart: string; timeEnd: string; countInput: number; countCorrect: number; countTypo: number }) => {
@@ -172,6 +187,7 @@ export function useMixPanelWordLogUploader(typingState: TypingState) {
         chapter: (currentChapter + 1).toString(),
         wordlist: dictName,
         modeDictation: wordDictationConfig.isOpen,
+        modeListening: isListening,
         modeDark: isDarkMode,
         modeShuffle: randomConfig.isOpen,
         enabledKeyboardSound: keySoundsConfig.isOpen,
@@ -193,6 +209,7 @@ export function useMixPanelWordLogUploader(typingState: TypingState) {
       pronunciationConfig.type,
       randomConfig.isOpen,
       wordDictationConfig.isOpen,
+      isListening,
     ],
   )
 
@@ -209,6 +226,8 @@ export function useMixPanelChapterLogUploader(typingState: TypingState) {
   const pronunciationConfig = useAtomValue(pronunciationConfigAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
   const wordDictationConfig = useAtomValue(wordDictationConfigAtom)
+  const isAutoReview = useAtomValue(isAutoReviewAtom)
+  const isListening = useAtomValue(isListeningAtom)
 
   const chapterLogUploader = useCallback(() => {
     const props: ChapterLogUpload = {
@@ -220,7 +239,9 @@ export function useMixPanelChapterLogUploader(typingState: TypingState) {
       chapter: (currentChapter + 1).toString(),
       wordlist: dictName,
       modeDictation: wordDictationConfig.isOpen,
+      modeListening: isListening,
       modeDark: isDarkMode,
+      modeAutoReview: isAutoReview,
       modeShuffle: randomConfig.isOpen,
       enabledKeyboardSound: keySoundsConfig.isOpen,
       enabledPhotonicsSymbol: phoneticConfig.isOpen,
@@ -234,12 +255,14 @@ export function useMixPanelChapterLogUploader(typingState: TypingState) {
     currentChapter,
     dictName,
     isDarkMode,
+    isAutoReview,
     keySoundsConfig.isOpen,
     phoneticConfig.isOpen,
     pronunciationConfig.isOpen,
     pronunciationConfig.type,
     randomConfig.isOpen,
     wordDictationConfig.isOpen,
+    isListening,
   ])
   return chapterLogUploader
 }

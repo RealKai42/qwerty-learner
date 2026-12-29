@@ -4,6 +4,7 @@ import type { LetterMistakes } from '@/utils/db/record'
 import '@/utils/db/review-record'
 import { mergeLetterMistake } from '@/utils/db/utils'
 import shuffle from '@/utils/shuffle'
+import { produce } from 'immer'
 import { createContext } from 'react'
 
 export const initialState: TypingState = {
@@ -27,6 +28,7 @@ export const initialState: TypingState = {
   isLoopSingleWord: false,
   isSavingRecord: false,
   isWordOnShow: false,
+  willRepeatWord: false,
   isMissingStats: false,
   isPhone: false,
 }
@@ -48,6 +50,22 @@ export const initialUserInputLog: UserInputLog = {
   LetterMistakes: {},
 }
 
+/** The end of the words. After the ones from earlier, it leads back to the results of the chapter. */
+function finish(state: TypingState) {
+  state.isTyping = false
+  state.isFinished = true
+  state.isShowSkip = false
+  const { reviewedChapter, isSavingRecord, chapterData } = state
+  if (!reviewedChapter) return
+  const { words, userInputLogs } = chapterData
+  Object.assign(state, reviewedChapter, {
+    isSavingRecord,
+    isWordOnShow: false,
+    review: { words, userInputLogs },
+    reviewedChapter: undefined,
+  })
+}
+
 export enum TypingStateActionType {
   SETUP_CHAPTER = 'SETUP_CHAPTER',
   SET_IS_SKIP = 'SET_IS_SKIP',
@@ -63,6 +81,8 @@ export enum TypingStateActionType {
   SKIP_WORD = 'SKIP_WORD',
   STEP_WORD = 'STEP_WORD',
   REPEAT_CHAPTER = 'REPEAT_CHAPTER',
+  START_REVIEW = 'START_REVIEW',
+  END_REVIEW = 'END_REVIEW',
   RESTORE_CHAPTER = 'RESTORE_CHAPTER',
   NEXT_CHAPTER = 'NEXT_CHAPTER',
   TOGGLE_WORD_VISIBLE = 'TOGGLE_WORD_VISIBLE',
@@ -93,12 +113,16 @@ export type TypingStateAction =
   | { type: TypingStateActionType.SKIP_WORD }
   | { type: TypingStateActionType.STEP_WORD; direction: 'prev' | 'next' }
   | { type: TypingStateActionType.REPEAT_CHAPTER; shouldShuffle: boolean; words: WordWithIndex[] }
+  /** After a finished chapter, words from earlier. */
+  | { type: TypingStateActionType.START_REVIEW; words: WordWithIndex[] }
+  /** The user wants no more of them. */
+  | { type: TypingStateActionType.END_REVIEW }
   | { type: TypingStateActionType.RESTORE_CHAPTER; state: TypingState }
   | { type: TypingStateActionType.NEXT_CHAPTER }
   | { type: TypingStateActionType.TICK_TIMER; addTime?: number }
   | { type: TypingStateActionType.ADD_WORD_RECORD_ID; payload: { id: number; practiceId: number } }
   | { type: TypingStateActionType.SET_IS_SAVING_RECORD; payload: boolean }
-  | { type: TypingStateActionType.SET_IS_WORD_ON_SHOW; payload: boolean }
+  | { type: TypingStateActionType.SET_IS_WORD_ON_SHOW; payload: boolean; willRepeat?: boolean }
   | { type: TypingStateActionType.SET_IS_LOOP_SINGLE_WORD; payload: boolean }
   | { type: TypingStateActionType.TOGGLE_IS_LOOP_SINGLE_WORD }
 
@@ -146,6 +170,7 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       // Next Chapter starts practice before this list arrives. Keep that going,
       // so the first letter is typed instead of only dismissing the idle screen.
       newState.isTyping = state.isTyping
+      if (words.length === 0) newState.isGoingOn = state.isGoingOn
 
       return newState
     }
@@ -190,6 +215,7 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
     }
     case TypingStateActionType.NEXT_WORD: {
       markFinished(state)
+      state.isWordOnShow = false
       state.chapterData.index += 1
       state.chapterData.wordCount += 1
       state.isShowSkip = false
@@ -197,36 +223,38 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
     }
     case TypingStateActionType.LOOP_CURRENT_WORD:
       markFinished(state)
+      state.isWordOnShow = false
       state.isShowSkip = false
       state.chapterData.wordCount += 1
       break
     case TypingStateActionType.FINISH_CHAPTER:
       markFinished(state)
+      state.isWordOnShow = false
       state.chapterData.wordCount += 1
-      state.isTyping = false
-      state.isFinished = true
-      state.isShowSkip = false
+      finish(state)
       break
     case TypingStateActionType.SKIP_WORD: {
+      state.isWordOnShow = false
       const newIndex = state.chapterData.index + 1
       if (newIndex >= state.chapterData.words.length) {
-        state.isTyping = false
-        state.isFinished = true
-      } else {
-        state.chapterData.index = newIndex
+        finish(state)
+        break
       }
+      state.chapterData.index = newIndex
       state.isShowSkip = false
       break
     }
     case TypingStateActionType.STEP_WORD: {
       // Move from the index at this dispatch. A rendered "next index" stays
       // put on the last word, and a second press before paint repeats it.
+      state.isWordOnShow = false
       const delta = action.direction === 'next' ? 1 : -1
       const newIndex = state.chapterData.index + delta
       if (action.direction === 'next' && newIndex >= state.chapterData.words.length) {
-        state.isTyping = false
-        state.isFinished = true
-      } else if (newIndex >= 0 && newIndex < state.chapterData.words.length) {
+        finish(state)
+        break
+      }
+      if (newIndex >= 0 && newIndex < state.chapterData.words.length) {
         state.chapterData.index = newIndex
       }
       state.isShowSkip = false
@@ -237,14 +265,29 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       newState.chapterData.userInputLogs = action.words.map((_, index) => ({ ...structuredClone(initialUserInputLog), index }))
       newState.isTyping = true
       newState.chapterData.words = action.shouldShuffle ? shuffle(action.words) : action.words
+      // The words from earlier start over, and the chapter before them stays done.
+      newState.reviewedChapter = state.reviewedChapter
       return newState
     }
+    case TypingStateActionType.START_REVIEW: {
+      const newState = createState(action)
+      newState.chapterData.words = action.words
+      newState.chapterData.userInputLogs = action.words.map((_, index) => ({ ...structuredClone(initialUserInputLog), index }))
+      newState.isTyping = true
+      newState.isSavingRecord = state.isSavingRecord
+      newState.reviewedChapter = state
+      return newState
+    }
+    case TypingStateActionType.END_REVIEW:
+      if (state.reviewedChapter) finish(state)
+      break
     case TypingStateActionType.RESTORE_CHAPTER:
       return { ...action.state, isTyping: false }
     case TypingStateActionType.NEXT_CHAPTER: {
       const newState = createState(action)
       newState.chapterData.userInputLogs = state.chapterData.words.map((_, index) => ({ ...structuredClone(initialUserInputLog), index }))
       newState.isTyping = true
+      newState.isGoingOn = true
       return newState
     }
     case TypingStateActionType.TICK_TIMER: {
@@ -257,6 +300,8 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
     case TypingStateActionType.ADD_WORD_RECORD_ID: {
       // The user can be in another chapter before the database confirms the word.
       if (action.payload.practiceId === state.practiceId) state.chapterData.wordRecordIds.push(action.payload.id)
+      else if (action.payload.practiceId === state.reviewedChapter?.practiceId)
+        state.reviewedChapter.chapterData.wordRecordIds.push(action.payload.id)
       break
     }
     case TypingStateActionType.SET_IS_SAVING_RECORD: {
@@ -265,6 +310,7 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
     }
     case TypingStateActionType.SET_IS_WORD_ON_SHOW: {
       state.isWordOnShow = action.payload
+      state.willRepeatWord = action.willRepeat ?? false
       break
     }
     case TypingStateActionType.SET_IS_LOOP_SINGLE_WORD: {
@@ -279,6 +325,19 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       return state
     }
   }
+}
+
+/**
+ * What is saved of the practice. A finished word that is still on show is done: who leaves then goes on with the next one,
+ * or has finished the chapter.
+ */
+export function getStateToSave(state: TypingState): TypingState {
+  const { index, words } = state.chapterData
+  if (!state.isWordOnShow || state.willRepeatWord || !words[index]) return state
+  const type = index < words.length - 1 ? TypingStateActionType.NEXT_WORD : TypingStateActionType.FINISH_CHAPTER
+  return produce(state, (draft) => {
+    typingReducer(draft, { type })
+  })
 }
 
 /** Everything about the practice. It changes with every key and every second, so only what shows the numbers reads it. */
