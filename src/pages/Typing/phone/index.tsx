@@ -349,12 +349,6 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     allowSound()
   })
 
-  const listen = useStableCallback(() => {
-    allowSound()
-    hasBegunRef.current = true
-    dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true })
-  })
-
   const step = useStableCallback((direction: 'prev' | 'next') => {
     // The finished word is on show while the user listens. The next one is the one that comes anyway.
     const isGoingOn = goOnRef.current !== undefined
@@ -486,9 +480,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
           />
         </div>
         <ChapterNumbers
-          actions={
-            <WordButtons word={settledWord} isTyping={isTyping} onMarkedKnown={onMarkedKnown} onListen={listen} beforeChange={settle} />
-          }
+          actions={<WordButtons word={settledWord} isTyping={isTyping} onMarkedKnown={onMarkedKnown} beforeChange={settle} />}
           tip={tip}
           toast={toast}
         />
