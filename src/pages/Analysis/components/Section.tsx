@@ -14,7 +14,8 @@ type HeadingProps = {
 /** One of the groups of the page. */
 export function Section({ id, title, note, actions, share, children }: HeadingProps & { id: string; children?: ReactNode }) {
   return (
-    <section id={id} aria-label={title} className="scroll-mt-2 py-8">
+    // One pixel further than its top, so that the line over it does not stop right below the line of the page.
+    <section id={id} aria-label={title} className="-scroll-mt-px py-8">
       <div className="flex flex-wrap items-start gap-x-4 gap-y-3">
         <div className="min-w-[16rem] flex-1">
           <div className="flex items-start">
