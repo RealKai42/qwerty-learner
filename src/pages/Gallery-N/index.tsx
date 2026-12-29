@@ -145,6 +145,7 @@ export default function GalleryPage() {
   return (
     <PageFrame
       title={t('gallery.title')}
+      tabTitle={t('gallery.tabTitle')}
       actions={
         isPhone ? undefined : (
           <>

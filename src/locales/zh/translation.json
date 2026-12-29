@@ -548,6 +548,7 @@
     "contact": "想要添加友链？请联系邮箱："
   },
   "gallery": {
+    "tabTitle": "词库：四六级、考研、雅思、托福和中小学课本",
     "continue": "继续练习 {{name}}",
     "practiced": "{{times}} 次",
     "inProgress": "第 {{word}} 词",
@@ -941,6 +942,12 @@
     "autoPlayTipWithoutHotkey": "关掉后，点喇叭才朗读"
   },
   "about": {
+    "welcome": {
+      "lead": "免费，开源，打开就能用。",
+      "introduction": "看看介绍",
+      "hasRecords": "在电脑上练过？",
+      "import": "导入备份"
+    },
     "start": "开始练习",
     "slogan": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件",
     "freeFor": "开源、非盈利，已经免费开了 {{days, number}} 天。"
@@ -1272,6 +1279,7 @@
     "showWord": "显示第 {{number}} 个单词"
   },
   "article": {
+    "tabTitle": "英语文章打字练习：中英对照",
     "intro": "从文章库中选一篇，或粘贴自己的英文。",
     "goOn": "接着打",
     "own": "我贴的",

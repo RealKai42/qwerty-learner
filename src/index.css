@@ -7,6 +7,7 @@
 @import 'tw-animate-css';
 /* In the same layer as the utilities, and before them: a utility on the element wins, unless the selector here is more specific. */
 @import './styles/components.css' layer(utilities);
+@import './styles/welcome.css' layer(utilities);
 @import './components/magicui/magicui.css' layer(utilities);
 
 @plugin '@tailwindcss/forms';

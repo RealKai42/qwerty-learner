@@ -72,7 +72,7 @@ test('the dictionaries stand one below the other, and the search stays over a tu
 
 test('the dictionaries of the introduction open the real ones', async ({ page }) => {
   await emulatePhone(page)
-  await page.goto('/')
+  await page.goto('/about/')
   await page.getByRole('searchbox').fill('人教版三年级')
   await page.getByRole('link', { name: '人教版 新教材 三上' }).click()
   await page.getByRole('dialog').getByRole('button', { name: '开始练习' }).click()
