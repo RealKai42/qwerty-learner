@@ -11,15 +11,20 @@ import { useLocation, useNavigate } from 'react-router-dom'
 /** What the sentences get when the user comes back from the gallery. */
 export type SentenceLocationState = { chapter?: number }
 
-/** The gallery opened from the sentences leads back to them. */
-export const useIsForSentences = () => usePracticePath() === '/sentences'
+const useIsForCards = () => !!(useLocation().state as PageLocationState | null)?.cardsDepth
+
+/** The gallery opened from the sentences leads back to them. The cards may have been opened from them too, and come first. */
+export const useIsForSentences = () => {
+  const isForCards = useIsForCards()
+  return usePracticePath() === '/sentences' && !isForCards
+}
 
 /** Opens a chapter on the practice page, or the cards when the gallery was opened from them, or the sentences of the dictionary. The sentences leave the place in the words as it is. */
 export default function useOpenChapter() {
   const openChapter = useSetAtom(openChapterAtom)
   const navigate = useNavigate()
   const isForSentences = useIsForSentences()
-  const isForCards = !!(useLocation().state as PageLocationState | null)?.cardsDepth
+  const isForCards = useIsForCards()
   const { from, depth } = useNextPageState()
   const setSentenceDict = useSetAtom(sentenceDictIdAtom)
 

@@ -102,14 +102,17 @@ const NEW_WORD_SHARES = [
 /** The speed is the one of so many days, once there are enough of them. */
 const SPEED_DAYS = 14
 const MIN_SPEED_DAYS = 7
+/** On fewer days than this, the user has only tried it, or has not been here for a while. */
+const MIN_LEARNING_DAYS = 5
 
 /** In how many days all words are learned. `isMeasured` says that it goes on as in the last days. */
 export function estimateDays(studied: readonly StudiedWord[], leftCount: number, newPerDay: number, today: number) {
   const days = studied.flatMap(({ learnedDay }) => (learnedDay !== undefined && learnedDay > today - SPEED_DAYS ? [learnedDay] : []))
-  // After a break, the speed is the one since the user has come back.
+  // After a long break, the speed is the one since the user has come back.
   const length = days.reduce((max, day) => Math.max(max, today - day + 1), 0)
   const recentCount = days.length
-  if (length >= MIN_SPEED_DAYS) return { days: Math.ceil((leftCount * length) / recentCount), isMeasured: true }
+  if (length >= MIN_SPEED_DAYS && new Set(days).size >= MIN_LEARNING_DAYS)
+    return { days: Math.ceil((leftCount * length) / recentCount), isMeasured: true }
 
   let left = leftCount
   let start = 0
