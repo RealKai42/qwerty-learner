@@ -238,6 +238,29 @@ test('a backup has the words that were guessed in another tab', async ({ page, c
   await expect(page.getByText(/每日五词的成绩会多/)).toHaveCount(0)
 })
 
+test('what was guessed in another tab is not asked again', async ({ page, context }) => {
+  await open(page, '/')
+  await expect(page.getByText('按任意键开始')).toBeVisible()
+  const other = await context.newPage()
+  await open(other)
+  await play(other, FIRST.slice(0, 2))
+  await expect(other.getByText('3 / 5')).toBeVisible()
+
+  // Without loading the page again.
+  const link = page.getByRole('link', { name: '每日五词' })
+  await link.click()
+  await expect(page.getByText('3 / 5')).toBeVisible()
+  await expect(gap(page)).toHaveText(`${FIRST[2].length} 个字母的空 ${FIRST[2][0]}`)
+  await page.keyboard.press('Escape')
+  await expect(page).not.toHaveURL(/daily-words/)
+
+  await play(other, FIRST.slice(2))
+  await expect(results(other)).toBeVisible()
+  await link.click()
+  await expect(results(page)).toBeVisible()
+  await expect(page.getByRole('listitem').filter({ hasText: FIRST[4] })).toBeVisible()
+})
+
 test('the questions are downloaded only by this page', async ({ page }) => {
   const files: string[] = []
   page.on('request', (request) => files.push(new URL(request.url()).pathname))
