@@ -494,6 +494,24 @@ test('the dictionary of the cards is chosen, also by who came from the sentences
   await expect(page).toHaveURL(/\/sentences/)
 })
 
+test('English cards sound English, also for who practices Japanese, which keeps its sounds', async ({ page }) => {
+  const sounds: string[] = []
+  page.on('request', (request) => request.url().includes('dictvoice') && sounds.push(request.url()))
+  const readAccent = () => page.evaluate(() => JSON.parse(localStorage.getItem('pronunciation') ?? '{}').type as string)
+  await page.addInitScript(() => localStorage.setItem('currentDict', '"japanese001"'))
+  await openWith(page, { cards: [cardRecord('cancel', daysAgo(5))] }, {}, '/')
+  await expect.poll(readAccent).not.toBe('us')
+  const accent = await readAccent()
+  await page.getByRole('link', { name: '记单词' }).click()
+  await begin(page)
+  await expect(word(page, 'cancel')).toBeVisible()
+  await expect.poll(() => sounds.filter((url) => url.includes('audio=cancel')).at(-1)).toContain('type=2')
+  expect(sounds.filter((url) => url.includes('audio=cancel') && !url.includes('type=2'))).toEqual([])
+  await page.keyboard.press('Escape')
+  await expect(page).toHaveURL(/\/$/)
+  await expect.poll(readAccent).toBe(accent)
+})
+
 test('a time of many years is not shown', async ({ page }) => {
   await openWith(page, {}, { memorizeConfig: { newPerDay: 5, goal: 'know', source: 'dict', hasStarted: false } })
   await expect(page.getByText(/^已学 0 \/ \d+ 个词$/)).toBeVisible()

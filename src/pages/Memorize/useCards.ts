@@ -226,6 +226,8 @@ export function useCards(
       if (cardsRef.current.turn === turn) {
         // The words that are due are as many as they are.
         const isNew = word.kind !== 'review'
+        // A new word may have come in the meantime.
+        const { queue } = cardsRef.current
         open(queue.slice(1), { undo: { queue, known: word }, comingCount: cardsRef.current.comingCount + (isNew ? 1 : 0) })
         if (isNew) addNewWord(word)
       }

@@ -4,10 +4,10 @@ import { SettingChoice, SettingGroup, SettingSwitch } from '@/components/ui/sett
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import AccentRow from '@/pages/Typing/components/PronunciationSwitcher/AccentRow'
-import { currentDictInfoAtom, pronunciationConfigAtom } from '@/store'
+import { pronunciationConfigAtom } from '@/store'
 import type { MemorizeGoal, MemorizeSource } from '@/store/memorizeAtom'
 import { NEW_WORD_COUNTS, memorizeConfigAtom } from '@/store/memorizeAtom'
-import { useAtom, useAtomValue } from 'jotai'
+import { useAtom } from 'jotai'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconSettings from '~icons/tabler/adjustments-horizontal'
@@ -52,7 +52,6 @@ function Choices() {
   const { t } = useTranslation()
   const [{ newPerDay, goal, source }, setConfig] = useAtom(memorizeConfigAtom)
   const [{ isOpen: isSoundOn }, setPronunciationConfig] = useAtom(pronunciationConfigAtom)
-  const { language } = useAtomValue(currentDictInfoAtom)
   return (
     <SettingGroup>
       <SettingChoice
@@ -88,8 +87,7 @@ function Choices() {
         checked={isSoundOn}
         onChange={(isOpen) => setPronunciationConfig((old) => ({ ...old, isOpen }))}
       />
-      {/* The accents are the ones of the current dictionary. */}
-      {isSoundOn && language === 'en' && <AccentRow />}
+      {isSoundOn && <AccentRow language="en" />}
     </SettingGroup>
   )
 }
