@@ -84,7 +84,8 @@ jobs:
       - name: Run the tests
         run: yarn test:e2e ${{ matrix.args }}
       - uses: actions/upload-artifact@v4
-        if: failure()
+        # A test that passed only the second time passes the job. There is a trace of every second time, and nothing else has one.
+        if: failure() || (success() && hashFiles('playwright-report/data/*.zip') != '')
         with:
           name: playwright-report-${{ strategy.job-index }}
           path: playwright-report/
@@ -113,7 +114,7 @@ jobs:
         if: success() || steps.dictionaries.outcome == 'failure'
         run: yarn test:mirror
       - uses: actions/upload-artifact@v4
-        if: failure()
+        if: failure() || (success() && hashFiles('playwright-report/data/*.zip') != '')
         with:
           name: playwright-report-mirror
           path: playwright-report/

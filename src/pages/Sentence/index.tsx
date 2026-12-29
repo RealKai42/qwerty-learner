@@ -7,16 +7,13 @@ import SaveFailed from './components/SaveFailed'
 import SentenceSetting from './components/SentenceSetting'
 import VoiceNotice from './components/VoiceNotice'
 import { useSentencePage } from './useSentencePage'
-import Header from '@/components/Header'
-import Layout from '@/components/Layout'
 import { LoadingUI } from '@/components/Loading'
 import PageContent from '@/components/PageContent'
 import { EmptyMessage } from '@/components/PageFrame'
-import PracticeSidebar from '@/components/PracticeSidebar'
+import { ShellHeader, ShellNotices } from '@/components/PageShell'
 import { Button } from '@/components/ui/button'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { getDictionaryName } from '@/i18n/dictionary'
-import BrandMenu from '@/pages/Typing/components/BrandMenu'
 import MoreMenu from '@/pages/Typing/components/MoreMenu'
 import SaveFailureNotice from '@/pages/Typing/components/SaveFailureNotice'
 import KeyboardNotice from '@/pages/Typing/components/WordPanel/components/KeyboardNotice'
@@ -32,8 +29,8 @@ export default function SentencePage() {
   const isTyping = page.isTyping && !needsKeyboard
 
   return (
-    <Layout>
-      <Header renderBrand={(className, content) => <BrandMenu className={className}>{content}</BrandMenu>}>
+    <>
+      <ShellHeader>
         <DictGroupButton
           dictionary={dictionary}
           book={book}
@@ -47,72 +44,71 @@ export default function SentencePage() {
           <SentenceSetting label={t('sentence.settings.title')} />
           <MoreMenu />
         </div>
-      </Header>
-      {page.hasSaveFailed && <SaveFailed text={t('sentence.saveFailed')} onRetry={page.saveAgain} />}
+      </ShellHeader>
+      <ShellNotices>
+        {page.hasSaveFailed && <SaveFailed text={t('sentence.saveFailed')} onRetry={page.saveAgain} />}
+        {isTyping && <VoiceNotice isDictation={hint === 'dictation'} way="translation" {...page.voiceNotice} />}
+      </ShellNotices>
       {/* The records matter more than the place. */}
       {!page.hasSaveFailed && <SaveFailureNotice />}
-      {isTyping && <VoiceNotice isDictation={hint === 'dictation'} way="translation" {...page.voiceNotice} />}
-      <div className="relative flex min-h-0 w-full flex-1 flex-col items-center">
-        <PracticeSidebar />
-        <PageContent className="flex min-h-0 w-full flex-1 flex-col items-center" isReady={!page.isLoading || needsKeyboard}>
-          {page.hasFailed ? (
-            <div role="alert" className="flex flex-1 flex-col items-center justify-center gap-2 pb-16 text-center">
-              <p className="text-lg font-medium text-secondary-foreground">{t('sentence.loadFailed')}</p>
-              <p className="text-sm text-muted-foreground">{t('practice.loadFailedDetail')}</p>
-              <Button type="button" className="mt-2" onClick={page.reload}>
-                {t('common.retry')}
+      <PageContent className="flex min-h-0 w-full flex-1 flex-col items-center" isReady={!page.isLoading || needsKeyboard}>
+        {page.hasFailed ? (
+          <div role="alert" className="flex flex-1 flex-col items-center justify-center gap-2 pb-16 text-center">
+            <p className="text-lg font-medium text-secondary-foreground">{t('sentence.loadFailed')}</p>
+            <p className="text-sm text-muted-foreground">{t('practice.loadFailedDetail')}</p>
+            <Button type="button" className="mt-2" onClick={page.reload}>
+              {t('common.retry')}
+            </Button>
+          </div>
+        ) : isEmpty || isFinished ? (
+          <div className="flex flex-1 flex-col items-center justify-center pb-16">
+            <div className="flex">
+              <EmptyMessage
+                title={t(isEmpty ? 'sentence.empty' : 'sentence.result.finishedDictionary')}
+                detail={isEmpty ? t('sentence.emptyDetail') : getDictionaryName(dictionary)}
+              />
+            </div>
+            <div className="-mt-10 flex gap-3">
+              <Button type="button" onClick={page.openGallery}>
+                {t('sentence.chooseDictionary')}
+              </Button>
+              <Button type="button" variant="outline" onClick={() => (isEmpty ? page.openDict('cet4') : goToGroup(0))}>
+                {t(isEmpty ? 'sentence.openDefault' : 'sentence.result.restart')}
               </Button>
             </div>
-          ) : isEmpty || isFinished ? (
-            <div className="flex flex-1 flex-col items-center justify-center pb-16">
-              <div className="flex">
-                <EmptyMessage
-                  title={t(isEmpty ? 'sentence.empty' : 'sentence.result.finishedDictionary')}
-                  detail={isEmpty ? t('sentence.emptyDetail') : getDictionaryName(dictionary)}
-                />
-              </div>
-              <div className="-mt-10 flex gap-3">
-                <Button type="button" onClick={page.openGallery}>
-                  {t('sentence.chooseDictionary')}
-                </Button>
-                <Button type="button" variant="outline" onClick={() => (isEmpty ? page.openDict('cet4') : goToGroup(0))}>
-                  {t(isEmpty ? 'sentence.openDefault' : 'sentence.result.restart')}
-                </Button>
-              </div>
-            </div>
-          ) : needsKeyboard ? (
-            <div className="flex flex-1 items-center">
-              <KeyboardNotice />
-            </div>
-          ) : !session ? (
-            <Loading />
-          ) : result ? (
-            <Results
-              session={result.session}
-              title={[getDictionaryName(dictionary), group !== undefined && t('sentence.group', { number: group + 1 })]
-                .filter(Boolean)
-                .join(' · ')}
-              dictionaryName={getDictionaryName(dictionary)}
-              dueTomorrow={result.dueTomorrow}
-              hasMore={page.next.hasMore}
-              isBackToEarlier={page.next.isBackToEarlier}
-              onNext={page.next.go}
-              onRestart={() => goToGroup(0)}
-              onRetry={(items) => page.retry(result.session, items)}
-            />
-          ) : (
-            <Practice
-              key={session.id}
-              session={session}
-              sentences={prepared.sentences}
-              readAloud={readAloud}
-              onRecord={page.onRecord}
-              onFinish={page.onFinish}
-            />
-          )}
-        </PageContent>
-      </div>
-    </Layout>
+          </div>
+        ) : needsKeyboard ? (
+          <div className="flex flex-1 items-center">
+            <KeyboardNotice />
+          </div>
+        ) : !session ? (
+          <Loading />
+        ) : result ? (
+          <Results
+            session={result.session}
+            title={[getDictionaryName(dictionary), group !== undefined && t('sentence.group', { number: group + 1 })]
+              .filter(Boolean)
+              .join(' · ')}
+            dictionaryName={getDictionaryName(dictionary)}
+            dueTomorrow={result.dueTomorrow}
+            hasMore={page.next.hasMore}
+            isBackToEarlier={page.next.isBackToEarlier}
+            onNext={page.next.go}
+            onRestart={() => goToGroup(0)}
+            onRetry={(items) => page.retry(result.session, items)}
+          />
+        ) : (
+          <Practice
+            key={session.id}
+            session={session}
+            sentences={prepared.sentences}
+            readAloud={readAloud}
+            onRecord={page.onRecord}
+            onFinish={page.onFinish}
+          />
+        )}
+      </PageContent>
+    </>
   )
 }
 

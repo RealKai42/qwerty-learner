@@ -1,6 +1,6 @@
 import ArticleList from './components/ArticleList'
 import ArticlePage from './components/ArticlePage'
-import { PageShell } from '@/components/PageShell'
+import { PageColumn } from '@/components/PageShell'
 import { useSearchParams } from 'react-router-dom'
 
 /**
@@ -12,8 +12,8 @@ export default function ArticlesPage() {
   const id = params.get('id')
   if (id) return <ArticlePage key={id} id={id} />
   return (
-    <PageShell>
+    <PageColumn>
       <ArticleList />
-    </PageShell>
+    </PageColumn>
   )
 }

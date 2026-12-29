@@ -8,7 +8,7 @@ type Slide = { to: string; from: number; startedAt: number }
 /** The mark that has just gone, in the page coordinates of what was on show. */
 let last: { top: number; slide?: Slide } | undefined
 
-/** The background of the chosen item in the sidebar. Every page has its own sidebar, so a new mark comes from where the last one was. */
+/** The background of the chosen item in the sidebar. The practice has its own sidebar, so a new mark comes from where the last one was. */
 export default function SidebarMark({ path }: { path: string }) {
   const ref = useRef<HTMLSpanElement>(null)
 
