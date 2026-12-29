@@ -40,6 +40,45 @@ test('every word is a dot with its stage, and the stages can be told apart', asy
   expect(await words.evaluate((element) => getComputedStyle(element).getPropertyValue('--accent'))).toBe(accent)
 })
 
+test('the keyboard shows how the numbers are counted, also after the page has scrolled there', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 600 })
+  const words = 'cancel explosive numerous govern analyse discourage resemble remote salary pollution pretend kettle'.split(' ')
+  await openWithRecords(
+    page,
+    [60, 45, 30, 20, 10, 3, 1, 0].flatMap((daysAgo) =>
+      words.map((word, i) => ({ word, daysAgo, ...(i % 3 === 0 && { wrongCount: 1, mistakes: { 0: ['h'] } }) })),
+    ),
+    [30, 20, 10, 3, 1, 0].map((daysAgo) => ({ daysAgo, chapter: 0, time: 60 })),
+  )
+  await expect(page.getByRole('heading', { name: '练过 12 个单词' })).toBeVisible()
+  // A mouse that lies on the page does not take the tip away when the page moves below it.
+  await page.mouse.move(640, 300)
+  const infos = page.locator('button[aria-describedby][data-tip]')
+  const count = await infos.count()
+  expect(count).toBeGreaterThan(2)
+  const getScroll = () => infos.first().evaluate((element) => element.getBoundingClientRect().top)
+  const start = await getScroll()
+  let shown = 0
+  let text = ''
+  for (let i = 0; i < 80 && shown < count; i++) {
+    await page.keyboard.press('Tab')
+    const info = page.locator('button[aria-describedby][data-tip]:focus')
+    if ((await info.count()) === 0) continue
+    shown++
+    // The page has come to rest.
+    await page.waitForTimeout(300)
+    text = (await info.getAttribute('data-tip'))!.trim()
+    await expect(tip(page)).toHaveText(text)
+    await expect(tip(page)).toBeInViewport({ ratio: 1 })
+    const [button, box] = [(await info.boundingBox())!, (await tip(page).boundingBox())!]
+    expect(Math.min(Math.abs(button.y - box.y - box.height), Math.abs(box.y - button.y))).toBeLessThan(30)
+  }
+  expect(shown).toBe(count)
+  expect(await getScroll()).not.toBe(start)
+  await page.keyboard.press('Tab')
+  await expect(tip(page).filter({ hasText: text })).toBeHidden()
+})
+
 test('with a few words, the charts that need more practice are left out', async ({ page }) => {
   const errors = await openWithRecords(page, [{ word: 'cancel', daysAgo: 0 }], [{ daysAgo: 0, chapter: 0, time: 60 }])
   await expect(page.getByRole('heading', { name: '练过 1 个单词' })).toBeVisible()

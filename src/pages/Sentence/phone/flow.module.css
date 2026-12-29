@@ -38,7 +38,7 @@
 .flow {
   position: absolute;
   inset: 0 var(--column) auto;
-  transition: transform 0.36s cubic-bezier(0.22, 0.8, 0.2, 1);
+  transition: transform 0.25s cubic-bezier(0.22, 0.8, 0.2, 1);
 }
 .line {
   position: relative;

@@ -104,7 +104,7 @@ function List({ data }: { data: ArticleListData }) {
               {name}
             </span>
             <span className="block truncate text-[13px] leading-5 text-muted-foreground">
-              {text ? `${t('common.wordCount', { total: text.wordCount.toLocaleString() })}，${getPlace(item)}` : detail}
+              {text ? `${t('common.wordCount', { total: text.wordCount.toLocaleString() })}${t('common.comma')}${getPlace(item)}` : detail}
             </span>
           </span>
           {library && (

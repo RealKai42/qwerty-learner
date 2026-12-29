@@ -191,7 +191,9 @@ function List({ data, onOpen }: ListProps) {
         {item.name}
       </span>
       <span className="block truncate text-[13px] leading-5 text-muted-foreground">
-        {item.text ? `${t('common.wordCount', { total: item.text.wordCount.toLocaleString() })}，${getPlace(item)}` : item.detail}
+        {item.text
+          ? `${t('common.wordCount', { total: item.text.wordCount.toLocaleString() })}${t('common.comma')}${getPlace(item)}`
+          : item.detail}
       </span>
     </span>
   )
@@ -316,7 +318,9 @@ function List({ data, onOpen }: ListProps) {
                   onFocus={() => preloadArticle(last.id)}
                 >
                   {renderName(
-                    last.library ? { ...last, detail: `${isEnglish ? last.library.author : last.library.title}，${getPlace(last)}` } : last,
+                    last.library
+                      ? { ...last, detail: `${isEnglish ? last.library.author : last.library.title}${t('common.comma')}${getPlace(last)}` }
+                      : last,
                   )}
                 </button>
                 {/* The same as the row, for those who look for a button. */}

@@ -20,16 +20,21 @@ type ShowTip = (event: PointerEvent, tip: Tip) => void
 export const isUnsureTouch = ({ pointerType, type }: PointerEvent) => pointerType === 'touch' && type !== 'pointerup'
 
 /** What a tap has shown stays until the next touch, or until the page scrolls. */
-export function useHideOnTouch(isShown: boolean, hide: () => void) {
+export function useHideOnTouch(isShown: boolean, hide: () => void, onScroll = hide) {
   useEffect(() => {
     if (!isShown) return
     window.addEventListener('pointerdown', hide, true)
-    window.addEventListener('scroll', hide, true)
+    window.addEventListener('scroll', onScroll, true)
     return () => {
       window.removeEventListener('pointerdown', hide, true)
-      window.removeEventListener('scroll', hide, true)
+      window.removeEventListener('scroll', onScroll, true)
     }
-  }, [isShown, hide])
+  }, [isShown, hide, onScroll])
+}
+
+const getPlace = (element: HTMLElement) => {
+  const { left, top, width } = element.getBoundingClientRect()
+  return { x: left + width / 2, y: top }
 }
 
 const TipContext = createContext<ShowTip>(() => undefined)
@@ -42,17 +47,30 @@ export const useShowTip = () => useContext(TipContext)
  */
 export default function HoverTips({ children }: { children: ReactNode }) {
   const [state, setState] = useState<{ x: number; y: number; tip: Tip }>()
-  const hide = useCallback(() => setState(undefined), [])
-  useHideOnTouch(state !== undefined, hide)
+  /** What the keyboard has gone to. Its tip stays with it, because the page often scrolls to it. */
+  const focusedRef = useRef<HTMLElement>()
+  const hide = useCallback(() => {
+    focusedRef.current = undefined
+    setState(undefined)
+  }, [])
+  const onScroll = useCallback(() => {
+    const focused = focusedRef.current
+    if (!focused) return hide()
+    setState((state) => state && { ...state, ...getPlace(focused) })
+  }, [hide])
+  useHideOnTouch(state !== undefined, hide, onScroll)
   const show = useCallback<ShowTip>((event, tip) => {
     if (isUnsureTouch(event)) return
     // The parent would hide it again.
     event.stopPropagation()
+    focusedRef.current = undefined
     setState({ x: event.clientX, y: event.clientY, tip })
   }, [])
 
   const onPointerMove = (event: PointerEvent) => {
     if (isUnsureTouch(event)) return
+    // A mouse that lies still, while the page scrolls below it.
+    if (focusedRef.current && event.type === 'pointermove' && !event.movementX && !event.movementY) return
     const text = (event.target as Element).closest('[data-tip]')?.getAttribute('data-tip')
     if (!text) return hide()
     const [title, ...detail] = text.split('\n')
@@ -63,8 +81,8 @@ export default function HoverTips({ children }: { children: ReactNode }) {
     const text = target.getAttribute('data-tip')
     if (!text || !target.matches(':focus-visible')) return
     const [title, ...detail] = text.split('\n')
-    const { left, top, width } = target.getBoundingClientRect()
-    setState({ x: left + width / 2, y: top, tip: { title, detail: detail.join('\n') } })
+    focusedRef.current = target
+    setState({ ...getPlace(target), tip: { title, detail: detail.join('\n') } })
   }
 
   return (
@@ -75,7 +93,7 @@ export default function HoverTips({ children }: { children: ReactNode }) {
         onPointerDown={onPointerMove}
         onPointerUp={onPointerMove}
         onPointerLeave={(event) => event.pointerType !== 'touch' && hide()}
-        onScrollCapture={hide}
+        onScrollCapture={onScroll}
         onFocus={onFocus}
         // A tap on a button takes the focus from the page itself, right after its tip has come.
         onBlur={({ target }) => target.hasAttribute('data-tip') && hide()}

@@ -25,7 +25,7 @@ export function Section({ id, title, note, info, actions, share, children }: Hea
           <div className="flex items-start">
             <h2 className="text-xl leading-7 font-semibold text-foreground">{title}</h2>
             {share && <ShareButton kind={share} title={title} />}
-            {info && <InfoTip title={title} text={info} />}
+            {info && <InfoTip title={title} text={info} className="phone:-my-2" />}
           </div>
           {note && <p className="mt-0.5 text-sm text-muted-foreground">{note}</p>}
         </div>
@@ -45,7 +45,7 @@ export function Figure({ title, note, info, actions, share, children }: HeadingP
           <div className="flex items-start">
             <h3 className="text-[15px] leading-6 font-semibold text-foreground">{title}</h3>
             {share && <ShareButton kind={share} title={title} className="-my-0.5" />}
-            {info && <InfoTip title={title} text={info} className="-my-0.5" />}
+            {info && <InfoTip title={title} text={info} className="-my-0.5 phone:-my-2.5" />}
           </div>
           {note && <p className="text-sm text-muted-foreground">{note}</p>}
         </div>
