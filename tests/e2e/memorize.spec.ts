@@ -368,14 +368,17 @@ test.describe('the example is read aloud', () => {
     await page.getByRole('switch', { name: '自动发音' }).click()
     await page.keyboard.press('Escape')
     await expect(page.getByRole('dialog')).toHaveCount(0)
-    await page.goto('/memorize?review')
+    // On the same page: the fixture turns the sound on again whenever a page loads.
+    await begin(page)
     await isAsked(page)
     await expect(speaker(page)).toHaveCount(0)
     await page.keyboard.type('cancel', { delay: 30 })
     await expect(page.getByText(/^打对了/)).toBeVisible()
     await expect(speaker(page)).toBeVisible()
-    await page.goto('/memorize')
-    await begin(page)
+    await press(page, /^下一个/)
+    await expect(word(page, 'explosive')).toBeVisible()
+    await expect(speaker(page)).toBeVisible()
+    await page.waitForTimeout(PAUSE)
     await page.keyboard.press(' ')
     await expect(button(page, /想起来了/)).toBeVisible()
     await page.waitForTimeout(500)
@@ -399,6 +402,15 @@ test.describe('the example is read aloud', () => {
     await page.addInitScript(() => {
       const synth: SpeechSynthesis = Object.getPrototypeOf(window.speechSynthesis)
       synth.getVoices = () => [{ name: 'Tingting', lang: 'zh-CN', voiceURI: 'Tingting', localService: true, default: true }]
+      // Without an audio device, as on the test machines, a sound never ends in Firefox.
+      const play = HTMLAudioElement.prototype.play
+      HTMLAudioElement.prototype.play = function (this: HTMLAudioElement) {
+        if (!this.src.includes('dictvoice') || this.muted) return play.call(this)
+        const { __pronPlays } = window as Window & { __pronPlays?: string[] }
+        __pronPlays?.push(new URL(this.src).searchParams.get('audio') ?? '')
+        setTimeout(() => this.dispatchEvent(new Event('ended')), 100)
+        return Promise.resolve()
+      }
     })
     await openWith(page)
     await begin(page)
