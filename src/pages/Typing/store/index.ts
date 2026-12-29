@@ -1,4 +1,4 @@
-import type { ChapterStats, TypingState, UserInputLog } from './type'
+import type { ChapterData, ChapterStats, TypingState, UserInputLog } from './type'
 import type { WordWithIndex } from '@/typings'
 import type { LetterMistakes } from '@/utils/db/record'
 import '@/utils/db/review-record'
@@ -19,7 +19,6 @@ export const initialState: TypingState = {
   },
   timerData: {
     time: 0,
-    accuracy: 100,
     wpm: 0,
   },
   isTyping: false,
@@ -114,14 +113,17 @@ function markFinished({ chapterData }: TypingState) {
   if (wordLog) wordLog.isFinished = true
 }
 
-function updateSpeedAndAccuracy(state: TypingState) {
-  const { time } = state.timerData
-  const { correctCount, wrongCount, wordCount } = state.chapterData
+/** Not in the state: it has to fit the counts beside it at any time, and they change with every key. */
+export function getAccuracy({ correctCount, wrongCount }: Pick<ChapterData, 'correctCount' | 'wrongCount'>) {
   const typedCount = correctCount + wrongCount
   // No keystrokes is not a miss. Dividing 0 by a stand-in 1 showed 0%.
-  state.timerData.accuracy = typedCount === 0 ? 100 : Math.round((correctCount / typedCount) * 100)
+  return typedCount === 0 ? 100 : Math.round((correctCount / typedCount) * 100)
+}
+
+function updateSpeed(state: TypingState) {
+  const { time } = state.timerData
   // The chapter can end before the first second. Dividing by zero is NaN.
-  state.timerData.wpm = time === 0 ? 0 : Math.round((wordCount / time) * 60)
+  state.timerData.wpm = time === 0 ? 0 : Math.round((state.chapterData.wordCount / time) * 60)
 }
 
 export const typingReducer = (state: TypingState, action: TypingStateAction) => {
@@ -142,7 +144,7 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
         Object.assign(newState.chapterData, counts)
         newState.timerData.time = time
         newState.isPhone = isPhone
-        updateSpeedAndAccuracy(newState)
+        updateSpeed(newState)
       }
       // Next Chapter starts practice before this list arrives. Keep that going,
       // so the first letter is typed instead of only dismissing the idle screen.
@@ -257,7 +259,7 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       // Showing a finished word is not typing time. Counting it would lower the speed.
       if (state.isWordOnShow) break
       state.timerData.time += action.addTime ?? 1
-      updateSpeedAndAccuracy(state)
+      updateSpeed(state)
       break
     }
     case TypingStateActionType.ADD_WORD_RECORD_ID: {

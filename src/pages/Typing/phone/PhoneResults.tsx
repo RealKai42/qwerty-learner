@@ -4,6 +4,7 @@ import ReviewMoreButton from '../components/ResultScreen/ReviewMoreButton'
 import ShareButton from '../components/ShareButton'
 import { MissedWordNote, MissedWordNotesSource } from '../components/WordPanel/components/Example'
 import { useResults } from '../hooks/useResults'
+import { getAccuracy } from '../store'
 import HomeScreenTip from './HomeScreenTip'
 import PhoneHeader from './PhoneHeader'
 import style from './index.module.css'
@@ -60,7 +61,7 @@ export default function PhoneResults() {
             {canRepeat && <ShareButton className={PHONE_ICON_BUTTON} />}
           </div>
           <dl className="mt-4 flex gap-8">
-            <Number name={t('result.accuracy')}>{practicedCount === 0 ? '–' : `${state.timerData.accuracy}%`}</Number>
+            <Number name={t('result.accuracy')}>{practicedCount === 0 ? '–' : `${getAccuracy(state.chapterData)}%`}</Number>
             <Number name={t('result.time')}>{formatDuration(state.timerData.time)}</Number>
             <Number name="WPM">{practicedCount === 0 ? '–' : state.timerData.wpm}</Number>
           </dl>

@@ -26,11 +26,11 @@ export default function TotalsRow({ results, typer, getKey }: TotalsRowProps) {
   const totals = getTotals({ results: progress ? { ...results, [getKey(progress.line)]: { ...progress, mistakes: [] } } : results })
 
   return (
-    <div data-testid="totals" className="flex items-baseline justify-center gap-6 md:gap-10">
-      <InfoBox info={formatDuration(totals.seconds)} description={t('speed.time')} />
-      <InfoBox info={`${totals.keyCount}`} description={t('speed.input')} />
-      <InfoBox info={`${totals.wpm}`} description="WPM" />
-      <InfoBox info={`${totals.accuracy}%`} description={t('result.accuracy')} />
+    <div data-testid="totals" className="flex items-baseline justify-center gap-4 md:gap-8">
+      <InfoBox info={formatDuration(totals.seconds)} description={t('speed.time')} widest="00:00" />
+      <InfoBox info={`${totals.keyCount}`} description={t('speed.input')} widest="0000" />
+      <InfoBox info={`${totals.wpm}`} description="WPM" widest="000" />
+      <InfoBox info={`${totals.accuracy}%`} description={t('result.accuracy')} widest="100%" />
     </div>
   )
 }

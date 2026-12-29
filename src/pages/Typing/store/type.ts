@@ -34,7 +34,6 @@ export type UserInputLog = {
 
 export type TimerData = {
   time: number
-  accuracy: number
   wpm: number
 }
 

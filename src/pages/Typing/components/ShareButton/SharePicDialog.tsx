@@ -1,4 +1,4 @@
-import { TypingContext } from '../../store'
+import { TypingContext, getAccuracy } from '../../store'
 import type { ShareSource } from '@/components/ShareCard/ShareDialog'
 import ShareDialog from '@/components/ShareCard/ShareDialog'
 import { getDictionaryName } from '@/i18n/dictionary'
@@ -30,14 +30,14 @@ export default function SharePicDialog({ showState, setShowState, randomChoose }
       name: getDictionaryName(currentDictInfo),
       part: getChapterName(currentDictInfo, currentChapter),
       wpm: timerData.wpm,
-      accuracy: timerData.accuracy,
+      accuracy: getAccuracy(chapterData),
       seconds: timerData.time,
       // Of a Japanese word, what the user learns is on show, not the letters to type.
       words: chapterData.words.map(({ name, notation }) =>
         currentDictInfo.language === 'romaji' && notation ? withoutReadings(notation) || name : name,
       ),
     }),
-    [currentDictInfo, currentChapter, timerData, chapterData.words],
+    [currentDictInfo, currentChapter, timerData, chapterData],
   )
   const random = useMemo(
     () => ({ picture: randomChoose.picRandom, idiom: randomChoose.promoteRandom }),
