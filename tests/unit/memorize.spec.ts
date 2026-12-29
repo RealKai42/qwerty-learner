@@ -1,5 +1,7 @@
+import type { ICardRecord } from '@/utils/db/cards'
+import { readGivenAnswers } from '@/utils/memorize/answers'
 import type { StudiedWord } from '@/utils/memorize/plan'
-import { makePlan, putBack } from '@/utils/memorize/plan'
+import { countNewWords, makePlan, pickReviews, putBack } from '@/utils/memorize/plan'
 import type { DayResult } from '@/utils/memorize/schedule'
 import {
   addPractice,
@@ -11,6 +13,7 @@ import {
   replay,
   uniteResults,
 } from '@/utils/memorize/schedule'
+import { toDay } from '@/utils/review/schedule'
 import { expect, test } from '@playwright/test'
 
 const TODAY = 20_000
@@ -102,6 +105,53 @@ test.describe('the practice in the chapters', () => {
   })
 })
 
+test.describe('the answers that count', () => {
+  const NOW = 1_800_000_000
+  const HOUR = 3600
+  const card = (id: string, timeStamp: number, more: Partial<ICardRecord> = {}): ICardRecord => ({
+    id,
+    word: 'cancel',
+    dict: 'cet4',
+    timeStamp,
+    isRecalled: true,
+    askedAs: 'look',
+    ...more,
+  })
+  const today = toDay(new Date(NOW * 1000))
+
+  test('one that was taken back does not', () => {
+    const answers = readGivenAnswers(
+      [card('a', NOW - 9), card('b', NOW - 5, { undoes: 'a' }), card('c', NOW - 2, { isRecalled: false })],
+      NOW,
+    )
+    expect(answers).toHaveLength(1)
+    expect(answers[0].isRecalled).toBe(false)
+  })
+
+  test('one from a clock that was wrong is never one of today, and stays on its day', () => {
+    const future = card('z', NOW + 365 * 24 * HOUR, { word: 'remote' })
+    const alone = readGivenAnswers([future], NOW)
+    expect(alone[0].day).toBe(today - 1)
+    const first = card('b', NOW - 5)
+    const days = [0, 1, 2, 30].map((later) => {
+      const answers = readGivenAnswers([first, future], NOW + later * 24 * HOUR)
+      return answers.find(({ word }) => word === 'remote')?.day
+    })
+    expect(days).toEqual([today - 1, today, today, today])
+  })
+
+  test('the second try after midnight belongs to the first one, and the next evening does not', () => {
+    const midnight = new Date(2027, 2, 3).getTime() / 1000
+    const forgotten = card('a', midnight - 300, { isRecalled: false })
+    const later = midnight + 40 * HOUR
+    const day = toDay(new Date((midnight - 300) * 1000))
+    expect(readGivenAnswers([forgotten, card('b', midnight + 300)], later).map(({ day }) => day)).toEqual([day, day])
+    expect(readGivenAnswers([forgotten, card('b', midnight + 20 * HOUR)], later).map(({ day }) => day)).toEqual([day, day + 1])
+    // After a right answer, the next one is another day.
+    expect(readGivenAnswers([card('a', midnight - 300), card('b', midnight + 300)], later).map(({ day }) => day)).toEqual([day, day + 1])
+  })
+})
+
 test.describe('the words of a day', () => {
   const due = (word: string, lastDay: number, day = TODAY): StudiedWord => ({
     word,
@@ -125,8 +175,24 @@ test.describe('the words of a day', () => {
     makePlan({ studied: [], fresh, today: TODAY, newPerDay: 10, ...options }).words.map(({ word }) => word)
 
   test('new words are the ones of the practice first, the latest before the others', () => {
-    const words = names({ studied: [met('old', TODAY - 9), met('late', TODAY - 1), met('today', TODAY)], newPerDay: 5 })
-    expect(words).toEqual(['late', 'old', 'fresh0', 'fresh1', 'fresh2'])
+    const studied = [met('old', TODAY - 9), met('late', TODAY - 1), met('today', TODAY)].map((word) => ({ ...word, isWanted: true }))
+    expect(names({ studied, newPerDay: 5 })).toEqual(['late', 'old', 'fresh0', 'fresh1', 'fresh2'])
+  })
+
+  test('the words that the user has chosen come before the others', () => {
+    const studied = [met('elsewhere', TODAY - 1), met('elsewhere, long ago', TODAY - 90), { ...met('chosen', TODAY - 60), isWanted: true }]
+    expect(names({ studied, fresh: fresh.slice(0, 2), newPerDay: 5 })).toEqual([
+      'chosen',
+      'fresh0',
+      'fresh1',
+      'elsewhere',
+      'elsewhere, long ago',
+    ])
+  })
+
+  test('with more reviews, there are fewer new words, and none only with far too many', () => {
+    expect([0, 50, 55, 60, 65, 70, 100, 101].map((count) => countNewWords(10, count))).toEqual([10, 10, 8, 5, 3, 2, 2, 0])
+    expect([5, 20].map((newPerDay) => countNewWords(newPerDay, newPerDay * 7))).toEqual([1, 4])
   })
 
   test('a word that is not due yet does not come', () => {
@@ -145,6 +211,22 @@ test.describe('the words of a day', () => {
     const plan = makePlan({ studied, fresh, today: TODAY, newPerDay: 5 })
     expect(plan.words[0]).toMatchObject({ word: 'new2', again: 'look' })
     expect(plan.newCount).toBe(3)
+  })
+
+  test('after a chapter, the due words come before the copied ones, without those of the chapter or of the cards of today', () => {
+    const studied = [
+      met('copied', TODAY - 2),
+      met('today', TODAY),
+      answered('forgotten', false, false),
+      due('later', TODAY, TODAY + 1),
+      due('due', TODAY - 3),
+      due('in the chapter', TODAY - 3),
+      ...Array.from({ length: 80 }, (_, i) => due(`due${i}`, TODAY - 4)),
+    ]
+    const pick = (count: number) => pickReviews(studied, TODAY, count, new Set(['in the chapter'])).map(({ word }) => word)
+    expect(pick(3)).toEqual(['due', 'due0', 'due1'])
+    expect(pick(200)).toHaveLength(82)
+    expect(pick(200)[81]).toBe('copied')
   })
 
   test('nothing is left once all is answered, also when the user has done more than that', () => {

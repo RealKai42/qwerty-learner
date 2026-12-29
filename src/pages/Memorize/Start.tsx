@@ -12,8 +12,8 @@ import type { PlanSettings } from '@/utils/memorize'
 import { useAtomValue } from 'jotai'
 import { useTranslation } from 'react-i18next'
 
-/** A look and a click for most words, and for a new one also typing it. */
-const SECONDS = { review: 9, new: 20 }
+/** A look and a click for most words, and typing the forgotten ones, which come again. New ones are mostly forgotten. */
+const SECONDS = { review: 11, new: 24 }
 
 type StartProps = { session: LoadedSession; settings: PlanSettings; onStart: () => void }
 

@@ -1,5 +1,6 @@
+import { readGivenAnswers } from './answers'
 import type { AskedAs, Plan, PlanWord, StudiedWord } from './plan'
-import { makePlan } from './plan'
+import { makePlan, pickReviews } from './plan'
 import type { CardState, DayResult } from './schedule'
 import { getPracticeResults, replay, uniteResults } from './schedule'
 import { CHAPTER_LENGTH } from '@/constants'
@@ -13,7 +14,7 @@ import { isKnownWord } from '@/utils/db/known-words'
 import { toCurrentEntries, wordBookDB } from '@/utils/db/word-book'
 import { getCurrentName } from '@/utils/renamedWords'
 import { addMissingWords, readEnglishPractice, readMissingWords } from '@/utils/review'
-import { correctTime, countStreak, getScheduleKey, toDay } from '@/utils/review/schedule'
+import { countStreak, getScheduleKey, toDay } from '@/utils/review/schedule'
 import { wordListFetcher } from '@/utils/wordListFetcher'
 
 export const isEnglish = (dictId: string | undefined) => dictId !== undefined && idDictionaryMap[dictId]?.language === 'en'
@@ -29,31 +30,24 @@ type Answers = {
 
 /** The answers on the cards, for each word. */
 async function readAnswers() {
-  const records = await readCards()
-  const undone = new Set(records.map(({ undoes }) => undoes))
   const answers = new Map<string, Answers>()
   const days = new Set<number>()
-  let previousTime: number | undefined
-  for (const { id, word: name, dict, timeStamp, isRecalled, askedAs, undoes } of records) {
-    const time = correctTime(timeStamp, previousTime)
-    if (time === undefined || undoes || undone.has(id)) continue
-    previousTime = time
-    const day = toDay(new Date(time * 1000))
+  readGivenAnswers(await readCards()).forEach(({ word: name, dict, day, isRecalled, askedAs }) => {
     days.add(day)
     const word = getCurrentName(dict, name)
     const old = answers.get(word)
     const last = { day, isRecalled, askedAs }
     if (!old) {
       answers.set(word, { results: [{ day, isRecalled }], dicts: [dict], last })
-      continue
+      return
     }
-    old.last = last
+    if (day >= old.last.day) old.last = last
     old.dicts = [dict, ...old.dicts.filter((other) => other !== dict)]
     // In the wrong order only after a change of the clock or on two devices.
-    if (old.results.some((result) => result.day === day)) continue
+    if (old.results.some((result) => result.day === day)) return
     old.results.push({ day, isRecalled })
     old.results.sort((a, b) => a.day - b.day)
-  }
+  })
   return { answers, days }
 }
 
@@ -128,19 +122,29 @@ async function readStudied(today: number) {
 /** Where the user is in the practice. New words begin there. */
 export type PracticePlace = { dictId: string; chapter: number } | undefined
 
-async function readFresh(source: MemorizeConfig['source'], place: PracticePlace, names: ReadonlySet<string>) {
-  const isNew = (name: string) => /[a-z]/i.test(name) && !names.has(name) && !isKnown(name)
+type Wanted = {
+  has: (word: StudiedWord) => boolean
+  /** All words in the order to learn them, also the ones that the user has met. */
+  words: { word: string; dict: string }[]
+}
+
+/** The words that the user has chosen to learn. */
+async function readWanted({ source, place, hasFresh }: Pick<PlanSettings, 'source' | 'place' | 'hasFresh'>): Promise<Wanted> {
   if (source === 'wordBook') {
     const entries = toCurrentEntries(await wordBookDB.words.orderBy('addedAt').reverse().toArray())
-    return entries.filter(({ language, name }) => language === 'en' && isNew(name)).map(({ name, dict }) => ({ word: name, dict }))
+    const words = entries.filter(({ language }) => language === 'en').map(({ name, dict }) => ({ word: name, dict }))
+    const names = new Set(words.map(({ word }) => word))
+    return { has: ({ word }) => names.has(word), words }
   }
-  if (!place || !isEnglish(place.dictId)) return []
+  if (!place || !isEnglish(place.dictId)) return { has: () => false, words: [] }
   const { dictId, chapter } = place
-  const words = await wordListFetcher(idDictionaryMap[dictId].url)
+  // Without new words, the records are enough, and nothing is loaded only to count.
+  if (!hasFresh) return { has: ({ dict, otherDicts }) => dict === dictId || !!otherDicts?.includes(dictId), words: [] }
+  const list = await wordListFetcher(idDictionaryMap[dictId].url)
   // On from the chapter of the user, and then the ones that were skipped before it.
   const start = Math.max(0, chapter) * CHAPTER_LENGTH
-  const sorted = Array.from(new Set([...words.slice(start), ...words.slice(0, start)].map(({ name }) => name)))
-  return sorted.filter(isNew).map((word) => ({ word, dict: dictId }))
+  const names = new Set([...list.slice(start), ...list.slice(0, start)].map(({ name }) => name))
+  return { has: ({ word }) => names.has(word), words: Array.from(names, (word) => ({ word, dict: dictId })) }
 }
 
 export type PlanSettings = Pick<MemorizeConfig, 'newPerDay' | 'source'> & {
@@ -151,9 +155,11 @@ export type PlanSettings = Pick<MemorizeConfig, 'newPerDay' | 'source'> & {
 
 async function readPlan({ newPerDay, source, place, hasFresh }: PlanSettings, isMore = false): Promise<Plan & { today: number }> {
   const today = toDay(new Date())
-  const { studied, names } = await readStudied(today)
-  const fresh = hasFresh ? await readFresh(source, place, names) : []
-  return { ...makePlan({ studied, fresh, today, newPerDay, isMore }), today }
+  const [{ studied, names }, wanted] = await Promise.all([readStudied(today), readWanted({ source, place, hasFresh })])
+  const isNew = ({ word }: { word: string }) => /[a-z]/i.test(word) && !names.has(word) && !isKnown(word)
+  const fresh = hasFresh ? wanted.words.filter(isNew) : []
+  const marked = studied.map((word) => ({ ...word, isWanted: !word.state && wanted.has(word) }))
+  return { ...makePlan({ studied: marked, fresh, today, newPerDay, isMore }), today }
 }
 
 /** How many words are left for today. */
@@ -162,13 +168,13 @@ export const countToday = async (settings: PlanSettings): Promise<number> => (aw
 export type CardWord = PracticeWord & Pick<PlanWord, 'kind' | 'state' | 'again'>
 export type Session = Omit<Plan, 'words'> & { words: CardWord[]; today: number }
 
-/** How often the plan is made again without the words that their dictionary no longer has. */
+/** How often the words are chosen again without the ones that their dictionary no longer has. */
 const MAX_TRIES = 5
 
-/** The words to do now, as their dictionaries have them. Throws when a dictionary can't be loaded. */
-export async function loadSession(settings: PlanSettings, { isMore = false } = {}): Promise<Session> {
+/** The chosen words, as their dictionaries have them. Throws when a dictionary can't be loaded. */
+async function loadChosen<T extends { words: PlanWord[] }>(choose: () => Promise<T>): Promise<Omit<T, 'words'> & { words: CardWord[] }> {
   for (let i = 1; ; i++) {
-    const plan = await readPlan(settings, isMore)
+    const plan = await choose()
     const loaded = new Map((await loadPracticeWords(plan.words)).map((word) => [word.name, word]))
     const gone = plan.words.filter(({ word }) => !loaded.has(word)).map(({ word }) => word)
     if (gone.length > 0) addMissingWords('en', gone)
@@ -179,6 +185,23 @@ export async function loadSession(settings: PlanSettings, { isMore = false } = {
     })
     return { ...plan, words }
   }
+}
+
+/** The words to do now. Throws when a dictionary can't be loaded. */
+export const loadSession = (settings: PlanSettings, { isMore = false } = {}): Promise<Session> =>
+  loadChosen(() => readPlan(settings, isMore))
+
+/**
+ * Words to review after a chapter: the ones that are due first, and then the ones that were only copied so far. The limits of the
+ * day do not count, because the user chooses how many chapters to type. Throws when a dictionary can't be loaded.
+ */
+export async function loadReviews(count: number, exclude: ReadonlySet<string>): Promise<CardWord[]> {
+  const { words } = await loadChosen(async () => {
+    const today = toDay(new Date())
+    const { studied } = await readStudied(today)
+    return { words: pickReviews(studied, today, count, exclude) }
+  })
+  return words
 }
 
 export type DaySummary = {

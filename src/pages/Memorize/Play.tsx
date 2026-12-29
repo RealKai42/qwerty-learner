@@ -1,6 +1,7 @@
 import Bottom from './Bottom'
 import Face from './Face'
 import PhoneKeys from './PhoneKeys'
+import type { LastStep } from './useCards'
 import { useCards } from './useCards'
 import type { LoadedSession } from './useSession'
 import { useTypedWord } from './useTypedWord'
@@ -13,6 +14,7 @@ import { Progress } from '@/components/ui/progress'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { useStableCallback } from '@/hooks/useStableCallback'
+import { toPlain } from '@/pages/Typing/phone/WordTyping'
 import { isKeyForControl, isKeyTaken } from '@/utils/hotkeys'
 import type { CardWord } from '@/utils/memorize'
 import { previewDays } from '@/utils/memorize/schedule'
@@ -24,7 +26,7 @@ type PlayProps = {
   session: LoadedSession
   /** How far the user is, for the line of the title. */
   onProgress: (progress: string) => void
-  onFinish: () => void
+  onFinish: (undo?: LastStep) => void
 }
 
 export default function Play({ session, onProgress, onFinish }: PlayProps) {
@@ -59,6 +61,11 @@ function CardOnShow({ session, cards, word }: CardProps) {
     word.again && word.state ? { forgotten: 0, recalled: word.state.dueDay - session.today } : previewDays(word.state, session.today)
   const inDays = (count: number) => (count === 1 ? t('memorize.tomorrow') : t('memorize.inDays', { count }))
 
+  /** For the buttons: not for the second click of a double click, which was for the one before. */
+  const onClick = (action: () => void) => () => {
+    if (!cards.isTooSoon('click')) action()
+  }
+
   const onKeyDown = useStableCallback((event: KeyboardEvent) => {
     if (event.isComposing || isKeyTaken(event) || isKeyForControl(event)) return
     const key = event.key.toLowerCase()
@@ -75,7 +82,8 @@ function CardOnShow({ session, cards, word }: CardProps) {
       if (event.repeat) return
       if (key === 'tab') giveUp()
       // The keys on the screen of a phone listen to the letters themselves.
-      else if (!isPhone && /^[a-z]$/.test(key)) {
+      // The key of the answer pressed twice, or one letter too many at the end of the last word, is no mistake in this one.
+      else if (!isPhone && /^[a-z]$/.test(key) && (key === toPlain(typing.text[typing.at] ?? '') || !cards.isTooSoon('key'))) {
         playKeySound()
         type(key, performance.now())
       }
@@ -86,9 +94,11 @@ function CardOnShow({ session, cards, word }: CardProps) {
     if (event.repeat) return
     if (phase === 'spelled') {
       if (isEnter) goOn()
-    } else if (key === 'z') undo()
-    else if (key === 'k') markKnown()
-    else if (phase === 'front') {
+    } else if (key === 'z' || key === 'k') {
+      if (cards.isTooSoon('key')) return
+      if (key === 'z') undo()
+      else markKnown()
+    } else if (phase === 'front') {
       if (isEnter) flip()
     } else if (key === 'f') judge(false)
     else if (key === 'j') judge(true)
@@ -108,7 +118,7 @@ function CardOnShow({ session, cards, word }: CardProps) {
             ? t('memorize.spelled', { when: inDays(days.recalled) })
             : t('memorize.missed')
           : undefined
-  const face = <Face key={turn} word={word} phase={phase} typed={typed} status={status} isRight={isRight} onFlip={flip} />
+  const face = <Face key={turn} word={word} phase={phase} typed={typed} status={status} isRight={isRight} onFlip={onClick(flip)} />
 
   if (isPhone && isTyping)
     return (
@@ -117,8 +127,8 @@ function CardOnShow({ session, cards, word }: CardProps) {
         progress={<Progress label={t('memorize.progress')} value={doneCount} max={total} className="rounded-none" />}
         onPress={(letter, now, isFacing, isTouched) => type(letter, now, { isFacing, isTouched })}
         playKeySound={playKeySound}
-        actions={cards.canUndo && <RowButton onClick={undo}>{t('memorize.undo')}</RowButton>}
-        extra={phase === 'spell' && !typing.isShown && <RowButton onClick={giveUp}>{t('memorize.giveUp')}</RowButton>}
+        actions={cards.canUndo && <RowButton onClick={onClick(undo)}>{t('memorize.undo')}</RowButton>}
+        extra={phase === 'spell' && !typing.isShown && <RowButton onClick={onClick(giveUp)}>{t('memorize.giveUp')}</RowButton>}
       >
         {face}
       </PhoneKeys>
@@ -126,18 +136,18 @@ function CardOnShow({ session, cards, word }: CardProps) {
 
   const buttons: ReactNode =
     phase === 'front' ? (
-      <Wide label={t('memorize.flip')} hotkey={t('memorize.keySpace')} onClick={flip} />
+      <Wide label={t('memorize.flip')} hotkey={t('memorize.keySpace')} onClick={onClick(flip)} />
     ) : phase === 'spelled' ? (
-      <Wide label={t('memorize.next')} hotkey={t('memorize.keySpace')} onClick={goOn} />
+      <Wide label={t('memorize.next')} hotkey={t('memorize.keySpace')} onClick={onClick(goOn)} />
     ) : phase === 'back' ? (
       <div className="grid grid-cols-2 gap-3 phone:gap-2.5">
-        <Answer label={t('memorize.forgotten')} detail={t('memorize.againSoon')} hotkey="F" onClick={() => judge(false)} />
-        <Answer label={t('memorize.recalled')} detail={inDays(days.recalled)} hotkey="J" isMain onClick={() => judge(true)} />
+        <Answer label={t('memorize.forgotten')} detail={t('memorize.againSoon')} hotkey="F" onClick={onClick(() => judge(false))} />
+        <Answer label={t('memorize.recalled')} detail={inDays(days.recalled)} hotkey="J" isMain onClick={onClick(() => judge(true))} />
       </div>
     ) : (
       <div className="flex h-10 justify-center">
         {phase === 'spell' && !typing.isShown && (
-          <Button type="button" size="lg" variant="outline" onClick={giveUp} className="gap-2">
+          <Button type="button" size="lg" variant="outline" onClick={onClick(giveUp)} className="gap-2">
             {t('memorize.giveUp')}
             <Kbd>Tab</Kbd>
           </Button>
@@ -152,8 +162,10 @@ function CardOnShow({ session, cards, word }: CardProps) {
       <Bottom>
         {buttons}
         <div className="mt-2 flex h-8 items-center justify-center gap-2 phone:h-11 phone:low:mt-0 phone:low:empty:hidden">
-          {cards.canUndo && phase !== 'spelled' && <Quiet label={t('memorize.undo')} hotkey={isTyping ? undefined : 'Z'} onClick={undo} />}
-          {(phase === 'front' || phase === 'back') && <Quiet label={t('memorize.known')} hotkey="K" onClick={markKnown} />}
+          {cards.canUndo && phase !== 'spelled' && (
+            <Quiet label={t('memorize.undo')} hotkey={isTyping ? undefined : 'Z'} onClick={onClick(undo)} />
+          )}
+          {(phase === 'front' || phase === 'back') && <Quiet label={t('memorize.known')} hotkey="K" onClick={onClick(markKnown)} />}
         </div>
       </Bottom>
     </>

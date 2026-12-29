@@ -25,6 +25,13 @@ const daysAgo = (days: number) => now() - days * DAY
 const word = (page: Page, name: string) => page.getByRole('heading', { name, level: 2, exact: true })
 const button = (page: Page, name: string | RegExp) => page.getByRole('button', { name })
 const reviewButton = (page: Page, count: number) => button(page, `今日复习 ${count} 词`)
+/** Buttons that have just taken the place of others do not take a click for a moment. */
+const PAUSE = 450
+async function press(page: Page, name: string | RegExp, how: 'click' | 'tap' = 'click') {
+  await expect(button(page, name)).toBeVisible()
+  await page.waitForTimeout(PAUSE)
+  await button(page, name)[how]()
+}
 const cards = async (page: Page) => (await readData(page)).cards
 const answers = async (page: Page) => (await cards(page)).map(({ word, isRecalled, askedAs }) => [word, isRecalled, askedAs])
 
@@ -52,7 +59,11 @@ async function answer(page: Page, name: string, isRecalled: boolean) {
 }
 
 /** The due word is typed from memory now. */
-const isAsked = (page: Page) => expect(page.getByText('看着中文，把词打出来')).toBeVisible()
+const isAsked = async (page: Page) => {
+  await expect(page.getByText('看着中文，把词打出来')).toBeVisible()
+  // A wrong letter right at the start is one of the word before.
+  await page.waitForTimeout(PAUSE)
+}
 
 /** Remembered twice, so the word is typed from its meaning. */
 const familiar = (name: string, last = 14): Row[] => [cardRecord(name, daysAgo(last + 3)), cardRecord(name, daysAgo(last))]
@@ -107,7 +118,7 @@ test('new words: the meaning comes after the thought, and a forgotten word is ty
 
   await page.reload()
   await expect(page.getByRole('heading', { name: '今天的 5 个词记完了' })).toBeVisible()
-  await button(page, '再来 10 个').click()
+  await press(page, '再来 10 个')
   await expect(page.getByText('1 / 10')).toBeVisible()
   await expect(word(page, 'discourage')).toBeVisible()
   await page.keyboard.press('Escape')
@@ -138,6 +149,7 @@ test('an answer by mistake is taken back', async ({ page }) => {
   await expect(button(page, /^撤销/)).toHaveCount(0)
   await answer(page, 'cancel', true)
   await expect(word(page, 'explosive')).toBeVisible()
+  await page.waitForTimeout(PAUSE)
   await page.keyboard.press('z')
   await answer(page, 'cancel', true)
   await expect(word(page, 'explosive')).toBeVisible()
@@ -155,13 +167,14 @@ test('a word that the user knows well goes away for good, and comes back with un
   await openWith(page)
   await begin(page)
   await expect(word(page, 'cancel')).toBeVisible()
+  await page.waitForTimeout(PAUSE)
   await page.keyboard.press('k')
   await expect(word(page, 'explosive')).toBeVisible()
   expect((await readData(page)).knownWords).toMatchObject([{ name: 'cancel', dict: 'cet4' }])
-  await button(page, /^撤销/).click()
+  await press(page, /^撤销/)
   await expect(word(page, 'cancel')).toBeVisible()
   await expect.poll(async () => (await readData(page)).knownWords).toEqual([])
-  await button(page, /^早就会了/).click()
+  await press(page, /^早就会了/)
   await expect(word(page, 'explosive')).toBeVisible()
   expect(await cards(page)).toEqual([])
   await page.reload()
@@ -238,19 +251,143 @@ test.describe('a familiar word is typed from its meaning', () => {
   })
 })
 
+test.describe('a key or a click too many', () => {
+  test('is no answer: a double click on the button that turns the card', async ({ page }) => {
+    await openWith(page)
+    await begin(page)
+    await expect(button(page, /^看答案/)).toBeVisible()
+    await page.waitForTimeout(PAUSE)
+    const box = await button(page, /^看答案/).boundingBox()
+    if (!box) throw new Error('There is no button')
+    const at = [box.x + box.width * 0.7, box.y + box.height / 2] as const
+    await page.mouse.click(...at)
+    await page.waitForTimeout(110)
+    await page.mouse.click(...at)
+    await expect(button(page, /^想起来了/)).toBeVisible()
+    await page.waitForTimeout(PAUSE)
+    expect(await cards(page)).toEqual([])
+    await page.mouse.click(...at)
+    await expect(word(page, 'explosive')).toBeVisible()
+  })
+
+  test('at the end of a word does nothing to the next one', async ({ page }) => {
+    await openWith(page)
+    await begin(page)
+    await expect(word(page, 'cancel')).toBeVisible()
+    await page.keyboard.press(' ')
+    // Twice, but only the first one is for the card.
+    await page.keyboard.press('f')
+    await page.keyboard.press('f')
+    await expect(page.getByText('照着打一遍')).toBeVisible()
+    await page.keyboard.type('cancelkz', { delay: 40 })
+    await expect(word(page, 'explosive')).toBeVisible()
+    await page.waitForTimeout(PAUSE)
+    const { knownWords, wordRecords, cards } = await readData(page)
+    expect(knownWords).toEqual([])
+    expect(wordRecords).toMatchObject([{ word: 'cancel', wrongCount: 0 }])
+    expect(cards).toHaveLength(1)
+
+    await page.keyboard.press('k')
+    await expect(page.getByText('「explosive」已标为熟词')).toBeVisible()
+  })
+
+  test('the last answer of the day can be taken back', async ({ page }) => {
+    await openWith(page, { cards: [cardRecord('remote', daysAgo(4))] }, {}, '/')
+    await reviewButton(page, 1).click()
+    await answer(page, 'remote', true)
+    await expect(page.getByRole('heading', { name: '今天的 1 个词记完了' })).toBeVisible()
+    await press(page, '撤销最后一个')
+    await answer(page, 'remote', false)
+    await page.keyboard.type('remote', { delay: 30 })
+    await answer(page, 'remote', true)
+    await expect(page.getByText('0 个一次就想起来')).toBeVisible()
+  })
+})
+
+test.describe('the new words come from where the user says', () => {
+  const list = async (page: Page, path: string): Promise<string[]> =>
+    (await (await page.request.get(path)).json()).map(({ name }: { name: string }) => name)
+  async function readAsked(page: Page, count: number) {
+    const asked: string[] = []
+    for (let i = 0; i < count; i++) {
+      await expect(button(page, /^看答案/)).toBeVisible()
+      asked.push((await page.getByRole('heading', { level: 2 }).getAttribute('aria-label')) ?? '')
+      await page.keyboard.press(' ')
+      await page.keyboard.press('j')
+    }
+    return asked
+  }
+
+  test('the word book, also with hundreds of words from the chapters', async ({ page }) => {
+    const names = (await list(page, '/dicts/CET4_T.json')).slice(0, 200)
+    const saved = names.slice(0, 12)
+    await openWith(
+      page,
+      { wordRecords: names.map((name, i) => wordRecord(name, daysAgo(3) + i)), wordBook: saved.map((name) => entry(name)) },
+      { memorizeConfig: { newPerDay: 10, goal: 'spell', source: 'wordBook', hasStarted: true } },
+    )
+    await begin(page)
+    expect((await readAsked(page, 10)).filter((name) => !saved.includes(name))).toEqual([])
+  })
+
+  test('another dictionary than before', async ({ page }) => {
+    const names = (await list(page, '/dicts/CET4_T.json')).slice(0, 600)
+    await page.addInitScript(() => localStorage.setItem('currentDict', '"cet6"'))
+    await openWith(page, { wordRecords: names.map((name, i) => wordRecord(name, daysAgo(200) + i)) })
+    await begin(page)
+    const cet6 = new Set(await list(page, '/dicts/CET6_T.json'))
+    expect((await readAsked(page, 10)).filter((name) => !cet6.has(name))).toEqual([])
+  })
+})
+
+test.describe('the statistics know the cards', () => {
+  test('a day with cards only is a day of practice', async ({ page }) => {
+    const answers = [0, 1, 2].flatMap((day) => WORDS.slice(0, 5).map((name, i) => cardRecord(name, daysAgo(day) - i - 1)))
+    await openWith(page, { cards: answers }, {}, '/analysis')
+    await expect(page.getByText('一共练了 3 天')).toBeVisible()
+    await expect(page.getByText('练过 5 个单词')).toBeVisible()
+    await expect(page.getByRole('button', { name: /^在记/ })).toContainText('5')
+    await expect(page.getByText('CET-4（复习）')).toBeVisible()
+  })
+
+  test('a word that was forgotten and typed in view is not one that is remembered', async ({ page }) => {
+    const days = [9, 8, 6, 2]
+    await openWith(
+      page,
+      {
+        cards: days.map((day) => cardRecord('cancel', daysAgo(day), { isRecalled: false })),
+        wordRecords: days.map((day) => wordRecord('cancel', daysAgo(day) + 5, { chapter: -1 })),
+      },
+      {},
+      '/analysis',
+    )
+    await expect(page.getByRole('button', { name: /^待巩固/ })).toContainText('1')
+    await expect(page.getByRole('button', { name: /^在记/ })).toContainText('0')
+  })
+})
+
+test('a clock that was a year ahead does not use up the new words', async ({ page }) => {
+  const list: { name: string }[] = await (await page.request.get('/dicts/CET4_T.json')).json()
+  const future = list.slice(0, 10).map(({ name }, i) => cardRecord(name, now() + 365 * DAY + i))
+  await openWith(page, { cards: [cardRecord('remote', daysAgo(2)), ...future, cardRecord(list[60].name, now() - 5)] })
+  await expect(page.getByText(/新词 9 个/)).toBeVisible()
+})
+
 test('the settings change the words of the day', async ({ page }) => {
   await openWith(page, { wordBook: [entry('kettle', { dict: 'cet4' }), entry('こんにちは', { language: 'ja', dict: 'n5' })] })
   await expect(page.getByRole('heading', { name: '今天 10 个词' })).toBeVisible()
   await button(page, '记单词设置').click()
   await page.getByRole('radio', { name: '20', exact: true }).click()
-  await expect(page.getByText('平均每天复习 100 个左右')).toBeVisible()
+  await expect(page.getByText('两个月后每天复习 120 个左右')).toBeVisible()
   await page.getByRole('radio', { name: '生词本' }).click()
   await page.keyboard.press('Escape')
+  // Until it is gone, the keys are for the dialog.
+  await expect(page.getByRole('dialog')).toHaveCount(0)
   await expect(page.getByRole('heading', { name: '今天 1 个词' })).toBeVisible()
   await button(page, /^开始/).click()
   await answer(page, 'kettle', true)
   await expect(page.getByRole('heading', { name: '今天的 1 个词记完了' })).toBeVisible()
-  await button(page, '再来 10 个').click()
+  await press(page, '再来 10 个')
   await expect(page.getByText('生词本里没有新的英语单词了')).toBeVisible()
 })
 
@@ -336,7 +473,7 @@ test('a dictionary in another language says so, and the review of its words stay
   await page.addInitScript(() => localStorage.setItem('currentDict', '"coder"'))
   await openWith(page, { wordRecords: [wordRecord('python', daysAgo(3), { dict: 'coder' })] })
   await expect(page.getByText('记单词现在只支持英语')).toBeVisible()
-  await button(page, '去词库').click()
+  await press(page, '去词库')
   await expect(page).toHaveURL(/\/gallery/)
 })
 
@@ -465,12 +602,13 @@ test.describe('on a phone', () => {
     await touchKeys(page, 'remote')
     await expect(page.getByText(/^打对了/)).toBeVisible()
     await expectToFitPhone(page)
-    await button(page, '下一个').click()
+    await press(page, '下一个')
     await expect(word(page, 'cancel')).toBeVisible()
+    await page.waitForTimeout(PAUSE)
     await page.getByText(/I had to cancel/).click()
     await expect(page.getByText(/取消，撤销/)).toBeVisible()
     await expectToFitPhone(page)
-    await button(page, /没想起来/).click()
+    await press(page, /没想起来/)
     await expect(page.getByText('照着打一遍')).toBeVisible()
     await expectToFitPhone(page)
     await touchKeys(page, 'cancel')
@@ -479,7 +617,7 @@ test.describe('on a phone', () => {
       { word: 'remote', dictation: 'hideAll', isPhone: true },
       { word: 'cancel', isPhone: true },
     ])
-    await button(page, '撤销').click()
+    await press(page, '撤销')
     await expect(word(page, 'cancel')).toBeVisible()
   })
   test('when a tablet makes the window narrow, it goes on with the words that are left', async ({ page }) => {
@@ -492,8 +630,8 @@ test.describe('on a phone', () => {
     await button(page, /^开始/).tap()
     for (const name of ['cancel', 'explosive']) {
       await expect(word(page, name)).toBeVisible()
-      await button(page, /^看答案/).tap()
-      await button(page, /^想起来了/).tap()
+      await press(page, /^看答案/, 'tap')
+      await press(page, /^想起来了/, 'tap')
     }
     await expect(word(page, 'numerous')).toBeVisible()
     await page.setViewportSize({ width: 500, height: 1000 })
@@ -501,8 +639,8 @@ test.describe('on a phone', () => {
     await expect(page.getByRole('heading', { name: '今天 8 个词' })).toBeVisible()
     await button(page, '开始').tap()
     await expect(word(page, 'numerous')).toBeVisible()
-    await button(page, '看答案').tap()
-    await button(page, /^想起来了/).tap()
+    await press(page, '看答案', 'tap')
+    await press(page, /^想起来了/, 'tap')
     await expect(word(page, 'govern')).toBeVisible()
     expect((await answers(page)).map(([name]) => name)).toEqual(['cancel', 'explosive', 'numerous'])
   })
@@ -518,8 +656,8 @@ test.describe('on a phone', () => {
     await expect(page.getByText(/取消，撤销/)).toBeInViewport({ ratio: 1 })
     await touchKeys(page, 'cancel')
     await expect(page.getByText(/^打对了/)).toBeInViewport({ ratio: 1 })
-    await button(page, '下一个').click()
-    await button(page, '看答案').click()
+    await press(page, '下一个')
+    await press(page, '看答案')
     await expect(page.getByText(/爆炸的/)).toBeInViewport({ ratio: 1 })
   })
 
@@ -534,8 +672,8 @@ test.describe('on a phone', () => {
     await addData(page, { cards: familiar('remote') })
     await button(page, /^开始/).tap()
     await expect(word(page, 'remote')).toBeVisible()
-    await button(page, /^看答案/).tap()
-    await button(page, /^没想起来/).tap()
+    await press(page, /^看答案/, 'tap')
+    await press(page, /^没想起来/, 'tap')
     await expect(word(page, 'cancel')).toBeVisible()
   })
 })

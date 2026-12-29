@@ -20,6 +20,8 @@ export type StudiedWord = NamedWord & {
   /** The last day of practice in a chapter. */
   lastPracticeDay?: number
   mistakeCount: number
+  /** Whether it is one of the words that the user has chosen to learn: of the dictionary, or of the word book. */
+  isWanted?: boolean
   /** The last answer of today on a card. */
   today?: { isRecalled: boolean; askedAs: AskedAs; isFirstDay: boolean }
 }
@@ -51,8 +53,14 @@ export type Plan = {
   leftCount: number
 }
 
-/** With this many reviews for each new word a day, a user who comes every day is never behind. The average is about 5. */
+/**
+ * How many reviews come on a day at most, for each new word a day. A user who comes every day has about 5, and new words get
+ * fewer from there on, down to one or two. With many more due, after a long break, none come until it is over.
+ */
 const REVIEWS_PER_NEW_WORD = 7
+const USUAL_REVIEWS_PER_NEW_WORD = 5
+const TOO_MANY_REVIEWS_PER_NEW_WORD = 10
+const MIN_SHARE = 0.2
 /** How many reviews or new words come at once after the ones of the day. */
 const MORE_REVIEWS = 20
 export const MORE_NEW_WORDS = 10
@@ -71,9 +79,13 @@ export function sortDue(words: readonly StudiedWord[], today: number): (StudiedW
     .map(({ word }) => word)
 }
 
-/** How many new words may still come today. `newToday` were asked on cards for the first time today. */
-export const countNewRoom = ({ newPerDay, newToday, isBehind }: { newPerDay: number; newToday: number; isBehind: boolean }): number =>
-  isBehind ? 0 : Math.max(0, newPerDay - newToday)
+/** How many new words a day has, with this many reviews on it, done or not. It stays the same while the user does them. */
+export function countNewWords(newPerDay: number, reviewCount: number): number {
+  const load = reviewCount / newPerDay
+  if (load > TOO_MANY_REVIEWS_PER_NEW_WORD) return 0
+  const share = (REVIEWS_PER_NEW_WORD - load) / (REVIEWS_PER_NEW_WORD - USUAL_REVIEWS_PER_NEW_WORD)
+  return Math.max(Math.ceil(newPerDay * MIN_SHARE), Math.min(newPerDay, Math.round(newPerDay * share)))
+}
 
 /** The new words spread over the reviews, so that neither comes in one block. */
 function mix<T>(reviews: readonly T[], news: readonly T[]): T[] {
@@ -87,20 +99,42 @@ function mix<T>(reviews: readonly T[], news: readonly T[]): T[] {
   return words
 }
 
+/** The words that were only typed while they were in view, the last ones first. On the first day, it is too soon to ask. */
+const sortMet = (words: readonly StudiedWord[], today: number) =>
+  words
+    .filter((word) => !word.state && !word.today && (word.firstDay ?? today) < today)
+    .sort((a, b) => (b.lastPracticeDay ?? 0) - (a.lastPracticeDay ?? 0) || b.mistakeCount - a.mistakeCount)
+
+/**
+ * Some words to review outside of the plan of the day, for the end of a chapter: the ones that are due, and then the ones that
+ * were never asked. Without the limits of the day, and without the words that were asked on cards today.
+ */
+export function pickReviews(studied: readonly StudiedWord[], today: number, count: number, exclude: ReadonlySet<string>): PlanWord[] {
+  const toWord = ({ word, dict, otherDicts, state }: StudiedWord): PlanWord => ({
+    word,
+    dict,
+    otherDicts,
+    state,
+    kind: state ? 'review' : 'met',
+  })
+  return [...sortDue(studied, today), ...sortMet(studied, today)]
+    .filter(({ word }) => !exclude.has(word))
+    .slice(0, count)
+    .map(toWord)
+}
+
 /** What there is to do now. Everything that was answered today is taken off, so it is the rest of the day after a break. */
 export function makePlan({ studied, fresh, today, newPerDay, isMore = false }: PlanOptions): Plan {
   const due = sortDue(studied, today)
-  const met = studied
-    .filter((word) => !word.state && !word.today && (word.firstDay ?? today) < today)
-    .sort((a, b) => (b.lastPracticeDay ?? 0) - (a.lastPracticeDay ?? 0) || b.mistakeCount - a.mistakeCount)
+  const met = sortMet(studied, today)
   const answered = studied.filter((word) => word.today)
   const newToday = answered.filter((word) => word.today?.isFirstDay).length
   const reviewedToday = answered.length - newToday
 
   const maxReviews = newPerDay * REVIEWS_PER_NEW_WORD
-  const isBehind = !isMore && due.length + reviewedToday > maxReviews
+  const newWords = countNewWords(newPerDay, due.length + reviewedToday)
   const reviewRoom = isMore ? MORE_REVIEWS : Math.max(0, maxReviews - reviewedToday)
-  const newRoom = isMore ? (due.length > 0 ? 0 : MORE_NEW_WORDS) : countNewRoom({ newPerDay, newToday, isBehind })
+  const newRoom = isMore ? (due.length > 0 ? 0 : MORE_NEW_WORDS) : Math.max(0, newWords - newToday)
 
   const again = answered
     .filter((word) => !isDone(word))
@@ -112,16 +146,18 @@ export function makePlan({ studied, fresh, today, newPerDay, isMore = false }: P
     state,
     kind: 'review',
   }))
-  // A word from the chapters comes first. The user has begun with it already.
+  const toMet = ({ word, dict, otherDicts }: StudiedWord): PlanWord => ({ word, dict, otherDicts, kind: 'met' })
+  // What the user has chosen comes first. There, a word from the chapters goes before the others: the user has begun with it.
   const news = [
-    ...met.map(({ word, dict, otherDicts }): PlanWord => ({ word, dict, otherDicts, kind: 'met' })),
+    ...met.filter(({ isWanted }) => isWanted).map(toMet),
     ...fresh.map(({ word, dict }): PlanWord => ({ word, dict, kind: 'fresh' })),
+    ...met.filter(({ isWanted }) => !isWanted).map(toMet),
   ].slice(0, newRoom)
   return {
     words: [...again, ...mix(reviews, news)],
     reviewCount: again.length + reviews.length,
     newCount: news.length,
-    isBehind,
+    isBehind: !isMore && newWords === 0,
     leftCount: due.length - reviews.length,
   }
 }

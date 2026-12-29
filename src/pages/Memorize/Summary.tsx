@@ -1,4 +1,5 @@
 import Bottom from './Bottom'
+import { CLICK_PAUSE } from './useCards'
 import { useEnter } from './useEnter'
 import { PHONE_BUTTON, PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
 import { Button } from '@/components/ui/button'
@@ -19,11 +20,13 @@ type SummaryProps = {
   settings: PlanSettings
   /** Returns whether there were more words. */
   onMore: () => Promise<boolean>
+  /** Takes back the last answer. Missing when there is none to take back. */
+  onUndo?: () => void
   onClose: () => void
 }
 
 /** All of today is done, or there was nothing to do. */
-export default function Summary({ summary, settings, onMore, onClose }: SummaryProps) {
+export default function Summary({ summary, settings, onMore, onUndo, onClose }: SummaryProps) {
   const { t, i18n } = useTranslation()
   const isPhone = useIsPhone()
   const navigate = useNavigate()
@@ -43,6 +46,11 @@ export default function Summary({ summary, settings, onMore, onClose }: SummaryP
     isLoadingRef.current = false
   }
   const openGallery = () => navigate('/gallery', { replace: true, state: nextPageState })
+  // The second click of a double click on the last card would leave the page.
+  const openedAtRef = useRef(performance.now())
+  const onClick = (action: () => void) => () => {
+    if (performance.now() - openedAtRef.current >= CLICK_PAUSE) action()
+  }
   useEnter(onClose)
 
   const parts = [
@@ -69,13 +77,18 @@ export default function Summary({ summary, settings, onMore, onClose }: SummaryP
 
   const buttons = !isPhone && (
     <div className="mt-7 flex gap-3">
-      <Button type="button" size="lg" onClick={onClose} className="gap-2">
+      <Button type="button" size="lg" onClick={onClick(onClose)} className="gap-2">
         {t('memorize.done.back')}
         <Kbd isOnColor>Enter</Kbd>
       </Button>
       {other && (
-        <Button type="button" size="lg" variant="outline" onClick={other.onClick}>
+        <Button type="button" size="lg" variant="outline" onClick={onClick(other.onClick)}>
           {other.text}
+        </Button>
+      )}
+      {onUndo && (
+        <Button type="button" size="lg" variant="ghost" onClick={onClick(onUndo)} className="text-muted-foreground">
+          {t('memorize.undoLast')}
         </Button>
       )}
     </div>
@@ -121,14 +134,19 @@ export default function Summary({ summary, settings, onMore, onClose }: SummaryP
         <Bottom>
           <div className="flex gap-2.5">
             {other && (
-              <button type="button" className={PHONE_BUTTON} onClick={other.onClick}>
+              <button type="button" className={PHONE_BUTTON} onClick={onClick(other.onClick)}>
                 {other.text}
               </button>
             )}
-            <button type="button" className={PHONE_PRIMARY_BUTTON} onClick={onClose}>
+            <button type="button" className={PHONE_PRIMARY_BUTTON} onClick={onClick(onClose)}>
               {t('memorize.done.back')}
             </button>
           </div>
+          {onUndo && (
+            <Button type="button" variant="ghost" onClick={onClick(onUndo)} className="mx-auto mt-1 flex text-muted-foreground low:mt-0">
+              {t('memorize.undoLast')}
+            </Button>
+          )}
         </Bottom>
       )}
     </>

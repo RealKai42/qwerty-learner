@@ -68,7 +68,7 @@ function getDaysPoster({ days }: Stats, today: number, t: TFunction, year?: numb
     return {
       name: t('analysis.share.days.month', { month: (month % 12) + 1, name: formatMonth(start) }),
       offset: getWeekday(start),
-      levels: Array.from({ length: end - start }, (_, i) => getDayLevel(days.get(start + i)?.letters ?? 0)),
+      levels: Array.from({ length: end - start }, (_, i) => getDayLevel(days.get(start + i))),
       futureFrom: today - start + 1,
     }
   })

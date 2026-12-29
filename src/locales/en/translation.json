@@ -212,7 +212,7 @@
       "title": "Words practiced: {{total}}",
       "remembered": "{{total}} were right again on a later day. ",
       "note": "Every dot is a word, in the order you first practiced them.",
-      "stages": "A word is learned once it was right at once after at least 1, 2, 4 and 7 days in turn. A mistake or a look at the answer starts it over. Typing a word you can see counts too."
+      "stages": "A word is learned once it was right at once after at least 1, 2, 4 and 7 days in turn. A mistake or a look at the answer starts it over. Typing a word you can see counts too, and so do your answers on the cards."
     },
     "totals": {
       "letters": "Letters typed",
@@ -1775,6 +1775,7 @@
     "known": "I know this well",
     "knownDone": "“{{word}}” is marked as known and will not come back",
     "undo": "Undo",
+    "undoLast": "Undo the last one",
     "progress": "Progress today",
     "done": {
       "title": "Done for today: {{total}} words",
@@ -1797,9 +1798,9 @@
     "settings": {
       "title": "Settings",
       "newPerDay": "New words a day",
-      "load5": "About 25 reviews a day, or 4 minutes.",
-      "load10": "About 50 reviews a day, or 8 minutes.",
-      "load20": "About 100 reviews a day, or 16 minutes.",
+      "load5": "If you come every day, about 30 reviews a day after two months, or 6 minutes. With many reviews, there are fewer new words.",
+      "load10": "If you come every day, about 60 reviews a day after two months, or 12 minutes. With many reviews, there are fewer new words.",
+      "load20": "If you come every day, about 120 reviews a day after two months, or 24 minutes. With many reviews, there are fewer new words.",
       "goal": "Goal",
       "know": "Recognize",
       "spell": "Spell",

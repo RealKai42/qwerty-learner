@@ -2,6 +2,8 @@ import Play from './Play'
 import Settings from './Settings'
 import Start from './Start'
 import Summary from './Summary'
+import type { LastStep } from './useCards'
+import { useTakeBack } from './useCards'
 import { useSession } from './useSession'
 import PageFrame, { EmptyMessage } from '@/components/PageFrame'
 import { PageLoading } from '@/components/PageShell'
@@ -44,15 +46,29 @@ export default function MemorizePage() {
   const { session, hasFailed, load, clear } = useSession(settings, useAreKnownWordsReady(), isPlaying)
   const [progress, setProgress] = useState<string>()
 
-  const finish = () => {
+  const takeBack = useTakeBack()
+  const [lastStep, setLastStep] = useState<LastStep>()
+  const finish = (step?: LastStep) => {
+    setLastStep(step)
     clear()
     setIsPlaying(false)
+    load()
+  }
+  const undoLast = async () => {
+    if (!lastStep) return
+    setLastStep(undefined)
+    clear()
+    await takeBack(lastStep)
+    setIsPlaying(true)
     load()
   }
   const more = async () => {
     const next = await load(true)
     const hasMore = !!next && next.words.length > 0
-    if (hasMore) setIsPlaying(true)
+    if (hasMore) {
+      setLastStep(undefined)
+      setIsPlaying(true)
+    }
     // After a failure, the page says so itself.
     return hasMore || !next
   }
@@ -83,7 +99,7 @@ export default function MemorizePage() {
           }}
         />
       ) : (
-        <Summary summary={session.summary} settings={settings} onMore={more} onClose={close} />
+        <Summary summary={session.summary} settings={settings} onMore={more} onUndo={lastStep && undoLast} onClose={close} />
       )}
     </PageFrame>
   )
