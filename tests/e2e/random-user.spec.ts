@@ -65,6 +65,8 @@ for (const seed of USERS) {
     let isPaused = true
     const records: string[] = []
     const finishedChapters: number[] = []
+    /** Typed after a chapter, which does not count them as its own. */
+    const reviews: string[] = []
 
     const word = () => wordsOf(chapter)[indexes[chapter]]
     const record = () => {
@@ -93,6 +95,23 @@ for (const seed of USERS) {
       await expect(page.getByText(/^按任意键/)).toBeHidden()
       isPaused = false
     }
+    /** A new user gets the words that were missed again after the chapter. This one remembers none, and copies the answer. */
+    const typeReviews = async () => {
+      await expect(nextChapter(page).or(page.getByText(/想不起来就/))).toBeVisible()
+      while (!(await nextChapter(page).isVisible())) {
+        // The first letters after a chapter are taken for its last ones.
+        await page.waitForTimeout(500)
+        for (let i = 0; i < 2; i += 1) {
+          await page.keyboard.press('z')
+          await page.waitForTimeout(450)
+        }
+        await expect.poll(() => readWord(page)).not.toContain('_')
+        const name = await readWord(page)
+        await page.keyboard.type(name, { delay: 40 })
+        reviews.push(`${name} 2`)
+        await expect.poll(async () => (await nextChapter(page).isVisible()) || ((await readWord(page)) ?? '').includes('_')).toBe(true)
+      }
+    }
     const typeRest = async () => {
       await resume()
       const isLast = indexes[chapter] === LENGTH - 1
@@ -102,6 +121,7 @@ for (const seed of USERS) {
         indexes[chapter] += 1
         return
       }
+      await typeReviews()
       await expect(nextChapter(page)).toBeVisible()
       finishedChapters.push(chapter)
       indexes[chapter] = 0
@@ -192,7 +212,11 @@ for (const seed of USERS) {
     await page.reload()
     await expect(page.getByText(/^按任意键/)).toBeVisible()
 
-    const { wordRecords, chapterRecords } = await readData(page)
+    const data = await readData(page)
+    const { chapterRecords } = data
+    const wordRecords = data.wordRecords.filter(({ chapter }) => chapter !== -1)
+    const reviewRecords = data.wordRecords.filter(({ chapter }) => chapter === -1)
+    expect(reviewRecords.map(({ word, wrongCount }) => `${word} ${wrongCount}`)).toEqual(reviews)
     expect(wordRecords.map(({ chapter, word, wrongCount }) => `${chapter} ${word} ${wrongCount}`)).toEqual(records)
     expect(chapterRecords.map(({ chapter }) => chapter)).toEqual(finishedChapters)
     const byId = new Map(wordRecords.map((row) => [row.id, row]))
@@ -207,6 +231,6 @@ for (const seed of USERS) {
     // What the user can save is all of it.
     await openData(page)
     const backup = await saveBackup(page)
-    expect(rowsOf(backup, 'wordRecords')).toHaveLength(records.length)
+    expect(rowsOf(backup, 'wordRecords')).toHaveLength(records.length + reviews.length)
   })
 }

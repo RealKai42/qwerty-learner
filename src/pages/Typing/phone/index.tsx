@@ -1,5 +1,7 @@
+import { useSkippedChapters } from '../hooks/useKnownChapters'
 import { useMarkedWord } from '../hooks/useMarkedWord'
 import { useMovedOn } from '../hooks/useMovedOn'
+import { isReviewJustStarted } from '../reviewStart'
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../store'
 import { AfterPaint } from './AfterPaint'
 import ChapterNumbers from './ChapterNumbers'
@@ -30,6 +32,7 @@ import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import {
   activeDictationConfigAtom,
+  chapterReviewAtom,
   currentDictInfoAtom,
   fontSizeConfigAtom,
   isShowExampleAtom,
@@ -74,7 +77,9 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const { id: dictId, language } = useAtomValue(currentDictInfoAtom)
   const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
   const hasReviewNote = isDictation && (dictId === DAILY_REVIEW_ID || isMissedPractice)
-  const { times: loopTimes } = useAtomValue(loopWordConfigAtom)
+  const chapterReview = useAtomValue(chapterReviewAtom)
+  const loopConfig = useAtomValue(loopWordConfigAtom)
+  const loopTimes = chapterReview ? 1 : loopConfig.times
   const { isAutoPlayInDictation, isAutoPlayAfterMistake } = useAtomValue(pronunciationConfigAtom)
   const { isOpen: isKeySoundOpen, isOpenClickSound } = useAtomValue(keySoundsConfigAtom)
   const [playKeySound, playWrongSound, playRightSound] = useKeySounds()
@@ -234,6 +239,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     if (!attempt) return
     const { typing } = attempt
     const { due } = typing
+    if (chapterReview && placeRef.current === 0 && typing.times.length === 0 && press.letter !== due && isReviewJustStarted()) return
     if (!press.isHardware) attempt.isTouched = true
     const result = typing.type(press.letter, now, press)
     if (result.kind === 'none') return
@@ -314,11 +320,18 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const { word, typing } = attemptRef.current
   const isRevealed = isDictation && typing.isShown
   const movedOn = useMovedOn()
+  const skippedChapters = useSkippedChapters()
   const isFirstRecall = isDictation && !hasPeeked
   const toast = markedWord ? (
     <UndoToast text={t('knownWords.added', { word: markedWord.name })} onUndo={undoMarked} />
   ) : movedOn && !isRevealed ? (
     <UndoToast text={movedOn.text} action={movedOn.back?.text} onUndo={movedOn.back?.goBack} />
+  ) : skippedChapters ? (
+    <UndoToast text={skippedChapters.text} action={t('autoReview.practiceAnyway')} onUndo={skippedChapters.goBack} />
+  ) : chapterReview && index === 0 && !isRevealed ? (
+    <UndoToast
+      text={t(chapterReview.earlierCount > 0 ? 'autoReview.noteOnPhone' : 'autoReview.noteMissedOnPhone', { total: words.length })}
+    />
   ) : !isTyping && index === 0 && hasReviewNote ? (
     <UndoToast text={t(isMissedPractice ? 'missedPractice.noteOnPhone' : 'dailyReview.noteOnPhone')} />
   ) : null

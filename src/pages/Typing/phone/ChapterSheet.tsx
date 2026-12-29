@@ -1,4 +1,4 @@
-import { useMissedPractice } from '../hooks/useMissedPractice'
+import { useLeaveExtraPractice } from '../hooks/useMissedPractice'
 import { TypingDispatchContext, TypingStateActionType } from '../store'
 import Sheet from '@/components/phone/Sheet'
 import SheetChoice from '@/components/phone/SheetChoice'
@@ -62,7 +62,7 @@ function Chapters({ onChoose }: { onChoose: () => void }) {
   const dictionary = useAtomValue(currentDictInfoAtom)
   const isReviewMode = useAtomValue(isReviewModeAtom)
   const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
-  const { isMissedPractice, leave } = useMissedPractice()
+  const leaveExtraPractice = useLeaveExtraPractice()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const dispatch = useContext(TypingDispatchContext)!
   const practiceCounts = useChapterPracticeCounts(dictionary.id)
@@ -85,8 +85,8 @@ function Chapters({ onChoose }: { onChoose: () => void }) {
             disabled={!!section && section.start === section.end}
             onClick={() => {
               onChoose()
-              if (isCurrent && isMissedPractice) {
-                leave()
+              if (isCurrent && leaveExtraPractice) {
+                leaveExtraPractice()
                 dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: false })
               }
               setCurrentChapter(chapter)

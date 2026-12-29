@@ -9,6 +9,7 @@ import {
   randomConfigAtom,
   wordDictationConfigAtom,
 } from '@/store'
+import { isAutoReviewAtom } from '@/store/autoReviewAtom'
 import type { InfoPanelType } from '@/typings'
 import type { PronunciationType } from '@/typings'
 import type { WordResult } from '@/utils/clueGuess/game'
@@ -35,6 +36,16 @@ export function recordShareAction(type: shareType, style?: string) {
 /** How many missed words of a chapter are practiced once more. It never names a word or a dictionary. */
 export function recordMissedPracticeAction(total: number) {
   mixpanel.track('missed-practice', { total })
+}
+
+/** The words from earlier after a chapter: how many there were, and how many were typed and remembered. It never names a word. */
+export function recordChapterReview(counts: { total: number; typed: number; recalled: number }) {
+  mixpanel.track('chapter-review', counts)
+}
+
+/** `isInReview`: turned off in the middle of the words from earlier. */
+export function recordAutoReviewSwitch(isOpen: boolean, source: 'header' | 'phone' | 'results' | 'settings', isInReview = false) {
+  mixpanel.track('auto-review', { isOpen, source, isInReview })
 }
 
 /**
@@ -146,6 +157,7 @@ export type ChapterLogUpload = ModeInfo & {
   countInput: number
   countCorrect: number
   countTypo: number
+  modeAutoReview: boolean
 }
 
 const reportedDictNameAtom = atom((get) => {
@@ -209,6 +221,7 @@ export function useMixPanelChapterLogUploader(typingState: TypingState) {
   const pronunciationConfig = useAtomValue(pronunciationConfigAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
   const wordDictationConfig = useAtomValue(wordDictationConfigAtom)
+  const isAutoReview = useAtomValue(isAutoReviewAtom)
 
   const chapterLogUploader = useCallback(() => {
     const props: ChapterLogUpload = {
@@ -221,6 +234,7 @@ export function useMixPanelChapterLogUploader(typingState: TypingState) {
       wordlist: dictName,
       modeDictation: wordDictationConfig.isOpen,
       modeDark: isDarkMode,
+      modeAutoReview: isAutoReview,
       modeShuffle: randomConfig.isOpen,
       enabledKeyboardSound: keySoundsConfig.isOpen,
       enabledPhotonicsSymbol: phoneticConfig.isOpen,
@@ -234,6 +248,7 @@ export function useMixPanelChapterLogUploader(typingState: TypingState) {
     currentChapter,
     dictName,
     isDarkMode,
+    isAutoReview,
     keySoundsConfig.isOpen,
     phoneticConfig.isOpen,
     pronunciationConfig.isOpen,

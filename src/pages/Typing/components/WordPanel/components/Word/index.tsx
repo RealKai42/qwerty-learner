@@ -19,10 +19,12 @@ import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import useKeySounds from '@/hooks/useKeySounds'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { isRepeatSpacePending } from '@/pages/Typing/repeatSpace'
+import { isReviewJustStarted } from '@/pages/Typing/reviewStart'
 import { takeShown } from '@/pages/Typing/shownWords'
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '@/pages/Typing/store'
 import {
   activeDictationConfigAtom,
+  chapterReviewAtom,
   currentChapterAtom,
   currentDictInfoAtom,
   errorHandleConfigAtom,
@@ -56,6 +58,9 @@ const MAX_SOUND_WAIT = 3000
 
 /** After a mistake, the fingers go on with the word for a moment. A longer break between two keys ends that, in milliseconds. */
 const MAX_RUN_ON_GAP = 350
+
+/** In the review after a chapter, a word with this many mistakes is not remembered. Seeing it helps more than guessing on. */
+const MAX_REVIEW_MISTAKES = 2
 
 /** Sentences longer than this use smaller letters, so that they stay within a few lines. */
 const LONG_TEXT_LENGTH = 40
@@ -99,6 +104,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
   const [wordState, setWordState] = useImmer<WordState>(structuredClone(initialWordState))
 
   const wordDictationConfig = useAtomValue(activeDictationConfigAtom)
+  const isReviewing = useAtomValue(chapterReviewAtom) !== null
   const isTextSelectable = useAtomValue(isTextSelectableAtom)
   const isIgnoreCase = useAtomValue(isIgnoreCaseAtom)
   const canCorrectInput = useAtomValue(errorHandleConfigAtom).type === 'continue'
@@ -412,6 +418,10 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
       const now = Date.now()
       if (now - lastKeyTimeRef.current > MAX_RUN_ON_GAP) isRunningOnRef.current = false
       lastKeyTimeRef.current = now
+      if (isReviewing && wordIndex === 0 && wordState.inputWord.length === 0 && isReviewJustStarted() && !isNextLetter(action.value)) {
+        action.event.preventDefault()
+        return
+      }
     }
     const startLetter = startLetterRef.current
     startLetterRef.current = undefined
@@ -501,17 +511,19 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     (index: number) => {
       if (wordState.letterStates[index] === 'correct' || (isShowAnswerOnHover && isHoveringWord)) return true
 
-      if (!wordDictationConfig.isOpen) return true
+      if (!wordDictationConfig.isOpen || (isReviewing && wordState.wrongCount >= MAX_REVIEW_MISTAKES)) return true
       return !isLetterHidden(wordDictationConfig.type, wordState.displayWord[index], wordState.randomLetterVisible[index])
     },
     [
       isHoveringWord,
+      isReviewing,
       isShowAnswerOnHover,
       wordDictationConfig.isOpen,
       wordDictationConfig.type,
       wordState.displayWord,
       wordState.letterStates,
       wordState.randomLetterVisible,
+      wordState.wrongCount,
     ],
   )
 

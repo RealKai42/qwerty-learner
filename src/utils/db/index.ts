@@ -5,7 +5,7 @@ import { countFailedWord } from './saveFailure'
 import type { WordDraft } from './wordDraft'
 import { TypingDispatchContext, TypingStateActionType } from '@/pages/Typing/store'
 import type { TypingState } from '@/pages/Typing/store/type'
-import { currentChapterAtom, currentDictIdAtom, isReviewModeAtom, missedPracticeAtom } from '@/store'
+import { chapterReviewAtom, currentChapterAtom, currentDictIdAtom, isReviewModeAtom, missedPracticeAtom } from '@/store'
 import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
 import type { WordDictationType } from '@/typings'
 import { countUpTo, noteRemaining, readSavedEnds } from '@/utils/backup-folder/removed'
@@ -185,6 +185,7 @@ type WordResult = {
 export function useCreateWordRecord() {
   const isRevision = useAtomValue(isReviewModeAtom)
   const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
+  const chapterReview = useAtomValue(chapterReviewAtom)
   const currentChapter = useAtomValue(currentChapterAtom)
   const dictID = useAtomValue(currentDictIdAtom)
 
@@ -200,7 +201,8 @@ export function useCreateWordRecord() {
 
       // Practice of a word list, such as the word book, counts for the dictionary of the word, so mistakes
       // show up in its error book and review. Like a review, it has no chapter.
-      const sourceDict = isPracticeListId(dictID) ? wordBookPractice.words.find((item) => item.name === word)?.dict : undefined
+      const listWords = chapterReview?.words ?? (isPracticeListId(dictID) ? wordBookPractice.words : [])
+      const sourceDict = listWords.find((item) => item.name === word)?.dict
       const wordRecord = new WordRecord(
         word,
         sourceDict ?? dictID,
@@ -214,7 +216,7 @@ export function useCreateWordRecord() {
       if (firstKeyTime !== undefined) wordRecord.firstKeyTime = firstKeyTime
       return wordRecord
     },
-    [currentChapter, dictID, isMissedPractice, isRevision, wordBookPractice.words],
+    [chapterReview?.words, currentChapter, dictID, isMissedPractice, isRevision, wordBookPractice.words],
   )
 }
 

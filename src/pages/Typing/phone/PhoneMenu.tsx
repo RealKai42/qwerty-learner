@@ -8,17 +8,20 @@ import { FOCUS_RING } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import {
   activeTransVisibleAtom,
+  chapterReviewAtom,
   currentDictIdAtom,
   currentDictInfoAtom,
   hintSoundsConfigAtom,
   keySoundsConfigAtom,
   pronunciationConfigAtom,
 } from '@/store'
+import { canAutoReviewAtom, isAutoReviewAtom } from '@/store/autoReviewAtom'
 import { clueGuessRoundsAtom } from '@/store/clueGuessAtom'
 import { sentenceConfigAtom } from '@/store/sentenceAtom'
 import { recordAnalysisAction, recordErrorBookAction } from '@/utils'
 import { ROUND_LENGTH, getDay } from '@/utils/clueGuess/rounds'
 import { INTRODUCTION_URL } from '@/utils/introduction'
+import { recordAutoReviewSwitch } from '@/utils/mixpanel'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import type { ComponentType } from 'react'
 import { useContext } from 'react'
@@ -68,6 +71,9 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
   const status = useContext(PracticeStatusContext)
   const [isTransVisible, setIsTransVisible] = useAtom(activeTransVisibleAtom)
   const currentDictId = useAtomValue(currentDictIdAtom)
+  const [isAutoReview, setIsAutoReview] = useAtom(isAutoReviewAtom)
+  const canAutoReview = useAtomValue(canAutoReviewAtom)
+  const isInReview = useAtomValue(chapterReviewAtom) !== null
   const reviewCount = useReviewCount(`${currentDictId}/${status?.isFinished}`)
   // English words come on cards, and the page has more to do than what is due.
   const isEnglish = useAtomValue(currentDictInfoAtom).language === 'en'
@@ -124,6 +130,17 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
       </nav>
       <div className="mt-2 border-t border-border pt-1">
         <SettingGroup>
+          {status && canAutoReview && (
+            <SettingSwitch
+              label={t('autoReview.title')}
+              description={t('autoReview.description')}
+              checked={isAutoReview}
+              onChange={(isOpen) => {
+                recordAutoReviewSwitch(isOpen, 'phone', isInReview)
+                setIsAutoReview(isOpen)
+              }}
+            />
+          )}
           <SettingSwitch
             label={t(isText ? 'sentence.settings.readAloud' : 'pronunciation.toggleWord')}
             description={t('phone.muteTip')}

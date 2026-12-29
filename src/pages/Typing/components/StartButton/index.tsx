@@ -1,3 +1,4 @@
+import { useSkippedChapters } from '../../hooks/useKnownChapters'
 import { useMovedOn } from '../../hooks/useMovedOn'
 import { useRepeatChapter } from '../../hooks/useRepeatChapter'
 import { PracticeStatusContext, TypingDispatchContext, TypingStateActionType } from '../../store'
@@ -8,7 +9,14 @@ import { Kbd } from '@/components/ui/kbd'
 import { PANEL } from '@/components/ui/styles'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { useStableCallback } from '@/hooks/useStableCallback'
-import { currentChapterAtom, currentDictIdAtom, currentDictInfoAtom, missedPracticeAtom, randomConfigAtom } from '@/store'
+import {
+  chapterReviewAtom,
+  currentChapterAtom,
+  currentDictIdAtom,
+  currentDictInfoAtom,
+  missedPracticeAtom,
+  randomConfigAtom,
+} from '@/store'
 import { isKeyForControl, isKeyTaken } from '@/utils/hotkeys'
 import { usesTextArea } from '@/utils/inputMethod'
 import { useAtomValue } from 'jotai'
@@ -36,6 +44,7 @@ export default function StartButton({ isLoading, getState, resumedIndex }: Start
   const currentDictId = useAtomValue(currentDictIdAtom)
   const currentChapter = useAtomValue(currentChapterAtom)
   const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
+  const isReviewing = useAtomValue(chapterReviewAtom) !== null
   const randomConfig = useAtomValue(randomConfigAtom)
   const repeatChapter = useRepeatChapter()
   const { language } = useAtomValue(currentDictInfoAtom)
@@ -64,7 +73,7 @@ export default function StartButton({ isLoading, getState, resumedIndex }: Start
 
   // Another chapter has its own words, and the old progress does not belong to it. The missed words and the whole chapter are not the same either.
   // A layout effect, so that it is never on show for them, not even for a moment.
-  useLayoutEffect(() => setBeforeRestart(undefined), [currentDictId, currentChapter, isFinished, isMissedPractice])
+  useLayoutEffect(() => setBeforeRestart(undefined), [currentDictId, currentChapter, isFinished, isMissedPractice, isReviewing])
 
   const [isResumeShown, setIsResumeShown] = useState(false)
   useEffect(() => {
@@ -75,6 +84,7 @@ export default function StartButton({ isLoading, getState, resumedIndex }: Start
     // The same word can be the place in two chapters.
   }, [resumedIndex, currentDictId, currentChapter])
 
+  const skippedChapters = useSkippedChapters()
   const movedOn = useMovedOn()
   const hasMovedOn = movedOn !== undefined
   const [isMovedOnShown, setIsMovedOnShown] = useState(true)
@@ -162,6 +172,9 @@ export default function StartButton({ isLoading, getState, resumedIndex }: Start
               }}
             />
           )}
+        {skippedChapters && !beforeRestart && !isLoading && (
+          <UndoToast text={skippedChapters.text} action={t('autoReview.practiceAnyway')} onUndo={skippedChapters.goBack} />
+        )}
         {beforeRestart && !isFinished && <UndoToast text={t('start.restarted')} onUndo={undoRestart} />}
       </div>
     </>

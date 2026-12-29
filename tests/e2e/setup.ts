@@ -86,6 +86,8 @@ export const test = base.extend<Fixtures>({
         rate: 1,
       })
       store('wordDictationConfig', { isOpen: false, type: 'hideAll', openBy: 'auto' })
+      // New users have it, and then more words follow each chapter. auto-review.spec.ts turns it on.
+      store('autoReview', { isOpen: false, isTipDue: false })
 
       const plays: string[] = []
       ;(window as Window & { __pronPlays?: string[] }).__pronPlays = plays

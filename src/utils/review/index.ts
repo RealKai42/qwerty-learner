@@ -184,6 +184,10 @@ async function getDueWords(language: LanguageType) {
   return { saved, due, rest: startedWords && due.filter(isStarted) }
 }
 
+/** All words that are due, for the ones that come after a chapter. */
+export const readDueWords = async (language: LanguageType): Promise<Pick<WordSchedule, 'word' | 'dict'>[]> =>
+  (await getDueWords(language)).due
+
 /** How many words are left for today. Once the review is done, no more words are offered until tomorrow. */
 export async function countTodaysReview(language: LanguageType): Promise<number> {
   const { due, rest } = await getDueWords(language)

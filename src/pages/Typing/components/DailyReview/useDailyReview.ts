@@ -63,6 +63,29 @@ export function useReviewCount(revision: unknown) {
   return count
 }
 
+/** How many words are left to review today, read once, as soon as `isReady`. */
+export function useLeftReviewCount(isReady: boolean): number | undefined {
+  const { language } = useAtomValue(currentDictInfoAtom)
+  const [count, setCount] = useState<number>()
+  const settings = usePlanSettings()
+
+  useEffect(() => {
+    if (!isReady) return
+    let isStale = false
+    const counting = language === 'en' ? countToday(settings) : countTodaysReview(language)
+    counting
+      .then((newCount) => {
+        if (!isStale) setCount(newCount)
+      })
+      .catch((error) => console.error('读取今日复习时出错：', error))
+    return () => {
+      isStale = true
+    }
+  }, [isReady, language, settings])
+
+  return count
+}
+
 /** Opens the review of today: the cards for English, and for other languages a list in place of the current chapter. */
 export function useStartReview() {
   const { t } = useTranslation()

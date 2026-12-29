@@ -22,7 +22,12 @@ function PracticeHeader({ isLoading, getState, resumedIndex }: PracticeHeaderPro
   const isReviewMode = useAtomValue(isReviewModeAtom)
 
   return (
-    <Header renderBrand={(className, content) => <BrandMenu className={className}>{content}</BrandMenu>}>
+    <Header
+      renderBrand={(className, content) => (
+        // In the narrowest windows the toolbar needs the room, and the logo stands for the name.
+        <BrandMenu className={`${className} max-[700px]:[&>span]:hidden`}>{content}</BrandMenu>
+      )}
+    >
       <DictChapterButton />
       {!isReviewMode && !isPracticeListId(currentDictId) && <DailyReviewButton />}
       <div className="ml-auto flex shrink-0 items-center gap-2 lg:gap-3">

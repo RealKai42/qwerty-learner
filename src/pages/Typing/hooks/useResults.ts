@@ -1,5 +1,6 @@
 import { useReviewResult, useReviewSummary } from '../components/ResultScreen/useReviewResult'
 import { TypingContext, TypingStateActionType } from '../store'
+import { useChapterReviewSummary } from './useChapterReviewSummary'
 import { useIsSkippingKnown } from './useIsSkippingKnown'
 import { useMissedPractice } from './useMissedPractice'
 import { useRepeatChapter } from './useRepeatChapter'
@@ -155,6 +156,7 @@ export function useResults() {
   const canRepeat = isChapter && !isMissedPractice
   const canPracticeMissed = missedWords.length > 0
   const repeatChapter = useRepeatChapter()
+  const chapterReview = useChapterReviewSummary(state.review, state.isSavingRecord, listedWords)
 
   /** Dictation from the results is for one chapter only. */
   const closeAutoDictation = useCallback(() => {
@@ -266,6 +268,7 @@ export function useResults() {
     isLastChapter,
     isPartial,
     reviewResult,
+    chapterReview,
     practicedCount,
     wrongWords,
     missedWords,

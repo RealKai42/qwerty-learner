@@ -19,6 +19,7 @@ import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import {
   activeDictationConfigAtom,
+  chapterReviewAtom,
   currentDictInfoAtom,
   isShowAnswerOnHoverAtom,
   isShowExampleAtom,
@@ -48,7 +49,10 @@ function WordPanel({ skippedCount }: WordPanelProps) {
   const [wordComponentKey, setWordComponentKey] = useState(0)
   const [currentWordExerciseCount, setCurrentWordExerciseCount] = useState(0)
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
-  const { times: loopWordTimes } = useAtomValue(loopWordConfigAtom)
+  const isReviewing = useAtomValue(chapterReviewAtom) !== null
+  const loopConfig = useAtomValue(loopWordConfigAtom)
+  // A word that was just typed shows nothing about the memory.
+  const loopWordTimes = isReviewing ? 1 : loopConfig.times
   // Looping the same word keeps this index. Skip, previous, and a new chapter do not.
   useEffect(() => {
     setCurrentWordExerciseCount(0)

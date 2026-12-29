@@ -17,7 +17,9 @@ export function useIsSkippingKnown(): boolean {
 }
 
 export function usePracticeWholeChapter() {
-  const chapterKey = useAtomValue(chapterKeyAtom)
+  const dictId = useAtomValue(currentDictIdAtom)
+  const currentChapter = useAtomValue(currentChapterAtom)
   const setWholeChapter = useSetAtom(wholeChapterAtom)
-  return useCallback(() => setWholeChapter(chapterKey), [chapterKey, setWholeChapter])
+  /** The chapter on show, or another one of the dictionary that is about to open. */
+  return useCallback((chapter = currentChapter) => setWholeChapter(`${dictId}/${chapter}`), [currentChapter, dictId, setWholeChapter])
 }

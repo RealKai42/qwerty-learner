@@ -1,6 +1,6 @@
 import { useReviewCount, useStartReview } from '../components/DailyReview/useDailyReview'
 import { FOCUS_RING } from '@/components/ui/styles'
-import { currentDictIdAtom, missedPracticeAtom } from '@/store'
+import { chapterReviewAtom, currentDictIdAtom, missedPracticeAtom } from '@/store'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import { useAtomValue } from 'jotai'
 import { useTranslation } from 'react-i18next'
@@ -14,9 +14,10 @@ export default function TodaysReview({ room }: { room: number }) {
   const { t } = useTranslation()
   const dictId = useAtomValue(currentDictIdAtom)
   const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
+  const isReviewing = useAtomValue(chapterReviewAtom) !== null
   const count = useReviewCount(dictId)
   const start = useStartReview()
-  if (count === 0 || dictId === DAILY_REVIEW_ID || isMissedPractice) return null
+  if (count === 0 || dictId === DAILY_REVIEW_ID || isMissedPractice || isReviewing) return null
 
   return (
     // Nearer to the words at the top than to the word to type, which is what the eye is on.

@@ -87,7 +87,8 @@ export function useChapterProgress(
   const setFinished = useSetAtom(finishedChapterAtom)
   /** Whether this page has shown the results. Another tab can still show them. */
   const hasFinishedRef = useRef(false)
-  const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
+  // The words after a chapter are not a part of it, and a refresh does not come back to them.
+  const isExtraPractice = useAtomValue(missedPracticeAtom) !== null || state.reviewedChapter !== undefined
 
   const { index, words: practiceWords, wordCount, correctCount, wrongCount, userInputLogs, wordRecordIds } = state.chapterData
   const { isFinished, isPhone } = state
@@ -100,7 +101,7 @@ export function useChapterProgress(
     }
     // Right after a switch, the state still holds the words of the previous chapter.
     // The chapter itself is done, and a refresh must not come back to a chapter of the missed words only.
-    if (isReviewMode || isMissedPractice || !chapterWords.includes(practiceWords[0])) return
+    if (isReviewMode || isExtraPractice || !chapterWords.includes(practiceWords[0])) return
 
     keepChapterPlace({ dictId, chapter })
     if (index > 0 && !isFinished) {
@@ -159,7 +160,7 @@ export function useChapterProgress(
   timeRef.current = state.timerData.time
   const { isTyping } = state
   useEffect(() => {
-    if (!isTyping || isReviewMode || isMissedPractice) return
+    if (!isTyping || isReviewMode || isExtraPractice) return
     const saveTime = () =>
       setProgress((old) =>
         old?.stats && old.dictId === dictId && old.chapter === chapter && timeRef.current > old.stats.time
@@ -172,7 +173,7 @@ export function useChapterProgress(
       window.removeEventListener('pagehide', saveTime)
       saveTime()
     }
-  }, [isTyping, isReviewMode, isMissedPractice, dictId, chapter, setProgress])
+  }, [isTyping, isReviewMode, isExtraPractice, dictId, chapter, setProgress])
 
   /** The words in their saved order and the word to continue from, or null to start the chapter over. */
   return useCallback((): SavedChapter | null => {

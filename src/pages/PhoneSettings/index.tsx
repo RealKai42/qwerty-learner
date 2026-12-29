@@ -18,7 +18,9 @@ import {
   wordDictationConfigAtom,
 } from '@/store'
 import { articleConfigAtom } from '@/store/articleAtom'
+import { isAutoReviewAtom } from '@/store/autoReviewAtom'
 import type { LoopWordTimesOption } from '@/typings'
+import { recordAutoReviewSwitch } from '@/utils/mixpanel'
 import { useAtom, useSetAtom } from 'jotai'
 import { useLayoutEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -28,6 +30,7 @@ import { useLocation } from 'react-router-dom'
 export default function PhoneSettingsPage() {
   const { t } = useTranslation()
   const { hash } = useLocation()
+  const [isAutoReview, setIsAutoReview] = useAtom(isAutoReviewAtom)
   const [dictation, setDictation] = useAtom(activeDictationConfigAtom)
   const setDictationConfig = useSetAtom(wordDictationConfigAtom)
   const [isShowExample, setIsShowExample] = useAtom(isShowExampleAtom)
@@ -46,6 +49,15 @@ export default function PhoneSettingsPage() {
     <PageFrame title={t('settings.title')} onClose={useBackToPractice()}>
       <div className="-mx-column flex min-h-0 flex-1 flex-col gap-7 overflow-y-auto overscroll-contain px-column pt-2 pb-[calc(2rem+env(safe-area-inset-bottom))]">
         <SettingGroup title={t('phone.practiceSettings')}>
+          <SettingSwitch
+            label={t('autoReview.title')}
+            description={t('autoReview.description')}
+            checked={isAutoReview}
+            onChange={(isOpen) => {
+              recordAutoReviewSwitch(isOpen, 'settings')
+              setIsAutoReview(isOpen)
+            }}
+          />
           <SettingSwitch
             label={t('header.dictation')}
             description={t('phone.dictationDetail')}

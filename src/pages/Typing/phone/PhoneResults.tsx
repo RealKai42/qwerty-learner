@@ -1,3 +1,4 @@
+import AutoReviewTip, { useIsAutoReviewTipOn } from '../components/ResultScreen/AutoReviewTip'
 import BackupReminder from '../components/ResultScreen/BackupReminder'
 import MoreReviewButton from '../components/ResultScreen/MoreReviewButton'
 import ReviewMoreButton from '../components/ResultScreen/ReviewMoreButton'
@@ -11,6 +12,7 @@ import style from './index.module.css'
 import { RowButton } from '@/components/phone/KeyRow'
 import SupportButton from '@/components/phone/SupportButton'
 import { PHONE_BUTTON, PHONE_ICON_BUTTON, PHONE_PRIMARY_BUTTON, TYPED, UNTYPED } from '@/components/phone/styles'
+import type { WordWithIndex } from '@/typings'
 import { formatDuration } from '@/utils'
 import type { MouseEvent, ReactNode } from 'react'
 import { useRef } from 'react'
@@ -24,6 +26,7 @@ export default function PhoneResults() {
   const { t } = useTranslation()
   const shownAtRef = useRef(performance.now())
   const results = useResults()
+  const isAutoReviewTipOn = useIsAutoReviewTipOn()
   const { state, listedWords, missedWords, practicedCount, summary, canRepeat, canPracticeMissed, isDailyReview, isReviewMode } = results
 
   const nextText = isReviewMode
@@ -78,29 +81,18 @@ export default function PhoneResults() {
               )}
             </div>
           )}
-          {listedWords.length > 0 && (
-            <ul className="mt-1 divide-y divide-border border-t border-border">
-              {listedWords.map(({ word, wrongCount, isPeeked }) => (
-                <li key={word.name} className="py-2.5">
-                  <div className="flex flex-wrap items-baseline gap-x-2.5">
-                    <p className={`min-w-0 font-mono text-[17px] leading-snug wrap-break-word ${wrongCount > 0 ? UNTYPED : TYPED}`}>
-                      {word.name}
-                    </p>
-                    {(wrongCount > 0 || isPeeked) && (
-                      <p className="text-sm text-muted-foreground">
-                        {wrongCount > 0 ? t('errorBook.mistakeCount', { count: wrongCount }) : t('sentence.result.peeked')}
-                      </p>
-                    )}
-                  </div>
-                  <p className="mt-0.5 line-clamp-2 text-sm leading-snug text-secondary-foreground">{word.trans.join('；')}</p>
-                  <MissedWordNote word={word} className="mt-1.5 text-sm leading-snug" />
-                </li>
-              ))}
-            </ul>
+          {listedWords.length > 0 && <WordRows words={listedWords} />}
+          {results.chapterReview && (
+            <section className="mt-5">
+              <h3 className="text-[15px] leading-snug font-semibold text-foreground">
+                <Phrases text={results.chapterReview.text} />
+              </h3>
+              {results.chapterReview.forgotten.length > 0 && <WordRows words={results.chapterReview.forgotten} className="mt-3" />}
+            </section>
           )}
           <MissedWordNotesSource className="border-t border-border pt-2.5 text-[13px]!" />
           <HomeScreenTip />
-          <BackupReminder className="mt-4" />
+          {isAutoReviewTipOn ? <AutoReviewTip className="mt-4" /> : <BackupReminder className="mt-4" />}
           <SupportButton />
         </div>
         <div className="shrink-0 border-t border-border px-column pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
@@ -126,6 +118,33 @@ export default function PhoneResults() {
         </div>
       </section>
     </div>
+  )
+}
+
+type WordRowsProps = {
+  words: { word: WordWithIndex; wrongCount: number; isPeeked?: boolean }[]
+  className?: string
+}
+
+function WordRows({ words, className = 'mt-1' }: WordRowsProps) {
+  const { t } = useTranslation()
+  return (
+    <ul className={`divide-y divide-border border-t border-border ${className}`}>
+      {words.map(({ word, wrongCount, isPeeked }) => (
+        <li key={word.name} className="py-2.5">
+          <div className="flex flex-wrap items-baseline gap-x-2.5">
+            <p className={`min-w-0 font-mono text-[17px] leading-snug wrap-break-word ${wrongCount > 0 ? UNTYPED : TYPED}`}>{word.name}</p>
+            {(wrongCount > 0 || isPeeked) && (
+              <p className="text-sm text-muted-foreground">
+                {wrongCount > 0 ? t('errorBook.mistakeCount', { count: wrongCount }) : t('sentence.result.peeked')}
+              </p>
+            )}
+          </div>
+          <p className="mt-0.5 line-clamp-2 text-sm leading-snug text-secondary-foreground">{word.trans.join('；')}</p>
+          <MissedWordNote word={word} className="mt-1.5 text-sm leading-snug" />
+        </li>
+      ))}
+    </ul>
   )
 }
 

@@ -3,6 +3,7 @@ import atomWithSafeStorage from './atomWithSafeStorage'
 import { customDictsVersionAtom } from './customDictsAtom'
 import { readStoredValue } from './readStoredValue'
 import { reviewInfoAtom } from './reviewInfoAtom'
+import type { PracticeWord } from './wordBookAtom'
 import { DAILY_REVIEW_ID, isPracticeListId, toPracticeListDictionary, wordBookPracticeAtom } from './wordBookAtom'
 import { defaultFontSizeConfig } from '@/constants'
 import { idDictionaryMap } from '@/resources/dictionary'
@@ -166,15 +167,36 @@ export const dailyReviewConfigAtom = atomForConfig('dailyReviewConfig', {
  */
 export const missedPracticeAtom = atom<{ isDictation: boolean; isTransVisible: boolean; chapterWords: WordWithIndex[] } | null>(null)
 
+/**
+ * Set while words from earlier are typed after a chapter, see `isAutoReviewAtom`. A change to a switch lasts until the end of
+ * them, and the next ones are typed from memory again. `chapterWords` leads back to the whole chapter.
+ */
+export const chapterReviewAtom = atom<{
+  isDictation: boolean
+  isTransVisible: boolean
+  /** The words with the dictionaries that they came from. */
+  words: PracticeWord[]
+  /** How many of them were not missed in the chapter itself. */
+  earlierCount: number
+  chapterWords: WordWithIndex[]
+} | null>(null)
+
 /** The dictation as it applies to the current practice. */
 export const activeDictationConfigAtom = atom(
   (get) => {
     const config = get(wordDictationConfigAtom)
+    const review = get(chapterReviewAtom)
+    if (review) return { ...config, isOpen: review.isDictation, type: 'hideAll' as WordDictationType }
     const missedPractice = get(missedPracticeAtom)
     if (missedPractice) return { ...config, isOpen: missedPractice.isDictation }
     return get(currentDictIdAtom) === DAILY_REVIEW_ID ? { ...config, isOpen: get(dailyReviewConfigAtom).isDictation } : config
   },
   (get, set, isOpen: boolean) => {
+    const review = get(chapterReviewAtom)
+    if (review) {
+      set(chapterReviewAtom, { ...review, isDictation: isOpen })
+      return
+    }
     const missedPractice = get(missedPracticeAtom)
     if (missedPractice) {
       set(missedPracticeAtom, { ...missedPractice, isDictation: isOpen })
@@ -188,13 +210,17 @@ export const activeDictationConfigAtom = atom(
 /** The translation as it applies to the current practice. */
 export const activeTransVisibleAtom = atom(
   (get) => {
+    const review = get(chapterReviewAtom)
+    if (review) return review.isTransVisible
     const missedPractice = get(missedPracticeAtom)
     if (missedPractice) return missedPractice.isTransVisible
     return get(currentDictIdAtom) === DAILY_REVIEW_ID ? get(dailyReviewConfigAtom).isTransVisible : get(isTransVisibleAtom)
   },
   (get, set, isTransVisible: boolean) => {
+    const review = get(chapterReviewAtom)
     const missedPractice = get(missedPracticeAtom)
-    if (missedPractice) set(missedPracticeAtom, { ...missedPractice, isTransVisible })
+    if (review) set(chapterReviewAtom, { ...review, isTransVisible })
+    else if (missedPractice) set(missedPracticeAtom, { ...missedPractice, isTransVisible })
     else if (get(currentDictIdAtom) === DAILY_REVIEW_ID) set(dailyReviewConfigAtom, (old) => ({ ...old, isTransVisible }))
     else set(isTransVisibleAtom, isTransVisible)
   },

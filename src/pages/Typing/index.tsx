@@ -7,7 +7,9 @@ import Speed from './components/Speed'
 import WordList from './components/WordList'
 import WordPanel from './components/WordPanel'
 import { useChapterProgress } from './hooks/useChapterProgress'
+import { useChapterReview } from './hooks/useChapterReview'
 import { useConfetti } from './hooks/useConfetti'
+import { useSkipKnownChapters } from './hooks/useKnownChapters'
 import { useNewestReviewRecord } from './hooks/useNewestReviewRecord'
 import { useWordList } from './hooks/useWordList'
 import PhoneTyping from './phone/PhoneTyping'
@@ -147,7 +149,7 @@ const App: React.FC = () => {
       const savedProgress = getSavedProgress()
       const isFromOtherChapter = showChapter(isReviewMode ? 'review' : `${currentDictId}/${currentChapter}`)
       // The words of the user can change in another tab. The results stay on show.
-      if (state.isFinished && !isFromOtherChapter && isCustomDictId(currentDictId)) return
+      if ((state.isFinished || state.reviewedChapter) && !isFromOtherChapter && isCustomDictId(currentDictId)) return
       setMissedPractice(null)
       // The words of the same chapter can be set up again while the message is on show.
       setResumedIndex((old) => (isFromOtherChapter || old === savedProgress?.index ? savedProgress?.index : undefined))
@@ -170,7 +172,7 @@ const App: React.FC = () => {
   // The user went on with this chapter in another tab. Going on from the old word here would lose that place.
   const followOtherTabRef = useRef<() => void>()
   followOtherTabRef.current = () => {
-    if (state.isTyping || state.isFinished || missedPractice) return
+    if (state.isTyping || state.isFinished || state.reviewedChapter || missedPractice) return
     const saved = getSavedProgress()
     // With other words than here, this tab is about to hear of them, and sets up the chapter then.
     if (!saved || saved.isChanged) return
@@ -193,14 +195,19 @@ const App: React.FC = () => {
 
   // A layout effect, so that Enter right after the last letter does not open the next chapter first.
   useLayoutEffect(() => {
-    if (!state.isFinished) return
+    // After the words from earlier, the results are the ones of the chapter, which is saved by then.
+    if (!state.isFinished || state.review) return
     saveChapterRecord(state)
     if (!missedPractice) chapterLogUploader()
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state.isFinished])
 
+  const isReviewNext = useChapterReview(state, dispatch, chapterWords)
+  // What the page shows. The words from earlier follow the last one without the results in between.
+  const shownState = isReviewNext ? { ...state, isFinished: false } : state
+
   // Until the results are gone, this tab stays where it is, and so do the others.
-  const hasResults = state.isFinished || missedPractice !== null
+  const hasResults = state.isFinished || state.reviewedChapter !== undefined || missedPractice !== null
   useEffect(() => (hasResults ? holdResults() : undefined), [hasResults])
   const leaveFinished = useSetAtom(leaveFinishedAtom)
   const hasResultsRef = useRef(false)
@@ -248,11 +255,12 @@ const App: React.FC = () => {
     return () => window.clearTimeout(timer)
   }, [isLoadingDict])
 
-  useConfetti(state.isFinished && state.chapterData.correctCount > 0)
-  useChapterInvite(state)
+  useConfetti(shownState.isFinished && state.chapterData.correctCount > 0)
+  useChapterInvite(shownState)
 
   const { words: practiceWords } = state.chapterData
-  const isAllKnown = chapterWords.length > 0 && words.length === 0 && practiceWords.length === 0
+  const hasOnlyKnown = chapterWords.length > 0 && words.length === 0 && practiceWords.length === 0
+  const isAllKnown = !useSkipKnownChapters(hasOnlyKnown && !!state.isGoingOn, dispatch) && hasOnlyKnown
   // Right after a switch, the state still holds the words of the previous chapter.
   const skippedCount = !missedPractice && chapterWords.includes(practiceWords[0]) ? chapterWords.length - practiceWords.length : 0
 
@@ -273,7 +281,7 @@ const App: React.FC = () => {
 
   if (isPhone) {
     return (
-      <TypingProvider state={state} dispatch={dispatch}>
+      <TypingProvider state={shownState} dispatch={dispatch}>
         <PhoneTyping
           isLoading={isLoading}
           hasFailed={!!error}
@@ -286,8 +294,8 @@ const App: React.FC = () => {
   }
 
   return (
-    <TypingProvider state={state} dispatch={dispatch}>
-      {state.isFinished && <ResultScreen />}
+    <TypingProvider state={shownState} dispatch={dispatch}>
+      {shownState.isFinished && <ResultScreen />}
       <SaveFailureNotice />
       <Layout>
         <PracticeHeader isLoading={isLoading} getState={getState} resumedIndex={resumedIndex} />
@@ -310,10 +318,10 @@ const App: React.FC = () => {
                   <LoadingUI />
                 </div>
               ) : (
-                !state.isFinished && <WordPanel skippedCount={skippedCount} />
+                !shownState.isFinished && <WordPanel skippedCount={skippedCount} />
               )}
             </div>
-            {!state.isFinished && <Speed />}
+            {!shownState.isFinished && <Speed />}
           </PageContent>
         </div>
       </Layout>

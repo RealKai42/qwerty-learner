@@ -10,7 +10,7 @@ import { DialogTitle } from '@/components/ui/dialog'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { getDictionaryName } from '@/i18n/dictionary'
-import { activeDictationConfigAtom, currentChapterAtom, currentDictInfoAtom, isReviewModeAtom } from '@/store'
+import { activeDictationConfigAtom, chapterReviewAtom, currentChapterAtom, currentDictInfoAtom, isReviewModeAtom } from '@/store'
 import type { WordWithIndex } from '@/typings'
 import { getChapterName } from '@/utils'
 import { useWordsInWordBook } from '@/utils/db/word-book'
@@ -41,9 +41,10 @@ export default function WordList({ skippedCount, emptyText }: WordListProps) {
   const currentDictInfo = useAtomValue(currentDictInfoAtom)
   const currentChapter = useAtomValue(currentChapterAtom)
   const isReviewMode = useAtomValue(isReviewModeAtom)
+  const isReviewing = useAtomValue(chapterReviewAtom) !== null
   const title = `${getDictionaryName(currentDictInfo)} ${
     isReviewMode ? t('header.reviewMode') : getChapterName(currentDictInfo, currentChapter)
-  }`
+  }${isReviewing ? ` · ${t('autoReview.part')}` : ''}`
 
   function closeModal() {
     setIsOpen(false)
