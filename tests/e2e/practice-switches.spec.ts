@@ -351,9 +351,9 @@ test.describe('on a phone', () => {
   }
 
   test('a sound that comes in a break is not read, but the user can ask for it', async ({ page }) => {
-    await openWords(page, WORDS)
+    // From the first visit on: Firefox keeps a sound that has come once, and does not ask for it again.
     const release = await holdSounds(page, 0)
-    await page.reload({ waitUntil: 'domcontentloaded' })
+    await openWords(page, WORDS, {}, 'domcontentloaded')
     await expect.poll(() => readPhoneWord(page)).toBe('cancel')
     await touchKey(page, 'c')
     await openMenu(page)
