@@ -53,8 +53,8 @@ async function prepare(
 
 const secondsAgo = (days: number) => Math.floor(Date.now() / 1000) - days * 86_400
 
-/** `due` was typed from memory a while ago, and `met` was only copied. */
-async function seed(page: Page, { due = [], met = [] }: { due?: string[]; met?: string[] }) {
+/** `due` was typed from memory a while ago, `met` was only copied, and `heard` was also spelled from its sound. */
+async function seed(page: Page, { due = [], met = [], heard = [] }: { due?: string[]; met?: string[]; heard?: string[] }) {
   const row = (word: string, days: number, dictation?: string) => ({
     word,
     dict: 'cet4',
@@ -65,7 +65,14 @@ async function seed(page: Page, { due = [], met = [] }: { due?: string[]; met?: 
     mistakes: {},
     ...(dictation && { dictation }),
   })
-  const rows = [...due.flatMap((word) => [row(word, 40), row(word, 30, 'hideAll')]), ...met.map((word) => row(word, 3))]
+  const rows = [
+    ...due.flatMap((word) => [row(word, 40), row(word, 30, 'hideAll')]),
+    ...met.map((word) => row(word, 3)),
+    ...heard.flatMap((word) => [
+      row(word, 4),
+      ...[3, 1].map((days) => ({ ...row(word, days, 'hideAll'), wrongCount: 1, isListening: true })),
+    ]),
+  ]
   await page.goto('/')
   await expect.poll(() => readWord(page)).not.toBe('')
   await page.evaluate(
@@ -164,6 +171,16 @@ test('a word that was missed in the chapter and again after it is listed once', 
   await expect(result(page).getByText('复习 1 个，想起 0 个，没想起来的明天再来')).toBeVisible()
   await expect(result(page).getByText('remote', { exact: true })).toHaveCount(1)
   await expect(result(page).getByRole('region', { name: '没想起来的词' })).toHaveCount(0)
+})
+
+test('a word that was only spelled from its sound is still asked by its meaning', async ({ page }) => {
+  await prepare(page)
+  await seed(page, { heard: ['dinner'] })
+  await start(page)
+  await typeChapter(page)
+  await expect(page.getByText('第 1 章的新词打完了，接着复习 1 个词，看中文打出来。')).toBeVisible()
+  await typeReview(page, ['dinner'])
+  await expect(result(page).getByText('复习 1 个，全想起来了')).toBeVisible()
 })
 
 test('without a word to review, a chapter ends as always', async ({ page }) => {

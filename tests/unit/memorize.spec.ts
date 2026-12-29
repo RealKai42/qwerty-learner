@@ -74,6 +74,9 @@ test.describe('the practice in the chapters', () => {
     expect(readRecall({ ...recalled, wrongCount: 1 })).toBe(true)
     expect(readRecall({ ...recalled, wrongCount: 2 })).toBe(false)
     expect(readRecall({ ...recalled, isPeeked: true })).toBe(false)
+    // Only heard, and maybe never understood.
+    expect(readRecall({ ...recalled, isListening: true })).toBeUndefined()
+    expect(readRecall({ ...recalled, wrongCount: 5, isListening: true })).toBeUndefined()
   })
 
   test('typing a word in view, however often, is no result', () => {

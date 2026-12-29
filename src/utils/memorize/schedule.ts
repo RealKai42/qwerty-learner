@@ -48,14 +48,15 @@ export const getRecallChance = ({ card }: CardState, today: number): number => s
 
 export const isReadyToSpell = (state: CardState | undefined): boolean => state !== undefined && state.card.stability >= SPELL_STABILITY
 
-type PracticeRecord = Pick<IWordRecord, 'wrongCount' | 'isPeeked' | 'dictation'>
+type PracticeRecord = Pick<IWordRecord, 'wrongCount' | 'isPeeked' | 'dictation' | 'isListening'>
 
 /**
- * Whether practice in the chapters has shown that the user remembers the word. Typing a word that is in view shows nothing.
+ * Whether practice in the chapters has shown that the user remembers the word. Typing a word that is in view shows nothing, and
+ * neither does spelling it from its sound: the user may not know what it means.
  * One wrong key can be a slip of the finger, as on the cards.
  */
-export function readRecall({ wrongCount, isPeeked, dictation }: PracticeRecord): boolean | undefined {
-  if (!dictation) return undefined
+export function readRecall({ wrongCount, isPeeked, dictation, isListening }: PracticeRecord): boolean | undefined {
+  if (!dictation || isListening) return undefined
   return !isPeeked && wrongCount <= 1
 }
 
