@@ -14156,6 +14156,29 @@
       ],
       "k": "diff",
       "m": "bug 是口语泛称；insect 是较正式的“昆虫”。"
+    },
+    {
+      "for": [
+        "n. （计算机程序）错误，漏洞；小虫；小病；v. 使烦恼"
+      ],
+      "en": "It's not a bug but an undocumented feature.",
+      "zh": "这不是缺陷，而是一个没写进文档的功能。",
+      "c": [
+        [
+          "bug bite",
+          "虫子叮咬"
+        ],
+        [
+          "bug spray",
+          "杀虫喷雾"
+        ],
+        [
+          "a stomach bug",
+          "肠胃病毒感染"
+        ]
+      ],
+      "k": "use",
+      "m": "口语作动词表示“烦扰”。"
     }
   ],
   "build": [
@@ -56514,6 +56537,33 @@
       ],
       "k": "use",
       "m": "动词过去式和过去分词均为 held。"
+    },
+    {
+      "for": [
+        "n. 控制；保留；vi. 支持；有效；持续；vt. 持有；拥有；保存；拘留；约束或控制",
+        "n. & v.控制",
+        "vt. 持有；保存；拥有；拘留；约束或控制 vi. 持续；支持；有效",
+        "v. 持有，控制，支持，保存保留，拘留，约束"
+      ],
+      "en": "The police held him for questioning.",
+      "zh": "警察把他拘留审问了。",
+      "form": "held",
+      "c": [
+        [
+          "take hold of",
+          "抓住"
+        ],
+        [
+          "hold a meeting",
+          "召开会议"
+        ],
+        [
+          "hold on",
+          "稍等；坚持"
+        ]
+      ],
+      "k": "use",
+      "m": "动词过去式和过去分词均为 held。"
     }
   ],
   "holder": [
@@ -70259,6 +70309,38 @@
       ],
       "k": "diff",
       "m": "march指步伐整齐地走，不同于随意的walk。"
+    },
+    {
+      "for": [
+        "n.(March)三月，示威游行，vt.使前进，使行军，vi.行军，进军，游行示威",
+        "n. 三月, 三月份, 3月份, 游行",
+        "n. & v. 三月，行进，行军，进展，进行，进行曲，游行示威"
+      ],
+      "en": "It'll become much warmer in March.",
+      "zh": "到了三月天气会暖和很多。",
+      "tatoeba": {
+        "id": 11104541,
+        "author": "CK",
+        "zhId": 5849914,
+        "zhAuthor": "pftest2382785",
+        "edited": true
+      },
+      "c": [
+        [
+          "a protest march",
+          "抗议游行"
+        ],
+        [
+          "march forward",
+          "向前行进"
+        ],
+        [
+          "a wedding march",
+          "婚礼进行曲"
+        ]
+      ],
+      "k": "diff",
+      "m": "小写指行军/游行；大写 March 指三月"
     }
   ],
   "margin": [
@@ -99476,7 +99558,8 @@
   "respected": [
     {
       "for": [
-        "adj. 受人尊敬的"
+        "adj. 受人尊敬的",
+        "adj. 受尊敬的（respect 的过去分词）"
       ],
       "en": "He is a respected teacher.",
       "zh": "他是一位受人尊敬的老师。",
@@ -102720,7 +102803,8 @@
       "for": [
         "n. 跑步",
         "n. 跑步，赛跑",
-        "n.跑，赛跑；竞选"
+        "n.跑，赛跑；竞选",
+        "n. 跑步；adj. 连续的；流动的"
       ],
       "en": "Running is good for your heart and lungs.",
       "zh": "跑步对心脏和肺都有好处。",
@@ -106629,7 +106713,8 @@
     },
     {
       "for": [
-        "v.放，置"
+        "v.放，置",
+        "v. 放置；设定；（日）落；n. 一套"
       ],
       "en": "He carefully set the cup on the table.",
       "zh": "他小心地把杯子放在桌上。",
@@ -125195,6 +125280,31 @@
       ],
       "k": "spell",
       "m": "ough读/ʌf/，同rough、enough"
+    },
+    {
+      "for": [
+        "adj. 坚韧的，强硬的",
+        "adj.坚韧的；强健的",
+        "adj.坚韧的；健壮的"
+      ],
+      "en": "This meat is very tough, so chew it slowly.",
+      "zh": "这块肉很硬，所以要慢慢嚼。",
+      "c": [
+        [
+          "a tough decision",
+          "艰难的决定"
+        ],
+        [
+          "tough competition",
+          "激烈的竞争"
+        ],
+        [
+          "get tough on",
+          "对…强硬"
+        ]
+      ],
+      "k": "spell",
+      "m": "gh 读 /f/；勿与 though 混淆。"
     }
   ],
   "tour": [

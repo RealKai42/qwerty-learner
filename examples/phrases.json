@@ -24997,6 +24997,13 @@
     "other": [
       {
         "for": [
+          "继续前进"
+        ],
+        "en": "Let's rest here for a while and then move on.",
+        "zh": "我们在这里歇一会儿，然后继续前进。"
+      },
+      {
+        "for": [
           "继续前进；往前走；换话题"
         ],
         "en": "Let's move on, or we will never finish today's agenda.",
@@ -56037,8 +56044,8 @@
     "zh": "斯里兰卡以出产优质茶叶而闻名。"
   },
   "St. Bernard": {
-    "en": "The travelers crossed the Alps through the St. Bernard pass.",
-    "zh": "旅行者们经圣伯纳德山口翻越了阿尔卑斯山。"
+    "en": "The St. Bernard is a large and gentle dog.",
+    "zh": "圣伯纳犬是一种体形大、性情温和的狗。"
   },
   "St. Petersburg": {
     "en": "St. Petersburg is known for its beautiful palaces and canals.",
@@ -68107,7 +68114,16 @@
   },
   "in one way or another": {
     "en": "In one way or another, we all depend on technology.",
-    "zh": "我们每个人都以这样或那样的方式依赖着科技。"
+    "zh": "我们每个人都以这样或那样的方式依赖着科技。",
+    "other": [
+      {
+        "for": [
+          "想方设法；无论如何"
+        ],
+        "en": "In one way or another, we will finish the job today.",
+        "zh": "无论如何，我们今天都会把这件事做完。"
+      }
+    ]
   },
   "in one's mind's eye": {
     "en": "I can still see my old home in my mind's eye.",

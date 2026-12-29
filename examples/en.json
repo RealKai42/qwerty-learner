@@ -20332,8 +20332,8 @@
     "zh": "布福德是一个老式的名字。"
   },
   "bug": {
-    "en": "It's not a bug but an undocumented feature.",
-    "zh": "这不是缺陷，而是一个没写进文档的功能。"
+    "en": "A bug landed on my arm and I brushed it off.",
+    "zh": "一只虫子落在我胳膊上，我把它拍掉了。"
   },
   "bugaboo": {
     "en": "Math has always been my bugaboo.",
@@ -35636,16 +35636,9 @@
     "zh": "我今天糟透了，打算直接点个披萨。"
   },
   "crash": {
-    "en": "The waves crashed against the rocks.",
-    "zh": "海浪拍打着岩石。",
-    "form": "crashed",
-    "tatoeba": {
-      "id": 5293080,
-      "author": "Hybrid",
-      "zhId": 6094897,
-      "zhAuthor": "verdastelo9604",
-      "edited": true
-    }
+    "en": "The car crashed into a tree.",
+    "zh": "那辆车撞上了一棵树。",
+    "form": "crashed"
   },
   "crashing": {
     "en": "The lecture was a crashing bore.",
@@ -73424,9 +73417,8 @@
     "zh": "你好！很高兴认识你。"
   },
   "hold": {
-    "en": "The police held him for questioning.",
-    "zh": "警察把他拘留审问了。",
-    "form": "held"
+    "en": "Please hold my bag for a moment.",
+    "zh": "请帮我拿一下包。"
   },
   "hold-up": {
     "en": "There was a long hold-up on the highway because of an accident.",
@@ -93374,15 +93366,9 @@
     }
   },
   "march": {
-    "en": "It'll become much warmer in March.",
-    "zh": "到了三月天气会暖和很多。",
-    "tatoeba": {
-      "id": 11104541,
-      "author": "CK",
-      "zhId": 5849914,
-      "zhAuthor": "pftest2382785",
-      "edited": true
-    }
+    "en": "The soldiers marched through the town.",
+    "zh": "士兵们列队走过小镇。",
+    "form": "marched"
   },
   "marcher": {
     "en": "The marcher was carrying a banner.",
@@ -97886,15 +97872,8 @@
     }
   },
   "mistaken": {
-    "en": "You seem to have mistaken me for my elder brother.",
-    "zh": "你似乎把我当成了我哥哥。",
-    "tatoeba": {
-      "id": 69298,
-      "author": "Dejo",
-      "zhId": 2017439,
-      "zhAuthor": "sadhen",
-      "edited": true
-    }
+    "en": "You are mistaken about the date of the party.",
+    "zh": "你把聚会的日期弄错了。"
   },
   "mistakenly": {
     "en": "I think I mistakenly deleted that file.",
@@ -149708,15 +149687,8 @@
     "form": "sufferers"
   },
   "suffering": {
-    "en": "I can't bear to see animals suffering.",
-    "zh": "我无法忍受看到动物受苦。",
-    "tatoeba": {
-      "id": 7863755,
-      "author": "AlanF_US",
-      "zhId": 10744884,
-      "zhAuthor": "bmeecgkan",
-      "edited": true
-    }
+    "en": "The war caused great suffering.",
+    "zh": "这场战争带来了巨大的痛苦。"
   },
   "suffice": {
     "en": "A short letter will suffice.",
@@ -157520,8 +157492,8 @@
     "zh": "他是个很容易发火的人。"
   },
   "tough": {
-    "en": "This meat is very tough, so chew it slowly.",
-    "zh": "这块肉很硬，所以要慢慢嚼。"
+    "en": "This math problem is really tough.",
+    "zh": "这道数学题真难。"
   },
   "tough-looking": {
     "en": "A tough-looking man stood at the door.",
@@ -164465,8 +164437,8 @@
     "zh": "农民们意识到了自己做法的不可持续性。"
   },
   "unsustainable": {
-    "en": "Once the new data came out, the theory became unsustainable.",
-    "zh": "新数据一出来，这个理论就站不住脚了。"
+    "en": "Spending more money than we earn is unsustainable.",
+    "zh": "花的钱比挣的多，这样是难以维持的。"
   },
   "unsweetened": {
     "en": "I drink my coffee unsweetened.",
