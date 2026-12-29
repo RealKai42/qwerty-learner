@@ -143,6 +143,8 @@ test('a dictionary closes in a tab of its own too, where nothing is behind it', 
   await page.goto('/about/')
   const section = page.locator('#dictionaries')
   await section.getByRole('searchbox').fill('红宝书')
+  // The list before the search has a first one too.
+  await expect(section.getByText(/^\d+\s本词典$/)).toBeVisible()
   const tab = await openInNewTab(section.getByRole('listitem').getByRole('link').first())
   await expect(tab.getByRole('dialog')).toBeVisible()
   await tab.keyboard.press('Escape')
