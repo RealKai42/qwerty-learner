@@ -98,15 +98,26 @@ const Icon = React.forwardRef<
 
     useEffect(() => onFailedChange?.(hasFailed), [hasFailed, onFailedChange])
 
+    /** Whether the word has been read since it came. */
+    const hasPlayedRef = useRef(false)
+    useEffect(() => {
+      hasPlayedRef.current = false
+    }, [word])
+    useEffect(() => {
+      if (isPlaying) hasPlayedRef.current = true
+    }, [isPlaying])
+
     useImperativeHandle(
       ref,
       () => ({
         play: playSound,
         playAgain,
+        stop,
         isPlaying: () => isPlaying,
         isLoaded,
+        isExpected: () => autoPlay && !hasPlayedRef.current && !hasFailed,
       }),
-      [playSound, playAgain, isPlaying, isLoaded],
+      [playSound, playAgain, stop, isPlaying, isLoaded, autoPlay, hasFailed],
     )
 
     const icon = (
@@ -137,6 +148,9 @@ export type WordPronunciationIconRef = {
   play: () => void
   /** For a mistake. Does nothing while the word is still read, or not loaded, and then returns false. */
   playAgain: () => boolean
+  stop: () => void
   isPlaying: () => boolean
   isLoaded: () => boolean
+  /** Whether it will play by itself, and has not begun to. */
+  isExpected: () => boolean
 }

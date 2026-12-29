@@ -13,6 +13,8 @@ export type PageLocationState = {
   from?: PracticePath
   /** How many steps the practice lies behind in the history. Unknown when the address was typed in. */
   depth?: number
+  /** How many steps the cards lie behind, for the gallery that was opened from them to choose another dictionary. */
+  cardsDepth?: number
 }
 
 /** The practice on show, or the one that this page was opened from. It is kept from page to page. */
@@ -27,21 +29,28 @@ export function usePracticePath(): PracticePath {
 export function useNextPageState(): PageLocationState {
   const { pathname, state } = useLocation()
   const from = usePracticePath()
-  const depth = isPractice(pathname) ? 0 : (state as PageLocationState | null)?.depth
-  return { from, depth: typeof depth === 'number' ? depth + 1 : undefined }
+  const { depth: stateDepth, cardsDepth } = (state as PageLocationState | null) ?? {}
+  const depth = isPractice(pathname) ? 0 : stateDepth
+  return {
+    from,
+    depth: typeof depth === 'number' ? depth + 1 : undefined,
+    // Only within the gallery. Any other page has nothing to do with the cards.
+    ...(pathname === '/gallery' && typeof cardsDepth === 'number' && { cardsDepth: cardsDepth + 1 }),
+  }
 }
 
 /**
- * Leads back to the practice that opened this page: the words or the sentences. It goes back in the history, so that
+ * Leads back to the practice that opened this page: the words or the sentences, or from the gallery to the cards. It goes back in the history, so that
  * the back button of the browser does not open the closed page again.
  */
 export function useBackToPractice() {
   const navigate = useNavigate()
   const { state } = useLocation()
   const path = usePracticePath()
-  const depth = (state as PageLocationState | null)?.depth
+  const { depth, cardsDepth } = (state as PageLocationState | null) ?? {}
   return useCallback(() => {
-    if (depth) goBack(navigate, depth)
+    if (cardsDepth) goBack(navigate, cardsDepth)
+    else if (depth) goBack(navigate, depth)
     else navigate(path, { replace: true })
-  }, [depth, navigate, path])
+  }, [cardsDepth, depth, navigate, path])
 }

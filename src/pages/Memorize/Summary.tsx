@@ -1,19 +1,24 @@
 import Bottom from './Bottom'
+import ProgressLine from './ProgressLine'
 import { CLICK_PAUSE } from './useCards'
 import { useEnter } from './useEnter'
+import { useOpenGallery } from './useOpenGallery'
+import { WordDetail, WordDialog } from '@/components/WordDetail'
 import { PHONE_BUTTON, PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
 import { Button } from '@/components/ui/button'
 import { Kbd } from '@/components/ui/kbd'
-import { useNextPageState } from '@/hooks/useBackToPractice'
+import { FOCUS_RING } from '@/components/ui/styles'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { loadPracticeWords } from '@/pages/ErrorBook/loadPracticeWords'
+import { memorizeConfigAtom } from '@/store/memorizeAtom'
 import type { PracticeWord } from '@/store/wordBookAtom'
 import type { DaySummary, PlanSettings } from '@/utils/memorize'
 import { isEnglish } from '@/utils/memorize'
 import { MORE_NEW_WORDS } from '@/utils/memorize/plan'
+import { useSetAtom } from 'jotai'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { useNavigate } from 'react-router-dom'
+import IconChevronRight from '~icons/tabler/chevron-right'
 
 type SummaryProps = {
   summary: DaySummary
@@ -29,15 +34,16 @@ type SummaryProps = {
 export default function Summary({ summary, settings, onMore, onUndo, onClose }: SummaryProps) {
   const { t, i18n } = useTranslation()
   const isPhone = useIsPhone()
-  const navigate = useNavigate()
-  const nextPageState = useNextPageState()
+  const setConfig = useSetAtom(memorizeConfigAtom)
+  const [opened, setOpened] = useState<PracticeWord>()
   const [hasNoMore, setHasNoMore] = useState(false)
   const forgotten = useForgotten(summary.forgotten)
   const { todayCount, recalledCount, newCount, tomorrowCount, streak, leftCount } = summary
   const gap = i18n.language === 'zh' ? '' : ' '
 
   const canHaveNew = settings.source === 'wordBook' || isEnglish(settings.place?.dictId)
-  const canHaveMore = leftCount > 0 || (canHaveNew && !hasNoMore)
+  const isWordBookEmpty = settings.source === 'wordBook' && summary.progress?.totalCount === 0
+  const canHaveMore = leftCount > 0 || (canHaveNew && !hasNoMore && !isWordBookEmpty)
   const isLoadingRef = useRef(false)
   const more = async () => {
     if (isLoadingRef.current) return
@@ -45,13 +51,13 @@ export default function Summary({ summary, settings, onMore, onUndo, onClose }: 
     if (!(await onMore())) setHasNoMore(true)
     isLoadingRef.current = false
   }
-  const openGallery = () => navigate('/gallery', { replace: true, state: nextPageState })
+  const openGallery = useOpenGallery()
   // The second click of a double click on the last card would leave the page.
   const openedAtRef = useRef(performance.now())
   const onClick = (action: () => void) => () => {
     if (performance.now() - openedAtRef.current >= CLICK_PAUSE) action()
   }
-  useEnter(onClose)
+  useEnter(onClose, { hasSpace: false })
 
   const parts = [
     t('memorize.done.detail', { recalled: recalledCount }),
@@ -61,19 +67,23 @@ export default function Summary({ summary, settings, onMore, onUndo, onClose }: 
   const note =
     leftCount > 0
       ? t('memorize.done.left', { total: leftCount })
-      : !canHaveNew
-        ? t('memorize.done.notEnglish')
-        : hasNoMore
-          ? t(settings.source === 'wordBook' ? 'memorize.done.noMoreWordBook' : 'memorize.done.noMore')
-          : undefined
+      : isWordBookEmpty
+        ? t('memorize.done.wordBookEmpty')
+        : !canHaveNew
+          ? t('memorize.done.notEnglish')
+          : hasNoMore
+            ? t(settings.source === 'wordBook' ? 'memorize.done.noMoreWordBook' : 'memorize.done.noMore')
+            : undefined
   const tomorrow = tomorrowCount > 0 ? t('memorize.done.tomorrow', { total: tomorrowCount }) : t('memorize.done.tomorrowNone')
   const isGalleryOffered = settings.source === 'dict' && !canHaveMore
   const moreText = leftCount > 0 ? t('memorize.done.moreReviews') : t('memorize.done.more', { total: MORE_NEW_WORDS })
   const other = canHaveMore
     ? { text: moreText, onClick: more }
-    : isGalleryOffered
-      ? { text: t('memorize.done.gallery'), onClick: openGallery }
-      : undefined
+    : isWordBookEmpty
+      ? { text: t('memorize.done.useDict'), onClick: () => setConfig({ source: 'dict' }) }
+      : isGalleryOffered
+        ? { text: t('memorize.done.gallery'), onClick: openGallery }
+        : undefined
 
   const buttons = !isPhone && (
     <div className="mt-7 flex gap-3">
@@ -111,12 +121,24 @@ export default function Summary({ summary, settings, onMore, onUndo, onClose }: 
               <section className="mt-6">
                 <h3 className="text-[13px] font-medium text-muted-foreground">{t('memorize.done.forgotten')}</h3>
                 <ul className="mt-1.5 divide-y divide-border border-y border-border">
-                  {forgotten.map(({ name, trans }) => (
-                    <li key={name} className="flex items-baseline gap-4 py-2 text-[15px]">
-                      <span lang="en" translate="no" className="w-40 shrink-0 font-medium wrap-break-word text-foreground phone:w-32">
-                        {name}
-                      </span>
-                      <span className="line-clamp-2 min-w-0 text-muted-foreground">{trans.join('；')}</span>
+                  {forgotten.map((word) => (
+                    <li key={word.name}>
+                      <button
+                        type="button"
+                        aria-label={t('memorize.done.open', { word: word.name })}
+                        onClick={onClick(() => setOpened(word))}
+                        className={`group flex w-full items-baseline gap-4 py-2 text-left text-[15px] phone:py-3 ${FOCUS_RING}`}
+                      >
+                        <span
+                          lang="en"
+                          translate="no"
+                          className="w-40 shrink-0 font-medium wrap-break-word text-foreground transition-colors group-hover:text-brand phone:w-32"
+                        >
+                          {word.name}
+                        </span>
+                        <span className="line-clamp-2 min-w-0 flex-1 text-muted-foreground">{word.trans.join('；')}</span>
+                        <IconChevronRight className="h-4 w-4 shrink-0 self-center text-faint-foreground" />
+                      </button>
                     </li>
                   ))}
                 </ul>
@@ -126,6 +148,13 @@ export default function Summary({ summary, settings, onMore, onUndo, onClose }: 
               {tomorrow}
               {note && `${gap}${note}`}
             </p>
+            {summary.progress && (
+              <ProgressLine
+                progress={summary.progress}
+                settings={settings}
+                className="mt-2 text-[15px] leading-relaxed text-muted-foreground tabular-nums"
+              />
+            )}
             {buttons}
           </div>
         )}
@@ -149,6 +178,14 @@ export default function Summary({ summary, settings, onMore, onUndo, onClose }: 
           )}
         </Bottom>
       )}
+      <WordDialog
+        item={opened}
+        getName={({ name }) => name}
+        getLabel={({ name }) => t('memorize.done.open', { word: name })}
+        onClose={() => setOpened(undefined)}
+      >
+        {(word) => <WordDetail word={word} dictId={word.dict} language="en" />}
+      </WordDialog>
     </>
   )
 }

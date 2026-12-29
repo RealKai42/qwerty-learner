@@ -1,4 +1,4 @@
-type SpeakOptions = { volume: number; rate: number; isBritish: boolean; onStart?: () => void; onFailure?: () => void }
+type SpeakOptions = { volume: number; rate: number; isBritish: boolean; onStart?: () => void; onEnd?: () => void; onFailure?: () => void }
 
 /** The effects and the old synthetic voices of macOS. Safari and Firefox list some of them first. */
 const POOR_VOICES =
@@ -101,6 +101,7 @@ export function speakEnglish(text: string, options: SpeakOptions) {
     // Some browsers have voices but no sound.
     utterance.onend = () => {
       if (!hasStarted) onFailure()
+      else if (current === utterance) options.onEnd?.()
     }
     utterance.onerror = ({ error }) => {
       // Before the first key or click, a browser may refuse. That says nothing about the voices.

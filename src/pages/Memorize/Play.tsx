@@ -27,10 +27,12 @@ type PlayProps = {
   /** How far the user is, for the line of the title. */
   onProgress: (progress: string) => void
   onFinish: (undo?: LastStep) => void
+  /** One more new word, besides these. */
+  loadNewWord: (exclude: ReadonlySet<string>) => Promise<CardWord | undefined>
 }
 
-export default function Play({ session, onProgress, onFinish }: PlayProps) {
-  const cards = useCards(session, onFinish)
+export default function Play({ session, onProgress, onFinish, loadNewWord }: PlayProps) {
+  const cards = useCards(session, onFinish, loadNewWord)
   const { word, doneCount, total } = cards
   const progress = `${Math.min(total, doneCount + 1)} / ${total}`
   useEffect(() => onProgress(progress), [onProgress, progress])
@@ -100,6 +102,9 @@ function CardOnShow({ session, cards, word }: CardProps) {
       else markKnown()
     } else if (phase === 'front') {
       if (isEnter) flip()
+    } else if (isEnter) {
+      // As in Anki. Not for the second press of a double one, which would answer before the user has seen the back.
+      if (!cards.isTooSoon('key')) judge(true)
     } else if (key === 'f') judge(false)
     else if (key === 'j') judge(true)
   })

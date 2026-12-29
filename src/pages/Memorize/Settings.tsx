@@ -1,11 +1,13 @@
 import Sheet from '@/components/phone/Sheet'
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog'
-import { SettingChoice, SettingGroup } from '@/components/ui/setting-row'
+import { SettingChoice, SettingGroup, SettingSwitch } from '@/components/ui/setting-row'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { useIsPhone } from '@/hooks/useIsPhone'
+import AccentRow from '@/pages/Typing/components/PronunciationSwitcher/AccentRow'
+import { currentDictInfoAtom, pronunciationConfigAtom } from '@/store'
 import type { MemorizeGoal, MemorizeSource } from '@/store/memorizeAtom'
 import { NEW_WORD_COUNTS, memorizeConfigAtom } from '@/store/memorizeAtom'
-import { useAtom } from 'jotai'
+import { useAtom, useAtomValue } from 'jotai'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconSettings from '~icons/tabler/adjustments-horizontal'
@@ -49,6 +51,8 @@ export default function Settings() {
 function Choices() {
   const { t } = useTranslation()
   const [{ newPerDay, goal, source }, setConfig] = useAtom(memorizeConfigAtom)
+  const [{ isOpen: isSoundOn }, setPronunciationConfig] = useAtom(pronunciationConfigAtom)
+  const { language } = useAtomValue(currentDictInfoAtom)
   return (
     <SettingGroup>
       <SettingChoice
@@ -78,6 +82,14 @@ function Choices() {
         value={source}
         onChange={(source) => setConfig({ source })}
       />
+      <SettingSwitch
+        label={t('memorize.settings.sound')}
+        description={t('memorize.settings.soundDetail')}
+        checked={isSoundOn}
+        onChange={(isOpen) => setPronunciationConfig((old) => ({ ...old, isOpen }))}
+      />
+      {/* The accents are the ones of the current dictionary. */}
+      {isSoundOn && language === 'en' && <AccentRow />}
     </SettingGroup>
   )
 }
