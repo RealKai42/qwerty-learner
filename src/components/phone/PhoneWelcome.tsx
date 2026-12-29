@@ -1,5 +1,4 @@
 import PhoneFrame from './PhoneFrame'
-import styles from './PhoneWelcome.module.css'
 import logo from '@/assets/logo.svg'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { hasStartedOnPhoneAtom } from '@/store/phoneAtom'
@@ -13,7 +12,16 @@ const SLOGAN_PARTS = /为键盘工作者设计的|单词记忆与|英语肌肉�
 const KEY_ROWS = ['QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM']
 const LINK = `flex h-11 items-center rounded-md px-2 text-[15px] text-secondary-foreground ${FOCUS_RING}`
 
-/** What a first visit on a phone starts with: what this is, and one button to the practice. It looks like the introduction. */
+/** The person may have scrolled before the app was there. */
+const keepScroll = (page: HTMLDivElement | null) => {
+  const before = document.querySelector('#welcome .welcome-page')
+  if (page && before) page.scrollTop = before.scrollTop
+}
+
+/**
+ * What a first visit on a phone starts with: what this is, and one button to the practice. It looks like the introduction.
+ * index.html has the same page for the time before the app. A change here belongs there too, and a test compares them.
+ */
 export default function PhoneWelcome() {
   const { t } = useTranslation()
   const setHasStarted = useSetAtom(hasStartedOnPhoneAtom)
@@ -22,7 +30,7 @@ export default function PhoneWelcome() {
 
   return (
     <PhoneFrame>
-      <div className={`absolute inset-0 overflow-x-hidden overflow-y-auto pt-[env(safe-area-inset-top)] ${styles.page}`}>
+      <div ref={keepScroll} className="welcome-page absolute inset-0 overflow-x-hidden overflow-y-auto pt-[env(safe-area-inset-top)]">
         <div className="mx-auto max-w-[30rem] px-5">
           <header className="flex h-[76px] items-center">
             <img src={logo} className="h-8 w-8" alt="" />
@@ -68,7 +76,7 @@ export default function PhoneWelcome() {
           {/* A picture of the practice. Whoever touches it wants to type. */}
           <div
             aria-hidden="true"
-            className={`mt-6 mb-[calc(1.25rem+env(safe-area-inset-bottom))] cursor-pointer overflow-hidden rounded-[28px] border border-border text-center shadow-lg select-none ${styles.card}`}
+            className="welcome-card mt-6 mb-[calc(1.25rem+env(safe-area-inset-bottom))] cursor-pointer overflow-hidden rounded-[28px] border border-border text-center shadow-lg select-none"
             onClick={start}
           >
             <p className="pt-8 font-mono text-[min(12.6vw,52px)] leading-[1.15] tracking-[0.02em] text-foreground/75">

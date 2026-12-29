@@ -28,6 +28,7 @@ import { dropFinishedChapterPlaces } from './utils/db/chapterPlaces'
 import { areResultsOpen } from './utils/openResults'
 import { loadPolyfills } from './utils/polyfills'
 import { isSupportLink } from './utils/supportLink'
+import { takeWelcome } from './utils/takeWelcome'
 import { REVIEW_PATH } from './utils/yearReview'
 import AutoSaveDialog from '@/components/BackupFolder/AutoSaveDialog'
 import AutoSaveWatcher from '@/components/BackupFolder/AutoSaveWatcher'
@@ -68,6 +69,8 @@ function Root() {
   const isPhone = useIsPhone()
   // For the styles of a phone, before the first paint.
   useLayoutEffect(() => void document.documentElement.classList.toggle('phone', isPhone), [isPhone])
+  // After the class above, and before the first paint of the app.
+  useLayoutEffect(takeWelcome, [])
   const isPhoneWidth = useIsPhoneWidth()
 
   return (

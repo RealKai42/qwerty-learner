@@ -27,6 +27,13 @@ const APP_PAGES = {
 
 const escapeAttribute = (text) => text.replace(/&/g, '&amp;').replace(/"/g, '&quot;')
 
+/** The first screen of a phone belongs to the address / only. */
+const removeWelcome = (indexHtml) => {
+  const html = indexHtml.replace(/<!-- welcome:[\s\S]*<!-- \/welcome -->/, '')
+  if (html === indexHtml) throw new Error('index.html has no first screen of a phone')
+  return html
+}
+
 const createAppPage = (indexHtml, name) => {
   const { title, description } = APP_PAGES[name]
   const replace = (html, pattern, value) => {
@@ -43,7 +50,7 @@ const createAppPage = (indexHtml, name) => {
       [new RegExp(`(<meta\\s+property="${prefix}:title"\\s+content=")[^"]*(")`), title],
       [new RegExp(`(<meta\\s+property="${prefix}:description"\\s+content=")[^"]*(")`), description],
     ]),
-  ].reduce((html, [pattern, value]) => replace(html, pattern, value), indexHtml)
+  ].reduce((html, [pattern, value]) => replace(html, pattern, value), removeWelcome(indexHtml))
 }
 
 const createSitemap = () => {

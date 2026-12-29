@@ -1,5 +1,8 @@
-/* The look of the introduction, so that the way there and back stays in one place. Its lights stand still here. */
-.page {
+/*
+ * The first screen of a first visit on a phone. index.html has it for the time before the app, and PhoneWelcome has it from then on.
+ * It has the look of the introduction, so that the way there and back stays in one place. Its lights stand still here.
+ */
+.welcome-page {
   --ground: var(--background);
   --light-left: rgb(129 140 248 / 0.34);
   --light-right: rgb(196 181 253 / 0.42);
@@ -10,13 +13,18 @@
     radial-gradient(85% 26rem at 98% 30rem, var(--light-right), transparent 72%), var(--ground);
 }
 
-:global(.dark) .page {
+.dark .welcome-page {
   --ground: #0c0e1c;
   --light-left: rgb(55 48 163 / 0.45);
   --light-right: rgb(91 33 182 / 0.42);
   --light-top: rgb(7 89 133 / 0.45);
 }
 
-.card {
+.welcome-card {
   background: var(--ground);
+}
+
+/* Only the script in index.html knows whether this is such a visit. */
+html.welcome #welcome {
+  display: block !important;
 }
