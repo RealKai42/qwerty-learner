@@ -81,8 +81,13 @@ test('every word list is complete, and leads to dictionaries that exist', async 
     // `undefined` is also a word for programmers.
     expect(html.split('id="words"')[0], path).not.toMatch(/undefined|NaN|\[object/)
     for (const [, id] of html.matchAll(/gallery\?dict=([^"]+)"/g)) expect(ids, path).toContain(decodeURIComponent(id))
-    // Every list leads to all others.
-    for (const other of lists.filter((other) => other !== path)) expect(html, path).toContain(`href="../${other.split('/')[2]}/"`)
+    // Every list leads to all others, also at the address without the slash at the end, where a server may give the same page.
+    const links = [...html.matchAll(/<a [^>]*href="(\.[^"]+)"/g)].map(([, href]) => href)
+    for (const address of [path, path.slice(0, -1)]) {
+      const targets = links.map((href) => new URL(href, `http://127.0.0.1${address}`).pathname)
+      expect(targets, address).toEqual(expect.arrayContaining(lists.filter((other) => other !== path)))
+      for (const target of targets) expect(['/', '/gallery', '/articles', '/about/', ...lists], address).toContain(target)
+    }
   }
   expect(titles.size).toBe(lists.length)
 })

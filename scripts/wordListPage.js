@@ -2,8 +2,10 @@
 // unlike the app, so it is written by a build and shares nothing with the app but the colors.
 const fs = require('fs')
 const path = require('path')
-const { listDictionaries, readJson, readWords } = require('./dictionaries')
+const { listDictionaries, loadSource, readJson, readWords } = require('./dictionaries')
 const { LIBRARY, OTHER_MEANINGS, PHRASES, pickExample } = require('./examples')
+
+const { stripPhoneticMarks } = loadSource('utils/phonetic.ts')
 
 const root = path.join(__dirname, '..')
 const SITE = 'https://qwerty.kaiyi.cool/'
@@ -185,6 +187,9 @@ const WORD_LISTS = {
 
 const addressOfDict = new Map(Object.entries(WORD_LISTS).map(([address, { dict }]) => [dict, address]))
 
+/** A server may give the same page without the slash at the end, so a link goes up to the root of the site first. */
+const toList = (address) => `../../wordlist/${address}/`
+
 /** Reads what every page needs once. A server for development reads it again after a restart. */
 let shared
 const readShared = () =>
@@ -251,7 +256,8 @@ html:not(.js) .jump{display:none}
 .chapter{margin-top:40px;content-visibility:auto;contain-intrinsic-size:auto 960px}
 .chapter ol{margin:8px 0 0;padding:0;list-style:none}
 .chapter li{display:grid;grid-template-columns:12em 15em 1fr;gap:0 16px;padding:9px 0;border-top:1px solid var(--border)}
-.chapter b{font-weight:600;overflow-wrap:anywhere}
+.chapter b{font-weight:600}
+.chapter b,.chapter .m{overflow-wrap:anywhere}
 .chapter i{color:var(--muted-foreground);font-style:normal;font-size:14px;line-height:26px}
 .chapter p{margin:4px 0 0;grid-column:3;font-size:14px;color:var(--muted-foreground)}
 .chapter p span{display:block}
@@ -312,7 +318,8 @@ if(saved==='true'||(saved!=='false'&&matchMedia('(prefers-color-scheme: dark)').
 })()
 `
 
-const toPhonetic = ({ usphone, ukphone }) => {
+const toPhonetic = (word) => {
+  const [usphone, ukphone] = [word.usphone, word.ukphone].map(stripPhoneticMarks)
   const phones =
     usphone && ukphone && usphone !== ukphone
       ? [`美 /${usphone}/`, `英 /${ukphone}/`]
@@ -368,12 +375,12 @@ ${items.map((word) => renderWord(word, hasExamples && index < CHAPTERS_WITH_EXAM
 
   const books = related.map((id) => {
     const { name, length, description } = getDictionary(id)
-    const href = addressOfDict.has(id) ? `../${addressOfDict.get(id)}/` : practice(id)
+    const href = addressOfDict.has(id) ? toList(addressOfDict.get(id)) : practice(id)
     return `<li><a href="${href}">${escapeHtml(name)}</a><span class="count">${length} 词</span><span class="about">${escapeHtml(description)}</span></li>`
   })
   const others = Object.entries(WORD_LISTS)
     .filter(([other]) => other !== address)
-    .map(([other, list]) => `<a href="../${other}/">${escapeHtml(list.exam)}</a>`)
+    .map(([other, list]) => `<a href="${toList(other)}">${escapeHtml(list.exam)}</a>`)
   const link = (id, text) => `<a href="https://tatoeba.org/zh-cn/sentences/show/${id}">${escapeHtml(text)}</a>`
   const credits = sources.map(
     ({ word, id, author, zhId, zhAuthor, edited }) =>
