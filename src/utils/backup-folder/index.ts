@@ -4,6 +4,7 @@ import type { DictRows, RecordCounts, SavedEnds } from './removed'
 import { RECORD_KINDS, countUpTo, forgetDictFloors, forgetFloors, readDictFloors, readFloors } from './removed'
 import type { BackupInfo } from '@/store/backupInfoAtom'
 import { readSettings } from '@/store/backupStateAtom'
+import { readRounds } from '@/store/clueGuessAtom'
 import { db } from '@/utils/db'
 import { articleDB } from '@/utils/db/articles'
 import { describeCustomDicts } from '@/utils/db/custom-dict-db'
@@ -235,13 +236,18 @@ async function describeRecords(): Promise<{
   ])
   // When these can't be read, nothing is written: a file without them would look like a whole one.
   const { note, rows: dictRows } = await describeCustomDicts()
-  const changing = [lastWord, articlePlaces, places, readSettings(), dictRows, note].map((value) => hash(JSON.stringify(value) ?? ''))
+  const clueRounds = readRounds()
+  const changing = [lastWord, articlePlaces, places, readSettings(), dictRows, note, clueRounds].map((value) =>
+    hash(JSON.stringify(value) ?? ''),
+  )
   return {
     description: [words, chapters, reviews, sentences, articles, texts, savedWords, knownWords, ...changing].join(','),
     counts: { words, chapters, sentences, articles },
     ends,
     dictRows,
-    isEmpty: words + chapters + reviews + sentences + articles + texts + savedWords + knownWords + Object.keys(dictRows).length === 0,
+    isEmpty:
+      words + chapters + reviews + sentences + articles + texts + savedWords + knownWords === 0 &&
+      Object.keys(dictRows).length + Object.keys(clueRounds).length === 0,
   }
 }
 
