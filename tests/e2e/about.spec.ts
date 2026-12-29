@@ -374,6 +374,33 @@ test('a phone without Chinese starts in Chinese', async ({ browser }) => {
   await expect(page).toHaveURL(/4173\/$/)
 })
 
+test.describe('in a browser in English', () => {
+  test.use({ locale: 'en-US' })
+
+  test('the introduction is in Chinese until the visitor changes it', async ({ page }) => {
+    await page.goto('/about/')
+    await expect(heading(page)).toBeVisible()
+    await expect(page.locator('html')).toHaveAttribute('lang', 'zh-Hans')
+    await page.getByRole('banner').getByRole('button', { name: 'English' }).click()
+    await expect(englishHeading(page)).toBeVisible()
+    await page.reload()
+    await expect(englishHeading(page)).toBeVisible()
+  })
+})
+
+test('the figures lead to where they come from', async ({ page }) => {
+  await page.goto('/about/')
+  const main = page.getByRole('main')
+  await expect(main.getByRole('link', { name: 'VS Code 五星评价' })).toHaveAttribute(
+    'href',
+    /^https:\/\/marketplace\.visualstudio\.com\/items\?itemName=Kaiyi\.qwerty-learner$/,
+  )
+  for (const name of ['GitHub Star', 'GitHub Fork'])
+    await expect(main.getByRole('link', { name })).toHaveAttribute('href', 'https://github.com/RealKai42/qwerty-learner')
+  // Words for people, and nothing that asks a search engine for stars.
+  expect(await page.content()).not.toMatch(/aggregateRating|ratingValue/i)
+})
+
 test('the introduction and the practice share the language', async ({ page }) => {
   await page.goto('/')
   await page.getByRole('button', { name: '关于 Qwerty Learner' }).click()
