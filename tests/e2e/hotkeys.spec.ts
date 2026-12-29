@@ -2,7 +2,7 @@ import { type Page, expect, readWord, test } from './setup'
 
 async function openHotkeySettings(page: Page) {
   await page.goto('/')
-  await page.getByTitle('打开设置对话框').click()
+  await page.getByRole('button', { name: '打开设置对话框' }).click()
   await page.getByRole('tab', { name: '快捷键' }).click()
 }
 

@@ -332,3 +332,91 @@ test('a dictionary is found by the words of the description it had', async ({ pa
     await expect(page.getByRole('button', { name: new RegExp(`^${name}`) }).first(), query).toBeVisible()
   }
 })
+
+const getNameLeft = (page: Page) =>
+  page.evaluate(() =>
+    ['时间', '输入数', 'WPM', '正确数', '正确率'].map((name) => {
+      const element = [...document.querySelectorAll('span')].find((span) => span.textContent === name)
+      return element?.getBoundingClientRect().left ?? 0
+    }),
+  )
+
+test('the numbers below the word stay in their places, and fit each other after every key', async ({ page }) => {
+  await start(page)
+  const before = await getNameLeft(page)
+  const readNumber = async (name: string) =>
+    Number.parseInt(await page.getByText(name, { exact: true }).evaluate((element) => element.previousElementSibling?.textContent ?? ''))
+
+  // The accuracy does not wait for the next second.
+  await page.keyboard.press('x')
+  await expect.poll(() => readNumber('输入数')).toBe(1)
+  expect([await readNumber('正确数'), await readNumber('正确率')]).toEqual([0, 0])
+  await page.waitForTimeout(500)
+  for (const word of ['cancel', 'explosive']) await type(page, word)
+  await expect.poll(() => readNumber('输入数')).toBe(16)
+  expect([await readNumber('正确数'), await readNumber('正确率')]).toEqual([15, 94])
+  const after = await getNameLeft(page)
+  after.forEach((left, i) => expect(Math.abs(left - before[i])).toBeLessThan(0.5))
+})
+
+test('what comes up beside the word leaves the word and the progress in view', async ({ page }) => {
+  await page.setViewportSize({ width: 1366, height: 620 })
+  await start(page)
+  const word = (await page.locator('.tooltip-info').boundingBox())!
+  for (const name of ['播放发音', '加入生词本', '标为熟悉']) {
+    await page.getByRole('button', { name }).first().hover()
+    await expect(page.locator('.tooltip')).toBeVisible()
+    expect((await page.locator('.tooltip').boundingBox())!.y).toBeGreaterThan(word.y + word.height)
+    await page.mouse.move(5, 300)
+    await expect(page.locator('.tooltip')).toHaveCount(0)
+  }
+
+  await page.getByRole('button', { name: '标为熟悉' }).click()
+  const undo = page.getByRole('button', { name: '撤销' }).locator('..')
+  await expect(undo).toBeVisible()
+  await expect
+    .poll(async () => {
+      const bar = (await undo.boundingBox())!
+      const progress = (await page.locator('.max-w-lg.bg-border').boundingBox())!
+      return progress.y - bar.y - bar.height
+    })
+    .toBeGreaterThanOrEqual(12)
+  // The notes come up in the same place.
+  await page.keyboard.down('Tab')
+  await expect(undo).toBeHidden()
+  await page.keyboard.up('Tab')
+  await expect(undo).toBeVisible()
+})
+
+test('Esc closes a window or a page at once while the tooltip of its button is on show', async ({ page }) => {
+  await page.goto('/gallery')
+  await page
+    .getByRole('button', { name: /^CET-4/ })
+    .first()
+    .click()
+  const dialog = page.getByRole('dialog')
+  await dialog.getByRole('button', { name: '关闭' }).hover()
+  await expect(page.locator('.tooltip')).toHaveText('关闭Esc')
+  await page.keyboard.press('Escape')
+  await expect(dialog).toBeHidden()
+
+  await page.getByRole('button', { name: '返回练习' }).hover()
+  await expect(page.locator('.tooltip')).toHaveText('返回练习Esc')
+  await page.keyboard.press('Escape')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+})
+
+test('the chapters of a dictionary end where the button above them does', async ({ page }) => {
+  await page.goto('/gallery')
+  await page
+    .getByRole('button', { name: /^CET-4/ })
+    .first()
+    .click()
+  const dialog = page.getByRole('dialog')
+  const right = async (name: string) => {
+    const box = (await dialog.getByRole('button', { name, exact: true }).boundingBox())!
+    return box.x + box.width
+  }
+  await expect(dialog.getByRole('button', { name: '第 5 章', exact: true })).toBeVisible()
+  await expect.poll(async () => Math.abs((await right('第 5 章')) - (await right('开始练习')))).toBeLessThan(1)
+})
