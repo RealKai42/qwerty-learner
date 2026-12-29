@@ -19,6 +19,8 @@ const ROUNDS_KEY = 'clueGuessRounds'
 const storage = createSafeJSONStorage<unknown>()
 /** The results as they are saved now. An atom that no page shows does not hear what another tab has saved. */
 export const readRounds = () => parseRounds(storage.getItem(ROUNDS_KEY, {}))
+/** How many words were guessed in this browser. */
+export const countGuesses = () => Object.values(readRounds()).flat().length
 const storedRoundsAtom = atomWithSafeStorage<unknown>(ROUNDS_KEY, readStoredValue<unknown>(ROUNDS_KEY, {}))
 
 /**
