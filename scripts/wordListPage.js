@@ -11,7 +11,7 @@ const root = path.join(__dirname, '..')
 const SITE = 'https://qwerty.kaiyi.cool/'
 /** The same as CHAPTER_LENGTH in src/constants. */
 const CHAPTER_LENGTH = 20
-/** The chapters with example sentences. The rest are in the practice. */
+/** The chapters with example sentences, where a list says nothing else. The rest are in the practice. */
 const CHAPTERS_WITH_EXAMPLES = 5
 
 /**
@@ -23,6 +23,7 @@ const WORD_LISTS = {
   cet4: {
     dict: 'cet4',
     exam: '四级',
+    chaptersWithExamples: Infinity,
     title: '大学英语四级单词表（CET-4）',
     introduction: '四级常考词，顺序打乱，不含 the、school 这类基础词。',
     outline: 'cet4-outline',
@@ -31,6 +32,7 @@ const WORD_LISTS = {
   cet6: {
     dict: 'cet6',
     exam: '六级',
+    chaptersWithExamples: Infinity,
     title: '大学英语六级单词表（CET-6）',
     introduction: '六级常考词，顺序打乱，近一半和四级单词表重复。',
     outline: 'cet6-outline',
@@ -69,7 +71,7 @@ const WORD_LISTS = {
     title: '考研英语熟词僻义表',
     introduction: '词都认识，这里写的是它们在考研里常考的另一个意思，按字母排列。',
     // The sentences of the library are about the common meaning.
-    hasExamples: false,
+    chaptersWithExamples: 0,
     related: ['kaoyan', 'kaoyan-phrases', 'kaoyan-outline'],
   },
   tem4: {
@@ -234,7 +236,12 @@ h1{margin:8px 0 0;font-size:34px;line-height:1.25;letter-spacing:-.01em;text-wra
 h2{margin:0;font-size:20px;line-height:1.4}
 h1 span,.chapter i span{display:inline-block}
 .lead{max-width:40em;margin:12px 0 0;color:var(--muted-foreground);text-wrap:pretty}
-.go{display:inline-flex;align-items:center;height:40px;margin:24px 0 0;padding:0 20px;border-radius:8px;background:linear-gradient(to bottom,rgb(255 255 255/.1),transparent 60%) var(--primary);box-shadow:inset 0 1px 0 var(--key-light),inset 0 -2px 0 var(--key-shade),0 1px 2px var(--shadow-far);color:var(--primary-foreground);font-size:15px;font-weight:500;text-decoration:none}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:24px 0 0}
+.actions button{display:none;height:40px;padding:0 14px;border:0;border-radius:8px;background:none;color:var(--secondary-foreground);font:inherit;font-size:15px;cursor:pointer}
+.actions button:hover{background:var(--accent)}
+.actions button:active{background:var(--accent-press)}
+.js .actions button{display:block}
+.go{display:inline-flex;align-items:center;height:40px;padding:0 20px;border-radius:8px;background:linear-gradient(to bottom,rgb(255 255 255/.1),transparent 60%) var(--primary);box-shadow:inset 0 1px 0 var(--key-light),inset 0 -2px 0 var(--key-shade),0 1px 2px var(--shadow-far);color:var(--primary-foreground);font-size:15px;font-weight:500;text-decoration:none}
 .go:hover{background-color:var(--primary-hover)}
 .go:active{translate:0 1px}
 section{margin-top:48px}
@@ -273,7 +280,7 @@ footer a{color:inherit}
 @media (max-width:760px){
 h1{font-size:27px}
 header.wrap{gap:18px}
-.go{height:44px}
+.go,.actions button{height:44px}
 .books li{grid-template-columns:1fr auto}
 .books .about{grid-column:1/-1}
 .tools .wrap{justify-content:space-between;gap:8px}
@@ -284,7 +291,26 @@ header.wrap{gap:18px}
 .chapter li{grid-template-columns:auto 1fr;gap:0 12px}
 .chapter .m,.chapter p{grid-column:1/-1}
 }
-@media print{header,.tools,.go,footer,.crumbs{display:none!important}.chapter{content-visibility:visible}}
+@page{margin:14mm 12mm}
+@media print{
+header,.tools,.actions,.lead,footer,.crumbs,section:not(.chapter),details,.note{display:none!important}
+body{font-size:9.5pt;line-height:1.4}
+.wrap{max-width:none;padding:0}
+h1{font-size:18pt}
+#words{columns:2;column-gap:8mm;margin-top:10pt}
+.chapter{margin:0 0 8pt;content-visibility:visible}
+.chapter h2{font-size:11pt;break-after:avoid}
+.chapter ol{margin-top:2pt}
+.chapter li{display:block;padding:2.5pt 0;break-inside:avoid}
+.chapter i{margin:0 5pt;font-size:8pt;line-height:inherit}
+.chapter p{display:none}
+.cover-meaning .m,.cover-word .w{background:none}
+.cover-word .chapter li{display:grid;grid-template-columns:9em 1fr;gap:0 8pt}
+.cover-word .chapter li>*{grid-column:2;margin:0}
+.cover-word .chapter li>.w{grid-column:1;grid-row:1/3;border-bottom:1px solid #999;border-radius:0}
+.cover-meaning .chapter li{border-top:0}
+.cover-meaning .m{display:block;border-bottom:1px solid #999;border-radius:0}
+}
 `
 
 /** Covers one side of the list, and leads to a chapter. The page is complete without it. */
@@ -304,6 +330,34 @@ if(item&&covered&&event.target.closest(covered))item.querySelectorAll(covered).f
 })
 d.querySelector('.jump select').addEventListener('change',function(event){
 if(event.target.value)location.hash='chapter-'+event.target.value
+})
+d.getElementById('print').addEventListener('click',function(){print()})
+var wasDark=false
+addEventListener('beforeprint',function(){wasDark=root.classList.contains('dark');root.classList.remove('dark')})
+addEventListener('afterprint',function(){if(wasDark)root.classList.add('dark')})
+d.getElementById('download').addEventListener('click',function(){
+var rows=[['章','单词','音标','释义','例句','例句翻译']]
+list.querySelectorAll('.chapter').forEach(function(chapter,index){
+chapter.querySelectorAll('li').forEach(function(item){
+rows.push([index+1].concat(['b','i','li>.m','p .w','p .m'].map(function(part){
+var found=item.querySelector(part)
+return found?found.textContent.replace(/\\s+/g,' ').trim():''
+})))
+})
+})
+var used=rows[0].map(function(_,column){return rows.slice(1).some(function(row){return row[column]})})
+var text=rows.map(function(row){
+return row.filter(function(_,column){return used[column]}).map(function(value){
+value=String(value)
+if(/^[=+@-]/.test(value))value=' '+value
+return '"'+value.replace(/"/g,'""')+'"'
+}).join(',')
+}).join('\\r\\n')
+var link=d.createElement('a')
+link.href=URL.createObjectURL(new Blob(['\\ufeff'+text],{type:'text/csv;charset=utf-8'}))
+link.download=d.querySelector('h1').textContent+'.csv'
+link.click()
+setTimeout(function(){URL.revokeObjectURL(link.href)},60000)
 })
 })(document)
 `
@@ -328,7 +382,17 @@ const toPhonetic = (word) => {
 }
 
 const createWordListPage = (address) => {
-  const { dict: dictId, exam, heading, title, introduction, outline, related, isPhrases = false, hasExamples = true } = WORD_LISTS[address]
+  const {
+    dict: dictId,
+    exam,
+    heading,
+    title,
+    introduction,
+    outline,
+    related,
+    isPhrases = false,
+    chaptersWithExamples = CHAPTERS_WITH_EXAMPLES,
+  } = WORD_LISTS[address]
   const { dictionaries, examples, colors } = readShared()
   const getDictionary = (id) => {
     const dictionary = dictionaries.get(id)
@@ -345,16 +409,6 @@ const createWordListPage = (address) => {
   const missing = words.filter((word) => !toPhonetic(word)).length
   /** Most phrases have no phonetics. */
   const hasPhonetics = missing < words.length / 4
-  const content = hasPhonetics ? '音标和中文释义' : '中文释义'
-  const description = `${title}：${count}，附${content}，分成 ${chapterCount} 章，可以遮住释义或${item}自测，也可以直接打字练习。免费，不用注册。`
-  const createLead = () => {
-    const text = `一共 ${count}，${missing ? '附' : '每个都有'}${content}，分成 ${chapterCount} 章。${escapeHtml(introduction)}`
-    if (!outline) return text
-    const outlineWords = new Set(readWords(getDictionary(outline).url).map(({ name }) => name))
-    const inOutline = words.filter(({ name }) => outlineWords.has(name)).length
-    return `${text}其中 ${inOutline} 个也在<a href="${practice(outline)}">${escapeHtml(getDictionary(outline).name)}</a>里。`
-  }
-
   const sources = []
   let exampleCount = 0
   const renderExample = (word) => {
@@ -369,9 +423,21 @@ const createWordListPage = (address) => {
   const chapters = Array.from({ length: chapterCount }, (_, index) => {
     const items = words.slice(index * CHAPTER_LENGTH, (index + 1) * CHAPTER_LENGTH)
     return `<section class="chapter" id="chapter-${index + 1}"><h2>第 ${index + 1} 章</h2><ol>
-${items.map((word) => renderWord(word, hasExamples && index < CHAPTERS_WITH_EXAMPLES)).join('\n')}
+${items.map((word) => renderWord(word, index < chaptersWithExamples)).join('\n')}
 </ol></section>`
   })
+
+  const hasAllExamples = exampleCount === words.length
+  const parts = [hasPhonetics && '音标', '中文释义', hasAllExamples && '例句'].filter(Boolean)
+  const content = parts.length > 1 ? `${parts.slice(0, -1).join('、')}和${parts.at(-1)}` : parts[0]
+  const description = `${title}：${count}，附${content}，分成 ${chapterCount} 章，可以遮住释义或${item}自测、打印、下载，也可以直接打字练习。免费，不用注册。`
+  const createLead = () => {
+    const text = `一共 ${count}，${missing ? '附' : '每个都有'}${content}，分成 ${chapterCount} 章。${escapeHtml(introduction)}`
+    if (!outline) return text
+    const outlineWords = new Set(readWords(getDictionary(outline).url).map(({ name }) => name))
+    const inOutline = words.filter(({ name }) => outlineWords.has(name)).length
+    return `${text}其中 ${inOutline} 个也在<a href="${practice(outline)}">${escapeHtml(getDictionary(outline).name)}</a>里。`
+  }
 
   const books = related.map((id) => {
     const { name, length, description } = getDictionary(id)
@@ -388,15 +454,16 @@ ${items.map((word) => renderWord(word, hasExamples && index < CHAPTERS_WITH_EXAM
         edited ? '，有修改' : ''
       }</li>`,
   )
+  const place = hasAllExamples ? '' : `前 ${chaptersWithExamples} 章的`
   const examplesNote = sources.length
     ? `<details><summary>例句来源</summary>
-<p>前 ${CHAPTERS_WITH_EXAMPLES} 章的例句，下面列出的来自 Tatoeba（CC BY 2.0 FR），其余由 AI 生成。</p>
+<p>${place}例句，下面列出的来自 Tatoeba（CC BY 2.0 FR），其余由 AI 生成。</p>
 <ul>
 ${credits.join('\n')}
 </ul>
 </details>`
     : exampleCount
-      ? `<p class="note">前 ${CHAPTERS_WITH_EXAMPLES} 章的例句由 AI 生成。</p>`
+      ? `<p class="note">${place}例句由 AI 生成。</p>`
       : ''
   const breadcrumbs = {
     '@context': 'https://schema.org',
@@ -413,7 +480,7 @@ ${credits.join('\n')}
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>${escapeHtml(title)}：${count}，带${hasPhonetics ? '音标和释义' : '释义'} · Qwerty Learner</title>
+<title>${escapeHtml(title)}可打印下载：${count}，带${content.replace('中文', '')} · Qwerty Learner</title>
 <meta name="description" content="${escapeHtml(description)}" />
 <link rel="canonical" href="${url}" />
 <meta property="og:type" content="website" />
@@ -441,9 +508,9 @@ ${credits.join('\n')}
 <main>
 <div class="wrap">
 <nav class="crumbs" aria-label="当前位置"><a href="../../gallery">词库</a> / ${escapeHtml(exam)}</nav>
-<h1>${title.replace(/（.*）$/, '<span>$&</span>')}</h1>
+<h1>${title.replace(/（.*）$|单词表|词组表|熟词僻义表/g, '<span>$&</span>')}</h1>
 <p class="lead">${createLead()}</p>
-<a class="go" href="${practice(dictId)}">打字练这本词典</a>
+<p class="actions"><a class="go" href="${practice(dictId)}">打字练这本词典</a><button type="button" id="print">打印</button><button type="button" id="download">下载表格</button></p>
 <section>
 <h2>${escapeHtml(heading ?? `${exam}还有这几本`)}</h2>
 <ul class="books">
