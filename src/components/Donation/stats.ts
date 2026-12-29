@@ -3,6 +3,7 @@ import type { Article, Results } from '@/pages/Articles/article'
 import type { Session } from '@/pages/Sentence/session'
 import { getItems } from '@/pages/Sentence/session'
 import { getTotals } from '@/pages/Sentence/totals'
+import { getAccuracy } from '@/pages/Typing/store'
 import type { TypingState } from '@/pages/Typing/store/type'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { Dictionary } from '@/typings'
@@ -62,7 +63,7 @@ export async function readChapterResult(
     words: words.length,
     practicedWords: userInputLogs.filter((log) => log.correctCount > 0 || log.wrongCount > 0).length,
     wrongWords: userInputLogs.filter((log) => log.wrongCount > 0).length,
-    accuracy: state.timerData.accuracy,
+    accuracy: getAccuracy(state.chapterData),
     wpm: state.timerData.wpm,
   }
   if (isReview) return result

@@ -238,6 +238,29 @@ test('a backup has the words that were guessed in another tab', async ({ page, c
   await expect(page.getByText(/每日五词的成绩会多/)).toHaveCount(0)
 })
 
+test('what was guessed in another tab is not asked again', async ({ page, context }) => {
+  await open(page, '/')
+  await expect(page.getByText('按任意键开始')).toBeVisible()
+  const other = await context.newPage()
+  await open(other)
+  await play(other, FIRST.slice(0, 2))
+  await expect(other.getByText('3 / 5')).toBeVisible()
+
+  // Without loading the page again.
+  const link = page.getByRole('link', { name: '每日五词' })
+  await link.click()
+  await expect(page.getByText('3 / 5')).toBeVisible()
+  await expect(gap(page)).toHaveText(`${FIRST[2].length} 个字母的空 ${FIRST[2][0]}`)
+  await page.keyboard.press('Escape')
+  await expect(page).not.toHaveURL(/daily-words/)
+
+  await play(other, FIRST.slice(2))
+  await expect(results(other)).toBeVisible()
+  await link.click()
+  await expect(results(page)).toBeVisible()
+  await expect(page.getByRole('listitem').filter({ hasText: FIRST[4] })).toBeVisible()
+})
+
 test('the questions are downloaded only by this page', async ({ page }) => {
   const files: string[] = []
   page.on('request', (request) => files.push(new URL(request.url()).pathname))
@@ -316,3 +339,49 @@ test.describe('on a phone', () => {
     })
   }
 })
+
+test('a round that was changed to another tier at once counts for that tier', async ({ page }) => {
+  await open(page)
+  await page.getByRole('radio', { name: '挑战' }).click()
+  await play(page, FIRST)
+  await expect(results(page)).toHaveText('猜出 5 个')
+  await expect(page.getByText(/^挑战，/)).toBeVisible()
+})
+
+for (const [name, size, isPhone] of [
+  ['a low window', { width: 1280, height: 640 }, false],
+  ['a phone', { width: 390, height: 664 }, true],
+] as const) {
+  test.describe(`in ${name}`, () => {
+    if (isPhone) test.use(PHONE_OPTIONS)
+
+    test('a hint only adds below, and the Chinese stays on the ground of the gaps', async ({ page }) => {
+      if (isPhone) await emulatePhone(page)
+      else await page.setViewportSize(size)
+      // Its Chinese is longer than the gaps are wide.
+      const day = bank.daily.findIndex((words) => words[0] === 'invade')
+      await page.clock.setFixedTime(new Date(FIRST_DAY.getTime() + day * 24 * 60 * 60 * 1000))
+      await setBefore(page, { clueGuessTier: 'hard' })
+      await page.goto('/daily-words')
+      const top = async () => (await page.getByTestId('gap').first().locator('xpath=../..').boundingBox())?.y ?? 0
+      await expect(page.getByTestId('gap')).toHaveCount(1)
+      const before = await top()
+      for (const name of ['再看一条', '再看一条', '看例句', '看中文和首字母', '给一半字母', '看答案']) {
+        await page.getByRole('button', { name }).click()
+        // It takes a moment to come in.
+        await expect.poll(async () => Math.abs((await top()) - before), name).toBeLessThan(8)
+      }
+      const outside = await page.getByTestId('clue-translation').evaluateAll(
+        (lines) =>
+          lines.filter((line) => {
+            const range = document.createRange()
+            range.selectNodeContents(line)
+            const text = range.getBoundingClientRect()
+            const ground = line.getBoundingClientRect()
+            return text.left < ground.left + 5 || text.right > ground.right - 5
+          }).length,
+      )
+      expect(outside).toBe(0)
+    })
+  })
+}

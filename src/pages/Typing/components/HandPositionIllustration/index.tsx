@@ -6,7 +6,7 @@ export default function HandPositionIllustration({ isOpen, onClose }: { isOpen: 
   const { t } = useTranslation()
   return (
     <Dialog open={isOpen} onOpenChange={(isOpen) => !isOpen && onClose()}>
-      <DialogContent className="max-w-176" initialFocus="window" closeLabel={t('common.closeDialog')} closeClassName="top-4 right-4">
+      <DialogContent className="max-w-176" initialFocus="window" closeLabel={t('common.closeDialog')} closeClassName="top-5 right-5">
         <DialogTitle className="text-center">{t('header.fingerPositionTitle')}</DialogTitle>
         {/* The hands in the picture fade into white, so it keeps a white ground in the dark. */}
         <div className="mt-6 dark:rounded-lg dark:bg-white dark:p-4">

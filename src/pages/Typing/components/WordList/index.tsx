@@ -5,6 +5,7 @@ import WordRow, { getWrittenWord } from './WordRow'
 import { useLoadPastRecords, useOftenWrong } from './useOftenWrong'
 import Drawer from '@/components/Drawer'
 import { SidebarButton } from '@/components/PracticeSidebar'
+import Tooltip from '@/components/Tooltip'
 import { DialogTitle } from '@/components/ui/dialog'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { useStableCallback } from '@/hooks/useStableCallback'
@@ -60,15 +61,11 @@ export default function WordList({ skippedCount, emptyText }: WordListProps) {
       <Drawer open={isOpen} onClose={closeModal} initialFocus={focusRef}>
         <DialogTitle className="flex items-center justify-between py-3 pr-3 pl-5">
           {title}
-          <button
-            type="button"
-            onClick={closeModal}
-            aria-label={t('header.closeWordList')}
-            title={t('hotkeys.tooltip', { text: t('common.close'), key: 'Esc' })}
-            className={ICON_BUTTON}
-          >
-            <IconX className="h-5 w-5" />
-          </button>
+          <Tooltip content={t('common.close')} hotkey="esc" placement="bottom">
+            <button type="button" onClick={closeModal} aria-label={t('header.closeWordList')} className={ICON_BUTTON}>
+              <IconX className="h-5 w-5" />
+            </button>
+          </Tooltip>
         </DialogTitle>
         <List skippedCount={skippedCount} emptyText={emptyText} focusRef={focusRef} />
       </Drawer>

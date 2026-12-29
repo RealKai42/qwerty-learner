@@ -77,7 +77,7 @@ export default function ShelfBrowser({ position, onChangePosition, ...listProps 
         value={`${position.tab}`}
         onValueChange={(tab) => onChangePosition({ tab: Number(tab), shelf: 0 })}
         aria-label={t('gallery.tabs')}
-        className="relative flex w-full scrollbar-none gap-5 overflow-x-auto border-b border-border lg:gap-6"
+        className="relative flex scrollbar-none gap-5 overflow-x-auto border-b border-border lg:gap-6 phone:-mx-column phone:overscroll-x-contain phone:px-column"
       >
         {arrangedTabs.map(({ name, icon }, index) => {
           const Icon = ICONS[icon]
@@ -105,7 +105,7 @@ export default function ShelfBrowser({ position, onChangePosition, ...listProps 
           value={`${position.shelf}`}
           onValueChange={(shelf) => onChangePosition({ ...position, shelf: Number(shelf) })}
           aria-label={t('gallery.shelves')}
-          className="-mx-2.5 mt-4 flex scrollbar-none flex-wrap gap-1 phone:mt-2 phone:flex-nowrap phone:overflow-x-auto"
+          className="-mx-2.5 mt-4 flex scrollbar-none flex-wrap gap-1 phone:-mx-column phone:mt-2 phone:flex-nowrap phone:overflow-x-auto phone:overscroll-x-contain phone:px-[calc(var(--column)-0.25rem)]"
         >
           {shelves.map(({ name }, index) => (
             <RadioGroup.Item

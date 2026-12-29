@@ -170,7 +170,6 @@ function SidebarLink({ to, Icon, text, label, current, isNew = false, state, pre
       to={to}
       state={state}
       aria-label={label}
-      title={label}
       aria-current={current}
       // Without a connection, the page is loaded again when it is opened.
       onPointerEnter={() => preload?.().catch(() => undefined)}
@@ -200,7 +199,7 @@ type SidebarButtonProps = {
 
 export function SidebarButton({ Icon, text, label, onClick }: SidebarButtonProps) {
   return (
-    <button type="button" aria-label={label} title={label} onClick={onClick} className={`${ITEM} ${ITEM_OFF}`}>
+    <button type="button" aria-label={label} onClick={onClick} className={`${ITEM} ${ITEM_OFF}`}>
       <Icon className={ICON} />
       <span>{text}</span>
     </button>

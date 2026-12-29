@@ -19,10 +19,11 @@ export default function TodaysReview({ room }: { room: number }) {
   if (count === 0 || dictId === DAILY_REVIEW_ID || isMissedPractice) return null
 
   return (
+    // Nearer to the words at the top than to the word to type, which is what the eye is on.
     // A low screen has no room for it above the word. It takes the place of the words at the top until the typing begins.
     <div
       className={`absolute inset-x-0 z-10 flex justify-center ${
-        room >= HEIGHT ? 'top-1/2 -translate-y-1/2' : 'bottom-full bg-white dark:bg-gray-900'
+        room >= HEIGHT ? 'top-1/2 -mt-2 -translate-y-1/2' : 'bottom-full bg-white dark:bg-gray-900'
       }`}
     >
       <button

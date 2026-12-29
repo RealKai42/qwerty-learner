@@ -6,6 +6,7 @@ import KnownWord from './KnownWord'
 import Letter from './Letter'
 import Notation from './Notation'
 import SaveWord from './SaveWord'
+import { BELOW_WORD } from './belowWord'
 import style from './index.module.css'
 import { initialWordState } from './type'
 import type { WordState } from './type'
@@ -774,6 +775,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
               label={t('common.playPronunciation')}
               tooltip={t('common.playPronunciation')}
               hotkey={hotkeyConfig.pronounce}
+              tooltipPlace={BELOW_WORD}
               className={ICON_BUTTON}
               iconClassName="h-[18px] w-[18px]"
             />

@@ -1,5 +1,6 @@
 import ImportHint from './phone/ImportHint'
 import { PHONE_ICON_BUTTON } from './phone/styles'
+import Tooltip from '@/components/Tooltip'
 import type { EmptyArtKind } from '@/components/emptyArt'
 import { drawEmptyArt } from '@/components/emptyArt'
 import { Button } from '@/components/ui/button'
@@ -65,15 +66,11 @@ export default function PageFrame({ title, tabTitle = title, meta, actions, side
           {actions}
           {sideAction}
           {mainAction}
-          <button
-            type="button"
-            aria-label={t('common.backToPractice')}
-            title={t('hotkeys.tooltip', { text: t('common.backToPractice'), key: 'Esc' })}
-            onClick={onClose}
-            className={`ml-1 ${ICON_BUTTON}`}
-          >
-            <IconX className="h-5 w-5" />
-          </button>
+          <Tooltip content={t('common.backToPractice')} hotkey="esc" placement="bottom" className="ml-1">
+            <button type="button" aria-label={t('common.backToPractice')} onClick={onClose} className={ICON_BUTTON}>
+              <IconX className="h-5 w-5" />
+            </button>
+          </Tooltip>
         </div>
       </header>
       {children}

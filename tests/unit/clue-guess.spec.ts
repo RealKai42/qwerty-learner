@@ -155,6 +155,22 @@ test.describe('the guessing', () => {
     expect(changeTier(game, 'hard').easiestTier).toBe('easy')
   })
 
+  test('before the first hint or guess, another tier is only a choice, and the word counts for the one that was chosen', () => {
+    const chosen = changeTier(changeTier(start('standard'), 'easy'), 'hard')
+    expect(toResult(chosen)).toMatchObject({ tier: 'hard', hints: 0 })
+
+    // A slip costs no hint, but it is a guess.
+    const slip = submit(Array.from('ontracy').reduce(typeLetter, start('standard')))
+    expect([slip.feedback?.kind, countHints(slip)]).toEqual(['spelling', 0])
+    expect(changeTier(slip, 'hard').easiestTier).toBe('standard')
+    expect(changeTier(changeTier(changeTier(slip, 'hard'), 'standard'), 'hard').easiestTier).toBe('standard')
+
+    const wrong = choose(start('easy'), contract.options[0])
+    expect(changeTier(wrong, 'hard').easiestTier).toBe('easy')
+    // Nothing was done on the easier tier after a hint on the harder one, but its help was there.
+    expect(changeTier(changeTier(takeHint(start('hard')), 'easy'), 'hard').easiestTier).toBe('easy')
+  })
+
   test('suggests another tier only when it was very easy or hard', () => {
     const round = (guessed: number, hints: number, tier: Tier) =>
       Array.from({ length: 5 }, (_, i) => ({ word: `${i}`, isGuessed: i < guessed, hints: i === 0 ? hints : 0, tier }))

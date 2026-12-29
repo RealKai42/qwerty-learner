@@ -1,3 +1,4 @@
+import Tooltip from '@/components/Tooltip'
 import { FOCUS_RING, ICON_BUTTON, ROW_ICON_BUTTON } from '@/components/ui/styles'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { generateWordSoundSrc } from '@/hooks/usePronunciation'
@@ -120,28 +121,22 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
           ) : (
             <span className="min-w-0 font-mono text-base wrap-break-word text-foreground">{name}</span>
           )}
-          <button
-            type="button"
-            onClick={play}
-            aria-label={t('wordBook.playWord', { word })}
-            title={t('common.playPronunciation')}
-            className={`relative ${ROW_ICON_BUTTON}`}
-          >
-            <IconVolume className="h-[18px] w-[18px]" />
-          </button>
+          <Tooltip content={t('common.playPronunciation')}>
+            <button type="button" onClick={play} aria-label={t('wordBook.playWord', { word })} className={ROW_ICON_BUTTON}>
+              <IconVolume className="h-[18px] w-[18px]" />
+            </button>
+          </Tooltip>
         </span>
-        <span className="line-clamp-2 min-w-0 flex-1 text-sm wrap-break-word text-secondary-foreground">{meaning}</span>
-        <span className="line-clamp-2 w-36 shrink-0 text-right text-sm text-muted-foreground max-lg:w-24 max-md:hidden">{note}</span>
+        <span className="line-clamp-2 min-w-0 flex-1 text-sm text-pretty wrap-break-word text-secondary-foreground">{meaning}</span>
+        <span className="line-clamp-2 max-w-44 shrink-0 text-right text-sm text-pretty text-muted-foreground max-lg:max-w-24 max-md:hidden">
+          {note}
+        </span>
         <span className="w-24 shrink-0 text-right text-sm text-muted-foreground tabular-nums">{value}</span>
-        <button
-          type="button"
-          onClick={remove.onClick}
-          aria-label={remove.label}
-          title={remove.title}
-          className={`relative ${ROW_ICON_BUTTON}`}
-        >
-          <IconTrash className="h-[18px] w-[18px]" />
-        </button>
+        <Tooltip content={remove.title}>
+          <button type="button" onClick={remove.onClick} aria-label={remove.label} className={ROW_ICON_BUTTON}>
+            <IconTrash className="h-[18px] w-[18px]" />
+          </button>
+        </Tooltip>
       </div>
     </li>
   )

@@ -119,9 +119,11 @@ function Example({ word, words, showTrans, isWordHidden, onHide, onLook }: Examp
           <div className="absolute -top-0.5 -right-10 opacity-0 transition-opacity group-hover:opacity-100 focus-within:opacity-100 [@media(hover:none)]:opacity-100">
             {/* Reaches over the gap, so that the pointer can get to the button. */}
             <span aria-hidden="true" className="absolute inset-y-0 -left-3 w-3" />
-            <button type="button" onClick={onHide} aria-label={t('example.hide')} title={t('example.hide')} className={ICON_BUTTON}>
-              <IconEyeOff className="h-[18px] w-[18px]" />
-            </button>
+            <Tooltip content={t('example.hide')}>
+              <button type="button" onClick={onHide} aria-label={t('example.hide')} className={ICON_BUTTON}>
+                <IconEyeOff className="h-[18px] w-[18px]" />
+              </button>
+            </Tooltip>
           </div>
         </div>
       ) : (
@@ -336,6 +338,13 @@ export function StudyNotesPeek({ word, isOpen }: { word: Word; isOpen: boolean }
     element.style.marginTop = ''
     const overflow = element.getBoundingClientRect().bottom + 8 - window.innerHeight
     if (overflow > 0) element.style.marginTop = `${-overflow}px`
+    // What it would cut through, or nearly touch, goes out of sight as a whole until it is gone.
+    const bottom = element.getBoundingClientRect().bottom + 8
+    const covered = Array.from(document.querySelectorAll<HTMLElement>('[data-below-word]')).filter(
+      (row) => row.getBoundingClientRect().top < bottom,
+    )
+    covered.forEach((row) => (row.style.visibility = 'hidden'))
+    return () => covered.forEach((row) => (row.style.visibility = ''))
   }, [isOpen, note])
   if (!isOpen || !note) return null
   return (

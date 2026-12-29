@@ -1,3 +1,4 @@
+import { BELOW_WORD } from './belowWord'
 import Tooltip from '@/components/Tooltip'
 import { WordBookButton, useWordBookToggle } from '@/components/WordBookButton'
 import { useActionHotkey } from '@/hooks/useActionHotkey'
@@ -30,7 +31,7 @@ function SaveWord(props: SaveWordProps) {
   return (
     // Drop the focus after a click, so Space and Enter still belong to the practice.
     <div onClick={() => (document.activeElement as HTMLElement | null)?.blur()}>
-      <Tooltip content={label} hotkey={hotkey}>
+      <Tooltip content={label} hotkey={hotkey} {...BELOW_WORD}>
         <WordBookButton isSaved={isSaved} onToggle={toggle} />
       </Tooltip>
     </div>

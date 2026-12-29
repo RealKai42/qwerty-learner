@@ -54,7 +54,7 @@ export const SearchField = forwardRef<HTMLInputElement, SearchFieldProps>(functi
         type="text"
         role="searchbox"
         value={value}
-        className={`min-w-0 flex-1 border-0 bg-transparent p-0 text-foreground placeholder:text-faint-foreground focus:ring-0 focus:outline-hidden phone:text-[17px] ${
+        className={`min-w-0 flex-1 border-0 bg-transparent p-0 text-ellipsis text-foreground placeholder:text-faint-foreground focus:ring-0 focus:outline-hidden phone:text-[17px] ${
           size === 'lg' ? 'text-[15px]' : 'text-sm'
         }`}
         onChange={(event) => {
@@ -67,7 +67,6 @@ export const SearchField = forwardRef<HTMLInputElement, SearchFieldProps>(functi
         <button
           type="button"
           aria-label={clearLabel}
-          title={clearLabel}
           onClick={() => {
             onClear()
             frameRef.current?.querySelector('input')?.focus()

@@ -7,6 +7,8 @@ export type BackupInfo = {
   backupAt?: number
   /** How many practiced words and sentences it has. */
   backupCount?: number
+  /** How many guessed words it has. Missing in one from before they were counted. */
+  guessCount?: number
   /** The reminder stays away until this time. */
   remindAfter?: number
   /** Whether the site downloads a backup by itself from time to time, in a browser that can't save to a folder. */
@@ -18,11 +20,12 @@ const STORAGE_KEY = 'backupInfo'
 /** The current value, which another tab may have changed. */
 export function readBackupInfo(): BackupInfo {
   try {
-    const { backupAt, backupCount, remindAfter, isAutoDownload } = JSON.parse(safeStorage.getItem(STORAGE_KEY) ?? '{}') ?? {}
+    const { backupAt, backupCount, guessCount, remindAfter, isAutoDownload } = JSON.parse(safeStorage.getItem(STORAGE_KEY) ?? '{}') ?? {}
     const toNumber = (value: unknown) => (typeof value === 'number' ? value : undefined)
     return {
       backupAt: toNumber(backupAt),
       backupCount: toNumber(backupCount),
+      guessCount: toNumber(guessCount),
       remindAfter: toNumber(remindAfter),
       isAutoDownload: isAutoDownload === true,
     }

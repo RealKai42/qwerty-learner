@@ -175,6 +175,21 @@ test.describe('the library', () => {
     await expect(current(page)).toBeVisible()
     await page.keyboard.press('Enter')
     await expect(notice(page)).toContainText('接着第 5 句打。')
+    // It stands beside the sentences, not on them.
+    const box = (await notice(page).boundingBox())!
+    await expect
+      .poll(async () => {
+        const boxes = await page.locator('[data-testid="sentence"]:visible p').evaluateAll((parts) =>
+          parts.map((part) => {
+            const range = document.createRange()
+            range.selectNodeContents(part)
+            const { right, bottom } = range.getBoundingClientRect()
+            return { right, bottom }
+          }),
+        )
+        return boxes.filter(({ right, bottom }) => bottom > box.y && right > box.x && bottom < box.y + 120).length
+      })
+      .toBe(0)
     await expect(text(page)).toHaveText(FOX[4])
     await button(page, '从头打').click()
     await expect(text(page)).toHaveText(FOX[0])

@@ -97,7 +97,8 @@ export default function ArticlePage({ id }: { id: string }) {
       )}
       <div className="relative flex min-h-0 w-full flex-1 flex-col items-center">
         <PracticeSidebar />
-        {notice && <Notice {...notice} key={notice.key} />}
+        {/* The sentences above the current one are small and at the left, so this corner is free. */}
+        {notice && <Notice {...notice} key={notice.key} className="right-4 left-auto max-w-96 translate-x-0" />}
         <PageContent className="flex min-h-0 w-full flex-1 flex-col items-center" isReady={!page.isLoading}>
           {status === 'failed' ? (
             <div role="alert" className="flex flex-1 flex-col items-center justify-center gap-2 pb-16 text-center">
