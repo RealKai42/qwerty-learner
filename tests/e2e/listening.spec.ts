@@ -366,12 +366,16 @@ test.describe('on a phone', () => {
     // A touch before the words are there is lost.
     await expect.poll(() => readPhoneWord(page)).toBe(hidden('cancel'))
     await touchKey(page, 'x')
+    await expect.poll(() => played(page)).toEqual(['cancel'])
     await touchKeys(page, 'cancel')
     await expect.poll(async () => (await readTable(page, 'wordRecords')).length, { intervals: [50] }).toBe(1)
     await visitSentences()
     await expect.poll(() => readPhoneWord(page)).toBe(hidden('remote'))
     await touchKey(page, 'x')
+    await expect.poll(() => played(page)).toEqual(['cancel', 'remote'])
     await touchKeys(page, 'remote')
+    // Hidden, the words look the same, so only the record tells that this one is done.
+    await expect.poll(async () => (await readTable(page, 'wordRecords')).map(({ word }) => word)).toEqual(['cancel', 'remote'])
     await expect.poll(() => readPhoneWord(page)).toBe(hidden('govern'))
     await touchKeys(page, 'govern')
     await expect.poll(async () => (await readTable(page, 'chapterRecords')).length, { intervals: [50] }).toBe(1)
