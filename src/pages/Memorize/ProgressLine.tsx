@@ -3,7 +3,7 @@ import { idDictionaryMap } from '@/resources/dictionary'
 import type { DictProgress, PlanSettings } from '@/utils/memorize'
 import { useTranslation } from 'react-i18next'
 
-/** With fewer days than this, days say it best, and with fewer months, months. */
+/** With fewer days than this, days say it best. With more months than this, the time would only discourage. */
 const MAX_DAYS = 60
 const MAX_MONTHS = 24
 
@@ -18,25 +18,21 @@ export default function ProgressLine({ progress, settings, hasName = true, class
   if (!name || totalCount === 0) return null
 
   const months = Math.round(days / 30)
-  const time =
-    days < MAX_DAYS
-      ? t('memorize.pace.days', { count: days })
-      : months < MAX_MONTHS
-        ? t('memorize.pace.months', { count: months })
-        : t('memorize.pace.years', { count: Math.round(days / 365) })
+  const time = days < MAX_DAYS ? t('memorize.pace.days', { count: days }) : t('memorize.pace.months', { count: months })
   const pace =
     learnedCount === totalCount
       ? t('memorize.pace.finished')
-      : isMeasured
-        ? t('memorize.pace.measured', { time })
-        : t('memorize.pace.planned', { count: settings.newPerDay, time })
+      : months > MAX_MONTHS
+        ? undefined
+        : isMeasured
+          ? t('memorize.pace.measured', { time })
+          : t('memorize.pace.planned', { count: settings.newPerDay, time })
   return (
     <p className={className}>
       {hasName
         ? t('memorize.pace.learned', { name, learned: learnedCount, total: totalCount })
         : t('memorize.pace.learnedOnly', { learned: learnedCount, total: totalCount })}
-      {i18n.language === 'zh' ? '，' : '. '}
-      {pace}
+      {pace && `${i18n.language === 'zh' ? '，' : '. '}${pace}`}
     </p>
   )
 }

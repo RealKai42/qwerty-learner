@@ -476,6 +476,11 @@ test('another dictionary is chosen from the start page, and leads back to it', a
   await expect(page).toHaveURL(/\/$/)
 })
 
+test('a time of many years is not shown', async ({ page }) => {
+  await openWith(page, {}, { memorizeConfig: { newPerDay: 5, goal: 'know', source: 'dict', hasStarted: false } })
+  await expect(page.getByText(/^已学 0 \/ \d+ 个词$/)).toBeVisible()
+})
+
 test('the back of the card saves a word, Space remembers it, and the last page opens the forgotten ones', async ({ page }) => {
   await openWith(page, {}, { memorizeConfig: { newPerDay: 5, goal: 'know', source: 'dict', hasStarted: false } })
   await begin(page)

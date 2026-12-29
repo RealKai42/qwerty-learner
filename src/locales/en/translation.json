@@ -188,15 +188,7 @@
     "loading": "Reading your practice records…",
     "loadFailedDetail": "Refresh the page to try again.",
     "seconds": "{{value}} s",
-    "weekdays": [
-      "Mon",
-      "Tue",
-      "Wed",
-      "Thu",
-      "Fri",
-      "Sat",
-      "Sun"
-    ],
+    "weekdays": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
     "groups": {
       "words": "Words",
       "practice": "Practice",
@@ -238,22 +230,8 @@
     "recall": {
       "title": "After {{gap}}, {{share}} are still right",
       "note": "How often a word was right at once after some days without it, typed by sight or from memory.",
-      "gaps": [
-        "1 day",
-        "2 to 3 days",
-        "4 to 7 days",
-        "8 to 15 days",
-        "16 to 30 days",
-        "over a month"
-      ],
-      "shortGaps": [
-        "1 d",
-        "2–3 d",
-        "4–7 d",
-        "8–15 d",
-        "16–30 d",
-        "30+ d"
-      ],
+      "gaps": ["1 day", "2 to 3 days", "4 to 7 days", "8 to 15 days", "16 to 30 days", "over a month"],
+      "shortGaps": ["1 d", "2–3 d", "4–7 d", "8–15 d", "16–30 d", "30+ d"],
       "tip": "After {{gap}}\n{{share}} of {{total}} were right at once"
     },
     "chapters": {
@@ -327,16 +305,7 @@
       "0": "Left ",
       "1": "Right "
     },
-    "fingers": [
-      "pinky",
-      "ring",
-      "middle",
-      "index",
-      "index",
-      "middle",
-      "ring",
-      "pinky"
-    ],
+    "fingers": ["pinky", "ring", "middle", "index", "index", "middle", "ring", "pinky"],
     "keys": {
       "mode": "What the keyboard shows",
       "missRate": "Mistakes",
@@ -458,10 +427,7 @@
         "month": "{{name}}"
       },
       "hours": {
-        "title": [
-          "{{start}}:00 to {{end}}:00",
-          "is my keyboard time"
-        ],
+        "title": ["{{start}}:00 to {{end}}:00", "is my keyboard time"],
         "note": "{{share}} of my letters are from these hours",
         "parts": {
           "dawn": "",
@@ -487,17 +453,11 @@
         "note": "About {{total}} misses in 100 tries"
       },
       "mix": {
-        "title": [
-          "Going for {{expected}},",
-          "I hit {{typed}}"
-        ],
+        "title": ["Going for {{expected}},", "I hit {{typed}}"],
         "note": "{{total}} times so far"
       },
       "pauses": {
-        "title": [
-          "These words always",
-          "make me stop halfway"
-        ]
+        "title": ["These words always", "make me stop halfway"]
       },
       "books": {
         "unit": "English texts",
@@ -1112,7 +1072,9 @@
     "tipSplit": "Parts",
     "tipUse": "Usage",
     "tatoeba": "From Tatoeba: English by {{author}}, Chinese by {{zhAuthor}} (CC BY 2.0 FR)",
-    "tatoebaEdited": "From Tatoeba: English by {{author}}, Chinese by {{zhAuthor}} (CC BY 2.0 FR, modified)"
+    "tatoebaEdited": "From Tatoeba: English by {{author}}, Chinese by {{zhAuthor}} (CC BY 2.0 FR, modified)",
+    "read": "Read the example aloud",
+    "readFailed": "The example cannot be read aloud right now. Check the network, or add an English voice in the system settings."
   },
   "knownWords": {
     "title": "Known words",
@@ -1868,8 +1830,6 @@
       "sound": "Read aloud",
       "soundDetail": "First the word, and then the example with the answer. The practice has the same setting."
     },
-    "readExample": "Read the example aloud",
-    "readExampleFailed": "The example cannot be read aloud right now. Check the network, or add an English voice in the system settings.",
     "pace": {
       "learned": "{{learned}} / {{total}} words of {{name}} learned",
       "measured": "About {{time}} to go at this speed",
@@ -1879,8 +1839,6 @@
       "days_other": "{{count}} days",
       "months_one": "1 month",
       "months_other": "{{count}} months",
-      "years_one": "1 year",
-      "years_other": "{{count}} years",
       "learnedOnly": "{{learned}} / {{total}} words learned"
     }
   }

@@ -1,3 +1,4 @@
+import ExampleSoundButton from '@/components/ExampleSoundButton'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
 import { SheetBody, SheetHeader } from '@/components/phone/Sheet'
@@ -5,6 +6,7 @@ import SheetFrame from '@/components/phone/SheetFrame'
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { useActionHotkey } from '@/hooks/useActionHotkey'
+import { useExampleReader } from '@/hooks/useExampleReader'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { StudyNotesCard, useDictExample, useDictNote } from '@/pages/Typing/components/WordPanel/components/Example'
 import Phonetic from '@/pages/Typing/components/WordPanel/components/Phonetic'
@@ -77,7 +79,12 @@ export function WordDetail({ word, dictId, language, fallback }: WordDetailProps
   const { example } = useDictExample(dictId, word?.name, word?.notation)
   const { note } = useDictNote(dictId, word?.name, word?.notation, Boolean(word))
   const soundRef = useRef<WordPronunciationIconRef>(null)
-  useActionHotkey('pronounce', () => soundRef.current?.play(), undefined, true)
+  const exampleSound = useExampleReader(example?.en, soundRef)
+  const playWord = () => {
+    exampleSound.stop()
+    soundRef.current?.play()
+  }
+  useActionHotkey('pronounce', playWord, undefined, true)
 
   return (
     <>
@@ -85,14 +92,16 @@ export function WordDetail({ word, dictId, language, fallback }: WordDetailProps
         {word ? (
           <>
             <Phonetic word={word} />
-            <WordPronunciationIcon
-              lang={language}
-              word={word}
-              label={t('common.playPronunciation')}
-              className={ICON_BUTTON}
-              iconClassName="h-[18px] w-[18px]"
-              ref={soundRef}
-            />
+            <span onClickCapture={exampleSound.stop}>
+              <WordPronunciationIcon
+                lang={language}
+                word={word}
+                label={t('common.playPronunciation')}
+                className={ICON_BUTTON}
+                iconClassName="h-[18px] w-[18px]"
+                ref={soundRef}
+              />
+            </span>
           </>
         ) : (
           fallback
@@ -101,7 +110,14 @@ export function WordDetail({ word, dictId, language, fallback }: WordDetailProps
       {word && (
         <p className="mt-2 text-center text-secondary-foreground phone:mt-1 phone:text-left phone:select-text">{word.trans.join('；')}</p>
       )}
-      {word && <StudyNotesCard example={example} note={note} word={word.name} />}
+      {word && (
+        <StudyNotesCard
+          example={example}
+          note={note}
+          word={word.name}
+          action={example?.en && <ExampleSoundButton sound={exampleSound} />}
+        />
+      )}
     </>
   )
 }

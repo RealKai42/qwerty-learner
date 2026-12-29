@@ -1,11 +1,11 @@
 import type { Phase } from './useCards'
 import { useExampleSound } from './useExampleSound'
 import type { useTypedWord } from './useTypedWord'
+import ExampleSoundButton from '@/components/ExampleSoundButton'
 import Tooltip from '@/components/Tooltip'
 import { WordBookButton } from '@/components/WordBookButton'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
-import { SoundIcon } from '@/components/WordPronunciationIcon/SoundIcon'
 import { useIsLow } from '@/components/phone/useIsLow'
 import { useActionHotkey } from '@/hooks/useActionHotkey'
 import { useIsPhone } from '@/hooks/useIsPhone'
@@ -57,25 +57,7 @@ export default function Face({ word, phase, typed, status, isRight, onFlip }: Fa
     soundRef.current?.play()
   })
 
-  const { hasFailed } = exampleSound
-  const exampleButton = example?.en && !isHidden && (
-    <span className="inline-block align-middle" onClick={(event) => event.stopPropagation()}>
-      <Tooltip
-        content={hasFailed ? t('memorize.readExampleFailed') : t('memorize.readExample')}
-        hotkey={hasFailed || isTyping ? undefined : 'S'}
-        placement="bottom"
-      >
-        <SoundIcon
-          animated={exampleSound.isReading}
-          onClick={exampleSound.toggle}
-          label={t('memorize.readExample')}
-          error={hasFailed ? t('memorize.readExampleFailed') : undefined}
-          className="-my-1.5 block h-8 w-8 cursor-pointer text-muted-foreground phone:-my-2.5 phone:h-11 phone:w-11"
-          iconClassName="mx-auto h-[18px] w-[18px]"
-        />
-      </Tooltip>
-    </span>
-  )
+  const exampleButton = example?.en && !isHidden && <ExampleSoundButton sound={exampleSound} hotkey={isTyping ? undefined : 'S'} />
 
   const isSaved = useIsInWordBook(word, word.language)
   const { dict: id, language, languageCategory } = word
@@ -154,7 +136,7 @@ export default function Face({ word, phase, typed, status, isRight, onFlip }: Fa
         </div>
       )}
       {example && (
-        <div className="mx-auto mt-4 max-w-[560px] text-lg phone:mt-3 phone:text-[17px] low:phone:mt-1 low:phone:text-base">
+        <div className="mx-auto mt-4 max-w-[560px] text-lg phone:mt-3 phone:px-5 phone:text-[17px] low:phone:mt-1 low:phone:px-0 low:phone:text-base">
           <ExampleText
             example={example}
             word={word.name}

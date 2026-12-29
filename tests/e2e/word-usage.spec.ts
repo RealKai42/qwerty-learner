@@ -1,4 +1,4 @@
-import { PHONE_OPTIONS, emulatePhone, expectToFitPhone, setBefore } from './phone-helpers'
+import { PHONE_OPTIONS, emulatePhone, expectToFitPhone, setBefore, spokenTexts, useVoice } from './phone-helpers'
 import { type Page, expect, readWord, test } from './setup'
 
 const notes = (page: Page) => page.getByTestId('notes')
@@ -184,6 +184,7 @@ test('without notes, the results look as before', async ({ page }) => {
 })
 
 test('a word of the word book opens with its sentence and notes', async ({ page }) => {
+  await useVoice(page)
   await start(page)
   await page.keyboard.press('Control+b')
   await expect(page.getByRole('button', { name: '移出生词本' })).toBeVisible()
@@ -194,6 +195,10 @@ test('a word of the word book opens with its sentence and notes', async ({ page 
   await expect(dialog).toContainText('I had to cancel the order')
   await expect(dialog).toContainText('cancel a meeting')
   await expect(dialog).toContainText('CET-4')
+  // The sentence is read only when the user asks for it.
+  expect(await spokenTexts(page)).toEqual([])
+  await dialog.getByRole('button', { name: '朗读例句' }).click()
+  await expect.poll(() => spokenTexts(page)).toEqual([await dialog.locator('p[lang=en]').textContent()])
   // The first Escape only closes the word.
   await page.keyboard.press('Escape')
   await expect(dialog).toBeHidden()
@@ -221,6 +226,7 @@ test.describe('on a phone', () => {
     await expect(sheet).toContainText('取消，撤销')
     await expect(sheet).toContainText('I had to cancel the order')
     await expect(sheet).toContainText('cancel a meeting')
+    await expect(sheet.getByRole('button', { name: '朗读例句' })).toBeVisible()
     await expectToFitPhone(page)
     await page.goBack()
     await expect(sheet).toBeHidden()
