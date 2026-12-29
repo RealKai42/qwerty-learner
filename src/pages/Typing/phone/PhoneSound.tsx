@@ -6,7 +6,7 @@ import { currentDictInfoAtom, phoneticConfigAtom, pronunciationIsOpenAtom } from
 import type { Word } from '@/typings'
 import { stripPhoneticMarks } from '@/utils/phonetic'
 import { useAtomValue } from 'jotai'
-import { memo, useEffect } from 'react'
+import { forwardRef, memo, useEffect, useImperativeHandle } from 'react'
 import { useTranslation } from 'react-i18next'
 
 type PhoneSoundProps = {
@@ -14,18 +14,25 @@ type PhoneSoundProps = {
   canAutoPlay: boolean
 }
 
+export type PhoneSoundRef = {
+  /** For a mistake. Does nothing while the word is still read. */
+  playAgain: () => void
+}
+
 /** How the word sounds. One large button, because it is the one that the thumb goes to most. */
-function PhoneSound({ word, canAutoPlay }: PhoneSoundProps) {
+const PhoneSound = forwardRef<PhoneSoundRef, PhoneSoundProps>(({ word, canAutoPlay }, ref) => {
   const { t } = useTranslation()
   const { language } = useAtomValue(currentDictInfoAtom)
   const phoneticConfig = useAtomValue(phoneticConfigAtom)
   const isOpen = useAtomValue(pronunciationIsOpenAtom)
-  const { play, stop, isPlaying, hasFailed, reload, isReady } = usePronunciationSound(
+  const { play, playAgain, stop, isPlaying, hasFailed, reload, isReady } = usePronunciationSound(
     isOpen ? getPronunciationText(word, language) : '',
     undefined,
     word.notation,
     true,
   )
+
+  useImperativeHandle(ref, () => ({ playAgain }), [playAgain])
 
   useEffect(() => stop, [word, stop])
   useEffect(() => {
@@ -58,6 +65,8 @@ function PhoneSound({ word, canAutoPlay }: PhoneSoundProps) {
       <SoundPicture animated={isPlaying} error={hasFailed ? t('common.pronunciationFailed') : undefined} className="h-5 w-5 shrink-0" />
     </button>
   )
-}
+})
+
+PhoneSound.displayName = 'PhoneSound'
 
 export default memo(PhoneSound)

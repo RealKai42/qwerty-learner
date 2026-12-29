@@ -109,7 +109,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
   // const wordLogUploader = useMixPanelWordLogUploader(state)
   const [playKeySound, playBeepSound, playHintSound] = useKeySounds()
   const pronunciationIsOpen = useAtomValue(pronunciationIsOpenAtom)
-  const { isLoop: isLoopPronunciation, isAutoPlayInDictation } = useAtomValue(pronunciationConfigAtom)
+  const { isLoop: isLoopPronunciation, isAutoPlayInDictation, isAutoPlayAfterMistake } = useAtomValue(pronunciationConfigAtom)
   const [isHoveringWord, setIsHoveringWord] = useState(false)
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
   const currentLanguageCategory = useAtomValue(currentDictInfoAtom).languageCategory
@@ -491,6 +491,11 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     if (isTyping) wordPronunciationIconRef.current?.play()
   })
 
+  const canAutoPlay = isTyping && (isAutoPlayInDictation || !wordDictationConfig.isOpen)
+  const readAfterMistake = useStableCallback(() => {
+    if (canAutoPlay && isAutoPlayAfterMistake) wordPronunciationIconRef.current?.playAgain()
+  })
+
   const getLetterVisible = useCallback(
     (index: number) => {
       if (wordState.letterStates[index] === 'correct' || (isShowAnswerOnHover && isHoveringWord)) return true
@@ -581,6 +586,8 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
     } else {
       // 出错时
       playBeepSound()
+      // The input stays. The other mistakes until it is right again are not read.
+      if (canCorrectInput && !hasMistakeBefore) readAfterMistake()
       // A left out letter makes the next ones wrong too, and only the first of them is the mistake. When the word starts over,
       // the letters that were on their way are wrong from its first letter on.
       // Romaji can be longer or shorter than in the dictionary up to here, and is the same from here on.
@@ -628,13 +635,14 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
           state.letterStates = new Array(state.letterStates.length).fill('normal')
           state.hasWrong = false
         })
+        readAfterMistake()
       }, 300)
 
       return () => {
         clearTimeout(timer)
       }
     }
-  }, [wordState.hasWrong, setWordState])
+  }, [wordState.hasWrong, setWordState, readAfterMistake])
 
   useLayoutEffect(() => {
     if (!wordState.isFinished) return
@@ -760,7 +768,7 @@ export default function WordComponent({ word, onFinish, onMarkedKnown }: WordCom
             <WordPronunciationIcon
               word={word}
               lang={currentLanguage}
-              autoPlay={isTyping && (isAutoPlayInDictation || !wordDictationConfig.isOpen)}
+              autoPlay={canAutoPlay}
               canUsePreloaded
               ref={wordPronunciationIconRef}
               label={t('common.playPronunciation')}

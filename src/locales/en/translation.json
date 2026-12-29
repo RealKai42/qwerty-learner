@@ -656,6 +656,8 @@
     "closed": "Sound off",
     "togglePhonetic": "Show phonetics",
     "toggleWord": "Read words aloud",
+    "afterMistake": "Read a word again after a mistake",
+    "afterMistakeInDictation": "Not in dictation, where reading words aloud is off",
     "toggleTranslation": "Show a button to read translations",
     "toggleLoop": "Repeat pronunciation",
     "accent": "Accent",

@@ -9,6 +9,7 @@ import type { KeyboardRef } from './Keyboard'
 import Neighbours from './Neighbours'
 import PhoneHeader from './PhoneHeader'
 import PhoneSound from './PhoneSound'
+import type { PhoneSoundRef } from './PhoneSound'
 import PhoneWord from './PhoneWord'
 import TodaysReview from './TodaysReview'
 import WordButtons from './WordButtons'
@@ -74,11 +75,13 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const isMissedPractice = useAtomValue(missedPracticeAtom) !== null
   const hasReviewNote = isDictation && (dictId === DAILY_REVIEW_ID || isMissedPractice)
   const { times: loopTimes } = useAtomValue(loopWordConfigAtom)
-  const { isAutoPlayInDictation } = useAtomValue(pronunciationConfigAtom)
+  const { isAutoPlayInDictation, isAutoPlayAfterMistake } = useAtomValue(pronunciationConfigAtom)
   const { isOpen: isKeySoundOpen, isOpenClickSound } = useAtomValue(keySoundsConfigAtom)
   const [playKeySound, playWrongSound, playRightSound] = useKeySounds()
   const { foreignFont, translateFont } = useAtomValue(fontSizeConfigAtom)
   const canPlaySound = useCanPlaySound()
+  const canAutoPlay = isTyping && canPlaySound && (isAutoPlayInDictation || !isDictation)
+  const soundRef = useRef<PhoneSoundRef>(null)
   const isLow = useIsLow()
   const isTight = useIsTight()
   const wordScale = toScale(foreignFont / defaultFontSizeConfig.foreignFont) * (isTight ? TIGHT_WORD_SCALE : isLow ? LOW_WORD_SCALE : 1)
@@ -254,6 +257,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     const { at, letter } = result
     later.add(() => {
       playWrongSound()
+      if (canAutoPlay && isAutoPlayAfterMistake) soundRef.current?.playAgain()
       navigator.vibrate?.(24)
       attempts.noteMistake(attempt, at, letter)
     })
@@ -350,7 +354,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
             onPeek={onPeek}
           />
           <div className="flex shrink-0 justify-center px-gutter low:-my-1.5 tight:-my-2.5">
-            <PhoneSound word={settledWord} canAutoPlay={isTyping && canPlaySound && (isAutoPlayInDictation || !isDictation)} />
+            <PhoneSound ref={soundRef} word={settledWord} canAutoPlay={canAutoPlay} />
           </div>
           <WordDetails word={word} isDictation={isDictation} isTransVisible={isTransVisible} scale={textScale} />
         </div>
