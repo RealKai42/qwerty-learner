@@ -6,7 +6,7 @@ test.describe('with an English browser', () => {
   test('starts in Chinese, and does not save that as a choice', async ({ page }) => {
     await page.goto('/')
     await expect(page.locator('html')).toHaveAttribute('lang', 'zh-Hans')
-    await expect(page).toHaveTitle(/为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件/)
+    await expect(page).toHaveTitle('Qwerty Learner 官网 — 英文打字练习与单词记忆')
     await expect(page.getByText('按任意键开始')).toBeVisible()
     expect(await page.evaluate(() => localStorage.getItem('interfaceLanguage'))).toBeNull()
     await page.goto('/about/')

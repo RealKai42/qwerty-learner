@@ -1,10 +1,9 @@
-// What search engines need besides the app: the list pages with a title and an address of their own, and the
-// sitemap.
+// What search engines need besides the app: the list pages with a title and an address of their own, the pages of the
+// dictionaries, and the sitemap. See wordListPage.js for the dictionaries.
 const fs = require('fs')
 const path = require('path')
 const { readJson } = require('./dictionaries')
-
-const SITE = 'https://qwerty.kaiyi.cool/'
+const { SITE, WORD_LISTS, createWordListIndex, createWordListPage } = require('./wordListPage')
 
 const texts = readJson('src/locales/zh/translation.json')
 
@@ -54,7 +53,13 @@ const createAppPage = (indexHtml, name) => {
 }
 
 const createSitemap = () => {
-  const addresses = ['', 'about/', ...Object.keys(APP_PAGES)]
+  const addresses = [
+    '',
+    'about/',
+    ...Object.keys(APP_PAGES),
+    'wordlist/',
+    ...Object.keys(WORD_LISTS).map((address) => `wordlist/${address}/`),
+  ]
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${addresses.map((address) => `  <url><loc>${SITE}${address}</loc></url>`).join('\n')}
@@ -69,12 +74,23 @@ const searchPagesPlugin = () => {
     configResolved: (config) => {
       outDir = path.resolve(config.root, config.build.outDir)
     },
+    configureServer: ({ middlewares }) => {
+      middlewares.use((request, response, next) => {
+        const match = request.url.match(/^\/wordlist\/(?:([^/?]+)\/)?(?=$|\?)/)
+        if (!match || (match[1] && !Object.hasOwn(WORD_LISTS, match[1]))) return next()
+        response.setHeader('Content-Type', 'text/html; charset=utf-8')
+        response.end(match[1] ? createWordListPage(match[1]) : createWordListIndex())
+      })
+    },
     writeBundle: () => {
       const write = (file, text) => {
+        fs.mkdirSync(path.dirname(path.join(outDir, file)), { recursive: true })
         fs.writeFileSync(path.join(outDir, file), text)
       }
       const indexHtml = fs.readFileSync(path.join(outDir, 'index.html'), 'utf-8')
       Object.keys(APP_PAGES).forEach((name) => write(`${name}.html`, createAppPage(indexHtml, name)))
+      Object.keys(WORD_LISTS).forEach((address) => write(`wordlist/${address}/index.html`, createWordListPage(address)))
+      write('wordlist/index.html', createWordListIndex())
       write('sitemap.xml', createSitemap())
     },
   }
