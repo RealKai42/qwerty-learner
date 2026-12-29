@@ -33,7 +33,7 @@ const Icon = React.forwardRef<
   }
 >(({ word, lang, className, iconClassName, autoPlay = false, canUsePreloaded = false, canLoad = true, label, tooltip, hotkey }, ref) => {
   const { t } = useTranslation()
-  const { play, stop, isPlaying, hasFailed, reload, isReady } = usePronunciationSound(
+  const { play, playAgain, stop, isPlaying, hasFailed, reload, isReady } = usePronunciationSound(
     canLoad ? getPronunciationText(word, lang) : '',
     undefined,
     word.notation,
@@ -78,9 +78,10 @@ const Icon = React.forwardRef<
     ref,
     () => ({
       play: playSound,
+      playAgain,
       isPlaying: () => isPlaying,
     }),
-    [playSound, isPlaying],
+    [playSound, playAgain, isPlaying],
   )
 
   const icon = (
@@ -108,5 +109,7 @@ export const WordPronunciationIcon = React.memo(Icon)
 
 export type WordPronunciationIconRef = {
   play: () => void
+  /** For a mistake. Does nothing while the word is still read. */
+  playAgain: () => void
   isPlaying: () => boolean
 }
