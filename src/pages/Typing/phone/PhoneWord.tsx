@@ -74,7 +74,7 @@ function PhoneWord({ typing, width, scale, isOneLine = false, isPeeking, isLette
       translate="no"
       data-testid="phone-word"
       data-keep-clear
-      className={`shrink-0 font-mono text-secondary-foreground ${isOnLine ? `mx-auto w-fit max-w-[calc(100%-1.5rem)] text-left ${style.line}` : 'mx-3 text-center'}`}
+      className={`shrink-0 font-mono text-secondary-foreground ${isOnLine ? `${isOneLine ? 'mx-3' : 'mx-auto'} w-fit max-w-[calc(100%-1.5rem)] text-left ${style.line}` : 'mx-3 text-center'}`}
       style={
         isOnLine
           ? { ...toSize(`${drawnText}_`.padEnd(LINE_LENGTH, '_'), width, scale, isOneLine), ...LINE }

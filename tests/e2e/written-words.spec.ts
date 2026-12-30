@@ -105,6 +105,18 @@ test.describe('on a phone', () => {
     expect(right).toBeLessThanOrEqual(568)
   })
 
+  test('on its side, the word is beside the line of a user who hides the number of letters', async ({ page }) => {
+    await page.setViewportSize({ width: 844, height: 390 })
+    await openPhone(page, [TAPE], { wordDictationConfig: { isOpen: true, type: 'hideAll', openBy: 'user' }, isLetterCountShown: false })
+    const getBox = (part: Locator) => part.evaluate((element) => element.getBoundingClientRect().toJSON())
+    await expect(notation(page)).toBeVisible()
+    const word = await getBox(notation(page))
+    const line = await getBox(page.getByTestId('phone-word'))
+    expect(line.left - word.right).toBeGreaterThanOrEqual(0)
+    expect(line.left - word.right).toBeLessThan(60)
+    expect(Math.abs((word.left + line.right) / 2 - 422)).toBeLessThan(30)
+  })
+
   test('on its side, a long phrase beside its own writing is not cut off', async ({ page }) => {
     await page.setViewportSize({ width: 568, height: 320 })
     const phrase = { name: 'xozxengxezgye mxumkxendxek byerxengxez', trans: ['给自己机会'], notation: 'өзіңізге мүмкіндік беріңіз' }
