@@ -191,9 +191,23 @@ for (const [kind, dictId] of [
     await giveWords(page, dictId)
     await page.goto('/')
     await start(page)
+    // The key comes 100 milliseconds after the results for the page, also when a busy computer sends it much later.
+    await page.evaluate(() => {
+      const { now } = Date
+      const observer = new MutationObserver(() => {
+        if (!document.querySelector('section[aria-label="练习结果"]')) return
+        observer.disconnect()
+        const time = now() + 100
+        Date.now = () => time
+        Object.assign(window, { __goOn: () => (Date.now = now) })
+      })
+      observer.observe(document.body, { childList: true, subtree: true })
+    })
     await typeChapter(page, ['kettle'])
     await page.keyboard.press('r')
+    await page.waitForTimeout(300)
     await expect(result(page)).toBeVisible()
+    await page.evaluate(() => (window as Window & { __goOn?: () => void }).__goOn?.())
     await page.waitForTimeout(700)
     await page.keyboard.down('r')
     await expect(result(page)).toBeHidden()
