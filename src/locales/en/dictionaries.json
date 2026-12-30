@@ -2727,6 +2727,54 @@
       "name": "TOPIK II Intermediate (levels 3–4)",
       "description": "Words for the intermediate level of the Korean proficiency test, with Chinese translations"
     },
+    "topik-3": {
+      "name": "TOPIK II Advanced (levels 5–6)",
+      "description": "Words for the advanced level of the Korean proficiency test, with Chinese translations"
+    },
+    "korean-campus": {
+      "name": "Korean for Living and Studying in Korea",
+      "description": "Visas, courses, renting, bills, banks and part-time jobs in Korean, with Chinese translations"
+    },
+    "korean-food": {
+      "name": "Korean for Eating Out",
+      "description": "Menus, orders, Korean dishes, coffee and delivery in Korean, with Chinese translations"
+    },
+    "korean-shopping": {
+      "name": "Korean for Shopping, Clothes and Make-up",
+      "description": "Clothes, skin care, make-up, returns and online shopping in Korean, with Chinese translations"
+    },
+    "korean-doctor": {
+      "name": "Korean at the Doctor",
+      "description": "Appointments, symptoms, medicine, insurance and skin clinics in Korean, with Chinese translations"
+    },
+    "korean-drama": {
+      "name": "Korean of Dramas and Idols",
+      "description": "Words of Korean dramas, shows, concerts and fans, with Chinese translations"
+    },
+    "korean-academic": {
+      "name": "Academic Korean",
+      "description": "Classes, presentations, theses and research in Korean, with Chinese translations"
+    },
+    "korean-work": {
+      "name": "Korean at Work",
+      "description": "Applications, contracts, meetings, mails and trade in Korean, with Chinese translations"
+    },
+    "korean-idioms": {
+      "name": "Korean Idioms and Proverbs",
+      "description": "525 idioms and 145 proverbs of Korean, with their literal and real meanings in Chinese"
+    },
+    "korean-loanwords": {
+      "name": "Loanwords in Korean",
+      "description": "Loanwords in Korean by topic, with the original words and Chinese translations"
+    },
+    "korean-hanja-words": {
+      "name": "Korean Words That Mislead Chinese Readers",
+      "description": "Korean words whose Chinese characters mean something else in Chinese"
+    },
+    "korean-irregular": {
+      "name": "Irregular Korean Verbs and Adjectives",
+      "description": "Forms of irregular Korean verbs and adjectives as they are used in sentences, with Chinese translations"
+    },
     "yonsei-korean-1": {
       "name": "Yonsei Korean 1",
       "description": "Yonsei Korean, volume 1, with Chinese translations"
@@ -3112,6 +3160,9 @@
     }
   },
   "shelves": {
+    "生活": "Everyday life",
+    "学习和工作": "Study and work",
+    "词汇和变化": "Words and forms",
     "中小学": "School",
     "小学": "Primary school",
     "初中": "Middle school",

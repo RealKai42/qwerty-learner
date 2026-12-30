@@ -1601,7 +1601,10 @@ export const dictionaryTabs: DictionaryTab[] = [
           },
         ],
       },
-      { name: '考试', items: ['topik-1', 'topik-2'] },
+      { name: '考试', items: ['topik-1', 'topik-2', 'topik-3'] },
+      { name: '生活', items: ['korean-campus', 'korean-food', 'korean-shopping', 'korean-doctor', 'korean-drama'] },
+      { name: '学习和工作', items: ['korean-academic', 'korean-work'] },
+      { name: '词汇和变化', items: ['korean-idioms', 'korean-loanwords', 'korean-hanja-words', 'korean-irregular'] },
     ],
   },
   {
