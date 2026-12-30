@@ -43,7 +43,7 @@ import { useTranslation } from 'react-i18next'
 
 /** The same height for a short and a long sentence, as far as the window has the room, so that the keyboard stays where it is. */
 const ABOVE_KEYBOARD =
-  'group/keyboard flex w-full flex-col items-center justify-center min-h-[min(22rem,100vh-502px-var(--more-rows)*42px)] [@media(max-height:800px)]:min-h-[min(22rem,100vh-476px-var(--more-rows)*38px)] [@media(max-height:740px)]:min-h-[min(22rem,100vh-428px-var(--more-rows)*32px)]'
+  'group/keyboard flex w-full flex-col items-center justify-center min-h-[min(22rem,100vh-502px-var(--more-rows)*42px)] [@media(max-height:800px)]:min-h-[min(22rem,100vh-476px-var(--more-rows)*38px)] [@media(min-height:681px)_and_(max-height:740px)]:min-h-[min(22rem,100vh-428px-var(--more-rows)*32px)]! [@media(max-height:680px)]:min-h-[min(22rem,100vh-416px-var(--more-rows)*28px)]!'
 
 type WordPanelProps = {
   /** How many words of the chapter are left out, because the user knows them. */

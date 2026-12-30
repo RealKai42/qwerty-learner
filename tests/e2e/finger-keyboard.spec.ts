@@ -129,13 +129,20 @@ const LANGUAGES = {
   french: ['french-gaozhong', 'French_Gaozhong'],
   german: ['NewGenerationCollegeGerman1', 'NewGenerationCollegeGerman1'],
   korean: ['yonsei-korean-1', 'YonseiKorean1'],
+  japanese: ['minna-no-nihongo-1', 'Minna_no_Nihongo_1'],
 }
 
-async function openLanguage(page: Page, language: keyof typeof LANGUAGES, words: string[], storage: Record<string, unknown> = {}) {
+async function openLanguage(
+  page: Page,
+  language: keyof typeof LANGUAGES,
+  words: string[],
+  storage: Record<string, unknown> = {},
+  notation?: string,
+) {
   const [id, file] = LANGUAGES[language]
   await setBefore(page, { ...ON, ...storage })
   await page.addInitScript((id) => localStorage.setItem('currentDict', JSON.stringify(id)), id)
-  await page.route(`**/dicts/${file}.json*`, (route) => route.fulfill({ json: words.map((name) => ({ name, trans: ['释义'] })) }))
+  await page.route(`**/dicts/${file}.json*`, (route) => route.fulfill({ json: words.map((name) => ({ name, trans: ['释义'], notation })) }))
   await page.goto('/')
   await expect.poll(() => readWord(page)).toBe(words[0])
   await page.keyboard.press('Enter')
@@ -278,6 +285,10 @@ test('with the numbers, the keyboard fits too', async ({ page }) => {
     [1280, 845],
     [1280, 801],
     [1280, 741],
+    [1280, 740],
+    [1366, 681],
+    [1366, 680],
+    [1366, 600],
     [620, 800],
   ]) {
     await page.setViewportSize({ width, height })
@@ -285,6 +296,38 @@ test('with the numbers, the keyboard fits too', async ({ page }) => {
     await expect(page.locator('footer')).toBeInViewport({ ratio: 0.9 })
   }
 })
+
+for (const [language, words, writing] of [
+  ['french', ["l'œil", 'été']],
+  ['japanese', ['anohito', 'watashi'], 'あの 人(ひと)'],
+] as const) {
+  test(`${language}: everything is in view in the low window of a small laptop, without scrolling`, async ({ page }) => {
+    await page.setViewportSize({ width: 1366, height: 600 })
+    await openLanguage(page, language, [...words], {}, writing)
+    await expect(keyboard(page)).toBeInViewport({ ratio: 1 })
+    await expect(page.getByText('正确率')).toBeInViewport({ ratio: 1 })
+    await expect(page.locator('footer')).toBeInViewport({ ratio: 1 })
+    expect(await page.evaluate(() => document.documentElement.scrollHeight - window.innerHeight)).toBeLessThanOrEqual(0)
+    const word = (await page.locator('.tooltip-info').boundingBox()) as { y: number; height: number }
+    const keys = (await keyboard(page).boundingBox()) as { y: number }
+    expect(word.y).toBeGreaterThan(100)
+    expect(word.y + word.height).toBeLessThan(keys.y)
+  })
+}
+
+for (const height of [800, 700, 600]) {
+  test(`a tip lies on neither the reading of a Japanese word nor the keyboard, ${height} high`, async ({ page }) => {
+    await page.setViewportSize({ width: 1366, height })
+    await openLanguage(page, 'japanese', ['hito', 'watashi'], { errorHandleConfig: { type: 'continue' } }, '人(ひと)')
+    await page.keyboard.type('hita')
+    const tip = page.getByText(/退格键/)
+    await expect(tip).toBeVisible()
+    const read = async (part: Locator) => (await part.boundingBox()) as { y: number; height: number }
+    const [bar, reading, header] = await Promise.all([tip, page.locator('ruby rt').first(), page.locator('header')].map(read))
+    expect(bar.y + bar.height).toBeLessThanOrEqual(reading.y + 2)
+    expect(bar.y).toBeGreaterThanOrEqual(header.y + header.height)
+  })
+}
 
 test('the menu of the sentences does not offer it', async ({ page }) => {
   await page.goto('/sentences')

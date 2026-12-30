@@ -1067,7 +1067,7 @@ export default function WordComponent({
       <InputHandler updateInput={typeLetter} onImeText={showImeTipForAWhile} />
       <div
         lang={currentLanguageCategory !== 'code' ? currentLanguageCategory : 'en'}
-        className="flex flex-col items-center justify-center pt-4 pb-1"
+        className="flex flex-col items-center justify-center pt-4 pb-1 [@media(max-height:680px)]:group-data-keyboard/keyboard:pt-1"
       >
         {hasNotation && (
           <div className={isNotationHidden && !isAnswerShown ? 'invisible' : undefined}>
@@ -1158,7 +1158,12 @@ export default function WordComponent({
         // Placed below the translation by the word panel, so that the word does not move. In a low window, the keyboard is there.
         <p
           role="status"
-          className="absolute top-full left-1/2 mt-3 w-max max-w-[calc(100vw-4rem)] -translate-x-1/2 text-center text-sm text-muted-foreground [@media(max-height:800px)]:group-data-keyboard/keyboard:top-auto [@media(max-height:800px)]:group-data-keyboard/keyboard:bottom-[calc(100%-8px)] [@media(max-height:800px)]:group-data-keyboard/keyboard:max-xl:max-w-85"
+          className={`absolute top-full left-1/2 mt-3 w-max max-w-[calc(100vw-4rem)] -translate-x-1/2 text-center text-sm text-muted-foreground [@media(max-height:800px)]:group-data-keyboard/keyboard:top-auto [@media(max-height:800px)]:group-data-keyboard/keyboard:max-xl:max-w-85 ${
+            // The reading over a character reaches above its line.
+            hasNotation
+              ? '[@media(max-height:800px)]:group-data-keyboard/keyboard:bottom-[calc(100%+10px)]'
+              : '[@media(max-height:800px)]:group-data-keyboard/keyboard:bottom-[calc(100%-8px)]'
+          }`}
         >
           {hint}
         </p>
