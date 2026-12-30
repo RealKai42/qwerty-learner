@@ -17,6 +17,8 @@ export default defineConfig({
   use: {
     baseURL: 'http://127.0.0.1:4173',
     trace: 'on-first-retry',
+    // The trace is of the second time, which may pass.
+    screenshot: 'only-on-failure',
     colorScheme: 'light',
     locale: 'zh-CN',
     // Nobody listens there. setup.ts answers the requests to other sites, but a page that closes can still send its statistics past it,

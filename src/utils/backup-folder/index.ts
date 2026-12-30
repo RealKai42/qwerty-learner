@@ -321,6 +321,10 @@ async function save() {
     if (!folder) return
     if ((await folder.queryPermission({ mode: 'readwrite' })) !== 'granted') return showMeta('paused')
 
+    // The user may take records away, or put them back, while they are counted here. Of the notes about that, only the
+    // ones from before the counting are done with after this write. A later one is still needed by the next write.
+    const floors = readFloors()
+    const dictFloors = readDictFloors()
     const { description, counts, ends, dictRows, isEmpty } = await describeRecords()
     if (meta.saved === description && !meta.failures) return showMeta('on')
     // A file without anything is of no use.
@@ -330,18 +334,25 @@ async function save() {
     // took some away or merged some in, means that something went wrong here: the file from before stays, and a new
     // one begins. Of the words and the chapters only the ones up to the last ids in the file are counted, so that new
     // practice can't hide a loss.
-    const floors = readFloors()
     const { savedCounts, savedEnds, savedDicts = {} } = meta
-    const dictFloors = readDictFloors()
     const [oldWords, oldChapters] = await Promise.all([
       countUpTo(db.wordRecords, savedEnds?.words),
       countUpTo(db.chapterRecords, savedEnds?.chapters),
     ])
     const left: RecordCounts = { ...counts, words: oldWords, chapters: oldChapters }
+    // The counts may be from before or from after such a change, so that both numbers are right.
+    const laterFloors = readFloors()
+    const laterDictFloors = readDictFloors()
     // Each dictionary by itself, so that a new one can't hide that another one is gone.
-    const isDictShrunk = Object.keys(savedDicts).some((id) => (dictRows[id] ?? 0) < (dictFloors[id] ?? savedDicts[id]))
+    const isDictShrunk = Object.entries(savedDicts).some(
+      ([id, saved]) => (dictRows[id] ?? 0) < Math.min(dictFloors[id] ?? saved, laterDictFloors[id] ?? saved),
+    )
     const isShrunk =
-      isDictShrunk || (savedCounts !== undefined && RECORD_KINDS.some((kind) => left[kind] < (floors[kind] ?? savedCounts[kind] ?? 0)))
+      isDictShrunk ||
+      RECORD_KINDS.some((kind) => {
+        const saved = savedCounts?.[kind] ?? 0
+        return savedCounts !== undefined && left[kind] < Math.min(floors[kind] ?? saved, laterFloors[kind] ?? saved)
+      })
 
     setState({ isSaving: true })
     const start = Date.now()

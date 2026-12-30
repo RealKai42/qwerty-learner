@@ -11,18 +11,14 @@ import ArticleResults from './ArticleResults'
 import Notice from './Notice'
 import type { PasteSession } from './PasteDialog'
 import PasteDialog, { createEditSession, createPasteSession } from './PasteDialog'
-import Header from '@/components/Header'
-import Layout from '@/components/Layout'
 import PageContent from '@/components/PageContent'
-import { PageLoading } from '@/components/PageShell'
-import PracticeSidebar from '@/components/PracticeSidebar'
+import { PageLoading, ShellHeader, ShellNotices } from '@/components/PageShell'
 import Tooltip from '@/components/Tooltip'
 import { Button } from '@/components/ui/button'
 import { SettingSwitch } from '@/components/ui/setting-row'
 import { TOOL_BUTTON, TOOL_ICON, TOOL_OFF } from '@/components/ui/styles'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
-import BrandMenu from '@/pages/Typing/components/BrandMenu'
 import MoreMenu from '@/pages/Typing/components/MoreMenu'
 import SaveFailureNotice from '@/pages/Typing/components/SaveFailureNotice'
 import KeyboardNotice from '@/pages/Typing/components/WordPanel/components/KeyboardNotice'
@@ -52,8 +48,8 @@ export default function ArticlePage({ id }: { id: string }) {
   if (status === 'missing') return <Navigate to="/articles" replace />
 
   return (
-    <Layout>
-      <Header renderBrand={(className, content) => <BrandMenu className={className}>{content}</BrandMenu>}>
+    <>
+      <ShellHeader>
         <div className="flex min-w-0 items-center">
           {article && <ArticleNameButton article={article} onLeave={leave} />}
           {article && round && isTyping && page.isWhole && article.starts.length > 1 && (
@@ -90,56 +86,56 @@ export default function ArticlePage({ id }: { id: string }) {
           </SentenceSetting>
           <MoreMenu />
         </div>
-      </Header>
-      {page.hasSaveFailed ? <SaveFailed text={t('article.saveFailed')} onRetry={page.saveAgain} /> : <SaveFailureNotice />}
-      {isTyping && mode && (
-        <VoiceNotice isDictation={mode === 'dictation'} way={article?.library ? 'translation' : 'copy'} {...page.voiceNotice} />
-      )}
-      <div className="relative flex min-h-0 w-full flex-1 flex-col items-center">
-        <PracticeSidebar />
-        {/* The sentences above the current one are small and at the left, so this corner is free. */}
-        {notice && <Notice {...notice} key={notice.key} className="right-4 left-auto max-w-96 translate-x-0" />}
-        <PageContent className="flex min-h-0 w-full flex-1 flex-col items-center" isReady={!page.isLoading}>
-          {status === 'failed' ? (
-            <div role="alert" className="flex flex-1 flex-col items-center justify-center gap-2 pb-16 text-center">
-              <p className="text-lg font-medium text-secondary-foreground">{t('article.loadFailed')}</p>
-              <p className="text-sm text-muted-foreground">{t('practice.loadFailedDetail')}</p>
-              <div className="mt-2 flex gap-2">
-                <Button type="button" onClick={page.reload}>
-                  {t('common.retry')}
-                </Button>
-                <Button type="button" variant="outline" onClick={() => leave()}>
-                  {t('article.back')}
-                </Button>
-              </div>
+      </ShellHeader>
+      <ShellNotices>
+        {page.hasSaveFailed && <SaveFailed text={t('article.saveFailed')} onRetry={page.saveAgain} />}
+        {isTyping && mode && (
+          <VoiceNotice isDictation={mode === 'dictation'} way={article?.library ? 'translation' : 'copy'} {...page.voiceNotice} />
+        )}
+      </ShellNotices>
+      {!page.hasSaveFailed && <SaveFailureNotice />}
+      {/* The sentences above the current one are small and at the left, so this corner is free. */}
+      {notice && <Notice {...notice} key={notice.key} className="right-4 left-auto max-w-96 translate-x-0" />}
+      <PageContent className="flex min-h-0 w-full flex-1 flex-col items-center" isReady={!page.isLoading}>
+        {status === 'failed' ? (
+          <div role="alert" className="flex flex-1 flex-col items-center justify-center gap-2 pb-16 text-center">
+            <p className="text-lg font-medium text-secondary-foreground">{t('article.loadFailed')}</p>
+            <p className="text-sm text-muted-foreground">{t('practice.loadFailedDetail')}</p>
+            <div className="mt-2 flex gap-2">
+              <Button type="button" onClick={page.reload}>
+                {t('common.retry')}
+              </Button>
+              <Button type="button" variant="outline" onClick={() => leave()}>
+                {t('article.back')}
+              </Button>
             </div>
-          ) : page.isLoading || !article || !practice ? (
+          </div>
+        ) : page.isLoading || !article || !practice ? (
+          <PageLoading />
+        ) : outcome ? (
+          !results ? (
             <PageLoading />
-          ) : outcome ? (
-            !results ? (
-              <PageLoading />
-            ) : (
-              <ArticleResults
-                key={outcome.round}
-                article={article}
-                outcome={outcome}
-                results={results}
-                onOpen={page.openArticle}
-                onLeave={leave}
-                onRestart={page.restart}
-                onGoOn={page.typeRest}
-                onExercise={page.startExercise}
-              />
-            )
-          ) : needsKeyboard ? (
-            <div className="flex flex-1 items-center">
-              <KeyboardNotice />
-            </div>
           ) : (
-            <ArticlePractice {...practice} key={practice.key} />
-          )}
-        </PageContent>
-      </div>
+            <ArticleResults
+              key={outcome.round}
+              article={article}
+              outcome={outcome}
+              results={results}
+              onOpen={page.openArticle}
+              onLeave={leave}
+              onRestart={page.restart}
+              onGoOn={page.typeRest}
+              onExercise={page.startExercise}
+            />
+          )
+        ) : needsKeyboard ? (
+          <div className="flex flex-1 items-center">
+            <KeyboardNotice />
+          </div>
+        ) : (
+          <ArticlePractice {...practice} key={practice.key} />
+        )}
+      </PageContent>
       <PasteDialog
         session={session}
         onClose={(isChanged) => {
@@ -152,6 +148,6 @@ export default function ArticlePage({ id }: { id: string }) {
           else page.start(name, lines, sameId)
         }}
       />
-    </Layout>
+    </>
   )
 }

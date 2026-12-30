@@ -490,7 +490,10 @@ test('another dictionary is chosen from the start page, and leads back to it', a
 
 test('the dictionary of the cards is chosen, also by who came from the sentences', async ({ page }) => {
   await openWith(page, {}, {}, '/sentences')
+  // The page may still load here. Leaving it before is tested in page-loading.spec.ts.
+  await expect(page.getByTestId('sentence').first()).toBeVisible()
   await page.getByRole('link', { name: '记单词' }).click()
+  await expect(page).toHaveURL(/\/memorize$/)
   await button(page, '换词典').click()
   await page
     .getByRole('button', { name: /^CET-6/ })

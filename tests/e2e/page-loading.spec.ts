@@ -125,3 +125,50 @@ test('an old browser gets the features it lacks, and a new one does not download
   await page.keyboard.type('cancel', { delay: 60 })
   await expect.poll(() => readWord(page)).toBe('explosive')
 })
+
+for (const { path, script, content } of [
+  { path: '/sentences', script: /\/assets\/useSentencePage-/, content: (page: Page) => page.getByTestId('sentence') },
+  { path: '/articles', script: /\/assets\/articleState-/, content: (page: Page) => page.getByText('狼来了') },
+]) {
+  test(`${path}: a click on the sidebar counts when the page comes between the press and the release`, async ({ page }) => {
+    let release = () => undefined as void
+    const gate = new Promise<void>((resolve) => (release = resolve))
+    let heldCount = 0
+    await page.route(script, async (route) => {
+      heldCount += 1
+      await gate
+      await route.continue()
+    })
+    await page.goto(path, { waitUntil: 'commit' })
+    const link = page.getByRole('link', { name: '记单词' })
+    await expect(link).toBeVisible()
+    await expect.poll(() => heldCount).toBeGreaterThan(0)
+    const pressed = await link.elementHandle()
+    await link.hover()
+    await page.mouse.down()
+    release()
+    await expect(content(page).first()).toBeVisible()
+    expect(await pressed?.evaluate((element) => element.isConnected)).toBe(true)
+    await page.mouse.up()
+    await expect(page).toHaveURL(/\/memorize$/)
+  })
+}
+
+test('the sidebar stays the same one from page to page', async ({ page }) => {
+  await page.goto('/sentences')
+  await expect(page.getByTestId('sentence').first()).toBeVisible()
+  const sidebar = await page.getByRole('link', { name: '记单词' }).elementHandle()
+  for (const [name, path] of [
+    ['记单词', '/memorize'],
+    ['查看错题本', '/error-book'],
+    ['查看生词本', '/word-book'],
+  ]) {
+    await page.getByRole('link', { name }).click()
+    await expect(page).toHaveURL(new RegExp(`${path}$`))
+  }
+  await page.goBack()
+  await page.goBack()
+  await page.goBack()
+  await expect(page.getByTestId('sentence').first()).toBeVisible()
+  expect(await sidebar?.evaluate((element) => element.isConnected)).toBe(true)
+})
