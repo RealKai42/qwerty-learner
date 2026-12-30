@@ -1481,8 +1481,8 @@
           "接受邀请或录用"
         ],
         [
-          "widely accepted",
-          "被广泛认可的"
+          "accept responsibility",
+          "承担责任"
         ]
       ],
       "k": "diff",
@@ -14873,8 +14873,8 @@
           "烧水"
         ],
         [
-          "bring to a boil",
-          "煮沸"
+          "boil an egg",
+          "煮鸡蛋"
         ],
         [
           "boiled water",
@@ -22600,6 +22600,10 @@
         [
           "meet the challenge",
           "迎接挑战"
+        ],
+        [
+          "challenge an assumption",
+          "质疑假设"
         ]
       ],
       "k": "use",
@@ -22692,6 +22696,29 @@
       ],
       "k": "use",
       "m": "职场常用，指主动带头推动某事"
+    },
+    {
+      "for": [
+        "n. 冠军；捍卫者，拥护者"
+      ],
+      "en": "She is the world champion in swimming.",
+      "zh": "她是游泳世界冠军。",
+      "c": [
+        [
+          "defending champion",
+          "卫冕冠军"
+        ],
+        [
+          "world champion",
+          "世界冠军"
+        ],
+        [
+          "become a champion",
+          "成为冠军"
+        ]
+      ],
+      "k": "use",
+      "m": "作动词意为“拥护、捍卫”。"
     }
   ],
   "chance": [
@@ -34919,8 +34946,8 @@
           "挤牛奶"
         ],
         [
-          "a cow farm",
-          "奶牛场"
+          "feed the cows",
+          "喂奶牛"
         ]
       ],
       "k": "diff",
@@ -38425,26 +38452,20 @@
         "adj. 亲爱的",
         "adj. 亲爱的；昂贵的"
       ],
-      "en": "Please serve the guests some coffee, dear.",
-      "zh": "亲爱的，给客人端点咖啡吧。",
-      "tatoeba": {
-        "id": 4770642,
-        "author": "garborg",
-        "zhId": 4265178,
-        "zhAuthor": "notabene"
-      },
+      "en": "My dear friend, how are you?",
+      "zh": "我亲爱的朋友，你好吗？",
       "c": [
         [
-          "my dear",
-          "亲爱的"
-        ],
-        [
-          "Dear Sir or Madam",
-          "尊敬的先生或女士"
+          "my dear friend",
+          "我亲爱的朋友"
         ],
         [
           "Dear Mum",
           "亲爱的妈妈"
+        ],
+        [
+          "Dear Sir or Madam",
+          "尊敬的先生或女士"
         ]
       ],
       "k": "use",
@@ -70159,6 +70180,29 @@
       ],
       "k": "use",
       "m": "作定语时常加连字符：high-priority"
+    },
+    {
+      "for": [
+        "adj. 高的；有……高的；adv. 高，在高处"
+      ],
+      "en": "The mountain is very high.",
+      "zh": "这座山非常高。",
+      "c": [
+        [
+          "high mountains",
+          "高山"
+        ],
+        [
+          "high quality",
+          "高质量"
+        ],
+        [
+          "aim high",
+          "胸怀大志"
+        ]
+      ],
+      "k": "diff",
+      "m": "high 多指具体高处；highly 多表“非常”。"
     }
   ],
   "highlight": [
@@ -76917,6 +76961,36 @@
           "接受邀请"
         ]
       ]
+    },
+    {
+      "for": [
+        "v. 邀请"
+      ],
+      "en": "Thank you for inviting me to dinner.",
+      "zh": "谢谢你邀请我吃饭。",
+      "form": "inviting",
+      "tatoeba": {
+        "id": 324609,
+        "author": "CK",
+        "zhId": 1541584,
+        "zhAuthor": "CLARET"
+      },
+      "c": [
+        [
+          "invite sb to dinner",
+          "邀请某人吃饭"
+        ],
+        [
+          "invite sb to do sth",
+          "邀请某人做事"
+        ],
+        [
+          "invite sb over",
+          "请某人来家里"
+        ]
+      ],
+      "k": "use",
+      "m": "作名词偏口语，正式用 invitation"
     }
   ],
   "inviting": [
@@ -82850,8 +82924,8 @@
           "借书证"
         ],
         [
-          "library book",
-          "图书馆的书"
+          "public library",
+          "公共图书馆"
         ]
       ],
       "k": "spell",
@@ -82880,8 +82954,8 @@
           "借书证"
         ],
         [
-          "library book",
-          "图书馆的书"
+          "public library",
+          "公共图书馆"
         ]
       ],
       "k": "spell",
@@ -95983,6 +96057,30 @@
         [
           "what's next",
           "接下来呢"
+        ]
+      ],
+      "k": "diff",
+      "m": "next week下周；the next week次周"
+    },
+    {
+      "for": [
+        "adj. 下一个的；接下来的",
+        "adj. 下一个的；紧挨着的；adv. 接下来，然后"
+      ],
+      "en": "We will meet again next week.",
+      "zh": "我们下周再见面。",
+      "c": [
+        [
+          "next week",
+          "下周"
+        ],
+        [
+          "the next day",
+          "第二天"
+        ],
+        [
+          "next to",
+          "在……旁边"
         ]
       ],
       "k": "diff",
@@ -113713,6 +113811,30 @@
       ],
       "k": "diff",
       "m": "produce指产出结果；cause多指引发问题"
+    },
+    {
+      "for": [
+        "v. 生产，制造；产生"
+      ],
+      "en": "This farm produces eggs and milk.",
+      "zh": "这个农场生产鸡蛋和牛奶。",
+      "form": "produces",
+      "c": [
+        [
+          "produce results",
+          "产生成果"
+        ],
+        [
+          "mass produce",
+          "大批量生产"
+        ],
+        [
+          "produce food",
+          "生产食物"
+        ]
+      ],
+      "k": "spell",
+      "m": "名词重音在前，动词重音在后。"
     }
   ],
   "product": [
@@ -115999,16 +116121,16 @@
       "zh": "拉一下把手就能开门。",
       "c": [
         [
-          "give it a pull",
-          "拉一下"
+          "pull the door",
+          "拉门"
         ],
         [
           "pull over",
           "靠边停车"
         ],
         [
-          "pull the door",
-          "拉门"
+          "pull out",
+          "拔出，抽出"
         ]
       ],
       "k": "use",
@@ -119371,6 +119493,36 @@
       ],
       "k": "use",
       "m": "reason with sb 表“劝说、与人讲理”"
+    },
+    {
+      "for": [
+        "n. 原因，理由"
+      ],
+      "en": "There's no reason to be afraid.",
+      "zh": "没有理由害怕。",
+      "tatoeba": {
+        "id": 3030776,
+        "author": "Hybrid",
+        "zhId": 4642321,
+        "zhAuthor": "GlossaMatik",
+        "edited": true
+      },
+      "c": [
+        [
+          "the reason for",
+          "……的原因"
+        ],
+        [
+          "for some reason",
+          "不知为何"
+        ],
+        [
+          "the reason why",
+          "……的原因（接句子）"
+        ]
+      ],
+      "k": "use",
+      "m": "reason for 接名词，reason why 接句子。"
     }
   ],
   "rebel": [
@@ -128280,6 +128432,7 @@
     },
     {
       "for": [
+        "v. 跑，跑步",
         "v. 跑；奔跑"
       ],
       "en": "I ran as fast as I could.",
@@ -128294,16 +128447,16 @@
       },
       "c": [
         [
-          "go for a run",
-          "去跑步"
-        ],
-        [
           "run fast",
           "跑得快"
         ],
         [
           "run after",
           "追赶"
+        ],
+        [
+          "run away",
+          "逃跑"
         ]
       ],
       "k": "use",
@@ -131223,8 +131376,8 @@
           "雨季"
         ],
         [
-          "my favourite season",
-          "我最喜欢的季节"
+          "peak season",
+          "旺季"
         ]
       ],
       "k": "use",
@@ -167418,8 +167571,8 @@
           "带红色把手的杯子"
         ],
         [
-          "with a red handle",
-          "带红色把手的"
+          "with my friends",
+          "和朋友们一起"
         ]
       ],
       "k": "use",
@@ -188984,6 +189137,52 @@
       ],
       "k": "diff",
       "m": "cry 最常用；weep 较书面；sob 指抽泣。"
+    },
+    {
+      "for": [
+        "v. 哭；哭泣"
+      ],
+      "en": "The baby started to cry.",
+      "zh": "宝宝开始哭了。",
+      "c": [
+        [
+          "cry loudly",
+          "大声哭"
+        ],
+        [
+          "cry for help",
+          "大声呼救"
+        ],
+        [
+          "cry out",
+          "大声呼喊"
+        ]
+      ],
+      "k": "diff",
+      "m": "cry 最常用；weep 较书面；sob 指抽泣。"
+    },
+    {
+      "for": [
+        "v. 哭；喊叫；n. 哭声；叫喊"
+      ],
+      "en": "The baby started to cry.",
+      "zh": "宝宝开始哭了。",
+      "c": [
+        [
+          "cry loudly",
+          "大声哭"
+        ],
+        [
+          "cry for help",
+          "大声呼救"
+        ],
+        [
+          "cry out",
+          "大声呼喊"
+        ]
+      ],
+      "k": "diff",
+      "m": "cry 最常用；weep 较书面；sob 指抽泣。"
     }
   ],
   "inside": [
@@ -190887,6 +191086,36 @@
       ],
       "k": "spell",
       "m": "一个 r，两个 f：traf-fic。"
+    },
+    {
+      "for": [
+        "n. 交通，路上行驶的车辆"
+      ],
+      "en": "There's probably been a traffic accident.",
+      "zh": "可能发生交通事故了吧。",
+      "tatoeba": {
+        "id": 737181,
+        "author": "CM",
+        "zhId": 737180,
+        "zhAuthor": "GlossaMatik",
+        "edited": true
+      },
+      "c": [
+        [
+          "heavy traffic",
+          "交通拥挤"
+        ],
+        [
+          "traffic jam",
+          "交通堵塞"
+        ],
+        [
+          "traffic lights",
+          "交通信号灯"
+        ]
+      ],
+      "k": "use",
+      "m": "不可数名词，不说 a traffic。"
     }
   ],
   "castle": [
@@ -192833,6 +193062,35 @@
         [
           "have a snack",
           "吃点心"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 点心；小吃"
+      ],
+      "en": "There were many delicious snacks at the party.",
+      "zh": "派对上有很多美味的小吃。",
+      "form": "snacks",
+      "tatoeba": {
+        "id": 1218551,
+        "author": "CM",
+        "zhId": 13549621,
+        "zhAuthor": "LeviHighway",
+        "edited": true
+      },
+      "c": [
+        [
+          "have a snack",
+          "吃点心"
+        ],
+        [
+          "snack bar",
+          "小吃店"
+        ],
+        [
+          "a healthy snack",
+          "健康的零食"
         ]
       ]
     }
@@ -206135,6 +206393,29 @@
       ],
       "k": "spell",
       "m": "结尾是 -ary，不是 -ery。"
+    },
+    {
+      "for": [
+        "adj. 自愿的，义务的"
+      ],
+      "en": "She does voluntary work at the hospital.",
+      "zh": "她在医院做志愿工作。",
+      "c": [
+        [
+          "voluntary work",
+          "志愿工作"
+        ],
+        [
+          "on a voluntary basis",
+          "以自愿为原则"
+        ],
+        [
+          "a voluntary group",
+          "志愿团体"
+        ]
+      ],
+      "k": "split",
+      "m": "词根 vol 表示“意愿”。"
     }
   ],
   "salvage": [
@@ -207507,12 +207788,12 @@
           "带朋友来"
         ],
         [
-          "bring sth. to school",
-          "把某物带到学校"
-        ],
-        [
           "bring up",
           "提出；养育"
+        ],
+        [
+          "bring about",
+          "引起，导致"
         ]
       ],
       "k": "diff",
@@ -214464,6 +214745,36 @@
       ],
       "k": "spell",
       "m": "gu 中 u 不发音，勿漏写。"
+    },
+    {
+      "for": [
+        "v. 猜测；估计"
+      ],
+      "en": "I guess you want to see the bill.",
+      "zh": "我想你是要看账单吧。",
+      "tatoeba": {
+        "id": 8021691,
+        "author": "Amastan",
+        "zhId": 9408613,
+        "zhAuthor": "BobbyLee",
+        "edited": true
+      },
+      "c": [
+        [
+          "guess the answer",
+          "猜答案"
+        ],
+        [
+          "I guess so",
+          "我想是吧"
+        ],
+        [
+          "guess right",
+          "猜对"
+        ]
+      ],
+      "k": "spell",
+      "m": "gu 中 u 不发音，勿漏写。"
     }
   ],
   "chore": [
@@ -215144,12 +215455,12 @@
           "骑自行车"
         ],
         [
-          "bike lane",
-          "自行车道"
+          "by bike",
+          "骑自行车（表方式）"
         ],
         [
-          "a new bike",
-          "新自行车"
+          "bike lane",
+          "自行车道"
         ]
       ],
       "k": "use",
@@ -215386,8 +215697,8 @@
           "大城市"
         ],
         [
-          "city life",
-          "城市生活"
+          "capital city",
+          "首都；首府"
         ]
       ]
     }
@@ -216009,8 +216320,8 @@
           "厨房水槽"
         ],
         [
-          "open kitchen",
-          "开放式厨房"
+          "kitchen appliances",
+          "厨房电器"
         ]
       ],
       "k": "diff",
@@ -216189,8 +216500,8 @@
           "大嘴巴"
         ],
         [
-          "a mouth and two ears",
-          "一张嘴和两只耳朵"
+          "with your mouth full",
+          "嘴里塞满东西"
         ]
       ]
     }
@@ -216244,8 +216555,8 @@
           "昨晚"
         ],
         [
-          "good night",
-          "晚安"
+          "night shift",
+          "夜班"
         ]
       ],
       "k": "use",
@@ -216850,8 +217161,8 @@
           "校长"
         ],
         [
-          "a maths teacher",
-          "数学老师"
+          "teacher training",
+          "师资培训"
         ]
       ],
       "k": "use",
@@ -217646,6 +217957,10 @@
         [
           "be allowed to do",
           "被允许做某事"
+        ],
+        [
+          "allow time for",
+          "为……留出时间"
         ]
       ],
       "k": "use",
@@ -218092,8 +218407,8 @@
           "鸡舍"
         ],
         [
-          "a mother hen",
-          "老母鸡"
+          "a hen and her chicks",
+          "母鸡和小鸡"
         ]
       ],
       "k": "diff",
@@ -218863,8 +219178,12 @@
           "在架子上"
         ],
         [
-          "a book shelf",
-          "书架"
+          "the top shelf",
+          "最上面一层"
+        ],
+        [
+          "take sth off the shelf",
+          "从架子上取下某物"
         ]
       ],
       "k": "spell",
@@ -219324,6 +219643,56 @@
       ],
       "k": "spell",
       "m": "wolf 变复数：f 改 v 再加 es。"
+    }
+  ],
+  "cash": [
+    {
+      "for": [
+        "n. 现金"
+      ],
+      "en": "I want to pay in cash.",
+      "zh": "我想用现金付款。",
+      "c": [
+        [
+          "in cash",
+          "用现金"
+        ],
+        [
+          "cash flow",
+          "现金流"
+        ],
+        [
+          "pay cash",
+          "付现金"
+        ]
+      ],
+      "k": "diff",
+      "m": "cash 现金；cache 缓存、贮藏，两词同音"
+    }
+  ],
+  "pioneer": [
+    {
+      "for": [
+        "n. 先锋，先驱"
+      ],
+      "en": "He was a pioneer in developing new technology.",
+      "zh": "他是开发新技术的先驱。",
+      "c": [
+        [
+          "a pioneer in",
+          "…领域的先驱"
+        ],
+        [
+          "pioneer work",
+          "开创性工作"
+        ],
+        [
+          "a space pioneer",
+          "航天先驱"
+        ]
+      ],
+      "k": "spell",
+      "m": "重音在末音节：pio-NEER"
     }
   ]
 }
