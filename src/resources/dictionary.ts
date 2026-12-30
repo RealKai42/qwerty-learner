@@ -2839,7 +2839,7 @@ const childrenEnglish: DictionaryResource[] = [
   {
     id: 'zhongzhi-2020',
     name: '中职英语课标词汇',
-    description: '中职英语课程标准（2020 年版）附录里的全部单词，含初中学过的；前面按字母排列，后面是国家、月份、数词和星期',
+    description: '中职英语课程标准（2020 年版）附录词汇表的单词，含初中学过的；前面按字母排列，后面是国家、月份、数词和星期',
     category: '青少年英语',
     tags: ['通用'],
     url: '/dicts/Zhongzhi_2020.json',
