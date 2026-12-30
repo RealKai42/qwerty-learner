@@ -1654,7 +1654,10 @@ export const dictionaryTabs: DictionaryTab[] = [
     language: 'it',
     name: '意大利语',
     isOnePage: true,
-    shelves: [{ name: '入门', accepts: (dict) => dict.languageCategory === 'it', items: ['italian-basic'] }],
+    shelves: [
+      { name: '入门', accepts: (dict) => dict.languageCategory === 'it', items: ['italian-basic'] },
+      { name: '考试', items: ['italian-a2'] },
+    ],
   },
   {
     language: 'id',
