@@ -1,0 +1,409 @@
+[
+  {
+    "id": "fr-voyage-trois-pots-de-confiture",
+    "language": "fr",
+    "dict": "french-travel",
+    "from": "réserver",
+    "to": "d'accord",
+    "title": "Trois pots de confiture",
+    "titleZh": "三罐果酱",
+    "words": {
+      "réserver": "预订；保留",
+      "l'aller-retour": "往返票；往返（阳性；复数两部分都加 -s）",
+      "l'aéroport": "机场（阳性）",
+      "le passeport": "护照",
+      "la carte d'embarquement": "登机牌",
+      "le bagage en soute": "托运行李",
+      "le sac à dos": "双肩包",
+      "le contrôle de sécurité": "安检",
+      "le portique": "安检门",
+      "excusez-moi": "不好意思，打扰一下",
+      "embarquer": "登机，上船",
+      "le liquide": "液体",
+      "le vol": "航班，飞行；偷窃",
+      "le retard": "迟到，延误",
+      "fermé": "关门的，不营业的",
+      "la valise": "行李箱",
+      "à côté de": "在……旁边",
+      "en espèces": "用现金",
+      "gratuit": "免费的",
+      "d'accord": "好的；同意",
+      "la place": "座位；广场；位置",
+      "côté hublot": "靠窗（飞机座位）",
+      "décoller": "起飞；揭下",
+      "l'arrivée": "到达；终点（阴性）"
+    },
+    "text": [
+      [
+        {
+          "en": "Clara a réservé un aller-retour pour Montréal, où habite sa sœur Julie.",
+          "zh": "克拉拉订了去蒙特利尔的往返票，她的姐妹朱莉住在那里。"
+        },
+        {
+          "en": "À l'aéroport, elle montre son passeport et sa carte d'embarquement.",
+          "zh": "在机场，她出示护照和登机牌。"
+        },
+        {
+          "en": "Elle n'a pas de bagage en soute, seulement un sac à dos.",
+          "zh": "她没有托运行李，只有一个双肩包。"
+        },
+        {
+          "en": "Dedans, il y a trois pots de confiture de leur grand-mère.",
+          "zh": "包里有三罐她们祖母做的果酱。"
+        }
+      ],
+      [
+        {
+          "en": "Au contrôle de sécurité, devant le portique, un agent ouvre le sac.",
+          "zh": "安检时，在安检门前，一名工作人员打开了包。"
+        },
+        {
+          "en": "\"Excusez-moi, madame, vous ne pouvez pas embarquer avec ce liquide\", dit-il.",
+          "zh": "“不好意思，女士，您不能带着这种液体登机。”他说。"
+        },
+        {
+          "en": "Mais son vol a deux heures de retard, et le café est fermé.",
+          "zh": "可是她的航班晚点两小时，咖啡馆又关着门。"
+        },
+        {
+          "en": "Un voyageur affamé sort une baguette de sa valise.",
+          "zh": "一位饿坏了的旅客从行李箱里拿出一根法棍。"
+        }
+      ],
+      [
+        {
+          "en": "Clara s'assoit à côté de lui et ouvre les pots.",
+          "zh": "克拉拉在他旁边坐下，打开了果酱罐。"
+        },
+        {
+          "en": "Une dame veut payer en espèces, mais c'est gratuit.",
+          "zh": "一位女士想付现金，但这是免费的。"
+        },
+        {
+          "en": "Même l'agent goûte : \"D'accord, ce liquide est excellent !\"",
+          "zh": "连那名工作人员也尝了尝：“好吧，这种液体棒极了！”"
+        },
+        {
+          "en": "Les pots sont vides quand Clara trouve sa place côté hublot.",
+          "zh": "克拉拉找到自己靠窗的座位时，罐子已经空了。"
+        },
+        {
+          "en": "L'avion décolle enfin.",
+          "zh": "飞机终于起飞了。"
+        }
+      ],
+      [
+        {
+          "en": "À l'arrivée, Julie demande : \"Où est la confiture de mamie ?\"",
+          "zh": "到达时，朱莉问：“奶奶的果酱呢？”"
+        },
+        {
+          "en": "\"Elle était délicieuse\", répond Clara.",
+          "zh": "“味道好极了。”克拉拉回答。"
+        }
+      ]
+    ],
+    "forms": {
+      "réservé": "réserver",
+      "aller-retour": "l'aller-retour",
+      "l'aéroport": "l'aéroport",
+      "passeport": "le passeport",
+      "carte": "la carte d'embarquement",
+      "d'embarquement": "la carte d'embarquement",
+      "bagage": "le bagage en soute",
+      "soute": "le bagage en soute",
+      "dos": "le sac à dos",
+      "contrôle": "le contrôle de sécurité",
+      "sécurité": "le contrôle de sécurité",
+      "portique": "le portique",
+      "excusez-moi": "excusez-moi",
+      "embarquer": "embarquer",
+      "liquide": "le liquide",
+      "vol": "le vol",
+      "retard": "le retard",
+      "fermé": "fermé",
+      "valise": "la valise",
+      "espèces": "en espèces",
+      "gratuit": "gratuit",
+      "d'accord": "d'accord",
+      "place": "la place",
+      "hublot": "côté hublot",
+      "décolle": "décoller",
+      "l'arrivée": "l'arrivée"
+    }
+  },
+  {
+    "id": "fr-voyage-le-pneu-n-est-pas-compris",
+    "language": "fr",
+    "dict": "french-travel",
+    "from": "la station de taxis",
+    "to": "trempé",
+    "title": "Le pneu n'est pas compris",
+    "titleZh": "不含轮胎",
+    "words": {
+      "louer": "租；出租",
+      "la voiture": "车厢；汽车",
+      "le gîte": "（乡间）度假屋",
+      "le départ": "出发，离开",
+      "faire le plein": "加满油",
+      "l'itinéraire": "路线（阳性）",
+      "le péage": "（高速）收费站；过路费",
+      "la déviation": "绕行路线",
+      "le rond-point": "环岛（复数两部分都加 -s）",
+      "tourner": "转弯；转动；拍摄",
+      "à droite": "向右，在右边",
+      "à gauche": "向左，在左边",
+      "se perdre": "迷路（复合过去时用 être）",
+      "faire demi-tour": "掉头，往回走",
+      "le pneu": "轮胎",
+      "se garer": "停车（复合过去时用 être）",
+      "le panneau": "指示牌（复数 -x）",
+      "stationnement interdit": "禁止停车",
+      "en panne": "出故障，坏了",
+      "la dépanneuse": "救援拖车",
+      "l'orage": "雷雨（阳性）",
+      "trempé": "湿透的",
+      "la clé": "钥匙",
+      "le petit déjeuner": "早餐",
+      "compris": "包含在内的（阳性复数同形）"
+    },
+    "text": [
+      [
+        {
+          "en": "En août, Karim et Inès ont loué une petite voiture.",
+          "zh": "八月，卡里姆和伊内丝租了一辆小汽车。"
+        },
+        {
+          "en": "Leur gîte était à trois heures de route, près de la mer.",
+          "zh": "他们的度假屋有三小时车程，在海边附近。"
+        },
+        {
+          "en": "Avant le départ, Karim a fait le plein et vérifié l'itinéraire.",
+          "zh": "出发前，卡里姆加满了油，还核对了路线。"
+        }
+      ],
+      [
+        {
+          "en": "Après le péage, il y avait une déviation.",
+          "zh": "过了收费站，有一段绕行路线。"
+        },
+        {
+          "en": "Au premier rond-point, ils ont tourné à droite ; au deuxième, à gauche.",
+          "zh": "在第一个环岛，他们向右转；在第二个环岛，向左转。"
+        },
+        {
+          "en": "Ils se sont vite perdus et ont dû faire demi-tour.",
+          "zh": "他们很快就迷路了，只好掉头。"
+        },
+        {
+          "en": "Soudain, ils ont entendu un grand bruit : un pneu avait éclaté.",
+          "zh": "突然，他们听到一声巨响：一只轮胎爆了。"
+        },
+        {
+          "en": "Karim s'est garé devant un panneau \"stationnement interdit\".",
+          "zh": "卡里姆把车停在一块“禁止停车”的牌子前面。"
+        },
+        {
+          "en": "\"Même tomber en panne, ici, c'est interdit !\" a dit Inès.",
+          "zh": "“在这儿，连抛锚都不允许！”伊内丝说。"
+        }
+      ],
+      [
+        {
+          "en": "La dépanneuse est arrivée une heure plus tard, en plein orage.",
+          "zh": "一小时后，救援拖车在雷雨中到了。"
+        },
+        {
+          "en": "Le conducteur, trempé, leur a demandé où ils allaient.",
+          "zh": "司机浑身湿透，问他们要去哪里。"
+        },
+        {
+          "en": "Karim lui a montré l'adresse, et l'homme a ri.",
+          "zh": "卡里姆给他看了地址，那人笑了。"
+        },
+        {
+          "en": "\"Ce gîte, c'est chez moi !\"",
+          "zh": "“这间度假屋就是我家的！”"
+        }
+      ],
+      [
+        {
+          "en": "Il a sorti une clé de sa poche.",
+          "zh": "他从口袋里掏出一把钥匙。"
+        },
+        {
+          "en": "\"Le petit déjeuner est compris, mais pas le pneu !\"",
+          "zh": "“含早餐，但不含轮胎！”"
+        }
+      ]
+    ],
+    "forms": {
+      "loué": "louer",
+      "voiture": "la voiture",
+      "gîte": "le gîte",
+      "départ": "le départ",
+      "fait": "faire le plein",
+      "l'itinéraire": "l'itinéraire",
+      "péage": "le péage",
+      "déviation": "la déviation",
+      "rond-point": "le rond-point",
+      "tourné": "tourner",
+      "droite": "à droite",
+      "gauche": "à gauche",
+      "perdus": "se perdre",
+      "faire": "faire demi-tour",
+      "demi-tour": "faire demi-tour",
+      "pneu": "le pneu",
+      "garé": "se garer",
+      "panneau": "le panneau",
+      "stationnement": "stationnement interdit",
+      "panne": "en panne",
+      "dépanneuse": "la dépanneuse",
+      "orage": "l'orage",
+      "trempé": "trempé",
+      "clé": "la clé",
+      "petit": "le petit déjeuner",
+      "déjeuner": "le petit déjeuner",
+      "compris": "compris"
+    }
+  },
+  {
+    "id": "fr-voyage-la-plus-longue-queue-de-la-ville",
+    "language": "fr",
+    "dict": "french-travel",
+    "from": "entrée libre",
+    "to": "au revoir",
+    "title": "La plus longue queue de la ville",
+    "titleZh": "全城最长的队",
+    "words": {
+      "le séjour": "逗留；客厅",
+      "visiter": "参观（地方）",
+      "l'office de tourisme": "旅游咨询处（阳性）",
+      "le dépliant": "折页（介绍）",
+      "à pied": "步行",
+      "la canicule": "酷暑，热浪",
+      "les lunettes de soleil": "太阳镜（阴性复数）",
+      "la crème solaire": "防晒霜",
+      "au coin de": "在……拐角",
+      "le centre-ville": "市中心",
+      "l'entrée": "入口；进入（阴性）",
+      "le musée": "博物馆，美术馆",
+      "la cathédrale": "大教堂",
+      "faire la queue": "排队",
+      "le tarif réduit": "优惠票价",
+      "la visite guidée": "有讲解的参观，导览",
+      "c'est combien": "多少钱",
+      "le billet d'entrée": "门票",
+      "le chef-d'œuvre": "杰作（复数第一部分加 -s）",
+      "prendre en photo": "给……拍照",
+      "sans flash": "不开闪光灯",
+      "l'hôtel": "旅馆，酒店（阳性）",
+      "la carte postale": "明信片",
+      "le monument": "纪念性建筑，古迹",
+      "l'audioguide": "语音导览器（阳性）"
+    },
+    "text": [
+      [
+        {
+          "en": "Mei et Tao commencent leur séjour et veulent tout visiter.",
+          "zh": "小梅和阿涛开始了他们的旅程，什么都想参观。"
+        },
+        {
+          "en": "À l'office de tourisme, ils prennent un dépliant et partent à pied.",
+          "zh": "在旅游咨询处，他们拿了一份折页，步行出发。"
+        },
+        {
+          "en": "C'est la canicule : Mei met ses lunettes de soleil et de la crème solaire.",
+          "zh": "正值酷暑：小梅戴上太阳镜，涂了防晒霜。"
+        }
+      ],
+      [
+        {
+          "en": "Au coin d'une rue du centre-ville, ils voient cinquante personnes qui attendent.",
+          "zh": "在市中心一条街的拐角，他们看见五十个人在等着。"
+        },
+        {
+          "en": "\"C'est sûrement l'entrée du musée !\" dit Mei.",
+          "zh": "“这肯定是博物馆的入口！”小梅说。"
+        },
+        {
+          "en": "\"Ou celle de la cathédrale\", répond Tao.",
+          "zh": "“或者是大教堂的。”阿涛回答。"
+        },
+        {
+          "en": "Ils ne demandent rien et font la queue.",
+          "zh": "他们什么也没问，就排起队来。"
+        },
+        {
+          "en": "Tao espère un tarif réduit, et Mei une visite guidée.",
+          "zh": "阿涛盼着优惠票价，小梅盼着导览参观。"
+        }
+      ],
+      [
+        {
+          "en": "Quarante minutes plus tard, ils arrivent enfin devant un marchand de glaces.",
+          "zh": "四十分钟后，他们终于来到了一个卖冰淇淋的人面前。"
+        },
+        {
+          "en": "\"C'est combien, le billet d'entrée ?\" demande Tao.",
+          "zh": "“门票多少钱？”阿涛问。"
+        },
+        {
+          "en": "Le vendeur rit : \"Ici, le seul chef-d'œuvre est à la vanille.\"",
+          "zh": "卖冰淇淋的人笑了：“这里唯一的杰作是香草味的。”"
+        },
+        {
+          "en": "Mei achète deux grandes glaces et les prend en photo, sans flash.",
+          "zh": "小梅买了两个大冰淇淋，给它们拍了照，没开闪光灯。"
+        }
+      ],
+      [
+        {
+          "en": "Le soir, à l'hôtel, Tao écrit une carte postale à ses parents.",
+          "zh": "晚上在酒店，阿涛给父母写了一张明信片。"
+        },
+        {
+          "en": "\"Nous avons vu un beau monument, sans audioguide, mais avec deux boules.\"",
+          "zh": "“我们看了一座美丽的古迹，没有语音导览器，但有两个冰淇淋球。”"
+        }
+      ]
+    ],
+    "forms": {
+      "séjour": "le séjour",
+      "visiter": "visiter",
+      "l'office": "l'office de tourisme",
+      "tourisme": "l'office de tourisme",
+      "dépliant": "le dépliant",
+      "pied": "à pied",
+      "canicule": "la canicule",
+      "lunettes": "les lunettes de soleil",
+      "soleil": "les lunettes de soleil",
+      "crème": "la crème solaire",
+      "solaire": "la crème solaire",
+      "coin": "au coin de",
+      "d'une": "au coin de",
+      "centre-ville": "le centre-ville",
+      "l'entrée": "l'entrée",
+      "musée": "le musée",
+      "cathédrale": "la cathédrale",
+      "font": "faire la queue",
+      "queue": "faire la queue",
+      "tarif": "le tarif réduit",
+      "réduit": "le tarif réduit",
+      "visite": "la visite guidée",
+      "guidée": "la visite guidée",
+      "combien": "c'est combien",
+      "billet": "le billet d'entrée",
+      "d'entrée": "le billet d'entrée",
+      "chef-d'œuvre": "le chef-d'œuvre",
+      "prend": "prendre en photo",
+      "photo": "prendre en photo",
+      "flash": "sans flash",
+      "l'hôtel": "l'hôtel",
+      "carte": "la carte postale",
+      "postale": "la carte postale",
+      "monument": "le monument",
+      "audioguide": "l'audioguide"
+    }
+  }
+]

@@ -1,0 +1,414 @@
+[
+  {
+    "id": "es-salud-una-nota-en-la-farmacia",
+    "language": "es",
+    "dict": "spanish-health",
+    "from": "la cabeza",
+    "to": "la tirita",
+    "title": "Una nota en la farmacia",
+    "titleZh": "药店里的纸条",
+    "words": {
+      "la tos": "咳嗽",
+      "la nariz tapada": "鼻塞",
+      "quedarse afónico": "（嗓子）失声",
+      "la mascarilla": "口罩；面膜",
+      "la farmacia": "药店",
+      "tener fiebre": "发烧（不规则）",
+      "el dolor de cabeza": "头疼",
+      "la garganta": "喉咙，嗓子",
+      "inflamado": "发炎的，红肿的",
+      "el farmacéutico": "药剂师（阴性 -a）",
+      "el medicamento": "药",
+      "la gripe": "流感",
+      "el antibiótico": "抗生素",
+      "el virus": "病毒（复数同形）",
+      "guardar reposo": "卧床休息，静养",
+      "la pastilla": "药片；（肥皂等）一块",
+      "el paracetamol": "对乙酰氨基酚（退烧止痛药）",
+      "el jarabe": "糖浆（药）",
+      "antes de las comidas": "饭前",
+      "la dosis": "剂量（复数同形）",
+      "el prospecto": "药品说明书",
+      "estornudar": "打喷嚏",
+      "la tirita": "创可贴",
+      "toser": "咳嗽"
+    },
+    "text": [
+      [
+        {
+          "en": "El lunes me desperté con tos y la nariz tapada.",
+          "zh": "星期一我醒来时，又咳嗽又鼻塞。"
+        },
+        {
+          "en": "Además, me había quedado afónica y no podía decir ni una palabra.",
+          "zh": "而且我失声了，一句话也说不出来。"
+        },
+        {
+          "en": "Me puse una mascarilla y fui a la farmacia con un cuaderno.",
+          "zh": "我戴上口罩，带着一个本子去了药店。"
+        },
+        {
+          "en": "Escribí: \"Tengo fiebre, dolor de cabeza y la garganta muy inflamada.\"",
+          "zh": "我写道：“我发烧、头疼，嗓子红肿得厉害。”"
+        }
+      ],
+      [
+        {
+          "en": "El farmacéutico leyó la nota, cogió un papel y también escribió.",
+          "zh": "药剂师看了纸条，拿起一张纸，也写了起来。"
+        },
+        {
+          "en": "\"¿Toma usted algún medicamento?\", decía el papel.",
+          "zh": "“您在吃什么药吗？”纸上写着。"
+        },
+        {
+          "en": "Escribí que no, y él siguió: \"Parece gripe.\"",
+          "zh": "我写“没有”，他接着写道：“看起来像流感。”"
+        },
+        {
+          "en": "\"El antibiótico no sirve contra un virus; tiene que guardar reposo.\"",
+          "zh": "“抗生素对病毒没有用；您得卧床休息。”"
+        },
+        {
+          "en": "Me dio pastillas de paracetamol y un jarabe para tomar antes de las comidas.",
+          "zh": "他给了我对乙酰氨基酚药片，还有一瓶饭前喝的糖浆。"
+        },
+        {
+          "en": "En otra nota puso: \"Respete la dosis y lea el prospecto.\"",
+          "zh": "他在另一张纸条上写道：“请按剂量服用，并阅读说明书。”"
+        }
+      ],
+      [
+        {
+          "en": "Detrás de mí, una señora empezó a estornudar y escribió: \"Quiero tiritas.\"",
+          "zh": "在我身后，一位女士打起了喷嚏，写道：“我要创可贴。”"
+        },
+        {
+          "en": "Entonces una niña preguntó en voz alta: \"¿Por qué no habla nadie?\"",
+          "zh": "这时，一个小女孩大声问：“为什么谁都不说话？”"
+        },
+        {
+          "en": "Yo la miré, me reí y empecé a toser.",
+          "zh": "我看了看她，笑了，然后咳嗽起来。"
+        },
+        {
+          "en": "El farmacéutico se puso rojo: \"¡Ah! ¿Pero usted me oye?\"",
+          "zh": "药剂师脸红了：“啊！原来您听得见我说话？”"
+        }
+      ]
+    ],
+    "forms": {
+      "tos": "la tos",
+      "nariz": "la nariz tapada",
+      "tapada": "la nariz tapada",
+      "quedado": "quedarse afónico",
+      "afónica": "quedarse afónico",
+      "mascarilla": "la mascarilla",
+      "farmacia": "la farmacia",
+      "tengo": "tener fiebre",
+      "fiebre": "tener fiebre",
+      "dolor": "el dolor de cabeza",
+      "cabeza": "el dolor de cabeza",
+      "garganta": "la garganta",
+      "inflamada": "inflamado",
+      "farmacéutico": "el farmacéutico",
+      "medicamento": "el medicamento",
+      "gripe": "la gripe",
+      "antibiótico": "el antibiótico",
+      "virus": "el virus",
+      "guardar": "guardar reposo",
+      "reposo": "guardar reposo",
+      "pastillas": "la pastilla",
+      "paracetamol": "el paracetamol",
+      "jarabe": "el jarabe",
+      "antes": "antes de las comidas",
+      "comidas": "antes de las comidas",
+      "dosis": "la dosis",
+      "prospecto": "el prospecto",
+      "estornudar": "estornudar",
+      "tiritas": "la tirita",
+      "toser": "toser"
+    }
+  },
+  {
+    "id": "es-salud-el-doctor-internet",
+    "language": "es",
+    "dict": "spanish-health",
+    "from": "la falta de aire",
+    "to": "la pomada",
+    "title": "El doctor Internet",
+    "titleZh": "网络医生",
+    "words": {
+      "desde hace días": "好几天以来",
+      "picar": "发痒；（虫）叮咬；（食物）辣（变位时拼写有变化）",
+      "el cuello": "脖子；领子",
+      "el síntoma": "症状",
+      "la enfermedad": "病，疾病",
+      "grave": "严重的",
+      "pedir hora": "预约（时间）（现在时 e 变 i）",
+      "el médico de cabecera": "全科医生，家庭医生",
+      "la prueba": "（医学）检查，化验；证据",
+      "la sala de espera": "候诊室，等候室",
+      "sudar": "出汗",
+      "la palpitación": "心悸，心慌（常用复数）",
+      "el análisis de sangre": "验血",
+      "la ecografía": "超声检查，B 超",
+      "el cardiólogo": "心脏科医生（阴性 -a）",
+      "la consulta": "诊室；咨询，查阅",
+      "tomar la tensión": "量血压",
+      "auscultar": "听诊",
+      "abra la boca": "请张开嘴",
+      "saque la lengua": "请伸出舌头",
+      "respire hondo": "请深呼吸",
+      "el sarpullido": "皮疹，疹子",
+      "alérgico": "过敏的（+ a）",
+      "mareado": "头晕的，恶心的",
+      "el diagnóstico": "诊断",
+      "recetar": "开（药方）",
+      "la pomada": "药膏，软膏",
+      "sentirse mejor": "感觉好些（现在时 e 变 ie）"
+    },
+    "text": [
+      [
+        {
+          "en": "Desde hace días, a Tomás le pica mucho el cuello.",
+          "zh": "好几天以来，托马斯的脖子一直很痒。"
+        },
+        {
+          "en": "Busca los síntomas en internet y lee durante tres horas.",
+          "zh": "他在网上查症状，看了三个小时。"
+        },
+        {
+          "en": "Está seguro: tiene una enfermedad muy grave.",
+          "zh": "他确信：自己得了很严重的病。"
+        },
+        {
+          "en": "Pide hora con su médica de cabecera y prepara una lista de pruebas.",
+          "zh": "他向自己的家庭医生预约，还准备了一张检查清单。"
+        }
+      ],
+      [
+        {
+          "en": "En la sala de espera empieza a sudar y tiene palpitaciones.",
+          "zh": "在候诊室里，他开始出汗，心也慌了起来。"
+        },
+        {
+          "en": "\"Necesito un análisis de sangre, una ecografía y un cardiólogo\", dice en la consulta.",
+          "zh": "“我需要验血、做 B 超，还要看心脏科医生。”他在诊室里说。"
+        },
+        {
+          "en": "La doctora sonríe, le toma la tensión y lo ausculta.",
+          "zh": "医生笑了笑，给他量血压，又给他听诊。"
+        },
+        {
+          "en": "\"Abra la boca, saque la lengua y respire hondo\", le pide.",
+          "zh": "“请张开嘴，伸出舌头，深呼吸。”她对他说。"
+        },
+        {
+          "en": "Todo está bien, pero hay un sarpullido en el cuello.",
+          "zh": "一切正常，但脖子上有一片疹子。"
+        },
+        {
+          "en": "\"¿Es usted alérgico a algo?\", pregunta ella.",
+          "zh": "“您对什么东西过敏吗？”她问。"
+        }
+      ],
+      [
+        {
+          "en": "\"No, doctora, pero estoy mareado\", contesta Tomás.",
+          "zh": "“没有，医生，但我头晕。”托马斯回答。"
+        },
+        {
+          "en": "Ella mira su jersey nuevo y descubre una etiqueta dura.",
+          "zh": "她看了看他的新毛衣，发现了一个硬硬的标签。"
+        },
+        {
+          "en": "\"Aquí está el diagnóstico\", dice, y saca unas tijeras.",
+          "zh": "“诊断结果在这儿呢。”她说着，拿出一把剪刀。"
+        },
+        {
+          "en": "Luego le receta una pomada y una semana sin internet.",
+          "zh": "然后她给他开了一支药膏，外加一个星期不上网。"
+        },
+        {
+          "en": "Tomás ya se siente mejor, pero pregunta: \"¿Están limpias las tijeras?\"",
+          "zh": "托马斯已经感觉好些了，但他还是问：“剪刀干净吗？”"
+        }
+      ]
+    ],
+    "forms": {
+      "desde": "desde hace días",
+      "hace": "desde hace días",
+      "días": "desde hace días",
+      "pica": "picar",
+      "cuello": "el cuello",
+      "síntomas": "el síntoma",
+      "enfermedad": "la enfermedad",
+      "grave": "grave",
+      "hora": "pedir hora",
+      "médica": "el médico de cabecera",
+      "cabecera": "el médico de cabecera",
+      "pruebas": "la prueba",
+      "sala": "la sala de espera",
+      "espera": "la sala de espera",
+      "sudar": "sudar",
+      "palpitaciones": "la palpitación",
+      "análisis": "el análisis de sangre",
+      "sangre": "el análisis de sangre",
+      "ecografía": "la ecografía",
+      "cardiólogo": "el cardiólogo",
+      "consulta": "la consulta",
+      "toma": "tomar la tensión",
+      "tensión": "tomar la tensión",
+      "ausculta": "auscultar",
+      "abra": "abra la boca",
+      "boca": "abra la boca",
+      "saque": "saque la lengua",
+      "lengua": "saque la lengua",
+      "respire": "respire hondo",
+      "hondo": "respire hondo",
+      "sarpullido": "el sarpullido",
+      "alérgico": "alérgico",
+      "mareado": "mareado",
+      "diagnóstico": "el diagnóstico",
+      "receta": "recetar",
+      "pomada": "la pomada",
+      "siente": "sentirse mejor",
+      "mejor": "sentirse mejor"
+    }
+  },
+  {
+    "id": "es-salud-el-padre-nervioso",
+    "language": "es",
+    "dict": "spanish-health",
+    "from": "el TAC",
+    "to": "el periodo de carencia",
+    "title": "El padre nervioso",
+    "titleZh": "紧张的爸爸",
+    "words": {
+      "embarazada": "怀孕的",
+      "la contracción": "宫缩；收缩（复数 -es，不带重音符号）",
+      "el pañal": "尿布，纸尿裤（复数 -es）",
+      "el biberón": "奶瓶（复数 -es，不带重音符号）",
+      "el hospital": "医院",
+      "la matrona": "助产士（女性）",
+      "relájese": "请放松",
+      "el enfermero": "护士（阴性 -a）",
+      "la aguja": "针；针头",
+      "la anestesia": "麻醉",
+      "me duele": "我（某处）疼",
+      "la barriga": "（口语）肚子",
+      "las náuseas": "恶心，想吐（阴性复数）",
+      "desmayarse": "晕倒，昏厥",
+      "la cabeza": "头",
+      "la camilla": "诊疗床；担架",
+      "la herida": "伤口",
+      "los puntos": "（伤口的）缝线（阳性复数）；点",
+      "la venda": "绷带",
+      "dar a luz": "分娩，生孩子（不规则）",
+      "la cesárea": "剖宫产",
+      "el recién nacido": "新生儿（阴性 -a）",
+      "el brazo": "手臂，胳膊",
+      "el paciente": "病人（阳性，阴性同形）",
+      "el alta": "出院许可，出院（阴性）"
+    },
+    "text": [
+      [
+        {
+          "en": "A las tres de la madrugada, Elena despertó a Raúl: \"Creo que ya viene.\"",
+          "zh": "凌晨三点，埃莱娜叫醒了劳尔：“我觉得孩子要来了。”"
+        },
+        {
+          "en": "Estaba embarazada de nueve meses y tenía contracciones cada cinco minutos.",
+          "zh": "她怀孕九个月了，每五分钟宫缩一次。"
+        },
+        {
+          "en": "Raúl cogió los pañales y el biberón, y se fue sin ella.",
+          "zh": "劳尔拿上纸尿裤和奶瓶，却没带上她就走了。"
+        },
+        {
+          "en": "Volvió a buscarla y llegaron juntos al hospital.",
+          "zh": "他又回来接她了，两人一起到了医院。"
+        }
+      ],
+      [
+        {
+          "en": "La matrona enseñó a Elena a respirar, pero Raúl respiraba más fuerte.",
+          "zh": "助产士教埃莱娜呼吸，可劳尔喘得更厉害。"
+        },
+        {
+          "en": "\"Relájese, señor\", dijo un enfermero.",
+          "zh": "“请放松，先生。”一名男护士说。"
+        },
+        {
+          "en": "Raúl vio la aguja de la anestesia y se puso blanco.",
+          "zh": "劳尔看见了打麻醉的针，脸一下子白了。"
+        },
+        {
+          "en": "\"Me duele la barriga y tengo náuseas\", dijo él, no ella.",
+          "zh": "“我肚子疼，还恶心。”说这话的是他，不是她。"
+        },
+        {
+          "en": "Un minuto después se desmayó y se dio un golpe en la cabeza.",
+          "zh": "一分钟后，他晕倒了，撞到了头。"
+        }
+      ],
+      [
+        {
+          "en": "Lo llevaron en una camilla y le curaron la herida.",
+          "zh": "他们用担架把他抬走，给他处理了伤口。"
+        },
+        {
+          "en": "Necesitó tres puntos y una venda.",
+          "zh": "他缝了三针，还缠了绷带。"
+        },
+        {
+          "en": "Mientras tanto, Elena dio a luz sin cesárea.",
+          "zh": "与此同时，埃莱娜生下了孩子，没有剖宫产。"
+        }
+      ],
+      [
+        {
+          "en": "Cuando Raúl volvió, ella tenía a la recién nacida en brazos.",
+          "zh": "劳尔回来时，她正抱着刚出生的女儿。"
+        },
+        {
+          "en": "\"¿Quién es el paciente aquí?\", preguntó ella, riendo.",
+          "zh": "“这里到底谁是病人？”她笑着问。"
+        },
+        {
+          "en": "Dos días después, les dieron el alta a los tres.",
+          "zh": "两天后，他们三个人都出院了。"
+        }
+      ]
+    ],
+    "forms": {
+      "embarazada": "embarazada",
+      "contracciones": "la contracción",
+      "pañales": "el pañal",
+      "biberón": "el biberón",
+      "hospital": "el hospital",
+      "matrona": "la matrona",
+      "relájese": "relájese",
+      "enfermero": "el enfermero",
+      "aguja": "la aguja",
+      "anestesia": "la anestesia",
+      "duele": "me duele",
+      "barriga": "la barriga",
+      "náuseas": "las náuseas",
+      "desmayó": "desmayarse",
+      "cabeza": "la cabeza",
+      "camilla": "la camilla",
+      "herida": "la herida",
+      "puntos": "los puntos",
+      "venda": "la venda",
+      "luz": "dar a luz",
+      "cesárea": "la cesárea",
+      "recién": "el recién nacido",
+      "nacida": "el recién nacido",
+      "brazos": "el brazo",
+      "paciente": "el paciente",
+      "alta": "el alta"
+    }
+  }
+]

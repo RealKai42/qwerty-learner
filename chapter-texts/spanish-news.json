@@ -1,0 +1,400 @@
+[
+  {
+    "id": "es-actualidad-croquetas-para-un-estafador",
+    "language": "es",
+    "dict": "spanish-news",
+    "from": "la prensa",
+    "to": "superar",
+    "title": "Croquetas para un estafador",
+    "titleZh": "给骗子的炸丸子",
+    "words": {
+      "la estafa": "诈骗",
+      "la tercera edad": "老年（人群）",
+      "la ciberseguridad": "网络安全",
+      "la brecha digital": "数字鸿沟",
+      "subrayar": "强调；画线标出",
+      "el docente": "教师（阳性，阴性同形）；教学的",
+      "el informe": "报告",
+      "el delito": "犯罪，罪行",
+      "dispararse": "飙升，猛涨",
+      "la víctima": "受害者",
+      "la cifra récord": "创纪录的数字（复数只变第一个词）",
+      "suplantar la identidad": "冒用身份，冒充（某人）",
+      "la inteligencia artificial": "人工智能",
+      "advertir": "警告，提醒（现在时 e 变 ie）",
+      "hacer hincapié": "强调（+ en）（不规则）",
+      "la privacidad": "隐私",
+      "el bulo": "谣言，假消息（西班牙）",
+      "la noticia falsa": "假新闻",
+      "la pensión": "养老金；小旅馆",
+      "denunciar": "报案；揭发",
+      "los hechos": "（案件的）事发经过，案情",
+      "superar": "超过；克服",
+      "al parecer": "据说，看来",
+      "el sospechoso": "嫌疑人（阴性 -a）；可疑的"
+    },
+    "text": [
+      [
+        {
+          "en": "Las estafas tienen un nuevo enemigo en Puerto Lirio: la tercera edad.",
+          "zh": "在利里奥港，诈骗有了新的对手：老年人。"
+        },
+        {
+          "en": "Cada martes, treinta jubilados estudian ciberseguridad.",
+          "zh": "每个星期二，三十位退休老人学习网络安全。"
+        },
+        {
+          "en": "\"Queremos reducir la brecha digital\", subraya la docente, Lola Prats.",
+          "zh": "“我们想缩小数字鸿沟。”女教师洛拉·普拉茨强调。"
+        }
+      ],
+      [
+        {
+          "en": "Según un informe, este delito se disparó el año pasado.",
+          "zh": "据一份报告，这类犯罪去年激增。"
+        },
+        {
+          "en": "Hubo sesenta víctimas, una cifra récord.",
+          "zh": "受害者有六十名，创下了纪录。"
+        },
+        {
+          "en": "Los estafadores suplantan la identidad de bancos o familiares.",
+          "zh": "骗子冒充银行或亲属。"
+        },
+        {
+          "en": "Algunos imitan voces con inteligencia artificial, advierte Prats.",
+          "zh": "普拉茨提醒，有些人用人工智能模仿声音。"
+        },
+        {
+          "en": "El curso hace hincapié en la privacidad y enseña a reconocer bulos y noticias falsas.",
+          "zh": "课程着重讲隐私，还教人识别谣言和假新闻。"
+        }
+      ],
+      [
+        {
+          "en": "El martes pasado, en plena clase, sonó el móvil de Amparo Gil, de ochenta años.",
+          "zh": "上星期二，课上到一半，八十岁的安帕罗·希尔的手机响了。"
+        },
+        {
+          "en": "Un hombre dijo que era su nieto y le pidió parte de su pensión.",
+          "zh": "一个男人说自己是她孙子，向她要一部分养老金。"
+        },
+        {
+          "en": "Amparo no tiene nietos, pero le explicó su receta de croquetas.",
+          "zh": "安帕罗没有孙子，却给他讲起了自己的炸丸子做法。"
+        },
+        {
+          "en": "Mientras, sus compañeros denunciaron los hechos.",
+          "zh": "与此同时，同学们报了案，说明了事情经过。"
+        },
+        {
+          "en": "La llamada superó los cuarenta minutos y, al parecer, colgó el sospechoso.",
+          "zh": "通话超过了四十分钟，据说是嫌疑人先挂的。"
+        },
+        {
+          "en": "\"No me dejó llegar al aceite\", lamentó Amparo. \"Así no le van a salir bien.\"",
+          "zh": "“他没让我讲到下油锅那一步，”安帕罗遗憾地说，“这样他可做不好。”"
+        }
+      ]
+    ],
+    "forms": {
+      "estafas": "la estafa",
+      "tercera": "la tercera edad",
+      "edad": "la tercera edad",
+      "ciberseguridad": "la ciberseguridad",
+      "brecha": "la brecha digital",
+      "digital": "la brecha digital",
+      "subraya": "subrayar",
+      "docente": "el docente",
+      "informe": "el informe",
+      "delito": "el delito",
+      "disparó": "dispararse",
+      "víctimas": "la víctima",
+      "cifra": "la cifra récord",
+      "récord": "la cifra récord",
+      "suplantan": "suplantar la identidad",
+      "identidad": "suplantar la identidad",
+      "inteligencia": "la inteligencia artificial",
+      "artificial": "la inteligencia artificial",
+      "advierte": "advertir",
+      "hace": "hacer hincapié",
+      "hincapié": "hacer hincapié",
+      "privacidad": "la privacidad",
+      "bulos": "el bulo",
+      "noticias": "la noticia falsa",
+      "falsas": "la noticia falsa",
+      "pensión": "la pensión",
+      "denunciaron": "denunciar",
+      "hechos": "los hechos",
+      "superó": "superar",
+      "parecer": "al parecer",
+      "sospechoso": "el sospechoso"
+    }
+  },
+  {
+    "id": "es-actualidad-la-escuela-bajo-el-agua",
+    "language": "es",
+    "dict": "spanish-news",
+    "from": "el producto interior bruto",
+    "to": "el patrimonio cultural",
+    "title": "La escuela bajo el agua",
+    "titleZh": "水下的学校",
+    "words": {
+      "la sequía": "干旱",
+      "la ola de calor": "热浪",
+      "el embalse": "水库，蓄水库",
+      "el comunicado": "公报，声明",
+      "situarse en": "（数值）为，处于（变位时 u 带重音符号）",
+      "el descenso": "下降",
+      "el punto porcentual": "百分点（复数两个词都变）",
+      "con respecto a": "与……相比；关于",
+      "prever": "预计，预料（不规则）",
+      "las precipitaciones": "降水，降雨量",
+      "el alcalde": "市长，镇长（阴性 -sa）",
+      "hacer un llamamiento": "呼吁（+ a）（不规则）",
+      "la normativa": "规章，法规",
+      "entrar en vigor": "生效",
+      "el suministro": "供应（水、电、气）",
+      "confirmar": "确认，证实",
+      "el portavoz": "发言人（阳性，阴性同形；复数词尾 -ces；拉美多说 el vocero）",
+      "hacerse viral": "（在网上）走红，疯传（不规则）",
+      "la red social": "社交网络，社交平台（复数两个词都变）",
+      "duplicarse": "翻一番（变位时拼写有变化）",
+      "medioambiental": "环境的，环保的（复数 -es）",
+      "alertar": "提醒，发出警告（+ de 或 sobre）",
+      "el residuo": "废弃物，垃圾",
+      "el patrimonio cultural": "文化遗产（复数两个词都变）",
+      "en declaraciones a": "在接受（某媒体）采访时说"
+    },
+    "text": [
+      [
+        {
+          "en": "La sequía y la ola de calor han dejado casi vacío el embalse de Valdearcilla.",
+          "zh": "干旱和热浪使巴尔德阿西利亚的水库几乎见了底。"
+        },
+        {
+          "en": "Según un comunicado, el nivel se sitúa en el veintidós por ciento.",
+          "zh": "据公报，水位目前为百分之二十二。"
+        },
+        {
+          "en": "Es un descenso de quince puntos porcentuales con respecto a la primavera.",
+          "zh": "与春天相比，下降了十五个百分点。"
+        },
+        {
+          "en": "No se prevén precipitaciones hasta octubre.",
+          "zh": "预计十月之前不会有降水。"
+        }
+      ],
+      [
+        {
+          "en": "La alcaldesa, Remedios Cano, hizo un llamamiento para ahorrar agua.",
+          "zh": "女镇长雷梅迪奥斯·卡诺呼吁节约用水。"
+        },
+        {
+          "en": "La normativa, que prohíbe llenar piscinas, entrará en vigor el lunes.",
+          "zh": "禁止给泳池注水的规定将于星期一生效。"
+        },
+        {
+          "en": "El suministro está garantizado, confirmó un portavoz.",
+          "zh": "一位发言人证实，供水有保障。"
+        }
+      ],
+      [
+        {
+          "en": "Al bajar el agua, apareció el pueblo antiguo, sumergido hace sesenta años.",
+          "zh": "水位下降后，六十年前被淹没的老村子露了出来。"
+        },
+        {
+          "en": "Las fotos se hicieron virales en redes sociales y las visitas se duplicaron.",
+          "zh": "照片在社交网络上走红，游客翻了一番。"
+        },
+        {
+          "en": "Un grupo medioambiental alerta del exceso de residuos.",
+          "zh": "一个环保团体提醒说垃圾过多。"
+        },
+        {
+          "en": "El ayuntamiento quiere proteger las ruinas como patrimonio cultural.",
+          "zh": "镇政府希望把遗址作为文化遗产保护起来。"
+        }
+      ],
+      [
+        {
+          "en": "El domingo, Eusebio Rey, de setenta años, volvió a su escuela.",
+          "zh": "星期天，七十岁的欧塞维奥·雷伊回到了自己的学校。"
+        },
+        {
+          "en": "\"De niño siempre llegaba tarde\", contó en declaraciones a este periódico.",
+          "zh": "“我小时候总是迟到。”他在接受本报采访时说。"
+        },
+        {
+          "en": "\"Hoy llego con sesenta años de retraso y el maestro no dice nada.\"",
+          "zh": "“今天我迟到了六十年，老师却什么也没说。”"
+        }
+      ]
+    ],
+    "forms": {
+      "sequía": "la sequía",
+      "ola": "la ola de calor",
+      "calor": "la ola de calor",
+      "embalse": "el embalse",
+      "comunicado": "el comunicado",
+      "sitúa": "situarse en",
+      "descenso": "el descenso",
+      "puntos": "el punto porcentual",
+      "porcentuales": "el punto porcentual",
+      "respecto": "con respecto a",
+      "prevén": "prever",
+      "precipitaciones": "las precipitaciones",
+      "alcaldesa": "el alcalde",
+      "hizo": "hacer un llamamiento",
+      "llamamiento": "hacer un llamamiento",
+      "normativa": "la normativa",
+      "entrará": "entrar en vigor",
+      "vigor": "entrar en vigor",
+      "suministro": "el suministro",
+      "confirmó": "confirmar",
+      "portavoz": "el portavoz",
+      "hicieron": "hacerse viral",
+      "virales": "hacerse viral",
+      "redes": "la red social",
+      "sociales": "la red social",
+      "duplicaron": "duplicarse",
+      "medioambiental": "medioambiental",
+      "alerta": "alertar",
+      "residuos": "el residuo",
+      "patrimonio": "el patrimonio cultural",
+      "cultural": "el patrimonio cultural",
+      "declaraciones": "en declaraciones a"
+    }
+  },
+  {
+    "id": "es-actualidad-el-gallo-de-fresnedal",
+    "language": "es",
+    "dict": "spanish-news",
+    "from": "el acoso escolar",
+    "to": "tomar medidas",
+    "title": "El gallo de Fresnedal",
+    "titleZh": "弗雷斯内达尔的公鸡",
+    "words": {
+      "la despoblación": "人口流失，人口减少（复数 -es，不带重音符号）",
+      "el censo": "人口普查；选民名册",
+      "la natalidad": "出生率",
+      "el envejecimiento": "老龄化；衰老",
+      "la tendencia": "趋势，倾向",
+      "la vivienda social": "保障性住房，公租房",
+      "el coste de la vida": "生活成本",
+      "la conciliación familiar": "工作与家庭的平衡（复数第一个词 -es，不带重音符号）",
+      "el inmigrante": "移民（移入的）（阳性，阴性同形）",
+      "el trabajador autónomo": "自雇人士，个体经营者（阴性两个词都变）",
+      "la empresa emergente": "初创公司",
+      "el panel solar": "太阳能板（复数两个词都变）",
+      "la jubilación": "退休；退休金（复数 -es，不带重音符号）",
+      "el alumnado": "全体学生（集合名词）",
+      "la acogida": "收容，接待",
+      "la convivencia": "和睦相处，共同生活",
+      "la reivindicación": "要求，诉求",
+      "el pleno": "（议会等的）全体会议",
+      "el alcalde": "市长，镇长（阴性 -sa）",
+      "mediar": "调解，斡旋（+ en 或 entre）",
+      "la polémica": "争论，争议",
+      "el pacto": "协定",
+      "la votación": "投票表决（复数 -es，不带重音符号）",
+      "el cargo público": "公职；公职人员"
+    },
+    "text": [
+      [
+        {
+          "en": "Tras décadas de despoblación, Fresnedal ha recibido este año a veintitrés nuevos vecinos.",
+          "zh": "经历了几十年的人口流失，弗雷斯内达尔今年迎来了二十三位新居民。"
+        },
+        {
+          "en": "El último censo contaba noventa habitantes y ningún niño.",
+          "zh": "上一次人口普查统计到九十位居民，没有一个孩子。"
+        },
+        {
+          "en": "La baja natalidad y el envejecimiento parecían irreversibles.",
+          "zh": "低出生率和老龄化似乎不可逆转。"
+        }
+      ],
+      [
+        {
+          "en": "La tendencia cambió cuando el pueblo convirtió casas vacías en viviendas sociales.",
+          "zh": "村里把空房改成保障性住房后，趋势变了。"
+        },
+        {
+          "en": "El bajo coste de la vida y la conciliación familiar hicieron el resto.",
+          "zh": "低廉的生活成本和工作与家庭的平衡促成了其余的改变。"
+        },
+        {
+          "en": "Han llegado inmigrantes de tres países, trabajadores autónomos y una empresa emergente de paneles solares.",
+          "zh": "来的有三个国家的移民、个体经营者，还有一家做太阳能板的初创公司。"
+        },
+        {
+          "en": "La escuela, cerrada desde la jubilación del maestro, tiene un alumnado de siete niños.",
+          "zh": "自从老师退休就关闭的学校，现在有七名学生。"
+        }
+      ],
+      [
+        {
+          "en": "La acogida fue cálida, pero la convivencia se complicó por un gallo.",
+          "zh": "接待很热情，但因为一只公鸡，相处变得复杂起来。"
+        },
+        {
+          "en": "Kiko canta a las cinco; los recién llegados llevaron su reivindicación al pleno.",
+          "zh": "基科五点打鸣；新来的居民把诉求带到了村议会的全体会议上。"
+        },
+        {
+          "en": "El alcalde, Julián Soto, medió en la polémica.",
+          "zh": "村长胡利安·索托出面调解了这场争论。"
+        },
+        {
+          "en": "El pacto, aprobado en votación, envió a Kiko a una granja lejana.",
+          "zh": "协定经投票表决通过，把基科送去了一个遥远的农场。"
+        }
+      ],
+      [
+        {
+          "en": "Una semana después, los nuevos pidieron su regreso: todos llegaban tarde al trabajo.",
+          "zh": "一周后，新居民们请求让它回来：大家上班都迟到了。"
+        },
+        {
+          "en": "\"Kiko ha recuperado su cargo público\", bromeó Soto.",
+          "zh": "“基科重新担任公职了。”索托开玩笑说。"
+        }
+      ]
+    ],
+    "forms": {
+      "despoblación": "la despoblación",
+      "censo": "el censo",
+      "natalidad": "la natalidad",
+      "envejecimiento": "el envejecimiento",
+      "tendencia": "la tendencia",
+      "viviendas": "la vivienda social",
+      "sociales": "la vivienda social",
+      "coste": "el coste de la vida",
+      "vida": "el coste de la vida",
+      "conciliación": "la conciliación familiar",
+      "familiar": "la conciliación familiar",
+      "inmigrantes": "el inmigrante",
+      "trabajadores": "el trabajador autónomo",
+      "autónomos": "el trabajador autónomo",
+      "empresa": "la empresa emergente",
+      "emergente": "la empresa emergente",
+      "paneles": "el panel solar",
+      "solares": "el panel solar",
+      "jubilación": "la jubilación",
+      "alumnado": "el alumnado",
+      "acogida": "la acogida",
+      "convivencia": "la convivencia",
+      "reivindicación": "la reivindicación",
+      "pleno": "el pleno",
+      "alcalde": "el alcalde",
+      "medió": "mediar",
+      "polémica": "la polémica",
+      "pacto": "el pacto",
+      "votación": "la votación",
+      "cargo": "el cargo público",
+      "público": "el cargo público"
+    }
+  }
+]

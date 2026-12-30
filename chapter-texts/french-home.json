@@ -1,0 +1,407 @@
+[
+  {
+    "id": "fr-maison-vingt-minutes-avant-mamie",
+    "language": "fr",
+    "dict": "french-home",
+    "from": "la porte",
+    "to": "la baignoire",
+    "title": "Vingt minutes avant mamie",
+    "titleZh": "奶奶到来前的二十分钟",
+    "words": {
+      "le salon": "客厅；展览会",
+      "en désordre": "乱七八糟的",
+      "le feutre": "水彩笔，马克笔",
+      "traîner": "（东西）乱放着；闲逛",
+      "le tapis": "地毯（复数同形）",
+      "faire la vaisselle": "洗碗",
+      "sortir la poubelle": "倒垃圾，把垃圾桶推出去（不规则）",
+      "passer l'aspirateur": "吸尘，用吸尘器",
+      "faire la poussière": "掸灰，擦灰",
+      "nettoyer": "打扫，弄干净（变位时拼写有变化）",
+      "la douche": "淋浴",
+      "aérer": "开窗通风（变位时拼写有变化）",
+      "la chambre": "卧室；（旅馆）房间",
+      "la peluche": "毛绒玩具",
+      "le puzzle": "拼图",
+      "la trottinette": "滑板车",
+      "le coussin": "靠垫，坐垫",
+      "le poil": "（动物的）毛；（人的）体毛",
+      "la penderie": "挂衣柜，挂衣间",
+      "la porte": "门",
+      "la sonnette": "门铃",
+      "essuyer": "擦，擦干（变位时拼写有变化）",
+      "le paillasson": "门口的擦脚垫",
+      "la chaise": "椅子",
+      "la poignée": "（门、抽屉的）把手；一把",
+      "le couloir": "走廊",
+      "la baignoire": "浴缸"
+    },
+    "text": [
+      [
+        {
+          "en": "\"Mamie arrive dans vingt minutes !\" crie papa.",
+          "zh": "“奶奶二十分钟后就到！”爸爸喊道。"
+        },
+        {
+          "en": "Le salon est en désordre, et des feutres traînent sur le tapis.",
+          "zh": "客厅乱七八糟，地毯上乱扔着水彩笔。"
+        },
+        {
+          "en": "Vite, papa fait la vaisselle et maman sort la poubelle.",
+          "zh": "赶快，爸爸洗碗，妈妈倒垃圾。"
+        },
+        {
+          "en": "Anna passe l'aspirateur, et Léo fait la poussière avec une chaussette.",
+          "zh": "安娜吸尘，莱奥用一只袜子擦灰。"
+        },
+        {
+          "en": "On nettoie la douche, on aère les chambres.",
+          "zh": "大家打扫淋浴间，给卧室通风。"
+        }
+      ],
+      [
+        {
+          "en": "Mais il reste les peluches, le puzzle, la trottinette et dix coussins pleins de poils.",
+          "zh": "可是还剩下毛绒玩具、拼图、滑板车和十个沾满毛的靠垫。"
+        },
+        {
+          "en": "\"Tout dans la penderie !\" décide maman.",
+          "zh": "“全塞进挂衣柜！”妈妈决定。"
+        },
+        {
+          "en": "Ils poussent très fort et ferment la porte.",
+          "zh": "他们使劲往里推，关上了柜门。"
+        }
+      ],
+      [
+        {
+          "en": "On entend la sonnette : mamie essuie ses pieds sur le paillasson et entre.",
+          "zh": "门铃响了：奶奶在擦脚垫上蹭蹭鞋底，走了进来。"
+        },
+        {
+          "en": "\"Que c'est propre ! Je vais ranger mon manteau.\"",
+          "zh": "“真干净啊！我去把大衣放好。”"
+        },
+        {
+          "en": "\"Non, sur la chaise !\" crient quatre voix.",
+          "zh": "“别，放椅子上！”四个声音喊道。"
+        }
+      ],
+      [
+        {
+          "en": "Trop tard, mamie tire la poignée.",
+          "zh": "太晚了，奶奶拉开了把手。"
+        },
+        {
+          "en": "Les peluches tombent, et la trottinette roule dans le couloir.",
+          "zh": "毛绒玩具掉了下来，滑板车滚到了走廊里。"
+        },
+        {
+          "en": "Le chat sort le dernier, très fâché.",
+          "zh": "猫最后一个出来，气坏了。"
+        },
+        {
+          "en": "Mamie rit : \"Moi, je cache tout dans la baignoire !\"",
+          "zh": "奶奶笑了：“我呀，全都藏在浴缸里！”"
+        }
+      ]
+    ],
+    "forms": {
+      "salon": "le salon",
+      "désordre": "en désordre",
+      "feutres": "le feutre",
+      "traînent": "traîner",
+      "tapis": "le tapis",
+      "vaisselle": "faire la vaisselle",
+      "poubelle": "sortir la poubelle",
+      "passe": "passer l'aspirateur",
+      "l'aspirateur": "passer l'aspirateur",
+      "poussière": "faire la poussière",
+      "nettoie": "nettoyer",
+      "douche": "la douche",
+      "aère": "aérer",
+      "chambres": "la chambre",
+      "peluches": "la peluche",
+      "puzzle": "le puzzle",
+      "trottinette": "la trottinette",
+      "coussins": "le coussin",
+      "poils": "le poil",
+      "penderie": "la penderie",
+      "porte": "la porte",
+      "sonnette": "la sonnette",
+      "essuie": "essuyer",
+      "paillasson": "le paillasson",
+      "chaise": "la chaise",
+      "poignée": "la poignée",
+      "couloir": "le couloir",
+      "baignoire": "la baignoire"
+    }
+  },
+  {
+    "id": "fr-maison-cinq-minutes",
+    "language": "fr",
+    "dict": "french-home",
+    "from": "la cafetière",
+    "to": "faire tomber",
+    "title": "Cinq minutes",
+    "titleZh": "五分钟",
+    "words": {
+      "accrocher": "挂，挂上",
+      "le tableau": "画；黑板；表格（复数 -x）",
+      "la boîte à outils": "工具箱",
+      "le crayon": "铅笔",
+      "le mètre ruban": "卷尺",
+      "l'escabeau": "人字梯，踏步梯（阳性，复数 -x）",
+      "le niveau à bulle": "（气泡）水平尺",
+      "le marteau": "锤子（复数 -x）",
+      "le clou": "钉子（复数 -s）",
+      "la vis": "螺丝，螺钉（复数同形）",
+      "la cheville": "（打进墙里固定螺丝的）胀塞；脚踝",
+      "brancher": "插上电源，接通",
+      "la perceuse": "电钻",
+      "la multiprise": "插线板，接线板",
+      "le canapé": "长沙发",
+      "la lumière": "光；灯光",
+      "le fusible": "保险丝",
+      "la lampe de poche": "手电筒",
+      "la pile": "电池；一摞",
+      "le briquet": "打火机",
+      "le tournevis": "螺丝刀，改锥（复数同形）",
+      "faire tomber": "弄掉，碰倒",
+      "le vase": "花瓶",
+      "le mur": "墙",
+      "la tasse": "（带把的）杯子",
+      "le fauteuil": "扶手椅",
+      "le lit": "床"
+    },
+    "text": [
+      [
+        {
+          "en": "\"Je vais accrocher ce tableau en cinq minutes\", a dit papa.",
+          "zh": "“我五分钟就把这幅画挂好。”爸爸说。"
+        },
+        {
+          "en": "Il a sorti la boîte à outils, un crayon et le mètre ruban.",
+          "zh": "他拿出了工具箱、一支铅笔和卷尺。"
+        },
+        {
+          "en": "Maman tenait l'escabeau, et moi, le niveau à bulle.",
+          "zh": "妈妈扶着人字梯，我拿着水平尺。"
+        }
+      ],
+      [
+        {
+          "en": "Premier coup de marteau : le clou s'est plié.",
+          "zh": "第一锤下去，钉子就弯了。"
+        },
+        {
+          "en": "\"Il faut une vis et une cheville\", a-t-il expliqué.",
+          "zh": "“得用螺丝和胀塞。”他解释说。"
+        },
+        {
+          "en": "Il a branché la perceuse sur une multiprise, derrière le canapé.",
+          "zh": "他把电钻插在长沙发后面的插线板上。"
+        },
+        {
+          "en": "Un grand bruit, puis plus de lumière.",
+          "zh": "一声巨响，然后灯光就没了。"
+        }
+      ],
+      [
+        {
+          "en": "\"Un fusible a sauté\", a dit maman dans le noir.",
+          "zh": "“保险丝烧了。”妈妈在黑暗中说。"
+        },
+        {
+          "en": "La lampe de poche n'avait plus de piles, et le briquet était vide.",
+          "zh": "手电筒没电池了，打火机也没气了。"
+        },
+        {
+          "en": "Papa a marché sur un tournevis et a fait tomber un vase.",
+          "zh": "爸爸踩到一把螺丝刀，还碰掉了一个花瓶。"
+        }
+      ],
+      [
+        {
+          "en": "Quand la lumière est revenue, le mur avait un trou gros comme une tasse.",
+          "zh": "灯重新亮起来的时候，墙上有了一个杯子那么大的洞。"
+        },
+        {
+          "en": "\"Parfait, a dit papa, le tableau est plus grand que le trou !\"",
+          "zh": "“太好了，”爸爸说，“画比洞大！”"
+        },
+        {
+          "en": "Puis il a regardé le vieux fauteuil : \"Je le répare en cinq minutes !\"",
+          "zh": "然后他看了看那把旧扶手椅：“我五分钟就把它修好！”"
+        },
+        {
+          "en": "Le soir, maman a caché les outils sous son lit.",
+          "zh": "晚上，妈妈把工具藏到了自己床底下。"
+        }
+      ]
+    ],
+    "forms": {
+      "accrocher": "accrocher",
+      "tableau": "le tableau",
+      "boîte": "la boîte à outils",
+      "crayon": "le crayon",
+      "mètre": "le mètre ruban",
+      "ruban": "le mètre ruban",
+      "l'escabeau": "l'escabeau",
+      "niveau": "le niveau à bulle",
+      "bulle": "le niveau à bulle",
+      "marteau": "le marteau",
+      "clou": "le clou",
+      "vis": "la vis",
+      "cheville": "la cheville",
+      "branché": "brancher",
+      "perceuse": "la perceuse",
+      "multiprise": "la multiprise",
+      "canapé": "le canapé",
+      "lumière": "la lumière",
+      "fusible": "le fusible",
+      "lampe": "la lampe de poche",
+      "poche": "la lampe de poche",
+      "piles": "la pile",
+      "briquet": "le briquet",
+      "tournevis": "le tournevis",
+      "fait": "faire tomber",
+      "tomber": "faire tomber",
+      "vase": "le vase",
+      "mur": "le mur",
+      "tasse": "la tasse",
+      "fauteuil": "le fauteuil",
+      "lit": "le lit"
+    }
+  },
+  {
+    "id": "fr-maison-tout-est-bleu",
+    "language": "fr",
+    "dict": "french-home",
+    "from": "le liquide vaisselle",
+    "to": "couler",
+    "title": "Tout est bleu",
+    "titleZh": "全都变蓝了",
+    "words": {
+      "le caleçon": "（男式）平角内裤",
+      "lancer une machine": "开洗衣机洗一缸衣服（变位时拼写有变化）",
+      "le linge sale": "脏衣服",
+      "le panier à linge": "脏衣篮",
+      "l'étiquette": "标签（阴性）",
+      "le drap": "床单",
+      "la housse de couette": "被套",
+      "la taie d'oreiller": "枕套",
+      "la serviette": "毛巾；餐巾；公文包",
+      "le lave-linge": "洗衣机（复数同形）",
+      "déteindre": "掉色，染到别的衣服上（不规则）",
+      "le détachant": "去渍剂",
+      "frotter": "搓，擦",
+      "le col": "衣领，领子",
+      "rincer": "冲洗，漂洗（变位时拼写有变化）",
+      "la manche": "袖子",
+      "le lavabo": "（卫生间的）洗手池",
+      "étendre le linge": "晾衣服",
+      "le balcon": "阳台",
+      "le séchoir": "晾衣架",
+      "repasser": "熨（衣服）；再经过",
+      "froissé": "皱巴巴的",
+      "boutonner": "扣上（扣子）",
+      "l'armoire": "衣柜，柜子（阴性）"
+    },
+    "text": [
+      [
+        {
+          "en": "Dimanche, Malik n'a plus un seul caleçon propre, alors il lance une machine.",
+          "zh": "星期天，马利克一条干净内裤都没有了，于是他开洗衣机洗一缸衣服。"
+        },
+        {
+          "en": "Pour être gentil, il prend aussi le linge sale de ses colocataires.",
+          "zh": "出于好心，他把室友们的脏衣服也拿来了。"
+        },
+        {
+          "en": "Il vide le panier à linge, sans lire les étiquettes.",
+          "zh": "他把脏衣篮倒空，也没看标签。"
+        },
+        {
+          "en": "Draps, housse de couette, taies d'oreiller, serviettes, jean neuf : tout part ensemble.",
+          "zh": "床单、被套、枕套、毛巾、新牛仔裤：全都一起洗了。"
+        }
+      ],
+      [
+        {
+          "en": "Une heure plus tard, il ouvre le lave-linge et pousse un cri.",
+          "zh": "一个小时后，他打开洗衣机，大叫了一声。"
+        },
+        {
+          "en": "Le jean a déteint, et la chemise blanche de Bruno est bleue.",
+          "zh": "牛仔裤掉色了，布鲁诺的白衬衫成了蓝的。"
+        },
+        {
+          "en": "Malik met du détachant, frotte le col et rince les manches dans le lavabo.",
+          "zh": "马利克涂上去渍剂，搓领子，在洗手池里冲洗袖子。"
+        },
+        {
+          "en": "Rien ne change, sauf ses mains, qui sont bleues aussi.",
+          "zh": "什么都没变，除了他的手，也变蓝了。"
+        },
+        {
+          "en": "Il étend le linge sur le balcon et attend, inquiet.",
+          "zh": "他把衣服晾在阳台上，忐忑地等着。"
+        }
+      ],
+      [
+        {
+          "en": "Zoé rentre et regarde le séchoir : \"C'est joli, on dirait la mer !\"",
+          "zh": "佐伊回来了，看了看晾衣架：“真好看，像大海一样！”"
+        },
+        {
+          "en": "Bruno ne dit rien.",
+          "zh": "布鲁诺什么也没说。"
+        },
+        {
+          "en": "Lundi matin, il repasse sa chemise froissée, la boutonne et part travailler.",
+          "zh": "星期一早上，他熨平皱巴巴的衬衫，扣上扣子，上班去了。"
+        }
+      ],
+      [
+        {
+          "en": "Le soir, il sort trois chemises blanches de l'armoire.",
+          "zh": "晚上，他从衣柜里拿出三件白衬衫。"
+        },
+        {
+          "en": "\"Ma chef adore ce bleu : tu me prêtes ton jean ?\"",
+          "zh": "“我的女上司特别喜欢这种蓝色：把你的牛仔裤借给我好吗？”"
+        }
+      ]
+    ],
+    "forms": {
+      "caleçon": "le caleçon",
+      "lance": "lancer une machine",
+      "machine": "lancer une machine",
+      "sale": "le linge sale",
+      "panier": "le panier à linge",
+      "étiquettes": "l'étiquette",
+      "draps": "le drap",
+      "housse": "la housse de couette",
+      "couette": "la housse de couette",
+      "taies": "la taie d'oreiller",
+      "d'oreiller": "la taie d'oreiller",
+      "serviettes": "la serviette",
+      "lave-linge": "le lave-linge",
+      "déteint": "déteindre",
+      "détachant": "le détachant",
+      "frotte": "frotter",
+      "col": "le col",
+      "rince": "rincer",
+      "manches": "la manche",
+      "lavabo": "le lavabo",
+      "étend": "étendre le linge",
+      "balcon": "le balcon",
+      "séchoir": "le séchoir",
+      "repasse": "repasser",
+      "froissée": "froissé",
+      "boutonne": "boutonner",
+      "l'armoire": "l'armoire"
+    }
+  }
+]

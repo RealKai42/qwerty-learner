@@ -1,0 +1,256 @@
+[
+  {
+    "id": "es-falsos-amigos-una-novela-a-lapiz",
+    "language": "es",
+    "dict": "spanish-false-friends",
+    "from": "la librería",
+    "to": "fino",
+    "title": "Una novela a lápiz",
+    "titleZh": "铅笔改过的小说",
+    "words": {
+      "la librería": "书店；书柜（不是“图书馆”）",
+      "actualmente": "目前，现在（不是“实际上”）",
+      "atender": "接待，照顾；注意听（现在时 e 变 ie；不是“参加”）",
+      "la simpatía": "亲切；好感（不是“同情”）",
+      "el anciano": "老人（阴性 -a；不是“古代的”）",
+      "educado": "有礼貌的（不只是“受过教育的”）",
+      "el genio": "坏脾气，性子；天才（第一个意思容易忽略）",
+      "soportar": "忍受；支撑（不是“支持”）",
+      "procurar": "尽力，设法（不是“采购”）",
+      "molestar": "打扰；使不舒服（没有“侵犯”的意思）",
+      "sensible": "敏感的，感情细腻的（不是“明智的”）",
+      "advertir": "提醒，警告（现在时 e 变 ie；不是“做广告”）",
+      "el argumento": "情节；论据（不是“争吵”）",
+      "fatal": "极差的，糟糕的（不只是“致命的”）",
+      "el final": "结尾，末尾（不是“决赛”）",
+      "contestar": "回答，答复（不是“质疑”）",
+      "la editorial": "出版社（不是“社论”）",
+      "revisar": "检查，复查（一般不是“修改”）",
+      "la frase": "句子（不是“短语”）",
+      "la etiqueta": "标签（不只是“礼仪”）",
+      "el éxito": "成功（不是“出口”）",
+      "pretender": "企图，想要（不是“假装”）"
+    },
+    "text": [
+      [
+        {
+          "en": "Elvira tiene una librería pequeña al lado de la biblioteca.",
+          "zh": "埃尔薇拉在图书馆旁边开了一家小书店。"
+        },
+        {
+          "en": "Actualmente vende poco, pero atiende a todos con simpatía.",
+          "zh": "她目前卖得不多，但对谁都接待得很亲切。"
+        },
+        {
+          "en": "Cada tarde, un anciano muy educado lee de pie la misma novela.",
+          "zh": "每天下午，一位很有礼貌的老先生都站着读同一本小说。"
+        },
+        {
+          "en": "Luego la deja y se va sin comprar nada.",
+          "zh": "然后他放下书，什么也不买就走了。"
+        }
+      ],
+      [
+        {
+          "en": "Carla, la sobrina de Elvira, tiene mucho genio y no lo soporta.",
+          "zh": "埃尔薇拉的侄女卡拉脾气很大，受不了他。"
+        },
+        {
+          "en": "\"¡Esto no es una biblioteca!\", repite cada día.",
+          "zh": "“这里又不是图书馆！”她天天这么说。"
+        },
+        {
+          "en": "\"Procura no molestarlo, es muy sensible\", le advierte Elvira.",
+          "zh": "“尽量别打扰他，他很敏感。”埃尔薇拉提醒她。"
+        }
+      ],
+      [
+        {
+          "en": "El viernes, Carla se acerca y le pregunta: \"¿Tan bueno es el argumento?\"",
+          "zh": "星期五，卡拉走过去问他：“情节就那么好吗？”"
+        },
+        {
+          "en": "\"No, es fatal, y el final es peor\", contesta él.",
+          "zh": "“不，糟透了，结尾更糟。”他回答。"
+        },
+        {
+          "en": "\"Pero la escribí yo, y la editorial no revisó nada\".",
+          "zh": "“可这是我写的，出版社什么都没检查。”"
+        },
+        {
+          "en": "Carla abre el libro: hay frases corregidas a lápiz en cada página.",
+          "zh": "卡拉翻开书：每一页都有用铅笔改过的句子。"
+        }
+      ],
+      [
+        {
+          "en": "Elvira lo pone en el escaparate con una etiqueta: \"Corregido por el autor\".",
+          "zh": "埃尔薇拉把书摆进橱窗，贴上标签：“作者亲笔修改”。"
+        },
+        {
+          "en": "Es un éxito: el sábado, veinte clientes preguntan por él.",
+          "zh": "大获成功：星期六有二十位顾客来问这本书。"
+        },
+        {
+          "en": "Ahora el autor trae tres lápices y pretende corregir también las demás novelas.",
+          "zh": "现在作者带来三支铅笔，还想把其他小说也改一遍。"
+        }
+      ]
+    ],
+    "forms": {
+      "librería": "la librería",
+      "actualmente": "actualmente",
+      "atiende": "atender",
+      "simpatía": "la simpatía",
+      "anciano": "el anciano",
+      "educado": "educado",
+      "genio": "el genio",
+      "soporta": "soportar",
+      "procura": "procurar",
+      "molestarlo": "molestar",
+      "sensible": "sensible",
+      "advierte": "advertir",
+      "argumento": "el argumento",
+      "fatal": "fatal",
+      "final": "el final",
+      "contesta": "contestar",
+      "editorial": "la editorial",
+      "revisó": "revisar",
+      "frases": "la frase",
+      "etiqueta": "la etiqueta",
+      "éxito": "el éxito",
+      "pretende": "pretender"
+    }
+  },
+  {
+    "id": "es-falsos-amigos-treinta-anos-de-excusas",
+    "language": "es",
+    "dict": "spanish-false-friends",
+    "from": "suave",
+    "to": "el conductor",
+    "title": "Treinta años de excusas",
+    "titleZh": "三十年的借口",
+    "words": {
+      "el alumno": "学生（阴性 -a；不是“校友”）",
+      "jubilarse": "退休（不是“欢庆”）",
+      "la pena": "遗憾，难过；刑罚（不是“疼痛”）",
+      "ordenar": "整理，收拾；命令（在西班牙不是“点菜”）",
+      "el despacho": "办公室；书房（一般不是“派遣”）",
+      "la carpeta": "文件夹（不是“地毯”）",
+      "guardar": "收好，保存（不只是“守卫”）",
+      "la mascota": "宠物（不只是“吉祥物”）",
+      "el ejercicio": "练习，习题；锻炼（拼写和英语不同）",
+      "asistir a": "出席，参加（不是“协助”）",
+      "la ocurrencia": "突发奇想，俏皮话（不是“发生的事”）",
+      "gracioso": "好笑的，有趣的（不是“优雅的”）",
+      "la confidencia": "心里话，秘密（不是“自信”）",
+      "suspender": "考试不及格；暂停（第一个意思容易忽略）",
+      "el instituto": "公立中学，高中（不只是“研究所”）",
+      "el profesor": "老师，教师（阴性 -a；不只是“教授”）",
+      "el truco": "窍门；戏法（不是“卡车”）",
+      "aprobar": "考试及格，通过；批准（现在时 o 变 ue；第一个意思容易忽略）",
+      "la nota": "分数，成绩；便条（不只是“笔记”）",
+      "regular": "一般般的，不怎么样的；定期的（第一个意思容易忽略）",
+      "la carrera": "大学专业，学业；赛跑（不只是“职业生涯”）",
+      "la desgracia": "不幸，灾祸（不是“耻辱”）",
+      "el compromiso": "承诺；要办的事（不是“妥协”）",
+      "por supuesto": "当然（不是“据推测”）"
+    },
+    "text": [
+      [
+        {
+          "en": "Queridos alumnos: el viernes me jubilo, y os escribo con mucha pena.",
+          "zh": "亲爱的同学们：我星期五就要退休了，给你们写信时心里很难过。"
+        },
+        {
+          "en": "Ayer ordené mi despacho y encontré una carpeta muy vieja.",
+          "zh": "昨天我整理办公室，发现了一个很旧的文件夹。"
+        },
+        {
+          "en": "Allí guardo las mejores excusas de treinta años de clases.",
+          "zh": "里面收着我教书三十年来最精彩的借口。"
+        }
+      ],
+      [
+        {
+          "en": "Un chico escribió: \"Mi mascota se comió el ejercicio\".",
+          "zh": "有个男生写道：“我的宠物把练习吃了。”"
+        },
+        {
+          "en": "Su mascota era un pez.",
+          "zh": "他的宠物是一条鱼。"
+        },
+        {
+          "en": "Otra chica asistió a la boda de su abuela cuatro veces en un año.",
+          "zh": "还有个女生一年里参加了四次她奶奶的婚礼。"
+        },
+        {
+          "en": "¡Qué ocurrencias tan graciosas!",
+          "zh": "这些奇思妙想真好笑！"
+        }
+      ],
+      [
+        {
+          "en": "Ahora os hago una confidencia: yo también suspendí Química en el instituto.",
+          "zh": "现在我告诉你们一个秘密：我上中学时化学也不及格过。"
+        },
+        {
+          "en": "Mi profesor no se enfadó y me enseñó un truco: empezar por lo fácil.",
+          "zh": "我的老师没有生气，还教了我一个窍门：从容易的开始。"
+        },
+        {
+          "en": "Luego aprobé con una nota bastante regular, pero elegí esta carrera.",
+          "zh": "后来我及格了，分数很一般，但我还是选了这个专业。"
+        },
+        {
+          "en": "Así que un examen malo no es una desgracia.",
+          "zh": "所以，一次考砸了并不是什么灾祸。"
+        }
+      ],
+      [
+        {
+          "en": "Os pido un solo compromiso: no dejéis nunca de preguntar.",
+          "zh": "我只要你们答应一件事：永远不要停止提问。"
+        },
+        {
+          "en": "Por supuesto, la carpeta se viene conmigo.",
+          "zh": "当然，文件夹我要带走。"
+        },
+        {
+          "en": "Desde el lunes friego yo los platos, y voy a necesitar buenas excusas.",
+          "zh": "从星期一起家里的碗归我洗，我会需要一些好借口。"
+        },
+        {
+          "en": "Un abrazo de vuestro profesor, Julián.",
+          "zh": "你们的老师胡利安拥抱你们。"
+        }
+      ]
+    ],
+    "forms": {
+      "alumnos": "el alumno",
+      "jubilo": "jubilarse",
+      "pena": "la pena",
+      "ordené": "ordenar",
+      "despacho": "el despacho",
+      "carpeta": "la carpeta",
+      "guardo": "guardar",
+      "mascota": "la mascota",
+      "ejercicio": "el ejercicio",
+      "asistió": "asistir a",
+      "ocurrencias": "la ocurrencia",
+      "graciosas": "gracioso",
+      "confidencia": "la confidencia",
+      "suspendí": "suspender",
+      "instituto": "el instituto",
+      "profesor": "el profesor",
+      "truco": "el truco",
+      "aprobé": "aprobar",
+      "nota": "la nota",
+      "regular": "regular",
+      "carrera": "la carrera",
+      "desgracia": "la desgracia",
+      "compromiso": "el compromiso",
+      "supuesto": "por supuesto"
+    }
+  }
+]

@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "fr-avance1-la-lueur-du-grenier",
+    "language": "fr",
+    "dict": "french-advanced-1",
+    "from": "le flic",
+    "to": "chuchoter",
+    "title": "La lueur du grenier",
+    "titleZh": "阁楼里的微光",
+    "words": {
+      "aigu": "（声音）尖的；（疼痛等）剧烈的，急性的（阴性词尾 -ë）",
+      "l'auberge": "客栈，小旅馆（阴性）",
+      "la lueur": "微光",
+      "le grenier": "阁楼，顶楼（储物用）",
+      "la serrure": "锁",
+      "rouiller": "生锈",
+      "paniquer": "惊慌，慌了神",
+      "la curiosité": "好奇心",
+      "enfiler": "（快速）套上，穿上；穿（针）",
+      "le peignoir": "浴袍，晨衣",
+      "le balai": "扫帚",
+      "la silhouette": "身影，轮廓；身材",
+      "errer": "流浪，漫无目的地走",
+      "la pénombre": "昏暗，半明半暗",
+      "le murmure": "低语声；潺潺声",
+      "sinistre": "不祥的，令人发毛的；阴沉的（阴阳同形）",
+      "la vengeance": "复仇，报复",
+      "frémir": "（因恐惧、激动）颤抖，战栗",
+      "l'audace": "大胆，敢闯的劲头（阴性）",
+      "sursauter": "吓一跳，惊得一抖",
+      "l'inspiration": "灵感；吸气（阴性）",
+      "soupirer": "叹气",
+      "l'épingle": "别针，大头针（阴性）",
+      "le chapitre": "（书的）章",
+      "soulager": "缓解（疼痛），使（人）好受些；使松一口气（变位时拼写有变化）",
+      "le meurtrier": "杀人犯，凶手（阴性词尾 -ère）",
+      "chuchoter": "小声说，耳语"
+    },
+    "text": [
+      [
+        {
+          "en": "À minuit, un bruit aigu a réveillé Clara, la patronne de l'auberge.",
+          "zh": "半夜十二点，一声尖响惊醒了旅店老板娘克拉拉。"
+        },
+        {
+          "en": "Dans l'escalier, elle a vu une lueur qui venait du grenier.",
+          "zh": "在楼梯上，她看见一道微光从阁楼里透出来。"
+        },
+        {
+          "en": "Pourtant, la serrure était rouillée et personne n'y montait plus.",
+          "zh": "可是那把锁已经生锈，早就没人上去了。"
+        }
+      ],
+      [
+        {
+          "en": "Clara a d'abord paniqué, puis la curiosité a été plus forte.",
+          "zh": "克拉拉先是慌了神，后来好奇心占了上风。"
+        },
+        {
+          "en": "Elle a enfilé son peignoir et elle est montée avec un balai.",
+          "zh": "她披上睡袍，拿着一把扫帚上了楼。"
+        },
+        {
+          "en": "Derrière la porte, une silhouette errait dans la pénombre.",
+          "zh": "门后，一个身影在昏暗中游荡。"
+        },
+        {
+          "en": "Un murmure sinistre répétait : \"Ma vengeance sera terrible.\"",
+          "zh": "一个阴森的低语声反复说着：“我的报复会很可怕。”"
+        },
+        {
+          "en": "Clara a frémi, mais elle a poussé la porte avec audace.",
+          "zh": "克拉拉打了个寒战，但还是大胆地推开了门。"
+        }
+      ],
+      [
+        {
+          "en": "Un client a sursauté, une lampe dans une main et un cahier dans l'autre.",
+          "zh": "一位客人吓了一跳，他一手拿着灯，一手拿着本子。"
+        },
+        {
+          "en": "\"Pardon, madame, je suis écrivain et je cherchais l'inspiration\", a-t-il soupiré.",
+          "zh": "“对不起，女士，我是作家，我在找灵感。”他叹着气说。"
+        },
+        {
+          "en": "\"Votre serrure s'ouvre avec une épingle, et mon premier chapitre se passe dans un grenier.\"",
+          "zh": "“您的锁用一根别针就能打开，而我的第一章就发生在阁楼里。”"
+        },
+        {
+          "en": "Soulagée, Clara a ri : \"Et le meurtrier, qui est-ce ?\"",
+          "zh": "克拉拉松了一口气，笑了：“那凶手呢，是谁？”"
+        },
+        {
+          "en": "\"Pour l'instant, c'est la patronne\", a-t-il chuchoté.",
+          "zh": "“目前是老板娘。”他小声说。"
+        }
+      ]
+    ],
+    "forms": {
+      "aigu": "aigu",
+      "l'auberge": "l'auberge",
+      "lueur": "la lueur",
+      "grenier": "le grenier",
+      "serrure": "la serrure",
+      "rouillée": "rouiller",
+      "paniqué": "paniquer",
+      "curiosité": "la curiosité",
+      "enfilé": "enfiler",
+      "peignoir": "le peignoir",
+      "balai": "le balai",
+      "silhouette": "la silhouette",
+      "errait": "errer",
+      "pénombre": "la pénombre",
+      "murmure": "le murmure",
+      "sinistre": "sinistre",
+      "vengeance": "la vengeance",
+      "frémi": "frémir",
+      "audace": "l'audace",
+      "sursauté": "sursauter",
+      "l'inspiration": "l'inspiration",
+      "soupiré": "soupirer",
+      "épingle": "l'épingle",
+      "chapitre": "le chapitre",
+      "soulagée": "soulager",
+      "meurtrier": "le meurtrier",
+      "chuchoté": "chuchoter"
+    }
+  },
+  {
+    "id": "fr-avance1-le-vampire-sans-cheveux",
+    "language": "fr",
+    "dict": "french-advanced-1",
+    "from": "l'humanité",
+    "to": "exprès",
+    "title": "Le vampire sans cheveux",
+    "titleZh": "没有头发的吸血鬼",
+    "words": {
+      "le drame": "惨剧，不幸；正剧",
+      "le vampire": "吸血鬼",
+      "le velours": "丝绒，天鹅绒（复数同形）",
+      "le maquillage": "化妆，妆容；化妆品",
+      "le décor": "布景；装饰，环境",
+      "la répétition": "排练；重复",
+      "la façade": "（建筑物的）正面，外墙",
+      "le carton": "纸箱；硬纸板",
+      "redresser": "扶正，使直起来；使好转",
+      "le marteau": "锤子（复数 -x）",
+      "le clou": "钉子",
+      "le cercueil": "棺材",
+      "gémir": "呻吟；哀叹",
+      "la planche": "木板；案板",
+      "sonore": "声音的；响亮的",
+      "remarquable": "杰出的，值得注意的（阴阳同形）",
+      "l'élan": "助跑，冲劲；（感情的）冲动（阳性）",
+      "la perruque": "假发",
+      "gênant": "碍事的，妨碍人的；让人不自在的",
+      "enfantin": "孩子气的，儿童的；极简单的",
+      "la réplique": "（快速的）回嘴；台词；复制品",
+      "la malédiction": "诅咒；厄运",
+      "la comédie": "喜剧；装腔作势",
+      "le triomphe": "大胜，巨大成功",
+      "exprès": "（日常口语）故意，成心；特地"
+    },
+    "text": [
+      [
+        {
+          "en": "L'hiver dernier, notre petite troupe jouait un drame dans la salle des fêtes.",
+          "zh": "去年冬天，我们的小剧团在村礼堂演一出正剧。"
+        },
+        {
+          "en": "Bastien était le vampire, avec une cape de velours.",
+          "zh": "巴斯蒂安演吸血鬼，披着一件丝绒斗篷。"
+        },
+        {
+          "en": "Moi, je m'occupais du maquillage et du décor.",
+          "zh": "我负责化妆和布景。"
+        },
+        {
+          "en": "Pendant la dernière répétition, tout avait très bien marché.",
+          "zh": "最后一次排练时，一切都很顺利。"
+        }
+      ],
+      [
+        {
+          "en": "Mais le grand soir, la façade du château, en carton, a commencé à tomber.",
+          "zh": "但到了正式演出那晚，城堡的硬纸板正墙开始往下倒。"
+        },
+        {
+          "en": "Je l'ai redressée vite, avec un marteau et deux clous.",
+          "zh": "我赶紧用一把锤子和两颗钉子把它扶正了。"
+        },
+        {
+          "en": "Ensuite, le cercueil ne s'ouvrait plus, et Bastien gémissait derrière les planches.",
+          "zh": "接着，棺材打不开了，巴斯蒂安在木板后面呻吟。"
+        },
+        {
+          "en": "Le public trouvait cet effet sonore remarquable.",
+          "zh": "观众觉得这个音效非常出色。"
+        }
+      ],
+      [
+        {
+          "en": "Enfin, Bastien est sorti avec élan, mais sa perruque est restée à l'intérieur.",
+          "zh": "终于，巴斯蒂安猛地冲了出来，但他的假发留在了里面。"
+        },
+        {
+          "en": "Dans un silence gênant, une voix enfantine a crié : \"Papa, où sont tes cheveux ?\"",
+          "zh": "在一片尴尬的寂静中，一个稚气的声音喊道：“爸爸，你的头发呢？”"
+        },
+        {
+          "en": "Bastien a inventé une réplique : \"C'est la malédiction du château, mon fils !\"",
+          "zh": "巴斯蒂安编了一句台词：“这是城堡的诅咒，我的儿子！”"
+        }
+      ],
+      [
+        {
+          "en": "Notre drame est devenu une comédie, et la soirée a été un triomphe.",
+          "zh": "我们的正剧变成了喜剧，那晚大获成功。"
+        },
+        {
+          "en": "Depuis, nous bloquons le cercueil exprès.",
+          "zh": "从那以后，我们故意把棺材卡住。"
+        }
+      ]
+    ],
+    "forms": {
+      "drame": "le drame",
+      "vampire": "le vampire",
+      "velours": "le velours",
+      "maquillage": "le maquillage",
+      "décor": "le décor",
+      "répétition": "la répétition",
+      "façade": "la façade",
+      "carton": "le carton",
+      "redressée": "redresser",
+      "marteau": "le marteau",
+      "clous": "le clou",
+      "cercueil": "le cercueil",
+      "gémissait": "gémir",
+      "planches": "la planche",
+      "sonore": "sonore",
+      "remarquable": "remarquable",
+      "élan": "l'élan",
+      "perruque": "la perruque",
+      "gênant": "gênant",
+      "enfantine": "enfantin",
+      "réplique": "la réplique",
+      "malédiction": "la malédiction",
+      "comédie": "la comédie",
+      "triomphe": "le triomphe",
+      "exprès": "exprès"
+    }
+  },
+  {
+    "id": "fr-avance1-une-affaire-d-echelle",
+    "language": "fr",
+    "dict": "french-advanced-1",
+    "from": "la galerie",
+    "to": "sincèrement",
+    "title": "Une affaire d'échelle",
+    "titleZh": "一架梯子的事",
+    "words": {
+      "aborder": "谈到，着手处理（话题）；上前搭话",
+      "délicat": "棘手的，微妙的；娇嫩的；（人）体贴的",
+      "l'échelle": "梯子；规模，比例（尺）（阴性）",
+      "l'ampoule": "灯泡；水泡（阴性）",
+      "tailler": "修剪，削；裁剪",
+      "la haie": "树篱；（赛跑用的）栏",
+      "le volet": "百叶窗，护窗板；（计划的）部分",
+      "la gentillesse": "和善，好心",
+      "le reproche": "责备，指责",
+      "hélas": "唉，可惜",
+      "la chèvre": "山羊",
+      "heurter": "撞上，碰撞",
+      "basculer": "翻倒，失去平衡",
+      "le puits": "井（复数同形）",
+      "hisser": "升起，（用力）往上拉",
+      "la ficelle": "细绳；细长的法棍",
+      "le crochet": "钩子；钩针；方括号",
+      "le câble": "电线，缆线",
+      "la tentative": "企图，（较难、不一定成功的）尝试",
+      "l'échec": "（事情没办成的）失败，挫折；（复数）国际象棋（阳性）",
+      "l'excuse": "辩解，（为自己开脱的）理由；（复数）道歉（阴性）",
+      "le remords": "悔恨，内疚（复数同形）",
+      "sincèrement": "真诚地，由衷地",
+      "l'acier": "钢（阳性）",
+      "solide": "结实的，牢固的；固体（阳性）",
+      "garantir": "保证，担保",
+      "l'affection": "（对人的）喜爱，亲情（阴性）"
+    },
+    "text": [
+      [
+        {
+          "en": "Cher Bernard, je dois aborder un sujet délicat : ton échelle.",
+          "zh": "亲爱的贝尔纳，我得谈一件棘手的事：你的梯子。"
+        },
+        {
+          "en": "Tu me l'as prêtée il y a onze ans, pour changer une ampoule.",
+          "zh": "十一年前，你把它借给我换灯泡。"
+        },
+        {
+          "en": "Ensuite, elle m'a servi à tailler la haie et à peindre les volets.",
+          "zh": "后来，我又用它修剪树篱、刷百叶窗。"
+        },
+        {
+          "en": "J'admire ta gentillesse, car tu ne m'as jamais fait un seul reproche.",
+          "zh": "我佩服你的好心，因为你从没责备过我一句。"
+        }
+      ],
+      [
+        {
+          "en": "Hélas, hier, la chèvre l'a heurtée et l'échelle a basculé dans le puits.",
+          "zh": "唉，昨天山羊撞上了它，梯子翻进了井里。"
+        },
+        {
+          "en": "Pour la hisser, j'ai essayé une ficelle, un crochet et même un câble.",
+          "zh": "为了把它拉上来，我试过细绳、钩子，甚至缆绳。"
+        },
+        {
+          "en": "Chaque tentative a été un échec, et la chèvre avait l'air très contente.",
+          "zh": "每次尝试都失败了，而山羊看上去非常高兴。"
+        },
+        {
+          "en": "Je pourrais inventer une excuse, mais j'ai trop de remords.",
+          "zh": "我本可以编个借口，但我太内疚了。"
+        }
+      ],
+      [
+        {
+          "en": "Je te demande donc sincèrement pardon, et je t'achète une échelle neuve.",
+          "zh": "所以我真诚地请你原谅，并给你买一架新梯子。"
+        },
+        {
+          "en": "Elle est en acier, bien plus solide que l'ancienne.",
+          "zh": "它是钢的，比旧的结实得多。"
+        },
+        {
+          "en": "Il me manque une seule chose pour sortir la vieille du puits : ton autre échelle.",
+          "zh": "要把旧梯子从井里弄出来，我只缺一样东西：你的另一架梯子。"
+        },
+        {
+          "en": "Je te garantis que tu la reverras avant onze ans.",
+          "zh": "我保证，用不了十一年你就能再见到它。"
+        }
+      ],
+      [
+        {
+          "en": "Avec toute mon affection, Lucien.",
+          "zh": "满怀情谊的，吕西安。"
+        }
+      ]
+    ],
+    "forms": {
+      "aborder": "aborder",
+      "délicat": "délicat",
+      "échelle": "l'échelle",
+      "ampoule": "l'ampoule",
+      "tailler": "tailler",
+      "haie": "la haie",
+      "volets": "le volet",
+      "gentillesse": "la gentillesse",
+      "reproche": "le reproche",
+      "hélas": "hélas",
+      "chèvre": "la chèvre",
+      "heurtée": "heurter",
+      "basculé": "basculer",
+      "puits": "le puits",
+      "hisser": "hisser",
+      "ficelle": "la ficelle",
+      "crochet": "le crochet",
+      "câble": "le câble",
+      "tentative": "la tentative",
+      "échec": "l'échec",
+      "excuse": "l'excuse",
+      "remords": "le remords",
+      "sincèrement": "sincèrement",
+      "acier": "l'acier",
+      "solide": "solide",
+      "garantis": "garantir",
+      "affection": "l'affection"
+    }
+  },
+  {
+    "id": "fr-avance1-le-lion-fatigue",
+    "language": "fr",
+    "dict": "french-advanced-1",
+    "from": "conscient",
+    "to": "la représentation",
+    "title": "Le lion fatigué",
+    "titleZh": "疲倦的狮子",
+    "words": {
+      "le môme": "（口语）小孩，小家伙（阳性，阴性同形）",
+      "le cirque": "马戏团；（口语）闹腾",
+      "la vallée": "山谷，河谷",
+      "la caravane": "房车，拖挂式旅居车；商队",
+      "l'impatience": "急切，不耐烦（阴性）",
+      "la mamie": "奶奶，外婆（儿语、口语）",
+      "le danseur": "舞者，舞蹈演员（阴性词尾 -se）",
+      "le tigre": "老虎",
+      "fasciner": "深深吸引，迷住",
+      "le lion": "狮子（阴性 -ne）",
+      "doré": "金色的，镀金的；烤得金黄的",
+      "extrêmement": "极其，极度",
+      "la cage": "笼子",
+      "le frisson": "寒战，哆嗦",
+      "le frangin": "兄弟，哥们儿（口语）",
+      "la trouille": "害怕，胆怯（口语）",
+      "le coude": "手肘",
+      "féroce": "凶猛的；激烈的",
+      "longuement": "长时间地，详尽地",
+      "profondément": "深深地；（睡得）很沉",
+      "la paille": "稻草，麦秆；吸管",
+      "honteux": "羞愧的；可耻的（阳性复数同形，阴性词尾 -se）",
+      "hausser": "耸（肩）；提高（嗓门）",
+      "s'écrier": "惊叫道，大声说道（复合过去时用 être）",
+      "la représentation": "（戏剧等的）演出；表现，再现",
+      "paisible": "宁静的，平和的（阴阳同形）"
+    },
+    "text": [
+      [
+        {
+          "en": "Quand j'étais môme, un cirque s'installait chaque été dans notre vallée.",
+          "zh": "我小时候，每年夏天都有一个马戏团来我们山谷里落脚。"
+        },
+        {
+          "en": "J'attendais ses caravanes avec impatience, et ma mamie aussi.",
+          "zh": "我急切地盼着它的房车，我奶奶也一样。"
+        },
+        {
+          "en": "La plupart des enfants aimaient surtout les danseurs et le tigre.",
+          "zh": "大多数孩子最喜欢舞蹈演员和老虎。"
+        },
+        {
+          "en": "Moi, j'étais fasciné par César, un très vieux lion.",
+          "zh": "而我却被凯撒迷住了，那是一头很老的狮子。"
+        }
+      ],
+      [
+        {
+          "en": "Un soir, le dompteur, en costume doré, a annoncé un numéro extrêmement dangereux.",
+          "zh": "一天晚上，驯兽师穿着金色的服装，宣布要表演一个极其危险的节目。"
+        },
+        {
+          "en": "Il a ouvert la cage, et un frisson a parcouru le public.",
+          "zh": "他打开笼子，观众一阵战栗。"
+        },
+        {
+          "en": "Mon frangin avait la trouille et me serrait le coude.",
+          "zh": "我兄弟吓坏了，紧紧抓着我的胳膊肘。"
+        },
+        {
+          "en": "César n'avait pas l'air féroce : il nous a longuement regardés, puis il a bâillé.",
+          "zh": "凯撒看上去并不凶猛：它久久地看着我们，然后打了个哈欠。"
+        },
+        {
+          "en": "Une minute plus tard, il dormait profondément dans la paille.",
+          "zh": "一分钟后，它就在稻草里睡熟了。"
+        }
+      ],
+      [
+        {
+          "en": "Le dompteur, honteux, a haussé les épaules.",
+          "zh": "驯兽师很羞愧，耸了耸肩。"
+        },
+        {
+          "en": "\"Laissez-le dormir, il travaille trop !\" s'est écriée ma mamie.",
+          "zh": "“让它睡吧，它工作太辛苦了！”我奶奶喊道。"
+        },
+        {
+          "en": "Alors, nous sommes tous sortis sur la pointe des pieds, sans applaudir.",
+          "zh": "于是，我们全都踮着脚走了出去，没有鼓掌。"
+        },
+        {
+          "en": "C'était la représentation la plus paisible de ma vie.",
+          "zh": "那是我这辈子看过的最宁静的演出。"
+        }
+      ]
+    ],
+    "forms": {
+      "môme": "le môme",
+      "cirque": "le cirque",
+      "vallée": "la vallée",
+      "caravanes": "la caravane",
+      "impatience": "l'impatience",
+      "mamie": "la mamie",
+      "danseurs": "le danseur",
+      "tigre": "le tigre",
+      "fasciné": "fasciner",
+      "lion": "le lion",
+      "doré": "doré",
+      "extrêmement": "extrêmement",
+      "cage": "la cage",
+      "frisson": "le frisson",
+      "frangin": "le frangin",
+      "trouille": "la trouille",
+      "coude": "le coude",
+      "féroce": "féroce",
+      "longuement": "longuement",
+      "profondément": "profondément",
+      "paille": "la paille",
+      "honteux": "honteux",
+      "haussé": "hausser",
+      "écriée": "s'écrier",
+      "représentation": "la représentation",
+      "paisible": "paisible"
+    }
+  },
+  {
+    "id": "fr-avance1-compter-jusqu-au-tonnerre",
+    "language": "fr",
+    "dict": "french-advanced-1",
+    "from": "la reprise",
+    "to": "ronfler",
+    "title": "Compter jusqu'au tonnerre",
+    "titleZh": "数到雷声响起",
+    "words": {
+      "l'éclair": "闪电；一瞬间（阳性）",
+      "le tonnerre": "雷，雷声",
+      "pratiquement": "几乎，实际上等于；在实践中",
+      "l'écart": "差距，间隔（阳性）",
+      "la foudre": "（击中物体的）雷电",
+      "l'électricité": "电，电力（阴性）",
+      "l'atmosphère": "气氛；大气层（阴性）",
+      "extrême": "极端的，极度的",
+      "brûlant": "滚烫的，灼热的",
+      "l'explosion": "爆炸；激增（阴性）",
+      "mesurer": "测量；身高（长度）为；衡量",
+      "le calcul": "计算；打算，算计",
+      "la formule": "公式；说法，用语；套餐",
+      "la précision": "精确；（补充的）说明，细节",
+      "la précaution": "小心，预防措施",
+      "essentiel": "必不可少的，最重要的（阴性词尾 -le）",
+      "se réfugier": "避难，躲避（复合过去时用 être）",
+      "le chêne": "橡树；橡木",
+      "isoler": "使隔绝，隔离",
+      "le pré": "（小块的）牧场，草地",
+      "l'étang": "池塘（阳性）",
+      "tiède": "温的，不冷不热的（阴阳同形）",
+      "métallique": "金属的；（声音）像金属的",
+      "la protection": "保护",
+      "gronder": "训斥（孩子）；轰隆作响",
+      "le beau-père": "岳父，公公；继父（复数前后两部分都变，分别加 -x 和 -s）",
+      "ronfler": "打呼噜"
+    },
+    "text": [
+      [
+        {
+          "en": "Pendant un orage, on voit d'abord l'éclair, puis on entend le tonnerre.",
+          "zh": "雷雨时，我们先看到闪电，然后才听到雷声。"
+        },
+        {
+          "en": "Pourtant, les deux se produisent pratiquement au même moment.",
+          "zh": "然而，两者几乎是同时发生的。"
+        },
+        {
+          "en": "L'écart est simple à expliquer : la lumière voyage beaucoup plus vite que le son.",
+          "zh": "这个间隔很容易解释：光比声音传播得快得多。"
+        },
+        {
+          "en": "La foudre est une décharge d'électricité dans l'atmosphère.",
+          "zh": "雷电是大气中的放电现象。"
+        },
+        {
+          "en": "Elle porte l'air à une température extrême, et cet air brûlant provoque une sorte d'explosion.",
+          "zh": "它把空气加热到极高的温度，这股灼热的空气引起类似爆炸的现象。"
+        }
+      ],
+      [
+        {
+          "en": "Pour mesurer la distance de l'orage, faites un petit calcul.",
+          "zh": "要测量雷雨的距离，请做一个小计算。"
+        },
+        {
+          "en": "Comptez les secondes entre la lumière et le bruit, puis divisez par trois.",
+          "zh": "数一数亮光和响声之间隔了几秒，然后除以三。"
+        },
+        {
+          "en": "Cette formule donne des kilomètres, sans grande précision.",
+          "zh": "这个公式得出的是公里数，不太精确。"
+        }
+      ],
+      [
+        {
+          "en": "Quelques précautions sont essentielles.",
+          "zh": "有几项预防措施必不可少。"
+        },
+        {
+          "en": "Ne vous réfugiez jamais sous un chêne isolé au milieu d'un pré.",
+          "zh": "千万不要躲到草地中央孤零零的橡树下。"
+        },
+        {
+          "en": "Sortez vite de l'étang, même si l'eau est tiède.",
+          "zh": "赶快离开池塘，哪怕水温温的。"
+        },
+        {
+          "en": "Une voiture fermée, avec un toit métallique, offre une bonne protection.",
+          "zh": "一辆关好门窗、有金属车顶的汽车能提供很好的保护。"
+        }
+      ],
+      [
+        {
+          "en": "Enfin, si ça gronde encore sous un ciel plein d'étoiles, restez calme.",
+          "zh": "最后，如果满天星斗时还在轰隆作响，请保持冷静。"
+        },
+        {
+          "en": "C'est sans doute votre beau-père qui ronfle.",
+          "zh": "那多半是您岳父在打呼噜。"
+        }
+      ]
+    ],
+    "forms": {
+      "l'éclair": "l'éclair",
+      "tonnerre": "le tonnerre",
+      "pratiquement": "pratiquement",
+      "l'écart": "l'écart",
+      "foudre": "la foudre",
+      "d'électricité": "l'électricité",
+      "l'atmosphère": "l'atmosphère",
+      "extrême": "extrême",
+      "brûlant": "brûlant",
+      "d'explosion": "l'explosion",
+      "mesurer": "mesurer",
+      "calcul": "le calcul",
+      "formule": "la formule",
+      "précision": "la précision",
+      "précautions": "la précaution",
+      "essentielles": "essentiel",
+      "réfugiez": "se réfugier",
+      "chêne": "le chêne",
+      "isolé": "isoler",
+      "pré": "le pré",
+      "l'étang": "l'étang",
+      "tiède": "tiède",
+      "métallique": "métallique",
+      "protection": "la protection",
+      "gronde": "gronder",
+      "beau-père": "le beau-père",
+      "ronfle": "ronfler"
+    }
+  },
+  {
+    "id": "fr-avance1-le-vol-du-pot-de-miel",
+    "language": "fr",
+    "dict": "french-advanced-1",
+    "from": "le tronc",
+    "to": "la punition",
+    "title": "Le vol du pot de miel",
+    "titleZh": "蜂蜜失窃案",
+    "words": {
+      "le vieillard": "老人，老头（书面，多指男性）",
+      "chic": "雅致的，时髦的（阴阳同形）",
+      "le commissariat": "警察局",
+      "la casquette": "鸭舌帽，棒球帽",
+      "l'aveu": "供认，坦白（阳性；复数 -x）",
+      "intriguer": "使好奇，使纳闷",
+      "la fiche": "卡片，表格",
+      "dérober": "（书面）偷走，窃取",
+      "le miel": "蜂蜜",
+      "le complice": "同谋，共犯（阴性同形）",
+      "témoigner": "作证；表明（+ de）",
+      "s'efforcer": "努力，尽力（做某事）（+ de；变位时拼写有变化；复合过去时用 être）",
+      "la plainte": "控告，投诉；抱怨",
+      "le délai": "期限；等待时间",
+      "contrarier": "使心烦，使不痛快；妨碍（计划）",
+      "la culpabilité": "内疚，负罪感；有罪",
+      "tourmenter": "（疑虑、回忆、病痛等）困扰，使长期痛苦",
+      "sans cesse": "不停地，不断地",
+      "la punition": "惩罚",
+      "strict": "严格的，严厉的",
+      "le jugement": "判决；判断力，评价",
+      "clore": "结束，关闭（书面；不规则）",
+      "le soulagement": "松一口气，宽慰",
+      "le reçu": "收据，收条"
+    },
+    "text": [
+      [
+        {
+          "en": "Un matin, un vieillard très chic est entré au commissariat.",
+          "zh": "一天早上，一位衣着十分考究的老人走进了警察局。"
+        },
+        {
+          "en": "Il a retiré sa casquette et a dit : \"Je viens faire un aveu.\"",
+          "zh": "他摘下鸭舌帽，说：“我是来认罪的。”"
+        },
+        {
+          "en": "Un agent intrigué a pris une fiche.",
+          "zh": "一名警员好奇起来，拿出一张卡片。"
+        }
+      ],
+      [
+        {
+          "en": "\"Il y a soixante ans, j'ai dérobé un pot de miel au marché.\"",
+          "zh": "“六十年前，我在集市上偷了一罐蜂蜜。”"
+        },
+        {
+          "en": "\"Aviez-vous un complice ?\"",
+          "zh": "“您有同伙吗？”"
+        },
+        {
+          "en": "\"Oui, mon chien, mais il a toujours refusé de témoigner.\"",
+          "zh": "“有，我的狗，但它一直拒绝作证。”"
+        },
+        {
+          "en": "L'agent s'est efforcé de rester sérieux.",
+          "zh": "警员努力保持严肃。"
+        },
+        {
+          "en": "\"Il n'y a pas eu de plainte, et le délai est passé depuis longtemps.\"",
+          "zh": "“没有人报过案，而且期限早就过了。”"
+        }
+      ],
+      [
+        {
+          "en": "Cette réponse a contrarié le vieil homme.",
+          "zh": "这个回答让老人很不痛快。"
+        },
+        {
+          "en": "\"La culpabilité me tourmente sans cesse : je veux une punition !\"",
+          "zh": "“负罪感不停地折磨着我：我要受罚！”"
+        },
+        {
+          "en": "L'agent a pris un ton strict et a rendu son jugement.",
+          "zh": "警员换上严厉的语气，作出了判决。"
+        },
+        {
+          "en": "\"Rapportez un pot de miel au marché, et l'affaire sera close.\"",
+          "zh": "“您送一罐蜂蜜回集市，这案子就了结了。”"
+        },
+        {
+          "en": "Avec soulagement, l'homme en a sorti un de sa poche.",
+          "zh": "老人如释重负，从口袋里掏出一罐。"
+        },
+        {
+          "en": "\"C'est facile, je viens justement d'en prendre un là-bas !\"",
+          "zh": "“这好办，我刚好从那儿拿了一罐！”"
+        },
+        {
+          "en": "L'agent a cessé de sourire : \"Vous avez le reçu ?\"",
+          "zh": "警员不笑了：“您有收据吗？”"
+        }
+      ]
+    ],
+    "forms": {
+      "vieillard": "le vieillard",
+      "chic": "chic",
+      "commissariat": "le commissariat",
+      "casquette": "la casquette",
+      "aveu": "l'aveu",
+      "intrigué": "intriguer",
+      "fiche": "la fiche",
+      "dérobé": "dérober",
+      "miel": "le miel",
+      "complice": "le complice",
+      "témoigner": "témoigner",
+      "efforcé": "s'efforcer",
+      "plainte": "la plainte",
+      "délai": "le délai",
+      "contrarié": "contrarier",
+      "culpabilité": "la culpabilité",
+      "tourmente": "tourmenter",
+      "cesse": "sans cesse",
+      "punition": "la punition",
+      "strict": "strict",
+      "jugement": "le jugement",
+      "close": "clore",
+      "soulagement": "le soulagement",
+      "reçu": "le reçu"
+    }
+  },
+  {
+    "id": "fr-avance1-l-ile-a-pied",
+    "language": "fr",
+    "dict": "french-advanced-1",
+    "from": "extraire",
+    "to": "la fusée",
+    "title": "L'île à pied",
+    "titleZh": "步行上岛",
+    "words": {
+      "la brume": "薄雾",
+      "la baie": "海湾；浆果；大玻璃窗",
+      "le phare": "灯塔；（汽车的）大灯",
+      "invisible": "看不见的",
+      "le pêcheur": "渔夫，钓鱼的人（阴性词尾 -se）",
+      "le filet": "网；（鱼、肉的）去骨肉片",
+      "la barque": "小船（划桨的）",
+      "aimable": "和气的，客气的",
+      "guider": "带路，指引",
+      "la marée": "潮汐，潮水",
+      "préciser": "说明确，明确指出",
+      "ôter": "（书面）脱掉，去除（比 enlever 文雅）",
+      "mouillé": "湿的，淋湿的",
+      "minuscule": "极小的；（字母）小写的",
+      "le rocher": "（突出的一大块）大岩石，礁石",
+      "disperser": "驱散，使分散",
+      "splendide": "灿烂的，极美的（阴阳同形）",
+      "l'étendue": "（广阔的）一片；范围，程度（阴性）",
+      "lumineux": "明亮的，发光的（阳性复数同形，阴性词尾 -se）",
+      "l'horizon": "地平线；（复数）视野（阳性）",
+      "la chapelle": "小教堂",
+      "la sieste": "午觉",
+      "le pin": "松树；松木",
+      "recouvrir": "覆盖，盖满（不规则）",
+      "souriant": "面带微笑的，和颜悦色的"
+    },
+    "text": [
+      [
+        {
+          "en": "Ce matin-là, une brume épaisse couvrait toute la baie.",
+          "zh": "那天早上，浓雾笼罩着整个海湾。"
+        },
+        {
+          "en": "Le phare était invisible, et nous voulions rejoindre l'île avant midi.",
+          "zh": "灯塔看不见，而我们想在中午前到岛上。"
+        },
+        {
+          "en": "Un vieux pêcheur réparait son filet près d'une barque.",
+          "zh": "一位老渔夫在小船旁补网。"
+        },
+        {
+          "en": "Très aimable, il a proposé de nous guider gratuitement.",
+          "zh": "他非常和气，提出免费给我们带路。"
+        },
+        {
+          "en": "\"À marée basse, on y va à pied\", a-t-il précisé.",
+          "zh": "“退潮时，走着就能去。”他说明道。"
+        }
+      ],
+      [
+        {
+          "en": "Nous avons ôté nos chaussures pour marcher sur le sable mouillé.",
+          "zh": "我们脱掉鞋子，走在湿湿的沙滩上。"
+        },
+        {
+          "en": "Des crabes minuscules couraient se cacher sous les rochers.",
+          "zh": "极小的螃蟹跑到岩石下躲起来。"
+        },
+        {
+          "en": "Peu à peu, le vent a dispersé la brume.",
+          "zh": "渐渐地，风吹散了雾。"
+        },
+        {
+          "en": "Le spectacle était splendide : une étendue lumineuse jusqu'à l'horizon.",
+          "zh": "景色美极了：一片明亮的辽阔天地，一直延伸到地平线。"
+        }
+      ],
+      [
+        {
+          "en": "Sur l'île, nous avons visité la chapelle, puis fait une longue sieste sous un pin.",
+          "zh": "在岛上，我们参观了小教堂，然后在松树下睡了一个长长的午觉。"
+        },
+        {
+          "en": "Au réveil, plus de chemin : la mer l'avait entièrement recouvert.",
+          "zh": "醒来时，路没了：海水把它完全盖住了。"
+        },
+        {
+          "en": "Notre guide, reparti avant nous, est alors revenu en barque, tout souriant.",
+          "zh": "比我们先走的向导这时划着小船回来了，满面笑容。"
+        },
+        {
+          "en": "\"L'aller est gratuit\", a-t-il dit, \"mais le retour, c'est mon métier.\"",
+          "zh": "“去程免费，”他说，“但回程嘛，是我的营生。”"
+        }
+      ]
+    ],
+    "forms": {
+      "brume": "la brume",
+      "baie": "la baie",
+      "phare": "le phare",
+      "invisible": "invisible",
+      "pêcheur": "le pêcheur",
+      "filet": "le filet",
+      "barque": "la barque",
+      "aimable": "aimable",
+      "guider": "guider",
+      "marée": "la marée",
+      "précisé": "préciser",
+      "ôté": "ôter",
+      "mouillé": "mouillé",
+      "minuscules": "minuscule",
+      "rochers": "le rocher",
+      "dispersé": "disperser",
+      "splendide": "splendide",
+      "étendue": "l'étendue",
+      "lumineuse": "lumineux",
+      "l'horizon": "l'horizon",
+      "chapelle": "la chapelle",
+      "sieste": "la sieste",
+      "pin": "le pin",
+      "recouvert": "recouvrir",
+      "souriant": "souriant"
+    }
+  },
+  {
+    "id": "fr-avance1-la-geante-des-mers",
+    "language": "fr",
+    "dict": "french-advanced-1",
+    "from": "le hangar",
+    "to": "zut",
+    "title": "La géante des mers",
+    "titleZh": "海中巨兽",
+    "words": {
+      "la baleine": "鲸",
+      "la longueur": "长度",
+      "impressionnant": "令人惊叹的，令人印象深刻的",
+      "géant": "巨型的，特大号的；巨人（阳性，阴性 -e）",
+      "le poumon": "肺",
+      "la bouffée": "（空气、烟的）一口，一阵",
+      "la vapeur": "蒸汽，水汽",
+      "jaillir": "（水、火花等有力地）涌出，喷涌",
+      "repérer": "（在一堆东西或一片地方里）注意到，发现；找准（位置）（变位时拼写有变化）",
+      "étonnant": "出人意料的，令人惊讶的",
+      "la proie": "猎物；牺牲品",
+      "engloutir": "吞没；狼吞虎咽地吃",
+      "grossir": "发胖；变大",
+      "la graisse": "油脂，脂肪",
+      "l'obscurité": "黑暗，昏暗（阴性）",
+      "la profondeur": "深度；深处",
+      "émettre": "发出（光、声音）；提出（意见）（不规则）",
+      "particulièrement": "特别，尤其",
+      "la flotte": "船队，舰队；（口语）水，雨",
+      "traquer": "追捕，追踪",
+      "anéantir": "彻底摧毁，毁灭；使极度沮丧",
+      "actuellement": "目前，现在",
+      "la survie": "生存，存活",
+      "la priorité": "优先事项；优先，优先权"
+    },
+    "text": [
+      [
+        {
+          "en": "La baleine bleue est le plus gros animal du monde.",
+          "zh": "蓝鲸是世界上最大的动物。"
+        },
+        {
+          "en": "Sa longueur est impressionnante : elle peut dépasser celle de deux autobus.",
+          "zh": "它的身长令人惊叹：可以超过两辆公共汽车。"
+        },
+        {
+          "en": "Pourtant, cette géante n'est pas un poisson, car elle respire avec des poumons.",
+          "zh": "然而，这个庞然大物并不是鱼，因为它用肺呼吸。"
+        },
+        {
+          "en": "Elle remonte donc à la surface pour prendre une grande bouffée d'air.",
+          "zh": "所以它要浮到水面，吸一大口气。"
+        },
+        {
+          "en": "Quand elle souffle, une colonne de vapeur jaillit, et les marins la repèrent de loin.",
+          "zh": "它呼气时，会喷出一道水汽，水手们老远就能发现它。"
+        }
+      ],
+      [
+        {
+          "en": "Son menu est étonnant : ses proies sont surtout de toutes petites crevettes.",
+          "zh": "它的菜单令人意外：它的猎物主要是很小很小的虾。"
+        },
+        {
+          "en": "Elle n'a pas de dents, mais elle peut engloutir des tonnes de nourriture par jour.",
+          "zh": "它没有牙齿，但一天能吞下好几吨食物。"
+        },
+        {
+          "en": "Son petit grossit très vite, grâce à un lait plein de graisse.",
+          "zh": "它的幼崽长得很快，因为奶里满是脂肪。"
+        },
+        {
+          "en": "Dans l'obscurité des profondeurs, elle émet des sons particulièrement graves.",
+          "zh": "在黑暗的深处，它会发出特别低沉的声音。"
+        }
+      ],
+      [
+        {
+          "en": "Au vingtième siècle, des flottes entières l'ont traquée et presque anéantie.",
+          "zh": "二十世纪，一支支船队追捕它，几乎把它赶尽杀绝。"
+        },
+        {
+          "en": "Actuellement, elle est protégée, mais sa survie reste fragile.",
+          "zh": "目前它受到保护，但它的生存依然脆弱。"
+        },
+        {
+          "en": "Alors, si vous la croisez en bateau, soyez poli : laissez-lui la priorité !",
+          "zh": "所以，如果您乘船遇见它，请讲礼貌：让它先行！"
+        }
+      ]
+    ],
+    "forms": {
+      "baleine": "la baleine",
+      "longueur": "la longueur",
+      "impressionnante": "impressionnant",
+      "géante": "géant",
+      "poumons": "le poumon",
+      "bouffée": "la bouffée",
+      "vapeur": "la vapeur",
+      "jaillit": "jaillir",
+      "repèrent": "repérer",
+      "étonnant": "étonnant",
+      "proies": "la proie",
+      "engloutir": "engloutir",
+      "grossit": "grossir",
+      "graisse": "la graisse",
+      "l'obscurité": "l'obscurité",
+      "profondeurs": "la profondeur",
+      "émet": "émettre",
+      "particulièrement": "particulièrement",
+      "flottes": "la flotte",
+      "traquée": "traquer",
+      "anéantie": "anéantir",
+      "actuellement": "actuellement",
+      "survie": "la survie",
+      "priorité": "la priorité"
+    }
+  }
+]

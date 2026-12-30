@@ -1,0 +1,371 @@
+[
+  {
+    "id": "es-expresiones-un-sofa-en-la-escalera",
+    "language": "es",
+    "dict": "spanish-expressions",
+    "from": "estar hecho polvo",
+    "to": "tirar la toalla",
+    "title": "Un sofá en la escalera",
+    "titleZh": "楼梯上的沙发",
+    "words": {
+      "estar tirado de precio": "便宜极了（口语）（字面：价钱像扔掉一样）",
+      "ser un trozo de pan": "心地特别好（口语）（字面：是一块面包）",
+      "echar una mano": "帮个忙（口语）（字面：扔出一只手）",
+      "escurrir el bulto": "逃避责任，躲活儿（口语）（字面：让身子溜走）",
+      "estar hasta arriba de trabajo": "忙得不可开交（口语）（字面：工作一直堆到上面）",
+      "no chuparse el dedo": "没那么好骗（口语）（字面：不吮手指头）",
+      "sudar la gota gorda": "累得满头大汗，费很大劲（口语）（字面：流大颗的汗）",
+      "no dar ni golpe": "什么活都不干（口语）（字面：连一下都不敲）",
+      "perder los papeles": "失态，控制不住自己（口语）（字面：把文件弄丢）",
+      "estar hasta las narices": "受够了（口语）（字面：一直到鼻子）",
+      "tirar la toalla": "认输，放弃（字面：扔毛巾）",
+      "quedarse de piedra": "惊呆了（口语）（字面：变成石头的）",
+      "rascarse el bolsillo": "掏腰包（口语）（字面：挠自己的口袋）"
+    },
+    "text": [
+      [
+        {
+          "en": "Compré un sofá precioso que estaba tirado de precio.",
+          "zh": "我买了一张很漂亮的沙发，便宜极了。"
+        },
+        {
+          "en": "El ascensor no funcionaba, así que llamé a mis dos hermanos.",
+          "zh": "电梯坏了，于是我给两个兄弟打了电话。"
+        },
+        {
+          "en": "Pablo, que es un trozo de pan, vino a echar una mano.",
+          "zh": "巴勃罗心地特别好，就来帮忙了。"
+        },
+        {
+          "en": "Luis, como siempre, intentó escurrir el bulto.",
+          "zh": "路易斯跟往常一样，想躲活儿。"
+        },
+        {
+          "en": "\"Estoy hasta arriba de trabajo\", me dijo, pero yo oía un videojuego.",
+          "zh": "“我忙得不可开交。”他对我说，可我听见了电子游戏的声音。"
+        },
+        {
+          "en": "\"No me chupo el dedo\", contesté. \"Te espero en diez minutos.\"",
+          "zh": "“我可没那么好骗。”我回答，“十分钟后我等你来。”"
+        }
+      ],
+      [
+        {
+          "en": "Sudamos la gota gorda en la escalera, menos Luis, que no daba ni golpe.",
+          "zh": "我们在楼梯上累得满头大汗，只有路易斯什么活都不干。"
+        },
+        {
+          "en": "En el tercer piso, Pablo perdió los papeles y le gritó.",
+          "zh": "到了四楼，巴勃罗失态了，冲他大喊大叫。"
+        },
+        {
+          "en": "Yo también estaba hasta las narices, pero no quería tirar la toalla.",
+          "zh": "我也受够了，但我不想放弃。"
+        }
+      ],
+      [
+        {
+          "en": "Llegamos al quinto y, en ese momento, se abrió el ascensor.",
+          "zh": "我们到了六楼，就在这时，电梯门开了。"
+        },
+        {
+          "en": "\"Lo han arreglado esta mañana\", dijo mi vecina. \"Hay un cartel abajo.\"",
+          "zh": "“今天早上修好了。”我的邻居说，“楼下贴着通知呢。”"
+        },
+        {
+          "en": "Pablo y yo nos quedamos de piedra.",
+          "zh": "巴勃罗和我都惊呆了。"
+        },
+        {
+          "en": "\"Ah, sí, lo he leído\", dijo Luis desde el sofá.",
+          "zh": "“哦，对，我看到了。”路易斯坐在沙发上说。"
+        },
+        {
+          "en": "Esa noche se rascó el bolsillo y nos invitó a cenar.",
+          "zh": "那天晚上，他掏腰包请我们吃了晚饭。"
+        }
+      ]
+    ],
+    "forms": {
+      "tirado": "estar tirado de precio",
+      "precio": "estar tirado de precio",
+      "trozo": "ser un trozo de pan",
+      "pan": "ser un trozo de pan",
+      "echar": "echar una mano",
+      "mano": "echar una mano",
+      "escurrir": "escurrir el bulto",
+      "bulto": "escurrir el bulto",
+      "estoy": "estar hasta arriba de trabajo",
+      "arriba": "estar hasta arriba de trabajo",
+      "trabajo": "estar hasta arriba de trabajo",
+      "chupo": "no chuparse el dedo",
+      "dedo": "no chuparse el dedo",
+      "sudamos": "sudar la gota gorda",
+      "gota": "sudar la gota gorda",
+      "gorda": "sudar la gota gorda",
+      "daba": "no dar ni golpe",
+      "golpe": "no dar ni golpe",
+      "perdió": "perder los papeles",
+      "papeles": "perder los papeles",
+      "narices": "estar hasta las narices",
+      "tirar": "tirar la toalla",
+      "toalla": "tirar la toalla",
+      "quedamos": "quedarse de piedra",
+      "piedra": "quedarse de piedra",
+      "rascó": "rascarse el bolsillo",
+      "bolsillo": "rascarse el bolsillo"
+    }
+  },
+  {
+    "id": "es-expresiones-el-pollo-y-la-zanahoria",
+    "language": "es",
+    "dict": "spanish-expressions",
+    "from": "no tener pelos en la lengua",
+    "to": "hasta las tantas",
+    "title": "El pollo y la zanahoria",
+    "titleZh": "小鸡和胡萝卜",
+    "words": {
+      "costar un ojo de la cara": "贵得要命（口语）（字面：要花脸上的一只眼睛）",
+      "sentar como un guante": "特别合身（字面：像手套一样合适）",
+      "llover a cántaros": "下倾盆大雨（字面：一罐一罐地下雨）",
+      "quedarse a cuadros": "目瞪口呆（口语）（字面：变成格子的）",
+      "tomar el pelo": "逗人玩，耍人（口语）（字面：拿走头发）",
+      "partirse de risa": "笑得直不起腰（口语）（字面：笑到裂开）",
+      "dar corte": "让人不好意思（口语）（字面：给一刀）",
+      "poner al mal tiempo buena cara": "苦中作乐，乐观面对困难（字面：对坏天气摆出好脸色）",
+      "romper el hielo": "打破僵局，活跃气氛（字面：把冰打碎）",
+      "no tener pelos en la lengua": "有话直说（字面：舌头上没有毛）",
+      "caer bien": "给人好印象，讨人喜欢（字面：落得好）",
+      "hacer buenas migas": "很合得来（口语）（字面：做出好面包屑）",
+      "hasta las tantas": "直到深更半夜（口语）（字面：直到那么多点）"
+    },
+    "text": [
+      [
+        {
+          "en": "Dani invitó a Hugo a su cumpleaños.",
+          "zh": "达尼请乌戈来参加自己的生日聚会。"
+        },
+        {
+          "en": "\"Es una fiesta de disfraces\", le dijo muy serio.",
+          "zh": "“这是化装舞会。”他一本正经地说。"
+        },
+        {
+          "en": "Hugo alquiló un traje de pollo que le costó un ojo de la cara.",
+          "zh": "乌戈租了一套小鸡服装，贵得要命。"
+        },
+        {
+          "en": "Al menos, le sentaba como un guante.",
+          "zh": "至少他穿着特别合身。"
+        },
+        {
+          "en": "El sábado llovía a cántaros, y el pollo llegó tarde y mojado.",
+          "zh": "星期六下着倾盆大雨，这只“小鸡”迟到了，还淋湿了。"
+        }
+      ],
+      [
+        {
+          "en": "Al entrar, se quedó a cuadros: nadie más iba disfrazado.",
+          "zh": "一进门，他目瞪口呆：别人谁都没化装。"
+        },
+        {
+          "en": "Dani le había tomado el pelo y ahora se partía de risa.",
+          "zh": "达尼耍了他，这会儿正笑得直不起腰。"
+        },
+        {
+          "en": "A Hugo le daba corte quedarse, pero puso al mal tiempo buena cara.",
+          "zh": "乌戈不好意思留下来，但他还是乐观面对。"
+        }
+      ],
+      [
+        {
+          "en": "Entonces vio una zanahoria enorme.",
+          "zh": "这时，他看见了一根巨大的胡萝卜。"
+        },
+        {
+          "en": "\"¿A ti también te ha engañado Dani?\", preguntó ella para romper el hielo.",
+          "zh": "“达尼也骗了你？”她问道，想打破僵局。"
+        },
+        {
+          "en": "Se llamaba Vera, no tenía pelos en la lengua y a Hugo le cayó bien.",
+          "zh": "她叫薇拉，有话直说，乌戈对她印象很好。"
+        },
+        {
+          "en": "Hicieron buenas migas y bailaron juntos hasta las tantas.",
+          "zh": "他们很合得来，一起跳舞跳到深更半夜。"
+        }
+      ],
+      [
+        {
+          "en": "Dos años después, Dani recibió la invitación de su boda.",
+          "zh": "两年后，达尼收到了他们的婚礼请柬。"
+        },
+        {
+          "en": "\"Es una boda de disfraces\", decía.",
+          "zh": "“这是一场化装婚礼。”上面写着。"
+        },
+        {
+          "en": "Dani fue el único tomate de la iglesia.",
+          "zh": "达尼成了教堂里唯一的一个番茄。"
+        }
+      ]
+    ],
+    "forms": {
+      "costó": "costar un ojo de la cara",
+      "ojo": "costar un ojo de la cara",
+      "sentaba": "sentar como un guante",
+      "como": "sentar como un guante",
+      "guante": "sentar como un guante",
+      "llovía": "llover a cántaros",
+      "cántaros": "llover a cántaros",
+      "quedó": "quedarse a cuadros",
+      "cuadros": "quedarse a cuadros",
+      "tomado": "tomar el pelo",
+      "pelo": "tomar el pelo",
+      "partía": "partirse de risa",
+      "risa": "partirse de risa",
+      "daba": "dar corte",
+      "corte": "dar corte",
+      "puso": "poner al mal tiempo buena cara",
+      "mal": "poner al mal tiempo buena cara",
+      "tiempo": "poner al mal tiempo buena cara",
+      "buena": "poner al mal tiempo buena cara",
+      "romper": "romper el hielo",
+      "hielo": "romper el hielo",
+      "tenía": "no tener pelos en la lengua",
+      "pelos": "no tener pelos en la lengua",
+      "lengua": "no tener pelos en la lengua",
+      "cayó": "caer bien",
+      "bien": "caer bien",
+      "hicieron": "hacer buenas migas",
+      "buenas": "hacer buenas migas",
+      "migas": "hacer buenas migas",
+      "hasta": "hasta las tantas",
+      "tantas": "hasta las tantas"
+    }
+  },
+  {
+    "id": "es-expresiones-el-secreto-del-abuelo",
+    "language": "es",
+    "dict": "spanish-expressions",
+    "from": "dejar mucho que desear",
+    "to": "brillar por su ausencia",
+    "title": "El secreto del abuelo",
+    "titleZh": "爷爷的秘密",
+    "words": {
+      "echar balones fuera": "避而不答（口语）（字面：把球踢出界）",
+      "hacerse el sueco": "装作没听见（口语）（字面：扮成瑞典人）",
+      "dar mala espina": "让人觉得不对劲（口语）（字面：给一根坏刺）",
+      "tener la mosca detrás de la oreja": "心里起疑（口语）（字面：耳朵后面有只苍蝇）",
+      "tirar de la lengua": "套人的话（口语）（字面：拉舌头）",
+      "ser una tumba": "守口如瓶（口语）（字面：是一座坟墓）",
+      "poner las cartas sobre la mesa": "把话摊开说（字面：把牌放到桌上）",
+      "andarse con rodeos": "拐弯抹角（字面：绕着圈子走）",
+      "vender la moto": "花言巧语忽悠人（口语）（字面：把摩托车卖出去）",
+      "irse de la lengua": "说漏嘴，泄密（口语）（字面：从舌头上溜走）",
+      "subirse por las paredes": "气得发狂（口语）（字面：爬到墙上去）",
+      "no ser para tanto": "没那么严重（口语）（字面：不到那么多）",
+      "ser pan comido": "小菜一碟（口语）（字面：是吃掉的面包）",
+      "ir pisando huevos": "走得慢吞吞（口语）（字面：踩着鸡蛋走）"
+    },
+    "text": [
+      [
+        {
+          "en": "Mi abuelo Ramón salía todas las tardes y no decía adónde iba.",
+          "zh": "我爷爷拉蒙每天下午都出门，也不说去哪儿。"
+        },
+        {
+          "en": "Si le preguntábamos, echaba balones fuera o se hacía el sueco.",
+          "zh": "我们一问，他就避而不答，或者装作没听见。"
+        },
+        {
+          "en": "A mi madre aquello le daba mala espina.",
+          "zh": "我妈妈觉得这事不对劲。"
+        },
+        {
+          "en": "Yo también tenía la mosca detrás de la oreja.",
+          "zh": "我心里也起了疑。"
+        },
+        {
+          "en": "Intenté tirarle de la lengua a Paco, su mejor amigo.",
+          "zh": "我试着套帕科的话，他是爷爷最好的朋友。"
+        },
+        {
+          "en": "\"Soy una tumba\", me contestó.",
+          "zh": "“我守口如瓶。”他回答我。"
+        }
+      ],
+      [
+        {
+          "en": "Un domingo decidí poner las cartas sobre la mesa.",
+          "zh": "一个星期天，我决定把话摊开说。"
+        },
+        {
+          "en": "\"Abuelo, no te andes con rodeos: ¿adónde vas por las tardes?\"",
+          "zh": "“爷爷，别拐弯抹角了：你下午都去哪儿？”"
+        },
+        {
+          "en": "\"A jugar al ajedrez\", dijo, y miró al suelo.",
+          "zh": "“去下棋。”他说着，低头看地。"
+        },
+        {
+          "en": "\"Venga, no me vendas la moto.\"",
+          "zh": "“得了，别跟我‘卖摩托’，别忽悠我。”"
+        },
+        {
+          "en": "\"¿Y tú cómo sabes lo de la moto?\"",
+          "zh": "“摩托车的事，你是怎么知道的？”"
+        },
+        {
+          "en": "Se había ido de la lengua él solo.",
+          "zh": "他自己说漏了嘴。"
+        }
+      ],
+      [
+        {
+          "en": "Mi madre se subía por las paredes.",
+          "zh": "我妈妈气得发狂。"
+        },
+        {
+          "en": "\"No es para tanto\", dijo él. \"Ya tengo el carné y conducir es pan comido.\"",
+          "zh": "“没那么严重。”他说，“我驾照都拿到了，骑车是小菜一碟。”"
+        },
+        {
+          "en": "Ahora me lleva a clase, pero va pisando huevos: nos adelantan hasta las bicicletas.",
+          "zh": "现在他送我去上课，可他骑得慢吞吞的：连自行车都超过我们。"
+        }
+      ]
+    ],
+    "forms": {
+      "echaba": "echar balones fuera",
+      "balones": "echar balones fuera",
+      "fuera": "echar balones fuera",
+      "hacía": "hacerse el sueco",
+      "sueco": "hacerse el sueco",
+      "daba": "dar mala espina",
+      "mala": "dar mala espina",
+      "espina": "dar mala espina",
+      "tenía": "tener la mosca detrás de la oreja",
+      "mosca": "tener la mosca detrás de la oreja",
+      "detrás": "tener la mosca detrás de la oreja",
+      "oreja": "tener la mosca detrás de la oreja",
+      "tirarle": "tirar de la lengua",
+      "soy": "ser una tumba",
+      "tumba": "ser una tumba",
+      "poner": "poner las cartas sobre la mesa",
+      "cartas": "poner las cartas sobre la mesa",
+      "sobre": "poner las cartas sobre la mesa",
+      "mesa": "poner las cartas sobre la mesa",
+      "andes": "andarse con rodeos",
+      "rodeos": "andarse con rodeos",
+      "vendas": "vender la moto",
+      "ido": "irse de la lengua",
+      "subía": "subirse por las paredes",
+      "paredes": "subirse por las paredes",
+      "tanto": "no ser para tanto",
+      "pan": "ser pan comido",
+      "comido": "ser pan comido",
+      "pisando": "ir pisando huevos",
+      "huevos": "ir pisando huevos"
+    }
+  }
+]
