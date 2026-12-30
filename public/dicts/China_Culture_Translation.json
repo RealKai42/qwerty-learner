@@ -2827,7 +2827,7 @@
     "trans": [
       "n. 壁画"
     ],
-    "usphone": "ˈmjʊərəl",
+    "usphone": "ˈmjʊrəl",
     "ukphone": "ˈmjʊərəl"
   },
   {
@@ -3154,7 +3154,7 @@
   {
     "name": "the Qinghai-Tibet Plateau",
     "trans": [
-      "青藏高原"
+      "青藏高原（官方现多写 the Qinghai-Xizang Plateau）"
     ],
     "usphone": "ðə tʃɪŋhaɪ tɪˌbet plæˈtoʊ",
     "ukphone": "ðə tʃɪŋhaɪ tɪˌbet ˈplætəʊ"
@@ -3186,7 +3186,7 @@
   {
     "name": "Tibet",
     "trans": [
-      "n. 西藏"
+      "西藏（官方现多写 Xizang）"
     ],
     "usphone": "tɪˈbet",
     "ukphone": "tɪˈbet"
@@ -3602,12 +3602,28 @@
     "ukphone": "ˌkɑːbən njuːˈtræləti"
   },
   {
+    "name": "renewable energy",
+    "trans": [
+      "可再生能源"
+    ],
+    "usphone": "rɪˈnuːəbl ˈenərdʒi",
+    "ukphone": "rɪˈnjuːəbl ˈenədʒi"
+  },
+  {
     "name": "environmental protection",
     "trans": [
       "环境保护"
     ],
     "usphone": "ɪnvaɪrənˌmentl prəˈtekʃn",
     "ukphone": "ɪnvaɪrənˌmentl prəˈtekʃn"
+  },
+  {
+    "name": "ecological civilization",
+    "trans": [
+      "生态文明"
+    ],
+    "usphone": "ˌiːkəˈlɑːdʒɪkl ˌsɪvələˈzeɪʃn",
+    "ukphone": "ˌiːkəˈlɒdʒɪkl ˌsɪvəlaɪˈzeɪʃn"
   },
   {
     "name": "sustainable development",
@@ -3688,6 +3704,14 @@
     ],
     "usphone": "ðə ˌriːəl ɪˈkɑːnəmi",
     "ukphone": "ðə ˌriːəl ɪˈkɒnəmi"
+  },
+  {
+    "name": "digital economy",
+    "trans": [
+      "数字经济"
+    ],
+    "usphone": "ˌdɪdʒɪtl ɪˈkɑːnəmi",
+    "ukphone": "ˌdɪdʒɪtl ɪˈkɒnəmi"
   },
   {
     "name": "the sharing economy",
@@ -3818,12 +3842,12 @@
     "ukphone": "ˌsəʊʃl ˈmiːdiə"
   },
   {
-    "name": "smart phone",
+    "name": "smartphone",
     "trans": [
       "智能手机"
     ],
-    "usphone": "ˌsmɑːrt ˈfoʊn",
-    "ukphone": "ˌsmɑːt ˈfəʊn"
+    "usphone": "ˈsmɑːrtfoʊn",
+    "ukphone": "ˈsmɑːtfəʊn"
   },
   {
     "name": "high-speed rail",

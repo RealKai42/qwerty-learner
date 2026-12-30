@@ -492915,7 +492915,7 @@
   },
   "resignation letter": {
     "k": "spell",
-    "m": "resign中g不发音，名词读/z/"
+    "m": "resign 的 g 不发音，名词里 g 要发音"
   },
   "resigned": {
     "c": [
@@ -658670,7 +658670,7 @@
   },
   "trash can": {
     "k": "use",
-    "m": "美式说法，英式多用 rubbish bin。"
+    "m": "美式 trash can，英式 rubbish bin"
   },
   "you know": {
     "none": "短语"
@@ -658722,10 +658722,16 @@
   "hoodie": {
     "c": [
       [
-        "a grey hoodie",
-        "灰色连帽衫"
+        "a zip-up hoodie",
+        "拉链连帽卫衣"
+      ],
+      [
+        "wear a hoodie",
+        "穿连帽卫衣"
       ]
-    ]
+    ],
+    "k": "split",
+    "m": "hood（兜帽）+ -ie"
   },
   "washing-up": {
     "c": [
@@ -659277,7 +659283,8 @@
     "none": "意思直白"
   },
   "glutinous rice": {
-    "none": "意思直白"
+    "k": "use",
+    "m": "也叫 sticky rice"
   },
   "sticky rice": {
     "none": "意思直白"
@@ -659764,5 +659771,3247 @@
   },
   "Rain Water": {
     "none": "专有名词"
+  },
+  "stovetop": {
+    "c": [
+      [
+        "on the stovetop",
+        "在灶台上"
+      ],
+      [
+        "clean the stovetop",
+        "清洁灶台"
+      ]
+    ],
+    "k": "use",
+    "m": "美式说 stovetop，英式说 hob"
+  },
+  "range hood": {
+    "k": "use",
+    "m": "美式说法，英式说 cooker hood"
+  },
+  "gas stove": {
+    "k": "diff",
+    "m": "gas stove 用燃气，electric stove 用电"
+  },
+  "induction cooktop": {
+    "k": "use",
+    "m": "英式多说 induction hob"
+  },
+  "rice cooker": {
+    "none": "直观短语"
+  },
+  "pressure cooker": {
+    "none": "直观短语"
+  },
+  "slow cooker": {
+    "none": "直观短语"
+  },
+  "air fryer": {
+    "none": "直观短语"
+  },
+  "juicer": {
+    "c": [
+      [
+        "an electric juicer",
+        "电动榨汁机"
+      ],
+      [
+        "clean the juicer",
+        "清洗榨汁机"
+      ]
+    ],
+    "k": "split",
+    "m": "juice（果汁）+ -er（器具）"
+  },
+  "food processor": {
+    "none": "直观短语"
+  },
+  "water dispenser": {
+    "none": "直观短语"
+  },
+  "garbage disposal": {
+    "k": "use",
+    "m": "装在水槽下，把厨余打碎冲走"
+  },
+  "stockpot": {
+    "c": [
+      [
+        "a large stockpot",
+        "大汤锅"
+      ],
+      [
+        "simmer in a stockpot",
+        "用汤锅慢煮"
+      ]
+    ],
+    "k": "split",
+    "m": "stock（高汤）+ pot（锅）"
+  },
+  "cutting board": {
+    "k": "use",
+    "m": "美式 cutting，英式 chopping board"
+  },
+  "paring knife": {
+    "k": "diff",
+    "m": "pare 削皮，与 pair、pear 同音"
+  },
+  "knife sharpener": {
+    "none": "直观短语"
+  },
+  "peeler": {
+    "c": [
+      [
+        "a potato peeler",
+        "土豆削皮器"
+      ],
+      [
+        "a vegetable peeler",
+        "蔬菜削皮器"
+      ]
+    ],
+    "k": "split",
+    "m": "peel（削皮）+ -er（器具）"
+  },
+  "grater": {
+    "c": [
+      [
+        "a cheese grater",
+        "奶酪擦丝器"
+      ],
+      [
+        "a box grater",
+        "四面擦丝器"
+      ]
+    ],
+    "k": "split",
+    "m": "grate（擦成丝）+ -er（器具）"
+  },
+  "garlic press": {
+    "none": "直观短语"
+  },
+  "can opener": {
+    "k": "use",
+    "m": "美式 can opener，英式 tin opener"
+  },
+  "bottle opener": {
+    "k": "diff",
+    "m": "开葡萄酒软木塞用 corkscrew"
+  },
+  "mixing bowl": {
+    "none": "直观短语"
+  },
+  "measuring spoon": {
+    "none": "直观短语"
+  },
+  "baking sheet": {
+    "none": "直观短语"
+  },
+  "oven mitt": {
+    "none": "直观短语"
+  },
+  "placemat": {
+    "c": [
+      [
+        "a set of placemats",
+        "一套餐垫"
+      ],
+      [
+        "a bamboo placemat",
+        "竹餐垫"
+      ]
+    ],
+    "k": "split",
+    "m": "place（位置）+ mat（垫子）"
+  },
+  "serving spoon": {
+    "none": "直观短语"
+  },
+  "lunch box": {
+    "none": "直观短语"
+  },
+  "airtight container": {
+    "k": "split",
+    "m": "air（空气）+ tight（紧密）：不透气"
+  },
+  "plastic wrap": {
+    "k": "use",
+    "m": "美式说法，英式说 cling film"
+  },
+  "aluminum foil": {
+    "k": "spell",
+    "m": "美式 aluminum，英式 aluminium"
+  },
+  "parchment paper": {
+    "none": "直观短语"
+  },
+  "ziplock bag": {
+    "k": "use",
+    "m": "来自商标 Ziploc，现泛指自封袋"
+  },
+  "dish rack": {
+    "none": "直观短语"
+  },
+  "dish towel": {
+    "k": "use",
+    "m": "美式说法，英式说 tea towel"
+  },
+  "scouring pad": {
+    "none": "直观短语"
+  },
+  "pan-fry": {
+    "c": [
+      [
+        "pan-fry the fish",
+        "煎鱼"
+      ],
+      [
+        "pan-fried dumplings",
+        "煎饺"
+      ]
+    ],
+    "k": "diff",
+    "m": "pan-fry 用油少，deep-fry 用油多"
+  },
+  "deep-fry": {
+    "c": [
+      [
+        "deep-fry in oil",
+        "用油炸"
+      ],
+      [
+        "deep-fried chicken",
+        "炸鸡"
+      ]
+    ],
+    "k": "use",
+    "m": "作定语用 deep-fried"
+  },
+  "saute": {
+    "c": [
+      [
+        "saute the onions",
+        "炒洋葱"
+      ],
+      [
+        "saute in butter",
+        "用黄油快炒"
+      ]
+    ],
+    "k": "spell",
+    "m": "源自法语，也写作 sauté，读 /soʊˈteɪ/"
+  },
+  "low heat": {
+    "k": "use",
+    "m": "介词常用 over 或 on"
+  },
+  "medium heat": {
+    "k": "use",
+    "m": "介词常用 over 或 on"
+  },
+  "high heat": {
+    "k": "use",
+    "m": "介词常用 over 或 on"
+  },
+  "overcooked": {
+    "c": [
+      [
+        "overcooked vegetables",
+        "煮烂的蔬菜"
+      ],
+      [
+        "slightly overcooked",
+        "煮得稍微过了"
+      ]
+    ],
+    "k": "diff",
+    "m": "overcooked 煮过头，undercooked 没煮熟"
+  },
+  "oyster sauce": {
+    "none": "直观短语"
+  },
+  "chili sauce": {
+    "k": "spell",
+    "m": "美式 chili，英式 chilli"
+  },
+  "cooking wine": {
+    "none": "直观短语"
+  },
+  "sesame oil": {
+    "none": "直观短语"
+  },
+  "vegetable oil": {
+    "none": "直观短语"
+  },
+  "black pepper": {
+    "none": "直观短语"
+  },
+  "star anise": {
+    "none": "直观短语"
+  },
+  "MSG": {
+    "c": [
+      [
+        "no added MSG",
+        "不添加味精"
+      ],
+      [
+        "contain MSG",
+        "含味精"
+      ]
+    ],
+    "k": "use",
+    "m": "全称 monosodium glutamate（谷氨酸钠）"
+  },
+  "brown sugar": {
+    "none": "直观短语"
+  },
+  "baking powder": {
+    "k": "diff",
+    "m": "baking powder 泡打粉，baking soda 小苏打"
+  },
+  "garlic chives": {
+    "k": "use",
+    "m": "单说 chives 多指细香葱"
+  },
+  "napa cabbage": {
+    "k": "use",
+    "m": "也叫 Chinese cabbage"
+  },
+  "bok choy": {
+    "k": "use",
+    "m": "来自粤语“白菜”，也写作 pak choi"
+  },
+  "winter melon": {
+    "none": "直观短语"
+  },
+  "bitter melon": {
+    "k": "use",
+    "m": "也叫 bitter gourd"
+  },
+  "lotus root": {
+    "none": "直观短语"
+  },
+  "bamboo shoot": {
+    "k": "use",
+    "m": "吃的竹笋常用复数"
+  },
+  "edamame": {
+    "c": [
+      [
+        "boiled edamame",
+        "水煮毛豆"
+      ],
+      [
+        "a bowl of edamame",
+        "一碗毛豆"
+      ]
+    ],
+    "k": "use",
+    "m": "来自日语“枝豆”，通常不加复数 s"
+  },
+  "shiitake": {
+    "c": [
+      [
+        "shiitake mushrooms",
+        "香菇"
+      ],
+      [
+        "dried shiitake",
+        "干香菇"
+      ]
+    ],
+    "k": "spell",
+    "m": "来自日语“椎茸”，中间是双写 i"
+  },
+  "wood ear": {
+    "k": "use",
+    "m": "也叫 wood ear mushroom"
+  },
+  "spare ribs": {
+    "k": "use",
+    "m": "常用复数，也写作 spareribs"
+  },
+  "chicken wing": {
+    "none": "直观短语"
+  },
+  "egg white": {
+    "k": "diff",
+    "m": "egg white 蛋清，egg yolk 蛋黄"
+  },
+  "egg yolk": {
+    "k": "spell",
+    "m": "yolk 中的 l 不发音"
+  },
+  "sea bass": {
+    "k": "spell",
+    "m": "这里的 bass 读 /bæs/，不读 /beɪs/"
+  },
+  "brown rice": {
+    "none": "直观短语"
+  },
+  "TV stand": {
+    "none": "直观短语"
+  },
+  "throw pillow": {
+    "k": "use",
+    "m": "沙发上装饰用的小抱枕"
+  },
+  "lampshade": {
+    "c": [
+      [
+        "a paper lampshade",
+        "纸灯罩"
+      ],
+      [
+        "change the lampshade",
+        "更换灯罩"
+      ]
+    ],
+    "k": "split",
+    "m": "lamp（灯）+ shade（遮光物）"
+  },
+  "floor lamp": {
+    "none": "直观短语"
+  },
+  "picture frame": {
+    "none": "直观短语"
+  },
+  "bunk bed": {
+    "k": "use",
+    "m": "上铺 top bunk，下铺 bottom bunk"
+  },
+  "sofa bed": {
+    "none": "直观短语"
+  },
+  "shoe rack": {
+    "none": "直观短语"
+  },
+  "coat rack": {
+    "none": "直观短语"
+  },
+  "folding chair": {
+    "none": "直观短语"
+  },
+  "air purifier": {
+    "none": "直观短语"
+  },
+  "dehumidifier": {
+    "c": [
+      [
+        "run a dehumidifier",
+        "开除湿机"
+      ],
+      [
+        "a small dehumidifier",
+        "小型除湿机"
+      ]
+    ],
+    "k": "split",
+    "m": "de-（去除）+ humidifier（加湿器）"
+  },
+  "space heater": {
+    "none": "直观短语"
+  },
+  "underfloor heating": {
+    "none": "直观短语"
+  },
+  "bed frame": {
+    "none": "直观短语"
+  },
+  "mattress pad": {
+    "none": "直观短语"
+  },
+  "fitted sheet": {
+    "none": "直观短语"
+  },
+  "duvet cover": {
+    "none": "直观短语"
+  },
+  "electric blanket": {
+    "none": "直观短语"
+  },
+  "sleep mask": {
+    "none": "直观短语"
+  },
+  "shower curtain": {
+    "none": "直观短语"
+  },
+  "bath mat": {
+    "none": "直观短语"
+  },
+  "bath towel": {
+    "none": "直观短语"
+  },
+  "towel rack": {
+    "none": "直观短语"
+  },
+  "toilet seat": {
+    "none": "直观短语"
+  },
+  "toilet brush": {
+    "none": "直观短语"
+  },
+  "medicine cabinet": {
+    "none": "直观短语"
+  },
+  "hand soap": {
+    "none": "直观短语"
+  },
+  "electric toothbrush": {
+    "none": "直观短语"
+  },
+  "mouthwash": {
+    "c": [
+      [
+        "mint mouthwash",
+        "薄荷漱口水"
+      ],
+      [
+        "use mouthwash",
+        "用漱口水"
+      ]
+    ],
+    "k": "split",
+    "m": "mouth（嘴）+ wash（洗）"
+  },
+  "facial cleanser": {
+    "k": "use",
+    "m": "也叫 face wash，更口语"
+  },
+  "shaving cream": {
+    "none": "直观短语"
+  },
+  "robot vacuum": {
+    "none": "直观短语"
+  },
+  "rubber gloves": {
+    "none": "直观短语"
+  },
+  "air freshener": {
+    "none": "直观短语"
+  },
+  "limescale": {
+    "c": [
+      [
+        "remove limescale",
+        "去除水垢"
+      ],
+      [
+        "limescale in the kettle",
+        "水壶里的水垢"
+      ]
+    ],
+    "k": "split",
+    "m": "lime（石灰）+ scale（水垢）"
+  },
+  "declutter": {
+    "c": [
+      [
+        "declutter a room",
+        "清理房间"
+      ],
+      [
+        "declutter your home",
+        "给家里断舍离"
+      ]
+    ],
+    "k": "split",
+    "m": "de-（去除）+ clutter（杂乱的东西）"
+  },
+  "air out": {
+    "k": "use",
+    "m": "可以拆开说：air the room out"
+  },
+  "take out the trash": {
+    "k": "use",
+    "m": "美式说法，英式说 take out the rubbish"
+  },
+  "spin cycle": {
+    "none": "直观短语"
+  },
+  "hand wash": {
+    "k": "use",
+    "m": "洗衣标签上常见的写法"
+  },
+  "dry-clean": {
+    "c": [
+      [
+        "dry-clean a suit",
+        "干洗西装"
+      ],
+      [
+        "dry-clean only",
+        "只可干洗"
+      ]
+    ],
+    "k": "use",
+    "m": "干洗店叫 dry cleaner's"
+  },
+  "tumble dry": {
+    "k": "use",
+    "m": "洗衣标签上常见的写法"
+  },
+  "clothespin": {
+    "c": [
+      [
+        "a wooden clothespin",
+        "木晾衣夹"
+      ],
+      [
+        "a bag of clothespins",
+        "一袋晾衣夹"
+      ]
+    ],
+    "k": "use",
+    "m": "美式说法，英式说 clothes peg"
+  },
+  "drying rack": {
+    "none": "直观短语"
+  },
+  "lint roller": {
+    "none": "直观短语"
+  },
+  "power strip": {
+    "none": "直观短语"
+  },
+  "clogged": {
+    "c": [
+      [
+        "a clogged drain",
+        "堵住的下水道"
+      ],
+      [
+        "clogged with hair",
+        "被头发堵住"
+      ]
+    ],
+    "k": "use",
+    "m": "be clogged with 后接堵塞物"
+  },
+  "unclog": {
+    "c": [
+      [
+        "unclog a drain",
+        "疏通下水道"
+      ],
+      [
+        "unclog the sink",
+        "疏通水槽"
+      ]
+    ],
+    "k": "split",
+    "m": "un-（解除）+ clog（堵塞）"
+  },
+  "water meter": {
+    "k": "use",
+    "m": "“抄表”说 read the meter"
+  },
+  "deadbolt": {
+    "c": [
+      [
+        "lock the deadbolt",
+        "反锁门"
+      ],
+      [
+        "install a deadbolt",
+        "装一把插销锁"
+      ]
+    ],
+    "k": "use",
+    "m": "要转钥匙或旋钮才能打开的锁舌"
+  },
+  "electric drill": {
+    "none": "直观短语"
+  },
+  "duct tape": {
+    "k": "diff",
+    "m": "duct 管道，读音和 duck 相近但不同"
+  },
+  "super glue": {
+    "none": "直观短语"
+  },
+  "paint roller": {
+    "none": "直观短语"
+  },
+  "instruction manual": {
+    "none": "直观短语"
+  },
+  "moving company": {
+    "none": "直观短语"
+  },
+  "sweater vest": {
+    "none": "直观短语"
+  },
+  "tank top": {
+    "none": "直观短语"
+  },
+  "dress shirt": {
+    "none": "直观短语"
+  },
+  "down jacket": {
+    "k": "use",
+    "m": "这里的 down 指羽绒"
+  },
+  "trench coat": {
+    "none": "直观短语"
+  },
+  "denim jacket": {
+    "none": "直观短语"
+  },
+  "evening gown": {
+    "none": "直观短语"
+  },
+  "leggings": {
+    "c": [
+      [
+        "a pair of leggings",
+        "一条紧身裤"
+      ],
+      [
+        "black leggings",
+        "黑色打底裤"
+      ]
+    ],
+    "k": "use",
+    "m": "恒用复数"
+  },
+  "sweatpants": {
+    "c": [
+      [
+        "a pair of sweatpants",
+        "一条卫裤"
+      ],
+      [
+        "gray sweatpants",
+        "灰色卫裤"
+      ]
+    ],
+    "k": "split",
+    "m": "sweat（汗）+ pants（裤子）"
+  },
+  "cargo pants": {
+    "none": "直观短语"
+  },
+  "pleated skirt": {
+    "none": "直观短语"
+  },
+  "boxers": {
+    "c": [
+      [
+        "a pair of boxers",
+        "一条平角内裤"
+      ],
+      [
+        "cotton boxers",
+        "纯棉平角内裤"
+      ]
+    ],
+    "k": "diff",
+    "m": "boxers 平角，briefs 三角"
+  },
+  "thermal underwear": {
+    "none": "直观短语"
+  },
+  "loafers": {
+    "c": [
+      [
+        "a pair of loafers",
+        "一双乐福鞋"
+      ],
+      [
+        "leather loafers",
+        "皮质乐福鞋"
+      ]
+    ],
+    "k": "use",
+    "m": "没有鞋带的平底皮鞋"
+  },
+  "flats": {
+    "c": [
+      [
+        "a pair of flats",
+        "一双平底鞋"
+      ],
+      [
+        "ballet flats",
+        "芭蕾平底鞋"
+      ]
+    ],
+    "k": "diff",
+    "m": "flats 平底鞋，heels 高跟鞋"
+  },
+  "sandals": {
+    "c": [
+      [
+        "a pair of sandals",
+        "一双凉鞋"
+      ],
+      [
+        "leather sandals",
+        "皮凉鞋"
+      ]
+    ]
+  },
+  "flip-flops": {
+    "c": [
+      [
+        "a pair of flip-flops",
+        "一双人字拖"
+      ],
+      [
+        "wear flip-flops",
+        "穿人字拖"
+      ]
+    ],
+    "k": "use",
+    "m": "名字来自走路时啪嗒啪嗒的声音"
+  },
+  "rain boots": {
+    "none": "直观短语"
+  },
+  "insole": {
+    "c": [
+      [
+        "a pair of insoles",
+        "一双鞋垫"
+      ],
+      [
+        "change the insoles",
+        "换鞋垫"
+      ]
+    ],
+    "k": "split",
+    "m": "in（里面）+ sole（鞋底）"
+  },
+  "bucket hat": {
+    "none": "直观短语"
+  },
+  "fanny pack": {
+    "k": "use",
+    "m": "这个词在英国不雅，那里说 bum bag"
+  },
+  "earrings": {
+    "c": [
+      [
+        "a pair of earrings",
+        "一对耳环"
+      ],
+      [
+        "gold earrings",
+        "金耳环"
+      ]
+    ],
+    "k": "use",
+    "m": "只有一只时说 an earring"
+  },
+  "spandex": {
+    "c": [
+      [
+        "spandex shorts",
+        "弹力短裤"
+      ],
+      [
+        "five percent spandex",
+        "含 5% 氨纶"
+      ]
+    ],
+    "k": "use",
+    "m": "也常用商标名 Lycra（莱卡）"
+  },
+  "polka dot": {
+    "none": "直观短语"
+  },
+  "solid color": {
+    "none": "直观短语"
+  },
+  "slim-fit": {
+    "c": [
+      [
+        "slim-fit jeans",
+        "修身牛仔裤"
+      ],
+      [
+        "a slim-fit shirt",
+        "修身衬衫"
+      ]
+    ]
+  },
+  "stretchy": {
+    "c": [
+      [
+        "stretchy fabric",
+        "弹力面料"
+      ],
+      [
+        "stretchy jeans",
+        "弹力牛仔裤"
+      ]
+    ],
+    "k": "split",
+    "m": "stretch（拉伸）+ -y"
+  },
+  "breathable": {
+    "c": [
+      [
+        "breathable fabric",
+        "透气面料"
+      ],
+      [
+        "light and breathable",
+        "轻薄透气"
+      ]
+    ],
+    "k": "split",
+    "m": "breathe（呼吸）去 e + -able"
+  },
+  "wrinkle-free": {
+    "c": [
+      [
+        "a wrinkle-free shirt",
+        "免熨衬衫"
+      ],
+      [
+        "wrinkle-free fabric",
+        "抗皱面料"
+      ]
+    ],
+    "k": "split",
+    "m": "-free 表示“没有……的”"
+  },
+  "put on makeup": {
+    "k": "diff",
+    "m": "put on 是动作，wear makeup 是状态"
+  },
+  "grocery shopping": {
+    "k": "use",
+    "m": "常说 go grocery shopping"
+  },
+  "grocery list": {
+    "none": "直观短语"
+  },
+  "litter box": {
+    "none": "直观短语"
+  },
+  "water the plants": {
+    "k": "use",
+    "m": "water 在这里作动词，意为“浇水”"
+  },
+  "housewarming party": {
+    "none": "直观短语"
+  },
+  "open-plan office": {
+    "k": "use",
+    "m": "也可以说 open office"
+  },
+  "conference room": {
+    "k": "use",
+    "m": "也说 meeting room，更口语"
+  },
+  "break room": {
+    "none": "直观短语"
+  },
+  "docking station": {
+    "none": "直观短语"
+  },
+  "ergonomic chair": {
+    "none": "直观短语"
+  },
+  "standing desk": {
+    "none": "直观短语"
+  },
+  "filing cabinet": {
+    "none": "直观短语"
+  },
+  "water cooler": {
+    "k": "use",
+    "m": "water cooler talk 指同事间的闲聊"
+  },
+  "ID badge": {
+    "none": "直观短语"
+  },
+  "access card": {
+    "none": "直观短语"
+  },
+  "visitor pass": {
+    "none": "直观短语"
+  },
+  "office supplies": {
+    "none": "直观短语"
+  },
+  "binder clip": {
+    "none": "直观短语"
+  },
+  "sticky note": {
+    "k": "use",
+    "m": "也常说商标名 Post-it"
+  },
+  "toner": {
+    "c": [
+      [
+        "a toner cartridge",
+        "墨粉盒"
+      ],
+      [
+        "low on toner",
+        "墨粉不足"
+      ]
+    ],
+    "k": "diff",
+    "m": "toner 是激光打印机用的粉，ink 是墨水"
+  },
+  "hard copy": {
+    "k": "diff",
+    "m": "hard copy 纸质版，soft copy 电子版"
+  },
+  "soft copy": {
+    "k": "diff",
+    "m": "soft copy 电子版，hard copy 纸质版"
+  },
+  "double-sided": {
+    "c": [
+      [
+        "double-sided printing",
+        "双面打印"
+      ],
+      [
+        "double-sided tape",
+        "双面胶"
+      ]
+    ],
+    "k": "use",
+    "m": "print double-sided 双面打印"
+  },
+  "branch office": {
+    "none": "直观短语"
+  },
+  "finance department": {
+    "none": "直观短语"
+  },
+  "tech support": {
+    "none": "直观短语"
+  },
+  "line manager": {
+    "k": "use",
+    "m": "英式常用，美式多说 manager 或 boss"
+  },
+  "team leader": {
+    "none": "直观短语"
+  },
+  "executive assistant": {
+    "none": "直观短语"
+  },
+  "org chart": {
+    "k": "split",
+    "m": "org 是 organization 的缩写"
+  },
+  "schedule a meeting": {
+    "k": "use",
+    "m": "也说 set up a meeting"
+  },
+  "calendar invite": {
+    "k": "use",
+    "m": "invite 作名词是口语，重音在前"
+  },
+  "time slot": {
+    "none": "直观短语"
+  },
+  "double-booked": {
+    "c": [
+      [
+        "be double-booked",
+        "时间撞了"
+      ],
+      [
+        "a double-booked room",
+        "被重复预订的房间"
+      ]
+    ],
+    "k": "split",
+    "m": "double（双重）+ booked（已预订）"
+  },
+  "weekly meeting": {
+    "none": "直观短语"
+  },
+  "kickoff meeting": {
+    "k": "use",
+    "m": "kickoff 源自足球开球"
+  },
+  "stand-up meeting": {
+    "k": "use",
+    "m": "常简称 stand-up"
+  },
+  "all-hands meeting": {
+    "k": "use",
+    "m": "源自航海用语 all hands（全体船员）"
+  },
+  "conference call": {
+    "none": "直观短语"
+  },
+  "sit in on": {
+    "k": "use",
+    "m": "只听不主持，后面接会议、课等"
+  },
+  "hybrid work": {
+    "none": "直观短语"
+  },
+  "meeting link": {
+    "none": "直观短语"
+  },
+  "dial in": {
+    "none": "直观短语"
+  },
+  "unmute": {
+    "c": [
+      [
+        "unmute yourself",
+        "取消自己的静音"
+      ],
+      [
+        "unmute the mic",
+        "打开麦克风"
+      ]
+    ],
+    "k": "split",
+    "m": "un-（解除）+ mute（静音）"
+  },
+  "share your screen": {
+    "none": "直观短语"
+  },
+  "turn on your camera": {
+    "none": "直观短语"
+  },
+  "virtual background": {
+    "none": "直观短语"
+  },
+  "background noise": {
+    "none": "直观短语"
+  },
+  "breakout room": {
+    "none": "直观短语"
+  },
+  "get disconnected": {
+    "none": "直观短语"
+  },
+  "unstable connection": {
+    "none": "直观短语"
+  },
+  "group chat": {
+    "none": "直观短语"
+  },
+  "direct message": {
+    "k": "use",
+    "m": "常缩写为 DM"
+  },
+  "subject line": {
+    "none": "直观短语"
+  },
+  "BCC": {
+    "c": [
+      [
+        "BCC the team",
+        "密送给团队"
+      ],
+      [
+        "use BCC",
+        "使用密送"
+      ]
+    ],
+    "k": "use",
+    "m": "全称 blind carbon copy"
+  },
+  "reply all": {
+    "none": "直观短语"
+  },
+  "email thread": {
+    "none": "直观短语"
+  },
+  "out of office": {
+    "k": "use",
+    "m": "自动回复里常见，缩写 OOO"
+  },
+  "auto-reply": {
+    "c": [
+      [
+        "set up an auto-reply",
+        "设置自动回复"
+      ],
+      [
+        "an auto-reply message",
+        "自动回复邮件"
+      ]
+    ],
+    "k": "split",
+    "m": "auto（自动）+ reply（回复）"
+  },
+  "gentle reminder": {
+    "k": "use",
+    "m": "也常说 friendly reminder"
+  },
+  "for your reference": {
+    "none": "直观短语"
+  },
+  "as discussed": {
+    "none": "直观短语"
+  },
+  "as requested": {
+    "none": "直观短语"
+  },
+  "at your earliest convenience": {
+    "k": "use",
+    "m": "较正式，很急时直接写明时间"
+  },
+  "please find attached": {
+    "none": "直观短语"
+  },
+  "best regards": {
+    "none": "直观短语"
+  },
+  "return a call": {
+    "none": "直观短语"
+  },
+  "missed call": {
+    "none": "直观短语"
+  },
+  "wrong number": {
+    "none": "直观短语"
+  },
+  "speakerphone": {
+    "c": [
+      [
+        "on speakerphone",
+        "开着免提"
+      ],
+      [
+        "turn off speakerphone",
+        "关掉免提"
+      ]
+    ],
+    "k": "split",
+    "m": "speaker（扬声器）+ phone（电话）"
+  },
+  "miss the deadline": {
+    "none": "直观短语"
+  },
+  "handover": {
+    "c": [
+      [
+        "a handover document",
+        "交接文档"
+      ],
+      [
+        "a smooth handover",
+        "顺利交接"
+      ]
+    ],
+    "k": "diff",
+    "m": "名词连写 handover，动词分写 hand over"
+  },
+  "swamped": {
+    "c": [
+      [
+        "swamped with work",
+        "忙得不可开交"
+      ],
+      [
+        "totally swamped",
+        "忙翻了"
+      ]
+    ],
+    "k": "use",
+    "m": "swamp 是沼泽，像陷在沼泽里"
+  },
+  "tied up": {
+    "none": "直观短语"
+  },
+  "final version": {
+    "none": "直观短语"
+  },
+  "clock in": {
+    "k": "use",
+    "m": "美式也说 punch in"
+  },
+  "clock out": {
+    "k": "use",
+    "m": "美式也说 punch out"
+  },
+  "timesheet": {
+    "c": [
+      [
+        "fill in a timesheet",
+        "填写工时表"
+      ],
+      [
+        "submit a timesheet",
+        "提交工时表"
+      ]
+    ],
+    "k": "split",
+    "m": "time（时间）+ sheet（表格）"
+  },
+  "lunch break": {
+    "none": "直观短语"
+  },
+  "comp time": {
+    "k": "split",
+    "m": "comp 是 compensatory（补偿的）的缩写"
+  },
+  "take time off": {
+    "none": "直观短语"
+  },
+  "leave request": {
+    "none": "直观短语"
+  },
+  "unpaid leave": {
+    "none": "直观短语"
+  },
+  "call in sick": {
+    "none": "直观短语"
+  },
+  "doctor's note": {
+    "none": "直观短语"
+  },
+  "personal leave": {
+    "none": "直观短语"
+  },
+  "marriage leave": {
+    "none": "直观短语"
+  },
+  "maternity leave": {
+    "k": "diff",
+    "m": "maternity 母亲的，paternity 父亲的"
+  },
+  "paternity leave": {
+    "k": "diff",
+    "m": "paternity 父亲的，maternity 母亲的"
+  },
+  "bereavement leave": {
+    "k": "split",
+    "m": "bereave 指死亡使人失去亲人"
+  },
+  "travel expenses": {
+    "none": "直观短语"
+  },
+  "expense report": {
+    "none": "直观短语"
+  },
+  "itemized": {
+    "c": [
+      [
+        "an itemized bill",
+        "明细账单"
+      ],
+      [
+        "an itemized receipt",
+        "明细收据"
+      ]
+    ],
+    "k": "split",
+    "m": "item（项目）+ -ize + -d"
+  },
+  "cash advance": {
+    "none": "直观短语"
+  },
+  "corporate card": {
+    "none": "直观短语"
+  },
+  "over budget": {
+    "k": "diff",
+    "m": "反义 under budget 低于预算"
+  },
+  "employment contract": {
+    "none": "直观短语"
+  },
+  "employee handbook": {
+    "none": "直观短语"
+  },
+  "fill in for": {
+    "none": "直观短语"
+  },
+  "year-end bonus": {
+    "none": "直观短语"
+  },
+  "social insurance": {
+    "none": "直观短语"
+  },
+  "housing fund": {
+    "k": "use",
+    "m": "国内的公积金，全称 housing provident fund"
+  },
+  "performance appraisal": {
+    "k": "use",
+    "m": "美式更常说 performance review"
+  },
+  "exit interview": {
+    "none": "直观短语"
+  },
+  "turnover rate": {
+    "none": "直观短语"
+  },
+  "non-compete agreement": {
+    "none": "直观短语"
+  },
+  "disciplinary action": {
+    "none": "直观短语"
+  },
+  "company outing": {
+    "none": "直观短语"
+  },
+  "holiday party": {
+    "k": "use",
+    "m": "多指圣诞、新年前后办的聚会"
+  },
+  "business casual": {
+    "none": "直观短语"
+  },
+  "small talk": {
+    "k": "use",
+    "m": "常说 make small talk"
+  },
+  "office politics": {
+    "none": "直观短语"
+  },
+  "micromanage": {
+    "c": [
+      [
+        "micromanage people",
+        "事事都管着人"
+      ],
+      [
+        "stop micromanaging",
+        "别管得太细"
+      ]
+    ],
+    "k": "split",
+    "m": "micro（微小）+ manage（管理）"
+  },
+  "slack off": {
+    "none": "直观短语"
+  },
+  "expecting": {
+    "c": [
+      [
+        "expecting a baby",
+        "怀孕了"
+      ],
+      [
+        "expecting twins",
+        "怀着双胞胎"
+      ]
+    ],
+    "k": "use",
+    "m": "比 pregnant 委婉；本义是“期待”"
+  },
+  "morning sickness": {
+    "k": "use",
+    "m": "虽叫 morning，其实一整天都可能有"
+  },
+  "baby bump": {
+    "k": "use",
+    "m": "bump 本义是“隆起、肿块”"
+  },
+  "maternity clothes": {
+    "none": "直观短语"
+  },
+  "go into labor": {
+    "k": "spell",
+    "m": "美式 labor，英式 labour"
+  },
+  "C-section": {
+    "c": [
+      [
+        "have a C-section",
+        "做剖宫产"
+      ],
+      [
+        "born by C-section",
+        "剖宫产出生"
+      ]
+    ],
+    "k": "use",
+    "m": "Caesarean section 的缩写"
+  },
+  "natural birth": {
+    "k": "use",
+    "m": "有时专指不打无痛针的分娩"
+  },
+  "delivery room": {
+    "none": "直观短语"
+  },
+  "baby shower": {
+    "k": "use",
+    "m": "shower 在这里指“送礼的聚会”"
+  },
+  "breastfeed": {
+    "c": [
+      [
+        "breastfeed a baby",
+        "给宝宝喂母乳"
+      ],
+      [
+        "stop breastfeeding",
+        "停止母乳喂养"
+      ]
+    ],
+    "k": "spell",
+    "m": "过去式和过去分词都是 breastfed"
+  },
+  "breast milk": {
+    "none": "直观短语"
+  },
+  "breast pump": {
+    "none": "直观短语"
+  },
+  "baby bottle": {
+    "none": "直观短语"
+  },
+  "bottle warmer": {
+    "none": "直观短语"
+  },
+  "burp cloth": {
+    "none": "直观短语"
+  },
+  "spit up": {
+    "k": "diff",
+    "m": "spit up 吐奶，throw up 呕吐"
+  },
+  "solid food": {
+    "k": "use",
+    "m": "常说 start solids（开始吃辅食）"
+  },
+  "baby food": {
+    "none": "直观短语"
+  },
+  "rice cereal": {
+    "none": "直观短语"
+  },
+  "finger food": {
+    "k": "use",
+    "m": "也指聚会上用手拿着吃的小点心"
+  },
+  "high chair": {
+    "none": "直观短语"
+  },
+  "bib": {
+    "c": [
+      [
+        "a baby bib",
+        "婴儿围嘴"
+      ],
+      [
+        "put on a bib",
+        "戴上围嘴"
+      ]
+    ]
+  },
+  "sippy cup": {
+    "k": "split",
+    "m": "sip 是“小口喝”"
+  },
+  "spoon-feed": {
+    "c": [
+      [
+        "spoon-feed a baby",
+        "用勺子喂宝宝"
+      ],
+      [
+        "spoon-feed students",
+        "对学生填鸭"
+      ]
+    ],
+    "k": "use",
+    "m": "也比喻“包办、填鸭式地教”"
+  },
+  "picky eater": {
+    "none": "直观短语"
+  },
+  "disposable diaper": {
+    "none": "直观短语"
+  },
+  "cloth diaper": {
+    "none": "直观短语"
+  },
+  "change a diaper": {
+    "none": "直观短语"
+  },
+  "changing table": {
+    "none": "直观短语"
+  },
+  "diaper bag": {
+    "none": "直观短语"
+  },
+  "diaper rash": {
+    "none": "直观短语"
+  },
+  "baby wipes": {
+    "k": "use",
+    "m": "一张说 a baby wipe"
+  },
+  "onesie": {
+    "c": [
+      [
+        "a baby onesie",
+        "婴儿连体衣"
+      ],
+      [
+        "a cotton onesie",
+        "纯棉连体衣"
+      ]
+    ],
+    "k": "split",
+    "m": "one（一）+ -sie：一件式的衣服"
+  },
+  "swaddle": {
+    "c": [
+      [
+        "swaddle a baby",
+        "包裹宝宝"
+      ],
+      [
+        "a cotton swaddle",
+        "纯棉襁褓"
+      ]
+    ],
+    "k": "use",
+    "m": "名词也指包宝宝用的布"
+  },
+  "baby lotion": {
+    "none": "直观短语"
+  },
+  "baby shampoo": {
+    "none": "直观短语"
+  },
+  "potty": {
+    "c": [
+      [
+        "go potty",
+        "上厕所（儿语）"
+      ],
+      [
+        "a plastic potty",
+        "塑料便盆"
+      ]
+    ],
+    "k": "use",
+    "m": "多用于跟小孩子说话"
+  },
+  "potty training": {
+    "k": "use",
+    "m": "英式也说 toilet training"
+  },
+  "wet the bed": {
+    "k": "use",
+    "m": "过去式常用 wet，也有人说 wetted"
+  },
+  "hand-me-down": {
+    "c": [
+      [
+        "hand-me-down clothes",
+        "别人穿过的旧衣服"
+      ],
+      [
+        "wear hand-me-downs",
+        "穿旧衣服"
+      ]
+    ],
+    "k": "split",
+    "m": "hand down 是“传下来”"
+  },
+  "playpen": {
+    "c": [
+      [
+        "a baby playpen",
+        "婴儿围栏"
+      ],
+      [
+        "sit in a playpen",
+        "坐在围栏里"
+      ]
+    ],
+    "k": "split",
+    "m": "play（玩）+ pen（围栏）"
+  },
+  "baby monitor": {
+    "none": "直观短语"
+  },
+  "night light": {
+    "none": "直观短语"
+  },
+  "bedtime story": {
+    "none": "直观短语"
+  },
+  "nap time": {
+    "none": "直观短语"
+  },
+  "sleep through the night": {
+    "none": "直观短语"
+  },
+  "pacifier": {
+    "c": [
+      [
+        "a baby pacifier",
+        "婴儿安抚奶嘴"
+      ],
+      [
+        "suck on a pacifier",
+        "吮安抚奶嘴"
+      ]
+    ],
+    "k": "split",
+    "m": "pacify（使平静）+ -er"
+  },
+  "stuffed animal": {
+    "none": "直观短语"
+  },
+  "throw a tantrum": {
+    "k": "use",
+    "m": "也说 have a tantrum"
+  },
+  "baby carrier": {
+    "none": "直观短语"
+  },
+  "baby sling": {
+    "none": "直观短语"
+  },
+  "car seat": {
+    "none": "直观短语"
+  },
+  "booster seat": {
+    "none": "直观短语"
+  },
+  "childproof": {
+    "c": [
+      [
+        "a childproof lock",
+        "儿童安全锁"
+      ],
+      [
+        "childproof the house",
+        "给家里做防护"
+      ]
+    ],
+    "k": "split",
+    "m": "child（孩子）+ -proof（防……的）"
+  },
+  "baby gate": {
+    "none": "直观短语"
+  },
+  "outlet cover": {
+    "none": "直观短语"
+  },
+  "corner guard": {
+    "none": "直观短语"
+  },
+  "jungle gym": {
+    "none": "直观短语"
+  },
+  "monkey bars": {
+    "none": "直观短语"
+  },
+  "balance bike": {
+    "none": "直观短语"
+  },
+  "training wheels": {
+    "none": "直观短语"
+  },
+  "knee pads": {
+    "none": "直观短语"
+  },
+  "twins": {
+    "c": [
+      [
+        "identical twins",
+        "同卵双胞胎"
+      ],
+      [
+        "a pair of twins",
+        "一对双胞胎"
+      ]
+    ],
+    "k": "use",
+    "m": "其中一个说 a twin"
+  },
+  "baby talk": {
+    "none": "直观短语"
+  },
+  "first steps": {
+    "none": "直观短语"
+  },
+  "baby tooth": {
+    "k": "use",
+    "m": "复数 baby teeth，也叫 milk tooth"
+  },
+  "tooth fairy": {
+    "k": "use",
+    "m": "西方传说，把掉的牙换成零钱"
+  },
+  "growth spurt": {
+    "none": "直观短语"
+  },
+  "gross motor skills": {
+    "k": "diff",
+    "m": "gross 大肌肉动作，fine 精细动作"
+  },
+  "fine motor skills": {
+    "k": "diff",
+    "m": "fine 精细动作，gross 大肌肉动作"
+  },
+  "clingy": {
+    "c": [
+      [
+        "a clingy child",
+        "黏人的孩子"
+      ],
+      [
+        "feel clingy",
+        "想黏着人"
+      ]
+    ],
+    "k": "split",
+    "m": "cling（紧抓不放）+ -y"
+  },
+  "well-behaved": {
+    "c": [
+      [
+        "a well-behaved child",
+        "乖孩子"
+      ],
+      [
+        "polite and well-behaved",
+        "懂礼貌又听话"
+      ]
+    ],
+    "k": "diff",
+    "m": "反义 badly behaved 不听话的"
+  },
+  "ear infection": {
+    "none": "直观短语"
+  },
+  "hand, foot, and mouth disease": {
+    "k": "use",
+    "m": "常缩写为 HFMD"
+  },
+  "head lice": {
+    "k": "use",
+    "m": "lice 是复数，单数是 louse"
+  },
+  "toy chest": {
+    "k": "use",
+    "m": "chest 在这里是“箱子”"
+  },
+  "building blocks": {
+    "none": "直观短语"
+  },
+  "dollhouse": {
+    "c": [
+      [
+        "a wooden dollhouse",
+        "木制娃娃屋"
+      ],
+      [
+        "play with a dollhouse",
+        "玩娃娃屋"
+      ]
+    ],
+    "k": "split",
+    "m": "doll（娃娃）+ house（房子）"
+  },
+  "action figure": {
+    "none": "直观短语"
+  },
+  "remote-control car": {
+    "none": "直观短语"
+  },
+  "play dough": {
+    "k": "use",
+    "m": "来自商标 Play-Doh"
+  },
+  "coloring book": {
+    "k": "spell",
+    "m": "美式 coloring，英式 colouring"
+  },
+  "picture book": {
+    "none": "直观短语"
+  },
+  "pop-up book": {
+    "none": "直观短语"
+  },
+  "finger painting": {
+    "none": "直观短语"
+  },
+  "paper airplane": {
+    "k": "spell",
+    "m": "美式 airplane，英式 aeroplane"
+  },
+  "water gun": {
+    "none": "直观短语"
+  },
+  "peekaboo": {
+    "c": [
+      [
+        "play peekaboo",
+        "玩躲猫猫"
+      ],
+      [
+        "a game of peekaboo",
+        "一场躲猫猫"
+      ]
+    ],
+    "k": "use",
+    "m": "露出脸时会喊 Peekaboo!"
+  },
+  "hopscotch": {
+    "c": [
+      [
+        "play hopscotch",
+        "玩跳房子"
+      ],
+      [
+        "a hopscotch grid",
+        "跳房子的格子"
+      ]
+    ],
+    "k": "split",
+    "m": "hop（单脚跳）+ scotch（划线）"
+  },
+  "pretend play": {
+    "none": "直观短语"
+  },
+  "piggyback ride": {
+    "k": "use",
+    "m": "常说 give sb a piggyback ride"
+  },
+  "circle time": {
+    "none": "直观短语"
+  },
+  "snack time": {
+    "none": "直观短语"
+  },
+  "show-and-tell": {
+    "c": [
+      [
+        "bring to show-and-tell",
+        "带去课堂展示"
+      ],
+      [
+        "show-and-tell day",
+        "展示讲述日"
+      ]
+    ]
+  },
+  "cubby": {
+    "c": [
+      [
+        "a shoe cubby",
+        "鞋格"
+      ],
+      [
+        "in your cubby",
+        "在你的储物格里"
+      ]
+    ]
+  },
+  "name tag": {
+    "none": "直观短语"
+  },
+  "school bus": {
+    "none": "直观短语"
+  },
+  "permission slip": {
+    "none": "直观短语"
+  },
+  "parent-teacher conference": {
+    "k": "use",
+    "m": "英式说 parents' evening"
+  },
+  "set limits": {
+    "none": "直观短语"
+  },
+  "sticker chart": {
+    "none": "直观短语"
+  },
+  "quality time": {
+    "k": "use",
+    "m": "指全心投入的陪伴，重质不重量"
+  },
+  "stay-at-home mom": {
+    "k": "use",
+    "m": "全职爸爸是 stay-at-home dad"
+  },
+  "working mom": {
+    "none": "直观短语"
+  },
+  "single parent": {
+    "none": "直观短语"
+  },
+  "kid-friendly": {
+    "c": [
+      [
+        "a kid-friendly menu",
+        "儿童友好菜单"
+      ],
+      [
+        "kid-friendly movies",
+        "适合孩子看的电影"
+      ]
+    ],
+    "k": "split",
+    "m": "-friendly 表示“对……友好的”"
+  },
+  "hex nut": {
+    "k": "split",
+    "m": "hex 是 hexagonal（六角的）的缩写"
+  },
+  "lock nut": {
+    "none": "直观短语"
+  },
+  "set screw": {
+    "none": "直观短语"
+  },
+  "dowel pin": {
+    "none": "直观短语"
+  },
+  "cotter pin": {
+    "none": "直观短语"
+  },
+  "keyway": {
+    "c": [
+      [
+        "cut a keyway",
+        "加工键槽"
+      ],
+      [
+        "a shaft keyway",
+        "轴上的键槽"
+      ]
+    ],
+    "k": "split",
+    "m": "key（键）+ way（通道）"
+  },
+  "O-ring": {
+    "c": [
+      [
+        "a rubber O-ring",
+        "橡胶 O 形圈"
+      ],
+      [
+        "replace the O-ring",
+        "更换 O 形圈"
+      ]
+    ],
+    "k": "split",
+    "m": "形状像字母 O 的 ring（环）"
+  },
+  "bushing": {
+    "c": [
+      [
+        "a bronze bushing",
+        "青铜衬套"
+      ],
+      [
+        "press in a bushing",
+        "压入衬套"
+      ]
+    ],
+    "k": "use",
+    "m": "美式多用 bushing，英式多用 bush"
+  },
+  "ball bearing": {
+    "none": "直观短语"
+  },
+  "roller bearing": {
+    "none": "直观短语"
+  },
+  "thrust bearing": {
+    "k": "use",
+    "m": "thrust 在这里指轴向的推力"
+  },
+  "gear tooth": {
+    "k": "use",
+    "m": "复数是 gear teeth"
+  },
+  "spur gear": {
+    "none": "直观短语"
+  },
+  "helical gear": {
+    "k": "split",
+    "m": "helical 来自 helix（螺旋线）"
+  },
+  "bevel gear": {
+    "none": "直观短语"
+  },
+  "worm gear": {
+    "k": "diff",
+    "m": "worm 是蜗杆，worm gear 是蜗轮"
+  },
+  "planetary gear": {
+    "k": "split",
+    "m": "planetary 来自 planet（行星）"
+  },
+  "rack and pinion": {
+    "k": "use",
+    "m": "rack 是齿条，pinion 是小齿轮"
+  },
+  "gear ratio": {
+    "none": "直观短语"
+  },
+  "V-belt": {
+    "c": [
+      [
+        "tighten a V-belt",
+        "张紧 V 带"
+      ],
+      [
+        "a worn V-belt",
+        "磨损的 V 带"
+      ]
+    ],
+    "k": "split",
+    "m": "截面像字母 V 的 belt（带）"
+  },
+  "timing belt": {
+    "k": "use",
+    "m": "机床上叫同步带，发动机上叫正时皮带"
+  },
+  "sprocket": {
+    "c": [
+      [
+        "a chain sprocket",
+        "链轮"
+      ],
+      [
+        "the rear sprocket",
+        "后链轮"
+      ]
+    ],
+    "k": "diff",
+    "m": "sprocket 配链条，pulley 配皮带"
+  },
+  "connecting rod": {
+    "k": "use",
+    "m": "口语简称 con rod"
+  },
+  "lead screw": {
+    "k": "spell",
+    "m": "这里的 lead 读 /liːd/，不读 /led/"
+  },
+  "linear guide": {
+    "none": "直观短语"
+  },
+  "milling machine": {
+    "none": "直观短语"
+  },
+  "drill press": {
+    "k": "diff",
+    "m": "drill press 是立着固定的，hand drill 是手持的"
+  },
+  "grinding machine": {
+    "none": "直观短语"
+  },
+  "boring machine": {
+    "k": "use",
+    "m": "tunnel boring machine 是盾构机"
+  },
+  "planer": {
+    "c": [
+      [
+        "a wood planer",
+        "木工刨床"
+      ],
+      [
+        "run a planer",
+        "操作刨床"
+      ]
+    ],
+    "k": "diff",
+    "m": "planer 是刨床，planner 是计划者"
+  },
+  "machining center": {
+    "k": "spell",
+    "m": "美式 center，英式 centre"
+  },
+  "CNC machine": {
+    "k": "use",
+    "m": "CNC 是 computer numerical control"
+  },
+  "punch press": {
+    "none": "直观短语"
+  },
+  "hydraulic press": {
+    "none": "直观短语"
+  },
+  "press brake": {
+    "k": "use",
+    "m": "brake 在这里指折弯机，不是刹车"
+  },
+  "laser cutter": {
+    "none": "直观短语"
+  },
+  "band saw": {
+    "none": "直观短语"
+  },
+  "injection molding machine": {
+    "k": "spell",
+    "m": "美式 molding，英式 moulding"
+  },
+  "tailstock": {
+    "c": [
+      [
+        "the lathe tailstock",
+        "车床尾座"
+      ],
+      [
+        "lock the tailstock",
+        "锁紧尾座"
+      ]
+    ],
+    "k": "split",
+    "m": "tail（尾）+ stock（座架）"
+  },
+  "emergency stop button": {
+    "k": "use",
+    "m": "车间口语也说 E-stop"
+  },
+  "conveyor belt": {
+    "none": "直观短语"
+  },
+  "overhead crane": {
+    "k": "use",
+    "m": "也叫 bridge crane"
+  },
+  "cutting tool": {
+    "none": "直观短语"
+  },
+  "drill bit": {
+    "none": "直观短语"
+  },
+  "end mill": {
+    "k": "diff",
+    "m": "end mill 能侧面切削，drill bit 只能钻孔"
+  },
+  "reamer": {
+    "c": [
+      [
+        "a hand reamer",
+        "手用铰刀"
+      ],
+      [
+        "a machine reamer",
+        "机用铰刀"
+      ]
+    ],
+    "k": "split",
+    "m": "ream（铰孔）+ -er（工具）"
+  },
+  "tool holder": {
+    "none": "直观短语"
+  },
+  "grinding wheel": {
+    "none": "直观短语"
+  },
+  "adjustable wrench": {
+    "none": "直观短语"
+  },
+  "socket wrench": {
+    "k": "split",
+    "m": "socket（套筒）+ wrench（扳手）"
+  },
+  "torque wrench": {
+    "none": "直观短语"
+  },
+  "Allen wrench": {
+    "k": "use",
+    "m": "也叫 hex key，英式多说 Allen key"
+  },
+  "needle-nose pliers": {
+    "none": "直观短语"
+  },
+  "soldering iron": {
+    "k": "spell",
+    "m": "solder 美音不发 l：/ˈsɑːdər/"
+  },
+  "angle grinder": {
+    "none": "直观短语"
+  },
+  "safety goggles": {
+    "none": "直观短语"
+  },
+  "hard hat": {
+    "none": "直观短语"
+  },
+  "caliper": {
+    "c": [
+      [
+        "a digital caliper",
+        "数显卡尺"
+      ],
+      [
+        "a brake caliper",
+        "制动钳"
+      ]
+    ],
+    "k": "spell",
+    "m": "美式 caliper，英式 calliper"
+  },
+  "vernier caliper": {
+    "k": "use",
+    "m": "Vernier 是发明游标的法国人的姓"
+  },
+  "dial indicator": {
+    "k": "use",
+    "m": "英式多说 dial gauge"
+  },
+  "feeler gauge": {
+    "none": "直观短语"
+  },
+  "height gauge": {
+    "none": "直观短语"
+  },
+  "plug gauge": {
+    "none": "直观短语"
+  },
+  "protractor": {
+    "c": [
+      [
+        "a steel protractor",
+        "钢制量角器"
+      ],
+      [
+        "measure with a protractor",
+        "用量角器测量"
+      ]
+    ],
+    "k": "split",
+    "m": "pro（向前）+ tract（拉、画）+ -or"
+  },
+  "spirit level": {
+    "k": "use",
+    "m": "美式口语常简说 level"
+  },
+  "steel ruler": {
+    "none": "直观短语"
+  },
+  "surface plate": {
+    "none": "直观短语"
+  },
+  "measuring instrument": {
+    "none": "直观短语"
+  },
+  "coordinate measuring machine": {
+    "k": "use",
+    "m": "常缩写为 CMM"
+  },
+  "machining": {
+    "c": [
+      [
+        "precision machining",
+        "精密加工"
+      ],
+      [
+        "machining time",
+        "加工时间"
+      ]
+    ],
+    "k": "split",
+    "m": "machine 作动词是“机械加工”"
+  },
+  "reaming": {
+    "c": [
+      [
+        "hole reaming",
+        "铰孔"
+      ],
+      [
+        "a reaming tool",
+        "铰孔刀具"
+      ]
+    ],
+    "k": "diff",
+    "m": "先 drilling 钻孔，再 reaming 铰孔"
+  },
+  "tapping": {
+    "c": [
+      [
+        "a tapping machine",
+        "攻丝机"
+      ],
+      [
+        "drilling and tapping",
+        "钻孔和攻丝"
+      ]
+    ],
+    "k": "use",
+    "m": "日常还指“轻敲、轻点”"
+  },
+  "planing": {
+    "c": [
+      [
+        "a planing machine",
+        "刨床"
+      ],
+      [
+        "planing and milling",
+        "刨削和铣削"
+      ]
+    ],
+    "k": "diff",
+    "m": "planing 刨削，planning 计划"
+  },
+  "broaching": {
+    "c": [
+      [
+        "a broaching machine",
+        "拉床"
+      ],
+      [
+        "keyway broaching",
+        "拉键槽"
+      ]
+    ]
+  },
+  "honing": {
+    "c": [
+      [
+        "cylinder honing",
+        "气缸珩磨"
+      ],
+      [
+        "a honing machine",
+        "珩磨机"
+      ]
+    ],
+    "k": "spell",
+    "m": "hone 去 e 加 -ing"
+  },
+  "polishing": {
+    "c": [
+      [
+        "metal polishing",
+        "金属抛光"
+      ],
+      [
+        "a polishing wheel",
+        "抛光轮"
+      ]
+    ],
+    "k": "split",
+    "m": "polish（擦亮）+ -ing"
+  },
+  "threading": {
+    "c": [
+      [
+        "a threading tool",
+        "螺纹刀具"
+      ],
+      [
+        "pipe threading",
+        "管螺纹加工"
+      ]
+    ],
+    "k": "split",
+    "m": "thread（螺纹）+ -ing"
+  },
+  "knurling": {
+    "c": [
+      [
+        "a knurling tool",
+        "滚花刀"
+      ],
+      [
+        "handle knurling",
+        "手柄滚花"
+      ]
+    ],
+    "k": "spell",
+    "m": "开头的 k 不发音"
+  },
+  "roughing": {
+    "c": [
+      [
+        "a roughing cut",
+        "粗切"
+      ],
+      [
+        "roughing and finishing",
+        "粗加工和精加工"
+      ]
+    ],
+    "k": "split",
+    "m": "rough（粗糙的）+ -ing"
+  },
+  "wire EDM": {
+    "k": "use",
+    "m": "EDM 即 electrical discharge machining"
+  },
+  "electrical discharge machining": {
+    "k": "use",
+    "m": "常缩写为 EDM"
+  },
+  "cutting speed": {
+    "none": "直观短语"
+  },
+  "feed rate": {
+    "none": "直观短语"
+  },
+  "depth of cut": {
+    "none": "直观短语"
+  },
+  "spindle speed": {
+    "k": "use",
+    "m": "rpm 是“每分钟转数”"
+  },
+  "tool wear": {
+    "none": "直观短语"
+  },
+  "deburr": {
+    "c": [
+      [
+        "deburr the edges",
+        "去除边缘毛刺"
+      ],
+      [
+        "a deburring tool",
+        "去毛刺工具"
+      ]
+    ],
+    "k": "split",
+    "m": "de-（去除）+ burr（毛刺）"
+  },
+  "sand casting": {
+    "none": "直观短语"
+  },
+  "investment casting": {
+    "k": "use",
+    "m": "invest 旧义是“包裹”，指包住蜡模"
+  },
+  "molten metal": {
+    "k": "split",
+    "m": "molten 来自 melt（熔化）"
+  },
+  "forging": {
+    "c": [
+      [
+        "hot forging",
+        "热锻"
+      ],
+      [
+        "a steel forging",
+        "钢锻件"
+      ]
+    ],
+    "k": "split",
+    "m": "forge（锻造）去 e + -ing"
+  },
+  "stamping": {
+    "c": [
+      [
+        "metal stamping",
+        "金属冲压"
+      ],
+      [
+        "a stamping die",
+        "冲压模具"
+      ]
+    ],
+    "k": "split",
+    "m": "stamp（压印）+ -ing"
+  },
+  "deep drawing": {
+    "k": "use",
+    "m": "draw 在这里是“拉”，不是“画”"
+  },
+  "arc welding": {
+    "none": "直观短语"
+  },
+  "spot welding": {
+    "none": "直观短语"
+  },
+  "welding torch": {
+    "none": "直观短语"
+  },
+  "brazing": {
+    "c": [
+      [
+        "copper brazing",
+        "铜钎焊"
+      ],
+      [
+        "a brazing torch",
+        "钎焊焊炬"
+      ]
+    ],
+    "k": "diff",
+    "m": "brazing 约 450 度以上，soldering 以下"
+  },
+  "soldering": {
+    "c": [
+      [
+        "a soldering iron",
+        "电烙铁"
+      ],
+      [
+        "hand soldering",
+        "手工焊"
+      ]
+    ],
+    "k": "spell",
+    "m": "美音不发 l：/ˈsɑːdərɪŋ/"
+  },
+  "powder metallurgy": {
+    "none": "直观短语"
+  },
+  "heat treatment": {
+    "none": "直观短语"
+  },
+  "normalizing": {
+    "c": [
+      [
+        "steel normalizing",
+        "钢的正火"
+      ],
+      [
+        "normalizing and tempering",
+        "正火加回火"
+      ]
+    ],
+    "k": "diff",
+    "m": "normalizing 空冷，annealing 炉冷"
+  },
+  "quenching": {
+    "c": [
+      [
+        "oil quenching",
+        "油淬"
+      ],
+      [
+        "water quenching",
+        "水淬"
+      ]
+    ],
+    "k": "split",
+    "m": "quench 本义是“解渴、扑灭”"
+  },
+  "tempering": {
+    "c": [
+      [
+        "high tempering",
+        "高温回火"
+      ],
+      [
+        "quenching and tempering",
+        "淬火加回火"
+      ]
+    ],
+    "k": "use",
+    "m": "淬火之后再做回火"
+  },
+  "carburizing": {
+    "c": [
+      [
+        "gas carburizing",
+        "气体渗碳"
+      ],
+      [
+        "a carburizing furnace",
+        "渗碳炉"
+      ]
+    ],
+    "k": "split",
+    "m": "carb-（碳）+ -ize + -ing"
+  },
+  "surface treatment": {
+    "none": "直观短语"
+  },
+  "electroplating": {
+    "c": [
+      [
+        "zinc electroplating",
+        "电镀锌"
+      ],
+      [
+        "an electroplating line",
+        "电镀生产线"
+      ]
+    ],
+    "k": "split",
+    "m": "electro（电）+ plating（镀层）"
+  },
+  "anodizing": {
+    "c": [
+      [
+        "hard anodizing",
+        "硬质阳极氧化"
+      ],
+      [
+        "clear anodizing",
+        "本色阳极氧化"
+      ]
+    ],
+    "k": "split",
+    "m": "anode（阳极）+ -ize + -ing"
+  },
+  "powder coating": {
+    "none": "直观短语"
+  },
+  "sandblasting": {
+    "c": [
+      [
+        "a sandblasting machine",
+        "喷砂机"
+      ],
+      [
+        "after sandblasting",
+        "喷砂之后"
+      ]
+    ],
+    "k": "split",
+    "m": "sand（沙）+ blasting（喷射）"
+  },
+  "shot peening": {
+    "k": "use",
+    "m": "shot 在这里是“钢丸”"
+  },
+  "carbon steel": {
+    "none": "直观短语"
+  },
+  "cast iron": {
+    "none": "直观短语"
+  },
+  "tool steel": {
+    "none": "直观短语"
+  },
+  "aluminum alloy": {
+    "none": "直观短语"
+  },
+  "composite material": {
+    "none": "直观短语"
+  },
+  "tensile strength": {
+    "none": "直观短语"
+  },
+  "yield strength": {
+    "none": "直观短语"
+  },
+  "technical drawing": {
+    "none": "直观短语"
+  },
+  "assembly drawing": {
+    "none": "直观短语"
+  },
+  "part drawing": {
+    "none": "直观短语"
+  },
+  "part number": {
+    "none": "直观短语"
+  },
+  "clearance fit": {
+    "none": "直观短语"
+  },
+  "interference fit": {
+    "k": "use",
+    "m": "也叫 press fit（压入配合）"
+  },
+  "transition fit": {
+    "none": "直观短语"
+  },
+  "front view": {
+    "none": "直观短语"
+  },
+  "top view": {
+    "none": "直观短语"
+  },
+  "side view": {
+    "none": "直观短语"
+  },
+  "section view": {
+    "none": "直观短语"
+  },
+  "chamfer": {
+    "c": [
+      [
+        "a 45-degree chamfer",
+        "45 度倒角"
+      ],
+      [
+        "chamfer the edge",
+        "给边缘倒角"
+      ]
+    ],
+    "k": "diff",
+    "m": "chamfer 斜的倒角，fillet 圆的倒角"
+  },
+  "flatness": {
+    "c": [
+      [
+        "check the flatness",
+        "检查平面度"
+      ],
+      [
+        "surface flatness",
+        "表面平面度"
+      ]
+    ],
+    "k": "split",
+    "m": "flat（平的）+ -ness"
+  },
+  "roundness": {
+    "c": [
+      [
+        "a roundness error",
+        "圆度误差"
+      ],
+      [
+        "measure roundness",
+        "测量圆度"
+      ]
+    ],
+    "k": "split",
+    "m": "round（圆的）+ -ness"
+  },
+  "perpendicularity": {
+    "c": [
+      [
+        "check perpendicularity",
+        "检查垂直度"
+      ],
+      [
+        "a perpendicularity error",
+        "垂直度误差"
+      ]
+    ],
+    "k": "split",
+    "m": "perpendicular（垂直的）+ -ity"
+  },
+  "concentricity": {
+    "c": [
+      [
+        "check concentricity",
+        "检查同轴度"
+      ],
+      [
+        "a concentricity error",
+        "同轴度误差"
+      ]
+    ],
+    "k": "split",
+    "m": "con（共同）+ centric（中心的）"
+  },
+  "runout": {
+    "c": [
+      [
+        "shaft runout",
+        "轴的跳动"
+      ],
+      [
+        "measure the runout",
+        "测量跳动"
+      ]
+    ]
+  },
+  "surface roughness": {
+    "none": "直观短语"
+  },
+  "shop floor": {
+    "k": "use",
+    "m": "也泛指一线工人"
+  },
+  "production line": {
+    "none": "直观短语"
+  },
+  "semi-finished product": {
+    "none": "直观短语"
+  },
+  "finished product": {
+    "none": "直观短语"
+  },
+  "standard operating procedure": {
+    "k": "use",
+    "m": "常缩写为 SOP"
+  },
+  "cycle time": {
+    "none": "直观短语"
+  },
+  "spot check": {
+    "none": "直观短语"
+  },
+  "preventive maintenance": {
+    "none": "直观短语"
+  },
+  "lean manufacturing": {
+    "k": "use",
+    "m": "lean 本义是“瘦的、没有多余的”"
+  },
+  "gear pump": {
+    "none": "直观短语"
+  },
+  "vacuum pump": {
+    "none": "直观短语"
+  },
+  "check valve": {
+    "none": "直观短语"
+  },
+  "relief valve": {
+    "none": "直观短语"
+  },
+  "solenoid valve": {
+    "none": "直观短语"
+  },
+  "air compressor": {
+    "none": "直观短语"
+  },
+  "pipe fitting": {
+    "none": "直观短语"
+  },
+  "pressure gauge": {
+    "none": "直观短语"
+  },
+  "flow rate": {
+    "none": "直观短语"
+  },
+  "electric motor": {
+    "none": "直观短语"
+  },
+  "limit switch": {
+    "none": "直观短语"
+  },
+  "heat exchanger": {
+    "none": "直观短语"
+  },
+  "internal combustion engine": {
+    "none": "直观短语"
+  },
+  "cylinder block": {
+    "k": "use",
+    "m": "也叫 engine block"
+  },
+  "cylinder head": {
+    "none": "直观短语"
+  },
+  "head gasket": {
+    "none": "直观短语"
+  },
+  "combustion chamber": {
+    "none": "直观短语"
+  },
+  "piston ring": {
+    "none": "直观短语"
+  },
+  "crankshaft": {
+    "c": [
+      [
+        "an engine crankshaft",
+        "发动机曲轴"
+      ],
+      [
+        "a crankshaft bearing",
+        "曲轴轴承"
+      ]
+    ],
+    "k": "split",
+    "m": "crank（曲柄）+ shaft（轴）"
+  },
+  "camshaft": {
+    "c": [
+      [
+        "an overhead camshaft",
+        "顶置凸轮轴"
+      ],
+      [
+        "a camshaft gear",
+        "凸轮轴齿轮"
+      ]
+    ],
+    "k": "split",
+    "m": "cam（凸轮）+ shaft（轴）"
+  },
+  "timing chain": {
+    "none": "直观短语"
+  },
+  "spark plug": {
+    "none": "直观短语"
+  },
+  "ignition coil": {
+    "none": "直观短语"
+  },
+  "fuel injector": {
+    "none": "直观短语"
+  },
+  "fuel pump": {
+    "none": "直观短语"
+  },
+  "fuel tank": {
+    "k": "use",
+    "m": "美式口语多说 gas tank"
+  },
+  "turbocharger": {
+    "c": [
+      [
+        "an engine turbocharger",
+        "发动机涡轮增压器"
+      ],
+      [
+        "fit a turbocharger",
+        "加装涡轮增压器"
+      ]
+    ],
+    "k": "use",
+    "m": "口语简称 turbo"
+  },
+  "air filter": {
+    "none": "直观短语"
+  },
+  "oil pan": {
+    "k": "use",
+    "m": "美式说法，英式说 sump"
+  },
+  "engine oil": {
+    "none": "直观短语"
+  },
+  "starter motor": {
+    "none": "直观短语"
+  },
+  "exhaust pipe": {
+    "none": "直观短语"
+  },
+  "catalytic converter": {
+    "none": "直观短语"
+  },
+  "drivetrain": {
+    "c": [
+      [
+        "an electric drivetrain",
+        "电驱动系统"
+      ],
+      [
+        "drivetrain noise",
+        "传动系统异响"
+      ]
+    ],
+    "k": "diff",
+    "m": "powertrain 含发动机，drivetrain 不含"
+  },
+  "powertrain": {
+    "c": [
+      [
+        "a hybrid powertrain",
+        "混动动力总成"
+      ],
+      [
+        "a powertrain warranty",
+        "动力总成质保"
+      ]
+    ],
+    "k": "split",
+    "m": "power（动力）+ train（传动链）"
+  },
+  "front-wheel drive": {
+    "k": "use",
+    "m": "常缩写为 FWD"
+  },
+  "rear-wheel drive": {
+    "k": "use",
+    "m": "常缩写为 RWD"
+  },
+  "coil spring": {
+    "none": "直观短语"
+  },
+  "control arm": {
+    "none": "直观短语"
+  },
+  "brake pad": {
+    "none": "直观短语"
+  },
+  "brake disc": {
+    "k": "use",
+    "m": "美式也说 brake rotor"
+  },
+  "brake caliper": {
+    "none": "直观短语"
+  },
+  "brake fluid": {
+    "none": "直观短语"
+  },
+  "drum brake": {
+    "none": "直观短语"
+  },
+  "anti-lock braking system": {
+    "k": "use",
+    "m": "常缩写为 ABS"
+  },
+  "wheel hub": {
+    "k": "diff",
+    "m": "hub 中间的轮毂，rim 外圈的轮辋"
+  },
+  "lug nut": {
+    "none": "直观短语"
+  },
+  "tire tread": {
+    "none": "直观短语"
+  },
+  "spare tire": {
+    "none": "直观短语"
+  },
+  "ground clearance": {
+    "none": "直观短语"
+  },
+  "windshield wiper": {
+    "none": "直观短语"
+  },
+  "taillight": {
+    "c": [
+      [
+        "a broken taillight",
+        "坏掉的尾灯"
+      ],
+      [
+        "change a taillight",
+        "更换尾灯"
+      ]
+    ],
+    "k": "diff",
+    "m": "taillight 尾灯，headlight 前大灯"
+  },
+  "hazard lights": {
+    "k": "use",
+    "m": "也说 hazards、emergency flashers"
+  },
+  "fog light": {
+    "none": "直观短语"
+  },
+  "side mirror": {
+    "none": "直观短语"
+  },
+  "sunroof": {
+    "c": [
+      [
+        "open the sunroof",
+        "打开天窗"
+      ],
+      [
+        "a panoramic sunroof",
+        "全景天窗"
+      ]
+    ],
+    "k": "split",
+    "m": "sun（太阳）+ roof（车顶）"
+  },
+  "fuel gauge": {
+    "none": "直观短语"
+  },
+  "gear shift": {
+    "none": "直观短语"
+  },
+  "gas pedal": {
+    "none": "直观短语"
+  },
+  "airbag": {
+    "c": [
+      [
+        "a side airbag",
+        "侧气囊"
+      ],
+      [
+        "the airbag light",
+        "气囊故障灯"
+      ]
+    ],
+    "k": "split",
+    "m": "air（空气）+ bag（袋）"
+  },
+  "child lock": {
+    "none": "直观短语"
+  },
+  "cruise control": {
+    "none": "直观短语"
+  },
+  "test drive": {
+    "none": "直观短语"
+  },
+  "trade-in": {
+    "c": [
+      [
+        "the trade-in value",
+        "旧车折价"
+      ],
+      [
+        "trade-in price",
+        "置换价格"
+      ]
+    ],
+    "k": "use",
+    "m": "动词分写 trade in"
+  },
+  "vehicle inspection": {
+    "none": "直观短语"
+  },
+  "oil change": {
+    "none": "直观短语"
+  },
+  "tune-up": {
+    "c": [
+      [
+        "an engine tune-up",
+        "发动机保养"
+      ],
+      [
+        "need a tune-up",
+        "需要调试保养"
+      ]
+    ],
+    "k": "use",
+    "m": "动词分写 tune up"
+  },
+  "wheel alignment": {
+    "none": "直观短语"
+  },
+  "tire rotation": {
+    "none": "直观短语"
+  },
+  "tire pressure": {
+    "none": "直观短语"
+  },
+  "jumper cables": {
+    "none": "直观短语"
+  },
+  "dead battery": {
+    "none": "直观短语"
+  },
+  "warning light": {
+    "none": "直观短语"
+  },
+  "body shop": {
+    "k": "use",
+    "m": "body 在这里指车身"
+  },
+  "pickup truck": {
+    "none": "直观短语"
+  },
+  "plug-in hybrid": {
+    "k": "use",
+    "m": "常缩写为 PHEV"
+  },
+  "battery cell": {
+    "none": "直观短语"
+  },
+  "lithium-ion battery": {
+    "none": "直观短语"
+  },
+  "charging port": {
+    "none": "直观短语"
+  },
+  "autonomous driving": {
+    "none": "直观短语"
+  },
+  "self-driving car": {
+    "none": "直观短语"
+  },
+  "lane departure warning": {
+    "none": "直观短语"
+  },
+  "ecological civilization": {
+    "none": "意思直白"
+  },
+  "digital economy": {
+    "none": "意思直白"
   }
 }
