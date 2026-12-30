@@ -266,6 +266,23 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['高考德语', '德语高考', '德语课标'], ids: ['german-gaozhong'] },
   { words: ['高考法语', '法语高考', '法语课标'], ids: ['french-gaozhong'] },
   { words: ['法语入门', '基础法语', '法语高频词'], ids: ['french-common'] },
+  // The makers of these exams publish no lists of words. These cover most of the themes and the grammar of A2 to B2.
+  {
+    words: ['TCF', 'DELF', 'TEF', '法语考试', '法语 B1', '法语 B2'],
+    ids: ['french-common', 'french-advanced-1', 'french-advanced-2', 'french-conjugation', 'french-verb-prepositions', 'french-connectors'],
+  },
+  { words: ['TCF Canada', 'TEF Canada', 'TCF 加拿大', 'TEF 加拿大'], ids: ['french-canada'] },
+  {
+    words: ['DELE', 'SIELE', '西语考试', '西语 B1', '西语 B2'],
+    ids: [
+      'spanish-common',
+      'spanish-advanced-1',
+      'spanish-advanced-2',
+      'spanish-conjugation',
+      'spanish-verb-prepositions',
+      'spanish-connectors',
+    ],
+  },
   { words: ['法语进阶词汇'], ids: ['french-advanced-1', 'french-advanced-2'] },
   { words: ['法语中级词汇'], ids: ['french-advanced-1'] },
   { words: ['法语高级词汇'], ids: ['french-advanced-2'] },

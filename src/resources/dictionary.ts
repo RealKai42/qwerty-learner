@@ -10832,7 +10832,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-common',
     name: '法语常用词',
-    description: '法语常用的 1,888 个词，中文释义，每个词有例句',
+    description: '法语常用的 1,888 个词，每个词有例句；可用来备考 TCF、DELF，不是官方词表',
     category: '法语学习',
     tags: ['常用词'],
     url: '/dicts/French_Common.json',
@@ -11055,7 +11055,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-common',
     name: '西班牙语常用词',
-    description: '西班牙语常用的 2,864 个词，中文释义，每个词有例句',
+    description: '西语常用的 2,864 个词，每个词有例句；可用来备考 DELE，不是官方词表',
     category: '西班牙语学习',
     tags: ['常用词'],
     url: '/dicts/Spanish_Common.json',
