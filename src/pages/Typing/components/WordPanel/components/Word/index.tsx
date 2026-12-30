@@ -401,7 +401,7 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
     if (reading.kind === 'half' || reading.kind === 'spare') playKeySound()
     if (reading.kind === 'half') noteFirstKey()
     if (reading.kind === 'letter') noteLetter(reading.letter)
-    if (reading.kind === 'other' && !isRunningOnRef.current && getLetterVisible(at)) noteMissedLetter(wordState.displayWord[at])
+    if (reading.kind === 'other' && !isRunningOnRef.current && isLetterGiven(at)) noteMissedLetter(wordState.displayWord[at])
     setWordState((state) => {
       state.openKeys = reading.open
       // Whoever writes the e as well knows the accent.

@@ -13,7 +13,8 @@ async function open(page: Page, isFromMemory = false, words = WORDS) {
     localStorage.setItem('currentDict', JSON.stringify('NewGenerationCollegeGerman1'))
     localStorage.setItem('wordDictationConfig', JSON.stringify({ isOpen, type: 'hideAll', openBy: 'user' }))
   }, isFromMemory)
-  await page.goto('/')
+  // In WebKit a page is not loaded before its sounds are, and some tests hold them back.
+  await page.goto('/', { waitUntil: 'domcontentloaded' })
   await expect.poll(() => readWord(page)).toBe(isFromMemory ? words[0].name.replace(/./g, '_') : words[0].name)
   await page.keyboard.press('Enter')
 }
@@ -398,7 +399,7 @@ for (const name of ['die Lampe', 'der Tisch']) {
     const { sendAll, countPlayed } = await serveSlowSounds(page)
     await page.route('**/dicts/NewGenerationCollegeGerman1.json*', (route) => route.fulfill({ json: words }))
     await page.addInitScript(() => localStorage.setItem('currentDict', JSON.stringify('NewGenerationCollegeGerman1')))
-    await page.goto('/')
+    await page.goto('/', { waitUntil: 'domcontentloaded' })
     await page
       .getByRole('button', { name: '开始练习' })
       .or(page.getByRole('link', { name: '开始练习' }))
@@ -434,6 +435,11 @@ test('without the number of letters, the first s of ß is on the line, and no ti
   const line = page.locator('.tooltip-info > div')
   await expect(line).toHaveText('')
   await page.keyboard.press('Enter')
+  // A mistake in a hidden letter does not name it either.
+  await page.keyboard.type('Stra')
+  await typeMistake(page, 'x')
+  await expect(line).toHaveText('')
+  await expect(page.getByText('ß 可以打 ss')).toHaveCount(0)
   await page.keyboard.type('Stra')
   await expect(line).toHaveText('Stra')
   await expect(page.getByText('ß 可以打 ss')).toHaveCount(0)
