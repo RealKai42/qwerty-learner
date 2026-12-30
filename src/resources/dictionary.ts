@@ -9854,6 +9854,17 @@ const germanExam: DictionaryResource[] = [
     languageCategory: 'de',
   },
   {
+    id: 'goethe-b1',
+    name: '歌德 B1',
+    description: '德语 B1 考试比 A1、A2 多要求的词，中文释义，每个词有例句',
+    category: '德语学习',
+    tags: ['歌德考试'],
+    url: '/dicts/GoetheB1.json',
+    length: 1654,
+    language: 'de',
+    languageCategory: 'de',
+  },
+  {
     id: 'german-gaozhong',
     name: '高中德语（课标词汇）',
     description: '高中德语课程标准要求的词，中文释义，每个词有例句',

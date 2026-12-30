@@ -3621,7 +3621,20 @@
       ]
     ],
     "k": "use",
-    "m": "告知对象用第三格"
+    "m": "告知对象用第三格",
+    "other": [
+      {
+        "for": [
+          "动. 告诉一声，通知（+D）"
+        ],
+        "text": "Sag mir bitte Bescheid, wenn du fertig bist.",
+        "zh": "你弄好了请告诉我一声。",
+        "form": [
+          "sag",
+          "bescheid"
+        ]
+      }
+    ]
   },
   "Bescheidenheit": {
     "text": "Ihre Bescheidenheit macht sie bei allen Kollegen sehr beliebt.",
@@ -41134,7 +41147,16 @@
       ]
     ],
     "k": "use",
-    "m": "转弯义完成时用sein：ist abgebogen"
+    "m": "转弯义完成时用sein：ist abgebogen",
+    "other": [
+      {
+        "for": [
+          "动. 转弯，拐弯（可分；完成时用 sein）"
+        ],
+        "text": "Sie müssen an der Ampel links abbiegen.",
+        "zh": "您得在红绿灯处左转。"
+      }
+    ]
   },
   "abbilden": {
     "text": "Auf dem Umschlag ist ein Schloss abgebildet.",
@@ -41290,6 +41312,10 @@
       "hält",
       "ab"
     ]
+  },
+  "abheben": {
+    "text": "Ich möchte hundert Euro abheben.",
+    "zh": "我想取一百欧元。"
   },
   "abheben (Geld)": {
     "text": "Ich muss noch schnell Geld vom Konto abheben.",
@@ -41492,6 +41518,11 @@
     "k": "split",
     "m": "ab离开+lenken引导→转移注意力"
   },
+  "abmachen": {
+    "text": "Wir haben abgemacht, dass jeder etwas mitbringt.",
+    "zh": "我们约好了每人带点东西。",
+    "form": "abgemacht"
+  },
   "abnehmen": {
     "text": "Die Zahl der Besucher nimmt im Winter deutlich ab.",
     "zh": "冬季游客人数明显减少。",
@@ -41540,6 +41571,11 @@
     "k": "use",
     "m": "“磨损了”常用反身sich abnutzen"
   },
+  "abonnieren": {
+    "text": "Meine Eltern haben eine Zeitung abonniert.",
+    "zh": "我父母订了一份报纸。",
+    "form": "abonniert"
+  },
   "abreisen": {
     "text": "Die Gäste reisen schon morgen früh wieder ab.",
     "zh": "客人们明天一早就要启程离开了。",
@@ -41576,6 +41612,10 @@
     "text": "Das alte Haus wird bald abgerissen.",
     "zh": "那座旧房子很快要拆了。",
     "form": "abgerissen"
+  },
+  "absagen": {
+    "text": "Ich muss den Termin leider absagen.",
+    "zh": "很遗憾，我得取消这个预约。"
   },
   "abschließen": {
     "text": "Sie schließt ihr Studium voraussichtlich nächstes Jahr ab.",
@@ -41625,7 +41665,20 @@
       ]
     ],
     "k": "use",
-    "m": "schrieb ab, abgeschrieben"
+    "m": "schrieb ab, abgeschrieben",
+    "other": [
+      {
+        "for": [
+          "动. 抄写；抄袭，作弊（可分）"
+        ],
+        "text": "Schreib bitte den Text von der Tafel ab!",
+        "zh": "请把黑板上的课文抄下来！",
+        "form": [
+          "schreib",
+          "ab"
+        ]
+      }
+    ]
   },
   "abseits vom Wege": {
     "text": "Das kleine Gasthaus liegt ein wenig abseits vom Wege.",
@@ -41771,6 +41824,14 @@
     "k": "use",
     "m": "完成时用sein：ist abgestürzt"
   },
+  "abwaschen": {
+    "text": "Ich koche, und du wäschst danach ab.",
+    "zh": "我做饭，之后你洗碗。",
+    "form": [
+      "wäschst",
+      "ab"
+    ]
+  },
   "abwechseln": {
     "text": "Beim Kochen wechseln wir uns jeden Tag ab.",
     "zh": "做饭这事我们每天轮换着来。",
@@ -41805,7 +41866,16 @@
       ]
     ],
     "k": "diff",
-    "m": "abwesend缺席，反义anwesend在场"
+    "m": "abwesend缺席，反义anwesend在场",
+    "other": [
+      {
+        "for": [
+          "形. 缺席的，不在的"
+        ],
+        "text": "Frau Keller ist diese Woche abwesend.",
+        "zh": "凯勒女士这周不在。"
+      }
+    ]
   },
   "abwärts": {
     "text": "Von hier an führt der Weg nur noch abwärts.",
@@ -41821,7 +41891,16 @@
       ]
     ],
     "k": "diff",
-    "m": "abwärts向下，反义aufwärts向上"
+    "m": "abwärts向下，反义aufwärts向上",
+    "other": [
+      {
+        "for": [
+          "副. 向下"
+        ],
+        "text": "Von hier führt der Weg nur noch abwärts.",
+        "zh": "从这里开始，路一直向下。"
+      }
+    ]
   },
   "abzäunen": {
     "text": "Der Bauer will die Weide am Waldrand abzäunen.",
@@ -42459,7 +42538,16 @@
       ]
     ],
     "k": "use",
-    "m": "从句常用第二虚拟式，动词置末"
+    "m": "从句常用第二虚拟式，动词置末",
+    "other": [
+      {
+        "for": [
+          "连. 好像，仿佛"
+        ],
+        "text": "Er tut so, als ob er schlafen würde.",
+        "zh": "他假装在睡觉。"
+      }
+    ]
   },
   "also": {
     "text": "Es regnet stark, also bleiben wir heute zu Hause.",
@@ -42806,7 +42894,17 @@
       ]
     ],
     "k": "use",
-    "m": "sich amüsieren=玩乐；über接第四格"
+    "m": "sich amüsieren=玩乐；über接第四格",
+    "other": [
+      {
+        "for": [
+          "动. （sich）玩得开心；使发笑"
+        ],
+        "text": "Wir haben uns auf der Party gut amüsiert.",
+        "zh": "我们在聚会上玩得很开心。",
+        "form": "amüsiert"
+      }
+    ]
   },
   "an": {
     "text": "Wir treffen uns um acht Uhr an der Haltestelle.",
@@ -43426,6 +43524,14 @@
     "text": "Wollen wir einen Film angucken?",
     "zh": "我们看部电影吧？"
   },
+  "anhaben": {
+    "text": "Sie hat heute ein rotes Kleid an.",
+    "zh": "她今天穿着一条红裙子。",
+    "form": [
+      "hat",
+      "an"
+    ]
+  },
   "anhalten": {
     "text": "Der Fahrer musste plötzlich an der Kreuzung anhalten.",
     "zh": "司机不得不在十字路口突然停车。",
@@ -43736,6 +43842,10 @@
     "k": "use",
     "m": "人直接用Akk.；机构或住处可用bei"
   },
+  "anschaffen": {
+    "text": "Wir wollen uns eine neue Waschmaschine anschaffen.",
+    "zh": "我们想添置一台新洗衣机。"
+  },
   "anschauen": {
     "text": "Am Abend schauen wir uns gemeinsam die alten Fotos an.",
     "zh": "晚上我们一起看那些老照片。",
@@ -43807,6 +43917,14 @@
   "anschließend": {
     "text": "Wir essen und gehen anschließend ins Kino.",
     "zh": "我们先吃饭，然后去看电影。"
+  },
+  "anschnallen": {
+    "text": "Bitte schnallen Sie sich an!",
+    "zh": "请系好安全带！",
+    "form": [
+      "schnallen",
+      "an"
+    ]
   },
   "anschreiben": {
     "text": "Ich schreibe den Dozenten wegen der Prüfung per E-Mail an.",
@@ -43991,6 +44109,10 @@
     "k": "spell",
     "m": "变位strich an, angestrichen"
   },
+  "anstrengen": {
+    "text": "Du musst dich mehr anstrengen.",
+    "zh": "你得更努力一点。"
+  },
   "anstrengend": {
     "text": "Die Arbeit im Garten war heute wirklich anstrengend.",
     "zh": "今天在花园里干活真的很累。",
@@ -44005,7 +44127,16 @@
       ]
     ],
     "k": "split",
-    "m": "源自sich anstrengen（努力、费力）"
+    "m": "源自sich anstrengen（努力、费力）",
+    "other": [
+      {
+        "for": [
+          "形. 累人的，费力的"
+        ],
+        "text": "Der Umzug war sehr anstrengend.",
+        "zh": "搬家很累人。"
+      }
+    ]
   },
   "antik": {
     "text": "Im Wohnzimmer steht ein antiker Schrank meiner Großmutter.",
@@ -45380,6 +45511,10 @@
     "k": "split",
     "m": "Knopf纽扣；反义zuknöpfen"
   },
+  "aufladen": {
+    "text": "Ich muss mein Handy aufladen.",
+    "zh": "我得给手机充电。"
+  },
   "aufleuchten": {
     "text": "Plötzlich leuchtete im Auto eine rote Warnlampe auf.",
     "zh": "车里的一盏红色警示灯突然亮了起来。",
@@ -45840,6 +45975,14 @@
       "auf"
     ]
   },
+  "auftreten": {
+    "text": "Die Band tritt heute Abend in Köln auf.",
+    "zh": "这支乐队今晚在科隆演出。",
+    "form": [
+      "tritt",
+      "auf"
+    ]
+  },
   "aufwachen": {
     "text": "Heute Morgen bin ich schon vor dem Wecker aufgewacht.",
     "zh": "今天早上闹钟还没响我就醒了。",
@@ -45926,7 +46069,16 @@
       ]
     ],
     "k": "diff",
-    "m": "aufwärts 向上；abwärts 向下"
+    "m": "aufwärts 向上；abwärts 向下",
+    "other": [
+      {
+        "for": [
+          "副. 向上"
+        ],
+        "text": "Die Straße geht jetzt steil aufwärts.",
+        "zh": "路现在陡陡地往上走。"
+      }
+    ]
   },
   "aufzeichnen": {
     "text": "Die Kamera zeichnet alles auf, was vor der Tür passiert.",
@@ -46206,6 +46358,10 @@
     "k": "use",
     "m": "反身代词用第三格：ich denke mir aus"
   },
+  "ausdrucken": {
+    "text": "Kannst du mir die Fahrkarte ausdrucken?",
+    "zh": "你能帮我把车票打印出来吗？"
+  },
   "ausdrücken": {
     "text": "Er kann seine Gefühle nur schwer in Worten ausdrücken.",
     "zh": "他很难用语言表达自己的感情。",
@@ -46361,6 +46517,11 @@
         ]
       }
     ]
+  },
+  "ausgebildet": {
+    "text": "Sie ist eine gut ausgebildete Krankenschwester.",
+    "zh": "她是一位训练有素的护士。",
+    "form": "ausgebildete"
   },
   "ausgebreitet": {
     "text": "Die Landkarte lag ausgebreitet auf dem großen Küchentisch.",
@@ -46608,6 +46769,14 @@
           "mach",
           "aus"
         ]
+      },
+      {
+        "for": [
+          "动. 约定；介意；关掉（可分）"
+        ],
+        "text": "Wir haben einen Termin für Montag ausgemacht.",
+        "zh": "我们约了星期一见面。",
+        "form": "ausgemacht"
       }
     ]
   },
@@ -46659,6 +46828,14 @@
       "reicht",
       "aus"
     ]
+  },
+  "ausreichend": {
+    "text": "Haben wir ausreichend Getränke für alle?",
+    "zh": "我们的饮料够所有人喝吗？"
+  },
+  "ausrichten": {
+    "text": "Können Sie ihr bitte etwas ausrichten?",
+    "zh": "您能替我转告她一件事吗？"
   },
   "ausruhen": {
     "text": "Nach der langen Wanderung müssen wir uns erst einmal ausruhen.",
@@ -48101,6 +48278,10 @@
     "zh": "消防队把猫从树上救了下来。",
     "form": "befreite"
   },
+  "befreit": {
+    "text": "Er ist wegen seiner Verletzung vom Sport befreit.",
+    "zh": "他因为受伤免上体育课。"
+  },
   "befriedigen": {
     "text": "Diese kurze Antwort kann meine Neugier nicht befriedigen.",
     "zh": "这个简短的回答无法满足我的好奇心。",
@@ -48116,6 +48297,10 @@
     ],
     "k": "diff",
     "m": "befriedigen 满足；befrieden 平定"
+  },
+  "befriedigend": {
+    "text": "Das Ergebnis ist für beide Seiten befriedigend.",
+    "zh": "这个结果双方都满意。"
   },
   "befürchten": {
     "text": "Ich befürchte, dass wir zu spät kommen.",
@@ -48206,6 +48391,10 @@
     ],
     "k": "use",
     "m": "sich begeistern für + 第四格"
+  },
+  "begeistert": {
+    "text": "Die Kinder waren vom Zoo begeistert.",
+    "zh": "孩子们特别喜欢那个动物园。"
   },
   "begierig": {
     "text": "Die Kinder warteten begierig auf das Ende der Geschichte.",
@@ -48306,6 +48495,10 @@
     "text": "Die Zahl der Plätze ist begrenzt.",
     "zh": "名额有限。",
     "form": "begrenzt"
+  },
+  "begrenzt": {
+    "text": "Die Zahl der Plätze ist begrenzt.",
+    "zh": "座位数量有限。"
   },
   "begründen": {
     "text": "Bitte begründen Sie Ihre Meinung.",
@@ -48453,7 +48646,17 @@
       ]
     ],
     "k": "diff",
-    "m": "behindern 妨碍；verhindern 阻止发生"
+    "m": "behindern 妨碍；verhindern 阻止发生",
+    "other": [
+      {
+        "for": [
+          "动. 妨碍，阻碍"
+        ],
+        "text": "Das parkende Auto behindert den Verkehr.",
+        "zh": "停着的那辆车妨碍了交通。",
+        "form": "behindert"
+      }
+    ]
   },
   "behindert": {
     "text": "Der Eingang ist auch für behinderte Menschen geeignet.",
@@ -48693,7 +48896,17 @@
       ]
     ],
     "k": "spell",
-    "m": "强变化 biss, gebissen：ß变ss"
+    "m": "强变化 biss, gebissen：ß变ss",
+    "other": [
+      {
+        "for": [
+          "动. 咬"
+        ],
+        "text": "Keine Angst, der Hund beißt nicht.",
+        "zh": "别怕，这狗不咬人。",
+        "form": "beißt"
+      }
+    ]
   },
   "beißender Wind": {
     "text": "Ein beißender Wind wehte uns am Hafen ins Gesicht.",
@@ -48750,6 +48963,14 @@
         "text": "Der Film ist sehr bekannt.",
         "zh": "这部电影很有名。"
       }
+    ]
+  },
+  "bekannt geben": {
+    "text": "Die Lehrerin gibt morgen die Ergebnisse bekannt.",
+    "zh": "老师明天公布成绩。",
+    "form": [
+      "gibt",
+      "bekannt"
     ]
   },
   "bekannt machen": {
@@ -49342,7 +49563,16 @@
       ]
     ],
     "k": "split",
-    "m": "Beruf（职业）+tätig（从事）"
+    "m": "Beruf（职业）+tätig（从事）",
+    "other": [
+      {
+        "for": [
+          "形. 在职的，有工作的"
+        ],
+        "text": "Meine Eltern sind beide berufstätig.",
+        "zh": "我父母都有工作。"
+      }
+    ]
   },
   "beruhen": {
     "text": "Der Film beruht auf einer wahren Geschichte.",
@@ -49945,6 +50175,14 @@
         "text": "Ich habe die Prüfung bestanden!",
         "zh": "我通过考试了！",
         "form": "bestanden"
+      },
+      {
+        "for": [
+          "动. 由……组成（aus +D）；通过（考试）；存在"
+        ],
+        "text": "Unsere Gruppe besteht aus zehn Personen.",
+        "zh": "我们小组由十个人组成。",
+        "form": "besteht"
       }
     ]
   },
@@ -50410,7 +50648,16 @@
       ]
     ],
     "k": "diff",
-    "m": "betrunken醉的；getrunken是喝过"
+    "m": "betrunken醉的；getrunken是喝过",
+    "other": [
+      {
+        "for": [
+          "形. 喝醉的"
+        ],
+        "text": "Wer betrunken ist, darf nicht Auto fahren.",
+        "zh": "喝醉的人不许开车。"
+      }
+    ]
   },
   "beträchtlich": {
     "text": "Der Sturm hat in der Region beträchtlichen Schaden angerichtet.",
@@ -50440,7 +50687,17 @@
       ]
     ],
     "k": "use",
-    "m": "jdn. um etw.骗取"
+    "m": "jdn. um etw.骗取",
+    "other": [
+      {
+        "for": [
+          "动. 欺骗，诈骗"
+        ],
+        "text": "Der Verkäufer hat uns betrogen.",
+        "zh": "那个卖家骗了我们。",
+        "form": "betrogen"
+      }
+    ]
   },
   "betteln": {
     "text": "Vor dem Supermarkt bettelt ein alter Mann um Kleingeld.",
@@ -50624,7 +50881,16 @@
       ]
     ],
     "k": "use",
-    "m": "强变化：bewies, bewiesen"
+    "m": "强变化：bewies, bewiesen",
+    "other": [
+      {
+        "for": [
+          "动. 证明"
+        ],
+        "text": "Er konnte beweisen, dass er zu Hause war.",
+        "zh": "他能证明他当时在家。"
+      }
+    ]
   },
   "bewerben": {
     "text": "Ich möchte mich um diese Stelle bewerben.",
@@ -50942,6 +51208,13 @@
         ],
         "text": "Der Laden ist bis acht Uhr offen.",
         "zh": "这家店开到八点。"
+      },
+      {
+        "for": [
+          "连. 直到（……为止）；介. 到"
+        ],
+        "text": "Warte bitte, bis ich fertig bin.",
+        "zh": "请等到我准备好。"
       }
     ]
   },
@@ -51176,6 +51449,15 @@
         "keine blasse Ahnung",
         "一无所知"
       ]
+    ],
+    "other": [
+      {
+        "for": [
+          "形. 苍白的；（颜色）淡的"
+        ],
+        "text": "Du bist so blass. Geht es dir nicht gut?",
+        "zh": "你脸色好苍白。不舒服吗？"
+      }
     ]
   },
   "blattlos": {
@@ -51310,7 +51592,17 @@
       ]
     ],
     "k": "use",
-    "m": "口语geblitzt werden：超速被拍"
+    "m": "口语geblitzt werden：超速被拍",
+    "other": [
+      {
+        "for": [
+          "动. 打闪；闪光"
+        ],
+        "text": "Es blitzt und donnert, wir bleiben lieber drinnen.",
+        "zh": "又打闪又打雷，我们还是待在屋里吧。",
+        "form": "blitzt"
+      }
+    ]
   },
   "blockieren": {
     "text": "Ein umgestürzter Baum blockiert seit heute Morgen die Straße.",
@@ -51371,7 +51663,17 @@
       ]
     ],
     "k": "diff",
-    "m": "bluten流血；blühen开花"
+    "m": "bluten流血；blühen开花",
+    "other": [
+      {
+        "for": [
+          "动. 流血"
+        ],
+        "text": "Dein Finger blutet ja!",
+        "zh": "你的手指在流血呢！",
+        "form": "blutet"
+      }
+    ]
   },
   "blutete": {
     "text": "Seine Nase blutete noch lange nach dem heftigen Zusammenstoß.",
@@ -52224,6 +52526,13 @@
         ],
         "text": "Ist Herr Weber da?",
         "zh": "韦伯先生在吗？"
+      },
+      {
+        "for": [
+          "连. 因为；副. 那里"
+        ],
+        "text": "Da es stark regnet, bleiben wir heute zu Hause.",
+        "zh": "因为雨下得很大，我们今天待在家里。"
       }
     ]
   },
@@ -52811,9 +53120,21 @@
     "text": "Die beiden Länder haben ein Abkommen unterschrieben.",
     "zh": "两国签署了一项协定。"
   },
+  "das Abonnement": {
+    "text": "Ich möchte mein Abonnement kündigen.",
+    "zh": "我想取消订阅。"
+  },
   "das Aids": {
     "text": "Gegen Aids gibt es noch keine Impfung.",
     "zh": "艾滋病目前还没有疫苗。"
+  },
+  "das Alphabet": {
+    "text": "Das deutsche Alphabet beginnt mit A.",
+    "zh": "德语字母表从 A 开始。"
+  },
+  "das Altenheim": {
+    "text": "Mein Opa wohnt gern im Altenheim.",
+    "zh": "我爷爷很喜欢住在养老院。"
   },
   "das Alter": {
     "text": "Im Alter von sechs Jahren kam er zur Schule.",
@@ -52839,6 +53160,10 @@
         "zh": "请在这里写您的年龄。"
       }
     ]
+  },
+  "das Altersheim": {
+    "text": "Sie besucht ihre Oma jeden Sonntag im Altersheim.",
+    "zh": "她每个星期天都去养老院看奶奶。"
   },
   "das Altglas": {
     "text": "Er bringt das Altglas zum Container an der Ecke.",
@@ -52979,6 +53304,10 @@
   "das Arzneimittel": {
     "text": "Bitte bewahren Sie alle Arzneimittel außerhalb der Reichweite von Kindern auf.",
     "zh": "请将所有药品放在儿童接触不到的地方。"
+  },
+  "das Asyl": {
+    "text": "Die Familie hat in Deutschland Asyl bekommen.",
+    "zh": "这家人在德国得到了庇护。"
   },
   "das Attribut": {
     "text": "Das Adjektiv wird in diesem Satz als Attribut verwendet.",
@@ -53151,6 +53480,10 @@
     "k": "split",
     "m": "Bad(e)洗澡+Zimmer房间"
   },
+  "das Ballett": {
+    "text": "Meine Tochter geht zweimal pro Woche zum Ballett.",
+    "zh": "我女儿每周上两次芭蕾课。"
+  },
   "das Band": {
     "text": "Zwischen den Geschwistern besteht ein starkes Band.",
     "zh": "兄弟姐妹之间有着牢固的感情纽带。",
@@ -53181,7 +53514,16 @@
       ]
     ],
     "k": "split",
-    "m": "bar现款的+Geld钱"
+    "m": "bar现款的+Geld钱",
+    "other": [
+      {
+        "for": [
+          "名. 现金（无复数）"
+        ],
+        "text": "Ich habe leider kein Bargeld dabei.",
+        "zh": "可惜我没带现金。"
+      }
+    ]
   },
   "das Bauhaus": {
     "text": "Das Bauhaus hat die moderne Architektur stark geprägt.",
@@ -53244,6 +53586,10 @@
     ],
     "k": "use",
     "m": "zum Beispiel缩写z. B."
+  },
+  "das Benzin": {
+    "text": "Das Benzin ist schon wieder teurer geworden.",
+    "zh": "汽油又涨价了。"
   },
   "das Benzinfass": {
     "text": "Das leere Benzinfass darf man nicht neben Feuer lagern.",
@@ -53539,6 +53885,10 @@
       }
     ]
   },
+  "das Buffet": {
+    "text": "Das Buffet ist eröffnet, guten Appetit!",
+    "zh": "自助餐开始了，祝大家好胃口！"
+  },
   "das Bund": {
     "text": "Ich kaufe auf dem Markt ein Bund Frühlingszwiebeln.",
     "zh": "我在市场上买了一把小葱。",
@@ -53720,9 +54070,17 @@
       }
     ]
   },
+  "das Denkmal": {
+    "text": "Vor dem Denkmal machen viele Touristen Fotos.",
+    "zh": "很多游客在纪念碑前拍照。"
+  },
   "das Design": {
     "text": "Mir gefällt das Design dieser Lampe.",
     "zh": "我喜欢这盏灯的设计。"
+  },
+  "das Dessert": {
+    "text": "Zum Dessert gibt es Eis mit Obst.",
+    "zh": "餐后甜点是冰淇淋配水果。"
   },
   "das Detail": {
     "text": "Der Lehrer erklärt uns jedes Detail der Aufgabe.",
@@ -53975,6 +54333,10 @@
   "das Einkommen": {
     "text": "Viele Familien müssen mit einem geringen Einkommen auskommen.",
     "zh": "许多家庭不得不靠微薄的收入过日子。"
+  },
+  "das Einschreiben": {
+    "text": "Schicken Sie den Vertrag bitte per Einschreiben.",
+    "zh": "请用挂号信寄合同。"
   },
   "das Einweggeschirr": {
     "text": "Auf unserem Fest verwenden wir kein Einweggeschirr mehr.",
@@ -54390,7 +54752,16 @@
       ]
     ],
     "k": "diff",
-    "m": "名词Fett脂肪；形容词fett油腻、肥"
+    "m": "名词Fett脂肪；形容词fett油腻、肥",
+    "other": [
+      {
+        "for": [
+          "名. 脂肪，油脂（复数 -e）"
+        ],
+        "text": "Diese Wurst hat viel Fett.",
+        "zh": "这种香肠脂肪很多。"
+      }
+    ]
   },
   "das Feuer": {
     "text": "Haben Sie Feuer?",
@@ -54411,6 +54782,10 @@
     ],
     "k": "split",
     "m": "Feuer火 + Werk制品"
+  },
+  "das Feuerzeug": {
+    "text": "Hast du ein Feuerzeug für die Kerze?",
+    "zh": "你有打火机点蜡烛吗？"
   },
   "das Fieber": {
     "text": "Das Kind hat seit gestern Abend hohes Fieber.",
@@ -54587,6 +54962,10 @@
     "k": "diff",
     "m": "名词Frühstück；动词frühstücken"
   },
+  "das Fundbüro": {
+    "text": "Fragen Sie doch mal im Fundbüro nach!",
+    "zh": "您去失物招领处问问吧！"
+  },
   "das Gas": {
     "text": "Wir kochen zu Hause lieber mit Gas als elektrisch.",
     "zh": "我们在家更喜欢用煤气做饭，而不是用电。"
@@ -54623,6 +55002,10 @@
     "k": "use",
     "m": "aufdrehen可分；反义abdrehen"
   },
+  "das Gasthaus": {
+    "text": "Wir haben in einem alten Gasthaus übernachtet.",
+    "zh": "我们在一家老客栈过了夜。"
+  },
   "das Gebiet": {
     "text": "Auf dem Gebiet der Medizin gibt es große Fortschritte.",
     "zh": "医学领域取得了巨大进步。",
@@ -54638,6 +55021,10 @@
     ],
     "k": "use",
     "m": "“在…领域”用auf dem Gebiet"
+  },
+  "das Gebirge": {
+    "text": "Im Gebirge liegt schon Schnee.",
+    "zh": "山里已经有雪了。"
   },
   "das Geburtsjahr": {
     "text": "Hier steht mein Geburtsjahr.",
@@ -54673,7 +55060,16 @@
       ]
     ],
     "k": "split",
-    "m": "Ge-集合 + bäck（backen烘烤）"
+    "m": "Ge-集合 + bäck（backen烘烤）",
+    "other": [
+      {
+        "for": [
+          "名. 糕点，饼干（复数 -e）"
+        ],
+        "text": "Zum Kaffee gibt es Gebäck.",
+        "zh": "喝咖啡时配糕点。"
+      }
+    ]
   },
   "das Gebäude": {
     "text": "Das alte Gebäude neben dem Bahnhof wird gerade renoviert.",
@@ -55218,7 +55614,21 @@
       ]
     ],
     "k": "split",
-    "m": "与动词 würzen（调味）同源"
+    "m": "与动词 würzen（调味）同源",
+    "other": [
+      {
+        "for": [
+          "名. 香料，调料（复数 -e）"
+        ],
+        "text": "Welche Gewürze kommen in die Suppe?",
+        "zh": "汤里放哪些调料？",
+        "form": "gewürze"
+      }
+    ]
+  },
+  "das Gift": {
+    "text": "Vorsicht, in der Flasche ist Gift!",
+    "zh": "小心，瓶子里是毒药！"
   },
   "das Girokonto": {
     "text": "Mein Gehalt wird jeden Monat auf mein Girokonto überwiesen.",
@@ -55234,7 +55644,16 @@
       ]
     ],
     "k": "spell",
-    "m": "Giro 读 [ˈʒiːro]；复数 -konten"
+    "m": "Giro 读 [ˈʒiːro]；复数 -konten",
+    "other": [
+      {
+        "for": [
+          "名. （日常收付用的）活期账户（复数 -o 变 -en）"
+        ],
+        "text": "Für die Miete brauchen Sie ein Girokonto.",
+        "zh": "交房租您需要一个活期账户。"
+      }
+    ]
   },
   "das Glas": {
     "text": "Kann ich bitte ein Glas Wasser haben?",
@@ -55322,6 +55741,10 @@
       }
     ]
   },
+  "das Golf": {
+    "text": "Mein Onkel spielt am Wochenende Golf.",
+    "zh": "我叔叔周末打高尔夫球。"
+  },
   "das Grab": {
     "text": "Jedes Jahr zum Qingming-Fest besuchen wir das Grab der Großeltern.",
     "zh": "每年清明节我们都去给祖父母扫墓。",
@@ -55389,6 +55812,10 @@
     "text": "Das Grundgesetz schützt die Freiheit der Menschen.",
     "zh": "基本法保护人的自由。"
   },
+  "das Grundstück": {
+    "text": "Sie haben ein Grundstück gekauft und bauen ein Haus.",
+    "zh": "他们买了一块地，要盖房子。"
+  },
   "das Gut": {
     "text": "Gesundheit ist ein hohes Gut.",
     "zh": "健康是宝贵的财富。"
@@ -55422,6 +55849,14 @@
         "form": "haare"
       }
     ]
+  },
+  "das Hackfleisch": {
+    "text": "Für die Soße brauchen wir Hackfleisch.",
+    "zh": "做酱汁我们需要肉末。"
+  },
+  "das Hallenbad": {
+    "text": "Im Winter schwimme ich im Hallenbad.",
+    "zh": "冬天我在室内游泳池游泳。"
   },
   "das Handtuch": {
     "text": "Ich brauche ein Handtuch.",
@@ -55486,7 +55921,16 @@
       ]
     ],
     "k": "split",
-    "m": "Haus 家 + Tier 动物"
+    "m": "Haus 家 + Tier 动物",
+    "other": [
+      {
+        "for": [
+          "名. 宠物；家畜（复数 -e）"
+        ],
+        "text": "Haben Sie ein Haustier?",
+        "zh": "您养宠物吗？"
+      }
+    ]
   },
   "das Heft": {
     "text": "Bitte schreibt die neuen Wörter in euer Heft.",
@@ -55544,6 +55988,10 @@
     ],
     "k": "use",
     "m": "可指家，也指养老院、宿舍等机构"
+  },
+  "das Heimweh": {
+    "text": "Im ersten Monat hatte ich oft Heimweh.",
+    "zh": "第一个月我经常想家。"
   },
   "das Hemd": {
     "text": "Für die Feier hat er ein neues Hemd gekauft.",
@@ -55860,6 +56308,10 @@
     "text": "Im letzten Jahrzehnt hat sich viel verändert.",
     "zh": "过去十年变化很大。"
   },
+  "das Kabel": {
+    "text": "Das Kabel ist zu kurz für die Lampe.",
+    "zh": "这根线接灯太短了。"
+  },
   "das Kapital": {
     "text": "Für die Firmengründung fehlt ihnen noch das nötige Kapital.",
     "zh": "他们创办公司还缺少必要的资金。"
@@ -55883,6 +56335,10 @@
     ],
     "k": "split",
     "m": "kaufen 买 + Haus 房子"
+  },
+  "das Kennzeichen": {
+    "text": "Haben Sie sich das Kennzeichen gemerkt?",
+    "zh": "您记住车牌号了吗？"
   },
   "das Kilo": {
     "text": "Ich hätte gern zwei Kilo Kartoffeln, bitte.",
@@ -55969,7 +56425,16 @@
       ]
     ],
     "k": "diff",
-    "m": "Kissen 靠垫/枕头；küssen 亲吻"
+    "m": "Kissen 靠垫/枕头；küssen 亲吻",
+    "other": [
+      {
+        "for": [
+          "名. 枕头，靠垫（复数同形）"
+        ],
+        "text": "Ich brauche noch ein Kissen zum Schlafen.",
+        "zh": "我睡觉还需要一个枕头。"
+      }
+    ]
   },
   "das Klassenzimmer": {
     "text": "Nach dem Unterricht räumen wir gemeinsam das Klassenzimmer auf.",
@@ -56135,6 +56600,10 @@
     "k": "spell",
     "m": "双 l，qu 读 [kv]；复数 Kolloquien"
   },
+  "das Konsulat": {
+    "text": "Das Visum bekommen Sie beim Konsulat.",
+    "zh": "签证在领事馆办。"
+  },
   "das Konto": {
     "text": "Er möchte bei dieser Bank ein Konto eröffnen.",
     "zh": "他想在这家银行开一个账户。",
@@ -56206,7 +56675,25 @@
       ]
     ],
     "k": "use",
-    "m": "既指戏服，也指女式套裙"
+    "m": "既指戏服，也指女式套裙",
+    "other": [
+      {
+        "for": [
+          "名. （女式）套装；戏服，化装服（复数 -e）"
+        ],
+        "text": "Zur Party kommen alle im Kostüm.",
+        "zh": "大家都穿着化装服来参加聚会。"
+      }
+    ]
+  },
+  "das Kraftfahrzeug": {
+    "text": "Hier dürfen keine Kraftfahrzeuge fahren.",
+    "zh": "这里禁止机动车通行。",
+    "form": "kraftfahrzeuge"
+  },
+  "das Kraftwerk": {
+    "text": "Das Kraftwerk liefert Strom für die ganze Region.",
+    "zh": "这座发电厂为整个地区供电。"
   },
   "das Krankenhaus": {
     "text": "Nach dem Unfall musste er sofort ins Krankenhaus.",
@@ -56391,6 +56878,10 @@
     "k": "use",
     "m": "名词 Latein，形容词 lateinisch"
   },
+  "das Laufwerk": {
+    "text": "Mein neuer Computer hat kein Laufwerk für DVDs.",
+    "zh": "我的新电脑没有 DVD 驱动器。"
+  },
   "das Leben": {
     "text": "Das Leben in der Großstadt ist oft sehr hektisch.",
     "zh": "大城市的生活常常非常忙碌。",
@@ -56423,6 +56914,10 @@
   "das Lebewesen": {
     "text": "Jedes Lebewesen braucht Wasser.",
     "zh": "每个生物都需要水。"
+  },
+  "das Leder": {
+    "text": "Die Tasche ist aus echtem Leder.",
+    "zh": "这个包是真皮的。"
   },
   "das Lehrbuch": {
     "text": "Bitte öffnet euer Lehrbuch auf Seite zwanzig.",
@@ -56475,6 +56970,10 @@
     ],
     "k": "split",
     "m": "lesen(读)+Zeichen(记号)"
+  },
+  "das Lexikon": {
+    "text": "Das steht bestimmt im Lexikon.",
+    "zh": "百科词典里肯定有。"
   },
   "das Licht": {
     "text": "Mach bitte das Licht aus, bevor du gehst!",
@@ -56748,6 +57247,14 @@
     "k": "diff",
     "m": "das Meer 海；der See 湖；die See 海"
   },
+  "das Mehl": {
+    "text": "Für den Kuchen brauchen wir 300 Gramm Mehl.",
+    "zh": "做这个蛋糕我们需要 300 克面粉。"
+  },
+  "das Menü": {
+    "text": "Das Menü mit drei Gängen kostet 25 Euro.",
+    "zh": "三道菜的套餐 25 欧元。"
+  },
   "das Merkmal": {
     "text": "Ein Merkmal dieser Vögel ist der rote Schnabel.",
     "zh": "这种鸟的一个特征是红色的嘴。"
@@ -56987,6 +57494,10 @@
     "text": "Die Polizei kennt das Motiv des Täters noch nicht.",
     "zh": "警方还不清楚作案动机。"
   },
+  "das Motorrad": {
+    "text": "Auf dem Motorrad muss man einen Helm tragen.",
+    "zh": "骑摩托车必须戴头盔。"
+  },
   "das Motto": {
     "text": "Unser Motto lautet: Gemeinsam schaffen wir das!",
     "zh": "我们的座右铭是：齐心协力，就能办到！",
@@ -57079,6 +57590,14 @@
     ],
     "k": "use",
     "m": "-chen结尾为中性，复数同形"
+  },
+  "das Müsli": {
+    "text": "Zum Frühstück esse ich Müsli mit Joghurt.",
+    "zh": "我早餐吃麦片加酸奶。"
+  },
+  "das Nahrungsmittel": {
+    "text": "Obst ist ein gesundes Nahrungsmittel.",
+    "zh": "水果是健康食品。"
   },
   "das Nervensystem": {
     "text": "Stress belastet auf Dauer das gesamte Nervensystem.",
@@ -57308,6 +57827,10 @@
     "text": "Die Leber ist ein lebenswichtiges Organ des Menschen.",
     "zh": "肝脏是人体至关重要的器官。"
   },
+  "das Original": {
+    "text": "Bringen Sie bitte das Original und eine Kopie mit.",
+    "zh": "请带上原件和一份复印件。"
+  },
   "das Osterei": {
     "text": "Die Kinder suchen im Garten nach bunten Ostereiern.",
     "zh": "孩子们在花园里寻找五颜六色的复活节彩蛋。",
@@ -57408,7 +57931,16 @@
       ]
     ],
     "k": "diff",
-    "m": "Pech霉运（本义沥青）↔Glück好运"
+    "m": "Pech霉运（本义沥青）↔Glück好运",
+    "other": [
+      {
+        "for": [
+          "名. 倒霉，坏运气（无复数）"
+        ],
+        "text": "So ein Pech! Der Zug ist gerade weg.",
+        "zh": "真倒霉！火车刚开走。"
+      }
+    ]
   },
   "das Perfekt": {
     "text": "Im Alltag benutzt man oft das Perfekt, um Vergangenes zu erzählen.",
@@ -57449,6 +57981,10 @@
   "das Pferd": {
     "text": "Das Pferd steht auf der Wiese.",
     "zh": "马站在草地上。"
+  },
+  "das Pflaster": {
+    "text": "Haben Sie ein Pflaster? Ich habe mich geschnitten.",
+    "zh": "您有创可贴吗？我割伤了。"
   },
   "das Pfund": {
     "text": "Ein Pfund Erdbeeren kostet heute nur drei Euro.",
@@ -57496,7 +58032,16 @@
       ]
     ],
     "k": "spell",
-    "m": "德语结尾是-ck：Picknick"
+    "m": "德语结尾是-ck：Picknick",
+    "other": [
+      {
+        "for": [
+          "名. 野餐（复数 -s 或 -e）"
+        ],
+        "text": "Am Sonntag machen wir ein Picknick im Park.",
+        "zh": "星期天我们在公园野餐。"
+      }
+    ]
   },
   "das Plakat": {
     "text": "Überall in der Stadt hängen bunte Plakate für das Konzert.",
@@ -57535,7 +58080,16 @@
       ]
     ],
     "k": "diff",
-    "m": "das Plastik塑料；die Plastik雕塑"
+    "m": "das Plastik塑料；die Plastik雕塑",
+    "other": [
+      {
+        "for": [
+          "名. 塑料（无复数）"
+        ],
+        "text": "Wir wollen weniger Plastik benutzen.",
+        "zh": "我们想少用塑料。"
+      }
+    ]
   },
   "das Polnisch": {
     "text": "Er spricht zu Hause mit seinen Großeltern Polnisch.",
@@ -57552,6 +58106,10 @@
     ],
     "k": "diff",
     "m": "Polnisch波兰语；Polen波兰"
+  },
+  "das Portemonnaie": {
+    "text": "Mein Portemonnaie ist weg!",
+    "zh": "我的钱包不见了！"
   },
   "das Porzellan": {
     "text": "Die Stadt Jingdezhen ist weltberühmt für ihr Porzellan.",
@@ -57914,7 +58472,16 @@
       ]
     ],
     "k": "use",
-    "m": "“做报告”用halten，不用machen以外乱配"
+    "m": "“做报告”用halten，不用machen以外乱配",
+    "other": [
+      {
+        "for": [
+          "名. （学生做的）报告（复数 -e）"
+        ],
+        "text": "Ich muss am Montag ein Referat halten.",
+        "zh": "我星期一得做一个报告。"
+      }
+    ]
   },
   "das Regal": {
     "text": "Das Buch steht ganz oben im Regal.",
@@ -58122,6 +58689,10 @@
     "k": "use",
     "m": "无复数；Schach!意为“将军！”"
   },
+  "das Schaufenster": {
+    "text": "Die Jacke im Schaufenster gefällt mir.",
+    "zh": "我喜欢橱窗里那件夹克。"
+  },
   "das Schicksal": {
     "text": "Niemand kann seinem Schicksal ganz entkommen.",
     "zh": "没有人能完全逃脱自己的命运。"
@@ -58153,6 +58724,18 @@
   "das Schloss": {
     "text": "Wir besichtigen heute das Schloss.",
     "zh": "我们今天参观城堡。"
+  },
+  "das Schmerzmittel": {
+    "text": "Haben Sie ein Schmerzmittel gegen Kopfschmerzen?",
+    "zh": "您有治头痛的止痛药吗？"
+  },
+  "das Schnitzel": {
+    "text": "Ich nehme das Schnitzel mit Pommes.",
+    "zh": "我要炸肉排配薯条。"
+  },
+  "das Schreiben": {
+    "text": "Vielen Dank für Ihr Schreiben vom 3. Mai.",
+    "zh": "感谢您 5 月 3 日的来信。"
   },
   "das Schriftzeichen": {
     "text": "Viele chinesische Schriftzeichen sind ursprünglich aus Bildern entstanden.",
@@ -58322,7 +58905,16 @@
       ]
     ],
     "k": "split",
-    "m": "sonder特别+Angebot报价"
+    "m": "sonder特别+Angebot报价",
+    "other": [
+      {
+        "for": [
+          "名. 特价，特价商品（复数 -e）"
+        ],
+        "text": "Der Käse ist diese Woche im Sonderangebot.",
+        "zh": "这周奶酪特价。"
+      }
+    ]
   },
   "das Souvenir": {
     "text": "Aus Paris habe ich ein kleines Souvenir mitgebracht.",
@@ -58338,7 +58930,16 @@
       ]
     ],
     "k": "spell",
-    "m": "法语借词：ou读[u]，复数加-s"
+    "m": "法语借词：ou读[u]，复数加-s",
+    "other": [
+      {
+        "for": [
+          "名. 纪念品（复数 -s）"
+        ],
+        "text": "Ich habe euch ein Souvenir aus Wien mitgebracht.",
+        "zh": "我从维也纳给你们带了件纪念品。"
+      }
+    ]
   },
   "das Spanisch": {
     "text": "Meine Schwester lernt seit einem Jahr Spanisch.",
@@ -58410,6 +59011,10 @@
         "zh": "比赛三点开始。"
       }
     ]
+  },
+  "das Spielzeug": {
+    "text": "Räum bitte dein Spielzeug auf!",
+    "zh": "把你的玩具收拾好！"
   },
   "das Sportfest": {
     "text": "Beim Sportfest unserer Schule gewann er den Staffellauf.",
@@ -58548,6 +59153,11 @@
     "zh": "这栋楼有四层。",
     "form": "stockwerke"
   },
+  "das Streichholz": {
+    "text": "Haben wir noch Streichhölzer?",
+    "zh": "我们还有火柴吗？",
+    "form": "streichhölzer"
+  },
   "das Studentenwohnheim": {
     "text": "Viele Studierende wohnen im Studentenwohnheim nahe der Universität.",
     "zh": "很多大学生住在大学附近的学生宿舍。",
@@ -58578,7 +59188,16 @@
       ]
     ],
     "k": "diff",
-    "m": "Studio录音室/单间，Studium学业"
+    "m": "Studio录音室/单间，Studium学业",
+    "other": [
+      {
+        "for": [
+          "名. 演播室，录音室，工作室；单间公寓（复数 -s）"
+        ],
+        "text": "Die Band nimmt im Studio ein neues Lied auf.",
+        "zh": "乐队在录音室录一首新歌。"
+      }
+    ]
   },
   "das Studium": {
     "text": "Nach dem Studium möchte sie in Deutschland arbeiten.",
@@ -58636,6 +59255,10 @@
     ],
     "k": "use",
     "m": "主语用第一格"
+  },
+  "das Suchtmittel": {
+    "text": "Auch Alkohol ist ein Suchtmittel.",
+    "zh": "酒精也是致瘾物质。"
   },
   "das Sushi": {
     "text": "Am Freitagabend essen wir oft zusammen frisches Sushi.",
@@ -58853,7 +59476,16 @@
       ]
     ],
     "k": "split",
-    "m": "Tasche口袋+Tuch布；复数-tücher"
+    "m": "Tasche口袋+Tuch布；复数-tücher",
+    "other": [
+      {
+        "for": [
+          "名. 手帕，纸巾（复数 -er，元音变音）"
+        ],
+        "text": "Hast du ein Taschentuch für mich?",
+        "zh": "你有纸巾给我吗？"
+      }
+    ]
   },
   "das Taxi": {
     "text": "Wir nehmen ein Taxi, weil kein Bus mehr fährt.",
@@ -59070,6 +59702,14 @@
       }
     ]
   },
+  "das Treppenhaus": {
+    "text": "Im Treppenhaus ist das Licht kaputt.",
+    "zh": "楼梯间的灯坏了。"
+  },
+  "das Trinkgeld": {
+    "text": "Wie viel Trinkgeld gibt man in Deutschland?",
+    "zh": "在德国给多少小费？"
+  },
   "das Tuch": {
     "text": "Sie trägt ein buntes Tuch um den Hals.",
     "zh": "她脖子上围着一条彩色围巾。",
@@ -59168,7 +59808,16 @@
       ]
     ],
     "k": "split",
-    "m": "Un-否定+Glück幸运"
+    "m": "Un-否定+Glück幸运",
+    "other": [
+      {
+        "for": [
+          "名. 不幸，灾祸；事故（复数 -e）"
+        ],
+        "text": "Bei dem Unglück wurde niemand verletzt.",
+        "zh": "事故中没有人受伤。"
+      }
+    ]
   },
   "das Universitätsgelände": {
     "text": "Auf dem Universitätsgelände gibt es viele Wiesen und Bäume.",
@@ -59300,7 +59949,16 @@
       ]
     ],
     "k": "use",
-    "m": "动词sich verhalten表现，须带sich"
+    "m": "动词sich verhalten表现，须带sich",
+    "other": [
+      {
+        "for": [
+          "名. 行为，举止（无复数）"
+        ],
+        "text": "Sein Verhalten war sehr unhöflich.",
+        "zh": "他的举止很没礼貌。"
+      }
+    ]
   },
   "das Verhältnis": {
     "text": "Sie hat ein gutes Verhältnis zu ihren Eltern.",
@@ -59309,6 +59967,10 @@
   "das Verkehrsmittel": {
     "text": "Welches Verkehrsmittel nehmen Sie?",
     "zh": "您乘坐什么交通工具？"
+  },
+  "das Verkehrszeichen": {
+    "text": "Was bedeutet dieses Verkehrszeichen?",
+    "zh": "这个交通标志是什么意思？"
   },
   "das Vermögen": {
     "text": "Mit seiner Firma hat er ein großes Vermögen verdient.",
@@ -59332,7 +59994,16 @@
       ]
     ],
     "k": "use",
-    "m": "Vertrauen zu+Dat."
+    "m": "Vertrauen zu+Dat.",
+    "other": [
+      {
+        "for": [
+          "名. 信任（无复数）"
+        ],
+        "text": "Danke für dein Vertrauen!",
+        "zh": "谢谢你的信任！"
+      }
+    ]
   },
   "das Verzeichnis": {
     "text": "Alle Quellen stehen im Verzeichnis am Ende der Arbeit.",
@@ -59385,6 +60056,10 @@
   "das Virus": {
     "text": "Dieses Virus ist sehr ansteckend.",
     "zh": "这种病毒传染性很强。"
+  },
+  "das Visum": {
+    "text": "Für diese Reise brauchen Sie ein Visum.",
+    "zh": "这趟旅行您需要签证。"
   },
   "das Vitamin": {
     "text": "Obst und Gemüse enthalten viele wichtige Vitamine.",
@@ -59458,6 +60133,10 @@
     "text": "Es regnet dieses Jahr mehr als im Vorjahr.",
     "zh": "今年下雨比去年多。"
   },
+  "das Vorstellungsgespräch": {
+    "text": "Morgen habe ich ein Vorstellungsgespräch.",
+    "zh": "我明天有个面试。"
+  },
   "das Wachstum": {
     "text": "Das Wachstum der Wirtschaft hat sich deutlich verlangsamt.",
     "zh": "经济增长明显放缓了。"
@@ -59525,6 +60204,10 @@
     ],
     "k": "split",
     "m": "waschen洗+Becken盆"
+  },
+  "das Waschmittel": {
+    "text": "Wir haben kein Waschmittel mehr.",
+    "zh": "我们没有洗衣粉了。"
   },
   "das Wasser": {
     "text": "Im Sommer sollte man viel Wasser trinken.",
@@ -59842,7 +60525,16 @@
       ]
     ],
     "k": "spell",
-    "m": "复数Wörterbücher，两处变音"
+    "m": "复数Wörterbücher，两处变音",
+    "other": [
+      {
+        "for": [
+          "名. 词典（复数 -er，元音变音）"
+        ],
+        "text": "In der Prüfung darf man kein Wörterbuch benutzen.",
+        "zh": "考试时不许用词典。"
+      }
+    ]
   },
   "das Zahlungsmittel": {
     "text": "In diesem Land ist der Euro das offizielle Zahlungsmittel.",
@@ -59911,6 +60603,14 @@
     ],
     "k": "spell",
     "m": "Z读/ts/；复数Zentren"
+  },
+  "das Zertifikat": {
+    "text": "Nach der Prüfung bekommen Sie ein Zertifikat.",
+    "zh": "考试后您会得到证书。"
+  },
+  "das Zeug": {
+    "text": "Wem gehört das ganze Zeug hier?",
+    "zh": "这里这堆东西是谁的？"
   },
   "das Zeugnis": {
     "text": "Morgen bekommen wir unser Zeugnis.",
@@ -60183,7 +60883,16 @@
       ]
     ],
     "k": "use",
-    "m": "口语常作副词，意为“老是、不断”"
+    "m": "口语常作副词，意为“老是、不断”",
+    "other": [
+      {
+        "for": [
+          "形. 持续不断的，老是"
+        ],
+        "text": "Das Telefon klingelt dauernd.",
+        "zh": "电话老是响。"
+      }
+    ]
   },
   "davon": {
     "text": "Davon habe ich nichts gewusst.",
@@ -60306,7 +61015,17 @@
       ]
     ],
     "k": "use",
-    "m": "过去分词dekoriert，不加ge-"
+    "m": "过去分词dekoriert，不加ge-",
+    "other": [
+      {
+        "for": [
+          "动. 装饰，布置"
+        ],
+        "text": "Wir haben das Zimmer mit Blumen dekoriert.",
+        "zh": "我们用花布置了房间。",
+        "form": "dekoriert"
+      }
+    ]
   },
   "dementsprechend": {
     "text": "Er hat viel gelernt und dementsprechend gute Noten bekommen.",
@@ -60600,6 +61319,10 @@
     "k": "use",
     "m": "阳性，复数变元音：Abfälle"
   },
+  "der Abfalleimer": {
+    "text": "Wirf das Papier bitte in den Abfalleimer!",
+    "zh": "请把纸扔进垃圾桶！"
+  },
   "der Abflug": {
     "text": "Der Abflug ist um sechs Uhr.",
     "zh": "六点起飞。"
@@ -60804,6 +61527,10 @@
     "k": "spell",
     "m": "德语拼Akzent，有k和z，异于accent"
   },
+  "der Alarm": {
+    "text": "Plötzlich ging der Alarm los.",
+    "zh": "警报突然响了。"
+  },
   "der Alkohol": {
     "text": "Wer Auto fährt, sollte keinen Alkohol trinken.",
     "zh": "开车的人不应该喝酒。"
@@ -60843,6 +61570,10 @@
   "der Amerikaner": {
     "text": "Mein Nachbar ist Amerikaner.",
     "zh": "我的邻居是美国人。"
+  },
+  "der Anbieter": {
+    "text": "Ich möchte den Anbieter wechseln, das Internet ist zu langsam.",
+    "zh": "我想换个服务商，网速太慢了。"
   },
   "der Anfang": {
     "text": "Am Anfang war das Studium in Deutschland sehr schwer.",
@@ -61256,7 +61987,16 @@
       ]
     ],
     "k": "split",
-    "m": "来自auftreten（登台、出场）"
+    "m": "来自auftreten（登台、出场）",
+    "other": [
+      {
+        "for": [
+          "名. 演出，登台（复数 -e）"
+        ],
+        "text": "Vor dem Auftritt ist sie immer nervös.",
+        "zh": "演出前她总是很紧张。"
+      }
+    ]
   },
   "der Aufwand": {
     "text": "Der Aufwand lohnt sich nicht.",
@@ -61596,6 +62336,10 @@
     "k": "spell",
     "m": "复数双写s：Bambusse"
   },
+  "der Bart": {
+    "text": "Mein Bruder hat jetzt einen Bart.",
+    "zh": "我哥哥现在留胡子了。"
+  },
   "der Basketball": {
     "text": "Nach der Schule spielen wir oft zusammen Basketball.",
     "zh": "放学后我们经常一起打篮球。",
@@ -61653,6 +62397,10 @@
   "der Bauer": {
     "text": "Der Bauer fährt früh morgens mit dem Traktor aufs Feld.",
     "zh": "农民一大早就开着拖拉机下地了。"
+  },
+  "der Bauernhof": {
+    "text": "Auf dem Bauernhof leben Kühe und Schweine.",
+    "zh": "农庄里养着牛和猪。"
   },
   "der Baum": {
     "text": "Im Garten steht ein alter Baum mit roten Äpfeln.",
@@ -61763,6 +62511,10 @@
     "text": "Er ist ein alter Bekannter von mir.",
     "zh": "他是我的一个老熟人。",
     "form": "bekannter"
+  },
+  "der Beleg": {
+    "text": "Bewahren Sie den Beleg bitte gut auf.",
+    "zh": "请保管好收据。"
   },
   "der Beobachter": {
     "text": "Beobachter sprechen von einer fairen Wahl.",
@@ -61881,6 +62633,10 @@
     "text": "Bitte überweisen Sie den Betrag bis Ende des Monats.",
     "zh": "请在月底前将款项汇出。"
   },
+  "der Betreuer": {
+    "text": "Die Betreuer spielen mit den Kindern im Garten.",
+    "zh": "辅导员们和孩子们在花园里玩。"
+  },
   "der Betrieb": {
     "text": "Mein Onkel arbeitet in einem kleinen Betrieb.",
     "zh": "我叔叔在一家小企业工作。",
@@ -61896,6 +62652,10 @@
     ],
     "k": "use",
     "m": "Betrieb也指企业；in Betrieb运行中"
+  },
+  "der Betriebsrat": {
+    "text": "Der Betriebsrat spricht heute mit dem Chef.",
+    "zh": "职工委员会今天和老板谈话。"
   },
   "der Bettler": {
     "text": "Vor dem Bahnhof sitzt ein alter Bettler mit seinem Hund.",
@@ -62011,7 +62771,16 @@
       ]
     ],
     "k": "diff",
-    "m": "Blitz闪电；Donner雷声"
+    "m": "Blitz闪电；Donner雷声",
+    "other": [
+      {
+        "for": [
+          "名. 闪电；闪光灯（复数 -e）"
+        ],
+        "text": "Der Blitz hat den Baum getroffen.",
+        "zh": "闪电击中了那棵树。"
+      }
+    ]
   },
   "der Block": {
     "text": "Wir wohnen im selben Block wie meine Großeltern.",
@@ -62076,6 +62845,10 @@
   "der Bord": {
     "text": "Alle Passagiere sind an Bord.",
     "zh": "所有乘客都已登机。"
+  },
+  "der Braten": {
+    "text": "Zu Weihnachten gibt es bei uns einen Braten.",
+    "zh": "圣诞节我们家会吃烤肉。"
   },
   "der Brauch": {
     "text": "Das Feuerwerk an Silvester ist ein alter Brauch.",
@@ -62148,7 +62921,24 @@
       ]
     ],
     "k": "spell",
-    "m": "复数变音：die Briefkästen"
+    "m": "复数变音：die Briefkästen",
+    "other": [
+      {
+        "for": [
+          "名. 信箱，邮筒（复数只有元音变音）"
+        ],
+        "text": "Im Briefkasten liegt ein Brief für dich.",
+        "zh": "信箱里有你一封信。"
+      }
+    ]
+  },
+  "der Briefträger": {
+    "text": "Der Briefträger kommt immer um zehn.",
+    "zh": "邮递员总是十点来。"
+  },
+  "der Briefumschlag": {
+    "text": "Auf dem Briefumschlag fehlt die Adresse.",
+    "zh": "信封上没写地址。"
   },
   "der Bronzegegenstand": {
     "text": "Dieser Bronzegegenstand ist dreitausend Jahre alt.",
@@ -62604,7 +63394,16 @@
       ]
     ],
     "k": "spell",
-    "m": "法语借词，读近 ku-ZÄNG"
+    "m": "法语借词，读近 ku-ZÄNG",
+    "other": [
+      {
+        "for": [
+          "名. 堂兄弟，表兄弟（复数 -s）"
+        ],
+        "text": "Mein Cousin studiert in Leipzig.",
+        "zh": "我表哥在莱比锡上大学。"
+      }
+    ]
   },
   "der Dank": {
     "text": "Vielen Dank für die Einladung zu deinem Geburtstag!",
@@ -62761,7 +63560,16 @@
       ]
     ],
     "k": "diff",
-    "m": "Dieb小偷；Diebstahl盗窃行为"
+    "m": "Dieb小偷；Diebstahl盗窃行为",
+    "other": [
+      {
+        "for": [
+          "名. 小偷（复数 -e；女性 -in）"
+        ],
+        "text": "Die Polizei hat den Dieb gefangen.",
+        "zh": "警察抓住了小偷。"
+      }
+    ]
   },
   "der Dienst": {
     "text": "Die Ärztin hat heute Nacht Dienst im Krankenhaus.",
@@ -62871,7 +63679,16 @@
       ]
     ],
     "k": "diff",
-    "m": "Donner雷声；Blitz闪电"
+    "m": "Donner雷声；Blitz闪电",
+    "other": [
+      {
+        "for": [
+          "名. 雷，雷声（一般不用复数）"
+        ],
+        "text": "Unser Hund hat Angst vor dem Donner.",
+        "zh": "我们家的狗怕打雷。"
+      }
+    ]
   },
   "der Donnerstag": {
     "text": "Am Donnerstag habe ich bis achtzehn Uhr Unterricht.",
@@ -62901,6 +63718,10 @@
   "der Download": {
     "text": "Der Download dauert nur eine Minute.",
     "zh": "下载只要一分钟。"
+  },
+  "der Dreck": {
+    "text": "Mach bitte den Dreck an deinen Schuhen weg!",
+    "zh": "把你鞋上的泥弄掉！"
   },
   "der Drehstuhl": {
     "text": "Mein neuer Drehstuhl ist sehr bequem und höhenverstellbar.",
@@ -62988,6 +63809,10 @@
     "text": "Das Medikament hat keinen Effekt.",
     "zh": "这种药没有效果。"
   },
+  "der Ehemann": {
+    "text": "Ihr Ehemann arbeitet als Koch.",
+    "zh": "她丈夫是厨师。"
+  },
   "der Eigentümer": {
     "text": "Der Eigentümer will das Haus verkaufen.",
     "zh": "业主想卖掉这座房子。"
@@ -63012,6 +63837,10 @@
     "text": "Das Praktikum gab mir einen Einblick in den Beruf.",
     "zh": "实习让我对这个职业有了了解。"
   },
+  "der Einbrecher": {
+    "text": "Die Einbrecher kamen durch das Fenster.",
+    "zh": "窃贼是从窗户进来的。"
+  },
   "der Einbruch": {
     "text": "Bei dem Einbruch wurde nur Geld gestohlen.",
     "zh": "那次入室盗窃只丢了钱。"
@@ -63031,6 +63860,10 @@
     ],
     "k": "use",
     "m": "Eindruck auf + Akk. 给某人印象"
+  },
+  "der Einfall": {
+    "text": "Das war ein guter Einfall von dir.",
+    "zh": "你这个主意真好。"
   },
   "der Einfluss": {
     "text": "Das Wetter hat großen Einfluss auf unsere Stimmung.",
@@ -63058,7 +63891,16 @@
       ]
     ],
     "k": "use",
-    "m": "复数变音：die Einkäufe"
+    "m": "复数变音：die Einkäufe",
+    "other": [
+      {
+        "for": [
+          "名. 购物；买的东西（复数 -e，元音变音）"
+        ],
+        "text": "Ich habe nach dem Einkauf noch einen Kaffee getrunken.",
+        "zh": "我买完东西还喝了杯咖啡。"
+      }
+    ]
   },
   "der Einkaufszettel": {
     "text": "Vergiss nicht, Milch auf den Einkaufszettel zu schreiben!",
@@ -63186,7 +64028,16 @@
       ]
     ],
     "k": "use",
-    "m": "复数第三格：den Enkeln"
+    "m": "复数第三格：den Enkeln",
+    "other": [
+      {
+        "for": [
+          "名. 孙子，外孙（复数同形；女性 -in）"
+        ],
+        "text": "Oma freut sich, wenn ihre Enkel kommen.",
+        "zh": "孙子们来，奶奶就很高兴。"
+      }
+    ]
   },
   "der Entwurf": {
     "text": "Das ist nur ein erster Entwurf.",
@@ -63278,6 +64129,10 @@
     "k": "spell",
     "m": "是Espresso，不拼Expresso"
   },
+  "der Essig": {
+    "text": "In den Salat kommen noch Öl und Essig.",
+    "zh": "沙拉里还要放油和醋。"
+  },
   "der Euro": {
     "text": "Das Brot kostet heute nur zwei Euro.",
     "zh": "这个面包今天只要两欧元。",
@@ -63323,9 +64178,17 @@
     "k": "use",
     "m": "弱变化：den Experten；女Expertin"
   },
+  "der Export": {
+    "text": "Der Export von Autos ist wichtig für das Land.",
+    "zh": "汽车出口对这个国家很重要。"
+  },
   "der Fachbereich": {
     "text": "Sie studiert am Fachbereich Physik.",
     "zh": "她在物理系学习。"
+  },
+  "der Fachmann": {
+    "text": "Frag lieber einen Fachmann!",
+    "zh": "你最好问问内行！"
   },
   "der Fahrer": {
     "text": "Fragen Sie bitte den Fahrer.",
@@ -63481,6 +64344,10 @@
     "k": "spell",
     "m": "复合时Farbe去e：Farbstift"
   },
+  "der Fasching": {
+    "text": "Zu Fasching verkleiden sich die Kinder.",
+    "zh": "狂欢节时孩子们会化装打扮。"
+  },
   "der Februar": {
     "text": "Der Februar hat 28 Tage.",
     "zh": "二月有 28 天。"
@@ -63509,6 +64376,14 @@
         "zh": "这篇文章里有三个错误。"
       }
     ]
+  },
+  "der Feierabend": {
+    "text": "Um fünf Uhr habe ich Feierabend.",
+    "zh": "我五点下班。"
+  },
+  "der Feiertag": {
+    "text": "Morgen ist Feiertag, die Geschäfte sind zu.",
+    "zh": "明天是节日，商店都不开门。"
   },
   "der Feind": {
     "text": "Er hat sich durch seine offene Kritik viele Feinde gemacht.",
@@ -63796,6 +64671,10 @@
     "text": "Ich nehme den Fotoapparat mit.",
     "zh": "我把照相机带上。"
   },
+  "der Fotograf": {
+    "text": "Der Fotograf macht Bilder von der Hochzeit.",
+    "zh": "摄影师在拍婚礼照片。"
+  },
   "der Fragebogen": {
     "text": "Bitte füllen Sie den Fragebogen vollständig aus und geben Sie ihn ab.",
     "zh": "请把问卷填写完整后交上来。",
@@ -63909,7 +64788,16 @@
       ]
     ],
     "m": "阳性，复数 -e；阴性 die Friseurin",
-    "k": "use"
+    "k": "use",
+    "other": [
+      {
+        "for": [
+          "名. 理发师；理发店（复数 -e；女性 -in）"
+        ],
+        "text": "Ich muss dringend zum Friseur.",
+        "zh": "我得赶紧去理发。"
+      }
+    ]
   },
   "der Frühling": {
     "text": "Im Frühling blühen überall im Park die Blumen.",
@@ -64001,6 +64889,10 @@
     ],
     "m": "阳性名词，单复数同形；女性为Fußballerin",
     "k": "use"
+  },
+  "der Fußgänger": {
+    "text": "Die Brücke ist nur für Fußgänger.",
+    "zh": "这座桥只供行人通行。"
   },
   "der Fächer": {
     "text": "An heißen Tagen benutzt meine Oma einen Fächer.",
@@ -64226,7 +65118,16 @@
       ]
     ],
     "m": "阳性弱变化：den/dem Geldautomaten，复数",
-    "k": "use"
+    "k": "use",
+    "other": [
+      {
+        "for": [
+          "名. 自动取款机（第二、三、四格加 -en；复数 -en）"
+        ],
+        "text": "Wo ist hier der nächste Geldautomat?",
+        "zh": "这里最近的取款机在哪儿？"
+      }
+    ]
   },
   "der Geldbeutel": {
     "text": "Ich habe meinen Geldbeutel leider zu Hause vergessen.",
@@ -64346,6 +65247,10 @@
   "der Griff": {
     "text": "Der Griff der Pfanne ist noch sehr heiß.",
     "zh": "平底锅的把手还很烫。"
+  },
+  "der Grill": {
+    "text": "Leg bitte noch zwei Würstchen auf den Grill!",
+    "zh": "再往烤架上放两根香肠吧！"
   },
   "der Großteil": {
     "text": "Der Großteil der Gäste kommt aus China.",
@@ -64481,7 +65386,16 @@
       ]
     ],
     "m": "阳性；源自halten，也指停车站点",
-    "k": "use"
+    "k": "use",
+    "other": [
+      {
+        "for": [
+          "名. 停车，（中途）停靠；支撑（复数 -e 或 -s）"
+        ],
+        "text": "Der Zug fährt ohne Halt bis München.",
+        "zh": "火车中途不停，直达慕尼黑。"
+      }
+    ]
   },
   "der Hamburger": {
     "text": "Er bestellt einen Hamburger mit Pommes und Cola.",
@@ -64507,6 +65421,10 @@
         "zh": "我吃一个加奶酪的汉堡。"
       }
     ]
+  },
+  "der Hammer": {
+    "text": "Für den Nagel brauche ich einen Hammer.",
+    "zh": "钉这个钉子我需要锤子。"
   },
   "der Handel": {
     "text": "Der Handel zwischen beiden Ländern wächst jedes Jahr.",
@@ -64562,7 +65480,16 @@
       ]
     ],
     "m": "阳性，复数 Hauptbahnhöfe；缩写 Hbf",
-    "k": "use"
+    "k": "use",
+    "other": [
+      {
+        "for": [
+          "名. 火车总站，中央火车站（复数 -e，元音变音）"
+        ],
+        "text": "Der Zug kommt um acht am Hauptbahnhof an.",
+        "zh": "火车八点到达总站。"
+      }
+    ]
   },
   "der Hausarzt": {
     "text": "Bei Fieber sollten Sie zuerst Ihren Hausarzt anrufen.",
@@ -64604,6 +65531,10 @@
         "zh": "你们家谁做家务？"
       }
     ]
+  },
+  "der Hausmeister": {
+    "text": "Der Hausmeister repariert gerade das Licht.",
+    "zh": "管理员正在修灯。"
   },
   "der Hausschuh": {
     "text": "Im Winter trägt mein Opa immer warme Hausschuhe.",
@@ -64810,7 +65741,16 @@
       ]
     ],
     "k": "use",
-    "m": "复数Honige指不同种类的蜂蜜"
+    "m": "复数Honige指不同种类的蜂蜜",
+    "other": [
+      {
+        "for": [
+          "名. 蜂蜜（复数 -e）"
+        ],
+        "text": "Ich trinke meinen Tee mit Honig.",
+        "zh": "我喝茶加蜂蜜。"
+      }
+    ]
   },
   "der Horizont": {
     "text": "Reisen kann den eigenen Horizont auf wunderbare Weise erweitern.",
@@ -64827,6 +65767,10 @@
     ],
     "k": "spell",
     "m": "重音在末音节：Horizónt"
+  },
+  "der Humor": {
+    "text": "Unser Lehrer hat viel Humor.",
+    "zh": "我们老师很幽默。"
   },
   "der Hund": {
     "text": "Unser Hund läuft jeden Morgen fröhlich durch den Park.",
@@ -64867,6 +65811,10 @@
     "k": "use",
     "m": "无复数；想吃某物：Hunger auf+A"
   },
+  "der Husten": {
+    "text": "Haben Sie etwas gegen Husten?",
+    "zh": "您有治咳嗽的药吗？"
+  },
   "der Hut": {
     "text": "Der alte Herr nimmt höflich seinen Hut ab.",
     "zh": "那位老先生礼貌地摘下帽子。",
@@ -64903,6 +65851,10 @@
     "text": "Das Feuerwerk war der Höhepunkt des Abends.",
     "zh": "烟花是当晚的高潮。"
   },
+  "der Hörer": {
+    "text": "Liebe Hörer, jetzt kommen die Nachrichten.",
+    "zh": "亲爱的听众，现在播送新闻。"
+  },
   "der Hörsaal": {
     "text": "Die Vorlesung findet heute im großen Hörsaal statt.",
     "zh": "今天的课在大阶梯教室上。",
@@ -64918,6 +65870,10 @@
     ],
     "k": "split",
     "m": "hör(en)听+Saal大厅；复数-säle"
+  },
+  "der Hügel": {
+    "text": "Oben auf dem Hügel steht eine Kirche.",
+    "zh": "小山顶上有一座教堂。"
   },
   "der Hühnerflügel": {
     "text": "Die gegrillten Hühnerflügel schmecken heute besonders lecker.",
@@ -64965,7 +65921,16 @@
       ]
     ],
     "k": "spell",
-    "m": "双写s，复数Imbisse"
+    "m": "双写s，复数Imbisse",
+    "other": [
+      {
+        "for": [
+          "名. 小吃；小吃店（复数 -e）"
+        ],
+        "text": "Am Bahnhof gibt es einen guten Imbiss.",
+        "zh": "火车站有家不错的小吃店。"
+      }
+    ]
   },
   "der Imbissstand": {
     "text": "Am Bahnhof gibt es einen Imbissstand mit leckeren Pommes.",
@@ -64982,6 +65947,10 @@
     ],
     "k": "spell",
     "m": "Imbiss+Stand，三个s连写"
+  },
+  "der Import": {
+    "text": "Der Import von Obst ist gestiegen.",
+    "zh": "水果进口增加了。"
   },
   "der Informatiker": {
     "text": "Als Informatiker findet man heute ziemlich leicht eine gute Stelle.",
@@ -65041,6 +66010,15 @@
         "im Intensivkurs",
         "在强化班"
       ]
+    ],
+    "other": [
+      {
+        "for": [
+          "名. 强化班（复数 -e）"
+        ],
+        "text": "Im Sommer mache ich einen Intensivkurs in Berlin.",
+        "zh": "夏天我要在柏林上强化班。"
+      }
     ]
   },
   "der Investor": {
@@ -65226,6 +66204,10 @@
     "k": "use",
     "m": "源自拉丁语Caesar；复数同形"
   },
+  "der Kakao": {
+    "text": "Im Winter trinke ich gern heißen Kakao.",
+    "zh": "冬天我喜欢喝热可可。"
+  },
   "der Kalender": {
     "text": "An der Wand in der Küche hängt ein Kalender.",
     "zh": "厨房的墙上挂着一本日历。",
@@ -65306,6 +66288,10 @@
   "der Kapitän": {
     "text": "Der Kapitän verließ als Letzter das sinkende Schiff.",
     "zh": "船长最后一个离开了正在下沉的船。"
+  },
+  "der Karneval": {
+    "text": "Zum Karneval fahren wir nach Köln.",
+    "zh": "狂欢节我们去科隆。"
   },
   "der Karpfen": {
     "text": "In manchen Familien gibt es an Silvester traditionell Karpfen.",
@@ -65398,6 +66384,10 @@
   "der Keller": {
     "text": "Das Fahrrad steht im Keller.",
     "zh": "自行车在地下室。"
+  },
+  "der Kellner": {
+    "text": "Der Kellner bringt gleich die Rechnung.",
+    "zh": "服务员马上把账单拿来。"
   },
   "der Kern": {
     "text": "Entfernen Sie vor dem Kochen die Kerne.",
@@ -65535,6 +66525,15 @@
     "k": "diff",
     "m": "立式衣帽架；Kleiderbügel是衣架"
   },
+  "der Klick": {
+    "text": "Mit einem Klick können Sie bestellen.",
+    "zh": "点击一下就能下单。"
+  },
+  "der Kloß": {
+    "text": "Zum Fleisch gibt es Klöße und Kohl.",
+    "zh": "肉配团子和卷心菜。",
+    "form": "klöße"
+  },
   "der Knochen": {
     "text": "Milch ist angeblich gut für starke und gesunde Knochen.",
     "zh": "据说牛奶有益于骨骼强健。",
@@ -65550,6 +66549,14 @@
     ],
     "k": "spell",
     "m": "Kn中的k要发音"
+  },
+  "der Knopf": {
+    "text": "An deinem Hemd fehlt ein Knopf.",
+    "zh": "你衬衫上少了一颗扣子。"
+  },
+  "der Knödel": {
+    "text": "In Bayern isst man gern Knödel.",
+    "zh": "巴伐利亚人喜欢吃团子。"
   },
   "der Koch": {
     "text": "Der Koch bereitet in der Küche das Abendessen zu.",
@@ -65673,6 +66680,10 @@
     "text": "Unser größter Konkurrent senkt die Preise.",
     "zh": "我们最大的竞争对手在降价。"
   },
+  "der Konsum": {
+    "text": "Der Konsum von Fleisch ist gesunken.",
+    "zh": "肉类消费下降了。"
+  },
   "der Konsument": {
     "text": "Die Konsumenten achten auf den Preis.",
     "zh": "消费者看重价格。",
@@ -65757,6 +66768,10 @@
     "k": "split",
     "m": "Kopf头+Hörer听筒；复数同形"
   },
+  "der Kopierer": {
+    "text": "Der Kopierer im Büro ist schon wieder kaputt.",
+    "zh": "办公室的复印机又坏了。"
+  },
   "der Korb": {
     "text": "Sie legt die frischen Äpfel in den Korb.",
     "zh": "她把新鲜的苹果放进篮子里。",
@@ -65772,6 +66787,11 @@
     ],
     "k": "use",
     "m": "einen Korb geben=拒绝追求者"
+  },
+  "der Korridor": {
+    "text": "Die Toilette ist am Ende des Korridors.",
+    "zh": "洗手间在走廊尽头。",
+    "form": "korridors"
   },
   "der Kosmos": {
     "text": "Seit Jahrtausenden versucht der Mensch, den Kosmos zu verstehen.",
@@ -65792,6 +66812,14 @@
   "der Krach": {
     "text": "Macht bitte nicht so viel Krach!",
     "zh": "请别这么吵！"
+  },
+  "der Krankenpfleger": {
+    "text": "Der Krankenpfleger misst das Fieber.",
+    "zh": "护理员在量体温。"
+  },
+  "der Krankenwagen": {
+    "text": "Schnell, rufen Sie einen Krankenwagen!",
+    "zh": "快叫救护车！"
   },
   "der Kredit": {
     "text": "Für das Haus brauchen wir einen Kredit.",
@@ -65855,6 +66883,10 @@
     "k": "split",
     "m": "Kugel球+Schreiber笔；口语Kuli"
   },
+  "der Kuli": {
+    "text": "Kannst du mir kurz deinen Kuli leihen?",
+    "zh": "能把你的圆珠笔借我用一下吗？"
+  },
   "der Kunde": {
     "text": "Der Kunde möchte mit Karte bezahlen.",
     "zh": "这位顾客想刷卡付款。",
@@ -65871,6 +66903,10 @@
     "k": "diff",
     "m": "der Kunde顾客(弱变化)；die Kunde消息"
   },
+  "der Kunststoff": {
+    "text": "Die Stühle sind aus Kunststoff.",
+    "zh": "这些椅子是塑料的。"
+  },
   "der Kurs": {
     "text": "Der Kurs beginnt am Montag und dauert vier Wochen.",
     "zh": "课程周一开始，为期四周。",
@@ -65886,6 +66922,14 @@
     ],
     "k": "use",
     "m": "也指汇率、航向；复数Kurse"
+  },
+  "der Kursleiter": {
+    "text": "Fragen Sie bitte Ihren Kursleiter.",
+    "zh": "请问您的授课老师。"
+  },
+  "der Kuss": {
+    "text": "Gib der Oma einen Kuss!",
+    "zh": "亲奶奶一下！"
   },
   "der Käse": {
     "text": "Zum Frühstück esse ich gern Brot mit Käse.",
@@ -66030,6 +67074,10 @@
     "text": "Mein Laptop ist kaputt.",
     "zh": "我的笔记本电脑坏了。"
   },
+  "der Laster": {
+    "text": "Ein Laster steht mitten auf der Straße.",
+    "zh": "一辆卡车停在路中间。"
+  },
   "der Lastkraftwagen": {
     "text": "Auf der Autobahn dürfen Lastkraftwagen hier nicht überholen.",
     "zh": "在这段高速公路上，货车不准超车。"
@@ -66050,6 +67098,10 @@
     "k": "diff",
     "m": "der Laut语音；形容词laut大声的"
   },
+  "der Lautsprecher": {
+    "text": "Aus dem Lautsprecher kommt kein Ton.",
+    "zh": "音箱没有声音。"
+  },
   "der Lebensbereich": {
     "text": "Das Internet hat heute fast jeden Lebensbereich verändert.",
     "zh": "如今互联网几乎改变了每个生活领域。",
@@ -66065,6 +67117,10 @@
     ],
     "k": "split",
     "m": "Leben生活+s+Bereich领域"
+  },
+  "der Lebenslauf": {
+    "text": "Schicken Sie uns bitte Ihren Lebenslauf.",
+    "zh": "请把您的简历寄给我们。"
   },
   "der Lebkuchen": {
     "text": "In der Adventszeit backt meine Mutter leckeren Lebkuchen.",
@@ -66121,9 +67177,18 @@
       }
     ]
   },
+  "der Lehrling": {
+    "text": "Die Firma nimmt jedes Jahr zwei Lehrlinge.",
+    "zh": "这家公司每年招两名学徒。",
+    "form": "lehrlinge"
+  },
   "der Leib": {
     "text": "Sie zitterte am ganzen Leib.",
     "zh": "她浑身发抖。"
+  },
+  "der Leiter": {
+    "text": "Der Leiter der Schule begrüßt die neuen Schüler.",
+    "zh": "校长欢迎新学生。"
   },
   "der Lektor": {
     "text": "Unser neuer Lektor kommt aus Hamburg und unterrichtet Deutsch.",
@@ -66166,6 +67231,10 @@
     "zh": "今天我不做饭了，我们叫外卖。",
     "k": "split",
     "m": "liefern送货+Dienst服务"
+  },
+  "der Lift": {
+    "text": "Der Lift ist kaputt, wir müssen laufen.",
+    "zh": "电梯坏了，我们得走上去。"
   },
   "der Link": {
     "text": "Ich schicke dir den Link zum Video per E-Mail.",
@@ -66413,6 +67482,10 @@
     "text": "Die Karte hat einen Maßstab von 1:50000.",
     "zh": "这张地图的比例尺是一比五万。"
   },
+  "der Mechaniker": {
+    "text": "Der Mechaniker repariert unser Auto.",
+    "zh": "修理工在修我们的车。"
+  },
   "der Meister": {
     "text": "Der Meister erklärt dem Lehrling jeden Arbeitsschritt sehr genau.",
     "zh": "师傅非常仔细地给学徒讲解每一道工序。",
@@ -66503,9 +67576,18 @@
     "text": "Die Haltestelle ist nur hundert Meter von hier entfernt.",
     "zh": "车站离这里只有一百米。"
   },
+  "der Metzger": {
+    "text": "Die Wurst kaufe ich immer beim Metzger.",
+    "zh": "香肠我总是在肉店买。"
+  },
   "der Mieter": {
     "text": "Die neuen Mieter ziehen am ersten Mai ein.",
     "zh": "新租户五月一日搬进来。"
+  },
+  "der Migrant": {
+    "text": "Viele Migranten lernen hier Deutsch.",
+    "zh": "许多移民在这里学德语。",
+    "form": "migranten"
   },
   "der Millimeter": {
     "text": "Die Schraube ist acht Millimeter lang.",
@@ -66636,6 +67718,10 @@
       }
     ]
   },
+  "der Mond": {
+    "text": "Heute Nacht scheint der Mond sehr hell.",
+    "zh": "今晚月亮很亮。"
+  },
   "der Mondkalender": {
     "text": "Das chinesische Neujahr richtet sich nach dem Mondkalender.",
     "zh": "中国春节是按农历确定的。",
@@ -66667,6 +67753,10 @@
     ],
     "k": "split",
     "m": "Mond月亮+Kuchen糕饼"
+  },
+  "der Monitor": {
+    "text": "Mein Monitor bleibt schwarz.",
+    "zh": "我的显示器一直黑着。"
   },
   "der Montag": {
     "text": "Am Montag beginnt mein neuer Deutschkurs.",
@@ -66778,6 +67868,11 @@
   "der Musiker": {
     "text": "Der junge Musiker spielt jeden Abend in einer Bar.",
     "zh": "这位年轻的音乐人每晚都在一家酒吧演奏。"
+  },
+  "der Muskel": {
+    "text": "Nach dem Training tun mir alle Muskeln weh.",
+    "zh": "训练后我浑身肌肉疼。",
+    "form": "muskeln"
   },
   "der Muslim": {
     "text": "Viele Muslime fasten im Ramadan.",
@@ -66954,6 +68049,10 @@
     "k": "diff",
     "m": "Nacken指后颈，Hals指整个脖子"
   },
+  "der Nagel": {
+    "text": "Das Bild hängt an einem Nagel.",
+    "zh": "画挂在一颗钉子上。"
+  },
   "der Name": {
     "text": "Können Sie bitte Ihren Namen noch einmal buchstabieren?",
     "zh": "请您把名字再拼读一遍好吗？",
@@ -66984,6 +68083,10 @@
         "在雾中"
       ]
     ]
+  },
+  "der Neffe": {
+    "text": "Mein Neffe ist drei Jahre alt.",
+    "zh": "我外甥三岁了。"
   },
   "der Nerv": {
     "text": "Der ständige Lärm geht mir wirklich auf die Nerven.",
@@ -67016,6 +68119,10 @@
     ],
     "k": "split",
     "m": "Nest(巢)+hocken(蹲)：成年不离家"
+  },
+  "der Nichtraucher": {
+    "text": "Das Hotel ist nur für Nichtraucher.",
+    "zh": "这家旅馆只接待不吸烟的客人。"
   },
   "der Nord": {
     "text": "Der Wind kommt aus Nord.",
@@ -67053,6 +68160,18 @@
     "k": "split",
     "m": "Nord(北)+Osten(东)"
   },
+  "der Notausgang": {
+    "text": "Der Notausgang muss immer frei bleiben.",
+    "zh": "紧急出口必须始终保持畅通。"
+  },
+  "der Notfall": {
+    "text": "Im Notfall rufen Sie bitte diese Nummer an.",
+    "zh": "紧急情况下请拨打这个号码。"
+  },
+  "der Notruf": {
+    "text": "Der Notruf in Europa ist 112.",
+    "zh": "欧洲的急救电话是 112。"
+  },
   "der November": {
     "text": "Der November ist oft grau.",
     "zh": "十一月常常阴沉沉的。"
@@ -67079,7 +68198,16 @@
       ]
     ],
     "k": "use",
-    "m": "复数变音：die Öfen"
+    "m": "复数变音：die Öfen",
+    "other": [
+      {
+        "for": [
+          "名. 炉子；烤箱（复数只有元音变音）"
+        ],
+        "text": "Der Kuchen ist noch im Ofen.",
+        "zh": "蛋糕还在烤箱里。"
+      }
+    ]
   },
   "der Offizier": {
     "text": "Der junge Offizier gab seinen Soldaten einen klaren Befehl.",
@@ -67145,7 +68273,16 @@
       ]
     ],
     "k": "split",
-    "m": "ordnen(整理)+-er"
+    "m": "ordnen(整理)+-er",
+    "other": [
+      {
+        "for": [
+          "名. 文件夹（复数同形）"
+        ],
+        "text": "Die Rechnungen sind in dem blauen Ordner.",
+        "zh": "账单在那个蓝色文件夹里。"
+      }
+    ]
   },
   "der Organismus": {
     "text": "Der Organismus braucht genug Schlaf.",
@@ -67207,6 +68344,10 @@
     ],
     "k": "use",
     "m": "阳性无复数；形容词östlich"
+  },
+  "der Ozean": {
+    "text": "Der Pazifik ist der größte Ozean.",
+    "zh": "太平洋是最大的海洋。"
   },
   "der PC": {
     "text": "Mein PC ist sehr langsam.",
@@ -67366,6 +68507,14 @@
     "text": "Der Pfarrer spricht heute über die Liebe.",
     "zh": "牧师今天讲的是爱。"
   },
+  "der Pfeffer": {
+    "text": "In der Suppe fehlen Salz und Pfeffer.",
+    "zh": "汤里没放盐和胡椒。"
+  },
+  "der Pfleger": {
+    "text": "Der Pfleger hilft dem alten Mann beim Essen.",
+    "zh": "护理员帮那位老人吃饭。"
+  },
   "der Philosoph": {
     "text": "Der Philosoph Immanuel Kant lebte in Königsberg.",
     "zh": "哲学家伊曼努尔·康德生活在柯尼斯堡。",
@@ -67475,6 +68624,10 @@
     "text": "Nach zehn Jahren bekam sie endlich einen leitenden Posten.",
     "zh": "十年之后，她终于得到了一个领导职位。"
   },
+  "der Praktikant": {
+    "text": "Unser Praktikant bleibt drei Monate.",
+    "zh": "我们的实习生待三个月。"
+  },
   "der Preis": {
     "text": "Der Preis für Gemüse ist stark gestiegen.",
     "zh": "蔬菜价格大幅上涨了。",
@@ -67497,6 +68650,13 @@
         ],
         "text": "Der Preis ist zu hoch.",
         "zh": "价格太高了。"
+      },
+      {
+        "for": [
+          "名. 奖，奖品；价格（复数 -e）"
+        ],
+        "text": "Für ihren Film hat sie einen Preis gewonnen.",
+        "zh": "她的电影得了奖。"
       }
     ]
   },
@@ -67527,6 +68687,10 @@
   "der Profi": {
     "text": "Er spielt Fußball wie ein Profi.",
     "zh": "他踢球像职业球员。"
+  },
+  "der Profisportler": {
+    "text": "Als Kind wollte er Profisportler werden.",
+    "zh": "他小时候想当职业运动员。"
   },
   "der Prospekt": {
     "text": "Im Prospekt stehen die Angebote für diese Woche.",
@@ -67598,6 +68762,14 @@
     "text": "Mein Zimmer hat nur zwölf Quadratmeter.",
     "zh": "我的房间只有十二平方米。"
   },
+  "der Rabatt": {
+    "text": "Studenten bekommen zehn Prozent Rabatt.",
+    "zh": "学生打九折。"
+  },
+  "der Radfahrer": {
+    "text": "Achten Sie beim Abbiegen auf Radfahrer!",
+    "zh": "转弯时请注意骑车的人！"
+  },
   "der Rahmen": {
     "text": "Das Foto sieht in dem hölzernen Rahmen sehr schön aus.",
     "zh": "这张照片装在木框里很好看。"
@@ -67610,9 +68782,17 @@
     "text": "Sie kam auf den dritten Rang.",
     "zh": "她得了第三名。"
   },
+  "der Rasen": {
+    "text": "Bitte nicht auf den Rasen treten!",
+    "zh": "请勿踩踏草坪！"
+  },
   "der Rat": {
     "text": "Ich habe meinen Vater in dieser Sache um Rat gefragt.",
     "zh": "这件事我向父亲征求了意见。"
+  },
+  "der Raucher": {
+    "text": "Für Raucher gibt es einen Platz vor der Tür.",
+    "zh": "门口有给吸烟的人准备的地方。"
   },
   "der Raum": {
     "text": "Dieser Raum ist hell und bietet viel Platz.",
@@ -67760,6 +68940,10 @@
     "text": "Die kleine Altstadt hat einen ganz besonderen Reiz.",
     "zh": "这座小老城有一种别样的魅力。"
   },
+  "der Rekord": {
+    "text": "Sie hat einen neuen Rekord aufgestellt.",
+    "zh": "她创造了新纪录。"
+  },
   "der Rentner": {
     "text": "Mein Opa ist seit zwei Jahren Rentner.",
     "zh": "我爷爷退休两年了。"
@@ -67777,6 +68961,10 @@
         "贫困问题报道"
       ]
     ]
+  },
+  "der Reporter": {
+    "text": "Der Reporter spricht mit den Fans.",
+    "zh": "记者在和球迷交谈。"
   },
   "der Respekt": {
     "text": "Wir sollten allen Menschen mit Respekt begegnen.",
@@ -68066,6 +69254,10 @@
     "k": "use",
     "m": "既指沙拉，也指生菜"
   },
+  "der Salon": {
+    "text": "In diesem Salon lasse ich mir die Haare schneiden.",
+    "zh": "我在这家店剪头发。"
+  },
   "der Samstag": {
     "text": "Am Samstag besuchen wir unsere Großeltern auf dem Land.",
     "zh": "星期六我们去乡下看望祖父母。",
@@ -68331,6 +69523,14 @@
       }
     ]
   },
+  "der Schmuck": {
+    "text": "Sie trägt nur selten Schmuck.",
+    "zh": "她很少戴首饰。"
+  },
+  "der Schmutz": {
+    "text": "Der Schmutz auf dem Boden kommt vom Hund.",
+    "zh": "地上的脏东西是狗弄的。"
+  },
   "der Schnee": {
     "text": "Über Nacht ist viel Schnee gefallen.",
     "zh": "一夜之间下了很多雪。",
@@ -68386,7 +69586,16 @@
       ]
     ],
     "k": "diff",
-    "m": "Schnupfen流涕鼻塞≠Erkältung感冒"
+    "m": "Schnupfen流涕鼻塞≠Erkältung感冒",
+    "other": [
+      {
+        "for": [
+          "名. 流鼻涕，伤风（一般不用复数）"
+        ],
+        "text": "Ich habe Schnupfen und Husten.",
+        "zh": "我流鼻涕，还咳嗽。"
+      }
+    ]
   },
   "der Schrank": {
     "text": "Meine Winterjacke hängt schon wieder im Schrank.",
@@ -68549,6 +69758,10 @@
         "zh": "这个湖很深。"
       }
     ]
+  },
+  "der Sekretär": {
+    "text": "Rufen Sie bitte meinen Sekretär an.",
+    "zh": "请给我的秘书打电话。"
   },
   "der Sekt": {
     "text": "An Silvester stoßen wir mit einem Glas Sekt an.",
@@ -68765,6 +69978,10 @@
       }
     ]
   },
+  "der Sozialarbeiter": {
+    "text": "Ein Sozialarbeiter hilft der Familie.",
+    "zh": "一位社工在帮助这家人。"
+  },
   "der Soziologe / die Soziologin": {
     "text": "Der Soziologe untersucht, wie sich Familien in Städten verändern.",
     "zh": "这位社会学家研究城市家庭是如何变化的。",
@@ -68829,6 +70046,10 @@
       }
     ]
   },
+  "der Speisewagen": {
+    "text": "Wollen wir im Speisewagen etwas essen?",
+    "zh": "我们去餐车吃点东西吧？"
+  },
   "der Spezialist": {
     "text": "Er ist Spezialist für alte Bilder.",
     "zh": "他是古画专家。"
@@ -68865,7 +70086,16 @@
       ]
     ],
     "k": "use",
-    "m": "介词用 auf；复数 -plätze"
+    "m": "介词用 auf；复数 -plätze",
+    "other": [
+      {
+        "for": [
+          "名. 游乐场，儿童游戏场（复数 -e，元音变音）"
+        ],
+        "text": "Die Kinder sind auf dem Spielplatz.",
+        "zh": "孩子们在游乐场。"
+      }
+    ]
   },
   "der Sport": {
     "text": "Ich treibe dreimal pro Woche Sport, meistens am Abend.",
@@ -69054,6 +70284,10 @@
       ]
     ]
   },
+  "der Standpunkt": {
+    "text": "Ich kann deinen Standpunkt gut verstehen.",
+    "zh": "我很理解你的立场。"
+  },
   "der Stapel": {
     "text": "Auf meinem Schreibtisch liegt ein großer Stapel alter Zeitungen.",
     "zh": "我的书桌上放着一大摞旧报纸。",
@@ -69106,7 +70340,16 @@
       ]
     ],
     "k": "use",
-    "m": "复数常用 Staus"
+    "m": "复数常用 Staus",
+    "other": [
+      {
+        "for": [
+          "名. 堵车（复数 -s）"
+        ],
+        "text": "Wir standen zwei Stunden im Stau.",
+        "zh": "我们堵了两个小时车。"
+      }
+    ]
   },
   "der Staub": {
     "text": "Auf den alten Büchern liegt eine dicke Schicht Staub.",
@@ -69122,7 +70365,20 @@
       ]
     ],
     "k": "diff",
-    "m": "Staub 灰尘；Stau 堵车"
+    "m": "Staub 灰尘；Stau 堵车",
+    "other": [
+      {
+        "for": [
+          "名. 灰尘（一般不用复数）"
+        ],
+        "text": "Auf dem Regal liegt viel Staub.",
+        "zh": "架子上落了很多灰。"
+      }
+    ]
+  },
+  "der Stecker": {
+    "text": "Zieh bitte den Stecker aus der Steckdose!",
+    "zh": "请把插头从插座上拔下来！"
   },
   "der Stein": {
     "text": "Das Kind wirft einen kleinen Stein ins Wasser.",
@@ -69152,9 +70408,17 @@
     "text": "Im Urlaub leitet mein Stellvertreter das Büro.",
     "zh": "我休假时由我的副手主持办公室工作。"
   },
+  "der Stempel": {
+    "text": "Auf dem Formular fehlt noch der Stempel.",
+    "zh": "表格上还缺个章。"
+  },
   "der Stern": {
     "text": "Heute Nacht sieht man viele Sterne am Himmel.",
     "zh": "今晚能看到天上有很多星星。"
+  },
+  "der Steward": {
+    "text": "Der Steward bringt uns etwas zu trinken.",
+    "zh": "乘务员给我们送来喝的。"
   },
   "der Stiefel": {
     "text": "Im Winter trage ich Stiefel.",
@@ -69264,7 +70528,16 @@
       ]
     ],
     "k": "split",
-    "m": "Strafe 处罚 + Zettel 纸条"
+    "m": "Strafe 处罚 + Zettel 纸条",
+    "other": [
+      {
+        "for": [
+          "名. 罚单（复数同形）"
+        ],
+        "text": "Er hat schon wieder einen Strafzettel bekommen.",
+        "zh": "他又收到了一张罚单。"
+      }
+    ]
   },
   "der Strand": {
     "text": "Wir liegen den ganzen Tag am Strand.",
@@ -69273,6 +70546,11 @@
   "der Streifen": {
     "text": "Das Hemd hat schmale blaue Streifen auf weißem Grund.",
     "zh": "这件衬衫是白底蓝色细条纹的。"
+  },
+  "der Streik": {
+    "text": "Wegen des Streiks fahren keine Züge.",
+    "zh": "因为罢工，火车停运。",
+    "form": "streiks"
   },
   "der Streit": {
     "text": "Die beiden Brüder hatten gestern einen heftigen Streit.",
@@ -69306,6 +70584,10 @@
   "der Strom": {
     "text": "Heute gibt es im ganzen Haus keinen Strom.",
     "zh": "今天整栋楼都没电。"
+  },
+  "der Strumpf": {
+    "text": "Du hast ein Loch im Strumpf.",
+    "zh": "你的长袜上有个洞。"
   },
   "der Student": {
     "text": "Der Student wohnt mit zwei Freunden in einer WG.",
@@ -69476,7 +70758,16 @@
       ]
     ],
     "k": "split",
-    "m": "Tag 天 + Ablauf 流程"
+    "m": "Tag 天 + Ablauf 流程",
+    "other": [
+      {
+        "for": [
+          "名. 一天的日程，作息（复数 -e，元音变音）"
+        ],
+        "text": "Beschreiben Sie Ihren Tagesablauf.",
+        "zh": "请描述您一天的作息。"
+      }
+    ]
   },
   "der Tanz": {
     "text": "Darf ich Sie um den nächsten Tanz bitten?",
@@ -69605,7 +70896,16 @@
       ]
     ],
     "k": "split",
-    "m": "Termin 约定 + Kalender 日历"
+    "m": "Termin 约定 + Kalender 日历",
+    "other": [
+      {
+        "for": [
+          "名. 日程本（复数同形）"
+        ],
+        "text": "Ich schaue kurz in meinen Terminkalender.",
+        "zh": "我看一下我的日程本。"
+      }
+    ]
   },
   "der Terror": {
     "text": "Die Menschen haben Angst vor dem Terror.",
@@ -69664,6 +70964,10 @@
     ],
     "k": "split",
     "m": "Text 文本 + Marker 记号笔"
+  },
+  "der Tierpark": {
+    "text": "Im Tierpark haben wir Elefanten gesehen.",
+    "zh": "我们在动物园看到了大象。"
   },
   "der Tipp": {
     "text": "Kannst du mir einen guten Tipp für die Prüfung geben?",
@@ -69799,6 +71103,10 @@
       }
     ]
   },
+  "der Treffpunkt": {
+    "text": "Unser Treffpunkt ist vor dem Kino.",
+    "zh": "我们的集合地点在电影院门口。"
+  },
   "der Treibstoff": {
     "text": "Das Flugzeug hatte nur noch wenig Treibstoff im Tank.",
     "zh": "飞机油箱里只剩下少量燃料了。",
@@ -69900,6 +71208,10 @@
     "zh": "在这种情况下我来不了。",
     "form": "umständen"
   },
+  "der Umtausch": {
+    "text": "Umtausch nur mit Kassenzettel!",
+    "zh": "凭收银小票才能换货！"
+  },
   "der Umweltschutz": {
     "text": "Der Umweltschutz geht uns alle an.",
     "zh": "环境保护关系到我们每一个人。",
@@ -69914,7 +71226,16 @@
       ]
     ],
     "k": "split",
-    "m": "Umwelt 环境 + Schutz 保护"
+    "m": "Umwelt 环境 + Schutz 保护",
+    "other": [
+      {
+        "for": [
+          "名. 环境保护（无复数）"
+        ],
+        "text": "Jeder kann etwas für den Umweltschutz tun.",
+        "zh": "每个人都能为环保做点什么。"
+      }
+    ]
   },
   "der Umweltschützer": {
     "text": "Die Umweltschützer protestieren gegen den Bau der neuen Autobahn.",
@@ -70101,6 +71422,10 @@
     "k": "split",
     "m": "verbrauchen 消耗 + -er 者"
   },
+  "der Verbrecher": {
+    "text": "Der Verbrecher sitzt jetzt im Gefängnis.",
+    "zh": "罪犯现在在坐牢。"
+  },
   "der Verdacht": {
     "text": "Die Polizei hat ihn unter Verdacht.",
     "zh": "警方怀疑他。"
@@ -70205,6 +71530,10 @@
   "der Verlauf": {
     "text": "Im Verlauf des Abends wurde die Stimmung besser.",
     "zh": "晚会过程中气氛越来越好。"
+  },
+  "der Verlierer": {
+    "text": "Bei diesem Spiel gibt es keinen Verlierer.",
+    "zh": "这个游戏没有输家。"
   },
   "der Verlust": {
     "text": "Der Verlust seines Arbeitsplatzes hat ihn schwer getroffen.",
@@ -70316,6 +71645,10 @@
     "k": "use",
     "m": "变格：den Vornamen, des Vornamens",
     "form": "vornamen"
+  },
+  "der Vorort": {
+    "text": "Wir wohnen in einem Vorort von Hamburg.",
+    "zh": "我们住在汉堡的郊区。"
   },
   "der Vorschlag": {
     "text": "Dein Vorschlag für den Ausflug gefällt mir gut.",
@@ -70487,7 +71820,16 @@
       ]
     ],
     "k": "split",
-    "m": "wecken 叫醒 + -er"
+    "m": "wecken 叫醒 + -er",
+    "other": [
+      {
+        "for": [
+          "名. 闹钟（复数同形）"
+        ],
+        "text": "Ich habe den Wecker nicht gehört.",
+        "zh": "我没听见闹钟响。"
+      }
+    ]
   },
   "der Weg": {
     "text": "Können Sie mir bitte den Weg zum Bahnhof zeigen?",
@@ -70686,6 +72028,10 @@
       }
     ]
   },
+  "der Wetterbericht": {
+    "text": "Hast du den Wetterbericht gehört?",
+    "zh": "你听天气预报了吗？"
+  },
   "der Widerspruch": {
     "text": "In seinem Bericht gibt es einen Widerspruch.",
     "zh": "他的报告里有个矛盾。"
@@ -70750,6 +72096,10 @@
       }
     ]
   },
+  "der Wirt": {
+    "text": "Der Wirt kennt alle seine Gäste.",
+    "zh": "老板认识所有的客人。"
+  },
   "der Wissenschaftler": {
     "text": "Der Wissenschaftler forscht seit Jahren über den Klimawandel.",
     "zh": "这位科学家多年来一直研究气候变化。",
@@ -70807,6 +72157,10 @@
     "k": "use",
     "m": "常指周一至周五（或周六）"
   },
+  "der Wohnort": {
+    "text": "Bitte schreiben Sie Ihren Wohnort hierhin.",
+    "zh": "请在这里写上您的居住地。"
+  },
   "der Wohnplatz": {
     "text": "Im Studentenwohnheim gibt es nicht genug Wohnplätze für alle.",
     "zh": "学生宿舍没有足够的床位供所有人居住。",
@@ -70837,7 +72191,16 @@
       ]
     ],
     "k": "split",
-    "m": "wohnen 居住 + Sitz 所在地"
+    "m": "wohnen 居住 + Sitz 所在地",
+    "other": [
+      {
+        "for": [
+          "名. （登记的）住所（复数 -e）"
+        ],
+        "text": "Sie müssen Ihren Wohnsitz beim Amt anmelden.",
+        "zh": "您得到政府机关登记住所。"
+      }
+    ]
   },
   "der Wolkenkratzer": {
     "text": "In Frankfurt stehen mehr Wolkenkratzer als in anderen deutschen Städten.",
@@ -71163,6 +72526,10 @@
   "der Zuschauer": {
     "text": "Tausende Zuschauer kamen ins Stadion.",
     "zh": "数千名观众来到体育场。"
+  },
+  "der Zuschlag": {
+    "text": "Für den Nachtzug müssen Sie einen Zuschlag zahlen.",
+    "zh": "坐夜车您得付附加费。"
   },
   "der Zustand": {
     "text": "Das gebrauchte Auto ist noch in gutem Zustand.",
@@ -71879,6 +73246,10 @@
     "k": "split",
     "m": "ab+zahlen：分期付清"
   },
+  "die Achtung": {
+    "text": "Ich habe große Achtung vor ihrer Arbeit.",
+    "zh": "我非常敬佩她的工作。"
+  },
   "die Adresse": {
     "text": "Kannst du mir bitte deine neue Adresse geben?",
     "zh": "你能把你的新地址给我吗？",
@@ -72119,6 +73490,10 @@
     "text": "Die Anlage produziert Strom aus Sonnenlicht.",
     "zh": "这套设备用阳光发电。"
   },
+  "die Anleitung": {
+    "text": "Lies zuerst die Anleitung, bevor du das Regal aufbaust.",
+    "zh": "装架子之前先看说明书。"
+  },
   "die Anmeldung": {
     "text": "Die Anmeldung für den Sprachkurs ist bis Freitag möglich.",
     "zh": "语言班的报名截至周五。",
@@ -72138,6 +73513,10 @@
   "die Annahme": {
     "text": "Meine Annahme war leider falsch.",
     "zh": "可惜我猜错了。"
+  },
+  "die Annonce": {
+    "text": "Ich habe die Wohnung durch eine Annonce gefunden.",
+    "zh": "我是通过一则小广告找到这套房子的。"
   },
   "die Anpassung": {
     "text": "Die Anpassung an das neue Leben war schwer.",
@@ -72291,6 +73670,13 @@
         "text": "Ich lese die Anzeigen in der Zeitung.",
         "zh": "我看报纸上的广告。",
         "form": "anzeigen"
+      },
+      {
+        "for": [
+          "名. 报案，告发；广告，启事（复数 -n）"
+        ],
+        "text": "Nach dem Diebstahl hat er bei der Polizei Anzeige erstattet.",
+        "zh": "失窃后，他向警方报了案。"
       }
     ]
   },
@@ -72335,6 +73721,11 @@
     "k": "spell",
     "m": "阴性die App，复数Apps"
   },
+  "die Aprikose": {
+    "text": "Die Aprikosen sind dieses Jahr besonders süß.",
+    "zh": "今年的杏特别甜。",
+    "form": "aprikosen"
+  },
   "die Arbeit": {
     "text": "Nach der Arbeit gehe ich oft joggen.",
     "zh": "下班后我经常去跑步。",
@@ -72359,6 +73750,10 @@
         "zh": "我在找新工作。"
       }
     ]
+  },
+  "die Arbeitserlaubnis": {
+    "text": "Ohne Arbeitserlaubnis darf er hier nicht arbeiten.",
+    "zh": "没有工作许可，他不能在这里工作。"
   },
   "die Arbeitslosigkeit": {
     "text": "Die Regierung will die Arbeitslosigkeit in der Region bekämpfen.",
@@ -72456,6 +73851,10 @@
     "text": "Ich bin anderer Auffassung als du.",
     "zh": "我和你看法不同。"
   },
+  "die Aufforderung": {
+    "text": "Ich habe eine Aufforderung vom Amt bekommen.",
+    "zh": "我收到了政府机关的催办通知。"
+  },
   "die Aufführung": {
     "text": "Die Aufführung im Theater hat uns sehr gut gefallen.",
     "zh": "我们非常喜欢剧院的那场演出。",
@@ -72545,6 +73944,10 @@
     "text": "Es gab eine heftige Auseinandersetzung zwischen den Nachbarn.",
     "zh": "邻居之间发生了激烈的争吵。"
   },
+  "die Ausfahrt": {
+    "text": "Nehmen Sie die nächste Ausfahrt!",
+    "zh": "请走下一个出口！"
+  },
   "die Ausführung": {
     "text": "Die Ausführung des Plans dauert noch.",
     "zh": "计划的执行还需要时间。"
@@ -72564,6 +73967,10 @@
     ],
     "k": "use",
     "m": "表“支出”时常用复数"
+  },
+  "die Aushilfe": {
+    "text": "Das Café sucht eine Aushilfe für das Wochenende.",
+    "zh": "这家咖啡馆在找周末的临时工。"
   },
   "die Auskunft": {
     "text": "Fragen Sie bitte an der Auskunft.",
@@ -72616,7 +74023,16 @@
       ]
     ],
     "k": "use",
-    "m": "还可指“坦诚交谈”"
+    "m": "还可指“坦诚交谈”",
+    "other": [
+      {
+        "for": [
+          "名. 发音（复数 -n）"
+        ],
+        "text": "Deine Aussprache ist schon sehr gut.",
+        "zh": "你的发音已经很好了。"
+      }
+    ]
   },
   "die Ausstattung": {
     "text": "Die technische Ausstattung der Klassenräume ist sehr modern.",
@@ -72746,6 +74162,10 @@
     "k": "split",
     "m": "Backstein砖 + Gotik哥特式"
   },
+  "die Badewanne": {
+    "text": "Das Kind spielt gern in der Badewanne.",
+    "zh": "这孩子喜欢在浴缸里玩。"
+  },
   "die Bahn": {
     "text": "Ich fahre gern mit der Bahn.",
     "zh": "我喜欢坐火车。"
@@ -72794,6 +74214,13 @@
         ],
         "text": "Die Bank schließt um vier.",
         "zh": "银行四点关门。"
+      },
+      {
+        "for": [
+          "名. 长椅（复数 -e，元音变音）；银行（复数 -en）"
+        ],
+        "text": "Im Park sitzt ein alter Mann auf der Bank.",
+        "zh": "公园里有位老人坐在长椅上。"
       }
     ]
   },
@@ -72826,6 +74253,10 @@
     ],
     "k": "use",
     "m": "多用复数，单数为die Bankleistung"
+  },
+  "die Bankleitzahl": {
+    "text": "Früher brauchte man die Kontonummer und die Bankleitzahl.",
+    "zh": "以前需要账号和银行代码。"
   },
   "die Bar": {
     "text": "Nach der Arbeit treffen wir uns in einer kleinen Bar.",
@@ -72861,7 +74292,16 @@
       ]
     ],
     "k": "spell",
-    "m": "重音在末尾-ie；复数读作[-iːən]"
+    "m": "重音在末尾-ie；复数读作[-iːən]",
+    "other": [
+      {
+        "for": [
+          "名. 电池（复数 -n）"
+        ],
+        "text": "Die Batterie in der Uhr ist leer.",
+        "zh": "表里的电池没电了。"
+      }
+    ]
   },
   "die Baumwolle": {
     "text": "Dieses weiche T-Shirt ist aus reiner Baumwolle.",
@@ -72896,6 +74336,10 @@
         "日益重要"
       ]
     ]
+  },
+  "die Bedienungsanleitung": {
+    "text": "Ich verstehe die Bedienungsanleitung nicht.",
+    "zh": "我看不懂这份使用说明书。"
   },
   "die Bedingung": {
     "text": "Unter dieser Bedingung kann ich den Vertrag unterschreiben.",
@@ -73099,10 +74543,22 @@
     "zh": "每座城市都有自己的特色。",
     "form": "besonderheiten"
   },
+  "die Besprechung": {
+    "text": "Die Besprechung dauert bis elf Uhr.",
+    "zh": "会议开到十一点。"
+  },
+  "die Besserung": {
+    "text": "Gute Besserung! Bleib heute im Bett.",
+    "zh": "祝你早日康复！今天就躺着吧。"
+  },
   "die Bestimmung": {
     "text": "Die Bestimmungen sind sehr streng.",
     "zh": "规定很严格。",
     "form": "bestimmungen"
+  },
+  "die Bestätigung": {
+    "text": "Sie bekommen die Bestätigung per E-Mail.",
+    "zh": "您会收到确认邮件。"
   },
   "die Beteiligung": {
     "text": "Die Beteiligung an der Wahl war hoch.",
@@ -73419,6 +74875,10 @@
     "text": "Bitte miss zuerst die Breite des Schranks ganz genau.",
     "zh": "请先仔细量一下柜子的宽度。"
   },
+  "die Bremse": {
+    "text": "Die Bremse an meinem Fahrrad ist kaputt.",
+    "zh": "我自行车的刹车坏了。"
+  },
   "die Briefmarke": {
     "text": "Eine Briefmarke nach China, bitte.",
     "zh": "请来一张寄到中国的邮票。"
@@ -73437,7 +74897,16 @@
       ]
     ],
     "k": "diff",
-    "m": "Brieftasche皮夹；Briefkasten信箱"
+    "m": "Brieftasche皮夹；Briefkasten信箱",
+    "other": [
+      {
+        "for": [
+          "名. 皮夹子（复数 -n）"
+        ],
+        "text": "Ich habe meine Brieftasche zu Hause vergessen.",
+        "zh": "我把皮夹子忘在家里了。"
+      }
+    ]
   },
   "die Brille": {
     "text": "Ohne meine Brille kann ich nichts lesen.",
@@ -73478,7 +74947,16 @@
       ]
     ],
     "k": "spell",
-    "m": "法语借词：sch加ü，Broschüre"
+    "m": "法语借词：sch加ü，Broschüre",
+    "other": [
+      {
+        "for": [
+          "名. 小册子（复数 -n）"
+        ],
+        "text": "In dieser Broschüre finden Sie alle Kurse.",
+        "zh": "在这本小册子里您能找到所有课程。"
+      }
+    ]
   },
   "die Brust": {
     "text": "Beim tiefen Einatmen spürte er Schmerzen in der Brust.",
@@ -73487,6 +74965,10 @@
   "die Brücke": {
     "text": "Gehen Sie über die Brücke.",
     "zh": "请过桥。"
+  },
+  "die Buchhandlung": {
+    "text": "Das Buch gibt es in jeder Buchhandlung.",
+    "zh": "这本书每家书店都有。"
   },
   "die Bundesliga": {
     "text": "Der Verein spielt in der Bundesliga.",
@@ -73558,6 +75040,10 @@
     "text": "Er arbeitet an der Börse in Frankfurt.",
     "zh": "他在法兰克福的证券交易所工作。"
   },
+  "die Büchse": {
+    "text": "Wir haben noch eine Büchse Fisch.",
+    "zh": "我们还有一罐鱼罐头。"
+  },
   "die Bühne": {
     "text": "Die Schauspieler stehen schon seit zwei Stunden auf der Bühne.",
     "zh": "演员们已经在舞台上站了两个小时了。",
@@ -73571,6 +75057,10 @@
         "登上舞台"
       ]
     ]
+  },
+  "die Bürste": {
+    "text": "Mit dieser Bürste putze ich meine Schuhe.",
+    "zh": "我用这把刷子刷鞋。"
   },
   "die CD": {
     "text": "Die CD ist ein Geschenk.",
@@ -73616,6 +75106,10 @@
     "text": "In Chemie machen wir heute ein Experiment.",
     "zh": "我们今天化学课做实验。"
   },
+  "die Chipkarte": {
+    "text": "Die Tür öffnet man mit einer Chipkarte.",
+    "zh": "这扇门用芯片卡开。"
+  },
   "die Cola": {
     "text": "Ich hätte gern eine kalte Cola ohne Eis.",
     "zh": "我想要一杯不加冰的冰可乐。",
@@ -73632,6 +75126,10 @@
     "k": "use",
     "m": "die/das Cola均可，南部多用das"
   },
+  "die Couch": {
+    "text": "Du kannst heute Nacht auf der Couch schlafen.",
+    "zh": "你今晚可以睡沙发。"
+  },
   "die Cousine": {
     "text": "Meine Cousine heiratet im nächsten Sommer in München.",
     "zh": "我表姐明年夏天在慕尼黑结婚。",
@@ -73646,7 +75144,16 @@
       ]
     ],
     "k": "diff",
-    "m": "Cousine堂/表姐妹；男性为Cousin"
+    "m": "Cousine堂/表姐妹；男性为Cousin",
+    "other": [
+      {
+        "for": [
+          "名. 堂姐妹，表姐妹（复数 -n）"
+        ],
+        "text": "Meine Cousine heiratet im Mai.",
+        "zh": "我表姐五月结婚。"
+      }
+    ]
   },
   "die Creme": {
     "text": "Die Creme ist gut für die Haut.",
@@ -73668,6 +75175,10 @@
   "die Datei": {
     "text": "Kannst du die Datei öffnen?",
     "zh": "你能打开这个文件吗？"
+  },
+  "die Daten": {
+    "text": "Alle Daten sind auf dem Computer gespeichert.",
+    "zh": "所有数据都存在电脑里。"
   },
   "die Dauer": {
     "text": "Die Dauer des Sprachkurses beträgt insgesamt sechs Monate.",
@@ -73770,6 +75281,10 @@
     "text": "Am Samstag gehen wir in die Disco.",
     "zh": "我们星期六去迪厅。"
   },
+  "die Diskothek": {
+    "text": "Am Samstag gehen sie in die Diskothek.",
+    "zh": "他们星期六去迪斯科舞厅。"
+  },
   "die Diskussion": {
     "text": "Nach dem Vortrag gab es eine lebhafte Diskussion über das Klima.",
     "zh": "报告结束后，大家就气候问题展开了热烈讨论。",
@@ -73806,6 +75321,10 @@
     "k": "use",
     "m": "指学科、项目时有复数-en"
   },
+  "die Diät": {
+    "text": "Mein Vater macht gerade eine Diät.",
+    "zh": "我爸爸正在节食。"
+  },
   "die Dose": {
     "text": "Im Schrank steht noch eine Dose Tomaten.",
     "zh": "柜子里还有一罐番茄。",
@@ -73820,12 +75339,25 @@
       ]
     ],
     "k": "use",
-    "m": "量词后直接接名词：eine Dose Bier"
+    "m": "量词后直接接名词：eine Dose Bier",
+    "other": [
+      {
+        "for": [
+          "名. 罐头；罐子，盒子（复数 -n）"
+        ],
+        "text": "Kannst du bitte die Dose öffnen?",
+        "zh": "你能把这个罐头打开吗？"
+      }
+    ]
   },
   "die Droge": {
     "text": "Drogen machen den Körper kaputt.",
     "zh": "毒品会毁掉身体。",
     "form": "drogen"
+  },
+  "die Drogerie": {
+    "text": "Shampoo bekommst du in der Drogerie.",
+    "zh": "洗发水在药妆店能买到。"
   },
   "die Durchsage": {
     "text": "Achtung, eine Durchsage!",
@@ -73890,7 +75422,16 @@
       ]
     ],
     "k": "use",
-    "m": "旧称仍常用，现多称Girocard"
+    "m": "旧称仍常用，现多称Girocard",
+    "other": [
+      {
+        "for": [
+          "名. （德国的）银行借记卡（复数 -n）"
+        ],
+        "text": "Kann ich mit der EC-Karte bezahlen?",
+        "zh": "我可以用借记卡付款吗？"
+      }
+    ]
   },
   "die Ebene": {
     "text": "Das Problem muss auf politischer Ebene gelöst werden.",
@@ -73969,6 +75510,18 @@
   "die Eigenschaft": {
     "text": "Geduld ist eine wichtige Eigenschaft für Lehrer.",
     "zh": "耐心是教师的一项重要品质。"
+  },
+  "die Eile": {
+    "text": "In der Eile habe ich meinen Schirm vergessen.",
+    "zh": "匆忙中我忘了拿伞。"
+  },
+  "die Einbahnstraße": {
+    "text": "Hier dürfen Sie nicht fahren, das ist eine Einbahnstraße.",
+    "zh": "您不能从这里开，这是单行道。"
+  },
+  "die Einfahrt": {
+    "text": "Bitte nicht vor der Einfahrt parken!",
+    "zh": "请勿在入口前停车！"
   },
   "die Einführung": {
     "text": "Der Professor gibt heute eine Einführung in die Linguistik.",
@@ -74106,11 +75659,25 @@
       ]
     ],
     "k": "diff",
-    "m": "Einzahlung存入；Auszahlung支出"
+    "m": "Einzahlung存入；Auszahlung支出",
+    "other": [
+      {
+        "for": [
+          "名. 存款，存入（复数 -en）"
+        ],
+        "text": "Für Einzahlungen gehen Sie bitte zum Schalter zwei.",
+        "zh": "存款请到二号窗口。",
+        "form": "einzahlungen"
+      }
+    ]
   },
   "die Einzelheit": {
     "text": "Er hat uns jede Einzelheit des Unfalls genau beschrieben.",
     "zh": "他向我们详细描述了事故的每一个细节。"
+  },
+  "die Eisenbahn": {
+    "text": "Mein Onkel arbeitet bei der Eisenbahn.",
+    "zh": "我叔叔在铁路上工作。"
   },
   "die Eltern": {
     "text": "Am Wochenende besuche ich meine Eltern auf dem Land.",
@@ -74208,6 +75775,10 @@
   "die Entfernung": {
     "text": "Aus dieser Entfernung kann ich das Schild nicht lesen.",
     "zh": "从这么远的距离，我看不清那块牌子。"
+  },
+  "die Entlassung": {
+    "text": "Nach der Entlassung suchte er lange eine neue Arbeit.",
+    "zh": "被解雇后，他找了很久新工作。"
   },
   "die Entscheidung": {
     "text": "Diese Entscheidung ist ihr wirklich nicht leichtgefallen.",
@@ -74399,6 +75970,10 @@
     "k": "split",
     "m": "er+ganz(完整)→补全"
   },
+  "die Erholung": {
+    "text": "Nach dem Stress brauchst du etwas Erholung.",
+    "zh": "忙累过后，你需要休息一下。"
+  },
   "die Erhöhung": {
     "text": "Wir protestieren gegen die Erhöhung der Preise.",
     "zh": "我们抗议涨价。"
@@ -74446,7 +76021,16 @@
       ]
     ],
     "k": "split",
-    "m": "含kalt(冷)：着凉→感冒"
+    "m": "含kalt(冷)：着凉→感冒",
+    "other": [
+      {
+        "for": [
+          "名. 感冒（复数 -en）"
+        ],
+        "text": "Gegen eine Erkältung hilft heißer Tee.",
+        "zh": "感冒了喝热茶有用。"
+      }
+    ]
   },
   "die Erlaubnis": {
     "text": "Du brauchst die Erlaubnis deiner Eltern.",
@@ -74473,6 +76057,15 @@
         "die Ernte einbringen",
         "收庄稼入仓"
       ]
+    ],
+    "other": [
+      {
+        "for": [
+          "名. 收获，收成（复数 -n）"
+        ],
+        "text": "Die Ernte war in diesem Jahr sehr gut.",
+        "zh": "今年收成很好。"
+      }
     ]
   },
   "die Ernährung": {
@@ -74557,7 +76150,16 @@
       ]
     ],
     "k": "spell",
-    "m": "法语借词，g读[ʒ]：[eˈtaːʒə]"
+    "m": "法语借词，g读[ʒ]：[eˈtaːʒə]",
+    "other": [
+      {
+        "for": [
+          "名. 楼层（复数 -n）"
+        ],
+        "text": "Das Büro ist in der dritten Etage.",
+        "zh": "办公室在四楼。"
+      }
+    ]
   },
   "die Existenz": {
     "text": "Viele zweifeln an der Existenz von Außerirdischen.",
@@ -74587,6 +76189,10 @@
     "text": "Er studiert Technik an einer Fachhochschule.",
     "zh": "他在一所应用科学大学学技术。"
   },
+  "die Fachleute": {
+    "text": "Die Fachleute sind anderer Meinung.",
+    "zh": "专家们看法不同。"
+  },
   "die Fachrichtung": {
     "text": "Für welche Fachrichtung hast du dich an der Universität entschieden?",
     "zh": "你在大学选了哪个专业？",
@@ -74606,6 +76212,10 @@
   "die Fahne": {
     "text": "Vor dem Rathaus hängt eine Fahne.",
     "zh": "市政厅前挂着一面旗帜。"
+  },
+  "die Fahrbahn": {
+    "text": "Vorsicht, die Fahrbahn ist nass!",
+    "zh": "小心，路面湿！"
   },
   "die Fahrkarte": {
     "text": "Ich brauche eine Fahrkarte nach Bonn.",
@@ -74657,7 +76267,16 @@
       ]
     ],
     "k": "spell",
-    "m": "也拼Phantasie；重音在末尾"
+    "m": "也拼Phantasie；重音在末尾",
+    "other": [
+      {
+        "for": [
+          "名. 想象力；幻想（复数 -n）"
+        ],
+        "text": "Kinder haben viel Fantasie.",
+        "zh": "孩子们想象力丰富。"
+      }
+    ]
   },
   "die Farbe": {
     "text": "Welche Farbe möchtest du für dein Zimmer haben?",
@@ -74762,6 +76381,10 @@
       }
     ]
   },
+  "die Fernbedienung": {
+    "text": "Wo ist denn schon wieder die Fernbedienung?",
+    "zh": "遥控器又跑哪儿去了？"
+  },
   "die Ferne": {
     "text": "In der Ferne sieht man die Berge.",
     "zh": "远处可以看到群山。"
@@ -74781,6 +76404,10 @@
     ],
     "k": "spell",
     "m": "Serie读[ˈzeːri̯ə]"
+  },
+  "die Festplatte": {
+    "text": "Die Festplatte ist fast voll.",
+    "zh": "硬盘快满了。"
   },
   "die Feststellung": {
     "text": "Er machte eine interessante Feststellung.",
@@ -74928,6 +76555,14 @@
     "k": "split",
     "m": "与flach(平的)同源"
   },
+  "die Flöte": {
+    "text": "Meine Schwester spielt Flöte.",
+    "zh": "我妹妹会吹长笛。"
+  },
+  "die Flüssigkeit": {
+    "text": "Bei Fieber braucht der Körper viel Flüssigkeit.",
+    "zh": "发烧时身体需要大量水分。"
+  },
   "die Folge": {
     "text": "Der Klimawandel hat schwere Folgen für die Landwirtschaft.",
     "zh": "气候变化给农业带来了严重后果。",
@@ -75015,6 +76650,14 @@
         "科研与教学"
       ]
     ]
+  },
+  "die Fortbildung": {
+    "text": "Nächste Woche bin ich auf einer Fortbildung.",
+    "zh": "下周我去参加培训。"
+  },
+  "die Fortsetzung": {
+    "text": "Die Fortsetzung der Serie kommt im Herbst.",
+    "zh": "这部剧的续集秋天播出。"
   },
   "die Fotografie": {
     "text": "Ihr Hobby ist die Fotografie.",
@@ -75206,6 +76849,10 @@
     "text": "Die Frist für die Anmeldung endet am Freitag.",
     "zh": "报名期限星期五截止。"
   },
+  "die Frisur": {
+    "text": "Deine neue Frisur steht dir gut.",
+    "zh": "你的新发型很适合你。"
+  },
   "die Frucht": {
     "text": "Diese exotische Frucht schmeckt süß und saftig.",
     "zh": "这种热带水果又甜又多汁。"
@@ -75264,7 +76911,16 @@
       ]
     ],
     "k": "split",
-    "m": "Fußgänger行人+Zone区域"
+    "m": "Fußgänger行人+Zone区域",
+    "other": [
+      {
+        "for": [
+          "名. 步行街，步行区（复数 -n）"
+        ],
+        "text": "In der Fußgängerzone gibt es viele Geschäfte.",
+        "zh": "步行街上有很多商店。"
+      }
+    ]
   },
   "die Fähigkeit": {
     "text": "Sie hat die Fähigkeit, komplizierte Dinge einfach zu erklären.",
@@ -75281,6 +76937,10 @@
     ],
     "k": "split",
     "m": "fähig有能力的+-keit"
+  },
+  "die Fähre": {
+    "text": "Die Fähre zur Insel fährt stündlich.",
+    "zh": "去岛上的渡轮每小时一班。"
   },
   "die Förderung": {
     "text": "Das Projekt bekommt eine staatliche Förderung.",
@@ -75369,7 +77029,20 @@
       ]
     ],
     "k": "use",
-    "m": "保修对象用auf+A"
+    "m": "保修对象用auf+A",
+    "other": [
+      {
+        "for": [
+          "名. 保修；保证（复数 -n）"
+        ],
+        "text": "Auf die Uhr haben Sie zwei Jahre Garantie.",
+        "zh": "这块表保修两年。"
+      }
+    ]
+  },
+  "die Garderobe": {
+    "text": "Die Mäntel hängen an der Garderobe.",
+    "zh": "大衣挂在衣帽架上。"
   },
   "die Gasse": {
     "text": "Wir spazierten durch die engen Gassen der Altstadt.",
@@ -75386,6 +77059,14 @@
     ],
     "k": "diff",
     "m": "Gasse是窄巷；Straße是街道"
+  },
+  "die Gaststätte": {
+    "text": "In der Gaststätte gibt es gutes deutsches Essen.",
+    "zh": "这家餐馆的德国菜很好吃。"
+  },
+  "die Gebrauchsanweisung": {
+    "text": "Lesen Sie bitte zuerst die Gebrauchsanweisung!",
+    "zh": "请先阅读使用说明！"
   },
   "die Geburt": {
     "text": "Die Geburt ihres Sohnes hat ihr Leben verändert.",
@@ -75650,6 +77331,10 @@
     "text": "Der Zug fährt mit einer Geschwindigkeit von 300 Kilometern pro Stunde.",
     "zh": "这列火车以每小时300公里的速度行驶。"
   },
+  "die Geschwindigkeitsbeschränkung": {
+    "text": "Auf dieser Straße gibt es eine Geschwindigkeitsbeschränkung.",
+    "zh": "这条路有限速。"
+  },
   "die Geschwister": {
     "text": "Hast du Geschwister?",
     "zh": "你有兄弟姐妹吗？"
@@ -75731,6 +77416,10 @@
     "text": "Die Gewerkschaft fordert höhere Löhne für alle Beschäftigten.",
     "zh": "工会要求提高全体员工的工资。"
   },
+  "die Gewohnheit": {
+    "text": "Kaffee am Morgen ist eine alte Gewohnheit von mir.",
+    "zh": "早上喝咖啡是我的老习惯。"
+  },
   "die Gitarre": {
     "text": "Mein Bruder spielt seit fünf Jahren Gitarre.",
     "zh": "我哥哥弹吉他已经五年了。",
@@ -75778,7 +77467,16 @@
       ]
     ],
     "k": "use",
-    "m": "也指版画、平面设计"
+    "m": "也指版画、平面设计",
+    "other": [
+      {
+        "for": [
+          "名. 图表；图形，版画（复数 -en）"
+        ],
+        "text": "Die Grafik zeigt, wie viele Leute Rad fahren.",
+        "zh": "图表显示有多少人骑自行车。"
+      }
+    ]
   },
   "die Grammatik": {
     "text": "Die deutsche Grammatik ist am Anfang nicht ganz einfach.",
@@ -75795,6 +77493,10 @@
     ],
     "k": "spell",
     "m": "双写m，重音在第二音节"
+  },
+  "die Gratulation": {
+    "text": "Herzliche Gratulation zur bestandenen Prüfung!",
+    "zh": "衷心祝贺你通过考试！"
   },
   "die Grenze": {
     "text": "An der Grenze gibt es keine Kontrollen mehr.",
@@ -75982,6 +77684,10 @@
     ],
     "k": "use",
     "m": "阴性，复数Gurken"
+  },
+  "die Gymnastik": {
+    "text": "Meine Mutter macht jeden Morgen Gymnastik.",
+    "zh": "我妈妈每天早上做体操。"
   },
   "die Halbpension": {
     "text": "Wir nehmen das Zimmer mit Halbpension.",
@@ -76630,6 +78336,10 @@
     "k": "spell",
     "m": "重音在末尾：Indusˈtrie"
   },
+  "die Infektion": {
+    "text": "Der Arzt sagt, es ist nur eine leichte Infektion.",
+    "zh": "医生说只是轻微感染。"
+  },
   "die Informatik": {
     "text": "Mein Bruder studiert seit zwei Jahren Informatik in München.",
     "zh": "我哥哥在慕尼黑学计算机科学两年了。",
@@ -76717,6 +78427,10 @@
     "text": "Die Universität ist eine alte Institution.",
     "zh": "这所大学是历史悠久的机构。"
   },
+  "die Integration": {
+    "text": "Sprache ist wichtig für die Integration.",
+    "zh": "语言对融入社会很重要。"
+  },
   "die Intelligenz": {
     "text": "Künstliche Intelligenz spielt heute in vielen Berufen eine Rolle.",
     "zh": "如今，人工智能在许多职业中都发挥着作用。",
@@ -76731,7 +78445,16 @@
       ]
     ],
     "k": "use",
-    "m": "人工智能缩写为KI"
+    "m": "人工智能缩写为KI",
+    "other": [
+      {
+        "for": [
+          "名. 智力，智慧（一般不用复数）"
+        ],
+        "text": "Dieser Test misst die Intelligenz.",
+        "zh": "这个测验测的是智力。"
+      }
+    ]
   },
   "die Interaktion": {
     "text": "Die Interaktion zwischen Lehrern und Schülern ist sehr wichtig.",
@@ -76893,6 +78616,10 @@
     "k": "use",
     "m": "按形容词变格：eine Jugendliche"
   },
+  "die Kabine": {
+    "text": "Sie können die Hose dort in der Kabine anprobieren.",
+    "zh": "您可以在那边的试衣间试这条裤子。"
+  },
   "die Kaffeemaschine": {
     "text": "Unsere neue Kaffeemaschine macht morgens einen wirklich leckeren Kaffee.",
     "zh": "我们的新咖啡机早上煮出的咖啡真好喝。",
@@ -76952,7 +78679,25 @@
       ]
     ],
     "k": "diff",
-    "m": "Kanne是带嘴的壶；Kännchen小壶"
+    "m": "Kanne是带嘴的壶；Kännchen小壶",
+    "other": [
+      {
+        "for": [
+          "名. 壶（复数 -n）"
+        ],
+        "text": "Auf dem Tisch steht eine Kanne Tee.",
+        "zh": "桌上放着一壶茶。"
+      }
+    ]
+  },
+  "die Kantine": {
+    "text": "Mittags essen wir in der Kantine.",
+    "zh": "我们中午在食堂吃饭。"
+  },
+  "die Karotte": {
+    "text": "Das Kaninchen frisst gern Karotten.",
+    "zh": "兔子爱吃胡萝卜。",
+    "form": "karotten"
   },
   "die Karriere": {
     "text": "Nach dem Studium wollte sie schnell Karriere machen.",
@@ -77069,6 +78814,10 @@
     "k": "use",
     "m": "位置an der Kasse；方向zur Kasse"
   },
+  "die Kassette": {
+    "text": "Als Kind habe ich Geschichten auf Kassette gehört.",
+    "zh": "我小时候用磁带听故事。"
+  },
   "die Katastrophe": {
     "text": "Das Hochwasser war eine Katastrophe.",
     "zh": "那场洪水是一场灾难。"
@@ -77113,6 +78862,16 @@
         "die Kerze ausblasen",
         "吹灭蜡烛"
       ]
+    ],
+    "other": [
+      {
+        "for": [
+          "名. 蜡烛（复数 -n）"
+        ],
+        "text": "Auf dem Kuchen sind zehn Kerzen.",
+        "zh": "蛋糕上有十根蜡烛。",
+        "form": "kerzen"
+      }
     ]
   },
   "die Kette": {
@@ -77283,7 +79042,20 @@
       ]
     ],
     "k": "split",
-    "m": "Klima气候+Anlage设备"
+    "m": "Klima气候+Anlage设备",
+    "other": [
+      {
+        "for": [
+          "名. 空调（复数 -n）"
+        ],
+        "text": "Im Auto ist die Klimaanlage ausgefallen.",
+        "zh": "车里的空调坏了。"
+      }
+    ]
+  },
+  "die Klingel": {
+    "text": "Auf der Klingel steht kein Name.",
+    "zh": "门铃上没有名字。"
   },
   "die Klinik": {
     "text": "Sie liegt seit Montag in der Klinik.",
@@ -77346,7 +79118,16 @@
       ]
     ],
     "k": "spell",
-    "m": "双 m，拼 Komm-，区别于英语 c-"
+    "m": "双 m，拼 Komm-，区别于英语 c-",
+    "other": [
+      {
+        "for": [
+          "名. 交流，沟通；通信（一般不用复数）"
+        ],
+        "text": "Gute Kommunikation ist im Team wichtig.",
+        "zh": "良好的沟通对团队很重要。"
+      }
+    ]
   },
   "die Kompetenz": {
     "text": "Im Praktikum konnte sie ihre sprachliche Kompetenz deutlich verbessern.",
@@ -77399,6 +79180,10 @@
   "die Konferenz": {
     "text": "Die Konferenz findet in Wien statt.",
     "zh": "会议在维也纳举行。"
+  },
+  "die Konfitüre": {
+    "text": "Möchtest du Konfitüre oder Honig aufs Brot?",
+    "zh": "面包上要抹果酱还是蜂蜜？"
   },
   "die Konkurrenz": {
     "text": "Die Konkurrenz auf dem Automarkt ist sehr groß.",
@@ -77515,6 +79300,15 @@
         "beglaubigte Kopie",
         "公证过的副本"
       ]
+    ],
+    "other": [
+      {
+        "for": [
+          "名. 复印件，副本（复数 -n）"
+        ],
+        "text": "Bitte bringen Sie eine Kopie des Passes mit.",
+        "zh": "请带一份护照复印件。"
+      }
     ]
   },
   "die Kosmetik": {
@@ -77556,6 +79350,10 @@
   "die Krankenkasse": {
     "text": "Bei welcher Krankenkasse sind Sie?",
     "zh": "您在哪家医疗保险公司？"
+  },
+  "die Krankenschwester": {
+    "text": "Die Krankenschwester war sehr freundlich zu mir.",
+    "zh": "护士对我很友好。"
   },
   "die Krankheit": {
     "text": "Er hat sich schnell von der Krankheit erholt.",
@@ -77657,6 +79455,10 @@
         "zh": "到十字路口您往左走。"
       }
     ]
+  },
+  "die Kriminalpolizei": {
+    "text": "Die Kriminalpolizei sucht nach Zeugen.",
+    "zh": "刑警在寻找目击者。"
   },
   "die Krise": {
     "text": "Viele Firmen haben die Krise nur schwer überstanden.",
@@ -77777,6 +79579,10 @@
         "在弯道处"
       ]
     ]
+  },
+  "die Kälte": {
+    "text": "Bei dieser Kälte bleibe ich lieber zu Hause.",
+    "zh": "天这么冷，我还是待在家里吧。"
   },
   "die Königin": {
     "text": "Die Königin begrüßte die Gäste mit einem freundlichen Lächeln.",
@@ -77920,6 +79726,10 @@
       }
     ]
   },
+  "die Landung": {
+    "text": "Bei der Landung müssen alle sitzen bleiben.",
+    "zh": "降落时所有人都必须坐好。"
+  },
   "die Landwirtschaft": {
     "text": "Viele Familien in dieser Region leben seit Generationen von der Landwirtschaft.",
     "zh": "这个地区的许多家庭世代以农业为生。"
@@ -77938,7 +79748,16 @@
       ]
     ],
     "k": "split",
-    "m": "lang长+Weile一段时间"
+    "m": "lang长+Weile一段时间",
+    "other": [
+      {
+        "for": [
+          "名. 无聊（无复数）"
+        ],
+        "text": "Aus Langeweile habe ich das ganze Zimmer aufgeräumt.",
+        "zh": "因为无聊，我把整个房间都收拾了。"
+      }
+    ]
   },
   "die Last": {
     "text": "Der Esel trägt eine schwere Last auf dem Rücken.",
@@ -78066,6 +79885,10 @@
   "die Lehre": {
     "text": "Er macht eine Lehre als Koch.",
     "zh": "他在当厨师学徒。"
+  },
+  "die Lehrstelle": {
+    "text": "Mein Sohn sucht eine Lehrstelle als Koch.",
+    "zh": "我儿子在找厨师学徒的岗位。"
   },
   "die Leiche": {
     "text": "Die Polizei fand eine Leiche im Wald.",
@@ -78240,6 +80063,10 @@
     "text": "Der Verein spielt in der dritten Liga.",
     "zh": "这家俱乐部在第三级联赛踢球。"
   },
+  "die Limonade": {
+    "text": "Eine Limonade ohne Eis, bitte!",
+    "zh": "请来一杯不加冰的汽水！"
+  },
   "die Linie": {
     "text": "Mit der Linie 5 kommst du direkt zur Uni.",
     "zh": "你坐5路车可以直达大学。",
@@ -78389,6 +80216,14 @@
     "text": "Die neue Regierung kam im Herbst an die Macht.",
     "zh": "新政府在秋天上台执政。"
   },
+  "die Mahlzeit": {
+    "text": "Nehmen Sie die Tabletten vor jeder Mahlzeit.",
+    "zh": "请每餐饭前服药。"
+  },
+  "die Mahnung": {
+    "text": "Ich habe die Rechnung vergessen und eine Mahnung bekommen.",
+    "zh": "我忘了付账单，收到了催款单。"
+  },
   "die Mailbox": {
     "text": "Sprich mir bitte auf die Mailbox!",
     "zh": "请给我语音留言！"
@@ -78452,7 +80287,20 @@
       ]
     ],
     "k": "diff",
-    "m": "Mappe 是文件夹；地图是 Landkarte"
+    "m": "Mappe 是文件夹；地图是 Landkarte",
+    "other": [
+      {
+        "for": [
+          "名. 文件夹；公文包（复数 -n）"
+        ],
+        "text": "Alle Papiere liegen in dieser Mappe.",
+        "zh": "所有文件都在这个文件夹里。"
+      }
+    ]
+  },
+  "die Margarine": {
+    "text": "Meine Oma backt lieber mit Margarine.",
+    "zh": "我奶奶更喜欢用人造黄油烤东西。"
   },
   "die Mark": {
     "text": "Früher bezahlte man in Deutschland mit Mark.",
@@ -78474,6 +80322,15 @@
         "ein Glas Marmelade",
         "一罐果酱"
       ]
+    ],
+    "other": [
+      {
+        "for": [
+          "名. 果酱（复数 -n）"
+        ],
+        "text": "Oma kocht die Marmelade selbst.",
+        "zh": "果酱是奶奶自己熬的。"
+      }
     ]
   },
   "die Marzipankartoffel": {
@@ -78588,6 +80445,10 @@
     "text": "Die Regierung ergreift neue Maßnahmen gegen die Arbeitslosigkeit.",
     "zh": "政府正在采取应对失业的新措施。"
   },
+  "die Medien": {
+    "text": "In den Medien wird viel über das Thema berichtet.",
+    "zh": "媒体对这个话题有很多报道。"
+  },
   "die Medienwissenschaft": {
     "text": "Meine Schwester studiert seit zwei Jahren Medienwissenschaft in Berlin.",
     "zh": "我姐姐在柏林学传媒学已经两年了。",
@@ -78635,6 +80496,10 @@
     ],
     "k": "split",
     "m": "mehr 更多+-heit；反义 Minderheit"
+  },
+  "die Mehrwertsteuer": {
+    "text": "Der Preis ist inklusive Mehrwertsteuer.",
+    "zh": "价格包含增值税。"
   },
   "die Meinung": {
     "text": "Meiner Meinung nach ist das eine gute Idee.",
@@ -78720,7 +80585,16 @@
       ]
     ],
     "k": "use",
-    "m": "指大学食堂；复数 Mensen 或 Mensas"
+    "m": "指大学食堂；复数 Mensen 或 Mensas",
+    "other": [
+      {
+        "for": [
+          "名. 大学食堂（复数 -a 变 -en 或 -s）"
+        ],
+        "text": "Die Studenten essen mittags in der Mensa.",
+        "zh": "大学生中午在食堂吃饭。"
+      }
+    ]
   },
   "die Menschheit": {
     "text": "Der Klimawandel ist eine Herausforderung für die ganze Menschheit.",
@@ -78777,6 +80651,10 @@
     ],
     "k": "diff",
     "m": "mieten 租入；vermieten 出租"
+  },
+  "die Migration": {
+    "text": "In dem Buch geht es um Migration.",
+    "zh": "这本书讲的是移民问题。"
   },
   "die Milch": {
     "text": "Ich trinke meinen Kaffee immer mit Milch.",
@@ -78904,6 +80782,10 @@
     "k": "split",
     "m": "Mitter（中）+Nacht（夜）"
   },
+  "die Mobilität": {
+    "text": "Das Fahrrad ist wichtig für die Mobilität in der Stadt.",
+    "zh": "自行车对城市出行很重要。"
+  },
   "die Mode": {
     "text": "Diese bunten Jacken sind in diesem Jahr große Mode.",
     "zh": "这种彩色夹克今年非常流行。",
@@ -79027,6 +80909,10 @@
       }
     ]
   },
+  "die Muttersprache": {
+    "text": "Meine Muttersprache ist Chinesisch.",
+    "zh": "我的母语是汉语。"
+  },
   "die Möbel": {
     "text": "Die Möbel sind neu.",
     "zh": "这些家具是新的。"
@@ -79047,9 +80933,18 @@
     "k": "split",
     "m": "möglich 可能的+-keit"
   },
+  "die Möhre": {
+    "text": "Schneide bitte die Möhren in kleine Stücke.",
+    "zh": "请把胡萝卜切成小块。",
+    "form": "möhren"
+  },
   "die Mühe": {
     "text": "Sie hat sich große Mühe mit dem Geschenk gegeben.",
     "zh": "她在这份礼物上花了很多心思。"
+  },
+  "die Müllabfuhr": {
+    "text": "Die Müllabfuhr kommt jeden Dienstag.",
+    "zh": "垃圾车每周二来。"
   },
   "die Mülltonne": {
     "text": "Die Mülltonne steht jeden Dienstag vor dem Haus.",
@@ -79065,7 +80960,16 @@
       ]
     ],
     "k": "split",
-    "m": "Müll 垃圾+Tonne 大桶"
+    "m": "Müll 垃圾+Tonne 大桶",
+    "other": [
+      {
+        "for": [
+          "名. 大垃圾桶（复数 -n）"
+        ],
+        "text": "Stell bitte die Mülltonne vor die Tür!",
+        "zh": "请把大垃圾桶放到门外！"
+      }
+    ]
   },
   "die Mülltrennung": {
     "text": "In Deutschland nehmen viele Menschen die Mülltrennung sehr ernst.",
@@ -79133,7 +81037,16 @@
       ]
     ],
     "k": "diff",
-    "m": "Nachfrage 需求；Frage 问题"
+    "m": "Nachfrage 需求；Frage 问题",
+    "other": [
+      {
+        "for": [
+          "名. 需求；询问（复数 -n）"
+        ],
+        "text": "Die Nachfrage nach kleinen Wohnungen ist groß.",
+        "zh": "小户型的需求很大。"
+      }
+    ]
   },
   "die Nachhilfe": {
     "text": "Mein Bruder bekommt zweimal pro Woche Nachhilfe in Mathe.",
@@ -79149,7 +81062,16 @@
       ]
     ],
     "k": "use",
-    "m": "通常无复数；科目用 in：in Mathe"
+    "m": "通常无复数；科目用 in：in Mathe",
+    "other": [
+      {
+        "for": [
+          "名. 补课，课外辅导（无复数）"
+        ],
+        "text": "Lukas bekommt Nachhilfe in Mathe.",
+        "zh": "卢卡斯在补数学。"
+      }
+    ]
   },
   "die Nachricht": {
     "text": "Ich habe gerade eine gute Nachricht von Anna bekommen.",
@@ -79176,6 +81098,10 @@
       }
     ]
   },
+  "die Nachspeise": {
+    "text": "Als Nachspeise nehme ich den Apfelkuchen.",
+    "zh": "餐后甜食我要苹果蛋糕。"
+  },
   "die Nacht": {
     "text": "In der Nacht hat es stark geschneit.",
     "zh": "夜里下了大雪。",
@@ -79200,6 +81126,10 @@
         "zh": "晚安，睡个好觉！"
       }
     ]
+  },
+  "die Nadel": {
+    "text": "Hast du Nadel und Faden?",
+    "zh": "你有针线吗？"
   },
   "die Nahrung": {
     "text": "Im Winter finden viele Vögel nur wenig Nahrung.",
@@ -79269,6 +81199,10 @@
     "zh": "这种药有副作用吗？",
     "form": "nebenwirkungen"
   },
+  "die Neuigkeit": {
+    "text": "Es gibt eine Neuigkeit: Wir ziehen um!",
+    "zh": "有个新消息：我们要搬家了！"
+  },
   "die Neuorientierung": {
     "text": "Nach zehn Jahren im Büro suchte sie eine berufliche Neuorientierung.",
     "zh": "在办公室工作十年后，她想寻找职业新方向。",
@@ -79299,7 +81233,16 @@
       ]
     ],
     "k": "diff",
-    "m": "Nichte 侄女/外甥女；Neffe 侄子/外甥"
+    "m": "Nichte 侄女/外甥女；Neffe 侄子/外甥",
+    "other": [
+      {
+        "for": [
+          "名. 侄女，外甥女（复数 -n）"
+        ],
+        "text": "Meine Nichte kommt dieses Jahr in die Schule.",
+        "zh": "我侄女今年上学。"
+      }
+    ]
   },
   "die Niederlage": {
     "text": "Nach der knappen Niederlage waren die Spieler sehr enttäuscht.",
@@ -79320,6 +81263,10 @@
     ],
     "k": "use",
     "m": "复数变元音：die Nöte"
+  },
+  "die Notaufnahme": {
+    "text": "Wir haben die ganze Nacht in der Notaufnahme gewartet.",
+    "zh": "我们在急诊室等了一整夜。"
   },
   "die Note": {
     "text": "In Deutsch habe ich eine gute Note.",
@@ -79629,6 +81576,10 @@
     "k": "diff",
     "m": "Pandemie全球流行；Epidemie地区性"
   },
+  "die Panne": {
+    "text": "Wir hatten auf der Autobahn eine Panne.",
+    "zh": "我们的车在高速公路上抛锚了。"
+  },
   "die Pantomime": {
     "text": "Beim Spiel stellt er den Beruf als Pantomime dar.",
     "zh": "游戏中他用哑剧表演出这个职业。",
@@ -79704,6 +81655,10 @@
       }
     ]
   },
+  "die Pension": {
+    "text": "Wir haben ein Zimmer in einer kleinen Pension gebucht.",
+    "zh": "我们在一家小旅馆订了房间。"
+  },
   "die Person": {
     "text": "Wir möchten einen Tisch für vier Personen reservieren.",
     "zh": "我们想订一张四人桌。",
@@ -79730,6 +81685,10 @@
       }
     ]
   },
+  "die Personalien": {
+    "text": "Die Polizei hat seine Personalien aufgenommen.",
+    "zh": "警察登记了他的个人信息。"
+  },
   "die Perspektive": {
     "text": "Der neue Job bietet ihr eine interessante berufliche Perspektive.",
     "zh": "新工作为她提供了诱人的职业前景。",
@@ -79749,6 +81708,10 @@
   "die Persönlichkeit": {
     "text": "Sie hat eine starke Persönlichkeit.",
     "zh": "她个性很强。"
+  },
+  "die Pfanne": {
+    "text": "Gib etwas Öl in die Pfanne.",
+    "zh": "往平底锅里放点油。"
   },
   "die Pflanze": {
     "text": "Vergiss bitte nicht, die Pflanzen zu gießen!",
@@ -79774,6 +81737,11 @@
         "zh": "这株植物需要多浇点水。"
       }
     ]
+  },
+  "die Pflaume": {
+    "text": "Die Pflaumen aus unserem Garten sind süß.",
+    "zh": "我们花园里的李子很甜。",
+    "form": "pflaumen"
   },
   "die Pflege": {
     "text": "Die Pflege der kranken Mutter kostet viel Kraft.",
@@ -79822,6 +81790,11 @@
   "die Physik": {
     "text": "Physik ist mein Lieblingsfach.",
     "zh": "物理是我最喜欢的科目。"
+  },
+  "die Pille": {
+    "text": "Der Arzt hat mir neue Pillen gegeben.",
+    "zh": "医生给我开了新的药片。",
+    "form": "pillen"
   },
   "die Pinkel": {
     "text": "Zum Grünkohl gibt es in Bremen traditionell Pinkel.",
@@ -80175,7 +82148,16 @@
       ]
     ],
     "k": "use",
-    "m": "“做报告”动词用halten"
+    "m": "“做报告”动词用halten",
+    "other": [
+      {
+        "for": [
+          "名. 演示报告；展示（复数 -en）"
+        ],
+        "text": "Morgen halte ich eine Präsentation über mein Land.",
+        "zh": "明天我要做一个介绍我国家的报告。"
+      }
+    ]
   },
   "die Prüfung": {
     "text": "Nächste Woche habe ich eine wichtige Prüfung in Deutsch.",
@@ -80201,6 +82183,10 @@
         "zh": "我明天有考试。"
       }
     ]
+  },
+  "die Puppe": {
+    "text": "Das Mädchen spielt mit seiner Puppe.",
+    "zh": "小女孩在玩她的洋娃娃。"
   },
   "die Pünktlichkeit": {
     "text": "In Deutschland wird bei Terminen großer Wert auf Pünktlichkeit gelegt.",
@@ -80262,6 +82248,10 @@
     ],
     "k": "use",
     "m": "本义泉水，引申为来源、出处"
+  },
+  "die Quittung": {
+    "text": "Brauchen Sie eine Quittung?",
+    "zh": "您需要收据吗？"
   },
   "die Quote": {
     "text": "Die Quote beim Recycling von Glas ist sehr hoch.",
@@ -80335,6 +82325,10 @@
   "die Realität": {
     "text": "In der Realität ist alles viel schwieriger.",
     "zh": "现实中一切都难得多。"
+  },
+  "die Recherche": {
+    "text": "Für den Artikel war viel Recherche nötig.",
+    "zh": "写这篇文章需要查很多资料。"
   },
   "die Rechnung": {
     "text": "Die Rechnung, bitte!",
@@ -80466,7 +82460,16 @@
       ]
     ],
     "k": "split",
-    "m": "Reihen排列+Folge次序"
+    "m": "Reihen排列+Folge次序",
+    "other": [
+      {
+        "for": [
+          "名. 顺序（复数 -n）"
+        ],
+        "text": "Bringen Sie die Bilder in die richtige Reihenfolge.",
+        "zh": "请把图片按正确的顺序排好。"
+      }
+    ]
   },
   "die Reinigung": {
     "text": "Ich bringe den Mantel in die Reinigung.",
@@ -80497,6 +82500,10 @@
       }
     ]
   },
+  "die Reklame": {
+    "text": "Im Briefkasten war nur Reklame.",
+    "zh": "信箱里只有广告。"
+  },
   "die Religion": {
     "text": "In dieser Stadt leben Menschen verschiedener Religionen friedlich zusammen.",
     "zh": "在这座城市里，不同宗教的人们和睦共处。",
@@ -80521,9 +82528,17 @@
     "text": "Die Reparatur ist teuer.",
     "zh": "修理很贵。"
   },
+  "die Reportage": {
+    "text": "Gestern kam eine interessante Reportage über Bienen.",
+    "zh": "昨天播了一个关于蜜蜂的有趣的专题报道。"
+  },
   "die Republik": {
     "text": "Österreich ist seit vielen Jahrzehnten eine demokratische Republik.",
     "zh": "几十年来奥地利一直是一个民主共和国。"
+  },
+  "die Reservierung": {
+    "text": "Haben Sie eine Reservierung?",
+    "zh": "您有预订吗？"
   },
   "die Ressource": {
     "text": "Wir müssen sparsam mit den natürlichen Ressourcen umgehen.",
@@ -80625,6 +82640,10 @@
       }
     ]
   },
+  "die Rufnummer": {
+    "text": "Unter welcher Rufnummer kann ich Sie erreichen?",
+    "zh": "我打哪个号码能联系到您？"
+  },
   "die Ruhe": {
     "text": "Zum Lernen brauche ich vor allem viel Ruhe.",
     "zh": "学习时我最需要的是安静。",
@@ -80657,6 +82676,14 @@
   "die Runde": {
     "text": "Wir laufen noch eine Runde im Park.",
     "zh": "我们在公园里再跑一圈。"
+  },
+  "die Rundfahrt": {
+    "text": "Die Rundfahrt durch die Stadt dauert zwei Stunden.",
+    "zh": "乘车环城游览要两个小时。"
+  },
+  "die Rückfahrt": {
+    "text": "Auf der Rückfahrt haben alle geschlafen.",
+    "zh": "回程路上大家都睡着了。"
   },
   "die Rückkehr": {
     "text": "Alle freuen sich auf seine Rückkehr.",
@@ -80696,9 +82723,17 @@
       }
     ]
   },
+  "die Sahne": {
+    "text": "Möchten Sie den Kuchen mit Sahne?",
+    "zh": "您的蛋糕要加奶油吗？"
+  },
   "die Saison": {
     "text": "In der Saison sind die Hotels am Meer ausgebucht.",
     "zh": "旺季时海边的酒店都订满了。"
+  },
+  "die Salbe": {
+    "text": "Diese Salbe hilft gegen die Schmerzen.",
+    "zh": "这种药膏能止痛。"
   },
   "die Sammlung": {
     "text": "Das Museum zeigt eine wertvolle Sammlung moderner Kunst.",
@@ -80719,6 +82754,10 @@
     ],
     "k": "use",
     "m": "阴性die Sandale，常用复数"
+  },
+  "die Schachtel": {
+    "text": "Die Schuhe sind noch in der Schachtel.",
+    "zh": "鞋还在盒子里。"
   },
   "die Schale": {
     "text": "Auf dem Tisch steht eine Schale mit Obst.",
@@ -80744,6 +82783,10 @@
     "text": "Ich möchte zwei Scheiben Brot.",
     "zh": "我要两片面包。",
     "form": "scheiben"
+  },
+  "die Scheidung": {
+    "text": "Nach der Scheidung zog er in eine andere Stadt.",
+    "zh": "离婚后他搬到了另一个城市。"
   },
   "die Schere": {
     "text": "Schneide das Bild vorsichtig mit der Schere aus.",
@@ -80861,6 +82904,10 @@
     "k": "use",
     "m": "jdm. die Schuld an+Dat. geben"
   },
+  "die Schulden": {
+    "text": "Er muss noch seine Schulden bezahlen.",
+    "zh": "他还得还债。"
+  },
   "die Schule": {
     "text": "Die Kinder gehen jeden Morgen zu Fuß zur Schule.",
     "zh": "孩子们每天早上步行上学。",
@@ -80892,6 +82939,10 @@
     ],
     "k": "diff",
     "m": "Schulter肩；Schüler学生"
+  },
+  "die Schwangerschaft": {
+    "text": "In der Schwangerschaft trinkt sie keinen Alkohol.",
+    "zh": "她怀孕期间不喝酒。"
   },
   "die Schweiz": {
     "text": "Im Sommer fahren wir zum Wandern in die Schweiz.",
@@ -80993,6 +83044,10 @@
     "k": "use",
     "m": "umbinden可分：Ich binde…um"
   },
+  "die Schüssel": {
+    "text": "Gib die Eier und das Mehl in eine Schüssel.",
+    "zh": "把鸡蛋和面粉放进大碗里。"
+  },
   "die See": {
     "text": "Im Sommer verbringen wir zwei Wochen an der See.",
     "zh": "夏天我们在海边度过两周。",
@@ -81007,7 +83062,16 @@
       ]
     ],
     "k": "diff",
-    "m": "die See海；der See湖"
+    "m": "die See海；der See湖",
+    "other": [
+      {
+        "for": [
+          "名. 海，大海（无复数）"
+        ],
+        "text": "Im Sommer fahren wir an die See.",
+        "zh": "夏天我们去海边。"
+      }
+    ]
   },
   "die Seele": {
     "text": "Gute Musik tut der Seele einfach gut.",
@@ -81174,6 +83238,10 @@
     "text": "Die Sendung beginnt um acht Uhr.",
     "zh": "节目八点开始。"
   },
+  "die Senioren": {
+    "text": "Für Senioren ist der Eintritt billiger.",
+    "zh": "老年人门票便宜一些。"
+  },
   "die Serie": {
     "text": "Am Wochenende habe ich eine spannende Serie im Internet geschaut.",
     "zh": "周末我在网上看了一部扣人心弦的连续剧。",
@@ -81283,6 +83351,10 @@
     "k": "spell",
     "m": "Sk-开头，双z：Skizze"
   },
+  "die Socke": {
+    "text": "Eine Socke ist in der Waschmaschine verschwunden.",
+    "zh": "一只袜子在洗衣机里不见了。"
+  },
   "die Software": {
     "text": "Diese Software ist kostenlos.",
     "zh": "这个软件是免费的。"
@@ -81377,6 +83449,10 @@
     ],
     "k": "diff",
     "m": "Sorte品种；Sorge忧虑"
+  },
+  "die Soße": {
+    "text": "Möchtest du noch etwas Soße zu den Nudeln?",
+    "zh": "面条还要再加点酱汁吗？"
   },
   "die Spaghetti": {
     "text": "Die Kinder essen am liebsten Spaghetti mit Tomatensoße.",
@@ -81582,6 +83658,10 @@
       }
     ]
   },
+  "die Spritze": {
+    "text": "Der Arzt gibt mir eine Spritze.",
+    "zh": "医生给我打针。"
+  },
   "die Spur": {
     "text": "Die Polizei fand am Tatort keine einzige Spur.",
     "zh": "警方在案发现场没有发现任何痕迹。"
@@ -81691,6 +83771,10 @@
     "k": "spell",
     "m": "重音在-tis-：Sta-TIS-tik"
   },
+  "die Steckdose": {
+    "text": "Gibt es hier eine Steckdose für mein Handy?",
+    "zh": "这里有插座给手机充电吗？"
+  },
   "die Steigerung": {
     "text": "Wir freuen uns über die Steigerung der Verkaufszahlen.",
     "zh": "我们为销量的增长感到高兴。"
@@ -81759,6 +83843,10 @@
   "die Steuer": {
     "text": "Die Regierung will die Steuern nächstes Jahr senken.",
     "zh": "政府打算明年降低税收。"
+  },
+  "die Stewardess": {
+    "text": "Meine Cousine arbeitet als Stewardess.",
+    "zh": "我表姐是空姐。"
   },
   "die Stiftung": {
     "text": "Eine Stiftung bezahlt sein Studium.",
@@ -82058,7 +84146,16 @@
       ]
     ],
     "k": "diff",
-    "m": "Sucht瘾；Suche寻找"
+    "m": "Sucht瘾；Suche寻找",
+    "other": [
+      {
+        "for": [
+          "名. 瘾，成瘾（复数 -e，元音变音）"
+        ],
+        "text": "Computerspiele können zur Sucht werden.",
+        "zh": "电脑游戏可能让人上瘾。"
+      }
+    ]
   },
   "die Summe": {
     "text": "Für das alte Gemälde zahlte er eine hohe Summe.",
@@ -82194,6 +84291,10 @@
     "k": "use",
     "m": "Tandem原指双人车，引申为语言互助"
   },
+  "die Tankstelle": {
+    "text": "Die nächste Tankstelle ist zehn Kilometer entfernt.",
+    "zh": "最近的加油站离这里十公里。"
+  },
   "die Tante": {
     "text": "Meine Tante aus Hamburg kommt morgen zu Besuch.",
     "zh": "我在汉堡的姑妈明天来做客。",
@@ -82250,6 +84351,10 @@
         "zh": "我想要一杯咖啡。"
       }
     ]
+  },
+  "die Tastatur": {
+    "text": "Auf der deutschen Tastatur gibt es ein ß.",
+    "zh": "德语键盘上有 ß。"
   },
   "die Taste": {
     "text": "Drück bitte die rote Taste.",
@@ -82331,6 +84436,10 @@
     "text": "Die Teilnahme am Wettbewerb ist kostenlos.",
     "zh": "参加比赛是免费的。"
   },
+  "die Teilzeit": {
+    "text": "Seit der Geburt arbeitet sie in Teilzeit.",
+    "zh": "生了孩子以后她做非全日制工作。"
+  },
   "die Temperatur": {
     "text": "Die Temperatur sinkt heute Nacht unter den Gefrierpunkt.",
     "zh": "今夜气温会降到冰点以下。",
@@ -82377,7 +84486,16 @@
       ]
     ],
     "k": "spell",
-    "m": "rr和ss都要双写"
+    "m": "rr和ss都要双写",
+    "other": [
+      {
+        "for": [
+          "名. 露台，露天座位（复数 -n）"
+        ],
+        "text": "Können wir auf der Terrasse sitzen?",
+        "zh": "我们可以坐在露台上吗？"
+      }
+    ]
   },
   "die Theorie": {
     "text": "In der Theorie ist das ganz einfach.",
@@ -82717,6 +84835,15 @@
         "in die Tüte packen",
         "装进袋子"
       ]
+    ],
+    "other": [
+      {
+        "for": [
+          "名. 袋子（复数 -n）"
+        ],
+        "text": "Brauchen Sie eine Tüte?",
+        "zh": "您需要袋子吗？"
+      }
     ]
   },
   "die U-Bahn": {
@@ -82733,7 +84860,16 @@
       ]
     ],
     "k": "split",
-    "m": "U = Untergrund 地下 + Bahn"
+    "m": "U = Untergrund 地下 + Bahn",
+    "other": [
+      {
+        "for": [
+          "名. 地铁（复数 -en）"
+        ],
+        "text": "Mit der U-Bahn sind wir schneller.",
+        "zh": "坐地铁我们更快。"
+      }
+    ]
   },
   "die Uhr": {
     "text": "Die Uhr an der Wand geht fünf Minuten vor.",
@@ -82808,6 +84944,10 @@
     "k": "diff",
     "m": "Umgebung 周边；Umwelt 生态环境"
   },
+  "die Umleitung": {
+    "text": "Wegen der Baustelle gibt es eine Umleitung.",
+    "zh": "因为施工需要绕行。"
+  },
   "die Umwelt": {
     "text": "Wir alle sollten die Umwelt besser schützen.",
     "zh": "我们大家都应该更好地保护环境。",
@@ -82829,6 +84969,14 @@
     "zh": "这位年轻的女环保主义者每周六在海滩捡垃圾。",
     "k": "spell",
     "m": "复数 -innen 要双写 n"
+  },
+  "die Umweltverschmutzung": {
+    "text": "Die Umweltverschmutzung wird immer schlimmer.",
+    "zh": "环境污染越来越严重。"
+  },
+  "die Uniform": {
+    "text": "In meiner Schule trugen wir eine Uniform.",
+    "zh": "我们学校以前穿校服。"
   },
   "die Union": {
     "text": "Viele Länder gehören zur Europäischen Union.",
@@ -82890,6 +85038,10 @@
     ],
     "k": "use",
     "m": "表“资料、文件”时常用复数"
+  },
+  "die Unterlagen": {
+    "text": "Bitte schicken Sie uns Ihre Unterlagen.",
+    "zh": "请把您的材料寄给我们。"
   },
   "die Unterrichtseinheit": {
     "text": "Eine Unterrichtseinheit dauert bei uns genau 45 Minuten.",
@@ -82963,6 +85115,10 @@
     "k": "split",
     "m": "unter 下面 + Wäsche 衣物"
   },
+  "die Urkunde": {
+    "text": "Alle Teilnehmer bekommen eine Urkunde.",
+    "zh": "所有参加者都会得到证书。"
+  },
   "die Ursache": {
     "text": "Die Polizei sucht noch nach der Ursache des Unfalls.",
     "zh": "警方仍在查找事故原因。",
@@ -82993,7 +85149,16 @@
       ]
     ],
     "k": "spell",
-    "m": "V 在此读 [v]，不读 [f]"
+    "m": "V 在此读 [v]，不读 [f]",
+    "other": [
+      {
+        "for": [
+          "名. 花瓶（复数 -n）"
+        ],
+        "text": "Stell die Blumen bitte in eine Vase!",
+        "zh": "请把花插进花瓶里！"
+      }
+    ]
   },
   "die Vegetarierin": {
     "text": "Anna ist seit drei Jahren Vegetarierin und kocht sehr kreativ.",
@@ -83010,6 +85175,10 @@
     ],
     "k": "spell",
     "m": "V 读 [v]；复数 -innen 双写 n"
+  },
+  "die Verabredung": {
+    "text": "Um acht habe ich eine Verabredung.",
+    "zh": "我八点有个约会。"
   },
   "die Veranstaltung": {
     "text": "Die Veranstaltung findet am Samstag in der Aula statt.",
@@ -83159,6 +85328,10 @@
   "die Verletzung": {
     "text": "Wegen einer Verletzung kann der Stürmer heute nicht spielen.",
     "zh": "由于受伤，这名前锋今天无法上场。"
+  },
+  "die Vermietung": {
+    "text": "Die Vermietung der Wohnung übernimmt eine Firma.",
+    "zh": "房子的出租由一家公司负责。"
   },
   "die Vermittlung": {
     "text": "Die Vermittlung einer Wohnung kostet viel Geld.",
@@ -83347,7 +85520,16 @@
       ]
     ],
     "k": "use",
-    "m": "动词 verzeihen 的人用第三格"
+    "m": "动词 verzeihen 的人用第三格",
+    "other": [
+      {
+        "for": [
+          "名. 原谅；（用于道歉）对不起（无复数）"
+        ],
+        "text": "Verzeihung, ist hier noch frei?",
+        "zh": "对不起，这儿有人坐吗？"
+      }
+    ]
   },
   "die Veränderung": {
     "text": "In der Stadt gab es viele große Veränderungen.",
@@ -83388,6 +85570,10 @@
   "die Villa": {
     "text": "Sie wohnen in einer großen Villa am See.",
     "zh": "他们住在湖边一座大别墅里。"
+  },
+  "die Visitenkarte": {
+    "text": "Darf ich Ihnen meine Visitenkarte geben?",
+    "zh": "我可以给您一张名片吗？"
   },
   "die Vokabel": {
     "text": "Jeden Morgen wiederhole ich zwanzig neue Vokabeln im Bus.",
@@ -83441,6 +85627,10 @@
     "k": "split",
     "m": "Volk 人民 + Musik 音乐"
   },
+  "die Vollzeit": {
+    "text": "Ab März arbeite ich wieder in Vollzeit.",
+    "zh": "从三月起我又全职工作了。"
+  },
   "die Voraussetzung": {
     "text": "Gute Sprachkenntnisse sind eine wichtige Voraussetzung für das Studium.",
     "zh": "良好的语言能力是上大学的重要前提。",
@@ -83472,6 +85662,10 @@
     ],
     "k": "use",
     "m": "“为…做准备”接 auf + Akk."
+  },
+  "die Vorfahrt": {
+    "text": "Wer von rechts kommt, hat Vorfahrt.",
+    "zh": "从右边来的车先行。"
   },
   "die Vorfreude": {
     "text": "Die Vorfreude auf die Sommerferien ist bei allen groß.",
@@ -83605,6 +85799,10 @@
     ],
     "k": "diff",
     "m": "Wand 室内墙；Mauer 砖石围墙"
+  },
+  "die Wanderung": {
+    "text": "Die Wanderung dauert ungefähr vier Stunden.",
+    "zh": "徒步大约要四个小时。"
   },
   "die Wandlung": {
     "text": "Die Stadt hat in zehn Jahren eine große Wandlung erlebt.",
@@ -83842,6 +86040,10 @@
     "k": "split",
     "m": "Wetter天气+Station站"
   },
+  "die Wettervorhersage": {
+    "text": "Nach der Wettervorhersage soll es morgen regnen.",
+    "zh": "据天气预报说，明天会下雨。"
+  },
   "die Wichtigkeit": {
     "text": "Niemand bezweifelt die Wichtigkeit einer gesunden Ernährung.",
     "zh": "没有人怀疑健康饮食的重要性。",
@@ -83872,7 +86074,16 @@
       ]
     ],
     "k": "diff",
-    "m": "wiederholen(重复)不可分；词重音在hol"
+    "m": "wiederholen(重复)不可分；词重音在hol",
+    "other": [
+      {
+        "for": [
+          "名. 重复；复习；重播（复数 -en）"
+        ],
+        "text": "Die Wiederholung der Sendung kommt um elf.",
+        "zh": "节目十一点重播。"
+      }
+    ]
   },
   "die Wiedervereinigung": {
     "text": "Am 3. Oktober feiert Deutschland die Wiedervereinigung.",
@@ -83985,6 +86196,10 @@
         "zh": "天上没有一片云。"
       }
     ]
+  },
+  "die Wolle": {
+    "text": "Der Pullover ist aus reiner Wolle.",
+    "zh": "这件毛衣是纯羊毛的。"
   },
   "die Wortart": {
     "text": "Bestimmen Sie bitte die Wortart der markierten Wörter.",
@@ -84142,7 +86357,24 @@
       ]
     ],
     "k": "split",
-    "m": "Zahn牙齿+Bürste刷子"
+    "m": "Zahn牙齿+Bürste刷子",
+    "other": [
+      {
+        "for": [
+          "名. 牙刷（复数 -n）"
+        ],
+        "text": "Ich habe meine Zahnbürste im Hotel vergessen.",
+        "zh": "我把牙刷忘在旅馆了。"
+      }
+    ]
+  },
+  "die Zahnpasta": {
+    "text": "Die Zahnpasta ist leer, wir brauchen neue.",
+    "zh": "牙膏用完了，我们得买新的。"
+  },
+  "die Zange": {
+    "text": "Mit der Zange bekommst du den Nagel raus.",
+    "zh": "用钳子你就能把钉子拔出来。"
   },
   "die Zeichnung": {
     "text": "Die Zeichnung an der Wand stammt von meinem Bruder.",
@@ -84290,6 +86522,10 @@
     ],
     "k": "spell",
     "m": "单 g 双 t：Zigarette"
+  },
+  "die Zinsen": {
+    "text": "Die Bank zahlt kaum noch Zinsen.",
+    "zh": "银行几乎不付利息了。"
   },
   "die Zitrone": {
     "text": "Möchten Sie Tee mit Zitrone?",
@@ -84461,6 +86697,10 @@
     "k": "use",
     "m": "动词zustimmen支配第三格"
   },
+  "die Zutaten": {
+    "text": "Haben wir alle Zutaten für den Kuchen?",
+    "zh": "做蛋糕的材料我们都有吗？"
+  },
   "die Zuzahlung": {
     "text": "Für dieses Medikament müssen Sie eine Zuzahlung leisten.",
     "zh": "这种药您需要自付一部分费用。",
@@ -84477,6 +86717,10 @@
     "k": "split",
     "m": "zu额外+Zahlung支付"
   },
+  "die Zweitsprache": {
+    "text": "Viele Kinder lernen Deutsch als Zweitsprache.",
+    "zh": "许多孩子把德语作为第二语言来学。"
+  },
   "die Zwiebel": {
     "text": "Beim Schneiden der Zwiebel muss ich immer weinen.",
     "zh": "切洋葱时我总是会流泪。",
@@ -84491,7 +86735,17 @@
       ]
     ],
     "k": "spell",
-    "m": "注意拼写Zwie-，ie读长音i"
+    "m": "注意拼写Zwie-，ie读长音i",
+    "other": [
+      {
+        "for": [
+          "名. 洋葱（复数 -n）"
+        ],
+        "text": "Beim Schneiden von Zwiebeln muss ich immer weinen.",
+        "zh": "切洋葱时我总会流眼泪。",
+        "form": "zwiebeln"
+      }
+    ]
   },
   "die Zwischenprüfung": {
     "text": "Nach vier Semestern müssen die Studenten eine Zwischenprüfung ablegen.",
@@ -84729,6 +86983,10 @@
     "text": "Nach reiflicher Überlegung hat er die Stelle angenommen.",
     "zh": "经过深思熟虑，他接受了这份工作。"
   },
+  "die Übernachtung": {
+    "text": "Eine Übernachtung mit Frühstück kostet 60 Euro.",
+    "zh": "住一晚含早餐 60 欧元。"
+  },
   "die Übernahme": {
     "text": "Die Übernahme der Firma ist für Mai geplant.",
     "zh": "公司的接管计划在五月进行。"
@@ -84755,7 +87013,16 @@
       ]
     ],
     "k": "split",
-    "m": "über上方+Schrift文字"
+    "m": "über上方+Schrift文字",
+    "other": [
+      {
+        "for": [
+          "名. 标题（复数 -en）"
+        ],
+        "text": "Lesen Sie zuerst nur die Überschrift.",
+        "zh": "请先只读标题。"
+      }
+    ]
   },
   "die Übersetzung": {
     "text": "Die chinesische Übersetzung des Romans ist sehr gut gelungen.",
@@ -84796,11 +87063,25 @@
       ]
     ],
     "k": "split",
-    "m": "über超出+Stunde小时"
+    "m": "über超出+Stunde小时",
+    "other": [
+      {
+        "for": [
+          "名. 加班（时间）（复数 -n）"
+        ],
+        "text": "Diese Woche habe ich fünf Überstunden gemacht.",
+        "zh": "这周我加了五个小时班。",
+        "form": "überstunden"
+      }
+    ]
   },
   "die Übertragung": {
     "text": "Die Übertragung des Konzerts beginnt um acht.",
     "zh": "音乐会的转播八点开始。"
+  },
+  "die Überweisung": {
+    "text": "Die Überweisung dauert einen Tag.",
+    "zh": "转账需要一天。"
   },
   "die Überzeugung": {
     "text": "Ich bin der festen Überzeugung, dass er recht hat.",
@@ -85073,7 +87354,17 @@
       ]
     ],
     "k": "use",
-    "m": "指打雷用es作主语，完成时用haben"
+    "m": "指打雷用es作主语，完成时用haben",
+    "other": [
+      {
+        "for": [
+          "动. 打雷；轰鸣"
+        ],
+        "text": "Es hat die ganze Nacht gedonnert.",
+        "zh": "打了一整夜的雷。",
+        "form": "gedonnert"
+      }
+    ]
   },
   "doppelt": {
     "text": "Wegen des Fehlers musste ich die Rechnung doppelt bezahlen.",
@@ -85336,6 +87627,10 @@
     ],
     "k": "use",
     "m": "dreißig+ste，按形容词变格"
+  },
+  "drin": {
+    "text": "Ist noch Milch im Kühlschrank drin?",
+    "zh": "冰箱里还有牛奶吗？"
   },
   "dringend": {
     "text": "Ich habe eine dringende Frage an Sie.",
@@ -85767,6 +88062,10 @@
     "k": "split",
     "m": "durch(通)+Blatt(书页)：翻页浏览"
   },
+  "durcheinander": {
+    "text": "Auf meinem Schreibtisch liegt alles durcheinander.",
+    "zh": "我书桌上的东西乱七八糟。"
+  },
   "durcheinander bringen": {
     "text": "Bitte bring meine Unterlagen nicht wieder durcheinander!",
     "zh": "请别再把我的文件弄乱了！",
@@ -85909,7 +88208,16 @@
       ]
     ],
     "k": "diff",
-    "m": "durstig渴；hungrig饿"
+    "m": "durstig渴；hungrig饿",
+    "other": [
+      {
+        "for": [
+          "形. 口渴的"
+        ],
+        "text": "Nach dem Sport bin ich immer durstig.",
+        "zh": "运动后我总是口渴。"
+      }
+    ]
   },
   "duschen": {
     "text": "Nach dem Sport dusche ich immer sofort.",
@@ -85936,6 +88244,10 @@
         "form": "dusche"
       }
     ]
+  },
+  "duzen": {
+    "text": "Wollen wir uns duzen? Ich heiße Anna.",
+    "zh": "我们互相称“你”吧？我叫安娜。"
   },
   "dynamisch": {
     "text": "Wir sind ein junges und dynamisches Team.",
@@ -86145,6 +88457,11 @@
         "zh": "这部电影真不错。"
       }
     ]
+  },
+  "eckig": {
+    "text": "Wir suchen einen eckigen Tisch, keinen runden.",
+    "zh": "我们想要一张方桌，不要圆的。",
+    "form": "eckigen"
   },
   "edel": {
     "text": "Zum Jubiläum servierte er einen edlen Wein.",
@@ -86472,7 +88789,17 @@
       ]
     ],
     "k": "diff",
-    "m": "eilen(用sein)赶往；sich beeilen赶紧"
+    "m": "eilen(用sein)赶往；sich beeilen赶紧",
+    "other": [
+      {
+        "for": [
+          "动. 赶快走；紧急（作「赶快走」时完成时用 sein）"
+        ],
+        "text": "Sie eilte zum Bahnhof.",
+        "zh": "她急忙赶往火车站。",
+        "form": "eilte"
+      }
+    ]
   },
   "eilig": {
     "text": "Er hatte es so eilig, dass er seinen Schlüssel vergaß.",
@@ -87768,6 +90095,11 @@
     "k": "use",
     "m": "可分；in接第四格"
   },
+  "einbrechen": {
+    "text": "Letzte Nacht haben Diebe bei uns eingebrochen.",
+    "zh": "昨天夜里我们家遭了贼。",
+    "form": "eingebrochen"
+  },
   "einbringen": {
     "text": "Sie möchte ihre eigenen Ideen in das Projekt einbringen.",
     "zh": "她想把自己的想法融入这个项目。",
@@ -87783,6 +90115,10 @@
     ],
     "k": "use",
     "m": "可分：brachte ein, eingebracht"
+  },
+  "eindeutig": {
+    "text": "Die Antwort war ganz eindeutig: Nein!",
+    "zh": "回答非常明确：不！"
   },
   "eine": {
     "text": "Auf dem Tisch liegt eine Orange für dich.",
@@ -88835,6 +91171,10 @@
     "k": "split",
     "m": "Einfluss影响+reich丰富"
   },
+  "einfügen": {
+    "text": "Hier kannst du ein Foto einfügen.",
+    "zh": "你可以在这里插入一张照片。"
+  },
   "einführen": {
     "text": "Die Schule führt nächstes Jahr ein neues Fach ein.",
     "zh": "学校明年将开设一门新课程。",
@@ -88920,6 +91260,11 @@
     ],
     "k": "split",
     "m": "含Heim家乡：本地的"
+  },
+  "einheitlich": {
+    "text": "Es gibt keine einheitlichen Preise.",
+    "zh": "没有统一的价格。",
+    "form": "einheitlichen"
   },
   "einhergehen": {
     "text": "Ein höheres Einkommen geht oft mit mehr Verantwortung einher.",
@@ -89641,6 +91986,10 @@
     "k": "diff",
     "m": "einwärts向内，反义auswärts向外/在外地"
   },
+  "einzahlen": {
+    "text": "Ich möchte 200 Euro auf mein Konto einzahlen.",
+    "zh": "我想往账户里存 200 欧元。"
+  },
   "einzeln": {
     "text": "Die Gläser werden einzeln in Papier verpackt.",
     "zh": "玻璃杯是一个一个用纸包装的。",
@@ -90060,7 +92409,17 @@
       ]
     ],
     "k": "diff",
-    "m": "endgültig最终的；反义vorläufig暂时的"
+    "m": "endgültig最终的；反义vorläufig暂时的",
+    "other": [
+      {
+        "for": [
+          "形. 最终的，彻底的"
+        ],
+        "text": "Das ist meine endgültige Entscheidung.",
+        "zh": "这是我最后的决定。",
+        "form": "endgültige"
+      }
+    ]
   },
   "endlich": {
     "text": "Nach drei Stunden Warten kam endlich der Bus.",
@@ -90297,6 +92656,11 @@
     "k": "split",
     "m": "entgegen相反+gesetzt放置的"
   },
+  "entgegenkommen": {
+    "text": "Auf dem Weg ist mir der Nachbar entgegengekommen.",
+    "zh": "邻居在路上迎面朝我走来。",
+    "form": "entgegengekommen"
+  },
   "entgehen": {
     "text": "Diese Chance wollte ich mir nicht entgehen lassen.",
     "zh": "我不想错过这次机会。",
@@ -90458,7 +92822,16 @@
       ]
     ],
     "k": "use",
-    "m": "entschlossen sein后接zu不定式"
+    "m": "entschlossen sein后接zu不定式",
+    "other": [
+      {
+        "for": [
+          "形. 坚决的，下定决心的"
+        ],
+        "text": "Sie ist fest entschlossen, den Job zu wechseln.",
+        "zh": "她下定决心要换工作。"
+      }
+    ]
   },
   "entschuldige mich": {
     "text": "Bitte entschuldige mich kurz, ich muss telefonieren.",
@@ -90527,7 +92900,16 @@
       ]
     ],
     "k": "diff",
-    "m": "entsorgen处理废物；versorgen供应"
+    "m": "entsorgen处理废物；versorgen供应",
+    "other": [
+      {
+        "for": [
+          "动. 处理掉（垃圾、废旧物品）"
+        ],
+        "text": "Wo kann ich alte Batterien entsorgen?",
+        "zh": "旧电池可以扔到哪里？"
+      }
+    ]
   },
   "entspannen": {
     "text": "Am Wochenende entspanne ich mich gern mit einem Buch.",
@@ -90559,7 +92941,16 @@
       ]
     ],
     "k": "diff",
-    "m": "entspannend令人放松；entspannt感到放松"
+    "m": "entspannend令人放松；entspannt感到放松",
+    "other": [
+      {
+        "for": [
+          "形. 使人放松的"
+        ],
+        "text": "Ein warmes Bad ist sehr entspannend.",
+        "zh": "洗个热水澡很放松。"
+      }
+    ]
   },
   "entspannt": {
     "text": "Nach dem Urlaub wirkt er viel entspannter als vorher.",
@@ -90656,6 +93047,14 @@
   "entweder": {
     "text": "Entweder heute oder morgen, du musst wählen.",
     "zh": "要么今天，要么明天，你得选一个。"
+  },
+  "entweder oder": {
+    "text": "Wir fahren entweder ans Meer oder in die Berge.",
+    "zh": "我们要么去海边，要么去山里。",
+    "form": [
+      "entweder",
+      "oder"
+    ]
   },
   "entweder...oder": {
     "text": "Wir fahren entweder mit dem Bus oder gehen zu Fuß.",
@@ -91185,6 +93584,11 @@
     "k": "spell",
     "m": "erdachte, hat erdacht"
   },
+  "ereignen": {
+    "text": "Der Unfall hat sich gestern Abend ereignet.",
+    "zh": "事故发生在昨天晚上。",
+    "form": "ereignet"
+  },
   "ereignisreich": {
     "text": "Wir haben eine sehr ereignisreiche Woche in Berlin verbracht.",
     "zh": "我们在柏林度过了非常充实多彩的一周。",
@@ -91310,6 +93714,10 @@
     "k": "split",
     "m": "Erfolg+reich(富有)；反义erfolglos"
   },
+  "erforderlich": {
+    "text": "Für den Kurs ist eine Anmeldung erforderlich.",
+    "zh": "上这门课需要报名。"
+  },
   "erfordern": {
     "text": "Diese schwierige Aufgabe erfordert viel Geduld und Konzentration.",
     "zh": "这项艰巨的任务需要很大的耐心和专注力。",
@@ -91324,7 +93732,17 @@
       ]
     ],
     "k": "use",
-    "m": "主语多为事物：某事需要…+Akk."
+    "m": "主语多为事物：某事需要…+Akk.",
+    "other": [
+      {
+        "for": [
+          "动. 需要，要求"
+        ],
+        "text": "Diese Arbeit erfordert viel Geduld.",
+        "zh": "这项工作需要很大的耐心。",
+        "form": "erfordert"
+      }
+    ]
   },
   "erforschen": {
     "text": "Wissenschaftler wollen die Tiefen des Ozeans genauer erforschen.",
@@ -91691,6 +94109,16 @@
     "k": "diff",
     "m": "erkunden实地探查；erkundigen打听"
   },
+  "erkundigen": {
+    "text": "Ich habe mich nach den Preisen erkundigt.",
+    "zh": "我打听了一下价格。",
+    "form": "erkundigt"
+  },
+  "erkälten": {
+    "text": "Zieh eine Jacke an, sonst erkältest du dich!",
+    "zh": "穿件外套，不然你会感冒的！",
+    "form": "erkältest"
+  },
   "erkälten sich": {
     "text": "Ohne Mütze wirst du dich bestimmt erkälten.",
     "zh": "不戴帽子你肯定会感冒的。",
@@ -92011,6 +94439,11 @@
     "k": "use",
     "m": "名词die Ernte(收成)"
   },
+  "ernähren": {
+    "text": "Er ernährt sich sehr gesund.",
+    "zh": "他吃得很健康。",
+    "form": "ernährt"
+  },
   "erobern": {
     "text": "Die Armee wollte die Stadt noch vor dem Winter erobern.",
     "zh": "军队想在入冬前攻占这座城市。",
@@ -92178,6 +94611,10 @@
     "k": "use",
     "m": "及物弱变化；不及物强变化用sein"
   },
+  "erschöpft": {
+    "text": "Nach der Arbeit bin ich total erschöpft.",
+    "zh": "下班后我累坏了。"
+  },
   "erschüttern": {
     "text": "Die Nachricht vom Unfall wird das ganze Dorf erschüttern.",
     "zh": "事故的消息将震动整个村庄。",
@@ -92206,7 +94643,16 @@
       ]
     ],
     "k": "use",
-    "m": "A durch B ersetzen：用B替换A"
+    "m": "A durch B ersetzen：用B替换A",
+    "other": [
+      {
+        "for": [
+          "动. 代替；赔偿"
+        ],
+        "text": "Kein Computer kann einen guten Lehrer ersetzen.",
+        "zh": "没有电脑能代替好老师。"
+      }
+    ]
   },
   "erst": {
     "text": "Meine kleine Schwester ist erst fünf Jahre alt.",
@@ -92329,6 +94775,10 @@
     "k": "use",
     "m": "序数词，按形容词词尾变化"
   },
+  "erstellen": {
+    "text": "Bitte erstellen Sie eine Liste mit allen Namen.",
+    "zh": "请制作一份所有人的名单。"
+  },
   "erster": {
     "text": "Heute ist mein erster Schultag.",
     "zh": "今天是我上学的第一天。"
@@ -92420,7 +94870,16 @@
       ]
     ],
     "k": "use",
-    "m": "也作动词：aus+Dat.产生于"
+    "m": "也作动词：aus+Dat.产生于",
+    "other": [
+      {
+        "for": [
+          "形. 成年的"
+        ],
+        "text": "Seine Kinder sind schon erwachsen.",
+        "zh": "他的孩子都已经成年了。"
+      }
+    ]
   },
   "erwachsen werden": {
     "text": "Manchmal möchte ich einfach nicht erwachsen werden und Verantwortung tragen.",
@@ -92553,7 +95012,17 @@
       ]
     ],
     "k": "diff",
-    "m": "erziehen育品行；ausbilden训技能"
+    "m": "erziehen育品行；ausbilden训技能",
+    "other": [
+      {
+        "for": [
+          "动. 教育，养育"
+        ],
+        "text": "Sie hat ihre drei Kinder allein erzogen.",
+        "zh": "她独自养大了三个孩子。",
+        "form": "erzogen"
+      }
+    ]
   },
   "erzielen": {
     "text": "Der Spieler hat zwei Tore erzielt.",
@@ -93530,7 +95999,16 @@
       ]
     ],
     "k": "use",
-    "m": "对某人公平：fair zu/gegenüber"
+    "m": "对某人公平：fair zu/gegenüber",
+    "other": [
+      {
+        "for": [
+          "形. 公平的"
+        ],
+        "text": "Das ist nicht fair! Ich war zuerst da.",
+        "zh": "这不公平！是我先来的。"
+      }
+    ]
   },
   "fallen": {
     "text": "Im Herbst fallen die bunten Blätter von den Bäumen.",
@@ -93791,6 +96269,10 @@
     "text": "Das Essen war fantastisch!",
     "zh": "饭菜好极了！"
   },
+  "farbig": {
+    "text": "Bitte drucken Sie das Bild farbig aus.",
+    "zh": "请把图片彩色打印出来。"
+  },
   "farbig machen": {
     "text": "Bunte Kissen können ein graues Zimmer schnell farbig machen.",
     "zh": "彩色靠垫能让灰暗的房间很快变得多彩。",
@@ -93904,7 +96386,16 @@
       ]
     ],
     "k": "split",
-    "m": "faul(懒)+-enzen；分词gefaulenzt"
+    "m": "faul(懒)+-enzen；分词gefaulenzt",
+    "other": [
+      {
+        "for": [
+          "动. 偷懒，什么也不干"
+        ],
+        "text": "Am Sonntag will ich nur faulenzen.",
+        "zh": "星期天我只想什么都不干。"
+      }
+    ]
   },
   "fegen": {
     "text": "Im Herbst muss ich jeden Morgen den Hof fegen.",
@@ -94249,6 +96740,19 @@
     ],
     "k": "use",
     "m": "可分：machte fest, festgemacht"
+  },
+  "festnehmen": {
+    "text": "Die Polizei hat zwei Männer festgenommen.",
+    "zh": "警察逮捕了两名男子。",
+    "form": "festgenommen"
+  },
+  "feststehen": {
+    "text": "Der Termin steht noch nicht fest.",
+    "zh": "日期还没定下来。",
+    "form": [
+      "steht",
+      "fest"
+    ]
   },
   "feststellen": {
     "text": "Der Arzt konnte bei der Untersuchung keine Verletzungen feststellen.",
@@ -95087,6 +97591,10 @@
     "k": "spell",
     "m": "形容词小写；语言名Französisch大写"
   },
+  "frech": {
+    "text": "Sei nicht so frech zu deiner Oma!",
+    "zh": "别对奶奶这么没礼貌！"
+  },
   "frei": {
     "text": "Entschuldigung, ist der Platz neben Ihnen noch frei?",
     "zh": "打扰一下，您旁边的座位还空着吗？",
@@ -95278,7 +97786,17 @@
       ]
     ],
     "k": "diff",
-    "m": "动物用 fressen，人用 essen"
+    "m": "动物用 fressen，人用 essen",
+    "other": [
+      {
+        "for": [
+          "动. （动物）吃（现在时 e 变 i）"
+        ],
+        "text": "Was frisst deine Katze am liebsten?",
+        "zh": "你的猫最喜欢吃什么？",
+        "form": "frisst"
+      }
+    ]
   },
   "freudig": {
     "text": "Die Kinder begrüßten ihre Großeltern mit freudigen Gesichtern.",
@@ -95385,7 +97903,17 @@
       ]
     ],
     "k": "use",
-    "m": "强变化：fror, gefroren"
+    "m": "强变化：fror, gefroren",
+    "other": [
+      {
+        "for": [
+          "动. 感到冷；结冰（作「结冰」时完成时用 sein）"
+        ],
+        "text": "Mach bitte das Fenster zu, ich friere.",
+        "zh": "请把窗户关上，我冷。",
+        "form": "friere"
+      }
+    ]
   },
   "frisch": {
     "text": "Der Bäcker verkauft jeden Morgen frisches Brot.",
@@ -96165,7 +98693,16 @@
       ]
     ],
     "k": "diff",
-    "m": "füttern 喂；fressen 指动物吃"
+    "m": "füttern 喂；fressen 指动物吃",
+    "other": [
+      {
+        "for": [
+          "动. 喂"
+        ],
+        "text": "Bitte die Tiere nicht füttern!",
+        "zh": "请勿喂食动物！"
+      }
+    ]
   },
   "fütterte": {
     "text": "Meine Oma fütterte jeden Morgen die Hühner im Hof.",
@@ -96547,7 +99084,16 @@
       ]
     ],
     "k": "diff",
-    "m": "gebrauchen 使用；brauchen 需要"
+    "m": "gebrauchen 使用；brauchen 需要",
+    "other": [
+      {
+        "for": [
+          "动. 使用"
+        ],
+        "text": "Das alte Fahrrad kann ich gut gebrauchen.",
+        "zh": "这辆旧自行车我正好用得上。"
+      }
+    ]
   },
   "gebraucht": {
     "text": "Er hat sich ein gebrauchtes Auto gekauft.",
@@ -96712,7 +99258,16 @@
       ]
     ],
     "k": "use",
-    "m": "搭配 für+四格或 zu+三格"
+    "m": "搭配 für+四格或 zu+三格",
+    "other": [
+      {
+        "for": [
+          "形. 合适的，适合的"
+        ],
+        "text": "Dieser Film ist für Kinder nicht geeignet.",
+        "zh": "这部电影不适合儿童。"
+      }
+    ]
   },
   "geeignet für": {
     "text": "Dieser Film ist nicht für kleine Kinder geeignet.",
@@ -97318,7 +99873,16 @@
       ]
     ],
     "k": "split",
-    "m": "ge+heim(家)：原指家中私密的"
+    "m": "ge+heim(家)：原指家中私密的",
+    "other": [
+      {
+        "for": [
+          "形. 秘密的"
+        ],
+        "text": "Das Passwort muss geheim bleiben.",
+        "zh": "密码必须保密。"
+      }
+    ]
   },
   "geheimnisvoll": {
     "text": "Im Wald stand ein altes, geheimnisvoll wirkendes Haus.",
@@ -97912,7 +100476,17 @@
       ]
     ],
     "k": "use",
-    "m": "gilt–galt–gegolten；als后名词用第一格"
+    "m": "gilt–galt–gegolten；als后名词用第一格",
+    "other": [
+      {
+        "for": [
+          "动. 有效；被视为（als）（现在时 e 变 i）"
+        ],
+        "text": "Die Fahrkarte gilt nur heute.",
+        "zh": "这张车票只在今天有效。",
+        "form": "gilt"
+      }
+    ]
   },
   "geläutet": {
     "text": "Die Kirchenglocken haben pünktlich um zwölf Uhr geläutet.",
@@ -98135,6 +100709,11 @@
     ],
     "k": "use",
     "m": "同级比较用wie，不用als"
+  },
+  "genehmigen": {
+    "text": "Der Chef hat meinen Urlaub genehmigt.",
+    "zh": "老板批准了我的休假。",
+    "form": "genehmigt"
   },
   "generell": {
     "text": "Ich esse generell wenig Fleisch.",
@@ -99047,6 +101626,10 @@
     "k": "spell",
     "m": "spalten分词是gespalten，非-et"
   },
+  "gespannt": {
+    "text": "Ich bin schon sehr gespannt auf das Ergebnis.",
+    "zh": "我很期待结果。"
+  },
   "gesponnen": {
     "text": "Die Spinne hat über Nacht ein großes Netz gesponnen.",
     "zh": "蜘蛛一夜之间织了一张大网。",
@@ -99426,6 +102009,14 @@
     ],
     "k": "diff",
     "m": "反义：zusammen一起"
+  },
+  "getrennt leben": {
+    "text": "Meine Eltern leben seit einem Jahr getrennt.",
+    "zh": "我父母分居一年了。",
+    "form": [
+      "leben",
+      "getrennt"
+    ]
   },
   "getreten": {
     "text": "Er ist aus Versehen in eine tiefe Pfütze getreten.",
@@ -100007,7 +102598,16 @@
       ]
     ],
     "k": "spell",
-    "m": "gießen, goss, gegossen"
+    "m": "gießen, goss, gegossen",
+    "other": [
+      {
+        "for": [
+          "动. 浇（花）；倒，灌"
+        ],
+        "text": "Kannst du im Urlaub meine Blumen gießen?",
+        "zh": "我度假时你能帮我浇花吗？"
+      }
+    ]
   },
   "giftig": {
     "text": "Vorsicht, diese roten Beeren sind für Kinder sehr giftig!",
@@ -100023,7 +102623,16 @@
       ]
     ],
     "k": "split",
-    "m": "Gift（毒）+ -ig；Gift不是礼物"
+    "m": "Gift（毒）+ -ig；Gift不是礼物",
+    "other": [
+      {
+        "for": [
+          "形. 有毒的"
+        ],
+        "text": "Diese Pilze sind giftig.",
+        "zh": "这些蘑菇有毒。"
+      }
+    ]
   },
   "ging": {
     "text": "Nach dem Essen ging er noch eine Runde spazieren.",
@@ -100113,6 +102722,10 @@
         "zh": "我马上来！"
       }
     ]
+  },
+  "gleichberechtigt": {
+    "text": "Männer und Frauen sind gleichberechtigt.",
+    "zh": "男女平等。"
   },
   "gleichermaßen": {
     "text": "Die neue Regelung betrifft Mieter und Vermieter gleichermaßen.",
@@ -100511,7 +103124,16 @@
       ]
     ],
     "k": "use",
-    "m": "不变格，一般作副词或表语"
+    "m": "不变格，一般作副词或表语",
+    "other": [
+      {
+        "for": [
+          "形. 免费的"
+        ],
+        "text": "Der Eintritt ist heute gratis.",
+        "zh": "今天免费入场。"
+      }
+    ]
   },
   "gratulieren": {
     "text": "Ich gratuliere dir herzlich zur bestandenen Prüfung!",
@@ -101299,6 +103921,11 @@
     "k": "use",
     "m": "haben 的 ihr 现在时变位"
   },
+  "hageln": {
+    "text": "Gestern hat es stark gehagelt.",
+    "zh": "昨天下了很大的冰雹。",
+    "form": "gehagelt"
+  },
   "halb": {
     "text": "Die Flasche ist nur noch halb voll.",
     "zh": "瓶子里只剩一半了。",
@@ -101340,6 +103967,10 @@
     "k": "use",
     "m": "halb sechs 是5:30，不是6:30"
   },
+  "halbtags": {
+    "text": "Seit das Baby da ist, arbeitet sie nur halbtags.",
+    "zh": "有了宝宝以后，她只上半天班。"
+  },
   "hallo": {
     "text": "Hallo, ich bin Lisa und komme aus Berlin.",
     "zh": "你好，我叫丽莎，来自柏林。",
@@ -101359,6 +103990,10 @@
   "halt": {
     "text": "Das ist halt so.",
     "zh": "反正就是这样。"
+  },
+  "haltbar": {
+    "text": "Die Milch ist noch drei Tage haltbar.",
+    "zh": "牛奶还能放三天。"
   },
   "halte Ausschau": {
     "text": "Ich halte Ausschau nach einem freien Parkplatz.",
@@ -101413,6 +104048,14 @@
         "text": "Der Bus hält hier nicht.",
         "zh": "公交车不停这一站。",
         "form": "hält"
+      },
+      {
+        "for": [
+          "动. 认为（für +A）；拿着，握住；停下（现在时 a 变 ä）"
+        ],
+        "text": "Ich halte das für keine gute Idee.",
+        "zh": "我认为这不是个好主意。",
+        "form": "halte"
       }
     ]
   },
@@ -101567,7 +104210,17 @@
       ]
     ],
     "k": "spell",
-    "m": "hassen 恨，短a；勿混 hasten（赶）"
+    "m": "hassen 恨，短a；勿混 hasten（赶）",
+    "other": [
+      {
+        "for": [
+          "动. 恨，讨厌"
+        ],
+        "text": "Ich hasse es, früh aufzustehen.",
+        "zh": "我讨厌早起。",
+        "form": "hasse"
+      }
+    ]
   },
   "hast": {
     "text": "Hast du heute Abend ein bisschen Zeit für mich?",
@@ -101803,7 +104456,16 @@
       ]
     ],
     "k": "use",
-    "m": "表“回家”方向，常作可分前缀"
+    "m": "表“回家”方向，常作可分前缀",
+    "other": [
+      {
+        "for": [
+          "副. 回家"
+        ],
+        "text": "Es ist spät, wir gehen jetzt heim.",
+        "zh": "很晚了，我们现在回家。"
+      }
+    ]
   },
   "heimatlos": {
     "text": "Durch den Krieg wurden Tausende Menschen plötzlich heimatlos.",
@@ -101874,6 +104536,10 @@
         "开朗的性情"
       ]
     ]
+  },
+  "heizen": {
+    "text": "Im Oktober fangen wir an zu heizen.",
+    "zh": "我们从十月开始供暖。"
   },
   "heiß": {
     "text": "Vorsicht, die Suppe ist noch sehr heiß!",
@@ -102338,6 +105004,11 @@
     ],
     "k": "use",
     "m": "可分；stand herum, herumgestanden"
+  },
+  "herunterfahren": {
+    "text": "Vergiss nicht, den Computer herunterzufahren.",
+    "zh": "别忘了关电脑。",
+    "form": "herunterzufahren"
   },
   "herunterladen": {
     "text": "Du kannst die App kostenlos aus dem Internet herunterladen.",
@@ -102936,6 +105607,10 @@
     "k": "use",
     "m": "复数第三格，名词加 -n"
   },
+  "hinterher": {
+    "text": "Erst das Essen, hinterher gibt es Kuchen.",
+    "zh": "先吃饭，之后有蛋糕。"
+  },
   "hinterlassen": {
     "text": "Bitte hinterlassen Sie eine Nachricht.",
     "zh": "请留言。"
@@ -103128,6 +105803,11 @@
     ],
     "k": "use",
     "m": "可分：hob hoch, hochgehoben"
+  },
+  "hochladen": {
+    "text": "Hast du die Fotos schon hochgeladen?",
+    "zh": "你把照片上传了吗？",
+    "form": "hochgeladen"
   },
   "hochschätzen": {
     "text": "Wir schätzen seine ehrliche Meinung und Erfahrung sehr hoch.",
@@ -103369,7 +106049,20 @@
       ]
     ],
     "k": "diff",
-    "m": "口语常说 Ich habe Hunger"
+    "m": "口语常说 Ich habe Hunger",
+    "other": [
+      {
+        "for": [
+          "形. 饥饿的"
+        ],
+        "text": "Seid ihr auch so hungrig?",
+        "zh": "你们也这么饿吗？"
+      }
+    ]
+  },
+  "hupen": {
+    "text": "Hör auf zu hupen, der Fahrer sieht dich doch!",
+    "zh": "别按喇叭了，司机看见你了！"
   },
   "husten": {
     "text": "Er musste die ganze Nacht husten und konnte kaum schlafen.",
@@ -103570,7 +106263,16 @@
       ]
     ],
     "k": "split",
-    "m": "Hof 宫廷 + lich：合宫廷礼仪"
+    "m": "Hof 宫廷 + lich：合宫廷礼仪",
+    "other": [
+      {
+        "for": [
+          "形. 有礼貌的"
+        ],
+        "text": "Er hat sehr höflich gefragt.",
+        "zh": "他问得很有礼貌。"
+      }
+    ]
   },
   "hölzern": {
     "text": "Eine hölzerne Brücke führt über den kleinen Bach.",
@@ -104199,6 +106901,10 @@
     ],
     "k": "spell",
     "m": "名词 Ernst 大写，形容词 ernst 小写"
+  },
+  "im Freien": {
+    "text": "Bei gutem Wetter essen wir im Freien.",
+    "zh": "天气好的时候我们在户外吃饭。"
   },
   "im Gebäude": {
     "text": "Das Rauchen ist im Gebäude und auf den Fluren verboten.",
@@ -105736,6 +108442,10 @@
     "text": "Der Aufsatz ist inhaltlich sehr gut.",
     "zh": "这篇作文内容很好。"
   },
+  "inklusive": {
+    "text": "Das Zimmer kostet 80 Euro inklusive Frühstück.",
+    "zh": "房间 80 欧元，含早餐。"
+  },
   "innen": {
     "text": "Die Kirche ist innen noch schöner als außen.",
     "zh": "教堂里面比外面还漂亮。"
@@ -105866,6 +108576,11 @@
     "text": "Ich muss das Programm neu installieren.",
     "zh": "我得重新安装这个程序。"
   },
+  "integrieren": {
+    "text": "Sie hat sich schnell in die Klasse integriert.",
+    "zh": "她很快融入了班级。",
+    "form": "integriert"
+  },
   "intellektuell": {
     "text": "Das ist eine intellektuelle Aufgabe.",
     "zh": "这是一项脑力任务。",
@@ -105979,6 +108694,10 @@
     ],
     "k": "diff",
     "m": "动词接 für+Akk."
+  },
+  "interessiert": {
+    "text": "Ich bin sehr an der Wohnung interessiert.",
+    "zh": "我对这套房子很感兴趣。"
   },
   "interkulturell": {
     "text": "Interkulturelle Erfahrungen sind heute in vielen Berufen sehr gefragt.",
@@ -106203,6 +108922,11 @@
     "k": "diff",
     "m": "irisch 爱尔兰的；irre 疯狂的"
   },
+  "irren": {
+    "text": "Entschuldigung, da habe ich mich wohl geirrt.",
+    "zh": "对不起，看来是我弄错了。",
+    "form": "geirrt"
+  },
   "irrtümlich gehalten für": {
     "text": "Er wurde am Bahnhof irrtümlich für einen Dieb gehalten.",
     "zh": "他在火车站被误当成了小偷。",
@@ -106341,6 +109065,14 @@
   "je": {
     "text": "Je mehr ich lese, desto mehr weiß ich.",
     "zh": "我读得越多，知道得就越多。"
+  },
+  "je desto": {
+    "text": "Je länger ich warte, desto nervöser werde ich.",
+    "zh": "我等得越久，就越紧张。",
+    "form": [
+      "je",
+      "desto"
+    ]
   },
   "je eher desto lieber": {
     "text": "Wann ich Urlaub brauche? Je eher, desto lieber!",
@@ -106528,6 +109260,10 @@
     "k": "spell",
     "m": "副词jederzeit连写"
   },
+  "jedes Mal": {
+    "text": "Er kommt jedes Mal zu spät.",
+    "zh": "他每次都迟到。"
+  },
   "jedoch": {
     "text": "Das Hotel war schön, jedoch ziemlich weit vom Strand entfernt.",
     "zh": "酒店很漂亮，不过离海滩相当远。",
@@ -106574,7 +109310,16 @@
       ]
     ],
     "k": "diff",
-    "m": "jemals曾经；niemals从不"
+    "m": "jemals曾经；niemals从不",
+    "other": [
+      {
+        "for": [
+          "副. 曾经；有朝一日"
+        ],
+        "text": "Hast du jemals so etwas Schönes gesehen?",
+        "zh": "你见过这么美的东西吗？"
+      }
+    ]
   },
   "jemand": {
     "text": "Jemand hat seinen Regenschirm im Büro vergessen.",
@@ -107142,6 +109887,16 @@
     "k": "use",
     "m": "口语词，也指“累坏了”"
   },
+  "kaputtgehen": {
+    "text": "Mein Fernseher ist gestern kaputtgegangen.",
+    "zh": "我的电视昨天坏了。",
+    "form": "kaputtgegangen"
+  },
+  "kaputtmachen": {
+    "text": "Wer hat die Vase kaputtgemacht?",
+    "zh": "谁把花瓶弄坏了？",
+    "form": "kaputtgemacht"
+  },
   "karren": {
     "text": "Die Arbeiter karren den ganzen Tag Steine zur Baustelle.",
     "zh": "工人们整天用车把石头运到工地。",
@@ -107577,7 +110332,16 @@
       ]
     ],
     "k": "use",
-    "m": "口语，无词尾变化；die Klasse为班级"
+    "m": "口语，无词尾变化；die Klasse为班级",
+    "other": [
+      {
+        "for": [
+          "形. 很棒的（词尾不变；口语）"
+        ],
+        "text": "Das Konzert gestern war klasse!",
+        "zh": "昨天的音乐会太棒了！"
+      }
+    ]
   },
   "klassifizieren": {
     "text": "Forscher klassifizieren die Tiere nach ihren Merkmalen.",
@@ -107728,7 +110492,17 @@
       ]
     ],
     "k": "diff",
-    "m": "klingeln铃响；klingen听起来"
+    "m": "klingeln铃响；klingen听起来",
+    "other": [
+      {
+        "for": [
+          "动. （铃）响；按门铃"
+        ],
+        "text": "Es hat geklingelt. Machst du auf?",
+        "zh": "门铃响了。你去开门吗？",
+        "form": "geklingelt"
+      }
+    ]
   },
   "klingen": {
     "text": "Deine Idee für das Wochenende klingt wirklich gut.",
@@ -108286,6 +111060,10 @@
       ]
     ]
   },
+  "konsumieren": {
+    "text": "In den Ferien konsumieren Kinder mehr Medien.",
+    "zh": "假期里孩子们花更多时间看媒体内容。"
+  },
   "kontinuierlich": {
     "text": "Die Zahl der Besucher steigt kontinuierlich.",
     "zh": "参观人数持续上升。"
@@ -108370,6 +111148,15 @@
         "Unterlagen kopieren",
         "复印资料"
       ]
+    ],
+    "other": [
+      {
+        "for": [
+          "动. 复印；复制"
+        ],
+        "text": "Können Sie mir diese Seite kopieren?",
+        "zh": "您能帮我复印这一页吗？"
+      }
     ]
   },
   "korrekt": {
@@ -109385,6 +112172,11 @@
     "k": "use",
     "m": "fahren变音：du fährst, er fährt"
   },
+  "langweilen": {
+    "text": "Ohne meine Freunde langweile ich mich.",
+    "zh": "没有朋友在，我觉得很无聊。",
+    "form": "langweile"
+  },
   "langweilig": {
     "text": "Der Film war so langweilig, dass ich eingeschlafen bin.",
     "zh": "那部电影太无聊了，我都睡着了。",
@@ -109689,6 +112481,15 @@
         "ein leckeres Essen",
         "美味的饭菜"
       ]
+    ],
+    "other": [
+      {
+        "for": [
+          "形. 好吃的"
+        ],
+        "text": "Die Suppe ist wirklich lecker!",
+        "zh": "这汤真好喝！"
+      }
     ]
   },
   "ledig": {
@@ -110785,6 +113586,14 @@
     "k": "diff",
     "m": "lose松的、散装的；los脱开、开始"
   },
+  "losfahren": {
+    "text": "Wann fahren wir morgen los?",
+    "zh": "我们明天几点出发？",
+    "form": [
+      "fahren",
+      "los"
+    ]
+  },
   "losgehen": {
     "text": "Beeil dich, der Film geht gleich los!",
     "zh": "快点，电影马上开始了！",
@@ -111094,7 +113903,16 @@
       ]
     ],
     "k": "use",
-    "m": "本义瘦，引申为微薄、贫乏"
+    "m": "本义瘦，引申为微薄、贫乏",
+    "other": [
+      {
+        "for": [
+          "形. 瘦的；低脂的"
+        ],
+        "text": "Die Katze ist sehr mager, sie braucht Futter.",
+        "zh": "这只猫很瘦，需要吃东西。"
+      }
+    ]
   },
   "mahlen": {
     "text": "Jeden Morgen mahle ich frischen Kaffee für das Frühstück.",
@@ -111724,6 +114542,10 @@
     "k": "use",
     "m": "不变格代词，指与我同类的人"
   },
+  "meinetwegen": {
+    "text": "Meinetwegen können wir auch zu Hause bleiben.",
+    "zh": "我无所谓，我们待在家里也行。"
+  },
   "meinte": {
     "text": "Der Arzt meinte, ich solle mehr Sport treiben.",
     "zh": "医生说我应该多运动。",
@@ -112004,6 +114826,15 @@
         "eine milde Strafe",
         "从轻处罚"
       ]
+    ],
+    "other": [
+      {
+        "for": [
+          "形. 温和的；（味道）清淡的"
+        ],
+        "text": "Der Winter war dieses Jahr sehr mild.",
+        "zh": "今年冬天很暖和。"
+      }
     ]
   },
   "militärisch": {
@@ -112106,6 +114937,10 @@
         "矿物质"
       ]
     ]
+  },
+  "minimal": {
+    "text": "Der Unterschied ist minimal.",
+    "zh": "差别极小。"
   },
   "mir": {
     "text": "Kannst du mir bitte kurz beim Tragen helfen?",
@@ -112660,6 +115495,15 @@
         "mittlerweile üblich",
         "现在很常见"
       ]
+    ],
+    "other": [
+      {
+        "for": [
+          "副. 现在（已经），在此期间"
+        ],
+        "text": "Er war neu, aber mittlerweile kennt er alle.",
+        "zh": "他当初是新来的，不过现在谁都认识了。"
+      }
     ]
   },
   "mittwochs": {
@@ -112935,7 +115779,16 @@
       ]
     ],
     "k": "split",
-    "m": "Mut勇气+-ig"
+    "m": "Mut勇气+-ig",
+    "other": [
+      {
+        "for": [
+          "形. 勇敢的"
+        ],
+        "text": "Das war sehr mutig von dir!",
+        "zh": "你真勇敢！"
+      }
+    ]
   },
   "muttersprachlich": {
     "text": "Der Unterricht wird ausschließlich von muttersprachlichen Lehrkräften gehalten.",
@@ -113037,6 +115890,11 @@
     ],
     "k": "spell",
     "m": "Möbel→möblieren，e脱落"
+  },
+  "möbliert": {
+    "text": "Ich suche ein möbliertes Zimmer.",
+    "zh": "我在找一间带家具的房间。",
+    "form": "möbliertes"
   },
   "möchten": {
     "text": "Ich möchte am Wochenende gern meine Großeltern besuchen.",
@@ -113144,6 +116002,10 @@
     ],
     "k": "split",
     "m": "möglich可能的+-erweise构成副词"
+  },
+  "möglichst": {
+    "text": "Antworten Sie bitte möglichst schnell.",
+    "zh": "请尽快回复。"
   },
   "müde": {
     "text": "Nach der langen Reise waren die Kinder sehr müde.",
@@ -113636,7 +116498,16 @@
       ]
     ],
     "k": "use",
-    "m": "可分强变化：schlägt nach"
+    "m": "可分强变化：schlägt nach",
+    "other": [
+      {
+        "for": [
+          "动. 查（词典、资料）（可分；现在时 a 变 ä）"
+        ],
+        "text": "Das Wort kenne ich nicht, ich muss es nachschlagen.",
+        "zh": "这个词我不认识，得查一下。"
+      }
+    ]
   },
   "nachts": {
     "text": "Nachts ist es in diesem Viertel sehr ruhig.",
@@ -114195,7 +117066,16 @@
       ]
     ],
     "k": "use",
-    "m": "意近vor Kurzem，指过去"
+    "m": "意近vor Kurzem，指过去",
+    "other": [
+      {
+        "for": [
+          "副. 前不久，前几天"
+        ],
+        "text": "Ich habe neulich deinen Bruder getroffen.",
+        "zh": "我前几天遇到了你哥哥。"
+      }
+    ]
   },
   "neun": {
     "text": "In unserem Kurs sind nur neun Teilnehmer.",
@@ -114794,6 +117674,10 @@
       }
     ]
   },
+  "nirgendwo": {
+    "text": "Ich kann meinen Schlüssel nirgendwo finden.",
+    "zh": "我哪儿都找不到我的钥匙。"
+  },
   "noch": {
     "text": "Es ist schon spät, aber er arbeitet noch im Büro.",
     "zh": "已经很晚了，可他还在办公室工作。",
@@ -114882,6 +117766,10 @@
     ],
     "k": "use",
     "m": "可表“再来一些”或“还有件事”"
+  },
+  "noch mal": {
+    "text": "Können Sie das bitte noch mal sagen?",
+    "zh": "您能再说一遍吗？"
   },
   "noch nicht": {
     "text": "Ich habe den neuen Film noch nicht gesehen.",
@@ -115261,7 +118149,17 @@
       ]
     ],
     "k": "diff",
-    "m": "nähen缝；nähern使靠近"
+    "m": "nähen缝；nähern使靠近",
+    "other": [
+      {
+        "for": [
+          "动. 缝，缝制"
+        ],
+        "text": "Meine Oma hat das Kleid selbst genäht.",
+        "zh": "这条裙子是我奶奶亲手缝的。",
+        "form": "genäht"
+      }
+    ]
   },
   "nähern": {
     "text": "Der Zug nähert sich dem Bahnhof.",
@@ -115330,7 +118228,17 @@
       ]
     ],
     "k": "diff",
-    "m": "nützen/nutzen同义，北德多用nutzen"
+    "m": "nützen/nutzen同义，北德多用nutzen",
+    "other": [
+      {
+        "for": [
+          "动. 有用，有帮助（+D）"
+        ],
+        "text": "Der Regenschirm nützt mir bei diesem Wind nichts.",
+        "zh": "风这么大，伞对我没用。",
+        "form": "nützt"
+      }
+    ]
   },
   "nützlich": {
     "text": "Dieses Wörterbuch ist für Anfänger wirklich sehr nützlich.",
@@ -116024,7 +118932,16 @@
       ]
     ],
     "k": "diff",
-    "m": "original原版的，originell新颖独特的"
+    "m": "original原版的，originell新颖独特的",
+    "other": [
+      {
+        "for": [
+          "形. 原来的，正宗的"
+        ],
+        "text": "Das ist eine original italienische Pizza.",
+        "zh": "这是正宗的意大利披萨。"
+      }
+    ]
   },
   "ostdeutsch": {
     "text": "Leipzig ist eine ostdeutsche Stadt.",
@@ -116160,6 +119077,10 @@
       }
     ]
   },
+  "passiv": {
+    "text": "Er sitzt nur da und ist völlig passiv.",
+    "zh": "他只是坐在那里，非常消极。"
+  },
   "patriotisch": {
     "text": "Beim Fußballspiel sangen die Fans patriotische Lieder.",
     "zh": "足球比赛时球迷们唱起了爱国歌曲。",
@@ -116173,6 +119094,10 @@
         "有爱国心"
       ]
     ]
+  },
+  "pauschal": {
+    "text": "Die Reise kostet pauschal 500 Euro.",
+    "zh": "旅行费用全包 500 欧元。"
   },
   "pausieren": {
     "text": "Wegen seiner Verletzung muss der Spieler mehrere Wochen pausieren.",
@@ -116236,7 +119161,16 @@
       ]
     ],
     "k": "diff",
-    "m": "多指公务员；一般职工常说in Rente"
+    "m": "多指公务员；一般职工常说in Rente",
+    "other": [
+      {
+        "for": [
+          "形. 退休的"
+        ],
+        "text": "Mein Nachbar ist seit einem Jahr pensioniert.",
+        "zh": "我的邻居退休一年了。"
+      }
+    ]
   },
   "per": {
     "text": "Wir schicken Ihnen die Rechnung per E-Mail zu.",
@@ -116300,7 +119234,17 @@
       ]
     ],
     "k": "diff",
-    "m": "pflanzen种植，die Pflanze植物"
+    "m": "pflanzen种植，die Pflanze植物",
+    "other": [
+      {
+        "for": [
+          "动. 种植"
+        ],
+        "text": "Wir haben einen Baum im Garten gepflanzt.",
+        "zh": "我们在花园里种了一棵树。",
+        "form": "gepflanzt"
+      }
+    ]
   },
   "pflegen": {
     "text": "Wir pflegen seit Jahren gute Beziehungen zu unseren Nachbarn.",
@@ -116608,7 +119552,16 @@
       ]
     ],
     "k": "use",
-    "m": "受某人欢迎用bei+第三格"
+    "m": "受某人欢迎用bei+第三格",
+    "other": [
+      {
+        "for": [
+          "形. 受欢迎的，流行的"
+        ],
+        "text": "Fußball ist in Deutschland sehr populär.",
+        "zh": "足球在德国很受欢迎。"
+      }
+    ]
   },
   "positiv": {
     "text": "Sie hat eine sehr positive Einstellung zum Leben.",
@@ -116792,7 +119745,16 @@
       ]
     ],
     "k": "use",
-    "m": "作定语不加词尾：ein prima Plan"
+    "m": "作定语不加词尾：ein prima Plan",
+    "other": [
+      {
+        "for": [
+          "形. 很棒的（词尾不变；口语）"
+        ],
+        "text": "Das hast du prima gemacht!",
+        "zh": "你做得真棒！"
+      }
+    ]
   },
   "prinzipiell": {
     "text": "Ich fahre prinzipiell nicht mit dem Taxi.",
@@ -116990,6 +119952,10 @@
     ],
     "k": "use",
     "m": "口语还可表“果然、偏偏”"
+  },
+  "prost": {
+    "text": "Prost! Auf deine Gesundheit!",
+    "zh": "干杯！祝你健康！"
   },
   "protestieren": {
     "text": "Tausende Menschen protestieren heute gegen die neuen Gesetze.",
@@ -117268,7 +120234,17 @@
       ]
     ],
     "k": "use",
-    "m": "过去分词rasiert，不加ge-"
+    "m": "过去分词rasiert，不加ge-",
+    "other": [
+      {
+        "for": [
+          "动. （sich）刮胡子；剃"
+        ],
+        "text": "Mein Vater rasiert sich jeden Morgen.",
+        "zh": "我爸爸每天早上刮胡子。",
+        "form": "rasiert"
+      }
+    ]
   },
   "raten": {
     "text": "Rate mal, wen ich heute in der Stadt getroffen habe!",
@@ -117318,6 +120294,10 @@
         "zh": "这里不能抽烟。"
       }
     ]
+  },
+  "rauf": {
+    "text": "Komm schnell rauf, das Essen ist fertig!",
+    "zh": "快上来，饭好了！"
   },
   "raus": {
     "text": "Die Katze will raus.",
@@ -117716,6 +120696,11 @@
     "k": "split",
     "m": "Regel 规则 + -mäßig 按照"
   },
+  "regeln": {
+    "text": "Keine Sorge, ich regle das.",
+    "zh": "别担心，这事我来处理。",
+    "form": "regle"
+  },
   "regieren": {
     "text": "Die Partei regiert das Land seit acht Jahren.",
     "zh": "该党已经执政八年。",
@@ -117925,7 +120910,16 @@
       ]
     ],
     "k": "use",
-    "m": "reif für + Akk. 时机成熟、该…了"
+    "m": "reif für + Akk. 时机成熟、该…了",
+    "other": [
+      {
+        "for": [
+          "形. 成熟的"
+        ],
+        "text": "Die Bananen sind noch nicht reif.",
+        "zh": "香蕉还没熟。"
+      }
+    ]
   },
   "reifen": {
     "text": "Die Tomaten reifen schnell in der warmen Sonne.",
@@ -118417,7 +121411,17 @@
       ]
     ],
     "k": "use",
-    "m": "也可表示“粗暴的、未加工的”"
+    "m": "也可表示“粗暴的、未加工的”",
+    "other": [
+      {
+        "for": [
+          "形. 生的，未煮过的"
+        ],
+        "text": "Sushi ist mit rohem Fisch.",
+        "zh": "寿司里有生鱼。",
+        "form": "rohem"
+      }
+    ]
   },
   "rollen": {
     "text": "Der Ball rollt langsam über die Straße.",
@@ -118811,7 +121815,16 @@
       ]
     ],
     "k": "diff",
-    "m": "rückwärts向后↔vorwärts向前"
+    "m": "rückwärts向后↔vorwärts向前",
+    "other": [
+      {
+        "for": [
+          "副. 向后，倒着"
+        ],
+        "text": "Sie müssen hier rückwärts einparken.",
+        "zh": "您得在这里倒车入位。"
+      }
+    ]
   },
   "rühren": {
     "text": "Den Teig muss man fünf Minuten rühren.",
@@ -118895,6 +121908,10 @@
     "k": "use",
     "m": "sehen过去式；第二分词gesehen"
   },
+  "salzig": {
+    "text": "Die Pommes sind mir zu salzig.",
+    "zh": "这薯条对我来说太咸了。"
+  },
   "sammeln": {
     "text": "Die Kinder sammeln bunte Blätter im Park.",
     "zh": "孩子们在公园里收集彩色的树叶。",
@@ -118968,6 +121985,10 @@
     ],
     "k": "use",
     "m": "sinken过去式；完成时用sein"
+  },
+  "satt": {
+    "text": "Danke, ich bin schon satt.",
+    "zh": "谢谢，我已经饱了。"
   },
   "satt haben": {
     "text": "Ich habe das schlechte Wetter wirklich satt.",
@@ -119168,7 +122189,17 @@
       ]
     ],
     "k": "use",
-    "m": "支配第三格：jm./etw. schaden"
+    "m": "支配第三格：jm./etw. schaden",
+    "other": [
+      {
+        "for": [
+          "动. 有害于，损害（+D）"
+        ],
+        "text": "Rauchen schadet der Gesundheit.",
+        "zh": "吸烟有害健康。",
+        "form": "schadet"
+      }
+    ]
   },
   "schaffen": {
     "text": "Der Künstler will etwas völlig Neues schaffen.",
@@ -119450,6 +122481,10 @@
     "zh": "他父母离婚了。",
     "form": "geschieden"
   },
+  "scheiden lassen": {
+    "text": "Meine Nachbarn haben sich scheiden lassen.",
+    "zh": "我的邻居离婚了。"
+  },
   "scheinbar": {
     "text": "Die Zeit vergeht scheinbar langsamer.",
     "zh": "时间好像过得慢了。"
@@ -119573,7 +122608,16 @@
       ]
     ],
     "k": "spell",
-    "m": "也写chic，但变格时用schick-"
+    "m": "也写chic，但变格时用schick-",
+    "other": [
+      {
+        "for": [
+          "形. 时髦的，漂亮的"
+        ],
+        "text": "Du siehst heute aber schick aus!",
+        "zh": "你今天真时髦！"
+      }
+    ]
   },
   "schicken": {
     "text": "Ich schicke dir die Fotos heute Abend per E-Mail.",
@@ -120236,6 +123280,11 @@
     ],
     "k": "split",
     "m": "Schmerz(疼痛)+-haft"
+  },
+  "schminken": {
+    "text": "Sie schminkt sich nur für Partys.",
+    "zh": "她只在参加聚会时化妆。",
+    "form": "schminkt"
   },
   "schmutzig": {
     "text": "Bitte stell die schmutzigen Teller direkt in die Spülmaschine.",
@@ -120938,7 +123987,17 @@
       ]
     ],
     "k": "diff",
-    "m": "schwitzen 出汗；schwätzen 闲聊"
+    "m": "schwitzen 出汗；schwätzen 闲聊",
+    "other": [
+      {
+        "for": [
+          "动. 出汗"
+        ],
+        "text": "Bei dieser Hitze schwitze ich sehr.",
+        "zh": "这么热，我出好多汗。",
+        "form": "schwitze"
+      }
+    ]
   },
   "schwor": {
     "text": "Er schwor, niemals wieder eine Zigarette anzurühren.",
@@ -121593,6 +124652,13 @@
         ],
         "text": "Ich wohne seit zwei Jahren hier.",
         "zh": "我在这里住了两年了。"
+      },
+      {
+        "for": [
+          "连. 自从……以来；介. 自从（+D）"
+        ],
+        "text": "Seit er Sport macht, schläft er besser.",
+        "zh": "自从他开始运动，睡得好多了。"
       }
     ]
   },
@@ -121871,6 +124937,11 @@
         "form": "gesenkt"
       }
     ]
+  },
+  "senkrecht": {
+    "text": "Zeichnen Sie eine senkrechte Linie.",
+    "zh": "请画一条垂直线。",
+    "form": "senkrechte"
   },
   "servieren": {
     "text": "Der Kellner serviert uns zuerst eine heiße Suppe.",
@@ -123434,6 +126505,15 @@
       ]
     ]
   },
+  "siegen": {
+    "text": "Unsere Mannschaft hat drei zu eins gesiegt.",
+    "zh": "我们队三比一获胜。",
+    "form": "gesiegt"
+  },
+  "siezen": {
+    "text": "Im Büro siezen wir uns noch.",
+    "zh": "在办公室我们还是互相称“您”。"
+  },
   "signalisieren": {
     "text": "Mit einem Nicken signalisierte er mir seine Zustimmung.",
     "zh": "他点了点头，向我示意他同意。",
@@ -123518,6 +126598,10 @@
     ],
     "k": "use",
     "m": "sank–gesunken，完成时用 sein"
+  },
+  "sinnlos": {
+    "text": "Es ist sinnlos, länger zu warten.",
+    "zh": "再等下去没有意义。"
   },
   "sinnvoll": {
     "text": "Es ist sinnvoll, jeden Tag ein paar Wörter zu wiederholen.",
@@ -124171,6 +127255,10 @@
     "k": "use",
     "m": "过去分词 sortiert，不加 ge-"
   },
+  "soviel": {
+    "text": "Soviel ich weiß, kommt sie morgen zurück.",
+    "zh": "据我所知，她明天回来。"
+  },
   "soweit": {
     "text": "Soweit ich weiß, kommt er aus Bern.",
     "zh": "据我所知，他来自伯尔尼。"
@@ -124215,6 +127303,14 @@
   "sowohl": {
     "text": "Sie spricht sowohl Englisch als auch Chinesisch.",
     "zh": "她既会说英语，又会说汉语。"
+  },
+  "sowohl als auch": {
+    "text": "Sie spricht sowohl Deutsch als auch Chinesisch.",
+    "zh": "她既会说德语，也会说汉语。",
+    "form": [
+      "sowohl",
+      "als auch"
+    ]
   },
   "sowohl...als auch": {
     "text": "Sie spricht sowohl Deutsch als auch Chinesisch fließend.",
@@ -124388,7 +127484,16 @@
       ]
     ],
     "k": "use",
-    "m": "sparsam mit + Dat. umgehen 节约用"
+    "m": "sparsam mit + Dat. umgehen 节约用",
+    "other": [
+      {
+        "for": [
+          "形. 节俭的；省油的，省电的"
+        ],
+        "text": "Meine Großeltern leben sehr sparsam.",
+        "zh": "我祖父母生活很节俭。"
+      }
+    ]
   },
   "spazieren": {
     "text": "Nach dem Essen spazieren wir oft durch den Park.",
@@ -124573,7 +127678,16 @@
       ]
     ],
     "k": "diff",
-    "m": "spitz尖的；口语spitze意为“棒”"
+    "m": "spitz尖的；口语spitze意为“棒”",
+    "other": [
+      {
+        "for": [
+          "形. 尖的"
+        ],
+        "text": "Vorsicht, die Schere ist sehr spitz!",
+        "zh": "小心，这剪刀很尖！"
+      }
+    ]
   },
   "spontan": {
     "text": "Wir sind spontan ans Meer gefahren.",
@@ -124796,6 +127910,11 @@
     ],
     "k": "use",
     "m": "反义 frühestens（最早）"
+  },
+  "spülen": {
+    "text": "Wer spült heute das Geschirr?",
+    "zh": "今天谁洗碗？",
+    "form": "spült"
   },
   "spürbar": {
     "text": "Es ist spürbar kälter geworden.",
@@ -125136,6 +128255,10 @@
     "k": "split",
     "m": "Staub（灰尘）+ -ig"
   },
+  "staubsaugen": {
+    "text": "Ich muss heute noch staubsaugen.",
+    "zh": "我今天还得吸尘。"
+  },
   "stechen": {
     "text": "Pass auf, die Nadel kann dich stechen.",
     "zh": "小心，针会扎到你。",
@@ -125150,7 +128273,17 @@
       ]
     ],
     "k": "spell",
-    "m": "sticht, stach, gestochen"
+    "m": "sticht, stach, gestochen",
+    "other": [
+      {
+        "for": [
+          "动. 刺；（蚊虫）叮（现在时 e 变 i）"
+        ],
+        "text": "Mich hat eine Mücke gestochen.",
+        "zh": "我被蚊子叮了。",
+        "form": "gestochen"
+      }
+    ]
   },
   "stechen (Insekt)": {
     "text": "Gestern hat mich eine Wespe in den Arm gestochen.",
@@ -125241,6 +128374,11 @@
         "form": "steht"
       }
     ]
+  },
+  "stehen bleiben": {
+    "text": "Die Uhr ist stehen geblieben.",
+    "zh": "表停了。",
+    "form": "stehen geblieben"
   },
   "stehen für": {
     "text": "Die Farbe Grün steht oft für Hoffnung.",
@@ -125551,6 +128689,11 @@
     "k": "use",
     "m": "-ieren动词的过去分词不加ge-"
   },
+  "stinken": {
+    "text": "Hier stinkt es nach Fisch.",
+    "zh": "这里有股鱼腥味。",
+    "form": "stinkt"
+  },
   "stolz": {
     "text": "Die Eltern sind sehr stolz auf ihre Tochter.",
     "zh": "父母为女儿感到非常自豪。",
@@ -125648,6 +128791,10 @@
     "k": "use",
     "m": "表偶遇/遭遇：ist auf+Akk.gestoßen"
   },
+  "strafbar": {
+    "text": "Fahren ohne Führerschein ist strafbar.",
+    "zh": "无证驾驶要受法律处罚。"
+  },
   "strahlen": {
     "text": "Die Sonne strahlt vom blauen Himmel.",
     "zh": "太阳在蓝天上闪耀。",
@@ -125695,6 +128842,10 @@
   "streichen": {
     "text": "Wir wollen die Küche gelb streichen.",
     "zh": "我们想把厨房刷成黄色。"
+  },
+  "streiken": {
+    "text": "Die Busfahrer streiken heute.",
+    "zh": "公交司机今天罢工。"
   },
   "streiten": {
     "text": "Die Kinder streiten schon wieder.",
@@ -125887,6 +129038,10 @@
         "form": "studiert"
       }
     ]
+  },
+  "stumm": {
+    "text": "Er saß stumm am Tisch.",
+    "zh": "他默默地坐在桌边。"
   },
   "stumpf": {
     "text": "Mit diesem stumpfen Messer kann man kein Brot schneiden.",
@@ -126261,6 +129416,10 @@
     "zh": "所有座位都坐满了。",
     "form": "sämtliche"
   },
+  "süchtig": {
+    "text": "Mein Bruder ist süchtig nach Schokolade.",
+    "zh": "我弟弟吃巧克力上瘾。"
+  },
   "südlich": {
     "text": "Im südlichen Teil des Landes ist es deutlich wärmer.",
     "zh": "该国南部明显更暖和。",
@@ -126345,6 +129504,10 @@
         "含糖饮料"
       ]
     ]
+  },
+  "tanken": {
+    "text": "Wir müssen noch tanken, bevor wir losfahren.",
+    "zh": "出发前我们还得加油。"
   },
   "tanzen": {
     "text": "Wir haben die ganze Nacht auf der Hochzeit getanzt.",
@@ -126467,7 +129630,16 @@
       ]
     ],
     "k": "use",
-    "m": "除“聋”外，也指肢体麻木"
+    "m": "除“聋”外，也指肢体麻木",
+    "other": [
+      {
+        "for": [
+          "形. 聋的；麻木的"
+        ],
+        "text": "Sie müssen laut sprechen, er ist fast taub.",
+        "zh": "您得大声说，他几乎聋了。"
+      }
+    ]
   },
   "tauchen": {
     "text": "Im Urlaub möchte ich im Roten Meer tauchen.",
@@ -126823,6 +129995,10 @@
     "k": "use",
     "m": "颜色名词为中性：das Blau"
   },
+  "tippen": {
+    "text": "Ich kann mit zehn Fingern tippen.",
+    "zh": "我会用十个手指打字。"
+  },
   "tippen auf der Maschine": {
     "text": "Sie kann sehr schnell auf der Maschine tippen.",
     "zh": "她打字机打得很快。",
@@ -126853,7 +130029,16 @@
       ]
     ],
     "k": "use",
-    "m": "常接gegenüber + Dat."
+    "m": "常接gegenüber + Dat.",
+    "other": [
+      {
+        "for": [
+          "形. 宽容的"
+        ],
+        "text": "Meine Eltern sind sehr tolerant.",
+        "zh": "我父母很宽容。"
+      }
+    ]
   },
   "toll": {
     "text": "Deine Idee für die Party finde ich wirklich toll!",
@@ -127319,6 +130504,11 @@
     ],
     "k": "use",
     "m": "das Wetter中性；bei + Dat."
+  },
+  "trocknen": {
+    "text": "Bei Sonne trocknet die Wäsche schnell.",
+    "zh": "有太阳时衣服干得快。",
+    "form": "trocknet"
   },
   "trommeln": {
     "text": "Der Regen trommelt die ganze Nacht gegen das Fenster.",
@@ -127838,7 +131028,25 @@
       ]
     ],
     "k": "use",
-    "m": "不定式逻辑主语通常同主句主语"
+    "m": "不定式逻辑主语通常同主句主语",
+    "other": [
+      {
+        "for": [
+          "连. 为了（两部分分开用）"
+        ],
+        "text": "Ich spare Geld, um ein Fahrrad zu kaufen.",
+        "zh": "我存钱是为了买自行车。",
+        "form": [
+          "um",
+          "zu"
+        ]
+      }
+    ]
+  },
+  "umarmen": {
+    "text": "Zum Abschied haben sie sich umarmt.",
+    "zh": "告别时他们互相拥抱。",
+    "form": "umarmt"
   },
   "umblättern": {
     "text": "Bitte blättern Sie um und lesen Sie weiter.",
@@ -128163,7 +131371,16 @@
       ]
     ],
     "k": "use",
-    "m": "两义：免费；白费"
+    "m": "两义：免费；白费",
+    "other": [
+      {
+        "for": [
+          "副. 免费；白白地，徒劳"
+        ],
+        "text": "Der Eintritt ist heute umsonst.",
+        "zh": "今天免费入场。"
+      }
+    ]
   },
   "umsteigen": {
     "text": "In Frankfurt müssen wir in den ICE umsteigen.",
@@ -128224,7 +131441,16 @@
       ]
     ],
     "k": "use",
-    "m": "A gegen B umtauschen 以A换B"
+    "m": "A gegen B umtauschen 以A换B",
+    "other": [
+      {
+        "for": [
+          "动. 换（货）；兑换（可分）"
+        ],
+        "text": "Kann ich die Schuhe umtauschen, wenn sie nicht passen?",
+        "zh": "鞋不合脚的话可以换吗？"
+      }
+    ]
   },
   "umweltbewusst": {
     "text": "Umweltbewusste Menschen fahren oft mit dem Fahrrad zur Arbeit.",
@@ -128300,6 +131526,13 @@
           "ziehen",
           "um"
         ]
+      },
+      {
+        "for": [
+          "动. （sich）换衣服；搬家（可分；作「搬家」时完成时用 sein）"
+        ],
+        "text": "Ich muss mich noch schnell umziehen.",
+        "zh": "我还得赶快换件衣服。"
       }
     ]
   },
@@ -128548,6 +131781,10 @@
   "unendlich": {
     "text": "Das Universum ist unendlich groß.",
     "zh": "宇宙无限大。"
+  },
+  "unentschieden": {
+    "text": "Das Spiel endete unentschieden.",
+    "zh": "比赛以平局结束。"
   },
   "unerwartet": {
     "text": "Gestern bekamen wir ganz unerwartet Besuch von alten Freunden.",
@@ -129498,7 +132735,16 @@
       ]
     ],
     "k": "use",
-    "m": "不可分：unterließ, unterlassen"
+    "m": "不可分：unterließ, unterlassen",
+    "other": [
+      {
+        "for": [
+          "动. 不做，停止做（不可分；现在时 a 变 ä）"
+        ],
+        "text": "Bitte unterlassen Sie das Rauchen!",
+        "zh": "请不要吸烟！"
+      }
+    ]
   },
   "unternehmen": {
     "text": "Am Sonntag unternimmt die Familie einen Ausflug ins Grüne.",
@@ -129880,7 +133126,22 @@
       ]
     ],
     "k": "diff",
-    "m": "vegetarisch可含蛋奶；vegan纯素"
+    "m": "vegetarisch可含蛋奶；vegan纯素",
+    "other": [
+      {
+        "for": [
+          "形. 素食的"
+        ],
+        "text": "Haben Sie auch vegetarische Gerichte?",
+        "zh": "你们也有素菜吗？",
+        "form": "vegetarische"
+      }
+    ]
+  },
+  "verabreden": {
+    "text": "Ich habe mich für heute Abend mit Lena verabredet.",
+    "zh": "我今晚和莱娜约好了。",
+    "form": "verabredet"
   },
   "verabredet": {
     "text": "Ich bin heute mit Paul verabredet.",
@@ -130108,7 +133369,17 @@
       ]
     ],
     "k": "diff",
-    "m": "指消耗；gebrauchen指使用"
+    "m": "指消耗；gebrauchen指使用",
+    "other": [
+      {
+        "for": [
+          "动. 消耗，用掉"
+        ],
+        "text": "Das neue Auto verbraucht weniger Benzin.",
+        "zh": "新车耗油更少。",
+        "form": "verbraucht"
+      }
+    ]
   },
   "verbrecherisch": {
     "text": "Das Gericht verurteilte die verbrecherischen Methoden der Bande.",
@@ -130749,6 +134020,14 @@
       }
     ]
   },
+  "vergnügen": {
+    "text": "Die Kinder vergnügen sich im Schwimmbad.",
+    "zh": "孩子们在游泳池里玩得高兴。"
+  },
+  "vergnügt": {
+    "text": "Sie kam vergnügt nach Hause.",
+    "zh": "她高高兴兴地回了家。"
+  },
   "vergossen": {
     "text": "In diesem Krieg wurde sehr viel Blut vergossen.",
     "zh": "这场战争中血流成河。",
@@ -131094,7 +134373,16 @@
       ]
     ],
     "k": "use",
-    "m": "爱上谁：in+Akk."
+    "m": "爱上谁：in+Akk.",
+    "other": [
+      {
+        "for": [
+          "形. 恋爱中的，爱上的（in +A）"
+        ],
+        "text": "Mein Bruder ist verliebt in seine Kollegin.",
+        "zh": "我哥哥爱上了他的同事。"
+      }
+    ]
   },
   "verliebt sein (in)": {
     "text": "Paul ist schon lange in seine Nachbarin verliebt.",
@@ -131389,6 +134677,10 @@
     "k": "use",
     "m": "形容词直接作副词，无需加词尾"
   },
+  "verpacken": {
+    "text": "Können Sie das bitte als Geschenk verpacken?",
+    "zh": "您能把它包成礼物吗？"
+  },
   "verpassen": {
     "text": "Beeil dich, sonst verpassen wir noch den letzten Bus!",
     "zh": "快点，不然我们要错过末班车了！",
@@ -131415,6 +134707,11 @@
       }
     ]
   },
+  "verpflegen": {
+    "text": "Im Hotel werden wir gut verpflegt.",
+    "zh": "旅馆里的饭菜供应很好。",
+    "form": "verpflegt"
+  },
   "verpflichten": {
     "text": "Der Vertrag verpflichtet den Mieter zur pünktlichen Zahlung.",
     "zh": "合同规定租户有义务按时付款。",
@@ -131430,6 +134727,10 @@
     ],
     "k": "use",
     "m": "jmdn. zu + Dat.；名词die Pflicht"
+  },
+  "verpflichtet": {
+    "text": "Sie sind verpflichtet, Ihren Ausweis zu zeigen.",
+    "zh": "您有义务出示证件。"
   },
   "verraten": {
     "text": "Verrate mir bitte dein Geheimnis!",
@@ -131708,7 +135009,16 @@
       ]
     ],
     "k": "split",
-    "m": "ver+Schmutz（污垢）→弄脏"
+    "m": "ver+Schmutz（污垢）→弄脏",
+    "other": [
+      {
+        "for": [
+          "动. 弄脏，污染"
+        ],
+        "text": "Autos verschmutzen die Luft.",
+        "zh": "汽车污染空气。"
+      }
+    ]
   },
   "verschreiben": {
     "text": "Der Arzt verschreibt mir ein Mittel gegen den Husten.",
@@ -131724,7 +135034,17 @@
       ]
     ],
     "k": "diff",
-    "m": "开处方；sich verschreiben指笔误"
+    "m": "开处方；sich verschreiben指笔误",
+    "other": [
+      {
+        "for": [
+          "动. 开（药）；（sich）写错"
+        ],
+        "text": "Der Arzt hat mir Tabletten verschrieben.",
+        "zh": "医生给我开了药片。",
+        "form": "verschrieben"
+      }
+    ]
   },
   "verschwenden": {
     "text": "Wir sollten kein Wasser und keine Energie verschwenden.",
@@ -132103,7 +135423,16 @@
       ]
     ],
     "k": "use",
-    "m": "可接第四格或zu不定式"
+    "m": "可接第四格或zu不定式",
+    "other": [
+      {
+        "for": [
+          "动. 错过，耽误"
+        ],
+        "text": "Beeil dich, sonst versäumen wir den Bus!",
+        "zh": "快点，不然我们要错过公交车了！"
+      }
+    ]
   },
   "verteidigen": {
     "text": "Der Anwalt verteidigt den Angeklagten vor Gericht.",
@@ -132183,7 +135512,16 @@
       ]
     ],
     "k": "use",
-    "m": "信任某人用第三格；依靠用auf+四格"
+    "m": "信任某人用第三格；依靠用auf+四格",
+    "other": [
+      {
+        "for": [
+          "动. 信任（+D）"
+        ],
+        "text": "Du kannst mir vertrauen.",
+        "zh": "你可以相信我。"
+      }
+    ]
   },
   "vertrauensvoll": {
     "text": "Wir arbeiten seit Jahren vertrauensvoll mit dieser Firma zusammen.",
@@ -132351,7 +135689,21 @@
       ]
     ],
     "k": "use",
-    "m": "与…有亲缘：mit+三格"
+    "m": "与…有亲缘：mit+三格",
+    "other": [
+      {
+        "for": [
+          "形. 有亲戚关系的（mit +D）"
+        ],
+        "text": "Sind Sie mit Herrn Berger verwandt?",
+        "zh": "您和贝格尔先生是亲戚吗？"
+      }
+    ]
+  },
+  "verwechseln": {
+    "text": "Ich habe dich mit deinem Bruder verwechselt.",
+    "zh": "我把你错认成你哥哥了。",
+    "form": "verwechselt"
   },
   "verweigern": {
     "text": "Der Zeuge verweigerte vor Gericht die Aussage.",
@@ -132608,7 +135960,16 @@
       ]
     ],
     "k": "use",
-    "m": "人用三格，事用四格"
+    "m": "人用三格，事用四格",
+    "other": [
+      {
+        "for": [
+          "动. 原谅（+D）"
+        ],
+        "text": "Bitte verzeihen Sie mir den Fehler!",
+        "zh": "请原谅我的错误！"
+      }
+    ]
   },
   "verzichten": {
     "text": "Ich verzichte heute auf den Nachtisch.",
@@ -133484,6 +136845,10 @@
       ]
     ]
   },
+  "voneinander": {
+    "text": "Wir können viel voneinander lernen.",
+    "zh": "我们可以互相学到很多。"
+  },
   "voneinander abhängig": {
     "text": "In der globalen Wirtschaft sind viele Länder voneinander abhängig.",
     "zh": "在全球经济中，许多国家相互依存。",
@@ -133555,7 +136920,16 @@
       ]
     ],
     "k": "spell",
-    "m": "分写 vor allem，缩写 v. a."
+    "m": "分写 vor allem，缩写 v. a.",
+    "other": [
+      {
+        "for": [
+          "副. 尤其，首先"
+        ],
+        "text": "Ich esse gern Obst, vor allem Äpfel.",
+        "zh": "我喜欢吃水果，尤其是苹果。"
+      }
+    ]
   },
   "vor dem Gebäude": {
     "text": "Wir treffen uns um acht Uhr vor dem Gebäude.",
@@ -133682,6 +137056,10 @@
       "setzt",
       "voraus"
     ]
+  },
+  "voraussichtlich": {
+    "text": "Der Zug kommt voraussichtlich zehn Minuten später an.",
+    "zh": "火车预计晚到十分钟。"
   },
   "vorbei": {
     "text": "Der Sommer ist leider schon wieder vorbei.",
@@ -134072,6 +137450,13 @@
         ],
         "k": "use",
         "m": "想象：sich（第三格）+ 第四格"
+      },
+      {
+        "for": [
+          "动. （sich）想象；介绍（可分）"
+        ],
+        "text": "Ein Leben ohne Musik kann ich mir nicht vorstellen.",
+        "zh": "没有音乐的生活我无法想象。"
       }
     ]
   },
@@ -134192,6 +137577,10 @@
     "k": "split",
     "m": "voll(满)+-ig，变音：völlig"
   },
+  "waagerecht": {
+    "text": "Das Regal hängt nicht ganz waagerecht.",
+    "zh": "架子挂得不太平。"
+  },
   "wach": {
     "text": "Das Baby war die halbe Nacht hellwach und unruhig.",
     "zh": "宝宝半宿都毫无睡意，烦躁不安。",
@@ -134296,6 +137685,10 @@
     ],
     "k": "use",
     "m": "wagen + zu不定式：敢于做"
+  },
+  "wahnsinnig": {
+    "text": "Der Film war wahnsinnig spannend.",
+    "zh": "这部电影紧张刺激极了。"
   },
   "wahr": {
     "text": "Die Geschichte klingt seltsam, aber sie ist wirklich wahr.",
@@ -134929,6 +138322,14 @@
     "k": "use",
     "m": "“既不…也不”，不再加 nicht"
   },
+  "weder noch": {
+    "text": "Er isst weder Fleisch noch Fisch.",
+    "zh": "他既不吃肉也不吃鱼。",
+    "form": [
+      "weder",
+      "noch"
+    ]
+  },
   "weg": {
     "text": "Als ich zurückkam, war mein Fahrrad plötzlich weg.",
     "zh": "我回来时，自行车突然不见了。",
@@ -135268,6 +138669,11 @@
     ],
     "k": "diff",
     "m": "erweichen 较书面，也指打动人心"
+  },
+  "weigern": {
+    "text": "Mein Sohn weigert sich, Gemüse zu essen.",
+    "zh": "我儿子不肯吃蔬菜。",
+    "form": "weigert"
   },
   "weil": {
     "text": "Ich bleibe heute zu Hause, weil ich stark erkältet bin.",
@@ -136137,7 +139543,16 @@
       ]
     ],
     "k": "split",
-    "m": "Wert价值+-los无；反义wertvoll"
+    "m": "Wert价值+-los无；反义wertvoll",
+    "other": [
+      {
+        "for": [
+          "形. 没有价值的"
+        ],
+        "text": "Ohne Unterschrift ist das Papier wertlos.",
+        "zh": "没有签名，这张纸就没有价值。"
+      }
+    ]
   },
   "wertvoll": {
     "text": "Deine Hilfe war für uns sehr wertvoll.",
@@ -136258,7 +139673,17 @@
       ]
     ],
     "k": "use",
-    "m": "auf+Akk.押注，um+Akk.表赌注"
+    "m": "auf+Akk.押注，um+Akk.表赌注",
+    "other": [
+      {
+        "for": [
+          "动. 打赌（um +A）"
+        ],
+        "text": "Ich wette, dass er wieder zu spät kommt.",
+        "zh": "我打赌他又会迟到。",
+        "form": "wette"
+      }
+    ]
   },
   "wettete": {
     "text": "Er wettete zehn Euro darauf, dass seine Mannschaft gewinnt.",
@@ -137157,6 +140582,14 @@
     "k": "use",
     "m": "wollen过去时：ihr wolltet"
   },
+  "worum": {
+    "text": "Worum geht es in dem Buch?",
+    "zh": "这本书讲的是什么？"
+  },
+  "worüber": {
+    "text": "Worüber lacht ihr denn?",
+    "zh": "你们在笑什么呢？"
+  },
   "wuchs": {
     "text": "Er wuchs in einem kleinen Dorf in Bayern auf.",
     "zh": "他在巴伐利亚的一个小村庄长大。",
@@ -137836,6 +141269,10 @@
     "text": "Das passt mir zeitlich leider nicht.",
     "zh": "很遗憾，这个时间我不合适。"
   },
+  "zelten": {
+    "text": "Im Sommer zelten wir oft am See.",
+    "zh": "夏天我们常在湖边露营。"
+  },
   "zentral": {
     "text": "Unser Hotel liegt sehr zentral in der Altstadt.",
     "zh": "我们的酒店位于老城区，地段非常中心。",
@@ -138351,7 +141788,20 @@
       ]
     ],
     "k": "use",
-    "m": "可分：bereitet zu，分词 zubereitet"
+    "m": "可分：bereitet zu，分词 zubereitet",
+    "other": [
+      {
+        "for": [
+          "动. 做（饭菜），准备（可分）"
+        ],
+        "text": "Mein Mann bereitet das Abendessen zu.",
+        "zh": "我丈夫在准备晚饭。",
+        "form": [
+          "bereitet",
+          "zu"
+        ]
+      }
+    ]
   },
   "zudecken": {
     "text": "Die Mutter deckt das schlafende Kind vorsichtig zu.",
@@ -138831,7 +142281,20 @@
       ]
     ],
     "k": "use",
-    "m": "搭配 mit + Dat.；完成时用 sein"
+    "m": "搭配 mit + Dat.；完成时用 sein",
+    "other": [
+      {
+        "for": [
+          "动. 应付得了，处得来（mit +D；可分；完成时用 sein）"
+        ],
+        "text": "Kommst du mit dem neuen Handy zurecht?",
+        "zh": "新手机你用得惯吗？",
+        "form": [
+          "kommst",
+          "zurecht"
+        ]
+      }
+    ]
   },
   "zurzeit": {
     "text": "Herr Klein ist zurzeit im Urlaub.",
@@ -139292,6 +142755,10 @@
     "k": "diff",
     "m": "zählen数数；zahlen付款"
   },
+  "zuschauen": {
+    "text": "Darf ich dir beim Kochen zuschauen?",
+    "zh": "我可以看你做饭吗？"
+  },
   "zusehen": {
     "text": "Willst du mitspielen oder nur zusehen?",
     "zh": "你想一起玩，还是只看着？"
@@ -139550,7 +143017,17 @@
       ]
     ],
     "k": "use",
-    "m": "an+Dat.；从句前可用daran"
+    "m": "an+Dat.；从句前可用daran",
+    "other": [
+      {
+        "for": [
+          "动. 怀疑（an +D）"
+        ],
+        "text": "Ich zweifle nicht daran, dass du es schaffst.",
+        "zh": "我不怀疑你能做到。",
+        "form": "zweifle"
+      }
+    ]
   },
   "zweimal": {
     "text": "Ich gehe zweimal pro Woche ins Schwimmbad.",
@@ -140269,6 +143746,10 @@
       }
     ]
   },
+  "ängstlich": {
+    "text": "Unser Hund ist sehr ängstlich.",
+    "zh": "我们家的狗很胆小。"
+  },
   "ärgerlich": {
     "text": "Es ist wirklich ärgerlich, dass der Zug schon wieder ausfällt.",
     "zh": "火车又停运了，真让人恼火。",
@@ -140283,7 +143764,16 @@
       ]
     ],
     "k": "use",
-    "m": "可指恼人或生气；对人用auf+Akk."
+    "m": "可指恼人或生气；对人用auf+Akk.",
+    "other": [
+      {
+        "for": [
+          "形. 恼火的，令人生气的"
+        ],
+        "text": "Es ist wirklich ärgerlich, dass der Zug ausfällt.",
+        "zh": "火车停运了，真让人恼火。"
+      }
+    ]
   },
   "ärgern": {
     "text": "Ärgere dich nicht!",
@@ -140340,6 +143830,10 @@
         "form": "äußere"
       }
     ]
+  },
+  "äußerlich": {
+    "text": "Äußerlich sind die Brüder sehr verschieden.",
+    "zh": "这两兄弟外表差别很大。"
   },
   "äußern": {
     "text": "Jeder darf im Unterricht offen seine Meinung äußern.",
@@ -140424,6 +143918,10 @@
     ],
     "k": "spell",
     "m": "现在时加e：er öffnet"
+  },
+  "öfter": {
+    "text": "Wir sollten uns öfter treffen.",
+    "zh": "我们应该多见见面。"
   },
   "ökologisch": {
     "text": "Der Bauer arbeitet ökologisch.",
@@ -140647,6 +144145,10 @@
     ],
     "k": "use",
     "m": "可分：stimmt … überein"
+  },
+  "überfahren": {
+    "text": "Er hat fast eine Katze überfahren.",
+    "zh": "他差点轧到一只猫。"
   },
   "überfließen": {
     "text": "Pass auf, sonst fließt die Badewanne gleich über!",
@@ -140976,7 +144478,16 @@
       ]
     ],
     "k": "split",
-    "m": "über(越过)+quer(横向)"
+    "m": "über(越过)+quer(横向)",
+    "other": [
+      {
+        "for": [
+          "动. 横穿，穿过（不可分）"
+        ],
+        "text": "Überqueren Sie die Straße nur bei Grün!",
+        "zh": "绿灯时才能过马路！"
+      }
+    ]
   },
   "überraschen": {
     "text": "Mit diesem Geschenk wollte er seine Frau überraschen.",
@@ -141038,7 +144549,17 @@
       ]
     ],
     "k": "diff",
-    "m": "überreden 劝动；überzeugen 使信服"
+    "m": "überreden 劝动；überzeugen 使信服",
+    "other": [
+      {
+        "for": [
+          "动. 说服，劝说（zu +D；不可分）"
+        ],
+        "text": "Sie hat mich zu dem Ausflug überredet.",
+        "zh": "她说服我去郊游。",
+        "form": "überredet"
+      }
+    ]
   },
   "überschwemmt": {
     "text": "Nach dem starken Regen war der ganze Keller überschwemmt.",
@@ -141125,6 +144646,11 @@
   "übertragen": {
     "text": "Das Spiel wird live im Fernsehen übertragen.",
     "zh": "比赛由电视现场直播。"
+  },
+  "übertreiben": {
+    "text": "Du übertreibst! So schlimm war es nicht.",
+    "zh": "你太夸张了！没那么糟。",
+    "form": "übertreibst"
   },
   "überwand": {
     "text": "Sie überwand ihre Angst und sprang ins kalte Wasser.",

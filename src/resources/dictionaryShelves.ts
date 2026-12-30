@@ -1623,7 +1623,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'german-gaozhong',
         ],
       },
-      { name: '考试', items: ['goethe-a1', 'goethe-a2'] },
+      { name: '考试', items: ['goethe-a1', 'goethe-a2', 'goethe-b1'] },
       { name: '常用词和用法', accepts: (dict) => dict.languageCategory === 'de', items: ['german2en'] },
     ],
   },
