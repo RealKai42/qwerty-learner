@@ -19,6 +19,7 @@ import { EXPLICIT_SPACE } from '@/constants'
 import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import useKeySounds from '@/hooks/useKeySounds'
 import { useStableCallback } from '@/hooks/useStableCallback'
+import { canBeExtraLetter, noteWordEnd, takeExtraLetter } from '@/pages/Typing/extraLetters'
 import { isRepeatSpacePending } from '@/pages/Typing/repeatSpace'
 import { isReviewJustStarted } from '@/pages/Typing/reviewStart'
 import { takeShown } from '@/pages/Typing/shownWords'
@@ -29,9 +30,11 @@ import {
   currentChapterAtom,
   currentDictInfoAtom,
   errorHandleConfigAtom,
+  fontSizeConfigAtom,
   hotkeyConfigAtom,
   isIgnoreCaseAtom,
   isKunreiShikiEnabledAtom,
+  isLetterCountHiddenAtom,
   isShowAnswerOnHoverAtom,
   isTextSelectableAtom,
   phoneticConfigAtom,
@@ -78,6 +81,9 @@ function splitAtSpaces(text: string): { text: string; start: number }[] {
   }
   return parts
 }
+
+/** Room for ten letters, whatever the word. The line gets longer once there are more. */
+const getLineSize = (fontSize: number) => ({ minWidth: `min(${fontSize * 6 + 32}px, 60vw)`, minHeight: `${fontSize * 1.5}px` })
 
 function getHeadword(word: Word, isKunreiShiki: boolean): string {
   try {
@@ -136,6 +142,8 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
   const currentLanguageCategory = useAtomValue(currentDictInfoAtom).languageCategory
   const isKunreiShikiEnabled = useAtomValue(isKunreiShikiEnabledAtom)
   const currentChapter = useAtomValue(currentChapterAtom)
+  const isLetterCountHidden = useAtomValue(isLetterCountHiddenAtom)
+  const { foreignFont } = useAtomValue(fontSizeConfigAtom)
 
   const [isOftenWrong, setIsOftenWrong] = useState(false)
   const [showImeTip, setShowImeTip] = useState(false)
@@ -323,7 +331,7 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
     return isSame(expected) || (currentLanguage === 'en' && isSame(withoutAccent(expected)))
   }
 
-  /** The letter that both started practice and was typed, until another letter follows. */
+  /** The letter that was typed, but may have been meant for something else: to start practice, or for the word before. Until another letter follows. */
   const startLetterRef = useRef<string>()
 
   const hearAgain = useStableCallback(() => {
@@ -363,9 +371,10 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
             return
           }
 
-          // Space skips the pause. Pressed a moment late, it is not a mistake in the next word.
+          // Space skips the pause. Pressed a moment late, it is not a mistake in the next word. Without the number of letters, it
+          // can also stand for the end of the word before.
           if (
-            completionPauseConfig.isOpen &&
+            (completionPauseConfig.isOpen || isLetterCountHidden) &&
             updateAction.value === ' ' &&
             wordState.inputWord.length === 0 &&
             wordState.displayWord[0] !== EXPLICIT_SPACE
@@ -406,6 +415,7 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
       canCorrectInput,
       completionPauseConfig.isOpen,
       hearAgain,
+      isLetterCountHidden,
       isListening,
       isWaitingForCorrection,
       playBeepSound,
@@ -448,6 +458,7 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
   const isRunningOnRef = useRef(false)
   useLayoutEffect(() => {
     isRunningOnRef.current = false
+    startLetterRef.current = undefined
   }, [word])
 
   const typeLetter = useStableCallback((action: WordUpdateAction) => {
@@ -459,6 +470,10 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
         action.event.preventDefault()
         return
       }
+      if (isLetterCountHidden && isWaitingForFirstKey && !isNextLetter(action.value) && takeExtraLetter(word)) {
+        action.event.preventDefault()
+        return
+      }
     }
     const startLetter = startLetterRef.current
     startLetterRef.current = undefined
@@ -467,6 +482,9 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
       if (!isNextLetter(action.value)) return
       startLetterRef.current = startLetter
     }
+    // The s of `cats` for `cat` can also be the first letter of the next word, which is then typed from its beginning.
+    if (action.type === 'add' && isLetterCountHidden && isWaitingForFirstKey && canBeExtraLetter(word))
+      startLetterRef.current = action.value
     handleUpdateInput(action)
   })
 
@@ -594,8 +612,22 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
     if (isAnswerDue) isPeekedRef.current = true
   }, [isAnswerDue])
 
+  const isAnswerShown =
+    isAnswerDue ||
+    wordState.isFinished ||
+    (isShowAnswerOnHover && isHoveringWord) ||
+    (isReviewing && wordState.wrongCount >= MAX_REVIEW_MISTAKES)
+  /** Only what is typed is on show, on a line that does not tell how long the word is. */
+  const isOnLine = isLetterCountHidden && !isAnswerShown
+  const drawnWord = isOnLine
+    ? wordState.inputWord.replace(/[^]/g, (typed, index: number) =>
+        wordState.letterStates[index] === 'wrong' ? typed : (wordState.displayWord[index] ?? ''),
+      )
+    : wordState.displayWord
+
   const getLetterVisible = useCallback(
     (index: number) => {
+      if (isOnLine) return true
       if (wordState.letterStates[index] === 'correct' || (isShowAnswerOnHover && isHoveringWord)) return true
 
       if (!wordDictationConfig.isOpen || isAnswerDue || (isReviewing && wordState.wrongCount >= MAX_REVIEW_MISTAKES)) return true
@@ -604,6 +636,7 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
     [
       isAnswerDue,
       isHoveringWord,
+      isOnLine,
       isReviewing,
       isShowAnswerOnHover,
       wordDictationConfig.isOpen,
@@ -748,6 +781,7 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
   useLayoutEffect(() => {
     if (!wordState.isFinished) return
 
+    noteWordEnd(word)
     dispatch({ type: TypingStateActionType.SET_IS_SAVING_RECORD, payload: true })
     const pending = pendingRecordRef.current
     if (!pending.saved) {
@@ -851,11 +885,13 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
           <div
             onMouseEnter={() => handleHoverWord(true)}
             onMouseLeave={() => handleHoverWord(false)}
-            className={`flex flex-wrap items-center ${isTextSelectable && 'select-all'} justify-center ${
+            className={`flex flex-wrap items-center ${isTextSelectable && 'select-all'} ${isOnLine ? style.line : 'justify-center'} ${
               wordState.hasWrong ? style.wrong : ''
             }`}
+            // The answer takes the same place, so that it does not move away from the pointer that asks for it.
+            style={isLetterCountHidden ? getLineSize(foreignFont) : undefined}
           >
-            {splitAtSpaces(wordState.displayWord).map(({ text, start }) => (
+            {splitAtSpaces(drawnWord).map(({ text, start }) => (
               // A sentence breaks between its words. One word that is wider than the page breaks inside.
               <span key={start} className="inline-flex max-w-full flex-wrap">
                 {text.split('').map((letter, offset) => {
@@ -866,7 +902,7 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
                       letter={letter}
                       visible={getLetterVisible(index)}
                       state={wordState.letterStates[index]}
-                      isSmall={wordState.displayWord.length > LONG_TEXT_LENGTH}
+                      isSmall={drawnWord.length > LONG_TEXT_LENGTH}
                     />
                   )
                 })}

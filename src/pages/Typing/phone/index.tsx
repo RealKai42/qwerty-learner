@@ -1,3 +1,4 @@
+import { canBeExtraLetter, noteWordEnd, takeExtraLetter } from '../extraLetters'
 import { useSkippedChapters } from '../hooks/useKnownChapters'
 import { useMarkedWord } from '../hooks/useMarkedWord'
 import { useMovedOn } from '../hooks/useMovedOn'
@@ -36,6 +37,7 @@ import {
   chapterReviewAtom,
   currentDictInfoAtom,
   fontSizeConfigAtom,
+  isLetterCountHiddenAtom,
   isShowExampleAtom,
   keySoundsConfigAtom,
   loopWordConfigAtom,
@@ -88,6 +90,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const { foreignFont, translateFont } = useAtomValue(fontSizeConfigAtom)
   const canPlaySound = useCanPlaySound()
   const canAutoPlay = isTyping && canPlaySound && (isListening || isAutoPlayInDictation || !isDictation)
+  const isLetterCountHidden = useAtomValue(isLetterCountHiddenAtom)
   const soundRef = useRef<PhoneSoundRef>(null)
   const isLow = useIsLow()
   const isTight = useIsTight()
@@ -123,11 +126,15 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const keyboardRef = useRef<KeyboardRef>(null)
   const { areaRef, layout, width, noteTouch, learn } = usePhoneKeyboard()
 
+  /** The first letter of the word when it came right after the end of the last one. */
+  const doubtfulLetterRef = useRef<string>()
+
   const showWord = (place: number) => {
     placeRef.current = place
     attemptRef.current = openAttempt(place)
     // A finger that stays down asked for the last word, not for this one.
     setIsPeeking(false)
+    doubtfulLetterRef.current = undefined
     clearWrong()
     draw()
   }
@@ -228,6 +235,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   }, [settle, attempts, dispatch])
 
   const finishWord = (attempt: WordAttempt) => {
+    noteWordEnd(attempt.word)
     const isLoop = loopCountRef.current < loopTimes - 1
     const place = placeRef.current
     const isLast = place >= words.length - 1
@@ -294,6 +302,14 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     const { typing } = attempt
     const { due } = typing
     if (chapterReview && placeRef.current === 0 && typing.times.length === 0 && press.letter !== due && isReviewJustStarted()) return
+    // The s of `cats` for `cat` can also be the first letter of the next word, which is then typed from its beginning.
+    const doubtfulLetter = doubtfulLetterRef.current
+    doubtfulLetterRef.current = undefined
+    if (press.letter && press.letter !== due && press.letter === doubtfulLetter) return
+    if (isLetterCountHidden && press.letter && typing.times.length === 0 && typing.wrongCount === 0) {
+      if (press.letter !== due && takeExtraLetter(attempt.word)) return
+      if (canBeExtraLetter(attempt.word)) doubtfulLetterRef.current = press.letter
+    }
     if (!press.isHardware) attempt.isTouched = true
     const result = typing.type(press.letter, now, press)
     if (result.kind === 'none') return
@@ -470,6 +486,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
             width={width}
             scale={wordScale}
             isPeeking={isPeeking}
+            isLetterCountHidden={isLetterCountHidden}
             wrong={wrong}
             shakeCount={shakeCount}
             onPeek={onPeek}

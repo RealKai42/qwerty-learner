@@ -1,6 +1,6 @@
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../../store'
 import Tooltip from '@/components/Tooltip'
-import { activeDictationConfigAtom, currentDictInfoAtom, hotkeyConfigAtom } from '@/store'
+import { activeDictationConfigAtom, currentDictInfoAtom, hotkeyConfigAtom, isLetterCountHiddenAtom } from '@/store'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -15,6 +15,7 @@ export default function PrevAndNextWord({ type }: LastAndNextWordProps) {
   const dispatch = useContext(TypingDispatchContext)!
 
   const wordDictationConfig = useAtomValue(activeDictationConfigAtom)
+  const isLineOnly = useAtomValue(isLetterCountHiddenAtom) && type === 'next'
   const newIndex = index + (type === 'prev' ? -1 : 1)
   const word = words[newIndex]
   const hotkey = useAtomValue(hotkeyConfigAtom)[type === 'prev' ? 'prevWord' : 'nextWord']
@@ -50,12 +51,12 @@ export default function PrevAndNextWord({ type }: LastAndNextWordProps) {
 
             <div className={`flex w-full flex-col ${type === 'next' ? 'items-end text-right' : ''}`}>
               <p
-                title={headWord}
+                title={isLineOnly ? undefined : headWord}
                 className={`line-clamp-1 font-mono text-xl font-normal break-all ${
                   !wordDictationConfig.isOpen ? 'tracking-normal' : 'tracking-wider'
                 }`}
               >
-                {headWord}
+                {isLineOnly ? <span className="inline-block w-[4em] border-b border-current" /> : headWord}
               </p>
               {isTransVisible && !(type === 'next' && wordDictationConfig.isListening) && (
                 <p className="line-clamp-1 max-w-full text-sm font-normal">{word.trans.join('；')}</p>
