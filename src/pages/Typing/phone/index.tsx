@@ -3,7 +3,7 @@ import { useSkippedChapters } from '../hooks/useKnownChapters'
 import { useMarkedWord } from '../hooks/useMarkedWord'
 import { useMovedOn } from '../hooks/useMovedOn'
 import { useLetterTip } from '../letterTip'
-import { LISTENING_PAUSE, MISTAKES_TO_MEANING, useLateSound, useListeningRepeat } from '../listening'
+import { ANSWER_PAUSE, MISTAKES_TO_MEANING, useLateSound, useListeningRepeat } from '../listening'
 import { isReviewJustStarted } from '../reviewStart'
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../store'
 import { AfterPaint } from './AfterPaint'
@@ -51,7 +51,7 @@ import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import type { Word } from '@/typings'
 import { HANGUL_KEYS } from '@/utils/hangul'
 import { hasLatinAccents } from '@/utils/letterKeys'
-import { getPlainWord, getWrittenWord, hasOwnWriting } from '@/utils/writtenWord'
+import { getPlainWord, getWrittenWord, hasOwnWriting, isWritingHidden } from '@/utils/writtenWord'
 import { useAtom, useAtomValue } from 'jotai'
 import { useContext, useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
@@ -159,9 +159,11 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     draw()
   }
 
-  /** While the user listens, a finished word stays with its meaning. This goes on from it. */
+  /** A finished word that was hidden stays with its meaning for a moment. This goes on from it. */
   const goOnRef = useRef<() => void>()
   const goOnTimerRef = useRef(0)
+  /** The first letter of the next word, when a letter goes on to it. A user who listens has to hear that word first. */
+  const firstOfNextRef = useRef<string>()
   const takeGoOn = () => {
     window.clearTimeout(goOnTimerRef.current)
     const goOn = goOnRef.current
@@ -281,7 +283,10 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
             : TypingStateActionType.NEXT_WORD,
       })
 
-    if (!isListening) {
+    // The results take the place of the last word, before anyone could see its accents.
+    const hasLastNote = isLast && !isLoop && attempt.typing.noted.length > 0
+    // A word that was only heard is seen before the next one is read, and so are the kana of one that was typed from memory.
+    if (!isListening && !hasLastNote && !(isDictation && isWritingHidden(attempt.word, language, isListening))) {
       showNext()
       later.add(() => {
         save()
@@ -299,7 +304,9 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
       goOn()
       showNext()
     }
-    goOnTimerRef.current = window.setTimeout(settle, LISTENING_PAUSE)
+    const next = isLoop ? attempt.word : words[place + 1]
+    firstOfNextRef.current = isListening ? undefined : next?.name[0].toLowerCase()
+    goOnTimerRef.current = window.setTimeout(settle, ANSWER_PAUSE)
   }
 
   const showMistake = (result: Extract<TypeResult, { kind: 'wrong' | 'back' }>, key: string | null) => {
@@ -321,6 +328,16 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     if (isStartTouchRef.current) return
     const attempt = attemptRef.current
     if (!attempt) return
+    if (
+      press.letter &&
+      goOnRef.current &&
+      firstOfNextRef.current &&
+      (press.letter === firstOfNextRef.current || !attempt.typing.isEndAgain(press.letter, now))
+    ) {
+      settle()
+      onPress(press, now)
+      return
+    }
     const { typing } = attempt
     const { due } = typing
     const isExpected = press.letter !== null && typing.canTake(press.letter)
@@ -524,7 +541,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
                 language={language}
                 fontSize={notation.fontSize}
                 height={isNotationBeside ? 0 : NOTATION * wordScale}
-                isHidden={isListening && !isExplained}
+                isHidden={isDictation && isWritingHidden(word, language, isListening) && !typing.isShown && !typing.isDone && !isPeeking}
               />
             )}
             <PhoneWord

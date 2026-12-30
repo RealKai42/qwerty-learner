@@ -42,7 +42,7 @@ type PhoneNotationProps = {
   fontSize: number
   /** The least height over the letters to type. Beside them, it is 0: the readings reach over the line, which stays where it is. */
   height: number
-  /** It gives the word away to a user who listens. It keeps its place. */
+  /** The kana tell how to type the word, which gives it away in dictation. It keeps its place. */
   isHidden: boolean
 }
 

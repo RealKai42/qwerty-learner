@@ -307,7 +307,7 @@ listPhraseDictionaries().forEach(({ url }) =>
 
 Object.entries(readJson(PHRASES)).forEach(([name, entry]) => {
   const position = `the phrase example of ${name} in ${PHRASES}`
-  if (!/\s/.test(name)) errors.push(`${position} must be a multi-word phrase (single words belong in ${LIBRARY})`)
+  if (!/\s|\.{3}/.test(name)) errors.push(`${position} must be a multi-word phrase (single words belong in ${LIBRARY})`)
   if (!phraseMeanings.has(name)) errors.push(`${position} belongs to no verified phrase dictionary entry`)
   if (!entry || typeof entry !== 'object') {
     errors.push(`${position} is not an object`)

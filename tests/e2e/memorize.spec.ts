@@ -440,7 +440,7 @@ test.describe('a new word that the user knows makes room for another one', () =>
     await expect(page.getByText('1 / 5')).toBeVisible()
     for (const name of WORDS.slice(7, 12)) await answer(page, name, true)
     await expect(page.getByRole('heading', { name: '今天的 5 个词记完了' })).toBeVisible()
-    await expect(page.getByText(/共 \d+ 个词，用卡片或默写记过 5 个，熟词 7 个/)).toBeVisible()
+    await expect(page.getByText(/共 \d+ 个词，用卡片或默写记过 5\s个，熟词 7 个/)).toBeVisible()
     expect((await answers(page)).map(([name]) => name)).toEqual(WORDS.slice(7, 12))
   })
 
@@ -466,7 +466,7 @@ test.describe('a new word that the user knows makes room for another one', () =>
 
 test('another dictionary is chosen from the start page, and leads back to it', async ({ page }) => {
   await openWith(page)
-  await expect(page.getByText(/共 \d+ 个词，用卡片或默写记过 0 个，每天 10 个，大约要 \d+ 个月/)).toBeVisible()
+  await expect(page.getByText(/共 \d+ 个词，用卡片或默写记过 0\s个，每天 10 个，大约要 \d+ 个月/)).toBeVisible()
   await button(page, '换词典').click()
   await expect(page).toHaveURL(/\/gallery/)
   await page.keyboard.press('Escape')
@@ -571,7 +571,7 @@ test('English cards sound English, also for who practices Japanese, which keeps 
 
 test('a time of many years is not shown', async ({ page }) => {
   await openWith(page, {}, { memorizeConfig: { newPerDay: 5, goal: 'know', source: 'dict', hasStarted: false } })
-  await expect(page.getByText(/^共 \d+ 个词，用卡片或默写记过 0 个$/)).toBeVisible()
+  await expect(page.getByText(/^共 \d+ 个词，用卡片或默写记过 0\s个$/)).toBeVisible()
 })
 
 test('the back of the card saves a word, Space remembers it, and the last page opens the forgotten ones', async ({ page }) => {

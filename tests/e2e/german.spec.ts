@@ -143,6 +143,10 @@ test('on a phone, an accent that was left out from memory is marked in the word 
   await type('mann')
   await expect(before).toContainText('Mann')
   await expect(before.locator('.text-warning')).toHaveCount(0)
+  // The last word stays for a moment.
+  await type('schon')
+  await expect(page.getByTestId('phone-word').locator('[class*=noted]')).toHaveText('ö')
+  await expect(page.getByTestId('phone-word')).toBeHidden()
   await context.close()
 })
 

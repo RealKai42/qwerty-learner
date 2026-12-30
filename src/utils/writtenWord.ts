@@ -9,6 +9,13 @@ export function getWrittenWord(word: Pick<Word, 'name' | 'notation'>, language: 
   return (hasOwnWriting(language) && word.notation) || word.name
 }
 
+/**
+ * Whether a dictation hides how the word is written, as that tells how to type it. Without a meaning, such as in the tables of
+ * kana, it is what the dictation asks for.
+ */
+export const isWritingHidden = (word: Pick<Word, 'name' | 'notation' | 'trans'>, language: LanguageType, isListening: boolean) =>
+  getWrittenWord(word, language) !== word.name && (isListening || word.trans.some((meaning) => meaning.trim()))
+
 /** The word as it is written, for a place with room for one line of text only: 男の子, and not 男(おとこ)の子(こ). */
 export function getPlainWord(word: Pick<Word, 'name' | 'notation'>, language: LanguageType): string {
   const written = getWrittenWord(word, language)

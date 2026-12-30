@@ -1906,7 +1906,7 @@
       "soundDetail": "先读单词，翻开答案后再读例句。和练习页是同一个设置。"
     },
     "pace": {
-      "learned": "「{{name}}」共 {{total}} 个词，用卡片或默写记过 {{learned}} 个",
+      "learned": "「{{name}}」共 {{total}} 个词，用卡片或默写记过 {{learned}}\u00a0个",
       "measured": "照现在的速度，大约还要 {{time}}",
       "planned": "每天 {{count}} 个，大约要 {{time}}",
       "finished": "全部记过了",
@@ -1914,7 +1914,7 @@
       "days_other": "{{count}} 天",
       "months_one": "{{count}} 个月",
       "months_other": "{{count}} 个月",
-      "learnedOnly": "共 {{total}} 个词，用卡片或默写记过 {{learned}} 个",
+      "learnedOnly": "共 {{total}} 个词，用卡片或默写记过 {{learned}}\u00a0个",
       "known": "熟词 {{total}} 个"
     },
     "list": {

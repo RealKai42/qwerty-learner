@@ -262,6 +262,9 @@ test('the introduction has all dictionaries of the site, in its numbers too', as
   await page.goto('/about/')
   const section = page.locator('#dictionaries')
   await expect(section.getByRole('heading', { level: 2 })).toHaveText(new RegExp(`^${total}\\s多本词典，总有你要的$`))
+  // Search engines and link previews show the same number.
+  for (const name of ['name="description"', 'property="og:description"'])
+    await expect(page.locator(`meta[${name}]`)).toHaveAttribute('content', new RegExp(`${total}\\s多本词典`))
   await expect(section).toContainText(new RegExp(`加起来\\s*${entries}\\s*万多个词条`))
   await expect
     .poll(async () => (await section.locator('ul.shelves b').allInnerTexts()).reduce((sum, text) => sum + Number.parseInt(text), 0))

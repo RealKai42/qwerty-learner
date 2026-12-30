@@ -48,6 +48,8 @@ test('a click that closes a menu or a panel does not start, and the next one doe
     await page.getByRole('button', { name }).or(page.getByRole('combobox', { name })).first().click()
     const panel = page.locator('[role=menu], [role=dialog], [role=listbox]')
     await expect(panel.first()).toBeVisible()
+    // A panel listens for a click beside it only a moment after it is there.
+    await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))))
     await page.mouse.click(x, y)
     await expect(panel).toHaveCount(0)
     await page.waitForTimeout(200)

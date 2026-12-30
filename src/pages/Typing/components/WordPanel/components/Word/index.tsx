@@ -1,5 +1,5 @@
 import { chooseRandomLetters, isLetterHidden } from '../../../../hiddenLetters'
-import { LISTENING_PAUSE, MISTAKES_TO_ANSWER, MISTAKES_TO_MEANING, useLateSound, useListeningRepeat } from '../../../../listening'
+import { ANSWER_PAUSE, MISTAKES_TO_ANSWER, MISTAKES_TO_MEANING, useLateSound, useListeningRepeat } from '../../../../listening'
 import type { WordUpdateAction } from '../InputHandler'
 import InputHandler from '../InputHandler'
 import LetterKeyboard from '../LetterKeyboard'
@@ -57,6 +57,7 @@ import { formatHotkey, isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { readImePunctuation } from '@/utils/inputMethod'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
 import { NO_OPEN_KEYS, drawTyped, hasLatinAccents, hasLetterKeys, readLetterKey } from '@/utils/letterKeys'
+import { hasOwnWriting, isWritingHidden } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
 import type { MutableRefObject } from 'react'
 import { useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
@@ -156,22 +157,25 @@ export default function WordComponent({
           isLetterHidden(wordDictationConfig.type, wordState.displayWord[index], wordState.randomLetterVisible[index]),
         )
       : []
-  // A word that was only heard is seen with its meaning before the next one is read.
-  const listeningPauseConfig = isListening
-    ? {
-        isOpen: true,
-        duration: Math.max(ownPauseConfig.isOpen ? ownPauseConfig.duration : 0, LISTENING_PAUSE),
-        isOpenPronunciation: ownPauseConfig.isOpen && ownPauseConfig.isOpenPronunciation,
-      }
-    : ownPauseConfig
+  const hasNotation = hasOwnWriting(currentLanguage) && Boolean(word.notation)
+  const isNotationHidden = wordDictationConfig.isOpen && isWritingHidden(word, currentLanguage, isListening)
+  // A word that was only heard is seen with its meaning before the next one is read, and so is a Japanese one that was hidden.
+  const answerPauseConfig =
+    isListening || isNotationHidden
+      ? {
+          isOpen: true,
+          duration: Math.max(ownPauseConfig.isOpen ? ownPauseConfig.duration : 0, ANSWER_PAUSE),
+          isOpenPronunciation: ownPauseConfig.isOpen && ownPauseConfig.isOpenPronunciation,
+        }
+      : ownPauseConfig
   const completionPauseConfig =
     notedLetters.length > 0
       ? {
           isOpen: true,
-          duration: Math.max(listeningPauseConfig.isOpen ? listeningPauseConfig.duration : 0, ACCENT_NOTE_TIME),
-          isOpenPronunciation: listeningPauseConfig.isOpen && listeningPauseConfig.isOpenPronunciation,
+          duration: Math.max(answerPauseConfig.isOpen ? answerPauseConfig.duration : 0, ACCENT_NOTE_TIME),
+          isOpenPronunciation: answerPauseConfig.isOpen && answerPauseConfig.isOpenPronunciation,
         }
-      : listeningPauseConfig
+      : answerPauseConfig
   const isShowAnswerOnHover = useAtomValue(isShowAnswerOnHoverAtom)
   const hotkeyConfig = useAtomValue(hotkeyConfigAtom)
   const createWordRecord = useCreateWordRecord()
@@ -565,6 +569,9 @@ export default function WordComponent({
 
   /** Whether a letter ends the time that the finished word is on show. A user who listens has to hear the next word first. */
   const canTypeOn = !isListening && !ownPauseConfig.isOpen && (willRepeat || wordIndex < words.length - 1)
+  /** A second n for ん can be one. The e of `ue` for ü always belongs to the word before. */
+  const isFirstOfNext = (letter: string) =>
+    isNotationHidden && canTypeOn && (willRepeat ? word : words[wordIndex + 1])?.name[0].toLowerCase() === letter.toLowerCase()
 
   const typeLetter = useStableCallback((action: WordUpdateAction) => {
     if (action.type === 'add') {
@@ -584,7 +591,7 @@ export default function WordComponent({
       action.type === 'add' &&
       action.value.toLowerCase() === spareAtEndRef.current.key &&
       Date.now() - spareAtEndRef.current.time < SPARE_KEY_TIME &&
-      (wordState.isFinished || (wordState.inputWord.length === 0 && !isNextLetter(action.value)))
+      (wordState.isFinished ? !(canTypeOn && isFirstOfNext(action.value)) : wordState.inputWord.length === 0 && !isNextLetter(action.value))
     ) {
       spareAtEndRef.current = { key: '', time: 0 }
       if (wordState.isFinished) {
@@ -1028,9 +1035,9 @@ export default function WordComponent({
         lang={currentLanguageCategory !== 'code' ? currentLanguageCategory : 'en'}
         className="flex flex-col items-center justify-center pt-4 pb-1"
       >
-        {['romaji', 'hapin'].includes(currentLanguage) && word.notation && (
-          <div className={isListening && !isMeaningDue && !isHoveringWord ? 'invisible' : undefined}>
-            <Notation notation={word.notation} />
+        {hasNotation && (
+          <div className={isNotationHidden && !isAnswerShown ? 'invisible' : undefined}>
+            <Notation notation={word.notation ?? ''} />
           </div>
         )}
         <div
