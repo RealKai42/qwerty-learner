@@ -1658,7 +1658,20 @@ export const dictionaryTabs: DictionaryTab[] = [
       { name: '入门', accepts: (dict) => dict.languageCategory === 'it', items: ['italian-basic'] },
       { name: '考试', items: ['italian-a2', 'italian-b1', 'italian-driving'] },
       { name: '常用词和用法', items: ['italian-verb-forms'] },
-      { name: '生活和工作', items: ['italian-paperwork', 'italian-restaurant', 'italian-music-terms', 'italian-health', 'italian-home'] },
+      {
+        name: '生活和工作',
+        items: [
+          'italian-paperwork',
+          'italian-restaurant',
+          'italian-music-terms',
+          'italian-health',
+          'italian-home',
+          'italian-shop',
+          'italian-fashion',
+          'italian-university',
+          'italian-travel',
+        ],
+      },
     ],
   },
   {
