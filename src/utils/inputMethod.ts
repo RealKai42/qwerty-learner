@@ -2,7 +2,7 @@ import type { LanguageType } from '@/typings'
 
 /** The other languages read key presses directly, so an on-screen keyboard never opens for them. */
 export function usesTextArea(language: LanguageType): boolean {
-  return !['en', 'de', 'romaji', 'ko'].includes(language)
+  return !['en', 'de', 'fr', 'es', 'romaji', 'ko'].includes(language)
 }
 
 /** Words of these languages have only characters of a Latin keyboard, but their text area turns a Chinese input method on. */

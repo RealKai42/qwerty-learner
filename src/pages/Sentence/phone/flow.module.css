@@ -163,6 +163,10 @@
 .word .right {
   color: var(--right);
 }
+/* Not all of its keys are typed yet. */
+.word .half {
+  color: color-mix(in srgb, var(--right) 55%, transparent);
+}
 .word .wrong {
   color: var(--wrong);
   background: var(--wrong-surface);

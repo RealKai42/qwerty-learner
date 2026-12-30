@@ -66,13 +66,14 @@ export function useArticlePage({ id, isBlocked = false, onEditAgain }: ArticlePa
   const { isFromList, outcome } = (location.state as ArticleLocationState | null) ?? {}
   const leave = useLeaveArticle()
   const { hasFailed: hasSaveFailed, retry: saveAgain } = useArticleSaving()
-  const readAloud = useReadAloud()
   const [hasAskedForVoice, setHasAskedForVoice] = useState(false)
   const [config, setConfig] = useAtom(articleConfigAtom)
   const [message, setMessage] = useAtom(articleNoticeAtom)
   const showNotice = (notice: ArticleNotice, articleId = id) => setMessage({ id: articleId, notice })
 
   const [article, setArticle] = useState<Article>()
+  const language = article?.library?.chapterText?.language ?? 'en'
+  const readAloud = useReadAloud(language)
   // One key can end a sentence and begin the next one, so both have to see the latest results.
   const [round, setRound, roundRef] = useLatestState<Round>()
   const [exercise, setExercise, exerciseRef] = useLatestState<Exercise>()
@@ -274,7 +275,7 @@ export function useArticlePage({ id, isBlocked = false, onEditAgain }: ArticlePa
     if (!article) return []
     const { id, text } = article.lines[at]
     const missed = exercise?.kind === 'missed' ? shown?.results.get(id)?.mistakes.map(({ word }) => word.toLowerCase()) : missedWords
-    return pickBlanks(text, missed ?? [], article.library?.chapterText?.words)
+    return pickBlanks(text, missed ?? [], article.library?.chapterText?.words, language !== 'en')
   }
   const allIndexes = useMemo(() => article?.lines.map((_, index) => index) ?? [], [article])
 
@@ -343,6 +344,7 @@ export function useArticlePage({ id, isBlocked = false, onEditAgain }: ArticlePa
 
   return {
     article,
+    language,
     status,
     reload: () => setTryCount((count) => count + 1),
     round,

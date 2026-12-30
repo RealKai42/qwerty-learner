@@ -131,7 +131,16 @@ function PhoneWord({
               // From memory, the letter that was typed. A shown word keeps its own.
               const isHalf = !wrong && typing.isHalf && index === at
               const letter = isWrong && !isVisible ? wrong.letter : isVisible ? char : (isHalf && typing.drawn) || '_'
-              const look = isWrong ? style.wrong : isTyped ? style.typed : isHalf && (isVisible || typing.drawn) ? style.half : ''
+              const isNoted = typing.isDone && typing.noted.includes(index)
+              const look = isWrong
+                ? style.wrong
+                : isNoted
+                  ? style.noted
+                  : isTyped
+                    ? style.typed
+                    : isHalf && (isVisible || typing.drawn)
+                      ? style.half
+                      : ''
               return (
                 <span key={index} data-index={index} className={`${style.letter} ${isHangul(char) ? style.hangul : ''} ${look}`}>
                   {letter === ' ' ? '\u00a0' : letter}

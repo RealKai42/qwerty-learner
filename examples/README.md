@@ -7,7 +7,7 @@
 - `senses.json`：有几个常用意思的单词，每个意思一句例句。`scripts/examples.js` 的 `sensesPlugin` 按词典生成 `/senses/` 文件，只给「记单词」的卡片用。
 - `forms.json`：英语单词的不规则变化，按单词查找。规则变化不写。逐条和 ECDICT（MIT）、WordNet 核对过。
 - `ja.json`：日语词典共用的例句、搭配与用法提示库（按 `罗马音\tnotation` 做键以区分同音词，支持 `other` 按义覆盖），全部由 AI 生成。
-- `code.json`、`de.json`、`ko.json`、`id.json`、`kk.json`：编程 API/命令（按 `dictId\tname` 做键避免跨语言冲突）、德语、韩语、印尼语、哈萨克语词典的例句/用法示例与搭配提示库，除了标有 `krdict` 的韩语例句，都由 AI 生成。同一个词在两本词典里意思不同时，用 `other` 按释义另写一条（和 `ja.json` 一样，`for` 写词典里的完整释义）。意思相同、只是需要一句更简单的例句时也这样写，不写 `c`、`m`、`k` 就沿用外层的搭配和提示。
+- `code.json`、`de.json`、`ko.json`、`fr.json`、`es.json`、`id.json`、`kk.json`：编程 API/命令（按 `dictId\tname` 做键避免跨语言冲突）、德语、韩语、法语、西班牙语、印尼语、哈萨克语词典的例句/用法示例与搭配提示库，除了标有 `krdict` 的韩语例句，都由 AI 生成。同一个词在两本词典里意思不同时，用 `other` 按释义另写一条（和 `ja.json` 一样，`for` 写词典里的完整释义）。意思相同、只是需要一句更简单的例句时也这样写，不写 `c`、`m`、`k` 就沿用外层的搭配和提示。
 
 构建时，`scripts/examples.js` 会为每本词典分别生成精简的例句文件（`build/examples/`）和独立的搭配、提示文件（`build/notes/`）。例句文件仅包含例句本身；搭配和提示的文件只在用到时下载：按住 Tab 看用法、打完一章有没记住的词，或者打开错题本、生词本里的一个词。新增词典不需要另外配置。
 
@@ -82,7 +82,7 @@
 
 有 `krdict` 的韩语句子来自韩国国立国语院的[《韩国语基础词典》](https://krdict.korean.go.kr)，按 [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/) 使用，中文由 AI 翻译。词条的网址是 `https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=编号`。改动原句（包括分写和标点）要加 `"edited": true`，整句重写时删除 `krdict`。这份词典的发音文件不能使用。
 
-韩语例句和新写的德语例句都要写 `form`：单词在句子里的整个写法（小写，韩语连同助词和词尾），可分动词写成列表，例如 `["steht", "auf"]`。和词条一样时不写，德语名词的冠词不算。页面用它突出单词，默写时用它把单词空出来。
+韩语、法语、西班牙语例句和新写的德语例句都要写 `form`：单词在句子里的整个写法（小写，韩语连同助词和词尾），可分动词写成列表，例如 `["steht", "auf"]`。和词条一样时不写，德语、法语、西班牙语名词的冠词不算。页面用它突出单词，默写时用它把单词空出来。
 
 所有无 `tatoeba`、`krdict` 标记的例句、短语例句、搭配与提示均由 AI 生成，界面上会明确标注来源。
 

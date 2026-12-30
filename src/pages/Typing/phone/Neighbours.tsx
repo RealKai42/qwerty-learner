@@ -1,6 +1,7 @@
 import { CurrentWordContext } from '../store'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { activeDictationConfigAtom, currentDictInfoAtom, isLetterCountHiddenAtom, isShowPrevAndNextWordAtom } from '@/store'
+import type { Word } from '@/typings'
 import { getPlainWord, getTextLang } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
 import { memo, useContext } from 'react'
@@ -10,13 +11,16 @@ import IconNext from '~icons/tabler/arrow-narrow-right'
 
 type NeighboursProps = {
   onStep: (direction: 'prev' | 'next') => void
+  /** The word that was typed last, when some of its accents were left out. */
+  notedWord?: Word
+  noted?: readonly number[]
 }
 
 /** The word before and the one after, in the corners as on a computer. Without their names, the arrows stay. */
-function Neighbours({ onStep }: NeighboursProps) {
+function Neighbours({ onStep, notedWord, noted }: NeighboursProps) {
   return (
     <div className="flex h-11 shrink-0 justify-between px-[calc(var(--gutter)-11px)]">
-      <Neighbour direction="prev" onStep={onStep} />
+      <Neighbour direction="prev" onStep={onStep} notedWord={notedWord} noted={noted} />
       <Neighbour direction="next" onStep={onStep} />
     </div>
   )
@@ -24,7 +28,7 @@ function Neighbours({ onStep }: NeighboursProps) {
 
 export default memo(Neighbours)
 
-function Neighbour({ direction, onStep }: NeighboursProps & { direction: 'prev' | 'next' }) {
+function Neighbour({ direction, onStep, notedWord, noted }: NeighboursProps & { direction: 'prev' | 'next' }) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const { words, index, isTransVisible } = useContext(CurrentWordContext)!
@@ -55,12 +59,18 @@ function Neighbour({ direction, onStep }: NeighboursProps & { direction: 'prev' 
               <span className="inline-block w-[4em] border-b border-current" />
             ) : isNext && isDictation ? (
               written.replace(/./g, '_')
+            ) : noted && word === notedWord ? (
+              Array.from(written, (letter, at) => (
+                <span key={at} className={noted.includes(at) ? 'text-warning underline decoration-2 underline-offset-4' : undefined}>
+                  {letter}
+                </span>
+              ))
             ) : (
               written
             )}
           </span>
           {/* Half of a phone has no room for a meaning, only for its first words. */}
-          {isTransVisible && !(isNext && isListening) && (
+          {(!isNext || (isTransVisible && !isListening)) && (
             <span className="hidden truncate text-[13px] leading-4 wide:block">{word.trans.join('；')}</span>
           )}
         </span>

@@ -184,6 +184,10 @@
 .now .current .right {
   color: var(--right);
 }
+/* Not all of its keys are typed yet. */
+.now .current .half {
+  color: color-mix(in srgb, var(--right) 55%, transparent);
+}
 .finished .target {
   font-weight: 700;
 }

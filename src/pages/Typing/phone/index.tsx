@@ -50,6 +50,7 @@ import { hasPeekedOnPhoneAtom } from '@/store/phoneAtom'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import type { Word } from '@/typings'
 import { HANGUL_KEYS } from '@/utils/hangul'
+import { hasLatinAccents } from '@/utils/letterKeys'
 import { getPlainWord, getWrittenWord, hasOwnWriting, isWritingHidden } from '@/utils/writtenWord'
 import { useAtom, useAtomValue } from 'jotai'
 import { useContext, useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react'
@@ -255,7 +256,9 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [settle, attempts, dispatch])
 
+  const lastWordRef = useRef<WordAttempt>()
   const finishWord = (attempt: WordAttempt) => {
+    lastWordRef.current = attempt
     noteWordEnd(attempt.word)
     const isLoop = loopCountRef.current < loopTimes - 1
     const place = placeRef.current
@@ -280,8 +283,10 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
             : TypingStateActionType.NEXT_WORD,
       })
 
+    // The results take the place of the last word, before anyone could see its accents.
+    const hasLastNote = isLast && !isLoop && attempt.typing.noted.length > 0
     // A word that was only heard is seen before the next one is read, and so are the kana of one that was typed from memory.
-    if (!isListening && !(isDictation && isWritingHidden(attempt.word, language, isListening))) {
+    if (!isListening && !hasLastNote && !(isDictation && isWritingHidden(attempt.word, language, isListening))) {
       showNext()
       later.add(() => {
         save()
@@ -481,6 +486,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const isWaitingToHear =
     isListening && !isTyping && typing.times.length === 0 && !typing.isShown && !typing.isPeeked && !hasNoSound && !hasHeard
   const isRevealed = isDictation && typing.isShown
+  const noted = lastWordRef.current?.typing.noted.length ? lastWordRef.current.typing.noted : undefined
   const dueHangul = typing.isLetterShown(typing.at) ? typing.dueHangul : null
   const letterTip = getLetterTip(typing.text, (at) => typing.isLetterShown(at), typing.isDone)
   const movedOn = useMovedOn()
@@ -522,7 +528,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     >
       <PhoneHeader beforeChange={settle} />
       <div className="relative flex min-h-0 flex-1 flex-col text-center">
-        {!isLow && <Neighbours onStep={step} />}
+        {!isLow && <Neighbours onStep={step} notedWord={noted && lastWordRef.current?.word} noted={noted} />}
         <div ref={wordAreaRef} className="flex min-h-0 flex-1 flex-col">
           <div className="relative shrink-0" style={{ height: wordTop }}>
             {!isTyping && !isLow && <TodaysReview room={wordTop} />}
@@ -540,7 +546,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
             )}
             <PhoneWord
               typing={typing}
-              lang={typing.isHangul ? 'ko' : language === 'de' ? 'de' : 'en'}
+              lang={typing.isHangul ? 'ko' : hasLatinAccents(language) ? language : 'en'}
               version={version}
               width={wordWidth}
               scale={wordScale}
@@ -561,6 +567,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
               onAsk={onAskForSound}
               isPaused={!isTyping}
               isPhoneticHidden={isListening && !isExplained}
+              // On its side, a phone has no room for it.
+              scale={isLow || isTight ? 1 : wordScale}
               onFailedChange={onSoundFailedChange}
             />
           </div>

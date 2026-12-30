@@ -1,23 +1,31 @@
 import { SentenceTyper } from '../../Sentence/SentenceTyper'
 import AwayButton from '../../Sentence/components/AwayButton'
 import TotalsRow from '../../Sentence/components/TotalsRow'
+import { useTextLanguage } from '../../Sentence/textLanguage'
 import { usePracticeKeys } from '../../Sentence/usePracticeKeys'
 import type { ArticlePracticeProps } from '../useArticlePractice'
 import { useArticlePractice } from '../useArticlePractice'
 import ArticleDots from './ArticleDots'
 import ArticleFlow, { GoOnKey } from './ArticleFlow'
 import { useIsJustShown } from '@/hooks/useIsJustShown'
+import LetterKeyboard from '@/pages/Typing/components/WordPanel/components/LetterKeyboard'
 import { articleConfigAtom } from '@/store/articleAtom'
 import { useAtomValue } from 'jotai'
+import { useSyncExternalStore } from 'react'
 import { useTranslation } from 'react-i18next'
 
 /** Two quick presses of Enter open the article. The second one must not leave out a sentence. In milliseconds. */
 const MIN_TIME_TO_SKIP = 500
 
+function NextKeyKeyboard({ typer }: { typer: SentenceTyper }) {
+  return <LetterKeyboard nextKey={useSyncExternalStore(typer.subscribe, () => typer.nextKey)} />
+}
+
 /** Types an article, or some sentences of it. Another round or way to type needs a new key. */
 export default function ArticlePractice(props: ArticlePracticeProps) {
   const { article, indexes, mode, results, label, readAloud } = props
   const { t } = useTranslation()
+  const language = useTextLanguage()
   const { isTranslationShown } = useAtomValue(articleConfigAtom)
   const isJustShown = useIsJustShown(MIN_TIME_TO_SKIP)
   const practice = useArticlePractice(props, (lines, getSettings, events) => new SentenceTyper(lines, getSettings, events))
@@ -25,6 +33,7 @@ export default function ArticlePractice(props: ArticlePracticeProps) {
 
   const { isAway, comeBack, hasTypedRef } = usePracticeKeys({
     typer,
+    language,
     readAloud,
     onStep: step,
     onEnter: () => {
@@ -44,7 +53,7 @@ export default function ArticlePractice(props: ArticlePracticeProps) {
         {end.words.length > 0 && (
           <span className="truncate">
             {t('article.stuck')}{' '}
-            <strong lang="en" translate="no" className="font-mono font-semibold text-foreground">
+            <strong lang={language} translate="no" className="font-mono font-semibold text-foreground">
               {end.words.join(', ')}
             </strong>
           </span>
@@ -74,6 +83,7 @@ export default function ArticlePractice(props: ArticlePracticeProps) {
         {isAway && <AwayButton onClick={comeBack} />}
       </div>
       <div className="flex w-full shrink-0 flex-col items-center gap-4 pt-3 pb-5">
+        {language === 'ko' && <NextKeyKeyboard typer={typer} />}
         <ArticleDots
           article={article}
           indexes={partIndexes}

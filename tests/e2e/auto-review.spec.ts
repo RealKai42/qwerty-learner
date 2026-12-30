@@ -197,7 +197,7 @@ test('on the first day, the missed words come once more', async ({ page }) => {
   await page.goto('/')
   await start(page)
   await typeChapter(page, CHAPTER, ['cancel', 'kettle'])
-  await expect(page.getByText('第 1 章的新词打完了，把打错的 2 个再打一遍，看中文打出来。')).toBeVisible()
+  await expect(page.getByText('第 1 章的新词打完了，把没记牢的 2 个再打一遍，看中文打出来。')).toBeVisible()
   await typeReview(page, ['cancel', 'kettle'])
   await expect(result(page).getByText('复习 2 个，全想起来了')).toBeVisible()
 })
@@ -334,7 +334,7 @@ test('someone who listens gets the review by its meaning, and the chapter is cou
     await expect.poll(() => readWord(page)).not.toBe(word)
   }
 
-  await expect(page.getByText('第 1 章的新词打完了，把打错的 1 个再打一遍，看中文打出来。')).toBeVisible()
+  await expect(page.getByText('第 1 章的新词打完了，把没记牢的 1 个再打一遍，看中文打出来。')).toBeVisible()
   await expect(meaning(page, 'remote')).toBeVisible()
   await expect(listen).toBeHidden()
   await typeReview(page, ['remote'])
@@ -520,7 +520,7 @@ test.describe('on a phone', () => {
       if (word === 'remote') await page.waitForTimeout(700)
       await typePhoneWord(page, word)
     }
-    await expect(page.getByText('新词打完了，把打错的 1 个再打一遍，看中文打出来')).toBeVisible()
+    await expect(page.getByText('新词打完了，把没记牢的 1 个再打一遍，看中文打出来')).toBeVisible()
     await touchKeys(page, 'remote')
     await expect(page.getByTestId('phone-results').getByText('复习 1 个，')).toBeVisible()
   })

@@ -56,7 +56,8 @@ import { keyOfHangul, splitHangul } from '@/utils/hangul'
 import { formatHotkey, isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { readImePunctuation } from '@/utils/inputMethod'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
-import { NO_OPEN_KEYS, drawTyped, hasLetterKeys, readLetterKey } from '@/utils/letterKeys'
+import { NO_OPEN_KEYS, drawTyped, hasLatinAccents, hasLetterKeys, readLetterKey, readRest, readRestKey } from '@/utils/letterKeys'
+import { getThinkingTime } from '@/utils/review/slowRecall'
 import { hasOwnWriting, isWritingHidden } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
 import type { MutableRefObject } from 'react'
@@ -197,7 +198,7 @@ export default function WordComponent({
   const imeTipTimerRef = useRef<number>()
   // These languages are typed in Latin or ASCII. A CJK IME character is noise
   // unless the word itself asks for that character. Chinese and Japanese answers are not in this set.
-  const guardImeNoise = currentLanguage === 'en' || currentLanguage === 'de' || currentLanguage === 'romaji' || currentLanguage === 'code'
+  const guardImeNoise = ['en', 'romaji', 'code'].includes(currentLanguage) || hasLatinAccents(currentLanguage)
 
   const showImeTipForAWhile = useCallback(() => {
     setShowImeTip(true)
@@ -368,11 +369,17 @@ export default function WordComponent({
     wordState.inputWord.length >= wordState.displayWord.length &&
     wordState.letterStates.includes('wrong')
 
+  /** What a key means for the letter before, when that one was wrong and has more keys. */
+  const readRestOfWrong = useStableCallback((text: string) => {
+    const { displayWord, inputWord, keysToPass } = wordState
+    return keysToPass > 0 ? readRestKey(displayWord[inputWord.length - 1], text, keysToPass) : 'other'
+  })
+
   /** Whether the text is right as the next letter, by the same rules as a typed letter. */
   const isNextLetter = (text: string) => {
     const { displayWord, inputWord, isFinished, hasWrong, letterStates } = wordState
     const expected = displayWord[inputWord.length]
-    if (wordState.keysToPass > 0) return keyOfHangul(text) !== undefined
+    if (readRestOfWrong(text) !== 'other') return true
     if (isFinished || hasWrong || expected === undefined) return false
     if (currentLanguage === 'romaji' && !letterStates.includes('wrong')) {
       return matchRomajiInput(getHeadword(word, isKunreiShikiEnabled), inputWord + text, isIgnoreCase, word.notation) !== null
@@ -400,8 +407,10 @@ export default function WordComponent({
 
   const addLetters = useStableCallback((text: string) => {
     const at = wordState.inputWord.length
-    if (wordState.keysToPass > 0) {
+    const rest = readRestOfWrong(text)
+    if (rest !== 'other') {
       playKeySound()
+      if (rest === 'right') dispatch({ type: TypingStateActionType.REPORT_CORRECT_WORD })
       setWordState((state) => {
         state.keysToPass -= 1
       })
@@ -415,17 +424,24 @@ export default function WordComponent({
     }
     const reading = readLetterKey(wordState.displayWord[at], text, wordState.openKeys, isIgnoreCase)
     if (reading.kind === 'half' || reading.kind === 'spare') playKeySound()
-    if (reading.kind === 'half') noteFirstKey()
+    if (reading.kind === 'half') {
+      noteFirstKey()
+      // Every key counts, as on a phone. The last one of the letter does below.
+      dispatch({ type: TypingStateActionType.REPORT_CORRECT_WORD })
+    }
     if (reading.kind === 'letter') noteLetter(reading.letter)
     if (reading.kind === 'other' && !isRunningOnRef.current && isLetterGiven(at)) noteMissedLetter(wordState.displayWord[at])
     setWordState((state) => {
       state.openKeys = reading.open
+      state.keysToPass = 0
       // Whoever writes the e as well knows the accent.
-      if (reading.kind === 'spare') state.plainLetters.pop()
+      if (reading.kind === 'spare' && state.letterStates[at - 1] !== 'wrong') state.plainLetters.pop()
       if (reading.kind === 'other') {
         state.inputWord = state.inputWord + text
         if (canCorrectInput) {
-          state.keysToPass = Math.max(0, splitHangul(state.displayWord[at] ?? '').length - wordState.openKeys.typed.length - 1)
+          const { keysToPass, open } = readRest(wordState.displayWord[at] ?? '', wordState.openKeys)
+          state.keysToPass = keysToPass
+          state.openKeys = open
         }
       }
       if (reading.kind === 'letter') {
@@ -465,20 +481,15 @@ export default function WordComponent({
 
           if (wordState.hasWrong) return
           // A full word with a mistake waits for Backspace.
-          if (isWaitingForCorrection && (wordState.keysToPass === 0 || updateAction.value === ' ')) {
+          if (isWaitingForCorrection && (updateAction.value === ' ' || readRestOfWrong(updateAction.value) === 'other')) {
             if (updateAction.value === ' ') updateAction.event.preventDefault()
             playBeepSound()
             return
           }
 
-          // Space skips the pause. Pressed a moment late, it is not a mistake in the next word. Without the number of letters, it
-          // can also stand for the end of the word before.
-          if (
-            (completionPauseConfig.isOpen || isLetterCountHidden) &&
-            updateAction.value === ' ' &&
-            wordState.inputWord.length === 0 &&
-            wordState.displayWord[0] !== EXPLICIT_SPACE
-          ) {
+          // Many end a word with a space, as in any text. It belongs to the word before, and is no mistake in this one. Neither is one
+          // that skips the pause of the word before a moment too late.
+          if (updateAction.value === ' ' && wordState.inputWord.length === 0 && wordState.displayWord[0] !== EXPLICIT_SPACE) {
             updateAction.event.preventDefault()
             return
           }
@@ -518,16 +529,14 @@ export default function WordComponent({
     [
       addLetters,
       canCorrectInput,
-      completionPauseConfig.isOpen,
       hearAgain,
-      isLetterCountHidden,
       isListening,
       isWaitingForCorrection,
       playBeepSound,
+      readRestOfWrong,
       wordState.hasWrong,
       wordState.isFinished,
       wordState.inputWord.length,
-      wordState.keysToPass,
       wordState.displayWord,
       setWordState,
     ],
@@ -568,8 +577,10 @@ export default function WordComponent({
   }, [word])
 
   /** Whether a letter ends the time that the finished word is on show. A user who listens has to hear the next word first. */
-  const canTypeOn = isNotationHidden && !isListening && !ownPauseConfig.isOpen && (willRepeat || wordIndex < words.length - 1)
-  const isFirstOfNext = (letter: string) => (willRepeat ? word : words[wordIndex + 1])?.name[0].toLowerCase() === letter.toLowerCase()
+  const canTypeOn = !isListening && !ownPauseConfig.isOpen && (willRepeat || wordIndex < words.length - 1)
+  /** A second n for ん can be one. The e of `ue` for ü always belongs to the word before. */
+  const isFirstOfNext = (letter: string) =>
+    isNotationHidden && canTypeOn && (willRepeat ? word : words[wordIndex + 1])?.name[0].toLowerCase() === letter.toLowerCase()
 
   const typeLetter = useStableCallback((action: WordUpdateAction) => {
     if (action.type === 'add') {
@@ -928,20 +939,19 @@ export default function WordComponent({
       pending.saved = true
       const isPeeked = takeShown(word, pending.practiceId) || isPeekedRef.current
       if (isPeeked) dispatch({ type: TypingStateActionType.REPORT_PEEKED_WORD })
-      saveWordRecord(
-        pending.createRecord({
-          word: word.name,
-          wrongCount: wordState.wrongCount,
-          letterTimeArray: wordState.letterTimeArray,
-          letterMistake: wordState.letterMistake,
-          isPeeked,
-          dictation: getDictation(),
-          isListening: isListening && !hasNoSound,
-          firstKeyTime: firstKeyTimeRef.current,
-        }),
-        pending.draft ?? createWordDraft(),
-        pending.practiceId,
-      )
+      const record = pending.createRecord({
+        word: word.name,
+        wrongCount: wordState.wrongCount,
+        letterTimeArray: wordState.letterTimeArray,
+        letterMistake: wordState.letterMistake,
+        isPeeked,
+        dictation: getDictation(),
+        isListening: isListening && !hasNoSound,
+        firstKeyTime: firstKeyTimeRef.current,
+      })
+      const thinkingTime = getThinkingTime(record)
+      if (thinkingTime !== undefined) dispatch({ type: TypingStateActionType.REPORT_THINKING_TIME, time: thinkingTime })
+      saveWordRecord(record, pending.draft ?? createWordDraft(), pending.practiceId)
     }
     if (!completionPauseConfig.isOpen) {
       onFinish()
@@ -1079,7 +1089,9 @@ export default function WordComponent({
         </div>
         <div ref={detailsRef} className="flex min-h-8 items-center justify-center gap-1.5">
           {/* The phonetic gives away much of the spelling. */}
-          {phoneticConfig.isOpen && (!isListening || isMeaningDue || isHoveringWord) && <Phonetic word={word} />}
+          {phoneticConfig.isOpen && (!isListening || isMeaningDue || isHoveringWord) && (
+            <Phonetic word={word} wordSize={drawnWord.length > LONG_TEXT_LENGTH ? undefined : foreignFont} />
+          )}
           {pronunciationIsOpen && (
             <WordPronunciationIcon
               word={word}

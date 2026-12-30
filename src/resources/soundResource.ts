@@ -73,6 +73,24 @@ export const LANG_PRON_MAP: LanguagePronunciationMap = {
       },
     ],
   },
+  fr: {
+    defaultPronIndex: 0,
+    pronunciation: [
+      {
+        name: '法语',
+        pron: 'fr',
+      },
+    ],
+  },
+  es: {
+    defaultPronIndex: 0,
+    pronunciation: [
+      {
+        name: '西班牙语',
+        pron: 'es',
+      },
+    ],
+  },
   romaji: {
     defaultPronIndex: 0,
     pronunciation: [

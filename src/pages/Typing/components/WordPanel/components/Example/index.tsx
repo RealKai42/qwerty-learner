@@ -57,9 +57,12 @@ export function useDictNote(dictId: string | undefined, wordName: string | undef
   return { notesUrl, notesLoaded: notes !== undefined, isLoading, note }
 }
 
+/** The languages whose sentences say how their word is written there. */
+const LANGUAGES_WITH_FORMS = ['de', 'ko', 'fr', 'es']
+
 /** The sentence in parts, with its word apart. The word of a sentence in Japanese or in code is not looked for. */
 const splitExample = ({ en, text, lang, form }: WordExample, word: string) =>
-  en || (text && (lang === 'de' || lang === 'ko')) ? splitAtWord(en || (text ?? ''), form ?? toForm(word, lang)) : undefined
+  en || (text && lang && LANGUAGES_WITH_FORMS.includes(lang)) ? splitAtWord(en || (text ?? ''), form ?? toForm(word, lang)) : undefined
 
 /** Whether the sentence can be shown in dictation, with a line in place of the word. English sentences have been checked for it. */
 export const canHideWord = (example: WordExample, word: string) =>
@@ -181,6 +184,8 @@ export function ExampleText({
   const hasNotesDict = Boolean(dictId && getNotesUrl(dictId))
   const textLang = example.ja ? 'ja' : example.lang && example.lang !== 'code' ? example.lang : undefined
   const isCodeExample = !example.ja && example.lang === 'code'
+  // It takes no room, or it could go to a line of its own.
+  const button = action && <span className="-mr-8 inline-block align-middle phone:-mr-11">{action}</span>
 
   return (
     <>
@@ -194,6 +199,7 @@ export function ExampleText({
           }`}
         >
           <Sentence example={example} word={word} isWordHidden={isWordHidden} />
+          {button}
         </p>
       ) : (
         /* The translator of a browser puts its own elements in place of the text. React then fails to change a part of the sentence, so another sentence is another element. */
@@ -204,8 +210,7 @@ export function ExampleText({
           className="text-[calc(17em/18)] leading-normal text-secondary-foreground phone:text-[1em]"
         >
           <Sentence example={example} word={word} isWordHidden={isWordHidden} />
-          {/* It takes no room, or it could go to a line of its own. */}
-          {action && <span className="-mr-8 inline-block align-middle phone:-mr-11">{action}</span>}
+          {button}
         </p>
       )}
       <p className="mt-0.5 text-[calc(14em/18)] leading-normal text-muted-foreground phone:text-[0.867em]">

@@ -102,12 +102,79 @@ test('from memory, an accent that was left out is pointed out and is not a mista
   expect(await mistakes(page)).toBe(0)
 })
 
+test('who types on after an accent was left out does not wait, and loses no letter', async ({ page }) => {
+  const words = ['grün', 'schön', 'essen', 'müde'].map((name) => ({ name, trans: [`释义 ${name}`] }))
+  await open(page, true, words)
+  await page.keyboard.type('grunschonessen', { delay: 60 })
+  await word(page, '____')
+  await page.keyboard.type('mude')
+  await expect(page.getByText('注意 ü')).toBeVisible()
+  // Nothing comes after the last word, and it stays as long as before.
+  await page.keyboard.type('x')
+  await expect(page.getByText('注意 ü')).toBeVisible()
+  await expect.poll(() => mistakes(page)).toBe(0)
+})
+
+test('on a phone, an accent that was left out from memory is marked in the word before', async ({ browser }) => {
+  const context = await browser.newContext({ ...phone, locale: 'zh-CN' })
+  const page = await context.newPage()
+  await page.route('**/dicts/NewGenerationCollegeGerman1.json*', (route) =>
+    route.fulfill({ json: ['grün', 'Mann', 'schön'].map((name) => ({ name, trans: [`释义 ${name}`] })) }),
+  )
+  await page.addInitScript(() => {
+    localStorage.setItem('currentDict', JSON.stringify('NewGenerationCollegeGerman1'))
+    localStorage.setItem('wordDictationConfig', JSON.stringify({ isOpen: true, type: 'hideAll', openBy: 'user' }))
+  })
+  await page.goto('/')
+  await page
+    .getByRole('button', { name: '开始练习' })
+    .or(page.getByRole('link', { name: '开始练习' }))
+    .first()
+    .tap()
+  await expect(page.getByTestId('phone-word')).toHaveText('____')
+  const keys = page.getByRole('region', { name: '键盘' })
+  const type = async (letters: string) => {
+    for (const letter of letters) await keys.getByRole('button', { name: letter, exact: true }).tap()
+  }
+  await type('grun')
+  const before = page.getByRole('button', { name: '上一个词' })
+  await expect(before).toContainText('grün')
+  await expect(before.locator('.text-warning')).toHaveText('ü')
+  await type('mann')
+  await expect(before).toContainText('Mann')
+  await expect(before.locator('.text-warning')).toHaveCount(0)
+  // The last word stays for a moment.
+  await type('schon')
+  await expect(page.getByTestId('phone-word').locator('[class*=noted]')).toHaveText('ö')
+  await expect(page.getByTestId('phone-word')).toBeHidden()
+  await context.close()
+})
+
 test('from memory, the whole of ue at the end of a word is not pointed out', async ({ page }) => {
   const words = ['Menü', 'Straße'].map((name) => ({ name, trans: [`释义 ${name}`] }))
   await open(page, true, words)
   await page.keyboard.type('Menue')
   expect(await page.getByText('注意 ü').count()).toBe(0)
   await word(page, '______')
+  expect(await mistakes(page)).toBe(0)
+})
+
+test('the e of ue is no letter of the next word, and who types on after it does not wait', async ({ page }) => {
+  const words = ['Menü', 'essen', 'Menü', 'Mann', 'grüßen'].map((name) => ({ name, trans: [`释义 ${name}`] }))
+  await open(page, true, words)
+  await page.keyboard.type('MenueessenMenueMann', { delay: 40 })
+  await word(page, '______')
+  await expect(page.getByText('释义 grüßen')).toBeVisible()
+  expect(await mistakes(page)).toBe(0)
+})
+
+test('a Space after the e of ue is no mistake, whenever it comes', async ({ page }) => {
+  const words = ['Menü', 'Mann', 'Menü', 'ab', 'hören'].map((name) => ({ name, trans: [`释义 ${name}`] }))
+  await open(page, true, words)
+  await page.keyboard.type('Menue Mann  Menu', { delay: 40 })
+  await page.waitForTimeout(1500)
+  await page.keyboard.type(' ab ', { delay: 40 })
+  await word(page, '_____')
   expect(await mistakes(page)).toBe(0)
 })
 
@@ -451,4 +518,30 @@ test('without the number of letters, the first s of ß is on the line, and no ti
   await expect(line).toHaveText('Stras')
   await page.keyboard.type('s')
   await expect(line).toHaveText('Straß')
+})
+
+test('when mistakes stay, a wrong key for ß or ü is one mistake, and the other key of the letter is none', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('errorHandleConfig', JSON.stringify({ type: 'continue' })))
+  await open(page, false, WORDS.slice(1))
+  await page.keyboard.type('Straxse', { delay: 40 })
+  await expect.poll(() => mistakes(page)).toBe(1)
+  // The word waits for the correction, and takes no letter more.
+  await page.keyboard.type('n')
+  for (let i = 0; i < 2; i++) await page.keyboard.press('Backspace')
+  await page.keyboard.type('sse', { delay: 40 })
+  await word(page, 'Menü')
+  await page.keyboard.type('Menxe', { delay: 40 })
+  await page.keyboard.press('Backspace')
+  await page.keyboard.type('ue', { delay: 40 })
+  await word(page, 'Mann')
+  expect(await mistakes(page)).toBe(2)
+})
+
+test('when capital letters count, those of ss for ß do too', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('isIgnoreCase', 'false'))
+  await open(page, false, WORDS.slice(1))
+  await page.keyboard.type('Stra')
+  await typeMistake(page, 'S')
+  await page.keyboard.type('Strasse')
+  await word(page, 'Menü')
 })

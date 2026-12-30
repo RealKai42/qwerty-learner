@@ -104,6 +104,13 @@ test.describe('the practice in the chapters', () => {
     expect(history).toMatchObject({ firstDay: 3, lastDay: 20 })
   })
 
+  test('a word that came to mind late keeps that with its day', () => {
+    let history = addPractice(undefined, copied, 0)
+    history = addPractice(history, recalled, 2, true)
+    history = addPractice(history, { ...recalled, wrongCount: 3 }, 4, true)
+    expect(getPracticeResults(history)).toEqual([{ ...right(2), isSlow: true }, wrong(4)])
+  })
+
   test('on the same day, the card counts and not the chapter', () => {
     expect(uniteResults([right(1), right(5)], [wrong(5), right(9)])).toEqual([right(1), wrong(5), right(9)])
   })
