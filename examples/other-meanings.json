@@ -19854,6 +19854,23 @@
           "充满电的"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 电荷 v. 充电；收费"
+      ],
+      "en": "The charge on an electron is negative.",
+      "zh": "电子带负电荷。",
+      "c": [
+        [
+          "positive charge",
+          "正电荷"
+        ],
+        [
+          "negative charge",
+          "负电荷"
+        ]
+      ]
     }
   ],
   "charm": [
@@ -22989,6 +23006,23 @@
       ],
       "k": "diff",
       "m": "coil是螺旋线圈，coin是硬币。"
+    },
+    {
+      "for": [
+        "n. 线圈（绕成圈的导线）"
+      ],
+      "en": "Move the magnet into the coil.",
+      "zh": "把磁铁插进线圈。",
+      "c": [
+        [
+          "the primary coil",
+          "原线圈"
+        ],
+        [
+          "the secondary coil",
+          "副线圈"
+        ]
+      ]
     }
   ],
   "coin": [
@@ -24805,6 +24839,19 @@
       ],
       "k": "split",
       "m": "com（一起）+pon（放）+ent→组成件"
+    },
+    {
+      "for": [
+        "n. 分量；零件"
+      ],
+      "en": "Find the vertical component of the force.",
+      "zh": "求这个力的竖直分量。",
+      "c": [
+        [
+          "a horizontal component",
+          "水平分量"
+        ]
+      ]
     }
   ],
   "compose": [
@@ -29144,6 +29191,14 @@
       ],
       "k": "use",
       "m": "a couple of后接复数名词，口语中表“几个”。"
+    },
+    {
+      "for": [
+        "n. 力偶；一对"
+      ],
+      "en": "A couple makes an object turn without moving along.",
+      "zh": "力偶使物体转动而不平移。",
+      "none": "沿用默认的不合适"
     }
   ],
   "course": [
@@ -30318,6 +30373,14 @@
       ],
       "k": "diff",
       "m": "crest是波峰，trough是波谷"
+    },
+    {
+      "for": [
+        "n. 波峰；山顶"
+      ],
+      "en": "The boat rises on the crest of the wave.",
+      "zh": "船被波峰托起。",
+      "none": "沿用默认的不合适"
     }
   ],
   "crib": [
@@ -31507,6 +31570,23 @@
       ],
       "k": "diff",
       "m": "current 电流，voltage 电压"
+    },
+    {
+      "for": [
+        "n. 电流；水流 adj. 当前的"
+      ],
+      "en": "The current in the circuit is 2 A.",
+      "zh": "电路中的电流是 2 安。",
+      "c": [
+        [
+          "direct current",
+          "直流电"
+        ],
+        [
+          "alternating current",
+          "交流电"
+        ]
+      ]
     }
   ],
   "curse": [
@@ -34278,6 +34358,14 @@
       ],
       "k": "use",
       "m": "高低用 high/low 修饰，不用 big/small"
+    },
+    {
+      "for": [
+        "n. 密度（单位体积的质量）"
+      ],
+      "en": "The density of ice is lower than that of water.",
+      "zh": "冰的密度比水小。",
+      "none": "沿用默认的不合适"
     }
   ],
   "dent": [
@@ -36420,6 +36508,14 @@
       ],
       "k": "use",
       "m": "此义偏正式，日常多用 fire 或 dismiss。"
+    },
+    {
+      "for": [
+        "v. 放电 n. 放电"
+      ],
+      "en": "The capacitor will discharge through the resistor.",
+      "zh": "电容器会通过电阻器放电。",
+      "none": "沿用默认的不合适"
     }
   ],
   "discipline": [
@@ -36892,6 +36988,14 @@
       ],
       "k": "use",
       "m": "统计学：数据偏离中心的离散程度"
+    },
+    {
+      "for": [
+        "n. 色散；分散"
+      ],
+      "en": "A prism causes the dispersion of white light.",
+      "zh": "棱镜使白光发生色散。",
+      "none": "沿用默认的不合适"
     }
   ],
   "displace": [
@@ -38718,6 +38822,19 @@
         [
           "drag and drop",
           "拖放"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. （流体的）阻力 v. 拖"
+      ],
+      "en": "The drag on the car rises with speed.",
+      "zh": "汽车受到的阻力随速度增大。",
+      "c": [
+        [
+          "a drag force",
+          "阻力"
         ]
       ]
     }
@@ -45223,6 +45340,14 @@
       ],
       "k": "use",
       "m": "extension cord 是电源延长线"
+    },
+    {
+      "for": [
+        "n. 伸长量；延伸"
+      ],
+      "en": "The extension of the spring is 4 cm.",
+      "zh": "弹簧的伸长量是 4 厘米。",
+      "none": "沿用默认的不合适"
     }
   ],
   "exterior": [
@@ -52213,6 +52338,19 @@
       ],
       "k": "use",
       "m": "产品用语，指妨碍用户完成操作的麻烦。"
+    },
+    {
+      "for": [
+        "n. 摩擦力"
+      ],
+      "en": "Oil reduces the friction between the parts.",
+      "zh": "机油能减小零件之间的摩擦力。",
+      "c": [
+        [
+          "a frictional force",
+          "摩擦力"
+        ]
+      ]
     }
   ],
   "friend": [
@@ -62060,6 +62198,14 @@
       ],
       "k": "diff",
       "m": "物理指力与作用时间之积，日常多指「一时冲动」。"
+    },
+    {
+      "for": [
+        "n. 冲量；冲动"
+      ],
+      "en": "Impulse equals the change in momentum.",
+      "zh": "冲量等于动量的变化。",
+      "none": "沿用默认的不合适"
     }
   ],
   "imputation": [
@@ -64320,6 +64466,14 @@
       ],
       "k": "diff",
       "m": "intensity 指强度；density 指密度"
+    },
+    {
+      "for": [
+        "n. 强度（单位面积上的功率）"
+      ],
+      "en": "The intensity of the light falls with distance.",
+      "zh": "光的强度随距离减小。",
+      "none": "沿用默认的不合适"
     }
   ],
   "intent": [
@@ -73432,6 +73586,19 @@
       "en": "Find the magnitude of the vector.",
       "zh": "求这个向量的模。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. （矢量的）大小，数值"
+      ],
+      "en": "Give the magnitude and direction of the force.",
+      "zh": "写出这个力的大小和方向。",
+      "c": [
+        [
+          "order of magnitude",
+          "数量级"
+        ]
+      ]
     }
   ],
   "magpie": [
@@ -78499,6 +78666,14 @@
       ],
       "k": "diff",
       "m": "mole 还可指痣、卧底，靠语境区分"
+    },
+    {
+      "for": [
+        "n. 摩尔"
+      ],
+      "en": "One mole of any gas has the same number of molecules.",
+      "zh": "一摩尔任何气体的分子数都相同。",
+      "none": "沿用默认的不合适"
     }
   ],
   "moment": [
@@ -78524,6 +78699,14 @@
       ],
       "k": "diff",
       "m": "物理中指“矩”，不是“瞬间”"
+    },
+    {
+      "for": [
+        "n. 力矩；片刻"
+      ],
+      "en": "The moment of a force depends on its distance from the pivot.",
+      "zh": "力矩取决于力到支点的距离。",
+      "none": "沿用默认的不合适"
     }
   ],
   "monitor": [
@@ -89145,6 +89328,14 @@
       ],
       "k": "diff",
       "m": "period是周期时长，frequency是频率，互为倒数"
+    },
+    {
+      "for": [
+        "n. 周期；时期"
+      ],
+      "en": "The period of the pendulum is two seconds.",
+      "zh": "这个摆的周期是两秒。",
+      "none": "沿用默认的不合适"
     }
   ],
   "peripheral": [
@@ -90725,6 +90916,14 @@
       ],
       "k": "use",
       "m": "后接into或to引出新的职业方向。"
+    },
+    {
+      "for": [
+        "n. 支点，转轴"
+      ],
+      "en": "Move the load closer to the pivot.",
+      "zh": "把重物移近支点。",
+      "none": "沿用默认的不合适"
     }
   ],
   "place": [
@@ -93797,6 +93996,14 @@
           "…的几次方"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 功率；力量"
+      ],
+      "en": "The power of the motor is 500 W.",
+      "zh": "这台电动机的功率是 500 瓦。",
+      "none": "沿用默认的不合适"
     }
   ],
   "powerful": [
@@ -98565,6 +98772,15 @@
         "n. 量子论；额"
       ],
       "none": "原释义异常或与词条不匹配"
+    },
+    {
+      "for": [
+        "n. 量子（能量的最小一份）"
+      ],
+      "en": "Light energy comes in small packets, each called a quantum.",
+      "zh": "光能是一小份一小份的，每一份叫一个量子。",
+      "k": "use",
+      "m": "复数是 quanta"
     }
   ],
   "quarry": [
@@ -105056,6 +105272,14 @@
       ],
       "k": "split",
       "m": "re-（回）+ son（声）：回响引申为联想"
+    },
+    {
+      "for": [
+        "n. 共振"
+      ],
+      "en": "Resonance can break a glass.",
+      "zh": "共振能把玻璃杯震碎。",
+      "none": "沿用默认的不合适"
     }
   ],
   "resonate": [
@@ -123951,6 +124175,14 @@
       ],
       "k": "diff",
       "m": "strain 应变，stress 应力"
+    },
+    {
+      "for": [
+        "n. 应变；拉紧"
+      ],
+      "en": "Strain has no unit.",
+      "zh": "应变没有单位。",
+      "none": "沿用默认的不合适"
     }
   ],
   "strait": [
@@ -124335,6 +124567,21 @@
         [
           "under stress",
           "在压力之下"
+        ]
+      ],
+      "k": "diff",
+      "m": "stress 应力，strain 应变"
+    },
+    {
+      "for": [
+        "n. 应力；压力"
+      ],
+      "en": "Stress is the force divided by the area.",
+      "zh": "应力等于力除以面积。",
+      "c": [
+        [
+          "tensile stress",
+          "拉伸应力"
         ]
       ],
       "k": "diff",
@@ -130259,6 +130506,14 @@
           "肌肉紧张"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 张力，拉力；紧张"
+      ],
+      "en": "Find the tension in the string.",
+      "zh": "求绳子的张力。",
+      "none": "沿用默认的不合适"
     }
   ],
   "tentatively": [
@@ -131346,6 +131601,14 @@
       ],
       "k": "spell",
       "m": "过去式和过去分词仍是 thrust，不加 -ed。"
+    },
+    {
+      "for": [
+        "n. 推力"
+      ],
+      "en": "The thrust of the engine pushes the rocket up.",
+      "zh": "发动机的推力把火箭往上推。",
+      "none": "沿用默认的不合适"
     }
   ],
   "thump": [
@@ -134790,6 +135053,15 @@
       ],
       "k": "spell",
       "m": "ough 读 /ɒf/，trough 与 off 押韵。"
+    },
+    {
+      "for": [
+        "n. 波谷；水槽"
+      ],
+      "en": "The boat drops into the trough of the wave.",
+      "zh": "船落入波谷。",
+      "k": "spell",
+      "m": "gh 读 /f/"
     }
   ],
   "true": [
@@ -136170,6 +136442,19 @@
       ],
       "k": "diff",
       "m": "uniform指整齐划一，united指团结联合。"
+    },
+    {
+      "for": [
+        "adj. 均匀的；匀速的 n. 制服"
+      ],
+      "en": "The ball moves with uniform acceleration.",
+      "zh": "这个球做匀加速运动。",
+      "c": [
+        [
+          "a uniform field",
+          "匀强场"
+        ]
+      ]
     }
   ],
   "union": [
@@ -137672,6 +137957,21 @@
       ],
       "k": "diff",
       "m": "vector 长度可变；内置数组长度固定"
+    },
+    {
+      "for": [
+        "n. 矢量，向量"
+      ],
+      "en": "Velocity is a vector.",
+      "zh": "速度是矢量。",
+      "c": [
+        [
+          "a vector quantity",
+          "矢量"
+        ]
+      ],
+      "k": "diff",
+      "m": "矢量有方向，标量没有方向"
     }
   ],
   "vehicle": [
@@ -139981,6 +140281,15 @@
           "边的权重"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 重力，重量"
+      ],
+      "en": "Weight is a force, so it is measured in newtons.",
+      "zh": "重力是一种力，所以单位是牛顿。",
+      "k": "diff",
+      "m": "weight 是力，mass 是质量"
     }
   ],
   "weighting": [
@@ -143009,6 +143318,15 @@
           "关键节点"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 波节"
+      ],
+      "en": "The string does not move at a node.",
+      "zh": "弦在波节处不动。",
+      "k": "diff",
+      "m": "node 不振动，antinode 振幅最大"
     }
   ],
   "toleration": [
@@ -146660,6 +146978,14 @@
       ],
       "k": "diff",
       "m": "precision 指重复一致，accuracy 指准"
+    },
+    {
+      "for": [
+        "n. 精密度（多次测得值相互接近的程度）"
+      ],
+      "en": "The readings show high precision because they are so close.",
+      "zh": "这些读数很接近，说明精密度高。",
+      "none": "沿用默认的不合适"
     }
   ],
   "accuracy": [
@@ -146704,6 +147030,15 @@
       ],
       "k": "spell",
       "m": "双写 c"
+    },
+    {
+      "for": [
+        "n. 准确度（测得值接近真实值的程度）"
+      ],
+      "en": "A better clock improves the accuracy of the result.",
+      "zh": "用更好的计时器可以提高结果的准确度。",
+      "k": "diff",
+      "m": "accuracy 指接近真值，precision 指读数一致"
     }
   ],
   "future-proof": [
@@ -150294,6 +150629,14 @@
       ],
       "k": "spell",
       "m": "读 /tɔːrk/，词尾 que 只发 /k/"
+    },
+    {
+      "for": [
+        "n. 力矩，转矩"
+      ],
+      "en": "Turning the bolt needs a large torque.",
+      "zh": "拧动这颗螺栓需要很大的力矩。",
+      "none": "沿用默认的不合适"
     }
   ],
   "gripper": [
@@ -150470,6 +150813,14 @@
       ],
       "k": "diff",
       "m": "anode 阳极/放电时负极；cathode 阴极"
+    },
+    {
+      "for": [
+        "n. 阳极"
+      ],
+      "en": "The electrons speed up towards the anode.",
+      "zh": "电子加速飞向阳极。",
+      "none": "沿用默认的不合适"
     }
   ],
   "electrolyte": [
@@ -150769,6 +151120,14 @@
           "半衰期延长"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 半衰期（一半原子核衰变所需的时间）"
+      ],
+      "en": "The half-life of this isotope is 8 days.",
+      "zh": "这种同位素的半衰期是 8 天。",
+      "none": "沿用默认的不合适"
     }
   ],
   "hybridoma": [
@@ -152917,6 +153276,19 @@
       ],
       "k": "diff",
       "m": "resistance 指电阻值，resistor 指电阻器"
+    },
+    {
+      "for": [
+        "n. 电阻；抵抗"
+      ],
+      "en": "The resistance of the wire is 5 ohms.",
+      "zh": "这根导线的电阻是 5 欧姆。",
+      "c": [
+        [
+          "internal resistance",
+          "内阻"
+        ]
+      ]
     }
   ],
   "permeability": [
@@ -153127,6 +153499,14 @@
           "正斜率"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 斜率；梯度"
+      ],
+      "en": "The gradient of the graph gives the speed.",
+      "zh": "图线的斜率表示速率。",
+      "none": "沿用默认的不合适"
     }
   ],
   "divergence": [
@@ -154117,6 +154497,19 @@
           "气压"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 压强（单位面积上的压力）"
+      ],
+      "en": "The pressure increases with depth.",
+      "zh": "压强随深度增大。",
+      "c": [
+        [
+          "gas pressure",
+          "气体压强"
+        ]
+      ]
     }
   ],
   "momentum": [
@@ -154138,6 +154531,19 @@
       ],
       "k": "diff",
       "m": "物理指质量与速度之积，日常比喻「势头」。"
+    },
+    {
+      "for": [
+        "n. 动量"
+      ],
+      "en": "A heavy truck has more momentum than a car at the same speed.",
+      "zh": "速度相同时，重型卡车的动量比小汽车大。",
+      "c": [
+        [
+          "the change in momentum",
+          "动量的变化"
+        ]
+      ]
     }
   ],
   "goallessness": [
@@ -160549,6 +160955,14 @@
           "抗压强度"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 密部；压缩"
+      ],
+      "en": "In a compression, the air particles are close together.",
+      "zh": "在密部，空气粒子靠得很近。",
+      "none": "沿用默认的不合适"
     }
   ],
   "axis": [
@@ -162621,6 +163035,15 @@
       ],
       "k": "split",
       "m": "micro（微）+ wave（波）"
+    },
+    {
+      "for": [
+        "n. 微波（一种电磁波）"
+      ],
+      "en": "Mobile phones use microwaves.",
+      "zh": "手机使用微波。",
+      "form": "microwaves",
+      "none": "沿用默认的不合适"
     }
   ],
   "dishwasher": [
@@ -163843,6 +164266,14 @@
       ],
       "k": "split",
       "m": "ultra-（超）+ sound（声）"
+    },
+    {
+      "for": [
+        "n. 超声波，超声检查"
+      ],
+      "en": "Bats use ultrasound to find their way.",
+      "zh": "蝙蝠用超声波辨别方向。",
+      "none": "沿用默认的不合适"
     }
   ],
   "epidural": [
@@ -165198,6 +165629,14 @@
       ],
       "k": "diff",
       "m": "brittle 硬而脆，fragile 泛指易损"
+    },
+    {
+      "for": [
+        "adj. 脆的"
+      ],
+      "en": "Glass is a brittle material.",
+      "zh": "玻璃是脆性材料。",
+      "none": "沿用默认的不合适"
     }
   ],
   "deformation": [
@@ -165217,6 +165656,14 @@
           "弹性变形"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 形变"
+      ],
+      "en": "The force causes a small deformation of the wire.",
+      "zh": "这个力使金属丝产生微小的形变。",
+      "none": "沿用默认的不合适"
     }
   ],
   "tolerance": [
@@ -165712,6 +166159,14 @@
           "塑性变形"
         ]
       ]
+    },
+    {
+      "for": [
+        "adj. 塑性的；塑料的 n. 塑料"
+      ],
+      "en": "The metal shows plastic deformation under a large load.",
+      "zh": "在大载荷下，金属会发生塑性形变。",
+      "none": "沿用默认的不合适"
     }
   ],
   "grease": [
@@ -166075,6 +166530,19 @@
         [
           "go into orbit",
           "进入轨道"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 轨道 v. 环绕…运行"
+      ],
+      "en": "The satellite is in orbit around the Earth.",
+      "zh": "这颗卫星在绕地球的轨道上。",
+      "c": [
+        [
+          "an elliptical orbit",
+          "椭圆轨道"
         ]
       ]
     }
@@ -166970,6 +167438,19 @@
       "en": "The image is a reflection of the shape in the y-axis.",
       "zh": "这个像是原图形关于 y 轴的对称图形。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 反射（光或声音弹回）"
+      ],
+      "en": "The reflection of light makes the mirror work.",
+      "zh": "镜子靠光的反射成像。",
+      "c": [
+        [
+          "total internal reflection",
+          "全反射"
+        ]
+      ]
     }
   ],
   "enlargement": [
@@ -166990,6 +167471,19 @@
       "en": "Multiply the vector by a scalar.",
       "zh": "用一个标量乘这个向量。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 标量 adj. 标量的"
+      ],
+      "en": "Speed is a scalar.",
+      "zh": "速率是标量。",
+      "c": [
+        [
+          "a scalar quantity",
+          "标量"
+        ]
+      ]
     }
   ],
   "calculus": [
@@ -167105,6 +167599,19 @@
           "相对频率"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 频率（每秒振动的次数）"
+      ],
+      "en": "The frequency of the sound is 440 Hz.",
+      "zh": "这个声音的频率是 440 赫兹。",
+      "c": [
+        [
+          "natural frequency",
+          "固有频率"
+        ]
+      ]
     }
   ],
   "combination": [
@@ -167141,6 +167648,445 @@
           "独立事件"
         ]
       ]
+    }
+  ],
+  "uncertainty": [
+    {
+      "for": [
+        "n. 不确定度；不确定"
+      ],
+      "en": "Write the uncertainty of each reading.",
+      "zh": "写出每个读数的不确定度。",
+      "c": [
+        [
+          "percentage uncertainty",
+          "百分比不确定度"
+        ]
+      ]
+    }
+  ],
+  "watt": [
+    {
+      "for": [
+        "n. 瓦特（功率的单位）"
+      ],
+      "en": "One watt is one joule per second.",
+      "zh": "一瓦特等于一焦耳每秒。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "velocity": [
+    {
+      "for": [
+        "n. 速度（有方向）"
+      ],
+      "en": "The velocity of the car is 20 m/s north.",
+      "zh": "这辆车的速度是 20 米每秒，方向向北。",
+      "c": [
+        [
+          "constant velocity",
+          "匀速"
+        ],
+        [
+          "initial velocity",
+          "初速度"
+        ]
+      ],
+      "k": "diff",
+      "m": "velocity 有方向，speed 没有方向"
+    }
+  ],
+  "acceleration": [
+    {
+      "for": [
+        "n. 加速度（速度变化的快慢）"
+      ],
+      "en": "The car has an acceleration of 3 metres per second squared.",
+      "zh": "这辆车的加速度是 3 米每二次方秒。",
+      "c": [
+        [
+          "constant acceleration",
+          "匀加速"
+        ]
+      ]
+    }
+  ],
+  "deceleration": [
+    {
+      "for": [
+        "n. 减速，负加速度"
+      ],
+      "en": "The brakes cause a large deceleration.",
+      "zh": "刹车产生很大的减速度。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "projectile": [
+    {
+      "for": [
+        "n. 抛体，抛射物"
+      ],
+      "en": "A thrown ball is a projectile.",
+      "zh": "抛出去的球是抛体。",
+      "c": [
+        [
+          "projectile motion",
+          "抛体运动"
+        ]
+      ]
+    }
+  ],
+  "equilibrium": [
+    {
+      "for": [
+        "n. 平衡（合力和合力矩都为零）"
+      ],
+      "en": "The forces are in equilibrium.",
+      "zh": "这些力处于平衡状态。",
+      "c": [
+        [
+          "be in equilibrium",
+          "处于平衡"
+        ]
+      ]
+    }
+  ],
+  "collision": [
+    {
+      "for": [
+        "n. 碰撞（两个物体相撞）"
+      ],
+      "en": "No kinetic energy is lost in the collision.",
+      "zh": "这次碰撞中没有动能损失。",
+      "c": [
+        [
+          "a head-on collision",
+          "迎面相撞"
+        ]
+      ]
+    }
+  ],
+  "efficiency": [
+    {
+      "for": [
+        "n. 效率（有用能量占总能量的比）"
+      ],
+      "en": "The efficiency of the machine is 60%.",
+      "zh": "这台机器的效率是 60%。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "dissipate": [
+    {
+      "for": [
+        "v. 耗散；消散"
+      ],
+      "en": "Friction makes the energy dissipate as heat.",
+      "zh": "摩擦使能量以热的形式耗散掉。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "thermocouple": [
+    {
+      "for": [
+        "n. 热电偶"
+      ],
+      "en": "A thermocouple can measure very high temperatures.",
+      "zh": "热电偶能测很高的温度。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "insulator": [
+    {
+      "for": [
+        "n. 绝缘体，绝热体"
+      ],
+      "en": "Wood is a good insulator.",
+      "zh": "木头是很好的绝热体。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "oscillation": [
+    {
+      "for": [
+        "n. 振动，振荡"
+      ],
+      "en": "Each oscillation takes two seconds.",
+      "zh": "每次振动用时两秒。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "rarefaction": [
+    {
+      "for": [
+        "n. 疏部"
+      ],
+      "en": "In a rarefaction, the air particles are far apart.",
+      "zh": "在疏部，空气粒子离得较远。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "superposition": [
+    {
+      "for": [
+        "n. 叠加（两列波的位移相加）"
+      ],
+      "en": "Interference comes from the superposition of waves.",
+      "zh": "干涉来自波的叠加。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "interference": [
+    {
+      "for": [
+        "n. 干涉（两列波叠加，加强或减弱）"
+      ],
+      "en": "The bright and dark lines show interference.",
+      "zh": "明暗相间的条纹说明发生了干涉。",
+      "c": [
+        [
+          "constructive interference",
+          "相长干涉"
+        ],
+        [
+          "destructive interference",
+          "相消干涉"
+        ]
+      ]
+    }
+  ],
+  "diffraction": [
+    {
+      "for": [
+        "n. 衍射"
+      ],
+      "en": "Diffraction is greatest when the gap is narrow.",
+      "zh": "缝越窄，衍射越明显。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "coherent": [
+    {
+      "for": [
+        "adj. 相干的；连贯的"
+      ],
+      "en": "The two sources must be coherent.",
+      "zh": "这两个波源必须是相干的。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "fringe": [
+    {
+      "for": [
+        "n. （干涉）条纹；边缘"
+      ],
+      "en": "Measure the distance between two bright fringes.",
+      "zh": "测量两条亮纹之间的距离。",
+      "form": "fringes",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "infrared": [
+    {
+      "for": [
+        "n. 红外线 adj. 红外的"
+      ],
+      "en": "The remote control uses infrared.",
+      "zh": "遥控器用的是红外线。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "ultraviolet": [
+    {
+      "for": [
+        "n. 紫外线 adj. 紫外的"
+      ],
+      "en": "Too much ultraviolet can burn your skin.",
+      "zh": "紫外线太强会晒伤皮肤。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "coulomb": [
+    {
+      "for": [
+        "n. 库仑（电荷量单位）"
+      ],
+      "en": "One coulomb flows past in one second.",
+      "zh": "一秒钟有一库仑的电荷流过。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "ampere": [
+    {
+      "for": [
+        "n. 安培（电流单位）"
+      ],
+      "en": "The fuse breaks at one ampere.",
+      "zh": "这根保险丝在一安培时熔断。",
+      "k": "use",
+      "m": "口语常缩短成 amp"
+    }
+  ],
+  "filament": [
+    {
+      "for": [
+        "n. 灯丝"
+      ],
+      "en": "The filament gets very hot and glows.",
+      "zh": "灯丝变得很热并发光。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "ammeter": [
+    {
+      "for": [
+        "n. 电流表"
+      ],
+      "en": "Connect the ammeter in series.",
+      "zh": "把电流表串联进电路。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "galvanometer": [
+    {
+      "for": [
+        "n. 灵敏电流计"
+      ],
+      "en": "The galvanometer shows no current.",
+      "zh": "灵敏电流计显示没有电流。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "electrostatic": [
+    {
+      "for": [
+        "adj. 静电的"
+      ],
+      "en": "Dust sticks to the screen by electrostatic force.",
+      "zh": "灰尘靠静电力粘在屏幕上。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "capacitance": [
+    {
+      "for": [
+        "n. 电容"
+      ],
+      "en": "The capacitance of this capacitor is 5 microfarads.",
+      "zh": "这个电容器的电容是 5 微法。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "tesla": [
+    {
+      "for": [
+        "n. 特斯拉（磁感应强度单位）"
+      ],
+      "en": "The field of this magnet is about one tesla.",
+      "zh": "这块磁铁的磁场约为一特斯拉。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "electromagnet": [
+    {
+      "for": [
+        "n. 电磁铁"
+      ],
+      "en": "The crane lifts the scrap with an electromagnet.",
+      "zh": "起重机用电磁铁吊起废铁。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "rectification": [
+    {
+      "for": [
+        "n. 整流；纠正"
+      ],
+      "en": "Diodes are used for rectification.",
+      "zh": "二极管用来整流。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "quark": [
+    {
+      "for": [
+        "n. 夸克"
+      ],
+      "en": "A proton is made of three quarks.",
+      "zh": "质子由三个夸克组成。",
+      "form": "quarks",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "positron": [
+    {
+      "for": [
+        "n. 正电子"
+      ],
+      "en": "A positron has a positive charge.",
+      "zh": "正电子带正电荷。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "annihilation": [
+    {
+      "for": [
+        "n. 湮灭；消灭"
+      ],
+      "en": "The annihilation of the pair gives two photons.",
+      "zh": "这一对粒子湮灭，产生两个光子。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "nucleus": [
+    {
+      "for": [
+        "n. 原子核；细胞核"
+      ],
+      "en": "Almost all the mass is in the nucleus.",
+      "zh": "几乎所有质量都集中在原子核里。",
+      "k": "use",
+      "m": "复数是 nuclei"
+    }
+  ],
+  "luminosity": [
+    {
+      "for": [
+        "n. 光度"
+      ],
+      "en": "The luminosity of a star is its total power.",
+      "zh": "恒星的光度就是它的总辐射功率。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "attenuation": [
+    {
+      "for": [
+        "n. 衰减"
+      ],
+      "en": "Bone causes more attenuation of X-rays than muscle.",
+      "zh": "骨头对 X 射线的衰减比肌肉大。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "transducer": [
+    {
+      "for": [
+        "n. 换能器"
+      ],
+      "en": "The transducer sends out ultrasound pulses.",
+      "zh": "换能器发出超声脉冲。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "tracer": [
+    {
+      "for": [
+        "n. 示踪剂"
+      ],
+      "en": "The doctor injects a tracer into the blood.",
+      "zh": "医生把示踪剂注入血液。",
+      "none": "沿用默认的不合适"
     }
   ]
 }

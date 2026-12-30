@@ -187311,5 +187311,94 @@
   "cotangent": {
     "en": "The cotangent is one over the tangent.",
     "zh": "余切等于正切分之一。"
+  },
+  "newton": {
+    "en": "The weight of the apple is about one newton.",
+    "zh": "这个苹果的重力约为一牛顿。"
+  },
+  "joule": {
+    "en": "It takes one joule to lift an apple by one metre.",
+    "zh": "把一个苹果举高一米约需一焦耳的能量。"
+  },
+  "upthrust": {
+    "en": "The upthrust equals the weight of the water pushed aside.",
+    "zh": "浮力等于排开的水的重力。"
+  },
+  "pascal": {
+    "en": "One pascal is one newton per square metre.",
+    "zh": "一帕斯卡等于一牛顿每平方米。"
+  },
+  "kelvin": {
+    "en": "Water freezes at about 273 kelvin.",
+    "zh": "水约在 273 开尔文结冰。"
+  },
+  "hertz": {
+    "en": "One hertz means one cycle per second.",
+    "zh": "一赫兹就是每秒一个周期。"
+  },
+  "wavefront": {
+    "en": "The wavefronts are closer together in shallow water.",
+    "zh": "在浅水里，波阵面之间更密。",
+    "form": "wavefronts"
+  },
+  "antinode": {
+    "en": "The string moves most at an antinode.",
+    "zh": "弦在波腹处振动最强。"
+  },
+  "polarisation": {
+    "en": "Only transverse waves show polarisation.",
+    "zh": "只有横波才有偏振现象。"
+  },
+  "resistivity": {
+    "en": "Copper has a low resistivity.",
+    "zh": "铜的电阻率很低。"
+  },
+  "rheostat": {
+    "en": "Turn the rheostat to change the current.",
+    "zh": "转动变阻器来改变电流。"
+  },
+  "thermistor": {
+    "en": "A thermistor can control a fire alarm.",
+    "zh": "热敏电阻可以用来控制火警报警器。"
+  },
+  "voltmeter": {
+    "en": "Connect the voltmeter across the lamp.",
+    "zh": "把电压表接在灯泡两端。"
+  },
+  "kilowatt-hour": {
+    "en": "One kilowatt-hour costs half a yuan.",
+    "zh": "一度电半块钱。"
+  },
+  "equipotential": {
+    "en": "No work is done along an equipotential.",
+    "zh": "沿等势线移动不做功。"
+  },
+  "farad": {
+    "en": "One farad is a very large unit.",
+    "zh": "一法拉是个很大的单位。"
+  },
+  "root-mean-square": {
+    "en": "The root-mean-square voltage is 230 V.",
+    "zh": "电压的均方根值是 230 伏。"
+  },
+  "electronvolt": {
+    "en": "An electronvolt is a very small amount of energy.",
+    "zh": "一电子伏特是很小的一份能量。"
+  },
+  "baryon": {
+    "en": "A baryon has three quarks.",
+    "zh": "重子由三个夸克组成。"
+  },
+  "meson": {
+    "en": "A meson has a quark and an antiquark.",
+    "zh": "介子由一个夸克和一个反夸克组成。"
+  },
+  "lepton": {
+    "en": "The electron is a lepton.",
+    "zh": "电子是轻子。"
+  },
+  "antiparticle": {
+    "en": "The positron is the antiparticle of the electron.",
+    "zh": "正电子是电子的反粒子。"
   }
 }

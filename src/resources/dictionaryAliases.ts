@@ -394,9 +394,10 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['旅行英语', '出国旅游', '机场', '点餐', '自由行'], ids: ['travel-survival-english'] },
   { words: ['留学生活', '校园英语', '海外租房', '实习求职'], ids: ['study-abroad-campus-life'] },
   { words: ['数学英语', '中学数学'], ids: ['intl-mathematics'] },
+  { words: ['物理英语', '中学物理'], ids: ['intl-physics'] },
   {
     words: ['国际课程', '国际学校', '国际高中', 'A Level', 'Alevel', 'IGCSE', 'IB', 'AP', '学科英语'],
-    ids: ['intl-mathematics'],
+    ids: ['intl-mathematics', 'intl-physics'],
   },
   { words: ['看病英语', '就医', '健身英语', '诊所', '医保'], ids: ['health-clinic-fitness'] },
   { words: ['机械英语', '机械制造', '机加工', '数控', '机床', '汽车英语', '汽车维修', '汽修', 'CNC'], ids: ['mechanical-automotive'] },

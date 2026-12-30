@@ -897,7 +897,7 @@ export const dictionaryTabs: DictionaryTab[] = [
       {
         name: '国际课程',
         accepts: hasTag('国际课程'),
-        items: ['intl-mathematics'],
+        items: ['intl-mathematics', 'intl-physics'],
       },
       {
         name: '商务 · 托业',

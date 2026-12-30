@@ -663402,5 +663402,265 @@
   },
   "unbiased estimate": {
     "none": "直观短语"
+  },
+  "physical quantity": {
+    "none": "直观短语"
+  },
+  "base unit": {
+    "none": "直观短语"
+  },
+  "derived unit": {
+    "none": "直观短语"
+  },
+  "order of magnitude": {
+    "none": "直观短语"
+  },
+  "systematic error": {
+    "none": "直观短语"
+  },
+  "random error": {
+    "none": "直观短语"
+  },
+  "zero error": {
+    "none": "直观短语"
+  },
+  "terminal velocity": {
+    "none": "直观短语"
+  },
+  "resultant force": {
+    "k": "use",
+    "m": "美式多说 net force"
+  },
+  "air resistance": {
+    "none": "直观短语"
+  },
+  "normal contact force": {
+    "none": "直观短语"
+  },
+  "centre of gravity": {
+    "none": "直观短语"
+  },
+  "principle of moments": {
+    "none": "直观短语"
+  },
+  "free-body diagram": {
+    "none": "直观短语"
+  },
+  "inelastic collision": {
+    "none": "直观短语"
+  },
+  "conservation of energy": {
+    "none": "直观短语"
+  },
+  "work done": {
+    "none": "直观短语"
+  },
+  "gravitational potential energy": {
+    "none": "直观短语"
+  },
+  "Hooke's law": {
+    "none": "直观短语"
+  },
+  "spring constant": {
+    "none": "直观短语"
+  },
+  "elastic limit": {
+    "none": "直观短语"
+  },
+  "limit of proportionality": {
+    "none": "直观短语"
+  },
+  "Young modulus": {
+    "none": "直观短语"
+  },
+  "angular speed": {
+    "none": "直观短语"
+  },
+  "centripetal acceleration": {
+    "none": "直观短语"
+  },
+  "circular motion": {
+    "none": "直观短语"
+  },
+  "gravitational field strength": {
+    "none": "直观短语"
+  },
+  "gravitational potential": {
+    "none": "直观短语"
+  },
+  "geostationary orbit": {
+    "none": "直观短语"
+  },
+  "specific heat capacity": {
+    "none": "直观短语"
+  },
+  "specific latent heat": {
+    "none": "直观短语"
+  },
+  "ideal gas": {
+    "none": "直观短语"
+  },
+  "Avogadro constant": {
+    "none": "直观短语"
+  },
+  "Boltzmann constant": {
+    "none": "直观短语"
+  },
+  "Brownian motion": {
+    "none": "直观短语"
+  },
+  "first law of thermodynamics": {
+    "none": "直观短语"
+  },
+  "hertz": {
+    "k": "spell",
+    "m": "单复数同形"
+  },
+  "simple harmonic motion": {
+    "none": "直观短语"
+  },
+  "forced oscillation": {
+    "none": "直观短语"
+  },
+  "stationary wave": {
+    "none": "直观短语"
+  },
+  "phase difference": {
+    "none": "直观短语"
+  },
+  "diffraction grating": {
+    "none": "直观短语"
+  },
+  "electromagnetic spectrum": {
+    "none": "直观短语"
+  },
+  "incident ray": {
+    "none": "直观短语"
+  },
+  "angle of incidence": {
+    "none": "直观短语"
+  },
+  "total internal reflection": {
+    "none": "直观短语"
+  },
+  "optical fibre": {
+    "none": "直观短语"
+  },
+  "converging lens": {
+    "none": "直观短语"
+  },
+  "diverging lens": {
+    "none": "直观短语"
+  },
+  "principal focus": {
+    "none": "直观短语"
+  },
+  "real image": {
+    "none": "直观短语"
+  },
+  "virtual image": {
+    "none": "直观短语"
+  },
+  "ray diagram": {
+    "none": "直观短语"
+  },
+  "charge carrier": {
+    "none": "直观短语"
+  },
+  "potential difference": {
+    "none": "直观短语"
+  },
+  "light-dependent resistor": {
+    "none": "直观短语"
+  },
+  "potential divider": {
+    "none": "直观短语"
+  },
+  "Kirchhoff's first law": {
+    "none": "直观短语"
+  },
+  "earth wire": {
+    "none": "直观短语"
+  },
+  "live wire": {
+    "none": "直观短语"
+  },
+  "electric field strength": {
+    "none": "直观短语"
+  },
+  "field line": {
+    "none": "直观短语"
+  },
+  "time constant": {
+    "none": "直观短语"
+  },
+  "magnetic flux density": {
+    "none": "直观短语"
+  },
+  "flux linkage": {
+    "none": "直观短语"
+  },
+  "permanent magnet": {
+    "none": "直观短语"
+  },
+  "Fleming's left-hand rule": {
+    "none": "直观短语"
+  },
+  "Hall effect": {
+    "none": "直观短语"
+  },
+  "work function": {
+    "none": "直观短语"
+  },
+  "threshold frequency": {
+    "none": "直观短语"
+  },
+  "emission spectrum": {
+    "none": "直观短语"
+  },
+  "absorption spectrum": {
+    "none": "直观短语"
+  },
+  "de Broglie wavelength": {
+    "none": "直观短语"
+  },
+  "nucleon number": {
+    "none": "直观短语"
+  },
+  "proton number": {
+    "none": "直观短语"
+  },
+  "alpha particle": {
+    "none": "直观短语"
+  },
+  "beta particle": {
+    "none": "直观短语"
+  },
+  "decay constant": {
+    "none": "直观短语"
+  },
+  "background radiation": {
+    "none": "直观短语"
+  },
+  "binding energy": {
+    "none": "直观短语"
+  },
+  "mass defect": {
+    "none": "直观短语"
+  },
+  "cloud chamber": {
+    "none": "直观短语"
+  },
+  "standard candle": {
+    "none": "直观短语"
+  },
+  "red giant": {
+    "none": "直观短语"
+  },
+  "Hubble's law": {
+    "none": "直观短语"
+  },
+  "acoustic impedance": {
+    "none": "直观短语"
   }
 }

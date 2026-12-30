@@ -72064,7 +72064,17 @@
   },
   "chain reaction": {
     "en": "The price rise set off a chain reaction across the economy.",
-    "zh": "价格上涨在整个经济中引发了连锁反应。"
+    "zh": "价格上涨在整个经济中引发了连锁反应。",
+    "other": [
+      {
+        "for": [
+          "链式反应"
+        ],
+        "en": "The control rods slow down the chain reaction.",
+        "zh": "控制棒减慢链式反应。",
+        "none": "直观短语"
+      }
+    ]
   },
   "chain store": {
     "en": "He works as a manager at a large chain store.",
@@ -77990,7 +78000,17 @@
   },
   "Faraday's law": {
     "en": "Faraday's law relates induced voltage to the rate of flux change.",
-    "zh": "法拉第定律将感应电压与磁通量变化率联系起来。"
+    "zh": "法拉第定律将感应电压与磁通量变化率联系起来。",
+    "other": [
+      {
+        "for": [
+          "法拉第定律"
+        ],
+        "en": "Faraday's law gives the size of the induced voltage.",
+        "zh": "法拉第定律给出感应电压的大小。",
+        "none": "直观短语"
+      }
+    ]
   },
   "Lenz's law": {
     "en": "Lenz's law states that induced current opposes the change causing it.",
@@ -78006,7 +78026,17 @@
   },
   "electric potential": {
     "en": "The electric potential decreases as we move away from a positive charge.",
-    "zh": "远离正电荷时，电势逐渐降低。"
+    "zh": "远离正电荷时，电势逐渐降低。",
+    "other": [
+      {
+        "for": [
+          "电势"
+        ],
+        "en": "The electric potential is high near a positive charge.",
+        "zh": "正电荷附近的电势高。",
+        "none": "直观短语"
+      }
+    ]
   },
   "Ohm's law": {
     "en": "Ohm's law links voltage, current, and resistance in many conductors.",
@@ -78018,11 +78048,31 @@
   },
   "alternating current": {
     "en": "Household outlets supply alternating current that reverses direction periodically.",
-    "zh": "家用插座提供方向周期性改变的交流电。"
+    "zh": "家用插座提供方向周期性改变的交流电。",
+    "other": [
+      {
+        "for": [
+          "交流电（缩写 a.c.）"
+        ],
+        "en": "The mains supply is alternating current.",
+        "zh": "市电是交流电。",
+        "none": "直观短语"
+      }
+    ]
   },
   "direct current": {
     "en": "A battery delivers direct current that flows in one direction.",
-    "zh": "电池输出沿单一方向流动的直流电。"
+    "zh": "电池输出沿单一方向流动的直流电。",
+    "other": [
+      {
+        "for": [
+          "直流电（缩写 d.c.）"
+        ],
+        "en": "A battery gives direct current.",
+        "zh": "电池提供直流电。",
+        "none": "直观短语"
+      }
+    ]
   },
   "magnetic flux": {
     "en": "Rotating the loop changes the magnetic flux passing through it.",
@@ -78050,7 +78100,17 @@
   },
   "electromotive force": {
     "en": "The electromotive force of a fresh cell slightly exceeds its terminal voltage.",
-    "zh": "新电池放电时，其电动势略高于端电压。"
+    "zh": "新电池放电时，其电动势略高于端电压。",
+    "other": [
+      {
+        "for": [
+          "电动势（缩写 e.m.f.）"
+        ],
+        "en": "The electromotive force of the cell is 1.5 V.",
+        "zh": "这节电池的电动势是 1.5 伏。",
+        "none": "直观短语"
+      }
+    ]
   },
   "equipotential surface": {
     "en": "No work is done moving a charge along an equipotential surface.",
@@ -78302,7 +78362,17 @@
   },
   "free fall": {
     "en": "Astronauts in orbit feel weightless because they are in continuous free fall.",
-    "zh": "轨道上的宇航员感到失重，是因为他们一直处于自由下落状态。"
+    "zh": "轨道上的宇航员感到失重，是因为他们一直处于自由下落状态。",
+    "other": [
+      {
+        "for": [
+          "自由落体"
+        ],
+        "en": "The stone is in free fall.",
+        "zh": "这块石头在做自由落体运动。",
+        "none": "直观短语"
+      }
+    ]
   },
   "elastic collision": {
     "en": "In an elastic collision, total kinetic energy is the same before and after.",
@@ -90055,7 +90125,17 @@
   },
   "progressive wave": {
     "en": "A progressive wave transports energy steadily away from its source.",
-    "zh": "前进波将能量持续地从波源向外传送。"
+    "zh": "前进波将能量持续地从波源向外传送。",
+    "other": [
+      {
+        "for": [
+          "行波"
+        ],
+        "en": "A progressive wave carries energy forward.",
+        "zh": "行波把能量向前传递。",
+        "none": "直观短语"
+      }
+    ]
   },
   "[shear coupled] PL waves": {
     "en": "Shear coupled PL waves appear clearly on long-period records at certain distances.",
@@ -106972,7 +107052,17 @@
   },
   "Big Bang": {
     "en": "Many scientists believe the universe began with the Big Bang.",
-    "zh": "许多科学家认为宇宙起源于大爆炸。"
+    "zh": "许多科学家认为宇宙起源于大爆炸。",
+    "other": [
+      {
+        "for": [
+          "大爆炸（宇宙起源理论）"
+        ],
+        "en": "The universe began with the Big Bang.",
+        "zh": "宇宙始于大爆炸。",
+        "none": "直观短语"
+      }
+    ]
   },
   "lay eggs": {
     "en": "Sea turtles return to sandy beaches to lay eggs at night.",
@@ -124234,5 +124324,351 @@
   "unbiased estimate": {
     "en": "Find an unbiased estimate of the variance.",
     "zh": "求方差的无偏估计值。"
+  },
+  "physical quantity": {
+    "en": "Mass is a physical quantity.",
+    "zh": "质量是一个物理量。"
+  },
+  "base unit": {
+    "en": "The metre is the base unit of length.",
+    "zh": "米是长度的基本单位。"
+  },
+  "derived unit": {
+    "en": "The newton is a derived unit.",
+    "zh": "牛顿是导出单位。"
+  },
+  "order of magnitude": {
+    "en": "Estimate the order of magnitude of the answer.",
+    "zh": "估计答案的数量级。"
+  },
+  "systematic error": {
+    "en": "A wrong zero setting causes a systematic error.",
+    "zh": "零点没调准会造成系统误差。"
+  },
+  "random error": {
+    "en": "Repeat the reading to reduce random error.",
+    "zh": "重复读数可以减小随机误差。"
+  },
+  "zero error": {
+    "en": "Check the micrometer for zero error.",
+    "zh": "检查千分尺有没有零点误差。"
+  },
+  "terminal velocity": {
+    "en": "The skydiver soon reaches terminal velocity.",
+    "zh": "跳伞者很快达到终极速度。"
+  },
+  "resultant force": {
+    "en": "The resultant force on the box is zero.",
+    "zh": "箱子受到的合力为零。"
+  },
+  "air resistance": {
+    "en": "Ignore air resistance in this question.",
+    "zh": "这道题忽略空气阻力。"
+  },
+  "normal contact force": {
+    "en": "The normal contact force acts upwards on the book.",
+    "zh": "书受到的支持力方向向上。"
+  },
+  "centre of gravity": {
+    "en": "A low centre of gravity makes the car stable.",
+    "zh": "重心低，车就稳。"
+  },
+  "principle of moments": {
+    "en": "Use the principle of moments to find the force.",
+    "zh": "用力矩平衡原理求这个力。"
+  },
+  "free-body diagram": {
+    "en": "Draw a free-body diagram for the block.",
+    "zh": "画出木块的受力分析图。"
+  },
+  "inelastic collision": {
+    "en": "Some kinetic energy is lost in an inelastic collision.",
+    "zh": "非弹性碰撞会损失一部分动能。"
+  },
+  "conservation of energy": {
+    "en": "The answer follows from conservation of energy.",
+    "zh": "这个答案由能量守恒得出。"
+  },
+  "work done": {
+    "en": "Find the work done by the force.",
+    "zh": "求这个力所做的功。"
+  },
+  "gravitational potential energy": {
+    "en": "The water loses gravitational potential energy as it falls.",
+    "zh": "水下落时重力势能减少。"
+  },
+  "Hooke's law": {
+    "en": "The spring obeys Hooke's law.",
+    "zh": "这根弹簧遵循胡克定律。"
+  },
+  "spring constant": {
+    "en": "A stiff spring has a large spring constant.",
+    "zh": "硬弹簧的劲度系数大。"
+  },
+  "elastic limit": {
+    "en": "Do not stretch the wire beyond its elastic limit.",
+    "zh": "不要把金属丝拉过弹性限度。"
+  },
+  "limit of proportionality": {
+    "en": "The graph is straight up to the limit of proportionality.",
+    "zh": "到比例极限为止，图线都是直的。"
+  },
+  "Young modulus": {
+    "en": "Steel has a large Young modulus.",
+    "zh": "钢的杨氏模量很大。"
+  },
+  "angular speed": {
+    "en": "The wheel turns at a constant angular speed.",
+    "zh": "轮子以恒定的角速率转动。"
+  },
+  "centripetal acceleration": {
+    "en": "The centripetal acceleration points to the centre.",
+    "zh": "向心加速度指向圆心。"
+  },
+  "circular motion": {
+    "en": "A satellite in orbit is in circular motion.",
+    "zh": "在轨卫星做圆周运动。"
+  },
+  "gravitational field strength": {
+    "en": "The gravitational field strength on the moon is much smaller.",
+    "zh": "月球上的重力场强度小得多。"
+  },
+  "gravitational potential": {
+    "en": "The gravitational potential at infinity is zero.",
+    "zh": "无穷远处的引力势为零。"
+  },
+  "geostationary orbit": {
+    "en": "A TV satellite is often in a geostationary orbit.",
+    "zh": "电视卫星常常位于地球静止轨道上。"
+  },
+  "specific heat capacity": {
+    "en": "Water has a high specific heat capacity.",
+    "zh": "水的比热容很大。"
+  },
+  "specific latent heat": {
+    "en": "Find the specific latent heat of ice.",
+    "zh": "求冰的比潜热。"
+  },
+  "ideal gas": {
+    "en": "An ideal gas has no forces between its molecules.",
+    "zh": "理想气体的分子之间没有作用力。"
+  },
+  "Avogadro constant": {
+    "en": "The Avogadro constant is the number of particles in one mole.",
+    "zh": "阿伏伽德罗常数就是一摩尔物质所含的粒子数。"
+  },
+  "Boltzmann constant": {
+    "en": "The Boltzmann constant links energy and temperature.",
+    "zh": "玻尔兹曼常数把能量和温度联系起来。"
+  },
+  "Brownian motion": {
+    "en": "Smoke particles in air show Brownian motion.",
+    "zh": "空气中的烟尘颗粒做布朗运动。"
+  },
+  "first law of thermodynamics": {
+    "en": "The first law of thermodynamics is about energy.",
+    "zh": "热力学第一定律讲的是能量。"
+  },
+  "simple harmonic motion": {
+    "en": "A mass on a spring moves in simple harmonic motion.",
+    "zh": "弹簧上的重物做简谐运动。"
+  },
+  "forced oscillation": {
+    "en": "The engine sets up a forced oscillation in the mirror.",
+    "zh": "发动机使后视镜产生受迫振动。"
+  },
+  "stationary wave": {
+    "en": "A guitar string makes a stationary wave.",
+    "zh": "吉他弦上形成驻波。"
+  },
+  "phase difference": {
+    "en": "The phase difference between the two waves is 90 degrees.",
+    "zh": "这两列波的相位差是 90 度。"
+  },
+  "diffraction grating": {
+    "en": "Shine the laser through a diffraction grating.",
+    "zh": "让激光穿过衍射光栅。"
+  },
+  "electromagnetic spectrum": {
+    "en": "Radio waves are part of the electromagnetic spectrum.",
+    "zh": "无线电波是电磁波谱的一部分。"
+  },
+  "incident ray": {
+    "en": "Draw the incident ray with an arrow.",
+    "zh": "画出入射光线并标上箭头。"
+  },
+  "angle of incidence": {
+    "en": "The angle of incidence equals the angle of reflection.",
+    "zh": "入射角等于反射角。"
+  },
+  "total internal reflection": {
+    "en": "Optical fibres work by total internal reflection.",
+    "zh": "光纤靠全反射工作。"
+  },
+  "optical fibre": {
+    "en": "The signal travels along an optical fibre.",
+    "zh": "信号沿光纤传播。"
+  },
+  "converging lens": {
+    "en": "A magnifying glass is a converging lens.",
+    "zh": "放大镜就是会聚透镜。"
+  },
+  "diverging lens": {
+    "en": "A diverging lens spreads the light out.",
+    "zh": "发散透镜使光线散开。"
+  },
+  "principal focus": {
+    "en": "The rays meet at the principal focus.",
+    "zh": "光线会聚于主焦点。"
+  },
+  "real image": {
+    "en": "You can show a real image on a screen.",
+    "zh": "实像可以显示在屏幕上。"
+  },
+  "virtual image": {
+    "en": "A plane mirror gives a virtual image.",
+    "zh": "平面镜成虚像。"
+  },
+  "ray diagram": {
+    "en": "Draw a ray diagram for this lens.",
+    "zh": "画出这个透镜的光路图。"
+  },
+  "charge carrier": {
+    "en": "Electrons are the charge carriers in a metal.",
+    "zh": "金属中的载流子是电子。",
+    "form": "charge carriers"
+  },
+  "potential difference": {
+    "en": "The potential difference across the lamp is 6 V.",
+    "zh": "灯泡两端的电势差是 6 伏。"
+  },
+  "light-dependent resistor": {
+    "en": "A light-dependent resistor turns on the street lamp at night.",
+    "zh": "光敏电阻在夜里让路灯亮起。"
+  },
+  "potential divider": {
+    "en": "Use a potential divider to get 3 V.",
+    "zh": "用分压器得到 3 伏的电压。"
+  },
+  "Kirchhoff's first law": {
+    "en": "Kirchhoff's first law is about current at a junction.",
+    "zh": "基尔霍夫第一定律讲的是节点处的电流。"
+  },
+  "earth wire": {
+    "en": "The earth wire keeps you safe.",
+    "zh": "地线能保证你的安全。"
+  },
+  "live wire": {
+    "en": "Never touch the live wire.",
+    "zh": "千万不要碰火线。"
+  },
+  "electric field strength": {
+    "en": "The electric field strength between the plates is constant.",
+    "zh": "两板之间的电场强度处处相同。"
+  },
+  "field line": {
+    "en": "Field lines never cross each other.",
+    "zh": "场线之间永不相交。",
+    "form": "field lines"
+  },
+  "time constant": {
+    "en": "After one time constant, the charge falls to 37%.",
+    "zh": "经过一个时间常数，电荷降到 37%。"
+  },
+  "magnetic flux density": {
+    "en": "The unit of magnetic flux density is the tesla.",
+    "zh": "磁感应强度的单位是特斯拉。"
+  },
+  "flux linkage": {
+    "en": "The flux linkage depends on the number of turns.",
+    "zh": "磁链取决于线圈的匝数。"
+  },
+  "permanent magnet": {
+    "en": "A compass needle is a permanent magnet.",
+    "zh": "指南针的指针是永久磁铁。"
+  },
+  "Fleming's left-hand rule": {
+    "en": "Fleming's left-hand rule gives the direction of the force.",
+    "zh": "弗莱明左手定则可以判断力的方向。"
+  },
+  "Hall effect": {
+    "en": "The sensor uses the Hall effect.",
+    "zh": "这个传感器利用了霍尔效应。"
+  },
+  "work function": {
+    "en": "The work function of this metal is 2.3 eV.",
+    "zh": "这种金属的逸出功是 2.3 电子伏。"
+  },
+  "threshold frequency": {
+    "en": "Below the threshold frequency, no electrons come out.",
+    "zh": "低于极限频率时，不会有电子逸出。"
+  },
+  "emission spectrum": {
+    "en": "Each element has its own emission spectrum.",
+    "zh": "每种元素都有自己的发射光谱。"
+  },
+  "absorption spectrum": {
+    "en": "The dark lines are part of the absorption spectrum.",
+    "zh": "这些暗线属于吸收光谱。"
+  },
+  "de Broglie wavelength": {
+    "en": "A faster electron has a shorter de Broglie wavelength.",
+    "zh": "电子越快，德布罗意波长越短。"
+  },
+  "nucleon number": {
+    "en": "The nucleon number of this atom is 12.",
+    "zh": "这个原子的核子数是 12。"
+  },
+  "proton number": {
+    "en": "The proton number tells you which element it is.",
+    "zh": "质子数决定它是哪种元素。"
+  },
+  "alpha particle": {
+    "en": "Paper can stop an alpha particle.",
+    "zh": "一张纸就能挡住阿尔法粒子。"
+  },
+  "beta particle": {
+    "en": "A beta particle is a fast electron.",
+    "zh": "贝塔粒子是高速电子。"
+  },
+  "decay constant": {
+    "en": "A large decay constant means a short half-life.",
+    "zh": "衰变常数大，半衰期就短。"
+  },
+  "background radiation": {
+    "en": "Subtract the background radiation from each reading.",
+    "zh": "从每个读数里减去本底辐射。"
+  },
+  "binding energy": {
+    "en": "Iron has a very high binding energy per nucleon.",
+    "zh": "铁的每核子结合能很高。"
+  },
+  "mass defect": {
+    "en": "The mass defect gives the energy released.",
+    "zh": "由质量亏损可以算出释放的能量。"
+  },
+  "cloud chamber": {
+    "en": "You can see the tracks in a cloud chamber.",
+    "zh": "在云室里能看到粒子的径迹。"
+  },
+  "standard candle": {
+    "en": "A supernova can be used as a standard candle.",
+    "zh": "超新星可以用作标准烛光。"
+  },
+  "white dwarf": {
+    "en": "The sun will end up as a white dwarf.",
+    "zh": "太阳最终会变成白矮星。"
+  },
+  "red giant": {
+    "en": "The star swells into a red giant.",
+    "zh": "这颗恒星膨胀成红巨星。"
+  },
+  "Hubble's law": {
+    "en": "By Hubble's law, distant galaxies move away faster.",
+    "zh": "根据哈勃定律，越远的星系退行越快。"
+  },
+  "acoustic impedance": {
+    "en": "Air and skin have very different acoustic impedance.",
+    "zh": "空气和皮肤的声阻抗差别很大。"
   }
 }

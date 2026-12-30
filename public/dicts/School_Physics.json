@@ -1,0 +1,2341 @@
+[
+  {
+    "name": "physical quantity",
+    "trans": [
+      "物理量"
+    ],
+    "usphone": "ˈfɪzɪkl ˈkwɑːntəti",
+    "ukphone": "ˈfɪzɪkl ˈkwɒntəti"
+  },
+  {
+    "name": "base unit",
+    "trans": [
+      "基本单位"
+    ],
+    "usphone": "ˈbeɪs ˈjuːnɪt",
+    "ukphone": "ˈbeɪs ˈjuːnɪt"
+  },
+  {
+    "name": "derived unit",
+    "trans": [
+      "导出单位"
+    ],
+    "usphone": "dɪˈraɪvd ˈjuːnɪt",
+    "ukphone": "dɪˈraɪvd ˈjuːnɪt"
+  },
+  {
+    "name": "magnitude",
+    "trans": [
+      "n. （矢量的）大小，数值"
+    ],
+    "usphone": "ˈmæɡnɪtuːd",
+    "ukphone": "ˈmæɡnɪtjuːd"
+  },
+  {
+    "name": "order of magnitude",
+    "trans": [
+      "数量级"
+    ],
+    "usphone": "ˈɔːrdər əv ˈmæɡnɪtuːd",
+    "ukphone": "ˈɔːdə əv ˈmæɡnɪtjuːd"
+  },
+  {
+    "name": "scalar",
+    "trans": [
+      "n. 标量",
+      "adj. 标量的"
+    ],
+    "usphone": "ˈskeɪlər",
+    "ukphone": "ˈskeɪlə"
+  },
+  {
+    "name": "vector",
+    "trans": [
+      "n. 矢量，向量"
+    ],
+    "usphone": "ˈvektər",
+    "ukphone": "ˈvektə"
+  },
+  {
+    "name": "component",
+    "trans": [
+      "n. 分量；零件"
+    ],
+    "usphone": "kəmˈpoʊnənt",
+    "ukphone": "kəmˈpəʊnənt"
+  },
+  {
+    "name": "uncertainty",
+    "trans": [
+      "n. 不确定度；不确定"
+    ],
+    "usphone": "ʌnˈsɜːrtnti",
+    "ukphone": "ʌnˈsɜːtnti"
+  },
+  {
+    "name": "systematic error",
+    "trans": [
+      "系统误差"
+    ],
+    "usphone": "ˌsɪstəˈmætɪk ˈerər",
+    "ukphone": "ˌsɪstəˈmætɪk ˈerə"
+  },
+  {
+    "name": "random error",
+    "trans": [
+      "随机误差"
+    ],
+    "usphone": "ˈrændəm ˈerər",
+    "ukphone": "ˈrændəm ˈerə"
+  },
+  {
+    "name": "zero error",
+    "trans": [
+      "零点误差"
+    ],
+    "usphone": "ˈzɪroʊ ˈerər",
+    "ukphone": "ˈzɪərəʊ ˈerə"
+  },
+  {
+    "name": "accuracy",
+    "trans": [
+      "n. 准确度（测得值接近真实值的程度）"
+    ],
+    "usphone": "ˈækjərəsi",
+    "ukphone": "ˈækjərəsi"
+  },
+  {
+    "name": "precision",
+    "trans": [
+      "n. 精密度（多次测得值相互接近的程度）"
+    ],
+    "usphone": "prɪˈsɪʒn",
+    "ukphone": "prɪˈsɪʒn"
+  },
+  {
+    "name": "stopwatch",
+    "trans": [
+      "n. 秒表"
+    ],
+    "usphone": "ˈstɑːpwɑːtʃ",
+    "ukphone": "ˈstɒpwɒtʃ"
+  },
+  {
+    "name": "newton",
+    "trans": [
+      "n. 牛顿（力的单位）"
+    ],
+    "usphone": "ˈnuːtn",
+    "ukphone": "ˈnjuːtn"
+  },
+  {
+    "name": "joule",
+    "trans": [
+      "n. 焦耳（能量的单位）"
+    ],
+    "usphone": "dʒuːl",
+    "ukphone": "dʒuːl"
+  },
+  {
+    "name": "watt",
+    "trans": [
+      "n. 瓦特（功率的单位）"
+    ],
+    "usphone": "wɑːt",
+    "ukphone": "wɒt"
+  },
+  {
+    "name": "kinematics",
+    "trans": [
+      "n. 运动学"
+    ],
+    "usphone": "ˌkɪnəˈmætɪks",
+    "ukphone": "ˌkɪnɪˈmætɪks"
+  },
+  {
+    "name": "displacement",
+    "trans": [
+      "n. 位移"
+    ],
+    "usphone": "dɪsˈpleɪsmənt",
+    "ukphone": "dɪsˈpleɪsmənt"
+  },
+  {
+    "name": "velocity",
+    "trans": [
+      "n. 速度（有方向）"
+    ],
+    "usphone": "vəˈlɑːsəti",
+    "ukphone": "vəˈlɒsəti"
+  },
+  {
+    "name": "acceleration",
+    "trans": [
+      "n. 加速度（速度变化的快慢）"
+    ],
+    "usphone": "əkˌseləˈreɪʃn",
+    "ukphone": "əkˌseləˈreɪʃn"
+  },
+  {
+    "name": "deceleration",
+    "trans": [
+      "n. 减速，负加速度"
+    ],
+    "usphone": "ˌdiːseləˈreɪʃn",
+    "ukphone": "ˌdiːseləˈreɪʃn"
+  },
+  {
+    "name": "uniform",
+    "trans": [
+      "adj. 均匀的；匀速的",
+      "n. 制服"
+    ],
+    "usphone": "ˈjuːnɪfɔːrm",
+    "ukphone": "ˈjuːnɪfɔːm"
+  },
+  {
+    "name": "free fall",
+    "trans": [
+      "自由落体"
+    ],
+    "usphone": "ˈfriː ˈfɔːl",
+    "ukphone": "ˈfriː ˈfɔːl"
+  },
+  {
+    "name": "terminal velocity",
+    "trans": [
+      "终极速度，收尾速度"
+    ],
+    "usphone": "ˈtɜːrmɪnl vəˈlɑːsəti",
+    "ukphone": "ˈtɜːmɪnl vəˈlɒsəti"
+  },
+  {
+    "name": "projectile",
+    "trans": [
+      "n. 抛体，抛射物"
+    ],
+    "usphone": "prəˈdʒektl",
+    "ukphone": "prəˈdʒektaɪl"
+  },
+  {
+    "name": "trajectory",
+    "trans": [
+      "n. 轨迹，弹道"
+    ],
+    "usphone": "trəˈdʒektəri",
+    "ukphone": "trəˈdʒektəri"
+  },
+  {
+    "name": "gradient",
+    "trans": [
+      "n. 斜率；梯度"
+    ],
+    "usphone": "ˈɡreɪdiənt",
+    "ukphone": "ˈɡreɪdiənt"
+  },
+  {
+    "name": "resultant force",
+    "trans": [
+      "合力"
+    ],
+    "usphone": "rɪˈzʌltənt ˈfɔːrs",
+    "ukphone": "rɪˈzʌltənt ˈfɔːs"
+  },
+  {
+    "name": "inertia",
+    "trans": [
+      "n. 惯性"
+    ],
+    "usphone": "ɪˈnɜːrʃə",
+    "ukphone": "ɪˈnɜːʃə"
+  },
+  {
+    "name": "friction",
+    "trans": [
+      "n. 摩擦力"
+    ],
+    "usphone": "ˈfrɪkʃn",
+    "ukphone": "ˈfrɪkʃən"
+  },
+  {
+    "name": "drag",
+    "trans": [
+      "n. （流体的）阻力",
+      "v. 拖"
+    ],
+    "usphone": "dræɡ",
+    "ukphone": "dræɡ"
+  },
+  {
+    "name": "air resistance",
+    "trans": [
+      "空气阻力"
+    ],
+    "usphone": "ˈer rɪˈzɪstəns",
+    "ukphone": "ˈeə rɪˈzɪstəns"
+  },
+  {
+    "name": "tension",
+    "trans": [
+      "n. 张力，拉力；紧张"
+    ],
+    "usphone": "ˈtenʃn",
+    "ukphone": "ˈtenʃn"
+  },
+  {
+    "name": "thrust",
+    "trans": [
+      "n. 推力"
+    ],
+    "usphone": "θrʌst",
+    "ukphone": "θrʌst"
+  },
+  {
+    "name": "upthrust",
+    "trans": [
+      "n. 浮力（美式多说 buoyant force）"
+    ],
+    "usphone": "ˈʌpθrʌst",
+    "ukphone": "ˈʌpθrʌst"
+  },
+  {
+    "name": "normal contact force",
+    "trans": [
+      "支持力，法向接触力"
+    ],
+    "usphone": "ˈnɔːrml ˈkɑːntækt ˈfɔːrs",
+    "ukphone": "ˈnɔːml ˈkɒntækt ˈfɔːs"
+  },
+  {
+    "name": "weight",
+    "trans": [
+      "n. 重力，重量"
+    ],
+    "usphone": "weɪt",
+    "ukphone": "weɪt"
+  },
+  {
+    "name": "mass",
+    "trans": [
+      "n. 质量"
+    ],
+    "usphone": "mæs",
+    "ukphone": "mæs"
+  },
+  {
+    "name": "centre of gravity",
+    "trans": [
+      "重心（美式 center of gravity）"
+    ],
+    "usphone": "ˈsentər əv ˈɡrævəti",
+    "ukphone": "ˈsentə əv ˈɡrævəti"
+  },
+  {
+    "name": "equilibrium",
+    "trans": [
+      "n. 平衡（合力和合力矩都为零）"
+    ],
+    "usphone": "ˌiːkwɪˈlɪbriəm",
+    "ukphone": "ˌiːkwɪˈlɪbriəm"
+  },
+  {
+    "name": "moment",
+    "trans": [
+      "n. 力矩；片刻"
+    ],
+    "usphone": "ˈmoʊmənt",
+    "ukphone": "ˈməʊmənt"
+  },
+  {
+    "name": "principle of moments",
+    "trans": [
+      "力矩平衡原理"
+    ],
+    "usphone": "ˈprɪnsəpl əv ˈmoʊmənts",
+    "ukphone": "ˈprɪnsəpl əv ˈməʊmənts"
+  },
+  {
+    "name": "torque",
+    "trans": [
+      "n. 力矩，转矩"
+    ],
+    "usphone": "tɔːrk",
+    "ukphone": "tɔːk"
+  },
+  {
+    "name": "couple",
+    "trans": [
+      "n. 力偶；一对"
+    ],
+    "usphone": "ˈkʌpl",
+    "ukphone": "ˈkʌpl"
+  },
+  {
+    "name": "pivot",
+    "trans": [
+      "n. 支点，转轴"
+    ],
+    "usphone": "ˈpɪvət",
+    "ukphone": "ˈpɪvət"
+  },
+  {
+    "name": "inclined plane",
+    "trans": [
+      "斜面"
+    ],
+    "usphone": "ɪnˈklaɪnd ˈpleɪn",
+    "ukphone": "ɪnˈklaɪnd ˈpleɪn"
+  },
+  {
+    "name": "pulley",
+    "trans": [
+      "n. 滑轮"
+    ],
+    "usphone": "ˈpʊli",
+    "ukphone": "ˈpʊli"
+  },
+  {
+    "name": "free-body diagram",
+    "trans": [
+      "受力分析图"
+    ],
+    "usphone": "ˈfriːbɑːdi ˈdaɪəɡræm",
+    "ukphone": "ˈfriːbɒdi ˈdaɪəɡræm"
+  },
+  {
+    "name": "momentum",
+    "trans": [
+      "n. 动量"
+    ],
+    "usphone": "moʊˈmentəm",
+    "ukphone": "məˈmentəm"
+  },
+  {
+    "name": "impulse",
+    "trans": [
+      "n. 冲量；冲动"
+    ],
+    "usphone": "ˈɪmpʌls",
+    "ukphone": "ˈɪmpʌls"
+  },
+  {
+    "name": "collision",
+    "trans": [
+      "n. 碰撞（两个物体相撞）"
+    ],
+    "usphone": "kəˈlɪʒn",
+    "ukphone": "kəˈlɪʒn"
+  },
+  {
+    "name": "elastic collision",
+    "trans": [
+      "弹性碰撞"
+    ],
+    "usphone": "ɪˈlæstɪk kəˈlɪʒn",
+    "ukphone": "ɪˈlæstɪk kəˈlɪʒn"
+  },
+  {
+    "name": "inelastic collision",
+    "trans": [
+      "非弹性碰撞"
+    ],
+    "usphone": "ˌɪnɪˈlæstɪk kəˈlɪʒn",
+    "ukphone": "ˌɪnɪˈlæstɪk kəˈlɪʒn"
+  },
+  {
+    "name": "conservation of momentum",
+    "trans": [
+      "动量守恒"
+    ],
+    "usphone": "ˌkɑːnsərˈveɪʃn əv moʊˈmentəm",
+    "ukphone": "ˌkɒnsəˈveɪʃn əv məˈmentəm"
+  },
+  {
+    "name": "conservation of energy",
+    "trans": [
+      "能量守恒"
+    ],
+    "usphone": "ˌkɑːnsərˈveɪʃn əv ˈenərdʒi",
+    "ukphone": "ˌkɒnsəˈveɪʃn əv ˈenədʒi"
+  },
+  {
+    "name": "work done",
+    "trans": [
+      "所做的功"
+    ],
+    "usphone": "ˈwɜːrk ˈdʌn",
+    "ukphone": "ˈwɜːk ˈdʌn"
+  },
+  {
+    "name": "kinetic energy",
+    "trans": [
+      "动能"
+    ],
+    "usphone": "kɪˈnetɪk ˈenərdʒi",
+    "ukphone": "kɪˈnetɪk ˈenədʒi"
+  },
+  {
+    "name": "potential energy",
+    "trans": [
+      "势能"
+    ],
+    "usphone": "pəˈtenʃl ˈenərdʒi",
+    "ukphone": "pəˈtenʃl ˈenədʒi"
+  },
+  {
+    "name": "gravitational potential energy",
+    "trans": [
+      "重力势能，引力势能"
+    ],
+    "usphone": "ˌɡrævɪˈteɪʃənl pəˈtenʃl ˈenərdʒi",
+    "ukphone": "ˌɡrævɪˈteɪʃənl pəˈtenʃl ˈenədʒi"
+  },
+  {
+    "name": "power",
+    "trans": [
+      "n. 功率；力量"
+    ],
+    "usphone": "ˈpaʊər",
+    "ukphone": "ˈpaʊə"
+  },
+  {
+    "name": "efficiency",
+    "trans": [
+      "n. 效率（有用能量占总能量的比）"
+    ],
+    "usphone": "ɪˈfɪʃnsi",
+    "ukphone": "ɪˈfɪʃnsi"
+  },
+  {
+    "name": "dissipate",
+    "trans": [
+      "v. 耗散；消散"
+    ],
+    "usphone": "ˈdɪsɪpeɪt",
+    "ukphone": "ˈdɪsɪpeɪt"
+  },
+  {
+    "name": "renewable",
+    "trans": [
+      "adj. 可再生的"
+    ],
+    "usphone": "rɪˈnuːəbl",
+    "ukphone": "rɪˈnjuːəbl"
+  },
+  {
+    "name": "density",
+    "trans": [
+      "n. 密度（单位体积的质量）"
+    ],
+    "usphone": "ˈdensəti",
+    "ukphone": "ˈdensəti"
+  },
+  {
+    "name": "pressure",
+    "trans": [
+      "n. 压强（单位面积上的压力）"
+    ],
+    "usphone": "ˈpreʃər",
+    "ukphone": "ˈpreʃə"
+  },
+  {
+    "name": "pascal",
+    "trans": [
+      "n. 帕斯卡（压强单位）"
+    ],
+    "usphone": "pæˈskæl",
+    "ukphone": "ˈpæskl"
+  },
+  {
+    "name": "Archimedes' principle",
+    "trans": [
+      "阿基米德原理"
+    ],
+    "usphone": "ˌɑːrkɪˈmiːdiːz ˈprɪnsəpl",
+    "ukphone": "ˌɑːkɪˈmiːdiːz ˈprɪnsəpl"
+  },
+  {
+    "name": "deformation",
+    "trans": [
+      "n. 形变"
+    ],
+    "usphone": "ˌdiːfɔːrˈmeɪʃn",
+    "ukphone": "ˌdiːfɔːˈmeɪʃn"
+  },
+  {
+    "name": "extension",
+    "trans": [
+      "n. 伸长量；延伸"
+    ],
+    "usphone": "ɪkˈstenʃn",
+    "ukphone": "ɪkˈstenʃn"
+  },
+  {
+    "name": "Hooke's law",
+    "trans": [
+      "胡克定律"
+    ],
+    "usphone": "ˈhʊks ˈlɔː",
+    "ukphone": "ˈhʊks ˈlɔː"
+  },
+  {
+    "name": "spring constant",
+    "trans": [
+      "劲度系数，弹簧常数"
+    ],
+    "usphone": "ˈsprɪŋ ˈkɑːnstənt",
+    "ukphone": "ˈsprɪŋ ˈkɒnstənt"
+  },
+  {
+    "name": "elastic limit",
+    "trans": [
+      "弹性限度"
+    ],
+    "usphone": "ɪˈlæstɪk ˈlɪmɪt",
+    "ukphone": "ɪˈlæstɪk ˈlɪmɪt"
+  },
+  {
+    "name": "limit of proportionality",
+    "trans": [
+      "比例极限"
+    ],
+    "usphone": "ˈlɪmɪt əv prəˌpɔːrʃəˈnæləti",
+    "ukphone": "ˈlɪmɪt əv prəˌpɔːʃəˈnæləti"
+  },
+  {
+    "name": "stress",
+    "trans": [
+      "n. 应力；压力"
+    ],
+    "usphone": "stres",
+    "ukphone": "stres"
+  },
+  {
+    "name": "strain",
+    "trans": [
+      "n. 应变；拉紧"
+    ],
+    "usphone": "streɪn",
+    "ukphone": "streɪn"
+  },
+  {
+    "name": "Young modulus",
+    "trans": [
+      "杨氏模量"
+    ],
+    "usphone": "ˈjʌŋ ˈmɑːdʒələs",
+    "ukphone": "ˈjʌŋ ˈmɒdjələs"
+  },
+  {
+    "name": "elastic",
+    "trans": [
+      "adj. 弹性的"
+    ],
+    "usphone": "ɪˈlæstɪk",
+    "ukphone": "ɪˈlæstɪk"
+  },
+  {
+    "name": "plastic",
+    "trans": [
+      "adj. 塑性的；塑料的",
+      "n. 塑料"
+    ],
+    "usphone": "ˈplæstɪk",
+    "ukphone": "ˈplæstɪk"
+  },
+  {
+    "name": "brittle",
+    "trans": [
+      "adj. 脆的"
+    ],
+    "usphone": "ˈbrɪtl",
+    "ukphone": "ˈbrɪtl"
+  },
+  {
+    "name": "angular speed",
+    "trans": [
+      "角速度大小，角速率"
+    ],
+    "usphone": "ˈæŋɡjələr ˈspiːd",
+    "ukphone": "ˈæŋɡjələ ˈspiːd"
+  },
+  {
+    "name": "angular velocity",
+    "trans": [
+      "角速度"
+    ],
+    "usphone": "ˈæŋɡjələr vəˈlɑːsəti",
+    "ukphone": "ˈæŋɡjələ vəˈlɒsəti"
+  },
+  {
+    "name": "centripetal force",
+    "trans": [
+      "向心力"
+    ],
+    "usphone": "senˈtrɪpɪtl ˈfɔːrs",
+    "ukphone": "ˌsentrɪˈpiːtl ˈfɔːs"
+  },
+  {
+    "name": "centripetal acceleration",
+    "trans": [
+      "向心加速度"
+    ],
+    "usphone": "senˈtrɪpɪtl əkˌseləˈreɪʃn",
+    "ukphone": "ˌsentrɪˈpiːtl əkˌseləˈreɪʃn"
+  },
+  {
+    "name": "circular motion",
+    "trans": [
+      "圆周运动"
+    ],
+    "usphone": "ˈsɜːrkjələr ˈmoʊʃn",
+    "ukphone": "ˈsɜːkjələ ˈməʊʃn"
+  },
+  {
+    "name": "gravitational field",
+    "trans": [
+      "引力场，重力场"
+    ],
+    "usphone": "ˌɡrævɪˈteɪʃənl ˈfiːld",
+    "ukphone": "ˌɡrævɪˈteɪʃənl ˈfiːld"
+  },
+  {
+    "name": "gravitational field strength",
+    "trans": [
+      "引力场强度，重力场强度"
+    ],
+    "usphone": "ˌɡrævɪˈteɪʃənl ˈfiːld ˈstreŋθ",
+    "ukphone": "ˌɡrævɪˈteɪʃənl ˈfiːld ˈstreŋθ"
+  },
+  {
+    "name": "gravitational potential",
+    "trans": [
+      "引力势"
+    ],
+    "usphone": "ˌɡrævɪˈteɪʃənl pəˈtenʃl",
+    "ukphone": "ˌɡrævɪˈteɪʃənl pəˈtenʃl"
+  },
+  {
+    "name": "orbit",
+    "trans": [
+      "n. 轨道",
+      "v. 环绕…运行"
+    ],
+    "usphone": "ˈɔːrbɪt",
+    "ukphone": "ˈɔːbɪt"
+  },
+  {
+    "name": "geostationary orbit",
+    "trans": [
+      "地球静止轨道"
+    ],
+    "usphone": "ˌdʒiːoʊˈsteɪʃəneri ˈɔːrbɪt",
+    "ukphone": "ˌdʒiːəʊˈsteɪʃənri ˈɔːbɪt"
+  },
+  {
+    "name": "satellite",
+    "trans": [
+      "n. 卫星"
+    ],
+    "usphone": "ˈsætəlaɪt",
+    "ukphone": "ˈsætəlaɪt"
+  },
+  {
+    "name": "moment of inertia",
+    "trans": [
+      "转动惯量"
+    ],
+    "usphone": "ˈmoʊmənt əv ɪˈnɜːrʃə",
+    "ukphone": "ˈməʊmənt əv ɪˈnɜːʃə"
+  },
+  {
+    "name": "angular momentum",
+    "trans": [
+      "角动量"
+    ],
+    "usphone": "ˈæŋɡjələr moʊˈmentəm",
+    "ukphone": "ˈæŋɡjələ məˈmentəm"
+  },
+  {
+    "name": "internal energy",
+    "trans": [
+      "内能"
+    ],
+    "usphone": "ɪnˈtɜːrnl ˈenərdʒi",
+    "ukphone": "ɪnˈtɜːnl ˈenədʒi"
+  },
+  {
+    "name": "thermal equilibrium",
+    "trans": [
+      "热平衡"
+    ],
+    "usphone": "ˈθɜːrml ˌiːkwɪˈlɪbriəm",
+    "ukphone": "ˈθɜːml ˌiːkwɪˈlɪbriəm"
+  },
+  {
+    "name": "absolute zero",
+    "trans": [
+      "绝对零度"
+    ],
+    "usphone": "ˈæbsəluːt ˈzɪroʊ",
+    "ukphone": "ˈæbsəluːt ˈzɪərəʊ"
+  },
+  {
+    "name": "kelvin",
+    "trans": [
+      "n. 开尔文（温度单位）"
+    ],
+    "usphone": "ˈkelvɪn",
+    "ukphone": "ˈkelvɪn"
+  },
+  {
+    "name": "thermocouple",
+    "trans": [
+      "n. 热电偶"
+    ],
+    "usphone": "ˈθɜːrmoʊkʌpl",
+    "ukphone": "ˈθɜːməʊkʌpl"
+  },
+  {
+    "name": "specific heat capacity",
+    "trans": [
+      "比热容"
+    ],
+    "usphone": "spəˈsɪfɪk ˈhiːt kəˈpæsəti",
+    "ukphone": "spəˈsɪfɪk ˈhiːt kəˈpæsəti"
+  },
+  {
+    "name": "latent heat",
+    "trans": [
+      "潜热"
+    ],
+    "usphone": "ˈleɪtnt ˈhiːt",
+    "ukphone": "ˈleɪtənt ˈhiːt"
+  },
+  {
+    "name": "specific latent heat",
+    "trans": [
+      "比潜热"
+    ],
+    "usphone": "spəˈsɪfɪk ˈleɪtnt ˈhiːt",
+    "ukphone": "spəˈsɪfɪk ˈleɪtənt ˈhiːt"
+  },
+  {
+    "name": "thermal expansion",
+    "trans": [
+      "热膨胀"
+    ],
+    "usphone": "ˈθɜːrml ɪkˈspænʃən",
+    "ukphone": "ˈθɜːml ɪkˈspænʃən"
+  },
+  {
+    "name": "conduction",
+    "trans": [
+      "n. 传导"
+    ],
+    "usphone": "kənˈdʌkʃən",
+    "ukphone": "kənˈdʌkʃən"
+  },
+  {
+    "name": "convection",
+    "trans": [
+      "n. 对流"
+    ],
+    "usphone": "kənˈvekʃən",
+    "ukphone": "kənˈvekʃn"
+  },
+  {
+    "name": "radiation",
+    "trans": [
+      "n. 辐射"
+    ],
+    "usphone": "ˌreɪdiˈeɪʃn",
+    "ukphone": "ˌreɪdiˈeɪʃn"
+  },
+  {
+    "name": "insulator",
+    "trans": [
+      "n. 绝缘体，绝热体"
+    ],
+    "usphone": "ˈɪnsəleɪtər",
+    "ukphone": "ˈɪnsjuleɪtə"
+  },
+  {
+    "name": "ideal gas",
+    "trans": [
+      "理想气体"
+    ],
+    "usphone": "aɪˈdiːəl ˈɡæs",
+    "ukphone": "aɪˈdiːəl ˈɡæs"
+  },
+  {
+    "name": "mole",
+    "trans": [
+      "n. 摩尔"
+    ],
+    "usphone": "moʊl",
+    "ukphone": "məʊl"
+  },
+  {
+    "name": "Avogadro constant",
+    "trans": [
+      "阿伏伽德罗常数"
+    ],
+    "usphone": "ˌɑːvəˈɡɑːdroʊ ˈkɑːnstənt",
+    "ukphone": "ˌævəˈɡædrəʊ ˈkɒnstənt"
+  },
+  {
+    "name": "Boltzmann constant",
+    "trans": [
+      "玻尔兹曼常数"
+    ],
+    "usphone": "ˈboʊltsmən ˈkɑːnstənt",
+    "ukphone": "ˈbəʊltsmən ˈkɒnstənt"
+  },
+  {
+    "name": "Brownian motion",
+    "trans": [
+      "布朗运动"
+    ],
+    "usphone": "ˈbraʊniən ˈmoʊʃn",
+    "ukphone": "ˈbraʊniən ˈməʊʃn"
+  },
+  {
+    "name": "first law of thermodynamics",
+    "trans": [
+      "热力学第一定律"
+    ],
+    "usphone": "ˈfɜːrst ˈlɔː əv ˌθɜːrmoʊdaɪˈnæmɪks",
+    "ukphone": "ˈfɜːst ˈlɔː əv ˌθɜːməʊdaɪˈnæmɪks"
+  },
+  {
+    "name": "entropy",
+    "trans": [
+      "n. 熵"
+    ],
+    "usphone": "ˈentrəpi",
+    "ukphone": "ˈentrəpi"
+  },
+  {
+    "name": "oscillation",
+    "trans": [
+      "n. 振动，振荡"
+    ],
+    "usphone": "ˌɑːsɪˈleɪʃn",
+    "ukphone": "ˌɒsɪˈleɪʃn"
+  },
+  {
+    "name": "pendulum",
+    "trans": [
+      "n. 摆，钟摆"
+    ],
+    "usphone": "ˈpendʒələm",
+    "ukphone": "ˈpendʒələm"
+  },
+  {
+    "name": "amplitude",
+    "trans": [
+      "n. 振幅"
+    ],
+    "usphone": "ˈæmplɪtuːd",
+    "ukphone": "ˈæmplɪtjuːd"
+  },
+  {
+    "name": "period",
+    "trans": [
+      "n. 周期；时期"
+    ],
+    "usphone": "ˈpɪriəd",
+    "ukphone": "ˈpɪəriəd"
+  },
+  {
+    "name": "frequency",
+    "trans": [
+      "n. 频率（每秒振动的次数）"
+    ],
+    "usphone": "ˈfriːkwənsi",
+    "ukphone": "ˈfriːkwənsi"
+  },
+  {
+    "name": "hertz",
+    "trans": [
+      "n. 赫兹（频率单位）"
+    ],
+    "usphone": "hɜːrts",
+    "ukphone": "hɜːts"
+  },
+  {
+    "name": "simple harmonic motion",
+    "trans": [
+      "简谐运动"
+    ],
+    "usphone": "ˈsɪmpl hɑːrˈmɑːnɪk ˈmoʊʃn",
+    "ukphone": "ˈsɪmpl hɑːˈmɒnɪk ˈməʊʃn"
+  },
+  {
+    "name": "damping",
+    "trans": [
+      "n. 阻尼"
+    ],
+    "usphone": "ˈdæmpɪŋ",
+    "ukphone": "ˈdæmpɪŋ"
+  },
+  {
+    "name": "resonance",
+    "trans": [
+      "n. 共振"
+    ],
+    "usphone": "ˈrezənəns",
+    "ukphone": "ˈrezənəns"
+  },
+  {
+    "name": "natural frequency",
+    "trans": [
+      "固有频率"
+    ],
+    "usphone": "ˈnætʃrəl ˈfriːkwənsi",
+    "ukphone": "ˈnætʃrəl ˈfriːkwənsi"
+  },
+  {
+    "name": "forced oscillation",
+    "trans": [
+      "受迫振动"
+    ],
+    "usphone": "ˈfɔːrst ˌɑːsɪˈleɪʃn",
+    "ukphone": "ˈfɔːst ˌɒsɪˈleɪʃn"
+  },
+  {
+    "name": "transverse wave",
+    "trans": [
+      "横波"
+    ],
+    "usphone": "ˈtrænzvɜːrs ˈweɪv",
+    "ukphone": "ˈtrænzvɜːs ˈweɪv"
+  },
+  {
+    "name": "longitudinal wave",
+    "trans": [
+      "纵波"
+    ],
+    "usphone": "ˌlɑːndʒəˈtuːdənl ˈweɪv",
+    "ukphone": "ˌlɒŋɡɪˈtjuːdɪnl ˈweɪv"
+  },
+  {
+    "name": "progressive wave",
+    "trans": [
+      "行波"
+    ],
+    "usphone": "prəˈɡresɪv ˈweɪv",
+    "ukphone": "prəˈɡresɪv ˈweɪv"
+  },
+  {
+    "name": "stationary wave",
+    "trans": [
+      "驻波（也叫 standing wave）"
+    ],
+    "usphone": "ˈsteɪʃəneri ˈweɪv",
+    "ukphone": "ˈsteɪʃənri ˈweɪv"
+  },
+  {
+    "name": "wavelength",
+    "trans": [
+      "n. 波长"
+    ],
+    "usphone": "ˈweɪvleŋθ",
+    "ukphone": "ˈweɪvleŋθ"
+  },
+  {
+    "name": "wavefront",
+    "trans": [
+      "n. 波前，波阵面"
+    ],
+    "usphone": "ˈweɪvfrʌnt",
+    "ukphone": "ˈweɪvfrʌnt"
+  },
+  {
+    "name": "crest",
+    "trans": [
+      "n. 波峰；山顶"
+    ],
+    "usphone": "krest",
+    "ukphone": "krest"
+  },
+  {
+    "name": "trough",
+    "trans": [
+      "n. 波谷；水槽"
+    ],
+    "usphone": "trɔːf",
+    "ukphone": "trɒf"
+  },
+  {
+    "name": "compression",
+    "trans": [
+      "n. 密部；压缩"
+    ],
+    "usphone": "kəmˈpreʃən",
+    "ukphone": "kəmˈpreʃən"
+  },
+  {
+    "name": "rarefaction",
+    "trans": [
+      "n. 疏部"
+    ],
+    "usphone": "ˌrerəˈfækʃn",
+    "ukphone": "ˌreərɪˈfækʃn"
+  },
+  {
+    "name": "phase difference",
+    "trans": [
+      "相位差"
+    ],
+    "usphone": "ˈfeɪz ˈdɪfrəns",
+    "ukphone": "ˈfeɪz ˈdɪfrəns"
+  },
+  {
+    "name": "superposition",
+    "trans": [
+      "n. 叠加（两列波的位移相加）"
+    ],
+    "usphone": "ˌsuːpərpəˈzɪʃən",
+    "ukphone": "ˌsuːpəpəˈzɪʃən"
+  },
+  {
+    "name": "interference",
+    "trans": [
+      "n. 干涉（两列波叠加，加强或减弱）"
+    ],
+    "usphone": "ˌɪntərˈfɪrəns",
+    "ukphone": "ˌɪntəˈfɪərəns"
+  },
+  {
+    "name": "diffraction",
+    "trans": [
+      "n. 衍射"
+    ],
+    "usphone": "dɪˈfrækʃən",
+    "ukphone": "dɪˈfrækʃən"
+  },
+  {
+    "name": "diffraction grating",
+    "trans": [
+      "衍射光栅"
+    ],
+    "usphone": "dɪˈfrækʃən ˈɡreɪtɪŋ",
+    "ukphone": "dɪˈfrækʃən ˈɡreɪtɪŋ"
+  },
+  {
+    "name": "coherent",
+    "trans": [
+      "adj. 相干的；连贯的"
+    ],
+    "usphone": "koʊˈhɪrənt",
+    "ukphone": "kəʊˈhɪərənt"
+  },
+  {
+    "name": "node",
+    "trans": [
+      "n. 波节"
+    ],
+    "usphone": "noʊd",
+    "ukphone": "nəʊd"
+  },
+  {
+    "name": "antinode",
+    "trans": [
+      "n. 波腹"
+    ],
+    "usphone": "ˈæntinoʊd",
+    "ukphone": "ˈæntinəʊd"
+  },
+  {
+    "name": "fringe",
+    "trans": [
+      "n. （干涉）条纹；边缘"
+    ],
+    "usphone": "frɪndʒ",
+    "ukphone": "frɪndʒ"
+  },
+  {
+    "name": "polarisation",
+    "trans": [
+      "n. 偏振（美式 polarization）"
+    ],
+    "usphone": "ˌpoʊlərəˈzeɪʃn",
+    "ukphone": "ˌpəʊləraɪˈzeɪʃn"
+  },
+  {
+    "name": "Doppler effect",
+    "trans": [
+      "多普勒效应"
+    ],
+    "usphone": "ˈdɑːplər ɪˈfekt",
+    "ukphone": "ˈdɒplə ɪˈfekt"
+  },
+  {
+    "name": "intensity",
+    "trans": [
+      "n. 强度（单位面积上的功率）"
+    ],
+    "usphone": "ɪnˈtensəti",
+    "ukphone": "ɪnˈtensəti"
+  },
+  {
+    "name": "electromagnetic spectrum",
+    "trans": [
+      "电磁波谱"
+    ],
+    "usphone": "ɪˌlektroʊmæɡˈnetɪk ˈspektrəm",
+    "ukphone": "ɪˌlektrəʊmæɡˈnetɪk ˈspektrəm"
+  },
+  {
+    "name": "infrared",
+    "trans": [
+      "n. 红外线",
+      "adj. 红外的"
+    ],
+    "usphone": "ˌɪnfrəˈred",
+    "ukphone": "ˌɪnfrəˈred"
+  },
+  {
+    "name": "ultraviolet",
+    "trans": [
+      "n. 紫外线",
+      "adj. 紫外的"
+    ],
+    "usphone": "ˌʌltrəˈvaɪələt",
+    "ukphone": "ˌʌltrəˈvaɪələt"
+  },
+  {
+    "name": "microwave",
+    "trans": [
+      "n. 微波（一种电磁波）"
+    ],
+    "usphone": "ˈmaɪkrəweɪv",
+    "ukphone": "ˈmaɪkrəweɪv"
+  },
+  {
+    "name": "ultrasound",
+    "trans": [
+      "n. 超声波，超声检查"
+    ],
+    "usphone": "ˈʌltrəsaʊnd",
+    "ukphone": "ˈʌltrəsaʊnd"
+  },
+  {
+    "name": "reflection",
+    "trans": [
+      "n. 反射（光或声音弹回）"
+    ],
+    "usphone": "rɪˈflekʃn",
+    "ukphone": "rɪˈflekʃn"
+  },
+  {
+    "name": "refraction",
+    "trans": [
+      "n. 折射"
+    ],
+    "usphone": "rɪˈfrækʃn",
+    "ukphone": "rɪˈfrækʃn"
+  },
+  {
+    "name": "refractive index",
+    "trans": [
+      "折射率"
+    ],
+    "usphone": "rɪˈfræktɪv ˈɪndeks",
+    "ukphone": "rɪˈfræktɪv ˈɪndeks"
+  },
+  {
+    "name": "incident ray",
+    "trans": [
+      "入射光线"
+    ],
+    "usphone": "ˈɪnsɪdənt ˈreɪ",
+    "ukphone": "ˈɪnsɪdənt ˈreɪ"
+  },
+  {
+    "name": "angle of incidence",
+    "trans": [
+      "入射角"
+    ],
+    "usphone": "ˈæŋɡl əv ˈɪnsɪdəns",
+    "ukphone": "ˈæŋɡl əv ˈɪnsɪdəns"
+  },
+  {
+    "name": "critical angle",
+    "trans": [
+      "临界角"
+    ],
+    "usphone": "ˈkrɪtɪkl ˈæŋɡl",
+    "ukphone": "ˈkrɪtɪkl ˈæŋɡl"
+  },
+  {
+    "name": "total internal reflection",
+    "trans": [
+      "全内反射，全反射"
+    ],
+    "usphone": "ˈtoʊtl ɪnˈtɜːrnl rɪˈflekʃn",
+    "ukphone": "ˈtəʊtl ɪnˈtɜːnl rɪˈflekʃn"
+  },
+  {
+    "name": "optical fibre",
+    "trans": [
+      "光纤（美式 optical fiber）"
+    ],
+    "usphone": "ˈɑːptɪkl ˈfaɪbər",
+    "ukphone": "ˈɒptɪkl ˈfaɪbə"
+  },
+  {
+    "name": "dispersion",
+    "trans": [
+      "n. 色散；分散"
+    ],
+    "usphone": "dɪˈspɜːrʒn",
+    "ukphone": "dɪˈspɜːʃn"
+  },
+  {
+    "name": "converging lens",
+    "trans": [
+      "会聚透镜，凸透镜"
+    ],
+    "usphone": "kənˈvɜːrdʒɪŋ ˈlenz",
+    "ukphone": "kənˈvɜːdʒɪŋ ˈlenz"
+  },
+  {
+    "name": "diverging lens",
+    "trans": [
+      "发散透镜，凹透镜"
+    ],
+    "usphone": "daɪˈvɜːrdʒɪŋ ˈlenz",
+    "ukphone": "daɪˈvɜːdʒɪŋ ˈlenz"
+  },
+  {
+    "name": "focal length",
+    "trans": [
+      "焦距"
+    ],
+    "usphone": "ˈfoʊkl ˈleŋθ",
+    "ukphone": "ˈfəʊkl ˈleŋθ"
+  },
+  {
+    "name": "principal focus",
+    "trans": [
+      "主焦点"
+    ],
+    "usphone": "ˈprɪnsəpl ˈfoʊkəs",
+    "ukphone": "ˈprɪnsəpl ˈfəʊkəs"
+  },
+  {
+    "name": "real image",
+    "trans": [
+      "实像"
+    ],
+    "usphone": "ˈriːəl ˈɪmɪdʒ",
+    "ukphone": "ˈriːəl ˈɪmɪdʒ"
+  },
+  {
+    "name": "virtual image",
+    "trans": [
+      "虚像"
+    ],
+    "usphone": "ˈvɜːrtʃuəl ˈɪmɪdʒ",
+    "ukphone": "ˈvɜːtʃuəl ˈɪmɪdʒ"
+  },
+  {
+    "name": "ray diagram",
+    "trans": [
+      "光路图"
+    ],
+    "usphone": "ˈreɪ ˈdaɪəɡræm",
+    "ukphone": "ˈreɪ ˈdaɪəɡræm"
+  },
+  {
+    "name": "charge",
+    "trans": [
+      "n. 电荷",
+      "v. 充电；收费"
+    ],
+    "usphone": "tʃɑːrdʒ",
+    "ukphone": "tʃɑːdʒ"
+  },
+  {
+    "name": "charge carrier",
+    "trans": [
+      "载流子"
+    ],
+    "usphone": "ˈtʃɑːrdʒ ˈkæriər",
+    "ukphone": "ˈtʃɑːdʒ ˈkæriə"
+  },
+  {
+    "name": "coulomb",
+    "trans": [
+      "n. 库仑（电荷量单位）"
+    ],
+    "usphone": "ˈkuːlɑːm",
+    "ukphone": "ˈkuːlɒm"
+  },
+  {
+    "name": "current",
+    "trans": [
+      "n. 电流；水流",
+      "adj. 当前的"
+    ],
+    "usphone": "ˈkɜːrənt",
+    "ukphone": "ˈkʌrənt"
+  },
+  {
+    "name": "ampere",
+    "trans": [
+      "n. 安培（电流单位）"
+    ],
+    "usphone": "ˈæmpɪr",
+    "ukphone": "ˈæmpeə"
+  },
+  {
+    "name": "potential difference",
+    "trans": [
+      "电势差，电压"
+    ],
+    "usphone": "pəˈtenʃl ˈdɪfrəns",
+    "ukphone": "pəˈtenʃl ˈdɪfrəns"
+  },
+  {
+    "name": "electromotive force",
+    "trans": [
+      "电动势（缩写 e.m.f.）"
+    ],
+    "usphone": "ɪˌlektroʊˈmoʊtɪv ˈfɔːrs",
+    "ukphone": "ɪˌlektrəʊˈməʊtɪv ˈfɔːs"
+  },
+  {
+    "name": "volt",
+    "trans": [
+      "n. 伏特（电压单位）"
+    ],
+    "usphone": "voʊlt",
+    "ukphone": "vəʊlt"
+  },
+  {
+    "name": "resistance",
+    "trans": [
+      "n. 电阻；抵抗"
+    ],
+    "usphone": "rɪˈzɪstəns",
+    "ukphone": "rɪˈzɪstəns"
+  },
+  {
+    "name": "ohm",
+    "trans": [
+      "n. 欧姆（电阻单位）"
+    ],
+    "usphone": "oʊm",
+    "ukphone": "əʊm"
+  },
+  {
+    "name": "Ohm's law",
+    "trans": [
+      "欧姆定律"
+    ],
+    "usphone": "ˈoʊmz ˈlɔː",
+    "ukphone": "ˈəʊmz ˈlɔː"
+  },
+  {
+    "name": "resistivity",
+    "trans": [
+      "n. 电阻率"
+    ],
+    "usphone": "ˌriːzɪˈstɪvəti",
+    "ukphone": "ˌriːzɪˈstɪvəti"
+  },
+  {
+    "name": "internal resistance",
+    "trans": [
+      "内阻"
+    ],
+    "usphone": "ɪnˈtɜːrnl rɪˈzɪstəns",
+    "ukphone": "ɪnˈtɜːnl rɪˈzɪstəns"
+  },
+  {
+    "name": "resistor",
+    "trans": [
+      "n. 电阻器"
+    ],
+    "usphone": "rɪˈzɪstər",
+    "ukphone": "rɪˈzɪstə"
+  },
+  {
+    "name": "rheostat",
+    "trans": [
+      "n. 变阻器"
+    ],
+    "usphone": "ˈriːəstæt",
+    "ukphone": "ˈriːəstæt"
+  },
+  {
+    "name": "thermistor",
+    "trans": [
+      "n. 热敏电阻"
+    ],
+    "usphone": "θɜːrˈmɪstər",
+    "ukphone": "θɜːˈmɪstə"
+  },
+  {
+    "name": "light-dependent resistor",
+    "trans": [
+      "光敏电阻（缩写 LDR）"
+    ],
+    "usphone": "ˌlaɪtdɪˈpendənt rɪˈzɪstər",
+    "ukphone": "ˌlaɪtdɪˈpendənt rɪˈzɪstə"
+  },
+  {
+    "name": "diode",
+    "trans": [
+      "n. 二极管"
+    ],
+    "usphone": "ˈdaɪoʊd",
+    "ukphone": "ˈdaɪəʊd"
+  },
+  {
+    "name": "filament",
+    "trans": [
+      "n. 灯丝"
+    ],
+    "usphone": "ˈfɪləmənt",
+    "ukphone": "ˈfɪləmənt"
+  },
+  {
+    "name": "series circuit",
+    "trans": [
+      "串联电路"
+    ],
+    "usphone": "ˈsɪriːz ˈsɜːrkɪt",
+    "ukphone": "ˈsɪəriːz ˈsɜːkɪt"
+  },
+  {
+    "name": "parallel circuit",
+    "trans": [
+      "并联电路"
+    ],
+    "usphone": "ˈpærəlel ˈsɜːrkɪt",
+    "ukphone": "ˈpærəlel ˈsɜːkɪt"
+  },
+  {
+    "name": "potential divider",
+    "trans": [
+      "分压器（美式 voltage divider）"
+    ],
+    "usphone": "pəˈtenʃl dɪˈvaɪdər",
+    "ukphone": "pəˈtenʃl dɪˈvaɪdə"
+  },
+  {
+    "name": "ammeter",
+    "trans": [
+      "n. 电流表"
+    ],
+    "usphone": "ˈæmiːtər",
+    "ukphone": "ˈæmiːtə"
+  },
+  {
+    "name": "voltmeter",
+    "trans": [
+      "n. 电压表"
+    ],
+    "usphone": "ˈvoʊltmiːtər",
+    "ukphone": "ˈvəʊltmiːtə"
+  },
+  {
+    "name": "galvanometer",
+    "trans": [
+      "n. 灵敏电流计"
+    ],
+    "usphone": "ˌɡælvəˈnɑːmətər",
+    "ukphone": "ˌɡælvəˈnɒmɪtə"
+  },
+  {
+    "name": "Kirchhoff's first law",
+    "trans": [
+      "基尔霍夫第一定律"
+    ],
+    "usphone": "ˈkɪrkɔːfs ˈfɜːrst ˈlɔː",
+    "ukphone": "ˈkɜːkɒfs ˈfɜːst ˈlɔː"
+  },
+  {
+    "name": "short circuit",
+    "trans": [
+      "短路"
+    ],
+    "usphone": "ˈʃɔːrt ˈsɜːrkɪt",
+    "ukphone": "ˈʃɔːt ˈsɜːkɪt"
+  },
+  {
+    "name": "earth wire",
+    "trans": [
+      "地线（美式 ground wire）"
+    ],
+    "usphone": "ˈɜːrθ ˈwaɪər",
+    "ukphone": "ˈɜːθ ˈwaɪə"
+  },
+  {
+    "name": "live wire",
+    "trans": [
+      "火线"
+    ],
+    "usphone": "ˈlaɪv ˈwaɪər",
+    "ukphone": "ˈlaɪv ˈwaɪə"
+  },
+  {
+    "name": "kilowatt-hour",
+    "trans": [
+      "千瓦时，度（电）"
+    ],
+    "usphone": "ˌkɪləwɑːtˈaʊər",
+    "ukphone": "ˌkɪləwɒtˈaʊə"
+  },
+  {
+    "name": "electric field",
+    "trans": [
+      "电场"
+    ],
+    "usphone": "ɪˈlektrɪk ˈfiːld",
+    "ukphone": "ɪˈlektrɪk ˈfiːld"
+  },
+  {
+    "name": "electric field strength",
+    "trans": [
+      "电场强度"
+    ],
+    "usphone": "ɪˈlektrɪk ˈfiːld ˈstreŋθ",
+    "ukphone": "ɪˈlektrɪk ˈfiːld ˈstreŋθ"
+  },
+  {
+    "name": "field line",
+    "trans": [
+      "场线（电场线、磁感线等）"
+    ],
+    "usphone": "ˈfiːld ˈlaɪn",
+    "ukphone": "ˈfiːld ˈlaɪn"
+  },
+  {
+    "name": "Coulomb's law",
+    "trans": [
+      "库仑定律"
+    ],
+    "usphone": "ˈkuːlɑːmz ˈlɔː",
+    "ukphone": "ˈkuːlɒmz ˈlɔː"
+  },
+  {
+    "name": "electric potential",
+    "trans": [
+      "电势"
+    ],
+    "usphone": "ɪˈlektrɪk pəˈtenʃl",
+    "ukphone": "ɪˈlektrɪk pəˈtenʃl"
+  },
+  {
+    "name": "equipotential",
+    "trans": [
+      "n. 等势面，等势线",
+      "adj. 等势的"
+    ],
+    "usphone": "ˌiːkwɪpəˈtenʃl",
+    "ukphone": "ˌiːkwɪpəˈtenʃl"
+  },
+  {
+    "name": "electrostatic",
+    "trans": [
+      "adj. 静电的"
+    ],
+    "usphone": "ɪˌlektroʊˈstætɪk",
+    "ukphone": "ɪˌlektrəʊˈstætɪk"
+  },
+  {
+    "name": "capacitor",
+    "trans": [
+      "n. 电容器"
+    ],
+    "usphone": "kəˈpæsɪtər",
+    "ukphone": "kəˈpæsɪtə"
+  },
+  {
+    "name": "capacitance",
+    "trans": [
+      "n. 电容"
+    ],
+    "usphone": "kəˈpæsɪtəns",
+    "ukphone": "kəˈpæsɪtəns"
+  },
+  {
+    "name": "farad",
+    "trans": [
+      "n. 法拉（电容单位）"
+    ],
+    "usphone": "ˈfæræd",
+    "ukphone": "ˈfæræd"
+  },
+  {
+    "name": "dielectric",
+    "trans": [
+      "n. 电介质"
+    ],
+    "usphone": "ˌdaɪɪˈlektrɪk",
+    "ukphone": "ˌdaɪɪˈlektrɪk"
+  },
+  {
+    "name": "time constant",
+    "trans": [
+      "时间常数"
+    ],
+    "usphone": "ˈtaɪm ˈkɑːnstənt",
+    "ukphone": "ˈtaɪm ˈkɒnstənt"
+  },
+  {
+    "name": "permittivity",
+    "trans": [
+      "n. 介电常数，电容率"
+    ],
+    "usphone": "ˌpɜːrmɪˈtɪvəti",
+    "ukphone": "ˌpɜːmɪˈtɪvəti"
+  },
+  {
+    "name": "discharge",
+    "trans": [
+      "v. 放电",
+      "n. 放电"
+    ],
+    "usphone": "dɪsˈtʃɑːrdʒ",
+    "ukphone": "dɪsˈtʃɑːdʒ"
+  },
+  {
+    "name": "magnetic field",
+    "trans": [
+      "磁场"
+    ],
+    "usphone": "mæɡˈnetɪk ˈfiːld",
+    "ukphone": "mæɡˈnetɪk ˈfiːld"
+  },
+  {
+    "name": "magnetic flux",
+    "trans": [
+      "磁通量"
+    ],
+    "usphone": "mæɡˈnetɪk ˈflʌks",
+    "ukphone": "mæɡˈnetɪk ˈflʌks"
+  },
+  {
+    "name": "magnetic flux density",
+    "trans": [
+      "磁感应强度，磁通密度"
+    ],
+    "usphone": "mæɡˈnetɪk ˈflʌks ˈdensəti",
+    "ukphone": "mæɡˈnetɪk ˈflʌks ˈdensəti"
+  },
+  {
+    "name": "flux linkage",
+    "trans": [
+      "磁链"
+    ],
+    "usphone": "ˈflʌks ˈlɪŋkɪdʒ",
+    "ukphone": "ˈflʌks ˈlɪŋkɪdʒ"
+  },
+  {
+    "name": "tesla",
+    "trans": [
+      "n. 特斯拉（磁感应强度单位）"
+    ],
+    "usphone": "ˈteslə",
+    "ukphone": "ˈteslə"
+  },
+  {
+    "name": "permanent magnet",
+    "trans": [
+      "永磁体，永久磁铁"
+    ],
+    "usphone": "ˈpɜːrmənənt ˈmæɡnət",
+    "ukphone": "ˈpɜːmənənt ˈmæɡnət"
+  },
+  {
+    "name": "electromagnet",
+    "trans": [
+      "n. 电磁铁"
+    ],
+    "usphone": "ɪˈlektroʊmæɡnət",
+    "ukphone": "ɪˈlektrəʊmæɡnət"
+  },
+  {
+    "name": "solenoid",
+    "trans": [
+      "n. 螺线管"
+    ],
+    "usphone": "ˈsoʊlənɔɪd",
+    "ukphone": "ˈsəʊlənɔɪd"
+  },
+  {
+    "name": "coil",
+    "trans": [
+      "n. 线圈（绕成圈的导线）"
+    ],
+    "usphone": "kɔɪl",
+    "ukphone": "kɔɪl"
+  },
+  {
+    "name": "Fleming's left-hand rule",
+    "trans": [
+      "弗莱明左手定则"
+    ],
+    "usphone": "ˈflemɪŋz ˌleftˈhænd ˈruːl",
+    "ukphone": "ˈflemɪŋz ˌleftˈhænd ˈruːl"
+  },
+  {
+    "name": "Hall effect",
+    "trans": [
+      "霍尔效应"
+    ],
+    "usphone": "ˈhɔːl ɪˈfekt",
+    "ukphone": "ˈhɔːl ɪˈfekt"
+  },
+  {
+    "name": "electromagnetic induction",
+    "trans": [
+      "电磁感应"
+    ],
+    "usphone": "ɪˌlektroʊmæɡˈnetɪk ɪnˈdʌkʃn",
+    "ukphone": "ɪˌlektrəʊmæɡˈnetɪk ɪnˈdʌkʃn"
+  },
+  {
+    "name": "Faraday's law",
+    "trans": [
+      "法拉第定律"
+    ],
+    "usphone": "ˈfærədeɪz ˈlɔː",
+    "ukphone": "ˈfærədeɪz ˈlɔː"
+  },
+  {
+    "name": "Lenz's law",
+    "trans": [
+      "楞次定律"
+    ],
+    "usphone": "ˈlentsɪz ˈlɔː",
+    "ukphone": "ˈlentsɪz ˈlɔː"
+  },
+  {
+    "name": "transformer",
+    "trans": [
+      "n. 变压器"
+    ],
+    "usphone": "trænsˈfɔːrmər",
+    "ukphone": "trænsˈfɔːmə"
+  },
+  {
+    "name": "alternating current",
+    "trans": [
+      "交流电（缩写 a.c.）"
+    ],
+    "usphone": "ˈɔːltərneɪtɪŋ ˈkɜːrənt",
+    "ukphone": "ˈɔːltəneɪtɪŋ ˈkʌrənt"
+  },
+  {
+    "name": "direct current",
+    "trans": [
+      "直流电（缩写 d.c.）"
+    ],
+    "usphone": "dəˈrekt ˈkɜːrənt",
+    "ukphone": "dəˈrekt ˈkʌrənt"
+  },
+  {
+    "name": "root-mean-square",
+    "trans": [
+      "均方根的（缩写 r.m.s.）"
+    ],
+    "usphone": "ˌruːtmiːnˈskwer",
+    "ukphone": "ˌruːtmiːnˈskweə"
+  },
+  {
+    "name": "rectification",
+    "trans": [
+      "n. 整流；纠正"
+    ],
+    "usphone": "ˌrektəfəˈkeɪʃən",
+    "ukphone": "ˌrektɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "cathode",
+    "trans": [
+      "n. 阴极"
+    ],
+    "usphone": "ˈkæθoʊd",
+    "ukphone": "ˈkæθəʊd"
+  },
+  {
+    "name": "anode",
+    "trans": [
+      "n. 阳极"
+    ],
+    "usphone": "ˈænoʊd",
+    "ukphone": "ˈænəʊd"
+  },
+  {
+    "name": "photon",
+    "trans": [
+      "n. 光子"
+    ],
+    "usphone": "ˈfoʊtɑːn",
+    "ukphone": "ˈfəʊtɒn"
+  },
+  {
+    "name": "quantum",
+    "trans": [
+      "n. 量子（能量的最小一份）"
+    ],
+    "usphone": "ˈkwɑːntəm",
+    "ukphone": "ˈkwɒntəm"
+  },
+  {
+    "name": "photoelectric effect",
+    "trans": [
+      "光电效应"
+    ],
+    "usphone": "ˌfoʊtoʊɪˈlektrɪk ɪˈfekt",
+    "ukphone": "ˌfəʊtəʊɪˈlektrɪk ɪˈfekt"
+  },
+  {
+    "name": "work function",
+    "trans": [
+      "逸出功，功函数"
+    ],
+    "usphone": "ˈwɜːrk ˈfʌŋkʃn",
+    "ukphone": "ˈwɜːk ˈfʌŋkʃn"
+  },
+  {
+    "name": "threshold frequency",
+    "trans": [
+      "极限频率，截止频率"
+    ],
+    "usphone": "ˈθreʃhoʊld ˈfriːkwənsi",
+    "ukphone": "ˈθreʃhəʊld ˈfriːkwənsi"
+  },
+  {
+    "name": "electronvolt",
+    "trans": [
+      "n. 电子伏特"
+    ],
+    "usphone": "ɪˈlektrɑːnvoʊlt",
+    "ukphone": "ɪˈlektrɒnvəʊlt"
+  },
+  {
+    "name": "energy level",
+    "trans": [
+      "能级"
+    ],
+    "usphone": "ˈenərdʒi ˈlevl",
+    "ukphone": "ˈenədʒi ˈlevl"
+  },
+  {
+    "name": "ground state",
+    "trans": [
+      "基态"
+    ],
+    "usphone": "ˈɡraʊnd ˈsteɪt",
+    "ukphone": "ˈɡraʊnd ˈsteɪt"
+  },
+  {
+    "name": "excited state",
+    "trans": [
+      "激发态"
+    ],
+    "usphone": "ɪkˈsaɪtɪd ˈsteɪt",
+    "ukphone": "ɪkˈsaɪtɪd ˈsteɪt"
+  },
+  {
+    "name": "emission spectrum",
+    "trans": [
+      "发射光谱"
+    ],
+    "usphone": "ɪˈmɪʃn ˈspektrəm",
+    "ukphone": "ɪˈmɪʃən ˈspektrəm"
+  },
+  {
+    "name": "absorption spectrum",
+    "trans": [
+      "吸收光谱"
+    ],
+    "usphone": "əbˈzɔːrpʃn ˈspektrəm",
+    "ukphone": "əbˈzɔːpʃn ˈspektrəm"
+  },
+  {
+    "name": "wave-particle duality",
+    "trans": [
+      "波粒二象性"
+    ],
+    "usphone": "ˌweɪvˈpɑːrtɪkl duːˈæləti",
+    "ukphone": "ˌweɪvˈpɑːtɪkl djuːˈæləti"
+  },
+  {
+    "name": "de Broglie wavelength",
+    "trans": [
+      "德布罗意波长"
+    ],
+    "usphone": "ˈdə broʊˈɡliː ˈweɪvleŋθ",
+    "ukphone": "ˈdə ˈbrəʊɡli ˈweɪvleŋθ"
+  },
+  {
+    "name": "quark",
+    "trans": [
+      "n. 夸克"
+    ],
+    "usphone": "kwɑːrk",
+    "ukphone": "kwɑːk"
+  },
+  {
+    "name": "hadron",
+    "trans": [
+      "n. 强子"
+    ],
+    "usphone": "ˈhædrɑːn",
+    "ukphone": "ˈhædrɒn"
+  },
+  {
+    "name": "baryon",
+    "trans": [
+      "n. 重子"
+    ],
+    "usphone": "ˈbæriɑːn",
+    "ukphone": "ˈbæriɒn"
+  },
+  {
+    "name": "meson",
+    "trans": [
+      "n. 介子"
+    ],
+    "usphone": "ˈmiːzɑːn",
+    "ukphone": "ˈmiːzɒn"
+  },
+  {
+    "name": "lepton",
+    "trans": [
+      "n. 轻子"
+    ],
+    "usphone": "ˈleptɑːn",
+    "ukphone": "ˈleptɒn"
+  },
+  {
+    "name": "neutrino",
+    "trans": [
+      "n. 中微子"
+    ],
+    "usphone": "nuːˈtriːnoʊ",
+    "ukphone": "njuːˈtriːnəʊ"
+  },
+  {
+    "name": "positron",
+    "trans": [
+      "n. 正电子"
+    ],
+    "usphone": "ˈpɑːzɪtrɑːn",
+    "ukphone": "ˈpɒzɪtrɒn"
+  },
+  {
+    "name": "antiparticle",
+    "trans": [
+      "n. 反粒子"
+    ],
+    "usphone": "ˈæntipɑːrtɪkl",
+    "ukphone": "ˈæntipɑːtɪkl"
+  },
+  {
+    "name": "annihilation",
+    "trans": [
+      "n. 湮灭；消灭"
+    ],
+    "usphone": "əˌnaɪəˈleɪʃn",
+    "ukphone": "əˌnaɪəˈleɪʃn"
+  },
+  {
+    "name": "nucleus",
+    "trans": [
+      "n. 原子核；细胞核"
+    ],
+    "usphone": "ˈnuːkliəs",
+    "ukphone": "ˈnjuːkliəs"
+  },
+  {
+    "name": "proton",
+    "trans": [
+      "n. 质子"
+    ],
+    "usphone": "ˈproʊtɑːn",
+    "ukphone": "ˈprəʊtɒn"
+  },
+  {
+    "name": "neutron",
+    "trans": [
+      "n. 中子"
+    ],
+    "usphone": "ˈnuːtrɑːn",
+    "ukphone": "ˈnjuːtrɒn"
+  },
+  {
+    "name": "nucleon number",
+    "trans": [
+      "核子数，质量数"
+    ],
+    "usphone": "ˈnuːkliɑːn ˈnʌmbər",
+    "ukphone": "ˈnjuːkliɒn ˈnʌmbə"
+  },
+  {
+    "name": "proton number",
+    "trans": [
+      "质子数"
+    ],
+    "usphone": "ˈproʊtɑːn ˈnʌmbər",
+    "ukphone": "ˈprəʊtɒn ˈnʌmbə"
+  },
+  {
+    "name": "isotope",
+    "trans": [
+      "n. 同位素"
+    ],
+    "usphone": "ˈaɪsətoʊp",
+    "ukphone": "ˈaɪsətəʊp"
+  },
+  {
+    "name": "alpha particle",
+    "trans": [
+      "阿尔法粒子"
+    ],
+    "usphone": "ˈælfə ˈpɑːrtɪkl",
+    "ukphone": "ˈælfə ˈpɑːtɪkl"
+  },
+  {
+    "name": "beta particle",
+    "trans": [
+      "贝塔粒子"
+    ],
+    "usphone": "ˈbeɪtə ˈpɑːrtɪkl",
+    "ukphone": "ˈbiːtə ˈpɑːtɪkl"
+  },
+  {
+    "name": "gamma ray",
+    "trans": [
+      "伽马射线"
+    ],
+    "usphone": "ˈɡæmə ˈreɪ",
+    "ukphone": "ˈɡæmə ˈreɪ"
+  },
+  {
+    "name": "radioactive",
+    "trans": [
+      "adj. 放射性的"
+    ],
+    "usphone": "ˌreɪdioʊˈæktɪv",
+    "ukphone": "ˌreɪdiəʊˈæktɪv"
+  },
+  {
+    "name": "radioactive decay",
+    "trans": [
+      "放射性衰变"
+    ],
+    "usphone": "ˌreɪdioʊˈæktɪv dɪˈkeɪ",
+    "ukphone": "ˌreɪdiəʊˈæktɪv dɪˈkeɪ"
+  },
+  {
+    "name": "half-life",
+    "trans": [
+      "n. 半衰期（一半原子核衰变所需的时间）"
+    ],
+    "usphone": "ˈhæflaɪf",
+    "ukphone": "ˈhɑːflaɪf"
+  },
+  {
+    "name": "decay constant",
+    "trans": [
+      "衰变常数"
+    ],
+    "usphone": "dɪˈkeɪ ˈkɑːnstənt",
+    "ukphone": "dɪˈkeɪ ˈkɒnstənt"
+  },
+  {
+    "name": "background radiation",
+    "trans": [
+      "本底辐射"
+    ],
+    "usphone": "ˈbækɡraʊnd ˌreɪdiˈeɪʃn",
+    "ukphone": "ˈbækɡraʊnd ˌreɪdiˈeɪʃn"
+  },
+  {
+    "name": "nuclear fission",
+    "trans": [
+      "核裂变"
+    ],
+    "usphone": "ˈnuːkliər ˈfɪʃən",
+    "ukphone": "ˈnjuːkliə ˈfɪʃən"
+  },
+  {
+    "name": "nuclear fusion",
+    "trans": [
+      "核聚变"
+    ],
+    "usphone": "ˈnuːkliər ˈfjuːʒn",
+    "ukphone": "ˈnjuːkliə ˈfjuːʒn"
+  },
+  {
+    "name": "chain reaction",
+    "trans": [
+      "链式反应"
+    ],
+    "usphone": "ˈtʃeɪn riˈækʃn",
+    "ukphone": "ˈtʃeɪn riˈækʃn"
+  },
+  {
+    "name": "binding energy",
+    "trans": [
+      "结合能"
+    ],
+    "usphone": "ˈbaɪndɪŋ ˈenərdʒi",
+    "ukphone": "ˈbaɪndɪŋ ˈenədʒi"
+  },
+  {
+    "name": "mass defect",
+    "trans": [
+      "质量亏损"
+    ],
+    "usphone": "ˈmæs ˈdiːfekt",
+    "ukphone": "ˈmæs ˈdiːfekt"
+  },
+  {
+    "name": "cloud chamber",
+    "trans": [
+      "云室"
+    ],
+    "usphone": "ˈklaʊd ˈtʃeɪmbər",
+    "ukphone": "ˈklaʊd ˈtʃeɪmbə"
+  },
+  {
+    "name": "luminosity",
+    "trans": [
+      "n. 光度"
+    ],
+    "usphone": "ˌluːmɪˈnɑːsəti",
+    "ukphone": "ˌluːmɪˈnɒsəti"
+  },
+  {
+    "name": "standard candle",
+    "trans": [
+      "标准烛光（已知光度的天体）"
+    ],
+    "usphone": "ˈstændərd ˈkændl",
+    "ukphone": "ˈstændəd ˈkændl"
+  },
+  {
+    "name": "galaxy",
+    "trans": [
+      "n. 星系"
+    ],
+    "usphone": "ˈɡæləksi",
+    "ukphone": "ˈɡæləksi"
+  },
+  {
+    "name": "supernova",
+    "trans": [
+      "n. 超新星"
+    ],
+    "usphone": "ˈsuːpərnoʊvə",
+    "ukphone": "ˈsuːpənəʊvə"
+  },
+  {
+    "name": "white dwarf",
+    "trans": [
+      "白矮星"
+    ],
+    "usphone": "ˈwaɪt ˈdwɔːrf",
+    "ukphone": "ˈwaɪt ˈdwɔːf"
+  },
+  {
+    "name": "red giant",
+    "trans": [
+      "红巨星"
+    ],
+    "usphone": "ˈred ˈdʒaɪənt",
+    "ukphone": "ˈred ˈdʒaɪənt"
+  },
+  {
+    "name": "neutron star",
+    "trans": [
+      "中子星"
+    ],
+    "usphone": "ˈnuːtrɑːn ˈstɑːr",
+    "ukphone": "ˈnjuːtrɒn ˈstɑː"
+  },
+  {
+    "name": "black hole",
+    "trans": [
+      "黑洞"
+    ],
+    "usphone": "ˈblæk ˈhoʊl",
+    "ukphone": "ˈblæk ˈhəʊl"
+  },
+  {
+    "name": "redshift",
+    "trans": [
+      "n. 红移"
+    ],
+    "usphone": "ˈredʃɪft",
+    "ukphone": "ˈredʃɪft"
+  },
+  {
+    "name": "Hubble's law",
+    "trans": [
+      "哈勃定律"
+    ],
+    "usphone": "ˈhʌblz ˈlɔː",
+    "ukphone": "ˈhʌblz ˈlɔː"
+  },
+  {
+    "name": "Big Bang",
+    "trans": [
+      "大爆炸（宇宙起源理论）"
+    ],
+    "usphone": "ˈbɪɡ ˈbæŋ",
+    "ukphone": "ˈbɪɡ ˈbæŋ"
+  },
+  {
+    "name": "light year",
+    "trans": [
+      "光年"
+    ],
+    "usphone": "ˈlaɪt ˈjɪr",
+    "ukphone": "ˈlaɪt ˈjɪə"
+  },
+  {
+    "name": "attenuation",
+    "trans": [
+      "n. 衰减"
+    ],
+    "usphone": "əˌtenjuˈeɪʃn",
+    "ukphone": "əˌtenjuˈeɪʃn"
+  },
+  {
+    "name": "transducer",
+    "trans": [
+      "n. 换能器"
+    ],
+    "usphone": "trænzˈduːsər",
+    "ukphone": "trænzˈdjuːsə"
+  },
+  {
+    "name": "acoustic impedance",
+    "trans": [
+      "声阻抗"
+    ],
+    "usphone": "əˈkuːstɪk ɪmˈpiːdəns",
+    "ukphone": "əˈkuːstɪk ɪmˈpiːdəns"
+  },
+  {
+    "name": "tracer",
+    "trans": [
+      "n. 示踪剂"
+    ],
+    "usphone": "ˈtreɪsər",
+    "ukphone": "ˈtreɪsə"
+  }
+]
