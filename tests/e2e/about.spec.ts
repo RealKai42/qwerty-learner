@@ -275,7 +275,7 @@ test('the lines of the dictionaries stay in their column, however many there are
   await page.goto('/about/')
   const groups = page.locator('#dictionaries ul.shelves > li')
   await expect(groups.locator('svg path').first()).toHaveAttribute('d', /^M/)
-  for (const width of [1440, 1024, 820, 768, 390]) {
+  for (const width of [1440, 1200, 1024, 820, 768, 390]) {
     await page.setViewportSize({ width, height: 900 })
     const sizes = await groups.evaluateAll((items) =>
       items.map((item) => {
@@ -291,6 +291,9 @@ test('the lines of the dictionaries stay in their column, however many there are
       expect(lines, `at ${width}`).toBeGreaterThan(0)
       expect(lines, `at ${width}`).toBeLessThanOrEqual(column + 0.5)
     }
+    // The names stay on one line.
+    for (const name of await groups.locator('b + span').all())
+      expect(await name.evaluate((item) => item.getClientRects().length), `at ${width}`).toBe(1)
   }
 })
 
