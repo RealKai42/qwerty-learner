@@ -208,8 +208,8 @@
   {
     "name": "extract",
     "trans": [
-      "n. 汁；摘录；榨出物；选粹",
-      "vt. 提取；取出；摘录；榨取"
+      "vt. 提取；取出；摘录；榨取",
+      "n. 汁；摘录；榨出物；选粹"
     ],
     "usphone": "ˈekstrækt",
     "ukphone": "ˈekstrækt"
@@ -341,7 +341,7 @@
   {
     "name": "scenario",
     "trans": [
-      "n. 方案；情节；剧本；设想"
+      "n. 设想；方案；情节；剧本"
     ],
     "usphone": "səˈnærioʊ",
     "ukphone": "səˈnɑːriəʊ"
@@ -577,7 +577,7 @@
   {
     "name": "microbe",
     "trans": [
-      "n. 细菌，微生物"
+      "n. 微生物，细菌"
     ],
     "usphone": "ˈmaɪkroʊb",
     "ukphone": "ˈmaɪkrəʊb"
@@ -609,8 +609,8 @@
   {
     "name": "imperial",
     "trans": [
-      "n. 纸张尺寸；特等品",
-      "adj. 帝国的；皇帝的；至高无上的；威严的"
+      "adj. 帝国的；皇帝的；至高无上的；威严的",
+      "n. 纸张尺寸；特等品"
     ],
     "usphone": "ɪmˈpɪriəl",
     "ukphone": "ɪmˈpɪəriəl"
@@ -674,10 +674,10 @@
   {
     "name": "hum",
     "trans": [
-      "n. 嗡嗡声；哼声；杂声",
+      "vi. 发低哼声",
       "vt. 用哼声表示",
-      "int. 哼；嗯",
-      "vi. 发低哼声"
+      "n. 嗡嗡声；哼声；杂声",
+      "int. 哼；嗯"
     ],
     "usphone": "hʌm",
     "ukphone": "hʌm"
@@ -1050,9 +1050,9 @@
   {
     "name": "bow",
     "trans": [
+      "vi. 鞠躬；弯腰",
       "n. 弓；鞠躬；船首",
       "adj. 弯曲的",
-      "vi. 鞠躬；弯腰",
       "vt. 鞠躬；弯腰"
     ],
     "usphone": "baʊ",
@@ -1267,8 +1267,8 @@
   {
     "name": "irrational",
     "trans": [
-      "n. [数] 无理数",
-      "adj. 不合理的；无理性的；荒谬的"
+      "adj. 不合理的；无理性的；荒谬的",
+      "n. [数] 无理数"
     ],
     "usphone": "ɪˈræʃənl",
     "ukphone": "ɪˈræʃənl"
@@ -1401,8 +1401,8 @@
   {
     "name": "partisan",
     "trans": [
-      "n. 游击队；虔诚信徒；党羽",
-      "adj. 党派的；效忠的；偏袒的；盲目推崇的"
+      "adj. 党派的；效忠的；偏袒的；盲目推崇的",
+      "n. 游击队；虔诚信徒；党羽"
     ],
     "usphone": "ˈpɑːrtəzn",
     "ukphone": "ˈpɑːtɪzæn"
@@ -1482,7 +1482,7 @@
   {
     "name": "transmission",
     "trans": [
-      "n. 传动装置，[机] 变速器；传递；传送；播送"
+      "n. 传送；传递；播送；传动装置，[机] 变速器"
     ],
     "usphone": "trænzˈmɪʃn",
     "ukphone": "trænzˈmɪʃn"
@@ -1709,7 +1709,7 @@
   {
     "name": "expansion",
     "trans": [
-      "n. 膨胀；阐述；扩张物"
+      "n. 扩大；膨胀；阐述；扩张物"
     ],
     "usphone": "ɪkˈspænʃən",
     "ukphone": "ɪksˈpænʃᵊn"
@@ -2045,8 +2045,8 @@
   {
     "name": "coordinate",
     "trans": [
-      "n. 坐标；同等的人或物",
       "vt. 调整；整合",
+      "n. 坐标；同等的人或物",
       "adj. 并列的；同等的",
       "vi. 协调"
     ],
@@ -2064,8 +2064,8 @@
   {
     "name": "identical",
     "trans": [
-      "n. 完全相同的事物",
-      "adj. 同一的；完全相同的"
+      "adj. 完全相同的；同一的",
+      "n. 完全相同的事物"
     ],
     "usphone": "aɪˈdentɪkl",
     "ukphone": "aɪˈdentɪkl"
@@ -2149,8 +2149,8 @@
   {
     "name": "initiate",
     "trans": [
-      "n. 开始；新加入者，接受初步知识者",
       "vt. 开始，创始；发起；使初步了解",
+      "n. 开始；新加入者，接受初步知识者",
       "adj. 新加入的；接受初步知识的"
     ],
     "usphone": "ɪˈnɪʃieɪt",
@@ -2159,7 +2159,7 @@
   {
     "name": "locality",
     "trans": [
-      "n. 所在；位置；地点"
+      "n. 地区；位置；地点"
     ],
     "usphone": "loʊˈkæləti",
     "ukphone": "ləʊˈkæləti"
@@ -2201,7 +2201,7 @@
   {
     "name": "informative",
     "trans": [
-      "adj. 教育性的，有益的；情报的；见闻广博的"
+      "adj. 提供信息的；教育性的，有益的；见闻广博的"
     ],
     "usphone": "ɪnˈfɔːrmətɪv",
     "ukphone": "ɪnˈfɔːmətɪv"
@@ -2241,8 +2241,8 @@
   {
     "name": "intermediate",
     "trans": [
-      "n. [化学] 中间物；媒介",
       "adj. 中间的，中级的",
+      "n. [化学] 中间物；媒介",
       "vi. 起媒介作用"
     ],
     "usphone": "ˌɪntərˈmiːdiət",
@@ -2310,8 +2310,8 @@
   {
     "name": "exclusive",
     "trans": [
-      "n. 独家新闻；独家经营的项目；排外者",
-      "adj. 独有的；排外的；专一的"
+      "adj. 独有的；排外的；专一的",
+      "n. 独家新闻；独家经营的项目；排外者"
     ],
     "usphone": "ɪkˈskluːsɪv",
     "ukphone": "ɪkˈskluːsɪv"
@@ -2419,7 +2419,7 @@
   {
     "name": "bestow",
     "trans": [
-      "vt. 使用；授予；放置；留宿"
+      "vt. 授予；使用；放置；留宿"
     ],
     "usphone": "bɪˈstoʊ",
     "ukphone": "bɪˈstəʊ"
@@ -2584,7 +2584,7 @@
   {
     "name": "importance",
     "trans": [
-      "n. 价值；重要；重大；傲慢"
+      "n. 重要，重要性；重大；价值；傲慢"
     ],
     "usphone": "ɪmˈpɔːrtns",
     "ukphone": "ɪmˈpɔːtns"
@@ -2633,8 +2633,8 @@
   {
     "name": "puzzle",
     "trans": [
-      "n. 谜；难题；迷惑",
       "vt. 使…困惑；使…为难；苦思而得出",
+      "n. 谜；难题；迷惑",
       "vi. 迷惑；冥思苦想"
     ],
     "usphone": "ˈpʌzl",
@@ -2675,7 +2675,7 @@
   {
     "name": "assert",
     "trans": [
-      "vt. 维护，坚持；断言；主张；声称"
+      "vt. 断言；声称；主张；维护，坚持"
     ],
     "usphone": "əˈsɜːrt",
     "ukphone": "əˈsɜːt"
@@ -2691,8 +2691,8 @@
   {
     "name": "casual",
     "trans": [
-      "n. 便装；临时工人；待命士兵",
-      "adj. 随便的；非正式的；临时的；偶然的"
+      "adj. 随便的；非正式的；临时的；偶然的",
+      "n. 便装；临时工人；待命士兵"
     ],
     "usphone": "ˈkæʒuəl",
     "ukphone": "ˈkæʒuəl"
@@ -2709,8 +2709,8 @@
   {
     "name": "interact",
     "trans": [
-      "n. 幕间剧；幕间休息",
       "vt. 互相影响；互相作用",
+      "n. 幕间剧；幕间休息",
       "vi. 互相影响；互相作用"
     ],
     "usphone": "ˌɪntərˈækt",
@@ -2807,8 +2807,8 @@
   {
     "name": "external",
     "trans": [
-      "n. 外部；外观；外面",
-      "adj. 外部的；表面的；[药] 外用的；外国的；外面的"
+      "adj. 外部的；表面的；[药] 外用的；外国的；外面的",
+      "n. 外部；外观；外面"
     ],
     "usphone": "ɪkˈstɜːrnl",
     "ukphone": "ɪkˈstɜːnl"
@@ -2816,8 +2816,8 @@
   {
     "name": "dependent",
     "trans": [
-      "n. 依赖他人者；受赡养者",
-      "adj. 依靠的；从属的；取决于…的"
+      "adj. 依靠的；从属的；取决于…的",
+      "n. 依赖他人者；受赡养者"
     ],
     "usphone": "dɪˈpendənt",
     "ukphone": "dɪˈpendənt"
@@ -2865,8 +2865,8 @@
   {
     "name": "transient",
     "trans": [
-      "n. 瞬变现象；过往旅客；候鸟",
-      "adj. 短暂的"
+      "adj. 短暂的",
+      "n. 瞬变现象；过往旅客；候鸟"
     ],
     "usphone": "ˈtrænʃnt",
     "ukphone": "ˈtrænziənt"
@@ -2916,8 +2916,8 @@
   {
     "name": "preliminary",
     "trans": [
-      "n. 准备；预赛；初步措施",
-      "adj. 初步的；开始的；预备的"
+      "adj. 初步的；开始的；预备的",
+      "n. 准备；预赛；初步措施"
     ],
     "usphone": "prɪˈlɪmɪneri",
     "ukphone": "prɪˈlɪmɪnəri"
@@ -3247,8 +3247,8 @@
   {
     "name": "drone",
     "trans": [
-      "n. 雄蜂；嗡嗡的声音；懒惰者",
       "n. 无人机（非正式）",
+      "n. 雄蜂；嗡嗡的声音；懒惰者",
       "vt. 低沉地说",
       "vi. 嗡嗡作声；混日子"
     ],
@@ -3276,8 +3276,8 @@
   {
     "name": "salvage",
     "trans": [
-      "n. 打捞；海上救助；抢救财货；救难的奖金",
-      "vt. 抢救；海上救助"
+      "vt. 抢救；海上救助",
+      "n. 打捞；海上救助；抢救财货；救难的奖金"
     ],
     "usphone": "ˈsælvɪdʒ",
     "ukphone": "ˈsælvɪdʒ"
@@ -3575,8 +3575,8 @@
   {
     "name": "random",
     "trans": [
-      "n. 随意",
       "adj. [数] 随机的；任意的；胡乱的",
+      "n. 随意",
       "adv. 胡乱地"
     ],
     "usphone": "ˈrændəm",
@@ -3684,8 +3684,8 @@
   {
     "name": "flourish",
     "trans": [
-      "n. 兴旺；茂盛；挥舞；炫耀；华饰",
       "vi. 繁荣，兴旺；茂盛；活跃",
+      "n. 兴旺；茂盛；挥舞；炫耀；华饰",
       "vt. 夸耀；挥舞"
     ],
     "usphone": "ˈflɜːrɪʃ",
@@ -3710,8 +3710,8 @@
   {
     "name": "prospective",
     "trans": [
-      "n. 预期；展望",
-      "adj. 未来的；预期的"
+      "adj. 未来的；预期的",
+      "n. 预期；展望"
     ],
     "usphone": "prəˈspektɪv",
     "ukphone": "prəˈspektɪv"
@@ -3873,8 +3873,8 @@
   {
     "name": "secular",
     "trans": [
-      "n. 修道院外的教士，(对宗教家而言的) 俗人",
-      "adj. 世俗的；现世的"
+      "adj. 世俗的；现世的",
+      "n. 修道院外的教士，(对宗教家而言的) 俗人"
     ],
     "usphone": "ˈsekjələr",
     "ukphone": "ˈsekjələ(r)"
@@ -4346,8 +4346,8 @@
   {
     "name": "intimate",
     "trans": [
-      "n. 知己；至交",
       "adj. 亲密的；私人的；精通的；有性关系的",
+      "n. 知己；至交",
       "vt. 暗示；通知；宣布"
     ],
     "usphone": "ˈɪntɪmət",
@@ -4356,8 +4356,8 @@
   {
     "name": "universal",
     "trans": [
-      "n. 一般概念；普通性",
-      "adj. 普遍的；通用的；宇宙的；全世界的；全体的"
+      "adj. 普遍的；通用的；宇宙的；全世界的；全体的",
+      "n. 一般概念；普通性"
     ],
     "usphone": "ˌjuːnɪˈvɜːrsl",
     "ukphone": "ˌjuːnɪˈvɜːs(ə)l"
@@ -4704,8 +4704,8 @@
   {
     "name": "automatically",
     "trans": [
-      "adj. 不经思索的",
-      "adv. 自动地；机械地；无意识地"
+      "adv. 自动地；机械地；无意识地",
+      "adj. 不经思索的"
     ],
     "usphone": "ˌɔːtəˈmætɪkli",
     "ukphone": "ˌɔːtəˈmætɪkli"
@@ -4731,8 +4731,8 @@
   {
     "name": "dim",
     "trans": [
-      "n. 笨蛋，傻子",
       "adj. 暗淡的，昏暗的；模糊的，看不清的；悲观的，怀疑的",
+      "n. 笨蛋，傻子",
       "vt. 使暗淡，使失去光泽；使变模糊",
       "vi. 变模糊，变暗淡"
     ],
@@ -4791,8 +4791,8 @@
   {
     "name": "render",
     "trans": [
-      "n. 打底；交纳；粉刷",
       "vt. 致使；提出；实施；着色；以…回报",
+      "n. 打底；交纳；粉刷",
       "vi. 给予补偿"
     ],
     "usphone": "ˈrendər",
@@ -5245,8 +5245,8 @@
   {
     "name": "susceptible",
     "trans": [
-      "n. 易得病的人",
-      "adj. 易受影响的；易感动的；容许…的"
+      "adj. 易受影响的；易感动的；容许…的",
+      "n. 易得病的人"
     ],
     "usphone": "səˈseptəbl",
     "ukphone": "səˈseptəbl"
