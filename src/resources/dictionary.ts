@@ -9939,6 +9939,36 @@ const spanishDicts: DictionaryResource[] = [
   },
 ]
 
+// 葡萄牙语词典
+const portugueseDicts: DictionaryResource[] = [
+  {
+    id: 'portuguese-basic',
+    name: '葡萄牙语入门常用词',
+    description: '见面、吃饭、出行、看病，日常生活里的 960 个词，每个词有例句；按葡萄牙的写法和读音，巴西常用的说法写在释义里',
+    category: '葡萄牙语学习',
+    tags: ['日常用词'],
+    url: '/dicts/Portuguese_Basic.json',
+    length: 960,
+    language: 'pt',
+    languageCategory: 'pt',
+  },
+]
+
+// 意大利语词典
+const italianDicts: DictionaryResource[] = [
+  {
+    id: 'italian-basic',
+    name: '意大利语入门常用词',
+    description: '见面、吃饭、出行、看病，日常生活里的 960 个词，每个词有例句',
+    category: '意大利语学习',
+    tags: ['日常用词'],
+    url: '/dicts/Italian_Basic.json',
+    length: 960,
+    language: 'it',
+    languageCategory: 'it',
+  },
+]
+
 // 韩语词典
 const koreanDicts: DictionaryResource[] = [
   {
@@ -10059,6 +10089,17 @@ const kazakhHapinDicts: DictionaryResource[] = [
 
 //印尼语高频词汇
 const indonesianDicts: DictionaryResource[] = [
+  {
+    id: 'indonesian-basic',
+    name: '印尼语入门常用词',
+    description: '见面、吃饭、出行、看病，日常生活里的 960 个词，每个词有例句',
+    category: '印尼语',
+    tags: ['日常用词'],
+    url: '/dicts/Indonesian_Basic.json',
+    length: 960,
+    language: 'id',
+    languageCategory: 'id',
+  },
   {
     id: 'indonesian_highFrequency_3043',
     name: '印尼语高频词汇',
@@ -11047,6 +11088,8 @@ export const dictionaryResources: DictionaryResource[] = [
   ...koreanDicts,
   ...frenchDicts,
   ...spanishDicts,
+  ...portugueseDicts,
+  ...italianDicts,
   ...kazakhHapinDicts,
   ...indonesianDicts,
 

@@ -61,6 +61,8 @@ const ARTICLES: Record<string, RegExp> = {
   de: /^(?:der|die|das) /,
   fr: /^(?:(?:le|la|les) |l')/,
   es: /^(?:el|la|los|las) /,
+  it: /^(?:(?:il|lo|la|i|gli|le) |l')/,
+  pt: /^(?:o|a|os|as) /,
 }
 
 /** How a word is looked for in its sentence when the example has no `form`: a noun without its article, which changes. */

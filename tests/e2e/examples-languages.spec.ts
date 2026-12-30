@@ -82,6 +82,28 @@ test('French and Spanish sentences show their word without its article, and dict
   await expect(example(page)).not.toContainText('vitesse')
 })
 
+test('Italian and Portuguese sentences show their word without its article, and dictation takes it out', async ({ page }) => {
+  await open(page, 'italian-basic', 'Italian_Basic', "l'amico")
+  await expect(example(page).locator('strong')).toHaveText('amico')
+  await expect(example(page).getByText('AI 生成', { exact: true })).toBeVisible()
+
+  await open(page, 'portuguese-basic', 'Portuguese_Basic', 'o comboio')
+  await expect(example(page).locator('strong')).toHaveText('comboio')
+
+  await open(page, 'italian-basic', 'Italian_Basic', 'il biglietto', true)
+  await expect(example(page)).toBeVisible()
+  await expect(example(page)).not.toContainText('biglietto')
+})
+
+test('an Indonesian word has the sentence of its own dictionary', async ({ page }) => {
+  await open(page, 'indonesian-basic', 'Indonesian_Basic', 'dan')
+  await expect(example(page)).toContainText('Saya dan Ani berteman.')
+
+  await open(page, 'indonesian_highFrequency_3043', 'Indonesian', 'dan')
+  await expect(example(page)).toBeVisible()
+  await expect(example(page)).not.toContainText('Saya dan Ani berteman.')
+})
+
 test('the details of a French word read its sentence with a French voice', async ({ page }) => {
   await page.addInitScript(() => {
     const spoken: string[] = []

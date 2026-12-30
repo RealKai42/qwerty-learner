@@ -189,7 +189,7 @@ export const chapterReviewAtom = atom<{
 } | null>(null)
 
 /** The languages whose words are read aloud as they are spelled, and typed with letters. */
-const LISTENING_LANGUAGES = ['en', 'de', 'fr', 'es', 'ko', 'id', 'romaji']
+const LISTENING_LANGUAGES = ['en', 'de', 'fr', 'es', 'it', 'pt', 'ko', 'id', 'romaji']
 
 /** The daily review asks for the meaning. A word that is only heard does not show that the user knows it. */
 export const canListenAtom = atom(

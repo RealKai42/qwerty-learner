@@ -1645,10 +1645,25 @@ export const dictionaryTabs: DictionaryTab[] = [
     shelves: [{ name: '教材', accepts: (dict) => dict.languageCategory === 'es', items: ['spanish-gaozhong'] }],
   },
   {
+    language: 'pt',
+    name: '葡萄牙语',
+    isOnePage: true,
+    shelves: [{ name: '入门', accepts: (dict) => dict.languageCategory === 'pt', items: ['portuguese-basic'] }],
+  },
+  {
+    language: 'it',
+    name: '意大利语',
+    isOnePage: true,
+    shelves: [{ name: '入门', accepts: (dict) => dict.languageCategory === 'it', items: ['italian-basic'] }],
+  },
+  {
     language: 'id',
     name: '印尼语',
     isOnePage: true,
-    shelves: [{ name: '常用词和用法', accepts: (dict) => dict.languageCategory === 'id', items: ['indonesian_highFrequency_3043'] }],
+    shelves: [
+      { name: '入门', items: ['indonesian-basic'] },
+      { name: '常用词和用法', accepts: (dict) => dict.languageCategory === 'id', items: ['indonesian_highFrequency_3043'] },
+    ],
   },
   {
     language: 'other',

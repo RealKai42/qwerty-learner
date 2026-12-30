@@ -69,7 +69,13 @@ const matchTexts = (texts, chapters) => {
   return found
 }
 
-const ARTICLE = { de: /^(der|die|das) /, fr: /^(le|la|les) |^l'/, es: /^(el|la|los|las) / }
+const ARTICLE = {
+  de: /^(der|die|das) /,
+  fr: /^(le|la|les) |^l'/,
+  es: /^(el|la|los|las) /,
+  it: /^(il|lo|la|i|gli|le) |^l'/,
+  pt: /^(o|a|os|as) /,
+}
 
 /** Whether a word of a text is a form of a word of the dictionary, as far as the start of a word tells. */
 const isFormOf = (form, name, language) => {

@@ -1,0 +1,5762 @@
+[
+  {
+    "name": "olá",
+    "trans": [
+      "感. 你好"
+    ]
+  },
+  {
+    "name": "bom dia",
+    "trans": [
+      "感. 早上好"
+    ]
+  },
+  {
+    "name": "boa tarde",
+    "trans": [
+      "感. 下午好"
+    ]
+  },
+  {
+    "name": "boa noite",
+    "trans": [
+      "感. 晚上好；晚安"
+    ]
+  },
+  {
+    "name": "adeus",
+    "trans": [
+      "感. 再见"
+    ]
+  },
+  {
+    "name": "tchau",
+    "trans": [
+      "感. 再见（口语）"
+    ]
+  },
+  {
+    "name": "até logo",
+    "trans": [
+      "感. 回头见"
+    ]
+  },
+  {
+    "name": "obrigado",
+    "trans": [
+      "感. 谢谢（女性说 -a）"
+    ]
+  },
+  {
+    "name": "de nada",
+    "trans": [
+      "感. 不客气"
+    ]
+  },
+  {
+    "name": "por favor",
+    "trans": [
+      "副. 请，麻烦"
+    ]
+  },
+  {
+    "name": "se faz favor",
+    "trans": [
+      "副. 请，劳驾（葡萄牙常用）"
+    ]
+  },
+  {
+    "name": "desculpe",
+    "trans": [
+      "感. 对不起；劳驾"
+    ]
+  },
+  {
+    "name": "com licença",
+    "trans": [
+      "感. 借过；打扰了"
+    ]
+  },
+  {
+    "name": "sim",
+    "trans": [
+      "副. 是，对"
+    ]
+  },
+  {
+    "name": "não",
+    "trans": [
+      "副. 不，没有"
+    ]
+  },
+  {
+    "name": "o prazer",
+    "trans": [
+      "名. 高兴，荣幸"
+    ]
+  },
+  {
+    "name": "bem-vindo",
+    "trans": [
+      "形. 受欢迎的"
+    ]
+  },
+  {
+    "name": "o nome",
+    "trans": [
+      "名. 名字"
+    ]
+  },
+  {
+    "name": "o apelido",
+    "trans": [
+      "名. 姓（巴西说 sobrenome）"
+    ]
+  },
+  {
+    "name": "o senhor",
+    "trans": [
+      "名. 先生；您（对男性）"
+    ]
+  },
+  {
+    "name": "a senhora",
+    "trans": [
+      "名. 女士；您（对女性）"
+    ]
+  },
+  {
+    "name": "chamar-se",
+    "trans": [
+      "动. 名叫"
+    ]
+  },
+  {
+    "name": "apresentar",
+    "trans": [
+      "动. 介绍"
+    ]
+  },
+  {
+    "name": "cumprimentar",
+    "trans": [
+      "动. 打招呼，问候"
+    ]
+  },
+  {
+    "name": "eu",
+    "trans": [
+      "代. 我"
+    ]
+  },
+  {
+    "name": "tu",
+    "trans": [
+      "代. 你（熟人之间）"
+    ]
+  },
+  {
+    "name": "você",
+    "trans": [
+      "代. 你，您（巴西通用）"
+    ]
+  },
+  {
+    "name": "ele",
+    "trans": [
+      "代. 他"
+    ]
+  },
+  {
+    "name": "ela",
+    "trans": [
+      "代. 她"
+    ]
+  },
+  {
+    "name": "nós",
+    "trans": [
+      "代. 我们"
+    ]
+  },
+  {
+    "name": "vocês",
+    "trans": [
+      "代. 你们"
+    ]
+  },
+  {
+    "name": "eles",
+    "trans": [
+      "代. 他们"
+    ]
+  },
+  {
+    "name": "meu",
+    "trans": [
+      "形. 我的（阴性 minha）；代. 我的（东西）"
+    ]
+  },
+  {
+    "name": "teu",
+    "trans": [
+      "形. 你的（阴性 tua）；代. 你的（东西）"
+    ]
+  },
+  {
+    "name": "seu",
+    "trans": [
+      "形. 他的，她的；您的（阴性 sua）；代. 他的（东西）"
+    ]
+  },
+  {
+    "name": "nosso",
+    "trans": [
+      "形. 我们的（阴性 -a）；代. 我们的（东西）"
+    ]
+  },
+  {
+    "name": "este",
+    "trans": [
+      "形. 这个（阴性 -a）；代. 这个"
+    ]
+  },
+  {
+    "name": "esse",
+    "trans": [
+      "形. 那个（离你近的）（阴性 -a）；代. 那个"
+    ]
+  },
+  {
+    "name": "aquele",
+    "trans": [
+      "形. 那个（离得远的）（阴性 -a）；代. 那个"
+    ]
+  },
+  {
+    "name": "isto",
+    "trans": [
+      "代. 这，这个东西"
+    ]
+  },
+  {
+    "name": "isso",
+    "trans": [
+      "代. 那，那件事"
+    ]
+  },
+  {
+    "name": "ser",
+    "trans": [
+      "动. 是（不规则）"
+    ]
+  },
+  {
+    "name": "estar",
+    "trans": [
+      "动. 在；处于（某种状态）（不规则）"
+    ]
+  },
+  {
+    "name": "ter",
+    "trans": [
+      "动. 有（不规则）"
+    ]
+  },
+  {
+    "name": "haver",
+    "trans": [
+      "动. 有，存在（无人称，不规则）"
+    ]
+  },
+  {
+    "name": "fazer",
+    "trans": [
+      "动. 做（不规则）"
+    ]
+  },
+  {
+    "name": "ir",
+    "trans": [
+      "动. 去（不规则）"
+    ]
+  },
+  {
+    "name": "vir",
+    "trans": [
+      "动. 来（不规则）"
+    ]
+  },
+  {
+    "name": "ficar",
+    "trans": [
+      "动. 待在；位于；变得"
+    ]
+  },
+  {
+    "name": "quem",
+    "trans": [
+      "代. 谁"
+    ]
+  },
+  {
+    "name": "o que",
+    "trans": [
+      "代. 什么"
+    ]
+  },
+  {
+    "name": "onde",
+    "trans": [
+      "副. 哪里"
+    ]
+  },
+  {
+    "name": "quando",
+    "trans": [
+      "副. 什么时候；连. 当……时"
+    ]
+  },
+  {
+    "name": "como",
+    "trans": [
+      "副. 怎么样；连. 像，如同"
+    ]
+  },
+  {
+    "name": "porque",
+    "trans": [
+      "连. 因为；副. 为什么（用于提问）"
+    ]
+  },
+  {
+    "name": "quanto",
+    "trans": [
+      "形. 多少；副. 多么"
+    ]
+  },
+  {
+    "name": "qual",
+    "trans": [
+      "代. 哪一个（复数 -is）"
+    ]
+  },
+  {
+    "name": "e",
+    "trans": [
+      "连. 和；而"
+    ]
+  },
+  {
+    "name": "ou",
+    "trans": [
+      "连. 或者"
+    ]
+  },
+  {
+    "name": "mas",
+    "trans": [
+      "连. 但是"
+    ]
+  },
+  {
+    "name": "se",
+    "trans": [
+      "连. 如果；是否"
+    ]
+  },
+  {
+    "name": "também",
+    "trans": [
+      "副. 也"
+    ]
+  },
+  {
+    "name": "muito",
+    "trans": [
+      "副. 很；形. 许多的"
+    ]
+  },
+  {
+    "name": "pouco",
+    "trans": [
+      "副. 少，不太；形. 少的"
+    ]
+  },
+  {
+    "name": "um pouco",
+    "trans": [
+      "短语. 一点儿"
+    ]
+  },
+  {
+    "name": "mais",
+    "trans": [
+      "副. 更；再；加"
+    ]
+  },
+  {
+    "name": "menos",
+    "trans": [
+      "副. 更少；减"
+    ]
+  },
+  {
+    "name": "demais",
+    "trans": [
+      "副. 太，过于"
+    ]
+  },
+  {
+    "name": "assim",
+    "trans": [
+      "副. 这样；如此"
+    ]
+  },
+  {
+    "name": "aqui",
+    "trans": [
+      "副. 这里"
+    ]
+  },
+  {
+    "name": "aí",
+    "trans": [
+      "副. 那里（离你近）"
+    ]
+  },
+  {
+    "name": "ali",
+    "trans": [
+      "副. 那里（看得见的）"
+    ]
+  },
+  {
+    "name": "lá",
+    "trans": [
+      "副. 那里（较远）"
+    ]
+  },
+  {
+    "name": "a",
+    "trans": [
+      "介. 到，去；在（时间）"
+    ]
+  },
+  {
+    "name": "de",
+    "trans": [
+      "介. ……的；从；乘坐"
+    ]
+  },
+  {
+    "name": "em",
+    "trans": [
+      "介. 在……里"
+    ]
+  },
+  {
+    "name": "com",
+    "trans": [
+      "介. 和……一起；用"
+    ]
+  },
+  {
+    "name": "por",
+    "trans": [
+      "介. 经过；因为；每"
+    ]
+  },
+  {
+    "name": "para",
+    "trans": [
+      "介. 为了；给；去往"
+    ]
+  },
+  {
+    "name": "sobre",
+    "trans": [
+      "介. 关于；在……上"
+    ]
+  },
+  {
+    "name": "entre",
+    "trans": [
+      "介. 在……之间"
+    ]
+  },
+  {
+    "name": "sem",
+    "trans": [
+      "介. 没有，不带"
+    ]
+  },
+  {
+    "name": "até",
+    "trans": [
+      "介. 直到；副. 甚至"
+    ]
+  },
+  {
+    "name": "desde",
+    "trans": [
+      "介. 自从"
+    ]
+  },
+  {
+    "name": "zero",
+    "trans": [
+      "数. 零"
+    ]
+  },
+  {
+    "name": "um",
+    "trans": [
+      "数. 一；冠. 一个（阴性 -a）"
+    ]
+  },
+  {
+    "name": "dois",
+    "trans": [
+      "数. 二（阴性 duas）"
+    ]
+  },
+  {
+    "name": "três",
+    "trans": [
+      "数. 三"
+    ]
+  },
+  {
+    "name": "quatro",
+    "trans": [
+      "数. 四"
+    ]
+  },
+  {
+    "name": "cinco",
+    "trans": [
+      "数. 五"
+    ]
+  },
+  {
+    "name": "seis",
+    "trans": [
+      "数. 六"
+    ]
+  },
+  {
+    "name": "sete",
+    "trans": [
+      "数. 七"
+    ]
+  },
+  {
+    "name": "oito",
+    "trans": [
+      "数. 八"
+    ]
+  },
+  {
+    "name": "nove",
+    "trans": [
+      "数. 九"
+    ]
+  },
+  {
+    "name": "dez",
+    "trans": [
+      "数. 十"
+    ]
+  },
+  {
+    "name": "onze",
+    "trans": [
+      "数. 十一"
+    ]
+  },
+  {
+    "name": "doze",
+    "trans": [
+      "数. 十二"
+    ]
+  },
+  {
+    "name": "vinte",
+    "trans": [
+      "数. 二十"
+    ]
+  },
+  {
+    "name": "trinta",
+    "trans": [
+      "数. 三十"
+    ]
+  },
+  {
+    "name": "cem",
+    "trans": [
+      "数. 一百（后面还有数字时用 cento）"
+    ]
+  },
+  {
+    "name": "mil",
+    "trans": [
+      "数. 一千"
+    ]
+  },
+  {
+    "name": "primeiro",
+    "trans": [
+      "形. 第一的"
+    ]
+  },
+  {
+    "name": "segundo",
+    "trans": [
+      "形. 第二的；名. 秒；介. 根据"
+    ]
+  },
+  {
+    "name": "último",
+    "trans": [
+      "形. 最后的；最近的"
+    ]
+  },
+  {
+    "name": "a família",
+    "trans": [
+      "名. 家庭，家人"
+    ]
+  },
+  {
+    "name": "o pai",
+    "trans": [
+      "名. 父亲；（复数）父母"
+    ]
+  },
+  {
+    "name": "a mãe",
+    "trans": [
+      "名. 母亲"
+    ]
+  },
+  {
+    "name": "o filho",
+    "trans": [
+      "名. 儿子；（复数）子女"
+    ]
+  },
+  {
+    "name": "a filha",
+    "trans": [
+      "名. 女儿"
+    ]
+  },
+  {
+    "name": "o irmão",
+    "trans": [
+      "名. 哥哥，弟弟"
+    ]
+  },
+  {
+    "name": "a irmã",
+    "trans": [
+      "名. 姐姐，妹妹"
+    ]
+  },
+  {
+    "name": "o avô",
+    "trans": [
+      "名. 爷爷，外公"
+    ]
+  },
+  {
+    "name": "a avó",
+    "trans": [
+      "名. 奶奶，外婆"
+    ]
+  },
+  {
+    "name": "o tio",
+    "trans": [
+      "名. 叔叔，舅舅"
+    ]
+  },
+  {
+    "name": "a tia",
+    "trans": [
+      "名. 阿姨，姑姑"
+    ]
+  },
+  {
+    "name": "o primo",
+    "trans": [
+      "名. 堂兄弟，表兄弟"
+    ]
+  },
+  {
+    "name": "o neto",
+    "trans": [
+      "名. 孙子，外孙"
+    ]
+  },
+  {
+    "name": "o sobrinho",
+    "trans": [
+      "名. 侄子，外甥"
+    ]
+  },
+  {
+    "name": "o marido",
+    "trans": [
+      "名. 丈夫"
+    ]
+  },
+  {
+    "name": "a mulher",
+    "trans": [
+      "名. 女人；妻子"
+    ]
+  },
+  {
+    "name": "casado",
+    "trans": [
+      "形. 已婚的"
+    ]
+  },
+  {
+    "name": "juntos",
+    "trans": [
+      "副. 一起（按主语变化）"
+    ]
+  },
+  {
+    "name": "o homem",
+    "trans": [
+      "名. 男人；人（复数 -ns）"
+    ]
+  },
+  {
+    "name": "a criança",
+    "trans": [
+      "名. 小孩"
+    ]
+  },
+  {
+    "name": "o bebé",
+    "trans": [
+      "名. 婴儿（巴西写 bebê）"
+    ]
+  },
+  {
+    "name": "o rapaz",
+    "trans": [
+      "名. 男孩，小伙子（复数 -es）"
+    ]
+  },
+  {
+    "name": "a rapariga",
+    "trans": [
+      "名. 女孩（葡萄牙用；巴西说 moça）"
+    ]
+  },
+  {
+    "name": "o jovem",
+    "trans": [
+      "名. 年轻人；形. 年轻的（复数 -ns）"
+    ]
+  },
+  {
+    "name": "a pessoa",
+    "trans": [
+      "名. 人"
+    ]
+  },
+  {
+    "name": "a gente",
+    "trans": [
+      "名. 人们；（口语）我们"
+    ]
+  },
+  {
+    "name": "o amigo",
+    "trans": [
+      "名. 朋友"
+    ]
+  },
+  {
+    "name": "o namorado",
+    "trans": [
+      "名. 男朋友"
+    ]
+  },
+  {
+    "name": "o vizinho",
+    "trans": [
+      "名. 邻居"
+    ]
+  },
+  {
+    "name": "o adulto",
+    "trans": [
+      "名. 成年人"
+    ]
+  },
+  {
+    "name": "velho",
+    "trans": [
+      "形. 老的，旧的"
+    ]
+  },
+  {
+    "name": "a idade",
+    "trans": [
+      "名. 年龄"
+    ]
+  },
+  {
+    "name": "nascer",
+    "trans": [
+      "动. 出生"
+    ]
+  },
+  {
+    "name": "viver",
+    "trans": [
+      "动. 生活；居住"
+    ]
+  },
+  {
+    "name": "morar",
+    "trans": [
+      "动. 居住"
+    ]
+  },
+  {
+    "name": "a vida",
+    "trans": [
+      "名. 生活；生命"
+    ]
+  },
+  {
+    "name": "o beijo",
+    "trans": [
+      "名. 吻"
+    ]
+  },
+  {
+    "name": "o abraço",
+    "trans": [
+      "名. 拥抱"
+    ]
+  },
+  {
+    "name": "o amor",
+    "trans": [
+      "名. 爱，爱情（复数 -es）"
+    ]
+  },
+  {
+    "name": "a China",
+    "trans": [
+      "名. 中国"
+    ]
+  },
+  {
+    "name": "chinês",
+    "trans": [
+      "形. 中国的；名. 中国人；中文（阴性 -esa）"
+    ]
+  },
+  {
+    "name": "Portugal",
+    "trans": [
+      "名. 葡萄牙（阳性）"
+    ]
+  },
+  {
+    "name": "português",
+    "trans": [
+      "形. 葡萄牙的；名. 葡萄牙人；葡萄牙语（阴性 -esa）"
+    ]
+  },
+  {
+    "name": "o Brasil",
+    "trans": [
+      "名. 巴西"
+    ]
+  },
+  {
+    "name": "brasileiro",
+    "trans": [
+      "形. 巴西的；名. 巴西人"
+    ]
+  },
+  {
+    "name": "Macau",
+    "trans": [
+      "名. 澳门（阳性）"
+    ]
+  },
+  {
+    "name": "inglês",
+    "trans": [
+      "形. 英国的；名. 英国人；英语（阴性 -esa）"
+    ]
+  },
+  {
+    "name": "espanhol",
+    "trans": [
+      "形. 西班牙的；名. 西班牙人；西班牙语（复数 -óis）"
+    ]
+  },
+  {
+    "name": "francês",
+    "trans": [
+      "形. 法国的；名. 法国人；法语（阴性 -esa）"
+    ]
+  },
+  {
+    "name": "a Europa",
+    "trans": [
+      "名. 欧洲"
+    ]
+  },
+  {
+    "name": "o país",
+    "trans": [
+      "名. 国家（复数 -es）"
+    ]
+  },
+  {
+    "name": "a língua",
+    "trans": [
+      "名. 语言；舌头"
+    ]
+  },
+  {
+    "name": "estrangeiro",
+    "trans": [
+      "形. 外国的；名. 外国人"
+    ]
+  },
+  {
+    "name": "falar",
+    "trans": [
+      "动. 说话"
+    ]
+  },
+  {
+    "name": "compreender",
+    "trans": [
+      "动. 明白，理解"
+    ]
+  },
+  {
+    "name": "perceber",
+    "trans": [
+      "动. 听懂，明白（葡萄牙口语常用）"
+    ]
+  },
+  {
+    "name": "repetir",
+    "trans": [
+      "动. 重复（不规则）"
+    ]
+  },
+  {
+    "name": "significar",
+    "trans": [
+      "动. 意思是"
+    ]
+  },
+  {
+    "name": "a palavra",
+    "trans": [
+      "名. 单词；话"
+    ]
+  },
+  {
+    "name": "a frase",
+    "trans": [
+      "名. 句子"
+    ]
+  },
+  {
+    "name": "a pergunta",
+    "trans": [
+      "名. 问题"
+    ]
+  },
+  {
+    "name": "a resposta",
+    "trans": [
+      "名. 回答，答案"
+    ]
+  },
+  {
+    "name": "está bem",
+    "trans": [
+      "短语. 好的，行"
+    ]
+  },
+  {
+    "name": "estou",
+    "trans": [
+      "感. 喂（葡萄牙人接电话时说）"
+    ]
+  },
+  {
+    "name": "bem",
+    "trans": [
+      "副. 好"
+    ]
+  },
+  {
+    "name": "mal",
+    "trans": [
+      "副. 坏，糟糕；几乎不"
+    ]
+  },
+  {
+    "name": "melhor",
+    "trans": [
+      "形. 更好的；最好的"
+    ]
+  },
+  {
+    "name": "pior",
+    "trans": [
+      "形. 更坏的；最坏的"
+    ]
+  },
+  {
+    "name": "tão",
+    "trans": [
+      "副. 这么，那么"
+    ]
+  },
+  {
+    "name": "tanto",
+    "trans": [
+      "形. 这么多的；副. 这么"
+    ]
+  },
+  {
+    "name": "bastante",
+    "trans": [
+      "副. 相当；足够"
+    ]
+  },
+  {
+    "name": "só",
+    "trans": [
+      "副. 只，仅仅"
+    ]
+  },
+  {
+    "name": "apenas",
+    "trans": [
+      "副. 仅仅，只"
+    ]
+  },
+  {
+    "name": "quase",
+    "trans": [
+      "副. 几乎，差不多"
+    ]
+  },
+  {
+    "name": "talvez",
+    "trans": [
+      "副. 也许（后接虚拟式）"
+    ]
+  },
+  {
+    "name": "devagar",
+    "trans": [
+      "副. 慢慢地"
+    ]
+  },
+  {
+    "name": "depressa",
+    "trans": [
+      "副. 快"
+    ]
+  },
+  {
+    "name": "de repente",
+    "trans": [
+      "副. 突然"
+    ]
+  },
+  {
+    "name": "finalmente",
+    "trans": [
+      "副. 终于"
+    ]
+  },
+  {
+    "name": "infelizmente",
+    "trans": [
+      "副. 不幸，可惜"
+    ]
+  },
+  {
+    "name": "outra vez",
+    "trans": [
+      "副. 又，再一次"
+    ]
+  },
+  {
+    "name": "então",
+    "trans": [
+      "副. 那么；当时"
+    ]
+  },
+  {
+    "name": "pois",
+    "trans": [
+      "副. 是啊，对；连. 因为"
+    ]
+  },
+  {
+    "name": "aliás",
+    "trans": [
+      "副. 其实；而且"
+    ]
+  },
+  {
+    "name": "porém",
+    "trans": [
+      "连. 但是（书面）"
+    ]
+  },
+  {
+    "name": "embora",
+    "trans": [
+      "连. 虽然（后接虚拟式）；副. 离开"
+    ]
+  },
+  {
+    "name": "enquanto",
+    "trans": [
+      "连. 当……的时候；而"
+    ]
+  },
+  {
+    "name": "por isso",
+    "trans": [
+      "连. 所以"
+    ]
+  },
+  {
+    "name": "porquê",
+    "trans": [
+      "副. 为什么（单独使用）"
+    ]
+  },
+  {
+    "name": "nem",
+    "trans": [
+      "连. 也不（两个连用是既不……也不……）"
+    ]
+  },
+  {
+    "name": "que",
+    "trans": [
+      "连. 引出从句；代. ……的（人或物）"
+    ]
+  },
+  {
+    "name": "contra",
+    "trans": [
+      "介. 反对；对着"
+    ]
+  },
+  {
+    "name": "através de",
+    "trans": [
+      "介. 通过，穿过"
+    ]
+  },
+  {
+    "name": "cerca de",
+    "trans": [
+      "副. 大约"
+    ]
+  },
+  {
+    "name": "a razão",
+    "trans": [
+      "名. 道理；原因（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o motivo",
+    "trans": [
+      "名. 原因，理由"
+    ]
+  },
+  {
+    "name": "a pressa",
+    "trans": [
+      "名. 匆忙"
+    ]
+  },
+  {
+    "name": "o sono",
+    "trans": [
+      "名. 困意；睡眠"
+    ]
+  },
+  {
+    "name": "a vontade",
+    "trans": [
+      "名. 愿望，意愿"
+    ]
+  },
+  {
+    "name": "a decisão",
+    "trans": [
+      "名. 决定（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a situação",
+    "trans": [
+      "名. 情况，形势（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a oportunidade",
+    "trans": [
+      "名. 机会"
+    ]
+  },
+  {
+    "name": "a diferença",
+    "trans": [
+      "名. 区别"
+    ]
+  },
+  {
+    "name": "o caminho",
+    "trans": [
+      "名. 路，路线"
+    ]
+  },
+  {
+    "name": "o lado",
+    "trans": [
+      "名. 边，侧"
+    ]
+  },
+  {
+    "name": "o fim",
+    "trans": [
+      "名. 结束；末尾（复数 -ns）"
+    ]
+  },
+  {
+    "name": "o princípio",
+    "trans": [
+      "名. 开头；原则"
+    ]
+  },
+  {
+    "name": "o pedaço",
+    "trans": [
+      "名. 块，片"
+    ]
+  },
+  {
+    "name": "o par",
+    "trans": [
+      "名. 双，对（复数 -es）"
+    ]
+  },
+  {
+    "name": "a metade",
+    "trans": [
+      "名. 一半"
+    ]
+  },
+  {
+    "name": "o quilo",
+    "trans": [
+      "名. 公斤"
+    ]
+  },
+  {
+    "name": "o quilómetro",
+    "trans": [
+      "名. 公里（巴西写 quilômetro）"
+    ]
+  },
+  {
+    "name": "o litro",
+    "trans": [
+      "名. 升"
+    ]
+  },
+  {
+    "name": "o tipo",
+    "trans": [
+      "名. 种类；（口语）家伙"
+    ]
+  },
+  {
+    "name": "o interior",
+    "trans": [
+      "名. 里面；内陆"
+    ]
+  },
+  {
+    "name": "verdadeiro",
+    "trans": [
+      "形. 真的，真正的"
+    ]
+  },
+  {
+    "name": "especial",
+    "trans": [
+      "形. 特别的（复数 -ais）"
+    ]
+  },
+  {
+    "name": "normal",
+    "trans": [
+      "形. 正常的（复数 -ais）"
+    ]
+  },
+  {
+    "name": "perfeito",
+    "trans": [
+      "形. 完美的"
+    ]
+  },
+  {
+    "name": "simples",
+    "trans": [
+      "形. 简单的（单复数同形）"
+    ]
+  },
+  {
+    "name": "próximo",
+    "trans": [
+      "形. 下一个的；近的"
+    ]
+  },
+  {
+    "name": "passado",
+    "trans": [
+      "形. 上一个的，过去的"
+    ]
+  },
+  {
+    "name": "antigo",
+    "trans": [
+      "形. 古老的；以前的"
+    ]
+  },
+  {
+    "name": "moderno",
+    "trans": [
+      "形. 现代的"
+    ]
+  },
+  {
+    "name": "público",
+    "trans": [
+      "形. 公共的；名. 观众"
+    ]
+  },
+  {
+    "name": "suficiente",
+    "trans": [
+      "形. 足够的"
+    ]
+  },
+  {
+    "name": "vários",
+    "trans": [
+      "形. 好几个的（阴性 -as）"
+    ]
+  },
+  {
+    "name": "falso",
+    "trans": [
+      "形. 假的"
+    ]
+  },
+  {
+    "name": "ter de",
+    "trans": [
+      "动. 必须，得"
+    ]
+  },
+  {
+    "name": "demasiado",
+    "trans": [
+      "副. 太，过于"
+    ]
+  },
+  {
+    "name": "costumar",
+    "trans": [
+      "动. 习惯于，通常"
+    ]
+  },
+  {
+    "name": "parecer",
+    "trans": [
+      "动. 看起来，好像"
+    ]
+  },
+  {
+    "name": "combinar",
+    "trans": [
+      "动. 约定；搭配"
+    ]
+  },
+  {
+    "name": "preparar",
+    "trans": [
+      "动. 准备"
+    ]
+  },
+  {
+    "name": "marcar",
+    "trans": [
+      "动. 预约；标记"
+    ]
+  },
+  {
+    "name": "mostrar",
+    "trans": [
+      "动. 给……看，展示"
+    ]
+  },
+  {
+    "name": "confirmar",
+    "trans": [
+      "动. 确认"
+    ]
+  },
+  {
+    "name": "cancelar",
+    "trans": [
+      "动. 取消"
+    ]
+  },
+  {
+    "name": "agradecer",
+    "trans": [
+      "动. 感谢"
+    ]
+  },
+  {
+    "name": "desejar",
+    "trans": [
+      "动. 祝愿；想要"
+    ]
+  },
+  {
+    "name": "aceitar",
+    "trans": [
+      "动. 接受"
+    ]
+  },
+  {
+    "name": "recusar",
+    "trans": [
+      "动. 拒绝"
+    ]
+  },
+  {
+    "name": "queixar-se",
+    "trans": [
+      "动. 抱怨"
+    ]
+  },
+  {
+    "name": "esconder",
+    "trans": [
+      "动. 藏"
+    ]
+  },
+  {
+    "name": "abraçar",
+    "trans": [
+      "动. 拥抱"
+    ]
+  },
+  {
+    "name": "beijar",
+    "trans": [
+      "动. 亲吻"
+    ]
+  },
+  {
+    "name": "casar",
+    "trans": [
+      "动. 结婚（也写作 casar-se）"
+    ]
+  },
+  {
+    "name": "o casamento",
+    "trans": [
+      "名. 婚礼；婚姻"
+    ]
+  },
+  {
+    "name": "o encontro",
+    "trans": [
+      "名. 约会，见面"
+    ]
+  },
+  {
+    "name": "o convite",
+    "trans": [
+      "名. 邀请"
+    ]
+  },
+  {
+    "name": "o idioma",
+    "trans": [
+      "名. 语言"
+    ]
+  },
+  {
+    "name": "o presidente",
+    "trans": [
+      "名. 总统；主席"
+    ]
+  },
+  {
+    "name": "a capital",
+    "trans": [
+      "名. 首都（复数 -ais）"
+    ]
+  },
+  {
+    "name": "inteiro",
+    "trans": [
+      "形. 整个的，完整的"
+    ]
+  },
+  {
+    "name": "o bairro",
+    "trans": [
+      "名. 街区"
+    ]
+  },
+  {
+    "name": "a polícia",
+    "trans": [
+      "名. 警方"
+    ]
+  },
+  {
+    "name": "o tabaco",
+    "trans": [
+      "名. 烟草；香烟"
+    ]
+  },
+  {
+    "name": "a segurança",
+    "trans": [
+      "名. 安全；保安"
+    ]
+  },
+  {
+    "name": "o trabalho",
+    "trans": [
+      "名. 工作"
+    ]
+  },
+  {
+    "name": "trabalhar",
+    "trans": [
+      "动. 工作"
+    ]
+  },
+  {
+    "name": "o médico",
+    "trans": [
+      "名. 医生"
+    ]
+  },
+  {
+    "name": "o enfermeiro",
+    "trans": [
+      "名. 护士"
+    ]
+  },
+  {
+    "name": "o professor",
+    "trans": [
+      "名. 老师（复数 -es，阴性 -a）"
+    ]
+  },
+  {
+    "name": "o estudante",
+    "trans": [
+      "名. 学生"
+    ]
+  },
+  {
+    "name": "o aluno",
+    "trans": [
+      "名. 学生（中小学）"
+    ]
+  },
+  {
+    "name": "o advogado",
+    "trans": [
+      "名. 律师"
+    ]
+  },
+  {
+    "name": "o engenheiro",
+    "trans": [
+      "名. 工程师"
+    ]
+  },
+  {
+    "name": "o empregado",
+    "trans": [
+      "名. 雇员；（葡萄牙）服务员"
+    ]
+  },
+  {
+    "name": "o cozinheiro",
+    "trans": [
+      "名. 厨师"
+    ]
+  },
+  {
+    "name": "o polícia",
+    "trans": [
+      "名. 警察（指男警察）"
+    ]
+  },
+  {
+    "name": "o motorista",
+    "trans": [
+      "名. 司机"
+    ]
+  },
+  {
+    "name": "o jornalista",
+    "trans": [
+      "名. 记者"
+    ]
+  },
+  {
+    "name": "o artista",
+    "trans": [
+      "名. 艺术家"
+    ]
+  },
+  {
+    "name": "o chefe",
+    "trans": [
+      "名. 上司，领导"
+    ]
+  },
+  {
+    "name": "o colega",
+    "trans": [
+      "名. 同事；同学"
+    ]
+  },
+  {
+    "name": "o escritório",
+    "trans": [
+      "名. 办公室"
+    ]
+  },
+  {
+    "name": "a empresa",
+    "trans": [
+      "名. 公司，企业"
+    ]
+  },
+  {
+    "name": "a fábrica",
+    "trans": [
+      "名. 工厂"
+    ]
+  },
+  {
+    "name": "a reunião",
+    "trans": [
+      "名. 会议（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o salário",
+    "trans": [
+      "名. 工资"
+    ]
+  },
+  {
+    "name": "o dia",
+    "trans": [
+      "名. 天，日子"
+    ]
+  },
+  {
+    "name": "a semana",
+    "trans": [
+      "名. 星期，周"
+    ]
+  },
+  {
+    "name": "o mês",
+    "trans": [
+      "名. 月（复数 meses）"
+    ]
+  },
+  {
+    "name": "o ano",
+    "trans": [
+      "名. 年"
+    ]
+  },
+  {
+    "name": "a segunda-feira",
+    "trans": [
+      "名. 星期一"
+    ]
+  },
+  {
+    "name": "a terça-feira",
+    "trans": [
+      "名. 星期二"
+    ]
+  },
+  {
+    "name": "a quarta-feira",
+    "trans": [
+      "名. 星期三"
+    ]
+  },
+  {
+    "name": "a quinta-feira",
+    "trans": [
+      "名. 星期四"
+    ]
+  },
+  {
+    "name": "a sexta-feira",
+    "trans": [
+      "名. 星期五"
+    ]
+  },
+  {
+    "name": "o sábado",
+    "trans": [
+      "名. 星期六"
+    ]
+  },
+  {
+    "name": "o domingo",
+    "trans": [
+      "名. 星期日"
+    ]
+  },
+  {
+    "name": "o fim de semana",
+    "trans": [
+      "名. 周末"
+    ]
+  },
+  {
+    "name": "hoje",
+    "trans": [
+      "副. 今天"
+    ]
+  },
+  {
+    "name": "ontem",
+    "trans": [
+      "副. 昨天"
+    ]
+  },
+  {
+    "name": "amanhã",
+    "trans": [
+      "副. 明天"
+    ]
+  },
+  {
+    "name": "depois de amanhã",
+    "trans": [
+      "副. 后天"
+    ]
+  },
+  {
+    "name": "a data",
+    "trans": [
+      "名. 日期"
+    ]
+  },
+  {
+    "name": "o calendário",
+    "trans": [
+      "名. 日历"
+    ]
+  },
+  {
+    "name": "a festa",
+    "trans": [
+      "名. 节日；聚会"
+    ]
+  },
+  {
+    "name": "o aniversário",
+    "trans": [
+      "名. 生日；周年"
+    ]
+  },
+  {
+    "name": "janeiro",
+    "trans": [
+      "名. 一月（阳性）"
+    ]
+  },
+  {
+    "name": "fevereiro",
+    "trans": [
+      "名. 二月（阳性）"
+    ]
+  },
+  {
+    "name": "março",
+    "trans": [
+      "名. 三月（阳性）"
+    ]
+  },
+  {
+    "name": "abril",
+    "trans": [
+      "名. 四月（阳性）"
+    ]
+  },
+  {
+    "name": "maio",
+    "trans": [
+      "名. 五月（阳性）"
+    ]
+  },
+  {
+    "name": "junho",
+    "trans": [
+      "名. 六月（阳性）"
+    ]
+  },
+  {
+    "name": "julho",
+    "trans": [
+      "名. 七月（阳性）"
+    ]
+  },
+  {
+    "name": "agosto",
+    "trans": [
+      "名. 八月（阳性）"
+    ]
+  },
+  {
+    "name": "setembro",
+    "trans": [
+      "名. 九月（阳性）"
+    ]
+  },
+  {
+    "name": "outubro",
+    "trans": [
+      "名. 十月（阳性）"
+    ]
+  },
+  {
+    "name": "novembro",
+    "trans": [
+      "名. 十一月（阳性）"
+    ]
+  },
+  {
+    "name": "dezembro",
+    "trans": [
+      "名. 十二月（阳性）"
+    ]
+  },
+  {
+    "name": "a primavera",
+    "trans": [
+      "名. 春天"
+    ]
+  },
+  {
+    "name": "o verão",
+    "trans": [
+      "名. 夏天（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o outono",
+    "trans": [
+      "名. 秋天"
+    ]
+  },
+  {
+    "name": "o inverno",
+    "trans": [
+      "名. 冬天"
+    ]
+  },
+  {
+    "name": "o Natal",
+    "trans": [
+      "名. 圣诞节"
+    ]
+  },
+  {
+    "name": "a Páscoa",
+    "trans": [
+      "名. 复活节"
+    ]
+  },
+  {
+    "name": "as férias",
+    "trans": [
+      "名. 假期"
+    ]
+  },
+  {
+    "name": "o feriado",
+    "trans": [
+      "名. 公共假日"
+    ]
+  },
+  {
+    "name": "a hora",
+    "trans": [
+      "名. 小时；钟点"
+    ]
+  },
+  {
+    "name": "o minuto",
+    "trans": [
+      "名. 分钟"
+    ]
+  },
+  {
+    "name": "meio",
+    "trans": [
+      "形. 一半的"
+    ]
+  },
+  {
+    "name": "a manhã",
+    "trans": [
+      "名. 早上，上午"
+    ]
+  },
+  {
+    "name": "o meio-dia",
+    "trans": [
+      "名. 中午十二点"
+    ]
+  },
+  {
+    "name": "a tarde",
+    "trans": [
+      "名. 下午"
+    ]
+  },
+  {
+    "name": "a noite",
+    "trans": [
+      "名. 晚上，夜里"
+    ]
+  },
+  {
+    "name": "a madrugada",
+    "trans": [
+      "名. 凌晨"
+    ]
+  },
+  {
+    "name": "agora",
+    "trans": [
+      "副. 现在"
+    ]
+  },
+  {
+    "name": "já",
+    "trans": [
+      "副. 已经；马上"
+    ]
+  },
+  {
+    "name": "logo",
+    "trans": [
+      "副. 过一会儿；立刻"
+    ]
+  },
+  {
+    "name": "cedo",
+    "trans": [
+      "副. 早"
+    ]
+  },
+  {
+    "name": "tarde",
+    "trans": [
+      "副. 晚，迟"
+    ]
+  },
+  {
+    "name": "antes",
+    "trans": [
+      "副. 之前"
+    ]
+  },
+  {
+    "name": "depois",
+    "trans": [
+      "副. 之后，然后"
+    ]
+  },
+  {
+    "name": "sempre",
+    "trans": [
+      "副. 总是"
+    ]
+  },
+  {
+    "name": "muitas vezes",
+    "trans": [
+      "副. 经常"
+    ]
+  },
+  {
+    "name": "às vezes",
+    "trans": [
+      "副. 有时"
+    ]
+  },
+  {
+    "name": "nunca",
+    "trans": [
+      "副. 从不"
+    ]
+  },
+  {
+    "name": "ainda",
+    "trans": [
+      "副. 还，仍然"
+    ]
+  },
+  {
+    "name": "durante",
+    "trans": [
+      "介. 在……期间"
+    ]
+  },
+  {
+    "name": "o tempo",
+    "trans": [
+      "名. 时间；天气"
+    ]
+  },
+  {
+    "name": "o momento",
+    "trans": [
+      "名. 时刻，片刻"
+    ]
+  },
+  {
+    "name": "o passado",
+    "trans": [
+      "名. 过去"
+    ]
+  },
+  {
+    "name": "o futuro",
+    "trans": [
+      "名. 将来"
+    ]
+  },
+  {
+    "name": "a casa",
+    "trans": [
+      "名. 房子，家"
+    ]
+  },
+  {
+    "name": "o apartamento",
+    "trans": [
+      "名. 公寓"
+    ]
+  },
+  {
+    "name": "o quarto",
+    "trans": [
+      "名. 卧室；（酒店）客房"
+    ]
+  },
+  {
+    "name": "a sala",
+    "trans": [
+      "名. 客厅；教室"
+    ]
+  },
+  {
+    "name": "a cozinha",
+    "trans": [
+      "名. 厨房；烹饪"
+    ]
+  },
+  {
+    "name": "a casa de banho",
+    "trans": [
+      "名. 洗手间，浴室（巴西说 banheiro）"
+    ]
+  },
+  {
+    "name": "a varanda",
+    "trans": [
+      "名. 阳台"
+    ]
+  },
+  {
+    "name": "o jardim",
+    "trans": [
+      "名. 花园（复数 -ns）"
+    ]
+  },
+  {
+    "name": "a porta",
+    "trans": [
+      "名. 门"
+    ]
+  },
+  {
+    "name": "a janela",
+    "trans": [
+      "名. 窗户"
+    ]
+  },
+  {
+    "name": "as escadas",
+    "trans": [
+      "名. 楼梯"
+    ]
+  },
+  {
+    "name": "o elevador",
+    "trans": [
+      "名. 电梯（复数 -es）"
+    ]
+  },
+  {
+    "name": "o andar",
+    "trans": [
+      "名. 楼层（复数 -es）"
+    ]
+  },
+  {
+    "name": "a parede",
+    "trans": [
+      "名. 墙"
+    ]
+  },
+  {
+    "name": "o telhado",
+    "trans": [
+      "名. 屋顶"
+    ]
+  },
+  {
+    "name": "o chão",
+    "trans": [
+      "名. 地面，地板"
+    ]
+  },
+  {
+    "name": "a chave",
+    "trans": [
+      "名. 钥匙"
+    ]
+  },
+  {
+    "name": "a renda",
+    "trans": [
+      "名. 房租（巴西说 aluguel）"
+    ]
+  },
+  {
+    "name": "alugar",
+    "trans": [
+      "动. 租"
+    ]
+  },
+  {
+    "name": "a mesa",
+    "trans": [
+      "名. 桌子"
+    ]
+  },
+  {
+    "name": "a cadeira",
+    "trans": [
+      "名. 椅子"
+    ]
+  },
+  {
+    "name": "a cama",
+    "trans": [
+      "名. 床"
+    ]
+  },
+  {
+    "name": "o sofá",
+    "trans": [
+      "名. 沙发"
+    ]
+  },
+  {
+    "name": "o armário",
+    "trans": [
+      "名. 柜子，衣柜"
+    ]
+  },
+  {
+    "name": "o espelho",
+    "trans": [
+      "名. 镜子"
+    ]
+  },
+  {
+    "name": "o candeeiro",
+    "trans": [
+      "名. 灯（巴西说 luminária）"
+    ]
+  },
+  {
+    "name": "a luz",
+    "trans": [
+      "名. 光；电灯（复数 -es）"
+    ]
+  },
+  {
+    "name": "o frigorífico",
+    "trans": [
+      "名. 冰箱（巴西说 geladeira）"
+    ]
+  },
+  {
+    "name": "o forno",
+    "trans": [
+      "名. 烤箱"
+    ]
+  },
+  {
+    "name": "a máquina de lavar",
+    "trans": [
+      "名. 洗衣机"
+    ]
+  },
+  {
+    "name": "o duche",
+    "trans": [
+      "名. 淋浴（巴西说 chuveiro）"
+    ]
+  },
+  {
+    "name": "a televisão",
+    "trans": [
+      "名. 电视（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o cobertor",
+    "trans": [
+      "名. 毯子（复数 -es）"
+    ]
+  },
+  {
+    "name": "a almofada",
+    "trans": [
+      "名. 枕头，靠垫（巴西说枕头是 travesseiro）"
+    ]
+  },
+  {
+    "name": "a toalha",
+    "trans": [
+      "名. 毛巾；桌布"
+    ]
+  },
+  {
+    "name": "o sabonete",
+    "trans": [
+      "名. 香皂"
+    ]
+  },
+  {
+    "name": "a escova de dentes",
+    "trans": [
+      "名. 牙刷"
+    ]
+  },
+  {
+    "name": "a pasta de dentes",
+    "trans": [
+      "名. 牙膏"
+    ]
+  },
+  {
+    "name": "o lixo",
+    "trans": [
+      "名. 垃圾"
+    ]
+  },
+  {
+    "name": "a caixa",
+    "trans": [
+      "名. 盒子；收银台"
+    ]
+  },
+  {
+    "name": "limpar",
+    "trans": [
+      "动. 打扫，擦干净"
+    ]
+  },
+  {
+    "name": "lavar",
+    "trans": [
+      "动. 洗"
+    ]
+  },
+  {
+    "name": "limpo",
+    "trans": [
+      "形. 干净的"
+    ]
+  },
+  {
+    "name": "sujo",
+    "trans": [
+      "形. 脏的"
+    ]
+  },
+  {
+    "name": "ligar",
+    "trans": [
+      "动. 打开（电器）；打电话"
+    ]
+  },
+  {
+    "name": "desligar",
+    "trans": [
+      "动. 关掉（电器）；挂断"
+    ]
+  },
+  {
+    "name": "abrir",
+    "trans": [
+      "动. 打开"
+    ]
+  },
+  {
+    "name": "fechar",
+    "trans": [
+      "动. 关上"
+    ]
+  },
+  {
+    "name": "a comida",
+    "trans": [
+      "名. 食物，饭菜"
+    ]
+  },
+  {
+    "name": "comer",
+    "trans": [
+      "动. 吃"
+    ]
+  },
+  {
+    "name": "beber",
+    "trans": [
+      "动. 喝"
+    ]
+  },
+  {
+    "name": "o pequeno-almoço",
+    "trans": [
+      "名. 早餐（巴西说 café da manhã）"
+    ]
+  },
+  {
+    "name": "o almoço",
+    "trans": [
+      "名. 午饭"
+    ]
+  },
+  {
+    "name": "o jantar",
+    "trans": [
+      "名. 晚饭"
+    ]
+  },
+  {
+    "name": "almoçar",
+    "trans": [
+      "动. 吃午饭"
+    ]
+  },
+  {
+    "name": "cozinhar",
+    "trans": [
+      "动. 做饭，烹饪"
+    ]
+  },
+  {
+    "name": "o pão",
+    "trans": [
+      "名. 面包（复数 pães）"
+    ]
+  },
+  {
+    "name": "o arroz",
+    "trans": [
+      "名. 米饭，大米"
+    ]
+  },
+  {
+    "name": "a massa",
+    "trans": [
+      "名. 面食，意大利面；面团"
+    ]
+  },
+  {
+    "name": "a carne",
+    "trans": [
+      "名. 肉"
+    ]
+  },
+  {
+    "name": "o frango",
+    "trans": [
+      "名. 鸡肉"
+    ]
+  },
+  {
+    "name": "o porco",
+    "trans": [
+      "名. 猪；猪肉"
+    ]
+  },
+  {
+    "name": "a vaca",
+    "trans": [
+      "名. 奶牛；牛肉"
+    ]
+  },
+  {
+    "name": "o presunto",
+    "trans": [
+      "名. 生火腿（巴西指熟火腿）"
+    ]
+  },
+  {
+    "name": "o peixe",
+    "trans": [
+      "名. 鱼"
+    ]
+  },
+  {
+    "name": "o bacalhau",
+    "trans": [
+      "名. 鳕鱼"
+    ]
+  },
+  {
+    "name": "o camarão",
+    "trans": [
+      "名. 虾（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o ovo",
+    "trans": [
+      "名. 鸡蛋"
+    ]
+  },
+  {
+    "name": "o queijo",
+    "trans": [
+      "名. 奶酪"
+    ]
+  },
+  {
+    "name": "a manteiga",
+    "trans": [
+      "名. 黄油"
+    ]
+  },
+  {
+    "name": "a sopa",
+    "trans": [
+      "名. 汤"
+    ]
+  },
+  {
+    "name": "a salada",
+    "trans": [
+      "名. 沙拉"
+    ]
+  },
+  {
+    "name": "os legumes",
+    "trans": [
+      "名. 蔬菜"
+    ]
+  },
+  {
+    "name": "o tomate",
+    "trans": [
+      "名. 西红柿"
+    ]
+  },
+  {
+    "name": "a batata",
+    "trans": [
+      "名. 土豆"
+    ]
+  },
+  {
+    "name": "a cebola",
+    "trans": [
+      "名. 洋葱"
+    ]
+  },
+  {
+    "name": "o alho",
+    "trans": [
+      "名. 大蒜"
+    ]
+  },
+  {
+    "name": "a cenoura",
+    "trans": [
+      "名. 胡萝卜"
+    ]
+  },
+  {
+    "name": "o feijão",
+    "trans": [
+      "名. 豆子（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o cogumelo",
+    "trans": [
+      "名. 蘑菇"
+    ]
+  },
+  {
+    "name": "a fruta",
+    "trans": [
+      "名. 水果"
+    ]
+  },
+  {
+    "name": "a maçã",
+    "trans": [
+      "名. 苹果"
+    ]
+  },
+  {
+    "name": "a pera",
+    "trans": [
+      "名. 梨"
+    ]
+  },
+  {
+    "name": "a laranja",
+    "trans": [
+      "名. 橙子"
+    ]
+  },
+  {
+    "name": "a banana",
+    "trans": [
+      "名. 香蕉"
+    ]
+  },
+  {
+    "name": "o morango",
+    "trans": [
+      "名. 草莓"
+    ]
+  },
+  {
+    "name": "a uva",
+    "trans": [
+      "名. 葡萄"
+    ]
+  },
+  {
+    "name": "o limão",
+    "trans": [
+      "名. 柠檬（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o ananás",
+    "trans": [
+      "名. 菠萝（复数 -ases，巴西说 abacaxi）"
+    ]
+  },
+  {
+    "name": "o bolo",
+    "trans": [
+      "名. 蛋糕"
+    ]
+  },
+  {
+    "name": "o pastel de nata",
+    "trans": [
+      "名. 蛋挞"
+    ]
+  },
+  {
+    "name": "a sobremesa",
+    "trans": [
+      "名. 餐后甜点"
+    ]
+  },
+  {
+    "name": "o gelado",
+    "trans": [
+      "名. 冰激凌（巴西说 sorvete）"
+    ]
+  },
+  {
+    "name": "a bolacha",
+    "trans": [
+      "名. 饼干"
+    ]
+  },
+  {
+    "name": "o chocolate",
+    "trans": [
+      "名. 巧克力"
+    ]
+  },
+  {
+    "name": "o açúcar",
+    "trans": [
+      "名. 糖"
+    ]
+  },
+  {
+    "name": "o sal",
+    "trans": [
+      "名. 盐"
+    ]
+  },
+  {
+    "name": "a pimenta",
+    "trans": [
+      "名. 胡椒；辣椒"
+    ]
+  },
+  {
+    "name": "o azeite",
+    "trans": [
+      "名. 橄榄油"
+    ]
+  },
+  {
+    "name": "o vinagre",
+    "trans": [
+      "名. 醋"
+    ]
+  },
+  {
+    "name": "o mel",
+    "trans": [
+      "名. 蜂蜜"
+    ]
+  },
+  {
+    "name": "a água",
+    "trans": [
+      "名. 水"
+    ]
+  },
+  {
+    "name": "o café",
+    "trans": [
+      "名. 咖啡；咖啡馆"
+    ]
+  },
+  {
+    "name": "o chá",
+    "trans": [
+      "名. 茶"
+    ]
+  },
+  {
+    "name": "o leite",
+    "trans": [
+      "名. 牛奶"
+    ]
+  },
+  {
+    "name": "o sumo",
+    "trans": [
+      "名. 果汁（巴西说 suco）"
+    ]
+  },
+  {
+    "name": "o vinho",
+    "trans": [
+      "名. 葡萄酒"
+    ]
+  },
+  {
+    "name": "a cerveja",
+    "trans": [
+      "名. 啤酒"
+    ]
+  },
+  {
+    "name": "o gelo",
+    "trans": [
+      "名. 冰"
+    ]
+  },
+  {
+    "name": "o copo",
+    "trans": [
+      "名. 玻璃杯"
+    ]
+  },
+  {
+    "name": "a chávena",
+    "trans": [
+      "名. 茶杯，咖啡杯（巴西说 xícara）"
+    ]
+  },
+  {
+    "name": "a garrafa",
+    "trans": [
+      "名. 瓶子"
+    ]
+  },
+  {
+    "name": "o prato",
+    "trans": [
+      "名. 盘子；一道菜"
+    ]
+  },
+  {
+    "name": "o garfo",
+    "trans": [
+      "名. 叉子"
+    ]
+  },
+  {
+    "name": "a faca",
+    "trans": [
+      "名. 刀"
+    ]
+  },
+  {
+    "name": "a colher",
+    "trans": [
+      "名. 勺子（复数 -es）"
+    ]
+  },
+  {
+    "name": "o guardanapo",
+    "trans": [
+      "名. 餐巾"
+    ]
+  },
+  {
+    "name": "a panela",
+    "trans": [
+      "名. 锅"
+    ]
+  },
+  {
+    "name": "a fome",
+    "trans": [
+      "名. 饿"
+    ]
+  },
+  {
+    "name": "a sede",
+    "trans": [
+      "名. 渴"
+    ]
+  },
+  {
+    "name": "bom",
+    "trans": [
+      "形. 好的；好吃的（阴性 boa）"
+    ]
+  },
+  {
+    "name": "mau",
+    "trans": [
+      "形. 坏的（阴性 má）"
+    ]
+  },
+  {
+    "name": "delicioso",
+    "trans": [
+      "形. 美味的"
+    ]
+  },
+  {
+    "name": "doce",
+    "trans": [
+      "形. 甜的；名. 甜食"
+    ]
+  },
+  {
+    "name": "salgado",
+    "trans": [
+      "形. 咸的"
+    ]
+  },
+  {
+    "name": "amargo",
+    "trans": [
+      "形. 苦的"
+    ]
+  },
+  {
+    "name": "picante",
+    "trans": [
+      "形. 辣的"
+    ]
+  },
+  {
+    "name": "fresco",
+    "trans": [
+      "形. 新鲜的；凉爽的"
+    ]
+  },
+  {
+    "name": "o restaurante",
+    "trans": [
+      "名. 餐馆"
+    ]
+  },
+  {
+    "name": "a ementa",
+    "trans": [
+      "名. 菜单（巴西说 cardápio）"
+    ]
+  },
+  {
+    "name": "a conta",
+    "trans": [
+      "名. 账单；账户"
+    ]
+  },
+  {
+    "name": "pedir",
+    "trans": [
+      "动. 点（菜）；请求（不规则）"
+    ]
+  },
+  {
+    "name": "reservar",
+    "trans": [
+      "动. 预订"
+    ]
+  },
+  {
+    "name": "vegetariano",
+    "trans": [
+      "形. 素食的；名. 素食者"
+    ]
+  },
+  {
+    "name": "a cidade",
+    "trans": [
+      "名. 城市"
+    ]
+  },
+  {
+    "name": "o centro",
+    "trans": [
+      "名. 市中心；中心"
+    ]
+  },
+  {
+    "name": "a aldeia",
+    "trans": [
+      "名. 村庄"
+    ]
+  },
+  {
+    "name": "a rua",
+    "trans": [
+      "名. 街，路"
+    ]
+  },
+  {
+    "name": "a estrada",
+    "trans": [
+      "名. 公路"
+    ]
+  },
+  {
+    "name": "a avenida",
+    "trans": [
+      "名. 大道"
+    ]
+  },
+  {
+    "name": "a praça",
+    "trans": [
+      "名. 广场"
+    ]
+  },
+  {
+    "name": "a ponte",
+    "trans": [
+      "名. 桥"
+    ]
+  },
+  {
+    "name": "o edifício",
+    "trans": [
+      "名. 大楼"
+    ]
+  },
+  {
+    "name": "a igreja",
+    "trans": [
+      "名. 教堂"
+    ]
+  },
+  {
+    "name": "o castelo",
+    "trans": [
+      "名. 城堡"
+    ]
+  },
+  {
+    "name": "o museu",
+    "trans": [
+      "名. 博物馆"
+    ]
+  },
+  {
+    "name": "o parque",
+    "trans": [
+      "名. 公园"
+    ]
+  },
+  {
+    "name": "a biblioteca",
+    "trans": [
+      "名. 图书馆"
+    ]
+  },
+  {
+    "name": "a livraria",
+    "trans": [
+      "名. 书店"
+    ]
+  },
+  {
+    "name": "o hospital",
+    "trans": [
+      "名. 医院（复数 -ais）"
+    ]
+  },
+  {
+    "name": "a farmácia",
+    "trans": [
+      "名. 药店"
+    ]
+  },
+  {
+    "name": "o banco",
+    "trans": [
+      "名. 银行；长椅"
+    ]
+  },
+  {
+    "name": "os correios",
+    "trans": [
+      "名. 邮局"
+    ]
+  },
+  {
+    "name": "o hotel",
+    "trans": [
+      "名. 酒店（复数 -éis）"
+    ]
+  },
+  {
+    "name": "o mercado",
+    "trans": [
+      "名. 市场"
+    ]
+  },
+  {
+    "name": "o supermercado",
+    "trans": [
+      "名. 超市"
+    ]
+  },
+  {
+    "name": "a loja",
+    "trans": [
+      "名. 商店"
+    ]
+  },
+  {
+    "name": "a padaria",
+    "trans": [
+      "名. 面包店"
+    ]
+  },
+  {
+    "name": "o teatro",
+    "trans": [
+      "名. 剧院；戏剧"
+    ]
+  },
+  {
+    "name": "o cinema",
+    "trans": [
+      "名. 电影院；电影艺术"
+    ]
+  },
+  {
+    "name": "o estádio",
+    "trans": [
+      "名. 体育场"
+    ]
+  },
+  {
+    "name": "o semáforo",
+    "trans": [
+      "名. 红绿灯"
+    ]
+  },
+  {
+    "name": "a esquina",
+    "trans": [
+      "名. 街角"
+    ]
+  },
+  {
+    "name": "o mapa",
+    "trans": [
+      "名. 地图"
+    ]
+  },
+  {
+    "name": "a direita",
+    "trans": [
+      "名. 右边"
+    ]
+  },
+  {
+    "name": "a esquerda",
+    "trans": [
+      "名. 左边"
+    ]
+  },
+  {
+    "name": "em frente",
+    "trans": [
+      "副. 往前，在对面"
+    ]
+  },
+  {
+    "name": "perto",
+    "trans": [
+      "副. 近（后接 de）"
+    ]
+  },
+  {
+    "name": "longe",
+    "trans": [
+      "副. 远（后接 de）"
+    ]
+  },
+  {
+    "name": "em cima",
+    "trans": [
+      "副. 在上面（后接 de）"
+    ]
+  },
+  {
+    "name": "debaixo",
+    "trans": [
+      "副. 在下面（后接 de）"
+    ]
+  },
+  {
+    "name": "atrás",
+    "trans": [
+      "副. 在后面（后接 de）"
+    ]
+  },
+  {
+    "name": "à frente",
+    "trans": [
+      "副. 在前面（后接 de）"
+    ]
+  },
+  {
+    "name": "dentro",
+    "trans": [
+      "副. 在里面（后接 de）"
+    ]
+  },
+  {
+    "name": "fora",
+    "trans": [
+      "副. 在外面（后接 de）"
+    ]
+  },
+  {
+    "name": "ao lado",
+    "trans": [
+      "副. 在旁边（后接 de）"
+    ]
+  },
+  {
+    "name": "a morada",
+    "trans": [
+      "名. 地址（巴西说 endereço）"
+    ]
+  },
+  {
+    "name": "a viagem",
+    "trans": [
+      "名. 旅行（复数 -ns）"
+    ]
+  },
+  {
+    "name": "viajar",
+    "trans": [
+      "动. 旅行"
+    ]
+  },
+  {
+    "name": "o turista",
+    "trans": [
+      "名. 游客"
+    ]
+  },
+  {
+    "name": "o comboio",
+    "trans": [
+      "名. 火车（巴西说 trem）"
+    ]
+  },
+  {
+    "name": "a estação",
+    "trans": [
+      "名. 车站；季节（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o autocarro",
+    "trans": [
+      "名. 公共汽车（巴西说 ônibus）"
+    ]
+  },
+  {
+    "name": "o metro",
+    "trans": [
+      "名. 地铁（巴西写 metrô）；米"
+    ]
+  },
+  {
+    "name": "o elétrico",
+    "trans": [
+      "名. 有轨电车（巴西说 bonde）"
+    ]
+  },
+  {
+    "name": "o carro",
+    "trans": [
+      "名. 汽车"
+    ]
+  },
+  {
+    "name": "a bicicleta",
+    "trans": [
+      "名. 自行车"
+    ]
+  },
+  {
+    "name": "o táxi",
+    "trans": [
+      "名. 出租车"
+    ]
+  },
+  {
+    "name": "o avião",
+    "trans": [
+      "名. 飞机（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o aeroporto",
+    "trans": [
+      "名. 机场"
+    ]
+  },
+  {
+    "name": "o barco",
+    "trans": [
+      "名. 船"
+    ]
+  },
+  {
+    "name": "o porto",
+    "trans": [
+      "名. 港口"
+    ]
+  },
+  {
+    "name": "a paragem",
+    "trans": [
+      "名. 车站，停靠站（复数 -ns，巴西说 ponto）"
+    ]
+  },
+  {
+    "name": "o voo",
+    "trans": [
+      "名. 航班；飞行"
+    ]
+  },
+  {
+    "name": "o bilhete",
+    "trans": [
+      "名. 票"
+    ]
+  },
+  {
+    "name": "ida e volta",
+    "trans": [
+      "短语. 往返"
+    ]
+  },
+  {
+    "name": "o passaporte",
+    "trans": [
+      "名. 护照"
+    ]
+  },
+  {
+    "name": "o visto",
+    "trans": [
+      "名. 签证"
+    ]
+  },
+  {
+    "name": "a mala",
+    "trans": [
+      "名. 行李箱；女式手提包"
+    ]
+  },
+  {
+    "name": "a bagagem",
+    "trans": [
+      "名. 行李"
+    ]
+  },
+  {
+    "name": "a reserva",
+    "trans": [
+      "名. 预订"
+    ]
+  },
+  {
+    "name": "o horário",
+    "trans": [
+      "名. 时刻表；时间安排"
+    ]
+  },
+  {
+    "name": "atrasado",
+    "trans": [
+      "形. 迟到的，晚点的"
+    ]
+  },
+  {
+    "name": "partir",
+    "trans": [
+      "动. 出发；打碎"
+    ]
+  },
+  {
+    "name": "chegar",
+    "trans": [
+      "动. 到达"
+    ]
+  },
+  {
+    "name": "voltar",
+    "trans": [
+      "动. 回来，返回"
+    ]
+  },
+  {
+    "name": "entrar",
+    "trans": [
+      "动. 进入"
+    ]
+  },
+  {
+    "name": "sair",
+    "trans": [
+      "动. 出去；下车（不规则）"
+    ]
+  },
+  {
+    "name": "subir",
+    "trans": [
+      "动. 上，登上（不规则）"
+    ]
+  },
+  {
+    "name": "descer",
+    "trans": [
+      "动. 下，下来"
+    ]
+  },
+  {
+    "name": "conduzir",
+    "trans": [
+      "动. 开车，驾驶（巴西说 dirigir）"
+    ]
+  },
+  {
+    "name": "andar",
+    "trans": [
+      "动. 走；乘坐"
+    ]
+  },
+  {
+    "name": "correr",
+    "trans": [
+      "动. 跑"
+    ]
+  },
+  {
+    "name": "atravessar",
+    "trans": [
+      "动. 穿过"
+    ]
+  },
+  {
+    "name": "virar",
+    "trans": [
+      "动. 转弯"
+    ]
+  },
+  {
+    "name": "parar",
+    "trans": [
+      "动. 停下"
+    ]
+  },
+  {
+    "name": "visitar",
+    "trans": [
+      "动. 参观，拜访"
+    ]
+  },
+  {
+    "name": "apanhar",
+    "trans": [
+      "动. 乘坐（车）；抓住；捡"
+    ]
+  },
+  {
+    "name": "levar",
+    "trans": [
+      "动. 带走，送；穿（戴）"
+    ]
+  },
+  {
+    "name": "trazer",
+    "trans": [
+      "动. 带来（不规则）"
+    ]
+  },
+  {
+    "name": "as compras",
+    "trans": [
+      "名. 购物，采购"
+    ]
+  },
+  {
+    "name": "comprar",
+    "trans": [
+      "动. 买"
+    ]
+  },
+  {
+    "name": "vender",
+    "trans": [
+      "动. 卖"
+    ]
+  },
+  {
+    "name": "custar",
+    "trans": [
+      "动. 价格是"
+    ]
+  },
+  {
+    "name": "pagar",
+    "trans": [
+      "动. 付钱"
+    ]
+  },
+  {
+    "name": "o dinheiro",
+    "trans": [
+      "名. 钱；现金"
+    ]
+  },
+  {
+    "name": "o euro",
+    "trans": [
+      "名. 欧元"
+    ]
+  },
+  {
+    "name": "o preço",
+    "trans": [
+      "名. 价格"
+    ]
+  },
+  {
+    "name": "a moeda",
+    "trans": [
+      "名. 硬币；货币"
+    ]
+  },
+  {
+    "name": "a nota",
+    "trans": [
+      "名. 纸币；分数；笔记"
+    ]
+  },
+  {
+    "name": "o cartão",
+    "trans": [
+      "名. 卡，银行卡（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o recibo",
+    "trans": [
+      "名. 收据"
+    ]
+  },
+  {
+    "name": "o desconto",
+    "trans": [
+      "名. 折扣"
+    ]
+  },
+  {
+    "name": "os saldos",
+    "trans": [
+      "名. 打折季，减价"
+    ]
+  },
+  {
+    "name": "barato",
+    "trans": [
+      "形. 便宜的"
+    ]
+  },
+  {
+    "name": "caro",
+    "trans": [
+      "形. 贵的；亲爱的"
+    ]
+  },
+  {
+    "name": "grátis",
+    "trans": [
+      "形. 免费的（不变化）；副. 免费地"
+    ]
+  },
+  {
+    "name": "o cliente",
+    "trans": [
+      "名. 顾客"
+    ]
+  },
+  {
+    "name": "a mochila",
+    "trans": [
+      "名. 背包"
+    ]
+  },
+  {
+    "name": "a carteira",
+    "trans": [
+      "名. 钱包"
+    ]
+  },
+  {
+    "name": "a roupa",
+    "trans": [
+      "名. 衣服"
+    ]
+  },
+  {
+    "name": "o vestido",
+    "trans": [
+      "名. 连衣裙"
+    ]
+  },
+  {
+    "name": "o fato",
+    "trans": [
+      "名. 西装（巴西说 terno）"
+    ]
+  },
+  {
+    "name": "a camisa",
+    "trans": [
+      "名. 衬衫"
+    ]
+  },
+  {
+    "name": "a camisola",
+    "trans": [
+      "名. 毛衣，套头衫（巴西指睡裙）"
+    ]
+  },
+  {
+    "name": "as calças",
+    "trans": [
+      "名. 裤子"
+    ]
+  },
+  {
+    "name": "a saia",
+    "trans": [
+      "名. 半身裙"
+    ]
+  },
+  {
+    "name": "o casaco",
+    "trans": [
+      "名. 外套，大衣"
+    ]
+  },
+  {
+    "name": "os sapatos",
+    "trans": [
+      "名. 鞋子"
+    ]
+  },
+  {
+    "name": "as botas",
+    "trans": [
+      "名. 靴子"
+    ]
+  },
+  {
+    "name": "as meias",
+    "trans": [
+      "名. 袜子"
+    ]
+  },
+  {
+    "name": "o chapéu",
+    "trans": [
+      "名. 帽子"
+    ]
+  },
+  {
+    "name": "o cachecol",
+    "trans": [
+      "名. 围巾（复数 -óis）"
+    ]
+  },
+  {
+    "name": "as luvas",
+    "trans": [
+      "名. 手套"
+    ]
+  },
+  {
+    "name": "os óculos",
+    "trans": [
+      "名. 眼镜"
+    ]
+  },
+  {
+    "name": "o guarda-chuva",
+    "trans": [
+      "名. 雨伞"
+    ]
+  },
+  {
+    "name": "o relógio",
+    "trans": [
+      "名. 手表，钟"
+    ]
+  },
+  {
+    "name": "o tamanho",
+    "trans": [
+      "名. 尺码，大小"
+    ]
+  },
+  {
+    "name": "experimentar",
+    "trans": [
+      "动. 试，试穿"
+    ]
+  },
+  {
+    "name": "vestir",
+    "trans": [
+      "动. 穿（衣服）（不规则）"
+    ]
+  },
+  {
+    "name": "usar",
+    "trans": [
+      "动. 使用；穿戴"
+    ]
+  },
+  {
+    "name": "pôr",
+    "trans": [
+      "动. 放（不规则）"
+    ]
+  },
+  {
+    "name": "tirar",
+    "trans": [
+      "动. 拿走；脱掉；拍（照）"
+    ]
+  },
+  {
+    "name": "trocar",
+    "trans": [
+      "动. 换"
+    ]
+  },
+  {
+    "name": "a cor",
+    "trans": [
+      "名. 颜色（复数 -es）"
+    ]
+  },
+  {
+    "name": "vermelho",
+    "trans": [
+      "形. 红色的"
+    ]
+  },
+  {
+    "name": "azul",
+    "trans": [
+      "形. 蓝色的（复数 -uis）"
+    ]
+  },
+  {
+    "name": "amarelo",
+    "trans": [
+      "形. 黄色的"
+    ]
+  },
+  {
+    "name": "verde",
+    "trans": [
+      "形. 绿色的"
+    ]
+  },
+  {
+    "name": "branco",
+    "trans": [
+      "形. 白色的"
+    ]
+  },
+  {
+    "name": "preto",
+    "trans": [
+      "形. 黑色的"
+    ]
+  },
+  {
+    "name": "cinzento",
+    "trans": [
+      "形. 灰色的（巴西说 cinza）"
+    ]
+  },
+  {
+    "name": "castanho",
+    "trans": [
+      "形. 棕色的（巴西说 marrom）"
+    ]
+  },
+  {
+    "name": "cor-de-rosa",
+    "trans": [
+      "形. 粉色的（不变化）"
+    ]
+  },
+  {
+    "name": "cor de laranja",
+    "trans": [
+      "形. 橙色的（不变化）"
+    ]
+  },
+  {
+    "name": "roxo",
+    "trans": [
+      "形. 紫色的"
+    ]
+  },
+  {
+    "name": "claro",
+    "trans": [
+      "形. 浅色的；清楚的；副. 当然"
+    ]
+  },
+  {
+    "name": "escuro",
+    "trans": [
+      "形. 深色的；暗的"
+    ]
+  },
+  {
+    "name": "grande",
+    "trans": [
+      "形. 大的"
+    ]
+  },
+  {
+    "name": "pequeno",
+    "trans": [
+      "形. 小的"
+    ]
+  },
+  {
+    "name": "comprido",
+    "trans": [
+      "形. 长的"
+    ]
+  },
+  {
+    "name": "longo",
+    "trans": [
+      "形. 长的，漫长的"
+    ]
+  },
+  {
+    "name": "curto",
+    "trans": [
+      "形. 短的"
+    ]
+  },
+  {
+    "name": "alto",
+    "trans": [
+      "形. 高的；（声音）大的"
+    ]
+  },
+  {
+    "name": "baixo",
+    "trans": [
+      "形. 矮的，低的"
+    ]
+  },
+  {
+    "name": "novo",
+    "trans": [
+      "形. 新的；年轻的"
+    ]
+  },
+  {
+    "name": "bonito",
+    "trans": [
+      "形. 漂亮的"
+    ]
+  },
+  {
+    "name": "lindo",
+    "trans": [
+      "形. 美丽的"
+    ]
+  },
+  {
+    "name": "feio",
+    "trans": [
+      "形. 丑的"
+    ]
+  },
+  {
+    "name": "pesado",
+    "trans": [
+      "形. 重的"
+    ]
+  },
+  {
+    "name": "leve",
+    "trans": [
+      "形. 轻的；清淡的"
+    ]
+  },
+  {
+    "name": "quente",
+    "trans": [
+      "形. 热的"
+    ]
+  },
+  {
+    "name": "frio",
+    "trans": [
+      "形. 冷的；名. 冷"
+    ]
+  },
+  {
+    "name": "rápido",
+    "trans": [
+      "形. 快的"
+    ]
+  },
+  {
+    "name": "lento",
+    "trans": [
+      "形. 慢的"
+    ]
+  },
+  {
+    "name": "cheio",
+    "trans": [
+      "形. 满的"
+    ]
+  },
+  {
+    "name": "vazio",
+    "trans": [
+      "形. 空的"
+    ]
+  },
+  {
+    "name": "aberto",
+    "trans": [
+      "形. 开着的"
+    ]
+  },
+  {
+    "name": "fechado",
+    "trans": [
+      "形. 关着的"
+    ]
+  },
+  {
+    "name": "fácil",
+    "trans": [
+      "形. 容易的（复数 -eis）"
+    ]
+  },
+  {
+    "name": "difícil",
+    "trans": [
+      "形. 困难的（复数 -eis）"
+    ]
+  },
+  {
+    "name": "importante",
+    "trans": [
+      "形. 重要的"
+    ]
+  },
+  {
+    "name": "certo",
+    "trans": [
+      "形. 正确的；确定的"
+    ]
+  },
+  {
+    "name": "errado",
+    "trans": [
+      "形. 错误的"
+    ]
+  },
+  {
+    "name": "mesmo",
+    "trans": [
+      "形. 相同的；副. 真的，正是"
+    ]
+  },
+  {
+    "name": "diferente",
+    "trans": [
+      "形. 不同的"
+    ]
+  },
+  {
+    "name": "outro",
+    "trans": [
+      "形. 别的，另一个"
+    ]
+  },
+  {
+    "name": "cada",
+    "trans": [
+      "形. 每个（不变化）"
+    ]
+  },
+  {
+    "name": "todo",
+    "trans": [
+      "形. 全部的，整个的"
+    ]
+  },
+  {
+    "name": "tudo",
+    "trans": [
+      "代. 一切"
+    ]
+  },
+  {
+    "name": "algum",
+    "trans": [
+      "形. 某个，几个（复数 -ns）"
+    ]
+  },
+  {
+    "name": "nenhum",
+    "trans": [
+      "形. 一个也没有（复数 -ns）"
+    ]
+  },
+  {
+    "name": "alguém",
+    "trans": [
+      "代. 某人，有人"
+    ]
+  },
+  {
+    "name": "ninguém",
+    "trans": [
+      "代. 没有人"
+    ]
+  },
+  {
+    "name": "algo",
+    "trans": [
+      "代. 某事，某物"
+    ]
+  },
+  {
+    "name": "nada",
+    "trans": [
+      "代. 没有什么"
+    ]
+  },
+  {
+    "name": "o corpo",
+    "trans": [
+      "名. 身体"
+    ]
+  },
+  {
+    "name": "a cabeça",
+    "trans": [
+      "名. 头"
+    ]
+  },
+  {
+    "name": "o cabelo",
+    "trans": [
+      "名. 头发"
+    ]
+  },
+  {
+    "name": "a cara",
+    "trans": [
+      "名. 脸"
+    ]
+  },
+  {
+    "name": "o olho",
+    "trans": [
+      "名. 眼睛"
+    ]
+  },
+  {
+    "name": "a orelha",
+    "trans": [
+      "名. 耳朵（外面的）"
+    ]
+  },
+  {
+    "name": "o ouvido",
+    "trans": [
+      "名. 耳朵（里面）；听觉"
+    ]
+  },
+  {
+    "name": "o nariz",
+    "trans": [
+      "名. 鼻子（复数 -es）"
+    ]
+  },
+  {
+    "name": "a boca",
+    "trans": [
+      "名. 嘴"
+    ]
+  },
+  {
+    "name": "o dente",
+    "trans": [
+      "名. 牙齿"
+    ]
+  },
+  {
+    "name": "o pescoço",
+    "trans": [
+      "名. 脖子"
+    ]
+  },
+  {
+    "name": "o ombro",
+    "trans": [
+      "名. 肩膀"
+    ]
+  },
+  {
+    "name": "o braço",
+    "trans": [
+      "名. 手臂"
+    ]
+  },
+  {
+    "name": "a mão",
+    "trans": [
+      "名. 手（复数 -ãos）"
+    ]
+  },
+  {
+    "name": "o dedo",
+    "trans": [
+      "名. 手指；脚趾"
+    ]
+  },
+  {
+    "name": "a perna",
+    "trans": [
+      "名. 腿"
+    ]
+  },
+  {
+    "name": "o joelho",
+    "trans": [
+      "名. 膝盖"
+    ]
+  },
+  {
+    "name": "o pé",
+    "trans": [
+      "名. 脚"
+    ]
+  },
+  {
+    "name": "as costas",
+    "trans": [
+      "名. 背"
+    ]
+  },
+  {
+    "name": "a barriga",
+    "trans": [
+      "名. 肚子"
+    ]
+  },
+  {
+    "name": "o coração",
+    "trans": [
+      "名. 心，心脏（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a pele",
+    "trans": [
+      "名. 皮肤；皮革"
+    ]
+  },
+  {
+    "name": "o sangue",
+    "trans": [
+      "名. 血"
+    ]
+  },
+  {
+    "name": "a voz",
+    "trans": [
+      "名. 嗓音，声音（复数 -es）"
+    ]
+  },
+  {
+    "name": "a saúde",
+    "trans": [
+      "名. 健康；感. 干杯"
+    ]
+  },
+  {
+    "name": "a doença",
+    "trans": [
+      "名. 疾病"
+    ]
+  },
+  {
+    "name": "doente",
+    "trans": [
+      "形. 生病的；名. 病人"
+    ]
+  },
+  {
+    "name": "a dor",
+    "trans": [
+      "名. 疼痛（复数 -es）"
+    ]
+  },
+  {
+    "name": "doer",
+    "trans": [
+      "动. 疼"
+    ]
+  },
+  {
+    "name": "a febre",
+    "trans": [
+      "名. 发烧"
+    ]
+  },
+  {
+    "name": "a constipação",
+    "trans": [
+      "名. 感冒（巴西说 resfriado）"
+    ]
+  },
+  {
+    "name": "a gripe",
+    "trans": [
+      "名. 流感"
+    ]
+  },
+  {
+    "name": "a tosse",
+    "trans": [
+      "名. 咳嗽"
+    ]
+  },
+  {
+    "name": "o medicamento",
+    "trans": [
+      "名. 药"
+    ]
+  },
+  {
+    "name": "a receita",
+    "trans": [
+      "名. 处方；食谱"
+    ]
+  },
+  {
+    "name": "o dentista",
+    "trans": [
+      "名. 牙医"
+    ]
+  },
+  {
+    "name": "a consulta",
+    "trans": [
+      "名. 门诊，看病"
+    ]
+  },
+  {
+    "name": "as urgências",
+    "trans": [
+      "名. 急诊"
+    ]
+  },
+  {
+    "name": "ajudar",
+    "trans": [
+      "动. 帮助"
+    ]
+  },
+  {
+    "name": "a ajuda",
+    "trans": [
+      "名. 帮助"
+    ]
+  },
+  {
+    "name": "cansado",
+    "trans": [
+      "形. 累的"
+    ]
+  },
+  {
+    "name": "descansar",
+    "trans": [
+      "动. 休息"
+    ]
+  },
+  {
+    "name": "dormir",
+    "trans": [
+      "动. 睡觉（不规则）"
+    ]
+  },
+  {
+    "name": "acordar",
+    "trans": [
+      "动. 醒来；叫醒"
+    ]
+  },
+  {
+    "name": "levantar-se",
+    "trans": [
+      "动. 起床，起身"
+    ]
+  },
+  {
+    "name": "sentar-se",
+    "trans": [
+      "动. 坐下"
+    ]
+  },
+  {
+    "name": "tomar banho",
+    "trans": [
+      "动. 洗澡"
+    ]
+  },
+  {
+    "name": "forte",
+    "trans": [
+      "形. 强壮的；浓烈的"
+    ]
+  },
+  {
+    "name": "fraco",
+    "trans": [
+      "形. 虚弱的；差的"
+    ]
+  },
+  {
+    "name": "magro",
+    "trans": [
+      "形. 瘦的"
+    ]
+  },
+  {
+    "name": "gordo",
+    "trans": [
+      "形. 胖的"
+    ]
+  },
+  {
+    "name": "morrer",
+    "trans": [
+      "动. 死"
+    ]
+  },
+  {
+    "name": "o sentimento",
+    "trans": [
+      "名. 感情"
+    ]
+  },
+  {
+    "name": "feliz",
+    "trans": [
+      "形. 幸福的，高兴的（复数 -es）"
+    ]
+  },
+  {
+    "name": "contente",
+    "trans": [
+      "形. 高兴的，满意的"
+    ]
+  },
+  {
+    "name": "triste",
+    "trans": [
+      "形. 难过的"
+    ]
+  },
+  {
+    "name": "zangado",
+    "trans": [
+      "形. 生气的"
+    ]
+  },
+  {
+    "name": "preocupado",
+    "trans": [
+      "形. 担心的"
+    ]
+  },
+  {
+    "name": "nervoso",
+    "trans": [
+      "形. 紧张的；烦躁的"
+    ]
+  },
+  {
+    "name": "calmo",
+    "trans": [
+      "形. 平静的，安静的"
+    ]
+  },
+  {
+    "name": "surpreendido",
+    "trans": [
+      "形. 惊讶的"
+    ]
+  },
+  {
+    "name": "o medo",
+    "trans": [
+      "名. 害怕"
+    ]
+  },
+  {
+    "name": "a alegria",
+    "trans": [
+      "名. 喜悦"
+    ]
+  },
+  {
+    "name": "a saudade",
+    "trans": [
+      "名. 思念，怀念"
+    ]
+  },
+  {
+    "name": "rir",
+    "trans": [
+      "动. 笑（不规则）"
+    ]
+  },
+  {
+    "name": "sorrir",
+    "trans": [
+      "动. 微笑（不规则）"
+    ]
+  },
+  {
+    "name": "chorar",
+    "trans": [
+      "动. 哭"
+    ]
+  },
+  {
+    "name": "amar",
+    "trans": [
+      "动. 爱"
+    ]
+  },
+  {
+    "name": "gostar",
+    "trans": [
+      "动. 喜欢（后接 de）"
+    ]
+  },
+  {
+    "name": "adorar",
+    "trans": [
+      "动. 特别喜欢"
+    ]
+  },
+  {
+    "name": "odiar",
+    "trans": [
+      "动. 讨厌，恨（不规则）"
+    ]
+  },
+  {
+    "name": "preferir",
+    "trans": [
+      "动. 更喜欢（不规则）"
+    ]
+  },
+  {
+    "name": "esperar",
+    "trans": [
+      "动. 等待；希望"
+    ]
+  },
+  {
+    "name": "sentir",
+    "trans": [
+      "动. 感到（不规则）"
+    ]
+  },
+  {
+    "name": "simpático",
+    "trans": [
+      "形. 和气的，讨人喜欢的"
+    ]
+  },
+  {
+    "name": "amável",
+    "trans": [
+      "形. 亲切的，热心的（复数 -eis）"
+    ]
+  },
+  {
+    "name": "tímido",
+    "trans": [
+      "形. 害羞的"
+    ]
+  },
+  {
+    "name": "inteligente",
+    "trans": [
+      "形. 聪明的"
+    ]
+  },
+  {
+    "name": "estúpido",
+    "trans": [
+      "形. 愚蠢的"
+    ]
+  },
+  {
+    "name": "preguiçoso",
+    "trans": [
+      "形. 懒的"
+    ]
+  },
+  {
+    "name": "curioso",
+    "trans": [
+      "形. 好奇的；奇特的"
+    ]
+  },
+  {
+    "name": "sério",
+    "trans": [
+      "形. 严肃的；严重的"
+    ]
+  },
+  {
+    "name": "honesto",
+    "trans": [
+      "形. 诚实的"
+    ]
+  },
+  {
+    "name": "educado",
+    "trans": [
+      "形. 有礼貌的"
+    ]
+  },
+  {
+    "name": "divertido",
+    "trans": [
+      "形. 有趣的，好玩的"
+    ]
+  },
+  {
+    "name": "interessante",
+    "trans": [
+      "形. 有意思的"
+    ]
+  },
+  {
+    "name": "aborrecido",
+    "trans": [
+      "形. 无聊的；厌烦的"
+    ]
+  },
+  {
+    "name": "estranho",
+    "trans": [
+      "形. 奇怪的；名. 陌生人"
+    ]
+  },
+  {
+    "name": "livre",
+    "trans": [
+      "形. 自由的；空着的"
+    ]
+  },
+  {
+    "name": "ocupado",
+    "trans": [
+      "形. 忙的；被占用的"
+    ]
+  },
+  {
+    "name": "sozinho",
+    "trans": [
+      "形. 独自的"
+    ]
+  },
+  {
+    "name": "pronto",
+    "trans": [
+      "形. 准备好的"
+    ]
+  },
+  {
+    "name": "seguro",
+    "trans": [
+      "形. 安全的；名. 保险"
+    ]
+  },
+  {
+    "name": "possível",
+    "trans": [
+      "形. 可能的（复数 -eis）"
+    ]
+  },
+  {
+    "name": "impossível",
+    "trans": [
+      "形. 不可能的（复数 -eis）"
+    ]
+  },
+  {
+    "name": "necessário",
+    "trans": [
+      "形. 必要的"
+    ]
+  },
+  {
+    "name": "famoso",
+    "trans": [
+      "形. 有名的"
+    ]
+  },
+  {
+    "name": "rico",
+    "trans": [
+      "形. 富有的"
+    ]
+  },
+  {
+    "name": "pobre",
+    "trans": [
+      "形. 贫穷的；可怜的"
+    ]
+  },
+  {
+    "name": "a escola",
+    "trans": [
+      "名. 学校"
+    ]
+  },
+  {
+    "name": "a universidade",
+    "trans": [
+      "名. 大学"
+    ]
+  },
+  {
+    "name": "a turma",
+    "trans": [
+      "名. 班级"
+    ]
+  },
+  {
+    "name": "a aula",
+    "trans": [
+      "名. 课，一节课"
+    ]
+  },
+  {
+    "name": "o curso",
+    "trans": [
+      "名. 课程；（大学）专业"
+    ]
+  },
+  {
+    "name": "os trabalhos de casa",
+    "trans": [
+      "名. 家庭作业"
+    ]
+  },
+  {
+    "name": "o exame",
+    "trans": [
+      "名. 考试；检查"
+    ]
+  },
+  {
+    "name": "o erro",
+    "trans": [
+      "名. 错误"
+    ]
+  },
+  {
+    "name": "o exercício",
+    "trans": [
+      "名. 练习；锻炼"
+    ]
+  },
+  {
+    "name": "a gramática",
+    "trans": [
+      "名. 语法"
+    ]
+  },
+  {
+    "name": "a pronúncia",
+    "trans": [
+      "名. 发音"
+    ]
+  },
+  {
+    "name": "o dicionário",
+    "trans": [
+      "名. 词典"
+    ]
+  },
+  {
+    "name": "o livro",
+    "trans": [
+      "名. 书"
+    ]
+  },
+  {
+    "name": "o caderno",
+    "trans": [
+      "名. 练习本"
+    ]
+  },
+  {
+    "name": "a caneta",
+    "trans": [
+      "名. 钢笔，圆珠笔"
+    ]
+  },
+  {
+    "name": "o lápis",
+    "trans": [
+      "名. 铅笔（单复数同形）"
+    ]
+  },
+  {
+    "name": "o papel",
+    "trans": [
+      "名. 纸；角色（复数 -éis）"
+    ]
+  },
+  {
+    "name": "o quadro",
+    "trans": [
+      "名. 黑板；画"
+    ]
+  },
+  {
+    "name": "a página",
+    "trans": [
+      "名. 页"
+    ]
+  },
+  {
+    "name": "o texto",
+    "trans": [
+      "名. 课文，文字"
+    ]
+  },
+  {
+    "name": "a história",
+    "trans": [
+      "名. 历史；故事"
+    ]
+  },
+  {
+    "name": "a matemática",
+    "trans": [
+      "名. 数学"
+    ]
+  },
+  {
+    "name": "a ciência",
+    "trans": [
+      "名. 科学"
+    ]
+  },
+  {
+    "name": "a arte",
+    "trans": [
+      "名. 艺术"
+    ]
+  },
+  {
+    "name": "estudar",
+    "trans": [
+      "动. 学习"
+    ]
+  },
+  {
+    "name": "aprender",
+    "trans": [
+      "动. 学，学会"
+    ]
+  },
+  {
+    "name": "ensinar",
+    "trans": [
+      "动. 教"
+    ]
+  },
+  {
+    "name": "ler",
+    "trans": [
+      "动. 读（不规则）"
+    ]
+  },
+  {
+    "name": "escrever",
+    "trans": [
+      "动. 写"
+    ]
+  },
+  {
+    "name": "ouvir",
+    "trans": [
+      "动. 听；听见（不规则）"
+    ]
+  },
+  {
+    "name": "ver",
+    "trans": [
+      "动. 看；看见（不规则）"
+    ]
+  },
+  {
+    "name": "olhar",
+    "trans": [
+      "动. 看，望"
+    ]
+  },
+  {
+    "name": "perguntar",
+    "trans": [
+      "动. 问"
+    ]
+  },
+  {
+    "name": "responder",
+    "trans": [
+      "动. 回答"
+    ]
+  },
+  {
+    "name": "explicar",
+    "trans": [
+      "动. 解释"
+    ]
+  },
+  {
+    "name": "conhecer",
+    "trans": [
+      "动. 认识；了解"
+    ]
+  },
+  {
+    "name": "saber",
+    "trans": [
+      "动. 知道；会（不规则）"
+    ]
+  },
+  {
+    "name": "pensar",
+    "trans": [
+      "动. 想，认为"
+    ]
+  },
+  {
+    "name": "achar",
+    "trans": [
+      "动. 觉得；找到"
+    ]
+  },
+  {
+    "name": "acreditar",
+    "trans": [
+      "动. 相信"
+    ]
+  },
+  {
+    "name": "lembrar-se",
+    "trans": [
+      "动. 记得"
+    ]
+  },
+  {
+    "name": "esquecer",
+    "trans": [
+      "动. 忘记"
+    ]
+  },
+  {
+    "name": "decidir",
+    "trans": [
+      "动. 决定"
+    ]
+  },
+  {
+    "name": "escolher",
+    "trans": [
+      "动. 选择"
+    ]
+  },
+  {
+    "name": "começar",
+    "trans": [
+      "动. 开始"
+    ]
+  },
+  {
+    "name": "acabar",
+    "trans": [
+      "动. 结束；用完"
+    ]
+  },
+  {
+    "name": "continuar",
+    "trans": [
+      "动. 继续"
+    ]
+  },
+  {
+    "name": "deixar",
+    "trans": [
+      "动. 留下；让；（后接 de）停止"
+    ]
+  },
+  {
+    "name": "poder",
+    "trans": [
+      "动. 能，可以（不规则）"
+    ]
+  },
+  {
+    "name": "querer",
+    "trans": [
+      "动. 想要（不规则）"
+    ]
+  },
+  {
+    "name": "dever",
+    "trans": [
+      "动. 应该；欠"
+    ]
+  },
+  {
+    "name": "precisar",
+    "trans": [
+      "动. 需要（后接 de）"
+    ]
+  },
+  {
+    "name": "conseguir",
+    "trans": [
+      "动. 做得到（不规则）"
+    ]
+  },
+  {
+    "name": "dizer",
+    "trans": [
+      "动. 说，告诉（不规则）"
+    ]
+  },
+  {
+    "name": "contar",
+    "trans": [
+      "动. 讲述；数"
+    ]
+  },
+  {
+    "name": "conversar",
+    "trans": [
+      "动. 聊天"
+    ]
+  },
+  {
+    "name": "discutir",
+    "trans": [
+      "动. 争吵；讨论"
+    ]
+  },
+  {
+    "name": "gritar",
+    "trans": [
+      "动. 喊叫"
+    ]
+  },
+  {
+    "name": "telefonar",
+    "trans": [
+      "动. 打电话"
+    ]
+  },
+  {
+    "name": "a verdade",
+    "trans": [
+      "名. 真相，实话"
+    ]
+  },
+  {
+    "name": "a mentira",
+    "trans": [
+      "名. 谎言"
+    ]
+  },
+  {
+    "name": "a ideia",
+    "trans": [
+      "名. 主意，想法"
+    ]
+  },
+  {
+    "name": "o problema",
+    "trans": [
+      "名. 问题，难题"
+    ]
+  },
+  {
+    "name": "a solução",
+    "trans": [
+      "名. 解决办法（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o exemplo",
+    "trans": [
+      "名. 例子"
+    ]
+  },
+  {
+    "name": "a coisa",
+    "trans": [
+      "名. 东西；事情"
+    ]
+  },
+  {
+    "name": "a maneira",
+    "trans": [
+      "名. 方式"
+    ]
+  },
+  {
+    "name": "a parte",
+    "trans": [
+      "名. 部分"
+    ]
+  },
+  {
+    "name": "o grupo",
+    "trans": [
+      "名. 小组，团体"
+    ]
+  },
+  {
+    "name": "o número",
+    "trans": [
+      "名. 数字；号码"
+    ]
+  },
+  {
+    "name": "a vez",
+    "trans": [
+      "名. 次；轮次（复数 -es）"
+    ]
+  },
+  {
+    "name": "o lugar",
+    "trans": [
+      "名. 地方；座位（复数 -es）"
+    ]
+  },
+  {
+    "name": "a natureza",
+    "trans": [
+      "名. 大自然；本性"
+    ]
+  },
+  {
+    "name": "o mar",
+    "trans": [
+      "名. 海（复数 -es）"
+    ]
+  },
+  {
+    "name": "a praia",
+    "trans": [
+      "名. 海滩"
+    ]
+  },
+  {
+    "name": "a ilha",
+    "trans": [
+      "名. 岛"
+    ]
+  },
+  {
+    "name": "a montanha",
+    "trans": [
+      "名. 山"
+    ]
+  },
+  {
+    "name": "o lago",
+    "trans": [
+      "名. 湖"
+    ]
+  },
+  {
+    "name": "o rio",
+    "trans": [
+      "名. 河"
+    ]
+  },
+  {
+    "name": "a floresta",
+    "trans": [
+      "名. 森林"
+    ]
+  },
+  {
+    "name": "o campo",
+    "trans": [
+      "名. 乡下；田野；球场"
+    ]
+  },
+  {
+    "name": "o céu",
+    "trans": [
+      "名. 天空"
+    ]
+  },
+  {
+    "name": "o sol",
+    "trans": [
+      "名. 太阳；阳光（复数 sóis）"
+    ]
+  },
+  {
+    "name": "a lua",
+    "trans": [
+      "名. 月亮"
+    ]
+  },
+  {
+    "name": "a estrela",
+    "trans": [
+      "名. 星星"
+    ]
+  },
+  {
+    "name": "a terra",
+    "trans": [
+      "名. 土地；地球；家乡"
+    ]
+  },
+  {
+    "name": "o mundo",
+    "trans": [
+      "名. 世界"
+    ]
+  },
+  {
+    "name": "o ar",
+    "trans": [
+      "名. 空气（复数 -es）"
+    ]
+  },
+  {
+    "name": "o fogo",
+    "trans": [
+      "名. 火"
+    ]
+  },
+  {
+    "name": "a árvore",
+    "trans": [
+      "名. 树"
+    ]
+  },
+  {
+    "name": "a flor",
+    "trans": [
+      "名. 花（复数 -es）"
+    ]
+  },
+  {
+    "name": "a folha",
+    "trans": [
+      "名. 叶子；（一）张纸"
+    ]
+  },
+  {
+    "name": "a pedra",
+    "trans": [
+      "名. 石头"
+    ]
+  },
+  {
+    "name": "a chuva",
+    "trans": [
+      "名. 雨"
+    ]
+  },
+  {
+    "name": "a neve",
+    "trans": [
+      "名. 雪"
+    ]
+  },
+  {
+    "name": "o vento",
+    "trans": [
+      "名. 风"
+    ]
+  },
+  {
+    "name": "a nuvem",
+    "trans": [
+      "名. 云（复数 -ns）"
+    ]
+  },
+  {
+    "name": "o nevoeiro",
+    "trans": [
+      "名. 雾"
+    ]
+  },
+  {
+    "name": "a tempestade",
+    "trans": [
+      "名. 暴风雨"
+    ]
+  },
+  {
+    "name": "chover",
+    "trans": [
+      "动. 下雨"
+    ]
+  },
+  {
+    "name": "nevar",
+    "trans": [
+      "动. 下雪"
+    ]
+  },
+  {
+    "name": "o calor",
+    "trans": [
+      "名. 热"
+    ]
+  },
+  {
+    "name": "o grau",
+    "trans": [
+      "名. 度"
+    ]
+  },
+  {
+    "name": "o norte",
+    "trans": [
+      "名. 北方"
+    ]
+  },
+  {
+    "name": "o sul",
+    "trans": [
+      "名. 南方"
+    ]
+  },
+  {
+    "name": "o este",
+    "trans": [
+      "名. 东方（也写作 leste）"
+    ]
+  },
+  {
+    "name": "o oeste",
+    "trans": [
+      "名. 西方"
+    ]
+  },
+  {
+    "name": "o animal",
+    "trans": [
+      "名. 动物（复数 -ais）"
+    ]
+  },
+  {
+    "name": "o cão",
+    "trans": [
+      "名. 狗（复数 cães，巴西说 cachorro）"
+    ]
+  },
+  {
+    "name": "o gato",
+    "trans": [
+      "名. 猫"
+    ]
+  },
+  {
+    "name": "o cavalo",
+    "trans": [
+      "名. 马"
+    ]
+  },
+  {
+    "name": "a ovelha",
+    "trans": [
+      "名. 绵羊"
+    ]
+  },
+  {
+    "name": "o coelho",
+    "trans": [
+      "名. 兔子"
+    ]
+  },
+  {
+    "name": "o rato",
+    "trans": [
+      "名. 老鼠；鼠标（巴西说鼠标是 mouse）"
+    ]
+  },
+  {
+    "name": "o pássaro",
+    "trans": [
+      "名. 鸟"
+    ]
+  },
+  {
+    "name": "o galo",
+    "trans": [
+      "名. 公鸡"
+    ]
+  },
+  {
+    "name": "o urso",
+    "trans": [
+      "名. 熊"
+    ]
+  },
+  {
+    "name": "o leão",
+    "trans": [
+      "名. 狮子（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a borboleta",
+    "trans": [
+      "名. 蝴蝶"
+    ]
+  },
+  {
+    "name": "o mosquito",
+    "trans": [
+      "名. 蚊子"
+    ]
+  },
+  {
+    "name": "o telefone",
+    "trans": [
+      "名. 电话"
+    ]
+  },
+  {
+    "name": "o telemóvel",
+    "trans": [
+      "名. 手机（复数 -eis，巴西说 celular）"
+    ]
+  },
+  {
+    "name": "o computador",
+    "trans": [
+      "名. 电脑（复数 -es）"
+    ]
+  },
+  {
+    "name": "o ecrã",
+    "trans": [
+      "名. 屏幕（巴西说 tela）"
+    ]
+  },
+  {
+    "name": "o teclado",
+    "trans": [
+      "名. 键盘"
+    ]
+  },
+  {
+    "name": "a internet",
+    "trans": [
+      "名. 互联网"
+    ]
+  },
+  {
+    "name": "o site",
+    "trans": [
+      "名. 网站"
+    ]
+  },
+  {
+    "name": "a mensagem",
+    "trans": [
+      "名. 消息，短信（复数 -ns）"
+    ]
+  },
+  {
+    "name": "a carta",
+    "trans": [
+      "名. 信；纸牌"
+    ]
+  },
+  {
+    "name": "a fotografia",
+    "trans": [
+      "名. 照片；摄影"
+    ]
+  },
+  {
+    "name": "a informação",
+    "trans": [
+      "名. 信息（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a notícia",
+    "trans": [
+      "名. 消息，新闻"
+    ]
+  },
+  {
+    "name": "o jornal",
+    "trans": [
+      "名. 报纸（复数 -ais）"
+    ]
+  },
+  {
+    "name": "a revista",
+    "trans": [
+      "名. 杂志"
+    ]
+  },
+  {
+    "name": "enviar",
+    "trans": [
+      "动. 寄，发送"
+    ]
+  },
+  {
+    "name": "receber",
+    "trans": [
+      "动. 收到"
+    ]
+  },
+  {
+    "name": "funcionar",
+    "trans": [
+      "动. 运转，好用"
+    ]
+  },
+  {
+    "name": "encontrar",
+    "trans": [
+      "动. 找到；遇见"
+    ]
+  },
+  {
+    "name": "procurar",
+    "trans": [
+      "动. 寻找"
+    ]
+  },
+  {
+    "name": "convidar",
+    "trans": [
+      "动. 邀请"
+    ]
+  },
+  {
+    "name": "a música",
+    "trans": [
+      "名. 音乐；歌曲"
+    ]
+  },
+  {
+    "name": "a canção",
+    "trans": [
+      "名. 歌曲（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o fado",
+    "trans": [
+      "名. 法多（葡萄牙民歌）"
+    ]
+  },
+  {
+    "name": "cantar",
+    "trans": [
+      "动. 唱歌"
+    ]
+  },
+  {
+    "name": "dançar",
+    "trans": [
+      "动. 跳舞"
+    ]
+  },
+  {
+    "name": "tocar",
+    "trans": [
+      "动. 演奏；触摸；响"
+    ]
+  },
+  {
+    "name": "a guitarra",
+    "trans": [
+      "名. 吉他（巴西说 violão）"
+    ]
+  },
+  {
+    "name": "o concerto",
+    "trans": [
+      "名. 音乐会"
+    ]
+  },
+  {
+    "name": "o filme",
+    "trans": [
+      "名. 电影"
+    ]
+  },
+  {
+    "name": "a exposição",
+    "trans": [
+      "名. 展览（复数 -ões）"
+    ]
+  },
+  {
+    "name": "desenhar",
+    "trans": [
+      "动. 画，设计"
+    ]
+  },
+  {
+    "name": "o desporto",
+    "trans": [
+      "名. 运动（巴西说 esporte）"
+    ]
+  },
+  {
+    "name": "o futebol",
+    "trans": [
+      "名. 足球（运动）"
+    ]
+  },
+  {
+    "name": "o jogo",
+    "trans": [
+      "名. 游戏；比赛"
+    ]
+  },
+  {
+    "name": "a equipa",
+    "trans": [
+      "名. 队伍（巴西写 equipe）"
+    ]
+  },
+  {
+    "name": "o jogador",
+    "trans": [
+      "名. 运动员，玩家（复数 -es）"
+    ]
+  },
+  {
+    "name": "jogar",
+    "trans": [
+      "动. 玩；打（球）"
+    ]
+  },
+  {
+    "name": "brincar",
+    "trans": [
+      "动. 玩耍；开玩笑"
+    ]
+  },
+  {
+    "name": "nadar",
+    "trans": [
+      "动. 游泳"
+    ]
+  },
+  {
+    "name": "ganhar",
+    "trans": [
+      "动. 赢；挣（钱）"
+    ]
+  },
+  {
+    "name": "perder",
+    "trans": [
+      "动. 输；丢失；错过（不规则）"
+    ]
+  },
+  {
+    "name": "a bola",
+    "trans": [
+      "名. 球"
+    ]
+  },
+  {
+    "name": "o passeio",
+    "trans": [
+      "名. 散步；人行道"
+    ]
+  },
+  {
+    "name": "o presente",
+    "trans": [
+      "名. 礼物；现在"
+    ]
+  },
+  {
+    "name": "a sorte",
+    "trans": [
+      "名. 运气"
+    ]
+  },
+  {
+    "name": "parabéns",
+    "trans": [
+      "感. 祝贺；生日快乐"
+    ]
+  },
+  {
+    "name": "o sonho",
+    "trans": [
+      "名. 梦；梦想"
+    ]
+  },
+  {
+    "name": "a guerra",
+    "trans": [
+      "名. 战争"
+    ]
+  },
+  {
+    "name": "a paz",
+    "trans": [
+      "名. 和平；安宁"
+    ]
+  },
+  {
+    "name": "a lei",
+    "trans": [
+      "名. 法律"
+    ]
+  },
+  {
+    "name": "o governo",
+    "trans": [
+      "名. 政府"
+    ]
+  },
+  {
+    "name": "a sociedade",
+    "trans": [
+      "名. 社会"
+    ]
+  },
+  {
+    "name": "a cultura",
+    "trans": [
+      "名. 文化"
+    ]
+  },
+  {
+    "name": "o perigo",
+    "trans": [
+      "名. 危险"
+    ]
+  },
+  {
+    "name": "perigoso",
+    "trans": [
+      "形. 危险的"
+    ]
+  },
+  {
+    "name": "o cuidado",
+    "trans": [
+      "名. 小心；感. 当心"
+    ]
+  },
+  {
+    "name": "o acidente",
+    "trans": [
+      "名. 事故"
+    ]
+  },
+  {
+    "name": "o ladrão",
+    "trans": [
+      "名. 小偷（复数 -ões）"
+    ]
+  },
+  {
+    "name": "roubar",
+    "trans": [
+      "动. 偷"
+    ]
+  },
+  {
+    "name": "socorro",
+    "trans": [
+      "感. 救命"
+    ]
+  },
+  {
+    "name": "dar",
+    "trans": [
+      "动. 给（不规则）"
+    ]
+  },
+  {
+    "name": "passar",
+    "trans": [
+      "动. 经过；度过；递给"
+    ]
+  },
+  {
+    "name": "segurar",
+    "trans": [
+      "动. 拿着，抓住"
+    ]
+  },
+  {
+    "name": "tornar-se",
+    "trans": [
+      "动. 变成"
+    ]
+  },
+  {
+    "name": "acontecer",
+    "trans": [
+      "动. 发生"
+    ]
+  },
+  {
+    "name": "cair",
+    "trans": [
+      "动. 掉下，摔倒（不规则）"
+    ]
+  },
+  {
+    "name": "reparar",
+    "trans": [
+      "动. 修理；（后接 em）注意到"
+    ]
+  },
+  {
+    "name": "cortar",
+    "trans": [
+      "动. 切；剪"
+    ]
+  },
+  {
+    "name": "mudar",
+    "trans": [
+      "动. 改变；搬（家）"
+    ]
+  },
+  {
+    "name": "tentar",
+    "trans": [
+      "动. 尝试"
+    ]
+  },
+  {
+    "name": "prometer",
+    "trans": [
+      "动. 答应，承诺"
+    ]
+  },
+  {
+    "name": "acompanhar",
+    "trans": [
+      "动. 陪伴，送"
+    ]
+  },
+  {
+    "name": "seguir",
+    "trans": [
+      "动. 跟随；继续走（不规则）"
+    ]
+  },
+  {
+    "name": "oferecer",
+    "trans": [
+      "动. 赠送；提供"
+    ]
+  },
+  {
+    "name": "emprestar",
+    "trans": [
+      "动. 借给"
+    ]
+  },
+  {
+    "name": "fumar",
+    "trans": [
+      "动. 抽烟"
+    ]
+  }
+]

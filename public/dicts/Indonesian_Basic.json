@@ -1,0 +1,5762 @@
+[
+  {
+    "name": "halo",
+    "trans": [
+      "感. 你好；喂"
+    ]
+  },
+  {
+    "name": "selamat pagi",
+    "trans": [
+      "感. 早上好"
+    ]
+  },
+  {
+    "name": "selamat siang",
+    "trans": [
+      "感. 中午好（约十一点到三点）"
+    ]
+  },
+  {
+    "name": "selamat sore",
+    "trans": [
+      "感. 下午好（约三点到六点）"
+    ]
+  },
+  {
+    "name": "selamat malam",
+    "trans": [
+      "感. 晚上好；晚安"
+    ]
+  },
+  {
+    "name": "sampai jumpa",
+    "trans": [
+      "感. 再见"
+    ]
+  },
+  {
+    "name": "selamat datang",
+    "trans": [
+      "感. 欢迎"
+    ]
+  },
+  {
+    "name": "selamat jalan",
+    "trans": [
+      "感. 一路平安（对离开的人说）"
+    ]
+  },
+  {
+    "name": "terima kasih",
+    "trans": [
+      "感. 谢谢"
+    ]
+  },
+  {
+    "name": "sama-sama",
+    "trans": [
+      "感. 不客气；副. 一起"
+    ]
+  },
+  {
+    "name": "maaf",
+    "trans": [
+      "感. 对不起；名. 原谅"
+    ]
+  },
+  {
+    "name": "permisi",
+    "trans": [
+      "感. 劳驾，借过"
+    ]
+  },
+  {
+    "name": "tolong",
+    "trans": [
+      "副. 请（帮忙）；感. 救命"
+    ]
+  },
+  {
+    "name": "silakan",
+    "trans": [
+      "副. 请（随意）"
+    ]
+  },
+  {
+    "name": "apa kabar",
+    "trans": [
+      "感. 你好吗"
+    ]
+  },
+  {
+    "name": "ya",
+    "trans": [
+      "感. 是，对"
+    ]
+  },
+  {
+    "name": "tidak",
+    "trans": [
+      "副. 不，没有"
+    ]
+  },
+  {
+    "name": "bukan",
+    "trans": [
+      "副. 不是（否定名词）"
+    ]
+  },
+  {
+    "name": "jangan",
+    "trans": [
+      "副. 别，不要"
+    ]
+  },
+  {
+    "name": "belum",
+    "trans": [
+      "副. 还没有"
+    ]
+  },
+  {
+    "name": "nama",
+    "trans": [
+      "名. 名字"
+    ]
+  },
+  {
+    "name": "kenal",
+    "trans": [
+      "动. 认识"
+    ]
+  },
+  {
+    "name": "bertemu",
+    "trans": [
+      "动. 见面，遇见"
+    ]
+  },
+  {
+    "name": "saya",
+    "trans": [
+      "代. 我（正式、通用）"
+    ]
+  },
+  {
+    "name": "aku",
+    "trans": [
+      "代. 我（对熟人）"
+    ]
+  },
+  {
+    "name": "kamu",
+    "trans": [
+      "代. 你（对熟人）"
+    ]
+  },
+  {
+    "name": "Anda",
+    "trans": [
+      "代. 您"
+    ]
+  },
+  {
+    "name": "dia",
+    "trans": [
+      "代. 他，她"
+    ]
+  },
+  {
+    "name": "kami",
+    "trans": [
+      "代. 我们（不包括对方）"
+    ]
+  },
+  {
+    "name": "kita",
+    "trans": [
+      "代. 我们（包括对方）"
+    ]
+  },
+  {
+    "name": "mereka",
+    "trans": [
+      "代. 他们，她们"
+    ]
+  },
+  {
+    "name": "kalian",
+    "trans": [
+      "代. 你们"
+    ]
+  },
+  {
+    "name": "Bapak",
+    "trans": [
+      "名. 先生；您（对年长男性）"
+    ]
+  },
+  {
+    "name": "Ibu",
+    "trans": [
+      "名. 女士；您（对年长女性）；母亲"
+    ]
+  },
+  {
+    "name": "ini",
+    "trans": [
+      "代. 这，这个"
+    ]
+  },
+  {
+    "name": "itu",
+    "trans": [
+      "代. 那，那个"
+    ]
+  },
+  {
+    "name": "sini",
+    "trans": [
+      "代. 这里"
+    ]
+  },
+  {
+    "name": "sana",
+    "trans": [
+      "代. 那里（远处）"
+    ]
+  },
+  {
+    "name": "situ",
+    "trans": [
+      "代. 那里（离对方近）"
+    ]
+  },
+  {
+    "name": "siapa",
+    "trans": [
+      "代. 谁"
+    ]
+  },
+  {
+    "name": "apa",
+    "trans": [
+      "代. 什么"
+    ]
+  },
+  {
+    "name": "mana",
+    "trans": [
+      "代. 哪里；哪个"
+    ]
+  },
+  {
+    "name": "kapan",
+    "trans": [
+      "副. 什么时候"
+    ]
+  },
+  {
+    "name": "bagaimana",
+    "trans": [
+      "副. 怎么样，怎样"
+    ]
+  },
+  {
+    "name": "mengapa",
+    "trans": [
+      "副. 为什么（正式）"
+    ]
+  },
+  {
+    "name": "kenapa",
+    "trans": [
+      "副. 为什么（口语）"
+    ]
+  },
+  {
+    "name": "berapa",
+    "trans": [
+      "代. 多少，几"
+    ]
+  },
+  {
+    "name": "apakah",
+    "trans": [
+      "副. 是否（放在句首提问）"
+    ]
+  },
+  {
+    "name": "dan",
+    "trans": [
+      "连. 和"
+    ]
+  },
+  {
+    "name": "atau",
+    "trans": [
+      "连. 或者，还是"
+    ]
+  },
+  {
+    "name": "tetapi",
+    "trans": [
+      "连. 但是（正式）"
+    ]
+  },
+  {
+    "name": "tapi",
+    "trans": [
+      "连. 但是（口语）"
+    ]
+  },
+  {
+    "name": "karena",
+    "trans": [
+      "连. 因为"
+    ]
+  },
+  {
+    "name": "kalau",
+    "trans": [
+      "连. 如果；至于"
+    ]
+  },
+  {
+    "name": "jadi",
+    "trans": [
+      "连. 所以；动. 成为"
+    ]
+  },
+  {
+    "name": "yang",
+    "trans": [
+      "代. ……的（引出修饰语）"
+    ]
+  },
+  {
+    "name": "bahwa",
+    "trans": [
+      "连. 引出从句（说、知道等后面）"
+    ]
+  },
+  {
+    "name": "juga",
+    "trans": [
+      "副. 也"
+    ]
+  },
+  {
+    "name": "di",
+    "trans": [
+      "介. 在"
+    ]
+  },
+  {
+    "name": "ke",
+    "trans": [
+      "介. 到，去"
+    ]
+  },
+  {
+    "name": "dari",
+    "trans": [
+      "介. 从，来自"
+    ]
+  },
+  {
+    "name": "dengan",
+    "trans": [
+      "介. 和，跟；用"
+    ]
+  },
+  {
+    "name": "untuk",
+    "trans": [
+      "介. 为了，给"
+    ]
+  },
+  {
+    "name": "pada",
+    "trans": [
+      "介. 在（时间）；对"
+    ]
+  },
+  {
+    "name": "tanpa",
+    "trans": [
+      "介. 没有，不带"
+    ]
+  },
+  {
+    "name": "sampai",
+    "trans": [
+      "介. 直到；动. 到达"
+    ]
+  },
+  {
+    "name": "tentang",
+    "trans": [
+      "介. 关于"
+    ]
+  },
+  {
+    "name": "antara",
+    "trans": [
+      "介. 在……之间"
+    ]
+  },
+  {
+    "name": "ada",
+    "trans": [
+      "动. 有；在"
+    ]
+  },
+  {
+    "name": "adalah",
+    "trans": [
+      "动. 是（正式）"
+    ]
+  },
+  {
+    "name": "punya",
+    "trans": [
+      "动. 有，拥有"
+    ]
+  },
+  {
+    "name": "mau",
+    "trans": [
+      "动. 想要；将要"
+    ]
+  },
+  {
+    "name": "ingin",
+    "trans": [
+      "动. 想，希望"
+    ]
+  },
+  {
+    "name": "bisa",
+    "trans": [
+      "助. 能，会"
+    ]
+  },
+  {
+    "name": "boleh",
+    "trans": [
+      "助. 可以（允许）"
+    ]
+  },
+  {
+    "name": "harus",
+    "trans": [
+      "助. 必须，得"
+    ]
+  },
+  {
+    "name": "perlu",
+    "trans": [
+      "助. 需要"
+    ]
+  },
+  {
+    "name": "suka",
+    "trans": [
+      "动. 喜欢"
+    ]
+  },
+  {
+    "name": "sudah",
+    "trans": [
+      "副. 已经"
+    ]
+  },
+  {
+    "name": "akan",
+    "trans": [
+      "副. 将，会"
+    ]
+  },
+  {
+    "name": "sedang",
+    "trans": [
+      "副. 正在"
+    ]
+  },
+  {
+    "name": "masih",
+    "trans": [
+      "副. 还，仍然"
+    ]
+  },
+  {
+    "name": "pernah",
+    "trans": [
+      "副. 曾经"
+    ]
+  },
+  {
+    "name": "lagi",
+    "trans": [
+      "副. 再，又；正在（口语）"
+    ]
+  },
+  {
+    "name": "sangat",
+    "trans": [
+      "副. 非常（放在形容词前）"
+    ]
+  },
+  {
+    "name": "sekali",
+    "trans": [
+      "副. 非常（放在形容词后）；一次"
+    ]
+  },
+  {
+    "name": "terlalu",
+    "trans": [
+      "副. 太，过于"
+    ]
+  },
+  {
+    "name": "lebih",
+    "trans": [
+      "副. 更"
+    ]
+  },
+  {
+    "name": "paling",
+    "trans": [
+      "副. 最"
+    ]
+  },
+  {
+    "name": "kurang",
+    "trans": [
+      "副. 不够；减"
+    ]
+  },
+  {
+    "name": "cukup",
+    "trans": [
+      "形. 足够的；副. 相当"
+    ]
+  },
+  {
+    "name": "hanya",
+    "trans": [
+      "副. 只，仅仅"
+    ]
+  },
+  {
+    "name": "saja",
+    "trans": [
+      "副. 只；就……好了"
+    ]
+  },
+  {
+    "name": "hampir",
+    "trans": [
+      "副. 几乎，差点儿"
+    ]
+  },
+  {
+    "name": "mungkin",
+    "trans": [
+      "副. 也许"
+    ]
+  },
+  {
+    "name": "pasti",
+    "trans": [
+      "副. 一定"
+    ]
+  },
+  {
+    "name": "begitu",
+    "trans": [
+      "副. 那样；这么"
+    ]
+  },
+  {
+    "name": "begini",
+    "trans": [
+      "副. 这样"
+    ]
+  },
+  {
+    "name": "bersama",
+    "trans": [
+      "副. 一起"
+    ]
+  },
+  {
+    "name": "sendiri",
+    "trans": [
+      "副. 独自；自己"
+    ]
+  },
+  {
+    "name": "semua",
+    "trans": [
+      "形. 所有的，全部"
+    ]
+  },
+  {
+    "name": "setiap",
+    "trans": [
+      "形. 每，每个"
+    ]
+  },
+  {
+    "name": "banyak",
+    "trans": [
+      "形. 许多"
+    ]
+  },
+  {
+    "name": "sedikit",
+    "trans": [
+      "形. 少许，一点"
+    ]
+  },
+  {
+    "name": "beberapa",
+    "trans": [
+      "形. 几个，一些"
+    ]
+  },
+  {
+    "name": "nol",
+    "trans": [
+      "数. 零"
+    ]
+  },
+  {
+    "name": "satu",
+    "trans": [
+      "数. 一"
+    ]
+  },
+  {
+    "name": "dua",
+    "trans": [
+      "数. 二"
+    ]
+  },
+  {
+    "name": "tiga",
+    "trans": [
+      "数. 三"
+    ]
+  },
+  {
+    "name": "empat",
+    "trans": [
+      "数. 四"
+    ]
+  },
+  {
+    "name": "lima",
+    "trans": [
+      "数. 五"
+    ]
+  },
+  {
+    "name": "enam",
+    "trans": [
+      "数. 六"
+    ]
+  },
+  {
+    "name": "tujuh",
+    "trans": [
+      "数. 七"
+    ]
+  },
+  {
+    "name": "delapan",
+    "trans": [
+      "数. 八"
+    ]
+  },
+  {
+    "name": "sembilan",
+    "trans": [
+      "数. 九"
+    ]
+  },
+  {
+    "name": "sepuluh",
+    "trans": [
+      "数. 十"
+    ]
+  },
+  {
+    "name": "sebelas",
+    "trans": [
+      "数. 十一"
+    ]
+  },
+  {
+    "name": "dua belas",
+    "trans": [
+      "数. 十二"
+    ]
+  },
+  {
+    "name": "dua puluh",
+    "trans": [
+      "数. 二十"
+    ]
+  },
+  {
+    "name": "seratus",
+    "trans": [
+      "数. 一百"
+    ]
+  },
+  {
+    "name": "seribu",
+    "trans": [
+      "数. 一千"
+    ]
+  },
+  {
+    "name": "juta",
+    "trans": [
+      "数. 百万"
+    ]
+  },
+  {
+    "name": "setengah",
+    "trans": [
+      "数. 一半"
+    ]
+  },
+  {
+    "name": "pertama",
+    "trans": [
+      "数. 第一"
+    ]
+  },
+  {
+    "name": "kedua",
+    "trans": [
+      "数. 第二；两个都"
+    ]
+  },
+  {
+    "name": "nomor",
+    "trans": [
+      "名. 号码"
+    ]
+  },
+  {
+    "name": "orang",
+    "trans": [
+      "名. 人；量. 个（人）"
+    ]
+  },
+  {
+    "name": "keluarga",
+    "trans": [
+      "名. 家庭，家人"
+    ]
+  },
+  {
+    "name": "orang tua",
+    "trans": [
+      "名. 父母；老人"
+    ]
+  },
+  {
+    "name": "ayah",
+    "trans": [
+      "名. 父亲"
+    ]
+  },
+  {
+    "name": "anak",
+    "trans": [
+      "名. 孩子"
+    ]
+  },
+  {
+    "name": "kakak",
+    "trans": [
+      "名. 哥哥，姐姐"
+    ]
+  },
+  {
+    "name": "adik",
+    "trans": [
+      "名. 弟弟，妹妹"
+    ]
+  },
+  {
+    "name": "kakek",
+    "trans": [
+      "名. 爷爷，外公"
+    ]
+  },
+  {
+    "name": "nenek",
+    "trans": [
+      "名. 奶奶，外婆"
+    ]
+  },
+  {
+    "name": "paman",
+    "trans": [
+      "名. 叔叔，舅舅"
+    ]
+  },
+  {
+    "name": "bibi",
+    "trans": [
+      "名. 阿姨，姑姑"
+    ]
+  },
+  {
+    "name": "suami",
+    "trans": [
+      "名. 丈夫"
+    ]
+  },
+  {
+    "name": "istri",
+    "trans": [
+      "名. 妻子"
+    ]
+  },
+  {
+    "name": "saudara",
+    "trans": [
+      "名. 兄弟姐妹；亲戚"
+    ]
+  },
+  {
+    "name": "sepupu",
+    "trans": [
+      "名. 堂亲，表亲"
+    ]
+  },
+  {
+    "name": "cucu",
+    "trans": [
+      "名. 孙子，孙女"
+    ]
+  },
+  {
+    "name": "laki-laki",
+    "trans": [
+      "名. 男人；形. 男的"
+    ]
+  },
+  {
+    "name": "perempuan",
+    "trans": [
+      "名. 女人；形. 女的"
+    ]
+  },
+  {
+    "name": "pria",
+    "trans": [
+      "名. 男士"
+    ]
+  },
+  {
+    "name": "wanita",
+    "trans": [
+      "名. 女士"
+    ]
+  },
+  {
+    "name": "bayi",
+    "trans": [
+      "名. 婴儿"
+    ]
+  },
+  {
+    "name": "teman",
+    "trans": [
+      "名. 朋友"
+    ]
+  },
+  {
+    "name": "pacar",
+    "trans": [
+      "名. 男朋友，女朋友"
+    ]
+  },
+  {
+    "name": "tetangga",
+    "trans": [
+      "名. 邻居"
+    ]
+  },
+  {
+    "name": "tamu",
+    "trans": [
+      "名. 客人"
+    ]
+  },
+  {
+    "name": "umur",
+    "trans": [
+      "名. 年龄"
+    ]
+  },
+  {
+    "name": "muda",
+    "trans": [
+      "形. 年轻的"
+    ]
+  },
+  {
+    "name": "tua",
+    "trans": [
+      "形. 老的"
+    ]
+  },
+  {
+    "name": "menikah",
+    "trans": [
+      "动. 结婚"
+    ]
+  },
+  {
+    "name": "lahir",
+    "trans": [
+      "动. 出生"
+    ]
+  },
+  {
+    "name": "hidup",
+    "trans": [
+      "动. 活着，生活；名. 生活"
+    ]
+  },
+  {
+    "name": "tinggal",
+    "trans": [
+      "动. 居住；留下"
+    ]
+  },
+  {
+    "name": "meninggal",
+    "trans": [
+      "动. 去世"
+    ]
+  },
+  {
+    "name": "cinta",
+    "trans": [
+      "名. 爱，爱情"
+    ]
+  },
+  {
+    "name": "Indonesia",
+    "trans": [
+      "名. 印度尼西亚"
+    ]
+  },
+  {
+    "name": "Tiongkok",
+    "trans": [
+      "名. 中国"
+    ]
+  },
+  {
+    "name": "Cina",
+    "trans": [
+      "名. 中国（旧称，官方现在用 Tiongkok）；形. 中国的"
+    ]
+  },
+  {
+    "name": "Inggris",
+    "trans": [
+      "名. 英国；形. 英国的，英语的"
+    ]
+  },
+  {
+    "name": "Jepang",
+    "trans": [
+      "名. 日本；形. 日本的"
+    ]
+  },
+  {
+    "name": "Malaysia",
+    "trans": [
+      "名. 马来西亚"
+    ]
+  },
+  {
+    "name": "negara",
+    "trans": [
+      "名. 国家"
+    ]
+  },
+  {
+    "name": "bahasa",
+    "trans": [
+      "名. 语言"
+    ]
+  },
+  {
+    "name": "asing",
+    "trans": [
+      "形. 外国的；陌生的"
+    ]
+  },
+  {
+    "name": "pekerjaan",
+    "trans": [
+      "名. 工作，职业"
+    ]
+  },
+  {
+    "name": "bekerja",
+    "trans": [
+      "动. 工作"
+    ]
+  },
+  {
+    "name": "dokter",
+    "trans": [
+      "名. 医生"
+    ]
+  },
+  {
+    "name": "perawat",
+    "trans": [
+      "名. 护士"
+    ]
+  },
+  {
+    "name": "guru",
+    "trans": [
+      "名. 老师"
+    ]
+  },
+  {
+    "name": "siswa",
+    "trans": [
+      "名. 学生（中小学）"
+    ]
+  },
+  {
+    "name": "mahasiswa",
+    "trans": [
+      "名. 大学生"
+    ]
+  },
+  {
+    "name": "polisi",
+    "trans": [
+      "名. 警察"
+    ]
+  },
+  {
+    "name": "petani",
+    "trans": [
+      "名. 农民"
+    ]
+  },
+  {
+    "name": "nelayan",
+    "trans": [
+      "名. 渔民"
+    ]
+  },
+  {
+    "name": "pedagang",
+    "trans": [
+      "名. 商贩"
+    ]
+  },
+  {
+    "name": "sopir",
+    "trans": [
+      "名. 司机"
+    ]
+  },
+  {
+    "name": "pelayan",
+    "trans": [
+      "名. 服务员"
+    ]
+  },
+  {
+    "name": "penyanyi",
+    "trans": [
+      "名. 歌手"
+    ]
+  },
+  {
+    "name": "penulis",
+    "trans": [
+      "名. 作家"
+    ]
+  },
+  {
+    "name": "wartawan",
+    "trans": [
+      "名. 记者"
+    ]
+  },
+  {
+    "name": "karyawan",
+    "trans": [
+      "名. 职员，员工"
+    ]
+  },
+  {
+    "name": "pengusaha",
+    "trans": [
+      "名. 企业家"
+    ]
+  },
+  {
+    "name": "bos",
+    "trans": [
+      "名. 老板，上司"
+    ]
+  },
+  {
+    "name": "rekan",
+    "trans": [
+      "名. 同事，伙伴"
+    ]
+  },
+  {
+    "name": "kantor",
+    "trans": [
+      "名. 办公室"
+    ]
+  },
+  {
+    "name": "perusahaan",
+    "trans": [
+      "名. 公司"
+    ]
+  },
+  {
+    "name": "pabrik",
+    "trans": [
+      "名. 工厂"
+    ]
+  },
+  {
+    "name": "rapat",
+    "trans": [
+      "名. 会议"
+    ]
+  },
+  {
+    "name": "gaji",
+    "trans": [
+      "名. 工资"
+    ]
+  },
+  {
+    "name": "hari",
+    "trans": [
+      "名. 天，日子"
+    ]
+  },
+  {
+    "name": "minggu",
+    "trans": [
+      "名. 星期，周；（首字母大写）星期日"
+    ]
+  },
+  {
+    "name": "bulan",
+    "trans": [
+      "名. 月；月亮"
+    ]
+  },
+  {
+    "name": "tahun",
+    "trans": [
+      "名. 年"
+    ]
+  },
+  {
+    "name": "Senin",
+    "trans": [
+      "名. 星期一"
+    ]
+  },
+  {
+    "name": "Selasa",
+    "trans": [
+      "名. 星期二"
+    ]
+  },
+  {
+    "name": "Rabu",
+    "trans": [
+      "名. 星期三"
+    ]
+  },
+  {
+    "name": "Kamis",
+    "trans": [
+      "名. 星期四"
+    ]
+  },
+  {
+    "name": "Jumat",
+    "trans": [
+      "名. 星期五"
+    ]
+  },
+  {
+    "name": "Sabtu",
+    "trans": [
+      "名. 星期六"
+    ]
+  },
+  {
+    "name": "akhir pekan",
+    "trans": [
+      "名. 周末"
+    ]
+  },
+  {
+    "name": "hari ini",
+    "trans": [
+      "副. 今天"
+    ]
+  },
+  {
+    "name": "kemarin",
+    "trans": [
+      "副. 昨天"
+    ]
+  },
+  {
+    "name": "besok",
+    "trans": [
+      "副. 明天"
+    ]
+  },
+  {
+    "name": "lusa",
+    "trans": [
+      "副. 后天"
+    ]
+  },
+  {
+    "name": "tanggal",
+    "trans": [
+      "名. 日期，号"
+    ]
+  },
+  {
+    "name": "kalender",
+    "trans": [
+      "名. 日历"
+    ]
+  },
+  {
+    "name": "ulang tahun",
+    "trans": [
+      "名. 生日"
+    ]
+  },
+  {
+    "name": "Januari",
+    "trans": [
+      "名. 一月"
+    ]
+  },
+  {
+    "name": "Februari",
+    "trans": [
+      "名. 二月"
+    ]
+  },
+  {
+    "name": "Maret",
+    "trans": [
+      "名. 三月"
+    ]
+  },
+  {
+    "name": "April",
+    "trans": [
+      "名. 四月"
+    ]
+  },
+  {
+    "name": "Mei",
+    "trans": [
+      "名. 五月"
+    ]
+  },
+  {
+    "name": "Juni",
+    "trans": [
+      "名. 六月"
+    ]
+  },
+  {
+    "name": "Juli",
+    "trans": [
+      "名. 七月"
+    ]
+  },
+  {
+    "name": "Agustus",
+    "trans": [
+      "名. 八月"
+    ]
+  },
+  {
+    "name": "September",
+    "trans": [
+      "名. 九月"
+    ]
+  },
+  {
+    "name": "Oktober",
+    "trans": [
+      "名. 十月"
+    ]
+  },
+  {
+    "name": "November",
+    "trans": [
+      "名. 十一月"
+    ]
+  },
+  {
+    "name": "Desember",
+    "trans": [
+      "名. 十二月"
+    ]
+  },
+  {
+    "name": "musim",
+    "trans": [
+      "名. 季节"
+    ]
+  },
+  {
+    "name": "musim hujan",
+    "trans": [
+      "名. 雨季"
+    ]
+  },
+  {
+    "name": "musim kemarau",
+    "trans": [
+      "名. 旱季"
+    ]
+  },
+  {
+    "name": "libur",
+    "trans": [
+      "动. 放假，休息"
+    ]
+  },
+  {
+    "name": "liburan",
+    "trans": [
+      "名. 假期"
+    ]
+  },
+  {
+    "name": "Lebaran",
+    "trans": [
+      "名. 开斋节"
+    ]
+  },
+  {
+    "name": "Natal",
+    "trans": [
+      "名. 圣诞节"
+    ]
+  },
+  {
+    "name": "tahun baru",
+    "trans": [
+      "名. 新年"
+    ]
+  },
+  {
+    "name": "jam",
+    "trans": [
+      "名. 小时；钟点；钟表"
+    ]
+  },
+  {
+    "name": "pukul",
+    "trans": [
+      "名. （正式）……点钟；动. 打"
+    ]
+  },
+  {
+    "name": "menit",
+    "trans": [
+      "名. 分钟"
+    ]
+  },
+  {
+    "name": "detik",
+    "trans": [
+      "名. 秒"
+    ]
+  },
+  {
+    "name": "pagi",
+    "trans": [
+      "名. 早上"
+    ]
+  },
+  {
+    "name": "siang",
+    "trans": [
+      "名. 中午，白天"
+    ]
+  },
+  {
+    "name": "sore",
+    "trans": [
+      "名. 下午，傍晚"
+    ]
+  },
+  {
+    "name": "malam",
+    "trans": [
+      "名. 晚上，夜里"
+    ]
+  },
+  {
+    "name": "sekarang",
+    "trans": [
+      "副. 现在"
+    ]
+  },
+  {
+    "name": "nanti",
+    "trans": [
+      "副. 待会儿，等会儿"
+    ]
+  },
+  {
+    "name": "tadi",
+    "trans": [
+      "副. 刚才"
+    ]
+  },
+  {
+    "name": "segera",
+    "trans": [
+      "副. 马上，立刻"
+    ]
+  },
+  {
+    "name": "baru",
+    "trans": [
+      "形. 新的；副. 刚刚"
+    ]
+  },
+  {
+    "name": "dulu",
+    "trans": [
+      "副. 以前；先"
+    ]
+  },
+  {
+    "name": "selalu",
+    "trans": [
+      "副. 总是"
+    ]
+  },
+  {
+    "name": "sering",
+    "trans": [
+      "副. 经常"
+    ]
+  },
+  {
+    "name": "kadang-kadang",
+    "trans": [
+      "副. 有时"
+    ]
+  },
+  {
+    "name": "jarang",
+    "trans": [
+      "副. 很少，不常"
+    ]
+  },
+  {
+    "name": "tidak pernah",
+    "trans": [
+      "副. 从不，从来没有"
+    ]
+  },
+  {
+    "name": "biasanya",
+    "trans": [
+      "副. 通常"
+    ]
+  },
+  {
+    "name": "waktu",
+    "trans": [
+      "名. 时间；连. 当……的时候"
+    ]
+  },
+  {
+    "name": "saat",
+    "trans": [
+      "名. 时刻；连. 当……时"
+    ]
+  },
+  {
+    "name": "ketika",
+    "trans": [
+      "连. 当……时（过去）"
+    ]
+  },
+  {
+    "name": "sebelum",
+    "trans": [
+      "连. 在……之前"
+    ]
+  },
+  {
+    "name": "sesudah",
+    "trans": [
+      "连. 在……之后"
+    ]
+  },
+  {
+    "name": "setelah",
+    "trans": [
+      "连. 在……之后（更常用）"
+    ]
+  },
+  {
+    "name": "sejak",
+    "trans": [
+      "连. 自从"
+    ]
+  },
+  {
+    "name": "selama",
+    "trans": [
+      "介. 在……期间，长达"
+    ]
+  },
+  {
+    "name": "masa depan",
+    "trans": [
+      "名. 将来"
+    ]
+  },
+  {
+    "name": "rumah",
+    "trans": [
+      "名. 房子，家"
+    ]
+  },
+  {
+    "name": "apartemen",
+    "trans": [
+      "名. 公寓"
+    ]
+  },
+  {
+    "name": "kamar",
+    "trans": [
+      "名. 房间"
+    ]
+  },
+  {
+    "name": "kamar mandi",
+    "trans": [
+      "名. 浴室"
+    ]
+  },
+  {
+    "name": "toilet",
+    "trans": [
+      "名. 厕所"
+    ]
+  },
+  {
+    "name": "dapur",
+    "trans": [
+      "名. 厨房"
+    ]
+  },
+  {
+    "name": "ruang tamu",
+    "trans": [
+      "名. 客厅"
+    ]
+  },
+  {
+    "name": "halaman",
+    "trans": [
+      "名. 院子；页"
+    ]
+  },
+  {
+    "name": "kebun",
+    "trans": [
+      "名. 园子，花园"
+    ]
+  },
+  {
+    "name": "pintu",
+    "trans": [
+      "名. 门"
+    ]
+  },
+  {
+    "name": "jendela",
+    "trans": [
+      "名. 窗户"
+    ]
+  },
+  {
+    "name": "tangga",
+    "trans": [
+      "名. 楼梯，梯子"
+    ]
+  },
+  {
+    "name": "lift",
+    "trans": [
+      "名. 电梯"
+    ]
+  },
+  {
+    "name": "lantai",
+    "trans": [
+      "名. 楼层；地板"
+    ]
+  },
+  {
+    "name": "dinding",
+    "trans": [
+      "名. 墙"
+    ]
+  },
+  {
+    "name": "atap",
+    "trans": [
+      "名. 屋顶"
+    ]
+  },
+  {
+    "name": "kunci",
+    "trans": [
+      "名. 钥匙；锁"
+    ]
+  },
+  {
+    "name": "sewa",
+    "trans": [
+      "名. 租金；租"
+    ]
+  },
+  {
+    "name": "menyewa",
+    "trans": [
+      "动. 租（进）"
+    ]
+  },
+  {
+    "name": "pindah",
+    "trans": [
+      "动. 搬家；转移"
+    ]
+  },
+  {
+    "name": "meja",
+    "trans": [
+      "名. 桌子"
+    ]
+  },
+  {
+    "name": "kursi",
+    "trans": [
+      "名. 椅子"
+    ]
+  },
+  {
+    "name": "tempat tidur",
+    "trans": [
+      "名. 床"
+    ]
+  },
+  {
+    "name": "sofa",
+    "trans": [
+      "名. 沙发"
+    ]
+  },
+  {
+    "name": "lemari",
+    "trans": [
+      "名. 柜子"
+    ]
+  },
+  {
+    "name": "cermin",
+    "trans": [
+      "名. 镜子"
+    ]
+  },
+  {
+    "name": "lampu",
+    "trans": [
+      "名. 灯"
+    ]
+  },
+  {
+    "name": "kipas angin",
+    "trans": [
+      "名. 电风扇"
+    ]
+  },
+  {
+    "name": "AC",
+    "trans": [
+      "名. 空调"
+    ]
+  },
+  {
+    "name": "kulkas",
+    "trans": [
+      "名. 冰箱"
+    ]
+  },
+  {
+    "name": "kompor",
+    "trans": [
+      "名. 炉灶"
+    ]
+  },
+  {
+    "name": "mesin cuci",
+    "trans": [
+      "名. 洗衣机"
+    ]
+  },
+  {
+    "name": "bantal",
+    "trans": [
+      "名. 枕头"
+    ]
+  },
+  {
+    "name": "selimut",
+    "trans": [
+      "名. 毯子，被子"
+    ]
+  },
+  {
+    "name": "handuk",
+    "trans": [
+      "名. 毛巾"
+    ]
+  },
+  {
+    "name": "sabun",
+    "trans": [
+      "名. 肥皂"
+    ]
+  },
+  {
+    "name": "sikat gigi",
+    "trans": [
+      "名. 牙刷"
+    ]
+  },
+  {
+    "name": "sampah",
+    "trans": [
+      "名. 垃圾"
+    ]
+  },
+  {
+    "name": "kotak",
+    "trans": [
+      "名. 盒子"
+    ]
+  },
+  {
+    "name": "ember",
+    "trans": [
+      "名. 水桶"
+    ]
+  },
+  {
+    "name": "mandi",
+    "trans": [
+      "动. 洗澡"
+    ]
+  },
+  {
+    "name": "mencuci",
+    "trans": [
+      "动. 洗"
+    ]
+  },
+  {
+    "name": "membersihkan",
+    "trans": [
+      "动. 打扫，弄干净"
+    ]
+  },
+  {
+    "name": "menyapu",
+    "trans": [
+      "动. 扫（地）"
+    ]
+  },
+  {
+    "name": "bersih",
+    "trans": [
+      "形. 干净的"
+    ]
+  },
+  {
+    "name": "kotor",
+    "trans": [
+      "形. 脏的"
+    ]
+  },
+  {
+    "name": "menyalakan",
+    "trans": [
+      "动. 打开（电器），点燃"
+    ]
+  },
+  {
+    "name": "mematikan",
+    "trans": [
+      "动. 关掉（电器），熄灭"
+    ]
+  },
+  {
+    "name": "membuka",
+    "trans": [
+      "动. 打开"
+    ]
+  },
+  {
+    "name": "menutup",
+    "trans": [
+      "动. 关上"
+    ]
+  },
+  {
+    "name": "makanan",
+    "trans": [
+      "名. 食物"
+    ]
+  },
+  {
+    "name": "makan",
+    "trans": [
+      "动. 吃"
+    ]
+  },
+  {
+    "name": "minum",
+    "trans": [
+      "动. 喝"
+    ]
+  },
+  {
+    "name": "minuman",
+    "trans": [
+      "名. 饮料"
+    ]
+  },
+  {
+    "name": "sarapan",
+    "trans": [
+      "名. 早餐；动. 吃早餐"
+    ]
+  },
+  {
+    "name": "makan siang",
+    "trans": [
+      "动. 吃午饭；名. 午饭"
+    ]
+  },
+  {
+    "name": "makan malam",
+    "trans": [
+      "动. 吃晚饭；名. 晚饭"
+    ]
+  },
+  {
+    "name": "memasak",
+    "trans": [
+      "动. 做饭，烹饪"
+    ]
+  },
+  {
+    "name": "nasi",
+    "trans": [
+      "名. 米饭"
+    ]
+  },
+  {
+    "name": "nasi goreng",
+    "trans": [
+      "名. 炒饭"
+    ]
+  },
+  {
+    "name": "beras",
+    "trans": [
+      "名. 大米（生的）"
+    ]
+  },
+  {
+    "name": "mi",
+    "trans": [
+      "名. 面条"
+    ]
+  },
+  {
+    "name": "bakso",
+    "trans": [
+      "名. 肉丸汤"
+    ]
+  },
+  {
+    "name": "sate",
+    "trans": [
+      "名. 烤肉串"
+    ]
+  },
+  {
+    "name": "roti",
+    "trans": [
+      "名. 面包"
+    ]
+  },
+  {
+    "name": "daging",
+    "trans": [
+      "名. 肉"
+    ]
+  },
+  {
+    "name": "ayam",
+    "trans": [
+      "名. 鸡；鸡肉"
+    ]
+  },
+  {
+    "name": "sapi",
+    "trans": [
+      "名. 牛；牛肉"
+    ]
+  },
+  {
+    "name": "babi",
+    "trans": [
+      "名. 猪"
+    ]
+  },
+  {
+    "name": "kambing",
+    "trans": [
+      "名. 山羊"
+    ]
+  },
+  {
+    "name": "ikan",
+    "trans": [
+      "名. 鱼"
+    ]
+  },
+  {
+    "name": "udang",
+    "trans": [
+      "名. 虾"
+    ]
+  },
+  {
+    "name": "telur",
+    "trans": [
+      "名. 蛋"
+    ]
+  },
+  {
+    "name": "tahu",
+    "trans": [
+      "动. 知道；名. 豆腐"
+    ]
+  },
+  {
+    "name": "tempe",
+    "trans": [
+      "名. 天贝（发酵豆饼）"
+    ]
+  },
+  {
+    "name": "sup",
+    "trans": [
+      "名. 汤"
+    ]
+  },
+  {
+    "name": "sayur",
+    "trans": [
+      "名. 蔬菜"
+    ]
+  },
+  {
+    "name": "wortel",
+    "trans": [
+      "名. 胡萝卜"
+    ]
+  },
+  {
+    "name": "kentang",
+    "trans": [
+      "名. 土豆"
+    ]
+  },
+  {
+    "name": "tomat",
+    "trans": [
+      "名. 西红柿"
+    ]
+  },
+  {
+    "name": "bawang",
+    "trans": [
+      "名. 葱蒜类；洋葱"
+    ]
+  },
+  {
+    "name": "buah",
+    "trans": [
+      "名. 水果；量. 个（东西）"
+    ]
+  },
+  {
+    "name": "apel",
+    "trans": [
+      "名. 苹果"
+    ]
+  },
+  {
+    "name": "pisang",
+    "trans": [
+      "名. 香蕉"
+    ]
+  },
+  {
+    "name": "jeruk",
+    "trans": [
+      "名. 橙子，橘子"
+    ]
+  },
+  {
+    "name": "mangga",
+    "trans": [
+      "名. 芒果"
+    ]
+  },
+  {
+    "name": "kelapa",
+    "trans": [
+      "名. 椰子"
+    ]
+  },
+  {
+    "name": "semangka",
+    "trans": [
+      "名. 西瓜"
+    ]
+  },
+  {
+    "name": "nanas",
+    "trans": [
+      "名. 菠萝"
+    ]
+  },
+  {
+    "name": "durian",
+    "trans": [
+      "名. 榴莲"
+    ]
+  },
+  {
+    "name": "pepaya",
+    "trans": [
+      "名. 木瓜"
+    ]
+  },
+  {
+    "name": "kue",
+    "trans": [
+      "名. 糕点，蛋糕"
+    ]
+  },
+  {
+    "name": "es krim",
+    "trans": [
+      "名. 冰激凌"
+    ]
+  },
+  {
+    "name": "cokelat",
+    "trans": [
+      "名. 巧克力；形. 棕色的"
+    ]
+  },
+  {
+    "name": "permen",
+    "trans": [
+      "名. 糖果"
+    ]
+  },
+  {
+    "name": "gula",
+    "trans": [
+      "名. 糖"
+    ]
+  },
+  {
+    "name": "garam",
+    "trans": [
+      "名. 盐"
+    ]
+  },
+  {
+    "name": "kecap",
+    "trans": [
+      "名. 酱油"
+    ]
+  },
+  {
+    "name": "sambal",
+    "trans": [
+      "名. 辣椒酱"
+    ]
+  },
+  {
+    "name": "cabai",
+    "trans": [
+      "名. 辣椒"
+    ]
+  },
+  {
+    "name": "minyak",
+    "trans": [
+      "名. 油"
+    ]
+  },
+  {
+    "name": "air",
+    "trans": [
+      "名. 水"
+    ]
+  },
+  {
+    "name": "air putih",
+    "trans": [
+      "名. 白开水"
+    ]
+  },
+  {
+    "name": "kopi",
+    "trans": [
+      "名. 咖啡"
+    ]
+  },
+  {
+    "name": "teh",
+    "trans": [
+      "名. 茶"
+    ]
+  },
+  {
+    "name": "susu",
+    "trans": [
+      "名. 牛奶"
+    ]
+  },
+  {
+    "name": "jus",
+    "trans": [
+      "名. 果汁"
+    ]
+  },
+  {
+    "name": "bir",
+    "trans": [
+      "名. 啤酒"
+    ]
+  },
+  {
+    "name": "es",
+    "trans": [
+      "名. 冰"
+    ]
+  },
+  {
+    "name": "gelas",
+    "trans": [
+      "名. 玻璃杯；量. 杯"
+    ]
+  },
+  {
+    "name": "cangkir",
+    "trans": [
+      "名. 杯子（喝茶、咖啡的）"
+    ]
+  },
+  {
+    "name": "botol",
+    "trans": [
+      "名. 瓶子；量. 瓶"
+    ]
+  },
+  {
+    "name": "piring",
+    "trans": [
+      "名. 盘子"
+    ]
+  },
+  {
+    "name": "mangkuk",
+    "trans": [
+      "名. 碗"
+    ]
+  },
+  {
+    "name": "sendok",
+    "trans": [
+      "名. 勺子"
+    ]
+  },
+  {
+    "name": "garpu",
+    "trans": [
+      "名. 叉子"
+    ]
+  },
+  {
+    "name": "pisau",
+    "trans": [
+      "名. 刀"
+    ]
+  },
+  {
+    "name": "sumpit",
+    "trans": [
+      "名. 筷子"
+    ]
+  },
+  {
+    "name": "panci",
+    "trans": [
+      "名. 锅"
+    ]
+  },
+  {
+    "name": "lapar",
+    "trans": [
+      "形. 饿的"
+    ]
+  },
+  {
+    "name": "haus",
+    "trans": [
+      "形. 渴的"
+    ]
+  },
+  {
+    "name": "kenyang",
+    "trans": [
+      "形. 饱的"
+    ]
+  },
+  {
+    "name": "enak",
+    "trans": [
+      "形. 好吃的；舒服的"
+    ]
+  },
+  {
+    "name": "manis",
+    "trans": [
+      "形. 甜的"
+    ]
+  },
+  {
+    "name": "asin",
+    "trans": [
+      "形. 咸的"
+    ]
+  },
+  {
+    "name": "asam",
+    "trans": [
+      "形. 酸的"
+    ]
+  },
+  {
+    "name": "pahit",
+    "trans": [
+      "形. 苦的"
+    ]
+  },
+  {
+    "name": "pedas",
+    "trans": [
+      "形. 辣的"
+    ]
+  },
+  {
+    "name": "segar",
+    "trans": [
+      "形. 新鲜的；清爽的"
+    ]
+  },
+  {
+    "name": "matang",
+    "trans": [
+      "形. 熟的"
+    ]
+  },
+  {
+    "name": "menggoreng",
+    "trans": [
+      "动. 油炸，煎炒"
+    ]
+  },
+  {
+    "name": "restoran",
+    "trans": [
+      "名. 餐馆"
+    ]
+  },
+  {
+    "name": "warung",
+    "trans": [
+      "名. 小吃摊，小店"
+    ]
+  },
+  {
+    "name": "menu",
+    "trans": [
+      "名. 菜单"
+    ]
+  },
+  {
+    "name": "bon",
+    "trans": [
+      "名. 账单"
+    ]
+  },
+  {
+    "name": "memesan",
+    "trans": [
+      "动. 点（菜）；预订"
+    ]
+  },
+  {
+    "name": "bungkus",
+    "trans": [
+      "量. 份，包；动. 打包"
+    ]
+  },
+  {
+    "name": "kota",
+    "trans": [
+      "名. 城市"
+    ]
+  },
+  {
+    "name": "desa",
+    "trans": [
+      "名. 村庄"
+    ]
+  },
+  {
+    "name": "kampung",
+    "trans": [
+      "名. 村子；老家"
+    ]
+  },
+  {
+    "name": "pusat",
+    "trans": [
+      "名. 中心"
+    ]
+  },
+  {
+    "name": "jalan",
+    "trans": [
+      "名. 路，街；动. 走"
+    ]
+  },
+  {
+    "name": "gang",
+    "trans": [
+      "名. 小巷"
+    ]
+  },
+  {
+    "name": "jembatan",
+    "trans": [
+      "名. 桥"
+    ]
+  },
+  {
+    "name": "gedung",
+    "trans": [
+      "名. 大楼"
+    ]
+  },
+  {
+    "name": "masjid",
+    "trans": [
+      "名. 清真寺"
+    ]
+  },
+  {
+    "name": "gereja",
+    "trans": [
+      "名. 教堂"
+    ]
+  },
+  {
+    "name": "candi",
+    "trans": [
+      "名. 古庙，陵庙"
+    ]
+  },
+  {
+    "name": "museum",
+    "trans": [
+      "名. 博物馆"
+    ]
+  },
+  {
+    "name": "taman",
+    "trans": [
+      "名. 公园"
+    ]
+  },
+  {
+    "name": "perpustakaan",
+    "trans": [
+      "名. 图书馆"
+    ]
+  },
+  {
+    "name": "toko buku",
+    "trans": [
+      "名. 书店"
+    ]
+  },
+  {
+    "name": "rumah sakit",
+    "trans": [
+      "名. 医院"
+    ]
+  },
+  {
+    "name": "apotek",
+    "trans": [
+      "名. 药店"
+    ]
+  },
+  {
+    "name": "bank",
+    "trans": [
+      "名. 银行"
+    ]
+  },
+  {
+    "name": "kantor pos",
+    "trans": [
+      "名. 邮局"
+    ]
+  },
+  {
+    "name": "hotel",
+    "trans": [
+      "名. 酒店"
+    ]
+  },
+  {
+    "name": "pasar",
+    "trans": [
+      "名. 市场"
+    ]
+  },
+  {
+    "name": "supermarket",
+    "trans": [
+      "名. 超市"
+    ]
+  },
+  {
+    "name": "toko",
+    "trans": [
+      "名. 商店"
+    ]
+  },
+  {
+    "name": "mal",
+    "trans": [
+      "名. 购物中心"
+    ]
+  },
+  {
+    "name": "bioskop",
+    "trans": [
+      "名. 电影院"
+    ]
+  },
+  {
+    "name": "stadion",
+    "trans": [
+      "名. 体育场"
+    ]
+  },
+  {
+    "name": "kantor polisi",
+    "trans": [
+      "名. 警察局"
+    ]
+  },
+  {
+    "name": "lampu merah",
+    "trans": [
+      "名. 红绿灯"
+    ]
+  },
+  {
+    "name": "peta",
+    "trans": [
+      "名. 地图"
+    ]
+  },
+  {
+    "name": "kanan",
+    "trans": [
+      "名. 右边"
+    ]
+  },
+  {
+    "name": "kiri",
+    "trans": [
+      "名. 左边"
+    ]
+  },
+  {
+    "name": "lurus",
+    "trans": [
+      "副. 笔直地；形. 直的"
+    ]
+  },
+  {
+    "name": "dekat",
+    "trans": [
+      "形. 近的"
+    ]
+  },
+  {
+    "name": "jauh",
+    "trans": [
+      "形. 远的"
+    ]
+  },
+  {
+    "name": "atas",
+    "trans": [
+      "名. 上面"
+    ]
+  },
+  {
+    "name": "bawah",
+    "trans": [
+      "名. 下面"
+    ]
+  },
+  {
+    "name": "depan",
+    "trans": [
+      "名. 前面；下一个的"
+    ]
+  },
+  {
+    "name": "belakang",
+    "trans": [
+      "名. 后面"
+    ]
+  },
+  {
+    "name": "dalam",
+    "trans": [
+      "名. 里面；形. 深的"
+    ]
+  },
+  {
+    "name": "luar",
+    "trans": [
+      "名. 外面"
+    ]
+  },
+  {
+    "name": "sebelah",
+    "trans": [
+      "名. 旁边；边"
+    ]
+  },
+  {
+    "name": "samping",
+    "trans": [
+      "名. 旁边，侧面"
+    ]
+  },
+  {
+    "name": "tengah",
+    "trans": [
+      "名. 中间"
+    ]
+  },
+  {
+    "name": "alamat",
+    "trans": [
+      "名. 地址"
+    ]
+  },
+  {
+    "name": "tempat",
+    "trans": [
+      "名. 地方"
+    ]
+  },
+  {
+    "name": "perjalanan",
+    "trans": [
+      "名. 旅程，旅途"
+    ]
+  },
+  {
+    "name": "bepergian",
+    "trans": [
+      "动. 旅行，出门"
+    ]
+  },
+  {
+    "name": "jalan-jalan",
+    "trans": [
+      "动. 逛，散步，游玩"
+    ]
+  },
+  {
+    "name": "turis",
+    "trans": [
+      "名. 游客"
+    ]
+  },
+  {
+    "name": "kereta",
+    "trans": [
+      "名. 火车"
+    ]
+  },
+  {
+    "name": "stasiun",
+    "trans": [
+      "名. 火车站"
+    ]
+  },
+  {
+    "name": "bus",
+    "trans": [
+      "名. 公共汽车"
+    ]
+  },
+  {
+    "name": "halte",
+    "trans": [
+      "名. 公交车站"
+    ]
+  },
+  {
+    "name": "mobil",
+    "trans": [
+      "名. 汽车"
+    ]
+  },
+  {
+    "name": "motor",
+    "trans": [
+      "名. 摩托车"
+    ]
+  },
+  {
+    "name": "sepeda",
+    "trans": [
+      "名. 自行车"
+    ]
+  },
+  {
+    "name": "taksi",
+    "trans": [
+      "名. 出租车"
+    ]
+  },
+  {
+    "name": "ojek",
+    "trans": [
+      "名. 摩的"
+    ]
+  },
+  {
+    "name": "becak",
+    "trans": [
+      "名. 三轮车"
+    ]
+  },
+  {
+    "name": "pesawat",
+    "trans": [
+      "名. 飞机"
+    ]
+  },
+  {
+    "name": "bandara",
+    "trans": [
+      "名. 机场"
+    ]
+  },
+  {
+    "name": "kapal",
+    "trans": [
+      "名. 船"
+    ]
+  },
+  {
+    "name": "pelabuhan",
+    "trans": [
+      "名. 港口"
+    ]
+  },
+  {
+    "name": "tiket",
+    "trans": [
+      "名. 票"
+    ]
+  },
+  {
+    "name": "pulang pergi",
+    "trans": [
+      "短语. 往返"
+    ]
+  },
+  {
+    "name": "paspor",
+    "trans": [
+      "名. 护照"
+    ]
+  },
+  {
+    "name": "visa",
+    "trans": [
+      "名. 签证"
+    ]
+  },
+  {
+    "name": "koper",
+    "trans": [
+      "名. 行李箱"
+    ]
+  },
+  {
+    "name": "tas",
+    "trans": [
+      "名. 包"
+    ]
+  },
+  {
+    "name": "jadwal",
+    "trans": [
+      "名. 时间表，日程"
+    ]
+  },
+  {
+    "name": "terlambat",
+    "trans": [
+      "形. 迟到的，晚点的"
+    ]
+  },
+  {
+    "name": "macet",
+    "trans": [
+      "形. 堵塞的，堵车的"
+    ]
+  },
+  {
+    "name": "berangkat",
+    "trans": [
+      "动. 出发"
+    ]
+  },
+  {
+    "name": "tiba",
+    "trans": [
+      "动. 到达"
+    ]
+  },
+  {
+    "name": "pergi",
+    "trans": [
+      "动. 去，离开"
+    ]
+  },
+  {
+    "name": "datang",
+    "trans": [
+      "动. 来"
+    ]
+  },
+  {
+    "name": "pulang",
+    "trans": [
+      "动. 回家"
+    ]
+  },
+  {
+    "name": "kembali",
+    "trans": [
+      "动. 回来，返回；感. 不客气"
+    ]
+  },
+  {
+    "name": "masuk",
+    "trans": [
+      "动. 进入"
+    ]
+  },
+  {
+    "name": "keluar",
+    "trans": [
+      "动. 出去"
+    ]
+  },
+  {
+    "name": "naik",
+    "trans": [
+      "动. 乘坐；上升"
+    ]
+  },
+  {
+    "name": "turun",
+    "trans": [
+      "动. 下（车）；下降"
+    ]
+  },
+  {
+    "name": "berjalan",
+    "trans": [
+      "动. 走路；运行"
+    ]
+  },
+  {
+    "name": "berlari",
+    "trans": [
+      "动. 跑"
+    ]
+  },
+  {
+    "name": "berhenti",
+    "trans": [
+      "动. 停下"
+    ]
+  },
+  {
+    "name": "belok",
+    "trans": [
+      "动. 转弯"
+    ]
+  },
+  {
+    "name": "menyeberang",
+    "trans": [
+      "动. 过（马路），横渡"
+    ]
+  },
+  {
+    "name": "lewat",
+    "trans": [
+      "动. 经过；介. 过（几分钟）"
+    ]
+  },
+  {
+    "name": "mengantar",
+    "trans": [
+      "动. 送（人、东西）"
+    ]
+  },
+  {
+    "name": "membawa",
+    "trans": [
+      "动. 带，拿"
+    ]
+  },
+  {
+    "name": "mengunjungi",
+    "trans": [
+      "动. 拜访，参观"
+    ]
+  },
+  {
+    "name": "parkir",
+    "trans": [
+      "动. 停车"
+    ]
+  },
+  {
+    "name": "belanja",
+    "trans": [
+      "动. 购物，买东西"
+    ]
+  },
+  {
+    "name": "membeli",
+    "trans": [
+      "动. 买"
+    ]
+  },
+  {
+    "name": "menjual",
+    "trans": [
+      "动. 卖"
+    ]
+  },
+  {
+    "name": "harga",
+    "trans": [
+      "名. 价格"
+    ]
+  },
+  {
+    "name": "membayar",
+    "trans": [
+      "动. 付钱"
+    ]
+  },
+  {
+    "name": "uang",
+    "trans": [
+      "名. 钱"
+    ]
+  },
+  {
+    "name": "rupiah",
+    "trans": [
+      "名. 印尼盾"
+    ]
+  },
+  {
+    "name": "ribu",
+    "trans": [
+      "数. 千"
+    ]
+  },
+  {
+    "name": "kembalian",
+    "trans": [
+      "名. 找的零钱"
+    ]
+  },
+  {
+    "name": "tunai",
+    "trans": [
+      "形. 现金的"
+    ]
+  },
+  {
+    "name": "kartu",
+    "trans": [
+      "名. 卡片"
+    ]
+  },
+  {
+    "name": "diskon",
+    "trans": [
+      "名. 折扣"
+    ]
+  },
+  {
+    "name": "menawar",
+    "trans": [
+      "动. 讨价还价"
+    ]
+  },
+  {
+    "name": "murah",
+    "trans": [
+      "形. 便宜的"
+    ]
+  },
+  {
+    "name": "mahal",
+    "trans": [
+      "形. 贵的"
+    ]
+  },
+  {
+    "name": "gratis",
+    "trans": [
+      "形. 免费的"
+    ]
+  },
+  {
+    "name": "pembeli",
+    "trans": [
+      "名. 买家，顾客"
+    ]
+  },
+  {
+    "name": "dompet",
+    "trans": [
+      "名. 钱包"
+    ]
+  },
+  {
+    "name": "pakaian",
+    "trans": [
+      "名. 衣服"
+    ]
+  },
+  {
+    "name": "baju",
+    "trans": [
+      "名. 上衣，衣服"
+    ]
+  },
+  {
+    "name": "kemeja",
+    "trans": [
+      "名. 衬衫"
+    ]
+  },
+  {
+    "name": "kaus",
+    "trans": [
+      "名. T 恤衫"
+    ]
+  },
+  {
+    "name": "celana",
+    "trans": [
+      "名. 裤子"
+    ]
+  },
+  {
+    "name": "rok",
+    "trans": [
+      "名. 裙子"
+    ]
+  },
+  {
+    "name": "jaket",
+    "trans": [
+      "名. 外套，夹克"
+    ]
+  },
+  {
+    "name": "batik",
+    "trans": [
+      "名. 蜡染布，蜡染衣服"
+    ]
+  },
+  {
+    "name": "sepatu",
+    "trans": [
+      "名. 鞋"
+    ]
+  },
+  {
+    "name": "sandal",
+    "trans": [
+      "名. 拖鞋，凉鞋"
+    ]
+  },
+  {
+    "name": "kaus kaki",
+    "trans": [
+      "名. 袜子"
+    ]
+  },
+  {
+    "name": "topi",
+    "trans": [
+      "名. 帽子"
+    ]
+  },
+  {
+    "name": "kacamata",
+    "trans": [
+      "名. 眼镜"
+    ]
+  },
+  {
+    "name": "payung",
+    "trans": [
+      "名. 雨伞"
+    ]
+  },
+  {
+    "name": "jam tangan",
+    "trans": [
+      "名. 手表"
+    ]
+  },
+  {
+    "name": "ukuran",
+    "trans": [
+      "名. 尺码，大小"
+    ]
+  },
+  {
+    "name": "memakai",
+    "trans": [
+      "动. 穿戴；使用"
+    ]
+  },
+  {
+    "name": "mencoba",
+    "trans": [
+      "动. 试，尝试"
+    ]
+  },
+  {
+    "name": "warna",
+    "trans": [
+      "名. 颜色"
+    ]
+  },
+  {
+    "name": "merah",
+    "trans": [
+      "形. 红色的"
+    ]
+  },
+  {
+    "name": "biru",
+    "trans": [
+      "形. 蓝色的"
+    ]
+  },
+  {
+    "name": "kuning",
+    "trans": [
+      "形. 黄色的"
+    ]
+  },
+  {
+    "name": "hijau",
+    "trans": [
+      "形. 绿色的"
+    ]
+  },
+  {
+    "name": "putih",
+    "trans": [
+      "形. 白色的"
+    ]
+  },
+  {
+    "name": "hitam",
+    "trans": [
+      "形. 黑色的"
+    ]
+  },
+  {
+    "name": "abu-abu",
+    "trans": [
+      "形. 灰色的"
+    ]
+  },
+  {
+    "name": "oranye",
+    "trans": [
+      "形. 橙色的"
+    ]
+  },
+  {
+    "name": "ungu",
+    "trans": [
+      "形. 紫色的"
+    ]
+  },
+  {
+    "name": "merah muda",
+    "trans": [
+      "形. 粉色的"
+    ]
+  },
+  {
+    "name": "besar",
+    "trans": [
+      "形. 大的"
+    ]
+  },
+  {
+    "name": "kecil",
+    "trans": [
+      "形. 小的"
+    ]
+  },
+  {
+    "name": "panjang",
+    "trans": [
+      "形. 长的"
+    ]
+  },
+  {
+    "name": "pendek",
+    "trans": [
+      "形. 短的；矮的"
+    ]
+  },
+  {
+    "name": "tinggi",
+    "trans": [
+      "形. 高的"
+    ]
+  },
+  {
+    "name": "rendah",
+    "trans": [
+      "形. 低的"
+    ]
+  },
+  {
+    "name": "lebar",
+    "trans": [
+      "形. 宽的"
+    ]
+  },
+  {
+    "name": "sempit",
+    "trans": [
+      "形. 窄的，挤的"
+    ]
+  },
+  {
+    "name": "tebal",
+    "trans": [
+      "形. 厚的"
+    ]
+  },
+  {
+    "name": "tipis",
+    "trans": [
+      "形. 薄的"
+    ]
+  },
+  {
+    "name": "berat",
+    "trans": [
+      "形. 重的"
+    ]
+  },
+  {
+    "name": "ringan",
+    "trans": [
+      "形. 轻的"
+    ]
+  },
+  {
+    "name": "penuh",
+    "trans": [
+      "形. 满的"
+    ]
+  },
+  {
+    "name": "kosong",
+    "trans": [
+      "形. 空的"
+    ]
+  },
+  {
+    "name": "panas",
+    "trans": [
+      "形. 热的，烫的"
+    ]
+  },
+  {
+    "name": "dingin",
+    "trans": [
+      "形. 冷的"
+    ]
+  },
+  {
+    "name": "hangat",
+    "trans": [
+      "形. 温暖的"
+    ]
+  },
+  {
+    "name": "sejuk",
+    "trans": [
+      "形. 凉爽的"
+    ]
+  },
+  {
+    "name": "kering",
+    "trans": [
+      "形. 干的"
+    ]
+  },
+  {
+    "name": "basah",
+    "trans": [
+      "形. 湿的"
+    ]
+  },
+  {
+    "name": "keras",
+    "trans": [
+      "形. 硬的；（声音）大的"
+    ]
+  },
+  {
+    "name": "lembut",
+    "trans": [
+      "形. 柔软的；温柔的"
+    ]
+  },
+  {
+    "name": "tajam",
+    "trans": [
+      "形. 锋利的；尖锐的"
+    ]
+  },
+  {
+    "name": "cepat",
+    "trans": [
+      "形. 快的"
+    ]
+  },
+  {
+    "name": "lambat",
+    "trans": [
+      "形. 慢的"
+    ]
+  },
+  {
+    "name": "pelan-pelan",
+    "trans": [
+      "副. 慢慢地"
+    ]
+  },
+  {
+    "name": "bagus",
+    "trans": [
+      "形. 好的，漂亮的"
+    ]
+  },
+  {
+    "name": "baik",
+    "trans": [
+      "形. 好的；善良的"
+    ]
+  },
+  {
+    "name": "buruk",
+    "trans": [
+      "形. 坏的，糟糕的"
+    ]
+  },
+  {
+    "name": "jelek",
+    "trans": [
+      "形. 丑的；差的（口语）"
+    ]
+  },
+  {
+    "name": "cantik",
+    "trans": [
+      "形. 漂亮的（女性）"
+    ]
+  },
+  {
+    "name": "ganteng",
+    "trans": [
+      "形. 帅的（口语）"
+    ]
+  },
+  {
+    "name": "indah",
+    "trans": [
+      "形. 美丽的（风景）"
+    ]
+  },
+  {
+    "name": "lama",
+    "trans": [
+      "形. 久的；旧的"
+    ]
+  },
+  {
+    "name": "mudah",
+    "trans": [
+      "形. 容易的"
+    ]
+  },
+  {
+    "name": "sulit",
+    "trans": [
+      "形. 困难的"
+    ]
+  },
+  {
+    "name": "penting",
+    "trans": [
+      "形. 重要的"
+    ]
+  },
+  {
+    "name": "benar",
+    "trans": [
+      "形. 对的，真的"
+    ]
+  },
+  {
+    "name": "salah",
+    "trans": [
+      "形. 错的"
+    ]
+  },
+  {
+    "name": "sama",
+    "trans": [
+      "形. 一样的"
+    ]
+  },
+  {
+    "name": "berbeda",
+    "trans": [
+      "形. 不同的"
+    ]
+  },
+  {
+    "name": "lain",
+    "trans": [
+      "形. 别的"
+    ]
+  },
+  {
+    "name": "mirip",
+    "trans": [
+      "形. 相像的"
+    ]
+  },
+  {
+    "name": "aman",
+    "trans": [
+      "形. 安全的"
+    ]
+  },
+  {
+    "name": "berbahaya",
+    "trans": [
+      "形. 危险的"
+    ]
+  },
+  {
+    "name": "rusak",
+    "trans": [
+      "形. 坏了的"
+    ]
+  },
+  {
+    "name": "siap",
+    "trans": [
+      "形. 准备好的"
+    ]
+  },
+  {
+    "name": "sibuk",
+    "trans": [
+      "形. 忙的"
+    ]
+  },
+  {
+    "name": "ramai",
+    "trans": [
+      "形. 热闹的，人多的"
+    ]
+  },
+  {
+    "name": "sepi",
+    "trans": [
+      "形. 冷清的"
+    ]
+  },
+  {
+    "name": "tenang",
+    "trans": [
+      "形. 安静的；镇定的"
+    ]
+  },
+  {
+    "name": "kaya",
+    "trans": [
+      "形. 富有的"
+    ]
+  },
+  {
+    "name": "miskin",
+    "trans": [
+      "形. 贫穷的"
+    ]
+  },
+  {
+    "name": "terkenal",
+    "trans": [
+      "形. 有名的"
+    ]
+  },
+  {
+    "name": "tubuh",
+    "trans": [
+      "名. 身体"
+    ]
+  },
+  {
+    "name": "badan",
+    "trans": [
+      "名. 身体；身材"
+    ]
+  },
+  {
+    "name": "kepala",
+    "trans": [
+      "名. 头；领导"
+    ]
+  },
+  {
+    "name": "rambut",
+    "trans": [
+      "名. 头发"
+    ]
+  },
+  {
+    "name": "wajah",
+    "trans": [
+      "名. 脸"
+    ]
+  },
+  {
+    "name": "mata",
+    "trans": [
+      "名. 眼睛"
+    ]
+  },
+  {
+    "name": "telinga",
+    "trans": [
+      "名. 耳朵"
+    ]
+  },
+  {
+    "name": "hidung",
+    "trans": [
+      "名. 鼻子"
+    ]
+  },
+  {
+    "name": "mulut",
+    "trans": [
+      "名. 嘴"
+    ]
+  },
+  {
+    "name": "gigi",
+    "trans": [
+      "名. 牙齿"
+    ]
+  },
+  {
+    "name": "leher",
+    "trans": [
+      "名. 脖子"
+    ]
+  },
+  {
+    "name": "bahu",
+    "trans": [
+      "名. 肩膀"
+    ]
+  },
+  {
+    "name": "tangan",
+    "trans": [
+      "名. 手"
+    ]
+  },
+  {
+    "name": "jari",
+    "trans": [
+      "名. 手指"
+    ]
+  },
+  {
+    "name": "kaki",
+    "trans": [
+      "名. 脚，腿"
+    ]
+  },
+  {
+    "name": "lutut",
+    "trans": [
+      "名. 膝盖"
+    ]
+  },
+  {
+    "name": "punggung",
+    "trans": [
+      "名. 背"
+    ]
+  },
+  {
+    "name": "perut",
+    "trans": [
+      "名. 肚子"
+    ]
+  },
+  {
+    "name": "jantung",
+    "trans": [
+      "名. 心脏"
+    ]
+  },
+  {
+    "name": "hati",
+    "trans": [
+      "名. 心；肝"
+    ]
+  },
+  {
+    "name": "kulit",
+    "trans": [
+      "名. 皮肤；皮"
+    ]
+  },
+  {
+    "name": "darah",
+    "trans": [
+      "名. 血"
+    ]
+  },
+  {
+    "name": "suara",
+    "trans": [
+      "名. 声音"
+    ]
+  },
+  {
+    "name": "kesehatan",
+    "trans": [
+      "名. 健康"
+    ]
+  },
+  {
+    "name": "sehat",
+    "trans": [
+      "形. 健康的"
+    ]
+  },
+  {
+    "name": "sakit",
+    "trans": [
+      "形. 生病的；疼的"
+    ]
+  },
+  {
+    "name": "penyakit",
+    "trans": [
+      "名. 疾病"
+    ]
+  },
+  {
+    "name": "demam",
+    "trans": [
+      "名. 发烧"
+    ]
+  },
+  {
+    "name": "batuk",
+    "trans": [
+      "名. 咳嗽"
+    ]
+  },
+  {
+    "name": "pilek",
+    "trans": [
+      "名. 感冒，流鼻涕"
+    ]
+  },
+  {
+    "name": "pusing",
+    "trans": [
+      "形. 头晕的，头疼的"
+    ]
+  },
+  {
+    "name": "luka",
+    "trans": [
+      "名. 伤口；形. 受伤的"
+    ]
+  },
+  {
+    "name": "obat",
+    "trans": [
+      "名. 药"
+    ]
+  },
+  {
+    "name": "sembuh",
+    "trans": [
+      "动. 痊愈"
+    ]
+  },
+  {
+    "name": "pasien",
+    "trans": [
+      "名. 病人"
+    ]
+  },
+  {
+    "name": "membantu",
+    "trans": [
+      "动. 帮助"
+    ]
+  },
+  {
+    "name": "bantuan",
+    "trans": [
+      "名. 帮助"
+    ]
+  },
+  {
+    "name": "lelah",
+    "trans": [
+      "形. 累的"
+    ]
+  },
+  {
+    "name": "capek",
+    "trans": [
+      "形. 累的（口语）"
+    ]
+  },
+  {
+    "name": "istirahat",
+    "trans": [
+      "动. 休息"
+    ]
+  },
+  {
+    "name": "tidur",
+    "trans": [
+      "动. 睡觉"
+    ]
+  },
+  {
+    "name": "mengantuk",
+    "trans": [
+      "动. 犯困"
+    ]
+  },
+  {
+    "name": "bangun",
+    "trans": [
+      "动. 醒来，起床"
+    ]
+  },
+  {
+    "name": "mimpi",
+    "trans": [
+      "名. 梦"
+    ]
+  },
+  {
+    "name": "duduk",
+    "trans": [
+      "动. 坐"
+    ]
+  },
+  {
+    "name": "berdiri",
+    "trans": [
+      "动. 站"
+    ]
+  },
+  {
+    "name": "kuat",
+    "trans": [
+      "形. 强壮的；牢固的"
+    ]
+  },
+  {
+    "name": "lemah",
+    "trans": [
+      "形. 虚弱的"
+    ]
+  },
+  {
+    "name": "kurus",
+    "trans": [
+      "形. 瘦的"
+    ]
+  },
+  {
+    "name": "gemuk",
+    "trans": [
+      "形. 胖的"
+    ]
+  },
+  {
+    "name": "mati",
+    "trans": [
+      "动. 死（动植物）；（电器）关着"
+    ]
+  },
+  {
+    "name": "perasaan",
+    "trans": [
+      "名. 感情，感觉"
+    ]
+  },
+  {
+    "name": "senang",
+    "trans": [
+      "形. 高兴的"
+    ]
+  },
+  {
+    "name": "bahagia",
+    "trans": [
+      "形. 幸福的"
+    ]
+  },
+  {
+    "name": "gembira",
+    "trans": [
+      "形. 欢喜的"
+    ]
+  },
+  {
+    "name": "sedih",
+    "trans": [
+      "形. 难过的"
+    ]
+  },
+  {
+    "name": "marah",
+    "trans": [
+      "形. 生气的"
+    ]
+  },
+  {
+    "name": "takut",
+    "trans": [
+      "形. 害怕的"
+    ]
+  },
+  {
+    "name": "khawatir",
+    "trans": [
+      "形. 担心的"
+    ]
+  },
+  {
+    "name": "kaget",
+    "trans": [
+      "形. 吃惊的"
+    ]
+  },
+  {
+    "name": "malu",
+    "trans": [
+      "形. 害羞的；羞愧的"
+    ]
+  },
+  {
+    "name": "bosan",
+    "trans": [
+      "形. 无聊的，厌烦的"
+    ]
+  },
+  {
+    "name": "bangga",
+    "trans": [
+      "形. 自豪的"
+    ]
+  },
+  {
+    "name": "kecewa",
+    "trans": [
+      "形. 失望的"
+    ]
+  },
+  {
+    "name": "rindu",
+    "trans": [
+      "动. 想念"
+    ]
+  },
+  {
+    "name": "kasihan",
+    "trans": [
+      "形. 可怜的"
+    ]
+  },
+  {
+    "name": "tertawa",
+    "trans": [
+      "动. 大笑"
+    ]
+  },
+  {
+    "name": "tersenyum",
+    "trans": [
+      "动. 微笑"
+    ]
+  },
+  {
+    "name": "menangis",
+    "trans": [
+      "动. 哭"
+    ]
+  },
+  {
+    "name": "mencintai",
+    "trans": [
+      "动. 爱"
+    ]
+  },
+  {
+    "name": "sayang",
+    "trans": [
+      "动. 疼爱；名. 亲爱的；副. 可惜"
+    ]
+  },
+  {
+    "name": "benci",
+    "trans": [
+      "动. 讨厌，恨"
+    ]
+  },
+  {
+    "name": "berharap",
+    "trans": [
+      "动. 希望"
+    ]
+  },
+  {
+    "name": "semoga",
+    "trans": [
+      "副. 但愿，祝"
+    ]
+  },
+  {
+    "name": "merasa",
+    "trans": [
+      "动. 觉得，感到"
+    ]
+  },
+  {
+    "name": "ramah",
+    "trans": [
+      "形. 和气的"
+    ]
+  },
+  {
+    "name": "sopan",
+    "trans": [
+      "形. 有礼貌的"
+    ]
+  },
+  {
+    "name": "pintar",
+    "trans": [
+      "形. 聪明的"
+    ]
+  },
+  {
+    "name": "bodoh",
+    "trans": [
+      "形. 愚蠢的"
+    ]
+  },
+  {
+    "name": "malas",
+    "trans": [
+      "形. 懒的"
+    ]
+  },
+  {
+    "name": "rajin",
+    "trans": [
+      "形. 勤快的，用功的"
+    ]
+  },
+  {
+    "name": "jujur",
+    "trans": [
+      "形. 诚实的"
+    ]
+  },
+  {
+    "name": "sabar",
+    "trans": [
+      "形. 耐心的"
+    ]
+  },
+  {
+    "name": "lucu",
+    "trans": [
+      "形. 好笑的；可爱的"
+    ]
+  },
+  {
+    "name": "aneh",
+    "trans": [
+      "形. 奇怪的"
+    ]
+  },
+  {
+    "name": "menarik",
+    "trans": [
+      "形. 有意思的；动. 拉"
+    ]
+  },
+  {
+    "name": "sekolah",
+    "trans": [
+      "名. 学校；动. 上学"
+    ]
+  },
+  {
+    "name": "universitas",
+    "trans": [
+      "名. 大学"
+    ]
+  },
+  {
+    "name": "kelas",
+    "trans": [
+      "名. 班级；课；教室"
+    ]
+  },
+  {
+    "name": "pelajaran",
+    "trans": [
+      "名. 功课，课程"
+    ]
+  },
+  {
+    "name": "PR",
+    "trans": [
+      "名. 家庭作业"
+    ]
+  },
+  {
+    "name": "tugas",
+    "trans": [
+      "名. 任务，作业"
+    ]
+  },
+  {
+    "name": "ujian",
+    "trans": [
+      "名. 考试"
+    ]
+  },
+  {
+    "name": "nilai",
+    "trans": [
+      "名. 分数；价值"
+    ]
+  },
+  {
+    "name": "kesalahan",
+    "trans": [
+      "名. 错误"
+    ]
+  },
+  {
+    "name": "contoh",
+    "trans": [
+      "名. 例子"
+    ]
+  },
+  {
+    "name": "kata",
+    "trans": [
+      "名. 单词；话"
+    ]
+  },
+  {
+    "name": "kalimat",
+    "trans": [
+      "名. 句子"
+    ]
+  },
+  {
+    "name": "arti",
+    "trans": [
+      "名. 意思"
+    ]
+  },
+  {
+    "name": "huruf",
+    "trans": [
+      "名. 字母"
+    ]
+  },
+  {
+    "name": "tata bahasa",
+    "trans": [
+      "名. 语法"
+    ]
+  },
+  {
+    "name": "kamus",
+    "trans": [
+      "名. 词典"
+    ]
+  },
+  {
+    "name": "buku",
+    "trans": [
+      "名. 书"
+    ]
+  },
+  {
+    "name": "buku tulis",
+    "trans": [
+      "名. 练习本"
+    ]
+  },
+  {
+    "name": "pena",
+    "trans": [
+      "名. 钢笔，圆珠笔"
+    ]
+  },
+  {
+    "name": "pensil",
+    "trans": [
+      "名. 铅笔"
+    ]
+  },
+  {
+    "name": "kertas",
+    "trans": [
+      "名. 纸"
+    ]
+  },
+  {
+    "name": "papan tulis",
+    "trans": [
+      "名. 黑板"
+    ]
+  },
+  {
+    "name": "cerita",
+    "trans": [
+      "名. 故事"
+    ]
+  },
+  {
+    "name": "sejarah",
+    "trans": [
+      "名. 历史"
+    ]
+  },
+  {
+    "name": "matematika",
+    "trans": [
+      "名. 数学"
+    ]
+  },
+  {
+    "name": "ilmu",
+    "trans": [
+      "名. 学问，学科"
+    ]
+  },
+  {
+    "name": "belajar",
+    "trans": [
+      "动. 学习"
+    ]
+  },
+  {
+    "name": "mengajar",
+    "trans": [
+      "动. 教"
+    ]
+  },
+  {
+    "name": "kuliah",
+    "trans": [
+      "动. 上大学；名. 大学的课"
+    ]
+  },
+  {
+    "name": "lulus",
+    "trans": [
+      "动. 毕业；及格"
+    ]
+  },
+  {
+    "name": "membaca",
+    "trans": [
+      "动. 读"
+    ]
+  },
+  {
+    "name": "menulis",
+    "trans": [
+      "动. 写"
+    ]
+  },
+  {
+    "name": "mendengar",
+    "trans": [
+      "动. 听见"
+    ]
+  },
+  {
+    "name": "mendengarkan",
+    "trans": [
+      "动. 听（专心地）"
+    ]
+  },
+  {
+    "name": "melihat",
+    "trans": [
+      "动. 看见，看"
+    ]
+  },
+  {
+    "name": "menonton",
+    "trans": [
+      "动. 观看（节目、比赛）"
+    ]
+  },
+  {
+    "name": "bertanya",
+    "trans": [
+      "动. 提问"
+    ]
+  },
+  {
+    "name": "pertanyaan",
+    "trans": [
+      "名. 问题"
+    ]
+  },
+  {
+    "name": "menjawab",
+    "trans": [
+      "动. 回答"
+    ]
+  },
+  {
+    "name": "jawaban",
+    "trans": [
+      "名. 回答，答案"
+    ]
+  },
+  {
+    "name": "menjelaskan",
+    "trans": [
+      "动. 解释"
+    ]
+  },
+  {
+    "name": "mengerti",
+    "trans": [
+      "动. 明白，懂"
+    ]
+  },
+  {
+    "name": "berpikir",
+    "trans": [
+      "动. 思考"
+    ]
+  },
+  {
+    "name": "percaya",
+    "trans": [
+      "动. 相信"
+    ]
+  },
+  {
+    "name": "ingat",
+    "trans": [
+      "动. 记得"
+    ]
+  },
+  {
+    "name": "lupa",
+    "trans": [
+      "动. 忘记"
+    ]
+  },
+  {
+    "name": "memilih",
+    "trans": [
+      "动. 选择"
+    ]
+  },
+  {
+    "name": "memutuskan",
+    "trans": [
+      "动. 决定"
+    ]
+  },
+  {
+    "name": "mulai",
+    "trans": [
+      "动. 开始"
+    ]
+  },
+  {
+    "name": "selesai",
+    "trans": [
+      "动. 结束，完成"
+    ]
+  },
+  {
+    "name": "bicara",
+    "trans": [
+      "动. 说话"
+    ]
+  },
+  {
+    "name": "berbicara",
+    "trans": [
+      "动. 说话，讲（语言）"
+    ]
+  },
+  {
+    "name": "berkata",
+    "trans": [
+      "动. 说（引出原话）"
+    ]
+  },
+  {
+    "name": "mengatakan",
+    "trans": [
+      "动. 说（某事）"
+    ]
+  },
+  {
+    "name": "bilang",
+    "trans": [
+      "动. 说（口语）"
+    ]
+  },
+  {
+    "name": "bercerita",
+    "trans": [
+      "动. 讲故事，讲述"
+    ]
+  },
+  {
+    "name": "berteriak",
+    "trans": [
+      "动. 喊叫"
+    ]
+  },
+  {
+    "name": "mengobrol",
+    "trans": [
+      "动. 聊天"
+    ]
+  },
+  {
+    "name": "menelepon",
+    "trans": [
+      "动. 打电话"
+    ]
+  },
+  {
+    "name": "memanggil",
+    "trans": [
+      "动. 叫，呼唤"
+    ]
+  },
+  {
+    "name": "diam",
+    "trans": [
+      "动. 不作声；不动"
+    ]
+  },
+  {
+    "name": "kebenaran",
+    "trans": [
+      "名. 真相"
+    ]
+  },
+  {
+    "name": "bohong",
+    "trans": [
+      "动. 说谎"
+    ]
+  },
+  {
+    "name": "ide",
+    "trans": [
+      "名. 主意"
+    ]
+  },
+  {
+    "name": "masalah",
+    "trans": [
+      "名. 问题，麻烦"
+    ]
+  },
+  {
+    "name": "cara",
+    "trans": [
+      "名. 方法"
+    ]
+  },
+  {
+    "name": "hal",
+    "trans": [
+      "名. 事情"
+    ]
+  },
+  {
+    "name": "barang",
+    "trans": [
+      "名. 东西，货物"
+    ]
+  },
+  {
+    "name": "bagian",
+    "trans": [
+      "名. 部分"
+    ]
+  },
+  {
+    "name": "jenis",
+    "trans": [
+      "名. 种类"
+    ]
+  },
+  {
+    "name": "kelompok",
+    "trans": [
+      "名. 小组，群体"
+    ]
+  },
+  {
+    "name": "kali",
+    "trans": [
+      "量. 次"
+    ]
+  },
+  {
+    "name": "alasan",
+    "trans": [
+      "名. 理由，借口"
+    ]
+  },
+  {
+    "name": "kesempatan",
+    "trans": [
+      "名. 机会"
+    ]
+  },
+  {
+    "name": "rencana",
+    "trans": [
+      "名. 计划"
+    ]
+  },
+  {
+    "name": "keputusan",
+    "trans": [
+      "名. 决定"
+    ]
+  },
+  {
+    "name": "hasil",
+    "trans": [
+      "名. 结果"
+    ]
+  },
+  {
+    "name": "pengalaman",
+    "trans": [
+      "名. 经验，经历"
+    ]
+  },
+  {
+    "name": "bahan",
+    "trans": [
+      "名. 材料"
+    ]
+  },
+  {
+    "name": "bentuk",
+    "trans": [
+      "名. 形状；形式"
+    ]
+  },
+  {
+    "name": "awal",
+    "trans": [
+      "名. 开头"
+    ]
+  },
+  {
+    "name": "akhir",
+    "trans": [
+      "名. 末尾，结束"
+    ]
+  },
+  {
+    "name": "pendapat",
+    "trans": [
+      "名. 意见，看法"
+    ]
+  },
+  {
+    "name": "alam",
+    "trans": [
+      "名. 大自然"
+    ]
+  },
+  {
+    "name": "laut",
+    "trans": [
+      "名. 海"
+    ]
+  },
+  {
+    "name": "pantai",
+    "trans": [
+      "名. 海滩"
+    ]
+  },
+  {
+    "name": "pulau",
+    "trans": [
+      "名. 岛"
+    ]
+  },
+  {
+    "name": "gunung",
+    "trans": [
+      "名. 山"
+    ]
+  },
+  {
+    "name": "gunung api",
+    "trans": [
+      "名. 火山"
+    ]
+  },
+  {
+    "name": "danau",
+    "trans": [
+      "名. 湖"
+    ]
+  },
+  {
+    "name": "sungai",
+    "trans": [
+      "名. 河"
+    ]
+  },
+  {
+    "name": "hutan",
+    "trans": [
+      "名. 森林"
+    ]
+  },
+  {
+    "name": "sawah",
+    "trans": [
+      "名. 稻田"
+    ]
+  },
+  {
+    "name": "langit",
+    "trans": [
+      "名. 天空"
+    ]
+  },
+  {
+    "name": "matahari",
+    "trans": [
+      "名. 太阳"
+    ]
+  },
+  {
+    "name": "bintang",
+    "trans": [
+      "名. 星星；明星"
+    ]
+  },
+  {
+    "name": "bumi",
+    "trans": [
+      "名. 地球"
+    ]
+  },
+  {
+    "name": "tanah",
+    "trans": [
+      "名. 土地，泥土"
+    ]
+  },
+  {
+    "name": "dunia",
+    "trans": [
+      "名. 世界"
+    ]
+  },
+  {
+    "name": "udara",
+    "trans": [
+      "名. 空气"
+    ]
+  },
+  {
+    "name": "api",
+    "trans": [
+      "名. 火"
+    ]
+  },
+  {
+    "name": "batu",
+    "trans": [
+      "名. 石头"
+    ]
+  },
+  {
+    "name": "pasir",
+    "trans": [
+      "名. 沙子"
+    ]
+  },
+  {
+    "name": "pohon",
+    "trans": [
+      "名. 树"
+    ]
+  },
+  {
+    "name": "bunga",
+    "trans": [
+      "名. 花；利息"
+    ]
+  },
+  {
+    "name": "daun",
+    "trans": [
+      "名. 叶子"
+    ]
+  },
+  {
+    "name": "rumput",
+    "trans": [
+      "名. 草"
+    ]
+  },
+  {
+    "name": "hujan",
+    "trans": [
+      "名. 雨；动. 下雨"
+    ]
+  },
+  {
+    "name": "angin",
+    "trans": [
+      "名. 风"
+    ]
+  },
+  {
+    "name": "awan",
+    "trans": [
+      "名. 云"
+    ]
+  },
+  {
+    "name": "cuaca",
+    "trans": [
+      "名. 天气"
+    ]
+  },
+  {
+    "name": "banjir",
+    "trans": [
+      "名. 洪水"
+    ]
+  },
+  {
+    "name": "gempa bumi",
+    "trans": [
+      "名. 地震"
+    ]
+  },
+  {
+    "name": "derajat",
+    "trans": [
+      "名. 度"
+    ]
+  },
+  {
+    "name": "utara",
+    "trans": [
+      "名. 北方"
+    ]
+  },
+  {
+    "name": "selatan",
+    "trans": [
+      "名. 南方"
+    ]
+  },
+  {
+    "name": "timur",
+    "trans": [
+      "名. 东方"
+    ]
+  },
+  {
+    "name": "barat",
+    "trans": [
+      "名. 西方"
+    ]
+  },
+  {
+    "name": "binatang",
+    "trans": [
+      "名. 动物"
+    ]
+  },
+  {
+    "name": "hewan",
+    "trans": [
+      "名. 动物（较正式）"
+    ]
+  },
+  {
+    "name": "anjing",
+    "trans": [
+      "名. 狗"
+    ]
+  },
+  {
+    "name": "kucing",
+    "trans": [
+      "名. 猫"
+    ]
+  },
+  {
+    "name": "burung",
+    "trans": [
+      "名. 鸟"
+    ]
+  },
+  {
+    "name": "kuda",
+    "trans": [
+      "名. 马"
+    ]
+  },
+  {
+    "name": "kerbau",
+    "trans": [
+      "名. 水牛"
+    ]
+  },
+  {
+    "name": "kelinci",
+    "trans": [
+      "名. 兔子"
+    ]
+  },
+  {
+    "name": "tikus",
+    "trans": [
+      "名. 老鼠"
+    ]
+  },
+  {
+    "name": "monyet",
+    "trans": [
+      "名. 猴子"
+    ]
+  },
+  {
+    "name": "gajah",
+    "trans": [
+      "名. 大象"
+    ]
+  },
+  {
+    "name": "harimau",
+    "trans": [
+      "名. 老虎"
+    ]
+  },
+  {
+    "name": "ular",
+    "trans": [
+      "名. 蛇"
+    ]
+  },
+  {
+    "name": "nyamuk",
+    "trans": [
+      "名. 蚊子"
+    ]
+  },
+  {
+    "name": "kupu-kupu",
+    "trans": [
+      "名. 蝴蝶"
+    ]
+  },
+  {
+    "name": "semut",
+    "trans": [
+      "名. 蚂蚁"
+    ]
+  },
+  {
+    "name": "telepon",
+    "trans": [
+      "名. 电话"
+    ]
+  },
+  {
+    "name": "ponsel",
+    "trans": [
+      "名. 手机"
+    ]
+  },
+  {
+    "name": "komputer",
+    "trans": [
+      "名. 电脑"
+    ]
+  },
+  {
+    "name": "layar",
+    "trans": [
+      "名. 屏幕；帆"
+    ]
+  },
+  {
+    "name": "papan ketik",
+    "trans": [
+      "名. 键盘"
+    ]
+  },
+  {
+    "name": "internet",
+    "trans": [
+      "名. 互联网"
+    ]
+  },
+  {
+    "name": "situs",
+    "trans": [
+      "名. 网站"
+    ]
+  },
+  {
+    "name": "kata sandi",
+    "trans": [
+      "名. 密码"
+    ]
+  },
+  {
+    "name": "pesan",
+    "trans": [
+      "名. 消息，留言；动. 点，订"
+    ]
+  },
+  {
+    "name": "surat",
+    "trans": [
+      "名. 信"
+    ]
+  },
+  {
+    "name": "foto",
+    "trans": [
+      "名. 照片"
+    ]
+  },
+  {
+    "name": "kamera",
+    "trans": [
+      "名. 照相机"
+    ]
+  },
+  {
+    "name": "baterai",
+    "trans": [
+      "名. 电池"
+    ]
+  },
+  {
+    "name": "listrik",
+    "trans": [
+      "名. 电"
+    ]
+  },
+  {
+    "name": "mesin",
+    "trans": [
+      "名. 机器，发动机"
+    ]
+  },
+  {
+    "name": "informasi",
+    "trans": [
+      "名. 信息"
+    ]
+  },
+  {
+    "name": "berita",
+    "trans": [
+      "名. 新闻，消息"
+    ]
+  },
+  {
+    "name": "kabar",
+    "trans": [
+      "名. 消息，近况"
+    ]
+  },
+  {
+    "name": "koran",
+    "trans": [
+      "名. 报纸"
+    ]
+  },
+  {
+    "name": "majalah",
+    "trans": [
+      "名. 杂志"
+    ]
+  },
+  {
+    "name": "televisi",
+    "trans": [
+      "名. 电视"
+    ]
+  },
+  {
+    "name": "mengirim",
+    "trans": [
+      "动. 寄，发送"
+    ]
+  },
+  {
+    "name": "menerima",
+    "trans": [
+      "动. 收到；接受"
+    ]
+  },
+  {
+    "name": "menggunakan",
+    "trans": [
+      "动. 使用"
+    ]
+  },
+  {
+    "name": "menunggu",
+    "trans": [
+      "动. 等待"
+    ]
+  },
+  {
+    "name": "mencari",
+    "trans": [
+      "动. 寻找"
+    ]
+  },
+  {
+    "name": "menemukan",
+    "trans": [
+      "动. 找到，发现"
+    ]
+  },
+  {
+    "name": "mengundang",
+    "trans": [
+      "动. 邀请"
+    ]
+  },
+  {
+    "name": "undangan",
+    "trans": [
+      "名. 邀请，请柬"
+    ]
+  },
+  {
+    "name": "janji",
+    "trans": [
+      "名. 约定，承诺；动. 答应"
+    ]
+  },
+  {
+    "name": "musik",
+    "trans": [
+      "名. 音乐"
+    ]
+  },
+  {
+    "name": "lagu",
+    "trans": [
+      "名. 歌曲"
+    ]
+  },
+  {
+    "name": "menyanyi",
+    "trans": [
+      "动. 唱歌"
+    ]
+  },
+  {
+    "name": "menari",
+    "trans": [
+      "动. 跳舞"
+    ]
+  },
+  {
+    "name": "bermain",
+    "trans": [
+      "动. 玩；打（球）；演奏"
+    ]
+  },
+  {
+    "name": "gitar",
+    "trans": [
+      "名. 吉他"
+    ]
+  },
+  {
+    "name": "film",
+    "trans": [
+      "名. 电影"
+    ]
+  },
+  {
+    "name": "gambar",
+    "trans": [
+      "名. 图画，图片"
+    ]
+  },
+  {
+    "name": "menggambar",
+    "trans": [
+      "动. 画画"
+    ]
+  },
+  {
+    "name": "wayang",
+    "trans": [
+      "名. 哇扬戏（皮影、木偶）"
+    ]
+  },
+  {
+    "name": "olahraga",
+    "trans": [
+      "名. 运动"
+    ]
+  },
+  {
+    "name": "sepak bola",
+    "trans": [
+      "名. 足球"
+    ]
+  },
+  {
+    "name": "bulu tangkis",
+    "trans": [
+      "名. 羽毛球"
+    ]
+  },
+  {
+    "name": "bola",
+    "trans": [
+      "名. 球"
+    ]
+  },
+  {
+    "name": "pertandingan",
+    "trans": [
+      "名. 比赛"
+    ]
+  },
+  {
+    "name": "tim",
+    "trans": [
+      "名. 队"
+    ]
+  },
+  {
+    "name": "pemain",
+    "trans": [
+      "名. 球员；演员"
+    ]
+  },
+  {
+    "name": "permainan",
+    "trans": [
+      "名. 游戏"
+    ]
+  },
+  {
+    "name": "menang",
+    "trans": [
+      "动. 赢"
+    ]
+  },
+  {
+    "name": "kalah",
+    "trans": [
+      "动. 输"
+    ]
+  },
+  {
+    "name": "berenang",
+    "trans": [
+      "动. 游泳"
+    ]
+  },
+  {
+    "name": "hadiah",
+    "trans": [
+      "名. 礼物；奖品"
+    ]
+  },
+  {
+    "name": "pesta",
+    "trans": [
+      "名. 聚会"
+    ]
+  },
+  {
+    "name": "selamat",
+    "trans": [
+      "感. 祝贺；形. 平安的"
+    ]
+  },
+  {
+    "name": "keberuntungan",
+    "trans": [
+      "名. 运气"
+    ]
+  },
+  {
+    "name": "oleh-oleh",
+    "trans": [
+      "名. 特产，伴手礼"
+    ]
+  },
+  {
+    "name": "agama",
+    "trans": [
+      "名. 宗教"
+    ]
+  },
+  {
+    "name": "Islam",
+    "trans": [
+      "名. 伊斯兰教"
+    ]
+  },
+  {
+    "name": "berdoa",
+    "trans": [
+      "动. 祈祷"
+    ]
+  },
+  {
+    "name": "puasa",
+    "trans": [
+      "名. 斋戒；动. 守斋"
+    ]
+  },
+  {
+    "name": "budaya",
+    "trans": [
+      "名. 文化"
+    ]
+  },
+  {
+    "name": "adat",
+    "trans": [
+      "名. 习俗"
+    ]
+  },
+  {
+    "name": "presiden",
+    "trans": [
+      "名. 总统"
+    ]
+  },
+  {
+    "name": "pemerintah",
+    "trans": [
+      "名. 政府"
+    ]
+  },
+  {
+    "name": "hukum",
+    "trans": [
+      "名. 法律"
+    ]
+  },
+  {
+    "name": "masyarakat",
+    "trans": [
+      "名. 社会，民众"
+    ]
+  },
+  {
+    "name": "perang",
+    "trans": [
+      "名. 战争"
+    ]
+  },
+  {
+    "name": "damai",
+    "trans": [
+      "形. 和平的"
+    ]
+  },
+  {
+    "name": "merdeka",
+    "trans": [
+      "形. 独立的"
+    ]
+  },
+  {
+    "name": "ibu kota",
+    "trans": [
+      "名. 首都"
+    ]
+  },
+  {
+    "name": "kecelakaan",
+    "trans": [
+      "名. 事故"
+    ]
+  },
+  {
+    "name": "hati-hati",
+    "trans": [
+      "动. 小心"
+    ]
+  },
+  {
+    "name": "awas",
+    "trans": [
+      "感. 当心"
+    ]
+  },
+  {
+    "name": "pencuri",
+    "trans": [
+      "名. 小偷"
+    ]
+  },
+  {
+    "name": "mencuri",
+    "trans": [
+      "动. 偷"
+    ]
+  },
+  {
+    "name": "memberi",
+    "trans": [
+      "动. 给"
+    ]
+  },
+  {
+    "name": "mengambil",
+    "trans": [
+      "动. 拿，取"
+    ]
+  },
+  {
+    "name": "menaruh",
+    "trans": [
+      "动. 放"
+    ]
+  },
+  {
+    "name": "menyimpan",
+    "trans": [
+      "动. 保存，收好"
+    ]
+  },
+  {
+    "name": "memegang",
+    "trans": [
+      "动. 拿着，握住"
+    ]
+  },
+  {
+    "name": "meninggalkan",
+    "trans": [
+      "动. 离开；留下"
+    ]
+  },
+  {
+    "name": "menjadi",
+    "trans": [
+      "动. 成为"
+    ]
+  },
+  {
+    "name": "terjadi",
+    "trans": [
+      "动. 发生"
+    ]
+  },
+  {
+    "name": "jatuh",
+    "trans": [
+      "动. 掉下，摔倒"
+    ]
+  },
+  {
+    "name": "memperbaiki",
+    "trans": [
+      "动. 修理"
+    ]
+  },
+  {
+    "name": "memotong",
+    "trans": [
+      "动. 切，剪"
+    ]
+  },
+  {
+    "name": "mengganti",
+    "trans": [
+      "动. 更换"
+    ]
+  },
+  {
+    "name": "berubah",
+    "trans": [
+      "动. 改变"
+    ]
+  },
+  {
+    "name": "menolong",
+    "trans": [
+      "动. 救助，帮忙"
+    ]
+  },
+  {
+    "name": "menyetir",
+    "trans": [
+      "动. 开车"
+    ]
+  },
+  {
+    "name": "mengikuti",
+    "trans": [
+      "动. 跟随；参加"
+    ]
+  },
+  {
+    "name": "ikut",
+    "trans": [
+      "动. 一起去，参加"
+    ]
+  },
+  {
+    "name": "mengajak",
+    "trans": [
+      "动. 约，叫上"
+    ]
+  },
+  {
+    "name": "meminjam",
+    "trans": [
+      "动. 借（入）"
+    ]
+  },
+  {
+    "name": "meminjamkan",
+    "trans": [
+      "动. 借给"
+    ]
+  },
+  {
+    "name": "minta",
+    "trans": [
+      "动. 请求，要"
+    ]
+  },
+  {
+    "name": "meminta",
+    "trans": [
+      "动. 请求（较正式）"
+    ]
+  },
+  {
+    "name": "menyuruh",
+    "trans": [
+      "动. 吩咐，叫（人做）"
+    ]
+  },
+  {
+    "name": "melakukan",
+    "trans": [
+      "动. 做，进行"
+    ]
+  },
+  {
+    "name": "membuat",
+    "trans": [
+      "动. 做，制作"
+    ]
+  },
+  {
+    "name": "kerja",
+    "trans": [
+      "动. 工作（口语）；名. 工作"
+    ]
+  },
+  {
+    "name": "butuh",
+    "trans": [
+      "动. 需要（口语）"
+    ]
+  },
+  {
+    "name": "hilang",
+    "trans": [
+      "形. 丢失的，不见的"
+    ]
+  },
+  {
+    "name": "merokok",
+    "trans": [
+      "动. 抽烟"
+    ]
+  },
+  {
+    "name": "dilarang",
+    "trans": [
+      "动. 禁止"
+    ]
+  },
+  {
+    "name": "terbang",
+    "trans": [
+      "动. 飞"
+    ]
+  },
+  {
+    "name": "menikmati",
+    "trans": [
+      "动. 享受"
+    ]
+  },
+  {
+    "name": "siap-siap",
+    "trans": [
+      "动. 做准备"
+    ]
+  },
+  {
+    "name": "ayo",
+    "trans": [
+      "感. 来吧，走吧"
+    ]
+  },
+  {
+    "name": "seperti",
+    "trans": [
+      "介. 像，如同"
+    ]
+  },
+  {
+    "name": "oleh",
+    "trans": [
+      "介. 被，由"
+    ]
+  },
+  {
+    "name": "kepada",
+    "trans": [
+      "介. 对，给（人）"
+    ]
+  },
+  {
+    "name": "menurut",
+    "trans": [
+      "介. 根据，按照……的看法"
+    ]
+  },
+  {
+    "name": "selain",
+    "trans": [
+      "介. 除了"
+    ]
+  },
+  {
+    "name": "sekitar",
+    "trans": [
+      "介. 大约；名. 周围"
+    ]
+  },
+  {
+    "name": "meskipun",
+    "trans": [
+      "连. 虽然"
+    ]
+  },
+  {
+    "name": "supaya",
+    "trans": [
+      "连. 以便，为了"
+    ]
+  },
+  {
+    "name": "agar",
+    "trans": [
+      "连. 以便（较正式）"
+    ]
+  },
+  {
+    "name": "sambil",
+    "trans": [
+      "连. 一边……一边"
+    ]
+  },
+  {
+    "name": "lalu",
+    "trans": [
+      "连. 然后；形. 过去的"
+    ]
+  },
+  {
+    "name": "kemudian",
+    "trans": [
+      "连. 随后，然后"
+    ]
+  },
+  {
+    "name": "jika",
+    "trans": [
+      "连. 如果（正式）"
+    ]
+  },
+  {
+    "name": "daripada",
+    "trans": [
+      "介. 比，与其"
+    ]
+  },
+  {
+    "name": "bahkan",
+    "trans": [
+      "副. 甚至"
+    ]
+  },
+  {
+    "name": "memang",
+    "trans": [
+      "副. 确实"
+    ]
+  },
+  {
+    "name": "sebenarnya",
+    "trans": [
+      "副. 其实"
+    ]
+  },
+  {
+    "name": "akhirnya",
+    "trans": [
+      "副. 终于"
+    ]
+  },
+  {
+    "name": "tiba-tiba",
+    "trans": [
+      "副. 突然"
+    ]
+  },
+  {
+    "name": "sebentar",
+    "trans": [
+      "副. 一会儿"
+    ]
+  },
+  {
+    "name": "langsung",
+    "trans": [
+      "副. 直接，立刻"
+    ]
+  },
+  {
+    "name": "sebagai",
+    "trans": [
+      "介. 作为"
+    ]
+  },
+  {
+    "name": "seseorang",
+    "trans": [
+      "代. 某人"
+    ]
+  },
+  {
+    "name": "sesuatu",
+    "trans": [
+      "代. 某事，某物"
+    ]
+  },
+  {
+    "name": "seluruh",
+    "trans": [
+      "形. 整个的"
+    ]
+  },
+  {
+    "name": "tetap",
+    "trans": [
+      "副. 仍然；形. 固定的"
+    ]
+  },
+  {
+    "name": "terus",
+    "trans": [
+      "副. 一直，不断；直走"
+    ]
+  },
+  {
+    "name": "tepat",
+    "trans": [
+      "形. 准确的；副. 正好"
+    ]
+  },
+  {
+    "name": "terakhir",
+    "trans": [
+      "形. 最后的"
+    ]
+  },
+  {
+    "name": "kehidupan",
+    "trans": [
+      "名. 生活"
+    ]
+  },
+  {
+    "name": "manusia",
+    "trans": [
+      "名. 人类"
+    ]
+  },
+  {
+    "name": "kawan",
+    "trans": [
+      "名. 朋友，伙伴"
+    ]
+  },
+  {
+    "name": "setuju",
+    "trans": [
+      "动. 同意"
+    ]
+  },
+  {
+    "name": "paham",
+    "trans": [
+      "动. 明白"
+    ]
+  },
+  {
+    "name": "yakin",
+    "trans": [
+      "形. 确信的"
+    ]
+  },
+  {
+    "name": "memiliki",
+    "trans": [
+      "动. 拥有（较正式）"
+    ]
+  },
+  {
+    "name": "mendapat",
+    "trans": [
+      "动. 得到"
+    ]
+  },
+  {
+    "name": "menjaga",
+    "trans": [
+      "动. 照看，守护"
+    ]
+  },
+  {
+    "name": "hubungan",
+    "trans": [
+      "名. 关系"
+    ]
+  },
+  {
+    "name": "rahasia",
+    "trans": [
+      "名. 秘密"
+    ]
+  }
+]
