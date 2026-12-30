@@ -161,8 +161,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   /** A finished word that was hidden stays with its meaning for a moment. This goes on from it. */
   const goOnRef = useRef<() => void>()
   const goOnTimerRef = useRef(0)
-  /** Whether the next letter goes on, and is the first one of the next word. A user who listens has to hear that one first. */
-  const canTypeOnRef = useRef(false)
+  /** The first letter of the next word, when a letter goes on to it. A user who listens has to hear that word first. */
+  const firstOfNextRef = useRef<string>()
   const takeGoOn = () => {
     window.clearTimeout(goOnTimerRef.current)
     const goOn = goOnRef.current
@@ -299,7 +299,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
       goOn()
       showNext()
     }
-    canTypeOnRef.current = !isListening && (isLoop || !isLast)
+    const next = isLoop ? attempt.word : words[place + 1]
+    firstOfNextRef.current = isListening ? undefined : next?.name[0].toLowerCase()
     goOnTimerRef.current = window.setTimeout(settle, ANSWER_PAUSE)
   }
 
@@ -322,7 +323,12 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     if (isStartTouchRef.current) return
     const attempt = attemptRef.current
     if (!attempt) return
-    if (press.letter && goOnRef.current && canTypeOnRef.current && !attempt.typing.isEndAgain(press.letter, now)) {
+    if (
+      press.letter &&
+      goOnRef.current &&
+      firstOfNextRef.current &&
+      (press.letter === firstOfNextRef.current || !attempt.typing.isEndAgain(press.letter, now))
+    ) {
       settle()
       onPress(press, now)
       return

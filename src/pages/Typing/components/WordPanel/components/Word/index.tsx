@@ -566,6 +566,10 @@ export default function WordComponent({
     startLetterRef.current = undefined
   }, [word])
 
+  /** Whether a letter ends the time that the finished word is on show. A user who listens has to hear the next word first. */
+  const canTypeOn = isNotationHidden && !isListening && !ownPauseConfig.isOpen && (willRepeat || wordIndex < words.length - 1)
+  const isFirstOfNext = (letter: string) => (willRepeat ? word : words[wordIndex + 1])?.name[0].toLowerCase() === letter.toLowerCase()
+
   const typeLetter = useStableCallback((action: WordUpdateAction) => {
     if (action.type === 'add') {
       const now = Date.now()
@@ -584,7 +588,7 @@ export default function WordComponent({
       action.type === 'add' &&
       action.value.toLowerCase() === spareAtEndRef.current.key &&
       Date.now() - spareAtEndRef.current.time < SPARE_KEY_TIME &&
-      (wordState.isFinished || (wordState.inputWord.length === 0 && !isNextLetter(action.value)))
+      (wordState.isFinished ? !(canTypeOn && isFirstOfNext(action.value)) : wordState.inputWord.length === 0 && !isNextLetter(action.value))
     ) {
       spareAtEndRef.current = { key: '', time: 0 }
       if (wordState.isFinished) {
@@ -594,17 +598,8 @@ export default function WordComponent({
       }
       return
     }
-    // Who types on does not wait. The letter is the first one of the next word, which has not been read yet by a user who listens.
-    if (
-      action.type === 'add' &&
-      action.value !== ' ' &&
-      wordState.isFinished &&
-      isNotationHidden &&
-      !isListening &&
-      !ownPauseConfig.isOpen &&
-      (willRepeat || wordIndex < words.length - 1) &&
-      finishPauseRef.current
-    ) {
+    // Who types on does not wait. The letter is the first one of the next word.
+    if (action.type === 'add' && action.value !== ' ' && wordState.isFinished && canTypeOn && finishPauseRef.current) {
       flushSync(finishPauseRef.current)
       typeLetterRef.current?.(action)
       return

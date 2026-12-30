@@ -12,6 +12,7 @@ const DICTATION = { wordDictationConfig: { isOpen: true, type: 'hideAll', openBy
 /** The tables of kana have no meanings. */
 const KANA = { name: 'aiueo', trans: [], notation: 'あいうえお' }
 const BOOK = { name: 'hon', trans: ['书'], notation: '本(ほん)' }
+const CAT = { name: 'neko', trans: ['猫'], notation: '猫(ねこ)' }
 const TAPE = { name: 'teepu', trans: ['磁带'], notation: 'テープ' }
 
 async function openJapanese(page: Page, words: object[], storage: Record<string, unknown> = {}) {
@@ -110,6 +111,18 @@ test.describe('on a phone', () => {
       ['teepu', 0],
       ['teepu', 0],
     ])
+  })
+
+  test('the n of the next word is not taken for the second one of ん', async ({ page }) => {
+    await openPhone(page, [BOOK, CAT], DICTATION)
+    await expect(page.getByTestId('phone-word')).toHaveText('___')
+    await touchKeys(page, 'honneko')
+    await expect
+      .poll(() => readTable(page, 'wordRecords'))
+      .toMatchObject([
+        { word: 'hon', wrongCount: 0 },
+        { word: 'neko', wrongCount: 0 },
+      ])
   })
 
   test('kana without a meaning are what a dictation asks for, and stay hidden from a user who listens', async ({ page }) => {
@@ -260,6 +273,20 @@ test('on a computer, who types on after a word does not wait, and no letter is l
   expect(
     (await readTable<{ word: string; wrongCount: number }>(page, 'wordRecords')).map(({ word, wrongCount }) => [word, wrongCount]),
   ).toEqual(['hon', 'hon', 'hana', 'hana', 'teepu', 'teepu'].map((word) => [word, 0]))
+})
+
+test('on a computer, the n of the next word is not taken for the second one of ん', async ({ page }) => {
+  await openJapanese(page, [BOOK, CAT], DICTATION)
+  await expect(page.getByText('按任意键开始')).toBeVisible()
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
+  await page.keyboard.type('honneko', { delay: 60 })
+  await expect
+    .poll(() => readTable(page, 'wordRecords'))
+    .toMatchObject([
+      { word: 'hon', wrongCount: 0 },
+      { word: 'neko', wrongCount: 0 },
+    ])
 })
 
 test('on a computer, kana without a meaning are what a dictation asks for', async ({ page }) => {
