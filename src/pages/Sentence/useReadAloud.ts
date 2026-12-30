@@ -1,6 +1,7 @@
 import { pronunciationConfigAtom } from '@/store'
 import { sentenceConfigAtom } from '@/store/sentenceAtom'
-import { readSentence, readWord, setIsWordChosen, stopReading, stopSentence, unloadSounds } from '@/utils/sentenceVoice'
+import type { LanguageType } from '@/typings'
+import { readSentence, readWord, setIsWordChosen, setVoiceLanguage, stopReading, stopSentence, unloadSounds } from '@/utils/sentenceVoice'
 import { preloadWords, unlockWordSounds } from '@/utils/wordSounds'
 import { useAtomValue } from 'jotai'
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef } from 'react'
@@ -29,7 +30,7 @@ let hasPressed = false
 const hasBeenActive = () =>
   (navigator as Navigator & { userActivation?: { hasBeenActive: boolean } }).userActivation?.hasBeenActive ?? hasPressed
 
-export function useReadAloud(): ReadAloud {
+export function useReadAloud(language: LanguageType = 'en'): ReadAloud {
   const { type, volume, rate } = useAtomValue(pronunciationConfigAtom)
   const configRef = useRef({ volume, rate, isBritish: type === 'uk' })
   configRef.current = { volume, rate, isBritish: type === 'uk' }
@@ -39,6 +40,7 @@ export function useReadAloud(): ReadAloud {
 
   const isWordChosen = useAtomValue(sentenceConfigAtom).readBy === 'word'
   // Before the practice reads its first sentence.
+  useLayoutEffect(() => setVoiceLanguage(language), [language])
   useLayoutEffect(() => setIsWordChosen(isWordChosen), [isWordChosen])
 
   // Another accent has other sounds.

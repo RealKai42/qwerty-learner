@@ -123,7 +123,7 @@ docker compose up -d
 
 ### 辞書 & カスタム辞書のインポート
 
-**700 種類以上・70 万語以上**の辞書を内蔵。中国の小中高校の教科書、CET-4 / CET-6、大学院入試から IELTS、TOEFL、GRE まで、プログラマー向けの単語や各種言語の API、日本語（五十音、N1〜N5 など）、ドイツ語、韓国語などもあります。
+**700 種類以上・70 万語以上**の辞書を内蔵。中国の小中高校の教科書、CET-4 / CET-6、大学院入試から IELTS、TOEFL、GRE まで、プログラマー向けの単語や各種言語の API、日本語（五十音、N1〜N5 など）、ドイツ語、韓国語、フランス語、スペイン語などもあります。
 
 ほしい辞書がないときは、テキストの貼り付けや Excel / CSV / TXT / Markdown ファイルのドラッグ＆ドロップで、自分の辞書をインポートできます。辞書の貢献も大歓迎です。
 
@@ -223,14 +223,14 @@ macOS ユーザーの場合、[install.sh](../scripts/install.sh) スクリプ�
 
 現在 **700+ 辞書・70 万+ 語**を収録しています：
 
-| カテゴリ             | 収録内容                                                                                                                                          |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **小中高校教材**     | 中国の小中高校向け新旧主要教科書シリーズ、高校入試・大学入試向けコア語彙                                                                          |
-| **大学・大学院試験** | CET-4 / CET-6、大学院入試（考研）、TEM-4 / TEM-8、PETS、大学英語教材                                                                              |
-| **国際試験**         | IELTS、TOEFL、GRE、GMAT、SAT / ACT、PTE、KET / PET / FCE、CEFR C1/C2、BEC / TOEIC、Duolingo                                                       |
-| **日常・専門英語**   | 頻出単語（COCA / Oxford / NGSL など）、New Concept English、RAZ / EF レベル別読本、語根・接辞、医学・航空・IT 専門用語                            |
-| **プログラミング**   | 開発者向け英単語、Linux コマンド、OI / XCPC、JavaScript / Python / Java / Rust / C# / Go / SQL の API・キーワード                                 |
-| **その他言語**       | 日本語（五十音・JLPT N1〜N5・頻出語、ヘボン式／訓令式ローマ字対応）、ドイツ語、韓国語、カザフ語（[Hapin](https://ha-pin.js.org)）、インドネシア語 |
+| カテゴリ             | 収録内容                                                                                                                                                                  |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **小中高校教材**     | 中国の小中高校向け新旧主要教科書シリーズ、高校入試・大学入試向けコア語彙                                                                                                  |
+| **大学・大学院試験** | CET-4 / CET-6、大学院入試（考研）、TEM-4 / TEM-8、PETS、大学英語教材                                                                                                      |
+| **国際試験**         | IELTS、TOEFL、GRE、GMAT、SAT / ACT、PTE、KET / PET / FCE、CEFR C1/C2、BEC / TOEIC、Duolingo                                                                               |
+| **日常・専門英語**   | 頻出単語（COCA / Oxford / NGSL など）、New Concept English、RAZ / EF レベル別読本、語根・接辞、医学・航空・IT 専門用語                                                    |
+| **プログラミング**   | 開発者向け英単語、Linux コマンド、OI / XCPC、JavaScript / Python / Java / Rust / C# / Go / SQL の API・キーワード                                                         |
+| **その他言語**       | 日本語（五十音・JLPT N1〜N5・頻出語、ヘボン式／訓令式ローマ字対応）、ドイツ語、韓国語、フランス語、スペイン語、カザフ語（[Hapin](https://ha-pin.js.org)）、インドネシア語 |
 
 初期から辞書・API 辞書に貢献いただいたコミュニティの皆さまに感謝いたします：
 
@@ -301,7 +301,7 @@ CEFR C1・C2 辞書は Octanove Learning Inc. の [Octanove Vocabulary Profile C
 
 「TOPIK 初級」の単語と、出典として『韓国語基礎辞典』を示した韓国語の例文は、韓国国立国語院の[『韓国語基礎辞典』](https://krdict.korean.go.kr)によるもので、[CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/) に基づき利用しています。変更した例文にはその旨を表示しています。中国語訳は AI によるもので、これらの例文と訳は同一ライセンスで提供されます。「ゲーテ A1」「ゲーテ A2」「TOPIK 初級」の辞書は、ゲーテ・インスティトゥートおよび TOPIK の主催者とは関係ありません。
 
-一部のドイツ語の単語の音声（`public/sounds/de`）は合成音声です。[Piper](https://github.com/OHF-Voice/piper1-gpl) と [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) の音声モデルで作成しました。元の録音は Thorsten Müller 氏が [CC0](https://creativecommons.org/publicdomain/zero/1.0/) で公開しています。
+一部のドイツ語の単語の音声（`public/sounds/de`）は合成音声です。[Piper](https://github.com/OHF-Voice/piper1-gpl) と [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) の音声モデルで作成しました。元の録音は Thorsten Müller 氏が [CC0](https://creativecommons.org/publicdomain/zero/1.0/) で公開しています。一部のスペイン語とフランス語の単語の音声（`public/sounds/es`、`public/sounds/fr`）も同じ方法で作成しました。スペイン語は [davefx](https://github.com/OHF-Voice/voice-datasets)（[CC0](https://creativecommons.org/publicdomain/zero/1.0/)）、フランス語は [SIWIS](https://datashare.is.ed.ac.uk/handle/10283/2353) の録音で学習した音声モデル（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）です。
 
 記事ライブラリはパブリックドメイン作品および MIT / CC BY / CC0 ライセンスのオープン記事を収録しています。出典・ライセンス・改変箇所は [docs/articles.md](./articles.md) および [public/article-licenses.txt](../public/article-licenses.txt) をご参照ください。
 

@@ -123,7 +123,7 @@ docker compose up -d
 
 ### 词库 & 导入自定义词库
 
-内置 **700+ 本词典、70 万+ 词条**，从中小学课本、四六级、考研到雅思、托福、GRE，也有程序员常用词、编程语言 API 和日语、德语、韩语等其他语言，[完整范围见下方](#-词库概览与-api-词库)。搜「红宝书」「人教版三年级」这样的叫法也能找到。
+内置 **700+ 本词典、70 万+ 词条**，从中小学课本、四六级、考研到雅思、托福、GRE，也有程序员常用词、编程语言 API 和日语、德语、韩语、法语、西班牙语等其他语言，[完整范围见下方](#-词库概览与-api-词库)。搜「红宝书」「人教版三年级」这样的叫法也能找到。
 
 没有你要的词典，可以粘贴文字，或拖入 Excel、CSV、TXT、Markdown 文件，导入自己的词库，也非常欢迎社区贡献更多的词库。
 
@@ -260,14 +260,14 @@ yarn build         # 生产环境构建（输出至 build/）
 
 目前内置 **700+ 本词典、70 万+ 词条**，完整列表可在网站「词库」页按分类浏览与搜索：
 
-| 分类              | 收录范围                                                                                                                                                        |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **中小学**        | 人教版、外研版、译林版、沪教版、北师大版、冀教版、仁爱版、湘少版、闽教版、北京版、教科版（广州）、五四学制等新旧课本成套词汇，中考 / 高考核心词与短语           |
-| **四六级 · 考研** | CET-4 / CET-6、考研大纲 / 红宝书 / 闪过、专四 / 专八、专升本 / 自考、PETS 及主流大学英语教材                                                                    |
-| **雅思 · 托福**   | IELTS（真经、王陆听力语料库等）、TOEFL、GRE、GMAT、SAT / ACT、PTE、KET / PET / FCE、CEFR C1/C2、BEC / TOEIC、多邻国                                             |
-| **日常与专业**    | 常用高频词（COCA / Oxford / NGSL 等）、新概念英语（含青少版）、RAZ / EF 分级阅读、词根词缀、国际课程数理化生经、游戏英语、时政翻译、医学 / 航空 / IT 等专业词汇 |
-| **编程与 API**    | 程序员常用词、Linux 命令、OI / XCPC、JavaScript / Python / Java / Rust / C# / Go / SQL 常用 API 与关键字、AI 词汇                                               |
-| **其他语言**      | 日语（五十音、N1–N5、高频词、标准日本语初级和中级、高考日语，支持平文式与训令式罗马音）、德语、韩语、哈萨克语（[哈拼](https://ha-pin.js.org)）、印尼语          |
+| 分类              | 收录范围                                                                                                                                                               |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **中小学**        | 人教版、外研版、译林版、沪教版、北师大版、冀教版、仁爱版、湘少版、闽教版、北京版、教科版（广州）、五四学制等新旧课本成套词汇，中考 / 高考核心词与短语                  |
+| **四六级 · 考研** | CET-4 / CET-6、考研大纲 / 红宝书 / 闪过、专四 / 专八、专升本 / 自考、PETS 及主流大学英语教材                                                                           |
+| **雅思 · 托福**   | IELTS（真经、王陆听力语料库等）、TOEFL、GRE、GMAT、SAT / ACT、PTE、KET / PET / FCE、CEFR C1/C2、BEC / TOEIC、多邻国                                                    |
+| **日常与专业**    | 常用高频词（COCA / Oxford / NGSL 等）、新概念英语（含青少版）、RAZ / EF 分级阅读、词根词缀、国际课程数理化生经、游戏英语、时政翻译、医学 / 航空 / IT 等专业词汇        |
+| **编程与 API**    | 程序员常用词、Linux 命令、OI / XCPC、JavaScript / Python / Java / Rust / C# / Go / SQL 常用 API 与关键字、AI 词汇                                                      |
+| **其他语言**      | 日语（五十音、N1–N5、高频词、标准日本语初级和中级、高考日语，支持平文式与训令式罗马音）、德语、韩语、法语、西班牙语、哈萨克语（[哈拼](https://ha-pin.js.org)）、印尼语 |
 
 特别感谢早期及持续参与词库与 API 词库建设的社区贡献者（完整贡献记录见仓库提交历史）：
 
@@ -352,7 +352,7 @@ CEFR C1、C2 词汇选自 Octanove Learning Inc. 的 [Octanove Vocabulary Profil
 
 「TOPIK 初级」「TOPIK 中级」词典的单词，以及标了《韩国语基础词典》的韩语例句，来自韩国国立国语院的[《韩国语基础词典》](https://krdict.korean.go.kr)，按 [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/) 使用，改动过的例句标了「有改动」。中文由 AI 翻译，标了出处的例句和它们的中文按同样的协议提供。「歌德 A1」「歌德 A2」和两本 TOPIK 词典与歌德学院、TOPIK 主办方无关。
 
-部分德语单词的读音（`public/sounds/de`）是预先合成的：用 [Piper](https://github.com/OHF-Voice/piper1-gpl) 的 [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) 音色生成，录音由 Thorsten Müller 以 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) 发布。
+部分德语单词的读音（`public/sounds/de`）是预先合成的：用 [Piper](https://github.com/OHF-Voice/piper1-gpl) 的 [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) 音色生成，录音由 Thorsten Müller 以 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) 发布。部分西班牙语、法语单词的读音（`public/sounds/es`、`public/sounds/fr`）也这样合成：西班牙语用 [davefx](https://github.com/OHF-Voice/voice-datasets) 音色（[CC0](https://creativecommons.org/publicdomain/zero/1.0/)），法语用以 [SIWIS](https://datashare.is.ed.ac.uk/handle/10283/2353) 录音训练的音色（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。
 
 「每日五词」的题目由 AI 编写、另由 AI 审过，单词的难度级别来自 CEFR-J Wordlist 1.5（东京外国语大学投野由纪夫研究室编制，可免费用于研究和商业用途，需注明出处），说明见 [src/resources/clueGuess](./src/resources/clueGuess/README.md)。
 

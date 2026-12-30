@@ -1,7 +1,7 @@
 // English example sentences are in examples/en.json (with meaning-specific overrides & notes in examples/other-meanings.json).
 // English phrase/collocation example sentences live in examples/phrases.json (displayed on the typing page; skipped in Sentence mode).
 // Japanese examples & notes live in examples/ja.json (keyed by "name\tnotation" to separate homophones).
-// Code, German, Indonesian, and Kazakh examples & notes live in examples/code.json, de.json, id.json, and kk.json. Korean ones live in examples/ko.json.
+// Code, German, Indonesian, and Kazakh examples & notes live in examples/code.json, de.json, id.json, and kk.json. Korean, French, and Spanish ones live in examples/ko.json, fr.json, and es.json.
 // AI-generated default collocations & typed memory tips live in examples/notes.json, served lazily from /notes/.
 // Words with several common meanings have a sentence for each of them in examples/senses.json, served lazily from /senses/.
 // The app downloads only the files of the dictionary in use. See examples/README.md.
@@ -19,6 +19,8 @@ const JA_LIBRARY = 'examples/ja.json'
 const CODE_LIBRARY = 'examples/code.json'
 const DE_LIBRARY = 'examples/de.json'
 const KO_LIBRARY = 'examples/ko.json'
+const FR_LIBRARY = 'examples/fr.json'
+const ES_LIBRARY = 'examples/es.json'
 const ID_LIBRARY = 'examples/id.json'
 const KK_LIBRARY = 'examples/kk.json'
 
@@ -36,6 +38,8 @@ const listJapaneseDictionaries = () =>
 const listCodeDictionaries = () => listDictionaries().filter(({ id, language }) => language === 'code' && id !== 'coder')
 const listGermanDictionaries = () => listDictionaries().filter(({ language }) => language === 'de')
 const listKoreanDictionaries = () => listDictionaries().filter(({ language }) => language === 'ko')
+const listFrenchDictionaries = () => listDictionaries().filter(({ language }) => language === 'fr')
+const listSpanishDictionaries = () => listDictionaries().filter(({ language }) => language === 'es')
 const listIndonesianDictionaries = () => listDictionaries().filter(({ language }) => language === 'id')
 const listKazakhDictionaries = () => listDictionaries().filter(({ language }) => language === 'hapin' || language === 'kk')
 
@@ -278,6 +282,8 @@ const examplesPlugin = () => {
   const codeLibrary = readOptionalJson(CODE_LIBRARY)
   const deLibrary = readOptionalJson(DE_LIBRARY)
   const koLibrary = readOptionalJson(KO_LIBRARY)
+  const frLibrary = readOptionalJson(FR_LIBRARY)
+  const esLibrary = readOptionalJson(ES_LIBRARY)
   const idLibrary = readOptionalJson(ID_LIBRARY)
   const kkLibrary = readOptionalJson(KK_LIBRARY)
   const files = new Map()
@@ -298,6 +304,10 @@ const examplesPlugin = () => {
       json = pickSimpleLangExamples(deLibrary, 'de', dictionary, false, false)
     } else if (dictionary.language === 'ko') {
       json = pickSimpleLangExamples(koLibrary, 'ko', dictionary, false, false)
+    } else if (dictionary.language === 'fr') {
+      json = pickSimpleLangExamples(frLibrary, 'fr', dictionary, false, false)
+    } else if (dictionary.language === 'es') {
+      json = pickSimpleLangExamples(esLibrary, 'es', dictionary, false, false)
     } else if (dictionary.language === 'id') {
       json = pickSimpleLangExamples(idLibrary, 'id', dictionary, false, false)
     } else if (dictionary.language === 'hapin' || dictionary.language === 'kk') {
@@ -319,6 +329,8 @@ const notesPlugin = () => {
   const codeLibrary = readOptionalJson(CODE_LIBRARY)
   const deLibrary = readOptionalJson(DE_LIBRARY)
   const koLibrary = readOptionalJson(KO_LIBRARY)
+  const frLibrary = readOptionalJson(FR_LIBRARY)
+  const esLibrary = readOptionalJson(ES_LIBRARY)
   const idLibrary = readOptionalJson(ID_LIBRARY)
   const kkLibrary = readOptionalJson(KK_LIBRARY)
   const files = new Map()
@@ -338,6 +350,10 @@ const notesPlugin = () => {
       json = pickSimpleLangNotes(deLibrary, dictionary, false, false)
     } else if (dictionary.language === 'ko') {
       json = pickSimpleLangNotes(koLibrary, dictionary, false, false)
+    } else if (dictionary.language === 'fr') {
+      json = pickSimpleLangNotes(frLibrary, dictionary, false, false)
+    } else if (dictionary.language === 'es') {
+      json = pickSimpleLangNotes(esLibrary, dictionary, false, false)
     } else if (dictionary.language === 'id') {
       json = pickSimpleLangNotes(idLibrary, dictionary, false, false)
     } else if (dictionary.language === 'hapin' || dictionary.language === 'kk') {
@@ -360,6 +376,8 @@ module.exports = {
   CODE_LIBRARY,
   DE_LIBRARY,
   KO_LIBRARY,
+  FR_LIBRARY,
+  ES_LIBRARY,
   ID_LIBRARY,
   KK_LIBRARY,
   NON_PHRASE_ENGLISH_DICT_IDS,
@@ -376,6 +394,8 @@ module.exports = {
   listCodeDictionaries,
   listGermanDictionaries,
   listKoreanDictionaries,
+  listFrenchDictionaries,
+  listSpanishDictionaries,
   listIndonesianDictionaries,
   listKazakhDictionaries,
   examplesPlugin,

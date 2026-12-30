@@ -1,4 +1,5 @@
 import type { TroubleWord } from '../../Sentence/session'
+import { useTextLanguage } from '../../Sentence/textLanguage'
 import type { Meaning } from '../meanings'
 import { useMeaning } from '../useMeaning'
 import { WordBookButton } from '@/components/WordBookButton'
@@ -7,15 +8,16 @@ import { useIsInWordBook, useToggleWordBook } from '@/utils/db/word-book'
 import { useTranslation } from 'react-i18next'
 
 /** A word that the user got wrong, with its meaning. The user can save it to the word book. */
-export default function TroubleWordCard({ word, count }: TroubleWord) {
+export default function TroubleWordCard({ word, count, known }: TroubleWord & { known?: Meaning }) {
   const { t } = useTranslation()
-  const found = useMeaning(word)
+  const language = useTextLanguage()
+  const found = useMeaning(word, known)
   const text = found?.text ?? (count > 0 ? t('sentence.result.mistakes', { total: count }) : t('sentence.result.peeked'))
 
   return (
     <li className="flex items-center gap-1 rounded-lg border border-border py-2.5 pr-1.5 pl-3.5">
       <span className="min-w-0 flex-1">
-        <span lang="en" translate="no" className="block truncate font-mono text-[17px] font-semibold text-foreground">
+        <span lang={language} translate="no" className="block truncate font-mono text-[17px] font-semibold text-foreground">
           {word}
         </span>
         <span title={found?.text} className="mt-0.5 block truncate text-[13px] text-muted-foreground">

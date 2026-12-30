@@ -1,0 +1,868 @@
+[
+  {
+    "id": "de-der-falsche-kalender",
+    "language": "de",
+    "dict": "goethe-a2",
+    "from": "die Person",
+    "to": "der Hamburger",
+    "title": "Der falsche Kalender",
+    "titleZh": "拿错的日历",
+    "words": {
+      "der Rentner": "退休人员（复数同形；女性 -in）",
+      "klug": "聪明的，明智的",
+      "faul": "懒的；腐烂的",
+      "freundlich": "友好的，亲切的",
+      "nervös": "紧张的",
+      "der Nachbar": "邻居（复数 -n；第二、三、四格加 -n；女性 -in）",
+      "der Besuch": "拜访；来客（复数 -e）",
+      "die Feier": "庆祝会（复数 -n）",
+      "das Fest": "节日；庆典（复数 -e）",
+      "die Rose": "玫瑰（复数 -n）",
+      "wünschen": "祝愿；希望得到",
+      "das Taschengeld": "零花钱（一般不用复数）",
+      "selbst": "亲自，自己",
+      "der Vorschlag": "建议（复数 -e，元音变音）",
+      "genug": "足够",
+      "mal": "一下；某个时候",
+      "der Rest": "剩余部分（复数 -e）",
+      "der Kalender": "日历（复数同形）",
+      "früh": "早的；早上",
+      "damals": "当时，那时",
+      "übermorgen": "后天",
+      "wieder": "又，再",
+      "der Käse": "奶酪（复数同形）",
+      "der Hamburger": "汉堡包（复数同形）",
+      "das Eis": "冰淇淋；冰（无复数）",
+      "die Tür": "门（复数 -en）",
+      "planen": "计划",
+      "organisieren": "组织",
+      "lachen": "笑",
+      "zeigen": "给……看；指",
+      "doch": "（反驳否定问句）不，……；可是；到底",
+      "erst": "才；首先",
+      "ganz": "整个的；相当，完全",
+      "wirklich": "真的；真实的"
+    },
+    "text": [
+      [
+        {
+          "en": "Herr Kern ist Rentner und immer sehr freundlich.",
+          "zh": "克恩先生退休了，待人总是很亲切。"
+        },
+        {
+          "en": "Sein Nachbar Tim ist zehn Jahre alt, klug und ein bisschen faul.",
+          "zh": "邻居蒂姆十岁，聪明，有点懒。"
+        },
+        {
+          "en": "Heute steht Tim ganz früh vor der Tür. Er hat eine Rose in der Hand.",
+          "zh": "今天蒂姆一大早就站在门口，手里拿着一朵玫瑰。"
+        },
+        {
+          "en": "\"Ich wünsche Ihnen alles Gute zum Geburtstag, Herr Kern!\"",
+          "zh": "“克恩先生，祝您生日快乐！”"
+        }
+      ],
+      [
+        {
+          "en": "\"Vielen Dank! Aber mein Geburtstag ist erst übermorgen.\"",
+          "zh": "“谢谢你！可我的生日后天才到。”"
+        },
+        {
+          "en": "Tim wird nervös. \"Wirklich? In meinem Kalender steht Freitag, und heute ist Freitag!\"",
+          "zh": "蒂姆慌了：“真的吗？我的日历上写的是星期五，今天就是星期五！”"
+        },
+        {
+          "en": "\"Zeig mal!\", sagt Herr Kern. Er sieht den Kalender und lacht.",
+          "zh": "“给我看看！”克恩先生说。他看了看日历，笑了。"
+        },
+        {
+          "en": "\"Der ist zwei Jahre alt! Damals war es ein Freitag.\"",
+          "zh": "“这是两年前的！那年正好是星期五。”"
+        }
+      ],
+      [
+        {
+          "en": "\"Oh nein! Und ich habe schon das Fest geplant\", sagt Tim.",
+          "zh": "“糟了！我连庆祝会都安排好了。”蒂姆说。"
+        },
+        {
+          "en": "\"Ein paar Freunde kommen um drei. Es gibt Hamburger und Käse.\"",
+          "zh": "“有几个朋友三点来，有汉堡和奶酪。”"
+        },
+        {
+          "en": "\"Du hast selbst eine Feier organisiert? Für mich?\"",
+          "zh": "“你自己办了个庆祝会？为了我？”"
+        },
+        {
+          "en": "\"Ja, von meinem Taschengeld. Der Rest ist noch genug für ein Eis.\"",
+          "zh": "“是啊，用我的零花钱。剩下的还够买个冰淇淋。”"
+        }
+      ],
+      [
+        {
+          "en": "Herr Kern denkt nach. \"Ich habe einen Vorschlag: Wir feiern heute.\"",
+          "zh": "克恩先生想了想：“我有个建议：我们今天就庆祝。”"
+        },
+        {
+          "en": "\"Aber dann haben Sie übermorgen keinen Besuch!\"",
+          "zh": "“可那样后天就没有客人来看您了！”"
+        },
+        {
+          "en": "\"Doch. Du kommst einfach wieder. Man kann auch zweimal feiern.\"",
+          "zh": "“有啊，你再来一次就行。生日也可以过两回嘛。”"
+        }
+      ]
+    ],
+    "forms": {
+      "rentner": "der Rentner",
+      "freundlich": "freundlich",
+      "nachbar": "der Nachbar",
+      "klug": "klug",
+      "faul": "faul",
+      "ganz": "ganz",
+      "früh": "früh",
+      "tür": "die Tür",
+      "rose": "die Rose",
+      "wünsche": "wünschen",
+      "erst": "erst",
+      "übermorgen": "übermorgen",
+      "nervös": "nervös",
+      "wirklich": "wirklich",
+      "kalender": "der Kalender",
+      "zeig": "zeigen",
+      "mal": "mal",
+      "lacht": "lachen",
+      "damals": "damals",
+      "fest": "das Fest",
+      "geplant": "planen",
+      "hamburger": "der Hamburger",
+      "käse": "der Käse",
+      "selbst": "selbst",
+      "feier": "die Feier",
+      "organisiert": "organisieren",
+      "taschengeld": "das Taschengeld",
+      "rest": "der Rest",
+      "genug": "genug",
+      "eis": "das Eis",
+      "vorschlag": "der Vorschlag",
+      "besuch": "der Besuch",
+      "doch": "doch",
+      "wieder": "wieder"
+    }
+  },
+  {
+    "id": "de-das-weisse-hemd",
+    "language": "de",
+    "dict": "goethe-a2",
+    "from": "die Pizza",
+    "to": "die Seife",
+    "title": "Das weiße Hemd",
+    "titleZh": "白衬衫",
+    "words": {
+      "vorher": "之前，事先",
+      "die Nudel": "面条，意面（复数 -n）",
+      "die Suppe": "汤（复数 -n）",
+      "die Bohne": "豆子（复数 -n）",
+      "die Zitrone": "柠檬（复数 -n）",
+      "die Schokolade": "巧克力（复数 -n）",
+      "das Rezept": "菜谱；处方（复数 -e）",
+      "der Teller": "盘子（复数同形）",
+      "das Messer": "刀（复数同形）",
+      "der Löffel": "勺子（复数同形）",
+      "der Topf": "锅（复数 -e，元音变音）",
+      "schneiden": "切，剪",
+      "probieren": "尝；试",
+      "scharf": "辣的；锋利的",
+      "das Café": "咖啡馆（复数 -s）",
+      "der Markt": "市场，集市（复数 -e，元音变音）",
+      "die Reinigung": "干洗店；清洁（复数 -en）",
+      "das Hemd": "（男式）衬衫（复数 -en）",
+      "die Bluse": "（女式）衬衫（复数 -n）",
+      "der Pullover": "毛衣，套头衫（复数同形）",
+      "der Mantel": "大衣（复数只有元音变音）",
+      "tragen": "穿，戴；提，搬（现在时 a 变 ä）",
+      "passen": "合身；合适（+D）",
+      "bunt": "彩色的",
+      "dunkel": "暗的，黑的；深色的",
+      "bequem": "舒适的",
+      "die Wäsche": "要洗的衣物；内衣（一般不用复数）",
+      "das Schlafzimmer": "卧室（复数同形）",
+      "das Fenster": "窗户（复数同形）",
+      "die Seife": "肥皂（复数 -n）",
+      "fallen": "掉落，摔倒（完成时用 sein；现在时 a 变 ä）",
+      "denken": "想，思考（an +A）",
+      "versuchen": "尝试"
+    },
+    "text": [
+      [
+        {
+          "en": "Jonas trägt heute ein neues Hemd. Es ist weiß und war nicht billig.",
+          "zh": "约纳斯今天穿了件新衬衫，白色的，不便宜。"
+        },
+        {
+          "en": "Um acht trifft er Mia im Café am Markt. Vorher möchte er kochen.",
+          "zh": "八点他要在集市广场旁的咖啡馆见米娅。出门前他想先做饭。"
+        },
+        {
+          "en": "Er hat ein Rezept für eine scharfe Suppe mit Bohnen und Nudeln.",
+          "zh": "他有一份菜谱，是加豆子和面条的辣汤。"
+        },
+        {
+          "en": "Er schneidet das Gemüse und braucht nur ein Messer und einen Topf.",
+          "zh": "他把菜切好，只要一把刀、一口锅就够了。"
+        }
+      ],
+      [
+        {
+          "en": "Die Suppe ist fertig. Jonas nimmt einen Löffel und probiert.",
+          "zh": "汤好了。约纳斯拿起勺子尝了尝。"
+        },
+        {
+          "en": "\"Au! Viel zu scharf!\" Der Löffel fällt in den Teller.",
+          "zh": "“哎哟！太辣了！”勺子掉进了盘子里。"
+        },
+        {
+          "en": "Jetzt ist das Hemd nicht mehr weiß. Es ist bunt.",
+          "zh": "这下衬衫不再是白的了，成了花的。"
+        },
+        {
+          "en": "Er versucht es mit Seife und Zitrone, aber das hilft nicht.",
+          "zh": "他用肥皂和柠檬试了试，都没用。"
+        }
+      ],
+      [
+        {
+          "en": "Die anderen Hemden sind in der Wäsche. Die Reinigung ist zu.",
+          "zh": "别的衬衫都在脏衣堆里，干洗店也关门了。"
+        },
+        {
+          "en": "Im Schlafzimmer findet er nur einen Pullover von seiner Oma.",
+          "zh": "他在卧室里只找到一件奶奶送的毛衣。"
+        },
+        {
+          "en": "Der Pullover ist bequem, aber er passt nicht mehr richtig.",
+          "zh": "毛衣很舒服，可是已经不太合身了。"
+        },
+        {
+          "en": "Jonas zieht den Mantel an und geht. \"Im Café ist es dunkel\", denkt er.",
+          "zh": "约纳斯穿上大衣出了门，心想：“咖啡馆里挺暗的。”"
+        }
+      ],
+      [
+        {
+          "en": "Mia sitzt schon am Fenster. Auch sie trägt ihren Mantel.",
+          "zh": "米娅已经坐在窗边了，她也穿着大衣。"
+        },
+        {
+          "en": "\"Ist dir kalt?\", fragt Jonas. \"Nein\", sagt sie leise.",
+          "zh": "“你冷吗？”约纳斯问。“不冷。”她小声说。"
+        },
+        {
+          "en": "\"Aber ich habe vorhin Schokolade gegessen. Sieh lieber nicht auf meine Bluse!\"",
+          "zh": "“可我刚才吃了巧克力。你最好别看我的衬衫！”"
+        }
+      ]
+    ],
+    "forms": {
+      "trägt": "tragen",
+      "hemd": "das Hemd",
+      "café": "das Café",
+      "markt": "der Markt",
+      "vorher": "vorher",
+      "rezept": "das Rezept",
+      "scharfe": "scharf",
+      "suppe": "die Suppe",
+      "bohnen": "die Bohne",
+      "nudeln": "die Nudel",
+      "schneidet": "schneiden",
+      "messer": "das Messer",
+      "topf": "der Topf",
+      "löffel": "der Löffel",
+      "probiert": "probieren",
+      "scharf": "scharf",
+      "fällt": "fallen",
+      "teller": "der Teller",
+      "bunt": "bunt",
+      "versucht": "versuchen",
+      "seife": "die Seife",
+      "zitrone": "die Zitrone",
+      "hemden": "das Hemd",
+      "wäsche": "die Wäsche",
+      "reinigung": "die Reinigung",
+      "schlafzimmer": "das Schlafzimmer",
+      "pullover": "der Pullover",
+      "bequem": "bequem",
+      "passt": "passen",
+      "mantel": "der Mantel",
+      "dunkel": "dunkel",
+      "denkt": "denken",
+      "fenster": "das Fenster",
+      "schokolade": "die Schokolade",
+      "bluse": "die Bluse"
+    }
+  },
+  {
+    "id": "de-der-letzte-karton",
+    "language": "de",
+    "dict": "goethe-a2",
+    "from": "der Müll",
+    "to": "der Workshop",
+    "title": "Der letzte Karton",
+    "titleZh": "最后一个纸箱",
+    "words": {
+      "jemand": "有人，某人",
+      "endlich": "终于",
+      "die Tür": "门（复数 -en）",
+      "der Umzug": "搬家（复数 -e，元音变音）",
+      "aufräumen": "整理，收拾（可分）",
+      "aufmachen": "打开（可分）",
+      "zumachen": "关上（可分）",
+      "sauber": "干净的",
+      "leer": "空的",
+      "voll": "满的",
+      "der Verkehr": "交通（一般不用复数）",
+      "der Wagen": "汽车；车厢（复数同形）",
+      "die Kreuzung": "十字路口（复数 -en）",
+      "die Ampel": "红绿灯（复数 -n）",
+      "die Baustelle": "工地，施工处（复数 -n）",
+      "der Weg": "路，道路（复数 -e）",
+      "unterwegs": "在路上，在途中",
+      "die Kirche": "教堂（复数 -n）",
+      "gegenüber": "在……对面（+D）",
+      "hinter": "在……后面（+D/+A）",
+      "neben": "在……旁边（+D/+A）",
+      "drüben": "在那边",
+      "überall": "到处",
+      "nirgends": "哪儿也不，无处",
+      "weg": "离开，不见了",
+      "der Spaß": "乐趣，开心（一般不用复数）",
+      "der Park": "公园（复数 -s）",
+      "der Ball": "球；舞会（复数 -e，元音变音）",
+      "der Basketball": "篮球（复数 -e，元音变音；运动项目无复数）",
+      "trainieren": "训练，锻炼",
+      "die Mannschaft": "（球）队（复数 -en）",
+      "das Team": "团队，队（复数 -s）",
+      "der Sportplatz": "运动场（复数 -e，元音变音）",
+      "traurig": "难过的",
+      "egal": "无所谓的",
+      "ganz": "整个的；相当，完全"
+    },
+    "text": [
+      [
+        {
+          "en": "Heute ist der Umzug. Familie Weber wohnt bald gegenüber dem Park.",
+          "zh": "今天搬家。韦伯一家很快就要住到公园对面了。"
+        },
+        {
+          "en": "Der Wagen ist voll, und die alte Wohnung ist leer und sauber.",
+          "zh": "车装满了，旧房子空了，也打扫干净了。"
+        },
+        {
+          "en": "\"Dürfen wir jetzt spielen?\", fragt Leo. Er sucht seinen Ball.",
+          "zh": "“现在我们可以玩了吗？”莱奥问。他在找他的球。"
+        },
+        {
+          "en": "Der Ball ist weg. Leo sucht überall, aber er ist nirgends.",
+          "zh": "球不见了。莱奥到处找，哪儿都没有。"
+        }
+      ],
+      [
+        {
+          "en": "\"Wir müssen los\", sagt der Vater und macht die Tür zu.",
+          "zh": "“我们得走了。”爸爸说着关上了门。"
+        },
+        {
+          "en": "Unterwegs ist viel Verkehr. An der Kreuzung ist die Ampel rot.",
+          "zh": "路上车很多。到了路口，正好是红灯。"
+        },
+        {
+          "en": "Neben der Kirche ist eine Baustelle. Sie müssen einen anderen Weg nehmen.",
+          "zh": "教堂旁边在施工，他们只好走另一条路。"
+        },
+        {
+          "en": "Drüben auf dem Sportplatz trainiert eine Mannschaft.",
+          "zh": "那边的运动场上有支球队在训练。"
+        }
+      ],
+      [
+        {
+          "en": "\"Ohne Ball macht das keinen Spaß\", sagt Leo traurig.",
+          "zh": "“没有球就没意思了。”莱奥难过地说。"
+        },
+        {
+          "en": "Endlich sind sie da. Hinter dem Haus wartet ein Mädchen.",
+          "zh": "终于到了。房子后面有个女孩在等着。"
+        },
+        {
+          "en": "\"Spielst du Basketball? Unser Team braucht noch jemanden!\"",
+          "zh": "“你打篮球吗？我们队还缺一个人！”"
+        },
+        {
+          "en": "\"Ja, aber ich habe keinen Ball mehr.\" - \"Egal, wir haben einen.\"",
+          "zh": "“打，可是我没有球了。”“没关系，我们有。”"
+        }
+      ],
+      [
+        {
+          "en": "Am Abend räumen alle auf. Die Mutter macht den letzten Karton auf.",
+          "zh": "晚上大家一起收拾。妈妈打开最后一个纸箱。"
+        },
+        {
+          "en": "Oben liegt Leos Ball. Auf dem Karton steht groß: \"Leo - ganz wichtig!\"",
+          "zh": "最上面就是莱奥的球。纸箱上写着大大的字：“莱奥的，非常重要！”"
+        }
+      ]
+    ],
+    "forms": {
+      "umzug": "der Umzug",
+      "gegenüber": "gegenüber",
+      "park": "der Park",
+      "wagen": "der Wagen",
+      "voll": "voll",
+      "leer": "leer",
+      "sauber": "sauber",
+      "ball": "der Ball",
+      "überall": "überall",
+      "nirgends": "nirgends",
+      "tür": "die Tür",
+      "unterwegs": "unterwegs",
+      "verkehr": "der Verkehr",
+      "kreuzung": "die Kreuzung",
+      "ampel": "die Ampel",
+      "neben": "neben",
+      "kirche": "die Kirche",
+      "baustelle": "die Baustelle",
+      "drüben": "drüben",
+      "sportplatz": "der Sportplatz",
+      "trainiert": "trainieren",
+      "mannschaft": "die Mannschaft",
+      "spaß": "der Spaß",
+      "traurig": "traurig",
+      "endlich": "endlich",
+      "hinter": "hinter",
+      "basketball": "der Basketball",
+      "team": "das Team",
+      "jemanden": "jemand",
+      "egal": "egal",
+      "räumen": "aufräumen",
+      "ganz": "ganz"
+    }
+  },
+  {
+    "id": "de-eine-nacht-im-zelt",
+    "language": "de",
+    "dict": "goethe-a2",
+    "from": "verreisen",
+    "to": "der Comic",
+    "title": "Eine Nacht im Zelt",
+    "titleZh": "帐篷里的一夜",
+    "words": {
+      "der Star": "明星（复数 -s）",
+      "verreisen": "外出旅行（完成时用 sein）",
+      "die Jugendherberge": "青年旅舍（复数 -n）",
+      "das Zelt": "帐篷（复数 -e）",
+      "der Rucksack": "背包（复数 -e，元音变音）",
+      "packen": "收拾（行李），打包",
+      "buchen": "预订（旅行、机票等）",
+      "fotografieren": "拍照",
+      "die Sache": "东西；事情（复数 -n）",
+      "das Ziel": "目的地；目标（复数 -e）",
+      "die Natur": "大自然（无复数）",
+      "die Insel": "岛（复数 -n）",
+      "der Strand": "海滩（复数 -e，元音变音）",
+      "der Vogel": "鸟（复数只有元音变音）",
+      "der Himmel": "天空（一般不用复数）",
+      "die Wolke": "云（复数 -n）",
+      "sonnig": "晴朗的",
+      "windig": "有风的",
+      "das Gewitter": "雷雨（复数同形）",
+      "kühl": "凉的，凉快的",
+      "nass": "湿的",
+      "der Hals": "脖子；喉咙（复数 -e，元音变音）",
+      "der Rücken": "背（复数同形）",
+      "erkältet": "感冒的",
+      "husten": "咳嗽",
+      "die Gitarre": "吉他（复数 -n）",
+      "singen": "唱歌",
+      "ganz": "整个的；相当，完全"
+    },
+    "text": [
+      [
+        {
+          "en": "Paul und Nina verreisen. Das Ziel ist eine kleine Insel.",
+          "zh": "保罗和尼娜出门旅行，目的地是一座小岛。"
+        },
+        {
+          "en": "Nina möchte in die Jugendherberge. Paul liebt die Natur.",
+          "zh": "尼娜想住青年旅舍，保罗却喜欢大自然。"
+        },
+        {
+          "en": "\"Wir schlafen im Zelt!\", sagt er. \"Der Himmel ist ganz blau.\"",
+          "zh": "“我们睡帐篷！”他说，“天这么蓝。”"
+        },
+        {
+          "en": "Nina sieht eine kleine Wolke, aber sie sagt nichts.",
+          "zh": "尼娜看见了一小片云，但她没说什么。"
+        }
+      ],
+      [
+        {
+          "en": "Am Nachmittag fotografieren sie Vögel und liegen am Strand.",
+          "zh": "下午他们给鸟拍照，躺在沙滩上。"
+        },
+        {
+          "en": "Am Abend singt Paul und spielt Gitarre. Er ist kein Star.",
+          "zh": "晚上保罗唱歌、弹吉他，水平可算不上明星。"
+        },
+        {
+          "en": "In der Nacht wird es windig und kühl. Dann kommt das Gewitter.",
+          "zh": "夜里起了风，变凉了，接着来了雷雨。"
+        },
+        {
+          "en": "Bald ist alles nass: das Zelt, der Rucksack und die Gitarre.",
+          "zh": "很快什么都湿了：帐篷、背包，还有吉他。"
+        }
+      ],
+      [
+        {
+          "en": "\"Mein Rücken tut weh\", sagt Paul. \"Und mein Hals auch.\"",
+          "zh": "“我背疼，”保罗说，“嗓子也疼。”"
+        },
+        {
+          "en": "Er hustet. \"Ich glaube, ich bin erkältet.\"",
+          "zh": "他咳了起来：“我觉得我感冒了。”"
+        },
+        {
+          "en": "Nina packt ihre Sachen. \"Komm mit!\" - \"Wohin denn?\"",
+          "zh": "尼娜收拾起东西：“跟我来！”“去哪儿呀？”"
+        },
+        {
+          "en": "\"In die Jugendherberge. Ich habe gestern zwei Betten gebucht.\"",
+          "zh": "“去青年旅舍。我昨天订了两张床。”"
+        }
+      ],
+      [
+        {
+          "en": "\"Gestern? Aber gestern war es sonnig!\", sagt Paul.",
+          "zh": "“昨天？可昨天是晴天啊！”保罗说。"
+        },
+        {
+          "en": "\"Ja\", sagt Nina. \"Aber ich kenne dich und das Wetter.\"",
+          "zh": "“是啊，”尼娜说，“可是我了解你，也了解这天气。”"
+        }
+      ]
+    ],
+    "forms": {
+      "verreisen": "verreisen",
+      "ziel": "das Ziel",
+      "insel": "die Insel",
+      "jugendherberge": "die Jugendherberge",
+      "natur": "die Natur",
+      "zelt": "das Zelt",
+      "himmel": "der Himmel",
+      "ganz": "ganz",
+      "wolke": "die Wolke",
+      "fotografieren": "fotografieren",
+      "vögel": "der Vogel",
+      "strand": "der Strand",
+      "singt": "singen",
+      "gitarre": "die Gitarre",
+      "star": "der Star",
+      "windig": "windig",
+      "kühl": "kühl",
+      "gewitter": "das Gewitter",
+      "nass": "nass",
+      "rucksack": "der Rucksack",
+      "rücken": "der Rücken",
+      "hals": "der Hals",
+      "hustet": "husten",
+      "erkältet": "erkältet",
+      "packt": "packen",
+      "sachen": "die Sache",
+      "gebucht": "buchen",
+      "sonnig": "sonnig"
+    }
+  },
+  {
+    "id": "de-das-passwort",
+    "language": "de",
+    "dict": "goethe-a2",
+    "from": "die Zeitschrift",
+    "to": "die Situation",
+    "title": "Das beste Passwort",
+    "titleZh": "最好的密码",
+    "words": {
+      "selbst": "亲自，自己",
+      "mal": "一下；某个时候",
+      "zuerst": "首先，先",
+      "der Titel": "标题，书名（复数同形）",
+      "die Bibliothek": "图书馆（复数 -en）",
+      "der Laptop": "笔记本电脑（复数 -s）",
+      "die Datei": "文件（电脑里的）（复数 -en）",
+      "das Passwort": "密码（复数 -er，元音变音）",
+      "das Zeugnis": "成绩单；证书（复数 -se）",
+      "das Papier": "纸；证件（复数 -e）",
+      "der Zettel": "纸条（复数同形）",
+      "die Notiz": "笔记，便条（复数 -en）",
+      "üben": "练习",
+      "die Ausbildung": "职业培训（复数 -en）",
+      "die Bewerbung": "申请，求职信（复数 -en）",
+      "planen": "计划",
+      "der Stress": "压力，紧张（一般不用复数）",
+      "die Angst": "害怕（复数 -e，元音变音）",
+      "froh": "高兴的，欣慰的",
+      "lachen": "笑",
+      "ärgern": "（sich）生气；惹恼",
+      "interessieren": "（sich für）感兴趣；使感兴趣",
+      "die Idee": "主意，想法（复数 -n）",
+      "der Tipp": "建议，提示（复数 -s）",
+      "vergessen": "忘记（现在时 e 变 i）",
+      "versuchen": "尝试",
+      "offen": "开着的；坦率的",
+      "witzig": "好笑的，风趣的",
+      "darauf": "对此；在它上面",
+      "doch": "（反驳否定问句）不，……；可是；到底",
+      "ganz": "整个的；相当，完全"
+    },
+    "text": [
+      [
+        {
+          "en": "Lena muss heute noch ihre Bewerbung schicken.",
+          "zh": "莱娜今天必须把求职信发出去。"
+        },
+        {
+          "en": "Sie interessiert sich für eine Ausbildung in einer Bibliothek.",
+          "zh": "她想去一家图书馆接受职业培训。"
+        },
+        {
+          "en": "Alles ist auf ihrem Laptop: das Zeugnis, die Notizen, jede Datei.",
+          "zh": "东西都在她的笔记本电脑里：成绩单、笔记，所有文件。"
+        },
+        {
+          "en": "Aber sie hat das Passwort vergessen. So ein Stress!",
+          "zh": "可是她把密码忘了。真让人着急！"
+        }
+      ],
+      [
+        {
+          "en": "Zuerst versucht sie den Namen von ihrem Hund. Falsch.",
+          "zh": "她先试了狗的名字，不对。"
+        },
+        {
+          "en": "Dann versucht sie den Titel von ihrem Lieblingsbuch. Auch falsch.",
+          "zh": "又试了最喜欢的书的书名，也不对。"
+        },
+        {
+          "en": "Sie ärgert sich und ruft ihren Bruder Max an.",
+          "zh": "她很恼火，给弟弟马克斯打了电话。"
+        },
+        {
+          "en": "\"Hast du eine Idee? Ich habe Angst. Um zwölf ist es zu spät!\"",
+          "zh": "“你有主意吗？我好怕，过了十二点就来不及了！”"
+        }
+      ],
+      [
+        {
+          "en": "Max lacht. \"Ich habe einen Tipp: Sieh mal unter den Laptop.\"",
+          "zh": "马克斯笑了：“给你个提示：看看电脑底下。”"
+        },
+        {
+          "en": "Dort ist ein Zettel. Darauf steht: \"Lena, schreib das nie auf Papier!\"",
+          "zh": "那里有张纸条，上面写着：“莱娜，千万别把它写在纸上！”"
+        },
+        {
+          "en": "\"Sehr witzig\", sagt sie. \"Das ist kein Passwort.\"",
+          "zh": "“真好笑，”她说，“这又不是密码。”"
+        },
+        {
+          "en": "\"Doch\", sagt Max. \"Du hast es im Sommer selbst so geplant.\"",
+          "zh": "“就是啊，”马克斯说，“这是你夏天自己想出来的。”"
+        }
+      ],
+      [
+        {
+          "en": "Lena schreibt den ganzen Satz. Der Laptop ist offen!",
+          "zh": "莱娜把整句话打了进去。电脑打开了！"
+        },
+        {
+          "en": "Sie ist froh und schickt die Bewerbung ab.",
+          "zh": "她松了口气，把求职信发了出去。"
+        },
+        {
+          "en": "Dann übt sie den Satz dreimal und wirft den Zettel weg.",
+          "zh": "然后她把这句话练了三遍，扔掉了纸条。"
+        }
+      ]
+    ],
+    "forms": {
+      "bewerbung": "die Bewerbung",
+      "interessiert": "interessieren",
+      "ausbildung": "die Ausbildung",
+      "bibliothek": "die Bibliothek",
+      "laptop": "der Laptop",
+      "zeugnis": "das Zeugnis",
+      "notizen": "die Notiz",
+      "datei": "die Datei",
+      "passwort": "das Passwort",
+      "vergessen": "vergessen",
+      "stress": "der Stress",
+      "zuerst": "zuerst",
+      "versucht": "versuchen",
+      "titel": "der Titel",
+      "ärgert": "ärgern",
+      "idee": "die Idee",
+      "angst": "die Angst",
+      "lacht": "lachen",
+      "tipp": "der Tipp",
+      "mal": "mal",
+      "zettel": "der Zettel",
+      "darauf": "darauf",
+      "papier": "das Papier",
+      "witzig": "witzig",
+      "doch": "doch",
+      "selbst": "selbst",
+      "geplant": "planen",
+      "ganzen": "ganz",
+      "offen": "offen",
+      "froh": "froh",
+      "übt": "üben"
+    }
+  },
+  {
+    "id": "de-der-blaue-schirm",
+    "language": "de",
+    "dict": "goethe-a2",
+    "from": "hoffen",
+    "to": "wirklich",
+    "title": "Der blaue Schirm",
+    "titleZh": "蓝色的雨伞",
+    "words": {
+      "selbst": "亲自，自己",
+      "wenigstens": "至少，起码",
+      "endlich": "终于",
+      "der Schirm": "雨伞（复数 -e）",
+      "nass": "湿的",
+      "das Büro": "办公室（复数 -s）",
+      "denken": "想，思考（an +A）",
+      "bedanken": "（sich）道谢",
+      "beschreiben": "描述",
+      "rufen": "喊，叫",
+      "zeigen": "给……看；指",
+      "lassen": "让；留下（现在时 a 变 ä）",
+      "setzen": "（sich）坐下；放",
+      "verlieren": "丢失；输",
+      "zurückfahren": "（乘车、开车）回去（可分；完成时用 sein；现在时 a 变 ä）",
+      "zurückgeben": "归还（可分；现在时 e 变 i）",
+      "anders": "不同，另外",
+      "furchtbar": "可怕的，糟糕的",
+      "genau": "准确的；正是",
+      "praktisch": "实用的，方便的",
+      "sicher": "安全的；确定的",
+      "wahrscheinlich": "很可能；可能的",
+      "besonders": "特别，尤其",
+      "eigentlich": "其实；到底",
+      "ganz": "整个的；相当，完全",
+      "natürlich": "当然；天然的",
+      "weil": "因为"
+    },
+    "text": [
+      [
+        {
+          "en": "Eigentlich ist Herr Lang ein ganz ruhiger Mann.",
+          "zh": "郎先生其实是个很安静的人。"
+        },
+        {
+          "en": "Aber heute ist alles anders, weil er seinen Schirm verloren hat.",
+          "zh": "可是今天一切都不一样，因为他把伞弄丢了。"
+        },
+        {
+          "en": "\"Ich habe ihn wahrscheinlich im Bus gelassen\", denkt er.",
+          "zh": "他想：“我多半是把它落在公交车上了。”"
+        },
+        {
+          "en": "Er ruft beim Fundbüro an. \"Können Sie den Schirm genau beschreiben?\"",
+          "zh": "他给失物招领处打电话。“您能准确地描述一下那把伞吗？”"
+        }
+      ],
+      [
+        {
+          "en": "\"Er ist blau und nicht besonders schön, aber sehr praktisch.\"",
+          "zh": "“蓝色的，不算特别好看，但很实用。”"
+        },
+        {
+          "en": "\"Hier sind sieben blaue Schirme. Sie müssen selbst kommen.\"",
+          "zh": "“我们这里有七把蓝伞，您得自己来一趟。”"
+        },
+        {
+          "en": "Natürlich regnet es, und Herr Lang wird ganz nass.",
+          "zh": "当然，天正下着雨，郎先生淋得湿透了。"
+        },
+        {
+          "en": "Im Büro zeigt ihm eine Frau die Schirme.",
+          "zh": "在招领处，一位女士把伞拿给他看。"
+        }
+      ],
+      [
+        {
+          "en": "\"Der ist es! Ich bin sicher\", sagt er und bedankt sich.",
+          "zh": "“就是这把！我确定。”他说完道了谢。"
+        },
+        {
+          "en": "Zu Hause setzt er sich aufs Sofa. Endlich ist alles gut.",
+          "zh": "回到家，他在沙发上坐下。总算没事了。"
+        },
+        {
+          "en": "Dann will er den Schirm in den Schrank stellen.",
+          "zh": "然后他想把伞放进柜子里。"
+        },
+        {
+          "en": "Dort steht schon einer. Er ist blau und sehr praktisch.",
+          "zh": "里面已经有一把了，蓝色的，很实用。"
+        }
+      ],
+      [
+        {
+          "en": "\"Das ist ja furchtbar!\", ruft Herr Lang. \"Wem gehört denn dieser hier?\"",
+          "zh": "“这可糟了！”郎先生叫道，“那这把是谁的？”"
+        },
+        {
+          "en": "Er muss sofort zurückfahren und ihn zurückgeben.",
+          "zh": "他得马上坐车回去，把伞还掉。"
+        },
+        {
+          "en": "Es regnet immer noch. Aber jetzt hat er wenigstens zwei Schirme.",
+          "zh": "雨还在下。不过现在他至少有两把伞了。"
+        }
+      ]
+    ],
+    "forms": {
+      "eigentlich": "eigentlich",
+      "ganz": "ganz",
+      "anders": "anders",
+      "weil": "weil",
+      "schirm": "der Schirm",
+      "verloren": "verlieren",
+      "wahrscheinlich": "wahrscheinlich",
+      "gelassen": "lassen",
+      "denkt": "denken",
+      "genau": "genau",
+      "beschreiben": "beschreiben",
+      "besonders": "besonders",
+      "praktisch": "praktisch",
+      "schirme": "der Schirm",
+      "selbst": "selbst",
+      "natürlich": "natürlich",
+      "nass": "nass",
+      "büro": "das Büro",
+      "zeigt": "zeigen",
+      "sicher": "sicher",
+      "bedankt": "bedanken",
+      "setzt": "setzen",
+      "endlich": "endlich",
+      "furchtbar": "furchtbar",
+      "zurückfahren": "zurückfahren",
+      "zurückgeben": "zurückgeben",
+      "wenigstens": "wenigstens"
+    }
+  }
+]
