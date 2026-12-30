@@ -347,8 +347,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     doubtfulLetterRef.current = undefined
     if (press.letter && !isExpected && press.letter === doubtfulLetter) return
     if (isLetterCountHidden && press.letter && typing.times.length === 0 && typing.wrongCount === 0) {
-      if (!isExpected && takeExtraLetter(attempt.word)) return
-      if (canBeExtraLetter(attempt.word)) doubtfulLetterRef.current = press.letter
+      if (!isExpected && takeExtraLetter(attempt.word, now)) return
+      if (canBeExtraLetter(attempt.word, now)) doubtfulLetterRef.current = press.letter
     }
     if (!press.isHardware) attempt.isTouched = true
     const result = typing.type(press.letter, now, press)
