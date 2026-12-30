@@ -64,7 +64,7 @@ export default function SentencePage() {
           <div className="flex flex-1 flex-col items-center justify-center pb-16">
             <div className="flex">
               <EmptyMessage
-                title={isEmpty ? page.emptyTitle : t('sentence.result.finishedDictionary')}
+                title={t(isEmpty ? page.emptyTitle : 'sentence.result.finishedDictionary')}
                 detail={isEmpty ? t('sentence.emptyDetail') : getDictionaryName(dictionary)}
               />
             </div>

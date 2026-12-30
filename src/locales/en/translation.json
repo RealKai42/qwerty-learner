@@ -1000,6 +1000,14 @@
     "place": "Your settings and place are not saved, and are lost when you close the page",
     "detail": "Check that the browser lets this site store data, and that the disk has free space."
   },
+  "fingerKeyboard": {
+    "whileTyping": "Show the next key while typing",
+    "title": "Key and finger hints",
+    "thumb": "Thumb",
+    "withShift": "{{finger}}, Shift with {{other}}",
+    "dictation": "No hints in dictation",
+    "listening": "No hints while listening"
+  },
   "practice": {
     "readTranslation": "Read translation aloud",
     "showWord": "Hold {{key}} to show the whole word",
@@ -1187,7 +1195,7 @@
     "switchGroup": "Change group",
     "typed": "Typed before",
     "empty": "No example sentences in this dictionary yet",
-    "emptyLanguage": "Only sentences of English dictionaries can be typed for now",
+    "notEnglish": "Typing sentences is for English only for now",
     "emptyDetail": "Choose another dictionary, or type the sentences of CET-4. Most English dictionaries have sentences.",
     "chooseDictionary": "Change dictionary",
     "openDefault": "Type the CET-4 sentences",

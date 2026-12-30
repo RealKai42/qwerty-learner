@@ -1000,6 +1000,14 @@
     "place": "设置和练习位置没有保存，关掉页面后会丢失",
     "detail": "请检查浏览器的存储权限和磁盘空间。"
   },
+  "fingerKeyboard": {
+    "whileTyping": "练习时提示下一个键",
+    "title": "键盘提示",
+    "thumb": "拇指",
+    "withShift": "{{finger}}，{{other}}按住 Shift",
+    "dictation": "默写时不提示",
+    "listening": "听写时不提示"
+  },
   "practice": {
     "readTranslation": "朗读释义",
     "showWord": "按住 {{key}} 显示完整单词",
@@ -1187,7 +1195,7 @@
     "switchGroup": "换组",
     "typed": "打过了",
     "empty": "这本词典还没有例句",
-    "emptyLanguage": "打句子暂时只支持英语词典",
+    "notEnglish": "打句子现在只支持英语",
     "emptyDetail": "请换一本词典，或练习 CET-4 的例句。大多数英语词典都有例句。",
     "chooseDictionary": "换词典",
     "openDefault": "打 CET-4 的例句",

@@ -1,0 +1,1050 @@
+[
+  {
+    "id": "de-academic-der-ausreisser",
+    "language": "de",
+    "dict": "german-academic",
+    "from": "das Schaubild",
+    "to": "der Ausreißer",
+    "title": "Der Ausreißer",
+    "titleZh": "异常值",
+    "words": {
+      "das Schaubild": "（考试、讲座里的）图表，示意图（复数 -er）",
+      "das Balkendiagramm": "条形图（长条横着排）（复数 -e）",
+      "Auskunft geben": "提供信息，说明情况（über +A）",
+      "die Erhebung": "（统计上的）调查，数据采集（复数 -en）",
+      "die Achse": "（坐标）轴；车轴（复数 -n）",
+      "ablesen": "（从图表、仪表上）读出，看出；照着念（可分；现在时 e 变 ie）",
+      "im Schnitt": "平均来说（口语、新闻里常用）",
+      "der Befragte": "受访者，被调查的人（按形容词变化）",
+      "knapp": "（放在数字前）差一点，不到；不足的，紧缺的",
+      "der Anteil": "份额，部分（复数 -e）",
+      "betragen": "总计为，达（现在时 a 变 ä）",
+      "rund": "大约；圆的",
+      "das Drittel": "三分之一（复数同形）",
+      "an erster Stelle": "排在第一位",
+      "die Rangliste": "排名表，排行榜（复数 -n）",
+      "mit Abstand": "（与最高级连用）远远，遥遥领先地",
+      "der Ausreißer": "（数据中的）异常值，离群值；离家出走的孩子（复数同形）",
+      "der Durchschnittswert": "平均值（复数 -e）",
+      "erheblich": "相当大的",
+      "der Spitzenreiter": "排名第一者，领先者（复数同形；女性 -in）",
+      "das Schlusslicht": "排最后一名的；（车）尾灯（复数 -er）",
+      "zurückgehen": "减少，下降；回去；起源于（auf +A）（可分；完成时用 sein）",
+      "der Mittelwert": "平均数，均值（复数 -e）",
+      "verdreifachen": "使增至三倍；（sich）变成原来的三倍"
+    },
+    "text": [
+      [
+        {
+          "en": "Heute zeigt Mei im Statistikkurs ihr erstes Schaubild.",
+          "zh": "今天，小梅在统计课上展示她的第一张图表。"
+        },
+        {
+          "en": "Das Balkendiagramm gibt Auskunft über den Kaffeekonsum in ihrem Wohnheim.",
+          "zh": "这张条形图说明了她宿舍楼里大家喝多少咖啡。"
+        },
+        {
+          "en": "Für die Erhebung hat sie an vierzig Türen geklopft.",
+          "zh": "为了做这次调查，她敲了四十扇门。"
+        }
+      ],
+      [
+        {
+          "en": "\"Auf der unteren Achse können Sie die Zahl der Tassen ablesen\", erklärt sie.",
+          "zh": "“在下面的坐标轴上，您可以读出杯数。”她解释说。"
+        },
+        {
+          "en": "\"Im Schnitt trinken die Befragten knapp drei Tassen am Tag.\"",
+          "zh": "“受访者平均每天喝不到三杯。”"
+        },
+        {
+          "en": "\"Der Anteil der reinen Teetrinker beträgt rund ein Drittel.\"",
+          "zh": "“只喝茶的人大约占三分之一。”"
+        },
+        {
+          "en": "\"An erster Stelle der Rangliste steht Zimmer zwölf mit vierzehn Tassen.\"",
+          "zh": "“排行榜第一位是十二号房间，十四杯。”"
+        }
+      ],
+      [
+        {
+          "en": "\"Das ist mit Abstand der höchste Wert\", sagt die Professorin.",
+          "zh": "“这个数值远远高过其他人。”教授说。"
+        },
+        {
+          "en": "\"So ein Ausreißer kann den Durchschnittswert erheblich verändern.\"",
+          "zh": "“这样一个异常值会让平均值变化很大。”"
+        },
+        {
+          "en": "Da steht hinten Ben auf und wird rot: \"Der Spitzenreiter bin ich.\"",
+          "zh": "这时，本从后排站起来，脸红了：“第一名就是我。”"
+        },
+        {
+          "en": "\"Ich koche jeden Morgen vierzehn Tassen, aber für den ganzen Flur.\"",
+          "zh": "“我每天早上煮十四杯，不过是给整层楼煮的。”"
+        },
+        {
+          "en": "\"Selbst trinke ich nur Tee!\"",
+          "zh": "“我自己只喝茶！”"
+        }
+      ],
+      [
+        {
+          "en": "Alle lachen, und aus Platz eins wird das Schlusslicht.",
+          "zh": "大家都笑了，第一名变成了最后一名。"
+        },
+        {
+          "en": "Dadurch geht der Mittelwert auf etwa zweieinhalb Tassen zurück.",
+          "zh": "这样一来，平均数降到了大约两杯半。"
+        },
+        {
+          "en": "Am nächsten Morgen hat sich die Schlange vor Bens Kanne verdreifacht.",
+          "zh": "第二天早上，本的咖啡壶前排的队变成了原来的三倍长。"
+        }
+      ]
+    ],
+    "forms": {
+      "schaubild": "das Schaubild",
+      "balkendiagramm": "das Balkendiagramm",
+      "gibt": "Auskunft geben",
+      "auskunft": "Auskunft geben",
+      "erhebung": "die Erhebung",
+      "achse": "die Achse",
+      "ablesen": "ablesen",
+      "schnitt": "im Schnitt",
+      "befragten": "der Befragte",
+      "knapp": "knapp",
+      "anteil": "der Anteil",
+      "beträgt": "betragen",
+      "rund": "rund",
+      "drittel": "das Drittel",
+      "erster": "an erster Stelle",
+      "stelle": "an erster Stelle",
+      "rangliste": "die Rangliste",
+      "abstand": "mit Abstand",
+      "ausreißer": "der Ausreißer",
+      "durchschnittswert": "der Durchschnittswert",
+      "erheblich": "erheblich",
+      "spitzenreiter": "der Spitzenreiter",
+      "schlusslicht": "das Schlusslicht",
+      "geht": "zurückgehen",
+      "mittelwert": "der Mittelwert",
+      "zurück": "zurückgehen",
+      "verdreifacht": "verdreifachen"
+    }
+  },
+  {
+    "id": "de-academic-das-akademische-viertel",
+    "language": "de",
+    "dict": "german-academic",
+    "from": "die Diskrepanz",
+    "to": "der Studienfachwechsel",
+    "title": "Das akademische Viertel",
+    "titleZh": "晚到的一刻钟",
+    "words": {
+      "das Erstsemester": "大一新生，刚入学的大学生（复数同形）",
+      "das Hauptfach": "主修专业；（中学的）主科（复数 -er，元音变音）",
+      "das Nebenfach": "辅修专业；（中学的）副科（复数 -er，元音变音）",
+      "die Lehrveranstaltung": "（大学里各种）课的总称（复数 -en）",
+      "das Vorlesungsverzeichnis": "课程目录，选课时查时间和教室（复数 -se）",
+      "der Studierendenausweis": "学生证（复数 -e）",
+      "der Hörsaal": "阶梯教室，大教室（复数 -e，元音变音，只写一个 a）",
+      "das Skript": "（教授发的）讲义；剧本（复数 -en 或 -e；表示剧本时 -s）",
+      "das Pflichtmodul": "必修课模块（复数 -e）",
+      "der Kommilitone": "大学同学（第二、三、四格加 -n；复数 -n；女性把词尾 -e 换成 -in）",
+      "mitschreiben": "（边听边）做笔记；参加（笔试）（可分）",
+      "nacharbeiten": "（课后）补上，整理巩固；返工（可分）",
+      "das Tutorium": "（由高年级学生带的）辅导课（复数 -um 变 -en）",
+      "die Lerngruppe": "学习小组（复数 -n）",
+      "benoten": "给……打分，评成绩",
+      "der Studierende": "大学生（正式、不分男女的说法，多用复数）（按形容词变化）",
+      "das akademische Viertel": "晚一刻钟上课的大学惯例，课表写十点，其实十点一刻开始（一般不用复数）",
+      "die Orientierungswoche": "（大学新生的）迎新周（复数 -n）",
+      "die Folie": "幻灯片；（塑料、金属）薄膜（复数 -n）",
+      "die Anwesenheitspflicht": "必须到课的规定（一般不用复数）",
+      "auswendig lernen": "背下来，熟记",
+      "die Klausurenphase": "（学期末）集中考试的几周，考试周（复数 -n）",
+      "die Studienberatung": "（大学的）专业选择与学业咨询（处）（复数 -en）",
+      "der Studienfachwechsel": "换专业，转专业（复数同形）"
+    },
+    "text": [
+      [
+        {
+          "en": "Emil ist Erstsemester mit Hauptfach Chemie und Nebenfach Physik.",
+          "zh": "埃米尔是大一新生，主修化学，辅修物理。"
+        },
+        {
+          "en": "Seine erste Lehrveranstaltung beginnt laut Vorlesungsverzeichnis um zehn.",
+          "zh": "课程目录上写着，他的第一节课十点开始。"
+        },
+        {
+          "en": "Punkt zehn sitzt er mit seinem neuen Studierendenausweis im Hörsaal.",
+          "zh": "十点整，他带着新学生证坐在阶梯教室里。"
+        },
+        {
+          "en": "Nur eine Frau in Jeans ist da und liest ein Skript.",
+          "zh": "只有一位穿牛仔裤的女士在，正看着讲义。"
+        }
+      ],
+      [
+        {
+          "en": "\"Ist dieses Pflichtmodul schwer?\", fragt er die vermeintliche Kommilitonin.",
+          "zh": "“这门必修课难吗？”他问这位他以为是同学的人。"
+        },
+        {
+          "en": "\"Nicht, wenn man mitschreibt und alles nacharbeitet\", sagt sie.",
+          "zh": "“上课记笔记，课后都巩固一遍，就不难。”她说。"
+        },
+        {
+          "en": "\"Ich empfehle Ihnen das Tutorium und eine Lerngruppe.\"",
+          "zh": "“我建议您去上辅导课，再参加一个学习小组。”"
+        },
+        {
+          "en": "Emil wundert sich über das \"Sie\" und flüstert: \"Die Professorin soll streng benoten.\"",
+          "zh": "埃米尔听她用“您”，觉得奇怪，小声说：“听说教授打分很严。”"
+        },
+        {
+          "en": "\"Das habe ich auch gehört\", antwortet sie.",
+          "zh": "“我也听说了。”她回答。"
+        }
+      ],
+      [
+        {
+          "en": "Um Viertel nach zehn ist der Raum voller Studierender.",
+          "zh": "十点一刻，教室里坐满了大学生。"
+        },
+        {
+          "en": "So lernt Emil das akademische Viertel kennen, denn die Orientierungswoche hat er verpasst.",
+          "zh": "埃米尔这才知道有“晚一刻钟上课”这回事，因为他错过了迎新周。"
+        },
+        {
+          "en": "Dann geht die Frau nach vorn und zeigt die erste Folie.",
+          "zh": "接着，那位女士走到前面，放出了第一张幻灯片。"
+        },
+        {
+          "en": "\"Anwesenheitspflicht gibt es nicht, und auswendig lernen müssen Sie wenig\", sagt sie.",
+          "zh": "“不强制到课，要背的东西也不多。”她说。"
+        },
+        {
+          "en": "\"Streng bin ich erst in der Klausurenphase\", fügt sie lächelnd hinzu.",
+          "zh": "“我到考试周才严。”她笑着补了一句。"
+        },
+        {
+          "en": "In der Pause fragt Emil die Studienberatung nach einem Studienfachwechsel.",
+          "zh": "课间，埃米尔去学业咨询处打听换专业的事。"
+        }
+      ]
+    ],
+    "forms": {
+      "erstsemester": "das Erstsemester",
+      "hauptfach": "das Hauptfach",
+      "nebenfach": "das Nebenfach",
+      "lehrveranstaltung": "die Lehrveranstaltung",
+      "vorlesungsverzeichnis": "das Vorlesungsverzeichnis",
+      "studierendenausweis": "der Studierendenausweis",
+      "hörsaal": "der Hörsaal",
+      "skript": "das Skript",
+      "pflichtmodul": "das Pflichtmodul",
+      "kommilitonin": "der Kommilitone",
+      "mitschreibt": "mitschreiben",
+      "nacharbeitet": "nacharbeiten",
+      "tutorium": "das Tutorium",
+      "lerngruppe": "die Lerngruppe",
+      "benoten": "benoten",
+      "studierender": "der Studierende",
+      "akademische": "das akademische Viertel",
+      "viertel": "das akademische Viertel",
+      "orientierungswoche": "die Orientierungswoche",
+      "folie": "die Folie",
+      "anwesenheitspflicht": "die Anwesenheitspflicht",
+      "auswendig": "auswendig lernen",
+      "lernen": "auswendig lernen",
+      "klausurenphase": "die Klausurenphase",
+      "studienberatung": "die Studienberatung",
+      "studienfachwechsel": "der Studienfachwechsel"
+    }
+  },
+  {
+    "id": "de-academic-die-notiz-am-rand",
+    "language": "de",
+    "dict": "german-academic",
+    "from": "die Hausarbeit",
+    "to": "die Fachzeitschrift",
+    "title": "Die Notiz am Rand",
+    "titleZh": "书页边上的批注",
+    "words": {
+      "der Abgabetermin": "上交的截止日期（复数 -e）",
+      "die Bachelorarbeit": "本科毕业论文（复数 -en）",
+      "die Quelle": "（引用的）文献，出处；来源；泉水（复数 -n）",
+      "die Rohfassung": "（文章的）初稿（复数 -en）",
+      "der Hauptteil": "（文章的）主体部分，正文（复数 -e）",
+      "der Beleg": "（论证用的）证据，例证；收据，凭证（复数 -e）",
+      "die Universitätsbibliothek": "大学图书馆（复数 -en）",
+      "die Fernleihe": "馆际互借，从别的城市的图书馆借书（复数 -n）",
+      "die Kernaussage": "中心思想，核心观点（复数 -n）",
+      "die Korrelation": "（统计上的）相关，相关性（复数 -en）",
+      "die Kausalität": "因果关系（复数 -en）",
+      "die Fußnote": "脚注（复数 -n）",
+      "die Kontrollgruppe": "（实验的）对照组（复数 -n）",
+      "die Fehlerquelle": "误差来源，容易出错的地方（复数 -n）",
+      "die Methodik": "（一项研究所用的）一整套方法；方法论（复数 -en）",
+      "die Fristverlängerung": "延期，延长期限（复数 -en）",
+      "die Sprechstunde": "（教授、机关的）答疑时间，接待时间；（医生的）门诊时间（复数 -n）",
+      "der Betreuer": "（论文）指导老师；照管人，辅导员（复数同形；女性 -in）",
+      "die These": "论点（复数 -n）",
+      "die Fachzeitschrift": "专业期刊（复数 -en）",
+      "das Gegenargument": "反面论据，反驳的理由（复数 -e）",
+      "zitieren": "引用",
+      "die Quellenangabe": "（引用时）注明出处（复数 -n）",
+      "der Anhang": "（论文、书末的）附录；（邮件）附件（复数 -e，元音变音）"
+    },
+    "text": [
+      [
+        {
+          "en": "In drei Wochen ist Abgabetermin für die Bachelorarbeit, doch Lea fehlt noch eine Quelle.",
+          "zh": "还有三周就要交本科论文了，可莉娅还缺一份文献。"
+        },
+        {
+          "en": "Die Rohfassung ist fertig, nur im Hauptteil braucht sie einen besseren Beleg.",
+          "zh": "初稿写完了，只是正文里还需要一个更有力的证据。"
+        },
+        {
+          "en": "Die Universitätsbibliothek hat das Buch nicht, also bestellt Lea es per Fernleihe.",
+          "zh": "大学图书馆没有这本书，莉娅就通过馆际互借订了一本。"
+        }
+      ],
+      [
+        {
+          "en": "Nach zehn Tagen kommt es an und ist voller Notizen.",
+          "zh": "十天后书到了，里面写满了批注。"
+        },
+        {
+          "en": "Neben der Kernaussage steht: \"Unsinn, eine Korrelation ist noch keine Kausalität!\"",
+          "zh": "核心观点旁边写着：“胡说，相关还不等于因果！”"
+        },
+        {
+          "en": "Unter einer Fußnote liest sie: \"Wo ist die Kontrollgruppe?\"",
+          "zh": "她在一条脚注下面读到：“对照组在哪儿？”"
+        },
+        {
+          "en": "Lea entdeckt dieselbe Fehlerquelle in ihrer eigenen Methodik.",
+          "zh": "莉娅发现，自己的研究方法里也有同样容易出错的地方。"
+        },
+        {
+          "en": "Ohne Fristverlängerung schreibt sie zwei Kapitel neu.",
+          "zh": "她没有延期，重写了两章。"
+        }
+      ],
+      [
+        {
+          "en": "In der Sprechstunde zeigt sie das Buch ihrem Betreuer.",
+          "zh": "答疑时间，她把书拿给指导老师看。"
+        },
+        {
+          "en": "Er verteidigt genau diese These seit Jahren in jeder Fachzeitschrift.",
+          "zh": "多年来，他在每一本专业期刊上维护的正是这个论点。"
+        },
+        {
+          "en": "Er blättert, wird still und räuspert sich.",
+          "zh": "他翻了翻，不说话了，清了清嗓子。"
+        },
+        {
+          "en": "\"Das ist meine Schrift\", gibt er zu, \"in dieser Stadt habe ich studiert.\"",
+          "zh": "“这是我的字，”他承认，“我就是在那座城市上的大学。”"
+        }
+      ],
+      [
+        {
+          "en": "\"Ihr Gegenargument von damals überzeugt mich immer noch\", sagt Lea.",
+          "zh": "“您当年的反驳理由，我现在还是觉得有道理。”莉娅说。"
+        },
+        {
+          "en": "Er seufzt: \"Dann zitieren Sie mich, aber bitte mit Quellenangabe!\"",
+          "zh": "他叹了口气：“那您就引用我吧，不过请注明出处！”"
+        },
+        {
+          "en": "Das Foto der Seite steht nun im Anhang.",
+          "zh": "那一页的照片现在放在附录里。"
+        }
+      ]
+    ],
+    "forms": {
+      "abgabetermin": "der Abgabetermin",
+      "bachelorarbeit": "die Bachelorarbeit",
+      "quelle": "die Quelle",
+      "rohfassung": "die Rohfassung",
+      "hauptteil": "der Hauptteil",
+      "beleg": "der Beleg",
+      "universitätsbibliothek": "die Universitätsbibliothek",
+      "fernleihe": "die Fernleihe",
+      "kernaussage": "die Kernaussage",
+      "korrelation": "die Korrelation",
+      "kausalität": "die Kausalität",
+      "fußnote": "die Fußnote",
+      "kontrollgruppe": "die Kontrollgruppe",
+      "fehlerquelle": "die Fehlerquelle",
+      "methodik": "die Methodik",
+      "fristverlängerung": "die Fristverlängerung",
+      "sprechstunde": "die Sprechstunde",
+      "betreuer": "der Betreuer",
+      "these": "die These",
+      "fachzeitschrift": "die Fachzeitschrift",
+      "gegenargument": "das Gegenargument",
+      "zitieren": "zitieren",
+      "quellenangabe": "die Quellenangabe",
+      "anhang": "der Anhang"
+    }
+  },
+  {
+    "id": "de-academic-laptops-im-seminar",
+    "language": "de",
+    "dict": "german-academic",
+    "from": "das Phänomen",
+    "to": "differenziert",
+    "title": "Laptops im Seminar",
+    "titleZh": "课上能不能用笔记本电脑",
+    "words": {
+      "die Streitfrage": "有争议的问题（复数 -n）",
+      "obgleich": "虽然，尽管（书面语）",
+      "im Folgenden": "在下文中，下面",
+      "begründen": "说明理由",
+      "einerseits": "一方面",
+      "schlüssig": "（论证）合乎逻辑的，有说服力的",
+      "zusammenfassen": "总结，概括（可分）",
+      "darüber hinaus": "除此之外，而且（最常用）",
+      "anhand": "根据，借助（+G）",
+      "das Fallbeispiel": "（用来说明问题的）实例，案例（复数 -e）",
+      "veranschaulichen": "（用例子、图表）形象地说明",
+      "andererseits": "另一方面",
+      "einwenden": "提出异议，反驳说（gegen +A）（可分）",
+      "aufgrund": "由于（+G）",
+      "beruhen": "基于（auf +D）",
+      "der Trugschluss": "错误的推论，谬误（复数 -e，元音变音）",
+      "demzufolge": "因此，由此可见",
+      "verallgemeinern": "推而广之，一概而论",
+      "kurz gesagt": "简而言之",
+      "differenziert": "细致区分的，考虑到各方面的",
+      "der Lösungsansatz": "解决问题的思路（复数 -e，元音变音）",
+      "unter der Voraussetzung": "在……的前提下（后接 dass 从句）",
+      "der Denkanstoß": "启发，引人思考的提示（复数 -e，元音变音）",
+      "nicht zuletzt": "尤其，很重要的一点是"
+    },
+    "text": [
+      [
+        {
+          "en": "Laptops im Seminar sind an unserer Uni eine echte Streitfrage.",
+          "zh": "研讨课上能不能用笔记本电脑，在我们大学争得很厉害。"
+        },
+        {
+          "en": "Unser Professor will sie verbieten, obgleich er selbst ständig einen benutzt.",
+          "zh": "我们教授想禁止，虽然他自己老在用。"
+        },
+        {
+          "en": "Im Folgenden möchte ich begründen, warum ich ihm nur teilweise zustimme.",
+          "zh": "下面我想说明，为什么我只同意他的一部分看法。"
+        }
+      ],
+      [
+        {
+          "en": "Einerseits ist sein Gedanke durchaus schlüssig: Wer mit der Hand schreibt, muss das Gehörte sofort zusammenfassen.",
+          "zh": "一方面，他的想法确实有道理：用手写的人，必须马上把听到的内容概括出来。"
+        },
+        {
+          "en": "Darüber hinaus lenken bunte Bildschirme auch die Nachbarn ab.",
+          "zh": "除此之外，花花绿绿的屏幕还会让旁边的人分心。"
+        },
+        {
+          "en": "Das lässt sich anhand eines Fallbeispiels veranschaulichen: Paul kaufte gestern neben mir im Seminar Schuhe.",
+          "zh": "这一点可以用一个实例来说明：昨天上研讨课，保罗就在我旁边买鞋。"
+        }
+      ],
+      [
+        {
+          "en": "Andererseits kann man einwenden, dass manche auf ihr Gerät angewiesen sind.",
+          "zh": "另一方面，可以反驳说，有些人离不开自己的设备。"
+        },
+        {
+          "en": "Aufgrund einer Verletzung konnte ich selbst wochenlang nur tippen.",
+          "zh": "我自己就因为受伤，好几个星期只能打字。"
+        },
+        {
+          "en": "Ein Verbot für alle beruht auf einem Trugschluss, denn nicht jeder lernt gleich.",
+          "zh": "对所有人一律禁止，是基于一个错误的推论，因为不是每个人的学习方式都一样。"
+        },
+        {
+          "en": "Man darf hier demzufolge nicht verallgemeinern.",
+          "zh": "因此，在这件事上不能一概而论。"
+        }
+      ],
+      [
+        {
+          "en": "Kurz gesagt, ich bin für einen differenzierten Lösungsansatz.",
+          "zh": "简而言之，我赞成区别对待的解决思路。"
+        },
+        {
+          "en": "Laptops bleiben erlaubt, unter der Voraussetzung, dass niemand damit einkauft.",
+          "zh": "笔记本电脑可以继续用，前提是谁也不拿它买东西。"
+        },
+        {
+          "en": "Einen Denkanstoß gab mir nicht zuletzt mein eigenes Heft.",
+          "zh": "给我启发的，尤其还有我自己的本子。"
+        },
+        {
+          "en": "Meine Notizen vom Montag kann ich nämlich nicht mehr lesen.",
+          "zh": "因为星期一记的笔记，我自己都看不懂了。"
+        }
+      ]
+    ],
+    "forms": {
+      "streitfrage": "die Streitfrage",
+      "obgleich": "obgleich",
+      "folgenden": "im Folgenden",
+      "begründen": "begründen",
+      "einerseits": "einerseits",
+      "schlüssig": "schlüssig",
+      "zusammenfassen": "zusammenfassen",
+      "darüber": "darüber hinaus",
+      "hinaus": "darüber hinaus",
+      "anhand": "anhand",
+      "fallbeispiels": "das Fallbeispiel",
+      "veranschaulichen": "veranschaulichen",
+      "andererseits": "andererseits",
+      "einwenden": "einwenden",
+      "aufgrund": "aufgrund",
+      "beruht": "beruhen",
+      "trugschluss": "der Trugschluss",
+      "demzufolge": "demzufolge",
+      "verallgemeinern": "verallgemeinern",
+      "kurz": "kurz gesagt",
+      "gesagt": "kurz gesagt",
+      "differenzierten": "differenziert",
+      "lösungsansatz": "der Lösungsansatz",
+      "voraussetzung": "unter der Voraussetzung",
+      "denkanstoß": "der Denkanstoß",
+      "zuletzt": "nicht zuletzt"
+    }
+  },
+  {
+    "id": "de-academic-kuehe-am-moor",
+    "language": "de",
+    "dict": "german-academic",
+    "from": "im Großen und Ganzen",
+    "to": "der Kohlenstoff",
+    "title": "Kühe am Moor",
+    "titleZh": "沼泽边的奶牛",
+    "words": {
+      "die Landflucht": "农村人口（大量）流向城市（一般不用复数）",
+      "das Moor": "沼泽，泥炭地（复数 -e）",
+      "einschlägig": "（与某领域）直接相关的，专门的",
+      "schonend": "温和的，尽量不造成损害的",
+      "speichern": "保存，存储",
+      "der Kohlenstoff": "碳（无复数）",
+      "freisetzen": "释放出（气体、能量、物质）（可分）",
+      "das Kohlendioxid": "二氧化碳（无复数）",
+      "der Treibhauseffekt": "温室效应（一般不用复数）",
+      "größtenteils": "大部分，绝大多数",
+      "die Viehzucht": "畜牧业，牲畜养殖（无复数）",
+      "in Betracht ziehen": "考虑到，把……纳入考虑",
+      "die Hitzewelle": "热浪，持续高温天气（复数 -n）",
+      "verdunsten": "（液体慢慢地）蒸发（完成时用 sein）",
+      "die Monokultur": "（农林业的）单一种植，单一作物的田地（复数 -en）",
+      "bewässern": "灌溉（不可分）",
+      "der Dünger": "肥料（复数同形）",
+      "heimisch": "本地的，土生土长的",
+      "bedroht": "受到威胁的，濒危的",
+      "die Ansicht vertreten": "持……看法，主张",
+      "die Artenvielfalt": "物种多样性（无复数）",
+      "ansiedeln": "使（动植物）在某地定居繁衍，引进（企业）；（sich）定居，落户（可分）",
+      "die Abwanderung": "（人口、人才、企业的）外流，迁出（复数 -en）",
+      "der Zuzug": "（人口）迁入（一般不用复数）"
+    },
+    "text": [
+      [
+        {
+          "en": "Das Dorf Auental leidet unter Landflucht, und sein Moor ist fast trocken.",
+          "zh": "奥恩塔尔村的人不断往城里搬，村里的沼泽也快干了。"
+        },
+        {
+          "en": "Die Biologin Hanna kennt die einschlägigen Studien und möchte es schonend wieder nass machen.",
+          "zh": "生物学家汉娜了解相关的研究，想用温和的办法让沼泽重新湿润起来。"
+        },
+        {
+          "en": "\"Nasse Moore speichern Kohlenstoff\", erklärt sie.",
+          "zh": "“湿润的沼泽能储存碳。”她解释说。"
+        },
+        {
+          "en": "\"Trockene setzen Kohlendioxid frei und verstärken den Treibhauseffekt.\"",
+          "zh": "“干掉的沼泽会释放二氧化碳，加剧温室效应。”"
+        }
+      ],
+      [
+        {
+          "en": "Die Nachbarn sind größtenteils dafür.",
+          "zh": "邻居们大多赞成。"
+        },
+        {
+          "en": "Nur Bauer Krüger, der von Viehzucht und Mais lebt, will das nicht in Betracht ziehen.",
+          "zh": "只有靠养牲口和种玉米为生的农民克吕格尔不愿考虑这件事。"
+        },
+        {
+          "en": "Dann kommt eine Hitzewelle, und das Wasser auf den Feldern verdunstet.",
+          "zh": "后来热浪来了，田里的水都蒸发了。"
+        },
+        {
+          "en": "Krüger muss seine Monokultur täglich bewässern, und auch Dünger hilft nicht.",
+          "zh": "克吕格尔每天都得浇那片只种玉米的地，施肥也不管用。"
+        }
+      ],
+      [
+        {
+          "en": "Eines Morgens sind seine Kühe weg.",
+          "zh": "一天早上，他的奶牛不见了。"
+        },
+        {
+          "en": "Sie stehen am feuchten Moorrand, zwischen heimischen und bedrohten Pflanzen.",
+          "zh": "它们站在湿润的沼泽边，周围是本地植物和濒危植物。"
+        },
+        {
+          "en": "\"Meine Kühe vertreten wohl die Ansicht, dass Sie recht haben\", brummt Krüger.",
+          "zh": "“看来我的奶牛认为您是对的。”克吕格尔嘟囔道。"
+        }
+      ],
+      [
+        {
+          "en": "Heute ist das Moor nass, und die Artenvielfalt wächst.",
+          "zh": "如今沼泽湿润了，物种越来越丰富。"
+        },
+        {
+          "en": "Viele Frösche haben sich angesiedelt und sogar zwei junge Familien.",
+          "zh": "很多青蛙在这里安了家，甚至还有两个年轻的家庭。"
+        },
+        {
+          "en": "Nach Jahren der Abwanderung freut sich das Dorf über den Zuzug.",
+          "zh": "人口外流了这么多年，如今有人搬来，村里很高兴。"
+        },
+        {
+          "en": "Nur schlafen die Familien schlecht, weil die Frösche nachts singen.",
+          "zh": "只是这两家人睡不好，因为青蛙夜里唱个不停。"
+        }
+      ]
+    ],
+    "forms": {
+      "landflucht": "die Landflucht",
+      "moor": "das Moor",
+      "einschlägigen": "einschlägig",
+      "schonend": "schonend",
+      "speichern": "speichern",
+      "kohlenstoff": "der Kohlenstoff",
+      "setzen": "freisetzen",
+      "kohlendioxid": "das Kohlendioxid",
+      "frei": "freisetzen",
+      "treibhauseffekt": "der Treibhauseffekt",
+      "größtenteils": "größtenteils",
+      "viehzucht": "die Viehzucht",
+      "betracht": "in Betracht ziehen",
+      "ziehen": "in Betracht ziehen",
+      "hitzewelle": "die Hitzewelle",
+      "verdunstet": "verdunsten",
+      "monokultur": "die Monokultur",
+      "bewässern": "bewässern",
+      "dünger": "der Dünger",
+      "heimischen": "heimisch",
+      "bedrohten": "bedroht",
+      "vertreten": "die Ansicht vertreten",
+      "ansicht": "die Ansicht vertreten",
+      "artenvielfalt": "die Artenvielfalt",
+      "angesiedelt": "ansiedeln",
+      "abwanderung": "die Abwanderung",
+      "zuzug": "der Zuzug"
+    }
+  },
+  {
+    "id": "de-academic-uwe-und-der-assistent",
+    "language": "de",
+    "dict": "german-academic",
+    "from": "der ökologische Fußabdruck",
+    "to": "die Errungenschaft",
+    "title": "Uwe und der Assistent",
+    "titleZh": "乌韦和语音助手",
+    "words": {
+      "die Schichtarbeit": "轮班工作（一般不用复数）",
+      "das Fließband": "流水线，装配传送线（复数 -er，元音变音）",
+      "wegfallen": "（岗位、理由等）消失，不再有，被取消（可分；现在时 a 变 ä；完成时用 sein）",
+      "der Strukturwandel": "（经济、产业的）结构转型（一般不用复数）",
+      "die Umschulung": "转行培训，学一门新职业（复数 -en）",
+      "programmieren": "编程，写程序；给（机器）设定程序",
+      "der Fachkräftemangel": "专业人才短缺（一般不用复数）",
+      "der Quereinsteiger": "转行的人，没有本行学历、从别的行业转来的人（复数同形；女性 -in）",
+      "die Gleitzeit": "弹性工作时间，上下班时间可以自己定（一般不用复数）",
+      "das Homeoffice": "在家办公，居家办公（复数 -s）",
+      "die Spracherkennung": "语音识别（一般不用复数）",
+      "fehleranfällig": "容易出错的",
+      "die künstliche Intelligenz": "人工智能",
+      "die Rechenleistung": "（计算机的）算力，运算能力（复数 -en）",
+      "der Datensatz": "数据集；（数据库里的）一条数据记录（复数 -e，元音变音）",
+      "die Verzerrung": "（数据、结果的）偏差；（声音、图像的）失真，扭曲（复数 -en）",
+      "benachteiligen": "使处于不利地位，歧视（不可分）",
+      "das Mehrgenerationenhaus": "几代人共同居住的房子；多代人交流活动中心（复数 -er，元音变音）",
+      "das Miteinander": "（人与人的）相处，共处（无复数）",
+      "die Eigeninitiative": "主动性，自觉去做事的劲头（一般不用复数）",
+      "die Großfamilie": "（几代人或许多亲戚一起生活的）大家庭（复数 -n）",
+      "das maschinelle Lernen": "机器学习，计算机从数据中自己找出规律",
+      "die Errungenschaft": "成就，成果（复数 -en）",
+      "das Ansehen": "声望，威信（无复数）"
+    },
+    "text": [
+      [
+        {
+          "en": "Dreißig Jahre lang machte Uwe Schichtarbeit am Fließband.",
+          "zh": "乌韦在流水线上倒了三十年班。"
+        },
+        {
+          "en": "Dann fiel seine Stelle durch den Strukturwandel weg.",
+          "zh": "后来产业转型，他的岗位没了。"
+        },
+        {
+          "en": "In einer Umschulung lernte er programmieren.",
+          "zh": "他参加转行培训，学会了编程。"
+        },
+        {
+          "en": "Wegen des Fachkräftemangels stellte eine Softwarefirma den Quereinsteiger gern ein.",
+          "zh": "因为专业人才短缺，一家软件公司很乐意录用他这个转行的人。"
+        }
+      ],
+      [
+        {
+          "en": "Dort gibt es Gleitzeit und Homeoffice, aber auch ein Problem mit dem neuen Sprachassistenten.",
+          "zh": "那里可以弹性上班，也可以在家办公，但新的语音助手有个问题。"
+        },
+        {
+          "en": "Seine Spracherkennung ist bei älteren Menschen mit Dialekt sehr fehleranfällig.",
+          "zh": "碰到说方言的老人，它的语音识别很容易出错。"
+        },
+        {
+          "en": "\"Die künstliche Intelligenz braucht mehr Rechenleistung\", meint die Chefin.",
+          "zh": "“人工智能需要更多算力。”女老板认为。"
+        },
+        {
+          "en": "\"Nein, im Datensatz sprechen nur junge Leute\", sagt Uwe, \"und diese Verzerrung benachteiligt die Alten.\"",
+          "zh": "“不对，数据集里说话的全是年轻人，”乌韦说，“这种偏差对老人不公平。”"
+        }
+      ],
+      [
+        {
+          "en": "Zum Glück wohnt er in einem Mehrgenerationenhaus mit einem herzlichen Miteinander.",
+          "zh": "幸好他住在一栋几代人合住的楼里，大家相处得很亲热。"
+        },
+        {
+          "en": "Aus Eigeninitiative lädt er alle zum Kuchen ein und nimmt ihre Geschichten auf.",
+          "zh": "他主动请大家来吃蛋糕，把他们讲的故事录下来。"
+        },
+        {
+          "en": "Natürlich haben vorher alle zugestimmt.",
+          "zh": "当然，事先大家都同意了。"
+        },
+        {
+          "en": "Frau Petersen erzählt drei Stunden lang von ihrer Großfamilie.",
+          "zh": "彼得森太太讲她的大家庭，一讲就是三个小时。"
+        }
+      ],
+      [
+        {
+          "en": "Dank maschinellem Lernen versteht der Assistent bald fast jeden.",
+          "zh": "靠着机器学习，语音助手很快几乎谁的话都能听懂了。"
+        },
+        {
+          "en": "Die Firma feiert diese Errungenschaft, und Uwes Ansehen steigt.",
+          "zh": "公司庆祝这项成果，乌韦的声望也高了。"
+        },
+        {
+          "en": "Seitdem spricht der Assistent allerdings manchmal Platt und bietet der Chefin Kuchen an.",
+          "zh": "不过从那以后，语音助手有时会说低地德语，还请女老板吃蛋糕。"
+        }
+      ]
+    ],
+    "forms": {
+      "schichtarbeit": "die Schichtarbeit",
+      "fließband": "das Fließband",
+      "fiel": "wegfallen",
+      "strukturwandel": "der Strukturwandel",
+      "umschulung": "die Umschulung",
+      "programmieren": "programmieren",
+      "fachkräftemangels": "der Fachkräftemangel",
+      "quereinsteiger": "der Quereinsteiger",
+      "gleitzeit": "die Gleitzeit",
+      "homeoffice": "das Homeoffice",
+      "spracherkennung": "die Spracherkennung",
+      "fehleranfällig": "fehleranfällig",
+      "künstliche": "die künstliche Intelligenz",
+      "intelligenz": "die künstliche Intelligenz",
+      "rechenleistung": "die Rechenleistung",
+      "datensatz": "der Datensatz",
+      "verzerrung": "die Verzerrung",
+      "benachteiligt": "benachteiligen",
+      "mehrgenerationenhaus": "das Mehrgenerationenhaus",
+      "miteinander": "das Miteinander",
+      "eigeninitiative": "die Eigeninitiative",
+      "großfamilie": "die Großfamilie",
+      "maschinellem": "das maschinelle Lernen",
+      "lernen": "das maschinelle Lernen",
+      "errungenschaft": "die Errungenschaft",
+      "ansehen": "das Ansehen"
+    }
+  },
+  {
+    "id": "de-academic-das-schlafpulver",
+    "language": "de",
+    "dict": "german-academic",
+    "from": "der Dienstleistungssektor",
+    "to": "der Werbespot",
+    "title": "Das Schlafpulver",
+    "titleZh": "助眠粉",
+    "words": {
+      "die Metropole": "大都市（复数 -n）",
+      "der Schlafmangel": "睡眠不足（无复数）",
+      "die Erschöpfung": "精疲力竭；（资源的）耗尽（一般不用复数）",
+      "die Lärmbelastung": "噪声污染，噪声负担（复数 -en）",
+      "das Verkehrsaufkommen": "交通流量，车流量（一般不用复数）",
+      "die sozialen Medien": "社交媒体（只用复数）",
+      "reißerisch": "（标题、报道）耸人听闻的，博眼球的",
+      "der Werbespot": "（电视、电台、网络的）短广告片（复数 -s）",
+      "pflanzlich": "植物性的，来自植物的",
+      "der Tiefschlaf": "深度睡眠，熟睡（无复数）",
+      "das Immunsystem": "免疫系统（复数 -e）",
+      "das Nahrungsergänzungsmittel": "膳食补充剂，保健品（复数同形）",
+      "das Gütesiegel": "质量认证标志（复数同形）",
+      "die Bildschirmzeit": "屏幕使用时间，看手机、电脑的时间（复数 -en）",
+      "die innere Uhr": "生物钟",
+      "die Hülsenfrucht": "豆类，如豌豆、扁豆（复数 -e，元音变音）",
+      "nahrhaft": "有营养的，营养丰富的",
+      "erschwinglich": "（价格）负担得起的",
+      "die Informationsflut": "信息泛滥，铺天盖地的信息（复数 -en）",
+      "die Reizüberflutung": "感官刺激过多，应接不暇（一般不用复数）",
+      "der Bewegungsmangel": "缺乏运动（无复数）",
+      "begrünen": "绿化，在（屋顶、墙面）种上植物（不可分）",
+      "erholsam": "让人恢复精力的，有助于休息的",
+      "die Lebensqualität": "生活质量（一般不用复数）"
+    },
+    "text": [
+      [
+        {
+          "en": "Omar wohnt in einer lauten Metropole und leidet unter Schlafmangel.",
+          "zh": "奥马尔住在一座吵闹的大都市，一直睡眠不足。"
+        },
+        {
+          "en": "Schuld an seiner Erschöpfung ist für ihn die Lärmbelastung durch das Verkehrsaufkommen.",
+          "zh": "他觉得自己这么疲惫，都怪车多带来的噪声。"
+        },
+        {
+          "en": "Nachts sieht er in den sozialen Medien einen reißerischen Werbespot.",
+          "zh": "夜里，他在社交媒体上看到一条很夸张的广告。"
+        },
+        {
+          "en": "Ein pflanzliches Pulver soll Tiefschlaf bringen und auch noch das Immunsystem stärken.",
+          "zh": "说是有一种植物粉能让人睡得很沉，还能增强免疫系统。"
+        }
+      ],
+      [
+        {
+          "en": "\"Das ist nur ein teures Nahrungsergänzungsmittel ohne Gütesiegel\", sagt seine Schwester, eine Ärztin.",
+          "zh": "“那只是一种很贵的保健品，连质量认证都没有。”他当医生的姐姐说。"
+        },
+        {
+          "en": "\"Deine Bildschirmzeit am Abend stört die innere Uhr.\"",
+          "zh": "“你晚上看屏幕的时间扰乱了生物钟。”"
+        },
+        {
+          "en": "\"Und koch mal Hülsenfrüchte, die sind nahrhaft und erschwinglich!\"",
+          "zh": "“还有，煮点豆子吃吧，又有营养又不贵！”"
+        },
+        {
+          "en": "Omar bestellt das Pulver trotzdem.",
+          "zh": "奥马尔还是订了那种粉。"
+        }
+      ],
+      [
+        {
+          "en": "Am selben Abend fällt ihm beim Kochen das Handy in die Linsensuppe.",
+          "zh": "当天晚上做饭时，他的手机掉进了扁豆汤里。"
+        },
+        {
+          "en": "Die Reparatur dauert eine Woche, also lebt er ohne Informationsflut und Reizüberflutung.",
+          "zh": "修手机要一个星期，他就过上了没有海量信息、也没有过多刺激的日子。"
+        },
+        {
+          "en": "Gegen den Bewegungsmangel geht er abends durch begrünte Innenhöfe spazieren.",
+          "zh": "他缺乏运动，晚上就去种满绿植的院子里散步。"
+        },
+        {
+          "en": "Plötzlich sind seine Nächte erholsam, und seine Lebensqualität steigt.",
+          "zh": "忽然间，他夜里休息好了，生活质量也提高了。"
+        }
+      ],
+      [
+        {
+          "en": "Am Samstag klingelt der Paketbote mit dem Pulver dreimal.",
+          "zh": "星期六，快递员带着那包粉来，按了三次门铃。"
+        },
+        {
+          "en": "Omar hört nichts, denn er schläft tief und fest.",
+          "zh": "奥马尔什么也没听见，因为他睡得正香。"
+        }
+      ]
+    ],
+    "forms": {
+      "metropole": "die Metropole",
+      "schlafmangel": "der Schlafmangel",
+      "erschöpfung": "die Erschöpfung",
+      "lärmbelastung": "die Lärmbelastung",
+      "verkehrsaufkommen": "das Verkehrsaufkommen",
+      "sozialen": "die sozialen Medien",
+      "medien": "die sozialen Medien",
+      "reißerischen": "reißerisch",
+      "werbespot": "der Werbespot",
+      "pflanzliches": "pflanzlich",
+      "tiefschlaf": "der Tiefschlaf",
+      "immunsystem": "das Immunsystem",
+      "nahrungsergänzungsmittel": "das Nahrungsergänzungsmittel",
+      "gütesiegel": "das Gütesiegel",
+      "bildschirmzeit": "die Bildschirmzeit",
+      "innere": "die innere Uhr",
+      "uhr": "die innere Uhr",
+      "hülsenfrüchte": "die Hülsenfrucht",
+      "nahrhaft": "nahrhaft",
+      "erschwinglich": "erschwinglich",
+      "informationsflut": "die Informationsflut",
+      "reizüberflutung": "die Reizüberflutung",
+      "bewegungsmangel": "der Bewegungsmangel",
+      "begrünte": "begrünen",
+      "erholsam": "erholsam",
+      "lebensqualität": "die Lebensqualität"
+    }
+  },
+  {
+    "id": "de-academic-ein-sensationeller-fund",
+    "language": "de",
+    "dict": "german-academic",
+    "from": "das Raubtier",
+    "to": "verblüffend",
+    "title": "Ein sensationeller Fund",
+    "titleZh": "惊人的发现",
+    "words": {
+      "das Durchhaltevermögen": "毅力，坚持下去的能力（无复数）",
+      "winzig": "极小的",
+      "hauchdünn": "极薄的，薄如蝉翼的",
+      "umgeben": "环绕，包围（现在时 e 变 i）",
+      "das Gestein": "岩石，岩层（复数 -e）",
+      "intuitiv": "凭直觉的，直觉的；（软件）一看就会用的",
+      "das Fossil": "化石（复数 -ien）",
+      "das Säugetier": "哺乳动物（复数 -e）",
+      "der Vorfahr": "祖先（第二、三、四格加 -en；复数 -en；女性 -in）",
+      "das Mikroskop": "显微镜（复数 -e）",
+      "verblüffend": "令人惊讶的，出人意料的",
+      "das Raubtier": "食肉猛兽（复数 -e）",
+      "die Dichte": "密度（复数 -n）",
+      "die Zusammensetzung": "成分，构成（复数 -en）",
+      "verdrängen": "排挤，取代；（心理上）不去想",
+      "der Stoff": "物质；布料；素材（复数 -e）",
+      "elastisch": "有弹性的",
+      "die Mimik": "面部表情（一般不用复数）",
+      "das Erbgut": "遗传物质，基因组（一般不用复数）",
+      "nachweisbar": "可证实的，能检测到的",
+      "das Verfahren": "方法，工艺；程序，诉讼（复数同形）",
+      "unbewusst": "无意识的，不自觉的",
+      "zersetzen": "分解，使腐烂；（sich）分解，腐烂",
+      "die Evolution": "（生物的）进化；（事物的）逐步演变（一般不用复数）"
+    },
+    "text": [
+      [
+        {
+          "en": "Mit viel Durchhaltevermögen sucht die Studentin Ines seit Stunden im Steinbruch.",
+          "zh": "女大学生伊内丝很有毅力，已经在采石场找了好几个小时。"
+        },
+        {
+          "en": "Endlich sieht sie etwas Winziges unter einer hauchdünnen Staubschicht, umgeben von hartem Gestein.",
+          "zh": "终于，她在薄薄一层灰下面看到一个极小的东西，周围都是坚硬的岩石。"
+        },
+        {
+          "en": "Intuitiv denkt sie an ein Fossil, vielleicht an den Zahn eines frühen Säugetiers.",
+          "zh": "凭直觉，她想到了化石，也许是某种早期哺乳动物的牙齿。"
+        },
+        {
+          "en": "Im Kopf schreibt sie schon ein Buch über unsere Vorfahren.",
+          "zh": "她脑子里已经在写一本关于我们祖先的书了。"
+        }
+      ],
+      [
+        {
+          "en": "Unter dem Mikroskop erkennt sie verblüffend klare Bissspuren, vielleicht von einem Raubtier.",
+          "zh": "在显微镜下，她看到了清楚得惊人的咬痕，也许是食肉猛兽留下的。"
+        },
+        {
+          "en": "Die Dichte ist jedoch zu gering für einen Stein.",
+          "zh": "可是它的密度太小，不可能是石头。"
+        },
+        {
+          "en": "Auch die Zusammensetzung ist seltsam, aber Ines verdrängt ihre Zweifel.",
+          "zh": "成分也很奇怪，但伊内丝不去想心里的疑问。"
+        },
+        {
+          "en": "Dann drückt sie darauf, und der Stoff ist elastisch.",
+          "zh": "然后她按了一下，这东西居然有弹性。"
+        }
+      ],
+      [
+        {
+          "en": "Ihre Kollegin Vera schweigt, doch ihre Mimik verrät alles.",
+          "zh": "同事薇拉没说话，但表情说明了一切。"
+        },
+        {
+          "en": "\"Darin ist sicher Erbgut nachweisbar\", sagt sie, \"ich kenne ein gutes Verfahren.\"",
+          "zh": "“里面肯定能检测到遗传物质，”她说，“我知道一种好方法。”"
+        },
+        {
+          "en": "\"Nicht nötig\", murmelt Professor Adler und wird rot.",
+          "zh": "“没必要。”阿德勒教授小声说，脸红了。"
+        },
+        {
+          "en": "\"Ich kaue beim Nachdenken unbewusst Kaugummi, und gestern war ich im Steinbruch.\"",
+          "zh": "“我想事情的时候会不自觉地嚼口香糖，而昨天我去过采石场。”"
+        }
+      ],
+      [
+        {
+          "en": "Ines behält ihren Fund, denn Kaugummi zersetzt sich kaum.",
+          "zh": "伊内丝留下了她的发现，因为口香糖几乎不分解。"
+        },
+        {
+          "en": "In einer Million Jahren hält man ihn vielleicht für einen Beweis der Evolution.",
+          "zh": "再过一百万年，也许有人会把它当成进化的证据。"
+        }
+      ]
+    ],
+    "forms": {
+      "durchhaltevermögen": "das Durchhaltevermögen",
+      "winziges": "winzig",
+      "hauchdünnen": "hauchdünn",
+      "umgeben": "umgeben",
+      "gestein": "das Gestein",
+      "intuitiv": "intuitiv",
+      "fossil": "das Fossil",
+      "säugetiers": "das Säugetier",
+      "vorfahren": "der Vorfahr",
+      "mikroskop": "das Mikroskop",
+      "verblüffend": "verblüffend",
+      "raubtier": "das Raubtier",
+      "dichte": "die Dichte",
+      "zusammensetzung": "die Zusammensetzung",
+      "verdrängt": "verdrängen",
+      "stoff": "der Stoff",
+      "elastisch": "elastisch",
+      "mimik": "die Mimik",
+      "erbgut": "das Erbgut",
+      "nachweisbar": "nachweisbar",
+      "verfahren": "das Verfahren",
+      "unbewusst": "unbewusst",
+      "zersetzt": "zersetzen",
+      "evolution": "die Evolution"
+    }
+  }
+]

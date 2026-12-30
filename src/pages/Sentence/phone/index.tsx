@@ -87,7 +87,7 @@ export default function PhoneSentencePage() {
         />
       ) : isEmpty || isFinished ? (
         <PhoneNotice
-          title={isEmpty ? page.emptyTitle : t('sentence.result.finishedDictionary')}
+          title={t(isEmpty ? page.emptyTitle : 'sentence.result.finishedDictionary')}
           detail={isEmpty ? t('sentence.emptyDetail') : dictionaryName}
           actions={[
             isEmpty
