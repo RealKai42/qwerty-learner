@@ -1,0 +1,531 @@
+[
+  {
+    "id": "fr-travail-la-machine-de-l-accueil",
+    "language": "fr",
+    "dict": "french-work",
+    "from": "l'emploi",
+    "to": "la photocopieuse",
+    "title": "La machine de l'accueil",
+    "titleZh": "前台的那台机器",
+    "words": {
+      "l'entretien d'embauche": "招聘面试（阳性）",
+      "l'entreprise": "企业，公司（阴性）",
+      "l'offre d'emploi": "招聘启事，招聘职位（阴性）",
+      "le CV": "简历（复数同形）",
+      "l'accueil": "前台，接待处；接待（阳性）",
+      "l'imprimante": "打印机（阴性）",
+      "en panne": "坏了，出故障",
+      "le technicien": "技术员（阴性 -ne）",
+      "le candidat": "应聘者；候选人（阴性 -e）",
+      "le poste": "职位，岗位；（电话）分机",
+      "le comptable": "会计（阳性，阴性同形）",
+      "le directeur": "经理，主任；校长（阴性词尾 -trice）",
+      "le bureau": "办公室；书桌（复数 -x）",
+      "la formation": "培训；学历，教育背景",
+      "l'expérience professionnelle": "工作经验（阴性）",
+      "le point fort": "强项，优点",
+      "le point faible": "弱点，短处",
+      "autonome": "能独立工作的；自主的",
+      "polyvalent": "多面手的，能胜任多种工作的",
+      "embaucher": "雇用，录用",
+      "signer": "签字",
+      "le CDI": "无固定期限合同，长期合同（复数同形）",
+      "le salaire": "工资",
+      "la photocopieuse": "复印机"
+    },
+    "text": [
+      [
+        {
+          "en": "Awa a un entretien d'embauche dans une petite entreprise de jouets.",
+          "zh": "阿瓦要去一家小玩具公司参加招聘面试。"
+        },
+        {
+          "en": "Dans le bus, elle relit l'offre d'emploi et son CV.",
+          "zh": "在公交车上，她又看了一遍招聘启事和自己的简历。"
+        },
+        {
+          "en": "À l'accueil, tout le monde est autour de l'imprimante.",
+          "zh": "在前台，所有人都围着打印机。"
+        }
+      ],
+      [
+        {
+          "en": "\"Elle est en panne, dit un homme en cravate, et un gros client arrive !\"",
+          "zh": "“它坏了，”一个打领带的男人说，“有个大客户马上就到！”"
+        },
+        {
+          "en": "Awa ouvre la machine, enlève un papier coincé, et tout repart.",
+          "zh": "阿瓦打开机器，取出一张卡住的纸，一切又恢复了正常。"
+        },
+        {
+          "en": "\"Merci, vous êtes la nouvelle technicienne ?\"",
+          "zh": "“谢谢，您是新来的技术员吗？”"
+        },
+        {
+          "en": "\"Non, je suis candidate au poste de comptable.\"",
+          "zh": "“不是，我是来应聘会计职位的。”"
+        }
+      ],
+      [
+        {
+          "en": "L'homme rit : c'est le directeur, et il l'invite dans son bureau.",
+          "zh": "那个男人笑了：他就是经理，他请她到自己的办公室去。"
+        },
+        {
+          "en": "Ils parlent de sa formation, de son expérience professionnelle et de ses points forts.",
+          "zh": "他们谈到她的教育背景、工作经验和强项。"
+        },
+        {
+          "en": "\"Et votre point faible ?\" demande-t-il.",
+          "zh": "“那您的弱点呢？”他问。"
+        },
+        {
+          "en": "\"J'ouvre toutes les machines\", répond Awa.",
+          "zh": "“什么机器我都要打开看看。”阿瓦回答。"
+        },
+        {
+          "en": "\"Vous êtes autonome et polyvalente, je vous embauche !\"",
+          "zh": "“您能独立工作，又是多面手，我录用您了！”"
+        }
+      ],
+      [
+        {
+          "en": "Une semaine plus tard, elle signe son CDI, avec un bon salaire.",
+          "zh": "一个星期后，她签了长期合同，工资不错。"
+        },
+        {
+          "en": "Le premier jour, un petit mot l'attend sur sa table.",
+          "zh": "上班第一天，她桌上放着一张小纸条。"
+        },
+        {
+          "en": "\"Bienvenue, Awa ! La photocopieuse ne marche plus.\"",
+          "zh": "“欢迎，阿瓦！复印机不好用了。”"
+        }
+      ]
+    ],
+    "forms": {
+      "entretien": "l'entretien d'embauche",
+      "d'embauche": "l'entretien d'embauche",
+      "entreprise": "l'entreprise",
+      "l'offre": "l'offre d'emploi",
+      "d'emploi": "l'offre d'emploi",
+      "cv": "le CV",
+      "l'accueil": "l'accueil",
+      "l'imprimante": "l'imprimante",
+      "panne": "en panne",
+      "technicienne": "le technicien",
+      "candidate": "le candidat",
+      "poste": "le poste",
+      "comptable": "le comptable",
+      "directeur": "le directeur",
+      "bureau": "le bureau",
+      "formation": "la formation",
+      "expérience": "l'expérience professionnelle",
+      "professionnelle": "l'expérience professionnelle",
+      "points": "le point fort",
+      "forts": "le point fort",
+      "point": "le point faible",
+      "faible": "le point faible",
+      "autonome": "autonome",
+      "polyvalente": "polyvalent",
+      "embauche": "embaucher",
+      "signe": "signer",
+      "cdi": "le CDI",
+      "salaire": "le salaire",
+      "photocopieuse": "la photocopieuse"
+    }
+  },
+  {
+    "id": "fr-travail-envoye-a-tous",
+    "language": "fr",
+    "dict": "french-work",
+    "from": "le PDG",
+    "to": "valider",
+    "title": "Envoyé à tous",
+    "titleZh": "发给了所有人",
+    "words": {
+      "débordé": "忙不过来的",
+      "la réunion": "会议；聚会",
+      "le courriel": "电子邮件（正式说法）",
+      "le collègue": "同事（阳性，阴性同形）",
+      "l'ordre du jour": "（会议）议程（阳性）",
+      "le compte rendu": "会议纪要，报告（复数两部分都加 -s）",
+      "la diapositive": "幻灯片",
+      "le destinataire": "收件人（阳性，阴性同形）",
+      "la société": "公司；社会",
+      "le service": "部门；服务",
+      "occupé": "（电话）占线的；忙碌的",
+      "la direction": "领导层，管理层；方向",
+      "convoquer": "召集，通知（某人）到场",
+      "la salle de réunion": "会议室",
+      "la démission": "辞职",
+      "le PDG": "董事长兼总经理（复数同形）",
+      "le responsable": "负责人，主管（阳性，阴性同形）",
+      "prendre la parole": "发言，开始讲话",
+      "la visioconférence": "视频会议",
+      "le planning": "日程表，进度表",
+      "la tâche": "任务",
+      "tomber d'accord": "达成一致（+ sur）",
+      "annuler": "取消",
+      "la messagerie": "语音信箱；（收发消息的）邮箱系统",
+      "valider": "批准，确认"
+    },
+    "text": [
+      [
+        {
+          "en": "Vendredi soir, Julien est débordé, et la réunion du lundi l'énerve.",
+          "zh": "星期五晚上，朱利安忙不过来，星期一的例会让他心烦。"
+        },
+        {
+          "en": "Il écrit un courriel à Sonia, sa collègue préférée.",
+          "zh": "他给最喜欢的同事索尼娅写了一封电子邮件。"
+        },
+        {
+          "en": "\"L'ordre du jour est trop long, et personne ne lit le compte rendu.\"",
+          "zh": "“议程太长，会议纪要也没人看。”"
+        },
+        {
+          "en": "\"Moi, je dors pendant les diapositives !\"",
+          "zh": "“我呢，放幻灯片的时候我都在睡觉！”"
+        },
+        {
+          "en": "Il clique, puis il voit le nom du destinataire : toute la société.",
+          "zh": "他点了发送，然后才看到收件人的名字：全公司。"
+        }
+      ],
+      [
+        {
+          "en": "Il appelle le service informatique, mais la ligne est occupée.",
+          "zh": "他给信息技术部门打电话，可是占线。"
+        },
+        {
+          "en": "Lundi matin, la direction le convoque dans la grande salle de réunion.",
+          "zh": "星期一早上，管理层通知他到大会议室去。"
+        },
+        {
+          "en": "Dans sa poche, Julien a déjà sa lettre de démission.",
+          "zh": "朱利安口袋里已经装好了辞职信。"
+        }
+      ],
+      [
+        {
+          "en": "Le PDG et tous les responsables sont là.",
+          "zh": "董事长和所有的主管都在。"
+        },
+        {
+          "en": "\"Nous avons lu votre message, alors prenez la parole.\"",
+          "zh": "“我们看了您的邮件，那就请您发言吧。”"
+        },
+        {
+          "en": "Julien propose dix minutes de visioconférence, un planning clair et des tâches précises.",
+          "zh": "朱利安提议：开十分钟视频会议，进度表要清楚，任务要具体。"
+        },
+        {
+          "en": "Tout le monde tombe d'accord, et la réunion du lundi est annulée.",
+          "zh": "大家达成了一致，星期一的例会取消了。"
+        }
+      ],
+      [
+        {
+          "en": "Le soir, il trouve un message du PDG dans sa messagerie.",
+          "zh": "晚上，他在邮箱里看到董事长发来的一封邮件。"
+        },
+        {
+          "en": "\"Votre idée est validée, merci. Moi aussi, je dormais.\"",
+          "zh": "“您的主意批准了，谢谢。我以前也在睡觉。”"
+        }
+      ]
+    ],
+    "forms": {
+      "débordé": "débordé",
+      "courriel": "le courriel",
+      "collègue": "le collègue",
+      "l'ordre": "l'ordre du jour",
+      "jour": "l'ordre du jour",
+      "compte": "le compte rendu",
+      "rendu": "le compte rendu",
+      "diapositives": "la diapositive",
+      "destinataire": "le destinataire",
+      "société": "la société",
+      "service": "le service",
+      "occupée": "occupé",
+      "direction": "la direction",
+      "convoque": "convoquer",
+      "salle": "la salle de réunion",
+      "démission": "la démission",
+      "pdg": "le PDG",
+      "responsables": "le responsable",
+      "prenez": "prendre la parole",
+      "parole": "prendre la parole",
+      "visioconférence": "la visioconférence",
+      "planning": "le planning",
+      "tâches": "la tâche",
+      "tombe": "tomber d'accord",
+      "d'accord": "tomber d'accord",
+      "annulée": "annuler",
+      "messagerie": "la messagerie",
+      "validée": "valider"
+    }
+  },
+  {
+    "id": "fr-travail-deux-zeros-de-trop",
+    "language": "fr",
+    "dict": "french-work",
+    "from": "l'étape",
+    "to": "toutes taxes comprises",
+    "title": "Deux zéros de trop",
+    "titleZh": "多打了两个零",
+    "words": {
+      "les achats": "采购，采购部；买的东西（阳性复数）",
+      "la PME": "中小企业（复数同形）",
+      "le client": "顾客，客户（阴性 -e）",
+      "le fournisseur": "供应商（阴性词尾 -se）",
+      "le catalogue": "产品目录",
+      "le prix": "价格；奖（复数同形）",
+      "négocier": "谈判，商议",
+      "la remise": "折扣，减价；交付",
+      "le bon de commande": "订货单",
+      "l'acompte": "定金，预付款（阳性）",
+      "le transporteur": "运输公司，承运人",
+      "le conteneur": "集装箱",
+      "la douane": "海关",
+      "la facture": "发票，账单",
+      "l'entrepôt": "仓库（阳性）",
+      "le budget": "预算",
+      "le patron": "老板（阴性 -ne）",
+      "la marchandise": "货物，商品",
+      "le coût": "成本，费用",
+      "le stock": "库存",
+      "la livraison": "送货，交货",
+      "la commande": "订单，订购",
+      "le bénéfice": "利润；好处",
+      "le service commercial": "销售部"
+    },
+    "text": [
+      [
+        {
+          "en": "Farida travaillait aux achats d'une PME et cherchait cent tasses pour les clients.",
+          "zh": "法丽达在一家中小企业的采购部工作，要找一百个杯子送客户。"
+        },
+        {
+          "en": "Un fournisseur avait un beau catalogue et des prix intéressants.",
+          "zh": "有一家供应商，产品目录很漂亮，价格也合适。"
+        },
+        {
+          "en": "Elle a négocié une remise, envoyé le bon de commande et payé un acompte.",
+          "zh": "她谈下了一个折扣，发出订货单，付了定金。"
+        }
+      ],
+      [
+        {
+          "en": "Un mois plus tard, le transporteur a appelé : \"Votre conteneur est à la douane.\"",
+          "zh": "一个月后，运输公司打来电话：“您的集装箱到海关了。”"
+        },
+        {
+          "en": "\"Un conteneur, pour cent tasses ?\" a demandé Farida, pâle.",
+          "zh": "“一百个杯子，用一个集装箱？”法丽达脸色发白地问。"
+        },
+        {
+          "en": "Elle a relu la facture : elle avait tapé deux zéros de trop.",
+          "zh": "她又看了一遍发票：她多打了两个零。"
+        }
+      ],
+      [
+        {
+          "en": "L'entrepôt était plein, et le budget était vide.",
+          "zh": "仓库满了，预算空了。"
+        },
+        {
+          "en": "Son patron voulait rendre la marchandise, mais le coût était trop élevé.",
+          "zh": "她的老板想退货，可是成本太高。"
+        },
+        {
+          "en": "Alors Farida a photographié le stock et a écrit une annonce.",
+          "zh": "于是法丽达给库存拍了照，写了一则广告。"
+        },
+        {
+          "en": "\"Dix mille tasses cherchent un bureau : livraison rapide !\"",
+          "zh": "“一万个杯子寻找办公桌：送货迅速！”"
+        },
+        {
+          "en": "L'annonce a fait rire tout le pays, et les commandes sont arrivées.",
+          "zh": "这则广告逗乐了全国，订单纷纷来了。"
+        },
+        {
+          "en": "En deux mois, ils ont tout vendu, avec un joli bénéfice.",
+          "zh": "两个月里，他们全卖光了，还赚了一笔可观的利润。"
+        }
+      ],
+      [
+        {
+          "en": "Aujourd'hui, Farida dirige le service commercial.",
+          "zh": "如今，法丽达领导着销售部。"
+        },
+        {
+          "en": "Mais avant de signer, elle compte les zéros deux fois.",
+          "zh": "不过签字之前，她要把零数两遍。"
+        }
+      ]
+    ],
+    "forms": {
+      "achats": "les achats",
+      "pme": "la PME",
+      "clients": "le client",
+      "fournisseur": "le fournisseur",
+      "catalogue": "le catalogue",
+      "prix": "le prix",
+      "négocié": "négocier",
+      "remise": "la remise",
+      "bon": "le bon de commande",
+      "commande": "le bon de commande",
+      "acompte": "l'acompte",
+      "transporteur": "le transporteur",
+      "conteneur": "le conteneur",
+      "douane": "la douane",
+      "facture": "la facture",
+      "l'entrepôt": "l'entrepôt",
+      "budget": "le budget",
+      "patron": "le patron",
+      "marchandise": "la marchandise",
+      "coût": "le coût",
+      "stock": "le stock",
+      "livraison": "la livraison",
+      "commandes": "la commande",
+      "bénéfice": "le bénéfice",
+      "service": "le service commercial",
+      "commercial": "le service commercial"
+    }
+  },
+  {
+    "id": "fr-travail-la-cigogne-du-chantier",
+    "language": "fr",
+    "dict": "french-work",
+    "from": "la TVA",
+    "to": "la retraite",
+    "title": "La cigogne du chantier",
+    "titleZh": "工地上的白鹳",
+    "words": {
+      "le chef de chantier": "工地负责人，工长",
+      "les travaux": "工程，施工（阳性复数）",
+      "l'usine": "工厂（阴性）",
+      "prendre du retard": "延误，进度落后",
+      "le chantier": "工地",
+      "le stagiaire": "实习生（阳性，阴性同形）",
+      "le casque": "安全帽，头盔；耳机",
+      "le gilet de sécurité": "反光背心",
+      "les chaussures de sécurité": "劳保鞋，安全鞋（阴性复数）",
+      "la grue": "吊车，起重机；鹤",
+      "le maître d'ouvrage": "（工程的）业主，建设单位",
+      "urgent": "紧急的",
+      "le contrat": "合同",
+      "l'équipe": "团队，小组；队（阴性）",
+      "donner un coup de main": "（口语）帮个忙，搭把手",
+      "le maçon": "泥瓦工（阴性 -ne）",
+      "le ciment": "水泥",
+      "l'électricien": "电工（阳性；阴性 -ne）",
+      "l'échafaudage": "脚手架（阳性）",
+      "l'ambiance": "气氛（阴性）",
+      "la pause": "休息，歇一会儿",
+      "l'ouvrier": "工人（阳性；阴性词尾 -ère）",
+      "dans les temps": "按时，没有误期",
+      "aux normes": "符合标准的"
+    },
+    "text": [
+      [
+        {
+          "en": "Marco est chef de chantier, et les travaux de l'usine ont pris du retard.",
+          "zh": "马可是工地负责人，工厂的施工进度落后了。"
+        },
+        {
+          "en": "Un matin de mars, il accueille sur le chantier Inès, une stagiaire.",
+          "zh": "三月的一个早上，他在工地上迎来了实习生伊内丝。"
+        },
+        {
+          "en": "Elle met son casque, son gilet de sécurité et ses chaussures de sécurité.",
+          "zh": "她戴上安全帽，穿上反光背心和劳保鞋。"
+        }
+      ],
+      [
+        {
+          "en": "Soudain, elle lève la tête et crie : \"Arrêtez la grue !\"",
+          "zh": "突然，她抬起头喊道：“吊车停下！”"
+        },
+        {
+          "en": "Une cigogne a fait son nid en haut.",
+          "zh": "一只白鹳在高处筑了巢。"
+        },
+        {
+          "en": "Marco appelle le maître d'ouvrage, qui n'est pas content.",
+          "zh": "马可给业主打电话，业主不高兴。"
+        },
+        {
+          "en": "\"C'est urgent, et votre cigogne n'est pas dans le contrat !\"",
+          "zh": "“事情很急，而且合同里可没有您的白鹳！”"
+        },
+        {
+          "en": "Mais l'équipe refuse de toucher au nid.",
+          "zh": "可是全队都不肯动那个鸟巢。"
+        }
+      ],
+      [
+        {
+          "en": "Alors tout le monde donne un coup de main.",
+          "zh": "于是人人都来搭把手。"
+        },
+        {
+          "en": "Les maçons portent le ciment, et les électriciens montent l'échafaudage.",
+          "zh": "泥瓦工搬水泥，电工搭脚手架。"
+        },
+        {
+          "en": "C'est dur, mais l'ambiance est excellente.",
+          "zh": "活儿很累，但是气氛好极了。"
+        },
+        {
+          "en": "Pendant la pause, chaque ouvrier regarde grandir les petits.",
+          "zh": "休息的时候，每个工人都看着小鸟一天天长大。"
+        }
+      ],
+      [
+        {
+          "en": "En juillet, l'usine est finie dans les temps et aux normes.",
+          "zh": "七月，工厂按时完工，符合标准。"
+        },
+        {
+          "en": "L'oiseau est déjà parti avec ses petits.",
+          "zh": "那只鸟已经带着小鸟飞走了。"
+        },
+        {
+          "en": "Sur le mur, le maître d'ouvrage a fait peindre une cigogne avec un casque.",
+          "zh": "业主让人在墙上画了一只戴安全帽的白鹳。"
+        }
+      ]
+    ],
+    "forms": {
+      "chef": "le chef de chantier",
+      "travaux": "les travaux",
+      "l'usine": "l'usine",
+      "pris": "prendre du retard",
+      "retard": "prendre du retard",
+      "stagiaire": "le stagiaire",
+      "casque": "le casque",
+      "gilet": "le gilet de sécurité",
+      "chaussures": "les chaussures de sécurité",
+      "grue": "la grue",
+      "urgent": "urgent",
+      "contrat": "le contrat",
+      "l'équipe": "l'équipe",
+      "donne": "donner un coup de main",
+      "coup": "donner un coup de main",
+      "main": "donner un coup de main",
+      "maçons": "le maçon",
+      "ciment": "le ciment",
+      "électriciens": "l'électricien",
+      "l'échafaudage": "l'échafaudage",
+      "l'ambiance": "l'ambiance",
+      "pause": "la pause",
+      "ouvrier": "l'ouvrier",
+      "temps": "dans les temps",
+      "normes": "aux normes"
+    }
+  }
+]

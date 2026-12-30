@@ -97,6 +97,15 @@ export const isTransVisibleAtom = atomWithSafeStorage('isTransVisible', readStor
 /** For a language with letters of its own, the keyboard under the word that shows where they are. */
 export const isShowKeyboardAtom = atomWithSafeStorage('isShowKeyboard', readStoredValue('isShowKeyboard', true))
 
+/** The keyboard under the word that shows the next key and its finger. */
+export const isShowFingersAtom = atomWithSafeStorage('isShowFingers', readStoredValue('isShowFingers', false))
+
+/** The languages that are typed with the keys of a Latin keyboard. Korean has a keyboard of its own. */
+export const canShowFingersAtom = atom((get) =>
+  ['en', 'code', 'romaji', 'de', 'fr', 'es', 'it', 'pt', 'id'].includes(get(currentDictInfoAtom).language),
+)
+export const isShowingFingersAtom = atom((get) => get(isShowFingersAtom) && get(canShowFingersAtom))
+
 /** The German letters that the user has typed on a usual keyboard, and needs no tip for any more. */
 export const knownLetterKeysAtom = atomWithSafeStorage<string[]>('knownLetterKeys', readStoredValue<string[]>('knownLetterKeys', []))
 

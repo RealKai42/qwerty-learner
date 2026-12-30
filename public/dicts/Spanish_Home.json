@@ -1,0 +1,2234 @@
+[
+  {
+    "name": "la puerta",
+    "trans": [
+      "名. 门"
+    ]
+  },
+  {
+    "name": "la ventana",
+    "trans": [
+      "名. 窗户"
+    ]
+  },
+  {
+    "name": "la pared",
+    "trans": [
+      "名. 墙，墙壁"
+    ]
+  },
+  {
+    "name": "el techo",
+    "trans": [
+      "名. 天花板；屋顶"
+    ]
+  },
+  {
+    "name": "el suelo",
+    "trans": [
+      "名. 地面，地板；土地"
+    ]
+  },
+  {
+    "name": "la llave",
+    "trans": [
+      "名. 钥匙"
+    ]
+  },
+  {
+    "name": "la habitación",
+    "trans": [
+      "名. 房间"
+    ]
+  },
+  {
+    "name": "el dormitorio",
+    "trans": [
+      "名. 卧室"
+    ]
+  },
+  {
+    "name": "el salón",
+    "trans": [
+      "名. 客厅；大厅（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "la cocina",
+    "trans": [
+      "名. 厨房；烹饪；炉灶"
+    ]
+  },
+  {
+    "name": "el baño",
+    "trans": [
+      "名. 卫生间；洗澡"
+    ]
+  },
+  {
+    "name": "el pasillo",
+    "trans": [
+      "名. 走廊，过道"
+    ]
+  },
+  {
+    "name": "el jardín",
+    "trans": [
+      "名. 花园（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "la cama",
+    "trans": [
+      "名. 床"
+    ]
+  },
+  {
+    "name": "la mesa",
+    "trans": [
+      "名. 桌子"
+    ]
+  },
+  {
+    "name": "la silla",
+    "trans": [
+      "名. 椅子"
+    ]
+  },
+  {
+    "name": "el armario",
+    "trans": [
+      "名. 衣柜，柜子"
+    ]
+  },
+  {
+    "name": "la lámpara",
+    "trans": [
+      "名. 灯"
+    ]
+  },
+  {
+    "name": "la luz",
+    "trans": [
+      "名. 光；灯；电（复数词尾 -ces）"
+    ]
+  },
+  {
+    "name": "el espejo",
+    "trans": [
+      "名. 镜子"
+    ]
+  },
+  {
+    "name": "el reloj",
+    "trans": [
+      "名. 钟，表（复数 -es）"
+    ]
+  },
+  {
+    "name": "el cuadro",
+    "trans": [
+      "名. 画；方格"
+    ]
+  },
+  {
+    "name": "la ducha",
+    "trans": [
+      "名. 淋浴"
+    ]
+  },
+  {
+    "name": "el horno",
+    "trans": [
+      "名. 烤箱，炉子"
+    ]
+  },
+  {
+    "name": "la olla",
+    "trans": [
+      "名. 汤锅，深锅"
+    ]
+  },
+  {
+    "name": "la sartén",
+    "trans": [
+      "名. 平底锅（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "el plato",
+    "trans": [
+      "名. 盘子；菜，一道菜"
+    ]
+  },
+  {
+    "name": "el vaso",
+    "trans": [
+      "名. 玻璃杯，杯子"
+    ]
+  },
+  {
+    "name": "la taza",
+    "trans": [
+      "名. （带把的）杯子"
+    ]
+  },
+  {
+    "name": "el cuchillo",
+    "trans": [
+      "名. 刀"
+    ]
+  },
+  {
+    "name": "la cuchara",
+    "trans": [
+      "名. 勺子"
+    ]
+  },
+  {
+    "name": "el tenedor",
+    "trans": [
+      "名. 叉子"
+    ]
+  },
+  {
+    "name": "la basura",
+    "trans": [
+      "名. 垃圾；垃圾桶"
+    ]
+  },
+  {
+    "name": "el lápiz",
+    "trans": [
+      "名. 铅笔（复数词尾 -ces）"
+    ]
+  },
+  {
+    "name": "el cuaderno",
+    "trans": [
+      "名. 本子，练习本"
+    ]
+  },
+  {
+    "name": "limpiar",
+    "trans": [
+      "动. 打扫，弄干净"
+    ]
+  },
+  {
+    "name": "lavar",
+    "trans": [
+      "动. 洗"
+    ]
+  },
+  {
+    "name": "el sofá",
+    "trans": [
+      "名. 沙发"
+    ]
+  },
+  {
+    "name": "el sillón",
+    "trans": [
+      "名. 单人沙发，扶手椅（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "el cojín",
+    "trans": [
+      "名. 靠垫，抱枕（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "la mesa de centro",
+    "trans": [
+      "名. 茶几"
+    ]
+  },
+  {
+    "name": "la alfombra",
+    "trans": [
+      "名. 地毯"
+    ]
+  },
+  {
+    "name": "el mando a distancia",
+    "trans": [
+      "名. 遥控器（拉美多说 el control remoto）"
+    ]
+  },
+  {
+    "name": "la estantería",
+    "trans": [
+      "名. 书架，置物架"
+    ]
+  },
+  {
+    "name": "la balda",
+    "trans": [
+      "名. （柜子、书架的）隔板，搁板"
+    ]
+  },
+  {
+    "name": "la cortina",
+    "trans": [
+      "名. 窗帘"
+    ]
+  },
+  {
+    "name": "el visillo",
+    "trans": [
+      "名. （薄的）纱帘"
+    ]
+  },
+  {
+    "name": "la persiana",
+    "trans": [
+      "名. （窗外的）卷帘，百叶窗"
+    ]
+  },
+  {
+    "name": "el interruptor",
+    "trans": [
+      "名. （墙上的）电灯开关（复数 -es）"
+    ]
+  },
+  {
+    "name": "el enchufe",
+    "trans": [
+      "名. 插座；插头"
+    ]
+  },
+  {
+    "name": "la regleta",
+    "trans": [
+      "名. 插线板，排插"
+    ]
+  },
+  {
+    "name": "el alargador",
+    "trans": [
+      "名. 延长线，接线板（复数 -es）"
+    ]
+  },
+  {
+    "name": "la bombilla",
+    "trans": [
+      "名. 灯泡（拉美有些国家说 el foco）"
+    ]
+  },
+  {
+    "name": "el marco de fotos",
+    "trans": [
+      "名. 相框"
+    ]
+  },
+  {
+    "name": "el jarrón",
+    "trans": [
+      "名. 花瓶（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "el altavoz",
+    "trans": [
+      "名. 音箱，扬声器（复数词尾 -ces；拉美说 el parlante 或 la bocina）"
+    ]
+  },
+  {
+    "name": "el ventilador",
+    "trans": [
+      "名. 电风扇（复数 -es）"
+    ]
+  },
+  {
+    "name": "el radiador",
+    "trans": [
+      "名. 暖气片（复数 -es）"
+    ]
+  },
+  {
+    "name": "el termostato",
+    "trans": [
+      "名. （控制室温的）温控器"
+    ]
+  },
+  {
+    "name": "el recibidor",
+    "trans": [
+      "名. 门厅，玄关（复数 -es）"
+    ]
+  },
+  {
+    "name": "el perchero",
+    "trans": [
+      "名. 衣帽架，挂衣架"
+    ]
+  },
+  {
+    "name": "el felpudo",
+    "trans": [
+      "名. （门口的）蹭鞋垫，地垫"
+    ]
+  },
+  {
+    "name": "el parqué",
+    "trans": [
+      "名. 木地板（复数 -s）"
+    ]
+  },
+  {
+    "name": "la mesilla de noche",
+    "trans": [
+      "名. 床头柜"
+    ]
+  },
+  {
+    "name": "el somier",
+    "trans": [
+      "名. 床架，床板（托床垫的）（复数 -es）"
+    ]
+  },
+  {
+    "name": "el colchón",
+    "trans": [
+      "名. 床垫（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "la almohada",
+    "trans": [
+      "名. 枕头"
+    ]
+  },
+  {
+    "name": "la funda de almohada",
+    "trans": [
+      "名. 枕套"
+    ]
+  },
+  {
+    "name": "la sábana",
+    "trans": [
+      "名. 床单"
+    ]
+  },
+  {
+    "name": "la sábana bajera",
+    "trans": [
+      "名. 床笠，铺在下面的床单"
+    ]
+  },
+  {
+    "name": "el edredón",
+    "trans": [
+      "名. 被子，羽绒被（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "la funda nórdica",
+    "trans": [
+      "名. 被套"
+    ]
+  },
+  {
+    "name": "la manta",
+    "trans": [
+      "名. 毯子（拉美多说 la cobija、la frazada）"
+    ]
+  },
+  {
+    "name": "la colcha",
+    "trans": [
+      "名. 床罩"
+    ]
+  },
+  {
+    "name": "la litera",
+    "trans": [
+      "名. 上下铺，双层床"
+    ]
+  },
+  {
+    "name": "el despertador",
+    "trans": [
+      "名. 闹钟（复数 -es）"
+    ]
+  },
+  {
+    "name": "la cómoda",
+    "trans": [
+      "名. 斗柜，五斗橱"
+    ]
+  },
+  {
+    "name": "el cajón",
+    "trans": [
+      "名. 抽屉（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "el zapatero",
+    "trans": [
+      "名. 鞋柜；鞋匠（阴性 -a）"
+    ]
+  },
+  {
+    "name": "la percha",
+    "trans": [
+      "名. 衣架（拉美也说 el gancho）"
+    ]
+  },
+  {
+    "name": "hacer la cama",
+    "trans": [
+      "短语. 铺床，叠被子（不规则）"
+    ]
+  },
+  {
+    "name": "cambiar las sábanas",
+    "trans": [
+      "短语. 换床单"
+    ]
+  },
+  {
+    "name": "el fregadero",
+    "trans": [
+      "名. （厨房的）洗碗池，水槽"
+    ]
+  },
+  {
+    "name": "la encimera",
+    "trans": [
+      "名. （厨房的）操作台，台面"
+    ]
+  },
+  {
+    "name": "el escurreplatos",
+    "trans": [
+      "名. 沥水架，碗碟架（复数同形）"
+    ]
+  },
+  {
+    "name": "la placa de inducción",
+    "trans": [
+      "名. 电磁炉灶"
+    ]
+  },
+  {
+    "name": "la campana extractora",
+    "trans": [
+      "名. 抽油烟机"
+    ]
+  },
+  {
+    "name": "la nevera",
+    "trans": [
+      "名. 冰箱（也说 el frigorífico）"
+    ]
+  },
+  {
+    "name": "el congelador",
+    "trans": [
+      "名. 冷冻室，冰柜（复数 -es）"
+    ]
+  },
+  {
+    "name": "el lavavajillas",
+    "trans": [
+      "名. 洗碗机（复数同形）"
+    ]
+  },
+  {
+    "name": "el microondas",
+    "trans": [
+      "名. 微波炉（复数同形）"
+    ]
+  },
+  {
+    "name": "la tostadora",
+    "trans": [
+      "名. 烤面包机"
+    ]
+  },
+  {
+    "name": "el hervidor",
+    "trans": [
+      "名. 电热水壶，烧水壶（复数 -es）"
+    ]
+  },
+  {
+    "name": "la cafetera",
+    "trans": [
+      "名. 咖啡机，咖啡壶"
+    ]
+  },
+  {
+    "name": "la freidora de aire",
+    "trans": [
+      "名. 空气炸锅"
+    ]
+  },
+  {
+    "name": "el exprimidor",
+    "trans": [
+      "名. 榨汁器（榨橙子、柠檬等）（复数 -es）"
+    ]
+  },
+  {
+    "name": "el mechero",
+    "trans": [
+      "名. 打火机（拉美多说 el encendedor）"
+    ]
+  },
+  {
+    "name": "la cerilla",
+    "trans": [
+      "名. 火柴（拉美多说 el fósforo）"
+    ]
+  },
+  {
+    "name": "el delantal",
+    "trans": [
+      "名. 围裙（复数 -es）"
+    ]
+  },
+  {
+    "name": "el paño de cocina",
+    "trans": [
+      "名. 擦碗布，厨房抹布"
+    ]
+  },
+  {
+    "name": "la manopla",
+    "trans": [
+      "名. （隔热的）厚手套；连指手套"
+    ]
+  },
+  {
+    "name": "el salvamanteles",
+    "trans": [
+      "名. 隔热垫，锅垫（复数同形）"
+    ]
+  },
+  {
+    "name": "el mantel",
+    "trans": [
+      "名. 桌布（复数 -es）"
+    ]
+  },
+  {
+    "name": "la vajilla",
+    "trans": [
+      "名. （成套的）碗碟，餐具"
+    ]
+  },
+  {
+    "name": "fregar los platos",
+    "trans": [
+      "短语. 洗碗（现在时 e 变 ie；变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "hacer la colada",
+    "trans": [
+      "短语. 洗衣服（不规则；拉美说 lavar la ropa）"
+    ]
+  },
+  {
+    "name": "barrer",
+    "trans": [
+      "动. 扫（地）"
+    ]
+  },
+  {
+    "name": "quitar el polvo",
+    "trans": [
+      "短语. 擦灰，掸灰"
+    ]
+  },
+  {
+    "name": "sacar la basura",
+    "trans": [
+      "短语. 倒垃圾（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "el robot aspirador",
+    "trans": [
+      "名. 扫地机器人（复数两个词都变）"
+    ]
+  },
+  {
+    "name": "la escoba",
+    "trans": [
+      "名. 扫帚"
+    ]
+  },
+  {
+    "name": "la fregona",
+    "trans": [
+      "名. 拖把（拉美说 el trapeador 等）"
+    ]
+  },
+  {
+    "name": "el comedero",
+    "trans": [
+      "名. （宠物的）食盆"
+    ]
+  },
+  {
+    "name": "el pienso",
+    "trans": [
+      "名. （猫狗等的）干粮，饲料"
+    ]
+  },
+  {
+    "name": "la maceta",
+    "trans": [
+      "名. 花盆"
+    ]
+  },
+  {
+    "name": "atascado",
+    "trans": [
+      "形. 堵住的，卡住的"
+    ]
+  },
+  {
+    "name": "el recogedor",
+    "trans": [
+      "名. 簸箕（复数 -es；拉美多说 la pala）"
+    ]
+  },
+  {
+    "name": "el cubo",
+    "trans": [
+      "名. 水桶，桶（拉美多说 el balde、la cubeta）"
+    ]
+  },
+  {
+    "name": "el trapo",
+    "trans": [
+      "名. 抹布，旧布"
+    ]
+  },
+  {
+    "name": "el pósit",
+    "trans": [
+      "名. 便利贴（复数 -s）"
+    ]
+  },
+  {
+    "name": "los cubiertos",
+    "trans": [
+      "名. 刀叉勺，餐具"
+    ]
+  },
+  {
+    "name": "el cuenco",
+    "trans": [
+      "名. 碗，钵（拉美也说 el bol、el tazón）"
+    ]
+  },
+  {
+    "name": "la fuente",
+    "trans": [
+      "名. （盛菜上桌的）大盘子；喷泉；来源"
+    ]
+  },
+  {
+    "name": "el cucharón",
+    "trans": [
+      "名. 长柄汤勺（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "la espumadera",
+    "trans": [
+      "名. 漏勺"
+    ]
+  },
+  {
+    "name": "el embudo",
+    "trans": [
+      "名. 漏斗"
+    ]
+  },
+  {
+    "name": "el abrelatas",
+    "trans": [
+      "名. 开罐器（复数同形）"
+    ]
+  },
+  {
+    "name": "el abrebotellas",
+    "trans": [
+      "名. 开瓶器（起瓶盖的）（复数同形）"
+    ]
+  },
+  {
+    "name": "el sacacorchos",
+    "trans": [
+      "名. （开葡萄酒的）螺旋开瓶器（复数同形）"
+    ]
+  },
+  {
+    "name": "el táper",
+    "trans": [
+      "名. 保鲜盒，饭盒（复数 -es）"
+    ]
+  },
+  {
+    "name": "el termo",
+    "trans": [
+      "名. 保温杯，保温瓶；（储水式）热水器"
+    ]
+  },
+  {
+    "name": "el papel de aluminio",
+    "trans": [
+      "名. 铝箔纸，锡纸"
+    ]
+  },
+  {
+    "name": "el film transparente",
+    "trans": [
+      "名. 保鲜膜"
+    ]
+  },
+  {
+    "name": "el papel de cocina",
+    "trans": [
+      "名. 厨房纸巾"
+    ]
+  },
+  {
+    "name": "la despensa",
+    "trans": [
+      "名. 食品储藏室，储藏柜"
+    ]
+  },
+  {
+    "name": "el cubo de la basura",
+    "trans": [
+      "名. 垃圾桶（家里的）"
+    ]
+  },
+  {
+    "name": "el lavabo",
+    "trans": [
+      "名. 洗手池；洗手间"
+    ]
+  },
+  {
+    "name": "el grifo",
+    "trans": [
+      "名. 水龙头（拉美多说 la llave、la canilla）"
+    ]
+  },
+  {
+    "name": "el váter",
+    "trans": [
+      "名. 马桶；厕所（复数 -es；拉美多说 el inodoro）"
+    ]
+  },
+  {
+    "name": "la cisterna",
+    "trans": [
+      "名. （马桶的）水箱"
+    ]
+  },
+  {
+    "name": "tirar de la cadena",
+    "trans": [
+      "短语. 冲厕所，冲马桶"
+    ]
+  },
+  {
+    "name": "el papel higiénico",
+    "trans": [
+      "名. 卫生纸"
+    ]
+  },
+  {
+    "name": "la escobilla",
+    "trans": [
+      "名. 马桶刷；小刷子"
+    ]
+  },
+  {
+    "name": "la bañera",
+    "trans": [
+      "名. 浴缸"
+    ]
+  },
+  {
+    "name": "la mampara",
+    "trans": [
+      "名. （淋浴间的）玻璃隔断"
+    ]
+  },
+  {
+    "name": "la alcachofa de la ducha",
+    "trans": [
+      "名. 淋浴喷头，花洒"
+    ]
+  },
+  {
+    "name": "el desagüe",
+    "trans": [
+      "名. 下水口，排水管"
+    ]
+  },
+  {
+    "name": "el tapón",
+    "trans": [
+      "名. 塞子；瓶盖（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "el azulejo",
+    "trans": [
+      "名. 瓷砖"
+    ]
+  },
+  {
+    "name": "la toalla",
+    "trans": [
+      "名. 毛巾"
+    ]
+  },
+  {
+    "name": "el albornoz",
+    "trans": [
+      "名. 浴袍（复数词尾 -ces；拉美多说 la bata de baño）"
+    ]
+  },
+  {
+    "name": "la esponja",
+    "trans": [
+      "名. 海绵；沐浴球"
+    ]
+  },
+  {
+    "name": "el jabón",
+    "trans": [
+      "名. 肥皂（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "el gel de ducha",
+    "trans": [
+      "名. 沐浴露"
+    ]
+  },
+  {
+    "name": "el champú",
+    "trans": [
+      "名. 洗发水（复数 -s）"
+    ]
+  },
+  {
+    "name": "el acondicionador",
+    "trans": [
+      "名. 护发素（复数 -es）"
+    ]
+  },
+  {
+    "name": "el cepillo de dientes",
+    "trans": [
+      "名. 牙刷"
+    ]
+  },
+  {
+    "name": "la pasta de dientes",
+    "trans": [
+      "名. 牙膏"
+    ]
+  },
+  {
+    "name": "el hilo dental",
+    "trans": [
+      "名. 牙线"
+    ]
+  },
+  {
+    "name": "el secador",
+    "trans": [
+      "名. 吹风机（复数 -es）"
+    ]
+  },
+  {
+    "name": "el peine",
+    "trans": [
+      "名. 梳子"
+    ]
+  },
+  {
+    "name": "la maquinilla de afeitar",
+    "trans": [
+      "名. 剃须刀"
+    ]
+  },
+  {
+    "name": "el cortaúñas",
+    "trans": [
+      "名. 指甲刀（复数同形）"
+    ]
+  },
+  {
+    "name": "las pinzas de depilar",
+    "trans": [
+      "名. 眉毛夹，镊子"
+    ]
+  },
+  {
+    "name": "el bastoncillo",
+    "trans": [
+      "名. 棉签"
+    ]
+  },
+  {
+    "name": "el desodorante",
+    "trans": [
+      "名. 止汗露，除臭剂"
+    ]
+  },
+  {
+    "name": "la crema hidratante",
+    "trans": [
+      "名. 保湿霜，润肤霜"
+    ]
+  },
+  {
+    "name": "la báscula",
+    "trans": [
+      "名. 体重秤；秤"
+    ]
+  },
+  {
+    "name": "el desatascador",
+    "trans": [
+      "名. 皮搋子，马桶疏通器（复数 -es）"
+    ]
+  },
+  {
+    "name": "la terraza",
+    "trans": [
+      "名. 露台，阳台；（餐馆的）露天座位"
+    ]
+  },
+  {
+    "name": "la barandilla",
+    "trans": [
+      "名. 栏杆，扶手"
+    ]
+  },
+  {
+    "name": "el toldo",
+    "trans": [
+      "名. 遮阳篷"
+    ]
+  },
+  {
+    "name": "la sombrilla",
+    "trans": [
+      "名. 遮阳伞"
+    ]
+  },
+  {
+    "name": "la mosquitera",
+    "trans": [
+      "名. 纱窗；蚊帐"
+    ]
+  },
+  {
+    "name": "la tumbona",
+    "trans": [
+      "名. 躺椅"
+    ]
+  },
+  {
+    "name": "la barbacoa",
+    "trans": [
+      "名. 烧烤炉；烧烤聚会"
+    ]
+  },
+  {
+    "name": "la regadera",
+    "trans": [
+      "名. 浇水壶；（拉美）淋浴喷头"
+    ]
+  },
+  {
+    "name": "regar las plantas",
+    "trans": [
+      "短语. 给植物浇水（现在时 e 变 ie；变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "la manguera",
+    "trans": [
+      "名. 水管，软管（浇水用）"
+    ]
+  },
+  {
+    "name": "el césped",
+    "trans": [
+      "名. 草坪"
+    ]
+  },
+  {
+    "name": "cortar el césped",
+    "trans": [
+      "短语. 修剪草坪，割草"
+    ]
+  },
+  {
+    "name": "la mala hierba",
+    "trans": [
+      "名. 杂草"
+    ]
+  },
+  {
+    "name": "la valla",
+    "trans": [
+      "名. 围栏，栅栏"
+    ]
+  },
+  {
+    "name": "la caja de herramientas",
+    "trans": [
+      "名. 工具箱"
+    ]
+  },
+  {
+    "name": "el martillo",
+    "trans": [
+      "名. 锤子"
+    ]
+  },
+  {
+    "name": "el clavo",
+    "trans": [
+      "名. 钉子"
+    ]
+  },
+  {
+    "name": "el destornillador",
+    "trans": [
+      "名. 螺丝刀（复数 -es）"
+    ]
+  },
+  {
+    "name": "el tornillo",
+    "trans": [
+      "名. 螺丝"
+    ]
+  },
+  {
+    "name": "la tuerca",
+    "trans": [
+      "名. 螺母"
+    ]
+  },
+  {
+    "name": "la llave inglesa",
+    "trans": [
+      "名. 活动扳手"
+    ]
+  },
+  {
+    "name": "los alicates",
+    "trans": [
+      "名. 钳子（也用单数）"
+    ]
+  },
+  {
+    "name": "el taladro",
+    "trans": [
+      "名. 电钻"
+    ]
+  },
+  {
+    "name": "el taco",
+    "trans": [
+      "名. （固定螺丝的）膨胀塞；墨西哥卷饼"
+    ]
+  },
+  {
+    "name": "la sierra",
+    "trans": [
+      "名. 锯子；山脉"
+    ]
+  },
+  {
+    "name": "la cinta métrica",
+    "trans": [
+      "名. 卷尺"
+    ]
+  },
+  {
+    "name": "la cinta aislante",
+    "trans": [
+      "名. 绝缘胶布，电工胶带"
+    ]
+  },
+  {
+    "name": "la escalera de mano",
+    "trans": [
+      "名. 梯子"
+    ]
+  },
+  {
+    "name": "la brocha",
+    "trans": [
+      "名. （刷漆的）刷子"
+    ]
+  },
+  {
+    "name": "el rodillo",
+    "trans": [
+      "名. 滚筒刷；擀面杖"
+    ]
+  },
+  {
+    "name": "el pegamento",
+    "trans": [
+      "名. 胶水（拉美也说 la goma）"
+    ]
+  },
+  {
+    "name": "la linterna",
+    "trans": [
+      "名. 手电筒"
+    ]
+  },
+  {
+    "name": "la pila",
+    "trans": [
+      "名. 电池（干电池）；一堆"
+    ]
+  },
+  {
+    "name": "el gancho",
+    "trans": [
+      "名. 挂钩；（拉美）衣架"
+    ]
+  },
+  {
+    "name": "el cuadro eléctrico",
+    "trans": [
+      "名. 配电箱，电闸箱"
+    ]
+  },
+  {
+    "name": "la chapuza",
+    "trans": [
+      "名. 粗糙的活儿，瞎凑合的修理（口语）"
+    ]
+  },
+  {
+    "name": "montar un mueble",
+    "trans": [
+      "短语. 组装家具"
+    ]
+  },
+  {
+    "name": "cambiar una bombilla",
+    "trans": [
+      "短语. 换灯泡"
+    ]
+  },
+  {
+    "name": "gotear",
+    "trans": [
+      "动. 滴水，漏水"
+    ]
+  },
+  {
+    "name": "fundirse",
+    "trans": [
+      "动. （灯泡、保险丝）烧坏；融化"
+    ]
+  },
+  {
+    "name": "la aspiradora",
+    "trans": [
+      "名. 吸尘器"
+    ]
+  },
+  {
+    "name": "pasar la aspiradora",
+    "trans": [
+      "短语. 用吸尘器吸地"
+    ]
+  },
+  {
+    "name": "fregar el suelo",
+    "trans": [
+      "短语. 拖地（现在时 e 变 ie；变位时拼写有变化；拉美多说 trapear）"
+    ]
+  },
+  {
+    "name": "el estropajo",
+    "trans": [
+      "名. 洗碗用的百洁布，刷锅布"
+    ]
+  },
+  {
+    "name": "la bayeta",
+    "trans": [
+      "名. （擦台面的）抹布，吸水布"
+    ]
+  },
+  {
+    "name": "el plumero",
+    "trans": [
+      "名. 鸡毛掸子，掸子"
+    ]
+  },
+  {
+    "name": "limpiar los cristales",
+    "trans": [
+      "短语. 擦窗户玻璃"
+    ]
+  },
+  {
+    "name": "la lejía",
+    "trans": [
+      "名. 漂白水（拉美说 el cloro、la lavandina 等）"
+    ]
+  },
+  {
+    "name": "el detergente",
+    "trans": [
+      "名. 洗衣液，洗衣粉；洗涤剂"
+    ]
+  },
+  {
+    "name": "el suavizante",
+    "trans": [
+      "名. （衣物）柔顺剂"
+    ]
+  },
+  {
+    "name": "la pelusa",
+    "trans": [
+      "名. （灰尘、衣物的）毛絮，绒毛"
+    ]
+  },
+  {
+    "name": "la telaraña",
+    "trans": [
+      "名. 蜘蛛网"
+    ]
+  },
+  {
+    "name": "el moho",
+    "trans": [
+      "名. 霉，霉斑"
+    ]
+  },
+  {
+    "name": "la cal",
+    "trans": [
+      "名. 水垢；石灰"
+    ]
+  },
+  {
+    "name": "ventilar",
+    "trans": [
+      "动. 通风，开窗换气"
+    ]
+  },
+  {
+    "name": "el ambientador",
+    "trans": [
+      "名. 空气清新剂（复数 -es）"
+    ]
+  },
+  {
+    "name": "recoger la mesa",
+    "trans": [
+      "短语. （饭后）收拾餐桌（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "poner la mesa",
+    "trans": [
+      "短语. 摆餐具，摆桌子（不规则）"
+    ]
+  },
+  {
+    "name": "poner el lavavajillas",
+    "trans": [
+      "短语. 开洗碗机（不规则）"
+    ]
+  },
+  {
+    "name": "el cesto de la ropa",
+    "trans": [
+      "名. 洗衣篮，脏衣篓"
+    ]
+  },
+  {
+    "name": "la lavadora",
+    "trans": [
+      "名. 洗衣机"
+    ]
+  },
+  {
+    "name": "la secadora",
+    "trans": [
+      "名. 烘干机"
+    ]
+  },
+  {
+    "name": "tender la ropa",
+    "trans": [
+      "短语. 晾衣服（现在时 e 变 ie）"
+    ]
+  },
+  {
+    "name": "el tendedero",
+    "trans": [
+      "名. 晾衣架，晾衣绳"
+    ]
+  },
+  {
+    "name": "la pinza de la ropa",
+    "trans": [
+      "名. 晾衣夹"
+    ]
+  },
+  {
+    "name": "recoger la ropa",
+    "trans": [
+      "短语. 收衣服（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "doblar la ropa",
+    "trans": [
+      "短语. 叠衣服"
+    ]
+  },
+  {
+    "name": "la plancha",
+    "trans": [
+      "名. 熨斗；铁板"
+    ]
+  },
+  {
+    "name": "la tabla de planchar",
+    "trans": [
+      "名. 熨衣板"
+    ]
+  },
+  {
+    "name": "planchar",
+    "trans": [
+      "动. 熨（衣服）"
+    ]
+  },
+  {
+    "name": "arrugado",
+    "trans": [
+      "形. 皱的，起皱的"
+    ]
+  },
+  {
+    "name": "encoger",
+    "trans": [
+      "动. 缩水，变小（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "desteñir",
+    "trans": [
+      "动. 掉色，褪色（现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "lavar a mano",
+    "trans": [
+      "短语. 手洗"
+    ]
+  },
+  {
+    "name": "bajar la basura",
+    "trans": [
+      "短语. 下楼倒垃圾"
+    ]
+  },
+  {
+    "name": "la bolsa de basura",
+    "trans": [
+      "名. 垃圾袋"
+    ]
+  },
+  {
+    "name": "el contenedor",
+    "trans": [
+      "名. （街上的）大垃圾桶，分类回收箱；集装箱（复数 -es）"
+    ]
+  },
+  {
+    "name": "la papelera",
+    "trans": [
+      "名. 废纸篓，（街上的）垃圾桶"
+    ]
+  },
+  {
+    "name": "el escritorio",
+    "trans": [
+      "名. 写字台；（电脑）桌面"
+    ]
+  },
+  {
+    "name": "el flexo",
+    "trans": [
+      "名. （可弯曲的）台灯"
+    ]
+  },
+  {
+    "name": "el rotulador",
+    "trans": [
+      "名. 马克笔，水彩笔（复数 -es；拉美多说 el marcador、el plumón）"
+    ]
+  },
+  {
+    "name": "el subrayador",
+    "trans": [
+      "名. 荧光笔（复数 -es；拉美多说 el resaltador）"
+    ]
+  },
+  {
+    "name": "el portaminas",
+    "trans": [
+      "名. 自动铅笔（复数同形）"
+    ]
+  },
+  {
+    "name": "el sacapuntas",
+    "trans": [
+      "名. 卷笔刀，转笔刀（复数同形）"
+    ]
+  },
+  {
+    "name": "la goma de borrar",
+    "trans": [
+      "名. 橡皮"
+    ]
+  },
+  {
+    "name": "la regla",
+    "trans": [
+      "名. 尺子；规则"
+    ]
+  },
+  {
+    "name": "las tijeras",
+    "trans": [
+      "名. 剪刀"
+    ]
+  },
+  {
+    "name": "el cúter",
+    "trans": [
+      "名. 美工刀，裁纸刀（复数 -es）"
+    ]
+  },
+  {
+    "name": "la grapadora",
+    "trans": [
+      "名. 订书机（拉美也说 la abrochadora）"
+    ]
+  },
+  {
+    "name": "la grapa",
+    "trans": [
+      "名. 订书钉"
+    ]
+  },
+  {
+    "name": "el clip",
+    "trans": [
+      "名. 回形针（复数 -s）"
+    ]
+  },
+  {
+    "name": "la chincheta",
+    "trans": [
+      "名. 图钉（拉美也说 la tachuela）"
+    ]
+  },
+  {
+    "name": "el celo",
+    "trans": [
+      "名. 透明胶带（拉美说 la cinta adhesiva 等）"
+    ]
+  },
+  {
+    "name": "la libreta",
+    "trans": [
+      "名. 小本子，笔记本"
+    ]
+  },
+  {
+    "name": "el folio",
+    "trans": [
+      "名. （A4）白纸，复印纸"
+    ]
+  },
+  {
+    "name": "el archivador",
+    "trans": [
+      "名. 文件夹（大的），文件柜（复数 -es）"
+    ]
+  },
+  {
+    "name": "la funda de plástico",
+    "trans": [
+      "名. 塑料文件袋，透明插页"
+    ]
+  },
+  {
+    "name": "el estuche",
+    "trans": [
+      "名. 笔袋；（眼镜等的）盒子"
+    ]
+  },
+  {
+    "name": "la impresora",
+    "trans": [
+      "名. 打印机"
+    ]
+  },
+  {
+    "name": "el teclado",
+    "trans": [
+      "名. 键盘"
+    ]
+  },
+  {
+    "name": "la cremallera",
+    "trans": [
+      "名. 拉链（拉美多说 el cierre、el zíper）"
+    ]
+  },
+  {
+    "name": "el botón",
+    "trans": [
+      "名. 纽扣；按钮"
+    ]
+  },
+  {
+    "name": "el ojal",
+    "trans": [
+      "名. 扣眼（复数 -es）"
+    ]
+  },
+  {
+    "name": "el velcro",
+    "trans": [
+      "名. 魔术贴"
+    ]
+  },
+  {
+    "name": "el cuello",
+    "trans": [
+      "名. 领子；脖子"
+    ]
+  },
+  {
+    "name": "la manga",
+    "trans": [
+      "名. 袖子"
+    ]
+  },
+  {
+    "name": "el puño",
+    "trans": [
+      "名. 袖口；拳头"
+    ]
+  },
+  {
+    "name": "la capucha",
+    "trans": [
+      "名. （衣服上的）风帽，连衣帽"
+    ]
+  },
+  {
+    "name": "el dobladillo",
+    "trans": [
+      "名. （裤脚、裙边的）折边"
+    ]
+  },
+  {
+    "name": "la costura",
+    "trans": [
+      "名. 缝线，接缝；缝纫"
+    ]
+  },
+  {
+    "name": "la etiqueta",
+    "trans": [
+      "名. （衣服的）标签，吊牌"
+    ]
+  },
+  {
+    "name": "el forro",
+    "trans": [
+      "名. （衣服的）里子，衬里"
+    ]
+  },
+  {
+    "name": "el tirante",
+    "trans": [
+      "名. 肩带；（复数）背带"
+    ]
+  },
+  {
+    "name": "la hebilla",
+    "trans": [
+      "名. （皮带、鞋的）搭扣"
+    ]
+  },
+  {
+    "name": "el cordón",
+    "trans": [
+      "名. 鞋带；细绳（复数 -es，不带重音符号；拉美说法不同，如 la agujeta）"
+    ]
+  },
+  {
+    "name": "la suela",
+    "trans": [
+      "名. 鞋底"
+    ]
+  },
+  {
+    "name": "la zapatilla de casa",
+    "trans": [
+      "名. 居家拖鞋，家居鞋"
+    ]
+  },
+  {
+    "name": "abrocharse",
+    "trans": [
+      "动. 扣上，系上（扣子、安全带）"
+    ]
+  },
+  {
+    "name": "desabrocharse",
+    "trans": [
+      "动. 解开（自己的扣子、腰带）"
+    ]
+  },
+  {
+    "name": "subirse la cremallera",
+    "trans": [
+      "短语. 拉上（自己的）拉链"
+    ]
+  },
+  {
+    "name": "atarse los cordones",
+    "trans": [
+      "短语. 系鞋带"
+    ]
+  },
+  {
+    "name": "remangarse",
+    "trans": [
+      "动. 卷起袖子（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "del revés",
+    "trans": [
+      "短语. 里外反着；上下颠倒"
+    ]
+  },
+  {
+    "name": "coser un botón",
+    "trans": [
+      "短语. 缝扣子"
+    ]
+  },
+  {
+    "name": "la aguja",
+    "trans": [
+      "名. 针；指针"
+    ]
+  },
+  {
+    "name": "el imperdible",
+    "trans": [
+      "名. 别针（拉美说 el alfiler de gancho、el seguro 等）"
+    ]
+  },
+  {
+    "name": "la cuna",
+    "trans": [
+      "名. 婴儿床，摇篮"
+    ]
+  },
+  {
+    "name": "el cochecito",
+    "trans": [
+      "名. 婴儿车（平躺式）；玩具小汽车"
+    ]
+  },
+  {
+    "name": "la silla de paseo",
+    "trans": [
+      "名. （坐式）推车，轻便婴儿车"
+    ]
+  },
+  {
+    "name": "la silla de coche",
+    "trans": [
+      "名. 儿童安全座椅（车用）"
+    ]
+  },
+  {
+    "name": "la trona",
+    "trans": [
+      "名. 儿童餐椅，高脚椅"
+    ]
+  },
+  {
+    "name": "el pañal",
+    "trans": [
+      "名. 尿布，纸尿裤（复数 -es）"
+    ]
+  },
+  {
+    "name": "cambiar el pañal",
+    "trans": [
+      "短语. 换尿布"
+    ]
+  },
+  {
+    "name": "la toallita húmeda",
+    "trans": [
+      "名. 湿巾"
+    ]
+  },
+  {
+    "name": "el cambiador",
+    "trans": [
+      "名. 尿布台，换尿布垫（复数 -es）"
+    ]
+  },
+  {
+    "name": "el biberón",
+    "trans": [
+      "名. 奶瓶（复数 -es，不带重音符号；拉美说法不同，如 la mamadera）"
+    ]
+  },
+  {
+    "name": "el chupete",
+    "trans": [
+      "名. 安抚奶嘴"
+    ]
+  },
+  {
+    "name": "el babero",
+    "trans": [
+      "名. 围兜，口水巾"
+    ]
+  },
+  {
+    "name": "el sacaleches",
+    "trans": [
+      "名. 吸奶器（复数同形）"
+    ]
+  },
+  {
+    "name": "el vigilabebés",
+    "trans": [
+      "名. 婴儿监护器（复数同形）"
+    ]
+  },
+  {
+    "name": "el sonajero",
+    "trans": [
+      "名. 拨浪鼓，摇铃"
+    ]
+  },
+  {
+    "name": "el orinal",
+    "trans": [
+      "名. 小马桶，便盆（复数 -es；拉美也说 la pelela、la bacinica）"
+    ]
+  },
+  {
+    "name": "la mochila portabebés",
+    "trans": [
+      "名. 婴儿背带（复数只变第一个词）"
+    ]
+  },
+  {
+    "name": "el body",
+    "trans": [
+      "名. （婴儿）连体衣"
+    ]
+  },
+  {
+    "name": "el peluche",
+    "trans": [
+      "名. 毛绒玩具"
+    ]
+  },
+  {
+    "name": "los bloques de construcción",
+    "trans": [
+      "名. 积木"
+    ]
+  },
+  {
+    "name": "el puzle",
+    "trans": [
+      "名. 拼图（复数 -s；拉美多说 el rompecabezas）"
+    ]
+  },
+  {
+    "name": "la plastilina",
+    "trans": [
+      "名. 橡皮泥"
+    ]
+  },
+  {
+    "name": "la cera",
+    "trans": [
+      "名. 蜡笔；蜡（拉美多说 la crayola、el crayón）"
+    ]
+  },
+  {
+    "name": "el canguro",
+    "trans": [
+      "名. （临时照看孩子的）保姆（阳性，阴性同形；拉美多说 la niñera）；袋鼠"
+    ]
+  },
+  {
+    "name": "acostar a los niños",
+    "trans": [
+      "短语. 哄孩子上床睡觉（现在时 o 变 ue）"
+    ]
+  },
+  {
+    "name": "contar un cuento",
+    "trans": [
+      "短语. 讲故事（现在时 o 变 ue）"
+    ]
+  },
+  {
+    "name": "recoger los juguetes",
+    "trans": [
+      "短语. 收拾玩具（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "echarse la siesta",
+    "trans": [
+      "短语. 睡午觉"
+    ]
+  },
+  {
+    "name": "la correa",
+    "trans": [
+      "名. 牵引绳；带子"
+    ]
+  },
+  {
+    "name": "el collar",
+    "trans": [
+      "名. （猫狗的）项圈；项链（复数 -es）"
+    ]
+  },
+  {
+    "name": "el bozal",
+    "trans": [
+      "名. （狗的）嘴套（复数 -es）"
+    ]
+  },
+  {
+    "name": "sacar al perro",
+    "trans": [
+      "短语. 遛狗（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "la caca",
+    "trans": [
+      "名. 便便，屎（口语，多对孩子说）"
+    ]
+  },
+  {
+    "name": "el arenero",
+    "trans": [
+      "名. 猫砂盆"
+    ]
+  },
+  {
+    "name": "la arena para gatos",
+    "trans": [
+      "名. 猫砂"
+    ]
+  },
+  {
+    "name": "el rascador",
+    "trans": [
+      "名. 猫抓板，猫抓柱（复数 -es）"
+    ]
+  },
+  {
+    "name": "el transportín",
+    "trans": [
+      "名. 宠物航空箱，猫包（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "la pecera",
+    "trans": [
+      "名. 鱼缸"
+    ]
+  },
+  {
+    "name": "la jaula",
+    "trans": [
+      "名. 笼子"
+    ]
+  },
+  {
+    "name": "la mirilla",
+    "trans": [
+      "名. （门上的）猫眼"
+    ]
+  },
+  {
+    "name": "la cerradura",
+    "trans": [
+      "名. 门锁"
+    ]
+  },
+  {
+    "name": "el cerrojo",
+    "trans": [
+      "名. 门闩，插销"
+    ]
+  },
+  {
+    "name": "el pomo",
+    "trans": [
+      "名. （圆的）门把手"
+    ]
+  },
+  {
+    "name": "la manilla",
+    "trans": [
+      "名. （按压式）门把手；（表的）指针"
+    ]
+  },
+  {
+    "name": "la bisagra",
+    "trans": [
+      "名. 合页，铰链"
+    ]
+  },
+  {
+    "name": "el timbre",
+    "trans": [
+      "名. 门铃"
+    ]
+  },
+  {
+    "name": "llamar al timbre",
+    "trans": [
+      "短语. 按门铃"
+    ]
+  },
+  {
+    "name": "el llavero",
+    "trans": [
+      "名. 钥匙扣，钥匙圈"
+    ]
+  },
+  {
+    "name": "cerrar con llave",
+    "trans": [
+      "短语. （用钥匙）锁门（现在时 e 变 ie）"
+    ]
+  },
+  {
+    "name": "dejarse las llaves",
+    "trans": [
+      "短语. 忘带钥匙"
+    ]
+  },
+  {
+    "name": "dar un portazo",
+    "trans": [
+      "短语. 使劲摔门（不规则）"
+    ]
+  },
+  {
+    "name": "subir la persiana",
+    "trans": [
+      "短语. 拉起卷帘"
+    ]
+  },
+  {
+    "name": "bajar la persiana",
+    "trans": [
+      "短语. 放下卷帘"
+    ]
+  },
+  {
+    "name": "correr las cortinas",
+    "trans": [
+      "短语. 拉窗帘"
+    ]
+  },
+  {
+    "name": "encender la luz",
+    "trans": [
+      "短语. 开灯（现在时 e 变 ie；拉美也说 prender la luz）"
+    ]
+  },
+  {
+    "name": "apagar la luz",
+    "trans": [
+      "短语. 关灯（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "enchufar",
+    "trans": [
+      "动. 插上电源"
+    ]
+  },
+  {
+    "name": "desenchufar",
+    "trans": [
+      "动. 拔掉插头"
+    ]
+  },
+  {
+    "name": "cerrar el grifo",
+    "trans": [
+      "短语. 关水龙头（现在时 e 变 ie）"
+    ]
+  },
+  {
+    "name": "cargar el móvil",
+    "trans": [
+      "短语. 给手机充电（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "la albañilería",
+    "trans": [
+      "名. 泥瓦活"
+    ]
+  },
+  {
+    "name": "el albañil",
+    "trans": [
+      "名. 泥瓦匠"
+    ]
+  },
+  {
+    "name": "la fontanería",
+    "trans": [
+      "名. 管道系统；水管工程"
+    ]
+  },
+  {
+    "name": "la carpintería",
+    "trans": [
+      "名. 木工活；木工房"
+    ]
+  },
+  {
+    "name": "la buhardilla",
+    "trans": [
+      "名. 阁楼（带斜顶的房间）"
+    ]
+  },
+  {
+    "name": "el dúplex",
+    "trans": [
+      "名. 复式公寓"
+    ]
+  },
+  {
+    "name": "espacioso",
+    "trans": [
+      "形. 宽敞的"
+    ]
+  },
+  {
+    "name": "la picadora",
+    "trans": [
+      "名. 绞肉机，切碎机"
+    ]
+  },
+  {
+    "name": "la baldosa",
+    "trans": [
+      "名. 地砖"
+    ]
+  },
+  {
+    "name": "la broca",
+    "trans": [
+      "名. 钻头"
+    ]
+  },
+  {
+    "name": "lijar",
+    "trans": [
+      "动. （用砂纸）打磨"
+    ]
+  },
+  {
+    "name": "el calzador",
+    "trans": [
+      "名. 鞋拔"
+    ]
+  },
+  {
+    "name": "el camisón",
+    "trans": [
+      "名. （女式）睡裙（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "amueblar",
+    "trans": [
+      "动. 给（房子）配家具"
+    ]
+  },
+  {
+    "name": "empaquetar",
+    "trans": [
+      "动. 打包，包装"
+    ]
+  },
+  {
+    "name": "tenue",
+    "trans": [
+      "形. （光、颜色）微弱的，淡的"
+    ]
+  },
+  {
+    "name": "la guirnalda",
+    "trans": [
+      "名. 花环；彩带装饰"
+    ]
+  }
+]

@@ -1,0 +1,534 @@
+[
+  {
+    "id": "de-verbprep-die-stille-woche",
+    "language": "de",
+    "dict": "german-verb-prepositions",
+    "from": "warten auf",
+    "to": "liegen an",
+    "title": "Die stille Woche",
+    "titleZh": "安静的一周",
+    "words": {
+      "vorbereiten auf": "（sich）为……做准备（可分；+A）",
+      "konzentrieren auf": "（sich）集中精力于，专注于（+A）",
+      "verzichten auf": "放弃，不要，戒掉（+A）",
+      "teilnehmen an": "参加，出席（可分；现在时 e 变 i；+D）",
+      "einigen auf": "（sich）商定，就……（选定的结果）达成一致（+A）",
+      "halten an": "（sich）遵守（规定、约定）（现在时 a 变 ä；+A）",
+      "verlassen auf": "（sich）依靠，信赖（现在时 a 变 ä；+A）",
+      "achten auf": "注意，留意，重视（+A）",
+      "liegen an": "原因在于（多以 es 为主语；+D）",
+      "gewöhnen an": "（sich）习惯，适应（+A）",
+      "hoffen auf": "盼望，寄希望于（+A）",
+      "anstoßen auf": "为……碰杯，干杯（可分；现在时 o 变 ö；+A）"
+    },
+    "text": [
+      [
+        {
+          "en": "Mehmet bereitet sich auf eine wichtige Prüfung vor.",
+          "zh": "穆罕默德在准备一场重要的考试。"
+        },
+        {
+          "en": "Leider übt sein Mitbewohner Tom jeden Tag Trompete.",
+          "zh": "可惜室友汤姆每天都练小号。"
+        },
+        {
+          "en": "So kann Mehmet sich nicht auf seine Bücher konzentrieren.",
+          "zh": "这样穆罕默德没法专心看书。"
+        },
+        {
+          "en": "Tom verzichtet nicht gern auf seine Musik, denn er nimmt bald an einem Wettbewerb teil.",
+          "zh": "汤姆不愿意放下音乐，因为他很快要参加一场比赛。"
+        }
+      ],
+      [
+        {
+          "en": "Nach langem Streit einigen sie sich auf eine Regel.",
+          "zh": "吵了很久，两人商定了一条规矩。"
+        },
+        {
+          "en": "Bis Freitag spielt Tom nur noch im Park.",
+          "zh": "星期五之前，汤姆只在公园里吹。"
+        },
+        {
+          "en": "Er hält sich wirklich an die Regel, und die Wohnung ist ganz still.",
+          "zh": "他真的守规矩，屋里一片安静。"
+        },
+        {
+          "en": "Auf Tom kann man sich verlassen.",
+          "zh": "汤姆这个人靠得住。"
+        }
+      ],
+      [
+        {
+          "en": "Am Mittwoch sitzt Mehmet am Schreibtisch und achtet plötzlich auf jedes Geräusch.",
+          "zh": "星期三，穆罕默德坐在书桌前，突然连一点点声音都留意起来。"
+        },
+        {
+          "en": "Er hört den Kühlschrank, die Uhr und die Nachbarn.",
+          "zh": "他听得见冰箱、钟表和邻居的声音。"
+        },
+        {
+          "en": "Das muss an der Stille liegen.",
+          "zh": "这一定是因为太安静了。"
+        },
+        {
+          "en": "Er hat sich einfach zu sehr an die Trompete gewöhnt.",
+          "zh": "他实在是太习惯小号声了。"
+        }
+      ],
+      [
+        {
+          "en": "Am Abend klopft er bei Tom: \"Kannst du bitte etwas spielen?\"",
+          "zh": "晚上，他去敲汤姆的门：“你能吹点什么吗？”"
+        },
+        {
+          "en": "\"Auf diese Frage habe ich die ganze Woche gehofft\", sagt Tom.",
+          "zh": "“我盼你问这句话，盼了整整一个星期。”汤姆说。"
+        },
+        {
+          "en": "Am Freitag besteht Mehmet die Prüfung, und beide stoßen auf die Trompete an.",
+          "zh": "星期五，穆罕默德通过了考试，两人为小号干杯。"
+        }
+      ]
+    ],
+    "forms": {
+      "bereitet": "vorbereiten auf",
+      "konzentrieren": "konzentrieren auf",
+      "verzichtet": "verzichten auf",
+      "nimmt": "teilnehmen an",
+      "teil": "teilnehmen an",
+      "einigen": "einigen auf",
+      "hält": "halten an",
+      "verlassen": "verlassen auf",
+      "achtet": "achten auf",
+      "liegen": "liegen an",
+      "gewöhnt": "gewöhnen an",
+      "gehofft": "hoffen auf",
+      "stoßen": "anstoßen auf"
+    }
+  },
+  {
+    "id": "de-verbprep-das-alte-auto",
+    "language": "de",
+    "dict": "german-verb-prepositions",
+    "from": "anpassen an",
+    "to": "sprechen gegen",
+    "title": "Das alte Auto",
+    "titleZh": "老汽车",
+    "words": {
+      "hängen an": "舍不得，对……有感情（+D）",
+      "ausgeben für": "把（钱）花在（可分；现在时 e 变 i；+A）",
+      "halten von": "对……评价如何，觉得……好不好（多用于提问；现在时 a 变 ä；+D）",
+      "sparen für": "为（买某物、做某事）攒钱（+A）",
+      "scheitern an": "因……而失败（完成时用 sein；+D）",
+      "sprechen gegen": "是反对……的理由（现在时 e 变 i；+A）",
+      "stimmen für": "投票赞成（+A）",
+      "ändern an": "对……加以改变（常与 nichts、etwas 连用；+D）",
+      "begeistern für": "（sich）热衷于，迷上（+A）",
+      "eignen für": "（sich）适合（某用途、某人）（+A）",
+      "bezahlen für": "为……付钱（+A）",
+      "erkennen an": "凭（特征）认出（+D）"
+    },
+    "text": [
+      [
+        {
+          "en": "Herr Berger hängt sehr an seinem alten Auto.",
+          "zh": "贝格尔先生非常舍不得他的老汽车。"
+        },
+        {
+          "en": "Er hat schon viel Geld für Reparaturen ausgegeben.",
+          "zh": "他已经在修车上花了很多钱。"
+        },
+        {
+          "en": "Seine Frau hält nicht viel von dem Wagen und spart lieber für einen neuen.",
+          "zh": "他太太觉得这车不怎么样，宁愿攒钱买辆新的。"
+        },
+        {
+          "en": "Im letzten Winter ist sogar der Skiurlaub am kalten Motor gescheitert.",
+          "zh": "去年冬天，因为发动机太冷，连滑雪度假都泡汤了。"
+        }
+      ],
+      [
+        {
+          "en": "Am Sonntag entscheidet die Familie.",
+          "zh": "星期天，全家人来做决定。"
+        },
+        {
+          "en": "Auch der Rost spricht gegen das alte Auto.",
+          "zh": "车上的锈也说明这辆老车不该留了。"
+        },
+        {
+          "en": "Die Mutter und beide Kinder stimmen für den Verkauf.",
+          "zh": "妈妈和两个孩子都投票赞成卖掉。"
+        },
+        {
+          "en": "\"Daran kann ich wohl nichts ändern\", sagt Herr Berger traurig.",
+          "zh": "“看来我也改变不了什么了。”贝格尔先生难过地说。"
+        }
+      ],
+      [
+        {
+          "en": "Am Montag kommt ein junger Mann und begeistert sich sofort für den Wagen.",
+          "zh": "星期一来了一个年轻人，他一眼就迷上了这辆车。"
+        },
+        {
+          "en": "\"Er eignet sich perfekt für unseren Film\", sagt er und bezahlt sehr gut dafür.",
+          "zh": "“它特别适合我们的电影。”他说，还付了个好价钱。"
+        }
+      ],
+      [
+        {
+          "en": "Ein Jahr später sitzt die Familie im Kino.",
+          "zh": "一年后，一家人坐在电影院里。"
+        },
+        {
+          "en": "\"Da ist er! Ich erkenne ihn an dem Kratzer!\", ruft Herr Berger.",
+          "zh": "“就是它！看那道划痕我就认出来了！”贝格尔先生喊道。"
+        },
+        {
+          "en": "Eine Minute später fliegt das Auto in die Luft.",
+          "zh": "一分钟后，汽车炸飞了。"
+        },
+        {
+          "en": "Frau Berger gibt ihrem Mann schweigend ein Taschentuch.",
+          "zh": "贝格尔太太默默地递给丈夫一张纸巾。"
+        }
+      ]
+    ],
+    "forms": {
+      "hängt": "hängen an",
+      "ausgegeben": "ausgeben für",
+      "hält": "halten von",
+      "spart": "sparen für",
+      "gescheitert": "scheitern an",
+      "spricht": "sprechen gegen",
+      "stimmen": "stimmen für",
+      "daran": "ändern an",
+      "ändern": "ändern an",
+      "begeistert": "begeistern für",
+      "eignet": "eignen für",
+      "bezahlt": "bezahlen für",
+      "dafür": "bezahlen für",
+      "erkenne": "erkennen an"
+    }
+  },
+  {
+    "id": "de-verbprep-der-falsche-tisch",
+    "language": "de",
+    "dict": "german-verb-prepositions",
+    "from": "telefonieren mit",
+    "to": "erzählen von",
+    "title": "Der falsche Tisch",
+    "titleZh": "坐错了桌",
+    "words": {
+      "verabreden mit": "（sich）跟（某人）约好见面（+D）",
+      "beschäftigen mit": "（sich）忙于，研究，花时间在……上（+D）",
+      "wundern über": "（sich）对……感到奇怪（+A）",
+      "anfangen mit": "开始做，着手（较口语；可分；现在时 a 变 ä；+D）",
+      "umgehen mit": "对待，使用，处理（可分；完成时用 sein；+D）",
+      "auskennen mit": "（sich）精通，对（某物）很在行（可分；+D）",
+      "rechnen mit": "预料到，估计会有（+D）",
+      "unterhalten mit": "（sich）跟（某人）聊天（现在时 a 变 ä；+D）",
+      "sprechen über": "详谈，谈论（某个话题）（现在时 e 变 i；+A）",
+      "gehen um": "涉及，关系到，讲的是（主语是 es；完成时用 sein；+A）",
+      "bewerben um": "（sich）申请，应聘（职位、名额）（现在时 e 变 i；+A）",
+      "verwechseln mit": "把……错当成（+D）",
+      "erzählen von": "讲（自己的经历、见闻）（+D）"
+    },
+    "text": [
+      [
+        {
+          "en": "Clara hat sich im Café mit Jan verabredet.",
+          "zh": "克拉拉和扬约好在咖啡馆见面。"
+        },
+        {
+          "en": "Sie kennt ihn nur aus dem Internet und hat kein Foto von ihm.",
+          "zh": "她只在网上认识他，没有他的照片。"
+        },
+        {
+          "en": "Am Fenster beschäftigt sich ein Mann mit seinem Laptop.",
+          "zh": "窗边有个男人在忙着弄笔记本电脑。"
+        },
+        {
+          "en": "\"Schön, dass Sie da sind! Setzen Sie sich bitte.\"",
+          "zh": "“您来了，太好了！请坐。”"
+        },
+        {
+          "en": "Er sagt \"Sie\", und Clara wundert sich kurz darüber.",
+          "zh": "他用“您”，克拉拉觉得有点奇怪。"
+        }
+      ],
+      [
+        {
+          "en": "Der Mann fängt sofort mit seinen Fragen an.",
+          "zh": "男人马上开始提问。"
+        },
+        {
+          "en": "\"Können Sie gut mit Stress umgehen? Kennen Sie sich mit Tabellen aus?\"",
+          "zh": "“您能应付压力吗？您熟悉表格吗？”"
+        },
+        {
+          "en": "Mit solchen Fragen hat Clara nicht gerechnet.",
+          "zh": "克拉拉没料到会被问这样的问题。"
+        },
+        {
+          "en": "Trotzdem unterhält sie sich gern mit ihm, denn er ist freundlich.",
+          "zh": "不过她还是很乐意跟他聊，因为他很和气。"
+        }
+      ],
+      [
+        {
+          "en": "Nach zehn Minuten spricht er über Arbeitszeiten und Urlaub.",
+          "zh": "十分钟后，他谈起了工作时间和休假。"
+        },
+        {
+          "en": "\"Moment\", sagt Clara. \"Geht es hier um eine Stelle?\"",
+          "zh": "“等一下，”克拉拉说，“这是在谈工作吗？”"
+        },
+        {
+          "en": "\"Natürlich! Sie haben sich doch um die Stelle im Büro beworben.\"",
+          "zh": "“当然！您不是应聘了办公室的那个职位吗？”"
+        },
+        {
+          "en": "Er hat Clara mit einer anderen Frau verwechselt.",
+          "zh": "他把克拉拉错当成了另一位女士。"
+        },
+        {
+          "en": "Zwei Tische weiter erzählt eine Frau im Anzug von ihrem letzten Chef.",
+          "zh": "隔着两张桌子，一位穿西装的女士正在讲她的上一任老板。"
+        },
+        {
+          "en": "Der Mann vor ihr heißt Jan und versteht gar nichts.",
+          "zh": "她对面的男人就叫扬，听得一头雾水。"
+        }
+      ]
+    ],
+    "forms": {
+      "verabredet": "verabreden mit",
+      "beschäftigt": "beschäftigen mit",
+      "wundert": "wundern über",
+      "darüber": "wundern über",
+      "fängt": "anfangen mit",
+      "umgehen": "umgehen mit",
+      "kennen": "auskennen mit",
+      "gerechnet": "rechnen mit",
+      "unterhält": "unterhalten mit",
+      "spricht": "sprechen über",
+      "geht": "gehen um",
+      "beworben": "bewerben um",
+      "verwechselt": "verwechseln mit",
+      "erzählt": "erzählen von"
+    }
+  },
+  {
+    "id": "de-verbprep-omas-suppe",
+    "language": "de",
+    "dict": "german-verb-prepositions",
+    "from": "verfügen über",
+    "to": "gratulieren zu",
+    "title": "Omas Suppe",
+    "titleZh": "奶奶的汤",
+    "words": {
+      "erzählen von": "讲（自己的经历、见闻）（+D）",
+      "einladen zu": "邀请（某人）参加、吃喝（可分；现在时 a 变 ä；+D）",
+      "verstehen von": "懂（一点、很多某领域的知识）（+D）",
+      "leben von": "靠……生活（+D）",
+      "abraten von": "劝（某人）不要做（人用第三格；可分；现在时 a 变 ä；+D）",
+      "ablenken von": "使（某人）从……上分心（可分；+D）",
+      "riechen nach": "闻起来有……的气味（+D）",
+      "schmecken nach": "尝起来有……的味道（+D）",
+      "schwärmen von": "赞不绝口地说起（+D）",
+      "passen zu": "与……相配（+D）",
+      "gratulieren zu": "祝贺（某人的某事）（人用第三格；+D）",
+      "hören von": "听说；得到（某人的）消息（+D）"
+    },
+    "text": [
+      [
+        {
+          "en": "Felix erzählt im Büro oft von der Gulaschsuppe seiner Oma.",
+          "zh": "费利克斯在办公室常常讲起他奶奶的牛肉汤。"
+        },
+        {
+          "en": "Für Samstag hat er drei Kolleginnen zum Essen eingeladen.",
+          "zh": "他请了三位女同事星期六来吃饭。"
+        },
+        {
+          "en": "Leider versteht er selbst nicht viel vom Kochen und lebt meistens von Nudeln.",
+          "zh": "可惜他自己不太懂做饭，平时多半靠面条过日子。"
+        },
+        {
+          "en": "Seine Schwester hat ihm davon abgeraten, aber er bleibt mutig.",
+          "zh": "妹妹劝他别请，可他偏要试一试。"
+        }
+      ],
+      [
+        {
+          "en": "Zuerst läuft alles gut, aber dann lenkt ihn ein Anruf von der Suppe ab.",
+          "zh": "一开始都很顺利，可后来一个电话让他分了心，没顾上汤。"
+        },
+        {
+          "en": "Bald riecht die ganze Wohnung nach Rauch, und die Suppe schmeckt auch danach.",
+          "zh": "不一会儿，整个屋子都是烟味，汤喝起来也是这个味。"
+        },
+        {
+          "en": "Er öffnet alle Fenster und bestellt schnell vier Portionen im Gasthaus nebenan.",
+          "zh": "他打开所有窗户，赶紧在隔壁的饭馆点了四份。"
+        }
+      ],
+      [
+        {
+          "en": "Die Kolleginnen merken nichts und schwärmen von der Suppe.",
+          "zh": "女同事们什么也没发现，对汤赞不绝口。"
+        },
+        {
+          "en": "\"Das Brot passt auch perfekt dazu!\", sagt eine.",
+          "zh": "“面包配着吃也正好！”其中一位说。"
+        },
+        {
+          "en": "Eine andere gratuliert Felix zu seinem Talent und möchte das Rezept haben.",
+          "zh": "另一位祝贺费利克斯这么有天分，还想要菜谱。"
+        },
+        {
+          "en": "\"Das ist ein altes Geheimnis meiner Familie\", sagt Felix.",
+          "zh": "“这是我家祖传的秘密。”费利克斯说。"
+        }
+      ],
+      [
+        {
+          "en": "Da klingelt es, und seine Oma steht mit einem großen Topf vor der Tür.",
+          "zh": "这时门铃响了，他奶奶端着一口大锅站在门口。"
+        },
+        {
+          "en": "\"Ich habe von deiner Einladung gehört\", sagt sie laut.",
+          "zh": "“我听说你请客了。”她大声说。"
+        },
+        {
+          "en": "\"Und du kannst doch gar nicht kochen!\"",
+          "zh": "“可你根本不会做饭呀！”"
+        }
+      ]
+    ],
+    "forms": {
+      "erzählt": "erzählen von",
+      "eingeladen": "einladen zu",
+      "versteht": "verstehen von",
+      "lebt": "leben von",
+      "davon": "abraten von",
+      "abgeraten": "abraten von",
+      "lenkt": "ablenken von",
+      "riecht": "riechen nach",
+      "schmeckt": "schmecken nach",
+      "danach": "schmecken nach",
+      "schwärmen": "schwärmen von",
+      "passt": "passen zu",
+      "dazu": "passen zu",
+      "gratuliert": "gratulieren zu",
+      "gehört": "hören von"
+    }
+  },
+  {
+    "id": "de-verbprep-das-turnier-im-hof",
+    "language": "de",
+    "dict": "german-verb-prepositions",
+    "from": "äußern zu",
+    "to": "hören auf",
+    "title": "Das Turnier im Hof",
+    "titleZh": "院子里的比赛",
+    "words": {
+      "drücken vor": "（sich）逃避（任务、责任）（口语；+D）",
+      "mitmachen bei": "参加，一起做（活动、比赛）（可分；较口语；+D）",
+      "warnen vor": "警告（某人）当心（+D）",
+      "gewinnen gegen": "战胜，赢（对手）（+A）",
+      "fürchten vor": "（sich）害怕（+D）",
+      "helfen bei": "帮（某人）做（某事）（人用第三格；现在时 e 变 i；+D）",
+      "verwandeln in": "（sich）变成（完全不同的样子）（+A）",
+      "geraten in": "陷入，遇上（困境）（现在时 a 变 ä；完成时用 sein；+A）",
+      "zittern vor": "因（寒冷、害怕）而发抖（+D）",
+      "täuschen in": "（sich）看错（某人），（对人）判断错误（+D）",
+      "stammen aus": "来自（某地、某个年代）（+D）",
+      "hören auf": "听从，听（某人的）话（+A）"
+    },
+    "text": [
+      [
+        {
+          "en": "Jeden Sommer gibt es in unserem Hof ein Tischtennisturnier.",
+          "zh": "每年夏天，我们院子里都有一场乒乓球比赛。"
+        },
+        {
+          "en": "Vor der Teilnahme darf sich bei uns keiner drücken.",
+          "zh": "在我们这儿，谁也别想躲着不参加。"
+        },
+        {
+          "en": "Dieses Jahr macht auch Frau Adam bei dem Turnier mit.",
+          "zh": "今年，亚当太太也来参加。"
+        },
+        {
+          "en": "Sie ist 78 und erst im Mai eingezogen.",
+          "zh": "她七十八岁，五月才搬进来。"
+        },
+        {
+          "en": "Ein Student warnt sie vor Herrn Vogt aus dem ersten Stock, der erst 52 ist.",
+          "zh": "一个大学生提醒她，要小心二楼那位才五十二岁的福格特先生。"
+        },
+        {
+          "en": "\"Gegen ihn hat hier noch niemand gewonnen.\"",
+          "zh": "“这儿还没有人赢过他。”"
+        },
+        {
+          "en": "\"Ich fürchte mich nicht vor jungen Männern\", sagt Frau Adam.",
+          "zh": "“我不怕年轻小伙子。”亚当太太说。"
+        }
+      ],
+      [
+        {
+          "en": "Vor dem Spiel hilft er ihr höflich beim Aufwärmen.",
+          "zh": "比赛前，他客气地帮她热身。"
+        },
+        {
+          "en": "Dann verwandelt sich die freundliche Dame in eine Maschine.",
+          "zh": "接着，这位和气的老太太变成了一台机器。"
+        },
+        {
+          "en": "Herr Vogt gerät schnell in Schwierigkeiten, und seine Hand zittert vor Aufregung.",
+          "zh": "福格特先生很快陷入困境，手紧张得直抖。"
+        },
+        {
+          "en": "Nach zwanzig Minuten hat er zum ersten Mal verloren.",
+          "zh": "二十分钟后，他第一次输了。"
+        }
+      ],
+      [
+        {
+          "en": "\"Ich habe mich in Ihnen getäuscht\", sagt er.",
+          "zh": "“我看错您了。”他说。"
+        },
+        {
+          "en": "Da zeigt Frau Adam ihm ein Foto.",
+          "zh": "这时，亚当太太给他看了一张照片。"
+        },
+        {
+          "en": "Es stammt aus ihrer Zeit in der Nationalmannschaft.",
+          "zh": "那是她在国家队的时候拍的。"
+        },
+        {
+          "en": "\"Ich hätte auf meine Frau hören sollen. Sie kannte das Foto schon.\"",
+          "zh": "“我真该听我太太的话，这张照片她早就见过了。”"
+        }
+      ]
+    ],
+    "forms": {
+      "drücken": "drücken vor",
+      "macht": "mitmachen bei",
+      "warnt": "warnen vor",
+      "gewonnen": "gewinnen gegen",
+      "fürchte": "fürchten vor",
+      "hilft": "helfen bei",
+      "verwandelt": "verwandeln in",
+      "gerät": "geraten in",
+      "zittert": "zittern vor",
+      "getäuscht": "täuschen in",
+      "stammt": "stammen aus",
+      "hören": "hören auf"
+    }
+  }
+]

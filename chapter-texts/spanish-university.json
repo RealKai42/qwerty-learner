@@ -1,0 +1,402 @@
+[
+  {
+    "id": "es-universidad-un-minuto-antes",
+    "language": "es",
+    "dict": "spanish-university",
+    "from": "la asignatura",
+    "to": "el título",
+    "title": "Un minuto antes",
+    "titleZh": "提前一分钟",
+    "words": {
+      "la fecha límite": "截止日期",
+      "el trabajo de curso": "课程论文，学期作业",
+      "el siglo": "世纪",
+      "la conclusión": "结论",
+      "la bibliografía": "参考书目，参考文献",
+      "el borrador": "草稿，初稿；黑板擦",
+      "la falta de ortografía": "拼写错误",
+      "la introducción": "引言；引进",
+      "el párrafo": "段落",
+      "confuso": "混乱的，不清楚的",
+      "la fuente": "来源，出处；喷泉",
+      "la cita textual": "原文引用，直接引文",
+      "la nota al pie": "脚注",
+      "el tipo de letra": "字体",
+      "el índice": "目录；食指；指数",
+      "la explicación": "解释",
+      "corregir": "改正，批改（现在时 e 变 i；变位时拼写有变化）",
+      "el margen": "页边距，页边空白；余地（复数词尾 -árgenes）",
+      "el interlineado": "行距",
+      "el campus virtual": "（大学的）网上教学平台",
+      "la prórroga": "延期，宽限",
+      "la portada": "封面，扉页",
+      "la errata": "笔误，印刷错误",
+      "el título": "标题，书名；学位，文凭"
+    },
+    "text": [
+      [
+        {
+          "en": "Son las diez de la noche y la fecha límite es a las doce.",
+          "zh": "现在是晚上十点，截止时间是十二点。"
+        },
+        {
+          "en": "El trabajo de curso de Tomás trata de la puntualidad en el siglo XIX.",
+          "zh": "托马斯的课程论文写的是十九世纪的守时观念。"
+        },
+        {
+          "en": "Le faltan la conclusión, la bibliografía y mucho café.",
+          "zh": "他还差结论、参考文献和很多咖啡。"
+        }
+      ],
+      [
+        {
+          "en": "Su amiga Irene lee el borrador y busca faltas de ortografía.",
+          "zh": "他的朋友伊雷内读着初稿，找拼写错误。"
+        },
+        {
+          "en": "\"En la introducción hay un párrafo confuso\", dice.",
+          "zh": "“引言里有一段写得很混乱。”她说。"
+        },
+        {
+          "en": "\"Y aquí falta la fuente de esta cita textual.\"",
+          "zh": "“还有，这里的原文引用没有注明出处。”"
+        },
+        {
+          "en": "Tomás añade una nota al pie y cambia el tipo de letra.",
+          "zh": "托马斯加了一条脚注，又换了字体。"
+        },
+        {
+          "en": "A las once y media, el índice desaparece sin explicación.",
+          "zh": "十一点半，目录毫无缘由地消失了。"
+        },
+        {
+          "en": "Mientras él lo escribe otra vez, Irene corrige los márgenes y el interlineado.",
+          "zh": "他重写目录的时候，伊雷内改正页边距和行距。"
+        }
+      ],
+      [
+        {
+          "en": "A las doce menos un minuto, el trabajo está en el campus virtual.",
+          "zh": "差一分钟十二点，论文传上了网上教学平台。"
+        },
+        {
+          "en": "Un minuto después llega un mensaje del profesor: \"Tenéis una prórroga de una semana.\"",
+          "zh": "一分钟后，老师发来一条消息：“给你们宽限一周。”"
+        },
+        {
+          "en": "Tomás no sabe si reír o llorar.",
+          "zh": "托马斯不知道该笑还是该哭。"
+        },
+        {
+          "en": "Irene mira la portada y sonríe: \"Te viene muy bien.\"",
+          "zh": "伊雷内看了看封面，笑了：“那对你来说正好。”"
+        },
+        {
+          "en": "\"Hay una errata en el título.\"",
+          "zh": "“标题里有个笔误。”"
+        }
+      ]
+    ],
+    "forms": {
+      "fecha": "la fecha límite",
+      "límite": "la fecha límite",
+      "curso": "el trabajo de curso",
+      "siglo": "el siglo",
+      "conclusión": "la conclusión",
+      "bibliografía": "la bibliografía",
+      "borrador": "el borrador",
+      "faltas": "la falta de ortografía",
+      "ortografía": "la falta de ortografía",
+      "introducción": "la introducción",
+      "párrafo": "el párrafo",
+      "confuso": "confuso",
+      "fuente": "la fuente",
+      "cita": "la cita textual",
+      "textual": "la cita textual",
+      "nota": "la nota al pie",
+      "pie": "la nota al pie",
+      "tipo": "el tipo de letra",
+      "letra": "el tipo de letra",
+      "índice": "el índice",
+      "explicación": "la explicación",
+      "corrige": "corregir",
+      "márgenes": "el margen",
+      "interlineado": "el interlineado",
+      "campus": "el campus virtual",
+      "virtual": "el campus virtual",
+      "prórroga": "la prórroga",
+      "portada": "la portada",
+      "errata": "la errata",
+      "título": "el título"
+    }
+  },
+  {
+    "id": "es-universidad-la-mesa-seis",
+    "language": "es",
+    "dict": "spanish-university",
+    "from": "el objetivo",
+    "to": "el visto bueno",
+    "title": "La mesa seis",
+    "titleZh": "六号桌",
+    "words": {
+      "la tutoría": "（老师的）答疑时间，辅导",
+      "el proyecto de investigación": "研究计划，研究项目",
+      "acotar": "限定，缩小（范围）",
+      "el tema": "主题，话题",
+      "la pregunta de investigación": "研究问题",
+      "la biblioteca": "图书馆",
+      "el estudio de campo": "实地调查，田野调查",
+      "la sala de lectura": "阅览室",
+      "el cuestionario": "问卷",
+      "el encuestado": "受访者，答卷人（阴性 -a）",
+      "la hipótesis": "假设，假说（复数同形）",
+      "el manual": "教科书，手册",
+      "los datos": "数据（阳性复数）",
+      "poner de manifiesto": "表明，揭示出（不规则）",
+      "la correlación": "相关性（复数 -es，不带重音符号）",
+      "el gráfico de barras": "柱状图，条形图",
+      "la muestra": "样本；样品",
+      "objetar": "提出异议，反对说",
+      "subjetivo": "主观的",
+      "señalar": "指，指出",
+      "el resultado": "结果",
+      "el anexo": "（论文后的）附录；附件",
+      "describir": "描述（过去分词不规则）",
+      "relevante": "重要的，有意义的",
+      "el visto bueno": "同意，认可"
+    },
+    "text": [
+      [
+        {
+          "en": "Nuria lleva a la tutoría su proyecto de investigación sobre el sueño.",
+          "zh": "努里娅带着她关于睡眠的研究计划来到答疑时间。"
+        },
+        {
+          "en": "\"Primero hay que acotar el tema\", dice la profesora Galán.",
+          "zh": "“首先得缩小题目的范围。”加兰老师说。"
+        },
+        {
+          "en": "Nuria tiene una pregunta de investigación: ¿quién duerme en la biblioteca?",
+          "zh": "努里娅有一个研究问题：谁在图书馆睡觉？"
+        }
+      ],
+      [
+        {
+          "en": "Durante dos semanas hizo un estudio de campo en la sala de lectura.",
+          "zh": "她在阅览室做了两周的实地调查。"
+        },
+        {
+          "en": "Repartió un cuestionario, pero muchos encuestados seguían dormidos.",
+          "zh": "她发了问卷，可是很多受访者还在睡。"
+        },
+        {
+          "en": "Su hipótesis es sencilla: cuanto más gordo es el manual, antes llega el sueño.",
+          "zh": "她的假设很简单：教科书越厚，睡意来得越快。"
+        },
+        {
+          "en": "Los datos ponen de manifiesto una correlación clara.",
+          "zh": "数据揭示出明显的相关性。"
+        }
+      ],
+      [
+        {
+          "en": "La profesora mira el gráfico de barras.",
+          "zh": "老师看着柱状图。"
+        },
+        {
+          "en": "\"La muestra es pequeña\", objeta, \"y el tono es algo subjetivo.\"",
+          "zh": "“样本太小，”她提出异议，“而且语气有点主观。”"
+        },
+        {
+          "en": "Señala un resultado extraño: \"¿Quién es la persona de la mesa seis?\"",
+          "zh": "她指出一个奇怪的结果：“六号桌的这个人是谁？”"
+        },
+        {
+          "en": "\"Durmió allí los dos martes, de cuatro a cinco\", contesta Nuria en voz baja.",
+          "zh": "“两个星期二，这个人都在那儿从四点睡到五点。”努里娅小声回答。"
+        },
+        {
+          "en": "\"En el anexo la describo: gafas verdes y bufanda gris.\"",
+          "zh": "“我在附录里描述了：绿眼镜，灰围巾。”"
+        }
+      ],
+      [
+        {
+          "en": "La profesora Galán se quita despacio las gafas verdes.",
+          "zh": "加兰老师慢慢摘下了绿眼镜。"
+        },
+        {
+          "en": "\"Ese detalle no es relevante\", dice, \"pero tienes mi visto bueno.\"",
+          "zh": "“这个细节不重要，”她说，“不过我同意你的计划了。”"
+        }
+      ]
+    ],
+    "forms": {
+      "tutoría": "la tutoría",
+      "proyecto": "el proyecto de investigación",
+      "acotar": "acotar",
+      "tema": "el tema",
+      "pregunta": "la pregunta de investigación",
+      "biblioteca": "la biblioteca",
+      "estudio": "el estudio de campo",
+      "campo": "el estudio de campo",
+      "sala": "la sala de lectura",
+      "lectura": "la sala de lectura",
+      "cuestionario": "el cuestionario",
+      "encuestados": "el encuestado",
+      "hipótesis": "la hipótesis",
+      "manual": "el manual",
+      "datos": "los datos",
+      "ponen": "poner de manifiesto",
+      "manifiesto": "poner de manifiesto",
+      "correlación": "la correlación",
+      "gráfico": "el gráfico de barras",
+      "barras": "el gráfico de barras",
+      "muestra": "la muestra",
+      "objeta": "objetar",
+      "subjetivo": "subjetivo",
+      "señala": "señalar",
+      "resultado": "el resultado",
+      "anexo": "el anexo",
+      "describo": "describir",
+      "relevante": "relevante",
+      "visto": "el visto bueno",
+      "bueno": "el visto bueno"
+    }
+  },
+  {
+    "id": "es-universidad-la-linea-de-jotas",
+    "language": "es",
+    "dict": "spanish-university",
+    "from": "la tendencia",
+    "to": "un cordial saludo",
+    "title": "La línea de jotas",
+    "titleZh": "一整行 j",
+    "words": {
+      "los comentarios": "（对文章的）意见，批注（阳性复数）",
+      "el trabajo de fin de grado": "本科毕业论文（常缩写为三个首字母）",
+      "bien estructurado": "结构清楚的，条理分明的",
+      "abordar": "探讨，着手处理（问题）；登上（船、飞机）",
+      "sostener": "主张，坚持认为；支撑（不规则）",
+      "el narrador": "叙述者（阴性词尾 -dora）",
+      "brillante": "出色的；发亮的",
+      "el capítulo": "章；（电视剧的）集",
+      "flojo": "（作业、论证）差的，薄弱的；松的",
+      "argumentar": "论证，提出理由",
+      "repetitivo": "重复啰唆的",
+      "la metáfora": "比喻，隐喻",
+      "desarrollar": "展开（论述），阐述；发展",
+      "el marco teórico": "理论框架",
+      "el punto de vista": "观点，视角",
+      "las comillas": "引号（阴性复数）",
+      "parafrasear": "转述，用自己的话复述",
+      "el tribunal": "答辩委员会；法院",
+      "el plagio": "抄袭，剽窃",
+      "los agradecimientos": "致谢（阳性复数）",
+      "el resumen": "摘要，概要（复数词尾 -úmenes）",
+      "la aportación": "贡献，提供的东西（复数 -es，不带重音符号）",
+      "la sugerencia": "建议",
+      "la versión corregida": "修改稿，修订版（复数第一个词 -es，不带重音符号）"
+    },
+    "text": [
+      [
+        {
+          "en": "Hola, Bruno: te mando mis comentarios sobre tu trabajo de fin de grado.",
+          "zh": "布鲁诺，你好：我把对你毕业论文的意见发给你。"
+        },
+        {
+          "en": "Está bien estructurado y aborda un asunto original: los gatos en la novela.",
+          "zh": "论文结构清楚，探讨的话题也很新颖：小说里的猫。"
+        },
+        {
+          "en": "Sostienes que a veces el gato es el verdadero narrador, y me has convencido.",
+          "zh": "你主张有时候猫才是真正的叙述者，你把我说服了。"
+        },
+        {
+          "en": "La idea me parece brillante.",
+          "zh": "我觉得这个想法很出色。"
+        }
+      ],
+      [
+        {
+          "en": "Sin embargo, el segundo capítulo es algo flojo.",
+          "zh": "不过，第二章有点薄弱。"
+        },
+        {
+          "en": "Das muchas opiniones, pero casi nunca argumentas.",
+          "zh": "你发表了很多意见，却几乎从不论证。"
+        },
+        {
+          "en": "También es repetitivo: la misma metáfora aparece en cinco páginas.",
+          "zh": "这一章也有些重复啰唆：同一个比喻出现在五页里。"
+        },
+        {
+          "en": "Desarrollaría más el marco teórico y añadiría otro punto de vista.",
+          "zh": "要是我，会把理论框架再展开一些，并加上另一种观点。"
+        },
+        {
+          "en": "En la página nueve has copiado una frase sin comillas.",
+          "zh": "第九页上，你抄了一句话却没加引号。"
+        },
+        {
+          "en": "Es mejor parafrasear, porque el tribunal puede pensar que es plagio.",
+          "zh": "最好用自己的话转述，因为答辩委员会可能会认为这是抄袭。"
+        }
+      ],
+      [
+        {
+          "en": "Por cierto, los agradecimientos a tu gato ocupan tres páginas; el resumen, dos líneas.",
+          "zh": "顺便说一句，你给猫写的致谢占了三页，摘要却只有两行。"
+        },
+        {
+          "en": "Además, en la página doce hay una línea entera de jotas.",
+          "zh": "另外，第十二页上有一整行字母 j。"
+        },
+        {
+          "en": "Supongo que es la aportación de tu gato.",
+          "zh": "我猜那是你家猫的贡献。"
+        },
+        {
+          "en": "Son solo sugerencias; mándame la versión corregida cuando puedas.",
+          "zh": "这些只是建议；方便的时候把修改稿发给我。"
+        },
+        {
+          "en": "Un abrazo para los dos, Clara.",
+          "zh": "拥抱你们俩，克拉拉。"
+        }
+      ]
+    ],
+    "forms": {
+      "comentarios": "los comentarios",
+      "trabajo": "el trabajo de fin de grado",
+      "fin": "el trabajo de fin de grado",
+      "grado": "el trabajo de fin de grado",
+      "bien": "bien estructurado",
+      "estructurado": "bien estructurado",
+      "aborda": "abordar",
+      "sostienes": "sostener",
+      "narrador": "el narrador",
+      "brillante": "brillante",
+      "capítulo": "el capítulo",
+      "flojo": "flojo",
+      "argumentas": "argumentar",
+      "repetitivo": "repetitivo",
+      "metáfora": "la metáfora",
+      "desarrollaría": "desarrollar",
+      "marco": "el marco teórico",
+      "teórico": "el marco teórico",
+      "punto": "el punto de vista",
+      "vista": "el punto de vista",
+      "comillas": "las comillas",
+      "parafrasear": "parafrasear",
+      "tribunal": "el tribunal",
+      "plagio": "el plagio",
+      "agradecimientos": "los agradecimientos",
+      "resumen": "el resumen",
+      "aportación": "la aportación",
+      "sugerencias": "la sugerencia",
+      "versión": "la versión corregida",
+      "corregida": "la versión corregida"
+    }
+  }
+]

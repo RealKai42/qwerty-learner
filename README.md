@@ -274,6 +274,7 @@ yarn build         # 生产环境构建（输出至 build/）
 - 王陆雅思王听力语料库 [@Saigyouji_WKKun](https://github.com/ggehuliang)
 - 日语常见词、N1 ～ N5 [@xiaojia](https://github.com/wetery)
 - 标准日本语的单词和课序参考 [smartsl/biaori](https://github.com/smartsl/biaori)（MIT）；高考日语的单词来自教育部《普通高中日语课程标准（2017 年版）》和《义务教育日语课程标准（2022 年版）》的附录
+- 游戏英语（农场经营、方块建造）的单词由项目自己整理，不是任何游戏的官方词表；时政翻译词典的译名参照政府工作报告和外交新闻的官方英文版
 - 哈萨克语基础 3000 词(哈拼版) 来源于 [@Elgar](https://github.com/Elgar17) 由 [@Herbert He](https://github.com/HerbertHe) 通过 [哈拼](https://ha-pin.js.org) 技术支持
 - JavaScript API [@sdu-gyf](https://github.com/sdu-gyf)
 - Node.js API [@chrysalis1215](https://github.com/chrysalis1215)
@@ -350,7 +351,13 @@ CEFR C1、C2 词汇选自 Octanove Learning Inc. 的 [Octanove Vocabulary Profil
 
 「延世韩国语」六本词典的单词和词性来自 Open Yonsei Korean Vocabulary contributors 的 [Open Yonsei Korean Vocabulary dataset 0.1.0](https://github.com/Amulopapa67/open-yonsei-korean-vocabulary)，按 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 使用：去掉了单词里的标记，合并了同一册里重复的词，拆开了写在一起的词，改了一些错字和词性。原数据的词性参考过韩国国立国语院《韩国语基础词典》。中文释义是我们自己写的，没有照搬原数据的释义，写完后只和它比对过，用来找错误。这些词典与延世大学无关。这六本词典也按同样的协议提供。
 
-「TOPIK 初级」「TOPIK 中级」词典的单词，以及标了《韩国语基础词典》的韩语例句，来自韩国国立国语院的[《韩国语基础词典》](https://krdict.korean.go.kr)，按 [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/) 使用，改动过的例句标了「有改动」。中文由 AI 翻译，标了出处的例句和它们的中文按同样的协议提供。「歌德 A1」「歌德 A2」和两本 TOPIK 词典与歌德学院、TOPIK 主办方无关。
+「TOPIK 初级」「TOPIK 中级」「TOPIK 高级」词典的单词，以及标了《韩国语基础词典》的韩语例句，来自韩国国立国语院的[《韩国语基础词典》](https://krdict.korean.go.kr)，按 [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/) 使用，改动过的例句标了「有改动」。中文由 AI 翻译，标了出处的例句和它们的中文按同样的协议提供。「歌德 A1」「歌德 A2」「歌德 B1」和三本 TOPIK 词典与歌德学院、TOPIK 主办方无关。
+
+其余 11 本韩语词典（留学生活、点餐、购物、看病、追剧、论文、职场、惯用语、外来语、汉字词、不规则变化）的写法、分写、词性和汉字，按《韩国语基础词典》和韩国国立国语院的[《우리말샘》](https://opendict.korean.go.kr)核对，两部词典都按 [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/) 使用，惯用语和俗语也选自《韩国语基础词典》。中文释义和例句由 AI 写成。
+
+「法语常用词」和「法语进阶词」的选词和顺序参考 Boris New 和 Christophe Pallier 的 [Lexique 3.83](http://www.lexique.org) 词频，按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 使用；「西班牙语常用词」和「西班牙语进阶词」参考 [spanish_data](https://github.com/doozan/spanish_data) 的词频表，它由 [FrequencyWords](https://github.com/hermitdave/FrequencyWords) 整理而来，按 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 使用。我们去掉了人名、字母和粗话，补了一些词，顺序围着短文调整过；中文释义和例句是另外写的。这六本词典也按同样的协议提供。
+
+「印尼语进阶词汇 A2、B1、B2」按印尼教育和文化部 2017 年第 27 号令里对外印尼语课程第二到第四级的话题选词。印尼没有公布过分级词表，这三本不是官方词表。
 
 意大利语、葡萄牙语、印尼语的词典（「印尼语高频词汇」除外）按日常场景和难度选词，不是官方考试词表，每个词都有例句。「意大利语驾照理论」的用词对照过公开的练习题。「意大利语歌剧唱词」的例句多取自已进入公版的歌剧剧本，并注明出处。「意大利语口语、习语和手势」里的粗话有标注。葡萄牙语按葡萄牙的写法和读音，巴西的不同说法写在释义里。
 

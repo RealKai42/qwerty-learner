@@ -48,6 +48,9 @@ export default function DictionarySetRow({ set, practices, currentDictId, onOpen
   const hasFinished = set.volumes.some(([id]) => practices.get(id)?.isFinished)
   const minWidth = Math.max(60, ...set.volumes.map(([, name]) => getWidth(getShelfText(name)))) + (hasFinished ? CHECK_WIDTH : 0)
 
+  // Six volumes are in two lines of three, not five and a lone one, or in one line on its side. Names this short have room in both.
+  const isInHalves = isPhone && set.volumes.length === 6 && minWidth <= 88
+
   return (
     <div className="grid gap-x-4 gap-y-2.5 border-t border-border py-4 first:border-t-0 lg:grid-cols-[10.5rem_minmax(0,1fr)]">
       <div id={headingId} className="flex items-baseline gap-2 lg:block lg:pt-2">
@@ -59,8 +62,12 @@ export default function DictionarySetRow({ set, practices, currentDictId, onOpen
         aria-labelledby={headingId}
         onKeyDown={onKeyDown}
         // On a phone, there is no pointer that shows the rest of a name.
-        style={isPhone ? { gridTemplateColumns: `repeat(auto-fill, minmax(${minWidth}px, 1fr))` } : undefined}
-        className="grid grid-cols-5 gap-2 sm:grid-cols-6 md:grid-cols-7 lg:grid-cols-8 [&:lang(en)]:grid-cols-4 lg:[&:lang(en)]:grid-cols-6"
+        style={isPhone && !isInHalves ? { gridTemplateColumns: `repeat(auto-fill, minmax(${minWidth}px, 1fr))` } : undefined}
+        className={`grid gap-2 ${
+          isInHalves
+            ? 'grid-cols-3 min-[600px]:grid-cols-6'
+            : 'grid-cols-5 sm:grid-cols-6 md:grid-cols-7 lg:grid-cols-8 [&:lang(en)]:grid-cols-4 lg:[&:lang(en)]:grid-cols-6'
+        }`}
       >
         {set.volumes.map(([id, name], index) => {
           const dictionary = idDictionaryMap[id]

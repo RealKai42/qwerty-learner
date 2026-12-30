@@ -45,6 +45,14 @@ test('a Korean word with another meaning in another dictionary has the sentence 
   await expect(example(page).locator('strong')).toHaveText('밤이')
 })
 
+test('each Korean dictionary has its own sentence for a word that they share', async ({ page }) => {
+  await open(page, 'korean-doctor', 'Korean_Doctor', '피지')
+  await expect(example(page)).toContainText('코 주변에 피지가 많이 쌓였어요.')
+
+  await open(page, 'korean-shopping', 'Korean_Shopping', '피지')
+  await expect(example(page)).toContainText('여름에는 피지가 더 많이 나와요.')
+})
+
 test('dictation takes the word out of Korean and German sentences', async ({ page }) => {
   await open(page, 'topik-1', 'Topik1', '국적', true)
   await expect(example(page)).toContainText('말씀해 주시겠어요?')
@@ -102,6 +110,14 @@ test('an Indonesian word has the sentence of its own dictionary', async ({ page 
   await open(page, 'indonesian_highFrequency_3043', 'Indonesian', 'dan')
   await expect(example(page)).toBeVisible()
   await expect(example(page)).not.toContainText('Saya dan Ani berteman.')
+})
+
+test('an Indonesian word with two meanings has the sentence of the meaning in its dictionary', async ({ page }) => {
+  await open(page, 'indonesian-construction', 'Indonesian_Construction', 'sok')
+  await expect(example(page)).toContainText('Dua pipa ini disambung pakai sok.')
+
+  await open(page, 'indonesian-b1', 'Indonesian_B1', 'sok')
+  await expect(example(page)).toContainText('Dia suka sok tahu.')
 })
 
 test('the details of a French word read its sentence with a French voice', async ({ page }) => {

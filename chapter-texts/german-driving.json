@@ -1,0 +1,532 @@
+[
+  {
+    "id": "de-driving-vier-autos",
+    "language": "de",
+    "dict": "german-driving",
+    "from": "der Führerschein",
+    "to": "das Handzeichen",
+    "title": "Vier Autos und keine Vorfahrt",
+    "titleZh": "四辆车，谁先走？",
+    "words": {
+      "der Führerschein": "驾照（复数 -e）",
+      "die Umschreibung": "（外国驾照）换成德国驾照（复数 -en）",
+      "der Sehtest": "视力检查（复数 -s）",
+      "die Theorieprüfung": "（驾照的）理论考试，在电脑或平板上答题（复数 -en）",
+      "durchfallen": "（考试）不及格，没通过（bei / in +D；可分；现在时 a 变 ä；完成时用 sein）",
+      "das Stoppschild": "停车让行标志（八角形，必须停稳）（复数 -er）",
+      "die Haltelinie": "（路口的）停止线（复数 -n）",
+      "die Fahrstunde": "（跟教练上路的）驾驶课，每次按课时收费（复数 -n）",
+      "der Fahrlehrer": "驾校教练（复数同形；女性 -in）",
+      "der Prüfer": "考官（复数同形；女性 -in）",
+      "der Kreisverkehr": "环岛，环形路口（复数 -e）",
+      "die Baustelle": "工地，施工处（复数 -n）",
+      "die Einbahnstraße": "单行道（复数 -n）",
+      "der Bahnübergang": "铁路道口（复数 -e，元音变音）",
+      "der Zebrastreifen": "斑马线（复数同形）",
+      "das Wohngebiet": "居民区，住宅区（复数 -e）",
+      "die Ampel": "红绿灯（复数 -n）",
+      "rechts vor links": "没有标志和信号灯的路口，右边来的车先走",
+      "die Kreuzung": "十字路口（复数 -en）",
+      "die Vorfahrt": "（行车）先行权（无复数）",
+      "erzwingen": "强行获得，硬要",
+      "verständigen": "（sich）沟通，让对方明白；通知（警察、家属等）",
+      "verzichten": "放弃，不要（auf +A）",
+      "das Handzeichen": "手势；签名缩写（做完后签在表上）（复数同形）"
+    },
+    "text": [
+      [
+        {
+          "en": "Gang fährt seit fünfzehn Jahren Auto, aber jetzt braucht er einen deutschen Führerschein.",
+          "zh": "小刚开车十五年了，可现在他需要一本德国驾照。"
+        },
+        {
+          "en": "Für die Umschreibung hat er den Sehtest gemacht und die Theorieprüfung bestanden.",
+          "zh": "为了换驾照，他做了视力检查，也通过了理论考试。"
+        },
+        {
+          "en": "Nur in der praktischen Prüfung ist er einmal durchgefallen.",
+          "zh": "只是路考他有一次没通过。"
+        },
+        {
+          "en": "Am Stoppschild ist er langsam über die Haltelinie gerollt.",
+          "zh": "在停车让行标志那儿，他慢慢溜过了停止线。"
+        }
+      ],
+      [
+        {
+          "en": "Nach drei Fahrstunden versucht er es heute wieder.",
+          "zh": "又上了三次驾驶课，他今天再来考一次。"
+        },
+        {
+          "en": "Vorne sitzt sein Fahrlehrer, hinten der Prüfer.",
+          "zh": "教练坐在前面，考官坐在后面。"
+        },
+        {
+          "en": "Kreisverkehr, Baustelle, Einbahnstraße, Bahnübergang: Alles klappt gut.",
+          "zh": "环岛、施工路段、单行道、铁路道口，都很顺利。"
+        },
+        {
+          "en": "Am Zebrastreifen wartet er geduldig auf eine alte Dame.",
+          "zh": "在斑马线前，他耐心地等一位老太太过去。"
+        }
+      ],
+      [
+        {
+          "en": "Dann kommt er in ein Wohngebiet ohne Ampeln, und hier gilt rechts vor links.",
+          "zh": "接着他开进一个没有红绿灯的居民区，这里是右边来车先走。"
+        },
+        {
+          "en": "An der nächsten Kreuzung kommt aus jeder Richtung genau ein Auto.",
+          "zh": "到了下一个路口，四个方向正好各来一辆车。"
+        },
+        {
+          "en": "Alle vier müssen warten, und niemand darf die Vorfahrt erzwingen.",
+          "zh": "四辆车都得等，谁也不能硬抢先行权。"
+        },
+        {
+          "en": "Gang weiß, dass sich die Fahrer jetzt verständigen müssen.",
+          "zh": "小刚知道，这时司机们得互相沟通。"
+        },
+        {
+          "en": "Er verzichtet und lässt das Auto von links mit einem Handzeichen fahren.",
+          "zh": "他主动让行，打手势让左边的车先走。"
+        }
+      ],
+      [
+        {
+          "en": "Danach löst sich alles von selbst, und der Prüfer nickt.",
+          "zh": "之后大家自然就都走开了，考官点了点头。"
+        },
+        {
+          "en": "\"Bestanden! Wo haben Sie das gelernt?\" \"In Chongqing, im Feierabendverkehr.\"",
+          "zh": "“通过了！您这是在哪儿学的？”“在重庆，下班高峰的时候。”"
+        }
+      ]
+    ],
+    "forms": {
+      "führerschein": "der Führerschein",
+      "umschreibung": "die Umschreibung",
+      "sehtest": "der Sehtest",
+      "theorieprüfung": "die Theorieprüfung",
+      "durchgefallen": "durchfallen",
+      "stoppschild": "das Stoppschild",
+      "haltelinie": "die Haltelinie",
+      "fahrstunden": "die Fahrstunde",
+      "fahrlehrer": "der Fahrlehrer",
+      "prüfer": "der Prüfer",
+      "kreisverkehr": "der Kreisverkehr",
+      "baustelle": "die Baustelle",
+      "einbahnstraße": "die Einbahnstraße",
+      "bahnübergang": "der Bahnübergang",
+      "zebrastreifen": "der Zebrastreifen",
+      "wohngebiet": "das Wohngebiet",
+      "ampeln": "die Ampel",
+      "rechts": "rechts vor links",
+      "links": "rechts vor links",
+      "kreuzung": "die Kreuzung",
+      "vorfahrt": "die Vorfahrt",
+      "erzwingen": "erzwingen",
+      "verständigen": "verständigen",
+      "verzichtet": "verzichten",
+      "handzeichen": "das Handzeichen"
+    }
+  },
+  {
+    "id": "de-driving-die-enge-parkluecke",
+    "language": "de",
+    "dict": "german-driving",
+    "from": "aufheben",
+    "to": "das Abblendlicht",
+    "title": "Die enge Parklücke",
+    "titleZh": "窄窄的车位",
+    "words": {
+      "die Automatik": "自动挡；自动装置（复数 -en）",
+      "die Kupplung": "离合器；联轴器；（拖车的）连接装置（复数 -en）",
+      "der Gang": "（汽车）挡；走廊，过道；一道菜（复数 -e，元音变音）",
+      "anfahren": "（车）起步，开动（完成时用 sein）；开车撞上（人）（可分；现在时 a 变 ä）",
+      "abwürgen": "（开车时不小心）让发动机熄火（可分）",
+      "die Dämmerung": "天色昏暗的时候，黄昏，黎明（复数 -en）",
+      "die Parklücke": "（两辆车之间的）停车空位（复数 -n）",
+      "das Abblendlicht": "近光灯（复数 -er）",
+      "die Nässe": "潮湿，湿（路）（无复数）",
+      "das Laub": "（树上或落下的）树叶（无复数）",
+      "glatt": "滑的；光滑的；平整的",
+      "der Blinker": "（汽车）转向灯（复数同形）",
+      "der Rückspiegel": "后视镜（尤指车内的）（复数同形）",
+      "der Außenspiegel": "车外后视镜（复数同形）",
+      "der Schulterblick": "转头向侧后方看一眼，确认盲区（复数 -e）",
+      "der tote Winkel": "（后视镜看不到的）盲区（复数同形，前面的形容词跟着变）",
+      "der Rückwärtsgang": "倒车挡（复数 -e，元音变音）",
+      "einparken": "停进车位（可分）",
+      "einweisen": "（站在车外打手势）指挥停车；安排住院（可分）",
+      "das Lenkrad": "方向盘（复数 -er，元音变音）",
+      "das Gaspedal": "油门踏板（复数 -e）",
+      "rangieren": "（停车时）来回挪车",
+      "die Handbremse": "手刹（复数 -n）",
+      "blinken": "打转向灯；闪烁"
+    },
+    "text": [
+      [
+        {
+          "en": "Xin fährt sonst nur Automatik, aber heute hat sie das alte Auto ihrer Tante.",
+          "zh": "小欣平时只开自动挡，可今天开的是姨妈的旧车。"
+        },
+        {
+          "en": "Mit Kupplung und fünf Gängen kommt sie nur langsam zurecht.",
+          "zh": "又是离合器又是五个挡，她好一会儿才慢慢适应。"
+        },
+        {
+          "en": "Beim Anfahren würgt sie den Motor zweimal ab.",
+          "zh": "起步的时候，她两次把车弄熄火了。"
+        }
+      ],
+      [
+        {
+          "en": "In der Dämmerung sieht sie vor einem Café eine enge Parklücke.",
+          "zh": "天快黑了，她在一家咖啡馆门前看到一个很窄的车位。"
+        },
+        {
+          "en": "Im Abblendlicht glänzt die Nässe, und das Laub ist glatt.",
+          "zh": "近光灯照得湿路面发亮，地上的落叶很滑。"
+        },
+        {
+          "en": "Xin setzt den Blinker und schaut in Rückspiegel und Außenspiegel.",
+          "zh": "小欣打开转向灯，看了看车内后视镜和外后视镜。"
+        },
+        {
+          "en": "Mit einem Schulterblick prüft sie den toten Winkel.",
+          "zh": "她又转头看了一眼，确认盲区。"
+        },
+        {
+          "en": "Dann legt sie den Rückwärtsgang ein und will einparken.",
+          "zh": "然后她挂上倒挡，准备停进去。"
+        }
+      ],
+      [
+        {
+          "en": "Nach dem dritten Versuch schauen alle Gäste aus dem Fenster.",
+          "zh": "试到第三次，所有客人都往窗外看。"
+        },
+        {
+          "en": "Ein alter Herr kommt mit der Kuchengabel heraus und weist sie ein.",
+          "zh": "一位老先生拿着蛋糕叉走出来，指挥她停车。"
+        },
+        {
+          "en": "\"Das Lenkrad nach links, vorsichtig mit dem Gaspedal!\"",
+          "zh": "“方向盘往左打，油门轻一点！”"
+        },
+        {
+          "en": "Sie rangiert kurz, zieht die Handbremse, und das ganze Café klatscht.",
+          "zh": "她又挪了几下，拉上手刹，整个咖啡馆都鼓起掌来。"
+        }
+      ],
+      [
+        {
+          "en": "Da blinkt das Auto vor ihr und fährt weg, und das hinter ihr auch.",
+          "zh": "这时，前面那辆车打灯开走了，后面那辆也走了。"
+        },
+        {
+          "en": "Jetzt steht Xins Auto allein da.",
+          "zh": "现在只剩小欣这一辆车孤零零地停在那儿。"
+        },
+        {
+          "en": "\"Beim nächsten Mal\", sagt der Herr, \"trinken Sie zuerst einen Kaffee.\"",
+          "zh": "“下次啊，”老先生说，“您先喝杯咖啡。”"
+        }
+      ]
+    ],
+    "forms": {
+      "automatik": "die Automatik",
+      "kupplung": "die Kupplung",
+      "gängen": "der Gang",
+      "anfahren": "anfahren",
+      "würgt": "abwürgen",
+      "dämmerung": "die Dämmerung",
+      "parklücke": "die Parklücke",
+      "abblendlicht": "das Abblendlicht",
+      "nässe": "die Nässe",
+      "laub": "das Laub",
+      "glatt": "glatt",
+      "blinker": "der Blinker",
+      "rückspiegel": "der Rückspiegel",
+      "außenspiegel": "der Außenspiegel",
+      "schulterblick": "der Schulterblick",
+      "toten": "der tote Winkel",
+      "winkel": "der tote Winkel",
+      "rückwärtsgang": "der Rückwärtsgang",
+      "einparken": "einparken",
+      "weist": "einweisen",
+      "lenkrad": "das Lenkrad",
+      "gaspedal": "das Gaspedal",
+      "rangiert": "rangieren",
+      "handbremse": "die Handbremse",
+      "blinkt": "blinken"
+    }
+  },
+  {
+    "id": "de-driving-der-rote-sportwagen",
+    "language": "de",
+    "dict": "german-driving",
+    "from": "der Rollsplitt",
+    "to": "das Stauende",
+    "title": "Der rote Sportwagen",
+    "titleZh": "红色跑车",
+    "words": {
+      "der Reifendruck": "胎压（一般不用复数）",
+      "der Ölstand": "机油液位（复数 -e，元音变音）",
+      "das Kühlwasser": "（发动机的）冷却液（无复数）",
+      "das Wischwasser": "（洗挡风玻璃的）玻璃水（无复数）",
+      "das Warndreieck": "（出事故、抛锚时放在车后的）三角警示牌（复数 -e）",
+      "die Warnweste": "反光背心（复数 -n）",
+      "der Verbandskasten": "急救箱（复数同形，也可元音变音）",
+      "der Dachgepäckträger": "车顶行李架（复数同形）",
+      "der Spanngurt": "（固定货物的）捆扎带，紧固带（复数 -e）",
+      "sichern": "固定好；保障；保存（数据）",
+      "der Kindersitz": "儿童安全座椅（复数 -e）",
+      "anschnallen": "（sich）系安全带（可分）",
+      "der Beschleunigungsstreifen": "（高速公路入口的）加速车道（复数同形）",
+      "einfädeln": "（sich）汇入车流；穿（针）（可分）",
+      "die Autobahn": "高速公路（复数 -en）",
+      "der Wohnwagen": "（由汽车拖着走的）旅居拖车（复数同形）",
+      "drängeln": "（紧贴前车）催逼，抢路；拥挤",
+      "die Lichthupe": "闪远光灯（用来提醒别人）（复数 -n）",
+      "der Beifahrer": "副驾驶座上的人（复数同形；女性 -in）",
+      "das Rechtsfahrgebot": "靠右行驶的规定，不超车就要回到右边（一般不用复数）",
+      "die Überholspur": "超车道（复数 -en）",
+      "der Stau": "堵车（复数 -s）",
+      "das Stauende": "堵车队伍的末尾（复数 -n）",
+      "die Warnblinkanlage": "双闪，危险警示灯（复数 -n）",
+      "die Rettungsgasse": "救援通道，堵车时最左车道的车靠左、其他车道的车靠右，给救护车和警车让出的路（复数 -n）"
+    },
+    "text": [
+      [
+        {
+          "en": "Familie Wu fährt heute mit dem Auto ans Meer.",
+          "zh": "今天，吴家开车去海边。"
+        },
+        {
+          "en": "Herr Wu prüft Reifendruck, Ölstand, Kühlwasser und Wischwasser.",
+          "zh": "吴先生检查了胎压、机油、冷却液和玻璃水。"
+        },
+        {
+          "en": "Warndreieck, Warnwesten und Verbandskasten sind auch dabei.",
+          "zh": "三角警示牌、反光背心和急救箱也都带上了。"
+        },
+        {
+          "en": "Das Zelt auf dem Dachgepäckträger ist mit zwei Spanngurten gut gesichert.",
+          "zh": "车顶行李架上的帐篷用两根捆扎带固定得很牢。"
+        },
+        {
+          "en": "Lili sitzt im Kindersitz, und alle sind angeschnallt.",
+          "zh": "莉莉坐在儿童座椅上，大家都系好了安全带。"
+        }
+      ],
+      [
+        {
+          "en": "Auf dem Beschleunigungsstreifen gibt Herr Wu Gas und fädelt sich auf die Autobahn ein.",
+          "zh": "吴先生在加速车道上踩油门，汇入了高速公路。"
+        },
+        {
+          "en": "Bald überholt er einen Wohnwagen, und hinter ihm drängelt ein roter Sportwagen mit Lichthupe.",
+          "zh": "没多久他在超一辆旅居拖车，后面一辆红色跑车闪着远光灯紧紧催他。"
+        },
+        {
+          "en": "Seine Frau, die Beifahrerin, schimpft, aber er bleibt ruhig.",
+          "zh": "坐在副驾驶的妻子骂了起来，他却很平静。"
+        },
+        {
+          "en": "Wegen des Rechtsfahrgebots fährt er nach dem Überholen wieder nach rechts.",
+          "zh": "按照靠右行驶的规定，他超完车又回到右边。"
+        },
+        {
+          "en": "Sofort rast der Sportwagen auf der Überholspur davon.",
+          "zh": "跑车马上沿着超车道飞驰而去。"
+        }
+      ],
+      [
+        {
+          "en": "Zwanzig Kilometer später kommt ein Stau.",
+          "zh": "开了二十公里，前面堵车了。"
+        },
+        {
+          "en": "Am Stauende warnt Herr Wu die anderen mit der Warnblinkanlage.",
+          "zh": "到了车队末尾，吴先生打开双闪提醒后面的车。"
+        },
+        {
+          "en": "Alle bilden eine Rettungsgasse, und ein Krankenwagen kommt gut durch.",
+          "zh": "大家让出救援通道，一辆救护车顺利开了过去。"
+        }
+      ],
+      [
+        {
+          "en": "Links neben ihnen steht der rote Sportwagen.",
+          "zh": "那辆红色跑车就停在他们左边。"
+        },
+        {
+          "en": "\"Papa, der war ja gar nicht schneller!\", ruft Lili durch das offene Fenster.",
+          "zh": "“爸爸，他根本没比我们快嘛！”莉莉冲着开着的车窗喊。"
+        }
+      ]
+    ],
+    "forms": {
+      "reifendruck": "der Reifendruck",
+      "ölstand": "der Ölstand",
+      "kühlwasser": "das Kühlwasser",
+      "wischwasser": "das Wischwasser",
+      "warndreieck": "das Warndreieck",
+      "warnwesten": "die Warnweste",
+      "verbandskasten": "der Verbandskasten",
+      "dachgepäckträger": "der Dachgepäckträger",
+      "spanngurten": "der Spanngurt",
+      "gesichert": "sichern",
+      "kindersitz": "der Kindersitz",
+      "angeschnallt": "anschnallen",
+      "beschleunigungsstreifen": "der Beschleunigungsstreifen",
+      "fädelt": "einfädeln",
+      "autobahn": "die Autobahn",
+      "wohnwagen": "der Wohnwagen",
+      "drängelt": "drängeln",
+      "lichthupe": "die Lichthupe",
+      "beifahrerin": "der Beifahrer",
+      "rechtsfahrgebots": "das Rechtsfahrgebot",
+      "überholspur": "die Überholspur",
+      "stau": "der Stau",
+      "stauende": "das Stauende",
+      "warnblinkanlage": "die Warnblinkanlage",
+      "rettungsgasse": "die Rettungsgasse"
+    }
+  },
+  {
+    "id": "de-driving-die-probefahrt",
+    "language": "de",
+    "dict": "german-driving",
+    "from": "der Alkohol",
+    "to": "volltanken",
+    "title": "Die Probefahrt",
+    "titleZh": "试驾",
+    "words": {
+      "der Gebrauchtwagen": "二手车（复数同形）",
+      "das Baujahr": "出厂年份，制造年份（复数 -e）",
+      "der Kilometerstand": "（车的）总里程数（复数 -e，元音变音）",
+      "unfallfrei": "没有出过事故的",
+      "der Mangel": "缺陷；缺乏（复数只有元音变音）",
+      "die Hauptuntersuchung": "（法定的车辆）年检，定期必须做（复数 -en）",
+      "die Inspektion": "（汽车、设备的）定期检查，例行保养（复数 -en）",
+      "der Ölwechsel": "换机油（复数同形）",
+      "die Probefahrt": "（买车前的）试驾（复数 -en）",
+      "liegen bleiben": "（车）抛锚，停在半路；（人）躺着不起来（完成时用 sein）",
+      "die Panne": "（车辆）故障，抛锚（复数 -n）",
+      "die Starthilfe": "（电池没电时）用另一辆车搭电启动（一般不用复数）",
+      "der Pannendienst": "道路救援（车坏在路上时打电话叫来）（复数 -e）",
+      "tanken": "加油",
+      "die Werkstatt": "修理厂，作坊（复数 -en，元音变音）",
+      "das Benzin": "汽油（无复数）",
+      "volltanken": "加满油（可分）",
+      "die Tankstelle": "加油站（复数 -n）",
+      "der Kaufvertrag": "买卖合同，购销合同（复数 -e，元音变音）",
+      "der Fahrzeugschein": "行驶证，开车时要带（复数 -e）",
+      "der Fahrzeugbrief": "车辆登记证书，卖车时交给买家，平时放家里（复数 -e）",
+      "die Haftpflichtversicherung": "（汽车）第三者责任险，没有就不能上牌；个人责任险（复数 -en）",
+      "die Zulassungsstelle": "车辆登记处（办上牌、过户的政府部门）（复数 -n）",
+      "das Kennzeichen": "车牌号；标志，特征（复数同形）"
+    },
+    "text": [
+      [
+        {
+          "en": "Han findet im Internet einen günstigen Gebrauchtwagen.",
+          "zh": "小韩在网上找到一辆便宜的二手车。"
+        },
+        {
+          "en": "Baujahr und Kilometerstand sind gut, und der Wagen ist unfallfrei.",
+          "zh": "出厂年份和里程数都不错，车也没出过事故。"
+        },
+        {
+          "en": "\"Er hat keinen einzigen Mangel\", verspricht die Verkäuferin, Frau Pohl.",
+          "zh": "“一点毛病都没有。”卖车的波尔女士保证说。"
+        },
+        {
+          "en": "Hauptuntersuchung, Inspektion und Ölwechsel hat sie gerade erst machen lassen.",
+          "zh": "年检、保养和换机油，她都刚刚做过。"
+        }
+      ],
+      [
+        {
+          "en": "Also machen die beiden eine Probefahrt.",
+          "zh": "于是两人去试驾。"
+        },
+        {
+          "en": "Nach drei Kilometern bleibt das Auto auf einem Parkplatz liegen.",
+          "zh": "开了三公里，车在一个停车场里趴窝了。"
+        },
+        {
+          "en": "\"Eine Panne? Unmöglich!\", ruft Frau Pohl, \"vielleicht hilft Starthilfe?\"",
+          "zh": "“抛锚了？不可能！”波尔女士喊道，“搭个电也许能行？”"
+        },
+        {
+          "en": "Schließlich ruft sie den Pannendienst.",
+          "zh": "最后她叫了道路救援。"
+        },
+        {
+          "en": "Der Mechaniker schaut auf die Anzeige und fragt: \"Wann haben Sie zuletzt getankt?\"",
+          "zh": "修车师傅看了看仪表，问：“您上次加油是什么时候？”"
+        }
+      ],
+      [
+        {
+          "en": "In die Werkstatt muss der Wagen nicht, denn der Mechaniker hat Benzin dabei.",
+          "zh": "车不用送修理厂，因为师傅带着汽油。"
+        },
+        {
+          "en": "Mit rotem Kopf tankt Frau Pohl an der nächsten Tankstelle voll.",
+          "zh": "波尔女士红着脸，在下一个加油站加满了油。"
+        },
+        {
+          "en": "Han lacht und unterschreibt den Kaufvertrag.",
+          "zh": "小韩笑着签了买卖合同。"
+        },
+        {
+          "en": "Er bekommt Fahrzeugschein und Fahrzeugbrief und schließt eine Haftpflichtversicherung ab.",
+          "zh": "他拿到行驶证和车辆登记证书，又买了责任险。"
+        }
+      ],
+      [
+        {
+          "en": "Am Freitag holt er bei der Zulassungsstelle sein neues Kennzeichen.",
+          "zh": "星期五，他去车辆登记处领了新车牌。"
+        },
+        {
+          "en": "Im Auto findet er einen Zettel von Frau Pohl: \"Der Tank ist jetzt wirklich voll!\"",
+          "zh": "他在车里发现波尔女士留的纸条：“这回油箱真的是满的！”"
+        }
+      ]
+    ],
+    "forms": {
+      "gebrauchtwagen": "der Gebrauchtwagen",
+      "baujahr": "das Baujahr",
+      "kilometerstand": "der Kilometerstand",
+      "unfallfrei": "unfallfrei",
+      "mangel": "der Mangel",
+      "hauptuntersuchung": "die Hauptuntersuchung",
+      "inspektion": "die Inspektion",
+      "ölwechsel": "der Ölwechsel",
+      "probefahrt": "die Probefahrt",
+      "bleibt": "liegen bleiben",
+      "liegen": "liegen bleiben",
+      "panne": "die Panne",
+      "starthilfe": "die Starthilfe",
+      "pannendienst": "der Pannendienst",
+      "getankt": "tanken",
+      "werkstatt": "die Werkstatt",
+      "benzin": "das Benzin",
+      "tankt": "volltanken",
+      "tankstelle": "die Tankstelle",
+      "voll": "volltanken",
+      "kaufvertrag": "der Kaufvertrag",
+      "fahrzeugschein": "der Fahrzeugschein",
+      "fahrzeugbrief": "der Fahrzeugbrief",
+      "haftpflichtversicherung": "die Haftpflichtversicherung",
+      "zulassungsstelle": "die Zulassungsstelle",
+      "kennzeichen": "das Kennzeichen"
+    }
+  }
+]

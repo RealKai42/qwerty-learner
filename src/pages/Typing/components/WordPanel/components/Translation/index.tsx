@@ -44,7 +44,7 @@ function Translation({ word, trans, showTrans = true, onHoverChange }: Translati
     <div
       ref={ref}
       // The space above it is as high as a tooltip of the buttons there.
-      className="flex items-center justify-center pt-[22px] pb-4"
+      className="flex items-center justify-center pt-[22px] pb-4 [@media(max-height:680px)]:group-data-keyboard/keyboard:pt-4 [@media(max-height:680px)]:group-data-keyboard/keyboard:pb-2"
       onMouseEnter={(event) => !isLeftFromStart(event) && onHoverChange?.(true)}
       onMouseLeave={() => {
         forgetStartClick()

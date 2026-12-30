@@ -1,0 +1,1050 @@
+[
+  {
+    "id": "fr-avance2-la-locataire-du-grenier",
+    "language": "fr",
+    "dict": "french-advanced-2",
+    "from": "égoïste",
+    "to": "exclusivement",
+    "title": "La locataire du grenier",
+    "titleZh": "阁楼里的房客",
+    "words": {
+      "furtif": "偷偷的，一闪而过的",
+      "effrayé": "受惊吓的，害怕的",
+      "le chercheur": "研究人员（阴性词尾 -se）",
+      "scruter": "仔细察看，盯着搜寻",
+      "rassurant": "令人放心的",
+      "la chauve-souris": "蝙蝠（复数两部分都加 -s，后一部分同形）",
+      "inoffensif": "无害的，不伤人的（阴性词尾 -ive）",
+      "la croyance": "信仰，信念",
+      "tenace": "顽强的，不罢休的；（气味等）难以消除的",
+      "orienter": "引导，指引（方向、学业）；（自复）辨别方向",
+      "inaudible": "听不见的，听不清的",
+      "détecter": "探测到，查出",
+      "le moustique": "蚊子",
+      "intercepter": "截获，拦截",
+      "la poutre": "房梁",
+      "volontairement": "自愿地，主动地；有意地",
+      "inerte": "一动不动的，无生气的",
+      "souterrain": "地下的；地下通道（阳性）",
+      "affaiblir": "削弱，使虚弱",
+      "la morsure": "咬伤，咬痕",
+      "héberger": "留宿，收留（变位时拼写有变化）",
+      "le bail": "租约（复数词尾 -aux）",
+      "la caution": "押金",
+      "surnommer": "给……起外号，称作",
+      "le paiement": "付款，支付",
+      "exclusivement": "（较正式）专门，排他地，不含其他"
+    },
+    "text": [
+      [
+        {
+          "en": "Un soir d'été, Nadia voit une ombre furtive sortir de son toit.",
+          "zh": "一个夏天的晚上，纳迪娅看见一道影子从自家屋顶一闪而出。"
+        },
+        {
+          "en": "Effrayée, elle appelle une chercheuse, qui vient scruter le grenier.",
+          "zh": "她吓坏了，打电话叫来一位研究人员，后者来仔细察看阁楼。"
+        },
+        {
+          "en": "Le verdict est rassurant : c'est une chauve-souris, une voisine inoffensive si on la laisse tranquille.",
+          "zh": "结论让人放心：是一只蝙蝠，只要不去打扰，它就是个无害的邻居。"
+        }
+      ],
+      [
+        {
+          "en": "Malgré une croyance tenace, cet animal n'est pas aveugle.",
+          "zh": "尽管很多人一直深信不疑，但这种动物其实并不瞎。"
+        },
+        {
+          "en": "Pour s'orienter, il pousse des cris presque toujours inaudibles pour nous.",
+          "zh": "为了辨别方向，它会发出我们几乎总是听不见的叫声。"
+        },
+        {
+          "en": "Grâce à l'écho, il peut détecter un moustique et l'intercepter en plein vol.",
+          "zh": "凭借回声，它能探测到一只蚊子，并在飞行中把它截住。"
+        },
+        {
+          "en": "Il ne ronge pas les poutres et ne se jette pas volontairement dans les cheveux.",
+          "zh": "它不啃房梁，也不会故意往人的头发里扑。"
+        },
+        {
+          "en": "L'hiver, dans nos régions, il hiberne, presque inerte, souvent dans un abri souterrain.",
+          "zh": "在我们这一带，它冬天会冬眠，几乎一动不动，常常待在地下的藏身处。"
+        },
+        {
+          "en": "Il ne faut pas le réveiller, car cela l'affaiblit.",
+          "zh": "不要弄醒它，因为这会使它虚弱。"
+        },
+        {
+          "en": "Il ne faut pas non plus le toucher : sa morsure peut transmettre une maladie.",
+          "zh": "也不要碰它：被它咬伤可能会染上疾病。"
+        }
+      ],
+      [
+        {
+          "en": "Nadia héberge donc cette locataire sans bail ni caution.",
+          "zh": "于是，纳迪娅收留了这位既没签租约也没交押金的房客。"
+        },
+        {
+          "en": "Elle l'a même surnommée la Comtesse.",
+          "zh": "她甚至给它起了个外号，叫“伯爵夫人”。"
+        },
+        {
+          "en": "Le paiement du loyer se fait exclusivement en moustiques.",
+          "zh": "房租只用蚊子支付。"
+        }
+      ]
+    ],
+    "forms": {
+      "furtive": "furtif",
+      "effrayée": "effrayé",
+      "chercheuse": "le chercheur",
+      "scruter": "scruter",
+      "rassurant": "rassurant",
+      "chauve-souris": "la chauve-souris",
+      "inoffensive": "inoffensif",
+      "croyance": "la croyance",
+      "tenace": "tenace",
+      "s'orienter": "orienter",
+      "inaudibles": "inaudible",
+      "détecter": "détecter",
+      "moustique": "le moustique",
+      "l'intercepter": "intercepter",
+      "poutres": "la poutre",
+      "volontairement": "volontairement",
+      "inerte": "inerte",
+      "souterrain": "souterrain",
+      "l'affaiblit": "affaiblir",
+      "morsure": "la morsure",
+      "héberge": "héberger",
+      "bail": "le bail",
+      "caution": "la caution",
+      "surnommée": "surnommer",
+      "paiement": "le paiement",
+      "exclusivement": "exclusivement"
+    }
+  },
+  {
+    "id": "fr-avance2-deux-voisins-et-un-platane",
+    "language": "fr",
+    "dict": "french-advanced-2",
+    "from": "le fardeau",
+    "to": "radieux",
+    "title": "Deux voisins et un platane",
+    "titleZh": "两个邻居和一棵梧桐",
+    "words": {
+      "râler": "（口语）发牢骚，抱怨",
+      "le platane": "悬铃木，法国梧桐",
+      "le gazon": "草皮，（修剪得很短的）细草",
+      "impeccable": "无可挑剔的，一尘不染的",
+      "la gouttière": "（屋檐的）雨水槽，天沟",
+      "la scie": "锯子",
+      "intolérable": "无法忍受的，不可容忍的",
+      "la pancarte": "标语牌，（写着字的）牌子",
+      "l'invasion": "入侵（阴性）",
+      "prétentieux": "自命不凡的，爱显摆的",
+      "répliquer": "回嘴，顶嘴；回击",
+      "fracasser": "砸碎，撞碎",
+      "la clôture": "围栏，篱笆；结束，截止",
+      "stupéfait": "惊呆的，目瞪口呆的",
+      "la pantoufle": "拖鞋，室内便鞋",
+      "le débris": "碎片，残骸（常用复数，单复数同形）",
+      "le croissant": "羊角面包，可颂",
+      "la trêve": "休战，停火；暂歇",
+      "assembler": "组装，拼装；汇集",
+      "l'hostilité": "敌意（阴性）",
+      "dissiper": "消除（疑虑、误会），使（雾等）消散",
+      "à l'insu de": "瞒着（某人），在……不知情时",
+      "radieux": "容光焕发的；阳光灿烂的",
+      "la concession": "让步；特许经营"
+    },
+    "text": [
+      [
+        {
+          "en": "Monsieur Faure râle sans cesse contre le satané platane de sa voisine, madame Diallo.",
+          "zh": "福尔先生总是抱怨邻居迪亚洛太太家那棵该死的梧桐。"
+        },
+        {
+          "en": "Les feuilles salissent son gazon impeccable et bouchent sa gouttière.",
+          "zh": "落叶弄脏他无可挑剔的草坪，还堵住他的屋檐水槽。"
+        },
+        {
+          "en": "Elle, de son côté, trouve le bruit de sa scie intolérable.",
+          "zh": "而她呢，觉得他锯子的声音让人无法忍受。"
+        },
+        {
+          "en": "Ils ne communiquent plus que par pancartes.",
+          "zh": "他们如今只靠牌子交流。"
+        },
+        {
+          "en": "\"Vos feuilles sont une invasion !\" écrit-il.",
+          "zh": "“您的树叶简直是入侵！”他写道。"
+        },
+        {
+          "en": "\"Votre pelouse est prétentieuse !\" réplique-t-elle.",
+          "zh": "“您的草坪太爱显摆了！”她回敬道。"
+        }
+      ],
+      [
+        {
+          "en": "Une nuit, la tempête fracasse la clôture qui les sépare.",
+          "zh": "一天夜里，暴风雨把隔开两家的围栏砸得粉碎。"
+        },
+        {
+          "en": "Au matin, stupéfaits, ils se retrouvent en pantoufles au milieu des débris.",
+          "zh": "早上，两人穿着拖鞋，目瞪口呆地在满地碎片中碰了面。"
+        },
+        {
+          "en": "Madame Diallo propose un croissant et une trêve.",
+          "zh": "迪亚洛太太提议吃个羊角面包，休战一下。"
+        },
+        {
+          "en": "Pendant une semaine, ils assemblent des planches, et leur hostilité se dissipe.",
+          "zh": "整整一个星期，他们一起拼装木板，敌意也渐渐消散。"
+        }
+      ],
+      [
+        {
+          "en": "À l'insu de sa voisine, monsieur Faure ajoute même une petite porte.",
+          "zh": "福尔先生甚至瞒着邻居加了一扇小门。"
+        },
+        {
+          "en": "Le lendemain, elle la pousse, radieuse, un gâteau à la main.",
+          "zh": "第二天，她容光焕发地推开门，手里端着一个蛋糕。"
+        },
+        {
+          "en": "Dans l'autre main, elle tient un râteau pour lui.",
+          "zh": "另一只手里，她拿着给他的耙子。"
+        },
+        {
+          "en": "Le platane, lui, ne fait aucune concession.",
+          "zh": "至于那棵梧桐，它可是寸步不让。"
+        }
+      ]
+    ],
+    "forms": {
+      "râle": "râler",
+      "platane": "le platane",
+      "gazon": "le gazon",
+      "impeccable": "impeccable",
+      "gouttière": "la gouttière",
+      "scie": "la scie",
+      "intolérable": "intolérable",
+      "pancartes": "la pancarte",
+      "invasion": "l'invasion",
+      "prétentieuse": "prétentieux",
+      "réplique-t-elle": "répliquer",
+      "fracasse": "fracasser",
+      "clôture": "la clôture",
+      "stupéfaits": "stupéfait",
+      "pantoufles": "la pantoufle",
+      "débris": "le débris",
+      "croissant": "le croissant",
+      "trêve": "la trêve",
+      "assemblent": "assembler",
+      "hostilité": "l'hostilité",
+      "dissipe": "dissiper",
+      "l'insu": "à l'insu de",
+      "radieuse": "radieux",
+      "concession": "la concession"
+    }
+  },
+  {
+    "id": "fr-avance2-un-homard-au-reveillon",
+    "language": "fr",
+    "dict": "french-advanced-2",
+    "from": "la rentrée",
+    "to": "l'omelette",
+    "title": "Un homard au réveillon",
+    "titleZh": "除夕夜的龙虾",
+    "words": {
+      "le réveillon": "平安夜（除夕夜）聚餐，守岁",
+      "distingué": "（举止）高雅的，有气质的",
+      "distrait": "心不在焉的，走神的",
+      "se ruer": "（一窝蜂地）冲向，扑向（+ sur 或 vers；复合过去时用 être）",
+      "dénicher": "（费劲后）找到，淘到",
+      "le déguisement": "（化装用的）服装；乔装",
+      "le homard": "龙虾",
+      "le caoutchouc": "橡胶",
+      "impassible": "不动声色的，面无表情的",
+      "le costard": "（口语）西装",
+      "somptueux": "奢华的，富丽的",
+      "le brouhaha": "嘈杂的人声",
+      "dévisager": "盯着（人的脸）看（变位时拼写有变化）",
+      "gêné": "尴尬的，不好意思的",
+      "le recoin": "隐蔽的角落",
+      "se faufiler": "（从人群、缝隙中）钻过去，溜进去（复合过去时用 être）",
+      "la rangée": "（一）排，（一）行",
+      "bredouiller": "（因紧张）结结巴巴地说",
+      "la distraction": "消遣，娱乐；走神",
+      "bâiller": "打哈欠",
+      "le banquier": "银行家，银行职员（阴性词尾 -ère）",
+      "chauve": "秃头的",
+      "la valse": "华尔兹，圆舞曲",
+      "se régaler": "大饱口福，吃得很香（复合过去时用 être）",
+      "grillé": "烤的（在烤架上）",
+      "l'omelette": "煎蛋卷（阴性）"
+    },
+    "text": [
+      [
+        {
+          "en": "Pour le réveillon, Basile est invité à une soirée \"distinguée\".",
+          "zh": "除夕夜，巴西勒受邀参加一场“高雅”的晚会。"
+        },
+        {
+          "en": "Toujours distrait, il lit \"déguisée\" et se rue dans un magasin de costumes.",
+          "zh": "他一向心不在焉，看成了“化装”，便冲进一家服装道具店。"
+        },
+        {
+          "en": "Il y déniche un déguisement de homard, avec des pinces en caoutchouc.",
+          "zh": "他在那里淘到一套龙虾装，还带着橡胶钳子。"
+        }
+      ],
+      [
+        {
+          "en": "À vingt heures, un serveur impassible lui ouvre la porte.",
+          "zh": "晚上八点，一名面无表情的服务员给他开了门。"
+        },
+        {
+          "en": "Les hommes sont en costard, et les dames portent des robes somptueuses.",
+          "zh": "男士们西装革履，女士们穿着华丽的长裙。"
+        },
+        {
+          "en": "Le brouhaha s'arrête, et cinquante invités le dévisagent.",
+          "zh": "嘈杂的人声停了下来，五十位客人盯着他看。"
+        },
+        {
+          "en": "Gêné, Basile cherche un recoin tranquille.",
+          "zh": "巴西勒很尴尬，想找个安静的角落。"
+        },
+        {
+          "en": "Il se faufile derrière le buffet, mais sa queue renverse une rangée de verres.",
+          "zh": "他溜到自助餐台后面，尾巴却碰倒了一排杯子。"
+        }
+      ],
+      [
+        {
+          "en": "La maîtresse de maison arrive, et il bredouille des excuses.",
+          "zh": "女主人走过来，他结结巴巴地道歉。"
+        },
+        {
+          "en": "\"Enfin une distraction ! répond-elle, on bâille depuis une heure.\"",
+          "zh": "“总算有点乐子了！”她回答，“我们都打了一个小时的哈欠。”"
+        },
+        {
+          "en": "Un banquier chauve lui emprunte même une pince pour danser la valse.",
+          "zh": "一位秃头银行家甚至向他借了一只钳子去跳华尔兹。"
+        },
+        {
+          "en": "Puis on passe à table, et Basile se régale jusqu'au plat principal.",
+          "zh": "随后大家入席，巴西勒吃得津津有味，直到主菜上桌。"
+        },
+        {
+          "en": "C'est du homard grillé.",
+          "zh": "主菜是烤龙虾。"
+        },
+        {
+          "en": "Par respect, il demande une omelette.",
+          "zh": "出于尊重，他要了一份煎蛋卷。"
+        }
+      ]
+    ],
+    "forms": {
+      "réveillon": "le réveillon",
+      "distinguée": "distingué",
+      "distrait": "distrait",
+      "rue": "se ruer",
+      "déniche": "dénicher",
+      "déguisement": "le déguisement",
+      "homard": "le homard",
+      "caoutchouc": "le caoutchouc",
+      "impassible": "impassible",
+      "costard": "le costard",
+      "somptueuses": "somptueux",
+      "brouhaha": "le brouhaha",
+      "dévisagent": "dévisager",
+      "gêné": "gêné",
+      "recoin": "le recoin",
+      "faufile": "se faufiler",
+      "rangée": "la rangée",
+      "bredouille": "bredouiller",
+      "distraction": "la distraction",
+      "bâille": "bâiller",
+      "banquier": "le banquier",
+      "chauve": "chauve",
+      "valse": "la valse",
+      "régale": "se régaler",
+      "grillé": "grillé",
+      "omelette": "l'omelette"
+    }
+  },
+  {
+    "id": "fr-avance2-le-discours-de-l-entraineur",
+    "language": "fr",
+    "dict": "french-advanced-2",
+    "from": "décent",
+    "to": "coincé",
+    "title": "Le discours de l'entraîneur",
+    "titleZh": "教练的发言",
+    "words": {
+      "la participation": "参加，参与",
+      "le bilan": "总结，评估；资产负债表",
+      "médiocre": "平庸的，水平差的",
+      "stable": "稳定的，稳固的",
+      "la stratégie": "（长远、全局的）战略，策略",
+      "l'entrain": "劲头，活力，兴致（阳性）",
+      "rêveur": "爱幻想的，出神的；爱幻想的人（阴性词尾 -euse）",
+      "apprivoiser": "驯养，驯服",
+      "le moineau": "麻雀（复数 -x）",
+      "spectaculaire": "壮观的，惊人的",
+      "l'arbitre": "裁判（阳性，阴性同形）",
+      "ému": "感动的，激动的",
+      "néanmoins": "然而，不过（书面）",
+      "la solidarité": "团结互助",
+      "épater": "（口语）使惊叹，让人佩服",
+      "chuter": "跌倒，摔下；（数值）大跌",
+      "décisif": "决定性的（阴性词尾 -ive）",
+      "la commune": "市镇（最小的行政单位）",
+      "le trophée": "奖杯，奖品",
+      "la générosité": "慷慨，大方",
+      "argenté": "银色的；镀银的",
+      "usé": "磨损的，用旧的",
+      "le couvercle": "盖子，锅盖",
+      "coincé": "卡住的，被困住的",
+      "la rentrée": "开学；假期后复工",
+      "réaliste": "现实的，务实的；写实的",
+      "se gaver": "狼吞虎咽，拼命吃（+ de；复合过去时用 être）",
+      "la crêpe": "可丽饼，薄饼"
+    },
+    "text": [
+      [
+        {
+          "en": "Chers parents, chers joueurs, merci de votre participation à cette fête.",
+          "zh": "亲爱的家长们，亲爱的队员们，感谢你们来参加这次聚会。"
+        },
+        {
+          "en": "Le bilan de la saison est simple : quatorze matchs, quatorze défaites.",
+          "zh": "本赛季的总结很简单：十四场比赛，十四场失利。"
+        },
+        {
+          "en": "Certains jugent ce résultat médiocre ; moi, je le trouve stable.",
+          "zh": "有人觉得这个成绩很差，我倒觉得它很稳定。"
+        },
+        {
+          "en": "Les autres ont une stratégie, et nous, nous avons de l'entrain.",
+          "zh": "别人有策略，而我们有劲头。"
+        }
+      ],
+      [
+        {
+          "en": "Je félicite Léo, notre gardien rêveur, qui a apprivoisé un moineau pendant un match.",
+          "zh": "我要祝贺莱奥，我们爱出神的守门员，他在一场比赛中驯服了一只麻雀。"
+        },
+        {
+          "en": "Je remercie Zoé pour son but spectaculaire, même si c'était contre nous.",
+          "zh": "我要感谢佐伊那个精彩的进球，虽然进的是我们自己的球门。"
+        },
+        {
+          "en": "L'arbitre lui-même était ému.",
+          "zh": "连裁判都很感动。"
+        },
+        {
+          "en": "Néanmoins, c'est votre solidarité qui m'a le plus épaté.",
+          "zh": "不过，最让我佩服的是你们的团结互助。"
+        },
+        {
+          "en": "Quand un adversaire a chuté, vous avez tous arrêté de jouer pour l'aider.",
+          "zh": "有个对手摔倒时，你们全都停下来去帮他。"
+        },
+        {
+          "en": "C'est d'ailleurs ainsi que nous avons perdu le match décisif.",
+          "zh": "顺便说一句，我们就是这样输掉那场决定性比赛的。"
+        }
+      ],
+      [
+        {
+          "en": "La commune nous remet donc le trophée de la générosité.",
+          "zh": "因此，市镇授予我们“慷慨奖杯”。"
+        },
+        {
+          "en": "Il est argenté, un peu usé, et son couvercle est coincé : il nous ressemble.",
+          "zh": "它是银色的，有点旧，盖子还卡住了：跟我们挺像。"
+        },
+        {
+          "en": "Pour la rentrée, j'ai un objectif réaliste : un match nul.",
+          "zh": "新赛季开始后，我有一个现实的目标：踢平一场。"
+        },
+        {
+          "en": "Sinon, nous allons nous gaver de crêpes, comme d'habitude.",
+          "zh": "不然的话，我们就照老样子，大吃一顿可丽饼。"
+        }
+      ]
+    ],
+    "forms": {
+      "participation": "la participation",
+      "bilan": "le bilan",
+      "médiocre": "médiocre",
+      "stable": "stable",
+      "stratégie": "la stratégie",
+      "l'entrain": "l'entrain",
+      "rêveur": "rêveur",
+      "apprivoisé": "apprivoiser",
+      "moineau": "le moineau",
+      "spectaculaire": "spectaculaire",
+      "l'arbitre": "l'arbitre",
+      "ému": "ému",
+      "néanmoins": "néanmoins",
+      "solidarité": "la solidarité",
+      "épaté": "épater",
+      "chuté": "chuter",
+      "décisif": "décisif",
+      "commune": "la commune",
+      "trophée": "le trophée",
+      "générosité": "la générosité",
+      "argenté": "argenté",
+      "usé": "usé",
+      "couvercle": "le couvercle",
+      "coincé": "coincé",
+      "rentrée": "la rentrée",
+      "réaliste": "réaliste",
+      "gaver": "se gaver",
+      "crêpes": "la crêpe"
+    }
+  },
+  {
+    "id": "fr-avance2-journal-de-montagne",
+    "language": "fr",
+    "dict": "french-advanced-2",
+    "from": "le voisinage",
+    "to": "manifestement",
+    "title": "Journal de montagne",
+    "titleZh": "登山日记",
+    "words": {
+      "la balade": "（口语）散步，闲逛",
+      "relativement": "相对地，比较",
+      "le chalet": "山间木屋",
+      "gravir": "登上，攀登（山坡、台阶，书面）",
+      "le torrent": "激流，湍急的山溪",
+      "glacial": "冰冷刺骨的；（态度）冷冰冰的",
+      "trébucher": "绊到，绊了一下（+ sur）",
+      "la souche": "树桩；（病毒等）毒株",
+      "déraper": "打滑，侧滑；失控",
+      "transpirer": "出汗",
+      "la crampe": "抽筋，痉挛",
+      "le mollet": "小腿肚",
+      "l'aurore": "曙光，破晓时分（阴性）",
+      "le glacier": "冰川；冰淇淋店",
+      "l'altitude": "海拔，高度（阴性）",
+      "la migraine": "偏头痛",
+      "grandiose": "宏伟的，壮丽的",
+      "bouillant": "沸腾的，烧开的",
+      "le raccourci": "近路，捷径；快捷方式",
+      "secourir": "救援，救助（不规则）",
+      "la vitamine": "维生素",
+      "la navette": "接驳车，班车",
+      "le clin d'œil": "（表示默契的）眨眼，使眼色",
+      "manifestement": "（根据事实判断）显然，毫无疑问",
+      "l'horaire": "时刻表；时间安排（阳性）",
+      "bouder": "赌气，生闷气"
+    },
+    "text": [
+      [
+        {
+          "en": "Lundi : mon frère m'a promis une balade relativement facile jusqu'à un chalet.",
+          "zh": "星期一：哥哥答应带我去一座山间木屋，说这趟散步比较轻松。"
+        },
+        {
+          "en": "Nous avons gravi une pente sans fin, le long d'un torrent glacial.",
+          "zh": "我们沿着一条冰冷的山溪，爬了一段没有尽头的坡。"
+        },
+        {
+          "en": "J'ai trébuché sur une souche, puis dérapé dans la boue.",
+          "zh": "我先是在树桩上绊了一下，接着又在泥里打滑。"
+        },
+        {
+          "en": "Juste avant l'arrivée, une dame de quatre-vingts ans nous a dépassés sans transpirer.",
+          "zh": "快到的时候，一位八十岁的老太太超过了我们，一滴汗也没出。"
+        }
+      ],
+      [
+        {
+          "en": "Mardi : malgré mes crampes aux mollets, nous sommes partis voir l'aurore près du glacier.",
+          "zh": "星期二：尽管我小腿抽筋，我们还是出发去冰川边看日出。"
+        },
+        {
+          "en": "L'altitude m'a donné la migraine, mais le paysage était grandiose.",
+          "zh": "海拔让我头疼，不过景色十分壮丽。"
+        },
+        {
+          "en": "La même dame nous attendait là-haut avec du thé bouillant.",
+          "zh": "还是那位老太太，正端着滚烫的茶在上面等我们。"
+        },
+        {
+          "en": "Au retour, nous avons pris un raccourci et tourné en rond pendant trois heures.",
+          "zh": "回来时我们抄了条近路，结果兜了三个小时的圈子。"
+        },
+        {
+          "en": "Devinez qui nous a secourus.",
+          "zh": "猜猜是谁救了我们。"
+        }
+      ],
+      [
+        {
+          "en": "Mercredi : j'ai demandé à la dame si elle prenait des vitamines.",
+          "zh": "星期三：我问老太太是不是在吃维生素。"
+        },
+        {
+          "en": "\"Non, je prends la navette\", m'a-t-elle répondu avec un clin d'œil.",
+          "zh": "“不，我坐班车。”她朝我眨眨眼，回答说。"
+        },
+        {
+          "en": "\"Ensuite, je ne marche que dix minutes.\"",
+          "zh": "“下车后，我只走十分钟。”"
+        },
+        {
+          "en": "Manifestement, mon frère connaissait les horaires depuis lundi.",
+          "zh": "看样子，哥哥从星期一起就知道班车时刻表。"
+        },
+        {
+          "en": "Depuis, je boude.",
+          "zh": "从那时起，我一直在生闷气。"
+        }
+      ]
+    ],
+    "forms": {
+      "balade": "la balade",
+      "relativement": "relativement",
+      "chalet": "le chalet",
+      "gravi": "gravir",
+      "torrent": "le torrent",
+      "glacial": "glacial",
+      "trébuché": "trébucher",
+      "souche": "la souche",
+      "dérapé": "déraper",
+      "transpirer": "transpirer",
+      "crampes": "la crampe",
+      "mollets": "le mollet",
+      "l'aurore": "l'aurore",
+      "glacier": "le glacier",
+      "l'altitude": "l'altitude",
+      "migraine": "la migraine",
+      "grandiose": "grandiose",
+      "bouillant": "bouillant",
+      "raccourci": "le raccourci",
+      "secourus": "secourir",
+      "vitamines": "la vitamine",
+      "navette": "la navette",
+      "clin": "le clin d'œil",
+      "d'œil": "le clin d'œil",
+      "manifestement": "manifestement",
+      "horaires": "l'horaire",
+      "boude": "bouder"
+    }
+  },
+  {
+    "id": "fr-avance2-le-mort-ronfle",
+    "language": "fr",
+    "dict": "french-advanced-2",
+    "from": "la provocation",
+    "to": "la résurrection",
+    "title": "Le mort ronfle",
+    "titleZh": "死人打呼噜",
+    "words": {
+      "solennel": "庄严的，隆重的（阴性词尾 -le）",
+      "le trac": "（上台、考试前的）紧张，怯场",
+      "l'insomnie": "失眠（阴性）",
+      "les coulisses": "后台；幕后（阴性复数）",
+      "le metteur en scène": "（话剧、歌剧等的）舞台导演",
+      "réconforter": "给（人）打气，使振作",
+      "le défunt": "（书面）逝者，死者（阴性 -e）",
+      "le projecteur": "聚光灯；投影仪",
+      "le cortège": "（游行、婚礼等的）队伍，行列",
+      "sangloter": "呜咽，抽泣",
+      "épuisé": "筋疲力尽的",
+      "s'assoupir": "打盹，昏昏睡去（复合过去时用 être）",
+      "subitement": "突然，忽然",
+      "prodigieux": "（书面）惊人的，奇迹般的（阳性单复数同形；阴性词尾 -se）",
+      "l'orgue": "管风琴（阳性；复数多作阴性）",
+      "la stupeur": "惊愕，目瞪口呆",
+      "la rigolade": "（口语）说笑，嬉闹",
+      "pâlir": "脸色变白；褪色",
+      "marmonner": "嘟囔，含糊地低声说",
+      "le juron": "骂人话，粗话",
+      "le sang-froid": "冷静，镇定（复数同形）",
+      "improviser": "即兴发挥，临时凑合",
+      "le sursaut": "（受惊时）猛地一颤，惊跳",
+      "cligner": "眨（眼）（+ de）",
+      "l'applaudissement": "鼓掌，掌声（阳性，常用复数）",
+      "qualifier": "把……称为，形容为（+ de）；使获得参赛资格",
+      "la résurrection": "复活",
+      "audacieux": "大胆的，敢冒险的",
+      "dorénavant": "从今以后（书面）"
+    },
+    "text": [
+      [
+        {
+          "en": "Ce soir, Hugo joue le roi mort dans une pièce très solennelle.",
+          "zh": "今晚，雨果在一出非常庄严的戏里演死去的国王。"
+        },
+        {
+          "en": "Depuis une semaine, le trac lui donne des insomnies.",
+          "zh": "一个星期以来，他紧张得夜夜失眠。"
+        },
+        {
+          "en": "Dans les coulisses, le metteur en scène le réconforte : \"Un défunt n'oublie jamais son texte !\"",
+          "zh": "在后台，导演安慰他：“死人是绝不会忘词的！”"
+        }
+      ],
+      [
+        {
+          "en": "Les projecteurs s'allument, et le cortège royal entre lentement.",
+          "zh": "聚光灯亮起，王室的队伍缓缓入场。"
+        },
+        {
+          "en": "La reine sanglote près du corps.",
+          "zh": "王后在遗体旁抽泣。"
+        },
+        {
+          "en": "Épuisé, Hugo s'assoupit sous son drap de velours.",
+          "zh": "筋疲力尽的雨果在天鹅绒罩单下昏昏睡去。"
+        },
+        {
+          "en": "Subitement, un ronflement prodigieux couvre le son de l'orgue.",
+          "zh": "突然，一阵惊人的呼噜声盖过了管风琴的声音。"
+        },
+        {
+          "en": "Dans la salle, c'est la stupeur, puis la rigolade générale.",
+          "zh": "观众席上先是一片愕然，接着哄堂大笑。"
+        },
+        {
+          "en": "Derrière le rideau, le metteur en scène pâlit et marmonne des jurons.",
+          "zh": "幕布后面，导演脸色发白，嘟囔着骂人话。"
+        }
+      ],
+      [
+        {
+          "en": "Mais la reine garde son sang-froid et improvise : \"Miracle, mon mari respire !\"",
+          "zh": "可王后保持镇定，即兴发挥道：“奇迹啊，我丈夫还有气！”"
+        },
+        {
+          "en": "Hugo se réveille en sursaut, cligne des yeux et demande un café.",
+          "zh": "雨果猛然惊醒，眨眨眼睛，要了一杯咖啡。"
+        },
+        {
+          "en": "Les applaudissements durent dix minutes.",
+          "zh": "掌声持续了十分钟。"
+        },
+        {
+          "en": "Le lendemain, un journal qualifie cette résurrection d'audacieuse.",
+          "zh": "第二天，一家报纸称这场复活“十分大胆”。"
+        },
+        {
+          "en": "Dorénavant, Hugo ronfle tous les soirs, mais il fait semblant.",
+          "zh": "从此以后，雨果每晚都打呼噜，不过是装的。"
+        }
+      ]
+    ],
+    "forms": {
+      "solennelle": "solennel",
+      "trac": "le trac",
+      "insomnies": "l'insomnie",
+      "coulisses": "les coulisses",
+      "réconforte": "réconforter",
+      "défunt": "le défunt",
+      "projecteurs": "le projecteur",
+      "cortège": "le cortège",
+      "sanglote": "sangloter",
+      "épuisé": "épuisé",
+      "s'assoupit": "s'assoupir",
+      "subitement": "subitement",
+      "prodigieux": "prodigieux",
+      "l'orgue": "l'orgue",
+      "stupeur": "la stupeur",
+      "rigolade": "la rigolade",
+      "pâlit": "pâlir",
+      "marmonne": "marmonner",
+      "jurons": "le juron",
+      "sang-froid": "le sang-froid",
+      "improvise": "improviser",
+      "sursaut": "le sursaut",
+      "cligne": "cligner",
+      "applaudissements": "l'applaudissement",
+      "qualifie": "qualifier",
+      "résurrection": "la résurrection",
+      "d'audacieuse": "audacieux",
+      "dorénavant": "dorénavant"
+    }
+  },
+  {
+    "id": "fr-avance2-perdus-en-mer",
+    "language": "fr",
+    "dict": "french-advanced-2",
+    "from": "le tic",
+    "to": "l'ancre",
+    "title": "Perdus en mer",
+    "titleZh": "迷失在海上",
+    "words": {
+      "le gendre": "女婿",
+      "la brise": "微风",
+      "limpide": "清澈的；（解释）明白易懂的",
+      "chantonner": "小声哼唱",
+      "s'assombrir": "变暗，阴沉下来（复合过去时用 être）",
+      "la rafale": "阵风，狂风；（枪的）连射",
+      "la rame": "桨；（地铁的）一列车",
+      "l'ancre": "锚（阴性）",
+      "dériver": "漂流，偏离航向；源于（+ de）",
+      "trempé": "湿透的",
+      "affamé": "饿坏了的，饥饿的",
+      "le galet": "鹅卵石",
+      "le naufrage": "海难，沉船；彻底失败",
+      "s'exclamer": "惊叫，大声感叹（复合过去时用 être）",
+      "blême": "（因恐惧、生病而）脸色惨白的",
+      "lucide": "（头脑、判断）清醒的，看得明白的",
+      "l'inventaire": "清点，盘货；清单（阳性）",
+      "la sardine": "沙丁鱼",
+      "la figue": "无花果",
+      "le sifflet": "哨子",
+      "la bâche": "防水布，篷布",
+      "émouvant": "感人的，动人的",
+      "le short": "短裤",
+      "poliment": "有礼貌地，客气地",
+      "l'emplacement": "位置，地点；（露营、停车的）位子（阳性）",
+      "la dune": "沙丘",
+      "la passerelle": "人行天桥；（登船、登机的）舷梯",
+      "la traversée": "横渡，穿越",
+      "héroïque": "英勇的",
+      "acquiescer": "（书面）点头同意，应允（变位时拼写有变化）"
+    },
+    "text": [
+      [
+        {
+          "en": "Dimanche matin, Samir et son gendre Paul partent pêcher dans une vieille barque.",
+          "zh": "星期天早上，萨米尔和女婿保罗乘一条旧小船出海钓鱼。"
+        },
+        {
+          "en": "La brise est douce, l'eau est limpide, et Paul chantonne.",
+          "zh": "微风轻柔，海水清澈，保罗小声哼着歌。"
+        },
+        {
+          "en": "À midi, le ciel s'assombrit, et de violentes rafales secouent la barque.",
+          "zh": "中午，天色暗了下来，猛烈的阵风摇晃着小船。"
+        },
+        {
+          "en": "Paul laisse tomber une rame à l'eau.",
+          "zh": "保罗把一支桨掉进了水里。"
+        },
+        {
+          "en": "Samir jette l'ancre, mais la corde casse, et ils dérivent vers une île inconnue.",
+          "zh": "萨米尔抛下锚，绳子却断了，他们朝一座陌生的岛漂去。"
+        }
+      ],
+      [
+        {
+          "en": "Trempés et affamés, ils tirent la barque sur les galets.",
+          "zh": "两人浑身湿透，饥肠辘辘，把小船拖上鹅卵石滩。"
+        },
+        {
+          "en": "\"C'est un naufrage !\" s'exclame Paul, blême.",
+          "zh": "“我们遇上海难了！”保罗脸色惨白地叫道。"
+        },
+        {
+          "en": "Samir reste lucide et fait l'inventaire : trois sardines, une figue et un sifflet.",
+          "zh": "萨米尔保持清醒，清点了一遍：三条沙丁鱼、一个无花果和一个哨子。"
+        },
+        {
+          "en": "Sous une bâche, Paul écrit à sa femme une lettre d'adieu émouvante.",
+          "zh": "保罗躲在一块防水布下，给妻子写了一封感人的诀别信。"
+        }
+      ],
+      [
+        {
+          "en": "Soudain, une dame en short arrive avec deux glaces au chocolat.",
+          "zh": "突然，一位穿短裤的女士拿着两支巧克力冰淇淋走了过来。"
+        },
+        {
+          "en": "\"Pardon, messieurs, dit-elle poliment, vous occupez l'emplacement de notre parasol.\"",
+          "zh": "“对不起，先生们，”她礼貌地说，“你们占了我们放遮阳伞的位置。”"
+        },
+        {
+          "en": "Derrière la dune, il y a une plage, un marchand de glaces et une passerelle vers le port.",
+          "zh": "沙丘后面有一片海滩、一家冰淇淋店，还有一座通往港口的人行桥。"
+        },
+        {
+          "en": "Le soir, Samir raconte à sa fille leur traversée héroïque.",
+          "zh": "晚上，萨米尔给女儿讲他们英勇的渡海经历。"
+        },
+        {
+          "en": "Paul acquiesce, mais il a encore du chocolat sur le menton.",
+          "zh": "保罗点头附和，下巴上却还沾着巧克力。"
+        }
+      ]
+    ],
+    "forms": {
+      "gendre": "le gendre",
+      "brise": "la brise",
+      "limpide": "limpide",
+      "chantonne": "chantonner",
+      "s'assombrit": "s'assombrir",
+      "rafales": "la rafale",
+      "rame": "la rame",
+      "l'ancre": "l'ancre",
+      "dérivent": "dériver",
+      "trempés": "trempé",
+      "affamés": "affamé",
+      "galets": "le galet",
+      "naufrage": "le naufrage",
+      "s'exclame": "s'exclamer",
+      "blême": "blême",
+      "lucide": "lucide",
+      "l'inventaire": "l'inventaire",
+      "sardines": "la sardine",
+      "figue": "la figue",
+      "sifflet": "le sifflet",
+      "bâche": "la bâche",
+      "émouvante": "émouvant",
+      "short": "le short",
+      "poliment": "poliment",
+      "l'emplacement": "l'emplacement",
+      "dune": "la dune",
+      "passerelle": "la passerelle",
+      "traversée": "la traversée",
+      "héroïque": "héroïque",
+      "acquiesce": "acquiescer"
+    }
+  },
+  {
+    "id": "fr-avance2-le-vase-de-victor",
+    "language": "fr",
+    "dict": "french-advanced-2",
+    "from": "le festin",
+    "to": "gaffer",
+    "title": "Le vase de Victor",
+    "titleZh": "维克多的花瓶",
+    "words": {
+      "le débutant": "初学者，新手（阴性 -e）",
+      "enthousiaste": "热情高涨的，兴致勃勃的",
+      "la marraine": "教母",
+      "l'artisan": "手工艺人，工匠（阳性，阴性 -e）",
+      "initier": "使入门，教……基础（+ à）；发起",
+      "l'argile": "黏土（阴性）",
+      "l'habileté": "灵巧，娴熟（阴性）",
+      "la concentration": "专注，注意力集中；浓度",
+      "constant": "持续不断的，恒定的",
+      "vaciller": "摇晃，站不稳；（火光）摇曳",
+      "déformer": "使变形；歪曲（话语）",
+      "le tiers": "三分之一；第三方（复数同形）",
+      "raté": "失败的，搞砸的；失败者（阴性 -e）",
+      "singulier": "独特的，奇怪的；（语法）单数（阳性）",
+      "rétrécir": "缩水；变窄",
+      "rigide": "坚硬的，硬挺的；死板的",
+      "durcir": "变硬；使变硬，使强硬",
+      "dissoudre": "使溶解；解散（不规则）",
+      "terne": "（颜色、眼神）暗淡的；乏味的",
+      "éclatant": "（颜色）鲜艳的，光彩夺目的；辉煌的",
+      "déballer": "拆包，拆开（行李、包裹）",
+      "s'émerveiller": "惊叹，赞叹（+ de；复合过去时用 être）",
+      "la gamelle": "饭盒；（猫狗的）食盆",
+      "perplexe": "困惑的，拿不定主意的",
+      "dédaigner": "（书面）不屑，对……不屑一顾",
+      "excepté": "除了",
+      "le chef-d'œuvre": "杰作（复数第一部分加 -s）"
+    },
+    "text": [
+      [
+        {
+          "en": "Victor, débutant enthousiaste, veut fabriquer un vase pour sa marraine.",
+          "zh": "维克多是个热情高涨的新手，想给教母做一个花瓶。"
+        },
+        {
+          "en": "Inès, artisane potière, l'initie à son métier.",
+          "zh": "陶艺匠人伊内丝带他入门。"
+        },
+        {
+          "en": "On pétrit d'abord l'argile pour en chasser les bulles d'air.",
+          "zh": "首先要揉黏土，把里面的气泡赶出去。"
+        },
+        {
+          "en": "On la pose ensuite au centre du tour, puis on la creuse avec les pouces.",
+          "zh": "然后把它放在转盘中央，用拇指挖出凹洞。"
+        },
+        {
+          "en": "Ce geste demande de l'habileté et une concentration constante.",
+          "zh": "这个动作需要灵巧的手法和持续的专注。"
+        },
+        {
+          "en": "Mais Victor appuie trop : son vase vacille, se déforme et perd un tiers de sa hauteur.",
+          "zh": "可维克多按得太用力：花瓶晃了晃，变了形，矮了三分之一。"
+        }
+      ],
+      [
+        {
+          "en": "\"Rien n'est raté, dit Inès, tu as inventé un bol singulier.\"",
+          "zh": "“没有失败，”伊内丝说，“你发明了一只独特的碗。”"
+        },
+        {
+          "en": "En séchant, la terre rétrécit un peu et devient rigide.",
+          "zh": "陶土晾干时会略微收缩，并且变硬。"
+        },
+        {
+          "en": "Une première cuisson la durcit : elle ne peut plus se dissoudre dans l'eau.",
+          "zh": "第一次烧制使它变得坚硬：它再也不会在水里化开。"
+        },
+        {
+          "en": "On la couvre alors d'émail, un liquide souvent terne avant la seconde cuisson.",
+          "zh": "这时再给它上釉，这种液体在第二次烧制前往往颜色暗淡。"
+        },
+        {
+          "en": "À la sortie du four, le bleu est enfin éclatant.",
+          "zh": "出炉时，蓝色终于鲜艳夺目。"
+        }
+      ],
+      [
+        {
+          "en": "Trois semaines plus tard, la marraine déballe le bol et s'émerveille.",
+          "zh": "三个星期后，教母拆开包装，看到碗惊叹不已。"
+        },
+        {
+          "en": "\"Quelle belle gamelle pour mon chat !\"",
+          "zh": "“给我的猫当食盆，多漂亮啊！”"
+        },
+        {
+          "en": "D'abord perplexe, Victor finit par rire.",
+          "zh": "维克多起初一脸困惑，最后还是笑了。"
+        },
+        {
+          "en": "Depuis, le chat dédaigne tous les plats, excepté ce chef-d'œuvre.",
+          "zh": "从那以后，除了这件杰作，猫对别的盘子都不屑一顾。"
+        }
+      ]
+    ],
+    "forms": {
+      "débutant": "le débutant",
+      "enthousiaste": "enthousiaste",
+      "marraine": "la marraine",
+      "artisane": "l'artisan",
+      "l'initie": "initier",
+      "l'argile": "l'argile",
+      "l'habileté": "l'habileté",
+      "concentration": "la concentration",
+      "constante": "constant",
+      "vacille": "vaciller",
+      "déforme": "déformer",
+      "tiers": "le tiers",
+      "raté": "raté",
+      "singulier": "singulier",
+      "rétrécit": "rétrécir",
+      "rigide": "rigide",
+      "durcit": "durcir",
+      "dissoudre": "dissoudre",
+      "terne": "terne",
+      "éclatant": "éclatant",
+      "déballe": "déballer",
+      "s'émerveille": "s'émerveiller",
+      "gamelle": "la gamelle",
+      "perplexe": "perplexe",
+      "dédaigne": "dédaigner",
+      "excepté": "excepté",
+      "chef-d'œuvre": "le chef-d'œuvre"
+    }
+  }
+]

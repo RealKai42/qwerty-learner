@@ -1,0 +1,412 @@
+[
+  {
+    "id": "fr-familier-le-canape-du-cinquieme",
+    "language": "fr",
+    "dict": "french-colloquial",
+    "from": "salut",
+    "to": "tchin",
+    "title": "Le canapé du cinquième",
+    "titleZh": "六楼的沙发",
+    "words": {
+      "dis donc": "哎呀，哟（口语；表示惊讶或提醒对方）",
+      "costaud": "结实，强壮（口语；阴性 -e，也可不变）",
+      "mouais": "嗯，好吧，不太信（口语；半信半疑）",
+      "qu'est-ce qui se passe": "怎么了，出什么事了",
+      "dénicher": "淘到，好不容易找到（口语）",
+      "super": "太好了，很棒（口语；形式不变）；超，非常",
+      "stylé": "有型，好看（很随意，年轻人常用；阴性 -e）",
+      "filer un coup de main": "搭把手，帮个忙（口语；+ à）",
+      "ça dépend": "看情况",
+      "l'apéro": "餐前酒，餐前小聚（阳性；口语；省略了词的后半）",
+      "purée": "天哪，哎呀（口语；代替粗话）",
+      "d'acc": "好的，行（很随意；省略了词的后半）",
+      "aïe": "哎哟，好疼",
+      "fais gaffe": "当心，小心点（很随意）",
+      "crevé": "累死了（口语；阴性 -e；标准说法是 très fatigué）",
+      "j'ai pas fait exprès": "我不是故意的（口语；省略 ne）",
+      "râler": "抱怨，发牢骚（口语）",
+      "attends": "等一下，慢着（口语；命令式）",
+      "c'est pas vrai": "不会吧，不可能吧（口语；表示惊讶或恼火）",
+      "la cata": "大糟糕，灾难（口语；省略了词的后半）",
+      "tant pis": "算了，没办法（表示遗憾）",
+      "tiens": "哟，咦；给，拿着（口语）",
+      "sympa": "人好，和气；（东西、地方）不错（口语；阴性同形）",
+      "tchin": "干杯（口语）"
+    },
+    "text": [
+      [
+        {
+          "en": "Nadia : Dis donc, Enzo, t'es costaud, toi, non ?",
+          "zh": "纳迪娅：哎哟，恩佐，你挺壮的吧？"
+        },
+        {
+          "en": "Enzo : Mouais... Qu'est-ce qui se passe ?",
+          "zh": "恩佐：嗯，还行吧……怎么了？"
+        },
+        {
+          "en": "Nadia : J'ai déniché un canapé super stylé dans la rue !",
+          "zh": "纳迪娅：我在街上淘到一张超有型的沙发！"
+        },
+        {
+          "en": "Nadia : Tu me files un coup de main pour le monter ?",
+          "zh": "纳迪娅：帮我搭把手，搬上楼呗？"
+        },
+        {
+          "en": "Enzo : Ça dépend, t'habites à quel étage ?",
+          "zh": "恩佐：看情况，你住几楼？"
+        },
+        {
+          "en": "Nadia : Au cinquième, sans ascenseur, mais après, je t'offre l'apéro !",
+          "zh": "纳迪娅：六楼，没电梯，不过完事我请你喝一杯！"
+        },
+        {
+          "en": "Enzo : Purée... D'acc, j'arrive.",
+          "zh": "恩佐：我的天……行吧，这就来。"
+        }
+      ],
+      [
+        {
+          "en": "Une heure plus tard, ils sont dans l'escalier.",
+          "zh": "一个小时后，他们在楼梯上。"
+        },
+        {
+          "en": "Enzo : Aïe, mon pied ! Fais gaffe, je suis crevé !",
+          "zh": "恩佐：哎哟，我的脚！当心点，我累死了！"
+        },
+        {
+          "en": "Nadia : J'ai pas fait exprès ! Arrête de râler, c'est ici.",
+          "zh": "纳迪娅：我不是故意的！别抱怨了，就是这儿。"
+        },
+        {
+          "en": "Enzo : Attends, il passe pas, la porte est trop petite !",
+          "zh": "恩佐：等等，进不去，门太小了！"
+        },
+        {
+          "en": "Nadia : C'est pas vrai, c'est la cata !",
+          "zh": "纳迪娅：不会吧，完蛋了！"
+        }
+      ],
+      [
+        {
+          "en": "Enzo : Tant pis, on le laisse là et on boit un verre dessus.",
+          "zh": "恩佐：算了，就放这儿，咱们坐上面喝一杯。"
+        },
+        {
+          "en": "La voisine : Tiens, c'est sympa ici, j'apporte des chips !",
+          "zh": "女邻居：咦，这儿挺不错嘛，我去拿薯片来！"
+        },
+        {
+          "en": "Nadia : Tchin ! J'ai le plus grand salon de l'immeuble !",
+          "zh": "纳迪娅：干杯！我有全楼最大的客厅！"
+        }
+      ]
+    ],
+    "forms": {
+      "dis": "dis donc",
+      "donc": "dis donc",
+      "costaud": "costaud",
+      "mouais": "mouais",
+      "qu'est-ce": "qu'est-ce qui se passe",
+      "déniché": "dénicher",
+      "super": "super",
+      "stylé": "stylé",
+      "files": "filer un coup de main",
+      "coup": "filer un coup de main",
+      "main": "filer un coup de main",
+      "dépend": "ça dépend",
+      "l'apéro": "l'apéro",
+      "purée": "purée",
+      "d'acc": "d'acc",
+      "aïe": "aïe",
+      "fais": "fais gaffe",
+      "gaffe": "fais gaffe",
+      "crevé": "crevé",
+      "fait": "j'ai pas fait exprès",
+      "exprès": "j'ai pas fait exprès",
+      "râler": "râler",
+      "attends": "attends",
+      "vrai": "c'est pas vrai",
+      "cata": "la cata",
+      "tant": "tant pis",
+      "pis": "tant pis",
+      "tiens": "tiens",
+      "sympa": "sympa",
+      "tchin": "tchin"
+    }
+  },
+  {
+    "id": "fr-familier-le-groupe-secret",
+    "language": "fr",
+    "dict": "french-colloquial",
+    "from": "aucune idée",
+    "to": "à plus",
+    "title": "Le groupe secret",
+    "titleZh": "秘密小群",
+    "words": {
+      "coucou": "嗨，哈喽（口语，亲近的人之间）",
+      "le gars": "小伙子，哥们儿（口语；单复数同形）",
+      "l'anniv": "生日，生日会（阳性；口语；省略了词的后半）",
+      "sérieux": "真的假的，说真的（口语；单独作反问）",
+      "du coup": "所以，那么（口语；很常用的填充词）",
+      "la teuf": "派对，聚会（很随意，年轻人用；fête 的倒读）",
+      "carrément": "完全，简直；当然，太行了（口语）",
+      "le coloc": "合租室友（口语；阴性写法相同，用 la）",
+      "trop": "太，超级（口语；年轻人常用来代替 très）",
+      "relou": "烦人，讨厌（很随意，年轻人常用；lourd 的倒读）",
+      "tkt": "别担心（很随意，年轻人常用；手机聊天用）",
+      "l'appart": "公寓，住处（阳性；口语；省略了词的后半）",
+      "nickel": "完美，正好；干干净净（口语；形式不变）",
+      "les fringues": "衣服（口语；阴性复数；标准说法是 les vêtements）",
+      "moche": "难看，丑（口语；阴性同形；标准说法是 laid）",
+      "mdr": "笑死了，哈哈哈（很随意；手机聊天用）",
+      "c'est clair": "没错，确实（口语；表示完全同意）",
+      "fauché": "没钱，手头紧（口语；阴性 -e）",
+      "la balle": "欧元，块钱（口语；只用复数，放数字后）；球",
+      "ça marche": "行，说定了（口语）",
+      "ok": "好的，行（口语）",
+      "chut": "嘘，小声点",
+      "euh": "呃，嗯（说话时犹豫）",
+      "oh là là": "哎呀，天哪（口语；惊讶、担心或佩服）",
+      "la honte": "太丢人了（口语，常单独感叹）；羞耻",
+      "dsl": "抱歉（很随意；手机聊天用）",
+      "la boulette": "小错，失误（口语）；丸子",
+      "c'est pas grave": "没关系，不要紧（口语；省略 ne）",
+      "kiffer": "超喜欢，很享受（很随意，年轻人常用；标准说法是 adorer）",
+      "filer": "赶紧走；给，递（口语）",
+      "à plus": "回头见，拜拜（很随意，朋友之间）"
+    },
+    "text": [
+      [
+        {
+          "en": "Léa : Coucou les gars, samedi, c'est l'anniv de Tom !",
+          "zh": "莱娅：哈喽各位，周六是汤姆生日！"
+        },
+        {
+          "en": "Karim : Sérieux ? Du coup, on fait une teuf surprise ?",
+          "zh": "卡里姆：真的假的？那咱们办个惊喜派对？"
+        },
+        {
+          "en": "Zoé : Carrément, mais pas chez moi, mon coloc est trop relou.",
+          "zh": "佐伊：太行了，不过别在我家，我室友烦死人了。"
+        },
+        {
+          "en": "Karim : Tkt, mon appart est libre.",
+          "zh": "卡里姆：放心，我家空着。"
+        }
+      ],
+      [
+        {
+          "en": "Léa : Nickel ! Et le cadeau ?",
+          "zh": "莱娅：完美！那礼物呢？"
+        },
+        {
+          "en": "Zoé : Des fringues ? Il porte toujours le même pull moche.",
+          "zh": "佐伊：送衣服？他老穿同一件丑毛衣。"
+        },
+        {
+          "en": "Karim : Mdr, c'est clair, mais moi, je suis fauché !",
+          "zh": "卡里姆：笑死，确实，不过我没钱了！"
+        },
+        {
+          "en": "Léa : Dix balles chacun, ça marche ?",
+          "zh": "莱娅：每人十块，行不？"
+        },
+        {
+          "en": "Zoé : Ok, et chut, pas un mot à Tom !",
+          "zh": "佐伊：行，还有，嘘，一个字也别跟汤姆说！"
+        }
+      ],
+      [
+        {
+          "en": "Tom : Euh... je suis dans le groupe.",
+          "zh": "汤姆：呃……我就在群里。"
+        },
+        {
+          "en": "Karim : Oh là là, la honte ! Mais qui l'a ajouté ?",
+          "zh": "卡里姆：天哪，太丢人了！谁把他拉进来的啊？"
+        },
+        {
+          "en": "Léa : Dsl, c'est moi, grosse boulette.",
+          "zh": "莱娅：抱歉，是我，捅大娄子了。"
+        },
+        {
+          "en": "Tom : C'est pas grave, je kiffe l'idée ! Mais il est moche, mon pull ?",
+          "zh": "汤姆：没事，这主意我超喜欢！不过，我那毛衣很丑吗？"
+        },
+        {
+          "en": "Zoé : Bon, je dois filer, à plus !",
+          "zh": "佐伊：好啦，我得撤了，回头见！"
+        }
+      ]
+    ],
+    "forms": {
+      "coucou": "coucou",
+      "gars": "le gars",
+      "l'anniv": "l'anniv",
+      "sérieux": "sérieux",
+      "coup": "du coup",
+      "teuf": "la teuf",
+      "carrément": "carrément",
+      "coloc": "le coloc",
+      "trop": "trop",
+      "relou": "relou",
+      "tkt": "tkt",
+      "appart": "l'appart",
+      "nickel": "nickel",
+      "fringues": "les fringues",
+      "moche": "moche",
+      "mdr": "mdr",
+      "clair": "c'est clair",
+      "fauché": "fauché",
+      "balles": "la balle",
+      "marche": "ça marche",
+      "ok": "ok",
+      "chut": "chut",
+      "euh": "euh",
+      "honte": "la honte",
+      "dsl": "dsl",
+      "boulette": "la boulette",
+      "grave": "c'est pas grave",
+      "kiffe": "kiffer",
+      "filer": "filer",
+      "plus": "à plus"
+    }
+  },
+  {
+    "id": "fr-familier-le-vocal-de-manon",
+    "language": "fr",
+    "dict": "french-colloquial",
+    "from": "cool",
+    "to": "le vocal",
+    "title": "Le vocal de Manon",
+    "titleZh": "玛农的语音留言",
+    "words": {
+      "salut": "嗨，你好；拜拜（口语，朋友之间）",
+      "le vocal": "语音消息（口语；复数词尾 -aux）",
+      "un truc de ouf": "不可思议的事，超厉害的事（很随意，年轻人常用）",
+      "le resto": "餐馆（口语；省略了词的后半）",
+      "le mec": "男的，小伙子；男朋友（很随意）",
+      "l'appli": "手机应用（阴性；口语；省略了词的后半）",
+      "genre": "差不多，大概；比如说（口语；年轻人常用的填充词）",
+      "bosser": "工作，干活；用功（口语；标准说法是 travailler）",
+      "la boîte": "公司；夜店（口语）；盒子",
+      "franchement": "说真的，老实说（口语里常放句首）",
+      "canon": "很漂亮，很好看（很随意；形容人或衣服；形式不变）",
+      "stresser": "紧张，焦虑（口语）；使紧张",
+      "figure-toi que": "你想想看，竟然（口语；引出意外的事）",
+      "débarquer": "突然跑来，不请自来（口语）；下船",
+      "soi-disant": "据说，说是（常带怀疑；拼写不变）",
+      "le coin": "附近一带；角落（口语里常用）",
+      "hyper": "超，特别（口语；放形容词前）",
+      "coincé": "拘谨，放不开（口语；阴性 -e）；卡住的",
+      "que dalle": "什么都没有，一点也不（很随意；标准说法是 rien）",
+      "la vache": "哇，天哪（口语；表示惊讶、佩服）",
+      "marrant": "好笑，有趣（口语；阴性 -e；标准说法是 drôle）",
+      "papoter": "闲聊，唠嗑（口语；标准说法是 bavarder）",
+      "rigoler": "笑；开玩笑（口语；标准说法是 rire）",
+      "bah": "嗯，这个嘛；那当然（口语；开口时的填充词）",
+      "nan": "不，才不（很随意；相当于 non）",
+      "le ciné": "电影院；看电影（口语；省略了词的后半）",
+      "allez": "来吧，快点；好了，算了（口语；鼓励或催促）",
+      "bisous": "亲亲，么么哒（口语；结束聊天时对亲友说；阳性复数）"
+    },
+    "text": [
+      [
+        {
+          "en": "Salut Jade, désolée pour le vocal, mais c'est un truc de ouf !",
+          "zh": "嗨，佳德，不好意思给你发语音，但这事太离谱了！"
+        },
+        {
+          "en": "Hier, j'avais rendez-vous au resto avec un mec d'une appli.",
+          "zh": "昨天我约了个软件上认识的男生，在餐馆见面。"
+        },
+        {
+          "en": "Il a genre trente ans, et il bosse dans une boîte de jeux vidéo.",
+          "zh": "他大概三十岁吧，在一家游戏公司上班。"
+        },
+        {
+          "en": "Franchement, sur les photos, il est canon.",
+          "zh": "说真的，照片上他超帅。"
+        }
+      ],
+      [
+        {
+          "en": "Moi, j'arrive, je stresse un peu.",
+          "zh": "我呢，到了地方，有点紧张。"
+        },
+        {
+          "en": "Et là, figure-toi qu'il débarque avec sa mère !",
+          "zh": "结果你敢信吗，他居然带着他妈一起来了！"
+        },
+        {
+          "en": "Soi-disant, elle passait dans le coin par hasard.",
+          "zh": "说是她碰巧路过附近。"
+        },
+        {
+          "en": "Lui, il est hyper coincé, il regarde son assiette et il dit que dalle.",
+          "zh": "他呢，超级放不开，就盯着盘子，一句话都不说。"
+        }
+      ],
+      [
+        {
+          "en": "Mais sa mère, la vache, elle est trop marrante !",
+          "zh": "可他妈妈，天哪，太逗了！"
+        },
+        {
+          "en": "On a papoté deux heures, et on a bien rigolé.",
+          "zh": "我们唠了两个小时，笑得可开心了。"
+        },
+        {
+          "en": "À la fin, il me demande si je veux le revoir.",
+          "zh": "最后，他问我想不想再跟他见面。"
+        },
+        {
+          "en": "Bah, nan !",
+          "zh": "嗯，才不要！"
+        }
+      ],
+      [
+        {
+          "en": "Par contre, dimanche, je vais au ciné avec sa mère.",
+          "zh": "不过呢，星期天我要跟他妈去看电影。"
+        },
+        {
+          "en": "Allez, rappelle-moi vite, bisous !",
+          "zh": "好啦，快给我回电话，么么哒！"
+        }
+      ]
+    ],
+    "forms": {
+      "salut": "salut",
+      "vocal": "le vocal",
+      "truc": "un truc de ouf",
+      "ouf": "un truc de ouf",
+      "resto": "le resto",
+      "mec": "le mec",
+      "appli": "l'appli",
+      "genre": "genre",
+      "bosse": "bosser",
+      "boîte": "la boîte",
+      "franchement": "franchement",
+      "canon": "canon",
+      "stresse": "stresser",
+      "figure-toi": "figure-toi que",
+      "qu'il": "figure-toi que",
+      "débarque": "débarquer",
+      "soi-disant": "soi-disant",
+      "coin": "le coin",
+      "hyper": "hyper",
+      "coincé": "coincé",
+      "dalle": "que dalle",
+      "vache": "la vache",
+      "marrante": "marrant",
+      "papoté": "papoter",
+      "rigolé": "rigoler",
+      "bah": "bah",
+      "nan": "nan",
+      "ciné": "le ciné",
+      "allez": "allez",
+      "bisous": "bisous"
+    }
+  }
+]

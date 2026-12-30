@@ -1,0 +1,9530 @@
+[
+  {
+    "name": "égoïste",
+    "trans": [
+      "形. 自私的；名. 自私的人（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "chaleureux",
+    "trans": [
+      "形. 热情的，亲切的（阴性词尾 -euse）"
+    ]
+  },
+  {
+    "name": "affectueux",
+    "trans": [
+      "形. 重感情的，爱亲近人的（阴性词尾 -euse）"
+    ]
+  },
+  {
+    "name": "passionné",
+    "trans": [
+      "形. 充满热情的，痴迷的（+ de）；名. 爱好者（阴性 -e）"
+    ]
+  },
+  {
+    "name": "insensible",
+    "trans": [
+      "形. 无动于衷的，冷漠的（+ à）"
+    ]
+  },
+  {
+    "name": "impitoyable",
+    "trans": [
+      "形. 无情的，毫不留情的"
+    ]
+  },
+  {
+    "name": "insolent",
+    "trans": [
+      "形. 没礼貌的，（对长辈、上级）放肆的"
+    ]
+  },
+  {
+    "name": "sournois",
+    "trans": [
+      "形. 阴险的，暗地里使坏的"
+    ]
+  },
+  {
+    "name": "sensé",
+    "trans": [
+      "形. 明智的，合情合理的"
+    ]
+  },
+  {
+    "name": "futé",
+    "trans": [
+      "形. （口语）机灵的，鬼点子多的"
+    ]
+  },
+  {
+    "name": "séduisant",
+    "trans": [
+      "形. （人）有魅力的，吸引人的；（提议）诱人的"
+    ]
+  },
+  {
+    "name": "vulnérable",
+    "trans": [
+      "形. 脆弱的，易受伤害的"
+    ]
+  },
+  {
+    "name": "impuissant",
+    "trans": [
+      "形. 无能为力的"
+    ]
+  },
+  {
+    "name": "rebelle",
+    "trans": [
+      "形. 叛逆的，不服管的；名. 反叛者（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "imprévisible",
+    "trans": [
+      "形. 难以预料的，（人）捉摸不透的"
+    ]
+  },
+  {
+    "name": "résolu",
+    "trans": [
+      "形. 下定决心的，坚决的（+ à）"
+    ]
+  },
+  {
+    "name": "la générosité",
+    "trans": [
+      "名. 慷慨，大方"
+    ]
+  },
+  {
+    "name": "l'honnêteté",
+    "trans": [
+      "名. 诚实，正直（阴性）"
+    ]
+  },
+  {
+    "name": "la loyauté",
+    "trans": [
+      "名. （对集体、上级等的）忠诚，光明磊落"
+    ]
+  },
+  {
+    "name": "la simplicité",
+    "trans": [
+      "名. 简单；朴实"
+    ]
+  },
+  {
+    "name": "la sensibilité",
+    "trans": [
+      "名. 敏感，感受力"
+    ]
+  },
+  {
+    "name": "la cruauté",
+    "trans": [
+      "名. 残忍，残酷"
+    ]
+  },
+  {
+    "name": "le culot",
+    "trans": [
+      "名. （口语）厚脸皮，胆子大"
+    ]
+  },
+  {
+    "name": "la vigueur",
+    "trans": [
+      "名. 活力，力气"
+    ]
+  },
+  {
+    "name": "la nostalgie",
+    "trans": [
+      "名. 怀旧，怀念"
+    ]
+  },
+  {
+    "name": "la mélancolie",
+    "trans": [
+      "名. 忧郁，淡淡的哀愁"
+    ]
+  },
+  {
+    "name": "mélancolique",
+    "trans": [
+      "形. 忧郁的，伤感的"
+    ]
+  },
+  {
+    "name": "l'amertume",
+    "trans": [
+      "名. （心里的）苦涩，怨恨；苦味（阴性）"
+    ]
+  },
+  {
+    "name": "la stupeur",
+    "trans": [
+      "名. 惊愕，目瞪口呆"
+    ]
+  },
+  {
+    "name": "la méfiance",
+    "trans": [
+      "名. 不信任，戒心"
+    ]
+  },
+  {
+    "name": "l'embarras",
+    "trans": [
+      "名. 为难，左右为难的处境（阳性，复数同形）"
+    ]
+  },
+  {
+    "name": "la gratitude",
+    "trans": [
+      "名. 感激之情"
+    ]
+  },
+  {
+    "name": "l'estime",
+    "trans": [
+      "名. 敬重，好评（阴性）"
+    ]
+  },
+  {
+    "name": "l'hostilité",
+    "trans": [
+      "名. 敌意（阴性）"
+    ]
+  },
+  {
+    "name": "la sérénité",
+    "trans": [
+      "名. 平静，从容"
+    ]
+  },
+  {
+    "name": "l'excitation",
+    "trans": [
+      "名. 兴奋，激动（阴性）"
+    ]
+  },
+  {
+    "name": "le pressentiment",
+    "trans": [
+      "名. 预感"
+    ]
+  },
+  {
+    "name": "pressentir",
+    "trans": [
+      "动. 预感到（不规则）"
+    ]
+  },
+  {
+    "name": "ému",
+    "trans": [
+      "形. 感动的，激动的"
+    ]
+  },
+  {
+    "name": "émouvant",
+    "trans": [
+      "形. 感人的，动人的"
+    ]
+  },
+  {
+    "name": "touchant",
+    "trans": [
+      "形. 令人心里一暖的，打动人的"
+    ]
+  },
+  {
+    "name": "attendrir",
+    "trans": [
+      "动. 使心软，使怜爱"
+    ]
+  },
+  {
+    "name": "s'émerveiller",
+    "trans": [
+      "动. 惊叹，赞叹（+ de；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "navré",
+    "trans": [
+      "形. 非常抱歉的，（为某事）难过的"
+    ]
+  },
+  {
+    "name": "gêné",
+    "trans": [
+      "形. 尴尬的，不好意思的"
+    ]
+  },
+  {
+    "name": "effrayé",
+    "trans": [
+      "形. 受惊吓的，害怕的"
+    ]
+  },
+  {
+    "name": "déprimer",
+    "trans": [
+      "动. （口语）情绪低落；使沮丧"
+    ]
+  },
+  {
+    "name": "le stress",
+    "trans": [
+      "名. 压力，紧张（复数同形）"
+    ]
+  },
+  {
+    "name": "exaspérer",
+    "trans": [
+      "动. 使恼火，使忍无可忍（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "tracasser",
+    "trans": [
+      "动. （操心事）使烦恼，使担心"
+    ]
+  },
+  {
+    "name": "s'indigner",
+    "trans": [
+      "动. 愤慨，气愤（+ de；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "décourager",
+    "trans": [
+      "动. 使泄气，劝阻（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "réconforter",
+    "trans": [
+      "动. 给（人）打气，使振作"
+    ]
+  },
+  {
+    "name": "rassurant",
+    "trans": [
+      "形. 令人放心的"
+    ]
+  },
+  {
+    "name": "s'épanouir",
+    "trans": [
+      "动. （人）充分发展，过得充实；（花）绽放（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "se résigner",
+    "trans": [
+      "动. 认命，无奈接受（+ à；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "s'obstiner",
+    "trans": [
+      "动. 固执，坚持不放（+ à；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "s'acharner",
+    "trans": [
+      "动. 拼命坚持，死磕；揪住不放（+ sur；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "endurer",
+    "trans": [
+      "动. 忍受（痛苦、苦难）"
+    ]
+  },
+  {
+    "name": "se repentir",
+    "trans": [
+      "动. 懊悔，悔过（+ de；不规则；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "savourer",
+    "trans": [
+      "动. 细细品味，尽情享受"
+    ]
+  },
+  {
+    "name": "embarrasser",
+    "trans": [
+      "动. 使尴尬，使为难"
+    ]
+  },
+  {
+    "name": "dévisager",
+    "trans": [
+      "动. 盯着（人的脸）看（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "s'accroupir",
+    "trans": [
+      "动. 蹲下（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "agripper",
+    "trans": [
+      "动. （用手）揪住，抓紧（直接带宾语）"
+    ]
+  },
+  {
+    "name": "manier",
+    "trans": [
+      "动. 使用，操作（工具、器物）"
+    ]
+  },
+  {
+    "name": "tripoter",
+    "trans": [
+      "动. （口语）摆弄，摸来摸去"
+    ]
+  },
+  {
+    "name": "croquer",
+    "trans": [
+      "动. 咬着吃（脆的东西），咔嚓咬"
+    ]
+  },
+  {
+    "name": "mâcher",
+    "trans": [
+      "动. 咀嚼，嚼"
+    ]
+  },
+  {
+    "name": "digérer",
+    "trans": [
+      "动. 消化（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "bâiller",
+    "trans": [
+      "动. 打哈欠"
+    ]
+  },
+  {
+    "name": "cligner",
+    "trans": [
+      "动. 眨（眼）（+ de）"
+    ]
+  },
+  {
+    "name": "le clin d'œil",
+    "trans": [
+      "名. （表示默契的）眨眼，使眼色"
+    ]
+  },
+  {
+    "name": "frissonner",
+    "trans": [
+      "动. （因冷、怕）发抖，打寒战"
+    ]
+  },
+  {
+    "name": "transpirer",
+    "trans": [
+      "动. 出汗"
+    ]
+  },
+  {
+    "name": "trébucher",
+    "trans": [
+      "动. 绊到，绊了一下（+ sur）"
+    ]
+  },
+  {
+    "name": "se faufiler",
+    "trans": [
+      "动. （从人群、缝隙中）钻过去，溜进去（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "se ruer",
+    "trans": [
+      "动. （一窝蜂地）冲向，扑向（+ sur 或 vers；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "s'élancer",
+    "trans": [
+      "动. 猛地冲出去，纵身向前（变位时拼写有变化；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "escalader",
+    "trans": [
+      "动. 攀爬，翻越"
+    ]
+  },
+  {
+    "name": "gravir",
+    "trans": [
+      "动. 登上，攀登（山坡、台阶，书面）"
+    ]
+  },
+  {
+    "name": "chatouiller",
+    "trans": [
+      "动. 挠痒痒，使发痒"
+    ]
+  },
+  {
+    "name": "masser",
+    "trans": [
+      "动. 按摩"
+    ]
+  },
+  {
+    "name": "le massage",
+    "trans": [
+      "名. 按摩"
+    ]
+  },
+  {
+    "name": "bercer",
+    "trans": [
+      "动. 轻摇（婴儿）哄睡（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "enlacer",
+    "trans": [
+      "动. 搂住，环抱（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "la gifle",
+    "trans": [
+      "名. 耳光"
+    ]
+  },
+  {
+    "name": "la claque",
+    "trans": [
+      "名. （口语）巴掌，耳光；重大打击"
+    ]
+  },
+  {
+    "name": "le sursaut",
+    "trans": [
+      "名. （受惊时）猛地一颤，惊跳"
+    ]
+  },
+  {
+    "name": "le cil",
+    "trans": [
+      "名. 睫毛"
+    ]
+  },
+  {
+    "name": "le torse",
+    "trans": [
+      "名. 上身，躯干"
+    ]
+  },
+  {
+    "name": "la salive",
+    "trans": [
+      "名. 口水，唾液"
+    ]
+  },
+  {
+    "name": "le squelette",
+    "trans": [
+      "名. 骨骼，骨架"
+    ]
+  },
+  {
+    "name": "chauve",
+    "trans": [
+      "形. 秃头的"
+    ]
+  },
+  {
+    "name": "la vieillesse",
+    "trans": [
+      "名. 老年，衰老"
+    ]
+  },
+  {
+    "name": "physiquement",
+    "trans": [
+      "副. 身体上，体力上"
+    ]
+  },
+  {
+    "name": "la migraine",
+    "trans": [
+      "名. 偏头痛"
+    ]
+  },
+  {
+    "name": "la nausée",
+    "trans": [
+      "名. 恶心，想吐"
+    ]
+  },
+  {
+    "name": "la toux",
+    "trans": [
+      "名. 咳嗽（复数同形）"
+    ]
+  },
+  {
+    "name": "l'infection",
+    "trans": [
+      "名. 感染（阴性）"
+    ]
+  },
+  {
+    "name": "infecter",
+    "trans": [
+      "动. 使感染，传染"
+    ]
+  },
+  {
+    "name": "contaminer",
+    "trans": [
+      "动. 污染；传染"
+    ]
+  },
+  {
+    "name": "l'épidémie",
+    "trans": [
+      "名. 流行病，疫情（阴性）"
+    ]
+  },
+  {
+    "name": "la quarantaine",
+    "trans": [
+      "名. 四十来（个、岁）；隔离检疫"
+    ]
+  },
+  {
+    "name": "la chirurgie",
+    "trans": [
+      "名. 外科；手术"
+    ]
+  },
+  {
+    "name": "l'hémorragie",
+    "trans": [
+      "名. 大出血（阴性）"
+    ]
+  },
+  {
+    "name": "le pansement",
+    "trans": [
+      "名. 创可贴，敷料"
+    ]
+  },
+  {
+    "name": "le plâtre",
+    "trans": [
+      "名. 石膏；灰泥"
+    ]
+  },
+  {
+    "name": "la brûlure",
+    "trans": [
+      "名. 烫伤，烧伤"
+    ]
+  },
+  {
+    "name": "la bosse",
+    "trans": [
+      "名. （撞出来的）包，肿块"
+    ]
+  },
+  {
+    "name": "l'aspirine",
+    "trans": [
+      "名. 阿司匹林（阴性）"
+    ]
+  },
+  {
+    "name": "la cure",
+    "trans": [
+      "名. 疗程，疗养"
+    ]
+  },
+  {
+    "name": "le toubib",
+    "trans": [
+      "名. （口语）医生，大夫"
+    ]
+  },
+  {
+    "name": "psychologique",
+    "trans": [
+      "形. 心理的，心理上的"
+    ]
+  },
+  {
+    "name": "psychiatrique",
+    "trans": [
+      "形. 精神科的，精神病学的"
+    ]
+  },
+  {
+    "name": "cérébral",
+    "trans": [
+      "形. 大脑的（复数词尾 -aux）"
+    ]
+  },
+  {
+    "name": "sanguin",
+    "trans": [
+      "形. 血液的"
+    ]
+  },
+  {
+    "name": "le chevet",
+    "trans": [
+      "名. 床头"
+    ]
+  },
+  {
+    "name": "les funérailles",
+    "trans": [
+      "名. （隆重正式的）殡葬仪式，葬礼（阴性复数）"
+    ]
+  },
+  {
+    "name": "les condoléances",
+    "trans": [
+      "名. 吊唁，慰问（阴性复数）"
+    ]
+  },
+  {
+    "name": "la morgue",
+    "trans": [
+      "名. 停尸房，太平间"
+    ]
+  },
+  {
+    "name": "raisonner",
+    "trans": [
+      "动. 推理，思考；劝（人）讲道理"
+    ]
+  },
+  {
+    "name": "questionner",
+    "trans": [
+      "动. 询问，盘问"
+    ]
+  },
+  {
+    "name": "démontrer",
+    "trans": [
+      "动. 证明，论证"
+    ]
+  },
+  {
+    "name": "la démonstration",
+    "trans": [
+      "名. 演示，示范；论证"
+    ]
+  },
+  {
+    "name": "invoquer",
+    "trans": [
+      "动. 援引，以……为理由"
+    ]
+  },
+  {
+    "name": "formuler",
+    "trans": [
+      "动. （用话）表达，提出"
+    ]
+  },
+  {
+    "name": "commenter",
+    "trans": [
+      "动. 评论，解说"
+    ]
+  },
+  {
+    "name": "contredire",
+    "trans": [
+      "动. 反驳；与……矛盾（不规则）"
+    ]
+  },
+  {
+    "name": "prédire",
+    "trans": [
+      "动. 预言，预测（不规则）"
+    ]
+  },
+  {
+    "name": "qualifier",
+    "trans": [
+      "动. 把……称为，形容为（+ de）；使获得参赛资格"
+    ]
+  },
+  {
+    "name": "blâmer",
+    "trans": [
+      "动. 责怪，指责"
+    ]
+  },
+  {
+    "name": "râler",
+    "trans": [
+      "动. （口语）发牢骚，抱怨"
+    ]
+  },
+  {
+    "name": "blaguer",
+    "trans": [
+      "动. （口语）开玩笑"
+    ]
+  },
+  {
+    "name": "tutoyer",
+    "trans": [
+      "动. 用“你”称呼（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "maudire",
+    "trans": [
+      "动. 咒骂，诅咒（不规则）"
+    ]
+  },
+  {
+    "name": "l'injure",
+    "trans": [
+      "名. 骂人的话，粗话（阴性）"
+    ]
+  },
+  {
+    "name": "la suggestion",
+    "trans": [
+      "名. 建议，提议"
+    ]
+  },
+  {
+    "name": "la comparaison",
+    "trans": [
+      "名. 比较，对比；比喻"
+    ]
+  },
+  {
+    "name": "le sermon",
+    "trans": [
+      "名. （口语）说教，训话；（宗教）布道"
+    ]
+  },
+  {
+    "name": "la sottise",
+    "trans": [
+      "名. （尤指小孩干的）傻事，淘气；愚蠢"
+    ]
+  },
+  {
+    "name": "improviser",
+    "trans": [
+      "动. 即兴发挥，临时凑合"
+    ]
+  },
+  {
+    "name": "déchiffrer",
+    "trans": [
+      "动. 辨认（难认的字）；破译"
+    ]
+  },
+  {
+    "name": "méditer",
+    "trans": [
+      "动. 冥想；深思"
+    ]
+  },
+  {
+    "name": "présumer",
+    "trans": [
+      "动. 推测，假定"
+    ]
+  },
+  {
+    "name": "la notion",
+    "trans": [
+      "名. （基本的）观念，概念；（复数）基础知识"
+    ]
+  },
+  {
+    "name": "le concept",
+    "trans": [
+      "名. （新产品、新店等的）理念，构想；（理论）概念"
+    ]
+  },
+  {
+    "name": "la signification",
+    "trans": [
+      "名. 含义，意思"
+    ]
+  },
+  {
+    "name": "la nuance",
+    "trans": [
+      "名. 细微差别；色调"
+    ]
+  },
+  {
+    "name": "la croyance",
+    "trans": [
+      "名. 信仰，信念"
+    ]
+  },
+  {
+    "name": "le cliché",
+    "trans": [
+      "名. 陈词滥调，刻板印象；（一张）照片"
+    ]
+  },
+  {
+    "name": "judiciaire",
+    "trans": [
+      "形. 司法的，法院的"
+    ]
+  },
+  {
+    "name": "la déposition",
+    "trans": [
+      "名. （在警局、法庭做的）笔录，证言"
+    ]
+  },
+  {
+    "name": "le verdict",
+    "trans": [
+      "名. （陪审团的）裁决，判决"
+    ]
+  },
+  {
+    "name": "la condamnation",
+    "trans": [
+      "名. 判刑，定罪；谴责"
+    ]
+  },
+  {
+    "name": "le juré",
+    "trans": [
+      "名. 陪审员（阴性 -e）"
+    ]
+  },
+  {
+    "name": "le notaire",
+    "trans": [
+      "名. 公证人（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "en vigueur",
+    "trans": [
+      "短语. （法规）现行有效的"
+    ]
+  },
+  {
+    "name": "le recours",
+    "trans": [
+      "名. 申诉，上诉；求助（复数同形）"
+    ]
+  },
+  {
+    "name": "l'homicide",
+    "trans": [
+      "名. 杀人（罪）（阳性）"
+    ]
+  },
+  {
+    "name": "l'autopsie",
+    "trans": [
+      "名. 尸检，验尸（阴性）"
+    ]
+  },
+  {
+    "name": "l'enlèvement",
+    "trans": [
+      "名. 清走，运走；绑架（阳性）"
+    ]
+  },
+  {
+    "name": "la rançon",
+    "trans": [
+      "名. 赎金"
+    ]
+  },
+  {
+    "name": "le chantage",
+    "trans": [
+      "名. 敲诈，要挟"
+    ]
+  },
+  {
+    "name": "l'escroc",
+    "trans": [
+      "名. 骗子（骗钱的）（阳性）"
+    ]
+  },
+  {
+    "name": "la mafia",
+    "trans": [
+      "名. 黑手党，黑帮"
+    ]
+  },
+  {
+    "name": "la planque",
+    "trans": [
+      "名. （口语）（坏人的）窝点，藏身处；轻松的差事"
+    ]
+  },
+  {
+    "name": "piller",
+    "trans": [
+      "动. 抢劫，洗劫"
+    ]
+  },
+  {
+    "name": "infliger",
+    "trans": [
+      "动. 使遭受，处以（惩罚）（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "emprisonner",
+    "trans": [
+      "动. 监禁，关进监狱"
+    ]
+  },
+  {
+    "name": "espionner",
+    "trans": [
+      "动. 监视，暗中窥探"
+    ]
+  },
+  {
+    "name": "la fouille",
+    "trans": [
+      "名. 搜查，搜身；（考古，复数）发掘"
+    ]
+  },
+  {
+    "name": "alerter",
+    "trans": [
+      "动. 发出警报，通知（危险）"
+    ]
+  },
+  {
+    "name": "détecter",
+    "trans": [
+      "动. 探测到，查出"
+    ]
+  },
+  {
+    "name": "reconstituer",
+    "trans": [
+      "动. 还原（经过）；重组"
+    ]
+  },
+  {
+    "name": "encercler",
+    "trans": [
+      "动. 包围，团团围住"
+    ]
+  },
+  {
+    "name": "expulser",
+    "trans": [
+      "动. 赶走，驱逐"
+    ]
+  },
+  {
+    "name": "l'énigme",
+    "trans": [
+      "名. 谜，谜团（阴性）"
+    ]
+  },
+  {
+    "name": "furtif",
+    "trans": [
+      "形. 偷偷的，一闪而过的"
+    ]
+  },
+  {
+    "name": "le chercheur",
+    "trans": [
+      "名. 研究人员（阴性词尾 -se）"
+    ]
+  },
+  {
+    "name": "scruter",
+    "trans": [
+      "动. 仔细察看，盯着搜寻"
+    ]
+  },
+  {
+    "name": "la chauve-souris",
+    "trans": [
+      "名. 蝙蝠（复数两部分都加 -s，后一部分同形）"
+    ]
+  },
+  {
+    "name": "inoffensif",
+    "trans": [
+      "形. 无害的，不伤人的（阴性词尾 -ive）"
+    ]
+  },
+  {
+    "name": "tenace",
+    "trans": [
+      "形. 顽强的，不罢休的；（气味等）难以消除的"
+    ]
+  },
+  {
+    "name": "orienter",
+    "trans": [
+      "动. 引导，指引（方向、学业）；（自复）辨别方向"
+    ]
+  },
+  {
+    "name": "inaudible",
+    "trans": [
+      "形. 听不见的，听不清的"
+    ]
+  },
+  {
+    "name": "le moustique",
+    "trans": [
+      "名. 蚊子"
+    ]
+  },
+  {
+    "name": "intercepter",
+    "trans": [
+      "动. 截获，拦截"
+    ]
+  },
+  {
+    "name": "la poutre",
+    "trans": [
+      "名. 房梁"
+    ]
+  },
+  {
+    "name": "volontairement",
+    "trans": [
+      "副. 自愿地，主动地；有意地"
+    ]
+  },
+  {
+    "name": "inerte",
+    "trans": [
+      "形. 一动不动的，无生气的"
+    ]
+  },
+  {
+    "name": "souterrain",
+    "trans": [
+      "形. 地下的；名. 地下通道（阳性）"
+    ]
+  },
+  {
+    "name": "affaiblir",
+    "trans": [
+      "动. 削弱，使虚弱"
+    ]
+  },
+  {
+    "name": "la morsure",
+    "trans": [
+      "名. 咬伤，咬痕"
+    ]
+  },
+  {
+    "name": "héberger",
+    "trans": [
+      "动. 留宿，收留（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "le bail",
+    "trans": [
+      "名. 租约（复数词尾 -aux）"
+    ]
+  },
+  {
+    "name": "la caution",
+    "trans": [
+      "名. 押金"
+    ]
+  },
+  {
+    "name": "surnommer",
+    "trans": [
+      "动. 给……起外号，称作"
+    ]
+  },
+  {
+    "name": "le paiement",
+    "trans": [
+      "名. 付款，支付"
+    ]
+  },
+  {
+    "name": "exclusivement",
+    "trans": [
+      "副. （较正式）专门，排他地，不含其他"
+    ]
+  },
+  {
+    "name": "le fardeau",
+    "trans": [
+      "名. 重担，负担（复数词尾 -x）"
+    ]
+  },
+  {
+    "name": "l'exil",
+    "trans": [
+      "名. 流亡，流放（阳性）"
+    ]
+  },
+  {
+    "name": "l'injustice",
+    "trans": [
+      "名. 不公正，不公平的事（阴性）"
+    ]
+  },
+  {
+    "name": "l'esclavage",
+    "trans": [
+      "名. 奴隶制，奴役（阳性）"
+    ]
+  },
+  {
+    "name": "gouverner",
+    "trans": [
+      "动. 统治，治理"
+    ]
+  },
+  {
+    "name": "le règne",
+    "trans": [
+      "名. 统治（时期），在位"
+    ]
+  },
+  {
+    "name": "le préfet",
+    "trans": [
+      "名. 省长（法国中央派驻各省的代表，阴性 -e）"
+    ]
+  },
+  {
+    "name": "le dirigeant",
+    "trans": [
+      "名. 领导人（阴性 -e）"
+    ]
+  },
+  {
+    "name": "l'adjoint",
+    "trans": [
+      "名. 副手，助理（阳性，阴性 -e）"
+    ]
+  },
+  {
+    "name": "le partisan",
+    "trans": [
+      "名. 拥护者，支持者（阴性 -e）"
+    ]
+  },
+  {
+    "name": "l'opposition",
+    "trans": [
+      "名. 反对；（政治）反对派（阴性）"
+    ]
+  },
+  {
+    "name": "la constitution",
+    "trans": [
+      "名. 宪法；组成"
+    ]
+  },
+  {
+    "name": "la convention",
+    "trans": [
+      "名. （国家、机构间的）公约，协定；习俗"
+    ]
+  },
+  {
+    "name": "la négociation",
+    "trans": [
+      "名. 谈判"
+    ]
+  },
+  {
+    "name": "la concession",
+    "trans": [
+      "名. 让步；特许经营"
+    ]
+  },
+  {
+    "name": "la trêve",
+    "trans": [
+      "名. 休战，停火；暂歇"
+    ]
+  },
+  {
+    "name": "l'invasion",
+    "trans": [
+      "名. 入侵（阴性）"
+    ]
+  },
+  {
+    "name": "la conquête",
+    "trans": [
+      "名. 征服；争取"
+    ]
+  },
+  {
+    "name": "le réfugié",
+    "trans": [
+      "名. 难民（阴性 -e）"
+    ]
+  },
+  {
+    "name": "révolutionnaire",
+    "trans": [
+      "形. 革命性的；革命的"
+    ]
+  },
+  {
+    "name": "collectif",
+    "trans": [
+      "形. 集体的（阴性词尾 -ive）"
+    ]
+  },
+  {
+    "name": "la pauvreté",
+    "trans": [
+      "名. 贫穷，贫困"
+    ]
+  },
+  {
+    "name": "le mendiant",
+    "trans": [
+      "名. 乞丐（阴性 -e）"
+    ]
+  },
+  {
+    "name": "l'orphelin",
+    "trans": [
+      "名. 孤儿（阳性，阴性 -e）"
+    ]
+  },
+  {
+    "name": "l'élite",
+    "trans": [
+      "名. 精英（阴性）"
+    ]
+  },
+  {
+    "name": "le rituel",
+    "trans": [
+      "名. （固定的）惯例；仪式"
+    ]
+  },
+  {
+    "name": "le mythe",
+    "trans": [
+      "名. 神话；不实的说法"
+    ]
+  },
+  {
+    "name": "les mœurs",
+    "trans": [
+      "名. 风俗，社会习惯（阴性复数）"
+    ]
+  },
+  {
+    "name": "la prairie",
+    "trans": [
+      "名. （大片的）草原，草地"
+    ]
+  },
+  {
+    "name": "la pelouse",
+    "trans": [
+      "名. （花园、公园里整块的）草坪"
+    ]
+  },
+  {
+    "name": "le marais",
+    "trans": [
+      "名. 沼泽（复数同形）"
+    ]
+  },
+  {
+    "name": "le ravin",
+    "trans": [
+      "名. 沟壑，山沟"
+    ]
+  },
+  {
+    "name": "la berge",
+    "trans": [
+      "名. （高出水面的）堤岸，河堤"
+    ]
+  },
+  {
+    "name": "l'épine",
+    "trans": [
+      "名. （植物的）刺（阴性）"
+    ]
+  },
+  {
+    "name": "fleurir",
+    "trans": [
+      "动. 开花；用花装点"
+    ]
+  },
+  {
+    "name": "la brise",
+    "trans": [
+      "名. 微风"
+    ]
+  },
+  {
+    "name": "la rafale",
+    "trans": [
+      "名. 阵风，狂风；（枪的）连射"
+    ]
+  },
+  {
+    "name": "inonder",
+    "trans": [
+      "动. （发大水）淹，使泛滥成灾"
+    ]
+  },
+  {
+    "name": "l'humidité",
+    "trans": [
+      "名. 潮湿，湿气（阴性）"
+    ]
+  },
+  {
+    "name": "terrestre",
+    "trans": [
+      "形. 地球的；陆地的"
+    ]
+  },
+  {
+    "name": "la galaxie",
+    "trans": [
+      "名. 星系"
+    ]
+  },
+  {
+    "name": "spatial",
+    "trans": [
+      "形. 太空的，航天的；空间的（复数词尾 -aux）"
+    ]
+  },
+  {
+    "name": "l'extraterrestre",
+    "trans": [
+      "名. 外星人（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "l'aigle",
+    "trans": [
+      "名. 鹰（阳性）"
+    ]
+  },
+  {
+    "name": "la mouette",
+    "trans": [
+      "名. 海鸥"
+    ]
+  },
+  {
+    "name": "le cygne",
+    "trans": [
+      "名. 天鹅"
+    ]
+  },
+  {
+    "name": "l'écureuil",
+    "trans": [
+      "名. 松鼠（阳性）"
+    ]
+  },
+  {
+    "name": "le renard",
+    "trans": [
+      "名. 狐狸"
+    ]
+  },
+  {
+    "name": "le sanglier",
+    "trans": [
+      "名. 野猪"
+    ]
+  },
+  {
+    "name": "le lézard",
+    "trans": [
+      "名. 蜥蜴"
+    ]
+  },
+  {
+    "name": "le ver",
+    "trans": [
+      "名. 虫子，蠕虫"
+    ]
+  },
+  {
+    "name": "le parasite",
+    "trans": [
+      "名. 寄生虫；靠别人养活的人"
+    ]
+  },
+  {
+    "name": "le bétail",
+    "trans": [
+      "名. （总称）牲畜，牛羊"
+    ]
+  },
+  {
+    "name": "aboyer",
+    "trans": [
+      "动. （狗）叫，吠（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "la coquille",
+    "trans": [
+      "名. （蛋、贝、坚果的）壳"
+    ]
+  },
+  {
+    "name": "la chaussée",
+    "trans": [
+      "名. 路面，车行道"
+    ]
+  },
+  {
+    "name": "le virage",
+    "trans": [
+      "名. 弯道，转弯"
+    ]
+  },
+  {
+    "name": "le tournant",
+    "trans": [
+      "名. 转折点；拐弯处"
+    ]
+  },
+  {
+    "name": "l'impasse",
+    "trans": [
+      "名. 死胡同；僵局（阴性）"
+    ]
+  },
+  {
+    "name": "le square",
+    "trans": [
+      "名. （街区里的）小公园"
+    ]
+  },
+  {
+    "name": "le poteau",
+    "trans": [
+      "名. 杆子，（电线、路牌等的）立柱（复数词尾 -x）"
+    ]
+  },
+  {
+    "name": "l'emplacement",
+    "trans": [
+      "名. 位置，地点；（露营、停车的）位子（阳性）"
+    ]
+  },
+  {
+    "name": "le rempart",
+    "trans": [
+      "名. 城墙，防御墙"
+    ]
+  },
+  {
+    "name": "l'égout",
+    "trans": [
+      "名. 下水道，阴沟（阳性）"
+    ]
+  },
+  {
+    "name": "la balade",
+    "trans": [
+      "名. （口语）散步，闲逛"
+    ]
+  },
+  {
+    "name": "la traversée",
+    "trans": [
+      "名. 横渡，穿越"
+    ]
+  },
+  {
+    "name": "l'atterrissage",
+    "trans": [
+      "名. 降落，着陆（阳性）"
+    ]
+  },
+  {
+    "name": "camper",
+    "trans": [
+      "动. 露营"
+    ]
+  },
+  {
+    "name": "la douane",
+    "trans": [
+      "名. 海关"
+    ]
+  },
+  {
+    "name": "l'épave",
+    "trans": [
+      "名. （船、车的）残骸（阴性）"
+    ]
+  },
+  {
+    "name": "la navette",
+    "trans": [
+      "名. 接驳车，班车"
+    ]
+  },
+  {
+    "name": "l'étagère",
+    "trans": [
+      "名. 架子，搁板（阴性）"
+    ]
+  },
+  {
+    "name": "le tabouret",
+    "trans": [
+      "名. 凳子"
+    ]
+  },
+  {
+    "name": "la commode",
+    "trans": [
+      "名. 五斗柜；形. 方便的，好用的"
+    ]
+  },
+  {
+    "name": "le berceau",
+    "trans": [
+      "名. 摇篮（复数词尾 -x）"
+    ]
+  },
+  {
+    "name": "la moquette",
+    "trans": [
+      "名. （铺满地面的）地毯"
+    ]
+  },
+  {
+    "name": "le lavabo",
+    "trans": [
+      "名. 洗手池，洗脸池"
+    ]
+  },
+  {
+    "name": "l'éclairage",
+    "trans": [
+      "名. 照明，灯光（阳性）"
+    ]
+  },
+  {
+    "name": "le verrou",
+    "trans": [
+      "名. 插销，门闩"
+    ]
+  },
+  {
+    "name": "verrouiller",
+    "trans": [
+      "动. 锁上，锁定"
+    ]
+  },
+  {
+    "name": "la clôture",
+    "trans": [
+      "名. 围栏，篱笆；结束，截止"
+    ]
+  },
+  {
+    "name": "la décoration",
+    "trans": [
+      "名. 装饰，装潢；勋章"
+    ]
+  },
+  {
+    "name": "le cendrier",
+    "trans": [
+      "名. 烟灰缸"
+    ]
+  },
+  {
+    "name": "le mégot",
+    "trans": [
+      "名. 烟头"
+    ]
+  },
+  {
+    "name": "le peigne",
+    "trans": [
+      "名. 梳子"
+    ]
+  },
+  {
+    "name": "le pinceau",
+    "trans": [
+      "名. 画笔，毛刷（复数词尾 -x）"
+    ]
+  },
+  {
+    "name": "la craie",
+    "trans": [
+      "名. 粉笔；白垩"
+    ]
+  },
+  {
+    "name": "la colle",
+    "trans": [
+      "名. 胶水"
+    ]
+  },
+  {
+    "name": "le scotch",
+    "trans": [
+      "名. 透明胶带；苏格兰威士忌"
+    ]
+  },
+  {
+    "name": "le caoutchouc",
+    "trans": [
+      "名. 橡胶"
+    ]
+  },
+  {
+    "name": "le béton",
+    "trans": [
+      "名. 混凝土"
+    ]
+  },
+  {
+    "name": "le lacet",
+    "trans": [
+      "名. 鞋带"
+    ]
+  },
+  {
+    "name": "le gilet",
+    "trans": [
+      "名. 开襟毛衣；背心"
+    ]
+  },
+  {
+    "name": "l'écharpe",
+    "trans": [
+      "名. 围巾（阴性）"
+    ]
+  },
+  {
+    "name": "le caleçon",
+    "trans": [
+      "名. 男式平角内裤"
+    ]
+  },
+  {
+    "name": "la couture",
+    "trans": [
+      "名. 缝纫；接缝"
+    ]
+  },
+  {
+    "name": "la trousse",
+    "trans": [
+      "名. 笔袋；（装用品的）小包"
+    ]
+  },
+  {
+    "name": "le sifflet",
+    "trans": [
+      "名. 哨子"
+    ]
+  },
+  {
+    "name": "le réservoir",
+    "trans": [
+      "名. 油箱，水箱；蓄水池"
+    ]
+  },
+  {
+    "name": "la cartouche",
+    "trans": [
+      "名. 墨盒；子弹；（香烟的）条"
+    ]
+  },
+  {
+    "name": "le débris",
+    "trans": [
+      "名. 碎片，残骸（常用复数，单复数同形）"
+    ]
+  },
+  {
+    "name": "le déchet",
+    "trans": [
+      "名. 废弃物，废料（常用复数）"
+    ]
+  },
+  {
+    "name": "le nettoyage",
+    "trans": [
+      "名. 清洁，打扫"
+    ]
+  },
+  {
+    "name": "le bazar",
+    "trans": [
+      "名. （口语）（东西堆得）乱七八糟；杂货店"
+    ]
+  },
+  {
+    "name": "la frite",
+    "trans": [
+      "名. 炸薯条（常用复数）"
+    ]
+  },
+  {
+    "name": "le steak",
+    "trans": [
+      "名. 牛排"
+    ]
+  },
+  {
+    "name": "la conserve",
+    "trans": [
+      "名. 罐头"
+    ]
+  },
+  {
+    "name": "le beignet",
+    "trans": [
+      "名. 炸糕，油炸点心"
+    ]
+  },
+  {
+    "name": "la bouchée",
+    "trans": [
+      "名. （食物的）一口"
+    ]
+  },
+  {
+    "name": "le croissant",
+    "trans": [
+      "名. 羊角面包，可颂"
+    ]
+  },
+  {
+    "name": "la crêpe",
+    "trans": [
+      "名. 可丽饼，薄饼"
+    ]
+  },
+  {
+    "name": "la dinde",
+    "trans": [
+      "名. 火鸡，火鸡肉"
+    ]
+  },
+  {
+    "name": "l'ail",
+    "trans": [
+      "名. 大蒜（阳性）"
+    ]
+  },
+  {
+    "name": "mijoter",
+    "trans": [
+      "动. 用小火慢炖；（口语）暗中策划"
+    ]
+  },
+  {
+    "name": "saler",
+    "trans": [
+      "动. 加盐，撒盐"
+    ]
+  },
+  {
+    "name": "le couvercle",
+    "trans": [
+      "名. 盖子，锅盖"
+    ]
+  },
+  {
+    "name": "se régaler",
+    "trans": [
+      "动. 大饱口福，吃得很香（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "l'ivresse",
+    "trans": [
+      "名. 醉酒；陶醉（阴性）"
+    ]
+  },
+  {
+    "name": "le média",
+    "trans": [
+      "名. 媒体（常用复数）"
+    ]
+  },
+  {
+    "name": "le comédien",
+    "trans": [
+      "名. 演员（话剧、影视，阴性 -ne）"
+    ]
+  },
+  {
+    "name": "l'audition",
+    "trans": [
+      "名. 试镜，试演；听力（阴性）"
+    ]
+  },
+  {
+    "name": "l'intrigue",
+    "trans": [
+      "名. （小说、影视的）情节；阴谋（阴性）"
+    ]
+  },
+  {
+    "name": "le projecteur",
+    "trans": [
+      "名. 聚光灯；投影仪"
+    ]
+  },
+  {
+    "name": "littéraire",
+    "trans": [
+      "形. 文学的"
+    ]
+  },
+  {
+    "name": "culturel",
+    "trans": [
+      "形. 文化的（阴性词尾 -le）"
+    ]
+  },
+  {
+    "name": "le manuscrit",
+    "trans": [
+      "名. 手稿，手抄本；形. 手写的"
+    ]
+  },
+  {
+    "name": "la traduction",
+    "trans": [
+      "名. 翻译，译本"
+    ]
+  },
+  {
+    "name": "l'archive",
+    "trans": [
+      "名. 档案，（影像）资料（阴性，常用复数）"
+    ]
+  },
+  {
+    "name": "la description",
+    "trans": [
+      "名. 描写，描述"
+    ]
+  },
+  {
+    "name": "la présentation",
+    "trans": [
+      "名. 介绍，展示，（做的）报告"
+    ]
+  },
+  {
+    "name": "la composition",
+    "trans": [
+      "名. 组成，成分；作曲，作文"
+    ]
+  },
+  {
+    "name": "feuilleter",
+    "trans": [
+      "动. 翻阅，随手翻看（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "la sculpture",
+    "trans": [
+      "名. 雕塑"
+    ]
+  },
+  {
+    "name": "l'hymne",
+    "trans": [
+      "名. 国歌；颂歌（阳性）"
+    ]
+  },
+  {
+    "name": "l'applaudissement",
+    "trans": [
+      "名. 鼓掌，掌声（阳性，常用复数）"
+    ]
+  },
+  {
+    "name": "le carnaval",
+    "trans": [
+      "名. 狂欢节"
+    ]
+  },
+  {
+    "name": "le manège",
+    "trans": [
+      "名. 旋转木马；马术训练场"
+    ]
+  },
+  {
+    "name": "le billard",
+    "trans": [
+      "名. 台球"
+    ]
+  },
+  {
+    "name": "l'entraîneur",
+    "trans": [
+      "名. （体育）教练（阳性，阴性词尾 -euse）"
+    ]
+  },
+  {
+    "name": "l'arbitre",
+    "trans": [
+      "名. 裁判（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "le peloton",
+    "trans": [
+      "名. （自行车赛等的）大部队，主车群"
+    ]
+  },
+  {
+    "name": "la boxe",
+    "trans": [
+      "名. 拳击"
+    ]
+  },
+  {
+    "name": "la gym",
+    "trans": [
+      "名. （口语）体操，健身；体育课"
+    ]
+  },
+  {
+    "name": "le puzzle",
+    "trans": [
+      "名. 拼图"
+    ]
+  },
+  {
+    "name": "la détente",
+    "trans": [
+      "名. 放松，休息；（关系）缓和"
+    ]
+  },
+  {
+    "name": "la distraction",
+    "trans": [
+      "名. 消遣，娱乐；走神"
+    ]
+  },
+  {
+    "name": "le savant",
+    "trans": [
+      "名. 学者，科学家；形. 博学的（阴性 -e）"
+    ]
+  },
+  {
+    "name": "la finance",
+    "trans": [
+      "名. 金融；（复数）财务状况"
+    ]
+  },
+  {
+    "name": "le banquier",
+    "trans": [
+      "名. 银行家，银行职员（阴性词尾 -ère）"
+    ]
+  },
+  {
+    "name": "financer",
+    "trans": [
+      "动. 出资，资助（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "la clientèle",
+    "trans": [
+      "名. （总称）顾客，客源"
+    ]
+  },
+  {
+    "name": "le taux",
+    "trans": [
+      "名. 率，比率；（血液等中的）含量（复数同形）"
+    ]
+  },
+  {
+    "name": "le montant",
+    "trans": [
+      "名. 金额，总数"
+    ]
+  },
+  {
+    "name": "la faillite",
+    "trans": [
+      "名. 破产"
+    ]
+  },
+  {
+    "name": "l'exigence",
+    "trans": [
+      "名. 要求，苛求（阴性）"
+    ]
+  },
+  {
+    "name": "la stratégie",
+    "trans": [
+      "名. （长远、全局的）战略，策略"
+    ]
+  },
+  {
+    "name": "le développement",
+    "trans": [
+      "名. 发展；开发"
+    ]
+  },
+  {
+    "name": "la collaboration",
+    "trans": [
+      "名. （在工作、创作上的）协作，合作"
+    ]
+  },
+  {
+    "name": "collaborer",
+    "trans": [
+      "动. （在工作上）协作，共事（+ à）（+ avec）"
+    ]
+  },
+  {
+    "name": "coopérer",
+    "trans": [
+      "动. 配合，合作（+ avec；变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "recruter",
+    "trans": [
+      "动. 招聘，招募"
+    ]
+  },
+  {
+    "name": "la démission",
+    "trans": [
+      "名. 辞职"
+    ]
+  },
+  {
+    "name": "l'horaire",
+    "trans": [
+      "名. 时刻表；时间安排（阳性）"
+    ]
+  },
+  {
+    "name": "le formulaire",
+    "trans": [
+      "名. 表格"
+    ]
+  },
+  {
+    "name": "le platane",
+    "trans": [
+      "名. 悬铃木，法国梧桐"
+    ]
+  },
+  {
+    "name": "le gazon",
+    "trans": [
+      "名. 草皮，（修剪得很短的）细草"
+    ]
+  },
+  {
+    "name": "impeccable",
+    "trans": [
+      "形. 无可挑剔的，一尘不染的"
+    ]
+  },
+  {
+    "name": "la gouttière",
+    "trans": [
+      "名. （屋檐的）雨水槽，天沟"
+    ]
+  },
+  {
+    "name": "la scie",
+    "trans": [
+      "名. 锯子"
+    ]
+  },
+  {
+    "name": "intolérable",
+    "trans": [
+      "形. 无法忍受的，不可容忍的"
+    ]
+  },
+  {
+    "name": "la pancarte",
+    "trans": [
+      "名. 标语牌，（写着字的）牌子"
+    ]
+  },
+  {
+    "name": "prétentieux",
+    "trans": [
+      "形. 自命不凡的，爱显摆的"
+    ]
+  },
+  {
+    "name": "répliquer",
+    "trans": [
+      "动. 回嘴，顶嘴；回击"
+    ]
+  },
+  {
+    "name": "fracasser",
+    "trans": [
+      "动. 砸碎，撞碎"
+    ]
+  },
+  {
+    "name": "stupéfait",
+    "trans": [
+      "形. 惊呆的，目瞪口呆的"
+    ]
+  },
+  {
+    "name": "la pantoufle",
+    "trans": [
+      "名. 拖鞋，室内便鞋"
+    ]
+  },
+  {
+    "name": "assembler",
+    "trans": [
+      "动. 组装，拼装；汇集"
+    ]
+  },
+  {
+    "name": "dissiper",
+    "trans": [
+      "动. 消除（疑虑、误会），使（雾等）消散"
+    ]
+  },
+  {
+    "name": "à l'insu de",
+    "trans": [
+      "短语. 瞒着（某人），在……不知情时"
+    ]
+  },
+  {
+    "name": "radieux",
+    "trans": [
+      "形. 容光焕发的；阳光灿烂的"
+    ]
+  },
+  {
+    "name": "la rentrée",
+    "trans": [
+      "名. 开学；假期后复工"
+    ]
+  },
+  {
+    "name": "le solde",
+    "trans": [
+      "名. 余额；（复数）打折"
+    ]
+  },
+  {
+    "name": "le déplacement",
+    "trans": [
+      "名. 出行，移动；出差"
+    ]
+  },
+  {
+    "name": "le gérant",
+    "trans": [
+      "名. （店铺、小公司的）经理（阴性 -e）"
+    ]
+  },
+  {
+    "name": "l'apprenti",
+    "trans": [
+      "名. 学徒（阳性，阴性 -e）"
+    ]
+  },
+  {
+    "name": "le jardinier",
+    "trans": [
+      "名. 园丁（阴性词尾 -ère）"
+    ]
+  },
+  {
+    "name": "industriel",
+    "trans": [
+      "形. 工业的（阴性词尾 -le）"
+    ]
+  },
+  {
+    "name": "chimique",
+    "trans": [
+      "形. 化学的"
+    ]
+  },
+  {
+    "name": "la mécanique",
+    "trans": [
+      "名. 机械学，机械原理；形. 机械的"
+    ]
+  },
+  {
+    "name": "l'installation",
+    "trans": [
+      "名. 安装；安顿；（复数）设施（阴性）"
+    ]
+  },
+  {
+    "name": "la réparation",
+    "trans": [
+      "名. 修理，维修"
+    ]
+  },
+  {
+    "name": "la transmission",
+    "trans": [
+      "名. 传递，传播，传承"
+    ]
+  },
+  {
+    "name": "le transfert",
+    "trans": [
+      "名. 转移，传输；（球员）转会"
+    ]
+  },
+  {
+    "name": "le fichier",
+    "trans": [
+      "名. （电脑里的）文件"
+    ]
+  },
+  {
+    "name": "le calendrier",
+    "trans": [
+      "名. 日历；日程安排"
+    ]
+  },
+  {
+    "name": "la formalité",
+    "trans": [
+      "名. （规定的）例行手续；走形式的小事"
+    ]
+  },
+  {
+    "name": "l'inspection",
+    "trans": [
+      "名. 检查，视察（阴性）"
+    ]
+  },
+  {
+    "name": "la garantie",
+    "trans": [
+      "名. 保修；保证"
+    ]
+  },
+  {
+    "name": "renouveler",
+    "trans": [
+      "动. 更新，更换；续办（证件、合同等）（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "évaluer",
+    "trans": [
+      "动. 评估，估计"
+    ]
+  },
+  {
+    "name": "intégrer",
+    "trans": [
+      "动. 纳入，加入；考进（学校）（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "dédier",
+    "trans": [
+      "动. 题献（+ à）；专门用于"
+    ]
+  },
+  {
+    "name": "incarner",
+    "trans": [
+      "动. 体现，象征；扮演（角色）"
+    ]
+  },
+  {
+    "name": "influencer",
+    "trans": [
+      "动. 影响，左右（人的想法、决定）（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "inciter",
+    "trans": [
+      "动. 促使，鼓励（+ à）"
+    ]
+  },
+  {
+    "name": "engendrer",
+    "trans": [
+      "动. （书面）导致，造成（后果）"
+    ]
+  },
+  {
+    "name": "enrichir",
+    "trans": [
+      "动. 使丰富；使富有"
+    ]
+  },
+  {
+    "name": "alimenter",
+    "trans": [
+      "动. 供给（水、电）；喂养；助长（谈论等）"
+    ]
+  },
+  {
+    "name": "aggraver",
+    "trans": [
+      "动. 使恶化，加重"
+    ]
+  },
+  {
+    "name": "freiner",
+    "trans": [
+      "动. 刹车，减速；抑制"
+    ]
+  },
+  {
+    "name": "masquer",
+    "trans": [
+      "动. 遮住，掩盖"
+    ]
+  },
+  {
+    "name": "rayer",
+    "trans": [
+      "动. 划掉；划花（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "démonter",
+    "trans": [
+      "动. 拆卸，拆开"
+    ]
+  },
+  {
+    "name": "tasser",
+    "trans": [
+      "动. 压实，塞紧"
+    ]
+  },
+  {
+    "name": "blanchir",
+    "trans": [
+      "动. 变白，使变白；洗（钱）"
+    ]
+  },
+  {
+    "name": "aveugler",
+    "trans": [
+      "动. 使看不见，晃眼；使失去理智"
+    ]
+  },
+  {
+    "name": "éblouir",
+    "trans": [
+      "动. 使目眩；使惊艳，使赞叹"
+    ]
+  },
+  {
+    "name": "grincer",
+    "trans": [
+      "动. 嘎吱作响（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "restaurer",
+    "trans": [
+      "动. 修复（古建筑、艺术品）；恢复"
+    ]
+  },
+  {
+    "name": "reconstruire",
+    "trans": [
+      "动. 重建（不规则）"
+    ]
+  },
+  {
+    "name": "survenir",
+    "trans": [
+      "动. （意外地）发生，突然出现（不规则）"
+    ]
+  },
+  {
+    "name": "persister",
+    "trans": [
+      "动. 持续不退；坚持（+ à）（+ dans）"
+    ]
+  },
+  {
+    "name": "s'avérer",
+    "trans": [
+      "动. （结果）证明是，原来是（变位时拼写有变化；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "confronter",
+    "trans": [
+      "动. 使面对（困难，+ à）；对质，对比"
+    ]
+  },
+  {
+    "name": "renier",
+    "trans": [
+      "动. 否认，背弃（信仰、亲人）"
+    ]
+  },
+  {
+    "name": "déchaîner",
+    "trans": [
+      "动. （猛烈地）掀起，激发（情绪、反应）"
+    ]
+  },
+  {
+    "name": "flairer",
+    "trans": [
+      "动. （动物）嗅；察觉出"
+    ]
+  },
+  {
+    "name": "flamber",
+    "trans": [
+      "动. 熊熊燃烧；（价格）飞涨"
+    ]
+  },
+  {
+    "name": "encadrer",
+    "trans": [
+      "动. 带领，管理（团队）；给……装框"
+    ]
+  },
+  {
+    "name": "compléter",
+    "trans": [
+      "动. 补全，填完整（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "embrouiller",
+    "trans": [
+      "动. 把（人）弄糊涂；弄乱"
+    ]
+  },
+  {
+    "name": "constant",
+    "trans": [
+      "形. 持续不断的，恒定的"
+    ]
+  },
+  {
+    "name": "stable",
+    "trans": [
+      "形. 稳定的，稳固的"
+    ]
+  },
+  {
+    "name": "provisoire",
+    "trans": [
+      "形. 临时的，（等正式的来代替）先用着的"
+    ]
+  },
+  {
+    "name": "perpétuel",
+    "trans": [
+      "形. 接连不断的，老是重复的；永久的（阴性词尾 -le）"
+    ]
+  },
+  {
+    "name": "éventuel",
+    "trans": [
+      "形. 可能有的，可能发生的（阴性词尾 -le）"
+    ]
+  },
+  {
+    "name": "incertain",
+    "trans": [
+      "形. 不确定的，难以预料的"
+    ]
+  },
+  {
+    "name": "douteux",
+    "trans": [
+      "形. 靠不住的，值得怀疑的（阳性单复数同形；阴性词尾 -se）"
+    ]
+  },
+  {
+    "name": "apparent",
+    "trans": [
+      "形. （原因等）明摆着的，看得出来的；表面上的"
+    ]
+  },
+  {
+    "name": "décisif",
+    "trans": [
+      "形. 决定性的（阴性词尾 -ive）"
+    ]
+  },
+  {
+    "name": "favorable",
+    "trans": [
+      "形. 有利的；赞成的（+ à）"
+    ]
+  },
+  {
+    "name": "considérable",
+    "trans": [
+      "形. （数量、程度）可观的，相当大的"
+    ]
+  },
+  {
+    "name": "excessif",
+    "trans": [
+      "形. 过分的，过度的（阴性词尾 -ive）"
+    ]
+  },
+  {
+    "name": "dérisoire",
+    "trans": [
+      "形. 少得可怜的，微不足道的"
+    ]
+  },
+  {
+    "name": "insignifiant",
+    "trans": [
+      "形. 无足轻重的，不起眼的"
+    ]
+  },
+  {
+    "name": "médiocre",
+    "trans": [
+      "形. 平庸的，水平差的"
+    ]
+  },
+  {
+    "name": "exemplaire",
+    "trans": [
+      "形. 堪称典范的；名. （书、报的）一本，一份（阳性）"
+    ]
+  },
+  {
+    "name": "passionnant",
+    "trans": [
+      "形. （工作、书等）极有意思的，引人入胜的"
+    ]
+  },
+  {
+    "name": "irrésistible",
+    "trans": [
+      "形. 无法抗拒的"
+    ]
+  },
+  {
+    "name": "éclatant",
+    "trans": [
+      "形. （颜色）鲜艳的，光彩夺目的；辉煌的"
+    ]
+  },
+  {
+    "name": "insolite",
+    "trans": [
+      "形. 奇特的，不寻常的"
+    ]
+  },
+  {
+    "name": "anormal",
+    "trans": [
+      "形. 反常的，不正常的（复数词尾 -aux）"
+    ]
+  },
+  {
+    "name": "singulier",
+    "trans": [
+      "形. 独特的，奇怪的；名. （语法）单数（阳性）"
+    ]
+  },
+  {
+    "name": "incompréhensible",
+    "trans": [
+      "形. 无法理解的，难懂的"
+    ]
+  },
+  {
+    "name": "complexe",
+    "trans": [
+      "形. 复杂的；名. 自卑情结；综合建筑群（阳性）"
+    ]
+  },
+  {
+    "name": "universel",
+    "trans": [
+      "形. 普遍的，全人类共有的（阴性词尾 -le）"
+    ]
+  },
+  {
+    "name": "occidental",
+    "trans": [
+      "形. 西方的，西部的（复数词尾 -aux）"
+    ]
+  },
+  {
+    "name": "oriental",
+    "trans": [
+      "形. 东方的（常指中东、北非），东部的（复数词尾 -aux）"
+    ]
+  },
+  {
+    "name": "masculin",
+    "trans": [
+      "形. 男性的；（语法）阳性的"
+    ]
+  },
+  {
+    "name": "confidentiel",
+    "trans": [
+      "形. 机密的，保密的（阴性词尾 -le）"
+    ]
+  },
+  {
+    "name": "solennel",
+    "trans": [
+      "形. 庄严的，隆重的（阴性词尾 -le）"
+    ]
+  },
+  {
+    "name": "ironique",
+    "trans": [
+      "形. 讽刺的，挖苦的"
+    ]
+  },
+  {
+    "name": "menaçant",
+    "trans": [
+      "形. 威胁性的，吓人的"
+    ]
+  },
+  {
+    "name": "terrifiant",
+    "trans": [
+      "形. 令人恐惧的，可怕的"
+    ]
+  },
+  {
+    "name": "terrifier",
+    "trans": [
+      "动. 使极度恐惧，吓坏"
+    ]
+  },
+  {
+    "name": "infernal",
+    "trans": [
+      "形. 让人受不了的；地狱般的（复数词尾 -aux）"
+    ]
+  },
+  {
+    "name": "sordide",
+    "trans": [
+      "形. 肮脏破烂的；（事情）丑恶的"
+    ]
+  },
+  {
+    "name": "stérile",
+    "trans": [
+      "形. 无菌的；不育的；（争论）无结果的"
+    ]
+  },
+  {
+    "name": "acide",
+    "trans": [
+      "形. 酸的"
+    ]
+  },
+  {
+    "name": "matinal",
+    "trans": [
+      "形. 早晨的；早起的（复数词尾 -aux）"
+    ]
+  },
+  {
+    "name": "usé",
+    "trans": [
+      "形. 磨损的，用旧的"
+    ]
+  },
+  {
+    "name": "avide",
+    "trans": [
+      "形. 贪婪的，渴望的（+ de）"
+    ]
+  },
+  {
+    "name": "susceptible",
+    "trans": [
+      "形. 易怒的，爱多心的；有可能的（+ de）"
+    ]
+  },
+  {
+    "name": "raté",
+    "trans": [
+      "形. 失败的，搞砸的；名. 失败者（阴性 -e）"
+    ]
+  },
+  {
+    "name": "épuisé",
+    "trans": [
+      "形. 筋疲力尽的"
+    ]
+  },
+  {
+    "name": "clos",
+    "trans": [
+      "形. 关闭的，结束的（书面）"
+    ]
+  },
+  {
+    "name": "dorénavant",
+    "trans": [
+      "副. 从今以后（书面）"
+    ]
+  },
+  {
+    "name": "néanmoins",
+    "trans": [
+      "副. 然而，不过（书面）"
+    ]
+  },
+  {
+    "name": "notamment",
+    "trans": [
+      "副. 尤其，特别是"
+    ]
+  },
+  {
+    "name": "quasiment",
+    "trans": [
+      "副. （口语）差不多，近乎"
+    ]
+  },
+  {
+    "name": "nettement",
+    "trans": [
+      "副. 明显地，……得多；清楚地"
+    ]
+  },
+  {
+    "name": "subitement",
+    "trans": [
+      "副. 突然，忽然"
+    ]
+  },
+  {
+    "name": "sur-le-champ",
+    "trans": [
+      "副. 立刻，当场"
+    ]
+  },
+  {
+    "name": "brutalement",
+    "trans": [
+      "副. 猛然地；粗暴地"
+    ]
+  },
+  {
+    "name": "machinalement",
+    "trans": [
+      "副. 下意识地，不假思索地"
+    ]
+  },
+  {
+    "name": "littéralement",
+    "trans": [
+      "副. 简直；字面上，逐字地"
+    ]
+  },
+  {
+    "name": "bizarrement",
+    "trans": [
+      "副. 古怪地，怪怪地；奇怪的是"
+    ]
+  },
+  {
+    "name": "éternellement",
+    "trans": [
+      "副. 永远地；没完没了地"
+    ]
+  },
+  {
+    "name": "sitôt",
+    "trans": [
+      "副. 一……就……"
+    ]
+  },
+  {
+    "name": "l'opportunité",
+    "trans": [
+      "名. 机会，时机（阴性）"
+    ]
+  },
+  {
+    "name": "l'option",
+    "trans": [
+      "名. 选项，选择；选修课（阴性）"
+    ]
+  },
+  {
+    "name": "la préférence",
+    "trans": [
+      "名. 偏好，更喜欢的"
+    ]
+  },
+  {
+    "name": "le processus",
+    "trans": [
+      "名. 过程，进程（复数同形）"
+    ]
+  },
+  {
+    "name": "la structure",
+    "trans": [
+      "名. 结构；机构"
+    ]
+  },
+  {
+    "name": "la catégorie",
+    "trans": [
+      "名. 类别，种类"
+    ]
+  },
+  {
+    "name": "le minimum",
+    "trans": [
+      "名. 最低限度，最少量"
+    ]
+  },
+  {
+    "name": "la moyenne",
+    "trans": [
+      "名. 平均分，及格分；平均"
+    ]
+  },
+  {
+    "name": "la vingtaine",
+    "trans": [
+      "名. 二十来（个、岁）"
+    ]
+  },
+  {
+    "name": "la fréquence",
+    "trans": [
+      "名. 频率，次数"
+    ]
+  },
+  {
+    "name": "l'intervalle",
+    "trans": [
+      "名. 间隔（阳性）"
+    ]
+  },
+  {
+    "name": "le cycle",
+    "trans": [
+      "名. 周期，循环"
+    ]
+  },
+  {
+    "name": "la rangée",
+    "trans": [
+      "名. （一）排，（一）行"
+    ]
+  },
+  {
+    "name": "la courbe",
+    "trans": [
+      "名. 曲线；弯道"
+    ]
+  },
+  {
+    "name": "l'épaisseur",
+    "trans": [
+      "名. 厚度（阴性）"
+    ]
+  },
+  {
+    "name": "la proximité",
+    "trans": [
+      "名. 邻近，靠近"
+    ]
+  },
+  {
+    "name": "la lenteur",
+    "trans": [
+      "名. 缓慢，迟钝"
+    ]
+  },
+  {
+    "name": "le recul",
+    "trans": [
+      "名. 后退；（看问题的）距离感，冷静"
+    ]
+  },
+  {
+    "name": "le retrait",
+    "trans": [
+      "名. 取款；撤回，撤退"
+    ]
+  },
+  {
+    "name": "le relais",
+    "trans": [
+      "名. 接力；接替（复数同形）"
+    ]
+  },
+  {
+    "name": "le pilier",
+    "trans": [
+      "名. （建筑物的）承重柱，支柱；骨干"
+    ]
+  },
+  {
+    "name": "la fondation",
+    "trans": [
+      "名. 基金会；（复数）地基"
+    ]
+  },
+  {
+    "name": "l'impact",
+    "trans": [
+      "名. 影响，冲击（阳性）"
+    ]
+  },
+  {
+    "name": "le prestige",
+    "trans": [
+      "名. 声望，威望"
+    ]
+  },
+  {
+    "name": "le fragment",
+    "trans": [
+      "名. 碎块，片段"
+    ]
+  },
+  {
+    "name": "l'étincelle",
+    "trans": [
+      "名. 火花，火星（阴性）"
+    ]
+  },
+  {
+    "name": "le vacarme",
+    "trans": [
+      "名. 喧闹，嘈杂声"
+    ]
+  },
+  {
+    "name": "le fracas",
+    "trans": [
+      "名. （破碎、撞击的）巨响（复数同形）"
+    ]
+  },
+  {
+    "name": "la vibration",
+    "trans": [
+      "名. 震动，振动"
+    ]
+  },
+  {
+    "name": "l'attraction",
+    "trans": [
+      "名. 吸引力；游乐设施，看点（阴性）"
+    ]
+  },
+  {
+    "name": "le sauvetage",
+    "trans": [
+      "名. 救援，营救"
+    ]
+  },
+  {
+    "name": "le cortège",
+    "trans": [
+      "名. （游行、婚礼等的）队伍，行列"
+    ]
+  },
+  {
+    "name": "la préparation",
+    "trans": [
+      "名. 准备，筹备；制作"
+    ]
+  },
+  {
+    "name": "la correction",
+    "trans": [
+      "名. 修改，批改"
+    ]
+  },
+  {
+    "name": "la résolution",
+    "trans": [
+      "名. 决心；解决；分辨率"
+    ]
+  },
+  {
+    "name": "la concentration",
+    "trans": [
+      "名. 专注，注意力集中；浓度"
+    ]
+  },
+  {
+    "name": "la sûreté",
+    "trans": [
+      "名. 安全（书面）；有把握"
+    ]
+  },
+  {
+    "name": "autrui",
+    "trans": [
+      "代. 他人，别人（书面）"
+    ]
+  },
+  {
+    "name": "le surnom",
+    "trans": [
+      "名. 绰号，外号"
+    ]
+  },
+  {
+    "name": "le capital",
+    "trans": [
+      "名. 资本，资金；形. 至关重要的（复数词尾 -aux）"
+    ]
+  },
+  {
+    "name": "le tiers",
+    "trans": [
+      "名. 三分之一；第三方（复数同形）"
+    ]
+  },
+  {
+    "name": "le pétrin",
+    "trans": [
+      "名. （口语）困境，麻烦"
+    ]
+  },
+  {
+    "name": "le rencard",
+    "trans": [
+      "名. （口语）约会"
+    ]
+  },
+  {
+    "name": "l'embrouille",
+    "trans": [
+      "名. （口语）麻烦事，猫腻（阴性）"
+    ]
+  },
+  {
+    "name": "le resto",
+    "trans": [
+      "名. （口语）餐馆"
+    ]
+  },
+  {
+    "name": "le ciné",
+    "trans": [
+      "名. （口语）电影院"
+    ]
+  },
+  {
+    "name": "le look",
+    "trans": [
+      "名. （口语）外形打扮，造型"
+    ]
+  },
+  {
+    "name": "caler",
+    "trans": [
+      "动. 固定，垫稳；（汽车）熄火"
+    ]
+  },
+  {
+    "name": "louche",
+    "trans": [
+      "形. （口语）可疑的，不对劲的；名. 长柄汤勺（阴性）"
+    ]
+  },
+  {
+    "name": "serein",
+    "trans": [
+      "形. （人、心情）平静安详的"
+    ]
+  },
+  {
+    "name": "réaliste",
+    "trans": [
+      "形. 现实的，务实的；写实的"
+    ]
+  },
+  {
+    "name": "ambitieux",
+    "trans": [
+      "形. 有抱负的，有雄心的"
+    ]
+  },
+  {
+    "name": "confiant",
+    "trans": [
+      "形. 有信心的；信任他人的"
+    ]
+  },
+  {
+    "name": "respectueux",
+    "trans": [
+      "形. 尊重人的，恭敬的（+ de）"
+    ]
+  },
+  {
+    "name": "lucide",
+    "trans": [
+      "形. （头脑、判断）清醒的，看得明白的"
+    ]
+  },
+  {
+    "name": "sobre",
+    "trans": [
+      "形. 没喝酒的；（风格）朴素的，简洁的"
+    ]
+  },
+  {
+    "name": "le réveillon",
+    "trans": [
+      "名. 平安夜（除夕夜）聚餐，守岁"
+    ]
+  },
+  {
+    "name": "distingué",
+    "trans": [
+      "形. （举止）高雅的，有气质的"
+    ]
+  },
+  {
+    "name": "distrait",
+    "trans": [
+      "形. 心不在焉的，走神的"
+    ]
+  },
+  {
+    "name": "dénicher",
+    "trans": [
+      "动. （费劲后）找到，淘到"
+    ]
+  },
+  {
+    "name": "le déguisement",
+    "trans": [
+      "名. （化装用的）服装；乔装"
+    ]
+  },
+  {
+    "name": "le homard",
+    "trans": [
+      "名. 龙虾"
+    ]
+  },
+  {
+    "name": "impassible",
+    "trans": [
+      "形. 不动声色的，面无表情的"
+    ]
+  },
+  {
+    "name": "le costard",
+    "trans": [
+      "名. （口语）西装"
+    ]
+  },
+  {
+    "name": "somptueux",
+    "trans": [
+      "形. 奢华的，富丽的"
+    ]
+  },
+  {
+    "name": "le brouhaha",
+    "trans": [
+      "名. 嘈杂的人声"
+    ]
+  },
+  {
+    "name": "le recoin",
+    "trans": [
+      "名. 隐蔽的角落"
+    ]
+  },
+  {
+    "name": "bredouiller",
+    "trans": [
+      "动. （因紧张）结结巴巴地说"
+    ]
+  },
+  {
+    "name": "la valse",
+    "trans": [
+      "名. 华尔兹，圆舞曲"
+    ]
+  },
+  {
+    "name": "grillé",
+    "trans": [
+      "形. 烤的（在烤架上）"
+    ]
+  },
+  {
+    "name": "l'omelette",
+    "trans": [
+      "名. 煎蛋卷（阴性）"
+    ]
+  },
+  {
+    "name": "décent",
+    "trans": [
+      "形. 像样的，过得去的；得体的"
+    ]
+  },
+  {
+    "name": "galant",
+    "trans": [
+      "形. （男士对女士）殷勤有礼的"
+    ]
+  },
+  {
+    "name": "costaud",
+    "trans": [
+      "形. （口语）壮实的，结实的"
+    ]
+  },
+  {
+    "name": "viril",
+    "trans": [
+      "形. 有男子气概的，阳刚的"
+    ]
+  },
+  {
+    "name": "héroïque",
+    "trans": [
+      "形. 英勇的"
+    ]
+  },
+  {
+    "name": "rêveur",
+    "trans": [
+      "形. 爱幻想的，出神的；名. 爱幻想的人（阴性词尾 -euse）"
+    ]
+  },
+  {
+    "name": "coquin",
+    "trans": [
+      "形. 调皮的，淘气的；名. 小淘气（阴性 -e）"
+    ]
+  },
+  {
+    "name": "soucieux",
+    "trans": [
+      "形. 忧心的；关心的，在意的（+ de）"
+    ]
+  },
+  {
+    "name": "anxieux",
+    "trans": [
+      "形. 焦虑的，忐忑不安的"
+    ]
+  },
+  {
+    "name": "méfiant",
+    "trans": [
+      "形. 有戒心的，多疑的"
+    ]
+  },
+  {
+    "name": "agité",
+    "trans": [
+      "形. 躁动的，不安宁的；（海）有浪的"
+    ]
+  },
+  {
+    "name": "indiscret",
+    "trans": [
+      "形. 冒昧的，爱打听隐私的（阴性词尾 -ète）"
+    ]
+  },
+  {
+    "name": "ingrat",
+    "trans": [
+      "形. 忘恩负义的；吃力不讨好的"
+    ]
+  },
+  {
+    "name": "superficiel",
+    "trans": [
+      "形. 肤浅的；表面的"
+    ]
+  },
+  {
+    "name": "puéril",
+    "trans": [
+      "形. （贬义）幼稚的，孩子气的"
+    ]
+  },
+  {
+    "name": "farouche",
+    "trans": [
+      "形. 怕生的；（反对、意志）激烈的，坚决的"
+    ]
+  },
+  {
+    "name": "mondain",
+    "trans": [
+      "形. 社交界的，上流社交的"
+    ]
+  },
+  {
+    "name": "hystérique",
+    "trans": [
+      "形. 歇斯底里的，情绪失控的"
+    ]
+  },
+  {
+    "name": "le tempérament",
+    "trans": [
+      "名. 性情，气质"
+    ]
+  },
+  {
+    "name": "le sang-froid",
+    "trans": [
+      "名. 冷静，镇定（复数同形）"
+    ]
+  },
+  {
+    "name": "la délicatesse",
+    "trans": [
+      "名. 体贴，委婉周到；细腻"
+    ]
+  },
+  {
+    "name": "l'humilité",
+    "trans": [
+      "名. 谦卑，虚心（阴性）"
+    ]
+  },
+  {
+    "name": "la modestie",
+    "trans": [
+      "名. 谦虚，不自夸"
+    ]
+  },
+  {
+    "name": "la sincérité",
+    "trans": [
+      "名. 真诚，诚意"
+    ]
+  },
+  {
+    "name": "l'indulgence",
+    "trans": [
+      "名. 宽容，宽大（阴性）"
+    ]
+  },
+  {
+    "name": "la courtoisie",
+    "trans": [
+      "名. 礼貌，礼数（较正式）"
+    ]
+  },
+  {
+    "name": "l'hospitalité",
+    "trans": [
+      "名. 好客，热情款待（阴性）"
+    ]
+  },
+  {
+    "name": "le dévouement",
+    "trans": [
+      "名. 奉献精神，忘我投入"
+    ]
+  },
+  {
+    "name": "le zèle",
+    "trans": [
+      "名. （做事的）热心，卖力；（贬义）过分积极"
+    ]
+  },
+  {
+    "name": "l'aisance",
+    "trans": [
+      "名. 自如，从容；（生活）宽裕（阴性）"
+    ]
+  },
+  {
+    "name": "la méchanceté",
+    "trans": [
+      "名. 恶意，刻薄；伤人的话"
+    ]
+  },
+  {
+    "name": "la lâcheté",
+    "trans": [
+      "名. 懦弱，胆怯"
+    ]
+  },
+  {
+    "name": "la paresse",
+    "trans": [
+      "名. 懒惰"
+    ]
+  },
+  {
+    "name": "la brutalité",
+    "trans": [
+      "名. 粗暴，粗野"
+    ]
+  },
+  {
+    "name": "l'idole",
+    "trans": [
+      "名. 偶像（阴性，指男性时也用阴性）"
+    ]
+  },
+  {
+    "name": "le prodige",
+    "trans": [
+      "名. 神童，奇才；奇迹"
+    ]
+  },
+  {
+    "name": "la célébrité",
+    "trans": [
+      "名. 名人；名气"
+    ]
+  },
+  {
+    "name": "l'admirateur",
+    "trans": [
+      "名. 仰慕者，崇拜者（阳性；阴性词尾 -trice）"
+    ]
+  },
+  {
+    "name": "le compatriote",
+    "trans": [
+      "名. 同胞，同国人（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "le pionnier",
+    "trans": [
+      "名. 先驱，开拓者（阴性词尾 -ère）"
+    ]
+  },
+  {
+    "name": "le rival",
+    "trans": [
+      "名. 对手，竞争者；情敌（复数词尾 -aux；阴性 -e）"
+    ]
+  },
+  {
+    "name": "le gendre",
+    "trans": [
+      "名. 女婿"
+    ]
+  },
+  {
+    "name": "la petite-fille",
+    "trans": [
+      "名. 孙女，外孙女（复数两部分都加 -s）"
+    ]
+  },
+  {
+    "name": "la nourrice",
+    "trans": [
+      "名. （在自己家带孩子的）保育员；奶妈"
+    ]
+  },
+  {
+    "name": "le clochard",
+    "trans": [
+      "名. 流浪汉（带贬义；阴性 -e）"
+    ]
+  },
+  {
+    "name": "le défunt",
+    "trans": [
+      "名. （书面）逝者，死者（阴性 -e）"
+    ]
+  },
+  {
+    "name": "le rigolo",
+    "trans": [
+      "名. （口语）爱逗乐的人；不靠谱的家伙；形. 好笑的"
+    ]
+  },
+  {
+    "name": "la crapule",
+    "trans": [
+      "名. 坏蛋，无赖"
+    ]
+  },
+  {
+    "name": "l'andouille",
+    "trans": [
+      "名. （口语）笨蛋；熏肠（阴性）"
+    ]
+  },
+  {
+    "name": "l'effroi",
+    "trans": [
+      "名. （书面）惊恐，恐惧（阳性）"
+    ]
+  },
+  {
+    "name": "le trac",
+    "trans": [
+      "名. （上台、考试前的）紧张，怯场"
+    ]
+  },
+  {
+    "name": "la lassitude",
+    "trans": [
+      "名. 厌倦，疲惫"
+    ]
+  },
+  {
+    "name": "la consolation",
+    "trans": [
+      "名. （伤心、失意时的）安慰，慰藉"
+    ]
+  },
+  {
+    "name": "l'indignation",
+    "trans": [
+      "名. 愤慨，义愤（阴性）"
+    ]
+  },
+  {
+    "name": "l'extase",
+    "trans": [
+      "名. 陶醉，狂喜（阴性）"
+    ]
+  },
+  {
+    "name": "la rêverie",
+    "trans": [
+      "名. 遐想，出神"
+    ]
+  },
+  {
+    "name": "l'attachement",
+    "trans": [
+      "名. 依恋，感情（阳性；+ à）"
+    ]
+  },
+  {
+    "name": "l'impuissance",
+    "trans": [
+      "名. 无力感，无能为力（阴性）"
+    ]
+  },
+  {
+    "name": "la préoccupation",
+    "trans": [
+      "名. 操心的事，关注的重点"
+    ]
+  },
+  {
+    "name": "l'isolement",
+    "trans": [
+      "名. 孤立，与外界隔绝（阳性）"
+    ]
+  },
+  {
+    "name": "la tranquillité",
+    "trans": [
+      "名. 清静，安宁"
+    ]
+  },
+  {
+    "name": "le bien-être",
+    "trans": [
+      "名. 舒适安康，身心健康"
+    ]
+  },
+  {
+    "name": "révolter",
+    "trans": [
+      "动. 使愤慨；（自复）反抗，造反"
+    ]
+  },
+  {
+    "name": "enrager",
+    "trans": [
+      "动. 恼火，气得要命（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "angoisser",
+    "trans": [
+      "动. 使焦虑不安；（口语）发愁"
+    ]
+  },
+  {
+    "name": "bouder",
+    "trans": [
+      "动. 赌气，生闷气"
+    ]
+  },
+  {
+    "name": "sangloter",
+    "trans": [
+      "动. 呜咽，抽泣"
+    ]
+  },
+  {
+    "name": "pleurnicher",
+    "trans": [
+      "动. （口语）哭哭啼啼，哼唧抱怨"
+    ]
+  },
+  {
+    "name": "épater",
+    "trans": [
+      "动. （口语）使惊叹，让人佩服"
+    ]
+  },
+  {
+    "name": "charmer",
+    "trans": [
+      "动. 迷住，使着迷"
+    ]
+  },
+  {
+    "name": "répugner",
+    "trans": [
+      "动. 使厌恶，使反感（+ à）"
+    ]
+  },
+  {
+    "name": "vénérer",
+    "trans": [
+      "动. 崇敬，敬奉（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "se ressaisir",
+    "trans": [
+      "动. 振作起来，重新镇定（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "flirter",
+    "trans": [
+      "动. 调情（+ avec）"
+    ]
+  },
+  {
+    "name": "la moue",
+    "trans": [
+      "名. 噘嘴，撇嘴"
+    ]
+  },
+  {
+    "name": "galoper",
+    "trans": [
+      "动. （马）飞奔；（人）快跑"
+    ]
+  },
+  {
+    "name": "dévaler",
+    "trans": [
+      "动. 飞快冲下（坡、楼梯）"
+    ]
+  },
+  {
+    "name": "rebondir",
+    "trans": [
+      "动. 弹起，反弹；重新振作"
+    ]
+  },
+  {
+    "name": "s'accouder",
+    "trans": [
+      "动. 用胳膊肘撑着（+ à；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "s'adosser",
+    "trans": [
+      "动. 背靠在……上（+ à；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "se rasseoir",
+    "trans": [
+      "动. 重新坐下（不规则；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "chevaucher",
+    "trans": [
+      "动. 骑（马）；（自复）部分重叠"
+    ]
+  },
+  {
+    "name": "tapoter",
+    "trans": [
+      "动. 轻轻拍打，轻敲"
+    ]
+  },
+  {
+    "name": "esquiver",
+    "trans": [
+      "动. 躲开，避开（打击、问题）"
+    ]
+  },
+  {
+    "name": "s'engouffrer",
+    "trans": [
+      "动. 一拥而入，猛地钻进（+ dans；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "s'aventurer",
+    "trans": [
+      "动. 冒险前往（+ dans；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "esquisser",
+    "trans": [
+      "动. 露出一丝（微笑），稍微做出（动作）；勾勒草图"
+    ]
+  },
+  {
+    "name": "entrouvrir",
+    "trans": [
+      "动. 微微打开（不规则）"
+    ]
+  },
+  {
+    "name": "se raidir",
+    "trans": [
+      "动. 僵住，绷紧（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "se rendormir",
+    "trans": [
+      "动. 重新睡着（不规则；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "s'exclamer",
+    "trans": [
+      "动. 惊叫，大声感叹（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "brailler",
+    "trans": [
+      "动. （口语）扯着嗓子喊，大哭大叫"
+    ]
+  },
+  {
+    "name": "chantonner",
+    "trans": [
+      "动. 小声哼唱"
+    ]
+  },
+  {
+    "name": "ridiculiser",
+    "trans": [
+      "动. 嘲弄，使出丑"
+    ]
+  },
+  {
+    "name": "détailler",
+    "trans": [
+      "动. 详细说明；仔细打量"
+    ]
+  },
+  {
+    "name": "interpeller",
+    "trans": [
+      "动. 大声叫住；（警察）盘问，拘捕"
+    ]
+  },
+  {
+    "name": "ramer",
+    "trans": [
+      "动. 划船；（口语）很吃力，费劲"
+    ]
+  },
+  {
+    "name": "grignoter",
+    "trans": [
+      "动. 吃零食；小口啃"
+    ]
+  },
+  {
+    "name": "déguster",
+    "trans": [
+      "动. 细细品尝"
+    ]
+  },
+  {
+    "name": "gober",
+    "trans": [
+      "动. 整个吞下；（口语）轻信"
+    ]
+  },
+  {
+    "name": "se gaver",
+    "trans": [
+      "动. 狼吞虎咽，拼命吃（+ de；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "maigrir",
+    "trans": [
+      "动. 变瘦"
+    ]
+  },
+  {
+    "name": "rajeunir",
+    "trans": [
+      "动. 显年轻，使年轻"
+    ]
+  },
+  {
+    "name": "se rhabiller",
+    "trans": [
+      "动. 重新穿好衣服（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "chausser",
+    "trans": [
+      "动. 穿（鞋）；穿……码的鞋"
+    ]
+  },
+  {
+    "name": "se remarier",
+    "trans": [
+      "动. 再婚（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "la secousse",
+    "trans": [
+      "名. 晃动，震动"
+    ]
+  },
+  {
+    "name": "le mollet",
+    "trans": [
+      "名. 小腿肚"
+    ]
+  },
+  {
+    "name": "la pommette",
+    "trans": [
+      "名. 颧骨，颧部"
+    ]
+  },
+  {
+    "name": "la prunelle",
+    "trans": [
+      "名. 瞳孔，眼珠"
+    ]
+  },
+  {
+    "name": "rauque",
+    "trans": [
+      "形. （嗓音）沙哑的"
+    ]
+  },
+  {
+    "name": "blême",
+    "trans": [
+      "形. （因恐惧、生病而）脸色惨白的"
+    ]
+  },
+  {
+    "name": "moite",
+    "trans": [
+      "形. （皮肤、空气）潮乎乎的"
+    ]
+  },
+  {
+    "name": "souffrant",
+    "trans": [
+      "形. （较正式）身体不适的"
+    ]
+  },
+  {
+    "name": "affamé",
+    "trans": [
+      "形. 饿坏了的，饥饿的"
+    ]
+  },
+  {
+    "name": "allongé",
+    "trans": [
+      "形. 躺着的；细长的"
+    ]
+  },
+  {
+    "name": "gonflé",
+    "trans": [
+      "形. 肿的，肿胀的"
+    ]
+  },
+  {
+    "name": "allergique",
+    "trans": [
+      "形. 过敏的（+ à）"
+    ]
+  },
+  {
+    "name": "l'artère",
+    "trans": [
+      "名. 动脉；（城市的）主干道（阴性）"
+    ]
+  },
+  {
+    "name": "la tumeur",
+    "trans": [
+      "名. 肿瘤"
+    ]
+  },
+  {
+    "name": "le gène",
+    "trans": [
+      "名. 基因"
+    ]
+  },
+  {
+    "name": "génétique",
+    "trans": [
+      "形. 基因的，遗传的；名. 遗传学（阴性）"
+    ]
+  },
+  {
+    "name": "la grossesse",
+    "trans": [
+      "名. 怀孕，孕期"
+    ]
+  },
+  {
+    "name": "le vaccin",
+    "trans": [
+      "名. 疫苗"
+    ]
+  },
+  {
+    "name": "le diagnostic",
+    "trans": [
+      "名. 诊断"
+    ]
+  },
+  {
+    "name": "la fracture",
+    "trans": [
+      "名. 骨折"
+    ]
+  },
+  {
+    "name": "la seringue",
+    "trans": [
+      "名. 注射器，针筒"
+    ]
+  },
+  {
+    "name": "l'injection",
+    "trans": [
+      "名. 注射，打针（阴性）"
+    ]
+  },
+  {
+    "name": "injecter",
+    "trans": [
+      "动. 注射，注入"
+    ]
+  },
+  {
+    "name": "le calmant",
+    "trans": [
+      "名. 镇静剂；止痛药"
+    ]
+  },
+  {
+    "name": "la guérison",
+    "trans": [
+      "名. 痊愈，康复"
+    ]
+  },
+  {
+    "name": "la complication",
+    "trans": [
+      "名. （医学）并发症；麻烦"
+    ]
+  },
+  {
+    "name": "le donneur",
+    "trans": [
+      "名. 捐献者（血、器官；阴性词尾 -se）"
+    ]
+  },
+  {
+    "name": "le microbe",
+    "trans": [
+      "名. 病菌，微生物"
+    ]
+  },
+  {
+    "name": "le psychologue",
+    "trans": [
+      "名. 心理咨询师，心理学家（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "la psychologie",
+    "trans": [
+      "名. 心理学；心理"
+    ]
+  },
+  {
+    "name": "la sexualité",
+    "trans": [
+      "名. 性，性生活"
+    ]
+  },
+  {
+    "name": "l'adolescence",
+    "trans": [
+      "名. 青春期，青少年时期（阴性）"
+    ]
+  },
+  {
+    "name": "décéder",
+    "trans": [
+      "动. （正式）去世，亡故（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "succomber",
+    "trans": [
+      "动. （书面）不治身亡；屈服于（诱惑）（+ à）"
+    ]
+  },
+  {
+    "name": "secourir",
+    "trans": [
+      "动. 救援，救助（不规则）"
+    ]
+  },
+  {
+    "name": "le cambriolage",
+    "trans": [
+      "名. 入室盗窃"
+    ]
+  },
+  {
+    "name": "le braquage",
+    "trans": [
+      "名. 持枪抢劫"
+    ]
+  },
+  {
+    "name": "l'effraction",
+    "trans": [
+      "名. 破门（窗）而入，撬锁闯入（阴性）"
+    ]
+  },
+  {
+    "name": "le butin",
+    "trans": [
+      "名. 赃物，战利品"
+    ]
+  },
+  {
+    "name": "le truand",
+    "trans": [
+      "名. 歹徒，黑道分子"
+    ]
+  },
+  {
+    "name": "l'arnaque",
+    "trans": [
+      "名. 骗局（口语；阴性）"
+    ]
+  },
+  {
+    "name": "la corruption",
+    "trans": [
+      "名. 腐败，贪污贿赂"
+    ]
+  },
+  {
+    "name": "trafiquer",
+    "trans": [
+      "动. 非法买卖；（口语）捣鼓，搞鬼"
+    ]
+  },
+  {
+    "name": "l'agresseur",
+    "trans": [
+      "名. 袭击者，施暴者（阳性）"
+    ]
+  },
+  {
+    "name": "maltraiter",
+    "trans": [
+      "动. 虐待"
+    ]
+  },
+  {
+    "name": "l'abus",
+    "trans": [
+      "名. 滥用，过度（阳性，复数同形）"
+    ]
+  },
+  {
+    "name": "la détention",
+    "trans": [
+      "名. 关押，拘禁；持有"
+    ]
+  },
+  {
+    "name": "acquitter",
+    "trans": [
+      "动. 宣告无罪；（正式）付清"
+    ]
+  },
+  {
+    "name": "l'identification",
+    "trans": [
+      "名. 辨认，身份识别（阴性）"
+    ]
+  },
+  {
+    "name": "démasquer",
+    "trans": [
+      "动. 揭穿，识破"
+    ]
+  },
+  {
+    "name": "infiltrer",
+    "trans": [
+      "动. 打入，潜入（组织）；（自复，水）渗入"
+    ]
+  },
+  {
+    "name": "le légiste",
+    "trans": [
+      "名. 法医（也说 médecin -）"
+    ]
+  },
+  {
+    "name": "la gendarmerie",
+    "trans": [
+      "名. 宪兵队（负责乡镇治安）；宪兵队驻地"
+    ]
+  },
+  {
+    "name": "l'émeute",
+    "trans": [
+      "名. 骚乱，暴动（阴性）"
+    ]
+  },
+  {
+    "name": "le blindé",
+    "trans": [
+      "名. 装甲车；形. 装甲的，防弹的"
+    ]
+  },
+  {
+    "name": "le débarquement",
+    "trans": [
+      "名. 登陆；下船，下飞机"
+    ]
+  },
+  {
+    "name": "l'offensive",
+    "trans": [
+      "名. 攻势，进攻（阴性）"
+    ]
+  },
+  {
+    "name": "désarmer",
+    "trans": [
+      "动. 解除武装；使没了脾气"
+    ]
+  },
+  {
+    "name": "la tactique",
+    "trans": [
+      "名. （一场比赛、一次行动的）战术，手法"
+    ]
+  },
+  {
+    "name": "exterminer",
+    "trans": [
+      "动. 灭绝，全部消灭"
+    ]
+  },
+  {
+    "name": "la propagande",
+    "trans": [
+      "名. （政治）宣传，鼓吹"
+    ]
+  },
+  {
+    "name": "le politicien",
+    "trans": [
+      "名. 政客（常带贬义；阴性 -ne）"
+    ]
+  },
+  {
+    "name": "démocratique",
+    "trans": [
+      "形. 民主的"
+    ]
+  },
+  {
+    "name": "républicain",
+    "trans": [
+      "形. 共和的，共和国的；名. 共和派（阴性 -e）"
+    ]
+  },
+  {
+    "name": "diplomatique",
+    "trans": [
+      "形. 外交的；圆滑得体的"
+    ]
+  },
+  {
+    "name": "la délégation",
+    "trans": [
+      "名. 代表团"
+    ]
+  },
+  {
+    "name": "le délégué",
+    "trans": [
+      "名. （班级、工会等选出的）代表（阴性 -e）"
+    ]
+  },
+  {
+    "name": "le vice-président",
+    "trans": [
+      "名. 副主席，副总统，副总裁（阴性 -e；复数 -s）"
+    ]
+  },
+  {
+    "name": "présider",
+    "trans": [
+      "动. 主持（会议），担任主席"
+    ]
+  },
+  {
+    "name": "le militant",
+    "trans": [
+      "名. 积极分子，活动人士（阴性 -e）"
+    ]
+  },
+  {
+    "name": "le rassemblement",
+    "trans": [
+      "名. （很多人的）聚集，集会"
+    ]
+  },
+  {
+    "name": "la protestation",
+    "trans": [
+      "名. 抗议"
+    ]
+  },
+  {
+    "name": "mobiliser",
+    "trans": [
+      "动. 动员，调动"
+    ]
+  },
+  {
+    "name": "la coopération",
+    "trans": [
+      "名. （国家、机构之间的）合作，互助"
+    ]
+  },
+  {
+    "name": "le compromis",
+    "trans": [
+      "名. 折中，妥协（复数同形）"
+    ]
+  },
+  {
+    "name": "le décret",
+    "trans": [
+      "名. 法令，政令"
+    ]
+  },
+  {
+    "name": "la requête",
+    "trans": [
+      "名. （正式）请求，申请"
+    ]
+  },
+  {
+    "name": "le préjugé",
+    "trans": [
+      "名. 偏见，成见"
+    ]
+  },
+  {
+    "name": "colonial",
+    "trans": [
+      "形. 殖民的，殖民地的（复数词尾 -aux）"
+    ]
+  },
+  {
+    "name": "la bourgeoisie",
+    "trans": [
+      "名. 资产阶级，中上阶层"
+    ]
+  },
+  {
+    "name": "souverain",
+    "trans": [
+      "形. 主权的，至高无上的；名. 君主（阴性 -e）"
+    ]
+  },
+  {
+    "name": "bannir",
+    "trans": [
+      "动. 禁绝，摒弃；放逐"
+    ]
+  },
+  {
+    "name": "la participation",
+    "trans": [
+      "名. 参加，参与"
+    ]
+  },
+  {
+    "name": "le bilan",
+    "trans": [
+      "名. 总结，评估；资产负债表"
+    ]
+  },
+  {
+    "name": "l'entrain",
+    "trans": [
+      "名. 劲头，活力，兴致（阳性）"
+    ]
+  },
+  {
+    "name": "apprivoiser",
+    "trans": [
+      "动. 驯养，驯服"
+    ]
+  },
+  {
+    "name": "le moineau",
+    "trans": [
+      "名. 麻雀（复数 -x）"
+    ]
+  },
+  {
+    "name": "spectaculaire",
+    "trans": [
+      "形. 壮观的，惊人的"
+    ]
+  },
+  {
+    "name": "la solidarité",
+    "trans": [
+      "名. 团结互助"
+    ]
+  },
+  {
+    "name": "chuter",
+    "trans": [
+      "动. 跌倒，摔下；（数值）大跌"
+    ]
+  },
+  {
+    "name": "la commune",
+    "trans": [
+      "名. 市镇（最小的行政单位）"
+    ]
+  },
+  {
+    "name": "le trophée",
+    "trans": [
+      "名. 奖杯，奖品"
+    ]
+  },
+  {
+    "name": "argenté",
+    "trans": [
+      "形. 银色的；镀银的"
+    ]
+  },
+  {
+    "name": "coincé",
+    "trans": [
+      "形. 卡住的，被困住的"
+    ]
+  },
+  {
+    "name": "le voisinage",
+    "trans": [
+      "名. 街坊四邻；附近"
+    ]
+  },
+  {
+    "name": "le monastère",
+    "trans": [
+      "名. （修士隐居的）隐修院；（佛教）寺院"
+    ]
+  },
+  {
+    "name": "le baptême",
+    "trans": [
+      "名. 洗礼；初次体验"
+    ]
+  },
+  {
+    "name": "musulman",
+    "trans": [
+      "形. 穆斯林的，伊斯兰教的；名. 穆斯林（阴性 -e）"
+    ]
+  },
+  {
+    "name": "la superstition",
+    "trans": [
+      "名. 迷信"
+    ]
+  },
+  {
+    "name": "miraculeux",
+    "trans": [
+      "形. 奇迹般的，神奇的"
+    ]
+  },
+  {
+    "name": "exaucer",
+    "trans": [
+      "动. 实现（愿望），应允（祈求）（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "céleste",
+    "trans": [
+      "形. 天空的，天上的；（文学）天堂般的"
+    ]
+  },
+  {
+    "name": "immortel",
+    "trans": [
+      "形. 不死的，不朽的（阴性词尾 -le）"
+    ]
+  },
+  {
+    "name": "maléfique",
+    "trans": [
+      "形. 邪恶的，害人的"
+    ]
+  },
+  {
+    "name": "la paie",
+    "trans": [
+      "名. 工资，薪水（也写 la paye）"
+    ]
+  },
+  {
+    "name": "l'augmentation",
+    "trans": [
+      "名. 加薪；增加（阴性）"
+    ]
+  },
+  {
+    "name": "l'investissement",
+    "trans": [
+      "名. 投资（阳性）"
+    ]
+  },
+  {
+    "name": "la concurrence",
+    "trans": [
+      "名. 竞争；（总称）竞争对手"
+    ]
+  },
+  {
+    "name": "le concurrent",
+    "trans": [
+      "名. 竞争对手（阴性 -e）"
+    ]
+  },
+  {
+    "name": "la consommation",
+    "trans": [
+      "名. 用量，消耗；消费"
+    ]
+  },
+  {
+    "name": "le stock",
+    "trans": [
+      "名. 库存"
+    ]
+  },
+  {
+    "name": "la compétence",
+    "trans": [
+      "名. （专业）技能，胜任力"
+    ]
+  },
+  {
+    "name": "le remplaçant",
+    "trans": [
+      "名. 代班的人，接替者（阴性 -e）"
+    ]
+  },
+  {
+    "name": "relancer",
+    "trans": [
+      "动. 催促，再次联系；重新启动（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "solliciter",
+    "trans": [
+      "动. 申请，请求（正式）"
+    ]
+  },
+  {
+    "name": "le lancement",
+    "trans": [
+      "名. （产品、项目的）推出，发布；发射"
+    ]
+  },
+  {
+    "name": "le collaborateur",
+    "trans": [
+      "名. 同事，合作者；下属（阴性词尾 -trice）"
+    ]
+  },
+  {
+    "name": "le confrère",
+    "trans": [
+      "名. （医生、律师等）同行"
+    ]
+  },
+  {
+    "name": "l'acheteur",
+    "trans": [
+      "名. 买家（阳性；阴性词尾 -euse）"
+    ]
+  },
+  {
+    "name": "revendre",
+    "trans": [
+      "动. 转卖，再卖出"
+    ]
+  },
+  {
+    "name": "planifier",
+    "trans": [
+      "动. 规划，制定计划"
+    ]
+  },
+  {
+    "name": "muter",
+    "trans": [
+      "动. 调动（职员到别处）；（生物）变异"
+    ]
+  },
+  {
+    "name": "l'immobilier",
+    "trans": [
+      "名. 房地产，不动产（阳性）"
+    ]
+  },
+  {
+    "name": "administratif",
+    "trans": [
+      "形. 行政的"
+    ]
+  },
+  {
+    "name": "le gain",
+    "trans": [
+      "名. （时间、金钱的）节省，获益"
+    ]
+  },
+  {
+    "name": "la loterie",
+    "trans": [
+      "名. 彩票，抽奖"
+    ]
+  },
+  {
+    "name": "la fusion",
+    "trans": [
+      "名. （公司）合并；熔化"
+    ]
+  },
+  {
+    "name": "la distribution",
+    "trans": [
+      "名. 分发，发放；演员阵容"
+    ]
+  },
+  {
+    "name": "le procédé",
+    "trans": [
+      "名. 工艺，方法；（对人的）做法"
+    ]
+  },
+  {
+    "name": "l'enseignement",
+    "trans": [
+      "名. 教学，教育（阳性）"
+    ]
+  },
+  {
+    "name": "éduquer",
+    "trans": [
+      "动. 教育，教养"
+    ]
+  },
+  {
+    "name": "la rédaction",
+    "trans": [
+      "名. 撰写；编辑部；（学生的）作文"
+    ]
+  },
+  {
+    "name": "la définition",
+    "trans": [
+      "名. 定义"
+    ]
+  },
+  {
+    "name": "la citation",
+    "trans": [
+      "名. 引文，引语；传讯"
+    ]
+  },
+  {
+    "name": "le bulletin",
+    "trans": [
+      "名. 成绩单；公报，简报"
+    ]
+  },
+  {
+    "name": "la crèche",
+    "trans": [
+      "名. 托儿所；（圣诞）马槽模型"
+    ]
+  },
+  {
+    "name": "le raisonnement",
+    "trans": [
+      "名. 推理，论证"
+    ]
+  },
+  {
+    "name": "déduire",
+    "trans": [
+      "动. 推断出；扣除（不规则）"
+    ]
+  },
+  {
+    "name": "biologique",
+    "trans": [
+      "形. 生物学的；有机（种植）的；亲生的"
+    ]
+  },
+  {
+    "name": "le mécanisme",
+    "trans": [
+      "名. 机械装置；机制"
+    ]
+  },
+  {
+    "name": "le dispositif",
+    "trans": [
+      "名. 装置；整套措施"
+    ]
+  },
+  {
+    "name": "le détecteur",
+    "trans": [
+      "名. 探测器，报警器"
+    ]
+  },
+  {
+    "name": "programmer",
+    "trans": [
+      "动. 编程；设定，安排（时间）"
+    ]
+  },
+  {
+    "name": "simuler",
+    "trans": [
+      "动. 模拟；假装"
+    ]
+  },
+  {
+    "name": "scanner",
+    "trans": [
+      "动. 扫描；名. 扫描仪（阳性）"
+    ]
+  },
+  {
+    "name": "le générateur",
+    "trans": [
+      "名. 发电机；生成器"
+    ]
+  },
+  {
+    "name": "la trajectoire",
+    "trans": [
+      "名. 轨迹，路线"
+    ]
+  },
+  {
+    "name": "la sphère",
+    "trans": [
+      "名. 球体；领域，圈子"
+    ]
+  },
+  {
+    "name": "le cube",
+    "trans": [
+      "名. 立方体；（食物）丁，小块"
+    ]
+  },
+  {
+    "name": "vertical",
+    "trans": [
+      "形. 垂直的，竖直的（复数词尾 -aux）"
+    ]
+  },
+  {
+    "name": "la proportion",
+    "trans": [
+      "名. 比例"
+    ]
+  },
+  {
+    "name": "l'architecture",
+    "trans": [
+      "名. 建筑学，建筑风格（阴性）"
+    ]
+  },
+  {
+    "name": "l'édifice",
+    "trans": [
+      "名. 大型建筑，楼宇（阳性）"
+    ]
+  },
+  {
+    "name": "sculpter",
+    "trans": [
+      "动. 雕刻，雕塑"
+    ]
+  },
+  {
+    "name": "le chef-d'œuvre",
+    "trans": [
+      "名. 杰作（复数第一部分加 -s）"
+    ]
+  },
+  {
+    "name": "le pianiste",
+    "trans": [
+      "名. 钢琴家（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "les coulisses",
+    "trans": [
+      "名. 后台；幕后（阴性复数）"
+    ]
+  },
+  {
+    "name": "le metteur en scène",
+    "trans": [
+      "名. （话剧、歌剧等的）舞台导演"
+    ]
+  },
+  {
+    "name": "la fiction",
+    "trans": [
+      "名. 虚构，虚构作品"
+    ]
+  },
+  {
+    "name": "la séquence",
+    "trans": [
+      "名. （电影）片段，段落；序列"
+    ]
+  },
+  {
+    "name": "le western",
+    "trans": [
+      "名. 西部片"
+    ]
+  },
+  {
+    "name": "s'intituler",
+    "trans": [
+      "动. 题为，标题是（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "le communiqué",
+    "trans": [
+      "名. 公报，声明"
+    ]
+  },
+  {
+    "name": "le slogan",
+    "trans": [
+      "名. 口号，广告语"
+    ]
+  },
+  {
+    "name": "le catalogue",
+    "trans": [
+      "名. 产品目录"
+    ]
+  },
+  {
+    "name": "l'autographe",
+    "trans": [
+      "名. （名人的）签名（阳性）"
+    ]
+  },
+  {
+    "name": "l'interprète",
+    "trans": [
+      "名. 口译员（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "l'interprétation",
+    "trans": [
+      "名. 解读，诠释；演绎（阴性）"
+    ]
+  },
+  {
+    "name": "scandaleux",
+    "trans": [
+      "形. 令人愤慨的，不像话的"
+    ]
+  },
+  {
+    "name": "le championnat",
+    "trans": [
+      "名. 锦标赛，联赛"
+    ]
+  },
+  {
+    "name": "le tournoi",
+    "trans": [
+      "名. 比赛，锦标赛（淘汰制等）"
+    ]
+  },
+  {
+    "name": "le coureur",
+    "trans": [
+      "名. 跑步者，赛跑或自行车选手（阴性词尾 -euse）"
+    ]
+  },
+  {
+    "name": "la plongée",
+    "trans": [
+      "名. 潜水"
+    ]
+  },
+  {
+    "name": "la nage",
+    "trans": [
+      "名. 游泳；泳姿"
+    ]
+  },
+  {
+    "name": "surfer",
+    "trans": [
+      "动. 冲浪；上网浏览"
+    ]
+  },
+  {
+    "name": "collectionner",
+    "trans": [
+      "动. 收藏，收集"
+    ]
+  },
+  {
+    "name": "tricoter",
+    "trans": [
+      "动. （用针）打毛线，织（毛衣等）"
+    ]
+  },
+  {
+    "name": "le volcan",
+    "trans": [
+      "名. 火山"
+    ]
+  },
+  {
+    "name": "l'ouragan",
+    "trans": [
+      "名. 飓风（阳性）"
+    ]
+  },
+  {
+    "name": "le torrent",
+    "trans": [
+      "名. 激流，湍急的山溪"
+    ]
+  },
+  {
+    "name": "la cascade",
+    "trans": [
+      "名. 瀑布；（影视）特技动作"
+    ]
+  },
+  {
+    "name": "la mare",
+    "trans": [
+      "名. 水塘；一摊（液体）"
+    ]
+  },
+  {
+    "name": "la dune",
+    "trans": [
+      "名. 沙丘"
+    ]
+  },
+  {
+    "name": "le galet",
+    "trans": [
+      "名. 鹅卵石"
+    ]
+  },
+  {
+    "name": "le gravier",
+    "trans": [
+      "名. 碎石，石子"
+    ]
+  },
+  {
+    "name": "l'argile",
+    "trans": [
+      "名. 黏土（阴性）"
+    ]
+  },
+  {
+    "name": "la clairière",
+    "trans": [
+      "名. 林中空地"
+    ]
+  },
+  {
+    "name": "la souche",
+    "trans": [
+      "名. 树桩；（病毒等）毒株"
+    ]
+  },
+  {
+    "name": "l'algue",
+    "trans": [
+      "名. 海藻，水藻（阴性）"
+    ]
+  },
+  {
+    "name": "l'écume",
+    "trans": [
+      "名. （海浪的）浪沫，白沫（阴性）"
+    ]
+  },
+  {
+    "name": "l'aurore",
+    "trans": [
+      "名. 曙光，破晓时分（阴性）"
+    ]
+  },
+  {
+    "name": "l'astre",
+    "trans": [
+      "名. 星体，天体（阳性）"
+    ]
+  },
+  {
+    "name": "l'altitude",
+    "trans": [
+      "名. 海拔，高度（阴性）"
+    ]
+  },
+  {
+    "name": "exotique",
+    "trans": [
+      "形. 异国情调的，热带的"
+    ]
+  },
+  {
+    "name": "ruisseler",
+    "trans": [
+      "动. （水、汗）往下流淌（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "survoler",
+    "trans": [
+      "动. 飞越；浏览，粗略看"
+    ]
+  },
+  {
+    "name": "le dauphin",
+    "trans": [
+      "名. 海豚；接班人"
+    ]
+  },
+  {
+    "name": "le saumon",
+    "trans": [
+      "名. 三文鱼，鲑鱼"
+    ]
+  },
+  {
+    "name": "la tortue",
+    "trans": [
+      "名. 乌龟，海龟"
+    ]
+  },
+  {
+    "name": "pondre",
+    "trans": [
+      "动. 下（蛋），产（卵）"
+    ]
+  },
+  {
+    "name": "couver",
+    "trans": [
+      "动. 孵（蛋）；酝酿，潜伏"
+    ]
+  },
+  {
+    "name": "le poussin",
+    "trans": [
+      "名. 小鸡"
+    ]
+  },
+  {
+    "name": "le corbeau",
+    "trans": [
+      "名. 乌鸦（复数 -x）"
+    ]
+  },
+  {
+    "name": "la colombe",
+    "trans": [
+      "名. 白鸽（和平的象征）"
+    ]
+  },
+  {
+    "name": "le perroquet",
+    "trans": [
+      "名. 鹦鹉"
+    ]
+  },
+  {
+    "name": "la bestiole",
+    "trans": [
+      "名. （口语）小虫子，小动物"
+    ]
+  },
+  {
+    "name": "la taupe",
+    "trans": [
+      "名. 鼹鼠；内奸，卧底"
+    ]
+  },
+  {
+    "name": "le fauve",
+    "trans": [
+      "名. 猛兽（狮、虎等）；形. 浅黄褐色的"
+    ]
+  },
+  {
+    "name": "la carcasse",
+    "trans": [
+      "名. （动物的）尸骨；（车、船）残骸"
+    ]
+  },
+  {
+    "name": "le glaçon",
+    "trans": [
+      "名. 冰块"
+    ]
+  },
+  {
+    "name": "le maïs",
+    "trans": [
+      "名. 玉米（复数同形）"
+    ]
+  },
+  {
+    "name": "la purée",
+    "trans": [
+      "名. 土豆泥；菜泥，果泥"
+    ]
+  },
+  {
+    "name": "le bouillon",
+    "trans": [
+      "名. 高汤，清汤"
+    ]
+  },
+  {
+    "name": "la menthe",
+    "trans": [
+      "名. 薄荷"
+    ]
+  },
+  {
+    "name": "le sirop",
+    "trans": [
+      "名. 糖浆"
+    ]
+  },
+  {
+    "name": "la figue",
+    "trans": [
+      "名. 无花果"
+    ]
+  },
+  {
+    "name": "l'olive",
+    "trans": [
+      "名. 橄榄（阴性）"
+    ]
+  },
+  {
+    "name": "la tartine",
+    "trans": [
+      "名. 抹了黄油或果酱的面包片"
+    ]
+  },
+  {
+    "name": "la boulette",
+    "trans": [
+      "名. 肉丸，小团；（口语）蠢事"
+    ]
+  },
+  {
+    "name": "la cacahuète",
+    "trans": [
+      "名. 花生"
+    ]
+  },
+  {
+    "name": "la limonade",
+    "trans": [
+      "名. 柠檬汽水"
+    ]
+  },
+  {
+    "name": "la bouillie",
+    "trans": [
+      "名. 糊状食物，（婴儿）米糊"
+    ]
+  },
+  {
+    "name": "la saveur",
+    "trans": [
+      "名. 味道，滋味"
+    ]
+  },
+  {
+    "name": "salé",
+    "trans": [
+      "形. 咸的"
+    ]
+  },
+  {
+    "name": "fade",
+    "trans": [
+      "形. 淡而无味的"
+    ]
+  },
+  {
+    "name": "alimentaire",
+    "trans": [
+      "形. 食品的，饮食的"
+    ]
+  },
+  {
+    "name": "frire",
+    "trans": [
+      "动. 油炸（不规则）"
+    ]
+  },
+  {
+    "name": "farcir",
+    "trans": [
+      "动. 往……里塞馅"
+    ]
+  },
+  {
+    "name": "rincer",
+    "trans": [
+      "动. 冲洗，漂洗（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "filtrer",
+    "trans": [
+      "动. 过滤；（消息、光）透出"
+    ]
+  },
+  {
+    "name": "la marmite",
+    "trans": [
+      "名. （带盖的）大汤锅"
+    ]
+  },
+  {
+    "name": "le tonneau",
+    "trans": [
+      "名. （装酒的）大木桶；（汽车）翻滚（复数 -x）"
+    ]
+  },
+  {
+    "name": "le torchon",
+    "trans": [
+      "名. 擦碗布，抹布"
+    ]
+  },
+  {
+    "name": "l'évier",
+    "trans": [
+      "名. 厨房水槽（阳性）"
+    ]
+  },
+  {
+    "name": "le biberon",
+    "trans": [
+      "名. 奶瓶"
+    ]
+  },
+  {
+    "name": "le carrelage",
+    "trans": [
+      "名. 瓷砖地面，瓷砖墙面"
+    ]
+  },
+  {
+    "name": "la tuile",
+    "trans": [
+      "名. 瓦片；（口语）倒霉事"
+    ]
+  },
+  {
+    "name": "le chalet",
+    "trans": [
+      "名. 山间木屋"
+    ]
+  },
+  {
+    "name": "le bled",
+    "trans": [
+      "名. （口语）偏僻小地方；老家"
+    ]
+  },
+  {
+    "name": "repeindre",
+    "trans": [
+      "动. 重新粉刷（不规则）"
+    ]
+  },
+  {
+    "name": "résider",
+    "trans": [
+      "动. （正式）居住；（问题）在于"
+    ]
+  },
+  {
+    "name": "la location",
+    "trans": [
+      "名. 租赁"
+    ]
+  },
+  {
+    "name": "le statut",
+    "trans": [
+      "名. 身份，法律地位"
+    ]
+  },
+  {
+    "name": "la vis",
+    "trans": [
+      "名. 螺丝，螺钉（复数同形）"
+    ]
+  },
+  {
+    "name": "la bâche",
+    "trans": [
+      "名. 防水布，篷布"
+    ]
+  },
+  {
+    "name": "la bûche",
+    "trans": [
+      "名. （烧火的）大块木柴；（圣诞）树干蛋糕"
+    ]
+  },
+  {
+    "name": "la serre",
+    "trans": [
+      "名. 温室；（猛禽的）爪（多用复数）"
+    ]
+  },
+  {
+    "name": "l'éventail",
+    "trans": [
+      "名. 扇子；（选择的）范围，种类（阳性）"
+    ]
+  },
+  {
+    "name": "le globe",
+    "trans": [
+      "名. 地球仪；地球；球形罩"
+    ]
+  },
+  {
+    "name": "la roulette",
+    "trans": [
+      "名. （家具、箱子的）小轮子；轮盘赌"
+    ]
+  },
+  {
+    "name": "l'enseigne",
+    "trans": [
+      "名. （店铺的）招牌；连锁品牌（阴性）"
+    ]
+  },
+  {
+    "name": "les lentilles",
+    "trans": [
+      "名. 小扁豆；隐形眼镜（阴性复数）"
+    ]
+  },
+  {
+    "name": "le tampon",
+    "trans": [
+      "名. 印章，盖的章"
+    ]
+  },
+  {
+    "name": "l'agenda",
+    "trans": [
+      "名. 日程本，日程表（阳性）"
+    ]
+  },
+  {
+    "name": "le répondeur",
+    "trans": [
+      "名. 语音信箱，答录机"
+    ]
+  },
+  {
+    "name": "le distributeur",
+    "trans": [
+      "名. 自动取款机；自动售货机"
+    ]
+  },
+  {
+    "name": "la monture",
+    "trans": [
+      "名. （眼镜的）框，（首饰等的）托架；坐骑"
+    ]
+  },
+  {
+    "name": "le soutien-gorge",
+    "trans": [
+      "名. 胸罩，文胸（复数第一部分加 -s）"
+    ]
+  },
+  {
+    "name": "la bretelle",
+    "trans": [
+      "名. 肩带；（高速公路的）匝道"
+    ]
+  },
+  {
+    "name": "le short",
+    "trans": [
+      "名. 短裤"
+    ]
+  },
+  {
+    "name": "le couturier",
+    "trans": [
+      "名. （高级）时装设计师"
+    ]
+  },
+  {
+    "name": "le klaxon",
+    "trans": [
+      "名. （汽车）喇叭"
+    ]
+  },
+  {
+    "name": "la passerelle",
+    "trans": [
+      "名. 人行天桥；（登船、登机的）舷梯"
+    ]
+  },
+  {
+    "name": "la croisière",
+    "trans": [
+      "名. 乘船游览，游轮旅行"
+    ]
+  },
+  {
+    "name": "la rame",
+    "trans": [
+      "名. 桨；（地铁的）一列车"
+    ]
+  },
+  {
+    "name": "le naufrage",
+    "trans": [
+      "名. 海难，沉船；彻底失败"
+    ]
+  },
+  {
+    "name": "la montée",
+    "trans": [
+      "名. 上坡；上升，上涨"
+    ]
+  },
+  {
+    "name": "le relief",
+    "trans": [
+      "名. 地形起伏；浮雕，凹凸"
+    ]
+  },
+  {
+    "name": "le contour",
+    "trans": [
+      "名. 轮廓，外形"
+    ]
+  },
+  {
+    "name": "la faille",
+    "trans": [
+      "名. 漏洞，破绽；（地质）断层"
+    ]
+  },
+  {
+    "name": "le labyrinthe",
+    "trans": [
+      "名. 迷宫"
+    ]
+  },
+  {
+    "name": "le noyau",
+    "trans": [
+      "名. 果核；核心（复数 -x）"
+    ]
+  },
+  {
+    "name": "les alentours",
+    "trans": [
+      "名. 周围地带，附近（阳性复数）"
+    ]
+  },
+  {
+    "name": "le craquement",
+    "trans": [
+      "名. 噼啪声，咔嚓声"
+    ]
+  },
+  {
+    "name": "la ressemblance",
+    "trans": [
+      "名. 相似，相像"
+    ]
+  },
+  {
+    "name": "l'intensité",
+    "trans": [
+      "名. 强度，激烈程度（阴性）"
+    ]
+  },
+  {
+    "name": "l'indication",
+    "trans": [
+      "名. （路牌、标记等给出的）标示，提示；说明（阴性）"
+    ]
+  },
+  {
+    "name": "la recommandation",
+    "trans": [
+      "名. （医生、专家等的）忠告，指导意见；推荐"
+    ]
+  },
+  {
+    "name": "la confirmation",
+    "trans": [
+      "名. 确认，证实"
+    ]
+  },
+  {
+    "name": "le rappel",
+    "trans": [
+      "名. 提醒；（疫苗）加强针；（演出）返场"
+    ]
+  },
+  {
+    "name": "le remerciement",
+    "trans": [
+      "名. 感谢，谢意（多用复数）"
+    ]
+  },
+  {
+    "name": "la conception",
+    "trans": [
+      "名. 设计；看法，观念；受孕"
+    ]
+  },
+  {
+    "name": "la nouveauté",
+    "trans": [
+      "名. 新事物，新品；新颖"
+    ]
+  },
+  {
+    "name": "la devise",
+    "trans": [
+      "名. 座右铭，格言；外币"
+    ]
+  },
+  {
+    "name": "relativement",
+    "trans": [
+      "副. 相对地，比较"
+    ]
+  },
+  {
+    "name": "glacial",
+    "trans": [
+      "形. 冰冷刺骨的；（态度）冷冰冰的"
+    ]
+  },
+  {
+    "name": "déraper",
+    "trans": [
+      "动. 打滑，侧滑；失控"
+    ]
+  },
+  {
+    "name": "la crampe",
+    "trans": [
+      "名. 抽筋，痉挛"
+    ]
+  },
+  {
+    "name": "le glacier",
+    "trans": [
+      "名. 冰川；冰淇淋店"
+    ]
+  },
+  {
+    "name": "grandiose",
+    "trans": [
+      "形. 宏伟的，壮丽的"
+    ]
+  },
+  {
+    "name": "bouillant",
+    "trans": [
+      "形. 沸腾的，烧开的"
+    ]
+  },
+  {
+    "name": "le raccourci",
+    "trans": [
+      "名. 近路，捷径；快捷方式"
+    ]
+  },
+  {
+    "name": "la vitamine",
+    "trans": [
+      "名. 维生素"
+    ]
+  },
+  {
+    "name": "manifestement",
+    "trans": [
+      "副. （根据事实判断）显然，毫无疑问"
+    ]
+  },
+  {
+    "name": "la provocation",
+    "trans": [
+      "名. 挑衅，激怒"
+    ]
+  },
+  {
+    "name": "l'impulsion",
+    "trans": [
+      "名. 冲动；推动力（阴性）"
+    ]
+  },
+  {
+    "name": "l'irruption",
+    "trans": [
+      "名. 闯入，突然出现（阴性）"
+    ]
+  },
+  {
+    "name": "le répit",
+    "trans": [
+      "名. 喘息的机会，间歇"
+    ]
+  },
+  {
+    "name": "le gâchis",
+    "trans": [
+      "名. 糟蹋，浪费；一团糟（复数同形）"
+    ]
+  },
+  {
+    "name": "la relève",
+    "trans": [
+      "名. 换班的人，接班人"
+    ]
+  },
+  {
+    "name": "la trentaine",
+    "trans": [
+      "名. 三十来个；三十来岁"
+    ]
+  },
+  {
+    "name": "inouï",
+    "trans": [
+      "形. 闻所未闻的，难以置信的"
+    ]
+  },
+  {
+    "name": "prodigieux",
+    "trans": [
+      "形. （书面）惊人的，奇迹般的（阳性单复数同形；阴性词尾 -se）"
+    ]
+  },
+  {
+    "name": "inoubliable",
+    "trans": [
+      "形. 难忘的"
+    ]
+  },
+  {
+    "name": "plaisant",
+    "trans": [
+      "形. 令人愉快的，宜人的"
+    ]
+  },
+  {
+    "name": "limpide",
+    "trans": [
+      "形. 清澈的；（解释）明白易懂的"
+    ]
+  },
+  {
+    "name": "gluant",
+    "trans": [
+      "形. 黏糊糊的"
+    ]
+  },
+  {
+    "name": "poussiéreux",
+    "trans": [
+      "形. 布满灰尘的"
+    ]
+  },
+  {
+    "name": "terne",
+    "trans": [
+      "形. （颜色、眼神）暗淡的；乏味的"
+    ]
+  },
+  {
+    "name": "lamentable",
+    "trans": [
+      "形. （表现、状况）极差的，可悲的"
+    ]
+  },
+  {
+    "name": "immonde",
+    "trans": [
+      "形. （食物等）难吃到极点的，令人作呕的；肮脏的"
+    ]
+  },
+  {
+    "name": "effroyable",
+    "trans": [
+      "形. 令人毛骨悚然的，极可怕的"
+    ]
+  },
+  {
+    "name": "inhumain",
+    "trans": [
+      "形. 不人道的，残酷的"
+    ]
+  },
+  {
+    "name": "malsain",
+    "trans": [
+      "形. 有害健康的；（气氛、好奇心）不健康的"
+    ]
+  },
+  {
+    "name": "embarrassant",
+    "trans": [
+      "形. 令人尴尬的，让人为难的"
+    ]
+  },
+  {
+    "name": "fatigant",
+    "trans": [
+      "形. 累人的；烦人的"
+    ]
+  },
+  {
+    "name": "risqué",
+    "trans": [
+      "形. 有风险的，冒险的"
+    ]
+  },
+  {
+    "name": "fondamental",
+    "trans": [
+      "形. 根本的，基本的（复数词尾 -aux）"
+    ]
+  },
+  {
+    "name": "radical",
+    "trans": [
+      "形. 彻底的，根本性的；激进的（复数词尾 -aux）"
+    ]
+  },
+  {
+    "name": "formel",
+    "trans": [
+      "形. 明确的，斩钉截铁的；正式的（阴性词尾 -le）"
+    ]
+  },
+  {
+    "name": "relatif",
+    "trans": [
+      "形. 相对的；有关的（+ à）"
+    ]
+  },
+  {
+    "name": "temporaire",
+    "trans": [
+      "形. 短期的，有期限的"
+    ]
+  },
+  {
+    "name": "imminent",
+    "trans": [
+      "形. 即将发生的，迫在眉睫的"
+    ]
+  },
+  {
+    "name": "antérieur",
+    "trans": [
+      "形. 先前的，更早的（+ à）；（位置）前部的"
+    ]
+  },
+  {
+    "name": "successif",
+    "trans": [
+      "形. 接连的，相继的（多用复数）"
+    ]
+  },
+  {
+    "name": "opposé",
+    "trans": [
+      "形. 相反的，对立的；反对的（+ à）"
+    ]
+  },
+  {
+    "name": "parallèle",
+    "trans": [
+      "形. 平行的；同时进行的"
+    ]
+  },
+  {
+    "name": "triple",
+    "trans": [
+      "形. 三倍的，三重的；名. 三倍（阳性）"
+    ]
+  },
+  {
+    "name": "visuel",
+    "trans": [
+      "形. 视觉的（阴性词尾 -le）"
+    ]
+  },
+  {
+    "name": "éloigné",
+    "trans": [
+      "形. 远的，偏远的；（亲戚）远房的"
+    ]
+  },
+  {
+    "name": "issu",
+    "trans": [
+      "形. 出身于，来自……的（+ de）"
+    ]
+  },
+  {
+    "name": "préférable",
+    "trans": [
+      "形. 更可取的，更好的"
+    ]
+  },
+  {
+    "name": "conjugal",
+    "trans": [
+      "形. 夫妻的，婚姻的（复数词尾 -aux）"
+    ]
+  },
+  {
+    "name": "irréel",
+    "trans": [
+      "形. 不真实的，虚幻的（阴性词尾 -le）"
+    ]
+  },
+  {
+    "name": "inclure",
+    "trans": [
+      "动. 包括，包含（不规则）"
+    ]
+  },
+  {
+    "name": "dissoudre",
+    "trans": [
+      "动. 使溶解；解散（不规则）"
+    ]
+  },
+  {
+    "name": "inverser",
+    "trans": [
+      "动. 颠倒，对调"
+    ]
+  },
+  {
+    "name": "ajuster",
+    "trans": [
+      "动. 调整（使合适）"
+    ]
+  },
+  {
+    "name": "déplier",
+    "trans": [
+      "动. 摊平，打开（折着的东西）"
+    ]
+  },
+  {
+    "name": "froisser",
+    "trans": [
+      "动. 弄皱；伤（某人）的感情"
+    ]
+  },
+  {
+    "name": "trouer",
+    "trans": [
+      "动. 弄破一个洞，戳穿"
+    ]
+  },
+  {
+    "name": "aplatir",
+    "trans": [
+      "动. 压扁，弄平"
+    ]
+  },
+  {
+    "name": "déformer",
+    "trans": [
+      "动. 使变形；歪曲（话语）"
+    ]
+  },
+  {
+    "name": "broyer",
+    "trans": [
+      "动. 磨碎，碾碎（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "transpercer",
+    "trans": [
+      "动. 刺穿；（雨、冷）穿透（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "sceller",
+    "trans": [
+      "动. 封住，密封；（协议）正式确定"
+    ]
+  },
+  {
+    "name": "empiler",
+    "trans": [
+      "动. 摞起来，堆叠"
+    ]
+  },
+  {
+    "name": "éparpiller",
+    "trans": [
+      "动. 撒得到处都是，弄散"
+    ]
+  },
+  {
+    "name": "resserrer",
+    "trans": [
+      "动. 收紧，拧紧；使更紧密"
+    ]
+  },
+  {
+    "name": "dégonfler",
+    "trans": [
+      "动. 给……放气；（自复）泄气，（口语）临阵退缩"
+    ]
+  },
+  {
+    "name": "débloquer",
+    "trans": [
+      "动. 解锁，疏通；拨出（款项）"
+    ]
+  },
+  {
+    "name": "rallumer",
+    "trans": [
+      "动. 重新点燃，再次打开（灯、电器）"
+    ]
+  },
+  {
+    "name": "submerger",
+    "trans": [
+      "动. （完全）淹没，没过；使应付不过来（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "imprégner",
+    "trans": [
+      "动. 浸透，渗入（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "puiser",
+    "trans": [
+      "动. 汲取（水、灵感、力量）"
+    ]
+  },
+  {
+    "name": "propager",
+    "trans": [
+      "动. 传播，散布；（自复）蔓延（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "prélever",
+    "trans": [
+      "动. 提取，扣（款）；采（样）（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "accroître",
+    "trans": [
+      "动. 增加，扩大（书面，不规则）"
+    ]
+  },
+  {
+    "name": "accentuer",
+    "trans": [
+      "动. 使更明显，加剧；重读"
+    ]
+  },
+  {
+    "name": "atténuer",
+    "trans": [
+      "动. 减弱，缓和（声音、影响等的强度）"
+    ]
+  },
+  {
+    "name": "adoucir",
+    "trans": [
+      "动. 使柔和，使软化；缓和"
+    ]
+  },
+  {
+    "name": "arrondir",
+    "trans": [
+      "动. 凑整，取整；使变圆"
+    ]
+  },
+  {
+    "name": "compenser",
+    "trans": [
+      "动. 弥补，抵消"
+    ]
+  },
+  {
+    "name": "surpasser",
+    "trans": [
+      "动. 超过，胜过"
+    ]
+  },
+  {
+    "name": "contracter",
+    "trans": [
+      "动. 绷紧（肌肉）；染上（疾病）；签订"
+    ]
+  },
+  {
+    "name": "contester",
+    "trans": [
+      "动. 质疑，提出异议"
+    ]
+  },
+  {
+    "name": "décliner",
+    "trans": [
+      "动. 婉拒；衰退，走下坡路"
+    ]
+  },
+  {
+    "name": "différer",
+    "trans": [
+      "动. 不同，有差异；推迟（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "conférer",
+    "trans": [
+      "动. （正式）授予，赋予（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "subsister",
+    "trans": [
+      "动. 继续存在，残留"
+    ]
+  },
+  {
+    "name": "dériver",
+    "trans": [
+      "动. 漂流，偏离航向；源于（+ de）"
+    ]
+  },
+  {
+    "name": "se borner",
+    "trans": [
+      "动. 仅限于，只做（+ à；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "s'abstenir",
+    "trans": [
+      "动. 避免，克制不做；弃权（+ de；不规则；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "s'absenter",
+    "trans": [
+      "动. 离开一会儿，缺席（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "s'affairer",
+    "trans": [
+      "动. 忙碌，忙活（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "se munir",
+    "trans": [
+      "动. （正式）带上，备好（+ de；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "doter",
+    "trans": [
+      "动. 配备，赋予（+ de）"
+    ]
+  },
+  {
+    "name": "dispenser",
+    "trans": [
+      "动. 免除（义务）（+ de）；给予（治疗、教学）"
+    ]
+  },
+  {
+    "name": "miner",
+    "trans": [
+      "动. （逐渐）侵蚀，折磨"
+    ]
+  },
+  {
+    "name": "dorer",
+    "trans": [
+      "动. （烹调）变金黄；镀金"
+    ]
+  },
+  {
+    "name": "reconduire",
+    "trans": [
+      "动. （较正式）送（客人）出门；延续，续签（不规则）"
+    ]
+  },
+  {
+    "name": "débiter",
+    "trans": [
+      "动. 从账户扣款；滔滔不绝地说（蠢话等）"
+    ]
+  },
+  {
+    "name": "caser",
+    "trans": [
+      "动. （口语）找地方放下，安放（进有限的空间）；（自复）成家"
+    ]
+  },
+  {
+    "name": "paumer",
+    "trans": [
+      "动. （口语）弄丢；（自复）迷路"
+    ]
+  },
+  {
+    "name": "reporter",
+    "trans": [
+      "动. 推迟，延期；转记（到别处）"
+    ]
+  },
+  {
+    "name": "expirer",
+    "trans": [
+      "动. 到期，失效；呼气"
+    ]
+  },
+  {
+    "name": "bénéficier",
+    "trans": [
+      "动. 享有，享受（+ de）"
+    ]
+  },
+  {
+    "name": "désespérément",
+    "trans": [
+      "副. 绝望地；拼命地，苦苦地"
+    ]
+  },
+  {
+    "name": "strictement",
+    "trans": [
+      "副. 严格地；绝对，完全"
+    ]
+  },
+  {
+    "name": "via",
+    "trans": [
+      "介. 经由；通过（某种渠道）"
+    ]
+  },
+  {
+    "name": "vis-à-vis de",
+    "trans": [
+      "短语. 面对（某人、某事）；与……相比；在……对面"
+    ]
+  },
+  {
+    "name": "au fur et à mesure",
+    "trans": [
+      "短语. 随着进展逐步地，边做边（+ de）"
+    ]
+  },
+  {
+    "name": "de surcroît",
+    "trans": [
+      "短语. （书面）而且，加之"
+    ]
+  },
+  {
+    "name": "de biais",
+    "trans": [
+      "短语. 斜着，侧着；拐弯抹角地"
+    ]
+  },
+  {
+    "name": "audacieux",
+    "trans": [
+      "形. 大胆的，敢冒险的"
+    ]
+  },
+  {
+    "name": "enthousiaste",
+    "trans": [
+      "形. 热情高涨的，兴致勃勃的"
+    ]
+  },
+  {
+    "name": "spontané",
+    "trans": [
+      "形. 自然流露的，率性的；自发的"
+    ]
+  },
+  {
+    "name": "hypocrite",
+    "trans": [
+      "形. 虚伪的；名. 伪君子（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "exigeant",
+    "trans": [
+      "形. 要求高的，苛求的"
+    ]
+  },
+  {
+    "name": "compréhensif",
+    "trans": [
+      "形. 体谅人的，善解人意的（阴性词尾 -ve）"
+    ]
+  },
+  {
+    "name": "irresponsable",
+    "trans": [
+      "形. 不负责任的"
+    ]
+  },
+  {
+    "name": "arrogant",
+    "trans": [
+      "形. 傲慢的，盛气凌人的"
+    ]
+  },
+  {
+    "name": "cynique",
+    "trans": [
+      "形. 玩世不恭的，愤世嫉俗的"
+    ]
+  },
+  {
+    "name": "maniaque",
+    "trans": [
+      "形. 有洁癖的，过分讲究的；名. 有怪癖的人（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "gourmand",
+    "trans": [
+      "形. 贪吃的，爱吃美食的"
+    ]
+  },
+  {
+    "name": "réservé",
+    "trans": [
+      "形. 内向寡言的，矜持的；预订的"
+    ]
+  },
+  {
+    "name": "distant",
+    "trans": [
+      "形. （态度）冷淡的，疏远的；远的"
+    ]
+  },
+  {
+    "name": "décidé",
+    "trans": [
+      "形. （语气、步子）坚定的，果断的；已决定的"
+    ]
+  },
+  {
+    "name": "dévoué",
+    "trans": [
+      "形. 尽心尽力的，忠诚的"
+    ]
+  },
+  {
+    "name": "indulgent",
+    "trans": [
+      "形. 宽容的，不苛责的"
+    ]
+  },
+  {
+    "name": "vigilant",
+    "trans": [
+      "形. 警惕的，警觉的"
+    ]
+  },
+  {
+    "name": "imprudent",
+    "trans": [
+      "形. 不谨慎的，冒失的"
+    ]
+  },
+  {
+    "name": "ignorant",
+    "trans": [
+      "形. 无知的，不了解的"
+    ]
+  },
+  {
+    "name": "la timidité",
+    "trans": [
+      "名. 腼腆，害羞"
+    ]
+  },
+  {
+    "name": "l'hypocrisie",
+    "trans": [
+      "名. 虚伪（阴性）"
+    ]
+  },
+  {
+    "name": "l'insolence",
+    "trans": [
+      "名. 无礼，放肆（阴性）"
+    ]
+  },
+  {
+    "name": "l'obstination",
+    "trans": [
+      "名. 固执；锲而不舍（阴性）"
+    ]
+  },
+  {
+    "name": "la fermeté",
+    "trans": [
+      "名. 坚决，坚定；强硬"
+    ]
+  },
+  {
+    "name": "la légèreté",
+    "trans": [
+      "名. 轻，轻盈；轻率"
+    ]
+  },
+  {
+    "name": "l'habileté",
+    "trans": [
+      "名. 灵巧，娴熟（阴性）"
+    ]
+  },
+  {
+    "name": "la lucidité",
+    "trans": [
+      "名. 清醒，头脑清楚"
+    ]
+  },
+  {
+    "name": "le désarroi",
+    "trans": [
+      "名. 茫然无措，慌乱"
+    ]
+  },
+  {
+    "name": "l'anxiété",
+    "trans": [
+      "名. 焦虑（阴性）"
+    ]
+  },
+  {
+    "name": "la frayeur",
+    "trans": [
+      "名. （突然的）惊吓，恐惧"
+    ]
+  },
+  {
+    "name": "la ferveur",
+    "trans": [
+      "名. （宗教、感情上的）狂热，虔诚"
+    ]
+  },
+  {
+    "name": "le réconfort",
+    "trans": [
+      "名. （给人力量的）温暖，鼓励"
+    ]
+  },
+  {
+    "name": "la torpeur",
+    "trans": [
+      "名. 昏昏沉沉，迟钝"
+    ]
+  },
+  {
+    "name": "perplexe",
+    "trans": [
+      "形. 困惑的，拿不定主意的"
+    ]
+  },
+  {
+    "name": "mécontent",
+    "trans": [
+      "形. 不满的，不高兴的"
+    ]
+  },
+  {
+    "name": "troublé",
+    "trans": [
+      "形. 心绪不宁的，慌乱的"
+    ]
+  },
+  {
+    "name": "troublant",
+    "trans": [
+      "形. 令人不安的，蹊跷的"
+    ]
+  },
+  {
+    "name": "humiliant",
+    "trans": [
+      "形. 丢脸的，使人屈辱的"
+    ]
+  },
+  {
+    "name": "attirant",
+    "trans": [
+      "形. 有吸引力的，迷人的"
+    ]
+  },
+  {
+    "name": "s'impatienter",
+    "trans": [
+      "动. 不耐烦，焦急（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "se lamenter",
+    "trans": [
+      "动. 哀叹，诉苦（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "stresser",
+    "trans": [
+      "动. 使紧张，给人压力；感到紧张（口语）"
+    ]
+  },
+  {
+    "name": "appréhender",
+    "trans": [
+      "动. 担心，害怕（将发生的事）；逮捕"
+    ]
+  },
+  {
+    "name": "divertir",
+    "trans": [
+      "动. 使开心，给人解闷"
+    ]
+  },
+  {
+    "name": "taquiner",
+    "trans": [
+      "动. 逗弄，开玩笑"
+    ]
+  },
+  {
+    "name": "dédaigner",
+    "trans": [
+      "动. （书面）不屑，对……不屑一顾"
+    ]
+  },
+  {
+    "name": "réprimer",
+    "trans": [
+      "动. 忍住，克制；镇压"
+    ]
+  },
+  {
+    "name": "se méprendre",
+    "trans": [
+      "动. （书面）弄错，误会（+ sur；不规则；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "persécuter",
+    "trans": [
+      "动. 迫害；纠缠，不断骚扰"
+    ]
+  },
+  {
+    "name": "pâlir",
+    "trans": [
+      "动. 脸色变白；褪色"
+    ]
+  },
+  {
+    "name": "froncer",
+    "trans": [
+      "动. 皱（眉）（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "tressaillir",
+    "trans": [
+      "动. （因惊吓、激动）浑身一颤（不规则）"
+    ]
+  },
+  {
+    "name": "suffoquer",
+    "trans": [
+      "动. 透不过气，窒息"
+    ]
+  },
+  {
+    "name": "broncher",
+    "trans": [
+      "动. 吭声，有反应（多用于否定）"
+    ]
+  },
+  {
+    "name": "trotter",
+    "trans": [
+      "动. 小跑；（念头等）萦绕"
+    ]
+  },
+  {
+    "name": "tituber",
+    "trans": [
+      "动. 踉踉跄跄地走"
+    ]
+  },
+  {
+    "name": "vaciller",
+    "trans": [
+      "动. 摇晃，站不稳；（火光）摇曳"
+    ]
+  },
+  {
+    "name": "dégringoler",
+    "trans": [
+      "动. （口语）滚落，跌下；猛跌"
+    ]
+  },
+  {
+    "name": "enjamber",
+    "trans": [
+      "动. 跨过，迈过"
+    ]
+  },
+  {
+    "name": "tournoyer",
+    "trans": [
+      "动. 盘旋，打转（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "se blottir",
+    "trans": [
+      "动. 蜷缩，依偎（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "se vautrer",
+    "trans": [
+      "动. （懒散地）瘫坐，瘫躺（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "s'affaler",
+    "trans": [
+      "动. （筋疲力尽地）倒在……上（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "se cramponner",
+    "trans": [
+      "动. 死死抱住，攀住不放（+ à；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "se frayer",
+    "trans": [
+      "动. （在人群、障碍中）开出（一条路）（变位时拼写有变化；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "s'assoupir",
+    "trans": [
+      "动. 打盹，昏昏睡去（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "se recoucher",
+    "trans": [
+      "动. 重新躺下睡觉（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "palper",
+    "trans": [
+      "动. （用手）触摸，按压检查"
+    ]
+  },
+  {
+    "name": "griffer",
+    "trans": [
+      "动. 抓伤，用爪子抓"
+    ]
+  },
+  {
+    "name": "gicler",
+    "trans": [
+      "动. （液体一下子）溅出，溅射"
+    ]
+  },
+  {
+    "name": "enfler",
+    "trans": [
+      "动. 肿起来；增大"
+    ]
+  },
+  {
+    "name": "la poussée",
+    "trans": [
+      "名. 推，推力；突然上涨"
+    ]
+  },
+  {
+    "name": "le câlin",
+    "trans": [
+      "名. 搂抱，拥抱（表示亲昵）"
+    ]
+  },
+  {
+    "name": "la bise",
+    "trans": [
+      "名. 贴面吻"
+    ]
+  },
+  {
+    "name": "l'insomnie",
+    "trans": [
+      "名. 失眠（阴性）"
+    ]
+  },
+  {
+    "name": "l'orgue",
+    "trans": [
+      "名. 管风琴（阳性；复数多作阴性）"
+    ]
+  },
+  {
+    "name": "la rigolade",
+    "trans": [
+      "名. （口语）说笑，嬉闹"
+    ]
+  },
+  {
+    "name": "marmonner",
+    "trans": [
+      "动. 嘟囔，含糊地低声说"
+    ]
+  },
+  {
+    "name": "le juron",
+    "trans": [
+      "名. 骂人话，粗话"
+    ]
+  },
+  {
+    "name": "la résurrection",
+    "trans": [
+      "名. 复活"
+    ]
+  },
+  {
+    "name": "le tic",
+    "trans": [
+      "名. （不自觉的）小动作，抽动；习惯"
+    ]
+  },
+  {
+    "name": "contagieux",
+    "trans": [
+      "形. 传染的，会传染的（阴性词尾 -se；阳性复数同形）"
+    ]
+  },
+  {
+    "name": "le nombril",
+    "trans": [
+      "名. 肚脐"
+    ]
+  },
+  {
+    "name": "l'accouchement",
+    "trans": [
+      "名. 分娩（阳性）"
+    ]
+  },
+  {
+    "name": "le traumatisme",
+    "trans": [
+      "名. 心理创伤；外伤"
+    ]
+  },
+  {
+    "name": "le somnifère",
+    "trans": [
+      "名. 安眠药"
+    ]
+  },
+  {
+    "name": "la greffe",
+    "trans": [
+      "名. （器官）移植；嫁接"
+    ]
+  },
+  {
+    "name": "l'hygiène",
+    "trans": [
+      "名. 卫生（阴性）"
+    ]
+  },
+  {
+    "name": "l'interlocuteur",
+    "trans": [
+      "名. 交谈对象，对话者（阳性，阴性词尾 -trice）"
+    ]
+  },
+  {
+    "name": "articuler",
+    "trans": [
+      "动. 吐字清楚，清楚地发音"
+    ]
+  },
+  {
+    "name": "acquiescer",
+    "trans": [
+      "动. （书面）点头同意，应允（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "illustrer",
+    "trans": [
+      "动. 说明，阐明；给……配插图"
+    ]
+  },
+  {
+    "name": "rectifier",
+    "trans": [
+      "动. 纠正，改正"
+    ]
+  },
+  {
+    "name": "le bavardage",
+    "trans": [
+      "名. 闲聊，聊天"
+    ]
+  },
+  {
+    "name": "le ragot",
+    "trans": [
+      "名. 闲言碎语，流言（口语，多用复数）"
+    ]
+  },
+  {
+    "name": "l'anecdote",
+    "trans": [
+      "名. 趣闻，小故事（阴性）"
+    ]
+  },
+  {
+    "name": "le proverbe",
+    "trans": [
+      "名. 谚语"
+    ]
+  },
+  {
+    "name": "la fable",
+    "trans": [
+      "名. 寓言；瞎编的故事"
+    ]
+  },
+  {
+    "name": "la bribe",
+    "trans": [
+      "名. （谈话等的）只言片语，零星片段（多用复数）"
+    ]
+  },
+  {
+    "name": "la tournure",
+    "trans": [
+      "名. 说法，措辞；（事情的）趋势"
+    ]
+  },
+  {
+    "name": "la syllabe",
+    "trans": [
+      "名. 音节"
+    ]
+  },
+  {
+    "name": "la virgule",
+    "trans": [
+      "名. 逗号；小数点"
+    ]
+  },
+  {
+    "name": "l'initiale",
+    "trans": [
+      "名. （姓名、单词的）首字母（阴性）"
+    ]
+  },
+  {
+    "name": "la mention",
+    "trans": [
+      "名. 提及；注明；（考试的）评语等级"
+    ]
+  },
+  {
+    "name": "l'éloge",
+    "trans": [
+      "名. 赞扬，称颂（阳性）"
+    ]
+  },
+  {
+    "name": "l'approbation",
+    "trans": [
+      "名. 赞成，批准（阴性）"
+    ]
+  },
+  {
+    "name": "l'insistance",
+    "trans": [
+      "名. 坚持，执意（阴性）"
+    ]
+  },
+  {
+    "name": "la contradiction",
+    "trans": [
+      "名. 矛盾；反驳"
+    ]
+  },
+  {
+    "name": "la distinction",
+    "trans": [
+      "名. 区分，区别；荣誉；高雅"
+    ]
+  },
+  {
+    "name": "la supposition",
+    "trans": [
+      "名. 推测，假设"
+    ]
+  },
+  {
+    "name": "l'entrevue",
+    "trans": [
+      "名. （正式的）会面，会谈（阴性）"
+    ]
+  },
+  {
+    "name": "à mi-voix",
+    "trans": [
+      "短语. 小声地，压低嗓子"
+    ]
+  },
+  {
+    "name": "poliment",
+    "trans": [
+      "副. 有礼貌地，客气地"
+    ]
+  },
+  {
+    "name": "le grondement",
+    "trans": [
+      "名. 轰鸣声，隆隆声；低吼"
+    ]
+  },
+  {
+    "name": "le claquement",
+    "trans": [
+      "名. 啪的一声，砰的一声"
+    ]
+  },
+  {
+    "name": "le tumulte",
+    "trans": [
+      "名. 喧哗，骚动"
+    ]
+  },
+  {
+    "name": "l'entourage",
+    "trans": [
+      "名. 身边的人，亲友圈（阳性）"
+    ]
+  },
+  {
+    "name": "la marraine",
+    "trans": [
+      "名. 教母"
+    ]
+  },
+  {
+    "name": "le papi",
+    "trans": [
+      "名. （口语）爷爷，外公"
+    ]
+  },
+  {
+    "name": "la nounou",
+    "trans": [
+      "名. （口语）保姆，托儿阿姨"
+    ]
+  },
+  {
+    "name": "l'orphelinat",
+    "trans": [
+      "名. 孤儿院（阳性）"
+    ]
+  },
+  {
+    "name": "la fraternité",
+    "trans": [
+      "名. 手足之情，情同手足；博爱"
+    ]
+  },
+  {
+    "name": "fraternel",
+    "trans": [
+      "形. 兄弟般的，手足的（阴性 -le）"
+    ]
+  },
+  {
+    "name": "le diplomate",
+    "trans": [
+      "名. 外交官（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "le rédacteur",
+    "trans": [
+      "名. 编辑，撰稿人（阴性词尾 -trice）"
+    ]
+  },
+  {
+    "name": "l'administrateur",
+    "trans": [
+      "名. 管理者；董事（阳性，阴性词尾 -trice）"
+    ]
+  },
+  {
+    "name": "le caissier",
+    "trans": [
+      "名. 收银员（阴性词尾 -ère）"
+    ]
+  },
+  {
+    "name": "l'artisan",
+    "trans": [
+      "名. 手工艺人，工匠（阳性，阴性 -e）"
+    ]
+  },
+  {
+    "name": "le fleuriste",
+    "trans": [
+      "名. 花店老板，卖花人（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "l'épicier",
+    "trans": [
+      "名. 食品杂货店老板（阳性，阴性词尾 -ère）"
+    ]
+  },
+  {
+    "name": "le plombier",
+    "trans": [
+      "名. 水管工"
+    ]
+  },
+  {
+    "name": "le maçon",
+    "trans": [
+      "名. 泥瓦工（阴性 -ne）"
+    ]
+  },
+  {
+    "name": "le pharmacien",
+    "trans": [
+      "名. 药剂师（阴性 -ne）"
+    ]
+  },
+  {
+    "name": "le sculpteur",
+    "trans": [
+      "名. 雕塑家（阴性词尾 -trice）"
+    ]
+  },
+  {
+    "name": "l'astronaute",
+    "trans": [
+      "名. 宇航员（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "l'athlète",
+    "trans": [
+      "名. 运动员（多指田径）（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "le moniteur",
+    "trans": [
+      "名. （教滑雪、开车等的）教练员；显示器（阴性词尾 -trice）"
+    ]
+  },
+  {
+    "name": "le routier",
+    "trans": [
+      "名. 长途卡车司机；公路旁的小餐馆"
+    ]
+  },
+  {
+    "name": "le motard",
+    "trans": [
+      "名. 摩托车手；骑摩托的警察（阴性 -e）"
+    ]
+  },
+  {
+    "name": "le chômeur",
+    "trans": [
+      "名. 失业者（阴性词尾 -se）"
+    ]
+  },
+  {
+    "name": "le débutant",
+    "trans": [
+      "名. 初学者，新手（阴性 -e）"
+    ]
+  },
+  {
+    "name": "l'habitué",
+    "trans": [
+      "名. 常客，熟客（阳性，阴性 -e）"
+    ]
+  },
+  {
+    "name": "le perdant",
+    "trans": [
+      "名. 输家，失败者（阴性 -e）"
+    ]
+  },
+  {
+    "name": "l'imposteur",
+    "trans": [
+      "名. 冒名顶替者，骗子（阳性）"
+    ]
+  },
+  {
+    "name": "l'intrus",
+    "trans": [
+      "名. 不速之客，闯入者（阳性，单复数同形；阴性 -e）"
+    ]
+  },
+  {
+    "name": "l'intermédiaire",
+    "trans": [
+      "名. 中间人；中介（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "le croyant",
+    "trans": [
+      "名. 信徒，信教的人（阴性 -e）"
+    ]
+  },
+  {
+    "name": "homosexuel",
+    "trans": [
+      "形. （正式说法，男女都可以）同性恋的，同性的；名. 同性恋者（阳性，阴性 -le）"
+    ]
+  },
+  {
+    "name": "raciste",
+    "trans": [
+      "形. 种族歧视的；名. 种族主义者（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "frisé",
+    "trans": [
+      "形. 卷发的，（头发）卷曲的"
+    ]
+  },
+  {
+    "name": "frêle",
+    "trans": [
+      "形. 瘦弱的，单薄的"
+    ]
+  },
+  {
+    "name": "vigoureux",
+    "trans": [
+      "形. 强健有力的，精力充沛的"
+    ]
+  },
+  {
+    "name": "vêtu",
+    "trans": [
+      "形. 穿着……的（+ de）"
+    ]
+  },
+  {
+    "name": "hideux",
+    "trans": [
+      "形. 奇丑的，丑得吓人的"
+    ]
+  },
+  {
+    "name": "crasseux",
+    "trans": [
+      "形. 肮脏的，满是污垢的"
+    ]
+  },
+  {
+    "name": "trempé",
+    "trans": [
+      "形. 湿透的"
+    ]
+  },
+  {
+    "name": "le trafiquant",
+    "trans": [
+      "名. 走私贩，非法贩卖者（阴性 -e）"
+    ]
+  },
+  {
+    "name": "le ravisseur",
+    "trans": [
+      "名. 绑匪，绑架者（阴性词尾 -se）"
+    ]
+  },
+  {
+    "name": "le fugitif",
+    "trans": [
+      "名. 逃犯，在逃者（阴性词尾 -ve）"
+    ]
+  },
+  {
+    "name": "le mouchard",
+    "trans": [
+      "名. （口语）告密者；监控装置（阴性 -e）"
+    ]
+  },
+  {
+    "name": "la fraude",
+    "trans": [
+      "名. 舞弊，欺诈"
+    ]
+  },
+  {
+    "name": "la conspiration",
+    "trans": [
+      "名. （推翻掌权者的）密谋，谋反"
+    ]
+  },
+  {
+    "name": "l'embuscade",
+    "trans": [
+      "名. 埋伏，伏击（阴性）"
+    ]
+  },
+  {
+    "name": "la fugue",
+    "trans": [
+      "名. 离家出走（多指青少年）；赋格曲"
+    ]
+  },
+  {
+    "name": "le sursis",
+    "trans": [
+      "名. 缓刑；缓期（单复数同形）"
+    ]
+  },
+  {
+    "name": "cambrioler",
+    "trans": [
+      "动. 入室盗窃，撬窃"
+    ]
+  },
+  {
+    "name": "dévaliser",
+    "trans": [
+      "动. 洗劫，偷光；（顾客）抢购一空"
+    ]
+  },
+  {
+    "name": "arnaquer",
+    "trans": [
+      "动. （口语）坑骗，宰（客）"
+    ]
+  },
+  {
+    "name": "saboter",
+    "trans": [
+      "动. 蓄意破坏，搞砸"
+    ]
+  },
+  {
+    "name": "saccager",
+    "trans": [
+      "动. 砸毁，洗劫破坏（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "incendier",
+    "trans": [
+      "动. 放火烧，烧毁"
+    ]
+  },
+  {
+    "name": "ligoter",
+    "trans": [
+      "动. 捆绑（人）"
+    ]
+  },
+  {
+    "name": "pourchasser",
+    "trans": [
+      "动. 紧追，追捕"
+    ]
+  },
+  {
+    "name": "fouiner",
+    "trans": [
+      "动. （口语）到处打探，乱翻"
+    ]
+  },
+  {
+    "name": "enfreindre",
+    "trans": [
+      "动. 违反，触犯（规则）（不规则）"
+    ]
+  },
+  {
+    "name": "confisquer",
+    "trans": [
+      "动. 没收"
+    ]
+  },
+  {
+    "name": "corrompre",
+    "trans": [
+      "动. 收买，贿赂；使堕落（不规则）"
+    ]
+  },
+  {
+    "name": "neutraliser",
+    "trans": [
+      "动. 使失去作用，制服"
+    ]
+  },
+  {
+    "name": "le parlement",
+    "trans": [
+      "名. 议会，国会"
+    ]
+  },
+  {
+    "name": "l'élu",
+    "trans": [
+      "名. 当选者，民选代表（阳性，阴性 -e）"
+    ]
+  },
+  {
+    "name": "la préfecture",
+    "trans": [
+      "名. 省政府（办居留的机关）"
+    ]
+  },
+  {
+    "name": "la présidence",
+    "trans": [
+      "名. 主席（总统）职位；任期"
+    ]
+  },
+  {
+    "name": "la tribune",
+    "trans": [
+      "名. 讲台；看台；（报刊）论坛"
+    ]
+  },
+  {
+    "name": "le tract",
+    "trans": [
+      "名. 传单"
+    ]
+  },
+  {
+    "name": "le meeting",
+    "trans": [
+      "名. （政党、竞选的）大会"
+    ]
+  },
+  {
+    "name": "la contribution",
+    "trans": [
+      "名. 贡献；分摊的钱"
+    ]
+  },
+  {
+    "name": "la hiérarchie",
+    "trans": [
+      "名. 等级制度；上级（总称）"
+    ]
+  },
+  {
+    "name": "l'entente",
+    "trans": [
+      "名. 融洽相处；协议（阴性）"
+    ]
+  },
+  {
+    "name": "l'évacuation",
+    "trans": [
+      "名. 疏散，撤离（阴性）"
+    ]
+  },
+  {
+    "name": "la famine",
+    "trans": [
+      "名. 饥荒"
+    ]
+  },
+  {
+    "name": "le fléau",
+    "trans": [
+      "名. 灾害，祸患（复数词尾 -x）"
+    ]
+  },
+  {
+    "name": "abolir",
+    "trans": [
+      "动. 废除，取消（法律、制度）"
+    ]
+  },
+  {
+    "name": "promouvoir",
+    "trans": [
+      "动. 推广，促进；提升（职位）（不规则）"
+    ]
+  },
+  {
+    "name": "sécuriser",
+    "trans": [
+      "动. 使安全，加强防护；使安心"
+    ]
+  },
+  {
+    "name": "rattacher",
+    "trans": [
+      "动. 使归属，与……相连（+ à）；重新系上"
+    ]
+  },
+  {
+    "name": "assigner",
+    "trans": [
+      "动. 指派，指定；传唤（到庭）"
+    ]
+  },
+  {
+    "name": "initier",
+    "trans": [
+      "动. 使入门，教……基础（+ à）；发起"
+    ]
+  },
+  {
+    "name": "le tirage",
+    "trans": [
+      "名. 抽奖，抽签；（书报）印数"
+    ]
+  },
+  {
+    "name": "l'exploitation",
+    "trans": [
+      "名. 开发，经营；剥削（阴性）"
+    ]
+  },
+  {
+    "name": "la fabrication",
+    "trans": [
+      "名. 制造，生产"
+    ]
+  },
+  {
+    "name": "la gamme",
+    "trans": [
+      "名. （产品）系列；音阶"
+    ]
+  },
+  {
+    "name": "l'enchère",
+    "trans": [
+      "名. 拍卖（阴性，多用复数）；（拍卖中的）出价"
+    ]
+  },
+  {
+    "name": "l'inventaire",
+    "trans": [
+      "名. 清点，盘货；清单（阳性）"
+    ]
+  },
+  {
+    "name": "la norme",
+    "trans": [
+      "名. 标准，规范"
+    ]
+  },
+  {
+    "name": "le compteur",
+    "trans": [
+      "名. 计价器；仪表"
+    ]
+  },
+  {
+    "name": "le relevé",
+    "trans": [
+      "名. 抄表读数；清单，明细"
+    ]
+  },
+  {
+    "name": "le découvert",
+    "trans": [
+      "名. 透支"
+    ]
+  },
+  {
+    "name": "le fournisseur",
+    "trans": [
+      "名. 供应商，供电（气、网）公司"
+    ]
+  },
+  {
+    "name": "la mutation",
+    "trans": [
+      "名. （工作）调动；突变"
+    ]
+  },
+  {
+    "name": "licencier",
+    "trans": [
+      "动. 解雇，裁（员）"
+    ]
+  },
+  {
+    "name": "brut",
+    "trans": [
+      "形. （工资）税前的，扣社保前的；未加工的"
+    ]
+  },
+  {
+    "name": "la paperasse",
+    "trans": [
+      "名. （口语，令人厌烦的）文书，各种表格"
+    ]
+  },
+  {
+    "name": "la statistique",
+    "trans": [
+      "名. 统计数据；统计学"
+    ]
+  },
+  {
+    "name": "l'orientation",
+    "trans": [
+      "名. 方向，朝向；（升学、职业）选择（阴性）"
+    ]
+  },
+  {
+    "name": "l'apprentissage",
+    "trans": [
+      "名. 学习（过程）；学徒期（阳性）"
+    ]
+  },
+  {
+    "name": "la maîtrise",
+    "trans": [
+      "名. 掌握，精通"
+    ]
+  },
+  {
+    "name": "le potentiel",
+    "trans": [
+      "名. 潜力，潜能"
+    ]
+  },
+  {
+    "name": "le cartable",
+    "trans": [
+      "名. （小学生的）书包"
+    ]
+  },
+  {
+    "name": "redoubler",
+    "trans": [
+      "动. 留级；加倍（+ de）"
+    ]
+  },
+  {
+    "name": "la sécheresse",
+    "trans": [
+      "名. 干旱；干燥"
+    ]
+  },
+  {
+    "name": "la rosée",
+    "trans": [
+      "名. 露水"
+    ]
+  },
+  {
+    "name": "l'averse",
+    "trans": [
+      "名. 阵雨（阴性）"
+    ]
+  },
+  {
+    "name": "le flocon",
+    "trans": [
+      "名. 雪花，小片"
+    ]
+  },
+  {
+    "name": "le gel",
+    "trans": [
+      "名. 霜冻，结冰；凝胶"
+    ]
+  },
+  {
+    "name": "la gelée",
+    "trans": [
+      "名. 果冻，肉冻；霜冻"
+    ]
+  },
+  {
+    "name": "le remous",
+    "trans": [
+      "名. 漩涡，涡流；（引起的）风波（单复数同形）"
+    ]
+  },
+  {
+    "name": "l'ascension",
+    "trans": [
+      "名. 登山，攀登；上升（阴性）"
+    ]
+  },
+  {
+    "name": "la parcelle",
+    "trans": [
+      "名. 一小块（土地）；一点点"
+    ]
+  },
+  {
+    "name": "l'olivier",
+    "trans": [
+      "名. 橄榄树（阳性）"
+    ]
+  },
+  {
+    "name": "l'écorce",
+    "trans": [
+      "名. 树皮；（橙子等的）厚皮（阴性）"
+    ]
+  },
+  {
+    "name": "le pétale",
+    "trans": [
+      "名. 花瓣"
+    ]
+  },
+  {
+    "name": "la grappe",
+    "trans": [
+      "名. （葡萄等的）一串"
+    ]
+  },
+  {
+    "name": "le chiot",
+    "trans": [
+      "名. 小狗，幼犬"
+    ]
+  },
+  {
+    "name": "le chaton",
+    "trans": [
+      "名. 小猫，幼猫"
+    ]
+  },
+  {
+    "name": "le lièvre",
+    "trans": [
+      "名. 野兔"
+    ]
+  },
+  {
+    "name": "le gorille",
+    "trans": [
+      "名. 大猩猩；（口语）保镖"
+    ]
+  },
+  {
+    "name": "le faucon",
+    "trans": [
+      "名. 隼，猎鹰"
+    ]
+  },
+  {
+    "name": "le vautour",
+    "trans": [
+      "名. 秃鹫；贪婪的人"
+    ]
+  },
+  {
+    "name": "la limace",
+    "trans": [
+      "名. 蛞蝓，鼻涕虫"
+    ]
+  },
+  {
+    "name": "la truite",
+    "trans": [
+      "名. 鳟鱼"
+    ]
+  },
+  {
+    "name": "le museau",
+    "trans": [
+      "名. （狗、猫等的）口鼻部，嘴脸（复数词尾 -x）"
+    ]
+  },
+  {
+    "name": "le coquillage",
+    "trans": [
+      "名. 贝壳；贝类"
+    ]
+  },
+  {
+    "name": "la braise",
+    "trans": [
+      "名. 炭火，余烬"
+    ]
+  },
+  {
+    "name": "ravager",
+    "trans": [
+      "动. 毁坏，使成废墟（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "mûrir",
+    "trans": [
+      "动. 成熟；使成熟"
+    ]
+  },
+  {
+    "name": "scintiller",
+    "trans": [
+      "动. （星星、宝石）闪烁"
+    ]
+  },
+  {
+    "name": "rayonner",
+    "trans": [
+      "动. 容光焕发；放射光芒"
+    ]
+  },
+  {
+    "name": "onduler",
+    "trans": [
+      "动. 起伏，波动；（头发）呈波浪形"
+    ]
+  },
+  {
+    "name": "s'assombrir",
+    "trans": [
+      "动. 变暗，阴沉下来（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "noircir",
+    "trans": [
+      "动. 变黑；弄黑，涂黑"
+    ]
+  },
+  {
+    "name": "éblouissant",
+    "trans": [
+      "形. （光线）刺眼的，晃眼的；极出色的"
+    ]
+  },
+  {
+    "name": "dense",
+    "trans": [
+      "形. 茂密的，浓密的；密集的"
+    ]
+  },
+  {
+    "name": "l'huître",
+    "trans": [
+      "名. 牡蛎，生蚝（阴性）"
+    ]
+  },
+  {
+    "name": "le thon",
+    "trans": [
+      "名. 金枪鱼"
+    ]
+  },
+  {
+    "name": "la sardine",
+    "trans": [
+      "名. 沙丁鱼"
+    ]
+  },
+  {
+    "name": "le poivre",
+    "trans": [
+      "名. 胡椒"
+    ]
+  },
+  {
+    "name": "le piment",
+    "trans": [
+      "名. 辣椒"
+    ]
+  },
+  {
+    "name": "les chips",
+    "trans": [
+      "名. 薯片（阴性复数）"
+    ]
+  },
+  {
+    "name": "le pépin",
+    "trans": [
+      "名. （水果的）籽；（口语）麻烦"
+    ]
+  },
+  {
+    "name": "l'ancre",
+    "trans": [
+      "名. 锚（阴性）"
+    ]
+  },
+  {
+    "name": "le festin",
+    "trans": [
+      "名. 盛宴，大餐"
+    ]
+  },
+  {
+    "name": "le banquet",
+    "trans": [
+      "名. 宴会，筵席"
+    ]
+  },
+  {
+    "name": "l'alimentation",
+    "trans": [
+      "名. 饮食；食品；供应（阴性）"
+    ]
+  },
+  {
+    "name": "fumé",
+    "trans": [
+      "形. 烟熏的"
+    ]
+  },
+  {
+    "name": "la portion",
+    "trans": [
+      "名. （食物的）一份"
+    ]
+  },
+  {
+    "name": "éplucher",
+    "trans": [
+      "动. 削皮，剥皮"
+    ]
+  },
+  {
+    "name": "le bocal",
+    "trans": [
+      "名. 广口玻璃瓶，密封罐（复数词尾 -aux）"
+    ]
+  },
+  {
+    "name": "la gamelle",
+    "trans": [
+      "名. 饭盒；（猫狗的）食盆"
+    ]
+  },
+  {
+    "name": "l'emballage",
+    "trans": [
+      "名. 包装（阳性）"
+    ]
+  },
+  {
+    "name": "le sachet",
+    "trans": [
+      "名. （药粉等的）小袋，小包"
+    ]
+  },
+  {
+    "name": "la capsule",
+    "trans": [
+      "名. （咖啡、药的）胶囊；瓶盖；太空舱"
+    ]
+  },
+  {
+    "name": "l'accessoire",
+    "trans": [
+      "名. 配件，配饰；道具（阳性）"
+    ]
+  },
+  {
+    "name": "le chemisier",
+    "trans": [
+      "名. 女式衬衫"
+    ]
+  },
+  {
+    "name": "le sous-vêtement",
+    "trans": [
+      "名. 内衣（裤）"
+    ]
+  },
+  {
+    "name": "la lingerie",
+    "trans": [
+      "名. 女式内衣"
+    ]
+  },
+  {
+    "name": "l'imperméable",
+    "trans": [
+      "名. 雨衣（阳性）；形. 防水的"
+    ]
+  },
+  {
+    "name": "la braguette",
+    "trans": [
+      "名. （裤子的）前裆拉链，门襟"
+    ]
+  },
+  {
+    "name": "le tricot",
+    "trans": [
+      "名. 编织，毛线活；针织衫"
+    ]
+  },
+  {
+    "name": "la frange",
+    "trans": [
+      "名. 刘海；边缘部分"
+    ]
+  },
+  {
+    "name": "tisser",
+    "trans": [
+      "动. （用织布机）织布，编；建立（关系）"
+    ]
+  },
+  {
+    "name": "recoudre",
+    "trans": [
+      "动. 重新缝上，缝补；缝合（伤口）（不规则）"
+    ]
+  },
+  {
+    "name": "rétrécir",
+    "trans": [
+      "动. 缩水；变窄"
+    ]
+  },
+  {
+    "name": "plisser",
+    "trans": [
+      "动. 眯（眼）；弄出褶子"
+    ]
+  },
+  {
+    "name": "le radiateur",
+    "trans": [
+      "名. 暖气片，取暖器"
+    ]
+  },
+  {
+    "name": "la peluche",
+    "trans": [
+      "名. 毛绒玩具；长毛绒"
+    ]
+  },
+  {
+    "name": "la marionnette",
+    "trans": [
+      "名. 木偶"
+    ]
+  },
+  {
+    "name": "le feutre",
+    "trans": [
+      "名. 水彩笔，记号笔；毡"
+    ]
+  },
+  {
+    "name": "le badge",
+    "trans": [
+      "名. 门禁卡；徽章"
+    ]
+  },
+  {
+    "name": "le vernis",
+    "trans": [
+      "名. 指甲油；清漆（单复数同形）"
+    ]
+  },
+  {
+    "name": "le store",
+    "trans": [
+      "名. 遮光帘，百叶窗"
+    ]
+  },
+  {
+    "name": "le haut-parleur",
+    "trans": [
+      "名. 扬声器，喇叭（复数只在后半加 -s）"
+    ]
+  },
+  {
+    "name": "la pédale",
+    "trans": [
+      "名. 踏板"
+    ]
+  },
+  {
+    "name": "le tracteur",
+    "trans": [
+      "名. 拖拉机"
+    ]
+  },
+  {
+    "name": "la grue",
+    "trans": [
+      "名. 吊车，起重机；鹤"
+    ]
+  },
+  {
+    "name": "le pare-brise",
+    "trans": [
+      "名. 挡风玻璃（复数同形）"
+    ]
+  },
+  {
+    "name": "le capot",
+    "trans": [
+      "名. 引擎盖"
+    ]
+  },
+  {
+    "name": "le carburant",
+    "trans": [
+      "名. （车用）燃料"
+    ]
+  },
+  {
+    "name": "le tram",
+    "trans": [
+      "名. 有轨电车（口语，简称）"
+    ]
+  },
+  {
+    "name": "le décollage",
+    "trans": [
+      "名. 起飞"
+    ]
+  },
+  {
+    "name": "le lavage",
+    "trans": [
+      "名. 洗涤，清洗"
+    ]
+  },
+  {
+    "name": "débrancher",
+    "trans": [
+      "动. 拔掉（插头），断开电源"
+    ]
+  },
+  {
+    "name": "bricoler",
+    "trans": [
+      "动. 在家修修弄弄，做手工"
+    ]
+  },
+  {
+    "name": "visser",
+    "trans": [
+      "动. 拧紧，用螺丝固定"
+    ]
+  },
+  {
+    "name": "desserrer",
+    "trans": [
+      "动. 松开，拧松"
+    ]
+  },
+  {
+    "name": "souder",
+    "trans": [
+      "动. 焊接；使紧密团结"
+    ]
+  },
+  {
+    "name": "déballer",
+    "trans": [
+      "动. 拆包，拆开（行李、包裹）"
+    ]
+  },
+  {
+    "name": "trier",
+    "trans": [
+      "动. 分拣，分开（不同种类的东西）；挑选"
+    ]
+  },
+  {
+    "name": "dénouer",
+    "trans": [
+      "动. 解开（结、带子）；解决（困局）"
+    ]
+  },
+  {
+    "name": "pomper",
+    "trans": [
+      "动. 用泵抽（水等）"
+    ]
+  },
+  {
+    "name": "déverser",
+    "trans": [
+      "动. 倾倒，倾泻"
+    ]
+  },
+  {
+    "name": "déterrer",
+    "trans": [
+      "动. 挖出，掘出"
+    ]
+  },
+  {
+    "name": "étincelant",
+    "trans": [
+      "形. 闪闪发亮的"
+    ]
+  },
+  {
+    "name": "le rectangle",
+    "trans": [
+      "名. 长方形"
+    ]
+  },
+  {
+    "name": "ovale",
+    "trans": [
+      "形. 椭圆形的"
+    ]
+  },
+  {
+    "name": "la largeur",
+    "trans": [
+      "名. 宽度"
+    ]
+  },
+  {
+    "name": "coloré",
+    "trans": [
+      "形. 色彩鲜艳的，彩色的"
+    ]
+  },
+  {
+    "name": "ample",
+    "trans": [
+      "形. 宽松的，宽大的"
+    ]
+  },
+  {
+    "name": "rigide",
+    "trans": [
+      "形. 坚硬的，硬挺的；死板的"
+    ]
+  },
+  {
+    "name": "glissant",
+    "trans": [
+      "形. 滑的"
+    ]
+  },
+  {
+    "name": "instable",
+    "trans": [
+      "形. 不稳的；不稳定的"
+    ]
+  },
+  {
+    "name": "le cabaret",
+    "trans": [
+      "名. 歌舞夜总会，卡巴莱"
+    ]
+  },
+  {
+    "name": "la mélodie",
+    "trans": [
+      "名. 旋律，曲调"
+    ]
+  },
+  {
+    "name": "le refrain",
+    "trans": [
+      "名. （歌曲的）副歌，叠句"
+    ]
+  },
+  {
+    "name": "la fanfare",
+    "trans": [
+      "名. 铜管乐队；军乐"
+    ]
+  },
+  {
+    "name": "le batteur",
+    "trans": [
+      "名. 鼓手；打蛋器（阴性词尾 -se）"
+    ]
+  },
+  {
+    "name": "la projection",
+    "trans": [
+      "名. 放映；投影；预测"
+    ]
+  },
+  {
+    "name": "la reproduction",
+    "trans": [
+      "名. 复制品；复制；繁殖"
+    ]
+  },
+  {
+    "name": "la miniature",
+    "trans": [
+      "名. 微缩模型；细密画"
+    ]
+  },
+  {
+    "name": "la performance",
+    "trans": [
+      "名. 成绩，表现；性能"
+    ]
+  },
+  {
+    "name": "le divertissement",
+    "trans": [
+      "名. 娱乐，消遣"
+    ]
+  },
+  {
+    "name": "la finale",
+    "trans": [
+      "名. 决赛"
+    ]
+  },
+  {
+    "name": "le pion",
+    "trans": [
+      "名. （棋类的）棋子，兵；受人摆布的人"
+    ]
+  },
+  {
+    "name": "l'atout",
+    "trans": [
+      "名. 优势，长处；（纸牌）王牌（阳性）"
+    ]
+  },
+  {
+    "name": "le parachute",
+    "trans": [
+      "名. 降落伞"
+    ]
+  },
+  {
+    "name": "l'enjeu",
+    "trans": [
+      "名. 关键所在，利害得失；赌注（阳性；复数词尾 -x）"
+    ]
+  },
+  {
+    "name": "le repère",
+    "trans": [
+      "名. 标志物，参照点"
+    ]
+  },
+  {
+    "name": "l'incertitude",
+    "trans": [
+      "名. 不确定，没把握（阴性）"
+    ]
+  },
+  {
+    "name": "l'efficacité",
+    "trans": [
+      "名. 效果，有效性；效率（阴性）"
+    ]
+  },
+  {
+    "name": "l'utilité",
+    "trans": [
+      "名. 用处，实用性（阴性）"
+    ]
+  },
+  {
+    "name": "l'utilisation",
+    "trans": [
+      "名. 使用，运用（阴性）"
+    ]
+  },
+  {
+    "name": "la totalité",
+    "trans": [
+      "名. 全部，整体"
+    ]
+  },
+  {
+    "name": "la fraction",
+    "trans": [
+      "名. 一小部分；分数"
+    ]
+  },
+  {
+    "name": "l'abondance",
+    "trans": [
+      "名. 丰富，大量（阴性）"
+    ]
+  },
+  {
+    "name": "la rapidité",
+    "trans": [
+      "名. 快，迅速"
+    ]
+  },
+  {
+    "name": "la transformation",
+    "trans": [
+      "名. 转变，改造"
+    ]
+  },
+  {
+    "name": "la transition",
+    "trans": [
+      "名. 过渡"
+    ]
+  },
+  {
+    "name": "la succession",
+    "trans": [
+      "名. 一连串，接连；继承，继任"
+    ]
+  },
+  {
+    "name": "la renaissance",
+    "trans": [
+      "名. 复兴，重生"
+    ]
+  },
+  {
+    "name": "l'aspiration",
+    "trans": [
+      "名. 志向，向往（常用复数）；吸入（阴性）"
+    ]
+  },
+  {
+    "name": "la prétention",
+    "trans": [
+      "名. 自负；（过高的）要求，企图"
+    ]
+  },
+  {
+    "name": "la fatalité",
+    "trans": [
+      "名. 宿命，命中注定的事"
+    ]
+  },
+  {
+    "name": "la malchance",
+    "trans": [
+      "名. 倒霉，运气不好"
+    ]
+  },
+  {
+    "name": "l'alternative",
+    "trans": [
+      "名. 替代选择，别的办法；两难抉择（阴性）"
+    ]
+  },
+  {
+    "name": "le contraste",
+    "trans": [
+      "名. 反差，对比"
+    ]
+  },
+  {
+    "name": "le maintien",
+    "trans": [
+      "名. 维持，保持；仪态"
+    ]
+  },
+  {
+    "name": "le partage",
+    "trans": [
+      "名. 分享；分配"
+    ]
+  },
+  {
+    "name": "la suspension",
+    "trans": [
+      "名. 暂停，中止；停职；悬架"
+    ]
+  },
+  {
+    "name": "la méditation",
+    "trans": [
+      "名. 冥想，沉思"
+    ]
+  },
+  {
+    "name": "l'imitation",
+    "trans": [
+      "名. 模仿；仿制品（阴性）"
+    ]
+  },
+  {
+    "name": "l'obéissance",
+    "trans": [
+      "名. 服从，听话（阴性）"
+    ]
+  },
+  {
+    "name": "la soumission",
+    "trans": [
+      "名. 屈服，顺从"
+    ]
+  },
+  {
+    "name": "la retenue",
+    "trans": [
+      "名. 克制，矜持；（学校）留堂"
+    ]
+  },
+  {
+    "name": "la séduction",
+    "trans": [
+      "名. 诱惑力，魅力；引诱"
+    ]
+  },
+  {
+    "name": "la transparence",
+    "trans": [
+      "名. 透明，公开"
+    ]
+  },
+  {
+    "name": "l'apocalypse",
+    "trans": [
+      "名. 世界末日，大灾难（阴性）"
+    ]
+  },
+  {
+    "name": "la prophétie",
+    "trans": [
+      "名. 预言"
+    ]
+  },
+  {
+    "name": "le spectre",
+    "trans": [
+      "名. 幽灵；（令人担忧的）阴影；光谱"
+    ]
+  },
+  {
+    "name": "l'antiquité",
+    "trans": [
+      "名. 古董（多用复数）；古代（阴性）"
+    ]
+  },
+  {
+    "name": "la métamorphose",
+    "trans": [
+      "名. 蜕变，彻底改变"
+    ]
+  },
+  {
+    "name": "la quinzaine",
+    "trans": [
+      "名. 十五个左右；两星期"
+    ]
+  },
+  {
+    "name": "l'imprévu",
+    "trans": [
+      "名. 意外情况（阳性）；形. 意料之外的"
+    ]
+  },
+  {
+    "name": "inachevé",
+    "trans": [
+      "形. 未完成的"
+    ]
+  },
+  {
+    "name": "concret",
+    "trans": [
+      "形. 具体的（阴性词尾 -ète）"
+    ]
+  },
+  {
+    "name": "abstrait",
+    "trans": [
+      "形. 抽象的"
+    ]
+  },
+  {
+    "name": "ambigu",
+    "trans": [
+      "形. 模棱两可的，含糊的（阴性 -ë）"
+    ]
+  },
+  {
+    "name": "distinct",
+    "trans": [
+      "形. 截然不同的，有区别的；清楚的"
+    ]
+  },
+  {
+    "name": "similaire",
+    "trans": [
+      "形. （性质、种类上）类似的，同一类的（+ à）"
+    ]
+  },
+  {
+    "name": "réciproque",
+    "trans": [
+      "形. 相互的，彼此的"
+    ]
+  },
+  {
+    "name": "individuel",
+    "trans": [
+      "形. 个人的，单独的（阴性 -le）"
+    ]
+  },
+  {
+    "name": "exclusif",
+    "trans": [
+      "形. 独家的，专有的（阴性词尾 -ve）"
+    ]
+  },
+  {
+    "name": "limité",
+    "trans": [
+      "形. 有限的"
+    ]
+  },
+  {
+    "name": "fiable",
+    "trans": [
+      "形. 可靠的，靠得住的"
+    ]
+  },
+  {
+    "name": "conforme",
+    "trans": [
+      "形. 符合的，一致的（+ à）"
+    ]
+  },
+  {
+    "name": "stratégique",
+    "trans": [
+      "形. 战略的，关键的"
+    ]
+  },
+  {
+    "name": "symbolique",
+    "trans": [
+      "形. 象征性的"
+    ]
+  },
+  {
+    "name": "chronique",
+    "trans": [
+      "形. 慢性的，长期的"
+    ]
+  },
+  {
+    "name": "inaccessible",
+    "trans": [
+      "形. 到不了的；难以接近的"
+    ]
+  },
+  {
+    "name": "inexplicable",
+    "trans": [
+      "形. 无法解释的"
+    ]
+  },
+  {
+    "name": "imperceptible",
+    "trans": [
+      "形. 难以察觉的"
+    ]
+  },
+  {
+    "name": "inaperçu",
+    "trans": [
+      "形. 未被注意到的"
+    ]
+  },
+  {
+    "name": "infime",
+    "trans": [
+      "形. 极微小的"
+    ]
+  },
+  {
+    "name": "incessant",
+    "trans": [
+      "形. 不停的，没完没了的"
+    ]
+  },
+  {
+    "name": "tardif",
+    "trans": [
+      "形. 晚的，迟来的（阴性词尾 -ve）"
+    ]
+  },
+  {
+    "name": "flagrant",
+    "trans": [
+      "形. （错误、不公等）一目了然的，公然的"
+    ]
+  },
+  {
+    "name": "légendaire",
+    "trans": [
+      "形. 传奇的，出了名的"
+    ]
+  },
+  {
+    "name": "majestueux",
+    "trans": [
+      "形. 雄伟的，庄严的"
+    ]
+  },
+  {
+    "name": "raffiné",
+    "trans": [
+      "形. 精致的，考究的，高雅的"
+    ]
+  },
+  {
+    "name": "victorieux",
+    "trans": [
+      "形. 获胜的，胜利的"
+    ]
+  },
+  {
+    "name": "lugubre",
+    "trans": [
+      "形. 阴森凄凉的，哀伤的"
+    ]
+  },
+  {
+    "name": "fâcheux",
+    "trans": [
+      "形. 令人遗憾的，恼人的"
+    ]
+  },
+  {
+    "name": "futile",
+    "trans": [
+      "形. 无关紧要的，无聊的"
+    ]
+  },
+  {
+    "name": "propice",
+    "trans": [
+      "形. （书面）适宜的，合适的（+ à）"
+    ]
+  },
+  {
+    "name": "discerner",
+    "trans": [
+      "动. 分辨出，看清"
+    ]
+  },
+  {
+    "name": "déceler",
+    "trans": [
+      "动. （经检查）查出，发现（隐藏的东西）（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "sous-estimer",
+    "trans": [
+      "动. 低估"
+    ]
+  },
+  {
+    "name": "résulter",
+    "trans": [
+      "动. 由……引起，产生于（+ de）"
+    ]
+  },
+  {
+    "name": "amorcer",
+    "trans": [
+      "动. 启动，进入（一个渐进的过程）（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "aménager",
+    "trans": [
+      "动. 布置，改造（空间）（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "combiner",
+    "trans": [
+      "动. 结合，搭配"
+    ]
+  },
+  {
+    "name": "répartir",
+    "trans": [
+      "动. 分摊，分配（成几份）"
+    ]
+  },
+  {
+    "name": "restituer",
+    "trans": [
+      "动. 归还；还原"
+    ]
+  },
+  {
+    "name": "léguer",
+    "trans": [
+      "动. 遗赠，（死后）留给（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "administrer",
+    "trans": [
+      "动. （行政上）治理，掌管（地区、产业）；给（病人）用（药）"
+    ]
+  },
+  {
+    "name": "entraver",
+    "trans": [
+      "动. 阻碍，妨碍"
+    ]
+  },
+  {
+    "name": "alourdir",
+    "trans": [
+      "动. 加重，使变重"
+    ]
+  },
+  {
+    "name": "alléger",
+    "trans": [
+      "动. 减轻（重量、负担、税费）（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "durcir",
+    "trans": [
+      "动. 变硬；使变硬，使强硬"
+    ]
+  },
+  {
+    "name": "stimuler",
+    "trans": [
+      "动. 激励，刺激"
+    ]
+  },
+  {
+    "name": "ranimer",
+    "trans": [
+      "动. 使苏醒；使重新活跃"
+    ]
+  },
+  {
+    "name": "fausser",
+    "trans": [
+      "动. 歪曲，使失真"
+    ]
+  },
+  {
+    "name": "devancer",
+    "trans": [
+      "动. 领先，超过；抢在……之前（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "égaler",
+    "trans": [
+      "动. 比得上，与……相等"
+    ]
+  },
+  {
+    "name": "éclipser",
+    "trans": [
+      "动. 使黯然失色，盖过"
+    ]
+  },
+  {
+    "name": "amasser",
+    "trans": [
+      "动. 积聚，积攒"
+    ]
+  },
+  {
+    "name": "assaillir",
+    "trans": [
+      "动. （用问题等）围攻，困扰；袭击（不规则）"
+    ]
+  },
+  {
+    "name": "reparaître",
+    "trans": [
+      "动. 重新出现（不规则）"
+    ]
+  },
+  {
+    "name": "mendier",
+    "trans": [
+      "动. 乞讨"
+    ]
+  },
+  {
+    "name": "se spécialiser",
+    "trans": [
+      "动. 专攻，专门从事（+ dans；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "se dévouer",
+    "trans": [
+      "动. 奉献，献身；主动承担（苦差）（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "s'empresser",
+    "trans": [
+      "动. 赶忙，急忙（做）（+ de；复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "entre-temps",
+    "trans": [
+      "副. 在此期间，这当中"
+    ]
+  },
+  {
+    "name": "nullement",
+    "trans": [
+      "副. 毫不，一点也不"
+    ]
+  },
+  {
+    "name": "assurément",
+    "trans": [
+      "副. （书面）无疑，肯定"
+    ]
+  },
+  {
+    "name": "aisément",
+    "trans": [
+      "副. 轻易地，不费力地"
+    ]
+  },
+  {
+    "name": "gratuitement",
+    "trans": [
+      "副. 免费地；无缘无故地"
+    ]
+  },
+  {
+    "name": "habituellement",
+    "trans": [
+      "副. 通常，平常"
+    ]
+  },
+  {
+    "name": "curieusement",
+    "trans": [
+      "副. （放在句首）奇怪的是，说来也怪；好奇地"
+    ]
+  },
+  {
+    "name": "pleinement",
+    "trans": [
+      "副. 完全地，充分地"
+    ]
+  },
+  {
+    "name": "fermement",
+    "trans": [
+      "副. 坚决地；牢牢地"
+    ]
+  },
+  {
+    "name": "indéfiniment",
+    "trans": [
+      "副. 无限期地，没完没了地"
+    ]
+  },
+  {
+    "name": "follement",
+    "trans": [
+      "副. 疯狂地，极其"
+    ]
+  },
+  {
+    "name": "hyper",
+    "trans": [
+      "副. （口语）超级，特别"
+    ]
+  },
+  {
+    "name": "excepté",
+    "trans": [
+      "介. 除了"
+    ]
+  },
+  {
+    "name": "à mi-chemin",
+    "trans": [
+      "短语. 在半路上，在中途"
+    ]
+  },
+  {
+    "name": "la pagaille",
+    "trans": [
+      "名. （口语）（交通、秩序等）一团乱"
+    ]
+  },
+  {
+    "name": "l'idiotie",
+    "trans": [
+      "名. （口语）蠢话，胡说；愚蠢（阴性）"
+    ]
+  },
+  {
+    "name": "la cochonnerie",
+    "trans": [
+      "名. （口语）垃圾食品，劣质货；脏东西"
+    ]
+  },
+  {
+    "name": "la pourriture",
+    "trans": [
+      "名. 腐烂，腐烂物；（俗）坏蛋"
+    ]
+  },
+  {
+    "name": "la puanteur",
+    "trans": [
+      "名. 恶臭"
+    ]
+  },
+  {
+    "name": "le matos",
+    "trans": [
+      "名. （口语）装备，器材（单复数同形）"
+    ]
+  },
+  {
+    "name": "accro",
+    "trans": [
+      "形. （口语）上瘾的，入迷的（+ à）"
+    ]
+  },
+  {
+    "name": "réglo",
+    "trans": [
+      "形. （口语）守规矩的，正派的（阴性同形）"
+    ]
+  },
+  {
+    "name": "le veinard",
+    "trans": [
+      "名. （口语）走运的人，幸运儿（阴性 -e）"
+    ]
+  },
+  {
+    "name": "ouf",
+    "trans": [
+      "叹. 松一口气，总算好了"
+    ]
+  },
+  {
+    "name": "bluffer",
+    "trans": [
+      "动. 虚张声势，唬人；（口语）使惊叹"
+    ]
+  },
+  {
+    "name": "gaffer",
+    "trans": [
+      "动. （口语）说错话，做蠢事"
+    ]
+  },
+  {
+    "name": "le senior",
+    "trans": [
+      "名. 老年人；资深人员"
+    ]
+  },
+  {
+    "name": "convivial",
+    "trans": [
+      "形. 气氛融洽的，亲切的"
+    ]
+  },
+  {
+    "name": "la frustration",
+    "trans": [
+      "名. 失落，挫败感"
+    ]
+  },
+  {
+    "name": "la mentalité",
+    "trans": [
+      "名. 观念，思维方式"
+    ]
+  },
+  {
+    "name": "intergénérationnel",
+    "trans": [
+      "形. 不同年龄层之间的"
+    ]
+  },
+  {
+    "name": "s'entraider",
+    "trans": [
+      "动. 互相帮助"
+    ]
+  },
+  {
+    "name": "l'appartenance",
+    "trans": [
+      "名. 归属，属于（阴性）"
+    ]
+  },
+  {
+    "name": "la famille recomposée",
+    "trans": [
+      "短语. 重组家庭"
+    ]
+  },
+  {
+    "name": "la famille monoparentale",
+    "trans": [
+      "短语. 单亲家庭"
+    ]
+  },
+  {
+    "name": "le mobilier",
+    "trans": [
+      "名. （全部）家具，陈设"
+    ]
+  },
+  {
+    "name": "imposant",
+    "trans": [
+      "形. 高大气派的"
+    ]
+  },
+  {
+    "name": "la captivité",
+    "trans": [
+      "名. 圈养；囚禁"
+    ]
+  },
+  {
+    "name": "l'élevage",
+    "trans": [
+      "名. 养殖场；养殖，饲养（阳性）"
+    ]
+  },
+  {
+    "name": "l'habitat",
+    "trans": [
+      "名. 栖息地；居住环境（阳性）"
+    ]
+  },
+  {
+    "name": "la maltraitance",
+    "trans": [
+      "名. 虐待"
+    ]
+  },
+  {
+    "name": "le bien-être animal",
+    "trans": [
+      "短语. 动物福利"
+    ]
+  },
+  {
+    "name": "la console",
+    "trans": [
+      "名. 游戏机"
+    ]
+  },
+  {
+    "name": "la plateforme",
+    "trans": [
+      "名. （网络）平台；平台"
+    ]
+  },
+  {
+    "name": "le smartphone",
+    "trans": [
+      "名. 智能手机"
+    ]
+  },
+  {
+    "name": "la liseuse",
+    "trans": [
+      "名. 电子书阅读器"
+    ]
+  },
+  {
+    "name": "coder",
+    "trans": [
+      "动. 编程，写代码"
+    ]
+  },
+  {
+    "name": "la capture d'écran",
+    "trans": [
+      "短语. 截屏"
+    ]
+  },
+  {
+    "name": "la mise à jour",
+    "trans": [
+      "短语. 更新"
+    ]
+  },
+  {
+    "name": "le visionnage",
+    "trans": [
+      "名. 观看（影片）"
+    ]
+  },
+  {
+    "name": "le tuto",
+    "trans": [
+      "名. （网上的）教程视频（口语）"
+    ]
+  },
+  {
+    "name": "jetable",
+    "trans": [
+      "形. 一次性的"
+    ]
+  },
+  {
+    "name": "démodé",
+    "trans": [
+      "形. 过时的"
+    ]
+  },
+  {
+    "name": "unisexe",
+    "trans": [
+      "形. 男女通用的"
+    ]
+  },
+  {
+    "name": "le textile",
+    "trans": [
+      "名. 纺织业；织物"
+    ]
+  },
+  {
+    "name": "le piercing",
+    "trans": [
+      "名. 穿孔（饰品）"
+    ]
+  },
+  {
+    "name": "la seconde main",
+    "trans": [
+      "短语. 二手（物品、交易）"
+    ]
+  },
+  {
+    "name": "la revente",
+    "trans": [
+      "名. 转卖"
+    ]
+  },
+  {
+    "name": "le bienfait",
+    "trans": [
+      "名. 好处，益处"
+    ]
+  },
+  {
+    "name": "la chorale",
+    "trans": [
+      "名. 合唱团"
+    ]
+  },
+  {
+    "name": "le faussaire",
+    "trans": [
+      "名. 造假者，伪造者（阴阳同形）"
+    ]
+  },
+  {
+    "name": "l'adaptation",
+    "trans": [
+      "名. 改编作品；适应（阴性）"
+    ]
+  },
+  {
+    "name": "participatif",
+    "trans": [
+      "形. 参与式的"
+    ]
+  },
+  {
+    "name": "la chorégraphie",
+    "trans": [
+      "名. 编舞"
+    ]
+  },
+  {
+    "name": "le vernissage",
+    "trans": [
+      "名. （画展）开幕酒会"
+    ]
+  },
+  {
+    "name": "le court métrage",
+    "trans": [
+      "短语. 短片"
+    ]
+  },
+  {
+    "name": "le long métrage",
+    "trans": [
+      "短语. （故事）长片"
+    ]
+  },
+  {
+    "name": "le sponsor",
+    "trans": [
+      "名. 赞助商"
+    ]
+  },
+  {
+    "name": "le podium",
+    "trans": [
+      "名. 领奖台；T 台"
+    ]
+  },
+  {
+    "name": "le golf",
+    "trans": [
+      "名. 高尔夫球"
+    ]
+  },
+  {
+    "name": "le sport de haut niveau",
+    "trans": [
+      "短语. 竞技体育"
+    ]
+  },
+  {
+    "name": "le vivre-ensemble",
+    "trans": [
+      "名. 和睦共处"
+    ]
+  },
+  {
+    "name": "le bouddhisme",
+    "trans": [
+      "名. 佛教"
+    ]
+  },
+  {
+    "name": "la mosquée",
+    "trans": [
+      "名. 清真寺"
+    ]
+  },
+  {
+    "name": "la synagogue",
+    "trans": [
+      "名. 犹太会堂"
+    ]
+  },
+  {
+    "name": "la Bible",
+    "trans": [
+      "名. 《圣经》"
+    ]
+  },
+  {
+    "name": "athée",
+    "trans": [
+      "形. 无神论的"
+    ]
+  },
+  {
+    "name": "le collectionneur",
+    "trans": [
+      "名. 收藏家"
+    ]
+  },
+  {
+    "name": "le compositeur",
+    "trans": [
+      "名. 作曲家"
+    ]
+  },
+  {
+    "name": "la trompette",
+    "trans": [
+      "名. 小号"
+    ]
+  },
+  {
+    "name": "l'égoïsme",
+    "trans": [
+      "名. 自私（阳性）"
+    ]
+  },
+  {
+    "name": "se perdre de vue",
+    "trans": [
+      "短语. （渐渐）失去联系"
+    ]
+  },
+  {
+    "name": "créer du lien",
+    "trans": [
+      "短语. 拉近人与人的关系"
+    ]
+  },
+  {
+    "name": "donner de son temps",
+    "trans": [
+      "短语. 付出时间（帮助别人）"
+    ]
+  },
+  {
+    "name": "le passe-temps",
+    "trans": [
+      "名. 消遣（单复数同形）"
+    ]
+  },
+  {
+    "name": "le tir à l'arc",
+    "trans": [
+      "短语. 射箭"
+    ]
+  },
+  {
+    "name": "le sport extrême",
+    "trans": [
+      "短语. 极限运动"
+    ]
+  },
+  {
+    "name": "le patrimoine culturel",
+    "trans": [
+      "短语. 文化遗产"
+    ]
+  },
+  {
+    "name": "les arts plastiques",
+    "trans": [
+      "短语. 造型艺术；美术（课）"
+    ]
+  },
+  {
+    "name": "l'assistant vocal",
+    "trans": [
+      "短语. 语音助手（阳性）"
+    ]
+  },
+  {
+    "name": "l'abonné",
+    "trans": [
+      "名. 订户，关注者（阳性）"
+    ]
+  },
+  {
+    "name": "le mode de vie",
+    "trans": [
+      "短语. 生活方式"
+    ]
+  },
+  {
+    "name": "le PACS",
+    "trans": [
+      "名. 民事结合（法国的伴侣登记）"
+    ]
+  },
+  {
+    "name": "la mise en scène",
+    "trans": [
+      "短语. （戏剧、电影的）导演，舞台调度"
+    ]
+  },
+  {
+    "name": "l'œuvre d'art",
+    "trans": [
+      "短语. 艺术品（阴性）"
+    ]
+  },
+  {
+    "name": "l'application",
+    "trans": [
+      "名. 应用程序；运用；用心（阴性）"
+    ]
+  },
+  {
+    "name": "le vétérinaire",
+    "trans": [
+      "名. 兽医（阴阳同形）"
+    ]
+  },
+  {
+    "name": "à l'étranger",
+    "trans": [
+      "短语. 在国外"
+    ]
+  }
+]

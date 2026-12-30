@@ -1,0 +1,423 @@
+[
+  {
+    "id": "es-viaje-la-sarten-de-la-abuela",
+    "language": "es",
+    "dict": "spanish-travel",
+    "from": "el billete",
+    "to": "la llave",
+    "title": "La sartén de la abuela",
+    "titleZh": "外婆的平底锅",
+    "words": {
+      "el vuelo directo": "直飞航班",
+      "el aeropuerto": "机场",
+      "con antelación": "提前",
+      "hacer la maleta": "收拾行李（不规则）",
+      "facturar": "托运（行李）；开发票",
+      "el equipaje de mano": "手提行李，随身行李",
+      "el mostrador": "柜台",
+      "el control de seguridad": "安检",
+      "la bandeja": "托盘",
+      "el piso turístico": "（城里的）民宿，度假公寓",
+      "lo siento": "对不起，很抱歉",
+      "ahora mismo": "马上，这就；此刻",
+      "hacer cola": "排队（不规则）",
+      "la puerta de embarque": "登机口",
+      "el retraso": "晚点，延误",
+      "embarcar": "登机，上船（变位时拼写有变化）",
+      "el asiento de ventanilla": "靠窗座位",
+      "el cinturón de seguridad": "安全带（复数第一个词 -es，不带重音符号）",
+      "despegar": "起飞；揭下（变位时拼写有变化）",
+      "aterrizar": "着陆，降落（拼写有变化）",
+      "la cinta de equipajes": "行李传送带",
+      "la salida": "出口；出发",
+      "el anfitrión": "房东；主人（阴性 -a，去掉重音）（复数 -es，不带重音符号）",
+      "la llave": "钥匙"
+    },
+    "text": [
+      [
+        {
+          "en": "Hoy mi abuela sube a un avión por primera vez.",
+          "zh": "今天，我外婆第一次坐飞机。"
+        },
+        {
+          "en": "Tenemos un vuelo directo a Tenerife y llegamos al aeropuerto con antelación.",
+          "zh": "我们坐直飞航班去特内里费，提前到了机场。"
+        },
+        {
+          "en": "Ha hecho la maleta sola y no la quiere facturar.",
+          "zh": "她自己收拾了行李箱，不想托运。"
+        },
+        {
+          "en": "\"Es equipaje de mano\", dice en el mostrador.",
+          "zh": "“这是手提行李。”她在柜台说。"
+        }
+      ],
+      [
+        {
+          "en": "En el control de seguridad, ponemos la maleta en una bandeja.",
+          "zh": "过安检时，我们把箱子放进一个托盘。"
+        },
+        {
+          "en": "Un agente saca una sartén enorme.",
+          "zh": "一名安检员从里面拿出一口巨大的平底锅。"
+        },
+        {
+          "en": "\"En los pisos turísticos nunca hay sartenes buenas\", explica ella.",
+          "zh": "“民宿里从来没有一口好锅。”她解释说。"
+        },
+        {
+          "en": "\"Lo siento, señora, hay que facturarla ahora mismo.\"",
+          "zh": "“很抱歉，女士，这件得马上去托运。”"
+        }
+      ],
+      [
+        {
+          "en": "Hacemos cola y corremos hasta la puerta de embarque.",
+          "zh": "我们排队，然后跑到登机口。"
+        },
+        {
+          "en": "Por suerte, hay retraso y todavía podemos embarcar.",
+          "zh": "幸好飞机晚点，我们还能登机。"
+        },
+        {
+          "en": "En su asiento de ventanilla, mi abuela se pone el cinturón de seguridad.",
+          "zh": "外婆坐在靠窗座位上，系好安全带。"
+        },
+        {
+          "en": "Al despegar, me da la mano; al aterrizar, quiere repetir.",
+          "zh": "起飞时，她拉住我的手；降落时，她想再坐一次。"
+        }
+      ],
+      [
+        {
+          "en": "La maleta sale la primera por la cinta de equipajes, y mi abuela busca la salida.",
+          "zh": "箱子第一个从传送带上出来，外婆就去找出口。"
+        },
+        {
+          "en": "El anfitrión nos da la llave y mira la sartén.",
+          "zh": "房东把钥匙给我们，看了看那口锅。"
+        },
+        {
+          "en": "Esa noche cena con nosotras la mejor tortilla de la isla.",
+          "zh": "那天晚上，他和我们一起吃了全岛最好的土豆饼。"
+        }
+      ]
+    ],
+    "forms": {
+      "vuelo": "el vuelo directo",
+      "directo": "el vuelo directo",
+      "aeropuerto": "el aeropuerto",
+      "antelación": "con antelación",
+      "hecho": "hacer la maleta",
+      "facturar": "facturar",
+      "equipaje": "el equipaje de mano",
+      "mostrador": "el mostrador",
+      "control": "el control de seguridad",
+      "bandeja": "la bandeja",
+      "pisos": "el piso turístico",
+      "turísticos": "el piso turístico",
+      "siento": "lo siento",
+      "ahora": "ahora mismo",
+      "mismo": "ahora mismo",
+      "hacemos": "hacer cola",
+      "cola": "hacer cola",
+      "puerta": "la puerta de embarque",
+      "embarque": "la puerta de embarque",
+      "retraso": "el retraso",
+      "embarcar": "embarcar",
+      "asiento": "el asiento de ventanilla",
+      "ventanilla": "el asiento de ventanilla",
+      "cinturón": "el cinturón de seguridad",
+      "despegar": "despegar",
+      "aterrizar": "aterrizar",
+      "cinta": "la cinta de equipajes",
+      "equipajes": "la cinta de equipajes",
+      "salida": "la salida",
+      "anfitrión": "el anfitrión",
+      "llave": "la llave"
+    }
+  },
+  {
+    "id": "es-viaje-la-cola-equivocada",
+    "language": "es",
+    "dict": "spanish-travel",
+    "from": "la cama de matrimonio",
+    "to": "la sombra",
+    "title": "La cola equivocada",
+    "titleZh": "排错了队",
+    "words": {
+      "el tren de alta velocidad": "高铁",
+      "la consigna": "行李寄存处",
+      "la mezquita": "清真寺",
+      "el plano": "（城市）地图，平面图",
+      "a pie": "步行",
+      "todo recto": "一直往前",
+      "cruzar": "穿过（马路等）；交叉（变位时拼写有变化）",
+      "el semáforo": "红绿灯",
+      "girar": "转弯；旋转",
+      "a la izquierda": "在左边，向左",
+      "muchas gracias": "非常感谢",
+      "perderse": "迷路；错过（现在时 e 变 ie）",
+      "el casco antiguo": "老城区",
+      "el callejón": "小巷（复数 -es，不带重音符号）",
+      "quién es el último": "谁排在最后（排队时问）",
+      "hacer calor": "天气热（不规则）",
+      "la sombra": "阴凉处；影子",
+      "el carnet de estudiante": "学生证",
+      "la entrada": "门票；入口",
+      "la tarifa reducida": "优惠票价",
+      "enfrente": "在对面（+ de）",
+      "el monumento": "古迹，纪念性建筑",
+      "a dos pasos": "几步路，很近",
+      "el descuento": "折扣，优惠",
+      "el último acceso": "（闭馆前）最后入场时间"
+    },
+    "text": [
+      [
+        {
+          "en": "Andrés fue a Córdoba en un tren de alta velocidad.",
+          "zh": "安德烈斯坐高铁去了科尔多瓦。"
+        },
+        {
+          "en": "Dejó la mochila en la consigna y buscó la mezquita en el plano.",
+          "zh": "他把背包放在行李寄存处，在地图上找清真寺。"
+        },
+        {
+          "en": "\"Está a media hora a pie\", le dijo una señora.",
+          "zh": "“走路要半个小时。”一位女士告诉他。"
+        },
+        {
+          "en": "\"Siga todo recto, cruce en el semáforo y gire a la izquierda.\"",
+          "zh": "“一直往前走，在红绿灯那儿过马路，然后向左转。”"
+        },
+        {
+          "en": "\"Muchas gracias\", contestó Andrés, y se perdió en el casco antiguo.",
+          "zh": "“非常感谢。”安德烈斯回答，然后就在老城区里迷路了。"
+        }
+      ],
+      [
+        {
+          "en": "Al final de un callejón, vio una cola larguísima.",
+          "zh": "在一条小巷的尽头，他看见了一条长长的队伍。"
+        },
+        {
+          "en": "\"¿Quién es el último?\", preguntó, y se puso a esperar.",
+          "zh": "“谁排在最后？”他问，然后开始等。"
+        },
+        {
+          "en": "Hacía calor y no había sombra.",
+          "zh": "天气很热，没有阴凉处。"
+        }
+      ],
+      [
+        {
+          "en": "Una hora después, enseñó su carnet de estudiante a una chica.",
+          "zh": "一小时后，他把学生证给一个女孩看。"
+        },
+        {
+          "en": "\"Una entrada con tarifa reducida, por favor.\"",
+          "zh": "“一张优惠票，谢谢。”"
+        },
+        {
+          "en": "\"Esto es una heladería\", dijo ella, \"y la mezquita está ahí enfrente.\"",
+          "zh": "“这里是冰激凌店，”她说，“清真寺就在对面。”"
+        }
+      ],
+      [
+        {
+          "en": "Andrés se volvió: el monumento estaba a dos pasos y sin cola.",
+          "zh": "安德烈斯转过身：那座古迹就在几步之外，而且没人排队。"
+        },
+        {
+          "en": "La chica, muy amable, le hizo un descuento en un helado de limón.",
+          "zh": "女孩很热心，给他的柠檬冰激凌打了折。"
+        },
+        {
+          "en": "Se lo comió en un minuto y entró justo antes del último acceso.",
+          "zh": "他一分钟就吃完了，赶在最后入场时间之前进去了。"
+        }
+      ]
+    ],
+    "forms": {
+      "tren": "el tren de alta velocidad",
+      "alta": "el tren de alta velocidad",
+      "velocidad": "el tren de alta velocidad",
+      "consigna": "la consigna",
+      "mezquita": "la mezquita",
+      "plano": "el plano",
+      "pie": "a pie",
+      "todo": "todo recto",
+      "recto": "todo recto",
+      "cruce": "cruzar",
+      "semáforo": "el semáforo",
+      "gire": "girar",
+      "izquierda": "a la izquierda",
+      "muchas": "muchas gracias",
+      "gracias": "muchas gracias",
+      "perdió": "perderse",
+      "casco": "el casco antiguo",
+      "antiguo": "el casco antiguo",
+      "callejón": "el callejón",
+      "quién": "quién es el último",
+      "hacía": "hacer calor",
+      "calor": "hacer calor",
+      "sombra": "la sombra",
+      "carnet": "el carnet de estudiante",
+      "estudiante": "el carnet de estudiante",
+      "entrada": "la entrada",
+      "tarifa": "la tarifa reducida",
+      "reducida": "la tarifa reducida",
+      "enfrente": "enfrente",
+      "monumento": "el monumento",
+      "dos": "a dos pasos",
+      "pasos": "a dos pasos",
+      "descuento": "el descuento",
+      "acceso": "el último acceso"
+    }
+  },
+  {
+    "id": "es-viaje-postal-bajo-la-lluvia",
+    "language": "es",
+    "dict": "spanish-travel",
+    "from": "las gafas de sol",
+    "to": "cuidado con el escalón",
+    "title": "Postal bajo la lluvia",
+    "titleZh": "雨中的明信片",
+    "words": {
+      "la postal": "明信片",
+      "el chiringuito": "海滩小酒吧",
+      "llover": "下雨（无人称，现在时 o 变 ue）",
+      "el pronóstico del tiempo": "天气预报",
+      "despejado": "晴朗无云的",
+      "la playa": "海滩",
+      "el coche de alquiler": "租来的汽车",
+      "la gasolinera": "加油站",
+      "llenar el depósito": "加满油箱",
+      "el atasco": "堵车",
+      "la rotonda": "环岛",
+      "el aparcamiento": "停车场；停车位",
+      "la zona azul": "（路边的）计时收费停车区",
+      "la arena": "沙子",
+      "la bandera roja": "红旗（表示禁止下海）",
+      "bañarse": "下水游泳；洗澡",
+      "el socorrista": "救生员（阳性，阴性同形）",
+      "la ola": "海浪",
+      "la medusa": "水母",
+      "la tumbona": "躺椅",
+      "tomar el sol": "晒太阳",
+      "la tormenta": "暴风雨",
+      "las gafas de sol": "太阳镜",
+      "la crema solar": "防晒霜",
+      "el flotador": "游泳圈",
+      "el paraguas": "雨伞（单复数同形）",
+      "la sombrilla": "遮阳伞",
+      "la multa": "罚款，罚单",
+      "no pasa nada": "没关系"
+    },
+    "text": [
+      [
+        {
+          "en": "Querida Nuria: te escribo esta postal desde un chiringuito, y llueve muchísimo.",
+          "zh": "亲爱的努丽娅：我在一家海滩小酒吧给你写这张明信片，雨下得特别大。"
+        },
+        {
+          "en": "El pronóstico del tiempo anunciaba un día despejado, así que elegimos la playa.",
+          "zh": "天气预报说今天晴朗无云，所以我们选了海滩。"
+        },
+        {
+          "en": "Con el coche de alquiler, paramos en una gasolinera a llenar el depósito.",
+          "zh": "我们开着租来的车，在加油站停下来加满了油。"
+        },
+        {
+          "en": "Luego hubo un atasco, y Hugo dio seis vueltas a una rotonda.",
+          "zh": "后来堵车了，乌戈还绕着一个环岛转了六圈。"
+        },
+        {
+          "en": "No quedaba aparcamiento y dejamos el coche en la zona azul.",
+          "zh": "已经没有停车位了，我们就把车停在了计时收费停车区。"
+        }
+      ],
+      [
+        {
+          "en": "Al pisar la arena, vimos la bandera roja.",
+          "zh": "一踏上沙滩，我们就看见了红旗。"
+        },
+        {
+          "en": "\"Hoy nadie puede bañarse\", dijo el socorrista, \"hay olas enormes y medusas.\"",
+          "zh": "“今天谁也不能下水，”救生员说，“有巨浪，还有水母。”"
+        },
+        {
+          "en": "Entonces alquilamos dos tumbonas para tomar el sol.",
+          "zh": "于是我们租了两把躺椅晒太阳。"
+        },
+        {
+          "en": "A los cinco minutos empezó la tormenta.",
+          "zh": "五分钟后，暴风雨就来了。"
+        }
+      ],
+      [
+        {
+          "en": "Teníamos gafas de sol, crema solar y hasta un flotador, pero ningún paraguas.",
+          "zh": "我们有太阳镜、防晒霜，甚至还有一个游泳圈，但就是没有雨伞。"
+        },
+        {
+          "en": "Corrimos hasta aquí debajo de una sombrilla abierta.",
+          "zh": "我们撑着一把遮阳伞跑到了这里。"
+        },
+        {
+          "en": "El dueño se rio y nos invitó a unas sardinas.",
+          "zh": "老板笑了，请我们吃了沙丁鱼。"
+        },
+        {
+          "en": "Seguro que ya tenemos una multa, pero no pasa nada.",
+          "zh": "我们肯定已经吃罚单了，不过没关系。"
+        },
+        {
+          "en": "¡Es el mejor día de las vacaciones!",
+          "zh": "这是假期里最棒的一天！"
+        },
+        {
+          "en": "Un abrazo de Inés y Hugo.",
+          "zh": "伊内丝和乌戈拥抱你。"
+        }
+      ]
+    ],
+    "forms": {
+      "postal": "la postal",
+      "chiringuito": "el chiringuito",
+      "llueve": "llover",
+      "pronóstico": "el pronóstico del tiempo",
+      "tiempo": "el pronóstico del tiempo",
+      "despejado": "despejado",
+      "playa": "la playa",
+      "alquiler": "el coche de alquiler",
+      "gasolinera": "la gasolinera",
+      "llenar": "llenar el depósito",
+      "depósito": "llenar el depósito",
+      "atasco": "el atasco",
+      "rotonda": "la rotonda",
+      "aparcamiento": "el aparcamiento",
+      "zona": "la zona azul",
+      "azul": "la zona azul",
+      "arena": "la arena",
+      "bandera": "la bandera roja",
+      "roja": "la bandera roja",
+      "bañarse": "bañarse",
+      "socorrista": "el socorrista",
+      "olas": "la ola",
+      "medusas": "la medusa",
+      "tumbonas": "la tumbona",
+      "tomar": "tomar el sol",
+      "tormenta": "la tormenta",
+      "gafas": "las gafas de sol",
+      "crema": "la crema solar",
+      "solar": "la crema solar",
+      "flotador": "el flotador",
+      "paraguas": "el paraguas",
+      "sombrilla": "la sombrilla",
+      "multa": "la multa",
+      "pasa": "no pasa nada",
+      "nada": "no pasa nada"
+    }
+  }
+]

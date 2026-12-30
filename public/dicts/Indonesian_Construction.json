@@ -1,0 +1,2444 @@
+[
+  {
+    "name": "proyek",
+    "trans": [
+      "名. 工程项目；工地"
+    ]
+  },
+  {
+    "name": "material",
+    "trans": [
+      "名. 建材，材料"
+    ]
+  },
+  {
+    "name": "membangun",
+    "trans": [
+      "动. 建造，盖"
+    ]
+  },
+  {
+    "name": "pelaksana",
+    "trans": [
+      "名. 施工员"
+    ]
+  },
+  {
+    "name": "insinyur sipil",
+    "trans": [
+      "名. 土木工程师"
+    ]
+  },
+  {
+    "name": "kepala tukang",
+    "trans": [
+      "名. 工匠领班，大师傅（管几个师傅的人）"
+    ]
+  },
+  {
+    "name": "tukang batu",
+    "trans": [
+      "名. 泥瓦工"
+    ]
+  },
+  {
+    "name": "tukang kayu",
+    "trans": [
+      "名. 木工"
+    ]
+  },
+  {
+    "name": "tukang besi",
+    "trans": [
+      "名. 钢筋工"
+    ]
+  },
+  {
+    "name": "tukang cat",
+    "trans": [
+      "名. 油漆工"
+    ]
+  },
+  {
+    "name": "tukang keramik",
+    "trans": [
+      "名. 贴瓷砖的师傅"
+    ]
+  },
+  {
+    "name": "tukang gali",
+    "trans": [
+      "名. 挖土工"
+    ]
+  },
+  {
+    "name": "kenek",
+    "trans": [
+      "名. 小工，师傅的帮手"
+    ]
+  },
+  {
+    "name": "pemborong",
+    "trans": [
+      "名. 承包商；包工头"
+    ]
+  },
+  {
+    "name": "borong",
+    "trans": [
+      "动. 整活包下来（口语，指包工）"
+    ]
+  },
+  {
+    "name": "upah harian",
+    "trans": [
+      "名. 日薪，按天算的工钱"
+    ]
+  },
+  {
+    "name": "subkon",
+    "trans": [
+      "名. 分包商（口语，把全称截短了说）"
+    ]
+  },
+  {
+    "name": "konsultan pengawas",
+    "trans": [
+      "名. 监理，监理公司"
+    ]
+  },
+  {
+    "name": "pemilik proyek",
+    "trans": [
+      "名. 业主（现场也说 owner）"
+    ]
+  },
+  {
+    "name": "konsultan perencana",
+    "trans": [
+      "名. 设计单位"
+    ]
+  },
+  {
+    "name": "arsitek",
+    "trans": [
+      "名. 建筑师"
+    ]
+  },
+  {
+    "name": "manajer proyek",
+    "trans": [
+      "名. 项目经理"
+    ]
+  },
+  {
+    "name": "tower crane",
+    "trans": [
+      "名. 塔吊"
+    ]
+  },
+  {
+    "name": "mobile crane",
+    "trans": [
+      "名. 汽车吊，移动式吊车"
+    ]
+  },
+  {
+    "name": "site manager",
+    "trans": [
+      "名. 现场经理，工地总负责人"
+    ]
+  },
+  {
+    "name": "direksi keet",
+    "trans": [
+      "名. 工地临时办公室"
+    ]
+  },
+  {
+    "name": "bedeng",
+    "trans": [
+      "名. 工棚，工人临时住处"
+    ]
+  },
+  {
+    "name": "pagar proyek",
+    "trans": [
+      "名. 工地围挡"
+    ]
+  },
+  {
+    "name": "papan proyek",
+    "trans": [
+      "名. 工程公示牌"
+    ]
+  },
+  {
+    "name": "gambar kerja",
+    "trans": [
+      "名. 施工图"
+    ]
+  },
+  {
+    "name": "shop drawing",
+    "trans": [
+      "名. 施工深化图"
+    ]
+  },
+  {
+    "name": "as built drawing",
+    "trans": [
+      "名. 竣工图"
+    ]
+  },
+  {
+    "name": "denah",
+    "trans": [
+      "名. 平面图"
+    ]
+  },
+  {
+    "name": "tampak depan",
+    "trans": [
+      "名. 正立面（图）"
+    ]
+  },
+  {
+    "name": "gambar potongan",
+    "trans": [
+      "名. 剖面图"
+    ]
+  },
+  {
+    "name": "gambar detail",
+    "trans": [
+      "名. 节点大样图"
+    ]
+  },
+  {
+    "name": "lantai dasar",
+    "trans": [
+      "名. 一层，底层"
+    ]
+  },
+  {
+    "name": "bordes",
+    "trans": [
+      "名. 楼梯休息平台"
+    ]
+  },
+  {
+    "name": "anak tangga",
+    "trans": [
+      "名. 踏步，梯级"
+    ]
+  },
+  {
+    "name": "shaft",
+    "trans": [
+      "名. 管道井，管井"
+    ]
+  },
+  {
+    "name": "skala",
+    "trans": [
+      "名. 比例，比例尺"
+    ]
+  },
+  {
+    "name": "dimensi",
+    "trans": [
+      "名. 尺寸（长宽高）"
+    ]
+  },
+  {
+    "name": "keterangan gambar",
+    "trans": [
+      "名. 图例，图上说明"
+    ]
+  },
+  {
+    "name": "revisi",
+    "trans": [
+      "名. 修改版，修订"
+    ]
+  },
+  {
+    "name": "perubahan desain",
+    "trans": [
+      "名. 设计变更"
+    ]
+  },
+  {
+    "name": "as",
+    "trans": [
+      "名. 轴线（图纸和放线用）；轴"
+    ]
+  },
+  {
+    "name": "elevasi",
+    "trans": [
+      "名. 标高"
+    ]
+  },
+  {
+    "name": "peil",
+    "trans": [
+      "名. 基准标高（现场叫法）"
+    ]
+  },
+  {
+    "name": "titik acuan",
+    "trans": [
+      "名. 基准点"
+    ]
+  },
+  {
+    "name": "titik koordinat",
+    "trans": [
+      "名. 坐标点"
+    ]
+  },
+  {
+    "name": "juru ukur",
+    "trans": [
+      "名. 测量员（现场也说 surveyor）"
+    ]
+  },
+  {
+    "name": "pengukuran",
+    "trans": [
+      "名. 测量（名词）"
+    ]
+  },
+  {
+    "name": "bowplank",
+    "trans": [
+      "名. 龙门板，放线用的定位木架"
+    ]
+  },
+  {
+    "name": "benang",
+    "trans": [
+      "名. 线；施工拉的准线"
+    ]
+  },
+  {
+    "name": "waterpass",
+    "trans": [
+      "名. 水平尺；水准仪"
+    ]
+  },
+  {
+    "name": "theodolit",
+    "trans": [
+      "名. 经纬仪（规范写法开头不带 h）"
+    ]
+  },
+  {
+    "name": "total station",
+    "trans": [
+      "名. 全站仪"
+    ]
+  },
+  {
+    "name": "selang air",
+    "trans": [
+      "名. 透明水管（装水找平用）"
+    ]
+  },
+  {
+    "name": "unting-unting",
+    "trans": [
+      "名. 吊线锤，铅锤"
+    ]
+  },
+  {
+    "name": "siku",
+    "trans": [
+      "形. 成直角的，方正的；名. 手肘"
+    ]
+  },
+  {
+    "name": "tegak lurus",
+    "trans": [
+      "形. 垂直的"
+    ]
+  },
+  {
+    "name": "kemiringan",
+    "trans": [
+      "名. 坡度，倾斜度"
+    ]
+  },
+  {
+    "name": "marking",
+    "trans": [
+      "名. 弹线，放线标记"
+    ]
+  },
+  {
+    "name": "meter persegi",
+    "trans": [
+      "量. 平方米"
+    ]
+  },
+  {
+    "name": "meter kubik",
+    "trans": [
+      "量. 立方米（正式说法）"
+    ]
+  },
+  {
+    "name": "kubik",
+    "trans": [
+      "量. 方（立方的口语说法）"
+    ]
+  },
+  {
+    "name": "meter lari",
+    "trans": [
+      "量. 延米（按长度计价时用）"
+    ]
+  },
+  {
+    "name": "sak",
+    "trans": [
+      "量. 袋（水泥等）"
+    ]
+  },
+  {
+    "name": "lonjor",
+    "trans": [
+      "量. 根（整根的钢筋、管子）"
+    ]
+  },
+  {
+    "name": "ikat",
+    "trans": [
+      "量. 捆，扎"
+    ]
+  },
+  {
+    "name": "rit",
+    "trans": [
+      "量. 趟，车（运土、运沙）"
+    ]
+  },
+  {
+    "name": "dus",
+    "trans": [
+      "量. 箱，盒（瓷砖等）"
+    ]
+  },
+  {
+    "name": "inci",
+    "trans": [
+      "量. 英寸（管径常用）"
+    ]
+  },
+  {
+    "name": "volume",
+    "trans": [
+      "名. 工程量；体积"
+    ]
+  },
+  {
+    "name": "cek bersama",
+    "trans": [
+      "短语. 一起检查，联合查验"
+    ]
+  },
+  {
+    "name": "salah ukur",
+    "trans": [
+      "短语. 量错尺寸"
+    ]
+  },
+  {
+    "name": "menggotong",
+    "trans": [
+      "动. （几个人）抬"
+    ]
+  },
+  {
+    "name": "memikul",
+    "trans": [
+      "动. 扛，挑"
+    ]
+  },
+  {
+    "name": "melangsir",
+    "trans": [
+      "动. 场内倒运，分几趟搬"
+    ]
+  },
+  {
+    "name": "mengoper",
+    "trans": [
+      "动. 传递，递给下一个人"
+    ]
+  },
+  {
+    "name": "katrol",
+    "trans": [
+      "名. 滑轮，吊料用的轱辘"
+    ]
+  },
+  {
+    "name": "menopang",
+    "trans": [
+      "动. 支撑，撑住"
+    ]
+  },
+  {
+    "name": "melendut",
+    "trans": [
+      "动. 下弯，往下挠"
+    ]
+  },
+  {
+    "name": "ambruk",
+    "trans": [
+      "动. 塌下来，垮掉"
+    ]
+  },
+  {
+    "name": "kekurangan orang",
+    "trans": [
+      "短语. 人手不够"
+    ]
+  },
+  {
+    "name": "pulang kampung",
+    "trans": [
+      "短语. 回老家"
+    ]
+  },
+  {
+    "name": "prakiraan cuaca",
+    "trans": [
+      "名. 天气预报"
+    ]
+  },
+  {
+    "name": "kehujanan",
+    "trans": [
+      "动. 被雨淋"
+    ]
+  },
+  {
+    "name": "berteduh",
+    "trans": [
+      "动. 躲雨，避一避"
+    ]
+  },
+  {
+    "name": "tergenang",
+    "trans": [
+      "动. 积水，被水泡着"
+    ]
+  },
+  {
+    "name": "terhenti",
+    "trans": [
+      "动. 停下来，中断"
+    ]
+  },
+  {
+    "name": "molor",
+    "trans": [
+      "动. 拖延，超出时间（口语）"
+    ]
+  },
+  {
+    "name": "pekerjaan tanah",
+    "trans": [
+      "名. 土方工程"
+    ]
+  },
+  {
+    "name": "pembersihan lahan",
+    "trans": [
+      "名. 清表，清理场地"
+    ]
+  },
+  {
+    "name": "galian",
+    "trans": [
+      "名. 开挖；挖出来的坑、沟"
+    ]
+  },
+  {
+    "name": "penggalian",
+    "trans": [
+      "名. 开挖（指这道工序）"
+    ]
+  },
+  {
+    "name": "bekas galian",
+    "trans": [
+      "名. 挖出来的土"
+    ]
+  },
+  {
+    "name": "beko",
+    "trans": [
+      "名. 挖掘机（工地口语）"
+    ]
+  },
+  {
+    "name": "cangkul",
+    "trans": [
+      "名. 锄头（挖土、和灰用）"
+    ]
+  },
+  {
+    "name": "mencangkul",
+    "trans": [
+      "动. 用锄头挖"
+    ]
+  },
+  {
+    "name": "sekop",
+    "trans": [
+      "名. 铁锹，铲子"
+    ]
+  },
+  {
+    "name": "linggis",
+    "trans": [
+      "名. 撬棍"
+    ]
+  },
+  {
+    "name": "gerobak dorong",
+    "trans": [
+      "名. 手推车"
+    ]
+  },
+  {
+    "name": "urugan",
+    "trans": [
+      "名. 回填土；填方（规范写法里 g 作 k）"
+    ]
+  },
+  {
+    "name": "mengurug",
+    "trans": [
+      "动. 回填，填土"
+    ]
+  },
+  {
+    "name": "tanah urug",
+    "trans": [
+      "名. 回填用的土"
+    ]
+  },
+  {
+    "name": "sirtu",
+    "trans": [
+      "名. 砂石混合料（垫层用）"
+    ]
+  },
+  {
+    "name": "menghamparkan",
+    "trans": [
+      "动. 摊铺，铺开"
+    ]
+  },
+  {
+    "name": "lapis",
+    "trans": [
+      "量. 层"
+    ]
+  },
+  {
+    "name": "memadatkan",
+    "trans": [
+      "动. 夯实，压实"
+    ]
+  },
+  {
+    "name": "pemadatan",
+    "trans": [
+      "名. 夯实，压实作业"
+    ]
+  },
+  {
+    "name": "stamper",
+    "trans": [
+      "名. 打夯机，冲击夯"
+    ]
+  },
+  {
+    "name": "vibro roller",
+    "trans": [
+      "名. 振动压路机"
+    ]
+  },
+  {
+    "name": "uji kepadatan",
+    "trans": [
+      "名. 压实度检测"
+    ]
+  },
+  {
+    "name": "tanah asli",
+    "trans": [
+      "名. 原状土"
+    ]
+  },
+  {
+    "name": "tanah liat",
+    "trans": [
+      "名. 黏土"
+    ]
+  },
+  {
+    "name": "tanah lunak",
+    "trans": [
+      "名. 软土"
+    ]
+  },
+  {
+    "name": "tanah keras",
+    "trans": [
+      "名. 硬土层，持力层"
+    ]
+  },
+  {
+    "name": "uji tanah",
+    "trans": [
+      "名. 地勘试验，土质检测"
+    ]
+  },
+  {
+    "name": "sondir",
+    "trans": [
+      "名. 静力触探"
+    ]
+  },
+  {
+    "name": "daya dukung",
+    "trans": [
+      "名. 承载力"
+    ]
+  },
+  {
+    "name": "penurunan tanah",
+    "trans": [
+      "名. 地基沉降"
+    ]
+  },
+  {
+    "name": "air tanah",
+    "trans": [
+      "名. 地下水"
+    ]
+  },
+  {
+    "name": "muka air tanah",
+    "trans": [
+      "名. 地下水位"
+    ]
+  },
+  {
+    "name": "menyedot",
+    "trans": [
+      "动. 抽（水），吸"
+    ]
+  },
+  {
+    "name": "pompa celup",
+    "trans": [
+      "名. 潜水泵"
+    ]
+  },
+  {
+    "name": "dewatering",
+    "trans": [
+      "名. 基坑降水，排水"
+    ]
+  },
+  {
+    "name": "drainase",
+    "trans": [
+      "名. 排水系统"
+    ]
+  },
+  {
+    "name": "gorong-gorong",
+    "trans": [
+      "名. 涵管，涵洞"
+    ]
+  },
+  {
+    "name": "turap",
+    "trans": [
+      "名. 挡土桩墙，板桩支护"
+    ]
+  },
+  {
+    "name": "sheet pile",
+    "trans": [
+      "名. 钢板桩，板桩"
+    ]
+  },
+  {
+    "name": "dinding penahan tanah",
+    "trans": [
+      "名. 挡土墙"
+    ]
+  },
+  {
+    "name": "bronjong",
+    "trans": [
+      "名. 石笼（铁丝网装石头护坡）"
+    ]
+  },
+  {
+    "name": "pondasi",
+    "trans": [
+      "名. 地基，基础（标准写法用 f 开头）"
+    ]
+  },
+  {
+    "name": "pondasi tapak",
+    "trans": [
+      "名. 独立基础"
+    ]
+  },
+  {
+    "name": "pondasi batu kali",
+    "trans": [
+      "名. 毛石基础"
+    ]
+  },
+  {
+    "name": "cakar ayam",
+    "trans": [
+      "名. 民房柱下的扩大基础（俗称，像鸡爪）"
+    ]
+  },
+  {
+    "name": "tiang pancang",
+    "trans": [
+      "名. 打入桩，预制桩"
+    ]
+  },
+  {
+    "name": "memancang",
+    "trans": [
+      "动. 打桩"
+    ]
+  },
+  {
+    "name": "bore pile",
+    "trans": [
+      "名. 钻孔灌注桩"
+    ]
+  },
+  {
+    "name": "kepala tiang",
+    "trans": [
+      "名. 桩头"
+    ]
+  },
+  {
+    "name": "uji beban",
+    "trans": [
+      "名. 荷载试验（试桩）"
+    ]
+  },
+  {
+    "name": "pile cap",
+    "trans": [
+      "名. 承台"
+    ]
+  },
+  {
+    "name": "sloof",
+    "trans": [
+      "名. 地梁"
+    ]
+  },
+  {
+    "name": "lantai kerja",
+    "trans": [
+      "名. 素混凝土垫层"
+    ]
+  },
+  {
+    "name": "beton",
+    "trans": [
+      "名. 混凝土"
+    ]
+  },
+  {
+    "name": "semen",
+    "trans": [
+      "名. 水泥"
+    ]
+  },
+  {
+    "name": "kerikil",
+    "trans": [
+      "名. 砾石，小石子"
+    ]
+  },
+  {
+    "name": "split",
+    "trans": [
+      "名. 机碎石（混凝土用）"
+    ]
+  },
+  {
+    "name": "pasir beton",
+    "trans": [
+      "名. 粗砂，混凝土用砂"
+    ]
+  },
+  {
+    "name": "adukan",
+    "trans": [
+      "名. 拌合料，砂浆"
+    ]
+  },
+  {
+    "name": "perbandingan",
+    "trans": [
+      "名. 配比；对比"
+    ]
+  },
+  {
+    "name": "campuran beton",
+    "trans": [
+      "名. 混凝土配合比"
+    ]
+  },
+  {
+    "name": "mutu beton",
+    "trans": [
+      "名. 混凝土强度等级"
+    ]
+  },
+  {
+    "name": "ready mix",
+    "trans": [
+      "名. 商品混凝土"
+    ]
+  },
+  {
+    "name": "truk mixer",
+    "trans": [
+      "名. 混凝土搅拌车（工地也说 molen）"
+    ]
+  },
+  {
+    "name": "molen",
+    "trans": [
+      "名. 搅拌机；搅拌车（口语）"
+    ]
+  },
+  {
+    "name": "pompa beton",
+    "trans": [
+      "名. 混凝土泵车，输送泵"
+    ]
+  },
+  {
+    "name": "pipa tremie",
+    "trans": [
+      "名. 水下浇筑用的导管（灌注桩用）"
+    ]
+  },
+  {
+    "name": "mengecor",
+    "trans": [
+      "动. 浇筑混凝土"
+    ]
+  },
+  {
+    "name": "pengecoran",
+    "trans": [
+      "名. 浇筑（名词）"
+    ]
+  },
+  {
+    "name": "menyambung cor",
+    "trans": [
+      "短语. 接茬浇筑，分次接着浇"
+    ]
+  },
+  {
+    "name": "batas cor",
+    "trans": [
+      "名. 施工缝，浇筑分界"
+    ]
+  },
+  {
+    "name": "vibrator",
+    "trans": [
+      "名. 振动棒"
+    ]
+  },
+  {
+    "name": "menggetarkan",
+    "trans": [
+      "动. 振捣；使震动"
+    ]
+  },
+  {
+    "name": "slump",
+    "trans": [
+      "名. 坍落度"
+    ]
+  },
+  {
+    "name": "uji slump",
+    "trans": [
+      "名. 坍落度试验"
+    ]
+  },
+  {
+    "name": "benda uji",
+    "trans": [
+      "名. 试块，试件"
+    ]
+  },
+  {
+    "name": "kuat tekan",
+    "trans": [
+      "名. 抗压强度"
+    ]
+  },
+  {
+    "name": "umur beton",
+    "trans": [
+      "名. 混凝土龄期"
+    ]
+  },
+  {
+    "name": "mengeras",
+    "trans": [
+      "动. 变硬，凝固"
+    ]
+  },
+  {
+    "name": "curing",
+    "trans": [
+      "名. 混凝土养护"
+    ]
+  },
+  {
+    "name": "karung goni",
+    "trans": [
+      "名. 麻袋（盖住混凝土保湿）"
+    ]
+  },
+  {
+    "name": "beton keropos",
+    "trans": [
+      "名. 蜂窝麻面，混凝土不密实"
+    ]
+  },
+  {
+    "name": "retak rambut",
+    "trans": [
+      "名. 发丝裂缝"
+    ]
+  },
+  {
+    "name": "grouting",
+    "trans": [
+      "名. 灌浆"
+    ]
+  },
+  {
+    "name": "water stop",
+    "trans": [
+      "名. 止水带"
+    ]
+  },
+  {
+    "name": "core drill",
+    "trans": [
+      "名. 水钻，取芯钻机"
+    ]
+  },
+  {
+    "name": "bobok",
+    "trans": [
+      "动. 凿掉，剔凿（口语）"
+    ]
+  },
+  {
+    "name": "pahat",
+    "trans": [
+      "名. 凿子"
+    ]
+  },
+  {
+    "name": "beton bertulang",
+    "trans": [
+      "名. 钢筋混凝土"
+    ]
+  },
+  {
+    "name": "beton pracetak",
+    "trans": [
+      "名. 预制混凝土"
+    ]
+  },
+  {
+    "name": "zat aditif",
+    "trans": [
+      "名. 外加剂"
+    ]
+  },
+  {
+    "name": "kolom",
+    "trans": [
+      "名. 柱子；（表格的）栏"
+    ]
+  },
+  {
+    "name": "balok",
+    "trans": [
+      "名. 梁；方木"
+    ]
+  },
+  {
+    "name": "pelat lantai",
+    "trans": [
+      "名. 楼板"
+    ]
+  },
+  {
+    "name": "dak",
+    "trans": [
+      "名. 混凝土平屋面，平台板"
+    ]
+  },
+  {
+    "name": "ring balok",
+    "trans": [
+      "名. 圈梁"
+    ]
+  },
+  {
+    "name": "kolom praktis",
+    "trans": [
+      "名. 构造柱"
+    ]
+  },
+  {
+    "name": "besi beton",
+    "trans": [
+      "名. 钢筋（工地叫法）"
+    ]
+  },
+  {
+    "name": "tulangan",
+    "trans": [
+      "名. 钢筋（图纸和规范用语）"
+    ]
+  },
+  {
+    "name": "besi ulir",
+    "trans": [
+      "名. 螺纹钢"
+    ]
+  },
+  {
+    "name": "besi polos",
+    "trans": [
+      "名. 光圆钢筋，圆钢"
+    ]
+  },
+  {
+    "name": "besi banci",
+    "trans": [
+      "名. 尺寸不足的非标钢筋（工地俗称；后一个词单说是骂人话）"
+    ]
+  },
+  {
+    "name": "besi sepuluh",
+    "trans": [
+      "名. 十毫米钢筋（直径就这么叫）"
+    ]
+  },
+  {
+    "name": "pembesian",
+    "trans": [
+      "名. 钢筋工程，配筋"
+    ]
+  },
+  {
+    "name": "sengkang",
+    "trans": [
+      "名. 箍筋（图纸用语）"
+    ]
+  },
+  {
+    "name": "begel",
+    "trans": [
+      "名. 箍筋（师傅口语）"
+    ]
+  },
+  {
+    "name": "kawat bendrat",
+    "trans": [
+      "名. 扎丝"
+    ]
+  },
+  {
+    "name": "wiremesh",
+    "trans": [
+      "名. 焊接钢筋网片"
+    ]
+  },
+  {
+    "name": "stek",
+    "trans": [
+      "名. 预留插筋；扦插的枝条"
+    ]
+  },
+  {
+    "name": "kaki ayam",
+    "trans": [
+      "名. 马凳筋（撑住上层钢筋）"
+    ]
+  },
+  {
+    "name": "tahu beton",
+    "trans": [
+      "名. 保护层垫块（像豆腐块）"
+    ]
+  },
+  {
+    "name": "selimut beton",
+    "trans": [
+      "名. 钢筋保护层"
+    ]
+  },
+  {
+    "name": "mengganjal",
+    "trans": [
+      "动. 垫，塞住"
+    ]
+  },
+  {
+    "name": "jarak tulangan",
+    "trans": [
+      "名. 钢筋间距"
+    ]
+  },
+  {
+    "name": "panjang lewatan",
+    "trans": [
+      "名. 搭接长度"
+    ]
+  },
+  {
+    "name": "bar bender",
+    "trans": [
+      "名. 钢筋弯曲机"
+    ]
+  },
+  {
+    "name": "bar cutter",
+    "trans": [
+      "名. 钢筋切断机"
+    ]
+  },
+  {
+    "name": "membengkokkan",
+    "trans": [
+      "动. 弄弯，折弯"
+    ]
+  },
+  {
+    "name": "bekisting",
+    "trans": [
+      "名. 模板"
+    ]
+  },
+  {
+    "name": "memasang bekisting",
+    "trans": [
+      "短语. 支模"
+    ]
+  },
+  {
+    "name": "bongkar bekisting",
+    "trans": [
+      "短语. 拆模"
+    ]
+  },
+  {
+    "name": "minyak bekisting",
+    "trans": [
+      "名. 脱模剂"
+    ]
+  },
+  {
+    "name": "multipleks",
+    "trans": [
+      "名. 多层胶合板"
+    ]
+  },
+  {
+    "name": "kaso",
+    "trans": [
+      "名. 小方木（木龙骨）"
+    ]
+  },
+  {
+    "name": "steger",
+    "trans": [
+      "名. 脚手架（口语；现场也说 scaffolding）"
+    ]
+  },
+  {
+    "name": "kokoh",
+    "trans": [
+      "形. 牢固的，稳当的"
+    ]
+  },
+  {
+    "name": "pipa support",
+    "trans": [
+      "名. 可调钢支撑"
+    ]
+  },
+  {
+    "name": "tiang penyangga",
+    "trans": [
+      "名. 临时支柱"
+    ]
+  },
+  {
+    "name": "konstruksi baja",
+    "trans": [
+      "名. 钢结构"
+    ]
+  },
+  {
+    "name": "baja ringan",
+    "trans": [
+      "名. 轻钢（屋架常用）"
+    ]
+  },
+  {
+    "name": "rangka",
+    "trans": [
+      "名. 骨架，框架"
+    ]
+  },
+  {
+    "name": "kuda-kuda",
+    "trans": [
+      "名. 屋架，人字架"
+    ]
+  },
+  {
+    "name": "gording",
+    "trans": [
+      "名. 檩条"
+    ]
+  },
+  {
+    "name": "reng",
+    "trans": [
+      "名. 挂瓦条"
+    ]
+  },
+  {
+    "name": "H-beam",
+    "trans": [
+      "名. H 型钢"
+    ]
+  },
+  {
+    "name": "besi siku",
+    "trans": [
+      "名. 角钢"
+    ]
+  },
+  {
+    "name": "kanal C",
+    "trans": [
+      "名. C 型钢"
+    ]
+  },
+  {
+    "name": "besi hollow",
+    "trans": [
+      "名. 方管，方钢管"
+    ]
+  },
+  {
+    "name": "galvanis",
+    "trans": [
+      "名. 镀锌（钢材）"
+    ]
+  },
+  {
+    "name": "angkur",
+    "trans": [
+      "名. 地脚螺栓，预埋螺栓"
+    ]
+  },
+  {
+    "name": "baut mutu tinggi",
+    "trans": [
+      "名. 高强螺栓"
+    ]
+  },
+  {
+    "name": "dynabolt",
+    "trans": [
+      "名. 膨胀螺栓"
+    ]
+  },
+  {
+    "name": "fisher",
+    "trans": [
+      "名. 塑料胀塞，胀管"
+    ]
+  },
+  {
+    "name": "ikatan angin",
+    "trans": [
+      "名. 风撑，抗风支撑"
+    ]
+  },
+  {
+    "name": "spandek",
+    "trans": [
+      "名. 彩钢瓦，压型钢板"
+    ]
+  },
+  {
+    "name": "tembok",
+    "trans": [
+      "名. 墙（砖砌的）"
+    ]
+  },
+  {
+    "name": "bata",
+    "trans": [
+      "名. 砖"
+    ]
+  },
+  {
+    "name": "bata merah",
+    "trans": [
+      "名. 红砖"
+    ]
+  },
+  {
+    "name": "bata ringan",
+    "trans": [
+      "名. 加气块，轻质砖（也叫 hebel）"
+    ]
+  },
+  {
+    "name": "batako",
+    "trans": [
+      "名. 水泥砖，空心砌块"
+    ]
+  },
+  {
+    "name": "batu kali",
+    "trans": [
+      "名. 毛石，河石"
+    ]
+  },
+  {
+    "name": "spesi",
+    "trans": [
+      "名. 砌筑砂浆"
+    ]
+  },
+  {
+    "name": "semen instan",
+    "trans": [
+      "名. 干混砂浆，加水即用"
+    ]
+  },
+  {
+    "name": "sendok semen",
+    "trans": [
+      "名. 瓦刀，抹灰铲"
+    ]
+  },
+  {
+    "name": "plesteran",
+    "trans": [
+      "名. 抹灰层，底灰"
+    ]
+  },
+  {
+    "name": "memplester",
+    "trans": [
+      "动. 抹灰，抹底灰"
+    ]
+  },
+  {
+    "name": "acian",
+    "trans": [
+      "名. 水泥净浆面层"
+    ]
+  },
+  {
+    "name": "mengaci",
+    "trans": [
+      "动. 抹面层，收光"
+    ]
+  },
+  {
+    "name": "kepalaan",
+    "trans": [
+      "名. 灰饼，冲筋（抹灰找平的标志）"
+    ]
+  },
+  {
+    "name": "jidar",
+    "trans": [
+      "名. 刮杠，长刮尺"
+    ]
+  },
+  {
+    "name": "roskam",
+    "trans": [
+      "名. 抹子，抹泥板"
+    ]
+  },
+  {
+    "name": "nat",
+    "trans": [
+      "名. 砖缝，瓷砖缝"
+    ]
+  },
+  {
+    "name": "kawat ayam",
+    "trans": [
+      "名. 六角铁丝网（抹灰防裂用）"
+    ]
+  },
+  {
+    "name": "roster",
+    "trans": [
+      "名. 花格砖，通风砖"
+    ]
+  },
+  {
+    "name": "keramik",
+    "trans": [
+      "名. 瓷砖"
+    ]
+  },
+  {
+    "name": "granit",
+    "trans": [
+      "名. 花岗岩；仿石大砖"
+    ]
+  },
+  {
+    "name": "marmer",
+    "trans": [
+      "名. 大理石"
+    ]
+  },
+  {
+    "name": "kopong",
+    "trans": [
+      "形. 空鼓的，里面空的（口语）"
+    ]
+  },
+  {
+    "name": "semen nat",
+    "trans": [
+      "名. 填缝剂"
+    ]
+  },
+  {
+    "name": "plin",
+    "trans": [
+      "名. 踢脚线"
+    ]
+  },
+  {
+    "name": "lantai vinil",
+    "trans": [
+      "名. 塑胶地板，PVC 地板"
+    ]
+  },
+  {
+    "name": "gipsum",
+    "trans": [
+      "名. 石膏板"
+    ]
+  },
+  {
+    "name": "papan GRC",
+    "trans": [
+      "名. 玻纤水泥板（耐潮）"
+    ]
+  },
+  {
+    "name": "partisi",
+    "trans": [
+      "名. 隔断，隔墙"
+    ]
+  },
+  {
+    "name": "lis",
+    "trans": [
+      "名. 装饰线条，收边条"
+    ]
+  },
+  {
+    "name": "kompon",
+    "trans": [
+      "名. 石膏板接缝腻子"
+    ]
+  },
+  {
+    "name": "dempul",
+    "trans": [
+      "名. 填补腻子（木头、铁件）"
+    ]
+  },
+  {
+    "name": "plamir",
+    "trans": [
+      "名. 墙面腻子"
+    ]
+  },
+  {
+    "name": "cat tembok",
+    "trans": [
+      "名. 墙漆，乳胶漆"
+    ]
+  },
+  {
+    "name": "cat minyak",
+    "trans": [
+      "名. 油性漆"
+    ]
+  },
+  {
+    "name": "cat eksterior",
+    "trans": [
+      "名. 外墙漆"
+    ]
+  },
+  {
+    "name": "rol cat",
+    "trans": [
+      "名. 滚筒刷"
+    ]
+  },
+  {
+    "name": "belang",
+    "trans": [
+      "形. 颜色深浅不匀的，发花的"
+    ]
+  },
+  {
+    "name": "menggelembung",
+    "trans": [
+      "动. 起泡，鼓起来"
+    ]
+  },
+  {
+    "name": "mengelupas",
+    "trans": [
+      "动. 起皮，脱落"
+    ]
+  },
+  {
+    "name": "lembap",
+    "trans": [
+      "形. 潮湿的"
+    ]
+  },
+  {
+    "name": "kusen",
+    "trans": [
+      "名. 门框，窗框"
+    ]
+  },
+  {
+    "name": "daun pintu",
+    "trans": [
+      "名. 门扇"
+    ]
+  },
+  {
+    "name": "gagang pintu",
+    "trans": [
+      "名. 门把手"
+    ]
+  },
+  {
+    "name": "kaca tempered",
+    "trans": [
+      "名. 钢化玻璃"
+    ]
+  },
+  {
+    "name": "rolling door",
+    "trans": [
+      "名. 卷帘门"
+    ]
+  },
+  {
+    "name": "railing",
+    "trans": [
+      "名. 栏杆扶手"
+    ]
+  },
+  {
+    "name": "kanopi",
+    "trans": [
+      "名. 雨棚"
+    ]
+  },
+  {
+    "name": "sealant",
+    "trans": [
+      "名. 密封胶"
+    ]
+  },
+  {
+    "name": "silikon",
+    "trans": [
+      "名. 硅胶，玻璃胶"
+    ]
+  },
+  {
+    "name": "waterproofing",
+    "trans": [
+      "名. 防水（层、工程）"
+    ]
+  },
+  {
+    "name": "kedap air",
+    "trans": [
+      "形. 不透水的"
+    ]
+  },
+  {
+    "name": "tes rendam",
+    "trans": [
+      "名. 闭水试验"
+    ]
+  },
+  {
+    "name": "talang",
+    "trans": [
+      "名. 天沟，檐沟"
+    ]
+  },
+  {
+    "name": "bubungan",
+    "trans": [
+      "名. 屋脊"
+    ]
+  },
+  {
+    "name": "lisplang",
+    "trans": [
+      "名. 封檐板"
+    ]
+  },
+  {
+    "name": "lapuk",
+    "trans": [
+      "形. 腐朽的，烂掉的"
+    ]
+  },
+  {
+    "name": "finishing",
+    "trans": [
+      "名. 收尾装修，饰面工程"
+    ]
+  },
+  {
+    "name": "puing",
+    "trans": [
+      "名. 建筑垃圾，碎砖烂瓦"
+    ]
+  },
+  {
+    "name": "instalasi air",
+    "trans": [
+      "名. 给排水管道安装"
+    ]
+  },
+  {
+    "name": "pipa paralon",
+    "trans": [
+      "名. 塑料水管，PVC 管"
+    ]
+  },
+  {
+    "name": "air kotor",
+    "trans": [
+      "名. 污水"
+    ]
+  },
+  {
+    "name": "pipa buangan",
+    "trans": [
+      "名. 排水管"
+    ]
+  },
+  {
+    "name": "elbow",
+    "trans": [
+      "名. 弯头（管件，也叫 keni）"
+    ]
+  },
+  {
+    "name": "sambungan T",
+    "trans": [
+      "名. 三通"
+    ]
+  },
+  {
+    "name": "sok",
+    "trans": [
+      "名. 直接头（接两根直管的管件）"
+    ]
+  },
+  {
+    "name": "dop",
+    "trans": [
+      "名. 管帽，堵头"
+    ]
+  },
+  {
+    "name": "seal tape",
+    "trans": [
+      "名. 生料带"
+    ]
+  },
+  {
+    "name": "melilitkan",
+    "trans": [
+      "动. 缠绕，绕上"
+    ]
+  },
+  {
+    "name": "ulir",
+    "trans": [
+      "名. 螺纹"
+    ]
+  },
+  {
+    "name": "stop keran",
+    "trans": [
+      "名. 截止阀，水管总开关"
+    ]
+  },
+  {
+    "name": "kloset duduk",
+    "trans": [
+      "名. 坐便器，马桶"
+    ]
+  },
+  {
+    "name": "kloset jongkok",
+    "trans": [
+      "名. 蹲便器"
+    ]
+  },
+  {
+    "name": "floor drain",
+    "trans": [
+      "名. 地漏"
+    ]
+  },
+  {
+    "name": "septic tank",
+    "trans": [
+      "名. 化粪池（规范写法 tangki septik）"
+    ]
+  },
+  {
+    "name": "sumur resapan",
+    "trans": [
+      "名. 渗水井"
+    ]
+  },
+  {
+    "name": "sumur bor",
+    "trans": [
+      "名. 机井，钻的水井"
+    ]
+  },
+  {
+    "name": "bak kontrol",
+    "trans": [
+      "名. 检查井，窨井"
+    ]
+  },
+  {
+    "name": "tandon",
+    "trans": [
+      "名. 水箱，储水罐"
+    ]
+  },
+  {
+    "name": "tes tekan",
+    "trans": [
+      "名. 管道打压试验"
+    ]
+  },
+  {
+    "name": "menanam pipa",
+    "trans": [
+      "短语. 埋管"
+    ]
+  },
+  {
+    "name": "sparing",
+    "trans": [
+      "名. 预留洞，预埋套管"
+    ]
+  },
+  {
+    "name": "inbow",
+    "trans": [
+      "形. 暗装的，嵌墙的"
+    ]
+  },
+  {
+    "name": "outbow",
+    "trans": [
+      "形. 明装的，露在外面的"
+    ]
+  },
+  {
+    "name": "instalasi listrik",
+    "trans": [
+      "名. 电气线路安装"
+    ]
+  },
+  {
+    "name": "menarik kabel",
+    "trans": [
+      "短语. 穿线，拉线"
+    ]
+  },
+  {
+    "name": "pipa conduit",
+    "trans": [
+      "名. 穿线管"
+    ]
+  },
+  {
+    "name": "kabel tray",
+    "trans": [
+      "名. 电缆桥架"
+    ]
+  },
+  {
+    "name": "titik lampu",
+    "trans": [
+      "名. 灯位"
+    ]
+  },
+  {
+    "name": "fitting lampu",
+    "trans": [
+      "名. 灯座"
+    ]
+  },
+  {
+    "name": "penangkal petir",
+    "trans": [
+      "名. 避雷针，防雷装置"
+    ]
+  },
+  {
+    "name": "ducting",
+    "trans": [
+      "名. 通风管，空调风管"
+    ]
+  },
+  {
+    "name": "unit outdoor",
+    "trans": [
+      "名. 空调外机"
+    ]
+  },
+  {
+    "name": "exhaust fan",
+    "trans": [
+      "名. 排风扇"
+    ]
+  },
+  {
+    "name": "sprinkler",
+    "trans": [
+      "名. 消防喷淋头"
+    ]
+  },
+  {
+    "name": "manhole",
+    "trans": [
+      "名. 人孔，检修井口"
+    ]
+  },
+  {
+    "name": "utilitas",
+    "trans": [
+      "名. 地下管线等公用设施"
+    ]
+  },
+  {
+    "name": "aspal",
+    "trans": [
+      "名. 沥青；柏油路面"
+    ]
+  },
+  {
+    "name": "hotmix",
+    "trans": [
+      "名. 热拌沥青混合料"
+    ]
+  },
+  {
+    "name": "pengaspalan",
+    "trans": [
+      "名. 铺沥青"
+    ]
+  },
+  {
+    "name": "asphalt finisher",
+    "trans": [
+      "名. 沥青摊铺机"
+    ]
+  },
+  {
+    "name": "tandem roller",
+    "trans": [
+      "名. 双钢轮压路机"
+    ]
+  },
+  {
+    "name": "badan jalan",
+    "trans": [
+      "名. 路面主体（含车行道和路肩）"
+    ]
+  },
+  {
+    "name": "perkerasan jalan",
+    "trans": [
+      "名. 路面结构层"
+    ]
+  },
+  {
+    "name": "lapis pondasi",
+    "trans": [
+      "名. 基层（路面下的结构层）"
+    ]
+  },
+  {
+    "name": "pelebaran jalan",
+    "trans": [
+      "名. 道路拓宽"
+    ]
+  },
+  {
+    "name": "kanstin",
+    "trans": [
+      "名. 路缘石，马路牙子"
+    ]
+  },
+  {
+    "name": "paving block",
+    "trans": [
+      "名. 路面砖，地砖（室外）"
+    ]
+  },
+  {
+    "name": "marka jalan",
+    "trans": [
+      "名. 道路标线"
+    ]
+  },
+  {
+    "name": "median jalan",
+    "trans": [
+      "名. 道路中央隔离带"
+    ]
+  },
+  {
+    "name": "U-ditch",
+    "trans": [
+      "名. 预制 U 型排水沟"
+    ]
+  },
+  {
+    "name": "box culvert",
+    "trans": [
+      "名. 箱涵"
+    ]
+  },
+  {
+    "name": "jalan layang",
+    "trans": [
+      "名. 高架桥（现场也说 flyover）"
+    ]
+  },
+  {
+    "name": "girder",
+    "trans": [
+      "名. 桥的大梁（T 梁、箱梁）"
+    ]
+  },
+  {
+    "name": "bentang",
+    "trans": [
+      "名. 跨度"
+    ]
+  },
+  {
+    "name": "pilar",
+    "trans": [
+      "名. 桥墩；柱子"
+    ]
+  },
+  {
+    "name": "abutment",
+    "trans": [
+      "名. 桥台"
+    ]
+  },
+  {
+    "name": "oprit",
+    "trans": [
+      "名. 桥头引道"
+    ]
+  },
+  {
+    "name": "siar muai",
+    "trans": [
+      "名. 伸缩缝"
+    ]
+  },
+  {
+    "name": "terowongan",
+    "trans": [
+      "名. 隧道"
+    ]
+  },
+  {
+    "name": "bendungan",
+    "trans": [
+      "名. 水坝"
+    ]
+  },
+  {
+    "name": "irigasi",
+    "trans": [
+      "名. 灌溉（工程、渠道）"
+    ]
+  },
+  {
+    "name": "pengalihan arus",
+    "trans": [
+      "名. 交通疏导，改道"
+    ]
+  },
+  {
+    "name": "jalan sementara",
+    "trans": [
+      "名. 施工便道"
+    ]
+  },
+  {
+    "name": "tender",
+    "trans": [
+      "名. 招标，投标"
+    ]
+  },
+  {
+    "name": "RAB",
+    "trans": [
+      "名. 工程预算书（三个词的缩写）"
+    ]
+  },
+  {
+    "name": "harga satuan",
+    "trans": [
+      "名. 单价"
+    ]
+  },
+  {
+    "name": "BoQ",
+    "trans": [
+      "名. 工程量清单（英文缩写）"
+    ]
+  },
+  {
+    "name": "nilai kontrak",
+    "trans": [
+      "名. 合同金额"
+    ]
+  },
+  {
+    "name": "lumpsum",
+    "trans": [
+      "形. 总价包干的"
+    ]
+  },
+  {
+    "name": "SPMK",
+    "trans": [
+      "名. 开工令（官方文件的缩写）"
+    ]
+  },
+  {
+    "name": "jaminan pelaksanaan",
+    "trans": [
+      "名. 履约保函，履约担保"
+    ]
+  },
+  {
+    "name": "mobilisasi",
+    "trans": [
+      "名. 进场（人员、设备）"
+    ]
+  },
+  {
+    "name": "demobilisasi",
+    "trans": [
+      "名. 退场，撤场"
+    ]
+  },
+  {
+    "name": "peletakan batu pertama",
+    "trans": [
+      "名. 奠基仪式"
+    ]
+  },
+  {
+    "name": "metode kerja",
+    "trans": [
+      "名. 施工方案，施工方法"
+    ]
+  },
+  {
+    "name": "jadwal pelaksanaan",
+    "trans": [
+      "名. 施工进度计划"
+    ]
+  },
+  {
+    "name": "masa pelaksanaan",
+    "trans": [
+      "名. 工期（合同写的天数）"
+    ]
+  },
+  {
+    "name": "progres",
+    "trans": [
+      "名. 进度，进展"
+    ]
+  },
+  {
+    "name": "kurva S",
+    "trans": [
+      "名. 进度曲线（计划和实际对比图）"
+    ]
+  },
+  {
+    "name": "tertinggal",
+    "trans": [
+      "动. 落后，跟不上"
+    ]
+  },
+  {
+    "name": "milestone",
+    "trans": [
+      "名. 节点，关键工期节点"
+    ]
+  },
+  {
+    "name": "laporan harian",
+    "trans": [
+      "名. 施工日报"
+    ]
+  },
+  {
+    "name": "foto progres",
+    "trans": [
+      "名. 进度照片"
+    ]
+  },
+  {
+    "name": "contoh material",
+    "trans": [
+      "名. 材料样品"
+    ]
+  },
+  {
+    "name": "opname lapangan",
+    "trans": [
+      "名. 现场量方，核实完成量"
+    ]
+  },
+  {
+    "name": "termin",
+    "trans": [
+      "名. 分期付款的一期，进度款"
+    ]
+  },
+  {
+    "name": "cair",
+    "trans": [
+      "动. （款项）到账，放款；形. 液态的"
+    ]
+  },
+  {
+    "name": "pekerjaan tambah",
+    "trans": [
+      "名. 增加的工程量，签证活"
+    ]
+  },
+  {
+    "name": "pekerjaan kurang",
+    "trans": [
+      "名. 减少的工程量，核减项"
+    ]
+  },
+  {
+    "name": "adendum",
+    "trans": [
+      "名. 补充协议，合同变更条款"
+    ]
+  },
+  {
+    "name": "perpanjangan waktu",
+    "trans": [
+      "名. 工期延长，延期"
+    ]
+  },
+  {
+    "name": "denda keterlambatan",
+    "trans": [
+      "名. 误工违约金，逾期罚款"
+    ]
+  },
+  {
+    "name": "keadaan kahar",
+    "trans": [
+      "名. 不可抗力"
+    ]
+  },
+  {
+    "name": "putus kontrak",
+    "trans": [
+      "短语. 解除合同，中止合作"
+    ]
+  },
+  {
+    "name": "serah terima pertama",
+    "trans": [
+      "名. 初步验收移交（质保期从这时开始）"
+    ]
+  },
+  {
+    "name": "PHO",
+    "trans": [
+      "名. 初验移交（英文缩写）"
+    ]
+  },
+  {
+    "name": "FHO",
+    "trans": [
+      "名. 最终移交（英文缩写，质保期满后）"
+    ]
+  },
+  {
+    "name": "berita acara",
+    "trans": [
+      "名. 现场纪要，签字确认书"
+    ]
+  },
+  {
+    "name": "BAST",
+    "trans": [
+      "名. 移交验收证书（四个词的缩写）"
+    ]
+  },
+  {
+    "name": "masa pemeliharaan",
+    "trans": [
+      "名. 质保期，缺陷责任期"
+    ]
+  },
+  {
+    "name": "retensi",
+    "trans": [
+      "名. 质保金，保留金"
+    ]
+  },
+  {
+    "name": "defect list",
+    "trans": [
+      "名. 整改清单，缺陷清单"
+    ]
+  },
+  {
+    "name": "NCR",
+    "trans": [
+      "名. 不合格通知，整改单（英文缩写）"
+    ]
+  },
+  {
+    "name": "mangkrak",
+    "trans": [
+      "形. 烂尾的，停工荒废的"
+    ]
+  },
+  {
+    "name": "SNI",
+    "trans": [
+      "名. 印尼国家标准（缩写）"
+    ]
+  },
+  {
+    "name": "TKDN",
+    "trans": [
+      "名. 国产化率，本地含量比例（缩写）"
+    ]
+  },
+  {
+    "name": "PBG",
+    "trans": [
+      "名. 建筑许可（缩写，取代旧的 IMB）"
+    ]
+  },
+  {
+    "name": "SLF",
+    "trans": [
+      "名. 建筑可使用证明（缩写，完工后办）"
+    ]
+  },
+  {
+    "name": "persetujuan bangunan gedung",
+    "trans": [
+      "名. 建筑许可（全称）"
+    ]
+  }
+]

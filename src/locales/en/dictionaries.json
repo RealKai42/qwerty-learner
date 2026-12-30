@@ -2658,13 +2658,237 @@
       "name": "Goethe A2",
       "description": "Words that the German A2 exam adds to A1, by topic, with Chinese translations"
     },
+    "goethe-b1": {
+      "name": "Goethe B1",
+      "description": "Words that the German B1 exam adds to A1 and A2, with Chinese translations"
+    },
+    "german-b2": {
+      "name": "German B2",
+      "description": "Words for level B2 that are not in the B1 word list, with Chinese translations and an example sentence for each"
+    },
+    "german-academic": {
+      "name": "Academic German and TestDaF",
+      "description": "Words for lectures, charts, papers and the TestDaF exam, with Chinese translations and an example sentence for each"
+    },
+    "german-irregular-verbs": {
+      "name": "German Irregular Verbs",
+      "description": "Type the infinitive, the past tense and the past participle together, with Chinese translations and an example sentence for each"
+    },
+    "german-verb-prepositions": {
+      "name": "German Verbs with Prepositions",
+      "description": "Verbs with the prepositions that belong to them, and the case that follows, with Chinese translations and an example sentence for each"
+    },
+    "german-adjective-noun-prepositions": {
+      "name": "German Adjectives and Nouns with Prepositions",
+      "description": "Adjectives and nouns with the prepositions that belong to them, and the case that follows, with Chinese translations and an example sentence for each"
+    },
+    "german-noun-verb-phrases": {
+      "name": "German Noun-Verb Phrases",
+      "description": "Fixed phrases of a noun and a verb, common in writing and in exams, with Chinese translations and an example sentence for each"
+    },
+    "german-verb-families": {
+      "name": "German Verb Families",
+      "description": "Mostly known verbs, side by side to tell their prefixes apart, with Chinese translations and an example sentence for each"
+    },
+    "german-idioms": {
+      "name": "Common German Idioms",
+      "description": "Idioms of everyday speech, with Chinese translations and an example sentence for each"
+    },
+    "german-office-visits": {
+      "name": "German Offices and Paperwork",
+      "description": "Words for registration, visas, renting, banks, insurance and taxes, with Chinese translations and an example sentence for each"
+    },
+    "german-doctor": {
+      "name": "At the Doctor in Germany",
+      "description": "Words for appointments, symptoms, examinations, medicines and insurance, with Chinese translations and an example sentence for each"
+    },
+    "german-food": {
+      "name": "German Food and Restaurants",
+      "description": "Words for shopping, labels, cooking and eating out, with Chinese translations and an example sentence for each"
+    },
+    "german-driving": {
+      "name": "Driving in Germany",
+      "description": "Words for driving lessons, the theory test, road signs, repairs and accidents, with Chinese translations and an example sentence for each"
+    },
+    "german-work": {
+      "name": "German at Work",
+      "description": "Words for applications, interviews, contracts, meetings and emails, with Chinese translations and an example sentence for each"
+    },
+    "german-nursing": {
+      "name": "German for Nursing",
+      "description": "Words for care on the ward, vital signs, medicines and handovers, with Chinese translations and an example sentence for each"
+    },
+    "german-engineering": {
+      "name": "German for Engineering",
+      "description": "Words for machines, cars, electrical work and factories, with Chinese translations and an example sentence for each"
+    },
+    "german-business": {
+      "name": "German for Business and Trade",
+      "description": "Words for economic news, companies, finance, contracts and foreign trade, with Chinese translations and an example sentence for each"
+    },
+    "german-studienkolleg": {
+      "name": "German for the Studienkolleg",
+      "description": "Words for mathematics, physics, chemistry, computing and economics in preparatory courses, with Chinese translations and an example sentence for each"
+    },
     "german-gaozhong": {
       "name": "German for High School",
       "description": "Words that the German curriculum of Chinese high schools requires, with Chinese translations and an example sentence for each"
     },
+    "french-common": {
+      "name": "Common French Words",
+      "description": "1,888 common French words, with Chinese translations and an example sentence for each"
+    },
+    "french-advanced-1": {
+      "name": "French Words after the Basics 1",
+      "description": "1,538 words to learn after the common ones, the more frequent first, with Chinese translations and an example sentence for each"
+    },
+    "french-advanced-2": {
+      "name": "French Words after the Basics 2",
+      "description": "1,588 words from news and novels, with B2 words by theme at the end, with Chinese translations and an example sentence for each"
+    },
+    "french-conjugation": {
+      "name": "French Verb Forms",
+      "description": "523 forms of common verbs that are easy to get wrong, grouped by tense, with an example sentence for each"
+    },
+    "french-verb-prepositions": {
+      "name": "French Verbs with Prepositions",
+      "description": "Which verbs take à and which take de: 342 patterns, with an example sentence for each"
+    },
+    "french-connectors": {
+      "name": "French Connectors",
+      "description": "266 words and phrases to link, concede and conclude in essays and talks, with an example sentence for each"
+    },
+    "french-expressions": {
+      "name": "French Idioms",
+      "description": "277 everyday idioms that do not mean what they say, with an example sentence for each"
+    },
+    "french-colloquial": {
+      "name": "Colloquial French",
+      "description": "288 words from chats with friends that textbooks seldom teach, with an example sentence for each"
+    },
+    "french-false-friends": {
+      "name": "French Words That Look English",
+      "description": "258 words that look like English ones but differ in meaning or spelling, with an example sentence for each"
+    },
+    "french-genders": {
+      "name": "French Nouns and Their Genders",
+      "description": "417 nouns grouped by the rules of their endings and the exceptions, typed with their article, with an example sentence for each"
+    },
+    "french-travel": {
+      "name": "French for Travel",
+      "description": "342 words and phrases for airports, trains, hotels, directions and shops, with an example sentence for each"
+    },
+    "french-food": {
+      "name": "French for Food and Cooking",
+      "description": "346 words for menus, ordering, groceries and recipes, with an example sentence for each"
+    },
+    "french-settling": {
+      "name": "Settling in France",
+      "description": "344 words for enrolling, renting, banking and residence permits, with an example sentence for each"
+    },
+    "french-health": {
+      "name": "French for Health",
+      "description": "341 words for the body, symptoms, appointments, tests and medicine, with an example sentence for each"
+    },
+    "french-work": {
+      "name": "French for Work",
+      "description": "396 words for applications, interviews, meetings, e-mails and contracts, with an example sentence for each"
+    },
+    "french-canada": {
+      "name": "French in Canada",
+      "description": "330 words for immigration, work and life in Quebec, with notes on what is different in France and an example sentence for each"
+    },
+    "french-university": {
+      "name": "French for University",
+      "description": "345 words for lectures, discussions, research, theses and defences, with an example sentence for each"
+    },
+    "french-home": {
+      "name": "French around the House",
+      "description": "356 words for furniture, the kitchen, the bathroom, stationery, cleaning and children, with an example sentence for each"
+    },
+    "french-news": {
+      "name": "French in the News",
+      "description": "436 words from news about elections, justice, the economy, the environment and disasters, with an example sentence for each"
+    },
     "french-gaozhong": {
       "name": "French for High School",
       "description": "Words that the French curriculum of Chinese high schools requires, with Chinese translations and an example sentence for each"
+    },
+    "spanish-common": {
+      "name": "Common Spanish Words",
+      "description": "2,864 common Spanish words, with Chinese translations and an example sentence for each"
+    },
+    "spanish-advanced-1": {
+      "name": "Spanish Words after the Basics 1",
+      "description": "1,711 words to learn after the common ones, the more frequent first, with Chinese translations and an example sentence for each"
+    },
+    "spanish-advanced-2": {
+      "name": "Spanish Words after the Basics 2",
+      "description": "1,687 words from news and novels, with B2 words by theme at the end, with Chinese translations and an example sentence for each"
+    },
+    "spanish-conjugation": {
+      "name": "Spanish Verb Forms",
+      "description": "521 forms of common verbs that are easy to get wrong, grouped by tense, with an example sentence for each"
+    },
+    "spanish-verb-prepositions": {
+      "name": "Spanish Verbs with Prepositions",
+      "description": "Which verbs take a, de, en or con: 354 patterns, with an example sentence for each"
+    },
+    "spanish-connectors": {
+      "name": "Spanish Connectors",
+      "description": "268 words and phrases to link, concede and conclude in essays and talks, with an example sentence for each"
+    },
+    "spanish-expressions": {
+      "name": "Spanish Idioms",
+      "description": "275 everyday idioms that do not mean what they say, with an example sentence for each"
+    },
+    "spanish-colloquial": {
+      "name": "Colloquial Spanish",
+      "description": "296 words from chats with friends in Spain, with an example sentence for each"
+    },
+    "spanish-false-friends": {
+      "name": "Spanish Words That Look English",
+      "description": "259 words that look like English ones but differ in meaning or spelling, with an example sentence for each"
+    },
+    "spanish-genders": {
+      "name": "Spanish Nouns: Genders and Plurals",
+      "description": "333 nouns grouped by the rules of their endings and the exceptions, typed with their article, with an example sentence for each"
+    },
+    "spanish-latin-america": {
+      "name": "Latin American Spanish",
+      "description": "303 words that are different from those in Spain, with notes on where they are used and an example sentence for each"
+    },
+    "spanish-travel": {
+      "name": "Spanish for Travel",
+      "description": "338 words and phrases for airports, trains, hotels, directions and shops, with an example sentence for each"
+    },
+    "spanish-food": {
+      "name": "Spanish for Food and Cooking",
+      "description": "359 words for menus, ordering, groceries and recipes, with an example sentence for each"
+    },
+    "spanish-settling": {
+      "name": "Settling in Spain",
+      "description": "341 words for enrolling, renting, banking and residence permits, with an example sentence for each"
+    },
+    "spanish-health": {
+      "name": "Spanish for Health",
+      "description": "347 words for the body, symptoms, appointments, tests and medicine, with an example sentence for each"
+    },
+    "spanish-business": {
+      "name": "Spanish for Business",
+      "description": "390 words for quotes, orders, shipping, payments, meetings and trade fairs, with an example sentence for each"
+    },
+    "spanish-university": {
+      "name": "Spanish for University",
+      "description": "366 words for lectures, discussions, research, theses and defences, with an example sentence for each"
+    },
+    "spanish-home": {
+      "name": "Spanish around the House",
+      "description": "372 words for furniture, the kitchen, the bathroom, stationery, cleaning and children, with an example sentence for each"
+    },
+    "spanish-news": {
+      "name": "Spanish in the News",
+      "description": "415 words from news about elections, justice, the economy, the environment and disasters, with an example sentence for each"
     },
     "spanish-gaozhong": {
       "name": "Spanish for High School",
@@ -2850,6 +3074,54 @@
       "name": "TOPIK II Intermediate (levels 3–4)",
       "description": "Words for the intermediate level of the Korean proficiency test, with Chinese translations"
     },
+    "topik-3": {
+      "name": "TOPIK II Advanced (grades 5–6)",
+      "description": "Words for the hardest grades of the Korean proficiency test, with Chinese translations"
+    },
+    "korean-campus": {
+      "name": "Korean for Living and Studying in Korea",
+      "description": "Visas, courses, renting, bills, banks and part-time jobs in Korean, with Chinese translations"
+    },
+    "korean-food": {
+      "name": "Korean for Eating Out",
+      "description": "Menus, orders, Korean dishes, coffee and delivery in Korean, with Chinese translations"
+    },
+    "korean-shopping": {
+      "name": "Korean for Shopping, Clothes and Make-up",
+      "description": "Clothes, skin care, make-up, returns and online shopping in Korean, with Chinese translations"
+    },
+    "korean-doctor": {
+      "name": "Korean at the Doctor",
+      "description": "Appointments, symptoms, medicine, insurance and skin clinics in Korean, with Chinese translations"
+    },
+    "korean-drama": {
+      "name": "Korean of Dramas and Idols",
+      "description": "Words of Korean dramas, shows, concerts and fans, with Chinese translations"
+    },
+    "korean-academic": {
+      "name": "Academic Korean",
+      "description": "Classes, presentations, theses and research in Korean, with Chinese translations"
+    },
+    "korean-work": {
+      "name": "Korean at Work",
+      "description": "Applications, contracts, meetings, mails and trade in Korean, with Chinese translations"
+    },
+    "korean-idioms": {
+      "name": "Korean Idioms and Proverbs",
+      "description": "525 idioms and 145 proverbs of Korean, with their literal and real meanings in Chinese"
+    },
+    "korean-loanwords": {
+      "name": "Loanwords in Korean",
+      "description": "Loanwords in Korean by topic, with the original words and Chinese translations"
+    },
+    "korean-hanja-words": {
+      "name": "Korean Words That Mislead Chinese Readers",
+      "description": "Korean words whose Chinese characters mean something else in Chinese"
+    },
+    "korean-irregular": {
+      "name": "Irregular Korean Verbs and Adjectives",
+      "description": "Forms of irregular Korean verbs and adjectives as they are used in sentences, with Chinese translations"
+    },
     "yonsei-korean-1": {
       "name": "Yonsei Korean 1",
       "description": "Yonsei Korean, volume 1, with Chinese translations"
@@ -2881,6 +3153,82 @@
     "kazakh_basic_3000_cyrillic_hapin": {
       "name": "3000 basic words (Cyrillic)",
       "description": "3000 basic Kazakh words (Hapin, Cyrillic script)"
+    },
+    "indonesian-a2": {
+      "name": "Indonesian A2 words",
+      "description": "Words to learn after the first Indonesian words, for feelings, weather, errands, campus, and the body, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-b1": {
+      "name": "Indonesian B1 words",
+      "description": "Words to learn after Indonesian A2, for work, education, travel, hobbies, and stories, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-b2": {
+      "name": "Indonesian B2 words",
+      "description": "Words to learn after Indonesian B1, for opinions, essays, fiction, and film reviews, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-affixes": {
+      "name": "Indonesian prefixes and suffixes",
+      "description": "Words of the same root side by side, to see what me-, ber-, pe-, -kan, and -i add, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-colloquial": {
+      "name": "Everyday spoken Indonesian",
+      "description": "What textbooks leave out: particles, forms of address, and short forms in messages, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-idioms": {
+      "name": "Indonesian idioms and set phrases",
+      "description": "Idioms, word pairs, and sixty proverbs that are still in use, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-news": {
+      "name": "Indonesian for the news",
+      "description": "Words of newspapers and TV news: state bodies, elections, courts, the economy, disasters, and diplomacy, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-travel": {
+      "name": "Indonesian for travel",
+      "description": "Airports, drivers, ferries, hotels, volcanoes, snorkelling, temples, bargaining, and the police, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-food": {
+      "name": "Indonesian for eating out and markets",
+      "description": "Dishes, cooking, tastes, and diets in restaurants and street stalls, and shopping at the market, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-paperwork": {
+      "name": "Indonesian for renting and paperwork",
+      "description": "Renting, utilities, residence permits, banks, parcels, driving licences, landlords, and drivers, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-health": {
+      "name": "Indonesian for doctors and pharmacies",
+      "description": "Appointments, symptoms, tests, hospital stays, medicines, insurance, and common tropical diseases, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-customs": {
+      "name": "Indonesian religions, holidays, and customs",
+      "description": "Prayer, Ramadan, Eid, weddings, funerals, and local customs, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-factory": {
+      "name": "Indonesian for factories",
+      "description": "Teams, tools, repairs, quality, and warehouses on the shop floor, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-safety": {
+      "name": "Indonesian for safety at work",
+      "description": "Protective gear, warning signs, accidents, fire, first aid, and work permits, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-smelter": {
+      "name": "Indonesian for nickel mines and smelters",
+      "description": "Mines, furnaces, power plants, jetties, laboratories, and life in the industrial parks, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-construction": {
+      "name": "Indonesian for building sites",
+      "description": "Drawings, earthworks, concrete, steel, finishing, plumbing, and handover, with the slang of the site, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-business": {
+      "name": "Indonesian for offices and business",
+      "description": "Meetings, emails, quotations, contracts, clients, and company registration, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-hr-tax": {
+      "name": "Indonesian for HR, accounting, and tax",
+      "description": "Hiring, pay, social insurance, leaving a job, bookkeeping, and tax returns, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-trade": {
+      "name": "Indonesian for trade and logistics",
+      "description": "Purchasing, documents, customs, shipping, warehouses, and customer service for online shops, with Chinese translations and an example sentence for each"
     },
     "indonesian_highFrequency_3043": {
       "name": "Frequent Indonesian words",
@@ -3355,6 +3703,11 @@
     }
   },
   "shelves": {
+    "西班牙语进阶词": "Spanish words after the basics",
+    "法语进阶词": "French words after the basics",
+    "生活": "Everyday life",
+    "学习和工作": "Study and work",
+    "词汇和变化": "Words and forms",
     "中小学": "School",
     "小学": "Primary school",
     "初中": "Middle school",

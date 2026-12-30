@@ -90,7 +90,7 @@ export default function ArticlePractice(props: ArticlePracticeProps) {
           current={indexes[current]}
           results={results}
           typer={typer}
-          label={label ?? (part ? t('article.partOf', part) : t(`sentence.parts.single.${mode}`))}
+          label={label ?? (part && t('article.partOf', part))}
         />
         <TotalsRow results={partResults} typer={typer} getKey={(line) => `${article.lines[indexes[line]].id}`} />
       </div>

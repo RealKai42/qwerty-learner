@@ -1407,7 +1407,7 @@ test.describe('beside the words', () => {
   test('a dictionary of another language says that only English sentences can be typed', async ({ page }) => {
     await page.addInitScript(() => localStorage.setItem('currentDict', '"japanese001"'))
     await page.goto('/sentences')
-    await expect(page.getByText('打句子暂时只支持英语词典')).toBeVisible()
+    await expect(page.getByText('打句子现在只支持英语')).toBeVisible()
     await page.getByRole('button', { name: '打 CET-4 的例句' }).click()
     await expect.poll(() => readSentence(page)).toBe(FIRST)
   })

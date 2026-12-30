@@ -1,0 +1,2078 @@
+[
+  {
+    "name": "réserver",
+    "trans": [
+      "动. 预订；（做菜时）放在一旁备用"
+    ]
+  },
+  {
+    "name": "le bistrot",
+    "trans": [
+      "名. 小餐馆，小酒馆"
+    ]
+  },
+  {
+    "name": "une table pour deux",
+    "trans": [
+      "短语. 两个人的位子"
+    ]
+  },
+  {
+    "name": "en terrasse",
+    "trans": [
+      "短语. 在露天座"
+    ]
+  },
+  {
+    "name": "le serveur",
+    "trans": [
+      "名. （餐馆）服务员（阴性词尾 -se）"
+    ]
+  },
+  {
+    "name": "le chef",
+    "trans": [
+      "名. 主厨；上司，领导"
+    ]
+  },
+  {
+    "name": "la carte",
+    "trans": [
+      "名. 菜单；卡片；地图"
+    ]
+  },
+  {
+    "name": "le menu",
+    "trans": [
+      "名. 套餐；菜单"
+    ]
+  },
+  {
+    "name": "la formule",
+    "trans": [
+      "名. （午市）简易套餐；公式"
+    ]
+  },
+  {
+    "name": "le plat du jour",
+    "trans": [
+      "名. 今日特色菜"
+    ]
+  },
+  {
+    "name": "l'ardoise",
+    "trans": [
+      "名. （写菜名的）小黑板；石板（阴性）"
+    ]
+  },
+  {
+    "name": "commander",
+    "trans": [
+      "动. 点（菜）；订购；指挥"
+    ]
+  },
+  {
+    "name": "la commande",
+    "trans": [
+      "名. 点单；订单"
+    ]
+  },
+  {
+    "name": "vous avez choisi",
+    "trans": [
+      "短语. 您选好了吗（服务员问）"
+    ]
+  },
+  {
+    "name": "je vais prendre",
+    "trans": [
+      "短语. 我要点……"
+    ]
+  },
+  {
+    "name": "je voudrais",
+    "trans": [
+      "短语. 我想要（礼貌说法）"
+    ]
+  },
+  {
+    "name": "recommander",
+    "trans": [
+      "动. 推荐"
+    ]
+  },
+  {
+    "name": "partager",
+    "trans": [
+      "动. 分享，分（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "bon appétit",
+    "trans": [
+      "短语. 祝您胃口好"
+    ]
+  },
+  {
+    "name": "goûter",
+    "trans": [
+      "动. 品尝"
+    ]
+  },
+  {
+    "name": "à votre santé",
+    "trans": [
+      "短语. 干杯，祝您健康"
+    ]
+  },
+  {
+    "name": "c'était délicieux",
+    "trans": [
+      "短语. 很好吃（饭后说）"
+    ]
+  },
+  {
+    "name": "l'addition",
+    "trans": [
+      "名. 账单；加法（阴性）"
+    ]
+  },
+  {
+    "name": "payer séparément",
+    "trans": [
+      "短语. 分开付款"
+    ]
+  },
+  {
+    "name": "le pourboire",
+    "trans": [
+      "名. 小费"
+    ]
+  },
+  {
+    "name": "sur place",
+    "trans": [
+      "短语. 在店里吃，堂食；当场"
+    ]
+  },
+  {
+    "name": "à emporter",
+    "trans": [
+      "短语. 外带，打包带走"
+    ]
+  },
+  {
+    "name": "l'amuse-bouche",
+    "trans": [
+      "名. 餐前小点（阳性；复数 -s）"
+    ]
+  },
+  {
+    "name": "l'apéritif",
+    "trans": [
+      "名. 开胃酒；餐前小聚（阳性）"
+    ]
+  },
+  {
+    "name": "l'entrée",
+    "trans": [
+      "名. 前菜；入口（阴性）"
+    ]
+  },
+  {
+    "name": "le plat principal",
+    "trans": [
+      "名. 主菜（复数第一部分加 -s，第二部分词尾 -aux）"
+    ]
+  },
+  {
+    "name": "l'accompagnement",
+    "trans": [
+      "名. 配菜（阳性）"
+    ]
+  },
+  {
+    "name": "le dessert",
+    "trans": [
+      "名. 甜点"
+    ]
+  },
+  {
+    "name": "au choix",
+    "trans": [
+      "短语. 任选"
+    ]
+  },
+  {
+    "name": "fait maison",
+    "trans": [
+      "短语. 自家做的"
+    ]
+  },
+  {
+    "name": "de saison",
+    "trans": [
+      "短语. 应季的"
+    ]
+  },
+  {
+    "name": "le supplément",
+    "trans": [
+      "名. 加价，附加费"
+    ]
+  },
+  {
+    "name": "la portion",
+    "trans": [
+      "名. （食物的）一份"
+    ]
+  },
+  {
+    "name": "copieux",
+    "trans": [
+      "形. 分量足的（阴性词尾 -se；阳性复数同形）"
+    ]
+  },
+  {
+    "name": "la soupe à l'oignon",
+    "trans": [
+      "名. 洋葱汤"
+    ]
+  },
+  {
+    "name": "le velouté",
+    "trans": [
+      "名. （顺滑的）浓汤"
+    ]
+  },
+  {
+    "name": "les crudités",
+    "trans": [
+      "名. 生蔬菜拼盘（阴性复数）"
+    ]
+  },
+  {
+    "name": "la charcuterie",
+    "trans": [
+      "名. 熟肉；熟肉店"
+    ]
+  },
+  {
+    "name": "l'œuf",
+    "trans": [
+      "名. 蛋，鸡蛋（阳性）"
+    ]
+  },
+  {
+    "name": "le pâté",
+    "trans": [
+      "名. 肉酱，肉糜冻"
+    ]
+  },
+  {
+    "name": "le foie gras",
+    "trans": [
+      "名. 肥肝（鹅肝、鸭肝）"
+    ]
+  },
+  {
+    "name": "l'escargot",
+    "trans": [
+      "名. 蜗牛（阳性）"
+    ]
+  },
+  {
+    "name": "la quiche",
+    "trans": [
+      "名. 咸挞（鸡蛋、奶油馅）"
+    ]
+  },
+  {
+    "name": "le croque-monsieur",
+    "trans": [
+      "名. 热火腿奶酪三明治（复数同形）"
+    ]
+  },
+  {
+    "name": "la galette",
+    "trans": [
+      "名. （荞麦）咸薄饼；圆饼"
+    ]
+  },
+  {
+    "name": "la crêpe",
+    "trans": [
+      "名. 可丽饼，薄饼"
+    ]
+  },
+  {
+    "name": "l'omelette",
+    "trans": [
+      "名. 煎蛋卷（阴性）"
+    ]
+  },
+  {
+    "name": "les frites",
+    "trans": [
+      "名. 薯条（阴性复数）"
+    ]
+  },
+  {
+    "name": "le riz",
+    "trans": [
+      "名. 米，米饭（复数同形）"
+    ]
+  },
+  {
+    "name": "la purée",
+    "trans": [
+      "名. 土豆泥；菜泥，果泥"
+    ]
+  },
+  {
+    "name": "le gratin",
+    "trans": [
+      "名. 焗烤菜"
+    ]
+  },
+  {
+    "name": "la fondue",
+    "trans": [
+      "名. 奶酪火锅"
+    ]
+  },
+  {
+    "name": "la choucroute",
+    "trans": [
+      "名. 酸菜（配香肠和肉）"
+    ]
+  },
+  {
+    "name": "la ratatouille",
+    "trans": [
+      "名. 普罗旺斯炖蔬菜"
+    ]
+  },
+  {
+    "name": "le pot-au-feu",
+    "trans": [
+      "名. 蔬菜炖牛肉（复数同形）"
+    ]
+  },
+  {
+    "name": "le tartare",
+    "trans": [
+      "名. 生拌牛肉，生拌鱼"
+    ]
+  },
+  {
+    "name": "la cuisson",
+    "trans": [
+      "名. （肉的）熟度；烹煮，烹煮时间"
+    ]
+  },
+  {
+    "name": "bleu",
+    "trans": [
+      "形. （牛排）只煎表面的，近乎全生的；蓝色的"
+    ]
+  },
+  {
+    "name": "saignant",
+    "trans": [
+      "形. （牛排）三分熟的，带血的"
+    ]
+  },
+  {
+    "name": "à point",
+    "trans": [
+      "短语. （牛排）五分熟；火候正好"
+    ]
+  },
+  {
+    "name": "bien cuit",
+    "trans": [
+      "短语. （肉）全熟的；烤透的"
+    ]
+  },
+  {
+    "name": "cru",
+    "trans": [
+      "形. 生的"
+    ]
+  },
+  {
+    "name": "tendre",
+    "trans": [
+      "形. （肉）嫩的；温柔的"
+    ]
+  },
+  {
+    "name": "croustillant",
+    "trans": [
+      "形. 酥脆的"
+    ]
+  },
+  {
+    "name": "croquant",
+    "trans": [
+      "形. 爽脆的"
+    ]
+  },
+  {
+    "name": "moelleux",
+    "trans": [
+      "形. 松软的（阴性词尾 -se；阳性复数同形）"
+    ]
+  },
+  {
+    "name": "fondant",
+    "trans": [
+      "形. 入口即化的"
+    ]
+  },
+  {
+    "name": "gras",
+    "trans": [
+      "形. 肥的；油腻的（阴性 -se；阳性复数同形）"
+    ]
+  },
+  {
+    "name": "salé",
+    "trans": [
+      "形. 咸的"
+    ]
+  },
+  {
+    "name": "sucré",
+    "trans": [
+      "形. 甜的"
+    ]
+  },
+  {
+    "name": "acide",
+    "trans": [
+      "形. 酸的"
+    ]
+  },
+  {
+    "name": "amer",
+    "trans": [
+      "形. 苦的（阴性词尾 -ère）"
+    ]
+  },
+  {
+    "name": "épicé",
+    "trans": [
+      "形. 辣的，香料味重的"
+    ]
+  },
+  {
+    "name": "piquant",
+    "trans": [
+      "形. 辣的，刺激的"
+    ]
+  },
+  {
+    "name": "fade",
+    "trans": [
+      "形. 淡而无味的"
+    ]
+  },
+  {
+    "name": "nature",
+    "trans": [
+      "形. 原味的，什么都不加的（没有变化）"
+    ]
+  },
+  {
+    "name": "frais",
+    "trans": [
+      "形. 新鲜的；凉的（阴性词尾 -aîche；阳性复数同形）"
+    ]
+  },
+  {
+    "name": "fumé",
+    "trans": [
+      "形. 烟熏的"
+    ]
+  },
+  {
+    "name": "grillé",
+    "trans": [
+      "形. 烤的（在烤架上）"
+    ]
+  },
+  {
+    "name": "frit",
+    "trans": [
+      "形. 油炸的"
+    ]
+  },
+  {
+    "name": "farci",
+    "trans": [
+      "形. 塞了馅的"
+    ]
+  },
+  {
+    "name": "surgelé",
+    "trans": [
+      "形. 冷冻的，速冻的"
+    ]
+  },
+  {
+    "name": "bio",
+    "trans": [
+      "形. 有机的（没有变化；口语）"
+    ]
+  },
+  {
+    "name": "la boucherie",
+    "trans": [
+      "名. 肉店"
+    ]
+  },
+  {
+    "name": "la viande",
+    "trans": [
+      "名. 肉"
+    ]
+  },
+  {
+    "name": "le bœuf",
+    "trans": [
+      "名. 牛肉；牛"
+    ]
+  },
+  {
+    "name": "le veau",
+    "trans": [
+      "名. 小牛肉；小牛（复数 -x）"
+    ]
+  },
+  {
+    "name": "le porc",
+    "trans": [
+      "名. 猪肉；猪"
+    ]
+  },
+  {
+    "name": "l'agneau",
+    "trans": [
+      "名. 羊羔肉；羊羔（阳性；复数 -x）"
+    ]
+  },
+  {
+    "name": "la volaille",
+    "trans": [
+      "名. 家禽；禽肉"
+    ]
+  },
+  {
+    "name": "le poulet",
+    "trans": [
+      "名. 鸡肉；小鸡"
+    ]
+  },
+  {
+    "name": "le canard",
+    "trans": [
+      "名. 鸭肉；鸭子"
+    ]
+  },
+  {
+    "name": "la dinde",
+    "trans": [
+      "名. 火鸡，火鸡肉"
+    ]
+  },
+  {
+    "name": "le steak",
+    "trans": [
+      "名. 牛排"
+    ]
+  },
+  {
+    "name": "le steak haché",
+    "trans": [
+      "名. 牛肉饼（复数两部分都加 -s）"
+    ]
+  },
+  {
+    "name": "l'entrecôte",
+    "trans": [
+      "名. 肋眼牛排（阴性）"
+    ]
+  },
+  {
+    "name": "le filet",
+    "trans": [
+      "名. 里脊；（去骨的）鱼片；网"
+    ]
+  },
+  {
+    "name": "la côte",
+    "trans": [
+      "名. 带骨肉排，排骨；海岸；山坡"
+    ]
+  },
+  {
+    "name": "le gigot",
+    "trans": [
+      "名. 羊腿"
+    ]
+  },
+  {
+    "name": "l'escalope",
+    "trans": [
+      "名. 薄肉片（阴性）"
+    ]
+  },
+  {
+    "name": "le magret",
+    "trans": [
+      "名. 鸭胸肉"
+    ]
+  },
+  {
+    "name": "le confit de canard",
+    "trans": [
+      "名. 油封鸭"
+    ]
+  },
+  {
+    "name": "la cuisse",
+    "trans": [
+      "名. （禽类的）腿；大腿"
+    ]
+  },
+  {
+    "name": "les lardons",
+    "trans": [
+      "名. 咸猪肉丁，培根丁（阳性复数）"
+    ]
+  },
+  {
+    "name": "la saucisse",
+    "trans": [
+      "名. （需加热的）香肠"
+    ]
+  },
+  {
+    "name": "le jambon",
+    "trans": [
+      "名. 火腿"
+    ]
+  },
+  {
+    "name": "la poissonnerie",
+    "trans": [
+      "名. 鱼店"
+    ]
+  },
+  {
+    "name": "le poisson",
+    "trans": [
+      "名. 鱼"
+    ]
+  },
+  {
+    "name": "les fruits de mer",
+    "trans": [
+      "名. 海鲜（贝、虾、蟹等；阳性复数）"
+    ]
+  },
+  {
+    "name": "le saumon",
+    "trans": [
+      "名. 三文鱼，鲑鱼"
+    ]
+  },
+  {
+    "name": "le thon",
+    "trans": [
+      "名. 金枪鱼"
+    ]
+  },
+  {
+    "name": "la crème brûlée",
+    "trans": [
+      "名. 焦糖布丁"
+    ]
+  },
+  {
+    "name": "la boule",
+    "trans": [
+      "名. （冰激凌的）一球；球"
+    ]
+  },
+  {
+    "name": "la glace",
+    "trans": [
+      "名. 冰激凌；冰；镜子"
+    ]
+  },
+  {
+    "name": "la vanille",
+    "trans": [
+      "名. 香草（荚，甜点用）"
+    ]
+  },
+  {
+    "name": "le cabillaud",
+    "trans": [
+      "名. （新鲜）鳕鱼"
+    ]
+  },
+  {
+    "name": "l'anchois",
+    "trans": [
+      "名. 鳀鱼（阳性，复数同形）"
+    ]
+  },
+  {
+    "name": "la crevette",
+    "trans": [
+      "名. 虾"
+    ]
+  },
+  {
+    "name": "les moules",
+    "trans": [
+      "名. 青口贝，贻贝（阴性复数）"
+    ]
+  },
+  {
+    "name": "l'huître",
+    "trans": [
+      "名. 牡蛎，生蚝（阴性）"
+    ]
+  },
+  {
+    "name": "la coquille Saint-Jacques",
+    "trans": [
+      "名. 扇贝（复数第一部分加 -s）"
+    ]
+  },
+  {
+    "name": "le homard",
+    "trans": [
+      "名. 龙虾"
+    ]
+  },
+  {
+    "name": "le crabe",
+    "trans": [
+      "名. 螃蟹"
+    ]
+  },
+  {
+    "name": "l'arête",
+    "trans": [
+      "名. 鱼刺（阴性）"
+    ]
+  },
+  {
+    "name": "la pomme de terre",
+    "trans": [
+      "名. 土豆（复数第一部分加 -s）"
+    ]
+  },
+  {
+    "name": "la carotte",
+    "trans": [
+      "名. 胡萝卜"
+    ]
+  },
+  {
+    "name": "la tomate",
+    "trans": [
+      "名. 西红柿"
+    ]
+  },
+  {
+    "name": "l'oignon",
+    "trans": [
+      "名. 洋葱（阳性）"
+    ]
+  },
+  {
+    "name": "l'ail",
+    "trans": [
+      "名. 大蒜（阳性）"
+    ]
+  },
+  {
+    "name": "l'échalote",
+    "trans": [
+      "名. 小洋葱头，红葱头（阴性）"
+    ]
+  },
+  {
+    "name": "le poireau",
+    "trans": [
+      "名. 韭葱（复数 -x）"
+    ]
+  },
+  {
+    "name": "le concombre",
+    "trans": [
+      "名. 黄瓜"
+    ]
+  },
+  {
+    "name": "la courgette",
+    "trans": [
+      "名. 西葫芦"
+    ]
+  },
+  {
+    "name": "l'aubergine",
+    "trans": [
+      "名. 茄子（阴性）"
+    ]
+  },
+  {
+    "name": "le poivron",
+    "trans": [
+      "名. 甜椒，彩椒"
+    ]
+  },
+  {
+    "name": "le champignon",
+    "trans": [
+      "名. 蘑菇"
+    ]
+  },
+  {
+    "name": "le chou-fleur",
+    "trans": [
+      "名. 花菜（复数两部分分别加 -x 和 -s）"
+    ]
+  },
+  {
+    "name": "le brocoli",
+    "trans": [
+      "名. 西兰花"
+    ]
+  },
+  {
+    "name": "les épinards",
+    "trans": [
+      "名. 菠菜（阳性复数）"
+    ]
+  },
+  {
+    "name": "la laitue",
+    "trans": [
+      "名. 生菜"
+    ]
+  },
+  {
+    "name": "l'asperge",
+    "trans": [
+      "名. 芦笋（阴性）"
+    ]
+  },
+  {
+    "name": "l'artichaut",
+    "trans": [
+      "名. 洋蓟（阳性）"
+    ]
+  },
+  {
+    "name": "le radis",
+    "trans": [
+      "名. 小红萝卜（复数同形）"
+    ]
+  },
+  {
+    "name": "le potiron",
+    "trans": [
+      "名. 南瓜"
+    ]
+  },
+  {
+    "name": "le maïs",
+    "trans": [
+      "名. 玉米（复数同形）"
+    ]
+  },
+  {
+    "name": "les petits pois",
+    "trans": [
+      "名. 豌豆（阳性复数）"
+    ]
+  },
+  {
+    "name": "les haricots verts",
+    "trans": [
+      "名. 四季豆（阳性复数）"
+    ]
+  },
+  {
+    "name": "les lentilles",
+    "trans": [
+      "名. 小扁豆；隐形眼镜（阴性复数）"
+    ]
+  },
+  {
+    "name": "le pois chiche",
+    "trans": [
+      "名. 鹰嘴豆（复数第二部分加 -s）"
+    ]
+  },
+  {
+    "name": "l'avocat",
+    "trans": [
+      "名. 牛油果；律师（阳性）"
+    ]
+  },
+  {
+    "name": "la poire",
+    "trans": [
+      "名. 梨"
+    ]
+  },
+  {
+    "name": "la fraise",
+    "trans": [
+      "名. 草莓"
+    ]
+  },
+  {
+    "name": "le raisin",
+    "trans": [
+      "名. 葡萄"
+    ]
+  },
+  {
+    "name": "la framboise",
+    "trans": [
+      "名. 覆盆子，树莓"
+    ]
+  },
+  {
+    "name": "la myrtille",
+    "trans": [
+      "名. 蓝莓"
+    ]
+  },
+  {
+    "name": "l'abricot",
+    "trans": [
+      "名. 杏（阳性）"
+    ]
+  },
+  {
+    "name": "la pêche",
+    "trans": [
+      "名. 桃子"
+    ]
+  },
+  {
+    "name": "la figue",
+    "trans": [
+      "名. 无花果"
+    ]
+  },
+  {
+    "name": "l'ananas",
+    "trans": [
+      "名. 菠萝（阳性，复数同形）"
+    ]
+  },
+  {
+    "name": "le melon",
+    "trans": [
+      "名. 甜瓜"
+    ]
+  },
+  {
+    "name": "la pastèque",
+    "trans": [
+      "名. 西瓜"
+    ]
+  },
+  {
+    "name": "le citron",
+    "trans": [
+      "名. 柠檬"
+    ]
+  },
+  {
+    "name": "le citron vert",
+    "trans": [
+      "名. 青柠（复数两部分都加 -s）"
+    ]
+  },
+  {
+    "name": "le pamplemousse",
+    "trans": [
+      "名. 西柚，葡萄柚"
+    ]
+  },
+  {
+    "name": "la noix",
+    "trans": [
+      "名. 核桃（复数同形）"
+    ]
+  },
+  {
+    "name": "la noisette",
+    "trans": [
+      "名. 榛子；加少许奶的浓缩咖啡"
+    ]
+  },
+  {
+    "name": "l'amande",
+    "trans": [
+      "名. 杏仁，扁桃仁（阴性）"
+    ]
+  },
+  {
+    "name": "mûr",
+    "trans": [
+      "形. （水果）熟的；成熟的"
+    ]
+  },
+  {
+    "name": "le beurre",
+    "trans": [
+      "名. 黄油"
+    ]
+  },
+  {
+    "name": "le lait",
+    "trans": [
+      "名. 奶，牛奶"
+    ]
+  },
+  {
+    "name": "demi-sel",
+    "trans": [
+      "形. （黄油）微咸的（没有变化）"
+    ]
+  },
+  {
+    "name": "la boulangerie",
+    "trans": [
+      "名. 面包店"
+    ]
+  },
+  {
+    "name": "la crème fraîche",
+    "trans": [
+      "名. （略酸的）鲜奶油"
+    ]
+  },
+  {
+    "name": "la fromagerie",
+    "trans": [
+      "名. 奶酪店"
+    ]
+  },
+  {
+    "name": "le fromage",
+    "trans": [
+      "名. 奶酪"
+    ]
+  },
+  {
+    "name": "le fromage blanc",
+    "trans": [
+      "名. 白奶酪（像稠酸奶）"
+    ]
+  },
+  {
+    "name": "le fromage de chèvre",
+    "trans": [
+      "名. 山羊奶酪"
+    ]
+  },
+  {
+    "name": "le camembert",
+    "trans": [
+      "名. 卡芒贝尔奶酪（软质白霉）"
+    ]
+  },
+  {
+    "name": "le comté",
+    "trans": [
+      "名. 孔泰奶酪（硬质）"
+    ]
+  },
+  {
+    "name": "la croûte",
+    "trans": [
+      "名. （面包、奶酪的）外皮，硬壳"
+    ]
+  },
+  {
+    "name": "râpé",
+    "trans": [
+      "形. 擦成丝的"
+    ]
+  },
+  {
+    "name": "la baguette",
+    "trans": [
+      "名. 法棍面包；筷子（常用复数）"
+    ]
+  },
+  {
+    "name": "la tradition",
+    "trans": [
+      "名. 传统法棍；传统"
+    ]
+  },
+  {
+    "name": "le pain complet",
+    "trans": [
+      "名. 全麦面包（复数两部分都加 -s）"
+    ]
+  },
+  {
+    "name": "le pain de campagne",
+    "trans": [
+      "名. 乡村面包"
+    ]
+  },
+  {
+    "name": "le pain de mie",
+    "trans": [
+      "名. 吐司面包"
+    ]
+  },
+  {
+    "name": "la viennoiserie",
+    "trans": [
+      "名. 酥皮类早点（羊角面包等）"
+    ]
+  },
+  {
+    "name": "la pâtisserie",
+    "trans": [
+      "名. 糕点店；糕点"
+    ]
+  },
+  {
+    "name": "le croissant",
+    "trans": [
+      "名. 羊角面包，可颂"
+    ]
+  },
+  {
+    "name": "le pain au chocolat",
+    "trans": [
+      "名. 巧克力面包（酥皮）"
+    ]
+  },
+  {
+    "name": "la tarte",
+    "trans": [
+      "名. 馅饼，水果挞"
+    ]
+  },
+  {
+    "name": "l'éclair",
+    "trans": [
+      "名. 闪电泡芙；闪电（阳性）"
+    ]
+  },
+  {
+    "name": "le mille-feuille",
+    "trans": [
+      "名. 拿破仑酥，千层酥（复数 -s）"
+    ]
+  },
+  {
+    "name": "le macaron",
+    "trans": [
+      "名. 马卡龙"
+    ]
+  },
+  {
+    "name": "la mousse au chocolat",
+    "trans": [
+      "名. 巧克力慕斯"
+    ]
+  },
+  {
+    "name": "la chantilly",
+    "trans": [
+      "名. 掼奶油，甜奶油霜"
+    ]
+  },
+  {
+    "name": "la gaufre",
+    "trans": [
+      "名. 华夫饼"
+    ]
+  },
+  {
+    "name": "le parfum",
+    "trans": [
+      "名. （冰激凌的）口味；香水"
+    ]
+  },
+  {
+    "name": "le sorbet",
+    "trans": [
+      "名. 雪葩（不含奶的冰）"
+    ]
+  },
+  {
+    "name": "le miel",
+    "trans": [
+      "名. 蜂蜜"
+    ]
+  },
+  {
+    "name": "la confiture",
+    "trans": [
+      "名. 果酱"
+    ]
+  },
+  {
+    "name": "la carafe d'eau",
+    "trans": [
+      "名. （免费的）一壶白水"
+    ]
+  },
+  {
+    "name": "l'eau plate",
+    "trans": [
+      "名. 不带气的水（阴性）"
+    ]
+  },
+  {
+    "name": "l'eau gazeuse",
+    "trans": [
+      "名. 气泡水（阴性）"
+    ]
+  },
+  {
+    "name": "le glaçon",
+    "trans": [
+      "名. 冰块"
+    ]
+  },
+  {
+    "name": "l'expresso",
+    "trans": [
+      "名. 浓缩咖啡（阳性）"
+    ]
+  },
+  {
+    "name": "le café crème",
+    "trans": [
+      "名. 加奶咖啡"
+    ]
+  },
+  {
+    "name": "le déca",
+    "trans": [
+      "名. 无咖啡因咖啡（口语）"
+    ]
+  },
+  {
+    "name": "la tisane",
+    "trans": [
+      "名. 花草茶"
+    ]
+  },
+  {
+    "name": "le marché",
+    "trans": [
+      "名. 市场，集市"
+    ]
+  },
+  {
+    "name": "la tranche",
+    "trans": [
+      "名. 片，薄片"
+    ]
+  },
+  {
+    "name": "le basilic",
+    "trans": [
+      "名. 罗勒"
+    ]
+  },
+  {
+    "name": "la menthe",
+    "trans": [
+      "名. 薄荷"
+    ]
+  },
+  {
+    "name": "l'épice",
+    "trans": [
+      "名. 香料（阴性）"
+    ]
+  },
+  {
+    "name": "le vin blanc",
+    "trans": [
+      "名. 白葡萄酒（复数两部分都加 -s）"
+    ]
+  },
+  {
+    "name": "le sirop",
+    "trans": [
+      "名. 糖浆"
+    ]
+  },
+  {
+    "name": "la carte des vins",
+    "trans": [
+      "名. 酒单"
+    ]
+  },
+  {
+    "name": "le vin rouge",
+    "trans": [
+      "名. 红葡萄酒（复数两部分都加 -s）"
+    ]
+  },
+  {
+    "name": "le rosé",
+    "trans": [
+      "名. 桃红葡萄酒"
+    ]
+  },
+  {
+    "name": "le cidre",
+    "trans": [
+      "名. 苹果酒"
+    ]
+  },
+  {
+    "name": "la pression",
+    "trans": [
+      "名. 生啤，扎啤；压力"
+    ]
+  },
+  {
+    "name": "sec",
+    "trans": [
+      "形. （酒）干型的，不甜的；干的（阴性词尾 -èche）"
+    ]
+  },
+  {
+    "name": "trinquer",
+    "trans": [
+      "动. 碰杯"
+    ]
+  },
+  {
+    "name": "le sel",
+    "trans": [
+      "名. 盐"
+    ]
+  },
+  {
+    "name": "le sucre",
+    "trans": [
+      "名. 糖"
+    ]
+  },
+  {
+    "name": "le poivre",
+    "trans": [
+      "名. 胡椒"
+    ]
+  },
+  {
+    "name": "l'huile",
+    "trans": [
+      "名. 油（阴性）"
+    ]
+  },
+  {
+    "name": "l'huile d'olive",
+    "trans": [
+      "名. 橄榄油（阴性）"
+    ]
+  },
+  {
+    "name": "le vinaigre",
+    "trans": [
+      "名. 醋"
+    ]
+  },
+  {
+    "name": "la vinaigrette",
+    "trans": [
+      "名. 油醋汁"
+    ]
+  },
+  {
+    "name": "la moutarde",
+    "trans": [
+      "名. 芥末酱"
+    ]
+  },
+  {
+    "name": "la sauce",
+    "trans": [
+      "名. 调味汁，酱"
+    ]
+  },
+  {
+    "name": "la sauce soja",
+    "trans": [
+      "名. 酱油"
+    ]
+  },
+  {
+    "name": "le piment",
+    "trans": [
+      "名. 辣椒"
+    ]
+  },
+  {
+    "name": "le gingembre",
+    "trans": [
+      "名. 姜"
+    ]
+  },
+  {
+    "name": "la cannelle",
+    "trans": [
+      "名. 肉桂"
+    ]
+  },
+  {
+    "name": "le persil",
+    "trans": [
+      "名. 欧芹"
+    ]
+  },
+  {
+    "name": "le thym",
+    "trans": [
+      "名. 百里香"
+    ]
+  },
+  {
+    "name": "le laurier",
+    "trans": [
+      "名. 月桂（叶）"
+    ]
+  },
+  {
+    "name": "la ciboulette",
+    "trans": [
+      "名. 细香葱"
+    ]
+  },
+  {
+    "name": "la coriandre",
+    "trans": [
+      "名. 香菜"
+    ]
+  },
+  {
+    "name": "la farine",
+    "trans": [
+      "名. 面粉"
+    ]
+  },
+  {
+    "name": "la levure",
+    "trans": [
+      "名. 酵母；泡打粉"
+    ]
+  },
+  {
+    "name": "la pâte",
+    "trans": [
+      "名. 面团，面糊；（复数）面食"
+    ]
+  },
+  {
+    "name": "le bouillon",
+    "trans": [
+      "名. 高汤，清汤"
+    ]
+  },
+  {
+    "name": "la pincée",
+    "trans": [
+      "名. 一小撮"
+    ]
+  },
+  {
+    "name": "le couvert",
+    "trans": [
+      "名. 餐具"
+    ]
+  },
+  {
+    "name": "la serviette",
+    "trans": [
+      "名. 餐巾；毛巾"
+    ]
+  },
+  {
+    "name": "le couteau",
+    "trans": [
+      "名. 刀（复数 -x）"
+    ]
+  },
+  {
+    "name": "la fourchette",
+    "trans": [
+      "名. 叉子"
+    ]
+  },
+  {
+    "name": "la cuillère à soupe",
+    "trans": [
+      "名. 汤匙，大勺"
+    ]
+  },
+  {
+    "name": "la cuillère à café",
+    "trans": [
+      "名. 茶匙，小勺"
+    ]
+  },
+  {
+    "name": "la casserole",
+    "trans": [
+      "名. 平底深锅"
+    ]
+  },
+  {
+    "name": "la poêle",
+    "trans": [
+      "名. 平底煎锅"
+    ]
+  },
+  {
+    "name": "la cocotte",
+    "trans": [
+      "名. 炖锅，铸铁锅"
+    ]
+  },
+  {
+    "name": "le couvercle",
+    "trans": [
+      "名. 盖子，锅盖"
+    ]
+  },
+  {
+    "name": "le saladier",
+    "trans": [
+      "名. 大碗，沙拉盆"
+    ]
+  },
+  {
+    "name": "la planche à découper",
+    "trans": [
+      "名. 砧板"
+    ]
+  },
+  {
+    "name": "le fouet",
+    "trans": [
+      "名. 打蛋器；鞭子"
+    ]
+  },
+  {
+    "name": "la spatule",
+    "trans": [
+      "名. 锅铲，刮刀"
+    ]
+  },
+  {
+    "name": "la passoire",
+    "trans": [
+      "名. 漏勺，沥水篮"
+    ]
+  },
+  {
+    "name": "la râpe",
+    "trans": [
+      "名. 擦丝器"
+    ]
+  },
+  {
+    "name": "l'épluche-légumes",
+    "trans": [
+      "名. 削皮刀（阳性，复数同形）"
+    ]
+  },
+  {
+    "name": "le moule",
+    "trans": [
+      "名. 模具，烤模"
+    ]
+  },
+  {
+    "name": "la balance",
+    "trans": [
+      "名. 秤"
+    ]
+  },
+  {
+    "name": "le tire-bouchon",
+    "trans": [
+      "名. 开瓶器（复数 -s）"
+    ]
+  },
+  {
+    "name": "le four",
+    "trans": [
+      "名. 烤箱"
+    ]
+  },
+  {
+    "name": "le micro-ondes",
+    "trans": [
+      "名. 微波炉（复数同形）"
+    ]
+  },
+  {
+    "name": "le frigo",
+    "trans": [
+      "名. 冰箱（口语）"
+    ]
+  },
+  {
+    "name": "la recette",
+    "trans": [
+      "名. 菜谱，做法"
+    ]
+  },
+  {
+    "name": "l'ingrédient",
+    "trans": [
+      "名. 配料，食材（阳性）"
+    ]
+  },
+  {
+    "name": "éplucher",
+    "trans": [
+      "动. 削皮，剥皮"
+    ]
+  },
+  {
+    "name": "couper",
+    "trans": [
+      "动. 切；剪；切断"
+    ]
+  },
+  {
+    "name": "émincer",
+    "trans": [
+      "动. 切成薄片（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "hacher",
+    "trans": [
+      "动. 切碎，剁碎"
+    ]
+  },
+  {
+    "name": "râper",
+    "trans": [
+      "动. 擦成丝"
+    ]
+  },
+  {
+    "name": "en dés",
+    "trans": [
+      "短语. 切成丁"
+    ]
+  },
+  {
+    "name": "en rondelles",
+    "trans": [
+      "短语. 切成圆片"
+    ]
+  },
+  {
+    "name": "ajouter",
+    "trans": [
+      "动. 添加；补充说"
+    ]
+  },
+  {
+    "name": "mélanger",
+    "trans": [
+      "动. 混合，搅拌（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "verser",
+    "trans": [
+      "动. 倒（液体）；付（款）"
+    ]
+  },
+  {
+    "name": "remuer",
+    "trans": [
+      "动. 搅拌；动，摇动"
+    ]
+  },
+  {
+    "name": "battre",
+    "trans": [
+      "动. 搅打（蛋等）；打败（不规则）"
+    ]
+  },
+  {
+    "name": "fouetter",
+    "trans": [
+      "动. 打发，用力搅打"
+    ]
+  },
+  {
+    "name": "monter en neige",
+    "trans": [
+      "短语. 打发（蛋白）"
+    ]
+  },
+  {
+    "name": "incorporer",
+    "trans": [
+      "动. 拌入，混入"
+    ]
+  },
+  {
+    "name": "pétrir",
+    "trans": [
+      "动. 揉（面）"
+    ]
+  },
+  {
+    "name": "étaler",
+    "trans": [
+      "动. 擀开，摊开；抹"
+    ]
+  },
+  {
+    "name": "saupoudrer",
+    "trans": [
+      "动. 撒（粉末）（+ de）"
+    ]
+  },
+  {
+    "name": "assaisonner",
+    "trans": [
+      "动. 调味"
+    ]
+  },
+  {
+    "name": "égoutter",
+    "trans": [
+      "动. 沥干"
+    ]
+  },
+  {
+    "name": "préchauffer",
+    "trans": [
+      "动. 预热"
+    ]
+  },
+  {
+    "name": "enfourner",
+    "trans": [
+      "动. 放进烤箱"
+    ]
+  },
+  {
+    "name": "faire cuire",
+    "trans": [
+      "短语. 煮熟，烤熟，做熟"
+    ]
+  },
+  {
+    "name": "faire bouillir",
+    "trans": [
+      "短语. 烧开，煮沸"
+    ]
+  },
+  {
+    "name": "faire revenir",
+    "trans": [
+      "短语. 用油煸炒至上色"
+    ]
+  },
+  {
+    "name": "faire dorer",
+    "trans": [
+      "短语. 煎（烤）至金黄"
+    ]
+  },
+  {
+    "name": "faire fondre",
+    "trans": [
+      "短语. 使融化"
+    ]
+  },
+  {
+    "name": "faire mariner",
+    "trans": [
+      "短语. 腌制"
+    ]
+  },
+  {
+    "name": "laisser mijoter",
+    "trans": [
+      "短语. 小火慢炖"
+    ]
+  },
+  {
+    "name": "laisser reposer",
+    "trans": [
+      "短语. 静置（面团等）"
+    ]
+  },
+  {
+    "name": "laisser refroidir",
+    "trans": [
+      "短语. 放凉"
+    ]
+  },
+  {
+    "name": "réduire",
+    "trans": [
+      "动. （酱汁）收浓；减少（不规则）"
+    ]
+  },
+  {
+    "name": "démouler",
+    "trans": [
+      "动. 脱模"
+    ]
+  },
+  {
+    "name": "à feu doux",
+    "trans": [
+      "短语. 用小火"
+    ]
+  },
+  {
+    "name": "à feu vif",
+    "trans": [
+      "短语. 用大火"
+    ]
+  },
+  {
+    "name": "au bain-marie",
+    "trans": [
+      "短语. 隔水加热"
+    ]
+  },
+  {
+    "name": "à la vapeur",
+    "trans": [
+      "短语. 蒸的，用蒸汽"
+    ]
+  },
+  {
+    "name": "le primeur",
+    "trans": [
+      "名. 蔬果店，蔬果商"
+    ]
+  },
+  {
+    "name": "le traiteur",
+    "trans": [
+      "名. 熟食店，外烩餐饮"
+    ]
+  },
+  {
+    "name": "peser",
+    "trans": [
+      "动. 称重；重（多少）（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "la botte",
+    "trans": [
+      "名. （蔬菜的）一把，一捆；靴子"
+    ]
+  },
+  {
+    "name": "en vrac",
+    "trans": [
+      "短语. 散装的"
+    ]
+  },
+  {
+    "name": "et avec ceci",
+    "trans": [
+      "短语. 还要别的吗（店员问）"
+    ]
+  },
+  {
+    "name": "ce sera tout",
+    "trans": [
+      "短语. 就要这些"
+    ]
+  },
+  {
+    "name": "la date limite",
+    "trans": [
+      "名. 截止日期，保质期限"
+    ]
+  },
+  {
+    "name": "l'allergie",
+    "trans": [
+      "名. 过敏（阴性）"
+    ]
+  },
+  {
+    "name": "allergique",
+    "trans": [
+      "形. 过敏的（+ à）"
+    ]
+  },
+  {
+    "name": "l'arachide",
+    "trans": [
+      "名. 花生（阴性；配料表用词）"
+    ]
+  },
+  {
+    "name": "les fruits à coque",
+    "trans": [
+      "名. 坚果（过敏原标示用词；阳性复数）"
+    ]
+  },
+  {
+    "name": "le gluten",
+    "trans": [
+      "名. 麸质"
+    ]
+  },
+  {
+    "name": "le lactose",
+    "trans": [
+      "名. 乳糖"
+    ]
+  },
+  {
+    "name": "intolérant",
+    "trans": [
+      "形. 不耐受的（+ à）"
+    ]
+  },
+  {
+    "name": "contenir",
+    "trans": [
+      "动. 包含，装有（不规则）"
+    ]
+  },
+  {
+    "name": "la trace",
+    "trans": [
+      "名. （配料表上的）微量残留；痕迹"
+    ]
+  },
+  {
+    "name": "végétarien",
+    "trans": [
+      "形. 素食的；名. 素食者（阴性 -ne）"
+    ]
+  },
+  {
+    "name": "végan",
+    "trans": [
+      "形. 纯素的，不含动物成分的；名. 纯素食者（阴性 -e）"
+    ]
+  },
+  {
+    "name": "halal",
+    "trans": [
+      "形. 清真的（没有变化）"
+    ]
+  },
+  {
+    "name": "sans alcool",
+    "trans": [
+      "短语. 不含酒精的"
+    ]
+  },
+  {
+    "name": "je ne mange pas de",
+    "trans": [
+      "短语. 我不吃……"
+    ]
+  },
+  {
+    "name": "végétalien",
+    "trans": [
+      "形. 纯素的（蛋奶也不吃）"
+    ]
+  },
+  {
+    "name": "le végétarisme",
+    "trans": [
+      "名. 素食主义"
+    ]
+  },
+  {
+    "name": "appétissant",
+    "trans": [
+      "形. 让人有食欲的"
+    ]
+  },
+  {
+    "name": "le nutritionniste",
+    "trans": [
+      "名. 营养师（阴阳同形）"
+    ]
+  },
+  {
+    "name": "l'agroalimentaire",
+    "trans": [
+      "名. 农产品加工业，食品工业（阳性）"
+    ]
+  },
+  {
+    "name": "le circuit court",
+    "trans": [
+      "短语. 产地直销，少环节销售"
+    ]
+  },
+  {
+    "name": "la malbouffe",
+    "trans": [
+      "名. 垃圾食品"
+    ]
+  },
+  {
+    "name": "le plat préparé",
+    "trans": [
+      "短语. 即食菜，成品菜"
+    ]
+  },
+  {
+    "name": "l'additif",
+    "trans": [
+      "名. 食品添加剂（阳性）"
+    ]
+  },
+  {
+    "name": "le terroir",
+    "trans": [
+      "名. 风土；乡土（特产）"
+    ]
+  },
+  {
+    "name": "le poisson pané",
+    "trans": [
+      "短语. 裹面包屑的炸鱼"
+    ]
+  }
+]

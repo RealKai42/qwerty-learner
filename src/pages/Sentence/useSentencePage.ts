@@ -130,8 +130,8 @@ export function useSentencePage() {
     hasSaveFailed,
     saveAgain: () => track(saveUnsavedSentences()),
     isEmpty,
-    // Only the sentences of English dictionaries can be typed. The others have examples, so "no examples" would be wrong.
-    emptyTitle: t(dictionary.language === 'en' ? 'sentence.empty' : 'sentence.emptyLanguage'),
+    // A dictionary of another language may have sentences, which are shown with its words only.
+    emptyTitle: ['en', 'code'].includes(dictionary.language) ? 'sentence.empty' : 'sentence.notEnglish',
     isFinished,
     isLoading,
     isTyping,

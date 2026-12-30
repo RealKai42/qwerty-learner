@@ -1485,11 +1485,31 @@
   },
   "approfondire": {
     "text": "Vorrei approfondire questo tema.",
-    "zh": "我想深入研究这个题目。"
+    "zh": "我想深入研究这个题目。",
+    "other": [
+      {
+        "for": [
+          "动. 深入研究"
+        ],
+        "dict": "italian-b2",
+        "text": "Vorrei approfondire l'argomento.",
+        "zh": "我想深入了解这个话题。"
+      }
+    ]
   },
   "approfondito": {
     "text": "Serve uno studio approfondito.",
-    "zh": "需要深入研究。"
+    "zh": "需要深入研究。",
+    "other": [
+      {
+        "for": [
+          "形. 深入的"
+        ],
+        "dict": "italian-b2",
+        "text": "Serve un esame più approfondito.",
+        "zh": "需要更深入的检查。"
+      }
+    ]
   },
   "approvare": {
     "text": "I miei genitori non approvano.",
@@ -1987,7 +2007,17 @@
   },
   "avere le mani bucate": {
     "text": "Non puoi avere le mani bucate con questo stipendio.",
-    "zh": "拿这点工资不能大手大脚。"
+    "zh": "拿这点工资不能大手大脚。",
+    "other": [
+      {
+        "for": [
+          "短语. 花钱大手大脚"
+        ],
+        "dict": "italian-b2",
+        "text": "Deve smettere di avere le mani bucate.",
+        "zh": "他不能再大手大脚花钱了。"
+      }
+    ]
   },
   "avere mal di testa": {
     "text": "Quando non dormo ho mal di testa.",
@@ -2793,6 +2823,17 @@
       "me",
       "la",
       "cavo"
+    ],
+    "other": [
+      {
+        "for": [
+          "动. 应付得来"
+        ],
+        "dict": "italian-spoken",
+        "text": "In italiano me la cavo.",
+        "zh": "意大利语我还应付得来。",
+        "form": "me la cavo"
+      }
     ]
   },
   "cavolo": {
@@ -2984,7 +3025,17 @@
   "chiacchierare": {
     "text": "Chiacchieriamo per ore.",
     "zh": "我们一聊就是几个小时。",
-    "form": "chiacchieriamo"
+    "form": "chiacchieriamo",
+    "other": [
+      {
+        "for": [
+          "动. 聊天"
+        ],
+        "dict": "italian-spoken",
+        "text": "Restiamo qui a chiacchierare.",
+        "zh": "我们留在这儿聊天。"
+      }
+    ]
   },
   "chiamare": {
     "text": "Ti chiamo stasera.",
@@ -3066,7 +3117,17 @@
   },
   "chiudere un occhio": {
     "text": "Per questa volta posso chiudere un occhio.",
-    "zh": "这次我可以睁一只眼闭一只眼。"
+    "zh": "这次我可以睁一只眼闭一只眼。",
+    "other": [
+      {
+        "for": [
+          "短语. 睁一只眼闭一只眼"
+        ],
+        "dict": "italian-b2",
+        "text": "Per stavolta posso chiudere un occhio.",
+        "zh": "这次我可以睁一只眼闭一只眼。"
+      }
+    ]
   },
   "chiunque": {
     "text": "Chiunque può partecipare.",
@@ -3134,7 +3195,17 @@
   },
   "ciao": {
     "text": "Ciao, Marco! Tutto bene?",
-    "zh": "你好，马可！一切都好吗？"
+    "zh": "你好，马可！一切都好吗？",
+    "other": [
+      {
+        "for": [
+          "感. 你好；再见（熟人之间）"
+        ],
+        "dict": "italian-spoken",
+        "text": "Ciao, come stai?",
+        "zh": "你好，最近怎么样？"
+      }
+    ]
   },
   "ciascuno": {
     "text": "I gelati costano due euro ciascuno.",
@@ -4126,7 +4197,17 @@
   },
   "costoso": {
     "text": "È un hotel troppo costoso.",
-    "zh": "这家酒店太贵了。"
+    "zh": "这家酒店太贵了。",
+    "other": [
+      {
+        "for": [
+          "形. 昂贵的"
+        ],
+        "dict": "italian-shop",
+        "text": "Questo modello è più costoso.",
+        "zh": "这款更贵。"
+      }
+    ]
   },
   "costretto": {
     "text": "La pioggia ci ha costretto a tornare.",
@@ -4506,7 +4587,17 @@
   },
   "davvero": {
     "text": "Davvero? Non lo sapevo.",
-    "zh": "真的吗？我不知道。"
+    "zh": "真的吗？我不知道。",
+    "other": [
+      {
+        "for": [
+          "副. 真的"
+        ],
+        "dict": "italian-spoken",
+        "text": "Davvero parti domani?",
+        "zh": "你真的明天走？"
+      }
+    ]
   },
   "de'": {
     "text": "De' miei bollenti spiriti.",
@@ -6282,7 +6373,17 @@
   },
   "fare bella figura": {
     "text": "Con i fiori puoi fare bella figura.",
-    "zh": "带上花能给人好印象。"
+    "zh": "带上花能给人好印象。",
+    "other": [
+      {
+        "for": [
+          "短语. 给人好印象"
+        ],
+        "dict": "italian-b2",
+        "text": "Voglio fare bella figura con i suoceri.",
+        "zh": "我想给公婆留个好印象。"
+      }
+    ]
   },
   "fare brutta figura": {
     "text": "Ho paura di fare brutta figura.",
@@ -6435,7 +6536,17 @@
   "fare pace": {
     "text": "Dai, fate pace!",
     "zh": "好了，你们和好吧！",
-    "form": "fate pace"
+    "form": "fate pace",
+    "other": [
+      {
+        "for": [
+          "短语. 和好"
+        ],
+        "dict": "italian-spoken",
+        "text": "Dai, è ora di fare pace.",
+        "zh": "来吧，该和好了。"
+      }
+    ]
   },
   "fare quattro chiacchiere": {
     "text": "Vieni, abbiamo voglia di fare quattro chiacchiere.",
@@ -6718,7 +6829,17 @@
   },
   "finalmente": {
     "text": "Finalmente sei qui!",
-    "zh": "你终于来了！"
+    "zh": "你终于来了！",
+    "other": [
+      {
+        "for": [
+          "副. 终于"
+        ],
+        "dict": "italian-spoken",
+        "text": "Finalmente è venerdì!",
+        "zh": "终于到星期五了！"
+      }
+    ]
   },
   "finanziare": {
     "text": "Il comune finanzia il progetto.",
@@ -7394,7 +7515,17 @@
   },
   "gli occhiali da sole": {
     "text": "Ho perso gli occhiali da sole.",
-    "zh": "我把太阳镜弄丢了。"
+    "zh": "我把太阳镜弄丢了。",
+    "other": [
+      {
+        "for": [
+          "名. 太阳镜（复数）"
+        ],
+        "dict": "italian-fashion",
+        "text": "Gli occhiali da sole sono nella custodia.",
+        "zh": "太阳镜在盒子里。"
+      }
+    ]
   },
   "gli occhiali protettivi": {
     "text": "Per saldare servono gli occhiali protettivi.",
@@ -7456,7 +7587,18 @@
   "godersi": {
     "text": "Vogliamo goderci il panorama.",
     "zh": "我们想好好欣赏风景。",
-    "form": "goderci"
+    "form": "goderci",
+    "other": [
+      {
+        "for": [
+          "动. 享受"
+        ],
+        "dict": "italian-b2",
+        "text": "Goditi le vacanze!",
+        "zh": "好好享受假期！",
+        "form": "goditi"
+      }
+    ]
   },
   "gonfiare": {
     "text": "Devo gonfiare le gomme.",
@@ -7511,7 +7653,17 @@
   },
   "gratuito": {
     "text": "L'ingresso è gratuito la prima domenica del mese.",
-    "zh": "每月第一个星期天免费入场。"
+    "zh": "每月第一个星期天免费入场。",
+    "other": [
+      {
+        "for": [
+          "形. 免费的"
+        ],
+        "dict": "italian-travel",
+        "text": "Il wifi è gratuito.",
+        "zh": "无线网免费。"
+      }
+    ]
   },
   "grave": {
     "text": "Non è niente di grave.",
@@ -8290,7 +8442,17 @@
   },
   "il baritono": {
     "text": "Il baritono è il cattivo dell'opera.",
-    "zh": "男中音是歌剧里的反派。"
+    "zh": "男中音是歌剧里的反派。",
+    "other": [
+      {
+        "for": [
+          "名. 男中音"
+        ],
+        "dict": "italian-opera",
+        "text": "Il baritono fa la parte del padre.",
+        "zh": "男中音扮演父亲。"
+      }
+    ]
   },
   "il basilico": {
     "text": "Un po' di basilico sulla pizza.",
@@ -8915,6 +9077,14 @@
         ],
         "text": "La Gioconda è un capolavoro.",
         "zh": "《蒙娜丽莎》是杰作。"
+      },
+      {
+        "for": [
+          "名. 杰作"
+        ],
+        "dict": "italian-travel",
+        "text": "Il capolavoro del museo è al primo piano.",
+        "zh": "镇馆之宝在二楼。"
       }
     ]
   },
@@ -9332,7 +9502,17 @@
   },
   "il chilo": {
     "text": "Un chilo di pomodori, per favore.",
-    "zh": "请来一公斤西红柿。"
+    "zh": "请来一公斤西红柿。",
+    "other": [
+      {
+        "for": [
+          "名. 公斤"
+        ],
+        "dict": "italian-trade",
+        "text": "Il pezzo pesa mezzo chilo.",
+        "zh": "零件重半公斤。"
+      }
+    ]
   },
   "il chilometro": {
     "text": "Il mare è a un chilometro da qui.",
@@ -9731,7 +9911,17 @@
   },
   "il compito": {
     "text": "Il compito di oggi è lungo.",
-    "zh": "今天的作业很多。"
+    "zh": "今天的作业很多。",
+    "other": [
+      {
+        "for": [
+          "名. 作业；任务"
+        ],
+        "dict": "italian-university",
+        "text": "Il compito è per giovedì.",
+        "zh": "作业星期四交。"
+      }
+    ]
   },
   "il compito in classe": {
     "text": "Domani c'è il compito in classe di storia.",
@@ -10180,6 +10370,14 @@
         ],
         "text": "Il coro entra dal fondo.",
         "zh": "合唱队从后面上场。"
+      },
+      {
+        "for": [
+          "名. 合唱团"
+        ],
+        "dict": "italian-music-terms",
+        "text": "Il coro è in piedi.",
+        "zh": "合唱团站着。"
       }
     ]
   },
@@ -10458,7 +10656,17 @@
   "il debito": {
     "text": "Ha pagato tutti i debiti.",
     "zh": "他还清了所有债。",
-    "form": "debiti"
+    "form": "debiti",
+    "other": [
+      {
+        "for": [
+          "名. 债务"
+        ],
+        "dict": "italian-news",
+        "text": "Il debito dello Stato è aumentato.",
+        "zh": "国家债务增加了。"
+      }
+    ]
   },
   "il debito pubblico": {
     "text": "Il debito pubblico resta alto.",
@@ -10866,7 +11074,17 @@
   },
   "il divario": {
     "text": "Il divario tra Nord e Sud resta ampio.",
-    "zh": "南北差距依然很大。"
+    "zh": "南北差距依然很大。",
+    "other": [
+      {
+        "for": [
+          "名. 差距"
+        ],
+        "dict": "italian-b2",
+        "text": "Il divario tra Nord e Sud resta grande.",
+        "zh": "南北差距依然很大。"
+      }
+    ]
   },
   "il divertimento": {
     "text": "Buon divertimento!",
@@ -11005,7 +11223,17 @@
   },
   "il duetto": {
     "text": "Il duetto è nel secondo atto.",
-    "zh": "二重唱在第二幕。"
+    "zh": "二重唱在第二幕。",
+    "other": [
+      {
+        "for": [
+          "名. 二重唱"
+        ],
+        "dict": "italian-opera",
+        "text": "Il duetto chiude il primo atto.",
+        "zh": "二重唱结束第一幕。"
+      }
+    ]
   },
   "il duolo": {
     "text": "Al mio duolo, a' miei sospir.",
@@ -11013,7 +11241,17 @@
   },
   "il duomo": {
     "text": "Il duomo di Milano è enorme.",
-    "zh": "米兰大教堂非常大。"
+    "zh": "米兰大教堂非常大。",
+    "other": [
+      {
+        "for": [
+          "名. 主教座堂，大教堂"
+        ],
+        "dict": "italian-travel",
+        "text": "Il duomo di Milano ha tante guglie.",
+        "zh": "米兰大教堂有许多尖塔。"
+      }
+    ]
   },
   "il duplicato": {
     "text": "Ho chiesto un duplicato della patente.",
@@ -11256,7 +11494,17 @@
   },
   "il finestrino": {
     "text": "Vorrei un posto vicino al finestrino.",
-    "zh": "我想要靠窗的座位。"
+    "zh": "我想要靠窗的座位。",
+    "other": [
+      {
+        "for": [
+          "名. 车窗，舷窗"
+        ],
+        "dict": "italian-travel",
+        "text": "Dal finestrino si vede il mare.",
+        "zh": "从车窗能看到海。"
+      }
+    ]
   },
   "il fioraio": {
     "text": "Il fioraio fa anche consegne.",
@@ -11616,7 +11864,17 @@
   },
   "il giardino": {
     "text": "I bambini giocano in giardino.",
-    "zh": "孩子们在花园里玩。"
+    "zh": "孩子们在花园里玩。",
+    "other": [
+      {
+        "for": [
+          "名. 花园"
+        ],
+        "dict": "italian-travel",
+        "text": "Il giardino di Boboli è a Firenze.",
+        "zh": "波波里花园在佛罗伦萨。"
+      }
+    ]
   },
   "il gigante": {
     "text": "È alto come un gigante.",
@@ -12615,7 +12873,17 @@
   },
   "il mezzosoprano": {
     "text": "Il mezzosoprano fa la parte della madre.",
-    "zh": "女中音演母亲。"
+    "zh": "女中音演母亲。",
+    "other": [
+      {
+        "for": [
+          "名. 女中音"
+        ],
+        "dict": "italian-opera",
+        "text": "Carmen è un ruolo da mezzosoprano.",
+        "zh": "卡门是女中音角色。"
+      }
+    ]
   },
   "il microonde": {
     "text": "Scaldo il latte nel microonde.",
@@ -12765,7 +13033,17 @@
   },
   "il mondo": {
     "text": "Voglio girare il mondo.",
-    "zh": "我想周游世界。"
+    "zh": "我想周游世界。",
+    "other": [
+      {
+        "for": [
+          "名. 世界"
+        ],
+        "dict": "italian-news",
+        "text": "La foto ha fatto il giro del mondo.",
+        "zh": "照片传遍了全世界。"
+      }
+    ]
   },
   "il monitoraggio": {
     "text": "Il monitoraggio dell'aria è continuo.",
@@ -12885,7 +13163,17 @@
   },
   "il muletto": {
     "text": "Per il muletto serve il patentino.",
-    "zh": "开叉车要有证。"
+    "zh": "开叉车要有证。",
+    "other": [
+      {
+        "for": [
+          "名. 叉车"
+        ],
+        "dict": "italian-trade",
+        "text": "Il muletto scarica il camion.",
+        "zh": "叉车在卸货。"
+      }
+    ]
   },
   "il municipio": {
     "text": "Il municipio è in piazza.",
@@ -13085,7 +13373,17 @@
   },
   "il pacco": {
     "text": "È arrivato un pacco per te.",
-    "zh": "有你的包裹。"
+    "zh": "有你的包裹。",
+    "other": [
+      {
+        "for": [
+          "名. 包裹"
+        ],
+        "dict": "italian-shop",
+        "text": "È arrivato il pacco del fornitore.",
+        "zh": "供应商的包裹到了。"
+      }
+    ]
   },
   "il padiglione": {
     "text": "Il padiglione è lontano dall'ingresso.",
@@ -13177,7 +13475,17 @@
   },
   "il palcoscenico": {
     "text": "Il palcoscenico è molto grande.",
-    "zh": "舞台很大。"
+    "zh": "舞台很大。",
+    "other": [
+      {
+        "for": [
+          "名. 舞台"
+        ],
+        "dict": "italian-opera",
+        "text": "Il soprano torna sul palcoscenico.",
+        "zh": "女高音回到舞台上。"
+      }
+    ]
   },
   "il pallet": {
     "text": "Il pallet pesa trecento chili.",
@@ -13267,7 +13575,17 @@
   },
   "il parcheggio": {
     "text": "Non trovo parcheggio.",
-    "zh": "我找不到停车位。"
+    "zh": "我找不到停车位。",
+    "other": [
+      {
+        "for": [
+          "名. 停车场，停车位"
+        ],
+        "dict": "italian-travel",
+        "text": "Il parcheggio è fuori dalle mura.",
+        "zh": "停车场在城墙外。"
+      }
+    ]
   },
   "il parcheggio a pagamento": {
     "text": "Il parcheggio a pagamento è custodito.",
@@ -13595,7 +13913,17 @@
   },
   "il peso": {
     "text": "Qual è il peso della valigia?",
-    "zh": "箱子多重？"
+    "zh": "箱子多重？",
+    "other": [
+      {
+        "for": [
+          "名. 重量"
+        ],
+        "dict": "italian-shop",
+        "text": "Il peso è scritto sull'etichetta.",
+        "zh": "重量写在标签上。"
+      }
+    ]
   },
   "il peso lordo": {
     "text": "Il peso lordo è di cento chili.",
@@ -13783,7 +14111,17 @@
   },
   "il pittore": {
     "text": "Il pittore vive a Firenze.",
-    "zh": "那位画家住在佛罗伦萨。"
+    "zh": "那位画家住在佛罗伦萨。",
+    "other": [
+      {
+        "for": [
+          "名. 画家（阴性 pittrice）"
+        ],
+        "dict": "italian-travel",
+        "text": "Il pittore è sepolto qui.",
+        "zh": "画家葬在这里。"
+      }
+    ]
   },
   "il piumino": {
     "text": "Il piumino è leggero e caldo.",
@@ -14069,7 +14407,17 @@
   },
   "il presidente": {
     "text": "Il presidente parla stasera in tv.",
-    "zh": "总统今晚发表电视讲话。"
+    "zh": "总统今晚发表电视讲话。",
+    "other": [
+      {
+        "for": [
+          "名. 总统；主席"
+        ],
+        "dict": "italian-news",
+        "text": "Il presidente ha firmato il decreto.",
+        "zh": "总统签署了法令。"
+      }
+    ]
   },
   "il presidente del Consiglio": {
     "text": "Il presidente del Consiglio vola a Parigi.",
@@ -14130,6 +14478,14 @@
         ],
         "text": "Il prezzo comprende il trasporto.",
         "zh": "价格含运费。"
+      },
+      {
+        "for": [
+          "名. 价格"
+        ],
+        "dict": "italian-travel",
+        "text": "Il prezzo comprende la colazione.",
+        "zh": "价格含早餐。"
       }
     ]
   },
@@ -14200,7 +14556,17 @@
   },
   "il processo": {
     "text": "Il processo comincia lunedì.",
-    "zh": "审判星期一开始。"
+    "zh": "审判星期一开始。",
+    "other": [
+      {
+        "for": [
+          "名. 审判；过程"
+        ],
+        "dict": "italian-news",
+        "text": "Il processo comincia in autunno.",
+        "zh": "审判秋天开始。"
+      }
+    ]
   },
   "il prodotto": {
     "text": "Il prodotto è fatto in Italia.",
@@ -14478,7 +14844,17 @@
   },
   "il quartiere": {
     "text": "È un quartiere tranquillo.",
-    "zh": "这是个安静的街区。"
+    "zh": "这是个安静的街区。",
+    "other": [
+      {
+        "for": [
+          "名. 街区"
+        ],
+        "dict": "italian-travel",
+        "text": "Trastevere è un quartiere vivace.",
+        "zh": "特拉斯提弗列是个热闹的街区。"
+      }
+    ]
   },
   "il quartino": {
     "text": "Ci porta un quartino di rosso?",
@@ -14598,7 +14974,17 @@
   },
   "il recitativo": {
     "text": "Il recitativo racconta la storia.",
-    "zh": "宣叙调讲述故事。"
+    "zh": "宣叙调讲述故事。",
+    "other": [
+      {
+        "for": [
+          "名. 宣叙调"
+        ],
+        "dict": "italian-opera",
+        "text": "Il recitativo racconta l'azione.",
+        "zh": "宣叙调讲述情节。"
+      }
+    ]
   },
   "il reclamo": {
     "text": "Vorrei fare un reclamo.",
@@ -14704,7 +15090,17 @@
   },
   "il respiro": {
     "text": "Fai un respiro profondo.",
-    "zh": "深呼吸一下。"
+    "zh": "深呼吸一下。",
+    "other": [
+      {
+        "for": [
+          "名. 呼吸"
+        ],
+        "dict": "italian-music-terms",
+        "text": "Il segno indica il respiro.",
+        "zh": "这个记号表示呼吸。"
+      }
+    ]
   },
   "il responsabile di produzione": {
     "text": "Il responsabile di produzione decide i turni.",
@@ -14903,7 +15299,17 @@
   },
   "il riscaldamento globale": {
     "text": "Il riscaldamento globale alza il livello del mare.",
-    "zh": "全球变暖使海平面上升。"
+    "zh": "全球变暖使海平面上升。",
+    "other": [
+      {
+        "for": [
+          "名. 全球变暖"
+        ],
+        "dict": "italian-b2",
+        "text": "Il riscaldamento globale scioglie i ghiacciai.",
+        "zh": "全球变暖使冰川融化。"
+      }
+    ]
   },
   "il riscatto": {
     "text": "Hanno chiesto un riscatto.",
@@ -15003,7 +15409,17 @@
   },
   "il ritmo": {
     "text": "Segui il ritmo della musica.",
-    "zh": "跟着音乐的节奏。"
+    "zh": "跟着音乐的节奏。",
+    "other": [
+      {
+        "for": [
+          "名. 节奏"
+        ],
+        "dict": "italian-music-terms",
+        "text": "Il ritmo è sincopato.",
+        "zh": "节奏是切分的。"
+      }
+    ]
   },
   "il ritornello": {
     "text": "Il ritornello si suona due volte.",
@@ -15194,7 +15610,17 @@
   },
   "il secolo": {
     "text": "La chiesa è del dodicesimo secolo.",
-    "zh": "教堂是十二世纪的。"
+    "zh": "教堂是十二世纪的。",
+    "other": [
+      {
+        "for": [
+          "名. 世纪"
+        ],
+        "dict": "italian-travel",
+        "text": "La torre è del dodicesimo secolo.",
+        "zh": "塔是十二世纪的。"
+      }
+    ]
   },
   "il secondo": {
     "text": "Come secondo abbiamo pesce o carne.",
@@ -15525,7 +15951,17 @@
   },
   "il soldato": {
     "text": "Il soldato torna a casa domani.",
-    "zh": "那个士兵明天回家。"
+    "zh": "那个士兵明天回家。",
+    "other": [
+      {
+        "for": [
+          "名. 士兵"
+        ],
+        "dict": "italian-news",
+        "text": "Un soldato è rimasto ferito.",
+        "zh": "一名士兵受伤。"
+      }
+    ]
   },
   "il sole": {
     "text": "Oggi c'è il sole.",
@@ -15569,7 +16005,17 @@
   },
   "il soprano": {
     "text": "Il soprano canta l'aria.",
-    "zh": "女高音唱咏叹调。"
+    "zh": "女高音唱咏叹调。",
+    "other": [
+      {
+        "for": [
+          "名. 女高音"
+        ],
+        "dict": "italian-opera",
+        "text": "Il soprano canta senza microfono.",
+        "zh": "女高音不用话筒演唱。"
+      }
+    ]
   },
   "il sopravvissuto": {
     "text": "Un sopravvissuto racconta la sua storia.",
@@ -15976,7 +16422,17 @@
   },
   "il tenore": {
     "text": "Il tenore ha preso il do.",
-    "zh": "男高音唱到了高音 do。"
+    "zh": "男高音唱到了高音 do。",
+    "other": [
+      {
+        "for": [
+          "名. 男高音"
+        ],
+        "dict": "italian-opera",
+        "text": "Il tenore ha preso il do acuto.",
+        "zh": "男高音唱上了高音 C。"
+      }
+    ]
   },
   "il tentativo": {
     "text": "Il primo tentativo è fallito.",
@@ -17061,7 +17517,17 @@
   "improvviso": {
     "text": "Attento agli ostacoli improvvisi.",
     "zh": "小心突然出现的障碍物。",
-    "form": "improvvisi"
+    "form": "improvvisi",
+    "other": [
+      {
+        "for": [
+          "形. 突然的"
+        ],
+        "dict": "italian-b2",
+        "text": "Un temporale improvviso ci ha sorpresi.",
+        "zh": "突如其来的暴雨让我们措手不及。"
+      }
+    ]
   },
   "imprudente": {
     "text": "È stato imprudente a uscire solo.",
@@ -17718,7 +18184,17 @@
   "insegnare": {
     "text": "Insegna italiano ai bambini.",
     "zh": "他教孩子们意大利语。",
-    "form": "insegna"
+    "form": "insegna",
+    "other": [
+      {
+        "for": [
+          "动. 教"
+        ],
+        "dict": "italian-university",
+        "text": "Vorrei insegnare cinese.",
+        "zh": "我想教中文。"
+      }
+    ]
   },
   "inserire": {
     "text": "Inserisci la seconda marcia.",
@@ -18147,7 +18623,22 @@
   },
   "l'accademia di belle arti": {
     "text": "Studio all'accademia di belle arti di Brera.",
-    "zh": "我在布雷拉美院读书。"
+    "zh": "我在布雷拉美院读书。",
+    "other": [
+      {
+        "for": [
+          "名. 美术学院"
+        ],
+        "dict": "italian-art",
+        "text": "Studia all'accademia di belle arti.",
+        "zh": "这名学生在美术学院上学。",
+        "form": [
+          "accademia",
+          "belle",
+          "arti"
+        ]
+      }
+    ]
   },
   "l'acceleratore": {
     "text": "Togli il piede dall'acceleratore.",
@@ -18155,7 +18646,17 @@
   },
   "l'accento": {
     "text": "L'accento cade sull'ultima sillaba.",
-    "zh": "重音落在最后一个音节。"
+    "zh": "重音落在最后一个音节。",
+    "other": [
+      {
+        "for": [
+          "名. 重音；口音"
+        ],
+        "dict": "italian-music-terms",
+        "text": "L'accento cade sul primo tempo.",
+        "zh": "重音落在第一拍。"
+      }
+    ]
   },
   "l'accesso": {
     "text": "L'accesso è bloccato.",
@@ -18511,7 +19012,18 @@
   },
   "l'ala": {
     "text": "L'uccello ha un'ala ferita.",
-    "zh": "那只鸟的翅膀受伤了。"
+    "zh": "那只鸟的翅膀受伤了。",
+    "other": [
+      {
+        "for": [
+          "名. 翅膀，羽翼（复数 ali）"
+        ],
+        "dict": "italian-opera",
+        "text": "Va, pensiero, sull'ali dorate.",
+        "zh": "飞吧，思念，乘着金色的翅膀。（《纳布科》）",
+        "form": "ali"
+      }
+    ]
   },
   "l'alba": {
     "text": "Siamo partiti all'alba.",
@@ -19142,6 +19654,14 @@
         ],
         "text": "L'aria compressa arriva da questo tubo.",
         "zh": "压缩空气从这根管子来。"
+      },
+      {
+        "for": [
+          "名. 咏叹调；空气"
+        ],
+        "dict": "italian-opera",
+        "text": "L'aria del tenore è nel terzo atto.",
+        "zh": "男高音的咏叹调在第三幕。"
       }
     ]
   },
@@ -19244,6 +19764,14 @@
         ],
         "text": "L'artista firma il quadro in basso.",
         "zh": "艺术家在画的下方签名。"
+      },
+      {
+        "for": [
+          "名. 艺术家（阴阳同形）"
+        ],
+        "dict": "italian-travel",
+        "text": "L'artista è nato in questa casa.",
+        "zh": "艺术家出生在这栋房子里。"
       }
     ]
   },
@@ -19770,7 +20298,17 @@
   },
   "l'edicola": {
     "text": "I biglietti si comprano in edicola.",
-    "zh": "票在报刊亭买。"
+    "zh": "票在报刊亭买。",
+    "other": [
+      {
+        "for": [
+          "名. 报刊亭"
+        ],
+        "dict": "italian-shop",
+        "text": "L'edicola vende giornali e giocattoli.",
+        "zh": "报刊亭卖报纸和玩具。"
+      }
+    ]
   },
   "l'edificio": {
     "text": "È l'edificio più alto della città.",
@@ -20066,7 +20604,17 @@
   },
   "l'esercito": {
     "text": "L'esercito aiuta dopo il terremoto.",
-    "zh": "地震后军队来救援。"
+    "zh": "地震后军队来救援。",
+    "other": [
+      {
+        "for": [
+          "名. 军队"
+        ],
+        "dict": "italian-news",
+        "text": "L'esercito ha portato acqua e cibo.",
+        "zh": "军队送来了水和食物。"
+      }
+    ]
   },
   "l'esercizio": {
     "text": "Facciamo l'esercizio insieme.",
@@ -20387,7 +20935,17 @@
   "l'immigrato": {
     "text": "È figlio di immigrati cinesi.",
     "zh": "他是中国移民的孩子。",
-    "form": "immigrati"
+    "form": "immigrati",
+    "other": [
+      {
+        "for": [
+          "名. 移民（阴性 immigrata）"
+        ],
+        "dict": "italian-news",
+        "text": "L'immigrato ha salvato un bambino.",
+        "zh": "这名移民救了一个孩子。"
+      }
+    ]
   },
   "l'immigrazione": {
     "text": "L'immigrazione è un tema politico.",
@@ -20652,7 +21210,17 @@
   },
   "l'informatica": {
     "text": "Studio informatica a Milano.",
-    "zh": "我在米兰学计算机。"
+    "zh": "我在米兰学计算机。",
+    "other": [
+      {
+        "for": [
+          "名. 计算机科学"
+        ],
+        "dict": "italian-university",
+        "text": "Mi sono iscritto a informatica.",
+        "zh": "我注册了计算机专业。"
+      }
+    ]
   },
   "l'informazione": {
     "text": "Mi serve un'informazione.",
@@ -20761,7 +21329,17 @@
   },
   "l'insegnante": {
     "text": "L'insegnante spiega la lezione.",
-    "zh": "老师在讲课。"
+    "zh": "老师在讲课。",
+    "other": [
+      {
+        "for": [
+          "名. 老师（阴阳同形）"
+        ],
+        "dict": "italian-university",
+        "text": "L'insegnante parla piano.",
+        "zh": "老师讲得慢。"
+      }
+    ]
   },
   "l'insegnante di canto": {
     "text": "L'insegnante di canto mi corregge il fiato.",
@@ -20819,7 +21397,17 @@
   },
   "l'intelligenza artificiale": {
     "text": "L'intelligenza artificiale cambia il lavoro.",
-    "zh": "人工智能改变工作。"
+    "zh": "人工智能改变工作。",
+    "other": [
+      {
+        "for": [
+          "名. 人工智能"
+        ],
+        "dict": "italian-b2",
+        "text": "L'intelligenza artificiale cambierà molti lavori.",
+        "zh": "人工智能会改变许多工作。"
+      }
+    ]
   },
   "l'intensità": {
     "text": "L'intensità del dolore varia.",
@@ -21109,7 +21697,17 @@
   },
   "l'ispirazione": {
     "text": "Dove trovi l'ispirazione?",
-    "zh": "你从哪儿找灵感？"
+    "zh": "你从哪儿找灵感？",
+    "other": [
+      {
+        "for": [
+          "名. 灵感"
+        ],
+        "dict": "italian-art",
+        "text": "L'ispirazione viene dalla natura.",
+        "zh": "灵感来自大自然。"
+      }
+    ]
   },
   "l'istante": {
     "text": "Aspetti un istante.",
@@ -21369,6 +21967,16 @@
     "form": [
       "opera",
       "d'arte"
+    ],
+    "other": [
+      {
+        "for": [
+          "名. 艺术品"
+        ],
+        "dict": "italian-art",
+        "text": "È un'opera d'arte di grande valore.",
+        "zh": "这是一件价值很高的艺术品。"
+      }
     ]
   },
   "l'opera pubblica": {
@@ -21435,7 +22043,7 @@
     "other": [
       {
         "for": [
-          "名. 营业时间"
+          "名. 营业时间，时间表"
         ],
         "text": "L'orario è scritto sulla porta.",
         "zh": "营业时间写在门上。"
@@ -21694,7 +22302,17 @@
   },
   "l'ouverture": {
     "text": "L'ouverture apre l'opera.",
-    "zh": "序曲拉开歌剧。"
+    "zh": "序曲拉开歌剧。",
+    "other": [
+      {
+        "for": [
+          "名. 序曲"
+        ],
+        "dict": "italian-opera",
+        "text": "L'ouverture dura dieci minuti.",
+        "zh": "序曲十分钟。"
+      }
+    ]
   },
   "l'overtourism": {
     "text": "Venezia combatte l'overtourism.",
@@ -22214,7 +22832,17 @@
   },
   "la bomba": {
     "text": "Hanno trovato una bomba della guerra.",
-    "zh": "他们发现了一枚战时的炸弹。"
+    "zh": "他们发现了一枚战时的炸弹。",
+    "other": [
+      {
+        "for": [
+          "名. 炸弹"
+        ],
+        "dict": "italian-news",
+        "text": "La bomba è stata disinnescata.",
+        "zh": "炸弹已拆除。"
+      }
+    ]
   },
   "la bombola del gas": {
     "text": "La bombola del gas è finita.",
@@ -22692,7 +23320,17 @@
   },
   "la cartolina": {
     "text": "Ti mando una cartolina da Venezia.",
-    "zh": "我从威尼斯给你寄张明信片。"
+    "zh": "我从威尼斯给你寄张明信片。",
+    "other": [
+      {
+        "for": [
+          "名. 明信片"
+        ],
+        "dict": "italian-travel",
+        "text": "Vorrei una cartolina e un francobollo.",
+        "zh": "我要一张明信片和一张邮票。"
+      }
+    ]
   },
   "la casa": {
     "text": "La casa ha un piccolo giardino.",
@@ -23986,6 +24624,14 @@
         ],
         "text": "La destra ha vinto in città.",
         "zh": "右翼在城里获胜。"
+      },
+      {
+        "for": [
+          "名. 右边"
+        ],
+        "dict": "italian-travel",
+        "text": "Il museo è sulla destra.",
+        "zh": "博物馆在右边。"
       }
     ]
   },
@@ -24427,7 +25073,17 @@
   },
   "la farmacia": {
     "text": "C'è una farmacia qui vicino?",
-    "zh": "这附近有药店吗？"
+    "zh": "这附近有药店吗？",
+    "other": [
+      {
+        "for": [
+          "名. 药店"
+        ],
+        "dict": "italian-travel",
+        "text": "C'è una farmacia di turno?",
+        "zh": "有值班药店吗？"
+      }
+    ]
   },
   "la farmacia di turno": {
     "text": "La farmacia di turno è in centro.",
@@ -24524,7 +25180,17 @@
   },
   "la ferramenta": {
     "text": "In ferramenta fanno anche le chiavi.",
-    "zh": "五金店也配钥匙。"
+    "zh": "五金店也配钥匙。",
+    "other": [
+      {
+        "for": [
+          "名. 五金店"
+        ],
+        "dict": "italian-shop",
+        "text": "Le viti si trovano in ferramenta.",
+        "zh": "螺丝在五金店能买到。"
+      }
+    ]
   },
   "la festa": {
     "text": "Sabato facciamo una festa.",
@@ -24840,6 +25506,14 @@
         ],
         "text": "Respira prima della frase.",
         "zh": "乐句前呼吸。"
+      },
+      {
+        "for": [
+          "名. 句子"
+        ],
+        "dict": "italian-university",
+        "text": "La frase è troppo lunga.",
+        "zh": "句子太长了。"
       }
     ]
   },
@@ -24926,7 +25600,17 @@
   },
   "la fuga di cervelli": {
     "text": "La fuga di cervelli non si ferma.",
-    "zh": "人才外流没有停止。"
+    "zh": "人才外流没有停止。",
+    "other": [
+      {
+        "for": [
+          "名. 人才外流"
+        ],
+        "dict": "italian-b2",
+        "text": "La fuga di cervelli impoverisce il paese.",
+        "zh": "人才外流使国家变穷。"
+      }
+    ]
   },
   "la fuga di gas": {
     "text": "Sento odore, forse è una fuga di gas.",
@@ -24939,7 +25623,17 @@
   },
   "la funivia": {
     "text": "La funivia porta in cima al monte.",
-    "zh": "缆车通到山顶。"
+    "zh": "缆车通到山顶。",
+    "other": [
+      {
+        "for": [
+          "名. 缆车"
+        ],
+        "dict": "italian-travel",
+        "text": "La funivia sale in dieci minuti.",
+        "zh": "缆车十分钟到顶。"
+      }
+    ]
   },
   "la funzione": {
     "text": "La forma segue la funzione.",
@@ -25086,7 +25780,17 @@
   },
   "la gioielleria": {
     "text": "La gioielleria è in centro.",
-    "zh": "珠宝店在市中心。"
+    "zh": "珠宝店在市中心。",
+    "other": [
+      {
+        "for": [
+          "名. 珠宝店"
+        ],
+        "dict": "italian-shop",
+        "text": "La gioielleria ha una porta blindata.",
+        "zh": "珠宝店装了防盗门。"
+      }
+    ]
   },
   "la giornata": {
     "text": "È stata una giornata lunga.",
@@ -25372,7 +26076,17 @@
   },
   "la lavagna": {
     "text": "Guardate la lavagna.",
-    "zh": "请看黑板。"
+    "zh": "请看黑板。",
+    "other": [
+      {
+        "for": [
+          "名. 黑板"
+        ],
+        "dict": "italian-university",
+        "text": "Il professore scrive alla lavagna.",
+        "zh": "教授在黑板上写字。"
+      }
+    ]
   },
   "la lavanderia": {
     "text": "Porto il cappotto in lavanderia.",
@@ -26242,7 +26956,17 @@
   },
   "la morte": {
     "text": "Dopo la morte del marito vive sola.",
-    "zh": "丈夫死后她独自生活。"
+    "zh": "丈夫死后她独自生活。",
+    "other": [
+      {
+        "for": [
+          "名. 死亡"
+        ],
+        "dict": "italian-news",
+        "text": "La morte dell'attore ha commosso tutti.",
+        "zh": "演员去世，大家都很难过。"
+      }
+    ]
   },
   "la mosca": {
     "text": "C'è una mosca nel piatto.",
@@ -26254,7 +26978,17 @@
   },
   "la mostra": {
     "text": "Andiamo a vedere una mostra.",
-    "zh": "我们去看展览。"
+    "zh": "我们去看展览。",
+    "other": [
+      {
+        "for": [
+          "名. 展览"
+        ],
+        "dict": "italian-art",
+        "text": "La mostra finale è a giugno.",
+        "zh": "毕业展在六月。"
+      }
+    ]
   },
   "la mostra temporanea": {
     "text": "La mostra temporanea finisce a maggio.",
@@ -26577,7 +27311,17 @@
   },
   "la parola": {
     "text": "Scrivi la parola sul quaderno.",
-    "zh": "把这个单词写在本子上。"
+    "zh": "把这个单词写在本子上。",
+    "other": [
+      {
+        "for": [
+          "名. 单词；话"
+        ],
+        "dict": "italian-university",
+        "text": "Non capisco questa parola.",
+        "zh": "我不懂这个词。"
+      }
+    ]
   },
   "la parolaccia": {
     "text": "Non dire parolacce davanti ai bambini.",
@@ -26794,7 +27538,17 @@
   },
   "la penna": {
     "text": "Mi presti una penna?",
-    "zh": "借我一支笔好吗？"
+    "zh": "借我一支笔好吗？",
+    "other": [
+      {
+        "for": [
+          "名. 钢笔，圆珠笔"
+        ],
+        "dict": "italian-university",
+        "text": "All'esame si usa la penna nera.",
+        "zh": "考试用黑色笔。"
+      }
+    ]
   },
   "la pensione": {
     "text": "Abbiamo dormito in una pensione.",
@@ -26978,7 +27732,17 @@
   },
   "la piscina": {
     "text": "La piscina è chiusa il lunedì.",
-    "zh": "游泳池星期一不开。"
+    "zh": "游泳池星期一不开。",
+    "other": [
+      {
+        "for": [
+          "名. 游泳池"
+        ],
+        "dict": "italian-travel",
+        "text": "La piscina dell'albergo è all'aperto.",
+        "zh": "酒店泳池在室外。"
+      }
+    ]
   },
   "la pista": {
     "text": "La pista da sci è aperta.",
@@ -26994,7 +27758,17 @@
   },
   "la pittura": {
     "text": "Studio la pittura italiana.",
-    "zh": "我学习意大利绘画。"
+    "zh": "我学习意大利绘画。",
+    "other": [
+      {
+        "for": [
+          "名. 绘画；油漆"
+        ],
+        "dict": "italian-art",
+        "text": "La pittura italiana è famosa nel mondo.",
+        "zh": "意大利绘画举世闻名。"
+      }
+    ]
   },
   "la pittura a olio": {
     "text": "La pittura a olio asciuga lentamente.",
@@ -28499,6 +29273,14 @@
         ],
         "text": "La scultura è alta cinque metri.",
         "zh": "雕塑高五米。"
+      },
+      {
+        "for": [
+          "名. 雕塑"
+        ],
+        "dict": "italian-travel",
+        "text": "La scultura è di Bernini.",
+        "zh": "雕塑是贝尼尼的作品。"
       }
     ]
   },
@@ -28782,6 +29564,14 @@
         ],
         "text": "La sinistra è all'opposizione.",
         "zh": "左翼在野。"
+      },
+      {
+        "for": [
+          "名. 左边"
+        ],
+        "dict": "italian-travel",
+        "text": "La biglietteria è sulla sinistra.",
+        "zh": "售票处在左边。"
       }
     ]
   },
@@ -29152,7 +29942,17 @@
   },
   "la storia dell'arte": {
     "text": "Mi piace la storia dell'arte.",
-    "zh": "我喜欢艺术史。"
+    "zh": "我喜欢艺术史。",
+    "other": [
+      {
+        "for": [
+          "名. 艺术史"
+        ],
+        "dict": "italian-art",
+        "text": "L'esame di storia dell'arte è orale.",
+        "zh": "艺术史考试是口试。"
+      }
+    ]
   },
   "la storta": {
     "text": "Ho preso una storta alla caviglia.",
@@ -29160,7 +29960,17 @@
   },
   "la strada": {
     "text": "Questa strada porta al mare.",
-    "zh": "这条路通往海边。"
+    "zh": "这条路通往海边。",
+    "other": [
+      {
+        "for": [
+          "名. 路，街道"
+        ],
+        "dict": "italian-travel",
+        "text": "Questa strada porta al castello.",
+        "zh": "这条路通往城堡。"
+      }
+    ]
   },
   "la strada deformata": {
     "text": "Il segnale avverte di una strada deformata.",
@@ -29647,7 +30457,17 @@
   "la tonnellata": {
     "text": "Il camion pesa dodici tonnellate.",
     "zh": "卡车重十二吨。",
-    "form": "tonnellate"
+    "form": "tonnellate",
+    "other": [
+      {
+        "for": [
+          "名. 吨"
+        ],
+        "dict": "italian-trade",
+        "text": "Costa mille euro a tonnellata.",
+        "zh": "每吨一千欧元。"
+      }
+    ]
   },
   "la tonsillite": {
     "text": "Con la tonsillite non riesco a mangiare.",
@@ -30019,7 +30839,17 @@
   },
   "la via": {
     "text": "Abito in via Garibaldi.",
-    "zh": "我住在加里波第街。"
+    "zh": "我住在加里波第街。",
+    "other": [
+      {
+        "for": [
+          "名. 街，路"
+        ],
+        "dict": "italian-travel",
+        "text": "L'albergo è in via Garibaldi.",
+        "zh": "酒店在加里波第街。"
+      }
+    ]
   },
   "la via di mezzo": {
     "text": "Tra tutto e niente c'è una via di mezzo.",
@@ -30432,7 +31262,17 @@
   "lavare": {
     "text": "Chi lava i piatti?",
     "zh": "谁洗盘子？",
-    "form": "lava"
+    "form": "lava",
+    "other": [
+      {
+        "for": [
+          "动. 洗"
+        ],
+        "dict": "italian-fashion",
+        "text": "Lavare a mano in acqua fredda.",
+        "zh": "冷水手洗。"
+      }
+    ]
   },
   "lavare a mano": {
     "text": "La seta si deve lavare a mano.",
@@ -30988,7 +31828,17 @@
   "litigare": {
     "text": "I bambini litigano per un giocattolo.",
     "zh": "孩子们为一个玩具吵架。",
-    "form": "litigano"
+    "form": "litigano",
+    "other": [
+      {
+        "for": [
+          "动. 吵架"
+        ],
+        "dict": "italian-spoken",
+        "text": "Non voglio litigare con te.",
+        "zh": "我不想和你吵架。"
+      }
+    ]
   },
   "lo SPID": {
     "text": "Per il sito serve lo SPID.",
@@ -31123,7 +31973,17 @@
   },
   "lo schizzo": {
     "text": "Lo stilista fa uno schizzo.",
-    "zh": "设计师画草图。"
+    "zh": "设计师画草图。",
+    "other": [
+      {
+        "for": [
+          "名. 速写，草图"
+        ],
+        "dict": "italian-art",
+        "text": "Faccio uno schizzo a matita.",
+        "zh": "我用铅笔画张速写。"
+      }
+    ]
   },
   "lo sci": {
     "text": "Lo sci è uno sport costoso.",
@@ -32388,7 +33248,17 @@
   },
   "misterioso": {
     "text": "Ho ricevuto un biglietto misterioso.",
-    "zh": "我收到一张神秘的便条。"
+    "zh": "我收到一张神秘的便条。",
+    "other": [
+      {
+        "for": [
+          "形. 神秘的"
+        ],
+        "dict": "italian-music-terms",
+        "text": "L'inizio è misterioso.",
+        "zh": "开头很神秘。"
+      }
+    ]
   },
   "misurare": {
     "text": "Misura bene la finestra.",
@@ -32768,6 +33638,14 @@
         ],
         "text": "Il contorno è nero.",
         "zh": "轮廓是黑色的。"
+      },
+      {
+        "for": [
+          "形. 黑色的"
+        ],
+        "dict": "italian-fashion",
+        "text": "Porta sempre un vestito nero.",
+        "zh": "她总穿一条黑裙子。"
       }
     ]
   },
@@ -32863,7 +33741,17 @@
   },
   "non ho capito": {
     "text": "Mi scusi, non ho capito.",
-    "zh": "对不起，我没听懂。"
+    "zh": "对不起，我没听懂。",
+    "other": [
+      {
+        "for": [
+          "短语. 我没听懂"
+        ],
+        "dict": "italian-spoken",
+        "text": "Scusa, non ho capito.",
+        "zh": "抱歉，我没听懂。"
+      }
+    ]
   },
   "non importa": {
     "text": "Hai dimenticato il pane? Non importa.",
@@ -32997,7 +33885,18 @@
   },
   "nuovo": {
     "text": "Hai un telefono nuovo?",
-    "zh": "你有新手机了？"
+    "zh": "你有新手机了？",
+    "other": [
+      {
+        "for": [
+          "形. 新的"
+        ],
+        "dict": "italian-shop",
+        "text": "È arrivata la merce nuova.",
+        "zh": "新货到了。",
+        "form": "nuova"
+      }
+    ]
   },
   "nuvoloso": {
     "text": "Oggi è nuvoloso.",
@@ -33412,7 +34311,17 @@
   "pagare": {
     "text": "Pago con la carta.",
     "zh": "我刷卡付款。",
-    "form": "pago"
+    "form": "pago",
+    "other": [
+      {
+        "for": [
+          "动. 付钱"
+        ],
+        "dict": "italian-travel",
+        "text": "Posso pagare con il telefono?",
+        "zh": "可以用手机付款吗？"
+      }
+    ]
   },
   "pagare alla consegna": {
     "text": "Preferisco pagare alla consegna.",
@@ -35596,7 +36505,18 @@
   "rilassarsi": {
     "text": "Rilassati, è domenica!",
     "zh": "放松点，今天是星期天！",
-    "form": "rilassati"
+    "form": "rilassati",
+    "other": [
+      {
+        "for": [
+          "动. 放松"
+        ],
+        "dict": "italian-spoken",
+        "text": "Hai bisogno di rilassarti.",
+        "zh": "你需要放松。",
+        "form": "rilassarti"
+      }
+    ]
   },
   "rilegare": {
     "text": "Devo rilegare la tesi.",
@@ -36322,7 +37242,18 @@
   "sbrigarsi": {
     "text": "Sbrigati, i clienti aspettano!",
     "zh": "快点，客人在等！",
-    "form": "sbrigati"
+    "form": "sbrigati",
+    "other": [
+      {
+        "for": [
+          "动. 赶快"
+        ],
+        "dict": "italian-spoken",
+        "text": "Dobbiamo sbrigarci, è tardi!",
+        "zh": "我们得赶快，晚了！",
+        "form": "sbrigarci"
+      }
+    ]
   },
   "sbucciare": {
     "text": "Sbuccia le patate.",
@@ -36450,7 +37381,17 @@
   "scherzare": {
     "text": "Stai scherzando?",
     "zh": "你在开玩笑吧？",
-    "form": "scherzando"
+    "form": "scherzando",
+    "other": [
+      {
+        "for": [
+          "动. 开玩笑"
+        ],
+        "dict": "italian-spoken",
+        "text": "Non ti arrabbiare, volevo scherzare.",
+        "zh": "别生气，我想开个玩笑。"
+      }
+    ]
   },
   "schierarsi": {
     "text": "Non voglio schierarmi.",
@@ -36686,6 +37627,14 @@
         "text": "Le parti scure danno volume.",
         "zh": "暗部产生体积感。",
         "form": "scure"
+      },
+      {
+        "for": [
+          "形. 深色的，暗的"
+        ],
+        "dict": "italian-fashion",
+        "text": "Vorrei un blu più scuro.",
+        "zh": "我想要更深的蓝色。"
       }
     ]
   },
@@ -37294,7 +38243,18 @@
   },
   "smentire": {
     "text": "Il ministro ha dovuto smentire la notizia.",
-    "zh": "部长不得不否认这条消息。"
+    "zh": "部长不得不否认这条消息。",
+    "other": [
+      {
+        "for": [
+          "动. 否认，辟谣"
+        ],
+        "dict": "italian-b2",
+        "text": "L'attrice ha smentito la notizia.",
+        "zh": "女演员否认了这条消息。",
+        "form": "smentito"
+      }
+    ]
   },
   "smesso": {
     "text": "Ho smesso di fumare.",
@@ -38193,7 +39153,17 @@
   },
   "stressato": {
     "text": "Sono molto stressato per l'esame.",
-    "zh": "考试让我压力很大。"
+    "zh": "考试让我压力很大。",
+    "other": [
+      {
+        "for": [
+          "形. 压力大的"
+        ],
+        "dict": "italian-spoken",
+        "text": "Sono stressato per gli esami.",
+        "zh": "考试让我压力很大。"
+      }
+    ]
   },
   "strettamente": {
     "text": "È vietato l'uso non strettamente personale.",
@@ -39006,7 +39976,17 @@
   },
   "tranquillo": {
     "text": "Sta' tranquillo, va tutto bene.",
-    "zh": "放心，一切都好。"
+    "zh": "放心，一切都好。",
+    "other": [
+      {
+        "for": [
+          "形. 安静的，平静的"
+        ],
+        "dict": "italian-music-terms",
+        "text": "Il tempo è calmo e tranquillo.",
+        "zh": "速度平静安详。"
+      }
+    ]
   },
   "transitare": {
     "text": "Qui i camion non possono transitare.",
@@ -39428,7 +40408,17 @@
   },
   "va bene": {
     "text": "Va bene, ti aspetto qui.",
-    "zh": "好的，我在这里等你。"
+    "zh": "好的，我在这里等你。",
+    "other": [
+      {
+        "for": [
+          "短语. 好的，行"
+        ],
+        "dict": "italian-spoken",
+        "text": "Alle otto? Va bene.",
+        "zh": "八点？好的。"
+      }
+    ]
   },
   "va bene così": {
     "text": "Grazie, va bene così.",
@@ -39478,7 +40468,17 @@
   },
   "valido": {
     "text": "Il documento è valido per cinque anni.",
-    "zh": "证件五年有效。"
+    "zh": "证件五年有效。",
+    "other": [
+      {
+        "for": [
+          "形. 有效的"
+        ],
+        "dict": "italian-b2",
+        "text": "Il documento non è più valido.",
+        "zh": "证件已失效。"
+      }
+    ]
   },
   "valorizzare": {
     "text": "Bisogna valorizzare i prodotti locali.",

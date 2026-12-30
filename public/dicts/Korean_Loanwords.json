@@ -1,0 +1,4136 @@
+[
+  {
+    "name": "와이셔츠",
+    "trans": [
+      "名. 男式衬衫，正装衬衫（white shirt），不限白色"
+    ]
+  },
+  {
+    "name": "맨투맨",
+    "trans": [
+      "名. 圆领卫衣（man-to-man），不是英语的“一对一”"
+    ]
+  },
+  {
+    "name": "후드티",
+    "trans": [
+      "名. 连帽卫衣（hood＋T-shirt）"
+    ]
+  },
+  {
+    "name": "니트",
+    "trans": [
+      "名. 毛衣，针织衫（knit）"
+    ]
+  },
+  {
+    "name": "카디건",
+    "trans": [
+      "名. 开衫（cardigan）"
+    ]
+  },
+  {
+    "name": "재킷",
+    "trans": [
+      "名. 短外套，夹克，西装上衣（jacket）"
+    ]
+  },
+  {
+    "name": "점퍼",
+    "trans": [
+      "名. 夹克衫，短外套（jumper），不是英语的毛衣"
+    ]
+  },
+  {
+    "name": "패딩",
+    "trans": [
+      "名. 羽绒服，棉服（padding），英语没有这个意思"
+    ]
+  },
+  {
+    "name": "롱 패딩",
+    "trans": [
+      "名. 长款羽绒服（long padding）"
+    ]
+  },
+  {
+    "name": "트렌치코트",
+    "trans": [
+      "名. 风衣（trench coat）"
+    ]
+  },
+  {
+    "name": "원피스",
+    "trans": [
+      "名. 连衣裙（one-piece），不指连体泳衣"
+    ]
+  },
+  {
+    "name": "투피스",
+    "trans": [
+      "名. 女式套装，上衣加裙子（two-piece）"
+    ]
+  },
+  {
+    "name": "미니스커트",
+    "trans": [
+      "名. 超短裙，迷你裙（miniskirt）"
+    ]
+  },
+  {
+    "name": "슬랙스",
+    "trans": [
+      "名. 休闲西裤（slacks）"
+    ]
+  },
+  {
+    "name": "레깅스",
+    "trans": [
+      "名. 紧身裤，打底裤（leggings）"
+    ]
+  },
+  {
+    "name": "트레이닝복",
+    "trans": [
+      "名. 运动服（training＋服）"
+    ]
+  },
+  {
+    "name": "스타킹",
+    "trans": [
+      "名. 长筒袜，丝袜（stocking）"
+    ]
+  },
+  {
+    "name": "팬티스타킹",
+    "trans": [
+      "名. 连裤袜（panty＋stocking）"
+    ]
+  },
+  {
+    "name": "러닝셔츠",
+    "trans": [
+      "名. 背心式内衣（running shirt），不是跑步穿的衣服"
+    ]
+  },
+  {
+    "name": "파자마",
+    "trans": [
+      "名. 睡衣（pajamas）"
+    ]
+  },
+  {
+    "name": "칼라",
+    "trans": [
+      "名. 衣领（collar）"
+    ]
+  },
+  {
+    "name": "지퍼",
+    "trans": [
+      "名. 拉链（zipper）"
+    ]
+  },
+  {
+    "name": "실크",
+    "trans": [
+      "名. 丝绸，真丝（silk）"
+    ]
+  },
+  {
+    "name": "울",
+    "trans": [
+      "名. 羊毛（wool）"
+    ]
+  },
+  {
+    "name": "베이지",
+    "trans": [
+      "名. 米黄色，米色（beige）"
+    ]
+  },
+  {
+    "name": "아이보리",
+    "trans": [
+      "名. 乳白色，象牙白（ivory）"
+    ]
+  },
+  {
+    "name": "카키색",
+    "trans": [
+      "名. 卡其色，军绿色（khaki＋色），在韩国多指橄榄绿"
+    ]
+  },
+  {
+    "name": "타이트하다",
+    "trans": [
+      "形. 紧身的；（日程）紧的（tight）"
+    ]
+  },
+  {
+    "name": "스니커즈",
+    "trans": [
+      "名. 休闲运动鞋（sneakers）"
+    ]
+  },
+  {
+    "name": "하이힐",
+    "trans": [
+      "名. 高跟鞋（high heels）"
+    ]
+  },
+  {
+    "name": "샌들",
+    "trans": [
+      "名. 凉鞋（sandal）"
+    ]
+  },
+  {
+    "name": "슬리퍼",
+    "trans": [
+      "名. 拖鞋（slipper）"
+    ]
+  },
+  {
+    "name": "머플러",
+    "trans": [
+      "名. 围巾（muffler）"
+    ]
+  },
+  {
+    "name": "선글라스",
+    "trans": [
+      "名. 太阳镜，墨镜（sunglasses）"
+    ]
+  },
+  {
+    "name": "액세서리",
+    "trans": [
+      "名. 饰品，首饰（accessory）"
+    ]
+  },
+  {
+    "name": "핸드백",
+    "trans": [
+      "名. 女式手提包（handbag）"
+    ]
+  },
+  {
+    "name": "숄더백",
+    "trans": [
+      "名. 单肩包（shoulder bag）"
+    ]
+  },
+  {
+    "name": "크로스 백",
+    "trans": [
+      "名. 斜挎包（cross bag），英语说 crossbody bag"
+    ]
+  },
+  {
+    "name": "에코백",
+    "trans": [
+      "名. 帆布袋，环保布袋（eco bag），英语说 tote bag"
+    ]
+  },
+  {
+    "name": "백팩",
+    "trans": [
+      "名. 双肩包（backpack）"
+    ]
+  },
+  {
+    "name": "커플룩",
+    "trans": [
+      "名. 情侣装（couple look）"
+    ]
+  },
+  {
+    "name": "메이크업",
+    "trans": [
+      "名. 化妆，妆容（makeup）"
+    ]
+  },
+  {
+    "name": "스킨",
+    "trans": [
+      "名. 爽肤水，化妆水（skin），英语说 toner"
+    ]
+  },
+  {
+    "name": "로션",
+    "trans": [
+      "名. 乳液，润肤露（lotion）"
+    ]
+  },
+  {
+    "name": "에센스",
+    "trans": [
+      "名. 精华液（essence）"
+    ]
+  },
+  {
+    "name": "팩",
+    "trans": [
+      "名. 面膜（pack）；（饮料等的）盒、袋"
+    ]
+  },
+  {
+    "name": "선크림",
+    "trans": [
+      "名. 防晒霜（sun cream）"
+    ]
+  },
+  {
+    "name": "파운데이션",
+    "trans": [
+      "名. 粉底，粉底液（foundation）"
+    ]
+  },
+  {
+    "name": "립스틱",
+    "trans": [
+      "名. 口红（lipstick）"
+    ]
+  },
+  {
+    "name": "아이섀도",
+    "trans": [
+      "名. 眼影（eye shadow）"
+    ]
+  },
+  {
+    "name": "마스카라",
+    "trans": [
+      "名. 睫毛膏（mascara）"
+    ]
+  },
+  {
+    "name": "매니큐어",
+    "trans": [
+      "名. 指甲油（manicure），在韩国指指甲油本身"
+    ]
+  },
+  {
+    "name": "아세톤",
+    "trans": [
+      "名. 洗甲水，丙酮（acetone）"
+    ]
+  },
+  {
+    "name": "샴푸",
+    "trans": [
+      "名. 洗发水（shampoo）"
+    ]
+  },
+  {
+    "name": "린스",
+    "trans": [
+      "名. 护发素（rinse），英语说 conditioner"
+    ]
+  },
+  {
+    "name": "커트",
+    "trans": [
+      "名. 剪发（cut）"
+    ]
+  },
+  {
+    "name": "파마",
+    "trans": [
+      "名. 烫发（permanent）"
+    ]
+  },
+  {
+    "name": "매직",
+    "trans": [
+      "名. 离子烫，拉直头发（magic）；马克笔"
+    ]
+  },
+  {
+    "name": "헤어스타일",
+    "trans": [
+      "名. 发型（hairstyle）"
+    ]
+  },
+  {
+    "name": "헤어드라이어",
+    "trans": [
+      "名. 吹风机（hair dryer）"
+    ]
+  },
+  {
+    "name": "왁스",
+    "trans": [
+      "名. 发蜡；地板蜡（wax）"
+    ]
+  },
+  {
+    "name": "메뉴판",
+    "trans": [
+      "名. 菜单（menu＋板）"
+    ]
+  },
+  {
+    "name": "세트",
+    "trans": [
+      "名. 套餐，套装（set）；（比赛的）局"
+    ]
+  },
+  {
+    "name": "뷔페",
+    "trans": [
+      "名. 自助餐（法语 buffet）"
+    ]
+  },
+  {
+    "name": "셀프",
+    "trans": [
+      "名. 自助，自己动手（self）"
+    ]
+  },
+  {
+    "name": "서비스",
+    "trans": [
+      "名. 免费赠送的东西；服务（service），赠送是韩国才有的意思"
+    ]
+  },
+  {
+    "name": "리필",
+    "trans": [
+      "名. 续杯，免费添加（refill）"
+    ]
+  },
+  {
+    "name": "테이크아웃",
+    "trans": [
+      "名. 外带，打包带走（takeout）"
+    ]
+  },
+  {
+    "name": "웨이팅",
+    "trans": [
+      "名. （餐厅门口）排队等位（waiting）"
+    ]
+  },
+  {
+    "name": "냅킨",
+    "trans": [
+      "名. 餐巾纸（napkin）"
+    ]
+  },
+  {
+    "name": "디저트",
+    "trans": [
+      "名. 甜点，饭后甜品（dessert）"
+    ]
+  },
+  {
+    "name": "더치페이",
+    "trans": [
+      "名. AA制，各付各的（Dutch pay），英语说 going Dutch"
+    ]
+  },
+  {
+    "name": "돈가스",
+    "trans": [
+      "名. 炸猪排（日语）"
+    ]
+  },
+  {
+    "name": "오므라이스",
+    "trans": [
+      "名. 蛋包饭（日语，omelet＋rice）"
+    ]
+  },
+  {
+    "name": "짜장면",
+    "trans": [
+      "名. 炸酱面，韩式中餐（汉语“炸酱面”）"
+    ]
+  },
+  {
+    "name": "짬뽕",
+    "trans": [
+      "名. 辣海鲜汤面（日语）；混在一起"
+    ]
+  },
+  {
+    "name": "깐풍기",
+    "trans": [
+      "名. 干烹鸡，韩式中餐里的甜辣炸鸡（汉语）"
+    ]
+  },
+  {
+    "name": "치킨",
+    "trans": [
+      "名. 炸鸡（chicken），不指活鸡或生鸡肉"
+    ]
+  },
+  {
+    "name": "프라이드치킨",
+    "trans": [
+      "名. 原味炸鸡（fried chicken）"
+    ]
+  },
+  {
+    "name": "스테이크",
+    "trans": [
+      "名. 牛排（steak）"
+    ]
+  },
+  {
+    "name": "바비큐",
+    "trans": [
+      "名. 烧烤（barbecue）"
+    ]
+  },
+  {
+    "name": "파스타",
+    "trans": [
+      "名. 意大利面（意大利语 pasta）"
+    ]
+  },
+  {
+    "name": "수프",
+    "trans": [
+      "名. 西式浓汤（soup）"
+    ]
+  },
+  {
+    "name": "핫도그",
+    "trans": [
+      "名. 炸热狗棒；热狗面包（hot dog），街边的多是带棍的炸物"
+    ]
+  },
+  {
+    "name": "피클",
+    "trans": [
+      "名. 西式酸黄瓜，腌菜（pickle）"
+    ]
+  },
+  {
+    "name": "호프집",
+    "trans": [
+      "名. 啤酒屋（德语 Hof＋店）"
+    ]
+  },
+  {
+    "name": "칵테일",
+    "trans": [
+      "名. 鸡尾酒（cocktail）"
+    ]
+  },
+  {
+    "name": "샴페인",
+    "trans": [
+      "名. 香槟酒（champagne）"
+    ]
+  },
+  {
+    "name": "원샷",
+    "trans": [
+      "名. 一口干，干杯（one shot），英语说 bottoms up"
+    ]
+  },
+  {
+    "name": "아메리카노",
+    "trans": [
+      "名. 美式咖啡（意大利语 Americano）"
+    ]
+  },
+  {
+    "name": "카페라테",
+    "trans": [
+      "名. 拿铁咖啡（意大利语 caffè latte）"
+    ]
+  },
+  {
+    "name": "디카페인",
+    "trans": [
+      "名. 低因，不含咖啡因的（decaffeinated）"
+    ]
+  },
+  {
+    "name": "원두커피",
+    "trans": [
+      "名. 现磨咖啡（原豆＋coffee），区别于速溶"
+    ]
+  },
+  {
+    "name": "아이스커피",
+    "trans": [
+      "名. 冰咖啡（iced coffee）"
+    ]
+  },
+  {
+    "name": "사이다",
+    "trans": [
+      "名. 柠檬味透明汽水（cider），不是苹果酒"
+    ]
+  },
+  {
+    "name": "코코아",
+    "trans": [
+      "名. 热可可，可可粉（cocoa）"
+    ]
+  },
+  {
+    "name": "요구르트",
+    "trans": [
+      "名. 酸奶，乳酸菌饮料（yogurt）"
+    ]
+  },
+  {
+    "name": "초콜릿",
+    "trans": [
+      "名. 巧克力（chocolate）"
+    ]
+  },
+  {
+    "name": "케이크",
+    "trans": [
+      "名. 蛋糕（cake）"
+    ]
+  },
+  {
+    "name": "카스텔라",
+    "trans": [
+      "名. 长崎蛋糕，蜂蜜海绵蛋糕（葡萄牙语 castella）"
+    ]
+  },
+  {
+    "name": "도넛",
+    "trans": [
+      "名. 甜甜圈（doughnut）"
+    ]
+  },
+  {
+    "name": "베이글",
+    "trans": [
+      "名. 贝果（bagel）"
+    ]
+  },
+  {
+    "name": "바게트",
+    "trans": [
+      "名. 法棍面包（法语 baguette）"
+    ]
+  },
+  {
+    "name": "쿠키",
+    "trans": [
+      "名. 曲奇饼干（cookie）"
+    ]
+  },
+  {
+    "name": "비스킷",
+    "trans": [
+      "名. 饼干（biscuit）"
+    ]
+  },
+  {
+    "name": "캐러멜",
+    "trans": [
+      "名. 焦糖，奶糖（caramel）"
+    ]
+  },
+  {
+    "name": "시리얼",
+    "trans": [
+      "名. 早餐麦片（cereal）"
+    ]
+  },
+  {
+    "name": "팝콘",
+    "trans": [
+      "名. 爆米花（popcorn）"
+    ]
+  },
+  {
+    "name": "컵라면",
+    "trans": [
+      "名. 杯面，桶装方便面（cup＋拉面）"
+    ]
+  },
+  {
+    "name": "케첩",
+    "trans": [
+      "名. 番茄酱（ketchup）"
+    ]
+  },
+  {
+    "name": "마요네즈",
+    "trans": [
+      "名. 蛋黄酱（法语 mayonnaise）"
+    ]
+  },
+  {
+    "name": "머스터드",
+    "trans": [
+      "名. 黄芥末酱（mustard）"
+    ]
+  },
+  {
+    "name": "소스",
+    "trans": [
+      "名. 酱汁，调味酱（sauce）"
+    ]
+  },
+  {
+    "name": "시럽",
+    "trans": [
+      "名. 糖浆；糖浆状药水（syrup）"
+    ]
+  },
+  {
+    "name": "생크림",
+    "trans": [
+      "名. 鲜奶油（生＋cream）"
+    ]
+  },
+  {
+    "name": "치즈",
+    "trans": [
+      "名. 奶酪，芝士（cheese）"
+    ]
+  },
+  {
+    "name": "소시지",
+    "trans": [
+      "名. 香肠，火腿肠（sausage）"
+    ]
+  },
+  {
+    "name": "베이컨",
+    "trans": [
+      "名. 培根（bacon）"
+    ]
+  },
+  {
+    "name": "토핑",
+    "trans": [
+      "名. （披萨、冰淇淋的）配料，浇头（topping）"
+    ]
+  },
+  {
+    "name": "올리브유",
+    "trans": [
+      "名. 橄榄油（olive＋油）"
+    ]
+  },
+  {
+    "name": "방울토마토",
+    "trans": [
+      "名. 圣女果，小番茄（铃铛＋tomato）"
+    ]
+  },
+  {
+    "name": "피망",
+    "trans": [
+      "名. 青椒，甜椒（法语 piment）"
+    ]
+  },
+  {
+    "name": "셀러리",
+    "trans": [
+      "名. 西芹（celery）"
+    ]
+  },
+  {
+    "name": "자몽",
+    "trans": [
+      "名. 西柚，葡萄柚（葡萄牙语 zamboa）"
+    ]
+  },
+  {
+    "name": "키위",
+    "trans": [
+      "名. 猕猴桃，奇异果（kiwi）"
+    ]
+  },
+  {
+    "name": "파인애플",
+    "trans": [
+      "名. 菠萝（pineapple）"
+    ]
+  },
+  {
+    "name": "멜론",
+    "trans": [
+      "名. 甜瓜，哈密瓜（melon）"
+    ]
+  },
+  {
+    "name": "아몬드",
+    "trans": [
+      "名. 杏仁，巴旦木（almond）"
+    ]
+  },
+  {
+    "name": "캔",
+    "trans": [
+      "名. 易拉罐，罐头（can）"
+    ]
+  },
+  {
+    "name": "인스턴트",
+    "trans": [
+      "名. 速食，即食（instant）"
+    ]
+  },
+  {
+    "name": "칼로리",
+    "trans": [
+      "名. 热量，卡路里（calorie）"
+    ]
+  },
+  {
+    "name": "싱크대",
+    "trans": [
+      "名. 厨房水槽，洗碗池（sink＋台）"
+    ]
+  },
+  {
+    "name": "가스레인지",
+    "trans": [
+      "名. 燃气灶（gas range）"
+    ]
+  },
+  {
+    "name": "인덕션",
+    "trans": [
+      "名. 电磁炉（induction）"
+    ]
+  },
+  {
+    "name": "전자레인지",
+    "trans": [
+      "名. 微波炉（电子＋range）"
+    ]
+  },
+  {
+    "name": "에어프라이어",
+    "trans": [
+      "名. 空气炸锅（air fryer）"
+    ]
+  },
+  {
+    "name": "오븐",
+    "trans": [
+      "名. 烤箱（oven）"
+    ]
+  },
+  {
+    "name": "믹서",
+    "trans": [
+      "名. 搅拌机，榨汁机（mixer），英语说 blender"
+    ]
+  },
+  {
+    "name": "커피포트",
+    "trans": [
+      "名. 电热水壶（coffee pot），多用来烧水"
+    ]
+  },
+  {
+    "name": "프라이팬",
+    "trans": [
+      "名. 平底锅（frypan）"
+    ]
+  },
+  {
+    "name": "머그잔",
+    "trans": [
+      "名. 马克杯（mug＋盏）"
+    ]
+  },
+  {
+    "name": "페트병",
+    "trans": [
+      "名. 塑料瓶（PET＋瓶）"
+    ]
+  },
+  {
+    "name": "비닐봉지",
+    "trans": [
+      "名. 塑料袋（vinyl＋封纸）"
+    ]
+  },
+  {
+    "name": "스펀지",
+    "trans": [
+      "名. 海绵（sponge）"
+    ]
+  },
+  {
+    "name": "스테인리스",
+    "trans": [
+      "名. 不锈钢（stainless）"
+    ]
+  },
+  {
+    "name": "버너",
+    "trans": [
+      "名. 便携炉，卡式炉（burner）"
+    ]
+  },
+  {
+    "name": "부탄가스",
+    "trans": [
+      "名. 卡式炉用的丁烷气罐（butane gas）"
+    ]
+  },
+  {
+    "name": "아파트",
+    "trans": [
+      "名. 公寓楼小区，高层住宅（apartment）"
+    ]
+  },
+  {
+    "name": "빌라",
+    "trans": [
+      "名. 四层以下的低层公寓楼（villa），不是别墅"
+    ]
+  },
+  {
+    "name": "원룸",
+    "trans": [
+      "名. 单间公寓，一室户（one-room）"
+    ]
+  },
+  {
+    "name": "오피스텔",
+    "trans": [
+      "名. 商住两用公寓（office＋hotel）"
+    ]
+  },
+  {
+    "name": "베란다",
+    "trans": [
+      "名. 阳台（veranda）"
+    ]
+  },
+  {
+    "name": "발코니",
+    "trans": [
+      "名. 露台，阳台（balcony）"
+    ]
+  },
+  {
+    "name": "인테리어",
+    "trans": [
+      "名. 室内装修，装潢（interior）"
+    ]
+  },
+  {
+    "name": "쿠션",
+    "trans": [
+      "名. 靠垫；弹性；气垫粉底（cushion）"
+    ]
+  },
+  {
+    "name": "블라인드",
+    "trans": [
+      "名. 百叶窗，卷帘（blind）"
+    ]
+  },
+  {
+    "name": "매트리스",
+    "trans": [
+      "名. 床垫（mattress）"
+    ]
+  },
+  {
+    "name": "시트",
+    "trans": [
+      "名. 床单（sheet）；（汽车）座椅（seat）"
+    ]
+  },
+  {
+    "name": "스탠드",
+    "trans": [
+      "名. 台灯（stand）；看台"
+    ]
+  },
+  {
+    "name": "행거",
+    "trans": [
+      "名. 立式挂衣架（hanger）"
+    ]
+  },
+  {
+    "name": "에어컨",
+    "trans": [
+      "名. 空调（air conditioner）"
+    ]
+  },
+  {
+    "name": "히터",
+    "trans": [
+      "名. 暖气，暖风机（heater）"
+    ]
+  },
+  {
+    "name": "보일러",
+    "trans": [
+      "名. 地暖锅炉（boiler），韩国家家用来取暖和烧热水"
+    ]
+  },
+  {
+    "name": "리모컨",
+    "trans": [
+      "名. 遥控器（remote control）"
+    ]
+  },
+  {
+    "name": "콘센트",
+    "trans": [
+      "名. 墙上的电源插座（concentric plug），英语说 outlet"
+    ]
+  },
+  {
+    "name": "플러그",
+    "trans": [
+      "名. 电源插头（plug）"
+    ]
+  },
+  {
+    "name": "멀티탭",
+    "trans": [
+      "名. 接线板，插排（multi-tap），英语说 power strip"
+    ]
+  },
+  {
+    "name": "인터폰",
+    "trans": [
+      "名. 楼宇对讲机（interphone）"
+    ]
+  },
+  {
+    "name": "도어록",
+    "trans": [
+      "名. 电子门锁，密码锁（door lock）"
+    ]
+  },
+  {
+    "name": "샤워기",
+    "trans": [
+      "名. 淋浴喷头，花洒（shower＋器）"
+    ]
+  },
+  {
+    "name": "비데",
+    "trans": [
+      "名. 智能马桶盖，洁身器（法语 bidet）"
+    ]
+  },
+  {
+    "name": "타일",
+    "trans": [
+      "名. 瓷砖（tile）"
+    ]
+  },
+  {
+    "name": "타월",
+    "trans": [
+      "名. 毛巾，浴巾（towel）"
+    ]
+  },
+  {
+    "name": "물티슈",
+    "trans": [
+      "名. 湿巾（水＋tissue）"
+    ]
+  },
+  {
+    "name": "페인트",
+    "trans": [
+      "名. 油漆（paint）"
+    ]
+  },
+  {
+    "name": "드라이버",
+    "trans": [
+      "名. 螺丝刀（driver）；司机"
+    ]
+  },
+  {
+    "name": "펜치",
+    "trans": [
+      "名. 钳子（pincers）"
+    ]
+  },
+  {
+    "name": "본드",
+    "trans": [
+      "名. 强力胶，黏合剂（bond）"
+    ]
+  },
+  {
+    "name": "스티로폼",
+    "trans": [
+      "名. 泡沫塑料（Styrofoam）"
+    ]
+  },
+  {
+    "name": "호스",
+    "trans": [
+      "名. 软管，水管（hose）"
+    ]
+  },
+  {
+    "name": "마트",
+    "trans": [
+      "名. 大型超市（mart）"
+    ]
+  },
+  {
+    "name": "슈퍼",
+    "trans": [
+      "名. 小区里的小超市（supermarket）"
+    ]
+  },
+  {
+    "name": "쇼핑몰",
+    "trans": [
+      "名. 购物中心；购物网站（shopping mall）"
+    ]
+  },
+  {
+    "name": "아웃렛",
+    "trans": [
+      "名. 奥特莱斯，折扣商场（outlet）"
+    ]
+  },
+  {
+    "name": "아이쇼핑",
+    "trans": [
+      "名. 只逛不买（eye shopping），英语说 window shopping"
+    ]
+  },
+  {
+    "name": "마네킹",
+    "trans": [
+      "名. 人体模型，假人（mannequin）"
+    ]
+  },
+  {
+    "name": "코너",
+    "trans": [
+      "名. （商场里的）柜台，专区；拐角（corner）"
+    ]
+  },
+  {
+    "name": "세일",
+    "trans": [
+      "名. 打折，减价（sale）"
+    ]
+  },
+  {
+    "name": "바겐세일",
+    "trans": [
+      "名. 大减价（bargain sale）"
+    ]
+  },
+  {
+    "name": "쿠폰",
+    "trans": [
+      "名. 优惠券，集章卡（coupon）"
+    ]
+  },
+  {
+    "name": "포인트",
+    "trans": [
+      "名. 积分；要点（point）"
+    ]
+  },
+  {
+    "name": "메이커",
+    "trans": [
+      "名. 名牌，牌子；制造商（maker）"
+    ]
+  },
+  {
+    "name": "샘플",
+    "trans": [
+      "名. 试用装，样品（sample）"
+    ]
+  },
+  {
+    "name": "바코드",
+    "trans": [
+      "名. 条形码（bar code）"
+    ]
+  },
+  {
+    "name": "카운터",
+    "trans": [
+      "名. 收银台；柜台（counter）"
+    ]
+  },
+  {
+    "name": "신용카드",
+    "trans": [
+      "名. 信用卡（信用＋card）"
+    ]
+  },
+  {
+    "name": "체크카드",
+    "trans": [
+      "名. 借记卡（check card），英语说 debit card"
+    ]
+  },
+  {
+    "name": "쇼핑백",
+    "trans": [
+      "名. 购物纸袋，手提袋（shopping bag）"
+    ]
+  },
+  {
+    "name": "원 플러스 원",
+    "trans": [
+      "名. 买一送一（one plus one），英语说 buy one get one free"
+    ]
+  },
+  {
+    "name": "체인점",
+    "trans": [
+      "名. 连锁店（chain＋店）"
+    ]
+  },
+  {
+    "name": "홈 쇼핑",
+    "trans": [
+      "名. 电视购物（home shopping）"
+    ]
+  },
+  {
+    "name": "애프터서비스",
+    "trans": [
+      "名. 售后服务，保修（after＋service），英语说 after-sales service"
+    ]
+  },
+  {
+    "name": "핸들",
+    "trans": [
+      "名. 方向盘；车把（handle），英语说 steering wheel"
+    ]
+  },
+  {
+    "name": "액셀",
+    "trans": [
+      "名. 油门（accelerator）"
+    ]
+  },
+  {
+    "name": "브레이크",
+    "trans": [
+      "名. 刹车（brake）"
+    ]
+  },
+  {
+    "name": "백미러",
+    "trans": [
+      "名. 车内后视镜（back mirror），英语说 rearview mirror"
+    ]
+  },
+  {
+    "name": "사이드미러",
+    "trans": [
+      "名. 车外侧的后视镜（side mirror）"
+    ]
+  },
+  {
+    "name": "와이퍼",
+    "trans": [
+      "名. 雨刷（wiper）"
+    ]
+  },
+  {
+    "name": "헤드라이트",
+    "trans": [
+      "名. 车头灯（headlight）"
+    ]
+  },
+  {
+    "name": "범퍼",
+    "trans": [
+      "名. 保险杠（bumper）"
+    ]
+  },
+  {
+    "name": "보닛",
+    "trans": [
+      "名. 引擎盖（bonnet）"
+    ]
+  },
+  {
+    "name": "트렁크",
+    "trans": [
+      "名. 后备箱；大行李箱（trunk）"
+    ]
+  },
+  {
+    "name": "펑크",
+    "trans": [
+      "名. 爆胎，破洞；爽约，开天窗（puncture）"
+    ]
+  },
+  {
+    "name": "엔진",
+    "trans": [
+      "名. 发动机，引擎（engine）"
+    ]
+  },
+  {
+    "name": "안전벨트",
+    "trans": [
+      "名. 安全带（安全＋belt）"
+    ]
+  },
+  {
+    "name": "에어백",
+    "trans": [
+      "名. 安全气囊（air bag）"
+    ]
+  },
+  {
+    "name": "카시트",
+    "trans": [
+      "名. 儿童安全座椅（car seat）"
+    ]
+  },
+  {
+    "name": "내비게이션",
+    "trans": [
+      "名. 导航仪，导航（navigation）"
+    ]
+  },
+  {
+    "name": "블랙박스",
+    "trans": [
+      "名. 行车记录仪（black box），英语说 dashcam"
+    ]
+  },
+  {
+    "name": "선팅",
+    "trans": [
+      "名. 汽车贴膜（sunting），英语说 window tinting"
+    ]
+  },
+  {
+    "name": "오픈카",
+    "trans": [
+      "名. 敞篷车（open car），英语说 convertible"
+    ]
+  },
+  {
+    "name": "렌터카",
+    "trans": [
+      "名. 租来的车，租车（rent-a-car）"
+    ]
+  },
+  {
+    "name": "드라이브",
+    "trans": [
+      "名. 开车兜风（drive）"
+    ]
+  },
+  {
+    "name": "유턴",
+    "trans": [
+      "名. 掉头（U-turn）"
+    ]
+  },
+  {
+    "name": "톨게이트",
+    "trans": [
+      "名. 高速公路收费站（tollgate）"
+    ]
+  },
+  {
+    "name": "하이패스",
+    "trans": [
+      "名. 高速公路电子不停车收费（Hi-Pass），韩国的ETC"
+    ]
+  },
+  {
+    "name": "카센터",
+    "trans": [
+      "名. 汽车修理店（car center），英语说 auto repair shop"
+    ]
+  },
+  {
+    "name": "셀프 주유소",
+    "trans": [
+      "名. 自助加油站（self＋加油站）"
+    ]
+  },
+  {
+    "name": "클랙슨",
+    "trans": [
+      "名. 汽车喇叭（klaxon）"
+    ]
+  },
+  {
+    "name": "교통카드",
+    "trans": [
+      "名. 交通卡（交通＋card）"
+    ]
+  },
+  {
+    "name": "마을버스",
+    "trans": [
+      "名. 小区短途公交（村＋bus）"
+    ]
+  },
+  {
+    "name": "셔틀버스",
+    "trans": [
+      "名. 免费接驳车，班车（shuttle bus）"
+    ]
+  },
+  {
+    "name": "공항버스",
+    "trans": [
+      "名. 机场大巴（空港＋bus）"
+    ]
+  },
+  {
+    "name": "콜택시",
+    "trans": [
+      "名. 电话叫的出租车（call taxi）"
+    ]
+  },
+  {
+    "name": "러시아워",
+    "trans": [
+      "名. 上下班高峰时间（rush hour）"
+    ]
+  },
+  {
+    "name": "에스컬레이터",
+    "trans": [
+      "名. 自动扶梯（escalator）"
+    ]
+  },
+  {
+    "name": "오토바이",
+    "trans": [
+      "名. 摩托车（auto＋bicycle），英语说 motorcycle"
+    ]
+  },
+  {
+    "name": "스쿠터",
+    "trans": [
+      "名. 小型踏板摩托（scooter）"
+    ]
+  },
+  {
+    "name": "킥보드",
+    "trans": [
+      "名. 滑板车（kickboard），不是游泳的浮板"
+    ]
+  },
+  {
+    "name": "헬멧",
+    "trans": [
+      "名. 头盔（helmet）"
+    ]
+  },
+  {
+    "name": "캐리어",
+    "trans": [
+      "名. 拉杆行李箱（carrier），英语说 suitcase"
+    ]
+  },
+  {
+    "name": "패키지",
+    "trans": [
+      "名. 跟团游；套餐（package）"
+    ]
+  },
+  {
+    "name": "가이드",
+    "trans": [
+      "名. 导游；指南（guide）"
+    ]
+  },
+  {
+    "name": "마일리지",
+    "trans": [
+      "名. 航空里程，积分（mileage）"
+    ]
+  },
+  {
+    "name": "체크인",
+    "trans": [
+      "名. 办理入住；办理登机（check-in）"
+    ]
+  },
+  {
+    "name": "체크아웃",
+    "trans": [
+      "名. 退房（check-out）"
+    ]
+  },
+  {
+    "name": "프런트",
+    "trans": [
+      "名. 酒店前台（front desk）"
+    ]
+  },
+  {
+    "name": "로비",
+    "trans": [
+      "名. 大厅，大堂（lobby）；游说"
+    ]
+  },
+  {
+    "name": "룸서비스",
+    "trans": [
+      "名. 客房送餐服务（room service）"
+    ]
+  },
+  {
+    "name": "모닝콜",
+    "trans": [
+      "名. 叫醒服务（morning call），英语说 wake-up call"
+    ]
+  },
+  {
+    "name": "펜션",
+    "trans": [
+      "名. 民宿式度假屋（pension），不是养老金"
+    ]
+  },
+  {
+    "name": "콘도",
+    "trans": [
+      "名. 可做饭的度假公寓（condo），多为会员制"
+    ]
+  },
+  {
+    "name": "리조트",
+    "trans": [
+      "名. 度假村（resort）"
+    ]
+  },
+  {
+    "name": "게스트 하우스",
+    "trans": [
+      "名. 青旅，民宿客栈（guest house）"
+    ]
+  },
+  {
+    "name": "유스 호스텔",
+    "trans": [
+      "名. 青年旅舍（youth hostel）"
+    ]
+  },
+  {
+    "name": "모텔",
+    "trans": [
+      "名. 汽车旅馆，便宜的小旅馆（motel）"
+    ]
+  },
+  {
+    "name": "호캉스",
+    "trans": [
+      "名. 在酒店里度假（hotel＋法语 vacance）"
+    ]
+  },
+  {
+    "name": "바캉스",
+    "trans": [
+      "名. 夏季度假（法语 vacance）"
+    ]
+  },
+  {
+    "name": "티켓",
+    "trans": [
+      "名. 票，门票（ticket）"
+    ]
+  },
+  {
+    "name": "팁",
+    "trans": [
+      "名. 小费；小窍门（tip）"
+    ]
+  },
+  {
+    "name": "셀카",
+    "trans": [
+      "名. 自拍（self＋camera），英语说 selfie"
+    ]
+  },
+  {
+    "name": "핫 플레이스",
+    "trans": [
+      "名. 热门地点，网红打卡地（hot place）"
+    ]
+  },
+  {
+    "name": "케이블카",
+    "trans": [
+      "名. 缆车，索道（cable car）"
+    ]
+  },
+  {
+    "name": "캠핑",
+    "trans": [
+      "名. 露营（camping）"
+    ]
+  },
+  {
+    "name": "텐트",
+    "trans": [
+      "名. 帐篷（tent）"
+    ]
+  },
+  {
+    "name": "튜브",
+    "trans": [
+      "名. 游泳圈；软管（tube）"
+    ]
+  },
+  {
+    "name": "파라솔",
+    "trans": [
+      "名. 遮阳伞，沙滩伞（法语 parasol）"
+    ]
+  },
+  {
+    "name": "번지 점프",
+    "trans": [
+      "名. 蹦极（bungee jump）"
+    ]
+  },
+  {
+    "name": "컨디션",
+    "trans": [
+      "名. 身体状态（condition）"
+    ]
+  },
+  {
+    "name": "스트레스",
+    "trans": [
+      "名. 压力，精神紧张（stress）"
+    ]
+  },
+  {
+    "name": "알레르기",
+    "trans": [
+      "名. 过敏（德语 Allergie）"
+    ]
+  },
+  {
+    "name": "인플루엔자",
+    "trans": [
+      "名. 流感（influenza），口语多说汉字词“毒感”"
+    ]
+  },
+  {
+    "name": "백신",
+    "trans": [
+      "名. 疫苗（vaccine）；杀毒软件"
+    ]
+  },
+  {
+    "name": "마스크",
+    "trans": [
+      "名. 口罩（mask）；面具"
+    ]
+  },
+  {
+    "name": "밴드",
+    "trans": [
+      "名. 创可贴（band）；乐队"
+    ]
+  },
+  {
+    "name": "파스",
+    "trans": [
+      "名. 止痛膏药贴（德语 Pasta）"
+    ]
+  },
+  {
+    "name": "물파스",
+    "trans": [
+      "名. 涂抹式止痛止痒药水（水＋德语 Pasta）"
+    ]
+  },
+  {
+    "name": "깁스",
+    "trans": [
+      "名. 石膏（德语 Gips）"
+    ]
+  },
+  {
+    "name": "링거",
+    "trans": [
+      "名. 输液，吊瓶（Ringer）"
+    ]
+  },
+  {
+    "name": "엑스레이",
+    "trans": [
+      "名. X光（X-ray）"
+    ]
+  },
+  {
+    "name": "디스크",
+    "trans": [
+      "名. 椎间盘突出（disk）；光盘"
+    ]
+  },
+  {
+    "name": "스케일링",
+    "trans": [
+      "名. 洗牙（scaling）"
+    ]
+  },
+  {
+    "name": "임플란트",
+    "trans": [
+      "名. 种植牙（implant），英语不专指牙"
+    ]
+  },
+  {
+    "name": "렌즈",
+    "trans": [
+      "名. 隐形眼镜；镜头，镜片（lens）"
+    ]
+  },
+  {
+    "name": "라식",
+    "trans": [
+      "名. 激光近视手术（LASIK）"
+    ]
+  },
+  {
+    "name": "아토피",
+    "trans": [
+      "名. 特应性皮炎，湿疹（atopy）"
+    ]
+  },
+  {
+    "name": "보톡스",
+    "trans": [
+      "名. 肉毒素除皱针（Botox）"
+    ]
+  },
+  {
+    "name": "다크서클",
+    "trans": [
+      "名. 黑眼圈（dark circles）"
+    ]
+  },
+  {
+    "name": "나트륨",
+    "trans": [
+      "名. 钠（德语 Natrium），说吃盐多时用"
+    ]
+  },
+  {
+    "name": "카페인",
+    "trans": [
+      "名. 咖啡因（caffeine）"
+    ]
+  },
+  {
+    "name": "콜레스테롤",
+    "trans": [
+      "名. 胆固醇（cholesterol）"
+    ]
+  },
+  {
+    "name": "호르몬",
+    "trans": [
+      "名. 荷尔蒙，激素（hormone）"
+    ]
+  },
+  {
+    "name": "알코올",
+    "trans": [
+      "名. 酒精（alcohol）"
+    ]
+  },
+  {
+    "name": "휠체어",
+    "trans": [
+      "名. 轮椅（wheelchair）"
+    ]
+  },
+  {
+    "name": "다이어트",
+    "trans": [
+      "名. 减肥（diet），不限于节食"
+    ]
+  },
+  {
+    "name": "헬스",
+    "trans": [
+      "名. 健身，器械锻炼（health），英语说 working out"
+    ]
+  },
+  {
+    "name": "헬스장",
+    "trans": [
+      "名. 健身房（health＋场），英语说 gym"
+    ]
+  },
+  {
+    "name": "러닝머신",
+    "trans": [
+      "名. 跑步机（running machine），英语说 treadmill"
+    ]
+  },
+  {
+    "name": "트레이너",
+    "trans": [
+      "名. 健身教练（trainer）"
+    ]
+  },
+  {
+    "name": "필라테스",
+    "trans": [
+      "名. 普拉提（Pilates）"
+    ]
+  },
+  {
+    "name": "홈트",
+    "trans": [
+      "名. 居家健身（home training）"
+    ]
+  },
+  {
+    "name": "스트레칭",
+    "trans": [
+      "名. 拉伸（stretching）"
+    ]
+  },
+  {
+    "name": "매트",
+    "trans": [
+      "名. 垫子（mat）"
+    ]
+  },
+  {
+    "name": "클라이밍",
+    "trans": [
+      "名. 攀岩（climbing）"
+    ]
+  },
+  {
+    "name": "배드민턴",
+    "trans": [
+      "名. 羽毛球运动（badminton）"
+    ]
+  },
+  {
+    "name": "셔틀콕",
+    "trans": [
+      "名. 羽毛球（球本身）（shuttlecock）"
+    ]
+  },
+  {
+    "name": "라켓",
+    "trans": [
+      "名. 球拍（racket）"
+    ]
+  },
+  {
+    "name": "복싱",
+    "trans": [
+      "名. 拳击（boxing）"
+    ]
+  },
+  {
+    "name": "스키장",
+    "trans": [
+      "名. 滑雪场（ski＋场）"
+    ]
+  },
+  {
+    "name": "스노보드",
+    "trans": [
+      "名. 单板滑雪（snowboard）"
+    ]
+  },
+  {
+    "name": "코치",
+    "trans": [
+      "名. 教练（coach）"
+    ]
+  },
+  {
+    "name": "파이팅",
+    "trans": [
+      "感. 加油（fighting），英语没有这个用法"
+    ]
+  },
+  {
+    "name": "미팅",
+    "trans": [
+      "名. （大学生）集体联谊；会议（meeting），联谊是韩国才有的意思"
+    ]
+  },
+  {
+    "name": "소개팅",
+    "trans": [
+      "名. 经人介绍的一对一约会（绍介＋meeting）"
+    ]
+  },
+  {
+    "name": "썸",
+    "trans": [
+      "名. 暧昧，友达以上恋人未满（something）"
+    ]
+  },
+  {
+    "name": "대시하다",
+    "trans": [
+      "动. （向喜欢的人）主动追求（dash）"
+    ]
+  },
+  {
+    "name": "커플",
+    "trans": [
+      "名. 情侣，一对（couple）"
+    ]
+  },
+  {
+    "name": "싱글",
+    "trans": [
+      "名. 单身（single）；（房间、床）单人的"
+    ]
+  },
+  {
+    "name": "솔로",
+    "trans": [
+      "名. 单身；独唱，独奏（solo）"
+    ]
+  },
+  {
+    "name": "스킨십",
+    "trans": [
+      "名. 肢体接触，亲密接触（skinship），英语没有这个词"
+    ]
+  },
+  {
+    "name": "윙크",
+    "trans": [
+      "名. 眨一只眼，抛媚眼（wink）"
+    ]
+  },
+  {
+    "name": "밸런타인데이",
+    "trans": [
+      "名. 情人节（Valentine Day），在韩国是女生送巧克力"
+    ]
+  },
+  {
+    "name": "화이트 데이",
+    "trans": [
+      "名. 白色情人节，3月14日男生回送糖果（White Day）"
+    ]
+  },
+  {
+    "name": "이벤트",
+    "trans": [
+      "名. 特意准备的惊喜；促销活动（event）"
+    ]
+  },
+  {
+    "name": "로맨틱하다",
+    "trans": [
+      "形. 浪漫的（romantic）"
+    ]
+  },
+  {
+    "name": "프러포즈",
+    "trans": [
+      "名. 求婚（propose）"
+    ]
+  },
+  {
+    "name": "커플링",
+    "trans": [
+      "名. 情侣对戒（couple ring）"
+    ]
+  },
+  {
+    "name": "웨딩드레스",
+    "trans": [
+      "名. 婚纱（wedding dress）"
+    ]
+  },
+  {
+    "name": "부케",
+    "trans": [
+      "名. 新娘捧花（法语 bouquet）"
+    ]
+  },
+  {
+    "name": "와이프",
+    "trans": [
+      "名. （对别人说）我太太，老婆（wife）"
+    ]
+  },
+  {
+    "name": "베이비시터",
+    "trans": [
+      "名. 保姆，看孩子的人（babysitter）"
+    ]
+  },
+  {
+    "name": "베프",
+    "trans": [
+      "名. （口）最好的朋友（best friend 的缩略）"
+    ]
+  },
+  {
+    "name": "크리스마스이브",
+    "trans": [
+      "名. 平安夜（Christmas Eve）"
+    ]
+  },
+  {
+    "name": "카네이션",
+    "trans": [
+      "名. 康乃馨，5月8日父母节送父母的花（carnation）"
+    ]
+  },
+  {
+    "name": "매너",
+    "trans": [
+      "名. 礼貌，风度（manner）"
+    ]
+  },
+  {
+    "name": "에티켓",
+    "trans": [
+      "名. 礼节，公共礼仪（法语 étiquette）"
+    ]
+  },
+  {
+    "name": "센스",
+    "trans": [
+      "名. 眼力见儿，品味，机灵劲（sense）"
+    ]
+  },
+  {
+    "name": "유머",
+    "trans": [
+      "名. 幽默，笑话（humor）"
+    ]
+  },
+  {
+    "name": "제스처",
+    "trans": [
+      "名. 手势，姿态（gesture）"
+    ]
+  },
+  {
+    "name": "해프닝",
+    "trans": [
+      "名. 小闹剧，意外的小插曲（happening）"
+    ]
+  },
+  {
+    "name": "스타일",
+    "trans": [
+      "名. 类型；风格，款式（style）"
+    ]
+  },
+  {
+    "name": "이미지",
+    "trans": [
+      "名. 形象，印象（image）"
+    ]
+  },
+  {
+    "name": "카리스마",
+    "trans": [
+      "名. 气场，威严，领袖魅力（charisma）"
+    ]
+  },
+  {
+    "name": "스마트하다",
+    "trans": [
+      "形. 精明能干的，聪明的（smart）"
+    ]
+  },
+  {
+    "name": "섹시하다",
+    "trans": [
+      "形. 性感的（sexy）"
+    ]
+  },
+  {
+    "name": "시크하다",
+    "trans": [
+      "形. 冷淡又有型的（法语 chic）"
+    ]
+  },
+  {
+    "name": "콤플렉스",
+    "trans": [
+      "名. 自卑心结，介意的缺点（complex）"
+    ]
+  },
+  {
+    "name": "징크스",
+    "trans": [
+      "名. 不吉利的征兆，“一做就倒霉”的事（jinx）"
+    ]
+  },
+  {
+    "name": "슬럼프",
+    "trans": [
+      "名. 低谷期，状态低迷（slump）"
+    ]
+  },
+  {
+    "name": "트라우마",
+    "trans": [
+      "名. 心理创伤（trauma）"
+    ]
+  },
+  {
+    "name": "쇼크",
+    "trans": [
+      "名. 打击，震惊；休克（shock）"
+    ]
+  },
+  {
+    "name": "스릴",
+    "trans": [
+      "名. 惊险刺激的感觉（thrill）"
+    ]
+  },
+  {
+    "name": "텐션",
+    "trans": [
+      "名. 情绪高涨的程度，兴奋劲（tension），不是英语的“紧张”"
+    ]
+  },
+  {
+    "name": "힐링",
+    "trans": [
+      "名. 放松身心，疗愈（healing）"
+    ]
+  },
+  {
+    "name": "다운되다",
+    "trans": [
+      "动. （情绪）低落；（系统）死机（down）"
+    ]
+  },
+  {
+    "name": "아르바이트",
+    "trans": [
+      "名. 兼职，打工（德语 Arbeit）"
+    ]
+  },
+  {
+    "name": "알바",
+    "trans": [
+      "名. 兼职，打工的人（德语 Arbeit 的缩略）"
+    ]
+  },
+  {
+    "name": "투잡",
+    "trans": [
+      "名. 同时做两份工作（韩式英语 two job）"
+    ]
+  },
+  {
+    "name": "스펙",
+    "trans": [
+      "名. 求职条件，学历证书等资历（specification 的缩略；不是英语的“规格”）"
+    ]
+  },
+  {
+    "name": "커리어",
+    "trans": [
+      "名. 职业经历，事业（career）"
+    ]
+  },
+  {
+    "name": "인턴",
+    "trans": [
+      "名. 实习生，实习（intern）"
+    ]
+  },
+  {
+    "name": "헤드헌터",
+    "trans": [
+      "名. 猎头（headhunter）"
+    ]
+  },
+  {
+    "name": "스카우트",
+    "trans": [
+      "名. 挖人，挖角（scout）"
+    ]
+  },
+  {
+    "name": "프리랜서",
+    "trans": [
+      "名. 自由职业者（freelancer）"
+    ]
+  },
+  {
+    "name": "프로젝트",
+    "trans": [
+      "名. 项目（project）"
+    ]
+  },
+  {
+    "name": "프레젠테이션",
+    "trans": [
+      "名. 用幻灯片做的报告，演示（presentation）"
+    ]
+  },
+  {
+    "name": "브리핑",
+    "trans": [
+      "名. 简要说明，通报（briefing）"
+    ]
+  },
+  {
+    "name": "워크숍",
+    "trans": [
+      "名. 公司集体出游兼开会；研讨会（workshop）"
+    ]
+  },
+  {
+    "name": "피드백",
+    "trans": [
+      "名. 反馈，意见（feedback）"
+    ]
+  },
+  {
+    "name": "매뉴얼",
+    "trans": [
+      "名. 使用说明书，操作手册（manual）"
+    ]
+  },
+  {
+    "name": "노하우",
+    "trans": [
+      "名. 诀窍，经验（know-how）"
+    ]
+  },
+  {
+    "name": "아이디어",
+    "trans": [
+      "名. 主意，点子（idea）"
+    ]
+  },
+  {
+    "name": "리스트",
+    "trans": [
+      "名. 名单，清单（list）"
+    ]
+  },
+  {
+    "name": "스케줄",
+    "trans": [
+      "名. 日程（schedule）"
+    ]
+  },
+  {
+    "name": "다이어리",
+    "trans": [
+      "名. 日程本，手账（diary；多指记日程的本子）"
+    ]
+  },
+  {
+    "name": "팀워크",
+    "trans": [
+      "名. 团队合作，默契（teamwork）"
+    ]
+  },
+  {
+    "name": "리더",
+    "trans": [
+      "名. 领导者，带头人（leader）"
+    ]
+  },
+  {
+    "name": "리더십",
+    "trans": [
+      "名. 领导能力（leadership）"
+    ]
+  },
+  {
+    "name": "매니저",
+    "trans": [
+      "名. 经理；艺人经纪人（manager）"
+    ]
+  },
+  {
+    "name": "바이어",
+    "trans": [
+      "名. 进口商，采购方客户（buyer）"
+    ]
+  },
+  {
+    "name": "클라이언트",
+    "trans": [
+      "名. 客户，委托方（client）"
+    ]
+  },
+  {
+    "name": "파트너",
+    "trans": [
+      "名. 搭档，合作伙伴（partner）"
+    ]
+  },
+  {
+    "name": "비즈니스",
+    "trans": [
+      "名. 商务，生意（business）"
+    ]
+  },
+  {
+    "name": "스타트업",
+    "trans": [
+      "名. 初创公司（start-up）"
+    ]
+  },
+  {
+    "name": "마케팅",
+    "trans": [
+      "名. 营销，市场推广（marketing）"
+    ]
+  },
+  {
+    "name": "브랜드",
+    "trans": [
+      "名. 品牌（brand）"
+    ]
+  },
+  {
+    "name": "론칭",
+    "trans": [
+      "名. 新产品上市，推出（launching）"
+    ]
+  },
+  {
+    "name": "리뉴얼",
+    "trans": [
+      "名. 翻新，改版（renewal；不是英语的“续期”）"
+    ]
+  },
+  {
+    "name": "컨설팅",
+    "trans": [
+      "名. 咨询，专业顾问服务（consulting）"
+    ]
+  },
+  {
+    "name": "아웃소싱",
+    "trans": [
+      "名. 外包（outsourcing）"
+    ]
+  },
+  {
+    "name": "콜센터",
+    "trans": [
+      "名. 客服电话中心（call center）"
+    ]
+  },
+  {
+    "name": "프랜차이즈",
+    "trans": [
+      "名. 加盟连锁（franchise）"
+    ]
+  },
+  {
+    "name": "리콜",
+    "trans": [
+      "名. 召回问题产品（recall）"
+    ]
+  },
+  {
+    "name": "카탈로그",
+    "trans": [
+      "名. 产品目录（catalog）"
+    ]
+  },
+  {
+    "name": "옵션",
+    "trans": [
+      "名. 选配，附加选项（option）"
+    ]
+  },
+  {
+    "name": "마진",
+    "trans": [
+      "名. 利润，差价（margin）"
+    ]
+  },
+  {
+    "name": "로열티",
+    "trans": [
+      "名. 商标、专利使用费（royalty）"
+    ]
+  },
+  {
+    "name": "인센티브",
+    "trans": [
+      "名. 绩效奖金，奖励（incentive）"
+    ]
+  },
+  {
+    "name": "보너스",
+    "trans": [
+      "名. 奖金（bonus）"
+    ]
+  },
+  {
+    "name": "펀드",
+    "trans": [
+      "名. 基金（fund）"
+    ]
+  },
+  {
+    "name": "재테크",
+    "trans": [
+      "名. 个人理财（汉字“财”加 tech）"
+    ]
+  },
+  {
+    "name": "인플레이션",
+    "trans": [
+      "名. 通货膨胀（inflation）"
+    ]
+  },
+  {
+    "name": "프리미엄",
+    "trans": [
+      "名. 溢价；高端（premium）"
+    ]
+  },
+  {
+    "name": "리스크",
+    "trans": [
+      "名. 风险（risk）"
+    ]
+  },
+  {
+    "name": "엔지니어",
+    "trans": [
+      "名. 工程师（engineer）"
+    ]
+  },
+  {
+    "name": "코디네이터",
+    "trans": [
+      "名. 造型师；协调员（coordinator）"
+    ]
+  },
+  {
+    "name": "베테랑",
+    "trans": [
+      "名. 老手，经验丰富的人（法语 vétéran）"
+    ]
+  },
+  {
+    "name": "아마추어",
+    "trans": [
+      "名. 业余爱好者，外行（amateur）"
+    ]
+  },
+  {
+    "name": "프로",
+    "trans": [
+      "名. 职业的，专业人士（professional 的缩略）"
+    ]
+  },
+  {
+    "name": "유니폼",
+    "trans": [
+      "名. 制服；队服（uniform）"
+    ]
+  },
+  {
+    "name": "파티션",
+    "trans": [
+      "名. 办公桌隔板（partition）"
+    ]
+  },
+  {
+    "name": "파일",
+    "trans": [
+      "名. 文件夹；电脑文件（file）"
+    ]
+  },
+  {
+    "name": "팩스",
+    "trans": [
+      "名. 传真（fax）"
+    ]
+  },
+  {
+    "name": "스테이플러",
+    "trans": [
+      "名. 订书机（stapler）"
+    ]
+  },
+  {
+    "name": "호치키스",
+    "trans": [
+      "名. 订书机（来自商标名 Hotchkiss）"
+    ]
+  },
+  {
+    "name": "스카치테이프",
+    "trans": [
+      "名. 透明胶带（来自商标名 Scotch tape）"
+    ]
+  },
+  {
+    "name": "매직펜",
+    "trans": [
+      "名. 马克笔，记号笔（韩式英语 magic pen）"
+    ]
+  },
+  {
+    "name": "화이트보드",
+    "trans": [
+      "名. 白板（whiteboard）"
+    ]
+  },
+  {
+    "name": "클립",
+    "trans": [
+      "名. 回形针；短视频片段（clip）"
+    ]
+  },
+  {
+    "name": "워라밸",
+    "trans": [
+      "名. 工作与生活的平衡（work-life balance 的缩略）"
+    ]
+  },
+  {
+    "name": "브레인스토밍",
+    "trans": [
+      "名. 头脑风暴（brainstorming）"
+    ]
+  },
+  {
+    "name": "타깃",
+    "trans": [
+      "名. 目标，目标人群（target）"
+    ]
+  },
+  {
+    "name": "라이선스",
+    "trans": [
+      "名. 许可，授权（licence）"
+    ]
+  },
+  {
+    "name": "스마트폰",
+    "trans": [
+      "名. 智能手机（smartphone）"
+    ]
+  },
+  {
+    "name": "핸드폰",
+    "trans": [
+      "名. 手机（韩式英语 hand phone）"
+    ]
+  },
+  {
+    "name": "노트북",
+    "trans": [
+      "名. 笔记本电脑（notebook；不是英语的“笔记本”）"
+    ]
+  },
+  {
+    "name": "데스크톱",
+    "trans": [
+      "名. 台式电脑（desktop）"
+    ]
+  },
+  {
+    "name": "태블릿",
+    "trans": [
+      "名. 平板电脑（tablet）"
+    ]
+  },
+  {
+    "name": "키보드",
+    "trans": [
+      "名. 键盘；键盘乐器（keyboard）"
+    ]
+  },
+  {
+    "name": "이어폰",
+    "trans": [
+      "名. 耳机，入耳式耳机（earphone）"
+    ]
+  },
+  {
+    "name": "헤드폰",
+    "trans": [
+      "名. 头戴式耳机（headphone）"
+    ]
+  },
+  {
+    "name": "스피커",
+    "trans": [
+      "名. 音箱，扬声器（speaker）"
+    ]
+  },
+  {
+    "name": "블루투스",
+    "trans": [
+      "名. 蓝牙（Bluetooth）"
+    ]
+  },
+  {
+    "name": "배터리",
+    "trans": [
+      "名. 电池，电量（battery）"
+    ]
+  },
+  {
+    "name": "케이블",
+    "trans": [
+      "名. 数据线，电缆（cable）"
+    ]
+  },
+  {
+    "name": "메모리",
+    "trans": [
+      "名. 内存，存储卡（memory）"
+    ]
+  },
+  {
+    "name": "앱",
+    "trans": [
+      "名. 手机应用（app）"
+    ]
+  },
+  {
+    "name": "아이콘",
+    "trans": [
+      "名. 图标；代表人物（icon）"
+    ]
+  },
+  {
+    "name": "클릭하다",
+    "trans": [
+      "动. 点击（click）"
+    ]
+  },
+  {
+    "name": "폴더",
+    "trans": [
+      "名. 文件夹（folder）"
+    ]
+  },
+  {
+    "name": "첨부 파일",
+    "trans": [
+      "名. 附件（汉字词加 file）"
+    ]
+  },
+  {
+    "name": "다운로드",
+    "trans": [
+      "名. 下载（download）"
+    ]
+  },
+  {
+    "name": "업로드",
+    "trans": [
+      "名. 上传（upload）"
+    ]
+  },
+  {
+    "name": "업데이트",
+    "trans": [
+      "名. 更新（update）"
+    ]
+  },
+  {
+    "name": "업그레이드",
+    "trans": [
+      "名. 升级（upgrade）"
+    ]
+  },
+  {
+    "name": "버전",
+    "trans": [
+      "名. 版本（version）"
+    ]
+  },
+  {
+    "name": "백업",
+    "trans": [
+      "名. 备份（backup）"
+    ]
+  },
+  {
+    "name": "에러",
+    "trans": [
+      "名. 错误，出错（error）"
+    ]
+  },
+  {
+    "name": "버그",
+    "trans": [
+      "名. 程序错误（bug）"
+    ]
+  },
+  {
+    "name": "로딩",
+    "trans": [
+      "名. 加载（loading）"
+    ]
+  },
+  {
+    "name": "바이러스",
+    "trans": [
+      "名. 病毒（virus）"
+    ]
+  },
+  {
+    "name": "해킹",
+    "trans": [
+      "名. 黑客攻击，盗号（hacking）"
+    ]
+  },
+  {
+    "name": "해커",
+    "trans": [
+      "名. 黑客（hacker）"
+    ]
+  },
+  {
+    "name": "보이스 피싱",
+    "trans": [
+      "名. 电信诈骗（韩式英语 voice phishing）"
+    ]
+  },
+  {
+    "name": "스팸 메일",
+    "trans": [
+      "名. 垃圾邮件（spam mail）"
+    ]
+  },
+  {
+    "name": "로그인",
+    "trans": [
+      "名. 登录（log-in）"
+    ]
+  },
+  {
+    "name": "로그아웃",
+    "trans": [
+      "名. 退出登录（log-out）"
+    ]
+  },
+  {
+    "name": "아이디",
+    "trans": [
+      "名. 账号，用户名（ID；不是英语的“身份证”）"
+    ]
+  },
+  {
+    "name": "와이파이",
+    "trans": [
+      "名. 无线网络（Wi-Fi）"
+    ]
+  },
+  {
+    "name": "온라인",
+    "trans": [
+      "名. 线上，网上（online）"
+    ]
+  },
+  {
+    "name": "오프라인",
+    "trans": [
+      "名. 线下，实体店（offline）"
+    ]
+  },
+  {
+    "name": "사이트",
+    "trans": [
+      "名. 网站（site）"
+    ]
+  },
+  {
+    "name": "홈페이지",
+    "trans": [
+      "名. 官网，网站（homepage；不只指首页）"
+    ]
+  },
+  {
+    "name": "링크",
+    "trans": [
+      "名. 链接（link）"
+    ]
+  },
+  {
+    "name": "블로그",
+    "trans": [
+      "名. 博客（blog）"
+    ]
+  },
+  {
+    "name": "유튜버",
+    "trans": [
+      "名. 做视频的博主（YouTuber）"
+    ]
+  },
+  {
+    "name": "인플루언서",
+    "trans": [
+      "名. 网红（influencer）"
+    ]
+  },
+  {
+    "name": "콘텐츠",
+    "trans": [
+      "名. 内容，节目、文章等作品（contents）"
+    ]
+  },
+  {
+    "name": "팔로워",
+    "trans": [
+      "名. 粉丝，关注者（follower）"
+    ]
+  },
+  {
+    "name": "해시태그",
+    "trans": [
+      "名. 话题标签（hashtag）"
+    ]
+  },
+  {
+    "name": "악플",
+    "trans": [
+      "名. 恶意评论（汉字“恶”加 reply 的缩略）"
+    ]
+  },
+  {
+    "name": "이모티콘",
+    "trans": [
+      "名. 表情，聊天贴图（emoticon）"
+    ]
+  },
+  {
+    "name": "스크린샷",
+    "trans": [
+      "名. 截图（screenshot）"
+    ]
+  },
+  {
+    "name": "캡처",
+    "trans": [
+      "名. 截图，截取画面（capture）"
+    ]
+  },
+  {
+    "name": "메신저",
+    "trans": [
+      "名. 聊天软件（messenger）"
+    ]
+  },
+  {
+    "name": "채팅",
+    "trans": [
+      "名. 网上聊天（chatting）"
+    ]
+  },
+  {
+    "name": "네티즌",
+    "trans": [
+      "名. 网民（netizen）"
+    ]
+  },
+  {
+    "name": "데이터",
+    "trans": [
+      "名. 流量；数据（data）"
+    ]
+  },
+  {
+    "name": "클라우드",
+    "trans": [
+      "名. 云存储，云端（cloud）"
+    ]
+  },
+  {
+    "name": "스트리밍",
+    "trans": [
+      "名. 流媒体播放，在线播放（streaming）"
+    ]
+  },
+  {
+    "name": "아날로그",
+    "trans": [
+      "名. 模拟式，传统的非数码方式（analogue）"
+    ]
+  },
+  {
+    "name": "모드",
+    "trans": [
+      "名. 模式（mode）"
+    ]
+  },
+  {
+    "name": "피시방",
+    "trans": [
+      "名. 网吧（PC 加汉字“房”）"
+    ]
+  },
+  {
+    "name": "게임기",
+    "trans": [
+      "名. 游戏机（game 加汉字词）"
+    ]
+  },
+  {
+    "name": "아이템",
+    "trans": [
+      "名. 游戏道具；单品（item）"
+    ]
+  },
+  {
+    "name": "키오스크",
+    "trans": [
+      "名. 自助点餐机，自助服务机（kiosk）"
+    ]
+  },
+  {
+    "name": "센서",
+    "trans": [
+      "名. 感应器，传感器（sensor）"
+    ]
+  },
+  {
+    "name": "필터",
+    "trans": [
+      "名. 滤镜；过滤网（filter）"
+    ]
+  },
+  {
+    "name": "드론",
+    "trans": [
+      "名. 无人机（drone）"
+    ]
+  },
+  {
+    "name": "챗봇",
+    "trans": [
+      "名. 聊天机器人（chatbot）"
+    ]
+  },
+  {
+    "name": "플랫폼",
+    "trans": [
+      "名. 平台；站台（platform）"
+    ]
+  },
+  {
+    "name": "매스컴",
+    "trans": [
+      "名. 大众媒体，新闻界（mass communication 的缩略）"
+    ]
+  },
+  {
+    "name": "앵커",
+    "trans": [
+      "名. 新闻主播（anchor）"
+    ]
+  },
+  {
+    "name": "아나운서",
+    "trans": [
+      "名. 播音员，电视台主持人（announcer）"
+    ]
+  },
+  {
+    "name": "스튜디오",
+    "trans": [
+      "名. 摄影棚，演播室（studio）"
+    ]
+  },
+  {
+    "name": "피디",
+    "trans": [
+      "名. 电视节目导演，制片（PD）"
+    ]
+  },
+  {
+    "name": "프로듀서",
+    "trans": [
+      "名. 制作人（producer）"
+    ]
+  },
+  {
+    "name": "스태프",
+    "trans": [
+      "名. 工作人员，剧组人员（staff）"
+    ]
+  },
+  {
+    "name": "시트콤",
+    "trans": [
+      "名. 情景喜剧（sitcom）"
+    ]
+  },
+  {
+    "name": "에피소드",
+    "trans": [
+      "名. 一集；小插曲，趣事（episode）"
+    ]
+  },
+  {
+    "name": "다큐멘터리",
+    "trans": [
+      "名. 纪录片（documentary）"
+    ]
+  },
+  {
+    "name": "애니메이션",
+    "trans": [
+      "名. 动画片（animation）"
+    ]
+  },
+  {
+    "name": "웹툰",
+    "trans": [
+      "名. 网络漫画（韩式英语 webtoon）"
+    ]
+  },
+  {
+    "name": "개그",
+    "trans": [
+      "名. 搞笑，笑料（gag）"
+    ]
+  },
+  {
+    "name": "개그맨",
+    "trans": [
+      "名. 喜剧艺人，搞笑艺人（韩式英语 gagman）"
+    ]
+  },
+  {
+    "name": "탤런트",
+    "trans": [
+      "名. 电视剧演员（talent；不是英语的“才能”）"
+    ]
+  },
+  {
+    "name": "시나리오",
+    "trans": [
+      "名. 剧本（scenario）"
+    ]
+  },
+  {
+    "name": "캐릭터",
+    "trans": [
+      "名. 角色；卡通形象（character）"
+    ]
+  },
+  {
+    "name": "캐스팅",
+    "trans": [
+      "名. 选角（casting）"
+    ]
+  },
+  {
+    "name": "오디션",
+    "trans": [
+      "名. 试镜，选拔（audition）"
+    ]
+  },
+  {
+    "name": "엑스트라",
+    "trans": [
+      "名. 群众演员（extra）"
+    ]
+  },
+  {
+    "name": "엔지",
+    "trans": [
+      "名. 拍摄时出错，重拍（NG，no good 的缩略）"
+    ]
+  },
+  {
+    "name": "애드리브",
+    "trans": [
+      "名. 即兴台词，临场发挥（拉丁语 ad lib）"
+    ]
+  },
+  {
+    "name": "더빙",
+    "trans": [
+      "名. 配音（dubbing）"
+    ]
+  },
+  {
+    "name": "리메이크",
+    "trans": [
+      "名. 翻拍，翻唱（remake）"
+    ]
+  },
+  {
+    "name": "컷",
+    "trans": [
+      "名. 镜头；（漫画）一格画面（cut）"
+    ]
+  },
+  {
+    "name": "클로즈업",
+    "trans": [
+      "名. 特写（close-up）"
+    ]
+  },
+  {
+    "name": "하이라이트",
+    "trans": [
+      "名. 精彩片段，最精彩的部分（highlight）"
+    ]
+  },
+  {
+    "name": "스포일러",
+    "trans": [
+      "名. 剧透（spoiler）"
+    ]
+  },
+  {
+    "name": "판타지",
+    "trans": [
+      "名. 奇幻，幻想（fantasy）"
+    ]
+  },
+  {
+    "name": "스릴러",
+    "trans": [
+      "名. 惊悚片（thriller）"
+    ]
+  },
+  {
+    "name": "미스터리",
+    "trans": [
+      "名. 悬疑；谜（mystery）"
+    ]
+  },
+  {
+    "name": "블록버스터",
+    "trans": [
+      "名. 大片（blockbuster）"
+    ]
+  },
+  {
+    "name": "액션",
+    "trans": [
+      "名. 动作戏（action）"
+    ]
+  },
+  {
+    "name": "아이돌",
+    "trans": [
+      "名. 偶像歌手，偶像团体（idol）"
+    ]
+  },
+  {
+    "name": "팬클럽",
+    "trans": [
+      "名. 粉丝俱乐部，后援会（fan club）"
+    ]
+  },
+  {
+    "name": "팬 미팅",
+    "trans": [
+      "名. 粉丝见面会（韩式英语 fan meeting）"
+    ]
+  },
+  {
+    "name": "굿즈",
+    "trans": [
+      "名. 周边商品（goods；不是英语泛指的“货物”）"
+    ]
+  },
+  {
+    "name": "데뷔하다",
+    "trans": [
+      "动. 出道，首次登台（法语 début）"
+    ]
+  },
+  {
+    "name": "컴백하다",
+    "trans": [
+      "动. 回归，发新歌重新活动（comeback）"
+    ]
+  },
+  {
+    "name": "스캔들",
+    "trans": [
+      "名. 绯闻，丑闻（scandal）"
+    ]
+  },
+  {
+    "name": "루머",
+    "trans": [
+      "名. 谣言，传闻（rumor）"
+    ]
+  },
+  {
+    "name": "가십",
+    "trans": [
+      "名. 八卦，小道消息（gossip）"
+    ]
+  },
+  {
+    "name": "페스티벌",
+    "trans": [
+      "名. 节庆，音乐节（festival）"
+    ]
+  },
+  {
+    "name": "퍼즐",
+    "trans": [
+      "名. 拼图，字谜（puzzle）"
+    ]
+  },
+  {
+    "name": "마니아",
+    "trans": [
+      "名. 发烧友，狂热爱好者（mania；指人，不是英语的“狂热”）"
+    ]
+  },
+  {
+    "name": "프로필",
+    "trans": [
+      "名. 个人资料，简介；头像（profile）"
+    ]
+  },
+  {
+    "name": "스폰서",
+    "trans": [
+      "名. 赞助商（sponsor）"
+    ]
+  },
+  {
+    "name": "패러디",
+    "trans": [
+      "名. 恶搞模仿（parody）"
+    ]
+  },
+  {
+    "name": "다크호스",
+    "trans": [
+      "名. 黑马（dark horse）"
+    ]
+  },
+  {
+    "name": "톱스타",
+    "trans": [
+      "名. 顶级明星（top star）"
+    ]
+  },
+  {
+    "name": "헤드라인",
+    "trans": [
+      "名. 标题，头条（headline）"
+    ]
+  },
+  {
+    "name": "템포",
+    "trans": [
+      "名. 速度，节拍快慢（意大利语 tempo）"
+    ]
+  },
+  {
+    "name": "코러스",
+    "trans": [
+      "名. 和声，伴唱（chorus）"
+    ]
+  },
+  {
+    "name": "발라드",
+    "trans": [
+      "名. 抒情慢歌（法语 ballade）"
+    ]
+  },
+  {
+    "name": "트로트",
+    "trans": [
+      "名. 韩国传统流行歌曲，类似演歌（trot）"
+    ]
+  },
+  {
+    "name": "재즈",
+    "trans": [
+      "名. 爵士乐（jazz）"
+    ]
+  },
+  {
+    "name": "힙합",
+    "trans": [
+      "名. 嘻哈音乐（hip-hop）"
+    ]
+  },
+  {
+    "name": "래퍼",
+    "trans": [
+      "名. 说唱歌手（rapper）"
+    ]
+  },
+  {
+    "name": "댄스",
+    "trans": [
+      "名. 舞蹈（dance）"
+    ]
+  },
+  {
+    "name": "댄서",
+    "trans": [
+      "名. 舞者（dancer）"
+    ]
+  },
+  {
+    "name": "클래식",
+    "trans": [
+      "名. 古典音乐（classic；英语是 classical music）"
+    ]
+  },
+  {
+    "name": "팝송",
+    "trans": [
+      "名. 英文流行歌曲（pop song）"
+    ]
+  },
+  {
+    "name": "발레",
+    "trans": [
+      "名. 芭蕾（法语 ballet）"
+    ]
+  },
+  {
+    "name": "리허설",
+    "trans": [
+      "名. 彩排（rehearsal）"
+    ]
+  },
+  {
+    "name": "앙코르",
+    "trans": [
+      "名. 返场，再来一首（法语 encore）"
+    ]
+  },
+  {
+    "name": "듀엣",
+    "trans": [
+      "名. 二重唱，二人合唱（duet）"
+    ]
+  },
+  {
+    "name": "뮤직비디오",
+    "trans": [
+      "名. 音乐短片，MV（music video）"
+    ]
+  },
+  {
+    "name": "립싱크",
+    "trans": [
+      "名. 假唱，对口型（lip sync）"
+    ]
+  },
+  {
+    "name": "마이크",
+    "trans": [
+      "名. 麦克风（mike）"
+    ]
+  },
+  {
+    "name": "볼륨",
+    "trans": [
+      "名. 音量（volume）"
+    ]
+  },
+  {
+    "name": "드럼",
+    "trans": [
+      "名. 架子鼓（drum）"
+    ]
+  },
+  {
+    "name": "첼로",
+    "trans": [
+      "名. 大提琴（cello）"
+    ]
+  },
+  {
+    "name": "색소폰",
+    "trans": [
+      "名. 萨克斯管（saxophone）"
+    ]
+  },
+  {
+    "name": "리코더",
+    "trans": [
+      "名. 竖笛（recorder）"
+    ]
+  },
+  {
+    "name": "콩쿠르",
+    "trans": [
+      "名. 音乐、舞蹈等比赛（法语 concours）"
+    ]
+  },
+  {
+    "name": "레퍼토리",
+    "trans": [
+      "名. 保留曲目，拿手节目；老一套（repertory）"
+    ]
+  },
+  {
+    "name": "갤러리",
+    "trans": [
+      "名. 画廊；手机相册（gallery）"
+    ]
+  },
+  {
+    "name": "큐레이터",
+    "trans": [
+      "名. 策展人，美术馆研究员（curator）"
+    ]
+  },
+  {
+    "name": "도슨트",
+    "trans": [
+      "名. 展览讲解员（docent；不是英语的“讲师”）"
+    ]
+  },
+  {
+    "name": "팸플릿",
+    "trans": [
+      "名. 小册子，宣传册（pamphlet）"
+    ]
+  },
+  {
+    "name": "포스터",
+    "trans": [
+      "名. 海报（poster）"
+    ]
+  },
+  {
+    "name": "스케치",
+    "trans": [
+      "名. 素描，草图（sketch）"
+    ]
+  },
+  {
+    "name": "스케치북",
+    "trans": [
+      "名. 写生本，画画本（sketchbook）"
+    ]
+  },
+  {
+    "name": "데생",
+    "trans": [
+      "名. 素描（法语 dessin）"
+    ]
+  },
+  {
+    "name": "크레파스",
+    "trans": [
+      "名. 油画棒（日语造词 crayon 加 pastel）"
+    ]
+  },
+  {
+    "name": "일러스트레이션",
+    "trans": [
+      "名. 插画（illustration）"
+    ]
+  },
+  {
+    "name": "디자인",
+    "trans": [
+      "名. 设计，款式（design）"
+    ]
+  },
+  {
+    "name": "그래픽",
+    "trans": [
+      "名. 图像，画面（graphic）"
+    ]
+  },
+  {
+    "name": "모자이크",
+    "trans": [
+      "名. 马赛克；打码（mosaic）"
+    ]
+  },
+  {
+    "name": "모티브",
+    "trans": [
+      "名. 创作灵感，主题（motive）"
+    ]
+  },
+  {
+    "name": "아티스트",
+    "trans": [
+      "名. 艺术家，音乐人（artist）"
+    ]
+  },
+  {
+    "name": "트로피",
+    "trans": [
+      "名. 奖杯（trophy）"
+    ]
+  },
+  {
+    "name": "보컬",
+    "trans": [
+      "名. 主唱，演唱（vocal）"
+    ]
+  },
+  {
+    "name": "싱어송라이터",
+    "trans": [
+      "名. 创作歌手（singer-songwriter）"
+    ]
+  },
+  {
+    "name": "버스킹",
+    "trans": [
+      "名. 街头演出（busking）"
+    ]
+  },
+  {
+    "name": "캠퍼스",
+    "trans": [
+      "名. 大学校园（campus）"
+    ]
+  },
+  {
+    "name": "오리엔테이션",
+    "trans": [
+      "名. 新生说明会，入职说明会（orientation）"
+    ]
+  },
+  {
+    "name": "엠티",
+    "trans": [
+      "名. 大学生集体出游过夜（MT，membership training；韩式英语）"
+    ]
+  },
+  {
+    "name": "커리큘럼",
+    "trans": [
+      "名. 课程设置，教学计划（curriculum）"
+    ]
+  },
+  {
+    "name": "리포트",
+    "trans": [
+      "名. 大学作业，小论文（report）"
+    ]
+  },
+  {
+    "name": "에세이",
+    "trans": [
+      "名. 随笔，散文（essay）"
+    ]
+  },
+  {
+    "name": "팀플",
+    "trans": [
+      "名. 小组作业（team play 的缩略；大学生用语）"
+    ]
+  },
+  {
+    "name": "스터디",
+    "trans": [
+      "名. 学习小组（study；不是英语泛指的“学习”）"
+    ]
+  },
+  {
+    "name": "커닝",
+    "trans": [
+      "名. 考试作弊（cunning；不是英语的“狡猾”）"
+    ]
+  },
+  {
+    "name": "샤프",
+    "trans": [
+      "名. 自动铅笔（sharp pencil 的缩略；不是英语的“锋利”）"
+    ]
+  },
+  {
+    "name": "볼펜",
+    "trans": [
+      "名. 圆珠笔（韩式英语 ball pen）"
+    ]
+  },
+  {
+    "name": "사인펜",
+    "trans": [
+      "名. 彩色水笔，签字笔（韩式英语 sign pen）"
+    ]
+  },
+  {
+    "name": "포스트잇",
+    "trans": [
+      "名. 便利贴（来自商标名 Post-it）"
+    ]
+  },
+  {
+    "name": "바인더",
+    "trans": [
+      "名. 活页夹（binder）"
+    ]
+  },
+  {
+    "name": "프린트",
+    "trans": [
+      "名. 打印的讲义，打印（print）"
+    ]
+  },
+  {
+    "name": "컴퍼스",
+    "trans": [
+      "名. 圆规（compass）"
+    ]
+  },
+  {
+    "name": "스티커",
+    "trans": [
+      "名. 贴纸（sticker）"
+    ]
+  },
+  {
+    "name": "레슨",
+    "trans": [
+      "名. 个人课，私教课（lesson；多指音乐、运动）"
+    ]
+  },
+  {
+    "name": "토픽",
+    "trans": [
+      "名. 韩国语能力考试；话题（TOPIK；topic）"
+    ]
+  },
+  {
+    "name": "토익",
+    "trans": [
+      "名. 托业（TOEIC），国际交流英语考试"
+    ]
+  },
+  {
+    "name": "토플",
+    "trans": [
+      "名. 留学用英语考试，托福（TOEFL）"
+    ]
+  },
+  {
+    "name": "텍스트",
+    "trans": [
+      "名. 文本，文字（text）"
+    ]
+  },
+  {
+    "name": "차트",
+    "trans": [
+      "名. 排行榜；图表；病历（chart）"
+    ]
+  },
+  {
+    "name": "알파벳",
+    "trans": [
+      "名. 字母，拉丁字母（alphabet）"
+    ]
+  },
+  {
+    "name": "스펠링",
+    "trans": [
+      "名. 拼写（spelling）"
+    ]
+  },
+  {
+    "name": "로마자",
+    "trans": [
+      "名. 罗马字，拉丁字母（Roma 加汉字“字”）"
+    ]
+  },
+  {
+    "name": "악센트",
+    "trans": [
+      "名. 重音，口音（accent）"
+    ]
+  },
+  {
+    "name": "스쿨버스",
+    "trans": [
+      "名. 校车（school bus）"
+    ]
+  },
+  {
+    "name": "포트폴리오",
+    "trans": [
+      "名. 作品集（portfolio）"
+    ]
+  },
+  {
+    "name": "멘토",
+    "trans": [
+      "名. 导师，指点前辈（mentor）"
+    ]
+  },
+  {
+    "name": "아이큐",
+    "trans": [
+      "名. 智商（IQ）"
+    ]
+  },
+  {
+    "name": "엘리트",
+    "trans": [
+      "名. 精英（法语 élite）"
+    ]
+  },
+  {
+    "name": "마스터하다",
+    "trans": [
+      "动. 完全掌握，学透（master）"
+    ]
+  },
+  {
+    "name": "트렌드",
+    "trans": [
+      "名. 潮流，趋势（trend）"
+    ]
+  },
+  {
+    "name": "이슈",
+    "trans": [
+      "名. 热点话题，议题（issue）"
+    ]
+  },
+  {
+    "name": "신드롬",
+    "trans": [
+      "名. 风靡一时的热潮；综合征（syndrome）"
+    ]
+  },
+  {
+    "name": "딜레마",
+    "trans": [
+      "名. 进退两难（dilemma）"
+    ]
+  },
+  {
+    "name": "유머러스하다",
+    "trans": [
+      "形. 幽默的（humorous）"
+    ]
+  },
+  {
+    "name": "난센스",
+    "trans": [
+      "名. 荒唐，胡闹；脑筋急转弯（nonsense）"
+    ]
+  },
+  {
+    "name": "뉘앙스",
+    "trans": [
+      "名. 语感，细微的意思差别（法语 nuance）"
+    ]
+  },
+  {
+    "name": "아이러니",
+    "trans": [
+      "名. 讽刺性的矛盾，反讽（irony）"
+    ]
+  },
+  {
+    "name": "타입",
+    "trans": [
+      "名. 类型（type）"
+    ]
+  },
+  {
+    "name": "패턴",
+    "trans": [
+      "名. 模式，规律；花纹（pattern）"
+    ]
+  },
+  {
+    "name": "시스템",
+    "trans": [
+      "名. 体系，系统（system）"
+    ]
+  },
+  {
+    "name": "이데올로기",
+    "trans": [
+      "名. 意识形态（德语 Ideologie）"
+    ]
+  },
+  {
+    "name": "프라이버시",
+    "trans": [
+      "名. 隐私（privacy）"
+    ]
+  },
+  {
+    "name": "프라이드",
+    "trans": [
+      "名. 自豪感，自尊心（pride）"
+    ]
+  },
+  {
+    "name": "캠페인",
+    "trans": [
+      "名. 宣传活动，倡导活动（campaign）"
+    ]
+  },
+  {
+    "name": "슬로건",
+    "trans": [
+      "名. 口号，标语（slogan）"
+    ]
+  },
+  {
+    "name": "데모",
+    "trans": [
+      "名. 示威；试听、试用版（demonstration 的缩略）"
+    ]
+  },
+  {
+    "name": "플래카드",
+    "trans": [
+      "名. 横幅，手举标语（placard；多指布制横幅）"
+    ]
+  },
+  {
+    "name": "피켓",
+    "trans": [
+      "名. 手举标牌，抗议牌（picket）"
+    ]
+  },
+  {
+    "name": "페미니즘",
+    "trans": [
+      "名. 女性主义（feminism）"
+    ]
+  },
+  {
+    "name": "글로벌",
+    "trans": [
+      "名. 全球，国际化（global）"
+    ]
+  },
+  {
+    "name": "인프라",
+    "trans": [
+      "名. 基础设施，配套（infrastructure 的缩略）"
+    ]
+  },
+  {
+    "name": "마인드",
+    "trans": [
+      "名. 心态，思维方式（mind）"
+    ]
+  },
+  {
+    "name": "멘탈",
+    "trans": [
+      "名. 心理素质，心态（mental；英语是形容词）"
+    ]
+  },
+  {
+    "name": "챌린지",
+    "trans": [
+      "名. 网络挑战活动（challenge）"
+    ]
+  },
+  {
+    "name": "시너지",
+    "trans": [
+      "名. 协同效应（synergy）"
+    ]
+  },
+  {
+    "name": "콘셉트",
+    "trans": [
+      "名. 主题，概念，风格设定（concept）"
+    ]
+  },
+  {
+    "name": "퀄리티",
+    "trans": [
+      "名. 质量，品质（quality）"
+    ]
+  },
+  {
+    "name": "디테일",
+    "trans": [
+      "名. 细节（detail）"
+    ]
+  },
+  {
+    "name": "버킷 리스트",
+    "trans": [
+      "名. 一生中想做的事的清单（bucket list）"
+    ]
+  },
+  {
+    "name": "번아웃",
+    "trans": [
+      "名. 倦怠，身心耗尽（burnout）"
+    ]
+  },
+  {
+    "name": "골든타임",
+    "trans": [
+      "名. 抢救的黄金时间（韩式英语 golden time）"
+    ]
+  },
+  {
+    "name": "마지노선",
+    "trans": [
+      "名. 底线，最后界限（法语 Maginot 加汉字“线”）"
+    ]
+  },
+  {
+    "name": "사이클",
+    "trans": [
+      "名. 周期，循环（cycle）"
+    ]
+  },
+  {
+    "name": "스케일",
+    "trans": [
+      "名. 规模，格局（scale）"
+    ]
+  },
+  {
+    "name": "가이드라인",
+    "trans": [
+      "名. 准则，指导方针（guideline）"
+    ]
+  },
+  {
+    "name": "마이너스",
+    "trans": [
+      "名. 负数，亏损；不利（minus）"
+    ]
+  },
+  {
+    "name": "플러스",
+    "trans": [
+      "名. 加，好处，加分（plus）"
+    ]
+  },
+  {
+    "name": "비전",
+    "trans": [
+      "名. 发展前景，远景（vision）"
+    ]
+  },
+  {
+    "name": "이니셜",
+    "trans": [
+      "名. 姓名首字母（initial）"
+    ]
+  },
+  {
+    "name": "모토",
+    "trans": [
+      "名. 座右铭，宗旨（motto）"
+    ]
+  },
+  {
+    "name": "미스",
+    "trans": [
+      "名. 失误，差错（miss）"
+    ]
+  },
+  {
+    "name": "갭",
+    "trans": [
+      "名. 差距，反差（gap）"
+    ]
+  },
+  {
+    "name": "테마",
+    "trans": [
+      "名. 主题（德语 Thema）"
+    ]
+  },
+  {
+    "name": "카테고리",
+    "trans": [
+      "名. 类别（德语 Kategorie）"
+    ]
+  },
+  {
+    "name": "타이밍",
+    "trans": [
+      "名. 时机（timing）"
+    ]
+  },
+  {
+    "name": "라이벌",
+    "trans": [
+      "名. 竞争对手（rival）"
+    ]
+  },
+  {
+    "name": "커버하다",
+    "trans": [
+      "动. 弥补，兜底；涵盖；翻唱（cover）"
+    ]
+  },
+  {
+    "name": "컨트롤",
+    "trans": [
+      "名. 控制（control）"
+    ]
+  },
+  {
+    "name": "핸디캡",
+    "trans": [
+      "名. 不利条件，弱点（handicap）"
+    ]
+  },
+  {
+    "name": "피크",
+    "trans": [
+      "名. 高峰，顶点（peak）"
+    ]
+  },
+  {
+    "name": "에너지",
+    "trans": [
+      "名. 精力，活力；能源（energy）"
+    ]
+  },
+  {
+    "name": "어필하다",
+    "trans": [
+      "动. 展示自己的优势，吸引人（appeal）"
+    ]
+  },
+  {
+    "name": "아웃사이더",
+    "trans": [
+      "名. 局外人，不合群的人（outsider）"
+    ]
+  },
+  {
+    "name": "노이로제",
+    "trans": [
+      "名. 神经过敏，心病（德语 Neurose）"
+    ]
+  },
+  {
+    "name": "히스테리",
+    "trans": [
+      "名. 歇斯底里，乱发脾气（德语 Hysterie）"
+    ]
+  },
+  {
+    "name": "아지트",
+    "trans": [
+      "名. 秘密据点，常聚的地方（俄语 agitpunkt 的缩略）"
+    ]
+  },
+  {
+    "name": "아킬레스건",
+    "trans": [
+      "名. 致命弱点；跟腱（Achilles 加汉字词）"
+    ]
+  },
+  {
+    "name": "스포트라이트",
+    "trans": [
+      "名. 聚光灯，众人的关注（spotlight）"
+    ]
+  },
+  {
+    "name": "케이스",
+    "trans": [
+      "名. 事例，情况；盒，套（case）"
+    ]
+  },
+  {
+    "name": "쇼하다",
+    "trans": [
+      "动. 装模作样，演戏（show；俗）"
+    ]
+  },
+  {
+    "name": "오리지널",
+    "trans": [
+      "名. 原版，正宗的（original）"
+    ]
+  },
+  {
+    "name": "퓨전",
+    "trans": [
+      "名. 混搭，融合（fusion）"
+    ]
+  },
+  {
+    "name": "베스트셀러",
+    "trans": [
+      "名. 畅销书，畅销品（best seller）"
+    ]
+  },
+  {
+    "name": "스테디셀러",
+    "trans": [
+      "名. 长销书，长销品（韩式英语 steady seller）"
+    ]
+  },
+  {
+    "name": "마스코트",
+    "trans": [
+      "名. 吉祥物（mascot）"
+    ]
+  },
+  {
+    "name": "배지",
+    "trans": [
+      "名. 徽章（badge）"
+    ]
+  },
+  {
+    "name": "로망",
+    "trans": [
+      "名. 向往，憧憬的事（法语 roman；不是法语的“小说”）"
+    ]
+  },
+  {
+    "name": "시뮬레이션",
+    "trans": [
+      "名. 模拟，预演（simulation）"
+    ]
+  },
+  {
+    "name": "크리에이터",
+    "trans": [
+      "名. 内容创作者（creator）"
+    ]
+  }
+]

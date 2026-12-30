@@ -10,10 +10,14 @@ type NotationInfo = {
   phonetic?: string
 }
 
+/** In a low window with a keyboard under the word, it is smaller, so that the numbers and the footer keep their place. */
 export default function Notation({ notation }: NotationProps) {
   return (
-    <div className="mx-auto flex h-20 items-end">
-      <NotationText notation={notation} className="mb-1 p-0 font-mono text-5xl text-foreground" />
+    <div className="mx-auto flex h-20 items-end [@media(max-height:740px)]:group-data-keyboard/keyboard:h-11">
+      <NotationText
+        notation={notation}
+        className="mb-1 p-0 font-mono text-5xl text-foreground [@media(max-height:740px)]:group-data-keyboard/keyboard:text-3xl"
+      />
     </div>
   )
 }
