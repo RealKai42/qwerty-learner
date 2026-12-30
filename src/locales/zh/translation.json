@@ -1012,7 +1012,8 @@
     "hideKeyboard": "收起键盘",
     "showKeyboard": "看键盘",
     "accentNote": "注意 {{letters}}",
-    "letterTip": "{{letter}} 可以打 {{keys}}"
+    "letterTip": "{{letter}} 可以打 {{keys}}",
+    "keyboardTip": "不用切换输入法，照着亮起的键打"
   },
   "hotkeys": {
     "title": "练习页快捷键",

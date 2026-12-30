@@ -204,3 +204,22 @@ test('after a mistake, the keyboard shows the first letter again', async ({ page
   // At once, and not only when the word starts over.
   expect(await nextKey(page).textContent()).toBe('зP')
 })
+
+test('the first word says that no other keyboard has to be set up', async ({ page }) => {
+  await open(page)
+  const tip = page.getByText('不用切换输入法，照着亮起的键打')
+  await expect(tip).toBeVisible()
+  await page.keyboard.type('pfvjr')
+  await word(page, 'жёлтый')
+  await expect(tip).toHaveCount(0)
+  await page.reload()
+  await expect(keyboard(page)).toBeVisible()
+  await page.keyboard.press('Enter')
+  await expect(tip).toHaveCount(0)
+})
+
+test('from memory, no key is lit, so nothing says to follow it', async ({ page }) => {
+  await open(page, true)
+  await expect(keyboard(page)).toBeVisible()
+  await expect(page.getByText('不用切换输入法，照着亮起的键打')).toHaveCount(0)
+})

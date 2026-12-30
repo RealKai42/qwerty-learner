@@ -36,9 +36,11 @@ import {
   fontSizeConfigAtom,
   hotkeyConfigAtom,
   isIgnoreCaseAtom,
+  isKeyboardExplainedAtom,
   isKunreiShikiEnabledAtom,
   isLetterCountHiddenAtom,
   isShowAnswerOnHoverAtom,
+  isShowKeyboardAtom,
   isTextSelectableAtom,
   phoneticConfigAtom,
   pronunciationConfigAtom,
@@ -59,7 +61,7 @@ import { readImePunctuation } from '@/utils/inputMethod'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
 import { NO_OPEN_KEYS, drawTyped, hasLatinAccents, hasLetterKeys, readLetterKey } from '@/utils/letterKeys'
 import { hasOwnWriting, isWritingHidden } from '@/utils/writtenWord'
-import { useAtomValue } from 'jotai'
+import { useAtom, useAtomValue } from 'jotai'
 import type { MutableRefObject } from 'react'
 import { useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal, flushSync } from 'react-dom'
@@ -193,6 +195,9 @@ export default function WordComponent({
   const { foreignFont } = useAtomValue(fontSizeConfigAtom)
 
   const [isOftenWrong, setIsOftenWrong] = useState(false)
+  const hasLetterKeyboard = currentLanguage === 'ko' || currentLanguage === 'ru'
+  const isKeyboardShown = useAtomValue(isShowKeyboardAtom) && hasLetterKeyboard
+  const [isKeyboardExplained, setIsKeyboardExplained] = useAtom(isKeyboardExplainedAtom)
   const { getLetterTip, noteLetter, noteMissedLetter } = useLetterTip(currentLanguage)
   const [showImeTip, setShowImeTip] = useState(false)
   const imeTipTimerRef = useRef<number>()
@@ -924,6 +929,7 @@ export default function WordComponent({
   useLayoutEffect(() => {
     if (!wordState.isFinished) return
 
+    if (isKeyboardShown && !isKeyboardExplained) setIsKeyboardExplained(true)
     noteWordEnd(word)
     dispatch({ type: TypingStateActionType.SET_IS_SAVING_RECORD, payload: true })
     const pending = pendingRecordRef.current
@@ -1018,6 +1024,7 @@ export default function WordComponent({
 
   const stress = currentLanguage === 'ru' ? findStress(word.notation) : []
   const letterTip = getLetterTip(wordState.displayWord, isLetterGiven, wordState.isFinished)
+  const nextKey = hasLetterKeyboard ? getNextKey() : undefined
   let hint = ''
   if (isWaitingForCorrection) hint = t('practice.correctMistake')
   else if (showImeTip) hint = t('practice.imeTip')
@@ -1026,6 +1033,7 @@ export default function WordComponent({
   } else if (isListening && hasNoSound) hint = t('listening.noSound')
   else if (isAnswerDue && !wordState.isFinished) hint = t('listening.answer')
   else if (letterTip) hint = letterTip
+  else if (isKeyboardShown && !isKeyboardExplained && nextKey) hint = t('practice.keyboardTip')
   // An input method does not change what the keys of these languages mean.
   else if (isOftenWrong && !hasKeys && !wordState.isFinished) hint = t('practice.wrongRepeatedly')
   else if (isListening && wordIndex === 0 && !isMeaningDue) {
@@ -1108,10 +1116,10 @@ export default function WordComponent({
           <KnownWord word={word} isTyping={isTyping} onMarked={onMarkedKnown} />
         </div>
       </div>
-      {(currentLanguage === 'ko' || currentLanguage === 'ru') &&
+      {hasLetterKeyboard &&
         keyboardPlace &&
-        createPortal(<LetterKeyboard language={currentLanguage} nextKey={getNextKey()} />, keyboardPlace)}
-      {hint && (
+        createPortal(<LetterKeyboard language={currentLanguage} nextKey={nextKey} hint={hint} />, keyboardPlace)}
+      {hint && !isKeyboardShown && (
         // Placed below the translation by the word panel, so that the word does not move.
         <p
           role="status"

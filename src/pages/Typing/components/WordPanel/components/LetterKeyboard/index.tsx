@@ -22,14 +22,22 @@ const HEIGHT = 'h-9 [@media(max-height:800px)]:h-8 [@media(max-height:740px)]:h-
 const NEXT_KEY = 'bg-primary text-primary-foreground'
 const OTHER_KEY = 'key-cap text-secondary-foreground'
 
+/** A comma or a semicolon is little at the size of a letter and hangs below the line, and the key to press is found by its mark. */
+const getMarkStyle = (mark: string, isNext: boolean) => {
+  if (!/[A-Z]/.test(mark)) return `bottom-1.5 [@media(max-height:740px)]:bottom-1 font-bold ${isNext ? 'text-sm' : 'text-[13px]'}`
+  return `bottom-1 [@media(max-height:740px)]:bottom-0.5 ${isNext ? 'text-[11px] font-medium' : 'text-[9px]'}`
+}
+
 type LetterKeyboardProps = {
   language: 'ko' | 'ru'
   /** The key that comes next, or nothing when the word is not to be given away. For Korean, a capital is the key with Shift. */
   nextKey: string | undefined
+  /** What there is to say about the typing. In a low window, only the place beside the space bar is free. */
+  hint?: string
 }
 
 /** Where the letters are. Only the place of a key counts, so nobody has to set up a Korean or Russian keyboard first. */
-function LetterKeyboard({ language, nextKey }: LetterKeyboardProps) {
+function LetterKeyboard({ language, nextKey, hint }: LetterKeyboardProps) {
   const { t } = useTranslation()
   const [isShown, setIsShown] = useAtom(isShowKeyboardAtom)
   const hasShift = language === 'ko'
@@ -54,10 +62,14 @@ function LetterKeyboard({ language, nextKey }: LetterKeyboardProps) {
               {row.map(({ id, label, shifted, latin }) => {
                 const isNext = nextId === id
                 return (
-                  <span key={id} data-next={isNext || undefined} className={`${KEY} ${HEIGHT} ${isNext ? NEXT_KEY : OTHER_KEY}`}>
+                  <span
+                    key={id}
+                    data-next={isNext || undefined}
+                    className={`${KEY} ${HEIGHT} [@media(max-height:740px)]:pr-1.5 ${isNext ? NEXT_KEY : OTHER_KEY}`}
+                  >
                     {(isNext && isShifted && shifted) || (isNext && nextKey === 'ё' ? nextKey : label)}
                     <span
-                      className={`absolute right-1 bottom-0.5 text-[9px] [@media(max-height:740px)]:right-0.5 [@media(max-height:740px)]:bottom-0 ${isNext ? 'opacity-70' : 'text-faint-foreground'}`}
+                      className={`absolute right-1 leading-none [@media(max-height:740px)]:right-0.5 ${isNext ? '' : 'text-muted-foreground'} ${getMarkStyle(latin, isNext)}`}
                     >
                       {latin}
                     </span>
@@ -72,6 +84,14 @@ function LetterKeyboard({ language, nextKey }: LetterKeyboardProps) {
             className={`${KEY} h-6 w-52! [@media(max-height:740px)]:h-4 ${nextKey === ' ' ? NEXT_KEY : OTHER_KEY}`}
           />
         </div>
+      )}
+      {isShown && hint && (
+        <p
+          role="status"
+          className="absolute right-1/2 bottom-0 mr-28 flex h-6 items-center text-xs whitespace-nowrap text-secondary-foreground [@media(max-height:740px)]:-bottom-1"
+        >
+          {hint}
+        </p>
       )}
       <Button
         type="button"

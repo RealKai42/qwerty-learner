@@ -100,6 +100,9 @@ export const isShowKeyboardAtom = atomWithSafeStorage('isShowKeyboard', readStor
 /** The German letters that the user has typed on a usual keyboard, and needs no tip for any more. */
 export const knownLetterKeysAtom = atomWithSafeStorage<string[]>('knownLetterKeys', readStoredValue<string[]>('knownLetterKeys', []))
 
+/** Someone who has typed a word with that keyboard knows that no other one has to be set up. */
+export const isKeyboardExplainedAtom = atomWithSafeStorage('isKeyboardExplained', readStoredValue('isKeyboardExplained', false))
+
 /** An example sentence under the translation. */
 export const isShowExampleAtom = atomWithSafeStorage('isShowExample', readStoredValue('isShowExample', true))
 
