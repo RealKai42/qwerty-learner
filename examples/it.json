@@ -7089,7 +7089,16 @@
   },
   "il bordo": {
     "text": "Il segnale ha il bordo rosso.",
-    "zh": "标志是红边的。"
+    "zh": "标志是红边的。",
+    "other": [
+      {
+        "for": [
+          "名. 边，边缘（纸、画）"
+        ],
+        "text": "Il bordo del foglio è strappato.",
+        "zh": "纸边撕破了。"
+      }
+    ]
   },
   "il borgo": {
     "text": "Il borgo è sulla collina.",
@@ -7675,6 +7684,13 @@
     "text": "Il catalogo costa trenta euro.",
     "zh": "图录三十欧元。",
     "other": [
+      {
+        "for": [
+          "名. 图录，目录"
+        ],
+        "text": "Il catalogo costa trenta euro.",
+        "zh": "图录三十欧元。"
+      },
       {
         "for": [
           "名. 产品目录"
@@ -11312,8 +11328,8 @@
     ]
   },
   "il paese": {
-    "text": "È un piccolo paese di montagna.",
-    "zh": "那是一个山里的小镇。"
+    "text": "Il paese aspetta il risultato del voto.",
+    "zh": "全国在等投票结果。"
   },
   "il paese d'origine": {
     "text": "Qual è il suo paese d'origine?",
@@ -14130,17 +14146,17 @@
     "other": [
       {
         "for": [
-          "名. 作品名，标题"
-        ],
-        "text": "Il titolo del quadro è sul retro.",
-        "zh": "画名写在背面。"
-      },
-      {
-        "for": [
           "名. 标题（新闻）"
         ],
         "text": "Il titolo non dice tutta la verità.",
         "zh": "标题没说出全部真相。"
+      },
+      {
+        "for": [
+          "名. 作品名，标题"
+        ],
+        "text": "Il titolo del quadro è sul retro.",
+        "zh": "画名写在背面。"
       }
     ]
   },
@@ -14194,6 +14210,13 @@
     "text": "Il vaso si fa al tornio.",
     "zh": "罐子在陶轮上做。",
     "other": [
+      {
+        "for": [
+          "名. 陶轮；车床"
+        ],
+        "text": "Il vaso si fa al tornio.",
+        "zh": "罐子在陶轮上做。"
+      },
       {
         "for": [
           "名. 车床"
@@ -17532,7 +17555,16 @@
   },
   "l'etichetta": {
     "text": "L'etichetta dice cento per cento cotone.",
-    "zh": "标签上写着百分之百棉。"
+    "zh": "标签上写着百分之百棉。",
+    "other": [
+      {
+        "for": [
+          "名. 标签（货品）"
+        ],
+        "text": "Sull'etichetta manca il peso.",
+        "zh": "标签上没写重量。"
+      }
+    ]
   },
   "l'etichettatrice": {
     "text": "L'etichettatrice attacca le etichette storte.",
@@ -21056,7 +21088,16 @@
   },
   "la dogana": {
     "text": "Alla dogana controllano le borse.",
-    "zh": "海关在检查包。"
+    "zh": "海关在检查包。",
+    "other": [
+      {
+        "for": [
+          "名. 海关（进出口）"
+        ],
+        "text": "La merce è ferma in dogana.",
+        "zh": "货卡在海关。"
+      }
+    ]
   },
   "la domanda": {
     "text": "Ho una domanda.",
@@ -22821,6 +22862,13 @@
     "other": [
       {
         "for": [
+          "名. 措施；尺寸"
+        ],
+        "text": "La misura entra in vigore subito.",
+        "zh": "措施立即生效。"
+      },
+      {
+        "for": [
           "名. 尺寸，尺码"
         ],
         "text": "Segna la misura sul disegno.",
@@ -22832,13 +22880,6 @@
         ],
         "text": "Confermate la misura del foro.",
         "zh": "请确认孔的尺寸。"
-      },
-      {
-        "for": [
-          "名. 措施；尺寸"
-        ],
-        "text": "La misura entra in vigore subito.",
-        "zh": "措施立即生效。"
       }
     ]
   },
@@ -23609,7 +23650,16 @@
   },
   "la plastica": {
     "text": "Usiamo meno plastica.",
-    "zh": "我们少用塑料吧。"
+    "zh": "我们少用塑料吧。",
+    "other": [
+      {
+        "for": [
+          "名. 塑料（材料）"
+        ],
+        "text": "Il coperchio è di plastica.",
+        "zh": "盖子是塑料的。"
+      }
+    ]
   },
   "la pochette": {
     "text": "La pochette è per la sera.",
@@ -25174,17 +25224,17 @@
     "other": [
       {
         "for": [
-          "名. 公司；社会"
-        ],
-        "text": "La società ha sede a Milano.",
-        "zh": "公司总部在米兰。"
-      },
-      {
-        "for": [
           "名. 社会；公司"
         ],
         "text": "La società sta invecchiando.",
         "zh": "社会在老龄化。"
+      },
+      {
+        "for": [
+          "名. 公司；社会"
+        ],
+        "text": "La società ha sede a Milano.",
+        "zh": "公司总部在米兰。"
       }
     ]
   },
@@ -25378,17 +25428,17 @@
     "other": [
       {
         "for": [
-          "名. 印刷，打印"
-        ],
-        "text": "La stampa è a quattro colori.",
-        "zh": "印刷是四色的。"
-      },
-      {
-        "for": [
           "名. 新闻界，报刊"
         ],
         "text": "La stampa ne parla da giorni.",
         "zh": "媒体连日报道此事。"
+      },
+      {
+        "for": [
+          "名. 印刷，打印"
+        ],
+        "text": "La stampa è a quattro colori.",
+        "zh": "印刷是四色的。"
       }
     ]
   },
@@ -25759,7 +25809,16 @@
   },
   "la temperatura": {
     "text": "La temperatura scende di notte.",
-    "zh": "夜里气温下降。"
+    "zh": "夜里气温下降。",
+    "other": [
+      {
+        "for": [
+          "名. 温度（机器、模具）"
+        ],
+        "text": "La temperatura dello stampo è alta.",
+        "zh": "模具温度很高。"
+      }
+    ]
   },
   "la temperatura di esercizio": {
     "text": "Il motore raggiunge la temperatura di esercizio.",
@@ -29019,7 +29078,16 @@
   },
   "orizzontale": {
     "text": "La linea orizzontale è continua.",
-    "zh": "那条横线是实线。"
+    "zh": "那条横线是实线。",
+    "other": [
+      {
+        "for": [
+          "形. 水平的，横的（版面、线条）"
+        ],
+        "text": "Il foglio va in orizzontale.",
+        "zh": "纸要横着放。"
+      }
+    ]
   },
   "ormai": {
     "text": "Ormai è troppo tardi.",
@@ -31197,7 +31265,16 @@
   },
   "rosso": {
     "text": "Il semaforo è rosso.",
-    "zh": "现在是红灯。"
+    "zh": "现在是红灯。",
+    "other": [
+      {
+        "for": [
+          "形. 红色的（色彩）"
+        ],
+        "text": "Il rosso attira lo sguardo.",
+        "zh": "红色吸引目光。"
+      }
+    ]
   },
   "rotondo": {
     "text": "Abbiamo un tavolo rotondo.",
@@ -34249,7 +34326,16 @@
   "verticale": {
     "text": "I segnali verticali sono sui pali.",
     "zh": "竖立的标志装在杆子上。",
-    "form": "verticali"
+    "form": "verticali",
+    "other": [
+      {
+        "for": [
+          "形. 垂直的，竖的（版面、线条）"
+        ],
+        "text": "Traccia una linea verticale.",
+        "zh": "画一条竖线。"
+      }
+    ]
   },
   "vestire": {
     "text": "Veste sempre di nero.",
