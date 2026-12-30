@@ -739,6 +739,8 @@ test.describe('the ways to type', () => {
     await open(page)
     await openArticle(page)
     await type(page, FOX.slice(0, 1))
+    // The button says it, so the marks of the sentences do not.
+    await expect(page.getByText('看着打')).toHaveCount(1)
     await button(page, '提示：看着打').click()
     await page.getByRole('menuitemradio', { name: /只看中文/ }).click()
     await expect(current(page)).toHaveAttribute('data-mode', 'translation')
