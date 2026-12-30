@@ -1,7 +1,7 @@
 import { getShelfText } from '@/i18n/dictionary'
 import { dictionaries, idDictionaryMap } from '@/resources/dictionary'
-import type { DictionarySet, DictionaryTab } from '@/resources/dictionaryShelves'
-import { dictionaryTabs, dictionaryVolumes, supersededDictionaries } from '@/resources/dictionaryShelves'
+import type { DictionaryLanguage, DictionarySet, DictionaryTab } from '@/resources/dictionaryShelves'
+import { dictionaryLanguages, dictionaryTabs, dictionaryVolumes, supersededDictionaries } from '@/resources/dictionaryShelves'
 import type { Dictionary } from '@/typings'
 import { isCustomDictId } from '@/utils/db/custom-dict-db'
 
@@ -66,12 +66,30 @@ export const arrangedTabs = arrangeTabs()
 
 const order = new Map(Array.from(positions.keys()).map((id, index) => [id, index]))
 
+/** What a new user practices. */
+const DEFAULT_DICT_ID = 'cet4'
+
 /** The tab of the dictionaries that the user has made. */
 export const MY_TAB = arrangedTabs.length
 
 export function getShelfPosition(dictId: string): ShelfPosition {
   if (isCustomDictId(dictId)) return { tab: MY_TAB, shelf: 0 }
   return positions.get(dictId) ?? { tab: 0, shelf: 0 }
+}
+
+export type LanguageShelves = DictionaryLanguage & { tabs: number[] }
+
+/** Each language with its tabs, in the order of the switch. */
+export const languageShelves: LanguageShelves[] = dictionaryLanguages.map((language) => ({
+  ...language,
+  tabs: arrangedTabs.flatMap((tab, index) => (tab.language === language.id ? [index] : [])),
+}))
+
+/** The language in the address, such as /gallery?language=de. */
+export function getLanguagePosition(language: string | undefined): ShelfPosition | undefined {
+  const tab = languageShelves.find(({ id }) => id === language)?.tabs[0]
+  if (tab === undefined) return undefined
+  return language === 'en' ? getShelfPosition(DEFAULT_DICT_ID) : { tab, shelf: 0 }
 }
 
 /** The Chinese name with its set, for the search. */
