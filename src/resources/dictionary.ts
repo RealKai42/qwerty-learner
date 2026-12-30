@@ -9944,7 +9944,7 @@ const portugueseDicts: DictionaryResource[] = [
   {
     id: 'portuguese-basic',
     name: '葡萄牙语入门常用词',
-    description: '按葡萄牙的写法和读音，附巴西说法。日常生活里的约一千个词，每个词有例句',
+    description: '日常生活里的约一千个词，按葡萄牙的写法和读音，附巴西说法',
     category: '葡萄牙语学习',
     tags: ['日常用词'],
     url: '/dicts/Portuguese_Basic.json',
@@ -9959,7 +9959,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-basic',
     name: '意大利语入门常用词',
-    description: '见面、吃饭、出行、看病，日常生活里的约一千个词，每个词有例句',
+    description: '见面、吃饭、出行、看病，日常生活里的约一千个词',
     category: '意大利语学习',
     tags: ['日常用词'],
     url: '/dicts/Italian_Basic.json',
@@ -9970,7 +9970,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-a2',
     name: '意大利语 A2 词汇',
-    description: '接着入门那本学：办事、出行、家务、上学的约九百个词，不和入门重复，每个词有例句',
+    description: '接着入门那本学：办事、出行、家务、上学的约九百个词，不和入门重复',
     category: '意大利语学习',
     tags: ['考试'],
     url: '/dicts/Italian_A2.json',
@@ -9981,7 +9981,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-b1',
     name: '意大利语 B1 词汇',
-    description: '接着 A2 学：表达看法、工作和钱、社会、看病、科技和文化的一千三百多个词，不和前两本重复，每个词有例句',
+    description: '接着 A2 学：表达看法、工作和钱、社会、科技、文化的一千三百多个词',
     category: '意大利语学习',
     tags: ['考试'],
     url: '/dicts/Italian_B1.json',
@@ -9992,8 +9992,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-verb-forms',
     name: '意大利语动词变化',
-    description:
-      '最常用的动词里要单独记的形式：现在时、过去分词（注明用 essere 还是 avere）、将来时、条件式、虚拟式、远过去时，每个形式有例句',
+    description: '最常用动词里要单独记的形式：现在时、过去分词、将来时、虚拟式等',
     category: '意大利语学习',
     tags: ['动词变化'],
     url: '/dicts/Italian_Verb_Forms.json',
@@ -10004,7 +10003,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-driving',
     name: '意大利语驾照理论',
-    description: '备考意大利驾照理论考试：标志、路口、车况、处罚、急救的六百多个词，用公开的练习题核对过用词，每个词有例句',
+    description: '备考意大利驾照理论考试：标志、路口、车况、处罚、急救的六百多个词',
     category: '意大利语学习',
     tags: ['考试'],
     url: '/dicts/Italian_Driving.json',
@@ -10015,7 +10014,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-paperwork',
     name: '意大利语居留、报税和办事',
-    description: '在意大利办居留、落户、报税、开户、寄东西时用的四百多个词和窗口常说的话，每个词有例句',
+    description: '在意大利办居留、落户、报税、开户、寄东西时用的四百多个词和窗口常说的话',
     category: '意大利语学习',
     tags: ['日常用词'],
     url: '/dicts/Italian_Paperwork.json',
@@ -10026,7 +10025,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-restaurant',
     name: '意大利语餐馆和咖啡馆',
-    description: '在意大利的餐馆、咖啡馆工作或点菜用的五百个词：接待、备菜、菜名、过敏原、结账，每个词有例句',
+    description: '在意大利的餐馆、咖啡馆工作或点菜用的五百个词：接待、备菜、菜名、过敏原、结账',
     category: '意大利语学习',
     tags: ['职场实战'],
     url: '/dicts/Italian_Restaurant.json',
@@ -10037,7 +10036,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-music-terms',
     name: '乐谱上的意大利语',
-    description: '乐谱和排练里的四百个意大利语词：速度、力度、表情、奏法、曲式、乐器和声部，每个词有例句',
+    description: '乐谱和排练里的四百个意大利语词：速度、力度、表情、奏法、曲式、乐器和声部',
     category: '意大利语学习',
     tags: ['其他'],
     url: '/dicts/Italian_Music_Terms.json',
@@ -10048,7 +10047,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-health',
     name: '意大利语看病买药',
-    description: '在意大利看病用的三百多个词：挂号、说症状、病名、检查、药房说明书上的话，每个词有例句',
+    description: '在意大利看病用的三百多个词：挂号、说症状、病名、检查、药房说明书上的话',
     category: '意大利语学习',
     tags: ['日常用词'],
     url: '/dicts/Italian_Health.json',
@@ -10059,7 +10058,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-home',
     name: '意大利语租房和住家',
-    description: '在意大利租房、住家用的近三百个词：看房、合同、物业、报修、家具和打扫，每个词有例句',
+    description: '在意大利租房、住家用的近三百个词：看房、合同、物业、报修、家具和打扫',
     category: '意大利语学习',
     tags: ['日常用词'],
     url: '/dicts/Italian_Home.json',
@@ -10070,7 +10069,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-shop',
     name: '意大利语开店卖货',
-    description: '在意大利开店、站柜台用的两百多个词：招呼客人、收银、退换、进货、盘点，每个词有例句',
+    description: '在意大利开店、站柜台用的两百多个词：招呼客人、收银、退换、进货、盘点',
     category: '意大利语学习',
     tags: ['职场实战'],
     url: '/dicts/Italian_Shop.json',
@@ -10081,7 +10080,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-fashion',
     name: '意大利语服装皮具',
-    description: '服装和皮具行业用的两百多个词：款式、面料、裁剪、缝纫、皮包和鞋，每个词有例句',
+    description: '服装和皮具行业用的两百多个词：款式、面料、裁剪、缝纫、皮包和鞋',
     category: '意大利语学习',
     tags: ['职场实战'],
     url: '/dicts/Italian_Fashion.json',
@@ -10092,7 +10091,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-university',
     name: '意大利语大学里',
-    description: '在意大利上大学用的两百多个词：注册、选课、考试、写论文、找教授，每个词有例句',
+    description: '在意大利上大学用的两百多个词：注册、选课、考试、写论文、找教授',
     category: '意大利语学习',
     tags: ['日常用词'],
     url: '/dicts/Italian_University.json',
@@ -10103,7 +10102,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-travel',
     name: '意大利语旅行看展',
-    description: '去意大利旅行用的三百多个词：买票、看展、教堂古迹、住酒店、坐火车和问路，每个词有例句',
+    description: '去意大利旅行用的三百多个词：买票、看展、教堂古迹、住酒店、坐火车和问路',
     category: '意大利语学习',
     tags: ['日常用词'],
     url: '/dicts/Italian_Travel.json',
@@ -10114,7 +10113,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-art',
     name: '意大利语美术设计',
-    description: '在意大利学美术和设计用的三百多个词：素描、油画、雕塑、平面、室内和布展，每个词有例句',
+    description: '在意大利学美术和设计用的三百多个词：素描、油画、雕塑、平面、室内和布展',
     category: '意大利语学习',
     tags: ['日常用词'],
     url: '/dicts/Italian_Art.json',
@@ -10125,7 +10124,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-trade',
     name: '意大利语外贸和机械',
-    description: '和意大利公司做进出口、买机器用的三百多个词：询价、合同、报关、机床、零件和安装，每个词有例句',
+    description: '和意大利公司做进出口、买机器用的三百多个词：询价、合同、报关、机床、零件和安装',
     category: '意大利语学习',
     tags: ['职场实战'],
     url: '/dicts/Italian_Trade.json',
@@ -10136,7 +10135,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-news',
     name: '意大利语新闻和社会',
-    description: '看意大利新闻用的近三百个词：选举、经济、案件、天灾和社会话题，每个词有例句',
+    description: '看意大利新闻用的近三百个词：选举、经济、案件、天灾和社会话题',
     category: '意大利语学习',
     tags: ['日常用词'],
     url: '/dicts/Italian_News.json',
@@ -10147,7 +10146,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-spoken',
     name: '意大利语口语、习语和手势',
-    description: '聊天时听得到、课本里少见的近三百个说法：口头话、习语、手势和短信缩写，粗话有标注，每条有例句',
+    description: '聊天时听得到、课本里少见的说法：口头话、习语、手势和短信缩写',
     category: '意大利语学习',
     tags: ['日常用词'],
     url: '/dicts/Italian_Spoken.json',
@@ -10158,8 +10157,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-opera',
     name: '意大利语歌剧唱词',
-    description:
-      '读歌剧和艺术歌曲歌词用的二百八十多个词：core、alma、speme 这些诗歌用语，加上剧院和声乐用词。例句多取自公版剧本，并注明出处',
+    description: '读歌剧和艺术歌曲用的二百八十多个词：诗歌用语、剧院和声乐用词',
     category: '意大利语学习',
     tags: ['其他'],
     url: '/dicts/Italian_Opera.json',
@@ -10170,7 +10168,7 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-b2',
     name: '意大利语 B2 词汇',
-    description: '接在 B1 后面的词：议论文和新闻里的名词、动词、形容词，还有连接词和固定说法，每个词都有例句',
+    description: '接着 B1 学：议论文和新闻里的词，还有连接词和固定说法',
     category: '意大利语学习',
     tags: ['考试'],
     url: '/dicts/Italian_B2.json',
@@ -10303,7 +10301,7 @@ const indonesianDicts: DictionaryResource[] = [
   {
     id: 'indonesian-basic',
     name: '印尼语入门常用词',
-    description: '见面、吃饭、出行、看病，日常生活里的约一千个词，每个词有例句',
+    description: '见面、吃饭、出行、看病，日常生活里的约一千个词',
     category: '印尼语',
     tags: ['日常用词'],
     url: '/dicts/Indonesian_Basic.json',
