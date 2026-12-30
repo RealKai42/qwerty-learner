@@ -9992,7 +9992,8 @@ const italianDicts: DictionaryResource[] = [
   {
     id: 'italian-verb-forms',
     name: '意大利语动词变化',
-    description: '最常用的动词里要单独记的形式：现在时、过去分词（注明用 essere 还是 avere）、将来时、条件式、虚拟式、远过去时，每个形式有例句',
+    description:
+      '最常用的动词里要单独记的形式：现在时、过去分词（注明用 essere 还是 avere）、将来时、条件式、虚拟式、远过去时，每个形式有例句',
     category: '意大利语学习',
     tags: ['动词变化'],
     url: '/dicts/Italian_Verb_Forms.json',
