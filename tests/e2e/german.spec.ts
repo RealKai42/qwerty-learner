@@ -225,12 +225,12 @@ test('the lists of words use the voice too, and a missing word is asked for only
 })
 
 /** A dictionary service with these sounds only. */
-async function serveSounds(page: Page, names: string[]) {
+async function serveSounds(page: Page, names: string[], canSend: (name: string) => boolean = () => true) {
   const asked: string[] = []
   await page.route('https://dict.youdao.com/**', (route) => {
     const name = new URL(route.request().url()).searchParams.get('audio') ?? ''
     asked.push(name)
-    return names.includes(name)
+    return names.includes(name) && canSend(name)
       ? route.fulfill({ path: 'public/sounds/correct.wav', contentType: 'audio/wav' })
       : route.fulfill({ status: 500 })
   })
@@ -242,20 +242,24 @@ const NOUNS = ['der Tisch', 'die Lampe', 'das Haus', 'der Stuhl'].map((name) => 
 test('a word that the service does not have is read by the sound of this site, before any voice', async ({ page }) => {
   await useVoices(page, 'de-DE')
   const asked = await serveSounds(page, ['die Lampe'])
-  const own: string[] = []
+  // At the first key, the player can ask for the same file once more.
+  const own = new Set<string>()
   await page.route('**/sounds/de/*', (route) => {
-    own.push(new URL(route.request().url()).pathname.split('/').pop() ?? '')
-    return own.length < 3 ? route.fulfill({ path: 'public/sounds/correct.wav', contentType: 'audio/wav' }) : route.fulfill({ status: 404 })
+    const name = new URL(route.request().url()).pathname.split('/').pop() ?? ''
+    own.add(name)
+    return name !== 'der_w_2btuhl.mp3'
+      ? route.fulfill({ path: 'public/sounds/correct.wav', contentType: 'audio/wav' })
+      : route.fulfill({ status: 404 })
   })
   await open(page, false, NOUNS)
-  await expect.poll(() => own).toEqual(['der_w_2cisch.mp3'])
+  await expect.poll(() => Array.from(own)).toEqual(['der_w_2cisch.mp3'])
   await page.keyboard.type('der Tisch')
   await expect.poll(() => played(page)).toContain('die Lampe')
   // The one after it has loaded in the meantime, and is asked for only once.
-  await expect.poll(() => own).toEqual(['der_w_2cisch.mp3', 'das_w_20aus.mp3'])
+  await expect.poll(() => Array.from(own)).toEqual(['der_w_2cisch.mp3', 'das_w_20aus.mp3'])
   await page.keyboard.type('die Lampe')
   await word(page, 'das Haus')
-  await expect.poll(() => own.length).toBe(3)
+  await expect.poll(() => own.has('der_w_2btuhl.mp3')).toBe(true)
   expect(asked.filter((name) => name === 'das Haus')).toHaveLength(1)
   expect(await spoken(page)).toEqual([])
   // Without any sound, a voice still reads the word.
@@ -293,4 +297,34 @@ test('from memory, no tip gives a letter away', async ({ page }) => {
   await page.keyboard.type('Stra')
   await typeMistake(page, 'x')
   await expect(page.getByText(/可以打/)).toBeHidden()
+})
+
+test('a word that the service fails to send for once is asked for again', async ({ page }) => {
+  await useVoices(page, 'zh-CN')
+  let canSend = false
+  await serveSounds(page, ['die Lampe'], () => canSend)
+  await page.route('**/sounds/de/*', (route) => route.fulfill({ status: 404 }))
+  await open(page, false, NOUNS)
+  await page.keyboard.type('der Tisch')
+  await word(page, 'die Lampe')
+  const sound = page
+    .locator('main')
+    .getByRole('button', { name: /发音/, description: /发音加载失败/ })
+    .first()
+  await expect(sound).toBeVisible()
+  expect(await played(page)).toEqual([])
+  canSend = true
+  await sound.click()
+  await expect.poll(() => played(page)).toEqual(['die Lampe'])
+})
+
+test('after one failed request, the service reads the word and no voice does', async ({ page }) => {
+  await useVoices(page, 'zh-CN')
+  let count = 0
+  await serveSounds(page, ['die Lampe'], (name) => name !== 'die Lampe' || (count += 1) > 1)
+  await page.route('**/sounds/de/*', (route) => route.fulfill({ status: 404 }))
+  await open(page, false, NOUNS)
+  await expect.poll(() => count).toBe(1)
+  await page.keyboard.type('der Tisch')
+  await expect.poll(() => played(page)).toEqual(['die Lampe'])
 })

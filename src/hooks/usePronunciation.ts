@@ -84,15 +84,21 @@ function playNow(howl: Howl) {
 /** The browser has been asked to play it, and has not answered. Howler can not stop a sound then. */
 const isAboutToPlay = (howl: Howl) => (howl as unknown as { _playLock: boolean })._playLock
 
-/** Words that Youdao does not have, and that a voice reads. Asking for them again would only take time. */
+/**
+ * Sounds that Youdao does not have. Asking for them again would only take time. A request can also fail for once, so a German
+ * one stays here only while the sound of this site can be loaded in its place.
+ */
 const missingSounds = new Set<string>()
 
-/** The sound to begin with, and the one to try when Youdao does not have it. `missing` is the one of Youdao, once that is known. */
-function chooseSounds(word: string, type: PronunciationType, notation?: string): { src: string; fallback: string; missing?: string } {
+/** `replaced` is the sound of Youdao, for a word that this site may have a sound of too. */
+type Sounds = { src: string; fallback: string; replaced?: string }
+
+/** The sound to begin with, and the one to try when Youdao does not have it. */
+function chooseSounds(word: string, type: PronunciationType, notation?: string): Sounds {
   const src = generateWordSoundSrc(word, type, notation)
   if (type === 'de' && src) {
     const own = `${import.meta.env.BASE_URL}sounds/de/${toGermanSoundFile(toSpoken(word, type))}`
-    return missingSounds.has(src) ? { src: own, fallback: '', missing: src } : { src, fallback: own }
+    return missingSounds.has(src) ? { src: own, fallback: '', replaced: src } : { src, fallback: own, replaced: src }
   }
   // Youdao has らけっと but not ラケット. Retry a rejected notation as romaji.
   const romaji = generateWordSoundSrc(word, type)
@@ -114,7 +120,7 @@ function discardPreloadedSound() {
   preloaded = null
 }
 
-function preloadSound({ src, fallback }: { src: string; fallback: string }, isForVoice: boolean) {
+function preloadSound({ src, fallback, replaced }: Sounds, isForVoice: boolean) {
   if (preloaded?.src === src || missingSounds.has(src)) return
   discardPreloadedSound()
 
@@ -123,9 +129,10 @@ function preloadSound({ src, fallback }: { src: string; fallback: string }, isFo
   // The word loads a failed sound again by itself, and handles the error.
   howl.once('loaderror', () => {
     if (isForVoice || fallback) missingSounds.add(src)
+    else if (replaced) missingSounds.delete(replaced)
     if (preloaded?.howl !== howl) return
     discardPreloadedSound()
-    if (fallback) preloadSound({ src: fallback, fallback: '' }, isForVoice)
+    if (fallback) preloadSound({ src: fallback, fallback: '', replaced }, isForVoice)
   })
 }
 
@@ -161,10 +168,19 @@ export default function usePronunciationSound(
   const [rejectedSrc, setRejectedSrc] = useState('')
   const [failedSrc, setFailedSrc] = useState('')
   // Chosen once for each word: what is known about the sounds changes while it is on show.
-  const sounds = useMemo(() => chooseSounds(word, type, notation), [word, type, notation])
+  const [round, setRound] = useState(0)
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const sounds = useMemo(() => chooseSounds(word, type, notation), [word, type, notation, round])
   const src = sounds.fallback && sounds.src === rejectedSrc ? sounds.fallback : sounds.src
   /** The next sound to try, or nothing when this is the last one. */
   const fallback = src === sounds.src ? sounds.fallback : ''
+
+  /** Asks Youdao again, for a word that this site has no sound of. */
+  const startAgain = useCallback((replaced: string) => {
+    missingSounds.delete(replaced)
+    setRejectedSrc('')
+    setRound((count) => count + 1)
+  }, [])
 
   const [sound, setSound] = useState<Howl | null>(null)
   /** Read the word as soon as its sound is there. */
@@ -223,6 +239,11 @@ export default function usePronunciationSound(
     if (!src) return
 
     const isMissing = missingSounds.has(src) && getVoiceLocale(type) !== undefined
+    if (isMissing && sounds.replaced) {
+      // The voice reads the word this time. The next time, it may have been a request that failed for once.
+      missingSounds.delete(src)
+      missingSounds.delete(sounds.replaced)
+    }
     const howl = (canUsePreloaded && takePreloadedSound(src)) || createSound(src, isMissing)
     const onStopped = () => setIsPlaying(false)
     howl.on('play', () => {
@@ -265,8 +286,12 @@ export default function usePronunciationSound(
     howl.on('loaderror', () => {
       // Howler also reports errors of the audio device here, after the file has loaded.
       if (howl.state() === 'loaded') return
+      if (!fallback && sounds.replaced) {
+        if (sounds.src === src && !isMissing) return startAgain(sounds.replaced)
+        missingSounds.delete(sounds.replaced)
+      }
       if (!fallback && getVoiceLocale(type)) {
-        missingSounds.add(src)
+        if (!sounds.replaced) missingSounds.add(src)
         missingSoundRef.current = howl
         if (!isWantedRef.current) return
         isWantedRef.current = false
@@ -274,10 +299,9 @@ export default function usePronunciationSound(
         return
       }
       setFailedSrc(src)
-      if (fallback) setRejectedSrc(src)
-      // When nothing can be loaded, that says nothing about the word.
-      if (fallback && type === 'de') missingSounds.add(src)
-      else if (sounds.missing) missingSounds.delete(sounds.missing)
+      if (!fallback) return
+      setRejectedSrc(src)
+      if (sounds.replaced) missingSounds.add(src)
     })
     // A preloaded sound does not report that again.
     if (howl.state() === 'loaded') setFailedSrc('')
@@ -349,7 +373,7 @@ export default function usePronunciationSound(
 
   const hasFailed = src !== '' && failedSrc === src
   // Howler does not load a failed file again when it is played.
-  const reload = useCallback(() => sound?.load(), [sound])
+  const reload = useCallback(() => (sounds.replaced ? startAgain(sounds.replaced) : sound?.load()), [sound, sounds, startAgain])
 
   /** `play` does nothing before the sound is there, which is one render after it is asked for. */
   return { play, playUnlessPlaying, playAgain, stop, isPlaying, isLoaded, hasFailed, reload, isReady: sound !== null }

@@ -123,6 +123,13 @@ for (const [target, notation, spelling] of [
   ['hanaji', '鼻血(はなぢ)', 'hanazi'],
   ['tsuzuku', '続(つづ)く', 'tuduku'],
   ['chijimeru', '縮(ちぢ)める', 'tidimeru'],
+  ['kinyoubi', '金曜日(きんようび)', 'kinnyoubi'],
+  ['kinyoubi', '金曜日(きんようび)', 'kinyoubi'],
+  ['renai', '恋愛(れんあい)', 'rennai'],
+  ['shinya', '深夜(しんや)', 'sinnya'],
+  ['tenin', '店員(てんいん)', 'tennin'],
+  ['nanyoubi', '何曜日(なんようび)', 'nannyoubi'],
+  ['minna', 'みんな', 'minnna'],
 ]) {
   for (let i = 1; i <= spelling.length; i++) {
     const result = matchRomajiInput(target, spelling.slice(0, i), true, notation)
@@ -136,4 +143,7 @@ assert.equal(matchRomajiInput('gakkou', 'gakko-', true, '学校(がっこう)'),
 assert.equal(matchRomajiInput('jikan', 'd', true, '時間(じかん)'), null)
 assert.equal(matchRomajiInput('mizu', 'mid', true, '水(みず)'), null)
 assert.equal(matchRomajiInput('karee', 'kare-'), null)
+assert.equal(matchRomajiInput('kinyuu', 'kinny', true, '記入(きにゅう)'), null)
+assert.equal(matchRomajiInput('kanai', 'kann', true, '家内(かない)'), null)
+assert.equal(matchRomajiInput('kinyoubi', 'kinn'), null)
 console.log('Romaji compatibility checks passed')

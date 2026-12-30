@@ -29,11 +29,12 @@ test('shows the Kunrei spelling and still accepts Hepburn', async ({ page }) => 
   await expect.poll(() => readWord(page)).toBe('konbanha')
 })
 
-test('the keys of a Japanese input method count: a minus for ー, di for ぢ, and nn at the end', async ({ page }) => {
+test('the keys of a Japanese input method count: a minus for ー, di for ぢ, and nn for ん', async ({ page }) => {
   const words = [
     { name: 'karee', notation: 'カレー' },
     { name: 'hanaji', notation: '鼻血(はなぢ)' },
     { name: 'shinbun', notation: '新聞(しんぶん)' },
+    { name: 'kinyoubi', notation: '金曜日(きんようび)' },
     { name: 'mizu', notation: '水(みず)' },
     { name: 'yama', notation: '山(やま)' },
   ].map((word) => ({ ...word, trans: [`释义 ${word.name}`] }))
@@ -47,6 +48,8 @@ test('the keys of a Japanese input method count: a minus for ー, di for ぢ, an
   await page.keyboard.type('hanadi', { delay: 40 })
   await expect.poll(() => readWord(page)).toBe('shinbun')
   await page.keyboard.type('sinbunn', { delay: 40 })
+  await expect.poll(() => readWord(page)).toBe('kinyoubi')
+  await page.keyboard.type('kinnyoubi', { delay: 40 })
   await expect.poll(() => readWord(page)).toBe('mizu')
   await page.keyboard.type('mizu', { delay: 40 })
   await expect.poll(() => readWord(page)).toBe('yama')
