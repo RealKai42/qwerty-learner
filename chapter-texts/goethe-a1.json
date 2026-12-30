@@ -1,0 +1,1939 @@
+[
+  {
+    "id": "de-der-neue-nachbar",
+    "language": "de",
+    "dict": "goethe-a1",
+    "from": "hallo",
+    "to": "unterschreiben",
+    "title": "Der neue Nachbar",
+    "titleZh": "新邻居",
+    "words": {
+      "willkommen": "受欢迎的",
+      "heißen": "叫做，名叫",
+      "der Name": "名字（复数 -n）",
+      "der Vorname": "名（不含姓）（复数 -n）",
+      "der Familienname": "姓（复数 -n）",
+      "kommen": "来；来自（完成时用 sein）",
+      "woher": "从哪里",
+      "wohnen": "居住",
+      "sein": "是（不规则）；他的，它的",
+      "ich": "我",
+      "du": "你（熟人之间）",
+      "Sie": "您；你们（尊称）",
+      "der Herr": "先生（复数 -en）",
+      "danke": "谢谢",
+      "der Dank": "感谢（无复数）",
+      "bitte": "请；不客气",
+      "die Bitte": "请求（复数 -n）",
+      "die Entschuldigung": "对不起；道歉（复数 -en）",
+      "ja": "是，对",
+      "herzlich": "衷心的，热情的",
+      "die Adresse": "地址（复数 -n）",
+      "das Alter": "年龄（复数同形）",
+      "der Familienstand": "婚姻状况（无复数）",
+      "ledig": "单身的，未婚的",
+      "verheiratet": "已婚的",
+      "das Formular": "表格（复数 -e）",
+      "unterschreiben": "签名",
+      "die Unterschrift": "签名（复数 -en）",
+      "anmelden": "登记；报名（可分）",
+      "der Mann": "男人；丈夫（复数 -er，元音变音）",
+      "es": "它",
+      "ihr": "你们；她的，他们的；她（第三格）；您的（首字母大写）",
+      "mich": "我（第四格）",
+      "mir": "我（第三格）",
+      "mein": "我的",
+      "was": "什么",
+      "fragen": "问",
+      "kein": "没有，不是（一个）",
+      "der Tag": "天；白天（复数 -e）",
+      "der Samstag": "星期六（复数 -e）",
+      "jetzt": "现在",
+      "noch": "还，仍然",
+      "trinken": "喝",
+      "der Tee": "茶（一般不用复数）",
+      "hier": "这里",
+      "stehen": "站着；（竖着）放着",
+      "Deutsch": "德语（无复数）",
+      "lesen": "读，看书（现在时 e 变 ie）",
+      "schreiben": "写",
+      "sagen": "说",
+      "müssen": "必须（不规则）",
+      "fehlen": "缺少（+D）；缺席",
+      "gut": "好的",
+      "neu": "新的",
+      "gern": "喜欢，乐意",
+      "nicht": "不，没有",
+      "nur": "只，仅仅",
+      "das Problem": "问题，难题（复数 -e）",
+      "und": "和",
+      "oder": "或者；还是",
+      "aber": "但是",
+      "in": "在……里（+D/+A）",
+      "vor": "在……前（+D/+A）",
+      "bei": "在……附近；在……那里（+D）",
+      "mit": "和……一起；用（+D）",
+      "zu": "去，到（+D）",
+      "aus": "来自；从……出来（+D）"
+    },
+    "text": [
+      [
+        {
+          "en": "Es ist Samstag. Anna wohnt in der Gartenstraße 12.",
+          "zh": "星期六，安娜住在花园街 12 号。"
+        },
+        {
+          "en": "Vor ihrer Tür steht ein Mann mit einem Formular.",
+          "zh": "她家门口站着一个男人，手里拿着一张表格。"
+        },
+        {
+          "en": "\"Guten Tag! Ich heiße Ali und bin neu hier.\"",
+          "zh": "“您好！我叫阿里，刚搬来这里。”"
+        },
+        {
+          "en": "\"Herzlich willkommen, Herr Ali!\", sagt Anna.",
+          "zh": "“热烈欢迎您，阿里先生！”安娜说。"
+        }
+      ],
+      [
+        {
+          "en": "\"Danke! Aber Ali ist mein Vorname. Mein Familienname ist Demir.\"",
+          "zh": "“谢谢！不过阿里是我的名，我姓德米尔。”"
+        },
+        {
+          "en": "\"Oh, Entschuldigung! Woher kommen Sie?\"",
+          "zh": "“哦，对不起！您从哪里来？”"
+        },
+        {
+          "en": "\"Ich komme aus Ankara. Und ich habe eine Bitte.\"",
+          "zh": "“我来自安卡拉。我想请您帮个忙。”"
+        },
+        {
+          "en": "\"Ich muss mich anmelden, aber mein Deutsch ist noch nicht gut.\"",
+          "zh": "“我得去登记，可我的德语还不好。”"
+        }
+      ],
+      [
+        {
+          "en": "Anna liest das Formular. \"Kein Problem. Hier schreiben Sie Ihren Namen.\"",
+          "zh": "安娜看了看表格。“没问题，您在这里写名字。”"
+        },
+        {
+          "en": "\"Hier kommt die Adresse, und hier das Alter.\"",
+          "zh": "“这里写地址，这里写年龄。”"
+        },
+        {
+          "en": "\"Und was schreibe ich bei 'Familienstand'?\", fragt Ali.",
+          "zh": "“那「婚姻状况」我写什么？”阿里问。"
+        },
+        {
+          "en": "\"Sind Sie verheiratet oder ledig?\"",
+          "zh": "“您结婚了，还是单身？”"
+        }
+      ],
+      [
+        {
+          "en": "\"Ledig\", sagt Ali.",
+          "zh": "“单身。”阿里说。"
+        },
+        {
+          "en": "\"Jetzt fehlt nur noch die Unterschrift.\"",
+          "zh": "“现在就差签名了。”"
+        },
+        {
+          "en": "Ali unterschreibt und lacht. \"Vielen Dank! Trinken Sie einen Tee mit mir?\"",
+          "zh": "阿里签了名，笑了。“太感谢了！您和我喝杯茶吗？”"
+        },
+        {
+          "en": "\"Ja, gern\", sagt Anna. \"Aber bitte sag du zu mir!\"",
+          "zh": "“好啊。”安娜说，“不过请用「你」来称呼我吧！”"
+        }
+      ]
+    ],
+    "forms": {
+      "es": "es",
+      "ist": "sein",
+      "samstag": "der Samstag",
+      "wohnt": "wohnen",
+      "in": "in",
+      "vor": "vor",
+      "ihrer": "ihr",
+      "steht": "stehen",
+      "mann": "der Mann",
+      "mit": "mit",
+      "formular": "das Formular",
+      "guten": "gut",
+      "tag": "der Tag",
+      "ich": "ich",
+      "heiße": "heißen",
+      "und": "und",
+      "bin": "sein",
+      "neu": "neu",
+      "hier": "hier",
+      "herzlich": "herzlich",
+      "willkommen": "willkommen",
+      "herr": "der Herr",
+      "sagt": "sagen",
+      "danke": "danke",
+      "aber": "aber",
+      "mein": "mein",
+      "vorname": "der Vorname",
+      "familienname": "der Familienname",
+      "entschuldigung": "die Entschuldigung",
+      "woher": "woher",
+      "kommen": "kommen",
+      "sie": "Sie",
+      "komme": "kommen",
+      "aus": "aus",
+      "muss": "müssen",
+      "mich": "mich",
+      "anmelden": "anmelden",
+      "deutsch": "Deutsch",
+      "noch": "noch",
+      "nicht": "nicht",
+      "gut": "gut",
+      "liest": "lesen",
+      "kein": "kein",
+      "problem": "das Problem",
+      "schreiben": "schreiben",
+      "ihren": "ihr",
+      "namen": "der Name",
+      "kommt": "kommen",
+      "adresse": "die Adresse",
+      "alter": "das Alter",
+      "was": "was",
+      "schreibe": "schreiben",
+      "bei": "bei",
+      "familienstand": "der Familienstand",
+      "fragt": "fragen",
+      "sind": "sein",
+      "verheiratet": "verheiratet",
+      "oder": "oder",
+      "ledig": "ledig",
+      "jetzt": "jetzt",
+      "fehlt": "fehlen",
+      "nur": "nur",
+      "unterschrift": "die Unterschrift",
+      "unterschreibt": "unterschreiben",
+      "dank": "der Dank",
+      "trinken": "trinken",
+      "tee": "der Tee",
+      "mir": "mir",
+      "ja": "ja",
+      "gern": "gern",
+      "sag": "sagen",
+      "du": "du",
+      "zu": "zu"
+    }
+  },
+  {
+    "id": "de-das-familienfoto",
+    "language": "de",
+    "dict": "goethe-a1",
+    "from": "die Unterschrift",
+    "to": "null",
+    "title": "Das Familienfoto",
+    "titleZh": "全家福",
+    "words": {
+      "wo": "在哪里",
+      "wer": "谁",
+      "sein": "是（不规则）；他的，它的",
+      "ich": "我",
+      "du": "你（熟人之间）",
+      "Sie": "您；你们（尊称）",
+      "kennen": "认识；了解",
+      "ja": "是，对",
+      "nein": "不，不是",
+      "alt": "年老的；旧的；……岁",
+      "jung": "年轻的",
+      "die Familie": "家庭，家人（复数 -n）",
+      "die Eltern": "父母（复数形式）",
+      "der Vater": "父亲（复数只有元音变音）",
+      "das Kind": "孩子（复数 -er）",
+      "die Geschwister": "兄弟姐妹（复数形式）",
+      "der Bruder": "兄弟（复数只有元音变音）",
+      "die Schwester": "姐妹（复数 -n）",
+      "die Großmutter": "祖母，外祖母（复数只有元音变音）",
+      "die Oma": "奶奶，外婆（口语）（复数 -s）",
+      "der Junge": "男孩（复数 -n）",
+      "das Mädchen": "女孩（复数同形）",
+      "der Freund": "朋友；男朋友（复数 -e；女性 -in）",
+      "er": "他；它",
+      "es": "它",
+      "wir": "我们",
+      "ihm": "他（第三格）",
+      "mein": "我的",
+      "dein": "你的",
+      "welcher": "哪一个",
+      "fragen": "问",
+      "zwei": "二",
+      "fünf": "五",
+      "acht": "八",
+      "einmal": "一次；曾经",
+      "das Jahr": "年（复数 -e）",
+      "heute": "今天",
+      "noch": "还，仍然",
+      "hier": "这里",
+      "links": "左边",
+      "sitzen": "坐着",
+      "das Foto": "照片（复数 -s）",
+      "klein": "小的；矮的",
+      "sehr": "很，非常",
+      "leider": "可惜，遗憾",
+      "auch": "也",
+      "nicht": "不，没有",
+      "nur": "只，仅仅",
+      "und": "和",
+      "auf": "在……上（+D/+A）",
+      "mit": "和……一起；用（+D）"
+    },
+    "text": [
+      [
+        {
+          "en": "Mia und Ben sind Freunde. Heute zeigt Mia ein altes Foto.",
+          "zh": "米娅和本是朋友，今天米娅拿出一张老照片给他看。"
+        },
+        {
+          "en": "\"Ist das deine Familie?\", fragt Ben.",
+          "zh": "“这是你的家人吗？”本问。"
+        },
+        {
+          "en": "\"Ja. Das hier sind meine Eltern. Mein Vater ist hier noch sehr jung.\"",
+          "zh": "“对。这是我父母，我爸爸这时候还很年轻。”"
+        },
+        {
+          "en": "\"Und wer ist der Junge neben ihm?\"",
+          "zh": "“他旁边的男孩是谁？”"
+        },
+        {
+          "en": "\"Das ist mein Bruder Jan. Er ist auf dem Foto acht Jahre alt.\"",
+          "zh": "“那是我哥哥扬，照片上他八岁。”"
+        }
+      ],
+      [
+        {
+          "en": "\"Hast du auch eine Schwester?\"",
+          "zh": "“你也有姐妹吗？”"
+        },
+        {
+          "en": "\"Nein, wir sind nur zwei Geschwister.\"",
+          "zh": "“没有，我们家就两个孩子。”"
+        },
+        {
+          "en": "\"Und wo ist deine Großmutter?\"",
+          "zh": "“那你奶奶在哪里？”"
+        },
+        {
+          "en": "\"Oma sitzt hier links. Sie hat fünf Kinder!\"",
+          "zh": "“奶奶坐在左边这里，她有五个孩子！”"
+        },
+        {
+          "en": "Ben sieht das Foto noch einmal an. \"Das kleine Mädchen kenne ich nicht.\"",
+          "zh": "本又看了看照片。“这个小女孩我不认识。”"
+        }
+      ],
+      [
+        {
+          "en": "\"Welches Mädchen meinst du?\"",
+          "zh": "“你说的是哪个女孩？”"
+        },
+        {
+          "en": "\"Das Kind mit dem Eis. Es weint.\"",
+          "zh": "“拿冰淇淋的那个孩子，她在哭。”"
+        },
+        {
+          "en": "Mia lacht. \"Das bin ich! Das Eis war leider auf meinem Kleid.\"",
+          "zh": "米娅笑了。“那是我！冰淇淋掉到我裙子上了。”"
+        }
+      ]
+    ],
+    "forms": {
+      "und": "und",
+      "sind": "sein",
+      "freunde": "der Freund",
+      "heute": "heute",
+      "altes": "alt",
+      "foto": "das Foto",
+      "ist": "sein",
+      "deine": "dein",
+      "familie": "die Familie",
+      "fragt": "fragen",
+      "ja": "ja",
+      "hier": "hier",
+      "meine": "mein",
+      "eltern": "die Eltern",
+      "mein": "mein",
+      "vater": "der Vater",
+      "noch": "noch",
+      "sehr": "sehr",
+      "jung": "jung",
+      "wer": "wer",
+      "junge": "der Junge",
+      "ihm": "ihm",
+      "bruder": "der Bruder",
+      "er": "er",
+      "auf": "auf",
+      "acht": "acht",
+      "jahre": "das Jahr",
+      "alt": "alt",
+      "du": "du",
+      "auch": "auch",
+      "schwester": "die Schwester",
+      "nein": "nein",
+      "wir": "wir",
+      "nur": "nur",
+      "zwei": "zwei",
+      "geschwister": "die Geschwister",
+      "wo": "wo",
+      "großmutter": "die Großmutter",
+      "oma": "die Oma",
+      "sitzt": "sitzen",
+      "links": "links",
+      "sie": "Sie",
+      "fünf": "fünf",
+      "kinder": "das Kind",
+      "einmal": "einmal",
+      "kleine": "klein",
+      "mädchen": "das Mädchen",
+      "kenne": "kennen",
+      "ich": "ich",
+      "nicht": "nicht",
+      "welches": "welcher",
+      "kind": "das Kind",
+      "mit": "mit",
+      "es": "es",
+      "bin": "sein",
+      "war": "sein",
+      "leider": "leider",
+      "meinem": "mein"
+    }
+  },
+  {
+    "id": "de-der-falsche-tag",
+    "language": "de",
+    "dict": "goethe-a1",
+    "from": "eins",
+    "to": "die Minute",
+    "title": "Der falsche Tag",
+    "titleZh": "记错了日子",
+    "words": {
+      "hallo": "你好",
+      "kommen": "来；来自（完成时用 sein）",
+      "wo": "在哪里",
+      "sein": "是（不规则）；他的，它的",
+      "ich": "我",
+      "du": "你（熟人之间）",
+      "nein": "不，不是",
+      "er": "他；它",
+      "es": "它",
+      "wann": "什么时候",
+      "warum": "为什么",
+      "fragen": "问",
+      "sieben": "七",
+      "neun": "九",
+      "zehn": "十",
+      "zwanzig": "二十",
+      "halb": "一半的；（钟点）差半小时",
+      "alle": "所有人；所有的",
+      "der Mittag": "中午（复数 -e）",
+      "der Montag": "星期一（复数 -e）",
+      "der Sonntag": "星期日（复数 -e）",
+      "die Uhr": "钟，表；（钟点）点（复数 -en）",
+      "die Stunde": "小时；课时（复数 -n）",
+      "die Minute": "分钟（复数 -n）",
+      "heute": "今天",
+      "jetzt": "现在",
+      "sofort": "立刻",
+      "dann": "然后",
+      "schon": "已经",
+      "noch": "还，仍然",
+      "pünktlich": "准时的",
+      "der Termin": "预约；约定的时间（复数 -e）",
+      "trinken": "喝",
+      "der Kaffee": "咖啡（一般不用复数）",
+      "der Bus": "公共汽车（复数 -se）",
+      "das Taxi": "出租车（复数 -s）",
+      "gehen": "走，去（完成时用 sein）",
+      "da": "那里；在",
+      "schlafen": "睡觉（现在时 a 变 ä）",
+      "aufstehen": "起床；站起来（可分；完成时用 sein）",
+      "sagen": "说",
+      "der Chef": "老板，上司（复数 -s；女性 -in）",
+      "der Kollege": "同事（复数 -n；女性 -in，去掉词尾 e）",
+      "anrufen": "打电话给（可分）",
+      "nehmen": "拿；乘坐；点（现在时 e 变 i）",
+      "warten": "等",
+      "schnell": "快的",
+      "nicht": "不，没有",
+      "und": "和",
+      "aber": "但是",
+      "an": "在……旁；在……（日子）（+D/+A）",
+      "um": "（钟点）在；围绕（+A）",
+      "bis": "到……为止（+A）"
+    },
+    "text": [
+      [
+        {
+          "en": "Es ist sieben Uhr. Paul steht heute sofort auf.",
+          "zh": "七点了，保罗今天马上就起床了。"
+        },
+        {
+          "en": "Um neun Uhr hat er einen Termin beim Chef.",
+          "zh": "九点他和老板有约。"
+        },
+        {
+          "en": "Er trinkt schnell einen Kaffee und geht zum Bus.",
+          "zh": "他很快喝了杯咖啡，就去坐公交车。"
+        },
+        {
+          "en": "Der Bus kommt nicht. Paul wartet zehn Minuten, dann zwanzig.",
+          "zh": "公交车没来。保罗等了十分钟，二十分钟。"
+        },
+        {
+          "en": "\"Heute bin ich pünktlich!\", denkt er und nimmt ein Taxi.",
+          "zh": "“我今天一定要准时！”他想，就叫了辆出租车。"
+        }
+      ],
+      [
+        {
+          "en": "Um halb neun ist er schon im Büro.",
+          "zh": "八点半他已经到办公室了。"
+        },
+        {
+          "en": "Aber wo sind alle Kollegen? Es ist noch niemand da.",
+          "zh": "可是同事们都在哪里？还一个人都没有。"
+        },
+        {
+          "en": "Paul wartet eine Stunde. Jetzt ist es schon halb zehn.",
+          "zh": "保罗等了一个小时，已经九点半了。"
+        },
+        {
+          "en": "Er ruft seine Kollegin an. \"Hallo Eva, wann kommst du?\"",
+          "zh": "他给同事打电话：“喂，伊娃，你什么时候来？”"
+        },
+        {
+          "en": "\"Am Montag natürlich\", sagt Eva. \"Warum fragst du?\"",
+          "zh": "“当然是星期一。”伊娃说，“你为什么问这个？”"
+        }
+      ],
+      [
+        {
+          "en": "\"Aber heute ist doch Montag!\"",
+          "zh": "“可今天就是星期一啊！”"
+        },
+        {
+          "en": "\"Nein, Paul. Heute ist Sonntag.\"",
+          "zh": "“不，保罗，今天是星期天。”"
+        },
+        {
+          "en": "Paul geht nach Hause und schläft bis zum Mittag.",
+          "zh": "保罗回家去了，一觉睡到中午。"
+        }
+      ]
+    ],
+    "forms": {
+      "es": "es",
+      "ist": "sein",
+      "sieben": "sieben",
+      "uhr": "die Uhr",
+      "steht": "aufstehen",
+      "heute": "heute",
+      "sofort": "sofort",
+      "um": "um",
+      "neun": "neun",
+      "er": "er",
+      "termin": "der Termin",
+      "chef": "der Chef",
+      "trinkt": "trinken",
+      "schnell": "schnell",
+      "kaffee": "der Kaffee",
+      "und": "und",
+      "geht": "gehen",
+      "bus": "der Bus",
+      "kommt": "kommen",
+      "nicht": "nicht",
+      "wartet": "warten",
+      "zehn": "zehn",
+      "minuten": "die Minute",
+      "dann": "dann",
+      "zwanzig": "zwanzig",
+      "bin": "sein",
+      "ich": "ich",
+      "pünktlich": "pünktlich",
+      "nimmt": "nehmen",
+      "taxi": "das Taxi",
+      "halb": "halb",
+      "schon": "schon",
+      "aber": "aber",
+      "wo": "wo",
+      "sind": "sein",
+      "alle": "alle",
+      "kollegen": "der Kollege",
+      "noch": "noch",
+      "da": "da",
+      "stunde": "die Stunde",
+      "jetzt": "jetzt",
+      "ruft": "anrufen",
+      "seine": "sein",
+      "kollegin": "der Kollege",
+      "hallo": "hallo",
+      "wann": "wann",
+      "kommst": "kommen",
+      "du": "du",
+      "am": "an",
+      "montag": "der Montag",
+      "sagt": "sagen",
+      "warum": "warum",
+      "fragst": "fragen",
+      "nein": "nein",
+      "sonntag": "der Sonntag",
+      "schläft": "schlafen",
+      "bis": "bis",
+      "mittag": "der Mittag"
+    }
+  },
+  {
+    "id": "de-das-fruehstueck",
+    "language": "de",
+    "dict": "goethe-a1",
+    "from": "der Moment",
+    "to": "verkaufen",
+    "title": "Frühstück für Mama",
+    "titleZh": "给妈妈做早饭",
+    "words": {
+      "ja": "是，对",
+      "der Geburtstag": "生日（复数 -e）",
+      "sie": "她；他们；它",
+      "es": "它",
+      "wir": "我们",
+      "was": "什么",
+      "fragen": "问",
+      "fünf": "五",
+      "zehn": "十",
+      "kein": "没有，不是（一个）",
+      "der Morgen": "早晨（复数同形）",
+      "der Sonntag": "星期日（复数 -e）",
+      "die Minute": "分钟（复数 -n）",
+      "heute": "今天",
+      "dann": "然后",
+      "später": "以后，过一会儿",
+      "noch": "还，仍然",
+      "dauern": "持续",
+      "essen": "吃（现在时 e 变 i）",
+      "trinken": "喝",
+      "das Frühstück": "早饭（复数 -e）",
+      "das Brötchen": "小圆面包（复数同形）",
+      "die Butter": "黄油（无复数）",
+      "das Ei": "蛋，鸡蛋（复数 -er）",
+      "das Obst": "水果（无复数）",
+      "der Apfel": "苹果（复数只有元音变音）",
+      "die Banane": "香蕉（复数 -n）",
+      "das Salz": "盐（无复数）",
+      "der Kaffee": "咖啡（一般不用复数）",
+      "die Milch": "牛奶（无复数）",
+      "die Flasche": "瓶子（复数 -n）",
+      "kochen": "做饭；煮",
+      "gehen": "走，去（完成时用 sein）",
+      "holen": "去拿，去取",
+      "da": "那里；在",
+      "dort": "那里",
+      "schlafen": "睡觉（现在时 a 变 ä）",
+      "sagen": "说",
+      "machen": "做",
+      "fertig": "完成的；准备好的",
+      "haben": "有（不规则）",
+      "möchten": "想，想要（不规则）",
+      "gut": "好的",
+      "schnell": "快的",
+      "gern": "喜欢，乐意",
+      "auch": "也",
+      "nicht": "不，没有",
+      "nur": "只，仅仅",
+      "und": "和",
+      "aber": "但是",
+      "mit": "和……一起；用（+D）"
+    },
+    "text": [
+      [
+        {
+          "en": "Heute ist Sonntag. Mama hat Geburtstag und schläft noch.",
+          "zh": "今天是星期天，妈妈过生日，还在睡觉。"
+        },
+        {
+          "en": "Lukas und Lea möchten Frühstück machen.",
+          "zh": "卢卡斯和莱娅想做早饭。"
+        },
+        {
+          "en": "\"Was isst Mama gern?\", fragt Lukas.",
+          "zh": "“妈妈喜欢吃什么？”卢卡斯问。"
+        },
+        {
+          "en": "\"Brötchen mit Butter, ein Ei und Obst\", sagt Lea.",
+          "zh": "“小面包抹黄油，一个鸡蛋，还有水果。”莱娅说。"
+        },
+        {
+          "en": "Lukas kocht das Ei. Das dauert nur fünf Minuten.",
+          "zh": "卢卡斯煮鸡蛋，只要五分钟。"
+        }
+      ],
+      [
+        {
+          "en": "Lea holt einen Apfel und eine Banane.",
+          "zh": "莱娅拿来一个苹果和一根香蕉。"
+        },
+        {
+          "en": "\"Und was trinkt sie?\" - \"Kaffee mit Milch.\"",
+          "zh": "“她喝什么？”“加牛奶的咖啡。”"
+        },
+        {
+          "en": "\"Aber die Flasche ist leer. Wir haben keine Milch!\"",
+          "zh": "“可是瓶子空了，我们没有牛奶了！”"
+        },
+        {
+          "en": "\"Dann gehen wir schnell zum Bäcker. Dort gibt es auch Milch.\"",
+          "zh": "“那我们赶快去面包店，那里也有牛奶。”"
+        },
+        {
+          "en": "Zehn Minuten später ist alles fertig.",
+          "zh": "十分钟后，一切都准备好了。"
+        }
+      ],
+      [
+        {
+          "en": "\"Guten Morgen, Mama! Das Frühstück ist da!\"",
+          "zh": "“早上好，妈妈！早饭来啦！”"
+        },
+        {
+          "en": "Mama trinkt den Kaffee. \"Oh! Da ist ja Salz im Kaffee!\"",
+          "zh": "妈妈喝了口咖啡。“哎呀！咖啡里有盐！”"
+        },
+        {
+          "en": "Lukas und Lea lachen. \"Das war nicht der Zucker!\"",
+          "zh": "卢卡斯和莱娅笑了：“原来那不是糖！”"
+        }
+      ]
+    ],
+    "forms": {
+      "heute": "heute",
+      "sonntag": "der Sonntag",
+      "hat": "haben",
+      "geburtstag": "der Geburtstag",
+      "und": "und",
+      "schläft": "schlafen",
+      "noch": "noch",
+      "möchten": "möchten",
+      "frühstück": "das Frühstück",
+      "machen": "machen",
+      "was": "was",
+      "isst": "essen",
+      "gern": "gern",
+      "fragt": "fragen",
+      "brötchen": "das Brötchen",
+      "mit": "mit",
+      "butter": "die Butter",
+      "ei": "das Ei",
+      "obst": "das Obst",
+      "sagt": "sagen",
+      "kocht": "kochen",
+      "dauert": "dauern",
+      "nur": "nur",
+      "fünf": "fünf",
+      "minuten": "die Minute",
+      "holt": "holen",
+      "apfel": "der Apfel",
+      "banane": "die Banane",
+      "trinkt": "trinken",
+      "sie": "sie",
+      "kaffee": "der Kaffee",
+      "milch": "die Milch",
+      "aber": "aber",
+      "flasche": "die Flasche",
+      "wir": "wir",
+      "haben": "haben",
+      "keine": "kein",
+      "dann": "dann",
+      "gehen": "gehen",
+      "schnell": "schnell",
+      "dort": "dort",
+      "es": "es",
+      "auch": "auch",
+      "zehn": "zehn",
+      "später": "später",
+      "fertig": "fertig",
+      "guten": "gut",
+      "morgen": "der Morgen",
+      "da": "da",
+      "ja": "ja",
+      "salz": "das Salz",
+      "nicht": "nicht"
+    }
+  },
+  {
+    "id": "de-die-rote-jacke",
+    "language": "de",
+    "dict": "goethe-a1",
+    "from": "der Verkäufer",
+    "to": "ausziehen",
+    "title": "Die rote Jacke",
+    "titleZh": "红外套",
+    "words": {
+      "ich": "我",
+      "Sie": "您；你们（尊称）",
+      "bitte": "请；不客气",
+      "ja": "是，对",
+      "sie": "她；他们；它",
+      "was": "什么",
+      "welcher": "哪一个",
+      "der Tag": "天；白天（复数 -e）",
+      "der Moment": "片刻，时刻（复数 -e）",
+      "heute": "今天",
+      "schon": "已经",
+      "der Verkäufer": "售货员（复数同形；女性 -in）",
+      "das Geschäft": "商店；生意（复数 -e）",
+      "die Kasse": "收银台（复数 -n）",
+      "kosten": "花费，值（多少钱）",
+      "teuer": "贵的",
+      "billig": "便宜的",
+      "das Angebot": "特价；报价（复数 -e）",
+      "der Euro": "欧元（复数 -s）",
+      "die Karte": "卡；票；地图（复数 -n）",
+      "brauchen": "需要",
+      "die Jacke": "外套，夹克（复数 -n）",
+      "die Größe": "尺码；大小（复数 -n）",
+      "anziehen": "穿上（可分）",
+      "die Farbe": "颜色（复数 -n）",
+      "rot": "红色的",
+      "blau": "蓝色的",
+      "der Schrank": "柜子（复数 -e，元音变音）",
+      "öffnen": "打开",
+      "gehen": "走，去（完成时用 sein）",
+      "hier": "这里",
+      "da": "那里；在",
+      "dort": "那里",
+      "die Stadt": "城市（复数 -e，元音变音）",
+      "sagen": "说",
+      "haben": "有（不规则）",
+      "mögen": "喜欢（不规则）",
+      "suchen": "找",
+      "gut": "好的",
+      "schön": "美的；愉快的",
+      "neu": "新的",
+      "groß": "大的；高的",
+      "klein": "小的；矮的",
+      "leider": "可惜，遗憾",
+      "auch": "也",
+      "nicht": "不，没有",
+      "nur": "只，仅仅",
+      "so": "这样；这么",
+      "und": "和",
+      "aber": "但是",
+      "in": "在……里（+D/+A）",
+      "mit": "和……一起；用（+D）",
+      "zu": "去，到（+D）",
+      "dieser": "这个"
+    },
+    "text": [
+      [
+        {
+          "en": "Julia braucht eine neue Jacke.",
+          "zh": "尤莉娅需要一件新外套。"
+        },
+        {
+          "en": "Sie geht in ein kleines Geschäft in der Stadt.",
+          "zh": "她走进城里的一家小店。"
+        },
+        {
+          "en": "\"Guten Tag\", sagt der Verkäufer. \"Was suchen Sie?\"",
+          "zh": "“您好，”售货员说，“您找什么？”"
+        },
+        {
+          "en": "\"Ich möchte eine Jacke, aber nicht so teuer.\"",
+          "zh": "“我想要一件外套，但不要太贵。”"
+        }
+      ],
+      [
+        {
+          "en": "\"Welche Farbe mögen Sie? Diese hier ist blau, und die dort ist rot.\"",
+          "zh": "“您喜欢什么颜色？这件是蓝的，那件是红的。”"
+        },
+        {
+          "en": "\"Die rote Jacke ist schön. Was kostet sie?\"",
+          "zh": "“这件红外套很好看，多少钱？”"
+        },
+        {
+          "en": "\"Achtzig Euro. Welche Größe haben Sie?\"",
+          "zh": "“八十欧元。您穿多大号？”"
+        },
+        {
+          "en": "Julia zieht die Jacke an. Sie ist leider zu groß.",
+          "zh": "尤莉娅穿上外套，可惜太大了。"
+        }
+      ],
+      [
+        {
+          "en": "\"Haben Sie die Jacke auch kleiner?\"",
+          "zh": "“这件有小一点的吗？”"
+        },
+        {
+          "en": "\"Einen Moment, bitte. Ja, hier! Und sie kostet heute nur vierzig Euro.\"",
+          "zh": "“请稍等。有，在这里！而且今天只要四十欧元。”"
+        },
+        {
+          "en": "\"So billig? Das ist ein gutes Angebot!\"",
+          "zh": "“这么便宜？真划算！”"
+        },
+        {
+          "en": "Julia geht zur Kasse und zahlt mit Karte.",
+          "zh": "尤莉娅去收银台刷卡付钱。"
+        }
+      ],
+      [
+        {
+          "en": "Zu Hause öffnet sie den Schrank.",
+          "zh": "到家后，她打开衣柜。"
+        },
+        {
+          "en": "Da ist schon eine rote Jacke. Und eine zweite!",
+          "zh": "里面已经有一件红外套了，还有第二件！"
+        }
+      ]
+    ],
+    "forms": {
+      "braucht": "brauchen",
+      "neue": "neu",
+      "jacke": "die Jacke",
+      "geht": "gehen",
+      "in": "in",
+      "kleines": "klein",
+      "geschäft": "das Geschäft",
+      "stadt": "die Stadt",
+      "guten": "gut",
+      "tag": "der Tag",
+      "sagt": "sagen",
+      "verkäufer": "der Verkäufer",
+      "was": "was",
+      "suchen": "suchen",
+      "ich": "ich",
+      "aber": "aber",
+      "nicht": "nicht",
+      "so": "so",
+      "teuer": "teuer",
+      "welche": "welcher",
+      "farbe": "die Farbe",
+      "mögen": "mögen",
+      "diese": "dieser",
+      "hier": "hier",
+      "blau": "blau",
+      "und": "und",
+      "dort": "dort",
+      "rot": "rot",
+      "rote": "rot",
+      "schön": "schön",
+      "kostet": "kosten",
+      "euro": "der Euro",
+      "größe": "die Größe",
+      "haben": "haben",
+      "zieht": "anziehen",
+      "leider": "leider",
+      "zu": "zu",
+      "groß": "groß",
+      "auch": "auch",
+      "kleiner": "klein",
+      "moment": "der Moment",
+      "bitte": "bitte",
+      "ja": "ja",
+      "heute": "heute",
+      "nur": "nur",
+      "billig": "billig",
+      "gutes": "gut",
+      "angebot": "das Angebot",
+      "zur": "zu",
+      "kasse": "die Kasse",
+      "mit": "mit",
+      "karte": "die Karte",
+      "öffnet": "öffnen",
+      "schrank": "der Schrank",
+      "da": "da",
+      "schon": "schon"
+    }
+  },
+  {
+    "id": "de-die-neue-wohnung",
+    "language": "de",
+    "dict": "goethe-a1",
+    "from": "waschen",
+    "to": "ausmachen",
+    "title": "Die neue Wohnung",
+    "titleZh": "新家",
+    "words": {
+      "kommen": "来；来自（完成时用 sein）",
+      "sein": "是（不规则）；他的，它的",
+      "ich": "我",
+      "Sie": "您；你们（尊称）",
+      "nein": "不，不是",
+      "alt": "年老的；旧的；……岁",
+      "der Freund": "朋友；男朋友（复数 -e；女性 -in）",
+      "sie": "她；他们；它",
+      "es": "它",
+      "wir": "我们",
+      "ihr": "你们；她的，他们的；她（第三格）；您的（首字母大写）",
+      "warum": "为什么",
+      "drei": "三",
+      "zehn": "十",
+      "alle": "所有人；所有的",
+      "der Nachmittag": "下午（复数 -e）",
+      "die Uhr": "钟，表；（钟点）点（复数 -en）",
+      "heute": "今天",
+      "dann": "然后",
+      "noch": "还，仍然",
+      "die Wohnung": "住房，公寓（复数 -en）",
+      "das Haus": "房子（复数 -er，元音变音）",
+      "das Zimmer": "房间（复数同形）",
+      "die Küche": "厨房（复数 -n）",
+      "der Balkon": "阳台（复数 -e 或 -s）",
+      "die Treppe": "楼梯（复数 -n）",
+      "der Aufzug": "电梯（复数 -e，元音变音）",
+      "der Stock": "楼层（复数同形）",
+      "die Möbel": "家具（复数形式）",
+      "der Tisch": "桌子（复数 -e）",
+      "das Bett": "床（复数 -en）",
+      "der Kühlschrank": "冰箱（复数 -e，元音变音）",
+      "mieten": "租（进来）",
+      "der Vermieter": "房东（复数同形；女性 -in）",
+      "umziehen": "搬家（可分；完成时用 sein）",
+      "kaputt": "坏了的",
+      "gehen": "走，去（完成时用 sein）",
+      "laufen": "跑；走（现在时 au 变 äu；完成时用 sein）",
+      "oben": "上面；楼上",
+      "unten": "下面；楼下",
+      "draußen": "外面",
+      "das Schild": "牌子（复数 -er）",
+      "stehen": "站着；（竖着）放着",
+      "der Fuß": "脚（复数 -e，元音变音）",
+      "müde": "累的，困的",
+      "sagen": "说",
+      "nehmen": "拿；乘坐；点（现在时 e 变 i）",
+      "neu": "新的",
+      "schwer": "难的；重的",
+      "nur": "只，仅仅",
+      "und": "和",
+      "aber": "但是",
+      "in": "在……里（+D/+A）",
+      "an": "在……旁；在……（日子）（+D/+A）",
+      "vor": "在……前（+D/+A）",
+      "nach": "去（城市、国家）；在……之后（+D）",
+      "zu": "去，到（+D）",
+      "um": "（钟点）在；围绕（+A）"
+    },
+    "text": [
+      [
+        {
+          "en": "Tom und Lisa mieten eine neue Wohnung.",
+          "zh": "汤姆和丽莎租了一套新房子。"
+        },
+        {
+          "en": "Sie hat drei Zimmer, eine Küche und einen Balkon.",
+          "zh": "房子有三个房间、一个厨房和一个阳台。"
+        },
+        {
+          "en": "Die Wohnung ist im vierten Stock, und heute ziehen sie um.",
+          "zh": "房子在五楼，他们今天搬家。"
+        },
+        {
+          "en": "Um zehn Uhr kommen ihre Freunde. Der Tisch und das Bett sind schwer.",
+          "zh": "十点朋友们来了，桌子和床都很重。"
+        },
+        {
+          "en": "\"Wir nehmen den Aufzug\", sagt Tom.",
+          "zh": "“我们坐电梯吧。”汤姆说。"
+        }
+      ],
+      [
+        {
+          "en": "Aber an der Tür steht ein Schild: \"Heute kaputt\".",
+          "zh": "可门上有块牌子：“今天坏了。”"
+        },
+        {
+          "en": "\"Oh nein! Dann nehmen wir die Treppe.\"",
+          "zh": "“哎呀！那我们走楼梯。”"
+        },
+        {
+          "en": "Sie gehen zehnmal nach oben und wieder nach unten.",
+          "zh": "他们上上下下走了十趟。"
+        },
+        {
+          "en": "Am Nachmittag stehen alle Möbel in der Wohnung.",
+          "zh": "到了下午，家具全都搬进屋里了。"
+        },
+        {
+          "en": "Nur der Kühlschrank ist noch draußen vor dem Haus.",
+          "zh": "只有冰箱还在外面，放在房子前面。"
+        }
+      ],
+      [
+        {
+          "en": "Da kommt der Vermieter. \"Warum laufen Sie zu Fuß?\"",
+          "zh": "这时房东来了：“你们怎么走楼梯？”"
+        },
+        {
+          "en": "\"Der Aufzug ist kaputt\", sagt Lisa müde.",
+          "zh": "“电梯坏了。”丽莎疲惫地说。"
+        },
+        {
+          "en": "\"Nein, nein. Das Schild ist alt. Ich habe es nur vergessen!\"",
+          "zh": "“没有没有，那块牌子是旧的，我只是忘了拿掉！”"
+        }
+      ]
+    ],
+    "forms": {
+      "und": "und",
+      "mieten": "mieten",
+      "neue": "neu",
+      "wohnung": "die Wohnung",
+      "drei": "drei",
+      "zimmer": "das Zimmer",
+      "küche": "die Küche",
+      "balkon": "der Balkon",
+      "ist": "sein",
+      "im": "in",
+      "stock": "der Stock",
+      "heute": "heute",
+      "ziehen": "umziehen",
+      "um": "um",
+      "zehn": "zehn",
+      "uhr": "die Uhr",
+      "kommen": "kommen",
+      "ihre": "ihr",
+      "freunde": "der Freund",
+      "tisch": "der Tisch",
+      "bett": "das Bett",
+      "sind": "sein",
+      "schwer": "schwer",
+      "wir": "wir",
+      "nehmen": "nehmen",
+      "aufzug": "der Aufzug",
+      "sagt": "sagen",
+      "aber": "aber",
+      "an": "an",
+      "steht": "stehen",
+      "schild": "das Schild",
+      "kaputt": "kaputt",
+      "nein": "nein",
+      "dann": "dann",
+      "treppe": "die Treppe",
+      "gehen": "gehen",
+      "nach": "nach",
+      "oben": "oben",
+      "unten": "unten",
+      "am": "an",
+      "nachmittag": "der Nachmittag",
+      "stehen": "stehen",
+      "alle": "alle",
+      "möbel": "die Möbel",
+      "in": "in",
+      "nur": "nur",
+      "kühlschrank": "der Kühlschrank",
+      "noch": "noch",
+      "draußen": "draußen",
+      "vor": "vor",
+      "haus": "das Haus",
+      "kommt": "kommen",
+      "vermieter": "der Vermieter",
+      "warum": "warum",
+      "laufen": "laufen",
+      "zu": "zu",
+      "fuß": "der Fuß",
+      "müde": "müde",
+      "alt": "alt",
+      "ich": "ich",
+      "es": "es"
+    }
+  },
+  {
+    "id": "de-im-falschen-zug",
+    "language": "de",
+    "dict": "goethe-a1",
+    "from": "fahren",
+    "to": "daneben",
+    "title": "Im falschen Zug",
+    "titleZh": "坐错了车",
+    "words": {
+      "kommen": "来；来自（完成时用 sein）",
+      "wohnen": "居住",
+      "wo": "在哪里",
+      "sein": "是（不规则）；他的，它的",
+      "ich": "我",
+      "du": "你（熟人之间）",
+      "Sie": "您；你们（尊称）",
+      "die Frau": "女士；女人；妻子（复数 -en）",
+      "nein": "不，不是",
+      "der Geburtstag": "生日（复数 -e）",
+      "die Tochter": "女儿（复数只有元音变音）",
+      "sie": "她；他们；它",
+      "ihr": "你们；她的，他们的；她（第三格）；您的（首字母大写）",
+      "mich": "我（第四格）",
+      "dich": "你（第四格）",
+      "wann": "什么时候",
+      "warum": "为什么",
+      "fragen": "问",
+      "zwei": "二",
+      "fünf": "五",
+      "sieben": "七",
+      "neun": "九",
+      "zwanzig": "二十",
+      "die Uhr": "钟，表；（钟点）点（复数 -en）",
+      "die Stunde": "小时；课时（复数 -n）",
+      "die Minute": "分钟（复数 -n）",
+      "heute": "今天",
+      "dann": "然后",
+      "später": "以后，过一会儿",
+      "fahren": "（乘车）去；开车（现在时 a 变 ä；完成时用 sein）",
+      "abfahren": "出发，开走（现在时 a 变 ä；可分；完成时用 sein）",
+      "der Bahnhof": "火车站（复数 -e，元音变音）",
+      "der Zug": "火车（复数 -e，元音变音）",
+      "das Gleis": "轨道，站台（复数 -e）",
+      "halten": "停；拿着（现在时 a 变 ä）",
+      "einsteigen": "上车（可分；完成时用 sein）",
+      "aussteigen": "下车（可分；完成时用 sein）",
+      "der Anschluss": "换乘的车；连接（复数 -e，元音变音）",
+      "der Koffer": "箱子（复数同形）",
+      "laufen": "跑；走（现在时 au 变 äu；完成时用 sein）",
+      "abholen": "接（人）；取（东西）（可分）",
+      "dort": "那里",
+      "rechts": "右边",
+      "hinten": "后面",
+      "der Platz": "座位；地方；广场（复数 -e，元音变音）",
+      "stehen": "站着；（竖着）放着",
+      "sitzen": "坐着",
+      "der Student": "大学生（复数 -en；女性 -in）",
+      "anrufen": "打电话给（可分）",
+      "besuchen": "拜访；参观",
+      "haben": "有（不规则）",
+      "wollen": "想要（不规则）",
+      "finden": "找到；觉得",
+      "warten": "等",
+      "schnell": "快的",
+      "schwer": "难的；重的",
+      "auch": "也",
+      "und": "和",
+      "aber": "但是",
+      "in": "在……里（+D/+A）",
+      "an": "在……旁；在……（日子）（+D/+A）",
+      "vor": "在……前（+D/+A）",
+      "nach": "去（城市、国家）；在……之后（+D）",
+      "zu": "去，到（+D）",
+      "um": "（钟点）在；围绕（+A）",
+      "dieser": "这个"
+    },
+    "text": [
+      [
+        {
+          "en": "Frau Berger wohnt in Köln. Heute fährt sie zu ihrer Tochter nach Hamburg.",
+          "zh": "贝格尔女士住在科隆，今天她去汉堡看女儿。"
+        },
+        {
+          "en": "Der Zug fährt um neun Uhr ab, aber sie ist erst um fünf vor neun am Bahnhof.",
+          "zh": "火车九点开，可她八点五十五才到火车站。"
+        },
+        {
+          "en": "\"Wo ist Gleis sieben?\", fragt sie. \"Dort hinten rechts!\"",
+          "zh": "“七号站台在哪里？”她问。“在后面右边！”"
+        },
+        {
+          "en": "Sie läuft schnell und steigt ein.",
+          "zh": "她赶紧跑过去，上了车。"
+        }
+      ],
+      [
+        {
+          "en": "Ihr Koffer ist schwer, aber sie findet einen Platz.",
+          "zh": "她的箱子很重，不过她找到了一个座位。"
+        },
+        {
+          "en": "Neben ihr sitzt ein Student. \"Fahren Sie auch nach Hamburg?\", fragt sie.",
+          "zh": "她旁边坐着一个大学生。“您也去汉堡吗？”她问。"
+        },
+        {
+          "en": "\"Hamburg? Dieser Zug fährt nach München!\"",
+          "zh": "“汉堡？这趟车是去慕尼黑的！”"
+        },
+        {
+          "en": "\"Oh nein! Wann hält der Zug?\"",
+          "zh": "“哎呀！车什么时候停？”"
+        }
+      ],
+      [
+        {
+          "en": "\"In zwanzig Minuten. Dort haben Sie Anschluss nach Hamburg.\"",
+          "zh": "“二十分钟后。您可以在那里换乘去汉堡的车。”"
+        },
+        {
+          "en": "Frau Berger steigt aus und wartet. Dann ruft sie ihre Tochter an.",
+          "zh": "贝格尔女士下了车，等着换乘，然后给女儿打电话。"
+        },
+        {
+          "en": "\"Ich komme zwei Stunden später. Holst du mich ab?\"",
+          "zh": "“我晚两个小时到，你来接我吗？”"
+        },
+        {
+          "en": "\"Mama, wo bist du?\", fragt die Tochter. \"Ich stehe in Köln am Bahnhof!\"",
+          "zh": "“妈妈，你在哪里？”女儿问，“我在科隆火车站！”"
+        }
+      ],
+      [
+        {
+          "en": "\"In Köln? Warum?\"",
+          "zh": "“在科隆？为什么？”"
+        },
+        {
+          "en": "\"Heute hast du doch Geburtstag. Ich wollte dich besuchen!\"",
+          "zh": "“今天是你生日啊，我想来看你！”"
+        }
+      ]
+    ],
+    "forms": {
+      "frau": "die Frau",
+      "wohnt": "wohnen",
+      "in": "in",
+      "heute": "heute",
+      "zu": "zu",
+      "ihrer": "ihr",
+      "tochter": "die Tochter",
+      "nach": "nach",
+      "zug": "der Zug",
+      "um": "um",
+      "neun": "neun",
+      "uhr": "die Uhr",
+      "aber": "aber",
+      "ist": "sein",
+      "fünf": "fünf",
+      "vor": "vor",
+      "am": "an",
+      "bahnhof": "der Bahnhof",
+      "wo": "wo",
+      "gleis": "das Gleis",
+      "sieben": "sieben",
+      "fragt": "fragen",
+      "dort": "dort",
+      "hinten": "hinten",
+      "rechts": "rechts",
+      "läuft": "laufen",
+      "schnell": "schnell",
+      "und": "und",
+      "ihr": "ihr",
+      "koffer": "der Koffer",
+      "schwer": "schwer",
+      "findet": "finden",
+      "platz": "der Platz",
+      "sitzt": "sitzen",
+      "student": "der Student",
+      "fahren": "fahren",
+      "auch": "auch",
+      "dieser": "dieser",
+      "nein": "nein",
+      "wann": "wann",
+      "hält": "halten",
+      "zwanzig": "zwanzig",
+      "minuten": "die Minute",
+      "haben": "haben",
+      "anschluss": "der Anschluss",
+      "wartet": "warten",
+      "dann": "dann",
+      "ruft": "anrufen",
+      "ihre": "ihr",
+      "ich": "ich",
+      "komme": "kommen",
+      "zwei": "zwei",
+      "stunden": "die Stunde",
+      "später": "später",
+      "holst": "abholen",
+      "du": "du",
+      "mich": "mich",
+      "bist": "sein",
+      "stehe": "stehen",
+      "warum": "warum",
+      "hast": "haben",
+      "geburtstag": "der Geburtstag",
+      "wollte": "wollen",
+      "dich": "dich",
+      "besuchen": "besuchen"
+    }
+  },
+  {
+    "id": "de-regen-im-urlaub",
+    "language": "de",
+    "dict": "goethe-a1",
+    "from": "die Mitte",
+    "to": "die Hand",
+    "title": "Regen im Urlaub",
+    "titleZh": "假期下雨",
+    "words": {
+      "die Familie": "家庭，家人（复数 -n）",
+      "der Vater": "父亲（复数只有元音变音）",
+      "die Mutter": "母亲（复数只有元音变音）",
+      "das Kind": "孩子（复数 -er）",
+      "er": "他；它",
+      "sie": "她；他们；它",
+      "es": "它",
+      "wir": "我们",
+      "wann": "什么时候",
+      "fragen": "问",
+      "viel": "许多",
+      "alle": "所有人；所有的",
+      "der Tag": "天；白天（复数 -e）",
+      "der Morgen": "早晨（复数同形）",
+      "der Abend": "晚上（复数 -e）",
+      "jetzt": "现在",
+      "das Wasser": "水（一般不用复数）",
+      "das Bett": "床（复数 -en）",
+      "fahren": "（乘车）去；开车（现在时 a 变 ä；完成时用 sein）",
+      "gehen": "走，去（完成时用 sein）",
+      "laufen": "跑；走（现在时 au 变 äu；完成时用 sein）",
+      "liegen": "躺着；位于；（平着）放着",
+      "sitzen": "坐着",
+      "der Urlaub": "休假，度假（复数 -e）",
+      "das Hotel": "酒店，宾馆（复数 -s）",
+      "das Doppelzimmer": "双人间（复数同形）",
+      "der See": "湖（复数 -n）",
+      "der Blick": "目光；景色，视野（复数 -e）",
+      "die Sonne": "太阳（复数 -n）",
+      "scheinen": "照耀；看起来",
+      "der Regen": "雨（一般不用复数）",
+      "regnen": "下雨",
+      "warm": "暖和的，热的",
+      "kalt": "冷的",
+      "der Grad": "度（气温）（复数同形）",
+      "der Hund": "狗（复数 -e）",
+      "das Fieber": "发烧（一般不用复数）",
+      "müde": "累的，困的",
+      "sagen": "说",
+      "schwimmen": "游泳（完成时用 sein）",
+      "fernsehen": "看电视（现在时 e 变 ie；可分）",
+      "schön": "美的；愉快的",
+      "wunderbar": "极好的",
+      "klein": "小的；矮的",
+      "auch": "也",
+      "nicht": "不，没有",
+      "und": "和",
+      "aber": "但是",
+      "an": "在……旁；在……（日子）（+D/+A）",
+      "nächster": "下一个的；最近的"
+    },
+    "text": [
+      [
+        {
+          "en": "Endlich Urlaub! Familie Koch fährt an einen See.",
+          "zh": "终于放假了！科赫一家去湖边。"
+        },
+        {
+          "en": "Das Hotel ist klein, aber der Blick ist wunderbar.",
+          "zh": "酒店很小，但景色美极了。"
+        },
+        {
+          "en": "Am ersten Tag regnet es. Am zweiten Tag regnet es auch.",
+          "zh": "第一天下雨，第二天也下雨。"
+        },
+        {
+          "en": "Die Kinder sitzen im Doppelzimmer und sehen fern.",
+          "zh": "孩子们坐在双人间里看电视。"
+        },
+        {
+          "en": "\"Wann scheint die Sonne?\", fragt Emma.",
+          "zh": "“什么时候出太阳？”艾玛问。"
+        }
+      ],
+      [
+        {
+          "en": "Am dritten Tag sagt der Vater: \"Wir gehen jetzt schwimmen!\"",
+          "zh": "第三天爸爸说：“我们现在去游泳！”"
+        },
+        {
+          "en": "\"Bei Regen?\", fragt die Mutter. \"Es ist nicht warm.\"",
+          "zh": "“下着雨去？”妈妈问，“天不暖和。”"
+        },
+        {
+          "en": "\"Im Wasser sind wir sowieso nass\", sagt er.",
+          "zh": "“在水里反正都是湿的。”他说。"
+        },
+        {
+          "en": "Alle laufen zum See. Das Wasser ist kalt, aber sie lachen viel.",
+          "zh": "大家跑向湖边。水很冷，但他们笑个不停。"
+        },
+        {
+          "en": "Auch der Hund schwimmt mit.",
+          "zh": "连狗也一起游。"
+        }
+      ],
+      [
+        {
+          "en": "Am Abend ist Emma müde. \"Das war der schönste Tag!\"",
+          "zh": "晚上艾玛累了：“今天是最棒的一天！”"
+        },
+        {
+          "en": "Am nächsten Morgen scheint die Sonne. Es sind dreißig Grad.",
+          "zh": "第二天早上出太阳了，有三十度。"
+        },
+        {
+          "en": "Aber die ganze Familie liegt im Bett und hat Fieber.",
+          "zh": "可是全家人都躺在床上，发着烧。"
+        }
+      ]
+    ],
+    "forms": {
+      "urlaub": "der Urlaub",
+      "familie": "die Familie",
+      "fährt": "fahren",
+      "an": "an",
+      "see": "der See",
+      "hotel": "das Hotel",
+      "klein": "klein",
+      "aber": "aber",
+      "blick": "der Blick",
+      "wunderbar": "wunderbar",
+      "am": "an",
+      "tag": "der Tag",
+      "regnet": "regnen",
+      "es": "es",
+      "auch": "auch",
+      "kinder": "das Kind",
+      "sitzen": "sitzen",
+      "doppelzimmer": "das Doppelzimmer",
+      "und": "und",
+      "sehen": "fernsehen",
+      "wann": "wann",
+      "scheint": "scheinen",
+      "sonne": "die Sonne",
+      "fragt": "fragen",
+      "sagt": "sagen",
+      "vater": "der Vater",
+      "wir": "wir",
+      "gehen": "gehen",
+      "jetzt": "jetzt",
+      "schwimmen": "schwimmen",
+      "regen": "der Regen",
+      "mutter": "die Mutter",
+      "nicht": "nicht",
+      "warm": "warm",
+      "wasser": "das Wasser",
+      "er": "er",
+      "alle": "alle",
+      "laufen": "laufen",
+      "kalt": "kalt",
+      "sie": "sie",
+      "viel": "viel",
+      "hund": "der Hund",
+      "schwimmt": "schwimmen",
+      "abend": "der Abend",
+      "müde": "müde",
+      "schönste": "schön",
+      "nächsten": "nächster",
+      "morgen": "der Morgen",
+      "grad": "der Grad",
+      "liegt": "liegen",
+      "bett": "das Bett",
+      "fieber": "das Fieber"
+    }
+  },
+  {
+    "id": "de-krank-vor-der-pruefung",
+    "language": "de",
+    "dict": "goethe-a1",
+    "from": "der Bauch",
+    "to": "die Information",
+    "title": "Krank vor der Prüfung",
+    "titleZh": "考试前生病了",
+    "words": {
+      "wie": "怎样，如何",
+      "ich": "我",
+      "Sie": "您；你们（尊称）",
+      "bitte": "请；不客气",
+      "nein": "不，不是",
+      "die Mutter": "母亲（复数只有元音变音）",
+      "er": "他；它",
+      "sie": "她；他们；它",
+      "ihr": "你们；她的，他们的；她（第三格）；您的（首字母大写）",
+      "was": "什么",
+      "drei": "三",
+      "der Nachmittag": "下午（复数 -e）",
+      "die Nacht": "夜里（复数 -e，元音变音）",
+      "die Woche": "星期，周（复数 -n）",
+      "die Stunde": "小时；课时（复数 -n）",
+      "heute": "今天",
+      "dann": "然后",
+      "lange": "很久",
+      "das Bett": "床（复数 -en）",
+      "leise": "小声的，轻的",
+      "gehen": "走，去（完成时用 sein）",
+      "liegen": "躺着；位于；（平着）放着",
+      "der Kopf": "头（复数 -e，元音变音）",
+      "der Mund": "嘴（复数 -er，元音变音）",
+      "der Bauch": "肚子（复数 -e，元音变音）",
+      "krank": "生病的",
+      "das Fieber": "发烧（一般不用复数）",
+      "wehtun": "疼（可分；+D）",
+      "der Arzt": "医生（复数 -e，元音变音；女性 -in，元音变音）",
+      "die Praxis": "诊所（复数 -is 变 -en）",
+      "schlafen": "睡觉（现在时 a 变 ä）",
+      "müde": "累的，困的",
+      "der Lehrer": "老师（复数同形；女性 -in）",
+      "der Kurs": "课程，班（复数 -e）",
+      "lernen": "学习",
+      "die Prüfung": "考试（复数 -en）",
+      "verstehen": "理解，听懂",
+      "das Wort": "单词，词（复数 -er，元音变音）",
+      "der Satz": "句子（复数 -e，元音变音）",
+      "das Buch": "书（复数 -er，元音变音）",
+      "sprechen": "说话，讲（现在时 e 变 i）",
+      "sagen": "说",
+      "machen": "做",
+      "anrufen": "打电话给（可分）",
+      "telefonieren": "打电话，通电话",
+      "haben": "有（不规则）",
+      "sehr": "很，非常",
+      "nicht": "不，没有",
+      "nur": "只，仅仅",
+      "und": "和",
+      "aber": "但是",
+      "in": "在……里（+D/+A）",
+      "an": "在……旁；在……（日子）（+D/+A）",
+      "mit": "和……一起；用（+D）",
+      "zu": "去，到（+D）",
+      "nächster": "下一个的；最近的"
+    },
+    "text": [
+      [
+        {
+          "en": "Nina denkt, heute ist Prüfung. Aber sie ist nicht im Kurs.",
+          "zh": "尼娜以为今天考试，可她没去上课。"
+        },
+        {
+          "en": "Sie liegt im Bett. Der Kopf und der Bauch tun ihr weh.",
+          "zh": "她躺在床上，头疼，肚子也疼。"
+        },
+        {
+          "en": "\"Ich bin krank\", sagt sie zu ihrer Mutter.",
+          "zh": "“我病了。”她对妈妈说。"
+        },
+        {
+          "en": "Die Mutter ruft den Arzt an und geht mit ihr in die Praxis.",
+          "zh": "妈妈给医生打了电话，带她去诊所。"
+        },
+        {
+          "en": "\"Machen Sie bitte den Mund auf\", sagt der Arzt.",
+          "zh": "“请张开嘴。”医生说。"
+        }
+      ],
+      [
+        {
+          "en": "\"Haben Sie Fieber?\" - \"Nein\", sagt Nina leise.",
+          "zh": "“您发烧吗？”“没有。”尼娜小声说。"
+        },
+        {
+          "en": "\"Wie lange schlafen Sie?\" - \"Heute Nacht nur drei Stunden.\"",
+          "zh": "“您睡多久？”“昨晚只睡了三个小时。”"
+        },
+        {
+          "en": "\"Und was machen Sie in der Nacht?\"",
+          "zh": "“那您夜里在做什么？”"
+        },
+        {
+          "en": "\"Ich lerne deutsche Wörter. Ich verstehe die Sätze im Buch nicht!\"",
+          "zh": "“我在背德语单词，书里的句子我看不懂！”"
+        },
+        {
+          "en": "Der Arzt lacht. \"Sie sind nicht krank. Sie sind nur sehr müde.\"",
+          "zh": "医生笑了：“您没病，只是太累了。”"
+        }
+      ],
+      [
+        {
+          "en": "\"Gehen Sie nach Hause und schlafen Sie. Dann sprechen Sie mit Ihrem Lehrer.\"",
+          "zh": "“回家好好睡一觉，然后和您的老师谈谈。”"
+        },
+        {
+          "en": "Am Nachmittag telefoniert Nina mit ihrem Lehrer.",
+          "zh": "下午尼娜和老师通了电话。"
+        },
+        {
+          "en": "\"Die Prüfung?\", sagt er. \"Die ist doch erst nächste Woche!\"",
+          "zh": "“考试？”他说，“下周才考呢！”"
+        }
+      ]
+    ],
+    "forms": {
+      "heute": "heute",
+      "prüfung": "die Prüfung",
+      "aber": "aber",
+      "nicht": "nicht",
+      "im": "in",
+      "kurs": "der Kurs",
+      "liegt": "liegen",
+      "bett": "das Bett",
+      "kopf": "der Kopf",
+      "und": "und",
+      "bauch": "der Bauch",
+      "tun": "wehtun",
+      "ihr": "ihr",
+      "ich": "ich",
+      "krank": "krank",
+      "sagt": "sagen",
+      "zu": "zu",
+      "ihrer": "ihr",
+      "mutter": "die Mutter",
+      "ruft": "anrufen",
+      "arzt": "der Arzt",
+      "geht": "gehen",
+      "mit": "mit",
+      "in": "in",
+      "praxis": "die Praxis",
+      "bitte": "bitte",
+      "mund": "der Mund",
+      "haben": "haben",
+      "fieber": "das Fieber",
+      "nein": "nein",
+      "leise": "leise",
+      "wie": "wie",
+      "lange": "lange",
+      "schlafen": "schlafen",
+      "nacht": "die Nacht",
+      "nur": "nur",
+      "drei": "drei",
+      "stunden": "die Stunde",
+      "was": "was",
+      "lerne": "lernen",
+      "wörter": "das Wort",
+      "verstehe": "verstehen",
+      "sätze": "der Satz",
+      "buch": "das Buch",
+      "sehr": "sehr",
+      "müde": "müde",
+      "gehen": "gehen",
+      "dann": "dann",
+      "sprechen": "sprechen",
+      "ihrem": "ihr",
+      "lehrer": "der Lehrer",
+      "am": "an",
+      "nachmittag": "der Nachmittag",
+      "telefoniert": "telefonieren",
+      "er": "er",
+      "nächste": "nächster",
+      "woche": "die Woche"
+    }
+  },
+  {
+    "id": "de-die-party",
+    "language": "de",
+    "dict": "goethe-a1",
+    "from": "die Auskunft",
+    "to": "oder",
+    "title": "Die Party",
+    "titleZh": "派对",
+    "words": {
+      "hallo": "你好",
+      "heißen": "叫做，名叫",
+      "kommen": "来；来自（完成时用 sein）",
+      "sein": "是（不规则）；他的，它的",
+      "ich": "我",
+      "du": "你（熟人之间）",
+      "Sie": "您；你们（尊称）",
+      "bitte": "请；不客气",
+      "nein": "不，不是",
+      "der Geburtstag": "生日（复数 -e）",
+      "der Freund": "朋友；男朋友（复数 -e；女性 -in）",
+      "er": "他；它",
+      "mein": "我的",
+      "dein": "你的",
+      "welcher": "哪一个",
+      "warum": "为什么",
+      "acht": "八",
+      "neun": "九",
+      "zehn": "十",
+      "kein": "没有，不是（一个）",
+      "alle": "所有人；所有的",
+      "der Samstag": "星期六（复数 -e）",
+      "die Uhr": "钟，表；（钟点）点（复数 -en）",
+      "die Minute": "分钟（复数 -n）",
+      "jetzt": "现在",
+      "immer": "总是",
+      "noch": "还，仍然",
+      "der Salat": "沙拉；生菜（复数 -e）",
+      "das Getränk": "饮料（复数 -e）",
+      "kaufen": "买",
+      "bekommen": "得到，收到",
+      "die Wohnung": "住房，公寓（复数 -en）",
+      "hier": "这里",
+      "da": "那里；在",
+      "schreiben": "写",
+      "sagen": "说",
+      "machen": "做",
+      "fertig": "完成的；准备好的",
+      "das Handy": "手机（复数 -s）",
+      "anrufen": "打电话给（可分）",
+      "telefonieren": "打电话，通电话",
+      "schicken": "寄，发送",
+      "die E-Mail": "电子邮件（复数 -s）",
+      "der Computer": "电脑（复数同形）",
+      "die Musik": "音乐（一般不用复数）",
+      "das Lied": "歌（复数 -er）",
+      "tanzen": "跳舞",
+      "die Party": "聚会，派对（复数 -s）",
+      "feiern": "庆祝",
+      "einladen": "邀请（现在时 a 变 ä；可分）",
+      "nehmen": "拿；乘坐；点（现在时 e 变 i）",
+      "suchen": "找",
+      "sehen": "看见，看（现在时 e 变 ie）",
+      "warten": "等",
+      "gut": "好的",
+      "schnell": "快的",
+      "allein": "独自的",
+      "auch": "也",
+      "nicht": "不，没有",
+      "das Problem": "问题，难题（复数 -e）",
+      "und": "和",
+      "aber": "但是",
+      "an": "在……旁；在……（日子）（+D/+A）",
+      "mit": "和……一起；用（+D）",
+      "für": "为了，给（+A）",
+      "um": "（钟点）在；围绕（+A）"
+    },
+    "text": [
+      [
+        {
+          "en": "Am Samstag feiert Tim seinen Geburtstag.",
+          "zh": "星期六蒂姆过生日。"
+        },
+        {
+          "en": "Er möchte viele Freunde einladen und schreibt eine E-Mail.",
+          "zh": "他想请很多朋友，就写了一封邮件。"
+        },
+        {
+          "en": "\"Hallo! Ich mache am Samstag eine Party. Kommt bitte alle um acht!\"",
+          "zh": "“大家好！我星期六办派对，请大家八点来！”"
+        },
+        {
+          "en": "Tim kauft Getränke, macht Salat und sucht gute Musik.",
+          "zh": "蒂姆买了饮料，做了沙拉，还找了好听的音乐。"
+        }
+      ],
+      [
+        {
+          "en": "Um acht Uhr ist alles fertig, aber niemand kommt.",
+          "zh": "八点，一切都准备好了，可是没人来。"
+        },
+        {
+          "en": "Um neun ist Tim immer noch allein.",
+          "zh": "到了九点，蒂姆还是一个人。"
+        },
+        {
+          "en": "Er nimmt sein Handy und ruft eine Freundin an. Sie heißt Sara.",
+          "zh": "他拿起手机，打给一个朋友，她叫萨拉。"
+        },
+        {
+          "en": "\"Warum bist du nicht hier? Hast du meine E-Mail nicht bekommen?\"",
+          "zh": "“你怎么没来？没收到我的邮件吗？”"
+        }
+      ],
+      [
+        {
+          "en": "\"Nein. Welche E-Mail?\"",
+          "zh": "“没有啊，什么邮件？”"
+        },
+        {
+          "en": "Tim sieht im Computer nach. Er hat die E-Mail nicht geschickt!",
+          "zh": "蒂姆去电脑上一看，邮件根本没发出去！"
+        },
+        {
+          "en": "\"Das ist kein Problem\", sagt Sara. \"Warte zehn Minuten.\"",
+          "zh": "“没关系，”萨拉说，“你等十分钟。”"
+        },
+        {
+          "en": "Sie telefoniert schnell mit allen Freunden.",
+          "zh": "她赶快给所有朋友打了电话。"
+        }
+      ],
+      [
+        {
+          "en": "Um zehn Uhr ist die Wohnung voll. Alle tanzen und singen ein Lied für Tim.",
+          "zh": "十点，屋子里挤满了人，大家跳着舞，给蒂姆唱歌。"
+        },
+        {
+          "en": "\"Übrigens\", sagt Sara, \"deine E-Mail ist jetzt auch da.\"",
+          "zh": "“对了，”萨拉说，“你的邮件我现在也收到了。”"
+        }
+      ]
+    ],
+    "forms": {
+      "am": "an",
+      "samstag": "der Samstag",
+      "feiert": "feiern",
+      "seinen": "sein",
+      "geburtstag": "der Geburtstag",
+      "er": "er",
+      "freunde": "der Freund",
+      "einladen": "einladen",
+      "und": "und",
+      "schreibt": "schreiben",
+      "e-mail": "die E-Mail",
+      "hallo": "hallo",
+      "ich": "ich",
+      "mache": "machen",
+      "party": "die Party",
+      "kommt": "kommen",
+      "bitte": "bitte",
+      "alle": "alle",
+      "um": "um",
+      "acht": "acht",
+      "kauft": "kaufen",
+      "getränke": "das Getränk",
+      "macht": "machen",
+      "salat": "der Salat",
+      "sucht": "suchen",
+      "gute": "gut",
+      "musik": "die Musik",
+      "uhr": "die Uhr",
+      "ist": "sein",
+      "fertig": "fertig",
+      "aber": "aber",
+      "neun": "neun",
+      "immer": "immer",
+      "noch": "noch",
+      "allein": "allein",
+      "nimmt": "nehmen",
+      "sein": "sein",
+      "handy": "das Handy",
+      "ruft": "anrufen",
+      "sie": "Sie",
+      "heißt": "heißen",
+      "warum": "warum",
+      "bist": "sein",
+      "du": "du",
+      "nicht": "nicht",
+      "hier": "hier",
+      "meine": "mein",
+      "bekommen": "bekommen",
+      "nein": "nein",
+      "welche": "welcher",
+      "sieht": "sehen",
+      "computer": "der Computer",
+      "geschickt": "schicken",
+      "kein": "kein",
+      "problem": "das Problem",
+      "sagt": "sagen",
+      "warte": "warten",
+      "zehn": "zehn",
+      "minuten": "die Minute",
+      "telefoniert": "telefonieren",
+      "schnell": "schnell",
+      "mit": "mit",
+      "freunden": "der Freund",
+      "wohnung": "die Wohnung",
+      "tanzen": "tanzen",
+      "lied": "das Lied",
+      "für": "für",
+      "deine": "dein",
+      "jetzt": "jetzt",
+      "auch": "auch",
+      "da": "da"
+    }
+  }
+]
