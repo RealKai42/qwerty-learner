@@ -1,6 +1,6 @@
 import { useSentenceText } from '../hooks/useSentenceText'
+import type { NamedWord } from '../hooks/useWordInfo'
 import { useWordInfo } from '../hooks/useWordInfo'
-import type { WordSchedule } from '@/utils/review/schedule'
 import type { FocusEvent, PointerEvent, ReactNode } from 'react'
 import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
@@ -9,7 +9,7 @@ export type Tip = {
   title: string
   detail?: string
   /** Shows the translation of the word below its name, and how it is written before it. */
-  word?: WordSchedule
+  word?: NamedWord
   /** Shows the example sentence of the word in place of the title. */
   sentence?: { word: string; dict: string }
 }

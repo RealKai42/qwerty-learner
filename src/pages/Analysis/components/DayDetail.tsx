@@ -1,10 +1,12 @@
 import { formatDay } from '../format'
 import { useWrittenWords } from '../hooks/useWordInfo'
 import type { DayStats } from '../stats/collect'
+import { useShowTip } from './HoverTips'
 import { describeDay } from './describeDay'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { getChapterName } from '@/utils'
+import type { PointerEvent } from 'react'
 import { useTranslation } from 'react-i18next'
 
 const MAX_WORDS = 8
@@ -14,6 +16,7 @@ type DayDetailProps = { day: number; today: number; stats?: DayStats; articleNam
 
 export default function DayDetail({ day, today, stats, articleNames }: DayDetailProps) {
   const { t } = useTranslation()
+  const showTip = useShowTip()
   const minutes = stats ? Math.round(stats.seconds / 60) : 0
 
   const practices = Array.from(stats?.chapters ?? []).flatMap(([dictId, chapters]) => {
@@ -51,11 +54,15 @@ export default function DayDetail({ day, today, stats, articleNames }: DayDetail
               <ul className="mt-1 flex flex-wrap gap-1">
                 {shownMistakes.map((mistake) => {
                   const { text, lang } = getWritten(mistake)
+                  const show = (event: PointerEvent) =>
+                    showTip(event, { title: mistake.word, word: mistake, detail: t('analysis.mistakes.tip', { total: mistake.count }) })
                   return (
                     <li
                       key={`${mistake.dict} ${mistake.word}`}
                       lang={lang}
-                      className="max-w-full truncate rounded-sm bg-segment px-1.5 text-[13px] leading-6"
+                      onPointerMove={show}
+                      onPointerUp={show}
+                      className="max-w-full cursor-default truncate rounded-sm bg-segment px-1.5 text-[13px] leading-6"
                     >
                       {text}
                     </li>

@@ -1,7 +1,6 @@
 import { CUSTOM_URL, toLookupUrl } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { Word } from '@/typings'
-import type { WordSchedule } from '@/utils/review/schedule'
 import { wordListFetcher } from '@/utils/wordListFetcher'
 import { findByName, getPlainWord, getTextLang, hasOwnWriting } from '@/utils/writtenWord'
 import { useEffect, useState } from 'react'
@@ -46,19 +45,22 @@ function getInfo(words: Map<string, Word[]>, dict: string, name: string): WordIn
   return { translation: found.trans.join('；'), ...(written !== name && { written, lang: getTextLang(language) }) }
 }
 
+export type NamedWord = { word: string; dict?: string }
+
 /** The translation of a word and how it is written, once its dictionary is there. */
-export function useWordInfo(word?: WordSchedule): WordInfo | undefined {
-  const [state, setState] = useState<{ word: WordSchedule; info?: WordInfo }>()
+export function useWordInfo(word?: NamedWord): WordInfo | undefined {
+  const [state, setState] = useState<{ word: NamedWord; info?: WordInfo }>()
 
   useEffect(() => {
-    const url = word && idDictionaryMap[word.dict]?.url
-    if (!url) return
+    const dict = word?.dict
+    const url = dict && idDictionaryMap[dict]?.url
+    if (!word || !url) return
     let isStale = false
     const timer = window.setTimeout(
       () => {
         loadWords(url)
           .then((words) => {
-            if (!isStale) setState({ word, info: getInfo(words, word.dict, word.word) })
+            if (!isStale) setState({ word, info: getInfo(words, dict, word.word) })
           })
           .catch(() => undefined)
       },
@@ -72,8 +74,6 @@ export function useWordInfo(word?: WordSchedule): WordInfo | undefined {
 
   return state?.word === word ? state?.info : undefined
 }
-
-type NamedWord = { word: string; dict?: string }
 
 /**
  * Tells how words that are on show at once are written. Only the dictionaries of languages with letters of their own are

@@ -117,7 +117,7 @@ function MistakenWords({ words }: { words: WordSchedule[] }) {
   const startPractice = async () => {
     setIsPreparing(true)
     try {
-      const practiceWords = await loadPracticeWords(words)
+      const practiceWords = await loadPracticeWords(words, { withHomophones: true })
       if (!isOpenRef.current) return
       if (practiceWords.length > 0) start(ERROR_BOOK_ID, practiceWords)
       else showNotice(t('errorBook.nothingToPractice'))

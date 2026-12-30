@@ -1,6 +1,6 @@
 import { addData, wordRecord } from './backup-helpers'
 import { PHONE_OPTIONS, emulatePhone, phoneResults, setBefore, touchKeys, typePhoneWord, waitForResults } from './phone-helpers'
-import { type Page, expect, test, typeMistake } from './setup'
+import { type Page, closeNewDialog, expect, test, typeMistake } from './setup'
 import type { Locator } from '@playwright/test'
 import { readFileSync } from 'node:fs'
 import { read, utils } from 'xlsx'
@@ -168,6 +168,15 @@ test('the error book shows Japanese words as they are written, and all that shar
 
   await page.getByRole('button', { name: '查看 男の子 的详细记录' }).click()
   await expect(page.getByRole('dialog').locator('ruby')).toContainText('男')
+  await closeNewDialog(page)
+
+  // Both of them are practiced.
+  await page.getByRole('button', { name: '开始练习' }).click()
+  await expect(page.getByText('按任意键开始')).toBeVisible()
+  const saved = await page.evaluate(() => localStorage.getItem('wordBookPractice'))
+  expect(JSON.parse(saved ?? '').words.map(({ notation }: { notation: string }) => notation)).toEqual(
+    [BOY, FLOWER, NOSE].map((word) => word.notation),
+  )
 })
 
 test('the statistics show missed Japanese words as they are written, apart from English ones', async ({ page }) => {
@@ -179,6 +188,9 @@ test('the statistics show missed Japanese words as they are written, apart from 
   const day = page.getByRole('status').filter({ hasText: '打错过' }).getByRole('listitem')
   await expect(day).toHaveText(['男の子', '点', 'ten'])
   await expect(day.first()).toHaveAttribute('lang', 'ja')
+  await day.nth(1).hover()
+  await expect(page.getByRole('tooltip')).toContainText('点')
+  await expect(page.getByRole('tooltip')).toContainText('错过')
   const chip = page.getByRole('listitem').filter({ hasText: '男の子' }).last()
   await chip.hover()
   await expect(page.getByRole('tooltip')).toContainText('otokonoko')
