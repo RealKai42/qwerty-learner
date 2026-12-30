@@ -1597,7 +1597,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           },
         ],
       },
-      { name: '考试', items: ['topik-1'] },
+      { name: '考试', items: ['topik-1', 'topik-2'] },
     ],
   },
   {
@@ -1616,6 +1616,7 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['NewGenerationCollegeGerman2', '2'],
             ],
           },
+          'german-gaozhong',
         ],
       },
       { name: '考试', items: ['goethe-a1', 'goethe-a2'] },

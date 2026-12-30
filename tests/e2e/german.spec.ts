@@ -207,14 +207,18 @@ test('a word that the voice is reading becomes quiet when another one is asked f
 test('the lists of words use the voice too, and a missing word is asked for only once', async ({ page }) => {
   await useVoices(page, 'de-DE')
   // What the page asks for, not the requests: after an error, Safari tries the same address with another player by itself.
+  // Nor the calls of load(): the first key lets every player that is still waiting load its address once more.
   await page.addInitScript(() => {
     const asked: string[] = []
     Object.assign(window, { __asked: asked })
-    const { load } = HTMLMediaElement.prototype
-    HTMLMediaElement.prototype.load = function () {
-      if (this.src.includes('youdao')) asked.push(new URL(this.src).searchParams.get('audio') ?? '')
-      load.call(this)
-    }
+    const src = Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype, 'src')!
+    Object.defineProperty(HTMLMediaElement.prototype, 'src', {
+      ...src,
+      set(address: string) {
+        if (address.includes('youdao')) asked.push(new URL(address).searchParams.get('audio') ?? '')
+        src.set!.call(this, address)
+      },
+    })
   })
   await open(page)
   await expect.poll(() => spoken(page)).toEqual(['de-DE grün'])
