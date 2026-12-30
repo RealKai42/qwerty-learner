@@ -52,9 +52,9 @@ const BROWSERS = ['chromium', 'firefox', 'webkit']
 
 /**
  * Only some tests, for a run that somebody starts by hand: one machine for each browser. `tests` are places such as
- * `e2e/phone e2e/gallery.spec.ts:58`. They end up in a command, so nothing else may be in them.
+ * `e2e/phone.spec.ts e2e/gallery.spec.ts:58`; `e2e/phone` is every file that begins like this. They end up in a command, so nothing else may be in them.
  */
-function listChosenJobs({ tests, browsers = '', repeat = '' }) {
+function listChosenJobs({ tests = '', browsers = '', repeat = '' }) {
   const places = tests.split(/\s+/).filter(Boolean)
   const wrong = places.find((place) => !/^e2e\/[a-z0-9-]+(\.spec\.ts(:\d+)?)?$/.test(place))
   if (places.length === 0 || wrong) throw new Error(`Not a test: ${wrong ?? 'nothing'}. Write it as e2e/phone or e2e/phone.spec.ts:58`)
@@ -75,7 +75,8 @@ module.exports = { listJobs, listChosenJobs, ALL, FOR_DICTIONARIES }
 
 if (require.main === module) {
   const { TESTS, BROWSERS: browsers, REPEAT: repeat } = process.env
-  if (TESTS) {
+  // Without tests, the other two are a mistake. It should not run everything.
+  if (TESTS || browsers || repeat) {
     console.log(JSON.stringify(listChosenJobs({ tests: TESTS, browsers, repeat })))
     process.exit()
   }

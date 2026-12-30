@@ -72,6 +72,7 @@ test('a run by hand can have only some tests, on one machine for each browser', 
 test('nothing but tests gets into the command', () => {
   for (const tests of [' ', 'phone', 'e2e/phone; ls', 'e2e/$(ls)', '--retries=9', 'e2e/../unit/x', 'e2e/phone.spec.ts:1`ls`'])
     expect(() => listChosenJobs({ tests }), tests).toThrow(/Not a test/)
+  expect(() => listChosenJobs({ browsers: 'webkit' })).toThrow(/Not a test/)
   expect(() => listChosenJobs({ tests: 'e2e/phone', browsers: 'webkit;ls' })).toThrow(/Not a browser/)
   for (const repeat of ['0', '-1', '1.5', '2;ls', 'x'])
     expect(() => listChosenJobs({ tests: 'e2e/phone', repeat }), repeat).toThrow(/Not a number/)
