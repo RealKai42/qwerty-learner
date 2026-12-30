@@ -8,6 +8,7 @@ import { showNotice } from '@/store/noticeAtom'
 import type { Word } from '@/typings'
 import { cn } from '@/utils/ui'
 import { wordListFetcher } from '@/utils/wordListFetcher'
+import { findByName, hasOwnWriting } from '@/utils/writtenWord'
 import type { FC } from 'react'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -17,7 +18,7 @@ type DropdownProps = {
   renderRecords: groupedWordRecords[]
 }
 
-type ExportRow = { word: string; translation: string; mistakes: number; dictionary: string }
+type ExportRow = { word: string; notation: string; translation: string; mistakes: number; dictionary: string }
 
 const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
   const { t } = useTranslation()
@@ -66,15 +67,18 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
       renderRecords.forEach((item) => {
         const dictInfo = idDictionaryMap[item.dict]
         let translation = ''
+        let notation = ''
 
         if (dictInfo?.url && dictDataMap.has(dictInfo.url)) {
           const wordList = dictDataMap.get(dictInfo.url) || []
-          const word = wordList.find((w) => w.name === item.word)
-          translation = word ? word.trans.join('；') : ''
+          const found = findByName(wordList, item.word)
+          translation = found?.trans.join('；') ?? ''
+          if (hasOwnWriting(dictInfo.language)) notation = found?.notation ?? ''
         }
 
         ExportData.push({
           word: item.word,
+          notation,
           translation,
           mistakes: item.wrongCount,
           dictionary: dictInfo ? getDictionaryName(dictInfo) : item.dict,
@@ -88,10 +92,12 @@ const DropdownExport: FC<DropdownProps> = ({ renderRecords }) => {
         const content = ExportData.map((item) => `${item.word}: ${item.translation}`).join('\n')
         blob = new Blob([content], { type: 'text/plain' })
       } else {
+        const hasNotations = ExportData.some(({ notation }) => notation)
         const { utils, write } = await import('xlsx')
         const worksheet = utils.json_to_sheet(
           ExportData.map((row) => ({
             [t('word.word')]: row.word,
+            ...(hasNotations && { [t('wordBook.column.notation')]: row.notation }),
             [t('word.translation')]: row.translation,
             [t('word.mistakes')]: row.mistakes,
             [t('word.dictionary')]: row.dictionary,

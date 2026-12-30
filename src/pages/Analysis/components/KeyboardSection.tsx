@@ -1,4 +1,5 @@
 import { formatNumber, formatPercent, formatSeconds } from '../format'
+import { useWrittenWords } from '../hooks/useWordInfo'
 import type { Stats } from '../stats/collect'
 import type { KeyStat } from '../stats/summarize'
 import { getFingerStats, getKeyStats, getMistakenWords, getMixUps, getWorst, hasKeyboardStats } from '../stats/summarize'
@@ -109,13 +110,14 @@ function MistakenWords({ words }: { words: WordSchedule[] }) {
   const { t } = useTranslation()
   const showTip = useShowTip()
   const { start } = useListPractice()
+  const getWritten = useWrittenWords(words)
   const [isPreparing, setIsPreparing] = useState(false)
   const isOpenRef = useIsOpenRef()
 
   const startPractice = async () => {
     setIsPreparing(true)
     try {
-      const practiceWords = await loadPracticeWords(words)
+      const practiceWords = await loadPracticeWords(words, { withHomophones: true })
       if (!isOpenRef.current) return
       if (practiceWords.length > 0) start(ERROR_BOOK_ID, practiceWords)
       else showNotice(t('errorBook.nothingToPractice'))
@@ -134,14 +136,16 @@ function MistakenWords({ words }: { words: WordSchedule[] }) {
           {words.map((word) => {
             const show = (event: PointerEvent) =>
               showTip(event, { title: word.word, word, detail: t('analysis.mistakes.tip', { total: word.mistakeCount }) })
+            const { text, lang } = getWritten(word)
             return (
               <li
                 key={word.word}
+                lang={lang}
                 onPointerMove={show}
                 onPointerUp={show}
                 className="max-w-full cursor-default truncate rounded-lg bg-brand-soft px-3 py-1.5 text-base text-foreground"
               >
-                {word.word}
+                {text}
               </li>
             )
           })}

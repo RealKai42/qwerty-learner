@@ -7,6 +7,8 @@ import { memo, useLayoutEffect, useRef } from 'react'
 const MAX_SIZE = 46
 /** Smaller than this, the word takes a second line instead. */
 const MIN_SINGLE_LINE_SIZE = 26
+/** Two words of the dictionaries have more than 30 letters without a space, and would stick out of a small phone. */
+const MIN_SIZE = 10
 /** Sentences longer than this stay within a few lines. */
 const LONG_TEXT_LENGTH = 40
 /** The width of a letter with its gap, for a font size of 1. */
@@ -14,17 +16,22 @@ const LETTER_WIDTH = 0.66
 const SIDE = 14
 
 /** One line has the same height for every word, so that nothing below it moves. */
-function toSize(text: string, width: number, scale: number): { fontSize: number; lineHeight: string | number } {
+function toSize(text: string, width: number, scale: number, isOneLine: boolean): { fontSize: number; lineHeight: string | number } {
   const room = width - SIDE * 2
   const toFit = (length: number) => room / (length * LETTER_WIDTH)
   const single = toFit(text.length)
-  if (single >= MIN_SINGLE_LINE_SIZE) return { fontSize: Math.min(MAX_SIZE * scale, single), lineHeight: `${MAX_SIZE * scale * 1.25}px` }
+  if (isOneLine || single >= MIN_SINGLE_LINE_SIZE)
+    return { fontSize: Math.min(MAX_SIZE * scale, Math.max(MIN_SIZE, single)), lineHeight: `${MAX_SIZE * scale * 1.25}px` }
   const longest = Math.max(...text.split(' ').map((part) => part.length))
-  return { fontSize: Math.min((text.length > LONG_TEXT_LENGTH ? 22 : 30) * scale, Math.max(18, toFit(longest))), lineHeight: 1.25 }
+  return { fontSize: Math.min((text.length > LONG_TEXT_LENGTH ? 22 : 30) * scale, Math.max(MIN_SIZE, toFit(longest))), lineHeight: 1.25 }
 }
 
 /** Each part keeps the space that follows it, so that a line breaks between the words. */
 const splitAtSpaces = (text: string) => text.match(/[^ ]* ?/g)?.filter(Boolean) ?? []
+
+/** The line is ten letters wide, whatever the word, and gets longer once there are more. The room at its end says that there can be more. */
+const LINE_LENGTH = 10
+const LINE = { minWidth: `${LINE_LENGTH * LETTER_WIDTH}em`, paddingRight: `${LETTER_WIDTH}em` }
 
 type PhoneWordProps = {
   typing: WordTyping
@@ -33,7 +40,11 @@ type PhoneWordProps = {
   width: number
   /** The size that the user has set, for a usual size of 1. */
   scale: number
+  /** Beside its own writing, there is no room for a second line, and a long phrase is smaller instead. */
+  isOneLine?: boolean
   isPeeking: boolean
+  /** A line takes the place of the letters that are not typed yet. */
+  isLetterCountHidden: boolean
   /** The wrong letter that is on show for a moment. */
   wrong: { at: number; letter: string } | null
   /** Another number every time that the word has to shake. */
@@ -41,7 +52,7 @@ type PhoneWordProps = {
   onPeek: (isPeeking: boolean) => void
 }
 
-function PhoneWord({ typing, width, scale, isPeeking, wrong, shakeCount, onPeek }: PhoneWordProps) {
+function PhoneWord({ typing, width, scale, isOneLine = false, isPeeking, isLetterCountHidden, wrong, shakeCount, onPeek }: PhoneWordProps) {
   const { text, at } = typing
   const ref = useRef<HTMLDivElement>(null)
 
@@ -53,6 +64,8 @@ function PhoneWord({ typing, width, scale, isPeeking, wrong, shakeCount, onPeek 
     )
   }, [shakeCount])
 
+  const isOnLine = isLetterCountHidden && !typing.isShown && !typing.isDone && !isPeeking
+  const drawnText = isOnLine ? text.slice(0, wrong ? wrong.at + 1 : at) : text
   let start = 0
   return (
     <div
@@ -61,14 +74,18 @@ function PhoneWord({ typing, width, scale, isPeeking, wrong, shakeCount, onPeek 
       translate="no"
       data-testid="phone-word"
       data-keep-clear
-      className="mx-3 shrink-0 text-center font-mono text-secondary-foreground"
-      style={toSize(text, width, scale)}
+      className={`shrink-0 font-mono text-secondary-foreground ${isOnLine ? `${isOneLine ? 'mx-3' : 'mx-auto'} w-fit max-w-[calc(100%-1.5rem)] text-left ${style.line}` : 'mx-3 text-center'}`}
+      style={
+        isOnLine
+          ? { ...toSize(`${drawnText}_`.padEnd(LINE_LENGTH, '_'), width, scale, isOneLine), ...LINE }
+          : toSize(text, width, scale, isOneLine)
+      }
       onPointerDown={() => onPeek(true)}
       onPointerUp={() => onPeek(false)}
       onPointerCancel={() => onPeek(false)}
       onPointerLeave={() => onPeek(false)}
     >
-      {splitAtSpaces(text).map((part) => {
+      {splitAtSpaces(drawnText).map((part) => {
         const first = start
         start += part.length
         return (

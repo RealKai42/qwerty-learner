@@ -1,5 +1,5 @@
 import type { DayStats, Stage } from './collect'
-import { GAP_LIMITS, getMonday, getStage, getWeekday } from './collect'
+import { GAP_LIMITS, addDayMistake, getMonday, getStage, getWeekday } from './collect'
 import { GROUP_LENGTH } from '@/pages/Sentence/session'
 import { libraryArticles } from '@/resources/articles'
 import { getChapterTextName, isChapterTextId } from '@/utils/chapterTexts'
@@ -151,7 +151,7 @@ function addTyped(
   const dayStats = getDay(day)
   dayStats.letters += record.correctCount
   dayStats.seconds += record.time / 1000
-  record.mistakes.forEach(({ word, count }) => dayStats.mistakes.set(word, (dayStats.mistakes.get(word) ?? 0) + Math.max(count, 1)))
+  record.mistakes.forEach(({ word, count }) => addDayMistake(dayStats, 'en', { word, count: Math.max(count, 1) }))
   hours[getWeekday(day)][time.getHours()] += record.correctCount
   if (record.mode === 'copy') {
     const monday = getMonday(day)

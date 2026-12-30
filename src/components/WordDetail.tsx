@@ -18,7 +18,7 @@ import { useTranslation } from 'react-i18next'
 type WordDialogProps<T> = {
   /** What to show. The dialog is open as long as there is something. */
   item: T | null | undefined
-  getName: (item: T) => string
+  getName: (item: T) => ReactNode
   /** The name of the dialog for a screen reader. */
   getLabel: (item: T) => string
   onClose: () => void

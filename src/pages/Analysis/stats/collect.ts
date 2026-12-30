@@ -48,7 +48,21 @@ export type DayStats = {
   seconds: number
   /** The chapters of each dictionary. A review has the chapter -1. */
   chapters: Map<string, Set<number>>
-  mistakes: Map<string, number>
+  /** By language and word: some words in romaji are spelled like English ones. */
+  mistakes: Map<string, DayMistake>
+}
+
+export type DayMistake = {
+  word: string
+  count: number
+  /** The dictionary of the word. The words of a sentence have none. */
+  dict?: string
+}
+
+export function addDayMistake({ mistakes }: DayStats, language: LanguageType, { word, count, dict }: DayMistake) {
+  const key = getScheduleKey(language, word)
+  const old = mistakes.get(key)
+  mistakes.set(key, { word, count: (old?.count ?? 0) + count, dict: dict ?? old?.dict })
 }
 
 export type WeekStats = { words: number; seconds: number; correct: number; wrong: number }
@@ -259,7 +273,7 @@ class WordCollector {
     const dayStats = getDay(stats, day)
     dayStats.words.add(word)
     getOrCreate(dayStats.chapters, dict, () => new Set()).add(chapter ?? -1)
-    if (wrongCount > 0) increase(dayStats.mistakes, word, wrongCount)
+    if (wrongCount > 0) addDayMistake(dayStats, idDictionaryMap[dict]?.language ?? 'en', { word, count: wrongCount, dict })
     dayStats.letters += word.length
     stats.hours[getWeekday(day)][time.getHours()] += word.length
     // The times and mistakes belong to the letters that were typed, so to the spelling in the record.

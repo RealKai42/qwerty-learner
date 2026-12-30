@@ -3,6 +3,8 @@ import type { RefObject } from 'react'
 
 /** The heights of a usual word of the dictionaries, in pixels, at the usual size of the text. */
 const WORD = 58
+/** How the word is written, over the letters to type. See `PhoneNotation`. */
+export const NOTATION = 58
 const SOUND = { usual: 44, low: 32 }
 const MEANING = 37
 /** The sentence takes two lines on a phone, and one on a wider page. */
@@ -18,10 +20,11 @@ type UseWordTopOptions = {
   wordScale: number
   textScale: number
   hasExample: boolean
+  hasNotation: boolean
 }
 
 /** The room above the word, with which a usual word and what belongs to it are in the middle. It is the same for all words, so that they do not jump. */
-export function useWordTop({ areaRef, isLow, wordScale, textScale, hasExample }: UseWordTopOptions) {
+export function useWordTop({ areaRef, isLow, wordScale, textScale, hasExample, hasNotation }: UseWordTopOptions) {
   const [{ width, height }, setSize] = useState({ width: 0, height: 0 })
   useLayoutEffect(() => {
     const area = areaRef.current
@@ -33,7 +36,7 @@ export function useWordTop({ areaRef, isLow, wordScale, textScale, hasExample }:
     return () => observer.disconnect()
   }, [areaRef])
 
-  const short = WORD * wordScale + (isLow ? SOUND.low : SOUND.usual) + MEANING * textScale
+  const short = (WORD + (hasNotation ? NOTATION : 0)) * wordScale + (isLow ? SOUND.low : SOUND.usual) + MEANING * textScale
   const full = short + (width >= WIDE ? EXAMPLE.wide : EXAMPLE.narrow) * textScale
   const hasRoom = hasExample && height - full >= MIN_ROOM * 2
   return Math.max(0, Math.round((height - (hasRoom ? full : short)) / 2))
