@@ -1020,6 +1020,10 @@ test.describe('what is saved', () => {
     await openArticle(page)
     await type(page, FOX.slice(2))
     await expect(results(page)).toContainText(/8句/)
+    // A moment later, the page reads the records to choose whether to ask for a donation. That fails without a trace.
+    await page.waitForTimeout(1500)
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    await expect(results(page)).toBeVisible()
   })
 
   test('the folder keeps the articles, and brings them back to a cleared browser', async ({ page, browserName }) => {

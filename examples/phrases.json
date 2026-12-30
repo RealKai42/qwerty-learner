@@ -5190,7 +5190,19 @@
   },
   "bounce back": {
     "en": "Tourism is expected to bounce back quickly this summer.",
-    "zh": "预计今年夏天旅游业将迅速恢复。"
+    "zh": "预计今年夏天旅游业将迅速恢复。",
+    "other": [
+      {
+        "for": [
+          "（邮件）被退回；恢复过来"
+        ],
+        "en": "My email bounced back because the address was wrong.",
+        "zh": "地址写错了，我的邮件被退了回来。",
+        "form": "bounced back",
+        "k": "use",
+        "m": "也指挫折后“恢复过来”"
+      }
+    ]
   },
   "bounce back from failure": {
     "en": "Good coaches teach young players to bounce back from failure.",
@@ -5344,6 +5356,16 @@
         "zh": "我们的车在这么长的旅途中很可能会抛锚。",
         "k": "use",
         "m": "主语为车或机器，不用被动"
+      },
+      {
+        "for": [
+          "出故障；（车）抛锚"
+        ],
+        "en": "Our car broke down on the way home.",
+        "zh": "我们的车在回家路上抛锚了。",
+        "form": "broke down",
+        "k": "use",
+        "m": "名词 breakdown 指故障。"
       }
     ]
   },
@@ -5496,7 +5518,7 @@
     "other": [
       {
         "for": [
-          "phr. 分手"
+          "（学校）放假；分手"
         ],
         "en": "Tom and Lucy decided to break up after two years of dating.",
         "zh": "汤姆和露西恋爱两年后决定分手。",
@@ -5778,6 +5800,16 @@
         "zh": "独自抚养三个孩子并不容易。",
         "k": "diff",
         "m": "指养育成人；另有“提出话题”义。grow up 是自己长大"
+      },
+      {
+        "for": [
+          "抚养，养大；提出"
+        ],
+        "en": "She brought up four children on her own.",
+        "zh": "她一个人养大了四个孩子。",
+        "form": "brought up",
+        "k": "diff",
+        "m": "bring up 抚养别人；grow up 自己长大"
       }
     ]
   },
@@ -6463,7 +6495,19 @@
   "call off": {
     "en": "The organizers called off the match because of heavy rain.",
     "zh": "由于大雨，主办方取消了比赛。",
-    "form": "called off"
+    "form": "called off",
+    "other": [
+      {
+        "for": [
+          "取消"
+        ],
+        "en": "They called off the meeting because the boss was sick.",
+        "zh": "老板病了，会议就取消了。",
+        "form": "called off",
+        "k": "diff",
+        "m": "call off 是取消；put off 是推迟"
+      }
+    ]
   },
   "call on": {
     "en": "The chairman called on Ms. Lee to present her report.",
@@ -7418,7 +7462,7 @@
     "other": [
       {
         "for": [
-          "v. 办理登机",
+          "（旅馆）登记入住；（机场）办理登机手续",
           "办理登机手续"
         ],
         "en": "Passengers should check in at the airport two hours before departure.",
@@ -7786,6 +7830,24 @@
         "zh": "熔断器会暂停调用故障服务，直到该服务恢复正常。",
         "k": "use",
         "m": "设计模式：失败达阈值即断开，恢复后再放行"
+      },
+      {
+        "for": [
+          "空气开关，断路器"
+        ],
+        "en": "The lights went out because the circuit breaker tripped.",
+        "zh": "灯灭了，是因为空气开关跳闸了。",
+        "k": "use",
+        "m": "“跳闸”说 the breaker tripped"
+      },
+      {
+        "for": [
+          "断路器"
+        ],
+        "en": "The circuit breaker cut the power to the machine.",
+        "zh": "断路器切断了机器的电源。",
+        "k": "use",
+        "m": "家里配电箱里的俗称“空气开关”"
       }
     ]
   },
@@ -10481,6 +10543,16 @@
         "zh": "为了缩短文章，编辑删掉了两个段落。",
         "k": "use",
         "m": "代词居中：cut it out；该句另指“住手”"
+      },
+      {
+        "for": [
+          "（声音、信号）断断续续，中断；剪下，删去"
+        ],
+        "en": "Your voice keeps cutting out. Can you say that again?",
+        "zh": "你的声音断断续续的，能再说一遍吗？",
+        "form": "cutting out",
+        "k": "use",
+        "m": "声音断断续续也说 break up"
       }
     ]
   },
@@ -12217,6 +12289,15 @@
         "zh": "爷爷晚饭后常常在电视机前打起瞌睡来。",
         "k": "diff",
         "m": "drop off 不觉打盹；fall asleep 入睡"
+      },
+      {
+        "for": [
+          "送到（某地），送去"
+        ],
+        "en": "I drop off my son at school at eight.",
+        "zh": "我八点送儿子到学校。",
+        "k": "use",
+        "m": "接孩子是 pick up"
       }
     ]
   },
@@ -12309,7 +12390,18 @@
   },
   "due date": {
     "en": "Please submit your report before the due date.",
-    "zh": "请在截止日期前提交报告。"
+    "zh": "请在截止日期前提交报告。",
+    "other": [
+      {
+        "for": [
+          "预产期；截止日期"
+        ],
+        "en": "Her due date is March 5.",
+        "zh": "她的预产期是三月五日。",
+        "k": "use",
+        "m": "工作中还指“截止日期”"
+      }
+    ]
   },
   "due diligence": {
     "en": "The buyer completed due diligence before signing the merger agreement.",
@@ -13426,6 +13518,15 @@
         "zh": "喝那瓶牛奶之前，先看看到期日。",
         "k": "use",
         "m": "英式常用 expiry date"
+      },
+      {
+        "for": [
+          "过期日，保质期"
+        ],
+        "en": "Check the expiration date on the milk before you buy it.",
+        "zh": "买牛奶前先看一下保质期。",
+        "k": "use",
+        "m": "美式说法，英式说 expiry date"
       }
     ]
   },
@@ -15272,6 +15373,15 @@
         "form": "getting along with",
         "k": "use",
         "m": "get along with+工作：进展"
+      },
+      {
+        "for": [
+          "和……相处得好"
+        ],
+        "en": "I get along with everyone on my team.",
+        "zh": "我和团队里的每个人都相处得很好。",
+        "k": "use",
+        "m": "英式常说 get on with"
       }
     ]
   },
@@ -15470,7 +15580,18 @@
   },
   "get lost": {
     "en": "Take a map with you in case you get lost in the old town.",
-    "zh": "带上地图，以防在老城区迷路。"
+    "zh": "带上地图，以防在老城区迷路。",
+    "other": [
+      {
+        "for": [
+          "走失，迷路"
+        ],
+        "en": "Stay close to me so you don't get lost.",
+        "zh": "跟紧我，别走丢了。",
+        "k": "use",
+        "m": "Get lost! 是“走开”，很不客气"
+      }
+    ]
   },
   "get mad at": {
     "en": "Please don't get mad at me for forgetting your birthday.",
@@ -15895,7 +16016,18 @@
   "give way": {
     "en": "The old bridge gave way under the heavy truck.",
     "zh": "那座旧桥在重型卡车的重压下坍塌了。",
-    "form": "gave way"
+    "form": "gave way",
+    "other": [
+      {
+        "for": [
+          "让路；让步"
+        ],
+        "en": "Give way to cars coming from the right.",
+        "zh": "要给右边来的车让路。",
+        "k": "use",
+        "m": "让步接to；交通让行美式多用yield。"
+      }
+    ]
   },
   "give way to": {
     "en": "Steam trains gradually gave way to electric ones.",
@@ -16489,7 +16621,17 @@
   },
   "go to sleep": {
     "en": "The baby refused to go to sleep until her mother sang.",
-    "zh": "直到妈妈唱起歌来，宝宝才肯入睡。"
+    "zh": "直到妈妈唱起歌来，宝宝才肯入睡。",
+    "other": [
+      {
+        "for": [
+          "睡着；入睡"
+        ],
+        "en": "The baby can't go to sleep.",
+        "zh": "宝宝睡不着。",
+        "none": "见例句"
+      }
+    ]
   },
   "go under": {
     "en": "The family business nearly went under last year.",
@@ -16534,15 +16676,6 @@
     "en": "Do you think this blue tie will go with my gray suit?",
     "zh": "你觉得这条蓝领带和我的灰色西装相配吗？",
     "other": [
-      {
-        "for": [
-          "phr. 陪伴；与...一起"
-        ],
-        "en": "Would you like me to go with you to the hospital?",
-        "zh": "要不要我陪你一起去医院？",
-        "k": "diff",
-        "m": "此处表陪同前往，区别于“与…相配”。"
-      },
       {
         "for": [
           "同…一致；跟…谈恋爱；带有；领会"
@@ -17113,7 +17246,18 @@
   },
   "hang out": {
     "en": "We used to hang out at the mall after school.",
-    "zh": "我们以前放学后常在商场闲逛。"
+    "zh": "我们以前放学后常在商场闲逛。",
+    "other": [
+      {
+        "for": [
+          "把（衣服）晾出去；闲逛，一起玩"
+        ],
+        "en": "It's sunny, so I'll hang out the sheets to dry.",
+        "zh": "天晴了，我把床单晾出去晒干。",
+        "k": "use",
+        "m": "“闲逛”是口语里更常见的意思"
+      }
+    ]
   },
   "hang out with": {
     "en": "On weekends I like to hang out with my old classmates.",
@@ -21179,6 +21323,21 @@
     "form": [
       "keep",
       "in"
+    ],
+    "other": [
+      {
+        "for": [
+          "不让外出；把……留在里面"
+        ],
+        "en": "Our teacher kept us in after school.",
+        "zh": "放学后老师把我们留在学校里。",
+        "form": [
+          "kept",
+          "in"
+        ],
+        "k": "diff",
+        "m": "keep in 忍住、留在里面；keep out 挡在外面"
+      }
     ]
   },
   "keep in good health": {
@@ -23042,7 +23201,18 @@
   },
   "look at": {
     "en": "Please look at the budget carefully before you sign it.",
-    "zh": "签字之前请仔细审视一下预算。"
+    "zh": "签字之前请仔细审视一下预算。",
+    "other": [
+      {
+        "for": [
+          "看"
+        ],
+        "en": "Look at the picture on the wall.",
+        "zh": "看墙上的那幅画。",
+        "k": "diff",
+        "m": "look at主动看；see看见；watch看动态"
+      }
+    ]
   },
   "look away": {
     "en": "She had to look away when the nurse took out the needle.",
@@ -23430,7 +23600,18 @@
   },
   "lots of": {
     "en": "We had lots of fun at the beach last weekend.",
-    "zh": "上周末我们在海滩玩得非常开心。"
+    "zh": "上周末我们在海滩玩得非常开心。",
+    "other": [
+      {
+        "for": [
+          "许多；大量"
+        ],
+        "en": "There were lots of people on the beach.",
+        "zh": "沙滩上有许多人。",
+        "k": "use",
+        "m": "可数、不可数均可接；语气偏口语。"
+      }
+    ]
   },
   "lottery ticket": {
     "en": "My uncle bought a lottery ticket and won a small prize.",
@@ -26124,7 +26305,7 @@
     "other": [
       {
         "for": [
-          "phrase. 在船上",
+          "在船上；在飞机（火车）上",
           "在船上；〔美国〕在车上；〈口〉【棒】出垒"
         ],
         "en": "All the sailors were on board when the ship left harbor.",
@@ -28438,6 +28619,25 @@
         "zh": "我五点钟去学校接女儿。",
         "k": "diff",
         "m": "pick up接走，drop off送到"
+      },
+      {
+        "for": [
+          "捡起；拿起",
+          "捡起；（开车）接（人）"
+        ],
+        "en": "Please pick up your toys from the floor.",
+        "zh": "请把地上的玩具捡起来。",
+        "k": "use",
+        "m": "代词放中间：pick it up。"
+      },
+      {
+        "for": [
+          "接（人）；捡起"
+        ],
+        "en": "Who is going to pick up the kids today?",
+        "zh": "今天谁去接孩子？",
+        "k": "use",
+        "m": "送孩子是 drop off"
       }
     ]
   },
@@ -30291,6 +30491,15 @@
         "zh": "趁我还没忘，让我记下你的电话号码。",
         "k": "diff",
         "m": "put down指记下备忘，同write/note down"
+      },
+      {
+        "for": [
+          "放下；写下"
+        ],
+        "en": "Put down your pens and listen, please.",
+        "zh": "请放下笔，听我说。",
+        "k": "use",
+        "m": "代词放中间：put it down。"
       }
     ]
   },
@@ -31740,7 +31949,16 @@
   },
   "renewable energy": {
     "en": "The country plans to invest heavily in renewable energy.",
-    "zh": "该国计划大力投资可再生能源。"
+    "zh": "该国计划大力投资可再生能源。",
+    "other": [
+      {
+        "for": [
+          "可再生能源"
+        ],
+        "en": "Wind power is a form of renewable energy.",
+        "zh": "风能是一种可再生能源。"
+      }
+    ]
   },
   "renewal term": {
     "en": "Each renewal term lasts one year unless either side cancels.",
@@ -32903,7 +33121,19 @@
   "run over": {
     "en": "A truck nearly ran over the dog in the narrow street.",
     "zh": "一辆卡车在狭窄的街道上差点轧到那条狗。",
-    "form": "ran over"
+    "form": "ran over",
+    "other": [
+      {
+        "for": [
+          "超时；（车）碾过"
+        ],
+        "en": "The meeting ran over by twenty minutes.",
+        "zh": "会议超时了二十分钟。",
+        "form": "ran over",
+        "k": "use",
+        "m": "说时间超了，也可说 run long"
+      }
+    ]
   },
   "run rate": {
     "en": "Based on March sales, our annual run rate is two million dollars.",
@@ -34070,6 +34300,15 @@
         "zh": "我们必须早点动身，才能在天黑前到达村子。",
         "k": "use",
         "m": "set out to do 表“着手、打算做”"
+      },
+      {
+        "for": [
+          "出发；动身"
+        ],
+        "en": "We set out early in the morning.",
+        "zh": "我们一大早就出发了。",
+        "k": "use",
+        "m": "set out to do 指着手做某事。"
       }
     ]
   },
@@ -34711,6 +34950,15 @@
         "zh": "他不得不熬了一整夜才写完报告。",
         "k": "diff",
         "m": "sit up 熬夜不睡，近 stay up"
+      },
+      {
+        "for": [
+          "坐起来，坐直"
+        ],
+        "en": "Our baby can sit up without help now.",
+        "zh": "我们家宝宝现在不用扶就能坐起来了。",
+        "k": "use",
+        "m": "还可以表示“晚睡、熬夜”"
       }
     ]
   },
@@ -37181,6 +37429,15 @@
         "zh": "请在客人到来之前把这些脏盘子拿走。",
         "k": "use",
         "m": "代词作宾语须放中间：take them away"
+      },
+      {
+        "for": [
+          "拿走；（食物）带走"
+        ],
+        "en": "Two burgers to take away, please.",
+        "zh": "请给我两个汉堡，带走。",
+        "k": "use",
+        "m": "名词 takeaway 指外卖。"
       }
     ]
   },
@@ -37371,7 +37628,18 @@
   },
   "take notes": {
     "en": "Remember to take notes during the lecture.",
-    "zh": "记得在听课时记笔记。"
+    "zh": "记得在听课时记笔记。",
+    "other": [
+      {
+        "for": [
+          "记笔记，做记录"
+        ],
+        "en": "Can you take notes while I talk to the client?",
+        "zh": "我跟客户谈的时候，你能做一下记录吗？",
+        "k": "diff",
+        "m": "take notes 做笔记；take minutes 做会议记录"
+      }
+    ]
   },
   "take notice of": {
     "en": "Drivers should take notice of the warning signs on this road.",
@@ -37730,7 +37998,18 @@
   },
   "take turns": {
     "en": "The two nurses take turns looking after the patient at night.",
-    "zh": "两名护士夜里轮流照看病人。"
+    "zh": "两名护士夜里轮流照看病人。",
+    "other": [
+      {
+        "for": [
+          "轮流"
+        ],
+        "en": "Take turns on the swing, please.",
+        "zh": "请轮流荡秋千。",
+        "k": "use",
+        "m": "turn 要用复数"
+      }
+    ]
   },
   "take unpaid leave": {
     "en": "He had to take unpaid leave to care for his sick mother.",
@@ -39858,15 +40137,6 @@
     "other": [
       {
         "for": [
-          "phr. 关闭"
-        ],
-        "en": "Please turn off your phone before the movie starts.",
-        "zh": "电影开始前请关闭你的手机。",
-        "k": "use",
-        "m": "用于电器开关；代词须居中：turn it off"
-      },
-      {
-        "for": [
           "v. 关掉"
         ],
         "en": "Please turn off the television and go to bed.",
@@ -39918,6 +40188,16 @@
         "zh": "睡觉前请把电视关掉。",
         "k": "use",
         "m": "代词居中：turn it off"
+      },
+      {
+        "for": [
+          "关掉（电器等）",
+          "phr. 关闭"
+        ],
+        "en": "Please turn off the lights before you leave.",
+        "zh": "离开前请把灯关掉。",
+        "k": "use",
+        "m": "代词居中：turn it off；反义为 turn on。"
       }
     ]
   },
@@ -41433,6 +41713,16 @@
         "zh": "干得好，你考了全班最高分！",
         "k": "use",
         "m": "用于夸奖已完成的成绩；鼓励尝试用 go on"
+      },
+      {
+        "for": [
+          "做得好",
+          "int. 做得好；干得好"
+        ],
+        "en": "Well done! You got all the answers right.",
+        "zh": "做得好！你全都答对了。",
+        "k": "diff",
+        "m": "牛排well done是全熟；Well done!是干得好"
       }
     ]
   },
@@ -43160,6 +43450,21 @@
         ],
         "k": "diff",
         "m": "mass production 量产；batch 分批生产"
+      },
+      {
+        "for": [
+          "大批量生产"
+        ],
+        "en": "Mass production will start next month.",
+        "zh": "下个月开始大批量生产。",
+        "c": [
+          [
+            "go into mass production",
+            "投入量产"
+          ]
+        ],
+        "k": "use",
+        "m": "动词是 mass-produce"
       }
     ]
   },
@@ -43817,9 +44122,9 @@
     "zh": "你不应该拿别人的外貌开玩笑。"
   },
   "make made made": {
-    "en": "They make wooden toys in this small factory.",
-    "zh": "他们在这家小工厂里制作木制玩具。",
-    "form": "make"
+    "en": "She made a cake for his birthday.",
+    "zh": "她为他的生日做了一个蛋糕。",
+    "form": "made"
   },
   "make my bed": {
     "en": "I always make my bed before going to school.",
@@ -45669,9 +45974,9 @@
     "zh": "孩子们手牵着手穿过繁忙的街道。"
   },
   "hold held held": {
-    "en": "Please hold the baby carefully while I open the door.",
-    "zh": "我开门时，请小心抱好宝宝。",
-    "form": "hold"
+    "en": "She held the baby in her arms.",
+    "zh": "她把宝宝抱在怀里。",
+    "form": "held"
   },
   "hold sth up": {
     "en": "Please hold your card up so everyone can see it.",
@@ -45983,13 +46288,9 @@
     "zh": "请致电酒店，确认您的预订。"
   },
   "give gave given": {
-    "en": "Please give what you can; others gave, and we were given hope.",
-    "zh": "请尽你所能付出吧；别人曾经给予，我们也因此得到了希望。",
-    "form": [
-      "give",
-      "gave",
-      "given"
-    ]
+    "en": "He gave me a book for my birthday.",
+    "zh": "我过生日时他给了我一本书。",
+    "form": "gave"
   },
   "give into": {
     "en": "Parents should not give into every demand their children make.",
@@ -46971,12 +47272,9 @@
     "zh": "出现状况时，司机必须快速思考。"
   },
   "think thought thought": {
-    "en": "I think he is right, though I once thought otherwise.",
-    "zh": "我认为他是对的，尽管我曾经不这么想。",
-    "form": [
-      "think",
-      "thought"
-    ]
+    "en": "I thought the film was very good.",
+    "zh": "我觉得那部电影很好看。",
+    "form": "thought"
   },
   "thinking pattern": {
     "en": "Learning a new language can change your thinking pattern.",
@@ -47087,13 +47385,9 @@
     "zh": "员工周五可以穿牛仔裤。"
   },
   "wear wore worn": {
-    "en": "I wear boots now; I wore them before they looked worn.",
-    "zh": "我现在穿着靴子；在它们显旧之前我就一直穿。",
-    "form": [
-      "wear",
-      "wore",
-      "worn"
-    ]
+    "en": "She wore a blue dress to the party.",
+    "zh": "她穿着一条蓝裙子去了聚会。",
+    "form": "wore"
   },
   "weather forecast": {
     "en": "The weather forecast says it will rain tomorrow afternoon.",
@@ -49967,12 +50261,9 @@
     "zh": "机器人巧妙地避开障碍，到达了终点。"
   },
   "awake awoke awoken": {
-    "en": "I awoke at five and have been awake ever since.",
-    "zh": "我五点就醒了，之后一直没再睡着。",
-    "form": [
-      "awoke",
-      "awake"
-    ]
+    "en": "She awoke to the sound of rain.",
+    "zh": "她在雨声中醒来。",
+    "form": "awoke"
   },
   "away from home": {
     "en": "This is her first time living away from home.",
@@ -52248,13 +52539,9 @@
     "zh": "我们班正在计划一次去山里的团队出游。"
   },
   "grow grew grown": {
-    "en": "Beans grow fast; ours grew well and have grown very tall.",
-    "zh": "豆子长得很快；我们种的长势很好，已经长得很高了。",
-    "form": [
-      "grow",
-      "grew",
-      "grown"
-    ]
+    "en": "He grew up in the countryside.",
+    "zh": "他在乡下长大。",
+    "form": "grew"
   },
   "grow in poor soil": {
     "en": "Some hardy plants can grow in poor soil with little water.",
@@ -52704,13 +52991,9 @@
     "zh": "睿智的老师能够看透学生的心思。"
   },
   "see saw seen": {
-    "en": "I see Tom daily and saw him today; have you seen him?",
-    "zh": "我天天见到汤姆，今天也看见他了；你见过他吗？",
-    "form": [
-      "see",
-      "saw",
-      "seen"
-    ]
+    "en": "I saw a rainbow this morning.",
+    "zh": "我今天早上看见了彩虹。",
+    "form": "saw"
   },
   "see sb. do sth.": {
     "en": "I saw an old man cross the road and enter the park.",
@@ -53927,13 +54210,9 @@
     "zh": "火车晚点对所有会议产生了连锁反应。"
   },
   "know knew known": {
-    "en": "I know the song, but I wish I had known its story; nobody knew.",
-    "zh": "我知道这首歌，但真希望早就了解它背后的故事；当时没人知道。",
-    "form": [
-      "know",
-      "known",
-      "knew"
-    ]
+    "en": "I knew the answer right away.",
+    "zh": "我马上就知道了答案。",
+    "form": "knew"
   },
   "knowledge sharing": {
     "en": "Weekly meetings encourage knowledge sharing among team members.",
@@ -54828,9 +55107,9 @@
     ]
   },
   "teach taught taught": {
-    "en": "Mrs. Li will teach us English again this year.",
-    "zh": "今年李老师还会教我们英语。",
-    "form": "teach"
+    "en": "She taught English in a small village.",
+    "zh": "她在一个小村庄教英语。",
+    "form": "taught"
   },
   "teachers and faculty": {
     "en": "The website introduces the teachers and faculty of each department.",
@@ -57429,7 +57708,24 @@
   },
   "mailing list": {
     "en": "Please add my name to your mailing list.",
-    "zh": "请把我的名字加入你们的邮寄清单。"
+    "zh": "请把我的名字加入你们的邮寄清单。",
+    "other": [
+      {
+        "for": [
+          "邮件列表，群发名单"
+        ],
+        "en": "Please add my name to your mailing list.",
+        "zh": "请把我加进你们的邮件列表。",
+        "c": [
+          [
+            "join a mailing list",
+            "加入邮件列表"
+          ]
+        ],
+        "k": "use",
+        "m": "订阅用 subscribe to，退订用 unsubscribe from"
+      }
+    ]
   },
   "have coffee": {
     "en": "Shall we have coffee after the meeting this afternoon?",
@@ -59315,9 +59611,9 @@
     "zh": "我们家后花园里长着一棵小柠檬树。"
   },
   "lend lent lent": {
-    "en": "Could you lend me your dictionary until Friday?",
-    "zh": "你能把词典借给我用到星期五吗？",
-    "form": "lend"
+    "en": "He lent me his umbrella.",
+    "zh": "他把雨伞借给了我。",
+    "form": "lent"
   },
   "lend sb a hand": {
     "en": "Could you lend me a hand with these heavy boxes?",
@@ -59407,9 +59703,9 @@
     "zh": "请不要把脏袜子到处乱扔。"
   },
   "lie lay lain": {
-    "en": "The doctor asked him to lie flat on the bed.",
-    "zh": "医生让他平躺在床上。",
-    "form": "lie"
+    "en": "He lay on the grass and looked at the sky.",
+    "zh": "他躺在草地上望着天空。",
+    "form": "lay"
   },
   "lie with sb.": {
     "en": "The final responsibility for safety lies with the manager.",
@@ -59882,12 +60178,9 @@
     "zh": "经常锻炼是健康生活方式的重要组成部分。"
   },
   "hear heard heard": {
-    "en": "I hear you moved; I heard it yesterday, and Mum has heard too.",
-    "zh": "听说你搬家了；我昨天听说的，妈妈也已经知道了。",
-    "form": [
-      "hear",
-      "heard"
-    ]
+    "en": "I heard a strange noise outside.",
+    "zh": "我听见外面有奇怪的声音。",
+    "form": "heard"
   },
   "hear out": {
     "en": "Please hear me out before you make your final decision.",
@@ -60905,8 +61198,9 @@
     "zh": "我试着给诊所打电话，但一直占线。"
   },
   "buy bought bought": {
-    "en": "Remember the verb forms \"buy bought bought\" when using the past tense.",
-    "zh": "使用过去时态时，要记住表示“买”的这个动词的三种形式。"
+    "en": "I bought a new dictionary yesterday.",
+    "zh": "我昨天买了一本新词典。",
+    "form": "bought"
   },
   "buy in bulk": {
     "en": "It is usually cheaper to buy in bulk for the office.",
@@ -61092,7 +61386,18 @@
   },
   "time zone": {
     "en": "Beijing and London are in a different time zone.",
-    "zh": "北京和伦敦处于不同的时区。"
+    "zh": "北京和伦敦处于不同的时区。",
+    "other": [
+      {
+        "for": [
+          "时区"
+        ],
+        "en": "Beijing and London are in different time zones.",
+        "zh": "北京和伦敦处于不同的时区。",
+        "form": "time zones",
+        "none": "直观短语"
+      }
+    ]
   },
   "tiny camera": {
     "en": "Doctors used a tiny camera to examine the patient's stomach.",
@@ -62150,9 +62455,9 @@
     "zh": "新校区为学生提供了更多的设施选择。"
   },
   "choose chose chosen": {
-    "en": "You may choose any book you like from the shelf.",
-    "zh": "你可以从书架上任意挑选一本喜欢的书。",
-    "form": "choose"
+    "en": "She chose the red dress.",
+    "zh": "她选了那条红裙子。",
+    "form": "chose"
   },
   "choose to do sth.": {
     "en": "She chose to stay at home and study.",
@@ -63007,7 +63312,17 @@
   },
   "polar bear": {
     "en": "The polar bear is well adapted to life on sea ice.",
-    "zh": "北极熊非常适应海冰上的生活。"
+    "zh": "北极熊非常适应海冰上的生活。",
+    "other": [
+      {
+        "for": [
+          "n. 北极熊"
+        ],
+        "en": "The polar bear is big and white.",
+        "zh": "北极熊又大又白。",
+        "none": "见例句"
+      }
+    ]
   },
   "polar climate": {
     "en": "Few plants can grow in such a harsh polar climate.",
@@ -63043,7 +63358,18 @@
   },
   "polo shirt": {
     "en": "He wore a blue polo shirt to the casual meeting.",
-    "zh": "他穿着一件蓝色马球衫去参加非正式会议。"
+    "zh": "他穿着一件蓝色马球衫去参加非正式会议。",
+    "other": [
+      {
+        "for": [
+          "有领短袖衫，polo 衫"
+        ],
+        "en": "He wore a blue polo shirt and jeans.",
+        "zh": "他穿了一件蓝色的有领短袖衫，配牛仔裤。",
+        "k": "split",
+        "m": "polo 是马球，这种衫最早是打马球穿的"
+      }
+    ]
   },
   "polytechnic institute": {
     "en": "My cousin studies engineering at a polytechnic institute.",
@@ -63900,9 +64226,9 @@
     "zh": "保险公司常常向年轻司机收取更高的费用。"
   },
   "arise arose arisen": {
-    "en": "New problems may arise if we ignore these early warnings.",
-    "zh": "如果我们忽视这些早期警告，可能会出现新的问题。",
-    "form": "arise"
+    "en": "A new problem arose last week.",
+    "zh": "上周出现了一个新问题。",
+    "form": "arose"
   },
   "arm badge": {
     "en": "Each volunteer wore a red arm badge during the event.",
@@ -64522,7 +64848,17 @@
   },
   "training session": {
     "en": "The team held an extra training session before the final.",
-    "zh": "决赛前，球队加练了一场。"
+    "zh": "决赛前，球队加练了一场。",
+    "other": [
+      {
+        "for": [
+          "培训课"
+        ],
+        "en": "All new staff must attend the training session on safety.",
+        "zh": "所有新员工都要参加安全培训课。",
+        "none": "直观短语"
+      }
+    ]
   },
   "transport company": {
     "en": "A local transport company delivers our goods across the country.",
@@ -64982,11 +65318,6 @@
   "cable car": {
     "en": "We took a cable car to the top of the mountain.",
     "zh": "我们坐缆车上了山顶。"
-  },
-  "cafe I": {
-    "en": "Let's meet at the little cafe near the station.",
-    "zh": "我们在车站附近的那家小咖啡馆见面吧。",
-    "form": "cafe"
   },
   "cake factory": {
     "en": "My aunt works at a cake factory outside the town.",
@@ -67880,13 +68211,9 @@
     "zh": "她的英语口语一点一点地进步了。"
   },
   "bite bit bitten": {
-    "en": "Dogs that bite may have bitten before, like the one that bit me.",
-    "zh": "爱咬人的狗可能以前就咬过人，比如咬我的那只。",
-    "form": [
-      "bite",
-      "bitten",
-      "bit"
-    ]
+    "en": "The dog bit him on the leg.",
+    "zh": "狗咬了他的腿。",
+    "form": "bit"
   },
   "bite through": {
     "en": "The puppy managed to bite through its leather lead.",
@@ -67997,13 +68324,9 @@
     "zh": "他把吸墨纸按在未干的墨迹上。"
   },
   "blow blew blown": {
-    "en": "Winds that blow here once blew so hard our fence was blown down.",
-    "zh": "这里有一次风刮得太猛，把我们的篱笆都吹倒了。",
-    "form": [
-      "blow",
-      "blew",
-      "blown"
-    ]
+    "en": "The wind blew my hat away.",
+    "zh": "风把我的帽子吹走了。",
+    "form": "blew"
   },
   "blow out": {
     "en": "Make a wish before you blow out the candles.",
@@ -68928,7 +69251,24 @@
   },
   "annual leave": {
     "en": "Full-time employees receive twenty days of paid annual leave.",
-    "zh": "全职员工享有二十天带薪年假。"
+    "zh": "全职员工享有二十天带薪年假。",
+    "other": [
+      {
+        "for": [
+          "年假（美式多用 vacation）"
+        ],
+        "en": "I still have five days of annual leave this year.",
+        "zh": "我今年还有五天年假。",
+        "c": [
+          [
+            "take annual leave",
+            "休年假"
+          ]
+        ],
+        "k": "use",
+        "m": "leave 指假期时不可数"
+      }
+    ]
   },
   "annual membership fee": {
     "en": "The gym charges an annual membership fee of two hundred dollars.",
@@ -71358,16 +71698,23 @@
   },
   "go together": {
     "en": "If you're heading to the library, we can go together.",
-    "zh": "如果你要去图书馆，我们可以一起去。"
+    "zh": "如果你要去图书馆，我们可以一起去。",
+    "other": [
+      {
+        "for": [
+          "相配；协调"
+        ],
+        "en": "That hat and coat go together really well.",
+        "zh": "那顶帽子和那件大衣很相配。",
+        "k": "use",
+        "m": "go with 后接东西；go together 后不接。"
+      }
+    ]
   },
   "go went gone": {
-    "en": "I go today, she went yesterday, and they have gone already.",
-    "zh": "我今天去，她昨天去了，而他们早已出发了。",
-    "form": [
-      "go",
-      "went",
-      "gone"
-    ]
+    "en": "We went to the zoo last Sunday.",
+    "zh": "上星期天我们去了动物园。",
+    "form": "went"
   },
   "goat skin": {
     "en": "The traditional drum is covered with dried goat skin.",
@@ -72469,12 +72816,9 @@
     "zh": "孩子们整个下午都在花园里玩捉迷藏。"
   },
   "hide hid hidden": {
-    "en": "She hid the present, and it stayed hidden until Christmas.",
-    "zh": "她把礼物藏了起来，直到圣诞节都没被发现。",
-    "form": [
-      "hid",
-      "hidden"
-    ]
+    "en": "The boy hid behind the curtain.",
+    "zh": "男孩藏在了窗帘后面。",
+    "form": "hid"
   },
   "high absence rate": {
     "en": "The school is worried about its high absence rate this term.",
@@ -72971,7 +73315,18 @@
   },
   "department head": {
     "en": "Please ask your department head to sign this form.",
-    "zh": "请让你的部门主管在这张表上签字。"
+    "zh": "请让你的部门主管在这张表上签字。",
+    "other": [
+      {
+        "for": [
+          "部门主管"
+        ],
+        "en": "Please ask your department head to sign this form.",
+        "zh": "请让你的部门主管在这张表上签字。",
+        "k": "use",
+        "m": "也可以说 head of department"
+      }
+    ]
   },
   "departmental address": {
     "en": "Please send your essay to the departmental address before Friday.",
@@ -73191,7 +73546,17 @@
   },
   "look at practice": {
     "en": "The report takes a close look at practice in rural schools.",
-    "zh": "这份报告仔细考察了乡村学校的实际做法。"
+    "zh": "这份报告仔细考察了乡村学校的实际做法。",
+    "other": [
+      {
+        "for": [
+          "观看训练；看练习"
+        ],
+        "en": "We went to look at practice before the big match.",
+        "zh": "大赛前我们去看了训练。",
+        "none": "见例句"
+      }
+    ]
   },
   "look at sb. do sth.": {
     "en": "She looked at him cross the finish line and cheered loudly.",
@@ -73845,12 +74210,9 @@
     "zh": "天气炎热时你应该多喝水。"
   },
   "drink drank drunk": {
-    "en": "I usually drink tea, but yesterday I drank two coffees.",
-    "zh": "我通常喝茶，但昨天喝了两杯咖啡。",
-    "form": [
-      "drink",
-      "drank"
-    ]
+    "en": "He drank two glasses of water.",
+    "zh": "他喝了两杯水。",
+    "form": "drank"
   },
   "drink less coffee": {
     "en": "The doctor advised him to drink less coffee at night.",
@@ -73881,12 +74243,9 @@
     "zh": "休息期间将提供免费的饮料和零食。"
   },
   "drive drove driven": {
-    "en": "I drive to work, but yesterday my wife drove me.",
-    "zh": "我平时开车上班，但昨天是妻子开车送我的。",
-    "form": [
-      "drive",
-      "drove"
-    ]
+    "en": "My father drove us to the airport.",
+    "zh": "爸爸开车送我们去了机场。",
+    "form": "drove"
   },
   "drive less": {
     "en": "We should drive less to reduce air pollution in cities.",
@@ -79842,7 +80201,17 @@
   },
   "water filter": {
     "en": "Use a water filter before drinking from mountain streams.",
-    "zh": "饮用山间溪水前要先用滤水器过滤。"
+    "zh": "饮用山间溪水前要先用滤水器过滤。",
+    "other": [
+      {
+        "for": [
+          "净水器，滤芯"
+        ],
+        "en": "Change the water filter every six months.",
+        "zh": "净水器的滤芯每半年换一次。",
+        "none": "直观短语"
+      }
+    ]
   },
   "bear canister": {
     "en": "Store all food and toothpaste inside the bear canister overnight.",
@@ -101529,7 +101898,16 @@
   },
   "steamed bun": {
     "en": "I had a hot steamed bun and some soy milk for breakfast.",
-    "zh": "我早饭吃了一个热包子，喝了点豆浆。"
+    "zh": "我早饭吃了一个热包子，喝了点豆浆。",
+    "other": [
+      {
+        "for": [
+          "馒头"
+        ],
+        "en": "He had a steamed bun and an egg for breakfast.",
+        "zh": "他早饭吃了一个馒头和一个鸡蛋。"
+      }
+    ]
   },
   "staple food": {
     "en": "Rice is the staple food for people in southern China.",
@@ -119875,5 +120253,3409 @@
   "Spring Street": {
     "en": "The new bakery on Spring Street opens at seven every day.",
     "zh": "春天大街上的那家新面包店每天七点开门。"
+  },
+  "baseball cap": {
+    "en": "He wore a red baseball cap to the game.",
+    "zh": "他戴着一顶红色棒球帽去看比赛。"
+  },
+  "don't worry": {
+    "en": "Don't worry, we still have plenty of time.",
+    "zh": "别担心，我们还有很多时间。"
+  },
+  "me too": {
+    "en": "\"I love pizza.\" \"Me too!\"",
+    "zh": "“我喜欢吃比萨。”“我也是！”"
+  },
+  "oh dear": {
+    "en": "Oh dear, I've left my keys at home!",
+    "zh": "哎呀，我把钥匙落在家里了！"
+  },
+  "see you": {
+    "en": "See you tomorrow at school!",
+    "zh": "明天学校见！"
+  },
+  "tennis racket": {
+    "en": "She got a new tennis racket for her birthday.",
+    "zh": "她过生日时收到了一副新网球拍。"
+  },
+  "be called": {
+    "en": "Their new puppy is going to be called Lucky.",
+    "zh": "他们的新小狗要取名叫幸运。"
+  },
+  "get undressed": {
+    "en": "He got undressed and went straight to bed.",
+    "zh": "他脱了衣服，直接上床睡觉了。",
+    "form": "got undressed"
+  },
+  "ice skates": {
+    "en": "I need a new pair of ice skates this winter.",
+    "zh": "今年冬天我需要一双新冰鞋。"
+  },
+  "pop star": {
+    "en": "She wants to be a famous pop star one day.",
+    "zh": "她想有一天成为著名的流行歌星。"
+  },
+  "roller skates": {
+    "en": "Put on your roller skates and let's go to the park.",
+    "zh": "穿上你的旱冰鞋，我们去公园吧。"
+  },
+  "by yourself": {
+    "en": "Did you make this cake by yourself?",
+    "zh": "这个蛋糕是你自己一个人做的吗？"
+  },
+  "if you want": {
+    "en": "You can come with us if you want.",
+    "zh": "如果你想的话，可以跟我们一起去。"
+  },
+  "you're welcome": {
+    "en": "\"Thank you for your help.\" \"You're welcome.\"",
+    "zh": "“谢谢你的帮助。”“不客气。”"
+  },
+  "all sorts of": {
+    "en": "The museum has all sorts of old toys.",
+    "zh": "博物馆里有各种各样的旧玩具。"
+  },
+  "business person": {
+    "en": "My aunt is a successful business person.",
+    "zh": "我姑姑是一位成功的商人。"
+  },
+  "poor thing": {
+    "en": "Poor thing! She has been ill all week.",
+    "zh": "真可怜！她病了整整一周。"
+  },
+  "brand new": {
+    "en": "They have just moved into a brand new house.",
+    "zh": "他们刚搬进一栋全新的房子。"
+  },
+  "in ink": {
+    "en": "Please fill in the form in ink, not in pencil.",
+    "zh": "请用墨水填写表格，不要用铅笔。"
+  },
+  "in pencil": {
+    "en": "Write your answers in pencil so you can change them.",
+    "zh": "用铅笔写答案，这样可以修改。"
+  },
+  "made from": {
+    "en": "This soft cheese is made from goat's milk.",
+    "zh": "这种软奶酪是用山羊奶做成的。"
+  },
+  "navy blue": {
+    "en": "All the pupils wear navy blue sweaters.",
+    "zh": "所有学生都穿海军蓝的毛衣。"
+  },
+  "stay behind": {
+    "en": "I had to stay behind after class to finish my work.",
+    "zh": "下课后我得留下来把作业做完。"
+  },
+  "trash can": {
+    "en": "The trash can is full. Can you empty it?",
+    "zh": "垃圾桶满了，你能去倒一下吗？"
+  },
+  "you know": {
+    "en": "You know, I've never been to the seaside.",
+    "zh": "你知道，我从来没去过海边。"
+  },
+  "put put put": {
+    "en": "She put the milk back in the fridge.",
+    "zh": "她把牛奶放回了冰箱。",
+    "form": "put"
+  },
+  "cut cut cut": {
+    "en": "He cut the apple in half.",
+    "zh": "他把苹果切成了两半。",
+    "form": "cut"
+  },
+  "shut shut shut": {
+    "en": "She shut the window because of the noise.",
+    "zh": "因为太吵，她关上了窗户。",
+    "form": "shut"
+  },
+  "let let let": {
+    "en": "My parents let me stay up late last night.",
+    "zh": "昨晚爸妈允许我晚睡。",
+    "form": "let"
+  },
+  "cost cost cost": {
+    "en": "These shoes cost me fifty dollars.",
+    "zh": "这双鞋花了我五十美元。",
+    "form": "cost"
+  },
+  "spread spread spread": {
+    "en": "The news spread quickly through the town.",
+    "zh": "消息很快传遍了全镇。",
+    "form": "spread"
+  },
+  "burst burst burst": {
+    "en": "The balloon burst with a loud bang.",
+    "zh": "气球砰的一声爆了。",
+    "form": "burst"
+  },
+  "bet bet bet": {
+    "en": "I bet him ten dollars that it would rain.",
+    "zh": "我跟他赌十美元，说会下雨。",
+    "form": "bet"
+  },
+  "quit quit quit": {
+    "en": "He quit his job last month.",
+    "zh": "他上个月辞掉了工作。",
+    "form": "quit"
+  },
+  "cast cast cast": {
+    "en": "The tall tree cast a long shadow.",
+    "zh": "那棵高大的树投下长长的影子。",
+    "form": "cast"
+  },
+  "shed shed shed": {
+    "en": "The trees shed their leaves in autumn.",
+    "zh": "秋天树叶纷纷脱落。",
+    "form": "shed"
+  },
+  "split split split": {
+    "en": "We split the bill between us.",
+    "zh": "我们分摊了账单。",
+    "form": "split"
+  },
+  "upset upset upset": {
+    "en": "The bad news upset her a lot.",
+    "zh": "这个坏消息让她很难过。",
+    "form": "upset"
+  },
+  "broadcast broadcast broadcast": {
+    "en": "They broadcast the match live last night.",
+    "zh": "他们昨晚直播了这场比赛。",
+    "form": "broadcast"
+  },
+  "rid rid rid": {
+    "en": "They rid the house of mice.",
+    "zh": "他们清除了房子里的老鼠。",
+    "form": "rid"
+  },
+  "forecast forecast forecast": {
+    "en": "They forecast heavy rain for last weekend.",
+    "zh": "他们预报上周末有大雨。",
+    "form": "forecast"
+  },
+  "reset reset reset": {
+    "en": "I reset my password this morning.",
+    "zh": "今天早上我重置了密码。",
+    "form": "reset"
+  },
+  "thrust thrust thrust": {
+    "en": "He thrust the letter into my hand.",
+    "zh": "他把信猛地塞到我手里。",
+    "form": "thrust"
+  },
+  "read read read": {
+    "en": "I read three books last month.",
+    "zh": "我上个月读了三本书。",
+    "form": "read"
+  },
+  "become became become": {
+    "en": "She became a doctor in the end.",
+    "zh": "她最终成了一名医生。",
+    "form": "became"
+  },
+  "overcome overcame overcome": {
+    "en": "She overcame her fear of water.",
+    "zh": "她克服了对水的恐惧。",
+    "form": "overcame"
+  },
+  "bleed bled bled": {
+    "en": "His finger bled for a few minutes.",
+    "zh": "他的手指流了几分钟的血。",
+    "form": "bled"
+  },
+  "flee fled fled": {
+    "en": "They fled the city during the war.",
+    "zh": "战争期间他们逃离了这座城市。",
+    "form": "fled"
+  },
+  "mislead misled misled": {
+    "en": "The advert misled many buyers.",
+    "zh": "那则广告误导了许多买家。",
+    "form": "misled"
+  },
+  "breed bred bred": {
+    "en": "The farmer bred horses for many years.",
+    "zh": "这个农场主饲养了多年的马。",
+    "form": "bred"
+  },
+  "speed sped sped": {
+    "en": "The car sped past the school.",
+    "zh": "那辆车从学校旁飞驰而过。",
+    "form": "sped"
+  },
+  "uphold upheld upheld": {
+    "en": "The judge upheld the decision.",
+    "zh": "法官维持了这个决定。",
+    "form": "upheld"
+  },
+  "withhold withheld withheld": {
+    "en": "She withheld her name from the reporters.",
+    "zh": "她没有把自己的名字告诉记者。",
+    "form": "withheld"
+  },
+  "swing swung swung": {
+    "en": "The door swung open slowly.",
+    "zh": "门慢慢地荡开了。",
+    "form": "swung"
+  },
+  "sting stung stung": {
+    "en": "A bee stung me on the arm.",
+    "zh": "一只蜜蜂蜇了我的胳膊。",
+    "form": "stung"
+  },
+  "fling flung flung": {
+    "en": "He flung his bag onto the bed.",
+    "zh": "他把包甩到了床上。",
+    "form": "flung"
+  },
+  "string strung strung": {
+    "en": "We strung lights around the tree.",
+    "zh": "我们把彩灯绕着树挂了起来。",
+    "form": "strung"
+  },
+  "cling clung clung": {
+    "en": "The child clung to his mother.",
+    "zh": "孩子紧紧抓着妈妈不放。",
+    "form": "clung"
+  },
+  "spin spun spun": {
+    "en": "The wheel spun faster and faster.",
+    "zh": "轮子越转越快。",
+    "form": "spun"
+  },
+  "strike struck struck": {
+    "en": "The clock struck twelve.",
+    "zh": "时钟敲了十二下。",
+    "form": "struck"
+  },
+  "shoot shot shot": {
+    "en": "He shot the ball into the net.",
+    "zh": "他把球射进了网里。",
+    "form": "shot"
+  },
+  "light lit lit": {
+    "en": "We lit a fire to keep warm.",
+    "zh": "我们点燃了火堆来取暖。",
+    "form": "lit"
+  },
+  "slide slid slid": {
+    "en": "The kids slid down the snowy hill.",
+    "zh": "孩子们从雪坡上滑了下来。",
+    "form": "slid"
+  },
+  "shine shone shone": {
+    "en": "The sun shone all day.",
+    "zh": "太阳照耀了一整天。",
+    "form": "shone"
+  },
+  "find found found": {
+    "en": "I found my keys under the sofa.",
+    "zh": "我在沙发底下找到了钥匙。",
+    "form": "found"
+  },
+  "bind bound bound": {
+    "en": "They bound the sticks together with rope.",
+    "zh": "他们用绳子把棍子捆在一起。",
+    "form": "bound"
+  },
+  "grind ground ground": {
+    "en": "He ground the coffee beans by hand.",
+    "zh": "他用手工磨碎了咖啡豆。",
+    "form": "ground"
+  },
+  "unwind unwound unwound": {
+    "en": "She unwound the scarf from her neck.",
+    "zh": "她把脖子上的围巾解了下来。",
+    "form": "unwound"
+  },
+  "misunderstand misunderstood misunderstood": {
+    "en": "I think you misunderstood my question.",
+    "zh": "我想你误解了我的问题。",
+    "form": "misunderstood"
+  },
+  "withstand withstood withstood": {
+    "en": "The old bridge withstood the flood.",
+    "zh": "那座老桥经受住了洪水。",
+    "form": "withstood"
+  },
+  "weep wept wept": {
+    "en": "She wept when she heard the news.",
+    "zh": "听到这个消息，她哭了。",
+    "form": "wept"
+  },
+  "oversleep overslept overslept": {
+    "en": "I overslept and missed the bus.",
+    "zh": "我睡过了头，没赶上公交车。",
+    "form": "overslept"
+  },
+  "creep crept crept": {
+    "en": "He crept into the room without a sound.",
+    "zh": "他一声不响地溜进了房间。",
+    "form": "crept"
+  },
+  "kneel knelt knelt": {
+    "en": "She knelt down to tie her shoes.",
+    "zh": "她跪下来系鞋带。",
+    "form": "knelt"
+  },
+  "deal dealt dealt": {
+    "en": "He dealt with the problem quickly.",
+    "zh": "他很快处理了这个问题。",
+    "form": "dealt"
+  },
+  "rebuild rebuilt rebuilt": {
+    "en": "They rebuilt the school after the earthquake.",
+    "zh": "地震后他们重建了学校。",
+    "form": "rebuilt"
+  },
+  "overhear overheard overheard": {
+    "en": "I overheard them talking about me.",
+    "zh": "我无意中听到他们在谈论我。",
+    "form": "overheard"
+  },
+  "have had had": {
+    "en": "We had a great time at the beach.",
+    "zh": "我们在海滩玩得很开心。",
+    "form": "had"
+  },
+  "pay paid paid": {
+    "en": "I paid for the tickets online.",
+    "zh": "我在网上付了票钱。",
+    "form": "paid"
+  },
+  "repay repaid repaid": {
+    "en": "He repaid the money within a month.",
+    "zh": "他一个月内就还清了钱。",
+    "form": "repaid"
+  },
+  "lie lied lied": {
+    "en": "He lied about his age.",
+    "zh": "他谎报了年龄。",
+    "form": "lied"
+  },
+  "retell retold retold": {
+    "en": "The students retold the story in English.",
+    "zh": "学生们用英语复述了这个故事。",
+    "form": "retold"
+  },
+  "rethink rethought rethought": {
+    "en": "We rethought our plan after the meeting.",
+    "zh": "会后我们重新考虑了计划。",
+    "form": "rethought"
+  },
+  "fight fought fought": {
+    "en": "They fought hard for their rights.",
+    "zh": "他们为自己的权利奋力斗争。",
+    "form": "fought"
+  },
+  "shrink shrank shrunk": {
+    "en": "My sweater shrank in the wash.",
+    "zh": "我的毛衣洗后缩水了。",
+    "form": "shrank"
+  },
+  "spring sprang sprung": {
+    "en": "He sprang out of bed when the bell rang.",
+    "zh": "铃声一响，他就从床上跳了起来。",
+    "form": "sprang"
+  },
+  "stink stank stunk": {
+    "en": "The rubbish stank in the hot weather.",
+    "zh": "天气热，垃圾发臭了。",
+    "form": "stank"
+  },
+  "freeze froze frozen": {
+    "en": "The lake froze last winter.",
+    "zh": "去年冬天湖面结冰了。",
+    "form": "froze"
+  },
+  "weave wove woven": {
+    "en": "She wove a basket out of grass.",
+    "zh": "她用草编织了一个篮子。",
+    "form": "wove"
+  },
+  "forget forgot forgotten": {
+    "en": "I forgot to bring my keys.",
+    "zh": "我忘记带钥匙了。",
+    "form": "forgot"
+  },
+  "tread trod trodden": {
+    "en": "Someone trod on my foot in the crowd.",
+    "zh": "人群中有人踩了我的脚。",
+    "form": "trod"
+  },
+  "fall fell fallen": {
+    "en": "She fell off her bike.",
+    "zh": "她从自行车上摔了下来。",
+    "form": "fell"
+  },
+  "forgive forgave forgiven": {
+    "en": "She forgave him for being late.",
+    "zh": "她原谅了他迟到。",
+    "form": "forgave"
+  },
+  "forbid forbade forbidden": {
+    "en": "The teacher forbade us to use phones in class.",
+    "zh": "老师禁止我们在课上用手机。",
+    "form": "forbade"
+  },
+  "overtake overtook overtaken": {
+    "en": "A fast car overtook us on the hill.",
+    "zh": "一辆快车在坡上超过了我们。",
+    "form": "overtook"
+  },
+  "retake retook retaken": {
+    "en": "She retook the exam in July.",
+    "zh": "她七月重考了那门考试。",
+    "form": "retook"
+  },
+  "write wrote written": {
+    "en": "He wrote a long letter to his parents.",
+    "zh": "他给父母写了一封长信。",
+    "form": "wrote"
+  },
+  "rewrite rewrote rewritten": {
+    "en": "He rewrote the ending of the story.",
+    "zh": "他重写了故事的结尾。",
+    "form": "rewrote"
+  },
+  "strive strove striven": {
+    "en": "She strove to be the best in her class.",
+    "zh": "她努力成为班里最优秀的学生。",
+    "form": "strove"
+  },
+  "outgrow outgrew outgrown": {
+    "en": "My son outgrew his shoes in three months.",
+    "zh": "我儿子三个月就长得穿不下鞋了。",
+    "form": "outgrew"
+  },
+  "overthrow overthrew overthrown": {
+    "en": "The people overthrew the king.",
+    "zh": "人民推翻了国王。",
+    "form": "overthrew"
+  },
+  "withdraw withdrew withdrawn": {
+    "en": "She withdrew some money from the bank.",
+    "zh": "她从银行取了一些钱。",
+    "form": "withdrew"
+  },
+  "foresee foresaw foreseen": {
+    "en": "Nobody foresaw the problem.",
+    "zh": "没有人预料到这个问题。",
+    "form": "foresaw"
+  },
+  "tear tore torn": {
+    "en": "He tore the letter into pieces.",
+    "zh": "他把信撕成了碎片。",
+    "form": "tore"
+  },
+  "bear bore borne": {
+    "en": "They bore the pain in silence.",
+    "zh": "他们默默忍受着痛苦。",
+    "form": "bore"
+  },
+  "undergo underwent undergone": {
+    "en": "The city underwent great changes.",
+    "zh": "这座城市经历了巨大的变化。",
+    "form": "underwent"
+  },
+  "do did done": {
+    "en": "She did her homework before dinner.",
+    "zh": "她晚饭前做了作业。",
+    "form": "did"
+  },
+  "undo undid undone": {
+    "en": "He undid the buttons on his coat.",
+    "zh": "他解开了大衣的扣子。",
+    "form": "undid"
+  },
+  "redo redid redone": {
+    "en": "She redid her homework because of the mistakes.",
+    "zh": "因为有错，她重做了作业。",
+    "form": "redid"
+  },
+  "overdo overdid overdone": {
+    "en": "I overdid the exercise and my legs hurt.",
+    "zh": "我锻炼过度，腿都疼了。",
+    "form": "overdid"
+  },
+  "be was been": {
+    "en": "It was very cold yesterday.",
+    "zh": "昨天很冷。",
+    "form": "was"
+  },
+  "show showed shown": {
+    "en": "She showed me her new phone.",
+    "zh": "她给我看了她的新手机。",
+    "form": "showed"
+  },
+  "prove proved proven": {
+    "en": "He proved that he was right.",
+    "zh": "他证明了自己是对的。",
+    "form": "proved"
+  },
+  "sew sewed sewn": {
+    "en": "She sewed a button on my shirt.",
+    "zh": "她给我的衬衫缝了一颗扣子。",
+    "form": "sewed"
+  },
+  "sow sowed sown": {
+    "en": "They sowed the seeds in spring.",
+    "zh": "他们在春天播种。",
+    "form": "sowed"
+  },
+  "mow mowed mown": {
+    "en": "He mowed the grass on Saturday.",
+    "zh": "他星期六割了草。",
+    "form": "mowed"
+  },
+  "saw sawed sawn": {
+    "en": "He sawed the branch off the tree.",
+    "zh": "他把那根树枝从树上锯了下来。",
+    "form": "sawed"
+  },
+  "learn learnt learnt": {
+    "en": "I learnt to swim when I was six.",
+    "zh": "我六岁时学会了游泳。",
+    "form": "learnt"
+  },
+  "burn burnt burnt": {
+    "en": "She burnt her hand on the oven.",
+    "zh": "她的手被烤箱烫伤了。",
+    "form": "burnt"
+  },
+  "dream dreamt dreamt": {
+    "en": "I dreamt about my old school last night.",
+    "zh": "昨晚我梦见了以前的学校。",
+    "form": "dreamt"
+  },
+  "smell smelt smelt": {
+    "en": "The kitchen smelt of fresh bread.",
+    "zh": "厨房里有新鲜面包的气味。",
+    "form": "smelt"
+  },
+  "spell spelt spelt": {
+    "en": "You spelt my name wrong.",
+    "zh": "你把我的名字拼错了。",
+    "form": "spelt"
+  },
+  "spill spilt spilt": {
+    "en": "He spilt coffee on his shirt.",
+    "zh": "他把咖啡洒在了衬衫上。",
+    "form": "spilt"
+  },
+  "spoil spoilt spoilt": {
+    "en": "The rain spoilt our picnic.",
+    "zh": "雨破坏了我们的野餐。",
+    "form": "spoilt"
+  },
+  "lean leant leant": {
+    "en": "He leant against the wall.",
+    "zh": "他靠在墙上。",
+    "form": "leant"
+  },
+  "leap leapt leapt": {
+    "en": "The cat leapt onto the table.",
+    "zh": "猫跳到了桌子上。",
+    "form": "leapt"
+  },
+  "the lunar New Year": {
+    "en": "Many people go home for the lunar New Year.",
+    "zh": "许多人回家过农历新年。"
+  },
+  "reunion dinner": {
+    "en": "The whole family sat down for the reunion dinner.",
+    "zh": "全家人坐下来吃团圆饭。"
+  },
+  "red envelope": {
+    "en": "Grandma gave me a red envelope this morning.",
+    "zh": "今天早上奶奶给了我一个红包。"
+  },
+  "New Year pictures": {
+    "en": "People put New Year pictures on their doors.",
+    "zh": "人们在门上贴年画。"
+  },
+  "Spring Festival Gala": {
+    "en": "We watched the Spring Festival Gala together.",
+    "zh": "我们一起看了春节联欢晚会。"
+  },
+  "Spring Festival travel rush": {
+    "en": "Train tickets sell fast during the Spring Festival travel rush.",
+    "zh": "春运期间，火车票卖得很快。"
+  },
+  "set off firecrackers": {
+    "en": "People set off firecrackers to welcome the new year.",
+    "zh": "人们放鞭炮迎接新年。"
+  },
+  "lantern riddle": {
+    "en": "I solved the lantern riddle and won a prize.",
+    "zh": "我猜中了灯谜，得了奖。"
+  },
+  "Qingming Festival": {
+    "en": "Families visit the tombs of their ancestors at the Qingming Festival.",
+    "zh": "清明节时，一家人去给祖先扫墓。"
+  },
+  "sweep the tomb": {
+    "en": "We go to sweep the tomb of our grandfather every spring.",
+    "zh": "我们每年春天去给爷爷扫墓。"
+  },
+  "Double Seventh Festival": {
+    "en": "The Double Seventh Festival is based on a love story.",
+    "zh": "七夕节源于一个爱情故事。"
+  },
+  "full moon": {
+    "en": "There is a full moon in the sky tonight.",
+    "zh": "今晚天上有一轮满月。"
+  },
+  "admire the moon": {
+    "en": "We sat in the garden to admire the moon.",
+    "zh": "我们坐在花园里赏月。"
+  },
+  "Double Ninth Festival": {
+    "en": "People often climb mountains on the Double Ninth Festival.",
+    "zh": "重阳节时，人们常常去登山。"
+  },
+  "Laba Festival": {
+    "en": "Many families cook a special porridge for the Laba Festival.",
+    "zh": "腊八节时，许多家庭会煮腊八粥。"
+  },
+  "Chinese zodiac": {
+    "en": "The rat comes first in the Chinese zodiac.",
+    "zh": "鼠在十二生肖中排第一。"
+  },
+  "zodiac sign": {
+    "en": "My zodiac sign is the tiger.",
+    "zh": "我属虎。"
+  },
+  "customs and traditions": {
+    "en": "Every region has its own customs and traditions.",
+    "zh": "每个地区都有自己的风俗习惯。"
+  },
+  "good fortune": {
+    "en": "Red is believed to bring good fortune.",
+    "zh": "人们相信红色会带来好运。"
+  },
+  "pray for a good harvest": {
+    "en": "Farmers gathered to pray for a good harvest.",
+    "zh": "农民们聚在一起祈求丰收。"
+  },
+  "ward off evil": {
+    "en": "People once used red paper to ward off evil.",
+    "zh": "人们过去用红纸来辟邪。"
+  },
+  "pay a New Year call": {
+    "en": "We went to pay a New Year call on our neighbors.",
+    "zh": "我们去给邻居们拜年。"
+  },
+  "the Twenty-Four Solar Terms": {
+    "en": "Farmers planned their work by the Twenty-Four Solar Terms.",
+    "zh": "农民按照二十四节气安排农活。"
+  },
+  "Start of Spring": {
+    "en": "The Start of Spring comes in early February.",
+    "zh": "立春在二月初。"
+  },
+  "Rain Water": {
+    "en": "Rain Water is the second solar term of the year.",
+    "zh": "雨水是一年中的第二个节气。"
+  },
+  "Awakening of Insects": {
+    "en": "The weather warms up after the Awakening of Insects.",
+    "zh": "惊蛰过后，天气转暖。"
+  },
+  "Spring Equinox": {
+    "en": "Day and night are equal in length at the Spring Equinox.",
+    "zh": "春分时昼夜一样长。"
+  },
+  "Grain Rain": {
+    "en": "Grain Rain is the last solar term of spring.",
+    "zh": "谷雨是春季的最后一个节气。"
+  },
+  "Start of Summer": {
+    "en": "The Start of Summer usually falls in early May.",
+    "zh": "立夏通常在五月初。"
+  },
+  "Grain Buds": {
+    "en": "Wheat begins to ripen around Grain Buds.",
+    "zh": "小满前后，麦子开始成熟。"
+  },
+  "Grain in Ear": {
+    "en": "Farmers are busy in the fields during Grain in Ear.",
+    "zh": "芒种时节，农民在田里忙碌。"
+  },
+  "Summer Solstice": {
+    "en": "The Summer Solstice is the longest day of the year.",
+    "zh": "夏至是一年中白天最长的一天。"
+  },
+  "Minor Heat": {
+    "en": "Minor Heat comes in early July.",
+    "zh": "小暑在七月初。"
+  },
+  "Major Heat": {
+    "en": "Major Heat is often the hottest time of the year.",
+    "zh": "大暑往往是一年中最热的时候。"
+  },
+  "Start of Autumn": {
+    "en": "The days are still hot after the Start of Autumn.",
+    "zh": "立秋以后，天气仍然很热。"
+  },
+  "End of Heat": {
+    "en": "The weather slowly gets cooler after the End of Heat.",
+    "zh": "处暑过后，天气慢慢转凉。"
+  },
+  "White Dew": {
+    "en": "The nights turn cool around White Dew.",
+    "zh": "白露前后，夜里转凉。"
+  },
+  "Autumn Equinox": {
+    "en": "The nights grow longer after the Autumn Equinox.",
+    "zh": "秋分过后，夜晚越来越长。"
+  },
+  "Cold Dew": {
+    "en": "Cold Dew comes in early October.",
+    "zh": "寒露在十月初。"
+  },
+  "Frost's Descent": {
+    "en": "Frost's Descent is the last solar term of autumn.",
+    "zh": "霜降是秋季的最后一个节气。"
+  },
+  "Start of Winter": {
+    "en": "Many northern families eat dumplings at the Start of Winter.",
+    "zh": "立冬时，许多北方家庭吃饺子。"
+  },
+  "Minor Snow": {
+    "en": "Minor Snow usually falls in late November.",
+    "zh": "小雪通常在十一月下旬。"
+  },
+  "Major Snow": {
+    "en": "Major Snow comes two weeks after Minor Snow.",
+    "zh": "大雪在小雪之后两周左右。"
+  },
+  "Winter Solstice": {
+    "en": "The Winter Solstice has the longest night of the year.",
+    "zh": "冬至的夜晚是一年中最长的。"
+  },
+  "Minor Cold": {
+    "en": "Minor Cold comes in early January.",
+    "zh": "小寒在一月初。"
+  },
+  "Major Cold": {
+    "en": "Major Cold is the last of the solar terms.",
+    "zh": "大寒是最后一个节气。"
+  },
+  "Chinese cuisine": {
+    "en": "Chinese cuisine is popular all over the world.",
+    "zh": "中国菜在全世界都很受欢迎。"
+  },
+  "Sichuan cuisine": {
+    "en": "Sichuan cuisine is famous for its hot and spicy dishes.",
+    "zh": "川菜以麻辣菜肴闻名。"
+  },
+  "Cantonese cuisine": {
+    "en": "Cantonese cuisine is light and fresh.",
+    "zh": "粤菜清淡鲜美。"
+  },
+  "Shandong cuisine": {
+    "en": "Seafood plays a big part in Shandong cuisine.",
+    "zh": "海鲜在鲁菜中占重要地位。"
+  },
+  "regional cuisine": {
+    "en": "Travel is a good way to taste regional cuisine.",
+    "zh": "旅行是品尝地方菜的好办法。"
+  },
+  "local specialty": {
+    "en": "You should try this local specialty.",
+    "zh": "你应该尝尝这种当地特色菜。"
+  },
+  "make dumplings": {
+    "en": "We make dumplings together on New Year's Eve.",
+    "zh": "除夕那天我们一起包饺子。"
+  },
+  "stuffed bun": {
+    "en": "I had a stuffed bun for breakfast.",
+    "zh": "我早饭吃了一个包子。"
+  },
+  "glutinous rice": {
+    "en": "Zongzi are made with glutinous rice and wrapped in leaves.",
+    "zh": "粽子是用糯米做的，外面包着粽叶。"
+  },
+  "sticky rice": {
+    "en": "She cooked sticky rice with red beans.",
+    "zh": "她用红豆煮了糯米饭。"
+  },
+  "sticky rice dumpling": {
+    "en": "He ate a sticky rice dumpling at the Dragon Boat Festival.",
+    "zh": "端午节他吃了一个粽子。"
+  },
+  "rice cake": {
+    "en": "My aunt gave us some rice cake for the new year.",
+    "zh": "过年时姑姑给了我们一些年糕。"
+  },
+  "soybean milk": {
+    "en": "I drink a cup of soybean milk every morning.",
+    "zh": "我每天早上喝一杯豆浆。"
+  },
+  "fried dough stick": {
+    "en": "He ordered a fried dough stick and a bowl of porridge.",
+    "zh": "他点了一根油条和一碗粥。"
+  },
+  "hand-pulled noodles": {
+    "en": "Lanzhou is famous for its hand-pulled noodles.",
+    "zh": "兰州以拉面闻名。"
+  },
+  "rice noodles": {
+    "en": "People in Guilin often eat rice noodles for breakfast.",
+    "zh": "桂林人早餐常吃米粉。"
+  },
+  "Kung Pao chicken": {
+    "en": "Kung Pao chicken is cooked with peanuts.",
+    "zh": "宫保鸡丁是和花生一起炒的。"
+  },
+  "sweet and sour pork": {
+    "en": "The children love sweet and sour pork.",
+    "zh": "孩子们很喜欢吃咕噜肉。"
+  },
+  "cold dish": {
+    "en": "We ordered one cold dish and two hot dishes.",
+    "zh": "我们点了一道凉菜和两道热菜。"
+  },
+  "tea culture": {
+    "en": "Tea culture in China has a long history.",
+    "zh": "中国的茶文化历史悠久。"
+  },
+  "tea ceremony": {
+    "en": "She learned the tea ceremony from her mother.",
+    "zh": "她跟妈妈学了茶道。"
+  },
+  "Longjing tea": {
+    "en": "Longjing tea comes from Hangzhou.",
+    "zh": "龙井茶产自杭州。"
+  },
+  "tea plantation": {
+    "en": "We picked tea leaves at a tea plantation.",
+    "zh": "我们在茶园里采了茶叶。"
+  },
+  "bubble tea": {
+    "en": "She bought a cup of bubble tea after school.",
+    "zh": "放学后她买了一杯珍珠奶茶。"
+  },
+  "street food": {
+    "en": "Tourists come here to try the street food.",
+    "zh": "游客来这里品尝街头小吃。"
+  },
+  "night market": {
+    "en": "The night market opens at six.",
+    "zh": "夜市六点开始营业。"
+  },
+  "writing brush": {
+    "en": "He picked up a writing brush and wrote his name.",
+    "zh": "他拿起毛笔，写下自己的名字。"
+  },
+  "ink stick": {
+    "en": "She rubbed the ink stick slowly with some water.",
+    "zh": "她加了点水，慢慢地磨墨。"
+  },
+  "rice paper": {
+    "en": "The artist painted on rice paper.",
+    "zh": "画家在宣纸上作画。"
+  },
+  "traditional Chinese painting": {
+    "en": "He has studied traditional Chinese painting for ten years.",
+    "zh": "他学了十年国画。"
+  },
+  "ink wash painting": {
+    "en": "This ink wash painting shows a mountain in the rain.",
+    "zh": "这幅水墨画画的是雨中的山。"
+  },
+  "landscape painting": {
+    "en": "A landscape painting hangs in the hall.",
+    "zh": "大厅里挂着一幅山水画。"
+  },
+  "seal engraving": {
+    "en": "My uncle teaches seal engraving at an art school.",
+    "zh": "我叔叔在艺术学校教篆刻。"
+  },
+  "Peking Opera": {
+    "en": "My grandfather loves Peking Opera.",
+    "zh": "我爷爷很喜欢京剧。"
+  },
+  "Kunqu Opera": {
+    "en": "Kunqu Opera began in the area around Suzhou.",
+    "zh": "昆曲起源于苏州一带。"
+  },
+  "Cantonese opera": {
+    "en": "She sings Cantonese opera with her friends.",
+    "zh": "她和朋友们一起唱粤剧。"
+  },
+  "facial makeup": {
+    "en": "The red facial makeup stands for loyalty.",
+    "zh": "红色的脸谱代表忠诚。"
+  },
+  "shadow puppetry": {
+    "en": "The old man has performed shadow puppetry all his life.",
+    "zh": "这位老人演了一辈子皮影戏。"
+  },
+  "folk dance": {
+    "en": "The girls performed a folk dance on the stage.",
+    "zh": "女孩们在台上表演了民间舞蹈。"
+  },
+  "square dancing": {
+    "en": "My mother goes square dancing every evening.",
+    "zh": "我妈妈每天晚上都去跳广场舞。"
+  },
+  "Suzhou embroidery": {
+    "en": "Suzhou embroidery is known for its fine work.",
+    "zh": "苏绣以做工精细著称。"
+  },
+  "blue and white porcelain": {
+    "en": "The museum has a fine collection of blue and white porcelain.",
+    "zh": "这家博物馆收藏了许多精美的青花瓷。"
+  },
+  "jade carving": {
+    "en": "Jade carving takes great skill and patience.",
+    "zh": "玉雕需要高超的技艺和耐心。"
+  },
+  "clay figurine": {
+    "en": "He made a clay figurine of a little boy.",
+    "zh": "他捏了一个小男孩的泥人。"
+  },
+  "Tang suit": {
+    "en": "My father wore a Tang suit to the party.",
+    "zh": "我爸爸穿着唐装去参加聚会。"
+  },
+  "the game of Go": {
+    "en": "He learned the game of Go at the age of five.",
+    "zh": "他五岁学会了下围棋。"
+  },
+  "the Analects of Confucius": {
+    "en": "We read the Analects of Confucius in class.",
+    "zh": "我们在课上读《论语》。"
+  },
+  "The Art of War": {
+    "en": "The Art of War was written by Sun Tzu.",
+    "zh": "《孙子兵法》是孙武写的。"
+  },
+  "the Four Books and Five Classics": {
+    "en": "Scholars had to study the Four Books and Five Classics.",
+    "zh": "读书人必须学习四书五经。"
+  },
+  "the Book of Songs": {
+    "en": "This poem comes from the Book of Songs.",
+    "zh": "这首诗出自《诗经》。"
+  },
+  "Records of the Grand Historian": {
+    "en": "Sima Qian wrote Records of the Grand Historian.",
+    "zh": "司马迁写了《史记》。"
+  },
+  "Tang poetry": {
+    "en": "Children learn Tang poetry at an early age.",
+    "zh": "孩子们很小就学唐诗。"
+  },
+  "Dream of the Red Chamber": {
+    "en": "She has read Dream of the Red Chamber three times.",
+    "zh": "她读过三遍《红楼梦》。"
+  },
+  "Romance of the Three Kingdoms": {
+    "en": "The film is based on Romance of the Three Kingdoms.",
+    "zh": "这部电影改编自《三国演义》。"
+  },
+  "Water Margin": {
+    "en": "Water Margin tells the stories of 108 heroes.",
+    "zh": "《水浒传》讲述了一百零八位好汉的故事。"
+  },
+  "the Four Great Classical Novels": {
+    "en": "Have you read any of the Four Great Classical Novels?",
+    "zh": "四大名著你读过哪一部？"
+  },
+  "the Monkey King": {
+    "en": "The Monkey King can change into seventy-two forms.",
+    "zh": "孙悟空会七十二变。"
+  },
+  "respect the elderly": {
+    "en": "Children are taught to respect the elderly.",
+    "zh": "孩子们从小就被教导要尊敬老人。"
+  },
+  "yin and yang": {
+    "en": "A healthy body needs a balance of yin and yang.",
+    "zh": "身体健康需要阴阳平衡。"
+  },
+  "feng shui": {
+    "en": "They chose the house for its good feng shui.",
+    "zh": "他们看中这所房子的风水好。"
+  },
+  "school of thought": {
+    "en": "Confucianism is an important school of thought.",
+    "zh": "儒家是一个重要的思想流派。"
+  },
+  "Chinese character": {
+    "en": "How do you write this Chinese character?",
+    "zh": "这个汉字怎么写？"
+  },
+  "oracle bone inscriptions": {
+    "en": "The oracle bone inscriptions are over 3,000 years old.",
+    "zh": "这些甲骨文有三千多年的历史。"
+  },
+  "simplified Chinese": {
+    "en": "The book is printed in simplified Chinese.",
+    "zh": "这本书是用简体中文印的。"
+  },
+  "traditional Chinese characters": {
+    "en": "People in Hong Kong use traditional Chinese characters.",
+    "zh": "香港人使用繁体字。"
+  },
+  "ancient poem": {
+    "en": "The boy can recite this ancient poem.",
+    "zh": "这个男孩会背这首古诗。"
+  },
+  "be a symbol of": {
+    "en": "The dove is thought to be a symbol of peace.",
+    "zh": "鸽子被看作是和平的象征。"
+  },
+  "imperial examination": {
+    "en": "He passed the imperial examination at the age of thirty.",
+    "zh": "他三十岁时考中了科举。"
+  },
+  "the Shang Dynasty": {
+    "en": "This bronze pot was made in the Shang Dynasty.",
+    "zh": "这件铜器是商朝制造的。"
+  },
+  "the Zhou Dynasty": {
+    "en": "The Zhou Dynasty lasted about 800 years.",
+    "zh": "周朝持续了大约八百年。"
+  },
+  "the Qin Dynasty": {
+    "en": "The Qin Dynasty was the first to unify China.",
+    "zh": "秦朝首次统一了中国。"
+  },
+  "the Han Dynasty": {
+    "en": "Paper was improved in the Han Dynasty.",
+    "zh": "汉朝时，造纸技术得到了改进。"
+  },
+  "the Song Dynasty": {
+    "en": "Trade was very active in the Song Dynasty.",
+    "zh": "宋朝的贸易十分活跃。"
+  },
+  "the Yuan Dynasty": {
+    "en": "Marco Polo came to China during the Yuan Dynasty.",
+    "zh": "马可·波罗在元朝时来到中国。"
+  },
+  "the Ming Dynasty": {
+    "en": "The wall was rebuilt in the Ming Dynasty.",
+    "zh": "这段城墙是明朝重修的。"
+  },
+  "the Qing Dynasty": {
+    "en": "This house was built in the Qing Dynasty.",
+    "zh": "这座房子建于清朝。"
+  },
+  "the Spring and Autumn Period": {
+    "en": "Confucius lived in the Spring and Autumn Period.",
+    "zh": "孔子生活在春秋时期。"
+  },
+  "imperial court": {
+    "en": "He served as an official at the imperial court.",
+    "zh": "他曾在朝廷做官。"
+  },
+  "feudal society": {
+    "en": "Women had few rights in feudal society.",
+    "zh": "在封建社会，妇女几乎没有什么权利。"
+  },
+  "Four Great Inventions": {
+    "en": "The compass is one of the Four Great Inventions.",
+    "zh": "指南针是四大发明之一。"
+  },
+  "movable-type printing": {
+    "en": "Bi Sheng invented movable-type printing.",
+    "zh": "毕昇发明了活字印刷术。"
+  },
+  "the Maritime Silk Road": {
+    "en": "Quanzhou was a major port on the Maritime Silk Road.",
+    "zh": "泉州是海上丝绸之路的重要港口。"
+  },
+  "the Ancient Tea-Horse Road": {
+    "en": "Lijiang was an important stop on the Ancient Tea-Horse Road.",
+    "zh": "丽江是茶马古道上的重要一站。"
+  },
+  "trade route": {
+    "en": "The river was once a busy trade route.",
+    "zh": "这条河曾是一条繁忙的商路。"
+  },
+  "Zheng He's voyages": {
+    "en": "Zheng He's voyages began in 1405.",
+    "zh": "郑和下西洋始于1405年。"
+  },
+  "cultural relic": {
+    "en": "This cup is a rare cultural relic.",
+    "zh": "这个杯子是一件罕见的文物。"
+  },
+  "the Chinese nation": {
+    "en": "The Yellow River is the cradle of the Chinese nation.",
+    "zh": "黄河是中华民族的摇篮。"
+  },
+  "from generation to generation": {
+    "en": "The skill has been handed down from generation to generation.",
+    "zh": "这门手艺代代相传。"
+  },
+  "the Temple of Heaven": {
+    "en": "Emperors prayed for good harvests at the Temple of Heaven.",
+    "zh": "皇帝在天坛祈求丰收。"
+  },
+  "the Beijing Central Axis": {
+    "en": "The Beijing Central Axis is 7.8 kilometers long.",
+    "zh": "北京中轴线全长7.8公里。"
+  },
+  "the Yungang Grottoes": {
+    "en": "The Yungang Grottoes are in Datong, Shanxi.",
+    "zh": "云冈石窟位于山西大同。"
+  },
+  "the Leshan Giant Buddha": {
+    "en": "The Leshan Giant Buddha is 71 meters tall.",
+    "zh": "乐山大佛高71米。"
+  },
+  "the Classical Gardens of Suzhou": {
+    "en": "We spent two days in the Classical Gardens of Suzhou.",
+    "zh": "我们在苏州古典园林玩了两天。"
+  },
+  "the Old Town of Lijiang": {
+    "en": "Small bridges cross the streams in the Old Town of Lijiang.",
+    "zh": "丽江古城里，一座座小桥架在溪流上。"
+  },
+  "the Three Gorges": {
+    "en": "We took a boat trip through the Three Gorges.",
+    "zh": "我们乘船游览了三峡。"
+  },
+  "Mount Tai": {
+    "en": "We watched the sunrise from the top of Mount Tai.",
+    "zh": "我们在泰山顶上看了日出。"
+  },
+  "the Dujiangyan Irrigation System": {
+    "en": "The Dujiangyan Irrigation System is still in use today.",
+    "zh": "都江堰水利工程至今仍在使用。"
+  },
+  "Hukou Waterfall": {
+    "en": "Hukou Waterfall is on the Yellow River.",
+    "zh": "壶口瀑布在黄河上。"
+  },
+  "Poyang Lake": {
+    "en": "Thousands of birds spend the winter at Poyang Lake.",
+    "zh": "成千上万只鸟在鄱阳湖过冬。"
+  },
+  "Qinghai Lake": {
+    "en": "Qinghai Lake is the largest lake in China.",
+    "zh": "青海湖是中国最大的湖。"
+  },
+  "world heritage site": {
+    "en": "The old town is a world heritage site.",
+    "zh": "这座古城是世界遗产。"
+  },
+  "intangible cultural heritage": {
+    "en": "Paper-cutting is part of China's intangible cultural heritage.",
+    "zh": "剪纸是中国的非物质文化遗产。"
+  },
+  "city wall": {
+    "en": "You can ride a bike on the city wall in Xi'an.",
+    "zh": "在西安，你可以在城墙上骑自行车。"
+  },
+  "courtyard house": {
+    "en": "He grew up in an old courtyard house in Beijing.",
+    "zh": "他在北京的一座老四合院里长大。"
+  },
+  "stone lion": {
+    "en": "A stone lion stands on each side of the gate.",
+    "zh": "大门两边各立着一只石狮子。"
+  },
+  "ancient town": {
+    "en": "The ancient town lies beside a quiet river.",
+    "zh": "古镇坐落在一条安静的河边。"
+  },
+  "wooden structure": {
+    "en": "The wooden structure has stood for 900 years.",
+    "zh": "这座木结构建筑已经矗立了九百年。"
+  },
+  "arch bridge": {
+    "en": "The stone arch bridge is over 1,000 years old.",
+    "zh": "这座石拱桥有一千多年历史了。"
+  },
+  "rice terrace": {
+    "en": "Each rice terrace is filled with water in spring.",
+    "zh": "春天，每块梯田里都灌满了水。"
+  },
+  "stilt house": {
+    "en": "They live in a stilt house beside the river.",
+    "zh": "他们住在河边的一座吊脚楼里。"
+  },
+  "attract visitors": {
+    "en": "The new museum will attract visitors from abroad.",
+    "zh": "新博物馆将吸引国外的游客。"
+  },
+  "plum blossom": {
+    "en": "The plum blossom opens in the cold of winter.",
+    "zh": "梅花在寒冬开放。"
+  },
+  "national treasure": {
+    "en": "The giant panda is a national treasure.",
+    "zh": "大熊猫是国宝。"
+  },
+  "the South China Sea": {
+    "en": "There are many islands in the South China Sea.",
+    "zh": "南海上有许多岛屿。"
+  },
+  "autonomous region": {
+    "en": "Guangxi is an autonomous region in southern China.",
+    "zh": "广西是中国南部的一个自治区。"
+  },
+  "special administrative region": {
+    "en": "Macao is a special administrative region of China.",
+    "zh": "澳门是中国的特别行政区。"
+  },
+  "ethnic group": {
+    "en": "Each ethnic group has its own festivals.",
+    "zh": "每个民族都有自己的节日。"
+  },
+  "ethnic minority": {
+    "en": "The song comes from an ethnic minority in Yunnan.",
+    "zh": "这首歌来自云南的一个少数民族。"
+  },
+  "traditional Chinese medicine": {
+    "en": "She studies traditional Chinese medicine at university.",
+    "zh": "她在大学学中医。"
+  },
+  "herbal medicine": {
+    "en": "The doctor gave him some herbal medicine.",
+    "zh": "医生给他开了些草药。"
+  },
+  "feel the pulse": {
+    "en": "The doctor will feel the pulse on both wrists.",
+    "zh": "医生会在两只手腕上把脉。"
+  },
+  "Compendium of Materia Medica": {
+    "en": "Li Shizhen spent 27 years on the Compendium of Materia Medica.",
+    "zh": "李时珍用了27年写《本草纲目》。"
+  },
+  "physical fitness": {
+    "en": "Running can improve your physical fitness.",
+    "zh": "跑步可以增强体质。"
+  },
+  "rural revitalization": {
+    "en": "Tourism has helped rural revitalization in this county.",
+    "zh": "旅游业帮助了这个县的乡村振兴。"
+  },
+  "poverty alleviation": {
+    "en": "Education plays a key role in poverty alleviation.",
+    "zh": "教育在扶贫中起关键作用。"
+  },
+  "lift people out of poverty": {
+    "en": "New roads helped lift people out of poverty.",
+    "zh": "新修的公路帮助人们脱贫。"
+  },
+  "migrant worker": {
+    "en": "His father is a migrant worker in Shenzhen.",
+    "zh": "他爸爸在深圳务工。"
+  },
+  "left-behind children": {
+    "en": "The volunteers read stories to left-behind children.",
+    "zh": "志愿者给留守儿童读故事。"
+  },
+  "elderly care": {
+    "en": "The town needs better elderly care services.",
+    "zh": "这个镇需要更好的养老服务。"
+  },
+  "vocational education": {
+    "en": "Vocational education helps young people find jobs.",
+    "zh": "职业教育帮助年轻人找到工作。"
+  },
+  "equal access to education": {
+    "en": "All children should have equal access to education.",
+    "zh": "所有孩子都应有平等的受教育机会。"
+  },
+  "community canteen": {
+    "en": "My grandparents have lunch at the community canteen.",
+    "zh": "我爷爷奶奶在社区食堂吃午饭。"
+  },
+  "living standard": {
+    "en": "The living standard in the village has improved a lot.",
+    "zh": "村里的生活水平提高了很多。"
+  },
+  "sense of happiness": {
+    "en": "Clean parks add to people's sense of happiness.",
+    "zh": "干净的公园增强了人们的幸福感。"
+  },
+  "common prosperity": {
+    "en": "The goal of the policy is common prosperity.",
+    "zh": "这项政策的目标是共同富裕。"
+  },
+  "moderately prosperous society": {
+    "en": "China set the goal of building a moderately prosperous society.",
+    "zh": "中国提出了建设小康社会的目标。"
+  },
+  "food security": {
+    "en": "New kinds of rice help protect food security.",
+    "zh": "新的水稻品种有助于保障粮食安全。"
+  },
+  "Clean Plate Campaign": {
+    "en": "The Clean Plate Campaign asks people not to waste food.",
+    "zh": "光盘行动呼吁人们不要浪费粮食。"
+  },
+  "the real economy": {
+    "en": "Banks should do more to support the real economy.",
+    "zh": "银行应该更多地支持实体经济。"
+  },
+  "the sharing economy": {
+    "en": "Shared bikes are part of the sharing economy.",
+    "zh": "共享单车是共享经济的一部分。"
+  },
+  "economic globalization": {
+    "en": "Economic globalization has changed the way we do business.",
+    "zh": "经济全球化改变了我们做生意的方式。"
+  },
+  "foreign trade": {
+    "en": "Foreign trade is important to this port city.",
+    "zh": "对外贸易对这座港口城市很重要。"
+  },
+  "domestic demand": {
+    "en": "The government hopes to increase domestic demand.",
+    "zh": "政府希望扩大内需。"
+  },
+  "high-quality development": {
+    "en": "Innovation is the key to high-quality development.",
+    "zh": "创新是高质量发展的关键。"
+  },
+  "scan the QR code": {
+    "en": "Please scan the QR code to pay.",
+    "zh": "请扫二维码付款。"
+  },
+  "express delivery": {
+    "en": "The package came by express delivery.",
+    "zh": "包裹是快递送来的。"
+  },
+  "food delivery": {
+    "en": "He works for a food delivery company.",
+    "zh": "他在一家外卖公司工作。"
+  },
+  "short video": {
+    "en": "She made a short video about her hometown.",
+    "zh": "她拍了一段介绍家乡的短视频。"
+  },
+  "new energy vehicle": {
+    "en": "Every new energy vehicle here has a green number plate.",
+    "zh": "这里的新能源汽车都挂绿色车牌。"
+  },
+  "5G network": {
+    "en": "The village now has a 5G network.",
+    "zh": "村里现在有了5G网络。"
+  },
+  "Tiangong Space Station": {
+    "en": "Three astronauts are working in the Tiangong Space Station.",
+    "zh": "三名航天员正在天宫空间站工作。"
+  },
+  "manned spaceflight": {
+    "en": "China's first manned spaceflight took place in 2003.",
+    "zh": "中国首次载人航天飞行是在2003年。"
+  },
+  "lunar exploration": {
+    "en": "The rocket was built for lunar exploration.",
+    "zh": "这枚火箭是为探月而造的。"
+  },
+  "BeiDou Navigation Satellite System": {
+    "en": "Many phones use the BeiDou Navigation Satellite System.",
+    "zh": "许多手机使用北斗卫星导航系统。"
+  },
+  "the South-to-North Water Diversion Project": {
+    "en": "The South-to-North Water Diversion Project brings water to Beijing.",
+    "zh": "南水北调工程把水送到北京。"
+  },
+  "Greater Bay Area": {
+    "en": "Shenzhen is one of the cities in the Greater Bay Area.",
+    "zh": "深圳是大湾区的城市之一。"
+  },
+  "small and micro businesses": {
+    "en": "The bank offers loans to small and micro businesses.",
+    "zh": "这家银行向小微企业提供贷款。"
+  },
+  "middle-income group": {
+    "en": "The middle-income group is growing quickly.",
+    "zh": "中等收入群体正在迅速扩大。"
+  },
+  "craftsman spirit": {
+    "en": "The craftsman spirit means doing every step with care.",
+    "zh": "工匠精神就是用心做好每一步。"
+  },
+  "national rejuvenation": {
+    "en": "Science and education are key to national rejuvenation.",
+    "zh": "科技和教育是民族复兴的关键。"
+  },
+  "range hood": {
+    "en": "Turn on the range hood before you fry the fish.",
+    "zh": "煎鱼前先打开抽油烟机。"
+  },
+  "gas stove": {
+    "en": "She prefers a gas stove because it heats up quickly.",
+    "zh": "她更喜欢燃气灶，因为升温快。"
+  },
+  "induction cooktop": {
+    "en": "An induction cooktop only works with pans that a magnet sticks to.",
+    "zh": "电磁炉只能用磁铁吸得住的锅。"
+  },
+  "rice cooker": {
+    "en": "Just add rice and water to the rice cooker and press the button.",
+    "zh": "把米和水放进电饭煲，按下按钮就行。"
+  },
+  "pressure cooker": {
+    "en": "Beans get soft in twenty minutes in a pressure cooker.",
+    "zh": "豆子用高压锅煮二十分钟就软了。"
+  },
+  "slow cooker": {
+    "en": "I put the beef in the slow cooker before I left for work.",
+    "zh": "上班前，我把牛肉放进了慢炖锅。"
+  },
+  "air fryer": {
+    "en": "The chicken wings came out of the air fryer nice and crispy.",
+    "zh": "从空气炸锅里拿出来的鸡翅又香又脆。"
+  },
+  "food processor": {
+    "en": "You can chop all the vegetables in the food processor.",
+    "zh": "你可以把所有蔬菜都用食物处理机切碎。"
+  },
+  "water dispenser": {
+    "en": "Our water dispenser has both hot and cold water.",
+    "zh": "我们家的饮水机冷热水都有。"
+  },
+  "garbage disposal": {
+    "en": "Don't put bones or oil down the garbage disposal.",
+    "zh": "别把骨头或油倒进厨余垃圾处理器。"
+  },
+  "cutting board": {
+    "en": "Use a separate cutting board for raw meat.",
+    "zh": "切生肉要用单独的砧板。"
+  },
+  "paring knife": {
+    "en": "A paring knife is just right for peeling apples.",
+    "zh": "水果刀削苹果正合适。"
+  },
+  "knife sharpener": {
+    "en": "This knife is dull. Where is the knife sharpener?",
+    "zh": "这把刀钝了，磨刀器在哪儿？"
+  },
+  "garlic press": {
+    "en": "A garlic press saves you from chopping garlic by hand.",
+    "zh": "有了压蒜器，就不用手工切蒜了。"
+  },
+  "can opener": {
+    "en": "I bought a can of tuna but forgot to bring a can opener.",
+    "zh": "我买了一罐金枪鱼，却忘了带开罐器。"
+  },
+  "bottle opener": {
+    "en": "Is there a bottle opener for these beers?",
+    "zh": "有开这些啤酒的开瓶器吗？"
+  },
+  "mixing bowl": {
+    "en": "Crack four eggs into a large mixing bowl.",
+    "zh": "把四个鸡蛋打进一个大搅拌碗里。"
+  },
+  "measuring spoon": {
+    "en": "Use a measuring spoon so you don't add too much salt.",
+    "zh": "用量勺，免得盐放多了。"
+  },
+  "baking sheet": {
+    "en": "Place the cookies on a baking sheet, leaving some space between them.",
+    "zh": "把饼干放到烤盘上，中间留些空隙。"
+  },
+  "oven mitt": {
+    "en": "Put on an oven mitt before you take the tray out.",
+    "zh": "把烤盘拿出来之前，先戴上烤箱手套。"
+  },
+  "serving spoon": {
+    "en": "There is a serving spoon for each dish, so please don't use your own chopsticks.",
+    "zh": "每道菜都配了公勺，请不要用自己的筷子夹。"
+  },
+  "lunch box": {
+    "en": "He heats up his lunch box in the office microwave.",
+    "zh": "他用办公室的微波炉热饭盒。"
+  },
+  "airtight container": {
+    "en": "Keep the cookies in an airtight container so they stay crisp.",
+    "zh": "饼干要放在密封盒里才能保持酥脆。"
+  },
+  "plastic wrap": {
+    "en": "Cover the bowl with plastic wrap and put it in the fridge.",
+    "zh": "用保鲜膜把碗包好，放进冰箱。"
+  },
+  "aluminum foil": {
+    "en": "Wrap the potatoes in aluminum foil before you bake them.",
+    "zh": "烤土豆之前，先用锡纸包起来。"
+  },
+  "parchment paper": {
+    "en": "Line the pan with parchment paper so the cake won't stick.",
+    "zh": "在烤盘里铺一张烘焙纸，蛋糕就不会粘。"
+  },
+  "ziplock bag": {
+    "en": "I packed my toothbrush in a ziplock bag.",
+    "zh": "我把牙刷装进了一个密封袋。"
+  },
+  "dish rack": {
+    "en": "Leave the plates in the dish rack to dry.",
+    "zh": "把盘子放在沥水碗架上晾干。"
+  },
+  "dish towel": {
+    "en": "She dried the glasses with a clean dish towel.",
+    "zh": "她用干净的擦碗布把玻璃杯擦干。"
+  },
+  "scouring pad": {
+    "en": "A scouring pad will scratch a non-stick pan.",
+    "zh": "百洁布会刮花不粘锅。"
+  },
+  "low heat": {
+    "en": "Cook the eggs over low heat so they don't burn.",
+    "zh": "用小火煎蛋，免得煎糊。"
+  },
+  "medium heat": {
+    "en": "Cook the pancakes over medium heat for two minutes on each side.",
+    "zh": "用中火煎薄饼，每面煎两分钟。"
+  },
+  "high heat": {
+    "en": "Stir-fry the beef over high heat for one minute.",
+    "zh": "用大火把牛肉翻炒一分钟。"
+  },
+  "oyster sauce": {
+    "en": "Add a spoon of oyster sauce to the vegetables.",
+    "zh": "往青菜里加一勺蚝油。"
+  },
+  "chili sauce": {
+    "en": "Would you like some chili sauce with your noodles?",
+    "zh": "面条要加点辣椒酱吗？"
+  },
+  "cooking wine": {
+    "en": "A little cooking wine takes away the smell of the fish.",
+    "zh": "加一点料酒可以去掉鱼腥味。"
+  },
+  "sesame oil": {
+    "en": "A few drops of sesame oil make the soup smell wonderful.",
+    "zh": "滴几滴香油，汤闻起来特别香。"
+  },
+  "vegetable oil": {
+    "en": "Heat two spoons of vegetable oil in the wok.",
+    "zh": "在炒锅里倒两勺植物油烧热。"
+  },
+  "black pepper": {
+    "en": "He likes a lot of black pepper on his steak.",
+    "zh": "他喜欢在牛排上多撒黑胡椒。"
+  },
+  "star anise": {
+    "en": "Beef stew tastes better with a piece of star anise.",
+    "zh": "炖牛肉时放一颗八角更好吃。"
+  },
+  "brown sugar": {
+    "en": "Ginger tea with brown sugar warms you up in winter.",
+    "zh": "冬天喝杯红糖姜茶，全身都暖和。"
+  },
+  "baking powder": {
+    "en": "The cake didn't rise because I forgot the baking powder.",
+    "zh": "我忘了放泡打粉，蛋糕没有发起来。"
+  },
+  "garlic chives": {
+    "en": "Dumplings filled with eggs and garlic chives are my favorite.",
+    "zh": "我最爱吃韭菜鸡蛋馅的饺子。"
+  },
+  "napa cabbage": {
+    "en": "In the north, people buy a lot of napa cabbage before winter.",
+    "zh": "在北方，人们入冬前会买很多大白菜。"
+  },
+  "bok choy": {
+    "en": "Bok choy only needs a minute or two in the wok.",
+    "zh": "小白菜在锅里炒一两分钟就好。"
+  },
+  "winter melon": {
+    "en": "Winter melon soup is light and good for hot days.",
+    "zh": "冬瓜汤清淡，适合热天喝。"
+  },
+  "bitter melon": {
+    "en": "Bitter melon is an acquired taste, but my dad loves it.",
+    "zh": "苦瓜要慢慢才吃得惯，不过我爸很爱吃。"
+  },
+  "lotus root": {
+    "en": "She cooked pork ribs with lotus root.",
+    "zh": "她做了莲藕排骨。"
+  },
+  "bamboo shoot": {
+    "en": "Fresh bamboo shoots are sold in spring.",
+    "zh": "春天有新鲜竹笋卖。",
+    "form": "bamboo shoots"
+  },
+  "wood ear": {
+    "en": "Wood ear has almost no taste, but it is nice and crunchy.",
+    "zh": "木耳几乎没有味道，但口感爽脆。"
+  },
+  "spare ribs": {
+    "en": "We had sweet and sour spare ribs for dinner.",
+    "zh": "我们晚饭吃了糖醋排骨。"
+  },
+  "chicken wing": {
+    "en": "He ate ten chicken wings in one go.",
+    "zh": "他一口气吃了十个鸡翅。",
+    "form": "chicken wings"
+  },
+  "egg white": {
+    "en": "Beat the egg whites until they are stiff.",
+    "zh": "把蛋清打到硬挺。",
+    "form": "egg whites"
+  },
+  "egg yolk": {
+    "en": "Separate the egg yolk from the white.",
+    "zh": "把蛋黄和蛋清分开。"
+  },
+  "sea bass": {
+    "en": "We steamed a sea bass with ginger and scallions.",
+    "zh": "我们用姜和葱清蒸了一条海鲈鱼。"
+  },
+  "brown rice": {
+    "en": "Brown rice takes longer to cook than white rice.",
+    "zh": "糙米比白米煮的时间更长。"
+  },
+  "TV stand": {
+    "en": "The TV stand has two drawers for the remote controls.",
+    "zh": "电视柜有两个抽屉，可以放遥控器。"
+  },
+  "throw pillow": {
+    "en": "She bought two throw pillows to go with the sofa.",
+    "zh": "她买了两个抱枕来搭配沙发。",
+    "form": "throw pillows"
+  },
+  "floor lamp": {
+    "en": "I put a floor lamp next to the sofa for reading.",
+    "zh": "我在沙发旁放了一盏落地灯，方便看书。"
+  },
+  "picture frame": {
+    "en": "He put the photo in a wooden picture frame.",
+    "zh": "他把照片放进一个木相框里。"
+  },
+  "bunk bed": {
+    "en": "The two brothers sleep in a bunk bed.",
+    "zh": "两兄弟睡上下铺。"
+  },
+  "sofa bed": {
+    "en": "Our guests slept on the sofa bed in the living room.",
+    "zh": "客人睡在客厅的沙发床上。"
+  },
+  "shoe rack": {
+    "en": "There is no more room on the shoe rack.",
+    "zh": "鞋架上已经放不下了。"
+  },
+  "coat rack": {
+    "en": "Hang your jacket on the coat rack by the door.",
+    "zh": "把外套挂在门边的衣帽架上。"
+  },
+  "folding chair": {
+    "en": "We keep a few folding chairs for when friends come over.",
+    "zh": "我们备了几把折叠椅，朋友来的时候用。",
+    "form": "folding chairs"
+  },
+  "air purifier": {
+    "en": "The air purifier is on all day when the air outside is bad.",
+    "zh": "外面空气不好时，空气净化器整天开着。"
+  },
+  "space heater": {
+    "en": "Turn off the space heater before you go to bed.",
+    "zh": "睡觉前把取暖器关掉。"
+  },
+  "underfloor heating": {
+    "en": "With underfloor heating, you can walk barefoot at home in winter.",
+    "zh": "有了地暖，冬天在家可以光脚走路。"
+  },
+  "bed frame": {
+    "en": "The bed frame squeaks every time I turn over.",
+    "zh": "我每次翻身，床架都吱吱响。"
+  },
+  "mattress pad": {
+    "en": "She put a mattress pad on the bed to make it softer.",
+    "zh": "她在床上铺了一层床褥，睡起来更软。"
+  },
+  "fitted sheet": {
+    "en": "A fitted sheet has elastic edges, so it stays in place.",
+    "zh": "床笠四边有松紧带，不会移位。"
+  },
+  "duvet cover": {
+    "en": "Changing a duvet cover on your own is hard work.",
+    "zh": "一个人换被套很费劲。"
+  },
+  "electric blanket": {
+    "en": "I turn on the electric blanket ten minutes before bed.",
+    "zh": "我睡前十分钟打开电热毯。"
+  },
+  "sleep mask": {
+    "en": "He wears a sleep mask on long flights.",
+    "zh": "坐长途飞机时，他会戴眼罩。"
+  },
+  "shower curtain": {
+    "en": "Close the shower curtain so the water stays in the tub.",
+    "zh": "拉上浴帘，别让水溅出浴缸。"
+  },
+  "bath mat": {
+    "en": "Step onto the bath mat so you don't slip.",
+    "zh": "踩在浴室地垫上，免得滑倒。"
+  },
+  "bath towel": {
+    "en": "He came out of the bathroom with a bath towel around his waist.",
+    "zh": "他腰上围着浴巾从浴室走了出来。"
+  },
+  "towel rack": {
+    "en": "There are clean towels on the towel rack.",
+    "zh": "毛巾架上有干净的毛巾。"
+  },
+  "toilet seat": {
+    "en": "Please put the toilet seat down when you finish.",
+    "zh": "用完后请放下马桶圈。"
+  },
+  "toilet brush": {
+    "en": "We need a new toilet brush for the bathroom.",
+    "zh": "卫生间需要换一把新马桶刷。"
+  },
+  "medicine cabinet": {
+    "en": "The Band-Aids are in the medicine cabinet above the sink.",
+    "zh": "创可贴在水池上方的镜柜里。"
+  },
+  "hand soap": {
+    "en": "We've run out of hand soap in the kitchen.",
+    "zh": "厨房的洗手液用完了。"
+  },
+  "electric toothbrush": {
+    "en": "My dentist told me to use an electric toothbrush.",
+    "zh": "牙医叫我用电动牙刷。"
+  },
+  "facial cleanser": {
+    "en": "Use a gentle facial cleanser if your skin is dry.",
+    "zh": "皮肤干的话，要用温和的洗面奶。"
+  },
+  "shaving cream": {
+    "en": "He ran out of shaving cream and had to use soap.",
+    "zh": "他的剃须膏用完了，只好用肥皂。"
+  },
+  "robot vacuum": {
+    "en": "The robot vacuum got stuck under the sofa again.",
+    "zh": "扫地机器人又卡在沙发底下了。"
+  },
+  "rubber gloves": {
+    "en": "Wear rubber gloves when you clean the toilet.",
+    "zh": "刷马桶时要戴橡胶手套。"
+  },
+  "air freshener": {
+    "en": "She put an air freshener in the bathroom.",
+    "zh": "她在卫生间放了一瓶空气清新剂。"
+  },
+  "air out": {
+    "en": "Open the windows and air out the room for a while.",
+    "zh": "打开窗户，给房间通通风。"
+  },
+  "take out the trash": {
+    "en": "It's your turn to take out the trash tonight.",
+    "zh": "今晚轮到你倒垃圾了。"
+  },
+  "spin cycle": {
+    "en": "The washing machine shakes a lot during the spin cycle.",
+    "zh": "洗衣机在脱水时晃得厉害。"
+  },
+  "hand wash": {
+    "en": "You should hand wash this sweater in cold water.",
+    "zh": "这件毛衣要用冷水手洗。"
+  },
+  "tumble dry": {
+    "en": "The label says you can tumble dry it on low heat.",
+    "zh": "标签上说可以低温烘干。"
+  },
+  "drying rack": {
+    "en": "On rainy days, I put the drying rack in the living room.",
+    "zh": "下雨天，我把晾衣架放在客厅里。"
+  },
+  "lint roller": {
+    "en": "Use a lint roller to get the cat hair off your coat.",
+    "zh": "用粘毛滚筒把大衣上的猫毛粘掉。"
+  },
+  "power strip": {
+    "en": "All my chargers are plugged into one power strip.",
+    "zh": "我的充电器全插在一个插线板上。"
+  },
+  "water meter": {
+    "en": "Someone comes to read the water meter every two months.",
+    "zh": "每两个月有人来抄一次水表。"
+  },
+  "electric drill": {
+    "en": "I borrowed an electric drill to put up the shelf.",
+    "zh": "我借了一把电钻来装搁板。"
+  },
+  "duct tape": {
+    "en": "He fixed the broken pipe with duct tape for now.",
+    "zh": "他先用强力胶带把破水管缠住。"
+  },
+  "super glue": {
+    "en": "A drop of super glue will fix the handle.",
+    "zh": "滴一滴强力胶就能把把手粘好。"
+  },
+  "paint roller": {
+    "en": "A paint roller is much faster than a brush for walls.",
+    "zh": "刷墙时，油漆滚筒比刷子快得多。"
+  },
+  "instruction manual": {
+    "en": "I threw away the instruction manual by mistake.",
+    "zh": "我不小心把说明书扔了。"
+  },
+  "moving company": {
+    "en": "We hired a moving company to carry the piano.",
+    "zh": "我们请了搬家公司来搬钢琴。"
+  },
+  "sweater vest": {
+    "en": "She wore a sweater vest over a white shirt.",
+    "zh": "她在白衬衫外面套了一件毛背心。"
+  },
+  "tank top": {
+    "en": "It was so hot that he wore a tank top and shorts.",
+    "zh": "天太热了，他穿着无袖背心和短裤。"
+  },
+  "dress shirt": {
+    "en": "He ironed his dress shirt before the interview.",
+    "zh": "面试前，他熨了一下正装衬衫。"
+  },
+  "down jacket": {
+    "en": "You'll need a down jacket for winter in Harbin.",
+    "zh": "去哈尔滨过冬，你得有一件羽绒服。"
+  },
+  "trench coat": {
+    "en": "She looked very smart in a beige trench coat.",
+    "zh": "她穿着米色风衣，显得很精神。"
+  },
+  "denim jacket": {
+    "en": "A denim jacket goes with almost anything.",
+    "zh": "牛仔外套几乎配什么都行。"
+  },
+  "evening gown": {
+    "en": "The actress wore a long red evening gown.",
+    "zh": "那位女演员穿着一条红色的长款晚礼服。"
+  },
+  "cargo pants": {
+    "en": "These cargo pants have six pockets.",
+    "zh": "这条工装裤有六个口袋。"
+  },
+  "pleated skirt": {
+    "en": "She wore a white blouse and a pleated skirt.",
+    "zh": "她穿着白衬衫和百褶裙。"
+  },
+  "thermal underwear": {
+    "en": "Wear thermal underwear under your jeans; it's freezing out there.",
+    "zh": "牛仔裤里面穿上保暖内衣，外面冷极了。"
+  },
+  "rain boots": {
+    "en": "The kids put on their rain boots and jumped in the puddles.",
+    "zh": "孩子们穿上雨靴，在水坑里蹦跳。"
+  },
+  "bucket hat": {
+    "en": "A bucket hat keeps the sun off your face and neck.",
+    "zh": "渔夫帽可以给脸和脖子遮阳。"
+  },
+  "fanny pack": {
+    "en": "I keep my phone and passport in a fanny pack when I travel.",
+    "zh": "旅行时，我把手机和护照放在腰包里。"
+  },
+  "polka dot": {
+    "en": "She wore a red dress with a white polka dot pattern.",
+    "zh": "她穿了一条红底白波点的连衣裙。"
+  },
+  "solid color": {
+    "en": "I like shirts in a solid color, not with patterns.",
+    "zh": "我喜欢纯色的衬衫，不喜欢带图案的。"
+  },
+  "put on makeup": {
+    "en": "She gets up early to put on makeup before work.",
+    "zh": "她早起，上班前先化妆。"
+  },
+  "grocery shopping": {
+    "en": "We go grocery shopping every Saturday morning.",
+    "zh": "我们每周六早上去买菜。"
+  },
+  "grocery list": {
+    "en": "Milk isn't on the grocery list, but we need some.",
+    "zh": "买菜清单上没有牛奶，但我们得买点。"
+  },
+  "litter box": {
+    "en": "You have to clean the litter box every day.",
+    "zh": "猫砂盆每天都要清理。"
+  },
+  "water the plants": {
+    "en": "Can you water the plants while I'm away?",
+    "zh": "我不在的时候，你能帮忙浇花吗？"
+  },
+  "housewarming party": {
+    "en": "They are having a housewarming party in their new apartment.",
+    "zh": "他们要在新公寓里办乔迁聚会。"
+  },
+  "open-plan office": {
+    "en": "It's hard to focus in an open-plan office because everyone can hear you.",
+    "zh": "在开放式办公室里很难专心，谁说话大家都听得见。"
+  },
+  "conference room": {
+    "en": "The conference room is booked until three.",
+    "zh": "会议室已经被预订到三点了。"
+  },
+  "break room": {
+    "en": "There is free coffee in the break room.",
+    "zh": "茶水间有免费咖啡。"
+  },
+  "docking station": {
+    "en": "I plug my laptop into a docking station when I get to the office.",
+    "zh": "我到办公室后，就把笔记本电脑接到扩展坞上。"
+  },
+  "ergonomic chair": {
+    "en": "My back stopped hurting after I got an ergonomic chair.",
+    "zh": "换了人体工学椅后，我的背就不疼了。"
+  },
+  "standing desk": {
+    "en": "She works at a standing desk in the afternoon.",
+    "zh": "她下午会站着在升降桌前办公。"
+  },
+  "filing cabinet": {
+    "en": "The contracts are in the top drawer of the filing cabinet.",
+    "zh": "合同在文件柜最上面的抽屉里。"
+  },
+  "water cooler": {
+    "en": "He refilled his bottle at the water cooler.",
+    "zh": "他在饮水机旁把水瓶接满了。"
+  },
+  "ID badge": {
+    "en": "You need to show your ID badge to get into the building.",
+    "zh": "进大楼要出示工牌。"
+  },
+  "access card": {
+    "en": "I left my access card at home and couldn't open the door.",
+    "zh": "我把门禁卡落在家里了，打不开门。"
+  },
+  "visitor pass": {
+    "en": "Please wear your visitor pass at all times.",
+    "zh": "请全程佩戴访客证。"
+  },
+  "office supplies": {
+    "en": "We order office supplies once a month.",
+    "zh": "我们每个月订购一次办公用品。"
+  },
+  "binder clip": {
+    "en": "Use a binder clip. There are too many pages for a paper clip.",
+    "zh": "用长尾夹吧，页数太多，回形针夹不住。"
+  },
+  "sticky note": {
+    "en": "I put a sticky note on your monitor with the phone number.",
+    "zh": "我在你显示器上贴了张便利贴，写着电话号码。"
+  },
+  "hard copy": {
+    "en": "Can you print me a hard copy of the contract?",
+    "zh": "能帮我打印一份纸质版合同吗？"
+  },
+  "soft copy": {
+    "en": "I'll email you a soft copy of the slides.",
+    "zh": "我会把幻灯片的电子版发到你邮箱。"
+  },
+  "branch office": {
+    "en": "She was sent to run the branch office in Chengdu.",
+    "zh": "她被派去管理成都分公司。"
+  },
+  "finance department": {
+    "en": "Send your receipts to the finance department by Friday.",
+    "zh": "请在周五前把收据交给财务部。"
+  },
+  "tech support": {
+    "en": "My laptop won't start, so I called tech support.",
+    "zh": "我的笔记本电脑开不了机，我就打给了技术支持。"
+  },
+  "line manager": {
+    "en": "You should talk to your line manager about your holiday.",
+    "zh": "休假的事你应该跟直属上司说。"
+  },
+  "team leader": {
+    "en": "Our team leader checks in with everyone on Monday.",
+    "zh": "组长每周一都会跟每个人了解情况。"
+  },
+  "executive assistant": {
+    "en": "The executive assistant plans all of the CEO's trips.",
+    "zh": "行政助理负责安排首席执行官的所有行程。"
+  },
+  "org chart": {
+    "en": "According to the org chart, her team reports to the sales director.",
+    "zh": "按组织架构图，她的团队向销售总监汇报。"
+  },
+  "schedule a meeting": {
+    "en": "Let's schedule a meeting for next Tuesday.",
+    "zh": "我们把会安排在下周二吧。"
+  },
+  "calendar invite": {
+    "en": "I'll send everyone a calendar invite.",
+    "zh": "我会给大家发日历邀请。"
+  },
+  "time slot": {
+    "en": "The only free time slot is at four.",
+    "zh": "唯一空着的时间段是四点。"
+  },
+  "weekly meeting": {
+    "en": "We share our progress at the weekly meeting.",
+    "zh": "我们在周会上汇报进度。"
+  },
+  "kickoff meeting": {
+    "en": "Everyone on the project came to the kickoff meeting.",
+    "zh": "项目组所有人都参加了启动会。"
+  },
+  "stand-up meeting": {
+    "en": "Our stand-up meeting only takes ten minutes.",
+    "zh": "我们的站会只开十分钟。"
+  },
+  "all-hands meeting": {
+    "en": "The CEO announced the news at the all-hands meeting.",
+    "zh": "首席执行官在全员大会上宣布了这个消息。"
+  },
+  "conference call": {
+    "en": "I have a conference call with London at five.",
+    "zh": "我五点要和伦敦那边开电话会议。"
+  },
+  "sit in on": {
+    "en": "Do you mind if I sit in on your meeting?",
+    "zh": "我旁听一下你们的会，可以吗？"
+  },
+  "hybrid work": {
+    "en": "With hybrid work, I go to the office three days a week.",
+    "zh": "实行混合办公后，我每周到公司三天。"
+  },
+  "meeting link": {
+    "en": "Can you send me the meeting link again?",
+    "zh": "能再发一下会议链接吗？"
+  },
+  "dial in": {
+    "en": "You can dial in from your phone if you don't have a computer.",
+    "zh": "没有电脑的话，可以用手机拨号接入。"
+  },
+  "share your screen": {
+    "en": "Could you share your screen so we can see the chart?",
+    "zh": "你能共享一下屏幕，让我们看看图表吗？"
+  },
+  "turn on your camera": {
+    "en": "Please turn on your camera during the interview.",
+    "zh": "面试时请打开摄像头。"
+  },
+  "virtual background": {
+    "en": "He uses a virtual background to hide his messy room.",
+    "zh": "他用虚拟背景来遮住乱糟糟的房间。"
+  },
+  "background noise": {
+    "en": "There's a lot of background noise. Are you in a cafe?",
+    "zh": "背景噪音好大，你在咖啡馆吗？"
+  },
+  "breakout room": {
+    "en": "We were put into breakout rooms of four people.",
+    "zh": "我们被分到四人一组的讨论室。",
+    "form": "breakout rooms"
+  },
+  "get disconnected": {
+    "en": "Sorry, I got disconnected. What did I miss?",
+    "zh": "抱歉，我刚才掉线了，错过了什么？",
+    "form": "got disconnected"
+  },
+  "unstable connection": {
+    "en": "My video keeps freezing because of an unstable connection.",
+    "zh": "网络不稳定，我的画面老是卡住。"
+  },
+  "group chat": {
+    "en": "I'll post the time in the group chat.",
+    "zh": "我会把时间发到群里。"
+  },
+  "direct message": {
+    "en": "Send me a direct message if you have questions.",
+    "zh": "有问题就私信我。"
+  },
+  "subject line": {
+    "en": "Put the date in the subject line so people don't miss it.",
+    "zh": "把日期写在邮件标题里，免得大家漏看。"
+  },
+  "reply all": {
+    "en": "Don't hit reply all unless everyone needs to know.",
+    "zh": "除非每个人都需要知道，否则别点“回复所有人”。"
+  },
+  "email thread": {
+    "en": "I've read the whole email thread, but I'm still confused.",
+    "zh": "整串往来邮件我都看了，还是没弄明白。"
+  },
+  "out of office": {
+    "en": "I'll be out of office until Monday.",
+    "zh": "我周一之前都不在办公室。"
+  },
+  "gentle reminder": {
+    "en": "Just a gentle reminder that the form is due today.",
+    "zh": "温馨提醒，表格今天要交。"
+  },
+  "for your reference": {
+    "en": "I've attached last year's report for your reference.",
+    "zh": "随信附上去年的报告，供您参考。"
+  },
+  "as discussed": {
+    "en": "As discussed, I'm sending you the new price list.",
+    "zh": "如之前所谈，现将新价目表发给您。"
+  },
+  "as requested": {
+    "en": "Here is the file, as requested.",
+    "zh": "按您的要求，文件在此。"
+  },
+  "at your earliest convenience": {
+    "en": "Please reply at your earliest convenience.",
+    "zh": "请在您方便时尽早回复。"
+  },
+  "please find attached": {
+    "en": "Please find attached our invoice for June.",
+    "zh": "附件是我们六月份的账单，请查收。"
+  },
+  "best regards": {
+    "en": "She ended the email with \"Best regards\" and her name.",
+    "zh": "她在邮件结尾写了“祝好”和自己的名字。"
+  },
+  "return a call": {
+    "en": "I need to return a call from a client.",
+    "zh": "我得给一位客户回个电话。"
+  },
+  "missed call": {
+    "en": "I have three missed calls from my boss.",
+    "zh": "我有三个老板打来的未接来电。",
+    "form": "missed calls"
+  },
+  "wrong number": {
+    "en": "I'm afraid you have the wrong number.",
+    "zh": "恐怕您打错电话了。"
+  },
+  "miss the deadline": {
+    "en": "If we miss the deadline, we'll lose the client.",
+    "zh": "如果错过截止日期，我们会失去这个客户。"
+  },
+  "tied up": {
+    "en": "Sorry I'm late. I was tied up in a meeting.",
+    "zh": "抱歉来晚了，我刚才开会走不开。"
+  },
+  "final version": {
+    "en": "This is the final version, so please don't change anything.",
+    "zh": "这是定稿，请不要再改了。"
+  },
+  "clock in": {
+    "en": "We have to clock in before nine.",
+    "zh": "我们必须在九点前打卡上班。"
+  },
+  "clock out": {
+    "en": "I forgot to clock out yesterday.",
+    "zh": "我昨天下班忘了打卡。"
+  },
+  "lunch break": {
+    "en": "I usually take a walk during my lunch break.",
+    "zh": "午休时我通常会去散散步。"
+  },
+  "comp time": {
+    "en": "She worked on Saturday and took Monday off as comp time.",
+    "zh": "她周六加了班，周一就调休了。"
+  },
+  "take time off": {
+    "en": "He took time off to look after his mother.",
+    "zh": "他请假去照顾母亲。",
+    "form": "took time off"
+  },
+  "leave request": {
+    "en": "My leave request was approved this morning.",
+    "zh": "我的请假申请今天早上批下来了。"
+  },
+  "unpaid leave": {
+    "en": "She took three months of unpaid leave to travel.",
+    "zh": "她休了三个月无薪假去旅行。"
+  },
+  "call in sick": {
+    "en": "I had a fever, so I called in sick.",
+    "zh": "我发烧了，就打电话请了病假。",
+    "form": "called in sick"
+  },
+  "doctor's note": {
+    "en": "You need a doctor's note if you are sick for more than two days.",
+    "zh": "病假超过两天，需要提供医生证明。"
+  },
+  "personal leave": {
+    "en": "He asked for a day of personal leave to move house.",
+    "zh": "他请了一天事假搬家。"
+  },
+  "marriage leave": {
+    "en": "They used their marriage leave to go to Yunnan.",
+    "zh": "他们用婚假去了云南。"
+  },
+  "maternity leave": {
+    "en": "She is on maternity leave until October.",
+    "zh": "她休产假到十月。"
+  },
+  "paternity leave": {
+    "en": "He took two weeks of paternity leave when his son was born.",
+    "zh": "儿子出生时，他休了两周陪产假。"
+  },
+  "bereavement leave": {
+    "en": "The company gave him three days of bereavement leave.",
+    "zh": "公司给了他三天丧假。"
+  },
+  "travel expenses": {
+    "en": "The company pays for all travel expenses.",
+    "zh": "公司承担全部差旅费。"
+  },
+  "expense report": {
+    "en": "I have to hand in my expense report by the end of the month.",
+    "zh": "我得在月底前交报销单。"
+  },
+  "cash advance": {
+    "en": "He asked for a cash advance before the trip.",
+    "zh": "出差前，他申请了一笔预支款。"
+  },
+  "corporate card": {
+    "en": "I paid for the hotel with my corporate card.",
+    "zh": "我用公司信用卡付了酒店费用。"
+  },
+  "over budget": {
+    "en": "The project is already ten percent over budget.",
+    "zh": "这个项目已经超出预算百分之十了。"
+  },
+  "employment contract": {
+    "en": "Read the employment contract carefully before you sign it.",
+    "zh": "签字前要仔细看劳动合同。"
+  },
+  "employee handbook": {
+    "en": "The rules on leave are in the employee handbook.",
+    "zh": "休假规定写在员工手册里。"
+  },
+  "fill in for": {
+    "en": "Can you fill in for Amy while she is away?",
+    "zh": "艾米不在的时候，你能替一下她吗？"
+  },
+  "year-end bonus": {
+    "en": "Her year-end bonus was two months' pay.",
+    "zh": "她的年终奖是两个月的工资。"
+  },
+  "social insurance": {
+    "en": "Social insurance is taken out of my pay every month.",
+    "zh": "每个月都会从我的工资里扣社保。"
+  },
+  "housing fund": {
+    "en": "He used his housing fund to pay for the apartment.",
+    "zh": "他用住房公积金付了买房款。"
+  },
+  "performance appraisal": {
+    "en": "Bonuses depend on the yearly performance appraisal.",
+    "zh": "奖金多少取决于年度绩效评估。"
+  },
+  "exit interview": {
+    "en": "In his exit interview, he said the pay was too low.",
+    "zh": "离职面谈时，他说工资太低了。"
+  },
+  "turnover rate": {
+    "en": "The company has a high turnover rate among young staff.",
+    "zh": "这家公司年轻员工的离职率很高。"
+  },
+  "non-compete agreement": {
+    "en": "He can't join a rival company because of his non-compete agreement.",
+    "zh": "因为签了竞业限制协议，他不能去对手公司。"
+  },
+  "disciplinary action": {
+    "en": "Being late too often can lead to disciplinary action.",
+    "zh": "经常迟到可能会受到纪律处分。"
+  },
+  "company outing": {
+    "en": "We went hiking for our company outing this year.",
+    "zh": "今年公司集体出游，我们去爬山了。"
+  },
+  "holiday party": {
+    "en": "Everyone got a small gift at the office holiday party.",
+    "zh": "在公司年会上，每人都收到一份小礼物。"
+  },
+  "business casual": {
+    "en": "The dress code is business casual, so you don't need a tie.",
+    "zh": "着装要求是商务休闲，不用打领带。"
+  },
+  "small talk": {
+    "en": "He is not good at small talk.",
+    "zh": "他不擅长跟人寒暄。"
+  },
+  "office politics": {
+    "en": "She left because she was tired of office politics.",
+    "zh": "她受够了办公室政治，就离开了。"
+  },
+  "slack off": {
+    "en": "He slacks off when the boss is away.",
+    "zh": "老板一不在，他就摸鱼。",
+    "form": "slacks off"
+  },
+  "morning sickness": {
+    "en": "She had bad morning sickness for the first three months.",
+    "zh": "头三个月，她孕吐得很厉害。"
+  },
+  "baby bump": {
+    "en": "She was five months pregnant and had a small baby bump.",
+    "zh": "她怀孕五个月，已经有一点孕肚了。"
+  },
+  "maternity clothes": {
+    "en": "She started wearing maternity clothes in her fourth month.",
+    "zh": "从第四个月起，她开始穿孕妇装。"
+  },
+  "go into labor": {
+    "en": "She went into labor in the middle of the night.",
+    "zh": "她半夜开始临产。",
+    "form": "went into labor"
+  },
+  "natural birth": {
+    "en": "She hopes to have a natural birth.",
+    "zh": "她希望能顺产。"
+  },
+  "delivery room": {
+    "en": "The father was in the delivery room when the baby was born.",
+    "zh": "孩子出生时，爸爸就在产房里。"
+  },
+  "baby shower": {
+    "en": "Her friends brought gifts to the baby shower.",
+    "zh": "朋友们带着礼物来参加准妈妈派对。"
+  },
+  "breast milk": {
+    "en": "She keeps breast milk in small bags in the freezer.",
+    "zh": "她把母乳装进小袋，放在冷冻室里。"
+  },
+  "breast pump": {
+    "en": "She takes a breast pump to work.",
+    "zh": "她带着吸奶器去上班。"
+  },
+  "baby bottle": {
+    "en": "Wash the baby bottle with hot water.",
+    "zh": "用热水洗奶瓶。"
+  },
+  "bottle warmer": {
+    "en": "The bottle warmer heats the milk in a few minutes.",
+    "zh": "温奶器几分钟就能把奶热好。"
+  },
+  "burp cloth": {
+    "en": "Put a burp cloth on your shoulder before you burp the baby.",
+    "zh": "给宝宝拍嗝前，先在肩上垫一块拍嗝巾。"
+  },
+  "spit up": {
+    "en": "The baby spit up on my shirt again.",
+    "zh": "宝宝又吐奶吐到我衬衫上了。"
+  },
+  "solid food": {
+    "en": "Our baby has just started eating solid food.",
+    "zh": "我们家宝宝刚开始吃辅食。"
+  },
+  "baby food": {
+    "en": "She makes her own baby food from carrots and apples.",
+    "zh": "她用胡萝卜和苹果自己做辅食。"
+  },
+  "rice cereal": {
+    "en": "The baby's first solid food was rice cereal.",
+    "zh": "宝宝吃的第一口辅食是米粉。"
+  },
+  "finger food": {
+    "en": "Soft pieces of banana make a good finger food.",
+    "zh": "软软的香蕉块是很好的手指食物。"
+  },
+  "high chair": {
+    "en": "The baby sits in a high chair to eat with us.",
+    "zh": "宝宝坐在餐椅上和我们一起吃饭。"
+  },
+  "sippy cup": {
+    "en": "He drinks water from a sippy cup.",
+    "zh": "他用学饮杯喝水。"
+  },
+  "picky eater": {
+    "en": "My son is a picky eater. He won't touch vegetables.",
+    "zh": "我儿子很挑食，蔬菜碰都不碰。"
+  },
+  "disposable diaper": {
+    "en": "We use disposable diapers when we travel.",
+    "zh": "出门旅行时，我们用一次性纸尿裤。",
+    "form": "disposable diapers"
+  },
+  "cloth diaper": {
+    "en": "Cloth diapers can be washed and used again.",
+    "zh": "布尿布可以洗了再用。",
+    "form": "cloth diapers"
+  },
+  "change a diaper": {
+    "en": "Dad learned to change a diaper in one day.",
+    "zh": "爸爸一天就学会了换尿布。"
+  },
+  "changing table": {
+    "en": "There is a changing table in the restroom.",
+    "zh": "洗手间里有尿布台。"
+  },
+  "diaper bag": {
+    "en": "Did you put the wipes in the diaper bag?",
+    "zh": "你把湿巾放进妈咪包了吗？"
+  },
+  "diaper rash": {
+    "en": "The baby has a diaper rash and cries when we change her.",
+    "zh": "宝宝得了尿布疹，一换尿布就哭。"
+  },
+  "baby wipes": {
+    "en": "We always carry a pack of baby wipes.",
+    "zh": "我们总是随身带一包婴儿湿巾。"
+  },
+  "baby lotion": {
+    "en": "She puts baby lotion on him after his bath.",
+    "zh": "洗完澡后，她给宝宝抹润肤露。"
+  },
+  "baby shampoo": {
+    "en": "This baby shampoo doesn't sting the eyes.",
+    "zh": "这款婴儿洗发水不刺激眼睛。"
+  },
+  "potty training": {
+    "en": "Potty training took us about a month.",
+    "zh": "如厕训练花了我们大约一个月。"
+  },
+  "wet the bed": {
+    "en": "My son still wets the bed sometimes.",
+    "zh": "我儿子有时候还会尿床。",
+    "form": "wets the bed"
+  },
+  "baby monitor": {
+    "en": "We heard her crying on the baby monitor.",
+    "zh": "我们从婴儿监护器里听到她在哭。"
+  },
+  "night light": {
+    "en": "She can't sleep without her night light.",
+    "zh": "没有小夜灯，她就睡不着。"
+  },
+  "bedtime story": {
+    "en": "Dad reads me a bedtime story every night.",
+    "zh": "爸爸每天晚上给我读睡前故事。"
+  },
+  "nap time": {
+    "en": "Please be quiet. It's nap time.",
+    "zh": "请安静，现在是午睡时间。"
+  },
+  "sleep through the night": {
+    "en": "Our baby finally sleeps through the night.",
+    "zh": "我们家宝宝终于能睡整觉了。",
+    "form": "sleeps through the night"
+  },
+  "stuffed animal": {
+    "en": "She sleeps with three stuffed animals.",
+    "zh": "她抱着三只毛绒玩具睡觉。",
+    "form": "stuffed animals"
+  },
+  "throw a tantrum": {
+    "en": "He threw a tantrum because I didn't buy the toy.",
+    "zh": "我没给他买玩具，他就大哭大闹。",
+    "form": "threw a tantrum"
+  },
+  "baby carrier": {
+    "en": "He walked around the park with the baby in a baby carrier.",
+    "zh": "他用背带背着宝宝在公园里散步。"
+  },
+  "baby sling": {
+    "en": "A baby sling leaves both hands free.",
+    "zh": "用婴儿背巾，两只手都能空出来。"
+  },
+  "car seat": {
+    "en": "Is the baby's car seat fixed tightly?",
+    "zh": "宝宝的安全座椅装牢了吗？"
+  },
+  "booster seat": {
+    "en": "She is five and still uses a booster seat in the car.",
+    "zh": "她五岁了，坐车还要用增高座椅。"
+  },
+  "baby gate": {
+    "en": "We put a baby gate at the top of the stairs.",
+    "zh": "我们在楼梯口装了婴儿安全门栏。"
+  },
+  "outlet cover": {
+    "en": "Put an outlet cover on every socket the baby can reach.",
+    "zh": "宝宝够得着的插座都要装上保护盖。"
+  },
+  "corner guard": {
+    "en": "We put corner guards on the coffee table.",
+    "zh": "我们给茶几装上了防撞角。",
+    "form": "corner guards"
+  },
+  "jungle gym": {
+    "en": "The kids are climbing on the jungle gym.",
+    "zh": "孩子们在攀爬架上爬上爬下。"
+  },
+  "monkey bars": {
+    "en": "He fell off the monkey bars and hurt his arm.",
+    "zh": "他从云梯上掉下来，伤了胳膊。"
+  },
+  "balance bike": {
+    "en": "She learned to ride on a balance bike.",
+    "zh": "她是用平衡车学会骑车的。"
+  },
+  "training wheels": {
+    "en": "He is ready to ride without training wheels.",
+    "zh": "他可以不用辅助轮骑车了。"
+  },
+  "knee pads": {
+    "en": "Put on your knee pads before you skate.",
+    "zh": "玩轮滑前先戴上护膝。"
+  },
+  "baby talk": {
+    "en": "She uses baby talk with her little brother.",
+    "zh": "她用儿语跟小弟弟说话。"
+  },
+  "first steps": {
+    "en": "He took his first steps at eleven months.",
+    "zh": "他十一个月时迈出了头几步。"
+  },
+  "baby tooth": {
+    "en": "She lost her first baby tooth yesterday.",
+    "zh": "她昨天掉了第一颗乳牙。"
+  },
+  "tooth fairy": {
+    "en": "The tooth fairy left a coin under her pillow.",
+    "zh": "牙仙在她枕头底下放了一枚硬币。"
+  },
+  "growth spurt": {
+    "en": "He is always hungry because he's going through a growth spurt.",
+    "zh": "他正处在猛长期，所以老是饿。"
+  },
+  "gross motor skills": {
+    "en": "Running and jumping help build gross motor skills.",
+    "zh": "跑和跳有助于发展大运动能力。"
+  },
+  "fine motor skills": {
+    "en": "Playing with beads is good for fine motor skills.",
+    "zh": "玩珠子有助于锻炼精细动作能力。"
+  },
+  "ear infection": {
+    "en": "The baby had an ear infection and couldn't sleep.",
+    "zh": "宝宝耳朵发炎，睡不着觉。"
+  },
+  "hand, foot, and mouth disease": {
+    "en": "Two children in her class have hand, foot, and mouth disease.",
+    "zh": "她班上有两个孩子得了手足口病。"
+  },
+  "head lice": {
+    "en": "The school told parents to check for head lice.",
+    "zh": "学校让家长检查孩子有没有头虱。"
+  },
+  "toy chest": {
+    "en": "Put your blocks back in the toy chest.",
+    "zh": "把积木放回玩具箱里。"
+  },
+  "building blocks": {
+    "en": "He made a tall tower with his building blocks.",
+    "zh": "他用积木搭了一座高塔。"
+  },
+  "action figure": {
+    "en": "He has an action figure of every hero in the movie.",
+    "zh": "电影里每个英雄的人偶他都有。"
+  },
+  "remote-control car": {
+    "en": "He got a remote-control car for his birthday.",
+    "zh": "他生日时收到一辆遥控车。"
+  },
+  "play dough": {
+    "en": "The kids made animals out of play dough.",
+    "zh": "孩子们用彩泥捏小动物。"
+  },
+  "coloring book": {
+    "en": "She filled in the whole coloring book in one day.",
+    "zh": "她一天就把整本涂色书涂完了。"
+  },
+  "picture book": {
+    "en": "We read a picture book together every night.",
+    "zh": "我们每晚一起读一本绘本。"
+  },
+  "pop-up book": {
+    "en": "A dinosaur jumps out when you open the pop-up book.",
+    "zh": "一打开这本立体书，就会跳出一只恐龙。"
+  },
+  "finger painting": {
+    "en": "Finger painting is messy but fun.",
+    "zh": "手指画会弄得一团糟，但很好玩。"
+  },
+  "paper airplane": {
+    "en": "He folded a paper airplane and threw it across the room.",
+    "zh": "他折了一架纸飞机，扔到了房间另一头。"
+  },
+  "water gun": {
+    "en": "The boys were playing with water guns in the yard.",
+    "zh": "男孩们在院子里玩水枪。",
+    "form": "water guns"
+  },
+  "pretend play": {
+    "en": "In pretend play, the children act as doctors and patients.",
+    "zh": "玩过家家时，孩子们扮演医生和病人。"
+  },
+  "piggyback ride": {
+    "en": "Dad gave me a piggyback ride home.",
+    "zh": "爸爸把我背回了家。"
+  },
+  "circle time": {
+    "en": "At circle time, the children sing and talk about the weather.",
+    "zh": "围圈活动时，孩子们唱歌、聊天气。"
+  },
+  "snack time": {
+    "en": "We have fruit at snack time.",
+    "zh": "点心时间我们吃水果。"
+  },
+  "name tag": {
+    "en": "Every child wears a name tag on the first day.",
+    "zh": "第一天，每个孩子都戴着姓名牌。"
+  },
+  "school bus": {
+    "en": "The school bus stops in front of our building.",
+    "zh": "校车就停在我们楼前。"
+  },
+  "permission slip": {
+    "en": "You need a signed permission slip to go on the trip.",
+    "zh": "要有家长签字的同意书才能参加这次外出活动。"
+  },
+  "parent-teacher conference": {
+    "en": "We talked about his reading at the parent-teacher conference.",
+    "zh": "家长会上，我们谈了他的阅读情况。"
+  },
+  "set limits": {
+    "en": "Parents need to set limits on screen time.",
+    "zh": "父母需要给看屏幕的时间定个规矩。"
+  },
+  "sticker chart": {
+    "en": "He gets a star on his sticker chart when he brushes his teeth.",
+    "zh": "他刷了牙，就能在奖励表上贴一颗星星。"
+  },
+  "quality time": {
+    "en": "I try to spend quality time with my kids every evening.",
+    "zh": "我每天晚上都尽量专心陪孩子。"
+  },
+  "stay-at-home mom": {
+    "en": "She was a stay-at-home mom for five years.",
+    "zh": "她当了五年全职妈妈。"
+  },
+  "working mom": {
+    "en": "As a working mom, she gets up very early.",
+    "zh": "身为职场妈妈，她每天起得很早。"
+  },
+  "single parent": {
+    "en": "He raised two daughters as a single parent.",
+    "zh": "他是单亲爸爸，独自养大了两个女儿。"
+  },
+  "hex nut": {
+    "en": "You need a 13 mm wrench for this hex nut.",
+    "zh": "拧这个六角螺母要用 13 毫米的扳手。"
+  },
+  "lock nut": {
+    "en": "A lock nut won't come loose when the machine shakes.",
+    "zh": "机器振动时，锁紧螺母也不会松动。"
+  },
+  "set screw": {
+    "en": "The pulley is held on the shaft by a set screw.",
+    "zh": "皮带轮靠一颗紧定螺钉固定在轴上。"
+  },
+  "dowel pin": {
+    "en": "Two dowel pins keep the plates lined up.",
+    "zh": "两根定位销让两块板保持对齐。",
+    "form": "dowel pins"
+  },
+  "cotter pin": {
+    "en": "Bend the ends of the cotter pin so it can't fall out.",
+    "zh": "把开口销的两端掰弯，它就不会掉出来。"
+  },
+  "ball bearing": {
+    "en": "This wheel turns on a ball bearing.",
+    "zh": "这个轮子靠球轴承转动。"
+  },
+  "roller bearing": {
+    "en": "A roller bearing can carry more weight than a ball bearing.",
+    "zh": "滚子轴承能承受的载荷比球轴承大。"
+  },
+  "thrust bearing": {
+    "en": "A thrust bearing takes the load along the shaft.",
+    "zh": "推力轴承承受沿轴方向的载荷。"
+  },
+  "gear tooth": {
+    "en": "One gear tooth is broken, so the machine makes a loud noise.",
+    "zh": "有一个轮齿断了，所以机器噪音很大。"
+  },
+  "spur gear": {
+    "en": "A spur gear is cheap to make but noisy at high speed.",
+    "zh": "直齿轮造价低，但高速时噪音大。"
+  },
+  "helical gear": {
+    "en": "A helical gear runs more quietly than a spur gear.",
+    "zh": "斜齿轮运转起来比直齿轮安静。"
+  },
+  "bevel gear": {
+    "en": "A bevel gear is used when two shafts meet at an angle.",
+    "zh": "两根轴成一定角度相交时，要用锥齿轮。"
+  },
+  "worm gear": {
+    "en": "A worm gear gives a large speed reduction in a small space.",
+    "zh": "蜗轮能在很小的空间里大幅减速。"
+  },
+  "planetary gear": {
+    "en": "Planetary gears turn around a sun gear in the center.",
+    "zh": "行星齿轮围着中间的太阳轮转。",
+    "form": "planetary gears"
+  },
+  "rack and pinion": {
+    "en": "The rack and pinion turns rotation into straight-line motion.",
+    "zh": "齿轮齿条把旋转变成直线运动。"
+  },
+  "gear ratio": {
+    "en": "The gear ratio is three to one.",
+    "zh": "传动比是三比一。"
+  },
+  "timing belt": {
+    "en": "The timing belt should be changed every 60,000 miles.",
+    "zh": "正时皮带应该每六万英里换一次。"
+  },
+  "connecting rod": {
+    "en": "The connecting rod joins the piston to the crankshaft.",
+    "zh": "连杆把活塞和曲轴连在一起。"
+  },
+  "lead screw": {
+    "en": "Turning the lead screw moves the table.",
+    "zh": "转动丝杠，工作台就会移动。"
+  },
+  "linear guide": {
+    "en": "The table slides smoothly on a linear guide.",
+    "zh": "工作台在直线导轨上平稳滑动。"
+  },
+  "milling machine": {
+    "en": "He cut the slot on a milling machine.",
+    "zh": "他在铣床上铣出了这个槽。"
+  },
+  "drill press": {
+    "en": "Use the drill press to make straight holes.",
+    "zh": "用台钻来钻垂直的孔。"
+  },
+  "grinding machine": {
+    "en": "The shaft was finished on a grinding machine.",
+    "zh": "这根轴最后是在磨床上加工的。"
+  },
+  "boring machine": {
+    "en": "Large holes are made on a boring machine.",
+    "zh": "大孔在镗床上加工。"
+  },
+  "machining center": {
+    "en": "One machining center can do milling, drilling and tapping.",
+    "zh": "一台加工中心就能完成铣削、钻孔和攻丝。"
+  },
+  "CNC machine": {
+    "en": "She writes programs for a CNC machine.",
+    "zh": "她给数控机床编程序。"
+  },
+  "punch press": {
+    "en": "The punch press makes a hole in every sheet.",
+    "zh": "冲床在每张板上冲一个孔。"
+  },
+  "hydraulic press": {
+    "en": "The hydraulic press bends thick steel plates.",
+    "zh": "这台液压机能压弯厚钢板。"
+  },
+  "press brake": {
+    "en": "He bent the sheet on a press brake.",
+    "zh": "他用折弯机把板材折弯了。"
+  },
+  "laser cutter": {
+    "en": "The laser cutter cuts through steel in seconds.",
+    "zh": "激光切割机几秒钟就能切穿钢板。"
+  },
+  "band saw": {
+    "en": "Cut the bar to length on the band saw.",
+    "zh": "用带锯机把棒料锯到所需长度。"
+  },
+  "injection molding machine": {
+    "en": "This injection molding machine makes bottle caps.",
+    "zh": "这台注塑机生产瓶盖。"
+  },
+  "emergency stop button": {
+    "en": "Hit the emergency stop button if anything goes wrong.",
+    "zh": "一旦出问题，马上按急停按钮。"
+  },
+  "conveyor belt": {
+    "en": "The boxes move along the conveyor belt.",
+    "zh": "箱子沿着传送带往前走。"
+  },
+  "overhead crane": {
+    "en": "Never stand under a load on the overhead crane.",
+    "zh": "千万别站在行车吊着的货物下面。"
+  },
+  "cutting tool": {
+    "en": "A dull cutting tool leaves a rough surface.",
+    "zh": "刀具钝了，加工出来的表面就粗糙。"
+  },
+  "drill bit": {
+    "en": "The drill bit broke inside the hole.",
+    "zh": "钻头断在孔里了。"
+  },
+  "end mill": {
+    "en": "Use a 6 mm end mill for this pocket.",
+    "zh": "铣这个凹腔要用 6 毫米的立铣刀。"
+  },
+  "tool holder": {
+    "en": "The end mill is held in a tool holder.",
+    "zh": "立铣刀装夹在刀柄里。"
+  },
+  "grinding wheel": {
+    "en": "Wear goggles when you use a grinding wheel.",
+    "zh": "用砂轮时要戴护目镜。"
+  },
+  "adjustable wrench": {
+    "en": "An adjustable wrench fits nuts of different sizes.",
+    "zh": "活动扳手能拧不同大小的螺母。"
+  },
+  "socket wrench": {
+    "en": "A socket wrench is faster in tight spaces.",
+    "zh": "在狭窄的地方，套筒扳手更快。"
+  },
+  "torque wrench": {
+    "en": "Tighten the wheel nuts with a torque wrench.",
+    "zh": "用扭力扳手拧紧车轮螺母。"
+  },
+  "Allen wrench": {
+    "en": "The furniture comes with an Allen wrench.",
+    "zh": "这套家具附带一把内六角扳手。"
+  },
+  "needle-nose pliers": {
+    "en": "Pick up the small spring with needle-nose pliers.",
+    "zh": "用尖嘴钳夹起那根小弹簧。"
+  },
+  "soldering iron": {
+    "en": "The tip of the soldering iron is very hot.",
+    "zh": "电烙铁的头非常烫。"
+  },
+  "angle grinder": {
+    "en": "He cut the rusty bolt with an angle grinder.",
+    "zh": "他用角磨机切断了生锈的螺栓。"
+  },
+  "safety goggles": {
+    "en": "Put on your safety goggles before you turn on the machine.",
+    "zh": "开机前先戴上护目镜。"
+  },
+  "hard hat": {
+    "en": "Everyone must wear a hard hat in this area.",
+    "zh": "在这个区域，每个人都必须戴安全帽。"
+  },
+  "vernier caliper": {
+    "en": "The vernier caliper reads 25.4 mm.",
+    "zh": "游标卡尺的读数是 25.4 毫米。"
+  },
+  "dial indicator": {
+    "en": "He used a dial indicator to check the runout.",
+    "zh": "他用百分表检查跳动。"
+  },
+  "feeler gauge": {
+    "en": "Check the gap with a feeler gauge.",
+    "zh": "用塞尺检查间隙。"
+  },
+  "height gauge": {
+    "en": "Mark the line with a height gauge.",
+    "zh": "用高度尺划线。"
+  },
+  "plug gauge": {
+    "en": "If the plug gauge goes in, the hole is big enough.",
+    "zh": "塞规能放进去，说明孔够大。"
+  },
+  "spirit level": {
+    "en": "Put a spirit level on the machine bed.",
+    "zh": "把水平仪放在机床床身上。"
+  },
+  "steel ruler": {
+    "en": "A steel ruler is fine for rough measurements.",
+    "zh": "粗略测量，用钢直尺就行。"
+  },
+  "surface plate": {
+    "en": "Place the part on the surface plate to check if it is flat.",
+    "zh": "把零件放在平板上，检查它平不平。"
+  },
+  "measuring instrument": {
+    "en": "Every measuring instrument is checked once a year.",
+    "zh": "每件量具每年都要检定一次。"
+  },
+  "coordinate measuring machine": {
+    "en": "The coordinate measuring machine checks the shape in 3D.",
+    "zh": "三坐标测量机可以检测零件的立体形状。"
+  },
+  "wire EDM": {
+    "en": "Wire EDM can cut very hard steel.",
+    "zh": "线切割能切很硬的钢。"
+  },
+  "electrical discharge machining": {
+    "en": "Electrical discharge machining uses sparks to shape metal.",
+    "zh": "电火花加工用电火花来加工金属。"
+  },
+  "cutting speed": {
+    "en": "If the cutting speed is too high, the tool gets too hot.",
+    "zh": "切削速度太高，刀具就会过热。"
+  },
+  "feed rate": {
+    "en": "Lower the feed rate to get a better finish.",
+    "zh": "降低进给速度，表面会更光洁。"
+  },
+  "depth of cut": {
+    "en": "Set the depth of cut to 0.5 mm.",
+    "zh": "把切削深度设为 0.5 毫米。"
+  },
+  "spindle speed": {
+    "en": "The spindle speed is 3,000 rpm.",
+    "zh": "主轴转速是每分钟三千转。"
+  },
+  "tool wear": {
+    "en": "We check tool wear after every hundred parts.",
+    "zh": "每加工一百个零件，我们就检查一次刀具磨损。"
+  },
+  "sand casting": {
+    "en": "Sand casting is a cheap way to make large parts.",
+    "zh": "砂型铸造是制造大零件的便宜方法。"
+  },
+  "investment casting": {
+    "en": "Investment casting is used for small parts with complex shapes.",
+    "zh": "熔模铸造用来生产形状复杂的小零件。"
+  },
+  "molten metal": {
+    "en": "Molten metal is poured into the mold.",
+    "zh": "把熔融金属浇进铸型里。"
+  },
+  "deep drawing": {
+    "en": "Metal cans are made by deep drawing.",
+    "zh": "金属罐是用拉深工艺做的。"
+  },
+  "arc welding": {
+    "en": "Protect your eyes during arc welding.",
+    "zh": "电弧焊时要保护好眼睛。"
+  },
+  "spot welding": {
+    "en": "A car body needs thousands of points of spot welding.",
+    "zh": "一个车身要点焊几千个点。"
+  },
+  "welding torch": {
+    "en": "Turn off the welding torch when you take a break.",
+    "zh": "休息时要关掉焊枪。"
+  },
+  "powder metallurgy": {
+    "en": "These small gears are made by powder metallurgy.",
+    "zh": "这些小齿轮是用粉末冶金工艺做的。"
+  },
+  "heat treatment": {
+    "en": "After heat treatment, the gears are much harder.",
+    "zh": "热处理之后，齿轮硬得多。"
+  },
+  "surface treatment": {
+    "en": "The bolts get a surface treatment to stop rust.",
+    "zh": "螺栓要做表面处理来防锈。"
+  },
+  "powder coating": {
+    "en": "The frame has a black powder coating.",
+    "zh": "车架表面是黑色粉末喷涂的。"
+  },
+  "shot peening": {
+    "en": "Shot peening helps springs last longer.",
+    "zh": "喷丸强化能让弹簧更耐用。"
+  },
+  "carbon steel": {
+    "en": "Carbon steel is strong but rusts easily.",
+    "zh": "碳钢很结实，但容易生锈。"
+  },
+  "cast iron": {
+    "en": "The machine bed is made of cast iron.",
+    "zh": "机床床身是铸铁的。"
+  },
+  "tool steel": {
+    "en": "Molds are often made of tool steel.",
+    "zh": "模具常用工具钢制造。"
+  },
+  "aluminum alloy": {
+    "en": "The wheels are made of aluminum alloy to save weight.",
+    "zh": "车轮用铝合金制造，可以减轻重量。"
+  },
+  "composite material": {
+    "en": "Carbon fiber is a light, strong composite material.",
+    "zh": "碳纤维是一种又轻又结实的复合材料。"
+  },
+  "tensile strength": {
+    "en": "This steel has a high tensile strength.",
+    "zh": "这种钢的抗拉强度很高。"
+  },
+  "yield strength": {
+    "en": "Above its yield strength, the metal won't spring back.",
+    "zh": "超过屈服强度，金属就不会弹回原状。"
+  },
+  "technical drawing": {
+    "en": "All sizes are shown on the technical drawing.",
+    "zh": "工程图上标了所有尺寸。"
+  },
+  "assembly drawing": {
+    "en": "The assembly drawing shows how the parts fit together.",
+    "zh": "装配图表示零件是怎么装到一起的。"
+  },
+  "part drawing": {
+    "en": "Make the shaft according to the part drawing.",
+    "zh": "按零件图加工这根轴。"
+  },
+  "part number": {
+    "en": "Tell me the part number and I'll check the stock.",
+    "zh": "把零件号告诉我，我查一下库存。"
+  },
+  "clearance fit": {
+    "en": "With a clearance fit, the shaft turns freely in the hole.",
+    "zh": "采用间隙配合时，轴在孔里能自由转动。"
+  },
+  "interference fit": {
+    "en": "The bearing is held by an interference fit.",
+    "zh": "轴承靠过盈配合固定。"
+  },
+  "transition fit": {
+    "en": "A transition fit may be slightly loose or slightly tight.",
+    "zh": "过渡配合可能略松，也可能略紧。"
+  },
+  "front view": {
+    "en": "Start the drawing with the front view.",
+    "zh": "先从主视图画起。"
+  },
+  "top view": {
+    "en": "The top view shows all four holes.",
+    "zh": "俯视图上能看到四个孔。"
+  },
+  "side view": {
+    "en": "You can see the slot in the side view.",
+    "zh": "从侧视图能看到这个槽。"
+  },
+  "section view": {
+    "en": "The section view shows the inside of the valve.",
+    "zh": "剖视图能看到阀的内部。"
+  },
+  "surface roughness": {
+    "en": "Polishing lowers the surface roughness.",
+    "zh": "抛光能降低表面粗糙度。"
+  },
+  "shop floor": {
+    "en": "He spends most of the day on the shop floor.",
+    "zh": "他一天大部分时间都在车间现场。"
+  },
+  "production line": {
+    "en": "A new production line will open next month.",
+    "zh": "下个月会有一条新生产线投产。"
+  },
+  "semi-finished product": {
+    "en": "Semi-finished products are stored in this area.",
+    "zh": "半成品存放在这个区域。",
+    "form": "semi-finished products"
+  },
+  "finished product": {
+    "en": "Every finished product is checked before it leaves.",
+    "zh": "每件成品出厂前都要检查。"
+  },
+  "standard operating procedure": {
+    "en": "Follow the standard operating procedure step by step.",
+    "zh": "严格按标准作业程序一步步来。"
+  },
+  "cycle time": {
+    "en": "We cut the cycle time from 60 to 45 seconds.",
+    "zh": "我们把加工周期从六十秒缩短到了四十五秒。"
+  },
+  "spot check": {
+    "en": "The manager does a spot check every afternoon.",
+    "zh": "经理每天下午都会抽查。"
+  },
+  "preventive maintenance": {
+    "en": "Preventive maintenance is cheaper than fixing a broken machine.",
+    "zh": "预防性维护比机器坏了再修便宜。"
+  },
+  "lean manufacturing": {
+    "en": "Lean manufacturing is about cutting waste.",
+    "zh": "精益生产的核心是减少浪费。"
+  },
+  "gear pump": {
+    "en": "A gear pump moves the oil through the system.",
+    "zh": "齿轮泵把油送到整个系统里。"
+  },
+  "vacuum pump": {
+    "en": "The vacuum pump takes the air out of the chamber.",
+    "zh": "真空泵把腔体里的空气抽走。"
+  },
+  "check valve": {
+    "en": "A check valve lets oil flow in one direction only.",
+    "zh": "单向阀只让油朝一个方向流。"
+  },
+  "relief valve": {
+    "en": "The relief valve opens when the pressure is too high.",
+    "zh": "压力过高时，安全阀就会打开。"
+  },
+  "solenoid valve": {
+    "en": "The solenoid valve opens when the power is on.",
+    "zh": "通电时，电磁阀就会打开。"
+  },
+  "air compressor": {
+    "en": "The air compressor is too loud.",
+    "zh": "空压机声音太吵了。"
+  },
+  "pipe fitting": {
+    "en": "Water is leaking from the pipe fitting.",
+    "zh": "管接头那里在漏水。"
+  },
+  "pressure gauge": {
+    "en": "The pressure gauge reads six bar.",
+    "zh": "压力表显示六巴。"
+  },
+  "flow rate": {
+    "en": "Turn the valve to change the flow rate.",
+    "zh": "转动阀门来调节流量。"
+  },
+  "electric motor": {
+    "en": "An electric motor drives the fan.",
+    "zh": "风扇由电动机驱动。"
+  },
+  "limit switch": {
+    "en": "The machine stops when it touches the limit switch.",
+    "zh": "机器碰到限位开关就会停下。"
+  },
+  "heat exchanger": {
+    "en": "The heat exchanger cools the hydraulic oil.",
+    "zh": "换热器给液压油降温。"
+  },
+  "internal combustion engine": {
+    "en": "An internal combustion engine burns fuel inside its cylinders.",
+    "zh": "内燃机在气缸里燃烧燃料。"
+  },
+  "cylinder block": {
+    "en": "The cylinder block is made of aluminum.",
+    "zh": "气缸体是铝制的。"
+  },
+  "cylinder head": {
+    "en": "They removed the cylinder head to check the valves.",
+    "zh": "他们拆下气缸盖检查气门。"
+  },
+  "head gasket": {
+    "en": "The engine lost water because of a bad head gasket.",
+    "zh": "气缸垫坏了，发动机因此漏水。"
+  },
+  "combustion chamber": {
+    "en": "Fuel burns in the combustion chamber.",
+    "zh": "燃料在燃烧室里燃烧。"
+  },
+  "piston ring": {
+    "en": "Worn piston rings make the engine burn oil.",
+    "zh": "活塞环磨损会让发动机烧机油。",
+    "form": "piston rings"
+  },
+  "timing chain": {
+    "en": "A timing chain usually lasts longer than a timing belt.",
+    "zh": "正时链条通常比正时皮带耐用。"
+  },
+  "spark plug": {
+    "en": "The car won't start because of a dirty spark plug.",
+    "zh": "火花塞脏了，车子打不着火。"
+  },
+  "ignition coil": {
+    "en": "The mechanic changed one ignition coil.",
+    "zh": "修车工换了一个点火线圈。"
+  },
+  "fuel injector": {
+    "en": "A blocked fuel injector makes the engine run badly.",
+    "zh": "喷油嘴堵了，发动机就会运转不好。"
+  },
+  "fuel pump": {
+    "en": "The fuel pump sends fuel from the tank to the engine.",
+    "zh": "燃油泵把燃油从油箱送到发动机。"
+  },
+  "fuel tank": {
+    "en": "The fuel tank holds fifty liters.",
+    "zh": "油箱能装五十升油。"
+  },
+  "air filter": {
+    "en": "Change the air filter once a year.",
+    "zh": "空气滤清器每年换一次。"
+  },
+  "oil pan": {
+    "en": "There is a hole in the oil pan.",
+    "zh": "油底壳破了一个洞。"
+  },
+  "engine oil": {
+    "en": "Check the engine oil before a long trip.",
+    "zh": "出远门前先检查一下机油。"
+  },
+  "starter motor": {
+    "en": "I turned the key, but the starter motor didn't move.",
+    "zh": "我拧了钥匙，但起动机没动。"
+  },
+  "exhaust pipe": {
+    "en": "Black smoke came out of the exhaust pipe.",
+    "zh": "排气管冒出了黑烟。"
+  },
+  "catalytic converter": {
+    "en": "The catalytic converter cleans the exhaust gas.",
+    "zh": "三元催化器净化尾气。"
+  },
+  "front-wheel drive": {
+    "en": "Most small cars have front-wheel drive.",
+    "zh": "大多数小型车是前驱。"
+  },
+  "rear-wheel drive": {
+    "en": "Rear-wheel drive can be harder to control on ice.",
+    "zh": "在冰面上，后驱车可能更难控制。"
+  },
+  "coil spring": {
+    "en": "One of the coil springs in the suspension is broken.",
+    "zh": "悬架里有一根螺旋弹簧断了。",
+    "form": "coil springs"
+  },
+  "control arm": {
+    "en": "The control arm was bent when I hit a deep hole.",
+    "zh": "车子轧进一个深坑，把控制臂撞弯了。"
+  },
+  "brake pad": {
+    "en": "The brake pads are worn and need to be changed.",
+    "zh": "刹车片磨薄了，需要更换。",
+    "form": "brake pads"
+  },
+  "brake disc": {
+    "en": "The brake disc gets very hot on a long downhill road.",
+    "zh": "长下坡时，刹车盘会变得很烫。"
+  },
+  "brake caliper": {
+    "en": "The brake caliper presses the pads against the disc.",
+    "zh": "制动钳把刹车片压到刹车盘上。"
+  },
+  "brake fluid": {
+    "en": "The mechanic added some brake fluid.",
+    "zh": "修车工加了点刹车油。"
+  },
+  "drum brake": {
+    "en": "Some small cars still have drum brakes at the back.",
+    "zh": "有些小型车的后轮还在用鼓刹。",
+    "form": "drum brakes"
+  },
+  "anti-lock braking system": {
+    "en": "The anti-lock braking system keeps the wheels from locking.",
+    "zh": "防抱死制动系统能防止车轮抱死。"
+  },
+  "wheel hub": {
+    "en": "The wheel is bolted to the wheel hub.",
+    "zh": "车轮用螺栓固定在轮毂上。"
+  },
+  "lug nut": {
+    "en": "Loosen the lug nuts before you raise the car.",
+    "zh": "把车顶起来之前，先拧松车轮螺母。",
+    "form": "lug nuts"
+  },
+  "tire tread": {
+    "en": "The tire tread is worn, so the car slips in the rain.",
+    "zh": "胎面花纹磨平了，下雨天车会打滑。"
+  },
+  "spare tire": {
+    "en": "There is a spare tire under the trunk floor.",
+    "zh": "后备箱地板下有一个备胎。"
+  },
+  "ground clearance": {
+    "en": "An SUV has more ground clearance than a sedan.",
+    "zh": "运动型多用途车的离地间隙比轿车大。"
+  },
+  "windshield wiper": {
+    "en": "The left windshield wiper is broken.",
+    "zh": "左边的雨刮器坏了。"
+  },
+  "hazard lights": {
+    "en": "Turn on your hazard lights if the car breaks down.",
+    "zh": "车子抛锚时，要打开双闪。"
+  },
+  "fog light": {
+    "en": "I turned on the fog lights because I couldn't see the road.",
+    "zh": "我看不清路，就打开了雾灯。",
+    "form": "fog lights"
+  },
+  "side mirror": {
+    "en": "Check your side mirror before you change lanes.",
+    "zh": "变道前先看一下侧后视镜。"
+  },
+  "fuel gauge": {
+    "en": "The fuel gauge shows that the tank is almost empty.",
+    "zh": "油量表显示油快没了。"
+  },
+  "gear shift": {
+    "en": "The gear shift is next to the driver's seat.",
+    "zh": "换挡杆在驾驶座旁边。"
+  },
+  "gas pedal": {
+    "en": "Take your foot off the gas pedal.",
+    "zh": "把脚从油门上松开。"
+  },
+  "child lock": {
+    "en": "The back door won't open because the child lock is on.",
+    "zh": "儿童锁开着，所以后门打不开。"
+  },
+  "cruise control": {
+    "en": "I use cruise control on the highway.",
+    "zh": "上高速时，我会开定速巡航。"
+  },
+  "test drive": {
+    "en": "Can I take this car for a test drive?",
+    "zh": "我能试驾一下这辆车吗？"
+  },
+  "vehicle inspection": {
+    "en": "My car passed its vehicle inspection this morning.",
+    "zh": "我的车今天早上通过了年检。"
+  },
+  "oil change": {
+    "en": "The car needs an oil change every six months.",
+    "zh": "这辆车每半年要换一次机油。"
+  },
+  "wheel alignment": {
+    "en": "The car pulls to the left, so it needs a wheel alignment.",
+    "zh": "车子往左跑偏，需要做四轮定位。"
+  },
+  "tire rotation": {
+    "en": "A tire rotation helps the tires wear evenly.",
+    "zh": "轮胎换位能让轮胎磨损均匀。"
+  },
+  "tire pressure": {
+    "en": "Check your tire pressure once a month.",
+    "zh": "每个月检查一次胎压。"
+  },
+  "jumper cables": {
+    "en": "Do you have jumper cables? My battery is dead.",
+    "zh": "你有搭电线吗？我的电瓶没电了。"
+  },
+  "dead battery": {
+    "en": "I left the lights on and woke up to a dead battery.",
+    "zh": "我忘了关车灯，早上起来电瓶就没电了。"
+  },
+  "warning light": {
+    "en": "A red warning light came on.",
+    "zh": "一个红色故障灯亮了。"
+  },
+  "body shop": {
+    "en": "The body shop will fix the dent and paint the door.",
+    "zh": "钣金喷漆店会修好凹痕，再给车门喷漆。"
+  },
+  "pickup truck": {
+    "en": "He carries his tools in a pickup truck.",
+    "zh": "他用皮卡拉工具。"
+  },
+  "plug-in hybrid": {
+    "en": "A plug-in hybrid can run on electricity for short trips.",
+    "zh": "插电混动车跑短途可以只用电。"
+  },
+  "battery cell": {
+    "en": "The pack has more than a hundred battery cells.",
+    "zh": "这个电池包里有一百多个电芯。",
+    "form": "battery cells"
+  },
+  "lithium-ion battery": {
+    "en": "My phone and my car both use a lithium-ion battery.",
+    "zh": "我的手机和车用的都是锂离子电池。"
+  },
+  "charging port": {
+    "en": "The charging port is on the left side of the car.",
+    "zh": "充电口在车的左侧。"
+  },
+  "autonomous driving": {
+    "en": "The company is testing autonomous driving in the city.",
+    "zh": "这家公司正在市区测试自动驾驶。"
+  },
+  "self-driving car": {
+    "en": "A self-driving car stopped to let us cross.",
+    "zh": "一辆无人车停下来，让我们过马路。"
+  },
+  "lane departure warning": {
+    "en": "The lane departure warning beeps if you cross the line.",
+    "zh": "车子压线时，车道偏离预警会嘀嘀响。"
+  },
+  "ecological civilization": {
+    "en": "China attaches great importance to ecological civilization.",
+    "zh": "中国高度重视生态文明建设。"
+  },
+  "digital economy": {
+    "en": "The digital economy has created many new jobs.",
+    "zh": "数字经济创造了许多新的就业岗位。"
   }
 }

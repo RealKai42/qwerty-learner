@@ -221,6 +221,24 @@ test('still practices when the browser blocks storage', async ({ page }) => {
   await expect(page.getByText('无法读取生词本')).toBeVisible()
 })
 
+test('says so when a removed word can not be put back, and can try again', async ({ page }) => {
+  await startTyping(page)
+  await page.getByRole('button', { name: '加入生词本' }).click()
+  await openWordBook(page)
+  await page.getByRole('button', { name: '移除 cancel' }).click()
+  await page.evaluate(() => {
+    const { put } = IDBObjectStore.prototype
+    IDBObjectStore.prototype.put = () => {
+      IDBObjectStore.prototype.put = put
+      throw new DOMException('full', 'QuotaExceededError')
+    }
+  })
+  await page.getByRole('button', { name: '撤销' }).click()
+  await expect(page.getByText('没有保存成功')).toBeVisible()
+  await page.getByRole('button', { name: '撤销' }).click()
+  await expect(page.getByRole('listitem')).toHaveCount(1)
+})
+
 test('follows a changed shortcut', async ({ page }) => {
   await page.addInitScript(() =>
     localStorage.setItem('hotkeyConfig', JSON.stringify({ toggleWordBook: 'ctrl+k', toggleDictation: 'ctrl+b' })),
