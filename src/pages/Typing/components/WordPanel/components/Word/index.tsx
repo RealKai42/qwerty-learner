@@ -1004,13 +1004,15 @@ export default function WordComponent({
 
   /** For the keyboard under the word. A hidden letter is not given away there either. */
   const getNextKey = () => {
-    const { keysToPass } = wordState
-    const at = wordState.inputWord.length - (keysToPass > 0 ? 1 : 0)
+    // After a mistake the word starts over.
+    const isRestarting = wordState.hasWrong
+    const keysToPass = isRestarting ? 0 : wordState.keysToPass
+    const at = isRestarting ? 0 : wordState.inputWord.length - (keysToPass > 0 ? 1 : 0)
     const letter = wordState.displayWord[at]
     if (letter === undefined || wordState.isFinished || !isLetterGiven(at)) return undefined
     if (letter === EXPLICIT_SPACE) return ' '
     const letters = splitHangul(letter)
-    const next = letters[keysToPass > 0 ? letters.length - keysToPass : wordState.openKeys.typed.length]
+    const next = letters[keysToPass > 0 ? letters.length - keysToPass : isRestarting ? 0 : wordState.openKeys.typed.length]
     return keyOfHangul(next ?? '') ?? letter.toLowerCase()
   }
 

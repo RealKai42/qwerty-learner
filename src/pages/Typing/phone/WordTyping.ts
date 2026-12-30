@@ -25,8 +25,8 @@ const SPARE_KEY_TIME = 600
 
 /** The key of a letter, or the first one of them. */
 export const toPlain = (char: string) => toPlainKeys(char)[0] ?? char
-/** The key of a phone that gives the letter. As on every Russian one, ъ is on the key of ь. */
-export const toKeyLetter = (key: string) => (key === 'ъ' ? 'ь' : key)
+/** The key of a phone that gives the letter. As on every Russian one, ъ is on the key of ь, and ё on the one of е. */
+export const toKeyLetter = (key: string) => (key === 'ъ' ? 'ь' : key === 'ё' ? 'е' : key)
 const NONE: readonly number[] = []
 const isLatin = (char: string) => /^[a-z]$/i.test(char)
 const isUmlaut = (char: string | undefined) => char !== undefined && /^[äöü]$/i.test(char)

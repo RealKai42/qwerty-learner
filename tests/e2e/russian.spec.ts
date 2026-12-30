@@ -174,3 +174,39 @@ test('the gallery has a key for Russian, and the search finds the dictionary', a
     .click()
   await expect(page.getByText('高中俄语（课标词汇）').first()).toBeVisible()
 })
+
+test('on a phone with a connected keyboard, ё and ъ are right at their own keys', async ({ browser }) => {
+  const context = await browser.newContext({ ...phone, locale: 'zh-CN' })
+  const page = await context.newPage()
+  await prepare(page)
+  await page.goto('/')
+  await startOnPhone(page)
+  const shown = page.getByTestId('phone-word')
+  await expect(shown).toHaveText('замо́к')
+  await page.keyboard.type('pfvjr')
+  await expect(shown).toHaveText('жёлтый')
+  await page.keyboard.type(';`knsq')
+  await expect(shown).toHaveText('Но́вый год')
+  await page.keyboard.type('yjdsqujl')
+  await expect(shown).toHaveText('объе́зд')
+  await page.keyboard.type('j,]tpl')
+  await expect(shown).toHaveText('хор')
+  await page.keyboard.type('[jh')
+  await expect(page.getByText('100%').first()).toBeVisible()
+  await context.close()
+})
+
+test('after a mistake, the keyboard shows the first letter again', async ({ page }) => {
+  await open(page)
+  await page.keyboard.type('p')
+  await expect(nextKey(page)).toHaveText('аF')
+  await page.keyboard.type('q')
+  // At once, and not only when the word starts over.
+  expect(await nextKey(page).textContent()).toBe('зP')
+})
+
+test('the page of sentences says that it is for English, and not that there are none', async ({ page }) => {
+  await prepare(page)
+  await page.goto('/sentences')
+  await expect(page.getByText('打句子现在只支持英语')).toBeVisible()
+})
