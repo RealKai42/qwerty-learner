@@ -74,9 +74,14 @@ function useDonationInvite(isFinished: boolean, readResult: () => Promise<Chapte
     const delay = readHistory().deferrals > 0 ? RULES.shortDelay : RULES.delay
     // The records of the last word and the chapter are saved in the meantime.
     timer = window.setTimeout(async () => {
-      const [stats, chapter] = await Promise.all([readPracticeStats(), latestReadResult.current()])
+      const read = await Promise.all([readPracticeStats(), latestReadResult.current()]).catch((error) => {
+        // Without the records, there is nothing to choose an invitation by.
+        console.error('读取练习记录时出错：', error)
+        return undefined
+      })
       if (isGone) return
-      const decision = chapter && chooseInvite(stats, chapter, readHistory(), Date.now())
+      const [stats, chapter] = read ?? []
+      const decision = stats && chapter && chooseInvite(stats, chapter, readHistory(), Date.now())
       if (!decision || !('scene' in decision)) return setInviteState('none')
       setInviteState('coming')
       loadDonationFonts()

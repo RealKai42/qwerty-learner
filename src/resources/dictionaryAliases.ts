@@ -80,6 +80,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['英语专业', '英专'], ids: ['level4', 'tem4-outline', 'level8', 'tem8-words'], text: /英语专业/ },
   { words: ['高考', 'gaokao'], ids: ['gaokao3500', 'gaokaozhentihexin', 'gaokao-yuedu-gaopin'] },
   { words: ['中考', 'zhongkao'], ids: ['zhongkaohexin'] },
+  { words: ['中职', '中专', '职高', '技校', '职业高中', '对口升学', '春季高考', '职教高考'], ids: ['zhongzhi-2020'] },
   { words: ['作文', '写作', '高考作文', '话题词汇', '主题词汇'], ids: ['writing-topic-words'] },
 
   // 留学和国际考试
@@ -98,6 +99,12 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['医学', '医学英语', '医护', '医学考博'], ids: ['medical-english', 'biomedical-terms'] },
   { words: ['商务英语', '剑桥商务英语'], tags: ['BEC'] },
   { words: ['猩际'], text: /xingji/ },
+  { words: ['剑桥少儿英语', '剑少', 'YLE', '少儿剑桥'], tags: ['剑桥少儿'] },
+  { words: ['剑桥一级', '剑桥少儿一级', '少儿一级', '剑少一级', 'Pre A1'], ids: ['yle-starters'] },
+  { words: ['剑桥二级', '剑桥少儿二级', '少儿二级', '剑少二级'], ids: ['yle-movers'] },
+  { words: ['剑桥三级', '剑桥少儿三级', '少儿三级', '剑少三级'], ids: ['yle-flyers'] },
+  { words: ['A2 Key', '剑桥英语第一级'], ids: ['ket'] },
+  { words: ['B1 Preliminary', '剑桥英语第二级'], ids: ['pet-2024'] },
   { words: ['剑桥英语', '剑桥五级'], ids: ['ket', 'pet-2024', 'fce-words', 'Common-Phrases-FCE-Unofficial'] },
   { words: ['CEFR', '欧标', '欧框', '剑桥 C1', '剑桥 C2', 'CAE', 'CPE'], ids: ['cefr-c1', 'cefr-c2'], tags: ['CEFR'] },
   { words: ['Ogden', '基础英语'], ids: ['basic-english-850'] },
@@ -178,6 +185,8 @@ export const dictionaryAliases: DictionaryAlias[] = [
 
   // 其他语言
   { words: ['日语', '日文', 'JLPT', '日语能力考', 'riyu'], categories: ['日语学习'] },
+  { words: ['标日', '新标日', '标准日本语', '新版标日', '中日交流标准日本语', 'biaori'], tags: ['标准日本语'] },
+  { words: ['高考日语', '日语高考', '高中日语', '日语课标', '日语高考词汇'], tags: ['高考日语'] },
   { words: ['日剧', '日漫', '二次元', '日本生活', '日语口语', '租房日语'], ids: ['ja-anime-daily-spoken'] },
   { words: ['日语语法', '接续词', '機能語', '日语副词', 'N1语法', 'N2语法', 'N3语法'], ids: ['ja-jlpt-grammar-connectors'] },
   ...['一', '二', '三', '四', '五'].map((level, index) => ({
@@ -297,7 +306,8 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['雅思 real 词汇 （2频词汇及变频）'], ids: ['ielts-real-2'], wasDescription: true },
   { words: ['雅思 real 词汇 （1频词汇及变频）'], ids: ['ielts-real-1'], wasDescription: true },
   { words: ['简单好拼的学术讨论写作词汇'], ids: ['toeflad'], wasDescription: true },
-  { words: ['KET 2021单词'], ids: ['ket'], wasDescription: true },
+  { words: ['KET 2021单词', 'KET 2021 版词表，按话题排列'], ids: ['ket'], wasDescription: true },
+  { words: ['剑桥英语 - 2024'], ids: ['pet-2024'], wasDescription: true },
   { words: ['SAT英英'], ids: ['SATen'], wasDescription: true },
   {
     words: ['机考SAT真题1700词-2025版，保留原书 Day 顺序；释义仅包含音标、词性和中文释义。'],
@@ -366,6 +376,8 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['云原生', 'Kubernetes', 'K8s', '分布式', '全栈'], ids: ['modern-fullstack-cloud'] },
   { words: ['Git', 'Docker', '命令行'], ids: ['modern-dev-cli'] },
   { words: ['TS', 'React', 'Hooks'], ids: ['typescript-react-api'] },
+  { words: ['四级翻译', '六级翻译', '四六级翻译', '段落翻译', '中国文化', '传统文化', '二十四节气', '节气'], ids: ['cet-translation-china'] },
+  { words: ['不规则动词', '过去式', '过去分词', '动词变化', '动词三态', '动词过去式'], ids: ['irregular-verbs'] },
   { words: ['动词短语', '短语动词', '固定搭配'], ids: ['phrasal-verbs-core', 'golden-collocations'] },
   { words: ['形近词', '易混词', '近形词'], ids: ['confusable-words-pairs'] },
   { words: ['词根', '词缀', '词根家族'], ids: ['word-roots-families'] },
@@ -379,6 +391,10 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['旅行英语', '出国旅游', '机场', '点餐', '自由行'], ids: ['travel-survival-english'] },
   { words: ['留学生活', '校园英语', '海外租房', '实习求职'], ids: ['study-abroad-campus-life'] },
   { words: ['看病英语', '就医', '健身英语', '诊所', '医保'], ids: ['health-clinic-fitness'] },
+  { words: ['机械英语', '机械制造', '机加工', '数控', '机床', '汽车英语', '汽车维修', '汽修', 'CNC'], ids: ['mechanical-automotive'] },
+  { words: ['育儿', '带娃', '母婴', '宝宝', '怀孕', '亲子'], ids: ['parenting-childcare'] },
+  { words: ['办公室英语', '开会', '会议英语', '邮件', '请假', '报销', '人事', '行政', 'HR', '职场英语'], ids: ['office-daily-english'] },
+  { words: ['做饭', '厨房', '家务', '家居', '衣服', '穿搭', '日常生活', '生活英语'], ids: ['home-daily-life'] },
   { words: ['外刊', '经济学人', '习语', '播客英语', 'Economist'], ids: ['global-media-idioms'] },
   { words: ['SQL', 'PostgreSQL', '数据库', '窗口函数', 'MySQL'], ids: ['modern-sql-databases', 'sql-lower-case', 'sql-upper-case'] },
   { words: ['网络安全', '信息安全', 'DevSecOps', '零信任', 'OAuth', '架构'], ids: ['security-devsecops-arch'] },

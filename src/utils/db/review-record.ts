@@ -15,7 +15,7 @@ export function useGetLatestReviewRecord(dictID: string) {
       setWordReviewRecord(record)
     }
     if (dictID) {
-      fetchWordReviewRecords()
+      fetchWordReviewRecords().catch((error) => console.error('读取错题复习时出错：', error))
     }
   }, [dictID])
   return wordReviewRecord
@@ -25,11 +25,14 @@ async function getReviewRecords(dictID: string): Promise<ReviewRecord | undefine
   const records = await db.reviewRecords.where('dict').equals(dictID).toArray()
 
   const savedRecord = records.sort((a, b) => a.createTime - b.createTime).pop()
-  if (!savedRecord) return undefined
-
   // The practice saves each word here and in the local storage, and either can miss one. The browser drops a write to the
   // database that is not done when the page closes, and the local storage can be full.
   const { reviewRecord } = readStoredValue<{ reviewRecord?: ReviewRecord }>('reviewModeInfo', {})
+  // Without an id, it never got into the database, and is only here.
+  const isUnsaved = reviewRecord && reviewRecord.id === undefined && reviewRecord.dict === dictID && !reviewRecord.isFinished
+  if (isUnsaved && reviewRecord.createTime >= (savedRecord?.createTime ?? 0)) return reviewRecord
+  if (!savedRecord) return undefined
+
   const latestRecord =
     reviewRecord && isSameReview(reviewRecord, savedRecord) && !isNewerCopy(savedRecord, reviewRecord) ? reviewRecord : savedRecord
   return latestRecord.isFinished ? undefined : latestRecord
@@ -106,10 +109,16 @@ export async function generateNewWordReviewRecord(dictID: string, errorData: TEr
   const words = (candidates.length > 0 ? candidates : sortByMistakes(errorData)).slice(0, REVIEW_LENGTH).map((item) => item.originData)
   const record = new ReviewRecord(dictID, words)
 
-  record.id = await db.reviewRecords.add(record)
+  try {
+    record.id = await db.reviewRecords.add(record)
+  } catch (error) {
+    // The browser may be out of space. The practice keeps its own copy of the review, so it can begin all the same.
+    console.error('保存错题复习时出错：', error)
+  }
   return record
 }
 
-export async function putWordReviewRecord(record: ReviewRecord) {
-  db.reviewRecords.put(record)
+/** The practice has a copy in the local storage, so it goes on when this fails. */
+export function putWordReviewRecord(record: ReviewRecord) {
+  db.reviewRecords.put(record).catch((error) => console.error('保存错题复习的进度时出错：', error))
 }

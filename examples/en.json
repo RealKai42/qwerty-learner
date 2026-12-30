@@ -35641,8 +35641,8 @@
     "form": "crashed"
   },
   "crashing": {
-    "en": "The lecture was a crashing bore.",
-    "zh": "那场讲座无聊透顶。"
+    "en": "The waves were crashing against the rocks.",
+    "zh": "海浪猛烈地撞击着岩石。"
   },
   "crass": {
     "en": "His crass jokes made the situation even more uncomfortable.",
@@ -109135,16 +109135,8 @@
     "zh": "城堡塔楼里有一处猫头鹰栖息的地方，它们白天都在那里睡觉。"
   },
   "own": {
-    "en": "Tom owns two houses and a boat.",
-    "zh": "汤姆拥有两套房子和一条船。",
-    "form": "owns",
-    "tatoeba": {
-      "id": 681677,
-      "author": "Source_VOA",
-      "zhId": 1737854,
-      "zhAuthor": "sadhen",
-      "edited": true
-    }
+    "en": "She has her own room.",
+    "zh": "她有自己的房间。"
   },
   "own-brand": {
     "en": "The supermarket sells a range of own-brand products.",
@@ -186680,5 +186672,596 @@
     "en": "Please submit a resume and a cover letter by Friday.",
     "zh": "请在周五前提交简历和求职信。",
     "form": "resume"
+  },
+  "meatballs": {
+    "en": "We had meatballs with tomato sauce for dinner.",
+    "zh": "我们晚饭吃了番茄酱肉丸子。"
+  },
+  "olives": {
+    "en": "I don't like olives on my pizza.",
+    "zh": "我不喜欢比萨上放橄榄。"
+  },
+  "thirty-first": {
+    "en": "The party is on the thirty-first of December.",
+    "zh": "聚会在十二月三十一日举行。"
+  },
+  "chatroom": {
+    "en": "He met some new friends in an online chatroom.",
+    "zh": "他在网络聊天室里认识了几个新朋友。"
+  },
+  "half-price": {
+    "en": "Children can get half-price tickets at weekends.",
+    "zh": "周末儿童可以买半价票。"
+  },
+  "hoodie": {
+    "en": "He wears a gray hoodie and jeans almost every day.",
+    "zh": "他几乎每天都穿灰色连帽卫衣和牛仔裤。"
+  },
+  "washing-up": {
+    "en": "It's your turn to do the washing-up tonight.",
+    "zh": "今晚轮到你洗碗了。"
+  },
+  "answerphone": {
+    "en": "I left a message on her answerphone.",
+    "zh": "我在她的电话答录机上留了言。"
+  },
+  "granddad": {
+    "en": "My granddad taught me how to fish.",
+    "zh": "我爷爷教会了我钓鱼。"
+  },
+  "ironing": {
+    "en": "I usually do the ironing on Sunday evening.",
+    "zh": "我通常在星期天晚上熨衣服。"
+  },
+  "Madam": {
+    "en": "Can I help you, Madam?",
+    "zh": "夫人，有什么可以帮您的吗？"
+  },
+  "well-made": {
+    "en": "These shoes are old but well-made.",
+    "zh": "这双鞋旧了，但做工很好。"
+  },
+  "wonton": {
+    "en": "I'd like a bowl of wonton soup, please.",
+    "zh": "请给我来一碗馄饨汤。"
+  },
+  "batik": {
+    "en": "She wore a blue skirt made of batik.",
+    "zh": "她穿了一条蓝色的蜡染裙子。"
+  },
+  "celadon": {
+    "en": "This green vase is a piece of celadon.",
+    "zh": "这个绿色的花瓶是一件青瓷。"
+  },
+  "lacquerware": {
+    "en": "The shop sells lacquerware made by hand.",
+    "zh": "这家店出售手工制作的漆器。"
+  },
+  "cloisonne": {
+    "en": "He bought a cloisonne vase in Beijing.",
+    "zh": "他在北京买了一个景泰蓝花瓶。"
+  },
+  "cheongsam": {
+    "en": "She wore a red cheongsam at her wedding.",
+    "zh": "她在婚礼上穿了一件红色旗袍。"
+  },
+  "Hanfu": {
+    "en": "Many young people like to wear Hanfu on holidays.",
+    "zh": "许多年轻人喜欢在节日穿汉服。"
+  },
+  "Mencius": {
+    "en": "Mencius believed that people are born good.",
+    "zh": "孟子认为人生来是善良的。"
+  },
+  "tulou": {
+    "en": "Dozens of families lived in one tulou.",
+    "zh": "一座土楼里住着几十户人家。"
+  },
+  "well-preserved": {
+    "en": "Pingyao is a well-preserved ancient city.",
+    "zh": "平遥是一座保存完好的古城。"
+  },
+  "low-carbon": {
+    "en": "More people are choosing a low-carbon lifestyle.",
+    "zh": "越来越多的人选择低碳生活方式。"
+  },
+  "resource-saving": {
+    "en": "The city hopes to build a resource-saving society.",
+    "zh": "这座城市希望建设节约型社会。"
+  },
+  "bike-sharing": {
+    "en": "Bike-sharing makes short trips easier.",
+    "zh": "共享单车让短途出行更方便。"
+  },
+  "livestreaming": {
+    "en": "Farmers now sell fruit through livestreaming.",
+    "zh": "现在农民通过直播卖水果。"
+  },
+  "stovetop": {
+    "en": "Never leave a hot pan on the stovetop when you go out.",
+    "zh": "出门时，千万别把热锅留在灶台上。"
+  },
+  "juicer": {
+    "en": "He got a juicer for his birthday and now makes fresh orange juice every day.",
+    "zh": "他生日时收到一台榨汁机，现在每天都榨新鲜橙汁。"
+  },
+  "stockpot": {
+    "en": "Fill a large stockpot with water and add the bones.",
+    "zh": "在大汤锅里加满水，再放入骨头。"
+  },
+  "peeler": {
+    "en": "It is easier to do the potatoes with a peeler than with a knife.",
+    "zh": "处理土豆皮，用削皮器比用刀更省事。"
+  },
+  "grater": {
+    "en": "Rub the carrot against the grater to get thin strips.",
+    "zh": "把胡萝卜在擦丝器上擦，就能擦出细丝。"
+  },
+  "placemat": {
+    "en": "She put a placemat in front of each chair.",
+    "zh": "她在每把椅子前面放了一张餐垫。"
+  },
+  "pan-fry": {
+    "en": "Pan-fry the dumplings until the bottoms are golden.",
+    "zh": "把饺子煎到底部金黄。"
+  },
+  "deep-fry": {
+    "en": "You need a lot of oil to deep-fry chicken.",
+    "zh": "炸鸡需要用很多油。"
+  },
+  "saute": {
+    "en": "Saute the onions in butter until they are soft.",
+    "zh": "用黄油把洋葱炒软。"
+  },
+  "overcooked": {
+    "en": "The fish was dry and overcooked.",
+    "zh": "鱼又干又老，煮过头了。"
+  },
+  "MSG": {
+    "en": "Some restaurants say they don't use MSG.",
+    "zh": "有些餐馆说他们不用味精。"
+  },
+  "edamame": {
+    "en": "We ordered a plate of edamame to go with the beer.",
+    "zh": "我们点了一盘毛豆下酒。"
+  },
+  "shiitake": {
+    "en": "Soak the dried shiitake in warm water for half an hour.",
+    "zh": "把干香菇在温水里泡半小时。"
+  },
+  "lampshade": {
+    "en": "The old lampshade made the room look dark.",
+    "zh": "旧灯罩让房间显得很暗。"
+  },
+  "dehumidifier": {
+    "en": "We need a dehumidifier because the basement is so damp.",
+    "zh": "地下室太潮了，我们需要一台除湿机。"
+  },
+  "mouthwash": {
+    "en": "He uses mouthwash after brushing his teeth.",
+    "zh": "他刷完牙后会用漱口水。"
+  },
+  "limescale": {
+    "en": "Vinegar can remove limescale from the kettle.",
+    "zh": "醋可以去除水壶里的水垢。"
+  },
+  "declutter": {
+    "en": "I want to declutter my closet and give away old clothes.",
+    "zh": "我想清理一下衣橱，把旧衣服送人。"
+  },
+  "dry-clean": {
+    "en": "You can't wash this coat at home; you have to dry-clean it.",
+    "zh": "这件大衣不能在家洗，只能干洗。"
+  },
+  "clothespin": {
+    "en": "The wind blew my shirt away because I forgot to use a clothespin.",
+    "zh": "我忘了用晾衣夹，衬衫被风吹跑了。"
+  },
+  "clogged": {
+    "en": "The kitchen sink is clogged with grease.",
+    "zh": "厨房水槽被油污堵住了。"
+  },
+  "unclog": {
+    "en": "He used a plunger to unclog the toilet.",
+    "zh": "他用搋子疏通了马桶。"
+  },
+  "deadbolt": {
+    "en": "She turned the deadbolt and went to bed.",
+    "zh": "她把门反锁好，就去睡觉了。"
+  },
+  "leggings": {
+    "en": "She wears leggings to yoga class.",
+    "zh": "她穿紧身裤去上瑜伽课。"
+  },
+  "sweatpants": {
+    "en": "At home I just wear sweatpants and a T-shirt.",
+    "zh": "在家我就穿卫裤和 T 恤。"
+  },
+  "boxers": {
+    "en": "He bought a pack of three boxers.",
+    "zh": "他买了一包三条装的平角内裤。"
+  },
+  "loafers": {
+    "en": "Loafers are easy to slip on and off.",
+    "zh": "乐福鞋穿脱很方便。"
+  },
+  "flats": {
+    "en": "She changed into flats to walk to the station.",
+    "zh": "她换上平底鞋走去车站。"
+  },
+  "sandals": {
+    "en": "He wore sandals to the beach.",
+    "zh": "他穿着凉鞋去海滩。"
+  },
+  "flip-flops": {
+    "en": "You can't wear flip-flops to a job interview.",
+    "zh": "面试可不能穿人字拖去。"
+  },
+  "insole": {
+    "en": "The shoes are a bit big, so I put in an extra insole.",
+    "zh": "鞋子有点大，所以我多垫了一层鞋垫。"
+  },
+  "earrings": {
+    "en": "She lost one of her earrings on the train.",
+    "zh": "她在火车上丢了一只耳环。"
+  },
+  "spandex": {
+    "en": "The leggings are made of cotton and spandex.",
+    "zh": "这条打底裤是棉和氨纶做的。"
+  },
+  "slim-fit": {
+    "en": "He prefers slim-fit jeans to baggy ones.",
+    "zh": "比起宽松的，他更喜欢修身牛仔裤。"
+  },
+  "stretchy": {
+    "en": "These pants are stretchy and comfortable.",
+    "zh": "这条裤子有弹性，很舒服。"
+  },
+  "breathable": {
+    "en": "Cotton is breathable, so it is good for summer.",
+    "zh": "棉布透气，适合夏天穿。"
+  },
+  "wrinkle-free": {
+    "en": "I pack wrinkle-free shirts when I travel for work.",
+    "zh": "出差时，我会带免熨的衬衫。"
+  },
+  "toner": {
+    "en": "The printer is low on toner.",
+    "zh": "打印机的墨粉快用完了。"
+  },
+  "double-sided": {
+    "en": "Please make double-sided copies to save paper.",
+    "zh": "请双面复印，节约用纸。"
+  },
+  "double-booked": {
+    "en": "I'm double-booked at two. Can we meet at three?",
+    "zh": "我两点撞了两个会，能改到三点吗？"
+  },
+  "unmute": {
+    "en": "You're on mute. Please unmute yourself.",
+    "zh": "你静音了，请打开麦克风。"
+  },
+  "BCC": {
+    "en": "I'll BCC you so the client doesn't see your address.",
+    "zh": "我会密送给你，这样客户看不到你的邮箱。"
+  },
+  "auto-reply": {
+    "en": "I got an auto-reply saying she was on vacation.",
+    "zh": "我收到一封自动回复，说她在休假。"
+  },
+  "speakerphone": {
+    "en": "I'll put you on speakerphone so everyone can hear.",
+    "zh": "我开一下免提，让大家都能听见。"
+  },
+  "handover": {
+    "en": "We did a two-day handover before she left.",
+    "zh": "她离开前，我们用两天做了工作交接。"
+  },
+  "swamped": {
+    "en": "I'm swamped this week. Can it wait until Monday?",
+    "zh": "我这周忙得不可开交，能等到周一吗？"
+  },
+  "timesheet": {
+    "en": "Please fill in your timesheet every Friday.",
+    "zh": "请每周五填好工时表。"
+  },
+  "itemized": {
+    "en": "Please give me an itemized bill.",
+    "zh": "请给我一份列明明细的账单。"
+  },
+  "micromanage": {
+    "en": "Good managers trust their team and don't micromanage.",
+    "zh": "好的管理者信任团队，不会事事都管。"
+  },
+  "expecting": {
+    "en": "My sister is expecting her first baby in May.",
+    "zh": "我姐姐五月就要生第一个孩子了。"
+  },
+  "C-section": {
+    "en": "Her second child was born by C-section.",
+    "zh": "她的第二个孩子是剖宫产生的。"
+  },
+  "breastfeed": {
+    "en": "She breastfed her son until he was one.",
+    "zh": "她给儿子喂母乳到一岁。",
+    "form": "breastfed"
+  },
+  "bib": {
+    "en": "Put a bib on her before she eats.",
+    "zh": "吃饭前先给她戴上围嘴。"
+  },
+  "spoon-feed": {
+    "en": "You don't need to spoon-feed him. He can eat by himself.",
+    "zh": "你不用一勺一勺喂他，他会自己吃。"
+  },
+  "onesie": {
+    "en": "The baby looks cute in her yellow onesie.",
+    "zh": "宝宝穿着黄色连体衣，真可爱。"
+  },
+  "swaddle": {
+    "en": "The nurse showed us how to swaddle the baby.",
+    "zh": "护士教我们怎么包裹宝宝。"
+  },
+  "potty": {
+    "en": "Do you need to use the potty?",
+    "zh": "你要不要坐小马桶？"
+  },
+  "hand-me-down": {
+    "en": "Most of her clothes are hand-me-downs from her cousin.",
+    "zh": "她的衣服大多是表姐穿过的。",
+    "form": "hand-me-downs"
+  },
+  "playpen": {
+    "en": "I put the baby in the playpen while I cook.",
+    "zh": "我做饭时，把宝宝放在游戏围栏里。"
+  },
+  "pacifier": {
+    "en": "The baby dropped her pacifier on the floor.",
+    "zh": "宝宝把安抚奶嘴掉在地上了。"
+  },
+  "childproof": {
+    "en": "All medicine should have childproof caps.",
+    "zh": "所有的药都应该用防儿童打开的瓶盖。"
+  },
+  "twins": {
+    "en": "The twins look exactly the same.",
+    "zh": "这对双胞胎长得一模一样。"
+  },
+  "clingy": {
+    "en": "She gets clingy when she is tired.",
+    "zh": "她一累就特别黏人。"
+  },
+  "well-behaved": {
+    "en": "Your children are so well-behaved.",
+    "zh": "你家孩子真乖。"
+  },
+  "dollhouse": {
+    "en": "She put tiny chairs in the dollhouse.",
+    "zh": "她把小小的椅子放进娃娃屋。"
+  },
+  "peekaboo": {
+    "en": "Babies love to play peekaboo.",
+    "zh": "小宝宝都爱玩躲猫猫。"
+  },
+  "hopscotch": {
+    "en": "The girls drew squares on the ground and played hopscotch.",
+    "zh": "女孩们在地上画格子玩跳房子。"
+  },
+  "show-and-tell": {
+    "en": "She took her pet turtle to school for show-and-tell.",
+    "zh": "她把宠物乌龟带到学校，给大家展示介绍。"
+  },
+  "cubby": {
+    "en": "Put your coat and bag in your cubby.",
+    "zh": "把外套和书包放进你的小储物格。"
+  },
+  "kid-friendly": {
+    "en": "Is there a kid-friendly restaurant near here?",
+    "zh": "附近有适合带孩子去的餐厅吗？"
+  },
+  "keyway": {
+    "en": "The key fits into the keyway on the shaft.",
+    "zh": "键装在轴上的键槽里。"
+  },
+  "O-ring": {
+    "en": "The leak stopped after we changed the O-ring.",
+    "zh": "换了 O 形密封圈后，就不漏了。"
+  },
+  "bushing": {
+    "en": "The bronze bushing is worn and needs to be replaced.",
+    "zh": "这个青铜衬套磨损了，需要更换。"
+  },
+  "V-belt": {
+    "en": "Check whether the V-belt is loose.",
+    "zh": "检查一下 V 带有没有松。"
+  },
+  "sprocket": {
+    "en": "The chain came off the sprocket.",
+    "zh": "链条从链轮上掉下来了。"
+  },
+  "planer": {
+    "en": "The planer makes a long, flat surface.",
+    "zh": "刨床能加工出又长又平的表面。"
+  },
+  "tailstock": {
+    "en": "Long parts need support from the tailstock.",
+    "zh": "长工件需要用尾座支撑。"
+  },
+  "reamer": {
+    "en": "Finish the hole with a reamer to get the right size.",
+    "zh": "用铰刀把孔精加工到准确尺寸。"
+  },
+  "caliper": {
+    "en": "Measure the width of the part with a caliper.",
+    "zh": "用卡尺量一下零件的宽度。"
+  },
+  "protractor": {
+    "en": "Use a protractor to measure the angle.",
+    "zh": "用量角器量一下角度。"
+  },
+  "machining": {
+    "en": "This part needs two hours of machining.",
+    "zh": "这个零件需要两个小时的机加工。"
+  },
+  "reaming": {
+    "en": "Reaming makes the hole smooth and accurate.",
+    "zh": "铰孔能让孔又光滑又精确。"
+  },
+  "tapping": {
+    "en": "After drilling, the next step is tapping.",
+    "zh": "钻孔之后，下一步是攻丝。"
+  },
+  "planing": {
+    "en": "Planing is used for long, flat surfaces.",
+    "zh": "刨削用来加工又长又平的表面。"
+  },
+  "broaching": {
+    "en": "The keyway inside the gear was made by broaching.",
+    "zh": "齿轮内孔的键槽是拉削出来的。"
+  },
+  "honing": {
+    "en": "Honing gives the cylinder a very smooth wall.",
+    "zh": "珩磨让气缸壁非常光滑。"
+  },
+  "polishing": {
+    "en": "Polishing makes the metal shine like a mirror.",
+    "zh": "抛光让金属亮得像镜子一样。"
+  },
+  "threading": {
+    "en": "The lathe can also be used for threading.",
+    "zh": "车床也可以用来加工螺纹。"
+  },
+  "knurling": {
+    "en": "Knurling on the handle gives you a better grip.",
+    "zh": "手柄上的滚花让人握得更牢。"
+  },
+  "roughing": {
+    "en": "Roughing removes most of the metal quickly.",
+    "zh": "粗加工能快速切掉大部分金属。"
+  },
+  "deburr": {
+    "en": "Deburr the edges so nobody cuts a hand.",
+    "zh": "把边缘的毛刺去掉，免得有人划伤手。"
+  },
+  "forging": {
+    "en": "Forging makes the steel stronger.",
+    "zh": "锻造能让钢更结实。"
+  },
+  "stamping": {
+    "en": "The car doors are made by stamping.",
+    "zh": "车门是冲压出来的。"
+  },
+  "brazing": {
+    "en": "Brazing can join copper to steel.",
+    "zh": "硬钎焊能把铜和钢接在一起。"
+  },
+  "soldering": {
+    "en": "Soldering is used to fix wires to the board.",
+    "zh": "用锡焊把导线固定在电路板上。"
+  },
+  "normalizing": {
+    "en": "In normalizing, the steel cools slowly in the air.",
+    "zh": "正火时，钢在空气中慢慢冷却。"
+  },
+  "quenching": {
+    "en": "Quenching in water makes the steel hard but brittle.",
+    "zh": "水淬让钢变硬，但也变脆。"
+  },
+  "tempering": {
+    "en": "Tempering makes the hard steel less brittle.",
+    "zh": "回火能让淬硬的钢不那么脆。"
+  },
+  "carburizing": {
+    "en": "Carburizing adds carbon to the surface of the steel.",
+    "zh": "渗碳是给钢的表层增加碳。"
+  },
+  "electroplating": {
+    "en": "Electroplating puts a thin layer of zinc on the steel.",
+    "zh": "电镀在钢的表面镀上一层薄薄的锌。"
+  },
+  "anodizing": {
+    "en": "Anodizing gives the aluminum a hard, colored surface.",
+    "zh": "阳极氧化让铝表面变硬，还能带颜色。"
+  },
+  "sandblasting": {
+    "en": "Sandblasting cleans the rust off the metal.",
+    "zh": "喷砂能把金属上的锈清理掉。"
+  },
+  "chamfer": {
+    "en": "Add a 1 mm chamfer to the edge.",
+    "zh": "在边缘加 1 毫米的倒角。"
+  },
+  "flatness": {
+    "en": "The flatness of this plate is within 0.02 mm.",
+    "zh": "这块板的平面度在 0.02 毫米以内。"
+  },
+  "roundness": {
+    "en": "Check the roundness of the shaft.",
+    "zh": "检查一下轴的圆度。"
+  },
+  "perpendicularity": {
+    "en": "The perpendicularity of the two faces is too poor.",
+    "zh": "这两个面的垂直度太差了。"
+  },
+  "concentricity": {
+    "en": "Poor concentricity makes the shaft shake.",
+    "zh": "同轴度差会让轴抖动。"
+  },
+  "runout": {
+    "en": "The runout of the shaft must be less than 0.05 mm.",
+    "zh": "轴的跳动必须小于 0.05 毫米。"
+  },
+  "crankshaft": {
+    "en": "The pistons turn the crankshaft.",
+    "zh": "活塞带动曲轴转动。"
+  },
+  "camshaft": {
+    "en": "The camshaft opens and closes the valves.",
+    "zh": "凸轮轴控制气门的开和关。"
+  },
+  "turbocharger": {
+    "en": "A turbocharger gives a small engine more power.",
+    "zh": "涡轮增压器让小发动机更有劲。"
+  },
+  "drivetrain": {
+    "en": "The drivetrain sends power from the engine to the wheels.",
+    "zh": "传动系统把发动机的动力传到车轮。"
+  },
+  "powertrain": {
+    "en": "The new model has a hybrid powertrain.",
+    "zh": "新车型采用混合动力总成。"
+  },
+  "taillight": {
+    "en": "One of your taillights is out.",
+    "zh": "你有一个尾灯不亮了。",
+    "form": "taillights"
+  },
+  "sunroof": {
+    "en": "Open the sunroof and let some air in.",
+    "zh": "打开天窗透透气。"
+  },
+  "airbag": {
+    "en": "The airbag opened when the car hit the wall.",
+    "zh": "车撞上墙时，安全气囊弹开了。"
+  },
+  "trade-in": {
+    "en": "They gave me 5,000 dollars for my trade-in.",
+    "zh": "我的旧车以旧换新，抵了五千美元。"
+  },
+  "tune-up": {
+    "en": "The engine runs much better after a tune-up.",
+    "zh": "调试保养后，发动机运转得好多了。"
+  },
+  "lidar": {
+    "en": "The car uses lidar to see the road at night.",
+    "zh": "这辆车夜里用激光雷达看路。"
+  },
+  "IoT": {
+    "en": "IoT devices let you turn on the lights with your phone.",
+    "zh": "有了物联网设备，你可以用手机开灯。"
+  },
+  "e-hailing": {
+    "en": "We called an e-hailing car to the airport.",
+    "zh": "我们叫了一辆网约车去机场。"
   }
 }

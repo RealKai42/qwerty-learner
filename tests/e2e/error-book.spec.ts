@@ -324,6 +324,30 @@ test('offers no practice without a word to practice', async ({ page }) => {
   await expect(startButton(page)).toBeDisabled()
 })
 
+test('says so when the browser does not let the page read the mistakes', async ({ page }) => {
+  await page.addInitScript(() => {
+    IDBFactory.prototype.open = () => {
+      throw new DOMException('blocked', 'SecurityError')
+    }
+  })
+  await page.goto('/error-book')
+  await expect(page.getByText('无法读取错题本')).toBeVisible()
+  await expect(page.getByText('检查浏览器是否允许本站存储数据')).toBeVisible()
+})
+
+test('says so when a word can not be deleted, and keeps it', async ({ page }) => {
+  await openErrorBook(page, [{ word: 'cancel', dict: 'cet4', wrongCount: 1 }])
+  await page.evaluate(() => {
+    IDBObjectStore.prototype.delete = () => {
+      throw new DOMException('denied', 'UnknownError')
+    }
+  })
+  await page.getByRole('button', { name: /^删除.*cancel/ }).click()
+  await expect(page.getByText('没有保存成功')).toBeVisible()
+  await expect(page.getByRole('listitem')).toHaveCount(1)
+  await expect(page.getByRole('button', { name: '撤销' })).toHaveCount(0)
+})
+
 test('stays on the page when a dictionary fails to load, and can try again', async ({ page }) => {
   await openErrorBook(page, [{ word: 'cancel', dict: 'cet4', wrongCount: 1 }])
   await page.route('**/dicts/CET4_T.json', (route) => route.abort())

@@ -381,3 +381,42 @@ test.describe('in random order', () => {
     await expect.poll(() => readWord(page)).toBe(order[4])
   })
 })
+
+test('a review begins and goes on although the browser is out of space', async ({ page }) => {
+  await page.addInitScript(() => {
+    if (location.protocol === 'about:') return
+    const { add, put } = IDBObjectStore.prototype
+    const fail = (method: typeof add) =>
+      function (this: IDBObjectStore, ...args: Parameters<typeof add>) {
+        if (this.name === 'reviewRecords') throw new DOMException('full', 'QuotaExceededError')
+        return method.apply(this, args)
+      }
+    IDBObjectStore.prototype.add = fail(add)
+    IDBObjectStore.prototype.put = fail(put)
+  })
+  await openReview(page, [
+    { word: 'cancel', wrongCount: 2 },
+    { word: 'explosive', wrongCount: 1 },
+  ])
+  await expect.poll(() => readWord(page)).toMatch(/^(cancel|explosive)$/)
+  const first = (await readWord(page)) as string
+  const second = first === 'cancel' ? 'explosive' : 'cancel'
+  await page.keyboard.press('Enter')
+  await typeWord(page, first)
+  await expect.poll(() => readWord(page)).toBe(second)
+  // The place is in the local storage, and the gallery finds it there too.
+  await page.goto('/gallery')
+  await page
+    .getByRole('button', { name: /^CET-4 四级/ })
+    .first()
+    .click()
+  await page.getByRole('radio', { name: '错题复习' }).click()
+  await expect(page.getByText('2 / 2')).toBeVisible()
+  await page.getByRole('button', { name: '继续当前进度' }).click()
+  await expect.poll(() => readWord(page)).toBe(second)
+  await page.reload()
+  await expect.poll(() => readWord(page)).toBe(second)
+  await page.keyboard.press('Enter')
+  await typeWord(page, second)
+  await expect(page.getByRole('button', { name: '练习其他章节' })).toBeVisible()
+})

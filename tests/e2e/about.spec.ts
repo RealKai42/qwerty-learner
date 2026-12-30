@@ -565,6 +565,8 @@ test('an address can ask for a language, until the visitor chooses one', async (
   await expect(heading(page)).toBeVisible()
 
   await page.goto('/about/?lang=en#questions')
+  // The page scrolls there once it is loaded, and the header gets narrower. A button that moves away under the mouse gets no click.
+  await expect.poll(async () => (await page.getByRole('banner').getByRole('navigation').boundingBox())?.width).toBe(840)
   await page.getByRole('banner').getByRole('button', { name: '中文' }).click()
   await expect(heading(page)).toBeAttached()
   await expect(page).toHaveURL(/\/about\/#questions$/)

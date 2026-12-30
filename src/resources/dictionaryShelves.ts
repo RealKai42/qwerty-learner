@@ -414,6 +414,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'senior-words-shuffled',
           'gaokaozhentihexin',
           'gaokao-yuedu-gaopin',
+          'zhongzhi-2020',
           'senior-phrases',
           'writing-topic-words',
           {
@@ -540,6 +541,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'cet4-sub',
           'cet6-sub',
           'cet-phrases',
+          'cet-translation-china',
         ],
       },
       {
@@ -866,9 +868,18 @@ export const dictionaryTabs: DictionaryTab[] = [
         ],
       },
       {
-        name: 'KET · PET · FCE',
-        accepts: hasTag('KET', 'PET', 'FCE', 'CEFR'),
+        name: '剑桥少儿 · KET · PET · FCE',
+        accepts: hasTag('剑桥少儿', 'KET', 'PET', 'FCE', 'CEFR'),
         items: [
+          {
+            name: '剑桥少儿英语',
+            next: 'level',
+            volumes: [
+              ['yle-starters', '一级 Starters'],
+              ['yle-movers', '二级 Movers'],
+              ['yle-flyers', '三级 Flyers'],
+            ],
+          },
           'ket',
           'pet-2024',
           'fce-words',
@@ -1063,15 +1074,18 @@ export const dictionaryTabs: DictionaryTab[] = [
         name: '生活 · 场景',
         items: [
           'travel-survival-english',
+          'home-daily-life',
           'study-abroad-campus-life',
           'health-clinic-fitness',
+          'parenting-childcare',
           'job-interview-career',
+          'office-daily-english',
           'sports-outdoor-gaming-english',
         ],
       },
       {
-        name: '短语 · 句型',
-        items: ['phrasal-verbs-core', 'golden-collocations', 'global-media-idioms'],
+        name: '动词变化 · 短语 · 句型',
+        items: ['irregular-verbs', 'phrasal-verbs-core', 'golden-collocations', 'global-media-idioms'],
       },
       {
         name: '词根词缀',
@@ -1087,6 +1101,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'legal-contracts-compliance',
           'cross-border-ecommerce',
           'hardware-semiconductor-ev',
+          'mechanical-automotive',
           'biotech-pharma-clinical',
           'psychology-cognitive-science',
           'math-physics-stem-english',
@@ -1226,6 +1241,22 @@ export const dictionaryTabs: DictionaryTab[] = [
             volumes: [
               ['japanese-hiragana', '平假名'],
               ['japanese-katakana', '片假名'],
+            ],
+          },
+          {
+            name: '标准日本语',
+            volumes: [
+              ['biaori-chuji-1', '初级上'],
+              ['biaori-chuji-2', '初级下'],
+              ['biaori-zhongji-1', '中级上'],
+              ['biaori-zhongji-2', '中级下'],
+            ],
+          },
+          {
+            name: '高考日语',
+            volumes: [
+              ['gaokao-japanese-1', '基础词'],
+              ['gaokao-japanese-2', '高中词'],
             ],
           },
           {
