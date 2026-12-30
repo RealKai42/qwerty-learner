@@ -20,9 +20,18 @@ const hasMore = languageShelves.length > KEYS_IN_LINE
 
 const COLUMN = 'group flex cursor-pointer flex-col items-center gap-1.5 focus:outline-hidden'
 const KEY =
-  'lang-key flex h-11 w-13 items-center justify-center rounded-[9px] font-medium text-secondary-foreground phone:w-[calc(100%-4px)] phone:max-w-11'
+  'lang-key flex h-11 w-13 items-center justify-center rounded-[9px] font-medium text-secondary-foreground phone:w-[calc(100%-4px)] phone:max-w-11 phone:min-w-[30px]'
 const NAME =
   'text-[13px] leading-5 whitespace-nowrap text-muted-foreground transition-colors group-hover:text-foreground group-data-[state=checked]:font-medium group-data-[state=checked]:text-foreground'
+
+/** On a computer, two lines of six until all of the keys have room in one, beside 我的词库. */
+const TWO_LINES = `-ml-1.5 grid grid-cols-[repeat(6,64px)] gap-y-4 ${
+  languageShelves.length > 8 ? 'min-[940px]:ml-0 min-[940px]:flex' : 'min-[760px]:ml-0 min-[760px]:flex'
+}`
+const ONE_LINE_GAPS =
+  languageShelves.length > 8
+    ? { zh: 'min-[940px]:gap-x-2.5 lg:gap-x-4', en: 'min-[940px]:gap-x-1 lg:gap-x-2.5' }
+    : { zh: 'min-[760px]:gap-x-2.5 lg:gap-x-4', en: 'min-[760px]:gap-x-2.5' }
 
 type LanguageSwitchProps = {
   /** The id of a language, or `OWN`. */
@@ -46,13 +55,6 @@ export default function LanguageSwitch({ value, onChange }: LanguageSwitchProps)
     </RadioGroup.Item>
   )
 
-  // Two lines of six until all of them have room in one.
-  const desktopLines = hasMore
-    ? `-ml-1.5 grid grid-cols-[repeat(6,64px)] gap-y-4 min-[940px]:ml-0 min-[940px]:flex ${
-        isEnglish ? 'min-[940px]:gap-x-1 lg:gap-x-2.5' : 'min-[940px]:gap-x-2.5 lg:gap-x-4'
-      }`
-    : 'flex gap-2 lg:gap-4'
-
   return (
     <RadioGroup.Root
       value={value}
@@ -64,7 +66,9 @@ export default function LanguageSwitch({ value, onChange }: LanguageSwitchProps)
         <PhoneKeys value={value} isEnglish={isEnglish} nameClass={nameClass} renderKey={renderKey} />
       ) : (
         <>
-          <div className={desktopLines}>{languageShelves.map(renderKey)}</div>
+          <div className={hasMore ? `${TWO_LINES} ${isEnglish ? ONE_LINE_GAPS.en : ONE_LINE_GAPS.zh}` : 'flex gap-2 lg:gap-4'}>
+            {languageShelves.map(renderKey)}
+          </div>
           {/* On a phone, this is at the end of the line of the title. */}
           <RadioGroup.Item value={OWN} className={`${CHIP} mt-1 flex h-9 shrink-0 items-center gap-1.5`}>
             <IconUser className="h-[18px] w-[18px]" aria-hidden />
