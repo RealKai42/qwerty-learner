@@ -4309,7 +4309,7 @@
         },
         {
           "en": "The old man looked at the open doors and then at his full cup.",
-          "zh": "老人看看敞开的电梯门，又看看自己那杯刚添满的茶。"
+          "zh": "老人看看敞开的电梯门，又看看自己那满满一杯茶。"
         },
         {
           "en": "\"Could the mechanic stop it again?\" he asked. \"I haven't finished my story.\"",
@@ -4644,7 +4644,7 @@
         },
         {
           "en": "Ice forms inside its body, and not one chamber of its heart keeps beating.",
-          "zh": "它体内结起冰来，心脏没有一个腔室还在跳动。"
+          "zh": "它体内结起冰来，心脏的每个腔室都停止了跳动。"
         },
         {
           "en": "It stops breathing and shows no sign of life.",
@@ -5363,8 +5363,8 @@
           "zh": "两人忙着捡她的牛仔裤时，末班车因为机车故障取消了。"
         },
         {
-          "en": "She seemed to hesitate, but then she accepted him as her companion for the night.",
-          "zh": "她犹豫了一下，还是让他陪着自己过这一夜。"
+          "en": "She seemed to hesitate, but then she accepted him as her companion until the morning train.",
+          "zh": "她犹豫了一下，还是同意让他陪着一起等早班车。"
         },
         {
           "en": "It was a private matter, she said, but she let him undo the string around a torn letter.",
@@ -5739,7 +5739,6 @@
       "insect": "昆虫",
       "precision": "精确",
       "undertake": "承担",
-      "screen": "帘",
       "glove": "手套",
       "shed": "棚",
       "moist": "湿润的",
@@ -5770,7 +5769,7 @@
           "zh": "邻居家的姑娘阿玛说，这活儿她来干。"
         },
         {
-          "en": "In the shed he gave her a hat with a screen over the face, and a glove for each hand.",
+          "en": "In the shed he gave her a hat with a veil over the face, and a glove for each hand.",
           "zh": "在棚子里，他给了她一顶带面纱的帽子和一副手套。"
         },
         {
@@ -6155,7 +6154,7 @@
       ],
       [
         {
-          "en": "At home I told Dad, with a notion that he would accuse Mr. Finch of lying.",
+          "en": "At home I told Dad, and my notion was that he would accuse Mr. Finch of lying.",
           "zh": "回家后我告诉了爸爸，本以为他会怪芬奇先生胡说。"
         },
         {
@@ -6542,7 +6541,7 @@
           "zh": "最后，只要我冲着你的靴子皱眉，你就赶紧把它们挪开。"
         },
         {
-          "en": "I once tried to conquer the damp in a pair by putting them on top of the stove.",
+          "en": "I once tried to conquer the damp by putting a pair on top of the stove.",
           "zh": "我有一双靴子受了潮，当年我想一举烤干，就直接放到了炉子上面。"
         },
         {
@@ -6610,7 +6609,7 @@
       [
         {
           "en": "Petra made him a delicate egg custard, nothing fancy.",
-          "zh": "佩特拉给他蒸了一碗嫩嫩的蛋羹，不是什么贵东西。"
+          "zh": "佩特拉给他蒸了一小杯嫩嫩的蛋羹，不是什么贵东西。"
         },
         {
           "en": "She saw him loosen his collar and eat very slowly.",
@@ -6868,8 +6867,7 @@
       "section": "部门",
       "package": "包裹",
       "fee": "费",
-      "negotiate": "协商",
-      "mature": "成年人的"
+      "negotiate": "协商"
     },
     "text": [
       [
@@ -6914,7 +6912,7 @@
           "zh": "她打开一看，里面是一把崭新的小提琴和一张卡片。"
         },
         {
-          "en": "It was from Sam, now a mature man who made violins.",
+          "en": "It was from Sam, now a grown man who made violins.",
           "zh": "是萨姆寄来的，他已经长大成人，做起了小提琴。"
         },
         {
@@ -6975,8 +6973,8 @@
           "zh": "“楼梯栏杆坏了，他要是一跑，会摔下去的！”"
         },
         {
-          "en": "Miss Grant opened the door, and a boy called Leo turned round, holding a cup.",
-          "zh": "格兰特老师推开门，一个叫利奥的男孩端着杯子转过身来。"
+          "en": "Miss Grant opened the door, and a boy called Leo turned round, holding a small flower pot.",
+          "zh": "格兰特老师推开门，一个叫利奥的男孩捧着个小花盆转过身来。"
         }
       ],
       [
@@ -7158,7 +7156,6 @@
       "fascinate": "迷住",
       "draft": "草稿",
       "suffer": "受损",
-      "depression": "沮丧",
       "complex": "复杂的",
       "bat": "球棒",
       "sauce": "调味汁",
@@ -7181,8 +7178,8 @@
           "zh": "“就这么一份草稿，这下我的事业要受损了。”斯通先生说。"
         },
         {
-          "en": "He sank into a deep depression, and Flora got ready for a complex case.",
-          "zh": "他顿时垂头丧气，弗洛拉则准备迎接一桩复杂的案子。"
+          "en": "He sank onto a chair, and Flora got ready for a complex case.",
+          "zh": "他一屁股坐到椅子上，弗洛拉则准备迎接一桩复杂的案子。"
         }
       ],
       [
@@ -8774,7 +8771,7 @@
       "extreme": "极度的",
       "coil": "圈",
       "reluctant": "不情愿的",
-      "ensure": "保证"
+      "luggage": "行李"
     },
     "text": [
       [
@@ -8783,12 +8780,12 @@
           "zh": "梅布尔酷爱自行车，于是我们问她修过的最特别的车是哪一辆。"
         },
         {
-          "en": "\"An athlete brought me a bike that screamed going downhill,\" she said.",
-          "zh": "她说：“有个运动员推来一辆车，一下坡就尖叫。”"
+          "en": "\"An athlete brought me a bike with a luggage rack, and it screamed going downhill,\" she said.",
+          "zh": "她说：“有个运动员推来一辆带行李架的车，一下坡就尖叫。”"
         },
         {
-          "en": "\"The brakes were satisfactory, so I rode it down Station Hill to ensure the scream was real.\"",
-          "zh": "“刹车没什么问题，我就骑着它冲下车站坡，看看是不是真的会叫。”"
+          "en": "\"The brakes were satisfactory, so I rode it down Station Hill to hear the scream myself.\"",
+          "zh": "“刹车没什么问题，我就骑着它冲下车站坡，亲耳听听它怎么叫。”"
         }
       ],
       [
