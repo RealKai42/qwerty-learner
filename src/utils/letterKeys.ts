@@ -1,0 +1,86 @@
+import { isHangul, joinHangul, keyOfHangul, splitHangul } from './hangul'
+import { withoutAccent } from './text'
+import type { LanguageType } from '@/typings'
+
+/** Letters that also have a spelling in plain letters, as people write them without a German keyboard. */
+const GERMAN_SPELLINGS: Record<string, string> = { ä: 'ae', ö: 'oe', ü: 'ue', ß: 'ss' }
+
+/** What the keys so far leave open. */
+export type OpenKeys = {
+  /** The keys of a letter that needs more of them: the first `s` of the `ss` for ß, or the ㅎ and ㅏ of 학. */
+  typed: string[]
+  /** The `e` of `ue` may still follow, after the `u` has already given the ü. */
+  spare: string
+}
+
+export const NO_OPEN_KEYS: OpenKeys = { typed: [], spare: '' }
+
+export type AccentReading = { open: OpenKeys } & (
+  | { kind: 'letter'; letter: string; isPlain: boolean }
+  /** Right, but no new letter yet. */
+  | { kind: 'half' }
+  /** Right, and part of the letter before. */
+  | { kind: 'spare' }
+  | { kind: 'other' }
+)
+
+/** Languages with letters that take more than their own key. */
+export const hasLetterKeys = (language: LanguageType) => language === 'de' || language === 'ko'
+
+/** What stands for a letter that is only typed in part, when the word is hidden. */
+export const drawTyped = (typed: string[]) => (keyOfHangul(typed[0] ?? '') ? joinHangul(typed) : typed.join(''))
+
+/**
+ * Reads a key for a language with letters that the usual keyboard does not have. In German, the letter itself is right, and so
+ * is its plain spelling: `u` or `ue` for ü, and `ss` for ß. A Korean syllable takes all of its letters.
+ */
+export function readLetterKey(expected: string | undefined, key: string, open: OpenKeys, isIgnoreCase: boolean): AccentReading {
+  const isSame = (letter: string) => (isIgnoreCase ? key.toLowerCase() === letter.toLowerCase() : key === letter)
+  const closed = NO_OPEN_KEYS
+
+  if (expected !== undefined && isHangul(expected)) {
+    const letters = splitHangul(expected)
+    if (letters[open.typed.length] !== key) return { kind: 'other', open: closed }
+    const typed = [...open.typed, key]
+    return typed.length === letters.length
+      ? { kind: 'letter', letter: expected, isPlain: false, open: closed }
+      : { kind: 'half', open: { typed, spare: '' } }
+  }
+  // Latin letters in a Korean word, as in KTX.
+  const latin = keyOfHangul(key)
+  if (latin) {
+    return expected !== undefined && latin.toLowerCase() === expected.toLowerCase()
+      ? { kind: 'letter', letter: expected, isPlain: false, open: closed }
+      : { kind: 'other', open: closed }
+  }
+
+  if (expected !== undefined) {
+    if (isSame(expected)) {
+      // In säen, the first e after a plain a can be either of the two.
+      const spare = open.spare === expected.toLowerCase() ? open.spare : ''
+      return { kind: 'letter', letter: expected, isPlain: false, open: { typed: [], spare } }
+    }
+    const spelling = GERMAN_SPELLINGS[expected.toLowerCase()]
+    if (expected === 'ß') {
+      if (isSame('s')) {
+        return open.typed.length > 0
+          ? { kind: 'letter', letter: expected, isPlain: false, open: closed }
+          : { kind: 'half', open: { typed: ['s'], spare: '' } }
+      }
+    } else if (isSame(withoutAccent(expected))) {
+      return { kind: 'letter', letter: expected, isPlain: true, open: { typed: [], spare: spelling?.[1] ?? '' } }
+    }
+  }
+  if (open.spare && key.toLowerCase() === open.spare) return { kind: 'spare', open: closed }
+  return { kind: 'other', open: closed }
+}
+
+/** The keys of a Latin keyboard for a letter, in small letters. On a phone, a key pressed twice is the one with Shift. */
+export function toPlainKeys(char: string): string[] {
+  if (char.toLowerCase() === 'ß') return ['s', 's']
+  if (isHangul(char)) return splitHangul(char).flatMap(toPlainKeys)
+  const key = keyOfHangul(char)
+  if (key) return key === key.toLowerCase() ? [key] : [key.toLowerCase(), key.toLowerCase()]
+  const plain = (char.normalize('NFD')[0] ?? '').toLowerCase()
+  return /^[a-z]$/.test(plain) ? [plain] : []
+}

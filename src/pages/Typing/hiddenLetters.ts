@@ -1,7 +1,17 @@
-import type { WordDictationType } from '@/typings'
+import type { LanguageType, WordDictationType } from '@/typings'
+import { isHangul } from '@/utils/hangul'
 import { withoutAccent } from '@/utils/text'
 
-export const DICTATION_TYPES: WordDictationType[] = ['hideAll', 'hideVowel', 'hideConsonant', 'randomHide']
+const DICTATION_TYPES: WordDictationType[] = ['hideAll', 'hideVowel', 'hideConsonant', 'randomHide']
+
+/** What a dictation can hide. A Korean syllable has vowels and consonants, so to hide only one of them would hide all of it. */
+export function getDictationTypes(
+  language: LanguageType,
+  chosen: WordDictationType,
+): { types: WordDictationType[]; type: WordDictationType } {
+  if (language !== 'ko') return { types: DICTATION_TYPES, type: chosen }
+  return { types: ['hideAll', 'randomHide'], type: chosen === 'randomHide' ? chosen : 'hideAll' }
+}
 
 const VOWELS = ['A', 'E', 'I', 'O', 'U']
 
@@ -20,6 +30,8 @@ export function chooseRandomLetters(text: string, random = Math.random): boolean
 export function isLetterHidden(type: WordDictationType, letter: string, isChosen: boolean): boolean {
   if (type === 'hideAll') return true
   if (type === 'randomHide') return !isChosen
+  // Each syllable has both.
+  if (isHangul(letter)) return true
   const isVowel = VOWELS.includes(withoutAccent(letter).toUpperCase())
   return type === 'hideVowel' ? isVowel : !isVowel
 }

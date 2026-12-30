@@ -6,7 +6,7 @@ import { currentDictInfoAtom, phoneticConfigAtom, pronunciationIsOpenAtom } from
 import type { Word } from '@/typings'
 import { stripPhoneticMarks } from '@/utils/phonetic'
 import { useAtomValue } from 'jotai'
-import { forwardRef, memo, useEffect, useImperativeHandle } from 'react'
+import { forwardRef, memo, useEffect, useImperativeHandle, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 
 type PhoneSoundProps = {
@@ -49,10 +49,25 @@ const PhoneSound = forwardRef<PhoneSoundRef, PhoneSoundProps>(
     useImperativeHandle(ref, () => ({ play, playAgain, isPlaying: () => isPlaying, isLoaded }), [play, playAgain, isPlaying, isLoaded])
     useEffect(() => onFailedChange(hasFailed), [hasFailed, onFailedChange])
 
+    /** The user has asked for the sound. Another one may take its place before it plays. */
+    const isWaitingRef = useRef(false)
     useEffect(() => stop, [word, stop])
+    useEffect(
+      () => () => {
+        isWaitingRef.current = false
+      },
+      [word],
+    )
+    // A break takes the click back. It comes before the effect below, which would still play for it. A click during the break counts.
     useEffect(() => {
-      if (isReady && canAutoPlay) playUnlessPlaying()
+      if (isPaused) isWaitingRef.current = false
+    }, [isPaused])
+    useEffect(() => {
+      if (isReady && (canAutoPlay || isWaitingRef.current)) playUnlessPlaying()
     }, [isReady, canAutoPlay, playUnlessPlaying])
+    useEffect(() => {
+      if (isPlaying || hasFailed) isWaitingRef.current = false
+    }, [isPlaying, hasFailed])
 
     const phonetic =
       phoneticConfig.isOpen && !isPhoneticHidden && stripPhoneticMarks(phoneticConfig.type === 'uk' ? word.ukphone : word.usphone)
@@ -77,6 +92,7 @@ const PhoneSound = forwardRef<PhoneSoundRef, PhoneSoundProps>(
         className={`${look} active:bg-accent ${FOCUS_RING}`}
         onClick={() => {
           onAsk()
+          isWaitingRef.current = true
           stop()
           if (hasFailed) reload()
           play()

@@ -20,6 +20,8 @@ export default function AccentRow() {
     if (item) setPronunciationConfig((old) => ({ ...old, type: item.pron, name: item.name }))
   }
 
+  // Nothing to choose from.
+  if (options.length < 2) return null
   return (
     <SettingRow label={t('pronunciation.accent')}>
       <SelectBox label={t('pronunciation.accent')} value={type} options={options} onChange={onChange} />

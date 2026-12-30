@@ -71,13 +71,13 @@ const UNTYPEABLE = {
     'γ-neutron method',
   ],
   'medical-english': ['cystathionine β-synthase'],
-  NewGenerationCollegeGerman1: ['nicht nur – sondern auch'],
-  NewGenerationCollegeGerman2: ['der Zugang, -\u0308 e'],
 }
 /** Practice stops at a character that no key gives. Letters with an accent are on the keyboards of their languages. The app replaces "…". */
 const hasKey = (character) => /^[ -~ß…]$/.test(character) || /^[a-z][\u0300-\u036f]+$/i.test(character.normalize('NFD'))
-const checkKeys = (position, { id }, { name }) => {
-  const missing = [...name].filter((character) => !hasKey(character))
+/** Syllables of Korean, which are typed letter by letter. */
+const isHangul = (character) => /^[\uac00-\ud7a3]$/.test(character)
+const checkKeys = (position, { id, language }, { name }) => {
+  const missing = [...name].filter((character) => !hasKey(character) && !(language === 'ko' && isHangul(character)))
   if (missing.length > 0 && !UNTYPEABLE[id]?.includes(name)) errors.push(`${position} cannot be typed: ${name} has ${missing.join(' ')}`)
 }
 
@@ -526,7 +526,7 @@ checkTranslations(DE_LIBRARY, definitionsOf(listGermanDictionaries(), trimmedNam
 checkTranslations(ID_LIBRARY, definitionsOf(listIndonesianDictionaries(), trimmedName))
 checkTranslations(KK_LIBRARY, definitionsOf(listKazakhDictionaries(), trimmedName))
 
-const checkSimpleLibrary = (relativePath, validKeys, label) => {
+const checkSimpleLibrary = (relativePath, validKeys, label, definitions) => {
   if (!fs.existsSync(path.join(root, relativePath))) return
   Object.entries(readJson(relativePath)).forEach(([key, entry]) => {
     const position = `the ${label} entry of ${key} in ${relativePath}`
@@ -535,6 +535,12 @@ const checkSimpleLibrary = (relativePath, validKeys, label) => {
       errors.push(`${position} is not an object`)
       return
     }
+    entry.other?.forEach((other) => {
+      const meanings = new Set((definitions?.get(key) ?? []).map(meaningKey))
+      if (!Array.isArray(other.for) || !other.for.every((text) => meanings.has(meaningKey(text)))) {
+        errors.push(`${position} has an "other" for a meaning that no dictionary has`)
+      }
+    })
     const hasExample = entry.text !== undefined || entry.zh !== undefined
     if (hasExample) {
       if (typeof entry.text !== 'string' || !entry.text.trim() || typeof entry.zh !== 'string' || !entry.zh.trim()) {
@@ -561,7 +567,7 @@ listGermanDictionaries().forEach(({ url }) =>
     if (typeof name === 'string' && name.trim()) deWordKeys.add(name.trim())
   }),
 )
-checkSimpleLibrary(DE_LIBRARY, deWordKeys, 'German')
+checkSimpleLibrary(DE_LIBRARY, deWordKeys, 'German', definitionsOf(listGermanDictionaries(), trimmedName))
 
 const idWordKeys = new Set()
 listIndonesianDictionaries().forEach(({ url }) =>

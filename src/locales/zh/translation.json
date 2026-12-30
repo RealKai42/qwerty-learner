@@ -623,6 +623,7 @@
     "ja": "日语",
     "de": "德语",
     "kk": "哈萨克语",
+    "ko": "韩语",
     "id": "印尼语",
     "code": "Code"
   },
@@ -673,6 +674,7 @@
     "zh": "普通话",
     "ja": "日语",
     "kk": "哈萨克语",
+    "ko": "韩语",
     "id": "印尼语"
   },
   "result": {
@@ -993,7 +995,11 @@
     "wrongRepeatedly": "一直输不对？请检查拼写和输入法，或关闭占用键盘的浏览器插件。",
     "loadFailed": "词典加载失败",
     "loadFailedDetail": "请检查网络，然后重试。",
-    "imeTip": "请关闭输入法。这次输入已忽略，不计错。"
+    "imeTip": "请关闭输入法。这次输入已忽略，不计错。",
+    "hideKeyboard": "收起键盘",
+    "showKeyboard": "看键盘",
+    "accentNote": "注意 {{letters}}",
+    "letterTip": "{{letter}} 可以打 {{keys}}"
   },
   "hotkeys": {
     "title": "练习页快捷键",
@@ -1055,6 +1061,7 @@
       "de": "德语",
       "kk": "哈萨克语",
       "hapin": "哈萨克语（哈拼）",
+      "ko": "韩语",
       "id": "印尼语"
     },
     "pagination": "分页",

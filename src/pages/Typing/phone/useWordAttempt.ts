@@ -5,12 +5,13 @@ import { TypingDispatchContext, TypingStateActionType } from '../store'
 import type { AfterPaint } from './AfterPaint'
 import { WordTyping } from './WordTyping'
 import type { Rhythm } from './WordTyping'
-import type { Word, WordDictationType } from '@/typings'
+import type { LanguageType, Word, WordDictationType } from '@/typings'
 import { takeBackInterruptedWord, useCreateWordRecord, useSaveWordRecord } from '@/utils/db'
 import { keepInterruptedWord } from '@/utils/db/interruptedWords'
 import type { IWordRecord } from '@/utils/db/record'
 import type { WordDraft } from '@/utils/db/wordDraft'
 import { createWordDraft } from '@/utils/db/wordDraft'
+import { matchRomajiInput } from '@/utils/kana'
 import { useContext, useEffect, useMemo, useRef } from 'react'
 import { flushSync } from 'react-dom'
 
@@ -106,9 +107,16 @@ export function useWordAttempts(later: AfterPaint) {
     return {
       open(
         word: Word,
-        options: { practiceId: number; dictation: WordDictationType | undefined; isListening: boolean; isTyping: boolean; rhythm: Rhythm },
+        options: {
+          practiceId: number
+          language: LanguageType
+          dictation: WordDictationType | undefined
+          isListening: boolean
+          isTyping: boolean
+          rhythm: Rhythm
+        },
       ): WordAttempt {
-        const { practiceId, dictation, isListening, isTyping, rhythm } = options
+        const { practiceId, language, dictation, isListening, isTyping, rhythm } = options
         currentRef.current = {
           word,
           practiceId,
@@ -118,6 +126,7 @@ export function useWordAttempts(later: AfterPaint) {
             rhythm,
             dictation && hideLetters(word.name, dictation),
             isListening ? MISTAKES_TO_ANSWER : undefined,
+            language === 'romaji' ? (input) => matchRomajiInput(word.name, input, true, word.notation) : undefined,
           ),
           dictation,
           isListening,

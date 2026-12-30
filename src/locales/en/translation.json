@@ -623,6 +623,7 @@
     "ja": "Japanese",
     "de": "German",
     "kk": "Kazakh",
+    "ko": "Korean",
     "id": "Indonesian",
     "code": "Code"
   },
@@ -673,6 +674,7 @@
     "zh": "Mandarin",
     "ja": "Japanese",
     "kk": "Kazakh",
+    "ko": "Korean",
     "id": "Indonesian"
   },
   "result": {
@@ -993,7 +995,11 @@
     "wrongRepeatedly": "Still not right? Check the spelling and your input method, or turn off extensions that take the keyboard.",
     "loadFailed": "The dictionary could not be loaded",
     "loadFailedDetail": "Check your connection, then try again.",
-    "imeTip": "Turn off your input method (IME). That input was ignored and does not count as a mistake."
+    "imeTip": "Turn off your input method (IME). That input was ignored and does not count as a mistake.",
+    "hideKeyboard": "Hide keyboard",
+    "showKeyboard": "Show keyboard",
+    "accentNote": "Mind the {{letters}}",
+    "letterTip": "For {{letter}}, type {{keys}}"
   },
   "hotkeys": {
     "title": "Practice page shortcuts",
@@ -1055,6 +1061,7 @@
       "de": "German",
       "kk": "Kazakh",
       "hapin": "Kazakh (Hapin)",
+      "ko": "Korean",
       "id": "Indonesian"
     },
     "pagination": "Pages",

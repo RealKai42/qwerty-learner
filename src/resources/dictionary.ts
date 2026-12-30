@@ -8708,6 +8708,76 @@ const germanExam: DictionaryResource[] = [
   },
 ]
 
+// 韩语词典
+const koreanDicts: DictionaryResource[] = [
+  {
+    id: 'yonsei-korean-1',
+    name: '延世韩国语 1',
+    description: '《延世韩国语》第 1 册的词，中文释义',
+    category: '韩语学习',
+    tags: ['延世韩国语'],
+    url: '/dicts/YonseiKorean1.json',
+    length: 990,
+    language: 'ko',
+    languageCategory: 'ko',
+  },
+  {
+    id: 'yonsei-korean-2',
+    name: '延世韩国语 2',
+    description: '《延世韩国语》第 2 册的词，中文释义',
+    category: '韩语学习',
+    tags: ['延世韩国语'],
+    url: '/dicts/YonseiKorean2.json',
+    length: 872,
+    language: 'ko',
+    languageCategory: 'ko',
+  },
+  {
+    id: 'yonsei-korean-3',
+    name: '延世韩国语 3',
+    description: '《延世韩国语》第 3 册的词，中文释义',
+    category: '韩语学习',
+    tags: ['延世韩国语'],
+    url: '/dicts/YonseiKorean3.json',
+    length: 604,
+    language: 'ko',
+    languageCategory: 'ko',
+  },
+  {
+    id: 'yonsei-korean-4',
+    name: '延世韩国语 4',
+    description: '《延世韩国语》第 4 册的词，中文释义',
+    category: '韩语学习',
+    tags: ['延世韩国语'],
+    url: '/dicts/YonseiKorean4.json',
+    length: 556,
+    language: 'ko',
+    languageCategory: 'ko',
+  },
+  {
+    id: 'yonsei-korean-5',
+    name: '延世韩国语 5',
+    description: '《延世韩国语》第 5 册的词，中文释义',
+    category: '韩语学习',
+    tags: ['延世韩国语'],
+    url: '/dicts/YonseiKorean5.json',
+    length: 859,
+    language: 'ko',
+    languageCategory: 'ko',
+  },
+  {
+    id: 'yonsei-korean-6',
+    name: '延世韩国语 6',
+    description: '《延世韩国语》第 6 册的词，中文释义',
+    category: '韩语学习',
+    tags: ['延世韩国语'],
+    url: '/dicts/YonseiKorean6.json',
+    length: 480,
+    language: 'ko',
+    languageCategory: 'ko',
+  },
+]
+
 // 哈萨克语哈拼词典
 const kazakhHapinDicts: DictionaryResource[] = [
   {
@@ -9554,6 +9624,7 @@ export const dictionaryResources: DictionaryResource[] = [
   ...programming,
   ...japaneseExam,
   ...germanExam,
+  ...koreanDicts,
   ...kazakhHapinDicts,
   ...indonesianDicts,
 
