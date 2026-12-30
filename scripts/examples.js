@@ -1,7 +1,7 @@
 // English example sentences are in examples/en.json (with meaning-specific overrides & notes in examples/other-meanings.json).
 // English phrase/collocation example sentences live in examples/phrases.json (displayed on the typing page; skipped in Sentence mode).
 // Japanese examples & notes live in examples/ja.json (keyed by "name\tnotation" to separate homophones).
-// Code, German, Indonesian, and Kazakh examples & notes live in examples/code.json, de.json, id.json, and kk.json. Korean, French, Spanish, Italian, and Portuguese ones live in examples/ko.json, fr.json, es.json, it.json, and pt.json.
+// Code, German, Indonesian, and Kazakh examples & notes live in examples/code.json, de.json, id.json, and kk.json. Korean, French, Spanish, Russian, Italian, and Portuguese ones live in examples/ko.json, fr.json, es.json, ru.json, it.json, and pt.json.
 // AI-generated default collocations & typed memory tips live in examples/notes.json, served lazily from /notes/.
 // Words with several common meanings have a sentence for each of them in examples/senses.json, served lazily from /senses/.
 // The app downloads only the files of the dictionary in use. See examples/README.md.
@@ -21,6 +21,7 @@ const DE_LIBRARY = 'examples/de.json'
 const KO_LIBRARY = 'examples/ko.json'
 const FR_LIBRARY = 'examples/fr.json'
 const ES_LIBRARY = 'examples/es.json'
+const RU_LIBRARY = 'examples/ru.json'
 const IT_LIBRARY = 'examples/it.json'
 const PT_LIBRARY = 'examples/pt.json'
 const ID_LIBRARY = 'examples/id.json'
@@ -42,6 +43,7 @@ const listGermanDictionaries = () => listDictionaries().filter(({ language }) =>
 const listKoreanDictionaries = () => listDictionaries().filter(({ language }) => language === 'ko')
 const listFrenchDictionaries = () => listDictionaries().filter(({ language }) => language === 'fr')
 const listSpanishDictionaries = () => listDictionaries().filter(({ language }) => language === 'es')
+const listRussianDictionaries = () => listDictionaries().filter(({ language }) => language === 'ru')
 const listItalianDictionaries = () => listDictionaries().filter(({ language }) => language === 'it')
 const listPortugueseDictionaries = () => listDictionaries().filter(({ language }) => language === 'pt')
 const listIndonesianDictionaries = () => listDictionaries().filter(({ language }) => language === 'id')
@@ -292,6 +294,7 @@ const examplesPlugin = () => {
   const koLibrary = readOptionalJson(KO_LIBRARY)
   const frLibrary = readOptionalJson(FR_LIBRARY)
   const esLibrary = readOptionalJson(ES_LIBRARY)
+  const ruLibrary = readOptionalJson(RU_LIBRARY)
   const itLibrary = readOptionalJson(IT_LIBRARY)
   const ptLibrary = readOptionalJson(PT_LIBRARY)
   const idLibrary = readOptionalJson(ID_LIBRARY)
@@ -318,6 +321,8 @@ const examplesPlugin = () => {
       json = pickSimpleLangExamples(frLibrary, 'fr', dictionary, false, false)
     } else if (dictionary.language === 'es') {
       json = pickSimpleLangExamples(esLibrary, 'es', dictionary, false, false)
+    } else if (dictionary.language === 'ru') {
+      json = pickSimpleLangExamples(ruLibrary, 'ru', dictionary, false, false)
     } else if (dictionary.language === 'it') {
       json = pickSimpleLangExamples(itLibrary, 'it', dictionary, false, false)
     } else if (dictionary.language === 'pt') {
@@ -345,6 +350,7 @@ const notesPlugin = () => {
   const koLibrary = readOptionalJson(KO_LIBRARY)
   const frLibrary = readOptionalJson(FR_LIBRARY)
   const esLibrary = readOptionalJson(ES_LIBRARY)
+  const ruLibrary = readOptionalJson(RU_LIBRARY)
   const itLibrary = readOptionalJson(IT_LIBRARY)
   const ptLibrary = readOptionalJson(PT_LIBRARY)
   const idLibrary = readOptionalJson(ID_LIBRARY)
@@ -370,6 +376,8 @@ const notesPlugin = () => {
       json = pickSimpleLangNotes(frLibrary, dictionary, false, false)
     } else if (dictionary.language === 'es') {
       json = pickSimpleLangNotes(esLibrary, dictionary, false, false)
+    } else if (dictionary.language === 'ru') {
+      json = pickSimpleLangNotes(ruLibrary, dictionary, false, false)
     } else if (dictionary.language === 'it') {
       json = pickSimpleLangNotes(itLibrary, dictionary, false, false)
     } else if (dictionary.language === 'pt') {
@@ -398,6 +406,7 @@ module.exports = {
   KO_LIBRARY,
   FR_LIBRARY,
   ES_LIBRARY,
+  RU_LIBRARY,
   IT_LIBRARY,
   PT_LIBRARY,
   ID_LIBRARY,
@@ -418,6 +427,7 @@ module.exports = {
   listKoreanDictionaries,
   listFrenchDictionaries,
   listSpanishDictionaries,
+  listRussianDictionaries,
   listItalianDictionaries,
   listPortugueseDictionaries,
   listIndonesianDictionaries,

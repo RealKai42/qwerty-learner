@@ -163,6 +163,15 @@ export const LANG_PRON_MAP: LanguagePronunciationMap = {
       },
     ],
   },
+  ru: {
+    defaultPronIndex: 0,
+    pronunciation: [
+      {
+        name: '俄语',
+        pron: 'ru',
+      },
+    ],
+  },
   id: {
     defaultPronIndex: 0,
     pronunciation: [

@@ -18,6 +18,7 @@ const LOCALES: Partial<Record<LanguageType, string>> = {
   pt: 'pt-PT',
   id: 'id-ID',
   ko: 'ko-KR',
+  ru: 'ru-RU',
 }
 let locale = 'en-US'
 /** Whether sentences in the language can be read. */

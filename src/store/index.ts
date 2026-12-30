@@ -109,6 +109,9 @@ export const isShowingFingersAtom = atom((get) => get(isShowFingersAtom) && get(
 /** The German letters that the user has typed on a usual keyboard, and needs no tip for any more. */
 export const knownLetterKeysAtom = atomWithSafeStorage<string[]>('knownLetterKeys', readStoredValue<string[]>('knownLetterKeys', []))
 
+/** Someone who has typed a few words with that keyboard knows that no other one has to be set up. */
+export const isKeyboardExplainedAtom = atomWithSafeStorage('isKeyboardExplained', readStoredValue('isKeyboardExplained', false))
+
 /** An example sentence under the translation. */
 export const isShowExampleAtom = atomWithSafeStorage('isShowExample', readStoredValue('isShowExample', true))
 
@@ -198,7 +201,7 @@ export const chapterReviewAtom = atom<{
 } | null>(null)
 
 /** The languages whose words are read aloud as they are spelled, and typed with letters. */
-const LISTENING_LANGUAGES = ['en', 'de', 'fr', 'es', 'it', 'pt', 'ko', 'id', 'romaji']
+const LISTENING_LANGUAGES = ['en', 'de', 'fr', 'es', 'it', 'pt', 'ko', 'ru', 'id', 'romaji']
 
 /** The daily review asks for the meaning. A word that is only heard does not show that the user knows it. */
 export const canListenAtom = atom(

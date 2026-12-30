@@ -1,7 +1,7 @@
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../../store'
 import Tooltip from '@/components/Tooltip'
 import { activeDictationConfigAtom, currentDictInfoAtom, hotkeyConfigAtom, isLetterCountHiddenAtom } from '@/store'
-import { getPlainWord, getTextLang } from '@/utils/writtenWord'
+import { drawHidden, getPlainWord, getTextLang } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -36,7 +36,7 @@ export default function PrevAndNextWord({ type }: LastAndNextWordProps) {
     if (type === 'prev') return showWord
 
     if (type === 'next') {
-      return !wordDictationConfig.isOpen ? showWord : showWord.replace(/./g, '_')
+      return !wordDictationConfig.isOpen ? showWord : drawHidden(showWord)
     }
   }, [word, currentLanguage, type, wordDictationConfig.isOpen])
 

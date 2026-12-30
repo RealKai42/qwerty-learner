@@ -142,7 +142,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   }
 
   const keyboardRef = useRef<KeyboardRef>(null)
-  const { areaRef, layout, width, noteTouch, learn } = usePhoneKeyboard()
+  const { areaRef, layout, width, noteTouch, learn } = usePhoneKeyboard(language === 'ru' ? 'russian' : 'latin')
   const { getLetterTip, noteLetter, noteMissedLetter } = useLetterTip(language)
 
   /** The first letter of the word when it came right after the end of the last one. */
@@ -546,8 +546,9 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
             )}
             <PhoneWord
               typing={typing}
-              lang={typing.isHangul ? 'ko' : hasLatinAccents(language) || language === 'id' ? language : 'en'}
+              lang={typing.isHangul ? 'ko' : hasLatinAccents(language) || language === 'ru' || language === 'id' ? language : 'en'}
               version={version}
+              stress={language === 'ru' ? word.notation : undefined}
               width={wordWidth}
               scale={wordScale}
               isOneLine={isNotationBeside}
@@ -589,8 +590,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
       <Keyboard
         ref={keyboardRef}
         labels={typing.isHangul ? HANGUL_KEYS : undefined}
-        nextKey={typing.isHangul && typing.isLetterShown(typing.at) ? typing.due : undefined}
-        nextLabel={dueHangul?.letter}
+        nextKey={(typing.isHangul || typing.isRussian) && typing.isLetterShown(typing.at) ? typing.due : undefined}
+        nextLabel={dueHangul?.letter ?? typing.dueRussian}
         twice={dueHangul?.isTwice ? (dueHangul.isAgain ? 'again' : 'first') : undefined}
         layout={layout}
         getWord={() => (attemptRef.current as WordAttempt).typing}

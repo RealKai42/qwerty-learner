@@ -4,6 +4,7 @@ export function straightenQuotes(value: string): string {
 }
 
 // English keyboards have no key for é or ñ, so "e" completes café. Typing the accented letter works too.
+// Russian й is a letter of its own, with its own key, while ё is often written as е.
 export function withoutAccent(value: string): string {
-  return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+  return value.normalize('NFC').replace(/[^йЙ]+/g, (part) => part.normalize('NFD').replace(/[\u0300-\u036f]/g, ''))
 }

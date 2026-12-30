@@ -1,7 +1,17 @@
 /** The keys as geometry, and what a finger on them means. */
-export const ROWS = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm']
-/** How far each row is moved to the right, in keys. */
-const ROW_START = [0, 0.5, 1.5]
+export type Alphabet = 'latin' | 'russian'
+type Rows = {
+  rows: string[]
+  /** How far each row is moved to the right, in keys. */
+  start: number[]
+}
+/** The Russian keyboard is the one of a phone, where ъ is on the key of ь, and ё on the key of е. */
+const ALPHABETS: Record<Alphabet, Rows> = {
+  latin: { rows: ['qwertyuiop', 'asdfghjkl', 'zxcvbnm'], start: [0, 0.5, 1.5] },
+  russian: { rows: ['йцукенгшщзх', 'фывапролджэ', 'ячсмитьбю'], start: [0, 0, 1] },
+}
+/** Every keyboard has as many. */
+export const ROW_COUNT = 3
 /** As wide as the keys of a real keyboard, on a phone that is unfolded and on a tablet. Wider ones would be too far apart for the hands. */
 const MAX_UNIT = 100
 /** When the keyboard is split, the left thumb has this many letters of each row. */
@@ -29,6 +39,8 @@ export type Reach = keyof typeof REACH
 export type Key = { letter: string; x: number; y: number }
 
 export type KeyboardLayout = {
+  alphabet: Alphabet
+  rows: string[]
   rowHeight: number
   /** The width of a key. */
   unit: number
@@ -42,23 +54,30 @@ type LayoutOptions = {
   shift?: [number, number]
   /** One half for each thumb, at the sides of the screen. */
   isSplit?: boolean
+  alphabet?: Alphabet
 }
 
 const SIDE = 3
 
-export function createLayout(width: number, rowHeight: number, { shift = [0, 0], isSplit = false }: LayoutOptions = {}): KeyboardLayout {
+export function createLayout(
+  width: number,
+  rowHeight: number,
+  { shift = [0, 0], isSplit = false, alphabet = 'latin' }: LayoutOptions = {},
+): KeyboardLayout {
+  const { rows, start: rowStart } = ALPHABETS[alphabet]
+  const columns = rows[0].length
   const room = width - SIDE * 2
-  const unit = isSplit ? Math.min(MAX_SPLIT_UNIT, room / (10 + SPLIT_GAP)) : Math.min(MAX_UNIT, room / 10)
-  const start = isSplit ? SIDE : (width - unit * 10) / 2
-  const gap = isSplit ? room - unit * 10 : 0
+  const unit = isSplit ? Math.min(MAX_SPLIT_UNIT, room / (columns + SPLIT_GAP)) : Math.min(MAX_UNIT, room / columns)
+  const start = isSplit ? SIDE : (width - unit * columns) / 2
+  const gap = isSplit ? room - unit * columns : 0
   const keys: Record<string, Key> = {}
-  ROWS.forEach((row, r) =>
+  rows.forEach((row, r) =>
     row.split('').forEach((letter, i) => {
-      const x = start + (ROW_START[r] + i + 0.5) * unit + (i < LEFT_LETTERS[r] ? 0 : gap)
+      const x = start + (rowStart[r] + i + 0.5) * unit + (i < LEFT_LETTERS[r] ? 0 : gap)
       keys[letter] = { letter, x, y: (r + 0.5) * rowHeight }
     }),
   )
-  return { rowHeight, unit, keys, shift }
+  return { alphabet, rows, rowHeight, unit, keys, shift }
 }
 
 /**
@@ -67,11 +86,11 @@ export function createLayout(width: number, rowHeight: number, { shift = [0, 0],
  * phone.
  */
 export function keyAt(layout: KeyboardLayout, x: number, y: number): string | null {
-  if (y > ROWS.length * layout.rowHeight) return null
+  if (y > ROW_COUNT * layout.rowHeight) return null
   const left = x - layout.shift[0]
   const row = Math.max(0, Math.min(2, Math.floor((y - layout.shift[1]) / layout.rowHeight)))
   const distance = (letter: string) => Math.abs(layout.keys[letter].x - left)
-  const nearest = ROWS[row].split('').reduce((best, letter) => (distance(letter) < distance(best) ? letter : best))
+  const nearest = layout.rows[row].split('').reduce((best, letter) => (distance(letter) < distance(best) ? letter : best))
   return distance(nearest) > layout.unit * MAX_DISTANCE[row] ? null : nearest
 }
 
@@ -98,15 +117,20 @@ export function isFacing(layout: KeyboardLayout, due: string | null, x: number, 
   return (dx * (to.x - from.x)) / layout.unit + (dy * (to.y - from.y)) / layout.rowHeight > 0
 }
 
-function getPlace(letter: string): [number, number] {
-  const row = ROWS.findIndex((keys) => keys.includes(letter))
-  return [ROW_START[row] + ROWS[row].indexOf(letter), row]
+function getPlace(letter: string): [number, number] | undefined {
+  for (const { rows, start } of Object.values(ALPHABETS)) {
+    const row = rows.findIndex((keys) => keys.includes(letter))
+    if (row >= 0) return [start[row] + rows[row].indexOf(letter), row]
+  }
+  return undefined
 }
 
 export function isNeighbour(a: string, b: string): boolean {
   if (a === b) return false
-  const [ax, ay] = getPlace(a)
-  const [bx, by] = getPlace(b)
+  const places = [getPlace(a), getPlace(b)]
+  if (!places[0] || !places[1]) return false
+  const [ax, ay] = places[0]
+  const [bx, by] = places[1]
   return Math.abs(ay - by) <= 1 && Math.abs(ax - bx) <= (ay === by ? 1 : 0.5)
 }
 

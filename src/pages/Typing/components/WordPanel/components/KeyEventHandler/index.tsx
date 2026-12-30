@@ -3,9 +3,8 @@ import { getCharacter } from '@/pages/Sentence/keys'
 import { CurrentWordContext } from '@/pages/Typing/store'
 import { currentDictInfoAtom } from '@/store'
 import { isImeText, isLegal } from '@/utils'
-import { readHangulKey } from '@/utils/hangul'
 import { canReadKeys } from '@/utils/inputMethod'
-import { hasLatinAccents } from '@/utils/letterKeys'
+import { hasLatinAccents, readKeyOfLanguage } from '@/utils/letterKeys'
 import { useAtomValue } from 'jotai'
 import { useContext, useLayoutEffect, useRef } from 'react'
 
@@ -23,9 +22,9 @@ export default function KeyEventHandler({
   const { isTyping } = useContext(CurrentWordContext)!
 
   const { language } = useAtomValue(currentDictInfoAtom)
-  const isLatin = canReadKeys(language) || language === 'ko'
+  const isReadByPlace = language === 'ko' || language === 'ru'
+  const isLatin = canReadKeys(language) || isReadByPlace
   const hasAccents = hasLatinAccents(language)
-  const isKorean = language === 'ko'
   const readKeysRef = useRef(readKeys)
 
   // The listeners stay in place while the word changes, and always call the latest handlers.
@@ -46,10 +45,12 @@ export default function KeyEventHandler({
         return
       }
 
-      // The place of the key is enough. A Korean or Chinese input method may be on, and may think that it composes something.
-      const hangul = isKorean && !e.altKey && !e.ctrlKey && !e.metaKey ? readHangulKey(e) : undefined
-      if (hangul) {
-        if (!e.repeat) handlersRef.current.updateInput({ type: 'add', value: hangul, event: e })
+      // The place of the key is enough. A Korean, Russian or Chinese input method may be on, and may think that it composes something.
+      const letter = !e.altKey && !e.ctrlKey && !e.metaKey ? readKeyOfLanguage(e, language) : undefined
+      if (letter) {
+        // Firefox uses the key of э for find-as-you-type.
+        if (e.code === 'Quote' || e.code === 'Slash') e.preventDefault()
+        if (!e.repeat) handlersRef.current.updateInput({ type: 'add', value: letter, event: e })
         return
       }
 
@@ -85,7 +86,7 @@ export default function KeyEventHandler({
       window.removeEventListener('keydown', onKeydown)
       window.removeEventListener('compositionend', onCompositionEnd)
     }
-  }, [isTyping, isLatin, hasAccents, isKorean])
+  }, [isTyping, isLatin, hasAccents, language])
 
   return <></>
 }
