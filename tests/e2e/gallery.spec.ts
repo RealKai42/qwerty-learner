@@ -146,7 +146,7 @@ test('shows every dictionary in one of the categories', async ({ page }) => {
   await page.getByRole('searchbox').waitFor()
   const languages = page.getByRole('radiogroup', { name: '语言' }).getByRole('radio')
   // The last one is for the dictionaries of the user, and has none here.
-  await expect(languages).toHaveText([/英语/, /日语/, /韩语/, /德语/, /其他/, /我的词库/])
+  await expect(languages).toHaveText([/英语/, /日语/, /韩语/, /德语/, /法语/, /西班牙语/, /其他/, /我的词库/])
   let total = 0
   for (const language of await languages.all()) {
     await language.click()
