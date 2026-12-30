@@ -12,6 +12,7 @@ import type { IWordRecord } from '@/utils/db/record'
 import type { WordDraft } from '@/utils/db/wordDraft'
 import { createWordDraft } from '@/utils/db/wordDraft'
 import { matchRomajiInput } from '@/utils/kana'
+import { getThinkingTime } from '@/utils/review/slowRecall'
 import { useContext, useEffect, useMemo, useRef } from 'react'
 import { flushSync } from 'react-dom'
 
@@ -101,7 +102,11 @@ export function useWordAttempts(later: AfterPaint) {
 
     const save = (attempt: WordAttempt, isPeeked?: boolean) => {
       attempt.isSaved = true
-      latestRef.current.saveRecord(toRecord(attempt, isPeeked), attempt.draft ?? createWordDraft(), attempt.practiceId)
+      const record = toRecord(attempt, isPeeked)
+      const time = getThinkingTime(record)
+      if (attempt.typing.isDone && time !== undefined)
+        latestRef.current.dispatch({ type: TypingStateActionType.REPORT_THINKING_TIME, time })
+      latestRef.current.saveRecord(record, attempt.draft ?? createWordDraft(), attempt.practiceId)
     }
 
     return {

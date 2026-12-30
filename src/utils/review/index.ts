@@ -1,5 +1,6 @@
 import type { WordSchedule } from './schedule'
 import { addRecord, correctTime, countStreak, getScheduleKey, getStep, sortDueWords, toDay } from './schedule'
+import { createSlowRecallReader } from './slowRecall'
 import { loadPracticeWords } from '@/pages/ErrorBook/loadPracticeWords'
 import { isTakenOut } from '@/resources/customDictionaryIndex'
 import { idDictionaryMap } from '@/resources/dictionary'
@@ -33,6 +34,7 @@ type Schedule = {
   /** Whether each English word had a mistake, or a look at the answer, on each day of its practice. */
   failures: Map<string, Map<number, boolean>>
   practiceDays: Set<number>
+  readSlowRecall: ReturnType<typeof createSlowRecallReader>
   lastId: number
   lastTime?: number
   recordCount: number
@@ -45,6 +47,7 @@ const createSchedule = (): Schedule => ({
   histories: new Map(),
   failures: new Map(),
   practiceDays: new Set(),
+  readSlowRecall: createSlowRecallReader(),
   lastId: 0,
   recordCount: 0,
 })
@@ -69,10 +72,13 @@ async function readNewRecords() {
       if (!language) return
       const word = getCurrentName(record.dict, record.word)
       const key = getScheduleKey(language, word)
-      schedule.words.set(key, addRecord(schedule.words.get(key), { ...record, word, timeStamp }, language))
+      const isSlow = schedule.readSlowRecall(record)
+      // English words come back by the cards, see below.
+      const isSlowStep = isSlow && language !== 'en'
+      schedule.words.set(key, addRecord(schedule.words.get(key), { ...record, word, timeStamp }, language, undefined, isSlowStep))
       if (language !== 'en') return
       const day = toDay(new Date(timeStamp * 1000))
-      schedule.histories.set(word, addPractice(schedule.histories.get(word), record, day))
+      schedule.histories.set(word, addPractice(schedule.histories.get(word), record, day, isSlow))
       const failures = schedule.failures.get(word) ?? new Map<number, boolean>()
       schedule.failures.set(word, failures.set(day, failures.get(day) === true || record.wrongCount > 0 || !!record.isPeeked))
     })

@@ -122,3 +122,23 @@ test('the days in a row go on until a day is left out', () => {
   expect(countStreak(new Set([8, 7]), 10)).toBe(0)
   expect(countStreak(new Set(), 10)).toBe(0)
 })
+
+test('a word that comes to mind late comes back after the same time once more', () => {
+  const dueAfterSlow = (...attempts: { day: number; hour?: number; isSlow?: boolean; wrongCount?: number }[]) => {
+    let schedule: WordSchedule | undefined
+    for (const { day, hour = 12, isSlow, wrongCount = 0 } of attempts) {
+      const timeStamp = new Date(2026, 0, 1 + day, hour).getTime() / 1000
+      schedule = addRecord(schedule, { word: 'cancel', dict: 'cet4', timeStamp, wrongCount }, 'de', undefined, isSlow)
+    }
+    return (schedule as WordSchedule).dueDay - toDay(FIRST_DAY)
+  }
+  const before = [{ day: 0 }, { day: 1 }, { day: 3 }]
+  expect(dueAfterSlow(...before)).toBe(7)
+  // 4 days again, and not 7.
+  expect(dueAfterSlow(...before, { day: 7, isSlow: true })).toBe(11)
+  expect(dueAfterSlow(...before, { day: 7, isSlow: true }, { day: 7, hour: 13 })).toBe(11)
+  expect(dueAfterSlow(...before, { day: 7, isSlow: true }, { day: 11 })).toBe(18)
+  expect(dueAfterSlow(...before, { day: 7, isSlow: true, wrongCount: 1 })).toBe(8)
+  // Ahead of time, nothing changes.
+  expect(dueAfterSlow(...before, { day: 5, isSlow: true })).toBe(7)
+})

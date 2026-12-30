@@ -21,6 +21,8 @@ export type WordSchedule = Step & {
   lastDay: number
   /** Whether the last day had a mistake, or a look at the answer. */
   hasFailed: boolean
+  /** Whether the word came to mind late on the last day, see `isSlowRecall`. */
+  isSlow?: boolean
   mistakeCount: number
   /** The step before the last day. All practice of one day counts once, and one mistake is enough to fail it. */
   before?: Step
@@ -47,38 +49,42 @@ export function getScheduleKey(language: LanguageType, word: string): string {
 
 /**
  * The schedule of a word after one more practice record. `hasFailedDay` is the answer on a card of that day. It counts more than
- * the typing, where one wrong key can be a slip of the finger.
+ * the typing, where one wrong key can be a slip of the finger. `isSlow` says that the word came to mind late.
  */
 export function addRecord(
   old: WordSchedule | undefined,
   { word, dict, timeStamp, wrongCount, isPeeked }: Pick<IWordRecord, 'word' | 'dict' | 'timeStamp' | 'wrongCount' | 'isPeeked'>,
   language: LanguageType,
   hasFailedDay?: boolean,
+  isSlow = false,
 ): WordSchedule {
   const day = toDay(new Date(timeStamp * 1000))
   const isSameDay = old !== undefined && day <= old.lastDay
   const before = isSameDay ? old.before : old && { step: old.step, dueDay: old.dueDay }
   const lastDay = isSameDay ? old.lastDay : day
   const hasFailed = hasFailedDay ?? (wrongCount > 0 || !!isPeeked || (isSameDay && old.hasFailed))
+  const isSlowDay = isSlow || (isSameDay && !!old.isSlow)
 
   return {
-    ...getNextStep(before, lastDay, hasFailed),
+    ...getNextStep(before, lastDay, hasFailed, isSlowDay),
     word,
     language,
     dict,
     otherDicts: old && old.dict !== dict ? [old.dict, ...(old.otherDicts ?? []).filter((other) => other !== dict)] : old?.otherDicts,
     lastDay,
     hasFailed,
+    ...(isSlowDay && { isSlow: true }),
     mistakeCount: (old?.mistakeCount ?? 0) + wrongCount,
     before,
   }
 }
 
-function getNextStep(before: Step | undefined, day: number, hasFailed: boolean): Step {
+function getNextStep(before: Step | undefined, day: number, hasFailed: boolean, isSlow = false): Step {
   if (!before || hasFailed) return { step: 0, dueDay: day + REVIEW_INTERVALS[0] }
   // Practice ahead of time does not show that the word is still known on the due day.
   if (day < before.dueDay) return before
-  const step = before.step + 1
+  // A word that came to mind late is not ready for a longer time yet. It comes back after the same time once more.
+  const step = isSlow ? before.step : before.step + 1
   return { step, dueDay: step < REVIEW_INTERVALS.length ? day + REVIEW_INTERVALS[step] : Infinity }
 }
 
