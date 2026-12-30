@@ -205,12 +205,18 @@ test('after a mistake, the keyboard shows the first letter again', async ({ page
   expect(await nextKey(page).textContent()).toBe('зP')
 })
 
-test('the first word says that no other keyboard has to be set up', async ({ page }) => {
+test('the first three words say that no other keyboard has to be set up', async ({ page }) => {
   await open(page)
   const tip = page.getByText('不用切换输入法，照着亮起的键打')
   await expect(tip).toBeVisible()
   await page.keyboard.type('pfvjr')
   await word(page, 'жёлтый')
+  await expect(tip).toBeVisible()
+  await page.keyboard.type(';`knsq')
+  await word(page, 'Но́вый год')
+  await expect(tip).toBeVisible()
+  await page.keyboard.type('Yjdsq ujl')
+  await word(page, 'объе́зд')
   await expect(tip).toHaveCount(0)
   await page.reload()
   await expect(keyboard(page)).toBeVisible()
@@ -222,4 +228,23 @@ test('from memory, no key is lit, so nothing says to follow it', async ({ page }
   await open(page, true)
   await expect(keyboard(page)).toBeVisible()
   await expect(page.getByText('不用切换输入法，照着亮起的键打')).toHaveCount(0)
+})
+
+test('a word too long for the line breaks after its hyphen', async ({ page }) => {
+  await page.setViewportSize({ width: 1024, height: 768 })
+  await open(page, false, [{ name: 'окислительно-восстановительная', notation: undefined, trans: ['释义'] }])
+  const lines = await page.evaluate(() => {
+    const tops = new Map<number, string>()
+    const walker = document.createTreeWalker(document.querySelector('main') ?? document.body, NodeFilter.SHOW_TEXT)
+    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+      const text = node.textContent ?? ''
+      if (!/^[а-я-]$/.test(text) || node.parentElement?.closest('[data-testid="letter-keyboard"]')) continue
+      const range = document.createRange()
+      range.selectNode(node)
+      const top = Math.round(range.getBoundingClientRect().top)
+      tops.set(top, (tops.get(top) ?? '') + text)
+    }
+    return [...tops.values()]
+  })
+  expect(lines).toEqual(['окислительно-', 'восстановительная'])
 })
