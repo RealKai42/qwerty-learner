@@ -1,4 +1,13 @@
-type SpeakOptions = { volume: number; rate: number; locale: string; onStart?: () => void; onEnd?: () => void; onFailure?: () => void }
+type SpeakOptions = {
+  volume: number
+  rate: number
+  locale: string
+  onStart?: () => void
+  onEnd?: () => void
+  onFailure?: () => void
+  /** Something else cut it off: another text, the browser, or a rule that the user has to touch the page first. */
+  onStop?: () => void
+}
 
 /** The effects and the old synthetic voices of macOS. Safari and Firefox list some of them first. */
 const POOR_VOICES =
@@ -49,6 +58,8 @@ let timer = 0
 let current: SpeechSynthesisUtterance | undefined
 /** Whether something was cut off in this turn. The browser says at once that it is quiet. */
 let hasJustCancelled = false
+/** For the text that is read now, or waits for its voice. */
+let onStop: (() => void) | undefined
 
 export function stopSpeaking() {
   reading += 1
@@ -61,6 +72,24 @@ export function stopSpeaking() {
     window.setTimeout(() => (hasJustCancelled = false), 0)
   }
   synth.cancel()
+  const tell = onStop
+  onStop = undefined
+  tell?.()
+}
+
+let isUnlocked = false
+/**
+ * A phone speaks only once a touch has asked for it. A word that has to wait for the answer of the dictionary service would
+ * be too late, so the touch itself says nothing first.
+ */
+export function unlockVoice() {
+  const synth = getSynth()
+  if (!synth || isUnlocked) return
+  isUnlocked = true
+  if (synth.speaking || synth.pending) return
+  const silence = new SpeechSynthesisUtterance(' ')
+  silence.volume = 0
+  synth.speak(silence)
 }
 
 /** Reads a text with a voice of the system, instead of the one before. */
@@ -69,6 +98,11 @@ export function speakText(text: string, options: SpeakOptions) {
   if (!synth) return options.onFailure?.()
   stopSpeaking()
   const id = reading
+  onStop = options.onStop
+  const fail = () => {
+    onStop = undefined
+    options.onFailure?.()
+  }
 
   const speakWith = (voices: SpeechSynthesisVoice[]) => {
     const [voice, ...others] = voices
@@ -86,9 +120,11 @@ export function speakText(text: string, options: SpeakOptions) {
       window.clearTimeout(timer)
       if (voice && !voice.localService) brokenVoices.add(voice.voiceURI)
       if (next.length === 0) {
+        onStop = undefined
         stopSpeaking()
         return options.onFailure?.()
       }
+      current = undefined
       synth.cancel()
       timer = window.setTimeout(() => speakWith(next), 0)
     }
@@ -102,11 +138,15 @@ export function speakText(text: string, options: SpeakOptions) {
     // Some browsers have voices but no sound.
     utterance.onend = () => {
       if (!hasStarted) onFailure()
-      else if (current === utterance) options.onEnd?.()
+      else if (current === utterance) {
+        onStop = undefined
+        options.onEnd?.()
+      }
     }
     utterance.onerror = ({ error }) => {
       // Before the first key or click, a browser may refuse. That says nothing about the voices.
       if (error !== 'canceled' && error !== 'interrupted' && error !== 'not-allowed') onFailure()
+      else if (current === utterance && options.onStop) stopSpeaking()
     }
     current = utterance
     timer = window.setTimeout(onFailure, START_TIMEOUT)
@@ -122,7 +162,7 @@ export function speakText(text: string, options: SpeakOptions) {
     window.clearTimeout(timer)
     synth.removeEventListener?.('voiceschanged', onVoices)
     // A voice for another language spells the words out.
-    if (all.length > 0 && voices.length === 0) return options.onFailure?.()
+    if (all.length > 0 && voices.length === 0) return fail()
     const isBroken = ({ voiceURI }: SpeechSynthesisVoice) => brokenVoices.has(voiceURI)
     speakWith([...voices.filter((voice) => !isBroken(voice)), ...voices.filter(isBroken)])
   }

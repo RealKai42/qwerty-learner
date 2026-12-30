@@ -97,6 +97,18 @@ test('from memory, an accent that was left out is pointed out and is not a mista
   expect(await mistakes(page)).toBe(0)
 })
 
+test('when mistakes stay, Backspace takes back a wrong space in the middle of ß', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('errorHandleConfig', JSON.stringify({ type: 'continue' })))
+  await open(page)
+  await page.keyboard.type('gruen')
+  await word(page, 'Straße')
+  await page.keyboard.type('Stras')
+  await page.keyboard.press('Space')
+  await page.keyboard.press('Backspace')
+  await page.keyboard.type('sse')
+  await word(page, 'Menü')
+})
+
 /** A computer with a voice for each of these languages, and a dictionary service that has no sound for any word. */
 async function useVoices(page: Page, ...languages: string[]) {
   await page.route('https://dict.youdao.com/**', (route) => route.fulfill({ status: 500 }))
@@ -107,6 +119,7 @@ async function useVoices(page: Page, ...languages: string[]) {
     synth.getVoices = () => langs.map((lang) => ({ name: lang, lang, voiceURI: lang, localService: true, default: false }))
     Object.defineProperty(SpeechSynthesisUtterance.prototype, 'voice', { writable: true, value: null })
     synth.speak = (utterance) => {
+      if (utterance.text.trim() === '') return
       spoken.push(`${utterance.voice?.lang} ${utterance.text}`)
       setTimeout(() => utterance.onstart?.({} as SpeechSynthesisEvent), 10)
       setTimeout(() => utterance.onend?.({} as SpeechSynthesisEvent), 60)
@@ -132,4 +145,65 @@ test('without a German voice, no other voice reads the word', async ({ page }) =
   await word(page, 'Straße')
   await expect(page.locator('[aria-label*="发音"], [title*="发音"]').first()).toBeVisible()
   expect(await spoken(page)).toEqual([])
+})
+
+test('a word that the voice is reading becomes quiet when another one is asked for', async ({ page }) => {
+  await useVoices(page, 'de-DE')
+  await page.addInitScript(() => {
+    const ends = new Set<SpeechSynthesisUtterance>()
+    const synth: SpeechSynthesis = Object.getPrototypeOf(window.speechSynthesis)
+    synth.speak = (utterance) => {
+      ends.add(utterance)
+      setTimeout(() => ends.has(utterance) && utterance.onstart?.({} as SpeechSynthesisEvent), 10)
+      setTimeout(() => ends.delete(utterance) && utterance.onend?.({} as SpeechSynthesisEvent), 1500)
+    }
+    synth.cancel = () => {
+      const cut = Array.from(ends)
+      ends.clear()
+      cut.forEach((utterance) => setTimeout(() => utterance.onerror?.({ error: 'interrupted' } as SpeechSynthesisErrorEvent), 0))
+    }
+  })
+  await open(page)
+  await page.keyboard.type('g')
+  await page
+    .getByRole('button', { name: /词表|单词列表/ })
+    .first()
+    .click()
+  const icons = page.getByRole('dialog').getByRole('button', { name: /发音$/ })
+  /** The waves of the icon come and go while the word is read. */
+  const isMoving = (index: number) =>
+    icons.nth(index).evaluate(async (icon) => {
+      const looks = new Set<string>()
+      for (let i = 0; i < 12; i++) {
+        looks.add(icon.innerHTML)
+        await new Promise((resolve) => setTimeout(resolve, 80))
+      }
+      return looks.size > 1
+    })
+  await icons.nth(1).click()
+  await expect.poll(() => isMoving(1)).toBe(true)
+  await icons.nth(1).click()
+  await icons.nth(2).click()
+  expect(await isMoving(2)).toBe(true)
+  expect(await isMoving(1)).toBe(false)
+  await expect.poll(() => isMoving(2)).toBe(false)
+})
+
+test('the lists of words use the voice too, and a missing word is asked for only once', async ({ page }) => {
+  await useVoices(page, 'de-DE')
+  const asked: string[] = []
+  page.on('request', (request) => {
+    if (request.url().includes('youdao')) asked.push(decodeURIComponent(new URL(request.url()).searchParams.get('audio') ?? ''))
+  })
+  await open(page)
+  await expect.poll(() => spoken(page)).toEqual(['de-DE grün'])
+  await page.keyboard.type('gruen')
+  await word(page, 'Straße')
+  await expect.poll(() => spoken(page)).toEqual(['de-DE grün', 'de-DE Straße'])
+  expect(asked.filter((name) => name === 'Straße')).toHaveLength(1)
+  await page.getByRole('button', { name: '加入生词本' }).click()
+  await expect(page.getByRole('button', { name: '移出生词本' })).toBeVisible()
+  await page.goto('/word-book')
+  await page.getByRole('button', { name: /发音/ }).first().click()
+  await expect.poll(() => spoken(page)).toEqual(['de-DE Straße'])
 })

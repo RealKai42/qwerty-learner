@@ -1,8 +1,9 @@
+import { useStableCallback } from './useStableCallback'
 import { pronunciationConfigAtom, pronunciationIsOpenAtom } from '@/store'
 import type { PronunciationType } from '@/typings'
 import { toEnglishAccent } from '@/utils/englishAccent'
 import { kanaReading } from '@/utils/kana'
-import { hasVoice, speakText, stopSpeaking } from '@/utils/systemVoice'
+import { hasVoice, speakText, stopSpeaking, unlockVoice } from '@/utils/systemVoice'
 import { Howl } from 'howler'
 import { useAtomValue } from 'jotai'
 import { useCallback, useEffect, useRef, useState } from 'react'
@@ -11,6 +12,12 @@ const pronunciationApi = 'https://dict.youdao.com/dictvoice?audio='
 
 /** Youdao has only some of the words of these languages. A voice of the system reads the others. */
 const VOICE_LOCALES: Partial<Record<Exclude<PronunciationType, false>, string>> = { de: 'de-DE' }
+
+/** The voice that can read words of this type when Youdao has no sound. */
+const getVoiceLocale = (type: PronunciationType) => {
+  const locale = type && VOICE_LOCALES[type]
+  return locale && hasVoice(locale) !== false ? locale : undefined
+}
 
 /** In German dictionaries, "der/die Bekannte" and "mit etw. vertraut sein". */
 const GERMAN_SHORT_FORMS: Record<string, string> = {
@@ -47,6 +54,19 @@ function spokenWord(word: string): string {
     .replace(/\s+/g, ' ')
     .replace(/ ([!?])/g, '$1')
     .trim()
+}
+
+type VoiceOptions = Omit<Parameters<typeof speakText>[1], 'locale'>
+
+/** For a click on a word that may have to wait for its voice. */
+export const prepareVoice = (type: PronunciationType) => void (getVoiceLocale(type) && unlockVoice())
+
+/** Reads the word with a voice of the system. Returns false if there is none for its language. */
+export function speakWord(word: string, type: PronunciationType, options: VoiceOptions): boolean {
+  const locale = getVoiceLocale(type)
+  if (!locale) return false
+  speakText(toSpoken(word, type), { ...options, locale })
+  return true
 }
 
 export function generateWordSoundSrc(word: string, pronunciation: Exclude<PronunciationType, false>, notation?: string): string {
@@ -96,8 +116,11 @@ function playNow(howl: Howl) {
 /** The browser has been asked to play it, and has not answered. Howler can not stop a sound then. */
 const isAboutToPlay = (howl: Howl) => (howl as unknown as { _playLock: boolean })._playLock
 
+/** Words that Youdao does not have, and that a voice reads. Asking for them again would only take time. */
+const missingSounds = new Set<string>()
+
 function createSound(src: string): Howl {
-  return new Howl({ src: [src], html5: true, format: ['mp3'] })
+  return new Howl({ src: [src], html5: true, format: ['mp3'], preload: !missingSounds.has(src) })
 }
 
 /**
@@ -111,14 +134,15 @@ function discardPreloadedSound() {
   preloaded = null
 }
 
-function preloadSound(src: string) {
-  if (preloaded?.src === src) return
+function preloadSound(src: string, isForVoice: boolean) {
+  if (preloaded?.src === src || missingSounds.has(src)) return
   discardPreloadedSound()
 
   const howl = createSound(src)
   preloaded = { src, howl }
   // The word loads a failed sound again by itself, and handles the error.
   howl.once('loaderror', () => {
+    if (isForVoice) missingSounds.add(src)
     if (preloaded?.howl === howl) discardPreloadedSound()
   })
 }
@@ -164,29 +188,30 @@ export default function usePronunciationSound(
   /** Stop the sound as soon as the browser says that it plays. Then read the word again, if that is wanted too. */
   const isUnwantedRef = useRef(false)
 
-  /** Whether the voice of the system reads this word, because Youdao does not have it. */
-  const isByVoiceRef = useRef(false)
-  const isSpeakingRef = useRef(false)
+  /** The sound that Youdao does not have. The voice of the system reads the word instead. */
+  const missingSoundRef = useRef<Howl | null>(null)
+  /** The reading by the voice that goes on now. Another word on the page can cut it off. */
+  const readingRef = useRef<object | null>(null)
   const latestRef = useRef(pronunciationConfig)
   latestRef.current = pronunciationConfig
 
   const stopVoice = useCallback(() => {
-    if (!isSpeakingRef.current) return
-    isSpeakingRef.current = false
+    if (!readingRef.current) return
+    readingRef.current = null
     stopSpeaking()
     setIsPlaying(false)
   }, [])
-  const speak = useCallback(() => {
-    const locale = type && VOICE_LOCALES[type]
-    if (!locale) return
+  // It stays the same, so that `play` changes with the sound only: whoever waits for the sound plays it then.
+  const speak = useStableCallback(() => {
     const { volume, rate } = latestRef.current
+    const reading = {}
+    readingRef.current = reading
     const onStopped = () => {
-      isSpeakingRef.current = false
+      if (readingRef.current !== reading) return
+      readingRef.current = null
       setIsPlaying(false)
     }
-    isSpeakingRef.current = true
-    speakText(toSpoken(word, type), {
-      locale,
+    const hasFound = speakWord(word, type, {
       volume,
       rate,
       onStart: () => {
@@ -199,11 +224,14 @@ export default function usePronunciationSound(
       },
       onFailure: () => {
         onStopped()
-        isByVoiceRef.current = false
+        missingSoundRef.current = null
+        missingSounds.delete(src)
         setFailedSrc(src)
       },
+      onStop: onStopped,
     })
-  }, [src, type, word])
+    if (!hasFound) onStopped()
+  })
 
   // Every word gets its sound at once. Waiting for the first one to load would leave
   // the page silent when that request is slow or fails.
@@ -231,7 +259,7 @@ export default function usePronunciationSound(
     })
     isWantedRef.current = false
     isUnwantedRef.current = false
-    isByVoiceRef.current = false
+    missingSoundRef.current = missingSounds.has(src) ? howl : null
     const playIfWanted = () => {
       if (!isWantedRef.current || isUnwantedRef.current || !isReadyToPlay(howl)) return
       isWantedRef.current = false
@@ -252,9 +280,9 @@ export default function usePronunciationSound(
     howl.on('loaderror', () => {
       // Howler also reports errors of the audio device here, after the file has loaded.
       if (howl.state() === 'loaded') return
-      const locale = type && VOICE_LOCALES[type]
-      if (locale && hasVoice(locale) !== false) {
-        isByVoiceRef.current = true
+      if (getVoiceLocale(type)) {
+        missingSounds.add(src)
+        missingSoundRef.current = howl
         if (!isWantedRef.current) return
         isWantedRef.current = false
         speak()
@@ -280,13 +308,19 @@ export default function usePronunciationSound(
   }, [src])
 
   useEffect(() => {
+    if (!getVoiceLocale(type)) return
+    window.addEventListener('touchend', unlockVoice, { once: true, capture: true })
+    return () => window.removeEventListener('touchend', unlockVoice, { capture: true })
+  }, [type])
+
+  useEffect(() => {
     sound?.volume(pronunciationConfig.volume)
     sound?.rate(pronunciationConfig.rate)
   }, [pronunciationConfig.volume, pronunciationConfig.rate, sound])
 
   const play = useCallback(() => {
     if (!sound) return
-    if (isByVoiceRef.current) return speak()
+    if (missingSoundRef.current === sound) return speak()
     // Howler would wait by itself, and then nothing could take it back when a break begins.
     if (isUnwantedRef.current || !isReadyToPlay(sound)) isWantedRef.current = true
     else playNow(sound)
@@ -306,7 +340,7 @@ export default function usePronunciationSound(
 
   /** When the practice begins or goes on. The user may have asked for the word just before, and a second reading would echo it. */
   const playUnlessPlaying = useCallback(() => {
-    if (isSpeakingRef.current) return
+    if (readingRef.current) return
     if (isUnwantedRef.current || !sound?.playing()) play()
   }, [sound, play])
 
@@ -315,12 +349,13 @@ export default function usePronunciationSound(
    * several mistakes in a row would only play the beginning again and again. Returns whether it has been read.
    */
   const playAgain = useCallback(() => {
-    if (isByVoiceRef.current ? isSpeakingRef.current : sound?.state() !== 'loaded' || sound.playing()) return false
+    if (!sound) return false
+    if (missingSoundRef.current === sound ? readingRef.current : sound.state() !== 'loaded' || sound.playing()) return false
     play()
     return true
   }, [sound, play])
 
-  const isLoaded = useCallback(() => isByVoiceRef.current || sound?.state() === 'loaded', [sound])
+  const isLoaded = useCallback(() => sound !== null && (missingSoundRef.current === sound || sound.state() === 'loaded'), [sound])
 
   const hasFailed = src !== '' && failedSrc === src
   // Howler does not load a failed file again when it is played.
@@ -344,8 +379,8 @@ export function usePreloadPronunciationSound(word: string | undefined, notation:
   // When the word changes, the word itself takes its sound first: effects of children run before this one.
   useEffect(() => {
     if (!src) discardPreloadedSound()
-    else if (isTyping) preloadSound(src)
-  }, [src, isTyping])
+    else if (isTyping) preloadSound(src, getVoiceLocale(pronunciationConfig.type) !== undefined)
+  }, [src, isTyping, pronunciationConfig.type])
 
   useEffect(() => discardPreloadedSound, [])
 }

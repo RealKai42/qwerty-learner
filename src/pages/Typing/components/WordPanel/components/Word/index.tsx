@@ -427,6 +427,7 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
           if (updateAction.value === ' ') {
             updateAction.event.preventDefault()
             setWordState((state) => {
+              state.openKeys = NO_OPEN_KEYS
               state.inputWord = state.inputWord + EXPLICIT_SPACE
             })
           } else {
