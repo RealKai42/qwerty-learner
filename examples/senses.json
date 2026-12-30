@@ -1650,8 +1650,8 @@
     {"pos":"n.","zh":"爱好者；迷","en":"He is a big buff of old movies.","enZh":"他是老电影的狂热爱好者。"}
   ],
   "bug": [
-    {"pos":"n.","zh":"故障；缺陷"},
-    {"pos":"n.","zh":"虫子","en":"A bug landed on my arm and I brushed it off.","enZh":"一只虫子落在我胳膊上，我把它拍掉了。"},
+    {"pos":"n.","zh":"虫子"},
+    {"pos":"n.","zh":"故障；缺陷","en":"It's not a bug but an undocumented feature.","enZh":"这不是缺陷，而是一个没写进文档的功能。"},
     {"pos":"v.","zh":"烦扰；打扰","en":"The loud noise outside really bugs me.","enZh":"外面的噪音真让我心烦。","form":"bugs"}
   ],
   "build": [
@@ -5289,7 +5289,7 @@
     {"pos":"n.","zh":"发现","en":"The scientists made an important finding.","enZh":"科学家们有了一项重要发现。"}
   ],
   "fine": [
-    {"pos":"adv.","zh":"很好地"},
+    {"pos":"adj.","zh":"好的；美好的"},
     {"pos":"n.","zh":"罚款","en":"I got a fine for parking here.","enZh":"我在这里停车被罚了款。"}
   ],
   "finish": [
@@ -6582,8 +6582,8 @@
     {"pos":"v.","zh":"锄地；锄草","en":"The farmer hoed the weeds in the field all morning.","enZh":"农夫整个上午都在田里锄草。","form":"hoed"}
   ],
   "hold": [
-    {"pos":"v.","zh":"拿着；抓住","en":"Please hold my bag for a moment.","enZh":"请帮我拿一下包。"},
-    {"pos":"v.","zh":"拘留；扣留"}
+    {"pos":"v.","zh":"拿着；抓住"},
+    {"pos":"v.","zh":"拘留；扣留","en":"The police held him for questioning.","enZh":"警察把他拘留审问了。","form":"held"}
   ],
   "holder": [
     {"pos":"n.","zh":"持有人；所有人"},
@@ -8292,7 +8292,7 @@
     {"pos":"n.","zh":"弹珠；弹子","en":"The kids were playing marbles in the yard.","enZh":"孩子们在院子里玩弹珠。","form":"marbles"}
   ],
   "march": [
-    {"pos":"v.","zh":"行进；前进","en":"The soldiers marched through the town.","enZh":"士兵们列队穿过了小镇。","form":"marched"},
+    {"pos":"v.","zh":"行进；前进"},
     {"pos":"n.","zh":"游行；示威","en":"Thousands joined the march for peace.","enZh":"成千上万的人参加了和平游行。"}
   ],
   "margin": [
@@ -8799,8 +8799,8 @@
     {"pos":"n.","zh":"主题；主旨","en":"Love is a common motif in this novel.","enZh":"爱情是这部小说里常见的主题。"}
   ],
   "motion": [
-    {"pos":"n.","zh":"动作","en":"The dancer's motions were smooth and graceful.","enZh":"舞者的动作流畅优美。","form":"motions"},
-    {"pos":"v.","zh":"示意；打手势"}
+    {"pos":"n.","zh":"动作"},
+    {"pos":"v.","zh":"示意；打手势","en":"She motioned for me to sit down.","enZh":"她示意我坐下。","form":"motioned"}
   ],
   "mould": [
     {"pos":"n.","zh":"霉；霉菌"},
@@ -14304,8 +14304,8 @@
     {"pos":"n.","zh":"记号；勾号","en":"Put a tick next to each finished task.","enZh":"在每个完成的任务旁边打个勾。"}
   ],
   "ticket": [
-    {"pos":"n.","zh":"票","en":"Two tickets for the movie, please.","enZh":"请给我两张电影票。","form":"tickets"},
-    {"pos":"n.","zh":"罚单"}
+    {"pos":"n.","zh":"票"},
+    {"pos":"n.","zh":"罚单","en":"He got a ticket for speeding.","enZh":"他因为超速收到了一张罚单。"}
   ],
   "tickle": [
     {"pos":"v.","zh":"发痒"},
@@ -14453,8 +14453,8 @@
     {"pos":"n.","zh":"着陆；降落","en":"The pilot made a smooth touchdown at the airport.","enZh":"飞行员在机场平稳着陆。"}
   ],
   "tough": [
-    {"pos":"adj.","zh":"坚韧的；老硬的"},
-    {"pos":"adj.","zh":"困难的；艰难的","en":"This math problem is really tough.","enZh":"这道数学题真难。"}
+    {"pos":"adj.","zh":"困难的；艰难的"},
+    {"pos":"adj.","zh":"坚韧的；老硬的","en":"This meat is very tough, so chew it slowly.","enZh":"这块肉很硬，所以要慢慢嚼。"}
   ],
   "tour": [
     {"pos":"n.","zh":"旅游；旅行"},

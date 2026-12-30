@@ -1642,8 +1642,8 @@
   {
     "name": "approach",
     "trans": [
-      "vt.靠近，接近",
-      "n.接近；途径，方法"
+      "n.接近；途径，方法",
+      "vt.靠近，接近"
     ],
     "usphone": "ə'protʃ",
     "ukphone": "ə'proutʃ"
@@ -2463,7 +2463,7 @@
   {
     "name": "attribute",
     "trans": [
-      "n.属性，特征；vt.把…归因与（to）"
+      "vt.把…归因与（to）；n.属性，特征"
     ],
     "usphone": "ə'trɪbjut",
     "ukphone": "ə'trɪbjuːt"
@@ -2623,7 +2623,7 @@
   {
     "name": "award",
     "trans": [
-      "vt.授予，判给 n.判定；奖，奖品"
+      "n.判定；奖，奖品 vt.授予，判给"
     ],
     "usphone": "ə'wɔrd",
     "ukphone": "ə'wɔːd"
@@ -2847,7 +2847,7 @@
   {
     "name": "barter",
     "trans": [
-      "vt.作物物交换 vi.进行易货贸易；交换"
+      "vi.进行易货贸易；交换 vt.作物物交换"
     ],
     "usphone": "'bɑrtɚ",
     "ukphone": "'bɑːrtər"
@@ -3285,7 +3285,7 @@
   {
     "name": "bear",
     "trans": [
-      "vt.忍受，容忍；承担；结（果实），生育n.熊"
+      "n.熊 vt.忍受，容忍；承担；结（果实），生育"
     ],
     "usphone": "bɛr",
     "ukphone": "beə"
@@ -3803,7 +3803,7 @@
   {
     "name": "blame",
     "trans": [
-      "n.过失；责备 v.责备"
+      "v.责备 n.过失；责备"
     ],
     "usphone": "blem",
     "ukphone": "bleɪm"
@@ -6744,7 +6744,7 @@
   {
     "name": "confusion",
     "trans": [
-      "n.混乱，慌乱；混淆"
+      "n.困惑；混乱，慌乱；混淆"
     ],
     "usphone": "kən'fjʊʒən",
     "ukphone": "kən'fjuːʒn"
@@ -7309,8 +7309,8 @@
   {
     "name": "court",
     "trans": [
-      "vi. & vt.求爱",
-      "n.庭院；法庭；王宫；求爱"
+      "n.庭院；法庭；王宫；求爱",
+      "vi. & vt.求爱"
     ],
     "usphone": "kɔrt",
     "ukphone": "kɔːrt"
@@ -7359,7 +7359,7 @@
   {
     "name": "crash",
     "trans": [
-      "adj.紧急的，速成的"
+      "v.碰撞；坠毁 adj.紧急的，速成的"
     ],
     "usphone": "kræʃ",
     "ukphone": "kræʃ"
@@ -7667,8 +7667,8 @@
   {
     "name": "current",
     "trans": [
-      "n.潮流；涌流，电流",
-      "adj.当前的，通行的"
+      "adj.当前的，通行的",
+      "n.潮流；涌流，电流"
     ],
     "usphone": "kɝ​ənt",
     "ukphone": "'kɜːrənt"
@@ -8428,8 +8428,8 @@
   {
     "name": "derive",
     "trans": [
-      "vt.由…得到",
-      "vi.起源，由…派生"
+      "vi.起源，由…派生",
+      "vt.由…得到"
     ],
     "usphone": "dɪ'raɪv",
     "ukphone": "dɪ'raɪv"
@@ -11109,8 +11109,8 @@
   {
     "name": "evolve",
     "trans": [
-      "vt.使发展，推论",
-      "vi.进展；进化"
+      "vi.进展；进化",
+      "vt.使发展，推论"
     ],
     "usphone": "ɪ'vɑlv",
     "ukphone": "i'vɑːlv"
@@ -11554,7 +11554,7 @@
   {
     "name": "express",
     "trans": [
-      "adj.急速的；特殊的"
+      "v.表达 adj.急速的；特殊的"
     ],
     "usphone": "ɪk'sprɛs",
     "ukphone": "ɪk'spres; ek-"
@@ -14151,7 +14151,7 @@
     "trans": [
       "n.柄",
       "把手",
-      "vt.运用",
+      "vt.处理；运用",
       "操纵",
       "经营",
       "管理"
@@ -16626,7 +16626,7 @@
   {
     "name": "intellectual",
     "trans": [
-      "n.知识分子 adj.智力的，理智的"
+      "adj.智力的，理智的 n.知识分子"
     ],
     "usphone": ",ɪntə'lɛktʃuəl",
     "ukphone": ",ɪntə'lektʃʊəl; -tjʊəl"
@@ -19862,8 +19862,8 @@
   {
     "name": "miniature",
     "trans": [
-      "n.缩样，小型物",
-      "adj.微型的，小型的"
+      "adj.微型的，小型的",
+      "n.缩样，小型物"
     ],
     "usphone": "ˈmɪniətʃɚ; ˈmɪnɪtʃɚ",
     "ukphone": "'mɪnɪtʃə"
@@ -21768,8 +21768,8 @@
   {
     "name": "opposite",
     "trans": [
-      "prep. & adv.在…对面",
       "adj.相反的",
+      "prep. & adv.在…对面",
       "n.对立面"
     ],
     "usphone": "ˈɑpəzɪt; ˈɑpəsɪt",
@@ -22162,7 +22162,7 @@
     "name": "own",
     "trans": [
       "adj.自己的",
-      "v.承认"
+      "v.拥有；承认"
     ],
     "usphone": "on",
     "ukphone": "əʊn"
@@ -22274,8 +22274,8 @@
   {
     "name": "paint",
     "trans": [
-      "v.画，绘；涂油漆，着色",
-      "n.油漆；颜料"
+      "n.油漆；颜料",
+      "v.画，绘；涂油漆，着色"
     ],
     "usphone": "pent",
     "ukphone": "peɪnt"
@@ -22315,8 +22315,8 @@
   {
     "name": "pale",
     "trans": [
-      "n.栅栏",
-      "adj.苍白的"
+      "adj.苍白的",
+      "n.栅栏"
     ],
     "usphone": "pel",
     "ukphone": "peɪl"
@@ -23253,8 +23253,8 @@
   {
     "name": "plaster",
     "trans": [
-      "vt.粘贴；涂灰泥于（墙等）",
-      "n.灰泥，石膏"
+      "n.灰泥，石膏",
+      "vt.粘贴；涂灰泥于（墙等）"
     ],
     "usphone": "'plæstɚ",
     "ukphone": "'plæstər"
@@ -25186,8 +25186,8 @@
   {
     "name": "reach",
     "trans": [
-      "n.延伸；范围",
-      "v.影响"
+      "v.到达；影响",
+      "n.延伸；范围"
     ],
     "usphone": "ritʃ",
     "ukphone": "riːtʃ"
@@ -26377,7 +26377,7 @@
   {
     "name": "resume",
     "trans": [
-      "n.摘要，梗概；个人简历"
+      "v.重新开始；继续 n.摘要，梗概；个人简历"
     ],
     "usphone": "rɪˈzuːm",
     "ukphone": "rɪˈzjuːm"
@@ -26901,8 +26901,8 @@
   {
     "name": "sacrifice",
     "trans": [
-      "vt.献祭；牺牲，献出",
-      "n.献祭，供奉；牺牲"
+      "n.献祭，供奉；牺牲",
+      "vt.献祭；牺牲，献出"
     ],
     "usphone": "'sækrɪfaɪs",
     "ukphone": "'sækrɪfaɪs"
@@ -27745,7 +27745,7 @@
   },
   {
     "name": "sharp",
-    "trans": "n.高调 adj.锐利的",
+    "trans": "adj.锐利的 n.高调",
     "usphone": "ʃɑrp",
     "ukphone": "ʃɑːp"
   },
@@ -28173,7 +28173,7 @@
   },
   {
     "name": "sketch",
-    "trans": "n.草图；速写 vt.绘略图，画素描；简述",
+    "trans": "vt.绘略图，画素描；简述 n.草图；速写",
     "usphone": "skɛtʃ",
     "ukphone": "sketʃ"
   },
@@ -28671,7 +28671,7 @@
   },
   {
     "name": "sparkle",
-    "trans": "n.发火花；闪耀，闪光 vi.发火花；闪耀",
+    "trans": "vi.发火花；闪耀 n.发火花；闪耀，闪光",
     "usphone": "'spɑrkl",
     "ukphone": "'spɑːk(ə)l"
   },
@@ -28791,7 +28791,7 @@
   },
   {
     "name": "spell",
-    "trans": "n.魅力 v.拼写",
+    "trans": "v.拼写 n.魅力",
     "usphone": "spɛl",
     "ukphone": "spel"
   },
@@ -28833,7 +28833,7 @@
   },
   {
     "name": "split",
-    "trans": "vi.撕裂；分裂 vt.劈开 n.分裂，裂口",
+    "trans": "vt.劈开 vi.撕裂；分裂 n.分裂，裂口",
     "usphone": "splɪt",
     "ukphone": "splɪt"
   },
@@ -28893,7 +28893,7 @@
   },
   {
     "name": "spring",
-    "trans": "v.跃出 n.春天",
+    "trans": "n.春天 v.跃出",
     "usphone": "sprɪŋ",
     "ukphone": "sprɪŋ"
   },
@@ -28965,7 +28965,7 @@
   },
   {
     "name": "stand",
-    "trans": "n.停止 v.站立",
+    "trans": "v.站立 n.停止",
     "usphone": "stænd",
     "ukphone": "stænd"
   },
@@ -31465,7 +31465,7 @@
   },
   {
     "name": "total",
-    "trans": "v.合计 n.总数；合计",
+    "trans": "n.总数；合计 v.合计",
     "usphone": "'totl",
     "ukphone": "'təʊt(ə)l"
   },
@@ -32865,7 +32865,7 @@
   },
   {
     "name": "wave",
-    "trans": "v.波动 n.波浪",
+    "trans": "v.挥手；波动 n.波浪",
     "usphone": "wev",
     "ukphone": "weɪv"
   },

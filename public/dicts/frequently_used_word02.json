@@ -33,8 +33,8 @@
   {
     "name": "abuse",
     "trans": [
-      "vt.滥用",
-      "v.虐待 n.滥用"
+      "v.虐待 n.滥用",
+      "vt.滥用"
     ],
     "pron": "[ә'bju:z, ә'bju:s]",
     "usphone": "əˈbjuːs",
@@ -3267,7 +3267,7 @@
   {
     "name": "executive",
     "trans": [
-      "adj.执行的 n.执行者"
+      "n.执行者 adj.执行的"
     ],
     "pron": "[ig'zekjutiv]",
     "usphone": "ɪɡˈzekjətɪv",
@@ -4260,8 +4260,8 @@
   {
     "name": "handle",
     "trans": [
-      "n.柄",
-      "n.把手 vt.处理"
+      "vt.处理 n.把手",
+      "n.柄"
     ],
     "pron": "['hæ ndl]",
     "usphone": "ˈhændl",
@@ -5252,8 +5252,8 @@
   {
     "name": "light",
     "trans": [
-      "vt.点燃",
-      "v.照亮adj.轻的;浅的n.光线;灯"
+      "n.光线;灯 v.照亮 adj.轻的;浅的",
+      "vt.点燃"
     ],
     "pron": "[lait]",
     "usphone": "laɪt",
@@ -5872,7 +5872,7 @@
   {
     "name": "neither",
     "trans": [
-      "adj.(两者)都不的pron.两者都不conj.  也不"
+      "conj. 也不 adj. (两者)都不的 pron. 两者都不"
     ],
     "pron": "['naiðә, 'ni:ðә]",
     "usphone": "ˈniːðər",
@@ -6046,7 +6046,7 @@
   {
     "name": "object",
     "trans": [
-      "vi.反对 n.物体；目的"
+      "n.物体；目的 vi.反对"
     ],
     "pron": "['ɔbdʒikt әb'dʒekt]",
     "usphone": "ˈɑːbdʒɪkt",
@@ -6213,7 +6213,7 @@
   {
     "name": "overall",
     "trans": [
-      "n.罩衫 adj.全面的；全部的"
+      "adj.全面的；全部的 n.罩衫"
     ],
     "pron": "['әuvәrɔ:l]",
     "usphone": "ˌoʊvərˈɔːl",
@@ -6363,7 +6363,7 @@
   {
     "name": "perfect",
     "trans": [
-      "vt.改善 adj.完美的"
+      "adj.完美的 vt.改善"
     ],
     "pron": "['pә:fikt, 'pә:fekt]",
     "usphone": "ˈpɜːrfɪkt",
@@ -6574,7 +6574,7 @@
   {
     "name": "post",
     "trans": [
-      "vt.投递；公告 n.邮寄；柱；职位"
+      "n.邮寄；柱；职位 vt.投递；公告"
     ],
     "pron": "[pәust]",
     "usphone": "poʊst",
@@ -6658,7 +6658,7 @@
   {
     "name": "pretty",
     "trans": [
-      "adv.相当地adj.漂亮的"
+      "adj.漂亮的 adv.相当地"
     ],
     "pron": "['priti]",
     "usphone": "ˈprɪti",
@@ -7178,7 +7178,7 @@
   {
     "name": "refer",
     "trans": [
-      "vt.求助于 vi.谈到；参考，查阅"
+      "vi.参考，查阅；谈到 vt.求助于"
     ],
     "pron": "[ri'fә:]",
     "usphone": "rɪˈfɜːr",
@@ -7576,7 +7576,7 @@
   {
     "name": "ring",
     "trans": [
-      "vi.鸣;按铃，敲钟vt.打电话给；按铃，敲钟n.铃声；戒指，环"
+      "n.铃声；戒指，环 vi.鸣;按铃，敲钟 vt.打电话给；按铃，敲钟"
     ],
     "pron": "[riŋ]",
     "usphone": "rɪŋ",
@@ -8043,7 +8043,7 @@
   {
     "name": "sharp",
     "trans": [
-      "adv.（时刻）整adj.锋利的;敏锐的；刺耳的"
+      "adj.锋利的；敏锐的；刺耳的 adv.（时刻）整"
     ],
     "pron": "[ʃa:p]",
     "usphone": "ʃɑːrp",
@@ -8402,7 +8402,7 @@
   {
     "name": "space",
     "trans": [
-      "vt.把...分隔开 n.场地；太空；间距"
+      "n.场地；太空；间距 vt.把...分隔开"
     ],
     "pron": "[speis]",
     "usphone": "speɪs",
@@ -8493,7 +8493,7 @@
   {
     "name": "spring",
     "trans": [
-      "vi.跳跃n.春天；弹簧"
+      "n.春天；弹簧 vi.跳跃"
     ],
     "pron": "[spriŋ]",
     "usphone": "sprɪŋ",
@@ -8596,7 +8596,7 @@
   {
     "name": "store",
     "trans": [
-      "vt.储藏n.贮藏;商店"
+      "n.贮藏;商店 vt.储藏"
     ],
     "pron": "[stɔ:]",
     "usphone": "stɔːr",
@@ -8712,7 +8712,7 @@
   {
     "name": "subject",
     "trans": [
-      "adj.受支配 n.题目;学科;主语"
+      "n.题目;学科;主语 adj.受支配"
     ],
     "pron": "['sʌbdʒikt, sʌb'dʒekt]",
     "usphone": "ˈsʌbdʒɪkt",
@@ -8721,7 +8721,7 @@
   {
     "name": "succeed",
     "trans": [
-      "vt.继…之后 vi.成功；继任；接着发生"
+      "vi.成功；继任；接着发生 vt.继…之后"
     ],
     "pron": "[sәk'si:d]",
     "usphone": "səkˈsiːd",
@@ -8945,7 +8945,7 @@
   {
     "name": "taste",
     "trans": [
-      "vt.尝;体验n.味觉；鉴赏力"
+      "n.味觉；鉴赏力 vt.尝;体验"
     ],
     "pron": "[teist]",
     "usphone": "teɪst",
@@ -9306,7 +9306,7 @@
   {
     "name": "train",
     "trans": [
-      "vt.训练n.列车;队列"
+      "n.列车;队列 vt.训练"
     ],
     "pron": "[trein]",
     "usphone": "treɪn",
@@ -9315,8 +9315,8 @@
   {
     "name": "transfer",
     "trans": [
-      "vt.转移",
-      "v.调动；转让，过户 vi.转移；转学；转车"
+      "v.调动；转让，过户 vi.转移；转学；转车",
+      "vt.转移"
     ],
     "pron": "[træ ns'fә:]",
     "usphone": "trænsˈfɜːr",
@@ -9391,8 +9391,8 @@
   {
     "name": "trip",
     "trans": [
-      "vi.绊",
-      "v.失足 vt.绊倒 n.旅行"
+      "n.旅行 v.失足 vt.绊倒",
+      "vi.绊"
     ],
     "pron": "[trip]",
     "usphone": "trɪp",
@@ -9976,8 +9976,8 @@
   {
     "name": "wonder",
     "trans": [
-      "n.奇迹",
-      "n.惊奇vt.惊奇;想知道"
+      "vt.惊奇;想知道 n.惊奇",
+      "n.奇迹"
     ],
     "pron": "['wʌndә]",
     "usphone": "ˈwʌndər",

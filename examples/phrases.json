@@ -8510,16 +8510,6 @@
         "zh": "加油，你能行的，只剩最后一圈了！",
         "k": "use",
         "m": "也可催促“快点”或表“得了吧”"
-      },
-      {
-        "for": [
-          "(演员)出台；进行(很好)；(暴风雨等)起；(病,苦痛等)加深"
-        ],
-        "en": "The storm came on suddenly while we were walking in the hills.",
-        "zh": "我们在山里行走时，暴风雨突然来了。",
-        "form": "came on",
-        "k": "use",
-        "m": "指风雨、病痛开始来袭"
       }
     ]
   },
@@ -8562,7 +8552,7 @@
     "other": [
       {
         "for": [
-          "苏醒；(生气的人)消除怒气；(病后)复原；(从某处)转来"
+          "苏醒；恢复；顺道来访"
         ],
         "en": "She fainted from the heat but came round a few minutes later.",
         "zh": "她热得晕了过去，但几分钟后就苏醒了。",
@@ -19290,7 +19280,7 @@
     "other": [
       {
         "for": [
-          "依据自己的权利；依据自己生来应有的权利"
+          "凭自己的权利"
         ],
         "en": "She is a duchess in her own right, not merely through marriage.",
         "zh": "她凭自身的世袭权利成为女公爵，而不只是因为婚姻。",
@@ -25007,6 +24997,13 @@
     "other": [
       {
         "for": [
+          "继续前进"
+        ],
+        "en": "Let's rest here for a while and then move on.",
+        "zh": "我们在这里歇一会儿，然后继续前进。"
+      },
+      {
+        "for": [
           "继续前进；往前走；换话题"
         ],
         "en": "Let's move on, or we will never finish today's agenda.",
@@ -27884,7 +27881,7 @@
       },
       {
         "for": [
-          "偿清(债务等)；付清；发清(工钱)；发清工钱解雇"
+          "还清债务；有回报；取得成功"
         ],
         "en": "They worked hard for ten years to pay off all their debts.",
         "zh": "他们辛苦工作了十年，才还清所有债务。",
@@ -41948,15 +41945,6 @@
         "zh": "工程师们不得不继续干到半夜才把一切做完。",
         "k": "diff",
         "m": "此处 on 表“继续”；work on sth 指致力于某事"
-      },
-      {
-        "for": [
-          "对…有效[有作用]；动(人,感情等)；向…做工作；左右"
-        ],
-        "en": "We tried to work on her feelings, but she refused to help.",
-        "zh": "我们试图打动她，但她还是不肯帮忙。",
-        "k": "diff",
-        "m": "work on sb 劝动某人；work on sth 从事"
       }
     ]
   },
@@ -56056,8 +56044,8 @@
     "zh": "斯里兰卡以出产优质茶叶而闻名。"
   },
   "St. Bernard": {
-    "en": "The travelers crossed the Alps through the St. Bernard pass.",
-    "zh": "旅行者们经圣伯纳德山口翻越了阿尔卑斯山。"
+    "en": "The St. Bernard is a large and gentle dog.",
+    "zh": "圣伯纳犬是一种体形大、性情温和的狗。"
   },
   "St. Petersburg": {
     "en": "St. Petersburg is known for its beautiful palaces and canals.",
@@ -68126,7 +68114,16 @@
   },
   "in one way or another": {
     "en": "In one way or another, we all depend on technology.",
-    "zh": "我们每个人都以这样或那样的方式依赖着科技。"
+    "zh": "我们每个人都以这样或那样的方式依赖着科技。",
+    "other": [
+      {
+        "for": [
+          "想方设法；无论如何"
+        ],
+        "en": "In one way or another, we will finish the job today.",
+        "zh": "无论如何，我们今天都会把这件事做完。"
+      }
+    ]
   },
   "in one's mind's eye": {
     "en": "I can still see my old home in my mind's eye.",

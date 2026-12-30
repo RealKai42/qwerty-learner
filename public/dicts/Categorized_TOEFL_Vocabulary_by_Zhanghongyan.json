@@ -61,8 +61,8 @@
   {
     "name": "strain",
     "trans": [
+      "v.拉紧；拉伤；竭力",
       "n.（动物、昆虫等的）种；血统",
-      "v.拉伤；拉紧；竭力",
       "n.压力，负担"
     ],
     "ukphone": "streɪn",
@@ -751,8 +751,8 @@
   {
     "name": "prey",
     "trans": [
-      "n.被掠食者，牺牲者",
       "n.猎物",
+      "n.被掠食者，牺牲者",
       "v.捕食"
     ],
     "ukphone": "preɪ",
@@ -1240,8 +1240,8 @@
   {
     "name": "family",
     "trans": [
-      "n.科",
       "n.家庭；家族",
+      "n.科",
       "n.家人"
     ],
     "ukphone": "ˈfæməli",
@@ -1250,8 +1250,8 @@
   {
     "name": "class",
     "trans": [
-      "n.纲",
-      "n.班级；课；阶级；等级"
+      "n.班级；课；阶级；等级",
+      "n.纲"
     ],
     "ukphone": "klæs",
     "usphone": "klæs"
@@ -1307,8 +1307,8 @@
   {
     "name": "hide",
     "trans": [
-      "n.兽皮（skin）",
-      "v.隐藏"
+      "v.隐藏",
+      "n.兽皮（skin）"
     ],
     "ukphone": "haɪd",
     "usphone": "haɪd"
@@ -1373,8 +1373,8 @@
   {
     "name": "scale",
     "trans": [
-      "n.鳞片",
-      "n.比例；刻度；天平"
+      "n.刻度；比例；天平",
+      "n.鳞片"
     ],
     "ukphone": "skeɪl",
     "usphone": "skeɪl"
@@ -1419,8 +1419,8 @@
   {
     "name": "fat",
     "trans": [
-      "n.脂肪，肥肉",
-      "adj.胖的；肥的"
+      "adj.胖的；肥的",
+      "n.脂肪，肥肉"
     ],
     "ukphone": "fæt",
     "usphone": "fæt"
@@ -1795,8 +1795,8 @@
   {
     "name": "zone",
     "trans": [
-      "n.带（region, area）",
-      "n.地区，区域"
+      "n.地区，区域",
+      "n.带（region, area）"
     ],
     "ukphone": "zoʊn",
     "usphone": "zoʊn"
@@ -2194,8 +2194,8 @@
   {
     "name": "cluster",
     "trans": [
-      "n.星团",
-      "n.群，串"
+      "n.群，串",
+      "n.星团"
     ],
     "ukphone": "ˈklʌstər",
     "usphone": "ˈklʌstər"
@@ -2516,8 +2516,8 @@
   {
     "name": "land",
     "trans": [
-      "vt.着陆，降落",
-      "n.陆地；土地；国家"
+      "n.陆地；土地；国家",
+      "vt.着陆，降落"
     ],
     "ukphone": "lænd",
     "usphone": "lænd"
@@ -2996,8 +2996,8 @@
   {
     "name": "lead",
     "trans": [
-      "n.铅",
       "v.领导；带领；导致",
+      "n.铅",
       "n.领先；线索"
     ],
     "ukphone": "li:d",
@@ -3282,8 +3282,8 @@
   {
     "name": "fault",
     "trans": [
-      "n.断层",
-      "n.缺点；过错；故障"
+      "n.缺点；过错；故障",
+      "n.断层"
     ],
     "ukphone": "fɔ:lt",
     "usphone": "fɔ:lt"
@@ -3398,8 +3398,8 @@
   {
     "name": "rich",
     "trans": [
-      "adj.肥沃的（fertile）",
-      "adj.富有的；丰富的"
+      "adj.富有的；丰富的",
+      "adj.肥沃的（fertile）"
     ],
     "ukphone": "rɪtʃ",
     "usphone": "rɪtʃ"
@@ -3642,7 +3642,7 @@
   {
     "name": "deal",
     "trans": [
-      "v.交易（handle）",
+      "v.处理；交易（handle）",
       "v.对待；分配",
       "n.数量"
     ],
@@ -3652,9 +3652,9 @@
   {
     "name": "cause",
     "trans": [
+      "n.原因",
       "n.事业（career）",
-      "v.引起，导致",
-      "n.原因"
+      "v.引起，导致"
     ],
     "ukphone": "kɔ:z",
     "usphone": "kɔ:z"
@@ -3785,8 +3785,8 @@
   {
     "name": "check",
     "trans": [
-      "n.支票",
-      "v.检查，核对；制止"
+      "v.检查，核对；制止",
+      "n.支票"
     ],
     "ukphone": "tʃek",
     "usphone": "tʃek"
@@ -3959,8 +3959,8 @@
   {
     "name": "contract",
     "trans": [
-      "n.契约（agreement）",
       "n.合同",
+      "n.契约（agreement）",
       "v.收缩；订合同；感染"
     ],
     "ukphone": "ˈkα:ntrækt",
@@ -3969,8 +3969,8 @@
   {
     "name": "lottery",
     "trans": [
-      "n.奖券；抽奖",
-      "n.彩票"
+      "n.彩票",
+      "n.奖券；抽奖"
     ],
     "ukphone": "ˈlα:təri",
     "usphone": "ˈlα:təri"
@@ -4049,8 +4049,8 @@
   {
     "name": "commission",
     "trans": [
-      "n.佣金",
       "n.委员会；委托",
+      "n.佣金",
       "v.委任"
     ],
     "ukphone": "kəˈmɪʃn",
@@ -4067,8 +4067,8 @@
   {
     "name": "toll",
     "trans": [
-      "v.鸣（钟）（ring, strike）",
-      "n.伤亡人数；通行费"
+      "n.通行费；伤亡人数",
+      "v.鸣（钟）（ring, strike）"
     ],
     "ukphone": "toʊl",
     "usphone": "toʊl"
@@ -4086,8 +4086,8 @@
   {
     "name": "bond",
     "trans": [
-      "n.公债",
       "n.纽带，联系",
+      "n.公债",
       "v.黏合"
     ],
     "ukphone": "bα:nd",
@@ -4096,8 +4096,8 @@
   {
     "name": "custom",
     "trans": [
-      "n.进口税",
       "n.风俗，习惯",
+      "n.进口税",
       "adj.定制的"
     ],
     "ukphone": "ˈkʌstəm",
@@ -4114,8 +4114,8 @@
   {
     "name": "interest",
     "trans": [
-      "n.利息",
       "n.兴趣；爱好",
+      "n.利息",
       "v.使感兴趣"
     ],
     "ukphone": "ˈɪntrəst",
@@ -4124,8 +4124,8 @@
   {
     "name": "means",
     "trans": [
-      "n.钱（money）",
-      "n.方法，手段；财产"
+      "n.方法，手段；财产",
+      "n.钱（money）"
     ],
     "ukphone": "mi:nz",
     "usphone": "mi:nz"
@@ -4201,8 +4201,8 @@
   {
     "name": "waste",
     "trans": [
+      "v. & n. 浪费",
       "n.废物",
-      "v. & n.浪费",
       "n.荒地"
     ],
     "ukphone": "weɪst",
@@ -4277,8 +4277,8 @@
   {
     "name": "surge",
     "trans": [
-      "n.大浪，波涛；汹涌澎湃；激增",
-      "v.蜂拥而出"
+      "v.蜂拥而出",
+      "n.大浪，波涛；汹涌澎湃；激增"
     ],
     "ukphone": "sɜ:rdʒ",
     "usphone": "sɜ:rdʒ"
@@ -4320,8 +4320,8 @@
   {
     "name": "stale",
     "trans": [
-      "adj.陈腐的（smelly, musty, flat）",
-      "adj.不新鲜的"
+      "adj.不新鲜的",
+      "adj.陈腐的（smelly, musty, flat）"
     ],
     "ukphone": "steɪl",
     "usphone": "steɪl"
@@ -4493,7 +4493,7 @@
   {
     "name": "dye",
     "trans": [
-      "n.颜料 v.染色（pigment）"
+      "v.染色（pigment） n.颜料"
     ],
     "ukphone": "daɪ",
     "usphone": "daɪ"
@@ -4706,8 +4706,8 @@
   {
     "name": "action",
     "trans": [
-      "n.作用",
-      "n.行动；情节"
+      "n.行动；情节",
+      "n.作用"
     ],
     "ukphone": "ˈækʃn",
     "usphone": "ˈækʃn"
@@ -4773,8 +4773,8 @@
   {
     "name": "lead",
     "trans": [
-      "n.铅",
       "v.领导；带领；导致",
+      "n.铅",
       "n.领先；线索"
     ],
     "ukphone": "li:d",
@@ -5034,8 +5034,8 @@
   {
     "name": "bark",
     "trans": [
-      "n.树皮",
       "v.吠叫",
+      "n.树皮",
       "n.狗叫声"
     ],
     "ukphone": "bα:rk",
@@ -5079,8 +5079,8 @@
   {
     "name": "stalk",
     "trans": [
-      "n.茎，柄，梗，秆",
-      "v.悄悄跟踪；高视阔步"
+      "v.悄悄跟踪；高视阔步",
+      "n.茎，柄，梗，秆"
     ],
     "ukphone": "stɔ:k",
     "usphone": "stɔ:k"
@@ -5403,8 +5403,8 @@
   {
     "name": "descent",
     "trans": [
-      "n.血统（ancestry）",
-      "n.下降；斜坡"
+      "n.下降；斜坡",
+      "n.血统（ancestry）"
     ],
     "ukphone": "dɪˈsent",
     "usphone": "dɪˈsent"
@@ -5606,8 +5606,8 @@
   {
     "name": "spring",
     "trans": [
-      "n.泉水",
       "n.春天；弹簧",
+      "n.泉水",
       "v.跳跃"
     ],
     "ukphone": "sprɪŋ",
@@ -5616,7 +5616,7 @@
   {
     "name": "trickle",
     "trans": [
-      "vi.滴，淌 n.滴；细流（dribble, drip）"
+      "n.滴；细流（dribble, drip） vi.滴，淌"
     ],
     "ukphone": "ˈtrɪkl",
     "usphone": "ˈtrɪkl"
@@ -5624,7 +5624,7 @@
   {
     "name": "crystal",
     "trans": [
-      "adj.清澈的 n.水晶；结晶",
+      "n.水晶；结晶 adj.清澈的",
       "adj.透明的"
     ],
     "ukphone": "ˈkrɪstl",
@@ -6191,8 +6191,8 @@
   {
     "name": "tense",
     "trans": [
-      "n.时态",
-      "adj.紧张的；拉紧的"
+      "adj.紧张的；拉紧的",
+      "n.时态"
     ],
     "ukphone": "tens",
     "usphone": "tens"
@@ -6338,8 +6338,8 @@
   {
     "name": "entitle",
     "trans": [
-      "vt.题目为，取名为",
-      "v.使有权利；给……题名"
+      "v.使有权利；给……题名",
+      "vt.题目为，取名为"
     ],
     "ukphone": "ɪnˈtaɪtl",
     "usphone": "ɪnˈtaɪtl"
@@ -6382,7 +6382,7 @@
   {
     "name": "adaptation",
     "trans": [
-      "n.改写；修改；适应"
+      "n.适应；改写；修改"
     ],
     "ukphone": "ˌædæpˈteɪʃn",
     "usphone": "ˌædæpˈteɪʃn"
@@ -6425,8 +6425,8 @@
   {
     "name": "coin",
     "trans": [
-      "vt.创造（create, fashion, invent）",
       "n.硬币",
+      "vt.创造（create, fashion, invent）",
       "v.杜撰（新词）"
     ],
     "ukphone": "kɔɪn",
@@ -6451,8 +6451,8 @@
   {
     "name": "initiate",
     "trans": [
-      "vt.启蒙，使初步了解；传授",
-      "v.开始，发起"
+      "v.开始，发起",
+      "vt.启蒙，使初步了解；传授"
     ],
     "ukphone": "ɪˈnɪʃieɪt",
     "usphone": "ɪˈnɪʃieɪt"
@@ -6504,8 +6504,8 @@
   {
     "name": "direct",
     "trans": [
-      "vt.引导（instruct）",
       "adj.直接的",
+      "vt.引导（instruct）",
       "v.指挥；导演；指向"
     ],
     "ukphone": "dəˈrekt",
@@ -6532,8 +6532,8 @@
   {
     "name": "discipline",
     "trans": [
-      "n.学科",
-      "n.纪律；训练；惩罚"
+      "n.纪律；训练；惩罚",
+      "n.学科"
     ],
     "ukphone": "ˈdɪsəplɪn",
     "usphone": "ˈdɪsəplɪn"
@@ -6739,8 +6739,8 @@
   {
     "name": "jar",
     "trans": [
-      "vt.震动",
-      "n.罐子，广口瓶"
+      "n.罐子，广口瓶",
+      "vt.震动"
     ],
     "ukphone": "dʒα:r",
     "usphone": "dʒα:r"
@@ -6885,8 +6885,8 @@
   {
     "name": "nuclear",
     "trans": [
-      "adj.原子的",
-      "adj.核能的；核心的"
+      "adj.核能的；核心的",
+      "adj.原子的"
     ],
     "ukphone": "ˈnju:kliər",
     "usphone": "ˈnju:kliər"
@@ -7150,8 +7150,8 @@
   {
     "name": "band",
     "trans": [
-      "n.波段（stripe）",
-      "n.乐队；一群；带子"
+      "n.乐队；一群；带子",
+      "n.波段（stripe）"
     ],
     "ukphone": "bænd",
     "usphone": "bænd"
@@ -7159,7 +7159,7 @@
   {
     "name": "charge",
     "trans": [
-      "n.电荷 v.充电（fill, replenish）",
+      "v.收费；充电（fill, replenish） n.电荷",
       "v.控告；向前冲",
       "n.掌管；指控"
     ],
@@ -7236,8 +7236,8 @@
   {
     "name": "conductor",
     "trans": [
-      "n.导体",
-      "n.指挥；列车员"
+      "n.指挥；列车员",
+      "n.导体"
     ],
     "ukphone": "kənˈdʌktər",
     "usphone": "kənˈdʌktər"
@@ -7445,8 +7445,8 @@
   {
     "name": "spectrum",
     "trans": [
-      "n.光，光谱，型谱，频谱",
-      "n.范围"
+      "n.范围",
+      "n.光，光谱，型谱，频谱"
     ],
     "ukphone": "ˈspektrəm",
     "usphone": "ˈspektrəm"
@@ -7519,8 +7519,8 @@
   {
     "name": "board",
     "trans": [
-      "n.委员会",
       "n.木板；伙食",
+      "n.委员会",
       "v.上（船、飞机等）"
     ],
     "ukphone": "bɔ:rd",
@@ -7811,8 +7811,8 @@
   {
     "name": "govern",
     "trans": [
-      "v.决定；支配；控制（determine; control）",
-      "v.统治，管理"
+      "v.统治，管理",
+      "v.决定；支配；控制（determine; control）"
     ],
     "ukphone": "ˈgʌvərn",
     "usphone": "ˈgʌvərn"
@@ -8013,8 +8013,8 @@
   {
     "name": "institute",
     "trans": [
-      "vt.建立（establish, set up, start）",
-      "n.学院；研究所；协会"
+      "n.学院；研究所；协会",
+      "vt.建立（establish, set up, start）"
     ],
     "ukphone": "ˈɪnstɪtju:t",
     "usphone": "ˈɪnstɪtju:t"
@@ -8163,8 +8163,8 @@
   {
     "name": "harsh",
     "trans": [
-      "adj.刺耳的（hoarse, unpleasant）",
-      "adj.严厉的；严酷的；粗糙的"
+      "adj.严厉的；严酷的；粗糙的",
+      "adj.刺耳的（hoarse, unpleasant）"
     ],
     "ukphone": "hα:rʃ",
     "usphone": "hα:rʃ"
@@ -8180,8 +8180,8 @@
   {
     "name": "movement",
     "trans": [
-      "n.乐章",
-      "n.运动；动作；移动"
+      "n.运动；动作；移动",
+      "n.乐章"
     ],
     "ukphone": "ˈmu:vmənt",
     "usphone": "ˈmu:vmənt"
@@ -8189,8 +8189,8 @@
   {
     "name": "note",
     "trans": [
-      "n.音符",
       "n.笔记；便条；钞票",
+      "n.音符",
       "v.注意"
     ],
     "ukphone": "noʊt",
@@ -8199,8 +8199,8 @@
   {
     "name": "score",
     "trans": [
-      "n.乐谱",
       "n.得分，分数；二十",
+      "n.乐谱",
       "v.得分"
     ],
     "ukphone": "skɔ:r",
@@ -8251,8 +8251,8 @@
   {
     "name": "chorus",
     "trans": [
-      "n.合唱团（choir, ensemble）",
-      "n.副歌；齐声"
+      "n.副歌；齐声",
+      "n.合唱团（choir, ensemble）"
     ],
     "ukphone": "ˈkɔ:rəs",
     "usphone": "ˈkɔ:rəs"
@@ -8306,8 +8306,8 @@
   {
     "name": "wind",
     "trans": [
-      "n.管乐",
       "n.风",
+      "n.管乐",
       "v.缠绕；蜿蜒；上发条"
     ],
     "ukphone": "wɪnd",
@@ -8316,9 +8316,9 @@
   {
     "name": "counsel",
     "trans": [
+      "v.劝告",
       "n.律师",
-      "n.忠告",
-      "v.劝告"
+      "n.忠告"
     ],
     "ukphone": "ˈkaʊnsl",
     "usphone": "ˈkaʊnsl"
@@ -8905,8 +8905,8 @@
   {
     "name": "company",
     "trans": [
-      "n.伙伴",
-      "n.公司；陪伴"
+      "n.公司；陪伴",
+      "n.伙伴"
     ],
     "ukphone": "ˈkʌmpəni",
     "usphone": "ˈkʌmpəni"
@@ -9369,8 +9369,8 @@
   {
     "name": "independent",
     "trans": [
-      "n.中立派，无党派者",
-      "adj.独立的，自主的"
+      "adj.独立的，自主的",
+      "n.中立派，无党派者"
     ],
     "ukphone": "ˌɪndɪˈpendənt",
     "usphone": "ˌɪndɪˈpendənt"
@@ -9578,9 +9578,9 @@
   {
     "name": "blast",
     "trans": [
+      "n.爆炸；一阵强风",
       "n.一阵（风）（gust, blow）",
-      "v.炸毁",
-      "n.爆炸；一阵强风"
+      "v.炸毁"
     ],
     "ukphone": "blæst",
     "usphone": "blæst"
@@ -9840,8 +9840,8 @@
   {
     "name": "bound",
     "trans": [
-      "adj.负有义务的",
       "adj.一定的；被束缚的",
+      "adj.负有义务的",
       "v.跳跃"
     ],
     "ukphone": "baʊnd",
@@ -9939,8 +9939,8 @@
   {
     "name": "fine",
     "trans": [
-      "n.罚金",
-      "adj.好的；健康的；晴朗的；精细的"
+      "adj.好的；健康的；晴朗的；精细的",
+      "n.罚金"
     ],
     "ukphone": "faɪn",
     "usphone": "faɪn"
@@ -10047,8 +10047,8 @@
   {
     "name": "saddle",
     "trans": [
-      "vt.使负担（burden, load）",
-      "n.马鞍"
+      "n.马鞍",
+      "vt.使负担（burden, load）"
     ],
     "ukphone": "ˈsædl",
     "usphone": "ˈsædl"
@@ -10065,8 +10065,8 @@
   {
     "name": "bar",
     "trans": [
-      "n.法院（court）",
       "n.酒吧；条，棒；障碍",
+      "n.法院（court）",
       "v.阻止"
     ],
     "ukphone": "bα:r",
@@ -10349,8 +10349,8 @@
   {
     "name": "accuse",
     "trans": [
-      "vt.控告；归咎（charge）",
-      "v.指责"
+      "v.指责",
+      "vt.控告；归咎（charge）"
     ],
     "ukphone": "əˈkju:z",
     "usphone": "əˈkju:z"
@@ -10593,8 +10593,8 @@
   {
     "name": "prescribe",
     "trans": [
-      "v.指示，规定（dictate）",
-      "v.开（药方）"
+      "v.开（药方）",
+      "v.指示，规定（dictate）"
     ],
     "ukphone": "prɪˈskraɪb",
     "usphone": "prɪˈskraɪb"
@@ -10602,9 +10602,9 @@
   {
     "name": "set",
     "trans": [
+      "v.放置；设定；（日、月）落下",
       "vt.规定",
-      "n.一套，一组",
-      "v.放置；设定；（日、月）落下"
+      "n.一套，一组"
     ],
     "ukphone": "set",
     "usphone": "set"
@@ -10770,9 +10770,9 @@
   {
     "name": "recruit",
     "trans": [
+      "v.招聘",
       "vt.征兵，征募（enlist, enroll）",
-      "n.新成员，新兵",
-      "v.招聘"
+      "n.新成员，新兵"
     ],
     "ukphone": "rɪˈkru:t",
     "usphone": "rɪˈkru:t"
@@ -10806,7 +10806,7 @@
   {
     "name": "charge",
     "trans": [
-      "v.猛攻（attack）",
+      "v.收费；猛攻（attack）",
       "v.控告；充电；向前冲",
       "n.掌管；指控"
     ],
@@ -11018,8 +11018,8 @@
   {
     "name": "contract",
     "trans": [
-      "vt.感染（infect）",
       "n.合同",
+      "vt.感染（infect）",
       "v.收缩；订合同"
     ],
     "ukphone": "ˈkα:ntrækt",
@@ -11028,8 +11028,8 @@
   {
     "name": "acute",
     "trans": [
-      "adj.急性的",
-      "adj.敏锐的；严重的"
+      "adj.敏锐的；严重的",
+      "adj.急性的"
     ],
     "ukphone": "əˈkju:t",
     "usphone": "əˈkju:t"
@@ -11203,8 +11203,8 @@
   {
     "name": "survive",
     "trans": [
-      "vt.幸免于… vi.活下来（outlive, remain）",
-      "v.比……活得长；幸存"
+      "v.比……活得长；幸存",
+      "vt.幸免于… vi.活下来（outlive, remain）"
     ],
     "ukphone": "sərˈvaɪv",
     "usphone": "sərˈvaɪv"
@@ -11382,8 +11382,8 @@
   {
     "name": "spiritual",
     "trans": [
-      "adj.心灵的",
-      "adj.精神的；宗教的"
+      "adj.精神的；宗教的",
+      "adj.心灵的"
     ],
     "ukphone": "ˈspɪrɪtʃuəl",
     "usphone": "ˈspɪrɪtʃuəl"
@@ -11391,8 +11391,8 @@
   {
     "name": "subject",
     "trans": [
-      "n.试验对象",
       "n.学科；主题；主语",
+      "n.试验对象",
       "adj.受……支配的"
     ],
     "ukphone": "ˈsʌbdʒɪkt",
@@ -11639,7 +11639,7 @@
   {
     "name": "rank",
     "trans": [
-      "v.排序，排行 n.等级",
+      "n.等级 v.排序，排行",
       "n.军衔"
     ],
     "ukphone": "ræŋk",
@@ -11710,8 +11710,8 @@
   {
     "name": "circulate",
     "trans": [
-      "v.（使）循环",
-      "v.流通；传播"
+      "v.流通；传播",
+      "v.（使）循环"
     ],
     "ukphone": "ˈsɜ:rkjəleɪt",
     "usphone": "ˈsɜ:rkjəleɪt"
@@ -11863,8 +11863,8 @@
   {
     "name": "figure",
     "trans": [
-      "n.图形，形状（design, shape）",
       "n.数字；人物；体型",
+      "n.图形，形状（design, shape）",
       "v.认为；计算"
     ],
     "ukphone": "ˈfɪgjər",
@@ -12176,8 +12176,8 @@
   {
     "name": "function",
     "trans": [
-      "n.函数",
       "n.功能；职责",
+      "n.函数",
       "v.运作"
     ],
     "ukphone": "ˈfʌŋkʃn",
@@ -12202,7 +12202,7 @@
   {
     "name": "minus",
     "trans": [
-      "adj.负的；减的 prep.减去 n.负数"
+      "prep.减去 adj.负的；减的 n.负数"
     ],
     "ukphone": "ˈmaɪnəs",
     "usphone": "ˈmaɪnəs"
@@ -12690,8 +12690,8 @@
   {
     "name": "urge",
     "trans": [
-      "n.冲动",
       "v.力劝，催促",
+      "n.冲动",
       "n.强烈的欲望"
     ],
     "ukphone": "ɜ:rdʒ",
@@ -12727,8 +12727,8 @@
   {
     "name": "grim",
     "trans": [
-      "adj.不吉祥的",
-      "adj.冷酷的；严峻的"
+      "adj.严峻的；冷酷的",
+      "adj.不吉祥的"
     ],
     "ukphone": "grɪm",
     "usphone": "grɪm"
@@ -13090,8 +13090,8 @@
   {
     "name": "beat",
     "trans": [
-      "adj.疲倦的（exhausted, tired, worn out）",
       "v.打；打败；（心脏）跳动",
+      "adj.疲倦的（exhausted, tired, worn out）",
       "n.节拍"
     ],
     "ukphone": "bi:t",
@@ -13160,8 +13160,8 @@
   {
     "name": "gorge",
     "trans": [
-      "vt.塞饱",
-      "n.峡谷"
+      "n.峡谷",
+      "vt.塞饱"
     ],
     "ukphone": "gɔ:rdʒ",
     "usphone": "gɔ:rdʒ"
@@ -13353,8 +13353,8 @@
   {
     "name": "intense",
     "trans": [
-      "adj.紧张的",
-      "adj.强烈的，剧烈的"
+      "adj.强烈的，剧烈的",
+      "adj.紧张的"
     ],
     "ukphone": "ɪnˈtens",
     "usphone": "ɪnˈtens"
@@ -13644,8 +13644,8 @@
   {
     "name": "content",
     "trans": [
-      "adj.满足的（satisfied, complacent）",
-      "n.内容；目录"
+      "n.内容；目录",
+      "adj.满足的（satisfied, complacent）"
     ],
     "ukphone": "ˈkα:ntent",
     "usphone": "ˈkα:ntent"
@@ -13736,8 +13736,8 @@
   {
     "name": "long",
     "trans": [
-      "vi.渴望（crave, yearn）",
       "adj.长的，长久的",
+      "vi.渴望（crave, yearn）",
       "adv.长期地"
     ],
     "ukphone": "lɔ:ŋ",
@@ -13754,8 +13754,8 @@
   {
     "name": "realize",
     "trans": [
-      "vt.实现（implement, carry out）",
-      "v.意识到，认识到"
+      "v.意识到，认识到",
+      "vt.实现（implement, carry out）"
     ],
     "ukphone": "ˈri:əlaɪz",
     "usphone": "ˈri:əlaɪz"
@@ -13781,8 +13781,8 @@
   {
     "name": "court",
     "trans": [
-      "v.追求（pursue）",
-      "n.球场；宫廷；庭院"
+      "n.球场；宫廷；庭院",
+      "v.追求（pursue）"
     ],
     "ukphone": "kɔ:rt",
     "usphone": "kɔ:rt"
@@ -14025,9 +14025,9 @@
   {
     "name": "hail",
     "trans": [
+      "n.冰雹",
       "vt.欢呼，欢迎（acclaim, applaud）",
-      "v.招呼",
-      "n.冰雹"
+      "v.招呼"
     ],
     "ukphone": "heɪl",
     "usphone": "heɪl"
@@ -14290,8 +14290,8 @@
   {
     "name": "sick",
     "trans": [
-      "adj.厌恶的",
-      "adj.生病的；恶心的"
+      "adj.生病的；恶心的",
+      "adj.厌恶的"
     ],
     "ukphone": "sɪk",
     "usphone": "sɪk"
@@ -14497,8 +14497,8 @@
   {
     "name": "prop",
     "trans": [
-      "n. & vt.支持（support, mainstay）",
-      "n.道具"
+      "n.道具",
+      "n. & vt.支持（support, mainstay）"
     ],
     "ukphone": "prα:p",
     "usphone": "prα:p"
@@ -14550,8 +14550,8 @@
   {
     "name": "raise",
     "trans": [
+      "v.举起；提高；抚养；提出",
       "vt.募捐",
-      "v.提高；举起；抚养；提出",
       "n.加薪"
     ],
     "ukphone": "reɪz",
@@ -14603,8 +14603,8 @@
   {
     "name": "adopt",
     "trans": [
-      "vt.收养（introduce）",
-      "v.采用；正式通过"
+      "v.采用；正式通过",
+      "vt.收养（introduce）"
     ],
     "ukphone": "əˈdα:pt",
     "usphone": "əˈdα:pt"
@@ -14647,8 +14647,8 @@
   {
     "name": "shield",
     "trans": [
-      "vt.庇护，保护（protect）",
-      "n.盾"
+      "n.盾",
+      "vt.庇护，保护（protect）"
     ],
     "ukphone": "ʃi:ld",
     "usphone": "ʃi:ld"
@@ -15016,8 +15016,8 @@
   {
     "name": "scrap",
     "trans": [
-      "vt.废弃",
-      "n.碎片；少量"
+      "n.碎片；少量",
+      "vt.废弃"
     ],
     "ukphone": "skræp",
     "usphone": "skræp"
@@ -15075,8 +15075,8 @@
   {
     "name": "urge",
     "trans": [
-      "v.推进；催促（advocate, encourage, impel, press）",
       "v.力劝",
+      "v.推进；催促（advocate, encourage, impel, press）",
       "n.强烈的欲望"
     ],
     "ukphone": "ɜ:rdʒ",
@@ -15248,8 +15248,8 @@
   {
     "name": "prompt",
     "trans": [
-      "vt.鼓动，促使（stimulate, motivate）",
       "adj.迅速的，及时的",
+      "vt.鼓动，促使（stimulate, motivate）",
       "v.提示"
     ],
     "ukphone": "prα:mpt",
@@ -15320,8 +15320,8 @@
   {
     "name": "seize",
     "trans": [
-      "vt.夺取，捕获（capture）",
-      "v.抓住"
+      "v.抓住",
+      "vt.夺取，捕获（capture）"
     ],
     "ukphone": "si:z",
     "usphone": "si:z"
@@ -15551,7 +15551,7 @@
   {
     "name": "combat",
     "trans": [
-      "vt.反对；与…战斗 n.战斗；争论"
+      "n.战斗；争论 vt.反对；与…战斗"
     ],
     "ukphone": "ˈkα:mbæt",
     "usphone": "ˈkα:mbæt"
@@ -15655,8 +15655,8 @@
   {
     "name": "plot",
     "trans": [
-      "vt.密谋，策划（plan, map out, outline）",
-      "n.情节；小块土地"
+      "n.情节；小块土地",
+      "vt.密谋，策划（plan, map out, outline）"
     ],
     "ukphone": "plα:t",
     "usphone": "plα:t"
@@ -16026,8 +16026,8 @@
   {
     "name": "temper",
     "trans": [
-      "v.缓和，调节（modify, modulate）",
-      "n.脾气，心情"
+      "n.脾气，心情",
+      "v.缓和，调节（modify, modulate）"
     ],
     "ukphone": "ˈtempər",
     "usphone": "ˈtempər"
@@ -16374,9 +16374,9 @@
   {
     "name": "bear",
     "trans": [
+      "n.熊",
       "vt.支撑（support, stand）",
-      "v.忍受；承担；生育；结果实",
-      "n.熊"
+      "v.忍受；承担；生育；结果实"
     ],
     "ukphone": "ber",
     "usphone": "ber"
@@ -16516,8 +16516,8 @@
   {
     "name": "pierce",
     "trans": [
-      "vt.洞察",
-      "v.刺穿，刺破"
+      "v.刺穿，刺破",
+      "vt.洞察"
     ],
     "ukphone": "pɪrs",
     "usphone": "pɪrs"
@@ -16632,8 +16632,8 @@
   {
     "name": "sturdy",
     "trans": [
-      "adj.不屈的，顽强的（strong, stout）",
-      "adj.结实的，健壮的"
+      "adj.结实的，健壮的",
+      "adj.不屈的，顽强的（strong, stout）"
     ],
     "ukphone": "ˈstɜ:rdi",
     "usphone": "ˈstɜ:rdi"
@@ -16702,8 +16702,8 @@
   {
     "name": "tough",
     "trans": [
-      "adj.强硬的，坚韧的（strong, hard）；粗暴的",
-      "adj.困难的；艰苦的；坚固的"
+      "adj.困难的；艰苦的；坚固的",
+      "adj.强硬的，坚韧的（strong, hard）；粗暴的"
     ],
     "ukphone": "tʌf",
     "usphone": "tʌf"
@@ -16859,8 +16859,8 @@
   {
     "name": "exposure",
     "trans": [
-      "n.曝光（disclosure, uncovering）",
-      "n.暴露；揭发"
+      "n.暴露；揭发",
+      "n.曝光（disclosure, uncovering）"
     ],
     "ukphone": "ɪkˈspoʊʒər",
     "usphone": "ɪkˈspoʊʒər"
@@ -16928,8 +16928,8 @@
   {
     "name": "bare",
     "trans": [
-      "vt.露出（expose）",
-      "adj.赤裸的；光秃的"
+      "adj.赤裸的；光秃的",
+      "vt.露出（expose）"
     ],
     "ukphone": "ber",
     "usphone": "ber"
@@ -17141,8 +17141,8 @@
   {
     "name": "comprehensive",
     "trans": [
-      "adj.综合的；有理解力的",
-      "adj.全面的，广泛的"
+      "adj.全面的，广泛的",
+      "adj.综合的；有理解力的"
     ],
     "ukphone": "ˌkα:mprɪˈhensɪv",
     "usphone": "ˌkα:mprɪˈhensɪv"
@@ -17159,8 +17159,8 @@
   {
     "name": "strip",
     "trans": [
-      "vt.剥，夺去（deprive, take off）",
       "n.条，带",
+      "vt.剥，夺去（deprive, take off）",
       "v.脱光衣服"
     ],
     "ukphone": "strɪp",
@@ -17270,7 +17270,7 @@
   {
     "name": "puzzle",
     "trans": [
-      "n.难题，谜（mystery）v.（使）迷惑"
+      "v.（使）迷惑 n.难题，谜（mystery）"
     ],
     "ukphone": "ˈpʌzl",
     "usphone": "ˈpʌzl"
@@ -17495,8 +17495,8 @@
   {
     "name": "breakdown",
     "trans": [
-      "n.崩溃，倒塌；失败",
-      "n.（机器）故障；精神崩溃；分类细目"
+      "n.（机器）故障；精神崩溃；分类细目",
+      "n.崩溃，倒塌；失败"
     ],
     "ukphone": "ˈbreɪkdaʊn",
     "usphone": "ˈbreɪkdaʊn"
@@ -17577,8 +17577,8 @@
   {
     "name": "squash",
     "trans": [
-      "v.压碎（flatten, squeeze）",
-      "n.南瓜；壁球"
+      "n.南瓜；壁球",
+      "v.压碎（flatten, squeeze）"
     ],
     "ukphone": "skwα:ʃ",
     "usphone": "skwα:ʃ"
@@ -17630,8 +17630,8 @@
   {
     "name": "frustrate",
     "trans": [
-      "vt.破坏；挫败（baffle, thwart）",
-      "v.使灰心"
+      "v.使灰心",
+      "vt.破坏；挫败（baffle, thwart）"
     ],
     "ukphone": "ˈfrʌstreɪt",
     "usphone": "ˈfrʌstreɪt"
@@ -17791,8 +17791,8 @@
   {
     "name": "tease",
     "trans": [
-      "vt.强求",
-      "v.取笑"
+      "v.取笑",
+      "vt.强求"
     ],
     "ukphone": "ti:z",
     "usphone": "ti:z"
@@ -17851,8 +17851,8 @@
   {
     "name": "serious",
     "trans": [
-      "adj.认真的（careful）",
-      "adj.严肃的；严重的"
+      "adj.严肃的；严重的",
+      "adj.认真的（careful）"
     ],
     "ukphone": "ˈsɪriəs",
     "usphone": "ˈsɪriəs"
@@ -17953,8 +17953,8 @@
   {
     "name": "stand",
     "trans": [
-      "vt.忍受（bear, tolerate）",
       "v.站立；位于",
+      "vt.忍受（bear, tolerate）",
       "n.立场；摊位"
     ],
     "ukphone": "stænd",
@@ -18456,8 +18456,8 @@
   {
     "name": "tender",
     "trans": [
-      "adj.细心的；考虑周到的",
       "adj.温柔的；嫩的；脆弱的",
+      "adj.细心的；考虑周到的",
       "v.提出"
     ],
     "ukphone": "ˈtendər",
@@ -18857,8 +18857,8 @@
   {
     "name": "check",
     "trans": [
-      "v.抑制（restrain, stop）",
-      "v.检查，核对；制止"
+      "v.检查，核对；制止",
+      "v.抑制（restrain, stop）"
     ],
     "ukphone": "tʃek",
     "usphone": "tʃek"
@@ -18936,8 +18936,8 @@
   {
     "name": "bound",
     "trans": [
-      "n.限制",
       "adj.一定的；被束缚的",
+      "n.限制",
       "v.跳跃"
     ],
     "ukphone": "baʊnd",
@@ -19221,8 +19221,8 @@
   {
     "name": "stalk",
     "trans": [
-      "v.阔步",
-      "v.悄悄跟踪；高视阔步"
+      "v.悄悄跟踪；高视阔步",
+      "v.阔步"
     ],
     "ukphone": "stɔ:k",
     "usphone": "stɔ:k"
@@ -19238,8 +19238,8 @@
   {
     "name": "scale",
     "trans": [
-      "n. & v.攀登（climb, raise）",
-      "n.比例；刻度；天平"
+      "n.刻度；比例；天平",
+      "n. & v.攀登（climb, raise）"
     ],
     "ukphone": "skeɪl",
     "usphone": "skeɪl"
@@ -19513,8 +19513,8 @@
   {
     "name": "mean",
     "trans": [
-      "adj.卑鄙的（inferior）",
       "v.意思是",
+      "adj.卑鄙的（inferior）",
       "adj.吝啬的；平均的"
     ],
     "ukphone": "mi:n",
@@ -19786,8 +19786,8 @@
   {
     "name": "acute",
     "trans": [
-      "adj.敏锐的（sharp）",
-      "adj.严重的"
+      "adj.严重的",
+      "adj.敏锐的（sharp）"
     ],
     "ukphone": "əˈkju:t",
     "usphone": "əˈkju:t"
@@ -20494,8 +20494,8 @@
   {
     "name": "facility",
     "trans": [
-      "n.熟练（proficiency）；（复数）工具",
-      "n.设备，设施；容易"
+      "n.设备，设施；容易",
+      "n.熟练（proficiency）；（复数）工具"
     ],
     "ukphone": "fəˈsɪləti",
     "usphone": "fəˈsɪləti"
@@ -21189,8 +21189,8 @@
   {
     "name": "struggle",
     "trans": [
-      "n. & vi.竞争，奋斗（fight）",
-      "v.挣扎，努力"
+      "v.挣扎，努力",
+      "n. & vi.竞争，奋斗（fight）"
     ],
     "ukphone": "ˈstrʌgl",
     "usphone": "ˈstrʌgl"
@@ -21336,8 +21336,8 @@
   {
     "name": "impact",
     "trans": [
-      "v.冲击（affect, influence）",
-      "n.影响；碰撞"
+      "n.影响；碰撞",
+      "v.冲击（affect, influence）"
     ],
     "ukphone": "ˈɪmpækt",
     "usphone": "ˈɪmpækt"
@@ -22157,8 +22157,8 @@
   {
     "name": "party",
     "trans": [
-      "n.团体；一伙",
-      "n.聚会；政党；当事人"
+      "n.聚会；政党；当事人",
+      "n.团体；一伙"
     ],
     "ukphone": "ˈpα:rti",
     "usphone": "ˈpα:rti"
@@ -22183,8 +22183,8 @@
   {
     "name": "attend",
     "trans": [
-      "vt.参加（join）",
-      "v.出席；照料"
+      "v.出席；照料",
+      "vt.参加（join）"
     ],
     "ukphone": "əˈtend",
     "usphone": "əˈtend"
@@ -22348,8 +22348,8 @@
   {
     "name": "cling",
     "trans": [
-      "vi.黏附（adhere, stick）",
-      "v.紧紧抓住；坚持"
+      "v.紧紧抓住；坚持",
+      "vi.黏附（adhere, stick）"
     ],
     "ukphone": "klɪŋ",
     "usphone": "klɪŋ"
@@ -22594,8 +22594,8 @@
   {
     "name": "decline",
     "trans": [
-      "v.衰落（go down, drop）",
-      "n.下降"
+      "n.下降",
+      "v.衰落（go down, drop）"
     ],
     "ukphone": "dɪˈklaɪn",
     "usphone": "dɪˈklaɪn"
@@ -22619,8 +22619,8 @@
   {
     "name": "flag",
     "trans": [
-      "vi.衰退，减弱（decline）",
-      "n.旗子"
+      "n.旗子",
+      "vi.衰退，减弱（decline）"
     ],
     "ukphone": "flæg",
     "usphone": "flæg"
@@ -22744,8 +22744,8 @@
   {
     "name": "lottery",
     "trans": [
-      "n.碰巧之事",
-      "n.彩票"
+      "n.彩票",
+      "n.碰巧之事"
     ],
     "ukphone": "ˈlα:təri",
     "usphone": "ˈlα:təri"
@@ -23152,8 +23152,8 @@
   {
     "name": "project",
     "trans": [
+      "n.项目，工程",
       "v.凸出，投射（protrude）",
-      "n.工程，项目",
       "v.计划；预测"
     ],
     "ukphone": "prəˈdʒekt",
@@ -23171,8 +23171,8 @@
   {
     "name": "active",
     "trans": [
-      "adj.活动的，活跃的",
-      "adj.积极的"
+      "adj.积极的",
+      "adj.活动的，活跃的"
     ],
     "ukphone": "ˈæktɪv",
     "usphone": "ˈæktɪv"
@@ -23180,8 +23180,8 @@
   {
     "name": "hump",
     "trans": [
-      "vi.隆起",
-      "n.驼峰"
+      "n.驼峰",
+      "vi.隆起"
     ],
     "ukphone": "hʌmp",
     "usphone": "hʌmp"
@@ -23638,8 +23638,8 @@
   {
     "name": "screen",
     "trans": [
-      "vt.遮蔽（veil, conceal）",
       "n.屏幕",
+      "vt.遮蔽（veil, conceal）",
       "v.筛选；放映"
     ],
     "ukphone": "skri:n",
@@ -23729,7 +23729,7 @@
   {
     "name": "counterfeit",
     "trans": [
-      "n.赝品 adj.伪造的，假冒的（fake, sham）"
+      "adj.伪造的，假冒的（fake, sham） n.赝品"
     ],
     "ukphone": "ˈkaʊntərfɪt",
     "usphone": "ˈkaʊntərfɪt"
@@ -23884,7 +23884,7 @@
   {
     "name": "trap",
     "trans": [
-      "vt.诱捕，陷害 n.陷阱（entrap）",
+      "n.陷阱（entrap） vt.诱捕，陷害",
       "n.困境"
     ],
     "ukphone": "træp",
@@ -24027,8 +24027,8 @@
   {
     "name": "implement",
     "trans": [
-      "n.工具（device, instrument, facility）",
-      "v.执行，实施"
+      "v.执行，实施",
+      "n.工具（device, instrument, facility）"
     ],
     "ukphone": "ˈɪmplɪment",
     "usphone": "ˈɪmplɪment"
@@ -24331,8 +24331,8 @@
   {
     "name": "bore",
     "trans": [
-      "v.钻孔",
-      "v.使厌烦"
+      "v.使厌烦",
+      "v.钻孔"
     ],
     "ukphone": "bɔ:r",
     "usphone": "bɔ:r"
@@ -24391,7 +24391,7 @@
   {
     "name": "sketch",
     "trans": [
-      "n.草图（drawing, chart）v.勾画（compose, outline）",
+      "v.勾画（compose, outline） n.草图（drawing, chart）",
       "n.素描；概述"
     ],
     "ukphone": "sketʃ",
@@ -24467,8 +24467,8 @@
   {
     "name": "charge",
     "trans": [
+      "v.收费；控告；充电；向前冲",
       "n.职责",
-      "v.控告；充电；向前冲",
       "n.掌管；指控"
     ],
     "ukphone": "tʃα:rdʒ",
@@ -24477,8 +24477,8 @@
   {
     "name": "major",
     "trans": [
-      "n.专业",
       "adj.主要的，重大的",
+      "n.专业",
       "n.主修课程；少校"
     ],
     "ukphone": "ˈmeɪdʒər",
@@ -24558,8 +24558,8 @@
   {
     "name": "accommodate",
     "trans": [
-      "vt.供给住宿",
-      "v.适应；容纳"
+      "v.适应；容纳",
+      "vt.供给住宿"
     ],
     "ukphone": "əˈkα:mədeɪt",
     "usphone": "əˈkα:mədeɪt"
@@ -24628,8 +24628,8 @@
   {
     "name": "close",
     "trans": [
-      "adj.亲密的 adv.紧密地",
       "v.关闭；结束",
+      "adj.亲密的 adv.紧密地",
       "adj.近的"
     ],
     "ukphone": "kloʊz",
@@ -24688,8 +24688,8 @@
   {
     "name": "bond",
     "trans": [
-      "n.联结，联系（tie, link）",
       "n.纽带",
+      "n.联结，联系（tie, link）",
       "v.黏合"
     ],
     "ukphone": "bα:nd",
@@ -24732,8 +24732,8 @@
   {
     "name": "associate",
     "trans": [
-      "v.联合（unite, combine）n.伙伴（partner）",
       "v.联想；交往",
+      "v.联合（unite, combine）n.伙伴（partner）",
       "n.同事",
       "adj.副的"
     ],
@@ -24830,8 +24830,8 @@
   {
     "name": "band",
     "trans": [
-      "v.联合，结合（form，group）",
-      "n.乐队；一群；带子"
+      "n.乐队；一群；带子",
+      "v.联合，结合（form，group）"
     ],
     "ukphone": "bænd",
     "usphone": "bænd"
@@ -24848,8 +24848,8 @@
   {
     "name": "hinge",
     "trans": [
-      "vi.依…而定（depend, rely）",
-      "n.铰链"
+      "n.铰链",
+      "vi.依…而定（depend, rely）"
     ],
     "ukphone": "hɪndʒ",
     "usphone": "hɪndʒ"
@@ -25089,8 +25089,8 @@
   {
     "name": "forge",
     "trans": [
-      "n.铁匠铺",
-      "v.锻造；建立（关系）；稳步前进"
+      "v.锻造；建立（关系）；稳步前进",
+      "n.铁匠铺"
     ],
     "ukphone": "fɔ:rdʒ",
     "usphone": "fɔ:rdʒ"
@@ -25269,8 +25269,8 @@
   {
     "name": "obscure",
     "trans": [
-      "adj.无名气的（unknown, inconspicuous）",
-      "adj.费解的；昏暗的"
+      "adj.昏暗的；费解的",
+      "adj.无名气的（unknown, inconspicuous）"
     ],
     "ukphone": "əbˈskjʊr",
     "usphone": "əbˈskjʊr"
@@ -25522,8 +25522,8 @@
   {
     "name": "credit",
     "trans": [
-      "n.信誉（trust, credence）",
       "n.信用；赊购；赞扬",
+      "n.信誉（trust, credence）",
       "v.归功于"
     ],
     "ukphone": "ˈkredɪt",
@@ -25699,9 +25699,9 @@
   {
     "name": "classic",
     "trans": [
+      "n.名著",
       "adj.第一流的",
-      "adj.典型的",
-      "n.名著"
+      "adj.典型的"
     ],
     "ukphone": "ˈklæsɪk",
     "usphone": "ˈklæsɪk"
@@ -25735,8 +25735,8 @@
   {
     "name": "advocate",
     "trans": [
-      "vt.拥护（hold, maintain）",
-      "v.提倡，主张"
+      "v.提倡，主张",
+      "vt.拥护（hold, maintain）"
     ],
     "ukphone": "ˈædvəkeɪt",
     "usphone": "ˈædvəkeɪt"
@@ -26258,7 +26258,7 @@
   {
     "name": "clutch",
     "trans": [
-      "vt.抓住 vi.掌握，攫（grab, grip）",
+      "vi.掌握，攫（grab, grip） vt.抓住",
       "n.离合器"
     ],
     "ukphone": "klʌtʃ",
@@ -26294,8 +26294,8 @@
   {
     "name": "spring",
     "trans": [
-      "v.跳跃",
-      "n.春天；弹簧"
+      "n.春天；弹簧",
+      "v.跳跃"
     ],
     "ukphone": "sprɪŋ",
     "usphone": "sprɪŋ"
@@ -26363,9 +26363,9 @@
   {
     "name": "mine",
     "trans": [
+      "pron.我的",
       "n. & v.采矿",
-      "n.地雷",
-      "pron.我的"
+      "n.地雷"
     ],
     "ukphone": "maɪn",
     "usphone": "maɪn"
@@ -26451,7 +26451,7 @@
   {
     "name": "load",
     "trans": [
-      "n.负荷 v.装载（burden）",
+      "v.装载（burden） n.负荷",
       "n.重担"
     ],
     "ukphone": "loʊd",
@@ -26506,8 +26506,8 @@
   {
     "name": "convey",
     "trans": [
-      "vt.运输（transport, deliver）",
-      "v.传达；传递"
+      "v.传达；传递",
+      "vt.运输（transport, deliver）"
     ],
     "ukphone": "kənˈveɪ",
     "usphone": "kənˈveɪ"
@@ -26541,7 +26541,7 @@
   {
     "name": "hoist",
     "trans": [
-      "n.吊车（lift）v.升起，提起"
+      "v.升起，提起 n.吊车（lift）"
     ],
     "ukphone": "hɔɪst",
     "usphone": "hɔɪst"
@@ -26724,8 +26724,8 @@
   {
     "name": "tease",
     "trans": [
-      "vt.逗乐，戏弄（taunt, jeer）",
-      "v.取笑"
+      "v.取笑",
+      "vt.逗乐，戏弄（taunt, jeer）"
     ],
     "ukphone": "ti:z",
     "usphone": "ti:z"
@@ -26791,8 +26791,8 @@
   {
     "name": "bleak",
     "trans": [
-      "adj.荒凉的（desolate, gloomy）",
-      "adj.阴冷的；没有希望的"
+      "adj.阴冷的；没有希望的",
+      "adj.荒凉的（desolate, gloomy）"
     ],
     "ukphone": "bli:k",
     "usphone": "bli:k"
@@ -26800,8 +26800,8 @@
   {
     "name": "sterile",
     "trans": [
-      "adj.贫瘠的；不育的（barren, arid, infertile）",
-      "adj.无菌的"
+      "adj.无菌的",
+      "adj.贫瘠的；不育的（barren, arid, infertile）"
     ],
     "ukphone": "ˈsterəl",
     "usphone": "ˈsterəl"
@@ -26997,8 +26997,8 @@
   {
     "name": "sole",
     "trans": [
-      "n.鞋底（bottom）",
       "adj.唯一的",
+      "n.鞋底（bottom）",
       "n.脚底"
     ],
     "ukphone": "soʊl",
@@ -27589,7 +27589,7 @@
   {
     "name": "spot",
     "trans": [
-      "vt.玷污 n.污点（stain）",
+      "vt.发现；认出；玷污 n.污点（stain）",
       "n.斑点；地点"
     ],
     "ukphone": "spα:t",
@@ -27667,8 +27667,8 @@
   {
     "name": "rough",
     "trans": [
-      "adj.大致的（approximate）",
-      "adj.粗糙的；艰难的"
+      "adj.粗糙的；艰难的",
+      "adj.大致的（approximate）"
     ],
     "ukphone": "rʌf",
     "usphone": "rʌf"
@@ -27741,8 +27741,8 @@
   {
     "name": "dead",
     "trans": [
-      "adv.完全地（completely）",
-      "adj.死的；无生命的"
+      "adj.死的；无生命的",
+      "adv.完全地（completely）"
     ],
     "ukphone": "ded",
     "usphone": "ded"
@@ -27758,8 +27758,8 @@
   {
     "name": "sharp",
     "trans": [
-      "adj.急剧的（sudden）",
-      "adj.锋利的；尖锐的；敏锐的"
+      "adj.锋利的；尖锐的；敏锐的",
+      "adj.急剧的（sudden）"
     ],
     "ukphone": "ʃα:rp",
     "usphone": "ʃα:rp"
@@ -27908,8 +27908,8 @@
   {
     "name": "clean",
     "trans": [
-      "adv.完全地（totally, completely）",
       "adj.干净的",
+      "adv.完全地（totally, completely）",
       "v.打扫"
     ],
     "ukphone": "kli:n",
@@ -28282,6 +28282,7 @@
   {
     "name": "spot",
     "trans": [
+      "v.发现；认出",
       "n.地点（location）",
       "n.斑点"
     ],
@@ -28291,8 +28292,8 @@
   {
     "name": "head",
     "trans": [
-      "vi.向某处走去（set out for, make for）",
       "n.头；头脑；首领",
+      "vi.向某处走去（set out for, make for）",
       "v.领导；朝……去"
     ],
     "ukphone": "hed",
@@ -28697,8 +28698,8 @@
   {
     "name": "suit",
     "trans": [
-      "vt.合适，适应（accommodate, fit, adapt）",
       "n.套装；诉讼",
+      "vt.合适，适应（accommodate, fit, adapt）",
       "v.适合"
     ],
     "ukphone": "sju:t",
@@ -28857,8 +28858,8 @@
   {
     "name": "delicate",
     "trans": [
-      "adj.精巧的（dainty, elegant）",
-      "adj.微妙的；易碎的；精致的"
+      "adj.易碎的；微妙的；精致的",
+      "adj.精巧的（dainty, elegant）"
     ],
     "ukphone": "ˈdelɪkət",
     "usphone": "ˈdelɪkət"
@@ -29119,8 +29120,8 @@
   {
     "name": "bare",
     "trans": [
-      "adj.空的",
-      "adj.赤裸的；光秃的"
+      "adj.赤裸的；光秃的",
+      "adj.空的"
     ],
     "ukphone": "ber",
     "usphone": "ber"
@@ -29162,8 +29163,8 @@
   {
     "name": "sharp",
     "trans": [
-      "adj.明显的，清晰的（clear）",
-      "adj.锋利的；尖锐的；敏锐的"
+      "adj.锋利的；尖锐的；敏锐的",
+      "adj.明显的，清晰的（clear）"
     ],
     "ukphone": "ʃα:rp",
     "usphone": "ʃα:rp"
@@ -29299,8 +29300,8 @@
   {
     "name": "average",
     "trans": [
-      "adj.一般的（normal）",
       "adj.平均的",
+      "adj.一般的（normal）",
       "n.平均数"
     ],
     "ukphone": "ˈævərɪdʒ",
@@ -29334,8 +29335,8 @@
   {
     "name": "tender",
     "trans": [
-      "adj.嫩的（soft）",
       "adj.温柔的；脆弱的",
+      "adj.嫩的（soft）",
       "v.提出"
     ],
     "ukphone": "ˈtendər",
@@ -29596,8 +29597,8 @@
   {
     "name": "further",
     "trans": [
-      "adj.更多的（additional）",
-      "adv.更远地；进一步"
+      "adv.更远地；进一步",
+      "adj.更多的（additional）"
     ],
     "ukphone": "ˈfɜ:rðər",
     "usphone": "ˈfɜ:rðər"
@@ -29760,8 +29761,8 @@
   {
     "name": "odd",
     "trans": [
-      "adj.古怪的",
-      "adj.奇数的；临时的；零散的"
+      "adj.奇数的；临时的；零散的",
+      "adj.古怪的"
     ],
     "ukphone": "α:d",
     "usphone": "α:d"
@@ -29818,9 +29819,9 @@
   {
     "name": "bear",
     "trans": [
+      "n.熊",
       "vt.具有，带有（carry）",
-      "v.忍受；承担；生育；结果实",
-      "n.熊"
+      "v.忍受；承担；生育；结果实"
     ],
     "ukphone": "ber",
     "usphone": "ber"
@@ -30377,8 +30378,8 @@
   {
     "name": "fine",
     "trans": [
-      "adj.细微的（thin, small）",
-      "adj.好的；健康的；晴朗的；精细的"
+      "adj.好的；健康的；晴朗的；精细的",
+      "adj.细微的（thin, small）"
     ],
     "ukphone": "faɪn",
     "usphone": "faɪn"
@@ -30820,8 +30821,8 @@
   {
     "name": "principal",
     "trans": [
-      "adj.重要的（main, chief, central）",
       "adj.主要的",
+      "adj.重要的（main, chief, central）",
       "n.本金"
     ],
     "ukphone": "ˈprɪnsəpl",
@@ -30898,8 +30899,8 @@
   {
     "name": "grand",
     "trans": [
-      "adj.盛大的，壮丽的（splendid, magnificent）",
-      "adj.宏伟的；重大的"
+      "adj.宏伟的；重大的",
+      "adj.盛大的，壮丽的（splendid, magnificent）"
     ],
     "ukphone": "grænd",
     "usphone": "grænd"
@@ -31368,8 +31369,8 @@
   {
     "name": "tip",
     "trans": [
+      "n.尖端；小费；提示",
       "vt.接触（contact）",
-      "n.小费；尖端；提示",
       "v.倾斜；给小费"
     ],
     "ukphone": "tɪp",
@@ -31395,7 +31396,7 @@
   {
     "name": "boast",
     "trans": [
-      "vi.自夸 vt.吹嘘（brag, self-praise）"
+      "vt.吹嘘（brag, self-praise） vi.自夸"
     ],
     "ukphone": "boʊst",
     "usphone": "boʊst"
@@ -31681,8 +31682,8 @@
   {
     "name": "rap",
     "trans": [
-      "vt.责难",
-      "n.敲击；说唱音乐"
+      "n.敲击；说唱音乐",
+      "vt.责难"
     ],
     "ukphone": "ræp",
     "usphone": "ræp"
@@ -31926,7 +31927,7 @@
   {
     "name": "account",
     "trans": [
-      "n.描述",
+      "n.账户；描述",
       "n.理由",
       "v.解释；（在数量上）占"
     ],
@@ -31970,8 +31971,8 @@
   {
     "name": "cover",
     "trans": [
-      "vt.报道",
       "v.覆盖；包括",
+      "vt.报道",
       "n.盖子；封面"
     ],
     "ukphone": "ˈkʌvər",
@@ -32100,8 +32101,8 @@
   {
     "name": "elaborate",
     "trans": [
-      "vt.详细阐述（explain, embellish）",
       "adj.复杂的，精心制作的",
+      "vt.详细阐述（explain, embellish）",
       "v.详细说明"
     ],
     "ukphone": "ɪˈlæbəreɪt",
@@ -32154,8 +32155,8 @@
   {
     "name": "uniform",
     "trans": [
-      "adj.统一的，一致的（alike, consistent）",
-      "n.制服"
+      "n.制服",
+      "adj.统一的，一致的（alike, consistent）"
     ],
     "ukphone": "ˈju:nɪfɔ:rm",
     "usphone": "ˈju:nɪfɔ:rm"
@@ -32649,8 +32650,8 @@
   {
     "name": "chop",
     "trans": [
-      "n.排骨",
-      "v.砍，剁"
+      "v.砍，剁",
+      "n.排骨"
     ],
     "ukphone": "tʃα:p",
     "usphone": "tʃα:p"
@@ -32717,7 +32718,7 @@
   {
     "name": "scoop",
     "trans": [
-      "n.勺子 v.舀"
+      "v.舀 n.勺子"
     ],
     "ukphone": "sku:p",
     "usphone": "sku:p"
@@ -32869,8 +32870,8 @@
   {
     "name": "crude",
     "trans": [
-      "adj.未提炼的；生的（raw, unpolished, unprocessed）",
-      "adj.粗鲁的；粗糙的"
+      "adj.粗鲁的；粗糙的",
+      "adj.未提炼的；生的（raw, unpolished, unprocessed）"
     ],
     "ukphone": "kru:d",
     "usphone": "kru:d"
@@ -32896,8 +32897,8 @@
   {
     "name": "attribute",
     "trans": [
-      "n.性质（characteristic, quality, trait）",
       "v.归因于",
+      "n.性质（characteristic, quality, trait）",
       "n.属性，特征"
     ],
     "ukphone": "æˈtrɪbju:t",
@@ -33036,8 +33037,8 @@
   {
     "name": "coordinate",
     "trans": [
-      "adj.同等的，并列的（equal, juxtaposed）",
       "v.协调",
+      "adj.同等的，并列的（equal, juxtaposed）",
       "n.坐标"
     ],
     "ukphone": "koʊˈɔ:rdineɪt",
@@ -33598,8 +33599,8 @@
   {
     "name": "gloomy",
     "trans": [
-      "adj.暗的（dark, dim）",
-      "adj.昏暗的，阴沉的"
+      "adj.阴沉的，昏暗的",
+      "adj.暗的（dark, dim）"
     ],
     "ukphone": "ˈglu:mi",
     "usphone": "ˈglu:mi"
@@ -33835,8 +33836,8 @@
   {
     "name": "trial",
     "trans": [
-      "adj.实验性的",
-      "n.试验，试用；考验"
+      "n.试验，试用；考验",
+      "adj.实验性的"
     ],
     "ukphone": "ˈtraɪəl",
     "usphone": "ˈtraɪəl"
@@ -34937,8 +34938,8 @@
   {
     "name": "band",
     "trans": [
-      "n.条；带（stripe）",
-      "n.乐队；一群；带子"
+      "n.乐队；一群；带子",
+      "n.条；带（stripe）"
     ],
     "ukphone": "bænd",
     "usphone": "bænd"
@@ -35059,7 +35060,7 @@
   {
     "name": "trigger",
     "trans": [
-      "n.起动装置；触发器；扳柄；计算机启动某程序的信号（计算机用语）v.引发，触发，引起（cause, kindle）"
+      "v.引发，触发，引起（cause, kindle） n.起动装置；触发器；扳柄；计算机启动某程序的信号（计算机用语）"
     ],
     "ukphone": "ˈtrɪgər",
     "usphone": "ˈtrɪgər"
@@ -35099,7 +35100,7 @@
   {
     "name": "account",
     "trans": [
-      "n.原因",
+      "n.账户；原因",
       "n.描述；理由",
       "v.解释；（在数量上）占"
     ],
@@ -35109,8 +35110,8 @@
   {
     "name": "reason",
     "trans": [
-      "n.原因 v.推论（deduce）",
-      "n.理由；理智"
+      "n.理由；理智",
+      "n.原因 v.推论（deduce）"
     ],
     "ukphone": "ˈri:zn",
     "usphone": "ˈri:zn"
@@ -35126,7 +35127,7 @@
   {
     "name": "cause",
     "trans": [
-      "vt.导致 n.原因（reason）",
+      "n.原因（reason） vt.导致",
       "v.引起"
     ],
     "ukphone": "kɔ:z",
@@ -35206,8 +35207,8 @@
   {
     "name": "integrity",
     "trans": [
-      "n.完整性（congruity）",
-      "n.正直，诚实"
+      "n.正直，诚实",
+      "n.完整性（congruity）"
     ],
     "ukphone": "ɪnˈtegrəti",
     "usphone": "ɪnˈtegrəti"
