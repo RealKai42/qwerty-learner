@@ -8,7 +8,13 @@ const DICT_NAME = '程序员常用词'
 
 const cet4Words: { name: string }[] = JSON.parse(readFileSync('public/dicts/CET4_T.json', 'utf-8'))
 
-type PracticeRecord = { word: string; daysAgo: number; wrongCount?: number; dict?: string }
+type PracticeRecord = {
+  word: string
+  daysAgo: number
+  wrongCount?: number
+  dict?: string
+  recall?: { dictation: string; firstKeyTime: number }
+}
 
 /** Opens the practice page with these practice records, oldest first. */
 async function openWithRecords(page: Page, records: PracticeRecord[], storage: Record<string, unknown> = {}, dictId = DICT) {
@@ -33,12 +39,19 @@ async function openWithRecords(page: Page, records: PracticeRecord[], storage: R
         const open = indexedDB.open('RecordDB')
         open.onsuccess = () => {
           const transaction = open.result.transaction('wordRecords', 'readwrite')
-          records.forEach(({ word, daysAgo, wrongCount = 0, dict = DICT_ID }) => {
+          records.forEach(({ word, daysAgo, wrongCount = 0, dict = DICT_ID, recall }) => {
             const time = new Date()
             time.setDate(time.getDate() - daysAgo)
-            transaction
-              .objectStore('wordRecords')
-              .add({ word, dict, chapter: 0, timing: [100], mistakes: {}, wrongCount, timeStamp: Math.floor(time.getTime() / 1000) })
+            transaction.objectStore('wordRecords').add({
+              word,
+              dict,
+              chapter: 0,
+              timing: [100],
+              mistakes: {},
+              wrongCount,
+              timeStamp: Math.floor(time.getTime() / 1000),
+              ...recall,
+            })
           })
           transaction.oncomplete = () => {
             open.result.close()
@@ -114,6 +127,20 @@ test('the words that are due today are reviewed in dictation, and the chapter go
   await expect(anyReviewButton(page)).toBeHidden()
   // The dictation belongs to the review only.
   await expect.poll(() => readWord(page)).toMatch(/^[a-z]+$/)
+})
+
+test('a word that came to mind late yesterday is back before the ones that came at once', async ({ page }) => {
+  const recall = (word: string, firstKeyTime: number) => ({ word, daysAgo: 1, recall: { dictation: 'hideAll', firstKeyTime } })
+  await openWithRecords(page, [
+    ...['cancel', 'explosive', 'numerous'].map((word) => ({ word, daysAgo: 2 })),
+    recall('cancel', 900),
+    recall('explosive', 8000),
+    // The user was away.
+    recall('numerous', 90_000),
+  ])
+  await expect(reviewButton(page, 1)).toBeVisible()
+  await reviewButton(page, 1).click()
+  await startTyping(page, hidden('explosive'))
 })
 
 test('a review that is left halfway keeps the place in the chapter, and offers its rest', async ({ page }) => {

@@ -1,3 +1,4 @@
+import { defaultFontSizeConfig } from '@/constants'
 import { isTextSelectableAtom, phoneticConfigAtom } from '@/store'
 import type { Word, WordWithIndex } from '@/typings'
 import { toEnglishAccent } from '@/utils/englishAccent'
@@ -10,9 +11,13 @@ export type PhoneticProps = {
   word: WordWithIndex | Word
   /** For words that may be on show while another language is practiced. */
   isEnglish?: boolean
+  /** The size of the letters of the word. The phonetic grows with it, and stays readable below a small word. */
+  wordSize?: number
 }
 
-function Phonetic({ word, isEnglish = false }: PhoneticProps) {
+const SIZE = 15
+
+function Phonetic({ word, isEnglish = false, wordSize = 0 }: PhoneticProps) {
   const { t } = useTranslation()
   const phoneticConfig = useAtomValue(phoneticConfigAtom)
   const type = isEnglish ? toEnglishAccent(phoneticConfig.type) : phoneticConfig.type
@@ -21,8 +26,10 @@ function Phonetic({ word, isEnglish = false }: PhoneticProps) {
   const usphone = stripPhoneticMarks(word.usphone)
   const ukphone = stripPhoneticMarks(word.ukphone)
 
+  const fontSize = Math.max(SIZE, Math.round((SIZE * wordSize) / defaultFontSizeConfig.foreignFont))
+
   return (
-    <div className={`text-center text-[15px] font-normal text-muted-foreground ${isTextSelectable && 'select-text'}`}>
+    <div className={`text-center font-normal text-muted-foreground ${isTextSelectable && 'select-text'}`} style={{ fontSize }}>
       {type === 'us' && usphone && <span>{`${t('phonetic.us')} [${usphone}]`}</span>}
       {type === 'uk' && ukphone && <span>{`${t('phonetic.uk')} [${ukphone}]`}</span>}
     </div>

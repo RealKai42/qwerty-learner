@@ -12,7 +12,12 @@ const scheduler = fsrs({ enable_fuzz: false, enable_short_term: false, maximum_i
 export const SPELL_STABILITY = 7
 
 /** What a day has shown about a word. */
-export type DayResult = { day: number; isRecalled: boolean }
+export type DayResult = {
+  day: number
+  isRecalled: boolean
+  /** The word came to mind, but late, see `isSlowRecall`. */
+  isSlow?: boolean
+}
 
 export type CardState = {
   card: Card
@@ -25,15 +30,16 @@ export type CardState = {
 const toDate = (day: number) => new Date(day * 86_400_000 + 43_200_000)
 
 /** The state after one more answer. `undefined` stands for a word that was never asked. */
-export function answer(state: CardState | undefined, day: number, isRecalled: boolean): CardState {
-  const next = scheduler.next(state?.card ?? createEmptyCard(toDate(day)), toDate(day), isRecalled ? Rating.Good : Rating.Again).card
+export function answer(state: CardState | undefined, day: number, isRecalled: boolean, isSlow = false): CardState {
+  const rating = !isRecalled ? Rating.Again : isSlow ? Rating.Hard : Rating.Good
+  const next = scheduler.next(state?.card ?? createEmptyCard(toDate(day)), toDate(day), rating).card
   return { card: next, lastDay: day, dueDay: day + Math.max(1, next.scheduled_days) }
 }
 
 /** The state after all results. They are in the order of the days, one for each day. */
 export function replay(results: readonly DayResult[]): CardState | undefined {
   let state: CardState | undefined
-  for (const { day, isRecalled } of results) state = answer(state, day, isRecalled)
+  for (const { day, isRecalled, isSlow } of results) state = answer(state, day, isRecalled, isSlow)
   return state
 }
 
@@ -70,15 +76,16 @@ export type WordHistory = {
 }
 
 /** Adds a record of the practice. After a merge, older records come behind newer ones. */
-export function addPractice(old: WordHistory | undefined, record: PracticeRecord, day: number): WordHistory {
+export function addPractice(old: WordHistory | undefined, record: PracticeRecord, day: number, isSlow = false): WordHistory {
   const isRecalled = readRecall(record)
   const results = old?.results ?? []
   const history = { firstDay: Math.min(old?.firstDay ?? day, day), lastDay: Math.max(old?.lastDay ?? day, day), results }
-  if (isRecalled === undefined || results.some((result) => result.day === day)) return history
+  if (isRecalled === undefined || results.some((other) => other.day === day)) return history
+  const result: DayResult = { day, isRecalled, ...(isRecalled && isSlow && { isSlow }) }
   // Nearly always it is the last place.
   let place = results.length
   while (place > 0 && results[place - 1].day > day) place--
-  return { ...history, results: [...results.slice(0, place), { day, isRecalled }, ...results.slice(place)] }
+  return { ...history, results: [...results.slice(0, place), result, ...results.slice(place)] }
 }
 
 /**
