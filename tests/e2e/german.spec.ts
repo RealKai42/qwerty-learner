@@ -3,14 +3,14 @@ import { type Page, expect, readWord, test, typeMistake } from './setup'
 const WORDS = ['grün', 'Straße', 'Menü', 'Mann', 'säen', 'hören'].map((name) => ({ name, trans: [`释义 ${name}`] }))
 
 /** Opens a German dictionary with these words, and starts. */
-async function open(page: Page, isFromMemory = false) {
-  await page.route('**/dicts/NewGenerationCollegeGerman1.json*', (route) => route.fulfill({ json: WORDS }))
+async function open(page: Page, isFromMemory = false, words = WORDS) {
+  await page.route('**/dicts/NewGenerationCollegeGerman1.json*', (route) => route.fulfill({ json: words }))
   await page.addInitScript((isOpen) => {
     localStorage.setItem('currentDict', JSON.stringify('NewGenerationCollegeGerman1'))
     localStorage.setItem('wordDictationConfig', JSON.stringify({ isOpen, type: 'hideAll', openBy: 'user' }))
   }, isFromMemory)
   await page.goto('/')
-  await expect.poll(() => readWord(page)).toBe(isFromMemory ? '____' : 'grün')
+  await expect.poll(() => readWord(page)).toBe(isFromMemory ? words[0].name.replace(/./g, '_') : words[0].name)
   await page.keyboard.press('Enter')
 }
 
@@ -94,6 +94,15 @@ test('from memory, an accent that was left out is pointed out and is not a mista
   // Whoever writes the e as well knows the accent.
   await page.keyboard.type('saeen')
   await word(page, '_____')
+  expect(await mistakes(page)).toBe(0)
+})
+
+test('from memory, the whole of ue at the end of a word is not pointed out', async ({ page }) => {
+  const words = ['Menü', 'Straße'].map((name) => ({ name, trans: [`释义 ${name}`] }))
+  await open(page, true, words)
+  await page.keyboard.type('Menue')
+  expect(await page.getByText('注意 ü').count()).toBe(0)
+  await word(page, '______')
   expect(await mistakes(page)).toBe(0)
 })
 
@@ -191,16 +200,23 @@ test('a word that the voice is reading becomes quiet when another one is asked f
 
 test('the lists of words use the voice too, and a missing word is asked for only once', async ({ page }) => {
   await useVoices(page, 'de-DE')
-  const asked: string[] = []
-  page.on('request', (request) => {
-    if (request.url().includes('youdao')) asked.push(decodeURIComponent(new URL(request.url()).searchParams.get('audio') ?? ''))
+  // What the page asks for, not the requests: after an error, Safari tries the same address with another player by itself.
+  await page.addInitScript(() => {
+    const asked: string[] = []
+    Object.assign(window, { __asked: asked })
+    const { load } = HTMLMediaElement.prototype
+    HTMLMediaElement.prototype.load = function () {
+      if (this.src.includes('youdao')) asked.push(new URL(this.src).searchParams.get('audio') ?? '')
+      load.call(this)
+    }
   })
   await open(page)
   await expect.poll(() => spoken(page)).toEqual(['de-DE grün'])
   await page.keyboard.type('gruen')
   await word(page, 'Straße')
   await expect.poll(() => spoken(page)).toEqual(['de-DE grün', 'de-DE Straße'])
-  expect(asked.filter((name) => name === 'Straße')).toHaveLength(1)
+  const asked = await page.evaluate(() => (window as Window & { __asked?: string[] }).__asked)
+  expect(asked?.filter((name) => name === 'Straße')).toHaveLength(1)
   await page.getByRole('button', { name: '加入生词本' }).click()
   await expect(page.getByRole('button', { name: '移出生词本' })).toBeVisible()
   await page.goto('/word-book')

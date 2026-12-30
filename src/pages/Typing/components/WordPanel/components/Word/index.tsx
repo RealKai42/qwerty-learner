@@ -547,6 +547,11 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
       (wordState.isFinished || (wordState.inputWord.length === 0 && !isNextLetter(action.value)))
     ) {
       spareAtEndRef.current = 0
+      if (wordState.isFinished) {
+        setWordState((state) => {
+          state.plainLetters.pop()
+        })
+      }
       return
     }
     const startLetter = startLetterRef.current
