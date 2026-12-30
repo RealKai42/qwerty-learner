@@ -13,12 +13,12 @@ import WrittenWord from '@/components/WrittenWord'
 import { RowButton } from '@/components/phone/KeyRow'
 import SupportButton from '@/components/phone/SupportButton'
 import { PHONE_BUTTON, PHONE_ICON_BUTTON, PHONE_PRIMARY_BUTTON, TYPED, UNTYPED } from '@/components/phone/styles'
+import { useIsJustShown } from '@/hooks/useIsJustShown'
 import { currentDictInfoAtom } from '@/store'
 import type { WordWithIndex } from '@/typings'
 import { formatDuration } from '@/utils'
 import { useAtomValue } from 'jotai'
 import type { MouseEvent, ReactNode } from 'react'
-import { useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 
 /** The last letters of a word that was typed on are not a choice, in milliseconds. */
@@ -27,7 +27,7 @@ const GRACE_TIME = 500
 /** The results on a phone. The words are above, and the ways to go on are in the reach of the thumb. */
 export default function PhoneResults() {
   const { t } = useTranslation()
-  const shownAtRef = useRef(performance.now())
+  const isJustShown = useIsJustShown(GRACE_TIME)
   const results = useResults()
   const isAutoReviewTipOn = useIsAutoReviewTipOn()
   const { state, listedWords, missedWords, practicedCount, summary, canRepeat, canPracticeMissed, isDailyReview, isReviewMode } = results
@@ -50,7 +50,7 @@ export default function PhoneResults() {
   ]
 
   const ignoreEarlyTap = (event: MouseEvent) => {
-    if (performance.now() - shownAtRef.current > GRACE_TIME) return
+    if (!isJustShown()) return
     event.preventDefault()
     event.stopPropagation()
   }

@@ -6,9 +6,9 @@ import type { ArticlePracticeProps } from '../useArticlePractice'
 import { useArticlePractice } from '../useArticlePractice'
 import ArticleDots from './ArticleDots'
 import ArticleFlow, { GoOnKey } from './ArticleFlow'
+import { useIsJustShown } from '@/hooks/useIsJustShown'
 import { articleConfigAtom } from '@/store/articleAtom'
 import { useAtomValue } from 'jotai'
-import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 /** Two quick presses of Enter open the article. The second one must not leave out a sentence. In milliseconds. */
@@ -19,7 +19,7 @@ export default function ArticlePractice(props: ArticlePracticeProps) {
   const { article, indexes, mode, results, label, readAloud } = props
   const { t } = useTranslation()
   const { isTranslationShown } = useAtomValue(articleConfigAtom)
-  const [shownAt] = useState(() => performance.now())
+  const isJustShown = useIsJustShown(MIN_TIME_TO_SKIP)
   const practice = useArticlePractice(props, (lines, getSettings, events) => new SentenceTyper(lines, getSettings, events))
   const { typer, current, typed, goTo, step, goOn, part, partIndexes, partResults, getPartEnd } = practice
 
@@ -28,7 +28,7 @@ export default function ArticlePractice(props: ArticlePracticeProps) {
     readAloud,
     onStep: step,
     onEnter: () => {
-      if (!hasTypedRef.current && performance.now() - shownAt < MIN_TIME_TO_SKIP) return
+      if (!hasTypedRef.current && isJustShown()) return
       goOn()
     },
     hasHiddenWords: () => mode !== 'copy',

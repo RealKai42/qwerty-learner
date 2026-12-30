@@ -5,9 +5,9 @@ import TroubleWordCard from './TroubleWordCard'
 import ShareResultButton from '@/components/ShareCard/ShareResultButton'
 import { Button, buttonVariants } from '@/components/ui/button'
 import { Kbd } from '@/components/ui/kbd'
+import { useIsJustShown } from '@/hooks/useIsJustShown'
 import BackupReminder from '@/pages/Typing/components/ResultScreen/BackupReminder'
 import { isDialogOpen, isKeyForControl, leaveControl } from '@/utils/hotkeys'
-import { useState } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 
@@ -18,7 +18,7 @@ export default function ArticleResults(props: ArticleResultsProps) {
   const { library } = props.article
   const { t } = useTranslation()
   const { title, place, facts, troubleWords, main, others, shareSource } = useArticleResults(props)
-  const [shownAt] = useState(() => performance.now())
+  const isJustShown = useIsJustShown(MIN_TIME_TO_GO_ON)
 
   useHotkeys(
     'enter',
@@ -26,7 +26,7 @@ export default function ArticleResults(props: ArticleResultsProps) {
       if (isKeyForControl(event)) return
       event.preventDefault()
       // Still held down from the last sentence.
-      if (event.repeat || !main.isReady || performance.now() - shownAt < MIN_TIME_TO_GO_ON) return
+      if (event.repeat || !main.isReady || isJustShown()) return
       leaveControl()
       main.onClick()
     },
