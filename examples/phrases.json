@@ -22723,7 +22723,17 @@
   },
   "lead up to": {
     "en": "Historians studied the events that lead up to the war.",
-    "zh": "历史学家研究了导致这场战争的一系列事件。"
+    "zh": "历史学家研究了导致这场战争的一系列事件。",
+    "other": [
+      {
+        "for": [
+          "是……的前奏；渐渐引到"
+        ],
+        "en": "The film shows the events that led up to the war.",
+        "zh": "这部电影展现了战争爆发前的一系列事件。",
+        "form": "led up to"
+      }
+    ]
   },
   "leader election": {
     "en": "The cluster starts a leader election when the primary node fails.",

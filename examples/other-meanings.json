@@ -11485,6 +11485,29 @@
       "zh": "碱与酸反应生成盐。",
       "k": "diff",
       "m": "alkali 专指能溶于水的 base"
+    },
+    {
+      "for": [
+        "n. 基础；底部；总部；v. 以……为基础"
+      ],
+      "en": "The base of the statue is made of stone.",
+      "zh": "这座雕像的底座是石头做的。",
+      "c": [
+        [
+          "military base",
+          "军事基地"
+        ],
+        [
+          "customer base",
+          "客户群"
+        ],
+        [
+          "be based in",
+          "总部设在；常驻"
+        ]
+      ],
+      "k": "diff",
+      "m": "base 多指底部、基地；basis 指抽象依据。"
     }
   ],
   "baseline": [
@@ -30632,6 +30655,29 @@
       "en": "The concentration of the acid is 0.1 mol/dm3.",
       "zh": "这种酸的浓度是 0.1 摩尔每立方分米。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 浓度；专心；集中"
+      ],
+      "en": "The concentration of salt in the water is too high.",
+      "zh": "水中盐的浓度太高了。",
+      "c": [
+        [
+          "high concentration",
+          "高浓度"
+        ],
+        [
+          "the concentration of",
+          "……的浓度"
+        ],
+        [
+          "lose concentration",
+          "走神"
+        ]
+      ],
+      "k": "split",
+      "m": "con（共同）+centr（中心）：向中心聚集。"
     }
   ],
   "concern": [
@@ -52456,6 +52502,36 @@
       ],
       "k": "use",
       "m": "表“证实”时常接 that 从句或 whether 从句。"
+    },
+    {
+      "for": [
+        "v. 建立，创立；确立"
+      ],
+      "en": "People established churches and schools there.",
+      "zh": "人们在那里建立了教堂和学校。",
+      "form": "established",
+      "tatoeba": {
+        "id": 270450,
+        "author": "CM",
+        "zhId": 14023306,
+        "zhAuthor": "jan_OkulaJu"
+      },
+      "c": [
+        [
+          "establish a relationship",
+          "建立关系"
+        ],
+        [
+          "establish a company",
+          "创办公司"
+        ],
+        [
+          "well-established",
+          "地位稳固的"
+        ]
+      ],
+      "k": "use",
+      "m": "后面常接机构、制度或关系。"
     }
   ],
   "estimable": [
@@ -62950,6 +63026,29 @@
       ],
       "k": "diff",
       "m": "foundation 基础/基金会；founding 创立"
+    },
+    {
+      "for": [
+        "n. 基金会；基础；创立"
+      ],
+      "en": "The foundation gives money to poor students.",
+      "zh": "这家基金会资助贫困学生。",
+      "c": [
+        [
+          "charitable foundation",
+          "慈善基金会"
+        ],
+        [
+          "lay the foundation for",
+          "为……奠基"
+        ],
+        [
+          "without foundation",
+          "毫无根据"
+        ]
+      ],
+      "k": "diff",
+      "m": "foundation 基础/基金会；founding 创立"
     }
   ],
   "founder": [
@@ -66444,8 +66543,8 @@
           "看一眼"
         ],
         [
-          "glance at",
-          "瞥一眼"
+          "at a glance",
+          "一眼就；一看便知"
         ],
         [
           "at first glance",
@@ -88375,8 +88474,8 @@
           "打一个圈"
         ],
         [
-          "loop the loop",
-          "空中翻筋斗"
+          "feedback loop",
+          "反馈循环"
         ],
         [
           "keep someone in the loop",
@@ -117070,6 +117169,29 @@
       ],
       "k": "use",
       "m": "“从…获益”用profit from或by"
+    },
+    {
+      "for": [
+        "n. 利润，收益；v. 获益"
+      ],
+      "en": "The company made a large profit last year.",
+      "zh": "这家公司去年获得了一大笔利润。",
+      "c": [
+        [
+          "make a profit",
+          "盈利"
+        ],
+        [
+          "net profit",
+          "净利润"
+        ],
+        [
+          "non-profit organization",
+          "非营利组织"
+        ]
+      ],
+      "k": "diff",
+      "m": "与 prophet（先知）同音，勿拼混。"
     }
   ],
   "program": [
@@ -121812,12 +121934,12 @@
           "出生率"
         ],
         [
-          "interest rate",
-          "利率"
+          "at any rate",
+          "无论如何"
         ],
         [
-          "exchange rate",
-          "汇率"
+          "interest rate",
+          "利率"
         ]
       ],
       "k": "use",
@@ -123165,6 +123287,29 @@
         [
           "in recognition of",
           "为表彰"
+        ]
+      ],
+      "k": "use",
+      "m": "beyond recognition 表“认不出来”"
+    },
+    {
+      "for": [
+        "n. 认可，赏识；认出，识别"
+      ],
+      "en": "She won recognition for her work.",
+      "zh": "她的工作赢得了认可。",
+      "c": [
+        [
+          "win recognition",
+          "赢得认可"
+        ],
+        [
+          "in recognition of",
+          "为表彰"
+        ],
+        [
+          "speech recognition",
+          "语音识别"
         ]
       ],
       "k": "use",
@@ -133296,6 +133441,30 @@
           "扫二维码"
         ]
       ]
+    },
+    {
+      "for": [
+        "v. 扫描；浏览；n. 扫描"
+      ],
+      "en": "The machine scanned his brain.",
+      "zh": "机器扫描了他的大脑。",
+      "form": "scanned",
+      "c": [
+        [
+          "a CT scan",
+          "CT 扫描"
+        ],
+        [
+          "scan a QR code",
+          "扫二维码"
+        ],
+        [
+          "scan the headlines",
+          "浏览标题"
+        ]
+      ],
+      "k": "spell",
+      "m": "双写 n：scanned, scanning。"
     }
   ],
   "scar": [
@@ -160690,8 +160859,7 @@
     },
     {
       "for": [
-        "n. 冠军头衔；标题；书名",
-        "n. 称号，头衔；标题；冠军"
+        "n. 冠军头衔；标题；书名"
       ],
       "en": "She won the title for the third time.",
       "zh": "她第三次赢得冠军头衔。",
@@ -160703,6 +160871,29 @@
         [
           "book title",
           "书名"
+        ],
+        [
+          "job title",
+          "职位名称"
+        ]
+      ],
+      "k": "use",
+      "m": "除标题外，还可指头衔和冠军。"
+    },
+    {
+      "for": [
+        "n. 称号，头衔；标题；冠军"
+      ],
+      "en": "He was given the title Hero of the People.",
+      "zh": "他被授予“人民英雄”称号。",
+      "c": [
+        [
+          "the title of",
+          "……的称号"
+        ],
+        [
+          "win the title",
+          "赢得冠军"
         ],
         [
           "job title",
@@ -175746,6 +175937,25 @@
       ],
       "k": "diff",
       "m": "image 是静态模板，container 是它的运行实例"
+    },
+    {
+      "for": [
+        "n. 容器；集装箱"
+      ],
+      "en": "Keep the food in a closed container.",
+      "zh": "把食物放在密闭的容器里。",
+      "c": [
+        [
+          "a plastic container",
+          "塑料容器"
+        ],
+        [
+          "a container ship",
+          "集装箱船"
+        ]
+      ],
+      "k": "split",
+      "m": "contain(容纳)+er(器物)"
     }
   ],
   "repository": [
@@ -194202,6 +194412,29 @@
       ],
       "k": "use",
       "m": "名词常说 a lack of。"
+    },
+    {
+      "for": [
+        "n. & v. 缺乏，不足"
+      ],
+      "en": "Many villages lack clean water.",
+      "zh": "许多村庄缺乏干净的水。",
+      "c": [
+        [
+          "a lack of",
+          "缺乏"
+        ],
+        [
+          "lack confidence",
+          "缺乏自信"
+        ],
+        [
+          "for lack of",
+          "因缺少"
+        ]
+      ],
+      "k": "use",
+      "m": "动词直接接宾语不加 of；名词用 lack of。"
     }
   ],
   "mobile": [
@@ -204776,6 +205009,36 @@
       ],
       "k": "use",
       "m": "rip-off 作名词指要价过高的东西。"
+    },
+    {
+      "for": [
+        "v. 撕裂，拉破"
+      ],
+      "en": "I ripped the envelope open.",
+      "zh": "我撕开了信封。",
+      "form": "ripped",
+      "tatoeba": {
+        "id": 261580,
+        "author": "CK",
+        "zhId": 8791849,
+        "zhAuthor": "slo_oth"
+      },
+      "c": [
+        [
+          "rip open",
+          "撕开"
+        ],
+        [
+          "rip up",
+          "撕碎"
+        ],
+        [
+          "rip off",
+          "扯下；敲竹杠"
+        ]
+      ],
+      "k": "use",
+      "m": "rip-off 作名词指要价过高的东西。"
     }
   ],
   "equity": [
@@ -206146,6 +206409,37 @@
         [
           "isolate the village",
           "使村庄与外界隔绝"
+        ]
+      ],
+      "k": "split",
+      "m": "源自拉丁语 insula（岛）：使像孤岛。"
+    },
+    {
+      "for": [
+        "v. 使隔离，使孤立"
+      ],
+      "en": "Several cottages have been isolated by the flood water.",
+      "zh": "几间小屋被洪水隔绝了。",
+      "form": "isolated",
+      "tatoeba": {
+        "id": 24660,
+        "author": "CK",
+        "zhId": 847808,
+        "zhAuthor": "fucongcong",
+        "edited": true
+      },
+      "c": [
+        [
+          "isolate the patient",
+          "隔离病人"
+        ],
+        [
+          "isolate oneself from",
+          "与……隔绝"
+        ],
+        [
+          "be isolated by",
+          "被……隔绝"
         ]
       ],
       "k": "split",
@@ -210451,6 +210745,29 @@
         [
           "a tricky situation",
           "难办的局面"
+        ]
+      ],
+      "k": "use",
+      "m": "指人多为“狡猾难缠”，指事物多为“棘手”。"
+    },
+    {
+      "for": [
+        "adj. 难办的，棘手的；狡猾的"
+      ],
+      "en": "This is a tricky question.",
+      "zh": "这是个棘手的问题。",
+      "c": [
+        [
+          "a tricky question",
+          "棘手的问题"
+        ],
+        [
+          "a tricky situation",
+          "难办的局面"
+        ],
+        [
+          "a tricky problem",
+          "难题"
         ]
       ],
       "k": "use",
@@ -216496,6 +216813,29 @@
       "en": "Plants form one kingdom.",
       "zh": "植物是一个界。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 王国"
+      ],
+      "en": "The king ruled his kingdom for thirty years.",
+      "zh": "国王统治了他的王国三十年。",
+      "c": [
+        [
+          "rule a kingdom",
+          "统治王国"
+        ],
+        [
+          "the United Kingdom",
+          "英国；联合王国"
+        ],
+        [
+          "the animal kingdom",
+          "动物界"
+        ]
+      ],
+      "k": "use",
+      "m": "生物分类中的 kingdom 指“界”"
     }
   ],
   "phylum": [
@@ -220377,6 +220717,36 @@
       "en": "He cheated the old man out of his money.",
       "zh": "他骗走了那位老人的钱。",
       "form": "cheated",
+      "c": [
+        [
+          "cheat on an exam",
+          "考试作弊"
+        ],
+        [
+          "cheat at cards",
+          "打牌作弊"
+        ],
+        [
+          "cheat sb out of sth",
+          "骗走某人某物"
+        ]
+      ],
+      "k": "use",
+      "m": "cheat on sb 指对伴侣不忠"
+    },
+    {
+      "for": [
+        "v. 作弊；骗取"
+      ],
+      "en": "It is wrong to cheat at cards.",
+      "zh": "玩牌作弊是错误的。",
+      "tatoeba": {
+        "id": 36920,
+        "author": "CK",
+        "zhId": 801348,
+        "zhAuthor": "Martha",
+        "edited": true
+      },
       "c": [
         [
           "cheat on an exam",
@@ -226693,12 +227063,12 @@
           "兴旺的生意"
         ],
         [
-          "a thriving community",
-          "欣欣向荣的社区"
+          "thrive on",
+          "因……而更有干劲"
         ],
         [
           "thrive in",
-          "在…中茁壮成长"
+          "在……中茁壮成长"
         ]
       ],
       "k": "use",
@@ -227613,6 +227983,332 @@
       ],
       "k": "diff",
       "m": "socialist社会主义的；sociable好交际的"
+    }
+  ],
+  "torn": [
+    {
+      "for": [
+        "adj. 撕破的；左右为难的"
+      ],
+      "en": "He was wearing a torn jacket.",
+      "zh": "他穿着一件撕破的夹克。",
+      "c": [
+        [
+          "a torn jacket",
+          "撕破的夹克"
+        ],
+        [
+          "torn between",
+          "左右为难"
+        ],
+        [
+          "torn apart",
+          "被撕裂"
+        ]
+      ],
+      "k": "use",
+      "m": "be torn between表难以抉择"
+    }
+  ],
+  "DJ": [
+    {
+      "for": [
+        "abbr. （电台、舞会的）音乐主持人"
+      ],
+      "en": "The DJ played our favourite song.",
+      "zh": "那位音乐主持人放了我们最喜欢的歌。"
+    }
+  ],
+  "compulsion": [
+    {
+      "for": [
+        "n. （难以克制的）强烈冲动；强迫"
+      ],
+      "en": "He felt a sudden compulsion to laugh.",
+      "zh": "他突然忍不住想笑。",
+      "c": [
+        [
+          "feel a compulsion to",
+          "有做……的冲动"
+        ],
+        [
+          "under no compulsion",
+          "没有被强迫"
+        ]
+      ],
+      "k": "diff",
+      "m": "compulsion 内心冲动/强迫；coercion 胁迫"
+    }
+  ],
+  "imitation": [
+    {
+      "for": [
+        "n. 模仿；仿制品"
+      ],
+      "en": "Children learn to speak by imitation.",
+      "zh": "孩子们通过模仿学会说话。",
+      "c": [
+        [
+          "learn by imitation",
+          "通过模仿学习"
+        ],
+        [
+          "in imitation of",
+          "模仿……"
+        ],
+        [
+          "a cheap imitation",
+          "廉价仿制品"
+        ]
+      ],
+      "k": "spell",
+      "m": "只有一个 m：imitation"
+    }
+  ],
+  "considering": [
+    {
+      "for": [
+        "prep. 鉴于，考虑到，顾及"
+      ],
+      "en": "Considering his age, he is doing very well.",
+      "zh": "考虑到他的年龄，他做得很好了。",
+      "c": [
+        [
+          "considering his age",
+          "考虑到他的年龄"
+        ],
+        [
+          "considering the cost",
+          "考虑到成本"
+        ],
+        [
+          "considering that",
+          "考虑到"
+        ]
+      ],
+      "k": "use",
+      "m": "后可直接接名词，也可接 that 从句。"
+    }
+  ],
+  "oral": [
+    {
+      "for": [
+        "adj. 口腔的；口头的"
+      ],
+      "en": "Brushing your teeth is part of good oral care.",
+      "zh": "刷牙是做好口腔护理的一部分。",
+      "c": [
+        [
+          "oral hygiene",
+          "口腔卫生"
+        ],
+        [
+          "oral health",
+          "口腔健康"
+        ],
+        [
+          "oral exam",
+          "口试"
+        ]
+      ],
+      "k": "diff",
+      "m": "勿混 aural（听觉的），两者音近。"
+    }
+  ],
+  "elevated": [
+    {
+      "for": [
+        "adj. 海拔高的，高出地面的；升高的"
+      ],
+      "en": "The town lies on elevated ground.",
+      "zh": "这个镇子坐落在地势高的地方。",
+      "c": [
+        [
+          "elevated ground",
+          "高地"
+        ],
+        [
+          "elevated railway",
+          "高架铁路"
+        ],
+        [
+          "elevated blood pressure",
+          "血压升高"
+        ]
+      ],
+      "k": "use",
+      "m": "医学上常指某项指标偏高。"
+    }
+  ],
+  "trench": [
+    {
+      "for": [
+        "n. 战壕；沟渠"
+      ],
+      "en": "The soldiers hid in the trench.",
+      "zh": "士兵们躲在战壕里。",
+      "c": [
+        [
+          "in the trenches",
+          "在战壕里"
+        ],
+        [
+          "dig a trench",
+          "挖沟"
+        ],
+        [
+          "trench coat",
+          "风衣"
+        ]
+      ],
+      "k": "use",
+      "m": "trench coat 因一战战壕军服得名"
+    },
+    {
+      "for": [
+        "n. 海沟；沟渠；战壕"
+      ],
+      "en": "The trench is the deepest part of the ocean.",
+      "zh": "这条海沟是海洋最深的地方。",
+      "c": [
+        [
+          "an ocean trench",
+          "海沟"
+        ],
+        [
+          "a deep trench",
+          "很深的海沟"
+        ],
+        [
+          "dig a trench",
+          "挖沟"
+        ]
+      ],
+      "k": "use",
+      "m": "海沟是海底又深又窄的凹地。"
+    }
+  ],
+  "devise": [
+    {
+      "for": [
+        "v. 设计，想出，发明"
+      ],
+      "en": "All the details of the plan were devised by her.",
+      "zh": "计划的所有细节都是她设计的。",
+      "form": "devised",
+      "c": [
+        [
+          "devise a plan",
+          "制定计划"
+        ],
+        [
+          "devise a method",
+          "设计方法"
+        ],
+        [
+          "devise a way to",
+          "想出办法做……"
+        ]
+      ],
+      "k": "diff",
+      "m": "devise 常作动词“设计”；device 是“设备”。"
+    }
+  ],
+  "mug": [
+    {
+      "for": [
+        "n. （有柄的）大杯子"
+      ],
+      "en": "She drank a mug of hot chocolate.",
+      "zh": "她喝了一大杯热巧克力。",
+      "c": [
+        [
+          "a mug of coffee",
+          "一大杯咖啡"
+        ],
+        [
+          "a coffee mug",
+          "咖啡杯"
+        ],
+        [
+          "a beer mug",
+          "啤酒杯"
+        ]
+      ],
+      "k": "diff",
+      "m": "mug 是有柄的大杯子，cup 一般小一些。"
+    }
+  ],
+  "tiller": [
+    {
+      "for": [
+        "n. 舵柄"
+      ],
+      "en": "The sailor turned the tiller to the left.",
+      "zh": "水手把舵柄向左转。",
+      "c": [
+        [
+          "hold the tiller",
+          "掌舵"
+        ],
+        [
+          "turn the tiller",
+          "转动舵柄"
+        ],
+        [
+          "at the tiller",
+          "掌着舵"
+        ]
+      ],
+      "k": "use",
+      "m": "农学中还指禾本植物的分蘖。"
+    }
+  ],
+  "adolescent": [
+    {
+      "for": [
+        "n. 青少年"
+      ],
+      "en": "Adolescents often argue with their parents.",
+      "zh": "青少年经常和父母争吵。",
+      "form": "adolescents",
+      "c": [
+        [
+          "a group of adolescents",
+          "一群青少年"
+        ],
+        [
+          "children and adolescents",
+          "儿童和青少年"
+        ],
+        [
+          "help adolescents",
+          "帮助青少年"
+        ]
+      ],
+      "k": "spell",
+      "m": "中间是 sc，c 不单独发音：-les-cent。"
+    }
+  ],
+  "transplant": [
+    {
+      "for": [
+        "n. & v. 移植"
+      ],
+      "en": "He received a heart transplant last month.",
+      "zh": "他上个月接受了心脏移植手术。",
+      "c": [
+        [
+          "organ transplant",
+          "器官移植"
+        ],
+        [
+          "heart transplant",
+          "心脏移植"
+        ]
+      ],
+      "k": "use",
+      "m": "作名词时重音在前面：ˈtrænsplænt。"
     }
   ]
 }
