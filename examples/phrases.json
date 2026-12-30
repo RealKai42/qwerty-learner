@@ -6731,15 +6731,6 @@
     "other": [
       {
         "for": [
-          "传；动员；打电话给；【电讯】呼唤"
-        ],
-        "en": "Remember to call up your grandmother on her birthday tonight.",
-        "zh": "今晚是奶奶的生日，记得给她打个电话。",
-        "k": "diff",
-        "m": "可指打电话或征召入伍；电脑上指调出资料"
-      },
-      {
-        "for": [
           "给……打电话"
         ],
         "en": "I will call up my grandmother tonight to wish her happy birthday.",
@@ -13541,18 +13532,7 @@
   },
   "except for": {
     "en": "The room was empty except for a single wooden chair.",
-    "zh": "除了一把木椅之外，房间里空无一物。",
-    "other": [
-      {
-        "for": [
-          "只有"
-        ],
-        "en": "The room was empty except for a single wooden chair.",
-        "zh": "房间里空荡荡的，只有一把木椅。",
-        "k": "diff",
-        "m": "except for 排除个例；besides 另加"
-      }
-    ]
+    "zh": "除了一把木椅之外，房间里空无一物。"
   },
   "excess baggage": {
     "en": "We had to pay a fee for excess baggage at the airport.",
@@ -58447,8 +58427,8 @@
         "for": [
           "与……有联系"
         ],
-        "en": "The report shows how diet can link to heart disease.",
-        "zh": "这份报告说明了饮食如何与心脏病有联系。"
+        "en": "These findings link to earlier research on sleep.",
+        "zh": "这些发现与早先的睡眠研究有联系。"
       }
     ]
   },
@@ -66534,19 +66514,21 @@
     "form": "set"
   },
   "set......as objective": {
-    "en": "The team has set winning new customers as objective this year.",
+    "en": "The team has set winning new customers as its objective this year.",
     "zh": "团队今年把赢得新客户作为目标。",
     "form": [
       "set",
-      "as objective"
+      "as",
+      "objective"
     ]
   },
   "set...as objective": {
-    "en": "The school set improving students' reading skills as objective this term.",
+    "en": "The school set improving students' reading skills as its objective this term.",
     "zh": "学校本学期把提高学生阅读能力设为目标。",
     "form": [
       "set",
-      "as objective"
+      "as",
+      "objective"
     ]
   },
   "seven-screen cinema": {

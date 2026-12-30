@@ -866,7 +866,7 @@
     {
       "for": [
         "35.6.24；adj．闪耀的（gleaming, glowing）；【记】 a（加强）+blaze（火焰）→闪耀的",
-        "a.光彩的"
+        "adj.光彩夺目的，闪耀的"
       ],
       "en": "The Christmas tree was ablaze with colorful lights.",
       "zh": "圣诞树上彩灯闪耀。",
@@ -10295,7 +10295,7 @@
         ],
         [
           "a baby panda",
-          "小熊猫宝宝"
+          "熊猫宝宝"
         ],
         [
           "a baby bird",
@@ -11011,12 +11011,6 @@
       ],
       "k": "diff",
       "m": "及物表阻碍；balk at 表示畏缩不前"
-    },
-    {
-      "for": [
-        "障碍；错误；阻止；推诿；错过"
-      ],
-      "none": "原释义异常或与词条不匹配"
     }
   ],
   "balloon": [
@@ -13073,27 +13067,6 @@
       ],
       "k": "use",
       "m": "指机器运转表现时，常接副词说明好坏"
-    }
-  ],
-  "behavioral": [
-    {
-      "for": [
-        "adj.动作的"
-      ],
-      "en": "The coach recorded every behavioral response the athlete made during training.",
-      "zh": "教练记录下了运动员训练中的每一个动作反应。",
-      "c": [
-        [
-          "behavioral response",
-          "动作反应"
-        ],
-        [
-          "behavioral pattern",
-          "行为模式"
-        ]
-      ],
-      "k": "spell",
-      "m": "美式拼作behavioral，英式在o后加u"
     }
   ],
   "behavioural": [
@@ -38040,25 +38013,6 @@
       "m": "kle结尾，k发音，勿拼成cringle"
     }
   ],
-  "crisis": [
-    {
-      "for": [
-        "n. 转折点"
-      ],
-      "en": "The doctor said the next few days would be a crisis for the patient.",
-      "zh": "医生说接下来几天是病人病情的转折点。",
-      "c": [
-        [
-          "reach a crisis",
-          "到达危急关头"
-        ],
-        [
-          "crisis point",
-          "转折关头"
-        ]
-      ]
-    }
-  ],
   "crisp": [
     {
       "for": [
@@ -39073,25 +39027,6 @@
   "cure": [
     {
       "for": [
-        "对策"
-      ],
-      "en": "Traffic jams have no easy cure in this city.",
-      "zh": "这座城市的交通堵塞没有简单的对策。",
-      "c": [
-        [
-          "no easy cure",
-          "没有简单对策"
-        ],
-        [
-          "a cure for inflation",
-          "治通胀的对策"
-        ]
-      ],
-      "k": "use",
-      "m": "本义“疗法”，引申为对策，后接介词 for。"
-    },
-    {
-      "for": [
         "n. 治愈，治疗"
       ],
       "en": "Scientists are still searching for a cure for cancer.",
@@ -39127,6 +39062,25 @@
       ],
       "k": "diff",
       "m": "cure 强调治愈，treat 强调治疗过程。"
+    },
+    {
+      "for": [
+        "n. 疗法，药物；治愈"
+      ],
+      "en": "Scientists are still searching for a cure for cancer.",
+      "zh": "科学家们仍在寻找治愈癌症的疗法。",
+      "c": [
+        [
+          "a cure for",
+          "……的疗法"
+        ],
+        [
+          "find a cure",
+          "找到疗法"
+        ]
+      ],
+      "k": "use",
+      "m": "名词后接 for，动词后接 sb. of。"
     }
   ],
   "curl": [
@@ -57098,6 +57052,30 @@
       ],
       "k": "use",
       "m": "反义词是pass（及格）"
+    },
+    {
+      "for": [
+        "v.出故障，失效；失败"
+      ],
+      "en": "The hard disk failed and we lost all the data.",
+      "zh": "硬盘出了故障，我们的数据全丢了。",
+      "form": "failed",
+      "c": [
+        [
+          "fail to connect",
+          "连接失败"
+        ],
+        [
+          "the build fails",
+          "构建失败"
+        ],
+        [
+          "fail silently",
+          "静默失败"
+        ]
+      ],
+      "k": "use",
+      "m": "机器、程序坏了也用 fail。"
     }
   ],
   "failure": [
@@ -62867,17 +62845,6 @@
       "m": "英式 first floor 指二楼，美式指一楼"
     }
   ],
-  "flora": [
-    {
-      "for": [
-        "n.[罗神]花神。"
-      ],
-      "en": "In Roman myth, Flora was the goddess who looked after blossoms.",
-      "zh": "在罗马神话里，弗洛拉是掌管鲜花的女神。",
-      "k": "diff",
-      "m": "大写 Flora 是花神；小写 flora 指植物群。"
-    }
-  ],
   "flounder": [
     {
       "for": [
@@ -63555,25 +63522,6 @@
   "follower": [
     {
       "for": [
-        "n.契据的附面；从动件"
-      ],
-      "en": "The rotating cam pushes the follower up and down.",
-      "zh": "旋转的凸轮推动从动件上下运动。",
-      "c": [
-        [
-          "a cam follower",
-          "凸轮从动件"
-        ],
-        [
-          "a roller follower",
-          "滚子从动件"
-        ]
-      ],
-      "k": "diff",
-      "m": "机械义指被凸轮带动的零件，非“追随者”。"
-    },
-    {
-      "for": [
         "跟随者节点;从节点"
       ],
       "en": "Each follower appends log entries received from the current cluster leader.",
@@ -64040,27 +63988,6 @@
       ],
       "k": "diff",
       "m": "for 接时间段，since 接时间起点"
-    }
-  ],
-  "forager": [
-    {
-      "for": [
-        "n. 抢劫者； 强征队员"
-      ],
-      "en": "The army sent a forager to seize grain from local farms.",
-      "zh": "军队派了一名征粮兵到当地农场强征粮食。",
-      "c": [
-        [
-          "army forager",
-          "军队征粮兵"
-        ],
-        [
-          "send out foragers",
-          "派出征粮队"
-        ]
-      ],
-      "k": "split",
-      "m": "forage（搜寻粮草）+r（人）"
     }
   ],
   "foray": [
@@ -83049,7 +82976,7 @@
     },
     {
       "for": [
-        "每周要做的作业"
+        "（课程要求定期写的）日志，周记；期刊"
       ],
       "en": "Our teacher asks us to hand in a journal every Friday.",
       "zh": "老师要求我们每周五交一次周记作业。",
@@ -103024,31 +102951,6 @@
       "m": "指“预先通知”不可数，指“布告”可数。"
     }
   ],
-  "nourishment": [
-    {
-      "for": [
-        "n. 食物"
-      ],
-      "en": "The sick man had taken no nourishment for three days.",
-      "zh": "那个病人已经三天没有进食了。",
-      "c": [
-        [
-          "take nourishment",
-          "进食"
-        ],
-        [
-          "lack of nourishment",
-          "缺乏营养"
-        ],
-        [
-          "provide nourishment",
-          "提供养分"
-        ]
-      ],
-      "k": "use",
-      "m": "不可数名词，指维持生命的食物和养分。"
-    }
-  ],
   "novel": [
     {
       "for": [
@@ -117013,6 +116915,29 @@
       ],
       "k": "diff",
       "m": "pool 元音长 /uː/，pull 元音短 /ʊ/"
+    },
+    {
+      "for": [
+        "n. 落袋台球；游泳池"
+      ],
+      "en": "We played a few games of pool after dinner.",
+      "zh": "晚饭后我们打了几局落袋台球。",
+      "c": [
+        [
+          "play pool",
+          "打台球"
+        ],
+        [
+          "a game of pool",
+          "一局台球"
+        ],
+        [
+          "pool table",
+          "台球桌"
+        ]
+      ],
+      "k": "diff",
+      "m": "pool 指落袋台球；snooker 专指斯诺克。"
     }
   ],
   "poor": [
@@ -117213,21 +117138,6 @@
       ],
       "k": "use",
       "m": "表“流行的”时是 popular 的缩略。"
-    },
-    {
-      "for": [
-        "abbr. 卖点广告（Point of Purchase）"
-      ],
-      "en": "The shop put up a POP display near the checkout.",
-      "zh": "商店在收银台旁边摆了一个卖点广告展示架。",
-      "c": [
-        [
-          "a POP display",
-          "卖点广告展示"
-        ]
-      ],
-      "k": "use",
-      "m": "point of purchase 的缩写，通常大写"
     }
   ],
   "popular": [
@@ -124322,12 +124232,6 @@
       ],
       "k": "diff",
       "m": "法律用语中指数额，不同于物理的“量子”。"
-    },
-    {
-      "for": [
-        "n. 量子论；额"
-      ],
-      "none": "原释义异常或与词条不匹配"
     },
     {
       "for": [
@@ -137820,26 +137724,22 @@
     },
     {
       "for": [
-        "adj.保存的"
+        "n.保存"
       ],
       "en": "The saving of large files takes a long time.",
       "zh": "保存大文件要花很长时间。",
       "c": [
         [
-          "cost savings",
-          "成本节约"
+          "the saving of files",
+          "文件的保存"
         ],
         [
-          "life savings",
-          "毕生积蓄"
-        ],
-        [
-          "energy-saving",
-          "节能的"
+          "auto saving",
+          "自动保存"
         ]
       ],
       "k": "use",
-      "m": "表示“积蓄、存款”用复数 savings"
+      "m": "表示“积蓄、存款”用复数 savings。"
     }
   ],
   "saw": [
@@ -139775,27 +139675,6 @@
       ],
       "k": "use",
       "m": "season 作动词可表示“给食物调味”。"
-    }
-  ],
-  "seasoned": [
-    {
-      "for": [
-        "风干的"
-      ],
-      "en": "The fireplace burns seasoned wood, which makes less smoke.",
-      "zh": "壁炉里烧的是风干的木材，冒的烟比较少。",
-      "c": [
-        [
-          "seasoned wood",
-          "风干木材"
-        ],
-        [
-          "seasoned firewood",
-          "干柴"
-        ]
-      ],
-      "k": "diff",
-      "m": "指木材风干好；指人则是“经验丰富的”。"
     }
   ],
   "second": [
@@ -155150,25 +155029,6 @@
       ],
       "k": "spell",
       "m": "读/ˈstɒdʒi/，dg发/dʒ/"
-    },
-    {
-      "for": [
-        "32.17.1；adj．躯体笨重的"
-      ],
-      "en": "The stodgy old man climbed the stairs slowly and clumsily.",
-      "zh": "那位身躯笨重的老人缓慢而吃力地爬上楼梯。",
-      "c": [
-        [
-          "a stodgy figure",
-          "笨重的身躯"
-        ],
-        [
-          "a stodgy old man",
-          "笨重的老人"
-        ]
-      ],
-      "k": "diff",
-      "m": "形容人也常指古板乏味，此处指体态笨重"
     }
   ],
   "stoke": [
@@ -162171,6 +162031,29 @@
       ],
       "k": "diff",
       "m": "take 多指带离说话处，bring 指带来"
+    },
+    {
+      "for": [
+        "v. 服用（药）；拿；带"
+      ],
+      "en": "Take this medicine three times a day.",
+      "zh": "这药一天吃三次。",
+      "c": [
+        [
+          "take medicine",
+          "吃药"
+        ],
+        [
+          "take a pill",
+          "吃一片药"
+        ],
+        [
+          "take his temperature",
+          "给他量体温"
+        ]
+      ],
+      "k": "use",
+      "m": "“吃药”用 take medicine，不用 eat。"
     }
   ],
   "taking": [
@@ -164752,27 +164635,6 @@
           "其任何部分"
         ]
       ]
-    }
-  ],
-  "they": [
-    {
-      "for": [
-        "商店。(一般人经常用复数they来指一家商店)"
-      ],
-      "en": "I love this bakery, and they always give me extra bread.",
-      "zh": "我很喜欢这家面包店，这家面包店总是多给我一些面包。",
-      "c": [
-        [
-          "they sell",
-          "这家店卖"
-        ],
-        [
-          "they close at",
-          "这家店几点关门"
-        ]
-      ],
-      "k": "use",
-      "m": "口语常用复数they指代一家商店或公司"
     }
   ],
   "thin": [
@@ -179420,28 +179282,6 @@
       "m": "wound 多指刀枪伤，injury 多指意外受伤。"
     }
   ],
-  "woven": [
-    {
-      "for": [
-        "n. 织物"
-      ],
-      "en": "This shop sells soft cotton wovens for summer shirts.",
-      "zh": "这家店出售做夏季衬衫用的柔软棉织物。",
-      "form": "wovens",
-      "c": [
-        [
-          "cotton wovens",
-          "棉织物"
-        ],
-        [
-          "wovens and knits",
-          "梭织与针织品"
-        ]
-      ],
-      "k": "diff",
-      "m": "wovens 指梭织物，knits 指针织物。"
-    }
-  ],
   "wrap": [
     {
       "for": [
@@ -193412,25 +193252,6 @@
       "m": "美式英语中常指毕业典礼。"
     }
   ],
-  "constitutive": [
-    {
-      "for": [
-        "adj.宪法的，章程的"
-      ],
-      "en": "The club's constitutive document sets out the rules for all members.",
-      "zh": "俱乐部的章程规定了全体成员应遵守的规则。",
-      "c": [
-        [
-          "constitutive documents",
-          "组织章程文件"
-        ],
-        [
-          "constitutive rules",
-          "构成性规则"
-        ]
-      ]
-    }
-  ],
   "contention": [
     {
       "for": [
@@ -193659,25 +193480,6 @@
       ],
       "m": "ether（苍穹、以太）+ -eal：空灵缥缈",
       "k": "split"
-    }
-  ],
-  "ex": [
-    {
-      "for": [
-        "prep.在交货"
-      ],
-      "en": "I ran into my ex at the supermarket yesterday, which was awkward.",
-      "zh": "昨天我在超市碰到了前任，场面很尴尬。",
-      "c": [
-        [
-          "ex works",
-          "工厂交货价"
-        ],
-        [
-          "ex warehouse",
-          "仓库交货价"
-        ]
-      ]
     }
   ],
   "fed": [
@@ -240035,6 +239837,90 @@
       ],
       "k": "use",
       "m": "planet（行星）+ -oid（像……的）；更常说 asteroid"
+    }
+  ],
+  "constitutive": [
+    {
+      "for": [
+        "adj.构成的，组成的"
+      ],
+      "en": "Trust is a constitutive element of any lasting friendship.",
+      "zh": "信任是任何长久友谊的构成要素。",
+      "c": [
+        [
+          "a constitutive element",
+          "构成要素"
+        ],
+        [
+          "be constitutive of",
+          "是……的构成部分"
+        ]
+      ],
+      "k": "use",
+      "m": "生物学中常译“组成型的”。"
+    }
+  ],
+  "woven": [
+    {
+      "for": [
+        "adj. 机织的，编织的"
+      ],
+      "en": "She carried a woven bag to the beach.",
+      "zh": "她拎着一个编织包去了海滩。",
+      "c": [
+        [
+          "woven fabric",
+          "机织面料"
+        ],
+        [
+          "a woven basket",
+          "编织篮"
+        ],
+        [
+          "tightly woven",
+          "编织紧密的"
+        ]
+      ],
+      "k": "spell",
+      "m": "动词变化：weave, wove, woven。"
+    }
+  ],
+  "oxytocic": [
+    {
+      "for": [
+        "adj. 催产的；n. 催产药"
+      ],
+      "en": "The doctor gave her an oxytocic drug to start labour.",
+      "zh": "医生给她用了催产药来引产。",
+      "c": [
+        [
+          "an oxytocic drug",
+          "催产药"
+        ],
+        [
+          "oxytocic effect",
+          "催产作用"
+        ]
+      ],
+      "k": "split",
+      "m": "oxy（快）+ toc（分娩）+ -ic"
+    }
+  ],
+  "commodity": [
+    {
+      "for": [
+        "n. 适用，实用（建筑三原则之一）"
+      ],
+      "en": "Vitruvius said a good building needs firmness, commodity and delight.",
+      "zh": "维特鲁威说，好的建筑要坚固、适用、美观。",
+      "c": [
+        [
+          "firmness, commodity and delight",
+          "坚固、适用、美观"
+        ]
+      ],
+      "k": "diff",
+      "m": "这是建筑里的旧用法，平时指商品。"
     }
   ]
 }

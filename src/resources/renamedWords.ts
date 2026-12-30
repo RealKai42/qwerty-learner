@@ -1029,6 +1029,7 @@ export const renamedWords: Record<string, Record<string, string>> = {
   },
   tingshuokaoshi: {
     'bargain vi': 'bargain',
+    lightening: 'lightning',
     ressing: 'dressing',
   },
   waiyan2: {
