@@ -1,6 +1,7 @@
 import { openData, saveBackup } from './backup-helpers'
 import { setBefore } from './phone-helpers'
 import { type Page, expect, readWord, test } from './setup'
+import type { Locator } from '@playwright/test'
 
 const DICTATION = { isOpen: true, type: 'hideAll', openBy: 'user' }
 const ON = { isShowFingers: true }
@@ -183,4 +184,40 @@ test('the menu of the sentences does not offer it', async ({ page }) => {
   await page.getByRole('button', { name: '更多' }).click()
   await expect(page.getByRole('menuitemcheckbox', { name: '深色模式' })).toBeVisible()
   await expect(page.getByRole('menuitemcheckbox', { name: '键盘提示' })).toHaveCount(0)
+})
+
+test('the picture of the hands has the same switch', async ({ page }) => {
+  await open(page, ['cancel', 'be'], {})
+  await page.getByRole('button', { name: '更多' }).click()
+  await page.getByText('指法图示').click()
+  await page.getByRole('switch', { name: '练习时提示下一个键' }).click()
+  await page.keyboard.press('Escape')
+  await expect(keyboard(page)).toBeVisible()
+})
+
+for (const height of [800, 600]) {
+  test(`the way back from a known word lies on neither the keyboard nor the progress, ${height} high`, async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height })
+    await open(page, ['cancel', 'be', 'cat'])
+    await page.getByRole('button', { name: '标为熟悉' }).click()
+    const undo = page.getByRole('button', { name: '撤销' }).locator('xpath=..')
+    await expect(undo).toBeVisible()
+    await page.waitForTimeout(400)
+    const read = async (part: Locator) => (await part.boundingBox()) as { y: number; height: number }
+    const [bar, keys, progress] = await Promise.all([undo, keyboard(page), page.locator('[data-below-word].h-1')].map(read))
+    expect(bar.y).toBeGreaterThanOrEqual(keys.y + keys.height)
+    expect(bar.y + bar.height).toBeLessThanOrEqual(progress.y)
+  })
+}
+
+test('the notes of a word take the place of the keyboard while the key is held', async ({ page }) => {
+  await setBefore(page, ON)
+  await page.goto('/')
+  await page.keyboard.press('Enter')
+  await expect(keyboard(page)).toBeVisible()
+  await page.keyboard.down('Tab')
+  await expect(page.getByTestId('notes')).toBeVisible()
+  await expect(keyboard(page)).toBeHidden()
+  await page.keyboard.up('Tab')
+  await expect(keyboard(page)).toBeVisible()
 })

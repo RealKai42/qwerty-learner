@@ -50,7 +50,7 @@ export default function MoreMenu() {
   const [isAutoReview, setIsAutoReview] = useAtom(isAutoReviewAtom)
   const [isShowFingers, setIsShowFingers] = useAtom(isShowFingersAtom)
   // Sentences and texts have this menu too, but not the keyboard.
-  const canShowFingers = useAtomValue(canShowFingersAtom)
+  const canShowFingers = useAtomValue(canShowFingersAtom) && dispatch !== null
   const canAutoReview = useAtomValue(canAutoReviewAtom)
   const isInReview = useAtomValue(chapterReviewAtom) !== null
   const [isHandPositionOpen, setIsHandPositionOpen] = useState(false)
@@ -101,7 +101,7 @@ export default function MoreMenu() {
             onChange={(isOpen) => setHintSoundsConfig((old) => ({ ...old, isOpen }))}
           />
           <ToggleItem label={t('header.darkMode')} icon={IconMoon} checked={isOpenDarkMode} onChange={setIsOpenDarkMode} />
-          {dispatch && canShowFingers && (
+          {canShowFingers && (
             <ToggleItem
               // The keyboard does not fit in a narrower window.
               className="max-[560px]:hidden"
@@ -134,7 +134,7 @@ export default function MoreMenu() {
           </MenuItem>
         </MenuContent>
       </Menu>
-      <HandPositionIllustration isOpen={isHandPositionOpen} onClose={() => setIsHandPositionOpen(false)} />
+      <HandPositionIllustration isOpen={isHandPositionOpen} onClose={() => setIsHandPositionOpen(false)} canShowFingers={canShowFingers} />
     </>
   )
 }

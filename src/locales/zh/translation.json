@@ -990,6 +990,7 @@
     "detail": "请检查浏览器的存储权限和磁盘空间。"
   },
   "fingerKeyboard": {
+    "whileTyping": "练习时提示下一个键",
     "title": "键盘提示",
     "thumb": "拇指",
     "withShift": "{{finger}}，{{other}}按住 Shift",

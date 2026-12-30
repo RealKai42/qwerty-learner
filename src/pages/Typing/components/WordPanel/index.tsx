@@ -262,8 +262,12 @@ function WordPanel({ skippedCount }: WordPanelProps) {
             {!isTyping && !hasStarted && !isWaitingForKeyboard && <RestoreHint />}
           </>
         )}
-        {/* A little higher than this row, so that it does not stand on the progress bar. In a low window, the notes need the place. */}
-        <div role="status" className={`z-20 -translate-y-4 ${isLooking ? '[@media(max-height:760px)]:invisible' : ''}`}>
+        {/* A little higher than this row, so that it does not stand on the progress bar. In a low window, the notes
+ or the keyboard need the place. */}
+        <div
+          role="status"
+          className={`z-20 -translate-y-4 ${hasKeyboard ? '[@media(max-height:740px)]:-translate-y-2! [@media(max-height:800px)]:translate-y-0' : ''} ${isLooking ? '[@media(max-height:760px)]:invisible' : ''}`}
+        >
           {markedWord && (
             <UndoToast text={t('knownWords.added', { word: getPlainWord(markedWord, currentLanguage) })} onUndo={undoMarked} />
           )}

@@ -23,7 +23,7 @@ function LetterKeyboard({ nextKey }: LetterKeyboardProps) {
   const isShifted = nextKey !== undefined && nextKey !== nextKey.toLowerCase()
 
   return (
-    <div className="relative flex flex-col items-center">
+    <div data-below-word className="relative flex flex-col items-center">
       {isShown && (
         <div
           aria-hidden="true"
