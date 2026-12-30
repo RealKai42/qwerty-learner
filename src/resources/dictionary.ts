@@ -253,7 +253,7 @@ const chinaExam: DictionaryResource[] = [
   {
     id: 'kaoyan-interview',
     name: '考研复试英语',
-    description: '面试能直接说的词组：介绍自己、专业、论文，没听清怎么说',
+    description: '面试能直接说的词组：介绍自己、专业和论文，没听清时怎么说',
     category: '中国考试',
     tags: ['考研', '口语'],
     url: '/dicts/KaoYan_Interview.json',
@@ -1900,7 +1900,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'pet-2024',
     name: 'PET-2024',
-    description: 'B1 Preliminary 词汇，先按话题排列，后面补充 2025 版的词',
+    description: 'B1 Preliminary 词汇，先按话题排列，再补官方 2025 版的词',
     category: '国际考试',
     tags: ['PET'],
     url: '/dicts/pet-vacabulary-list-2024.json',
@@ -2989,7 +2989,7 @@ const internationalExam: DictionaryResource[] = [
   {
     id: 'ielts-speaking-topics',
     name: '雅思口语话题词',
-    description: '口语考试说得出口的搭配和习语，按话题分章，附表达观点',
+    description: '口语考试说得出口的搭配和习语，按话题分章，附表达观点的说法',
     category: '国际考试',
     tags: ['IELTS'],
     url: '/dicts/IELTS_Speaking_Topics.json',
@@ -9940,7 +9940,7 @@ const japaneseExam: DictionaryResource[] = [
   {
     id: 'ja-it-workplace',
     name: '日本 IT 与职场敬语词典',
-    description: '在日本做软件开发，开会、写邮件和求职要用的词和敬语',
+    description: '在日本做软件开发用的词，和开会、写邮件、求职的敬语',
     category: '日语学习',
     tags: ['职场实战'],
     url: '/dicts/Japan_IT_Workplace.json',
@@ -9973,7 +9973,7 @@ const japaneseExam: DictionaryResource[] = [
   {
     id: 'ja-jlpt-grammar-connectors',
     name: 'JLPT N3–N1 核心接续词与语法功能词典',
-    description: '备考 N3–N1 阅读和语法：接续词、机能语句型和副词',
+    description: '备考 N3–N1 阅读和语法用的接续词、句型和副词',
     category: '日语学习',
     tags: ['基础'],
     url: '/dicts/Japan_JLPT_Grammar_Connectors.json',
@@ -9995,7 +9995,7 @@ const japaneseExam: DictionaryResource[] = [
   {
     id: 'ja-special-readings',
     name: '日语汉字特殊读法',
-    description: '大人、今日、田舎这类不能按单字读的词，附都道府县',
+    description: '大人、今日、田舎这类不能按单字读的词，附读法特别的都道府县',
     category: '日语学习',
     tags: ['基础'],
     url: '/dicts/Japan_Special_Readings.json',
@@ -11141,7 +11141,7 @@ const curatedEnglish: DictionaryResource[] = [
   {
     id: 'commonly-misspelled-words',
     name: '容易拼错的词',
-    description: '双写、不发音、ie 和 ei，按出错的原因分章，每个词有提示',
+    description: '双写字母、不发音字母、ie 和 ei，按出错的原因分章，有拼写提示',
     category: '英语学习',
     tags: ['拼写', '通用'],
     url: '/dicts/Commonly_Misspelled_Words.json',
@@ -12072,7 +12072,7 @@ const curatedEnglish: DictionaryResource[] = [
   {
     id: 'game-farm-life',
     name: '游戏英语：农场经营',
-    description: '种田、养动物、钓鱼、挖矿，玩农场游戏常见的词，自己整理',
+    description: '种田、养动物、钓鱼、挖矿，玩农场游戏常见的词，不是官方词表',
     category: '英语学习',
     tags: ['游戏', '通用'],
     url: '/dicts/Game_Farm_Life.json',
@@ -12105,7 +12105,7 @@ const curatedEnglish: DictionaryResource[] = [
   {
     id: 'game-block-building',
     name: '游戏英语：方块建造',
-    description: '地形、矿石、合成、电路，玩方块建造游戏常见的词，自己整理',
+    description: '地形、矿石、合成、电路，玩方块建造游戏常见的词，不是官方词表',
     category: '英语学习',
     tags: ['游戏', '通用'],
     url: '/dicts/Game_Block_Building.json',
