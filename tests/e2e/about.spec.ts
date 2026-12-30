@@ -215,38 +215,43 @@ test('a dictionary closes in a tab of its own too, where nothing is behind it', 
   await expect(tab.getByRole('searchbox')).toHaveValue('红宝书')
 })
 
-for (const rel of ['opener', 'noreferrer']) {
-  // An iPhone does not say where the new tab comes from.
-  test(`the invitation in a tab of its own leads to the introduction, again and again: ${rel}`, async ({ page }) => {
+test.describe('an amount in a tab of its own', () => {
+  // The way down to the amounts is long. Without a graphics card, WebKit paints a frame in a second or two, and does not get there in time.
+  test.use({ contextOptions: { reducedMotion: 'reduce' } })
+
+  for (const rel of ['opener', 'noreferrer']) {
+    // An iPhone does not say where the new tab comes from.
+    test(`the invitation in a tab of its own leads to the introduction, again and again: ${rel}`, async ({ page }) => {
+      await page.goto('/about/')
+      await amounts(page)
+        .nth(1)
+        .evaluate((link: HTMLAnchorElement, rel) => (link.rel = rel), rel)
+      const tab = await openInNewTab(amounts(page).nth(1))
+      await expect(tab.getByRole('dialog').getByRole('radio', { name: '12 元', exact: true })).toBeChecked()
+      await tab.keyboard.press('Escape')
+      await expect(amounts(tab).nth(0)).toBeInViewport()
+      await amounts(tab).nth(0).click()
+      await expect(tab.getByRole('dialog').getByRole('radio', { name: '6 元', exact: true })).toBeChecked()
+      await tab.keyboard.press('Escape')
+      await expect(tab).toHaveURL(/\/about\/#support$/)
+      await expect(amounts(tab).nth(0)).toBeInViewport()
+    })
+  }
+
+  test('an invitation with nothing behind it closes, also where the browser says that a sheet was open', async ({ page }) => {
+    // This is how Safari comes back to the first page of a tab.
+    await page.context().addInitScript(() => {
+      if (window.location.search.includes('support')) window.history.replaceState({ hasOverlay: true }, '')
+    })
     await page.goto('/about/')
     await amounts(page)
       .nth(1)
-      .evaluate((link: HTMLAnchorElement, rel) => (link.rel = rel), rel)
+      .evaluate((link: HTMLAnchorElement) => (link.rel = 'noreferrer'))
     const tab = await openInNewTab(amounts(page).nth(1))
     await expect(tab.getByRole('dialog').getByRole('radio', { name: '12 元', exact: true })).toBeChecked()
     await tab.keyboard.press('Escape')
     await expect(amounts(tab).nth(0)).toBeInViewport()
-    await amounts(tab).nth(0).click()
-    await expect(tab.getByRole('dialog').getByRole('radio', { name: '6 元', exact: true })).toBeChecked()
-    await tab.keyboard.press('Escape')
-    await expect(tab).toHaveURL(/\/about\/#support$/)
-    await expect(amounts(tab).nth(0)).toBeInViewport()
   })
-}
-
-test('an invitation with nothing behind it closes, also where the browser says that a sheet was open', async ({ page }) => {
-  // This is how Safari comes back to the first page of a tab.
-  await page.context().addInitScript(() => {
-    if (window.location.search.includes('support')) window.history.replaceState({ hasOverlay: true }, '')
-  })
-  await page.goto('/about/')
-  await amounts(page)
-    .nth(1)
-    .evaluate((link: HTMLAnchorElement) => (link.rel = 'noreferrer'))
-  const tab = await openInNewTab(amounts(page).nth(1))
-  await expect(tab.getByRole('dialog').getByRole('radio', { name: '12 元', exact: true })).toBeChecked()
-  await tab.keyboard.press('Escape')
-  await expect(amounts(tab).nth(0)).toBeInViewport()
 })
 
 test('the introduction has all dictionaries of the site, in its numbers too', async ({ page }) => {

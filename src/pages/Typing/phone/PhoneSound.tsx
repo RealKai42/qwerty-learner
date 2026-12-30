@@ -58,6 +58,10 @@ const PhoneSound = forwardRef<PhoneSoundRef, PhoneSoundProps>(
       },
       [word],
     )
+    // A break takes the click back. It comes before the effect below, which would still play for it. A click during the break counts.
+    useEffect(() => {
+      if (isPaused) isWaitingRef.current = false
+    }, [isPaused])
     useEffect(() => {
       if (isReady && (canAutoPlay || isWaitingRef.current)) playUnlessPlaying()
     }, [isReady, canAutoPlay, playUnlessPlaying])

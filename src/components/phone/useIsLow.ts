@@ -18,3 +18,6 @@ export const useIsTight = createHook('(orientation: landscape) and (max-height: 
 
 /** Whether not even the word has room above the keys. */
 export const useIsTooLow = createHook('(orientation: landscape) and (max-height: 299px)')
+
+/** Whether an upright phone is so small that a word with two lines needs smaller ones, as the first iPhone SE. */
+export const useIsShort = createHook('(orientation: portrait) and (max-height: 499px)')

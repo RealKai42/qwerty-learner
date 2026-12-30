@@ -300,3 +300,41 @@ test('the menus leave out what does nothing for Korean', async ({ page }) => {
   await page.getByRole('button', { name: '隐藏方式' }).click()
   await expect(page.getByRole('radio')).toHaveCount(2)
 })
+
+for (const isPhone of [false, true])
+  test(`without the number of letters, a syllable grows on the line, and no key is given away${isPhone ? ', on a phone' : ''}`, async ({
+    browser,
+  }) => {
+    const context = await browser.newContext(isPhone ? { ...phone, locale: 'zh-CN' } : { locale: 'zh-CN' })
+    const page = await context.newPage()
+    await page.route('**/dicts/YonseiKorean1.json*', (route) => route.fulfill({ json: WORDS.slice(0, 3) }))
+    await page.addInitScript(() => {
+      localStorage.setItem('currentDict', JSON.stringify('yonsei-korean-1'))
+      localStorage.setItem('isLetterCountShown', 'false')
+      localStorage.setItem('wordDictationConfig', JSON.stringify({ isOpen: true, type: 'hideAll', openBy: 'user' }))
+    })
+    await page.goto('/')
+    if (isPhone)
+      await page
+        .getByRole('button', { name: '开始练习' })
+        .or(page.getByRole('link', { name: '开始练习' }))
+        .first()
+        .tap()
+    const shown = isPhone ? page.getByTestId('phone-word') : page.locator('.tooltip-info > div')
+    await expect(shown).toHaveText('')
+    if (!isPhone) await page.keyboard.press('Enter')
+    const width = () => shown.evaluate((line) => [Math.round(line.getBoundingClientRect().width), getComputedStyle(line).fontSize])
+    const before = await width()
+    for (const [key, text] of [
+      ['g', 'ㅎ'],
+      ['k', '하'],
+      ['r', '학'],
+      ['r', '학ㄱ'],
+    ]) {
+      await page.keyboard.press(key)
+      await expect(shown).toHaveText(text)
+      await expect(page.locator('[data-next]')).toHaveCount(0)
+    }
+    expect(await width()).toEqual(before)
+    await context.close()
+  })

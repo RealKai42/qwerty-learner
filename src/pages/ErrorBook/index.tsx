@@ -203,7 +203,7 @@ export default function ErrorBook() {
   const startPractice = async () => {
     setIsPreparing(true)
     try {
-      const words = await loadPracticeWords(sortedRecords)
+      const words = await loadPracticeWords(sortedRecords, { withHomophones: true })
       if (!isOpenRef.current) return
       if (words.length > 0) start(ERROR_BOOK_ID, words)
       else showNotice(t('errorBook.nothingToPractice'))

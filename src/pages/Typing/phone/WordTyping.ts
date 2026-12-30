@@ -152,10 +152,12 @@ export class WordTyping {
     return null
   }
 
-  /** What a hidden Korean syllable looks like so far. */
+  /** What a hidden letter looks like so far: the part of a Korean syllable, or the first s of ß. */
   get drawn(): string {
-    if (!this.isHalf || !this.isHangul) return ''
-    let left = this.typedAt.length - this.places.indexOf(this.at)
+    if (!this.isHalf) return ''
+    const first = this.places.indexOf(this.at)
+    if (!this.isHangul) return this.letters.slice(first, this.typedAt.length)
+    let left = this.typedAt.length - first
     const typed: string[] = []
     for (const letter of splitHangul(this.text[this.at])) {
       const keys = toPlainKeys(letter)
@@ -182,6 +184,15 @@ export class WordTyping {
     if (isWithin(layout, due, x, y, this.reach)) return { letter: due, key }
     if (this.unseen && isWithin(layout, this.letters[0], x, y, this.reach)) return { letter: this.letters[0], key }
     return { letter: key, key }
+  }
+
+  /** Whether the word can go on with the letter, in any of its spellings. */
+  canTake(letter: string): boolean {
+    const { due } = this
+    if (!due || letter === due) return true
+    if (letter === 'ß' && this.text[this.at] === 'ß') return true
+    if (letter.toLowerCase() === due && this.following === due && this.places[this.typedAt.length + 1] === this.at) return true
+    return this.respell !== undefined && this.respell(this.text.slice(0, this.at) + letter) !== null
   }
 
   /** Whether the letter is right at this moment, so that it can count before the finger is up. */

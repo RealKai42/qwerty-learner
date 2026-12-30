@@ -1,5 +1,6 @@
 import { getDictationTypes } from '../../hiddenLetters'
 import DictationSoundSwitch from '../DictationSoundSwitch'
+import LetterCountSwitch from '../LetterCountSwitch'
 import ToolPopover from '../ToolPopover'
 import Tooltip from '@/components/Tooltip'
 import { RadioList } from '@/components/ui/radio-list'
@@ -60,11 +61,10 @@ export default function WordDictationSwitcher() {
           value={type}
           onChange={(type) => setWordDictationConfig((old) => ({ ...old, type }))}
         />
-        {isPronunciationOpen && (
-          <div className="mt-1 border-t border-border">
-            <DictationSoundSwitch />
-          </div>
-        )}
+        <div className="mt-1 divide-y divide-border border-t border-border">
+          <LetterCountSwitch />
+          {isPronunciationOpen && <DictationSoundSwitch />}
+        </div>
       </ToolPopover>
     </div>
   )

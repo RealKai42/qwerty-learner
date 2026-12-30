@@ -28,7 +28,7 @@ export type AccentReading = { open: OpenKeys } & (
 export const hasLetterKeys = (language: LanguageType) => language === 'de' || language === 'ko'
 
 /** What stands for a letter that is only typed in part, when the word is hidden. */
-export const drawTyped = (typed: string[]) => (keyOfHangul(typed[0] ?? '') ? joinHangul(typed) : '')
+export const drawTyped = (typed: string[]) => (keyOfHangul(typed[0] ?? '') ? joinHangul(typed) : typed.join(''))
 
 /**
  * Reads a key for a language with letters that the usual keyboard does not have. In German, the letter itself is right, and so

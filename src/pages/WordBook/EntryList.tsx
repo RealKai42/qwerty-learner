@@ -7,6 +7,7 @@ import Pagination, { ITEM_PER_PAGE } from '@/pages/ErrorBook/Pagination'
 import { showNotice } from '@/store/noticeAtom'
 import type { LanguageType } from '@/typings'
 import type { IWordBookEntry } from '@/utils/db/record'
+import { getPlainWord } from '@/utils/writtenWord'
 import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -55,7 +56,7 @@ export default function EntryList({ name, entries, language, removeText, getRemo
 
   const remove = async (entry: IWordBookEntry) => {
     try {
-      setRemoved({ name: entry.name, entries: await onRemove(entry) })
+      setRemoved({ name: getPlainWord(entry, entry.language), entries: await onRemove(entry) })
     } catch (error) {
       console.error('删除单词时出错：', error)
       showNotice(t('wordBook.saveFailed'))

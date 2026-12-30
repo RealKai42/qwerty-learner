@@ -1,5 +1,9 @@
 import { type Page, expect, readWord, test, typeMistake } from './setup'
+import { devices } from '@playwright/test'
 
+const { viewport, userAgent, deviceScaleFactor, isMobile, hasTouch } = devices['iPhone 13']
+
+const phone = { viewport, userAgent, deviceScaleFactor, isMobile, hasTouch }
 const WORDS = ['grün', 'Straße', 'Menü', 'Mann', 'säen', 'hören'].map((name) => ({ name, trans: [`释义 ${name}`] }))
 
 /** Opens a German dictionary with these words, and starts. */
@@ -345,4 +349,96 @@ test('after one failed request, the service reads the word and no voice does', a
   await expect.poll(() => count).toBe(1)
   await page.keyboard.type('der Tisch')
   await expect.poll(() => played(page)).toEqual(['die Lampe'])
+})
+
+/** The words are read by sounds of the service or of this site, which come only once `sendAll` is called. */
+async function serveSlowSounds(page: Page) {
+  let sendAll: () => void = () => undefined
+  const isSent = new Promise<void>((resolve) => (sendAll = resolve))
+  await page.route(/dictvoice|sounds\/de\//, async (route) => {
+    await isSent
+    return route.request().url().includes('dictvoice?audio=der%20Tisch')
+      ? route.fulfill({ status: 500 })
+      : route.fulfill({ path: 'public/sounds/correct.wav', contentType: 'audio/wav' })
+  })
+  await page.addInitScript(() => {
+    const { play } = HTMLAudioElement.prototype
+    const counts = { played: 0 }
+    Object.assign(window, { __counts: counts })
+    HTMLAudioElement.prototype.play = function () {
+      if (/dictvoice|sounds\/de\//.test(this.src) && !this.muted) counts.played += 1
+      return play.call(this)
+    }
+  })
+  const countPlayed = () => page.evaluate(() => (window as Window & { __counts?: { played: number } }).__counts?.played)
+  return { sendAll, countPlayed }
+}
+
+for (const name of ['die Lampe', 'der Tisch']) {
+  const words = [name, 'das Haus'].map((name) => ({ name, trans: [`释义 ${name}`] }))
+
+  test(`a break takes back a click that waits for the sound of ${name}`, async ({ page }) => {
+    await useVoices(page, 'zh-CN')
+    const { sendAll, countPlayed } = await serveSlowSounds(page)
+    await open(page, false, words)
+    await page.getByRole('button', { name: '播放发音' }).click()
+    await page.keyboard.press('Enter')
+    await expect(page.getByText(/按任意键/).first()).toBeVisible()
+    sendAll()
+    await page.waitForTimeout(1500)
+    expect(await countPlayed()).toBe(0)
+    await page.keyboard.press('Enter')
+    await expect.poll(countPlayed).toBe(1)
+  })
+
+  test(`on a phone, leaving the page takes back a tap that waits for the sound of ${name}`, async ({ browser }) => {
+    const context = await browser.newContext({ ...phone, locale: 'zh-CN' })
+    const page = await context.newPage()
+    await useVoices(page, 'zh-CN')
+    const { sendAll, countPlayed } = await serveSlowSounds(page)
+    await page.route('**/dicts/NewGenerationCollegeGerman1.json*', (route) => route.fulfill({ json: words }))
+    await page.addInitScript(() => localStorage.setItem('currentDict', JSON.stringify('NewGenerationCollegeGerman1')))
+    await page.goto('/')
+    await page
+      .getByRole('button', { name: '开始练习' })
+      .or(page.getByRole('link', { name: '开始练习' }))
+      .first()
+      .tap()
+    await expect(page.getByTestId('phone-word')).toBeVisible()
+    // The first key can come before the page listens for it.
+    await expect(async () => {
+      await page.keyboard.type('d')
+      await expect(page.locator('[data-index="0"][class*=typed]')).toBeVisible({ timeout: 300 })
+    }).toPass()
+    await page.getByRole('button', { name: '播放发音' }).tap()
+    await page.evaluate(() => {
+      Object.defineProperty(document, 'hidden', { configurable: true, get: () => true })
+      Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => 'hidden' })
+      document.dispatchEvent(new Event('visibilitychange'))
+    })
+    sendAll()
+    await page.waitForTimeout(1500)
+    expect(await countPlayed()).toBe(0)
+    await context.close()
+  })
+}
+
+test('without the number of letters, the first s of ß is on the line, and no tip names it', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('isLetterCountShown', 'false'))
+  await page.route('**/dicts/NewGenerationCollegeGerman1.json*', (route) => route.fulfill({ json: WORDS.slice(1) }))
+  await page.addInitScript(() => {
+    localStorage.setItem('currentDict', JSON.stringify('NewGenerationCollegeGerman1'))
+    localStorage.setItem('wordDictationConfig', JSON.stringify({ isOpen: true, type: 'hideAll', openBy: 'user' }))
+  })
+  await page.goto('/')
+  const line = page.locator('.tooltip-info > div')
+  await expect(line).toHaveText('')
+  await page.keyboard.press('Enter')
+  await page.keyboard.type('Stra')
+  await expect(line).toHaveText('Stra')
+  await expect(page.getByText('ß 可以打 ss')).toHaveCount(0)
+  await page.keyboard.type('s')
+  await expect(line).toHaveText('Stras')
+  await page.keyboard.type('s')
+  await expect(line).toHaveText('Straß')
 })

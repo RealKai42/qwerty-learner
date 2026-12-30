@@ -4,6 +4,7 @@ import { currentRowDetailAtom } from '../store'
 import type { groupedWordRecords } from '../type'
 import RowPagination from './RowPagination'
 import { WordDetail, WordDialog } from '@/components/WordDetail'
+import WrittenWord from '@/components/WrittenWord'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { db } from '@/utils/db'
 import { getAllNames, getCurrentName } from '@/utils/renamedWords'
@@ -24,12 +25,26 @@ export default function RowDetail({ currentRowDetail, allRecords }: RowDetailPro
   return (
     <WordDialog
       item={currentRowDetail}
-      getName={({ word }) => word}
+      getName={(shown) => <Name record={shown} />}
       getLabel={({ word }) => t('errorBook.detail', { word })}
       onClose={() => setCurrentRowDetail(null)}
     >
       {(shown) => <Details currentRowDetail={shown} allRecords={allRecords} />}
     </WordDialog>
+  )
+}
+
+function Name({ record }: { record: groupedWordRecords }) {
+  const dictInfo = idDictionaryMap[record.dict]
+  const { notation } = useGetWord(record.word, dictInfo)
+  return (
+    <WrittenWord
+      name={record.word}
+      notation={notation}
+      language={dictInfo?.language ?? 'en'}
+      isStacked
+      typedClassName="text-base leading-6"
+    />
   )
 }
 
