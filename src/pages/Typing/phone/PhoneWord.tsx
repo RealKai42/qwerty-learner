@@ -26,6 +26,10 @@ function toSize(text: string, width: number, scale: number): { fontSize: number;
 /** Each part keeps the space that follows it, so that a line breaks between the words. */
 const splitAtSpaces = (text: string) => text.match(/[^ ]* ?/g)?.filter(Boolean) ?? []
 
+/** The line is ten letters wide, whatever the word, and gets longer once there are more. The room at its end says that there can be more. */
+const LINE_LENGTH = 10
+const LINE = { minWidth: `${LINE_LENGTH * LETTER_WIDTH}em`, paddingRight: `${LETTER_WIDTH}em` }
+
 type PhoneWordProps = {
   typing: WordTyping
   /** Another number after every key that changed something. */
@@ -34,6 +38,8 @@ type PhoneWordProps = {
   /** The size that the user has set, for a usual size of 1. */
   scale: number
   isPeeking: boolean
+  /** A line takes the place of the letters that are not typed yet. */
+  isLetterCountHidden: boolean
   /** The wrong letter that is on show for a moment. */
   wrong: { at: number; letter: string } | null
   /** Another number every time that the word has to shake. */
@@ -41,7 +47,7 @@ type PhoneWordProps = {
   onPeek: (isPeeking: boolean) => void
 }
 
-function PhoneWord({ typing, width, scale, isPeeking, wrong, shakeCount, onPeek }: PhoneWordProps) {
+function PhoneWord({ typing, width, scale, isPeeking, isLetterCountHidden, wrong, shakeCount, onPeek }: PhoneWordProps) {
   const { text, at } = typing
   const ref = useRef<HTMLDivElement>(null)
 
@@ -53,6 +59,8 @@ function PhoneWord({ typing, width, scale, isPeeking, wrong, shakeCount, onPeek 
     )
   }, [shakeCount])
 
+  const isOnLine = isLetterCountHidden && !typing.isShown && !typing.isDone && !isPeeking
+  const drawnText = isOnLine ? text.slice(0, wrong ? wrong.at + 1 : at) : text
   let start = 0
   return (
     <div
@@ -61,14 +69,14 @@ function PhoneWord({ typing, width, scale, isPeeking, wrong, shakeCount, onPeek 
       translate="no"
       data-testid="phone-word"
       data-keep-clear
-      className="mx-3 shrink-0 text-center font-mono text-secondary-foreground"
-      style={toSize(text, width, scale)}
+      className={`shrink-0 font-mono text-secondary-foreground ${isOnLine ? `mx-auto w-fit max-w-[calc(100%-1.5rem)] text-left ${style.line}` : 'mx-3 text-center'}`}
+      style={isOnLine ? { ...toSize(`${drawnText}_`.padEnd(LINE_LENGTH, '_'), width, scale), ...LINE } : toSize(text, width, scale)}
       onPointerDown={() => onPeek(true)}
       onPointerUp={() => onPeek(false)}
       onPointerCancel={() => onPeek(false)}
       onPointerLeave={() => onPeek(false)}
     >
-      {splitAtSpaces(text).map((part) => {
+      {splitAtSpaces(drawnText).map((part) => {
         const first = start
         start += part.length
         return (

@@ -1,6 +1,6 @@
 import { CurrentWordContext } from '../store'
 import { FOCUS_RING } from '@/components/ui/styles'
-import { activeDictationConfigAtom, isShowPrevAndNextWordAtom } from '@/store'
+import { activeDictationConfigAtom, isLetterCountHiddenAtom, isShowPrevAndNextWordAtom } from '@/store'
 import { useAtomValue } from 'jotai'
 import { memo, useContext } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -30,6 +30,7 @@ function Neighbour({ direction, onStep }: NeighboursProps & { direction: 'prev' 
   const isNamed = useAtomValue(isShowPrevAndNextWordAtom)
   const { isOpen: isDictation, isListening } = useAtomValue(activeDictationConfigAtom)
   const isNext = direction === 'next'
+  const isLineOnly = useAtomValue(isLetterCountHiddenAtom) && isNext
   const word = words[index + (isNext ? 1 : -1)]
   if (!word) return <span />
 
@@ -47,7 +48,13 @@ function Neighbour({ direction, onStep }: NeighboursProps & { direction: 'prev' 
       {isNamed && (
         <span className="min-w-0">
           <span className="block truncate font-mono text-[15px] leading-tight">
-            {isNext && isDictation ? word.name.replace(/./g, '_') : word.name}
+            {isLineOnly ? (
+              <span className="inline-block w-[4em] border-b border-current" />
+            ) : isNext && isDictation ? (
+              word.name.replace(/./g, '_')
+            ) : (
+              word.name
+            )}
           </span>
           {/* Half of a phone has no room for a meaning, only for its first words. */}
           {isTransVisible && !(isNext && isListening) && (
