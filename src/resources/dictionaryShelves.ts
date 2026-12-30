@@ -1542,13 +1542,22 @@ export const dictionaryTabs: DictionaryTab[] = [
       {
         name: '德语',
         accepts: (dict) => dict.languageCategory === 'de',
-        items: ['goethe-a1', 'goethe-a2', 'NewGenerationCollegeGerman1', 'NewGenerationCollegeGerman2', 'german2en', 'en2german'],
+        items: [
+          'german-gaozhong',
+          'goethe-a1',
+          'goethe-a2',
+          'NewGenerationCollegeGerman1',
+          'NewGenerationCollegeGerman2',
+          'german2en',
+          'en2german',
+        ],
       },
       {
         name: '韩语',
         accepts: (dict) => dict.languageCategory === 'ko',
         items: [
           'topik-1',
+          'topik-2',
           {
             name: '延世韩国语',
             next: 'volume',
