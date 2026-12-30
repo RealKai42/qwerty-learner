@@ -9856,7 +9856,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-gaozhong',
     name: '高中德语（课标词汇）',
-    description: '高中德语课程标准要求的词，中文释义，按主题排列',
+    description: '高中德语课程标准要求的词，中文释义，每个词有例句',
     category: '德语学习',
     tags: ['高中课标'],
     url: '/dicts/German_Gaozhong.json',
@@ -9915,7 +9915,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-gaozhong',
     name: '高中法语（课标词汇）',
-    description: '高中法语课程标准要求的词，中文释义，按主题排列',
+    description: '高中法语课程标准要求的词，中文释义，每个词有例句',
     category: '法语学习',
     tags: ['高中课标'],
     url: '/dicts/French_Gaozhong.json',
@@ -9929,7 +9929,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-gaozhong',
     name: '高中西班牙语（课标词汇）',
-    description: '高中西班牙语课程标准要求的词，中文释义，按主题排列',
+    description: '高中西班牙语课程标准要求的词，中文释义，每个词有例句',
     category: '西班牙语学习',
     tags: ['高中课标'],
     url: '/dicts/Spanish_Gaozhong.json',
