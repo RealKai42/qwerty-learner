@@ -109,7 +109,8 @@ test('every word list is complete, and leads to dictionaries that exist', async 
     for (const address of [path, path.slice(0, -1)]) {
       const targets = links.map((href) => new URL(href, `http://127.0.0.1${address}`).pathname)
       expect(targets, address).toEqual(expect.arrayContaining(lists.filter((other) => other !== path)))
-      for (const target of targets) expect(['/', '/gallery', '/articles', '/about/', '/wordlist/', ...lists], address).toContain(target)
+      for (const target of targets)
+        expect(['/', '/gallery', '/articles', '/about/', '/changelog/', '/wordlist/', ...lists], address).toContain(target)
     }
   }
   expect(titles.size).toBe(lists.length)

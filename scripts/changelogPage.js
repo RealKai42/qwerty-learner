@@ -8,6 +8,8 @@ const { DARK_MODE, SITE, createBreadcrumbs, escapeHtml } = require('./wordListPa
 const root = path.join(__dirname, '..')
 const REPOSITORY = 'https://github.com/RealKai42/qwerty-learner'
 const FIRST_DAY = '2021-01-23'
+/** The day this page went online, not that of the first update in it. */
+const PUBLISHED = '2026-12-30'
 /** The day the site was first online. The donation dialog and the introduction count from it too (PROJECT_START in src/constants). */
 const PROJECT_START = '2021-01-21'
 /** More small changes than this in a month are folded, when the month also has bigger ones. */
@@ -138,7 +140,7 @@ const createChangelogPage = (language) => {
 
   // The oldest screen is at the back, and a script walks through them. Without one, the newest is in front.
   const renderScreen = ({ file, date }, index) =>
-    `<div class="frame${index === screens.length - 1 ? ' on' : ''}" style="--behind:${screens.length - 1 - index}">${renderImage(file, `${texts.practice}, ${texts.fullDate(date)}`, false)}</div>`
+    `<div class="frame${index === screens.length - 1 ? ' on' : ''}" style="--behind:${screens.length - 1 - index}">${renderImage(file, `${texts.practice}${language === 'zh' ? '，' : ', '}${texts.fullDate(date)}`, false)}</div>`
   const renderScreenText = (screen, index) =>
     `<p${index === screens.length - 1 ? ' class="on"' : ''}><b>${texts
       .screen(screen.date, screen.dictionaries)
@@ -229,7 +231,7 @@ ${about?.people?.length ? `<section class="month people"><h3>${texts.people}</h3
       description,
       url,
       inLanguage: lang,
-      datePublished: FIRST_DAY,
+      datePublished: PUBLISHED,
       dateModified: latest,
     },
   ]
