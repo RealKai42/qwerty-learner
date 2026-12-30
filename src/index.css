@@ -138,3 +138,55 @@
     }
   }
 }
+
+/* The key of a language. It stays down while its dictionaries are on show. */
+.lang-key {
+  padding-bottom: 3px;
+  background-color: var(--key-cap);
+  box-shadow:
+    inset 0 0 0 1px var(--key-cap-edge),
+    inset 0 -3px 0 var(--key-cap-shade);
+  transition-property: color, background-color, box-shadow, translate, padding;
+  transition-duration: 120ms;
+
+  @media (hover: hover) {
+    [role='radio'][data-state='unchecked']:hover > & {
+      translate: 0 -1px;
+      color: var(--foreground);
+    }
+  }
+  [role='radio']:active > & {
+    translate: 0 2px !important;
+    padding-bottom: 1px;
+    box-shadow:
+      inset 0 0 0 1px var(--key-cap-edge),
+      inset 0 -1px 0 var(--key-cap-shade);
+    transition-duration: 30ms;
+  }
+  [role='radio'][data-state='checked'] > & {
+    translate: 0 2px;
+    padding-bottom: 1px;
+    background: linear-gradient(to bottom, rgb(255 255 255 / 0.1), transparent 60%) var(--primary);
+    box-shadow:
+      inset 0 1px 0 var(--key-light),
+      inset 0 -1px 0 var(--key-shade);
+    color: var(--primary-foreground);
+  }
+  [role='radio']:focus-visible > & {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+/* The dictionaries of another language. */
+@keyframes shelves-in {
+  from {
+    opacity: 0;
+    translate: 0 4px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .shelves-in {
+    animation: shelves-in 160ms ease-out;
+  }
+}

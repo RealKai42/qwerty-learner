@@ -1,7 +1,7 @@
 import type { Dictionary } from '@/typings'
 
 /**
- * Where each dictionary stands in the gallery: by what people learn, not by language.
+ * Where each dictionary stands in the gallery: first the language, then what people learn it for.
  *
  * To place a new dictionary, add its id to the `items` of a shelf, or to the `volumes` of a set.
  * A dictionary that is not listed goes to the end of the first shelf that `accepts` it, or of the default one, so none is ever hidden.
@@ -10,12 +10,33 @@ import type { Dictionary } from '@/typings'
  * The names are Chinese. Their English texts are under `shelves` in src/locales/en/dictionaries.json, with {n} for a number.
  */
 export type DictionaryTab = {
+  language: DictionaryLanguage['id']
   name: string
-  icon: 'school' | 'college' | 'abroad' | 'daily' | 'code' | 'ja' | 'other'
+  /** Only for a language with more than one tab. */
+  icon?: 'school' | 'college' | 'abroad' | 'daily' | 'code'
   shelves: Shelf[]
   /** Shows the shelves below each other, for a few small ones. */
   isOnePage?: boolean
 }
+
+export type DictionaryLanguage = {
+  id: 'en' | 'ja' | 'ko' | 'de' | 'other'
+  name: string
+  /** A letter that people know the language by, for the switch above the shelves. */
+  letter?: string
+}
+
+/**
+ * The languages in the switch above the shelves, in its order. To add one, give it a tab with `isOnePage` below, and the same
+ * shelves as the others: 入门, 教材, 考试, 常用词和用法, 生活和工作. On a phone, there is room for seven.
+ */
+export const dictionaryLanguages: DictionaryLanguage[] = [
+  { id: 'en', name: '英语', letter: 'A' },
+  { id: 'ja', name: '日语', letter: 'あ' },
+  { id: 'ko', name: '韩语', letter: '한' },
+  { id: 'de', name: '德语', letter: 'Ä' },
+  { id: 'other', name: '其他' },
+]
 
 export type Shelf = {
   name: string
@@ -50,6 +71,7 @@ const textbook = (text: RegExp) => (dictionary: ShelfDictionary) => dictionary.c
 
 export const dictionaryTabs: DictionaryTab[] = [
   {
+    language: 'en',
     name: '中小学',
     icon: 'school',
     shelves: [
@@ -642,6 +664,7 @@ export const dictionaryTabs: DictionaryTab[] = [
     ],
   },
   {
+    language: 'en',
     name: '四六级 · 考研',
     icon: 'college',
     shelves: [
@@ -892,6 +915,7 @@ export const dictionaryTabs: DictionaryTab[] = [
     ],
   },
   {
+    language: 'en',
     name: '雅思 · 托福',
     icon: 'abroad',
     shelves: [
@@ -1072,6 +1096,7 @@ export const dictionaryTabs: DictionaryTab[] = [
     ],
   },
   {
+    language: 'en',
     name: '日常英语',
     icon: 'daily',
     shelves: [
@@ -1113,6 +1138,8 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['top_50_Prepositions', '介词'],
             ],
           },
+          // English words, for those who know German.
+          'en2german',
         ],
       },
       {
@@ -1277,6 +1304,7 @@ export const dictionaryTabs: DictionaryTab[] = [
     ],
   },
   {
+    language: 'en',
     name: '编程',
     icon: 'code',
     shelves: [
@@ -1388,12 +1416,12 @@ export const dictionaryTabs: DictionaryTab[] = [
     ],
   },
   {
+    language: 'ja',
     name: '日语',
-    icon: 'ja',
+    isOnePage: true,
     shelves: [
       {
-        name: '日语',
-        accepts: (dict) => dict.languageCategory === 'ja',
+        name: '入门',
         items: [
           {
             name: '五十音',
@@ -1402,6 +1430,11 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['japanese-katakana', '片假名'],
             ],
           },
+        ],
+      },
+      {
+        name: '教材',
+        items: [
           {
             name: '标准日本语',
             volumes: [
@@ -1418,6 +1451,11 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['gaokao-japanese-2', '高中词'],
             ],
           },
+        ],
+      },
+      {
+        name: '考试',
+        items: [
           {
             name: '日语单词',
             note: '中文释义',
@@ -1452,30 +1490,26 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['japanese007', 'N1'],
             ],
           },
-          'ja-travel-survival',
-          'ja-it-workplace',
-          'ja-onomatopoeia-300',
-          'ja-anime-daily-spoken',
-          'ja-jlpt-grammar-connectors',
-          'ja-compound-verbs-idioms',
-          'japanese001-zh',
-          'japanese001',
         ],
+      },
+      {
+        name: '常用词和用法',
+        accepts: (dict) => dict.languageCategory === 'ja',
+        items: ['japanese001-zh', 'japanese001', 'ja-jlpt-grammar-connectors', 'ja-compound-verbs-idioms', 'ja-onomatopoeia-300'],
+      },
+      {
+        name: '生活和工作',
+        items: ['ja-travel-survival', 'ja-it-workplace', 'ja-anime-daily-spoken'],
       },
     ],
   },
   {
-    name: '其他语言',
-    icon: 'other',
+    language: 'ko',
+    name: '韩语',
     isOnePage: true,
     shelves: [
       {
-        name: '德语',
-        accepts: (dict) => dict.languageCategory === 'de',
-        items: ['NewGenerationCollegeGerman1', 'NewGenerationCollegeGerman2', 'german2en', 'en2german'],
-      },
-      {
-        name: '韩语',
+        name: '教材',
         accepts: (dict) => dict.languageCategory === 'ko',
         items: [
           {
@@ -1492,6 +1526,34 @@ export const dictionaryTabs: DictionaryTab[] = [
           },
         ],
       },
+    ],
+  },
+  {
+    language: 'de',
+    name: '德语',
+    isOnePage: true,
+    shelves: [
+      {
+        name: '教材',
+        items: [
+          {
+            name: '新一代大学德语',
+            next: 'volume',
+            volumes: [
+              ['NewGenerationCollegeGerman1', '1'],
+              ['NewGenerationCollegeGerman2', '2'],
+            ],
+          },
+        ],
+      },
+      { name: '常用词和用法', accepts: (dict) => dict.languageCategory === 'de', items: ['german2en'] },
+    ],
+  },
+  {
+    language: 'other',
+    name: '其他语言',
+    isOnePage: true,
+    shelves: [
       {
         name: '哈萨克语',
         accepts: (dict) => dict.languageCategory === 'kk',
