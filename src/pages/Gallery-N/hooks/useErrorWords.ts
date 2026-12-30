@@ -88,6 +88,7 @@ export default function useErrorWordData(dict: Dictionary, reload: boolean) {
 
         setErrorData(res)
       })
+      .catch((error) => console.error('读取错词时出错：', error))
   }, [dict.id, wordList, reload, lateCount])
 
   return { errorWordData, isLoading, error }

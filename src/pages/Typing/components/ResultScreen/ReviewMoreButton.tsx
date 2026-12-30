@@ -19,9 +19,11 @@ export default function ReviewMoreButton({ className }: { className: string }) {
 
   useEffect(() => {
     let isStale = false
-    countPendingReviewWords(dict.id, errorWordData).then((count) => {
-      if (!isStale) setPendingCount(count)
-    })
+    countPendingReviewWords(dict.id, errorWordData)
+      .then((count) => {
+        if (!isStale) setPendingCount(count)
+      })
+      .catch((error) => console.error('读取要复习的错词时出错：', error))
     return () => {
       isStale = true
     }

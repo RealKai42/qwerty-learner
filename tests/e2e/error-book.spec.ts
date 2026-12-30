@@ -324,6 +324,17 @@ test('offers no practice without a word to practice', async ({ page }) => {
   await expect(startButton(page)).toBeDisabled()
 })
 
+test('says so when the browser does not let the page read the mistakes', async ({ page }) => {
+  await page.addInitScript(() => {
+    IDBFactory.prototype.open = () => {
+      throw new DOMException('blocked', 'SecurityError')
+    }
+  })
+  await page.goto('/error-book')
+  await expect(page.getByText('无法读取错题本')).toBeVisible()
+  await expect(page.getByText('检查浏览器是否允许本站存储数据')).toBeVisible()
+})
+
 test('stays on the page when a dictionary fails to load, and can try again', async ({ page }) => {
   await openErrorBook(page, [{ word: 'cancel', dict: 'cet4', wrongCount: 1 }])
   await page.route('**/dicts/CET4_T.json', (route) => route.abort())

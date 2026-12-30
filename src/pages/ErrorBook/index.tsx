@@ -42,7 +42,8 @@ const getLanguage = ({ dict }: groupedWordRecords): LanguageType => idDictionary
 
 export default function ErrorBook() {
   const { t } = useTranslation()
-  const [groupedRecords, setGroupedRecords] = useState<groupedWordRecords[]>()
+  /** `null` when they can't be read. */
+  const [groupedRecords, setGroupedRecords] = useState<groupedWordRecords[] | null>()
 
   // As in the word book, each language is a list of its own, because typing rules belong to a language.
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
@@ -161,6 +162,10 @@ export default function ErrorBook() {
         await loadRemembered()
         setGroupedRecords(groups)
       })
+      .catch((error) => {
+        console.error('读取错题本时出错：', error)
+        setGroupedRecords((old) => old ?? null)
+      })
   }, [loadRemembered])
 
   useEffect(() => {
@@ -179,7 +184,13 @@ export default function ErrorBook() {
 
   const undoDelete = async () => {
     if (!deleted) return
-    await restoreWordRecords(deleted.records)
+    try {
+      await restoreWordRecords(deleted.records)
+    } catch (error) {
+      console.error('恢复错题时出错：', error)
+      showNotice(t('wordBook.saveFailed'))
+      return
+    }
     loadRecords()
     setDeleted(undefined)
   }
@@ -242,6 +253,7 @@ export default function ErrorBook() {
             setCurrentPage(1)
           }}
         />
+        {groupedRecords === null && <EmptyMessage title={t('errorBook.unavailable')} detail={t('wordBook.unavailableDetail')} />}
         {groupedRecords?.length === 0 && (
           <EmptyMessage title={t('errorBook.empty')} detail={t('errorBook.emptyDetail')} onPractice={onBack} art="errors" />
         )}
