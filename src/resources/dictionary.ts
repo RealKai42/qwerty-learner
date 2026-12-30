@@ -11034,6 +11034,17 @@ const russianDicts: DictionaryResource[] = [
     languageCategory: 'ru',
   },
   {
+    id: 'russian-engineering',
+    name: '工程和设备俄语',
+    description: '工地、图纸、吊装、机械、电气、安全和验收，做现场翻译用',
+    category: '俄语学习',
+    tags: ['职场'],
+    url: '/dicts/Russian_Engineering.json',
+    length: 624,
+    language: 'ru',
+    languageCategory: 'ru',
+  },
+  {
     id: 'russian-news',
     name: '新闻时政俄语',
     description: '外交、经济、法律、社会和中国时政的常用译法，读新闻用',

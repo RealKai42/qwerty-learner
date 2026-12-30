@@ -1751,6 +1751,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'russian-study',
           'russian-prep-science',
           'russian-business',
+          'russian-engineering',
           'russian-news',
           'russian-culture',
         ],

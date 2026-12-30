@@ -285,6 +285,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['俄罗斯留学', '俄语留学', '留俄'], ids: ['russian-study'] },
   { words: ['预科俄语', '俄语数学', '俄语物理', '俄语化学', '科技俄语', '理工俄语'], ids: ['russian-prep-science'] },
   { words: ['商务俄语', '外贸俄语', '经贸俄语', '俄语外贸', '俄语报关', '俄语跟单'], ids: ['russian-business'] },
+  { words: ['工程俄语', '工地俄语', '机械俄语', '石油俄语'], ids: ['russian-engineering'] },
   { words: ['俄语新闻', '时政俄语', '俄语时政', '俄语翻译', '俄语CATTI'], ids: ['russian-news'] },
   { words: ['俄语国情', '俄罗斯文化', '俄罗斯概况', '俄罗斯文学', '俄罗斯历史'], ids: ['russian-culture'] },
   { words: ['印尼语', '印度尼西亚语'], categories: ['印尼语'] },
