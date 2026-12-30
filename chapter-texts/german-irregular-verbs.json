@@ -1,0 +1,331 @@
+[
+  {
+    "id": "de-irregular-gruene-pfoten",
+    "language": "de",
+    "dict": "german-irregular-verbs",
+    "from": "bleiben blieb geblieben",
+    "to": "verschwinden verschwand verschwunden",
+    "title": "Grüne Pfoten",
+    "titleZh": "绿爪子",
+    "words": {
+      "streichen strich gestrichen": "刷（漆）；涂抹；划掉",
+      "leihen lieh geliehen": "借给；（sich）借来",
+      "heißen hieß geheißen": "名叫；意思是",
+      "scheinen schien geschienen": "（太阳、月亮）照耀；似乎，好像",
+      "trinken trank getrunken": "喝",
+      "steigen stieg gestiegen": "登上，爬上；上升，上涨（完成时用 sein）",
+      "singen sang gesungen": "唱，唱歌",
+      "springen sprang gesprungen": "跳，跳跃（完成时用 sein）",
+      "schreien schrie geschrien": "喊叫，叫嚷；（婴儿）大声哭",
+      "greifen griff gegriffen": "抓，拿，伸手去取",
+      "verschwinden verschwand verschwunden": "消失，不见（完成时用 sein）",
+      "bleiben blieb geblieben": "留下，待在；保持（完成时用 sein）",
+      "schweigen schwieg geschwiegen": "沉默，不作声",
+      "entscheiden entschied entschieden": "决定，裁定；（sich）做出选择"
+    },
+    "text": [
+      [
+        {
+          "en": "Am Samstag strich Nina zum ersten Mal selbst ihre Küche.",
+          "zh": "星期六，妮娜第一次自己动手刷厨房。"
+        },
+        {
+          "en": "Die Leiter hatte ihr der Nachbar geliehen.",
+          "zh": "梯子是邻居借给她的。"
+        },
+        {
+          "en": "Er hieß Krause und war ein sehr stiller Mann.",
+          "zh": "他姓克劳泽，是个话很少的人。"
+        },
+        {
+          "en": "Die Sonne schien, und Nina trank schnell noch einen Kaffee.",
+          "zh": "阳光照着，妮娜赶紧又喝了杯咖啡。"
+        }
+      ],
+      [
+        {
+          "en": "Dann stieg sie auf die Leiter und sang laut bei der Arbeit.",
+          "zh": "然后她爬上梯子，一边干活一边大声唱歌。"
+        },
+        {
+          "en": "Plötzlich sprang Herrn Krauses Katze durch das offene Fenster.",
+          "zh": "突然，克劳泽先生的猫从开着的窗户跳了进来。"
+        },
+        {
+          "en": "Sie landete mit allen vier Pfoten in der grünen Farbe.",
+          "zh": "它四只爪子全踩进了绿油漆里。"
+        },
+        {
+          "en": "Nina schrie und griff nach einem Tuch.",
+          "zh": "妮娜大叫一声，伸手去抓抹布。"
+        },
+        {
+          "en": "Aber die Katze verschwand sofort wieder nach draußen.",
+          "zh": "可是猫一下子又跑到外面不见了。"
+        },
+        {
+          "en": "Auf dem Boden blieben nur viele grüne Spuren.",
+          "zh": "地上只留下许多绿脚印。"
+        }
+      ],
+      [
+        {
+          "en": "Am Abend stand Herr Krause mit der Katze vor der Tür.",
+          "zh": "晚上，克劳泽先生带着猫站在门口。"
+        },
+        {
+          "en": "Er schwieg einen Moment und sah in die Küche.",
+          "zh": "他沉默了一会儿，往厨房里看了看。"
+        },
+        {
+          "en": "\"Das Grün ist schön\", sagte er dann.",
+          "zh": "“这绿色真好看。”他接着说。"
+        },
+        {
+          "en": "\"Meine Katze hat sich auch schon entschieden.",
+          "zh": "“我的猫也已经选好了。"
+        },
+        {
+          "en": "Können Sie nächste Woche meine Küche streichen?\"",
+          "zh": "您下周能帮我刷厨房吗？”"
+        }
+      ]
+    ],
+    "forms": {
+      "strich": "streichen strich gestrichen",
+      "geliehen": "leihen lieh geliehen",
+      "hieß": "heißen hieß geheißen",
+      "schien": "scheinen schien geschienen",
+      "trank": "trinken trank getrunken",
+      "stieg": "steigen stieg gestiegen",
+      "sang": "singen sang gesungen",
+      "sprang": "springen sprang gesprungen",
+      "schrie": "schreien schrie geschrien",
+      "griff": "greifen griff gegriffen",
+      "verschwand": "verschwinden verschwand verschwunden",
+      "blieben": "bleiben blieb geblieben",
+      "schwieg": "schweigen schwieg geschwiegen",
+      "entschieden": "entscheiden entschied entschieden"
+    }
+  },
+  {
+    "id": "de-irregular-angeln-am-see",
+    "language": "de",
+    "dict": "german-irregular-verbs",
+    "from": "sprechen sprach gesprochen",
+    "to": "fangen fing gefangen",
+    "title": "Angeln am See",
+    "titleZh": "湖边钓鱼",
+    "words": {
+      "sprechen sprach gesprochen": "说，讲；谈话（现在时 e 变 i）",
+      "laden lud geladen": "装，装载；充（电）；下载到（设备）（现在时 a 变 ä）",
+      "essen aß gegessen": "吃（现在时 e 变 i）",
+      "tragen trug getragen": "穿，戴；提，背（现在时 a 变 ä）",
+      "sitzen saß gesessen": "坐着",
+      "halten hielt gehalten": "拿着，握住；停下；保持（现在时 a 变 ä）",
+      "liegen lag gelegen": "躺着；位于",
+      "lesen las gelesen": "读，看（书）（现在时 e 变 ie）",
+      "blasen blies geblasen": "吹（现在时 a 变 ä）",
+      "stechen stach gestochen": "刺，扎；（虫）叮，蜇（现在时 e 变 i）",
+      "fangen fing gefangen": "抓住，捕，接住（现在时 a 变 ä）",
+      "werfen warf geworfen": "扔，投，抛（现在时 e 变 i）",
+      "braten briet gebraten": "煎，烤（肉等）（现在时 a 变 ä）",
+      "empfehlen empfahl empfohlen": "推荐，建议（现在时 e 变 ie）",
+      "vergessen vergaß vergessen": "忘记（现在时 e 变 i）",
+      "nehmen nahm genommen": "拿，取；乘坐；服用（现在时 e 变 i，后面的辅音也变）"
+    },
+    "text": [
+      [
+        {
+          "en": "Karim sprach seit Wochen nur noch vom Angeln.",
+          "zh": "几个星期以来，卡里姆张口闭口都是钓鱼。"
+        },
+        {
+          "en": "Am Freitag lud er endlich seine Sachen ins Auto.",
+          "zh": "星期五，他终于把东西装上了车。"
+        },
+        {
+          "en": "\"Heute Abend essen wir frischen Fisch\", sagte er zu Jonas.",
+          "zh": "“今天晚上我们吃新鲜的鱼。”他对约纳斯说。"
+        },
+        {
+          "en": "Jonas lächelte nur und trug eine Kühltasche zum Auto.",
+          "zh": "约纳斯只是笑了笑，提着一个保温袋走向汽车。"
+        }
+      ],
+      [
+        {
+          "en": "Zwei Stunden später saß Karim am See und hielt seine Angel ganz still.",
+          "zh": "两个小时后，卡里姆坐在湖边，一动不动地握着鱼竿。"
+        },
+        {
+          "en": "Jonas lag im Gras und las einen Krimi.",
+          "zh": "约纳斯躺在草地上看侦探小说。"
+        },
+        {
+          "en": "Der Wind blies kalt, und eine Mücke stach Karim in die Nase.",
+          "zh": "冷风吹着，一只蚊子在卡里姆的鼻子上叮了一口。"
+        },
+        {
+          "en": "Bis zum Abend fing er nur einen alten Schuh.",
+          "zh": "到了晚上，他只钓到一只旧鞋。"
+        },
+        {
+          "en": "Wütend warf er die Angel ins Gras.",
+          "zh": "他气得把鱼竿扔到草地上。"
+        }
+      ],
+      [
+        {
+          "en": "Da holte Jonas eine Pfanne und briet zwei große Fische.",
+          "zh": "这时，约纳斯拿来平底锅，煎了两条大鱼。"
+        },
+        {
+          "en": "\"Wo hast du die denn gefangen?\", fragte Karim.",
+          "zh": "“你这是在哪儿钓的？”卡里姆问。"
+        },
+        {
+          "en": "\"Heute Morgen im Supermarkt\", sagte Jonas.",
+          "zh": "“今天早上在超市。”约纳斯说。"
+        },
+        {
+          "en": "\"Die Verkäuferin hat sie mir empfohlen.",
+          "zh": "“是售货员推荐给我的。"
+        },
+        {
+          "en": "Leider habe ich das Salz vergessen.\"",
+          "zh": "可惜我忘了带盐。”"
+        },
+        {
+          "en": "Karim nahm trotzdem zwei Portionen.",
+          "zh": "卡里姆还是吃了两份。"
+        }
+      ]
+    ],
+    "forms": {
+      "sprach": "sprechen sprach gesprochen",
+      "lud": "laden lud geladen",
+      "essen": "essen aß gegessen",
+      "trug": "tragen trug getragen",
+      "saß": "sitzen saß gesessen",
+      "hielt": "halten hielt gehalten",
+      "lag": "liegen lag gelegen",
+      "las": "lesen las gelesen",
+      "blies": "blasen blies geblasen",
+      "stach": "stechen stach gestochen",
+      "fing": "fangen fing gefangen",
+      "warf": "werfen warf geworfen",
+      "briet": "braten briet gebraten",
+      "empfohlen": "empfehlen empfahl empfohlen",
+      "vergessen": "vergessen vergaß vergessen",
+      "nahm": "nehmen nahm genommen"
+    }
+  },
+  {
+    "id": "de-irregular-die-orchidee",
+    "language": "de",
+    "dict": "german-irregular-verbs",
+    "from": "fliegen flog geflogen",
+    "to": "tun tat getan",
+    "title": "Die Orchidee",
+    "titleZh": "兰花",
+    "words": {
+      "sollen sollte gesollt": "应该；据说（现在时单数没有词尾）",
+      "gießen goss gegossen": "浇（花）；倒，灌",
+      "fliegen flog geflogen": "飞；乘飞机（完成时用 sein）",
+      "bringen brachte gebracht": "带来，送来；送（某人去某处）",
+      "stehen stand gestanden": "站着；（文字）写着",
+      "fließen floss geflossen": "流，流动（完成时用 sein）",
+      "heben hob gehoben": "举起，抬起",
+      "wiegen wog gewogen": "重（多少）；称重量（表示摇晃婴儿时用规则变化）",
+      "riechen roch gerochen": "闻起来，有气味；闻到",
+      "tun tat getan": "做，干",
+      "wollen wollte gewollt": "想要，打算（现在时单数变化特殊）",
+      "lügen log gelogen": "说谎，撒谎",
+      "wissen wusste gewusst": "知道（现在时单数变化特殊）"
+    },
+    "text": [
+      [
+        {
+          "en": "Lea sollte eine Woche lang die Blumen ihrer Chefin gießen.",
+          "zh": "莱娅要替老板浇一个星期的花。"
+        },
+        {
+          "en": "Die Chefin flog mit ihrem Mann nach Spanien und brachte Lea vorher den Schlüssel.",
+          "zh": "老板和丈夫坐飞机去西班牙，走之前把钥匙给莱娅送了过来。"
+        },
+        {
+          "en": "\"Mein Mann liebt die Orchidee im Wohnzimmer\", sagte sie.",
+          "zh": "“我丈夫特别喜欢客厅里的那盆兰花。”她说。"
+        }
+      ],
+      [
+        {
+          "en": "Die Orchidee stand am Fenster und war wirklich schön.",
+          "zh": "兰花摆在窗边，确实很漂亮。"
+        },
+        {
+          "en": "Lea goss sie jeden Morgen, aber das Wasser floss immer auf den Boden.",
+          "zh": "莱娅每天早上都给它浇水，可水总是流到地上。"
+        },
+        {
+          "en": "Am sechsten Tag hob sie den Topf auf den Tisch.",
+          "zh": "第六天，她把花盆搬到了桌上。"
+        },
+        {
+          "en": "Er wog fast nichts.",
+          "zh": "花盆轻得几乎没有分量。"
+        },
+        {
+          "en": "Da roch Lea an einer Blüte und wurde rot.",
+          "zh": "莱娅闻了闻一朵花，脸一下子红了。"
+        },
+        {
+          "en": "Die Orchidee war aus Plastik.",
+          "zh": "这盆兰花是塑料的。"
+        }
+      ],
+      [
+        {
+          "en": "Am Montag kam die Chefin zurück.",
+          "zh": "星期一，老板回来了。"
+        },
+        {
+          "en": "\"Die Orchidee sieht ja toll aus! Was haben Sie getan?\"",
+          "zh": "“兰花看着可真精神！您是怎么弄的？”"
+        },
+        {
+          "en": "Lea wollte nicht lügen und erzählte alles.",
+          "zh": "莱娅不想撒谎，把事情都说了。"
+        },
+        {
+          "en": "Die Chefin lachte laut.",
+          "zh": "老板哈哈大笑。"
+        },
+        {
+          "en": "\"Mein Mann gießt sie seit drei Jahren.",
+          "zh": "“我丈夫给它浇了三年水了。"
+        },
+        {
+          "en": "Er weiß es bis heute nicht!\"",
+          "zh": "他到今天都还不知道呢！”"
+        }
+      ]
+    ],
+    "forms": {
+      "sollte": "sollen sollte gesollt",
+      "gießen": "gießen goss gegossen",
+      "flog": "fliegen flog geflogen",
+      "brachte": "bringen brachte gebracht",
+      "stand": "stehen stand gestanden",
+      "floss": "fließen floss geflossen",
+      "hob": "heben hob gehoben",
+      "wog": "wiegen wog gewogen",
+      "roch": "riechen roch gerochen",
+      "getan": "tun tat getan",
+      "wollte": "wollen wollte gewollt",
+      "lügen": "lügen log gelogen",
+      "weiß": "wissen wusste gewusst"
+    }
+  }
+]

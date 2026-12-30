@@ -1,0 +1,529 @@
+[
+  {
+    "id": "de-doctor-die-dicke-geldboerse",
+    "language": "de",
+    "dict": "german-doctor",
+    "from": "der Hausarzt",
+    "to": "nachlassen",
+    "title": "Die dicke Geldbörse",
+    "titleZh": "厚厚的钱包",
+    "words": {
+      "wehtun": "疼，使人疼（可分；+D）",
+      "das Kreuz": "腰，后腰（口语）；十字，叉号（复数 -e）",
+      "dumpf": "（疼痛）隐隐的，钝的；（声音）低沉的",
+      "stechend": "刺痛的，像针扎一样的",
+      "ausstrahlen": "（疼痛）扩散，放射；播出（可分）",
+      "die Hüfte": "髋部，胯（复数 -n）",
+      "der Oberschenkel": "大腿（复数同形）",
+      "die Praxis": "（医生开的）诊所；实践（复数 -is 变 -en）",
+      "der Hausarzt": "家庭医生（平时有不舒服先找的固定全科医生；复数 -e，元音变音；女性 -in，元音变音）",
+      "die Versichertenkarte": "医保卡（看病时在前台刷；复数 -n）",
+      "das Quartal": "季度（法定医保的人每个季度要在诊所刷一次卡；复数 -e）",
+      "der Anamnesebogen": "病史登记表（第一次去诊所时填；复数同形或只有元音变音）",
+      "die Vorerkrankung": "既往病史，以前得过的或已有的病（复数 -en）",
+      "die Wartezeit": "等候的时间（复数 -en）",
+      "das Wartezimmer": "候诊室（复数同形）",
+      "drankommen": "轮到（可分；完成时用 sein；口语）",
+      "das Behandlungszimmer": "诊室（医生给人看病的房间；复数同形）",
+      "die Beschwerden": "（身体的）不舒服，病痛；投诉（复数形式）",
+      "die Bandscheibe": "椎间盘（复数 -n）",
+      "der Facharzt": "专科医生（复数 -e，元音变音；女性 -in，元音变音）",
+      "die Wirbelsäule": "脊柱（复数 -n）",
+      "nachlassen": "减轻，减弱（可分；现在时 a 变 ä）",
+      "die Überweisung": "（看专科用的）转诊单；转账，汇款（复数 -en）",
+      "der Orthopäde": "骨科医生（看腰背、关节等；第二、三、四格加 -n；复数 -n；女性 -in，去掉词尾 e）"
+    },
+    "text": [
+      [
+        {
+          "en": "Seit drei Wochen tut Bo das Kreuz weh.",
+          "zh": "小波腰疼已经三个星期了。"
+        },
+        {
+          "en": "Zuerst war der Schmerz nur dumpf, jetzt ist er stechend.",
+          "zh": "一开始只是隐隐地疼，现在像针扎一样。"
+        },
+        {
+          "en": "Beim Sitzen strahlt er über die Hüfte bis in den Oberschenkel aus.",
+          "zh": "坐着的时候，疼痛会从胯部一直传到大腿。"
+        },
+        {
+          "en": "Also geht Bo in die Praxis seines Hausarztes.",
+          "zh": "于是小波去了家庭医生的诊所。"
+        }
+      ],
+      [
+        {
+          "en": "Am Empfang zeigt er seine Versichertenkarte, denn ein neues Quartal hat begonnen.",
+          "zh": "他在前台出示医保卡，因为新的季度开始了。"
+        },
+        {
+          "en": "Im Anamnesebogen schreibt er bei Vorerkrankungen: keine.",
+          "zh": "在病史登记表的“既往病史”一栏，他写了“无”。"
+        },
+        {
+          "en": "Die Wartezeit ist lang und das Wartezimmer voll.",
+          "zh": "等的时间很长，候诊室里坐满了人。"
+        },
+        {
+          "en": "Endlich kommt er dran und erzählt im Behandlungszimmer von seinen Beschwerden.",
+          "zh": "终于轮到他了，他在诊室里讲了自己哪里不舒服。"
+        }
+      ],
+      [
+        {
+          "en": "\"Ist es die Bandscheibe? Brauche ich einen Facharzt?\", fragt er ängstlich.",
+          "zh": "“是椎间盘的问题吗？我要看专科医生吗？”他担心地问。"
+        },
+        {
+          "en": "Der Arzt untersucht die Wirbelsäule und findet nichts Schlimmes.",
+          "zh": "医生检查了脊柱，没发现什么严重的问题。"
+        },
+        {
+          "en": "Dann sieht er Bos dicke Geldbörse in der hinteren Hosentasche.",
+          "zh": "这时他看见小波裤子后兜里厚厚的钱包。"
+        },
+        {
+          "en": "\"Sitzen Sie im Büro etwa den ganzen Tag darauf?\"",
+          "zh": "“您在办公室里不会整天坐在这上面吧？”"
+        }
+      ],
+      [
+        {
+          "en": "\"Nehmen Sie sie heraus, und bewegen Sie sich mehr\", rät der Arzt.",
+          "zh": "“把它拿出来，再多活动活动。”医生建议。"
+        },
+        {
+          "en": "\"Wenn die Schmerzen nicht nachlassen, bekommen Sie eine Überweisung zum Orthopäden.\"",
+          "zh": "“要是疼痛没有减轻，我就给您开转诊单去看骨科。”"
+        },
+        {
+          "en": "Zwei Wochen später sitzt Bo wieder bequem, und vierzig alte Kassenzettel liegen im Müll.",
+          "zh": "两周后，小波又能舒舒服服地坐着了，四十张旧小票进了垃圾桶。"
+        }
+      ]
+    ],
+    "forms": {
+      "tut": "wehtun",
+      "kreuz": "das Kreuz",
+      "weh": "wehtun",
+      "dumpf": "dumpf",
+      "stechend": "stechend",
+      "strahlt": "ausstrahlen",
+      "hüfte": "die Hüfte",
+      "oberschenkel": "der Oberschenkel",
+      "praxis": "die Praxis",
+      "hausarztes": "der Hausarzt",
+      "versichertenkarte": "die Versichertenkarte",
+      "quartal": "das Quartal",
+      "anamnesebogen": "der Anamnesebogen",
+      "vorerkrankungen": "die Vorerkrankung",
+      "wartezeit": "die Wartezeit",
+      "wartezimmer": "das Wartezimmer",
+      "kommt": "drankommen",
+      "dran": "drankommen",
+      "behandlungszimmer": "das Behandlungszimmer",
+      "beschwerden": "die Beschwerden",
+      "bandscheibe": "die Bandscheibe",
+      "facharzt": "der Facharzt",
+      "wirbelsäule": "die Wirbelsäule",
+      "nachlassen": "nachlassen",
+      "überweisung": "die Überweisung",
+      "orthopäden": "der Orthopäde"
+    }
+  },
+  {
+    "id": "de-doctor-krank-im-april",
+    "language": "de",
+    "dict": "german-doctor",
+    "from": "die Wade",
+    "to": "das Asthma",
+    "title": "Krank im April",
+    "titleZh": "四月里的病",
+    "words": {
+      "niesen": "打喷嚏",
+      "der Schnupfen": "伤风，流鼻涕（一般不用复数）",
+      "jucken": "发痒，使人痒",
+      "die Erkältung": "感冒，着凉（复数 -en）",
+      "die Grippe": "流感（复数 -n）",
+      "ansteckend": "传染的，会传染的",
+      "schlapp": "没力气的，浑身发软的",
+      "die Kopfschmerzen": "头疼（只用复数）",
+      "das Fieberthermometer": "体温计（复数同形）",
+      "der Schüttelfrost": "寒战，冷得发抖（发高烧时常见；无复数）",
+      "die Gliederschmerzen": "四肢酸痛（感冒发烧时常见；只用复数）",
+      "die Bronchitis": "支气管炎（复数 -is 变 -iden）",
+      "das Asthma": "哮喘（无复数）",
+      "die Lungenentzündung": "肺炎（复数 -en）",
+      "das Herzrasen": "心跳过快，心慌（无复数）",
+      "schwindlig": "（感到）头晕的（+D）",
+      "die Rötung": "（皮肤）发红（复数 -en）",
+      "geschwollen": "肿的，肿起来的",
+      "die Halsschmerzen": "嗓子疼（只用复数）",
+      "der Husten": "咳嗽（一般不用复数）",
+      "der Infekt": "感染（常指感冒一类的小病；复数 -e）",
+      "der Heuschnupfen": "花粉过敏，花粉症（一般不用复数）",
+      "die Allergie": "过敏（gegen +A；复数 -n）",
+      "anstecken": "（sich）被传染；传染给别人（可分）"
+    },
+    "text": [
+      [
+        {
+          "en": "Im April muss Chen plötzlich ständig niesen.",
+          "zh": "四月里，小陈突然不停地打喷嚏。"
+        },
+        {
+          "en": "Er hat Schnupfen, und seine Augen jucken.",
+          "zh": "他流鼻涕，眼睛还痒。"
+        },
+        {
+          "en": "\"Das ist eine Erkältung oder die Grippe\", sagt er zu seiner Kollegin Anna.",
+          "zh": "“这是感冒，要不就是流感。”他对同事安娜说。"
+        },
+        {
+          "en": "\"Bleib weg, ich bin bestimmt ansteckend!\"",
+          "zh": "“别过来，我肯定会传染！”"
+        },
+        {
+          "en": "Anna hat Mitleid und stellt ihm frische Birkenzweige auf den Schreibtisch.",
+          "zh": "安娜心疼他，在他办公桌上摆了新鲜的桦树枝。"
+        }
+      ],
+      [
+        {
+          "en": "Am nächsten Tag ist Chen schlapp und hat Kopfschmerzen.",
+          "zh": "第二天，小陈浑身没劲，还头疼。"
+        },
+        {
+          "en": "Doch das Fieberthermometer zeigt kein Fieber, und Schüttelfrost und Gliederschmerzen hat er auch nicht.",
+          "zh": "可是体温计显示不发烧，他也没有打寒战、四肢酸痛。"
+        },
+        {
+          "en": "Nachts liest er im Internet über Bronchitis, Asthma und Lungenentzündung.",
+          "zh": "夜里，他在网上看支气管炎、哮喘和肺炎的资料。"
+        },
+        {
+          "en": "Vor Angst bekommt er Herzrasen, und ihm wird schwindlig.",
+          "zh": "他吓得心跳加速，头也晕了。"
+        }
+      ],
+      [
+        {
+          "en": "Am Freitag sieht eine Ärztin die Rötung und die geschwollenen Augen.",
+          "zh": "星期五，医生看到他的眼睛又红又肿。"
+        },
+        {
+          "en": "\"Haben Sie auch Halsschmerzen oder Husten?\", fragt sie, und Chen schüttelt den Kopf.",
+          "zh": "“您嗓子疼或者咳嗽吗？”她问，小陈摇摇头。"
+        },
+        {
+          "en": "\"Dann ist es wohl kein Infekt, sondern Heuschnupfen.\"",
+          "zh": "“那多半不是感染，而是花粉过敏。”"
+        },
+        {
+          "en": "Ein Test zeigt später: Chen hat eine Allergie gegen Birken.",
+          "zh": "后来的检查显示：小陈对桦树过敏。"
+        }
+      ],
+      [
+        {
+          "en": "\"Dann habe ich ja niemanden angesteckt\", sagt er am Montag erleichtert im Büro.",
+          "zh": "“那我就没有传染给任何人。”星期一他在办公室松了口气说。"
+        },
+        {
+          "en": "Anna trägt die Zweige hinaus und schenkt ihm einen Kaktus.",
+          "zh": "安娜把树枝拿了出去，送给他一盆仙人掌。"
+        }
+      ]
+    ],
+    "forms": {
+      "niesen": "niesen",
+      "schnupfen": "der Schnupfen",
+      "jucken": "jucken",
+      "erkältung": "die Erkältung",
+      "grippe": "die Grippe",
+      "ansteckend": "ansteckend",
+      "schlapp": "schlapp",
+      "kopfschmerzen": "die Kopfschmerzen",
+      "fieberthermometer": "das Fieberthermometer",
+      "schüttelfrost": "der Schüttelfrost",
+      "gliederschmerzen": "die Gliederschmerzen",
+      "bronchitis": "die Bronchitis",
+      "asthma": "das Asthma",
+      "lungenentzündung": "die Lungenentzündung",
+      "herzrasen": "das Herzrasen",
+      "schwindlig": "schwindlig",
+      "rötung": "die Rötung",
+      "geschwollenen": "geschwollen",
+      "halsschmerzen": "die Halsschmerzen",
+      "husten": "der Husten",
+      "infekt": "der Infekt",
+      "heuschnupfen": "der Heuschnupfen",
+      "allergie": "die Allergie",
+      "angesteckt": "anstecken"
+    }
+  },
+  {
+    "id": "de-doctor-angst-vor-dem-bohrer",
+    "language": "de",
+    "dict": "german-doctor",
+    "from": "abhören",
+    "to": "ausspülen",
+    "title": "Angst vor dem Bohrer",
+    "titleZh": "害怕牙钻",
+    "words": {
+      "die Zahnreinigung": "洗牙（多要自费；复数 -en）",
+      "die Zahnschmerzen": "牙疼（只用复数）",
+      "der Backenzahn": "大牙，臼齿（复数 -e，元音变音）",
+      "das Implantat": "种植牙，植入物（复数 -e）",
+      "die Krone": "牙冠，牙套；王冠（复数 -n）",
+      "die Spritze": "针，注射；注射器（复数 -n）",
+      "das Bonusheft": "（记录每年牙科检查的）奖励手册（按时检查，装假牙时能多报销；复数 -e）",
+      "bohren": "钻，钻孔",
+      "der Eingriff": "（较小的）手术；干预（复数 -e）",
+      "die Narkose": "全身麻醉（复数 -n）",
+      "röntgen": "拍 X 光片",
+      "der Befund": "检查结果，检查报告（复数 -e）",
+      "die Karies": "蛀牙，龋齿（无复数）",
+      "die Parodontitis": "牙周炎（复数 -is 变 -iden）",
+      "die Füllung": "（补牙的）填充物；馅（复数 -en）",
+      "der Weisheitszahn": "智齿（复数 -e，元音变音）",
+      "die Wurzelbehandlung": "根管治疗（复数 -en）",
+      "der Heil- und Kostenplan": "（做牙冠等之前牙医开的）治疗和费用方案",
+      "die Diagnose": "诊断（复数 -n）",
+      "knirschen": "磨（牙）；嘎吱作响",
+      "die Betäubung": "麻醉（多指局部；复数 -en）",
+      "der Zahnstein": "牙结石（无复数）",
+      "ausspülen": "漱（口）；冲洗干净（可分）",
+      "die Zahnseide": "牙线（一般不用复数）"
+    },
+    "text": [
+      [
+        {
+          "en": "Vor einem Monat hat Ling einen Termin zur Zahnreinigung gemacht.",
+          "zh": "一个月前，小玲约了洗牙。"
+        },
+        {
+          "en": "Seit zwei Wochen hat sie morgens Zahnschmerzen, meist an einem Backenzahn.",
+          "zh": "这两个星期她早上总是牙疼，多半疼在一颗大牙上。"
+        },
+        {
+          "en": "Nachts träumt sie von Implantaten, einer goldenen Krone und einer riesigen Spritze.",
+          "zh": "夜里她梦见种植牙、金牙冠和一支巨大的针。"
+        }
+      ],
+      [
+        {
+          "en": "Am Dienstag sitzt sie in der Praxis und sucht ihr Bonusheft.",
+          "zh": "星期二，她坐在诊所里找奖励手册。"
+        },
+        {
+          "en": "Da hört sie, wie nebenan jemand laut bohrt.",
+          "zh": "这时她听到隔壁有人在很响地钻东西。"
+        },
+        {
+          "en": "\"Gibt es für kleine Eingriffe eine Narkose?\", fragt sie leise.",
+          "zh": "“小手术能全身麻醉吗？”她小声问。"
+        },
+        {
+          "en": "Die Zahnärztin lächelt und lässt den Zahn röntgen.",
+          "zh": "牙医笑了笑，让人给那颗牙拍片子。"
+        }
+      ],
+      [
+        {
+          "en": "\"Der Befund ist gut: keine Karies, keine Parodontitis\", sagt sie.",
+          "zh": "“检查结果不错：没有蛀牙，也没有牙周炎。”她说。"
+        },
+        {
+          "en": "\"Auch Füllung und Weisheitszahn sind in Ordnung.\"",
+          "zh": "“补的牙和智齿也都没问题。”"
+        },
+        {
+          "en": "\"Also keine Wurzelbehandlung und kein Heil- und Kostenplan?\", fragt Ling.",
+          "zh": "“那就不用根管治疗，也不用开治疗和费用方案了？”小玲问。"
+        },
+        {
+          "en": "\"Nein, meine Diagnose: Sie knirschen nachts mit den Zähnen. Haben Sie Stress?\"",
+          "zh": "“不用，我的诊断是：您夜里磨牙。您最近压力大吗？”"
+        },
+        {
+          "en": "\"Ja\", sagt Ling, \"ich habe seit Wochen Angst vor diesem Termin!\"",
+          "zh": "“大，”小玲说，“我怕今天来看牙，都怕了好几个星期了！”"
+        }
+      ],
+      [
+        {
+          "en": "Die Zahnärztin entfernt ohne Betäubung etwas Zahnstein, und Ling spült den Mund aus.",
+          "zh": "牙医没打麻药，清掉了一点牙结石，小玲漱了漱口。"
+        },
+        {
+          "en": "Für die Nacht bekommt sie eine Schiene, für jeden Abend Zahnseide.",
+          "zh": "她会有一副夜里戴的牙垫，每天晚上还要用牙线。"
+        },
+        {
+          "en": "\"Und wer bohrt da?\" \"Der Handwerker, wir bekommen neue Regale.\"",
+          "zh": "“那是谁在钻啊？”“是工人，我们要装新架子。”"
+        }
+      ]
+    ],
+    "forms": {
+      "zahnreinigung": "die Zahnreinigung",
+      "zahnschmerzen": "die Zahnschmerzen",
+      "backenzahn": "der Backenzahn",
+      "implantaten": "das Implantat",
+      "krone": "die Krone",
+      "spritze": "die Spritze",
+      "bonusheft": "das Bonusheft",
+      "bohrt": "bohren",
+      "eingriffe": "der Eingriff",
+      "narkose": "die Narkose",
+      "röntgen": "röntgen",
+      "befund": "der Befund",
+      "karies": "die Karies",
+      "parodontitis": "die Parodontitis",
+      "füllung": "die Füllung",
+      "weisheitszahn": "der Weisheitszahn",
+      "wurzelbehandlung": "die Wurzelbehandlung",
+      "heil": "der Heil- und Kostenplan",
+      "kostenplan": "der Heil- und Kostenplan",
+      "diagnose": "die Diagnose",
+      "knirschen": "knirschen",
+      "betäubung": "die Betäubung",
+      "zahnstein": "der Zahnstein",
+      "spült": "ausspülen",
+      "zahnseide": "die Zahnseide"
+    }
+  },
+  {
+    "id": "de-doctor-erst-der-baer",
+    "language": "de",
+    "dict": "german-doctor",
+    "from": "der Bereitschaftsdienst",
+    "to": "die Zuzahlung",
+    "title": "Erst der Bär",
+    "titleZh": "先给小熊吃",
+    "words": {
+      "der Bereitschaftsdienst": "（夜里和周末诊所关门时的）值班医疗服务；值班（复数 -e）",
+      "der Scharlach": "猩红热（无复数）",
+      "verschreiben": "开（药）；（sich）写错",
+      "das Antibiotikum": "抗生素（复数 -um 变 -a）",
+      "der Notdienst": "（药店、医生等夜间和周末的）值班服务（复数 -e）",
+      "das E-Rezept": "电子处方（刷医保卡就能在药店取药；复数 -e）",
+      "vorrätig": "有现货的",
+      "das Generikum": "仿制药（成分相同、常更便宜；复数 -um 变 -a）",
+      "der Wirkstoff": "（药的）有效成分（复数 -e）",
+      "allergisch": "过敏的（gegen +A）",
+      "vertragen": "（身体）受得了，适应（药、食物）；（sich）和睦相处（现在时 a 变 ä）",
+      "die Dosierung": "剂量，用量（复数 -en）",
+      "die Einnahme": "服用；收入（复数 -n）",
+      "die Nebenwirkung": "副作用（复数 -en）",
+      "absetzen": "停（药）；放下；让（某人）下车（可分）",
+      "der Beipackzettel": "药品说明书（复数同形）",
+      "die Zuzahlung": "（买药、住院时病人）自己付的部分（复数 -en）",
+      "das Zäpfchen": "栓剂（塞进肛门的药，孩子常用；复数同形）",
+      "das Verfallsdatum": "有效期，失效日期（复数 -um 变 -en）",
+      "rezeptfrei": "不用处方就能买的",
+      "der Fiebersaft": "退烧糖浆（儿童用；复数 -e，元音变音）",
+      "das Pflaster": "创可贴；（铺石头的）路面（复数同形）",
+      "die Krankenkasse": "医保公司，（法定）医疗保险机构（复数 -n）",
+      "das Kinderkrankengeld": "（在家照顾生病孩子时医保发的）津贴（复数 -er）"
+    },
+    "text": [
+      [
+        {
+          "en": "Am Sonntagabend hat die kleine Mia Fieber und einen roten Hals.",
+          "zh": "星期天晚上，小米娅发烧，嗓子也红了。"
+        },
+        {
+          "en": "Der Arzt vom Bereitschaftsdienst stellt Scharlach fest und verschreibt ein Antibiotikum.",
+          "zh": "值班医生诊断是猩红热，开了抗生素。"
+        },
+        {
+          "en": "Ihr Vater Jun fährt zu einer Apotheke mit Notdienst.",
+          "zh": "爸爸小军开车去一家值班药店。"
+        }
+      ],
+      [
+        {
+          "en": "Die Apothekerin liest das E-Rezept: \"Dieser Saft ist leider nicht vorrätig.\"",
+          "zh": "药剂师看了电子处方：“很遗憾，这种药水没有现货。”"
+        },
+        {
+          "en": "\"Ich habe aber ein Generikum mit demselben Wirkstoff.\"",
+          "zh": "“不过我有一种仿制药，有效成分是一样的。”"
+        },
+        {
+          "en": "Mia ist gegen nichts allergisch und verträgt Medikamente gut, sagt Jun.",
+          "zh": "小军说，米娅对什么都不过敏，吃药也没有不良反应。"
+        },
+        {
+          "en": "Die Apothekerin erklärt ihm Dosierung, Einnahme und Nebenwirkungen.",
+          "zh": "药剂师给他讲了用量、服用方法和副作用。"
+        },
+        {
+          "en": "\"Setzen Sie das Mittel nicht zu früh ab, und lesen Sie den Beipackzettel.\"",
+          "zh": "“药不要停得太早，说明书也请您看一下。”"
+        },
+        {
+          "en": "Eine Zuzahlung ist für Kinder nicht nötig.",
+          "zh": "孩子的药不用自付费用。"
+        },
+        {
+          "en": "Bei den Zäpfchen zu Hause ist das Verfallsdatum vorbei, also kauft er rezeptfreien Fiebersaft.",
+          "zh": "家里的退烧栓过期了，所以他又买了不用处方的退烧糖浆。"
+        }
+      ],
+      [
+        {
+          "en": "Doch zu Hause ruft Mia: \"Erst der Bär!\"",
+          "zh": "可是回到家，米娅喊道：“先给小熊吃！”"
+        },
+        {
+          "en": "Jun gibt dem Bären einen leeren Löffel und klebt ihm ein Pflaster auf den Bauch.",
+          "zh": "小军拿空勺子喂了小熊，又在它肚子上贴了一张创可贴。"
+        },
+        {
+          "en": "Da schluckt auch Mia ihre Medizin.",
+          "zh": "这下米娅也把药咽了下去。"
+        }
+      ],
+      [
+        {
+          "en": "Am Montag bleibt Jun bei ihr und fragt die Krankenkasse nach dem Kinderkrankengeld.",
+          "zh": "星期一，小军在家陪她，还向医保公司打听照顾病孩的津贴。"
+        },
+        {
+          "en": "\"Und was bekommt der Bär?\", will Mia wissen.",
+          "zh": "“那小熊能拿到什么呢？”米娅想知道。"
+        }
+      ]
+    ],
+    "forms": {
+      "bereitschaftsdienst": "der Bereitschaftsdienst",
+      "scharlach": "der Scharlach",
+      "verschreibt": "verschreiben",
+      "antibiotikum": "das Antibiotikum",
+      "notdienst": "der Notdienst",
+      "e-rezept": "das E-Rezept",
+      "vorrätig": "vorrätig",
+      "generikum": "das Generikum",
+      "wirkstoff": "der Wirkstoff",
+      "allergisch": "allergisch",
+      "verträgt": "vertragen",
+      "dosierung": "die Dosierung",
+      "einnahme": "die Einnahme",
+      "nebenwirkungen": "die Nebenwirkung",
+      "setzen": "absetzen",
+      "beipackzettel": "der Beipackzettel",
+      "zuzahlung": "die Zuzahlung",
+      "zäpfchen": "das Zäpfchen",
+      "verfallsdatum": "das Verfallsdatum",
+      "rezeptfreien": "rezeptfrei",
+      "fiebersaft": "der Fiebersaft",
+      "pflaster": "das Pflaster",
+      "krankenkasse": "die Krankenkasse",
+      "kinderkrankengeld": "das Kinderkrankengeld"
+    }
+  }
+]
