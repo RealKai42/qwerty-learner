@@ -1349,6 +1349,14 @@
       ],
       "k": "use",
       "m": "指隐藏底层细节、只暴露必要接口。"
+    },
+    {
+      "for": [
+        "n. 抽象（去掉不必要的细节）"
+      ],
+      "en": "Abstraction leaves out details we do not need.",
+      "zh": "抽象会略去不需要的细节。",
+      "none": "沿用默认的不合适"
     }
   ],
   "abuse": [
@@ -3861,6 +3869,14 @@
       ],
       "k": "diff",
       "m": "advertising 不可数；单个广告用 an ad。"
+    },
+    {
+      "for": [
+        "n. 广告（业）"
+      ],
+      "en": "They spend a lot on advertising.",
+      "zh": "他们在广告上花很多钱。",
+      "none": "沿用默认的不合适"
     }
   ],
   "advisory": [
@@ -7250,6 +7266,14 @@
       "en": "Find the argument of the complex number.",
       "zh": "求这个复数的辐角。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 实参（调用时传入的值）"
+      ],
+      "en": "Pass the name as an argument.",
+      "zh": "把名字作为实参传进去。",
+      "none": "沿用默认的不合适"
     }
   ],
   "arm": [
@@ -7625,6 +7649,14 @@
           "太阳能电池阵列"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 数组"
+      ],
+      "en": "The array holds thirty names.",
+      "zh": "这个数组存放三十个名字。",
+      "none": "沿用默认的不合适"
     }
   ],
   "arrest": [
@@ -8321,6 +8353,14 @@
           "完成任务"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 赋值"
+      ],
+      "en": "The assignment gives x the value 10.",
+      "zh": "这条赋值语句把 10 赋给 x。",
+      "none": "沿用默认的不合适"
     }
   ],
   "associate": [
@@ -9248,6 +9288,14 @@
       ],
       "k": "spell",
       "m": "名词重音在首音节，动词在第二音节。"
+    },
+    {
+      "for": [
+        "n. 属性"
+      ],
+      "en": "Colour is an attribute of the car.",
+      "zh": "颜色是这辆车的一个属性。",
+      "none": "沿用默认的不合适"
     }
   ],
   "attribution": [
@@ -9430,6 +9478,14 @@
       ],
       "k": "diff",
       "m": "authn 认身份；authz 授权限"
+    },
+    {
+      "for": [
+        "n. 身份验证"
+      ],
+      "en": "The app asks for two kinds of authentication.",
+      "zh": "这个应用要求两种身份验证。",
+      "none": "沿用默认的不合适"
     }
   ],
   "author": [
@@ -12559,6 +12615,14 @@
           "三位数方位角"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 方位角"
+      ],
+      "en": "Walk on a bearing of 90 degrees.",
+      "zh": "沿 90 度方位角行走。",
+      "none": "沿用默认的不合适"
     }
   ],
   "beat": [
@@ -14080,6 +14144,14 @@
       ],
       "k": "split",
       "m": "bio（生命）+ metr（测量）+ -ics。"
+    },
+    {
+      "for": [
+        "n. 生物识别技术"
+      ],
+      "en": "Biometrics can read your face or finger.",
+      "zh": "生物识别技术能识别你的脸或手指。",
+      "none": "沿用默认的不合适"
     }
   ],
   "bit": [
@@ -14140,6 +14212,14 @@
           "把某一位置1"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 比特，位（一个 0 或 1）"
+      ],
+      "en": "A bit is either 0 or 1.",
+      "zh": "一个比特不是 0 就是 1。",
+      "none": "沿用默认的不合适"
     }
   ],
   "bite": [
@@ -16098,6 +16178,14 @@
       ],
       "en": "House prices rose during the boom.",
       "zh": "经济繁荣时期房价上涨。",
+      "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. （经济）繁荣"
+      ],
+      "en": "Shops hire more people in a boom.",
+      "zh": "经济繁荣时，商店会多招人。",
       "none": "沿用默认的不合适"
     }
   ],
@@ -18659,6 +18747,14 @@
       ],
       "k": "use",
       "m": "口语作动词表示“烦扰”。"
+    },
+    {
+      "for": [
+        "n. 程序错误，漏洞"
+      ],
+      "en": "There is a bug in the new version.",
+      "zh": "新版本里有一个程序错误。",
+      "none": "沿用默认的不合适"
     }
   ],
   "build": [
@@ -19500,6 +19596,14 @@
       ],
       "k": "diff",
       "m": "此义不可数；a business 指公司"
+    },
+    {
+      "for": [
+        "n. 企业；生意"
+      ],
+      "en": "She runs a small business.",
+      "zh": "她经营一家小企业。",
+      "none": "沿用默认的不合适"
     }
   ],
   "bust": [
@@ -21496,6 +21600,14 @@
       ],
       "en": "The capacity of the tank is 50 litres.",
       "zh": "这个水箱的容积是 50 升。",
+      "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 产能；容量"
+      ],
+      "en": "The factory is working at full capacity.",
+      "zh": "这家工厂正满负荷生产。",
       "none": "沿用默认的不合适"
     }
   ],
@@ -24550,6 +24662,14 @@
       ],
       "k": "diff",
       "m": "channel指频道或航道；canal指运河"
+    },
+    {
+      "for": [
+        "n. 河道；海峡"
+      ],
+      "en": "The river has cut a deep channel.",
+      "zh": "河水冲出了一条很深的河道。",
+      "none": "沿用默认的不合适"
     }
   ],
   "chant": [
@@ -24813,6 +24933,14 @@
       ],
       "k": "spell",
       "m": "ch 读 /k/，重音在第一音节。"
+    },
+    {
+      "for": [
+        "n. 字符"
+      ],
+      "en": "The password must have one special character.",
+      "zh": "密码必须包含一个特殊字符。",
+      "none": "沿用默认的不合适"
     }
   ],
   "charge": [
@@ -26924,6 +27052,14 @@
       ],
       "k": "use",
       "m": "指全班成员时，英式英语可接复数动词。"
+    },
+    {
+      "for": [
+        "n. 类"
+      ],
+      "en": "The class describes what every car has.",
+      "zh": "这个类描述了每辆车都有什么。",
+      "none": "沿用默认的不合适"
     }
   ],
   "classic": [
@@ -29390,6 +29526,14 @@
       ],
       "k": "split",
       "m": "col（共同）+later（边）：并列、附带的。"
+    },
+    {
+      "for": [
+        "n. 抵押品"
+      ],
+      "en": "The bank took the house as collateral.",
+      "zh": "银行把房子作为抵押品。",
+      "none": "沿用默认的不合适"
     }
   ],
   "collection": [
@@ -30108,6 +30252,14 @@
           "注释行"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 注释"
+      ],
+      "en": "Add a comment to explain the code.",
+      "zh": "加一条注释来说明代码。",
+      "none": "沿用默认的不合适"
     }
   ],
   "commercial": [
@@ -30249,6 +30401,14 @@
       ],
       "k": "spell",
       "m": "双写 m 和 s：com-mis-sion。"
+    },
+    {
+      "for": [
+        "n. 佣金，提成"
+      ],
+      "en": "He earns a commission on every car he sells.",
+      "zh": "他每卖一辆车都有提成。",
+      "none": "沿用默认的不合适"
     }
   ],
   "commit": [
@@ -33718,6 +33878,14 @@
       ],
       "k": "split",
       "m": "con（加强）+stant（站立）→恒定的。"
+    },
+    {
+      "for": [
+        "n. （程序中的）常量"
+      ],
+      "en": "Store the tax rate as a constant.",
+      "zh": "把税率存为常量。",
+      "none": "沿用默认的不合适"
     }
   ],
   "constituent": [
@@ -35695,6 +35863,15 @@
       ],
       "k": "diff",
       "m": "core指处理器内的运算单元，kernel指系统内核。"
+    },
+    {
+      "for": [
+        "n. （处理器的）核心"
+      ],
+      "en": "This processor has eight cores.",
+      "zh": "这款处理器有八个核心。",
+      "form": "cores",
+      "none": "沿用默认的不合适"
     }
   ],
   "corner": [
@@ -40965,6 +41142,14 @@
       ],
       "k": "spell",
       "m": "名词 declaration，中间多一个 a。"
+    },
+    {
+      "for": [
+        "v. 声明（变量等）"
+      ],
+      "en": "Declare the variable before you use it.",
+      "zh": "使用变量之前先声明。",
+      "none": "沿用默认的不合适"
     }
   ],
   "declared": [
@@ -43181,6 +43366,14 @@
       ],
       "k": "use",
       "m": "法律上指庭外或庭上的宣誓证词。"
+    },
+    {
+      "for": [
+        "n. 沉积，堆积"
+      ],
+      "en": "Deposition happens when the water slows down.",
+      "zh": "水流变慢时就会发生沉积。",
+      "none": "沿用默认的不合适"
     }
   ],
   "depression": [
@@ -45529,6 +45722,14 @@
       "en": "The capacitor will discharge through the resistor.",
       "zh": "电容器会通过电阻器放电。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 流量（河水每秒流过的体积）"
+      ],
+      "en": "The discharge of the river rises after rain.",
+      "zh": "雨后河水流量上升。",
+      "none": "沿用默认的不合适"
     }
   ],
   "discipline": [
@@ -46160,6 +46361,14 @@
       ],
       "k": "diff",
       "m": "常见义是“解雇”，此处指“置之不理”。"
+    },
+    {
+      "for": [
+        "n. 解雇，开除"
+      ],
+      "en": "Stealing can lead to dismissal.",
+      "zh": "偷窃可能导致被开除。",
+      "none": "沿用默认的不合适"
     }
   ],
   "disorder": [
@@ -54494,6 +54703,14 @@
           "破例"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 异常"
+      ],
+      "en": "The program catches the exception and carries on.",
+      "zh": "程序捕获异常后继续运行。",
+      "none": "沿用默认的不合适"
     }
   ],
   "exceptional": [
@@ -59752,6 +59969,14 @@
       ],
       "k": "diff",
       "m": "常义“去取来”；接价钱时指“售得”。"
+    },
+    {
+      "for": [
+        "n. 风区长度（风吹过海面的距离）"
+      ],
+      "en": "A long fetch makes big waves.",
+      "zh": "风区越长，浪越大。",
+      "none": "沿用默认的不合适"
     }
   ],
   "few": [
@@ -59986,6 +60211,14 @@
       ],
       "k": "spell",
       "m": "ie 顺序别写反：field"
+    },
+    {
+      "for": [
+        "n. 字段（表中的一列）"
+      ],
+      "en": "The field stores the date of birth.",
+      "zh": "这个字段存放出生日期。",
+      "none": "沿用默认的不合适"
     }
   ],
   "fiery": [
@@ -60910,6 +61143,14 @@
       ],
       "k": "use",
       "m": "作动词时直接接被资助的对象"
+    },
+    {
+      "for": [
+        "n. 资金；财务"
+      ],
+      "en": "The firm needs finance to grow.",
+      "zh": "这家公司需要资金来发展。",
+      "none": "沿用默认的不合适"
     }
   ],
   "find": [
@@ -63402,6 +63643,14 @@
       ],
       "k": "use",
       "m": "in focus 清晰，out of focus 模糊。"
+    },
+    {
+      "for": [
+        "n. 震源"
+      ],
+      "en": "The focus was 10 kilometres below the ground.",
+      "zh": "震源在地下 10 千米处。",
+      "none": "沿用默认的不合适"
     }
   ],
   "foil": [
@@ -66415,6 +66664,14 @@
           "反函数"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 函数（返回值的子程序）"
+      ],
+      "en": "The function returns the larger number.",
+      "zh": "这个函数返回较大的数。",
+      "none": "沿用默认的不合适"
     }
   ],
   "funded": [
@@ -78097,6 +78354,14 @@
       ],
       "k": "spell",
       "m": "名词重音在前，动词重音在后"
+    },
+    {
+      "for": [
+        "n. 进口；进口商品"
+      ],
+      "en": "Oil is their biggest import.",
+      "zh": "石油是他们最大的进口商品。",
+      "none": "沿用默认的不合适"
     }
   ],
   "imported": [
@@ -79070,6 +79335,14 @@
       ],
       "k": "use",
       "m": "复数是 indices，美式多说 exponent"
+    },
+    {
+      "for": [
+        "n. 下标，索引"
+      ],
+      "en": "The index of the first item is 0.",
+      "zh": "第一项的下标是 0。",
+      "none": "沿用默认的不合适"
     }
   ],
   "indexing": [
@@ -79575,6 +79848,14 @@
       ],
       "en": "Mendel studied inheritance in peas.",
       "zh": "孟德尔研究了豌豆的遗传。",
+      "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 继承"
+      ],
+      "en": "Through inheritance, a dog gets the methods of an animal.",
+      "zh": "通过继承，“狗”得到了“动物”的方法。",
       "none": "沿用默认的不合适"
     }
   ],
@@ -80861,6 +81142,14 @@
           "同声传译员"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 解释器（逐行翻译执行）"
+      ],
+      "en": "The interpreter stops at the first error.",
+      "zh": "解释器遇到第一个错误就停下。",
+      "none": "沿用默认的不合适"
     }
   ],
   "interrupt": [
@@ -80910,6 +81199,14 @@
           "中断请求"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 中断（信号）"
+      ],
+      "en": "Pressing a key sends an interrupt.",
+      "zh": "按下一个键会发出中断信号。",
+      "none": "沿用默认的不合适"
     }
   ],
   "interval": [
@@ -85640,6 +85937,14 @@
       ],
       "k": "split",
       "m": "lat(隐藏)+ency，即潜伏状态。"
+    },
+    {
+      "for": [
+        "n. 延迟"
+      ],
+      "en": "High latency ruins online games.",
+      "zh": "延迟太高会毁掉网络游戏。",
+      "none": "沿用默认的不合适"
     }
   ],
   "later": [
@@ -85820,6 +86125,14 @@
       ],
       "k": "diff",
       "m": "lava既指流动的熔岩，也指冷却成的岩石。"
+    },
+    {
+      "for": [
+        "n. 熔岩（流出地面的岩浆）"
+      ],
+      "en": "The lava moved slowly down the hill.",
+      "zh": "熔岩缓缓流下山坡。",
+      "none": "沿用默认的不合适"
     }
   ],
   "laxative": [
@@ -87774,6 +88087,14 @@
       ],
       "k": "use",
       "m": "会计中与 asset（资产）相对"
+    },
+    {
+      "for": [
+        "n. 负债"
+      ],
+      "en": "A loan is a liability.",
+      "zh": "贷款是负债。",
+      "none": "沿用默认的不合适"
     }
   ],
   "liable": [
@@ -91494,6 +91815,14 @@
       ],
       "k": "use",
       "m": "in the loop 知情。"
+    },
+    {
+      "for": [
+        "n. （程序中的）循环"
+      ],
+      "en": "The loop runs ten times.",
+      "zh": "这个循环执行十次。",
+      "none": "沿用默认的不合适"
     }
   ],
   "loophole": [
@@ -91789,6 +92118,14 @@
       ],
       "k": "diff",
       "m": "loss 是名词；lose 是动词，lost 是过去式"
+    },
+    {
+      "for": [
+        "n. 亏损"
+      ],
+      "en": "The airline made a loss last winter.",
+      "zh": "这家航空公司去年冬天出现亏损。",
+      "none": "沿用默认的不合适"
     }
   ],
   "lost": [
@@ -92846,6 +93183,14 @@
           "数量级"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 震级"
+      ],
+      "en": "The earthquake had a magnitude of 6.2.",
+      "zh": "这次地震的震级为 6.2 级。",
+      "none": "沿用默认的不合适"
     }
   ],
   "magpie": [
@@ -94735,6 +95080,14 @@
           "鱼市"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 市场（某类商品的买卖）"
+      ],
+      "en": "The market for electric cars is growing.",
+      "zh": "电动汽车市场在增长。",
+      "none": "沿用默认的不合适"
     }
   ],
   "marking": [
@@ -97106,6 +97459,14 @@
       ],
       "k": "diff",
       "m": "method属于类或对象，function可独立存在。"
+    },
+    {
+      "for": [
+        "n. 方法（类里的函数）"
+      ],
+      "en": "Call the method to start the car.",
+      "zh": "调用这个方法来发动汽车。",
+      "none": "沿用默认的不合适"
     }
   ],
   "mid-morning": [
@@ -98354,6 +98715,15 @@
       ],
       "k": "use",
       "m": "指减轻危害和影响，不等于彻底消除。"
+    },
+    {
+      "for": [
+        "n. 减缓（减少气候变化的成因）；减轻"
+      ],
+      "en": "Mitigation means cutting the gases we give off.",
+      "zh": "减缓就是减少我们排放的气体。",
+      "k": "diff",
+      "m": "mitigation 减少成因，adaptation 适应结果"
     }
   ],
   "mix": [
@@ -99711,6 +100081,14 @@
       ],
       "k": "split",
       "m": "mot(移动)+-ivation：推人行动的力量。"
+    },
+    {
+      "for": [
+        "n. 激励；积极性"
+      ],
+      "en": "Praise is good for motivation.",
+      "zh": "表扬有助于提高积极性。",
+      "none": "沿用默认的不合适"
     }
   ],
   "motor": [
@@ -103538,6 +103916,14 @@
       ],
       "k": "spell",
       "m": "名词重音在前，动词重音在后。"
+    },
+    {
+      "for": [
+        "n. 对象"
+      ],
+      "en": "Create an object from the class.",
+      "zh": "用这个类创建一个对象。",
+      "none": "沿用默认的不合适"
     }
   ],
   "objective": [
@@ -103634,6 +104020,14 @@
           "实现目标"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 目标"
+      ],
+      "en": "Our main objective is to double sales.",
+      "zh": "我们的主要目标是让销售额翻倍。",
+      "none": "沿用默认的不合适"
     }
   ],
   "oblige": [
@@ -105735,6 +106129,14 @@
       ],
       "k": "spell",
       "m": "词尾是 -or，不是 -er"
+    },
+    {
+      "for": [
+        "n. 运算符"
+      ],
+      "en": "The plus sign is an operator.",
+      "zh": "加号是一个运算符。",
+      "none": "沿用默认的不合适"
     }
   ],
   "opposite": [
@@ -107877,6 +108279,14 @@
           "溢出错误"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 溢出（结果超出可存的位数）"
+      ],
+      "en": "Adding the two numbers causes an overflow.",
+      "zh": "把这两个数相加会造成溢出。",
+      "none": "沿用默认的不合适"
     }
   ],
   "overhaul": [
@@ -112498,6 +112908,14 @@
       ],
       "k": "spell",
       "m": "拼写是peri-ph-eral，中间的er勿漏"
+    },
+    {
+      "for": [
+        "n. 外围设备，外设"
+      ],
+      "en": "Plug the peripheral into the USB port.",
+      "zh": "把外设插进 USB 接口。",
+      "none": "沿用默认的不合适"
     }
   ],
   "perish": [
@@ -116497,6 +116915,14 @@
           "鼠标指针"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 指针（存放内存地址）"
+      ],
+      "en": "The pointer holds the address of the next item.",
+      "zh": "指针存放下一项的地址。",
+      "none": "沿用默认的不合适"
     }
   ],
   "polarization": [
@@ -116711,6 +117137,14 @@
       ],
       "k": "split",
       "m": "poly（多）+morph（形态）+ism→多态。"
+    },
+    {
+      "for": [
+        "n. 多态"
+      ],
+      "en": "Polymorphism lets one method work in different ways.",
+      "zh": "多态让同一个方法有不同的表现。",
+      "none": "沿用默认的不合适"
     }
   ],
   "polyp": [
@@ -118644,6 +119078,14 @@
       ],
       "k": "diff",
       "m": "化学中指沉淀；气象中指降水。"
+    },
+    {
+      "for": [
+        "n. 降水（雨、雪等）"
+      ],
+      "en": "Most of the precipitation here falls as snow.",
+      "zh": "这里的降水大多是雪。",
+      "none": "沿用默认的不合适"
     }
   ],
   "precipitous": [
@@ -120743,6 +121185,14 @@
           "遵循程序"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 过程（不返回值的子程序）"
+      ],
+      "en": "The procedure prints the menu.",
+      "zh": "这个过程用来打印菜单。",
+      "none": "沿用默认的不合适"
     }
   ],
   "proceeding": [
@@ -121496,6 +121946,14 @@
           "建筑策划"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 编程"
+      ],
+      "en": "He learned programming at school.",
+      "zh": "他在学校学了编程。",
+      "none": "沿用默认的不合适"
     }
   ],
   "progressive": [
@@ -122724,6 +123182,14 @@
       ],
       "k": "use",
       "m": "外交上可指条约的附加议定书"
+    },
+    {
+      "for": [
+        "n. 协议"
+      ],
+      "en": "Both computers must use the same protocol.",
+      "zh": "两台计算机必须使用同一种协议。",
+      "none": "沿用默认的不合适"
     }
   ],
   "prove": [
@@ -124465,6 +124931,14 @@
           "入队"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 队列（先进先出）"
+      ],
+      "en": "The first job in the queue is printed first.",
+      "zh": "队列里的第一个任务最先打印。",
+      "none": "沿用默认的不合适"
     }
   ],
   "quibble": [
@@ -127945,6 +128419,14 @@
       ],
       "k": "spell",
       "m": "名词重音在前，动词重音在后。"
+    },
+    {
+      "for": [
+        "n. 记录（表中的一行）"
+      ],
+      "en": "Each record is about one customer.",
+      "zh": "每条记录对应一位顾客。",
+      "none": "沿用默认的不合适"
     }
   ],
   "recover": [
@@ -128373,6 +128855,14 @@
       ],
       "k": "use",
       "m": "工程上指备用部件，单个失效仍可运行"
+    },
+    {
+      "for": [
+        "n. 裁员（因岗位取消）"
+      ],
+      "en": "The machines led to redundancy for fifty workers.",
+      "zh": "这些机器导致五十名工人被裁。",
+      "none": "沿用默认的不合适"
     }
   ],
   "redundant": [
@@ -129976,6 +130466,19 @@
       ],
       "k": "spell",
       "m": "名词 relief，动词 relieve"
+    },
+    {
+      "for": [
+        "n. 地势，地形起伏"
+      ],
+      "en": "The relief of the area is mostly flat.",
+      "zh": "这一地区的地势大多平坦。",
+      "c": [
+        [
+          "a relief map",
+          "地形图"
+        ]
+      ]
     }
   ],
   "relieved": [
@@ -137267,6 +137770,14 @@
           "样本容量"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. （调查的）样本"
+      ],
+      "en": "We asked a sample of 200 shoppers.",
+      "zh": "我们询问了 200 名购物者作为样本。",
+      "none": "沿用默认的不合适"
     }
   ],
   "sanction": [
@@ -138049,6 +138560,19 @@
           "大规模地"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 比例尺；规模"
+      ],
+      "en": "The scale of this map is 1:50 000.",
+      "zh": "这幅地图的比例尺是五万分之一。",
+      "c": [
+        [
+          "a small-scale map",
+          "小比例尺地图"
+        ]
+      ]
     }
   ],
   "scan": [
@@ -138561,6 +139085,14 @@
       ],
       "k": "diff",
       "m": "授权中scope界定令牌能做什么，不是变量作用域"
+    },
+    {
+      "for": [
+        "n. 作用域"
+      ],
+      "en": "The scope of this variable is one function.",
+      "zh": "这个变量的作用域是一个函数。",
+      "none": "沿用默认的不合适"
     }
   ],
   "scorch": [
@@ -140533,6 +141065,14 @@
           "大量可供挑选的"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 选择（结构）"
+      ],
+      "en": "An IF statement is a form of selection.",
+      "zh": "IF 语句是一种选择结构。",
+      "none": "沿用默认的不合适"
     }
   ],
   "sell-off": [
@@ -141309,6 +141849,14 @@
           "等差数列"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 顺序（结构）"
+      ],
+      "en": "In a sequence, the steps run one after another.",
+      "zh": "在顺序结构中，步骤依次执行。",
+      "none": "沿用默认的不合适"
     }
   ],
   "sequential": [
@@ -142208,6 +142756,14 @@
       ],
       "k": "split",
       "m": "settle（解决、定居）+-ment。"
+    },
+    {
+      "for": [
+        "n. 聚落，定居点"
+      ],
+      "en": "The first settlement was near the river.",
+      "zh": "最早的定居点在河边。",
+      "none": "沿用默认的不合适"
     }
   ],
   "shackle": [
@@ -142930,6 +143486,14 @@
       ],
       "k": "use",
       "m": "股份义：英式常用shares，美式常用stock"
+    },
+    {
+      "for": [
+        "n. 股份，股票"
+      ],
+      "en": "The price of each share rose by a dollar.",
+      "zh": "每股价格上涨了一美元。",
+      "none": "沿用默认的不合适"
     }
   ],
   "sharp": [
@@ -147468,6 +148032,14 @@
       ],
       "k": "use",
       "m": "动词常作不及物：暴跌；颓然倒下。"
+    },
+    {
+      "for": [
+        "n. 经济低谷，萧条"
+      ],
+      "en": "Many firms closed in the slump.",
+      "zh": "许多公司在萧条中倒闭了。",
+      "none": "沿用默认的不合适"
     }
   ],
   "slur": [
@@ -150445,6 +151017,14 @@
       ],
       "k": "spell",
       "m": "过去式 spat 或 spit。"
+    },
+    {
+      "for": [
+        "n. 沙嘴"
+      ],
+      "en": "The spit grows a few metres each year.",
+      "zh": "这条沙嘴每年延长几米。",
+      "none": "沿用默认的不合适"
     }
   ],
   "splay": [
@@ -151898,6 +152478,22 @@
           "与……相比"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 栈（后进先出）"
+      ],
+      "en": "The last item on the stack comes off first.",
+      "zh": "最后入栈的项最先出栈。",
+      "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 海蚀柱"
+      ],
+      "en": "The stack was once part of the cliff.",
+      "zh": "这根海蚀柱曾是悬崖的一部分。",
+      "none": "沿用默认的不合适"
     }
   ],
   "stage": [
@@ -153386,6 +153982,14 @@
           "官方声明"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 语句"
+      ],
+      "en": "Each statement goes on a new line.",
+      "zh": "每条语句单独占一行。",
+      "none": "沿用默认的不合适"
     }
   ],
   "static": [
@@ -156611,6 +157215,14 @@
           "字符串长度"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 字符串"
+      ],
+      "en": "A name is stored as a string.",
+      "zh": "名字以字符串存储。",
+      "none": "沿用默认的不合适"
     }
   ],
   "strip": [
@@ -158869,6 +159481,14 @@
       ],
       "k": "spell",
       "m": "结尾是-or，不是-er。"
+    },
+    {
+      "for": [
+        "n. 主管"
+      ],
+      "en": "Ask your supervisor for the key.",
+      "zh": "找你的主管要钥匙。",
+      "none": "沿用默认的不合适"
     }
   ],
   "supine": [
@@ -159803,6 +160423,14 @@
           "悬索桥"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 悬移（细沙悬浮在水中）"
+      ],
+      "en": "Fine mud is carried in suspension.",
+      "zh": "细泥以悬移的方式被带走。",
+      "none": "沿用默认的不合适"
     }
   ],
   "sustain": [
@@ -161376,6 +162004,14 @@
           "在桌旁"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 数据库中的表"
+      ],
+      "en": "The table has a row for each student.",
+      "zh": "表中每个学生占一行。",
+      "none": "沿用默认的不合适"
     }
   ],
   "tablet": [
@@ -168125,6 +168761,14 @@
           "电影预告片"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. （数据包的）尾部"
+      ],
+      "en": "The trailer marks the end of the packet.",
+      "zh": "尾部标明数据包结束。",
+      "none": "沿用默认的不合适"
     }
   ],
   "trailing": [
@@ -172808,6 +173452,14 @@
       ],
       "k": "diff",
       "m": "vacancy 还指职位空缺；此处指空房"
+    },
+    {
+      "for": [
+        "n. 空缺职位"
+      ],
+      "en": "We have a vacancy for a driver.",
+      "zh": "我们有一个司机的空缺职位。",
+      "none": "沿用默认的不合适"
     }
   ],
   "vacuum": [
@@ -173228,6 +173880,14 @@
           "因变量"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. （程序中的）变量"
+      ],
+      "en": "The variable holds the user's name.",
+      "zh": "这个变量存放用户的名字。",
+      "none": "沿用默认的不合适"
     }
   ],
   "variance": [
@@ -173279,6 +173939,14 @@
       ],
       "en": "The variance is the square of the standard deviation.",
       "zh": "方差是标准差的平方。",
+      "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 差异（实际与预算之差）"
+      ],
+      "en": "The variance shows we spent too much.",
+      "zh": "这个差异说明我们花多了。",
       "none": "沿用默认的不合适"
     }
   ],
@@ -174990,6 +175658,14 @@
       ],
       "k": "diff",
       "m": "wage 多按时或周计；salary 多按月或年。"
+    },
+    {
+      "for": [
+        "n. 工资（按小时或周计）"
+      ],
+      "en": "The wage is fifteen dollars an hour.",
+      "zh": "工资是每小时十五美元。",
+      "none": "沿用默认的不合适"
     }
   ],
   "wait": [
@@ -175217,6 +175893,14 @@
           "想要一辆新自行车"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 欲望，想要的东西"
+      ],
+      "en": "A new phone is a want, not a need.",
+      "zh": "新手机是想要的东西，不是必需品。",
+      "none": "沿用默认的不合适"
     }
   ],
   "ware": [
@@ -179943,6 +180627,14 @@
       ],
       "k": "spell",
       "m": "i 在 e 前：yield，不写 yeild。"
+    },
+    {
+      "for": [
+        "n. 产量"
+      ],
+      "en": "The new seeds give a higher yield.",
+      "zh": "新种子的产量更高。",
+      "none": "沿用默认的不合适"
     }
   ],
   "yoke": [
@@ -180996,6 +181688,14 @@
       ],
       "k": "diff",
       "m": "指报文中的实际数据部分，区别于头部 header。"
+    },
+    {
+      "for": [
+        "n. 有效载荷（数据包里的实际数据）"
+      ],
+      "en": "The payload is part of your message.",
+      "zh": "有效载荷是你消息的一部分。",
+      "none": "沿用默认的不合适"
     }
   ],
   "issuer": [
@@ -182325,6 +183025,15 @@
       ],
       "k": "diff",
       "m": "verification 查合规格；本词查合需求"
+    },
+    {
+      "for": [
+        "n. 有效性检查（数据是否合理）"
+      ],
+      "en": "Validation rejects an age of 200.",
+      "zh": "有效性检查会拒绝 200 岁这样的年龄。",
+      "k": "diff",
+      "m": "validation 看数据是否合理，verification 看输入是否和原文一致"
     }
   ],
   "posting": [
@@ -182396,6 +183105,14 @@
       ],
       "k": "split",
       "m": "diversify去y加-ication"
+    },
+    {
+      "for": [
+        "n. 多元化经营"
+      ],
+      "en": "Diversification spreads the risk.",
+      "zh": "多元化经营能分散风险。",
+      "none": "沿用默认的不合适"
     }
   ],
   "correlation": [
@@ -184164,6 +184881,14 @@
       ],
       "k": "spell",
       "m": "in＋vent＋ory"
+    },
+    {
+      "for": [
+        "n. 库存"
+      ],
+      "en": "We check the inventory every Sunday.",
+      "zh": "我们每周日盘点库存。",
+      "none": "沿用默认的不合适"
     }
   ],
   "renewal": [
@@ -185351,6 +186076,14 @@
       ],
       "k": "diff",
       "m": "cliff 期满才首次归属；vesting 分期归属"
+    },
+    {
+      "for": [
+        "n. 悬崖，海崖"
+      ],
+      "en": "The cliff is falling into the sea.",
+      "zh": "这处海崖正在塌进海里。",
+      "none": "沿用默认的不合适"
     }
   ],
   "stipend": [
@@ -185516,6 +186249,14 @@
       ],
       "k": "diff",
       "m": "sponsorship 提携；mentorship 指导"
+    },
+    {
+      "for": [
+        "n. 赞助"
+      ],
+      "en": "The sponsorship put our name on the team's shirts.",
+      "zh": "这笔赞助让我们的名字印上了球衣。",
+      "none": "沿用默认的不合适"
     }
   ],
   "mentorship": [
@@ -185642,6 +186383,14 @@
       ],
       "k": "use",
       "m": "也作动词：be shortlisted for"
+    },
+    {
+      "for": [
+        "n. 入围名单"
+      ],
+      "en": "Three people are on the shortlist.",
+      "zh": "入围名单上有三个人。",
+      "none": "沿用默认的不合适"
     }
   ],
   "headhunter": [
@@ -188203,6 +188952,14 @@
       ],
       "k": "split",
       "m": "actuate（驱动）+-or（装置）→执行器。"
+    },
+    {
+      "for": [
+        "n. 执行器（把信号变成动作）"
+      ],
+      "en": "The actuator opens the door.",
+      "zh": "执行器把门打开。",
+      "none": "沿用默认的不合适"
     }
   ],
   "torque": [
@@ -188364,6 +189121,14 @@
       ],
       "k": "diff",
       "m": "flip-flop靠时钟沿触发，latch靠电平。"
+    },
+    {
+      "for": [
+        "n. 触发器（能存一位的电路）"
+      ],
+      "en": "A flip-flop can store one bit.",
+      "zh": "一个触发器能存一位。",
+      "none": "沿用默认的不合适"
     }
   ],
   "microcontroller": [
@@ -191296,6 +192061,14 @@
       "en": "The gradient of the graph gives the speed.",
       "zh": "图线的斜率表示速率。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 坡度"
+      ],
+      "en": "The road has a steep gradient.",
+      "zh": "这条路坡度很陡。",
+      "none": "沿用默认的不合适"
     }
   ],
   "divergence": [
@@ -191675,6 +192448,14 @@
       "en": "The park is important for the conservation of birds.",
       "zh": "这个公园对保护鸟类很重要。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. （自然）保护"
+      ],
+      "en": "The money goes to forest conservation.",
+      "zh": "这笔钱用于森林保护。",
+      "none": "沿用默认的不合适"
     }
   ],
   "patronage": [
@@ -191783,6 +192564,14 @@
       "en": "The biomass falls at each step of the chain.",
       "zh": "食物链每上一级，生物量就减少。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 生物质（木柴、秸秆等燃料）"
+      ],
+      "en": "The plant burns biomass such as wood and straw.",
+      "zh": "这家电厂燃烧木材、秸秆等生物质。",
+      "none": "沿用默认的不合适"
     }
   ],
   "curtailment": [
@@ -191829,6 +192618,14 @@
       ],
       "k": "diff",
       "m": "此指流域；另一常见义是“分水岭、转折点”"
+    },
+    {
+      "for": [
+        "n. 分水岭，流域边界"
+      ],
+      "en": "The watershed runs along the top of the hills.",
+      "zh": "分水岭沿着山顶延伸。",
+      "none": "沿用默认的不合适"
     }
   ],
   "crux": [
@@ -192994,6 +193791,14 @@
           "汇编代码"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 汇编程序，汇编器"
+      ],
+      "en": "The assembler turns the code into machine code.",
+      "zh": "汇编器把代码变成机器码。",
+      "none": "沿用默认的不合适"
     }
   ],
   "backfire": [
@@ -194194,6 +194999,14 @@
       "en": "Leasing equipment can reduce the upfront costs of starting a business.",
       "zh": "租赁设备可以降低创业的前期成本。",
       "none": "没有合适的搭配"
+    },
+    {
+      "for": [
+        "n. 租赁"
+      ],
+      "en": "Leasing a van costs less at first.",
+      "zh": "租赁货车起初花费更少。",
+      "none": "沿用默认的不合适"
     }
   ],
   "localization": [
@@ -195338,6 +196151,14 @@
           "可靠消息来源"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. （河流的）源头"
+      ],
+      "en": "The source of the river is a small spring.",
+      "zh": "这条河的源头是一眼小泉。",
+      "none": "沿用默认的不合适"
     }
   ],
   "spasm": [
@@ -195940,6 +196761,14 @@
       ],
       "k": "split",
       "m": "vol（飞）：易飞走→易挥发、多变。"
+    },
+    {
+      "for": [
+        "adj. （存储器）易失的，断电即丢失的"
+      ],
+      "en": "RAM is volatile memory.",
+      "zh": "内存是易失性存储器。",
+      "none": "沿用默认的不合适"
     }
   ],
   "wally": [
@@ -196460,6 +197289,14 @@
           "页眉"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. （数据包的）头部"
+      ],
+      "en": "The header holds the address of the receiver.",
+      "zh": "头部存有接收方的地址。",
+      "none": "沿用默认的不合适"
     }
   ],
   "context": [
@@ -197691,6 +198528,14 @@
       ],
       "k": "diff",
       "m": "parameter 参数；perimeter 周长。"
+    },
+    {
+      "for": [
+        "n. 参数，形参"
+      ],
+      "en": "The function has one parameter.",
+      "zh": "这个函数有一个参数。",
+      "none": "沿用默认的不合适"
     }
   ],
   "system": [
@@ -198110,6 +198955,14 @@
           "输入缓冲区"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 缓冲区"
+      ],
+      "en": "The video plays from the buffer.",
+      "zh": "视频从缓冲区播放。",
+      "none": "沿用默认的不合适"
     }
   ],
   "operating": [
@@ -198223,6 +199076,14 @@
           "社交网络"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 计算机网络"
+      ],
+      "en": "The printers are on the school network.",
+      "zh": "打印机都连在学校的网络上。",
+      "none": "沿用默认的不合适"
     }
   ],
   "input": [
@@ -198341,6 +199202,14 @@
           "调试模式"
         ]
       ]
+    },
+    {
+      "for": [
+        "v. 调试，排错"
+      ],
+      "en": "It took two hours to debug the program.",
+      "zh": "调试这个程序花了两个小时。",
+      "none": "沿用默认的不合适"
     }
   ],
   "module": [
@@ -199534,6 +200403,14 @@
           "查询数据"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 查询"
+      ],
+      "en": "The query finds all books by one writer.",
+      "zh": "这条查询找出某位作者的所有书。",
+      "none": "沿用默认的不合适"
     }
   ],
   "son": [
@@ -199839,6 +200716,22 @@
           "社会等级"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 等级制度，层级"
+      ],
+      "en": "There are many levels in the hierarchy.",
+      "zh": "这个层级制度里有很多级别。",
+      "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 等级体系（按大小排列）"
+      ],
+      "en": "A capital city is at the top of the hierarchy.",
+      "zh": "首都位于等级体系的顶端。",
+      "none": "沿用默认的不合适"
     }
   ],
   "diffuse": [
@@ -202021,6 +202914,14 @@
       ],
       "k": "spell",
       "m": "compete → competitor，中间是 i。"
+    },
+    {
+      "for": [
+        "n. 竞争对手"
+      ],
+      "en": "Our main competitor cut its prices.",
+      "zh": "我们的主要竞争对手降价了。",
+      "none": "沿用默认的不合适"
     }
   ],
   "hero": [
@@ -218914,6 +219815,14 @@
       ],
       "k": "split",
       "m": "inter(中间)+cept(拿)：半路截下"
+    },
+    {
+      "for": [
+        "n. （植被对雨水的）截留"
+      ],
+      "en": "Trees increase interception and slow the water down.",
+      "zh": "树木增加截留，让水流变慢。",
+      "none": "沿用默认的不合适"
     }
   ],
   "overturn": [
@@ -221211,6 +222120,14 @@
       "en": "Repeat the iteration until the answer stops changing.",
       "zh": "重复迭代，直到结果不再变化。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 循环，迭代"
+      ],
+      "en": "Iteration repeats a block of code.",
+      "zh": "循环会重复执行一段代码。",
+      "none": "沿用默认的不合适"
     }
   ],
   "polygon": [
@@ -221372,6 +222289,14 @@
       ],
       "en": "The cross-section of the pipe is a circle.",
       "zh": "这根管子的横截面是圆形。",
+      "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 剖面图，横截面"
+      ],
+      "en": "Draw a cross-section of the valley.",
+      "zh": "画出这条山谷的剖面图。",
       "none": "沿用默认的不合适"
     }
   ],
@@ -221613,6 +222538,14 @@
       ],
       "k": "diff",
       "m": "velocity 有方向，speed 没有方向"
+    },
+    {
+      "for": [
+        "n. 流速，速度"
+      ],
+      "en": "The velocity of the river is highest in the middle.",
+      "zh": "河水中央的流速最快。",
+      "none": "沿用默认的不合适"
     }
   ],
   "acceleration": [
@@ -222793,6 +223726,14 @@
       "en": "Ammonia is used to make fertiliser.",
       "zh": "氨用来生产化肥。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 肥料（美式 fertilizer）"
+      ],
+      "en": "Too much fertiliser harms the river.",
+      "zh": "肥料过多会损害河流。",
+      "none": "沿用默认的不合适"
     }
   ],
   "organism": [
@@ -223399,6 +224340,14 @@
       "en": "A virus can only copy itself inside a cell.",
       "zh": "病毒只能在细胞内复制自己。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 计算机病毒"
+      ],
+      "en": "A virus deleted all my files.",
+      "zh": "病毒删掉了我所有的文件。",
+      "none": "沿用默认的不合适"
     }
   ],
   "phagocyte": [
@@ -223981,6 +224930,14 @@
       "en": "Lay the transect from the sea to the dunes.",
       "zh": "从海边到沙丘拉一条样线。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 样线（沿一条线做的调查）"
+      ],
+      "en": "We counted plants along a transect.",
+      "zh": "我们沿一条样线统计植物。",
+      "none": "沿用默认的不合适"
     }
   ],
   "eutrophication": [
@@ -224000,6 +224957,14 @@
       ],
       "en": "Deforestation destroys the homes of many animals.",
       "zh": "滥伐森林毁掉了许多动物的家园。",
+      "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 砍伐森林，毁林"
+      ],
+      "en": "Deforestation leaves animals without homes.",
+      "zh": "毁林使动物失去家园。",
       "none": "沿用默认的不合适"
     }
   ],
@@ -224160,6 +225125,14 @@
       "en": "The government gives farmers a subsidy.",
       "zh": "政府给农民发放补贴。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. （政府）补贴"
+      ],
+      "en": "Farmers get a subsidy for each cow.",
+      "zh": "农民每养一头牛都能领到补贴。",
+      "none": "沿用默认的不合适"
     }
   ],
   "regulation": [
@@ -224250,6 +225223,14 @@
       "en": "The workers are worried about the takeover.",
       "zh": "员工对这次收购感到担心。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 收购"
+      ],
+      "en": "The takeover cost two billion dollars.",
+      "zh": "这次收购花了二十亿美元。",
+      "none": "沿用默认的不合适"
     }
   ],
   "injection": [
@@ -224327,6 +225308,14 @@
       "en": "Cash has the highest liquidity.",
       "zh": "现金的流动性最强。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 偿债能力，流动性"
+      ],
+      "en": "The firm has a liquidity problem.",
+      "zh": "这家公司的偿债能力有问题。",
+      "none": "沿用默认的不合适"
     }
   ],
   "depreciation": [
@@ -224336,6 +225325,14 @@
       ],
       "en": "The depreciation of the currency helps exports.",
       "zh": "货币贬值有利于出口。",
+      "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 折旧（资产逐年减值）"
+      ],
+      "en": "The depreciation of the van is 2,000 dollars a year.",
+      "zh": "这辆货车每年折旧 2000 美元。",
       "none": "沿用默认的不合适"
     }
   ],
@@ -224577,6 +225574,14 @@
           "腐烂的树桩"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 海蚀残柱"
+      ],
+      "en": "At high tide the stump is under water.",
+      "zh": "涨潮时海蚀残柱淹没在水下。",
+      "none": "沿用默认的不合适"
     }
   ],
   "resin": [
@@ -229621,6 +230626,14 @@
           "嘴里塞满东西"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 河口"
+      ],
+      "en": "There is a port at the mouth of the river.",
+      "zh": "河口有一座港口。",
+      "none": "沿用默认的不合适"
     }
   ],
   "never": [
@@ -234949,6 +235962,14 @@
       ],
       "k": "use",
       "m": "give vent to 表示“发泄（情绪）”。"
+    },
+    {
+      "for": [
+        "n. 火山通道，喷口"
+      ],
+      "en": "Hot gas came out of the vent.",
+      "zh": "热气从喷口冒出来。",
+      "none": "沿用默认的不合适"
     }
   ],
   "tumble": [
@@ -239940,6 +240961,1049 @@
       ],
       "k": "diff",
       "m": "这是建筑里的旧用法，平时指商品。"
+    }
+  ],
+  "need": [
+    {
+      "for": [
+        "n. 需要（生存必需）"
+      ],
+      "en": "Water is a basic need.",
+      "zh": "水是基本需要。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "start-up": [
+    {
+      "for": [
+        "n. 初创企业"
+      ],
+      "en": "The start-up has only three workers.",
+      "zh": "这家初创企业只有三名员工。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "partnership": [
+    {
+      "for": [
+        "n. 合伙企业"
+      ],
+      "en": "The two friends set up a partnership.",
+      "zh": "两个朋友成立了一家合伙企业。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "franchise": [
+    {
+      "for": [
+        "n. 特许经营，加盟"
+      ],
+      "en": "He bought a franchise of a coffee shop.",
+      "zh": "他买下一家咖啡店的加盟权。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "delegation": [
+    {
+      "for": [
+        "n. 授权，委派"
+      ],
+      "en": "Delegation gives managers more time.",
+      "zh": "授权让经理有更多时间。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "centralisation": [
+    {
+      "for": [
+        "n. 集权（美式 centralization）"
+      ],
+      "en": "With centralisation, head office decides everything.",
+      "zh": "在集权制下，一切由总部决定。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "laissez-faire": [
+    {
+      "for": [
+        "adj. 放任式的"
+      ],
+      "en": "A laissez-faire boss leaves the team alone.",
+      "zh": "放任式的老板不管团队的事。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "applicant": [
+    {
+      "for": [
+        "n. 求职者，申请人"
+      ],
+      "en": "Each applicant sits a short test.",
+      "zh": "每位求职者都要参加一次小测试。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "downsizing": [
+    {
+      "for": [
+        "n. 缩减规模，精简人员"
+      ],
+      "en": "Downsizing cut the staff by a third.",
+      "zh": "精简使员工减少了三分之一。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "absenteeism": [
+    {
+      "for": [
+        "n. 旷工，缺勤"
+      ],
+      "en": "Absenteeism is worst on Mondays.",
+      "zh": "周一缺勤最严重。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "salary": [
+    {
+      "for": [
+        "n. 月薪，薪金"
+      ],
+      "en": "Her salary is paid each month.",
+      "zh": "她的薪水按月发放。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "voucher": [
+    {
+      "for": [
+        "n. 优惠券，代金券"
+      ],
+      "en": "Use this voucher before Friday.",
+      "zh": "请在周五之前使用这张优惠券。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "just-in-time": [
+    {
+      "for": [
+        "adj. 准时制的（需要时才进货）"
+      ],
+      "en": "Just-in-time delivery means no storage.",
+      "zh": "准时制送货就不需要仓储。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "outsourcing": [
+    {
+      "for": [
+        "n. 外包"
+      ],
+      "en": "Outsourcing cut the cost of cleaning.",
+      "zh": "外包降低了清洁费用。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "relocation": [
+    {
+      "for": [
+        "n. 搬迁，迁址"
+      ],
+      "en": "The relocation took three months.",
+      "zh": "搬迁花了三个月。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "contribution": [
+    {
+      "for": [
+        "n. 边际贡献（售价减去可变成本）"
+      ],
+      "en": "The contribution of each shirt is five dollars.",
+      "zh": "每件衬衫的边际贡献是五美元。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "microfinance": [
+    {
+      "for": [
+        "n. 小额信贷"
+      ],
+      "en": "Microfinance helped her to buy a sewing machine.",
+      "zh": "小额信贷帮她买了一台缝纫机。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "revenue": [
+    {
+      "for": [
+        "n. 收入，营业额"
+      ],
+      "en": "Revenue rose by 12% this year.",
+      "zh": "今年营业额增长了 12%。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "creditor": [
+    {
+      "for": [
+        "n. 债权人"
+      ],
+      "en": "Each creditor wants the money back.",
+      "zh": "每位债权人都想拿回钱。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "debtor": [
+    {
+      "for": [
+        "n. 债务人，欠款人"
+      ],
+      "en": "The debtor has not paid for two months.",
+      "zh": "这名债务人已经两个月没还钱了。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "ethical": [
+    {
+      "for": [
+        "adj. 合乎道德的"
+      ],
+      "en": "Ethical firms do not use child labour.",
+      "zh": "讲道德的公司不使用童工。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "privatisation": [
+    {
+      "for": [
+        "n. 私有化（美式 privatization）"
+      ],
+      "en": "Privatisation put the railway in private hands.",
+      "zh": "私有化使铁路归私人所有。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "binary": [
+    {
+      "for": [
+        "adj. 二进制的"
+      ],
+      "en": "Computers store data as binary numbers.",
+      "zh": "计算机用二进制数存储数据。",
+      "c": [
+        [
+          "the binary system",
+          "二进制"
+        ]
+      ]
+    }
+  ],
+  "nibble": [
+    {
+      "for": [
+        "n. 半字节（4 位）"
+      ],
+      "en": "A nibble is four bits.",
+      "zh": "半字节是四位。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "ASCII": [
+    {
+      "for": [
+        "abbr. 美国信息交换标准码"
+      ],
+      "en": "In ASCII, the letter A is 65.",
+      "zh": "在这套标准码里，字母 A 是 65。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "metadata": [
+    {
+      "for": [
+        "n. 元数据（描述数据的数据）"
+      ],
+      "en": "The metadata shows when the photo was taken.",
+      "zh": "元数据显示照片的拍摄时间。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "analogue": [
+    {
+      "for": [
+        "adj. 模拟的（美式 analog）"
+      ],
+      "en": "Sound is an analogue signal.",
+      "zh": "声音是一种模拟信号。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "packet": [
+    {
+      "for": [
+        "n. 数据包"
+      ],
+      "en": "Each packet may take a different route.",
+      "zh": "每个数据包可能走不同的路线。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "simplex": [
+    {
+      "for": [
+        "adj. 单工的（只能单向传）"
+      ],
+      "en": "A keyboard has a simplex link to the computer.",
+      "zh": "键盘和计算机之间是单工连接。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "full-duplex": [
+    {
+      "for": [
+        "adj. 全双工的（可同时双向传）"
+      ],
+      "en": "A phone call is full-duplex.",
+      "zh": "打电话是全双工的。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "acknowledgement": [
+    {
+      "for": [
+        "n. 确认（信号）"
+      ],
+      "en": "The sender waits for an acknowledgement.",
+      "zh": "发送方等待确认信号。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "topology": [
+    {
+      "for": [
+        "n. （网络的）拓扑结构"
+      ],
+      "en": "A star topology has one central switch.",
+      "zh": "星形拓扑结构有一台中心交换机。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "motherboard": [
+    {
+      "for": [
+        "n. 主板"
+      ],
+      "en": "The processor sits on the motherboard.",
+      "zh": "处理器装在主板上。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "multitasking": [
+    {
+      "for": [
+        "n. 多任务处理"
+      ],
+      "en": "Multitasking lets you listen to music while you type.",
+      "zh": "多任务处理让你边打字边听音乐。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "mnemonic": [
+    {
+      "for": [
+        "n. 助记符"
+      ],
+      "en": "ADD is a mnemonic in assembly language.",
+      "zh": "ADD 是汇编语言里的一个助记符。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "compiler": [
+    {
+      "for": [
+        "n. 编译器"
+      ],
+      "en": "The compiler translates the whole program at once.",
+      "zh": "编译器一次翻译整个程序。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "freeware": [
+    {
+      "for": [
+        "n. 免费软件"
+      ],
+      "en": "You can share this freeware with friends.",
+      "zh": "你可以把这款免费软件分享给朋友。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "hyperlink": [
+    {
+      "for": [
+        "n. 超链接"
+      ],
+      "en": "Click the hyperlink to see the map.",
+      "zh": "点击超链接查看地图。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "cookie": [
+    {
+      "for": [
+        "n. 小型文本文件（网站存在浏览器里的信息）"
+      ],
+      "en": "The site saves a cookie to remember you.",
+      "zh": "网站保存一个小文件来记住你。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "worm": [
+    {
+      "for": [
+        "n. 蠕虫病毒（能自行传播）"
+      ],
+      "en": "The worm spread through the network by itself.",
+      "zh": "蠕虫病毒在网络中自行传播。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "phishing": [
+    {
+      "for": [
+        "n. 网络钓鱼（用假邮件骗信息）"
+      ],
+      "en": "The phishing email looked like it came from my bank.",
+      "zh": "那封钓鱼邮件看上去像是银行发来的。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "decomposition": [
+    {
+      "for": [
+        "n. 分解（把大问题拆成小问题）"
+      ],
+      "en": "Decomposition breaks a big problem into small ones.",
+      "zh": "分解就是把大问题拆成小问题。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "verification": [
+    {
+      "for": [
+        "n. 核对，验证（输入是否和原文一致）"
+      ],
+      "en": "Typing the password twice is a kind of verification.",
+      "zh": "输入两遍密码是一种核对。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "Boolean": [
+    {
+      "for": [
+        "adj. 布尔的（只有真、假两个值）"
+      ],
+      "en": "A Boolean value is either true or false.",
+      "zh": "布尔值不是真就是假。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "identifier": [
+    {
+      "for": [
+        "n. 标识符（变量、函数等的名字）"
+      ],
+      "en": "Use a clear identifier such as total_price.",
+      "zh": "使用像 total_price 这样清楚的标识符。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "entity": [
+    {
+      "for": [
+        "n. （数据库中的）实体"
+      ],
+      "en": "A customer is an entity in the shop database.",
+      "zh": "顾客是商店数据库中的一个实体。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "normalisation": [
+    {
+      "for": [
+        "n. （数据库的）规范化（美式 normalization）"
+      ],
+      "en": "Normalisation removes repeated data.",
+      "zh": "规范化能去掉重复的数据。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "tropic": [
+    {
+      "for": [
+        "n. 回归线；（the tropics）热带"
+      ],
+      "en": "The desert lies along the tropic.",
+      "zh": "这片沙漠沿着回归线分布。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "fieldwork": [
+    {
+      "for": [
+        "n. 实地考察，野外作业"
+      ],
+      "en": "We did our fieldwork by the river.",
+      "zh": "我们在河边做了实地考察。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "sampling": [
+    {
+      "for": [
+        "n. 抽样，取样"
+      ],
+      "en": "Random sampling keeps the survey fair.",
+      "zh": "随机抽样能让调查更公正。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "quadrat": [
+    {
+      "for": [
+        "n. 样方（调查植物用的方框）"
+      ],
+      "en": "Count the plants inside the quadrat.",
+      "zh": "数一数样方里的植物。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "confluence": [
+    {
+      "for": [
+        "n. （河流的）汇合处"
+      ],
+      "en": "The town stands at the confluence of two rivers.",
+      "zh": "小镇位于两条河的汇合处。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "infiltration": [
+    {
+      "for": [
+        "n. 下渗（水渗入土壤）"
+      ],
+      "en": "Hard clay soil reduces infiltration.",
+      "zh": "坚硬的黏土会减少下渗。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "percolation": [
+    {
+      "for": [
+        "n. 渗漏（水往下渗进岩石）"
+      ],
+      "en": "Percolation carries water down into the rock.",
+      "zh": "渗漏把水带入下面的岩石。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "permeable": [
+    {
+      "for": [
+        "adj. 可渗透的，透水的"
+      ],
+      "en": "Water passes through permeable rock.",
+      "zh": "水能穿过透水的岩石。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "impermeable": [
+    {
+      "for": [
+        "adj. 不透水的"
+      ],
+      "en": "Rain cannot soak into impermeable rock.",
+      "zh": "雨水渗不进不透水的岩石。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "evapotranspiration": [
+    {
+      "for": [
+        "n. 蒸散（蒸发和蒸腾的总和）"
+      ],
+      "en": "Evapotranspiration is high in hot, windy weather.",
+      "zh": "天热风大时蒸散量很大。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "erosion": [
+    {
+      "for": [
+        "n. 侵蚀"
+      ],
+      "en": "Trees protect the soil from erosion.",
+      "zh": "树木保护土壤不受侵蚀。",
+      "c": [
+        [
+          "soil erosion",
+          "水土流失"
+        ]
+      ]
+    }
+  ],
+  "abrasion": [
+    {
+      "for": [
+        "n. 磨蚀（被泥沙石块磨损）"
+      ],
+      "en": "Abrasion works like sandpaper on the river bed.",
+      "zh": "磨蚀像砂纸一样打磨河床。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "attrition": [
+    {
+      "for": [
+        "n. 磨圆，磨耗（石块互相碰撞变小）"
+      ],
+      "en": "Attrition makes the stones small and round.",
+      "zh": "磨耗使石块变得又小又圆。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "corrosion": [
+    {
+      "for": [
+        "n. 溶蚀；腐蚀"
+      ],
+      "en": "Corrosion slowly dissolves limestone cliffs.",
+      "zh": "溶蚀作用慢慢溶解石灰岩悬崖。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "transportation": [
+    {
+      "for": [
+        "n. （泥沙的）搬运；运输"
+      ],
+      "en": "Transportation of sand is faster in a flood.",
+      "zh": "洪水时泥沙的搬运更快。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "traction": [
+    {
+      "for": [
+        "n. 推移（大石块沿河床滚动）"
+      ],
+      "en": "Large stones move along the bed by traction.",
+      "zh": "大石块靠推移作用沿河床移动。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "sediment": [
+    {
+      "for": [
+        "n. 沉积物，泥沙"
+      ],
+      "en": "The river carries sediment to the sea.",
+      "zh": "河水把泥沙带到海里。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "rapids": [
+    {
+      "for": [
+        "n. 急流，湍滩"
+      ],
+      "en": "The boat went over the rapids.",
+      "zh": "小船驶过了急流。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "meander": [
+    {
+      "for": [
+        "n. 河曲，曲流"
+      ],
+      "en": "The river makes a wide meander near the town.",
+      "zh": "河水在小镇附近拐了个大弯。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "floodplain": [
+    {
+      "for": [
+        "n. 泛滥平原，河漫滩"
+      ],
+      "en": "Houses on the floodplain are often under water.",
+      "zh": "河漫滩上的房子经常被淹。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "levee": [
+    {
+      "for": [
+        "n. 天然堤；防洪堤（也写作 levée）"
+      ],
+      "en": "The levee broke and the streets flooded.",
+      "zh": "防洪堤决口，街道被淹了。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "estuary": [
+    {
+      "for": [
+        "n. （有潮汐的）河口湾"
+      ],
+      "en": "Many birds feed in the estuary.",
+      "zh": "许多鸟在河口湾觅食。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "desalination": [
+    {
+      "for": [
+        "n. 海水淡化"
+      ],
+      "en": "Desalination turns sea water into drinking water.",
+      "zh": "海水淡化把海水变成饮用水。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "headland": [
+    {
+      "for": [
+        "n. 岬角"
+      ],
+      "en": "A lighthouse stands on the headland.",
+      "zh": "岬角上有一座灯塔。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "arch": [
+    {
+      "for": [
+        "n. 海蚀拱桥，天然拱"
+      ],
+      "en": "The waves broke through and made an arch.",
+      "zh": "海浪冲穿岩石，形成了海蚀拱桥。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "lagoon": [
+    {
+      "for": [
+        "n. 潟湖"
+      ],
+      "en": "The water in the lagoon is calm.",
+      "zh": "潟湖里的水很平静。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "mangrove": [
+    {
+      "for": [
+        "n. 红树林，红树"
+      ],
+      "en": "Mangroves protect the coast from storms.",
+      "zh": "红树林保护海岸免受风暴袭击。",
+      "form": "mangroves",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "atmosphere": [
+    {
+      "for": [
+        "n. 地球大气层"
+      ],
+      "en": "The atmosphere keeps the Earth warm.",
+      "zh": "大气层使地球保持温暖。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "albedo": [
+    {
+      "for": [
+        "n. 反照率（反射阳光的比例）"
+      ],
+      "en": "Fresh snow has a high albedo.",
+      "zh": "新雪的反照率很高。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "cyclone": [
+    {
+      "for": [
+        "n. 气旋"
+      ],
+      "en": "The cyclone hit Bangladesh in May.",
+      "zh": "那场气旋五月袭击了孟加拉国。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "liquefaction": [
+    {
+      "for": [
+        "n. （土壤）液化"
+      ],
+      "en": "Liquefaction made the houses sink.",
+      "zh": "土壤液化使房屋下沉。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "dormant": [
+    {
+      "for": [
+        "adj. 休眠的（暂不活动的）"
+      ],
+      "en": "The dormant volcano may wake up again.",
+      "zh": "这座休眠火山可能会再次活动。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "extinct": [
+    {
+      "for": [
+        "adj. （火山）死的；灭绝的"
+      ],
+      "en": "The castle stands on an extinct volcano.",
+      "zh": "城堡建在一座死火山上。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "magma": [
+    {
+      "for": [
+        "n. 岩浆（在地下）"
+      ],
+      "en": "Magma rises through cracks in the rock.",
+      "zh": "岩浆沿岩石裂缝上升。",
+      "k": "diff",
+      "m": "在地下叫 magma，流出地面叫 lava"
+    }
+  ],
+  "eruption": [
+    {
+      "for": [
+        "n. （火山）喷发"
+      ],
+      "en": "The eruption sent ash into the sky.",
+      "zh": "火山喷发把灰送上天空。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "weathering": [
+    {
+      "for": [
+        "n. 风化"
+      ],
+      "en": "Weathering slowly breaks down the rock.",
+      "zh": "风化使岩石慢慢碎裂。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "karst": [
+    {
+      "for": [
+        "n. 喀斯特地貌，岩溶地貌"
+      ],
+      "en": "Guilin is famous for its karst hills.",
+      "zh": "桂林以喀斯特山峰闻名。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "biotic": [
+    {
+      "for": [
+        "adj. 生物的"
+      ],
+      "en": "Plants and animals are biotic factors.",
+      "zh": "动植物是生物因素。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "abiotic": [
+    {
+      "for": [
+        "adj. 非生物的"
+      ],
+      "en": "Light and water are abiotic factors.",
+      "zh": "光和水是非生物因素。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "canopy": [
+    {
+      "for": [
+        "n. 林冠层"
+      ],
+      "en": "Monkeys live in the canopy.",
+      "zh": "猴子生活在林冠层。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "savanna": [
+    {
+      "for": [
+        "n. 热带稀树草原（也写作 savannah）"
+      ],
+      "en": "Lions hunt on the savanna.",
+      "zh": "狮子在稀树草原上捕猎。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "afforestation": [
+    {
+      "for": [
+        "n. 植树造林"
+      ],
+      "en": "Afforestation keeps the soil in place.",
+      "zh": "植树造林能固定土壤。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "overfishing": [
+    {
+      "for": [
+        "n. 过度捕捞"
+      ],
+      "en": "Overfishing has nearly emptied the bay.",
+      "zh": "过度捕捞几乎让海湾里没有鱼了。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "migrant": [
+    {
+      "for": [
+        "n. 移民，迁移者"
+      ],
+      "en": "The migrant sends money home each month.",
+      "zh": "这名移民每月往家里寄钱。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "immigration": [
+    {
+      "for": [
+        "n. 移入，移民入境"
+      ],
+      "en": "Immigration has brought new workers.",
+      "zh": "移民入境带来了新的劳动力。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "emigration": [
+    {
+      "for": [
+        "n. 移出，移民出境"
+      ],
+      "en": "Emigration has left many houses empty.",
+      "zh": "人口移出使许多房子空了下来。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "remittance": [
+    {
+      "for": [
+        "n. （移民寄回家的）汇款"
+      ],
+      "en": "Many families live on remittances.",
+      "zh": "许多家庭靠汇款生活。",
+      "form": "remittances",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "urbanisation": [
+    {
+      "for": [
+        "n. 城市化（美式 urbanization）"
+      ],
+      "en": "Urbanisation is fastest in Africa and Asia.",
+      "zh": "非洲和亚洲的城市化最快。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "megacity": [
+    {
+      "for": [
+        "n. 特大城市（一千万人以上）"
+      ],
+      "en": "Tokyo is a megacity.",
+      "zh": "东京是一座特大城市。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "conurbation": [
+    {
+      "for": [
+        "n. 城市群，集合城市"
+      ],
+      "en": "The towns grew into one conurbation.",
+      "zh": "几座城镇扩大后连成了一个城市群。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "sanitation": [
+    {
+      "for": [
+        "n. 卫生设施，排污"
+      ],
+      "en": "Poor sanitation spreads disease.",
+      "zh": "卫生条件差会传播疾病。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "containerisation": [
+    {
+      "for": [
+        "n. 集装箱化（美式 containerization）"
+      ],
+      "en": "Containerisation made shipping much cheaper.",
+      "zh": "集装箱化使海运便宜了很多。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "export": [
+    {
+      "for": [
+        "n. 出口；出口商品"
+      ],
+      "en": "Coffee is the country's main export.",
+      "zh": "咖啡是这个国家的主要出口商品。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "hydroponics": [
+    {
+      "for": [
+        "n. 水培，无土栽培"
+      ],
+      "en": "Hydroponics grows plants without soil.",
+      "zh": "水培不用土就能种植物。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "pesticide": [
+    {
+      "for": [
+        "n. 农药，杀虫剂"
+      ],
+      "en": "The farmer uses no pesticide.",
+      "zh": "这位农民不用农药。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "landfill": [
+    {
+      "for": [
+        "n. 垃圾填埋场"
+      ],
+      "en": "Most of our rubbish goes to landfill.",
+      "zh": "我们的垃圾大多送去填埋。",
+      "none": "沿用默认的不合适"
     }
   ]
 }

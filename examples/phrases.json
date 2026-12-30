@@ -1075,7 +1075,17 @@
   },
   "aerial photograph": {
     "en": "This aerial photograph shows the whole city from above.",
-    "zh": "这张航拍照片从空中展现了整座城市。"
+    "zh": "这张航拍照片从空中展现了整座城市。",
+    "other": [
+      {
+        "for": [
+          "航空照片"
+        ],
+        "en": "The aerial photograph shows the whole village.",
+        "zh": "这张航空照片拍下了整个村庄。",
+        "none": "直观短语"
+      }
+    ]
   },
   "aerobic exercise": {
     "en": "Regular aerobic exercise can strengthen your heart and lungs.",
@@ -2152,7 +2162,17 @@
   },
   "asymmetric encryption": {
     "en": "Asymmetric encryption lets strangers exchange secrets over an insecure network.",
-    "zh": "非对称加密让陌生人能够通过不安全的网络交换秘密信息。"
+    "zh": "非对称加密让陌生人能够通过不安全的网络交换秘密信息。",
+    "other": [
+      {
+        "for": [
+          "非对称加密（公钥加密、私钥解密）"
+        ],
+        "en": "Asymmetric encryption uses two different keys.",
+        "zh": "非对称加密使用两个不同的密钥。",
+        "none": "直观短语"
+      }
+    ]
   },
   "asymmetric key": {
     "en": "The server signs each token with an asymmetric key.",
@@ -6233,6 +6253,14 @@
         "en": "A boom is one stage of the business cycle.",
         "zh": "繁荣是经济周期的一个阶段。",
         "none": "直观短语"
+      },
+      {
+        "for": [
+          "经济周期"
+        ],
+        "en": "A boom is one stage of the business cycle.",
+        "zh": "繁荣是经济周期的一个阶段。",
+        "none": "直观短语"
       }
     ]
   },
@@ -7467,7 +7495,17 @@
   },
   "chain of command": {
     "en": "Soldiers must report problems through the chain of command.",
-    "zh": "士兵必须按层级汇报关系上报问题。"
+    "zh": "士兵必须按层级汇报关系上报问题。",
+    "other": [
+      {
+        "for": [
+          "指挥链"
+        ],
+        "en": "A long chain of command slows decisions.",
+        "zh": "指挥链太长会拖慢决策。",
+        "none": "直观短语"
+      }
+    ]
   },
   "chain of responsibility": {
     "en": "We used the chain of responsibility pattern to process approval requests.",
@@ -10452,7 +10490,17 @@
   },
   "curriculum vitae": {
     "en": "Please send your curriculum vitae along with a short cover letter.",
-    "zh": "请将你的个人简历连同一封简短的求职信一起发来。"
+    "zh": "请将你的个人简历连同一封简短的求职信一起发来。",
+    "other": [
+      {
+        "for": [
+          "简历（缩写 CV）"
+        ],
+        "en": "Send your curriculum vitae with the letter.",
+        "zh": "把简历和信一起寄来。",
+        "none": "直观短语"
+      }
+    ]
   },
   "customer acquisition cost": {
     "en": "Better referrals helped the startup lower its customer acquisition cost.",
@@ -14725,7 +14773,17 @@
   },
   "flash flood": {
     "en": "A flash flood swept away the bridge overnight.",
-    "zh": "一场骤发洪水在一夜之间冲走了那座桥。"
+    "zh": "一场骤发洪水在一夜之间冲走了那座桥。",
+    "other": [
+      {
+        "for": [
+          "暴洪（突发的洪水）"
+        ],
+        "en": "A flash flood swept the cars away.",
+        "zh": "一场暴洪冲走了汽车。",
+        "none": "直观短语"
+      }
+    ]
   },
   "flash sale": {
     "en": "The headphones sold out within minutes during the flash sale.",
@@ -14814,7 +14872,17 @@
   },
   "focus group": {
     "en": "The focus group gave honest feedback on the new packaging.",
-    "zh": "焦点小组对新包装给出了坦率的反馈。"
+    "zh": "焦点小组对新包装给出了坦率的反馈。",
+    "other": [
+      {
+        "for": [
+          "焦点小组（座谈调研）"
+        ],
+        "en": "The focus group tasted three kinds of juice.",
+        "zh": "焦点小组品尝了三种果汁。",
+        "none": "直观短语"
+      }
+    ]
   },
   "focus on": {
     "en": "Turn off your phone so you can focus on your studies.",
@@ -15260,7 +15328,17 @@
   },
   "fringe benefits": {
     "en": "The job offers fringe benefits such as free meals and gym access.",
-    "zh": "这份工作提供免费餐食和健身房使用权等附加福利。"
+    "zh": "这份工作提供免费餐食和健身房使用权等附加福利。",
+    "other": [
+      {
+        "for": [
+          "额外福利（工资以外的好处）"
+        ],
+        "en": "Fringe benefits include a car and free meals.",
+        "zh": "额外福利包括一辆车和免费餐食。",
+        "none": "直观短语"
+      }
+    ]
   },
   "from ... to ...": {
     "en": "The shop is open from Monday to Saturday.",
@@ -17257,7 +17335,17 @@
   },
   "gross profit": {
     "en": "The bakery's gross profit rose sharply during the holiday season.",
-    "zh": "节日期间，这家面包店的毛利润大幅增长。"
+    "zh": "节日期间，这家面包店的毛利润大幅增长。",
+    "other": [
+      {
+        "for": [
+          "毛利"
+        ],
+        "en": "Gross profit is revenue minus cost of sales.",
+        "zh": "毛利是营业额减去销售成本。",
+        "none": "直观短语"
+      }
+    ]
   },
   "gross revenue retention": {
     "en": "Our gross revenue retention stayed above ninety percent this year.",
@@ -20836,7 +20924,17 @@
   },
   "inference engine": {
     "en": "Switching to an optimized inference engine doubled our token throughput.",
-    "zh": "换用优化过的推理引擎后，我们的词元吞吐量提升了一倍。"
+    "zh": "换用优化过的推理引擎后，我们的词元吞吐量提升了一倍。",
+    "other": [
+      {
+        "for": [
+          "推理机"
+        ],
+        "en": "The inference engine uses the rules to find an answer.",
+        "zh": "推理机利用规则找出答案。",
+        "none": "直观短语"
+      }
+    ]
   },
   "inference-time scaling": {
     "en": "Inference-time scaling improves accuracy by spending more compute on each query.",
@@ -24905,7 +25003,17 @@
   },
   "margin of safety": {
     "en": "Buying below intrinsic value gives investors a margin of safety.",
-    "zh": "以低于内在价值的价格买入，可为投资者提供安全边际。"
+    "zh": "以低于内在价值的价格买入，可为投资者提供安全边际。",
+    "other": [
+      {
+        "for": [
+          "安全边际（超出盈亏平衡的销量）"
+        ],
+        "en": "A large margin of safety means less risk.",
+        "zh": "安全边际大，风险就小。",
+        "none": "直观短语"
+      }
+    ]
   },
   "marginal gain": {
     "en": "The extra training produced only a marginal gain in accuracy.",
@@ -26139,6 +26247,14 @@
         ],
         "k": "use",
         "m": "niche本义壁龛，指需求特定的小众市场"
+      },
+      {
+        "for": [
+          "利基市场，细分小众市场"
+        ],
+        "en": "Left-handed tools are a niche market.",
+        "zh": "左手工具是一个小众市场。",
+        "none": "直观短语"
       }
     ]
   },
@@ -27474,7 +27590,17 @@
   },
   "on-the-job training": {
     "en": "New hires receive two weeks of paid on-the-job training.",
-    "zh": "新员工会接受为期两周的带薪岗上培训。"
+    "zh": "新员工会接受为期两周的带薪岗上培训。",
+    "other": [
+      {
+        "for": [
+          "在岗培训"
+        ],
+        "en": "On-the-job training costs very little.",
+        "zh": "在岗培训花费很少。",
+        "none": "直观短语"
+      }
+    ]
   },
   "once a year": {
     "en": "The whole family gets together once a year in winter.",
@@ -27644,7 +27770,17 @@
   },
   "open source": {
     "en": "The company decided to make its database engine open source.",
-    "zh": "公司决定将其数据库引擎开源。"
+    "zh": "公司决定将其数据库引擎开源。",
+    "other": [
+      {
+        "for": [
+          "开源的"
+        ],
+        "en": "The game is open source, so anyone can change it.",
+        "zh": "这款游戏是开源的，谁都可以改。",
+        "none": "直观短语"
+      }
+    ]
   },
   "open stacks": {
     "en": "The library has open stacks, so students can browse freely.",
@@ -28671,7 +28807,17 @@
   },
   "payback period": {
     "en": "The solar panels have a payback period of about six years.",
-    "zh": "这些太阳能板的回本周期约为六年。"
+    "zh": "这些太阳能板的回本周期约为六年。",
+    "other": [
+      {
+        "for": [
+          "投资回收期"
+        ],
+        "en": "The payback period of the machine is three years.",
+        "zh": "这台机器的投资回收期是三年。",
+        "none": "直观短语"
+      }
+    ]
   },
   "payment gateway": {
     "en": "Our online store uses a secure payment gateway to process cards.",
@@ -31462,6 +31608,14 @@
         ],
         "k": "diff",
         "m": "QA重过程预防缺陷；QC重成品检验"
+      },
+      {
+        "for": [
+          "质量保证（每道工序把关）"
+        ],
+        "en": "With quality assurance, every worker checks quality.",
+        "zh": "实行质量保证时，每个工人都检查质量。",
+        "none": "直观短语"
       }
     ]
   },
@@ -31477,6 +31631,15 @@
         ],
         "k": "diff",
         "m": "QC重检测产品；QA重体系与预防"
+      },
+      {
+        "for": [
+          "质量控制（完工后检查）"
+        ],
+        "en": "Quality control found two broken toys.",
+        "zh": "质量控制查出两个坏玩具。",
+        "k": "diff",
+        "m": "quality control 查成品，quality assurance 管每道工序"
       }
     ]
   },
@@ -34838,7 +35001,17 @@
   },
   "session cookie": {
     "en": "The session cookie expires as soon as you close the browser.",
-    "zh": "浏览器一关闭，会话临时凭据文件就会失效。"
+    "zh": "浏览器一关闭，会话临时凭据文件就会失效。",
+    "other": [
+      {
+        "for": [
+          "会话缓存文件（关闭浏览器就删除）"
+        ],
+        "en": "A session cookie is gone when you close the browser.",
+        "zh": "关闭浏览器，这种小文件就没了。",
+        "none": "直观短语"
+      }
+    ]
   },
   "session fixation": {
     "en": "Issuing a new ID after login helps prevent session fixation.",
@@ -36119,7 +36292,17 @@
   },
   "solar power": {
     "en": "Many farms now use solar power to run their water pumps.",
-    "zh": "如今许多农场利用太阳能为水泵供电。"
+    "zh": "如今许多农场利用太阳能为水泵供电。",
+    "other": [
+      {
+        "for": [
+          "太阳能发电"
+        ],
+        "en": "Solar power works well in the desert.",
+        "zh": "太阳能发电很适合沙漠。",
+        "none": "直观短语"
+      }
+    ]
   },
   "sold out": {
     "en": "Tickets for the concert sold out within ten minutes.",
@@ -36446,7 +36629,17 @@
   },
   "sphere of influence": {
     "en": "The empire sought to expand its sphere of influence across the region.",
-    "zh": "该帝国试图在整个地区扩大其势力范围。"
+    "zh": "该帝国试图在整个地区扩大其势力范围。",
+    "other": [
+      {
+        "for": [
+          "服务范围，影响范围"
+        ],
+        "en": "A large town has a wide sphere of influence.",
+        "zh": "大城镇的服务范围很广。",
+        "none": "直观短语"
+      }
+    ]
   },
   "spill the beans": {
     "en": "Don't spill the beans about the surprise party.",
@@ -37928,7 +38121,17 @@
   },
   "symmetric encryption": {
     "en": "In symmetric encryption, one key both locks and unlocks the data.",
-    "zh": "在对称加密中，同一把密钥既用于加密数据，也用于解密数据。"
+    "zh": "在对称加密中，同一把密钥既用于加密数据，也用于解密数据。",
+    "other": [
+      {
+        "for": [
+          "对称加密（加密解密用同一密钥）"
+        ],
+        "en": "Symmetric encryption uses one key for both sides.",
+        "zh": "对称加密双方使用同一个密钥。",
+        "none": "直观短语"
+      }
+    ]
   },
   "syndicated loan": {
     "en": "Five banks provided a syndicated loan for the new railway.",
@@ -39988,6 +40191,14 @@
         ],
         "k": "use",
         "m": "tip是“倾倒”：越过该点便失衡剧变，难以逆转"
+      },
+      {
+        "for": [
+          "临界点"
+        ],
+        "en": "The ice sheet may be near its tipping point.",
+        "zh": "冰盖可能已接近临界点。",
+        "none": "直观短语"
       }
     ]
   },
@@ -41801,7 +42012,17 @@
   },
   "venture capital": {
     "en": "The startup raised venture capital to expand into overseas markets.",
-    "zh": "这家初创公司筹集了风险投资，用于拓展海外市场。"
+    "zh": "这家初创公司筹集了风险投资，用于拓展海外市场。",
+    "other": [
+      {
+        "for": [
+          "风险投资"
+        ],
+        "en": "Venture capital helped the app to grow.",
+        "zh": "风险投资帮助这款应用成长。",
+        "none": "直观短语"
+      }
+    ]
   },
   "verbosity bias": {
     "en": "Verbosity bias leads judge models to favor longer answers over concise correct ones.",
@@ -41904,7 +42125,17 @@
   },
   "virtual reality": {
     "en": "Students can explore ancient Rome through virtual reality.",
-    "zh": "学生们可以通过虚拟现实技术探索古罗马。"
+    "zh": "学生们可以通过虚拟现实技术探索古罗马。",
+    "other": [
+      {
+        "for": [
+          "虚拟现实（缩写 VR）"
+        ],
+        "en": "Virtual reality lets you walk around the building.",
+        "zh": "虚拟现实让你能在楼里走动。",
+        "none": "直观短语"
+      }
+    ]
   },
   "virtual scrolling": {
     "en": "Virtual scrolling renders only visible rows, keeping huge tables responsive.",
@@ -43202,7 +43433,17 @@
   },
   "working capital": {
     "en": "The loan gave the company more working capital for the busy season.",
-    "zh": "这笔贷款为公司在旺季补充了营运资本。"
+    "zh": "这笔贷款为公司在旺季补充了营运资本。",
+    "other": [
+      {
+        "for": [
+          "营运资金"
+        ],
+        "en": "Without working capital, you cannot pay wages.",
+        "zh": "没有营运资金，就发不出工资。",
+        "none": "直观短语"
+      }
+    ]
   },
   "working hypothesis": {
     "en": "Our working hypothesis is that the delay stems from a software bug.",
@@ -44096,7 +44337,17 @@
   },
   "unique selling point": {
     "en": "The leakproof lid is the unique selling point of this bottle.",
-    "zh": "防漏盖是这款水瓶的独特卖点。"
+    "zh": "防漏盖是这款水瓶的独特卖点。",
+    "other": [
+      {
+        "for": [
+          "独特卖点（缩写 USP）"
+        ],
+        "en": "Its unique selling point is a ten-year battery.",
+        "zh": "它的独特卖点是能用十年的电池。",
+        "none": "直观短语"
+      }
+    ]
   },
   "product page": {
     "en": "Place shipping details near the price on every product page.",
@@ -44369,6 +44620,14 @@
         ],
         "k": "use",
         "m": "动词是 mass-produce"
+      },
+      {
+        "for": [
+          "大规模生产"
+        ],
+        "en": "Mass production made cars cheap.",
+        "zh": "大规模生产使汽车变得便宜。",
+        "none": "直观短语"
       }
     ]
   },
@@ -45336,7 +45595,17 @@
   },
   "nuclear power": {
     "en": "Nuclear power produces very little carbon dioxide during operation.",
-    "zh": "核能在运行过程中产生的二氧化碳极少。"
+    "zh": "核能在运行过程中产生的二氧化碳极少。",
+    "other": [
+      {
+        "for": [
+          "核能，核电"
+        ],
+        "en": "Nuclear power gives off little carbon dioxide.",
+        "zh": "核电排放的二氧化碳很少。",
+        "none": "直观短语"
+      }
+    ]
   },
   "null and void": {
     "en": "The court declared the contract null and void.",
@@ -45552,7 +45821,17 @@
   },
   "3D printer": {
     "en": "Our school bought a 3D printer for the science lab.",
-    "zh": "我们学校为科学实验室买了一台三维打印机。"
+    "zh": "我们学校为科学实验室买了一台三维打印机。",
+    "other": [
+      {
+        "for": [
+          "三维打印机"
+        ],
+        "en": "The 3D printer made a plastic cup.",
+        "zh": "这台 3D 打印机做出了一只塑料杯。",
+        "none": "直观短语"
+      }
+    ]
   },
   "40 seats in rows": {
     "en": "The small hall has 40 seats in rows facing the stage.",
@@ -50901,7 +51180,17 @@
   },
   "SWOT analysis": {
     "en": "The team did a SWOT analysis before launching the product.",
-    "zh": "团队在推出产品前做了一次优势、劣势、机会与威胁分析。"
+    "zh": "团队在推出产品前做了一次优势、劣势、机会与威胁分析。",
+    "other": [
+      {
+        "for": [
+          "SWOT 分析（优势、劣势、机会、威胁）"
+        ],
+        "en": "The SWOT analysis found two threats.",
+        "zh": "态势分析发现了两个威胁。",
+        "none": "直观短语"
+      }
+    ]
   },
   "Sahara Desert": {
     "en": "The Sahara Desert is extremely hot during the day.",
@@ -51281,7 +51570,17 @@
   },
   "human resources": {
     "en": "Please send your application to the human resources department.",
-    "zh": "请将你的申请材料发送至人力资源部。"
+    "zh": "请将你的申请材料发送至人力资源部。",
+    "other": [
+      {
+        "for": [
+          "人力资源（部门）（缩写 HR）"
+        ],
+        "en": "Human resources will check your documents.",
+        "zh": "人力资源部会检查你的证件。",
+        "none": "直观短语"
+      }
+    ]
   },
   "hybrid electric vehicle": {
     "en": "A hybrid electric vehicle uses less fuel in city traffic.",
@@ -52381,7 +52680,17 @@
   },
   "mission statement": {
     "en": "Our company's mission statement focuses on quality and service.",
-    "zh": "我们公司的使命宣言注重质量和服务。"
+    "zh": "我们公司的使命宣言注重质量和服务。",
+    "other": [
+      {
+        "for": [
+          "企业使命宣言"
+        ],
+        "en": "The mission statement hangs on the office wall.",
+        "zh": "企业使命宣言挂在办公室墙上。",
+        "none": "直观短语"
+      }
+    ]
   },
   "mistake for": {
     "en": "People often mistake him for his twin brother.",
@@ -55567,7 +55876,17 @@
   },
   "central processing unit": {
     "en": "The central processing unit carries out most of a computer's instructions.",
-    "zh": "中央处理器执行计算机的大部分指令。"
+    "zh": "中央处理器执行计算机的大部分指令。",
+    "other": [
+      {
+        "for": [
+          "中央处理器（缩写 CPU）"
+        ],
+        "en": "The central processing unit runs every instruction.",
+        "zh": "中央处理器执行每一条指令。",
+        "none": "直观短语"
+      }
+    ]
   },
   "central station": {
     "en": "The central station supplies electricity to the whole industrial district.",
@@ -62180,7 +62499,17 @@
   },
   "business plan": {
     "en": "The bank asked to see our business plan before lending money.",
-    "zh": "银行要求在放贷前查看我们的商业计划书。"
+    "zh": "银行要求在放贷前查看我们的商业计划书。",
+    "other": [
+      {
+        "for": [
+          "商业计划书"
+        ],
+        "en": "The bank asked to see our business plan.",
+        "zh": "银行要求看我们的商业计划书。",
+        "none": "直观短语"
+      }
+    ]
   },
   "business studies": {
     "en": "She chose business studies as one of her main subjects.",
@@ -65189,7 +65518,17 @@
   },
   "inner city": {
     "en": "Many schools in the inner city lack money and resources.",
-    "zh": "市中心贫民区的许多学校缺乏资金和资源。"
+    "zh": "市中心贫民区的许多学校缺乏资金和资源。",
+    "other": [
+      {
+        "for": [
+          "内城，旧城区"
+        ],
+        "en": "New parks have changed the inner city.",
+        "zh": "新公园改变了旧城区。",
+        "none": "直观短语"
+      }
+    ]
   },
   "inorganic chemistry": {
     "en": "She is taking a course in inorganic chemistry this term.",
@@ -71059,7 +71398,17 @@
   },
   "operating system": {
     "en": "You should update the operating system to fix these security problems.",
-    "zh": "你应该更新操作系统来解决这些安全问题。"
+    "zh": "你应该更新操作系统来解决这些安全问题。",
+    "other": [
+      {
+        "for": [
+          "操作系统（缩写 OS）"
+        ],
+        "en": "The operating system starts first.",
+        "zh": "操作系统最先启动。",
+        "none": "直观短语"
+      }
+    ]
   },
   "operation manager": {
     "en": "The operation manager is responsible for the daily running of the factory.",
@@ -71247,7 +71596,17 @@
   },
   "market research": {
     "en": "We did market research before launching the new product.",
-    "zh": "我们在推出新产品前做了市场调查。"
+    "zh": "我们在推出新产品前做了市场调查。",
+    "other": [
+      {
+        "for": [
+          "市场调研"
+        ],
+        "en": "Market research showed that people wanted a smaller size.",
+        "zh": "市场调研显示人们想要小一号的。",
+        "none": "直观短语"
+      }
+    ]
   },
   "market-research department": {
     "en": "The market-research department is analyzing the latest customer survey.",
@@ -71553,7 +71912,17 @@
   },
   "public sector": {
     "en": "Many graduates prefer stable jobs in the public sector.",
-    "zh": "许多毕业生更喜欢公共部门的稳定工作。"
+    "zh": "许多毕业生更喜欢公共部门的稳定工作。",
+    "other": [
+      {
+        "for": [
+          "公共部门（政府所有）"
+        ],
+        "en": "State schools are in the public sector.",
+        "zh": "公立学校属于公共部门。",
+        "none": "直观短语"
+      }
+    ]
   },
   "public service": {
     "en": "The library provides a valuable public service to local residents.",
@@ -73285,7 +73654,17 @@
   },
   "El Nino": {
     "en": "El Nino can cause serious floods and droughts around the world.",
-    "zh": "厄尔尼诺现象会在世界各地引发严重的洪涝和干旱。"
+    "zh": "厄尔尼诺现象会在世界各地引发严重的洪涝和干旱。",
+    "other": [
+      {
+        "for": [
+          "厄尔尼诺（太平洋海水异常变暖，也写作 El Niño）"
+        ],
+        "en": "El Nino can bring drought to Australia.",
+        "zh": "厄尔尼诺会给澳大利亚带来干旱。",
+        "none": "直观短语"
+      }
+    ]
   },
   "English channel": {
     "en": "She became the youngest person to swim across the English Channel.",
@@ -75642,7 +76021,17 @@
   },
   "hash table": {
     "en": "A hash table gives fast average lookup for user records.",
-    "zh": "哈希表能以很快的平均速度查找用户记录。"
+    "zh": "哈希表能以很快的平均速度查找用户记录。",
+    "other": [
+      {
+        "for": [
+          "哈希表，散列表"
+        ],
+        "en": "A hash table finds items very quickly.",
+        "zh": "哈希表查找数据非常快。",
+        "none": "直观短语"
+      }
+    ]
   },
   "hash function": {
     "en": "A good hash function spreads keys evenly across all buckets.",
@@ -75782,7 +76171,17 @@
   },
   "two's complement": {
     "en": "Most computers represent negative integers using two's complement.",
-    "zh": "大多数计算机使用补码表示负整数。"
+    "zh": "大多数计算机使用补码表示负整数。",
+    "other": [
+      {
+        "for": [
+          "补码（表示负数的方法）"
+        ],
+        "en": "Two's complement lets us store negative numbers.",
+        "zh": "用补码可以存储负数。",
+        "none": "直观短语"
+      }
+    ]
   },
   "set bit": {
     "en": "The loop removes one set bit during every iteration.",
@@ -75790,11 +76189,31 @@
   },
   "least significant bit": {
     "en": "The least significant bit tells whether an integer is odd.",
-    "zh": "最低有效位能说明一个整数是否为奇数。"
+    "zh": "最低有效位能说明一个整数是否为奇数。",
+    "other": [
+      {
+        "for": [
+          "最低有效位（缩写 LSB）"
+        ],
+        "en": "The least significant bit is on the right.",
+        "zh": "最低有效位在最右边。",
+        "none": "直观短语"
+      }
+    ]
   },
   "most significant bit": {
     "en": "In signed formats, the most significant bit often indicates the sign.",
-    "zh": "在有符号格式中，最高有效位通常表示正负号。"
+    "zh": "在有符号格式中，最高有效位通常表示正负号。",
+    "other": [
+      {
+        "for": [
+          "最高有效位（缩写 MSB）"
+        ],
+        "en": "The most significant bit is on the left.",
+        "zh": "最高有效位在最左边。",
+        "none": "直观短语"
+      }
+    ]
   },
   "prime factorization": {
     "en": "The prime factorization of sixty includes two, three, and five.",
@@ -76316,7 +76735,17 @@
   },
   "base case": {
     "en": "The base case returns zero when the list is empty.",
-    "zh": "当列表为空时，边界条件返回零。"
+    "zh": "当列表为空时，边界条件返回零。",
+    "other": [
+      {
+        "for": [
+          "基本情形（递归停止的条件）"
+        ],
+        "en": "Without a base case, the function never stops.",
+        "zh": "没有基本情形，函数就永远停不下来。",
+        "none": "直观短语"
+      }
+    ]
   },
   "optimal substructure": {
     "en": "Shortest paths show optimal substructure in this road network.",
@@ -77210,7 +77639,17 @@
   },
   "interrupt service routine": {
     "en": "Keep each interrupt service routine short to avoid delaying other events.",
-    "zh": "每个中断处理函数都应保持简短，以免延误其他事件。"
+    "zh": "每个中断处理函数都应保持简短，以免延误其他事件。",
+    "other": [
+      {
+        "for": [
+          "中断服务程序（缩写 ISR）"
+        ],
+        "en": "The interrupt service routine deals with the error.",
+        "zh": "中断服务程序处理这个错误。",
+        "none": "直观短语"
+      }
+    ]
   },
   "interrupt vector table": {
     "en": "The startup code relocates the interrupt vector table into RAM.",
@@ -81556,7 +81995,17 @@
   },
   "topographic map": {
     "en": "The topographic map shows a steep valley beyond the pass.",
-    "zh": "地形图显示垭口那边是一道陡峭山谷。"
+    "zh": "地形图显示垭口那边是一道陡峭山谷。",
+    "other": [
+      {
+        "for": [
+          "地形图"
+        ],
+        "en": "Hikers often carry a topographic map.",
+        "zh": "徒步的人常常带着地形图。",
+        "none": "直观短语"
+      }
+    ]
   },
   "compass bearing": {
     "en": "In thick fog, we followed a compass bearing toward camp.",
@@ -84437,7 +84886,17 @@
   },
   "mid-ocean ridge": {
     "en": "Hot magma rises along the mid-ocean ridge and forms new sea floor.",
-    "zh": "炽热的岩浆沿洋中脊上涌，形成新的海底。"
+    "zh": "炽热的岩浆沿洋中脊上涌，形成新的海底。",
+    "other": [
+      {
+        "for": [
+          "大洋中脊"
+        ],
+        "en": "Lava comes up along the mid-ocean ridge.",
+        "zh": "熔岩沿着大洋中脊涌出。",
+        "none": "直观短语"
+      }
+    ]
   },
   "low velocity layer,LVL": {
     "en": "Seismic waves slow down when they pass through a low velocity layer.",
@@ -86829,7 +87288,17 @@
   },
   "random access memory": {
     "en": "Adding more random access memory can help your computer run faster.",
-    "zh": "增加内存可以让你的电脑运行得更快。"
+    "zh": "增加内存可以让你的电脑运行得更快。",
+    "other": [
+      {
+        "for": [
+          "随机存取存储器，内存（缩写 RAM）"
+        ],
+        "en": "Random access memory loses its data without power.",
+        "zh": "断电后，内存里的数据会丢失。",
+        "none": "直观短语"
+      }
+    ]
   },
   "earthquake force": {
     "en": "Engineers designed the bridge to withstand a strong earthquake force.",
@@ -90563,7 +91032,18 @@
   },
   "contour line": {
     "en": "Each contour line connects places with the same measured value.",
-    "zh": "每条等值线连接测量值相同的各个位置。"
+    "zh": "每条等值线连接测量值相同的各个位置。",
+    "other": [
+      {
+        "for": [
+          "等高线"
+        ],
+        "en": "Contour lines close together show a steep slope.",
+        "zh": "等高线密集表示坡很陡。",
+        "form": "contour lines",
+        "none": "直观短语"
+      }
+    ]
   },
   "contour map": {
     "en": "The contour map clearly shows where the readings are highest.",
@@ -92271,7 +92751,17 @@
   },
   "urban renewal": {
     "en": "The urban renewal project brought new life to the old waterfront.",
-    "zh": "这个城市更新项目让老滨水区焕发了新生。"
+    "zh": "这个城市更新项目让老滨水区焕发了新生。",
+    "other": [
+      {
+        "for": [
+          "旧城改造，城市更新"
+        ],
+        "en": "Urban renewal turned the docks into flats.",
+        "zh": "旧城改造把码头变成了公寓。",
+        "none": "直观短语"
+      }
+    ]
   },
   "architectural language": {
     "en": "The new wing shares the same architectural language as the original hall.",
@@ -98927,7 +99417,17 @@
   },
   "prime meridian": {
     "en": "The prime meridian passes through Greenwich in London.",
-    "zh": "本初子午线穿过伦敦的格林尼治。"
+    "zh": "本初子午线穿过伦敦的格林尼治。",
+    "other": [
+      {
+        "for": [
+          "本初子午线（0 度经线）"
+        ],
+        "en": "The prime meridian passes through London.",
+        "zh": "本初子午线穿过伦敦。",
+        "none": "直观短语"
+      }
+    ]
   },
   "child's play": {
     "en": "For an experienced cook, making this soup is child's play.",
@@ -99785,7 +100285,17 @@
   },
   "plate tectonics": {
     "en": "The theory of plate tectonics explains why earthquakes cluster along certain belts.",
-    "zh": "板块构造学理论解释了地震为何集中在某些地带。"
+    "zh": "板块构造学理论解释了地震为何集中在某些地带。",
+    "other": [
+      {
+        "for": [
+          "板块构造学说"
+        ],
+        "en": "Plate tectonics explains how mountains form.",
+        "zh": "板块构造学说解释了山脉如何形成。",
+        "none": "直观短语"
+      }
+    ]
   },
   "plate collision": {
     "en": "The Himalayas were raised by a plate collision millions of years ago.",
@@ -100788,7 +101298,17 @@
   },
   "hot spot": {
     "en": "The island chain formed as a plate moved over a hot spot.",
-    "zh": "这串岛链是板块移过一个热点时形成的。"
+    "zh": "这串岛链是板块移过一个热点时形成的。",
+    "other": [
+      {
+        "for": [
+          "热点（地幔中特别热的地方）"
+        ],
+        "en": "Hawaii sits above a hot spot.",
+        "zh": "夏威夷位于一个热点之上。",
+        "none": "直观短语"
+      }
+    ]
   },
   "hot plume": {
     "en": "The computer model shows a hot plume rising from deep underground.",
@@ -104685,7 +105205,17 @@
   },
   "pressure group": {
     "en": "A local pressure group is campaigning for cleaner air in the city.",
-    "zh": "当地一个压力团体正在为改善城市空气质量奔走呼吁。"
+    "zh": "当地一个压力团体正在为改善城市空气质量奔走呼吁。",
+    "other": [
+      {
+        "for": [
+          "压力团体（影响企业或政府的组织）"
+        ],
+        "en": "The pressure group asked people not to buy the shoes.",
+        "zh": "这个压力团体呼吁人们不要买这款鞋。",
+        "none": "直观短语"
+      }
+    ]
   },
   "prime time": {
     "en": "The nature show will be broadcast during prime time on Sunday.",
@@ -104697,7 +105227,17 @@
   },
   "public relations": {
     "en": "He works in public relations for a large toy company.",
-    "zh": "他在一家大型玩具公司从事公关工作。"
+    "zh": "他在一家大型玩具公司从事公关工作。",
+    "other": [
+      {
+        "for": [
+          "公共关系（缩写 PR）"
+        ],
+        "en": "Good public relations calmed the customers.",
+        "zh": "良好的公关安抚了顾客。",
+        "none": "直观短语"
+      }
+    ]
   },
   "question mark": {
     "en": "There is still a question mark over the date of the match.",
@@ -107316,6 +107856,14 @@
         ],
         "en": "The trade union asked for higher pay.",
         "zh": "工会要求加薪。",
+        "none": "直观短语"
+      },
+      {
+        "for": [
+          "工会"
+        ],
+        "en": "The trade union asked for higher pay.",
+        "zh": "工会要求提高工资。",
         "none": "直观短语"
       }
     ]
@@ -123895,7 +124443,17 @@
   },
   "line manager": {
     "en": "You should talk to your line manager about your holiday.",
-    "zh": "休假的事你应该跟直属上司说。"
+    "zh": "休假的事你应该跟直属上司说。",
+    "other": [
+      {
+        "for": [
+          "直属经理"
+        ],
+        "en": "My line manager approved the holiday.",
+        "zh": "我的直属经理批准了假期。",
+        "none": "直观短语"
+      }
+    ]
   },
   "team leader": {
     "en": "Our team leader checks in with everyone on Monday.",
@@ -127625,7 +128183,17 @@
   },
   "private sector": {
     "en": "Most jobs are in the private sector.",
-    "zh": "大多数工作岗位在私营部门。"
+    "zh": "大多数工作岗位在私营部门。",
+    "other": [
+      {
+        "for": [
+          "私营部门"
+        ],
+        "en": "Most jobs are in the private sector.",
+        "zh": "大多数工作在私营部门。",
+        "none": "直观短语"
+      }
+    ]
   },
   "hard disc": {
     "en": "All my photos are on this hard disc.",
@@ -128160,7 +128728,17 @@
   },
   "real number": {
     "en": "The square of a real number is never negative.",
-    "zh": "实数的平方不会是负数。"
+    "zh": "实数的平方不会是负数。",
+    "other": [
+      {
+        "for": [
+          "实数（可带小数）"
+        ],
+        "en": "The price is a real number.",
+        "zh": "价格是一个实数。",
+        "none": "直观短语"
+      }
+    ]
   },
   "prime number": {
     "en": "Seven is a prime number.",
@@ -129617,7 +130195,17 @@
   },
   "carrying capacity": {
     "en": "The population has reached the carrying capacity.",
-    "zh": "种群数量达到了环境容纳量。"
+    "zh": "种群数量达到了环境容纳量。",
+    "other": [
+      {
+        "for": [
+          "承载力，容量"
+        ],
+        "en": "The beach has reached its carrying capacity.",
+        "zh": "这片海滩已达到承载上限。",
+        "none": "直观短语"
+      }
+    ]
   },
   "food web": {
     "en": "A food web joins many food chains.",
@@ -129801,7 +130389,17 @@
   },
   "external cost": {
     "en": "Smoke is an external cost of the factory.",
-    "zh": "烟尘是这家工厂的外部成本。"
+    "zh": "烟尘是这家工厂的外部成本。",
+    "other": [
+      {
+        "for": [
+          "外部成本（由社会承担）"
+        ],
+        "en": "Pollution is an external cost.",
+        "zh": "污染是一种外部成本。",
+        "none": "直观短语"
+      }
+    ]
   },
   "social benefit": {
     "en": "The social benefit of vaccines is huge.",
@@ -129883,19 +130481,59 @@
   },
   "fixed cost": {
     "en": "Rent is a fixed cost.",
-    "zh": "租金是固定成本。"
+    "zh": "租金是固定成本。",
+    "other": [
+      {
+        "for": [
+          "固定成本"
+        ],
+        "en": "Rent is a fixed cost.",
+        "zh": "租金是固定成本。",
+        "none": "直观短语"
+      }
+    ]
   },
   "variable cost": {
     "en": "Flour is a variable cost for a baker.",
-    "zh": "面粉是面包店的可变成本。"
+    "zh": "面粉是面包店的可变成本。",
+    "other": [
+      {
+        "for": [
+          "可变成本"
+        ],
+        "en": "Flour is a variable cost for a bakery.",
+        "zh": "对面包店来说，面粉是可变成本。",
+        "none": "直观短语"
+      }
+    ]
   },
   "total cost": {
     "en": "Total cost rises with output.",
-    "zh": "总成本随产量增加。"
+    "zh": "总成本随产量增加。",
+    "other": [
+      {
+        "for": [
+          "总成本"
+        ],
+        "en": "The total cost rises with output.",
+        "zh": "总成本随产量上升。",
+        "none": "直观短语"
+      }
+    ]
   },
   "average cost": {
     "en": "The average cost falls as output grows.",
-    "zh": "产量增加时，平均成本下降。"
+    "zh": "产量增加时，平均成本下降。",
+    "other": [
+      {
+        "for": [
+          "平均成本"
+        ],
+        "en": "The average cost of each cup is two dollars.",
+        "zh": "每只杯子的平均成本是两美元。",
+        "none": "直观短语"
+      }
+    ]
   },
   "average revenue": {
     "en": "Average revenue is the same as the price.",
@@ -129911,7 +130549,17 @@
   },
   "diseconomies of scale": {
     "en": "A firm that grows too big has diseconomies of scale.",
-    "zh": "企业过大就会出现规模不经济。"
+    "zh": "企业过大就会出现规模不经济。",
+    "other": [
+      {
+        "for": [
+          "规模不经济"
+        ],
+        "en": "Poor communication causes diseconomies of scale.",
+        "zh": "沟通不畅会造成规模不经济。",
+        "none": "直观短语"
+      }
+    ]
   },
   "returns to scale": {
     "en": "Doubling all inputs shows the returns to scale.",
@@ -130027,7 +130675,17 @@
   },
   "gross national income": {
     "en": "Gross national income includes money earned abroad.",
-    "zh": "国民总收入包括在国外挣的钱。"
+    "zh": "国民总收入包括在国外挣的钱。",
+    "other": [
+      {
+        "for": [
+          "国民总收入（缩写 GNI）"
+        ],
+        "en": "Gross national income includes money earned abroad.",
+        "zh": "国民总收入包括在国外赚的钱。",
+        "none": "直观短语"
+      }
+    ]
   },
   "national income": {
     "en": "National income fell during the crisis.",
@@ -130159,7 +130817,17 @@
   },
   "multinational company": {
     "en": "The multinational company has offices in 40 countries.",
-    "zh": "这家跨国公司在 40 个国家设有办事处。"
+    "zh": "这家跨国公司在 40 个国家设有办事处。",
+    "other": [
+      {
+        "for": [
+          "跨国公司"
+        ],
+        "en": "The multinational company moved its factory to Vietnam.",
+        "zh": "这家跨国公司把工厂搬到了越南。",
+        "none": "直观短语"
+      }
+    ]
   },
   "foreign direct investment": {
     "en": "The new law attracts foreign direct investment.",
@@ -134088,5 +134756,1325 @@
       "mistook",
       "for"
     ]
+  },
+  "added value": {
+    "en": "Good design gives a chair added value.",
+    "zh": "好的设计给椅子带来附加值。"
+  },
+  "primary sector": {
+    "en": "Farms belong to the primary sector.",
+    "zh": "农场属于第一产业。"
+  },
+  "secondary sector": {
+    "en": "Factories belong to the secondary sector.",
+    "zh": "工厂属于第二产业。"
+  },
+  "tertiary sector": {
+    "en": "Banks belong to the tertiary sector.",
+    "zh": "银行属于第三产业。"
+  },
+  "corporate social responsibility": {
+    "en": "The company takes corporate social responsibility seriously.",
+    "zh": "这家公司认真对待企业社会责任。"
+  },
+  "sole trader": {
+    "en": "The sole trader keeps all the profit.",
+    "zh": "个体经营者独享全部利润。"
+  },
+  "private limited company": {
+    "en": "The family owns a private limited company.",
+    "zh": "这家人拥有一家私人有限公司。"
+  },
+  "public limited company": {
+    "en": "Anyone can buy shares in a public limited company.",
+    "zh": "谁都可以买上市公司的股票。"
+  },
+  "unlimited liability": {
+    "en": "A sole trader has unlimited liability.",
+    "zh": "个体经营者承担无限责任。"
+  },
+  "social enterprise": {
+    "en": "The social enterprise trains homeless people.",
+    "zh": "这家社会企业培训无家可归的人。"
+  },
+  "internal growth": {
+    "en": "Opening new shops is internal growth.",
+    "zh": "开新店属于内部增长。"
+  },
+  "external growth": {
+    "en": "Buying another firm is external growth.",
+    "zh": "收购另一家公司属于外部增长。"
+  },
+  "horizontal integration": {
+    "en": "Two airlines joining is horizontal integration.",
+    "zh": "两家航空公司合并是横向整合。"
+  },
+  "vertical integration": {
+    "en": "A bakery buying a farm is vertical integration.",
+    "zh": "面包厂收购农场是纵向整合。"
+  },
+  "capital employed": {
+    "en": "Capital employed is one way to measure size.",
+    "zh": "投入资本是衡量规模的一种办法。"
+  },
+  "organisational structure": {
+    "en": "The organisational structure shows who reports to whom.",
+    "zh": "组织结构说明谁向谁汇报。"
+  },
+  "organisation chart": {
+    "en": "The organisation chart has five levels.",
+    "zh": "这张组织架构图有五个层级。"
+  },
+  "span of control": {
+    "en": "The manager has a span of control of eight.",
+    "zh": "这位经理的管理幅度是八个人。"
+  },
+  "autocratic leadership": {
+    "en": "Autocratic leadership works in an emergency.",
+    "zh": "专制型领导适合紧急情况。"
+  },
+  "democratic leadership": {
+    "en": "Democratic leadership asks workers for ideas.",
+    "zh": "民主型领导会征求员工的意见。"
+  },
+  "person specification": {
+    "en": "The person specification asks for two languages.",
+    "zh": "任职要求写明要会两种语言。"
+  },
+  "internal recruitment": {
+    "en": "Internal recruitment is quicker and cheaper.",
+    "zh": "内部招聘又快又省钱。"
+  },
+  "external recruitment": {
+    "en": "External recruitment brings in new ideas.",
+    "zh": "外部招聘能带来新想法。"
+  },
+  "induction training": {
+    "en": "Induction training lasts one day.",
+    "zh": "入职培训为期一天。"
+  },
+  "off-the-job training": {
+    "en": "Off-the-job training takes place at a college.",
+    "zh": "脱产培训在学院进行。"
+  },
+  "hierarchy of needs": {
+    "en": "Food is at the bottom of the hierarchy of needs.",
+    "zh": "食物位于需求层次的底部。"
+  },
+  "labour turnover": {
+    "en": "Low pay leads to high labour turnover.",
+    "zh": "工资低会导致员工流动率高。"
+  },
+  "piece rate": {
+    "en": "On piece rate, faster workers earn more.",
+    "zh": "实行计件工资时，手快的人赚得多。"
+  },
+  "job rotation": {
+    "en": "Job rotation stops people from getting bored.",
+    "zh": "岗位轮换能避免人们厌倦。"
+  },
+  "job enrichment": {
+    "en": "Job enrichment gives workers harder tasks.",
+    "zh": "工作丰富化让员工承担更难的任务。"
+  },
+  "job satisfaction": {
+    "en": "Good teams have high job satisfaction.",
+    "zh": "好团队的工作满意度高。"
+  },
+  "communication barrier": {
+    "en": "Language can be a communication barrier.",
+    "zh": "语言可能成为沟通障碍。"
+  },
+  "customer loyalty": {
+    "en": "A points card builds customer loyalty.",
+    "zh": "积分卡能培养顾客忠诚度。"
+  },
+  "mass market": {
+    "en": "This cheap watch is made for the mass market.",
+    "zh": "这款便宜的手表面向大众市场。"
+  },
+  "market segment": {
+    "en": "Families are our largest market segment.",
+    "zh": "家庭是我们最大的细分市场。"
+  },
+  "primary research": {
+    "en": "An interview is primary research.",
+    "zh": "访谈属于一手调研。"
+  },
+  "secondary research": {
+    "en": "Reading old reports is secondary research.",
+    "zh": "阅读旧报告属于二手调研。"
+  },
+  "marketing mix": {
+    "en": "Price is one part of the marketing mix.",
+    "zh": "价格是营销组合的一部分。"
+  },
+  "brand image": {
+    "en": "The scandal hurt the brand image.",
+    "zh": "丑闻损害了品牌形象。"
+  },
+  "product life cycle": {
+    "en": "Growth is a stage of the product life cycle.",
+    "zh": "成长是产品生命周期的一个阶段。"
+  },
+  "extension strategy": {
+    "en": "A new flavour is an extension strategy.",
+    "zh": "推出新口味是一种延长策略。"
+  },
+  "competitive pricing": {
+    "en": "Competitive pricing follows what other shops charge.",
+    "zh": "竞争性定价参照其他商店的价格。"
+  },
+  "penetration pricing": {
+    "en": "Penetration pricing starts with a very low price.",
+    "zh": "渗透定价一开始价格很低。"
+  },
+  "price skimming": {
+    "en": "Price skimming works for new phones.",
+    "zh": "撇脂定价适合新手机。"
+  },
+  "sales promotion": {
+    "en": "The sales promotion gave a free cup with every tea.",
+    "zh": "促销活动是每买一杯茶送一个杯子。"
+  },
+  "point of sale": {
+    "en": "There are sweets at the point of sale.",
+    "zh": "收银处摆着糖果。"
+  },
+  "job production": {
+    "en": "A wedding dress is made by job production.",
+    "zh": "婚纱采用单件生产。"
+  },
+  "batch production": {
+    "en": "Bread is made by batch production.",
+    "zh": "面包采用分批生产。"
+  },
+  "flow production": {
+    "en": "Cars are made by flow production.",
+    "zh": "汽车采用流水线生产。"
+  },
+  "lean production": {
+    "en": "Lean production cuts waste.",
+    "zh": "精益生产能减少浪费。"
+  },
+  "stock control": {
+    "en": "Good stock control saves money.",
+    "zh": "良好的库存控制能省钱。"
+  },
+  "total quality management": {
+    "en": "Total quality management involves everyone.",
+    "zh": "全面质量管理需要所有人参与。"
+  },
+  "computer-aided design": {
+    "en": "Computer-aided design shows the car in 3D.",
+    "zh": "计算机辅助设计能立体地展示汽车。"
+  },
+  "capacity utilisation": {
+    "en": "Capacity utilisation fell to 60%.",
+    "zh": "产能利用率降到了 60%。"
+  },
+  "break-even chart": {
+    "en": "Draw the break-even chart for the bakery.",
+    "zh": "画出这家面包店的盈亏平衡图。"
+  },
+  "start-up capital": {
+    "en": "She borrowed the start-up capital from her parents.",
+    "zh": "她向父母借了启动资金。"
+  },
+  "retained profit": {
+    "en": "The new oven was paid for with retained profit.",
+    "zh": "新烤箱是用留存利润买的。"
+  },
+  "hire purchase": {
+    "en": "They bought the tractor on hire purchase.",
+    "zh": "他们用分期付款买了拖拉机。"
+  },
+  "trade credit": {
+    "en": "Trade credit gives us thirty days to pay.",
+    "zh": "赊购给我们三十天的付款期。"
+  },
+  "cash flow forecast": {
+    "en": "The cash flow forecast shows a problem in May.",
+    "zh": "现金流预测显示五月会出问题。"
+  },
+  "cash inflow": {
+    "en": "Sales are the main cash inflow.",
+    "zh": "销售是主要的现金流入。"
+  },
+  "cash outflow": {
+    "en": "Rent is a large cash outflow.",
+    "zh": "租金是一大笔现金流出。"
+  },
+  "opening balance": {
+    "en": "The opening balance in June was 2,000 dollars.",
+    "zh": "六月的期初余额是 2000 美元。"
+  },
+  "closing balance": {
+    "en": "The closing balance is carried to the next month.",
+    "zh": "期末余额转入下个月。"
+  },
+  "statement of profit or loss": {
+    "en": "The statement of profit or loss covers one year.",
+    "zh": "利润表反映一年的情况。"
+  },
+  "statement of financial position": {
+    "en": "The statement of financial position lists what the firm owns.",
+    "zh": "财务状况表列出公司拥有的东西。"
+  },
+  "non-current asset": {
+    "en": "A machine is a non-current asset.",
+    "zh": "机器是非流动资产。"
+  },
+  "current asset": {
+    "en": "Cash is a current asset.",
+    "zh": "现金是流动资产。"
+  },
+  "current liability": {
+    "en": "An overdraft is a current liability.",
+    "zh": "透支是流动负债。"
+  },
+  "trade receivables": {
+    "en": "Trade receivables are what customers owe us.",
+    "zh": "应收账款是顾客欠我们的钱。"
+  },
+  "trade payables": {
+    "en": "Trade payables are what we owe suppliers.",
+    "zh": "应付账款是我们欠供应商的钱。"
+  },
+  "gross profit margin": {
+    "en": "The gross profit margin is 40%.",
+    "zh": "毛利率是 40%。"
+  },
+  "return on capital employed": {
+    "en": "A higher return on capital employed attracts investors.",
+    "zh": "资本回报率越高，越吸引投资者。"
+  },
+  "acid test ratio": {
+    "en": "The acid test ratio leaves out inventory.",
+    "zh": "速动比率不计库存。"
+  },
+  "corporation tax": {
+    "en": "The firm pays corporation tax on its profit.",
+    "zh": "公司要为利润缴纳企业所得税。"
+  },
+  "import tariff": {
+    "en": "The import tariff protects local farmers.",
+    "zh": "进口关税保护本地农民。"
+  },
+  "child labour": {
+    "en": "The law forbids child labour.",
+    "zh": "法律禁止使用童工。"
+  },
+  "fair trade": {
+    "en": "Fair trade coffee gives farmers a better price.",
+    "zh": "公平贸易咖啡让农民卖出更好的价钱。"
+  },
+  "consumer protection": {
+    "en": "Consumer protection laws ban false adverts.",
+    "zh": "消费者保护法禁止虚假广告。"
+  },
+  "logical shift": {
+    "en": "A logical shift to the left doubles the number.",
+    "zh": "逻辑左移一位，数值变成两倍。"
+  },
+  "colour depth": {
+    "en": "A colour depth of 8 bits gives 256 colours.",
+    "zh": "8 位色深可以表示 256 种颜色。"
+  },
+  "bitmap image": {
+    "en": "A bitmap image is made of pixels.",
+    "zh": "位图由像素组成。"
+  },
+  "vector graphic": {
+    "en": "A vector graphic stays sharp when you enlarge it.",
+    "zh": "矢量图放大后仍然清晰。"
+  },
+  "sample rate": {
+    "en": "A higher sample rate gives better sound.",
+    "zh": "采样率越高，音质越好。"
+  },
+  "sample resolution": {
+    "en": "CDs use a sample resolution of 16 bits.",
+    "zh": "CD 的采样精度是 16 位。"
+  },
+  "run-length encoding": {
+    "en": "Run-length encoding stores repeated values once.",
+    "zh": "行程编码把重复的值只存一次。"
+  },
+  "file size": {
+    "en": "Check the file size before you send it.",
+    "zh": "发送前先看看文件大小。"
+  },
+  "floating point": {
+    "en": "Computers store decimals in floating point form.",
+    "zh": "计算机以浮点形式存储小数。"
+  },
+  "rounding error": {
+    "en": "A rounding error can grow after many steps.",
+    "zh": "经过多步计算，舍入误差会变大。"
+  },
+  "data transmission": {
+    "en": "A long cable slows data transmission.",
+    "zh": "线缆太长会减慢数据传输。"
+  },
+  "packet switching": {
+    "en": "The internet works by packet switching.",
+    "zh": "互联网靠分组交换工作。"
+  },
+  "serial transmission": {
+    "en": "Serial transmission sends one bit at a time.",
+    "zh": "串行传输一次发送一位。"
+  },
+  "parallel transmission": {
+    "en": "Parallel transmission sends many bits at once.",
+    "zh": "并行传输同时发送多位。"
+  },
+  "parity check": {
+    "en": "The parity check found an error.",
+    "zh": "奇偶校验发现了一处错误。"
+  },
+  "parity bit": {
+    "en": "The parity bit makes the number of ones even.",
+    "zh": "奇偶校验位使 1 的个数为偶数。"
+  },
+  "echo check": {
+    "en": "In an echo check, the data comes back to the sender.",
+    "zh": "在回送校验中，数据会发回给发送方。"
+  },
+  "check digit": {
+    "en": "The last number on a barcode is a check digit.",
+    "zh": "条形码的最后一位数字是校验码。"
+  },
+  "automatic repeat request": {
+    "en": "Automatic repeat request sends lost packets again.",
+    "zh": "自动重传请求会重新发送丢失的数据包。"
+  },
+  "local area network": {
+    "en": "Our local area network covers one building.",
+    "zh": "我们的局域网覆盖一栋楼。"
+  },
+  "wide area network": {
+    "en": "The bank uses a wide area network across the country.",
+    "zh": "这家银行使用覆盖全国的广域网。"
+  },
+  "network switch": {
+    "en": "The network switch links all the computers.",
+    "zh": "网络交换机连接所有计算机。"
+  },
+  "network interface card": {
+    "en": "Every computer needs a network interface card.",
+    "zh": "每台计算机都需要网卡。"
+  },
+  "MAC address": {
+    "en": "A MAC address is given when the device is made.",
+    "zh": "物理地址在设备出厂时就分配好了。"
+  },
+  "IP address": {
+    "en": "Your IP address may change every day.",
+    "zh": "你的网络地址可能每天都变。"
+  },
+  "client-server model": {
+    "en": "In a client-server model, the files are on the server.",
+    "zh": "在客户端－服务器模式中，文件放在服务器上。"
+  },
+  "fibre-optic cable": {
+    "en": "Fibre-optic cable carries data as light.",
+    "zh": "光纤电缆用光来传输数据。"
+  },
+  "Von Neumann architecture": {
+    "en": "In Von Neumann architecture, data and programs share one memory.",
+    "zh": "在冯·诺依曼结构中，数据和程序共用一个存储器。"
+  },
+  "arithmetic logic unit": {
+    "en": "The arithmetic logic unit does the sums.",
+    "zh": "算术逻辑单元负责计算。"
+  },
+  "control unit": {
+    "en": "The control unit sends signals to the other parts.",
+    "zh": "控制单元向其他部件发送信号。"
+  },
+  "program counter": {
+    "en": "The program counter holds the address of the next instruction.",
+    "zh": "程序计数器存放下一条指令的地址。"
+  },
+  "address bus": {
+    "en": "The address bus only goes one way.",
+    "zh": "地址总线是单向的。"
+  },
+  "data bus": {
+    "en": "The data bus carries data both ways.",
+    "zh": "数据总线可以双向传输数据。"
+  },
+  "control bus": {
+    "en": "The control bus carries signals from the control unit.",
+    "zh": "控制总线传送控制单元发出的信号。"
+  },
+  "fetch-decode-execute cycle": {
+    "en": "The fetch-decode-execute cycle repeats billions of times a second.",
+    "zh": "取指－译码－执行周期每秒重复数十亿次。"
+  },
+  "instruction set": {
+    "en": "Each type of processor has its own instruction set.",
+    "zh": "每种处理器都有自己的指令集。"
+  },
+  "machine code": {
+    "en": "The processor only understands machine code.",
+    "zh": "处理器只能看懂机器码。"
+  },
+  "clock speed": {
+    "en": "A higher clock speed runs more instructions a second.",
+    "zh": "时钟频率越高，每秒执行的指令越多。"
+  },
+  "embedded system": {
+    "en": "A microwave has an embedded system.",
+    "zh": "微波炉里有嵌入式系统。"
+  },
+  "input device": {
+    "en": "A mouse is an input device.",
+    "zh": "鼠标是一种输入设备。"
+  },
+  "output device": {
+    "en": "A printer is an output device.",
+    "zh": "打印机是一种输出设备。"
+  },
+  "barcode scanner": {
+    "en": "The barcode scanner beeps at each item.",
+    "zh": "条形码扫描器每扫一件商品就响一声。"
+  },
+  "inkjet printer": {
+    "en": "An inkjet printer is good for photos.",
+    "zh": "喷墨打印机适合打照片。"
+  },
+  "primary storage": {
+    "en": "RAM is part of primary storage.",
+    "zh": "随机存取存储器属于主存储器。"
+  },
+  "secondary storage": {
+    "en": "A hard disk is secondary storage.",
+    "zh": "硬盘是辅助存储器。"
+  },
+  "read-only memory": {
+    "en": "The start-up program is in read-only memory.",
+    "zh": "开机程序存放在只读存储器里。"
+  },
+  "hard disk drive": {
+    "en": "The hard disk drive has moving parts.",
+    "zh": "机械硬盘里有会转动的部件。"
+  },
+  "solid-state drive": {
+    "en": "A solid-state drive is fast and quiet.",
+    "zh": "固态硬盘又快又安静。"
+  },
+  "magnetic storage": {
+    "en": "Magnetic storage is cheap for large files.",
+    "zh": "用磁存储存放大文件很便宜。"
+  },
+  "optical storage": {
+    "en": "A DVD is a kind of optical storage.",
+    "zh": "DVD 是一种光存储。"
+  },
+  "virtual memory": {
+    "en": "The computer uses virtual memory when RAM is full.",
+    "zh": "内存满时，计算机会使用虚拟内存。"
+  },
+  "cloud storage": {
+    "en": "I keep my photos in cloud storage.",
+    "zh": "我把照片放在云存储里。"
+  },
+  "system software": {
+    "en": "An operating system is system software.",
+    "zh": "操作系统是系统软件。"
+  },
+  "application software": {
+    "en": "A word processor is application software.",
+    "zh": "文字处理程序是应用软件。"
+  },
+  "utility software": {
+    "en": "Anti-virus tools are utility software.",
+    "zh": "杀毒工具属于实用工具软件。"
+  },
+  "graphical user interface": {
+    "en": "A graphical user interface has windows and icons.",
+    "zh": "图形用户界面有窗口和图标。"
+  },
+  "command line interface": {
+    "en": "You type commands into a command line interface.",
+    "zh": "在命令行界面里输入命令。"
+  },
+  "memory management": {
+    "en": "Memory management stops programs from using the same space.",
+    "zh": "内存管理防止程序占用同一块空间。"
+  },
+  "process scheduling": {
+    "en": "Process scheduling decides which program runs next.",
+    "zh": "进程调度决定接下来运行哪个程序。"
+  },
+  "high-level language": {
+    "en": "Python is a high-level language.",
+    "zh": "Python 是一种高级语言。"
+  },
+  "low-level language": {
+    "en": "A low-level language is close to machine code.",
+    "zh": "低级语言接近机器码。"
+  },
+  "assembly language": {
+    "en": "Assembly language uses short codes such as ADD.",
+    "zh": "汇编语言使用 ADD 这样的短代码。"
+  },
+  "executable file": {
+    "en": "Double-click the executable file to run it.",
+    "zh": "双击可执行文件来运行它。"
+  },
+  "integrated development environment": {
+    "en": "An integrated development environment helps you find errors.",
+    "zh": "集成开发环境能帮你找出错误。"
+  },
+  "run-time error": {
+    "en": "Dividing by zero causes a run-time error.",
+    "zh": "除以零会引起运行时错误。"
+  },
+  "syntax error": {
+    "en": "A missing bracket is a syntax error.",
+    "zh": "漏写括号是语法错误。"
+  },
+  "logic error": {
+    "en": "A logic error gives the wrong answer without a warning.",
+    "zh": "逻辑错误会得出错误结果，却没有提示。"
+  },
+  "World Wide Web": {
+    "en": "The World Wide Web began in 1989.",
+    "zh": "万维网诞生于 1989 年。"
+  },
+  "web browser": {
+    "en": "Open the page in a web browser.",
+    "zh": "用浏览器打开这个网页。"
+  },
+  "uniform resource locator": {
+    "en": "A uniform resource locator is the address of a web page.",
+    "zh": "统一资源定位符就是网页的地址。"
+  },
+  "domain name": {
+    "en": "The company bought a short domain name.",
+    "zh": "这家公司买了一个简短的域名。"
+  },
+  "domain name server": {
+    "en": "The domain name server finds the IP address.",
+    "zh": "域名服务器查找 IP 地址。"
+  },
+  "persistent cookie": {
+    "en": "A persistent cookie keeps you logged in.",
+    "zh": "这种长期保存的小文件让你保持登录。"
+  },
+  "digital currency": {
+    "en": "Some shops accept digital currency.",
+    "zh": "有些商店接受数字货币。"
+  },
+  "cyber security": {
+    "en": "The bank spends a lot on cyber security.",
+    "zh": "这家银行在网络安全上花费很多。"
+  },
+  "brute-force attack": {
+    "en": "A long password stops a brute-force attack.",
+    "zh": "长密码能抵挡暴力破解。"
+  },
+  "data interception": {
+    "en": "Encryption protects you from data interception.",
+    "zh": "加密能防止数据被截取。"
+  },
+  "denial of service attack": {
+    "en": "The denial of service attack closed the site for hours.",
+    "zh": "拒绝服务攻击使网站关闭了几个小时。"
+  },
+  "Trojan horse": {
+    "en": "The free game was a Trojan horse.",
+    "zh": "那款免费游戏其实是特洛伊木马。"
+  },
+  "social engineering": {
+    "en": "Social engineering tricks people, not computers.",
+    "zh": "社会工程学骗的是人，不是电脑。"
+  },
+  "proxy server": {
+    "en": "A proxy server hides your address.",
+    "zh": "代理服务器能隐藏你的地址。"
+  },
+  "anti-virus software": {
+    "en": "Keep your anti-virus software up to date.",
+    "zh": "让杀毒软件保持最新。"
+  },
+  "two-step verification": {
+    "en": "Turn on two-step verification for your email.",
+    "zh": "给你的邮箱打开两步验证。"
+  },
+  "access level": {
+    "en": "Students have a lower access level than teachers.",
+    "zh": "学生的访问权限比老师低。"
+  },
+  "privacy settings": {
+    "en": "Check your privacy settings before you post.",
+    "zh": "发布之前先检查隐私设置。"
+  },
+  "data integrity": {
+    "en": "Checks like these protect data integrity.",
+    "zh": "这样的检查能保护数据完整性。"
+  },
+  "automated system": {
+    "en": "An automated system waters the plants.",
+    "zh": "自动化系统给植物浇水。"
+  },
+  "deep learning": {
+    "en": "Deep learning uses many layers.",
+    "zh": "深度学习使用很多层。"
+  },
+  "neural network": {
+    "en": "The neural network learned to read handwriting.",
+    "zh": "这个神经网络学会了认手写字。"
+  },
+  "training data": {
+    "en": "Bad training data gives bad results.",
+    "zh": "训练数据不好，结果就不好。"
+  },
+  "expert system": {
+    "en": "The expert system helps doctors find the illness.",
+    "zh": "专家系统帮助医生找出病因。"
+  },
+  "knowledge base": {
+    "en": "The knowledge base stores all the facts.",
+    "zh": "知识库存放所有的事实。"
+  },
+  "rule base": {
+    "en": "The rule base is a list of IF and THEN rules.",
+    "zh": "规则库是一组“如果……那么……”的规则。"
+  },
+  "structure diagram": {
+    "en": "The structure diagram shows every part of the system.",
+    "zh": "结构图显示系统的每个部分。"
+  },
+  "program development life cycle": {
+    "en": "Testing is a stage in the program development life cycle.",
+    "zh": "测试是程序开发生命周期中的一个阶段。"
+  },
+  "linear search": {
+    "en": "A linear search checks every item in turn.",
+    "zh": "线性查找逐个检查每一项。"
+  },
+  "bubble sort": {
+    "en": "A bubble sort swaps items that are out of order.",
+    "zh": "冒泡排序会交换顺序不对的项。"
+  },
+  "range check": {
+    "en": "A range check allows only marks from 0 to 100.",
+    "zh": "范围检查只允许 0 到 100 的分数。"
+  },
+  "length check": {
+    "en": "The length check needs at least eight characters.",
+    "zh": "长度检查要求至少八个字符。"
+  },
+  "type check": {
+    "en": "A type check stops letters in a number box.",
+    "zh": "类型检查不让数字框里出现字母。"
+  },
+  "presence check": {
+    "en": "A presence check makes sure the box is not empty.",
+    "zh": "存在检查确保输入框不为空。"
+  },
+  "format check": {
+    "en": "A format check looks at how the date is written.",
+    "zh": "格式检查看日期的写法对不对。"
+  },
+  "test data": {
+    "en": "Choose test data that will find mistakes.",
+    "zh": "选择能找出错误的测试数据。"
+  },
+  "normal data": {
+    "en": "The program should accept normal data.",
+    "zh": "程序应当接受正常数据。"
+  },
+  "abnormal data": {
+    "en": "A letter is abnormal data in this box.",
+    "zh": "在这个框里，字母是异常数据。"
+  },
+  "boundary data": {
+    "en": "For marks out of 100, 100 and 101 are boundary data.",
+    "zh": "满分 100 分时，100 和 101 是边界数据。"
+  },
+  "trace table": {
+    "en": "Fill in the trace table line by line.",
+    "zh": "逐行填写跟踪表。"
+  },
+  "dry run": {
+    "en": "Do a dry run before you test the code.",
+    "zh": "测试代码前先人工走查一遍。"
+  },
+  "data type": {
+    "en": "Choose the right data type for a phone number.",
+    "zh": "为电话号码选择合适的数据类型。"
+  },
+  "count-controlled loop": {
+    "en": "Use a count-controlled loop to print ten lines.",
+    "zh": "用计数循环打印十行。"
+  },
+  "condition-controlled loop": {
+    "en": "A condition-controlled loop stops when the answer is right.",
+    "zh": "答案正确时，条件循环就停止。"
+  },
+  "infinite loop": {
+    "en": "The program is stuck in an infinite loop.",
+    "zh": "程序陷入了死循环。"
+  },
+  "return value": {
+    "en": "The return value is the total price.",
+    "zh": "返回值是总价。"
+  },
+  "local variable": {
+    "en": "A local variable only exists inside the function.",
+    "zh": "局部变量只在函数内部存在。"
+  },
+  "global variable": {
+    "en": "Any part of the program can use a global variable.",
+    "zh": "程序的任何部分都能使用全局变量。"
+  },
+  "library routine": {
+    "en": "Use a library routine to round the number.",
+    "zh": "用库函数给这个数取整。"
+  },
+  "two-dimensional array": {
+    "en": "A chessboard fits a two-dimensional array.",
+    "zh": "棋盘适合用二维数组表示。"
+  },
+  "file handling": {
+    "en": "File handling lets a program save its data.",
+    "zh": "文件处理让程序能保存数据。"
+  },
+  "modular programming": {
+    "en": "Modular programming makes large projects easier.",
+    "zh": "模块化编程让大型项目更容易完成。"
+  },
+  "data structure": {
+    "en": "A list is a simple data structure.",
+    "zh": "列表是一种简单的数据结构。"
+  },
+  "linked list": {
+    "en": "Each item in a linked list points to the next one.",
+    "zh": "链表中的每一项都指向下一项。"
+  },
+  "object-oriented programming": {
+    "en": "Java is made for object-oriented programming.",
+    "zh": "Java 是为面向对象编程设计的。"
+  },
+  "relational database": {
+    "en": "A relational database has linked tables.",
+    "zh": "关系数据库里的表是互相关联的。"
+  },
+  "structured query language": {
+    "en": "You can search a database with structured query language.",
+    "zh": "可以用结构化查询语言检索数据库。"
+  },
+  "data redundancy": {
+    "en": "Data redundancy wastes space.",
+    "zh": "数据冗余浪费空间。"
+  },
+  "database management system": {
+    "en": "The database management system controls who sees the data.",
+    "zh": "数据库管理系统控制谁能看到数据。"
+  },
+  "truth table": {
+    "en": "Complete the truth table for the circuit.",
+    "zh": "完成这个电路的真值表。"
+  },
+  "logic circuit": {
+    "en": "The logic circuit uses three gates.",
+    "zh": "这个逻辑电路用了三个门。"
+  },
+  "logic expression": {
+    "en": "Write a logic expression for the alarm.",
+    "zh": "写出这个警报器的逻辑表达式。"
+  },
+  "AND gate": {
+    "en": "An AND gate gives 1 only when both inputs are 1.",
+    "zh": "只有两个输入都为 1 时，与门才输出 1。"
+  },
+  "OR gate": {
+    "en": "An OR gate gives 1 if either input is 1.",
+    "zh": "只要有一个输入为 1，或门就输出 1。"
+  },
+  "NOT gate": {
+    "en": "A NOT gate has only one input.",
+    "zh": "非门只有一个输入。"
+  },
+  "NAND gate": {
+    "en": "A NAND gate is an AND gate followed by a NOT gate.",
+    "zh": "与非门就是与门后面接一个非门。"
+  },
+  "NOR gate": {
+    "en": "A NOR gate gives 1 only when both inputs are 0.",
+    "zh": "只有两个输入都为 0 时，或非门才输出 1。"
+  },
+  "XOR gate": {
+    "en": "An XOR gate gives 1 when the inputs are different.",
+    "zh": "两个输入不同时，异或门输出 1。"
+  },
+  "half adder": {
+    "en": "A half adder adds two bits.",
+    "zh": "半加器把两个位相加。"
+  },
+  "Karnaugh map": {
+    "en": "A Karnaugh map makes the expression simpler.",
+    "zh": "卡诺图能化简表达式。"
+  },
+  "map symbol": {
+    "en": "This map symbol means a church.",
+    "zh": "这个地图符号表示教堂。"
+  },
+  "grid reference": {
+    "en": "Give the six-figure grid reference of the bridge.",
+    "zh": "写出这座桥的六位格网坐标。"
+  },
+  "spot height": {
+    "en": "The spot height shows that the hill is 245 metres high.",
+    "zh": "高程点显示这座山高 245 米。"
+  },
+  "choropleth map": {
+    "en": "The choropleth map uses darker colours for more people.",
+    "zh": "这幅分级统计图用更深的颜色表示人更多。"
+  },
+  "flow line map": {
+    "en": "The flow line map shows where migrants go.",
+    "zh": "这幅流线图显示移民去了哪里。"
+  },
+  "sketch map": {
+    "en": "Draw a sketch map of the coast.",
+    "zh": "画一幅海岸的草图。"
+  },
+  "population pyramid": {
+    "en": "A wide base on a population pyramid shows many children.",
+    "zh": "人口金字塔底部宽，说明儿童很多。"
+  },
+  "climate graph": {
+    "en": "The climate graph shows a wet summer.",
+    "zh": "这幅气候图显示夏季多雨。"
+  },
+  "scatter graph": {
+    "en": "The scatter graph shows a clear link between the two.",
+    "zh": "散点图显示两者之间有明显的联系。"
+  },
+  "rose diagram": {
+    "en": "The rose diagram shows that most wind comes from the west.",
+    "zh": "玫瑰图显示风大多来自西边。"
+  },
+  "satellite image": {
+    "en": "The satellite image shows the storm from above.",
+    "zh": "卫星图像从上空显示了这场风暴。"
+  },
+  "primary data": {
+    "en": "We collected primary data by counting cars.",
+    "zh": "我们通过数汽车收集一手数据。"
+  },
+  "secondary data": {
+    "en": "Old maps are secondary data.",
+    "zh": "旧地图属于二手数据。"
+  },
+  "ranging pole": {
+    "en": "Hold the ranging pole straight.",
+    "zh": "把测杆扶直。"
+  },
+  "water cycle": {
+    "en": "The sun drives the water cycle.",
+    "zh": "太阳推动着水循环。"
+  },
+  "drainage basin": {
+    "en": "All the rain in a drainage basin flows to one river.",
+    "zh": "流域里的雨水都流向同一条河。"
+  },
+  "overland flow": {
+    "en": "Heavy rain on dry ground causes overland flow.",
+    "zh": "大雨落在干燥的地面上会形成地表径流。"
+  },
+  "water table": {
+    "en": "The water table drops in the dry season.",
+    "zh": "旱季地下水位会下降。"
+  },
+  "wetted perimeter": {
+    "en": "A wide, shallow river has a long wetted perimeter.",
+    "zh": "又宽又浅的河，湿周较长。"
+  },
+  "long profile": {
+    "en": "The long profile of a river gets flatter near the sea.",
+    "zh": "河流的纵剖面越靠近海越平缓。"
+  },
+  "lag time": {
+    "en": "Cities have a short lag time because of hard surfaces.",
+    "zh": "城市因为地面硬化，滞后时间短。"
+  },
+  "hydraulic action": {
+    "en": "Hydraulic action breaks rock with the force of water.",
+    "zh": "水力作用靠水的力量击碎岩石。"
+  },
+  "interlocking spurs": {
+    "en": "The young river winds between interlocking spurs.",
+    "zh": "年轻的河流在交错的山嘴之间蜿蜒。"
+  },
+  "oxbow lake": {
+    "en": "An oxbow lake forms when the river cuts off a bend.",
+    "zh": "河流截断弯道时会形成牛轭湖。"
+  },
+  "constructive wave": {
+    "en": "A constructive wave builds up the beach.",
+    "zh": "建设性波浪使海滩变大。"
+  },
+  "destructive wave": {
+    "en": "A destructive wave takes sand away.",
+    "zh": "破坏性波浪会带走沙子。"
+  },
+  "wave refraction": {
+    "en": "Wave refraction bends waves towards the headland.",
+    "zh": "波浪折射使海浪弯向岬角。"
+  },
+  "longshore drift": {
+    "en": "Longshore drift moves sand along the beach.",
+    "zh": "沿岸漂沙使沙子沿海滩移动。"
+  },
+  "wave-cut platform": {
+    "en": "You can walk on the wave-cut platform at low tide.",
+    "zh": "退潮时可以走在海蚀平台上。"
+  },
+  "sea cave": {
+    "en": "The waves cut a sea cave into the rock.",
+    "zh": "海浪在岩石上冲出了一个海蚀洞。"
+  },
+  "sand bar": {
+    "en": "The sand bar closes off the bay.",
+    "zh": "沙坝把海湾封了起来。"
+  },
+  "sand dune": {
+    "en": "Grass holds the sand dune in place.",
+    "zh": "草把沙丘固定住。"
+  },
+  "salt marsh": {
+    "en": "The salt marsh floods at high tide.",
+    "zh": "涨潮时盐沼会被淹没。"
+  },
+  "hard engineering": {
+    "en": "A sea wall is a kind of hard engineering.",
+    "zh": "海堤是一种硬工程。"
+  },
+  "soft engineering": {
+    "en": "Planting trees is a kind of soft engineering.",
+    "zh": "植树是一种软工程。"
+  },
+  "sea wall": {
+    "en": "The sea wall protects the hotels.",
+    "zh": "海堤保护着那些酒店。"
+  },
+  "beach nourishment": {
+    "en": "Beach nourishment adds new sand every spring.",
+    "zh": "人工补沙每年春天都会补上新沙。"
+  },
+  "managed retreat": {
+    "en": "Managed retreat lets the sea cover some farmland.",
+    "zh": "有计划后撤任由海水淹没部分农田。"
+  },
+  "air pressure": {
+    "en": "Low air pressure often brings rain.",
+    "zh": "低气压常常带来降雨。"
+  },
+  "prevailing wind": {
+    "en": "The prevailing wind blows from the south-west.",
+    "zh": "盛行风从西南方向吹来。"
+  },
+  "convectional rainfall": {
+    "en": "Convectional rainfall is common on hot afternoons.",
+    "zh": "炎热的下午常有对流雨。"
+  },
+  "relief rainfall": {
+    "en": "Relief rainfall happens when air rises over mountains.",
+    "zh": "空气翻越高山时会形成地形雨。"
+  },
+  "frontal rainfall": {
+    "en": "Frontal rainfall forms where warm air meets cold air.",
+    "zh": "暖空气遇到冷空气的地方会形成锋面雨。"
+  },
+  "rain shadow": {
+    "en": "The desert lies in the rain shadow of the mountains.",
+    "zh": "这片沙漠位于山脉的雨影区。"
+  },
+  "rain gauge": {
+    "en": "Read the rain gauge at nine every morning.",
+    "zh": "每天早上九点读取雨量计。"
+  },
+  "weather station": {
+    "en": "The school has a small weather station.",
+    "zh": "学校有一座小型气象站。"
+  },
+  "jet stream": {
+    "en": "The jet stream helps planes fly east faster.",
+    "zh": "高空急流让向东飞的飞机更快。"
+  },
+  "tropical storm": {
+    "en": "The tropical storm will reach land tonight.",
+    "zh": "热带风暴今晚登陆。"
+  },
+  "ice core": {
+    "en": "Bubbles in an ice core hold ancient air.",
+    "zh": "冰芯里的气泡保存着古代的空气。"
+  },
+  "carbon capture and storage": {
+    "en": "Carbon capture and storage keeps the gas under the ground.",
+    "zh": "碳捕集与封存把气体存在地下。"
+  },
+  "outer core": {
+    "en": "The outer core is liquid metal.",
+    "zh": "外核是液态金属。"
+  },
+  "inner core": {
+    "en": "The inner core is solid.",
+    "zh": "内核是固态的。"
+  },
+  "convection current": {
+    "en": "Convection currents in the mantle move the plates.",
+    "zh": "地幔中的对流推动板块移动。",
+    "form": "convection currents"
+  },
+  "plate boundary": {
+    "en": "Most earthquakes happen near a plate boundary.",
+    "zh": "大多数地震发生在板块边界附近。"
+  },
+  "constructive boundary": {
+    "en": "New rock forms at a constructive boundary.",
+    "zh": "生长边界处会形成新的岩石。"
+  },
+  "destructive boundary": {
+    "en": "Volcanoes form along a destructive boundary.",
+    "zh": "火山沿着消亡边界形成。"
+  },
+  "collision boundary": {
+    "en": "The Himalayas stand on a collision boundary.",
+    "zh": "喜马拉雅山脉位于碰撞边界上。"
+  },
+  "conservative boundary": {
+    "en": "There are no volcanoes on a conservative boundary.",
+    "zh": "转换边界上没有火山。"
+  },
+  "subduction zone": {
+    "en": "The plate melts in the subduction zone.",
+    "zh": "板块在俯冲带熔化。"
+  },
+  "ocean trench": {
+    "en": "The ocean trench is 11 kilometres deep.",
+    "zh": "这条海沟深 11 千米。"
+  },
+  "fold mountain": {
+    "en": "The Alps are fold mountains.",
+    "zh": "阿尔卑斯山是褶皱山。",
+    "form": "fold mountains"
+  },
+  "seismic wave": {
+    "en": "Seismic waves travel through the Earth.",
+    "zh": "地震波穿过地球传播。",
+    "form": "seismic waves"
+  },
+  "Richter scale": {
+    "en": "The shock measured 7 on the Richter scale.",
+    "zh": "这次地震为里氏 7 级。"
+  },
+  "Mercalli scale": {
+    "en": "The Mercalli scale describes the damage people see.",
+    "zh": "麦加利烈度表描述人们看到的破坏。"
+  },
+  "pyroclastic flow": {
+    "en": "A pyroclastic flow is too fast to escape.",
+    "zh": "火山碎屑流速度太快，无法逃脱。"
+  },
+  "natural hazard": {
+    "en": "A flood is a natural hazard.",
+    "zh": "洪水是一种自然灾害。"
+  },
+  "igneous rock": {
+    "en": "Granite is an igneous rock.",
+    "zh": "花岗岩是一种火成岩。"
+  },
+  "sedimentary rock": {
+    "en": "Fossils are found in sedimentary rock.",
+    "zh": "化石出现在沉积岩中。"
+  },
+  "metamorphic rock": {
+    "en": "Marble is a metamorphic rock.",
+    "zh": "大理岩是一种变质岩。"
+  },
+  "mass movement": {
+    "en": "Steep wet slopes often have mass movement.",
+    "zh": "又陡又湿的山坡常发生块体运动。"
+  },
+  "tropical rainforest": {
+    "en": "It rains almost every day in the tropical rainforest.",
+    "zh": "热带雨林几乎天天下雨。"
+  },
+  "buttress root": {
+    "en": "Buttress roots hold up the tall trees.",
+    "zh": "板状根支撑着高大的树木。",
+    "form": "buttress roots"
+  },
+  "population distribution": {
+    "en": "The map shows population distribution in China.",
+    "zh": "这幅地图显示中国的人口分布。"
+  },
+  "densely populated": {
+    "en": "The coast is densely populated.",
+    "zh": "沿海地区人口稠密。"
+  },
+  "sparsely populated": {
+    "en": "The north is cold and sparsely populated.",
+    "zh": "北方寒冷，人口稀少。"
+  },
+  "death rate": {
+    "en": "Clean water lowers the death rate.",
+    "zh": "干净的水能降低死亡率。"
+  },
+  "fertility rate": {
+    "en": "The fertility rate is now below two.",
+    "zh": "现在的生育率低于 2。"
+  },
+  "natural increase": {
+    "en": "Natural increase is births minus deaths.",
+    "zh": "自然增长是出生人数减去死亡人数。"
+  },
+  "demographic transition model": {
+    "en": "The demographic transition model has five stages.",
+    "zh": "人口转变模型分为五个阶段。"
+  },
+  "youthful population": {
+    "en": "A youthful population needs more schools.",
+    "zh": "年轻型人口需要更多学校。"
+  },
+  "dependency ratio": {
+    "en": "A high dependency ratio is hard on workers.",
+    "zh": "抚养比高，劳动者的负担就重。"
+  },
+  "economic migrant": {
+    "en": "An economic migrant moves to find a better job.",
+    "zh": "经济移民为了找更好的工作而迁移。"
+  },
+  "asylum seeker": {
+    "en": "The asylum seeker is waiting for an answer.",
+    "zh": "这名寻求庇护者正在等待答复。"
+  },
+  "push factor": {
+    "en": "War is a strong push factor.",
+    "zh": "战争是一个强大的推力因素。"
+  },
+  "pull factor": {
+    "en": "Good schools are a pull factor.",
+    "zh": "好学校是一个拉力因素。"
+  },
+  "rural-urban fringe": {
+    "en": "The new stadium is on the rural-urban fringe.",
+    "zh": "新体育场建在城乡结合部。"
+  },
+  "green belt": {
+    "en": "You cannot build on the green belt.",
+    "zh": "绿化带上不能盖房子。"
+  },
+  "central business district": {
+    "en": "Office rents are high in the central business district.",
+    "zh": "中央商务区的办公室租金很高。"
+  },
+  "squatter settlement": {
+    "en": "The squatter settlement has no clean water.",
+    "zh": "这个棚户区没有干净的水。"
+  },
+  "land use": {
+    "en": "The map shows land use in the city.",
+    "zh": "这幅地图显示城市的土地利用。"
+  },
+  "literacy rate": {
+    "en": "The literacy rate is now over 90 per cent.",
+    "zh": "现在的识字率超过 90%。"
+  },
+  "development gap": {
+    "en": "Trade can narrow the development gap.",
+    "zh": "贸易能缩小发展差距。"
+  },
+  "low-income country": {
+    "en": "A low-income country may have few doctors.",
+    "zh": "低收入国家的医生可能很少。"
+  },
+  "high-income country": {
+    "en": "Norway is a high-income country.",
+    "zh": "挪威是高收入国家。"
+  },
+  "primary industry": {
+    "en": "Fishing is a primary industry.",
+    "zh": "渔业属于第一产业。"
+  },
+  "secondary industry": {
+    "en": "Car making is a secondary industry.",
+    "zh": "汽车制造属于第二产业。"
+  },
+  "tertiary industry": {
+    "en": "Tourism is a tertiary industry.",
+    "zh": "旅游业属于第三产业。"
+  },
+  "quaternary industry": {
+    "en": "Software research is a quaternary industry.",
+    "zh": "软件研发属于第四产业。"
+  },
+  "transnational corporation": {
+    "en": "The transnational corporation has factories in ten countries.",
+    "zh": "这家跨国公司在十个国家有工厂。"
+  },
+  "international aid": {
+    "en": "International aid arrived after the flood.",
+    "zh": "洪水过后，国际援助到了。"
+  },
+  "debt relief": {
+    "en": "Debt relief let them build more schools.",
+    "zh": "债务减免让他们建起了更多学校。"
+  },
+  "industrial estate": {
+    "en": "The factory moved to an industrial estate.",
+    "zh": "工厂搬到了一处工业园区。"
+  },
+  "arable farming": {
+    "en": "Flat land is good for arable farming.",
+    "zh": "平坦的土地适合种植业。"
+  },
+  "pastoral farming": {
+    "en": "The cool, wet hills suit pastoral farming.",
+    "zh": "凉爽湿润的山地适合畜牧业。"
+  },
+  "subsistence farming": {
+    "en": "In subsistence farming, families eat what they grow.",
+    "zh": "在自给农业中，家庭吃自己种的东西。"
+  },
+  "commercial farming": {
+    "en": "Commercial farming grows food for sale.",
+    "zh": "商业性农业种粮食是为了卖。"
+  },
+  "intensive farming": {
+    "en": "Intensive farming uses a lot of fertiliser.",
+    "zh": "集约农业使用大量化肥。"
+  },
+  "extensive farming": {
+    "en": "Extensive farming needs a lot of land.",
+    "zh": "粗放农业需要大量土地。"
+  },
+  "crop rotation": {
+    "en": "Crop rotation keeps the soil healthy.",
+    "zh": "轮作使土壤保持肥力。"
+  },
+  "Green Revolution": {
+    "en": "The Green Revolution fed millions in India.",
+    "zh": "绿色革命养活了印度数百万人。"
+  },
+  "hydroelectric power": {
+    "en": "Norway gets most of its electricity from hydroelectric power.",
+    "zh": "挪威的电大多来自水力发电。"
+  },
+  "tidal power": {
+    "en": "Tidal power uses the rise and fall of the sea.",
+    "zh": "潮汐发电利用海水的涨落。"
+  },
+  "energy mix": {
+    "en": "Solar is a growing part of the energy mix.",
+    "zh": "太阳能在能源结构中的比重在上升。"
   }
 }

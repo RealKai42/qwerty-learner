@@ -189609,5 +189609,214 @@
   "Queenstown": {
     "en": "You can try bungee jumping in Queenstown.",
     "zh": "你可以在皇后镇体验蹦极。"
+  },
+  "decentralisation": {
+    "en": "Decentralisation lets each shop set its own prices.",
+    "zh": "分权让各家店自己定价。"
+  },
+  "Kaizen": {
+    "en": "Kaizen asks every worker for small improvements.",
+    "zh": "持续改善要求每位员工提出小改进。"
+  },
+  "denary": {
+    "en": "The denary number 5 is 101 in binary.",
+    "zh": "十进制数 5 用二进制写是 101。"
+  },
+  "kibibyte": {
+    "en": "A kibibyte is 1024 bytes.",
+    "zh": "一个 KiB 是 1024 字节。"
+  },
+  "mebibyte": {
+    "en": "The song is about four mebibytes.",
+    "zh": "这首歌大约 4 MiB。",
+    "form": "mebibytes"
+  },
+  "Unicode": {
+    "en": "Unicode covers almost every language.",
+    "zh": "统一码几乎涵盖了所有语言。"
+  },
+  "lossy": {
+    "en": "JPEG uses lossy compression.",
+    "zh": "JPEG 采用有损压缩。"
+  },
+  "lossless": {
+    "en": "A lossless method keeps every detail.",
+    "zh": "无损的方法会保留每个细节。"
+  },
+  "mantissa": {
+    "en": "More bits in the mantissa give more accuracy.",
+    "zh": "尾数的位数越多，精度越高。"
+  },
+  "half-duplex": {
+    "en": "A walkie-talkie is half-duplex.",
+    "zh": "对讲机是半双工的。"
+  },
+  "checksum": {
+    "en": "The checksum did not match, so the file was sent again.",
+    "zh": "校验和对不上，所以文件重新发送了。"
+  },
+  "timeout": {
+    "en": "After a timeout, the data is sent again.",
+    "zh": "超时后，数据会重新发送。"
+  },
+  "peer-to-peer": {
+    "en": "A peer-to-peer network has no central server.",
+    "zh": "点对点网络没有中心服务器。"
+  },
+  "accumulator": {
+    "en": "The accumulator holds the result of the sum.",
+    "zh": "累加器存放求和的结果。"
+  },
+  "HTML": {
+    "en": "The page is written in HTML.",
+    "zh": "这个网页是用超文本标记语言写的。"
+  },
+  "HTTP": {
+    "en": "Browsers use HTTP to ask for pages.",
+    "zh": "浏览器用超文本传输协议请求网页。"
+  },
+  "blockchain": {
+    "en": "Every payment is recorded on the blockchain.",
+    "zh": "每笔付款都记录在区块链上。"
+  },
+  "hacking": {
+    "en": "Hacking is a crime in most countries.",
+    "zh": "在大多数国家，非法入侵都是犯罪。"
+  },
+  "malware": {
+    "en": "The email had malware in it.",
+    "zh": "那封邮件里有恶意软件。"
+  },
+  "spyware": {
+    "en": "Spyware records what you type.",
+    "zh": "间谍软件会记录你输入的内容。"
+  },
+  "adware": {
+    "en": "Adware fills the screen with adverts.",
+    "zh": "广告软件让屏幕上满是广告。"
+  },
+  "ransomware": {
+    "en": "Ransomware locked the hospital's files.",
+    "zh": "勒索软件锁住了医院的文件。"
+  },
+  "pharming": {
+    "en": "Pharming sends you to a fake website.",
+    "zh": "域欺骗会把你带到假网站。"
+  },
+  "pseudocode": {
+    "en": "Pseudocode is easy for people to read.",
+    "zh": "伪代码便于人阅读。"
+  },
+  "recursion": {
+    "en": "Recursion means a function calls itself.",
+    "zh": "递归就是函数调用自身。"
+  },
+  "nested": {
+    "en": "A nested loop is a loop inside a loop.",
+    "zh": "嵌套循环就是循环里面的循环。"
+  },
+  "constructor": {
+    "en": "The constructor sets the starting values.",
+    "zh": "构造函数设置初始值。"
+  },
+  "isoline": {
+    "en": "An isoline joins places with the same value.",
+    "zh": "等值线把数值相同的地点连起来。"
+  },
+  "GIS": {
+    "en": "GIS puts many layers of data on one map.",
+    "zh": "地理信息系统把多层数据放在一张地图上。"
+  },
+  "clinometer": {
+    "en": "We measured the slope with a clinometer.",
+    "zh": "我们用测斜仪测量坡度。"
+  },
+  "hydrology": {
+    "en": "Hydrology is the study of water on land.",
+    "zh": "水文学研究陆地上的水。"
+  },
+  "throughflow": {
+    "en": "Throughflow moves slowly through the soil.",
+    "zh": "壤中流在土壤里缓慢流动。"
+  },
+  "hydrograph": {
+    "en": "The hydrograph shows a sharp peak after the storm.",
+    "zh": "水文过程线显示暴雨后有一个尖峰。"
+  },
+  "saltation": {
+    "en": "Small stones bounce along by saltation.",
+    "zh": "小石子靠跃移一跳一跳地前进。"
+  },
+  "swash": {
+    "en": "The swash carries sand up the beach.",
+    "zh": "冲流把沙子带上海滩。"
+  },
+  "backwash": {
+    "en": "The backwash pulls stones back into the sea.",
+    "zh": "回流把石头拉回海里。"
+  },
+  "tombolo": {
+    "en": "A tombolo joins the island to the land.",
+    "zh": "连岛沙坝把小岛和陆地连在一起。"
+  },
+  "groyne": {
+    "en": "Each groyne stops sand from moving along the beach.",
+    "zh": "每道丁坝都能阻止沙子沿海滩移动。"
+  },
+  "hygrometer": {
+    "en": "The hygrometer shows how damp the air is.",
+    "zh": "湿度计显示空气有多潮湿。"
+  },
+  "epicentre": {
+    "en": "Buildings near the epicentre fell down.",
+    "zh": "震中附近的建筑倒塌了。"
+  },
+  "strato-volcano": {
+    "en": "Mount Fuji is a strato-volcano.",
+    "zh": "富士山是一座层状火山。"
+  },
+  "lahar": {
+    "en": "The lahar buried the village in mud.",
+    "zh": "火山泥流把村庄埋在泥里。"
+  },
+  "freeze-thaw": {
+    "en": "Freeze-thaw splits the rock in winter.",
+    "zh": "冬天的冻融作用使岩石裂开。"
+  },
+  "mudflow": {
+    "en": "Heavy rain started a mudflow.",
+    "zh": "大雨引发了泥石流。"
+  },
+  "semi-arid": {
+    "en": "The semi-arid region gets little rain.",
+    "zh": "这个半干旱地区降雨很少。"
+  },
+  "wadi": {
+    "en": "The wadi fills with water after a storm.",
+    "zh": "暴雨过后，干河谷里注满了水。"
+  },
+  "barchan": {
+    "en": "A barchan moves slowly with the wind.",
+    "zh": "新月形沙丘随风缓慢移动。"
+  },
+  "salinisation": {
+    "en": "Bad irrigation leads to salinisation.",
+    "zh": "灌溉不当会导致盐碱化。"
+  },
+  "overgrazing": {
+    "en": "Overgrazing leaves the ground bare.",
+    "zh": "过度放牧使地面光秃秃的。"
+  },
+  "counter-urbanisation": {
+    "en": "Counter-urbanisation has brought people back to villages.",
+    "zh": "逆城市化使人们回到乡村。"
+  },
+  "non-renewable": {
+    "en": "Oil is a non-renewable resource.",
+    "zh": "石油是不可再生资源。"
+  },
+  "fuelwood": {
+    "en": "Women walk miles to collect fuelwood.",
+    "zh": "妇女要走好几英里去捡薪柴。"
   }
 }
