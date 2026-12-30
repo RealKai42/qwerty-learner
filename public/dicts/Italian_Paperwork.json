@@ -1,0 +1,2576 @@
+[
+  {
+    "name": "la domanda di rinnovo",
+    "trans": [
+      "名. 续居留申请"
+    ]
+  },
+  {
+    "name": "la ricevuta della posta",
+    "trans": [
+      "名. 邮局回执（申请居留的凭证）"
+    ]
+  },
+  {
+    "name": "il kit",
+    "trans": [
+      "名. （居留申请）资料袋"
+    ]
+  },
+  {
+    "name": "la fototessera",
+    "trans": [
+      "名. 证件照"
+    ]
+  },
+  {
+    "name": "la marca da bollo",
+    "trans": [
+      "名. 印花税票"
+    ]
+  },
+  {
+    "name": "il bollettino",
+    "trans": [
+      "名. 缴费单（邮局）"
+    ]
+  },
+  {
+    "name": "la convocazione",
+    "trans": [
+      "名. 约见通知"
+    ]
+  },
+  {
+    "name": "convocare",
+    "trans": [
+      "动. 通知……到场"
+    ]
+  },
+  {
+    "name": "il ritiro",
+    "trans": [
+      "名. 领取"
+    ]
+  },
+  {
+    "name": "la carta di soggiorno",
+    "trans": [
+      "名. 长期居留证（欧盟长期居民）"
+    ]
+  },
+  {
+    "name": "il ricongiungimento familiare",
+    "trans": [
+      "名. 家庭团聚"
+    ]
+  },
+  {
+    "name": "il nulla osta",
+    "trans": [
+      "名. 批准书，无异议证明"
+    ]
+  },
+  {
+    "name": "rilasciare",
+    "trans": [
+      "动. 签发"
+    ]
+  },
+  {
+    "name": "il rilascio",
+    "trans": [
+      "名. 签发"
+    ]
+  },
+  {
+    "name": "la prefettura",
+    "trans": [
+      "名. 省督府"
+    ]
+  },
+  {
+    "name": "lo sportello unico per l'immigrazione",
+    "trans": [
+      "名. 移民事务窗口"
+    ]
+  },
+  {
+    "name": "il visto d'ingresso",
+    "trans": [
+      "名. 入境签证"
+    ]
+  },
+  {
+    "name": "il visto di studio",
+    "trans": [
+      "名. 学习签证"
+    ]
+  },
+  {
+    "name": "il lavoro subordinato",
+    "trans": [
+      "名. 受雇工作"
+    ]
+  },
+  {
+    "name": "il lavoro autonomo",
+    "trans": [
+      "名. 自雇工作"
+    ]
+  },
+  {
+    "name": "il decreto flussi",
+    "trans": [
+      "名. 外劳配额令"
+    ]
+  },
+  {
+    "name": "la sanatoria",
+    "trans": [
+      "名. 大赦（非法滞留合法化）"
+    ]
+  },
+  {
+    "name": "regolarizzare",
+    "trans": [
+      "动. 使合法化，补办手续"
+    ]
+  },
+  {
+    "name": "il clandestino",
+    "trans": [
+      "名. 偷渡者（带贬义）"
+    ]
+  },
+  {
+    "name": "l'espulsione",
+    "trans": [
+      "名. 驱逐出境"
+    ]
+  },
+  {
+    "name": "l'asilo politico",
+    "trans": [
+      "名. 政治庇护"
+    ]
+  },
+  {
+    "name": "la protezione internazionale",
+    "trans": [
+      "名. 国际保护"
+    ]
+  },
+  {
+    "name": "il cittadino straniero",
+    "trans": [
+      "名. 外国公民"
+    ]
+  },
+  {
+    "name": "l'Unione europea",
+    "trans": [
+      "名. 欧盟"
+    ]
+  },
+  {
+    "name": "il paese d'origine",
+    "trans": [
+      "名. 原籍国"
+    ]
+  },
+  {
+    "name": "il requisito di reddito",
+    "trans": [
+      "名. 收入条件"
+    ]
+  },
+  {
+    "name": "la dichiarazione di ospitalità",
+    "trans": [
+      "名. 留宿声明"
+    ]
+  },
+  {
+    "name": "l'idoneità alloggiativa",
+    "trans": [
+      "名. 住房合格证明"
+    ]
+  },
+  {
+    "name": "il contratto registrato",
+    "trans": [
+      "名. 已登记的合同"
+    ]
+  },
+  {
+    "name": "il test di italiano",
+    "trans": [
+      "名. 意大利语测试"
+    ]
+  },
+  {
+    "name": "l'accordo di integrazione",
+    "trans": [
+      "名. 融入协议（首次领居留时签）"
+    ]
+  },
+  {
+    "name": "il casellario giudiziale",
+    "trans": [
+      "名. 犯罪记录（证明）"
+    ]
+  },
+  {
+    "name": "il giuramento",
+    "trans": [
+      "名. 宣誓（入籍）"
+    ]
+  },
+  {
+    "name": "giurare",
+    "trans": [
+      "动. 宣誓，发誓"
+    ]
+  },
+  {
+    "name": "la residenza",
+    "trans": [
+      "名. 户籍住址"
+    ]
+  },
+  {
+    "name": "il domicilio",
+    "trans": [
+      "名. 现住址"
+    ]
+  },
+  {
+    "name": "l'anagrafe",
+    "trans": [
+      "名. 户籍处"
+    ]
+  },
+  {
+    "name": "lo stato di famiglia",
+    "trans": [
+      "名. 家庭成员证明"
+    ]
+  },
+  {
+    "name": "lo stato civile",
+    "trans": [
+      "名. 婚姻状况"
+    ]
+  },
+  {
+    "name": "il certificato di residenza",
+    "trans": [
+      "名. 住址证明"
+    ]
+  },
+  {
+    "name": "il certificato di nascita",
+    "trans": [
+      "名. 出生证明"
+    ]
+  },
+  {
+    "name": "il certificato di matrimonio",
+    "trans": [
+      "名. 结婚证明"
+    ]
+  },
+  {
+    "name": "la carta d'identità",
+    "trans": [
+      "名. 身份证"
+    ]
+  },
+  {
+    "name": "la legalizzazione",
+    "trans": [
+      "名. 认证"
+    ]
+  },
+  {
+    "name": "l'apostille",
+    "trans": [
+      "名. 海牙认证"
+    ]
+  },
+  {
+    "name": "la traduzione giurata",
+    "trans": [
+      "名. 宣誓翻译件"
+    ]
+  },
+  {
+    "name": "autenticare",
+    "trans": [
+      "动. 公证，认证（签名、副本）"
+    ]
+  },
+  {
+    "name": "la copia autentica",
+    "trans": [
+      "名. 公证副本"
+    ]
+  },
+  {
+    "name": "l'autocertificazione",
+    "trans": [
+      "名. 自我声明书"
+    ]
+  },
+  {
+    "name": "la delega",
+    "trans": [
+      "名. 委托书"
+    ]
+  },
+  {
+    "name": "delegare",
+    "trans": [
+      "动. 委托"
+    ]
+  },
+  {
+    "name": "la procura",
+    "trans": [
+      "名. 授权委托书；检察院"
+    ]
+  },
+  {
+    "name": "il sottoscritto",
+    "trans": [
+      "名. 本人（文书用语，阴性 -a）"
+    ]
+  },
+  {
+    "name": "la dichiarazione sostitutiva",
+    "trans": [
+      "名. 代替证明的声明"
+    ]
+  },
+  {
+    "name": "il richiedente",
+    "trans": [
+      "名. 申请人（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il beneficiario",
+    "trans": [
+      "名. 受益人，收款人（阴性 -a）"
+    ]
+  },
+  {
+    "name": "il titolare",
+    "trans": [
+      "名. 持有人；老板（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il minore",
+    "trans": [
+      "名. 未成年人（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il tutore",
+    "trans": [
+      "名. 监护人（阴性 tutrice）"
+    ]
+  },
+  {
+    "name": "il luogo di nascita",
+    "trans": [
+      "名. 出生地"
+    ]
+  },
+  {
+    "name": "la data di nascita",
+    "trans": [
+      "名. 出生日期"
+    ]
+  },
+  {
+    "name": "la nazionalità",
+    "trans": [
+      "名. 国籍"
+    ]
+  },
+  {
+    "name": "il recapito",
+    "trans": [
+      "名. 联系方式"
+    ]
+  },
+  {
+    "name": "lo stampatello",
+    "trans": [
+      "名. 印刷体（大写）"
+    ]
+  },
+  {
+    "name": "la casella",
+    "trans": [
+      "名. 方格；信箱"
+    ]
+  },
+  {
+    "name": "barrare",
+    "trans": [
+      "动. 打叉，划掉"
+    ]
+  },
+  {
+    "name": "in basso",
+    "trans": [
+      "短语. 在下方"
+    ]
+  },
+  {
+    "name": "in alto",
+    "trans": [
+      "短语. 在上方"
+    ]
+  },
+  {
+    "name": "il timbro",
+    "trans": [
+      "名. 印章"
+    ]
+  },
+  {
+    "name": "il protocollo",
+    "trans": [
+      "名. 登记编号"
+    ]
+  },
+  {
+    "name": "in corso",
+    "trans": [
+      "短语. 正在进行的"
+    ]
+  },
+  {
+    "name": "l'esito",
+    "trans": [
+      "名. 结果"
+    ]
+  },
+  {
+    "name": "accogliere",
+    "trans": [
+      "动. 批准（申请）；接待（过去分词 accolto）"
+    ]
+  },
+  {
+    "name": "respingere",
+    "trans": [
+      "动. 驳回（过去分词 respinto）"
+    ]
+  },
+  {
+    "name": "il rigetto",
+    "trans": [
+      "名. 驳回"
+    ]
+  },
+  {
+    "name": "integrare",
+    "trans": [
+      "动. 补充（材料）"
+    ]
+  },
+  {
+    "name": "la documentazione",
+    "trans": [
+      "名. 全套材料"
+    ]
+  },
+  {
+    "name": "mancante",
+    "trans": [
+      "形. 缺少的"
+    ]
+  },
+  {
+    "name": "l'originale",
+    "trans": [
+      "名. 原件"
+    ]
+  },
+  {
+    "name": "la proroga",
+    "trans": [
+      "名. 延期"
+    ]
+  },
+  {
+    "name": "prorogare",
+    "trans": [
+      "动. 延长期限"
+    ]
+  },
+  {
+    "name": "il numeretto",
+    "trans": [
+      "名. 排队号"
+    ]
+  },
+  {
+    "name": "la sala d'attesa",
+    "trans": [
+      "名. 等候室"
+    ]
+  },
+  {
+    "name": "l'orario di apertura",
+    "trans": [
+      "名. 开门时间"
+    ]
+  },
+  {
+    "name": "su appuntamento",
+    "trans": [
+      "短语. 须预约"
+    ]
+  },
+  {
+    "name": "prendere appuntamento",
+    "trans": [
+      "短语. 预约"
+    ]
+  },
+  {
+    "name": "l'addetto",
+    "trans": [
+      "名. 负责人员（阴性 -a）"
+    ]
+  },
+  {
+    "name": "il funzionario",
+    "trans": [
+      "名. 官员，公务员（阴性 -a）"
+    ]
+  },
+  {
+    "name": "la pubblica amministrazione",
+    "trans": [
+      "名. 政府机关"
+    ]
+  },
+  {
+    "name": "l'ente",
+    "trans": [
+      "名. 机构"
+    ]
+  },
+  {
+    "name": "il patronato",
+    "trans": [
+      "名. 工会援助处（免费代办手续）"
+    ]
+  },
+  {
+    "name": "il sindacalista",
+    "trans": [
+      "名. 工会干部（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il mediatore culturale",
+    "trans": [
+      "名. 文化调解员（兼翻译，阴性 mediatrice）"
+    ]
+  },
+  {
+    "name": "l'avvocato d'ufficio",
+    "trans": [
+      "名. 法律援助律师"
+    ]
+  },
+  {
+    "name": "la dichiarazione dei redditi",
+    "trans": [
+      "名. 报税表，报税"
+    ]
+  },
+  {
+    "name": "il contribuente",
+    "trans": [
+      "名. 纳税人（阴阳同形）"
+    ]
+  },
+  {
+    "name": "l'Agenzia delle Entrate",
+    "trans": [
+      "名. 税务局"
+    ]
+  },
+  {
+    "name": "la partita IVA",
+    "trans": [
+      "名. 增值税号"
+    ]
+  },
+  {
+    "name": "l'IVA",
+    "trans": [
+      "名. 增值税"
+    ]
+  },
+  {
+    "name": "l'IRPEF",
+    "trans": [
+      "名. 个人所得税"
+    ]
+  },
+  {
+    "name": "l'IMU",
+    "trans": [
+      "名. 房产税"
+    ]
+  },
+  {
+    "name": "la TARI",
+    "trans": [
+      "名. 垃圾税"
+    ]
+  },
+  {
+    "name": "l'imposta",
+    "trans": [
+      "名. 税"
+    ]
+  },
+  {
+    "name": "l'imposta di registro",
+    "trans": [
+      "名. 登记税"
+    ]
+  },
+  {
+    "name": "l'aliquota",
+    "trans": [
+      "名. 税率"
+    ]
+  },
+  {
+    "name": "la detrazione",
+    "trans": [
+      "名. 减税额"
+    ]
+  },
+  {
+    "name": "detrarre",
+    "trans": [
+      "动. 抵扣（过去分词 detratto）"
+    ]
+  },
+  {
+    "name": "le spese mediche",
+    "trans": [
+      "名. 医疗费用（复数）"
+    ]
+  },
+  {
+    "name": "la deduzione",
+    "trans": [
+      "名. 税前扣除"
+    ]
+  },
+  {
+    "name": "il reddito imponibile",
+    "trans": [
+      "名. 应税收入"
+    ]
+  },
+  {
+    "name": "il rimborso fiscale",
+    "trans": [
+      "名. 退税"
+    ]
+  },
+  {
+    "name": "l'esenzione",
+    "trans": [
+      "名. 免除"
+    ]
+  },
+  {
+    "name": "esente",
+    "trans": [
+      "形. 免交的（后接 da）"
+    ]
+  },
+  {
+    "name": "l'evasione fiscale",
+    "trans": [
+      "名. 逃税"
+    ]
+  },
+  {
+    "name": "la cartella esattoriale",
+    "trans": [
+      "名. 催缴税单"
+    ]
+  },
+  {
+    "name": "la mora",
+    "trans": [
+      "名. 滞纳金"
+    ]
+  },
+  {
+    "name": "gli arretrati",
+    "trans": [
+      "名. 欠款，补发款（复数）"
+    ]
+  },
+  {
+    "name": "il CAF",
+    "trans": [
+      "名. 税务服务中心（代报税）"
+    ]
+  },
+  {
+    "name": "la certificazione unica",
+    "trans": [
+      "名. 年度收入证明（CU，雇主出具）"
+    ]
+  },
+  {
+    "name": "l'ISEE",
+    "trans": [
+      "名. 家庭经济状况指数"
+    ]
+  },
+  {
+    "name": "la busta paga",
+    "trans": [
+      "名. 工资单"
+    ]
+  },
+  {
+    "name": "lo stipendio lordo",
+    "trans": [
+      "名. 税前工资"
+    ]
+  },
+  {
+    "name": "lo stipendio netto",
+    "trans": [
+      "名. 税后工资"
+    ]
+  },
+  {
+    "name": "lordo",
+    "trans": [
+      "形. 税前的，毛的"
+    ]
+  },
+  {
+    "name": "netto",
+    "trans": [
+      "形. 税后的，净的"
+    ]
+  },
+  {
+    "name": "i contributi",
+    "trans": [
+      "名. 社保缴费（复数）"
+    ]
+  },
+  {
+    "name": "la tredicesima",
+    "trans": [
+      "名. 第十三个月工资"
+    ]
+  },
+  {
+    "name": "la liquidazione",
+    "trans": [
+      "名. 离职金（TFR）"
+    ]
+  },
+  {
+    "name": "il TFR",
+    "trans": [
+      "名. 离职金（正式名称）"
+    ]
+  },
+  {
+    "name": "la trattenuta",
+    "trans": [
+      "名. 扣款"
+    ]
+  },
+  {
+    "name": "il congedo di maternità",
+    "trans": [
+      "名. 产假"
+    ]
+  },
+  {
+    "name": "la maternità",
+    "trans": [
+      "名. 产假；母亲身份"
+    ]
+  },
+  {
+    "name": "l'indennità",
+    "trans": [
+      "名. 补贴，津贴"
+    ]
+  },
+  {
+    "name": "la cassa integrazione",
+    "trans": [
+      "名. 停工补助"
+    ]
+  },
+  {
+    "name": "l'assegno unico",
+    "trans": [
+      "名. 子女统一补助金"
+    ]
+  },
+  {
+    "name": "il bonus",
+    "trans": [
+      "名. 补助金，优惠"
+    ]
+  },
+  {
+    "name": "l'INPS",
+    "trans": [
+      "名. 社保局"
+    ]
+  },
+  {
+    "name": "la pensione di vecchiaia",
+    "trans": [
+      "名. 养老金"
+    ]
+  },
+  {
+    "name": "il sussidio",
+    "trans": [
+      "名. 救助金"
+    ]
+  },
+  {
+    "name": "il conto in banca",
+    "trans": [
+      "名. 银行账户"
+    ]
+  },
+  {
+    "name": "aprire un conto",
+    "trans": [
+      "短语. 开户"
+    ]
+  },
+  {
+    "name": "chiudere il conto",
+    "trans": [
+      "短语. 销户"
+    ]
+  },
+  {
+    "name": "il correntista",
+    "trans": [
+      "名. 账户持有人（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il saldo",
+    "trans": [
+      "名. 余额；尾款"
+    ]
+  },
+  {
+    "name": "l'estratto conto",
+    "trans": [
+      "名. 对账单"
+    ]
+  },
+  {
+    "name": "l'IBAN",
+    "trans": [
+      "名. 国际银行账号"
+    ]
+  },
+  {
+    "name": "la causale",
+    "trans": [
+      "名. （转账）用途，附言"
+    ]
+  },
+  {
+    "name": "il destinatario",
+    "trans": [
+      "名. 收款人；收件人"
+    ]
+  },
+  {
+    "name": "l'addebito",
+    "trans": [
+      "名. 扣款，扣账"
+    ]
+  },
+  {
+    "name": "addebitare",
+    "trans": [
+      "动. 从账户扣款"
+    ]
+  },
+  {
+    "name": "accreditare",
+    "trans": [
+      "动. 入账"
+    ]
+  },
+  {
+    "name": "la domiciliazione",
+    "trans": [
+      "名. 自动扣款"
+    ]
+  },
+  {
+    "name": "la commissione",
+    "trans": [
+      "名. 手续费"
+    ]
+  },
+  {
+    "name": "il tasso d'interesse",
+    "trans": [
+      "名. 利率"
+    ]
+  },
+  {
+    "name": "il finanziamento",
+    "trans": [
+      "名. 贷款融资"
+    ]
+  },
+  {
+    "name": "la fideiussione",
+    "trans": [
+      "名. 担保（银行）"
+    ]
+  },
+  {
+    "name": "il garante",
+    "trans": [
+      "名. 担保人（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il risparmio",
+    "trans": [
+      "名. 储蓄，节省"
+    ]
+  },
+  {
+    "name": "il libretto postale",
+    "trans": [
+      "名. 邮局存折"
+    ]
+  },
+  {
+    "name": "il deposito",
+    "trans": [
+      "名. 存款；仓储"
+    ]
+  },
+  {
+    "name": "depositare",
+    "trans": [
+      "动. 存放，存入"
+    ]
+  },
+  {
+    "name": "la carta di debito",
+    "trans": [
+      "名. 借记卡"
+    ]
+  },
+  {
+    "name": "la carta prepagata",
+    "trans": [
+      "名. 预付卡"
+    ]
+  },
+  {
+    "name": "ricaricare",
+    "trans": [
+      "动. 充值；充电"
+    ]
+  },
+  {
+    "name": "la ricarica",
+    "trans": [
+      "名. 充值；充电"
+    ]
+  },
+  {
+    "name": "il codice PIN",
+    "trans": [
+      "名. 密码（银行卡）"
+    ]
+  },
+  {
+    "name": "digitare",
+    "trans": [
+      "动. 输入，按（键）"
+    ]
+  },
+  {
+    "name": "bloccare la carta",
+    "trans": [
+      "短语. 挂失银行卡"
+    ]
+  },
+  {
+    "name": "lo sportello automatico",
+    "trans": [
+      "名. 自动取款机"
+    ]
+  },
+  {
+    "name": "fuori servizio",
+    "trans": [
+      "短语. 停用，坏了"
+    ]
+  },
+  {
+    "name": "il bonifico istantaneo",
+    "trans": [
+      "名. 实时转账"
+    ]
+  },
+  {
+    "name": "l'avviso di giacenza",
+    "trans": [
+      "名. 包裹待领通知"
+    ]
+  },
+  {
+    "name": "la ricevuta di ritorno",
+    "trans": [
+      "名. 回执（挂号信）"
+    ]
+  },
+  {
+    "name": "la cassetta delle lettere",
+    "trans": [
+      "名. 信箱"
+    ]
+  },
+  {
+    "name": "il CAP",
+    "trans": [
+      "名. 邮政编码"
+    ]
+  },
+  {
+    "name": "la spedizione",
+    "trans": [
+      "名. 寄送"
+    ]
+  },
+  {
+    "name": "il corriere",
+    "trans": [
+      "名. 快递员，快递公司"
+    ]
+  },
+  {
+    "name": "il punto di ritiro",
+    "trans": [
+      "名. 取件点"
+    ]
+  },
+  {
+    "name": "il codice di tracciamento",
+    "trans": [
+      "名. 查询单号"
+    ]
+  },
+  {
+    "name": "la posta certificata",
+    "trans": [
+      "名. 认证电子邮件（PEC）"
+    ]
+  },
+  {
+    "name": "lo SPID",
+    "trans": [
+      "名. 数字身份账号"
+    ]
+  },
+  {
+    "name": "l'identità digitale",
+    "trans": [
+      "名. 数字身份"
+    ]
+  },
+  {
+    "name": "attivare",
+    "trans": [
+      "动. 开通，激活"
+    ]
+  },
+  {
+    "name": "disattivare",
+    "trans": [
+      "动. 停用，关闭"
+    ]
+  },
+  {
+    "name": "le credenziali",
+    "trans": [
+      "名. 登录凭据（复数）"
+    ]
+  },
+  {
+    "name": "accedere",
+    "trans": [
+      "动. 登录；进入（后接 a）"
+    ]
+  },
+  {
+    "name": "l'accesso",
+    "trans": [
+      "名. 登录；入口"
+    ]
+  },
+  {
+    "name": "il nome utente",
+    "trans": [
+      "名. 用户名"
+    ]
+  },
+  {
+    "name": "la fornitura",
+    "trans": [
+      "名. 供应（水电）"
+    ]
+  },
+  {
+    "name": "l'utenza",
+    "trans": [
+      "名. （水电煤）账户"
+    ]
+  },
+  {
+    "name": "intestare",
+    "trans": [
+      "动. 登记在……名下"
+    ]
+  },
+  {
+    "name": "l'intestatario",
+    "trans": [
+      "名. 户主，登记人（阴性 -a）"
+    ]
+  },
+  {
+    "name": "la voltura",
+    "trans": [
+      "名. 过户（水电）"
+    ]
+  },
+  {
+    "name": "l'allacciamento",
+    "trans": [
+      "名. 接通（水电煤）"
+    ]
+  },
+  {
+    "name": "disdire",
+    "trans": [
+      "动. 退订，解约（过去分词 disdetto）"
+    ]
+  },
+  {
+    "name": "la disdetta",
+    "trans": [
+      "名. 退租、退订通知"
+    ]
+  },
+  {
+    "name": "il contatore",
+    "trans": [
+      "名. （水电）表"
+    ]
+  },
+  {
+    "name": "la lettura del contatore",
+    "trans": [
+      "名. 抄表"
+    ]
+  },
+  {
+    "name": "il gestore",
+    "trans": [
+      "名. 运营商，供应商"
+    ]
+  },
+  {
+    "name": "la scheda telefonica",
+    "trans": [
+      "名. 电话卡"
+    ]
+  },
+  {
+    "name": "la SIM",
+    "trans": [
+      "名. 手机卡"
+    ]
+  },
+  {
+    "name": "il canone",
+    "trans": [
+      "名. 月租费，使用费"
+    ]
+  },
+  {
+    "name": "il canone RAI",
+    "trans": [
+      "名. 电视税"
+    ]
+  },
+  {
+    "name": "la tessera sanitaria",
+    "trans": [
+      "名. 医保卡"
+    ]
+  },
+  {
+    "name": "il servizio sanitario nazionale",
+    "trans": [
+      "名. 国家医疗系统"
+    ]
+  },
+  {
+    "name": "l'ASL",
+    "trans": [
+      "名. 地方卫生局"
+    ]
+  },
+  {
+    "name": "il medico di base",
+    "trans": [
+      "名. 家庭医生"
+    ]
+  },
+  {
+    "name": "il ticket",
+    "trans": [
+      "名. 医疗挂号自付费"
+    ]
+  },
+  {
+    "name": "l'iscrizione a scuola",
+    "trans": [
+      "名. 入学注册"
+    ]
+  },
+  {
+    "name": "la scuola dell'obbligo",
+    "trans": [
+      "名. 义务教育"
+    ]
+  },
+  {
+    "name": "la scuola materna",
+    "trans": [
+      "名. 幼儿园"
+    ]
+  },
+  {
+    "name": "l'asilo nido",
+    "trans": [
+      "名. 托儿所"
+    ]
+  },
+  {
+    "name": "la mensa scolastica",
+    "trans": [
+      "名. 学校食堂"
+    ]
+  },
+  {
+    "name": "la pagella",
+    "trans": [
+      "名. 成绩单（中小学）"
+    ]
+  },
+  {
+    "name": "l'equipollenza",
+    "trans": [
+      "名. 学历等同认定"
+    ]
+  },
+  {
+    "name": "la dichiarazione di valore",
+    "trans": [
+      "名. 学历价值声明"
+    ]
+  },
+  {
+    "name": "riconoscere il titolo",
+    "trans": [
+      "短语. 承认学历"
+    ]
+  },
+  {
+    "name": "il titolo di studio",
+    "trans": [
+      "名. 学历"
+    ]
+  },
+  {
+    "name": "la denuncia",
+    "trans": [
+      "名. 报案，报案书"
+    ]
+  },
+  {
+    "name": "la denuncia di smarrimento",
+    "trans": [
+      "名. 遗失报案书"
+    ]
+  },
+  {
+    "name": "lo smarrimento",
+    "trans": [
+      "名. 遗失"
+    ]
+  },
+  {
+    "name": "il duplicato",
+    "trans": [
+      "名. 补发件，副本"
+    ]
+  },
+  {
+    "name": "la querela",
+    "trans": [
+      "名. 告诉，起诉（自诉案件）"
+    ]
+  },
+  {
+    "name": "la stazione dei carabinieri",
+    "trans": [
+      "名. 宪兵站"
+    ]
+  },
+  {
+    "name": "il commissariato",
+    "trans": [
+      "名. 警察分局"
+    ]
+  },
+  {
+    "name": "la guardia di finanza",
+    "trans": [
+      "名. 财政警察"
+    ]
+  },
+  {
+    "name": "il controllo dei documenti",
+    "trans": [
+      "名. 查证件"
+    ]
+  },
+  {
+    "name": "la polizia locale",
+    "trans": [
+      "名. 市政警察"
+    ]
+  },
+  {
+    "name": "l'ispettore",
+    "trans": [
+      "名. 检查员（阴性 ispettrice）"
+    ]
+  },
+  {
+    "name": "l'ispezione",
+    "trans": [
+      "名. 检查"
+    ]
+  },
+  {
+    "name": "il sequestro",
+    "trans": [
+      "名. 查封，扣押"
+    ]
+  },
+  {
+    "name": "sequestrare",
+    "trans": [
+      "动. 查封，扣押"
+    ]
+  },
+  {
+    "name": "la notifica",
+    "trans": [
+      "名. 送达通知"
+    ]
+  },
+  {
+    "name": "notificare",
+    "trans": [
+      "动. 正式送达通知"
+    ]
+  },
+  {
+    "name": "opporsi",
+    "trans": [
+      "动. 提出异议，反对（后接 a；过去分词 opposto）"
+    ]
+  },
+  {
+    "name": "presentare ricorso",
+    "trans": [
+      "短语. 提起申诉"
+    ]
+  },
+  {
+    "name": "il TAR",
+    "trans": [
+      "名. 大区行政法院"
+    ]
+  },
+  {
+    "name": "la sentenza",
+    "trans": [
+      "名. 判决"
+    ]
+  },
+  {
+    "name": "definitivo",
+    "trans": [
+      "形. 最终的"
+    ]
+  },
+  {
+    "name": "la parcella",
+    "trans": [
+      "名. （律师、会计）费用单"
+    ]
+  },
+  {
+    "name": "il patrocinio gratuito",
+    "trans": [
+      "名. 免费法律援助"
+    ]
+  },
+  {
+    "name": "la clausola",
+    "trans": [
+      "名. 条款"
+    ]
+  },
+  {
+    "name": "la firma digitale",
+    "trans": [
+      "名. 数字签名"
+    ]
+  },
+  {
+    "name": "in regola",
+    "trans": [
+      "短语. 合法的，手续齐全的"
+    ]
+  },
+  {
+    "name": "in nero",
+    "trans": [
+      "短语. 打黑工，不报税"
+    ]
+  },
+  {
+    "name": "scaduto",
+    "trans": [
+      "形. 过期的"
+    ]
+  },
+  {
+    "name": "in scadenza",
+    "trans": [
+      "短语. 即将到期的"
+    ]
+  },
+  {
+    "name": "a partire da",
+    "trans": [
+      "短语. 从……起"
+    ]
+  },
+  {
+    "name": "in allegato",
+    "trans": [
+      "短语. 随附"
+    ]
+  },
+  {
+    "name": "ai sensi di",
+    "trans": [
+      "短语. 依照（法律）"
+    ]
+  },
+  {
+    "name": "in fede",
+    "trans": [
+      "短语. 特此声明（信末用语）"
+    ]
+  },
+  {
+    "name": "distinti saluti",
+    "trans": [
+      "短语. 此致敬礼（正式信末）"
+    ]
+  },
+  {
+    "name": "egregio",
+    "trans": [
+      "形. 尊敬的（书信称呼）"
+    ]
+  },
+  {
+    "name": "sollecitare",
+    "trans": [
+      "动. 催促"
+    ]
+  },
+  {
+    "name": "il sollecito",
+    "trans": [
+      "名. 催款，催办通知"
+    ]
+  },
+  {
+    "name": "l'ufficio competente",
+    "trans": [
+      "名. 主管部门"
+    ]
+  },
+  {
+    "name": "rivolgersi",
+    "trans": [
+      "动. 找（某部门），求助（后接 a；过去分词 rivolto）"
+    ]
+  },
+  {
+    "name": "recarsi",
+    "trans": [
+      "动. 前往（正式，后接 in、a）"
+    ]
+  },
+  {
+    "name": "di persona",
+    "trans": [
+      "短语. 亲自"
+    ]
+  },
+  {
+    "name": "per conto di",
+    "trans": [
+      "短语. 代表，替"
+    ]
+  },
+  {
+    "name": "festivo",
+    "trans": [
+      "形. 节假日的"
+    ]
+  },
+  {
+    "name": "feriale",
+    "trans": [
+      "形. 工作日的"
+    ]
+  },
+  {
+    "name": "l'ufficio stranieri",
+    "trans": [
+      "名. 外国人事务处"
+    ]
+  },
+  {
+    "name": "il piano terra",
+    "trans": [
+      "名. 一楼（底层）"
+    ]
+  },
+  {
+    "name": "l'assistente sociale",
+    "trans": [
+      "名. 社工（阴阳同形）"
+    ]
+  },
+  {
+    "name": "i servizi sociali",
+    "trans": [
+      "名. 社会服务部门（复数）"
+    ]
+  },
+  {
+    "name": "la casa popolare",
+    "trans": [
+      "名. 公租房"
+    ]
+  },
+  {
+    "name": "la graduatoria",
+    "trans": [
+      "名. 排名名单"
+    ]
+  },
+  {
+    "name": "il bando",
+    "trans": [
+      "名. 招标、招考公告"
+    ]
+  },
+  {
+    "name": "la domanda di cittadinanza",
+    "trans": [
+      "名. 入籍申请"
+    ]
+  },
+  {
+    "name": "il decreto",
+    "trans": [
+      "名. 法令，批准令"
+    ]
+  },
+  {
+    "name": "la residenza continuativa",
+    "trans": [
+      "名. 连续居住"
+    ]
+  },
+  {
+    "name": "il rinnovo del passaporto",
+    "trans": [
+      "名. 换护照"
+    ]
+  },
+  {
+    "name": "la doppia cittadinanza",
+    "trans": [
+      "名. 双重国籍"
+    ]
+  },
+  {
+    "name": "l'atto di nascita",
+    "trans": [
+      "名. 出生登记"
+    ]
+  },
+  {
+    "name": "registrare la nascita",
+    "trans": [
+      "短语. 登记出生"
+    ]
+  },
+  {
+    "name": "la separazione",
+    "trans": [
+      "名. 分居（法律）"
+    ]
+  },
+  {
+    "name": "gli alimenti",
+    "trans": [
+      "名. 赡养费；食品（复数）"
+    ]
+  },
+  {
+    "name": "l'affidamento",
+    "trans": [
+      "名. 抚养权"
+    ]
+  },
+  {
+    "name": "la successione",
+    "trans": [
+      "名. 遗产继承"
+    ]
+  },
+  {
+    "name": "il testamento",
+    "trans": [
+      "名. 遗嘱"
+    ]
+  },
+  {
+    "name": "il rogito",
+    "trans": [
+      "名. 房屋买卖公证契约"
+    ]
+  },
+  {
+    "name": "il catasto",
+    "trans": [
+      "名. 地籍处"
+    ]
+  },
+  {
+    "name": "il consulente del lavoro",
+    "trans": [
+      "名. 劳动顾问"
+    ]
+  },
+  {
+    "name": "la visura",
+    "trans": [
+      "名. 查档证明（工商、房产）"
+    ]
+  },
+  {
+    "name": "la camera di commercio",
+    "trans": [
+      "名. 商会（工商登记）"
+    ]
+  },
+  {
+    "name": "la ditta individuale",
+    "trans": [
+      "名. 个体企业"
+    ]
+  },
+  {
+    "name": "la ragione sociale",
+    "trans": [
+      "名. 公司名称（登记）"
+    ]
+  },
+  {
+    "name": "il regime forfettario",
+    "trans": [
+      "名. 小规模统一税制"
+    ]
+  },
+  {
+    "name": "la scadenza fiscale",
+    "trans": [
+      "名. 报税截止日"
+    ]
+  },
+  {
+    "name": "l'acconto",
+    "trans": [
+      "名. 预付款；预缴税"
+    ]
+  },
+  {
+    "name": "rateizzare",
+    "trans": [
+      "动. 分期付"
+    ]
+  },
+  {
+    "name": "il versamento",
+    "trans": [
+      "名. 缴款；存款"
+    ]
+  },
+  {
+    "name": "la ricevuta di pagamento",
+    "trans": [
+      "名. 缴款收据"
+    ]
+  },
+  {
+    "name": "il codice a barre",
+    "trans": [
+      "名. 条形码"
+    ]
+  },
+  {
+    "name": "il codice QR",
+    "trans": [
+      "名. 二维码"
+    ]
+  },
+  {
+    "name": "la tabaccheria",
+    "trans": [
+      "名. 烟草店"
+    ]
+  },
+  {
+    "name": "la visita fiscale",
+    "trans": [
+      "名. 病假核查（医生上门）"
+    ]
+  },
+  {
+    "name": "il certificato di malattia",
+    "trans": [
+      "名. 病假条"
+    ]
+  },
+  {
+    "name": "l'INAIL",
+    "trans": [
+      "名. 工伤保险局"
+    ]
+  },
+  {
+    "name": "l'invalidità",
+    "trans": [
+      "名. 残疾，伤残等级"
+    ]
+  },
+  {
+    "name": "la NASpI",
+    "trans": [
+      "名. 失业金（正式名称）"
+    ]
+  },
+  {
+    "name": "il centro per l'impiego",
+    "trans": [
+      "名. 就业中心"
+    ]
+  },
+  {
+    "name": "il contratto a termine",
+    "trans": [
+      "名. 定期合同"
+    ]
+  },
+  {
+    "name": "il contratto a tempo indeterminato",
+    "trans": [
+      "名. 无固定期限合同"
+    ]
+  },
+  {
+    "name": "il periodo di prova",
+    "trans": [
+      "名. 试用期"
+    ]
+  },
+  {
+    "name": "il preavviso",
+    "trans": [
+      "名. 提前通知（期）"
+    ]
+  },
+  {
+    "name": "per iscritto",
+    "trans": [
+      "短语. 书面地"
+    ]
+  },
+  {
+    "name": "la colf",
+    "trans": [
+      "名. 家政工"
+    ]
+  },
+  {
+    "name": "la badante",
+    "trans": [
+      "名. 护理老人的保姆"
+    ]
+  },
+  {
+    "name": "può ripetere",
+    "trans": [
+      "短语. 您能再说一遍吗"
+    ]
+  },
+  {
+    "name": "non ho capito",
+    "trans": [
+      "短语. 我没听懂"
+    ]
+  },
+  {
+    "name": "cosa significa",
+    "trans": [
+      "短语. 是什么意思"
+    ]
+  },
+  {
+    "name": "come si compila",
+    "trans": [
+      "短语. 怎么填"
+    ]
+  },
+  {
+    "name": "a chi devo chiedere",
+    "trans": [
+      "短语. 我该问谁"
+    ]
+  },
+  {
+    "name": "che documenti servono",
+    "trans": [
+      "短语. 需要什么材料"
+    ]
+  },
+  {
+    "name": "quanto tempo ci vuole",
+    "trans": [
+      "短语. 要多久"
+    ]
+  },
+  {
+    "name": "manca un documento",
+    "trans": [
+      "短语. 缺一份材料"
+    ]
+  },
+  {
+    "name": "deve tornare",
+    "trans": [
+      "短语. 您得再来"
+    ]
+  },
+  {
+    "name": "torni domani",
+    "trans": [
+      "短语. 您明天再来"
+    ]
+  },
+  {
+    "name": "prenda il numero",
+    "trans": [
+      "短语. 请取号"
+    ]
+  },
+  {
+    "name": "il suo turno",
+    "trans": [
+      "短语. 轮到您"
+    ]
+  },
+  {
+    "name": "firmi qui",
+    "trans": [
+      "短语. 请在这里签字"
+    ]
+  },
+  {
+    "name": "scriva in stampatello",
+    "trans": [
+      "短语. 请用大写印刷体写"
+    ]
+  },
+  {
+    "name": "fronte e retro",
+    "trans": [
+      "短语. 正反两面"
+    ]
+  },
+  {
+    "name": "le impronte digitali",
+    "trans": [
+      "名. 指纹（复数）"
+    ]
+  },
+  {
+    "name": "il chip",
+    "trans": [
+      "名. 芯片"
+    ]
+  },
+  {
+    "name": "il plico",
+    "trans": [
+      "名. （寄送的）文件袋"
+    ]
+  },
+  {
+    "name": "affrancare",
+    "trans": [
+      "动. 贴邮票"
+    ]
+  },
+  {
+    "name": "la posta prioritaria",
+    "trans": [
+      "名. 平信（普通快件）"
+    ]
+  },
+  {
+    "name": "i dazi doganali",
+    "trans": [
+      "名. 关税（复数）"
+    ]
+  },
+  {
+    "name": "il vaglia",
+    "trans": [
+      "名. 邮政汇票"
+    ]
+  },
+  {
+    "name": "riscuotere",
+    "trans": [
+      "动. 领取（款项）（过去分词 riscosso）"
+    ]
+  },
+  {
+    "name": "mandare soldi a casa",
+    "trans": [
+      "短语. 往家里汇钱"
+    ]
+  },
+  {
+    "name": "la cassaforte",
+    "trans": [
+      "名. 保险箱"
+    ]
+  },
+  {
+    "name": "l'ipoteca",
+    "trans": [
+      "名. 抵押"
+    ]
+  },
+  {
+    "name": "il numero verde",
+    "trans": [
+      "名. 免费电话"
+    ]
+  },
+  {
+    "name": "il conguaglio",
+    "trans": [
+      "名. （水电）多退少补结算"
+    ]
+  },
+  {
+    "name": "la potenza",
+    "trans": [
+      "名. 功率；力量"
+    ]
+  },
+  {
+    "name": "la raccolta dei rifiuti",
+    "trans": [
+      "名. 垃圾收集"
+    ]
+  },
+  {
+    "name": "l'isola ecologica",
+    "trans": [
+      "名. 垃圾回收站（大件）"
+    ]
+  },
+  {
+    "name": "i rifiuti ingombranti",
+    "trans": [
+      "名. 大件垃圾（复数）"
+    ]
+  },
+  {
+    "name": "il documento",
+    "trans": [
+      "名. 证件；文件"
+    ]
+  },
+  {
+    "name": "il codice",
+    "trans": [
+      "名. 代码，编号；法典"
+    ]
+  },
+  {
+    "name": "la questura",
+    "trans": [
+      "名. 警察局"
+    ]
+  },
+  {
+    "name": "il permesso di soggiorno",
+    "trans": [
+      "名. 居留证"
+    ]
+  },
+  {
+    "name": "il documento d'identità",
+    "trans": [
+      "名. 身份证件"
+    ]
+  },
+  {
+    "name": "il passaporto",
+    "trans": [
+      "名. 护照"
+    ]
+  },
+  {
+    "name": "il visto",
+    "trans": [
+      "名. 签证"
+    ]
+  },
+  {
+    "name": "il codice fiscale",
+    "trans": [
+      "名. 税号（在意大利办事都要用）"
+    ]
+  },
+  {
+    "name": "il comune",
+    "trans": [
+      "名. 市政府；市镇"
+    ]
+  },
+  {
+    "name": "lo sportello",
+    "trans": [
+      "名. 服务窗口"
+    ]
+  },
+  {
+    "name": "il modulo",
+    "trans": [
+      "名. 表格"
+    ]
+  },
+  {
+    "name": "compilare",
+    "trans": [
+      "动. 填写"
+    ]
+  },
+  {
+    "name": "la firma",
+    "trans": [
+      "名. 签名"
+    ]
+  },
+  {
+    "name": "firmare",
+    "trans": [
+      "动. 签字"
+    ]
+  },
+  {
+    "name": "la fotocopia",
+    "trans": [
+      "名. 复印件"
+    ]
+  },
+  {
+    "name": "allegare",
+    "trans": [
+      "动. 附上"
+    ]
+  },
+  {
+    "name": "la scadenza",
+    "trans": [
+      "名. 到期日"
+    ]
+  },
+  {
+    "name": "scadere",
+    "trans": [
+      "动. 到期，过期"
+    ]
+  },
+  {
+    "name": "rinnovare",
+    "trans": [
+      "动. 续期；翻新"
+    ]
+  },
+  {
+    "name": "la richiesta",
+    "trans": [
+      "名. 申请，请求"
+    ]
+  },
+  {
+    "name": "ottenere",
+    "trans": [
+      "动. 获得，拿到"
+    ]
+  },
+  {
+    "name": "la cittadinanza",
+    "trans": [
+      "名. 国籍"
+    ]
+  },
+  {
+    "name": "residente",
+    "trans": [
+      "形. 定居的；名. 居民"
+    ]
+  },
+  {
+    "name": "il certificato",
+    "trans": [
+      "名. 证明"
+    ]
+  },
+  {
+    "name": "la burocrazia",
+    "trans": [
+      "名. 官僚手续"
+    ]
+  },
+  {
+    "name": "l'appuntamento",
+    "trans": [
+      "名. 约会；预约（阳性）"
+    ]
+  },
+  {
+    "name": "la fila",
+    "trans": [
+      "名. 队伍；一排"
+    ]
+  },
+  {
+    "name": "l'orario",
+    "trans": [
+      "名. 时刻表；时间安排（阳性）"
+    ]
+  },
+  {
+    "name": "l'ufficio",
+    "trans": [
+      "名. 办公室（阳性，复数 -ci）"
+    ]
+  },
+  {
+    "name": "la ricevuta",
+    "trans": [
+      "名. 收据"
+    ]
+  },
+  {
+    "name": "la multa",
+    "trans": [
+      "名. 罚款"
+    ]
+  },
+  {
+    "name": "le tasse",
+    "trans": [
+      "名. 税（复数）；学费"
+    ]
+  },
+  {
+    "name": "la tassa",
+    "trans": [
+      "名. 税费"
+    ]
+  },
+  {
+    "name": "il reddito",
+    "trans": [
+      "名. 收入"
+    ]
+  },
+  {
+    "name": "il bonifico",
+    "trans": [
+      "名. 转账"
+    ]
+  },
+  {
+    "name": "versare",
+    "trans": [
+      "动. 存入，缴付；倒（水、酒）"
+    ]
+  },
+  {
+    "name": "prelevare",
+    "trans": [
+      "动. 取款"
+    ]
+  },
+  {
+    "name": "il prelievo",
+    "trans": [
+      "名. 取款；抽血"
+    ]
+  },
+  {
+    "name": "il conto corrente",
+    "trans": [
+      "名. 活期账户"
+    ]
+  },
+  {
+    "name": "il bancomat",
+    "trans": [
+      "名. 取款机；银行卡"
+    ]
+  },
+  {
+    "name": "la carta di credito",
+    "trans": [
+      "名. 信用卡"
+    ]
+  },
+  {
+    "name": "la banca",
+    "trans": [
+      "名. 银行（复数 -che）"
+    ]
+  },
+  {
+    "name": "il mutuo",
+    "trans": [
+      "名. 房贷"
+    ]
+  },
+  {
+    "name": "il prestito",
+    "trans": [
+      "名. 贷款；借出"
+    ]
+  },
+  {
+    "name": "la rata",
+    "trans": [
+      "名. 分期付款的一期"
+    ]
+  },
+  {
+    "name": "l'assegno",
+    "trans": [
+      "名. 支票；补助金"
+    ]
+  },
+  {
+    "name": "il debito",
+    "trans": [
+      "名. 债务"
+    ]
+  },
+  {
+    "name": "la fattura",
+    "trans": [
+      "名. 发票"
+    ]
+  },
+  {
+    "name": "il commercialista",
+    "trans": [
+      "名. 会计师（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il notaio",
+    "trans": [
+      "名. 公证人"
+    ]
+  },
+  {
+    "name": "l'assicurazione",
+    "trans": [
+      "名. 保险"
+    ]
+  },
+  {
+    "name": "la posta",
+    "trans": [
+      "名. 邮局；邮件"
+    ]
+  },
+  {
+    "name": "l'ufficio postale",
+    "trans": [
+      "名. 邮局"
+    ]
+  },
+  {
+    "name": "la raccomandata",
+    "trans": [
+      "名. 挂号信"
+    ]
+  },
+  {
+    "name": "spedire",
+    "trans": [
+      "动. 寄出"
+    ]
+  },
+  {
+    "name": "il pacco",
+    "trans": [
+      "名. 包裹"
+    ]
+  },
+  {
+    "name": "il mittente",
+    "trans": [
+      "名. 寄件人"
+    ]
+  },
+  {
+    "name": "la busta",
+    "trans": [
+      "名. 信封；袋子"
+    ]
+  },
+  {
+    "name": "il francobollo",
+    "trans": [
+      "名. 邮票"
+    ]
+  },
+  {
+    "name": "la bolletta",
+    "trans": [
+      "名. 账单（水电费）"
+    ]
+  },
+  {
+    "name": "il guasto",
+    "trans": [
+      "名. 故障"
+    ]
+  },
+  {
+    "name": "il contratto",
+    "trans": [
+      "名. 合同"
+    ]
+  },
+  {
+    "name": "l'abbonamento",
+    "trans": [
+      "名. 月票，订阅"
+    ]
+  },
+  {
+    "name": "annullare",
+    "trans": [
+      "动. 取消，作废"
+    ]
+  },
+  {
+    "name": "il reclamo",
+    "trans": [
+      "名. 投诉"
+    ]
+  },
+  {
+    "name": "il contributo",
+    "trans": [
+      "名. 贡献；捐助"
+    ]
+  },
+  {
+    "name": "lo stipendio",
+    "trans": [
+      "名. 工资"
+    ]
+  },
+  {
+    "name": "le dimissioni",
+    "trans": [
+      "名. 辞职（复数）"
+    ]
+  },
+  {
+    "name": "la disoccupazione",
+    "trans": [
+      "名. 失业"
+    ]
+  },
+  {
+    "name": "il sindacato",
+    "trans": [
+      "名. 工会"
+    ]
+  },
+  {
+    "name": "il furto",
+    "trans": [
+      "名. 盗窃"
+    ]
+  },
+  {
+    "name": "denunciare",
+    "trans": [
+      "动. 报案，举报"
+    ]
+  },
+  {
+    "name": "la truffa",
+    "trans": [
+      "名. 诈骗"
+    ]
+  },
+  {
+    "name": "l'interprete",
+    "trans": [
+      "名. 口译员；演员（阴阳同形）"
+    ]
+  },
+  {
+    "name": "trasferirsi",
+    "trans": [
+      "动. 搬迁，调动"
+    ]
+  },
+  {
+    "name": "l'indirizzo",
+    "trans": [
+      "名. 地址（阳性）"
+    ]
+  },
+  {
+    "name": "l'extracomunitario",
+    "trans": [
+      "名. 非欧盟公民（阴性 -a；公文用语，口语里常带贬义）"
+    ]
+  },
+  {
+    "name": "il matrimonio",
+    "trans": [
+      "名. 婚礼；婚姻"
+    ]
+  },
+  {
+    "name": "l'eredità",
+    "trans": [
+      "名. 遗产"
+    ]
+  },
+  {
+    "name": "la dogana",
+    "trans": [
+      "名. 海关"
+    ]
+  },
+  {
+    "name": "l'elenco",
+    "trans": [
+      "名. 清单，名单"
+    ]
+  },
+  {
+    "name": "l'infortunio",
+    "trans": [
+      "名. 工伤，受伤事故"
+    ]
+  }
+]

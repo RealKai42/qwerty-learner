@@ -1,0 +1,3776 @@
+[
+  {
+    "name": "la patente di guida",
+    "trans": [
+      "名. 驾驶执照"
+    ]
+  },
+  {
+    "name": "l'esame di teoria",
+    "trans": [
+      "名. 理论考试"
+    ]
+  },
+  {
+    "name": "l'esame di guida",
+    "trans": [
+      "名. 路考"
+    ]
+  },
+  {
+    "name": "il foglio rosa",
+    "trans": [
+      "名. 学车许可（通过理论考试后发，可练车）"
+    ]
+  },
+  {
+    "name": "l'autoscuola",
+    "trans": [
+      "名. 驾校"
+    ]
+  },
+  {
+    "name": "la motorizzazione",
+    "trans": [
+      "名. 车管所"
+    ]
+  },
+  {
+    "name": "l'esaminatore",
+    "trans": [
+      "名. 考官（阴性 esaminatrice）"
+    ]
+  },
+  {
+    "name": "l'istruttore",
+    "trans": [
+      "名. 教练（阴性 istruttrice）"
+    ]
+  },
+  {
+    "name": "il quiz",
+    "trans": [
+      "名. 选择判断题"
+    ]
+  },
+  {
+    "name": "la risposta esatta",
+    "trans": [
+      "名. 正确答案"
+    ]
+  },
+  {
+    "name": "il codice della strada",
+    "trans": [
+      "名. 道路交通法"
+    ]
+  },
+  {
+    "name": "la carreggiata",
+    "trans": [
+      "名. 车行道（整条路面）"
+    ]
+  },
+  {
+    "name": "la corsia di marcia",
+    "trans": [
+      "名. 行车道"
+    ]
+  },
+  {
+    "name": "la corsia di sorpasso",
+    "trans": [
+      "名. 超车道"
+    ]
+  },
+  {
+    "name": "la corsia di emergenza",
+    "trans": [
+      "名. 应急车道"
+    ]
+  },
+  {
+    "name": "la corsia di accelerazione",
+    "trans": [
+      "名. 加速车道"
+    ]
+  },
+  {
+    "name": "la corsia di decelerazione",
+    "trans": [
+      "名. 减速车道"
+    ]
+  },
+  {
+    "name": "la corsia riservata",
+    "trans": [
+      "名. 专用车道"
+    ]
+  },
+  {
+    "name": "la banchina",
+    "trans": [
+      "名. 路肩"
+    ]
+  },
+  {
+    "name": "lo spartitraffico",
+    "trans": [
+      "名. 中央隔离带"
+    ]
+  },
+  {
+    "name": "il senso di marcia",
+    "trans": [
+      "名. 行驶方向"
+    ]
+  },
+  {
+    "name": "il senso unico",
+    "trans": [
+      "名. 单行"
+    ]
+  },
+  {
+    "name": "il doppio senso",
+    "trans": [
+      "名. 双向通行"
+    ]
+  },
+  {
+    "name": "il senso vietato",
+    "trans": [
+      "名. 禁止驶入"
+    ]
+  },
+  {
+    "name": "la circolazione",
+    "trans": [
+      "名. 通行，交通"
+    ]
+  },
+  {
+    "name": "circolare",
+    "trans": [
+      "动. 通行，行驶"
+    ]
+  },
+  {
+    "name": "la mezzeria",
+    "trans": [
+      "名. 道路中线"
+    ]
+  },
+  {
+    "name": "il margine",
+    "trans": [
+      "名. 路边"
+    ]
+  },
+  {
+    "name": "il ciglio",
+    "trans": [
+      "名. 路沿"
+    ]
+  },
+  {
+    "name": "la pista ciclabile",
+    "trans": [
+      "名. 自行车道"
+    ]
+  },
+  {
+    "name": "l'attraversamento pedonale",
+    "trans": [
+      "名. 人行横道"
+    ]
+  },
+  {
+    "name": "l'attraversamento ciclabile",
+    "trans": [
+      "名. 自行车横道"
+    ]
+  },
+  {
+    "name": "l'isola pedonale",
+    "trans": [
+      "名. （市中心的）步行街区"
+    ]
+  },
+  {
+    "name": "il salvagente",
+    "trans": [
+      "名. 路中安全岛；救生圈"
+    ]
+  },
+  {
+    "name": "l'intersezione",
+    "trans": [
+      "名. 交叉路口"
+    ]
+  },
+  {
+    "name": "il bivio",
+    "trans": [
+      "名. 岔路口"
+    ]
+  },
+  {
+    "name": "la strada extraurbana",
+    "trans": [
+      "名. 城外公路"
+    ]
+  },
+  {
+    "name": "la strada urbana",
+    "trans": [
+      "名. 城区道路"
+    ]
+  },
+  {
+    "name": "il centro abitato",
+    "trans": [
+      "名. 居民区，城镇范围"
+    ]
+  },
+  {
+    "name": "la strada dissestata",
+    "trans": [
+      "名. 路面不平"
+    ]
+  },
+  {
+    "name": "il dosso",
+    "trans": [
+      "名. 路面隆起，坡顶"
+    ]
+  },
+  {
+    "name": "la cunetta",
+    "trans": [
+      "名. 路面凹陷"
+    ]
+  },
+  {
+    "name": "la discesa",
+    "trans": [
+      "名. 下坡"
+    ]
+  },
+  {
+    "name": "la salita",
+    "trans": [
+      "名. 上坡"
+    ]
+  },
+  {
+    "name": "la pendenza",
+    "trans": [
+      "名. 坡度"
+    ]
+  },
+  {
+    "name": "la strettoia",
+    "trans": [
+      "名. 路面变窄处"
+    ]
+  },
+  {
+    "name": "sdrucciolevole",
+    "trans": [
+      "形. 路滑的"
+    ]
+  },
+  {
+    "name": "il tornante",
+    "trans": [
+      "名. 急转弯，发卡弯"
+    ]
+  },
+  {
+    "name": "il cavalcavia",
+    "trans": [
+      "名. 跨线桥"
+    ]
+  },
+  {
+    "name": "il sottopassaggio",
+    "trans": [
+      "名. 地下通道"
+    ]
+  },
+  {
+    "name": "allagato",
+    "trans": [
+      "形. 被水淹的"
+    ]
+  },
+  {
+    "name": "il passaggio a livello",
+    "trans": [
+      "名. 铁路道口"
+    ]
+  },
+  {
+    "name": "la sbarra",
+    "trans": [
+      "名. 栏杆"
+    ]
+  },
+  {
+    "name": "abbassare",
+    "trans": [
+      "动. 放低，调低"
+    ]
+  },
+  {
+    "name": "alzare",
+    "trans": [
+      "动. 升起，举起"
+    ]
+  },
+  {
+    "name": "il ponte mobile",
+    "trans": [
+      "名. 活动桥"
+    ]
+  },
+  {
+    "name": "la piazzola di sosta",
+    "trans": [
+      "名. 紧急停车带"
+    ]
+  },
+  {
+    "name": "l'area di servizio",
+    "trans": [
+      "名. （高速）服务区"
+    ]
+  },
+  {
+    "name": "lo svincolo",
+    "trans": [
+      "名. 立交，匝道出口"
+    ]
+  },
+  {
+    "name": "il raccordo",
+    "trans": [
+      "名. 连接道"
+    ]
+  },
+  {
+    "name": "collegare",
+    "trans": [
+      "动. 连接"
+    ]
+  },
+  {
+    "name": "il pedaggio",
+    "trans": [
+      "名. 过路费"
+    ]
+  },
+  {
+    "name": "il segnale stradale",
+    "trans": [
+      "名. 交通标志"
+    ]
+  },
+  {
+    "name": "la segnaletica",
+    "trans": [
+      "名. 标志标线（总称）"
+    ]
+  },
+  {
+    "name": "il segnale di pericolo",
+    "trans": [
+      "名. 警告标志"
+    ]
+  },
+  {
+    "name": "il segnale di divieto",
+    "trans": [
+      "名. 禁令标志"
+    ]
+  },
+  {
+    "name": "il segnale di obbligo",
+    "trans": [
+      "名. 指示（必须）标志"
+    ]
+  },
+  {
+    "name": "il segnale di indicazione",
+    "trans": [
+      "名. 指路标志"
+    ]
+  },
+  {
+    "name": "il triangolo",
+    "trans": [
+      "名. 三角形；三角警示牌"
+    ]
+  },
+  {
+    "name": "il cerchio",
+    "trans": [
+      "名. 圆形"
+    ]
+  },
+  {
+    "name": "il bordo",
+    "trans": [
+      "名. 边，边缘"
+    ]
+  },
+  {
+    "name": "lo sfondo",
+    "trans": [
+      "名. 底色，背景"
+    ]
+  },
+  {
+    "name": "il cartello",
+    "trans": [
+      "名. 牌子，标志牌"
+    ]
+  },
+  {
+    "name": "la freccia",
+    "trans": [
+      "名. 箭头；转向灯"
+    ]
+  },
+  {
+    "name": "il pannello integrativo",
+    "trans": [
+      "名. 辅助标志牌"
+    ]
+  },
+  {
+    "name": "il segnale di stop",
+    "trans": [
+      "名. 停车让行标志"
+    ]
+  },
+  {
+    "name": "dare la precedenza",
+    "trans": [
+      "短语. 让行"
+    ]
+  },
+  {
+    "name": "avere la precedenza",
+    "trans": [
+      "短语. 有先行权"
+    ]
+  },
+  {
+    "name": "la striscia continua",
+    "trans": [
+      "名. 实线"
+    ]
+  },
+  {
+    "name": "la striscia discontinua",
+    "trans": [
+      "名. 虚线"
+    ]
+  },
+  {
+    "name": "la linea di arresto",
+    "trans": [
+      "名. 停止线"
+    ]
+  },
+  {
+    "name": "le strisce blu",
+    "trans": [
+      "名. 蓝线车位（收费）"
+    ]
+  },
+  {
+    "name": "le strisce bianche",
+    "trans": [
+      "名. 白线车位（免费）"
+    ]
+  },
+  {
+    "name": "il semaforo rosso",
+    "trans": [
+      "名. 红灯"
+    ]
+  },
+  {
+    "name": "il semaforo giallo",
+    "trans": [
+      "名. 黄灯"
+    ]
+  },
+  {
+    "name": "la luce lampeggiante",
+    "trans": [
+      "名. 闪烁的灯"
+    ]
+  },
+  {
+    "name": "lampeggiare",
+    "trans": [
+      "动. 闪烁，闪灯"
+    ]
+  },
+  {
+    "name": "il vigile",
+    "trans": [
+      "名. 交警（市政警察）"
+    ]
+  },
+  {
+    "name": "regolare",
+    "trans": [
+      "动. 调节，指挥"
+    ]
+  },
+  {
+    "name": "il fischietto",
+    "trans": [
+      "名. 哨子"
+    ]
+  },
+  {
+    "name": "i segnali luminosi",
+    "trans": [
+      "名. 灯光信号（复数）"
+    ]
+  },
+  {
+    "name": "la segnalazione acustica",
+    "trans": [
+      "名. 鸣笛"
+    ]
+  },
+  {
+    "name": "il divieto di accesso",
+    "trans": [
+      "名. 禁止进入"
+    ]
+  },
+  {
+    "name": "il divieto di transito",
+    "trans": [
+      "名. 禁止通行"
+    ]
+  },
+  {
+    "name": "il divieto di sorpasso",
+    "trans": [
+      "名. 禁止超车"
+    ]
+  },
+  {
+    "name": "il divieto di sosta",
+    "trans": [
+      "名. 禁止停放"
+    ]
+  },
+  {
+    "name": "il divieto di fermata",
+    "trans": [
+      "名. 禁止临时停车"
+    ]
+  },
+  {
+    "name": "il passo carrabile",
+    "trans": [
+      "名. 车辆出入口"
+    ]
+  },
+  {
+    "name": "la zona a traffico limitato",
+    "trans": [
+      "名. 限行区（ZTL）"
+    ]
+  },
+  {
+    "name": "la zona disco",
+    "trans": [
+      "名. 限时停车区（要放停车计时盘）"
+    ]
+  },
+  {
+    "name": "il disco orario",
+    "trans": [
+      "名. 停车计时盘"
+    ]
+  },
+  {
+    "name": "il parchimetro",
+    "trans": [
+      "名. 停车收费机"
+    ]
+  },
+  {
+    "name": "transitare",
+    "trans": [
+      "动. 通过"
+    ]
+  },
+  {
+    "name": "la caduta massi",
+    "trans": [
+      "名. 落石"
+    ]
+  },
+  {
+    "name": "gli animali vaganti",
+    "trans": [
+      "名. 有动物出没（复数）"
+    ]
+  },
+  {
+    "name": "i lavori stradali",
+    "trans": [
+      "名. 道路施工（复数）"
+    ]
+  },
+  {
+    "name": "la deviazione",
+    "trans": [
+      "名. 绕行"
+    ]
+  },
+  {
+    "name": "la confluenza",
+    "trans": [
+      "名. 车流汇入"
+    ]
+  },
+  {
+    "name": "segnalare",
+    "trans": [
+      "动. 提示，示意；举报"
+    ]
+  },
+  {
+    "name": "la distanza di sicurezza",
+    "trans": [
+      "名. 安全车距"
+    ]
+  },
+  {
+    "name": "lo spazio di frenata",
+    "trans": [
+      "名. 制动距离"
+    ]
+  },
+  {
+    "name": "lo spazio di arresto",
+    "trans": [
+      "名. 停车距离（反应加制动）"
+    ]
+  },
+  {
+    "name": "il tempo di reazione",
+    "trans": [
+      "名. 反应时间"
+    ]
+  },
+  {
+    "name": "la frenata",
+    "trans": [
+      "名. 刹车（动作）"
+    ]
+  },
+  {
+    "name": "brusco",
+    "trans": [
+      "形. 突然的，猛的"
+    ]
+  },
+  {
+    "name": "la manovra",
+    "trans": [
+      "名. （驾驶）操作，掉头倒车等动作"
+    ]
+  },
+  {
+    "name": "la retromarcia",
+    "trans": [
+      "名. 倒车；倒挡"
+    ]
+  },
+  {
+    "name": "l'inversione di marcia",
+    "trans": [
+      "名. 掉头"
+    ]
+  },
+  {
+    "name": "la svolta",
+    "trans": [
+      "名. 转弯"
+    ]
+  },
+  {
+    "name": "svoltare",
+    "trans": [
+      "动. 转弯"
+    ]
+  },
+  {
+    "name": "immettersi",
+    "trans": [
+      "动. 汇入（车流，后接 in）"
+    ]
+  },
+  {
+    "name": "incolonnarsi",
+    "trans": [
+      "动. 排成车列"
+    ]
+  },
+  {
+    "name": "affiancare",
+    "trans": [
+      "动. 并排，靠到旁边"
+    ]
+  },
+  {
+    "name": "sorpassare a destra",
+    "trans": [
+      "短语. 从右侧超车"
+    ]
+  },
+  {
+    "name": "rientrare",
+    "trans": [
+      "动. 回到（原车道）；回家"
+    ]
+  },
+  {
+    "name": "la visibilità",
+    "trans": [
+      "名. 能见度"
+    ]
+  },
+  {
+    "name": "scarso",
+    "trans": [
+      "形. 不足的，少的"
+    ]
+  },
+  {
+    "name": "l'illuminazione",
+    "trans": [
+      "名. 照明"
+    ]
+  },
+  {
+    "name": "l'aderenza",
+    "trans": [
+      "名. 附着力，抓地力"
+    ]
+  },
+  {
+    "name": "l'asfalto",
+    "trans": [
+      "名. 沥青路面"
+    ]
+  },
+  {
+    "name": "lo sbandamento",
+    "trans": [
+      "名. 车辆侧滑失控"
+    ]
+  },
+  {
+    "name": "sbandare",
+    "trans": [
+      "动. 侧滑失控"
+    ]
+  },
+  {
+    "name": "slittare",
+    "trans": [
+      "动. 打滑"
+    ]
+  },
+  {
+    "name": "l'acquaplaning",
+    "trans": [
+      "名. 水滑（轮胎浮在水上）"
+    ]
+  },
+  {
+    "name": "la forza centrifuga",
+    "trans": [
+      "名. 离心力"
+    ]
+  },
+  {
+    "name": "l'esterno",
+    "trans": [
+      "名. 外侧，外面"
+    ]
+  },
+  {
+    "name": "l'interno",
+    "trans": [
+      "名. 内侧，里面"
+    ]
+  },
+  {
+    "name": "il carico",
+    "trans": [
+      "名. 载货，负载"
+    ]
+  },
+  {
+    "name": "sporgere",
+    "trans": [
+      "动. 伸出（过去分词 sporto）"
+    ]
+  },
+  {
+    "name": "il rimorchio",
+    "trans": [
+      "名. 拖车"
+    ]
+  },
+  {
+    "name": "trainare",
+    "trans": [
+      "动. 牵引"
+    ]
+  },
+  {
+    "name": "la roulotte",
+    "trans": [
+      "名. 拖挂房车"
+    ]
+  },
+  {
+    "name": "il camper",
+    "trans": [
+      "名. 自行式房车"
+    ]
+  },
+  {
+    "name": "l'autocarro",
+    "trans": [
+      "名. 载货汽车"
+    ]
+  },
+  {
+    "name": "l'autoarticolato",
+    "trans": [
+      "名. 铰接式货车"
+    ]
+  },
+  {
+    "name": "il motociclo",
+    "trans": [
+      "名. 摩托车（超过 50cc）"
+    ]
+  },
+  {
+    "name": "il ciclomotore",
+    "trans": [
+      "名. 轻便摩托车（50cc）"
+    ]
+  },
+  {
+    "name": "il motorino",
+    "trans": [
+      "名. （口语）小摩托"
+    ]
+  },
+  {
+    "name": "lo scooter",
+    "trans": [
+      "名. 踏板摩托"
+    ]
+  },
+  {
+    "name": "il monopattino",
+    "trans": [
+      "名. 滑板车（电动）"
+    ]
+  },
+  {
+    "name": "il ciclista",
+    "trans": [
+      "名. 骑自行车的人（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il motociclista",
+    "trans": [
+      "名. 摩托车手（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il conducente",
+    "trans": [
+      "名. 驾驶人（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il trasporto di persone",
+    "trans": [
+      "名. 载客"
+    ]
+  },
+  {
+    "name": "il seggiolino",
+    "trans": [
+      "名. 儿童安全座椅"
+    ]
+  },
+  {
+    "name": "la cintura di sicurezza",
+    "trans": [
+      "名. 安全带"
+    ]
+  },
+  {
+    "name": "allacciare",
+    "trans": [
+      "动. 系上"
+    ]
+  },
+  {
+    "name": "slacciare",
+    "trans": [
+      "动. 解开"
+    ]
+  },
+  {
+    "name": "il poggiatesta",
+    "trans": [
+      "名. 头枕"
+    ]
+  },
+  {
+    "name": "l'airbag",
+    "trans": [
+      "名. 安全气囊"
+    ]
+  },
+  {
+    "name": "il sedile",
+    "trans": [
+      "名. 座椅"
+    ]
+  },
+  {
+    "name": "lo specchietto",
+    "trans": [
+      "名. 后视镜"
+    ]
+  },
+  {
+    "name": "lo specchietto retrovisore",
+    "trans": [
+      "名. （车内）后视镜"
+    ]
+  },
+  {
+    "name": "l'angolo cieco",
+    "trans": [
+      "名. 盲区"
+    ]
+  },
+  {
+    "name": "il cruscotto",
+    "trans": [
+      "名. 仪表盘"
+    ]
+  },
+  {
+    "name": "la spia",
+    "trans": [
+      "名. 警示灯；间谍"
+    ]
+  },
+  {
+    "name": "il tachimetro",
+    "trans": [
+      "名. 车速表"
+    ]
+  },
+  {
+    "name": "il contachilometri",
+    "trans": [
+      "名. 里程表"
+    ]
+  },
+  {
+    "name": "il clacson",
+    "trans": [
+      "名. 喇叭"
+    ]
+  },
+  {
+    "name": "il tergicristallo",
+    "trans": [
+      "名. 雨刷"
+    ]
+  },
+  {
+    "name": "i fari",
+    "trans": [
+      "名. 车灯（复数）"
+    ]
+  },
+  {
+    "name": "gli abbaglianti",
+    "trans": [
+      "名. 远光灯（复数）"
+    ]
+  },
+  {
+    "name": "gli anabbaglianti",
+    "trans": [
+      "名. 近光灯（复数）"
+    ]
+  },
+  {
+    "name": "le luci di posizione",
+    "trans": [
+      "名. 示宽灯（复数）"
+    ]
+  },
+  {
+    "name": "i fendinebbia",
+    "trans": [
+      "名. 雾灯（复数）"
+    ]
+  },
+  {
+    "name": "abbagliare",
+    "trans": [
+      "动. 晃眼"
+    ]
+  },
+  {
+    "name": "l'indicatore di direzione",
+    "trans": [
+      "名. 转向灯"
+    ]
+  },
+  {
+    "name": "mettere la freccia",
+    "trans": [
+      "短语. 打转向灯"
+    ]
+  },
+  {
+    "name": "le quattro frecce",
+    "trans": [
+      "名. 双闪灯（复数）"
+    ]
+  },
+  {
+    "name": "le luci di stop",
+    "trans": [
+      "名. 刹车灯（复数）"
+    ]
+  },
+  {
+    "name": "il giubbotto riflettente",
+    "trans": [
+      "名. 反光背心"
+    ]
+  },
+  {
+    "name": "la patente a punti",
+    "trans": [
+      "名. 记分制驾照"
+    ]
+  },
+  {
+    "name": "il punto della patente",
+    "trans": [
+      "名. 驾照分数"
+    ]
+  },
+  {
+    "name": "la sospensione",
+    "trans": [
+      "名. 暂扣；悬架"
+    ]
+  },
+  {
+    "name": "la revoca",
+    "trans": [
+      "名. 吊销"
+    ]
+  },
+  {
+    "name": "ritirare",
+    "trans": [
+      "动. 收走；领取"
+    ]
+  },
+  {
+    "name": "la sanzione",
+    "trans": [
+      "名. 处罚"
+    ]
+  },
+  {
+    "name": "l'infrazione",
+    "trans": [
+      "名. 违章"
+    ]
+  },
+  {
+    "name": "la violazione",
+    "trans": [
+      "名. 违反，违规"
+    ]
+  },
+  {
+    "name": "l'eccesso di velocità",
+    "trans": [
+      "名. 超速"
+    ]
+  },
+  {
+    "name": "il limite di velocità",
+    "trans": [
+      "名. 限速"
+    ]
+  },
+  {
+    "name": "l'autovelox",
+    "trans": [
+      "名. 测速仪"
+    ]
+  },
+  {
+    "name": "l'etilometro",
+    "trans": [
+      "名. 酒精测试仪"
+    ]
+  },
+  {
+    "name": "il tasso alcolemico",
+    "trans": [
+      "名. 血液酒精含量"
+    ]
+  },
+  {
+    "name": "il neopatentato",
+    "trans": [
+      "名. 新手司机（拿证三年内，阴性 -a）"
+    ]
+  },
+  {
+    "name": "la guida in stato di ebbrezza",
+    "trans": [
+      "名. 酒后驾驶"
+    ]
+  },
+  {
+    "name": "la stanchezza",
+    "trans": [
+      "名. 疲劳"
+    ]
+  },
+  {
+    "name": "il colpo di sonno",
+    "trans": [
+      "名. 突然犯困"
+    ]
+  },
+  {
+    "name": "mortale",
+    "trans": [
+      "形. 致命的"
+    ]
+  },
+  {
+    "name": "il vivavoce",
+    "trans": [
+      "名. 免提"
+    ]
+  },
+  {
+    "name": "la carta di circolazione",
+    "trans": [
+      "名. 行驶证"
+    ]
+  },
+  {
+    "name": "il libretto",
+    "trans": [
+      "名. （口语）行驶证；小册子"
+    ]
+  },
+  {
+    "name": "il certificato di assicurazione",
+    "trans": [
+      "名. 保险凭证"
+    ]
+  },
+  {
+    "name": "l'assicurazione obbligatoria",
+    "trans": [
+      "名. 强制保险（RCA）"
+    ]
+  },
+  {
+    "name": "la polizza",
+    "trans": [
+      "名. 保险单"
+    ]
+  },
+  {
+    "name": "il massimale",
+    "trans": [
+      "名. 最高赔付额"
+    ]
+  },
+  {
+    "name": "il risarcimento",
+    "trans": [
+      "名. 赔偿"
+    ]
+  },
+  {
+    "name": "risarcire",
+    "trans": [
+      "动. 赔偿"
+    ]
+  },
+  {
+    "name": "la constatazione amichevole",
+    "trans": [
+      "名. 双方协商事故单（CID）"
+    ]
+  },
+  {
+    "name": "il bollo auto",
+    "trans": [
+      "名. 机动车税"
+    ]
+  },
+  {
+    "name": "la revisione",
+    "trans": [
+      "名. 车辆年检"
+    ]
+  },
+  {
+    "name": "il collaudo",
+    "trans": [
+      "名. 验车，验收"
+    ]
+  },
+  {
+    "name": "l'immatricolazione",
+    "trans": [
+      "名. 车辆注册"
+    ]
+  },
+  {
+    "name": "il passaggio di proprietà",
+    "trans": [
+      "名. 过户"
+    ]
+  },
+  {
+    "name": "la responsabilità civile",
+    "trans": [
+      "名. 民事责任"
+    ]
+  },
+  {
+    "name": "il pneumatico",
+    "trans": [
+      "名. 轮胎"
+    ]
+  },
+  {
+    "name": "la gomma da neve",
+    "trans": [
+      "名. 雪地胎"
+    ]
+  },
+  {
+    "name": "le catene da neve",
+    "trans": [
+      "名. 防滑链（复数）"
+    ]
+  },
+  {
+    "name": "il battistrada",
+    "trans": [
+      "名. 胎面花纹"
+    ]
+  },
+  {
+    "name": "la pressione",
+    "trans": [
+      "名. 压力，胎压"
+    ]
+  },
+  {
+    "name": "gonfiare",
+    "trans": [
+      "动. 打气，充气"
+    ]
+  },
+  {
+    "name": "sgonfio",
+    "trans": [
+      "形. 没气的"
+    ]
+  },
+  {
+    "name": "forare",
+    "trans": [
+      "动. 扎破轮胎"
+    ]
+  },
+  {
+    "name": "la ruota di scorta",
+    "trans": [
+      "名. 备胎"
+    ]
+  },
+  {
+    "name": "il cric",
+    "trans": [
+      "名. 千斤顶"
+    ]
+  },
+  {
+    "name": "i dischi dei freni",
+    "trans": [
+      "名. 刹车盘（复数）"
+    ]
+  },
+  {
+    "name": "le pastiglie dei freni",
+    "trans": [
+      "名. 刹车片（复数）"
+    ]
+  },
+  {
+    "name": "il liquido dei freni",
+    "trans": [
+      "名. 刹车油"
+    ]
+  },
+  {
+    "name": "il pedale",
+    "trans": [
+      "名. 踏板"
+    ]
+  },
+  {
+    "name": "l'acceleratore",
+    "trans": [
+      "名. 油门"
+    ]
+  },
+  {
+    "name": "la frizione",
+    "trans": [
+      "名. 离合器"
+    ]
+  },
+  {
+    "name": "la marcia",
+    "trans": [
+      "名. 挡位"
+    ]
+  },
+  {
+    "name": "il cambio",
+    "trans": [
+      "名. 变速器；兑换"
+    ]
+  },
+  {
+    "name": "la leva del cambio",
+    "trans": [
+      "名. 变速杆"
+    ]
+  },
+  {
+    "name": "il freno a mano",
+    "trans": [
+      "名. 手刹"
+    ]
+  },
+  {
+    "name": "il freno di stazionamento",
+    "trans": [
+      "名. 驻车制动"
+    ]
+  },
+  {
+    "name": "lo sterzo",
+    "trans": [
+      "名. 转向系统"
+    ]
+  },
+  {
+    "name": "sterzare",
+    "trans": [
+      "动. 打方向盘"
+    ]
+  },
+  {
+    "name": "gli ammortizzatori",
+    "trans": [
+      "名. 减震器（复数）"
+    ]
+  },
+  {
+    "name": "la marmitta",
+    "trans": [
+      "名. 排气消声器"
+    ]
+  },
+  {
+    "name": "il gas di scarico",
+    "trans": [
+      "名. 尾气"
+    ]
+  },
+  {
+    "name": "il monossido di carbonio",
+    "trans": [
+      "名. 一氧化碳"
+    ]
+  },
+  {
+    "name": "il catalizzatore",
+    "trans": [
+      "名. 催化净化器"
+    ]
+  },
+  {
+    "name": "il carburante",
+    "trans": [
+      "名. 燃料"
+    ]
+  },
+  {
+    "name": "il gasolio",
+    "trans": [
+      "名. 柴油"
+    ]
+  },
+  {
+    "name": "il serbatoio",
+    "trans": [
+      "名. 油箱"
+    ]
+  },
+  {
+    "name": "fare rifornimento",
+    "trans": [
+      "短语. 加油"
+    ]
+  },
+  {
+    "name": "fare il pieno",
+    "trans": [
+      "短语. 加满油"
+    ]
+  },
+  {
+    "name": "l'auto elettrica",
+    "trans": [
+      "名. 电动汽车"
+    ]
+  },
+  {
+    "name": "ibrido",
+    "trans": [
+      "形. 混合动力的"
+    ]
+  },
+  {
+    "name": "la colonnina di ricarica",
+    "trans": [
+      "名. 充电桩"
+    ]
+  },
+  {
+    "name": "l'olio del motore",
+    "trans": [
+      "名. 机油"
+    ]
+  },
+  {
+    "name": "il radiatore",
+    "trans": [
+      "名. 散热器；暖气片"
+    ]
+  },
+  {
+    "name": "il liquido di raffreddamento",
+    "trans": [
+      "名. 冷却液"
+    ]
+  },
+  {
+    "name": "surriscaldarsi",
+    "trans": [
+      "动. 过热"
+    ]
+  },
+  {
+    "name": "la candela di accensione",
+    "trans": [
+      "名. 火花塞"
+    ]
+  },
+  {
+    "name": "la batteria scarica",
+    "trans": [
+      "名. 没电的电瓶"
+    ]
+  },
+  {
+    "name": "i cavi della batteria",
+    "trans": [
+      "名. 搭电线（复数）"
+    ]
+  },
+  {
+    "name": "il fusibile",
+    "trans": [
+      "名. 保险丝"
+    ]
+  },
+  {
+    "name": "mettere in moto",
+    "trans": [
+      "短语. 发动（车）"
+    ]
+  },
+  {
+    "name": "spegnersi",
+    "trans": [
+      "动. 熄火，熄灭（过去分词 spento）"
+    ]
+  },
+  {
+    "name": "restare a piedi",
+    "trans": [
+      "短语. （车坏）抛锚，没车可坐"
+    ]
+  },
+  {
+    "name": "in panne",
+    "trans": [
+      "短语. 抛锚的"
+    ]
+  },
+  {
+    "name": "il carro attrezzi",
+    "trans": [
+      "名. 拖车（救援车）"
+    ]
+  },
+  {
+    "name": "la rimozione",
+    "trans": [
+      "名. 拖走（违停车辆）"
+    ]
+  },
+  {
+    "name": "rimuovere",
+    "trans": [
+      "动. 移走（过去分词 rimosso）"
+    ]
+  },
+  {
+    "name": "la manutenzione",
+    "trans": [
+      "名. 保养"
+    ]
+  },
+  {
+    "name": "il tagliando",
+    "trans": [
+      "名. （厂家）定期保养"
+    ]
+  },
+  {
+    "name": "l'officina",
+    "trans": [
+      "名. 修车厂"
+    ]
+  },
+  {
+    "name": "il gommista",
+    "trans": [
+      "名. 轮胎店；轮胎工（阴阳同形）"
+    ]
+  },
+  {
+    "name": "l'usura",
+    "trans": [
+      "名. 磨损"
+    ]
+  },
+  {
+    "name": "lo scontro frontale",
+    "trans": [
+      "名. 正面相撞"
+    ]
+  },
+  {
+    "name": "lo scontro",
+    "trans": [
+      "名. 相撞；冲突"
+    ]
+  },
+  {
+    "name": "scontrarsi",
+    "trans": [
+      "动. 相撞"
+    ]
+  },
+  {
+    "name": "il tamponamento",
+    "trans": [
+      "名. 追尾"
+    ]
+  },
+  {
+    "name": "tamponare",
+    "trans": [
+      "动. 追尾"
+    ]
+  },
+  {
+    "name": "travolgere",
+    "trans": [
+      "动. 撞倒，碾过（过去分词 travolto）"
+    ]
+  },
+  {
+    "name": "ribaltarsi",
+    "trans": [
+      "动. 翻车"
+    ]
+  },
+  {
+    "name": "il ribaltamento",
+    "trans": [
+      "名. 翻车"
+    ]
+  },
+  {
+    "name": "l'urto",
+    "trans": [
+      "名. 撞击"
+    ]
+  },
+  {
+    "name": "l'omissione di soccorso",
+    "trans": [
+      "名. 见伤不救（罪）"
+    ]
+  },
+  {
+    "name": "prestare soccorso",
+    "trans": [
+      "短语. 施救"
+    ]
+  },
+  {
+    "name": "i primi soccorsi",
+    "trans": [
+      "名. 急救（复数）"
+    ]
+  },
+  {
+    "name": "il numero unico di emergenza",
+    "trans": [
+      "名. 统一紧急电话（112）"
+    ]
+  },
+  {
+    "name": "la respirazione artificiale",
+    "trans": [
+      "名. 人工呼吸"
+    ]
+  },
+  {
+    "name": "il massaggio cardiaco",
+    "trans": [
+      "名. 心脏按压"
+    ]
+  },
+  {
+    "name": "l'emorragia",
+    "trans": [
+      "名. 大出血"
+    ]
+  },
+  {
+    "name": "la frattura",
+    "trans": [
+      "名. 骨折"
+    ]
+  },
+  {
+    "name": "lo stato di shock",
+    "trans": [
+      "名. 休克状态"
+    ]
+  },
+  {
+    "name": "incosciente",
+    "trans": [
+      "形. 失去知觉的；鲁莽的"
+    ]
+  },
+  {
+    "name": "il ferito",
+    "trans": [
+      "名. 伤者（阴性 -a）"
+    ]
+  },
+  {
+    "name": "la spina dorsale",
+    "trans": [
+      "名. 脊柱"
+    ]
+  },
+  {
+    "name": "la lesione",
+    "trans": [
+      "名. 损伤"
+    ]
+  },
+  {
+    "name": "lieve",
+    "trans": [
+      "形. 轻微的"
+    ]
+  },
+  {
+    "name": "togliere il casco",
+    "trans": [
+      "短语. 摘下头盔"
+    ]
+  },
+  {
+    "name": "il veicolo di soccorso",
+    "trans": [
+      "名. 救援车辆"
+    ]
+  },
+  {
+    "name": "la sirena",
+    "trans": [
+      "名. 警笛"
+    ]
+  },
+  {
+    "name": "accostare",
+    "trans": [
+      "动. 靠边（停车）"
+    ]
+  },
+  {
+    "name": "dare strada",
+    "trans": [
+      "短语. 让路"
+    ]
+  },
+  {
+    "name": "la sosta",
+    "trans": [
+      "名. 停放（较长时间停车）"
+    ]
+  },
+  {
+    "name": "sostare",
+    "trans": [
+      "动. 停放，停留"
+    ]
+  },
+  {
+    "name": "la doppia fila",
+    "trans": [
+      "名. 并排停车（第二排）"
+    ]
+  },
+  {
+    "name": "ingombrare",
+    "trans": [
+      "动. 堵占"
+    ]
+  },
+  {
+    "name": "l'ostacolo",
+    "trans": [
+      "名. 障碍物"
+    ]
+  },
+  {
+    "name": "intralciare",
+    "trans": [
+      "动. 妨碍（交通）"
+    ]
+  },
+  {
+    "name": "l'ingorgo",
+    "trans": [
+      "名. 堵车"
+    ]
+  },
+  {
+    "name": "scorrevole",
+    "trans": [
+      "形. 畅通的"
+    ]
+  },
+  {
+    "name": "il parcheggio a pagamento",
+    "trans": [
+      "名. 收费停车场"
+    ]
+  },
+  {
+    "name": "il parcheggio per disabili",
+    "trans": [
+      "名. 残疾人车位"
+    ]
+  },
+  {
+    "name": "il contrassegno",
+    "trans": [
+      "名. 通行证，标牌"
+    ]
+  },
+  {
+    "name": "la prudenza",
+    "trans": [
+      "名. 谨慎"
+    ]
+  },
+  {
+    "name": "moderare la velocità",
+    "trans": [
+      "短语. 降低车速"
+    ]
+  },
+  {
+    "name": "adeguare",
+    "trans": [
+      "动. 使适应"
+    ]
+  },
+  {
+    "name": "prevedibile",
+    "trans": [
+      "形. 可预见的"
+    ]
+  },
+  {
+    "name": "improvviso",
+    "trans": [
+      "形. 突然的"
+    ]
+  },
+  {
+    "name": "l'anziano",
+    "trans": [
+      "名. 老人（阴性 -a）"
+    ]
+  },
+  {
+    "name": "lo scuolabus",
+    "trans": [
+      "名. 校车"
+    ]
+  },
+  {
+    "name": "il filobus",
+    "trans": [
+      "名. 无轨电车"
+    ]
+  },
+  {
+    "name": "le rotaie",
+    "trans": [
+      "名. 铁轨（复数）"
+    ]
+  },
+  {
+    "name": "il rinnovo",
+    "trans": [
+      "名. 更新，续期"
+    ]
+  },
+  {
+    "name": "la validità",
+    "trans": [
+      "名. 有效期，有效性"
+    ]
+  },
+  {
+    "name": "valido",
+    "trans": [
+      "形. 有效的"
+    ]
+  },
+  {
+    "name": "la visita medica",
+    "trans": [
+      "名. 体检"
+    ]
+  },
+  {
+    "name": "bocciato",
+    "trans": [
+      "形. 没通过的"
+    ]
+  },
+  {
+    "name": "promosso",
+    "trans": [
+      "形. 通过的"
+    ]
+  },
+  {
+    "name": "il ricorso",
+    "trans": [
+      "名. 申诉"
+    ]
+  },
+  {
+    "name": "il verbale",
+    "trans": [
+      "名. 罚单，笔录"
+    ]
+  },
+  {
+    "name": "la contravvenzione",
+    "trans": [
+      "名. 违章罚款"
+    ]
+  },
+  {
+    "name": "in presenza di",
+    "trans": [
+      "短语. 在有……的情况下"
+    ]
+  },
+  {
+    "name": "in assenza di",
+    "trans": [
+      "短语. 在没有……的情况下"
+    ]
+  },
+  {
+    "name": "in prossimità di",
+    "trans": [
+      "短语. 在……附近"
+    ]
+  },
+  {
+    "name": "in corrispondenza di",
+    "trans": [
+      "短语. 就在……处"
+    ]
+  },
+  {
+    "name": "in caso di",
+    "trans": [
+      "短语. 万一，遇到……时"
+    ]
+  },
+  {
+    "name": "a condizione che",
+    "trans": [
+      "短语. 只要，条件是"
+    ]
+  },
+  {
+    "name": "salvo diversa segnalazione",
+    "trans": [
+      "短语. 除另有标志外"
+    ]
+  },
+  {
+    "name": "indipendentemente da",
+    "trans": [
+      "短语. 不管，与……无关"
+    ]
+  },
+  {
+    "name": "contemporaneamente",
+    "trans": [
+      "副. 同时"
+    ]
+  },
+  {
+    "name": "lateralmente",
+    "trans": [
+      "副. 从侧面"
+    ]
+  },
+  {
+    "name": "gradualmente",
+    "trans": [
+      "副. 逐渐地"
+    ]
+  },
+  {
+    "name": "bruscamente",
+    "trans": [
+      "副. 突然地，猛地"
+    ]
+  },
+  {
+    "name": "tempestivamente",
+    "trans": [
+      "副. 及时地"
+    ]
+  },
+  {
+    "name": "esclusivamente",
+    "trans": [
+      "副. 仅限于"
+    ]
+  },
+  {
+    "name": "eventuale",
+    "trans": [
+      "形. 可能有的"
+    ]
+  },
+  {
+    "name": "eventualmente",
+    "trans": [
+      "副. 必要时，也许"
+    ]
+  },
+  {
+    "name": "apposito",
+    "trans": [
+      "形. 专用的"
+    ]
+  },
+  {
+    "name": "idoneo",
+    "trans": [
+      "形. 合适的，合格的"
+    ]
+  },
+  {
+    "name": "adeguato",
+    "trans": [
+      "形. 适当的"
+    ]
+  },
+  {
+    "name": "insufficiente",
+    "trans": [
+      "形. 不足的"
+    ]
+  },
+  {
+    "name": "eccessivo",
+    "trans": [
+      "形. 过度的"
+    ]
+  },
+  {
+    "name": "elevato",
+    "trans": [
+      "形. 高的"
+    ]
+  },
+  {
+    "name": "irregolare",
+    "trans": [
+      "形. 不规则的，不平的"
+    ]
+  },
+  {
+    "name": "il fondo stradale",
+    "trans": [
+      "名. 路面状况"
+    ]
+  },
+  {
+    "name": "consentito",
+    "trans": [
+      "形. 允许的"
+    ]
+  },
+  {
+    "name": "ammesso",
+    "trans": [
+      "形. 准许的"
+    ]
+  },
+  {
+    "name": "proibito",
+    "trans": [
+      "形. 被禁止的"
+    ]
+  },
+  {
+    "name": "necessariamente",
+    "trans": [
+      "副. 必然，一定"
+    ]
+  },
+  {
+    "name": "occorre",
+    "trans": [
+      "动. 需要，必须（无人称）"
+    ]
+  },
+  {
+    "name": "consentire",
+    "trans": [
+      "动. 允许"
+    ]
+  },
+  {
+    "name": "prescrivere",
+    "trans": [
+      "动. 规定；开（药方）（过去分词 prescritto）"
+    ]
+  },
+  {
+    "name": "imporre",
+    "trans": [
+      "动. 强制要求（过去分词 imposto）"
+    ]
+  },
+  {
+    "name": "preavvisare",
+    "trans": [
+      "动. 提前提示"
+    ]
+  },
+  {
+    "name": "presegnalare",
+    "trans": [
+      "动. 提前警示"
+    ]
+  },
+  {
+    "name": "delimitare",
+    "trans": [
+      "动. 划定界限"
+    ]
+  },
+  {
+    "name": "suddividere",
+    "trans": [
+      "动. 分成几部分（过去分词 suddiviso）"
+    ]
+  },
+  {
+    "name": "separare",
+    "trans": [
+      "动. 分开"
+    ]
+  },
+  {
+    "name": "comportare",
+    "trans": [
+      "动. 导致，带来"
+    ]
+  },
+  {
+    "name": "causare",
+    "trans": [
+      "动. 造成"
+    ]
+  },
+  {
+    "name": "provocare",
+    "trans": [
+      "动. 引起"
+    ]
+  },
+  {
+    "name": "la causa",
+    "trans": [
+      "名. 原因"
+    ]
+  },
+  {
+    "name": "la distrazione",
+    "trans": [
+      "名. 分心"
+    ]
+  },
+  {
+    "name": "favorire",
+    "trans": [
+      "动. 有利于"
+    ]
+  },
+  {
+    "name": "lo slittamento",
+    "trans": [
+      "名. 打滑"
+    ]
+  },
+  {
+    "name": "agevolare",
+    "trans": [
+      "动. 给……提供方便"
+    ]
+  },
+  {
+    "name": "ostacolare",
+    "trans": [
+      "动. 阻碍"
+    ]
+  },
+  {
+    "name": "i mezzi di soccorso",
+    "trans": [
+      "名. 救援车辆（复数）"
+    ]
+  },
+  {
+    "name": "il mezzo pubblico",
+    "trans": [
+      "名. 公共交通工具"
+    ]
+  },
+  {
+    "name": "ripartire",
+    "trans": [
+      "动. 重新出发"
+    ]
+  },
+  {
+    "name": "arrestarsi",
+    "trans": [
+      "动. 停下"
+    ]
+  },
+  {
+    "name": "procedere",
+    "trans": [
+      "动. 前进，行驶"
+    ]
+  },
+  {
+    "name": "invadere",
+    "trans": [
+      "动. 占到（对向车道）；入侵（过去分词 invaso）"
+    ]
+  },
+  {
+    "name": "opposto",
+    "trans": [
+      "形. 相反的，对面的"
+    ]
+  },
+  {
+    "name": "impegnare l'incrocio",
+    "trans": [
+      "短语. 驶入路口"
+    ]
+  },
+  {
+    "name": "sgombrare",
+    "trans": [
+      "动. 清空，驶离"
+    ]
+  },
+  {
+    "name": "percorrere",
+    "trans": [
+      "动. 行驶（一段路）（过去分词 percorso）"
+    ]
+  },
+  {
+    "name": "proseguire",
+    "trans": [
+      "动. 继续前行"
+    ]
+  },
+  {
+    "name": "incrociare",
+    "trans": [
+      "动. 会车；遇见"
+    ]
+  },
+  {
+    "name": "posizionare",
+    "trans": [
+      "动. 放置"
+    ]
+  },
+  {
+    "name": "esporre",
+    "trans": [
+      "动. 展示，摆出（过去分词 esposto）"
+    ]
+  },
+  {
+    "name": "azionare",
+    "trans": [
+      "动. 启动（装置）"
+    ]
+  },
+  {
+    "name": "disinserire",
+    "trans": [
+      "动. 断开，解除"
+    ]
+  },
+  {
+    "name": "inserire",
+    "trans": [
+      "动. 插入，挂（挡）"
+    ]
+  },
+  {
+    "name": "trasparente",
+    "trans": [
+      "形. 透明的"
+    ]
+  },
+  {
+    "name": "laterale",
+    "trans": [
+      "形. 侧面的"
+    ]
+  },
+  {
+    "name": "anteriore",
+    "trans": [
+      "形. 前面的"
+    ]
+  },
+  {
+    "name": "posteriore",
+    "trans": [
+      "形. 后面的"
+    ]
+  },
+  {
+    "name": "frontale",
+    "trans": [
+      "形. 正面的"
+    ]
+  },
+  {
+    "name": "orizzontale",
+    "trans": [
+      "形. 水平的，横的"
+    ]
+  },
+  {
+    "name": "verticale",
+    "trans": [
+      "形. 垂直的，竖的"
+    ]
+  },
+  {
+    "name": "il palo",
+    "trans": [
+      "名. 杆子，柱子"
+    ]
+  },
+  {
+    "name": "adiacente",
+    "trans": [
+      "形. 相邻的"
+    ]
+  },
+  {
+    "name": "parallelo",
+    "trans": [
+      "形. 平行的"
+    ]
+  },
+  {
+    "name": "rettangolare",
+    "trans": [
+      "形. 长方形的"
+    ]
+  },
+  {
+    "name": "triangolare",
+    "trans": [
+      "形. 三角形的"
+    ]
+  },
+  {
+    "name": "ottagonale",
+    "trans": [
+      "形. 八角形的"
+    ]
+  },
+  {
+    "name": "capovolto",
+    "trans": [
+      "形. 倒置的"
+    ]
+  },
+  {
+    "name": "raffigurato",
+    "trans": [
+      "形. 图中所示的"
+    ]
+  },
+  {
+    "name": "barrato",
+    "trans": [
+      "形. 划掉的，带斜杠的"
+    ]
+  },
+  {
+    "name": "la fine",
+    "trans": [
+      "名. 结束"
+    ]
+  },
+  {
+    "name": "l'inizio",
+    "trans": [
+      "名. 开始"
+    ]
+  },
+  {
+    "name": "il tratto",
+    "trans": [
+      "名. 一段（路）"
+    ]
+  },
+  {
+    "name": "il rettilineo",
+    "trans": [
+      "名. 直路"
+    ]
+  },
+  {
+    "name": "la strada statale",
+    "trans": [
+      "名. 国道"
+    ]
+  },
+  {
+    "name": "la strada provinciale",
+    "trans": [
+      "名. 省道"
+    ]
+  },
+  {
+    "name": "l'agente",
+    "trans": [
+      "名. 警察（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il posto di blocco",
+    "trans": [
+      "名. 检查站"
+    ]
+  },
+  {
+    "name": "la polizia stradale",
+    "trans": [
+      "名. 公路警察"
+    ]
+  },
+  {
+    "name": "il distintivo",
+    "trans": [
+      "名. 证章"
+    ]
+  },
+  {
+    "name": "la paletta",
+    "trans": [
+      "名. 交警停车牌"
+    ]
+  },
+  {
+    "name": "il controllo",
+    "trans": [
+      "名. 检查"
+    ]
+  },
+  {
+    "name": "l'obbligo",
+    "trans": [
+      "名. 义务，必须"
+    ]
+  },
+  {
+    "name": "il proprietario del veicolo",
+    "trans": [
+      "名. 车主"
+    ]
+  },
+  {
+    "name": "la portata",
+    "trans": [
+      "名. 载重量"
+    ]
+  },
+  {
+    "name": "la sagoma",
+    "trans": [
+      "名. 轮廓，外形"
+    ]
+  },
+  {
+    "name": "infiammabile",
+    "trans": [
+      "形. 易燃的"
+    ]
+  },
+  {
+    "name": "l'estintore",
+    "trans": [
+      "名. 灭火器"
+    ]
+  },
+  {
+    "name": "soffocare",
+    "trans": [
+      "动. 窒息；扑灭（火）"
+    ]
+  },
+  {
+    "name": "l'uscita di emergenza",
+    "trans": [
+      "名. 紧急出口"
+    ]
+  },
+  {
+    "name": "il risparmio di carburante",
+    "trans": [
+      "名. 省油"
+    ]
+  },
+  {
+    "name": "inquinante",
+    "trans": [
+      "形. 污染环境的"
+    ]
+  },
+  {
+    "name": "l'emissione",
+    "trans": [
+      "名. 排放"
+    ]
+  },
+  {
+    "name": "lo sportello dell'auto",
+    "trans": [
+      "名. 车门"
+    ]
+  },
+  {
+    "name": "la portiera",
+    "trans": [
+      "名. 车门"
+    ]
+  },
+  {
+    "name": "l'alcol",
+    "trans": [
+      "名. 酒精"
+    ]
+  },
+  {
+    "name": "i riflessi",
+    "trans": [
+      "名. 反应能力（复数）"
+    ]
+  },
+  {
+    "name": "la sonnolenza",
+    "trans": [
+      "名. 困倦"
+    ]
+  },
+  {
+    "name": "lucido",
+    "trans": [
+      "形. 头脑清醒的；发亮的"
+    ]
+  },
+  {
+    "name": "affidare",
+    "trans": [
+      "动. 交托"
+    ]
+  },
+  {
+    "name": "fitto",
+    "trans": [
+      "形. 浓密的"
+    ]
+  },
+  {
+    "name": "la foschia",
+    "trans": [
+      "名. 薄雾"
+    ]
+  },
+  {
+    "name": "abbondante",
+    "trans": [
+      "形. 大量的"
+    ]
+  },
+  {
+    "name": "ghiacciato",
+    "trans": [
+      "形. 结冰的"
+    ]
+  },
+  {
+    "name": "lo spazzaneve",
+    "trans": [
+      "名. 扫雪车"
+    ]
+  },
+  {
+    "name": "innevato",
+    "trans": [
+      "形. 积雪的"
+    ]
+  },
+  {
+    "name": "la ghiaia",
+    "trans": [
+      "名. 砾石（铺路用）"
+    ]
+  },
+  {
+    "name": "sterrato",
+    "trans": [
+      "形. 土的（路）"
+    ]
+  },
+  {
+    "name": "la buca",
+    "trans": [
+      "名. 坑"
+    ]
+  },
+  {
+    "name": "preannunciare",
+    "trans": [
+      "动. 预告"
+    ]
+  },
+  {
+    "name": "indicare la direzione",
+    "trans": [
+      "短语. 指示方向"
+    ]
+  },
+  {
+    "name": "il segnale di prescrizione",
+    "trans": [
+      "名. 指令标志（禁止、必须、优先的统称）"
+    ]
+  },
+  {
+    "name": "il segnale di precedenza",
+    "trans": [
+      "名. 优先通行标志"
+    ]
+  },
+  {
+    "name": "la segnaletica orizzontale",
+    "trans": [
+      "名. 路面标线"
+    ]
+  },
+  {
+    "name": "la segnaletica verticale",
+    "trans": [
+      "名. 立式标志牌"
+    ]
+  },
+  {
+    "name": "il delineatore",
+    "trans": [
+      "名. 轮廓标，导向标"
+    ]
+  },
+  {
+    "name": "la semibarriera",
+    "trans": [
+      "名. 半栏木（铁路道口）"
+    ]
+  },
+  {
+    "name": "la barriera",
+    "trans": [
+      "名. 护栏，栏木"
+    ]
+  },
+  {
+    "name": "la sede tranviaria",
+    "trans": [
+      "名. 电车轨道区"
+    ]
+  },
+  {
+    "name": "il restringimento",
+    "trans": [
+      "名. （路面）变窄"
+    ]
+  },
+  {
+    "name": "la strada deformata",
+    "trans": [
+      "名. 不平的路面"
+    ]
+  },
+  {
+    "name": "cedevole",
+    "trans": [
+      "形. 松软易陷的（路肩）"
+    ]
+  },
+  {
+    "name": "praticabile",
+    "trans": [
+      "形. 可以通行的"
+    ]
+  },
+  {
+    "name": "ripido",
+    "trans": [
+      "形. 陡的"
+    ]
+  },
+  {
+    "name": "il vento laterale",
+    "trans": [
+      "名. 侧风"
+    ]
+  },
+  {
+    "name": "la curva pericolosa",
+    "trans": [
+      "名. 急弯"
+    ]
+  },
+  {
+    "name": "la doppia curva",
+    "trans": [
+      "名. 连续弯道"
+    ]
+  },
+  {
+    "name": "la strada sdrucciolevole",
+    "trans": [
+      "名. 易滑路面"
+    ]
+  },
+  {
+    "name": "il pietrisco",
+    "trans": [
+      "名. （路面松动的）碎石"
+    ]
+  },
+  {
+    "name": "i detriti",
+    "trans": [
+      "名. 碎屑，杂物（复数）"
+    ]
+  },
+  {
+    "name": "la corsia di preselezione",
+    "trans": [
+      "名. 预选车道（路口分流）"
+    ]
+  },
+  {
+    "name": "la corsia di canalizzazione",
+    "trans": [
+      "名. 导流车道"
+    ]
+  },
+  {
+    "name": "l'incrocio a raso",
+    "trans": [
+      "名. 平面交叉路口"
+    ]
+  },
+  {
+    "name": "le carreggiate separate",
+    "trans": [
+      "名. 分隔的行车道（复数）"
+    ]
+  },
+  {
+    "name": "la strada extraurbana principale",
+    "trans": [
+      "名. 主要城外公路"
+    ]
+  },
+  {
+    "name": "la strada extraurbana secondaria",
+    "trans": [
+      "名. 次要城外公路"
+    ]
+  },
+  {
+    "name": "l'area pedonale",
+    "trans": [
+      "名. 步行区（法规用语）"
+    ]
+  },
+  {
+    "name": "l'isola di traffico",
+    "trans": [
+      "名. 交通岛"
+    ]
+  },
+  {
+    "name": "la zona residenziale",
+    "trans": [
+      "名. 住宅区"
+    ]
+  },
+  {
+    "name": "la strada senza uscita",
+    "trans": [
+      "名. 死路"
+    ]
+  },
+  {
+    "name": "il confine di Stato",
+    "trans": [
+      "名. 国界"
+    ]
+  },
+  {
+    "name": "il percorso riservato",
+    "trans": [
+      "名. 专用道"
+    ]
+  },
+  {
+    "name": "la luce gialla",
+    "trans": [
+      "名. 黄灯"
+    ]
+  },
+  {
+    "name": "la luce rossa",
+    "trans": [
+      "名. 红灯"
+    ]
+  },
+  {
+    "name": "la luce verde",
+    "trans": [
+      "名. 绿灯"
+    ]
+  },
+  {
+    "name": "la velocità minima",
+    "trans": [
+      "名. 最低车速"
+    ]
+  },
+  {
+    "name": "la velocità massima",
+    "trans": [
+      "名. 最高车速"
+    ]
+  },
+  {
+    "name": "la velocità moderata",
+    "trans": [
+      "名. 慢速"
+    ]
+  },
+  {
+    "name": "gareggiare",
+    "trans": [
+      "动. 比赛，飙车"
+    ]
+  },
+  {
+    "name": "la traiettoria",
+    "trans": [
+      "名. 行驶轨迹"
+    ]
+  },
+  {
+    "name": "la frenata di emergenza",
+    "trans": [
+      "名. 紧急刹车"
+    ]
+  },
+  {
+    "name": "il coefficiente di aderenza",
+    "trans": [
+      "名. 附着系数"
+    ]
+  },
+  {
+    "name": "l'ABS",
+    "trans": [
+      "名. 防抱死系统"
+    ]
+  },
+  {
+    "name": "il blocco delle ruote",
+    "trans": [
+      "名. 车轮抱死"
+    ]
+  },
+  {
+    "name": "il dispositivo di frenatura",
+    "trans": [
+      "名. 制动装置"
+    ]
+  },
+  {
+    "name": "omologato",
+    "trans": [
+      "形. 经认证合格的"
+    ]
+  },
+  {
+    "name": "difettoso",
+    "trans": [
+      "形. 有缺陷的"
+    ]
+  },
+  {
+    "name": "inefficiente",
+    "trans": [
+      "形. 失灵的，低效的"
+    ]
+  },
+  {
+    "name": "squilibrato",
+    "trans": [
+      "形. 不平衡的"
+    ]
+  },
+  {
+    "name": "deviare",
+    "trans": [
+      "动. 偏离；绕行"
+    ]
+  },
+  {
+    "name": "usurato",
+    "trans": [
+      "形. 磨损的"
+    ]
+  },
+  {
+    "name": "consumato in modo irregolare",
+    "trans": [
+      "短语. 磨损不均的"
+    ]
+  },
+  {
+    "name": "in folle",
+    "trans": [
+      "短语. 空挡"
+    ]
+  },
+  {
+    "name": "a motore spento",
+    "trans": [
+      "短语. 熄火状态下"
+    ]
+  },
+  {
+    "name": "il freno motore",
+    "trans": [
+      "名. 发动机制动"
+    ]
+  },
+  {
+    "name": "innestare la marcia",
+    "trans": [
+      "短语. 挂挡"
+    ]
+  },
+  {
+    "name": "la marcia inferiore",
+    "trans": [
+      "名. 低一挡"
+    ]
+  },
+  {
+    "name": "il differenziale",
+    "trans": [
+      "名. 差速器"
+    ]
+  },
+  {
+    "name": "le sospensioni",
+    "trans": [
+      "名. 悬架（复数）"
+    ]
+  },
+  {
+    "name": "il proiettore",
+    "trans": [
+      "名. 前照灯"
+    ]
+  },
+  {
+    "name": "la luce anabbagliante",
+    "trans": [
+      "名. 近光灯"
+    ]
+  },
+  {
+    "name": "la luce abbagliante",
+    "trans": [
+      "名. 远光灯"
+    ]
+  },
+  {
+    "name": "la luce della targa",
+    "trans": [
+      "名. 牌照灯"
+    ]
+  },
+  {
+    "name": "il silenziatore",
+    "trans": [
+      "名. 消声器"
+    ]
+  },
+  {
+    "name": "il tubo di scarico",
+    "trans": [
+      "名. 排气管"
+    ]
+  },
+  {
+    "name": "il climatizzatore",
+    "trans": [
+      "名. 车用空调"
+    ]
+  },
+  {
+    "name": "l'alternatore",
+    "trans": [
+      "名. 发电机"
+    ]
+  },
+  {
+    "name": "la chiave di accensione",
+    "trans": [
+      "名. 点火钥匙"
+    ]
+  },
+  {
+    "name": "la cilindrata",
+    "trans": [
+      "名. 排量"
+    ]
+  },
+  {
+    "name": "il sensore di parcheggio",
+    "trans": [
+      "名. 倒车雷达"
+    ]
+  },
+  {
+    "name": "l'avvisatore acustico",
+    "trans": [
+      "名. 喇叭（法规用语）"
+    ]
+  },
+  {
+    "name": "la temperatura di esercizio",
+    "trans": [
+      "名. 工作温度"
+    ]
+  },
+  {
+    "name": "la lubrificazione",
+    "trans": [
+      "名. 润滑"
+    ]
+  },
+  {
+    "name": "il ruotino",
+    "trans": [
+      "名. 小备胎"
+    ]
+  },
+  {
+    "name": "la massa a pieno carico",
+    "trans": [
+      "名. 满载质量"
+    ]
+  },
+  {
+    "name": "la tonnellata",
+    "trans": [
+      "名. 吨"
+    ]
+  },
+  {
+    "name": "il traino",
+    "trans": [
+      "名. 牵引（拖故障车）"
+    ]
+  },
+  {
+    "name": "il cavo di traino",
+    "trans": [
+      "名. 拖车绳"
+    ]
+  },
+  {
+    "name": "il complesso di veicoli",
+    "trans": [
+      "名. 汽车列车（车加挂车）"
+    ]
+  },
+  {
+    "name": "l'autotreno",
+    "trans": [
+      "名. 带挂车的大货车"
+    ]
+  },
+  {
+    "name": "l'autovettura",
+    "trans": [
+      "名. 小汽车（法规用语）"
+    ]
+  },
+  {
+    "name": "l'autoveicolo",
+    "trans": [
+      "名. 机动车（四轮）"
+    ]
+  },
+  {
+    "name": "il quadriciclo",
+    "trans": [
+      "名. 四轮轻便车"
+    ]
+  },
+  {
+    "name": "la macchina agricola",
+    "trans": [
+      "名. 农用机械"
+    ]
+  },
+  {
+    "name": "il trattore",
+    "trans": [
+      "名. 拖拉机"
+    ]
+  },
+  {
+    "name": "il fuoristrada",
+    "trans": [
+      "名. 越野车"
+    ]
+  },
+  {
+    "name": "il veicolo che precede",
+    "trans": [
+      "名. 前车"
+    ]
+  },
+  {
+    "name": "il passeggero anteriore",
+    "trans": [
+      "名. 副驾驶乘客"
+    ]
+  },
+  {
+    "name": "il sistema di ritenuta",
+    "trans": [
+      "名. 约束装置（儿童座椅等）"
+    ]
+  },
+  {
+    "name": "la patente di categoria B",
+    "trans": [
+      "名. B 类驾照"
+    ]
+  },
+  {
+    "name": "la sanzione accessoria",
+    "trans": [
+      "名. 附加处罚"
+    ]
+  },
+  {
+    "name": "il ritiro della patente",
+    "trans": [
+      "名. 收走驾照"
+    ]
+  },
+  {
+    "name": "la revisione della patente",
+    "trans": [
+      "名. 驾照复审（重新考核）"
+    ]
+  },
+  {
+    "name": "la decurtazione dei punti",
+    "trans": [
+      "名. 扣分"
+    ]
+  },
+  {
+    "name": "esibire",
+    "trans": [
+      "动. 出示"
+    ]
+  },
+  {
+    "name": "il sinistro",
+    "trans": [
+      "名. 交通事故（保险用语）"
+    ]
+  },
+  {
+    "name": "il danneggiato",
+    "trans": [
+      "名. 受损方"
+    ]
+  },
+  {
+    "name": "la compagnia assicuratrice",
+    "trans": [
+      "名. 保险公司"
+    ]
+  },
+  {
+    "name": "i terzi trasportati",
+    "trans": [
+      "名. 车上乘客（保险用语，复数）"
+    ]
+  },
+  {
+    "name": "le lenti a contatto",
+    "trans": [
+      "名. 隐形眼镜（复数）"
+    ]
+  },
+  {
+    "name": "la ferita sanguinante",
+    "trans": [
+      "名. 流血的伤口"
+    ]
+  },
+  {
+    "name": "il corpo estraneo",
+    "trans": [
+      "名. 异物"
+    ]
+  },
+  {
+    "name": "il materiale sterile",
+    "trans": [
+      "名. 无菌敷料"
+    ]
+  },
+  {
+    "name": "il principio di incendio",
+    "trans": [
+      "名. 初起火情"
+    ]
+  },
+  {
+    "name": "la nebbia fitta",
+    "trans": [
+      "名. 浓雾"
+    ]
+  },
+  {
+    "name": "l'inquinamento acustico",
+    "trans": [
+      "名. 噪音污染"
+    ]
+  },
+  {
+    "name": "l'inquinamento atmosferico",
+    "trans": [
+      "名. 空气污染"
+    ]
+  },
+  {
+    "name": "il gas inquinante",
+    "trans": [
+      "名. 污染气体"
+    ]
+  },
+  {
+    "name": "emettere",
+    "trans": [
+      "动. 排放，发出（过去分词 emesso）"
+    ]
+  },
+  {
+    "name": "la persona disabile",
+    "trans": [
+      "名. 残障人士"
+    ]
+  },
+  {
+    "name": "arrecare danno",
+    "trans": [
+      "短语. 造成损害"
+    ]
+  },
+  {
+    "name": "estrarre",
+    "trans": [
+      "动. 拔出，拉出（过去分词 estratto）"
+    ]
+  },
+  {
+    "name": "sottoporsi",
+    "trans": [
+      "动. 接受（检查，后接 a；过去分词 sottoposto）"
+    ]
+  },
+  {
+    "name": "influire",
+    "trans": [
+      "动. 影响（后接 su）"
+    ]
+  },
+  {
+    "name": "inadeguato",
+    "trans": [
+      "形. 不合适的"
+    ]
+  },
+  {
+    "name": "la patente",
+    "trans": [
+      "名. 驾照"
+    ]
+  },
+  {
+    "name": "guidare",
+    "trans": [
+      "动. 开车，驾驶"
+    ]
+  },
+  {
+    "name": "la macchina",
+    "trans": [
+      "名. 汽车；机器"
+    ]
+  },
+  {
+    "name": "il veicolo",
+    "trans": [
+      "名. 车辆"
+    ]
+  },
+  {
+    "name": "la moto",
+    "trans": [
+      "名. 摩托车（单复数同形）"
+    ]
+  },
+  {
+    "name": "la bicicletta",
+    "trans": [
+      "名. 自行车"
+    ]
+  },
+  {
+    "name": "il camion",
+    "trans": [
+      "名. 卡车"
+    ]
+  },
+  {
+    "name": "l'autobus",
+    "trans": [
+      "名. 公共汽车（阳性，单复数同形）"
+    ]
+  },
+  {
+    "name": "il tram",
+    "trans": [
+      "名. 有轨电车（单复数同形）"
+    ]
+  },
+  {
+    "name": "l'ambulanza",
+    "trans": [
+      "名. 救护车"
+    ]
+  },
+  {
+    "name": "l'autista",
+    "trans": [
+      "名. 司机（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il pedone",
+    "trans": [
+      "名. 行人"
+    ]
+  },
+  {
+    "name": "la strada",
+    "trans": [
+      "名. 路，街道"
+    ]
+  },
+  {
+    "name": "l'autostrada",
+    "trans": [
+      "名. 高速公路"
+    ]
+  },
+  {
+    "name": "il casello",
+    "trans": [
+      "名. 高速收费站"
+    ]
+  },
+  {
+    "name": "l'incrocio",
+    "trans": [
+      "名. 路口"
+    ]
+  },
+  {
+    "name": "la rotatoria",
+    "trans": [
+      "名. 环岛"
+    ]
+  },
+  {
+    "name": "la curva",
+    "trans": [
+      "名. 弯道"
+    ]
+  },
+  {
+    "name": "il ponte",
+    "trans": [
+      "名. 桥"
+    ]
+  },
+  {
+    "name": "la galleria",
+    "trans": [
+      "名. 隧道；画廊"
+    ]
+  },
+  {
+    "name": "il marciapiede",
+    "trans": [
+      "名. 人行道"
+    ]
+  },
+  {
+    "name": "le strisce pedonali",
+    "trans": [
+      "名. 斑马线（复数）"
+    ]
+  },
+  {
+    "name": "il parcheggio",
+    "trans": [
+      "名. 停车场，停车位"
+    ]
+  },
+  {
+    "name": "parcheggiare",
+    "trans": [
+      "动. 停车"
+    ]
+  },
+  {
+    "name": "la fermata",
+    "trans": [
+      "名. 车站，停靠站"
+    ]
+  },
+  {
+    "name": "il semaforo",
+    "trans": [
+      "名. 红绿灯"
+    ]
+  },
+  {
+    "name": "il segnale",
+    "trans": [
+      "名. 信号，标志"
+    ]
+  },
+  {
+    "name": "il divieto",
+    "trans": [
+      "名. 禁令，禁止标志"
+    ]
+  },
+  {
+    "name": "vietato",
+    "trans": [
+      "形. 禁止的"
+    ]
+  },
+  {
+    "name": "obbligatorio",
+    "trans": [
+      "形. 必须的，强制的"
+    ]
+  },
+  {
+    "name": "la precedenza",
+    "trans": [
+      "名. 先行权"
+    ]
+  },
+  {
+    "name": "il sorpasso",
+    "trans": [
+      "名. 超车"
+    ]
+  },
+  {
+    "name": "sorpassare",
+    "trans": [
+      "动. 超车"
+    ]
+  },
+  {
+    "name": "superare",
+    "trans": [
+      "动. 通过；超过"
+    ]
+  },
+  {
+    "name": "girare",
+    "trans": [
+      "动. 转弯；转动"
+    ]
+  },
+  {
+    "name": "attraversare",
+    "trans": [
+      "动. 穿过"
+    ]
+  },
+  {
+    "name": "fermarsi",
+    "trans": [
+      "动. 停下"
+    ]
+  },
+  {
+    "name": "frenare",
+    "trans": [
+      "动. 刹车"
+    ]
+  },
+  {
+    "name": "rallentare",
+    "trans": [
+      "动. 减速"
+    ]
+  },
+  {
+    "name": "accelerare",
+    "trans": [
+      "动. 加速"
+    ]
+  },
+  {
+    "name": "il freno",
+    "trans": [
+      "名. 刹车"
+    ]
+  },
+  {
+    "name": "il volante",
+    "trans": [
+      "名. 方向盘"
+    ]
+  },
+  {
+    "name": "il parabrezza",
+    "trans": [
+      "名. 挡风玻璃"
+    ]
+  },
+  {
+    "name": "il finestrino",
+    "trans": [
+      "名. 车窗，舷窗"
+    ]
+  },
+  {
+    "name": "il cofano",
+    "trans": [
+      "名. 引擎盖"
+    ]
+  },
+  {
+    "name": "il bagagliaio",
+    "trans": [
+      "名. 后备箱"
+    ]
+  },
+  {
+    "name": "la targa",
+    "trans": [
+      "名. 车牌"
+    ]
+  },
+  {
+    "name": "la ruota",
+    "trans": [
+      "名. 轮子，轮胎"
+    ]
+  },
+  {
+    "name": "il motore",
+    "trans": [
+      "名. 发动机"
+    ]
+  },
+  {
+    "name": "la benzina",
+    "trans": [
+      "名. 汽油"
+    ]
+  },
+  {
+    "name": "il benzinaio",
+    "trans": [
+      "名. 加油站；加油工"
+    ]
+  },
+  {
+    "name": "la cintura",
+    "trans": [
+      "名. 安全带；皮带"
+    ]
+  },
+  {
+    "name": "il casco",
+    "trans": [
+      "名. 头盔"
+    ]
+  },
+  {
+    "name": "la velocità",
+    "trans": [
+      "名. 速度"
+    ]
+  },
+  {
+    "name": "la distanza",
+    "trans": [
+      "名. 距离"
+    ]
+  },
+  {
+    "name": "il traffico",
+    "trans": [
+      "名. 交通，车流"
+    ]
+  },
+  {
+    "name": "l'incidente",
+    "trans": [
+      "名. 事故（阳性）"
+    ]
+  },
+  {
+    "name": "ferito",
+    "trans": [
+      "形. 受伤的；名. 伤者"
+    ]
+  },
+  {
+    "name": "il pericolo",
+    "trans": [
+      "名. 危险"
+    ]
+  },
+  {
+    "name": "pericoloso",
+    "trans": [
+      "形. 危险的"
+    ]
+  },
+  {
+    "name": "prudente",
+    "trans": [
+      "形. 谨慎的"
+    ]
+  },
+  {
+    "name": "la nebbia",
+    "trans": [
+      "名. 雾"
+    ]
+  },
+  {
+    "name": "la pioggia",
+    "trans": [
+      "名. 雨（复数 -ge）"
+    ]
+  },
+  {
+    "name": "la neve",
+    "trans": [
+      "名. 雪"
+    ]
+  },
+  {
+    "name": "il ghiaccio",
+    "trans": [
+      "名. 冰"
+    ]
+  },
+  {
+    "name": "la multa",
+    "trans": [
+      "名. 罚款"
+    ]
+  },
+  {
+    "name": "l'assicurazione",
+    "trans": [
+      "名. 保险"
+    ]
+  }
+]
