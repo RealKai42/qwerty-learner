@@ -3,9 +3,8 @@ import { getCharacter } from './keys'
 import type { ReadAloud } from './useReadAloud'
 import { useActionHotkey, useHoldHotkey } from '@/hooks/useActionHotkey'
 import type { LanguageType } from '@/typings'
-import { readHangulKey } from '@/utils/hangul'
 import { isControlChosenByKeyboard, isControlFocused, isKeyTaken, leaveControl } from '@/utils/hotkeys'
-import { hasLatinAccents } from '@/utils/letterKeys'
+import { hasLatinAccents, readKeyOfLanguage } from '@/utils/letterKeys'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 
 type PracticeKeysOptions = {
@@ -40,9 +39,8 @@ export function usePracticeKeys({ typer, language = 'en', readAloud, onStep, onE
       onStep(event.key === 'ArrowUp' ? -1 : 1)
       return
     }
-    // Only the place of a Korean key counts, whatever input method is on.
-    const hangul = language === 'ko' ? readHangulKey(event) : undefined
-    const character = event.key === 'Enter' ? '' : (hangul ?? getCharacter(event))
+    const letter = readKeyOfLanguage(event, language)
+    const character = event.key === 'Enter' ? '' : (letter ?? getCharacter(event))
     if (!character && event.key !== 'Enter') return
     event.preventDefault()
     leaveControl()

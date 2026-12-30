@@ -12,7 +12,13 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 const pronunciationApi = 'https://dict.youdao.com/dictvoice?audio='
 
 /** Youdao has only some of the words of these languages. A voice of the system reads the others. */
-const VOICE_LOCALES: Partial<Record<Exclude<PronunciationType, false>, string>> = { de: 'de-DE', fr: 'fr-FR', es: 'es-ES', ko: 'ko-KR' }
+const VOICE_LOCALES: Partial<Record<Exclude<PronunciationType, false>, string>> = {
+  de: 'de-DE',
+  fr: 'fr-FR',
+  es: 'es-ES',
+  ko: 'ko-KR',
+  ru: 'ru-RU',
+}
 
 /** The voice that can read words of this type when Youdao has no sound. */
 const getVoiceLocale = (type: PronunciationType) => {
@@ -58,6 +64,8 @@ export function generateWordSoundSrc(word: string, pronunciation: Exclude<Pronun
     case 'hapin':
     case 'kk':
       return `${pronunciationApi}${spoken}&le=ru` // 有道不支持哈萨克语, 暂时用俄语发音兜底
+    case 'ru':
+      return `${pronunciationApi}${spoken}&le=ru`
     case 'id':
       return `${pronunciationApi}${spoken}&le=id`
     case 'ko':
@@ -103,7 +111,7 @@ type Sounds = { src: string; fallback: string; replaced?: string }
 /** The sound to begin with, and the one to try when Youdao does not have it. */
 function chooseSounds(word: string, type: PronunciationType, notation?: string): Sounds {
   const src = generateWordSoundSrc(word, type, notation)
-  if ((type === 'de' || type === 'fr' || type === 'es') && src) {
+  if ((type === 'de' || type === 'fr' || type === 'es' || type === 'ru') && src) {
     const own = `${import.meta.env.BASE_URL}sounds/${type}/${toSoundFile(toSpoken(word, type))}`
     return missingSounds.has(src) ? { src: own, fallback: '', replaced: src } : { src, fallback: own, replaced: src }
   }

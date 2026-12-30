@@ -9910,7 +9910,7 @@ const germanExam: DictionaryResource[] = [
   },
 ]
 
-// 法语、西班牙语词典
+// 法语、西班牙语、俄语词典
 const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-gaozhong',
@@ -9936,6 +9936,20 @@ const spanishDicts: DictionaryResource[] = [
     length: 3137,
     language: 'es',
     languageCategory: 'es',
+  },
+]
+
+const russianDicts: DictionaryResource[] = [
+  {
+    id: 'russian-gaozhong',
+    name: '高中俄语（课标词汇）',
+    description: '高中俄语课程标准要求的词，标出重音，每个词有例句。不含「妈妈」「学校」等初中学过的词',
+    category: '俄语学习',
+    tags: ['高中课标'],
+    url: '/dicts/Russian_Gaozhong.json',
+    length: 1475,
+    language: 'ru',
+    languageCategory: 'ru',
   },
 ]
 
@@ -11047,6 +11061,7 @@ export const dictionaryResources: DictionaryResource[] = [
   ...koreanDicts,
   ...frenchDicts,
   ...spanishDicts,
+  ...russianDicts,
   ...kazakhHapinDicts,
   ...indonesianDicts,
 

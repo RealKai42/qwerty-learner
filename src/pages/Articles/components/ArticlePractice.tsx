@@ -17,8 +17,8 @@ import { useTranslation } from 'react-i18next'
 /** Two quick presses of Enter open the article. The second one must not leave out a sentence. In milliseconds. */
 const MIN_TIME_TO_SKIP = 500
 
-function NextKeyKeyboard({ typer }: { typer: SentenceTyper }) {
-  return <LetterKeyboard nextKey={useSyncExternalStore(typer.subscribe, () => typer.nextKey)} />
+function NextKeyKeyboard({ typer, language }: { typer: SentenceTyper; language: 'ko' | 'ru' }) {
+  return <LetterKeyboard language={language} nextKey={useSyncExternalStore(typer.subscribe, () => typer.nextKey)} />
 }
 
 /** Types an article, or some sentences of it. Another round or way to type needs a new key. */
@@ -83,7 +83,7 @@ export default function ArticlePractice(props: ArticlePracticeProps) {
         {isAway && <AwayButton onClick={comeBack} />}
       </div>
       <div className="flex w-full shrink-0 flex-col items-center gap-4 pt-3 pb-5">
-        {language === 'ko' && <NextKeyKeyboard typer={typer} />}
+        {(language === 'ko' || language === 'ru') && <NextKeyKeyboard typer={typer} language={language} />}
         <ArticleDots
           article={article}
           indexes={partIndexes}

@@ -13,7 +13,7 @@ export function getDictationTypes(
   return { types: ['hideAll', 'randomHide'], type: chosen === 'randomHide' ? chosen : 'hideAll' }
 }
 
-const VOWELS = ['A', 'E', 'I', 'O', 'U']
+const VOWELS = 'AEIOUАЕИОУЫЭЮЯ'
 
 const isLetter = (char: string) => /\p{L}/u.test(char)
 

@@ -47,6 +47,7 @@ import {
 } from '@/store'
 import type { Word } from '@/typings'
 import { getUtcStringForMixpanel, isImeText, straightenQuotes, withoutAccent } from '@/utils'
+import { findStress } from '@/utils/cyrillic'
 import { takeBackInterruptedWord, useCreateWordRecord, useSaveWordRecord } from '@/utils/db'
 import { keepInterruptedWord } from '@/utils/db/interruptedWords'
 import type { IWordRecord } from '@/utils/db/record'
@@ -1013,6 +1014,7 @@ export default function WordComponent({
     return keyOfHangul(next ?? '') ?? letter.toLowerCase()
   }
 
+  const stress = currentLanguage === 'ru' ? findStress(word.notation) : []
   const letterTip = getLetterTip(wordState.displayWord, isLetterGiven, wordState.isFinished)
   let hint = ''
   if (isWaitingForCorrection) hint = t('practice.correctMistake')
@@ -1071,6 +1073,7 @@ export default function WordComponent({
                       syllable={letter}
                       visible={getLetterVisible(index) || (index === halfAt && drawnTyped !== '')}
                       state={getLetterState(index)}
+                      isStressed={stress.includes(index)}
                       isSmall={drawnWord.length > LONG_TEXT_LENGTH}
                     />
                   )
@@ -1103,7 +1106,9 @@ export default function WordComponent({
           <KnownWord word={word} isTyping={isTyping} onMarked={onMarkedKnown} />
         </div>
       </div>
-      {currentLanguage === 'ko' && keyboardPlace && createPortal(<LetterKeyboard nextKey={getNextKey()} />, keyboardPlace)}
+      {(currentLanguage === 'ko' || currentLanguage === 'ru') &&
+        keyboardPlace &&
+        createPortal(<LetterKeyboard language={currentLanguage} nextKey={getNextKey()} />, keyboardPlace)}
       {hint && (
         // Placed below the translation by the word panel, so that the word does not move.
         <p

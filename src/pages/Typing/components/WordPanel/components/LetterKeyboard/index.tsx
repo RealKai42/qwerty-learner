@@ -1,12 +1,21 @@
 import { Button } from '@/components/ui/button'
 import { isShowKeyboardAtom } from '@/store'
+import { RUSSIAN_ROWS } from '@/utils/cyrillic'
 import { HANGUL_KEYS } from '@/utils/hangul'
 import { useAtom } from 'jotai'
 import { memo } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconKeyboard from '~icons/tabler/keyboard'
 
-const ROWS = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm']
+/** The keys by what a Latin keyboard has there. */
+type Key = { id: string; label?: string; shifted?: string; latin: string }
+
+const ROWS: Record<'ko' | 'ru', Key[][]> = {
+  ko: ['qwertyuiop', 'asdfghjkl', 'zxcvbnm'].map((row) =>
+    row.split('').map((key) => ({ id: key, label: HANGUL_KEYS[key], shifted: HANGUL_KEYS[key.toUpperCase()], latin: key.toUpperCase() })),
+  ),
+  ru: RUSSIAN_ROWS.map((row) => row.map(({ letter, latin }) => ({ id: letter, label: letter, latin }))),
+}
 const KEY =
   'relative flex w-9 items-center justify-center rounded-md text-[15px] leading-none [@media(max-height:740px)]:w-7 [@media(max-height:740px)]:text-sm'
 const HEIGHT = 'h-9 [@media(max-height:800px)]:h-8 [@media(max-height:740px)]:h-7!'
@@ -14,15 +23,20 @@ const NEXT_KEY = 'bg-primary text-primary-foreground'
 const OTHER_KEY = 'key-cap text-secondary-foreground'
 
 type LetterKeyboardProps = {
-  /** The key that comes next, or nothing when the word is not to be given away. A capital is the key with Shift. */
+  language: 'ko' | 'ru'
+  /** The key that comes next, or nothing when the word is not to be given away. For Korean, a capital is the key with Shift. */
   nextKey: string | undefined
 }
 
-/** Where the Korean letters are. Only the place of a key counts, so nobody has to set up a Korean keyboard first. */
-function LetterKeyboard({ nextKey }: LetterKeyboardProps) {
+/** Where the letters are. Only the place of a key counts, so nobody has to set up a Korean or Russian keyboard first. */
+function LetterKeyboard({ language, nextKey }: LetterKeyboardProps) {
   const { t } = useTranslation()
   const [isShown, setIsShown] = useAtom(isShowKeyboardAtom)
-  const isShifted = nextKey !== undefined && nextKey !== nextKey.toLowerCase()
+  const hasShift = language === 'ko'
+  const isShifted = hasShift && nextKey !== undefined && nextKey !== nextKey.toLowerCase()
+
+  // Whoever types е for ё is right, and nobody has to look for the key in the corner.
+  const nextId = nextKey === 'ё' ? 'е' : nextKey?.toLowerCase()
 
   return (
     <div className="relative flex flex-col items-center">
@@ -32,21 +46,25 @@ function LetterKeyboard({ nextKey }: LetterKeyboardProps) {
           data-testid="letter-keyboard"
           className="flex flex-col items-center gap-1.5 select-none [@media(max-height:740px)]:gap-1"
         >
-          {ROWS.map((row, index) => (
-            <div key={row} className="flex gap-1.5 [@media(max-height:740px)]:gap-1">
-              {index === 2 && <span className={`${KEY} ${HEIGHT} w-13! text-xs! ${isShifted ? NEXT_KEY : OTHER_KEY}`}>Shift</span>}
-              {row.split('').map((key) => {
-                const isNext = nextKey?.toLowerCase() === key
+          {ROWS[language].map((row, index) => (
+            <div key={index} className="flex gap-1.5 [@media(max-height:740px)]:gap-1">
+              {hasShift && index === 2 && (
+                <span className={`${KEY} ${HEIGHT} w-13! text-xs! ${isShifted ? NEXT_KEY : OTHER_KEY}`}>Shift</span>
+              )}
+              {row.map(({ id, label, shifted, latin }) => {
+                const isNext = nextId === id
                 return (
-                  <span key={key} data-next={isNext || undefined} className={`${KEY} ${HEIGHT} ${isNext ? NEXT_KEY : OTHER_KEY}`}>
-                    {HANGUL_KEYS[isNext && isShifted ? key.toUpperCase() : key]}
-                    <span className={`absolute right-1 bottom-0.5 text-[9px] ${isNext ? 'opacity-70' : 'text-faint-foreground'}`}>
-                      {key.toUpperCase()}
+                  <span key={id} data-next={isNext || undefined} className={`${KEY} ${HEIGHT} ${isNext ? NEXT_KEY : OTHER_KEY}`}>
+                    {(isNext && isShifted && shifted) || (isNext && nextKey === 'ё' ? nextKey : label)}
+                    <span
+                      className={`absolute right-1 bottom-0.5 text-[9px] [@media(max-height:740px)]:right-0.5 [@media(max-height:740px)]:bottom-0 ${isNext ? 'opacity-70' : 'text-faint-foreground'}`}
+                    >
+                      {latin}
                     </span>
                   </span>
                 )
               })}
-              {index === 2 && <span className="w-13" />}
+              {hasShift && index === 2 && <span className="w-13" />}
             </div>
           ))}
           <span

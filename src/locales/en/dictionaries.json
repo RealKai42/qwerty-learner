@@ -2639,6 +2639,10 @@
       "name": "Spanish for High School",
       "description": "Words that the Spanish curriculum of Chinese high schools requires, with Chinese translations and an example sentence for each"
     },
+    "russian-gaozhong": {
+      "name": "Russian for High School",
+      "description": "Words that the Russian curriculum of Chinese high schools requires, with their stress, Chinese translations and an example sentence for each. Words from junior high school are not included"
+    },
     "topik-1": {
       "name": "TOPIK Beginner (levels 1–2)",
       "description": "Words for the beginner level of the Korean proficiency test by topic, with Chinese translations"
@@ -3176,6 +3180,7 @@
     "法语": "French",
     "西班牙语": "Spanish",
     "西语": "Spanish",
+    "俄语": "Russian",
     "哈萨克语": "Kazakh",
     "韩语": "Korean",
     "延世韩国语": "Yonsei Korean",

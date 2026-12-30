@@ -2,7 +2,7 @@ import { CurrentWordContext } from '../store'
 import { FOCUS_RING } from '@/components/ui/styles'
 import { activeDictationConfigAtom, currentDictInfoAtom, isLetterCountHiddenAtom, isShowPrevAndNextWordAtom } from '@/store'
 import type { Word } from '@/typings'
-import { getPlainWord, getTextLang } from '@/utils/writtenWord'
+import { drawHidden, getPlainWord, getTextLang } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
 import { memo, useContext } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -54,13 +54,13 @@ function Neighbour({ direction, onStep, notedWord, noted }: NeighboursProps & { 
       <Icon className="h-5 w-5 shrink-0" />
       {isNamed && (
         <span className="min-w-0">
-          <span lang={getTextLang(language)} className="block truncate font-mono text-[15px] leading-tight">
+          <span lang={getTextLang(language)} className="-mt-1 block truncate pt-1 font-mono text-[15px] leading-tight">
             {isLineOnly ? (
               <span className="inline-block w-[4em] border-b border-current" />
             ) : isNext && isDictation ? (
-              written.replace(/./g, '_')
+              drawHidden(written)
             ) : noted && word === notedWord ? (
-              Array.from(written, (letter, at) => (
+              (written.match(/.\u0301?/gu) ?? []).map((letter, at) => (
                 <span key={at} className={noted.includes(at) ? 'text-warning underline decoration-2 underline-offset-4' : undefined}>
                   {letter}
                 </span>

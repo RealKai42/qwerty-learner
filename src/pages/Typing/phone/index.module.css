@@ -65,10 +65,10 @@
   /* It lies over the buttons above the keys, also when it is not on show. */
   pointer-events: none;
 }
-.key:first-child .bubble {
+.key[data-edge='left'] .bubble {
   margin-left: -18px;
 }
-.key:nth-child(10) .bubble {
+.key[data-edge='right'] .bubble {
   margin-left: -32px;
 }
 .pressedKey {

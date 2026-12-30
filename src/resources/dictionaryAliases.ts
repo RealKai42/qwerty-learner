@@ -217,9 +217,11 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['韩语', '韩文', '朝鲜语', '한국어'], categories: ['韩语学习'] },
   { words: ['法语', '法文', 'fayu', 'Français', 'French'], categories: ['法语学习'] },
   { words: ['西班牙语', '西语', '西班牙文', 'xiyu', 'Español', 'Spanish'], categories: ['西班牙语学习'] },
+  { words: ['俄语', '俄文', '俄罗斯语', 'eyu', 'Русский', 'Russian'], categories: ['俄语学习'] },
   { words: ['高考德语', '德语高考', '德语课标'], ids: ['german-gaozhong'] },
   { words: ['高考法语', '法语高考', '法语课标'], ids: ['french-gaozhong'] },
   { words: ['高考西班牙语', '高考西语', '西语高考', '高中西语', '西语课标'], ids: ['spanish-gaozhong'] },
+  { words: ['高考俄语', '俄语高考', '俄语课标'], ids: ['russian-gaozhong'] },
   { words: ['印尼语', '印度尼西亚语'], categories: ['印尼语'] },
   // 2026-12 整理名字以前的叫法，照旧搜得到
   { words: ['考研闪过 2023'], ids: ['kaoyanshanguo_2023'], wasName: true },

@@ -2,7 +2,7 @@ import { NotationText } from '@/pages/Typing/components/WordPanel/components/Wor
 import { isKunreiShikiEnabledAtom } from '@/store'
 import type { LanguageType } from '@/typings'
 import { hepburnToKunreiShiki } from '@/utils/kana'
-import { getTextLang, getWrittenWord } from '@/utils/writtenWord'
+import { getShownWord, getTextLang, getWrittenWord } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
 
 type WrittenWordProps = {
@@ -19,7 +19,7 @@ type WrittenWordProps = {
 export default function WrittenWord({ name, notation, language, isStacked, typedClassName = 'text-[13px] leading-5' }: WrittenWordProps) {
   const isKunreiShiki = useAtomValue(isKunreiShikiEnabledAtom)
   const written = getWrittenWord({ name, notation }, language)
-  if (written === name) return <span lang={getTextLang(language)}>{name}</span>
+  if (written === name) return <span lang={getTextLang(language)}>{getShownWord({ name, notation }, language)}</span>
   return (
     <>
       <span lang={getTextLang(language)}>

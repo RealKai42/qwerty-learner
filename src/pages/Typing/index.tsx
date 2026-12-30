@@ -41,8 +41,8 @@ import { isLegal } from '@/utils'
 import { preloadChapterTexts } from '@/utils/chapterTexts'
 import { useSaveChapterRecord } from '@/utils/db'
 import { isCustomDictId } from '@/utils/db/custom-dict-db'
-import { readHangulKey } from '@/utils/hangul'
 import { isKeyForControl, isKeyTaken, leaveControl } from '@/utils/hotkeys'
+import { readKeyOfLanguage } from '@/utils/letterKeys'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
 import { holdResults } from '@/utils/openResults'
 import { moveMisfiledRecords } from '@/utils/review/moveMisfiledRecords'
@@ -132,7 +132,7 @@ const App: React.FC = () => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (isKeyTaken(e) || isKeyForControl(e)) return
       // With an input method on, the key itself does not tell its letter.
-      const key = (language === 'ko' && readHangulKey(e)) || e.key
+      const key = readKeyOfLanguage(e, language) ?? e.key
       if (!isLoading && key !== 'Enter' && (isLegal(key) || key === ' ') && !e.altKey && !e.ctrlKey && !e.metaKey) {
         e.preventDefault()
         dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true, key })

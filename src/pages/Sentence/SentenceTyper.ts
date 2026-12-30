@@ -1,4 +1,5 @@
 import type { ErrorHandleType } from '@/typings'
+import { isCyrillic } from '@/utils/cyrillic'
 import type { LetterMistakes } from '@/utils/db/record'
 import type { SentenceMistake, SentenceMode, WordKeys } from '@/utils/db/sentences'
 import { isHangul, keyOfHangul } from '@/utils/hangul'
@@ -132,7 +133,7 @@ const UNTYPED = { position: 0, open: NO_OPEN_KEYS, keysToPass: 0 }
 
 /** Whether a character has to be typed. Punctuation can be left out. */
 export const isLetter = (character: string) =>
-  /[a-z0-9ßœæ\u3131-\u3163\uac00-\ud7a3]/i.test(isHangul(character) ? character : withoutAccent(character))
+  /[a-z0-9ßœæ\u0400-\u04ff\u3131-\u3163\uac00-\ud7a3]/i.test(isHangul(character) ? character : withoutAccent(character))
 /** English keyboards have no key for these. */
 const UPSIDE_DOWN: Record<string, string> = { '¿': '?', '¡': '!' }
 /** Nor for é. */
@@ -311,7 +312,8 @@ export class SentenceTyper implements LineTyper {
     if (place < 0 || (this.isHidden(word) && place - word.start >= this.getShownLength(word))) return undefined
     const letters = splitLetter(characters[place])
     const next = letters[keysToPass > 0 ? letters.length - keysToPass : open.typed.length]
-    return keyOfHangul(next) ?? toKey(next).toLowerCase()
+    // The keyboard shows a ё on the key of е.
+    return keyOfHangul(next) ?? (isCyrillic(next) ? next : toKey(next)).toLowerCase()
   }
 
   /** Hides more words in the sentences after the current one. */

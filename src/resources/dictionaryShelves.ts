@@ -20,7 +20,7 @@ export type DictionaryTab = {
 }
 
 export type DictionaryLanguage = {
-  id: 'en' | 'ja' | 'ko' | 'de' | 'fr' | 'es' | 'other'
+  id: 'en' | 'ja' | 'ko' | 'de' | 'fr' | 'es' | 'ru' | 'other'
   name: string
   /** For a key of a phone, which has no room for four characters. */
   shortName?: string
@@ -40,6 +40,7 @@ export const dictionaryLanguages: DictionaryLanguage[] = [
   { id: 'de', name: '德语', letter: 'Ä' },
   { id: 'fr', name: '法语', letter: 'Ç' },
   { id: 'es', name: '西班牙语', shortName: '西语', letter: 'Ñ' },
+  { id: 'ru', name: '俄语', letter: 'Я' },
   { id: 'other', name: '其他' },
 ]
 
@@ -1638,6 +1639,12 @@ export const dictionaryTabs: DictionaryTab[] = [
     name: '西班牙语',
     isOnePage: true,
     shelves: [{ name: '教材', accepts: (dict) => dict.languageCategory === 'es', items: ['spanish-gaozhong'] }],
+  },
+  {
+    language: 'ru',
+    name: '俄语',
+    isOnePage: true,
+    shelves: [{ name: '教材', accepts: (dict) => dict.languageCategory === 'ru', items: ['russian-gaozhong'] }],
   },
   {
     language: 'other',

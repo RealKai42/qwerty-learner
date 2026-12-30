@@ -1,5 +1,5 @@
-import type { Touch } from './keyLayout'
-import { ROWS, createLayout, learnShift, offset } from './keyLayout'
+import type { Alphabet, Touch } from './keyLayout'
+import { ROW_COUNT, createLayout, learnShift, offset } from './keyLayout'
 import { useIsLow } from '@/components/phone/useIsLow'
 import { isKeyboardSplitAtom, phoneThumbAtom } from '@/store/phoneAtom'
 import { useAtom, useAtomValue } from 'jotai'
@@ -14,7 +14,7 @@ const ROW_HEIGHT = { min: 42, minOnLow: 36, max: 54, maxOnWide: 70 }
 const REST_HEIGHT = { usual: 390, low: 236 }
 
 /** The keys for this screen, and where the thumb of the user lands on them. */
-export function usePhoneKeyboard() {
+export function usePhoneKeyboard(alphabet: Alphabet = 'latin') {
   /** The element that is as wide as the keyboard. The page leaves room at the sides for a camera or for rounded corners. */
   const areaRef = useRef<HTMLDivElement>(null)
   const [size, setSize] = useState(() => ({ width: window.innerWidth, height: window.innerHeight }))
@@ -38,14 +38,18 @@ export function usePhoneKeyboard() {
   const isPhoneWidth = width <= PHONE_WIDTH
   const isSplit = useAtomValue(isKeyboardSplitAtom) && width >= MIN_SPLIT_WIDTH
   const layout = useMemo(() => {
-    const { unit } = createLayout(width, 0, { isSplit })
+    const { unit } = createLayout(width, 0, { isSplit, alphabet })
     const max = isPhoneWidth ? ROW_HEIGHT.max : Math.min(ROW_HEIGHT.maxOnWide, ROW_HEIGHT.max + (unit - PHONE_WIDTH / 10) / 4)
     const [min, rest] = isLow ? [ROW_HEIGHT.minOnLow, REST_HEIGHT.low] : [ROW_HEIGHT.min, REST_HEIGHT.usual]
     // The rows are as high as the ones of the phone, unless the word would have no room above them.
-    const rowHeight = Math.floor(Math.max(min, Math.min(max, (height - rest) / ROWS.length)))
+    const rowHeight = Math.floor(Math.max(min, Math.min(max, (height - rest) / ROW_COUNT)))
     // It was learned from the thumb on the keys of a phone. On larger ones, the hand is another one.
-    return createLayout(width, rowHeight, { isSplit, ...(shift && isPhoneWidth && { shift: [shift[0] * unit, shift[1] * rowHeight] }) })
-  }, [width, height, shift, isSplit, isPhoneWidth, isLow])
+    return createLayout(width, rowHeight, {
+      isSplit,
+      alphabet,
+      ...(shift && isPhoneWidth && { shift: [shift[0] * unit, shift[1] * rowHeight] }),
+    })
+  }, [width, height, shift, isSplit, isPhoneWidth, isLow, alphabet])
 
   const touchesRef = useRef<Touch[]>([])
   const layoutRef = useRef(layout)

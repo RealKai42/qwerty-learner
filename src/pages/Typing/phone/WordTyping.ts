@@ -1,5 +1,6 @@
 import type { KeyboardLayout, Reach } from './keyLayout'
 import { isNeighbour, isWithin, keyAt } from './keyLayout'
+import { hasCyrillic } from '@/utils/cyrillic'
 import { HANGUL_KEYS, hasHangul, splitHangul } from '@/utils/hangul'
 import { drawTyped, hasAccent, toPlainKeys } from '@/utils/letterKeys'
 
@@ -24,6 +25,8 @@ const SPARE_KEY_TIME = 600
 
 /** The key of a letter, or the first one of them. */
 export const toPlain = (char: string) => toPlainKeys(char)[0] ?? char
+/** The key of a phone that gives the letter. As on every Russian one, ъ is on the key of ь. */
+export const toKeyLetter = (key: string) => (key === 'ъ' ? 'ь' : key)
 const NONE: readonly number[] = []
 const isLatin = (char: string) => /^[a-z]$/i.test(char)
 const isUmlaut = (char: string | undefined) => char !== undefined && /^[äöü]$/i.test(char)
@@ -91,6 +94,7 @@ export class WordTyping {
   /** The mistakes that say that the word is not remembered. */
   forgottenCount = 0
   readonly isHangul: boolean
+  readonly isRussian: boolean
   private firstPlace = 0
   /** The indexes of the letters that have a key. A letter that takes several keys is there for each of them. */
   private places: number[] = []
@@ -115,8 +119,9 @@ export class WordTyping {
     this.text = text
     this.original = { text, hidden }
     this.isShown = isShown
-    // The keys of a Korean word have no Latin letters. Those come by themselves, as digits do.
+    // The keys of a Korean or Russian word have no Latin letters. Those come by themselves, as digits do.
     this.isHangul = hasHangul(text)
+    this.isRussian = hasCyrillic(text)
     this.spell(text, hidden)
     this.at = this.firstPlace
   }
@@ -124,7 +129,9 @@ export class WordTyping {
   private spell(text: string, hidden: readonly boolean[] | undefined) {
     this.text = text
     this.hidden = hidden
-    const keys = text.split('').map((char) => (this.isHangul && isLatin(char) ? [] : toPlainKeys(char)))
+    const keys = text
+      .split('')
+      .map((char) => ((this.isHangul || this.isRussian) && isLatin(char) ? [] : toPlainKeys(char).map(toKeyLetter)))
     this.places = keys.flatMap((letters, index) => letters.map(() => index))
     this.letters = keys.flat().join('')
     this.firstPlace = this.places[0] ?? text.length
@@ -154,6 +161,12 @@ export class WordTyping {
       left -= length
     }
     return null
+  }
+
+  /** The letter that is due, when its key usually has another one: ё on е, and ъ on ь. */
+  get dueRussian(): string | undefined {
+    const letter = this.text[this.at]?.toLowerCase()
+    return this.isRussian && !this.isDone && letter !== this.due ? letter : undefined
   }
 
   /** What a hidden letter looks like so far: the part of a Korean syllable, or the first s of ß. */
@@ -238,7 +251,7 @@ export class WordTyping {
     if (this.unseen && isBreak) this.unseen = { right: 0, isSeen: true }
 
     if (letter === due) {
-      const isNoted = !isAccented && !this.isHangul && !this.isLetterShown(at) && hasAccent(this.text[at])
+      const isNoted = !isAccented && !this.isHangul && !this.isLetterShown(at) && (hasAccent(this.text[at]) || /ъ/i.test(this.text[at]))
       const result = this.accept(now)
       if (isNoted) this.noted = [...this.noted, at]
       return result

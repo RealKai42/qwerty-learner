@@ -2,10 +2,10 @@ import type { ChapterStats } from '@/pages/Typing/store/type'
 
 export * from './resource'
 
-export type PronunciationType = 'us' | 'uk' | 'romaji' | 'zh' | 'ja' | 'de' | 'fr' | 'es' | 'hapin' | 'kk' | 'id' | 'ko'
-export type PhoneticType = 'us' | 'uk' | 'romaji' | 'zh' | 'ja' | 'de' | 'fr' | 'es' | 'hapin' | 'kk' | 'id' | 'ko'
-export type LanguageType = 'en' | 'romaji' | 'zh' | 'ja' | 'code' | 'de' | 'fr' | 'es' | 'kk' | 'hapin' | 'id' | 'ko'
-export type LanguageCategoryType = 'en' | 'ja' | 'de' | 'fr' | 'es' | 'code' | 'kk' | 'id' | 'ko'
+export type PronunciationType = 'us' | 'uk' | 'romaji' | 'zh' | 'ja' | 'de' | 'fr' | 'es' | 'hapin' | 'kk' | 'id' | 'ko' | 'ru'
+export type PhoneticType = 'us' | 'uk' | 'romaji' | 'zh' | 'ja' | 'de' | 'fr' | 'es' | 'hapin' | 'kk' | 'id' | 'ko' | 'ru'
+export type LanguageType = 'en' | 'romaji' | 'zh' | 'ja' | 'code' | 'de' | 'fr' | 'es' | 'kk' | 'hapin' | 'id' | 'ko' | 'ru'
+export type LanguageCategoryType = 'en' | 'ja' | 'de' | 'fr' | 'es' | 'code' | 'kk' | 'id' | 'ko' | 'ru'
 
 type Pronunciation2PhoneticMap = Record<PronunciationType, PhoneticType>
 
@@ -22,6 +22,7 @@ export const PRONUNCIATION_PHONETIC_MAP: Pronunciation2PhoneticMap = {
   kk: 'kk',
   id: 'id',
   ko: 'ko',
+  ru: 'ru',
 }
 
 export type Word = {
@@ -29,6 +30,7 @@ export type Word = {
   trans: string[]
   usphone: string
   ukphone: string
+  /** How a Japanese or Kazakh word is written, and a Russian one with its stress. */
   notation?: string
   /** Only in a dictionary of the user, whose chapters keep their words when others come or go. */
   chapter?: number
@@ -40,7 +42,7 @@ export type WordExample = {
   ja?: string
   /** Non-English or code example text (when set, `en` is empty). */
   text?: string
-  /** Language tag for `text` (e.g. 'de', 'ko', 'id', 'kk', 'code'). */
+  /** Language tag for `text` (e.g. 'de', 'ko', 'ru', 'id', 'kk', 'code'). */
   lang?: string
   zh: string
   /** How the word or phrase is written in the sentence (lowercase), or ordered parts when split. */

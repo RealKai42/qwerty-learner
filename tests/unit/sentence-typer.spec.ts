@@ -21,6 +21,8 @@ for (const [text, keys] of [
   ['Wir säen „Weizen“.', 'wir saeen weizen'],
   ["Ma sœur a dit : « C'est l'été ! »", 'ma soeur a dit cest lete'],
   ['¿Dónde está el niño?', 'donde esta el nino'],
+  ['Моя тётя — врач, а подъезд — здесь.', 'моя тетя врач а подъезд здесь'],
+  ['Ещё один йогурт?', 'ещё один йогурт'],
   ['안녕하세요? 제 이름은 수미예요.', 'ㅇㅏㄴㄴㅕㅇㅎㅏㅅㅔㅇㅛ ㅈㅔ ㅇㅣㄹㅡㅁㅇㅡㄴ ㅅㅜㅁㅣㅇㅖㅇㅛ'],
   ['"TV를 봐요."', 'ㅅㅍㄹㅡㄹ ㅂㅗㅏㅇㅛ'],
 ]) {

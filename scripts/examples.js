@@ -1,7 +1,7 @@
 // English example sentences are in examples/en.json (with meaning-specific overrides & notes in examples/other-meanings.json).
 // English phrase/collocation example sentences live in examples/phrases.json (displayed on the typing page; skipped in Sentence mode).
 // Japanese examples & notes live in examples/ja.json (keyed by "name\tnotation" to separate homophones).
-// Code, German, Indonesian, and Kazakh examples & notes live in examples/code.json, de.json, id.json, and kk.json. Korean, French, and Spanish ones live in examples/ko.json, fr.json, and es.json.
+// Code, German, Indonesian, and Kazakh examples & notes live in examples/code.json, de.json, id.json, and kk.json. Korean, French, Spanish, and Russian ones live in examples/ko.json, fr.json, es.json, and ru.json.
 // AI-generated default collocations & typed memory tips live in examples/notes.json, served lazily from /notes/.
 // Words with several common meanings have a sentence for each of them in examples/senses.json, served lazily from /senses/.
 // The app downloads only the files of the dictionary in use. See examples/README.md.
@@ -21,6 +21,7 @@ const DE_LIBRARY = 'examples/de.json'
 const KO_LIBRARY = 'examples/ko.json'
 const FR_LIBRARY = 'examples/fr.json'
 const ES_LIBRARY = 'examples/es.json'
+const RU_LIBRARY = 'examples/ru.json'
 const ID_LIBRARY = 'examples/id.json'
 const KK_LIBRARY = 'examples/kk.json'
 
@@ -40,6 +41,7 @@ const listGermanDictionaries = () => listDictionaries().filter(({ language }) =>
 const listKoreanDictionaries = () => listDictionaries().filter(({ language }) => language === 'ko')
 const listFrenchDictionaries = () => listDictionaries().filter(({ language }) => language === 'fr')
 const listSpanishDictionaries = () => listDictionaries().filter(({ language }) => language === 'es')
+const listRussianDictionaries = () => listDictionaries().filter(({ language }) => language === 'ru')
 const listIndonesianDictionaries = () => listDictionaries().filter(({ language }) => language === 'id')
 const listKazakhDictionaries = () => listDictionaries().filter(({ language }) => language === 'hapin' || language === 'kk')
 
@@ -284,6 +286,7 @@ const examplesPlugin = () => {
   const koLibrary = readOptionalJson(KO_LIBRARY)
   const frLibrary = readOptionalJson(FR_LIBRARY)
   const esLibrary = readOptionalJson(ES_LIBRARY)
+  const ruLibrary = readOptionalJson(RU_LIBRARY)
   const idLibrary = readOptionalJson(ID_LIBRARY)
   const kkLibrary = readOptionalJson(KK_LIBRARY)
   const files = new Map()
@@ -308,6 +311,8 @@ const examplesPlugin = () => {
       json = pickSimpleLangExamples(frLibrary, 'fr', dictionary, false, false)
     } else if (dictionary.language === 'es') {
       json = pickSimpleLangExamples(esLibrary, 'es', dictionary, false, false)
+    } else if (dictionary.language === 'ru') {
+      json = pickSimpleLangExamples(ruLibrary, 'ru', dictionary, false, false)
     } else if (dictionary.language === 'id') {
       json = pickSimpleLangExamples(idLibrary, 'id', dictionary, false, false)
     } else if (dictionary.language === 'hapin' || dictionary.language === 'kk') {
@@ -331,6 +336,7 @@ const notesPlugin = () => {
   const koLibrary = readOptionalJson(KO_LIBRARY)
   const frLibrary = readOptionalJson(FR_LIBRARY)
   const esLibrary = readOptionalJson(ES_LIBRARY)
+  const ruLibrary = readOptionalJson(RU_LIBRARY)
   const idLibrary = readOptionalJson(ID_LIBRARY)
   const kkLibrary = readOptionalJson(KK_LIBRARY)
   const files = new Map()
@@ -354,6 +360,8 @@ const notesPlugin = () => {
       json = pickSimpleLangNotes(frLibrary, dictionary, false, false)
     } else if (dictionary.language === 'es') {
       json = pickSimpleLangNotes(esLibrary, dictionary, false, false)
+    } else if (dictionary.language === 'ru') {
+      json = pickSimpleLangNotes(ruLibrary, dictionary, false, false)
     } else if (dictionary.language === 'id') {
       json = pickSimpleLangNotes(idLibrary, dictionary, false, false)
     } else if (dictionary.language === 'hapin' || dictionary.language === 'kk') {
@@ -378,6 +386,7 @@ module.exports = {
   KO_LIBRARY,
   FR_LIBRARY,
   ES_LIBRARY,
+  RU_LIBRARY,
   ID_LIBRARY,
   KK_LIBRARY,
   NON_PHRASE_ENGLISH_DICT_IDS,
@@ -396,6 +405,7 @@ module.exports = {
   listKoreanDictionaries,
   listFrenchDictionaries,
   listSpanishDictionaries,
+  listRussianDictionaries,
   listIndonesianDictionaries,
   listKazakhDictionaries,
   examplesPlugin,

@@ -9,6 +9,7 @@ const {
   KO_LIBRARY,
   FR_LIBRARY,
   ES_LIBRARY,
+  RU_LIBRARY,
   ID_LIBRARY,
   JA_LIBRARY,
   KK_LIBRARY,
@@ -25,6 +26,7 @@ const {
   listKoreanDictionaries,
   listFrenchDictionaries,
   listSpanishDictionaries,
+  listRussianDictionaries,
   listIndonesianDictionaries,
   listJapaneseDictionaries,
   listKazakhDictionaries,
@@ -82,8 +84,12 @@ const UNTYPEABLE = {
 const hasKey = (character) => /^[ -~ßœæŒÆ…]$/.test(character) || /^[a-z][\u0300-\u036f]+$/i.test(character.normalize('NFD'))
 /** Syllables of Korean, which are typed letter by letter. */
 const isHangul = (character) => /^[\uac00-\ud7a3]$/.test(character)
+/** Russian letters are typed by the place of their keys. */
+const isRussian = (character) => /^[а-яё]$/i.test(character)
 const checkKeys = (position, { id, language }, { name }) => {
-  const missing = [...name].filter((character) => !hasKey(character) && !(language === 'ko' && isHangul(character)))
+  const missing = [...name].filter(
+    (character) => !hasKey(character) && !(language === 'ko' && isHangul(character)) && !(language === 'ru' && isRussian(character)),
+  )
   if (missing.length > 0 && !UNTYPEABLE[id]?.includes(name)) errors.push(`${position} cannot be typed: ${name} has ${missing.join(' ')}`)
 }
 
@@ -532,6 +538,7 @@ checkTranslations(DE_LIBRARY, definitionsOf(listGermanDictionaries(), trimmedNam
 checkTranslations(KO_LIBRARY, definitionsOf(listKoreanDictionaries(), trimmedName))
 checkTranslations(FR_LIBRARY, definitionsOf(listFrenchDictionaries(), trimmedName))
 checkTranslations(ES_LIBRARY, definitionsOf(listSpanishDictionaries(), trimmedName))
+checkTranslations(RU_LIBRARY, definitionsOf(listRussianDictionaries(), trimmedName))
 checkTranslations(ID_LIBRARY, definitionsOf(listIndonesianDictionaries(), trimmedName))
 checkTranslations(KK_LIBRARY, definitionsOf(listKazakhDictionaries(), trimmedName))
 
@@ -591,13 +598,14 @@ const EXAMPLE_ARTICLES = { [FR_LIBRARY]: /^(?:(?:le|la|les) |l')/, [ES_LIBRARY]:
 ;[
   [FR_LIBRARY, listFrenchDictionaries(), 'French'],
   [ES_LIBRARY, listSpanishDictionaries(), 'Spanish'],
+  [RU_LIBRARY, listRussianDictionaries(), 'Russian'],
 ].forEach(([relativePath, dictionaries, label]) => {
   const definitions = definitionsOf(dictionaries, trimmedName)
   checkSimpleLibrary(relativePath, new Set(definitions.keys()), label, definitions)
 })
 
-// All Korean, French and Spanish sentences, and the German ones with a `form`, show their word apart, and leave it out in dictation.
-;[DE_LIBRARY, KO_LIBRARY, FR_LIBRARY, ES_LIBRARY].forEach((relativePath) =>
+// All Korean, French, Spanish and Russian sentences, and the German ones with a `form`, show their word apart, and leave it out in dictation.
+;[DE_LIBRARY, KO_LIBRARY, FR_LIBRARY, ES_LIBRARY, RU_LIBRARY].forEach((relativePath) =>
   Object.entries(readJson(relativePath)).forEach(([key, entry]) =>
     [entry, ...(entry.other ?? [])].forEach(({ text, form, krdict }) => {
       const position = `the example of ${key} in ${relativePath}`

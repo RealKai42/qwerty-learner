@@ -10,7 +10,7 @@ export type VoiceMode = 'unknown' | 'sentences' | 'words' | 'unavailable'
 
 type ReadOptions = { volume: number; rate: number; isBritish: boolean; onEnd?: () => void }
 
-const LOCALES: Partial<Record<LanguageType, string>> = { de: 'de-DE', fr: 'fr-FR', es: 'es-ES', ko: 'ko-KR' }
+const LOCALES: Partial<Record<LanguageType, string>> = { de: 'de-DE', fr: 'fr-FR', es: 'es-ES', ko: 'ko-KR', ru: 'ru-RU' }
 let locale = 'en-US'
 /** Whether sentences in the language can be read. */
 export const hasSentenceVoice = (language: LanguageType) => LOCALES[language] !== undefined

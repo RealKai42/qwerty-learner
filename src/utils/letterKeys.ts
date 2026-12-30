@@ -1,4 +1,5 @@
-import { isHangul, joinHangul, keyOfHangul, splitHangul } from './hangul'
+import { isCyrillic, readRussianKey } from './cyrillic'
+import { isHangul, joinHangul, keyOfHangul, readHangulKey, splitHangul } from './hangul'
 import { withoutAccent } from './text'
 import type { LanguageType } from '@/typings'
 
@@ -35,17 +36,23 @@ export type AccentReading = { open: OpenKeys } & (
 export const hasLatinAccents = (language: LanguageType) => ['de', 'fr', 'es'].includes(language)
 
 /** Languages with letters that take more than their own key. */
-export const hasLetterKeys = (language: LanguageType) => hasLatinAccents(language) || language === 'ko'
+export const hasLetterKeys = (language: LanguageType) => hasLatinAccents(language) || language === 'ko' || language === 'ru'
 
-/** Whether the letter is a plain one with a sign on it, as ü or é. Not ß, which has keys of its own. */
-export const hasAccent = (letter: string) => /^[a-z]\p{M}/iu.test(letter.normalize('NFD'))
+/** The letter of a key press in a language with an alphabet of its own, whatever keyboard or input method is on. */
+export function readKeyOfLanguage(event: Pick<KeyboardEvent, 'key' | 'code' | 'shiftKey'>, language: LanguageType): string | undefined {
+  if (language === 'ko') return readHangulKey(event)
+  return language === 'ru' ? readRussianKey(event) : undefined
+}
+
+/** Whether the letter is a plain one with a sign on it, as ü or é, and ё, which Russians often type as е. Not ß or й, which have keys of their own. */
+export const hasAccent = (letter: string) => /^[a-zе]\p{M}/iu.test(letter.normalize('NFD'))
 
 /** What stands for a letter that is only typed in part, when the word is hidden. */
 export const drawTyped = (typed: string[]) => (keyOfHangul(typed[0] ?? '') ? joinHangul(typed) : typed.join(''))
 
 /**
  * Reads a key for a language with letters that the usual keyboard does not have. In German, the letter itself is right, and so
- * is its plain spelling: `u` or `ue` for ü, and `ss` for ß. So are the `e` for é in French and the `n` for ñ in Spanish. A Korean syllable takes all of its letters.
+ * is its plain spelling: `u` or `ue` for ü, and `ss` for ß. So are the `e` for é in French and the `n` for ñ in Spanish, and the `е` for ё in Russian. A Korean syllable takes all of its letters.
  */
 export function readLetterKey(expected: string | undefined, key: string, open: OpenKeys, isIgnoreCase: boolean): AccentReading {
   const isSame = (letter: string) => (isIgnoreCase ? key.toLowerCase() === letter.toLowerCase() : key === letter)
@@ -90,10 +97,11 @@ export function readLetterKey(expected: string | undefined, key: string, open: O
   return { kind: 'other', open: closed }
 }
 
-/** The keys of a Latin keyboard for a letter, in small letters. On a phone, a key pressed twice is the one with Shift. */
+/** The keys for a letter, in small letters: those of a Latin keyboard, or of a Russian one. On a phone, a key pressed twice is the one with Shift. */
 export function toPlainKeys(char: string): string[] {
   const letters = splitLetter(char)
   if (letters.length > 1) return letters.flatMap(toPlainKeys)
+  if (isCyrillic(char)) return [withoutAccent(char).toLowerCase()]
   const key = keyOfHangul(char)
   if (key) return key === key.toLowerCase() ? [key] : [key.toLowerCase(), key.toLowerCase()]
   const plain = (char.normalize('NFD')[0] ?? '').toLowerCase()
