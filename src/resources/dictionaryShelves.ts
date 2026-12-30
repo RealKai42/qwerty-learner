@@ -1063,6 +1063,7 @@ export const dictionaryTabs: DictionaryTab[] = [
         name: '生活 · 场景',
         items: [
           'travel-survival-english',
+          'home-daily-life',
           'study-abroad-campus-life',
           'health-clinic-fitness',
           'job-interview-career',

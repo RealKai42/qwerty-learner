@@ -1,0 +1,4529 @@
+[
+  {
+    "name": "stovetop",
+    "trans": [
+      "n. 灶台，炉灶台面（英式 hob）"
+    ],
+    "usphone": "ˈstoʊvtɑːp",
+    "ukphone": "ˈstəʊvtɒp"
+  },
+  {
+    "name": "range hood",
+    "trans": [
+      "抽油烟机（英式 cooker hood）"
+    ],
+    "usphone": "ˈreɪndʒ ˈhʊd",
+    "ukphone": "ˈreɪndʒ ˈhʊd"
+  },
+  {
+    "name": "gas stove",
+    "trans": [
+      "燃气灶，煤气灶"
+    ],
+    "usphone": "ˈɡæs ˈstoʊv",
+    "ukphone": "ˈɡæs ˈstəʊv"
+  },
+  {
+    "name": "induction cooktop",
+    "trans": [
+      "电磁炉"
+    ],
+    "usphone": "ɪnˈdʌkʃn ˈkʊktɑːp",
+    "ukphone": "ɪnˈdʌkʃn ˈkʊktɒp"
+  },
+  {
+    "name": "burner",
+    "trans": [
+      "n. 灶眼，炉头"
+    ],
+    "usphone": "ˈbɜːrnər",
+    "ukphone": "ˈbɜːnə"
+  },
+  {
+    "name": "oven",
+    "trans": [
+      "n. 烤箱"
+    ],
+    "usphone": "ˈʌvn",
+    "ukphone": "ˈʌvn"
+  },
+  {
+    "name": "microwave",
+    "trans": [
+      "n. 微波炉",
+      "v. 用微波炉加热"
+    ],
+    "usphone": "ˈmaɪkrəweɪv",
+    "ukphone": "ˈmaɪkrəweɪv"
+  },
+  {
+    "name": "refrigerator",
+    "trans": [
+      "n. 冰箱"
+    ],
+    "usphone": "rɪˈfrɪdʒəreɪtər",
+    "ukphone": "rɪˈfrɪdʒəreɪtə"
+  },
+  {
+    "name": "freezer",
+    "trans": [
+      "n. 冷冻室，冰柜"
+    ],
+    "usphone": "ˈfriːzər",
+    "ukphone": "ˈfriːzə"
+  },
+  {
+    "name": "dishwasher",
+    "trans": [
+      "n. 洗碗机"
+    ],
+    "usphone": "ˈdɪʃwɔːʃər",
+    "ukphone": "ˈdɪʃwɒʃə"
+  },
+  {
+    "name": "toaster",
+    "trans": [
+      "n. 烤面包机"
+    ],
+    "usphone": "ˈtoʊstər",
+    "ukphone": "ˈtəʊstə"
+  },
+  {
+    "name": "kettle",
+    "trans": [
+      "n. 烧水壶"
+    ],
+    "usphone": "ˈketl",
+    "ukphone": "ˈketl"
+  },
+  {
+    "name": "rice cooker",
+    "trans": [
+      "电饭煲"
+    ],
+    "usphone": "ˈraɪs ˈkʊkər",
+    "ukphone": "ˈraɪs ˈkʊkə"
+  },
+  {
+    "name": "pressure cooker",
+    "trans": [
+      "高压锅"
+    ],
+    "usphone": "ˈpreʃər ˈkʊkər",
+    "ukphone": "ˈpreʃə ˈkʊkə"
+  },
+  {
+    "name": "slow cooker",
+    "trans": [
+      "慢炖锅"
+    ],
+    "usphone": "ˈsloʊ ˈkʊkər",
+    "ukphone": "ˈsləʊ ˈkʊkə"
+  },
+  {
+    "name": "air fryer",
+    "trans": [
+      "空气炸锅"
+    ],
+    "usphone": "ˈer ˈfraɪər",
+    "ukphone": "ˈeə ˈfraɪə"
+  },
+  {
+    "name": "blender",
+    "trans": [
+      "n. 搅拌机，榨汁机"
+    ],
+    "usphone": "ˈblendər",
+    "ukphone": "ˈblendə"
+  },
+  {
+    "name": "juicer",
+    "trans": [
+      "n. 榨汁机"
+    ],
+    "usphone": "ˈdʒuːsər",
+    "ukphone": "ˈdʒuːsə"
+  },
+  {
+    "name": "food processor",
+    "trans": [
+      "食物处理机，绞菜机"
+    ],
+    "usphone": "ˈfuːd ˈprɑːsesər",
+    "ukphone": "ˈfuːd ˈprəʊsesə"
+  },
+  {
+    "name": "coffee maker",
+    "trans": [
+      "咖啡机"
+    ],
+    "usphone": "ˈkɔːfi ˈmeɪkər",
+    "ukphone": "ˈkɒfi ˈmeɪkə"
+  },
+  {
+    "name": "water dispenser",
+    "trans": [
+      "饮水机"
+    ],
+    "usphone": "ˈwɔːtər dɪˈspensər",
+    "ukphone": "ˈwɔːtə dɪˈspensə"
+  },
+  {
+    "name": "water filter",
+    "trans": [
+      "净水器，滤芯"
+    ],
+    "usphone": "ˈwɔːtər ˈfɪltər",
+    "ukphone": "ˈwɔːtə ˈfɪltə"
+  },
+  {
+    "name": "countertop",
+    "trans": [
+      "n. （厨房）台面"
+    ],
+    "usphone": "ˈkaʊntərtɑːp",
+    "ukphone": "ˈkaʊntətɒp"
+  },
+  {
+    "name": "sink",
+    "trans": [
+      "n. 洗碗池，水槽",
+      "v. 下沉"
+    ],
+    "usphone": "sɪŋk",
+    "ukphone": "sɪŋk"
+  },
+  {
+    "name": "faucet",
+    "trans": [
+      "n. 水龙头（英式 tap）"
+    ],
+    "usphone": "ˈfɔːsɪt",
+    "ukphone": "ˈfɔːsɪt"
+  },
+  {
+    "name": "garbage disposal",
+    "trans": [
+      "厨余垃圾处理器"
+    ],
+    "usphone": "ˈɡɑːrbɪdʒ dɪˈspoʊzl",
+    "ukphone": "ˈɡɑːbɪdʒ dɪˈspəʊzl"
+  },
+  {
+    "name": "frying pan",
+    "trans": [
+      "平底煎锅"
+    ],
+    "usphone": "ˈfraɪɪŋ ˈpæn",
+    "ukphone": "ˈfraɪɪŋ ˈpæn"
+  },
+  {
+    "name": "saucepan",
+    "trans": [
+      "n. 长柄小锅，奶锅"
+    ],
+    "usphone": "ˈsɔːspæn",
+    "ukphone": "ˈsɔːspən"
+  },
+  {
+    "name": "wok",
+    "trans": [
+      "n. 炒锅"
+    ],
+    "usphone": "wɑːk",
+    "ukphone": "wɒk"
+  },
+  {
+    "name": "stockpot",
+    "trans": [
+      "n. 大汤锅"
+    ],
+    "usphone": "ˈstɑːkpɑːt",
+    "ukphone": "ˈstɒkpɒt"
+  },
+  {
+    "name": "steamer",
+    "trans": [
+      "n. 蒸锅，蒸笼"
+    ],
+    "usphone": "ˈstiːmər",
+    "ukphone": "ˈstiːmə"
+  },
+  {
+    "name": "lid",
+    "trans": [
+      "n. 锅盖，盖子"
+    ],
+    "usphone": "lɪd",
+    "ukphone": "lɪd"
+  },
+  {
+    "name": "spatula",
+    "trans": [
+      "n. 锅铲，刮刀"
+    ],
+    "usphone": "ˈspætʃələ",
+    "ukphone": "ˈspætʃələ"
+  },
+  {
+    "name": "ladle",
+    "trans": [
+      "n. 长柄汤勺"
+    ],
+    "usphone": "ˈleɪdl",
+    "ukphone": "ˈleɪdl"
+  },
+  {
+    "name": "tongs",
+    "trans": [
+      "n. 食物夹，夹子"
+    ],
+    "usphone": "tɑːŋz",
+    "ukphone": "tɒŋz"
+  },
+  {
+    "name": "whisk",
+    "trans": [
+      "n. 打蛋器",
+      "v. 搅打"
+    ],
+    "usphone": "wɪsk",
+    "ukphone": "wɪsk"
+  },
+  {
+    "name": "colander",
+    "trans": [
+      "n. 沥水篮，滤水盆"
+    ],
+    "usphone": "ˈkɑːləndər",
+    "ukphone": "ˈkʌləndə"
+  },
+  {
+    "name": "strainer",
+    "trans": [
+      "n. 滤网"
+    ],
+    "usphone": "ˈstreɪnər",
+    "ukphone": "ˈstreɪnə"
+  },
+  {
+    "name": "sieve",
+    "trans": [
+      "n. 筛子，细滤网"
+    ],
+    "usphone": "sɪv",
+    "ukphone": "sɪv"
+  },
+  {
+    "name": "cutting board",
+    "trans": [
+      "砧板，菜板（英式 chopping board）"
+    ],
+    "usphone": "ˈkʌtɪŋ ˈbɔːrd",
+    "ukphone": "ˈkʌtɪŋ ˈbɔːd"
+  },
+  {
+    "name": "cleaver",
+    "trans": [
+      "n. 剁骨刀，大菜刀"
+    ],
+    "usphone": "ˈkliːvər",
+    "ukphone": "ˈkliːvə"
+  },
+  {
+    "name": "paring knife",
+    "trans": [
+      "水果刀，削皮小刀"
+    ],
+    "usphone": "ˈperɪŋ ˈnaɪf",
+    "ukphone": "ˈpeərɪŋ ˈnaɪf"
+  },
+  {
+    "name": "knife sharpener",
+    "trans": [
+      "磨刀器"
+    ],
+    "usphone": "ˈnaɪf ˈʃɑːrpnər",
+    "ukphone": "ˈnaɪf ˈʃɑːpənə"
+  },
+  {
+    "name": "peeler",
+    "trans": [
+      "n. 削皮器"
+    ],
+    "usphone": "ˈpiːlər",
+    "ukphone": "ˈpiːlə"
+  },
+  {
+    "name": "grater",
+    "trans": [
+      "n. 擦丝器"
+    ],
+    "usphone": "ˈɡreɪtər",
+    "ukphone": "ˈɡreɪtə"
+  },
+  {
+    "name": "garlic press",
+    "trans": [
+      "压蒜器"
+    ],
+    "usphone": "ˈɡɑːrlɪk ˈpres",
+    "ukphone": "ˈɡɑːlɪk ˈpres"
+  },
+  {
+    "name": "can opener",
+    "trans": [
+      "开罐器（英式 tin opener）"
+    ],
+    "usphone": "ˈkæn ˈoʊpənər",
+    "ukphone": "ˈkæn ˈəʊpənə"
+  },
+  {
+    "name": "bottle opener",
+    "trans": [
+      "开瓶器"
+    ],
+    "usphone": "ˈbɑːtl ˈoʊpənər",
+    "ukphone": "ˈbɒtl ˈəʊpənə"
+  },
+  {
+    "name": "corkscrew",
+    "trans": [
+      "n. （葡萄酒的）螺旋开瓶器"
+    ],
+    "usphone": "ˈkɔːrkskruː",
+    "ukphone": "ˈkɔːkskruː"
+  },
+  {
+    "name": "rolling pin",
+    "trans": [
+      "擀面杖"
+    ],
+    "usphone": "ˈroʊlɪŋ ˈpɪn",
+    "ukphone": "ˈrəʊlɪŋ ˈpɪn"
+  },
+  {
+    "name": "mixing bowl",
+    "trans": [
+      "搅拌碗，和面盆"
+    ],
+    "usphone": "ˈmɪksɪŋ ˈboʊl",
+    "ukphone": "ˈmɪksɪŋ ˈbəʊl"
+  },
+  {
+    "name": "measuring cup",
+    "trans": [
+      "量杯"
+    ],
+    "usphone": "ˈmeʒərɪŋ ˈkʌp",
+    "ukphone": "ˈmeʒərɪŋ ˈkʌp"
+  },
+  {
+    "name": "measuring spoon",
+    "trans": [
+      "量勺"
+    ],
+    "usphone": "ˈmeʒərɪŋ ˈspuːn",
+    "ukphone": "ˈmeʒərɪŋ ˈspuːn"
+  },
+  {
+    "name": "baking sheet",
+    "trans": [
+      "（平的）烤盘"
+    ],
+    "usphone": "ˈbeɪkɪŋ ˈʃiːt",
+    "ukphone": "ˈbeɪkɪŋ ˈʃiːt"
+  },
+  {
+    "name": "oven mitt",
+    "trans": [
+      "烤箱手套，隔热手套"
+    ],
+    "usphone": "ˈʌvn ˈmɪt",
+    "ukphone": "ˈʌvn ˈmɪt"
+  },
+  {
+    "name": "cutlery",
+    "trans": [
+      "n. （刀、叉、勺等）餐具"
+    ],
+    "usphone": "ˈkʌtləri",
+    "ukphone": "ˈkʌtləri"
+  },
+  {
+    "name": "saucer",
+    "trans": [
+      "n. 茶碟，杯托"
+    ],
+    "usphone": "ˈsɔːsər",
+    "ukphone": "ˈsɔːsə"
+  },
+  {
+    "name": "mug",
+    "trans": [
+      "n. 马克杯",
+      "v. 抢劫"
+    ],
+    "usphone": "mʌɡ",
+    "ukphone": "mʌɡ"
+  },
+  {
+    "name": "teapot",
+    "trans": [
+      "n. 茶壶"
+    ],
+    "usphone": "ˈtiːpɑːt",
+    "ukphone": "ˈtiːpɒt"
+  },
+  {
+    "name": "pitcher",
+    "trans": [
+      "n. （带把手的）大水壶（英式 jug）；（棒球）投手"
+    ],
+    "usphone": "ˈpɪtʃər",
+    "ukphone": "ˈpɪtʃə"
+  },
+  {
+    "name": "platter",
+    "trans": [
+      "n. 大浅盘，拼盘"
+    ],
+    "usphone": "ˈplætər",
+    "ukphone": "ˈplætə"
+  },
+  {
+    "name": "coaster",
+    "trans": [
+      "n. 杯垫；过山车"
+    ],
+    "usphone": "ˈkoʊstər",
+    "ukphone": "ˈkəʊstə"
+  },
+  {
+    "name": "placemat",
+    "trans": [
+      "n. 餐垫"
+    ],
+    "usphone": "ˈpleɪsmæt",
+    "ukphone": "ˈpleɪsmæt"
+  },
+  {
+    "name": "tablecloth",
+    "trans": [
+      "n. 桌布"
+    ],
+    "usphone": "ˈteɪblklɔːθ",
+    "ukphone": "ˈteɪblklɒθ"
+  },
+  {
+    "name": "napkin",
+    "trans": [
+      "n. 餐巾，餐巾纸"
+    ],
+    "usphone": "ˈnæpkɪn",
+    "ukphone": "ˈnæpkɪn"
+  },
+  {
+    "name": "paper towel",
+    "trans": [
+      "厨房纸，擦手纸（英式 kitchen roll）"
+    ],
+    "usphone": "ˈpeɪpər ˈtaʊəl",
+    "ukphone": "ˈpeɪpə ˈtaʊəl"
+  },
+  {
+    "name": "toothpick",
+    "trans": [
+      "n. 牙签"
+    ],
+    "usphone": "ˈtuːθpɪk",
+    "ukphone": "ˈtuːθpɪk"
+  },
+  {
+    "name": "straw",
+    "trans": [
+      "n. 吸管；稻草"
+    ],
+    "usphone": "strɔː",
+    "ukphone": "strɔː"
+  },
+  {
+    "name": "serving spoon",
+    "trans": [
+      "分菜勺，公勺"
+    ],
+    "usphone": "ˈsɜːrvɪŋ ˈspuːn",
+    "ukphone": "ˈsɜːvɪŋ ˈspuːn"
+  },
+  {
+    "name": "thermos",
+    "trans": [
+      "n. 保温瓶，保温杯"
+    ],
+    "usphone": "ˈθɜːrməs",
+    "ukphone": "ˈθɜːməs"
+  },
+  {
+    "name": "lunch box",
+    "trans": [
+      "饭盒，便当盒"
+    ],
+    "usphone": "ˈlʌntʃ ˈbɑːks",
+    "ukphone": "ˈlʌntʃ ˈbɒks"
+  },
+  {
+    "name": "airtight container",
+    "trans": [
+      "密封盒，密封罐"
+    ],
+    "usphone": "ˈertaɪt kənˈteɪnər",
+    "ukphone": "ˈeətaɪt kənˈteɪnə"
+  },
+  {
+    "name": "jar",
+    "trans": [
+      "n. 广口瓶，罐子"
+    ],
+    "usphone": "dʒɑːr",
+    "ukphone": "dʒɑː"
+  },
+  {
+    "name": "canister",
+    "trans": [
+      "n. （存放茶叶、咖啡等的）带盖小罐"
+    ],
+    "usphone": "ˈkænɪstər",
+    "ukphone": "ˈkænɪstə"
+  },
+  {
+    "name": "plastic wrap",
+    "trans": [
+      "保鲜膜（英式 cling film）"
+    ],
+    "usphone": "ˈplæstɪk ˈræp",
+    "ukphone": "ˈplæstɪk ˈræp"
+  },
+  {
+    "name": "aluminum foil",
+    "trans": [
+      "铝箔纸，锡纸（英式 aluminium foil）"
+    ],
+    "usphone": "əˈluːmɪnəm ˈfɔɪl",
+    "ukphone": "əˈluːmɪnəm ˈfɔɪl"
+  },
+  {
+    "name": "parchment paper",
+    "trans": [
+      "烘焙纸，油纸"
+    ],
+    "usphone": "ˈpɑːrtʃmənt ˈpeɪpər",
+    "ukphone": "ˈpɑːtʃmənt ˈpeɪpə"
+  },
+  {
+    "name": "ziplock bag",
+    "trans": [
+      "密封袋，自封袋"
+    ],
+    "usphone": "ˈzɪplɑːk ˈbæɡ",
+    "ukphone": "ˈzɪplɒk ˈbæɡ"
+  },
+  {
+    "name": "cupboard",
+    "trans": [
+      "n. 橱柜，碗柜"
+    ],
+    "usphone": "ˈkʌbərd",
+    "ukphone": "ˈkʌbəd"
+  },
+  {
+    "name": "pantry",
+    "trans": [
+      "n. 食品储藏室，食品柜"
+    ],
+    "usphone": "ˈpæntri",
+    "ukphone": "ˈpæntri"
+  },
+  {
+    "name": "dish rack",
+    "trans": [
+      "沥水碗架"
+    ],
+    "usphone": "ˈdɪʃ ˈræk",
+    "ukphone": "ˈdɪʃ ˈræk"
+  },
+  {
+    "name": "dish soap",
+    "trans": [
+      "洗洁精（英式 washing-up liquid）"
+    ],
+    "usphone": "ˈdɪʃ ˈsoʊp",
+    "ukphone": "ˈdɪʃ ˈsəʊp"
+  },
+  {
+    "name": "dish towel",
+    "trans": [
+      "擦碗布（英式 tea towel）"
+    ],
+    "usphone": "ˈdɪʃ ˈtaʊəl",
+    "ukphone": "ˈdɪʃ ˈtaʊəl"
+  },
+  {
+    "name": "sponge",
+    "trans": [
+      "n. 海绵，洗碗海绵"
+    ],
+    "usphone": "spʌndʒ",
+    "ukphone": "spʌndʒ"
+  },
+  {
+    "name": "scouring pad",
+    "trans": [
+      "百洁布，洗锅擦"
+    ],
+    "usphone": "ˈskaʊərɪŋ ˈpæd",
+    "ukphone": "ˈskaʊərɪŋ ˈpæd"
+  },
+  {
+    "name": "chop",
+    "trans": [
+      "v. 切碎，剁"
+    ],
+    "usphone": "tʃɑːp",
+    "ukphone": "tʃɒp"
+  },
+  {
+    "name": "slice",
+    "trans": [
+      "v. 切成薄片",
+      "n. 薄片"
+    ],
+    "usphone": "slaɪs",
+    "ukphone": "slaɪs"
+  },
+  {
+    "name": "dice",
+    "trans": [
+      "v. 切丁",
+      "n. 骰子"
+    ],
+    "usphone": "daɪs",
+    "ukphone": "daɪs"
+  },
+  {
+    "name": "mince",
+    "trans": [
+      "v. 剁碎，切末",
+      "n. 肉末"
+    ],
+    "usphone": "mɪns",
+    "ukphone": "mɪns"
+  },
+  {
+    "name": "shred",
+    "trans": [
+      "v. 切丝，撕碎"
+    ],
+    "usphone": "ʃred",
+    "ukphone": "ʃred"
+  },
+  {
+    "name": "peel",
+    "trans": [
+      "v. 削皮，剥皮",
+      "n. 果皮"
+    ],
+    "usphone": "piːl",
+    "ukphone": "piːl"
+  },
+  {
+    "name": "grate",
+    "trans": [
+      "v. 擦成丝",
+      "n. 炉箅"
+    ],
+    "usphone": "ɡreɪt",
+    "ukphone": "ɡreɪt"
+  },
+  {
+    "name": "mash",
+    "trans": [
+      "v. 捣成泥"
+    ],
+    "usphone": "mæʃ",
+    "ukphone": "mæʃ"
+  },
+  {
+    "name": "grind",
+    "trans": [
+      "v. 磨碎，绞碎"
+    ],
+    "usphone": "ɡraɪnd",
+    "ukphone": "ɡraɪnd"
+  },
+  {
+    "name": "crush",
+    "trans": [
+      "v. 压碎，捣碎",
+      "n. 迷恋"
+    ],
+    "usphone": "krʌʃ",
+    "ukphone": "krʌʃ"
+  },
+  {
+    "name": "carve",
+    "trans": [
+      "v. 把（熟肉）切成片；雕刻"
+    ],
+    "usphone": "kɑːrv",
+    "ukphone": "kɑːv"
+  },
+  {
+    "name": "rinse",
+    "trans": [
+      "v. 冲洗，漂洗"
+    ],
+    "usphone": "rɪns",
+    "ukphone": "rɪns"
+  },
+  {
+    "name": "soak",
+    "trans": [
+      "v. 浸泡"
+    ],
+    "usphone": "soʊk",
+    "ukphone": "səʊk"
+  },
+  {
+    "name": "drain",
+    "trans": [
+      "v. 沥干，沥掉水",
+      "n. 下水道"
+    ],
+    "usphone": "dreɪn",
+    "ukphone": "dreɪn"
+  },
+  {
+    "name": "thaw",
+    "trans": [
+      "v. 解冻"
+    ],
+    "usphone": "θɔː",
+    "ukphone": "θɔː"
+  },
+  {
+    "name": "defrost",
+    "trans": [
+      "v. 解冻；（给冰箱）除霜"
+    ],
+    "usphone": "diːˈfrɔːst",
+    "ukphone": "diːˈfrɒst"
+  },
+  {
+    "name": "marinate",
+    "trans": [
+      "v. （下锅前）腌制"
+    ],
+    "usphone": "ˈmærɪneɪt",
+    "ukphone": "ˈmærɪneɪt"
+  },
+  {
+    "name": "season",
+    "trans": [
+      "v. 给……调味",
+      "n. 季节"
+    ],
+    "usphone": "ˈsiːzn",
+    "ukphone": "ˈsiːzn"
+  },
+  {
+    "name": "knead",
+    "trans": [
+      "v. 揉（面团）"
+    ],
+    "usphone": "niːd",
+    "ukphone": "niːd"
+  },
+  {
+    "name": "stir",
+    "trans": [
+      "v. 搅拌；激起"
+    ],
+    "usphone": "stɜːr",
+    "ukphone": "stɜː"
+  },
+  {
+    "name": "beat",
+    "trans": [
+      "v. 搅打（鸡蛋等）；打败"
+    ],
+    "usphone": "biːt",
+    "ukphone": "biːt"
+  },
+  {
+    "name": "scoop",
+    "trans": [
+      "v. 舀",
+      "n. 勺子，一勺"
+    ],
+    "usphone": "skuːp",
+    "ukphone": "skuːp"
+  },
+  {
+    "name": "sprinkle",
+    "trans": [
+      "v. 撒（盐、糖等）"
+    ],
+    "usphone": "ˈsprɪŋkl",
+    "ukphone": "ˈsprɪŋkl"
+  },
+  {
+    "name": "drizzle",
+    "trans": [
+      "v. 淋上（油、酱汁等）",
+      "n. 毛毛雨"
+    ],
+    "usphone": "ˈdrɪzl",
+    "ukphone": "ˈdrɪzl"
+  },
+  {
+    "name": "dip",
+    "trans": [
+      "v. 蘸",
+      "n. 蘸酱"
+    ],
+    "usphone": "dɪp",
+    "ukphone": "dɪp"
+  },
+  {
+    "name": "coat",
+    "trans": [
+      "v. 裹上一层（面粉等）",
+      "n. 外套"
+    ],
+    "usphone": "koʊt",
+    "ukphone": "kəʊt"
+  },
+  {
+    "name": "garnish",
+    "trans": [
+      "v. 给菜加点缀",
+      "n. 装饰菜"
+    ],
+    "usphone": "ˈɡɑːrnɪʃ",
+    "ukphone": "ˈɡɑːnɪʃ"
+  },
+  {
+    "name": "preheat",
+    "trans": [
+      "v. 预热"
+    ],
+    "usphone": "ˌpriːˈhiːt",
+    "ukphone": "ˌpriːˈhiːt"
+  },
+  {
+    "name": "boil",
+    "trans": [
+      "v. 煮沸，水煮"
+    ],
+    "usphone": "bɔɪl",
+    "ukphone": "bɔɪl"
+  },
+  {
+    "name": "simmer",
+    "trans": [
+      "v. 小火慢煮，煨"
+    ],
+    "usphone": "ˈsɪmər",
+    "ukphone": "ˈsɪmə"
+  },
+  {
+    "name": "steam",
+    "trans": [
+      "v. 蒸",
+      "n. 蒸汽"
+    ],
+    "usphone": "stiːm",
+    "ukphone": "stiːm"
+  },
+  {
+    "name": "blanch",
+    "trans": [
+      "v. 焯水"
+    ],
+    "usphone": "blæntʃ",
+    "ukphone": "blɑːntʃ"
+  },
+  {
+    "name": "poach",
+    "trans": [
+      "v. 用微开的水煮（去壳的蛋、鱼等）；偷猎"
+    ],
+    "usphone": "poʊtʃ",
+    "ukphone": "pəʊtʃ"
+  },
+  {
+    "name": "fry",
+    "trans": [
+      "v. 煎，炸"
+    ],
+    "usphone": "fraɪ",
+    "ukphone": "fraɪ"
+  },
+  {
+    "name": "pan-fry",
+    "trans": [
+      "v. 用平底锅煎"
+    ],
+    "usphone": "ˈpænfraɪ",
+    "ukphone": "ˈpænfraɪ"
+  },
+  {
+    "name": "deep-fry",
+    "trans": [
+      "v. 油炸"
+    ],
+    "usphone": "ˌdiːpˈfraɪ",
+    "ukphone": "ˌdiːpˈfraɪ"
+  },
+  {
+    "name": "stir-fry",
+    "trans": [
+      "v. 翻炒",
+      "n. 炒菜"
+    ],
+    "usphone": "ˈstɜːrfraɪ",
+    "ukphone": "ˈstɜːfraɪ"
+  },
+  {
+    "name": "saute",
+    "trans": [
+      "v. 用少量油快炒"
+    ],
+    "usphone": "soʊˈteɪ",
+    "ukphone": "ˈsəʊteɪ"
+  },
+  {
+    "name": "sear",
+    "trans": [
+      "v. 大火快煎（锁住表面）"
+    ],
+    "usphone": "sɪr",
+    "ukphone": "sɪə"
+  },
+  {
+    "name": "scramble",
+    "trans": [
+      "v. 炒（蛋）；争抢，攀爬"
+    ],
+    "usphone": "ˈskræmbl",
+    "ukphone": "ˈskræmbl"
+  },
+  {
+    "name": "braise",
+    "trans": [
+      "v. 焖，红烧"
+    ],
+    "usphone": "breɪz",
+    "ukphone": "breɪz"
+  },
+  {
+    "name": "stew",
+    "trans": [
+      "v. 炖",
+      "n. 炖菜"
+    ],
+    "usphone": "stuː",
+    "ukphone": "stjuː"
+  },
+  {
+    "name": "roast",
+    "trans": [
+      "v. （用烤箱）烤（肉、蔬菜）"
+    ],
+    "usphone": "roʊst",
+    "ukphone": "rəʊst"
+  },
+  {
+    "name": "bake",
+    "trans": [
+      "v. 烘焙，烤（面包、蛋糕）"
+    ],
+    "usphone": "beɪk",
+    "ukphone": "beɪk"
+  },
+  {
+    "name": "grill",
+    "trans": [
+      "v. 用烤架烤",
+      "n. 烤架"
+    ],
+    "usphone": "ɡrɪl",
+    "ukphone": "ɡrɪl"
+  },
+  {
+    "name": "broil",
+    "trans": [
+      "v. 用上火烤（英式 grill）"
+    ],
+    "usphone": "brɔɪl",
+    "ukphone": "brɔɪl"
+  },
+  {
+    "name": "barbecue",
+    "trans": [
+      "n. 户外烧烤",
+      "v. 烧烤"
+    ],
+    "usphone": "ˈbɑːrbɪkjuː",
+    "ukphone": "ˈbɑːbɪkjuː"
+  },
+  {
+    "name": "smoked",
+    "trans": [
+      "adj. 烟熏的"
+    ],
+    "usphone": "smoʊkt",
+    "ukphone": "sməʊkt"
+  },
+  {
+    "name": "reheat",
+    "trans": [
+      "v. 重新加热"
+    ],
+    "usphone": "riːˈhiːt",
+    "ukphone": "ˌriːˈhiːt"
+  },
+  {
+    "name": "low heat",
+    "trans": [
+      "小火"
+    ],
+    "usphone": "ˈloʊ ˈhiːt",
+    "ukphone": "ˈləʊ ˈhiːt"
+  },
+  {
+    "name": "medium heat",
+    "trans": [
+      "中火"
+    ],
+    "usphone": "ˈmiːdiəm ˈhiːt",
+    "ukphone": "ˈmiːdiəm ˈhiːt"
+  },
+  {
+    "name": "high heat",
+    "trans": [
+      "大火"
+    ],
+    "usphone": "ˈhaɪ ˈhiːt",
+    "ukphone": "ˈhaɪ ˈhiːt"
+  },
+  {
+    "name": "overcooked",
+    "trans": [
+      "adj. 煮过头的"
+    ],
+    "usphone": "ˌoʊvərˈkʊkt",
+    "ukphone": "ˌəʊvəˈkʊkt"
+  },
+  {
+    "name": "undercooked",
+    "trans": [
+      "adj. 没煮熟的，夹生的"
+    ],
+    "usphone": "ˌʌndərˈkʊkt",
+    "ukphone": "ˌʌndəˈkʊkt"
+  },
+  {
+    "name": "burnt",
+    "trans": [
+      "adj. 烧焦的，糊了的"
+    ],
+    "usphone": "bɜːrnt",
+    "ukphone": "bɜːnt"
+  },
+  {
+    "name": "seasoning",
+    "trans": [
+      "n. 调味料"
+    ],
+    "usphone": "ˈsiːzənɪŋ",
+    "ukphone": "ˈsiːzənɪŋ"
+  },
+  {
+    "name": "spice",
+    "trans": [
+      "n. 香料，辛香料"
+    ],
+    "usphone": "spaɪs",
+    "ukphone": "spaɪs"
+  },
+  {
+    "name": "soy sauce",
+    "trans": [
+      "酱油"
+    ],
+    "usphone": "ˈsɔɪ ˈsɔːs",
+    "ukphone": "ˈsɔɪ ˈsɔːs"
+  },
+  {
+    "name": "oyster sauce",
+    "trans": [
+      "蚝油"
+    ],
+    "usphone": "ˈɔɪstər ˈsɔːs",
+    "ukphone": "ˈɔɪstə ˈsɔːs"
+  },
+  {
+    "name": "chili sauce",
+    "trans": [
+      "辣椒酱"
+    ],
+    "usphone": "ˈtʃɪli ˈsɔːs",
+    "ukphone": "ˈtʃɪli ˈsɔːs"
+  },
+  {
+    "name": "cooking wine",
+    "trans": [
+      "料酒"
+    ],
+    "usphone": "ˈkʊkɪŋ ˈwaɪn",
+    "ukphone": "ˈkʊkɪŋ ˈwaɪn"
+  },
+  {
+    "name": "vinegar",
+    "trans": [
+      "n. 醋"
+    ],
+    "usphone": "ˈvɪnɪɡər",
+    "ukphone": "ˈvɪnɪɡə"
+  },
+  {
+    "name": "sesame oil",
+    "trans": [
+      "香油，芝麻油"
+    ],
+    "usphone": "ˈsesəmi ˈɔɪl",
+    "ukphone": "ˈsesəmi ˈɔɪl"
+  },
+  {
+    "name": "olive oil",
+    "trans": [
+      "橄榄油"
+    ],
+    "usphone": "ˈɑːlɪv ˈɔɪl",
+    "ukphone": "ˈɒlɪv ˈɔɪl"
+  },
+  {
+    "name": "vegetable oil",
+    "trans": [
+      "植物油"
+    ],
+    "usphone": "ˈvedʒtəbl ˈɔɪl",
+    "ukphone": "ˈvedʒtəbl ˈɔɪl"
+  },
+  {
+    "name": "black pepper",
+    "trans": [
+      "黑胡椒"
+    ],
+    "usphone": "ˈblæk ˈpepər",
+    "ukphone": "ˈblæk ˈpepə"
+  },
+  {
+    "name": "Sichuan pepper",
+    "trans": [
+      "花椒"
+    ],
+    "usphone": "ˌsɪtʃˈwɑːn ˈpepər",
+    "ukphone": "ˌsɪtʃˈwɑːn ˈpepə"
+  },
+  {
+    "name": "star anise",
+    "trans": [
+      "八角，大料"
+    ],
+    "usphone": "ˈstɑːr ˈænɪs",
+    "ukphone": "ˈstɑː ˈænɪs"
+  },
+  {
+    "name": "cinnamon",
+    "trans": [
+      "n. 肉桂，桂皮"
+    ],
+    "usphone": "ˈsɪnəmən",
+    "ukphone": "ˈsɪnəmən"
+  },
+  {
+    "name": "cumin",
+    "trans": [
+      "n. 孜然"
+    ],
+    "usphone": "ˈkʌmɪn",
+    "ukphone": "ˈkʌmɪn"
+  },
+  {
+    "name": "clove",
+    "trans": [
+      "n. （蒜的）一瓣；丁香"
+    ],
+    "usphone": "kloʊv",
+    "ukphone": "kləʊv"
+  },
+  {
+    "name": "MSG",
+    "trans": [
+      "abbr. 味精"
+    ],
+    "usphone": "ˌemesˈdʒiː",
+    "ukphone": "ˌemesˈdʒiː"
+  },
+  {
+    "name": "brown sugar",
+    "trans": [
+      "红糖"
+    ],
+    "usphone": "ˈbraʊn ˈʃʊɡər",
+    "ukphone": "ˈbraʊn ˈʃʊɡə"
+  },
+  {
+    "name": "syrup",
+    "trans": [
+      "n. 糖浆"
+    ],
+    "usphone": "ˈsɪrəp",
+    "ukphone": "ˈsɪrəp"
+  },
+  {
+    "name": "flour",
+    "trans": [
+      "n. 面粉"
+    ],
+    "usphone": "ˈflaʊər",
+    "ukphone": "ˈflaʊə"
+  },
+  {
+    "name": "starch",
+    "trans": [
+      "n. 淀粉"
+    ],
+    "usphone": "stɑːrtʃ",
+    "ukphone": "stɑːtʃ"
+  },
+  {
+    "name": "cornstarch",
+    "trans": [
+      "n. 玉米淀粉（英式 cornflour）"
+    ],
+    "usphone": "ˈkɔːrnstɑːrtʃ",
+    "ukphone": "ˈkɔːnstɑːtʃ"
+  },
+  {
+    "name": "yeast",
+    "trans": [
+      "n. 酵母"
+    ],
+    "usphone": "jiːst",
+    "ukphone": "jiːst"
+  },
+  {
+    "name": "baking soda",
+    "trans": [
+      "小苏打"
+    ],
+    "usphone": "ˈbeɪkɪŋ ˈsoʊdə",
+    "ukphone": "ˈbeɪkɪŋ ˈsəʊdə"
+  },
+  {
+    "name": "baking powder",
+    "trans": [
+      "泡打粉"
+    ],
+    "usphone": "ˈbeɪkɪŋ ˈpaʊdər",
+    "ukphone": "ˈbeɪkɪŋ ˈpaʊdə"
+  },
+  {
+    "name": "broth",
+    "trans": [
+      "n. 清汤，高汤"
+    ],
+    "usphone": "brɔːθ",
+    "ukphone": "brɒθ"
+  },
+  {
+    "name": "ketchup",
+    "trans": [
+      "n. 番茄酱"
+    ],
+    "usphone": "ˈketʃəp",
+    "ukphone": "ˈketʃəp"
+  },
+  {
+    "name": "mustard",
+    "trans": [
+      "n. 芥末酱，芥末"
+    ],
+    "usphone": "ˈmʌstərd",
+    "ukphone": "ˈmʌstəd"
+  },
+  {
+    "name": "mayonnaise",
+    "trans": [
+      "n. 蛋黄酱"
+    ],
+    "usphone": "ˈmeɪəneɪz",
+    "ukphone": "ˌmeɪəˈneɪz"
+  },
+  {
+    "name": "dressing",
+    "trans": [
+      "n. 沙拉酱汁；（包扎伤口的）敷料"
+    ],
+    "usphone": "ˈdresɪŋ",
+    "ukphone": "ˈdresɪŋ"
+  },
+  {
+    "name": "scallion",
+    "trans": [
+      "n. 葱，小葱（英式 spring onion）"
+    ],
+    "usphone": "ˈskæliən",
+    "ukphone": "ˈskæliən"
+  },
+  {
+    "name": "ginger",
+    "trans": [
+      "n. 姜"
+    ],
+    "usphone": "ˈdʒɪndʒər",
+    "ukphone": "ˈdʒɪndʒə"
+  },
+  {
+    "name": "garlic",
+    "trans": [
+      "n. 大蒜"
+    ],
+    "usphone": "ˈɡɑːrlɪk",
+    "ukphone": "ˈɡɑːlɪk"
+  },
+  {
+    "name": "cilantro",
+    "trans": [
+      "n. 香菜（英式 coriander）"
+    ],
+    "usphone": "sɪˈlæntroʊ",
+    "ukphone": "sɪˈlæntrəʊ"
+  },
+  {
+    "name": "garlic chives",
+    "trans": [
+      "韭菜"
+    ],
+    "usphone": "ˈɡɑːrlɪk ˈtʃaɪvz",
+    "ukphone": "ˈɡɑːlɪk ˈtʃaɪvz"
+  },
+  {
+    "name": "leek",
+    "trans": [
+      "n. 韭葱，大葱"
+    ],
+    "usphone": "liːk",
+    "ukphone": "liːk"
+  },
+  {
+    "name": "celery",
+    "trans": [
+      "n. 芹菜"
+    ],
+    "usphone": "ˈseləri",
+    "ukphone": "ˈseləri"
+  },
+  {
+    "name": "spinach",
+    "trans": [
+      "n. 菠菜"
+    ],
+    "usphone": "ˈspɪnɪtʃ",
+    "ukphone": "ˈspɪnɪtʃ"
+  },
+  {
+    "name": "lettuce",
+    "trans": [
+      "n. 生菜"
+    ],
+    "usphone": "ˈletɪs",
+    "ukphone": "ˈletɪs"
+  },
+  {
+    "name": "cabbage",
+    "trans": [
+      "n. 卷心菜，圆白菜"
+    ],
+    "usphone": "ˈkæbɪdʒ",
+    "ukphone": "ˈkæbɪdʒ"
+  },
+  {
+    "name": "napa cabbage",
+    "trans": [
+      "大白菜"
+    ],
+    "usphone": "ˈnæpə ˈkæbɪdʒ",
+    "ukphone": "ˈnæpə ˈkæbɪdʒ"
+  },
+  {
+    "name": "bok choy",
+    "trans": [
+      "小白菜，上海青"
+    ],
+    "usphone": "ˈbɑːk ˈtʃɔɪ",
+    "ukphone": "ˈbɒk ˈtʃɔɪ"
+  },
+  {
+    "name": "broccoli",
+    "trans": [
+      "n. 西兰花"
+    ],
+    "usphone": "ˈbrɑːkəli",
+    "ukphone": "ˈbrɒkəli"
+  },
+  {
+    "name": "cauliflower",
+    "trans": [
+      "n. 花菜，菜花"
+    ],
+    "usphone": "ˈkɔːliflaʊər",
+    "ukphone": "ˈkɒliflaʊə"
+  },
+  {
+    "name": "asparagus",
+    "trans": [
+      "n. 芦笋"
+    ],
+    "usphone": "əˈspærəɡəs",
+    "ukphone": "əˈspærəɡəs"
+  },
+  {
+    "name": "eggplant",
+    "trans": [
+      "n. 茄子（英式 aubergine）"
+    ],
+    "usphone": "ˈeɡplænt",
+    "ukphone": "ˈeɡplɑːnt"
+  },
+  {
+    "name": "zucchini",
+    "trans": [
+      "n. 西葫芦（英式 courgette）"
+    ],
+    "usphone": "zuˈkiːni",
+    "ukphone": "zuˈkiːni"
+  },
+  {
+    "name": "bell pepper",
+    "trans": [
+      "甜椒，灯笼椒"
+    ],
+    "usphone": "ˈbel ˈpepər",
+    "ukphone": "ˈbel ˈpepə"
+  },
+  {
+    "name": "winter melon",
+    "trans": [
+      "冬瓜"
+    ],
+    "usphone": "ˈwɪntər ˈmelən",
+    "ukphone": "ˈwɪntə ˈmelən"
+  },
+  {
+    "name": "bitter melon",
+    "trans": [
+      "苦瓜"
+    ],
+    "usphone": "ˈbɪtər ˈmelən",
+    "ukphone": "ˈbɪtə ˈmelən"
+  },
+  {
+    "name": "radish",
+    "trans": [
+      "n. 小萝卜，樱桃萝卜"
+    ],
+    "usphone": "ˈrædɪʃ",
+    "ukphone": "ˈrædɪʃ"
+  },
+  {
+    "name": "daikon",
+    "trans": [
+      "n. 白萝卜"
+    ],
+    "usphone": "ˈdaɪkɑːn",
+    "ukphone": "ˈdaɪkɒn"
+  },
+  {
+    "name": "lotus root",
+    "trans": [
+      "莲藕"
+    ],
+    "usphone": "ˈloʊtəs ˈruːt",
+    "ukphone": "ˈləʊtəs ˈruːt"
+  },
+  {
+    "name": "bamboo shoot",
+    "trans": [
+      "竹笋"
+    ],
+    "usphone": "ˌbæmˈbuː ˈʃuːt",
+    "ukphone": "ˌbæmˈbuː ˈʃuːt"
+  },
+  {
+    "name": "taro",
+    "trans": [
+      "n. 芋头"
+    ],
+    "usphone": "ˈtæroʊ",
+    "ukphone": "ˈtærəʊ"
+  },
+  {
+    "name": "yam",
+    "trans": [
+      "n. 山药；（美国也指）红薯"
+    ],
+    "usphone": "jæm",
+    "ukphone": "jæm"
+  },
+  {
+    "name": "sweet potato",
+    "trans": [
+      "红薯"
+    ],
+    "usphone": "ˈswiːt pəˈteɪtoʊ",
+    "ukphone": "ˈswiːt pəˈteɪtəʊ"
+  },
+  {
+    "name": "bean sprouts",
+    "trans": [
+      "豆芽"
+    ],
+    "usphone": "ˈbiːn ˈspraʊts",
+    "ukphone": "ˈbiːn ˈspraʊts"
+  },
+  {
+    "name": "edamame",
+    "trans": [
+      "n. 毛豆"
+    ],
+    "usphone": "ˌedəˈmɑːmeɪ",
+    "ukphone": "ˌedəˈmɑːmeɪ"
+  },
+  {
+    "name": "tofu",
+    "trans": [
+      "n. 豆腐"
+    ],
+    "usphone": "ˈtoʊfuː",
+    "ukphone": "ˈtəʊfuː"
+  },
+  {
+    "name": "shiitake",
+    "trans": [
+      "n. 香菇"
+    ],
+    "usphone": "ʃɪˈtɑːki",
+    "ukphone": "ʃɪˈtɑːki"
+  },
+  {
+    "name": "wood ear",
+    "trans": [
+      "木耳"
+    ],
+    "usphone": "ˈwʊd ˈɪr",
+    "ukphone": "ˈwʊd ˈɪə"
+  },
+  {
+    "name": "seaweed",
+    "trans": [
+      "n. 海苔，海带，海藻"
+    ],
+    "usphone": "ˈsiːwiːd",
+    "ukphone": "ˈsiːwiːd"
+  },
+  {
+    "name": "ground beef",
+    "trans": [
+      "牛肉馅，牛肉末（英式 minced beef）"
+    ],
+    "usphone": "ˈɡraʊnd ˈbiːf",
+    "ukphone": "ˈɡraʊnd ˈbiːf"
+  },
+  {
+    "name": "pork belly",
+    "trans": [
+      "五花肉"
+    ],
+    "usphone": "ˈpɔːrk ˈbeli",
+    "ukphone": "ˈpɔːk ˈbeli"
+  },
+  {
+    "name": "spare ribs",
+    "trans": [
+      "排骨，肋排"
+    ],
+    "usphone": "ˈsper ˈrɪbz",
+    "ukphone": "ˈspeə ˈrɪbz"
+  },
+  {
+    "name": "tenderloin",
+    "trans": [
+      "n. 里脊肉"
+    ],
+    "usphone": "ˈtendərlɔɪn",
+    "ukphone": "ˈtendəlɔɪn"
+  },
+  {
+    "name": "lamb",
+    "trans": [
+      "n. 羊肉，羔羊肉"
+    ],
+    "usphone": "læm",
+    "ukphone": "læm"
+  },
+  {
+    "name": "drumstick",
+    "trans": [
+      "n. （鸡、鸭等的）小腿，琵琶腿；鼓槌"
+    ],
+    "usphone": "ˈdrʌmstɪk",
+    "ukphone": "ˈdrʌmstɪk"
+  },
+  {
+    "name": "chicken breast",
+    "trans": [
+      "鸡胸肉"
+    ],
+    "usphone": "ˈtʃɪkɪn ˈbrest",
+    "ukphone": "ˈtʃɪkɪn ˈbrest"
+  },
+  {
+    "name": "chicken wing",
+    "trans": [
+      "鸡翅"
+    ],
+    "usphone": "ˈtʃɪkɪn ˈwɪŋ",
+    "ukphone": "ˈtʃɪkɪn ˈwɪŋ"
+  },
+  {
+    "name": "bacon",
+    "trans": [
+      "n. 培根"
+    ],
+    "usphone": "ˈbeɪkən",
+    "ukphone": "ˈbeɪkən"
+  },
+  {
+    "name": "sausage",
+    "trans": [
+      "n. 香肠"
+    ],
+    "usphone": "ˈsɔːsɪdʒ",
+    "ukphone": "ˈsɒsɪdʒ"
+  },
+  {
+    "name": "egg white",
+    "trans": [
+      "蛋清，蛋白"
+    ],
+    "usphone": "ˈeɡ ˈwaɪt",
+    "ukphone": "ˈeɡ ˈwaɪt"
+  },
+  {
+    "name": "egg yolk",
+    "trans": [
+      "蛋黄"
+    ],
+    "usphone": "ˈeɡ ˈjoʊk",
+    "ukphone": "ˈeɡ ˈjəʊk"
+  },
+  {
+    "name": "shrimp",
+    "trans": [
+      "n. 虾，小虾"
+    ],
+    "usphone": "ʃrɪmp",
+    "ukphone": "ʃrɪmp"
+  },
+  {
+    "name": "clam",
+    "trans": [
+      "n. 蛤蜊"
+    ],
+    "usphone": "klæm",
+    "ukphone": "klæm"
+  },
+  {
+    "name": "scallop",
+    "trans": [
+      "n. 扇贝，带子"
+    ],
+    "usphone": "ˈskæləp",
+    "ukphone": "ˈskɒləp"
+  },
+  {
+    "name": "oyster",
+    "trans": [
+      "n. 生蚝，牡蛎"
+    ],
+    "usphone": "ˈɔɪstər",
+    "ukphone": "ˈɔɪstə"
+  },
+  {
+    "name": "squid",
+    "trans": [
+      "n. 鱿鱼"
+    ],
+    "usphone": "skwɪd",
+    "ukphone": "skwɪd"
+  },
+  {
+    "name": "salmon",
+    "trans": [
+      "n. 三文鱼，鲑鱼"
+    ],
+    "usphone": "ˈsæmən",
+    "ukphone": "ˈsæmən"
+  },
+  {
+    "name": "cod",
+    "trans": [
+      "n. 鳕鱼"
+    ],
+    "usphone": "kɑːd",
+    "ukphone": "kɒd"
+  },
+  {
+    "name": "sea bass",
+    "trans": [
+      "海鲈鱼"
+    ],
+    "usphone": "ˈsiː ˈbæs",
+    "ukphone": "ˈsiː ˈbæs"
+  },
+  {
+    "name": "fillet",
+    "trans": [
+      "n. （去骨的）鱼片，肉片"
+    ],
+    "usphone": "fɪˈleɪ",
+    "ukphone": "ˈfɪlɪt"
+  },
+  {
+    "name": "dough",
+    "trans": [
+      "n. 面团"
+    ],
+    "usphone": "doʊ",
+    "ukphone": "dəʊ"
+  },
+  {
+    "name": "batter",
+    "trans": [
+      "n. 面糊",
+      "v. 连续猛击"
+    ],
+    "usphone": "ˈbætər",
+    "ukphone": "ˈbætə"
+  },
+  {
+    "name": "steamed bun",
+    "trans": [
+      "馒头，包子"
+    ],
+    "usphone": "ˈstiːmd ˈbʌn",
+    "ukphone": "ˈstiːmd ˈbʌn"
+  },
+  {
+    "name": "congee",
+    "trans": [
+      "n. 粥，稀饭"
+    ],
+    "usphone": "ˈkɑːndʒiː",
+    "ukphone": "ˈkɒndʒiː"
+  },
+  {
+    "name": "oatmeal",
+    "trans": [
+      "n. 燕麦粥，燕麦片"
+    ],
+    "usphone": "ˈoʊtmiːl",
+    "ukphone": "ˈəʊtmiːl"
+  },
+  {
+    "name": "cereal",
+    "trans": [
+      "n. （早餐）麦片；谷物"
+    ],
+    "usphone": "ˈsɪriəl",
+    "ukphone": "ˈsɪəriəl"
+  },
+  {
+    "name": "glutinous rice",
+    "trans": [
+      "糯米"
+    ],
+    "usphone": "ˈɡluːtənəs ˈraɪs",
+    "ukphone": "ˈɡluːtənəs ˈraɪs"
+  },
+  {
+    "name": "brown rice",
+    "trans": [
+      "糙米"
+    ],
+    "usphone": "ˈbraʊn ˈraɪs",
+    "ukphone": "ˈbraʊn ˈraɪs"
+  },
+  {
+    "name": "leftovers",
+    "trans": [
+      "n. 剩菜，剩饭"
+    ],
+    "usphone": "ˈleftoʊvərz",
+    "ukphone": "ˈleftəʊvəz"
+  },
+  {
+    "name": "takeout",
+    "trans": [
+      "n. 外卖（英式 takeaway）"
+    ],
+    "usphone": "ˈteɪkaʊt",
+    "ukphone": "ˈteɪkaʊt"
+  },
+  {
+    "name": "couch",
+    "trans": [
+      "n. 长沙发"
+    ],
+    "usphone": "kaʊtʃ",
+    "ukphone": "kaʊtʃ"
+  },
+  {
+    "name": "armchair",
+    "trans": [
+      "n. 扶手椅，单人沙发"
+    ],
+    "usphone": "ˈɑːrmtʃer",
+    "ukphone": "ˈɑːmtʃeə"
+  },
+  {
+    "name": "recliner",
+    "trans": [
+      "n. （靠背可调的）躺椅"
+    ],
+    "usphone": "rɪˈklaɪnər",
+    "ukphone": "rɪˈklaɪnə"
+  },
+  {
+    "name": "coffee table",
+    "trans": [
+      "茶几"
+    ],
+    "usphone": "ˈkɔːfi ˈteɪbl",
+    "ukphone": "ˈkɒfi ˈteɪbl"
+  },
+  {
+    "name": "TV stand",
+    "trans": [
+      "电视柜"
+    ],
+    "usphone": "ˌtiːˈviː ˈstænd",
+    "ukphone": "ˌtiːˈviː ˈstænd"
+  },
+  {
+    "name": "stool",
+    "trans": [
+      "n. 凳子"
+    ],
+    "usphone": "stuːl",
+    "ukphone": "stuːl"
+  },
+  {
+    "name": "bookshelf",
+    "trans": [
+      "n. 书架"
+    ],
+    "usphone": "ˈbʊkʃelf",
+    "ukphone": "ˈbʊkʃelf"
+  },
+  {
+    "name": "rug",
+    "trans": [
+      "n. 小地毯"
+    ],
+    "usphone": "rʌɡ",
+    "ukphone": "rʌɡ"
+  },
+  {
+    "name": "carpet",
+    "trans": [
+      "n. 地毯"
+    ],
+    "usphone": "ˈkɑːrpɪt",
+    "ukphone": "ˈkɑːpɪt"
+  },
+  {
+    "name": "cushion",
+    "trans": [
+      "n. 靠垫，坐垫"
+    ],
+    "usphone": "ˈkʊʃn",
+    "ukphone": "ˈkʊʃn"
+  },
+  {
+    "name": "throw pillow",
+    "trans": [
+      "抱枕"
+    ],
+    "usphone": "ˈθroʊ ˈpɪloʊ",
+    "ukphone": "ˈθrəʊ ˈpɪləʊ"
+  },
+  {
+    "name": "curtain",
+    "trans": [
+      "n. 窗帘"
+    ],
+    "usphone": "ˈkɜːrtn",
+    "ukphone": "ˈkɜːtən"
+  },
+  {
+    "name": "blinds",
+    "trans": [
+      "n. 百叶窗"
+    ],
+    "usphone": "blaɪndz",
+    "ukphone": "blaɪndz"
+  },
+  {
+    "name": "lampshade",
+    "trans": [
+      "n. 灯罩"
+    ],
+    "usphone": "ˈlæmpʃeɪd",
+    "ukphone": "ˈlæmpʃeɪd"
+  },
+  {
+    "name": "floor lamp",
+    "trans": [
+      "落地灯"
+    ],
+    "usphone": "ˈflɔːr ˈlæmp",
+    "ukphone": "ˈflɔː ˈlæmp"
+  },
+  {
+    "name": "chandelier",
+    "trans": [
+      "n. 枝形吊灯"
+    ],
+    "usphone": "ˌʃændəˈlɪr",
+    "ukphone": "ˌʃændəˈlɪə"
+  },
+  {
+    "name": "picture frame",
+    "trans": [
+      "相框，画框"
+    ],
+    "usphone": "ˈpɪktʃər ˈfreɪm",
+    "ukphone": "ˈpɪktʃə ˈfreɪm"
+  },
+  {
+    "name": "vase",
+    "trans": [
+      "n. 花瓶"
+    ],
+    "usphone": "veɪs",
+    "ukphone": "vɑːz"
+  },
+  {
+    "name": "bunk bed",
+    "trans": [
+      "上下铺，双层床"
+    ],
+    "usphone": "ˈbʌŋk ˈbed",
+    "ukphone": "ˈbʌŋk ˈbed"
+  },
+  {
+    "name": "sofa bed",
+    "trans": [
+      "沙发床"
+    ],
+    "usphone": "ˈsoʊfə ˈbed",
+    "ukphone": "ˈsəʊfə ˈbed"
+  },
+  {
+    "name": "nightstand",
+    "trans": [
+      "n. 床头柜（英式 bedside table）"
+    ],
+    "usphone": "ˈnaɪtstænd",
+    "ukphone": "ˈnaɪtstænd"
+  },
+  {
+    "name": "headboard",
+    "trans": [
+      "n. 床头板"
+    ],
+    "usphone": "ˈhedbɔːrd",
+    "ukphone": "ˈhedbɔːd"
+  },
+  {
+    "name": "dresser",
+    "trans": [
+      "n. 五斗柜，抽屉柜"
+    ],
+    "usphone": "ˈdresər",
+    "ukphone": "ˈdresə"
+  },
+  {
+    "name": "drawer",
+    "trans": [
+      "n. 抽屉"
+    ],
+    "usphone": "drɔːr",
+    "ukphone": "drɔː"
+  },
+  {
+    "name": "wardrobe",
+    "trans": [
+      "n. 衣柜；（一个人的）全部衣服"
+    ],
+    "usphone": "ˈwɔːrdroʊb",
+    "ukphone": "ˈwɔːdrəʊb"
+  },
+  {
+    "name": "closet",
+    "trans": [
+      "n. 衣橱，壁橱（英式多用 wardrobe）"
+    ],
+    "usphone": "ˈklɑːzɪt",
+    "ukphone": "ˈklɒzɪt"
+  },
+  {
+    "name": "shoe rack",
+    "trans": [
+      "鞋架"
+    ],
+    "usphone": "ˈʃuː ˈræk",
+    "ukphone": "ˈʃuː ˈræk"
+  },
+  {
+    "name": "coat rack",
+    "trans": [
+      "衣帽架"
+    ],
+    "usphone": "ˈkoʊt ˈræk",
+    "ukphone": "ˈkəʊt ˈræk"
+  },
+  {
+    "name": "folding chair",
+    "trans": [
+      "折叠椅"
+    ],
+    "usphone": "ˈfoʊldɪŋ ˈtʃer",
+    "ukphone": "ˈfəʊldɪŋ ˈtʃeə"
+  },
+  {
+    "name": "air purifier",
+    "trans": [
+      "空气净化器"
+    ],
+    "usphone": "ˈer ˈpjʊrɪfaɪər",
+    "ukphone": "ˈeə ˈpjʊərɪfaɪə"
+  },
+  {
+    "name": "humidifier",
+    "trans": [
+      "n. 加湿器"
+    ],
+    "usphone": "hjuːˈmɪdɪfaɪər",
+    "ukphone": "hjuːˈmɪdɪfaɪə"
+  },
+  {
+    "name": "dehumidifier",
+    "trans": [
+      "n. 除湿机"
+    ],
+    "usphone": "ˌdiːhjuːˈmɪdɪfaɪər",
+    "ukphone": "ˌdiːhjuːˈmɪdɪfaɪə"
+  },
+  {
+    "name": "space heater",
+    "trans": [
+      "（可移动的）取暖器"
+    ],
+    "usphone": "ˈspeɪs ˈhiːtər",
+    "ukphone": "ˈspeɪs ˈhiːtə"
+  },
+  {
+    "name": "radiator",
+    "trans": [
+      "n. 暖气片；（汽车的）散热器"
+    ],
+    "usphone": "ˈreɪdieɪtər",
+    "ukphone": "ˈreɪdieɪtə"
+  },
+  {
+    "name": "underfloor heating",
+    "trans": [
+      "地暖"
+    ],
+    "usphone": "ˌʌndərˈflɔːr ˈhiːtɪŋ",
+    "ukphone": "ˌʌndəˈflɔː ˈhiːtɪŋ"
+  },
+  {
+    "name": "bedding",
+    "trans": [
+      "n. 床上用品"
+    ],
+    "usphone": "ˈbedɪŋ",
+    "ukphone": "ˈbedɪŋ"
+  },
+  {
+    "name": "bed frame",
+    "trans": [
+      "床架"
+    ],
+    "usphone": "ˈbed ˈfreɪm",
+    "ukphone": "ˈbed ˈfreɪm"
+  },
+  {
+    "name": "mattress",
+    "trans": [
+      "n. 床垫"
+    ],
+    "usphone": "ˈmætrəs",
+    "ukphone": "ˈmætrəs"
+  },
+  {
+    "name": "mattress pad",
+    "trans": [
+      "床褥，薄床垫"
+    ],
+    "usphone": "ˈmætrəs ˈpæd",
+    "ukphone": "ˈmætrəs ˈpæd"
+  },
+  {
+    "name": "bed sheet",
+    "trans": [
+      "床单"
+    ],
+    "usphone": "ˈbed ˈʃiːt",
+    "ukphone": "ˈbed ˈʃiːt"
+  },
+  {
+    "name": "fitted sheet",
+    "trans": [
+      "床笠"
+    ],
+    "usphone": "ˈfɪtɪd ˈʃiːt",
+    "ukphone": "ˈfɪtɪd ˈʃiːt"
+  },
+  {
+    "name": "pillowcase",
+    "trans": [
+      "n. 枕套"
+    ],
+    "usphone": "ˈpɪloʊkeɪs",
+    "ukphone": "ˈpɪləʊkeɪs"
+  },
+  {
+    "name": "comforter",
+    "trans": [
+      "n. 厚被子（英式 duvet）"
+    ],
+    "usphone": "ˈkʌmfərtər",
+    "ukphone": "ˈkʌmfətə"
+  },
+  {
+    "name": "duvet",
+    "trans": [
+      "n. （可套被套的）羽绒被，被子"
+    ],
+    "usphone": "ˈduːveɪ",
+    "ukphone": "ˈduːveɪ"
+  },
+  {
+    "name": "duvet cover",
+    "trans": [
+      "被套"
+    ],
+    "usphone": "ˈduːveɪ ˈkʌvər",
+    "ukphone": "ˈduːveɪ ˈkʌvə"
+  },
+  {
+    "name": "quilt",
+    "trans": [
+      "n. 被子，绗缝被"
+    ],
+    "usphone": "kwɪlt",
+    "ukphone": "kwɪlt"
+  },
+  {
+    "name": "electric blanket",
+    "trans": [
+      "电热毯"
+    ],
+    "usphone": "ɪˈlektrɪk ˈblæŋkɪt",
+    "ukphone": "ɪˈlektrɪk ˈblæŋkɪt"
+  },
+  {
+    "name": "bedspread",
+    "trans": [
+      "n. 床罩"
+    ],
+    "usphone": "ˈbedspred",
+    "ukphone": "ˈbedspred"
+  },
+  {
+    "name": "mosquito net",
+    "trans": [
+      "蚊帐"
+    ],
+    "usphone": "məˈskiːtoʊ ˈnet",
+    "ukphone": "məˈskiːtəʊ ˈnet"
+  },
+  {
+    "name": "sleep mask",
+    "trans": [
+      "眼罩"
+    ],
+    "usphone": "ˈsliːp ˈmæsk",
+    "ukphone": "ˈsliːp ˈmɑːsk"
+  },
+  {
+    "name": "earplug",
+    "trans": [
+      "n. 耳塞"
+    ],
+    "usphone": "ˈɪrplʌɡ",
+    "ukphone": "ˈɪəplʌɡ"
+  },
+  {
+    "name": "bathtub",
+    "trans": [
+      "n. 浴缸（英式 bath）"
+    ],
+    "usphone": "ˈbæθtʌb",
+    "ukphone": "ˈbɑːθtʌb"
+  },
+  {
+    "name": "shower head",
+    "trans": [
+      "花洒，淋浴喷头"
+    ],
+    "usphone": "ˈʃaʊər ˈhed",
+    "ukphone": "ˈʃaʊə ˈhed"
+  },
+  {
+    "name": "shower curtain",
+    "trans": [
+      "浴帘"
+    ],
+    "usphone": "ˈʃaʊər ˈkɜːrtn",
+    "ukphone": "ˈʃaʊə ˈkɜːtən"
+  },
+  {
+    "name": "bath mat",
+    "trans": [
+      "浴室地垫"
+    ],
+    "usphone": "ˈbæθ ˈmæt",
+    "ukphone": "ˈbɑːθ ˈmæt"
+  },
+  {
+    "name": "bath towel",
+    "trans": [
+      "浴巾"
+    ],
+    "usphone": "ˈbæθ ˈtaʊəl",
+    "ukphone": "ˈbɑːθ ˈtaʊəl"
+  },
+  {
+    "name": "towel rack",
+    "trans": [
+      "毛巾架"
+    ],
+    "usphone": "ˈtaʊəl ˈræk",
+    "ukphone": "ˈtaʊəl ˈræk"
+  },
+  {
+    "name": "bathrobe",
+    "trans": [
+      "n. 浴袍"
+    ],
+    "usphone": "ˈbæθroʊb",
+    "ukphone": "ˈbɑːθrəʊb"
+  },
+  {
+    "name": "toilet seat",
+    "trans": [
+      "马桶圈"
+    ],
+    "usphone": "ˈtɔɪlət ˈsiːt",
+    "ukphone": "ˈtɔɪlət ˈsiːt"
+  },
+  {
+    "name": "toilet paper",
+    "trans": [
+      "卫生纸"
+    ],
+    "usphone": "ˈtɔɪlət ˈpeɪpər",
+    "ukphone": "ˈtɔɪlət ˈpeɪpə"
+  },
+  {
+    "name": "toilet brush",
+    "trans": [
+      "马桶刷"
+    ],
+    "usphone": "ˈtɔɪlət ˈbrʌʃ",
+    "ukphone": "ˈtɔɪlət ˈbrʌʃ"
+  },
+  {
+    "name": "plunger",
+    "trans": [
+      "n. 马桶搋子"
+    ],
+    "usphone": "ˈplʌndʒər",
+    "ukphone": "ˈplʌndʒə"
+  },
+  {
+    "name": "medicine cabinet",
+    "trans": [
+      "（浴室里的）小药柜，镜柜"
+    ],
+    "usphone": "ˈmedɪsn ˈkæbɪnət",
+    "ukphone": "ˈmedsn ˈkæbɪnət"
+  },
+  {
+    "name": "hand soap",
+    "trans": [
+      "洗手液"
+    ],
+    "usphone": "ˈhænd ˈsoʊp",
+    "ukphone": "ˈhænd ˈsəʊp"
+  },
+  {
+    "name": "body wash",
+    "trans": [
+      "沐浴露"
+    ],
+    "usphone": "ˈbɑːdi ˈwɔːʃ",
+    "ukphone": "ˈbɒdi ˈwɒʃ"
+  },
+  {
+    "name": "shampoo",
+    "trans": [
+      "n. 洗发水"
+    ],
+    "usphone": "ʃæmˈpuː",
+    "ukphone": "ʃæmˈpuː"
+  },
+  {
+    "name": "conditioner",
+    "trans": [
+      "n. 护发素"
+    ],
+    "usphone": "kənˈdɪʃənər",
+    "ukphone": "kənˈdɪʃənə"
+  },
+  {
+    "name": "toothpaste",
+    "trans": [
+      "n. 牙膏"
+    ],
+    "usphone": "ˈtuːθpeɪst",
+    "ukphone": "ˈtuːθpeɪst"
+  },
+  {
+    "name": "electric toothbrush",
+    "trans": [
+      "电动牙刷"
+    ],
+    "usphone": "ɪˈlektrɪk ˈtuːθbrʌʃ",
+    "ukphone": "ɪˈlektrɪk ˈtuːθbrʌʃ"
+  },
+  {
+    "name": "dental floss",
+    "trans": [
+      "牙线"
+    ],
+    "usphone": "ˈdentl ˈflɔːs",
+    "ukphone": "ˈdentl ˈflɒs"
+  },
+  {
+    "name": "mouthwash",
+    "trans": [
+      "n. 漱口水"
+    ],
+    "usphone": "ˈmaʊθwɔːʃ",
+    "ukphone": "ˈmaʊθwɒʃ"
+  },
+  {
+    "name": "facial cleanser",
+    "trans": [
+      "洗面奶"
+    ],
+    "usphone": "ˈfeɪʃl ˈklenzər",
+    "ukphone": "ˈfeɪʃl ˈklenzə"
+  },
+  {
+    "name": "moisturizer",
+    "trans": [
+      "n. 保湿霜，润肤霜"
+    ],
+    "usphone": "ˈmɔɪstʃəraɪzər",
+    "ukphone": "ˈmɔɪstʃəraɪzə"
+  },
+  {
+    "name": "sunscreen",
+    "trans": [
+      "n. 防晒霜"
+    ],
+    "usphone": "ˈsʌnskriːn",
+    "ukphone": "ˈsʌnskriːn"
+  },
+  {
+    "name": "razor",
+    "trans": [
+      "n. 剃须刀，刮毛刀"
+    ],
+    "usphone": "ˈreɪzər",
+    "ukphone": "ˈreɪzə"
+  },
+  {
+    "name": "shaving cream",
+    "trans": [
+      "剃须膏"
+    ],
+    "usphone": "ˈʃeɪvɪŋ ˈkriːm",
+    "ukphone": "ˈʃeɪvɪŋ ˈkriːm"
+  },
+  {
+    "name": "hair dryer",
+    "trans": [
+      "吹风机"
+    ],
+    "usphone": "ˈher ˈdraɪər",
+    "ukphone": "ˈheə ˈdraɪə"
+  },
+  {
+    "name": "comb",
+    "trans": [
+      "n. 梳子",
+      "v. 梳头"
+    ],
+    "usphone": "koʊm",
+    "ukphone": "kəʊm"
+  },
+  {
+    "name": "cotton swab",
+    "trans": [
+      "棉签（英式 cotton bud）"
+    ],
+    "usphone": "ˈkɑːtn ˈswɑːb",
+    "ukphone": "ˈkɒtn ˈswɒb"
+  },
+  {
+    "name": "nail clippers",
+    "trans": [
+      "指甲刀"
+    ],
+    "usphone": "ˈneɪl ˈklɪpərz",
+    "ukphone": "ˈneɪl ˈklɪpəz"
+  },
+  {
+    "name": "tweezers",
+    "trans": [
+      "n. 镊子"
+    ],
+    "usphone": "ˈtwiːzərz",
+    "ukphone": "ˈtwiːzəz"
+  },
+  {
+    "name": "tissue",
+    "trans": [
+      "n. 纸巾，面巾纸"
+    ],
+    "usphone": "ˈtɪʃuː",
+    "ukphone": "ˈtɪʃuː"
+  },
+  {
+    "name": "household chores",
+    "trans": [
+      "家务活"
+    ],
+    "usphone": "ˈhaʊshoʊld ˈtʃɔːrz",
+    "ukphone": "ˈhaʊshəʊld ˈtʃɔːz"
+  },
+  {
+    "name": "vacuum cleaner",
+    "trans": [
+      "吸尘器"
+    ],
+    "usphone": "ˈvækjuːm ˈkliːnər",
+    "ukphone": "ˈvækjuːm ˈkliːnə"
+  },
+  {
+    "name": "robot vacuum",
+    "trans": [
+      "扫地机器人"
+    ],
+    "usphone": "ˈroʊbɑːt ˈvækjuːm",
+    "ukphone": "ˈrəʊbɒt ˈvækjuːm"
+  },
+  {
+    "name": "broom",
+    "trans": [
+      "n. 扫帚"
+    ],
+    "usphone": "bruːm",
+    "ukphone": "bruːm"
+  },
+  {
+    "name": "dustpan",
+    "trans": [
+      "n. 簸箕"
+    ],
+    "usphone": "ˈdʌstpæn",
+    "ukphone": "ˈdʌstpæn"
+  },
+  {
+    "name": "mop",
+    "trans": [
+      "n. 拖把",
+      "v. 拖地"
+    ],
+    "usphone": "mɑːp",
+    "ukphone": "mɒp"
+  },
+  {
+    "name": "bucket",
+    "trans": [
+      "n. 水桶"
+    ],
+    "usphone": "ˈbʌkɪt",
+    "ukphone": "ˈbʌkɪt"
+  },
+  {
+    "name": "rag",
+    "trans": [
+      "n. 抹布，破布"
+    ],
+    "usphone": "ræɡ",
+    "ukphone": "ræɡ"
+  },
+  {
+    "name": "rubber gloves",
+    "trans": [
+      "橡胶手套"
+    ],
+    "usphone": "ˈrʌbər ˈɡlʌvz",
+    "ukphone": "ˈrʌbə ˈɡlʌvz"
+  },
+  {
+    "name": "trash can",
+    "trans": [
+      "垃圾桶（英式 rubbish bin）"
+    ],
+    "usphone": "ˈtræʃ ˈkæn",
+    "ukphone": "ˈtræʃ ˈkæn"
+  },
+  {
+    "name": "trash bag",
+    "trans": [
+      "垃圾袋（英式 bin bag）"
+    ],
+    "usphone": "ˈtræʃ ˈbæɡ",
+    "ukphone": "ˈtræʃ ˈbæɡ"
+  },
+  {
+    "name": "recycling bin",
+    "trans": [
+      "回收箱"
+    ],
+    "usphone": "ˌriːˈsaɪklɪŋ ˈbɪn",
+    "ukphone": "ˌriːˈsaɪklɪŋ ˈbɪn"
+  },
+  {
+    "name": "detergent",
+    "trans": [
+      "n. 洗涤剂，洗衣液"
+    ],
+    "usphone": "dɪˈtɜːrdʒənt",
+    "ukphone": "dɪˈtɜːdʒənt"
+  },
+  {
+    "name": "bleach",
+    "trans": [
+      "n. 漂白剂",
+      "v. 漂白"
+    ],
+    "usphone": "bliːtʃ",
+    "ukphone": "bliːtʃ"
+  },
+  {
+    "name": "disinfectant",
+    "trans": [
+      "n. 消毒液，消毒剂"
+    ],
+    "usphone": "ˌdɪsɪnˈfektənt",
+    "ukphone": "ˌdɪsɪnˈfektənt"
+  },
+  {
+    "name": "air freshener",
+    "trans": [
+      "空气清新剂"
+    ],
+    "usphone": "ˈer ˈfreʃnər",
+    "ukphone": "ˈeə ˈfreʃnə"
+  },
+  {
+    "name": "dust",
+    "trans": [
+      "n. 灰尘",
+      "v. 擦灰"
+    ],
+    "usphone": "dʌst",
+    "ukphone": "dʌst"
+  },
+  {
+    "name": "stain",
+    "trans": [
+      "n. 污渍",
+      "v. 弄脏"
+    ],
+    "usphone": "steɪn",
+    "ukphone": "steɪn"
+  },
+  {
+    "name": "grease",
+    "trans": [
+      "n. 油污，油脂",
+      "v. 给……上油"
+    ],
+    "usphone": "ɡriːs",
+    "ukphone": "ɡriːs"
+  },
+  {
+    "name": "mold",
+    "trans": [
+      "n. 霉，霉菌（英式拼作 mould）；模具"
+    ],
+    "usphone": "moʊld",
+    "ukphone": "məʊld"
+  },
+  {
+    "name": "limescale",
+    "trans": [
+      "n. 水垢"
+    ],
+    "usphone": "ˈlaɪmskeɪl",
+    "ukphone": "ˈlaɪmskeɪl"
+  },
+  {
+    "name": "scrub",
+    "trans": [
+      "v. 用力擦洗，刷洗"
+    ],
+    "usphone": "skrʌb",
+    "ukphone": "skrʌb"
+  },
+  {
+    "name": "wipe",
+    "trans": [
+      "v. 擦，擦掉"
+    ],
+    "usphone": "waɪp",
+    "ukphone": "waɪp"
+  },
+  {
+    "name": "sweep",
+    "trans": [
+      "v. 扫"
+    ],
+    "usphone": "swiːp",
+    "ukphone": "swiːp"
+  },
+  {
+    "name": "declutter",
+    "trans": [
+      "v. 清理杂物，断舍离"
+    ],
+    "usphone": "ˌdiːˈklʌtər",
+    "ukphone": "ˌdiːˈklʌtə"
+  },
+  {
+    "name": "tidy up",
+    "trans": [
+      "收拾，整理"
+    ],
+    "usphone": "ˈtaɪdi ˈʌp",
+    "ukphone": "ˈtaɪdi ˈʌp"
+  },
+  {
+    "name": "air out",
+    "trans": [
+      "给（房间、被子等）通风"
+    ],
+    "usphone": "ˈer ˈaʊt",
+    "ukphone": "ˈeə ˈaʊt"
+  },
+  {
+    "name": "take out the trash",
+    "trans": [
+      "倒垃圾"
+    ],
+    "usphone": "ˈteɪk ˈaʊt ðə ˈtræʃ",
+    "ukphone": "ˈteɪk ˈaʊt ðə ˈtræʃ"
+  },
+  {
+    "name": "do the dishes",
+    "trans": [
+      "洗碗"
+    ],
+    "usphone": "ˈduː ðə ˈdɪʃɪz",
+    "ukphone": "ˈduː ðə ˈdɪʃɪz"
+  },
+  {
+    "name": "make the bed",
+    "trans": [
+      "铺床，整理床铺"
+    ],
+    "usphone": "ˈmeɪk ðə ˈbed",
+    "ukphone": "ˈmeɪk ðə ˈbed"
+  },
+  {
+    "name": "do the laundry",
+    "trans": [
+      "洗衣服"
+    ],
+    "usphone": "ˈduː ðə ˈlɔːndri",
+    "ukphone": "ˈduː ðə ˈlɔːndri"
+  },
+  {
+    "name": "washing machine",
+    "trans": [
+      "洗衣机"
+    ],
+    "usphone": "ˈwɔːʃɪŋ məˈʃiːn",
+    "ukphone": "ˈwɒʃɪŋ məˈʃiːn"
+  },
+  {
+    "name": "dryer",
+    "trans": [
+      "n. 烘干机"
+    ],
+    "usphone": "ˈdraɪər",
+    "ukphone": "ˈdraɪə"
+  },
+  {
+    "name": "laundry basket",
+    "trans": [
+      "脏衣篮"
+    ],
+    "usphone": "ˈlɔːndri ˈbæskɪt",
+    "ukphone": "ˈlɔːndri ˈbɑːskɪt"
+  },
+  {
+    "name": "laundry detergent",
+    "trans": [
+      "洗衣液，洗衣粉"
+    ],
+    "usphone": "ˈlɔːndri dɪˈtɜːrdʒənt",
+    "ukphone": "ˈlɔːndri dɪˈtɜːdʒənt"
+  },
+  {
+    "name": "fabric softener",
+    "trans": [
+      "衣物柔顺剂"
+    ],
+    "usphone": "ˈfæbrɪk ˈsɔːfnər",
+    "ukphone": "ˈfæbrɪk ˈsɒfnə"
+  },
+  {
+    "name": "stain remover",
+    "trans": [
+      "去渍剂"
+    ],
+    "usphone": "ˈsteɪn rɪˈmuːvər",
+    "ukphone": "ˈsteɪn rɪˈmuːvə"
+  },
+  {
+    "name": "load",
+    "trans": [
+      "n. （洗衣机一次洗的）一批衣物；负荷",
+      "v. 装载"
+    ],
+    "usphone": "loʊd",
+    "ukphone": "ləʊd"
+  },
+  {
+    "name": "spin cycle",
+    "trans": [
+      "脱水程序"
+    ],
+    "usphone": "ˈspɪn ˈsaɪkl",
+    "ukphone": "ˈspɪn ˈsaɪkl"
+  },
+  {
+    "name": "hand wash",
+    "trans": [
+      "手洗"
+    ],
+    "usphone": "ˈhænd ˈwɔːʃ",
+    "ukphone": "ˈhænd ˈwɒʃ"
+  },
+  {
+    "name": "dry-clean",
+    "trans": [
+      "v. 干洗"
+    ],
+    "usphone": "ˌdraɪˈkliːn",
+    "ukphone": "ˌdraɪˈkliːn"
+  },
+  {
+    "name": "tumble dry",
+    "trans": [
+      "（用烘干机）滚筒烘干"
+    ],
+    "usphone": "ˈtʌmbl ˈdraɪ",
+    "ukphone": "ˈtʌmbl ˈdraɪ"
+  },
+  {
+    "name": "hang out",
+    "trans": [
+      "把（衣服）晾出去；闲逛，一起玩"
+    ],
+    "usphone": "ˈhæŋ ˈaʊt",
+    "ukphone": "ˈhæŋ ˈaʊt"
+  },
+  {
+    "name": "hanger",
+    "trans": [
+      "n. 衣架"
+    ],
+    "usphone": "ˈhæŋər",
+    "ukphone": "ˈhæŋə"
+  },
+  {
+    "name": "clothesline",
+    "trans": [
+      "n. 晾衣绳"
+    ],
+    "usphone": "ˈkloʊzlaɪn",
+    "ukphone": "ˈkləʊzlaɪn"
+  },
+  {
+    "name": "clothespin",
+    "trans": [
+      "n. 晾衣夹（英式 clothes peg）"
+    ],
+    "usphone": "ˈkloʊzpɪn",
+    "ukphone": "ˈkləʊzpɪn"
+  },
+  {
+    "name": "drying rack",
+    "trans": [
+      "晾衣架"
+    ],
+    "usphone": "ˈdraɪɪŋ ˈræk",
+    "ukphone": "ˈdraɪɪŋ ˈræk"
+  },
+  {
+    "name": "fold",
+    "trans": [
+      "v. 折叠，叠"
+    ],
+    "usphone": "foʊld",
+    "ukphone": "fəʊld"
+  },
+  {
+    "name": "iron",
+    "trans": [
+      "v. 熨烫",
+      "n. 熨斗；铁"
+    ],
+    "usphone": "ˈaɪərn",
+    "ukphone": "ˈaɪən"
+  },
+  {
+    "name": "ironing board",
+    "trans": [
+      "熨衣板"
+    ],
+    "usphone": "ˈaɪərnɪŋ ˈbɔːrd",
+    "ukphone": "ˈaɪənɪŋ ˈbɔːd"
+  },
+  {
+    "name": "wrinkle",
+    "trans": [
+      "n. 皱褶",
+      "v. 起皱"
+    ],
+    "usphone": "ˈrɪŋkl",
+    "ukphone": "ˈrɪŋkl"
+  },
+  {
+    "name": "crease",
+    "trans": [
+      "n. 折痕，褶皱"
+    ],
+    "usphone": "kriːs",
+    "ukphone": "kriːs"
+  },
+  {
+    "name": "shrink",
+    "trans": [
+      "v. 缩水，缩小"
+    ],
+    "usphone": "ʃrɪŋk",
+    "ukphone": "ʃrɪŋk"
+  },
+  {
+    "name": "fade",
+    "trans": [
+      "v. 褪色，变淡"
+    ],
+    "usphone": "feɪd",
+    "ukphone": "feɪd"
+  },
+  {
+    "name": "lint",
+    "trans": [
+      "n. 棉絮，线头"
+    ],
+    "usphone": "lɪnt",
+    "ukphone": "lɪnt"
+  },
+  {
+    "name": "lint roller",
+    "trans": [
+      "粘毛滚筒"
+    ],
+    "usphone": "ˈlɪnt ˈroʊlər",
+    "ukphone": "ˈlɪnt ˈrəʊlə"
+  },
+  {
+    "name": "laundromat",
+    "trans": [
+      "n. 自助洗衣店（英式 launderette）"
+    ],
+    "usphone": "ˈlɔːndrəmæt",
+    "ukphone": "ˈlɔːndrəmæt"
+  },
+  {
+    "name": "outlet",
+    "trans": [
+      "n. 电源插座（英式 socket）；经销店，出口"
+    ],
+    "usphone": "ˈaʊtlet",
+    "ukphone": "ˈaʊtlet"
+  },
+  {
+    "name": "plug",
+    "trans": [
+      "n. 插头；塞子",
+      "v. 堵住"
+    ],
+    "usphone": "plʌɡ",
+    "ukphone": "plʌɡ"
+  },
+  {
+    "name": "power strip",
+    "trans": [
+      "插线板，排插（英式 extension lead）"
+    ],
+    "usphone": "ˈpaʊər ˈstrɪp",
+    "ukphone": "ˈpaʊə ˈstrɪp"
+  },
+  {
+    "name": "extension cord",
+    "trans": [
+      "电源延长线"
+    ],
+    "usphone": "ɪkˈstenʃn ˈkɔːrd",
+    "ukphone": "ɪkˈstenʃn ˈkɔːd"
+  },
+  {
+    "name": "adapter",
+    "trans": [
+      "n. 转接头，电源适配器"
+    ],
+    "usphone": "əˈdæptər",
+    "ukphone": "əˈdæptə"
+  },
+  {
+    "name": "light bulb",
+    "trans": [
+      "灯泡"
+    ],
+    "usphone": "ˈlaɪt ˈbʌlb",
+    "ukphone": "ˈlaɪt ˈbʌlb"
+  },
+  {
+    "name": "light switch",
+    "trans": [
+      "电灯开关"
+    ],
+    "usphone": "ˈlaɪt ˈswɪtʃ",
+    "ukphone": "ˈlaɪt ˈswɪtʃ"
+  },
+  {
+    "name": "flick",
+    "trans": [
+      "v. 轻按，拨动（开关）"
+    ],
+    "usphone": "flɪk",
+    "ukphone": "flɪk"
+  },
+  {
+    "name": "fuse",
+    "trans": [
+      "n. 保险丝；导火线"
+    ],
+    "usphone": "fjuːz",
+    "ukphone": "fjuːz"
+  },
+  {
+    "name": "circuit breaker",
+    "trans": [
+      "空气开关，断路器"
+    ],
+    "usphone": "ˈsɜːrkɪt ˈbreɪkər",
+    "ukphone": "ˈsɜːkɪt ˈbreɪkə"
+  },
+  {
+    "name": "short circuit",
+    "trans": [
+      "短路"
+    ],
+    "usphone": "ˈʃɔːrt ˈsɜːrkɪt",
+    "ukphone": "ˈʃɔːt ˈsɜːkɪt"
+  },
+  {
+    "name": "power outage",
+    "trans": [
+      "停电"
+    ],
+    "usphone": "ˈpaʊər ˈaʊtɪdʒ",
+    "ukphone": "ˈpaʊə ˈaʊtɪdʒ"
+  },
+  {
+    "name": "water heater",
+    "trans": [
+      "热水器"
+    ],
+    "usphone": "ˈwɔːtər ˈhiːtər",
+    "ukphone": "ˈwɔːtə ˈhiːtə"
+  },
+  {
+    "name": "drainpipe",
+    "trans": [
+      "n. 排水管"
+    ],
+    "usphone": "ˈdreɪnpaɪp",
+    "ukphone": "ˈdreɪnpaɪp"
+  },
+  {
+    "name": "leak",
+    "trans": [
+      "v. 漏水",
+      "n. 漏洞，漏水处"
+    ],
+    "usphone": "liːk",
+    "ukphone": "liːk"
+  },
+  {
+    "name": "clogged",
+    "trans": [
+      "adj. 堵住的"
+    ],
+    "usphone": "klɑːɡd",
+    "ukphone": "klɒɡd"
+  },
+  {
+    "name": "unclog",
+    "trans": [
+      "v. 疏通"
+    ],
+    "usphone": "ˌʌnˈklɑːɡ",
+    "ukphone": "ˌʌnˈklɒɡ"
+  },
+  {
+    "name": "flush",
+    "trans": [
+      "v. 冲（马桶）；脸红"
+    ],
+    "usphone": "flʌʃ",
+    "ukphone": "flʌʃ"
+  },
+  {
+    "name": "water meter",
+    "trans": [
+      "水表"
+    ],
+    "usphone": "ˈwɔːtər ˈmiːtər",
+    "ukphone": "ˈwɔːtə ˈmiːtə"
+  },
+  {
+    "name": "utility bill",
+    "trans": [
+      "水电煤账单"
+    ],
+    "usphone": "juːˈtɪləti ˈbɪl",
+    "ukphone": "juːˈtɪləti ˈbɪl"
+  },
+  {
+    "name": "smoke detector",
+    "trans": [
+      "烟雾报警器"
+    ],
+    "usphone": "ˈsmoʊk dɪˈtektər",
+    "ukphone": "ˈsməʊk dɪˈtektə"
+  },
+  {
+    "name": "fire extinguisher",
+    "trans": [
+      "灭火器"
+    ],
+    "usphone": "ˈfaɪər ɪkˈstɪŋɡwɪʃər",
+    "ukphone": "ˈfaɪə ɪkˈstɪŋɡwɪʃə"
+  },
+  {
+    "name": "doorbell",
+    "trans": [
+      "n. 门铃"
+    ],
+    "usphone": "ˈdɔːrbel",
+    "ukphone": "ˈdɔːbel"
+  },
+  {
+    "name": "peephole",
+    "trans": [
+      "n. （门上的）猫眼"
+    ],
+    "usphone": "ˈpiːphoʊl",
+    "ukphone": "ˈpiːphəʊl"
+  },
+  {
+    "name": "doorknob",
+    "trans": [
+      "n. 球形门把手"
+    ],
+    "usphone": "ˈdɔːrnɑːb",
+    "ukphone": "ˈdɔːnɒb"
+  },
+  {
+    "name": "hinge",
+    "trans": [
+      "n. 合页，铰链"
+    ],
+    "usphone": "hɪndʒ",
+    "ukphone": "hɪndʒ"
+  },
+  {
+    "name": "deadbolt",
+    "trans": [
+      "n. （没有弹簧的）门锁插销"
+    ],
+    "usphone": "ˈdedboʊlt",
+    "ukphone": "ˈdedbəʊlt"
+  },
+  {
+    "name": "spare key",
+    "trans": [
+      "备用钥匙"
+    ],
+    "usphone": "ˈsper ˈkiː",
+    "ukphone": "ˈspeə ˈkiː"
+  },
+  {
+    "name": "locked out",
+    "trans": [
+      "被锁在门外的"
+    ],
+    "usphone": "ˈlɑːkt ˈaʊt",
+    "ukphone": "ˈlɒkt ˈaʊt"
+  },
+  {
+    "name": "toolbox",
+    "trans": [
+      "n. 工具箱"
+    ],
+    "usphone": "ˈtuːlbɑːks",
+    "ukphone": "ˈtuːlbɒks"
+  },
+  {
+    "name": "hammer",
+    "trans": [
+      "n. 锤子",
+      "v. 锤打"
+    ],
+    "usphone": "ˈhæmər",
+    "ukphone": "ˈhæmə"
+  },
+  {
+    "name": "screwdriver",
+    "trans": [
+      "n. 螺丝刀"
+    ],
+    "usphone": "ˈskruːdraɪvər",
+    "ukphone": "ˈskruːdraɪvə"
+  },
+  {
+    "name": "screw",
+    "trans": [
+      "n. 螺丝",
+      "v. 拧紧"
+    ],
+    "usphone": "skruː",
+    "ukphone": "skruː"
+  },
+  {
+    "name": "nail",
+    "trans": [
+      "n. 钉子；指甲",
+      "v. 钉"
+    ],
+    "usphone": "neɪl",
+    "ukphone": "neɪl"
+  },
+  {
+    "name": "pliers",
+    "trans": [
+      "n. 钳子"
+    ],
+    "usphone": "ˈplaɪərz",
+    "ukphone": "ˈplaɪəz"
+  },
+  {
+    "name": "wrench",
+    "trans": [
+      "n. 扳手（英式 spanner）",
+      "v. 猛拧"
+    ],
+    "usphone": "rentʃ",
+    "ukphone": "rentʃ"
+  },
+  {
+    "name": "electric drill",
+    "trans": [
+      "电钻"
+    ],
+    "usphone": "ɪˈlektrɪk ˈdrɪl",
+    "ukphone": "ɪˈlektrɪk ˈdrɪl"
+  },
+  {
+    "name": "saw",
+    "trans": [
+      "n. 锯子",
+      "v. 锯"
+    ],
+    "usphone": "sɔː",
+    "ukphone": "sɔː"
+  },
+  {
+    "name": "tape measure",
+    "trans": [
+      "卷尺"
+    ],
+    "usphone": "ˈteɪp ˈmeʒər",
+    "ukphone": "ˈteɪp ˈmeʒə"
+  },
+  {
+    "name": "stepladder",
+    "trans": [
+      "n. 人字梯，折梯"
+    ],
+    "usphone": "ˈsteplædər",
+    "ukphone": "ˈsteplædə"
+  },
+  {
+    "name": "flashlight",
+    "trans": [
+      "n. 手电筒（英式 torch）"
+    ],
+    "usphone": "ˈflæʃlaɪt",
+    "ukphone": "ˈflæʃlaɪt"
+  },
+  {
+    "name": "duct tape",
+    "trans": [
+      "管道胶带，强力胶带"
+    ],
+    "usphone": "ˈdʌkt ˈteɪp",
+    "ukphone": "ˈdʌkt ˈteɪp"
+  },
+  {
+    "name": "super glue",
+    "trans": [
+      "强力胶，快干胶"
+    ],
+    "usphone": "ˈsuːpər ˈɡluː",
+    "ukphone": "ˈsuːpə ˈɡluː"
+  },
+  {
+    "name": "sandpaper",
+    "trans": [
+      "n. 砂纸"
+    ],
+    "usphone": "ˈsændpeɪpər",
+    "ukphone": "ˈsændpeɪpə"
+  },
+  {
+    "name": "hook",
+    "trans": [
+      "n. 挂钩，钩子"
+    ],
+    "usphone": "hʊk",
+    "ukphone": "hʊk"
+  },
+  {
+    "name": "paint roller",
+    "trans": [
+      "油漆滚筒"
+    ],
+    "usphone": "ˈpeɪnt ˈroʊlər",
+    "ukphone": "ˈpeɪnt ˈrəʊlə"
+  },
+  {
+    "name": "wallpaper",
+    "trans": [
+      "n. 墙纸，壁纸"
+    ],
+    "usphone": "ˈwɔːlpeɪpər",
+    "ukphone": "ˈwɔːlpeɪpə"
+  },
+  {
+    "name": "tile",
+    "trans": [
+      "n. 瓷砖，瓦片"
+    ],
+    "usphone": "taɪl",
+    "ukphone": "taɪl"
+  },
+  {
+    "name": "instruction manual",
+    "trans": [
+      "说明书"
+    ],
+    "usphone": "ɪnˈstrʌkʃn ˈmænjuəl",
+    "ukphone": "ɪnˈstrʌkʃn ˈmænjuəl"
+  },
+  {
+    "name": "assemble",
+    "trans": [
+      "v. 组装；集合"
+    ],
+    "usphone": "əˈsembl",
+    "ukphone": "əˈsembl"
+  },
+  {
+    "name": "fix",
+    "trans": [
+      "v. 修理；固定"
+    ],
+    "usphone": "fɪks",
+    "ukphone": "fɪks"
+  },
+  {
+    "name": "replace",
+    "trans": [
+      "v. 更换，替换"
+    ],
+    "usphone": "rɪˈpleɪs",
+    "ukphone": "rɪˈpleɪs"
+  },
+  {
+    "name": "handyman",
+    "trans": [
+      "n. （上门的）维修工，杂活工"
+    ],
+    "usphone": "ˈhændimæn",
+    "ukphone": "ˈhændimæn"
+  },
+  {
+    "name": "plumber",
+    "trans": [
+      "n. 水管工"
+    ],
+    "usphone": "ˈplʌmər",
+    "ukphone": "ˈplʌmə"
+  },
+  {
+    "name": "electrician",
+    "trans": [
+      "n. 电工"
+    ],
+    "usphone": "ɪˌlekˈtrɪʃn",
+    "ukphone": "ɪˌlekˈtrɪʃən"
+  },
+  {
+    "name": "renovation",
+    "trans": [
+      "n. 装修，翻新"
+    ],
+    "usphone": "ˌrenəˈveɪʃn",
+    "ukphone": "ˌrenəˈveɪʃn"
+  },
+  {
+    "name": "moving company",
+    "trans": [
+      "搬家公司"
+    ],
+    "usphone": "ˈmuːvɪŋ ˈkʌmpəni",
+    "ukphone": "ˈmuːvɪŋ ˈkʌmpəni"
+  },
+  {
+    "name": "hoodie",
+    "trans": [
+      "n. 连帽卫衣"
+    ],
+    "usphone": "ˈhʊdi",
+    "ukphone": "ˈhʊdi"
+  },
+  {
+    "name": "sweatshirt",
+    "trans": [
+      "n. 卫衣，运动衫"
+    ],
+    "usphone": "ˈswetʃɜːrt",
+    "ukphone": "ˈswetʃɜːt"
+  },
+  {
+    "name": "cardigan",
+    "trans": [
+      "n. 开襟毛衣"
+    ],
+    "usphone": "ˈkɑːrdɪɡən",
+    "ukphone": "ˈkɑːdɪɡən"
+  },
+  {
+    "name": "turtleneck",
+    "trans": [
+      "n. 高领毛衣"
+    ],
+    "usphone": "ˈtɜːrtlnek",
+    "ukphone": "ˈtɜːtlnek"
+  },
+  {
+    "name": "sweater vest",
+    "trans": [
+      "毛背心"
+    ],
+    "usphone": "ˈswetər ˈvest",
+    "ukphone": "ˈswetə ˈvest"
+  },
+  {
+    "name": "vest",
+    "trans": [
+      "n. 马甲，背心（英式 waistcoat）"
+    ],
+    "usphone": "vest",
+    "ukphone": "vest"
+  },
+  {
+    "name": "tank top",
+    "trans": [
+      "无袖背心"
+    ],
+    "usphone": "ˈtæŋk ˈtɑːp",
+    "ukphone": "ˈtæŋk ˈtɒp"
+  },
+  {
+    "name": "polo shirt",
+    "trans": [
+      "有领短袖衫，polo 衫"
+    ],
+    "usphone": "ˈpoʊloʊ ˈʃɜːrt",
+    "ukphone": "ˈpəʊləʊ ˈʃɜːt"
+  },
+  {
+    "name": "dress shirt",
+    "trans": [
+      "正装衬衫"
+    ],
+    "usphone": "ˈdres ˈʃɜːrt",
+    "ukphone": "ˈdres ˈʃɜːt"
+  },
+  {
+    "name": "blouse",
+    "trans": [
+      "n. 女式衬衫"
+    ],
+    "usphone": "blaʊs",
+    "ukphone": "blaʊz"
+  },
+  {
+    "name": "down jacket",
+    "trans": [
+      "羽绒服"
+    ],
+    "usphone": "ˈdaʊn ˈdʒækɪt",
+    "ukphone": "ˈdaʊn ˈdʒækɪt"
+  },
+  {
+    "name": "windbreaker",
+    "trans": [
+      "n. 防风外套，冲锋衣"
+    ],
+    "usphone": "ˈwɪndbreɪkər",
+    "ukphone": "ˈwɪndbreɪkə"
+  },
+  {
+    "name": "trench coat",
+    "trans": [
+      "（双排扣的）风衣"
+    ],
+    "usphone": "ˈtrentʃ ˈkoʊt",
+    "ukphone": "ˈtrentʃ ˈkəʊt"
+  },
+  {
+    "name": "overcoat",
+    "trans": [
+      "n. 长大衣"
+    ],
+    "usphone": "ˈoʊvərkoʊt",
+    "ukphone": "ˈəʊvəkəʊt"
+  },
+  {
+    "name": "leather jacket",
+    "trans": [
+      "皮夹克"
+    ],
+    "usphone": "ˈleðər ˈdʒækɪt",
+    "ukphone": "ˈleðə ˈdʒækɪt"
+  },
+  {
+    "name": "denim jacket",
+    "trans": [
+      "牛仔外套"
+    ],
+    "usphone": "ˈdenɪm ˈdʒækɪt",
+    "ukphone": "ˈdenɪm ˈdʒækɪt"
+  },
+  {
+    "name": "raincoat",
+    "trans": [
+      "n. 雨衣"
+    ],
+    "usphone": "ˈreɪnkoʊt",
+    "ukphone": "ˈreɪnkəʊt"
+  },
+  {
+    "name": "blazer",
+    "trans": [
+      "n. 休闲西装外套"
+    ],
+    "usphone": "ˈbleɪzər",
+    "ukphone": "ˈbleɪzə"
+  },
+  {
+    "name": "suit",
+    "trans": [
+      "n. 西装，西服",
+      "v. 适合"
+    ],
+    "usphone": "suːt",
+    "ukphone": "suːt"
+  },
+  {
+    "name": "tuxedo",
+    "trans": [
+      "n. 男士晚礼服"
+    ],
+    "usphone": "tʌkˈsiːdoʊ",
+    "ukphone": "tʌkˈsiːdəʊ"
+  },
+  {
+    "name": "evening gown",
+    "trans": [
+      "女士晚礼服"
+    ],
+    "usphone": "ˈiːvnɪŋ ˈɡaʊn",
+    "ukphone": "ˈiːvnɪŋ ˈɡaʊn"
+  },
+  {
+    "name": "pajamas",
+    "trans": [
+      "n. 睡衣"
+    ],
+    "usphone": "pəˈdʒæməz",
+    "ukphone": "pəˈdʒɑːməz"
+  },
+  {
+    "name": "leggings",
+    "trans": [
+      "n. 紧身裤，打底裤"
+    ],
+    "usphone": "ˈleɡɪŋz",
+    "ukphone": "ˈleɡɪŋz"
+  },
+  {
+    "name": "sweatpants",
+    "trans": [
+      "n. 宽松运动裤，卫裤"
+    ],
+    "usphone": "ˈswetpænts",
+    "ukphone": "ˈswetpænts"
+  },
+  {
+    "name": "cargo pants",
+    "trans": [
+      "工装裤"
+    ],
+    "usphone": "ˈkɑːrɡoʊ ˈpænts",
+    "ukphone": "ˈkɑːɡəʊ ˈpænts"
+  },
+  {
+    "name": "overalls",
+    "trans": [
+      "n. 背带裤（英式 dungarees）"
+    ],
+    "usphone": "ˈoʊvərɔːlz",
+    "ukphone": "ˈəʊvərɔːlz"
+  },
+  {
+    "name": "pleated skirt",
+    "trans": [
+      "百褶裙"
+    ],
+    "usphone": "ˈpliːtɪd ˈskɜːrt",
+    "ukphone": "ˈpliːtɪd ˈskɜːt"
+  },
+  {
+    "name": "underwear",
+    "trans": [
+      "n. 内衣，内裤"
+    ],
+    "usphone": "ˈʌndərwer",
+    "ukphone": "ˈʌndəweə"
+  },
+  {
+    "name": "bra",
+    "trans": [
+      "n. 胸罩，文胸"
+    ],
+    "usphone": "brɑː",
+    "ukphone": "brɑː"
+  },
+  {
+    "name": "briefs",
+    "trans": [
+      "n. 三角内裤"
+    ],
+    "usphone": "briːfs",
+    "ukphone": "briːfs"
+  },
+  {
+    "name": "boxers",
+    "trans": [
+      "n. 平角内裤"
+    ],
+    "usphone": "ˈbɑːksərz",
+    "ukphone": "ˈbɒksəz"
+  },
+  {
+    "name": "thermal underwear",
+    "trans": [
+      "保暖内衣"
+    ],
+    "usphone": "ˈθɜːrml ˈʌndərwer",
+    "ukphone": "ˈθɜːml ˈʌndəweə"
+  },
+  {
+    "name": "stockings",
+    "trans": [
+      "n. 长筒袜"
+    ],
+    "usphone": "ˈstɑːkɪŋz",
+    "ukphone": "ˈstɒkɪŋz"
+  },
+  {
+    "name": "tights",
+    "trans": [
+      "n. 连裤袜"
+    ],
+    "usphone": "taɪts",
+    "ukphone": "taɪts"
+  },
+  {
+    "name": "sneakers",
+    "trans": [
+      "n. 运动鞋（英式 trainers）"
+    ],
+    "usphone": "ˈsniːkərz",
+    "ukphone": "ˈsniːkəz"
+  },
+  {
+    "name": "loafers",
+    "trans": [
+      "n. 乐福鞋，一脚蹬皮鞋"
+    ],
+    "usphone": "ˈloʊfərz",
+    "ukphone": "ˈləʊfəz"
+  },
+  {
+    "name": "high heels",
+    "trans": [
+      "高跟鞋"
+    ],
+    "usphone": "ˈhaɪ ˈhiːlz",
+    "ukphone": "ˈhaɪ ˈhiːlz"
+  },
+  {
+    "name": "flats",
+    "trans": [
+      "n. 平底鞋"
+    ],
+    "usphone": "flæts",
+    "ukphone": "flæts"
+  },
+  {
+    "name": "sandals",
+    "trans": [
+      "n. 凉鞋"
+    ],
+    "usphone": "ˈsændlz",
+    "ukphone": "ˈsændlz"
+  },
+  {
+    "name": "flip-flops",
+    "trans": [
+      "n. 人字拖"
+    ],
+    "usphone": "ˈflɪpflɑːps",
+    "ukphone": "ˈflɪpflɒps"
+  },
+  {
+    "name": "slippers",
+    "trans": [
+      "n. 拖鞋"
+    ],
+    "usphone": "ˈslɪpərz",
+    "ukphone": "ˈslɪpəz"
+  },
+  {
+    "name": "rain boots",
+    "trans": [
+      "雨靴"
+    ],
+    "usphone": "ˈreɪn ˈbuːts",
+    "ukphone": "ˈreɪn ˈbuːts"
+  },
+  {
+    "name": "shoelace",
+    "trans": [
+      "n. 鞋带"
+    ],
+    "usphone": "ˈʃuːleɪs",
+    "ukphone": "ˈʃuːleɪs"
+  },
+  {
+    "name": "insole",
+    "trans": [
+      "n. 鞋垫"
+    ],
+    "usphone": "ˈɪnsoʊl",
+    "ukphone": "ˈɪnsəʊl"
+  },
+  {
+    "name": "beanie",
+    "trans": [
+      "n. 无檐针织帽"
+    ],
+    "usphone": "ˈbiːni",
+    "ukphone": "ˈbiːni"
+  },
+  {
+    "name": "baseball cap",
+    "trans": [
+      "棒球帽"
+    ],
+    "usphone": "ˈbeɪsbɔːl ˈkæp",
+    "ukphone": "ˈbeɪsbɔːl ˈkæp"
+  },
+  {
+    "name": "bucket hat",
+    "trans": [
+      "渔夫帽"
+    ],
+    "usphone": "ˈbʌkɪt ˈhæt",
+    "ukphone": "ˈbʌkɪt ˈhæt"
+  },
+  {
+    "name": "mittens",
+    "trans": [
+      "n. 连指手套"
+    ],
+    "usphone": "ˈmɪtnz",
+    "ukphone": "ˈmɪtnz"
+  },
+  {
+    "name": "belt",
+    "trans": [
+      "n. 皮带，腰带"
+    ],
+    "usphone": "belt",
+    "ukphone": "belt"
+  },
+  {
+    "name": "bow tie",
+    "trans": [
+      "领结"
+    ],
+    "usphone": "ˈboʊ ˈtaɪ",
+    "ukphone": "ˈbəʊ ˈtaɪ"
+  },
+  {
+    "name": "tote bag",
+    "trans": [
+      "大手提袋，托特包"
+    ],
+    "usphone": "ˈtoʊt ˈbæɡ",
+    "ukphone": "ˈtəʊt ˈbæɡ"
+  },
+  {
+    "name": "fanny pack",
+    "trans": [
+      "腰包（英式 bum bag）"
+    ],
+    "usphone": "ˈfæni ˈpæk",
+    "ukphone": "ˈfæni ˈpæk"
+  },
+  {
+    "name": "earrings",
+    "trans": [
+      "n. 耳环"
+    ],
+    "usphone": "ˈɪrɪŋz",
+    "ukphone": "ˈɪərɪŋz"
+  },
+  {
+    "name": "necklace",
+    "trans": [
+      "n. 项链"
+    ],
+    "usphone": "ˈnekləs",
+    "ukphone": "ˈnekləs"
+  },
+  {
+    "name": "sleeve",
+    "trans": [
+      "n. 袖子"
+    ],
+    "usphone": "sliːv",
+    "ukphone": "sliːv"
+  },
+  {
+    "name": "cuff",
+    "trans": [
+      "n. 袖口"
+    ],
+    "usphone": "kʌf",
+    "ukphone": "kʌf"
+  },
+  {
+    "name": "collar",
+    "trans": [
+      "n. 衣领；（狗的）项圈"
+    ],
+    "usphone": "ˈkɑːlər",
+    "ukphone": "ˈkɒlə"
+  },
+  {
+    "name": "hood",
+    "trans": [
+      "n. 兜帽，风帽；（汽车的）引擎盖"
+    ],
+    "usphone": "hʊd",
+    "ukphone": "hʊd"
+  },
+  {
+    "name": "hem",
+    "trans": [
+      "n. （衣裙的）下摆，底边"
+    ],
+    "usphone": "hem",
+    "ukphone": "hem"
+  },
+  {
+    "name": "waistband",
+    "trans": [
+      "n. 裤腰，裙腰"
+    ],
+    "usphone": "ˈweɪstbænd",
+    "ukphone": "ˈweɪstbænd"
+  },
+  {
+    "name": "seam",
+    "trans": [
+      "n. 接缝，线缝"
+    ],
+    "usphone": "siːm",
+    "ukphone": "siːm"
+  },
+  {
+    "name": "lining",
+    "trans": [
+      "n. 衬里，里子"
+    ],
+    "usphone": "ˈlaɪnɪŋ",
+    "ukphone": "ˈlaɪnɪŋ"
+  },
+  {
+    "name": "zipper",
+    "trans": [
+      "n. 拉链（英式 zip）"
+    ],
+    "usphone": "ˈzɪpər",
+    "ukphone": "ˈzɪpə"
+  },
+  {
+    "name": "drawstring",
+    "trans": [
+      "n. 抽绳"
+    ],
+    "usphone": "ˈdrɔːstrɪŋ",
+    "ukphone": "ˈdrɔːstrɪŋ"
+  },
+  {
+    "name": "fabric",
+    "trans": [
+      "n. 布料，面料"
+    ],
+    "usphone": "ˈfæbrɪk",
+    "ukphone": "ˈfæbrɪk"
+  },
+  {
+    "name": "cotton",
+    "trans": [
+      "n. 棉，棉布"
+    ],
+    "usphone": "ˈkɑːtn",
+    "ukphone": "ˈkɒtn"
+  },
+  {
+    "name": "linen",
+    "trans": [
+      "n. 亚麻布"
+    ],
+    "usphone": "ˈlɪnɪn",
+    "ukphone": "ˈlɪnɪn"
+  },
+  {
+    "name": "silk",
+    "trans": [
+      "n. 丝绸，真丝"
+    ],
+    "usphone": "sɪlk",
+    "ukphone": "sɪlk"
+  },
+  {
+    "name": "wool",
+    "trans": [
+      "n. 羊毛，毛料"
+    ],
+    "usphone": "wʊl",
+    "ukphone": "wʊl"
+  },
+  {
+    "name": "cashmere",
+    "trans": [
+      "n. 羊绒"
+    ],
+    "usphone": "ˈkæʒmɪr",
+    "ukphone": "ˈkæʃmɪə"
+  },
+  {
+    "name": "denim",
+    "trans": [
+      "n. 牛仔布"
+    ],
+    "usphone": "ˈdenɪm",
+    "ukphone": "ˈdenɪm"
+  },
+  {
+    "name": "corduroy",
+    "trans": [
+      "n. 灯芯绒"
+    ],
+    "usphone": "ˈkɔːrdərɔɪ",
+    "ukphone": "ˈkɔːdərɔɪ"
+  },
+  {
+    "name": "velvet",
+    "trans": [
+      "n. 天鹅绒，丝绒"
+    ],
+    "usphone": "ˈvelvɪt",
+    "ukphone": "ˈvelvɪt"
+  },
+  {
+    "name": "fleece",
+    "trans": [
+      "n. 抓绒，摇粒绒"
+    ],
+    "usphone": "fliːs",
+    "ukphone": "fliːs"
+  },
+  {
+    "name": "leather",
+    "trans": [
+      "n. 皮革"
+    ],
+    "usphone": "ˈleðər",
+    "ukphone": "ˈleðə"
+  },
+  {
+    "name": "suede",
+    "trans": [
+      "n. 绒面革，麂皮"
+    ],
+    "usphone": "sweɪd",
+    "ukphone": "sweɪd"
+  },
+  {
+    "name": "nylon",
+    "trans": [
+      "n. 尼龙"
+    ],
+    "usphone": "ˈnaɪlɑːn",
+    "ukphone": "ˈnaɪlɒn"
+  },
+  {
+    "name": "polyester",
+    "trans": [
+      "n. 涤纶，聚酯纤维"
+    ],
+    "usphone": "ˌpɑːliˈestər",
+    "ukphone": "ˌpɒliˈestə"
+  },
+  {
+    "name": "spandex",
+    "trans": [
+      "n. 氨纶，弹性纤维"
+    ],
+    "usphone": "ˈspændeks",
+    "ukphone": "ˈspændeks"
+  },
+  {
+    "name": "striped",
+    "trans": [
+      "adj. 有条纹的"
+    ],
+    "usphone": "straɪpt",
+    "ukphone": "straɪpt"
+  },
+  {
+    "name": "plaid",
+    "trans": [
+      "n. 格子图案",
+      "adj. 格子的（英式多用 tartan 或 check）"
+    ],
+    "usphone": "plæd",
+    "ukphone": "plæd"
+  },
+  {
+    "name": "polka dot",
+    "trans": [
+      "圆点图案，波点"
+    ],
+    "usphone": "ˈpoʊlkə ˈdɑːt",
+    "ukphone": "ˈpɒlkə ˈdɒt"
+  },
+  {
+    "name": "floral",
+    "trans": [
+      "adj. 碎花的，花卉图案的"
+    ],
+    "usphone": "ˈflɔːrəl",
+    "ukphone": "ˈflɔːrəl"
+  },
+  {
+    "name": "solid color",
+    "trans": [
+      "纯色"
+    ],
+    "usphone": "ˈsɑːlɪd ˈkʌlər",
+    "ukphone": "ˈsɒlɪd ˈkʌlə"
+  },
+  {
+    "name": "baggy",
+    "trans": [
+      "adj. 宽松的，肥大的"
+    ],
+    "usphone": "ˈbæɡi",
+    "ukphone": "ˈbæɡi"
+  },
+  {
+    "name": "snug",
+    "trans": [
+      "adj. 贴身的；温暖舒适的"
+    ],
+    "usphone": "snʌɡ",
+    "ukphone": "snʌɡ"
+  },
+  {
+    "name": "slim-fit",
+    "trans": [
+      "adj. 修身的"
+    ],
+    "usphone": "ˌslɪmˈfɪt",
+    "ukphone": "ˌslɪmˈfɪt"
+  },
+  {
+    "name": "stretchy",
+    "trans": [
+      "adj. 有弹性的"
+    ],
+    "usphone": "ˈstretʃi",
+    "ukphone": "ˈstretʃi"
+  },
+  {
+    "name": "breathable",
+    "trans": [
+      "adj. 透气的"
+    ],
+    "usphone": "ˈbriːðəbl",
+    "ukphone": "ˈbriːðəbl"
+  },
+  {
+    "name": "waterproof",
+    "trans": [
+      "adj. 防水的"
+    ],
+    "usphone": "ˈwɔːtərpruːf",
+    "ukphone": "ˈwɔːtəpruːf"
+  },
+  {
+    "name": "wrinkle-free",
+    "trans": [
+      "adj. 免熨的，不易皱的"
+    ],
+    "usphone": "ˌrɪŋklˈfriː",
+    "ukphone": "ˌrɪŋklˈfriː"
+  },
+  {
+    "name": "worn-out",
+    "trans": [
+      "adj. 穿旧的，穿破的"
+    ],
+    "usphone": "ˌwɔːrnˈaʊt",
+    "ukphone": "ˌwɔːnˈaʊt"
+  },
+  {
+    "name": "secondhand",
+    "trans": [
+      "adj. 二手的"
+    ],
+    "usphone": "ˌsekəndˈhænd",
+    "ukphone": "ˌsekəndˈhænd"
+  },
+  {
+    "name": "matching",
+    "trans": [
+      "adj. 相配的，成套的"
+    ],
+    "usphone": "ˈmætʃɪŋ",
+    "ukphone": "ˈmætʃɪŋ"
+  },
+  {
+    "name": "try on",
+    "trans": [
+      "试穿"
+    ],
+    "usphone": "ˈtraɪ ˈɑːn",
+    "ukphone": "ˈtraɪ ˈɒn"
+  },
+  {
+    "name": "fitting room",
+    "trans": [
+      "试衣间"
+    ],
+    "usphone": "ˈfɪtɪŋ ˈruːm",
+    "ukphone": "ˈfɪtɪŋ ˈruːm"
+  },
+  {
+    "name": "tailor",
+    "trans": [
+      "n. 裁缝",
+      "v. 专门制作"
+    ],
+    "usphone": "ˈteɪlər",
+    "ukphone": "ˈteɪlə"
+  },
+  {
+    "name": "alteration",
+    "trans": [
+      "n. （衣服的）修改；改变"
+    ],
+    "usphone": "ˌɔːltəˈreɪʃn",
+    "ukphone": "ˌɔːltəˈreɪʃn"
+  },
+  {
+    "name": "sew",
+    "trans": [
+      "v. 缝，缝制"
+    ],
+    "usphone": "soʊ",
+    "ukphone": "səʊ"
+  },
+  {
+    "name": "mend",
+    "trans": [
+      "v. 缝补，修补"
+    ],
+    "usphone": "mend",
+    "ukphone": "mend"
+  },
+  {
+    "name": "patch",
+    "trans": [
+      "n. 补丁",
+      "v. 打补丁"
+    ],
+    "usphone": "pætʃ",
+    "ukphone": "pætʃ"
+  },
+  {
+    "name": "needle",
+    "trans": [
+      "n. 针"
+    ],
+    "usphone": "ˈniːdl",
+    "ukphone": "ˈniːdl"
+  },
+  {
+    "name": "thread",
+    "trans": [
+      "n. 线",
+      "v. 穿（针）"
+    ],
+    "usphone": "θred",
+    "ukphone": "θred"
+  },
+  {
+    "name": "sewing machine",
+    "trans": [
+      "缝纫机"
+    ],
+    "usphone": "ˈsoʊɪŋ məˈʃiːn",
+    "ukphone": "ˈsəʊɪŋ məˈʃiːn"
+  },
+  {
+    "name": "get dressed",
+    "trans": [
+      "穿好衣服"
+    ],
+    "usphone": "ˈɡet ˈdrest",
+    "ukphone": "ˈɡet ˈdrest"
+  },
+  {
+    "name": "put on makeup",
+    "trans": [
+      "化妆"
+    ],
+    "usphone": "ˈpʊt ɑːn ˈmeɪkʌp",
+    "ukphone": "ˈpʊt ɒn ˈmeɪkʌp"
+  },
+  {
+    "name": "alarm clock",
+    "trans": [
+      "闹钟"
+    ],
+    "usphone": "əˈlɑːrm ˈklɑːk",
+    "ukphone": "əˈlɑːm ˈklɒk"
+  },
+  {
+    "name": "oversleep",
+    "trans": [
+      "v. 睡过头"
+    ],
+    "usphone": "ˌoʊvərˈsliːp",
+    "ukphone": "ˌəʊvəˈsliːp"
+  },
+  {
+    "name": "sleep in",
+    "trans": [
+      "睡懒觉"
+    ],
+    "usphone": "ˈsliːp ˈɪn",
+    "ukphone": "ˈsliːp ˈɪn"
+  },
+  {
+    "name": "take a nap",
+    "trans": [
+      "小睡，睡午觉"
+    ],
+    "usphone": "ˈteɪk ə ˈnæp",
+    "ukphone": "ˈteɪk ə ˈnæp"
+  },
+  {
+    "name": "doze off",
+    "trans": [
+      "打瞌睡，不知不觉睡着"
+    ],
+    "usphone": "ˈdoʊz ˈɔːf",
+    "ukphone": "ˈdəʊz ˈɒf"
+  },
+  {
+    "name": "stay up late",
+    "trans": [
+      "熬夜"
+    ],
+    "usphone": "ˈsteɪ ˈʌp ˈleɪt",
+    "ukphone": "ˈsteɪ ˈʌp ˈleɪt"
+  },
+  {
+    "name": "commute",
+    "trans": [
+      "v. 通勤",
+      "n. 通勤路程"
+    ],
+    "usphone": "kəˈmjuːt",
+    "ukphone": "kəˈmjuːt"
+  },
+  {
+    "name": "run errands",
+    "trans": [
+      "跑腿，出门办杂事"
+    ],
+    "usphone": "ˈrʌn ˈerəndz",
+    "ukphone": "ˈrʌn ˈerəndz"
+  },
+  {
+    "name": "grocery shopping",
+    "trans": [
+      "买菜，买日用品"
+    ],
+    "usphone": "ˈɡroʊsəri ˈʃɑːpɪŋ",
+    "ukphone": "ˈɡrəʊsəri ˈʃɒpɪŋ"
+  },
+  {
+    "name": "grocery list",
+    "trans": [
+      "买菜清单"
+    ],
+    "usphone": "ˈɡroʊsəri ˈlɪst",
+    "ukphone": "ˈɡrəʊsəri ˈlɪst"
+  },
+  {
+    "name": "expiration date",
+    "trans": [
+      "过期日，保质期"
+    ],
+    "usphone": "ˌekspəˈreɪʃn ˈdeɪt",
+    "ukphone": "ˌekspəˈreɪʃən ˈdeɪt"
+  },
+  {
+    "name": "parcel",
+    "trans": [
+      "n. 包裹"
+    ],
+    "usphone": "ˈpɑːrsl",
+    "ukphone": "ˈpɑːsl"
+  },
+  {
+    "name": "courier",
+    "trans": [
+      "n. 快递员，快递公司"
+    ],
+    "usphone": "ˈkʊriər",
+    "ukphone": "ˈkʊriə"
+  },
+  {
+    "name": "unpack",
+    "trans": [
+      "v. 打开行李，拆开（包裹）"
+    ],
+    "usphone": "ˌʌnˈpæk",
+    "ukphone": "ˌʌnˈpæk"
+  },
+  {
+    "name": "walk the dog",
+    "trans": [
+      "遛狗"
+    ],
+    "usphone": "ˈwɔːk ðə ˈdɔːɡ",
+    "ukphone": "ˈwɔːk ðə ˈdɒɡ"
+  },
+  {
+    "name": "litter box",
+    "trans": [
+      "猫砂盆"
+    ],
+    "usphone": "ˈlɪtər ˈbɑːks",
+    "ukphone": "ˈlɪtə ˈbɒks"
+  },
+  {
+    "name": "water the plants",
+    "trans": [
+      "浇花"
+    ],
+    "usphone": "ˈwɔːtər ðə ˈplænts",
+    "ukphone": "ˈwɔːtə ðə ˈplɑːnts"
+  },
+  {
+    "name": "landlord",
+    "trans": [
+      "n. 房东"
+    ],
+    "usphone": "ˈlændlɔːrd",
+    "ukphone": "ˈlændlɔːd"
+  },
+  {
+    "name": "tenant",
+    "trans": [
+      "n. 租客"
+    ],
+    "usphone": "ˈtenənt",
+    "ukphone": "ˈtenənt"
+  },
+  {
+    "name": "roommate",
+    "trans": [
+      "n. 室友"
+    ],
+    "usphone": "ˈruːmmeɪt",
+    "ukphone": "ˈruːmmeɪt"
+  },
+  {
+    "name": "rent",
+    "trans": [
+      "n. 房租",
+      "v. 租"
+    ],
+    "usphone": "rent",
+    "ukphone": "rent"
+  },
+  {
+    "name": "lease",
+    "trans": [
+      "n. 租约",
+      "v. 租用"
+    ],
+    "usphone": "liːs",
+    "ukphone": "liːs"
+  },
+  {
+    "name": "housewarming party",
+    "trans": [
+      "乔迁聚会，暖房聚会"
+    ],
+    "usphone": "ˈhaʊswɔːrmɪŋ ˈpɑːrti",
+    "ukphone": "ˈhaʊswɔːmɪŋ ˈpɑːti"
+  },
+  {
+    "name": "lock up",
+    "trans": [
+      "锁好门窗"
+    ],
+    "usphone": "ˈlɑːk ˈʌp",
+    "ukphone": "ˈlɒk ˈʌp"
+  }
+]

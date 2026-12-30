@@ -6430,6 +6430,25 @@
       ],
       "k": "diff",
       "m": "assemble 把汇编码转机器码，不同于编译。"
+    },
+    {
+      "for": [
+        "v. 组装；集合"
+      ],
+      "en": "It took me two hours to assemble the bookshelf.",
+      "zh": "我花了两个小时才把书架组装好。",
+      "c": [
+        [
+          "assemble furniture",
+          "组装家具"
+        ],
+        [
+          "easy to assemble",
+          "容易组装"
+        ]
+      ],
+      "k": "diff",
+      "m": "assemble 组装，resemble 像"
     }
   ],
   "assembly": [
@@ -9852,6 +9871,25 @@
       ],
       "k": "use",
       "m": "烹饪义指快速搅打鸡蛋、奶油，使其均匀起泡。"
+    },
+    {
+      "for": [
+        "v. 搅打（鸡蛋等）；打败"
+      ],
+      "en": "Beat two eggs in a bowl.",
+      "zh": "在碗里打两个鸡蛋。",
+      "c": [
+        [
+          "beat the eggs",
+          "打散鸡蛋"
+        ],
+        [
+          "beat until smooth",
+          "搅打至顺滑"
+        ]
+      ],
+      "k": "use",
+      "m": "过去式也是 beat，过去分词 beaten"
     }
   ],
   "become": [
@@ -19525,6 +19563,26 @@
       ],
       "k": "diff",
       "m": "chop是带骨厚肉片，ribs指肋排"
+    },
+    {
+      "for": [
+        "v. 切碎，剁"
+      ],
+      "en": "She chopped the carrots into small pieces.",
+      "zh": "她把胡萝卜切成小块。",
+      "form": "chopped",
+      "c": [
+        [
+          "chop the onion",
+          "切碎洋葱"
+        ],
+        [
+          "chop up",
+          "切碎"
+        ]
+      ],
+      "k": "spell",
+      "m": "双写 p：chopped, chopping"
     }
   ],
   "chord": [
@@ -24408,6 +24466,25 @@
       ],
       "k": "diff",
       "m": "shampoo用于清洁，conditioner用于柔顺"
+    },
+    {
+      "for": [
+        "n. 护发素"
+      ],
+      "en": "Leave the conditioner in your hair for two minutes, then rinse.",
+      "zh": "护发素在头发上停留两分钟，再冲洗干净。",
+      "c": [
+        [
+          "hair conditioner",
+          "护发素"
+        ],
+        [
+          "use conditioner",
+          "用护发素"
+        ]
+      ],
+      "k": "use",
+      "m": "空调是 air conditioner"
     }
   ],
   "conduct": [
@@ -36836,6 +36913,23 @@
       ],
       "k": "diff",
       "m": "cordon 只停止调度，drain 还会驱逐 Pod。"
+    },
+    {
+      "for": [
+        "v. 沥干，沥掉水 n. 下水道"
+      ],
+      "en": "Drain the noodles and put them in a bowl.",
+      "zh": "把面条沥干，盛到碗里。",
+      "c": [
+        [
+          "drain the pasta",
+          "沥干意面"
+        ],
+        [
+          "a blocked drain",
+          "堵塞的下水道"
+        ]
+      ]
     }
   ],
   "dramatic": [
@@ -47376,6 +47470,25 @@
       ],
       "k": "diff",
       "m": "flush 是把缓冲数据写出或清掉，不同于 refresh。"
+    },
+    {
+      "for": [
+        "v. 冲（马桶）；脸红"
+      ],
+      "en": "Don't forget to flush the toilet.",
+      "zh": "别忘了冲马桶。",
+      "c": [
+        [
+          "flush the toilet",
+          "冲马桶"
+        ],
+        [
+          "flush it down",
+          "把它冲下去"
+        ]
+      ],
+      "k": "use",
+      "m": "也可以指脸红"
     }
   ],
   "fluster": [
@@ -47662,6 +47775,25 @@
       ],
       "k": "diff",
       "m": "fold 是褶痕；作“羊栏”时是另一义。"
+    },
+    {
+      "for": [
+        "v. 折叠，叠"
+      ],
+      "en": "Can you help me fold the clothes?",
+      "zh": "你能帮我叠一下衣服吗？",
+      "c": [
+        [
+          "fold clothes",
+          "叠衣服"
+        ],
+        [
+          "fold the blanket",
+          "叠毯子"
+        ]
+      ],
+      "k": "use",
+      "m": "fold up 是“叠起来”"
     }
   ],
   "folk": [
@@ -61802,6 +61934,25 @@
       ],
       "k": "spell",
       "m": "ironing 读 /ˈaɪənɪŋ/，不读“艾让”式。"
+    },
+    {
+      "for": [
+        "v. 熨烫 n. 熨斗；铁"
+      ],
+      "en": "I need to iron my shirt before the meeting.",
+      "zh": "开会前我得熨一下衬衫。",
+      "c": [
+        [
+          "iron a shirt",
+          "熨衬衫"
+        ],
+        [
+          "a steam iron",
+          "蒸汽熨斗"
+        ]
+      ],
+      "k": "spell",
+      "m": "r 几乎跳过：美音 /ˈaɪərn/，英音 /ˈaɪən/"
     }
   ],
   "issue": [
@@ -64871,6 +65022,26 @@
       ],
       "k": "diff",
       "m": "leak指漏液漏气的孔；法律漏洞用loophole。"
+    },
+    {
+      "for": [
+        "v. 漏水 n. 漏洞，漏水处"
+      ],
+      "en": "The pipe under the sink is leaking.",
+      "zh": "水槽下面的水管在漏水。",
+      "form": "leaking",
+      "c": [
+        [
+          "a water leak",
+          "漏水"
+        ],
+        [
+          "fix a leak",
+          "修理漏水处"
+        ]
+      ],
+      "k": "diff",
+      "m": "leak 漏，leek 韭葱，两词同音"
     }
   ],
   "lean": [
@@ -67431,6 +67602,26 @@
           "装入数据"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. （洗衣机一次洗的）一批衣物；负荷 v. 装载"
+      ],
+      "en": "I have two loads of laundry to do today.",
+      "zh": "我今天有两批衣服要洗。",
+      "form": "loads",
+      "c": [
+        [
+          "a load of laundry",
+          "一批要洗的衣服"
+        ],
+        [
+          "a full load",
+          "满满一桶"
+        ]
+      ],
+      "k": "use",
+      "m": "作动词是“装载”"
     }
   ],
   "loaded": [
@@ -75289,6 +75480,25 @@
       ],
       "k": "use",
       "m": "名词兼指“钉子”和“指甲”。"
+    },
+    {
+      "for": [
+        "n. 钉子；指甲 v. 钉"
+      ],
+      "en": "He hammered a nail into the wall to hang the picture.",
+      "zh": "他在墙上钉了一颗钉子来挂画。",
+      "c": [
+        [
+          "hammer a nail",
+          "钉钉子"
+        ],
+        [
+          "nail polish",
+          "指甲油"
+        ]
+      ],
+      "k": "use",
+      "m": "名词兼指“钉子”和“指甲”"
     }
   ],
   "naked": [
@@ -80235,6 +80445,25 @@
       ],
       "k": "use",
       "m": "表“发泄途径”常用 outlet for"
+    },
+    {
+      "for": [
+        "n. 电源插座（英式 socket）；经销店，出口"
+      ],
+      "en": "Is there an outlet near the bed to charge my phone?",
+      "zh": "床边有插座可以给手机充电吗？",
+      "c": [
+        [
+          "a power outlet",
+          "电源插座"
+        ],
+        [
+          "an outlet store",
+          "工厂直销店"
+        ]
+      ],
+      "k": "use",
+      "m": "美式说 outlet，英式说 socket"
     }
   ],
   "outlier": [
@@ -85579,6 +85808,25 @@
       ],
       "k": "diff",
       "m": "pitcher还指棒球投手；picture是图画。"
+    },
+    {
+      "for": [
+        "n. （带把手的）大水壶（英式 jug）；（棒球）投手"
+      ],
+      "en": "There is a pitcher of iced tea on the table.",
+      "zh": "桌上有一大壶冰茶。",
+      "c": [
+        [
+          "a pitcher of water",
+          "一壶水"
+        ],
+        [
+          "a glass pitcher",
+          "玻璃水壶"
+        ]
+      ],
+      "k": "use",
+      "m": "美式说 pitcher，英式说 jug"
     }
   ],
   "pitiful": [
@@ -93712,6 +93960,25 @@
       ],
       "k": "diff",
       "m": "radiator 是散热器，radiation 是辐射。"
+    },
+    {
+      "for": [
+        "n. 暖气片；（汽车的）散热器"
+      ],
+      "en": "She dried her socks on the radiator.",
+      "zh": "她把袜子放在暖气片上烤干。",
+      "c": [
+        [
+          "turn on the radiator",
+          "打开暖气片"
+        ],
+        [
+          "a warm radiator",
+          "热乎的暖气片"
+        ]
+      ],
+      "k": "split",
+      "m": "radiate（散发）+ -or"
     }
   ],
   "rage": [
@@ -103690,6 +103957,25 @@
           "我看见他了。"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 锯子 v. 锯"
+      ],
+      "en": "He cut the board in half with a saw.",
+      "zh": "他用锯子把木板锯成两半。",
+      "c": [
+        [
+          "a hand saw",
+          "手锯"
+        ],
+        [
+          "saw off a branch",
+          "锯掉树枝"
+        ]
+      ],
+      "k": "use",
+      "m": "也是 see 的过去式"
     }
   ],
   "say": [
@@ -104566,6 +104852,23 @@
       ],
       "k": "use",
       "m": "scrambled eggs 指炒蛋"
+    },
+    {
+      "for": [
+        "v. 炒（蛋）；争抢，攀爬"
+      ],
+      "en": "I'll scramble some eggs for breakfast.",
+      "zh": "我来炒几个鸡蛋当早餐。",
+      "c": [
+        [
+          "scrambled eggs",
+          "炒蛋"
+        ],
+        [
+          "scramble for seats",
+          "争抢座位"
+        ]
+      ]
     }
   ],
   "scrap": [
@@ -105074,6 +105377,25 @@
       ],
       "k": "use",
       "m": "调味常用season sth with sth。"
+    },
+    {
+      "for": [
+        "v. 给……调味 n. 季节"
+      ],
+      "en": "Season the steak with salt and pepper.",
+      "zh": "用盐和胡椒给牛排调味。",
+      "c": [
+        [
+          "season with salt",
+          "用盐调味"
+        ],
+        [
+          "season to taste",
+          "按口味调味"
+        ]
+      ],
+      "k": "use",
+      "m": "最常见的意思是名词“季节”"
     }
   ],
   "seasoned": [
@@ -108696,6 +109018,25 @@
       ],
       "k": "use",
       "m": "a shred of多用于否定句，表示丝毫没有。"
+    },
+    {
+      "for": [
+        "v. 切丝，撕碎"
+      ],
+      "en": "Shred the cabbage and mix it with salt.",
+      "zh": "把卷心菜切丝，拌上盐。",
+      "c": [
+        [
+          "shred the carrots",
+          "胡萝卜切丝"
+        ],
+        [
+          "shredded pork",
+          "肉丝"
+        ]
+      ],
+      "k": "spell",
+      "m": "过去式 shredded 要双写 d"
     }
   ],
   "shredded": [
@@ -117138,6 +117479,25 @@
           "纸吸管"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 吸管；稻草"
+      ],
+      "en": "She drank the juice through a straw.",
+      "zh": "她用吸管喝果汁。",
+      "c": [
+        [
+          "a paper straw",
+          "纸吸管"
+        ],
+        [
+          "the last straw",
+          "最后一根稻草"
+        ]
+      ],
+      "k": "diff",
+      "m": "straw 吸管，draw 画，别拼错"
     }
   ],
   "streak": [
@@ -119082,6 +119442,25 @@
       ],
       "k": "diff",
       "m": "suit 指合适、相配；fit 指尺寸合身"
+    },
+    {
+      "for": [
+        "n. 西装，西服 v. 适合"
+      ],
+      "en": "He wears a suit and tie to work.",
+      "zh": "他穿西装打领带上班。",
+      "c": [
+        [
+          "wear a suit",
+          "穿西装"
+        ],
+        [
+          "a dark suit",
+          "深色西装"
+        ]
+      ],
+      "k": "diff",
+      "m": "suit 整套西装，suite 套房"
     }
   ],
   "sum": [
@@ -124557,6 +124936,25 @@
       ],
       "k": "diff",
       "m": "指生物组织时常不可数；a tissue 是一张纸巾"
+    },
+    {
+      "for": [
+        "n. 纸巾，面巾纸"
+      ],
+      "en": "She took a tissue from the box and wiped her nose.",
+      "zh": "她从盒子里抽了一张纸巾擦鼻子。",
+      "c": [
+        [
+          "a box of tissues",
+          "一盒纸巾"
+        ],
+        [
+          "a pack of tissues",
+          "一包纸巾"
+        ]
+      ],
+      "k": "use",
+      "m": "也可以指生物组织"
     }
   ],
   "title": [
@@ -130146,6 +130544,25 @@
       ],
       "k": "use",
       "m": "vest 权力 in 人，或 vest 人 with 权力。"
+    },
+    {
+      "for": [
+        "n. 马甲，背心（英式 waistcoat）"
+      ],
+      "en": "He wore a vest with his suit.",
+      "zh": "他穿了一件马甲配西装。",
+      "c": [
+        [
+          "a down vest",
+          "羽绒马甲"
+        ],
+        [
+          "a life vest",
+          "救生衣"
+        ]
+      ],
+      "k": "use",
+      "m": "英式的 vest 指贴身背心"
     }
   ],
   "vibe": [
@@ -134082,6 +134499,25 @@
       ],
       "k": "spell",
       "m": "w 不发音；英式扳手多用 spanner。"
+    },
+    {
+      "for": [
+        "n. 扳手（英式 spanner） v. 猛拧"
+      ],
+      "en": "Hand me the wrench so I can tighten this pipe.",
+      "zh": "把扳手递给我，我来把水管拧紧。",
+      "c": [
+        [
+          "an adjustable wrench",
+          "活动扳手"
+        ],
+        [
+          "a pipe wrench",
+          "管钳"
+        ]
+      ],
+      "k": "spell",
+      "m": "w 不发音"
     }
   ],
   "wrest": [
@@ -136299,6 +136735,23 @@
       ],
       "k": "use",
       "m": "React 中自定义钩子的名称须以 use 开头"
+    },
+    {
+      "for": [
+        "n. 挂钩，钩子"
+      ],
+      "en": "Hang your keys on the hook.",
+      "zh": "把钥匙挂在挂钩上。",
+      "c": [
+        [
+          "a wall hook",
+          "墙上的挂钩"
+        ],
+        [
+          "a coat hook",
+          "衣帽钩"
+        ]
+      ]
     }
   ],
   "reactivity": [
@@ -146804,6 +147257,25 @@
           "抓绒外套"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 抓绒，摇粒绒"
+      ],
+      "en": "I put on a fleece jacket because it was windy.",
+      "zh": "风很大，我穿上了一件抓绒外套。",
+      "c": [
+        [
+          "a fleece jacket",
+          "抓绒外套"
+        ],
+        [
+          "fleece-lined",
+          "加绒的"
+        ]
+      ],
+      "k": "use",
+      "m": "本义是“羊毛”"
     }
   ],
   "floppy": [
@@ -152003,6 +152475,712 @@
       ],
       "k": "use",
       "m": "std 是 standard（标准）的缩写。"
+    }
+  ],
+  "microwave": [
+    {
+      "for": [
+        "n. 微波炉 v. 用微波炉加热"
+      ],
+      "en": "You can heat up the soup in the microwave.",
+      "zh": "你可以用微波炉把汤热一下。",
+      "c": [
+        [
+          "in the microwave",
+          "在微波炉里"
+        ],
+        [
+          "microwave a meal",
+          "用微波炉热饭"
+        ]
+      ],
+      "k": "split",
+      "m": "micro（微）+ wave（波）"
+    }
+  ],
+  "dishwasher": [
+    {
+      "for": [
+        "n. 洗碗机"
+      ],
+      "en": "Put the dirty plates in the dishwasher.",
+      "zh": "把脏盘子放进洗碗机。",
+      "c": [
+        [
+          "load the dishwasher",
+          "把碗放进洗碗机"
+        ],
+        [
+          "run the dishwasher",
+          "开洗碗机"
+        ]
+      ],
+      "k": "use",
+      "m": "也可以指洗碗的人"
+    }
+  ],
+  "steamer": [
+    {
+      "for": [
+        "n. 蒸锅，蒸笼"
+      ],
+      "en": "She cooked the buns in a bamboo steamer.",
+      "zh": "她用竹蒸笼蒸包子。",
+      "c": [
+        [
+          "a bamboo steamer",
+          "竹蒸笼"
+        ],
+        [
+          "a rice steamer",
+          "蒸饭锅"
+        ]
+      ],
+      "k": "use",
+      "m": "还可以指汽船"
+    }
+  ],
+  "whisk": [
+    {
+      "for": [
+        "n. 打蛋器 v. 搅打"
+      ],
+      "en": "Use a whisk to beat the eggs.",
+      "zh": "用打蛋器把鸡蛋打散。",
+      "c": [
+        [
+          "whisk the eggs",
+          "打蛋"
+        ],
+        [
+          "a balloon whisk",
+          "手动打蛋器"
+        ]
+      ],
+      "k": "use",
+      "m": "名词是打蛋器，动词是搅打"
+    }
+  ],
+  "coaster": [
+    {
+      "for": [
+        "n. 杯垫；过山车"
+      ],
+      "en": "Please put your glass on a coaster.",
+      "zh": "请把杯子放在杯垫上。",
+      "c": [
+        [
+          "a drink coaster",
+          "杯垫"
+        ],
+        [
+          "a set of coasters",
+          "一套杯垫"
+        ]
+      ],
+      "k": "use",
+      "m": "过山车是 roller coaster"
+    }
+  ],
+  "canister": [
+    {
+      "for": [
+        "n. （存放茶叶、咖啡等的）带盖小罐"
+      ],
+      "en": "She keeps the tea in a metal canister.",
+      "zh": "她把茶叶放在一个金属罐里。",
+      "c": [
+        [
+          "a tea canister",
+          "茶叶罐"
+        ],
+        [
+          "an airtight canister",
+          "密封罐"
+        ]
+      ],
+      "k": "diff",
+      "m": "canister 带盖，易拉罐用 can"
+    }
+  ],
+  "spatula": [
+    {
+      "for": [
+        "n. 锅铲，刮刀"
+      ],
+      "en": "Turn the pancake over with a spatula.",
+      "zh": "用锅铲把薄饼翻个面。",
+      "c": [
+        [
+          "flip with a spatula",
+          "用锅铲翻面"
+        ],
+        [
+          "a rubber spatula",
+          "橡皮刮刀"
+        ]
+      ]
+    }
+  ],
+  "dice": [
+    {
+      "for": [
+        "v. 切丁 n. 骰子"
+      ],
+      "en": "Dice the tomatoes and add them to the pan.",
+      "zh": "把西红柿切丁，放进锅里。",
+      "c": [
+        [
+          "dice the carrots",
+          "把胡萝卜切丁"
+        ],
+        [
+          "diced chicken",
+          "鸡丁"
+        ]
+      ],
+      "k": "use",
+      "m": "作名词是“骰子”"
+    }
+  ],
+  "carve": [
+    {
+      "for": [
+        "v. 把（熟肉）切成片；雕刻"
+      ],
+      "en": "Dad carved the roast duck at the table.",
+      "zh": "爸爸在餐桌上把烤鸭切成片。",
+      "form": "carved",
+      "c": [
+        [
+          "carve the turkey",
+          "切火鸡"
+        ],
+        [
+          "carve a statue",
+          "雕刻塑像"
+        ]
+      ],
+      "k": "diff",
+      "m": "carve 切大块熟肉，slice 泛指切片"
+    }
+  ],
+  "sprinkle": [
+    {
+      "for": [
+        "v. 撒（盐、糖等）"
+      ],
+      "en": "Sprinkle some salt on the eggs.",
+      "zh": "在鸡蛋上撒一点盐。",
+      "c": [
+        [
+          "sprinkle with sugar",
+          "撒上糖"
+        ],
+        [
+          "sprinkle on top",
+          "撒在上面"
+        ]
+      ],
+      "k": "diff",
+      "m": "sprinkle 撒少量，spray 喷"
+    }
+  ],
+  "drizzle": [
+    {
+      "for": [
+        "v. 淋上（油、酱汁等） n. 毛毛雨"
+      ],
+      "en": "Drizzle a little sesame oil over the tofu.",
+      "zh": "在豆腐上淋一点香油。",
+      "c": [
+        [
+          "drizzle with honey",
+          "淋上蜂蜜"
+        ],
+        [
+          "light drizzle",
+          "蒙蒙细雨"
+        ]
+      ],
+      "k": "use",
+      "m": "作名词是“毛毛雨”"
+    }
+  ],
+  "coat": [
+    {
+      "for": [
+        "v. 裹上一层（面粉等） n. 外套"
+      ],
+      "en": "Coat the chicken with flour before you fry it.",
+      "zh": "炸之前，先给鸡肉裹上一层面粉。",
+      "c": [
+        [
+          "coat with flour",
+          "裹上面粉"
+        ],
+        [
+          "coat the pan with oil",
+          "给锅抹一层油"
+        ]
+      ],
+      "k": "use",
+      "m": "最常见的意思是名词“外套”"
+    }
+  ],
+  "blanch": [
+    {
+      "for": [
+        "v. 焯水"
+      ],
+      "en": "Blanch the spinach for one minute and drain it.",
+      "zh": "把菠菜焯水一分钟，再沥干。",
+      "c": [
+        [
+          "blanch vegetables",
+          "焯蔬菜"
+        ],
+        [
+          "blanched almonds",
+          "去皮杏仁"
+        ]
+      ],
+      "k": "use",
+      "m": "也可以指脸色变白"
+    }
+  ],
+  "sear": [
+    {
+      "for": [
+        "v. 大火快煎（锁住表面）"
+      ],
+      "en": "Sear the steak on both sides in a very hot pan.",
+      "zh": "用很热的锅把牛排两面煎一下。",
+      "c": [
+        [
+          "sear the meat",
+          "大火煎肉"
+        ],
+        [
+          "pan-seared salmon",
+          "香煎三文鱼"
+        ]
+      ]
+    }
+  ],
+  "batter": [
+    {
+      "for": [
+        "n. 面糊 v. 连续猛击"
+      ],
+      "en": "Dip the shrimp in batter and fry them.",
+      "zh": "把虾裹上面糊再炸。",
+      "c": [
+        [
+          "pancake batter",
+          "薄饼面糊"
+        ],
+        [
+          "fried in batter",
+          "裹面糊炸的"
+        ]
+      ],
+      "k": "diff",
+      "m": "batter 能流动的面糊，dough 揉成的面团"
+    }
+  ],
+  "salmon": [
+    {
+      "for": [
+        "n. 三文鱼，鲑鱼"
+      ],
+      "en": "I ordered grilled salmon with rice.",
+      "zh": "我点了烤三文鱼配米饭。",
+      "c": [
+        [
+          "smoked salmon",
+          "烟熏三文鱼"
+        ],
+        [
+          "salmon fillet",
+          "三文鱼排"
+        ]
+      ],
+      "k": "spell",
+      "m": "l 不发音，读 /ˈsæmən/"
+    }
+  ],
+  "dresser": [
+    {
+      "for": [
+        "n. 五斗柜，抽屉柜"
+      ],
+      "en": "Your socks are in the top drawer of the dresser.",
+      "zh": "你的袜子在五斗柜最上面的抽屉里。",
+      "c": [
+        [
+          "a bedroom dresser",
+          "卧室五斗柜"
+        ],
+        [
+          "dresser drawer",
+          "五斗柜抽屉"
+        ]
+      ],
+      "k": "use",
+      "m": "英式的 dresser 指碗橱"
+    }
+  ],
+  "comforter": [
+    {
+      "for": [
+        "n. 厚被子（英式 duvet）"
+      ],
+      "en": "It's cold tonight, so I got out a thick comforter.",
+      "zh": "今晚很冷，我拿出了一床厚被子。",
+      "c": [
+        [
+          "a down comforter",
+          "羽绒被"
+        ],
+        [
+          "a comforter set",
+          "床品套装"
+        ]
+      ],
+      "k": "use",
+      "m": "美式说法，英式说 duvet"
+    }
+  ],
+  "wrinkle": [
+    {
+      "for": [
+        "n. 皱褶 v. 起皱"
+      ],
+      "en": "There is a wrinkle in your shirt.",
+      "zh": "你的衬衫上有一道皱褶。",
+      "c": [
+        [
+          "full of wrinkles",
+          "皱巴巴的"
+        ],
+        [
+          "iron out the wrinkles",
+          "熨平皱褶"
+        ]
+      ],
+      "k": "spell",
+      "m": "开头的 w 不发音"
+    }
+  ],
+  "flick": [
+    {
+      "for": [
+        "v. 轻按，拨动（开关）"
+      ],
+      "en": "She flicked the switch and the light came on.",
+      "zh": "她轻轻一按开关，灯就亮了。",
+      "form": "flicked",
+      "c": [
+        [
+          "flick a switch",
+          "按开关"
+        ],
+        [
+          "flick on the light",
+          "开灯"
+        ]
+      ]
+    }
+  ],
+  "tights": [
+    {
+      "for": [
+        "n. 连裤袜"
+      ],
+      "en": "She wore black tights under her skirt.",
+      "zh": "她在裙子里面穿了一条黑色连裤袜。",
+      "c": [
+        [
+          "a pair of tights",
+          "一条连裤袜"
+        ],
+        [
+          "wool tights",
+          "羊毛连裤袜"
+        ]
+      ],
+      "k": "use",
+      "m": "恒用复数"
+    }
+  ],
+  "overalls": [
+    {
+      "for": [
+        "n. 背带裤（英式 dungarees）"
+      ],
+      "en": "The little boy looks cute in his denim overalls.",
+      "zh": "小男孩穿着牛仔背带裤，真可爱。",
+      "c": [
+        [
+          "denim overalls",
+          "牛仔背带裤"
+        ],
+        [
+          "a pair of overalls",
+          "一条背带裤"
+        ]
+      ],
+      "k": "use",
+      "m": "英式的 overalls 指连身工作服"
+    }
+  ],
+  "linen": [
+    {
+      "for": [
+        "n. 亚麻布"
+      ],
+      "en": "A linen shirt is cool in summer.",
+      "zh": "亚麻衬衫夏天穿很凉快。",
+      "c": [
+        [
+          "a linen shirt",
+          "亚麻衬衫"
+        ],
+        [
+          "bed linen",
+          "床单被罩"
+        ]
+      ],
+      "k": "use",
+      "m": "也统指床单、桌布等家用织物"
+    }
+  ],
+  "cotton": [
+    {
+      "for": [
+        "n. 棉，棉布"
+      ],
+      "en": "This T-shirt is one hundred percent cotton.",
+      "zh": "这件 T 恤是纯棉的。",
+      "c": [
+        [
+          "pure cotton",
+          "纯棉"
+        ],
+        [
+          "a cotton shirt",
+          "棉衬衫"
+        ]
+      ]
+    }
+  ],
+  "snug": [
+    {
+      "for": [
+        "adj. 贴身的；温暖舒适的"
+      ],
+      "en": "These gloves are nice and snug.",
+      "zh": "这副手套很贴手。",
+      "c": [
+        [
+          "a snug fit",
+          "贴身"
+        ],
+        [
+          "snug and warm",
+          "温暖舒适"
+        ]
+      ]
+    }
+  ],
+  "mend": [
+    {
+      "for": [
+        "v. 缝补，修补"
+      ],
+      "en": "She mended the hole in his sweater.",
+      "zh": "她把他毛衣上的破洞补好了。",
+      "form": "mended",
+      "c": [
+        [
+          "mend clothes",
+          "缝补衣服"
+        ],
+        [
+          "mend a hole",
+          "补破洞"
+        ]
+      ],
+      "k": "diff",
+      "m": "mend 多指缝补，repair 多指修机器"
+    }
+  ],
+  "soak": [
+    {
+      "for": [
+        "v. 浸泡"
+      ],
+      "en": "Soak the beans in water overnight before you cook them.",
+      "zh": "煮之前，先把豆子在水里泡一夜。",
+      "c": [
+        [
+          "soak the beans",
+          "泡豆子"
+        ],
+        [
+          "soak in water",
+          "泡在水里"
+        ]
+      ],
+      "k": "diff",
+      "m": "soak 浸泡，soap 肥皂"
+    }
+  ],
+  "simmer": [
+    {
+      "for": [
+        "v. 小火慢煮，煨"
+      ],
+      "en": "Let the soup simmer for an hour.",
+      "zh": "让汤小火煮一个小时。",
+      "c": [
+        [
+          "simmer the soup",
+          "小火煮汤"
+        ],
+        [
+          "simmer gently",
+          "文火慢煮"
+        ]
+      ],
+      "k": "diff",
+      "m": "simmer 微微冒泡，boil 大火煮开"
+    }
+  ],
+  "steam": [
+    {
+      "for": [
+        "v. 蒸 n. 蒸汽"
+      ],
+      "en": "Steam the fish for eight minutes.",
+      "zh": "把鱼蒸八分钟。",
+      "c": [
+        [
+          "steam the fish",
+          "蒸鱼"
+        ],
+        [
+          "steamed rice",
+          "白米饭"
+        ]
+      ],
+      "k": "use",
+      "m": "名词是“蒸汽”"
+    }
+  ],
+  "clove": [
+    {
+      "for": [
+        "n. （蒜的）一瓣；丁香"
+      ],
+      "en": "Add two cloves of garlic.",
+      "zh": "放两瓣大蒜。",
+      "form": "cloves",
+      "c": [
+        [
+          "a clove of garlic",
+          "一瓣大蒜"
+        ],
+        [
+          "ground cloves",
+          "丁香粉"
+        ]
+      ],
+      "k": "use",
+      "m": "作香料时指“丁香”"
+    }
+  ],
+  "lamb": [
+    {
+      "for": [
+        "n. 羊肉，羔羊肉"
+      ],
+      "en": "We had roast lamb for dinner.",
+      "zh": "我们晚饭吃了烤羊肉。",
+      "c": [
+        [
+          "roast lamb",
+          "烤羊肉"
+        ],
+        [
+          "lamb chops",
+          "羊排"
+        ]
+      ],
+      "k": "spell",
+      "m": "词尾的 b 不发音"
+    }
+  ],
+  "congee": [
+    {
+      "for": [
+        "n. 粥，稀饭"
+      ],
+      "en": "We had rice congee for breakfast this morning.",
+      "zh": "我们今天早餐喝的是白粥。",
+      "c": [
+        [
+          "rice congee",
+          "白粥"
+        ],
+        [
+          "a bowl of congee",
+          "一碗粥"
+        ]
+      ],
+      "k": "use",
+      "m": "也说 rice porridge"
+    }
+  ],
+  "dryer": [
+    {
+      "for": [
+        "n. 烘干机"
+      ],
+      "en": "Don't put that sweater in the dryer.",
+      "zh": "别把那件毛衣放进烘干机。",
+      "c": [
+        [
+          "in the dryer",
+          "在烘干机里"
+        ],
+        [
+          "a hair dryer",
+          "吹风机"
+        ]
+      ],
+      "k": "diff",
+      "m": "dryer 烘干机，drier 更干的"
+    }
+  ],
+  "belt": [
+    {
+      "for": [
+        "n. 皮带，腰带"
+      ],
+      "en": "These pants are loose, so I need a belt.",
+      "zh": "这条裤子有点松，我得系条皮带。",
+      "c": [
+        [
+          "a leather belt",
+          "皮带"
+        ],
+        [
+          "a seat belt",
+          "安全带"
+        ]
+      ]
     }
   ]
 }

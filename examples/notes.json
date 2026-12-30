@@ -658607,5 +658607,958 @@
   },
   "τmethod": {
     "none": "含符号的专业术语"
+  },
+  "stovetop": {
+    "c": [
+      [
+        "on the stovetop",
+        "在灶台上"
+      ],
+      [
+        "clean the stovetop",
+        "清洁灶台"
+      ]
+    ],
+    "k": "use",
+    "m": "美式说 stovetop，英式说 hob"
+  },
+  "range hood": {
+    "k": "use",
+    "m": "美式说法，英式说 cooker hood"
+  },
+  "gas stove": {
+    "k": "diff",
+    "m": "gas stove 用燃气，electric stove 用电"
+  },
+  "induction cooktop": {
+    "k": "use",
+    "m": "英式多说 induction hob"
+  },
+  "rice cooker": {
+    "none": "直观短语"
+  },
+  "pressure cooker": {
+    "none": "直观短语"
+  },
+  "slow cooker": {
+    "none": "直观短语"
+  },
+  "air fryer": {
+    "none": "直观短语"
+  },
+  "juicer": {
+    "c": [
+      [
+        "an electric juicer",
+        "电动榨汁机"
+      ],
+      [
+        "clean the juicer",
+        "清洗榨汁机"
+      ]
+    ],
+    "k": "split",
+    "m": "juice（果汁）+ -er（器具）"
+  },
+  "food processor": {
+    "none": "直观短语"
+  },
+  "water dispenser": {
+    "none": "直观短语"
+  },
+  "garbage disposal": {
+    "k": "use",
+    "m": "装在水槽下，把厨余打碎冲走"
+  },
+  "stockpot": {
+    "c": [
+      [
+        "a large stockpot",
+        "大汤锅"
+      ],
+      [
+        "simmer in a stockpot",
+        "用汤锅慢煮"
+      ]
+    ],
+    "k": "split",
+    "m": "stock（高汤）+ pot（锅）"
+  },
+  "cutting board": {
+    "k": "use",
+    "m": "美式 cutting，英式 chopping board"
+  },
+  "paring knife": {
+    "k": "diff",
+    "m": "pare 削皮，与 pair、pear 同音"
+  },
+  "knife sharpener": {
+    "none": "直观短语"
+  },
+  "peeler": {
+    "c": [
+      [
+        "a potato peeler",
+        "土豆削皮器"
+      ],
+      [
+        "a vegetable peeler",
+        "蔬菜削皮器"
+      ]
+    ],
+    "k": "split",
+    "m": "peel（削皮）+ -er（器具）"
+  },
+  "grater": {
+    "c": [
+      [
+        "a cheese grater",
+        "奶酪擦丝器"
+      ],
+      [
+        "a box grater",
+        "四面擦丝器"
+      ]
+    ],
+    "k": "split",
+    "m": "grate（擦成丝）+ -er（器具）"
+  },
+  "garlic press": {
+    "none": "直观短语"
+  },
+  "can opener": {
+    "k": "use",
+    "m": "美式 can opener，英式 tin opener"
+  },
+  "bottle opener": {
+    "k": "diff",
+    "m": "开葡萄酒软木塞用 corkscrew"
+  },
+  "mixing bowl": {
+    "none": "直观短语"
+  },
+  "measuring spoon": {
+    "none": "直观短语"
+  },
+  "baking sheet": {
+    "none": "直观短语"
+  },
+  "oven mitt": {
+    "none": "直观短语"
+  },
+  "placemat": {
+    "c": [
+      [
+        "a set of placemats",
+        "一套餐垫"
+      ],
+      [
+        "a bamboo placemat",
+        "竹餐垫"
+      ]
+    ],
+    "k": "split",
+    "m": "place（位置）+ mat（垫子）"
+  },
+  "serving spoon": {
+    "none": "直观短语"
+  },
+  "lunch box": {
+    "none": "直观短语"
+  },
+  "airtight container": {
+    "k": "split",
+    "m": "air（空气）+ tight（紧密）：不透气"
+  },
+  "plastic wrap": {
+    "k": "use",
+    "m": "美式说法，英式说 cling film"
+  },
+  "aluminum foil": {
+    "k": "spell",
+    "m": "美式 aluminum，英式 aluminium"
+  },
+  "parchment paper": {
+    "none": "直观短语"
+  },
+  "ziplock bag": {
+    "k": "use",
+    "m": "来自商标 Ziploc，现泛指自封袋"
+  },
+  "dish rack": {
+    "none": "直观短语"
+  },
+  "dish towel": {
+    "k": "use",
+    "m": "美式说法，英式说 tea towel"
+  },
+  "scouring pad": {
+    "none": "直观短语"
+  },
+  "pan-fry": {
+    "c": [
+      [
+        "pan-fry the fish",
+        "煎鱼"
+      ],
+      [
+        "pan-fried dumplings",
+        "煎饺"
+      ]
+    ],
+    "k": "diff",
+    "m": "pan-fry 用油少，deep-fry 用油多"
+  },
+  "deep-fry": {
+    "c": [
+      [
+        "deep-fry in oil",
+        "用油炸"
+      ],
+      [
+        "deep-fried chicken",
+        "炸鸡"
+      ]
+    ],
+    "k": "use",
+    "m": "作定语用 deep-fried"
+  },
+  "saute": {
+    "c": [
+      [
+        "saute the onions",
+        "炒洋葱"
+      ],
+      [
+        "saute in butter",
+        "用黄油快炒"
+      ]
+    ],
+    "k": "spell",
+    "m": "源自法语，也写作 sauté，读 /soʊˈteɪ/"
+  },
+  "low heat": {
+    "k": "use",
+    "m": "介词常用 over 或 on"
+  },
+  "medium heat": {
+    "k": "use",
+    "m": "介词常用 over 或 on"
+  },
+  "high heat": {
+    "k": "use",
+    "m": "介词常用 over 或 on"
+  },
+  "overcooked": {
+    "c": [
+      [
+        "overcooked vegetables",
+        "煮烂的蔬菜"
+      ],
+      [
+        "slightly overcooked",
+        "煮得稍微过了"
+      ]
+    ],
+    "k": "diff",
+    "m": "overcooked 煮过头，undercooked 没煮熟"
+  },
+  "oyster sauce": {
+    "none": "直观短语"
+  },
+  "chili sauce": {
+    "k": "spell",
+    "m": "美式 chili，英式 chilli"
+  },
+  "cooking wine": {
+    "none": "直观短语"
+  },
+  "sesame oil": {
+    "none": "直观短语"
+  },
+  "vegetable oil": {
+    "none": "直观短语"
+  },
+  "black pepper": {
+    "none": "直观短语"
+  },
+  "star anise": {
+    "none": "直观短语"
+  },
+  "MSG": {
+    "c": [
+      [
+        "no added MSG",
+        "不添加味精"
+      ],
+      [
+        "contain MSG",
+        "含味精"
+      ]
+    ],
+    "k": "use",
+    "m": "全称 monosodium glutamate（谷氨酸钠）"
+  },
+  "brown sugar": {
+    "none": "直观短语"
+  },
+  "baking powder": {
+    "k": "diff",
+    "m": "baking powder 泡打粉，baking soda 小苏打"
+  },
+  "garlic chives": {
+    "k": "use",
+    "m": "单说 chives 多指细香葱"
+  },
+  "napa cabbage": {
+    "k": "use",
+    "m": "也叫 Chinese cabbage"
+  },
+  "bok choy": {
+    "k": "use",
+    "m": "来自粤语“白菜”，也写作 pak choi"
+  },
+  "winter melon": {
+    "none": "直观短语"
+  },
+  "bitter melon": {
+    "k": "use",
+    "m": "也叫 bitter gourd"
+  },
+  "lotus root": {
+    "none": "直观短语"
+  },
+  "bamboo shoot": {
+    "k": "use",
+    "m": "吃的竹笋常用复数"
+  },
+  "edamame": {
+    "c": [
+      [
+        "boiled edamame",
+        "水煮毛豆"
+      ],
+      [
+        "a bowl of edamame",
+        "一碗毛豆"
+      ]
+    ],
+    "k": "use",
+    "m": "来自日语“枝豆”，通常不加复数 s"
+  },
+  "shiitake": {
+    "c": [
+      [
+        "shiitake mushrooms",
+        "香菇"
+      ],
+      [
+        "dried shiitake",
+        "干香菇"
+      ]
+    ],
+    "k": "spell",
+    "m": "来自日语“椎茸”，中间是双写 i"
+  },
+  "wood ear": {
+    "k": "use",
+    "m": "也叫 wood ear mushroom"
+  },
+  "spare ribs": {
+    "k": "use",
+    "m": "常用复数，也写作 spareribs"
+  },
+  "chicken wing": {
+    "none": "直观短语"
+  },
+  "egg white": {
+    "k": "diff",
+    "m": "egg white 蛋清，egg yolk 蛋黄"
+  },
+  "egg yolk": {
+    "k": "spell",
+    "m": "yolk 中的 l 不发音"
+  },
+  "sea bass": {
+    "k": "spell",
+    "m": "这里的 bass 读 /bæs/，不读 /beɪs/"
+  },
+  "glutinous rice": {
+    "k": "use",
+    "m": "也叫 sticky rice"
+  },
+  "brown rice": {
+    "none": "直观短语"
+  },
+  "TV stand": {
+    "none": "直观短语"
+  },
+  "throw pillow": {
+    "k": "use",
+    "m": "沙发上装饰用的小抱枕"
+  },
+  "lampshade": {
+    "c": [
+      [
+        "a paper lampshade",
+        "纸灯罩"
+      ],
+      [
+        "change the lampshade",
+        "更换灯罩"
+      ]
+    ],
+    "k": "split",
+    "m": "lamp（灯）+ shade（遮光物）"
+  },
+  "floor lamp": {
+    "none": "直观短语"
+  },
+  "picture frame": {
+    "none": "直观短语"
+  },
+  "bunk bed": {
+    "k": "use",
+    "m": "上铺 top bunk，下铺 bottom bunk"
+  },
+  "sofa bed": {
+    "none": "直观短语"
+  },
+  "shoe rack": {
+    "none": "直观短语"
+  },
+  "coat rack": {
+    "none": "直观短语"
+  },
+  "folding chair": {
+    "none": "直观短语"
+  },
+  "air purifier": {
+    "none": "直观短语"
+  },
+  "dehumidifier": {
+    "c": [
+      [
+        "run a dehumidifier",
+        "开除湿机"
+      ],
+      [
+        "a small dehumidifier",
+        "小型除湿机"
+      ]
+    ],
+    "k": "split",
+    "m": "de-（去除）+ humidifier（加湿器）"
+  },
+  "space heater": {
+    "none": "直观短语"
+  },
+  "underfloor heating": {
+    "none": "直观短语"
+  },
+  "bed frame": {
+    "none": "直观短语"
+  },
+  "mattress pad": {
+    "none": "直观短语"
+  },
+  "fitted sheet": {
+    "none": "直观短语"
+  },
+  "duvet cover": {
+    "none": "直观短语"
+  },
+  "electric blanket": {
+    "none": "直观短语"
+  },
+  "sleep mask": {
+    "none": "直观短语"
+  },
+  "shower curtain": {
+    "none": "直观短语"
+  },
+  "bath mat": {
+    "none": "直观短语"
+  },
+  "bath towel": {
+    "none": "直观短语"
+  },
+  "towel rack": {
+    "none": "直观短语"
+  },
+  "toilet seat": {
+    "none": "直观短语"
+  },
+  "toilet brush": {
+    "none": "直观短语"
+  },
+  "medicine cabinet": {
+    "none": "直观短语"
+  },
+  "hand soap": {
+    "none": "直观短语"
+  },
+  "electric toothbrush": {
+    "none": "直观短语"
+  },
+  "mouthwash": {
+    "c": [
+      [
+        "mint mouthwash",
+        "薄荷漱口水"
+      ],
+      [
+        "use mouthwash",
+        "用漱口水"
+      ]
+    ],
+    "k": "split",
+    "m": "mouth（嘴）+ wash（洗）"
+  },
+  "facial cleanser": {
+    "k": "use",
+    "m": "也叫 face wash，更口语"
+  },
+  "shaving cream": {
+    "none": "直观短语"
+  },
+  "robot vacuum": {
+    "none": "直观短语"
+  },
+  "rubber gloves": {
+    "none": "直观短语"
+  },
+  "trash can": {
+    "k": "use",
+    "m": "美式 trash can，英式 rubbish bin"
+  },
+  "air freshener": {
+    "none": "直观短语"
+  },
+  "limescale": {
+    "c": [
+      [
+        "remove limescale",
+        "去除水垢"
+      ],
+      [
+        "limescale in the kettle",
+        "水壶里的水垢"
+      ]
+    ],
+    "k": "split",
+    "m": "lime（石灰）+ scale（水垢）"
+  },
+  "declutter": {
+    "c": [
+      [
+        "declutter a room",
+        "清理房间"
+      ],
+      [
+        "declutter your home",
+        "给家里断舍离"
+      ]
+    ],
+    "k": "split",
+    "m": "de-（去除）+ clutter（杂乱的东西）"
+  },
+  "air out": {
+    "k": "use",
+    "m": "可以拆开说：air the room out"
+  },
+  "take out the trash": {
+    "k": "use",
+    "m": "美式说法，英式说 take out the rubbish"
+  },
+  "spin cycle": {
+    "none": "直观短语"
+  },
+  "hand wash": {
+    "k": "use",
+    "m": "洗衣标签上常见的写法"
+  },
+  "dry-clean": {
+    "c": [
+      [
+        "dry-clean a suit",
+        "干洗西装"
+      ],
+      [
+        "dry-clean only",
+        "只可干洗"
+      ]
+    ],
+    "k": "use",
+    "m": "干洗店叫 dry cleaner's"
+  },
+  "tumble dry": {
+    "k": "use",
+    "m": "洗衣标签上常见的写法"
+  },
+  "clothespin": {
+    "c": [
+      [
+        "a wooden clothespin",
+        "木晾衣夹"
+      ],
+      [
+        "a bag of clothespins",
+        "一袋晾衣夹"
+      ]
+    ],
+    "k": "use",
+    "m": "美式说法，英式说 clothes peg"
+  },
+  "drying rack": {
+    "none": "直观短语"
+  },
+  "lint roller": {
+    "none": "直观短语"
+  },
+  "power strip": {
+    "none": "直观短语"
+  },
+  "clogged": {
+    "c": [
+      [
+        "a clogged drain",
+        "堵住的下水道"
+      ],
+      [
+        "clogged with hair",
+        "被头发堵住"
+      ]
+    ],
+    "k": "use",
+    "m": "be clogged with 后接堵塞物"
+  },
+  "unclog": {
+    "c": [
+      [
+        "unclog a drain",
+        "疏通下水道"
+      ],
+      [
+        "unclog the sink",
+        "疏通水槽"
+      ]
+    ],
+    "k": "split",
+    "m": "un-（解除）+ clog（堵塞）"
+  },
+  "water meter": {
+    "k": "use",
+    "m": "“抄表”说 read the meter"
+  },
+  "deadbolt": {
+    "c": [
+      [
+        "lock the deadbolt",
+        "反锁门"
+      ],
+      [
+        "install a deadbolt",
+        "装一把插销锁"
+      ]
+    ],
+    "k": "use",
+    "m": "要转钥匙或旋钮才能打开的锁舌"
+  },
+  "electric drill": {
+    "none": "直观短语"
+  },
+  "duct tape": {
+    "k": "diff",
+    "m": "duct 管道，读音和 duck 相近但不同"
+  },
+  "super glue": {
+    "none": "直观短语"
+  },
+  "paint roller": {
+    "none": "直观短语"
+  },
+  "instruction manual": {
+    "none": "直观短语"
+  },
+  "moving company": {
+    "none": "直观短语"
+  },
+  "hoodie": {
+    "c": [
+      [
+        "a zip-up hoodie",
+        "拉链连帽卫衣"
+      ],
+      [
+        "wear a hoodie",
+        "穿连帽卫衣"
+      ]
+    ],
+    "k": "split",
+    "m": "hood（兜帽）+ -ie"
+  },
+  "sweater vest": {
+    "none": "直观短语"
+  },
+  "tank top": {
+    "none": "直观短语"
+  },
+  "dress shirt": {
+    "none": "直观短语"
+  },
+  "down jacket": {
+    "k": "use",
+    "m": "这里的 down 指羽绒"
+  },
+  "trench coat": {
+    "none": "直观短语"
+  },
+  "denim jacket": {
+    "none": "直观短语"
+  },
+  "evening gown": {
+    "none": "直观短语"
+  },
+  "leggings": {
+    "c": [
+      [
+        "a pair of leggings",
+        "一条紧身裤"
+      ],
+      [
+        "black leggings",
+        "黑色打底裤"
+      ]
+    ],
+    "k": "use",
+    "m": "恒用复数"
+  },
+  "sweatpants": {
+    "c": [
+      [
+        "a pair of sweatpants",
+        "一条卫裤"
+      ],
+      [
+        "gray sweatpants",
+        "灰色卫裤"
+      ]
+    ],
+    "k": "split",
+    "m": "sweat（汗）+ pants（裤子）"
+  },
+  "cargo pants": {
+    "none": "直观短语"
+  },
+  "pleated skirt": {
+    "none": "直观短语"
+  },
+  "boxers": {
+    "c": [
+      [
+        "a pair of boxers",
+        "一条平角内裤"
+      ],
+      [
+        "cotton boxers",
+        "纯棉平角内裤"
+      ]
+    ],
+    "k": "diff",
+    "m": "boxers 平角，briefs 三角"
+  },
+  "thermal underwear": {
+    "none": "直观短语"
+  },
+  "loafers": {
+    "c": [
+      [
+        "a pair of loafers",
+        "一双乐福鞋"
+      ],
+      [
+        "leather loafers",
+        "皮质乐福鞋"
+      ]
+    ],
+    "k": "use",
+    "m": "没有鞋带的平底皮鞋"
+  },
+  "flats": {
+    "c": [
+      [
+        "a pair of flats",
+        "一双平底鞋"
+      ],
+      [
+        "ballet flats",
+        "芭蕾平底鞋"
+      ]
+    ],
+    "k": "diff",
+    "m": "flats 平底鞋，heels 高跟鞋"
+  },
+  "sandals": {
+    "c": [
+      [
+        "a pair of sandals",
+        "一双凉鞋"
+      ],
+      [
+        "leather sandals",
+        "皮凉鞋"
+      ]
+    ]
+  },
+  "flip-flops": {
+    "c": [
+      [
+        "a pair of flip-flops",
+        "一双人字拖"
+      ],
+      [
+        "wear flip-flops",
+        "穿人字拖"
+      ]
+    ],
+    "k": "use",
+    "m": "名字来自走路时啪嗒啪嗒的声音"
+  },
+  "rain boots": {
+    "none": "直观短语"
+  },
+  "insole": {
+    "c": [
+      [
+        "a pair of insoles",
+        "一双鞋垫"
+      ],
+      [
+        "change the insoles",
+        "换鞋垫"
+      ]
+    ],
+    "k": "split",
+    "m": "in（里面）+ sole（鞋底）"
+  },
+  "baseball cap": {
+    "none": "直观短语"
+  },
+  "bucket hat": {
+    "none": "直观短语"
+  },
+  "fanny pack": {
+    "k": "use",
+    "m": "这个词在英国不雅，那里说 bum bag"
+  },
+  "earrings": {
+    "c": [
+      [
+        "a pair of earrings",
+        "一对耳环"
+      ],
+      [
+        "gold earrings",
+        "金耳环"
+      ]
+    ],
+    "k": "use",
+    "m": "只有一只时说 an earring"
+  },
+  "spandex": {
+    "c": [
+      [
+        "spandex shorts",
+        "弹力短裤"
+      ],
+      [
+        "five percent spandex",
+        "含 5% 氨纶"
+      ]
+    ],
+    "k": "use",
+    "m": "也常用商标名 Lycra（莱卡）"
+  },
+  "polka dot": {
+    "none": "直观短语"
+  },
+  "solid color": {
+    "none": "直观短语"
+  },
+  "slim-fit": {
+    "c": [
+      [
+        "slim-fit jeans",
+        "修身牛仔裤"
+      ],
+      [
+        "a slim-fit shirt",
+        "修身衬衫"
+      ]
+    ]
+  },
+  "stretchy": {
+    "c": [
+      [
+        "stretchy fabric",
+        "弹力面料"
+      ],
+      [
+        "stretchy jeans",
+        "弹力牛仔裤"
+      ]
+    ],
+    "k": "split",
+    "m": "stretch（拉伸）+ -y"
+  },
+  "breathable": {
+    "c": [
+      [
+        "breathable fabric",
+        "透气面料"
+      ],
+      [
+        "light and breathable",
+        "轻薄透气"
+      ]
+    ],
+    "k": "split",
+    "m": "breathe（呼吸）去 e + -able"
+  },
+  "wrinkle-free": {
+    "c": [
+      [
+        "a wrinkle-free shirt",
+        "免熨衬衫"
+      ],
+      [
+        "wrinkle-free fabric",
+        "抗皱面料"
+      ]
+    ],
+    "k": "split",
+    "m": "-free 表示“没有……的”"
+  },
+  "put on makeup": {
+    "k": "diff",
+    "m": "put on 是动作，wear makeup 是状态"
+  },
+  "grocery shopping": {
+    "k": "use",
+    "m": "常说 go grocery shopping"
+  },
+  "grocery list": {
+    "none": "直观短语"
+  },
+  "litter box": {
+    "none": "直观短语"
+  },
+  "water the plants": {
+    "k": "use",
+    "m": "water 在这里作动词，意为“浇水”"
+  },
+  "housewarming party": {
+    "none": "直观短语"
   }
 }
