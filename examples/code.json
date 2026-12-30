@@ -41723,6 +41723,70 @@
     "k": "use",
     "m": "越界抛异常；增补字符占两个 char"
   },
+  "javaString\tchars()": {
+    "text": "long digits = code.chars().filter(Character::isDigit).count();",
+    "zh": "统计编码里有几个数字",
+    "c": [
+      [
+        "s.chars().filter(fn)",
+        "筛选字符"
+      ],
+      [
+        "mapToObj(c -> (char) c)",
+        "转回字符"
+      ]
+    ],
+    "k": "use",
+    "m": "得到的是整数流，不是字符流"
+  },
+  "javaString\tcodePointAt()": {
+    "text": "int point = text.codePointAt(0);",
+    "zh": "取出第一个字符的完整码点",
+    "c": [
+      [
+        "s.codePointAt(i)",
+        "返回码点整数"
+      ],
+      [
+        "s.charAt(i)",
+        "只取一个 char"
+      ]
+    ],
+    "k": "diff",
+    "m": "表情占两个 char，要用它才能取全"
+  },
+  "javaString\tcodePointCount()": {
+    "text": "int count = name.codePointCount(0, name.length());",
+    "zh": "统计名字有多少个码点，表情不会算成两个",
+    "c": [
+      [
+        "s.codePointCount(0, n)",
+        "指定范围"
+      ],
+      [
+        "s.length()",
+        "char 个数"
+      ]
+    ],
+    "k": "diff",
+    "m": "限制昵称字数时比 length 准"
+  },
+  "javaString\tcodePoints()": {
+    "text": "long count = text.codePoints().count();",
+    "zh": "按码点统计字数，表情不会算成两个",
+    "c": [
+      [
+        "s.codePoints().count()",
+        "统计码点数"
+      ],
+      [
+        "s.length()",
+        "char 个数"
+      ]
+    ],
+    "k": "diff",
+    "m": "由多个码点组成的表情仍会算多个"
+  },
   "javaString\tcompareTo()": {
     "text": "int r = \"apple\".compareTo(\"banana\");",
     "zh": "按字典序比较两串，此处结果为负数",
@@ -41863,6 +41927,38 @@
     "k": "use",
     "m": "参数 null 返回 false"
   },
+  "javaString\tformat()": {
+    "text": "String msg = String.format(\"%s: %.2f\", name, price);",
+    "zh": "拼出名称和保留两位小数的价格",
+    "c": [
+      [
+        "String.format(\"%05d\", n)",
+        "补零到五位"
+      ],
+      [
+        "String.format(\"%,d\", n)",
+        "加千位分隔"
+      ]
+    ],
+    "k": "use",
+    "m": "占位符和参数类型不符时抛出异常"
+  },
+  "javaString\tformatted()": {
+    "text": "String greeting = \"Hello, %s!\".formatted(name);",
+    "zh": "把名字填进问候语",
+    "c": [
+      [
+        "\"%d%%\".formatted(rate)",
+        "得到百分数"
+      ],
+      [
+        "String.format(s, x)",
+        "静态方法写法"
+      ]
+    ],
+    "k": "use",
+    "m": "常和文本块一起用"
+  },
   "javaString\tgetBytes()": {
     "text": "byte[] data = s.getBytes(StandardCharsets.UTF_8);",
     "zh": "按 UTF-8 编码把字符串转为字节数组",
@@ -41907,6 +42003,22 @@
     "k": "use",
     "m": "哈希相等不代表内容相等"
   },
+  "javaString\tindent()": {
+    "text": "String quoted = message.indent(4);",
+    "zh": "让每一行都缩进 4 个空格",
+    "c": [
+      [
+        "s.indent(2)",
+        "每行加两格"
+      ],
+      [
+        "s.indent(-2)",
+        "每行减两格"
+      ]
+    ],
+    "k": "use",
+    "m": "非空的结果末尾总带换行符"
+  },
   "javaString\tindexOf()": {
     "text": "int at = email.indexOf('@');",
     "zh": "查找 @ 字符首次出现的下标",
@@ -41939,6 +42051,22 @@
     "k": "use",
     "m": "比较内容用equals，勿靠intern加=="
   },
+  "javaString\tisBlank()": {
+    "text": "if (name.isBlank()) throw new IllegalArgumentException(\"name\");",
+    "zh": "名字没填或只有空格时报错",
+    "c": [
+      [
+        "s.isBlank()",
+        "只有空格也算"
+      ],
+      [
+        "s.isEmpty()",
+        "长度为 0 才算"
+      ]
+    ],
+    "k": "diff",
+    "m": "变量为 null 时调用会抛空指针异常"
+  },
   "javaString\tisEmpty()": {
     "text": "if (input == null || input.isEmpty()) return;",
     "zh": "输入为 null 或空串时直接返回",
@@ -41958,6 +42086,22 @@
     ],
     "k": "diff",
     "m": "isEmpty只看长度，空格串不算空"
+  },
+  "javaString\tjoin()": {
+    "text": "String path = String.join(\"/\", \"home\", \"docs\", \"a.txt\");",
+    "zh": "用斜杠连成 home/docs/a.txt",
+    "c": [
+      [
+        "String.join(\",\", list)",
+        "连接列表"
+      ],
+      [
+        "Collectors.joining(\",\")",
+        "流里的写法"
+      ]
+    ],
+    "k": "use",
+    "m": "分隔符是第一个参数，末尾不会多出分隔符"
   },
   "javaString\tlastIndexOf()": {
     "text": "int dot = \"a.tar.gz\".lastIndexOf('.'); // 5",
@@ -41991,6 +42135,22 @@
     "k": "diff",
     "m": "数组用length字段，字符串用length()"
   },
+  "javaString\tlines()": {
+    "text": "long count = text.lines().filter(line -> !line.isBlank()).count();",
+    "zh": "统计文本里有多少个非空行",
+    "c": [
+      [
+        "text.lines().toList()",
+        "转成列表"
+      ],
+      [
+        "text.lines().count()",
+        "统计行数"
+      ]
+    ],
+    "k": "use",
+    "m": "每一行都不含换行符"
+  },
   "javaString\tmatches()": {
     "text": "boolean ok = \"2024\".matches(\"\\\\d{4}\");",
     "zh": "判断字符串是否恰好为四位数字",
@@ -42022,6 +42182,22 @@
     ],
     "k": "use",
     "m": "下标越界返回false，不抛异常"
+  },
+  "javaString\trepeat()": {
+    "text": "String line = \"-\".repeat(40);",
+    "zh": "生成由 40 个短横组成的分隔线",
+    "c": [
+      [
+        "\"ab\".repeat(3)",
+        "得到 ababab"
+      ],
+      [
+        "s.repeat(0)",
+        "得到空字符串"
+      ]
+    ],
+    "k": "use",
+    "m": "次数为负数时抛出异常"
   },
   "javaString\treplace()": {
     "text": "String p = \"a\\\\b\\\\c\".replace('\\\\', '/'); // a/b/c",
@@ -42110,6 +42286,70 @@
     ],
     "k": "use",
     "m": "区分大小写，参数不是正则"
+  },
+  "javaString\tstrip()": {
+    "text": "String name = input.strip();",
+    "zh": "去掉输入内容首尾的空白，包括全角空格",
+    "c": [
+      [
+        "s.strip()",
+        "认全角空格"
+      ],
+      [
+        "s.trim()",
+        "只认旧的空白"
+      ]
+    ],
+    "k": "diff",
+    "m": "处理中文输入时比 trim 可靠"
+  },
+  "javaString\tstripIndent()": {
+    "text": "String sql = rawSql.stripIndent();",
+    "zh": "去掉 SQL 文本各行共同的缩进",
+    "c": [
+      [
+        "s.stripIndent()",
+        "去掉共同缩进"
+      ],
+      [
+        "s.indent(-4)",
+        "去掉固定格数"
+      ]
+    ],
+    "k": "diff",
+    "m": "文本块编译时已经自动处理过"
+  },
+  "javaString\tstripLeading()": {
+    "text": "String code = line.stripLeading();",
+    "zh": "去掉这一行开头的缩进",
+    "c": [
+      [
+        "s.stripLeading()",
+        "只去开头"
+      ],
+      [
+        "s.stripTrailing()",
+        "只去末尾"
+      ]
+    ],
+    "k": "diff",
+    "m": "leading 开头的，trailing 末尾的"
+  },
+  "javaString\tstripTrailing()": {
+    "text": "String line = reader.readLine().stripTrailing();",
+    "zh": "读一行，去掉行末多余的空格",
+    "c": [
+      [
+        "s.stripTrailing()",
+        "只去末尾"
+      ],
+      [
+        "s.stripLeading()",
+        "只去开头"
+      ]
+    ],
+    "k": "diff",
+    "m": "trailing 末尾的，leading 开头的"
   },
   "javaString\tsubSequence()": {
     "text": "CharSequence cs = \"abcdef\".subSequence(1, 4); // bcd",
@@ -42222,6 +42462,38 @@
     ],
     "k": "use",
     "m": "字符串不可变，须接收返回值"
+  },
+  "javaString\ttransform()": {
+    "text": "int port = value.strip().transform(Integer::parseInt);",
+    "zh": "去掉空白后接着转成整数",
+    "c": [
+      [
+        "s.transform(fn)",
+        "链式调用"
+      ],
+      [
+        "fn.apply(s)",
+        "普通写法"
+      ]
+    ],
+    "k": "use",
+    "m": "返回值可以是任何类型"
+  },
+  "javaString\ttranslateEscapes()": {
+    "text": "String text = \"a\\\\tb\".translateEscapes();",
+    "zh": "把写出来的 \\t 变成真正的制表符",
+    "c": [
+      [
+        "s.translateEscapes()",
+        "处理转义写法"
+      ],
+      [
+        "\\\\n -> \\n",
+        "变成换行符"
+      ]
+    ],
+    "k": "use",
+    "m": "不处理 Unicode 转义，如 \\u4e2d"
   },
   "javaString\ttrim()": {
     "text": "String name = \"  Tom  \".trim(); // \"Tom\"",
@@ -42965,6 +43237,22 @@
     "k": "use",
     "m": "支持类数组和可迭代对象，浅拷贝"
   },
+  "jsArray\tArray.fromAsync()": {
+    "text": "const chunks = await Array.fromAsync(stream);",
+    "zh": "等数据流读完，得到所有数据块组成的数组",
+    "c": [
+      [
+        "await Array.fromAsync(it)",
+        "等待转换完成"
+      ],
+      [
+        "Array.from(it)",
+        "同步转换"
+      ]
+    ],
+    "k": "use",
+    "m": "逐个等待元素，不是并发执行"
+  },
   "jsArray\tArray.isArray()": {
     "text": "const list = Array.isArray(input) ? input : [input];",
     "zh": "若输入不是数组，就把它包装成数组",
@@ -42981,22 +43269,6 @@
     "k": "diff",
     "m": "typeof []得object；跨iframe也可靠"
   },
-  "jsArray\tArray.observe()": {
-    "text": "console.log(typeof Array.observe); // \"undefined\" in modern engines",
-    "zh": "检测可知现代引擎中已不存在该方法",
-    "c": [
-      [
-        "new Proxy(arr, { set })",
-        "拦截修改"
-      ],
-      [
-        "Reflect.set(t, k, v)",
-        "默认赋值"
-      ]
-    ],
-    "k": "use",
-    "m": "已废弃移除，改用Proxy"
-  },
   "jsArray\tArray.of()": {
     "text": "const nums = Array.of(7); // [7], not an array of length 7",
     "zh": "创建只含一个元素 7 的数组",
@@ -43012,6 +43284,22 @@
     ],
     "k": "diff",
     "m": "Array(7)建空位，Array.of(7)得[7]"
+  },
+  "jsArray\tat()": {
+    "text": "const last = nums.at(-1);",
+    "zh": "取出数组的最后一个元素",
+    "c": [
+      [
+        "arr.at(0)",
+        "取第一个"
+      ],
+      [
+        "arr.at(-1)",
+        "取最后一个"
+      ]
+    ],
+    "k": "use",
+    "m": "越界时返回 undefined，不会报错"
   },
   "jsArray\tconcat()": {
     "text": "const all = [1, 2].concat([3, 4], 5); // [1, 2, 3, 4, 5]",
@@ -43141,6 +43429,38 @@
     "k": "use",
     "m": "找不到返回-1，删除前务必判断"
   },
+  "jsArray\tfindLast()": {
+    "text": "const latest = logs.findLast(log => log.level === 'error');",
+    "zh": "从后往前找到最近一条错误日志",
+    "c": [
+      [
+        "arr.findLast(fn)",
+        "从后往前找"
+      ],
+      [
+        "arr.find(fn)",
+        "从前往后找"
+      ]
+    ],
+    "k": "diff",
+    "m": "没找到时返回 undefined"
+  },
+  "jsArray\tfindLastIndex()": {
+    "text": "const i = nums.findLastIndex(n => n > 10);",
+    "zh": "从后往前找到第一个大于 10 的数的下标",
+    "c": [
+      [
+        "arr.findLastIndex(fn)",
+        "从后往前找"
+      ],
+      [
+        "arr.findIndex(fn)",
+        "从前往后找"
+      ]
+    ],
+    "k": "diff",
+    "m": "返回的仍是从 0 数起的下标"
+  },
   "jsArray\tflat()": {
     "text": "const flatList = [1, [2, [3, [4]]]].flat(Infinity);",
     "zh": "将任意深度的嵌套数组完全拍平",
@@ -43268,6 +43588,22 @@
     ],
     "k": "use",
     "m": "严格相等比较，找不到返回-1"
+  },
+  "jsArray\tlength": {
+    "text": "if (cart.length === 0) showEmptyCart();",
+    "zh": "购物车没有商品时显示空状态",
+    "c": [
+      [
+        "arr.length - 1",
+        "最后的下标"
+      ],
+      [
+        "arr.length = 0",
+        "清空数组"
+      ]
+    ],
+    "k": "use",
+    "m": "它是属性，后面不加括号"
   },
   "jsArray\tmap()": {
     "text": "const names = users.map(u => u.name);",
@@ -43465,17 +43801,53 @@
     "k": "use",
     "m": "输出随地区变化，勿用于解析"
   },
-  "jsArray\ttoSource()": {
-    "text": "console.log(typeof [].toSource); // \"undefined\" in modern engines",
-    "zh": "检测可知现代引擎中没有此方法",
+  "jsArray\ttoReversed()": {
+    "text": "const newestFirst = posts.toReversed();",
+    "zh": "得到最新文章排在前面的新数组",
     "c": [
       [
-        "JSON.stringify(arr)",
-        "标准替代法"
+        "arr.toReversed()",
+        "返回新数组"
+      ],
+      [
+        "arr.reverse()",
+        "改变原数组"
       ]
     ],
-    "k": "use",
-    "m": "非标准且已移除，勿使用"
+    "k": "diff",
+    "m": "适合不能直接改数据的场合"
+  },
+  "jsArray\ttoSorted()": {
+    "text": "const ranked = scores.toSorted((a, b) => b - a);",
+    "zh": "得到从高到低排列的新数组",
+    "c": [
+      [
+        "arr.toSorted(fn)",
+        "返回新数组"
+      ],
+      [
+        "arr.sort(fn)",
+        "改变原数组"
+      ]
+    ],
+    "k": "diff",
+    "m": "数字要传比较函数，默认按字符串比较"
+  },
+  "jsArray\ttoSpliced()": {
+    "text": "const next = todos.toSpliced(index, 1);",
+    "zh": "得到去掉一项后的新数组",
+    "c": [
+      [
+        "arr.toSpliced(i, 1)",
+        "去掉一项"
+      ],
+      [
+        "arr.toSpliced(i, 0, x)",
+        "插入一项"
+      ]
+    ],
+    "k": "diff",
+    "m": "返回新数组，splice 返回被删的元素"
   },
   "jsArray\ttoString()": {
     "text": "const s = [1, [2, 3]].toString(); // \"1,2,3\"",
@@ -43524,6 +43896,22 @@
     ],
     "k": "use",
     "m": "返回迭代器，耗尽后不能重用"
+  },
+  "jsArray\twith()": {
+    "text": "const updated = colors.with(0, 'red');",
+    "zh": "得到第一项换成 red 的新数组",
+    "c": [
+      [
+        "arr.with(i, value)",
+        "换掉一项"
+      ],
+      [
+        "arr[i] = value",
+        "改变原数组"
+      ]
+    ],
+    "k": "use",
+    "m": "下标越界时抛出 RangeError"
   },
   "jsDate\tDate.UTC()": {
     "text": "const d = new Date(Date.UTC(2024, 0, 15, 8, 30));",
@@ -45401,17 +45789,21 @@
     "k": "diff",
     "m": "freeze 禁改值，seal 可改值；均浅层"
   },
-  "jsObject\tObject.getNotifier()": {
-    "text": "typeof Object.getNotifier; // 'undefined' (removed API)",
-    "zh": "检测可知该废弃接口已被移除",
+  "jsObject\tObject.fromEntries()": {
+    "text": "const query = Object.fromEntries(new URLSearchParams(location.search));",
+    "zh": "把网址里的查询参数转成对象",
     "c": [
       [
-        "new Proxy(target, h)",
-        "替代方案"
+        "Object.fromEntries(map)",
+        "Map 转对象"
+      ],
+      [
+        "Object.entries(obj)",
+        "反向转换"
       ]
     ],
     "k": "use",
-    "m": "随 Object.observe 废弃，改用 Proxy"
+    "m": "键重复时，后面的值会覆盖前面的"
   },
   "jsObject\tObject.getOwnPropertyDescriptor()": {
     "text": "const d = Object.getOwnPropertyDescriptor(Math, 'PI');",
@@ -45488,6 +45880,38 @@
     ],
     "k": "diff",
     "m": "用它取代遗留的 __proto__"
+  },
+  "jsObject\tObject.groupBy()": {
+    "text": "const byAge = Object.groupBy(users, u => (u.age < 18 ? 'child' : 'adult'));",
+    "zh": "按是否成年把用户分成两组",
+    "c": [
+      [
+        "Object.groupBy(arr, fn)",
+        "分组到对象"
+      ],
+      [
+        "Map.groupBy(arr, fn)",
+        "分组到 Map"
+      ]
+    ],
+    "k": "use",
+    "m": "返回的对象没有原型，不能调用它的 toString"
+  },
+  "jsObject\tObject.hasOwn()": {
+    "text": "if (Object.hasOwn(config, 'port')) listen(config.port);",
+    "zh": "配置里写了端口才使用它",
+    "c": [
+      [
+        "Object.hasOwn(obj, key)",
+        "只查自有属性"
+      ],
+      [
+        "key in obj",
+        "连原型链一起查"
+      ]
+    ],
+    "k": "diff",
+    "m": "现在推荐用它代替 hasOwnProperty"
   },
   "jsObject\tObject.is()": {
     "text": "Object.is(NaN, NaN); // true",
@@ -45569,22 +45993,6 @@
     "k": "diff",
     "m": "不含原型链属性，for...in 则包含"
   },
-  "jsObject\tObject.observe()": {
-    "text": "typeof Object.observe; // 'undefined' (removed API)",
-    "zh": "检测可知该监听接口已从引擎中移除",
-    "c": [
-      [
-        "Object.observe(o, fn)",
-        "监听对象"
-      ],
-      [
-        "new Proxy(obj, {})",
-        "现代替代"
-      ]
-    ],
-    "k": "use",
-    "m": "已废弃移除，改用 Proxy 或访问器"
-  },
   "jsObject\tObject.preventExtensions()": {
     "text": "const o = Object.preventExtensions({ a: 1 });",
     "zh": "创建一个不能再添加属性的对象",
@@ -45633,22 +46041,6 @@
     "k": "use",
     "m": "运行时改原型很慢，优先 create"
   },
-  "jsObject\tObject.unobserve()": {
-    "text": "Object.unobserve(obj, onChange); // obsolete, removed from engines",
-    "zh": "移除曾用 Object.observe 注册的观察者",
-    "c": [
-      [
-        "Object.unobserve(o, fn)",
-        "取消监听"
-      ],
-      [
-        "Object.observe(o, fn)",
-        "注册监听"
-      ]
-    ],
-    "k": "use",
-    "m": "提案已撤销，现代环境无此方法"
-  },
   "jsObject\tObject.values()": {
     "text": "const total = Object.values({ a: 1, b: 2 }).reduce((s, n) => s + n, 0);",
     "zh": "取出对象所有属性值并求和",
@@ -45664,6 +46056,118 @@
     ],
     "k": "use",
     "m": "只含自有可枚举字符串键的值"
+  },
+  "jsObject\tProxy.revocable()": {
+    "text": "const { proxy, revoke } = Proxy.revocable(account, {});",
+    "zh": "得到一个代理，和用来撤销它的函数",
+    "c": [
+      [
+        "const { proxy, revoke }",
+        "返回这两项"
+      ],
+      [
+        "revoke()",
+        "撤销代理"
+      ]
+    ],
+    "k": "use",
+    "m": "撤销后再访问会抛出 TypeError"
+  },
+  "jsObject\tReflect.apply()": {
+    "text": "const max = Reflect.apply(Math.max, null, scores);",
+    "zh": "求出分数数组里的最大值",
+    "c": [
+      [
+        "Reflect.apply(fn, ctx, args)",
+        "三个参数都要写"
+      ],
+      [
+        "fn.apply(ctx, args)",
+        "实例方法写法"
+      ]
+    ],
+    "k": "use",
+    "m": "目标函数重写了同名方法时也能正常调用"
+  },
+  "jsObject\tReflect.deleteProperty()": {
+    "text": "const removed = Reflect.deleteProperty(cache, 'token');",
+    "zh": "删掉缓存里的 token，并得知有没有成功",
+    "c": [
+      [
+        "Reflect.deleteProperty(o, k)",
+        "返回布尔值"
+      ],
+      [
+        "delete obj[key]",
+        "普通写法"
+      ]
+    ],
+    "k": "use",
+    "m": "属性本来就不存在时也返回 true"
+  },
+  "jsObject\tReflect.get()": {
+    "text": "const handler = { get: (obj, key, self) => Reflect.get(obj, key, self) };",
+    "zh": "在代理里按默认方式读取属性",
+    "c": [
+      [
+        "Reflect.get(obj, key)",
+        "读取属性"
+      ],
+      [
+        "obj[key]",
+        "普通写法"
+      ]
+    ],
+    "k": "use",
+    "m": "第三个参数决定 getter 里的 this"
+  },
+  "jsObject\tReflect.has()": {
+    "text": "const isSaved = Reflect.has(draft, 'savedAt');",
+    "zh": "判断草稿有没有保存时间",
+    "c": [
+      [
+        "Reflect.has(obj, key)",
+        "函数写法"
+      ],
+      [
+        "key in obj",
+        "运算符写法"
+      ]
+    ],
+    "k": "use",
+    "m": "只查自有属性时用 Object.hasOwn"
+  },
+  "jsObject\tReflect.ownKeys()": {
+    "text": "Reflect.ownKeys(user).forEach(key => console.log(key));",
+    "zh": "逐个输出对象自己的全部键",
+    "c": [
+      [
+        "Reflect.ownKeys(obj)",
+        "所有自有键"
+      ],
+      [
+        "Object.keys(obj)",
+        "只有可枚举的"
+      ]
+    ],
+    "k": "diff",
+    "m": "是取得全部自有键最完整的办法"
+  },
+  "jsObject\tReflect.set()": {
+    "text": "const ok = Reflect.set(user, 'name', 'Lin');",
+    "zh": "修改名字，并得知有没有成功",
+    "c": [
+      [
+        "Reflect.set(obj, key, v)",
+        "返回布尔值"
+      ],
+      [
+        "obj[key] = v",
+        "普通写法"
+      ]
+    ],
+    "k": "use",
+    "m": "代理的赋值拦截里直接返回它的结果"
   },
   "jsObject\tapply()": {
     "text": "const max = Math.max.apply(null, [3, 9, 4]); // 9",
@@ -45713,22 +46217,6 @@
     "k": "use",
     "m": "无法改变箭头函数的 this"
   },
-  "jsObject\teval()": {
-    "text": "const sum = eval('2 + 3'); // 5, obj.eval() was removed",
-    "zh": "全局 eval 执行字符串代码，对象版已移除",
-    "c": [
-      [
-        "eval(code)",
-        "执行代码串"
-      ],
-      [
-        "JSON.parse(text)",
-        "安全解析替代"
-      ]
-    ],
-    "k": "use",
-    "m": "执行不可信输入有注入风险"
-  },
   "jsObject\thasOwnProperty()": {
     "text": "if (obj.hasOwnProperty('name')) console.log(obj.name);",
     "zh": "仅当 name 是自有属性时才打印",
@@ -45745,22 +46233,6 @@
     "k": "use",
     "m": "Object.create(null) 无此方法"
   },
-  "jsObject\tisGenerator()": {
-    "text": "fn.isGenerator(); // non-standard, removed from Firefox",
-    "zh": "旧版 Firefox 中判断函数是否为生成器",
-    "c": [
-      [
-        "fn.isGenerator()",
-        "旧式判断"
-      ],
-      [
-        "function* gen() {}",
-        "声明生成器"
-      ]
-    ],
-    "k": "use",
-    "m": "非标准方法且已移除"
-  },
   "jsObject\tisPrototypeOf()": {
     "text": "Array.prototype.isPrototypeOf([]); // true",
     "zh": "检查 Array.prototype 是否在数组原型链上",
@@ -45776,6 +46248,22 @@
     ],
     "k": "diff",
     "m": "它比对象，instanceof 比构造函数"
+  },
+  "jsObject\tnew Proxy()": {
+    "text": "const p = new Proxy(user, { get: (obj, key) => obj[key] ?? 'N/A' });",
+    "zh": "读取不存在的属性时返回 N/A",
+    "c": [
+      [
+        "new Proxy(obj, handler)",
+        "创建代理"
+      ],
+      [
+        "{ get, set }",
+        "常用的拦截"
+      ]
+    ],
+    "k": "use",
+    "m": "要操作返回的代理，直接改原对象不会被拦截"
   },
   "jsObject\tpropertyIsEnumerable()": {
     "text": "[1].propertyIsEnumerable('length'); // false",
@@ -45809,22 +46297,6 @@
     "k": "use",
     "m": "Object 默认实现只调用 toString"
   },
-  "jsObject\ttoSource()": {
-    "text": "typeof ({}).toSource; // 'undefined' in modern engines",
-    "zh": "检测可知现代引擎不再支持对象的 toSource",
-    "c": [
-      [
-        "obj.toSource()",
-        "取源码表示"
-      ],
-      [
-        "JSON.stringify(obj)",
-        "序列化替代"
-      ]
-    ],
-    "k": "use",
-    "m": "非标准且已移除，勿依赖"
-  },
   "jsObject\ttoString()": {
     "text": "Object.prototype.toString.call([1, 2]); // '[object Array]'",
     "zh": "借用原型上的 toString 判断值的内置类型",
@@ -45841,22 +46313,6 @@
     "k": "use",
     "m": "普通对象默认得 [object Object]"
   },
-  "jsObject\tunwatch()": {
-    "text": "obj.unwatch('price'); // legacy Firefox only, removed in FF58",
-    "zh": "移除属性监视点，仅旧版 Firefox 支持",
-    "c": [
-      [
-        "obj.unwatch(prop)",
-        "取消监视"
-      ],
-      [
-        "obj.watch(prop, fn)",
-        "监视属性"
-      ]
-    ],
-    "k": "use",
-    "m": "非标准且已移除，改用 Proxy"
-  },
   "jsObject\tvalueOf()": {
     "text": "const money = { valueOf: () => 42 }; console.log(money + 8); // 50",
     "zh": "自定义 valueOf，使对象参与加法时转为数值",
@@ -45872,22 +46328,6 @@
     ],
     "k": "diff",
     "m": "数值运算先 valueOf，模板串先 toString"
-  },
-  "jsObject\twatch()": {
-    "text": "obj.watch('price', (prop, oldVal, newVal) => newVal); // removed",
-    "zh": "旧版 Firefox 中监视属性赋值，回调返回值即新值",
-    "c": [
-      [
-        "obj.watch(prop, fn)",
-        "监视属性"
-      ],
-      [
-        "new Proxy(obj, { set })",
-        "现代替代"
-      ]
-    ],
-    "k": "use",
-    "m": "非标准且已移除，改用 Proxy"
   },
   "jsPromise\tPromise.all()": {
     "text": "const [user, posts] = await Promise.all([getUser(), getPosts()]);",
