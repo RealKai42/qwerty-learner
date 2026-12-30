@@ -60491,6 +60491,14 @@
       ],
       "k": "use",
       "m": "double figures 指两位数。"
+    },
+    {
+      "for": [
+        "n. 数字，数据"
+      ],
+      "en": "The figure for 2020 was much higher.",
+      "zh": "2020 年的数字高得多。",
+      "none": "沿用默认的不合适"
     }
   ],
   "file": [
@@ -225062,6 +225070,14 @@
       "en": "Deforestation leaves animals without homes.",
       "zh": "毁林使动物失去家园。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 毁林，滥伐森林"
+      ],
+      "en": "Deforestation leaves animals without a home.",
+      "zh": "滥伐森林使动物失去家园。",
+      "none": "沿用默认的不合适"
     }
   ],
   "ligase": [
@@ -242178,6 +242194,16 @@
       "none": "沿用默认的不合适"
     }
   ],
+  "face-to-face": [
+    {
+      "for": [
+        "adj. 面对面的（如授课）"
+      ],
+      "en": "Young children need face-to-face lessons.",
+      "zh": "年幼的孩子需要面对面授课。",
+      "none": "沿用默认的不合适"
+    }
+  ],
   "cutting-edge": [
     {
       "for": [
@@ -242295,6 +242321,26 @@
       ],
       "en": "Modern economies are interdependent.",
       "zh": "现代经济体相互依存。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "triple": [
+    {
+      "for": [
+        "v. 增至三倍"
+      ],
+      "en": "The number of users will triple in five years.",
+      "zh": "五年后用户人数将增至三倍。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "halve": [
+    {
+      "for": [
+        "v. 减半"
+      ],
+      "en": "New rules could halve the amount of waste.",
+      "zh": "新规定可能使垃圾量减半。",
       "none": "沿用默认的不合适"
     }
   ],

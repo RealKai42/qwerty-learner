@@ -5338,7 +5338,18 @@
   },
   "bottom out": {
     "en": "Economists believe house prices will bottom out next spring.",
-    "zh": "经济学家认为房价将在明年春天触底。"
+    "zh": "经济学家认为房价将在明年春天触底。",
+    "other": [
+      {
+        "for": [
+          "触底，降到最低点后不再下降"
+        ],
+        "en": "Prices bottomed out in March.",
+        "zh": "价格在三月触底。",
+        "form": "bottomed out",
+        "none": "直观短语"
+      }
+    ]
   },
   "bounce back": {
     "en": "Tourism is expected to bounce back quickly this summer.",
@@ -13260,7 +13271,17 @@
   },
   "endangered species": {
     "en": "The giant river otter is an endangered species.",
-    "zh": "巨型水獭是一种濒危物种。"
+    "zh": "巨型水獭是一种濒危物种。",
+    "other": [
+      {
+        "for": [
+          "濒危的物种"
+        ],
+        "en": "The tiger is still an endangered species.",
+        "zh": "老虎仍然是濒危物种。",
+        "none": "直观短语"
+      }
+    ]
   },
   "energy efficiency": {
     "en": "New windows can greatly improve the energy efficiency of a home.",
@@ -136914,8 +136935,8 @@
     "zh": "音乐能对孩子产生积极影响。"
   },
   "tackle the problem": {
-    "en": "Higher fines may tackle the problem.",
-    "zh": "提高罚款或许能解决这个问题。"
+    "en": "Higher fines may help to tackle the problem.",
+    "zh": "提高罚款或许有助于应对这个问题。"
   },
   "long-term solution": {
     "en": "Education is a long-term solution.",

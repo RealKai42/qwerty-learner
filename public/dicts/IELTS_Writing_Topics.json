@@ -98,7 +98,7 @@
   {
     "name": "face-to-face",
     "trans": [
-      "adj. 面对面的"
+      "adj. 面对面的（如授课）"
     ],
     "usphone": "ˌfeɪstəˈfeɪs",
     "ukphone": "ˌfeɪstəˈfeɪs"
@@ -356,8 +356,8 @@
     "trans": [
       "v. 彻底改变"
     ],
-    "usphone": "ˌrevəˈluːʃəˌnaɪz",
-    "ukphone": "ˌrevəˈluːʃəˌnaɪz"
+    "usphone": "ˌrevəˈluːʃənaɪz",
+    "ukphone": "ˌrevəˈluːʃənaɪz"
   },
   {
     "name": "healthy lifestyle",
@@ -412,8 +412,8 @@
     "trans": [
       "加工食品"
     ],
-    "usphone": "pˈrəsest ˈfuːd",
-    "ukphone": "pˈrəsest ˈfuːd"
+    "usphone": "ˈprɑːsest ˈfuːd",
+    "ukphone": "ˈprəʊsest ˈfuːd"
   },
   {
     "name": "nutritious",
@@ -508,8 +508,8 @@
     "trans": [
       "adj. 危及生命的"
     ],
-    "usphone": "ˈθretnɪŋ",
-    "ukphone": "laɪf"
+    "usphone": "ˈlaɪfˌθretnɪŋ",
+    "ukphone": "ˈlaɪfˌθretnɪŋ"
   },
   {
     "name": "alternative medicine",
@@ -560,6 +560,14 @@
     "ukphone": "ˈɡləʊbl ˈwɔːmɪŋ"
   },
   {
+    "name": "climate change",
+    "trans": [
+      "气候变化"
+    ],
+    "usphone": "ˈklaɪmət ˈtʃeɪndʒ",
+    "ukphone": "ˈklaɪmət ˈtʃeɪndʒ"
+  },
+  {
     "name": "fossil fuels",
     "trans": [
       "化石燃料"
@@ -586,7 +594,7 @@
   {
     "name": "endangered species",
     "trans": [
-      "濒危物种"
+      "濒危的物种"
     ],
     "usphone": "ɪnˈdeɪndʒərd ˈspiːʃiːz",
     "ukphone": "ɪnˈdeɪndʒəd ˈspiːʃiːz"
@@ -614,6 +622,22 @@
     ],
     "usphone": "ˌiːkəˈlɑːdʒɪkl ˈbæləns",
     "ukphone": "ˌiːkəˈlɒdʒɪkl ˈbæləns"
+  },
+  {
+    "name": "biodiversity",
+    "trans": [
+      "n. 生物多样性"
+    ],
+    "usphone": "ˌbaɪoʊdaɪˈvɜːrsəti",
+    "ukphone": "ˌbaɪəʊdaɪˈvɜːsəti"
+  },
+  {
+    "name": "deforestation",
+    "trans": [
+      "n. 毁林，滥伐森林"
+    ],
+    "usphone": "ˌdiːˌfɔːrɪˈsteɪʃn",
+    "ukphone": "ˌdiːˌfɒrɪˈsteɪʃn"
   },
   {
     "name": "household waste",
@@ -726,6 +750,14 @@
     ],
     "usphone": "ˈpʌblɪk ˈsɜːrvɪsɪz",
     "ukphone": "ˈpʌblɪk ˈsɜːvɪsɪz"
+  },
+  {
+    "name": "infrastructure",
+    "trans": [
+      "n. 基础设施"
+    ],
+    "usphone": "ˈɪnfrəstrʌktʃər",
+    "ukphone": "ˈɪnfrəstrʌktʃə"
   },
   {
     "name": "government funding",
@@ -888,6 +920,14 @@
     "ukphone": "ˈeɪdʒɪŋ səˈsaɪəti"
   },
   {
+    "name": "life expectancy",
+    "trans": [
+      "预期寿命"
+    ],
+    "usphone": "ˈlaɪf ɪkˈspektənsi",
+    "ukphone": "ˈlaɪf ɪkˈspektənsi"
+  },
+  {
     "name": "retirement age",
     "trans": [
       "退休年龄"
@@ -936,6 +976,14 @@
     "ukphone": "ˈwelθ ˈɡæp"
   },
   {
+    "name": "inequality",
+    "trans": [
+      "n. 不平等"
+    ],
+    "usphone": "ˌɪnɪˈkwɑːləti",
+    "ukphone": "ˌɪnɪˈkwɒləti"
+  },
+  {
     "name": "underprivileged",
     "trans": [
       "adj. 贫困的，弱势的"
@@ -980,7 +1028,7 @@
     "trans": [
       "n. 消费主义"
     ],
-    "usphone": "kənˈsjuːmərˌɪzəm",
+    "usphone": "kənˈsuːmərɪzəm",
     "ukphone": "kənˈsjuːmərɪzəm"
   },
   {
@@ -1428,7 +1476,7 @@
     "trans": [
       "暴力内容"
     ],
-    "usphone": "ˈvaiələnt ˈkɑːntent",
+    "usphone": "ˈvaɪələnt ˈkɑːntent",
     "ukphone": "ˈvaɪələnt ˈkɒntent"
   },
   {
@@ -1508,8 +1556,8 @@
     "trans": [
       "表演艺术"
     ],
-    "usphone": "pəˈfɔːmɪŋ ˈaːts",
-    "ukphone": "pəˈfɔːmɪŋ ˈaːts"
+    "usphone": "pərˈfɔːrmɪŋ ˈɑːrts",
+    "ukphone": "pəˈfɔːmɪŋ ˈɑːts"
   },
   {
     "name": "artistic creativity",
@@ -1816,6 +1864,14 @@
     "ukphone": "ˈstændəd əv ˈlɪvɪŋ"
   },
   {
+    "name": "quality of life",
+    "trans": [
+      "生活质量"
+    ],
+    "usphone": "ˈkwɑːləti əv ˈlaɪf",
+    "ukphone": "ˈkwɒləti əv ˈlaɪf"
+  },
+  {
     "name": "free trade",
     "trans": [
       "自由贸易"
@@ -1986,7 +2042,7 @@
   {
     "name": "tackle the problem",
     "trans": [
-      "解决问题"
+      "着手解决问题，应对问题"
     ],
     "usphone": "ˈtækl ðə ˈprɑːbləm",
     "ukphone": "ˈtækl ðə ˈprɒbləm"
@@ -2012,13 +2068,13 @@
     "trans": [
       "可行的替代方案"
     ],
-    "usphone": "ˈvaiəbl ɔːlˈtɜːrnətɪv",
+    "usphone": "ˈvaɪəbl ɔːlˈtɜːrnətɪv",
     "ukphone": "ˈvaɪəbl ɔːlˈtɜːnətɪv"
   },
   {
     "name": "outweigh the disadvantages",
     "trans": [
-      "利大于弊"
+      "（好处）超过坏处，利大于弊"
     ],
     "usphone": "ˌaʊtˈweɪ ðə ˌdɪsədˈvæntɪdʒɪz",
     "ukphone": "ˌaʊtˈweɪ ðə ˌdɪsədˈvɑːntɪdʒɪz"
@@ -2048,6 +2104,14 @@
     "ukphone": "ɪn ˈkɒntrɑːst"
   },
   {
+    "name": "on the other hand",
+    "trans": [
+      "另一方面"
+    ],
+    "usphone": "ɑːn ðə ˈʌðər ˈhænd",
+    "ukphone": "ɒn ðə ˈʌðə ˈhænd"
+  },
+  {
     "name": "nevertheless",
     "trans": [
       "adv. 尽管如此，不过"
@@ -2064,6 +2128,14 @@
     "ukphone": "ˌfɜːðəˈmɔː"
   },
   {
+    "name": "moreover",
+    "trans": [
+      "adv. 此外，再者"
+    ],
+    "usphone": "mɔːrˈoʊvər",
+    "ukphone": "mɔːˈrəʊvə"
+  },
+  {
     "name": "consequently",
     "trans": [
       "adv. 因此，所以"
@@ -2072,12 +2144,28 @@
     "ukphone": "ˈkɒnsɪkwəntli"
   },
   {
+    "name": "as a result",
+    "trans": [
+      "结果，因此"
+    ],
+    "usphone": "əz ə rɪˈzʌlt",
+    "ukphone": "əz ə rɪˈzʌlt"
+  },
+  {
     "name": "take into account",
     "trans": [
       "考虑到"
     ],
     "usphone": "ˈteɪk ˈɪntə əˈkaʊnt",
     "ukphone": "ˈteɪk ˈɪntə əˈkaʊnt"
+  },
+  {
+    "name": "in conclusion",
+    "trans": [
+      "总之，最后"
+    ],
+    "usphone": "ɪn kənˈkluːʒn",
+    "ukphone": "ɪn kənˈkluːʒn"
   },
   {
     "name": "line graph",
@@ -2108,8 +2196,8 @@
     "trans": [
       "大幅增加"
     ],
-    "usphone": "ˈɪnkriːs drəˈmætɪkli",
-    "ukphone": "ˈɪnkriːs drəˈmætɪkli"
+    "usphone": "ɪnˈkriːs drəˈmætɪkli",
+    "ukphone": "ɪnˈkriːs drəˈmætɪkli"
   },
   {
     "name": "rise steadily",
@@ -2160,6 +2248,14 @@
     "ukphone": "ˈriːtʃ ə ˈpiːk"
   },
   {
+    "name": "bottom out",
+    "trans": [
+      "触底，降到最低点后不再下降"
+    ],
+    "usphone": "ˈbɑːtəm ˈaʊt",
+    "ukphone": "ˈbɒtəm ˈaʊt"
+  },
+  {
     "name": "level off",
     "trans": [
       "趋于平稳"
@@ -2200,6 +2296,30 @@
     "ukphone": "prəˈpɔːʃn"
   },
   {
+    "name": "percentage",
+    "trans": [
+      "n. 百分比，百分率"
+    ],
+    "usphone": "pərˈsentɪdʒ",
+    "ukphone": "pəˈsentɪdʒ"
+  },
+  {
+    "name": "figure",
+    "trans": [
+      "n. 数字，数据"
+    ],
+    "usphone": "ˈfɪɡjər",
+    "ukphone": "ˈfɪɡə"
+  },
+  {
+    "name": "compared with",
+    "trans": [
+      "与……相比"
+    ],
+    "usphone": "kəmˈperd wɪð",
+    "ukphone": "kəmˈpeəd wɪð"
+  },
+  {
     "name": "the vast majority of",
     "trans": [
       "绝大多数"
@@ -2222,6 +2342,22 @@
     ],
     "usphone": "ˈdʌbl",
     "ukphone": "ˈdʌbl"
+  },
+  {
+    "name": "triple",
+    "trans": [
+      "v. 增至三倍"
+    ],
+    "usphone": "ˈtrɪpl",
+    "ukphone": "ˈtrɪpl"
+  },
+  {
+    "name": "halve",
+    "trans": [
+      "v. 减半"
+    ],
+    "usphone": "hæv",
+    "ukphone": "hɑːv"
   },
   {
     "name": "respectively",
