@@ -1,0 +1,2224 @@
+[
+  {
+    "name": "element",
+    "trans": [
+      "n. 元素（只含一种原子的物质）"
+    ],
+    "usphone": "ˈelɪmənt",
+    "ukphone": "ˈelɪmənt"
+  },
+  {
+    "name": "compound",
+    "trans": [
+      "n. 化合物"
+    ],
+    "usphone": "ˈkɑːmpaʊnd",
+    "ukphone": "ˈkɒmpaʊnd"
+  },
+  {
+    "name": "mixture",
+    "trans": [
+      "n. 混合物"
+    ],
+    "usphone": "ˈmɪkstʃər",
+    "ukphone": "ˈmɪkstʃə"
+  },
+  {
+    "name": "diffusion",
+    "trans": [
+      "n. 扩散"
+    ],
+    "usphone": "dɪˈfjuːʒn",
+    "ukphone": "dɪˈfjuːʒn"
+  },
+  {
+    "name": "evaporation",
+    "trans": [
+      "n. 蒸发"
+    ],
+    "usphone": "ɪˌvæpəˈreɪʃn",
+    "ukphone": "ɪˌvæpəˈreɪʃn"
+  },
+  {
+    "name": "condensation",
+    "trans": [
+      "n. 冷凝；缩合"
+    ],
+    "usphone": "ˌkɑːndenˈseɪʃn",
+    "ukphone": "ˌkɒndenˈseɪʃn"
+  },
+  {
+    "name": "sublimation",
+    "trans": [
+      "n. 升华（固体直接变成气体）"
+    ],
+    "usphone": "ˌsʌbləˈmeɪʃən",
+    "ukphone": "ˌsʌblɪˈmeɪʃən"
+  },
+  {
+    "name": "melting point",
+    "trans": [
+      "熔点"
+    ],
+    "usphone": "ˈmeltɪŋ ˈpɔɪnt",
+    "ukphone": "ˈmeltɪŋ ˈpɔɪnt"
+  },
+  {
+    "name": "boiling point",
+    "trans": [
+      "沸点"
+    ],
+    "usphone": "ˈbɔɪlɪŋ ˈpɔɪnt",
+    "ukphone": "ˈbɔɪlɪŋ ˈpɔɪnt"
+  },
+  {
+    "name": "solvent",
+    "trans": [
+      "n. 溶剂"
+    ],
+    "usphone": "ˈsɑːlvənt",
+    "ukphone": "ˈsɒlvənt"
+  },
+  {
+    "name": "solute",
+    "trans": [
+      "n. 溶质"
+    ],
+    "usphone": "ˈsɑːljuːt",
+    "ukphone": "ˈsɒljuːt"
+  },
+  {
+    "name": "solution",
+    "trans": [
+      "n. 溶液；解答"
+    ],
+    "usphone": "səˈluːʃn",
+    "ukphone": "səˈluːʃn"
+  },
+  {
+    "name": "solubility",
+    "trans": [
+      "n. 溶解度，溶解性"
+    ],
+    "usphone": "ˌsɑːljuˈbɪləti",
+    "ukphone": "ˌsɒljuˈbɪləti"
+  },
+  {
+    "name": "soluble",
+    "trans": [
+      "adj. 可溶的"
+    ],
+    "usphone": "ˈsɑːljəbl",
+    "ukphone": "ˈsɒljəbl"
+  },
+  {
+    "name": "insoluble",
+    "trans": [
+      "adj. 不溶的"
+    ],
+    "usphone": "ɪnˈsɑːljəbl",
+    "ukphone": "ɪnˈsɒljəbl"
+  },
+  {
+    "name": "aqueous",
+    "trans": [
+      "adj. 含水的，水溶液的"
+    ],
+    "usphone": "ˈeɪkwiəs",
+    "ukphone": "ˈeɪkwiəs"
+  },
+  {
+    "name": "filtration",
+    "trans": [
+      "n. 过滤"
+    ],
+    "usphone": "fɪlˈtreɪʃn",
+    "ukphone": "fɪlˈtreɪʃn"
+  },
+  {
+    "name": "filtrate",
+    "trans": [
+      "n. 滤液"
+    ],
+    "usphone": "ˈfɪltreɪt",
+    "ukphone": "ˈfɪltreɪt"
+  },
+  {
+    "name": "residue",
+    "trans": [
+      "n. 残渣，滤渣"
+    ],
+    "usphone": "ˈrezɪduː",
+    "ukphone": "ˈrezɪdjuː"
+  },
+  {
+    "name": "crystallisation",
+    "trans": [
+      "n. 结晶（美式 crystallization）"
+    ],
+    "usphone": "ˌkrɪstələˈzeɪʃn",
+    "ukphone": "ˌkrɪstəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "distillation",
+    "trans": [
+      "n. 蒸馏"
+    ],
+    "usphone": "ˌdɪstɪˈleɪʃn",
+    "ukphone": "ˌdɪstɪˈleɪʃn"
+  },
+  {
+    "name": "fractional distillation",
+    "trans": [
+      "分馏"
+    ],
+    "usphone": "ˈfrækʃənl ˌdɪstɪˈleɪʃn",
+    "ukphone": "ˈfrækʃənl ˌdɪstɪˈleɪʃn"
+  },
+  {
+    "name": "chromatography",
+    "trans": [
+      "n. 色谱法，层析法"
+    ],
+    "usphone": "ˌkroʊməˈtɑːɡrəfi",
+    "ukphone": "ˌkrəʊməˈtɒɡrəfi"
+  },
+  {
+    "name": "precipitate",
+    "trans": [
+      "n. 沉淀物",
+      "v. 沉淀"
+    ],
+    "usphone": "prɪˈsɪpɪtət",
+    "ukphone": "prɪˈsɪpɪtət"
+  },
+  {
+    "name": "beaker",
+    "trans": [
+      "n. 烧杯"
+    ],
+    "usphone": "ˈbiːkər",
+    "ukphone": "ˈbiːkə"
+  },
+  {
+    "name": "conical flask",
+    "trans": [
+      "锥形瓶（美式 Erlenmeyer flask）"
+    ],
+    "usphone": "ˈkɑːnɪkl ˈflæsk",
+    "ukphone": "ˈkɒnɪkl ˈflɑːsk"
+  },
+  {
+    "name": "volumetric flask",
+    "trans": [
+      "容量瓶"
+    ],
+    "usphone": "ˌvɑːljuˈmetrɪk ˈflæsk",
+    "ukphone": "ˌvɒljuˈmetrɪk ˈflɑːsk"
+  },
+  {
+    "name": "measuring cylinder",
+    "trans": [
+      "量筒（美式 graduated cylinder）"
+    ],
+    "usphone": "ˈmeʒərɪŋ ˈsɪlɪndər",
+    "ukphone": "ˈmeʒərɪŋ ˈsɪlɪndə"
+  },
+  {
+    "name": "burette",
+    "trans": [
+      "n. 滴定管"
+    ],
+    "usphone": "bjʊˈret",
+    "ukphone": "bjʊˈret"
+  },
+  {
+    "name": "pipette",
+    "trans": [
+      "n. 移液管，吸管"
+    ],
+    "usphone": "paɪˈpet",
+    "ukphone": "pɪˈpet"
+  },
+  {
+    "name": "test tube",
+    "trans": [
+      "试管"
+    ],
+    "usphone": "ˈtest ˈtuːb",
+    "ukphone": "ˈtest ˈtjuːb"
+  },
+  {
+    "name": "crucible",
+    "trans": [
+      "n. 坩埚"
+    ],
+    "usphone": "ˈkruːsɪbl",
+    "ukphone": "ˈkruːsɪbl"
+  },
+  {
+    "name": "Bunsen burner",
+    "trans": [
+      "本生灯"
+    ],
+    "usphone": "ˈbʌnsn ˈbɜːrnər",
+    "ukphone": "ˈbʌnsn ˈbɜːnə"
+  },
+  {
+    "name": "tripod",
+    "trans": [
+      "n. 三脚架（加热时放石棉网的架子）"
+    ],
+    "usphone": "ˈtraɪpɑːd",
+    "ukphone": "ˈtraɪpɒd"
+  },
+  {
+    "name": "condenser",
+    "trans": [
+      "n. 冷凝管；电容器"
+    ],
+    "usphone": "kənˈdensər",
+    "ukphone": "kənˈdensə"
+  },
+  {
+    "name": "funnel",
+    "trans": [
+      "n. 漏斗"
+    ],
+    "usphone": "ˈfʌnl",
+    "ukphone": "ˈfʌnl"
+  },
+  {
+    "name": "filter paper",
+    "trans": [
+      "滤纸"
+    ],
+    "usphone": "ˈfɪltər ˈpeɪpər",
+    "ukphone": "ˈfɪltə ˈpeɪpə"
+  },
+  {
+    "name": "gas syringe",
+    "trans": [
+      "气体注射器"
+    ],
+    "usphone": "ˈɡæs sɪˈrɪndʒ",
+    "ukphone": "ˈɡæs sɪˈrɪndʒ"
+  },
+  {
+    "name": "fume cupboard",
+    "trans": [
+      "通风橱（美式 fume hood）"
+    ],
+    "usphone": "ˈfjuːm ˈkʌbərd",
+    "ukphone": "ˈfjuːm ˈkʌbəd"
+  },
+  {
+    "name": "splint",
+    "trans": [
+      "n. （检验气体用的）木条"
+    ],
+    "usphone": "splɪnt",
+    "ukphone": "splɪnt"
+  },
+  {
+    "name": "desiccator",
+    "trans": [
+      "n. 干燥器"
+    ],
+    "usphone": "ˈdesɪkeɪtər",
+    "ukphone": "ˈdesɪkeɪtə"
+  },
+  {
+    "name": "reflux",
+    "trans": [
+      "n. 回流",
+      "v. 回流加热"
+    ],
+    "usphone": "ˈriːflʌks",
+    "ukphone": "ˈriːflʌks"
+  },
+  {
+    "name": "atom",
+    "trans": [
+      "n. 原子"
+    ],
+    "usphone": "ˈætəm",
+    "ukphone": "ˈætəm"
+  },
+  {
+    "name": "molecule",
+    "trans": [
+      "n. 分子"
+    ],
+    "usphone": "ˈmɑːlɪkjuːl",
+    "ukphone": "ˈmɒlɪkjuːl"
+  },
+  {
+    "name": "ion",
+    "trans": [
+      "n. 离子"
+    ],
+    "usphone": "ˈaɪən",
+    "ukphone": "ˈaɪən"
+  },
+  {
+    "name": "cation",
+    "trans": [
+      "n. 阳离子"
+    ],
+    "usphone": "ˈkætaɪən",
+    "ukphone": "ˈkætaɪən"
+  },
+  {
+    "name": "anion",
+    "trans": [
+      "n. 阴离子"
+    ],
+    "usphone": "ˈænaɪən",
+    "ukphone": "ˈænaɪən"
+  },
+  {
+    "name": "electron",
+    "trans": [
+      "n. 电子"
+    ],
+    "usphone": "ɪˈlektrɑːn",
+    "ukphone": "ɪˈlektrɒn"
+  },
+  {
+    "name": "atomic number",
+    "trans": [
+      "原子序数"
+    ],
+    "usphone": "əˈtɑːmɪk ˈnʌmbər",
+    "ukphone": "əˈtɒmɪk ˈnʌmbə"
+  },
+  {
+    "name": "mass number",
+    "trans": [
+      "质量数"
+    ],
+    "usphone": "ˈmæs ˈnʌmbər",
+    "ukphone": "ˈmæs ˈnʌmbə"
+  },
+  {
+    "name": "isotope",
+    "trans": [
+      "n. 同位素"
+    ],
+    "usphone": "ˈaɪsətoʊp",
+    "ukphone": "ˈaɪsətəʊp"
+  },
+  {
+    "name": "relative atomic mass",
+    "trans": [
+      "相对原子质量"
+    ],
+    "usphone": "ˈrelətɪv əˈtɑːmɪk ˈmæs",
+    "ukphone": "ˈrelətɪv əˈtɒmɪk ˈmæs"
+  },
+  {
+    "name": "electron shell",
+    "trans": [
+      "电子层"
+    ],
+    "usphone": "ɪˈlektrɑːn ˈʃel",
+    "ukphone": "ɪˈlektrɒn ˈʃel"
+  },
+  {
+    "name": "subshell",
+    "trans": [
+      "n. 亚层，能级"
+    ],
+    "usphone": "ˈsʌbʃel",
+    "ukphone": "ˈsʌbʃel"
+  },
+  {
+    "name": "orbital",
+    "trans": [
+      "n. 轨道",
+      "adj. 轨道的"
+    ],
+    "usphone": "ˈɔːrbɪtl",
+    "ukphone": "ˈɔːbɪtl"
+  },
+  {
+    "name": "electron configuration",
+    "trans": [
+      "电子排布"
+    ],
+    "usphone": "ɪˈlektrɑːn kənˌfɪɡjəˈreɪʃn",
+    "ukphone": "ɪˈlektrɒn kənˌfɪɡəˈreɪʃn"
+  },
+  {
+    "name": "valence electron",
+    "trans": [
+      "价电子"
+    ],
+    "usphone": "ˈveɪləns ɪˈlektrɑːn",
+    "ukphone": "ˈvæləns ɪˈlektrɒn"
+  },
+  {
+    "name": "ionisation energy",
+    "trans": [
+      "电离能（美式 ionization energy）"
+    ],
+    "usphone": "ˌaɪənəˈzeɪʃn ˈenərdʒi",
+    "ukphone": "ˌaɪənaɪˈzeɪʃn ˈenədʒi"
+  },
+  {
+    "name": "shielding",
+    "trans": [
+      "n. 屏蔽效应"
+    ],
+    "usphone": "ˈʃiːldɪŋ",
+    "ukphone": "ˈʃiːldɪŋ"
+  },
+  {
+    "name": "atomic radius",
+    "trans": [
+      "原子半径"
+    ],
+    "usphone": "əˈtɑːmɪk ˈreɪdiəs",
+    "ukphone": "əˈtɒmɪk ˈreɪdiəs"
+  },
+  {
+    "name": "free radical",
+    "trans": [
+      "自由基"
+    ],
+    "usphone": "ˈfriː ˈrædɪkl",
+    "ukphone": "ˈfriː ˈrædɪkl"
+  },
+  {
+    "name": "ionic bond",
+    "trans": [
+      "离子键"
+    ],
+    "usphone": "aɪˈɑːnɪk ˈbɑːnd",
+    "ukphone": "aɪˈɒnɪk ˈbɒnd"
+  },
+  {
+    "name": "covalent bond",
+    "trans": [
+      "共价键"
+    ],
+    "usphone": "ˌkoʊˈveɪlənt ˈbɑːnd",
+    "ukphone": "ˌkəʊˈveɪlənt ˈbɒnd"
+  },
+  {
+    "name": "metallic bond",
+    "trans": [
+      "金属键"
+    ],
+    "usphone": "məˈtælɪk ˈbɑːnd",
+    "ukphone": "məˈtælɪk ˈbɒnd"
+  },
+  {
+    "name": "coordinate bond",
+    "trans": [
+      "配位键（也叫 dative covalent bond）"
+    ],
+    "usphone": "koʊˈɔːrdɪnət ˈbɑːnd",
+    "ukphone": "kəʊˈɔːdɪnət ˈbɒnd"
+  },
+  {
+    "name": "double bond",
+    "trans": [
+      "双键"
+    ],
+    "usphone": "ˈdʌbl ˈbɑːnd",
+    "ukphone": "ˈdʌbl ˈbɒnd"
+  },
+  {
+    "name": "lone pair",
+    "trans": [
+      "孤对电子"
+    ],
+    "usphone": "ˈloʊn ˈper",
+    "ukphone": "ˈləʊn ˈpeə"
+  },
+  {
+    "name": "electronegativity",
+    "trans": [
+      "n. 电负性"
+    ],
+    "usphone": "ɪˌlektroʊˌneɡəˈtɪvəti",
+    "ukphone": "ɪˌlektrəʊˌneɡəˈtɪvəti"
+  },
+  {
+    "name": "polar",
+    "trans": [
+      "adj. 极性的；两极的"
+    ],
+    "usphone": "ˈpoʊlər",
+    "ukphone": "ˈpəʊlə"
+  },
+  {
+    "name": "dipole",
+    "trans": [
+      "n. 偶极"
+    ],
+    "usphone": "ˈdaɪpoʊl",
+    "ukphone": "ˈdaɪpəʊl"
+  },
+  {
+    "name": "hydrogen bond",
+    "trans": [
+      "氢键"
+    ],
+    "usphone": "ˈhaɪdrədʒən ˈbɑːnd",
+    "ukphone": "ˈhaɪdrədʒən ˈbɒnd"
+  },
+  {
+    "name": "van der Waals' forces",
+    "trans": [
+      "范德华力"
+    ],
+    "usphone": "ˈvæn ˈdər ˈwɑːlz ˈfɔːrsɪz",
+    "ukphone": "ˈvæn ˈdə ˈwɑːlz ˈfɔːsɪz"
+  },
+  {
+    "name": "intermolecular forces",
+    "trans": [
+      "分子间作用力"
+    ],
+    "usphone": "ˌɪntərməˈlekjələr ˈfɔːrsɪz",
+    "ukphone": "ˌɪntəməˈlekjələ ˈfɔːsɪz"
+  },
+  {
+    "name": "sigma bond",
+    "trans": [
+      "西格玛键"
+    ],
+    "usphone": "ˈsɪɡmə ˈbɑːnd",
+    "ukphone": "ˈsɪɡmə ˈbɒnd"
+  },
+  {
+    "name": "pi bond",
+    "trans": [
+      "派键"
+    ],
+    "usphone": "ˈpaɪ ˈbɑːnd",
+    "ukphone": "ˈpaɪ ˈbɒnd"
+  },
+  {
+    "name": "hybridisation",
+    "trans": [
+      "n. （轨道）杂化（美式 hybridization）"
+    ],
+    "usphone": "ˌhaɪbrɪdəˈzeɪʃn",
+    "ukphone": "ˌhaɪbrɪdaɪˈzeɪʃn"
+  },
+  {
+    "name": "bond angle",
+    "trans": [
+      "键角"
+    ],
+    "usphone": "ˈbɑːnd ˈæŋɡl",
+    "ukphone": "ˈbɒnd ˈæŋɡl"
+  },
+  {
+    "name": "bond length",
+    "trans": [
+      "键长"
+    ],
+    "usphone": "ˈbɑːnd ˈleŋθ",
+    "ukphone": "ˈbɒnd ˈleŋθ"
+  },
+  {
+    "name": "tetrahedral",
+    "trans": [
+      "adj. 四面体形的"
+    ],
+    "usphone": "ˌtetrəˈhiːdrəl",
+    "ukphone": "ˌtetrəˈhiːdrəl"
+  },
+  {
+    "name": "trigonal planar",
+    "trans": [
+      "平面三角形的"
+    ],
+    "usphone": "ˈtrɪɡənl ˈpleɪnər",
+    "ukphone": "ˈtrɪɡənl ˈpleɪnə"
+  },
+  {
+    "name": "lattice",
+    "trans": [
+      "n. 晶格"
+    ],
+    "usphone": "ˈlætɪs",
+    "ukphone": "ˈlætɪs"
+  },
+  {
+    "name": "delocalised",
+    "trans": [
+      "adj. 离域的（美式 delocalized）"
+    ],
+    "usphone": "ˌdiːˈloʊkəlaɪzd",
+    "ukphone": "ˌdiːˈləʊkəlaɪzd"
+  },
+  {
+    "name": "graphite",
+    "trans": [
+      "n. 石墨"
+    ],
+    "usphone": "ˈɡræfaɪt",
+    "ukphone": "ˈɡræfaɪt"
+  },
+  {
+    "name": "diamond",
+    "trans": [
+      "n. 金刚石，钻石"
+    ],
+    "usphone": "ˈdaɪmənd",
+    "ukphone": "ˈdaɪmənd"
+  },
+  {
+    "name": "malleable",
+    "trans": [
+      "adj. 有延展性的（可以锤成薄片）"
+    ],
+    "usphone": "ˈmæliəbl",
+    "ukphone": "ˈmæliəbl"
+  },
+  {
+    "name": "stoichiometry",
+    "trans": [
+      "n. 化学计量"
+    ],
+    "usphone": "ˌstɔɪkiˈɑːmətri",
+    "ukphone": "ˌstɔɪkiˈɒmətri"
+  },
+  {
+    "name": "mole",
+    "trans": [
+      "n. 摩尔"
+    ],
+    "usphone": "moʊl",
+    "ukphone": "məʊl"
+  },
+  {
+    "name": "molar mass",
+    "trans": [
+      "摩尔质量"
+    ],
+    "usphone": "ˈmoʊlər ˈmæs",
+    "ukphone": "ˈməʊlə ˈmæs"
+  },
+  {
+    "name": "molar volume",
+    "trans": [
+      "摩尔体积"
+    ],
+    "usphone": "ˈmoʊlər ˈvɑːljuːm",
+    "ukphone": "ˈməʊlə ˈvɒljuːm"
+  },
+  {
+    "name": "empirical formula",
+    "trans": [
+      "实验式，最简式"
+    ],
+    "usphone": "ɪmˈpɪrɪkl ˈfɔːrmjələ",
+    "ukphone": "ɪmˈpɪrɪkl ˈfɔːmjələ"
+  },
+  {
+    "name": "molecular formula",
+    "trans": [
+      "分子式"
+    ],
+    "usphone": "məˈlekjələr ˈfɔːrmjələ",
+    "ukphone": "məˈlekjələ ˈfɔːmjələ"
+  },
+  {
+    "name": "ionic equation",
+    "trans": [
+      "离子方程式"
+    ],
+    "usphone": "aɪˈɑːnɪk ɪˈkweɪʒn",
+    "ukphone": "aɪˈɒnɪk ɪˈkweɪʒn"
+  },
+  {
+    "name": "spectator ion",
+    "trans": [
+      "旁观离子"
+    ],
+    "usphone": "ˈspekteɪtər ˈaɪən",
+    "ukphone": "spekˈteɪtə ˈaɪən"
+  },
+  {
+    "name": "state symbol",
+    "trans": [
+      "（方程式里的）物态符号"
+    ],
+    "usphone": "ˈsteɪt ˈsɪmbl",
+    "ukphone": "ˈsteɪt ˈsɪmbl"
+  },
+  {
+    "name": "concentration",
+    "trans": [
+      "n. 浓度；专注"
+    ],
+    "usphone": "ˌkɑːnsnˈtreɪʃn",
+    "ukphone": "ˌkɒnsənˈtreɪʃən"
+  },
+  {
+    "name": "dilute",
+    "trans": [
+      "adj. 稀的",
+      "v. 稀释"
+    ],
+    "usphone": "daɪˈluːt",
+    "ukphone": "daɪˈluːt"
+  },
+  {
+    "name": "concentrated",
+    "trans": [
+      "adj. 浓的"
+    ],
+    "usphone": "ˈkɑːnsntreɪtɪd",
+    "ukphone": "ˈkɒnsntreɪtɪd"
+  },
+  {
+    "name": "limiting reagent",
+    "trans": [
+      "限量试剂"
+    ],
+    "usphone": "ˈlɪmɪtɪŋ riˈeɪdʒənt",
+    "ukphone": "ˈlɪmɪtɪŋ riˈeɪdʒənt"
+  },
+  {
+    "name": "excess",
+    "trans": [
+      "adj. 过量的",
+      "n. 过量"
+    ],
+    "usphone": "ˈekses",
+    "ukphone": "ˈekses"
+  },
+  {
+    "name": "percentage yield",
+    "trans": [
+      "产率"
+    ],
+    "usphone": "pərˈsentɪdʒ ˈjiːld",
+    "ukphone": "pəˈsentɪdʒ ˈjiːld"
+  },
+  {
+    "name": "anhydrous",
+    "trans": [
+      "adj. 无水的"
+    ],
+    "usphone": "ænˈhaɪdrəs",
+    "ukphone": "ænˈhaɪdrəs"
+  },
+  {
+    "name": "hydrated",
+    "trans": [
+      "adj. 水合的，含结晶水的"
+    ],
+    "usphone": "ˈhaɪdreɪtɪd",
+    "ukphone": "haɪˈdreɪtɪd"
+  },
+  {
+    "name": "water of crystallisation",
+    "trans": [
+      "结晶水"
+    ],
+    "usphone": "ˈwɔːtər əv ˌkrɪstələˈzeɪʃn",
+    "ukphone": "ˈwɔːtə əv ˌkrɪstəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "enthalpy",
+    "trans": [
+      "n. 焓"
+    ],
+    "usphone": "ˈenθælpi",
+    "ukphone": "ˈenθəlpi"
+  },
+  {
+    "name": "enthalpy change",
+    "trans": [
+      "焓变"
+    ],
+    "usphone": "ˈenθælpi ˈtʃeɪndʒ",
+    "ukphone": "ˈenθəlpi ˈtʃeɪndʒ"
+  },
+  {
+    "name": "exothermic",
+    "trans": [
+      "adj. 放热的"
+    ],
+    "usphone": "ˌeksoʊˈθɜːrmɪk",
+    "ukphone": "ˌeksəʊˈθɜːmɪk"
+  },
+  {
+    "name": "endothermic",
+    "trans": [
+      "adj. 吸热的"
+    ],
+    "usphone": "ˌendoʊˈθɜːrmɪk",
+    "ukphone": "ˌendəʊˈθɜːmɪk"
+  },
+  {
+    "name": "activation energy",
+    "trans": [
+      "活化能"
+    ],
+    "usphone": "ˌæktɪˈveɪʃn ˈenərdʒi",
+    "ukphone": "ˌæktɪˈveɪʃn ˈenədʒi"
+  },
+  {
+    "name": "bond energy",
+    "trans": [
+      "键能"
+    ],
+    "usphone": "ˈbɑːnd ˈenərdʒi",
+    "ukphone": "ˈbɒnd ˈenədʒi"
+  },
+  {
+    "name": "Hess's law",
+    "trans": [
+      "盖斯定律"
+    ],
+    "usphone": "ˈhesɪz ˈlɔː",
+    "ukphone": "ˈhesɪz ˈlɔː"
+  },
+  {
+    "name": "calorimeter",
+    "trans": [
+      "n. 量热计"
+    ],
+    "usphone": "ˌkæləˈrɪmɪtər",
+    "ukphone": "ˌkæləˈrɪmɪtə"
+  },
+  {
+    "name": "combustion",
+    "trans": [
+      "n. 燃烧"
+    ],
+    "usphone": "kəmˈbʌstʃən",
+    "ukphone": "kəmˈbʌstʃən"
+  },
+  {
+    "name": "lattice energy",
+    "trans": [
+      "晶格能"
+    ],
+    "usphone": "ˈlætɪs ˈenərdʒi",
+    "ukphone": "ˈlætɪs ˈenədʒi"
+  },
+  {
+    "name": "Born-Haber cycle",
+    "trans": [
+      "玻恩-哈伯循环"
+    ],
+    "usphone": "ˌbɔːrnˈhɑːbər ˈsaɪkl",
+    "ukphone": "ˌbɔːnˈhɑːbə ˈsaɪkl"
+  },
+  {
+    "name": "electron affinity",
+    "trans": [
+      "电子亲和能"
+    ],
+    "usphone": "ɪˈlektrɑːn əˈfɪnəti",
+    "ukphone": "ɪˈlektrɒn əˈfɪnəti"
+  },
+  {
+    "name": "entropy",
+    "trans": [
+      "n. 熵"
+    ],
+    "usphone": "ˈentrəpi",
+    "ukphone": "ˈentrəpi"
+  },
+  {
+    "name": "Gibbs free energy",
+    "trans": [
+      "吉布斯自由能"
+    ],
+    "usphone": "ˈɡɪbz ˈfriː ˈenərdʒi",
+    "ukphone": "ˈɡɪbz ˈfriː ˈenədʒi"
+  },
+  {
+    "name": "reactant",
+    "trans": [
+      "n. 反应物"
+    ],
+    "usphone": "riˈæktənt",
+    "ukphone": "riˈæktənt"
+  },
+  {
+    "name": "product",
+    "trans": [
+      "n. 生成物，产物；产品"
+    ],
+    "usphone": "ˈprɑːdʌkt",
+    "ukphone": "ˈprɒdʌkt"
+  },
+  {
+    "name": "rate of reaction",
+    "trans": [
+      "反应速率"
+    ],
+    "usphone": "ˈreɪt əv riˈækʃn",
+    "ukphone": "ˈreɪt əv riˈækʃn"
+  },
+  {
+    "name": "collision theory",
+    "trans": [
+      "碰撞理论"
+    ],
+    "usphone": "kəˈlɪʒn ˈθiːəri",
+    "ukphone": "kəˈlɪʒn ˈθɪəri"
+  },
+  {
+    "name": "catalyst",
+    "trans": [
+      "n. 催化剂"
+    ],
+    "usphone": "ˈkætəlɪst",
+    "ukphone": "ˈkætəlɪst"
+  },
+  {
+    "name": "homogeneous",
+    "trans": [
+      "adj. 均相的；同类的"
+    ],
+    "usphone": "ˌhoʊməˈdʒiːniəs",
+    "ukphone": "ˌhɒməˈdʒiːniəs"
+  },
+  {
+    "name": "heterogeneous",
+    "trans": [
+      "adj. 多相的，非均相的"
+    ],
+    "usphone": "ˌhetərəˈdʒiːniəs",
+    "ukphone": "ˌhetərəˈdʒiːniəs"
+  },
+  {
+    "name": "rate equation",
+    "trans": [
+      "速率方程"
+    ],
+    "usphone": "ˈreɪt ɪˈkweɪʒn",
+    "ukphone": "ˈreɪt ɪˈkweɪʒn"
+  },
+  {
+    "name": "rate constant",
+    "trans": [
+      "速率常数"
+    ],
+    "usphone": "ˈreɪt ˈkɑːnstənt",
+    "ukphone": "ˈreɪt ˈkɒnstənt"
+  },
+  {
+    "name": "order of reaction",
+    "trans": [
+      "反应级数"
+    ],
+    "usphone": "ˈɔːrdər əv riˈækʃn",
+    "ukphone": "ˈɔːdə əv riˈækʃn"
+  },
+  {
+    "name": "rate-determining step",
+    "trans": [
+      "决速步骤"
+    ],
+    "usphone": "ˈreɪtdɪˌtɜːrmɪnɪŋ ˈstep",
+    "ukphone": "ˈreɪtdɪˌtɜːmɪnɪŋ ˈstep"
+  },
+  {
+    "name": "half-life",
+    "trans": [
+      "n. 半衰期（反应物减少一半所需的时间）"
+    ],
+    "usphone": "ˈhæflaɪf",
+    "ukphone": "ˈhɑːflaɪf"
+  },
+  {
+    "name": "reversible reaction",
+    "trans": [
+      "可逆反应"
+    ],
+    "usphone": "rɪˈvɜːrsəbl riˈækʃn",
+    "ukphone": "rɪˈvɜːsəbl riˈækʃn"
+  },
+  {
+    "name": "dynamic equilibrium",
+    "trans": [
+      "动态平衡"
+    ],
+    "usphone": "daɪˈnæmɪk ˌiːkwɪˈlɪbriəm",
+    "ukphone": "daɪˈnæmɪk ˌiːkwɪˈlɪbriəm"
+  },
+  {
+    "name": "Le Chatelier's principle",
+    "trans": [
+      "勒夏特列原理"
+    ],
+    "usphone": "ˈlə ˌʃɑːtəlˈjeɪz ˈprɪnsəpl",
+    "ukphone": "ˈlə ʃæˈtelieɪz ˈprɪnsəpl"
+  },
+  {
+    "name": "equilibrium constant",
+    "trans": [
+      "平衡常数"
+    ],
+    "usphone": "ˌiːkwɪˈlɪbriəm ˈkɑːnstənt",
+    "ukphone": "ˌiːkwɪˈlɪbriəm ˈkɒnstənt"
+  },
+  {
+    "name": "partial pressure",
+    "trans": [
+      "分压"
+    ],
+    "usphone": "ˈpɑːrʃl ˈpreʃər",
+    "ukphone": "ˈpɑːʃl ˈpreʃə"
+  },
+  {
+    "name": "mole fraction",
+    "trans": [
+      "摩尔分数"
+    ],
+    "usphone": "ˈmoʊl ˈfrækʃn",
+    "ukphone": "ˈməʊl ˈfrækʃn"
+  },
+  {
+    "name": "Haber process",
+    "trans": [
+      "哈伯法（合成氨）"
+    ],
+    "usphone": "ˈhɑːbər ˈprɑːses",
+    "ukphone": "ˈhɑːbə ˈprəʊses"
+  },
+  {
+    "name": "Contact process",
+    "trans": [
+      "接触法（制硫酸）"
+    ],
+    "usphone": "ˈkɑːntækt ˈprɑːses",
+    "ukphone": "ˈkɒntækt ˈprəʊses"
+  },
+  {
+    "name": "acid",
+    "trans": [
+      "n. 酸"
+    ],
+    "usphone": "ˈæsɪd",
+    "ukphone": "ˈæsɪd"
+  },
+  {
+    "name": "base",
+    "trans": [
+      "n. 碱"
+    ],
+    "usphone": "beɪs",
+    "ukphone": "beɪs"
+  },
+  {
+    "name": "alkali",
+    "trans": [
+      "n. （可溶性）碱"
+    ],
+    "usphone": "ˈælkəlaɪ",
+    "ukphone": "ˈælkəlaɪ"
+  },
+  {
+    "name": "alkaline",
+    "trans": [
+      "adj. 碱性的"
+    ],
+    "usphone": "ˈælkəlaɪn",
+    "ukphone": "ˈælkəlaɪn"
+  },
+  {
+    "name": "neutralisation",
+    "trans": [
+      "n. 中和（美式 neutralization）"
+    ],
+    "usphone": "ˌnuːtrələˈzeɪʃn",
+    "ukphone": "ˌnjuːtrəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "salt",
+    "trans": [
+      "n. 盐（酸里的氢被金属取代后的产物）"
+    ],
+    "usphone": "sɔːlt",
+    "ukphone": "sɔːlt"
+  },
+  {
+    "name": "indicator",
+    "trans": [
+      "n. 指示剂；指标"
+    ],
+    "usphone": "ˈɪndɪkeɪtər",
+    "ukphone": "ˈɪndɪkeɪtə"
+  },
+  {
+    "name": "litmus paper",
+    "trans": [
+      "石蕊试纸"
+    ],
+    "usphone": "ˈlɪtməs ˈpeɪpər",
+    "ukphone": "ˈlɪtməs ˈpeɪpə"
+  },
+  {
+    "name": "phenolphthalein",
+    "trans": [
+      "n. 酚酞"
+    ],
+    "usphone": "ˌfiːnɑːlˈθæliːn",
+    "ukphone": "ˌfiːnɒlˈθæliːn"
+  },
+  {
+    "name": "methyl orange",
+    "trans": [
+      "甲基橙"
+    ],
+    "usphone": "ˈmeθəl ˈɔːrɪndʒ",
+    "ukphone": "ˈmeθɪl ˈɒrɪndʒ"
+  },
+  {
+    "name": "titration",
+    "trans": [
+      "n. 滴定（测溶液浓度的方法）"
+    ],
+    "usphone": "taɪˈtreɪʃən",
+    "ukphone": "taɪˈtreɪʃən"
+  },
+  {
+    "name": "end point",
+    "trans": [
+      "（滴定的）终点"
+    ],
+    "usphone": "ˈend ˈpɔɪnt",
+    "ukphone": "ˈend ˈpɔɪnt"
+  },
+  {
+    "name": "amphoteric",
+    "trans": [
+      "adj. 两性的（既能与酸又能与碱反应）"
+    ],
+    "usphone": "ˌæmfəˈterɪk",
+    "ukphone": "ˌæmfəˈterɪk"
+  },
+  {
+    "name": "dissociation",
+    "trans": [
+      "n. 解离，电离"
+    ],
+    "usphone": "dɪˌsoʊsiˈeɪʃn",
+    "ukphone": "dɪˌsəʊsiˈeɪʃn"
+  },
+  {
+    "name": "conjugate acid",
+    "trans": [
+      "共轭酸"
+    ],
+    "usphone": "ˈkɑːndʒəɡət ˈæsɪd",
+    "ukphone": "ˈkɒndʒəɡət ˈæsɪd"
+  },
+  {
+    "name": "conjugate base",
+    "trans": [
+      "共轭碱"
+    ],
+    "usphone": "ˈkɑːndʒəɡət ˈbeɪs",
+    "ukphone": "ˈkɒndʒəɡət ˈbeɪs"
+  },
+  {
+    "name": "buffer solution",
+    "trans": [
+      "缓冲溶液"
+    ],
+    "usphone": "ˈbʌfər səˈluːʃn",
+    "ukphone": "ˈbʌfə səˈluːʃn"
+  },
+  {
+    "name": "solubility product",
+    "trans": [
+      "溶度积"
+    ],
+    "usphone": "ˌsɑːljuˈbɪləti ˈprɑːdʌkt",
+    "ukphone": "ˌsɒljuˈbɪləti ˈprɒdʌkt"
+  },
+  {
+    "name": "hydroxide",
+    "trans": [
+      "n. 氢氧化物"
+    ],
+    "usphone": "haɪˈdrɑːksaɪd",
+    "ukphone": "haɪˈdrɒksaɪd"
+  },
+  {
+    "name": "carbonate",
+    "trans": [
+      "n. 碳酸盐"
+    ],
+    "usphone": "ˈkɑːrbənət",
+    "ukphone": "ˈkɑːbənət"
+  },
+  {
+    "name": "nitrate",
+    "trans": [
+      "n. 硝酸盐"
+    ],
+    "usphone": "ˈnaɪtreɪt",
+    "ukphone": "ˈnaɪtreɪt"
+  },
+  {
+    "name": "sulfate",
+    "trans": [
+      "n. 硫酸盐（英式也拼作 sulphate）"
+    ],
+    "usphone": "ˈsʌlfeɪt",
+    "ukphone": "ˈsʌlfeɪt"
+  },
+  {
+    "name": "chloride",
+    "trans": [
+      "n. 氯化物（含氯离子的化合物）"
+    ],
+    "usphone": "ˈklɔːraɪd",
+    "ukphone": "ˈklɔːraɪd"
+  },
+  {
+    "name": "ammonia",
+    "trans": [
+      "n. 氨，氨气"
+    ],
+    "usphone": "əˈmoʊniə",
+    "ukphone": "əˈməʊniə"
+  },
+  {
+    "name": "oxidation",
+    "trans": [
+      "n. 氧化（失去电子）"
+    ],
+    "usphone": "ˌɑːksɪˈdeɪʃn",
+    "ukphone": "ˌɒksɪˈdeɪʃn"
+  },
+  {
+    "name": "reduction",
+    "trans": [
+      "n. 还原；减少"
+    ],
+    "usphone": "rɪˈdʌkʃn",
+    "ukphone": "rɪˈdʌkʃn"
+  },
+  {
+    "name": "redox",
+    "trans": [
+      "n. 氧化还原",
+      "adj. 氧化还原的"
+    ],
+    "usphone": "ˈriːdɑːks",
+    "ukphone": "ˈriːdɒks"
+  },
+  {
+    "name": "oxidation number",
+    "trans": [
+      "氧化数，化合价"
+    ],
+    "usphone": "ˌɑːksɪˈdeɪʃn ˈnʌmbər",
+    "ukphone": "ˌɒksɪˈdeɪʃn ˈnʌmbə"
+  },
+  {
+    "name": "oxidising agent",
+    "trans": [
+      "氧化剂（美式 oxidizing agent）"
+    ],
+    "usphone": "ˈɑːksɪdaɪzɪŋ ˈeɪdʒənt",
+    "ukphone": "ˈɒksɪdaɪzɪŋ ˈeɪdʒənt"
+  },
+  {
+    "name": "reducing agent",
+    "trans": [
+      "还原剂"
+    ],
+    "usphone": "rɪˈduːsɪŋ ˈeɪdʒənt",
+    "ukphone": "rɪˈdjuːsɪŋ ˈeɪdʒənt"
+  },
+  {
+    "name": "disproportionation",
+    "trans": [
+      "n. 歧化反应"
+    ],
+    "usphone": "ˌdɪsprəˌpɔːrʃəˈneɪʃn",
+    "ukphone": "ˌdɪsprəˌpɔːʃəˈneɪʃn"
+  },
+  {
+    "name": "displacement reaction",
+    "trans": [
+      "置换反应"
+    ],
+    "usphone": "dɪsˈpleɪsmənt riˈækʃn",
+    "ukphone": "dɪsˈpleɪsmənt riˈækʃn"
+  },
+  {
+    "name": "electrolysis",
+    "trans": [
+      "n. 电解"
+    ],
+    "usphone": "ɪˌlekˈtrɑːləsɪs",
+    "ukphone": "ɪˌlekˈtrɒləsɪs"
+  },
+  {
+    "name": "electrolyte",
+    "trans": [
+      "n. 电解质，电解液"
+    ],
+    "usphone": "ɪˈlektrəlaɪt",
+    "ukphone": "ɪˈlektrəlaɪt"
+  },
+  {
+    "name": "electrode",
+    "trans": [
+      "n. 电极"
+    ],
+    "usphone": "ɪˈlektroʊd",
+    "ukphone": "ɪˈlektrəʊd"
+  },
+  {
+    "name": "anode",
+    "trans": [
+      "n. 阳极，（原电池的）负极"
+    ],
+    "usphone": "ˈænoʊd",
+    "ukphone": "ˈænəʊd"
+  },
+  {
+    "name": "cathode",
+    "trans": [
+      "n. 阴极，（原电池的）正极"
+    ],
+    "usphone": "ˈkæθoʊd",
+    "ukphone": "ˈkæθəʊd"
+  },
+  {
+    "name": "half-equation",
+    "trans": [
+      "半反应式"
+    ],
+    "usphone": "ˈhæfɪˌkweɪʒn",
+    "ukphone": "ˈhɑːfɪˌkweɪʒn"
+  },
+  {
+    "name": "electrode potential",
+    "trans": [
+      "电极电势"
+    ],
+    "usphone": "ɪˈlektroʊd pəˈtenʃl",
+    "ukphone": "ɪˈlektrəʊd pəˈtenʃl"
+  },
+  {
+    "name": "electrochemical cell",
+    "trans": [
+      "电化学电池"
+    ],
+    "usphone": "ɪˌlektroʊˈkemɪkl ˈsel",
+    "ukphone": "ɪˌlektrəʊˈkemɪkl ˈsel"
+  },
+  {
+    "name": "salt bridge",
+    "trans": [
+      "盐桥"
+    ],
+    "usphone": "ˈsɔːlt ˈbrɪdʒ",
+    "ukphone": "ˈsɔːlt ˈbrɪdʒ"
+  },
+  {
+    "name": "fuel cell",
+    "trans": [
+      "燃料电池"
+    ],
+    "usphone": "ˈfjuːəl ˈsel",
+    "ukphone": "ˈfjuːəl ˈsel"
+  },
+  {
+    "name": "electroplating",
+    "trans": [
+      "n. 电镀"
+    ],
+    "usphone": "ɪˈlektroʊpleɪtɪŋ",
+    "ukphone": "ɪˈlektrəʊpleɪtɪŋ"
+  },
+  {
+    "name": "Faraday constant",
+    "trans": [
+      "法拉第常数"
+    ],
+    "usphone": "ˈfærədeɪ ˈkɑːnstənt",
+    "ukphone": "ˈfærədeɪ ˈkɒnstənt"
+  },
+  {
+    "name": "periodic table",
+    "trans": [
+      "元素周期表"
+    ],
+    "usphone": "ˌpɪriˈɑːdɪk ˈteɪbl",
+    "ukphone": "ˌpɪəriˈɒdɪk ˈteɪbl"
+  },
+  {
+    "name": "period",
+    "trans": [
+      "n. 周期（周期表的横行）"
+    ],
+    "usphone": "ˈpɪriəd",
+    "ukphone": "ˈpɪəriəd"
+  },
+  {
+    "name": "group",
+    "trans": [
+      "n. 族（周期表的竖列）；组"
+    ],
+    "usphone": "ɡruːp",
+    "ukphone": "ɡruːp"
+  },
+  {
+    "name": "periodicity",
+    "trans": [
+      "n. 周期性（性质随原子序数重复变化）"
+    ],
+    "usphone": "ˌpɪriəˈdɪsəti",
+    "ukphone": "ˌpɪəriəˈdɪsəti"
+  },
+  {
+    "name": "alkali metal",
+    "trans": [
+      "碱金属"
+    ],
+    "usphone": "ˈælkəlaɪ ˈmetl",
+    "ukphone": "ˈælkəlaɪ ˈmetl"
+  },
+  {
+    "name": "alkaline earth metal",
+    "trans": [
+      "碱土金属"
+    ],
+    "usphone": "ˈælkəlaɪn ˈɜːrθ ˈmetl",
+    "ukphone": "ˈælkəlaɪn ˈɜːθ ˈmetl"
+  },
+  {
+    "name": "halogen",
+    "trans": [
+      "n. 卤素"
+    ],
+    "usphone": "ˈhælədʒən",
+    "ukphone": "ˈhælədʒən"
+  },
+  {
+    "name": "halide",
+    "trans": [
+      "n. 卤化物"
+    ],
+    "usphone": "ˈheɪlaɪd",
+    "ukphone": "ˈheɪlaɪd"
+  },
+  {
+    "name": "noble gas",
+    "trans": [
+      "稀有气体，惰性气体"
+    ],
+    "usphone": "ˈnoʊbl ˈɡæs",
+    "ukphone": "ˈnəʊbl ˈɡæs"
+  },
+  {
+    "name": "transition metal",
+    "trans": [
+      "过渡金属"
+    ],
+    "usphone": "trænˈzɪʃn ˈmetl",
+    "ukphone": "trænˈzɪʃn ˈmetl"
+  },
+  {
+    "name": "metalloid",
+    "trans": [
+      "n. 类金属，半金属"
+    ],
+    "usphone": "ˈmetlɔɪd",
+    "ukphone": "ˈmetlɔɪd"
+  },
+  {
+    "name": "reactivity series",
+    "trans": [
+      "金属活动性顺序"
+    ],
+    "usphone": "ˌriːækˈtɪvəti ˈsɪriːz",
+    "ukphone": "ˌriːækˈtɪvəti ˈsɪəriːz"
+  },
+  {
+    "name": "ligand",
+    "trans": [
+      "n. 配体"
+    ],
+    "usphone": "ˈlɪɡənd",
+    "ukphone": "ˈlɪɡənd"
+  },
+  {
+    "name": "complex ion",
+    "trans": [
+      "配离子，络离子"
+    ],
+    "usphone": "ˈkɑːmpleks ˈaɪən",
+    "ukphone": "ˈkɒmpleks ˈaɪən"
+  },
+  {
+    "name": "coordination number",
+    "trans": [
+      "配位数"
+    ],
+    "usphone": "koʊˌɔːrdɪˈneɪʃn ˈnʌmbər",
+    "ukphone": "kəʊˌɔːdɪˈneɪʃn ˈnʌmbə"
+  },
+  {
+    "name": "ligand exchange",
+    "trans": [
+      "配体交换"
+    ],
+    "usphone": "ˈlɪɡənd ɪksˈtʃeɪndʒ",
+    "ukphone": "ˈlɪɡənd ɪksˈtʃeɪndʒ"
+  },
+  {
+    "name": "thermal decomposition",
+    "trans": [
+      "热分解"
+    ],
+    "usphone": "ˈθɜːrml ˌdiːˌkɑːmpəˈzɪʃn",
+    "ukphone": "ˈθɜːml ˌdiːˌkɒmpəˈzɪʃn"
+  },
+  {
+    "name": "flame test",
+    "trans": [
+      "焰色反应，焰色试验"
+    ],
+    "usphone": "ˈfleɪm ˈtest",
+    "ukphone": "ˈfleɪm ˈtest"
+  },
+  {
+    "name": "limewater",
+    "trans": [
+      "n. 澄清石灰水"
+    ],
+    "usphone": "ˈlaɪmwɔːtər",
+    "ukphone": "ˈlaɪmwɔːtə"
+  },
+  {
+    "name": "ore",
+    "trans": [
+      "n. 矿石"
+    ],
+    "usphone": "ɔːr",
+    "ukphone": "ɔː"
+  },
+  {
+    "name": "blast furnace",
+    "trans": [
+      "高炉"
+    ],
+    "usphone": "ˈblæst ˈfɜːrnɪs",
+    "ukphone": "ˈblɑːst ˈfɜːnɪs"
+  },
+  {
+    "name": "alloy",
+    "trans": [
+      "n. 合金"
+    ],
+    "usphone": "ˈælɔɪ",
+    "ukphone": "ˈælɔɪ"
+  },
+  {
+    "name": "corrosion",
+    "trans": [
+      "n. 腐蚀"
+    ],
+    "usphone": "kəˈroʊʒn",
+    "ukphone": "kəˈrəʊʒn"
+  },
+  {
+    "name": "galvanise",
+    "trans": [
+      "v. 给…镀锌（美式 galvanize）"
+    ],
+    "usphone": "ˈɡælvənaɪz",
+    "ukphone": "ˈɡælvənaɪz"
+  },
+  {
+    "name": "aluminium",
+    "trans": [
+      "n. 铝（美式拼作 aluminum）"
+    ],
+    "usphone": "ˌæljəˈmɪniəm",
+    "ukphone": "ˌæljəˈmɪniəm"
+  },
+  {
+    "name": "sodium",
+    "trans": [
+      "n. 钠（一种活泼金属）"
+    ],
+    "usphone": "ˈsoʊdiəm",
+    "ukphone": "ˈsəʊdiəm"
+  },
+  {
+    "name": "potassium",
+    "trans": [
+      "n. 钾（一种活泼金属）"
+    ],
+    "usphone": "pəˈtæsiəm",
+    "ukphone": "pəˈtæsiəm"
+  },
+  {
+    "name": "magnesium",
+    "trans": [
+      "n. 镁（一种活泼金属）"
+    ],
+    "usphone": "mæɡˈniːziəm",
+    "ukphone": "mæɡˈniːziəm"
+  },
+  {
+    "name": "calcium",
+    "trans": [
+      "n. 钙（一种活泼金属）"
+    ],
+    "usphone": "ˈkælsiəm",
+    "ukphone": "ˈkælsiəm"
+  },
+  {
+    "name": "sulfur",
+    "trans": [
+      "n. 硫（英式也拼作 sulphur）"
+    ],
+    "usphone": "ˈsʌlfər",
+    "ukphone": "ˈsʌlfə"
+  },
+  {
+    "name": "phosphorus",
+    "trans": [
+      "n. 磷（一种非金属）"
+    ],
+    "usphone": "ˈfɑːsfərəs",
+    "ukphone": "ˈfɒsfərəs"
+  },
+  {
+    "name": "chlorine",
+    "trans": [
+      "n. 氯，氯气"
+    ],
+    "usphone": "ˈklɔːriːn",
+    "ukphone": "ˈklɔːriːn"
+  },
+  {
+    "name": "bromine",
+    "trans": [
+      "n. 溴"
+    ],
+    "usphone": "ˈbroʊmiːn",
+    "ukphone": "ˈbrəʊmiːn"
+  },
+  {
+    "name": "iodine",
+    "trans": [
+      "n. 碘"
+    ],
+    "usphone": "ˈaɪədaɪn",
+    "ukphone": "ˈaɪədiːn"
+  },
+  {
+    "name": "organic chemistry",
+    "trans": [
+      "有机化学"
+    ],
+    "usphone": "ɔːrˈɡænɪk ˈkemɪstri",
+    "ukphone": "ɔːˈɡænɪk ˈkemɪstri"
+  },
+  {
+    "name": "hydrocarbon",
+    "trans": [
+      "n. 烃，碳氢化合物"
+    ],
+    "usphone": "ˌhaɪdrəˈkɑːrbən",
+    "ukphone": "ˌhaɪdrəˈkɑːbən"
+  },
+  {
+    "name": "functional group",
+    "trans": [
+      "官能团"
+    ],
+    "usphone": "ˈfʌŋkʃənl ˈɡruːp",
+    "ukphone": "ˈfʌŋkʃənl ˈɡruːp"
+  },
+  {
+    "name": "homologous series",
+    "trans": [
+      "同系物系列"
+    ],
+    "usphone": "hoʊˈmɑːləɡəs ˈsɪriːz",
+    "ukphone": "həˈmɒləɡəs ˈsɪəriːz"
+  },
+  {
+    "name": "structural formula",
+    "trans": [
+      "结构式，结构简式"
+    ],
+    "usphone": "ˈstrʌktʃərəl ˈfɔːrmjələ",
+    "ukphone": "ˈstrʌktʃərəl ˈfɔːmjələ"
+  },
+  {
+    "name": "displayed formula",
+    "trans": [
+      "（画出所有键的）展开结构式"
+    ],
+    "usphone": "dɪˈspleɪd ˈfɔːrmjələ",
+    "ukphone": "dɪˈspleɪd ˈfɔːmjələ"
+  },
+  {
+    "name": "isomer",
+    "trans": [
+      "n. 异构体"
+    ],
+    "usphone": "ˈaɪsəmər",
+    "ukphone": "ˈaɪsəmə"
+  },
+  {
+    "name": "structural isomerism",
+    "trans": [
+      "构造异构"
+    ],
+    "usphone": "ˈstrʌktʃərəl aɪˈsɑːmərɪzəm",
+    "ukphone": "ˈstrʌktʃərəl aɪˈsɒmərɪzəm"
+  },
+  {
+    "name": "stereoisomerism",
+    "trans": [
+      "n. 立体异构"
+    ],
+    "usphone": "ˌsterioʊaɪˈsɑːmərɪzəm",
+    "ukphone": "ˌsteriəʊaɪˈsɒmərɪzəm"
+  },
+  {
+    "name": "chiral centre",
+    "trans": [
+      "手性中心（美式 chiral center）"
+    ],
+    "usphone": "ˈkaɪrəl ˈsentər",
+    "ukphone": "ˈkaɪrəl ˈsentə"
+  },
+  {
+    "name": "enantiomer",
+    "trans": [
+      "n. 对映异构体"
+    ],
+    "usphone": "ɪˈnæntiəmər",
+    "ukphone": "ɪˈnæntiəmə"
+  },
+  {
+    "name": "saturated",
+    "trans": [
+      "adj. 饱和的"
+    ],
+    "usphone": "ˈsætʃəreɪtɪd",
+    "ukphone": "ˈsætʃəreɪtɪd"
+  },
+  {
+    "name": "unsaturated",
+    "trans": [
+      "adj. 不饱和的"
+    ],
+    "usphone": "ʌnˈsætʃəreɪtɪd",
+    "ukphone": "ʌnˈsætʃəreɪtɪd"
+  },
+  {
+    "name": "alkane",
+    "trans": [
+      "n. 烷烃"
+    ],
+    "usphone": "ˈælkeɪn",
+    "ukphone": "ˈælkeɪn"
+  },
+  {
+    "name": "alkene",
+    "trans": [
+      "n. 烯烃"
+    ],
+    "usphone": "ˈælkiːn",
+    "ukphone": "ˈælkiːn"
+  },
+  {
+    "name": "alkyne",
+    "trans": [
+      "n. 炔烃"
+    ],
+    "usphone": "ˈælkaɪn",
+    "ukphone": "ˈælkaɪn"
+  },
+  {
+    "name": "arene",
+    "trans": [
+      "n. 芳香烃"
+    ],
+    "usphone": "ˈæriːn",
+    "ukphone": "ˈæriːn"
+  },
+  {
+    "name": "benzene",
+    "trans": [
+      "n. 苯"
+    ],
+    "usphone": "ˈbenziːn",
+    "ukphone": "ˈbenziːn"
+  },
+  {
+    "name": "methane",
+    "trans": [
+      "n. 甲烷"
+    ],
+    "usphone": "ˈmeθeɪn",
+    "ukphone": "ˈmiːθeɪn"
+  },
+  {
+    "name": "ethanol",
+    "trans": [
+      "n. 乙醇，酒精"
+    ],
+    "usphone": "ˈeθənɔːl",
+    "ukphone": "ˈeθənɒl"
+  },
+  {
+    "name": "alcohol",
+    "trans": [
+      "n. 醇；酒精"
+    ],
+    "usphone": "ˈælkəhɔːl",
+    "ukphone": "ˈælkəhɒl"
+  },
+  {
+    "name": "aldehyde",
+    "trans": [
+      "n. 醛"
+    ],
+    "usphone": "ˈældɪhaɪd",
+    "ukphone": "ˈældɪhaɪd"
+  },
+  {
+    "name": "ketone",
+    "trans": [
+      "n. 酮（一类有机物）"
+    ],
+    "usphone": "ˈkiːtoʊn",
+    "ukphone": "ˈkiːtəʊn"
+  },
+  {
+    "name": "carboxylic acid",
+    "trans": [
+      "羧酸"
+    ],
+    "usphone": "ˌkɑːrbɑːkˈsɪlɪk ˈæsɪd",
+    "ukphone": "ˌkɑːbɒkˈsɪlɪk ˈæsɪd"
+  },
+  {
+    "name": "ester",
+    "trans": [
+      "n. 酯"
+    ],
+    "usphone": "ˈestər",
+    "ukphone": "ˈestə"
+  },
+  {
+    "name": "amine",
+    "trans": [
+      "n. 胺"
+    ],
+    "usphone": "əˈmiːn",
+    "ukphone": "ˈæmiːn"
+  },
+  {
+    "name": "amide",
+    "trans": [
+      "n. 酰胺"
+    ],
+    "usphone": "ˈæmaɪd",
+    "ukphone": "ˈæmaɪd"
+  },
+  {
+    "name": "nitrile",
+    "trans": [
+      "n. 腈"
+    ],
+    "usphone": "ˈnaɪtrəl",
+    "ukphone": "ˈnaɪtraɪl"
+  },
+  {
+    "name": "phenol",
+    "trans": [
+      "n. 苯酚，酚"
+    ],
+    "usphone": "ˈfiːnɔːl",
+    "ukphone": "ˈfiːnɒl"
+  },
+  {
+    "name": "halogenoalkane",
+    "trans": [
+      "n. 卤代烷（美式 haloalkane）"
+    ],
+    "usphone": "ˌhælədʒənoʊˈælkeɪn",
+    "ukphone": "ˌhælədʒənəʊˈælkeɪn"
+  },
+  {
+    "name": "addition reaction",
+    "trans": [
+      "加成反应"
+    ],
+    "usphone": "əˈdɪʃn riˈækʃn",
+    "ukphone": "əˈdɪʃn riˈækʃn"
+  },
+  {
+    "name": "substitution reaction",
+    "trans": [
+      "取代反应"
+    ],
+    "usphone": "ˌsʌbstɪˈtuːʃn riˈækʃn",
+    "ukphone": "ˌsʌbstɪˈtjuːʃn riˈækʃn"
+  },
+  {
+    "name": "elimination",
+    "trans": [
+      "n. 消去反应；淘汰"
+    ],
+    "usphone": "ɪˌlɪmɪˈneɪʃn",
+    "ukphone": "ɪˌlɪmɪˈneɪʃn"
+  },
+  {
+    "name": "hydrolysis",
+    "trans": [
+      "n. 水解"
+    ],
+    "usphone": "haɪˈdrɑːlɪsɪs",
+    "ukphone": "haɪˈdrɒlɪsɪs"
+  },
+  {
+    "name": "hydrogenation",
+    "trans": [
+      "n. 加氢，氢化"
+    ],
+    "usphone": "ˌhaɪdrədʒəˈneɪʃn",
+    "ukphone": "ˌhaɪdrədʒəˈneɪʃn"
+  },
+  {
+    "name": "dehydration",
+    "trans": [
+      "n. 脱水（从分子中去掉水）"
+    ],
+    "usphone": "ˌdiːhaɪˈdreɪʃn",
+    "ukphone": "ˌdiːhaɪˈdreɪʃən"
+  },
+  {
+    "name": "esterification",
+    "trans": [
+      "n. 酯化反应"
+    ],
+    "usphone": "eˌsterɪfɪˈkeɪʃn",
+    "ukphone": "eˌsterɪfɪˈkeɪʃn"
+  },
+  {
+    "name": "nitration",
+    "trans": [
+      "n. 硝化反应"
+    ],
+    "usphone": "naɪˈtreɪʃn",
+    "ukphone": "naɪˈtreɪʃn"
+  },
+  {
+    "name": "cracking",
+    "trans": [
+      "n. 裂化，裂解"
+    ],
+    "usphone": "ˈkrækɪŋ",
+    "ukphone": "ˈkrækɪŋ"
+  },
+  {
+    "name": "fermentation",
+    "trans": [
+      "n. 发酵"
+    ],
+    "usphone": "ˌfɜːrmenˈteɪʃn",
+    "ukphone": "ˌfɜːmenˈteɪʃn"
+  },
+  {
+    "name": "nucleophile",
+    "trans": [
+      "n. 亲核试剂（提供电子对的粒子）"
+    ],
+    "usphone": "ˈnuːkliəfaɪl",
+    "ukphone": "ˈnjuːkliəfaɪl"
+  },
+  {
+    "name": "electrophile",
+    "trans": [
+      "n. 亲电试剂"
+    ],
+    "usphone": "ɪˈlektrəfaɪl",
+    "ukphone": "ɪˈlektrəfaɪl"
+  },
+  {
+    "name": "nucleophilic substitution",
+    "trans": [
+      "亲核取代"
+    ],
+    "usphone": "ˌnuːkliəˈfɪlɪk ˌsʌbstɪˈtuːʃn",
+    "ukphone": "ˌnjuːkliəˈfɪlɪk ˌsʌbstɪˈtjuːʃn"
+  },
+  {
+    "name": "electrophilic addition",
+    "trans": [
+      "亲电加成"
+    ],
+    "usphone": "ɪˌlektrəˈfɪlɪk əˈdɪʃn",
+    "ukphone": "ɪˌlektrəˈfɪlɪk əˈdɪʃn"
+  },
+  {
+    "name": "carbocation",
+    "trans": [
+      "n. 碳正离子"
+    ],
+    "usphone": "ˌkɑːrboʊˈkætaɪən",
+    "ukphone": "ˌkɑːbəʊˈkætaɪən"
+  },
+  {
+    "name": "reaction mechanism",
+    "trans": [
+      "反应机理"
+    ],
+    "usphone": "riˈækʃn ˈmekənɪzəm",
+    "ukphone": "riˈækʃn ˈmekənɪzəm"
+  },
+  {
+    "name": "monomer",
+    "trans": [
+      "n. 单体"
+    ],
+    "usphone": "ˈmɑːnəmər",
+    "ukphone": "ˈmɒnəmə"
+  },
+  {
+    "name": "polymer",
+    "trans": [
+      "n. 聚合物"
+    ],
+    "usphone": "ˈpɑːlɪmər",
+    "ukphone": "ˈpɒlɪmə"
+  },
+  {
+    "name": "polymerisation",
+    "trans": [
+      "n. 聚合反应（美式 polymerization）"
+    ],
+    "usphone": "ˌpɑːlɪmərəˈzeɪʃn",
+    "ukphone": "ˌpɒlɪməraɪˈzeɪʃn"
+  },
+  {
+    "name": "polyester",
+    "trans": [
+      "n. 聚酯，涤纶"
+    ],
+    "usphone": "ˌpɑːliˈestər",
+    "ukphone": "ˌpɒliˈestə"
+  },
+  {
+    "name": "polyamide",
+    "trans": [
+      "n. 聚酰胺"
+    ],
+    "usphone": "ˌpɑːliˈæmaɪd",
+    "ukphone": "ˌpɒliˈæmaɪd"
+  },
+  {
+    "name": "infrared spectroscopy",
+    "trans": [
+      "红外光谱法"
+    ],
+    "usphone": "ˌɪnfrəˈred spekˈtrɑːskəpi",
+    "ukphone": "ˌɪnfrəˈred spekˈtrɒskəpi"
+  },
+  {
+    "name": "mass spectrometry",
+    "trans": [
+      "质谱法（测分子质量的方法）"
+    ],
+    "usphone": "ˈmæs spekˈtrɑːmətri",
+    "ukphone": "ˈmæs spekˈtrɒmɪtri"
+  },
+  {
+    "name": "crude oil",
+    "trans": [
+      "原油"
+    ],
+    "usphone": "ˈkruːd ˈɔɪl",
+    "ukphone": "ˈkruːd ˈɔɪl"
+  },
+  {
+    "name": "fossil fuel",
+    "trans": [
+      "化石燃料"
+    ],
+    "usphone": "ˈfɑːsl ˈfjuːəl",
+    "ukphone": "ˈfɒsl ˈfjuːəl"
+  },
+  {
+    "name": "greenhouse gas",
+    "trans": [
+      "温室气体"
+    ],
+    "usphone": "ˈɡriːnhaʊs ˈɡæs",
+    "ukphone": "ˈɡriːnhaʊs ˈɡæs"
+  },
+  {
+    "name": "acid rain",
+    "trans": [
+      "酸雨"
+    ],
+    "usphone": "ˈæsɪd ˈreɪn",
+    "ukphone": "ˈæsɪd ˈreɪn"
+  },
+  {
+    "name": "catalytic converter",
+    "trans": [
+      "催化转化器"
+    ],
+    "usphone": "ˌkætəˈlɪtɪk kənˈvɜːrtər",
+    "ukphone": "ˌkætəˈlɪtɪk kənˈvɜːtə"
+  },
+  {
+    "name": "carbon monoxide",
+    "trans": [
+      "一氧化碳"
+    ],
+    "usphone": "ˈkɑːrbən məˈnɑːksaɪd",
+    "ukphone": "ˈkɑːbən məˈnɒksaɪd"
+  },
+  {
+    "name": "sulfur dioxide",
+    "trans": [
+      "二氧化硫"
+    ],
+    "usphone": "ˈsʌlfər daɪˈɑːksaɪd",
+    "ukphone": "ˈsʌlfə daɪˈɒksaɪd"
+  },
+  {
+    "name": "fertiliser",
+    "trans": [
+      "n. 肥料，化肥（美式 fertilizer）"
+    ],
+    "usphone": "ˈfɜːrtəlaɪzər",
+    "ukphone": "ˈfɜːtəlaɪzə"
+  },
+  {
+    "name": "biodegradable",
+    "trans": [
+      "adj. 可生物降解的"
+    ],
+    "usphone": "ˌbaɪoʊdɪˈɡreɪdəbl",
+    "ukphone": "ˌbaɪəʊdɪˈɡreɪdəbl"
+  }
+]

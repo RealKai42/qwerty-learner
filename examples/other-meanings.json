@@ -9632,6 +9632,15 @@
           "换底"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 碱"
+      ],
+      "en": "A base reacts with an acid to give a salt.",
+      "zh": "碱与酸反应生成盐。",
+      "k": "diff",
+      "m": "alkali 专指能溶于水的 base"
     }
   ],
   "baseline": [
@@ -25248,6 +25257,14 @@
       ],
       "k": "use",
       "m": "a concentration in后接主修下的细分方向"
+    },
+    {
+      "for": [
+        "n. 浓度；专注"
+      ],
+      "en": "The concentration of the acid is 0.1 mol/dm3.",
+      "zh": "这种酸的浓度是 0.1 摩尔每立方分米。",
+      "none": "沿用默认的不合适"
     }
   ],
   "concern": [
@@ -41326,6 +41343,15 @@
           "集合的元素"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 元素（只含一种原子的物质）"
+      ],
+      "en": "Oxygen is an element.",
+      "zh": "氧是一种元素。",
+      "k": "diff",
+      "m": "element 元素，compound 化合物，mixture 混合物"
     }
   ],
   "elevation": [
@@ -89336,6 +89362,15 @@
       "en": "The period of the pendulum is two seconds.",
       "zh": "这个摆的周期是两秒。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 周期（周期表的横行）"
+      ],
+      "en": "Sodium is in the third period.",
+      "zh": "钠在第三周期。",
+      "k": "diff",
+      "m": "横行是 period，竖列是 group"
     }
   ],
   "peripheral": [
@@ -94281,6 +94316,19 @@
       ],
       "k": "use",
       "m": "常与 into 连用，表示猛地抛入、使陷入。"
+    },
+    {
+      "for": [
+        "n. 沉淀物 v. 沉淀"
+      ],
+      "en": "A white precipitate forms at once.",
+      "zh": "立刻生成白色沉淀。",
+      "c": [
+        [
+          "a white precipitate",
+          "白色沉淀"
+        ]
+      ]
     }
   ],
   "precipitation": [
@@ -96360,6 +96408,15 @@
       ],
       "k": "diff",
       "m": "化学中反应物是reactant，生成物是product"
+    },
+    {
+      "for": [
+        "n. 生成物，产物；产品"
+      ],
+      "en": "Water is one of the products.",
+      "zh": "水是生成物之一。",
+      "form": "products",
+      "none": "沿用默认的不合适"
     }
   ],
   "production": [
@@ -102023,6 +102080,14 @@
       ],
       "k": "use",
       "m": "a reduction in 后接减少的事物"
+    },
+    {
+      "for": [
+        "n. 还原；减少"
+      ],
+      "en": "Reduction is the gain of electrons.",
+      "zh": "还原就是得到电子。",
+      "none": "沿用默认的不合适"
     }
   ],
   "redundancy": [
@@ -109385,6 +109450,14 @@
       ],
       "k": "diff",
       "m": "salt 可随哈希存储；密钥则须保密"
+    },
+    {
+      "for": [
+        "n. 盐（酸里的氢被金属取代后的产物）"
+      ],
+      "en": "Copper sulfate is a salt.",
+      "zh": "硫酸铜是一种盐。",
+      "none": "沿用默认的不合适"
     }
   ],
   "salutation": [
@@ -118467,6 +118540,23 @@
         [
           "a general solution",
           "通解"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 溶液；解答"
+      ],
+      "en": "Heat the solution gently.",
+      "zh": "慢慢加热溶液。",
+      "c": [
+        [
+          "an aqueous solution",
+          "水溶液"
+        ],
+        [
+          "a saturated solution",
+          "饱和溶液"
         ]
       ]
     }
@@ -148817,6 +148907,21 @@
       ],
       "k": "diff",
       "m": "反义词 insolvent 指资不抵债、无力偿付"
+    },
+    {
+      "for": [
+        "n. 溶剂"
+      ],
+      "en": "Water is a good solvent.",
+      "zh": "水是很好的溶剂。",
+      "c": [
+        [
+          "an organic solvent",
+          "有机溶剂"
+        ]
+      ],
+      "k": "diff",
+      "m": "solvent 溶剂，solute 溶质，solution 溶液"
     }
   ],
   "server": [
@@ -150788,6 +150893,14 @@
       ],
       "k": "diff",
       "m": "电池中cathode指正极，anode指负极。"
+    },
+    {
+      "for": [
+        "n. 阴极，（原电池的）正极"
+      ],
+      "en": "Copper forms at the cathode.",
+      "zh": "铜在阴极析出。",
+      "none": "沿用默认的不合适"
     }
   ],
   "anode": [
@@ -150821,6 +150934,15 @@
       "en": "The electrons speed up towards the anode.",
       "zh": "电子加速飞向阳极。",
       "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 阳极，（原电池的）负极"
+      ],
+      "en": "Oxidation happens at the anode.",
+      "zh": "氧化反应发生在阳极。",
+      "k": "diff",
+      "m": "anode 上总是氧化，cathode 上总是还原"
     }
   ],
   "electrolyte": [
@@ -150842,6 +150964,14 @@
       ],
       "k": "split",
       "m": "electro-（电）+lyte（可分解物）。"
+    },
+    {
+      "for": [
+        "n. 电解质，电解液"
+      ],
+      "en": "The electrolyte must be molten or in solution.",
+      "zh": "电解质必须处于熔融或溶液状态。",
+      "none": "沿用默认的不合适"
     }
   ],
   "separator": [
@@ -151127,6 +151257,14 @@
       ],
       "en": "The half-life of this isotope is 8 days.",
       "zh": "这种同位素的半衰期是 8 天。",
+      "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 半衰期（反应物减少一半所需的时间）"
+      ],
+      "en": "The half-life of a first-order reaction is constant.",
+      "zh": "一级反应的半衰期是定值。",
       "none": "沿用默认的不合适"
     }
   ],
@@ -151445,6 +151583,19 @@
       ],
       "k": "split",
       "m": "chromato-（颜色）+ -graphy（记录法）。"
+    },
+    {
+      "for": [
+        "n. 色谱法，层析法"
+      ],
+      "en": "Use chromatography to separate the dyes.",
+      "zh": "用色谱法分离这些染料。",
+      "c": [
+        [
+          "paper chromatography",
+          "纸层析"
+        ]
+      ]
     }
   ],
   "cleanroom": [
@@ -152037,6 +152188,14 @@
       ],
       "k": "spell",
       "m": "注意结尾 -tte；美式也拼作 pipet。"
+    },
+    {
+      "for": [
+        "n. 移液管，吸管"
+      ],
+      "en": "Use a pipette to measure the alkali.",
+      "zh": "用移液管量取碱液。",
+      "none": "沿用默认的不合适"
     }
   ],
   "spectrophotometer": [
@@ -152929,6 +153088,14 @@
       ],
       "k": "diff",
       "m": "心理义指欲望转向正当活动，非物理升华"
+    },
+    {
+      "for": [
+        "n. 升华（固体直接变成气体）"
+      ],
+      "en": "Dry ice becomes a gas by sublimation.",
+      "zh": "干冰通过升华变成气体。",
+      "none": "沿用默认的不合适"
     }
   ],
   "temperament": [
@@ -168086,6 +168253,841 @@
       ],
       "en": "The doctor injects a tracer into the blood.",
       "zh": "医生把示踪剂注入血液。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "diffusion": [
+    {
+      "for": [
+        "n. 扩散"
+      ],
+      "en": "The smell spreads across the room by diffusion.",
+      "zh": "气味通过扩散传遍整个房间。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "condensation": [
+    {
+      "for": [
+        "n. 冷凝；缩合"
+      ],
+      "en": "Condensation turns the steam back into water.",
+      "zh": "冷凝使水蒸气变回水。",
+      "c": [
+        [
+          "a condensation reaction",
+          "缩合反应"
+        ]
+      ]
+    }
+  ],
+  "solubility": [
+    {
+      "for": [
+        "n. 溶解度，溶解性"
+      ],
+      "en": "The solubility of sugar rises with temperature.",
+      "zh": "糖的溶解度随温度升高而增大。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "insoluble": [
+    {
+      "for": [
+        "adj. 不溶的"
+      ],
+      "en": "Sand is insoluble in water.",
+      "zh": "沙子不溶于水。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "aqueous": [
+    {
+      "for": [
+        "adj. 含水的，水溶液的"
+      ],
+      "en": "Add aqueous sodium hydroxide to the tube.",
+      "zh": "向试管里加入氢氧化钠水溶液。",
+      "c": [
+        [
+          "an aqueous solution",
+          "水溶液"
+        ]
+      ]
+    }
+  ],
+  "filtration": [
+    {
+      "for": [
+        "n. 过滤"
+      ],
+      "en": "Remove the sand by filtration.",
+      "zh": "用过滤除去沙子。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "filtrate": [
+    {
+      "for": [
+        "n. 滤液"
+      ],
+      "en": "The filtrate should be clear.",
+      "zh": "滤液应该是澄清的。",
+      "c": [
+        [
+          "collect the filtrate",
+          "收集滤液"
+        ]
+      ],
+      "k": "diff",
+      "m": "filtrate 是滤液，residue 是滤渣"
+    }
+  ],
+  "residue": [
+    {
+      "for": [
+        "n. 残渣，滤渣"
+      ],
+      "en": "Wash the residue with distilled water.",
+      "zh": "用蒸馏水冲洗滤渣。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "crucible": [
+    {
+      "for": [
+        "n. 坩埚"
+      ],
+      "en": "Heat the solid in a crucible.",
+      "zh": "把固体放在坩埚里加热。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "tripod": [
+    {
+      "for": [
+        "n. 三脚架（加热时放石棉网的架子）"
+      ],
+      "en": "Put the gauze on the tripod.",
+      "zh": "把石棉网放在三脚架上。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "condenser": [
+    {
+      "for": [
+        "n. 冷凝管；电容器"
+      ],
+      "en": "Cold water flows through the condenser.",
+      "zh": "冷水流过冷凝管。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "splint": [
+    {
+      "for": [
+        "n. （检验气体用的）木条"
+      ],
+      "en": "The gas relights a glowing splint.",
+      "zh": "这种气体能使带火星的木条复燃。",
+      "c": [
+        [
+          "a glowing splint",
+          "带火星的木条"
+        ]
+      ]
+    }
+  ],
+  "reflux": [
+    {
+      "for": [
+        "n. 回流 v. 回流加热"
+      ],
+      "en": "Heat the mixture under reflux.",
+      "zh": "回流加热这份混合物。",
+      "c": [
+        [
+          "heat under reflux",
+          "回流加热"
+        ]
+      ]
+    }
+  ],
+  "orbital": [
+    {
+      "for": [
+        "n. 轨道 adj. 轨道的"
+      ],
+      "en": "Each orbital holds up to two electrons.",
+      "zh": "每个轨道最多容纳两个电子。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "electronegativity": [
+    {
+      "for": [
+        "n. 电负性"
+      ],
+      "en": "Fluorine has the highest electronegativity.",
+      "zh": "氟的电负性最大。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "polar": [
+    {
+      "for": [
+        "adj. 极性的；两极的"
+      ],
+      "en": "Water is a polar molecule.",
+      "zh": "水是极性分子。",
+      "c": [
+        [
+          "a polar bond",
+          "极性键"
+        ]
+      ]
+    }
+  ],
+  "dipole": [
+    {
+      "for": [
+        "n. 偶极"
+      ],
+      "en": "The molecule has a permanent dipole.",
+      "zh": "这个分子有永久偶极。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "hybridisation": [
+    {
+      "for": [
+        "n. （轨道）杂化（美式 hybridization）"
+      ],
+      "en": "The hybridisation of carbon in methane is sp3.",
+      "zh": "甲烷中碳的杂化方式是 sp3。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "lattice": [
+    {
+      "for": [
+        "n. 晶格"
+      ],
+      "en": "The ions are arranged in a giant lattice.",
+      "zh": "离子排列成巨大的晶格。",
+      "c": [
+        [
+          "an ionic lattice",
+          "离子晶格"
+        ]
+      ]
+    }
+  ],
+  "diamond": [
+    {
+      "for": [
+        "n. 金刚石，钻石"
+      ],
+      "en": "Each carbon atom in diamond has four bonds.",
+      "zh": "金刚石中每个碳原子有四个键。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "malleable": [
+    {
+      "for": [
+        "adj. 有延展性的（可以锤成薄片）"
+      ],
+      "en": "Metals are malleable because the layers can slide.",
+      "zh": "金属可以锻打成形，因为原子层能滑动。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "dilute": [
+    {
+      "for": [
+        "adj. 稀的 v. 稀释"
+      ],
+      "en": "Add dilute acid to the metal.",
+      "zh": "向金属里加入稀酸。",
+      "c": [
+        [
+          "dilute acid",
+          "稀酸"
+        ]
+      ],
+      "k": "diff",
+      "m": "稀 dilute，浓 concentrated"
+    }
+  ],
+  "concentrated": [
+    {
+      "for": [
+        "adj. 浓的"
+      ],
+      "en": "Handle concentrated acid with care.",
+      "zh": "使用浓酸时要小心。",
+      "c": [
+        [
+          "concentrated acid",
+          "浓酸"
+        ]
+      ]
+    }
+  ],
+  "excess": [
+    {
+      "for": [
+        "adj. 过量的 n. 过量"
+      ],
+      "en": "Add excess zinc to the acid.",
+      "zh": "向酸里加入过量的锌。",
+      "c": [
+        [
+          "in excess",
+          "过量地"
+        ]
+      ]
+    }
+  ],
+  "endothermic": [
+    {
+      "for": [
+        "adj. 吸热的"
+      ],
+      "en": "The mixture gets colder because the reaction is endothermic.",
+      "zh": "这个反应吸热，所以混合物变冷。",
+      "c": [
+        [
+          "an endothermic reaction",
+          "吸热反应"
+        ]
+      ],
+      "k": "split",
+      "m": "endo-（向内）+ thermic（热的）"
+    }
+  ],
+  "reactant": [
+    {
+      "for": [
+        "n. 反应物"
+      ],
+      "en": "Mix the two reactants in a flask.",
+      "zh": "把两种反应物在烧瓶里混合。",
+      "form": "reactants",
+      "k": "diff",
+      "m": "reactant 反应物，product 生成物"
+    }
+  ],
+  "homogeneous": [
+    {
+      "for": [
+        "adj. 均相的；同类的"
+      ],
+      "en": "A homogeneous catalyst is in the same state as the reactants.",
+      "zh": "均相催化剂与反应物处于同一状态。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "heterogeneous": [
+    {
+      "for": [
+        "adj. 多相的，非均相的"
+      ],
+      "en": "Solid iron is a heterogeneous catalyst for gases.",
+      "zh": "固态铁是气体反应的多相催化剂。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "alkali": [
+    {
+      "for": [
+        "n. （可溶性）碱"
+      ],
+      "en": "Sodium hydroxide is a strong alkali.",
+      "zh": "氢氧化钠是强碱。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "alkaline": [
+    {
+      "for": [
+        "adj. 碱性的"
+      ],
+      "en": "The solution is slightly alkaline.",
+      "zh": "这种溶液呈弱碱性。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "indicator": [
+    {
+      "for": [
+        "n. 指示剂；指标"
+      ],
+      "en": "Add two drops of indicator.",
+      "zh": "加两滴指示剂。",
+      "c": [
+        [
+          "universal indicator",
+          "通用指示剂"
+        ]
+      ]
+    }
+  ],
+  "titration": [
+    {
+      "for": [
+        "n. 滴定（测溶液浓度的方法）"
+      ],
+      "en": "Repeat the titration three times.",
+      "zh": "把滴定重复三次。",
+      "c": [
+        [
+          "a titration curve",
+          "滴定曲线"
+        ]
+      ]
+    }
+  ],
+  "dissociation": [
+    {
+      "for": [
+        "n. 解离，电离"
+      ],
+      "en": "The dissociation of a weak acid is only partial.",
+      "zh": "弱酸只有部分解离。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "nitrate": [
+    {
+      "for": [
+        "n. 硝酸盐"
+      ],
+      "en": "All nitrates are soluble in water.",
+      "zh": "所有硝酸盐都溶于水。",
+      "form": "nitrates",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "sulfate": [
+    {
+      "for": [
+        "n. 硫酸盐（英式也拼作 sulphate）"
+      ],
+      "en": "Barium sulfate is insoluble.",
+      "zh": "硫酸钡不溶于水。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "chloride": [
+    {
+      "for": [
+        "n. 氯化物（含氯离子的化合物）"
+      ],
+      "en": "Silver chloride is a white solid.",
+      "zh": "氯化银是白色固体。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "ammonia": [
+    {
+      "for": [
+        "n. 氨，氨气"
+      ],
+      "en": "Ammonia turns damp red litmus paper blue.",
+      "zh": "氨气能使湿润的红色石蕊试纸变蓝。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "oxidation": [
+    {
+      "for": [
+        "n. 氧化（失去电子）"
+      ],
+      "en": "Oxidation is the loss of electrons.",
+      "zh": "氧化就是失去电子。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "electrolysis": [
+    {
+      "for": [
+        "n. 电解"
+      ],
+      "en": "We make aluminium by electrolysis.",
+      "zh": "我们用电解法制铝。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "group": [
+    {
+      "for": [
+        "n. 族（周期表的竖列）；组"
+      ],
+      "en": "Elements in the same group react in similar ways.",
+      "zh": "同一族元素的反应相似。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "periodicity": [
+    {
+      "for": [
+        "n. 周期性（性质随原子序数重复变化）"
+      ],
+      "en": "The melting points show periodicity.",
+      "zh": "这些熔点呈现周期性变化。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "halogen": [
+    {
+      "for": [
+        "n. 卤素"
+      ],
+      "en": "Chlorine is a halogen.",
+      "zh": "氯是卤素。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "metalloid": [
+    {
+      "for": [
+        "n. 类金属，半金属"
+      ],
+      "en": "Silicon is a metalloid.",
+      "zh": "硅是类金属。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "ligand": [
+    {
+      "for": [
+        "n. 配体"
+      ],
+      "en": "Water can act as a ligand.",
+      "zh": "水可以作配体。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "aluminium": [
+    {
+      "for": [
+        "n. 铝（美式拼作 aluminum）"
+      ],
+      "en": "Aluminium is a light metal.",
+      "zh": "铝是一种轻金属。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "sodium": [
+    {
+      "for": [
+        "n. 钠（一种活泼金属）"
+      ],
+      "en": "Sodium is stored under oil.",
+      "zh": "钠保存在油里。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "potassium": [
+    {
+      "for": [
+        "n. 钾（一种活泼金属）"
+      ],
+      "en": "Potassium burns with a lilac flame.",
+      "zh": "钾燃烧时火焰呈浅紫色。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "magnesium": [
+    {
+      "for": [
+        "n. 镁（一种活泼金属）"
+      ],
+      "en": "Magnesium burns with a bright white light.",
+      "zh": "镁燃烧时发出耀眼的白光。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "calcium": [
+    {
+      "for": [
+        "n. 钙（一种活泼金属）"
+      ],
+      "en": "Calcium reacts slowly with cold water.",
+      "zh": "钙与冷水反应较慢。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "sulfur": [
+    {
+      "for": [
+        "n. 硫（英式也拼作 sulphur）"
+      ],
+      "en": "Sulfur is a yellow solid.",
+      "zh": "硫是黄色固体。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "phosphorus": [
+    {
+      "for": [
+        "n. 磷（一种非金属）"
+      ],
+      "en": "White phosphorus catches fire in air.",
+      "zh": "白磷在空气中会自燃。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "chlorine": [
+    {
+      "for": [
+        "n. 氯，氯气"
+      ],
+      "en": "Chlorine is used to clean tap water.",
+      "zh": "氯气用来给自来水消毒。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "bromine": [
+    {
+      "for": [
+        "n. 溴"
+      ],
+      "en": "Bromine is a red-brown liquid.",
+      "zh": "溴是红棕色液体。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "iodine": [
+    {
+      "for": [
+        "n. 碘"
+      ],
+      "en": "Iodine turns starch blue-black.",
+      "zh": "碘使淀粉变成蓝黑色。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "hydrocarbon": [
+    {
+      "for": [
+        "n. 烃，碳氢化合物"
+      ],
+      "en": "A hydrocarbon has only carbon and hydrogen.",
+      "zh": "烃只含碳和氢。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "isomer": [
+    {
+      "for": [
+        "n. 异构体"
+      ],
+      "en": "Butane has one other isomer.",
+      "zh": "丁烷还有一种异构体。",
+      "c": [
+        [
+          "a structural isomer",
+          "构造异构体"
+        ]
+      ]
+    }
+  ],
+  "enantiomer": [
+    {
+      "for": [
+        "n. 对映异构体"
+      ],
+      "en": "Each enantiomer is a mirror image of the other.",
+      "zh": "两种对映异构体互为镜像。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "saturated": [
+    {
+      "for": [
+        "adj. 饱和的"
+      ],
+      "en": "A saturated compound has only single bonds.",
+      "zh": "饱和化合物只含单键。",
+      "c": [
+        [
+          "a saturated solution",
+          "饱和溶液"
+        ]
+      ]
+    }
+  ],
+  "benzene": [
+    {
+      "for": [
+        "n. 苯"
+      ],
+      "en": "Benzene has a ring of six carbon atoms.",
+      "zh": "苯有一个由六个碳原子组成的环。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "alcohol": [
+    {
+      "for": [
+        "n. 醇；酒精"
+      ],
+      "en": "Ethanol is an alcohol.",
+      "zh": "乙醇是一种醇。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "aldehyde": [
+    {
+      "for": [
+        "n. 醛"
+      ],
+      "en": "An aldehyde gives a silver mirror.",
+      "zh": "醛能产生银镜。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "ketone": [
+    {
+      "for": [
+        "n. 酮（一类有机物）"
+      ],
+      "en": "Propanone is the simplest ketone.",
+      "zh": "丙酮是最简单的酮。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "ester": [
+    {
+      "for": [
+        "n. 酯"
+      ],
+      "en": "An ester often smells of fruit.",
+      "zh": "酯常有水果的香味。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "amine": [
+    {
+      "for": [
+        "n. 胺"
+      ],
+      "en": "An amine smells like fish.",
+      "zh": "胺有鱼腥味。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "phenol": [
+    {
+      "for": [
+        "n. 苯酚，酚"
+      ],
+      "en": "Phenol is a weak acid.",
+      "zh": "苯酚是弱酸。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "elimination": [
+    {
+      "for": [
+        "n. 消去反应；淘汰"
+      ],
+      "en": "Elimination turns the alcohol into an alkene.",
+      "zh": "消去反应把醇变成烯烃。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "hydrolysis": [
+    {
+      "for": [
+        "n. 水解"
+      ],
+      "en": "The hydrolysis of an ester gives an acid and an alcohol.",
+      "zh": "酯水解生成酸和醇。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "dehydration": [
+    {
+      "for": [
+        "n. 脱水（从分子中去掉水）"
+      ],
+      "en": "The dehydration of ethanol gives ethene.",
+      "zh": "乙醇脱水生成乙烯。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "esterification": [
+    {
+      "for": [
+        "n. 酯化反应"
+      ],
+      "en": "Esterification needs a strong acid as the catalyst.",
+      "zh": "酯化反应需要强酸作催化剂。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "cracking": [
+    {
+      "for": [
+        "n. 裂化，裂解"
+      ],
+      "en": "Cracking breaks long molecules into short ones.",
+      "zh": "裂化把长分子断成短分子。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "nucleophile": [
+    {
+      "for": [
+        "n. 亲核试剂（提供电子对的粒子）"
+      ],
+      "en": "The hydroxide ion is a nucleophile.",
+      "zh": "氢氧根离子是亲核试剂。",
+      "k": "split",
+      "m": "nucleo-（核）+ -phile（亲…的）"
+    }
+  ],
+  "electrophile": [
+    {
+      "for": [
+        "n. 亲电试剂"
+      ],
+      "en": "The electrophile attacks the double bond.",
+      "zh": "亲电试剂进攻双键。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "monomer": [
+    {
+      "for": [
+        "n. 单体"
+      ],
+      "en": "Ethene is the monomer of this plastic.",
+      "zh": "乙烯是这种塑料的单体。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "polyester": [
+    {
+      "for": [
+        "n. 聚酯，涤纶"
+      ],
+      "en": "Polyester is made by condensation polymerisation.",
+      "zh": "聚酯由缩聚反应制成。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "fertiliser": [
+    {
+      "for": [
+        "n. 肥料，化肥（美式 fertilizer）"
+      ],
+      "en": "Ammonia is used to make fertiliser.",
+      "zh": "氨用来生产化肥。",
       "none": "沿用默认的不合适"
     }
   ]

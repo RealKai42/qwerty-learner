@@ -663662,5 +663662,364 @@
   },
   "acoustic impedance": {
     "none": "直观短语"
+  },
+  "melting point": {
+    "none": "直观短语"
+  },
+  "fractional distillation": {
+    "none": "直观短语"
+  },
+  "conical flask": {
+    "none": "直观短语"
+  },
+  "volumetric flask": {
+    "none": "直观短语"
+  },
+  "measuring cylinder": {
+    "none": "直观短语"
+  },
+  "burette": {
+    "k": "spell",
+    "m": "美式也拼作 buret"
+  },
+  "Bunsen burner": {
+    "none": "直观短语"
+  },
+  "filter paper": {
+    "none": "直观短语"
+  },
+  "gas syringe": {
+    "none": "直观短语"
+  },
+  "fume cupboard": {
+    "none": "直观短语"
+  },
+  "cation": {
+    "k": "diff",
+    "m": "cation 带正电，anion 带负电"
+  },
+  "atomic number": {
+    "none": "直观短语"
+  },
+  "mass number": {
+    "none": "直观短语"
+  },
+  "relative atomic mass": {
+    "none": "直观短语"
+  },
+  "electron shell": {
+    "none": "直观短语"
+  },
+  "electron configuration": {
+    "none": "直观短语"
+  },
+  "valence electron": {
+    "none": "直观短语"
+  },
+  "ionisation energy": {
+    "none": "直观短语"
+  },
+  "atomic radius": {
+    "none": "直观短语"
+  },
+  "free radical": {
+    "none": "直观短语"
+  },
+  "ionic bond": {
+    "none": "直观短语"
+  },
+  "covalent bond": {
+    "none": "直观短语"
+  },
+  "metallic bond": {
+    "none": "直观短语"
+  },
+  "coordinate bond": {
+    "none": "直观短语"
+  },
+  "double bond": {
+    "none": "直观短语"
+  },
+  "lone pair": {
+    "none": "直观短语"
+  },
+  "hydrogen bond": {
+    "none": "直观短语"
+  },
+  "van der Waals' forces": {
+    "none": "直观短语"
+  },
+  "intermolecular forces": {
+    "none": "直观短语"
+  },
+  "sigma bond": {
+    "none": "直观短语"
+  },
+  "pi bond": {
+    "none": "直观短语"
+  },
+  "bond angle": {
+    "none": "直观短语"
+  },
+  "bond length": {
+    "none": "直观短语"
+  },
+  "trigonal planar": {
+    "none": "直观短语"
+  },
+  "delocalised": {
+    "c": [
+      [
+        "delocalised electrons",
+        "离域电子"
+      ]
+    ]
+  },
+  "molar mass": {
+    "none": "直观短语"
+  },
+  "molar volume": {
+    "none": "直观短语"
+  },
+  "empirical formula": {
+    "none": "直观短语"
+  },
+  "molecular formula": {
+    "none": "直观短语"
+  },
+  "ionic equation": {
+    "none": "直观短语"
+  },
+  "spectator ion": {
+    "none": "直观短语"
+  },
+  "state symbol": {
+    "none": "直观短语"
+  },
+  "limiting reagent": {
+    "none": "直观短语"
+  },
+  "percentage yield": {
+    "none": "直观短语"
+  },
+  "water of crystallisation": {
+    "none": "直观短语"
+  },
+  "enthalpy change": {
+    "none": "直观短语"
+  },
+  "exothermic": {
+    "c": [
+      [
+        "an exothermic reaction",
+        "放热反应"
+      ]
+    ],
+    "k": "split",
+    "m": "exo-（向外）+ thermic（热的）"
+  },
+  "bond energy": {
+    "none": "直观短语"
+  },
+  "Hess's law": {
+    "none": "直观短语"
+  },
+  "lattice energy": {
+    "none": "直观短语"
+  },
+  "Born-Haber cycle": {
+    "none": "直观短语"
+  },
+  "electron affinity": {
+    "none": "直观短语"
+  },
+  "Gibbs free energy": {
+    "none": "直观短语"
+  },
+  "rate of reaction": {
+    "none": "直观短语"
+  },
+  "collision theory": {
+    "none": "直观短语"
+  },
+  "rate equation": {
+    "none": "直观短语"
+  },
+  "rate constant": {
+    "none": "直观短语"
+  },
+  "order of reaction": {
+    "none": "直观短语"
+  },
+  "rate-determining step": {
+    "none": "直观短语"
+  },
+  "reversible reaction": {
+    "none": "直观短语"
+  },
+  "dynamic equilibrium": {
+    "none": "直观短语"
+  },
+  "Le Chatelier's principle": {
+    "none": "直观短语"
+  },
+  "equilibrium constant": {
+    "none": "直观短语"
+  },
+  "partial pressure": {
+    "none": "直观短语"
+  },
+  "mole fraction": {
+    "none": "直观短语"
+  },
+  "Haber process": {
+    "none": "直观短语"
+  },
+  "Contact process": {
+    "none": "直观短语"
+  },
+  "litmus paper": {
+    "none": "直观短语"
+  },
+  "methyl orange": {
+    "none": "直观短语"
+  },
+  "end point": {
+    "none": "直观短语"
+  },
+  "amphoteric": {
+    "c": [
+      [
+        "an amphoteric oxide",
+        "两性氧化物"
+      ]
+    ]
+  },
+  "conjugate acid": {
+    "none": "直观短语"
+  },
+  "conjugate base": {
+    "none": "直观短语"
+  },
+  "solubility product": {
+    "none": "直观短语"
+  },
+  "redox": {
+    "c": [
+      [
+        "a redox reaction",
+        "氧化还原反应"
+      ]
+    ],
+    "k": "split",
+    "m": "reduction（还原）+ oxidation（氧化）"
+  },
+  "oxidation number": {
+    "none": "直观短语"
+  },
+  "oxidising agent": {
+    "none": "直观短语"
+  },
+  "reducing agent": {
+    "none": "直观短语"
+  },
+  "displacement reaction": {
+    "none": "直观短语"
+  },
+  "electrode potential": {
+    "none": "直观短语"
+  },
+  "electrochemical cell": {
+    "none": "直观短语"
+  },
+  "salt bridge": {
+    "none": "直观短语"
+  },
+  "Faraday constant": {
+    "none": "直观短语"
+  },
+  "periodic table": {
+    "none": "直观短语"
+  },
+  "alkali metal": {
+    "none": "直观短语"
+  },
+  "alkaline earth metal": {
+    "none": "直观短语"
+  },
+  "noble gas": {
+    "none": "直观短语"
+  },
+  "transition metal": {
+    "none": "直观短语"
+  },
+  "reactivity series": {
+    "none": "直观短语"
+  },
+  "complex ion": {
+    "none": "直观短语"
+  },
+  "coordination number": {
+    "none": "直观短语"
+  },
+  "ligand exchange": {
+    "none": "直观短语"
+  },
+  "thermal decomposition": {
+    "none": "直观短语"
+  },
+  "flame test": {
+    "none": "直观短语"
+  },
+  "functional group": {
+    "none": "直观短语"
+  },
+  "homologous series": {
+    "none": "直观短语"
+  },
+  "structural formula": {
+    "none": "直观短语"
+  },
+  "displayed formula": {
+    "none": "直观短语"
+  },
+  "structural isomerism": {
+    "none": "直观短语"
+  },
+  "chiral centre": {
+    "none": "直观短语"
+  },
+  "alkane": {
+    "k": "diff",
+    "m": "alkane 烷烃，alkene 烯烃，alkyne 炔烃"
+  },
+  "carboxylic acid": {
+    "none": "直观短语"
+  },
+  "addition reaction": {
+    "none": "直观短语"
+  },
+  "substitution reaction": {
+    "none": "直观短语"
+  },
+  "nucleophilic substitution": {
+    "none": "直观短语"
+  },
+  "electrophilic addition": {
+    "none": "直观短语"
+  },
+  "reaction mechanism": {
+    "none": "直观短语"
+  },
+  "polymerisation": {
+    "c": [
+      [
+        "addition polymerisation",
+        "加聚反应"
+      ]
+    ]
+  },
+  "infrared spectroscopy": {
+    "none": "直观短语"
   }
 }

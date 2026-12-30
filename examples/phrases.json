@@ -75768,7 +75768,17 @@
   },
   "activation energy": {
     "en": "A higher activation energy means the mechanism is more temperature sensitive.",
-    "zh": "激活能越高，说明该失效机理对温度越敏感。"
+    "zh": "激活能越高，说明该失效机理对温度越敏感。",
+    "other": [
+      {
+        "for": [
+          "活化能"
+        ],
+        "en": "A catalyst lowers the activation energy.",
+        "zh": "催化剂能降低活化能。",
+        "none": "直观短语"
+      }
+    ]
   },
   "bathtub curve": {
     "en": "The bathtub curve shows how product reliability changes over time.",
@@ -77156,7 +77166,17 @@
   },
   "mass spectrometry": {
     "en": "The unknown peptide was identified by mass spectrometry.",
-    "zh": "该未知肽段经质谱法得以鉴定。"
+    "zh": "该未知肽段经质谱法得以鉴定。",
+    "other": [
+      {
+        "for": [
+          "质谱法（测分子质量的方法）"
+        ],
+        "en": "Mass spectrometry gives the mass of the molecule.",
+        "zh": "用质谱法可以测出分子的质量。",
+        "none": "直观短语"
+      }
+    ]
   },
   "gel electrophoresis": {
     "en": "DNA fragments were separated by size using gel electrophoresis.",
@@ -94087,7 +94107,17 @@
   },
   "blast furnace": {
     "en": "Iron ore is melted in a blast furnace at very high temperatures.",
-    "zh": "铁矿石在高炉中经高温熔炼。"
+    "zh": "铁矿石在高炉中经高温熔炼。",
+    "other": [
+      {
+        "for": [
+          "高炉"
+        ],
+        "en": "Iron is extracted in a blast furnace.",
+        "zh": "铁在高炉中炼出。",
+        "none": "直观短语"
+      }
+    ]
   },
   "labor along": {
     "en": "We watched the old truck labor along the steep mountain road.",
@@ -123664,7 +123694,17 @@
   },
   "catalytic converter": {
     "en": "The catalytic converter cleans the exhaust gas.",
-    "zh": "三元催化器净化尾气。"
+    "zh": "三元催化器净化尾气。",
+    "other": [
+      {
+        "for": [
+          "催化转化器"
+        ],
+        "en": "A catalytic converter cleans the exhaust gas.",
+        "zh": "催化转化器能净化尾气。",
+        "none": "直观短语"
+      }
+    ]
   },
   "front-wheel drive": {
     "en": "Most small cars have front-wheel drive.",
@@ -124670,5 +124710,409 @@
   "acoustic impedance": {
     "en": "Air and skin have very different acoustic impedance.",
     "zh": "空气和皮肤的声阻抗差别很大。"
+  },
+  "melting point": {
+    "en": "A pure solid has a sharp melting point.",
+    "zh": "纯净的固体有固定的熔点。"
+  },
+  "fractional distillation": {
+    "en": "Fractional distillation separates crude oil.",
+    "zh": "用分馏可以分离原油。"
+  },
+  "conical flask": {
+    "en": "Put 25 cm3 of the acid in a conical flask.",
+    "zh": "在锥形瓶里放入 25 立方厘米的酸。"
+  },
+  "volumetric flask": {
+    "en": "Make the solution up to the mark in a volumetric flask.",
+    "zh": "在容量瓶里把溶液加到刻度线。"
+  },
+  "measuring cylinder": {
+    "en": "Use a measuring cylinder for the water.",
+    "zh": "用量筒量取水。"
+  },
+  "Bunsen burner": {
+    "en": "Light the Bunsen burner.",
+    "zh": "点燃本生灯。"
+  },
+  "filter paper": {
+    "en": "The solid stays on the filter paper.",
+    "zh": "固体留在滤纸上。"
+  },
+  "gas syringe": {
+    "en": "Collect the gas in a gas syringe.",
+    "zh": "用气体注射器收集气体。"
+  },
+  "fume cupboard": {
+    "en": "Use chlorine only in a fume cupboard.",
+    "zh": "只能在通风橱里使用氯气。"
+  },
+  "atomic number": {
+    "en": "The atomic number of carbon is 6.",
+    "zh": "碳的原子序数是 6。"
+  },
+  "mass number": {
+    "en": "The mass number is the total of protons and neutrons.",
+    "zh": "质量数是质子数和中子数之和。"
+  },
+  "relative atomic mass": {
+    "en": "The relative atomic mass of oxygen is 16.",
+    "zh": "氧的相对原子质量是 16。"
+  },
+  "electron shell": {
+    "en": "The second electron shell can hold eight electrons.",
+    "zh": "第二电子层最多容纳八个电子。"
+  },
+  "electron configuration": {
+    "en": "Write the electron configuration of sodium.",
+    "zh": "写出钠的电子排布。"
+  },
+  "valence electron": {
+    "en": "Sodium has one valence electron.",
+    "zh": "钠有一个价电子。"
+  },
+  "ionisation energy": {
+    "en": "The first ionisation energy of sodium is low.",
+    "zh": "钠的第一电离能较低。"
+  },
+  "atomic radius": {
+    "en": "The atomic radius increases down the group.",
+    "zh": "同一族从上到下，原子半径增大。"
+  },
+  "free radical": {
+    "en": "A free radical has an unpaired electron.",
+    "zh": "自由基有一个未成对电子。"
+  },
+  "ionic bond": {
+    "en": "An ionic bond forms between a metal and a non-metal.",
+    "zh": "金属和非金属之间形成离子键。"
+  },
+  "covalent bond": {
+    "en": "A covalent bond is a shared pair of electrons.",
+    "zh": "共价键就是一对共用电子。"
+  },
+  "metallic bond": {
+    "en": "A strong metallic bond gives iron a high melting point.",
+    "zh": "铁的金属键很强，所以熔点高。"
+  },
+  "coordinate bond": {
+    "en": "Ammonia forms a coordinate bond with the ion.",
+    "zh": "氨与这个离子形成配位键。"
+  },
+  "double bond": {
+    "en": "An alkene has a carbon-carbon double bond.",
+    "zh": "烯烃有一个碳碳双键。"
+  },
+  "lone pair": {
+    "en": "Ammonia has one lone pair on the nitrogen.",
+    "zh": "氨的氮原子上有一对孤对电子。"
+  },
+  "hydrogen bond": {
+    "en": "A hydrogen bond is weaker than a covalent bond.",
+    "zh": "氢键比共价键弱。"
+  },
+  "van der Waals' forces": {
+    "en": "Van der Waals' forces hold the molecules together.",
+    "zh": "分子之间靠范德华力结合。"
+  },
+  "intermolecular forces": {
+    "en": "Strong intermolecular forces raise the boiling point.",
+    "zh": "分子间作用力强，沸点就高。"
+  },
+  "sigma bond": {
+    "en": "A single bond is a sigma bond.",
+    "zh": "单键就是西格玛键。"
+  },
+  "pi bond": {
+    "en": "The pi bond breaks first in the reaction.",
+    "zh": "反应中派键先断裂。"
+  },
+  "bond angle": {
+    "en": "The bond angle in methane is 109.5 degrees.",
+    "zh": "甲烷的键角是 109.5 度。"
+  },
+  "bond length": {
+    "en": "A double bond has a shorter bond length.",
+    "zh": "双键的键长更短。"
+  },
+  "trigonal planar": {
+    "en": "The shape of this molecule is trigonal planar.",
+    "zh": "这个分子的形状是平面三角形。"
+  },
+  "molar mass": {
+    "en": "The molar mass of water is 18 g/mol.",
+    "zh": "水的摩尔质量是 18 克每摩尔。"
+  },
+  "molar volume": {
+    "en": "The molar volume of a gas is about 24 dm3 at room temperature.",
+    "zh": "室温下气体的摩尔体积约为 24 立方分米。"
+  },
+  "empirical formula": {
+    "en": "Work out the empirical formula of the oxide.",
+    "zh": "求这种氧化物的实验式。"
+  },
+  "molecular formula": {
+    "en": "The molecular formula of glucose is C6H12O6.",
+    "zh": "葡萄糖的分子式是 C6H12O6。"
+  },
+  "ionic equation": {
+    "en": "Write the ionic equation for this reaction.",
+    "zh": "写出这个反应的离子方程式。"
+  },
+  "spectator ion": {
+    "en": "Sodium is a spectator ion in this reaction.",
+    "zh": "在这个反应里，钠是旁观离子。"
+  },
+  "state symbol": {
+    "en": "Add a state symbol after each formula.",
+    "zh": "在每个化学式后面写上物态符号。"
+  },
+  "limiting reagent": {
+    "en": "The limiting reagent runs out first.",
+    "zh": "限量试剂最先用完。"
+  },
+  "percentage yield": {
+    "en": "The percentage yield is only 60%.",
+    "zh": "产率只有 60%。"
+  },
+  "water of crystallisation": {
+    "en": "Heat the crystals to drive off the water of crystallisation.",
+    "zh": "加热晶体，除去结晶水。"
+  },
+  "enthalpy change": {
+    "en": "The enthalpy change is negative.",
+    "zh": "这个反应的焓变是负的。"
+  },
+  "bond energy": {
+    "en": "The bond energy of this bond is very high.",
+    "zh": "这种键的键能很高。"
+  },
+  "Hess's law": {
+    "en": "Use Hess's law to find the enthalpy change.",
+    "zh": "用盖斯定律求焓变。"
+  },
+  "lattice energy": {
+    "en": "A small ion gives a large lattice energy.",
+    "zh": "离子越小，晶格能越大。"
+  },
+  "Born-Haber cycle": {
+    "en": "Draw a Born-Haber cycle for sodium chloride.",
+    "zh": "画出氯化钠的玻恩-哈伯循环。"
+  },
+  "electron affinity": {
+    "en": "Chlorine has a large electron affinity.",
+    "zh": "氯的电子亲和能很大。"
+  },
+  "Gibbs free energy": {
+    "en": "The reaction can happen if the change in Gibbs free energy is negative.",
+    "zh": "吉布斯自由能变为负时，反应可以发生。"
+  },
+  "rate of reaction": {
+    "en": "Heating increases the rate of reaction.",
+    "zh": "加热会加快反应速率。"
+  },
+  "collision theory": {
+    "en": "Collision theory explains why heating helps.",
+    "zh": "碰撞理论可以解释加热为什么有用。"
+  },
+  "rate equation": {
+    "en": "Find the rate equation from the results.",
+    "zh": "根据实验结果求出速率方程。"
+  },
+  "rate constant": {
+    "en": "The rate constant rises with temperature.",
+    "zh": "速率常数随温度升高而增大。"
+  },
+  "order of reaction": {
+    "en": "Use the graph to find the order of reaction.",
+    "zh": "用图像求出反应级数。"
+  },
+  "rate-determining step": {
+    "en": "The slow step is the rate-determining step.",
+    "zh": "慢的那一步就是决速步骤。"
+  },
+  "reversible reaction": {
+    "en": "The arrow shows a reversible reaction.",
+    "zh": "这个箭头表示可逆反应。"
+  },
+  "dynamic equilibrium": {
+    "en": "In a dynamic equilibrium, both reactions go on.",
+    "zh": "处于动态平衡时，两个方向的反应都在进行。"
+  },
+  "Le Chatelier's principle": {
+    "en": "Use Le Chatelier's principle to explain the change.",
+    "zh": "用勒夏特列原理解释这个变化。"
+  },
+  "equilibrium constant": {
+    "en": "Only temperature changes the equilibrium constant.",
+    "zh": "只有温度能改变平衡常数。"
+  },
+  "partial pressure": {
+    "en": "The partial pressure of oxygen in air is about 21 kPa.",
+    "zh": "空气中氧气的分压约为 21 千帕。"
+  },
+  "mole fraction": {
+    "en": "The mole fraction of nitrogen is 0.78.",
+    "zh": "氮气的摩尔分数是 0.78。"
+  },
+  "Haber process": {
+    "en": "The Haber process makes ammonia.",
+    "zh": "哈伯法用来合成氨。"
+  },
+  "Contact process": {
+    "en": "The Contact process makes sulfuric acid.",
+    "zh": "接触法用来制硫酸。"
+  },
+  "litmus paper": {
+    "en": "Blue litmus paper turns red in acid.",
+    "zh": "蓝色石蕊试纸遇酸变红。"
+  },
+  "methyl orange": {
+    "en": "Methyl orange turns red in acid.",
+    "zh": "甲基橙遇酸变红。"
+  },
+  "end point": {
+    "en": "Stop at the end point when the colour changes.",
+    "zh": "到终点颜色一变就停。"
+  },
+  "conjugate acid": {
+    "en": "The ammonium ion is the conjugate acid of ammonia.",
+    "zh": "铵根离子是氨的共轭酸。"
+  },
+  "conjugate base": {
+    "en": "The chloride ion is the conjugate base of hydrochloric acid.",
+    "zh": "氯离子是盐酸的共轭碱。"
+  },
+  "solubility product": {
+    "en": "The solubility product of this salt is very small.",
+    "zh": "这种盐的溶度积很小。"
+  },
+  "oxidation number": {
+    "en": "The oxidation number of oxygen is usually -2.",
+    "zh": "氧的氧化数通常是 -2。"
+  },
+  "oxidising agent": {
+    "en": "Chlorine is a strong oxidising agent.",
+    "zh": "氯气是强氧化剂。"
+  },
+  "reducing agent": {
+    "en": "Carbon is the reducing agent in the furnace.",
+    "zh": "高炉里的还原剂是碳。"
+  },
+  "displacement reaction": {
+    "en": "Zinc and copper sulfate give a displacement reaction.",
+    "zh": "锌和硫酸铜发生置换反应。"
+  },
+  "electrode potential": {
+    "en": "Look up the electrode potential of zinc.",
+    "zh": "查一查锌的电极电势。"
+  },
+  "electrochemical cell": {
+    "en": "The electrochemical cell gives 1.1 V.",
+    "zh": "这个电化学电池的电压是 1.1 伏。"
+  },
+  "salt bridge": {
+    "en": "The salt bridge joins the two half-cells.",
+    "zh": "盐桥把两个半电池连起来。"
+  },
+  "Faraday constant": {
+    "en": "The Faraday constant is the charge on one mole of electrons.",
+    "zh": "法拉第常数是一摩尔电子所带的电荷量。"
+  },
+  "periodic table": {
+    "en": "Find sodium in the periodic table.",
+    "zh": "在元素周期表里找到钠。"
+  },
+  "alkali metal": {
+    "en": "An alkali metal reacts quickly with water.",
+    "zh": "碱金属与水反应很快。"
+  },
+  "alkaline earth metal": {
+    "en": "Calcium is an alkaline earth metal.",
+    "zh": "钙是碱土金属。"
+  },
+  "noble gas": {
+    "en": "Neon is a noble gas.",
+    "zh": "氖是稀有气体。"
+  },
+  "transition metal": {
+    "en": "Iron is a transition metal.",
+    "zh": "铁是过渡金属。"
+  },
+  "reactivity series": {
+    "en": "Zinc is above copper in the reactivity series.",
+    "zh": "在金属活动性顺序里，锌排在铜前面。"
+  },
+  "complex ion": {
+    "en": "The deep blue colour comes from a complex ion.",
+    "zh": "这种深蓝色来自一种配离子。"
+  },
+  "coordination number": {
+    "en": "The coordination number of this ion is 6.",
+    "zh": "这个离子的配位数是 6。"
+  },
+  "ligand exchange": {
+    "en": "The colour changes because of ligand exchange.",
+    "zh": "由于配体交换，颜色发生了变化。"
+  },
+  "thermal decomposition": {
+    "en": "Thermal decomposition of limestone gives lime.",
+    "zh": "石灰石热分解生成石灰。"
+  },
+  "flame test": {
+    "en": "Potassium gives a lilac colour in a flame test.",
+    "zh": "钾的焰色反应是浅紫色。"
+  },
+  "functional group": {
+    "en": "The functional group of an alcohol is -OH.",
+    "zh": "醇的官能团是 -OH。"
+  },
+  "homologous series": {
+    "en": "The alkanes form a homologous series.",
+    "zh": "烷烃构成一个同系物系列。"
+  },
+  "structural formula": {
+    "en": "Write the structural formula of ethanol.",
+    "zh": "写出乙醇的结构简式。"
+  },
+  "displayed formula": {
+    "en": "Draw the displayed formula of ethene.",
+    "zh": "画出乙烯的展开结构式。"
+  },
+  "structural isomerism": {
+    "en": "Structural isomerism gives two forms of butane.",
+    "zh": "由于构造异构，丁烷有两种结构。"
+  },
+  "chiral centre": {
+    "en": "The carbon with four different groups is a chiral centre.",
+    "zh": "连有四个不同基团的碳是手性中心。"
+  },
+  "carboxylic acid": {
+    "en": "Vinegar contains a carboxylic acid.",
+    "zh": "醋里含有一种羧酸。"
+  },
+  "addition reaction": {
+    "en": "Ethene and bromine give an addition reaction.",
+    "zh": "乙烯和溴发生加成反应。"
+  },
+  "substitution reaction": {
+    "en": "Methane and chlorine give a substitution reaction.",
+    "zh": "甲烷和氯气发生取代反应。"
+  },
+  "nucleophilic substitution": {
+    "en": "This is a nucleophilic substitution.",
+    "zh": "这是亲核取代反应。"
+  },
+  "electrophilic addition": {
+    "en": "Alkenes react by electrophilic addition.",
+    "zh": "烯烃发生亲电加成反应。"
+  },
+  "reaction mechanism": {
+    "en": "Draw the reaction mechanism with curly arrows.",
+    "zh": "用弯箭头画出反应机理。"
+  },
+  "infrared spectroscopy": {
+    "en": "Infrared spectroscopy shows the bonds in a molecule.",
+    "zh": "红外光谱法能显示分子中的化学键。"
   }
 }
