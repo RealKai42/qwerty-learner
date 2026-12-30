@@ -73,139 +73,151 @@
     ]
   },
   {
-    "id": "big-swimmers-with-kind-families",
-    "title": "Big Swimmers with Kind Families",
-    "titleZh": "会游泳的大个子",
+    "id": "the-guard-of-the-sea-forest",
+    "title": "The Guard of the Sea Forest",
+    "titleZh": "海底森林的守护者",
     "words": {
-      "quite": "相当",
-      "quite a": "相当，非常",
-      "swimmer": "游泳者",
-      "playful": "爱玩的",
-      "carry": "拿",
       "pick": "拾",
-      "pick up": "拾起",
-      "friendly": "友好的",
-      "however": "不过",
+      "pick up": "捡起",
+      "carry": "拿",
+      "playful": "爱玩的",
+      "swimmer": "游泳者",
+      "one another": "互相",
       "look after": "照顾",
+      "however": "不过",
       "danger": "危险",
       "in danger": "处于危险之中",
-      "one another": "互相"
+      "forest": "森林",
+      "too many": "太多",
+      "kill": "杀死",
+      "friendly": "友好的",
+      "quite": "相当",
+      "quite a": "相当"
     },
     "text": [
       [
         {
-          "en": "An elephant is very big, but it is quite a good swimmer.",
-          "zh": "大象个头很大，游泳却相当厉害。"
+          "en": "A sea otter is quite a good swimmer.",
+          "zh": "海獭是相当厉害的游泳好手。"
         },
         {
-          "en": "In deep water, its long trunk helps it take in air.",
-          "zh": "在深水里，长鼻子能帮它吸到空气。"
+          "en": "It looks playful and friendly with its round face.",
+          "zh": "它长着一张圆脸，看上去又贪玩又友好。"
         },
         {
-          "en": "Elephants are playful, and some love to swim together.",
-          "zh": "大象很爱玩，有些大象喜欢一起游泳。"
+          "en": "Mothers look after their babies in cold water.",
+          "zh": "海獭妈妈在冰冷的海水里照顾宝宝。"
         },
         {
-          "en": "They can carry water in their trunks and pick up dust, too.",
-          "zh": "它们能用鼻子装水，还能卷起尘土。"
+          "en": "They carry the babies on their bodies.",
+          "zh": "它们把宝宝驮在自己身上。"
+        },
+        {
+          "en": "Many otters rest close to one another in a big group.",
+          "zh": "许多海獭会挨在一起休息，聚成一大群。"
         }
       ],
       [
         {
-          "en": "On land, they like to stay close.",
-          "zh": "在陆地上，它们喜欢待在一起。"
+          "en": "Under them, there is sometimes a tall forest of sea plants.",
+          "zh": "在它们身下，有时是一片高高的海藻森林。"
         },
         {
-          "en": "Mothers and babies walk together in a friendly group.",
-          "zh": "象妈妈和小象亲亲热热地走在一起。"
+          "en": "However, this forest is often in danger.",
+          "zh": "不过，这片森林常常会有危险。"
         },
         {
-          "en": "However, a mother is not the only one with her baby.",
-          "zh": "不过，守着小象的可不只是它妈妈。"
+          "en": "Sea urchins eat the plants, and too many of them can kill it.",
+          "zh": "海胆爱吃海藻，海胆太多，整片森林就会没了。"
+        }
+      ],
+      [
+        {
+          "en": "Luckily, sea otters love to eat sea urchins.",
+          "zh": "幸好，海獭最爱吃海胆。"
         },
         {
-          "en": "Other elephants look after her baby and give her a hand.",
-          "zh": "别的大象也会照看她的小象，给她帮忙。"
+          "en": "An otter can pick up an urchin and break it open with a stone.",
+          "zh": "海獭能抓起一只海胆，用石头把它砸开。"
         },
         {
-          "en": "In danger, the big elephants stand together around the babies.",
-          "zh": "遇到危险时，大象们会一起把小象围起来。"
-        },
-        {
-          "en": "Elephants are good at helping one another.",
-          "zh": "大象很会互相帮忙。"
+          "en": "With every meal, it helps to save the forest.",
+          "zh": "它每吃一顿，都是在帮忙保住这片森林。"
         }
       ]
     ]
   },
   {
-    "id": "a-name-in-her-own-book",
-    "title": "A Name in Her Own Book",
-    "titleZh": "记下自己的名字",
+    "id": "forty-short-sleeves",
+    "title": "Forty Short Sleeves",
+    "titleZh": "四十个人的短袖子",
     "words": {
-      "uniform": "校服",
-      "polite": "有礼貌的",
       "rule": "规则",
-      "have to": "不得不",
-      "follow": "遵循",
-      "jacket": "夹克衫",
+      "follow": "跟随",
       "arrive": "到达",
       "on time": "准时",
-      "litter": "垃圾",
       "hallway": "走廊",
+      "uniform": "校服",
+      "polite": "有礼貌的",
+      "if": "如果",
+      "jacket": "短上衣",
       "lend": "借给",
-      "snack": "点心",
+      "sweet": "糖果",
       "of course": "当然"
     },
     "text": [
       [
         {
-          "en": "Amy checked school uniforms at the gate every morning.",
-          "zh": "艾米每天早上在校门口检查校服。"
+          "en": "The rule for our class photo was full uniform.",
+          "zh": "拍班级合影有规定，校服要穿齐。"
         },
         {
-          "en": "She was polite, but she never missed a broken rule.",
-          "zh": "她很有礼貌，可谁违反了规则，她一次也不会漏掉。"
+          "en": "Ben did arrive on time, but his jacket was wet with milk.",
+          "zh": "本倒是准时到了，可他的外套被牛奶弄湿了。"
         },
         {
-          "en": "\"Follow the uniform rule, or you have to pick up litter,\" she said.",
-          "zh": "她说：“要遵守校服规定，不然就得去捡垃圾。”"
+          "en": "\"I can't be in the photo if I don't have a jacket,\" he said in the hallway.",
+          "zh": "“没有外套，我就不能一起拍照了。”他在走廊里说。"
         }
       ],
       [
         {
-          "en": "One Monday, she left her school jacket at home.",
-          "zh": "一个星期一，她把校服外套忘在了家里。"
+          "en": "\"I can lend you one. I have two,\" said Lily.",
+          "zh": "“我可以借你一件，我有两件。”莉莉说。"
         },
         {
-          "en": "She did arrive on time, but she was not in full uniform.",
-          "zh": "她倒是准时到了，校服却没穿齐。"
+          "en": "Lily was the smallest girl in our class.",
+          "zh": "莉莉是我们班个子最小的女生。"
         },
         {
-          "en": "Amy opened her notebook and wrote down her own name.",
-          "zh": "艾米翻开本子，记下了自己的名字。"
+          "en": "Ben was too polite to say no, so he put it on.",
+          "zh": "本不好意思拒绝，就穿上了。"
         },
         {
-          "en": "\"Now I have to pick up litter in the hallway,\" she said.",
-          "zh": "“现在我得去走廊捡垃圾了。”她说。"
+          "en": "The sleeves stopped at his elbows.",
+          "zh": "袖子只到他的胳膊肘。"
         }
       ],
       [
         {
-          "en": "Some students on her list saw her there.",
-          "zh": "几个上过她本子的同学在那里看见了她。"
+          "en": "\"Follow me,\" said Amy, and she pulled up her sleeves.",
+          "zh": "“跟我学。”艾米说着，把袖子拉了上去。"
         },
         {
-          "en": "\"I can lend you my jacket,\" said Ben.",
-          "zh": "“我可以把外套借给你。”本说。"
+          "en": "Soon we all did the same.",
+          "zh": "很快，我们大家都照着做了。"
         },
         {
-          "en": "\"Let's do it together,\" said Lily, and she put down her snack.",
-          "zh": "“咱们一起捡吧。”莉莉说着放下了手里的点心。"
+          "en": "\"Is this a new rule?\" asked the teacher.",
+          "zh": "“这是新规定吗？”老师问。"
         },
         {
-          "en": "\"Of course, thank you!\" said Amy.",
-          "zh": "“当然好，谢谢你们！”艾米说。"
+          "en": "\"Of course!\" we said.",
+          "zh": "“当然啦！”我们说。"
+        },
+        {
+          "en": "After the photo, Ben gave everyone a sweet.",
+          "zh": "拍完照，本给每个人发了一颗糖。"
         }
       ]
     ]
@@ -1268,71 +1280,73 @@
     ]
   },
   {
-    "id": "where-does-dirty-water-go",
-    "title": "Where Does Dirty Water Go?",
-    "titleZh": "脏水去哪儿了",
+    "id": "the-wipe-that-stays-in-one-piece",
+    "title": "The Wipe That Stays in One Piece",
+    "titleZh": "怎么也不散的湿纸巾",
     "words": {
-      "into": "进入",
-      "go on a trip": "去旅行",
       "trip": "旅行",
+      "go on a trip": "去旅行",
       "wastewater": "废水",
       "plant": "工厂",
-      "machine": "机器",
+      "into": "进入",
       "remove": "拿走",
-      "piece": "块",
+      "piece": "片",
       "waste": "废弃物",
+      "machine": "机器",
       "step": "步骤",
-      "inside": "在……里面",
-      "germ": "微生物",
-      "process": "过程",
       "used to": "过去常常",
-      "realize": "认识到"
+      "realize": "认识到",
+      "inside": "在……里面"
     },
     "text": [
       [
         {
-          "en": "Where does dirty water go after you wash your hair?",
-          "zh": "你洗完头，脏水到哪儿去了？"
-        },
-        {
-          "en": "Let's go on a trip with it to a wastewater plant.",
-          "zh": "我们跟着它去污水处理厂走一趟吧。"
-        }
-      ],
-      [
-        {
-          "en": "First, a machine can remove every big piece of waste.",
-          "zh": "首先，有一台机器可以把大块垃圾拦下来拿走。"
-        },
-        {
-          "en": "Then small stones drop to the bottom.",
-          "zh": "接着小石子沉到底部。"
-        },
-        {
-          "en": "The next step happens inside very big pools.",
-          "zh": "下一步是在很大的水池里进行的。"
-        },
-        {
-          "en": "Every good germ there eats dirty things.",
-          "zh": "池里的有益微生物个个都在吃脏东西。"
-        },
-        {
-          "en": "At the end of the process, workers kill the bad germs.",
-          "zh": "在这个过程的最后，工人们杀死有害细菌。"
-        }
-      ],
-      [
-        {
-          "en": "Do you throw wet wipes into the toilet?",
+          "en": "Do you ever throw a wet wipe into the toilet?",
           "zh": "你会把湿纸巾扔进马桶吗？"
         },
         {
-          "en": "If you used to do that, please stop.",
-          "zh": "如果你以前常这么做，请别再这样了。"
+          "en": "Then the wipe has to go on a trip.",
+          "zh": "那它就得出一趟远门了。"
         },
         {
-          "en": "Did you realize that they can stop up the pipes?",
-          "zh": "你有没有意识到，它们会堵住管道？"
+          "en": "Toilet paper soon breaks up in water.",
+          "zh": "卫生纸在水里很快就散开了。"
+        },
+        {
+          "en": "However, the wipe stays in one piece.",
+          "zh": "湿纸巾却还是完整的一张。"
+        }
+      ],
+      [
+        {
+          "en": "Inside the pipes, it meets old oil and other wipes.",
+          "zh": "在管道里，它遇到了陈年的油污和别的湿纸巾。"
+        },
+        {
+          "en": "Together, they can stop up a big pipe.",
+          "zh": "它们聚在一起，能把很粗的管道堵死。"
+        },
+        {
+          "en": "Some wipes even get to the wastewater plant.",
+          "zh": "有些湿纸巾甚至一路到了污水处理厂。"
+        },
+        {
+          "en": "There, they can stop a big machine.",
+          "zh": "在那里，它们能让一台大机器停下来。"
+        },
+        {
+          "en": "Workers have to remove the waste before the next step.",
+          "zh": "工人们得先把这些垃圾清走，才能进行下一步。"
+        }
+      ],
+      [
+        {
+          "en": "Many people do not realize this.",
+          "zh": "很多人都没有意识到这一点。"
+        },
+        {
+          "en": "If you used to do it, too, use a bin from now on.",
+          "zh": "如果你以前也这么做，从现在起，请扔进垃圾桶。"
         }
       ]
     ]

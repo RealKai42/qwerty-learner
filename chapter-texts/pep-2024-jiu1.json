@@ -826,7 +826,7 @@
         },
         {
           "en": "\"That was a gunshot,\" said her aunt.",
-          "zh": "“是枪声。”她姨妈说。"
+          "zh": "“是枪声。”她姑妈说。"
         },
         {
           "en": "\"Pardon? A gunshot?\" asked Grandma.",
@@ -834,7 +834,7 @@
         },
         {
           "en": "Soon Uncle was telling the neighbours that he heard ten shots.",
-          "zh": "没过多久，舅舅就跟邻居们说，他听见了十声枪响。"
+          "zh": "没过多久，叔叔就跟邻居们说，他听见了十声枪响。"
         }
       ],
       [
@@ -856,13 +856,13 @@
         },
         {
           "en": "It was likely that the noise came from near Uncle's chair.",
-          "zh": "声音很可能就是从舅舅的椅子附近发出来的。"
+          "zh": "声音很可能就是从叔叔的椅子附近发出来的。"
         }
       ],
       [
         {
           "en": "While the others continued to discuss guns, she asked Uncle to stand up.",
-          "zh": "趁其他人还在讨论枪的事，她请舅舅站起来。"
+          "zh": "趁其他人还在讨论枪的事，她请叔叔站起来。"
         },
         {
           "en": "There was a broken balloon on his chair.",
@@ -870,7 +870,7 @@
         },
         {
           "en": "Uncle's face turned as red as a tomato.",
-          "zh": "舅舅的脸红得像个西红柿。"
+          "zh": "叔叔的脸红得像个西红柿。"
         }
       ]
     ]
@@ -980,7 +980,7 @@
           "zh": "“戴上这副超级眼镜，我就能看见身后了！”他说。"
         },
         {
-          "en": "The invention showed a picture on one glass and saved a file on his laptop.",
+          "en": "The invention showed a picture on one lens and saved a file on his laptop.",
           "zh": "这个发明把画面显示在一块镜片上，还在他的笔记本电脑里存成文件。"
         }
       ],
@@ -1657,16 +1657,15 @@
     ]
   },
   {
-    "id": "the-dancing-panda",
-    "title": "The Dancing Panda",
-    "titleZh": "跳舞的大熊猫",
+    "id": "a-race-with-a-panda",
+    "title": "A Race with a Panda",
+    "titleZh": "和大熊猫赛跑",
     "words": {
       "motto": "座右铭",
       "compete": "参加比赛",
       "compete against": "与……竞争",
       "mascot": "吉祥物",
       "ceremony": "仪式",
-      "freestyle": "自由式",
       "unique": "独一无二的",
       "talented": "有才能的",
       "set a record": "创造纪录",
@@ -1687,38 +1686,42 @@
         {
           "en": "In the end, he had to wear the mascot suit of a big panda.",
           "zh": "最后，他只好穿上大熊猫吉祥物服。"
+        },
+        {
+          "en": "He waved at the opening ceremony, and that was all.",
+          "zh": "开幕式上他挥了挥手，就没别的事了。"
         }
       ],
       [
         {
-          "en": "During the opening ceremony, the big panda head suddenly turned back to front.",
-          "zh": "开幕式上，大大的熊猫头套忽然转到了背后。"
+          "en": "In the 800-metre race, one girl was far behind and began to walk.",
+          "zh": "800 米比赛中，有个女生落在很后面，走了起来。"
         },
         {
-          "en": "Yu Hang could not see anything, so he just jumped about where he was.",
-          "zh": "宇航什么也看不见，只好在原地乱蹦。"
+          "en": "Suddenly, the panda started to run on the grass beside her.",
+          "zh": "忽然，大熊猫在她旁边的草地上跑了起来。"
         },
         {
-          "en": "He waved, turned around and almost fell over his own feet.",
-          "zh": "他挥手、转圈，还差点被自己的脚绊倒。"
+          "en": "\"You can't lose to a panda!\" the crowd shouted.",
+          "zh": "“你可不能输给大熊猫啊！”观众喊道。"
         },
         {
-          "en": "The crowd thought it was a carefully planned freestyle dance.",
-          "zh": "观众还以为这是一段精心编排的自由舞。"
-        },
-        {
-          "en": "\"How unique!\" they shouted. \"That panda is so talented!\"",
-          "zh": "“真是独一无二！”他们喊道，“这只熊猫太有才了！”"
+          "en": "She laughed, ran past him and did not stop until the finish line.",
+          "zh": "她笑了，跑到他前面，一直跑到终点才停下。"
         }
       ],
       [
         {
-          "en": "Later, one student set a record, and another won a gold medal.",
-          "zh": "后来，有个同学创造了纪录，还有个同学赢得了金牌。"
+          "en": "Later, a talented boy set a record and won a gold medal.",
+          "zh": "后来，一个很有天赋的男生创造了纪录，赢得了金牌。"
         },
         {
-          "en": "However, what people remembered best was Yu Hang's dramatic dance.",
-          "zh": "可是，大家记得最清楚的，还是宇航那段惊人的舞蹈。"
+          "en": "However, what people remembered best was that unique race.",
+          "zh": "可是，大家记得最清楚的，还是那场独一无二的赛跑。"
+        },
+        {
+          "en": "It was the most dramatic fight for last place.",
+          "zh": "那是最精彩的一场倒数第一争夺战。"
         }
       ]
     ]

@@ -164,7 +164,9 @@ export function pickBlanks(text: string, missed: string[], chapterWords?: string
   if (chapterWords?.length) {
     const parts = text.split(' ').map((part) => ({ characters: Array.from(part), ...findCore(Array.from(part)) }))
     const targets = findTargets(parts, chapterWords)
-    const found = words.map((word) => word.toLowerCase()).filter((word, index) => targets.has(index) || missed.includes(word))
+    // A target keeps its digits, as the typer compares the whole word: 1980s, mp3. A number that was missed is not hidden: no one can guess it.
+    const names = parts.map(({ characters, start, end }) => characters.slice(start, end).join('').toLowerCase())
+    const found = names.filter((_, index) => targets.has(index) || missed.includes(words[index].toLowerCase()))
     if (!isFull) return found
     return found.sort((a, b) => Number(missed.includes(b)) - Number(missed.includes(a)) || b.length - a.length).slice(0, count)
   }

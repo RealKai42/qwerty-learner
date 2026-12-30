@@ -269,8 +269,8 @@
           "zh": "“太不公平了！”她丈夫说。"
         },
         {
-          "en": "It's so funny that Lin Hao has to laugh.",
-          "zh": "太好笑了，林浩忍不住笑起来。"
+          "en": "It's so funny! Lin Hao has to laugh.",
+          "zh": "太好笑了！林浩忍不住笑起来。"
         }
       ],
       [
@@ -877,18 +877,17 @@
     "title": "Winter Without a Sunrise",
     "titleZh": "没有日出的冬天",
     "words": {
-      "Finnish": "芬兰的",
-      "Timo": "蒂莫",
-      "daily": "每日的",
-      "daily routine": "日常生活",
       "housework": "家务活",
+      "while": "一段时间",
       "at weekends": "在周末",
-      "ice hockey": "冰球",
-      "hockey": "冰球",
-      "outside": "在外面",
-      "dark": "黑暗",
       "only": "只",
-      "while": "一段时间"
+      "break": "休息",
+      "Finnish": "芬兰的",
+      "finish": "结束",
+      "already": "已经",
+      "dark": "黑暗的",
+      "outside": "在外面",
+      "part": "部分"
     },
     "text": [
       [
@@ -901,34 +900,36 @@
           "zh": "有几个星期，太阳根本不升起来。"
         },
         {
-          "en": "The reason? The Earth leans to one side.",
-          "zh": "原因呢？地球是歪着身子的。"
-        },
-        {
-          "en": "In winter, the far north leans away from the sun.",
-          "zh": "到了冬天，最北边就歪向背着太阳的一面。"
+          "en": "Why? In winter, the far north leans away from the sun.",
+          "zh": "为什么呢？到了冬天，地球的最北边就歪向背着太阳的一面。"
         }
       ],
       [
         {
-          "en": "But the sky is not always black there.",
-          "zh": "不过那里的天空并不是一直漆黑一片。"
+          "en": "But at the noon break, there is often blue light in the sky.",
+          "zh": "不过午休的时候，天上常常有蓝色的光。"
         },
         {
-          "en": "At noon, there is often blue light in the sky.",
-          "zh": "中午，天上常常有蓝色的光。"
+          "en": "After classes finish, it is already dark.",
+          "zh": "等到放学，天已经黑了。"
+        }
+      ],
+      [
+        {
+          "en": "At weekends, Aino, a Finnish girl, helps with the housework.",
+          "zh": "周末，芬兰女孩艾诺会帮着做家务。"
         },
         {
-          "en": "Timo, a Finnish boy, still has his daily routine.",
-          "zh": "芬兰男孩蒂莫照样过着每天的日子。"
+          "en": "Then she makes ice lamps outside.",
+          "zh": "然后，她就到屋外做冰灯。"
         },
         {
-          "en": "He goes to school and helps with the housework.",
-          "zh": "他去上学，帮着做家务。"
+          "en": "She puts a candle in each one, and the snow shines.",
+          "zh": "她在每盏灯里放一根蜡烛，雪地就亮了起来。"
         },
         {
-          "en": "At weekends, he plays ice hockey outside under lights.",
-          "zh": "周末，他在室外的灯光下打冰球。"
+          "en": "For her, this is the best part of winter.",
+          "zh": "在她看来，这是冬天里最棒的一部分。"
         },
         {
           "en": "The dark is only for a while.",
@@ -1017,82 +1018,71 @@
     ]
   },
   {
-    "id": "as-old-as-damon",
-    "title": "As Old as Damon",
-    "titleZh": "和达蒙同岁",
+    "id": "grandmas-big-breath",
+    "title": "Grandma's Big Breath",
+    "titleZh": "外婆的一大口气",
     "words": {
-      "meaningful": "有意义的",
-      "celebration": "庆祝活动",
       "make a wish": "许愿",
+      "celebration": "庆祝活动",
+      "contact": "联系",
+      "take a photo": "拍照",
+      "village": "村子",
       "grow": "长大",
       "blow": "吹",
       "blow out": "吹灭",
-      "height": "身高",
-      "enjoy": "享受……的乐趣",
+      "enjoy": "喜爱",
       "later": "后来",
-      "village": "村子",
-      "next time": "下次",
-      "take a photo": "拍照"
+      "next time": "下次"
     },
     "text": [
       [
         {
-          "en": "Dear Grandma,",
-          "zh": "亲爱的外婆："
+          "en": "It is Damon's birthday celebration today.",
+          "zh": "今天是达蒙的生日庆祝会。"
         },
         {
-          "en": "Your photo is meaningful to Damon.",
-          "zh": "你发来的照片对达蒙很有意义。"
+          "en": "Grandma is in her village, so we contact her on a video call.",
+          "zh": "外婆在村里，我们就跟她视频。"
         },
         {
-          "en": "Here is why.",
-          "zh": "我来告诉你为什么。"
+          "en": "Damon has to make a wish and blow out seven candles.",
+          "zh": "达蒙要许个愿，再吹灭七根蜡烛。"
         },
         {
-          "en": "At his birthday celebration, he has to make a wish.",
-          "zh": "生日庆祝会上，他要许个愿。"
-        },
-        {
-          "en": "\"I want to grow tall!\" he says.",
-          "zh": "“我想长高！”他说。"
-        },
-        {
-          "en": "He has to blow out all seven candles.",
-          "zh": "然后要把七根蜡烛全吹灭。"
+          "en": "But one candle is still on.",
+          "zh": "可是还有一根没灭。"
         }
       ],
       [
         {
-          "en": "The next day, Mum checks his height: no change!",
-          "zh": "第二天，妈妈给他量身高：一点没变！"
+          "en": "\"Let me help!\" says Grandma, and she blows at her phone.",
+          "zh": "“我来帮你！”外婆说着，对着手机吹了一口气。"
         },
         {
-          "en": "He can't enjoy his cake.",
-          "zh": "他连蛋糕都吃着不香了。"
+          "en": "The last candle goes out!",
+          "zh": "最后一根蜡烛灭了！"
         },
         {
-          "en": "Later, we see your photo from the village.",
-          "zh": "后来，我们看到了你从村里发来的照片。"
+          "en": "\"I want to grow strong like you!\" Damon shouts.",
+          "zh": "“我要长得像你一样有力气！”达蒙大喊。"
         },
         {
-          "en": "Your tree from his first year is seven too!",
-          "zh": "他出生那年你种的树，也七岁了！"
+          "en": "Dad is behind him. His face is very red.",
+          "zh": "爸爸站在他身后，脸涨得通红。"
         },
         {
-          "en": "Now its top is over your door!",
-          "zh": "现在树梢已经高过屋门了！"
+          "en": "We take a photo and enjoy the cake.",
+          "zh": "我们拍了张照片，开开心心地吃蛋糕。"
+        }
+      ],
+      [
+        {
+          "en": "Later, Grandma writes to me.",
+          "zh": "后来，外婆给我发来一条消息。"
         },
         {
-          "en": "\"Next time, take a photo with it,\" you write.",
-          "zh": "“下次跟它合个影吧。”你写道。"
-        },
-        {
-          "en": "At once, Damon eats one more bowl of rice.",
-          "zh": "达蒙马上又多吃了一碗饭。"
-        },
-        {
-          "en": "Love from Lucy.",
-          "zh": "爱你的露西"
+          "en": "\"Next time, tell your dad to hide. I can see him!\"",
+          "zh": "“下次叫你爸爸藏好，我看得见他！”"
         }
       ]
     ]

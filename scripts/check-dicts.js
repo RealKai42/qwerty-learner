@@ -808,7 +808,7 @@ readTexts().forEach(({ id, title, titleZh, words, text, ...rest }) => {
       const parts = en.split(' ')
       return parts.some((_, index) => {
         const run = parts.slice(index, index + count).join(' ')
-        return run.replace(/^[^a-z]+|[^a-z]+$/gi, '').toLowerCase() === name
+        return run.replace(/^[^a-z0-9]+|[^a-z0-9]+$/gi, '').toLowerCase() === name
       })
     })
   }
