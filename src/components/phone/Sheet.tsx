@@ -47,7 +47,7 @@ export function SheetBody({ children, footer }: SheetBodyProps) {
   )
 }
 
-type SheetHeaderProps = { title: string; titleClassName?: string; onClose: () => void }
+type SheetHeaderProps = { title: ReactNode; titleClassName?: string; onClose: () => void }
 
 export function SheetHeader({ title, titleClassName = 'py-2.5 text-[17px] font-semibold leading-6', onClose }: SheetHeaderProps) {
   const { t } = useTranslation()

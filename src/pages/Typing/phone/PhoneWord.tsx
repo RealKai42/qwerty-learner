@@ -7,6 +7,8 @@ import { memo, useLayoutEffect, useRef } from 'react'
 const MAX_SIZE = 46
 /** Smaller than this, the word takes a second line instead. */
 const MIN_SINGLE_LINE_SIZE = 26
+/** Two words of the dictionaries have more than 30 letters without a space, and would stick out of a small phone. */
+const MIN_SIZE = 10
 /** Sentences longer than this stay within a few lines. */
 const LONG_TEXT_LENGTH = 40
 /** The width of a letter with its gap, for a font size of 1. */
@@ -20,7 +22,7 @@ function toSize(text: string, width: number, scale: number): { fontSize: number;
   const single = toFit(text.length)
   if (single >= MIN_SINGLE_LINE_SIZE) return { fontSize: Math.min(MAX_SIZE * scale, single), lineHeight: `${MAX_SIZE * scale * 1.25}px` }
   const longest = Math.max(...text.split(' ').map((part) => part.length))
-  return { fontSize: Math.min((text.length > LONG_TEXT_LENGTH ? 22 : 30) * scale, Math.max(18, toFit(longest))), lineHeight: 1.25 }
+  return { fontSize: Math.min((text.length > LONG_TEXT_LENGTH ? 22 : 30) * scale, Math.max(MIN_SIZE, toFit(longest))), lineHeight: 1.25 }
 }
 
 /** Each part keeps the space that follows it, so that a line breaks between the words. */
