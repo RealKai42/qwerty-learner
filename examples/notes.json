@@ -103791,7 +103791,7 @@
   },
   "christchurch": {
     "k": "spell",
-    "m": "读 /ˈkraɪstʃɜːtʃ/，两词连读。"
+    "m": "读 /ˈkraɪstʃɜːtʃ/，中间的 t 和 ch 连成一个音。"
   },
   "christen": {
     "c": [
@@ -114670,7 +114670,7 @@
   },
   "colombo": {
     "k": "diff",
-    "m": "Colombo是科伦坡；Colombia是哥伦比亚。"
+    "m": "法定首都是近旁的科特（Kotte）。别和 Colombia（哥伦比亚）弄混。"
   },
   "colon": {
     "c": [
@@ -668417,5 +668417,11 @@
   "Antarctica": {
     "k": "use",
     "m": "形容词是 Antarctic"
+  },
+  "Kingston": {
+    "m": "牙买加首都，中间没有 w；Kingstown 是圣文森特和格林纳丁斯首都。"
+  },
+  "Kingstown": {
+    "m": "圣文森特和格林纳丁斯首都，比牙买加首都 Kingston 多一个 w。"
   }
 }
