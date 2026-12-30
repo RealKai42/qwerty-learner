@@ -69,8 +69,6 @@ const UNTYPEABLE = {
     'γ-neutron method',
   ],
   'medical-english': ['cystathionine β-synthase'],
-  NewGenerationCollegeGerman1: ['nicht nur – sondern auch'],
-  NewGenerationCollegeGerman2: ['der Zugang, -\u0308 e'],
 }
 /** Practice stops at a character that no key gives. Letters with an accent are on the keyboards of their languages. The app replaces "…". */
 const hasKey = (character) => /^[ -~ß…]$/.test(character) || /^[a-z][\u0300-\u036f]+$/i.test(character.normalize('NFD'))

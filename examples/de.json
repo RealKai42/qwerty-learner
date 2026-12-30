@@ -43490,20 +43490,41 @@
     ]
   },
   "anstellen": {
-    "text": "Wir mussten uns an der Kasse lange anstellen.",
-    "zh": "我们在收银台排了很久的队。",
+    "text": "Die Firma will nächsten Monat drei neue Techniker anstellen.",
+    "zh": "公司打算下个月聘用三名新技术员。",
     "c": [
+      [
+        "jdn. fest anstellen",
+        "正式聘用某人"
+      ],
       [
         "sich hinten anstellen",
         "到后面排队"
-      ],
-      [
-        "sich geschickt anstellen",
-        "做得灵巧"
       ]
     ],
-    "k": "use",
-    "m": "anstellen另有“雇用；打开电器”义"
+    "k": "diff",
+    "m": "anstellen雇用；sich anstellen排队",
+    "other": [
+      {
+        "for": [
+          "Verb. 排队；（以某种方式）表现；做；装作 +sich（可分）"
+        ],
+        "text": "Wir mussten uns an der Kasse lange anstellen.",
+        "zh": "我们在收银台排了很久的队。",
+        "c": [
+          [
+            "sich hinten anstellen",
+            "到后面排队"
+          ],
+          [
+            "sich geschickt anstellen",
+            "做得灵巧"
+          ]
+        ],
+        "k": "use",
+        "m": "anstellen另有“雇用；打开电器”义"
+      }
+    ]
   },
   "anstoßen": {
     "text": "Lasst uns auf das Geburtstagskind anstoßen!",
@@ -43634,20 +43655,41 @@
     "m": "anwesend在场↔abwesend缺席"
   },
   "anziehen": {
-    "text": "Zieh dir eine warme Jacke an, es ist kalt!",
-    "zh": "穿件暖和的外套，天很冷！",
+    "text": "Das Festival zieht jedes Jahr Tausende Besucher an.",
+    "zh": "这个节庆每年吸引成千上万的游客。",
     "c": [
-      [
-        "sich warm anziehen",
-        "穿暖和"
-      ],
       [
         "Touristen anziehen",
         "吸引游客"
+      ],
+      [
+        "eine Schraube anziehen",
+        "拧紧螺丝"
       ]
     ],
-    "k": "spell",
-    "m": "变位zog an, angezogen"
+    "k": "use",
+    "m": "可分强变化：zog an, angezogen",
+    "other": [
+      {
+        "for": [
+          "Verb. 穿；穿衣；吸引 +A/sich（可分）"
+        ],
+        "text": "Zieh dir eine warme Jacke an, es ist kalt!",
+        "zh": "穿件暖和的外套，天很冷！",
+        "c": [
+          [
+            "sich warm anziehen",
+            "穿暖和"
+          ],
+          [
+            "Touristen anziehen",
+            "吸引游客"
+          ]
+        ],
+        "k": "spell",
+        "m": "变位zog an, angezogen"
+      }
+    ]
   },
   "anziehen (Person)": {
     "text": "Die Mutter muss das Kind vor dem Frühstück anziehen.",
@@ -46016,20 +46058,41 @@
     ]
   },
   "austauschen": {
-    "text": "Nach dem Kurs tauschen wir unsere Erfahrungen beim Deutschlernen aus.",
-    "zh": "下课后我们交流学习德语的经验。",
+    "text": "Wir sollten die alte Batterie so bald wie möglich austauschen.",
+    "zh": "我们应该尽快把旧电池换掉。",
     "c": [
       [
         "Erfahrungen austauschen",
         "交流经验"
       ],
       [
-        "Meinungen austauschen",
-        "交换意见"
+        "Teile austauschen",
+        "更换零件"
       ]
     ],
-    "k": "split",
-    "m": "aus(出)+tauschen(换)=交换"
+    "k": "use",
+    "m": "sich mit+Dat. austauschen 交流",
+    "other": [
+      {
+        "for": [
+          "动词. 交换，交流   +A（可分）"
+        ],
+        "text": "Nach dem Kurs tauschen wir unsere Erfahrungen beim Deutschlernen aus.",
+        "zh": "下课后我们交流学习德语的经验。",
+        "c": [
+          [
+            "Erfahrungen austauschen",
+            "交流经验"
+          ],
+          [
+            "Meinungen austauschen",
+            "交换意见"
+          ]
+        ],
+        "k": "split",
+        "m": "aus(出)+tauschen(换)=交换"
+      }
+    ]
   },
   "austeilen": {
     "text": "Der Lehrer wird gleich die Prüfungsbögen an alle austeilen.",
@@ -50933,12 +50996,12 @@
     "m": "nicht dürfen表禁止：不许"
   },
   "darstellen": {
-    "text": "Die hohen Mieten stellen für Studenten ein großes Problem dar.",
-    "zh": "高房租对学生来说是个大问题。",
+    "text": "Diese Grafik soll die Entwicklung der Preise darstellen.",
+    "zh": "这张图表旨在展示价格的变化趋势。",
     "c": [
       [
-        "ein Problem darstellen",
-        "构成问题"
+        "eine Rolle darstellen",
+        "扮演角色"
       ],
       [
         "grafisch darstellen",
@@ -50946,7 +51009,28 @@
       ]
     ],
     "k": "use",
-    "m": "可分动词；第二分词dargestellt"
+    "m": "可分：stellt … dar，接第四格",
+    "other": [
+      {
+        "for": [
+          "动词. 体现，是 +A（可分）"
+        ],
+        "text": "Die hohen Mieten stellen für Studenten ein großes Problem dar.",
+        "zh": "高房租对学生来说是个大问题。",
+        "c": [
+          [
+            "ein Problem darstellen",
+            "构成问题"
+          ],
+          [
+            "grafisch darstellen",
+            "用图表表示"
+          ]
+        ],
+        "k": "use",
+        "m": "可分动词；第二分词dargestellt"
+      }
+    ]
   },
   "darunter": {
     "text": "Er hob den Teppich hoch und fand darunter einen Schlüssel.",
@@ -112295,20 +112379,41 @@
     ]
   },
   "stoßen": {
-    "text": "Beim Aufräumen bin ich auf alte Briefe gestoßen.",
-    "zh": "整理东西时，我偶然发现了一些旧信。",
+    "text": "Er stieß den schweren Tisch zur Seite.",
+    "zh": "他把沉重的桌子推到一边。",
     "c": [
       [
-        "auf Probleme stoßen",
-        "遇到问题"
+        "jdn. zur Seite stoßen",
+        "把某人推开"
       ],
       [
-        "auf Interesse stoßen",
-        "引起兴趣"
+        "sich den Kopf stoßen",
+        "撞到头"
       ]
     ],
     "k": "use",
-    "m": "auf+Akk.，完成时用sein"
+    "m": "强变化：stößt, stieß, gestoßen",
+    "other": [
+      {
+        "for": [
+          "Verb. 偶然发现，遇到（auf +A）"
+        ],
+        "text": "Beim Aufräumen bin ich auf alte Briefe gestoßen.",
+        "zh": "整理东西时，我偶然发现了一些旧信。",
+        "c": [
+          [
+            "auf Probleme stoßen",
+            "遇到问题"
+          ],
+          [
+            "auf Interesse stoßen",
+            "引起兴趣"
+          ]
+        ],
+        "k": "use",
+        "m": "auf+Akk.，完成时用sein"
+      }
+    ]
   },
   "stoßen auf": {
     "text": "Beim Aufräumen stieß ich auf alte Fotos.",
@@ -122971,12 +123076,12 @@
     "zh": "我女儿喜欢用铅笔画马。",
     "c": [
       [
-        "ein Bild zeichnen",
-        "画一幅画"
+        "ein Porträt zeichnen",
+        "画肖像"
       ],
       [
-        "mit Bleistift zeichnen",
-        "用铅笔画"
+        "nach der Natur zeichnen",
+        "写生"
       ]
     ],
     "k": "diff",
