@@ -19,7 +19,7 @@ export default function RestoreHint({ className = '' }: { className?: string }) 
 
   if (count !== 0 || status !== 'off') return null
   return (
-    <p className={`text-[13px] text-faint-foreground ${className}`}>
+    <p className={`text-[13px] text-muted-foreground ${className}`}>
       {t('autoSave.hint')}{' '}
       <button
         type="button"

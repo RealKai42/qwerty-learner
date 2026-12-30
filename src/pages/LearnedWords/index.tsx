@@ -73,6 +73,9 @@ function List({ rows }: { rows: readonly LearnedRow[] }) {
   const [selectedPage, setPage] = useState(1)
   const [opened, setOpened] = useState<LearnedRow>()
 
+  // The dictionary can arrive after the word was opened, and only then the row has its meaning.
+  const openedRow = opened && (rows.find(({ word }) => word === opened.word) ?? opened)
+
   const found = useMemo(() => searchLearned(rows, query), [rows, query])
   const totalPages = Math.max(1, Math.ceil(found.length / ITEM_PER_PAGE))
   const page = Math.min(selectedPage, totalPages)
@@ -137,7 +140,7 @@ function List({ rows }: { rows: readonly LearnedRow[] }) {
         />
       )}
       <WordDialog
-        item={opened}
+        item={openedRow}
         getName={({ word }) => word}
         getLabel={({ word }) => t('memorize.done.open', { word })}
         onClose={() => setOpened(undefined)}

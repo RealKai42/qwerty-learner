@@ -22,7 +22,7 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
   const details = (pairs || words.length > 0) && (
     <Columns>
       {pairs && (
-        <Figure title={t('analysis.pairs.title', { fast: pairs.fast[0].pair, slow: pairs.slow[0].pair })} note={t('analysis.pairs.note')}>
+        <Figure title={t('analysis.pairs.title', { fast: pairs.fast[0].pair, slow: pairs.slow[0].pair })} info={t('analysis.pairs.note')}>
           {(['fast', 'slow'] as const).map((kind) => (
             <div key={kind} className="mb-3">
               <p className="mb-1 text-sm text-muted-foreground">{t(`analysis.pairs.${kind}`)}</p>
@@ -36,7 +36,7 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
         </Figure>
       )}
       {words.length > 0 && (
-        <Figure title={t('analysis.pauses.title')} note={t('analysis.pauses.note')} share="pauses">
+        <Figure title={t('analysis.pauses.title')} info={t('analysis.pauses.note')} share="pauses">
           <ul className="text-[22px] leading-10 text-foreground">
             {words.map(({ word, times, usual, longest }) => (
               <li key={word} data-tip={`${word}\n${t('analysis.pauses.tip', { time: formatSeconds(longest) })}`}>
@@ -67,7 +67,8 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
       <Section
         id="stats-speed"
         title={t('analysis.speed.empty')}
-        note={textSpeed ? t('analysis.speed.note') : t('analysis.speed.emptyNote')}
+        note={textSpeed ? undefined : t('analysis.speed.emptyNote')}
+        info={textSpeed ? t('analysis.speed.note') : undefined}
       >
         {textSpeed}
         {details}
@@ -90,9 +91,10 @@ export default function SpeedSection({ stats, today }: { stats: Stats; today: nu
         isFaster ? t('analysis.speed.faster', { value: recentSpeed - firstSpeed }) : t('analysis.speed.recent', { value: recentSpeed })
       }
       share="speed"
-      note={`${t('analysis.speed.change', { weeks: length, first: firstSpeed, recent: recentSpeed })}${t('analysis.speed.note')}${
+      note={`${t('analysis.speed.change', { weeks: length, first: firstSpeed, recent: recentSpeed })}${
         stats.weeksFrom ? t(stats.weeksFrom === 'phone' ? 'analysis.speed.onPhone' : 'analysis.speed.onComputer') : ''
       }`}
+      info={`${t('analysis.speed.note')}${t('analysis.speed.bestInfo')}`}
     >
       <Columns>
         <Figure title={t('analysis.speed.weekly')} note={t('analysis.speed.best', { value: Math.round(Math.max(...weeks.map(getSpeed))) })}>

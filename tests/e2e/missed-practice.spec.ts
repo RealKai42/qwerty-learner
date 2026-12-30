@@ -128,7 +128,7 @@ test('the missed words come back from memory until all of them are right, and do
   })
   expect(typed).toEqual(['kettle', 'remote', 'salary'])
   await expect(result(page)).toContainText('对了 1 个，还有 2 个')
-  await expect(result(page).getByRole('heading')).toContainText('第 1 章 · 再练一遍')
+  await expect(result(page).getByRole('heading')).toContainText('第 1 章，再练一遍')
   await expect(result(page).getByRole('listitem').filter({ hasText: 'remote' })).toContainText('错 1 次')
   await expect(result(page).getByRole('listitem').filter({ hasText: 'salary' })).toContainText('看过答案')
   await expect(result(page).getByRole('listitem')).toHaveCount(2)

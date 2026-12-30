@@ -254,7 +254,80 @@ test('the speed of sentences only compares weeks of the same device', async ({ p
   await openWithTexts(page, { sentences: [...[35, 28, 21, 14].flatMap((day) => typed(day)), ...typed(7, true)] })
   const speed = page.locator('#stats-sentences dl > div').filter({ hasText: '电脑上看着打的速度' })
   await expect(speed).toContainText('60WPM')
-  await expect(page.getByText(/只算看着打的.*只算在电脑上打的。/)).toBeVisible()
+  await expect(page.getByText('只算在电脑上打的。')).toBeVisible()
+  // How it is counted is one tap away, and goes with the next touch.
+  await page.getByRole('button', { name: '句子和文章：每周的速度：怎么算的' }).tap()
+  await expect(page.getByRole('tooltip')).toContainText('只算看着打的')
+  await page.getByRole('heading', { name: '句子和文章：每周的速度' }).tap()
+  await expect(page.getByRole('tooltip')).toBeHidden()
+})
+
+test('a tap right after the page has scrolled shows its tip, and the next scroll takes it away', async ({ page }) => {
+  await emulatePhone(page)
+  await setBefore(page, { hasStartedOnPhone: true })
+  await openWithRecords(page, typed(true))
+  await expect(page.getByText('这部手机上的记录')).toBeVisible()
+  const targets = [
+    { target: page.locator('button[data-tip]').last(), text: /./ },
+    { target: page.getByRole('img', { name: '单词图，每个点是一个练过的单词' }), text: 'cancel' },
+  ]
+  for (const { target, text } of targets) {
+    const scroller = await target.evaluateHandle((element) => {
+      let parent = element.parentElement!
+      while (!/auto|scroll/.test(getComputedStyle(parent).overflowY) || parent.scrollHeight <= parent.clientHeight)
+        parent = parent.parentElement!
+      return parent
+    })
+    // The scroll and the tap in one go: the browser tells of the scroll only after the tap.
+    const scrollCount = await target.evaluate(async (element, scroller) => {
+      const wait = () => new Promise((resolve) => setTimeout(resolve, 300))
+      const send = (type: string) => {
+        const { left, top } = element.getBoundingClientRect()
+        const place = { clientX: left + 10, clientY: top + 10 }
+        element.dispatchEvent(new PointerEvent(type, { ...place, pointerType: 'touch', bubbles: true, cancelable: true }))
+      }
+      element.scrollIntoView({ block: 'center', behavior: 'instant' })
+      scroller.scrollBy({ top: scroller.scrollTop > 60 ? -60 : 60, behavior: 'instant' })
+      await wait()
+      let count = 0
+      scroller.addEventListener('scroll', () => count++)
+      scroller.scrollBy({ top: scroller.scrollTop > 60 ? -30 : 30, behavior: 'instant' })
+      send('pointerdown')
+      send('pointerup')
+      await wait()
+      return count
+    }, scroller)
+    expect(scrollCount).toBeGreaterThan(0)
+    await expect(page.getByRole('tooltip')).toContainText(text)
+    await scroller.evaluate((element) => element.scrollBy({ top: element.scrollTop > 40 ? -40 : 40, behavior: 'instant' }))
+    await expect(page.getByRole('tooltip')).toBeHidden()
+  }
+})
+
+test('each tap in a row shows its own tip', async ({ page }) => {
+  await emulatePhone(page)
+  await setBefore(page, { hasStartedOnPhone: true })
+  const words = 'cancel explosive numerous govern analyse discourage resemble remote salary pollution pretend kettle'.split(' ')
+  await openWithRecords(
+    page,
+    [60, 45, 30, 20, 10, 3, 1, 0].flatMap((daysAgo) =>
+      words.map((word, i) => ({ word, daysAgo, isPhone: true as const, ...(i % 3 === 0 && { wrongCount: 1, mistakes: { 0: ['h'] } }) })),
+    ),
+    [30, 20, 10, 3, 1, 0].map((daysAgo) => ({ daysAgo, chapter: 0, time: 60, isPhone: true as const })),
+  )
+  await expect(page.getByRole('heading', { name: '练过 12 个单词' })).toBeVisible()
+  const tip = page.getByRole('tooltip')
+  const infos = page.locator('button[aria-describedby][data-tip]')
+  await expect.poll(() => infos.count()).toBeGreaterThan(2)
+  for (const info of await infos.all()) {
+    await info.tap()
+    // Nothing takes it away a moment later.
+    await page.waitForTimeout(150)
+    await expect(tip).toHaveText((await info.getAttribute('data-tip'))!.trim())
+  }
+  await page.getByRole('img', { name: '单词图，每个点是一个练过的单词' }).tap({ position: { x: 10, y: 10 } })
+  await page.waitForTimeout(150)
+  await expect(tip).toContainText('cancel')
 })
 
 for (const width of [320, 390]) {

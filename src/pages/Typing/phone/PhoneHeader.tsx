@@ -56,7 +56,7 @@ function usePlace(): PracticePlace {
   if (isReviewing)
     return {
       name,
-      detail: `${getChapterName(dictionary, chapter)} · ${t('autoReview.part')}`,
+      detail: `${getChapterName(dictionary, chapter)}${t('common.comma')}${t('autoReview.part')}`,
       shortDetail: t('phone.short.review'),
     }
   if (dictionary.id === DAILY_REVIEW_ID) return { name }

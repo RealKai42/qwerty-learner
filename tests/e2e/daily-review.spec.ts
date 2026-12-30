@@ -105,7 +105,7 @@ test('the words that are due today are reviewed in dictation, and the chapter go
   await typeHiddenWord(page, 'explosive')
 
   await expect(result(page)).toContainText('2 个明天再来，1 个 2 天后再见')
-  await expect(result(page)).toContainText('今天练了 4 词 · 连续 4 天')
+  await expect(result(page)).toContainText('今天练了 4 词，连续 4 天')
   await expect(page.getByRole('button', { name: '重复本章' })).toBeHidden()
 
   await page.keyboard.press('Enter')

@@ -883,6 +883,7 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
               lang={currentLanguage}
               autoPlay={canAutoPlay}
               canUsePreloaded
+              isPaused={!isTyping}
               onFailedChange={onSoundFailedChange}
               ref={wordPronunciationIconRef}
               label={t('common.playPronunciation')}

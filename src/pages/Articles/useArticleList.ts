@@ -88,7 +88,7 @@ export function useArticleList({ texts, progress, picks }: ArticleListData) {
     id: library.id,
     name: isEnglish ? library.title : library.titleZh,
     // A search for an author shows the name that was found.
-    detail: isEnglish ? library.author : isSearching ? `${library.authorZh ?? library.author} · ${library.about}` : library.about,
+    detail: isEnglish ? library.author : isSearching ? `${library.authorZh ?? library.author}：${library.about}` : library.about,
     library,
     progress: progress.get(library.id),
   }))

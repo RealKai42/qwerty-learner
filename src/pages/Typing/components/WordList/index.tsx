@@ -44,7 +44,7 @@ export default function WordList({ skippedCount, emptyText }: WordListProps) {
   const isReviewing = useAtomValue(chapterReviewAtom) !== null
   const title = `${getDictionaryName(currentDictInfo)} ${
     isReviewMode ? t('header.reviewMode') : getChapterName(currentDictInfo, currentChapter)
-  }${isReviewing ? ` · ${t('autoReview.part')}` : ''}`
+  }${isReviewing ? `${t('common.comma')}${t('autoReview.part')}` : ''}`
 
   function closeModal() {
     setIsOpen(false)

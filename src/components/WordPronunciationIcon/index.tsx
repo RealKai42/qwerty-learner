@@ -26,6 +26,8 @@ const Icon = React.forwardRef<
     iconClassName?: string
     autoPlay?: boolean
     canUsePreloaded?: boolean
+    /** While the practice of the word stands still. */
+    isPaused?: boolean
     /** Whether to load the sound already. A long list waits until the user gets to the word. */
     canLoad?: boolean
     label?: string
@@ -44,6 +46,7 @@ const Icon = React.forwardRef<
       iconClassName,
       autoPlay = false,
       canUsePreloaded = false,
+      isPaused = false,
       canLoad = true,
       label,
       tooltip,
@@ -54,13 +57,14 @@ const Icon = React.forwardRef<
     ref,
   ) => {
     const { t } = useTranslation()
-    const { play, playAgain, stop, isPlaying, isLoaded, hasFailed, reload, isReady } = usePronunciationSound(
+    const { play, playUnlessPlaying, playAgain, stop, isPlaying, isLoaded, hasFailed, reload, isReady } = usePronunciationSound(
       canLoad ? getPronunciationText(word, lang) : '',
       // Beside other words, nothing would stop it.
       canUsePreloaded ? undefined : false,
       word.notation,
       canUsePreloaded,
       lang === 'en',
+      isPaused,
     )
 
     // On a slow computer, a click can come before the sound that the pointer has asked for. The service may also turn that
@@ -90,8 +94,8 @@ const Icon = React.forwardRef<
       isWaitingRef.current = false
       // `play` is recreated when this word's Howl exists. Calling it then
       // queues playback if the file is still downloading.
-      if (autoPlay || isWaiting) play()
-    }, [autoPlay, isReady, play])
+      if (autoPlay || isWaiting) playUnlessPlaying()
+    }, [autoPlay, isReady, playUnlessPlaying])
 
     useEffect(() => {
       if (isPlaying || hasFailed) isWaitingRef.current = false

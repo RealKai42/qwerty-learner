@@ -71,7 +71,7 @@ export default function DictionarySetRow({ set, practices, currentDictId, onOpen
             const progress = { done: practice.practicedChapterCount, total: dictionary.chapterCount }
             details.push(practice.isFinished ? t('gallery.finished') : t('gallery.progress', progress))
           }
-          const label = details.join(' · ')
+          const label = details.join(t('common.comma'))
           return (
             <button
               key={id}

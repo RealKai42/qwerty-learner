@@ -37,7 +37,7 @@ export default function DictionaryChapters({ stats }: { stats: Stats }) {
 
   return (
     <div className="mt-9">
-      <Figure title={t('analysis.chapters.title')} note={t(isPhone ? 'phone.chapterSquares' : 'analysis.chapters.note')}>
+      <Figure title={t('analysis.chapters.title')} info={t('analysis.chapters.note')}>
         <ul className="space-y-4">
           {dictIds.slice(0, isShowingAll ? undefined : SHOWN_COUNT).map((dictId) => {
             const dictionary = idDictionaryMap[dictId]

@@ -88,7 +88,7 @@ export default function SentencePage() {
             session={result.session}
             title={[getDictionaryName(dictionary), group !== undefined && t('sentence.group', { number: group + 1 })]
               .filter(Boolean)
-              .join(' · ')}
+              .join(t('common.comma'))}
             dictionaryName={getDictionaryName(dictionary)}
             dueTomorrow={result.dueTomorrow}
             hasMore={page.next.hasMore}

@@ -104,7 +104,7 @@ function List({ data }: { data: ArticleListData }) {
               {name}
             </span>
             <span className="block truncate text-[13px] leading-5 text-muted-foreground">
-              {text ? `${t('common.wordCount', { total: text.wordCount.toLocaleString() })}，${getPlace(item)}` : detail}
+              {text ? `${t('common.wordCount', { total: text.wordCount.toLocaleString() })}${t('common.comma')}${getPlace(item)}` : detail}
             </span>
           </span>
           {library && (
@@ -113,7 +113,7 @@ function List({ data }: { data: ArticleListData }) {
             >
               {isPlaceShown
                 ? `${isDone(item) ? '✓ ' : ''}${getPlace(item)}`
-                : `${t(`article.levels.${library.level}`)} · ${t('common.wordCount', { total: library.wordCount.toLocaleString() })}`}
+                : `${t(`article.levels.${library.level}`)}${t('common.comma')}${t('common.wordCount', { total: library.wordCount.toLocaleString() })}`}
             </span>
           )}
         </button>

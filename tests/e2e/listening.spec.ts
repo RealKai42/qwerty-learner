@@ -29,10 +29,11 @@ async function openComputer(page: Page, storage: Record<string, unknown> = {}, w
 }
 
 test.describe('on a computer', () => {
-  test('one click reads the first word, and the meaning comes once it is spelled', async ({ page }) => {
+  test('the first word is read once the user begins, and the meaning comes once it is spelled', async ({ page }) => {
     await openComputer(page)
     await expect(meaning(page, 'cancel')).toBeVisible()
     await listenButton(page).click()
+    await page.keyboard.press('Enter')
     await expect.poll(() => played(page)).toEqual(['cancel'])
     await expect(listenButton(page)).toHaveAttribute('aria-pressed', 'true')
     await expect(dictationButton(page)).toHaveAttribute('aria-pressed', 'false')
@@ -61,6 +62,7 @@ test.describe('on a computer', () => {
   test('Space reads the word again, and is no mistake', async ({ page }) => {
     await openComputer(page)
     await listenButton(page).click()
+    await page.keyboard.press('Enter')
     await expect.poll(() => played(page)).toEqual(['cancel'])
     await page.waitForTimeout(700)
     await page.keyboard.type('can', { delay: 20 })
@@ -74,6 +76,7 @@ test.describe('on a computer', () => {
   test('a word that nobody begins with is read twice more', async ({ page }) => {
     await openComputer(page)
     await listenButton(page).click()
+    await page.keyboard.press('Enter')
     await expect.poll(() => played(page), { timeout: 20_000 }).toEqual(['cancel', 'cancel', 'cancel'])
     await page.waitForTimeout(7000)
     expect(await played(page)).toHaveLength(3)
@@ -82,6 +85,7 @@ test.describe('on a computer', () => {
   test('a mistake brings the meaning, and the third one the word', async ({ page }) => {
     await openComputer(page)
     await listenButton(page).click()
+    await page.keyboard.press('Enter')
     await expect.poll(() => played(page)).toHaveLength(1)
     await page.waitForTimeout(700)
     await typeMistake(page, 'x')
@@ -105,6 +109,7 @@ test.describe('on a computer', () => {
   test('the key that starts it is not a letter of the word, and the choice stays after a refresh', async ({ page }) => {
     await openComputer(page)
     await listenButton(page).click()
+    await page.keyboard.press('Enter')
     await expect.poll(() => played(page)).toHaveLength(1)
     await page.reload()
     await expect(page.getByText('按任意键，开始听写')).toBeVisible()
@@ -152,6 +157,7 @@ test.describe('on a computer', () => {
     })
     await openComputer(page)
     await listenButton(page).click()
+    await page.keyboard.press('Enter')
     await expect.poll(() => played(page)).toEqual(['cancel'])
     await listenButton(page).click()
     await expect(page.getByRole('button', { name: '播放发音' })).toBeHidden()
@@ -161,6 +167,7 @@ test.describe('on a computer', () => {
     await page.route('https://dict.youdao.com/**', (route) => route.fulfill({ status: 500 }))
     await openComputer(page)
     await listenButton(page).click()
+    await page.keyboard.press('Enter')
     for (const word of WORDS.slice(0, 2)) {
       await expect.poll(() => readWord(page)).toBe(hidden(word))
       await expect(meaning(page, word)).toBeVisible()
@@ -178,6 +185,7 @@ test.describe('on a computer', () => {
     // WebKit waits for the sound before it calls the page loaded.
     await openComputer(page, {}, 'domcontentloaded')
     await listenButton(page).click()
+    await page.keyboard.press('Enter')
     await expect.poll(() => readWord(page)).toBe(hidden('cancel'))
     await page.waitForTimeout(2000)
     await expect(meaning(page, 'cancel')).toBeHidden()
@@ -200,6 +208,7 @@ test.describe('on a computer', () => {
       const recordCount = (table: string) => async () => (await readTable(page, table)).length
       await openComputer(page)
       await listenButton(page).click()
+      await page.keyboard.press('Enter')
       await expect.poll(() => played(page)).toHaveLength(1)
       await page.keyboard.type('cancel', { delay: 20 })
       await expect.poll(recordCount('wordRecords'), { intervals: [50] }).toBe(1)
@@ -228,6 +237,7 @@ test.describe('on a computer', () => {
   test('the missed words are listened to again, and a dictation from the results is for one time only', async ({ page }) => {
     await openComputer(page)
     await listenButton(page).click()
+    await page.keyboard.press('Enter')
     await expect.poll(() => played(page)).toHaveLength(1)
     await typeMistake(page, 'x')
     for (const word of WORDS) {
@@ -282,10 +292,11 @@ test.describe('on a phone', () => {
   const phoneListen = (page: Page) => page.getByRole('button', { name: '听写', exact: true })
   const phoneDictation = (page: Page) => page.getByRole('button', { name: '默写', exact: true })
 
-  test('one tap reads the first word, and each word stays a moment with its meaning', async ({ page }) => {
+  test('the first touch reads the first word, and each word stays a moment with its meaning', async ({ page }) => {
     await openWords(page, WORDS)
     await expect.poll(() => readPhoneWord(page)).toBe('cancel')
     await phoneListen(page).tap()
+    await touchKey(page, 'x')
     await expect.poll(() => played(page)).toEqual(['cancel'])
     await expect.poll(() => readPhoneWord(page)).toBe(hidden('cancel'))
     await expect(meaning(page, 'cancel')).toBeHidden()

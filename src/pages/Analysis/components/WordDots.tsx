@@ -2,7 +2,7 @@ import { useElementWidth } from '../hooks/useElementWidth'
 import type { Stage } from '../stats/collect'
 import { getStage } from '../stats/collect'
 import type { Tip } from './HoverTips'
-import { isUnsureTouch, useHideOnTouch, useShowTip } from './HoverTips'
+import { hasMoved, isUnsureTouch, useHideOnTouch, useShowTip } from './HoverTips'
 import { isOpenDarkModeAtom } from '@/store'
 import { useAtomValue } from 'jotai'
 import type { PointerEvent } from 'react'
@@ -38,10 +38,13 @@ export default function WordDots<T extends { step: number } | { stage: Stage }>(
   const canvasRef = useRef<HTMLCanvasElement>(null)
   const width = useElementWidth(boxRef)
   const [hovered, setHovered] = useState<number>()
-  useHideOnTouch(
-    hovered !== undefined,
-    useCallback(() => setHovered(undefined), []),
-  )
+  /** Where the dots were when one of them was hovered. */
+  const startRef = useRef<DOMRect>()
+  const hide = useCallback(() => setHovered(undefined), [])
+  const onScroll = useCallback(() => {
+    if (!boxRef.current || !startRef.current || hasMoved(boxRef.current, startRef.current)) hide()
+  }, [hide])
+  useHideOnTouch(hovered !== undefined, hide, onScroll)
   const { columns, size, height } = useMemo(() => getLayout(words.length, width || 1), [words.length, width])
 
   useLayoutEffect(() => {
@@ -77,6 +80,7 @@ export default function WordDots<T extends { step: number } | { stage: Stage }>(
     const column = Math.min(Math.floor((event.clientX - box.left) / size), columns - 1)
     const index = Math.floor((event.clientY - box.top) / size) * columns + column
     const word = words[index]
+    startRef.current = box
     setHovered(word && index)
     // Without a word, the event goes on and hides the tip.
     if (word) showTip(event, getTip(word))
