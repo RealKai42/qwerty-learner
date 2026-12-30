@@ -92,6 +92,33 @@ test('a word whose sound could not be loaded ahead loads it again', async ({ pag
   expect(count(requests, 'explosive')).toBe(2)
 })
 
+test('a word whose sound could not be loaded is heard when the user asks for it again', async ({ page }) => {
+  const isBroken = { current: true }
+  const requests = await recordRequests(page, () => isBroken.current)
+  await page.addInitScript(() => {
+    const sounds: HTMLAudioElement[] = []
+    Object.assign(window, { __sounds: sounds })
+    const { play } = HTMLAudioElement.prototype
+    HTMLAudioElement.prototype.play = function (this: HTMLAudioElement) {
+      if (this.src.includes('audio=cancel')) sounds.push(this)
+      return play.call(this)
+    }
+  })
+  await start(page)
+  const speaker = page.getByRole('button', { name: '播放发音' }).first()
+  await expect.poll(() => count(requests, 'cancel')).toBeGreaterThan(0)
+  await page.waitForTimeout(800)
+  isBroken.current = false
+  await speaker.click()
+  const isHeard = () =>
+    page.evaluate(() => {
+      const { __sounds = [] } = window as Window & { __sounds?: HTMLAudioElement[] }
+      // The player of the failed download never has data. An error says nothing: without an audio device, Firefox reports one for every sound.
+      return __sounds.some(({ paused, readyState }) => !paused && readyState >= HTMLMediaElement.HAVE_CURRENT_DATA)
+    })
+  await expect.poll(isHeard).toBe(true)
+})
+
 test('nothing is loaded ahead while pronunciation is off', async ({ page }) => {
   const requests = await recordRequests(page)
   await page.addInitScript(() => {

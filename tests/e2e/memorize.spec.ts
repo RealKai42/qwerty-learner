@@ -1111,6 +1111,28 @@ test.describe('the learned words', () => {
     await expect(button(page, /^开始/)).toBeVisible()
   })
 
+  test('what is typed into the search stays when the meanings arrive in the middle of it', async ({ page }) => {
+    // They come after the letters are in the field, and before the page hears of them. In WebKit, that happens by itself now and then.
+    await page.addInitScript(() => {
+      const { json } = Response.prototype
+      let arrive: (() => void) | undefined
+      Response.prototype.json = async function () {
+        const data = await json.call(this)
+        if (location.pathname.endsWith('/learned-words')) await new Promise<void>((resolve) => (arrive = resolve))
+        return data
+      }
+      window.addEventListener('input', () => arrive?.(), true)
+      Object.assign(window, { __isWaiting: () => !!arrive })
+    })
+    await openWith(page, { cards: learned() }, {}, '/learned-words')
+    await expect(list(page)).toHaveCount(4)
+    await page.waitForFunction(() => (window as unknown as { __isWaiting: () => boolean }).__isWaiting())
+    await search(page).fill('Expl')
+    await expect(list(page)).toHaveCount(1)
+    await expect(list(page)).toContainText('爆')
+    await expect(search(page)).toHaveValue('Expl')
+  })
+
   test('without a connection to the dictionary, the words and the days are there', async ({ page }) => {
     await openWith(page, { cards: learned() })
     await expect(link(page)).toBeVisible()

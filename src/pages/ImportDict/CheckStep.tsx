@@ -11,6 +11,7 @@ import { CELL_FIELD, CHIP, FIELD, ROW_ICON_BUTTON } from '@/components/ui/styles
 import { useVisibleRows } from '@/hooks/useVisibleRows'
 import type { NewWord } from '@/utils/db/custom-dicts'
 import { createCustomDict, toNameKey } from '@/utils/db/custom-dicts'
+import { nextTask } from '@/utils/nextTask'
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconRestore from '~icons/tabler/arrow-back-up'
@@ -31,12 +32,6 @@ type Note = CheckRow['issue'] | 'duplicate'
 const ROW_HEIGHT = 44
 /** These cannot be typed in the practice. */
 const isBlocking = (note: Note) => note === 'noWord' || note === 'chinese' || note === 'duplicate'
-
-/**
- * An answer of the site can come between a letter in a field and its input event. Rows that are drawn right then put the old text
- * back, and React never hears of the letter. In a task of its own, the answer waits until the event is over.
- */
-const nextTask = () => new Promise<void>((resolve) => window.setTimeout(resolve))
 
 export default function CheckStep({ list, suggestedName, onBack, onSaved }: CheckStepProps) {
   const { t } = useTranslation()

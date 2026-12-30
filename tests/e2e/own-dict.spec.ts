@@ -198,6 +198,46 @@ test('a new word gets its meaning from the site, and one that is there is refuse
   await expect(meaning(page, 'stent')).toHaveValue('支架')
 })
 
+test('the next word can be typed while the site is asked about the one before', async ({ page }) => {
+  let answer: () => void = () => undefined
+  const isAnswered = new Promise<void>((resolve) => (answer = resolve))
+  await page.route('**/word-library/**', async (route) => {
+    await isAnswered
+    await route.continue()
+  })
+  await edit(page)
+  const name = page.getByRole('textbox', { name: '新单词' })
+  await name.fill('hospital')
+  await name.press('Enter')
+  await page.keyboard.type('patient')
+  answer()
+  await expect(meaning(page, 'hospital')).toHaveValue(/医院/)
+  await expect(name).toHaveValue('patient')
+  await name.press('Enter')
+  await expect(meaning(page, 'patient')).toHaveValue(/病人/)
+  await expect(name).toHaveValue('')
+})
+
+test('a new word that could not be saved is still there to try again', async ({ page }) => {
+  await edit(page)
+  await page.evaluate(() => {
+    const { add } = IDBObjectStore.prototype
+    IDBObjectStore.prototype.add = function () {
+      IDBObjectStore.prototype.add = add
+      throw new DOMException('', 'QuotaExceededError')
+    }
+  })
+  const name = page.getByRole('textbox', { name: '新单词' })
+  await name.fill('stent')
+  await page.getByRole('textbox', { name: /释义，不填/ }).fill('支架')
+  await name.press('Enter')
+  await expect(page.getByText('没能保存，请再试一次。')).toBeVisible()
+  await expect(name).toHaveValue('stent')
+  await expect(page.getByRole('textbox', { name: /释义，不填/ })).toHaveValue('支架')
+  await name.press('Enter')
+  await expect(meaning(page, 'stent')).toHaveValue('支架')
+})
+
 test('the words are searched by their spelling and their meaning', async ({ page }) => {
   await edit(page)
   const search = page.getByRole('searchbox')

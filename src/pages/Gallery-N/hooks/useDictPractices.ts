@@ -5,6 +5,7 @@ import { idDictionaryMap } from '@/resources/dictionary'
 import type { DictPlace } from '@/store/dictPlaceAtom'
 import { currentPlaceAtom, savedPlaceAtom, savedPlaceIdsAtom } from '@/store/dictPlaceAtom'
 import { db } from '@/utils/db'
+import { nextTask } from '@/utils/nextTask'
 import { useAtomValue } from 'jotai'
 import { useEffect, useMemo, useState } from 'react'
 
@@ -30,7 +31,9 @@ export function useDictPractices(): Map<string, DictPractice> | undefined {
     readRecords()
       // Without its records, the gallery still shows every dictionary.
       .catch(() => ({ recordedPlaces: new Map<string, RecordedPlace>(), chapterCounts: new Map<string, number>() }))
-      .then((result) => {
+      .then(async (result) => {
+        // The search is on show before, and takes letters.
+        await nextTask()
         if (!isStale) setRecords(result)
       })
     return () => {

@@ -1,3 +1,9 @@
+/* The room at its end says that there can be more. */
+.line {
+  padding-right: 2rem;
+  box-shadow: inset 0 -2px var(--faint-foreground);
+}
+
 /* The word is cleared 300 milliseconds after the mistake. The shake is over by then, and has moved the word by the next frames. */
 @media (prefers-reduced-motion: no-preference) {
   .wrong {

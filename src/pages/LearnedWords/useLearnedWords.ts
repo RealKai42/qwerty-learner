@@ -3,6 +3,7 @@ import type { Word } from '@/typings'
 import { useAreKnownWordsReady } from '@/utils/db/known-words'
 import { readLearned } from '@/utils/memorize'
 import type { LearnedWord } from '@/utils/memorize/learned'
+import { nextTask } from '@/utils/nextTask'
 import { toDay } from '@/utils/review/schedule'
 import { useCallback, useEffect, useMemo, useState } from 'react'
 
@@ -24,7 +25,9 @@ export function useLearnedWords() {
 
   const load = useCallback(async () => {
     try {
-      setLoaded(await readLearned())
+      const learned = await readLearned()
+      await nextTask()
+      setLoaded(learned)
     } catch (error) {
       console.error('Failed to read the learned words:', error)
       setLoaded(null)
@@ -61,6 +64,7 @@ export function useLearnedWords() {
     byDict.forEach(async (group, dict) => {
       try {
         const found = new Map((await loadPracticeWords(group)).map((word) => [word.name, word]))
+        await nextTask()
         if (!isStale)
           setDetails((old) => new Map([...Array.from(old), ...group.map(({ word }) => [word, found.get(word) ?? null] as const)]))
       } catch (error) {

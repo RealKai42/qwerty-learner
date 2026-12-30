@@ -936,6 +936,9 @@
     "randomHide": "随机隐藏",
     "toggle": "默写模式",
     "mode": "隐藏方式",
+    "letterCount": "显示字母个数",
+    "letterCountTip": "关掉后只留一条横线",
+    "letterCountTipInPart": "选「全部隐藏」时才能关掉",
     "autoPlay": "默写时自动朗读",
     "autoPlayTip": "关掉后，按 {{key}} 才朗读",
     "autoPlayTipWithoutHotkey": "关掉后，点喇叭才朗读"

@@ -27,6 +27,8 @@ export default function AddWord({ dictId, wordCount, isTaken }: AddWordProps) {
   const [trans, setTrans] = useState('')
   const [isAdding, setIsAdding] = useState(false)
   const nameRef = useRef<HTMLInputElement>(null)
+  const fieldsRef = useRef({ name, trans })
+  fieldsRef.current = { name, trans }
 
   const issue = name.trim() ? findBlockingIssue(name, isTaken(name)) : undefined
   const isFull = wordCount >= MAX_WORDS
@@ -36,6 +38,10 @@ export default function AddWord({ dictId, wordCount, isTaken }: AddWordProps) {
     event.preventDefault()
     if (!canAdd) return
     setIsAdding(true)
+    // At once, because the user can go on with the next word while this one is looked up.
+    setName('')
+    setTrans('')
+    nameRef.current?.focus()
     try {
       const clean = normalizeName(name)
       const found = await Promise.race([lookUpWord(clean).catch(() => undefined), wait(LOOK_UP_TIMEOUT)])
@@ -46,11 +52,12 @@ export default function AddWord({ dictId, wordCount, isTaken }: AddWordProps) {
         usphone: found && !found.from ? found.word.usphone : '',
         ukphone: found && !found.from ? found.word.ukphone : '',
       })
-      setName('')
-      setTrans('')
-      nameRef.current?.focus()
     } catch {
       showNotice(t('ownDict.saveFailed'))
+      const now = fieldsRef.current
+      if (now.name || now.trans) return
+      setName(name)
+      setTrans(trans)
     } finally {
       setIsAdding(false)
     }
