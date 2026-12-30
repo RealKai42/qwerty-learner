@@ -554,7 +554,6 @@ export default function WordComponent({
   )
 
   const lastKeyTimeRef = useRef(0)
-  const lastKeyDownRef = useRef(0)
   /** Set from a mistake to the first break. The keys until then were meant for the letters after the mistake. */
   const isRunningOnRef = useRef(false)
   useLayoutEffect(() => {
@@ -571,7 +570,6 @@ export default function WordComponent({
       const now = Date.now()
       if (now - lastKeyTimeRef.current > MAX_RUN_ON_GAP) isRunningOnRef.current = false
       lastKeyTimeRef.current = now
-      lastKeyDownRef.current = action.event.timeStamp
       if (isReviewing && wordIndex === 0 && wordState.inputWord.length === 0 && isReviewJustStarted() && !isNextLetter(action.value)) {
         action.event.preventDefault()
         return
@@ -917,7 +915,7 @@ export default function WordComponent({
   useLayoutEffect(() => {
     if (!wordState.isFinished) return
 
-    noteWordEnd(word, lastKeyDownRef.current)
+    noteWordEnd(word)
     dispatch({ type: TypingStateActionType.SET_IS_SAVING_RECORD, payload: true })
     const pending = pendingRecordRef.current
     if (!pending.saved) {

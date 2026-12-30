@@ -255,8 +255,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [settle, attempts, dispatch])
 
-  const finishWord = (attempt: WordAttempt, now: number) => {
-    noteWordEnd(attempt.word, now)
+  const finishWord = (attempt: WordAttempt) => {
+    noteWordEnd(attempt.word)
     const isLoop = loopCountRef.current < loopTimes - 1
     const place = placeRef.current
     const isLast = place >= words.length - 1
@@ -359,7 +359,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
       if (wrong) clearWrong()
       const letter = typing.text[result.from]
       if (typing.isDone || typing.at > result.from) later.add(() => noteLetter(letter))
-      if (result.isDone) finishWord(attempt, now)
+      if (result.isDone) finishWord(attempt)
       else draw()
       return
     }

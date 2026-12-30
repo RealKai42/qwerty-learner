@@ -7,14 +7,14 @@ const MAX_COUNT = 3
 
 let end: { word: Word; time: number; count: number } | undefined
 
-/** `time` is when the last key went down, as in the time stamp of its event. A page that is busy handles the keys later than that. */
-export const noteWordEnd = (word: Word, time: number) => {
-  end = { word, time, count: 0 }
+export const noteWordEnd = (word: Word) => {
+  end = { word, time: performance.now(), count: 0 }
 }
 
 /**
  * Without the number of letters, a user can type on after the end of a word, such as the s of `cats` for `cat`. The next word
  * has not been read by then. A word that is typed several times in a row is known.
+ * `time` is the time stamp of the key: a page that is busy handles it later than it went down.
  */
 export const canBeExtraLetter = (word: Word, time: number) =>
   end !== undefined && end.word !== word && end.count < MAX_COUNT && time - end.time < MAX_TIME

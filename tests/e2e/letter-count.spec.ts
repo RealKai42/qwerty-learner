@@ -32,16 +32,20 @@ async function touchKeysFast(page: Page, letters: string) {
   await Promise.all(places.map(({ x, y }) => page.touchscreen.tap(x, y)))
 }
 
-/** The page is busy after the first of these keys, and handles the others late. Their time stamps still say when they went down. */
+/**
+ * The page is busy around the first of these keys, and handles all of them late. Their time stamps still say when they went down,
+ * and the ones after the first are a slow finger's.
+ */
 async function typeWhileBusy(page: Page, letters: string) {
   await page.evaluate(async (letters) => {
     const start = performance.now()
+    while (performance.now() < start + 700);
     for (const [index, key] of Array.from(letters).entries()) {
       const event = new KeyboardEvent('keydown', { key, code: `Key${key.toUpperCase()}`, bubbles: true, cancelable: true })
-      Object.defineProperty(event, 'timeStamp', { value: start + index * 120 })
+      Object.defineProperty(event, 'timeStamp', { value: start + index * 350 })
       document.body.dispatchEvent(event)
       await new Promise((resolve) => setTimeout(resolve, 50))
-      while (index === 0 && performance.now() < start + 800);
+      while (index === 0 && performance.now() < start + 1500);
     }
   }, letters)
 }
