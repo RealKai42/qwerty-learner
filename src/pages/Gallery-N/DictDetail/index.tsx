@@ -137,7 +137,7 @@ export default function DictDetail({ dictionary: dict, onOpen }: DictDetailProps
   )
   const summary = [getOwnDescription(dict), t('gallery.words', { words: dict.length, chapters: dict.chapterCount })]
     .filter(Boolean)
-    .join(' · ')
+    .join(t('common.comma'))
   const mistakes = <MistakeList dictionary={dict} words={errorWordData} isLoading={isLoading} error={error} onDelete={onDelete} />
 
   if (isPhone)

@@ -107,6 +107,69 @@ test('a click on the demo counts, also when the demo types in the middle of it',
   await expect(page.getByText('轮到你了')).toBeVisible()
 })
 
+const listening = (page: Page) => page.getByRole('group', { name: /^听写的小练习/ })
+/** The letters that are there, the wrong one too. */
+const readSpelled = async (page: Page) => (await listening(page).locator('p.font-mono').innerText()).replace(/[\s_]/g, '')
+
+test('the word that is heard can be spelled at once', async ({ page }) => {
+  await page.goto('/about/')
+  await listening(page).scrollIntoViewIfNeeded()
+  await listening(page).getByRole('button', { name: '听一听' }).click()
+  // The letters of the demo are gone.
+  await expect.poll(() => readSpelled(page)).toBe('')
+  // The demo would type, and make its mistake, in this time.
+  await page.waitForTimeout(2500)
+  expect(await readSpelled(page)).toBe('')
+  await page.keyboard.type('sword')
+  await expect.poll(() => readSpelled(page)).toBe('sword')
+  await expect(listening(page)).toContainText('w 不发音')
+})
+
+test('the mistake of the demo does not hold up the keys of the visitor', async ({ page }) => {
+  await page.goto('/about/')
+  await listening(page).scrollIntoViewIfNeeded()
+  await expect.poll(() => readSpelled(page), { intervals: [50] }).toBe('so')
+  await page.keyboard.type('sword')
+  await expect.poll(() => readSpelled(page)).toBe('sword')
+})
+
+test('the word that the demo has finished can be typed again', async ({ page }) => {
+  await page.goto('/about/')
+  await listening(page).scrollIntoViewIfNeeded()
+  await expect.poll(() => readSpelled(page), { timeout: 10_000 }).toBe('sword')
+  await page.keyboard.type('swo')
+  await expect.poll(() => readSpelled(page)).toBe('swo')
+})
+
+test('the cards and the puzzle go on with the keys alone', async ({ page }) => {
+  await page.goto('/about/')
+  const cards = page.getByRole('group', { name: /^记单词的小练习/ })
+  await cards.scrollIntoViewIfNeeded()
+  for (const answer of ['想起来了', '没想起来']) {
+    await cards.getByRole('button', { name: answer }).focus()
+    await page.keyboard.press('Enter')
+    await expect(cards.getByRole('button', { name: '看答案' })).toBeFocused()
+    await page.keyboard.press('Enter')
+    await expect(cards.getByRole('button', { name: '想起来了' })).toBeFocused()
+  }
+
+  const daily = page.getByRole('group', { name: /^每日五词的小练习/ })
+  await daily.scrollIntoViewIfNeeded()
+  const options = daily.getByRole('button')
+  // One after the other, until the word is found. The focus stays on each of them, and on into the next puzzle.
+  const names = await options.allInnerTexts()
+  for (let index = 0; index < names.length; index++) {
+    await options.nth(index).focus()
+    await page.keyboard.press('Enter')
+    await expect(options.nth(index)).toBeFocused()
+    if (await daily.getByText('猜中了').isVisible()) break
+    await expect(options.nth(index)).toHaveAttribute('aria-disabled', 'true')
+  }
+  await expect(daily.getByText('猜中了')).toBeVisible()
+  await expect.poll(() => options.allInnerTexts(), { timeout: 10_000 }).not.toEqual(names)
+  await expect(daily.locator(':focus')).toHaveCount(1)
+})
+
 test('nothing moves for people who ask for less motion', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/about/')
@@ -190,11 +253,11 @@ test('the introduction has all dictionaries of the site, in its numbers too', as
   // The page itself is built in another repository, and does not know about a new dictionary.
   const lengths = listDictionaries().map(({ length }) => length)
   const total = Math.floor((lengths.length - 1) / 10) * 10
-  const entries = Math.floor(lengths.reduce((sum, length) => sum + length) / 10000)
+  const entries = Math.round(lengths.reduce((sum, length) => sum + length) / 10000)
   await page.goto('/about/')
   const section = page.locator('#dictionaries')
   await expect(section.getByRole('heading', { level: 2 })).toHaveText(new RegExp(`^${total}\\s多本词典，总有你要的$`))
-  await expect(section).toContainText(new RegExp(`加起来\\s*${entries}\\s*万个词条`))
+  await expect(section).toContainText(new RegExp(`加起来约\\s*${entries}\\s*万个词条`))
   await expect
     .poll(async () => (await section.locator('ul.shelves b').allInnerTexts()).reduce((sum, text) => sum + Number.parseInt(text), 0))
     .toBe(lengths.length)

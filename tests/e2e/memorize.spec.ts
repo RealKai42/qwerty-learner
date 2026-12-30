@@ -111,7 +111,7 @@ test('new words: the meaning comes after the thought, and a forgotten word is ty
   await answer(page, 'analyse', true)
 
   await expect(page.getByRole('heading', { name: '今天的 5 个词记完了' })).toBeVisible()
-  await expect(page.getByText('4 个一次就想起来 · 新词 5 个')).toBeVisible()
+  await expect(page.getByText('4 个一次就想起来，新词 5 个')).toBeVisible()
   await expect(page.getByRole('listitem').filter({ hasText: 'cancel' })).toContainText('取消')
   await expect(page.getByText('明天有 1 个词要复习。')).toBeVisible()
   expect(await answers(page)).toEqual([
@@ -145,7 +145,7 @@ test('after a break, only the rest is left, and the forgotten word comes first',
   // Closed before the word is typed.
   await page.reload()
   await expect(page.getByRole('heading', { name: '今天 9 个词' })).toBeVisible()
-  await expect(page.getByText('复习 1 个 · 新词 8 个')).toBeVisible()
+  await expect(page.getByText('复习 1 个，新词 8 个')).toBeVisible()
   await begin(page)
   await answer(page, 'explosive', true)
   await answer(page, 'numerous', true)
@@ -171,7 +171,7 @@ test('an answer by mistake is taken back', async ({ page }) => {
   await expect(page.getByText('新词 9 个')).toBeVisible()
   await page.clock.setFixedTime(Date.now() + 3 * DAY * 1000)
   await page.reload()
-  await expect(page.getByText('复习 1 个 · 新词 10 个')).toBeVisible()
+  await expect(page.getByText('复习 1 个，新词 10 个')).toBeVisible()
 })
 
 test('a word that the user knows well goes away for good, and comes back with undo', async ({ page }) => {
@@ -196,7 +196,7 @@ test('a word that the user knows well goes away for good, and comes back with un
 test.describe('a familiar word is typed from its meaning', () => {
   test('without anything that tells it, and one slip is free', async ({ page }) => {
     await openWith(page, { cards: familiar('cancel') })
-    await expect(page.getByText('复习 1 个 · 新词 10 个')).toBeVisible()
+    await expect(page.getByText('复习 1 个，新词 10 个')).toBeVisible()
     await page.goto('/')
     await reviewButton(page, 1).click()
     await isAsked(page)
@@ -466,7 +466,7 @@ test.describe('a new word that the user knows makes room for another one', () =>
 
 test('another dictionary is chosen from the start page, and leads back to it', async ({ page }) => {
   await openWith(page)
-  await expect(page.getByText(/已学 0 \/ \d+ 个词，每天 10 个新词，后面会逐步减少，大约要 \d+ 个月/)).toBeVisible()
+  await expect(page.getByText(/已学 0 \/ \d+ 个词，每天 10 个新词，大约要 \d+ 个月/)).toBeVisible()
   await button(page, '换词典').click()
   await expect(page).toHaveURL(/\/gallery/)
   await page.keyboard.press('Escape')
@@ -690,7 +690,7 @@ test('the words that were typed from memory in a chapter today are part of the w
       wordRecord('govern', now() - 5),
     ],
   })
-  await expect(page.getByText('复习 1 个 · 新词 7 个')).toBeVisible()
+  await expect(page.getByText('复习 1 个，新词 7 个')).toBeVisible()
 })
 
 test('a review that goes on after midnight does not ask for new words', async ({ page }) => {
@@ -841,14 +841,14 @@ test('the words of the next day come on a page that stayed open', async ({ page 
   await expect(page.getByText('新词 9 个')).toBeVisible()
   await page.clock.setFixedTime(Date.now() + DAY * 1000)
   await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')))
-  await expect(page.getByText('复习 1 个 · 新词 10 个')).toBeVisible()
+  await expect(page.getByText('复习 1 个，新词 10 个')).toBeVisible()
 })
 
 test.describe('the answers are not lost', () => {
   test('when the page was closed before the database had them', async ({ page }) => {
     const left = cardRecord('cancel', daysAgo(1), { isRecalled: false })
     await openWith(page, {}, { unsavedCards: [left] })
-    await expect(page.getByText('复习 1 个 · 新词 10 个')).toBeVisible()
+    await expect(page.getByText('复习 1 个，新词 10 个')).toBeVisible()
     await expect.poll(() => cards(page)).toEqual([left])
     expect(await page.evaluate(() => localStorage.getItem('unsavedCards'))).toBeNull()
   })
@@ -872,7 +872,7 @@ test.describe('the answers are not lost', () => {
     expect(await cards(page)).toEqual([])
     await page.evaluate(() => sessionStorage.setItem('works', 'true'))
     await page.reload()
-    await expect(page.getByText('复习 1 个 · 新词 8 个')).toBeVisible()
+    await expect(page.getByText('复习 1 个，新词 8 个')).toBeVisible()
     await expect.poll(async () => (await cards(page)).length).toBe(2)
   })
 
@@ -958,7 +958,7 @@ test.describe('on a phone', () => {
     await expect.poll(() => readPhoneWord(page)).toBe('cancel')
     await openMenu(page)
     await page.getByRole('dialog').getByRole('button', { name: '记单词' }).click()
-    await expect(page.getByText('复习 1 个 · 新词 10 个')).toBeVisible()
+    await expect(page.getByText('复习 1 个，新词 10 个')).toBeVisible()
     await expectToFitPhone(page)
     await button(page, '开始').click()
     await expect(page.getByText('看着中文，把词打出来')).toBeVisible()
@@ -1115,6 +1115,28 @@ test.describe('the learned words', () => {
     await link(page).click()
     await expect(list(page)).toHaveCount(4)
     await expect(list(page).nth(2)).toContainText(/numerous.*明天/s)
+  })
+
+  test('a word that is opened before its dictionary is there gets its meaning when it arrives', async ({ page }) => {
+    await openWith(page, { cards: learned() })
+    await expect(link(page)).toBeVisible()
+    let arrive = () => undefined as void
+    const isThere = new Promise<void>((resolve) => (arrive = resolve))
+    await page.route(/dicts\/CET4/, async (route) => {
+      await isThere
+      await route.fallback()
+    })
+    await page.goto('/learned-words')
+    await button(page, 'numerous 的详情').click()
+    const dialog = page.getByRole('dialog', { name: 'numerous 的详情' })
+    await expect(dialog).toBeVisible()
+    await expect(dialog.getByText(/众多的/)).toHaveCount(0)
+    arrive()
+    await expect(dialog.getByText(/众多的/)).toBeVisible()
+    await expect(dialog.getByText(/^[美英] \[.+\]/)).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    await expect(list(page).nth(2)).toContainText('众多的')
   })
 
   test('known words are not in the list, and the last cards of the day lead to it', async ({ page }) => {

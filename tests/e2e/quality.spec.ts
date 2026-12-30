@@ -388,6 +388,18 @@ test('what comes up beside the word leaves the word and the progress in view', a
   await expect(undo).toBeVisible()
 })
 
+test('a pointer on the moving loudspeaker still belongs to its button', async ({ page }) => {
+  await start(page)
+  const button = page.getByRole('button', { name: '播放发音' }).first()
+  // Each picture replaces the last one, and takes away what the pointer has begun on it.
+  expect(
+    await button.evaluate((element) => {
+      const { left, top, width, height } = element.querySelector('svg')!.getBoundingClientRect()
+      return document.elementFromPoint(left + width / 2, top + height / 2) === element
+    }),
+  ).toBe(true)
+})
+
 test('Esc closes a window or a page at once while the tooltip of its button is on show', async ({ page }) => {
   await page.goto('/gallery')
   await page

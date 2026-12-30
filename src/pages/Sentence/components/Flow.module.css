@@ -32,7 +32,7 @@
   /* As wide as the sidebar on both sides, so that the sentences stay in the middle of the window. */
   width: min(100% - 128px, 960px);
   margin: 0 auto;
-  transition: transform 0.5s cubic-bezier(0.22, 0.8, 0.2, 1);
+  transition: transform 0.25s cubic-bezier(0.22, 0.8, 0.2, 1);
 }
 @media (min-width: 1024px) {
   .flow {
@@ -50,8 +50,8 @@
   opacity: 0.45;
   cursor: pointer;
   transition:
-    transform 0.5s cubic-bezier(0.22, 0.8, 0.2, 1),
-    opacity 0.4s;
+    transform 0.25s cubic-bezier(0.22, 0.8, 0.2, 1),
+    opacity 0.25s;
 }
 .line:hover {
   opacity: 0.75;
@@ -88,7 +88,7 @@
   line-height: 1;
   color: var(--brand);
   opacity: 0;
-  transition: opacity 0.3s;
+  transition: opacity 0.25s;
 }
 .now .part {
   opacity: 1;
@@ -104,7 +104,7 @@
 }
 .translation {
   margin-top: 4px;
-  font-size: clamp(16px, 1.5vw, 19px);
+  font-size: clamp(16px, 1.5vw, 18px);
   line-height: 1.6;
   color: var(--soft);
 }
@@ -127,7 +127,7 @@
 }
 .title {
   padding-bottom: 6px;
-  transition: opacity 0.4s;
+  transition: opacity 0.25s;
 }
 
 /* It keeps its place, so that nothing moves when it comes on show. */

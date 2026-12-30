@@ -39,7 +39,9 @@ export default function RecentDictionaries({ practices, currentDictId, onOpen }:
           const isCurrent = id === currentDictId
           const startsAgain = isAtEnd && isFinished
           const stop = place.progress ? t('gallery.inProgress', { word: place.progress.index + 1 }) : ''
-          const status = startsAgain ? t('gallery.finished') : [getChapterName(dictionary, place.chapter), stop].filter(Boolean).join(' · ')
+          const status = startsAgain
+            ? t('gallery.finished')
+            : [getChapterName(dictionary, place.chapter), stop].filter(Boolean).join(t('common.comma'))
 
           const onContinue = () => {
             if (next) openChapter(next.dictionary.id, getStartOfNextVolume(practices.get(next.dictionary.id)))

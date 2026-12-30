@@ -74,7 +74,7 @@ function ArticleRow({ article, today }: { article: ArticleStats; today: number }
         <span className="min-w-0">
           <span className="block truncate text-[15px] font-medium text-foreground">{title ?? t('analysis.articles.deleted')}</span>
           <span className="block truncate text-[13px] text-muted-foreground">
-            {subtitle && !isPhone && `${subtitle} · `}
+            {subtitle && !isPhone && `${subtitle}${t('common.comma')}`}
             {formatDay(toDay(new Date(last.lastTime * 1000)), today)}
           </span>
         </span>
@@ -105,10 +105,7 @@ export default function ArticlesSection({ texts, today }: { texts: TextStats; to
     return full.length > 1 ? Math.round(getTextSpeed(full[full.length - 1])) - Math.round(getTextSpeed(full[0])) : []
   })
   const fasterCount = gains.filter((gain) => gain >= MIN_GAIN).length
-  const note =
-    gains.length > 0 && fasterCount > 0
-      ? t('analysis.articles.again', { total: gains.length, faster: fasterCount })
-      : t('analysis.articles.note')
+  const note = gains.length > 0 && fasterCount > 0 ? t('analysis.articles.again', { total: gains.length, faster: fasterCount }) : undefined
 
   return (
     <Section
@@ -119,7 +116,8 @@ export default function ArticlesSection({ texts, today }: { texts: TextStats; to
           ? t('analysis.articles.title', { total: finished.length })
           : t('analysis.articles.started', { total: articles.length })
       }
-      note={`${note}${t('analysis.articles.openRow')}`}
+      note={note}
+      info={t('analysis.articles.rowsNote')}
     >
       <Totals
         totals={[
@@ -138,10 +136,9 @@ export default function ArticlesSection({ texts, today }: { texts: TextStats; to
           {t('analysis.articles.showAll', { total: articles.length })}
         </Button>
       )}
-      <p className="mt-2 text-sm text-muted-foreground">{t('analysis.articles.rowsNote')}</p>
       {articleMistakes.length > 0 && (
         <div className="mt-9">
-          <Figure title={t('analysis.articles.mistakes')} note={t('analysis.texts.mistakesNote')}>
+          <Figure title={t('analysis.articles.mistakes')}>
             <Chips words={articleMistakes.slice(0, MAX_WORDS)} />
           </Figure>
         </div>

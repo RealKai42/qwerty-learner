@@ -45,12 +45,11 @@ export default function SentencesSection({ texts }: { texts: TextStats }) {
       id="stats-sentences"
       share="sentences"
       title={t('analysis.sentences.title', { total: formatNumber(sentences.length) })}
-      note={`${remembered > 0 ? t('analysis.sentences.remembered', { total: formatNumber(remembered) }) : ''}${t(
-        'analysis.sentences.note',
-      )}`}
+      note={remembered > 0 ? t('analysis.sentences.remembered', { total: formatNumber(remembered) }) : undefined}
+      info={t('analysis.sentences.stages')}
       actions={
         dueCount > 0 && (
-          <Button type="button" onClick={() => navigate('/sentences', { state })}>
+          <Button type="button" className="phone:-ml-1.5" onClick={() => navigate('/sentences', { state })}>
             {t('analysis.sentences.review', { total: dueCount })}
           </Button>
         )
@@ -73,7 +72,6 @@ export default function SentencesSection({ texts }: { texts: TextStats }) {
           </button>
         ))}
       </div>
-      <p className="mt-1 text-sm text-muted-foreground">{t('analysis.sentences.stages')}</p>
 
       <Totals
         totals={[
@@ -92,7 +90,7 @@ export default function SentencesSection({ texts }: { texts: TextStats }) {
                   ? t('analysis.sentences.modes.fromMemory', { share: formatPercent(fromMemory.clean / fromMemory.total) })
                   : t('analysis.sentences.modes.title')
               }
-              note={t('analysis.sentences.modes.note')}
+              info={t('analysis.sentences.modes.note')}
             >
               <Bars
                 bars={shownModes.map((mode) => ({
@@ -109,7 +107,7 @@ export default function SentencesSection({ texts }: { texts: TextStats }) {
             </Figure>
           )}
           {sentenceMistakes.length > 0 && (
-            <Figure title={t('analysis.sentences.mistakes')} note={t('analysis.texts.mistakesNote')}>
+            <Figure title={t('analysis.sentences.mistakes')}>
               <Chips words={sentenceMistakes.slice(0, MAX_WORDS)} />
             </Figure>
           )}

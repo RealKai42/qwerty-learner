@@ -41,11 +41,11 @@ export default function ChapterNumbers({ actions, tip, toast }: ChapterNumbersPr
             {isTyping ? (
               <>
                 {/* The first to give way to the buttons on a narrow phone. */}
-                <span className="[@media(max-width:399px)]:hidden [@media(max-width:429px)]:[&:lang(en)]:hidden">
+                <span className="mr-3 [@media(max-width:399px)]:hidden [@media(max-width:429px)]:[&:lang(en)]:hidden">
                   <span className="sr-only">{t('speed.time')} </span>
-                  {`${formatDuration(time)} · `}
+                  {formatDuration(time)}
                 </span>
-                <span className="[@media(max-width:340px)]:hidden">{`${wpm} WPM · `}</span>
+                <span className="mr-3 [@media(max-width:340px)]:hidden">{`${wpm} WPM`}</span>
                 <span className="sr-only">{t('result.accuracy')} </span>
                 {`${getAccuracy(chapterData)}%`}
               </>

@@ -63,7 +63,7 @@ export default function Results({ bank, round, results, onMore, hasNewDay }: Res
     <>
       <div className="-mx-column flex min-h-0 flex-1 flex-col overflow-y-auto px-column not-phone:mx-0 not-phone:px-0">
         <div className="mx-auto my-auto w-full max-w-[640px] py-4 phone:mt-0">
-          <h2 className="text-3xl font-semibold text-foreground phone:text-[28px]">{t('dailyWords.result.title', { count })}</h2>
+          <h2 className="text-[28px] leading-9 font-semibold text-foreground">{t('dailyWords.result.title', { count })}</h2>
           <p className="mt-2 text-[15px] text-muted-foreground">
             {t(count > 0 ? 'dailyWords.result.detail' : 'dailyWords.result.detailNone', { tier, hints })}
             {suggestion &&
