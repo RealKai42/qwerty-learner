@@ -131,6 +131,11 @@ test('nothing is wider than the window', async ({ page }) => {
   }
 })
 
+test('every README leads to it', () => {
+  for (const file of ['README.md', 'docs/README_EN.md', 'docs/README_JP.md'])
+    expect(readFileSync(file, 'utf8'), file).toContain('https://qwerty.kaiyi.cool/changelog/')
+})
+
 test('the menu, the dictionaries and the donation lead to it', async ({ page }) => {
   await page.goto('/')
   await expect.poll(() => readWord(page)).toBe('cancel')
