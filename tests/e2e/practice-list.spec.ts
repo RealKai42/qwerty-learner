@@ -339,7 +339,7 @@ test('a dictation keeps the words to come covered, and a look at one counts as a
     await page.keyboard.type(word, { delay: 40 })
     await page.waitForTimeout(300)
   }
-  await page.waitForTimeout(1000)
+  await expect.poll(() => readWord(page)).toBe('______')
   await page.keyboard.press('Enter')
   await type('cancel')
   await page.getByRole('button', { name: '单词列表' }).click()
