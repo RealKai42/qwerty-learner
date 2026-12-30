@@ -2692,6 +2692,24 @@ export const renamedWords: Record<string, Record<string, string>> = {
     kilomething: 'kilometre',
     'menber state': 'member state',
   },
+  'yonsei-korean-1': {
+    싶어하다: '싶어 하다',
+  },
+  'yonsei-korean-2': {
+    '디지털 카메라': '디지털카메라',
+    '운전 면허증': '운전면허증',
+  },
+  'yonsei-korean-3': {
+    '면접 시험': '면접시험',
+    '인스턴트 식품': '인스턴트식품',
+    '자기 소개서': '자기소개서',
+  },
+  'yonsei-korean-5': {
+    '독거 노인': '독거노인',
+  },
+  'yonsei-korean-6': {
+    '인사 이동': '인사이동',
+  },
   'zhuan-sheng-ben-xue-shi': {
     selter: 'shelter',
   },
