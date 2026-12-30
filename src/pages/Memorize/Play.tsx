@@ -14,7 +14,7 @@ import { Progress } from '@/components/ui/progress'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
 import { useStableCallback } from '@/hooks/useStableCallback'
-import { isKeyLetter, toPlain } from '@/pages/Typing/phone/WordTyping'
+import { toPlain } from '@/pages/Typing/phone/WordTyping'
 import { isKeyForControl, isKeyTaken } from '@/utils/hotkeys'
 import type { CardWord } from '@/utils/memorize'
 import { previewDays } from '@/utils/memorize/schedule'
@@ -90,10 +90,9 @@ function CardOnShow({ session, cards, word }: CardProps) {
       if (key === 'tab') giveUp()
       // The keys on the screen of a phone listen to the letters themselves.
       // The key of the answer pressed twice, or one letter too many at the end of the last word, is no mistake in this one.
-      else if (!isPhone && key.length === 1 && isKeyLetter(key)) {
-        if (toPlain(key) !== toPlain(typing.text[typing.at] ?? '') && cards.isTooSoon('key')) return
+      else if (!isPhone && /^[a-z]$/.test(key) && (key === toPlain(typing.text[typing.at] ?? '') || !cards.isTooSoon('key'))) {
         playKeySound()
-        type(key === 'ß' ? key : toPlain(key), performance.now())
+        type(key, performance.now())
       }
       return
     }

@@ -43420,7 +43420,28 @@
       ]
     ],
     "k": "spell",
-    "m": "变位sieht an, sah an, angesehen"
+    "m": "变位sieht an, sah an, angesehen",
+    "other": [
+      {
+        "for": [
+          "Verb. 看作 +A +A（可分；搭配 als）"
+        ],
+        "text": "Ich sehe ihn als meinen besten Freund an.",
+        "zh": "我把他看作我最好的朋友。",
+        "c": [
+          [
+            "als Problem ansehen",
+            "视为问题"
+          ],
+          [
+            "als Erfolg ansehen",
+            "视为成功"
+          ]
+        ],
+        "k": "use",
+        "m": "als后名词与宾语同为Akk."
+      }
+    ]
   },
   "ansehen (verb)": {
     "text": "Wir möchten uns heute Abend gemeinsam einen Film ansehen.",
@@ -43469,20 +43490,20 @@
     ]
   },
   "anstellen": {
-    "text": "Die Firma will nächsten Monat drei neue Techniker anstellen.",
-    "zh": "公司打算下个月聘用三名新技术员。",
+    "text": "Wir mussten uns an der Kasse lange anstellen.",
+    "zh": "我们在收银台排了很久的队。",
     "c": [
-      [
-        "jdn. fest anstellen",
-        "正式聘用某人"
-      ],
       [
         "sich hinten anstellen",
         "到后面排队"
+      ],
+      [
+        "sich geschickt anstellen",
+        "做得灵巧"
       ]
     ],
-    "k": "diff",
-    "m": "anstellen雇用；sich anstellen排队"
+    "k": "use",
+    "m": "anstellen另有“雇用；打开电器”义"
   },
   "anstoßen": {
     "text": "Lasst uns auf das Geburtstagskind anstoßen!",
@@ -43613,20 +43634,20 @@
     "m": "anwesend在场↔abwesend缺席"
   },
   "anziehen": {
-    "text": "Das Festival zieht jedes Jahr Tausende Besucher an.",
-    "zh": "这个节庆每年吸引成千上万的游客。",
+    "text": "Zieh dir eine warme Jacke an, es ist kalt!",
+    "zh": "穿件暖和的外套，天很冷！",
     "c": [
+      [
+        "sich warm anziehen",
+        "穿暖和"
+      ],
       [
         "Touristen anziehen",
         "吸引游客"
-      ],
-      [
-        "eine Schraube anziehen",
-        "拧紧螺丝"
       ]
     ],
-    "k": "use",
-    "m": "可分强变化：zog an, angezogen"
+    "k": "spell",
+    "m": "变位zog an, angezogen"
   },
   "anziehen (Person)": {
     "text": "Die Mutter muss das Kind vor dem Frühstück anziehen.",
@@ -45995,20 +46016,20 @@
     ]
   },
   "austauschen": {
-    "text": "Wir sollten die alte Batterie so bald wie möglich austauschen.",
-    "zh": "我们应该尽快把旧电池换掉。",
+    "text": "Nach dem Kurs tauschen wir unsere Erfahrungen beim Deutschlernen aus.",
+    "zh": "下课后我们交流学习德语的经验。",
     "c": [
       [
         "Erfahrungen austauschen",
         "交流经验"
       ],
       [
-        "Teile austauschen",
-        "更换零件"
+        "Meinungen austauschen",
+        "交换意见"
       ]
     ],
-    "k": "use",
-    "m": "sich mit+Dat. austauschen 交流"
+    "k": "split",
+    "m": "aus(出)+tauschen(换)=交换"
   },
   "austeilen": {
     "text": "Der Lehrer wird gleich die Prüfungsbögen an alle austeilen.",
@@ -48542,7 +48563,28 @@
       ]
     ],
     "k": "diff",
-    "m": "+Akk.通过；aus由…组成；auf坚持"
+    "m": "+Akk.通过；aus由…组成；auf坚持",
+    "other": [
+      {
+        "for": [
+          "Verb. 由……组成 +D（搭配 aus）"
+        ],
+        "text": "Ein gutes Frühstück besteht aus Obst, Brot und Milch.",
+        "zh": "一顿好的早餐由水果、面包和牛奶组成。",
+        "c": [
+          [
+            "aus drei Teilen bestehen",
+            "由三部分组成"
+          ],
+          [
+            "aus Holz bestehen",
+            "由木头制成"
+          ]
+        ],
+        "k": "use",
+        "m": "aus+Dat.；bestand, bestanden"
+      }
+    ]
   },
   "bestehen (Prüfung)": {
     "text": "Sie hat die schwierige Prüfung beim ersten Versuch bestanden.",
@@ -50891,12 +50933,12 @@
     "m": "nicht dürfen表禁止：不许"
   },
   "darstellen": {
-    "text": "Diese Grafik soll die Entwicklung der Preise darstellen.",
-    "zh": "这张图表旨在展示价格的变化趋势。",
+    "text": "Die hohen Mieten stellen für Studenten ein großes Problem dar.",
+    "zh": "高房租对学生来说是个大问题。",
     "c": [
       [
-        "eine Rolle darstellen",
-        "扮演角色"
+        "ein Problem darstellen",
+        "构成问题"
       ],
       [
         "grafisch darstellen",
@@ -50904,7 +50946,7 @@
       ]
     ],
     "k": "use",
-    "m": "可分：stellt … dar，接第四格"
+    "m": "可分动词；第二分词dargestellt"
   },
   "darunter": {
     "text": "Er hob den Teppich hoch und fand darunter einen Schlüssel.",
@@ -51547,7 +51589,7 @@
     "k": "use",
     "m": "及物用haben，不及物用sein"
   },
-  "das Brainstorming oPl": {
+  "das Brainstorming": {
     "text": "Vor dem Projektstart machen wir gemeinsam ein kurzes Brainstorming.",
     "zh": "项目启动前，我们一起做个简短的头脑风暴。",
     "c": [
@@ -51689,7 +51731,7 @@
     "k": "diff",
     "m": "das Café咖啡馆；der Kaffee咖啡"
   },
-  "das Chaos oPl": {
+  "das Chaos": {
     "text": "Nach der Party herrschte in der Küche totales Chaos.",
     "zh": "聚会过后，厨房里一片狼藉。",
     "c": [
@@ -51769,7 +51811,7 @@
     "k": "diff",
     "m": "比Kredit更书面、法律化"
   },
-  "das Datum ten": {
+  "das Datum": {
     "text": "Bitte schreiben Sie das heutige Datum oben auf das Formular.",
     "zh": "请在表格上方写上今天的日期。",
     "c": [
@@ -51963,7 +52005,7 @@
     "k": "split",
     "m": "ein + Familie(n) + Haus"
   },
-  "das Einkaufszentrum tren": {
+  "das Einkaufszentrum": {
     "text": "Am Samstag ist das neue Einkaufszentrum immer sehr voll.",
     "zh": "周六那家新购物中心总是人很多。",
     "c": [
@@ -51997,7 +52039,7 @@
     "k": "split",
     "m": "Einweg一次性 + Plastik塑料"
   },
-  "das Eis oPl": {
+  "das Eis": {
     "text": "Im Sommer essen die Kinder gern Eis.",
     "zh": "夏天孩子们喜欢吃冰激凌。",
     "c": [
@@ -52093,6 +52135,22 @@
     "k": "diff",
     "m": "Erlebnis单次经历；Erfahrung经验"
   },
+  "das Essen": {
+    "text": "Das Essen in diesem Lokal schmeckt wirklich gut.",
+    "zh": "这家店的饭菜真好吃。",
+    "c": [
+      [
+        "Essen kochen",
+        "做饭"
+      ],
+      [
+        "beim Essen",
+        "吃饭时"
+      ]
+    ],
+    "k": "use",
+    "m": "指“进食”时为动词名词化，中性"
+  },
   "das Essen ist fertig": {
     "text": "Kommt bitte alle an den Tisch, das Essen ist fertig!",
     "zh": "大家快上桌吧，饭做好啦！",
@@ -52108,22 +52166,6 @@
     ],
     "k": "use",
     "m": "名词Essen大写；动词essen小写"
-  },
-  "das Essen oPl": {
-    "text": "Das Essen in diesem Lokal schmeckt wirklich gut.",
-    "zh": "这家店的饭菜真好吃。",
-    "c": [
-      [
-        "Essen kochen",
-        "做饭"
-      ],
-      [
-        "beim Essen",
-        "吃饭时"
-      ]
-    ],
-    "k": "use",
-    "m": "指“进食”时为动词名词化，中性"
   },
   "das Essstäbchen": {
     "text": "In China isst man meistens mit Essstäbchen.",
@@ -52195,7 +52237,7 @@
     "k": "spell",
     "m": "复数变音：Fachwörter"
   },
-  "das Fastfood oPl": {
+  "das Fastfood": {
     "text": "Zu viel Fastfood ist nicht gut für die Gesundheit.",
     "zh": "快餐吃太多对健康不好。",
     "c": [
@@ -52323,7 +52365,7 @@
     "k": "spell",
     "m": "Fitness+Studio，三个s连写"
   },
-  "das Fleisch oPl": {
+  "das Fleisch": {
     "text": "Meine Mutter isst wenig Fleisch, aber viel Gemüse.",
     "zh": "我妈妈肉吃得少，蔬菜吃得多。",
     "c": [
@@ -52355,7 +52397,7 @@
     "k": "split",
     "m": "Flug飞行 + Zeug器具"
   },
-  "das Forum Foren": {
+  "das Forum": {
     "text": "Im Internet gibt es ein Forum zum Thema Umweltschutz.",
     "zh": "网上有一个以环保为主题的论坛。",
     "c": [
@@ -52587,7 +52629,7 @@
     "k": "diff",
     "m": "Gedächtnis记忆力；Erinnerung回忆"
   },
-  "das Geflügel oPl": {
+  "das Geflügel": {
     "text": "Viele Leute essen lieber Geflügel als Schweinefleisch.",
     "zh": "很多人比起猪肉更喜欢吃禽肉。",
     "c": [
@@ -52671,7 +52713,7 @@
     "k": "diff",
     "m": "Hirn 是简式，常用于口语和菜肴"
   },
-  "das Geld oPl": {
+  "das Geld": {
     "text": "Für die neue Reise spart sie viel Geld.",
     "zh": "为了这次新旅行，她攒了很多钱。",
     "c": [
@@ -52705,7 +52747,7 @@
     "k": "split",
     "m": "Geld 钱 + Geschenk 礼物"
   },
-  "das Gemüse oPl": {
+  "das Gemüse": {
     "text": "Auf dem Markt kaufe ich jeden Samstag frisches Gemüse.",
     "zh": "我每周六都在市场买新鲜蔬菜。",
     "c": [
@@ -52995,7 +53037,7 @@
     "k": "split",
     "m": "gleich 相等 + Gewicht 重量"
   },
-  "das Glück oPl": {
+  "das Glück": {
     "text": "Ich wünsche dir viel Glück für die Prüfung.",
     "zh": "祝你考试好运。",
     "c": [
@@ -53011,7 +53053,7 @@
     "k": "use",
     "m": "兼指运气和幸福；“有运气”用 haben"
   },
-  "das Gold oPl": {
+  "das Gold": {
     "text": "Die Kette meiner Großmutter ist aus reinem Gold.",
     "zh": "我祖母的项链是纯金的。",
     "c": [
@@ -53329,7 +53371,7 @@
       ]
     ]
   },
-  "das Interesse oPl": {
+  "das Interesse": {
     "text": "Er hat schon lange großes Interesse an deutscher Geschichte.",
     "zh": "他一直对德国历史很感兴趣。",
     "c": [
@@ -53345,7 +53387,7 @@
     "k": "use",
     "m": "固定搭配 Interesse an + Dat."
   },
-  "das Internet oPl": {
+  "das Internet": {
     "text": "Im Internet findet man viele Rezepte aus aller Welt.",
     "zh": "在网上能找到很多来自世界各地的菜谱。",
     "c": [
@@ -53581,7 +53623,7 @@
       ]
     ]
   },
-  "das Knabberzeug oPl": {
+  "das Knabberzeug": {
     "text": "Für die Gäste haben wir Knabberzeug gekauft.",
     "zh": "我们为客人买了些小零食。",
     "c": [
@@ -54016,7 +54058,7 @@
     "k": "diff",
     "m": "das Mal 次数；das Mahl 餐食"
   },
-  "das Management oPl": {
+  "das Management": {
     "text": "Das Management hat gestern einen neuen Plan vorgestellt.",
     "zh": "管理层昨天提出了一项新计划。",
     "c": [
@@ -54110,7 +54152,7 @@
     "k": "use",
     "m": "服药常用 einnehmen 或 nehmen"
   },
-  "das Medium dien": {
+  "das Medium": {
     "text": "Das Internet ist heute das wichtigste Medium für junge Leute.",
     "zh": "如今互联网是年轻人最重要的媒介。",
     "c": [
@@ -54218,7 +54260,7 @@
     "k": "split",
     "m": "Milch(奶)+Produkt(产品)"
   },
-  "das Minimum ma": {
+  "das Minimum": {
     "text": "Wir müssen die Kosten auf ein Minimum reduzieren.",
     "zh": "我们必须把成本降到最低。",
     "c": [
@@ -54256,7 +54298,7 @@
     "k": "use",
     "m": "指女性也用中性 das Mitglied"
   },
-  "das Mittagessen oPl": {
+  "das Mittagessen": {
     "text": "Zum Mittagessen gibt es heute Suppe und frisches Brot.",
     "zh": "今天午饭有汤和新鲜面包。",
     "c": [
@@ -54352,7 +54394,7 @@
     "k": "use",
     "m": "内容常用lauten引出：Das Motto lautet…"
   },
-  "das Museum seen": {
+  "das Museum": {
     "text": "Am Sonntag besuchen wir das Museum für moderne Kunst.",
     "zh": "周日我们去参观现代艺术博物馆。",
     "c": [
@@ -54552,7 +54594,7 @@
     "k": "spell",
     "m": "德语拼Objekt，用k不用c"
   },
-  "das Obst oPl": {
+  "das Obst": {
     "text": "Obst ist gesund, deshalb esse ich täglich einen Apfel.",
     "zh": "水果有益健康，所以我每天吃一个苹果。",
     "c": [
@@ -54646,7 +54688,7 @@
     "k": "diff",
     "m": "Paket包裹；Päckchen小邮包"
   },
-  "das Papier oPl": {
+  "das Papier": {
     "text": "Für den Drucker brauchen wir dringend neues Papier.",
     "zh": "打印机急需新纸了。",
     "c": [
@@ -54772,7 +54814,7 @@
       ]
     ]
   },
-  "das Plastik oPl": {
+  "das Plastik": {
     "text": "Viele Verpackungen im Supermarkt sind aus Plastik.",
     "zh": "超市里很多包装都是塑料做的。",
     "c": [
@@ -54916,7 +54958,7 @@
     "k": "use",
     "m": "数词后不变复数：zehn Prozent"
   },
-  "das Präteritum ta": {
+  "das Präteritum": {
     "text": "Märchen werden meistens im Präteritum erzählt.",
     "zh": "童话大多用过去时讲述。",
     "c": [
@@ -54932,7 +54974,7 @@
     "k": "diff",
     "m": "Präteritum多用于书面；口语多用Perfekt"
   },
-  "das Publikum oPl": {
+  "das Publikum": {
     "text": "Das Publikum applaudierte nach dem Konzert minutenlang.",
     "zh": "音乐会结束后，观众鼓掌了好几分钟。",
     "c": [
@@ -55156,7 +55198,7 @@
     "k": "use",
     "m": "兼指“菜谱”和“处方”"
   },
-  "das Rindfleisch oPl": {
+  "das Rindfleisch": {
     "text": "Meine Mutter kauft heute frisches Rindfleisch auf dem Markt.",
     "zh": "我妈妈今天在市场上买新鲜牛肉。",
     "c": [
@@ -55220,7 +55262,7 @@
     "k": "use",
     "m": "das/der均可；复数Sandwich(e)s"
   },
-  "das Schach oPl": {
+  "das Schach": {
     "text": "Mein Großvater spielt jeden Abend Schach mit mir.",
     "zh": "我爷爷每天晚上和我下国际象棋。",
     "c": [
@@ -55566,7 +55608,7 @@
     "k": "use",
     "m": "法学、医学、师范等的结业国考"
   },
-  "das Stadion dien": {
+  "das Stadion": {
     "text": "Tausende Fans warten schon vor dem Stadion.",
     "zh": "成千上万的球迷已经等在体育场外。",
     "c": [
@@ -55646,7 +55688,7 @@
     "k": "diff",
     "m": "Studio录音室/单间，Studium学业"
   },
-  "das Studium ien": {
+  "das Studium": {
     "text": "Nach dem Studium möchte sie in Deutschland arbeiten.",
     "zh": "大学毕业后，她想在德国工作。",
     "c": [
@@ -55960,7 +56002,7 @@
     "k": "split",
     "m": "Theater剧院+Stück作品"
   },
-  "das Thema men": {
+  "das Thema": {
     "text": "Das Thema meines Referats ist sehr interessant.",
     "zh": "我报告的主题非常有趣。",
     "c": [
@@ -55992,7 +56034,7 @@
     "k": "diff",
     "m": "Tier动物总称，Haustier宠物/家畜"
   },
-  "das Tischtennis oPl": {
+  "das Tischtennis": {
     "text": "Nach dem Unterricht spielen wir oft zusammen Tischtennis.",
     "zh": "下课后我们常一起打乒乓球。",
     "c": [
@@ -56232,7 +56274,7 @@
     "k": "use",
     "m": "动词sich verhalten表现，须带sich"
   },
-  "das Vertrauen oPl": {
+  "das Vertrauen": {
     "text": "Ehrlichkeit ist wichtig, damit Vertrauen entstehen kann.",
     "zh": "要建立信任，诚实很重要。",
     "c": [
@@ -56424,6 +56466,22 @@
     "k": "split",
     "m": "waschen洗+Becken盆"
   },
+  "das Wasser": {
+    "text": "Im Sommer sollte man viel Wasser trinken.",
+    "zh": "夏天应该多喝水。",
+    "c": [
+      [
+        "stilles Wasser",
+        "无气泡水"
+      ],
+      [
+        "Wasser kochen",
+        "烧水"
+      ]
+    ],
+    "k": "use",
+    "m": "点单时zwei Wasser指两杯水"
+  },
   "das Wasser gefriert": {
     "text": "Bei null Grad gefriert das Wasser und wird zu Eis.",
     "zh": "水在零度时结冰。",
@@ -56456,22 +56514,6 @@
     "k": "use",
     "m": "kochen兼表“沸腾”和“做饭”"
   },
-  "das Wasser oPl": {
-    "text": "Im Sommer sollte man viel Wasser trinken.",
-    "zh": "夏天应该多喝水。",
-    "c": [
-      [
-        "stilles Wasser",
-        "无气泡水"
-      ],
-      [
-        "Wasser kochen",
-        "烧水"
-      ]
-    ],
-    "k": "use",
-    "m": "点单时zwei Wasser指两杯水"
-  },
   "das Werk": {
     "text": "Dieses Werk von Goethe wird noch heute gern gelesen.",
     "zh": "歌德的这部作品至今仍很受读者喜爱。",
@@ -56487,6 +56529,22 @@
     ],
     "k": "use",
     "m": "Werk可指作品，也可指工厂"
+  },
+  "das Wetter": {
+    "text": "Bei schönem Wetter essen wir draußen im Garten.",
+    "zh": "天气好的时候，我们在花园里吃饭。",
+    "c": [
+      [
+        "schlechtes Wetter",
+        "坏天气"
+      ],
+      [
+        "der Wetterbericht",
+        "天气预报"
+      ]
+    ],
+    "k": "diff",
+    "m": "Wetter天气；Klima气候"
   },
   "das Wetter hat sich geändert": {
     "text": "Seit gestern hat sich das Wetter völlig geändert.",
@@ -56504,23 +56562,7 @@
     "k": "use",
     "m": "sich ändern反身，完成时用haben"
   },
-  "das Wetter oPl": {
-    "text": "Bei schönem Wetter essen wir draußen im Garten.",
-    "zh": "天气好的时候，我们在花园里吃饭。",
-    "c": [
-      [
-        "schlechtes Wetter",
-        "坏天气"
-      ],
-      [
-        "der Wetterbericht",
-        "天气预报"
-      ]
-    ],
-    "k": "diff",
-    "m": "Wetter天气；Klima气候"
-  },
-  "das Wiederhören oPl": {
+  "das Wiederhören": {
     "text": "Vielen Dank für Ihren Anruf und auf Wiederhören!",
     "zh": "非常感谢您的来电，再见！",
     "c": [
@@ -56532,7 +56574,7 @@
     "k": "diff",
     "m": "电话用Wiederhören，当面用Wiedersehen"
   },
-  "das Wiedersehen oPl": {
+  "das Wiedersehen": {
     "text": "Wir freuen uns sehr auf das Wiedersehen im Sommer.",
     "zh": "我们非常期待夏天的重逢。",
     "c": [
@@ -56724,7 +56766,7 @@
     "k": "split",
     "m": "Zeit时间+Alter年代"
   },
-  "das Zentrum tren": {
+  "das Zentrum": {
     "text": "Das Hotel liegt direkt im Zentrum der Stadt.",
     "zh": "这家酒店就位于市中心。",
     "c": [
@@ -56789,22 +56831,6 @@
     "m": "Zimmer房间；Raum还指空间"
   },
   "das Zuhause": {
-    "text": "Nach der langen Reise freue ich mich auf mein Zuhause.",
-    "zh": "长途旅行之后，我盼着回到自己的家。",
-    "c": [
-      [
-        "ein neues Zuhause",
-        "新家"
-      ],
-      [
-        "ein schönes Zuhause",
-        "温馨的家"
-      ]
-    ],
-    "k": "diff",
-    "m": "名词das Zuhause；副词zu Hause在家"
-  },
-  "das Zuhause oPl": {
     "text": "Nach drei Jahren ist Berlin mein zweites Zuhause geworden.",
     "zh": "三年过后，柏林成了我的第二个家。",
     "c": [
@@ -57510,22 +57536,6 @@
     "k": "split",
     "m": "all（所有）+Tag（天）→日常"
   },
-  "der Alltag oPl": {
-    "text": "Sport gehört für mich einfach zum Alltag.",
-    "zh": "对我来说，运动就是日常生活的一部分。",
-    "c": [
-      [
-        "im Alltag",
-        "在日常生活中"
-      ],
-      [
-        "der graue Alltag",
-        "单调的日常"
-      ]
-    ],
-    "k": "split",
-    "m": "all（所有）+Tag（天）；一般无复数"
-  },
   "der Altbau": {
     "text": "Unsere Wohnung im Altbau hat sehr hohe Decken.",
     "zh": "我们在老房子里的住所层高很高。",
@@ -57932,7 +57942,7 @@
     "k": "use",
     "m": "单复数同形；女性Ausländerin"
   },
-  "der Austausch oPl": {
+  "der Austausch": {
     "text": "Der Austausch mit anderen Studenten hilft mir sehr.",
     "zh": "和其他同学交流对我帮助很大。",
     "c": [
@@ -58284,7 +58294,7 @@
     "k": "use",
     "m": "单复数同形：die Beutel"
   },
-  "der Bezug oPl": {
+  "der Bezug": {
     "text": "Der Text hat einen direkten Bezug zu unserem Alltag.",
     "zh": "这篇课文与我们的日常生活有直接关系。",
     "c": [
@@ -58808,7 +58818,7 @@
     "k": "spell",
     "m": "法语借词，读近 ku-ZÄNG"
   },
-  "der Dank oPl": {
+  "der Dank": {
     "text": "Vielen Dank für die Einladung zu deinem Geburtstag!",
     "zh": "非常感谢你邀请我参加你的生日会！",
     "c": [
@@ -59110,7 +59120,7 @@
     "k": "split",
     "m": "durch贯穿 + Schnitt切"
   },
-  "der Durst oPl": {
+  "der Durst": {
     "text": "Nach dem Sport habe ich immer großen Durst.",
     "zh": "运动后我总是很渴。",
     "c": [
@@ -59254,7 +59264,7 @@
     "k": "use",
     "m": "复数第三格加-n：Einwohnern"
   },
-  "der Eisbergsalat oPl": {
+  "der Eisbergsalat": {
     "text": "Für den Salat wasche ich zuerst den Eisbergsalat.",
     "zh": "做沙拉时，我先洗球生菜。",
     "c": [
@@ -59316,7 +59326,7 @@
       ]
     ]
   },
-  "der Erhalt oPl": {
+  "der Erhalt": {
     "text": "Bitte bezahlen Sie sofort nach Erhalt der Rechnung.",
     "zh": "请在收到账单后立即付款。",
     "c": [
@@ -59632,7 +59642,7 @@
     "k": "split",
     "m": "Fleisch肉+er→屠夫"
   },
-  "der Fleiß oPl": {
+  "der Fleiß": {
     "text": "Mit viel Fleiß hat er die Prüfung bestanden.",
     "zh": "凭着刻苦努力，他通过了考试。",
     "c": [
@@ -59814,7 +59824,7 @@
     "m": "阳性，复数 Freunde；女性为 Freundin",
     "k": "use"
   },
-  "der Frieden oPl": {
+  "der Frieden": {
     "text": "Alle Kinder wünschen sich Frieden auf der ganzen Welt.",
     "zh": "所有孩子都希望全世界和平。",
     "c": [
@@ -60512,7 +60522,7 @@
       ]
     ]
   },
-  "der Hunger oPl": {
+  "der Hunger": {
     "text": "Nach dem Sport habe ich großen Hunger.",
     "zh": "运动后我特别饿。",
     "c": [
@@ -60792,7 +60802,7 @@
     "k": "use",
     "m": "弱变化：den/dem/des Jungen"
   },
-  "der Kaffee oPl": {
+  "der Kaffee": {
     "text": "Morgens trinke ich gern eine Tasse Kaffee mit Milch.",
     "zh": "早上我喜欢喝一杯加牛奶的咖啡。",
     "c": [
@@ -61346,7 +61356,7 @@
     "k": "use",
     "m": "也指汇率、航向；复数Kurse"
   },
-  "der Käse oPl": {
+  "der Käse": {
     "text": "Zum Frühstück esse ich gern Brot mit Käse.",
     "zh": "早餐我喜欢吃面包配奶酪。",
     "c": [
@@ -62036,7 +62046,7 @@
     "k": "split",
     "m": "Mutter+Sprach(e)+ler表人"
   },
-  "der Müll oPl": {
+  "der Müll": {
     "text": "Kannst du bitte heute Abend den Müll rausbringen?",
     "zh": "你今晚能把垃圾拿出去吗？",
     "c": [
@@ -62194,7 +62204,7 @@
     "k": "split",
     "m": "Nest(巢)+hocken(蹲)：成年不离家"
   },
-  "der Norden oPl": {
+  "der Norden": {
     "text": "Im Norden Deutschlands regnet es im Herbst oft.",
     "zh": "德国北部秋天经常下雨。",
     "c": [
@@ -62332,7 +62342,7 @@
     "k": "diff",
     "m": "Ort指地点，Platz指广场或空位"
   },
-  "der Osten oPl": {
+  "der Osten": {
     "text": "Morgens geht die Sonne im Osten auf.",
     "zh": "早晨太阳从东方升起。",
     "c": [
@@ -62650,7 +62660,7 @@
     "k": "use",
     "m": "复数 -anwälte / -anwältinnen"
   },
-  "der Regen oPl": {
+  "der Regen": {
     "text": "Wegen des starken Regens fällt das Konzert aus.",
     "zh": "由于大雨，音乐会取消了。",
     "c": [
@@ -62710,7 +62720,7 @@
     "k": "use",
     "m": "-tum词多为中性，此词阳性"
   },
-  "der Reis oPl": {
+  "der Reis": {
     "text": "In China isst man oft Reis zum Gemüse.",
     "zh": "在中国，人们常用米饭配蔬菜。",
     "c": [
@@ -62772,7 +62782,7 @@
     "k": "split",
     "m": "Rest(剩余)+Müll(垃圾)"
   },
-  "der Rhythmus men": {
+  "der Rhythmus": {
     "text": "Die Musik hat einen schnellen und fröhlichen Rhythmus.",
     "zh": "这音乐节奏轻快欢乐。",
     "c": [
@@ -63170,7 +63180,7 @@
     "k": "use",
     "m": "身体疼痛常用复数 Schmerzen"
   },
-  "der Schnee oPl": {
+  "der Schnee": {
     "text": "Über Nacht ist viel Schnee gefallen.",
     "zh": "一夜之间下了很多雪。",
     "c": [
@@ -63354,7 +63364,7 @@
       ]
     ]
   },
-  "der Service oPl": {
+  "der Service": {
     "text": "In diesem Restaurant ist der Service wirklich ausgezeichnet.",
     "zh": "这家餐厅的服务真的很出色。",
     "c": [
@@ -63556,7 +63566,7 @@
     "k": "use",
     "m": "介词用 auf；复数 -plätze"
   },
-  "der Sport oPl": {
+  "der Sport": {
     "text": "Ich treibe dreimal pro Woche Sport, meistens am Abend.",
     "zh": "我每周运动三次，多半在晚上。",
     "c": [
@@ -63950,7 +63960,7 @@
     "k": "use",
     "m": "阳性，复数变音：Supermärkte"
   },
-  "der Süden oPl": {
+  "der Süden": {
     "text": "Im Winter fliegen viele Vögel in den Süden.",
     "zh": "冬天很多鸟飞往南方。",
     "c": [
@@ -64002,7 +64012,7 @@
     "k": "split",
     "m": "Tag 天 + Ablauf 流程"
   },
-  "der Tee oPl": {
+  "der Tee": {
     "text": "Möchtest du lieber Tee oder Kaffee zum Frühstück?",
     "zh": "早餐你更想喝茶还是咖啡？",
     "c": [
@@ -64017,6 +64027,22 @@
     ],
     "k": "use",
     "m": "指多种茶时可用复数 Tees"
+  },
+  "der Teilnehmer": {
+    "text": "Die Teilnehmer stellen sich am ersten Kurstag kurz vor.",
+    "zh": "开课第一天，参加者们做简短的自我介绍。",
+    "c": [
+      [
+        "alle Teilnehmer begrüßen",
+        "欢迎参加者"
+      ],
+      [
+        "die Teilnehmer am Kurs",
+        "课程学员"
+      ]
+    ],
+    "k": "use",
+    "m": "单数der Teilnehmer，复数同形用die"
   },
   "der Teller": {
     "text": "Stell bitte die sauberen Teller auf den Tisch.",
@@ -64220,7 +64246,7 @@
     "k": "split",
     "m": "trinken 喝 + Halm 麦秆"
   },
-  "der Umgang oPl": {
+  "der Umgang": {
     "text": "Im Umgang mit Kindern braucht man viel Geduld.",
     "zh": "和孩子打交道需要很大的耐心。",
     "c": [
@@ -64252,7 +64278,7 @@
     "k": "use",
     "m": "复数变音：Umschläge"
   },
-  "der Umweltschutz oPl": {
+  "der Umweltschutz": {
     "text": "Der Umweltschutz geht uns alle an.",
     "zh": "环境保护关系到我们每一个人。",
     "c": [
@@ -64298,7 +64324,7 @@
       ]
     ]
   },
-  "der Unterricht oPl": {
+  "der Unterricht": {
     "text": "Der Unterricht fängt jeden Morgen um acht an.",
     "zh": "每天早上八点开始上课。",
     "c": [
@@ -64440,7 +64466,7 @@
       ]
     ]
   },
-  "der Verkehr oPl": {
+  "der Verkehr": {
     "text": "Am Morgen ist der Verkehr in der Innenstadt sehr stark.",
     "zh": "早上市中心的交通非常繁忙。",
     "c": [
@@ -64774,7 +64800,7 @@
     "k": "use",
     "m": "Wert legen auf 接第四格"
   },
-  "der Westen oPl": {
+  "der Westen": {
     "text": "Die Sonne geht am Abend im Westen unter.",
     "zh": "太阳傍晚在西边落下。",
     "c": [
@@ -66136,7 +66162,7 @@
     "k": "diff",
     "m": "Arbeit 泛指工作；Job 较口语"
   },
-  "die Architektur oPl": {
+  "die Architektur": {
     "text": "Meine Schwester studiert seit zwei Jahren Architektur in Berlin.",
     "zh": "我姐姐在柏林学建筑学两年了。",
     "c": [
@@ -66244,7 +66270,7 @@
     "k": "use",
     "m": "兼指“任务/习题”和“放弃”"
   },
-  "die Aufmerksamkeit oPl": {
+  "die Aufmerksamkeit": {
     "text": "Die Kinder folgen der Geschichte mit großer Aufmerksamkeit.",
     "zh": "孩子们聚精会神地听着故事。",
     "c": [
@@ -66308,7 +66334,7 @@
     "k": "split",
     "m": "aus+sagen：说出→陈述"
   },
-  "die Aussprache oPl": {
+  "die Aussprache": {
     "text": "Deine deutsche Aussprache ist schon sehr gut.",
     "zh": "你的德语发音已经很好了。",
     "c": [
@@ -66526,7 +66552,7 @@
     "k": "spell",
     "m": "重音在末尾-ie；复数读作[-iːən]"
   },
-  "die Baumwolle oPl": {
+  "die Baumwolle": {
     "text": "Dieses weiche T-Shirt ist aus reiner Baumwolle.",
     "zh": "这件柔软的T恤是纯棉的。",
     "c": [
@@ -66956,7 +66982,7 @@
     "k": "spell",
     "m": "法语借词：sch加ü，Broschüre"
   },
-  "die Butter oPl": {
+  "die Butter": {
     "text": "Er streicht dick Butter auf sein Brot.",
     "zh": "他在面包上抹了厚厚一层黄油。",
     "c": [
@@ -67066,7 +67092,7 @@
     "k": "diff",
     "m": "Cousine堂/表姐妹；男性为Cousin"
   },
-  "die Dauer oPl": {
+  "die Dauer": {
     "text": "Die Dauer des Sprachkurses beträgt insgesamt sechs Monate.",
     "zh": "这个语言课程总共持续六个月。",
     "c": [
@@ -67382,7 +67408,7 @@
     "k": "diff",
     "m": "Einzahlung存入；Auszahlung支出"
   },
-  "die Eltern Pl": {
+  "die Eltern": {
     "text": "Am Wochenende besuche ich meine Eltern auf dem Land.",
     "zh": "周末我去乡下看望父母。",
     "c": [
@@ -68168,7 +68194,7 @@
     "k": "split",
     "m": "freiwillig自愿+Arbeit，多用单数"
   },
-  "die Freizeit oPl": {
+  "die Freizeit": {
     "text": "In meiner Freizeit lese ich gern oder spiele Gitarre.",
     "zh": "业余时间我喜欢看书或弹吉他。",
     "c": [
@@ -68566,7 +68592,7 @@
     "k": "spell",
     "m": "德语G发硬音[g]，-tion读[tsio:n]"
   },
-  "die Germanistik oPl": {
+  "die Germanistik": {
     "text": "Meine Schwester studiert Germanistik an der Universität Heidelberg.",
     "zh": "我姐姐在海德堡大学读德语语言文学。",
     "c": [
@@ -68630,7 +68656,7 @@
     "k": "use",
     "m": "兼指“社会”和“公司、协会”"
   },
-  "die Gestik oPl": {
+  "die Gestik": {
     "text": "Seine lebhafte Gestik macht den Vortrag viel interessanter.",
     "zh": "他生动的手势让报告有趣得多。",
     "c": [
@@ -68646,7 +68672,7 @@
     "k": "diff",
     "m": "Gestik手势总称；Geste单个手势"
   },
-  "die Gesundheit oPl": {
+  "die Gesundheit": {
     "text": "Regelmäßiger Sport ist gut für die Gesundheit.",
     "zh": "经常运动对健康有益。",
     "c": [
@@ -68694,7 +68720,7 @@
     "k": "use",
     "m": "也指版画、平面设计"
   },
-  "die Grammatik oPl": {
+  "die Grammatik": {
     "text": "Die deutsche Grammatik ist am Anfang nicht ganz einfach.",
     "zh": "德语语法一开始并不那么简单。",
     "c": [
@@ -69110,7 +69136,7 @@
     "k": "split",
     "m": "heizen供暖 + -ung"
   },
-  "die Herkunft oPl": {
+  "die Herkunft": {
     "text": "Die Herkunft dieses Wortes ist bis heute unklar.",
     "zh": "这个词的来源至今尚不清楚。",
     "c": [
@@ -69222,7 +69248,7 @@
     "k": "split",
     "m": "Hinweis提示 + Tafel牌子"
   },
-  "die Hitze oPl": {
+  "die Hitze": {
     "text": "Bei dieser Hitze sollte man viel Wasser trinken.",
     "zh": "这么热的天应该多喝水。",
     "c": [
@@ -69776,7 +69802,7 @@
     "k": "use",
     "m": "常缩写为die Kita"
   },
-  "die Kindheit oPl": {
+  "die Kindheit": {
     "text": "In meiner Kindheit habe ich oft draußen gespielt.",
     "zh": "我童年时经常在户外玩耍。",
     "c": [
@@ -69872,7 +69898,7 @@
     "k": "use",
     "m": "口语 klasse! 小写，意为“棒”"
   },
-  "die Kleidung oPl": {
+  "die Kleidung": {
     "text": "Im Winter braucht man warme Kleidung.",
     "zh": "冬天需要保暖的衣服。",
     "c": [
@@ -70062,7 +70088,7 @@
     "k": "spell",
     "m": "K开头、双 l，区别于英语 control"
   },
-  "die Konzentration oPl": {
+  "die Konzentration": {
     "text": "Lärm stört beim Lernen oft die Konzentration.",
     "zh": "学习时噪音常常干扰注意力。",
     "c": [
@@ -70410,7 +70436,7 @@
       ]
     ]
   },
-  "die Langeweile oPl": {
+  "die Langeweile": {
     "text": "Aus Langeweile hat er das ganze Zimmer aufgeräumt.",
     "zh": "他因为无聊把整个房间收拾了一遍。",
     "c": [
@@ -70472,7 +70498,7 @@
     "k": "use",
     "m": "也指生物学上的“生命形式”"
   },
-  "die Lebensmittel Pl": {
+  "die Lebensmittel": {
     "text": "Im Supermarkt sind die Lebensmittel in letzter Zeit teurer geworden.",
     "zh": "最近超市里的食品变贵了。",
     "c": [
@@ -70568,7 +70594,7 @@
     "k": "use",
     "m": "兼指出版社女编辑和大学女语言讲师"
   },
-  "die Lernfähigkeit oPl": {
+  "die Lernfähigkeit": {
     "text": "Ausreichend Schlaf verbessert die Lernfähigkeit von Schülern.",
     "zh": "充足的睡眠能提高学生的学习能力。",
     "c": [
@@ -70616,7 +70642,7 @@
     "k": "split",
     "m": "lesen阅读+Strategie策略"
   },
-  "die Leute Pl": {
+  "die Leute": {
     "text": "Am Samstag sind viele Leute in der Stadt.",
     "zh": "星期六城里人很多。",
     "c": [
@@ -70706,7 +70732,7 @@
       ]
     ]
   },
-  "die Luft oPl": {
+  "die Luft": {
     "text": "Die Luft in den Bergen ist frisch und klar.",
     "zh": "山里的空气清新纯净。",
     "c": [
@@ -70738,7 +70764,7 @@
     "k": "split",
     "m": "Luft空气+Verschmutzung污染"
   },
-  "die Lust oPl": {
+  "die Lust": {
     "text": "Ich habe heute keine Lust auf Hausaufgaben.",
     "zh": "我今天不想做作业。",
     "c": [
@@ -70880,7 +70906,7 @@
     "k": "diff",
     "m": "Massage 按摩；Message 是消息"
   },
-  "die Mathematik oPl": {
+  "die Mathematik": {
     "text": "Mathematik war in der Schule mein liebstes Fach.",
     "zh": "数学是我上学时最喜欢的科目。",
     "c": [
@@ -71104,7 +71130,7 @@
     "k": "diff",
     "m": "mieten 租入；vermieten 出租"
   },
-  "die Milch oPl": {
+  "die Milch": {
     "text": "Ich trinke meinen Kaffee immer mit Milch.",
     "zh": "我喝咖啡总是加牛奶。",
     "c": [
@@ -71134,7 +71160,7 @@
     "k": "use",
     "m": "是名词须大写；两百万 zwei Millionen"
   },
-  "die Mimik oPl": {
+  "die Mimik": {
     "text": "An ihrer Mimik erkennt man sofort, dass sie glücklich ist.",
     "zh": "从她的表情一眼就能看出她很开心。",
     "c": [
@@ -71180,7 +71206,7 @@
     "k": "use",
     "m": "源自 mischen；常接 aus+Dat."
   },
-  "die Mitte oPl": {
+  "die Mitte": {
     "text": "Der Tisch steht genau in der Mitte des Zimmers.",
     "zh": "桌子正好摆在房间中央。",
     "c": [
@@ -71260,7 +71286,7 @@
     "k": "use",
     "m": "阴性，复数 Muscheln；贝壳、贻贝均可指"
   },
-  "die Musik oPl": {
+  "die Musik": {
     "text": "Beim Kochen höre ich am liebsten klassische Musik.",
     "zh": "做饭时我最喜欢听古典音乐。",
     "c": [
@@ -71482,7 +71508,7 @@
     "k": "use",
     "m": "-tät 结尾均为阴性；复数 -en"
   },
-  "die Natur oPl": {
+  "die Natur": {
     "text": "Am Wochenende wandern wir gern in der Natur.",
     "zh": "周末我们喜欢在大自然中徒步。",
     "c": [
@@ -71626,7 +71652,7 @@
     "k": "spell",
     "m": "复数变音：Nuss→Nüsse"
   },
-  "die Nähe oPl": {
+  "die Nähe": {
     "text": "In der Nähe der Universität gibt es viele Cafés.",
     "zh": "大学附近有很多咖啡馆。",
     "c": [
@@ -72012,7 +72038,7 @@
     "k": "split",
     "m": "Plural复数+Endung词尾"
   },
-  "die Popmusik oPl": {
+  "die Popmusik": {
     "text": "Viele Jugendliche hören beim Joggen am liebsten Popmusik.",
     "zh": "很多年轻人跑步时最喜欢听流行音乐。",
     "c": [
@@ -72042,7 +72068,7 @@
       ]
     ]
   },
-  "die Post oPl": {
+  "die Post": {
     "text": "Ich bringe das Paket heute Nachmittag zur Post.",
     "zh": "我今天下午把包裹送到邮局去。",
     "c": [
@@ -72091,22 +72117,6 @@
     "m": "Praktik手法(常贬)；Praxis实践"
   },
   "die Praxis": {
-    "text": "Die Praxis von Dr. Weber ist mittwochnachmittags geschlossen.",
-    "zh": "韦伯医生的诊所周三下午不开门。",
-    "c": [
-      [
-        "eine Praxis eröffnen",
-        "开诊所"
-      ],
-      [
-        "in der Praxis",
-        "在诊所"
-      ]
-    ],
-    "k": "use",
-    "m": "指诊所时复数为Praxen"
-  },
-  "die Praxis oPl": {
     "text": "In der Praxis ist das oft schwieriger als gedacht.",
     "zh": "实践中这往往比想象的难。",
     "c": [
@@ -72120,7 +72130,28 @@
       ]
     ],
     "k": "diff",
-    "m": "作“实践”无复数；“诊所”复数Praxen"
+    "m": "作“实践”无复数；“诊所”复数Praxen",
+    "other": [
+      {
+        "for": [
+          "名词. 诊所；事务所（复数 -is 变 -en）"
+        ],
+        "text": "Die Praxis von Dr. Weber ist mittwochnachmittags geschlossen.",
+        "zh": "韦伯医生的诊所周三下午不开门。",
+        "c": [
+          [
+            "eine Praxis eröffnen",
+            "开诊所"
+          ],
+          [
+            "in der Praxis",
+            "在诊所"
+          ]
+        ],
+        "k": "use",
+        "m": "指诊所时复数为Praxen"
+      }
+    ]
   },
   "die Probe": {
     "text": "Die Theatergruppe hat heute Abend eine wichtige Probe.",
@@ -72200,7 +72231,7 @@
     "k": "use",
     "m": "考试不及格：durch die Prüfung fallen"
   },
-  "die Pünktlichkeit oPl": {
+  "die Pünktlichkeit": {
     "text": "In Deutschland wird bei Terminen großer Wert auf Pünktlichkeit gelegt.",
     "zh": "在德国，赴约时非常看重准时。",
     "c": [
@@ -72534,7 +72565,7 @@
       ]
     ]
   },
-  "die Ruhe oPl": {
+  "die Ruhe": {
     "text": "Zum Lernen brauche ich vor allem viel Ruhe.",
     "zh": "学习时我最需要的是安静。",
     "c": [
@@ -73120,7 +73151,7 @@
     "k": "diff",
     "m": "Sorte品种；Sorge忧虑"
   },
-  "die Spaghetti Pl": {
+  "die Spaghetti": {
     "text": "Die Kinder essen am liebsten Spaghetti mit Tomatensoße.",
     "zh": "孩子们最喜欢吃番茄酱意面。",
     "c": [
@@ -73882,22 +73913,6 @@
     "k": "split",
     "m": "Tee（茶）+Plantage（种植园）"
   },
-  "die Teilnehmer": {
-    "text": "Die Teilnehmer stellen sich am ersten Kurstag kurz vor.",
-    "zh": "开课第一天，参加者们做简短的自我介绍。",
-    "c": [
-      [
-        "alle Teilnehmer begrüßen",
-        "欢迎参加者"
-      ],
-      [
-        "die Teilnehmer am Kurs",
-        "课程学员"
-      ]
-    ],
-    "k": "use",
-    "m": "单数der Teilnehmer，复数同形用die"
-  },
   "die Temperatur": {
     "text": "Die Temperatur sinkt heute Nacht unter den Gefrierpunkt.",
     "zh": "今夜气温会降到冰点以下。",
@@ -74279,22 +74294,6 @@
     "m": "Umgebung 周边；Umwelt 生态环境"
   },
   "die Umwelt": {
-    "text": "Wir sollten mehr Fahrrad fahren, um die Umwelt zu schonen.",
-    "zh": "为了爱护环境，我们应该多骑自行车。",
-    "c": [
-      [
-        "die Umwelt schützen",
-        "保护环境"
-      ],
-      [
-        "die Umwelt verschmutzen",
-        "污染环境"
-      ]
-    ],
-    "k": "split",
-    "m": "um 周围 + Welt 世界"
-  },
-  "die Umwelt oPl": {
     "text": "Wir alle sollten die Umwelt besser schützen.",
     "zh": "我们大家都应该更好地保护环境。",
     "c": [
@@ -74774,7 +74773,7 @@
     "k": "split",
     "m": "Volk 人民 + Kunst 艺术"
   },
-  "die Volksmusik oPl": {
+  "die Volksmusik": {
     "text": "Meine Oma hört am Abend gern traditionelle Volksmusik.",
     "zh": "我奶奶晚上喜欢听传统民间音乐。",
     "c": [
@@ -75054,7 +75053,7 @@
     "k": "split",
     "m": "Werbung广告+Anzeige启事"
   },
-  "die Werbung oPl": {
+  "die Werbung": {
     "text": "Im Fernsehen läuft schon wieder so viel Werbung.",
     "zh": "电视上又在播这么多广告。",
     "c": [
@@ -75070,7 +75069,7 @@
     "k": "use",
     "m": "Werbung machen für+Akk."
   },
-  "die Werkstatt äen": {
+  "die Werkstatt": {
     "text": "Mein Auto steht seit Montag in der Werkstatt.",
     "zh": "我的车从周一起就在修车厂了。",
     "c": [
@@ -112296,20 +112295,20 @@
     ]
   },
   "stoßen": {
-    "text": "Er stieß den schweren Tisch zur Seite.",
-    "zh": "他把沉重的桌子推到一边。",
+    "text": "Beim Aufräumen bin ich auf alte Briefe gestoßen.",
+    "zh": "整理东西时，我偶然发现了一些旧信。",
     "c": [
       [
-        "jdn. zur Seite stoßen",
-        "把某人推开"
+        "auf Probleme stoßen",
+        "遇到问题"
       ],
       [
-        "sich den Kopf stoßen",
-        "撞到头"
+        "auf Interesse stoßen",
+        "引起兴趣"
       ]
     ],
     "k": "use",
-    "m": "强变化：stößt, stieß, gestoßen"
+    "m": "auf+Akk.，完成时用sein"
   },
   "stoßen auf": {
     "text": "Beim Aufräumen stieß ich auf alte Fotos.",
@@ -119722,7 +119721,24 @@
       ]
     ],
     "k": "diff",
-    "m": "sich(Akk.)自我介绍；sich(Dat.)想象"
+    "m": "sich(Akk.)自我介绍；sich(Dat.)想象",
+    "other": [
+      {
+        "for": [
+          "Verb. 想象 +A/sich（可分）"
+        ],
+        "text": "Kannst du dir ein Leben ohne Handy vorstellen?",
+        "zh": "你能想象没有手机的生活吗？",
+        "c": [
+          [
+            "sich etwas vorstellen",
+            "想象某事"
+          ]
+        ],
+        "k": "use",
+        "m": "想象：sich（第三格）+ 第四格"
+      }
+    ]
   },
   "vortrefflich": {
     "text": "Der Koch hat heute wirklich ein vortreffliches Essen zubereitet.",
@@ -122950,33 +122966,17 @@
     "k": "use",
     "m": "序数词按形容词词尾变化"
   },
-  "zeichen": {
-    "text": "Die Kinder zeichnen mit Bleistift ein kleines Haus.",
-    "zh": "孩子们用铅笔画一座小房子。",
-    "c": [
-      [
-        "ein Zeichen geben",
-        "发信号"
-      ],
-      [
-        "ein gutes Zeichen",
-        "好兆头"
-      ]
-    ],
-    "k": "spell",
-    "m": "Zeichen符号；画画是zeichnen"
-  },
   "zeichnen": {
     "text": "Meine Tochter zeichnet gern Pferde mit einem Bleistift.",
     "zh": "我女儿喜欢用铅笔画马。",
     "c": [
       [
-        "ein Porträt zeichnen",
-        "画肖像"
+        "ein Bild zeichnen",
+        "画一幅画"
       ],
       [
-        "nach der Natur zeichnen",
-        "写生"
+        "mit Bleistift zeichnen",
+        "用铅笔画"
       ]
     ],
     "k": "diff",

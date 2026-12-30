@@ -106,6 +106,14 @@ const resolveJapaneseEntry = (jaLibrary, word) => {
   return item
 }
 
+/** The entry of a code, German, Indonesian, or Kazakh word, preferring the one in its `other` for this very meaning. */
+const resolveSimpleEntry = (library, key, { trans }) => {
+  if (!Object.hasOwn(library, key)) return undefined
+  const item = library[key]
+  const mk = meaningKey(trans)
+  return item?.other?.find((other) => other.for.some((text) => meaningKey(text) === mk)) ?? item
+}
+
 /** The examples of a Japanese dictionary, keyed by "name\tnotation", or nothing when no word has one. */
 const pickJapaneseExamples = (jaLibrary, { url }) => {
   const examples = new Map()
@@ -175,8 +183,7 @@ const pickSimpleLangExamples = (library, lang, { id, url }, useDictPrefix = fals
     const name = (word.name || '').trim()
     if (!name) return
     const lookup = useDictPrefix ? codeWordKey(id, name) : name
-    if (!Object.hasOwn(library, lookup)) return
-    const item = library[lookup]
+    const item = resolveSimpleEntry(library, lookup, word)
     if (!item || !item.text || !item.zh) return
     const outKey = useNotationKey && word.notation ? jaWordKey(word) : word.name
     examples.set(outKey, { en: '', text: item.text, lang, zh: item.zh })
@@ -192,8 +199,8 @@ const pickSimpleLangNotes = (library, { id, url }, useDictPrefix = false, useNot
     const name = (word.name || '').trim()
     if (!name) return
     const lookup = useDictPrefix ? codeWordKey(id, name) : name
-    if (!Object.hasOwn(library, lookup)) return
-    const note = toNote(library[lookup])
+    const entry = resolveSimpleEntry(library, lookup, word)
+    const note = entry && toNote(entry)
     if (!note) return
     const outKey = useNotationKey && word.notation ? jaWordKey(word) : word.name
     picked.set(outKey, note)

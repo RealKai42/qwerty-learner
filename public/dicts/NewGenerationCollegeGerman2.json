@@ -596,7 +596,7 @@
     {
         "name": "das Wissenschaftszentrum",
         "trans": [
-            "名词. 科学中心（复数 ...tren）"
+            "名词. 科学中心（复数 -um 变 -en）"
         ]
     },
     {
@@ -968,7 +968,7 @@
     {
         "name": "das Klima",
         "trans": [
-            "名词. 气候（复数 ...mate）"
+            "名词. 气候（复数 -ta 或 -s）"
         ]
     },
     {
@@ -1544,7 +1544,7 @@
     {
         "name": "das Szenario",
         "trans": [
-            "名词. 场景（复数 ...rien）"
+            "名词. 场景（复数 -o 变 -en）"
         ]
     },
     {
@@ -1742,13 +1742,13 @@
     {
         "name": "das Praktikum",
         "trans": [
-            "名词. （校内外）实习（课）（复数 -ka）"
+            "名词. （校内外）实习（课）（复数 -um 变 -a）"
         ]
     },
     {
         "name": "das Auslandspraktikum",
         "trans": [
-            "名词. 海外实习（复数 -ka）"
+            "名词. 海外实习（复数 -um 变 -a）"
         ]
     },
     {
@@ -2288,13 +2288,13 @@
     {
         "name": "das Tutorium",
         "trans": [
-            "名词. 辅导（性）练习（复数 -rien）"
+            "名词. 辅导（性）练习（复数 -um 变 -en）"
         ]
     },
     {
         "name": "das Kolloquium",
         "trans": [
-            "名词. 课堂讨论；学术讨论会（复数 -ien）"
+            "名词. 课堂讨论；学术讨论会（复数 -um 变 -en）"
         ]
     },
     {
@@ -2534,7 +2534,7 @@
     {
         "name": "die Praxis",
         "trans": [
-            "名词. 诊所；事务所（复数 -xen）"
+            "名词. 诊所；事务所（复数 -is 变 -en）"
         ]
     },
     {
@@ -3506,7 +3506,7 @@
     {
         "name": "der Mentor",
         "trans": [
-            "名词. 指导人；指导教师（复数 -ren）"
+            "名词. 指导人；指导教师（复数 -en）"
         ]
     },
     {
@@ -3986,7 +3986,7 @@
     {
         "name": "die Firma",
         "trans": [
-            "名词. 公司；企业（复数 -men）"
+            "名词. 公司；企业（复数 -a 变 -en）"
         ]
     },
     {
@@ -4910,7 +4910,7 @@
     {
         "name": "der Rechtsanwalt / die Rechtsanwältin",
         "trans": [
-            "名词. 律师；阳性复数 -e，元音变音（复数 -e，元音变音 / -nen）"
+            "名词. 律师；阳性复数 -e，元音变音（阴性复数 -nen）"
         ]
     },
     {
@@ -5012,7 +5012,7 @@
     {
         "name": "die Weisheit",
         "trans": [
-            "名词. 智慧（无复数）"
+            "名词. 智慧（复数 -en）"
         ]
     },
     {
@@ -5868,9 +5868,9 @@
         ]
     },
     {
-        "name": "das Forum Foren",
+        "name": "das Forum",
         "trans": [
-            "名词. 讨论会；座谈会；论坛"
+            "名词. 讨论会；座谈会；论坛（复数 -um 变 -en）"
         ]
     },
     {
@@ -6450,7 +6450,7 @@
         ]
     },
     {
-        "name": "die Teilnehmer",
+        "name": "der Teilnehmer",
         "trans": [
             "名词. 参加者（复数同形）"
         ]

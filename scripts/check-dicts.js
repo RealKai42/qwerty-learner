@@ -524,7 +524,7 @@ checkTranslations(DE_LIBRARY, definitionsOf(listGermanDictionaries(), trimmedNam
 checkTranslations(ID_LIBRARY, definitionsOf(listIndonesianDictionaries(), trimmedName))
 checkTranslations(KK_LIBRARY, definitionsOf(listKazakhDictionaries(), trimmedName))
 
-const checkSimpleLibrary = (relativePath, validKeys, label) => {
+const checkSimpleLibrary = (relativePath, validKeys, label, definitions) => {
   if (!fs.existsSync(path.join(root, relativePath))) return
   Object.entries(readJson(relativePath)).forEach(([key, entry]) => {
     const position = `the ${label} entry of ${key} in ${relativePath}`
@@ -533,6 +533,12 @@ const checkSimpleLibrary = (relativePath, validKeys, label) => {
       errors.push(`${position} is not an object`)
       return
     }
+    entry.other?.forEach((other) => {
+      const meanings = new Set((definitions?.get(key) ?? []).map(meaningKey))
+      if (!Array.isArray(other.for) || !other.for.every((text) => meanings.has(meaningKey(text)))) {
+        errors.push(`${position} has an "other" for a meaning that no dictionary has`)
+      }
+    })
     const hasExample = entry.text !== undefined || entry.zh !== undefined
     if (hasExample) {
       if (typeof entry.text !== 'string' || !entry.text.trim() || typeof entry.zh !== 'string' || !entry.zh.trim()) {
@@ -559,7 +565,7 @@ listGermanDictionaries().forEach(({ url }) =>
     if (typeof name === 'string' && name.trim()) deWordKeys.add(name.trim())
   }),
 )
-checkSimpleLibrary(DE_LIBRARY, deWordKeys, 'German')
+checkSimpleLibrary(DE_LIBRARY, deWordKeys, 'German', definitionsOf(listGermanDictionaries(), trimmedName))
 
 const idWordKeys = new Set()
 listIndonesianDictionaries().forEach(({ url }) =>
