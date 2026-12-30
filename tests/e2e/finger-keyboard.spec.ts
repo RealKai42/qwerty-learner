@@ -1,0 +1,160 @@
+import { openData, saveBackup } from './backup-helpers'
+import { setBefore } from './phone-helpers'
+import { type Page, expect, readWord, test } from './setup'
+
+const DICTATION = { isOpen: true, type: 'hideAll', openBy: 'user' }
+const ON = { isShowFingers: true }
+
+const keyboard = (page: Page) => page.getByTestId('finger-keyboard')
+const nextKeys = (page: Page) => keyboard(page).locator('[data-next]')
+const finger = (page: Page) => page.getByTestId('finger')
+
+async function open(page: Page, words: string[], storage: Record<string, unknown> = ON) {
+  await setBefore(page, storage)
+  // The fixture sets CET-4 on every load.
+  await page.addInitScript(() => localStorage.setItem('currentDict', '"cet6"'))
+  await page.route('**/dicts/CET6_T.json', (route) =>
+    route.fulfill({ json: words.map((name) => ({ name, trans: ['释义'], usphone: '', ukphone: '' })) }),
+  )
+  await page.goto('/')
+  await expect(page.locator('.tooltip-info')).toBeVisible()
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+}
+
+test('the keyboard is off at first, and the menu turns it on for good', async ({ page }) => {
+  await open(page, ['cancel', 'be'], {})
+  await expect(keyboard(page)).toHaveCount(0)
+  await page.getByRole('button', { name: '更多' }).click()
+  await page.getByRole('menuitemcheckbox', { name: '键盘提示' }).click()
+  await expect(keyboard(page)).toBeVisible()
+  await page.goto('/')
+  await expect(keyboard(page)).toBeVisible()
+  await openData(page)
+  expect((await saveBackup(page)).settings).toMatchObject({ isShowFingers: true })
+})
+
+test('it shows the next key, where the finger waits, and its name', async ({ page }) => {
+  await open(page, ['be on', 'cat'])
+  await expect(nextKeys(page)).toHaveText(['B'])
+  await expect(keyboard(page).locator('[data-home]')).toHaveText('F')
+  await expect(finger(page)).toHaveText('左手食指')
+  await page.keyboard.type('be')
+  await expect(finger(page)).toHaveText('拇指')
+  await expect(keyboard(page).locator('[data-home]')).toHaveCount(0)
+  await page.keyboard.type(' on')
+  await expect.poll(() => readWord(page)).toBe('cat')
+  await page.keyboard.type('c')
+  // A finger that waits on the key has no other one.
+  await expect(nextKeys(page)).toHaveText(['A'])
+  await expect(keyboard(page).locator('[data-home]')).toHaveCount(0)
+})
+
+test('after a mistake, the right key stays until the word starts over', async ({ page }) => {
+  await open(page, ['cancel', 'be'])
+  await page.keyboard.type('canc')
+  await expect(nextKeys(page)).toHaveText(['E'])
+  await page.evaluate(() => {
+    const seen: string[] = []
+    const read = () => seen.push(document.querySelector('[data-testid="finger-keyboard"] [data-next]')?.textContent ?? '')
+    new MutationObserver(read).observe(document.querySelector('[data-testid="finger-keyboard"]') as Element, {
+      subtree: true,
+      childList: true,
+      attributes: true,
+      characterData: true,
+    })
+    ;(window as Window & { __seen?: string[] }).__seen = seen
+  })
+  await page.keyboard.press('z')
+  await expect(nextKeys(page)).toHaveText(['C'])
+  const seen = await page.evaluate(() => (window as Window & { __seen?: string[] }).__seen)
+  expect(Array.from(new Set(seen))).toEqual(['E', 'C'])
+})
+
+test('dictation gives nothing away, until the answer is on show', async ({ page }) => {
+  await open(page, ['cancel', 'be'], { ...ON, wordDictationConfig: DICTATION })
+  await expect(finger(page)).toHaveText('默写时不提示')
+  await expect(nextKeys(page)).toHaveCount(0)
+  await page.keyboard.type('c')
+  await expect(nextKeys(page)).toHaveCount(0)
+  await page.keyboard.press('z')
+  await expect(nextKeys(page)).toHaveCount(0)
+  await page.keyboard.down('Tab')
+  await expect(nextKeys(page)).toHaveText(['C'])
+  await page.keyboard.up('Tab')
+  await expect(nextKeys(page)).toHaveCount(0)
+})
+
+test('with only the vowels hidden, the other letters have their key', async ({ page }) => {
+  await open(page, ['cat', 'be'], { ...ON, wordDictationConfig: { ...DICTATION, type: 'hideVowel' } })
+  await expect(nextKeys(page)).toHaveText(['C'])
+  await page.keyboard.type('c')
+  await expect(nextKeys(page)).toHaveCount(0)
+  await expect(finger(page)).toHaveText('默写时不提示')
+  await page.keyboard.type('a')
+  await expect(nextKeys(page)).toHaveText(['T'])
+})
+
+test('without the number of letters, and while listening, no key is lit either', async ({ page }) => {
+  await open(page, ['cat', 'be'], { ...ON, isLetterCountShown: false, wordDictationConfig: DICTATION })
+  for (const letter of 'ca') {
+    await page.keyboard.type(letter)
+    await expect(nextKeys(page)).toHaveCount(0)
+    await expect(finger(page)).toHaveText('默写时不提示')
+  }
+  await page.getByRole('button', { name: /^听写/ }).first().click()
+  await expect(finger(page)).toHaveText('听写时不提示')
+  await expect(nextKeys(page)).toHaveCount(0)
+})
+
+test('signs bring the numbers and Shift, which the other hand holds', async ({ page }) => {
+  await open(page, ['f(1)', 'be'])
+  await page.keyboard.type('f')
+  await expect(nextKeys(page)).toHaveText(['9 (', 'Shift'])
+  await expect(finger(page)).toHaveText('右手无名指，左手小指按住 Shift')
+  await page.keyboard.type('(')
+  await expect(nextKeys(page)).toHaveText(['1'])
+})
+
+test('a capital takes Shift only when the case matters', async ({ page }) => {
+  await open(page, ['Tom', 'be'], { ...ON, isIgnoreCase: false })
+  await expect(nextKeys(page)).toHaveText(['T', 'Shift'])
+  await page.keyboard.type('T')
+  await expect(nextKeys(page)).toHaveText(['O'])
+})
+
+test('Korean keeps its own keyboard, without a second switch', async ({ page }) => {
+  await setBefore(page, ON)
+  await page.addInitScript(() => localStorage.setItem('currentDict', '"yonsei-korean-1"'))
+  await page.goto('/')
+  await expect(page.getByTestId('letter-keyboard')).toBeVisible()
+  await expect(keyboard(page)).toHaveCount(0)
+  await page.getByRole('button', { name: '更多' }).click()
+  await expect(page.getByRole('menuitemcheckbox', { name: '深色模式' })).toBeVisible()
+  await expect(page.getByRole('menuitemcheckbox', { name: '键盘提示' })).toHaveCount(0)
+})
+
+for (const [width, height] of [
+  [1280, 800],
+  [1366, 650],
+  [1280, 600],
+]) {
+  test(`everything is in view at ${width}×${height}, and a tip does not lie on the keyboard`, async ({ page }) => {
+    await page.setViewportSize({ width, height })
+    await open(page, ['cancel', 'be'])
+    await expect(page.getByText('正确率')).toBeInViewport({ ratio: 1 })
+    const box = async () => (await keyboard(page).boundingBox()) as { x: number; y: number; width: number; height: number }
+    const before = await box()
+    for (let i = 0; i < 4; i++) {
+      await page.keyboard.press('z')
+      await page.waitForTimeout(400)
+    }
+    const tip = page.getByText(/一直输不对/)
+    await expect(tip).toBeVisible()
+    expect(await box()).toEqual(before)
+    const { y, height: tipHeight } = (await tip.boundingBox()) as { y: number; height: number }
+    expect(y + tipHeight <= before.y || y >= before.y + before.height).toBe(true)
+    const word = (await page.locator('.tooltip-info').boundingBox()) as { y: number }
+    if (y < word.y) expect(y + tipHeight).toBeLessThanOrEqual(word.y + 8)
+  })
+}

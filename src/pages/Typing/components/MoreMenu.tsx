@@ -5,7 +5,14 @@ import { Menu, MenuCheckboxItem, MenuContent, MenuItem, MenuSeparator, MenuTrigg
 import { TOOL_BUTTON, TOOL_ICON, TOOL_OFF } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { changeInterfaceLanguage } from '@/i18n'
-import { chapterReviewAtom, hintSoundsConfigAtom, isOpenDarkModeAtom, keySoundsConfigAtom } from '@/store'
+import {
+  canShowFingersAtom,
+  chapterReviewAtom,
+  hintSoundsConfigAtom,
+  isOpenDarkModeAtom,
+  isShowFingersAtom,
+  keySoundsConfigAtom,
+} from '@/store'
 import { canAutoReviewAtom, isAutoReviewAtom } from '@/store/autoReviewAtom'
 import { getChangelogUrl } from '@/utils/changelog'
 import { returnFocusIfTabbed } from '@/utils/hotkeys'
@@ -23,6 +30,7 @@ import IconHandFinger from '~icons/tabler/hand-finger'
 import IconAutoReview from '~icons/tabler/history'
 import IconInfo from '~icons/tabler/info-circle'
 import IconKeyboard from '~icons/tabler/keyboard'
+import IconKeyboardShow from '~icons/tabler/keyboard-show'
 import IconMoon from '~icons/tabler/moon'
 import IconNews from '~icons/tabler/news'
 import IconLanguage from '~icons/tabler/world'
@@ -40,6 +48,8 @@ export default function MoreMenu() {
   const [hintSoundsConfig, setHintSoundsConfig] = useAtom(hintSoundsConfigAtom)
   const [isOpenDarkMode, setIsOpenDarkMode] = useAtom(isOpenDarkModeAtom)
   const [isAutoReview, setIsAutoReview] = useAtom(isAutoReviewAtom)
+  const [isShowFingers, setIsShowFingers] = useAtom(isShowFingersAtom)
+  const canShowFingers = useAtomValue(canShowFingersAtom)
   const canAutoReview = useAtomValue(canAutoReviewAtom)
   const isInReview = useAtomValue(chapterReviewAtom) !== null
   const [isHandPositionOpen, setIsHandPositionOpen] = useState(false)
@@ -90,6 +100,9 @@ export default function MoreMenu() {
             onChange={(isOpen) => setHintSoundsConfig((old) => ({ ...old, isOpen }))}
           />
           <ToggleItem label={t('header.darkMode')} icon={IconMoon} checked={isOpenDarkMode} onChange={setIsOpenDarkMode} />
+          {canShowFingers && (
+            <ToggleItem label={t('fingerKeyboard.title')} icon={IconKeyboardShow} checked={isShowFingers} onChange={setIsShowFingers} />
+          )}
           <MenuSeparator />
           <MenuItem onSelect={() => navigate('/known-words', { state: nextPageState })}>
             <IconKnown className="h-4 w-4 text-muted-foreground" />

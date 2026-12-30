@@ -23,18 +23,27 @@ import {
   activeDictationConfigAtom,
   chapterReviewAtom,
   currentDictInfoAtom,
+  isIgnoreCaseAtom,
   isShowAnswerOnHoverAtom,
   isShowExampleAtom,
+  isShowKeyboardAtom,
   isShowPrevAndNextWordAtom,
+  isShowingFingersAtom,
   loopWordConfigAtom,
 } from '@/store'
 import type { Word } from '@/typings'
+import { needsAllRows } from '@/utils/fingers'
 import { isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { usesTextArea } from '@/utils/inputMethod'
 import { getPlainWord } from '@/utils/writtenWord'
 import { useAtom, useAtomValue } from 'jotai'
-import { memo, useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import type { CSSProperties } from 'react'
+import { memo, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+
+/** The same height for a short and a long sentence, as far as the window has the room, so that the keyboard stays where it is. */
+const ABOVE_KEYBOARD =
+  'group/keyboard flex w-full flex-col items-center justify-center min-h-[min(22rem,100vh-476px-var(--more-rows))] [@media(max-height:740px)]:min-h-[min(22rem,100vh-428px-var(--more-rows))]'
 
 type WordPanelProps = {
   /** How many words of the chapter are left out, because the user knows them. */
@@ -54,6 +63,15 @@ function WordPanel({ skippedCount }: WordPanelProps) {
   const [keyboardPlace, setKeyboardPlace] = useState<HTMLElement | null>(null)
   const [currentWordExerciseCount, setCurrentWordExerciseCount] = useState(0)
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
+  const isShowKeyboard = useAtomValue(isShowKeyboardAtom)
+  const isShowingFingers = useAtomValue(isShowingFingersAtom)
+  const hasKeyboard = isShowingFingers || (currentLanguage === 'ko' && isShowKeyboard)
+  // For all words of the chapter, so that the keyboard keeps its size.
+  const isIgnoreCase = useAtomValue(isIgnoreCaseAtom)
+  const isFullKeyboard = useMemo(
+    () => isShowingFingers && words.some(({ name }) => needsAllRows(name, isIgnoreCase)),
+    [isShowingFingers, words, isIgnoreCase],
+  )
   const isReviewing = useAtomValue(chapterReviewAtom) !== null
   const loopConfig = useAtomValue(loopWordConfigAtom)
   // A word that was just typed shows nothing about the memory.
@@ -162,7 +180,12 @@ function WordPanel({ skippedCount }: WordPanelProps) {
 
   return (
     <div className="flex h-full w-full flex-col items-center justify-center">
-      <div ref={neighboursRef} className="flex h-20 w-full shrink-0 grow-0 justify-between pt-5 pr-6 pl-16 lg:pr-10 lg:pl-24">
+      <div
+        ref={neighboursRef}
+        className={`flex h-20 w-full shrink-0 grow-0 justify-between pt-5 pr-6 pl-16 lg:pr-10 lg:pl-24 ${
+          hasKeyboard ? '[@media(max-height:640px)]:h-14 [@media(max-height:640px)]:pt-1' : ''
+        }`}
+      >
         {isShowPrevAndNextWord && isTyping && (
           <>
             <PrevAndNextWord type="prev" />
@@ -171,46 +194,53 @@ function WordPanel({ skippedCount }: WordPanelProps) {
         )}
       </div>
       <div className="flex w-full grow flex-col items-center justify-center">
-        {isWaitingForKeyboard && <KeyboardNotice onBrowse={canBrowse ? start : undefined} />}
-        {currentWord && (
-          <div className={isWaitingForKeyboard ? 'hidden' : 'relative flex w-full justify-center'}>
-            <ClickToStart
-              isTyping={isTyping}
-              text={t(hasStarted ? 'practice.continue' : isListening ? 'listening.start' : 'practice.start')}
-              onStart={start}
-            />
-            <div className="relative max-w-full px-12 lg:px-20 max-md:[&:lang(en)]:px-14">
-              {/* The next practice can begin with the word on show. What was typed of it belongs to the one before. */}
-              <WordComponent
-                key={`${practiceId}-${wordComponentKey}`}
-                word={currentWord}
-                willRepeat={currentWordExerciseCount < loopWordTimes - 1}
-                onFinish={onFinish}
-                typeLetterRef={typeLetterRef}
-                onMarkedKnown={onMarkedKnown}
-                onMeaningDue={setExplainedWord}
-                keyboardPlace={keyboardPlace}
+        <div
+          data-keyboard={hasKeyboard || undefined}
+          className={hasKeyboard ? ABOVE_KEYBOARD : 'contents'}
+          style={{ '--more-rows': isFullKeyboard ? '38px' : '0px' } as CSSProperties}
+        >
+          {isWaitingForKeyboard && <KeyboardNotice onBrowse={canBrowse ? start : undefined} />}
+          {currentWord && (
+            <div className={isWaitingForKeyboard ? 'hidden' : 'relative flex w-full justify-center'}>
+              <ClickToStart
+                isTyping={isTyping}
+                text={t(hasStarted ? 'practice.continue' : isListening ? 'listening.start' : 'practice.start')}
+                onStart={start}
               />
-              <Translation
-                word={currentWord}
-                trans={currentWord.trans.join('；')}
-                showTrans={shouldShowTranslation}
-                onHoverChange={handleShowTranslation}
-              />
-              {isShowExample && !isListening && (
-                <Example
+              <div className="relative max-w-full px-12 lg:px-20 max-md:[&:lang(en)]:px-14">
+                {/* The next practice can begin with the word on show. What was typed of it belongs to the one before. */}
+                <WordComponent
+                  key={`${practiceId}-${wordComponentKey}`}
                   word={currentWord}
-                  words={words}
-                  showTrans={shouldShowTranslation}
-                  isWordHidden={isDictation && !isPeeking}
-                  onHide={hideExample}
-                  onLook={setIsOnHint}
+                  willRepeat={currentWordExerciseCount < loopWordTimes - 1}
+                  onFinish={onFinish}
+                  typeLetterRef={typeLetterRef}
+                  onMarkedKnown={onMarkedKnown}
+                  onMeaningDue={setExplainedWord}
+                  keyboardPlace={keyboardPlace}
+                  isFullKeyboard={isFullKeyboard}
                 />
-              )}
-              <StudyNotesPeek word={currentWord} isOpen={isLooking} />
+                <Translation
+                  word={currentWord}
+                  trans={currentWord.trans.join('；')}
+                  showTrans={shouldShowTranslation}
+                  onHoverChange={handleShowTranslation}
+                />
+                {isShowExample && !isListening && (
+                  <Example
+                    word={currentWord}
+                    words={words}
+                    showTrans={shouldShowTranslation}
+                    isWordHidden={isDictation && !isPeeking}
+                    onHide={hideExample}
+                    onLook={setIsOnHint}
+                  />
+                )}
+                <StudyNotesPeek word={currentWord} isOpen={isLooking} />
+              </div>
             </div>
-          </div>
-        )}
+          )}
+        </div>
         {!isWaitingForKeyboard && (
           <div
             ref={setKeyboardPlace}

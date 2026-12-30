@@ -1,5 +1,6 @@
 import { chooseRandomLetters, isLetterHidden } from '../../../../hiddenLetters'
 import { ANSWER_PAUSE, MISTAKES_TO_ANSWER, MISTAKES_TO_MEANING, useLateSound, useListeningRepeat } from '../../../../listening'
+import FingerKeyboard from '../FingerKeyboard'
 import type { WordUpdateAction } from '../InputHandler'
 import InputHandler from '../InputHandler'
 import LetterKeyboard from '../LetterKeyboard'
@@ -39,6 +40,7 @@ import {
   isKunreiShikiEnabledAtom,
   isLetterCountHiddenAtom,
   isShowAnswerOnHoverAtom,
+  isShowingFingersAtom,
   isTextSelectableAtom,
   phoneticConfigAtom,
   pronunciationConfigAtom,
@@ -52,6 +54,7 @@ import { keepInterruptedWord } from '@/utils/db/interruptedWords'
 import type { IWordRecord } from '@/utils/db/record'
 import type { WordDraft } from '@/utils/db/wordDraft'
 import { createWordDraft } from '@/utils/db/wordDraft'
+import { getCharToPress } from '@/utils/fingers'
 import { keyOfHangul, splitHangul } from '@/utils/hangul'
 import { formatHotkey, isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { readImePunctuation } from '@/utils/inputMethod'
@@ -120,6 +123,8 @@ type WordComponentProps = {
   /** While the user listens: the meaning may be on show now. Stays the same function. */
   onMeaningDue: (word: Word) => void
   keyboardPlace: HTMLElement | null
+  /** The keyboard has the numbers and signs too. */
+  isFullKeyboard: boolean
 }
 
 export default function WordComponent({
@@ -130,6 +135,7 @@ export default function WordComponent({
   onMarkedKnown,
   onMeaningDue,
   keyboardPlace,
+  isFullKeyboard,
 }: WordComponentProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
@@ -188,6 +194,7 @@ export default function WordComponent({
   const currentLanguageCategory = useAtomValue(currentDictInfoAtom).languageCategory
   const isKunreiShikiEnabled = useAtomValue(isKunreiShikiEnabledAtom)
   const currentChapter = useAtomValue(currentChapterAtom)
+  const isShowingFingers = useAtomValue(isShowingFingersAtom)
   const isLetterCountHidden = useAtomValue(isLetterCountHiddenAtom)
   const { foreignFont } = useAtomValue(fontSizeConfigAtom)
 
@@ -1002,10 +1009,14 @@ export default function WordComponent({
   /** For the keyboard under the word. A hidden letter is not given away there either. */
   const getNextKey = () => {
     const { keysToPass } = wordState
-    const at = wordState.inputWord.length - (keysToPass > 0 ? 1 : 0)
+    const typedCount = wordState.inputWord.length
+    // A mistake is on show for a moment before the word starts over. The right key stays until then.
+    const isMistakeOnShow = !canCorrectInput && wordState.letterStates[typedCount - 1] === 'wrong'
+    const at = typedCount - (keysToPass > 0 || isMistakeOnShow ? 1 : 0)
     const letter = wordState.displayWord[at]
     if (letter === undefined || wordState.isFinished || !isLetterGiven(at)) return undefined
     if (letter === EXPLICIT_SPACE) return ' '
+    if (currentLanguage !== 'ko') return getCharToPress(letter, wordState.openKeys.typed.length, isIgnoreCase)
     const letters = splitHangul(letter)
     const next = letters[keysToPass > 0 ? letters.length - keysToPass : wordState.openKeys.typed.length]
     return keyOfHangul(next ?? '') ?? letter.toLowerCase()
@@ -1102,11 +1113,25 @@ export default function WordComponent({
         </div>
       </div>
       {currentLanguage === 'ko' && keyboardPlace && createPortal(<LetterKeyboard nextKey={getNextKey()} />, keyboardPlace)}
+      {isShowingFingers &&
+        keyboardPlace &&
+        createPortal(
+          <FingerKeyboard
+            nextChar={getNextKey()}
+            note={
+              wordDictationConfig.isOpen && !wordState.isFinished
+                ? t(isListening ? 'fingerKeyboard.listening' : 'fingerKeyboard.dictation')
+                : ''
+            }
+            isFull={isFullKeyboard}
+          />,
+          keyboardPlace,
+        )}
       {hint && (
-        // Placed below the translation by the word panel, so that the word does not move.
+        // Placed below the translation by the word panel, so that the word does not move. In a low window, the keyboard is there.
         <p
           role="status"
-          className="absolute top-full left-1/2 mt-3 w-max max-w-[calc(100vw-4rem)] -translate-x-1/2 text-center text-sm text-muted-foreground"
+          className="absolute top-full left-1/2 mt-3 w-max max-w-[calc(100vw-4rem)] -translate-x-1/2 text-center text-sm text-muted-foreground [@media(max-height:800px)]:group-data-keyboard/keyboard:-top-3 [@media(max-height:800px)]:group-data-keyboard/keyboard:mt-0"
         >
           {hint}
         </p>

@@ -1,3 +1,4 @@
+import { HEIGHT, KEY as KEY_SHAPE, NEXT_KEY, SPACE_HEIGHT } from './keys'
 import { Button } from '@/components/ui/button'
 import { isShowKeyboardAtom } from '@/store'
 import { HANGUL_KEYS } from '@/utils/hangul'
@@ -7,10 +8,7 @@ import { useTranslation } from 'react-i18next'
 import IconKeyboard from '~icons/tabler/keyboard'
 
 const ROWS = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm']
-const KEY =
-  'relative flex w-9 items-center justify-center rounded-md text-[15px] leading-none [@media(max-height:740px)]:w-7 [@media(max-height:740px)]:text-sm'
-const HEIGHT = 'h-9 [@media(max-height:800px)]:h-8 [@media(max-height:740px)]:h-7!'
-const NEXT_KEY = 'bg-primary text-primary-foreground'
+const KEY = `relative w-9 text-[15px] [@media(max-height:740px)]:w-7 [@media(max-height:740px)]:text-sm ${KEY_SHAPE}`
 const OTHER_KEY = 'key-cap text-secondary-foreground'
 
 type LetterKeyboardProps = {
@@ -51,7 +49,7 @@ function LetterKeyboard({ nextKey }: LetterKeyboardProps) {
           ))}
           <span
             data-next={nextKey === ' ' || undefined}
-            className={`${KEY} h-6 w-52! [@media(max-height:740px)]:h-4 ${nextKey === ' ' ? NEXT_KEY : OTHER_KEY}`}
+            className={`${KEY} ${SPACE_HEIGHT} w-52! ${nextKey === ' ' ? NEXT_KEY : OTHER_KEY}`}
           />
         </div>
       )}
