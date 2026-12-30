@@ -373,6 +373,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['云原生', 'Kubernetes', 'K8s', '分布式', '全栈'], ids: ['modern-fullstack-cloud'] },
   { words: ['Git', 'Docker', '命令行'], ids: ['modern-dev-cli'] },
   { words: ['TS', 'React', 'Hooks'], ids: ['typescript-react-api'] },
+  { words: ['不规则动词', '过去式', '过去分词', '动词变化', '动词三态', '动词过去式'], ids: ['irregular-verbs'] },
   { words: ['动词短语', '短语动词', '固定搭配'], ids: ['phrasal-verbs-core', 'golden-collocations'] },
   { words: ['形近词', '易混词', '近形词'], ids: ['confusable-words-pairs'] },
   { words: ['词根', '词缀', '词根家族'], ids: ['word-roots-families'] },

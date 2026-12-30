@@ -42,6 +42,7 @@
     "职场实战": "Workplace",
     "CLI": "CLI",
     "TypeScript": "TypeScript",
+    "动词变化": "Verb forms",
     "短语搭配": "Phrases & collocations",
     "口语": "Spoken English",
     "易混辨析": "Confusable words",
@@ -2364,6 +2365,10 @@
       "name": "Modern TypeScript & React APIs",
       "description": "TypeScript utility types, React 18/19 hooks, and modern Web/ECMAScript built-in APIs"
     },
+    "irregular-verbs": {
+      "name": "Irregular verbs",
+      "description": "Base form, past simple and past participle typed together, grouped by pattern"
+    },
     "phrasal-verbs-core": {
       "name": "Essential English phrasal verbs",
       "description": "High-frequency phrasal verbs organized by theme and core verb, with definitions and phonetics"
@@ -2661,7 +2666,7 @@
     "湘少版 新教材": "Xiangshao, new edition",
     "闽教版 新教材": "Minjiao, new edition",
     "人教精通版 新教材": "PEP Jingtong, new edition",
-    "短语 · 句型": "Phrases & sentences",
+    "动词变化 · 短语 · 句型": "Verb forms, phrases & sentences",
     "生活 · 场景": "Everyday scenes"
   }
 }

@@ -2416,6 +2416,23 @@
       ],
       "k": "use",
       "m": "计算机语境中 add 可作名词，指一次加法。"
+    },
+    {
+      "for": [
+        "v. 增加，添加"
+      ],
+      "en": "Add the numbers.",
+      "zh": "把这些数字加起来。",
+      "c": [
+        [
+          "add the numbers",
+          "把数字相加"
+        ],
+        [
+          "add a word",
+          "加一个词"
+        ]
+      ]
     }
   ],
   "addition": [
@@ -2623,6 +2640,30 @@
         [
           "email address",
           "电子邮箱地址"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 地址；网址"
+      ],
+      "en": "I wrote down the address for you.",
+      "zh": "我把地址写下来给你。",
+      "tatoeba": {
+        "id": 2541024,
+        "author": "CK",
+        "zhId": 6216622,
+        "zhAuthor": "verdastelo9604",
+        "edited": true
+      },
+      "c": [
+        [
+          "email address",
+          "电子邮箱地址"
+        ],
+        [
+          "home address",
+          "家庭住址"
         ]
       ]
     }
@@ -11441,7 +11482,7 @@
     },
     {
       "for": [
-        "n. 窗帘；百叶窗"
+        "adj. 失明的；n. 窗帘；百叶窗"
       ],
       "en": "Please pull down the blind. The sun is too bright.",
       "zh": "请把百叶窗拉下来，阳光太刺眼了。",
@@ -16360,7 +16401,6 @@
   "can": [
     {
       "for": [
-        "n.罐头",
         "罐子",
         "金属罐"
       ],
@@ -16438,6 +16478,25 @@
       ],
       "k": "use",
       "m": "情态动词后接动词原形，不加 to。"
+    },
+    {
+      "for": [
+        "v. 能；会；可以；n. 罐头"
+      ],
+      "en": "I can swim very well.",
+      "zh": "我游泳游得很好。",
+      "c": [
+        [
+          "can swim",
+          "会游泳"
+        ],
+        [
+          "Can I help you?",
+          "要我帮忙吗？"
+        ]
+      ],
+      "k": "use",
+      "m": "can 后接动词原形；否定是 can't。"
     }
   ],
   "cancellation": [
@@ -31135,7 +31194,7 @@
   "dark": [
     {
       "for": [
-        "adj. 深色的",
+        "adj. 深色的；黑暗的；n. 黑暗；天黑",
         "深色"
       ],
       "en": "She wore a dark blue dress to the party.",
@@ -38109,6 +38168,30 @@
       ],
       "k": "diff",
       "m": "driver 是驱动程序，drive 是磁盘驱动器。"
+    },
+    {
+      "for": [
+        "n. 司机"
+      ],
+      "en": "I spoke to the bus driver.",
+      "zh": "我跟公交车司机说过话。",
+      "tatoeba": {
+        "id": 12099612,
+        "author": "CK",
+        "zhId": 13259076,
+        "zhAuthor": "mimosawang",
+        "edited": true
+      },
+      "c": [
+        [
+          "taxi driver",
+          "出租车司机"
+        ],
+        [
+          "bus driver",
+          "公交车司机"
+        ]
+      ]
     }
   ],
   "driving": [
@@ -45024,6 +45107,23 @@
       ],
       "k": "diff",
       "m": "此处指数额巨大，不是口语的“极好的”"
+    },
+    {
+      "for": [
+        "adj. 极好的；int. 太棒了"
+      ],
+      "en": "What a fantastic kite!",
+      "zh": "多棒的风筝呀！",
+      "c": [
+        [
+          "a fantastic day",
+          "很棒的一天"
+        ],
+        [
+          "look fantastic",
+          "看起来棒极了"
+        ]
+      ]
     }
   ],
   "fantastically": [
@@ -50406,7 +50506,7 @@
     },
     {
       "for": [
-        "adj. 空闲的；免费的；自由的"
+        "adj. 空闲的；免费的；自由的；adv. 免费地"
       ],
       "en": "Are you free this evening?",
       "zh": "你今晚有空吗？",
@@ -54884,7 +54984,7 @@
     {
       "for": [
         "adv.介绍，指南，手册",
-        "n. 导游；旅游指南",
+        "n. 导游；旅游指南；v. 带领；指引",
         "n.指南；手册"
       ],
       "en": "This travel guide lists the best restaurants in town.",
@@ -55901,7 +56001,7 @@
     },
     {
       "for": [
-        "adj. 困难的；硬的"
+        "adj. 困难的；硬的；adv. 努力地"
       ],
       "en": "This question is too hard for me.",
       "zh": "这道题对我来说太难了。",
@@ -57657,8 +57757,7 @@
     },
     {
       "for": [
-        "v. 租用",
-        "v. 租用；雇用"
+        "v. 租用；雇用；n. 租用"
       ],
       "en": "We hired a car for the weekend.",
       "zh": "我们租了一辆车过周末。",
@@ -65170,7 +65269,7 @@
   "kind": [
     {
       "for": [
-        "adj. 友善的",
+        "adj. 友善的；n. 种类",
         "adj.和蔼的",
         "仁慈的",
         "体贴的",
@@ -68067,6 +68166,7 @@
         "n. 【英】电梯",
         "电梯",
         "电梯；也作 elevator",
+        "n. 电梯；搭便车；v. 举起；抬起",
         "n. 升降梯"
       ],
       "en": "The lift is out of order, so we took the stairs.",
@@ -68156,8 +68256,7 @@
     {
       "for": [
         "adj. 轻松的；少量的；浅色的；v. 点燃",
-        "adj. 浅色的",
-        "浅色"
+        "adj. 浅色的；轻的；n. 光；灯；v. 点燃"
       ],
       "en": "She painted the walls light blue.",
       "zh": "她把墙刷成了浅蓝色。",
@@ -72790,6 +72889,23 @@
         [
           "market a new app",
           "推广新应用"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 市场"
+      ],
+      "en": "Mom buys fish at the market.",
+      "zh": "妈妈在市场上买鱼。",
+      "c": [
+        [
+          "go to the market",
+          "去市场"
+        ],
+        [
+          "a fish market",
+          "鱼市"
         ]
       ]
     }
@@ -85267,6 +85383,30 @@
       ],
       "k": "use",
       "m": "a party to 表示协议或事件的参与方，后接 to。"
+    },
+    {
+      "for": [
+        "n. 聚会；派对"
+      ],
+      "en": "We would like you to come to our party.",
+      "zh": "我们希望你能来参加我们的聚会。",
+      "tatoeba": {
+        "id": 262693,
+        "author": "CK",
+        "zhId": 5591016,
+        "zhAuthor": "verdastelo9604",
+        "edited": true
+      },
+      "c": [
+        [
+          "a birthday party",
+          "生日聚会"
+        ],
+        [
+          "have a party",
+          "开派对"
+        ]
+      ]
     }
   ],
   "pass": [
@@ -85552,7 +85692,7 @@
     },
     {
       "for": [
-        "prep. （几点）过；经过"
+        "prep. （几点）过；经过；n. 过去；adj. 过去的"
       ],
       "en": "We walked past the school.",
       "zh": "我们走路经过了学校。",
@@ -108984,6 +109124,30 @@
       ],
       "k": "use",
       "m": "熟词僻义：判决、判刑。"
+    },
+    {
+      "for": [
+        "n. 句子"
+      ],
+      "en": "There is a mistake in the sentence.",
+      "zh": "这个句子有一个错误。",
+      "tatoeba": {
+        "id": 2621245,
+        "author": "bekindtoall",
+        "zhId": 2776395,
+        "zhAuthor": "GlossaMatik",
+        "edited": true
+      },
+      "c": [
+        [
+          "complete sentence",
+          "完整的句子"
+        ],
+        [
+          "write a sentence",
+          "写一个句子"
+        ]
+      ]
     }
   ],
   "sentinel": [
@@ -111571,7 +111735,7 @@
     },
     {
       "for": [
-        "n. 演出；展览"
+        "v. 给……看；展示；n. 演出；节目"
       ],
       "en": "We hope you will enjoy the show.",
       "zh": "我们希望你喜欢这场表演。",
@@ -112404,7 +112568,7 @@
     },
     {
       "for": [
-        "prep. 自……以后"
+        "prep. 自……以后；conj. 自……以后"
       ],
       "en": "I have lived here since I was a child.",
       "zh": "我从小就住在这里。",
@@ -119877,6 +120041,24 @@
       ],
       "k": "diff",
       "m": "stop doing停止做；stop to do停下去做"
+    },
+    {
+      "for": [
+        "v. 停止；停下"
+      ],
+      "en": "The bus stops here.",
+      "zh": "公交车停在这里。",
+      "form": "stops",
+      "c": [
+        [
+          "stop the car",
+          "停车"
+        ],
+        [
+          "stop running",
+          "别跑了"
+        ]
+      ]
     }
   ],
   "storage": [
@@ -122277,7 +122459,7 @@
     {
       "for": [
         "A suit is a set of clothes consisting of a jacket and pants or skirt that match.",
-        "n. 西服",
+        "n. 西服；v. 适合",
         "n. 西服／套装",
         "n. 西装",
         "n. 套装",
@@ -155915,26 +156097,18 @@
       "for": [
         "n. 人"
       ],
-      "en": "Opinions vary from person to person.",
-      "zh": "观点因人而异。",
-      "tatoeba": {
-        "id": 269908,
-        "author": "CM",
-        "zhId": 1695461,
-        "zhAuthor": "sadhen"
-      },
+      "en": "Only one person can ride this bike.",
+      "zh": "这辆自行车只能一个人骑。",
       "c": [
         [
-          "a kind person",
-          "善良的人"
+          "a nice person",
+          "友好的人"
         ],
         [
-          "per person",
-          "每人"
+          "one person",
+          "一个人"
         ]
-      ],
-      "k": "use",
-      "m": "复数常用 people；persons 多见于法律和告示"
+      ]
     }
   ],
   "eat": [
@@ -157064,6 +157238,448 @@
       ],
       "k": "split",
       "m": "port（搬运）+er（人）。"
+    }
+  ],
+  "an": [
+    {
+      "for": [
+        "art. 一（个）（用在元音音素前）"
+      ],
+      "en": "I have an apple and a pear.",
+      "zh": "我有一个苹果和一个梨。",
+      "c": [
+        [
+          "an egg",
+          "一个鸡蛋"
+        ],
+        [
+          "an orange",
+          "一个橙子"
+        ]
+      ]
+    }
+  ],
+  "its": [
+    {
+      "for": [
+        "det. 它的；pron. 它的（东西）"
+      ],
+      "en": "The dog is in its house.",
+      "zh": "小狗在它的屋子里。",
+      "c": [
+        [
+          "its tail",
+          "它的尾巴"
+        ],
+        [
+          "its name",
+          "它的名字"
+        ]
+      ]
+    }
+  ],
+  "his": [
+    {
+      "for": [
+        "det. 他的；pron. 他的（东西）"
+      ],
+      "en": "This is his bike.",
+      "zh": "这是他的自行车。",
+      "c": [
+        [
+          "his name",
+          "他的名字"
+        ],
+        [
+          "his bag",
+          "他的包"
+        ]
+      ]
+    }
+  ],
+  "jellyfish": [
+    {
+      "for": [
+        "n. 水母"
+      ],
+      "en": "Look at the jellyfish in the sea!",
+      "zh": "看海里的水母！",
+      "c": [
+        [
+          "a pink jellyfish",
+          "粉色的水母"
+        ]
+      ]
+    }
+  ],
+  "she": [
+    {
+      "for": [
+        "pron. 她"
+      ],
+      "en": "She is my sister.",
+      "zh": "她是我姐姐。",
+      "c": [
+        [
+          "she is",
+          "她是"
+        ],
+        [
+          "she has",
+          "她有"
+        ]
+      ]
+    }
+  ],
+  "goodbye": [
+    {
+      "for": [
+        "int. 再见"
+      ],
+      "en": "I'm afraid I must say goodbye.",
+      "zh": "恐怕我得告辞了。",
+      "tatoeba": {
+        "id": 245223,
+        "author": "CM",
+        "zhId": 885677,
+        "zhAuthor": "Martha",
+        "edited": true
+      },
+      "c": [
+        [
+          "say goodbye to",
+          "向……告别"
+        ],
+        [
+          "wave goodbye",
+          "挥手告别"
+        ]
+      ],
+      "k": "split",
+      "m": "源自 God be with ye 的缩合。"
+    }
+  ],
+  "grape": [
+    {
+      "for": [
+        "n. 葡萄"
+      ],
+      "en": "That isn't wine. It's grape juice.",
+      "zh": "这不是葡萄酒，是葡萄汁。",
+      "tatoeba": {
+        "id": 4904143,
+        "author": "Shangri_La93",
+        "zhId": 8824099,
+        "zhAuthor": "xjjAstrus",
+        "edited": true
+      },
+      "c": [
+        [
+          "a bunch of grapes",
+          "一串葡萄"
+        ],
+        [
+          "grape juice",
+          "葡萄汁"
+        ]
+      ]
+    }
+  ],
+  "people": [
+    {
+      "for": [
+        "n. 人；人们"
+      ],
+      "en": "Without water, people couldn't live.",
+      "zh": "没有水，人就活不下去。",
+      "tatoeba": {
+        "id": 10495902,
+        "author": "CK",
+        "zhId": 13549462,
+        "zhAuthor": "LeviHighway",
+        "edited": true
+      },
+      "c": [
+        [
+          "young people",
+          "年轻人"
+        ],
+        [
+          "a lot of people",
+          "很多人"
+        ]
+      ]
+    }
+  ],
+  "wow": [
+    {
+      "for": [
+        "int. 哇；呀"
+      ],
+      "en": "Wow! It's been a long time.",
+      "zh": "哇！好久不见了。",
+      "tatoeba": {
+        "id": 417020,
+        "author": "CK",
+        "zhId": 872387,
+        "zhAuthor": "Martha",
+        "edited": true
+      },
+      "c": [
+        [
+          "wow, that's great",
+          "哇，太棒了"
+        ]
+      ]
+    }
+  ],
+  "shark": [
+    {
+      "for": [
+        "n. 鲨鱼"
+      ],
+      "en": "A shark attacked the swimmer.",
+      "zh": "一条鲨鱼袭击了那名游泳者。",
+      "c": [
+        [
+          "great white shark",
+          "大白鲨"
+        ],
+        [
+          "shark attack",
+          "鲨鱼袭击"
+        ]
+      ]
+    }
+  ],
+  "frightened": [
+    {
+      "for": [
+        "adj. 害怕的；受惊的"
+      ],
+      "en": "The frightened cat hid under the bed.",
+      "zh": "受惊的猫躲到了床底下。",
+      "c": [
+        [
+          "be frightened of",
+          "害怕……"
+        ],
+        [
+          "a frightened cat",
+          "受惊的猫"
+        ]
+      ]
+    }
+  ],
+  "cartoon": [
+    {
+      "for": [
+        "n. 动画片；漫画"
+      ],
+      "en": "My children love to watch cartoons on Saturday mornings.",
+      "zh": "我的孩子喜欢在周六早上看卡通片。",
+      "form": "cartoons",
+      "c": [
+        [
+          "cartoon character",
+          "卡通人物"
+        ],
+        [
+          "watch cartoons",
+          "看动画片"
+        ]
+      ]
+    }
+  ],
+  "cheap": [
+    {
+      "for": [
+        "adj. 便宜的"
+      ],
+      "en": "It is cheap to take the subway in Beijing.",
+      "zh": "在北京坐地铁很便宜。",
+      "tatoeba": {
+        "id": 4937121,
+        "author": "warrenbisch",
+        "zhId": 1746076,
+        "zhAuthor": "sadhen",
+        "edited": true
+      },
+      "c": [
+        [
+          "a cheap hotel",
+          "便宜的旅馆"
+        ],
+        [
+          "cheap tickets",
+          "便宜的票"
+        ]
+      ],
+      "k": "diff",
+      "m": "cheap 可含劣质意，inexpensive 较中性"
+    }
+  ],
+  "hate": [
+    {
+      "for": [
+        "v. 讨厌；恨"
+      ],
+      "en": "I hate the taste of ginger.",
+      "zh": "我讨厌姜的味道。",
+      "tatoeba": {
+        "id": 10164898,
+        "author": "ddnktr",
+        "zhId": 10752804,
+        "zhAuthor": "GlossaMatik",
+        "edited": true
+      },
+      "c": [
+        [
+          "hate doing sth.",
+          "讨厌做某事"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "v. 不喜欢；厌恶；讨厌"
+      ],
+      "en": "I hate the taste of ginger.",
+      "zh": "我讨厌姜的味道。",
+      "tatoeba": {
+        "id": 10164898,
+        "author": "ddnktr",
+        "zhId": 10752804,
+        "zhAuthor": "GlossaMatik",
+        "edited": true
+      },
+      "c": [
+        [
+          "hate doing sth.",
+          "讨厌做某事"
+        ]
+      ]
+    }
+  ],
+  "student": [
+    {
+      "for": [
+        "n. 学生"
+      ],
+      "en": "Are you a teacher or a student?",
+      "zh": "你是老师还是学生？",
+      "tatoeba": {
+        "id": 370763,
+        "author": "saeb",
+        "zhId": 4264871,
+        "zhAuthor": "notabene",
+        "edited": true
+      },
+      "c": [
+        [
+          "a new student",
+          "新学生"
+        ],
+        [
+          "a good student",
+          "好学生"
+        ]
+      ]
+    }
+  ],
+  "sugar": [
+    {
+      "for": [
+        "n. 糖"
+      ],
+      "en": "How much sugar do we need?",
+      "zh": "我们需要多少糖？",
+      "tatoeba": {
+        "id": 2535323,
+        "author": "Amastan",
+        "zhId": 5414482,
+        "zhAuthor": "egg0073",
+        "edited": true
+      },
+      "c": [
+        [
+          "a spoonful of sugar",
+          "一勺糖"
+        ],
+        [
+          "brown sugar",
+          "红糖"
+        ]
+      ]
+    }
+  ],
+  "traffic": [
+    {
+      "for": [
+        "n. 交通；来往车辆"
+      ],
+      "en": "There's probably been a traffic accident.",
+      "zh": "可能发生交通事故了吧。",
+      "tatoeba": {
+        "id": 737181,
+        "author": "CM",
+        "zhId": 737180,
+        "zhAuthor": "GlossaMatik",
+        "edited": true
+      },
+      "c": [
+        [
+          "heavy traffic",
+          "交通拥挤"
+        ],
+        [
+          "traffic jam",
+          "交通堵塞"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "n. 交通"
+      ],
+      "en": "There's probably been a traffic accident.",
+      "zh": "可能发生交通事故了吧。",
+      "tatoeba": {
+        "id": 737181,
+        "author": "CM",
+        "zhId": 737180,
+        "zhAuthor": "GlossaMatik",
+        "edited": true
+      },
+      "c": [
+        [
+          "heavy traffic",
+          "交通拥挤"
+        ],
+        [
+          "traffic jam",
+          "交通堵塞"
+        ]
+      ]
+    }
+  ],
+  "castle": [
+    {
+      "for": [
+        "n. 城堡"
+      ],
+      "en": "I can see an old castle on the hill.",
+      "zh": "我能看见山上有一座古老的城堡。",
+      "c": [
+        [
+          "sand castle",
+          "沙堡"
+        ],
+        [
+          "an old castle",
+          "古老的城堡"
+        ]
+      ]
     }
   ]
 }

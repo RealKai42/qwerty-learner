@@ -1079,8 +1079,8 @@ export const dictionaryTabs: DictionaryTab[] = [
         ],
       },
       {
-        name: '短语 · 句型',
-        items: ['phrasal-verbs-core', 'golden-collocations', 'global-media-idioms'],
+        name: '动词变化 · 短语 · 句型',
+        items: ['irregular-verbs', 'phrasal-verbs-core', 'golden-collocations', 'global-media-idioms'],
       },
       {
         name: '词根词缀',

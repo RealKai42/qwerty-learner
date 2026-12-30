@@ -1416,7 +1416,7 @@ const internationalExam: DictionaryResource[] = [
     category: '国际考试',
     tags: ['PET'],
     url: '/dicts/pet-vacabulary-list-2024.json',
-    length: 3662,
+    length: 3665,
     language: 'en',
     languageCategory: 'en',
   },
@@ -7870,6 +7870,17 @@ const indonesianDicts: DictionaryResource[] = [
  */
 // 精选实用英语与句型专题
 const curatedEnglish: DictionaryResource[] = [
+  {
+    id: 'irregular-verbs',
+    name: '不规则动词表',
+    description: '原形、过去式、过去分词连着打，如 go went gone，按变化规律排列',
+    category: '英语学习',
+    tags: ['动词变化'],
+    url: '/dicts/irregular-verbs.json',
+    length: 181,
+    language: 'en',
+    languageCategory: 'en',
+  },
   {
     id: 'phrasal-verbs-core',
     name: '英语高频动词短语精选',

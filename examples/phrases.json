@@ -16510,7 +16510,17 @@
   },
   "go to sleep": {
     "en": "The baby refused to go to sleep until her mother sang.",
-    "zh": "直到妈妈唱起歌来，宝宝才肯入睡。"
+    "zh": "直到妈妈唱起歌来，宝宝才肯入睡。",
+    "other": [
+      {
+        "for": [
+          "睡着；入睡"
+        ],
+        "en": "The baby can't go to sleep.",
+        "zh": "宝宝睡不着。",
+        "none": "见例句"
+      }
+    ]
   },
   "go under": {
     "en": "The family business nearly went under last year.",
@@ -43914,9 +43924,9 @@
     "zh": "你不应该拿别人的外貌开玩笑。"
   },
   "make made made": {
-    "en": "They make wooden toys in this small factory.",
-    "zh": "他们在这家小工厂里制作木制玩具。",
-    "form": "make"
+    "en": "She made a cake for his birthday.",
+    "zh": "她为他的生日做了一个蛋糕。",
+    "form": "made"
   },
   "make my bed": {
     "en": "I always make my bed before going to school.",
@@ -45766,9 +45776,9 @@
     "zh": "孩子们手牵着手穿过繁忙的街道。"
   },
   "hold held held": {
-    "en": "Please hold the baby carefully while I open the door.",
-    "zh": "我开门时，请小心抱好宝宝。",
-    "form": "hold"
+    "en": "She held the baby in her arms.",
+    "zh": "她把宝宝抱在怀里。",
+    "form": "held"
   },
   "hold sth up": {
     "en": "Please hold your card up so everyone can see it.",
@@ -46080,13 +46090,9 @@
     "zh": "请致电酒店，确认您的预订。"
   },
   "give gave given": {
-    "en": "Please give what you can; others gave, and we were given hope.",
-    "zh": "请尽你所能付出吧；别人曾经给予，我们也因此得到了希望。",
-    "form": [
-      "give",
-      "gave",
-      "given"
-    ]
+    "en": "He gave me a book for my birthday.",
+    "zh": "我过生日时他给了我一本书。",
+    "form": "gave"
   },
   "give into": {
     "en": "Parents should not give into every demand their children make.",
@@ -47068,12 +47074,9 @@
     "zh": "出现状况时，司机必须快速思考。"
   },
   "think thought thought": {
-    "en": "I think he is right, though I once thought otherwise.",
-    "zh": "我认为他是对的，尽管我曾经不这么想。",
-    "form": [
-      "think",
-      "thought"
-    ]
+    "en": "I thought the film was very good.",
+    "zh": "我觉得那部电影很好看。",
+    "form": "thought"
   },
   "thinking pattern": {
     "en": "Learning a new language can change your thinking pattern.",
@@ -47184,13 +47187,9 @@
     "zh": "员工周五可以穿牛仔裤。"
   },
   "wear wore worn": {
-    "en": "I wear boots now; I wore them before they looked worn.",
-    "zh": "我现在穿着靴子；在它们显旧之前我就一直穿。",
-    "form": [
-      "wear",
-      "wore",
-      "worn"
-    ]
+    "en": "She wore a blue dress to the party.",
+    "zh": "她穿着一条蓝裙子去了聚会。",
+    "form": "wore"
   },
   "weather forecast": {
     "en": "The weather forecast says it will rain tomorrow afternoon.",
@@ -50064,12 +50063,9 @@
     "zh": "机器人巧妙地避开障碍，到达了终点。"
   },
   "awake awoke awoken": {
-    "en": "I awoke at five and have been awake ever since.",
-    "zh": "我五点就醒了，之后一直没再睡着。",
-    "form": [
-      "awoke",
-      "awake"
-    ]
+    "en": "She awoke to the sound of rain.",
+    "zh": "她在雨声中醒来。",
+    "form": "awoke"
   },
   "away from home": {
     "en": "This is her first time living away from home.",
@@ -52345,13 +52341,9 @@
     "zh": "我们班正在计划一次去山里的团队出游。"
   },
   "grow grew grown": {
-    "en": "Beans grow fast; ours grew well and have grown very tall.",
-    "zh": "豆子长得很快；我们种的长势很好，已经长得很高了。",
-    "form": [
-      "grow",
-      "grew",
-      "grown"
-    ]
+    "en": "He grew up in the countryside.",
+    "zh": "他在乡下长大。",
+    "form": "grew"
   },
   "grow in poor soil": {
     "en": "Some hardy plants can grow in poor soil with little water.",
@@ -52801,13 +52793,9 @@
     "zh": "睿智的老师能够看透学生的心思。"
   },
   "see saw seen": {
-    "en": "I see Tom daily and saw him today; have you seen him?",
-    "zh": "我天天见到汤姆，今天也看见他了；你见过他吗？",
-    "form": [
-      "see",
-      "saw",
-      "seen"
-    ]
+    "en": "I saw a rainbow this morning.",
+    "zh": "我今天早上看见了彩虹。",
+    "form": "saw"
   },
   "see sb. do sth.": {
     "en": "I saw an old man cross the road and enter the park.",
@@ -54024,13 +54012,9 @@
     "zh": "火车晚点对所有会议产生了连锁反应。"
   },
   "know knew known": {
-    "en": "I know the song, but I wish I had known its story; nobody knew.",
-    "zh": "我知道这首歌，但真希望早就了解它背后的故事；当时没人知道。",
-    "form": [
-      "know",
-      "known",
-      "knew"
-    ]
+    "en": "I knew the answer right away.",
+    "zh": "我马上就知道了答案。",
+    "form": "knew"
   },
   "knowledge sharing": {
     "en": "Weekly meetings encourage knowledge sharing among team members.",
@@ -54925,9 +54909,9 @@
     ]
   },
   "teach taught taught": {
-    "en": "Mrs. Li will teach us English again this year.",
-    "zh": "今年李老师还会教我们英语。",
-    "form": "teach"
+    "en": "She taught English in a small village.",
+    "zh": "她在一个小村庄教英语。",
+    "form": "taught"
   },
   "teachers and faculty": {
     "en": "The website introduces the teachers and faculty of each department.",
@@ -59412,9 +59396,9 @@
     "zh": "我们家后花园里长着一棵小柠檬树。"
   },
   "lend lent lent": {
-    "en": "Could you lend me your dictionary until Friday?",
-    "zh": "你能把词典借给我用到星期五吗？",
-    "form": "lend"
+    "en": "He lent me his umbrella.",
+    "zh": "他把雨伞借给了我。",
+    "form": "lent"
   },
   "lend sb a hand": {
     "en": "Could you lend me a hand with these heavy boxes?",
@@ -59504,9 +59488,9 @@
     "zh": "请不要把脏袜子到处乱扔。"
   },
   "lie lay lain": {
-    "en": "The doctor asked him to lie flat on the bed.",
-    "zh": "医生让他平躺在床上。",
-    "form": "lie"
+    "en": "He lay on the grass and looked at the sky.",
+    "zh": "他躺在草地上望着天空。",
+    "form": "lay"
   },
   "lie with sb.": {
     "en": "The final responsibility for safety lies with the manager.",
@@ -59979,12 +59963,9 @@
     "zh": "经常锻炼是健康生活方式的重要组成部分。"
   },
   "hear heard heard": {
-    "en": "I hear you moved; I heard it yesterday, and Mum has heard too.",
-    "zh": "听说你搬家了；我昨天听说的，妈妈也已经知道了。",
-    "form": [
-      "hear",
-      "heard"
-    ]
+    "en": "I heard a strange noise outside.",
+    "zh": "我听见外面有奇怪的声音。",
+    "form": "heard"
   },
   "hear out": {
     "en": "Please hear me out before you make your final decision.",
@@ -61002,8 +60983,9 @@
     "zh": "我试着给诊所打电话，但一直占线。"
   },
   "buy bought bought": {
-    "en": "Remember the verb forms \"buy bought bought\" when using the past tense.",
-    "zh": "使用过去时态时，要记住表示“买”的这个动词的三种形式。"
+    "en": "I bought a new dictionary yesterday.",
+    "zh": "我昨天买了一本新词典。",
+    "form": "bought"
   },
   "buy in bulk": {
     "en": "It is usually cheaper to buy in bulk for the office.",
@@ -62247,9 +62229,9 @@
     "zh": "新校区为学生提供了更多的设施选择。"
   },
   "choose chose chosen": {
-    "en": "You may choose any book you like from the shelf.",
-    "zh": "你可以从书架上任意挑选一本喜欢的书。",
-    "form": "choose"
+    "en": "She chose the red dress.",
+    "zh": "她选了那条红裙子。",
+    "form": "chose"
   },
   "choose to do sth.": {
     "en": "She chose to stay at home and study.",
@@ -63104,7 +63086,17 @@
   },
   "polar bear": {
     "en": "The polar bear is well adapted to life on sea ice.",
-    "zh": "北极熊非常适应海冰上的生活。"
+    "zh": "北极熊非常适应海冰上的生活。",
+    "other": [
+      {
+        "for": [
+          "n. 北极熊"
+        ],
+        "en": "The polar bear is big and white.",
+        "zh": "北极熊又大又白。",
+        "none": "见例句"
+      }
+    ]
   },
   "polar climate": {
     "en": "Few plants can grow in such a harsh polar climate.",
@@ -63997,9 +63989,9 @@
     "zh": "保险公司常常向年轻司机收取更高的费用。"
   },
   "arise arose arisen": {
-    "en": "New problems may arise if we ignore these early warnings.",
-    "zh": "如果我们忽视这些早期警告，可能会出现新的问题。",
-    "form": "arise"
+    "en": "A new problem arose last week.",
+    "zh": "上周出现了一个新问题。",
+    "form": "arose"
   },
   "arm badge": {
     "en": "Each volunteer wore a red arm badge during the event.",
@@ -65079,11 +65071,6 @@
   "cable car": {
     "en": "We took a cable car to the top of the mountain.",
     "zh": "我们坐缆车上了山顶。"
-  },
-  "cafe I": {
-    "en": "Let's meet at the little cafe near the station.",
-    "zh": "我们在车站附近的那家小咖啡馆见面吧。",
-    "form": "cafe"
   },
   "cake factory": {
     "en": "My aunt works at a cake factory outside the town.",
@@ -67977,13 +67964,9 @@
     "zh": "她的英语口语一点一点地进步了。"
   },
   "bite bit bitten": {
-    "en": "Dogs that bite may have bitten before, like the one that bit me.",
-    "zh": "爱咬人的狗可能以前就咬过人，比如咬我的那只。",
-    "form": [
-      "bite",
-      "bitten",
-      "bit"
-    ]
+    "en": "The dog bit him on the leg.",
+    "zh": "狗咬了他的腿。",
+    "form": "bit"
   },
   "bite through": {
     "en": "The puppy managed to bite through its leather lead.",
@@ -68094,13 +68077,9 @@
     "zh": "他把吸墨纸按在未干的墨迹上。"
   },
   "blow blew blown": {
-    "en": "Winds that blow here once blew so hard our fence was blown down.",
-    "zh": "这里有一次风刮得太猛，把我们的篱笆都吹倒了。",
-    "form": [
-      "blow",
-      "blew",
-      "blown"
-    ]
+    "en": "The wind blew my hat away.",
+    "zh": "风把我的帽子吹走了。",
+    "form": "blew"
   },
   "blow out": {
     "en": "Make a wish before you blow out the candles.",
@@ -71469,13 +71448,9 @@
     ]
   },
   "go went gone": {
-    "en": "I go today, she went yesterday, and they have gone already.",
-    "zh": "我今天去，她昨天去了，而他们早已出发了。",
-    "form": [
-      "go",
-      "went",
-      "gone"
-    ]
+    "en": "We went to the zoo last Sunday.",
+    "zh": "上星期天我们去了动物园。",
+    "form": "went"
   },
   "goat skin": {
     "en": "The traditional drum is covered with dried goat skin.",
@@ -72577,12 +72552,9 @@
     "zh": "孩子们整个下午都在花园里玩捉迷藏。"
   },
   "hide hid hidden": {
-    "en": "She hid the present, and it stayed hidden until Christmas.",
-    "zh": "她把礼物藏了起来，直到圣诞节都没被发现。",
-    "form": [
-      "hid",
-      "hidden"
-    ]
+    "en": "The boy hid behind the curtain.",
+    "zh": "男孩藏在了窗帘后面。",
+    "form": "hid"
   },
   "high absence rate": {
     "en": "The school is worried about its high absence rate this term.",
@@ -73963,12 +73935,9 @@
     "zh": "天气炎热时你应该多喝水。"
   },
   "drink drank drunk": {
-    "en": "I usually drink tea, but yesterday I drank two coffees.",
-    "zh": "我通常喝茶，但昨天喝了两杯咖啡。",
-    "form": [
-      "drink",
-      "drank"
-    ]
+    "en": "He drank two glasses of water.",
+    "zh": "他喝了两杯水。",
+    "form": "drank"
   },
   "drink less coffee": {
     "en": "The doctor advised him to drink less coffee at night.",
@@ -73999,12 +73968,9 @@
     "zh": "休息期间将提供免费的饮料和零食。"
   },
   "drive drove driven": {
-    "en": "I drive to work, but yesterday my wife drove me.",
-    "zh": "我平时开车上班，但昨天是妻子开车送我的。",
-    "form": [
-      "drive",
-      "drove"
-    ]
+    "en": "My father drove us to the airport.",
+    "zh": "爸爸开车送我们去了机场。",
+    "form": "drove"
   },
   "drive less": {
     "en": "We should drive less to reduce air pollution in cities.",
@@ -120094,5 +120060,515 @@
   "you know": {
     "en": "You know, I've never been to the seaside.",
     "zh": "你知道，我从来没去过海边。"
+  },
+  "put put put": {
+    "en": "She put the milk back in the fridge.",
+    "zh": "她把牛奶放回了冰箱。",
+    "form": "put"
+  },
+  "cut cut cut": {
+    "en": "He cut the apple in half.",
+    "zh": "他把苹果切成了两半。",
+    "form": "cut"
+  },
+  "shut shut shut": {
+    "en": "She shut the window because of the noise.",
+    "zh": "因为太吵，她关上了窗户。",
+    "form": "shut"
+  },
+  "let let let": {
+    "en": "My parents let me stay up late last night.",
+    "zh": "昨晚爸妈允许我晚睡。",
+    "form": "let"
+  },
+  "cost cost cost": {
+    "en": "These shoes cost me fifty dollars.",
+    "zh": "这双鞋花了我五十美元。",
+    "form": "cost"
+  },
+  "spread spread spread": {
+    "en": "The news spread quickly through the town.",
+    "zh": "消息很快传遍了全镇。",
+    "form": "spread"
+  },
+  "burst burst burst": {
+    "en": "The balloon burst with a loud bang.",
+    "zh": "气球砰的一声爆了。",
+    "form": "burst"
+  },
+  "bet bet bet": {
+    "en": "I bet him ten dollars that it would rain.",
+    "zh": "我跟他赌十美元，说会下雨。",
+    "form": "bet"
+  },
+  "quit quit quit": {
+    "en": "He quit his job last month.",
+    "zh": "他上个月辞掉了工作。",
+    "form": "quit"
+  },
+  "cast cast cast": {
+    "en": "The tall tree cast a long shadow.",
+    "zh": "那棵高大的树投下长长的影子。",
+    "form": "cast"
+  },
+  "shed shed shed": {
+    "en": "The trees shed their leaves in autumn.",
+    "zh": "秋天树叶纷纷脱落。",
+    "form": "shed"
+  },
+  "split split split": {
+    "en": "We split the bill between us.",
+    "zh": "我们分摊了账单。",
+    "form": "split"
+  },
+  "upset upset upset": {
+    "en": "The bad news upset her a lot.",
+    "zh": "这个坏消息让她很难过。",
+    "form": "upset"
+  },
+  "broadcast broadcast broadcast": {
+    "en": "They broadcast the match live last night.",
+    "zh": "他们昨晚直播了这场比赛。",
+    "form": "broadcast"
+  },
+  "rid rid rid": {
+    "en": "They rid the house of mice.",
+    "zh": "他们清除了房子里的老鼠。",
+    "form": "rid"
+  },
+  "forecast forecast forecast": {
+    "en": "They forecast heavy rain for last weekend.",
+    "zh": "他们预报上周末有大雨。",
+    "form": "forecast"
+  },
+  "reset reset reset": {
+    "en": "I reset my password this morning.",
+    "zh": "今天早上我重置了密码。",
+    "form": "reset"
+  },
+  "thrust thrust thrust": {
+    "en": "He thrust the letter into my hand.",
+    "zh": "他把信猛地塞到我手里。",
+    "form": "thrust"
+  },
+  "read read read": {
+    "en": "I read three books last month.",
+    "zh": "我上个月读了三本书。",
+    "form": "read"
+  },
+  "become became become": {
+    "en": "She became a doctor in the end.",
+    "zh": "她最终成了一名医生。",
+    "form": "became"
+  },
+  "overcome overcame overcome": {
+    "en": "She overcame her fear of water.",
+    "zh": "她克服了对水的恐惧。",
+    "form": "overcame"
+  },
+  "bleed bled bled": {
+    "en": "His finger bled for a few minutes.",
+    "zh": "他的手指流了几分钟的血。",
+    "form": "bled"
+  },
+  "flee fled fled": {
+    "en": "They fled the city during the war.",
+    "zh": "战争期间他们逃离了这座城市。",
+    "form": "fled"
+  },
+  "mislead misled misled": {
+    "en": "The advert misled many buyers.",
+    "zh": "那则广告误导了许多买家。",
+    "form": "misled"
+  },
+  "breed bred bred": {
+    "en": "The farmer bred horses for many years.",
+    "zh": "这个农场主饲养了多年的马。",
+    "form": "bred"
+  },
+  "speed sped sped": {
+    "en": "The car sped past the school.",
+    "zh": "那辆车从学校旁飞驰而过。",
+    "form": "sped"
+  },
+  "uphold upheld upheld": {
+    "en": "The judge upheld the decision.",
+    "zh": "法官维持了这个决定。",
+    "form": "upheld"
+  },
+  "withhold withheld withheld": {
+    "en": "She withheld her name from the reporters.",
+    "zh": "她没有把自己的名字告诉记者。",
+    "form": "withheld"
+  },
+  "swing swung swung": {
+    "en": "The door swung open slowly.",
+    "zh": "门慢慢地荡开了。",
+    "form": "swung"
+  },
+  "sting stung stung": {
+    "en": "A bee stung me on the arm.",
+    "zh": "一只蜜蜂蜇了我的胳膊。",
+    "form": "stung"
+  },
+  "fling flung flung": {
+    "en": "He flung his bag onto the bed.",
+    "zh": "他把包甩到了床上。",
+    "form": "flung"
+  },
+  "string strung strung": {
+    "en": "We strung lights around the tree.",
+    "zh": "我们把彩灯绕着树挂了起来。",
+    "form": "strung"
+  },
+  "cling clung clung": {
+    "en": "The child clung to his mother.",
+    "zh": "孩子紧紧抓着妈妈不放。",
+    "form": "clung"
+  },
+  "spin spun spun": {
+    "en": "The wheel spun faster and faster.",
+    "zh": "轮子越转越快。",
+    "form": "spun"
+  },
+  "strike struck struck": {
+    "en": "The clock struck twelve.",
+    "zh": "时钟敲了十二下。",
+    "form": "struck"
+  },
+  "shoot shot shot": {
+    "en": "He shot the ball into the net.",
+    "zh": "他把球射进了网里。",
+    "form": "shot"
+  },
+  "light lit lit": {
+    "en": "We lit a fire to keep warm.",
+    "zh": "我们点燃了火堆来取暖。",
+    "form": "lit"
+  },
+  "slide slid slid": {
+    "en": "The kids slid down the snowy hill.",
+    "zh": "孩子们从雪坡上滑了下来。",
+    "form": "slid"
+  },
+  "shine shone shone": {
+    "en": "The sun shone all day.",
+    "zh": "太阳照耀了一整天。",
+    "form": "shone"
+  },
+  "find found found": {
+    "en": "I found my keys under the sofa.",
+    "zh": "我在沙发底下找到了钥匙。",
+    "form": "found"
+  },
+  "bind bound bound": {
+    "en": "They bound the sticks together with rope.",
+    "zh": "他们用绳子把棍子捆在一起。",
+    "form": "bound"
+  },
+  "grind ground ground": {
+    "en": "He ground the coffee beans by hand.",
+    "zh": "他用手工磨碎了咖啡豆。",
+    "form": "ground"
+  },
+  "unwind unwound unwound": {
+    "en": "She unwound the scarf from her neck.",
+    "zh": "她把脖子上的围巾解了下来。",
+    "form": "unwound"
+  },
+  "misunderstand misunderstood misunderstood": {
+    "en": "I think you misunderstood my question.",
+    "zh": "我想你误解了我的问题。",
+    "form": "misunderstood"
+  },
+  "withstand withstood withstood": {
+    "en": "The old bridge withstood the flood.",
+    "zh": "那座老桥经受住了洪水。",
+    "form": "withstood"
+  },
+  "weep wept wept": {
+    "en": "She wept when she heard the news.",
+    "zh": "听到这个消息，她哭了。",
+    "form": "wept"
+  },
+  "oversleep overslept overslept": {
+    "en": "I overslept and missed the bus.",
+    "zh": "我睡过了头，没赶上公交车。",
+    "form": "overslept"
+  },
+  "creep crept crept": {
+    "en": "He crept into the room without a sound.",
+    "zh": "他一声不响地溜进了房间。",
+    "form": "crept"
+  },
+  "kneel knelt knelt": {
+    "en": "She knelt down to tie her shoes.",
+    "zh": "她跪下来系鞋带。",
+    "form": "knelt"
+  },
+  "deal dealt dealt": {
+    "en": "He dealt with the problem quickly.",
+    "zh": "他很快处理了这个问题。",
+    "form": "dealt"
+  },
+  "rebuild rebuilt rebuilt": {
+    "en": "They rebuilt the school after the earthquake.",
+    "zh": "地震后他们重建了学校。",
+    "form": "rebuilt"
+  },
+  "overhear overheard overheard": {
+    "en": "I overheard them talking about me.",
+    "zh": "我无意中听到他们在谈论我。",
+    "form": "overheard"
+  },
+  "have had had": {
+    "en": "We had a great time at the beach.",
+    "zh": "我们在海滩玩得很开心。",
+    "form": "had"
+  },
+  "pay paid paid": {
+    "en": "I paid for the tickets online.",
+    "zh": "我在网上付了票钱。",
+    "form": "paid"
+  },
+  "repay repaid repaid": {
+    "en": "He repaid the money within a month.",
+    "zh": "他一个月内就还清了钱。",
+    "form": "repaid"
+  },
+  "lie lied lied": {
+    "en": "He lied about his age.",
+    "zh": "他谎报了年龄。",
+    "form": "lied"
+  },
+  "retell retold retold": {
+    "en": "The students retold the story in English.",
+    "zh": "学生们用英语复述了这个故事。",
+    "form": "retold"
+  },
+  "rethink rethought rethought": {
+    "en": "We rethought our plan after the meeting.",
+    "zh": "会后我们重新考虑了计划。",
+    "form": "rethought"
+  },
+  "fight fought fought": {
+    "en": "They fought hard for their rights.",
+    "zh": "他们为自己的权利奋力斗争。",
+    "form": "fought"
+  },
+  "shrink shrank shrunk": {
+    "en": "My sweater shrank in the wash.",
+    "zh": "我的毛衣洗后缩水了。",
+    "form": "shrank"
+  },
+  "spring sprang sprung": {
+    "en": "He sprang out of bed when the bell rang.",
+    "zh": "铃声一响，他就从床上跳了起来。",
+    "form": "sprang"
+  },
+  "stink stank stunk": {
+    "en": "The rubbish stank in the hot weather.",
+    "zh": "天气热，垃圾发臭了。",
+    "form": "stank"
+  },
+  "freeze froze frozen": {
+    "en": "The lake froze last winter.",
+    "zh": "去年冬天湖面结冰了。",
+    "form": "froze"
+  },
+  "weave wove woven": {
+    "en": "She wove a basket out of grass.",
+    "zh": "她用草编织了一个篮子。",
+    "form": "wove"
+  },
+  "forget forgot forgotten": {
+    "en": "I forgot to bring my keys.",
+    "zh": "我忘记带钥匙了。",
+    "form": "forgot"
+  },
+  "tread trod trodden": {
+    "en": "Someone trod on my foot in the crowd.",
+    "zh": "人群中有人踩了我的脚。",
+    "form": "trod"
+  },
+  "fall fell fallen": {
+    "en": "She fell off her bike.",
+    "zh": "她从自行车上摔了下来。",
+    "form": "fell"
+  },
+  "forgive forgave forgiven": {
+    "en": "She forgave him for being late.",
+    "zh": "她原谅了他迟到。",
+    "form": "forgave"
+  },
+  "forbid forbade forbidden": {
+    "en": "The teacher forbade us to use phones in class.",
+    "zh": "老师禁止我们在课上用手机。",
+    "form": "forbade"
+  },
+  "overtake overtook overtaken": {
+    "en": "A fast car overtook us on the hill.",
+    "zh": "一辆快车在坡上超过了我们。",
+    "form": "overtook"
+  },
+  "retake retook retaken": {
+    "en": "She retook the exam in July.",
+    "zh": "她七月重考了那门考试。",
+    "form": "retook"
+  },
+  "write wrote written": {
+    "en": "He wrote a long letter to his parents.",
+    "zh": "他给父母写了一封长信。",
+    "form": "wrote"
+  },
+  "rewrite rewrote rewritten": {
+    "en": "He rewrote the ending of the story.",
+    "zh": "他重写了故事的结尾。",
+    "form": "rewrote"
+  },
+  "strive strove striven": {
+    "en": "She strove to be the best in her class.",
+    "zh": "她努力成为班里最优秀的学生。",
+    "form": "strove"
+  },
+  "outgrow outgrew outgrown": {
+    "en": "My son outgrew his shoes in three months.",
+    "zh": "我儿子三个月就长得穿不下鞋了。",
+    "form": "outgrew"
+  },
+  "overthrow overthrew overthrown": {
+    "en": "The people overthrew the king.",
+    "zh": "人民推翻了国王。",
+    "form": "overthrew"
+  },
+  "withdraw withdrew withdrawn": {
+    "en": "She withdrew some money from the bank.",
+    "zh": "她从银行取了一些钱。",
+    "form": "withdrew"
+  },
+  "foresee foresaw foreseen": {
+    "en": "Nobody foresaw the problem.",
+    "zh": "没有人预料到这个问题。",
+    "form": "foresaw"
+  },
+  "tear tore torn": {
+    "en": "He tore the letter into pieces.",
+    "zh": "他把信撕成了碎片。",
+    "form": "tore"
+  },
+  "bear bore borne": {
+    "en": "They bore the pain in silence.",
+    "zh": "他们默默忍受着痛苦。",
+    "form": "bore"
+  },
+  "undergo underwent undergone": {
+    "en": "The city underwent great changes.",
+    "zh": "这座城市经历了巨大的变化。",
+    "form": "underwent"
+  },
+  "do did done": {
+    "en": "She did her homework before dinner.",
+    "zh": "她晚饭前做了作业。",
+    "form": "did"
+  },
+  "undo undid undone": {
+    "en": "He undid the buttons on his coat.",
+    "zh": "他解开了大衣的扣子。",
+    "form": "undid"
+  },
+  "redo redid redone": {
+    "en": "She redid her homework because of the mistakes.",
+    "zh": "因为有错，她重做了作业。",
+    "form": "redid"
+  },
+  "overdo overdid overdone": {
+    "en": "I overdid the exercise and my legs hurt.",
+    "zh": "我锻炼过度，腿都疼了。",
+    "form": "overdid"
+  },
+  "be was been": {
+    "en": "It was very cold yesterday.",
+    "zh": "昨天很冷。",
+    "form": "was"
+  },
+  "show showed shown": {
+    "en": "She showed me her new phone.",
+    "zh": "她给我看了她的新手机。",
+    "form": "showed"
+  },
+  "prove proved proven": {
+    "en": "He proved that he was right.",
+    "zh": "他证明了自己是对的。",
+    "form": "proved"
+  },
+  "sew sewed sewn": {
+    "en": "She sewed a button on my shirt.",
+    "zh": "她给我的衬衫缝了一颗扣子。",
+    "form": "sewed"
+  },
+  "sow sowed sown": {
+    "en": "They sowed the seeds in spring.",
+    "zh": "他们在春天播种。",
+    "form": "sowed"
+  },
+  "mow mowed mown": {
+    "en": "He mowed the grass on Saturday.",
+    "zh": "他星期六割了草。",
+    "form": "mowed"
+  },
+  "saw sawed sawn": {
+    "en": "He sawed the branch off the tree.",
+    "zh": "他把那根树枝从树上锯了下来。",
+    "form": "sawed"
+  },
+  "shave shaved shaved": {
+    "en": "He shaved before the interview.",
+    "zh": "他面试前刮了胡子。",
+    "form": "shaved"
+  },
+  "learn learnt learnt": {
+    "en": "I learnt to swim when I was six.",
+    "zh": "我六岁时学会了游泳。",
+    "form": "learnt"
+  },
+  "burn burnt burnt": {
+    "en": "She burnt her hand on the oven.",
+    "zh": "她的手被烤箱烫伤了。",
+    "form": "burnt"
+  },
+  "dream dreamt dreamt": {
+    "en": "I dreamt about my old school last night.",
+    "zh": "昨晚我梦见了以前的学校。",
+    "form": "dreamt"
+  },
+  "smell smelt smelt": {
+    "en": "The kitchen smelt of fresh bread.",
+    "zh": "厨房里有新鲜面包的气味。",
+    "form": "smelt"
+  },
+  "spell spelt spelt": {
+    "en": "You spelt my name wrong.",
+    "zh": "你把我的名字拼错了。",
+    "form": "spelt"
+  },
+  "spill spilt spilt": {
+    "en": "He spilt coffee on his shirt.",
+    "zh": "他把咖啡洒在了衬衫上。",
+    "form": "spilt"
+  },
+  "spoil spoilt spoilt": {
+    "en": "The rain spoilt our picnic.",
+    "zh": "雨破坏了我们的野餐。",
+    "form": "spoilt"
+  },
+  "lean leant leant": {
+    "en": "He leant against the wall.",
+    "zh": "他靠在墙上。",
+    "form": "leant"
+  },
+  "leap leapt leapt": {
+    "en": "The cat leapt onto the table.",
+    "zh": "猫跳到了桌子上。",
+    "form": "leapt"
   }
 }
