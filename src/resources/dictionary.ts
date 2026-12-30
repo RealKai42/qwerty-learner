@@ -10155,6 +10155,18 @@ const italianDicts: DictionaryResource[] = [
     language: 'it',
     languageCategory: 'it',
   },
+  {
+    id: 'italian-opera',
+    name: '意大利语歌剧唱词',
+    description:
+      '读歌剧和艺术歌曲歌词用的二百八十多个词：core、alma、speme 这些诗歌用语，加上剧院和声乐用词。例句多取自公版剧本，并注明出处',
+    category: '意大利语学习',
+    tags: ['其他'],
+    url: '/dicts/Italian_Opera.json',
+    length: 282,
+    language: 'it',
+    languageCategory: 'it',
+  },
 ]
 
 // 韩语词典

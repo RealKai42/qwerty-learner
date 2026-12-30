@@ -3,6 +3,10 @@
     "text": "Molti italiani credono in Dio.",
     "zh": "许多意大利人信上帝。"
   },
+  "Iddio": {
+    "text": "Tu? tu? piccolo Iddio!",
+    "zh": "你？你？我的小小神明！（《蝴蝶夫人》）"
+  },
   "a": {
     "text": "Vivo a Torino.",
     "zh": "我住在都灵。"
@@ -196,6 +200,11 @@
     "text": "Non abbandonate i cani!",
     "zh": "别遗弃狗！",
     "form": "abbandonate"
+  },
+  "abbandonato": {
+    "text": "Sola, perduta, abbandonata.",
+    "zh": "孤独、迷失、被抛弃。（《曼侬·莱斯科》）",
+    "form": "abbandonata"
   },
   "abbassare": {
     "text": "Abbassa il finestrino.",
@@ -458,6 +467,11 @@
     "text": "Vostro figlio è adorabile.",
     "zh": "你们的儿子真招人喜欢。"
   },
+  "adorare": {
+    "text": "Per la gloria d'adorarvi.",
+    "zh": "为了爱慕您的荣耀。（博农奇尼）",
+    "form": "adorarvi"
+  },
   "adottare": {
     "text": "Hanno adottato una bambina.",
     "zh": "他们收养了一个女孩。",
@@ -534,6 +548,11 @@
     "zh": "信要贴邮票。",
     "form": "affrancata"
   },
+  "affrettarsi": {
+    "text": "Vieni, t'affretta!",
+    "zh": "来吧，快些！（《麦克白》）",
+    "form": "t'affretta"
+  },
   "affrontare": {
     "text": "Devo affrontare questo problema.",
     "zh": "我必须面对这个问题。"
@@ -596,6 +615,10 @@
   "ahi": {
     "text": "Ahi, mi hai pestato il piede!",
     "zh": "哎哟，你踩我脚了！"
+  },
+  "ahimè": {
+    "text": "Cruda sventura m'astringe, ahimè, a languir.",
+    "zh": "残酷的不幸逼迫着我，唉，使我憔悴。（《命运之力》）"
   },
   "ai sensi di": {
     "text": "È vietato ai sensi della legge.",
@@ -662,6 +685,10 @@
   "alcuni": {
     "text": "Alcuni studenti sono assenti.",
     "zh": "有几个学生缺席。"
+  },
+  "alfin": {
+    "text": "L'aura che tu respiri, alfin respiro.",
+    "zh": "你呼吸的空气，我终于也呼吸到了。（格鲁克）"
   },
   "all you can eat": {
     "text": "A pranzo c'è la formula all you can eat.",
@@ -789,9 +816,17 @@
     "text": "Si possono allungare le maniche?",
     "zh": "袖子能放长吗？"
   },
+  "almen": {
+    "text": "Credimi almen.",
+    "zh": "至少相信我。（《我亲爱的》）"
+  },
   "almeno": {
     "text": "Dormi almeno otto ore.",
     "zh": "至少睡八个小时。"
+  },
+  "altero": {
+    "text": "Misterioso, altero.",
+    "zh": "神秘而崇高。（《茶花女》）"
   },
   "alto": {
     "text": "Mio figlio è più alto di me.",
@@ -828,6 +863,10 @@
     "zh": "你几点起床？",
     "form": "ti alzi"
   },
+  "amabile": {
+    "text": "Cara ed amabile, soave più.",
+    "zh": "亲切可爱，更加温柔。（《赛尔斯》）"
+  },
   "amare": {
     "text": "Ti amo.",
     "zh": "我爱你。",
@@ -848,6 +887,11 @@
   "ambizioso": {
     "text": "È giovane e ambizioso.",
     "zh": "他年轻又有抱负。"
+  },
+  "ameno": {
+    "text": "Vi ravviso, o luoghi ameni.",
+    "zh": "我认出你们了，美丽的地方。（《梦游女》）",
+    "form": "ameni"
   },
   "americano": {
     "text": "Guardo molte serie americane.",
@@ -884,7 +928,16 @@
   },
   "amoroso": {
     "text": "Il duetto ha un carattere amoroso.",
-    "zh": "二重唱充满爱意。"
+    "zh": "二重唱充满爱意。",
+    "other": [
+      {
+        "for": [
+          "形. 多情的，爱的"
+        ],
+        "text": "Non più andrai, farfallone amoroso.",
+        "zh": "你不能再去了，多情的花蝴蝶。（《费加罗的婚礼》）"
+      }
+    ]
   },
   "ampio": {
     "text": "Il soggiorno è ampio e luminoso.",
@@ -1259,6 +1312,11 @@
     "text": "Dopo il pizzicato torna l'arco.",
     "zh": "拨弦之后恢复用弓。"
   },
+  "ardente": {
+    "text": "I miei sospiri ardenti.",
+    "zh": "我炽热的叹息。（《拉美莫尔的露琪亚》）",
+    "form": "ardenti"
+  },
   "arrabbiato": {
     "text": "La mamma è arrabbiata con me.",
     "zh": "妈妈生我的气了。",
@@ -1440,6 +1498,11 @@
   "astratto": {
     "text": "Il quadro è astratto.",
     "zh": "这幅画是抽象的。"
+  },
+  "astringere": {
+    "text": "Cruda sventura m'astringe.",
+    "zh": "残酷的不幸逼迫着我。（《命运之力》）",
+    "form": "m'astringe"
   },
   "ateo": {
     "text": "Mio padre è ateo.",
@@ -1810,6 +1873,11 @@
     "text": "Attenzione, il pavimento è bagnato.",
     "zh": "当心，地板是湿的。"
   },
+  "balenare": {
+    "text": "Mi balenaste innante.",
+    "zh": "你如闪电般出现在我眼前。（《茶花女》）",
+    "form": "balenaste"
+  },
   "ballare": {
     "text": "Vuoi ballare con me?",
     "zh": "你想和我跳舞吗？"
@@ -1887,7 +1955,16 @@
   },
   "benigno": {
     "text": "Per fortuna è benigno.",
-    "zh": "幸好是良性的。"
+    "zh": "幸好是良性的。",
+    "other": [
+      {
+        "for": [
+          "形. 仁慈的，温和的"
+        ],
+        "text": "Ed ogni elemento benigno risponda.",
+        "zh": "愿万物都仁慈地回应。（《女人心》）"
+      }
+    ]
   },
   "benvenuto": {
     "text": "Benvenuti a Roma!",
@@ -1999,6 +2076,11 @@
     "text": "Dov'è Luca? Boh!",
     "zh": "卢卡在哪儿？谁知道呢！"
   },
+  "bollente": {
+    "text": "De' miei bollenti spiriti.",
+    "zh": "我那沸腾的热情。（《茶花女》）",
+    "form": "bollenti"
+  },
   "bollire": {
     "text": "L'acqua bolle.",
     "zh": "水开了。",
@@ -2007,6 +2089,11 @@
   "bollito": {
     "text": "A cena mangio riso bollito.",
     "zh": "晚饭我吃白米饭。"
+  },
+  "bramare": {
+    "text": "Se il mio nome saper voi bramate.",
+    "zh": "如果您渴望知道我的名字。（《塞维利亚理发师》）",
+    "form": "bramate"
   },
   "bravo": {
     "text": "Sei stata brava!",
@@ -2045,6 +2132,11 @@
         "zh": "华彩段辉煌。"
       }
     ]
+  },
+  "brillare": {
+    "text": "Nel cor più non mi sento brillar la gioventù.",
+    "zh": "我心中不再感到青春的光彩。（帕伊谢洛）",
+    "form": "brillar"
   },
   "brindare": {
     "text": "Brindiamo agli sposi!",
@@ -2275,9 +2367,18 @@
     "zh": "这个包太贵了。",
     "form": "cara"
   },
+  "caro mio ben": {
+    "text": "Caro mio ben, credimi almen.",
+    "zh": "我亲爱的，至少相信我。（《我亲爱的》）"
+  },
   "caspita": {
     "text": "Caspita, che macchina!",
     "zh": "哇，这车真棒！"
+  },
+  "casto": {
+    "text": "Casta diva, che inargenti.",
+    "zh": "圣洁的女神，你洒下银辉。（《诺尔玛》）",
+    "form": "casta"
   },
   "casual": {
     "text": "In ufficio l'abbigliamento è casual.",
@@ -2317,6 +2418,10 @@
   "cedevole": {
     "text": "La banchina cedevole è pericolosa.",
     "zh": "松软的路肩很危险。"
+  },
+  "celeste": {
+    "text": "Celeste Aida, forma divina.",
+    "zh": "天仙般的阿依达，神圣的形象。（《阿依达》）"
   },
   "celiaco": {
     "text": "Sono celiaco, posso mangiare questo?",
@@ -2367,6 +2472,11 @@
         "zh": "我当然帮你！"
       }
     ]
+  },
+  "cessare": {
+    "text": "Cessa, crudel, tanto rigor!",
+    "zh": "停下吧，狠心的人，别这样严厉！（《我亲爱的》）",
+    "form": "cessa"
   },
   "cessata attività": {
     "text": "Tutto a metà prezzo per cessata attività.",
@@ -2627,6 +2737,11 @@
   "cinese": {
     "text": "Il tè cinese mi piace molto.",
     "zh": "我很喜欢中国茶。"
+  },
+  "cingere": {
+    "text": "Tu che di gel sei cinta.",
+    "zh": "你这被冰霜包裹的人。（《图兰朵》）",
+    "form": "cinta"
   },
   "cinquanta": {
     "text": "Costa cinquanta euro.",
@@ -3163,7 +3278,17 @@
   "consolare": {
     "text": "L'ho consolata con un abbraccio.",
     "zh": "我用一个拥抱安慰了她。",
-    "form": "consolata"
+    "form": "consolata",
+    "other": [
+      {
+        "for": [
+          "动. 安慰，抚慰"
+        ],
+        "text": "Il mio tesoro intanto andate a consolar.",
+        "zh": "请你们先去安慰我的宝贝。（《唐璜》）",
+        "form": "consolar"
+      }
+    ]
   },
   "consumare": {
     "text": "Questa macchina consuma poco.",
@@ -3460,9 +3585,23 @@
     "text": "È un dolore cronico.",
     "zh": "这是慢性疼痛。"
   },
+  "crudele": {
+    "text": "Sebben, crudele, mi fai languir.",
+    "zh": "狠心的人，虽然你让我憔悴。（卡尔达拉）"
+  },
   "crudo": {
     "text": "Mio marito non mangia pesce crudo.",
-    "zh": "我丈夫不吃生鱼。"
+    "zh": "我丈夫不吃生鱼。",
+    "other": [
+      {
+        "for": [
+          "形. 残酷的（即 crudele）；生的"
+        ],
+        "text": "Lascia ch'io pianga mia cruda sorte.",
+        "zh": "让我为残酷的命运哭泣。（《里纳尔多》）",
+        "form": "cruda"
+      }
+    ]
   },
   "cucinare": {
     "text": "Mio padre cucina molto bene.",
@@ -3602,6 +3741,11 @@
     "text": "Dammi una mano!",
     "zh": "帮我一把！"
   },
+  "dannato": {
+    "text": "Don Giovanni finisce tra le anime dannate.",
+    "zh": "唐璜最后与下地狱的灵魂为伍。",
+    "form": "dannate"
+  },
   "danneggiare": {
     "text": "L'acqua ha danneggiato il pavimento.",
     "zh": "水泡坏了地板。",
@@ -3689,6 +3833,10 @@
     "text": "Davvero? Non lo sapevo.",
     "zh": "真的吗？我不知道。"
   },
+  "de'": {
+    "text": "De' miei bollenti spiriti.",
+    "zh": "我那沸腾的热情。（《茶花女》）"
+  },
   "debba": {
     "text": "Credo che debba firmare.",
     "zh": "我想他得签字。"
@@ -3741,6 +3889,15 @@
     "text": "Aspetto la risposta definitiva.",
     "zh": "我在等最终答复。",
     "form": "definitiva"
+  },
+  "deggio": {
+    "text": "Sempre libera degg'io.",
+    "zh": "我要永远自由。（《茶花女》）",
+    "form": "degg'io"
+  },
+  "deh": {
+    "text": "Deh, vieni alla finestra, o mio tesoro.",
+    "zh": "啊，请来到窗前，我的宝贝。（《唐璜》）"
   },
   "delegare": {
     "text": "Posso delegare un amico?",
@@ -4045,6 +4202,11 @@
     "zh": "您输错号码了。",
     "form": "digitato"
   },
+  "dileguare": {
+    "text": "Dilegua, o notte!",
+    "zh": "消散吧，黑夜！（《图兰朵》）",
+    "form": "dilegua"
+  },
   "dimagrire": {
     "text": "È dimagrita di cinque chili.",
     "zh": "她瘦了五公斤。",
@@ -4314,6 +4476,10 @@
     "text": "Dobbiamo partire presto.",
     "zh": "我们得早点出发。"
   },
+  "docile": {
+    "text": "Io sono docile, son rispettosa.",
+    "zh": "我温顺，我恭敬。（《塞维利亚理发师》）"
+  },
   "dodici": {
     "text": "Un anno ha dodici mesi.",
     "zh": "一年有十二个月。"
@@ -4335,6 +4501,10 @@
     "text": "Il flauto ha un suono dolcissimo.",
     "zh": "长笛音色极柔和。"
   },
+  "dolente": {
+    "text": "Vanne, sospir dolente.",
+    "zh": "去吧，悲伤的叹息。（《游吟诗人》）"
+  },
   "doloroso": {
     "text": "Il lamento è doloroso.",
     "zh": "哀歌悲痛。"
@@ -4350,6 +4520,10 @@
   "donare il sangue": {
     "text": "Vado a donare il sangue.",
     "zh": "我去献血。"
+  },
+  "donde": {
+    "text": "Donde lieta uscì al tuo grido d'amore.",
+    "zh": "从那里，她曾欢喜地走向你爱的呼唤。（《艺术家的生涯》）"
   },
   "dopo": {
     "text": "Ci sentiamo dopo.",
@@ -4370,6 +4544,11 @@
   "doppio": {
     "text": "Un caffè doppio, per favore.",
     "zh": "一杯双份咖啡。"
+  },
+  "dorato": {
+    "text": "Va, pensiero, sull'ali dorate.",
+    "zh": "飞吧，思念，乘着金色的翅膀。（《纳布科》）",
+    "form": "dorate"
   },
   "dormire": {
     "text": "Hai dormito bene?",
@@ -4485,6 +4664,10 @@
     "text": "Il libro ebbe un grande successo.",
     "zh": "这本书大获成功。"
   },
+  "ebben": {
+    "text": "Ebben? Ne andrò lontana.",
+    "zh": "那么好吧，我将远远离去。（《瓦莉》）"
+  },
   "ebbero": {
     "text": "I due ebbero sei figli.",
     "zh": "两人有六个孩子。"
@@ -4538,6 +4721,10 @@
     "text": "Ehi, aspettami!",
     "zh": "嘿，等等我！"
   },
+  "ei": {
+    "text": "Ei fu. Siccome immobile.",
+    "zh": "他已逝去，一动不动。（曼佐尼《五月五日》）"
+  },
   "elastico": {
     "text": "Il tessuto è elastico.",
     "zh": "面料有弹性。"
@@ -4587,6 +4774,10 @@
   "emozionato": {
     "text": "Prima dell'esame ero emozionato.",
     "zh": "考试前我很激动。"
+  },
+  "empio": {
+    "text": "Il coro maledice l'empio tiranno.",
+    "zh": "合唱队诅咒邪恶的暴君。"
   },
   "energico": {
     "text": "Il ritmo è energico.",
@@ -4919,7 +5110,16 @@
   "estinto": {
     "text": "I dinosauri sono estinti.",
     "zh": "恐龙已经灭绝。",
-    "form": "estinti"
+    "form": "estinti",
+    "other": [
+      {
+        "for": [
+          "形. 逝去的，凋谢的"
+        ],
+        "text": "Sì presto estinto, o fiore.",
+        "zh": "花儿啊，这么快就凋谢了。（《梦游女》）"
+      }
+    ]
   },
   "estrarre": {
     "text": "Non estrarre il ferito dal veicolo.",
@@ -4928,6 +5128,15 @@
   "estremamente": {
     "text": "È una persona estremamente gentile.",
     "zh": "他是个极其和善的人。"
+  },
+  "estremo": {
+    "text": "Sull'estremo confin del mare.",
+    "zh": "在大海最远的边际。（《蝴蝶夫人》）"
+  },
+  "etereo": {
+    "text": "Un dì, felice, eterea.",
+    "zh": "那一天，你快乐而飘渺。（《茶花女》）",
+    "form": "eterea"
   },
   "eterno": {
     "text": "Roma è la città eterna.",
@@ -5356,6 +5565,16 @@
     "text": "Fate sport?",
     "zh": "你们做运动吗？"
   },
+  "faticare": {
+    "text": "Notte e giorno faticar.",
+    "zh": "日夜辛劳。（《唐璜》）",
+    "form": "faticar"
+  },
+  "fatidico": {
+    "text": "Arpa d'or dei fatidici vati.",
+    "zh": "预言先知们的金竖琴。（《纳布科》）",
+    "form": "fatidici"
+  },
   "fatti gli affari tuoi": {
     "text": "Non è un problema tuo, fatti gli affari tuoi.",
     "zh": "不关你的事，别多管闲事。"
@@ -5404,7 +5623,16 @@
   },
   "fedele": {
     "text": "Il cane è un amico fedele.",
-    "zh": "狗是忠诚的朋友。"
+    "zh": "狗是忠诚的朋友。",
+    "other": [
+      {
+        "for": [
+          "形. 忠诚的，专一的"
+        ],
+        "text": "Sempre fedele ti voglio amar.",
+        "zh": "我愿永远忠诚地爱你。（卡尔达拉）"
+      }
+    ]
   },
   "felice": {
     "text": "Sono felice di vederti.",
@@ -5437,10 +5665,23 @@
     "zh": "我们庆祝你的生日吧！",
     "form": "festeggiamo"
   },
+  "festi": {
+    "text": "Festi primo palpitar.",
+    "zh": "你第一个让它怦然跳动。（《弄臣》）"
+  },
   "festivo": {
     "text": "Nei giorni festivi l'ufficio è chiuso.",
     "zh": "节假日办公室不开门。",
     "form": "festivi"
+  },
+  "festoso": {
+    "text": "Quelle festose giovani.",
+    "zh": "那些欢闹的姑娘。（《爱的甘醇》）",
+    "form": "festose"
+  },
+  "fia": {
+    "text": "Fia delitto la pietà!",
+    "zh": "怜悯将成为罪过！（《纳布科》）"
   },
   "fidanzarsi": {
     "text": "Si sono fidanzati l'anno scorso.",
@@ -5487,7 +5728,17 @@
   "fingere": {
     "text": "Ha finto di non vedermi.",
     "zh": "他假装没看见我。",
-    "form": "finto"
+    "form": "finto",
+    "other": [
+      {
+        "for": [
+          "动. 假装"
+        ],
+        "text": "Fingevo di dormire.",
+        "zh": "我是假装睡着的。（《艺术家的生涯》）",
+        "form": "fingevo"
+      }
+    ]
   },
   "finire": {
     "text": "A che ora finisci di lavorare?",
@@ -5561,6 +5812,11 @@
   "folle": {
     "text": "È un'idea folle!",
     "zh": "这主意太疯狂了！"
+  },
+  "folleggiare": {
+    "text": "Folleggiar di gioia in gioia.",
+    "zh": "从欢乐到欢乐，尽情玩乐。（《茶花女》）",
+    "form": "folleggiar"
   },
   "fondamentale": {
     "text": "È una regola fondamentale.",
@@ -5729,6 +5985,11 @@
     "text": "Dante fu un grande poeta.",
     "zh": "但丁是伟大的诗人。"
   },
+  "fuggevole": {
+    "text": "E la fuggevol ora.",
+    "zh": "那转瞬即逝的时光。（《茶花女》）",
+    "form": "fuggevol"
+  },
   "fuggire": {
     "text": "Sono fuggiti dalla guerra.",
     "zh": "他们逃离了战争。",
@@ -5783,6 +6044,11 @@
     "text": "Furono anni difficili.",
     "zh": "那是艰难的岁月。"
   },
+  "furtivo": {
+    "text": "Una furtiva lagrima.",
+    "zh": "一滴偷洒的眼泪。（《爱的甘醇》）",
+    "form": "furtiva"
+  },
   "futuro": {
     "text": "Ti presento la mia futura moglie.",
     "zh": "给你介绍一下我的未婚妻。",
@@ -5806,6 +6072,11 @@
     "text": "Stanotte il lago è gelato.",
     "zh": "昨夜湖面结冰了。",
     "form": "gelato"
+  },
+  "gelido": {
+    "text": "Che gelida manina!",
+    "zh": "多么冰冷的小手！（《艺术家的生涯》）",
+    "form": "gelida"
   },
   "geloso": {
     "text": "È geloso degli amici di lei.",
@@ -5866,6 +6137,10 @@
     "text": "Il limone è giallo.",
     "zh": "柠檬是黄色的。"
   },
+  "giammai": {
+    "text": "Ella giammai m'amò!",
+    "zh": "她从未爱过我！（《唐·卡洛》）"
+  },
   "gigantesco": {
     "text": "Mi ha portato un piatto gigantesco.",
     "zh": "他给我端来一个巨大的盘子。"
@@ -5882,6 +6157,11 @@
   "giovane": {
     "text": "Il nostro insegnante è giovane.",
     "zh": "我们的老师很年轻。"
+  },
+  "giovare": {
+    "text": "Cercar che giova?",
+    "zh": "找又有什么用？（《艺术家的生涯》）",
+    "form": "giova"
   },
   "giovedì": {
     "text": "Giovedì è il mio compleanno.",
@@ -6852,6 +7132,11 @@
     "text": "Dal balcone si vede il mare.",
     "zh": "从阳台能看到海。"
   },
+  "il baleno": {
+    "text": "Il balen del suo sorriso.",
+    "zh": "她笑容的闪光。（《游吟诗人》）",
+    "form": "balen"
+  },
   "il ballo": {
     "text": "Faccio un corso di ballo.",
     "zh": "我在上舞蹈课。"
@@ -6892,6 +7177,10 @@
     "text": "Apri il barattolo di miele.",
     "zh": "把蜂蜜罐打开。"
   },
+  "il barbaro": {
+    "text": "Ah, chi mi dice mai quel barbaro dov'è?",
+    "zh": "啊，谁能告诉我，那狠心人在哪里？（《唐璜》）"
+  },
   "il barista": {
     "text": "Il barista conosce tutti i clienti.",
     "zh": "咖啡师认识所有顾客。"
@@ -6906,7 +7195,16 @@
   },
   "il basso": {
     "text": "Il basso canta la parte del re.",
-    "zh": "男低音唱国王。"
+    "zh": "男低音唱国王。",
+    "other": [
+      {
+        "for": [
+          "名. 男低音"
+        ],
+        "text": "Il basso canta la parte del re.",
+        "zh": "男低音唱国王的角色。"
+      }
+    ]
   },
   "il bassorilievo": {
     "text": "Il bassorilievo racconta una battaglia.",
@@ -6939,6 +7237,10 @@
   "il bemolle": {
     "text": "Il si ha il bemolle.",
     "zh": "si 有降号。"
+  },
+  "il ben mio": {
+    "text": "Per pietà, ben mio, perdona.",
+    "zh": "求你发发慈悲，我的爱人，原谅我。（《女人心》）"
   },
   "il beneficiario": {
     "text": "Scriva il nome del beneficiario.",
@@ -7023,6 +7325,13 @@
         ],
         "text": "Il pubblico ha chiesto il bis.",
         "zh": "观众要求返场。"
+      },
+      {
+        "for": [
+          "名. 返场，再唱一遍"
+        ],
+        "text": "Il pubblico chiede il bis.",
+        "zh": "观众要求再唱一遍。"
       }
     ]
   },
@@ -7248,7 +7557,17 @@
   },
   "il calice": {
     "text": "Un calice di prosecco, per favore.",
-    "zh": "来一杯普洛赛克起泡酒。"
+    "zh": "来一杯普洛赛克起泡酒。",
+    "other": [
+      {
+        "for": [
+          "名. 酒杯，圣杯"
+        ],
+        "text": "Libiamo ne' lieti calici.",
+        "zh": "让我们举起欢乐的酒杯。（《茶花女》）",
+        "form": "calici"
+      }
+    ]
   },
   "il calo": {
     "text": "C'è stato un calo delle vendite.",
@@ -7712,6 +8031,10 @@
     "text": "Il cavalcavia passa sopra l'autostrada.",
     "zh": "跨线桥从高速公路上方通过。"
   },
+  "il cavaliere": {
+    "text": "Quel guardo il cavaliere.",
+    "zh": "那目光射向骑士。（《唐·帕斯夸莱》）"
+  },
   "il cavalletto": {
     "text": "Il cavalletto è vicino alla finestra.",
     "zh": "画架在窗边。"
@@ -7937,7 +8260,16 @@
   },
   "il ciglio": {
     "text": "L'auto è ferma sul ciglio della strada.",
-    "zh": "车停在路沿。"
+    "zh": "车停在路沿。",
+    "other": [
+      {
+        "for": [
+          "名. 眼睛（诗歌用法）；睫毛"
+        ],
+        "text": "Le lagrime scorrenti da quel ciglio.",
+        "zh": "从那双眼里流下的泪。（《弄臣》）"
+      }
+    ]
   },
   "il cilindro": {
     "text": "Il cilindro spinge il pezzo.",
@@ -8298,6 +8630,14 @@
     "text": "Il comunicato è uscito nella notte.",
     "zh": "公报夜里发出。"
   },
+  "il concento": {
+    "text": "T'ispiri il Signore un concento.",
+    "zh": "愿主启发你唱出和谐的歌。（《纳布科》）"
+  },
+  "il concertato": {
+    "text": "Nel concertato cantano tutti insieme.",
+    "zh": "重唱场面里众人齐唱。"
+  },
   "il concerto": {
     "text": "Il concerto comincia alle nove.",
     "zh": "音乐会九点开始。",
@@ -8400,6 +8740,10 @@
   "il consolato": {
     "text": "Il consolato apre alle nove.",
     "zh": "领事馆九点开门。"
+  },
+  "il consorte": {
+    "text": "La regina attende il consorte.",
+    "zh": "王后等候她的丈夫。"
   },
   "il consulente": {
     "text": "Fa il consulente per una banca.",
@@ -8609,9 +8953,17 @@
     "text": "Il copriletto è di cotone.",
     "zh": "床罩是棉的。"
   },
+  "il cor": {
+    "text": "Croce e delizia al cor.",
+    "zh": "是心的折磨，也是心的欢乐。（《茶花女》）"
+  },
   "il coraggio": {
     "text": "Ci vuole coraggio.",
     "zh": "这需要勇气。"
+  },
+  "il core": {
+    "text": "In core scolpiti ho quegli accenti.",
+    "zh": "那些话已刻在我心里。（《茶花女》）"
   },
   "il coriandolo": {
     "text": "Mettiamo il coriandolo?",
@@ -8631,7 +8983,16 @@
   },
   "il coro": {
     "text": "Canto in un coro.",
-    "zh": "我在合唱团唱歌。"
+    "zh": "我在合唱团唱歌。",
+    "other": [
+      {
+        "for": [
+          "名. 合唱队，合唱"
+        ],
+        "text": "Il coro entra dal fondo.",
+        "zh": "合唱队从后面上场。"
+      }
+    ]
   },
   "il corpo": {
     "text": "Il corpo ha bisogno di riposo.",
@@ -8695,6 +9056,11 @@
     "text": "Il corteo arriva in piazza.",
     "zh": "游行队伍到达广场。"
   },
+  "il cortigiano": {
+    "text": "Cortigiani, vil razza dannata.",
+    "zh": "朝臣们，你们这帮该死的卑鄙之徒。（《弄臣》）",
+    "form": "cortigiani"
+  },
   "il cortile": {
     "text": "I bambini giocano in cortile.",
     "zh": "孩子们在院子里玩。"
@@ -8723,6 +9089,10 @@
   "il costume da bagno": {
     "text": "Hai preso il costume da bagno?",
     "zh": "你带泳衣了吗？"
+  },
+  "il costume di scena": {
+    "text": "Il costume di scena pesa dieci chili.",
+    "zh": "戏服重十公斤。"
   },
   "il cotone": {
     "text": "La camicia è di cotone.",
@@ -8772,6 +9142,11 @@
     "text": "La polizia lotta contro il crimine.",
     "zh": "警察打击犯罪。"
   },
+  "il crine": {
+    "text": "Questo mio crin canuto.",
+    "zh": "我这白发。（《纳布科》）",
+    "form": "crin"
+  },
   "il criterio": {
     "text": "Con quale criterio scegli?",
     "zh": "你按什么标准选？"
@@ -8811,6 +9186,10 @@
   "il cuoio": {
     "text": "La suola è di cuoio.",
     "zh": "鞋底是皮的。"
+  },
+  "il cuor": {
+    "text": "Quel tenore ha un cuor d'oro.",
+    "zh": "那位男高音有颗金子般的心。"
   },
   "il cuore": {
     "text": "Grazie di cuore.",
@@ -8883,6 +9262,10 @@
   "il debito pubblico": {
     "text": "Il debito pubblico resta alto.",
     "zh": "公共债务仍然很高。"
+  },
+  "il debutto": {
+    "text": "Il debutto è stato un successo.",
+    "zh": "首次登台很成功。"
   },
   "il decaffeinato": {
     "text": "La sera prendo un decaffeinato.",
@@ -8989,6 +9372,14 @@
   "il designer": {
     "text": "Il designer presenta la lampada.",
     "zh": "设计师介绍这盏灯。"
+  },
+  "il desio": {
+    "text": "Della traviata sorridi al desio.",
+    "zh": "请对这迷途女子的愿望微笑吧。（《茶花女》）"
+  },
+  "il desir": {
+    "text": "Benigno risponda ai nostri desir.",
+    "zh": "愿它仁慈地回应我们的愿望。（《女人心》）"
   },
   "il destinatario": {
     "text": "Il nome del destinatario è sbagliato.",
@@ -9386,6 +9777,10 @@
     "text": "Il duetto è nel secondo atto.",
     "zh": "二重唱在第二幕。"
   },
+  "il duolo": {
+    "text": "Al mio duolo, a' miei sospir.",
+    "zh": "给我的悲痛、我的叹息。（《费加罗的婚礼》）"
+  },
   "il duomo": {
     "text": "Il duomo di Milano è enorme.",
     "zh": "米兰大教堂非常大。"
@@ -9393,6 +9788,10 @@
   "il duplicato": {
     "text": "Ho chiesto un duplicato della patente.",
     "zh": "我申请补发驾照。"
+  },
+  "il dì": {
+    "text": "Un bel dì vedremo.",
+    "zh": "有一天我们会看见。（《蝴蝶夫人》）"
   },
   "il fabbro": {
     "text": "Sono rimasto fuori, chiamo il fabbro.",
@@ -9478,6 +9877,10 @@
     "text": "Il fascismo è durato vent'anni.",
     "zh": "法西斯统治了二十年。"
   },
+  "il fato": {
+    "text": "È qual dono di che il fato ne infiora la vita.",
+    "zh": "像命运用来点缀我们生活的礼物。（《弄臣》）"
+  },
   "il fattore": {
     "text": "Il tempo è un fattore importante.",
     "zh": "时间是重要因素。"
@@ -9526,6 +9929,10 @@
     "text": "Dorme sempre su un fianco.",
     "zh": "他总是侧着睡。"
   },
+  "il fiasco": {
+    "text": "La prima fu un fiasco.",
+    "zh": "首演失败了。"
+  },
   "il fiato": {
     "text": "Prendi fiato prima della frase.",
     "zh": "乐句前换气。"
@@ -9546,6 +9953,10 @@
   "il figlio": {
     "text": "Il figlio di Marta studia legge.",
     "zh": "玛尔塔的儿子学法律。"
+  },
+  "il fil di fumo": {
+    "text": "Levarsi un fil di fumo.",
+    "zh": "升起一缕轻烟。（《蝴蝶夫人》）"
   },
   "il filato": {
     "text": "Il filato è di lana e seta.",
@@ -9637,6 +10048,10 @@
     "text": "Il flauto traverso è di metallo.",
     "zh": "长笛是金属做的。"
   },
+  "il foco": {
+    "text": "Di quella pira l'orrendo foco.",
+    "zh": "那柴堆可怕的火焰。（《游吟诗人》）"
+  },
   "il foglietto illustrativo": {
     "text": "Legga il foglietto illustrativo.",
     "zh": "请看说明书。"
@@ -9702,6 +10117,10 @@
       }
     ]
   },
+  "il forziere": {
+    "text": "Talor dal mio forziere.",
+    "zh": "有时从我的宝匣里……（《艺术家的生涯》）"
+  },
   "il fotografo": {
     "text": "Il fotografo aspetta la luce giusta.",
     "zh": "摄影师在等合适的光线。"
@@ -9713,6 +10132,10 @@
   "il francobollo": {
     "text": "Mi serve un francobollo per la Cina.",
     "zh": "我要一张寄往中国的邮票。"
+  },
+  "il fraseggio": {
+    "text": "Il maestro lavora sul fraseggio.",
+    "zh": "老师在教乐句的处理。"
   },
   "il fratello": {
     "text": "Mio fratello gioca a calcio.",
@@ -9875,7 +10298,17 @@
   },
   "il gelo": {
     "text": "Il gelo ha ucciso le rose.",
-    "zh": "严寒冻死了玫瑰。"
+    "zh": "严寒冻死了玫瑰。",
+    "other": [
+      {
+        "for": [
+          "名. 冰霜，寒冷"
+        ],
+        "text": "Tu che di gel sei cinta.",
+        "zh": "你这被冰霜包裹的人。（《图兰朵》）",
+        "form": "gel"
+      }
+    ]
   },
   "il gemello": {
     "text": "Mio fratello gemello vive a Londra.",
@@ -10133,6 +10566,10 @@
     "text": "Lasci lo zaino al guardaroba.",
     "zh": "请把背包存在寄存处。"
   },
+  "il guardo": {
+    "text": "Quel guardo il cavaliere.",
+    "zh": "那目光射向骑士。（《唐·帕斯夸莱》）"
+  },
   "il guasto": {
     "text": "C'è un guasto all'ascensore.",
     "zh": "电梯出故障了。",
@@ -10350,6 +10787,10 @@
     "text": "Il brano comincia in levare.",
     "zh": "曲子弱起。"
   },
+  "il librettista": {
+    "text": "Il librettista scrive i versi per la musica.",
+    "zh": "剧本作者为音乐写诗。"
+  },
   "il libretto": {
     "text": "Patente e libretto, per favore.",
     "zh": "请出示驾照和行驶证。",
@@ -10360,6 +10801,13 @@
         ],
         "text": "Il libretto è di Piave.",
         "zh": "剧本是皮亚韦写的。"
+      },
+      {
+        "for": [
+          "名. 剧本（歌剧）；小册子"
+        ],
+        "text": "Il libretto è di Da Ponte.",
+        "zh": "剧本是达·蓬特写的。"
       }
     ]
   },
@@ -10482,6 +10930,10 @@
       "commerciale"
     ]
   },
+  "il loggione": {
+    "text": "Dal loggione si sente benissimo.",
+    "zh": "在顶层楼座听得很清楚。"
+  },
   "il logo": {
     "text": "Il logo deve funzionare in piccolo.",
     "zh": "标志缩小后也要看得清。"
@@ -10498,6 +10950,10 @@
         "zh": "批号写在标签上。"
       }
     ]
+  },
+  "il lume": {
+    "text": "Mi s'è spento il lume.",
+    "zh": "我的蜡烛灭了。（《艺术家的生涯》）"
   },
   "il lungomare": {
     "text": "La sera si passeggia sul lungomare.",
@@ -10624,6 +11080,10 @@
   "il manifesto": {
     "text": "Il manifesto è appeso in metropolitana.",
     "zh": "海报贴在地铁里。"
+  },
+  "il manto": {
+    "text": "Mi copra del suo manto.",
+    "zh": "愿她用斗篷护佑我。（《命运之力》）"
   },
   "il manuale": {
     "text": "Il manuale è troppo vecchio.",
@@ -10773,6 +11233,10 @@
   "il medico di base": {
     "text": "Ho scelto il medico di base.",
     "zh": "我选好了家庭医生。"
+  },
+  "il melodramma": {
+    "text": "Il melodramma nasce a Firenze.",
+    "zh": "歌剧诞生于佛罗伦萨。"
   },
   "il melone": {
     "text": "Prosciutto e melone, che buono!",
@@ -11250,6 +11714,11 @@
     "text": "La prefettura rilascia il nulla osta.",
     "zh": "省督府签发批准书。"
   },
+  "il nume": {
+    "text": "Numi, pietà del mio soffrir!",
+    "zh": "众神啊，可怜我的苦难！（《阿依达》）",
+    "form": "numi"
+  },
   "il numeretto": {
     "text": "Prenda il numeretto e aspetti.",
     "zh": "请取号等候。"
@@ -11379,7 +11848,16 @@
   },
   "il palco": {
     "text": "Il cantante è salito sul palco.",
-    "zh": "歌手登上了舞台。"
+    "zh": "歌手登上了舞台。",
+    "other": [
+      {
+        "for": [
+          "名. 包厢；舞台"
+        ],
+        "text": "Abbiamo un palco al secondo ordine.",
+        "zh": "我们有二层的包厢。"
+      }
+    ]
   },
   "il palcoscenico": {
     "text": "Il palcoscenico è molto grande.",
@@ -11401,6 +11879,10 @@
   "il palo": {
     "text": "L'auto ha colpito un palo.",
     "zh": "汽车撞上了一根杆子。"
+  },
+  "il palpito": {
+    "text": "Di quell'amor ch'è palpito.",
+    "zh": "那爱是悸动。（《茶花女》）"
   },
   "il pane": {
     "text": "Compro il pane ogni mattina.",
@@ -11590,6 +12072,10 @@
     "zh": "饭后服药。",
     "form": "pasti"
   },
+  "il pastore": {
+    "text": "È la solita storia del pastore.",
+    "zh": "这是牧人那个老故事。（《阿莱城姑娘》）"
+  },
   "il patrimonio": {
     "text": "È patrimonio dell'umanità.",
     "zh": "这是世界遗产。"
@@ -11723,6 +12209,10 @@
         "zh": "有危险，别打开配电柜。"
       }
     ]
+  },
+  "il periglio": {
+    "text": "Con tuo grave periglio.",
+    "zh": "冒着你的巨大危险。（《纳布科》）"
   },
   "il periodo": {
     "text": "È un periodo difficile.",
@@ -11902,6 +12392,11 @@
   "il pianoforte a coda": {
     "text": "In sala c'è un pianoforte a coda.",
     "zh": "大厅里有架三角钢琴。"
+  },
+  "il pianto": {
+    "text": "O terra, addio; addio, valle di pianti.",
+    "zh": "别了，大地；别了，泪之谷。（《阿依达》）",
+    "form": "pianti"
   },
   "il piattino": {
     "text": "Il conto è sul piattino.",
@@ -12501,6 +12996,10 @@
     "text": "Il pubblico ministero chiede dieci anni.",
     "zh": "检察官要求判十年。"
   },
+  "il pugnale": {
+    "text": "Io la lingua, egli ha il pugnale.",
+    "zh": "我用舌头，他用匕首。（《弄臣》）"
+  },
   "il pulsante": {
     "text": "Premi il pulsante rosso.",
     "zh": "按红色按钮。"
@@ -12663,6 +13162,10 @@
   "il ragazzo": {
     "text": "Quel ragazzo parla cinese.",
     "zh": "那个小伙子会说中文。"
+  },
+  "il raggio": {
+    "text": "Bel raggio lusinghier di speme e di piacer.",
+    "zh": "那诱人的光芒，满是希望与欢乐。（《塞米拉米德》）"
   },
   "il ragno": {
     "text": "C'è un ragno in bagno!",
@@ -12900,7 +13403,16 @@
   },
   "il ricovero": {
     "text": "Il ricovero dura tre giorni.",
-    "zh": "住院三天。"
+    "zh": "住院三天。",
+    "other": [
+      {
+        "for": [
+          "名. 栖身之处"
+        ],
+        "text": "Fra poco a me ricovero.",
+        "zh": "不久给我栖身之处。（《拉美莫尔的露琪亚》）"
+      }
+    ]
   },
   "il rider": {
     "text": "Il rider arriva tra dieci minuti.",
@@ -13030,6 +13542,10 @@
   "il ristorante": {
     "text": "Conosco un buon ristorante.",
     "zh": "我知道一家好餐馆。"
+  },
+  "il ristoro": {
+    "text": "Porgi, amor, qualche ristoro.",
+    "zh": "爱神啊，请给我一点慰藉。（《费加罗的婚礼》）"
   },
   "il risultato": {
     "text": "Quando arriva il risultato?",
@@ -13326,6 +13842,10 @@
     "text": "Con il semaforo rosso ci si ferma.",
     "zh": "红灯停。"
   },
+  "il sembiante": {
+    "text": "A noi volgi il bel sembiante.",
+    "zh": "请把你美丽的面容转向我们。（《诺尔玛》）"
+  },
   "il seme": {
     "text": "Ho piantato i semi di girasole.",
     "zh": "我种下了向日葵籽。",
@@ -13350,6 +13870,10 @@
   "il semitono": {
     "text": "Dal mi al fa c'è un semitono.",
     "zh": "mi 到 fa 是半音。"
+  },
+  "il sen": {
+    "text": "La madre stringe il bimbo al sen.",
+    "zh": "母亲把孩子紧紧抱在怀里。"
   },
   "il senatore": {
     "text": "Il senatore ha parlato per un'ora.",
@@ -13409,6 +13933,10 @@
     "text": "Ho paura dei serpenti.",
     "zh": "我怕蛇。",
     "form": "serpenti"
+  },
+  "il serto": {
+    "text": "Mistico serto di luce e fior.",
+    "zh": "光与花编成的神秘花冠。（《阿依达》）"
   },
   "il servizio": {
     "text": "Il servizio è compreso.",
@@ -13495,6 +14023,10 @@
     "text": "Quali sono i sintomi?",
     "zh": "有什么症状？",
     "form": "sintomi"
+  },
+  "il sipario": {
+    "text": "Si alza il sipario.",
+    "zh": "大幕拉开。"
   },
   "il sistema": {
     "text": "Il sistema non funziona.",
@@ -13613,6 +14145,11 @@
     "text": "Ho un sospetto.",
     "zh": "我有个怀疑。"
   },
+  "il sospiro": {
+    "text": "I miei sospiri ardenti.",
+    "zh": "我炽热的叹息。（《拉美莫尔的露琪亚》）",
+    "form": "sospiri"
+  },
   "il sottopassaggio": {
     "text": "Il sottopassaggio è allagato.",
     "zh": "地下通道淹水了。"
@@ -13645,6 +14182,10 @@
     "text": "Mi sveglio pieno di sudore.",
     "zh": "我醒来一身汗。"
   },
+  "il suggeritore": {
+    "text": "Il suggeritore è nascosto nella buca.",
+    "zh": "提词员藏在提词箱里。"
+  },
   "il sugo": {
     "text": "Il sugo di pomodoro è pronto.",
     "zh": "番茄酱好了。"
@@ -13656,6 +14197,10 @@
   "il suocero": {
     "text": "Vado d'accordo con mio suocero.",
     "zh": "我和岳父相处得很好。"
+  },
+  "il suolo": {
+    "text": "L'aure dolci del suolo natal.",
+    "zh": "故乡土地上甜美的和风。（《纳布科》）"
   },
   "il supermercato": {
     "text": "Vado al supermercato a piedi.",
@@ -13902,6 +14447,13 @@
         ],
         "text": "Il tempio greco è ad Agrigento.",
         "zh": "希腊神庙在阿格里真托。"
+      },
+      {
+        "for": [
+          "名. 圣殿，教堂（诗歌）"
+        ],
+        "text": "Tutte le feste al tempio.",
+        "zh": "每逢节日去教堂。（《弄臣》）"
       }
     ]
   },
@@ -13997,13 +14549,26 @@
     "text": "Il territorio è pieno di boschi.",
     "zh": "这个地区到处是树林。"
   },
+  "il terzetto": {
+    "text": "Il terzetto è per due donne e un basso.",
+    "zh": "三重唱由两位女声和一位男低音演唱。"
+  },
   "il terzista": {
     "text": "Il terzista cuce per una grande marca.",
     "zh": "代工厂给大品牌缝制。"
   },
   "il tesoro": {
     "text": "Buonanotte, tesoro.",
-    "zh": "晚安，宝贝。"
+    "zh": "晚安，宝贝。",
+    "other": [
+      {
+        "for": [
+          "名. 宝贝（称呼爱人）；宝藏"
+        ],
+        "text": "Il mio tesoro intanto andate a consolar.",
+        "zh": "请你们先去安慰我的宝贝。（《唐璜》）"
+      }
+    ]
   },
   "il tessuto": {
     "text": "Il tessuto è morbido.",
@@ -14114,6 +14679,10 @@
   "il tiramisù": {
     "text": "Il tiramisù è fatto stamattina.",
     "zh": "提拉米苏是今早做的。"
+  },
+  "il tiranno": {
+    "text": "Scarpia è il tiranno dell'opera.",
+    "zh": "斯卡皮亚是这部歌剧里的暴君。"
   },
   "il tirchio": {
     "text": "Non fare il tirchio, offri tu!",
@@ -14241,6 +14810,11 @@
   "il tradimento": {
     "text": "Non gli ha perdonato il tradimento.",
     "zh": "她没有原谅他的背叛。"
+  },
+  "il traditore": {
+    "text": "Ah, fuggi il traditor!",
+    "zh": "啊，快躲开那个负心人！（《唐璜》）",
+    "form": "traditor"
   },
   "il traduttore": {
     "text": "Il traduttore conosce quattro lingue.",
@@ -14503,6 +15077,11 @@
     "text": "Porta il caffè sul vassoio.",
     "zh": "用托盘端咖啡来。"
   },
+  "il vate": {
+    "text": "Arpa d'or dei fatidici vati.",
+    "zh": "预言先知们的金竖琴。（《纳布科》）",
+    "form": "vati"
+  },
   "il veicolo": {
     "text": "Il veicolo non può entrare in centro.",
     "zh": "该车辆不能进市中心。"
@@ -14523,9 +15102,18 @@
     "text": "Il velluto è elegante.",
     "zh": "天鹅绒很优雅。"
   },
+  "il velo": {
+    "text": "Senza nube e senza vel.",
+    "zh": "没有云，也没有面纱。（《诺尔玛》）",
+    "form": "vel"
+  },
   "il venditore": {
     "text": "Il venditore mi ha fatto lo sconto.",
     "zh": "卖家给我打了折。"
+  },
+  "il venticello": {
+    "text": "La calunnia è un venticello.",
+    "zh": "诽谤像一阵微风。（《塞维利亚理发师》）"
   },
   "il ventilatore": {
     "text": "Accendi il ventilatore, che caldo!",
@@ -14637,7 +15225,16 @@
   },
   "il viso": {
     "text": "Ha un viso simpatico.",
-    "zh": "他长得很亲切。"
+    "zh": "他长得很亲切。",
+    "other": [
+      {
+        "for": [
+          "名. 脸庞，容颜"
+        ],
+        "text": "O dolce viso.",
+        "zh": "啊，甜美的脸庞。（《艺术家的生涯》）"
+      }
+    ]
   },
   "il visto": {
     "text": "Il visto vale un anno.",
@@ -14701,7 +15298,16 @@
   },
   "il volto": {
     "text": "Il volto è in ombra.",
-    "zh": "脸在阴影里。"
+    "zh": "脸在阴影里。",
+    "other": [
+      {
+        "for": [
+          "名. 面容"
+        ],
+        "text": "Le rose del volto già son pallenti.",
+        "zh": "脸上的玫瑰已经苍白。（《茶花女》）"
+      }
+    ]
   },
   "il volume": {
     "text": "Il volume nasce dalla luce.",
@@ -14798,6 +15404,10 @@
     "text": "Prima di immettersi si guarda lo specchietto.",
     "zh": "汇入前先看后视镜。"
   },
+  "immoto": {
+    "text": "Come scoglio immoto resta.",
+    "zh": "像礁石一样屹立不动。（《女人心》）"
+  },
   "impaginare": {
     "text": "Devo impaginare un libro.",
     "zh": "我得给一本书排版。"
@@ -14862,6 +15472,11 @@
     "text": "Impiatta subito, il cliente aspetta.",
     "zh": "马上装盘，客人在等。",
     "form": "impiatta"
+  },
+  "implacabile": {
+    "text": "Smanie implacabili che m'agitate.",
+    "zh": "搅扰我的无法平息的焦灼。（《女人心》）",
+    "form": "implacabili"
   },
   "imporre": {
     "text": "Lo stop impone di fermarsi.",
@@ -15136,6 +15751,11 @@
     "zh": "车速不适合雾天。",
     "form": "inadeguata"
   },
+  "inargentare": {
+    "text": "Vaga luna, che inargenti.",
+    "zh": "美丽的月亮，你洒下银辉。（贝利尼）",
+    "form": "inargenti"
+  },
   "incavolarsi": {
     "text": "Non ti incavolare per così poco.",
     "zh": "别为这点事生气。",
@@ -15242,10 +15862,20 @@
     "zh": "猜猜我看见谁了！",
     "form": "indovina"
   },
+  "inebriarsi": {
+    "text": "S'inebrii a voluttà.",
+    "zh": "尽情沉醉在欢愉中。（《茶花女》）",
+    "form": "s'inebrii"
+  },
   "inefficiente": {
     "text": "Con i freni inefficienti non si parte.",
     "zh": "刹车失灵时不能上路。",
     "form": "inefficienti"
+  },
+  "infarinare": {
+    "text": "E la faccia infarina.",
+    "zh": "把脸扑上白粉。（《丑角》）",
+    "form": "infarina"
   },
   "infatti": {
     "text": "Non ha pranzato, infatti ha fame.",
@@ -15287,6 +15917,11 @@
     "zh": "他有无限的耐心。",
     "form": "infinita"
   },
+  "infiorare": {
+    "text": "Che la bellezza infiora.",
+    "zh": "美人用花将它装点。（《茶花女》）",
+    "form": "infiora"
+  },
   "influire": {
     "text": "L'alcol influisce sui riflessi.",
     "zh": "酒精影响反应。",
@@ -15309,6 +15944,10 @@
     "text": "Inforna la pizza a duecentocinquanta gradi.",
     "zh": "披萨放进二百五十度的烤箱。",
     "form": "inforna"
+  },
+  "infranto": {
+    "text": "Ridi, Pagliaccio, sul tuo amore infranto!",
+    "zh": "笑吧，小丑，笑你破碎的爱情！（《丑角》）"
   },
   "ingannare": {
     "text": "L'apparenza inganna.",
@@ -15333,6 +15972,11 @@
     "zh": "我一到冬天就长胖。",
     "form": "ingrasso"
   },
+  "ingrato": {
+    "text": "Mi tradì quell'alma ingrata.",
+    "zh": "那忘恩负义的人背叛了我。（《唐璜》）",
+    "form": "ingrata"
+  },
   "iniziare": {
     "text": "Quando inizia il corso?",
     "zh": "课程什么时候开始？",
@@ -15350,6 +15994,10 @@
       "mi",
       "innamorato"
     ]
+  },
+  "innante": {
+    "text": "Mi balenaste innante.",
+    "zh": "你如闪电般出现在我眼前。（《茶花女》）"
   },
   "innanzitutto": {
     "text": "Innanzitutto, benvenuti.",
@@ -15559,7 +16207,17 @@
   "invidiare": {
     "text": "Ti invidio per la tua calma.",
     "zh": "我真羡慕你这么沉着。",
-    "form": "invidio"
+    "form": "invidio",
+    "other": [
+      {
+        "for": [
+          "动. 羡慕，嫉妒"
+        ],
+        "text": "Quelle festose giovani invidiar sembrò.",
+        "zh": "她似乎羡慕那些欢闹的姑娘。（《爱的甘醇》）",
+        "form": "invidiar"
+      }
+    ]
   },
   "invitare": {
     "text": "Ci hanno invitato a pranzo.",
@@ -15591,6 +16249,11 @@
         "form": "iscrivermi"
       }
     ]
+  },
+  "ispirare": {
+    "text": "T'ispiri il Signore un concento.",
+    "zh": "愿主启发你唱出和谐的歌。（《纳布科》）",
+    "form": "t'ispiri"
   },
   "italiano": {
     "text": "Il cinema italiano è famoso.",
@@ -15937,7 +16600,16 @@
   },
   "l'affanno": {
     "text": "Salendo le scale mi viene l'affanno.",
-    "zh": "上楼梯我会气喘。"
+    "zh": "上楼梯我会气喘。",
+    "other": [
+      {
+        "for": [
+          "名. 忧愁，苦恼"
+        ],
+        "text": "Nacqui all'affanno e al pianto.",
+        "zh": "我生来便与忧愁和泪水为伴。（《灰姑娘》）"
+      }
+    ]
   },
   "l'affare": {
     "text": "Ha concluso un buon affare.",
@@ -16055,7 +16727,16 @@
   },
   "l'alba": {
     "text": "Siamo partiti all'alba.",
-    "zh": "我们天一亮就出发了。"
+    "zh": "我们天一亮就出发了。",
+    "other": [
+      {
+        "for": [
+          "名. 黎明"
+        ],
+        "text": "All'alba vincerò!",
+        "zh": "黎明时我将得胜！（《图兰朵》）"
+      }
+    ]
   },
   "l'albergo": {
     "text": "L'albergo ha una bella vista.",
@@ -16177,6 +16858,10 @@
     "text": "Dopo l'alluvione mancava la luce.",
     "zh": "洪水过后停电了。"
   },
+  "l'alma": {
+    "text": "Delizie contente, che l'alma beate.",
+    "zh": "甜美的欢乐啊，你们使灵魂幸福。（卡瓦利）"
+  },
   "l'alta moda": {
     "text": "L'alta moda è cucita a mano.",
     "zh": "高定是手工缝制的。"
@@ -16270,6 +16955,10 @@
     "text": "L'ammorbidente profuma i panni.",
     "zh": "柔顺剂让衣服香。"
   },
+  "l'amor": {
+    "text": "Voi che sapete che cosa è amor.",
+    "zh": "你们知道爱情是什么。（《费加罗的婚礼》）"
+  },
   "l'amore": {
     "text": "È una storia d'amore.",
     "zh": "这是一个爱情故事。"
@@ -16307,6 +16996,10 @@
   "l'anatra alla pechinese": {
     "text": "L'anatra alla pechinese va ordinata prima.",
     "zh": "北京烤鸭要提前点。"
+  },
+  "l'ancella": {
+    "text": "Io son l'umile ancella.",
+    "zh": "我是卑微的侍女。（《阿德里亚娜·莱科芙露尔》）"
   },
   "l'anello": {
     "text": "L'anello d'oro è di mia nonna.",
@@ -16566,6 +17259,11 @@
   "l'arcobaleno": {
     "text": "Guarda, c'è l'arcobaleno!",
     "zh": "看，有彩虹！"
+  },
+  "l'ardore": {
+    "text": "O del mio dolce ardor bramato oggetto.",
+    "zh": "我甜蜜爱火所渴望的人啊。（格鲁克）",
+    "form": "ardor"
   },
   "l'area": {
     "text": "È un'area per non fumatori.",
@@ -16901,6 +17599,10 @@
     "text": "L'assunzione parte dal primo marzo.",
     "zh": "三月一日起正式录用。"
   },
+  "l'astro": {
+    "text": "Sul mare luccica l'astro d'argento.",
+    "zh": "海面上银色的星光闪耀。（《桑塔·露琪亚》）"
+  },
   "l'astronauta": {
     "text": "Da grande voglio fare l'astronauta.",
     "zh": "我长大想当宇航员。"
@@ -16999,6 +17701,11 @@
     "text": "Ho un'audizione al conservatorio.",
     "zh": "我在音乐学院有个试奏。"
   },
+  "l'augello": {
+    "text": "Oh! che volo d'augelli!",
+    "zh": "啊！鸟儿成群飞过！（《丑角》）",
+    "form": "augelli"
+  },
   "l'aula": {
     "text": "La lezione è in aula tre.",
     "zh": "课在三号教室上。"
@@ -17027,6 +17734,14 @@
         "zh": "电费上涨加重家庭负担。"
       }
     ]
+  },
+  "l'aura": {
+    "text": "Un'aura amorosa del nostro tesoro.",
+    "zh": "来自我们爱人的一缕爱的气息。（《女人心》）"
+  },
+  "l'aurora": {
+    "text": "Ecco ridente in cielo spunta la bella aurora.",
+    "zh": "看，美丽的晨曦微笑着升上天空。（《塞维利亚理发师》）"
   },
   "l'autista": {
     "text": "L'autista ha aspettato tutti.",
@@ -17100,6 +17815,10 @@
     "text": "Posso portare via gli avanzi?",
     "zh": "剩菜能打包吗？",
     "form": "avanzi"
+  },
+  "l'avello": {
+    "text": "Ricovero darà negletto avello.",
+    "zh": "一座荒坟将给我安身之处。（《拉美莫尔的露琪亚》）"
   },
   "l'avventura": {
     "text": "Il viaggio è stato un'avventura.",
@@ -17620,6 +18339,10 @@
     "text": "L'identità digitale si attiva alla posta.",
     "zh": "数字身份在邮局开通。"
   },
+  "l'idol mio": {
+    "text": "Non mi dir, bell'idol mio.",
+    "zh": "别对我说，我美丽的心上人。（《唐璜》）"
+  },
   "l'idoneità alloggiativa": {
     "text": "L'idoneità alloggiativa la rilascia il comune.",
     "zh": "住房合格证明由市政府签发。"
@@ -18087,7 +18810,16 @@
   },
   "l'intermezzo": {
     "text": "L'intermezzo è solo orchestrale.",
-    "zh": "间奏曲只有乐队。"
+    "zh": "间奏曲只有乐队。",
+    "other": [
+      {
+        "for": [
+          "名. 间奏曲"
+        ],
+        "text": "L'intermezzo si suona a sipario chiuso.",
+        "zh": "间奏曲在大幕闭着时演奏。"
+      }
+    ]
   },
   "l'interno": {
     "text": "L'interno dell'auto è caldo.",
@@ -18473,7 +19205,16 @@
   "l'onda": {
     "text": "Oggi le onde sono alte.",
     "zh": "今天浪很高。",
-    "form": "onde"
+    "form": "onde",
+    "other": [
+      {
+        "for": [
+          "名. 波浪，水波"
+        ],
+        "text": "Placida è l'onda, prospero è il vento.",
+        "zh": "波浪平静，风儿顺畅。（《桑塔·露琪亚》）"
+      }
+    ]
   },
   "l'ondata di caldo": {
     "text": "L'ondata di caldo dura una settimana.",
@@ -18486,7 +19227,17 @@
   },
   "l'onore": {
     "text": "È un onore conoscerla.",
-    "zh": "认识您是我的荣幸。"
+    "zh": "认识您是我的荣幸。",
+    "other": [
+      {
+        "for": [
+          "名. 荣誉，名节"
+        ],
+        "text": "Con onor muore.",
+        "zh": "光荣地死去。（《蝴蝶夫人》）",
+        "form": "onor"
+      }
+    ]
   },
   "l'opera": {
     "text": "Stasera danno un'opera di Verdi.",
@@ -18501,6 +19252,14 @@
       }
     ]
   },
+  "l'opera buffa": {
+    "text": "«Il barbiere di Siviglia» è un'opera buffa.",
+    "zh": "《塞维利亚理发师》是喜歌剧。",
+    "form": [
+      "opera",
+      "buffa"
+    ]
+  },
   "l'opera d'arte": {
     "text": "Ogni chiesa ha la sua opera d'arte.",
     "zh": "每座教堂都有自己的艺术品。",
@@ -18512,6 +19271,10 @@
   "l'opera pubblica": {
     "text": "L'opera pubblica è ferma da anni.",
     "zh": "公共工程停工多年。"
+  },
+  "l'opera seria": {
+    "text": "L'opera seria parla di re e di eroi.",
+    "zh": "正歌剧讲国王和英雄。"
   },
   "l'operaio": {
     "text": "L'operaio lavora di notte.",
@@ -19202,6 +19965,10 @@
     "text": "Siamo venuti per la bellezza del posto.",
     "zh": "我们是为这里的美景来的。"
   },
+  "la beltà": {
+    "text": "Il poeta canta la beltà di Laura.",
+    "zh": "诗人歌颂劳拉的美貌。"
+  },
   "la benda": {
     "text": "Cambi la benda ogni giorno.",
     "zh": "绷带每天换一次。"
@@ -19439,7 +20206,16 @@
   },
   "la cabaletta": {
     "text": "La cabaletta chiude l'aria.",
-    "zh": "卡巴莱塔结束咏叹调。"
+    "zh": "卡巴莱塔结束咏叹调。",
+    "other": [
+      {
+        "for": [
+          "名. 咏叹调的快速后段"
+        ],
+        "text": "Dopo la parte lenta comincia la cabaletta.",
+        "zh": "慢板之后是快速的后段。"
+      }
+    ]
   },
   "la cabina": {
     "text": "In cabina si può portare una borsa.",
@@ -19468,6 +20244,10 @@
   "la calma": {
     "text": "Fai con calma.",
     "zh": "慢慢来。"
+  },
+  "la calunnia": {
+    "text": "La calunnia è un venticello.",
+    "zh": "诽谤像一阵微风。（《塞维利亚理发师》）"
   },
   "la calzatura": {
     "text": "Il settore della calzatura è forte nelle Marche.",
@@ -19613,7 +20393,17 @@
   },
   "la carezza": {
     "text": "Il gatto vuole una carezza.",
-    "zh": "猫想让人摸摸。"
+    "zh": "猫想让人摸摸。",
+    "other": [
+      {
+        "for": [
+          "名. 爱抚"
+        ],
+        "text": "O dolci baci, o languide carezze.",
+        "zh": "啊，甜蜜的吻，缠绵的爱抚。（《托斯卡》）",
+        "form": "carezze"
+      }
+    ]
   },
   "la carie": {
     "text": "Ha una carie in fondo.",
@@ -19863,6 +20653,10 @@
   "la causale": {
     "text": "Nella causale scriva il mese.",
     "zh": "附言里写上月份。"
+  },
+  "la cavatina": {
+    "text": "La cavatina di Figaro è molto veloce.",
+    "zh": "费加罗的出场曲唱得飞快。"
   },
   "la caviglia": {
     "text": "Mi sono fatto male alla caviglia.",
@@ -20836,6 +21630,10 @@
     "text": "Con la delega può ritirare mio fratello.",
     "zh": "有委托书，我哥哥可以代领。"
   },
+  "la delizia": {
+    "text": "Croce e delizia al cor.",
+    "zh": "是心的折磨，也是心的欢乐。（《茶花女》）"
+  },
   "la delusione": {
     "text": "È stata una grande delusione.",
     "zh": "那真让人大失所望。"
@@ -21070,13 +21868,26 @@
     "text": "Ho aperto una ditta individuale.",
     "zh": "我开了一家个体企业。"
   },
+  "la diva": {
+    "text": "Casta diva, che inargenti.",
+    "zh": "圣洁的女神，你洒下银辉。（《诺尔玛》）"
+  },
   "la divisa": {
     "text": "I camerieri portano la divisa.",
     "zh": "服务员穿制服。"
   },
   "la dizione": {
     "text": "La dizione deve essere chiara.",
-    "zh": "咬字要清楚。"
+    "zh": "咬字要清楚。",
+    "other": [
+      {
+        "for": [
+          "名. 吐字，发音"
+        ],
+        "text": "La dizione deve essere chiara.",
+        "zh": "吐字要清楚。"
+      }
+    ]
   },
   "la doccia": {
     "text": "Faccio una doccia veloce.",
@@ -21211,6 +22022,10 @@
   "la famiglia": {
     "text": "La mia famiglia è grande.",
     "zh": "我家人口很多。"
+  },
+  "la fanciulla": {
+    "text": "O soave fanciulla.",
+    "zh": "啊，温柔的少女。（《艺术家的生涯》）"
   },
   "la fantasia": {
     "text": "Mio figlio ha molta fantasia.",
@@ -21360,7 +22175,16 @@
   },
   "la fiamma": {
     "text": "Abbassa la fiamma.",
-    "zh": "把火关小。"
+    "zh": "把火关小。",
+    "other": [
+      {
+        "for": [
+          "名. 火焰，爱火"
+        ],
+        "text": "Quella fiamma che m'accende.",
+        "zh": "那点燃我的爱火。（马尔切洛）"
+      }
+    ]
   },
   "la fibbia": {
     "text": "La fibbia è di metallo.",
@@ -21810,7 +22634,17 @@
   },
   "la gemma": {
     "text": "La gemma è verde.",
-    "zh": "宝石是绿色的。"
+    "zh": "宝石是绿色的。",
+    "other": [
+      {
+        "for": [
+          "名. 宝石；花苞"
+        ],
+        "text": "Poveri fiori, gemme de' prati.",
+        "zh": "可怜的花儿，草地上的宝石。（《阿德里亚娜·莱科芙露尔》）",
+        "form": "gemme"
+      }
+    ]
   },
   "la generazione": {
     "text": "La mia generazione è cresciuta senza internet.",
@@ -21864,9 +22698,17 @@
     "text": "In gioventù era un bravo atleta.",
     "zh": "他年轻时是优秀的运动员。"
   },
+  "la giovine": {
+    "text": "Dite alla giovine sì bella e pura.",
+    "zh": "请告诉那位美丽纯洁的姑娘。（《茶花女》）"
+  },
   "la gita": {
     "text": "Domenica facciamo una gita al lago.",
     "zh": "星期天我们去湖边郊游。"
+  },
+  "la giubba": {
+    "text": "Vesti la giubba.",
+    "zh": "穿上戏服。（《丑角》）"
   },
   "la giunta": {
     "text": "La giunta ha deciso di chiudere il centro alle auto.",
@@ -22052,6 +22894,10 @@
     "text": "Aveva le lacrime agli occhi.",
     "zh": "他眼里含着泪。",
     "form": "lacrime"
+  },
+  "la lagrima": {
+    "text": "Una furtiva lagrima.",
+    "zh": "一滴偷洒的眼泪。（《爱的甘醇》）"
   },
   "la laguna": {
     "text": "Venezia è nella laguna.",
@@ -23064,6 +23910,10 @@
     "text": "La neve copre le montagne.",
     "zh": "雪覆盖着群山。"
   },
+  "la ninfa": {
+    "text": "Malinconia, ninfa gentile.",
+    "zh": "忧郁，温柔的仙女。（贝利尼）"
+  },
   "la noce": {
     "text": "Una torta con le noci.",
     "zh": "一个加核桃的蛋糕。",
@@ -23358,6 +24208,10 @@
     "text": "L'agenzia chiede la patente internazionale.",
     "zh": "租车公司要看国际驾照。"
   },
+  "la patria": {
+    "text": "O mia patria sì bella e perduta!",
+    "zh": "啊，我那么美丽却已失去的祖国！（《纳布科》）"
+  },
   "la pattumiera": {
     "text": "Svuota la pattumiera, per favore.",
     "zh": "请倒一下垃圾桶。"
@@ -23587,6 +24441,10 @@
       }
     ]
   },
+  "la pietà": {
+    "text": "Pietà, Signore, di me dolente.",
+    "zh": "主啊，可怜悲伤的我。（旧传斯特拉代拉）"
+  },
   "la pillola": {
     "text": "Prendo una pillola al giorno.",
     "zh": "我每天吃一片药。"
@@ -23606,6 +24464,10 @@
   "la pioggia": {
     "text": "La pioggia è finita.",
     "zh": "雨停了。"
+  },
+  "la pira": {
+    "text": "Di quella pira l'orrendo foco.",
+    "zh": "那柴堆可怕的火焰。（《游吟诗人》）"
   },
   "la piscina": {
     "text": "La piscina è chiusa il lunedì.",
@@ -23634,7 +24496,16 @@
   "la piuma": {
     "text": "Un cuscino di piume.",
     "zh": "羽毛枕头。",
-    "form": "piume"
+    "form": "piume",
+    "other": [
+      {
+        "for": [
+          "名. 羽毛，轻羽"
+        ],
+        "text": "La donna è mobile qual piuma al vento.",
+        "zh": "女人善变，像风中的羽毛。（《弄臣》）"
+      }
+    ]
   },
   "la pizza": {
     "text": "Prendo una pizza margherita.",
@@ -23660,6 +24531,10 @@
         "zh": "盖子是塑料的。"
       }
     ]
+  },
+  "la platea": {
+    "text": "I posti in platea costano di più.",
+    "zh": "池座的票更贵。"
   },
   "la pochette": {
     "text": "La pochette è per la sera.",
@@ -23911,6 +24786,10 @@
     "text": "È stato in prigione due anni.",
     "zh": "他坐过两年牢。"
   },
+  "la prima": {
+    "text": "La prima è il sette dicembre.",
+    "zh": "首演在十二月七日。"
+  },
   "la prima classe": {
     "text": "In prima classe c'è più spazio.",
     "zh": "头等座更宽敞。",
@@ -24096,7 +24975,16 @@
   },
   "la prova generale": {
     "text": "La prova generale è aperta al pubblico.",
-    "zh": "彩排对观众开放。"
+    "zh": "彩排对观众开放。",
+    "other": [
+      {
+        "for": [
+          "名. 带妆彩排"
+        ],
+        "text": "La prova generale è aperta agli studenti.",
+        "zh": "彩排对学生开放。"
+      }
+    ]
   },
   "la prova pratica": {
     "text": "La prova pratica si fa in laboratorio.",
@@ -24184,7 +25072,16 @@
   },
   "la quinta": {
     "text": "La quinta do-sol è vuota.",
-    "zh": "do-sol 五度很空。"
+    "zh": "do-sol 五度很空。",
+    "other": [
+      {
+        "for": [
+          "名. 侧幕；五度音程"
+        ],
+        "text": "Aspetto dietro la quinta.",
+        "zh": "我在侧幕后等着。"
+      }
+    ]
   },
   "la quota": {
     "text": "Aggiungi la quota sotto la linea.",
@@ -24281,7 +25178,16 @@
   },
   "la reggia": {
     "text": "La reggia ha un parco immenso.",
-    "zh": "王宫有个巨大的园林。"
+    "zh": "王宫有个巨大的园林。",
+    "other": [
+      {
+        "for": [
+          "名. 王宫，宫殿（诗歌）"
+        ],
+        "text": "In questa reggia.",
+        "zh": "在这座王宫里。（《图兰朵》）"
+      }
+    ]
   },
   "la regina": {
     "text": "La regina abitava in questo palazzo.",
@@ -24530,7 +25436,17 @@
   },
   "la riva": {
     "text": "Camminiamo lungo la riva del lago.",
-    "zh": "我们沿着湖岸走。"
+    "zh": "我们沿着湖岸走。",
+    "other": [
+      {
+        "for": [
+          "名. 岸边"
+        ],
+        "text": "Del Giordano le rive saluta.",
+        "zh": "向约旦河两岸致意。（《纳布科》）",
+        "form": "rive"
+      }
+    ]
   },
   "la rivista": {
     "text": "È una rivista di moda.",
@@ -25214,6 +26130,11 @@
     "text": "Il docente carica la slide online.",
     "zh": "老师把幻灯片传到网上。"
   },
+  "la smania": {
+    "text": "Smanie implacabili che m'agitate.",
+    "zh": "搅扰我的无法平息的焦灼。（《女人心》）",
+    "form": "smanie"
+  },
   "la smentita": {
     "text": "La smentita è arrivata subito.",
     "zh": "否认马上就来了。"
@@ -25295,6 +26216,10 @@
     "text": "Mia sorella lavora in banca.",
     "zh": "我姐姐在银行工作。"
   },
+  "la sorte": {
+    "text": "Lascia ch'io pianga mia cruda sorte.",
+    "zh": "让我为残酷的命运哭泣。（《里纳尔多》）"
+  },
   "la sospensione": {
     "text": "La sospensione della patente dura tre mesi.",
     "zh": "驾照暂扣三个月。"
@@ -25306,6 +26231,10 @@
   "la sottodominante": {
     "text": "La sottodominante di do è fa.",
     "zh": "C 调的下属音是 fa。"
+  },
+  "la spada": {
+    "text": "Colla spada alla mano.",
+    "zh": "手持利剑。（《纳布科》）"
   },
   "la spalla": {
     "text": "Mi fa male la spalla destra.",
@@ -25343,6 +26272,10 @@
         "zh": "星期五发货。"
       }
     ]
+  },
+  "la speme": {
+    "text": "Bel raggio lusinghier di speme e di piacer.",
+    "zh": "那诱人的光芒，满是希望与欢乐。（《塞米拉米德》）"
   },
   "la speranza": {
     "text": "Non perdere la speranza.",
@@ -25652,6 +26585,10 @@
     "text": "La svendita comincia domani.",
     "zh": "甩卖明天开始。"
   },
+  "la sventura": {
+    "text": "Cruda sventura m'astringe.",
+    "zh": "残酷的不幸逼迫着我。（《命运之力》）"
+  },
   "la svolta": {
     "text": "La svolta a sinistra è permessa.",
     "zh": "允许左转。"
@@ -25905,6 +26842,10 @@
     "text": "Con la tessera studentesca il cinema costa meno.",
     "zh": "有学生证看电影便宜。"
   },
+  "la tessitura": {
+    "text": "La tessitura è troppo alta per me.",
+    "zh": "这个音区对我太高了。"
+  },
   "la testa": {
     "text": "Mi fa male la testa.",
     "zh": "我头疼。"
@@ -26099,6 +27040,11 @@
     "text": "Dopo la triennale vado a lavorare.",
     "zh": "本科毕业后我去工作。"
   },
+  "la trina": {
+    "text": "In quelle trine morbide.",
+    "zh": "在那柔软的花边之中。（《曼侬·莱斯科》）",
+    "form": "trine"
+  },
   "la trippa": {
     "text": "La trippa si mangia nei mercati di Firenze.",
     "zh": "佛罗伦萨的市场里能吃到牛肚。"
@@ -26155,6 +27101,10 @@
   "la valvola": {
     "text": "Chiudi la valvola dell'aria.",
     "zh": "关上气阀。"
+  },
+  "la vampa": {
+    "text": "Stride la vampa!",
+    "zh": "烈焰呼啸！（《游吟诗人》）"
   },
   "la variazione": {
     "text": "La terza variazione è in minore.",
@@ -26213,6 +27163,10 @@
     "text": "La vendemmia comincia a settembre.",
     "zh": "九月开始收葡萄。"
   },
+  "la vendetta": {
+    "text": "Sì, vendetta, tremenda vendetta.",
+    "zh": "是的，复仇，可怕的复仇。（《弄臣》）"
+  },
   "la vendita": {
     "text": "La casa è in vendita.",
     "zh": "这所房子在出售。",
@@ -26244,6 +27198,10 @@
   "la verdura": {
     "text": "Compriamo la verdura al mercato.",
     "zh": "我们在市场买蔬菜。"
+  },
+  "la vergine": {
+    "text": "La vergine degli angeli.",
+    "zh": "天使的圣母。（《命运之力》）"
   },
   "la vergogna": {
     "text": "Non provi vergogna?",
@@ -26499,6 +27457,10 @@
     "text": "Per la luce bisogna fare la voltura.",
     "zh": "用电要办过户。"
   },
+  "la voluttà": {
+    "text": "S'inebrii a voluttà.",
+    "zh": "尽情沉醉在欢愉中。（《茶花女》）"
+  },
   "la xilografia": {
     "text": "La xilografia nasce in Cina.",
     "zh": "木刻版画起源于中国。"
@@ -26522,6 +27484,10 @@
   "la zia": {
     "text": "La zia ci porta i dolci.",
     "zh": "阿姨给我们带来甜点。"
+  },
+  "la zimarra": {
+    "text": "Vecchia zimarra, senti.",
+    "zh": "旧外套啊，你听。（《艺术家的生涯》）"
   },
   "la zip": {
     "text": "La zip si è incastrata.",
@@ -26576,6 +27542,11 @@
     "text": "Il coro ha un tono lacrimoso.",
     "zh": "合唱带着哭腔。"
   },
+  "lagrimare": {
+    "text": "Vittoria, mio core! Non lagrimar più.",
+    "zh": "胜利了，我的心！别再流泪。（卡里西米）",
+    "form": "lagrimar"
+  },
   "lamentarsi": {
     "text": "Si lamenta sempre del tempo.",
     "zh": "他总是抱怨天气。",
@@ -26590,6 +27561,20 @@
     "text": "Lancia la palla!",
     "zh": "把球扔过来！",
     "form": "lancia"
+  },
+  "languido": {
+    "text": "O dolci baci, o languide carezze.",
+    "zh": "啊，甜蜜的吻，缠绵的爱抚。（《托斯卡》）",
+    "form": "languide"
+  },
+  "languir": {
+    "text": "Sebben, crudele, mi fai languir.",
+    "zh": "狠心的人，虽然你让我憔悴。（卡尔达拉）"
+  },
+  "languire": {
+    "text": "Senza di te languisce il cor.",
+    "zh": "没有你，我的心日渐憔悴。（《我亲爱的》）",
+    "form": "languisce"
   },
   "larghetto": {
     "text": "Il larghetto è più scorrevole del largo.",
@@ -27121,6 +28106,15 @@
     "text": "Ho letto il tuo messaggio.",
     "zh": "我看了你的消息。"
   },
+  "levarsi": {
+    "text": "Vedremo levarsi un fil di fumo.",
+    "zh": "我们将看见升起一缕轻烟。（《蝴蝶夫人》）"
+  },
+  "libare": {
+    "text": "Libiamo ne' lieti calici.",
+    "zh": "让我们举起欢乐的酒杯。（《茶花女》）",
+    "form": "libiamo"
+  },
   "liberare": {
     "text": "Gli ostaggi sono stati liberati.",
     "zh": "人质已获释。",
@@ -27141,7 +28135,17 @@
   },
   "lieto": {
     "text": "Lieto di conoscerla.",
-    "zh": "很高兴认识您。"
+    "zh": "很高兴认识您。",
+    "other": [
+      {
+        "for": [
+          "形. 欢乐的（即 felice）"
+        ],
+        "text": "Donde lieta uscì al tuo grido d'amore.",
+        "zh": "从那里，她曾欢喜地走向你爱的呼唤。（《艺术家的生涯》）",
+        "form": "lieta"
+      }
+    ]
   },
   "lieve": {
     "text": "Ha riportato ferite lievi.",
@@ -27320,7 +28324,16 @@
   },
   "lo scoglio": {
     "text": "Si è tuffato da uno scoglio.",
-    "zh": "他从礁石上跳进水里。"
+    "zh": "他从礁石上跳进水里。",
+    "other": [
+      {
+        "for": [
+          "名. 礁石，岩礁"
+        ],
+        "text": "Come scoglio immoto resta.",
+        "zh": "像礁石一样屹立不动。（《女人心》）"
+      }
+    ]
   },
   "lo scolapasta": {
     "text": "Lo scolapasta è nel lavello.",
@@ -27564,6 +28577,10 @@
   "lo spirito": {
     "text": "Ha uno spirito giovane.",
     "zh": "他心态很年轻。"
+  },
+  "lo spirto": {
+    "text": "Spirto gentil, ne' sogni miei.",
+    "zh": "温柔的灵魂，在我的梦里。（《宠姬》）"
   },
   "lo spogliatoio": {
     "text": "Lo spogliatoio è a sinistra.",
@@ -27814,6 +28831,10 @@
     "text": "Lo zaino è pesante.",
     "zh": "背包很重。"
   },
+  "lo zeffiretto": {
+    "text": "Che soave zeffiretto.",
+    "zh": "多么轻柔的微风。（《费加罗的婚礼》）"
+  },
   "lo zenzero": {
     "text": "Taglia lo zenzero sottile.",
     "zh": "把姜切薄片。"
@@ -27862,6 +28883,16 @@
     "text": "Ogni settimana bisogna lubrificare la catena.",
     "zh": "每周要给链条上油。"
   },
+  "luccicare": {
+    "text": "Sul mare luccica l'astro d'argento.",
+    "zh": "海面上银色的星光闪耀。（《桑塔·露琪亚》）",
+    "form": "luccica"
+  },
+  "lucere": {
+    "text": "E lucevan le stelle.",
+    "zh": "星光灿烂。（《托斯卡》）",
+    "form": "lucevan"
+  },
   "lucido": {
     "text": "Per guidare bisogna essere lucidi.",
     "zh": "开车必须头脑清醒。",
@@ -27893,6 +28924,10 @@
     "text": "Lunedì il museo è chiuso.",
     "zh": "星期一博物馆不开门。"
   },
+  "lungi": {
+    "text": "Lungi dal caro bene.",
+    "zh": "远离我亲爱的人。（萨尔蒂）"
+  },
   "lungo": {
     "text": "È stato un viaggio lungo.",
     "zh": "那是一次漫长的旅行。",
@@ -27906,6 +28941,11 @@
         "form": "lunghe"
       }
     ]
+  },
+  "lusinghiero": {
+    "text": "Bel raggio lusinghier.",
+    "zh": "诱人的美丽光芒。（《塞米拉米德》）",
+    "form": "lusinghier"
   },
   "lussuoso": {
     "text": "Abitano in una villa lussuosa.",
@@ -27943,7 +28983,17 @@
   "macchiare": {
     "text": "Ho macchiato la camicia di vino.",
     "zh": "我把葡萄酒弄到衬衫上了。",
-    "form": "macchiato"
+    "form": "macchiato",
+    "other": [
+      {
+        "for": [
+          "动. 玷污"
+        ],
+        "text": "Eri tu che macchiavi quell'anima.",
+        "zh": "是你玷污了那个灵魂。（《假面舞会》）",
+        "form": "macchiavi"
+      }
+    ]
   },
   "macché": {
     "text": "Stanco? Macché!",
@@ -28074,6 +29124,11 @@
     "text": "Gli studenti scendono in piazza a manifestare.",
     "zh": "学生上街示威。"
   },
+  "mansueto": {
+    "text": "O dolci mani mansuete e pure.",
+    "zh": "啊，温和纯洁的双手。（《托斯卡》）",
+    "form": "mansuete"
+  },
   "mantecare": {
     "text": "Si manteca il risotto con il burro.",
     "zh": "烩饭用黄油搅拌至浓滑。",
@@ -28189,6 +29244,11 @@
     "text": "La cucina meridionale è piccante.",
     "zh": "南方菜偏辣。"
   },
+  "meschino": {
+    "text": "L'ho perduta, me meschina!",
+    "zh": "我把它弄丢了，可怜的我！（《费加罗的婚礼》）",
+    "form": "meschina"
+  },
   "mescolare": {
     "text": "Mescola bene lo zucchero.",
     "zh": "把糖搅匀。",
@@ -28204,7 +29264,17 @@
   },
   "mesto": {
     "text": "Il canto è mesto e lento.",
-    "zh": "歌声悲伤缓慢。"
+    "zh": "歌声悲伤缓慢。",
+    "other": [
+      {
+        "for": [
+          "形. 忧伤的（即 triste）"
+        ],
+        "text": "Non più mesta accanto al fuoco.",
+        "zh": "不再忧伤地守在火边。（《灰姑娘》）",
+        "form": "mesta"
+      }
+    ]
   },
   "metterci": {
     "text": "Quanto ci metti ad arrivare?",
@@ -28359,6 +29429,11 @@
     "text": "Il mio telefono è nuovo.",
     "zh": "我的手机是新的。"
   },
+  "mirare": {
+    "text": "Ah! non credea mirarti.",
+    "zh": "啊！我没想到会看见你。（《梦游女》）",
+    "form": "mirarti"
+  },
   "mise": {
     "text": "Mise la lettera in tasca.",
     "zh": "他把信放进口袋。"
@@ -28383,6 +29458,14 @@
   "misurare la pressione": {
     "text": "L'infermiera viene a misurare la pressione.",
     "zh": "护士来量血压。"
+  },
+  "mite": {
+    "text": "Di mite circonfuso alba lunar.",
+    "zh": "沐浴在柔和的月光中。（《艺术家的生涯》）"
+  },
+  "mobile": {
+    "text": "La donna è mobile qual piuma al vento.",
+    "zh": "女人善变，像风中的羽毛。（《弄臣》）"
   },
   "modellare": {
     "text": "È facile modellare la creta.",
@@ -28412,6 +29495,11 @@
   "mollare": {
     "text": "Non mollare proprio adesso!",
     "zh": "别现在放弃！"
+  },
+  "molle": {
+    "text": "Ove olezzano tepide e molli.",
+    "zh": "在那和风温柔飘香的地方。（《纳布科》）",
+    "form": "molli"
   },
   "molto": {
     "text": "Sono molto stanco.",
@@ -28489,6 +29577,10 @@
       "di",
       "fame"
     ]
+  },
+  "morrò": {
+    "text": "Morrò, ma prima in grazia.",
+    "zh": "我愿死去，但先求您开恩。（《假面舞会》）"
   },
   "morso": {
     "text": "Il cane ha morso il postino.",
@@ -28579,6 +29671,10 @@
     "text": "I gemelli nacquero a Roma.",
     "zh": "双胞胎生于罗马。"
   },
+  "nacqui": {
+    "text": "Nacqui all'affanno e al pianto.",
+    "zh": "我生来便与忧愁和泪水为伴。（《灰姑娘》）"
+  },
   "nascere": {
     "text": "Sono nato nel 2001.",
     "zh": "我出生于 2001 年。",
@@ -28597,6 +29693,11 @@
     "text": "Dove hai nascosto il regalo?",
     "zh": "你把礼物藏哪儿了？"
   },
+  "nativo": {
+    "text": "O cieli azzurri, o dolci aure native.",
+    "zh": "蔚蓝的天空，故乡甜美的和风。（《阿依达》）",
+    "form": "native"
+  },
   "nato": {
     "text": "Sono nato nel duemila.",
     "zh": "我出生于两千年。"
@@ -28613,6 +29714,10 @@
   "nazionale": {
     "text": "È una festa nazionale.",
     "zh": "这是全国性节日。"
+  },
+  "ne'": {
+    "text": "L'anima solinga ne' tumulti.",
+    "zh": "在喧嚣中孤独的灵魂。（《茶花女》）"
   },
   "neanche": {
     "text": "Neanche io lo so.",
@@ -28635,6 +29740,10 @@
     "text": "La risposta è stata negativa.",
     "zh": "答复是否定的。",
     "form": "negativa"
+  },
+  "negletto": {
+    "text": "Ricovero darà negletto avello.",
+    "zh": "一座荒坟将给我安身之处。（《拉美莫尔的露琪亚》）"
   },
   "negoziare": {
     "text": "Siamo pronti a negoziare il prezzo.",
@@ -28929,6 +30038,11 @@
     "zh": "我讨厌早起。",
     "form": "odio"
   },
+  "odoroso": {
+    "text": "Rugiadose, odorose, violette graziose.",
+    "zh": "带着露珠，芬芳可爱的紫罗兰。（斯卡拉蒂）",
+    "form": "odorose"
+  },
   "offendere": {
     "text": "Non volevo offenderti.",
     "zh": "我不是有意冒犯你。",
@@ -28984,9 +30098,18 @@
     "text": "Ogni tanto andiamo al cinema.",
     "zh": "我们偶尔去看电影。"
   },
+  "ognor": {
+    "text": "Il tuo fedel sospira ognor.",
+    "zh": "忠于你的人时时叹息。（《我亲爱的》）"
+  },
   "ognuno": {
     "text": "Ognuno ha i suoi gusti.",
     "zh": "各人有各人的口味。"
+  },
+  "olezzare": {
+    "text": "E olezzava la terra.",
+    "zh": "大地散发着芳香。（《托斯卡》）",
+    "form": "olezzava"
   },
   "oltre": {
     "text": "Aspetto da oltre un'ora.",
@@ -29026,6 +30149,10 @@
   "oppure": {
     "text": "Andiamo oggi oppure domani?",
     "zh": "我们今天去还是明天去？"
+  },
+  "or": {
+    "text": "Or sai chi l'onore rapire a me volse.",
+    "zh": "现在你知道谁想夺去我的名誉。（《唐璜》）"
   },
   "ordinare": {
     "text": "Siete pronti per ordinare?",
@@ -29092,6 +30219,10 @@
   "ormai": {
     "text": "Ormai è troppo tardi.",
     "zh": "现在已经太晚了。"
+  },
+  "orrendo": {
+    "text": "Rigoletto scopre l'orrendo delitto.",
+    "zh": "弄臣发现了那桩可怕的罪行。"
   },
   "orribile": {
     "text": "Che tempo orribile!",
@@ -29168,6 +30299,10 @@
     "text": "Devo otturare due denti.",
     "zh": "我要补两颗牙。"
   },
+  "ove": {
+    "text": "Ove olezzano tepide e molli.",
+    "zh": "在那和风温柔飘香的地方。（《纳布科》）"
+  },
   "ovunque": {
     "text": "Ti seguirò ovunque.",
     "zh": "我会跟你到任何地方。"
@@ -29210,9 +30345,19 @@
     "text": "Pagherò con la carta.",
     "zh": "我用卡付。"
   },
+  "pallente": {
+    "text": "Le rose del volto già son pallenti.",
+    "zh": "脸上的玫瑰已经苍白。（《茶花女》）",
+    "form": "pallenti"
+  },
   "pallido": {
     "text": "Sei pallido, stai bene?",
     "zh": "你脸色苍白，没事吧？"
+  },
+  "palpitare": {
+    "text": "Festi primo palpitar.",
+    "zh": "你第一个让它怦然跳动。（《弄臣》）",
+    "form": "palpitar"
   },
   "paragonare": {
     "text": "Non paragonarmi a mio fratello.",
@@ -29241,6 +30386,10 @@
     "text": "Parli troppo in fretta.",
     "zh": "你说得太快了。",
     "form": "parli"
+  },
+  "parmi": {
+    "text": "Parmi veder le lagrime.",
+    "zh": "我仿佛看见那泪水。（《弄臣》）"
   },
   "parso": {
     "text": "Mi è parso strano.",
@@ -29438,6 +30587,11 @@
     "text": "Perfetto, grazie mille!",
     "zh": "太好了，多谢！"
   },
+  "perfido": {
+    "text": "Perfidi! All'anglo contro me v'unite!",
+    "zh": "叛徒！你们勾结英格兰人来对付我！（《麦克白》）",
+    "form": "perfidi"
+  },
   "perfino": {
     "text": "Perfino il nonno balla!",
     "zh": "连爷爷都在跳舞！"
@@ -29582,6 +30736,11 @@
     "text": "Il dono piacque alla regina.",
     "zh": "王后喜欢这件礼物。"
   },
+  "piagare": {
+    "text": "O cessate di piagarmi.",
+    "zh": "啊，别再刺伤我。（斯卡拉蒂）",
+    "form": "piagarmi"
+  },
   "piangere": {
     "text": "Non piangere!",
     "zh": "别哭！"
@@ -29683,6 +30842,11 @@
     "text": "La sezione centrale è più mosso.",
     "zh": "中段要更快一些。"
   },
+  "placido": {
+    "text": "Tacea la notte placida.",
+    "zh": "宁静的夜，万籁无声。（《游吟诗人》）",
+    "form": "placida"
+  },
   "poco": {
     "text": "Dormo poco.",
     "zh": "我睡得少。",
@@ -29719,6 +30883,11 @@
   "popolare": {
     "text": "È una canzone molto popolare.",
     "zh": "这是一首很流行的歌。"
+  },
+  "porgere": {
+    "text": "Porgi, amor, qualche ristoro.",
+    "zh": "爱神啊，请给我一点慰藉。（《费加罗的婚礼》）",
+    "form": "porgi"
   },
   "portare": {
     "text": "Porta anche tuo fratello!",
@@ -30272,6 +31441,10 @@
     "zh": "一直往前走到红绿灯。",
     "form": "prosegua"
   },
+  "prospero": {
+    "text": "Placida è l'onda, prospero è il vento.",
+    "zh": "波浪平静，风儿顺畅。（《桑塔·露琪亚》）"
+  },
   "prossima apertura": {
     "text": "Nuovo negozio, prossima apertura.",
     "zh": "新店即将开业。"
@@ -30399,6 +31572,10 @@
         "zh": "正方形规格适合网页。"
       }
     ]
+  },
+  "qual": {
+    "text": "È qual dono di che il fato ne infiora la vita.",
+    "zh": "像命运用来点缀我们生活的礼物。（《弄臣》）"
   },
   "qualche": {
     "text": "Ho qualche domanda.",
@@ -30567,6 +31744,10 @@
     "zh": "他们抢了街角那家银行。",
     "form": "rapinato"
   },
+  "rapire": {
+    "text": "Or sai chi l'onore rapire a me volse.",
+    "zh": "现在你知道谁想夺去我的名誉。（《唐璜》）"
+  },
   "rappresentare": {
     "text": "Il quadro rappresenta una battaglia.",
     "zh": "这幅画表现了一场战役。",
@@ -30588,6 +31769,11 @@
   "rateizzare": {
     "text": "Posso rateizzare il debito?",
     "zh": "欠款可以分期付吗？"
+  },
+  "ravvisare": {
+    "text": "Vi ravviso, o luoghi ameni.",
+    "zh": "我认出你们了，美丽的地方。（《梦游女》）",
+    "form": "ravviso"
   },
   "razzista": {
     "text": "È stato un commento razzista.",
@@ -30628,6 +31814,11 @@
     "text": "Hanno aperto recentemente un nuovo bar.",
     "zh": "不久前新开了一家咖啡馆。"
   },
+  "recondito": {
+    "text": "Recondita armonia di bellezze diverse!",
+    "zh": "不同的美之间深藏的和谐！（《托斯卡》）",
+    "form": "recondita"
+  },
   "recuperare": {
     "text": "Devo recuperare due lezioni.",
     "zh": "我得补两节课。"
@@ -30645,6 +31836,11 @@
   "registrare la nascita": {
     "text": "Devo registrare la nascita di mio figlio.",
     "zh": "我要给儿子做出生登记。"
+  },
+  "regnare": {
+    "text": "Regnava nel silenzio.",
+    "zh": "笼罩在寂静之中。（《拉美莫尔的露琪亚》）",
+    "form": "regnava"
   },
   "regolare": {
     "text": "Regola il sedile prima di partire.",
@@ -30672,7 +31868,17 @@
   "rendere": {
     "text": "Il sole mi rende felice.",
     "zh": "阳光让我快乐。",
-    "form": "rende"
+    "form": "rende",
+    "other": [
+      {
+        "for": [
+          "动. 归还；使变得"
+        ],
+        "text": "O mi rendi il mio tesoro.",
+        "zh": "要么把我的爱人还给我。（《费加罗的婚礼》）",
+        "form": "rendi"
+      }
+    ]
   },
   "rendersi conto": {
     "text": "Non mi sono reso conto dell'ora.",
@@ -30842,6 +32048,11 @@
     "text": "L'hanno ricoverata ieri notte.",
     "zh": "她昨晚住院了。",
     "form": "ricoverata"
+  },
+  "ridente": {
+    "text": "Addio, del passato bei sogni ridenti.",
+    "zh": "别了，往日含笑的美梦。（《茶花女》）",
+    "form": "ridenti"
   },
   "ridere": {
     "text": "Questo film fa ridere.",
@@ -31014,6 +32225,11 @@
     "zh": "我的车被拖走了。",
     "form": "rimosso"
   },
+  "rinascere": {
+    "text": "Come per me sereno oggi rinacque il dì.",
+    "zh": "今天为我重新升起多么晴朗的一天。（《梦游女》）",
+    "form": "rinacque"
+  },
   "rinascimentale": {
     "text": "Il palazzo è rinascimentale.",
     "zh": "这座宫殿是文艺复兴风格。"
@@ -31185,6 +32401,11 @@
     "zh": "名单上没有您的名字。",
     "form": "risulta"
   },
+  "risuonare": {
+    "text": "Qui nel cor mi risuonò.",
+    "zh": "在我心中回响。（《塞维利亚理发师》）",
+    "form": "risuonò"
+  },
   "ritagliare": {
     "text": "Devi ritagliare la figura.",
     "zh": "你得把图形剪下来。"
@@ -31258,6 +32479,11 @@
     "text": "Ho comprato una gonna rosa.",
     "zh": "我买了一条粉色的裙子。"
   },
+  "roseo": {
+    "text": "D'amor sull'ali rosee.",
+    "zh": "乘着爱情玫瑰色的翅膀。（《游吟诗人》）",
+    "form": "rosee"
+  },
   "rosolare": {
     "text": "Rosola la carne su tutti i lati.",
     "zh": "把肉各面煎至金黄。",
@@ -31311,6 +32537,11 @@
     "zh": "我的自行车被偷了。",
     "form": "rubato"
   },
+  "rugiadoso": {
+    "text": "Rugiadose, odorose, violette graziose.",
+    "zh": "带着露珠，芬芳可爱的紫罗兰。（斯卡拉蒂）",
+    "form": "rugiadose"
+  },
   "rumoroso": {
     "text": "La strada è rumorosa anche di notte.",
     "zh": "这条街晚上也很吵。",
@@ -31336,6 +32567,11 @@
   "sabato": {
     "text": "Il sabato dormo fino a tardi.",
     "zh": "星期六我睡到很晚。"
+  },
+  "sacro": {
+    "text": "Queste sacre antiche piante.",
+    "zh": "这些神圣的古树。（《诺尔玛》）",
+    "form": "sacre"
   },
   "saggio": {
     "text": "Mio nonno era un uomo saggio.",
@@ -31723,7 +32959,17 @@
   },
   "scolpire": {
     "text": "Imparo a scolpire il legno.",
-    "zh": "我在学雕木头。"
+    "zh": "我在学雕木头。",
+    "other": [
+      {
+        "for": [
+          "动. 刻，铭刻"
+        ],
+        "text": "In core scolpiti ho quegli accenti.",
+        "zh": "那些话已刻在我心里。（《茶花女》）",
+        "form": "scolpiti"
+      }
+    ]
   },
   "scomodo": {
     "text": "La sedia è scomoda.",
@@ -32093,6 +33339,11 @@
     "zh": "他们查扣了假货。",
     "form": "sequestrato"
   },
+  "serbare": {
+    "text": "Chi non può serbar vita con onore.",
+    "zh": "不能保住荣誉而活的人。（《蝴蝶夫人》）",
+    "form": "serbar"
+  },
   "sereno": {
     "text": "Domani il cielo sarà sereno.",
     "zh": "明天天空晴朗。"
@@ -32159,6 +33410,11 @@
   "severo": {
     "text": "Mio padre era molto severo.",
     "zh": "我爸爸以前很严厉。"
+  },
+  "sfavillare": {
+    "text": "Già il sole dal Gange più chiaro sfavilla.",
+    "zh": "太阳已从恒河上更明亮地闪耀。（斯卡拉蒂）",
+    "form": "sfavilla"
   },
   "sfidare": {
     "text": "Ti sfido a scacchi.",
@@ -32274,7 +33530,16 @@
   },
   "siccome": {
     "text": "Siccome piove, prendo l'autobus.",
-    "zh": "因为下雨，我坐公共汽车。"
+    "zh": "因为下雨，我坐公共汽车。",
+    "other": [
+      {
+        "for": [
+          "连. 如同（诗歌里即 come）；因为"
+        ],
+        "text": "Pura siccome un angelo.",
+        "zh": "像天使一般纯洁。（《茶花女》）"
+      }
+    ]
   },
   "sicuramente": {
     "text": "Sicuramente è già arrivato.",
@@ -32321,6 +33586,13 @@
         ],
         "text": "Il pedale resta simile.",
         "zh": "踏板照前面的样子踩。"
+      },
+      {
+        "for": [
+          "形. 相似的，这样的"
+        ],
+        "text": "Donna non vidi mai simile a questa.",
+        "zh": "我从未见过这样的女子。（《曼侬·莱斯科》）"
       }
     ]
   },
@@ -32422,6 +33694,10 @@
     "text": "Non lo so.",
     "zh": "我不知道。"
   },
+  "soave": {
+    "text": "Qui la voce sua soave.",
+    "zh": "就在这里，他那温柔的声音。（《清教徒》）"
+  },
   "sobrio": {
     "text": "Lo stile è sobrio.",
     "zh": "风格素净。"
@@ -32480,6 +33756,10 @@
     "zh": "我梦见了奶奶。",
     "form": "sognato"
   },
+  "sol": {
+    "text": "Se tu m'ami, se sospiri sol per me.",
+    "zh": "如果你爱我，只为我叹息。（《如果你爱我》）"
+  },
   "sola andata": {
     "text": "Un biglietto di sola andata per Pisa.",
     "zh": "一张去比萨的单程票。"
@@ -32491,6 +33771,21 @@
   "solenne": {
     "text": "Il coro ha un tono solenne.",
     "zh": "合唱语气庄严。"
+  },
+  "soletto": {
+    "text": "Quando me'n vo soletta per la via.",
+    "zh": "当我独自走在街上。（《艺术家的生涯》）",
+    "form": "soletta"
+  },
+  "solingo": {
+    "text": "L'anima solinga ne' tumulti.",
+    "zh": "在喧嚣中孤独的灵魂。（《茶花女》）",
+    "form": "solinga"
+  },
+  "solito": {
+    "text": "È la solita storia del pastore.",
+    "zh": "这是牧人那个老故事。（《阿莱城姑娘》）",
+    "form": "solita"
   },
   "sollecitare": {
     "text": "Ho sollecitato la risposta per email.",
@@ -32587,6 +33882,11 @@
     "zh": "他们怀疑那个服务员。",
     "form": "sospettano"
   },
+  "sospirare": {
+    "text": "Il tuo fedel sospira ognor.",
+    "zh": "忠于你的人时时叹息。（《我亲爱的》）",
+    "form": "sospira"
+  },
   "sostare": {
     "text": "Qui non si può sostare.",
     "zh": "这里不能停放。"
@@ -32660,6 +33960,11 @@
     "text": "Dopo cena sparecchio io.",
     "zh": "晚饭后我来收拾桌子。",
     "form": "sparecchio"
+  },
+  "spargere": {
+    "text": "Spargi in terra quella pace.",
+    "zh": "请把那份安宁洒向人间。（《诺尔玛》）",
+    "form": "spargi"
   },
   "sparire": {
     "text": "Le mie chiavi sono sparite.",
@@ -32826,6 +34131,11 @@
     "text": "Qualcuno mi ha spinto.",
     "zh": "有人推了我。"
   },
+  "spirare": {
+    "text": "Intorno all'idol mio spirate pur.",
+    "zh": "请在我心上人身边轻轻吹拂。（切斯蒂）",
+    "form": "spirate"
+  },
   "spiritoso": {
     "text": "Mio zio è simpatico e spiritoso.",
     "zh": "我叔叔又亲切又风趣。"
@@ -32880,6 +34190,15 @@
   "sprecare": {
     "text": "Non sprecare l'acqua.",
     "zh": "别浪费水。"
+  },
+  "spumeggiante": {
+    "text": "Viva il vino spumeggiante.",
+    "zh": "泡沫翻涌的美酒万岁。（《乡村骑士》）"
+  },
+  "spuntare": {
+    "text": "Negli occhi suoi spuntò.",
+    "zh": "从她眼中涌出。（《爱的甘醇》）",
+    "form": "spuntò"
   },
   "sputare il rospo": {
     "text": "Dai, devi sputare il rospo!",
@@ -33146,6 +34465,11 @@
       }
     ]
   },
+  "stridere": {
+    "text": "Stride la vampa!",
+    "zh": "烈焰呼啸！（《游吟诗人》）",
+    "form": "stride"
+  },
   "stringendo": {
     "text": "La tensione cresce stringendo.",
     "zh": "加紧的节奏让张力上升。"
@@ -33345,6 +34669,11 @@
     "zh": "上坡时发动机会过热。",
     "form": "si surriscalda"
   },
+  "svanire": {
+    "text": "Svanì per sempre il sogno mio d'amore.",
+    "zh": "我爱的梦永远消逝了。（《托斯卡》）",
+    "form": "svanì"
+  },
   "svegliarsi": {
     "text": "Mi sveglio alle sette.",
     "zh": "我七点醒。",
@@ -33384,7 +34713,21 @@
   },
   "sì": {
     "text": "Sì, sono cinese.",
-    "zh": "对，我是中国人。"
+    "zh": "对，我是中国人。",
+    "other": [
+      {
+        "for": [
+          "副. 如此（诗歌里即 così）；是的"
+        ],
+        "text": "O mia patria sì bella e perduta!",
+        "zh": "啊，我那么美丽却已失去的祖国！（《纳布科》）"
+      }
+    ]
+  },
+  "tacere": {
+    "text": "Tacea la notte placida.",
+    "zh": "宁静的夜，万籁无声。（《游吟诗人》）",
+    "form": "tacea"
   },
   "tacet": {
     "text": "Nel secondo movimento la tromba è tacet.",
@@ -33420,6 +34763,14 @@
     "text": "Ero talmente stanco che ho dormito subito.",
     "zh": "我累得倒头就睡。"
   },
+  "talor": {
+    "text": "Talor dal mio forziere.",
+    "zh": "有时从我的宝匣里……（《艺术家的生涯》）"
+  },
+  "talora": {
+    "text": "A te, o cara, amor talora.",
+    "zh": "亲爱的，爱情有时引我来见你。（《清教徒》）"
+  },
   "tamponare": {
     "text": "Mi hanno tamponato al semaforo.",
     "zh": "我在红灯前被追尾了。",
@@ -33428,6 +34779,11 @@
   "tanto": {
     "text": "Ti voglio tanto bene.",
     "zh": "我非常爱你。"
+  },
+  "tardare": {
+    "text": "Deh vieni, non tardar.",
+    "zh": "啊，来吧，别迟延。（《费加罗的婚礼》）",
+    "form": "tardar"
   },
   "tardi": {
     "text": "È tardi, andiamo a letto.",
@@ -33687,6 +35043,10 @@
     "zh": "孩子咳了一整夜。",
     "form": "tossito"
   },
+  "tosto": {
+    "text": "Il servo parte e torna tosto.",
+    "zh": "仆人出去，很快回来。"
+  },
   "totale": {
     "text": "Il costo totale è di cento euro.",
     "zh": "总费用是一百欧元。"
@@ -33706,7 +35066,17 @@
   "tradire": {
     "text": "Non tradirei mai un amico.",
     "zh": "我绝不会背叛朋友。",
-    "form": "tradirei"
+    "form": "tradirei",
+    "other": [
+      {
+        "for": [
+          "动. 背叛，辜负"
+        ],
+        "text": "Mi tradì quell'alma ingrata.",
+        "zh": "那忘恩负义的人背叛了我。（《唐璜》）",
+        "form": "tradì"
+      }
+    ]
   },
   "tradotto": {
     "text": "Ho tradotto la lettera.",
@@ -33745,7 +35115,17 @@
   "tramontare": {
     "text": "D'estate il sole tramonta tardi.",
     "zh": "夏天太阳落得晚。",
-    "form": "tramonta"
+    "form": "tramonta",
+    "other": [
+      {
+        "for": [
+          "动. （日、星）落下"
+        ],
+        "text": "Tramontate, stelle!",
+        "zh": "落下吧，群星！（《图兰朵》）",
+        "form": "tramontate"
+      }
+    ]
   },
   "tranne": {
     "text": "Il museo è aperto tutti i giorni tranne il lunedì.",
@@ -33849,6 +35229,16 @@
   "tredici": {
     "text": "Mia figlia ha tredici anni.",
     "zh": "我女儿十三岁。"
+  },
+  "tremare": {
+    "text": "Mi trema un poco il cor.",
+    "zh": "我的心有点颤抖。（《唐璜》）",
+    "form": "trema"
+  },
+  "tremendo": {
+    "text": "Sì, vendetta, tremenda vendetta.",
+    "zh": "是的，复仇，可怕的复仇。（《弄臣》）",
+    "form": "tremenda"
   },
   "trenta": {
     "text": "Aspetto da trenta minuti.",
@@ -33967,6 +35357,11 @@
     "text": "Il gatto ha ucciso un topo.",
     "zh": "猫咬死了一只老鼠。"
   },
+  "udire": {
+    "text": "Udite, udite, o rustici.",
+    "zh": "听啊，听啊，乡亲们。（《爱的甘醇》）",
+    "form": "udite"
+  },
   "uffa": {
     "text": "Uffa, piove ancora!",
     "zh": "真烦，又下雨！"
@@ -33999,6 +35394,10 @@
   "umido": {
     "text": "D'inverno qui è molto umido.",
     "zh": "冬天这里很潮湿。"
+  },
+  "umile": {
+    "text": "Io son l'umile ancella.",
+    "zh": "我是卑微的侍女。（《阿德里亚娜·莱科芙露尔》）"
   },
   "un botto": {
     "text": "È costato un botto.",
@@ -34119,6 +35518,11 @@
   "vado": {
     "text": "Vado al lavoro in bici.",
     "zh": "我骑车上班。"
+  },
+  "vago": {
+    "text": "Vaga luna, che inargenti.",
+    "zh": "美丽的月亮，你洒下银辉。（贝利尼）",
+    "form": "vaga"
   },
   "vai": {
     "text": "Dove vai?",
@@ -34379,7 +35783,17 @@
   "vietare": {
     "text": "La legge vieta di fumare qui.",
     "zh": "法律禁止在这里吸烟。",
-    "form": "vieta"
+    "form": "vieta",
+    "other": [
+      {
+        "for": [
+          "动. 禁止，不许"
+        ],
+        "text": "Amor ti vieta di non amar.",
+        "zh": "爱情不许你不去爱。（《费多拉》）",
+        "form": "vieta"
+      }
+    ]
   },
   "vietato": {
     "text": "È vietato fumare.",
@@ -34392,6 +35806,11 @@
   "vigliacco": {
     "text": "Non essere vigliacco, digli la verità.",
     "zh": "别当胆小鬼，告诉他真相。"
+  },
+  "vile": {
+    "text": "Cortigiani, vil razza dannata.",
+    "zh": "朝臣们，你们这帮该死的卑鄙之徒。（《弄臣》）",
+    "form": "vil"
   },
   "vincere": {
     "text": "Abbiamo vinto!",
@@ -34422,6 +35841,10 @@
   "vissero": {
     "text": "E vissero felici e contenti.",
     "zh": "从此他们过着幸福的生活。"
+  },
+  "vissi": {
+    "text": "Vissi d'arte, vissi d'amore.",
+    "zh": "我为艺术而活，为爱而活。（《托斯卡》）"
   },
   "vissuto": {
     "text": "Ho vissuto a Roma due anni.",
@@ -34466,6 +35889,10 @@
   "vivrò": {
     "text": "Vivrò in Italia per un anno.",
     "zh": "我将在意大利生活一年。"
+  },
+  "vo": {
+    "text": "Che più cercando io vo?",
+    "zh": "我还寻求什么呢？（《爱的甘醇》）"
   },
   "voglia": {
     "text": "Penso che voglia restare.",
@@ -34512,6 +35939,11 @@
   "volete": {
     "text": "Volete qualcosa da bere?",
     "zh": "你们想喝点什么吗？"
+  },
+  "volgere": {
+    "text": "A noi volgi il bel sembiante.",
+    "zh": "请把你美丽的面容转向我们。（《诺尔玛》）",
+    "form": "volgi"
   },
   "volle": {
     "text": "Il papa volle una nuova chiesa.",
