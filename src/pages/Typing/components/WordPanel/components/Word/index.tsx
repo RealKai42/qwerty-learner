@@ -1,5 +1,5 @@
 import { chooseRandomLetters, isLetterHidden } from '../../../../hiddenLetters'
-import { LISTENING_PAUSE, MISTAKES_TO_ANSWER, MISTAKES_TO_MEANING, useLateSound, useListeningRepeat } from '../../../../listening'
+import { ANSWER_PAUSE, MISTAKES_TO_ANSWER, MISTAKES_TO_MEANING, useLateSound, useListeningRepeat } from '../../../../listening'
 import type { WordUpdateAction } from '../InputHandler'
 import InputHandler from '../InputHandler'
 import LetterKeyboard from '../LetterKeyboard'
@@ -56,6 +56,7 @@ import { formatHotkey, isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { readImePunctuation } from '@/utils/inputMethod'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
 import { NO_OPEN_KEYS, drawTyped, hasLetterKeys, readLetterKey } from '@/utils/letterKeys'
+import { hasOwnWriting } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
@@ -144,22 +145,25 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
           isLetterHidden(wordDictationConfig.type, wordState.displayWord[index], wordState.randomLetterVisible[index]),
         )
       : []
-  // A word that was only heard is seen with its meaning before the next one is read.
-  const listeningPauseConfig = isListening
-    ? {
-        isOpen: true,
-        duration: Math.max(ownPauseConfig.isOpen ? ownPauseConfig.duration : 0, LISTENING_PAUSE),
-        isOpenPronunciation: ownPauseConfig.isOpen && ownPauseConfig.isOpenPronunciation,
-      }
-    : ownPauseConfig
+  // The kana tell how to type a Japanese word, so they stay hidden in dictation like the letters.
+  const hasNotation = hasOwnWriting(currentLanguage) && Boolean(word.notation)
+  // A word that was only heard is seen with its meaning before the next one is read, and so is a Japanese one that was hidden.
+  const answerPauseConfig =
+    isListening || (wordDictationConfig.isOpen && hasNotation)
+      ? {
+          isOpen: true,
+          duration: Math.max(ownPauseConfig.isOpen ? ownPauseConfig.duration : 0, ANSWER_PAUSE),
+          isOpenPronunciation: ownPauseConfig.isOpen && ownPauseConfig.isOpenPronunciation,
+        }
+      : ownPauseConfig
   const completionPauseConfig =
     notedLetters.length > 0
       ? {
           isOpen: true,
-          duration: Math.max(listeningPauseConfig.isOpen ? listeningPauseConfig.duration : 0, ACCENT_NOTE_TIME),
-          isOpenPronunciation: listeningPauseConfig.isOpen && listeningPauseConfig.isOpenPronunciation,
+          duration: Math.max(answerPauseConfig.isOpen ? answerPauseConfig.duration : 0, ACCENT_NOTE_TIME),
+          isOpenPronunciation: answerPauseConfig.isOpen && answerPauseConfig.isOpenPronunciation,
         }
-      : listeningPauseConfig
+      : answerPauseConfig
   const isShowAnswerOnHover = useAtomValue(isShowAnswerOnHoverAtom)
   const hotkeyConfig = useAtomValue(hotkeyConfigAtom)
   const createWordRecord = useCreateWordRecord()
@@ -1004,9 +1008,9 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
         lang={currentLanguageCategory !== 'code' ? currentLanguageCategory : 'en'}
         className="flex flex-col items-center justify-center pt-4 pb-1"
       >
-        {['romaji', 'hapin'].includes(currentLanguage) && word.notation && (
-          <div className={isListening && !isMeaningDue && !isHoveringWord ? 'invisible' : undefined}>
-            <Notation notation={word.notation} />
+        {hasNotation && (
+          <div className={wordDictationConfig.isOpen && !isAnswerShown ? 'invisible' : undefined}>
+            <Notation notation={word.notation ?? ''} />
           </div>
         )}
         <div

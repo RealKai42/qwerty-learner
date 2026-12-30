@@ -3,7 +3,7 @@ import { useSkippedChapters } from '../hooks/useKnownChapters'
 import { useMarkedWord } from '../hooks/useMarkedWord'
 import { useMovedOn } from '../hooks/useMovedOn'
 import { useLetterTip } from '../letterTip'
-import { LISTENING_PAUSE, MISTAKES_TO_MEANING, useLateSound, useListeningRepeat } from '../listening'
+import { ANSWER_PAUSE, MISTAKES_TO_MEANING, useLateSound, useListeningRepeat } from '../listening'
 import { isReviewJustStarted } from '../reviewStart'
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../store'
 import { AfterPaint } from './AfterPaint'
@@ -278,7 +278,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
             : TypingStateActionType.NEXT_WORD,
       })
 
-    if (!isListening) {
+    // A word that was only heard is seen before the next one is read, and so are the kana of one that was typed from memory.
+    if (!isListening && !(isDictation && getWrittenWord(attempt.word, language) !== attempt.word.name)) {
       showNext()
       later.add(() => {
         save()
@@ -296,7 +297,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
       goOn()
       showNext()
     }
-    goOnTimerRef.current = window.setTimeout(settle, LISTENING_PAUSE)
+    goOnTimerRef.current = window.setTimeout(settle, ANSWER_PAUSE)
   }
 
   const showMistake = (result: Extract<TypeResult, { kind: 'wrong' | 'back' }>, key: string | null) => {
@@ -520,7 +521,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
                 language={language}
                 fontSize={notation.fontSize}
                 height={isNotationBeside ? 0 : NOTATION * wordScale}
-                isHidden={isListening && !isExplained}
+                isHidden={!typing.isShown && !typing.isDone && !isPeeking}
               />
             )}
             <PhoneWord

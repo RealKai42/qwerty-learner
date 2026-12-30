@@ -8,6 +8,7 @@ import { read, utils } from 'xlsx'
 const BOY = { name: 'otokonoko', trans: ['男孩'], notation: '男(おとこ)の子(こ)' }
 const FLOWER = { name: 'hana', trans: ['花'], notation: '花(はな)' }
 const NOSE = { name: 'hana', trans: ['鼻子'], notation: '鼻(はな)' }
+const DICTATION = { wordDictationConfig: { isOpen: true, type: 'hideAll', openBy: 'user' } }
 const TAPE = { name: 'teepu', trans: ['磁带'], notation: 'テープ' }
 
 async function openJapanese(page: Page, words: object[], storage: Record<string, unknown> = {}) {
@@ -69,6 +70,43 @@ test.describe('on a phone', () => {
     await expect(neighbour(page, '下一个词')).toHaveText('___')
   })
 
+  test('the kana stay hidden in dictation until the word is looked up or typed, and nothing moves', async ({ page }) => {
+    await openPhone(page, [BOY, TAPE], DICTATION)
+    const letters = page.getByTestId('phone-word')
+    await expect(page.getByText('男孩', { exact: true })).toBeVisible()
+    await expect(notation(page)).toBeHidden()
+    const getPlace = () => letters.evaluate((element) => element.getBoundingClientRect().top)
+    const top = await getPlace()
+
+    await letters.dispatchEvent('pointerdown')
+    await expect(notation(page)).toBeVisible()
+    await expect(letters).toHaveText('otokonoko')
+    await letters.dispatchEvent('pointerup')
+    await expect(notation(page)).toBeHidden()
+
+    await touchKeys(page, 'otokonoko')
+    await expect(notation(page)).toBeVisible()
+    await expect(notation(page)).toContainText('男')
+    expect(await getPlace()).toBeCloseTo(top, 0)
+    // It goes on by itself, and the next word is hidden again.
+    await expect(letters).toHaveText('_____')
+    await expect(notation(page)).toBeHidden()
+  })
+
+  test('a user who listens gets the meaning after a mistake, and the kana with the answer', async ({ page }) => {
+    await openPhone(page, [BOY, TAPE], { isListening: true })
+    await expect(page.getByTestId('phone-word')).toBeVisible()
+    // The first touch only starts the sound.
+    await touchKeys(page, 'x')
+    for (const isShown of [false, false, true]) {
+      await touchKeys(page, 'x')
+      await expect(page.getByText('男孩', { exact: true })).toBeVisible()
+      // A key right after a mistake is not another one.
+      await page.waitForTimeout(900)
+      await expect(notation(page)).toBeVisible({ visible: isShown })
+    }
+  })
+
   test('an English word has no line over it', async ({ page }) => {
     await emulatePhone(page)
     await setBefore(page, { hasStartedOnPhone: true })
@@ -105,11 +143,11 @@ test.describe('on a phone', () => {
     expect(right).toBeLessThanOrEqual(568)
   })
 
-  test('on its side, the word is beside the line of a user who hides the number of letters', async ({ page }) => {
+  test('on its side, the place of the word is beside the line of a user who hides the number of letters', async ({ page }) => {
     await page.setViewportSize({ width: 844, height: 390 })
-    await openPhone(page, [TAPE], { wordDictationConfig: { isOpen: true, type: 'hideAll', openBy: 'user' }, isLetterCountShown: false })
+    await openPhone(page, [TAPE], { ...DICTATION, isLetterCountShown: false })
     const getBox = (part: Locator) => part.evaluate((element) => element.getBoundingClientRect().toJSON())
-    await expect(notation(page)).toBeVisible()
+    await expect(notation(page)).toBeHidden()
     const word = await getBox(notation(page))
     const line = await getBox(page.getByTestId('phone-word'))
     expect(line.left - word.right).toBeGreaterThanOrEqual(0)
@@ -158,6 +196,29 @@ test.describe('on a phone', () => {
       }
     })
   }
+})
+
+test('on a computer, the kana stay hidden in dictation until the word is looked up or typed', async ({ page }) => {
+  await openJapanese(page, [BOY, TAPE], DICTATION)
+  await expect(page.getByText('按任意键开始')).toBeVisible()
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
+  const boy = page.locator('ruby').filter({ hasText: '男' })
+  await expect(page.getByText('男孩', { exact: true })).toBeVisible()
+  await expect(boy).toBeHidden()
+
+  await page.keyboard.down('Tab')
+  await expect(boy).toBeVisible()
+  await page.keyboard.up('Tab')
+  await expect(boy).toBeHidden()
+
+  await page.keyboard.type('otokonoko', { delay: 20 })
+  await expect(boy).toBeVisible()
+  // Space goes on before the time is over.
+  await page.keyboard.press('Space')
+  const tape = page.locator('ruby').filter({ hasText: 'テープ' })
+  await expect(tape).toBeAttached()
+  await expect(tape).toBeHidden()
 })
 
 test('the results show a missed Japanese word as it is written', async ({ page }) => {

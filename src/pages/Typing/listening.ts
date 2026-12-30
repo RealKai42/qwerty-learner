@@ -5,8 +5,8 @@ import { useEffect } from 'react'
 export const MISTAKES_TO_MEANING = 1
 /** After so many, the ear alone will not get there. The word is shown, and typed once from sight. */
 export const MISTAKES_TO_ANSWER = 3
-/** How long a finished word stays with its meaning before the next one is read, in milliseconds. */
-export const LISTENING_PAUSE = 1000
+/** How long a word that was not on show stays with its meaning once it is finished, in milliseconds. */
+export const ANSWER_PAUSE = 1000
 
 /** A sound that takes longer does not come in time, in milliseconds. The word is asked for by its meaning then. */
 const MAX_SOUND_LOAD = 5000
