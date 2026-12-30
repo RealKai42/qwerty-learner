@@ -2628,6 +2628,10 @@
       "name": "Goethe A2",
       "description": "Words that the German A2 exam adds to A1, by topic, with Chinese translations"
     },
+    "german-gaozhong": {
+      "name": "German for High School",
+      "description": "Words that the German curriculum of Chinese high schools requires, with Chinese translations"
+    },
     "topik-1": {
       "name": "TOPIK Beginner (levels 1–2)",
       "description": "Words for the beginner level of the Korean proficiency test by topic, with Chinese translations"
@@ -2639,6 +2643,10 @@
     "NewGenerationCollegeGerman2": {
       "name": "New College German 2",
       "description": "New Generation College German 2, with Chinese translations"
+    },
+    "topik-2": {
+      "name": "TOPIK II Intermediate (levels 3–4)",
+      "description": "Words for the intermediate level of the Korean proficiency test, with Chinese translations"
     },
     "yonsei-korean-1": {
       "name": "Yonsei Korean 1",
