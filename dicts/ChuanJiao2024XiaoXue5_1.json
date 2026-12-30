@@ -1,0 +1,962 @@
+[
+  {
+    "name": "Friday",
+    "trans": [
+      "n. 星期五"
+    ],
+    "usphone": "ˈfraɪdeɪ",
+    "ukphone": "ˈfraɪdeɪ"
+  },
+  {
+    "name": "Tuesday",
+    "trans": [
+      "n. 星期二"
+    ],
+    "usphone": "ˈtuːzdeɪ",
+    "ukphone": "ˈtjuːzdeɪ"
+  },
+  {
+    "name": "Sunday",
+    "trans": [
+      "n. 星期日"
+    ],
+    "usphone": "ˈsʌndeɪ",
+    "ukphone": "ˈsʌndeɪ"
+  },
+  {
+    "name": "Monday",
+    "trans": [
+      "n. 星期一"
+    ],
+    "usphone": "ˈmʌndeɪ",
+    "ukphone": "ˈmʌndeɪ"
+  },
+  {
+    "name": "Wednesday",
+    "trans": [
+      "n. 星期三"
+    ],
+    "usphone": "ˈwenzdeɪ",
+    "ukphone": "ˈwenzdeɪ"
+  },
+  {
+    "name": "Thursday",
+    "trans": [
+      "n. 星期四"
+    ],
+    "usphone": "ˈθɜːrzdeɪ",
+    "ukphone": "ˈθɜːzdeɪ"
+  },
+  {
+    "name": "Saturday",
+    "trans": [
+      "n. 星期六"
+    ],
+    "usphone": "ˈsætərdeɪ",
+    "ukphone": "ˈsætədeɪ"
+  },
+  {
+    "name": "week",
+    "trans": [
+      "n. 星期；周"
+    ],
+    "usphone": "wiːk",
+    "ukphone": "wiːk"
+  },
+  {
+    "name": "day",
+    "trans": [
+      "n. 一天；白天"
+    ],
+    "usphone": "deɪ",
+    "ukphone": "deɪ"
+  },
+  {
+    "name": "why",
+    "trans": [
+      "adv. 为什么"
+    ],
+    "usphone": "waɪ",
+    "ukphone": "waɪ"
+  },
+  {
+    "name": "maybe",
+    "trans": [
+      "adv. 也许；大概"
+    ],
+    "usphone": "ˈmeɪbi",
+    "ukphone": "ˈmeɪbi"
+  },
+  {
+    "name": "very much",
+    "trans": [
+      "非常；很"
+    ],
+    "usphone": "ˌveri ˈmʌtʃ",
+    "ukphone": "ˌveri ˈmʌtʃ"
+  },
+  {
+    "name": "very well",
+    "trans": [
+      "很好"
+    ],
+    "usphone": "ˌveri ˈwel",
+    "ukphone": "ˌveri ˈwel"
+  },
+  {
+    "name": "student",
+    "trans": [
+      "n. 学生"
+    ],
+    "usphone": "ˈstuːdnt",
+    "ukphone": "ˈstjuːdnt"
+  },
+  {
+    "name": "shop",
+    "trans": [
+      "n. 商店",
+      "v. 购物"
+    ],
+    "usphone": "ʃɑːp",
+    "ukphone": "ʃɒp"
+  },
+  {
+    "name": "enjoy",
+    "trans": [
+      "v. 享受；喜欢"
+    ],
+    "usphone": "ɪnˈdʒɔɪ",
+    "ukphone": "ɪnˈdʒɔɪ"
+  },
+  {
+    "name": "cook",
+    "trans": [
+      "v. 做饭；烹饪",
+      "n. 厨师"
+    ],
+    "usphone": "kʊk",
+    "ukphone": "kʊk"
+  },
+  {
+    "name": "travel",
+    "trans": [
+      "v. 旅行；行进"
+    ],
+    "usphone": "ˈtrævl",
+    "ukphone": "ˈtrævl"
+  },
+  {
+    "name": "review",
+    "trans": [
+      "v. 回顾，复习",
+      "n. 评论；复习"
+    ],
+    "usphone": "rɪˈvjuː",
+    "ukphone": "rɪˈvjuː"
+  },
+  {
+    "name": "understand",
+    "trans": [
+      "v. 理解；领会"
+    ],
+    "usphone": "ˌʌndərˈstænd",
+    "ukphone": "ˌʌndəˈstænd"
+  },
+  {
+    "name": "improve",
+    "trans": [
+      "v. 改进；改善"
+    ],
+    "usphone": "ɪmˈpruːv",
+    "ukphone": "ɪmˈpruːv"
+  },
+  {
+    "name": "repeat",
+    "trans": [
+      "v. 重复；重做；跟读"
+    ],
+    "usphone": "rɪˈpiːt",
+    "ukphone": "rɪˈpiːt"
+  },
+  {
+    "name": "practise",
+    "trans": [
+      "v. 训练；练习"
+    ],
+    "usphone": "ˈpræktɪs",
+    "ukphone": "ˈpræktɪs"
+  },
+  {
+    "name": "discuss",
+    "trans": [
+      "v. 讨论"
+    ],
+    "usphone": "dɪˈskʌs",
+    "ukphone": "dɪˈskʌs"
+  },
+  {
+    "name": "remember",
+    "trans": [
+      "v. 记住；记得；纪念"
+    ],
+    "usphone": "rɪˈmembər",
+    "ukphone": "rɪˈmembə(r)"
+  },
+  {
+    "name": "word",
+    "trans": [
+      "n. 单词；词；字"
+    ],
+    "usphone": "wɜːrd",
+    "ukphone": "wɜːd"
+  },
+  {
+    "name": "better",
+    "trans": [
+      "adj. 更好的；（健康状况）好转的"
+    ],
+    "usphone": "ˈbetər",
+    "ukphone": "ˈbetə(r)"
+  },
+  {
+    "name": "meaning",
+    "trans": [
+      "n. 意义，意思"
+    ],
+    "usphone": "ˈmiːnɪŋ",
+    "ukphone": "ˈmiːnɪŋ"
+  },
+  {
+    "name": "often",
+    "trans": [
+      "adv. 经常；常常"
+    ],
+    "usphone": "ˈɔːfn",
+    "ukphone": "ˈɒfn"
+  },
+  {
+    "name": "correctly",
+    "trans": [
+      "adv. 正确地，得体地"
+    ],
+    "usphone": "kəˈrektli",
+    "ukphone": "kəˈrektli"
+  },
+  {
+    "name": "seem",
+    "trans": [
+      "v. 似乎；好像"
+    ],
+    "usphone": "siːm",
+    "ukphone": "siːm"
+  },
+  {
+    "name": "think",
+    "trans": [
+      "v. 想；认为"
+    ],
+    "usphone": "θɪŋk",
+    "ukphone": "θɪŋk"
+  },
+  {
+    "name": "take notes",
+    "trans": [
+      "记笔记"
+    ],
+    "usphone": "ˌteɪk ˈnoʊts",
+    "ukphone": "ˌteɪk ˈnəʊts"
+  },
+  {
+    "name": "use a dictionary",
+    "trans": [
+      "使用词典"
+    ],
+    "usphone": "ˌjuːz ə ˈdɪkʃəneri",
+    "ukphone": "ˌjuːz ə ˈdɪkʃənəri"
+  },
+  {
+    "name": "learn from mistakes",
+    "trans": [
+      "从错误中学习"
+    ],
+    "usphone": "ˌlɜːrn frəm mɪˈsteɪks",
+    "ukphone": "ˌlɜːn frəm mɪˈsteɪks"
+  },
+  {
+    "name": "after class",
+    "trans": [
+      "下课后"
+    ],
+    "usphone": "ˌæftər ˈklæs",
+    "ukphone": "ˌɑːftə(r) ˈklɑːs"
+  },
+  {
+    "name": "subject",
+    "trans": [
+      "n. 学科；科目"
+    ],
+    "usphone": "ˈsʌbdʒekt",
+    "ukphone": "ˈsʌbdʒekt"
+  },
+  {
+    "name": "heart",
+    "trans": [
+      "n. 心脏；内心；中心"
+    ],
+    "usphone": "hɑːrt",
+    "ukphone": "hɑːt"
+  },
+  {
+    "name": "doll",
+    "trans": [
+      "n. 玩偶；玩具娃娃"
+    ],
+    "usphone": "dɑːl",
+    "ukphone": "dɒl"
+  },
+  {
+    "name": "everything",
+    "trans": [
+      "pron. 每件事；一切"
+    ],
+    "usphone": "ˈevriθɪŋ",
+    "ukphone": "ˈevriθɪŋ"
+  },
+  {
+    "name": "deaf",
+    "trans": [
+      "adj. 聋的，失聪的"
+    ],
+    "usphone": "def",
+    "ukphone": "def"
+  },
+  {
+    "name": "blind",
+    "trans": [
+      "adj. 瞎的；失明的"
+    ],
+    "usphone": "blaɪnd",
+    "ukphone": "blaɪnd"
+  },
+  {
+    "name": "finish",
+    "trans": [
+      "v. 完成，结束"
+    ],
+    "usphone": "ˈfɪnɪʃ",
+    "ukphone": "ˈfɪnɪʃ"
+  },
+  {
+    "name": "buy",
+    "trans": [
+      "v. 购买"
+    ],
+    "usphone": "baɪ",
+    "ukphone": "baɪ"
+  },
+  {
+    "name": "tomato",
+    "trans": [
+      "n. 西红柿；番茄"
+    ],
+    "usphone": "təˈmeɪtoʊ",
+    "ukphone": "təˈmɑːtəʊ"
+  },
+  {
+    "name": "potato",
+    "trans": [
+      "n. 土豆；马铃薯"
+    ],
+    "usphone": "pəˈteɪtoʊ",
+    "ukphone": "pəˈteɪtəʊ"
+  },
+  {
+    "name": "cup",
+    "trans": [
+      "n. 杯子；奖杯"
+    ],
+    "usphone": "kʌp",
+    "ukphone": "kʌp"
+  },
+  {
+    "name": "plate",
+    "trans": [
+      "n. 盘子"
+    ],
+    "usphone": "pleɪt",
+    "ukphone": "pleɪt"
+  },
+  {
+    "name": "plan",
+    "trans": [
+      "n. & v. 计划"
+    ],
+    "usphone": "plæn",
+    "ukphone": "plæn"
+  },
+  {
+    "name": "drink",
+    "trans": [
+      "v. 喝",
+      "n. 饮料"
+    ],
+    "usphone": "drɪŋk",
+    "ukphone": "drɪŋk"
+  },
+  {
+    "name": "need",
+    "trans": [
+      "n. & v. 需要"
+    ],
+    "usphone": "niːd",
+    "ukphone": "niːd"
+  },
+  {
+    "name": "sandwich",
+    "trans": [
+      "n. 三明治"
+    ],
+    "usphone": "ˈsænwɪtʃ",
+    "ukphone": "ˈsænwɪtʃ"
+  },
+  {
+    "name": "answer",
+    "trans": [
+      "v. 回答",
+      "n. 答案"
+    ],
+    "usphone": "ˈænsər",
+    "ukphone": "ˈɑːnsə(r)"
+  },
+  {
+    "name": "go to the park",
+    "trans": [
+      "去公园"
+    ],
+    "usphone": "ˌɡoʊ tə ðə ˈpɑːrk",
+    "ukphone": "ˌɡəʊ tə ðə ˈpɑːk"
+  },
+  {
+    "name": "have a picnic",
+    "trans": [
+      "野餐"
+    ],
+    "usphone": "ˌhæv ə ˈpɪknɪk",
+    "ukphone": "ˌhæv ə ˈpɪknɪk"
+  },
+  {
+    "name": "go to the cinema",
+    "trans": [
+      "去电影院"
+    ],
+    "usphone": "ˌɡoʊ tə ðə ˈsɪnəmə",
+    "ukphone": "ˌɡəʊ tə ðə ˈsɪnəmə"
+  },
+  {
+    "name": "such as",
+    "trans": [
+      "例如"
+    ],
+    "usphone": "ˈsʌtʃ əz",
+    "ukphone": "ˈsʌtʃ əz"
+  },
+  {
+    "name": "so much",
+    "trans": [
+      "这么多；非常"
+    ],
+    "usphone": "ˌsoʊ ˈmʌtʃ",
+    "ukphone": "ˌsəʊ ˈmʌtʃ"
+  },
+  {
+    "name": "science",
+    "trans": [
+      "n. 科学"
+    ],
+    "usphone": "ˈsaɪəns",
+    "ukphone": "ˈsaɪəns"
+  },
+  {
+    "name": "science show",
+    "trans": [
+      "科学展览"
+    ],
+    "usphone": "ˌsaɪəns ˈʃoʊ",
+    "ukphone": "ˌsaɪəns ˈʃəʊ"
+  },
+  {
+    "name": "robot",
+    "trans": [
+      "n. 机器人"
+    ],
+    "usphone": "ˈroʊbɑːt",
+    "ukphone": "ˈrəʊbɒt"
+  },
+  {
+    "name": "tomorrow",
+    "trans": [
+      "adv. 明天",
+      "n. 明天"
+    ],
+    "usphone": "təˈmɑːroʊ",
+    "ukphone": "təˈmɒrəʊ"
+  },
+  {
+    "name": "show",
+    "trans": [
+      "v. 展示；给……看；表演；表示"
+    ],
+    "usphone": "ʃoʊ",
+    "ukphone": "ʃəʊ"
+  },
+  {
+    "name": "bring",
+    "trans": [
+      "v. 带来；拿来"
+    ],
+    "usphone": "brɪŋ",
+    "ukphone": "brɪŋ"
+  },
+  {
+    "name": "gift",
+    "trans": [
+      "n. 礼物"
+    ],
+    "usphone": "ɡɪft",
+    "ukphone": "ɡɪft"
+  },
+  {
+    "name": "gate",
+    "trans": [
+      "n. 大门"
+    ],
+    "usphone": "ɡeɪt",
+    "ukphone": "ɡeɪt"
+  },
+  {
+    "name": "Double Ninth Festival",
+    "trans": [
+      "重阳节"
+    ],
+    "usphone": "ˌdʌbl naɪnθ ˈfestɪvl",
+    "ukphone": "ˌdʌbl naɪnθ ˈfestɪvl"
+  },
+  {
+    "name": "weekend",
+    "trans": [
+      "n. 周末"
+    ],
+    "usphone": "ˈwiːkend",
+    "ukphone": "ˌwiːkˈend"
+  },
+  {
+    "name": "lovely",
+    "trans": [
+      "adj. 可爱的；美好的"
+    ],
+    "usphone": "ˈlʌvli",
+    "ukphone": "ˈlʌvli"
+  },
+  {
+    "name": "catch",
+    "trans": [
+      "v. 接住；抓住；染上（疾病）"
+    ],
+    "usphone": "kætʃ",
+    "ukphone": "kætʃ"
+  },
+  {
+    "name": "come back",
+    "trans": [
+      "回来"
+    ],
+    "usphone": "ˌkʌm ˈbæk",
+    "ukphone": "ˌkʌm ˈbæk"
+  },
+  {
+    "name": "play with",
+    "trans": [
+      "和……玩；玩（玩具等）"
+    ],
+    "usphone": "ˈpleɪ wɪð",
+    "ukphone": "ˈpleɪ wɪð"
+  },
+  {
+    "name": "a few minutes later",
+    "trans": [
+      "几分钟后"
+    ],
+    "usphone": "ə ˌfjuː mɪnɪts ˈleɪtər",
+    "ukphone": "ə ˌfjuː mɪnɪts ˈleɪtə(r)"
+  },
+  {
+    "name": "be proud of",
+    "trans": [
+      "为……感到骄傲"
+    ],
+    "usphone": "ˌbiː ˈpraʊd əv",
+    "ukphone": "ˌbiː ˈpraʊd əv"
+  },
+  {
+    "name": "month",
+    "trans": [
+      "n. 月；月份"
+    ],
+    "usphone": "mʌnθ",
+    "ukphone": "mʌnθ"
+  },
+  {
+    "name": "June",
+    "trans": [
+      "n. 六月"
+    ],
+    "usphone": "dʒuːn",
+    "ukphone": "dʒuːn"
+  },
+  {
+    "name": "July",
+    "trans": [
+      "n. 七月"
+    ],
+    "usphone": "dʒʊˈlaɪ",
+    "ukphone": "dʒʊˈlaɪ"
+  },
+  {
+    "name": "August",
+    "trans": [
+      "n. 八月"
+    ],
+    "usphone": "ˈɔːɡəst",
+    "ukphone": "ˈɔːɡəst"
+  },
+  {
+    "name": "September",
+    "trans": [
+      "n. 九月"
+    ],
+    "usphone": "sepˈtembər",
+    "ukphone": "sepˈtembə(r)"
+  },
+  {
+    "name": "October",
+    "trans": [
+      "n. 十月"
+    ],
+    "usphone": "ɑːkˈtoʊbər",
+    "ukphone": "ɒkˈtəʊbə(r)"
+  },
+  {
+    "name": "November",
+    "trans": [
+      "n. 十一月"
+    ],
+    "usphone": "noʊˈvembər",
+    "ukphone": "nəʊˈvembə(r)"
+  },
+  {
+    "name": "March",
+    "trans": [
+      "n. 三月"
+    ],
+    "usphone": "mɑːrtʃ",
+    "ukphone": "mɑːtʃ"
+  },
+  {
+    "name": "April",
+    "trans": [
+      "n. 四月"
+    ],
+    "usphone": "ˈeɪprəl",
+    "ukphone": "ˈeɪprəl"
+  },
+  {
+    "name": "May",
+    "trans": [
+      "n. 五月"
+    ],
+    "usphone": "meɪ",
+    "ukphone": "meɪ"
+  },
+  {
+    "name": "December",
+    "trans": [
+      "n. 十二月"
+    ],
+    "usphone": "dɪˈsembər",
+    "ukphone": "dɪˈsembə(r)"
+  },
+  {
+    "name": "January",
+    "trans": [
+      "n. 一月"
+    ],
+    "usphone": "ˈdʒænjueri",
+    "ukphone": "ˈdʒænjuəri"
+  },
+  {
+    "name": "February",
+    "trans": [
+      "n. 二月"
+    ],
+    "usphone": "ˈfebjəˌweri",
+    "ukphone": "ˈfebruəri"
+  },
+  {
+    "name": "festival",
+    "trans": [
+      "n. 节日；（艺术等的）会演"
+    ],
+    "usphone": "ˈfestɪvl",
+    "ukphone": "ˈfestɪvl"
+  },
+  {
+    "name": "important",
+    "trans": [
+      "adj. 重要的"
+    ],
+    "usphone": "ɪmˈpɔːrtnt",
+    "ukphone": "ɪmˈpɔːtnt"
+  },
+  {
+    "name": "fifteenth",
+    "trans": [
+      "num. 第十五"
+    ],
+    "usphone": "ˌfɪfˈtiːnθ",
+    "ukphone": "ˌfɪfˈtiːnθ"
+  },
+  {
+    "name": "eighth",
+    "trans": [
+      "num. 第八"
+    ],
+    "usphone": "eɪtθ",
+    "ukphone": "eɪtθ"
+  },
+  {
+    "name": "family member",
+    "trans": [
+      "家庭成员"
+    ],
+    "usphone": "ˌfæməli ˈmembər",
+    "ukphone": "ˌfæməli ˈmembə(r)"
+  },
+  {
+    "name": "get together for",
+    "trans": [
+      "（为……）聚在一起"
+    ],
+    "usphone": "ˌɡet təˈɡeðər fər",
+    "ukphone": "ˌɡet təˈɡeðə fə"
+  },
+  {
+    "name": "delicious",
+    "trans": [
+      "adj. 美味的，可口的"
+    ],
+    "usphone": "dɪˈlɪʃəs",
+    "ukphone": "dɪˈlɪʃəs"
+  },
+  {
+    "name": "enjoy the full moon",
+    "trans": [
+      "赏圆月"
+    ],
+    "usphone": "ɪnˌdʒɔɪ ðə fʊl ˈmuːn",
+    "ukphone": "ɪnˌdʒɔɪ ðə fʊl ˈmuːn"
+  },
+  {
+    "name": "because of",
+    "trans": [
+      "因为；由于"
+    ],
+    "usphone": "bɪˈkɔːz əv",
+    "ukphone": "bɪˈkɒz əv"
+  },
+  {
+    "name": "on the Internet",
+    "trans": [
+      "在网上"
+    ],
+    "usphone": "ˌɑːn ðə ˈɪntərnet",
+    "ukphone": "ˌɒn ðə ˈɪntənet"
+  },
+  {
+    "name": "door",
+    "trans": [
+      "n. 门"
+    ],
+    "usphone": "dɔːr",
+    "ukphone": "dɔː(r)"
+  },
+  {
+    "name": "woman",
+    "trans": [
+      "n. 成年女子；妇女"
+    ],
+    "usphone": "ˈwʊmən",
+    "ukphone": "ˈwʊmən"
+  },
+  {
+    "name": "start",
+    "trans": [
+      "v. 开始",
+      "n. 开始"
+    ],
+    "usphone": "stɑːrt",
+    "ukphone": "stɑːt"
+  },
+  {
+    "name": "once upon a time",
+    "trans": [
+      "从前（常用于故事开头）"
+    ],
+    "usphone": "ˌwʌns əpɑːn ə ˈtaɪm",
+    "ukphone": "ˌwʌns əpɒn ə ˈtaɪm"
+  },
+  {
+    "name": "stay at home",
+    "trans": [
+      "待在家里"
+    ],
+    "usphone": "ˌsteɪ ət ˈhoʊm",
+    "ukphone": "ˌsteɪ ət ˈhəʊm"
+  },
+  {
+    "name": "ask for food",
+    "trans": [
+      "讨要食物"
+    ],
+    "usphone": "ˌæsk fər ˈfuːd",
+    "ukphone": "ˌɑːsk fə(r) ˈfuːd"
+  },
+  {
+    "name": "scare off",
+    "trans": [
+      "把……吓跑"
+    ],
+    "usphone": "ˌsker ˈɔːf",
+    "ukphone": "ˌskeə(r) ˈɒf"
+  },
+  {
+    "name": "run away",
+    "trans": [
+      "逃跑；跑开"
+    ],
+    "usphone": "ˌrʌn əˈweɪ",
+    "ukphone": "ˌrʌn əˈweɪ"
+  },
+  {
+    "name": "ever since then",
+    "trans": [
+      "从那以后"
+    ],
+    "usphone": "ˌevər sɪns ˈðen",
+    "ukphone": "ˌevə(r) sɪns ˈðen"
+  },
+  {
+    "name": "parent",
+    "trans": [
+      "n. 父亲；母亲；家长"
+    ],
+    "usphone": "ˈperənt",
+    "ukphone": "ˈpeərənt"
+  },
+  {
+    "name": "snack",
+    "trans": [
+      "n. 点心；小吃"
+    ],
+    "usphone": "snæk",
+    "ukphone": "snæk"
+  },
+  {
+    "name": "lantern",
+    "trans": [
+      "n. 灯笼；提灯"
+    ],
+    "usphone": "ˈlæntərn",
+    "ukphone": "ˈlæntn"
+  },
+  {
+    "name": "dumpling",
+    "trans": [
+      "n. 饺子"
+    ],
+    "usphone": "ˈdʌmplɪŋ",
+    "ukphone": "ˈdʌmplɪŋ"
+  },
+  {
+    "name": "sweet dumpling",
+    "trans": [
+      "汤圆"
+    ],
+    "usphone": "ˌswiːt ˈdʌmplɪŋ",
+    "ukphone": "ˌswiːt ˈdʌmplɪŋ"
+  },
+  {
+    "name": "clean",
+    "trans": [
+      "v. 打扫；弄干净",
+      "adj. 干净的"
+    ],
+    "usphone": "kliːn",
+    "ukphone": "kliːn"
+  },
+  {
+    "name": "happiness",
+    "trans": [
+      "n. 幸福，快乐"
+    ],
+    "usphone": "ˈhæpinəs",
+    "ukphone": "ˈhæpinəs"
+  },
+  {
+    "name": "hang",
+    "trans": [
+      "v. 悬挂"
+    ],
+    "usphone": "hæŋ",
+    "ukphone": "hæŋ"
+  },
+  {
+    "name": "traditional food",
+    "trans": [
+      "传统食物"
+    ],
+    "usphone": "trəˌdɪʃənl ˈfuːd",
+    "ukphone": "trəˌdɪʃənl ˈfuːd"
+  },
+  {
+    "name": "New Year cake",
+    "trans": [
+      "年糕"
+    ],
+    "usphone": "ˌnuː jɪr ˈkeɪk",
+    "ukphone": "ˌnjuː jɪə(r) ˈkeɪk"
+  },
+  {
+    "name": "put up couplets",
+    "trans": [
+      "贴对联"
+    ],
+    "usphone": "ˌpʊt ʌp ˈkʌpləts",
+    "ukphone": "ˌpʊt ʌp ˈkʌpləts"
+  },
+  {
+    "name": "so many",
+    "trans": [
+      "这么多"
+    ],
+    "usphone": "ˌsoʊ ˈmeni",
+    "ukphone": "ˌsəʊ ˈmeni"
+  },
+  {
+    "name": "money",
+    "trans": [
+      "n. 钱"
+    ],
+    "usphone": "ˈmʌni",
+    "ukphone": "ˈmʌni"
+  }
+]

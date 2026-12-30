@@ -1,0 +1,1867 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Changelog: 386 updates since 2021 · Qwerty Learner</title>
+<meta name="description" content="All 386 updates of Qwerty Learner since its first commit on 23 January 2021: dictionaries, pronunciation, dictation, the error book, examples, articles and the phone version. Each has its date and the people who made it." />
+<link rel="canonical" href="https://qwerty.kaiyi.cool/changelog/en/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://qwerty.kaiyi.cool/changelog/" />
+<link rel="alternate" hreflang="en" href="https://qwerty.kaiyi.cool/changelog/en/" />
+<link rel="alternate" hreflang="x-default" href="https://qwerty.kaiyi.cool/changelog/" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://qwerty.kaiyi.cool/changelog/en/" />
+<meta property="og:title" content="Changelog: 386 updates since 2021 · Qwerty Learner" />
+<meta property="og:description" content="All 386 updates of Qwerty Learner since its first commit on 23 January 2021: dictionaries, pronunciation, dictation, the error book, examples, articles and the phone version. Each has its date and the people who made it." />
+<meta property="og:image" content="https://qwerty.kaiyi.cool/og-image.png" />
+<meta property="og:site_name" content="Qwerty Learner" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="format-detection" content="telephone=no" />
+<link rel="icon" href="../../favicon.ico" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3FTEQXFKNF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-3FTEQXFKNF')</script>
+<script>
+(function(){
+var saved=null
+try{saved=localStorage.getItem('isOpenDarkModeAtom')}catch(error){}
+var root=document.documentElement
+root.classList.add('js')
+if(saved==='true'||(saved!=='false'&&matchMedia('(prefers-color-scheme: dark)').matches))root.classList.add('dark')
+})()
+</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Qwerty Learner","item":"https://qwerty.kaiyi.cool/"},{"@type":"ListItem","position":2,"name":"Changelog"}]},{"@context":"https://schema.org","@type":"WebPage","name":"Qwerty Learner Changelog","description":"All 386 updates of Qwerty Learner since its first commit on 23 January 2021: dictionaries, pronunciation, dictation, the error book, examples, articles and the phone version. Each has its date and the people who made it.","url":"https://qwerty.kaiyi.cool/changelog/en/","inLanguage":"en","datePublished":"2026-12-31","dateModified":"2026-12-31"}]</script>
+<style>@font-face {
+  font-family: Newsreader;
+  src: url(../../changelog/serif-latin.woff2);
+  font-weight: 400 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Song Letters';
+  src: url(../../changelog/serif-400.woff2);
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Song Letters';
+  src: url(../../changelog/serif-600.woff2);
+  font-weight: 600;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --page: #fff;
+  --ink: #12152b;
+  --soft: #4a5068;
+  --faint: #666c85;
+  --line: #e4e6f0;
+  --hover: #f4f5fb;
+  --brand: #6366f1;
+  --brand-text: #4f46e5;
+  --brand-soft: #eceeff;
+  --float: 0 2px 6px rgb(30 27 75 / 0.05), 0 30px 70px -26px rgb(49 46 129 / 0.38);
+  --light-1: #818cf8;
+  --light-2: #c4b5fd;
+  --light: 0.3;
+}
+:root.dark {
+  color-scheme: dark;
+  --page: #0c0e1c;
+  --ink: #f2f3fa;
+  --soft: #bfc4d8;
+  --faint: #959bb5;
+  --line: #2a2f4a;
+  --hover: #14172a;
+  --brand: #818cf8;
+  --brand-text: #a5b0ff;
+  --brand-soft: #23264a;
+  --float: 0 30px 70px -26px rgb(0 0 0 / 0.8);
+  --light-1: #3730a3;
+  --light-2: #5b21b6;
+  --light: 0.42;
+}
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html {
+  overflow-anchor: none;
+  scroll-padding-top: 76px;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  overflow-x: clip;
+  background: var(--page);
+  color: var(--ink);
+  font:
+    16px/1.65 -apple-system,
+    BlinkMacSystemFont,
+    'PingFang SC',
+    'Hiragino Sans GB',
+    'Microsoft YaHei UI',
+    'Microsoft YaHei',
+    'Noto Sans SC',
+    'Noto Sans CJK SC',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+figure {
+  margin: 0;
+  padding: 0;
+}
+ul {
+  list-style: none;
+}
+h2 {
+  text-wrap: balance;
+}
+p,
+li > div {
+  text-wrap: pretty;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+.wrap {
+  width: 100%;
+  max-width: 1128px;
+  margin-inline: auto;
+  padding-inline: max(24px, env(safe-area-inset-left)) max(24px, env(safe-area-inset-right));
+}
+
+.top {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  height: 66px;
+  font-size: 15px;
+  white-space: nowrap;
+  color: var(--soft);
+  pointer-events: none;
+}
+.top a {
+  padding-block: 10px;
+  pointer-events: auto;
+}
+.top a:hover {
+  color: var(--ink);
+}
+.top .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+  font-weight: 600;
+}
+.top h1 {
+  margin: 0 auto 0 10px;
+  font-size: inherit;
+  font-weight: 400;
+}
+.top h1 ~ a + a {
+  margin-left: 24px;
+}
+
+.frame {
+  overflow: hidden;
+  aspect-ratio: 1.6;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: var(--float);
+}
+.frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+figcaption {
+  margin-top: 12px;
+  color: var(--faint);
+  font-size: 13.5px;
+  text-wrap: balance;
+}
+
+/* The opening: the real page of each year, one behind the other. */
+.opening {
+  position: relative;
+  padding-top: 92px;
+  overflow: clip;
+  text-align: center;
+  font-family: Newsreader, 'Song Letters', 'Songti SC', serif;
+}
+.opening::before,
+.opening::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: 110px;
+  left: -8%;
+  width: 64%;
+  height: 640px;
+  background: radial-gradient(closest-side, var(--light-1), transparent);
+  opacity: var(--light);
+}
+.opening::after {
+  top: 190px;
+  right: -8%;
+  left: auto;
+  background: radial-gradient(closest-side, var(--light-2), transparent);
+}
+.opening h2 {
+  font-size: clamp(34px, 5vw, 60px);
+  font-weight: 600;
+  line-height: 1.18;
+}
+.opening h2 span {
+  display: inline-block;
+}
+.lead {
+  max-width: 44em;
+  margin: 16px auto 0;
+  color: var(--soft);
+  font-size: clamp(16px, 1.6vw, 20px);
+}
+.stack {
+  --width: max(290px, min(720px, (100svh - 372px) * 1.24));
+  position: relative;
+  width: var(--width);
+  max-width: 100%;
+  aspect-ratio: 1.6;
+  margin: calc(var(--width) * 0.18 + 18px) auto 0;
+}
+.stack .frame {
+  position: absolute;
+  inset: 0;
+  transform: translateY(calc(var(--behind) * -7.4%)) scale(calc(1 - var(--behind) * 0.055));
+  transition:
+    transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1),
+    opacity 0.6s;
+}
+.stack .frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--brand-soft);
+  opacity: min(0.72, var(--behind) * 0.16);
+  transition: opacity 0.8s;
+}
+.stack .next {
+  transform: translateY(60px) scale(1.12);
+  opacity: 0;
+}
+.stack .next::after {
+  opacity: 0;
+}
+.screen-texts {
+  display: grid;
+  margin-top: 22px;
+}
+.screen-texts p {
+  grid-area: 1 / 1;
+  visibility: hidden;
+  color: var(--soft);
+  text-wrap: balance;
+}
+.screen-texts .on {
+  visibility: visible;
+}
+.screen-texts b {
+  display: block;
+  color: var(--ink);
+  font-size: 19px;
+  font-weight: 600;
+}
+.screen-texts b span {
+  display: inline-block;
+  white-space: pre-wrap;
+}
+.ticks {
+  display: none;
+  max-width: 760px;
+  margin: 10px auto 56px;
+}
+.js .ticks {
+  display: flex;
+}
+html:not(.js) .screen-texts {
+  margin-bottom: 72px;
+}
+.ticks button {
+  position: relative;
+  flex: 1;
+  min-height: 44px;
+  padding-top: 8px;
+  color: var(--faint);
+  font:
+    14px/1.6 -apple-system,
+    BlinkMacSystemFont,
+    'PingFang SC',
+    'Microsoft YaHei',
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.ticks button::before {
+  content: '';
+  position: absolute;
+  top: 4px;
+  right: 0;
+  left: 0;
+  height: 2px;
+  background: var(--line);
+  transition: background 0.4s;
+}
+.ticks .past::before {
+  background: var(--brand);
+}
+.ticks button:hover {
+  color: var(--ink);
+}
+.ticks [aria-pressed='true'] {
+  color: var(--brand-text);
+  font-weight: 600;
+}
+
+.years {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  border-bottom: 1px solid var(--line);
+  background: color-mix(in srgb, var(--page) 88%, transparent);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+.years .wrap {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 56px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.years a,
+.years button {
+  flex: none;
+  padding: 9px 13px;
+  border-radius: 99px;
+  color: var(--faint);
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+  transition:
+    color 0.2s,
+    background 0.2s;
+}
+.years a:hover {
+  color: var(--ink);
+}
+.years a[aria-current] {
+  background: var(--brand-soft);
+  color: var(--brand-text);
+  font-weight: 600;
+}
+.years button {
+  display: none;
+  margin: 0 -13px 0 auto;
+  color: var(--soft);
+  font-size: 14px;
+}
+.js .years button {
+  display: block;
+}
+.years button:hover {
+  background: var(--hover);
+  color: var(--ink);
+}
+
+/* The updates: the month on the left, what changed in the middle, and when, where and who on the right. */
+.year {
+  padding-top: 120px;
+  overflow-x: clip;
+  scroll-margin-top: -44px;
+}
+.years + .year {
+  padding-top: 88px;
+  scroll-margin-top: -12px;
+}
+.year header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 500px);
+  gap: 56px;
+  align-items: center;
+  margin-bottom: 56px;
+}
+.year h2 {
+  margin-left: -0.05em;
+  font-size: clamp(80px, 11.5vw, 152px);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.055em;
+  font-variant-numeric: tabular-nums;
+}
+.year header p {
+  max-width: 27em;
+  margin-top: 22px;
+  color: var(--soft);
+  font-size: 18px;
+  line-height: 1.75;
+  text-wrap: balance;
+}
+.year figure {
+  position: relative;
+}
+.year figure::before {
+  content: '';
+  position: absolute;
+  inset: -22% -16% -14%;
+  z-index: -1;
+  background:
+    radial-gradient(closest-side at 34% 50%, var(--light-1), transparent),
+    radial-gradient(closest-side at 72% 58%, var(--light-2), transparent);
+  opacity: calc(var(--light) * 0.62);
+}
+.month {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  gap: 0 32px;
+  margin-top: 52px;
+}
+.month h3 {
+  position: sticky;
+  top: 76px;
+  align-self: start;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 28px;
+  white-space: nowrap;
+}
+article,
+.month li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 232px;
+  gap: 0 56px;
+}
+article {
+  margin-bottom: 26px;
+}
+article h4 {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 28px;
+}
+article p {
+  max-width: 38em;
+  margin-top: 2px;
+  color: var(--soft);
+}
+.milestone {
+  margin: 36px 0 34px;
+}
+.milestone:first-child {
+  margin-top: 0;
+}
+.milestone h4 {
+  margin-top: -4px;
+  font-size: 26px;
+  line-height: 36px;
+  letter-spacing: -0.015em;
+}
+.milestone p {
+  margin-top: 4px;
+  font-size: 17px;
+}
+.month ul:first-child {
+  margin-top: -7px;
+}
+.month li {
+  padding: 7px 0;
+  color: var(--soft);
+  font-size: 15px;
+  line-height: 28px;
+}
+.month li b {
+  margin-right: 6px;
+  color: var(--ink);
+  font-weight: 600;
+}
+.month ul + .milestone {
+  margin-top: 26px;
+}
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: start;
+  gap: 0 12px;
+  color: var(--faint);
+  font-size: 14px;
+  line-height: 28px;
+  font-variant-numeric: tabular-nums;
+}
+.facts time {
+  min-width: 74px;
+}
+.facts a:hover,
+.people a:hover,
+.first a:hover {
+  color: var(--brand-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.who {
+  display: flex;
+  flex: 1 0 100%;
+  flex-wrap: wrap;
+  gap: 0 12px;
+  line-height: 24px;
+}
+summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  color: var(--brand-text);
+  font-size: 14.5px;
+  cursor: pointer;
+  list-style: none;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border: solid;
+  border-width: 0 1.5px 1.5px 0;
+  rotate: 45deg;
+  translate: 0 -2px;
+  transition: rotate 0.2s;
+}
+[open] summary::after {
+  rotate: 225deg;
+  translate: 0 1px;
+}
+.people {
+  margin-top: 64px;
+}
+.people p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  color: var(--soft);
+  font-size: 15px;
+  line-height: 28px;
+}
+:is(article, li):target {
+  border-radius: 4px;
+  background: var(--brand-soft);
+  box-shadow: 0 0 0 12px var(--brand-soft);
+  animation: target 2.4s ease-out forwards;
+}
+@keyframes target {
+  50% {
+    background: var(--brand-soft);
+    box-shadow: 0 0 0 12px var(--brand-soft);
+  }
+  to {
+    background: none;
+    box-shadow: none;
+  }
+}
+
+.first {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
+  gap: 28px 48px;
+  align-items: center;
+  margin-top: 130px;
+}
+.first::before {
+  content: '';
+  grid-column: 1 / -1;
+  height: 1px;
+  background: var(--line);
+}
+.first time {
+  display: block;
+  font-size: clamp(24px, 3.4vw, 36px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.first p {
+  margin-top: 6px;
+  color: var(--soft);
+}
+.first > div > a {
+  color: var(--brand-text);
+}
+footer {
+  margin-top: 110px;
+  border-top: 1px solid var(--line);
+  color: var(--faint);
+  font-size: 13px;
+}
+footer .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  padding-block: 20px calc(36px + env(safe-area-inset-bottom));
+}
+footer a {
+  padding-block: 6px;
+}
+footer a:hover {
+  color: var(--ink);
+}
+
+@media (min-width: 1100px) {
+  :lang(en) .opening h2 {
+    font-size: 44px;
+  }
+}
+@media (max-width: 900px) {
+  article,
+  .month li {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .facts {
+    gap: 0 14px;
+    line-height: 24px;
+  }
+  .facts time {
+    min-width: 0;
+  }
+  .who {
+    flex: none;
+    max-width: 100%;
+    gap: 0 14px;
+  }
+}
+@media (max-width: 760px) {
+  .wrap {
+    padding-inline: max(18px, env(safe-area-inset-left)) max(18px, env(safe-area-inset-right));
+  }
+  .top h1 ~ a + a {
+    margin-left: 16px;
+  }
+  .stack {
+    --width: calc(100vw - 36px);
+  }
+  .ticks button {
+    font-size: 13px;
+  }
+  .years .wrap {
+    gap: 0;
+  }
+  .years a,
+  .years button {
+    padding: 9px 8px;
+    font-size: 14px;
+  }
+  .years button {
+    margin-right: 0;
+    font-size: 13px;
+  }
+  .year,
+  .years + .year {
+    padding-top: 64px;
+    scroll-margin-top: -20px;
+  }
+  .year header {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    margin-bottom: 0;
+  }
+  .year h2 {
+    font-size: 96px;
+  }
+  .year header p {
+    margin-top: 14px;
+    font-size: 17px;
+  }
+  .year figure::before {
+    inset: -14% -5%;
+  }
+  .month {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-top: 44px;
+  }
+  .month h3 {
+    position: static;
+    font-size: 20px;
+  }
+  .milestone h4 {
+    font-size: 23px;
+    line-height: 32px;
+  }
+  .first {
+    grid-template-columns: 1fr;
+    margin-top: 90px;
+  }
+}
+@media (max-width: 379px) {
+  .brand span {
+    display: none;
+  }
+}
+@media (max-height: 660px) and (min-width: 761px) {
+  .opening {
+    padding-top: 66px;
+  }
+  .opening h2 {
+    font-size: 34px;
+  }
+  .lead {
+    margin-top: 6px;
+    font-size: 16px;
+  }
+  .stack {
+    --width: max(290px, min(720px, (100svh - 278px) * 1.24));
+  }
+  .screen-texts {
+    margin-top: 12px;
+  }
+  .screen-texts p {
+    font-size: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+</style>
+</head>
+<body>
+<header class="top wrap">
+<a class="brand" href="../../"><img src="../../about/logo.svg" width="30" height="30" alt="" /><span>Qwerty Learner</span></a>
+<h1>Changelog</h1>
+<a href="../../changelog/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+<a href="../../">Practice</a>
+</header>
+<main>
+<section class="opening">
+<div class="wrap">
+<h2><span>For nearly six years, the first word has been “cancel”</span></h2>
+<p class="lead">Everything around it has changed. These seven screens come from running each year’s code again.</p>
+<div class="stack"><div class="frame" style="--behind:6"><img src="../../changelog/2021-01.webp" alt="The practice page, 31 January 2021" width="1600" height="1000" /></div><div class="frame" style="--behind:5"><img src="../../changelog/2021.webp" alt="The practice page, 16 December 2021" width="1600" height="1000" /></div><div class="frame" style="--behind:4"><img src="../../changelog/2022.webp" alt="The practice page, 14 December 2022" width="1600" height="1000" /></div><div class="frame" style="--behind:3"><img src="../../changelog/2023.webp" alt="The practice page, 25 December 2023" width="1600" height="1000" /></div><div class="frame" style="--behind:2"><img src="../../changelog/2024.webp" alt="The practice page, 24 December 2024" width="1600" height="1000" /></div><div class="frame" style="--behind:1"><img src="../../changelog/2025.webp" alt="The practice page, 12 December 2025" width="1600" height="1000" /></div><div class="frame on" style="--behind:0"><img src="../../changelog/2026.webp" alt="The practice page, 30 December 2026" width="1600" height="1000" /></div></div>
+<div class="screen-texts"><p><b><span>31 January 2021, </span><span>day 10, 10 dictionaries</span></b>How it began. Pick a dictionary, pick a chapter, type.</p><p><b><span>16 December 2021, </span><span>day 329, 87 dictionaries</span></b>The keycap logo, pronunciation, dictation, dark mode and Japanese.</p><p><b><span>14 December 2022, </span><span>day 692, 108 dictionaries</span></b>Shuffle, repeated audio and a progress bar, mostly from the community.</p><p><b><span>25 December 2023, </span><span>day 1068, 253 dictionaries</span></b>Practice records, statistics and the error book all arrived this year.</p><p><b><span>24 December 2024, </span><span>day 1433, 332 dictionaries</span></b>Little changed on screen. 79 more dictionaries, with Kazakh and Indonesian.</p><p><b><span>12 December 2025, </span><span>day 1786, 373 dictionaries</span></b>Export your mistakes, and learn Japanese from the kana up.</p><p class="on"><b><span>30 December 2026, </span><span>day 2169, 704 dictionaries</span></b>Redesigned, with examples, sentences, articles and flashcards.</p></div>
+<div class="ticks" role="group" aria-label="The practice page of each year"><button type="button" aria-label="31 January 2021" aria-pressed="false">2021.1</button><button type="button" aria-label="16 December 2021" aria-pressed="false">2021</button><button type="button" aria-label="14 December 2022" aria-pressed="false">2022</button><button type="button" aria-label="25 December 2023" aria-pressed="false">2023</button><button type="button" aria-label="24 December 2024" aria-pressed="false">2024</button><button type="button" aria-label="12 December 2025" aria-pressed="false">2025</button><button type="button" aria-label="30 December 2026" aria-pressed="true">2026</button></div>
+</div>
+</section>
+<script>// Runs right after the opening, before the browser shows it. The page is complete without it.
+;(function () {
+  var screens = document.querySelectorAll('.stack .frame')
+  var texts = document.querySelectorAll('.screen-texts p')
+  var ticks = document.querySelectorAll('.ticks button')
+  var last = screens.length - 1
+  var timer
+
+  function show(current) {
+    screens.forEach(function (screen, index) {
+      screen.style.setProperty('--behind', current - index)
+      screen.classList.toggle('on', index === current)
+      screen.classList.toggle('next', index > current)
+      texts[index].classList.toggle('on', index === current)
+      ticks[index].classList.toggle('past', index <= current)
+      ticks[index].setAttribute('aria-pressed', index === current)
+    })
+  }
+
+  function walk(current) {
+    show(current)
+    if (current < last) timer = setTimeout(walk, current > 2 && current < last - 1 ? 650 : 1200, current + 1)
+  }
+
+  ticks.forEach(function (tick, index) {
+    tick.addEventListener('click', function () {
+      clearTimeout(timer)
+      show(index)
+    })
+  })
+
+  // Who comes for one update, or comes back, does not wait for the years to go by.
+  var navigation = performance.getEntriesByType('navigation')[0]
+  var isBack = navigation && navigation.type !== 'navigate'
+  if (location.hash || isBack || matchMedia('(prefers-reduced-motion: reduce)').matches) show(last)
+  else walk(0)
+})()
+</script>
+<nav class="years" aria-label="Years"><div class="wrap"><a href="#2026">2026</a><a href="#2025">2025</a><a href="#2024">2024</a><a href="#2023">2023</a><a href="#2022">2022</a><a href="#2021">2021</a><button type="button" data-other="Highlights">All</button></div></nav>
+<section class="year" id="2026">
+<div class="wrap">
+<header><div><h2>2026</h2><p>A new interface, saved words, daily review, sentences, articles, a phone version and flashcards, most of them in December. Dictionaries grew from 373 to 745.</p></div><figure><div class="frame"><img src="../../changelog/2026.webp" alt="The practice page, 30 December 2026, from running that day’s code" width="1600" height="1000" loading="lazy" /></div><figcaption>The practice page, 30 December 2026, from running that day’s code</figcaption></figure></header>
+<section class="month" id="2026-12">
+<h3>December</h3>
+<div>
+<article id="update-1291"><div><h4>Dictionaries are easier to find</h4><p>They are now in the sidebar, descriptions have one more line, and the one in practice is marked. A click on the word starts too.</p></div><div class="facts"><time datetime="2026-12-31">31 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1291">#1291</a></div></article>
+<article id="update-1291-2"><div><h4>35 dictionaries for new textbooks</h4><p>The word lists of the 2022 school curriculum, and new editions of senior high and primary school textbooks.</p></div><div class="facts"><time datetime="2026-12-31">31 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1291">#1291</a></div></article>
+<article id="update-1291-3"><div><h4>Short texts for three more exams</h4><p>After a chapter of CET-6, the postgraduate exam or Gaokao 3500, type a short text that uses its words, as with CET-4. There are 497 new ones.</p></div><div class="facts"><time datetime="2026-12-31">31 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1291">#1291</a></div></article>
+<article id="update-1286"><div><h4>German on any keyboard</h4><p>Type u or ue for ü, and ss for ß. Thousands of missing German sounds were added, and two textbooks were cleaned up.</p></div><div class="facts"><time datetime="2026-12-30">30 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1286">#1286</a></div></article>
+<article id="update-1286-2"><div><h4>Korean, with six Yonsei textbooks</h4><p>No input method is needed: type letter by letter with the Korean keyboard on the screen, on the phone too.</p></div><div class="facts"><time datetime="2026-12-30">30 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1286">#1286</a></div></article>
+<article id="update-1290"><div><h4>Dictation without the letter count</h4><p>Turn off the number of letters, and only a line stands for the word, as in an exam. It works for dictation, listening and review.</p></div><div class="facts"><time datetime="2026-12-30">30 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1290">#1290</a></div></article>
+<article id="update-1290-2"><div><h4>Kana and kanji on the phone</h4><p>Japanese words show their own writing above the romaji, also in the error book, saved words and statistics.</p></div><div class="facts"><time datetime="2026-12-30">30 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1290">#1290</a></div></article>
+<article id="update-1288"><div><h4>37 dictionaries for new textbooks</h4><p>New editions of school and college textbooks, words for maths, science and economics, current affairs, games and hard spellings.</p></div><div class="facts"><time datetime="2026-12-30">30 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1288">#1288</a></div></article>
+<article id="update-1287"><div><h4>A short text for each CET-4 chapter</h4><p>After a CET-4 chapter, type a short text that uses its words, then type it again with those words blanked out.</p></div><div class="facts"><time datetime="2026-12-30">30 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1287">#1287</a></div></article>
+<article id="update-1285-2"><div><h4>16 everyday and exam lists</h4><p>Cambridge Young Learners, CET translation, vocational English, irregular verbs, home and work, and six Japanese lists.</p></div><div class="facts"><time datetime="2026-12-30">30 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1285">#1285</a></div></article>
+<article id="update-1283"><div><h4>Shorter school definitions</h4><p>93 school and RAZ lists keep only common meanings, and 82 exam lists put common meanings first.</p></div><div class="facts"><time datetime="2026-12-30">30 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1283">#1283</a></div></article>
+<article id="update-1280" class="milestone"><div><h4>Memorize, listen and review</h4><p>Recall a meaning before turning the card, or spell what you hear. Chapters can end with words from earlier.</p></div><div class="facts"><time datetime="2026-12-29">29 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1280">#1280</a></div></article>
+<article id="update-1272"><div><h4>Five words a day</h4><p>Guess one word from collocations with a gap. Five a day, the same for everyone.</p></div><div class="facts"><time datetime="2026-12-29">29 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1272">#1272</a></div></article>
+<article id="update-1262-3"><div><h4>13 lists for work and life</h4><p>E-commerce, chips, biomedicine, psychology, STEM, film, energy, travel, study abroad, health, news, careers and sports.</p></div><div class="facts"><time datetime="2026-12-27">27 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1262">#1262</a></div></article>
+<article id="update-1268"><div><h4>Hold Tab for collocations</h4><p>Hold Tab while typing to see common collocations and tips, then release to continue.</p></div><div class="facts"><time datetime="2026-12-27">27 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1268">#1268</a></div></article>
+<article id="update-1248-2"><div><h4>Coding terms, collocations</h4><p>Coder Dict was rewritten, with new phrase, collocation, lookalike, root and four coding lists. Six sentence lists were removed that day.</p></div><div class="facts"><time datetime="2026-12-27">27 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1248">#1248</a></div></article>
+<article id="update-1245" class="milestone"><div><h4>On your phone</h4><p>No keyboard needed. Type words, sentences and articles on a phone, with every page fitted to small screens.</p></div><div class="facts"><time datetime="2026-12-27">27 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1245">#1245</a></div></article>
+<article id="update-1240"><div><h4>Examples for nine in ten words</h4><p>Over 90 percent of English entries have example sentences, matched to each meaning.</p></div><div class="facts"><time datetime="2026-12-26">26 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1240">#1240</a></div></article>
+<article id="update-1239-3"><div><h4>24 more primary textbooks</h4><p>Six new-edition volumes each from Jijiao, Xiangshao, Fujian Education and PEP Jingtong.</p></div><div class="facts"><time datetime="2026-12-26">26 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1239">#1239</a></div></article>
+<article id="update-1239-5"><div><h4>2026 in review</h4><p>At year's end, look back on the days and words you practiced, and turn them into a picture.</p></div><div class="facts"><time datetime="2026-12-26">26 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1239">#1239</a></div></article>
+<article id="update-1237-3" class="milestone"><div><h4>Import your own words</h4><p>Bring in Excel, CSV, TXT or pasted text. Meanings and phonetics are filled in, and you can edit and export.</p></div><div class="facts"><time datetime="2026-12-25">25 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1237">#1237</a></div></article>
+<article id="update-1236-3"><div><h4>30 college textbooks</h4><p>Seven series: New College English, Intensive Reading, New Edition, New Century, 21st Century, New Target and Experiencing.</p></div><div class="facts"><time datetime="2026-12-25">25 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1236">#1236</a></div></article>
+<article id="update-1236-4"><div><h4>Share pictures redesigned</h4><p>Four styles with new artwork, a dark version and one-click copy, now for sentences and articles too.</p></div><div class="facts"><time datetime="2026-12-25">25 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1236">#1236</a></div></article>
+<article id="update-1234"><div><h4>Automatic backups</h4><p>In Chrome or Edge, choose a folder and each finished chapter is saved, even if the browser is later cleared.</p></div><div class="facts"><time datetime="2026-12-25">25 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1234">#1234</a></div></article>
+<article id="update-1231"><div><h4>17 dictionaries for grades 7 to 9</h4><p>Five new junior high books each from FLTRP, Yilin and Shanghai Education, plus CET-4 word families and IELTS reading topics.</p></div><div class="facts"><time datetime="2026-12-25">25 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1231">#1231</a></div></article>
+<article id="update-1231-2" class="milestone"><div><h4>Articles</h4><p>A new Articles section offers 40 pieces to type, or paste English text of your own.</p></div><div class="facts"><time datetime="2026-12-25">25 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1231">#1231</a></div></article>
+<article id="update-1225"><div><h4>Sidebar and example sentences</h4><p>Every section is one step away in the sidebar, and English words come with a translated example.</p></div><div class="facts"><time datetime="2026-12-24">24 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1225">#1225</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1228">#1228</a></div></article>
+<article id="update-1227"><div><h4>24 primary textbooks</h4><p>Six new-edition volumes each from FLTRP, Yilin, Shanghai Education and BNU. 18 exam lists gain parts of speech.</p></div><div class="facts"><time datetime="2026-12-24">24 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1227">#1227</a></div></article>
+<article id="update-1226-4"><div><h4>20 college textbooks</h4><p>New Horizon, Progressive and New Standard, four each, six New Century English-major books and two Advanced English.</p></div><div class="facts"><time datetime="2026-12-24">24 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1226">#1226</a></div></article>
+<article id="update-1225-2" class="milestone"><div><h4>Sentence practice</h4><p>Type sentences built from your dictionary, first in full, then with gaps, and the next day from Chinese alone.</p></div><div class="facts"><time datetime="2026-12-24">24 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1225">#1225</a></div></article>
+<article id="update-1224"><div><h4>Merge and undo backups</h4><p>Importing a backup no longer overwrites your records and can be undone. Results remind you to back up.</p></div><div class="facts"><time datetime="2026-12-24">24 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1224">#1224</a></div></article>
+<article id="update-1215"><div><h4>Statistics rebuilt</h4><p>See how well you remember each word, how recall holds up over days, and which keys are slow.</p></div><div class="facts"><time datetime="2026-12-24">24 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1215">#1215</a></div></article>
+<article id="update-1211"><div><h4>Gallery sorted by purpose</h4><p>Continue where you left off, and find the next volume of a textbook series right away.</p></div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1211">#1211</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1213">#1213</a></div></article>
+<article id="update-1210"><div><h4>30 new textbooks</h4><p>17 new senior high books from PEP, BNU and FLTRP, 12 New Concept Junior books, and adult degree English.</p></div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1210">#1210</a></div></article>
+<article id="update-1203"><div><h4>Search the Gallery</h4><p>Find a dictionary by the names people actually use, such as an exam or a textbook grade.</p></div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1203">#1203</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1210">#1210</a></div></article>
+<article id="update-1208"><div><h4>Daily review</h4><p>Words that are due come up each day, ready for a short review.</p></div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1208">#1208</a></div></article>
+<article id="update-1208-2"><div><h4>Known words</h4><p>Mark words you already know, and later chapters will skip them.</p></div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1208">#1208</a></div></article>
+<article id="update-1200"><div><h4>Progress for each dictionary</h4><p>Switch dictionaries and come back to the exact word where you stopped.</p></div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1200">#1200</a></div></article>
+<article id="update-1198" class="milestone"><div><h4>A full redesign</h4><p>Practice, results, Gallery, error book and statistics were redesigned to be calmer and more consistent.</p></div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1198">#1198</a></div></article>
+<article id="update-1195"><div><h4>An English interface</h4><p>Buttons, settings and help text can all be switched to English.</p></div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1195">#1195</a><span class="who"><a href="https://github.com/ahmedsabryfr">@ahmedsabryfr</a></span></div></article>
+<article id="update-1193"><div><h4>Word book</h4><p>Save a word with the bookmark icon or Ctrl + B, then review, export or practice your collection.</p></div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1193">#1193</a><span class="who"><a href="https://github.com/javascriptpopo">@javascriptpopo</a></span></div></article>
+<article id="update-1194"><div><h4>Fix mistakes, keep your place</h4><p>Keep your input and fix it with Backspace, or pause after each word. Refreshing resumes at the same word.</p></div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1194">#1194</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1196">#1196</a><span class="who"><a href="https://github.com/AnyaReese">@AnyaReese</a><a href="https://github.com/glenncai">@glenncai</a><a href="https://github.com/WtecHtec">@WtecHtec</a><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></article>
+<article id="update-1196"><div><h4>Custom shortcuts</h4><p>Change, clear or reset every shortcut on the practice page.</p></div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1196">#1196</a><span class="who"><a href="https://github.com/3DRX">@3DRX</a></span></div></article>
+<details><summary>62 smaller changes</summary>
+<ul>
+<li id="update-1291-4"><div><b>The changelog</b> Every year since the first commit in 2021, what changed and who made it, on this page.</div><div class="facts"><time datetime="2026-12-31">31 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1291">#1291</a></div></li>
+<li id="update-1286-3"><div><b>More ways to type Japanese</b> ん can be nn, a long vowel can be a hyphen, and ぢ and づ can be di and du. The old ways still work.</div><div class="facts"><time datetime="2026-12-30">30 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1286">#1286</a></div></li>
+<li id="update-1290-3"><div><b>Search, new words and sounds</b> Letters are no longer lost while searching or adding words, and a sound that failed to load plays on the next click.</div><div class="facts"><time datetime="2026-12-30">30 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1290">#1290</a></div></li>
+<li id="update-1289"><div><b>The right word is read aloud</b> Moving on no longer plays the word before, and extra keys at the end of a chapter keep the results open.</div><div class="facts"><time datetime="2026-12-30">30 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1289">#1289</a></div></li>
+<li id="update-1285"><div><b>KET and PET completed</b> KET grows to 2,086 words and PET to 3,662, with the original order unchanged.</div><div class="facts"><time datetime="2026-12-30">30 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1285">#1285</a></div></li>
+<li id="update-1284"><div><b>Sidebar always responds</b> Clicks on the sidebar register while a page loads, and deleting records no longer creates extra backup files.</div><div class="facts"><time datetime="2026-12-30">30 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1284">#1284</a></div></li>
+<li id="update-1281"><div><b>Tidier text and sizes</b> Shorter help text and consistent sizes. Listening pauses properly, and meanings in children's lists suit children better.</div><div class="facts"><time datetime="2026-12-30">30 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1281">#1281</a></div></li>
+<li id="update-1279"><div><b>Words you have memorized</b> Browse and search the words you have studied. Each common meaning of a word has its own example.</div><div class="facts"><time datetime="2026-12-29">29 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1279">#1279</a></div></li>
+<li id="update-1276"><div><b>Printable word lists</b> 21 dictionaries have web pages you can cover for self-testing, print, or download as a table.</div><div class="facts"><time datetime="2026-12-29">29 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1276">#1276</a></div></li>
+<li id="update-1277"><div><b>Stop looped audio on phones</b> The meaning switch keeps your choice, and the error book lists words you still miss first.</div><div class="facts"><time datetime="2026-12-29">29 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1277">#1277</a></div></li>
+<li id="update-1278"><div><b>Collocations corrected</b> Names no longer show unrelated collocations, and 38 Kazakh examples gained full translations.</div><div class="facts"><time datetime="2026-12-29">29 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1278">#1278</a></div></li>
+<li id="update-1275"><div><b>Chinese by default</b> First visits open in Chinese, and your language choice is remembered. Phones stay on the home page.</div><div class="facts"><time datetime="2026-12-29">29 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1275">#1275</a></div></li>
+<li id="update-1273"><div><b>Finer details</b> Stats stay still, tips no longer cover words, and shortcuts are shown in button hints.</div><div class="facts"><time datetime="2026-12-29">29 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1273">#1273</a></div></li>
+<li id="update-1271"><div><b>Hear it again after a mistake</b> The word is read again when you make a mistake. You can turn this off in sound settings.</div><div class="facts"><time datetime="2026-12-29">29 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1271">#1271</a></div></li>
+<li id="update-1270"><div><b>Two tabs, one record</b> Practicing in two tabs no longer restores old progress or drops letters.</div><div class="facts"><time datetime="2026-12-28">28 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1270">#1270</a></div></li>
+<li id="update-1262"><div><b>Japanese speech and grammar</b> Everyday Japanese from shows, JLPT N3 to N1 grammar words, and compound verbs with idioms. 651 dictionaries in total.</div><div class="facts"><time datetime="2026-12-27">27 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1262">#1262</a></div></li>
+<li id="update-1262-2"><div><b>Nine modern coding lists</b> Python, CSS and DOM, Java, Go, Rust, C++, SQL, algorithms and cybersecurity.</div><div class="facts"><time datetime="2026-12-27">27 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1262">#1262</a></div></li>
+<li id="update-1269"><div><b>Seven sentence lists removed</b> Sentences now live in Sentences and Articles, so seven sentence-only dictionaries were removed. Records are kept.</div><div class="facts"><time datetime="2026-12-27">27 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1269">#1269</a></div></li>
+<li id="update-1267"><div><b>Your edits are kept</b> Filling in details during import no longer overwrites a meaning you just typed.</div><div class="facts"><time datetime="2026-12-27">27 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1267">#1267</a></div></li>
+<li id="update-1250"><div><b>Consistent controls</b> Buttons, menus, switches and search boxes share one style across the site and respond to every press.</div><div class="facts"><time datetime="2026-12-27">27 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1250">#1250</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1266">#1266</a></div></li>
+<li id="update-1260"><div><b>Practical Japanese</b> Travel in Japan, IT and workplace honorifics, and Japanese onomatopoeia.</div><div class="facts"><time datetime="2026-12-27">27 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1260">#1260</a></div></li>
+<li id="update-1258"><div><b>Four professional lists</b> Academic writing, finance and accounting, product design and growth, and contracts and law.</div><div class="facts"><time datetime="2026-12-27">27 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1258">#1258</a></div></li>
+<li id="update-1251"><div><b>About page in two languages</b> The about page was rebuilt with matching Chinese and English versions.</div><div class="facts"><time datetime="2026-12-27">27 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1251">#1251</a></div></li>
+<li id="update-1248"><div><b>Examples for Japanese, phrases</b> JLPT words and more than 1,500 English phrases gain examples, and some words include usage tips.</div><div class="facts"><time datetime="2026-12-27">27 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1248">#1248</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1253">#1253</a></div></li>
+<li id="update-1252"><div><b>UK and US phonetics fixed</b> 385 entries with swapped British and American phonetics were corrected.</div><div class="facts"><time datetime="2026-12-27">27 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1252">#1252</a></div></li>
+<li id="update-1254"><div><b>New honours in the README</b> The README adds most stars among typing projects, first on GitHub Trending, over 50,000 VS Code installs, and picks by Ruan Yifeng's weekly and HelloGitHub.</div><div class="facts"><time datetime="2026-12-27">27 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1254">#1254</a></div></li>
+<li id="update-1246"><div><b>Phone menus and sounds</b> Menus and dialogs appear on iPhone, and key sounds return after switching apps.</div><div class="facts"><time datetime="2026-12-27">27 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1246">#1246</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1247">#1247</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1249">#1249</a></div></li>
+<li id="update-1241"><div><b>Backup and speech fixes</b> Restoring from a folder keeps the latest version of each article, and Japanese is read from the original text.</div><div class="facts"><time datetime="2026-12-26">26 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1241">#1241</a></div></li>
+<li id="update-1239"><div><b>CEFR and common words</b> Common words for CET-4, CET-6 and Kaoyan, CEFR C1 and C2, and senior high essay topics.</div><div class="facts"><time datetime="2026-12-26">26 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1239">#1239</a></div></li>
+<li id="update-1239-2"><div><b>13 secondary textbooks</b> Two SFLEP grade 7 books, plus senior high books from FLTRP, Yilin and Shanghai Education.</div><div class="facts"><time datetime="2026-12-26">26 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1239">#1239</a></div></li>
+<li id="update-1239-4"><div><b>314 articles</b> 120 new articles, with suggestions based on words you know. Dictionaries show how many words you have covered.</div><div class="facts"><time datetime="2026-12-26">26 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1239">#1239</a></div></li>
+<li id="update-1238"><div><b>Repeat only what you missed</b> After a chapter, practice just the words you missed until all are right. Dictation can also be silent.</div><div class="facts"><time datetime="2026-12-26">26 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1238">#1238</a></div></li>
+<li id="update-1237"><div><b>15 junior high textbooks</b> Five new-edition volumes each from Ren'ai, Jijiao and BNU.</div><div class="facts"><time datetime="2026-12-25">25 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1237">#1237</a></div></li>
+<li id="update-1237-2"><div><b>Share your statistics</b> Turn your statistics into a picture. Pasted articles can be checked and edited before you start.</div><div class="facts"><time datetime="2026-12-25">25 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1237">#1237</a></div></li>
+<li id="update-1236"><div><b>194 articles</b> 99 articles arrive at once, arranged in three levels of difficulty.</div><div class="facts"><time datetime="2026-12-25">25 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1236">#1236</a></div></li>
+<li id="update-1236-2"><div><b>BEC, phrases and more</b> Three BEC levels, TOEIC, FCE, Kaoyan phrases and rare meanings, IELTS phrases, senior high and Basic English.</div><div class="facts"><time datetime="2026-12-25">25 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1236">#1236</a></div></li>
+<li id="update-1233"><div><b>95 articles, searchable</b> Technology and stories join the library. Search by title, author, subject or level, with statistics to match.</div><div class="facts"><time datetime="2026-12-25">25 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1233">#1233</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1235">#1235</a></div></li>
+<li id="update-1232"><div><b>A clearer word list</b> One word per line with missed letters marked. Dictation hides the words still to come.</div><div class="facts"><time datetime="2026-12-25">25 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1232">#1232</a></div></li>
+<li id="update-1229"><div><b>Smoother typing</b> Typing and timing respond faster, with light transitions between words and pages.</div><div class="facts"><time datetime="2026-12-25">25 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1229">#1229</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1230">#1230</a></div></li>
+<li id="update-1228"><div><b>Progress for each chapter</b> Return to any chapter where you left off, or start over. Esc and Back now lead to the same place.</div><div class="facts"><time datetime="2026-12-24">24 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1228">#1228</a></div></li>
+<li id="update-1226"><div><b>Seven more PEP volumes</b> New-edition PEP books across grades 4 to 9, and the Oxford 3000 list is now complete.</div><div class="facts"><time datetime="2026-12-24">24 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1226">#1226</a></div></li>
+<li id="update-1226-2"><div><b>PETS, ACT and more</b> Four PETS levels, self-study English I, medical English, ACT, AWL, IELTS reading and school phrases.</div><div class="facts"><time datetime="2026-12-24">24 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1226">#1226</a></div></li>
+<li id="update-1226-3"><div><b>11 university exam lists</b> CET, TEM, Kaoyan, doctoral entrance, equivalency degree, PRETCO and the national college contest.</div><div class="facts"><time datetime="2026-12-24">24 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1226">#1226</a></div></li>
+<li id="update-1221"><div><b>Support from the about page</b> Choose an amount directly, and open Alipay on your phone to pay.</div><div class="facts"><time datetime="2026-12-24">24 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1221">#1221</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1223">#1223</a></div></li>
+<li id="update-1216"><div><b>Nothing lost on refresh</b> Type as soon as a word appears. Shuffled reviews keep their order after a refresh.</div><div class="facts"><time datetime="2026-12-24">24 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1216">#1216</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1218">#1218</a></div></li>
+<li id="update-1214"><div><b>More accurate timing</b> Paused time no longer counts, and leaving midway no longer loses time.</div><div class="facts"><time datetime="2026-12-24">24 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1214">#1214</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1215">#1215</a></div></li>
+<li id="update-1205"><div><b>A town keepsake</b> After a donation the little town lights up, and you receive a picture to keep.</div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1205">#1205</a></div></li>
+<li id="update-1212"><div><b>A new about page</b> A page for phones and computers that explains what the site can do.</div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1212">#1212</a></div></li>
+<li id="update-1202"><div><b>A large round of corrections</b> Words and meanings in more than 20 dictionaries, 34 Japanese readings, and SAT 1700 were corrected.</div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1202">#1202</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1207">#1207</a></div></li>
+<li id="update-1209"><div><b>Clearer on tablets</b> Tablets without a keyboard can browse words, and phones can copy the link to open on a computer.</div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1209">#1209</a></div></li>
+<li id="update-1202-2"><div><b>Accents made easy</b> Type cafe to complete café. Backspace no longer leaves the page.</div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1202">#1202</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1206">#1206</a></div></li>
+<li id="update-1206"><div><b>A lighter first visit</b> The first visit downloads about 30 percent less script.</div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1206">#1206</a></div></li>
+<li id="update-1207"><div><b>Four new PEP volumes</b> New-edition PEP books for grade 3, the first volume of grade 4 and the second of grade 7.</div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1207">#1207</a></div></li>
+<li id="update-1202-3"><div><b>Docker setups fixed</b> Pages refresh and dictionaries load correctly on self-hosted Docker sites.</div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1202">#1202</a></div></li>
+<li id="update-1200-2"><div><b>Instant pronunciation</b> The next word's audio is loaded ahead of time, so it plays right away.</div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1200">#1200</a></div></li>
+<li id="update-1200-3"><div><b>Practice from the error book</b> Practice missed words from different dictionaries together. Reviews take 20 at a time, hardest first.</div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1200">#1200</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1198">#1198</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1208">#1208</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1199">#1199</a></div></li>
+<li id="update-1197"><div><b>A steadier interface</b> Fast typing keeps every letter, dialogs pause practice, and offline pages explain what to do.</div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1197">#1197</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1198">#1198</a></div></li>
+<li id="update-1192"><div><b>Kunrei romaji accepted</b> Spellings such as si and tu now count as correct, and the display can switch to Kunrei style.</div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1192">#1192</a><span class="who"><a href="https://github.com/lnuxe">@lnuxe</a><a href="https://github.com/LovelyRua">@LovelyRua</a></span></div></li>
+<li id="update-1191"><div><b>IELTS list by book chapter</b> Follow the book's own chapters in the IELTS Vocabulary Bible list, split into sections of 20 words.</div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1191">#1191</a><span class="who"><a href="https://github.com/Fujiihiroki99">@Fujiihiroki99</a></span></div></li>
+<li id="update-1185"><div><b>Four community lists</b> CET-6 frequent words, a Yilin senior high volume, beginner conversation and airport English, plus Indonesian fixes.</div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1185">#1185</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1181">#1181</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1190">#1190</a><span class="who"><a href="https://github.com/czunique">@czunique</a><a href="https://github.com/Kevin-blog">@Kevin-blog</a><a href="https://github.com/llao26022-mm">@llao26022-mm</a><a href="https://github.com/q74vhxtmvk-sys">@q74vhxtmvk-sys</a><a href="https://github.com/zhuaiyi">@zhuaiyi</a><a href="https://github.com/zhy-kszt">@zhy-kszt</a></span></div></li>
+<li id="update-1188"><div><b>More Japanese words speak</b> Katakana words and days of the week are pronounced again.</div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1188">#1188</a></div></li>
+<li id="update-1187"><div><b>No more crashes on bad entries</b> Incomplete entries no longer blank the page, and Oxford 5000, IELTS and key accuracy were corrected.</div><div class="facts"><time datetime="2026-12-23">23 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1187">#1187</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1186">#1186</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1183">#1183</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1130">#1130</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1124">#1124</a><span class="who"><a href="https://github.com/ChangeNaming">@ChangeNaming</a><a href="https://github.com/touma4275-hub">@touma4275-hub</a><a href="https://github.com/menlieyijin">@menlieyijin</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2026-11">
+<h3>November</h3>
+<div>
+<article id="update-1076"><div><h4>Eight community lists</h4><p>IELTS reading points, Liu Xialai listening, SAT 1700, 5,000 common words, NGSL 2818 and three TOEFL lists.</p></div><div class="facts"><time datetime="2026-11-20">20 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1076">#1076</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1050">#1050</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1079">#1079</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1098">#1098</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1137">#1137</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1102">#1102</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1087">#1087</a><span class="who"><a href="https://github.com/cita-777">@cita-777</a><a href="https://github.com/bituion">@bituion</a><a href="https://github.com/Dean-999">@Dean-999</a><a href="https://github.com/moorebettyjyqlr9027-design">@moorebettyjyqlr9027-design</a><a href="https://github.com/Geckoyoco">@Geckoyoco</a><a href="https://github.com/wannabeyourfriend">@wannabeyourfriend</a><a href="https://github.com/AvalonskyAfar">@AvalonskyAfar</a></span></div></article>
+<details><summary>9 smaller changes</summary>
+<ul>
+<li id="update-1174"><div><b>Results without typing</b> Accuracy and speed display correctly even if every word in a chapter was skipped.</div><div class="facts"><time datetime="2026-11-26">26 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1174">#1174</a></div></li>
+<li id="update-1168"><div><b>German plurals can be typed</b> Untypeable plural marks were removed, and the shortcut can now skip the last word.</div><div class="facts"><time datetime="2026-11-24">24 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1168">#1168</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1169">#1169</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1170">#1170</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1172">#1172</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1173">#1173</a></div></li>
+<li id="update-1160"><div><b>More reliable typing</b> An active IME no longer interrupts practice, first letters are kept in new chapters, and more words are spoken.</div><div class="facts"><time datetime="2026-11-23">23 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1160">#1160</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1161">#1161</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1163">#1163</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1164">#1164</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1165">#1165</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1166">#1166</a></div></li>
+<li id="update-1155"><div><b>Settings scroll, timer stops</b> Settings can be scrolled to the end, and typing on the result screen no longer restarts the timer.</div><div class="facts"><time datetime="2026-11-21">21 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1155">#1155</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1156">#1156</a></div></li>
+<li id="update-1143"><div><b>Every word can be finished</b> Extra spellings and untypeable ellipses were fixed, and level 2 of the very frequent words opens on its own.</div><div class="facts"><time datetime="2026-11-20">20 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1143">#1143</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1144">#1144</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1151">#1151</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1154">#1154</a></div></li>
+<li id="update-1152"><div><b>Skipped mistakes count</b> Words you miss and then skip now enter the error book, and phrases are pronounced.</div><div class="facts"><time datetime="2026-11-20">20 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1152">#1152</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1153">#1153</a></div></li>
+<li id="update-1150"><div><b>The Gitee mirror stops</b> The Gitee mirror is no longer synced. The main site carries on as usual.</div><div class="facts"><time datetime="2026-11-20">20 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1150">#1150</a></div></li>
+<li id="update-1141"><div><b>A round of old bugs</b> Resizing no longer reloads the page, function keys and IMEs no longer count as mistakes, and deletions show at once.</div><div class="facts"><time datetime="2026-11-20">20 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1141">#1141</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1142">#1142</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1145">#1145</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1146">#1146</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1147">#1147</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1149">#1149</a></div></li>
+<li id="update-1070"><div><b>German, geophysics and more</b> New Generation College German 1 and 2, Yilin grade 4, geophysics terms and PTE WFD tricky words.</div><div class="facts"><time datetime="2026-11-20">20 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1070">#1070</a><a href="https://github.com/RealKai42/qwerty-learner/pull/982">#982</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1089">#1089</a><a href="https://github.com/RealKai42/qwerty-learner/pull/966">#966</a><span class="who"><a href="https://github.com/boatchanting">@boatchanting</a><a href="https://github.com/slc14211421">@slc14211421</a><a href="https://github.com/UPCzpc">@UPCzpc</a><a href="https://github.com/lesssweet121">@lesssweet121</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2026-09">
+<h3>September</h3>
+<div>
+<ul>
+<li id="update-1111"><div><b>New Xiaohongshu code</b> The expired QR code was replaced.</div><div class="facts"><time datetime="2026-09-08">8 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1111">#1111</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2026-03">
+<h3>March</h3>
+<div>
+<ul>
+<li id="update-6867f4c3"><div><b>A clearer invitation</b> The donation card explains running costs, and the dictionary request text is easier to follow.</div><div class="facts"><time datetime="2026-03-09">9 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/commit/6867f4c3">6867f4c3</a><a href="https://github.com/RealKai42/qwerty-learner/commit/2498f753">2498f753</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month people"><h3>New people</h3><p><a href="https://github.com/AvalonskyAfar">AvalonskyAfar</a>
+<a href="https://github.com/UPCzpc">UPCzpc</a>
+<a href="https://github.com/wannabeyourfriend">wannabeyourfriend</a>
+<a href="https://github.com/lnuxe">lnuxe</a>
+<a href="https://github.com/LovelyRua">LovelyRua</a>
+<a href="https://github.com/cita-777">cita-777</a>
+<a href="https://github.com/bituion">bituion</a>
+<a href="https://github.com/Dean-999">Dean-999</a>
+<a href="https://github.com/moorebettyjyqlr9027-design">moorebettyjyqlr9027-design</a>
+<a href="https://github.com/Geckoyoco">Geckoyoco</a>
+<a href="https://github.com/boatchanting">boatchanting</a>
+<a href="https://github.com/slc14211421">slc14211421</a>
+<a href="https://github.com/ChangeNaming">ChangeNaming</a>
+<a href="https://github.com/touma4275-hub">touma4275-hub</a>
+<a href="https://github.com/menlieyijin">menlieyijin</a>
+<a href="https://github.com/DaHaiHuha">DaHaiHuha</a>
+<a href="https://github.com/czunique">czunique</a>
+<a href="https://github.com/Kevin-blog">Kevin-blog</a>
+<a href="https://github.com/llao26022-mm">llao26022-mm</a>
+<a href="https://github.com/q74vhxtmvk-sys">q74vhxtmvk-sys</a>
+<a href="https://github.com/Fujiihiroki99">Fujiihiroki99</a>
+<a href="https://github.com/zhy-kszt">zhy-kszt</a></p></section>
+</div>
+</section>
+<section class="year" id="2025">
+<div class="wrap">
+<header><div><h2>2025</h2><p>Japanese practice can start from hiragana and katakana, the error book can be exported, and Rust joined the programming dictionaries.</p></div><figure><div class="frame"><img src="../../changelog/p2025.webp" alt="Hiragana practice, 12 December 2025, from running that day’s code" width="1600" height="1000" loading="lazy" /></div><figcaption>Hiragana practice, 12 December 2025, from running that day’s code</figcaption></figure></header>
+<section class="month" id="2025-12">
+<h3>December</h3>
+<div>
+<article id="update-951"><div><h4>Kana and biomedicine</h4><p>Learn Japanese from the kana up, plus biomedical words and an annotated zhanghongyan TOEFL.</p></div><div class="facts"><time datetime="2025-12-12">12 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/951">#951</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1034">#1034</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1004">#1004</a><span class="who"><a href="https://github.com/shicdev">@shicdev</a><a href="https://github.com/liuhangbin">@liuhangbin</a><a href="https://github.com/IVY-fyh">@IVY-fyh</a></span></div></article>
+<ul>
+<li id="update-1037"><div><b>N5 and punctuation fixes</b> N5 meanings, IELTS words and punctuation were corrected, and the mobile slideshow works again.</div><div class="facts"><time datetime="2025-12-12">12 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1037">#1037</a><a href="https://github.com/RealKai42/qwerty-learner/pull/989">#989</a><a href="https://github.com/RealKai42/qwerty-learner/pull/957">#957</a><a href="https://github.com/RealKai42/qwerty-learner/pull/974">#974</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1042">#1042</a><span class="who"><a href="https://github.com/SpiffyEight77">@SpiffyEight77</a><a href="https://github.com/JayMeDotDot">@JayMeDotDot</a><a href="https://github.com/OrezzerO">@OrezzerO</a><a href="https://github.com/hippieZhou">@hippieZhou</a></span></div></li>
+<li id="update-974"><div><b>IELTS wang C5 corrected</b> An error in IELTS wang C5 was fixed.</div><div class="facts"><time datetime="2025-12-12">12 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/974">#974</a><span class="who"><a href="https://github.com/hippieZhou">@hippieZhou</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2025-11">
+<h3>November</h3>
+<div>
+<ul>
+<li id="update-1007"><div><b>Audio words by UCS</b> Game audio words were reorganized under the UCS standard, with a new UCS category dictionary.</div><div class="facts"><time datetime="2025-11-04">4 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1007">#1007</a><span class="who"><a href="https://github.com/YuboSound">@YuboSound</a></span></div></li>
+<li id="update-940"><div><b>Game audio English</b> 535 English words used in game sound libraries.</div><div class="facts"><time datetime="2025-11-04">4 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/940">#940</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1007">#1007</a><span class="who"><a href="https://github.com/YuboSound">@YuboSound</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2025-08">
+<h3>August</h3>
+<div>
+<ul>
+<li id="update-1010"><div><b>Mobile introduction redone</b> The introduction shown on phones was redesigned to explain features more clearly.</div><div class="facts"><time datetime="2025-08-05">5 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1010">#1010</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2025-07">
+<h3>July</h3>
+<div>
+<ul>
+<li id="update-64956578"><div><b>Trendshift in the README</b> The README adds a badge from Trendshift, which tracks popular repositories.</div><div class="facts"><time datetime="2025-07-07">7 Jul</time><a href="https://github.com/RealKai42/qwerty-learner/commit/64956578">64956578</a></div></li>
+<li id="update-1005"><div><b>Export every missed word</b> Exports now include the whole error book, not just the current page.</div><div class="facts"><time datetime="2025-07-07">7 Jul</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1005">#1005</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2025-03">
+<h3>March</h3>
+<div>
+<ul>
+<li id="update-a193b9f8"><div><b>Kaoyan hongbaoshu 2026</b> The 2026 Kaoyan hongbaoshu is added, with 4,858 words.</div><div class="facts"><time datetime="2025-03-07">7 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/commit/a193b9f8">a193b9f8</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2025-02">
+<h3>February</h3>
+<div>
+<ul>
+<li id="update-938"><div><b>JOIN IN and Shanghai grade 6</b> Cambridge JOIN IN and the new Shanghai grade 6 second volume, plus a fix to IELTS wang C11.</div><div class="facts"><time datetime="2025-02-25">25 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/938">#938</a><a href="https://github.com/RealKai42/qwerty-learner/pull/937">#937</a><span class="who"><a href="https://github.com/jp311">@jp311</a><a href="https://github.com/hippieZhou">@hippieZhou</a></span></div></li>
+<li id="update-54994b2b"><div><b>PTE and FCE phrases</b> One dictionary each of common PTE and FCE phrases.</div><div class="facts"><time datetime="2025-02-13">13 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/54994b2b">54994b2b</a></div></li>
+<li id="update-932"><div><b>wanglu 807 corrected</b> Spelling mistakes in IELTS wanglu 807 were fixed.</div><div class="facts"><time datetime="2025-02-04">4 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/932">#932</a><span class="who"><a href="https://github.com/5dplay">@5dplay</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2025-01">
+<h3>January</h3>
+<div>
+<article id="update-921"><div><h4>Six community dictionaries</h4><p>Three levels of very frequent words, Kaoyan shanguo 2025, Roger's Words and Kaoyan 926.</p></div><div class="facts"><time datetime="2025-01-21">21 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/pull/921">#921</a><a href="https://github.com/RealKai42/qwerty-learner/pull/863">#863</a><a href="https://github.com/RealKai42/qwerty-learner/pull/887">#887</a><a href="https://github.com/RealKai42/qwerty-learner/pull/899">#899</a><a href="https://github.com/RealKai42/qwerty-learner/pull/923">#923</a><span class="who"><a href="https://github.com/Clownlys">@Clownlys</a><a href="https://github.com/patient-fyd">@patient-fyd</a><a href="https://github.com/Wenrh2004">@Wenrh2004</a><a href="https://github.com/479dypeiyao">@479dypeiyao</a></span></div></article>
+<details><summary>7 smaller changes</summary>
+<ul>
+<li id="update-869"><div><b>Export the error book</b> Save missed words as Excel or TXT to print or review elsewhere.</div><div class="facts"><time datetime="2025-01-23">23 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/pull/869">#869</a><span class="who"><a href="https://github.com/ljt990218">@ljt990218</a></span></div></li>
+<li id="update-925"><div><b>New FLTRP grade 7, vol. 2</b> The new FLTRP grade 7 second volume, with 306 words.</div><div class="facts"><time datetime="2025-01-23">23 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/pull/925">#925</a><span class="who"><a href="https://github.com/angrykg">@angrykg</a></span></div></li>
+<li id="update-7afe0f7c"><div><b>PTE WFD frequent words</b> Frequent words for PTE Write From Dictation. Removed in April 2025.</div><div class="facts"><time datetime="2025-01-22">22 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/commit/7afe0f7c">7afe0f7c</a></div></li>
+<li id="update-902"><div><b>Four Rust dictionaries</b> Rust keywords, String, Vector and HashMap.</div><div class="facts"><time datetime="2025-01-22">22 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/pull/902">#902</a><span class="who"><a href="https://github.com/tendguo">@tendguo</a></span></div></li>
+<li id="update-866"><div><b>A batch of community fixes</b> Japanese, Kaoyan 2025 and other lists were corrected, and friend links are readable in dark mode.</div><div class="facts"><time datetime="2025-01-21">21 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/pull/866">#866</a><a href="https://github.com/RealKai42/qwerty-learner/pull/878">#878</a><a href="https://github.com/RealKai42/qwerty-learner/pull/882">#882</a><a href="https://github.com/RealKai42/qwerty-learner/pull/888">#888</a><a href="https://github.com/RealKai42/qwerty-learner/pull/914">#914</a><span class="who"><a href="https://github.com/0xAlbertChen">@0xAlbertChen</a><a href="https://github.com/zhenghaoyang24">@zhenghaoyang24</a><a href="https://github.com/hubingkang">@hubingkang</a><a href="https://github.com/xiaobinqt">@xiaobinqt</a><a href="https://github.com/ruirui-wang-study">@ruirui-wang-study</a></span></div></li>
+<li id="update-907"><div><b>IELTS listening in 19 days</b> The xdf IELTS listening course, split into 19 days.</div><div class="facts"><time datetime="2025-01-16">16 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/pull/907">#907</a><span class="who"><a href="https://github.com/chenting1">@chenting1</a><a href="https://github.com/104496727">@104496727</a></span></div></li>
+<li id="update-cca2e20e"><div><b>PET 2024</b> The 2024 PET word list is added, with 1,871 words.</div><div class="facts"><time datetime="2025-01-10">10 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/commit/cca2e20e">cca2e20e</a></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month people"><h3>New people</h3><p><a href="https://github.com/479dypeiyao">479dypeiyao</a>
+<a href="https://github.com/tendguo">tendguo</a>
+<a href="https://github.com/ElvisClaros">ElvisClaros</a>
+<a href="https://github.com/ruirui-wang-study">ruirui-wang-study</a>
+<a href="https://github.com/Clownlys">Clownlys</a>
+<a href="https://github.com/IvanTan15">IvanTan15</a>
+<a href="https://github.com/jp311">jp311</a>
+<a href="https://github.com/YuboSound">YuboSound</a>
+<a href="https://github.com/shicdev">shicdev</a>
+<a href="https://github.com/OrezzerO">OrezzerO</a>
+<a href="https://github.com/lesssweet121">lesssweet121</a>
+<a href="https://github.com/JayMeDotDot">JayMeDotDot</a>
+<a href="https://github.com/IVY-fyh">IVY-fyh</a>
+<a href="https://github.com/liuhangbin">liuhangbin</a>
+<a href="https://github.com/SpiffyEight77">SpiffyEight77</a></p></section>
+</div>
+</section>
+<section class="year" id="2024">
+<div class="wrap">
+<header><div><h2>2024</h2><p>Contributors brought Kazakh and Indonesian, and Japanese dictionaries gained Chinese definitions. Dictionaries grew from 253 to 332.</p></div><figure><div class="frame"><img src="../../changelog/p2024.webp" alt="“Hello” in Kazakh, 24 December 2024, from running that day’s code" width="1600" height="1000" loading="lazy" /></div><figcaption>“Hello” in Kazakh, 24 December 2024, from running that day’s code</figcaption></figure></header>
+<section class="month" id="2024-11">
+<h3>November</h3>
+<div>
+<ul>
+<li id="update-02ac8df3"><div><b>Friend link images fixed</b> Images on the friend links page load properly.</div><div class="facts"><time datetime="2024-11-09">9 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/commit/02ac8df3">02ac8df3</a><a href="https://github.com/RealKai42/qwerty-learner/commit/9370375f">9370375f</a></div></li>
+<li id="update-6061c4bb"><div><b>Friend links</b> A new page links to the author's blog, a podcast and another vocabulary app.</div><div class="facts"><time datetime="2024-11-01">1 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/commit/6061c4bb">6061c4bb</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2024-10">
+<h3>October</h3>
+<div>
+<ul>
+<li id="update-852"><div><b>Exams and contests</b> 2025 Kaoyan hongbaoshu, 3,000 Zhuanshengben words, new FLTRP grade 7 volume 1, and OI / XCPC contest terms.</div><div class="facts"><time datetime="2024-10-08">8 Oct</time><a href="https://github.com/RealKai42/qwerty-learner/pull/852">#852</a><a href="https://github.com/RealKai42/qwerty-learner/pull/854">#854</a><a href="https://github.com/RealKai42/qwerty-learner/pull/855">#855</a><a href="https://github.com/RealKai42/qwerty-learner/pull/857">#857</a><span class="who"><a href="https://github.com/eeseao">@eeseao</a><a href="https://github.com/usemain">@usemain</a><a href="https://github.com/hubingkang">@hubingkang</a><a href="https://github.com/angrykg">@angrykg</a><a href="https://github.com/shiquda">@shiquda</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2024-09">
+<h3>September</h3>
+<div>
+<article id="update-845"><div><h4>Indonesian arrives</h4><p>3,043 frequent Indonesian words are added.</p></div><div class="facts"><time datetime="2024-09-09">9 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/pull/845">#845</a><span class="who"><a href="https://github.com/zhuaiyi">@zhuaiyi</a></span></div></article>
+<details><summary>7 smaller changes</summary>
+<ul>
+<li id="update-cccccf71"><div><b>GitCode G-Star</b> The README lists the project as a graduate of GitCode's G-Star program.</div><div class="facts"><time datetime="2024-09-12">12 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/commit/cccccf71">cccccf71</a><a href="https://github.com/RealKai42/qwerty-learner/commit/92620a74">92620a74</a></div></li>
+<li id="update-9225776b"><div><b>IELTS 9988 updated</b> The IELTS 9988 wangyong dictionary was updated.</div><div class="facts"><time datetime="2024-09-09">9 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/commit/9225776b">9225776b</a><a href="https://github.com/RealKai42/qwerty-learner/commit/5b9062d4">5b9062d4</a></div></li>
+<li id="update-849"><div><b>IELTS listening in 18 days</b> IELTS listening words split into 18 days, one dictionary a day.</div><div class="facts"><time datetime="2024-09-09">9 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/pull/849">#849</a><a href="https://github.com/RealKai42/qwerty-learner/pull/850">#850</a><span class="who"><a href="https://github.com/104496727">@104496727</a><a href="https://github.com/chenting1">@chenting1</a></span></div></li>
+<li id="update-847"><div><b>An introduction for phones</b> Phone visitors now see an introduction to the site with pictures of its features.</div><div class="facts"><time datetime="2024-09-09">9 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/pull/847">#847</a><span class="who"><a href="https://github.com/rainnoon">@rainnoon</a></span></div></li>
+<li id="update-793"><div><b>Space no longer opens menus</b> Pressing space while typing leaves menus closed, and the start button says what it will do.</div><div class="facts"><time datetime="2024-09-09">9 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/pull/793">#793</a><a href="https://github.com/RealKai42/qwerty-learner/pull/788">#788</a><span class="who"><a href="https://github.com/rainnoon">@rainnoon</a><a href="https://github.com/JayChou404">@JayChou404</a></span></div></li>
+<li id="update-836"><div><b>Several lists corrected</b> IELTS wang C11, IELTS speaking 900 and the meanings of app and application were fixed.</div><div class="facts"><time datetime="2024-09-04">4 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/pull/836">#836</a><a href="https://github.com/RealKai42/qwerty-learner/pull/843">#843</a><a href="https://github.com/RealKai42/qwerty-learner/pull/844">#844</a><span class="who"><a href="https://github.com/Onion-L">@Onion-L</a><a href="https://github.com/hippieZhou">@hippieZhou</a></span></div></li>
+<li id="update-838"><div><b>Remove words you know</b> Delete a word from the error book once you have learned it.</div><div class="facts"><time datetime="2024-09-04">4 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/pull/838">#838</a><a href="https://github.com/RealKai42/qwerty-learner/pull/841">#841</a><a href="https://github.com/RealKai42/qwerty-learner/pull/842">#842</a><span class="who"><a href="https://github.com/rainnoon">@rainnoon</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2024-08">
+<h3>August</h3>
+<div>
+<ul>
+<li id="update-830"><div><b>RAZ, IELTS, GRE fixes</b> Errors in RAZ AA, IELTS speaking 900 and the GRE topic list were corrected.</div><div class="facts"><time datetime="2024-08-21">21 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/830">#830</a><a href="https://github.com/RealKai42/qwerty-learner/pull/834">#834</a><span class="who"><a href="https://github.com/wlbksy">@wlbksy</a><a href="https://github.com/hippieZhou">@hippieZhou</a></span></div></li>
+<li id="update-831"><div><b>Arduino</b> 78 common words for Arduino programming.</div><div class="facts"><time datetime="2024-08-21">21 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/831">#831</a><span class="who"><a href="https://github.com/fmeng">@fmeng</a></span></div></li>
+<li id="update-820"><div><b>Dictionary and error book</b> Spelling and invalid entries were fixed, a grade 1 volume loads, and the error book speaks again.</div><div class="facts"><time datetime="2024-08-14">14 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/820">#820</a><a href="https://github.com/RealKai42/qwerty-learner/pull/821">#821</a><a href="https://github.com/RealKai42/qwerty-learner/pull/824">#824</a><span class="who"><a href="https://github.com/HashCookie">@HashCookie</a><a href="https://github.com/winglechen">@winglechen</a><a href="https://github.com/baekilda">@baekilda</a></span></div></li>
+<li id="update-822"><div><b>Japanese README</b> A Japanese README helps readers in Japan get started.</div><div class="facts"><time datetime="2024-08-14">14 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/822">#822</a><span class="who"><a href="https://github.com/eltociear">@eltociear</a></span></div></li>
+<li id="update-810"><div><b>Beijing junior high</b> 1,844 words from Beijing junior high English.</div><div class="facts"><time datetime="2024-08-14">14 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/810">#810</a><span class="who"><a href="https://github.com/YingbingGit">@YingbingGit</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2024-07">
+<h3>July</h3>
+<div>
+<ul>
+<li id="update-811"><div><b>New Concept Book 1 fixed</b> Wrong words in New Concept English Book 1 were corrected.</div><div class="facts"><time datetime="2024-07-11">11 Jul</time><a href="https://github.com/RealKai42/qwerty-learner/pull/811">#811</a><span class="who"><a href="https://github.com/sankeyangshu">@sankeyangshu</a></span></div></li>
+<li id="update-c726aaef"><div><b>IELTS speaking 900</b> 900 IELTS speaking sentences for whole-sentence practice. Removed in December 2026.</div><div class="facts"><time datetime="2024-07-10">10 Jul</time><a href="https://github.com/RealKai42/qwerty-learner/commit/c726aaef">c726aaef</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2024-06">
+<h3>June</h3>
+<div>
+<article id="update-772"><div><h4>Kazakh arrives</h4><p>Kazakh basic 3,000 words, in Arabic-based and Cyrillic scripts.</p></div><div class="facts"><time datetime="2024-06-11">11 Jun</time><a href="https://github.com/RealKai42/qwerty-learner/pull/772">#772</a><span class="who"><a href="https://github.com/HerbertHe">@HerbertHe</a></span></div></article>
+<ul>
+<li id="update-802"><div><b>GRE 1500</b> The GRE 1,500 key words are added.</div><div class="facts"><time datetime="2024-06-24">24 Jun</time><a href="https://github.com/RealKai42/qwerty-learner/pull/802">#802</a><span class="who"><a href="https://github.com/Pupa-at-large">@Pupa-at-large</a></span></div></li>
+<li id="update-771"><div><b>Docker Compose setup</b> Self-hosting is simpler with a single Compose file.</div><div class="facts"><time datetime="2024-06-11">11 Jun</time><a href="https://github.com/RealKai42/qwerty-learner/pull/771">#771</a><span class="who"><a href="https://github.com/luojiyin1987">@luojiyin1987</a></span></div></li>
+<li id="update-795"><div><b>IELTS words in sentences</b> A list built from 100 sentences covering 7,000 IELTS words.</div><div class="facts"><time datetime="2024-06-11">11 Jun</time><a href="https://github.com/RealKai42/qwerty-learner/pull/795">#795</a><span class="who"><a href="https://github.com/sinjinshi">@sinjinshi</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2024-03">
+<h3>March</h3>
+<div>
+<article id="update-765"><div><h4>Japanese with Chinese</h4><p>Common words and N5 to N1 now come in six editions with Chinese meanings.</p></div><div class="facts"><time datetime="2024-03-27">27 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/pull/765">#765</a><span class="who"><a href="https://github.com/tplog">@tplog</a></span></div></article>
+<ul>
+<li id="update-769"><div><b>No stray downloads</b> Playing a word no longer triggers download managers.</div><div class="facts"><time datetime="2024-03-28">28 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/pull/769">#769</a><span class="who"><a href="https://github.com/grey6966">@grey6966</a></span></div></li>
+<li id="update-d8d4a1f3"><div><b>FLTRP New Start and GRE</b> Eight FLTRP New Start volumes for grades 3 to 6, plus GRE words grouped by topic.</div><div class="facts"><time datetime="2024-03-25">25 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/commit/d8d4a1f3">d8d4a1f3</a><a href="https://github.com/RealKai42/qwerty-learner/commit/5186eed7">5186eed7</a></div></li>
+<li id="update-762"><div><b>C# keywords and strings</b> Two C# dictionaries, keywords and the String API.</div><div class="facts"><time datetime="2024-03-11">11 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/pull/762">#762</a><span class="who"><a href="https://github.com/ihuadz">@ihuadz</a></span></div></li>
+<li id="update-c56d44f0"><div><b>Gaokao reading, listening</b> Frequent Gaokao reading words and common words for the listening and speaking test.</div><div class="facts"><time datetime="2024-03-09">9 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/commit/c56d44f0">c56d44f0</a><a href="https://github.com/RealKai42/qwerty-learner/commit/f2b13ef7">f2b13ef7</a></div></li>
+<li id="update-6ce88ffb"><div><b>PEP New Start, 12 volumes</b> PEP New Start for grades 1 to 6, plus English words for the bachelor's degree exam.</div><div class="facts"><time datetime="2024-03-06">6 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/commit/6ce88ffb">6ce88ffb</a><a href="https://github.com/RealKai42/qwerty-learner/commit/bb81b325">bb81b325</a><a href="https://github.com/RealKai42/qwerty-learner/commit/e8daba3d">e8daba3d</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2024-02">
+<h3>February</h3>
+<div>
+<ul>
+<li id="update-755"><div><b>Japanese word fixed</b> The spelling of the Japanese word for speech was corrected.</div><div class="facts"><time datetime="2024-02-24">24 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/755">#755</a><span class="who"><a href="https://github.com/Oshibuki">@Oshibuki</a></span></div></li>
+<li id="update-c74c0438"><div><b>More from the author</b> An author button leads to an introduction and other projects.</div><div class="facts"><time datetime="2024-02-20">20 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/c74c0438">c74c0438</a></div></li>
+<li id="update-741"><div><b>Tab to see the meaning</b> When meanings are hidden, hold Tab to take a look.</div><div class="facts"><time datetime="2024-02-17">17 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/741">#741</a><span class="who"><a href="https://github.com/EnochGao">@EnochGao</a></span></div></li>
+<li id="update-f3287267"><div><b>Zhuanchaben words</b> 3,217 words for the Guangdong college transfer exam.</div><div class="facts"><time datetime="2024-02-15">15 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/f3287267">f3287267</a><a href="https://github.com/RealKai42/qwerty-learner/commit/ccda6222">ccda6222</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2024-01">
+<h3>January</h3>
+<div>
+<ul>
+<li id="update-735"><div><b>Kanji in the word list</b> Japanese words in the side list now show their original text.</div><div class="facts"><time datetime="2024-01-21">21 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/pull/735">#735</a><span class="who"><a href="https://github.com/Tubring25">@Tubring25</a></span></div></li>
+<li id="update-db5bf54c"><div><b>13 Jijiao textbooks</b> Jijiao textbooks from grade 3 to grade 9, 13 volumes in all.</div><div class="facts"><time datetime="2024-01-20">20 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/commit/db5bf54c">db5bf54c</a></div></li>
+<li id="update-6809c36c"><div><b>KET</b> Vocabulary for the Cambridge KET exam is added.</div><div class="facts"><time datetime="2024-01-20">20 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/commit/6809c36c">6809c36c</a><a href="https://github.com/RealKai42/qwerty-learner/commit/432caa0f">432caa0f</a></div></li>
+<li id="update-738"><div><b>IELTS reading and listening</b> IELTS reading 538 test points and wanglu 807 listening. The reading list was removed in April 2025.</div><div class="facts"><time datetime="2024-01-14">14 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/pull/738">#738</a><span class="who"><a href="https://github.com/HashCookie">@HashCookie</a></span></div></li>
+<li id="update-731"><div><b>Grade 6 volume 2 opens</b> The second FLTRP grade 6 volume can be selected again.</div><div class="facts"><time datetime="2024-01-01">1 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/pull/731">#731</a><span class="who"><a href="https://github.com/aalexlin">@aalexlin</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month people"><h3>New people</h3><p><a href="https://github.com/aalexlin">aalexlin</a>
+<a href="https://github.com/rubickecho">rubickecho</a>
+<a href="https://github.com/EnochGao">EnochGao</a>
+<a href="https://github.com/Oshibuki">Oshibuki</a>
+<a href="https://github.com/ihuadz">ihuadz</a>
+<a href="https://github.com/tplog">tplog</a>
+<a href="https://github.com/grey6966">grey6966</a>
+<a href="https://github.com/rainnoon">rainnoon</a>
+<a href="https://github.com/sinjinshi">sinjinshi</a>
+<a href="https://github.com/JayChou404">JayChou404</a>
+<a href="https://github.com/lofiski">lofiski</a>
+<a href="https://github.com/luojiyin1987">luojiyin1987</a>
+<a href="https://github.com/HerbertHe">HerbertHe</a>
+<a href="https://github.com/Pupa-at-large">Pupa-at-large</a>
+<a href="https://github.com/sankeyangshu">sankeyangshu</a>
+<a href="https://github.com/YingbingGit">YingbingGit</a>
+<a href="https://github.com/winglechen">winglechen</a>
+<a href="https://github.com/baekilda">baekilda</a>
+<a href="https://github.com/wlbksy">wlbksy</a>
+<a href="https://github.com/fmeng">fmeng</a>
+<a href="https://github.com/hippieZhou">hippieZhou</a>
+<a href="https://github.com/Onion-L">Onion-L</a>
+<a href="https://github.com/zhuaiyi">zhuaiyi</a>
+<a href="https://github.com/104496727">104496727</a>
+<a href="https://github.com/chenting1">chenting1</a>
+<a href="https://github.com/eeseao">eeseao</a>
+<a href="https://github.com/usemain">usemain</a>
+<a href="https://github.com/hubingkang">hubingkang</a>
+<a href="https://github.com/angrykg">angrykg</a>
+<a href="https://github.com/shiquda">shiquda</a>
+<a href="https://github.com/ljt990218">ljt990218</a>
+<a href="https://github.com/patient-fyd">patient-fyd</a>
+<a href="https://github.com/0xAlbertChen">0xAlbertChen</a>
+<a href="https://github.com/zhenghaoyang24">zhenghaoyang24</a>
+<a href="https://github.com/Wenrh2004">Wenrh2004</a>
+<a href="https://github.com/xiaobinqt">xiaobinqt</a></p></section>
+</div>
+</section>
+<section class="year" id="2023">
+<div class="wrap">
+<header><div><h2>2023</h2><p>Practice records began to be saved, and statistics, the error book and review followed. Dictionaries grew from 108 to 253.</p></div><figure><div class="frame"><img src="../../changelog/p2023.webp" alt="The dictionary gallery, 25 December 2023, from running that day’s code" width="1600" height="1000" loading="lazy" /></div><figcaption>The dictionary gallery, 25 December 2023, from running that day’s code</figcaption></figure></header>
+<section class="month" id="2023-12">
+<h3>December</h3>
+<div>
+<article id="update-728"><div><h4>Review your mistakes</h4><p>Review missed words for any dictionary, with chapters, mistakes and figures in its details.</p></div><div class="facts"><time datetime="2023-12-25">25 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/728">#728</a><span class="who"><a href="https://github.com/WilliamYPY">@WilliamYPY</a></span></div></article>
+<ul>
+<li id="update-722"><div><b>Results and tips fixed</b> The result screen and word tips are no longer covered, and oddly formatted meanings still open.</div><div class="facts"><time datetime="2023-12-25">25 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/722">#722</a><a href="https://github.com/RealKai42/qwerty-learner/pull/724">#724</a><span class="who"><a href="https://github.com/yanquanfahei">@yanquanfahei</a></span></div></li>
+<li id="update-727"><div><b>IELTS 9988 and CEFR levels</b> IELTS 9988 wangyong, plus words for levels B1, B2 and C1.</div><div class="facts"><time datetime="2023-12-22">22 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/727">#727</a><a href="https://github.com/RealKai42/qwerty-learner/pull/723">#723</a><span class="who"><a href="https://github.com/HashCookie">@HashCookie</a></span></div></li>
+<li id="update-718"><div><b>Spelling fixes</b> Spelling mistakes in the dictionaries were corrected.</div><div class="facts"><time datetime="2023-12-08">8 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/718">#718</a><span class="who"><a href="https://github.com/ImSingee">@ImSingee</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2023-11">
+<h3>November</h3>
+<div>
+<article id="update-705"><div><h4>Switch chapters up top</h4><p>Change chapters from the toolbar without returning to the Gallery.</p></div><div class="facts"><time datetime="2023-11-25">25 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/705">#705</a><span class="who"><a href="https://github.com/zilan920">@zilan920</a></span></div></article>
+<article id="update-d07c0eba"><div><h4>30 RAZ dictionaries</h4><p>All 29 RAZ reading levels, AA to Z2, plus one combined list.</p></div><div class="facts"><time datetime="2023-11-12">12 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/commit/d07c0eba">d07c0eba</a></div></article>
+<details><summary>10 smaller changes</summary>
+<ul>
+<li id="update-716"><div><b>A desktop build</b> The source can be packaged as a desktop app for anyone who prefers a separate window.</div><div class="facts"><time datetime="2023-11-30">30 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/716">#716</a><span class="who"><a href="https://github.com/litongjava">@litongjava</a></span></div></li>
+<li id="update-b42609af"><div><b>VOA basic words</b> 1,505 basic words from VOA Special English.</div><div class="facts"><time datetime="2023-11-28">28 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/commit/b42609af">b42609af</a><a href="https://github.com/RealKai42/qwerty-learner/commit/d089910f">d089910f</a></div></li>
+<li id="update-607"><div><b>One-step install scripts</b> Scripts for Windows and macOS install and open the site on your own computer.</div><div class="facts"><time datetime="2023-11-27">27 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/607">#607</a><a href="https://github.com/RealKai42/qwerty-learner/pull/674">#674</a><a href="https://github.com/RealKai42/qwerty-learner/pull/715">#715</a><span class="who"><a href="https://github.com/niltor">@niltor</a><a href="https://github.com/iewnfod">@iewnfod</a></span></div></li>
+<li id="update-711"><div><b>Kanji for neighboring words</b> The previous and next words now show kanji as well as romaji.</div><div class="facts"><time datetime="2023-11-25">25 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/711">#711</a><span class="who"><a href="https://github.com/Tubring25">@Tubring25</a></span></div></li>
+<li id="update-0b14802c"><div><b>IELTS wanglu and real</b> IELTS wanglu 807, plus IELTS real frequent words and volumes 1 to 5.</div><div class="facts"><time datetime="2023-11-25">25 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/commit/0b14802c">0b14802c</a><a href="https://github.com/RealKai42/qwerty-learner/commit/1c2348a6">1c2348a6</a></div></li>
+<li id="update-692"><div><b>Exam list corrections</b> Self-study words were fixed, conservative regained its meaning, and exports include definitions.</div><div class="facts"><time datetime="2023-11-19">19 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/692">#692</a><a href="https://github.com/RealKai42/qwerty-learner/pull/696">#696</a><a href="https://github.com/RealKai42/qwerty-learner/pull/699">#699</a><a href="https://github.com/RealKai42/qwerty-learner/pull/706">#706</a><span class="who"><a href="https://github.com/HashCookie">@HashCookie</a><a href="https://github.com/pisces34">@pisces34</a><a href="https://github.com/Hemomoo">@Hemomoo</a><a href="https://github.com/NoManPlay">@NoManPlay</a></span></div></li>
+<li id="update-698"><div><b>FLTRP primary, 12 volumes</b> FLTRP primary textbooks for grades 1 to 6, two volumes each.</div><div class="facts"><time datetime="2023-11-15">15 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/698">#698</a><a href="https://github.com/RealKai42/qwerty-learner/pull/701">#701</a><a href="https://github.com/RealKai42/qwerty-learner/pull/702">#702</a><a href="https://github.com/RealKai42/qwerty-learner/pull/703">#703</a><span class="who"><a href="https://github.com/HashCookie">@HashCookie</a></span></div></li>
+<li id="update-697"><div><b>Shortcut hint for sound</b> Hover over the sound button to see its shortcut.</div><div class="facts"><time datetime="2023-11-12">12 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/697">#697</a><span class="who"><a href="https://github.com/Soya-xy">@Soya-xy</a></span></div></li>
+<li id="update-a3885d49"><div><b>Fewer donation reminders</b> Each person sees the donation card at most once every 60 days.</div><div class="facts"><time datetime="2023-11-10">10 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/commit/a3885d49">a3885d49</a></div></li>
+<li id="update-17a8b38a"><div><b>IELTS listening by heqiong</b> The heqiong list of must-know IELTS listening words is added.</div><div class="facts"><time datetime="2023-11-02">2 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/commit/17a8b38a">17a8b38a</a></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2023-10">
+<h3>October</h3>
+<div>
+<article id="update-675"><div><h4>Four GRE dictionaries</h4><p>GRE3000, the Zai Yao Ni Ming 3000, equivalent words and past-question words.</p></div><div class="facts"><time datetime="2023-10-25">25 Oct</time><a href="https://github.com/RealKai42/qwerty-learner/pull/675">#675</a><a href="https://github.com/RealKai42/qwerty-learner/pull/683">#683</a><a href="https://github.com/RealKai42/qwerty-learner/pull/684">#684</a><a href="https://github.com/RealKai42/qwerty-learner/pull/687">#687</a><span class="who"><a href="https://github.com/qiqi0606">@qiqi0606</a><a href="https://github.com/Xinyuan-HAO">@Xinyuan-HAO</a></span></div></article>
+<details><summary>7 smaller changes</summary>
+<ul>
+<li id="update-677"><div><b>Donation reminder</b> After practising for a while, you may be invited to support the project.</div><div class="facts"><time datetime="2023-10-18">18 Oct</time><a href="https://github.com/RealKai42/qwerty-learner/pull/677">#677</a><a href="https://github.com/RealKai42/qwerty-learner/pull/680">#680</a></div></li>
+<li id="update-b25221cf"><div><b>Kids C++ and dark theme</b> The C++ dictionary for kids loads again, and dark mode displays correctly.</div><div class="facts"><time datetime="2023-10-15">15 Oct</time><a href="https://github.com/RealKai42/qwerty-learner/commit/b25221cf">b25221cf</a><a href="https://github.com/RealKai42/qwerty-learner/commit/f726091d">f726091d</a></div></li>
+<li id="update-671"><div><b>Three self-study lists</b> Self-study exam words: 1,800 frequent words, English II frequent words, and English II in full.</div><div class="facts"><time datetime="2023-10-13">13 Oct</time><a href="https://github.com/RealKai42/qwerty-learner/pull/671">#671</a><a href="https://github.com/RealKai42/qwerty-learner/pull/672">#672</a><span class="who"><a href="https://github.com/HashCookie">@HashCookie</a></span></div></li>
+<li id="update-4bef1bce"><div><b>Oxford 3000</b> The Oxford 3000 list is added, starting with 1,342 words.</div><div class="facts"><time datetime="2023-10-08">8 Oct</time><a href="https://github.com/RealKai42/qwerty-learner/commit/4bef1bce">4bef1bce</a></div></li>
+<li id="update-667"><div><b>Clearer bookmark card</b> The bookmark reminder has a new look, and several dictionaries were corrected.</div><div class="facts"><time datetime="2023-10-07">7 Oct</time><a href="https://github.com/RealKai42/qwerty-learner/pull/667">#667</a><a href="https://github.com/RealKai42/qwerty-learner/pull/668">#668</a><span class="who"><a href="https://github.com/CLDXiang">@CLDXiang</a><a href="https://github.com/NoManPlay">@NoManPlay</a></span></div></li>
+<li id="update-665"><div><b>Four PTE xingji lists</b> PTE xingji basic, advanced, reading and listening words.</div><div class="facts"><time datetime="2023-10-05">5 Oct</time><a href="https://github.com/RealKai42/qwerty-learner/pull/665">#665</a><span class="who"><a href="https://github.com/HashCookie">@HashCookie</a></span></div></li>
+<li id="update-657"><div><b>Yilin senior high 1 to 3</b> Three compulsory Yilin senior high books are added, and words that could not be typed were fixed.</div><div class="facts"><time datetime="2023-10-03">3 Oct</time><a href="https://github.com/RealKai42/qwerty-learner/pull/657">#657</a><a href="https://github.com/RealKai42/qwerty-learner/pull/660">#660</a><a href="https://github.com/RealKai42/qwerty-learner/pull/662">#662</a><a href="https://github.com/RealKai42/qwerty-learner/pull/664">#664</a><span class="who"><a href="https://github.com/yeshuchen">@yeshuchen</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2023-09">
+<h3>September</h3>
+<div>
+<ul>
+<li id="update-650"><div><b>First word speaks again</b> The first word of the next chapter is now pronounced.</div><div class="facts"><time datetime="2023-09-18">18 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/pull/650">#650</a><span class="who"><a href="https://github.com/NoManPlay">@NoManPlay</a></span></div></li>
+<li id="update-643"><div><b>Two IELTS dictionaries</b> Yaquan IELTS core words and the IELTS Vocabulary Bible list are added.</div><div class="facts"><time datetime="2023-09-15">15 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/pull/643">#643</a><a href="https://github.com/RealKai42/qwerty-learner/pull/652">#652</a><span class="who"><a href="https://github.com/HashCookie">@HashCookie</a></span></div></li>
+<li id="update-620"><div><b>Phonetics in 90+ books</b> Phonetics were updated across more than 90 dictionaries, and a shortcut conflict was fixed.</div><div class="facts"><time datetime="2023-09-08">8 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/pull/620">#620</a><a href="https://github.com/RealKai42/qwerty-learner/pull/640">#640</a><span class="who"><a href="https://github.com/supermanklk">@supermanklk</a><a href="https://github.com/MarushiruDonato">@MarushiruDonato</a></span></div></li>
+<li id="update-633"><div><b>Sound on error cards</b> Error cards gain a sound button, and IELTS listening scene words were corrected.</div><div class="facts"><time datetime="2023-09-07">7 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/pull/633">#633</a><a href="https://github.com/RealKai42/qwerty-learner/pull/611">#611</a><span class="who"><a href="https://github.com/Silence-dream">@Silence-dream</a><a href="https://github.com/nazhenhuiyi">@nazhenhuiyi</a></span></div></li>
+<li id="update-618"><div><b>Reading and English II</b> Reading Explorer 3 and the Kaoyan English II word list are added.</div><div class="facts"><time datetime="2023-09-03">3 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/pull/618">#618</a><a href="https://github.com/RealKai42/qwerty-learner/pull/619">#619</a><span class="who"><a href="https://github.com/CodeLancerA">@CodeLancerA</a><a href="https://github.com/HashCookie">@HashCookie</a></span></div></li>
+<li id="update-610"><div><b>Tab to see the answer</b> Stuck in dictation? Hold Tab to reveal the full word.</div><div class="facts"><time datetime="2023-09-03">3 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/pull/610">#610</a><span class="who"><a href="https://github.com/supermanklk">@supermanklk</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2023-08">
+<h3>August</h3>
+<div>
+<article id="update-584" class="milestone"><div><h4>The error book</h4><p>Missed words are collected with a count. Open one to see its meaning and hear it.</p></div><div class="facts"><time datetime="2023-08-19">19 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/584">#584</a><a href="https://github.com/RealKai42/qwerty-learner/pull/587">#587</a></div></article>
+<details><summary>18 smaller changes</summary>
+<ul>
+<li id="update-606"><div><b>Go dictionaries</b> Two dictionaries for Go keywords and built-in functions.</div><div class="facts"><time datetime="2023-08-30">30 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/606">#606</a><span class="who"><a href="https://github.com/a67793581">@a67793581</a></span></div></li>
+<li id="update-604"><div><b>TOEFL by zhanghongyan</b> The zhanghongyan TOEFL vocabulary is added, with 4,035 words.</div><div class="facts"><time datetime="2023-08-29">29 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/604">#604</a><span class="who"><a href="https://github.com/NoManPlay">@NoManPlay</a></span></div></li>
+<li id="update-f8cdf2c8"><div><b>Function keys ignored</b> Volume, brightness and other function keys no longer count as input.</div><div class="facts"><time datetime="2023-08-26">26 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/commit/f8cdf2c8">f8cdf2c8</a><span class="who"><span>@Dalufishe</span></span></div></li>
+<li id="update-599"><div><b>Hear words in the list</b> Click any word in the word list to hear it.</div><div class="facts"><time datetime="2023-08-24">24 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/599">#599</a><span class="who"><a href="https://github.com/Kusou1">@Kusou1</a></span></div></li>
+<li id="update-594"><div><b>TOEIC, Oxford 5000, roots</b> TOEIC vocabulary, Oxford 5000 and a dictionary of Webster word roots.</div><div class="facts"><time datetime="2023-08-23">23 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/594">#594</a><a href="https://github.com/RealKai42/qwerty-learner/pull/597">#597</a><span class="who"><a href="https://github.com/NoManPlay">@NoManPlay</a></span></div></li>
+<li id="update-596"><div><b>Docker builds again</b> A broken build was fixed and the image is now smaller.</div><div class="facts"><time datetime="2023-08-22">22 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/596">#596</a><span class="who"><a href="https://github.com/KevinYouu">@KevinYouu</a></span></div></li>
+<li id="update-29ebaf7f"><div><b>Browser extension warning</b> After repeated failed input, a note says a browser extension may be interfering.</div><div class="facts"><time datetime="2023-08-22">22 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/commit/29ebaf7f">29ebaf7f</a><a href="https://github.com/RealKai42/qwerty-learner/commit/174f7e22">174f7e22</a></div></li>
+<li id="update-589"><div><b>Macmillan 7000</b> The Macmillan 7000 list is added, with 6,268 words.</div><div class="facts"><time datetime="2023-08-21">21 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/589">#589</a><span class="who"><a href="https://github.com/reeswell">@reeswell</a></span></div></li>
+<li id="update-5f531f4e"><div><b>Opens on phones again</b> An error that appeared on mobile devices was fixed.</div><div class="facts"><time datetime="2023-08-19">19 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/commit/5f531f4e">5f531f4e</a><a href="https://github.com/RealKai42/qwerty-learner/commit/67ef5a61">67ef5a61</a></div></li>
+<li id="update-705e7944"><div><b>New Concept, new edition</b> All four books of the newer New Concept English edition are added.</div><div class="facts"><time datetime="2023-08-16">16 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/commit/705e7944">705e7944</a></div></li>
+<li id="update-582"><div><b>More phonetics</b> More than ten dictionaries gained phonetics, and New Concept Book 1 was corrected.</div><div class="facts"><time datetime="2023-08-15">15 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/582">#582</a><a href="https://github.com/RealKai42/qwerty-learner/pull/583">#583</a><span class="who"><a href="https://github.com/Jasonw372">@Jasonw372</a></span></div></li>
+<li id="update-581"><div><b>IELTS listening scenes</b> 1,207 words grouped around IELTS listening situations.</div><div class="facts"><time datetime="2023-08-14">14 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/581">#581</a><span class="who"><a href="https://github.com/Jasonw372">@Jasonw372</a></span></div></li>
+<li id="update-579"><div><b>Adjustable font size</b> Set the size of the word and its meaning.</div><div class="facts"><time datetime="2023-08-12">12 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/579">#579</a><span class="who"><a href="https://github.com/TaksonyL">@TaksonyL</a></span></div></li>
+<li id="update-576"><div><b>IELTS complete</b> The full IELTS list in shuffled and ordered versions, 9,389 words each.</div><div class="facts"><time datetime="2023-08-07">7 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/576">#576</a><span class="who"><a href="https://github.com/Jasonw372">@Jasonw372</a></span></div></li>
+<li id="update-571"><div><b>See which keys you miss</b> Statistics gains a keyboard chart that shades the keys you miss most.</div><div class="facts"><time datetime="2023-08-05">5 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/571">#571</a><span class="who"><a href="https://github.com/NoManPlay">@NoManPlay</a></span></div></li>
+<li id="update-515"><div><b>Export a chapter</b> Save a chapter's words and mistakes as an Excel file from the result screen.</div><div class="facts"><time datetime="2023-08-05">5 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/515">#515</a><span class="who"><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></li>
+<li id="update-574"><div><b>Japanese dictionaries fixed</b> Errors in the Japanese dictionaries and the phonetics of utilise were corrected.</div><div class="facts"><time datetime="2023-08-05">5 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/574">#574</a><a href="https://github.com/RealKai42/qwerty-learner/pull/575">#575</a><span class="who"><a href="https://github.com/Jasonw372">@Jasonw372</a><a href="https://github.com/EriksYang">@EriksYang</a></span></div></li>
+<li id="update-570"><div><b>Machine learning words</b> Two specialist dictionaries, one for machine learning and one for scientific research.</div><div class="facts"><time datetime="2023-08-03">3 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/570">#570</a><span class="who"><a href="https://github.com/anthonyhuanggr">@anthonyhuanggr</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2023-07">
+<h3>July</h3>
+<div>
+<article id="update-545" class="milestone"><div><h4>Statistics</h4><p>A heatmap and charts show how much you practice each day and how speed and accuracy change.</p></div><div class="facts"><time datetime="2023-07-25">25 Jul</time><a href="https://github.com/RealKai42/qwerty-learner/pull/545">#545</a><a href="https://github.com/RealKai42/qwerty-learner/pull/561">#561</a><span class="who"><a href="https://github.com/NoManPlay">@NoManPlay</a></span></div></article>
+<details><summary>7 smaller changes</summary>
+<ul>
+<li id="update-565"><div><b>Zhuanshengben words</b> 3,692 words for the college-to-bachelor's upgrade exam.</div><div class="facts"><time datetime="2023-07-25">25 Jul</time><a href="https://github.com/RealKai42/qwerty-learner/pull/565">#565</a><span class="who"><a href="https://github.com/zhaoygcq">@zhaoygcq</a></span></div></li>
+<li id="update-564"><div><b>Garbled Chinese fixed</b> Chinese text that showed as garbled characters was repaired.</div><div class="facts"><time datetime="2023-07-21">21 Jul</time><a href="https://github.com/RealKai42/qwerty-learner/pull/564">#564</a><span class="who"><a href="https://github.com/zqqcee">@zqqcee</a></span></div></li>
+<li id="update-562"><div><b>CET memory-aid lists</b> Two CET-4 and CET-6 dictionaries built around quick memorization.</div><div class="facts"><time datetime="2023-07-20">20 Jul</time><a href="https://github.com/RealKai42/qwerty-learner/pull/562">#562</a><span class="who"><a href="https://github.com/Jasonw372">@Jasonw372</a></span></div></li>
+<li id="update-555"><div><b>No bookmark card on phones</b> The bookmark reminder is hidden on narrow screens so it does not cover content.</div><div class="facts"><time datetime="2023-07-16">16 Jul</time><a href="https://github.com/RealKai42/qwerty-learner/pull/555">#555</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></li>
+<li id="update-552"><div><b>Kaoyan hongbaoshu 2024</b> The 2024 Kaoyan hongbaoshu must-know words, in two volumes.</div><div class="facts"><time datetime="2023-07-14">14 Jul</time><a href="https://github.com/RealKai42/qwerty-learner/pull/552">#552</a><span class="who"><a href="https://github.com/Saltdust29">@Saltdust29</a></span></div></li>
+<li id="update-541"><div><b>Buttons and names fit</b> The pronunciation button grows with its text, and long text on dictionary cards displays neatly.</div><div class="facts"><time datetime="2023-07-13">13 Jul</time><a href="https://github.com/RealKai42/qwerty-learner/pull/541">#541</a><a href="https://github.com/RealKai42/qwerty-learner/pull/551">#551</a><span class="who"><a href="https://github.com/accxiong">@accxiong</a><a href="https://github.com/unimu-cic">@unimu-cic</a></span></div></li>
+<li id="update-550"><div><b>Longman Communication 3000</b> Longman's list of common spoken and written words is added, with 3,168 entries.</div><div class="facts"><time datetime="2023-07-10">10 Jul</time><a href="https://github.com/RealKai42/qwerty-learner/pull/550">#550</a><span class="who"><a href="https://github.com/unimu-cic">@unimu-cic</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2023-06">
+<h3>June</h3>
+<div>
+<article id="update-523"><div><h4>Four kinds of dictation</h4><p>Hide the whole word, only the vowels, only the consonants, or letters at random.</p></div><div class="facts"><time datetime="2023-06-10">10 Jun</time><a href="https://github.com/RealKai42/qwerty-learner/pull/523">#523</a><span class="who"><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></article>
+<ul>
+<li id="update-543"><div><b>FLTRP senior high 1 and 2</b> The first two compulsory FLTRP senior high textbooks are added.</div><div class="facts"><time datetime="2023-06-26">26 Jun</time><a href="https://github.com/RealKai42/qwerty-learner/pull/543">#543</a><span class="who"><a href="https://github.com/zhang-yunqi">@zhang-yunqi</a></span></div></li>
+<li id="update-acc1d26f"><div><b>Dictation off by default</b> The site now opens with words visible instead of in dictation mode.</div><div class="facts"><time datetime="2023-06-23">23 Jun</time><a href="https://github.com/RealKai42/qwerty-learner/commit/acc1d26f">acc1d26f</a></div></li>
+<li id="update-533"><div><b>Meanings and PTE phonetics</b> Wrong meanings and garbled characters were fixed, and PTE words gained phonetics.</div><div class="facts"><time datetime="2023-06-21">21 Jun</time><a href="https://github.com/RealKai42/qwerty-learner/pull/533">#533</a><a href="https://github.com/RealKai42/qwerty-learner/pull/534">#534</a><a href="https://github.com/RealKai42/qwerty-learner/pull/538">#538</a><span class="who"><a href="https://github.com/Hemomoo">@Hemomoo</a><a href="https://github.com/faintout">@faintout</a><a href="https://github.com/Jasonw372">@Jasonw372</a></span></div></li>
+<li id="update-537"><div><b>COCA 20,000</b> Vocabulary from the COCA corpus is added, with 20,199 words.</div><div class="facts"><time datetime="2023-06-17">17 Jun</time><a href="https://github.com/RealKai42/qwerty-learner/pull/537">#537</a><span class="who"><a href="https://github.com/Jasonw372">@Jasonw372</a></span></div></li>
+<li id="update-525"><div><b>A note for zero mistakes</b> The result screen has its own line for a perfect chapter, and settings scroll better.</div><div class="facts"><time datetime="2023-06-09">9 Jun</time><a href="https://github.com/RealKai42/qwerty-learner/pull/525">#525</a><a href="https://github.com/RealKai42/qwerty-learner/pull/529">#529</a><span class="who"><a href="https://github.com/lsdsjy">@lsdsjy</a><a href="https://github.com/JunJD">@JunJD</a></span></div></li>
+<li id="update-524"><div><b>Exam and professional words</b> CET-4/6-Sub, two Kaoyan books, Gaokao and Zhongkao core words, plus computing and architecture.</div><div class="facts"><time datetime="2023-06-09">9 Jun</time><a href="https://github.com/RealKai42/qwerty-learner/pull/524">#524</a><a href="https://github.com/RealKai42/qwerty-learner/pull/527">#527</a><span class="who"><a href="https://github.com/Jasonw372">@Jasonw372</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2023-05">
+<h3>May</h3>
+<div>
+<article id="update-500"><div><h4>Kana for Japanese</h4><p>Japanese dictionaries now show the original text with kana readings alongside the romaji.</p></div><div class="facts"><time datetime="2023-05-28">28 May</time><a href="https://github.com/RealKai42/qwerty-learner/pull/500">#500</a><a href="https://github.com/RealKai42/qwerty-learner/pull/517">#517</a><span class="who"><a href="https://github.com/AlphaBoom">@AlphaBoom</a></span></div></article>
+<article id="update-477"><div><h4>Word list</h4><p>Open a side panel to see every word in the chapter. Practice pauses while it is open.</p></div><div class="facts"><time datetime="2023-05-17">17 May</time><a href="https://github.com/RealKai42/qwerty-learner/pull/477">#477</a><span class="who"><a href="https://github.com/Deuscx">@Deuscx</a></span></div></article>
+<article id="update-474"><div><h4>Previous and next words</h4><p>The neighboring words appear on both sides. Click them or use shortcuts to jump.</p></div><div class="facts"><time datetime="2023-05-15">15 May</time><a href="https://github.com/RealKai42/qwerty-learner/pull/474">#474</a><a href="https://github.com/RealKai42/qwerty-learner/pull/472">#472</a><span class="who"><a href="https://github.com/DesnLee">@DesnLee</a><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></article>
+<article id="update-447"><div><h4>Choose your key sound</h4><p>Pick the keyboard sound you like from several in settings.</p></div><div class="facts"><time datetime="2023-05-13">13 May</time><a href="https://github.com/RealKai42/qwerty-learner/pull/447">#447</a><span class="who"><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></article>
+<details><summary>16 smaller changes</summary>
+<ul>
+<li id="update-503"><div><b>Overlapping panels fixed</b> Menus, the word list and the bookmark card no longer cover each other, and chapter selection is correct.</div><div class="facts"><time datetime="2023-05-26">26 May</time><a href="https://github.com/RealKai42/qwerty-learner/pull/503">#503</a><a href="https://github.com/RealKai42/qwerty-learner/pull/506">#506</a><a href="https://github.com/RealKai42/qwerty-learner/pull/501">#501</a><a href="https://github.com/RealKai42/qwerty-learner/pull/486">#486</a><a href="https://github.com/RealKai42/qwerty-learner/pull/513">#513</a><span class="who"><a href="https://github.com/Hemomoo">@Hemomoo</a><a href="https://github.com/lete114">@lete114</a><a href="https://github.com/mizuo4">@mizuo4</a><a href="https://github.com/MarushiruDonato">@MarushiruDonato</a></span></div></li>
+<li id="update-509"><div><b>Confetti at the finish</b> Confetti falls when you finish a chapter.</div><div class="facts"><time datetime="2023-05-26">26 May</time><a href="https://github.com/RealKai42/qwerty-learner/pull/509">#509</a><span class="who"><a href="https://github.com/hidaviddong">@hidaviddong</a></span></div></li>
+<li id="update-485"><div><b>Choose repeat count</b> Set how many times each word repeats before the next one.</div><div class="facts"><time datetime="2023-05-23">23 May</time><a href="https://github.com/RealKai42/qwerty-learner/pull/485">#485</a><span class="who"><a href="https://github.com/hidaviddong">@hidaviddong</a></span></div></li>
+<li id="update-499"><div><b>Quicker next pronunciation</b> The next word's audio loads in advance, and nothing plays before you start.</div><div class="facts"><time datetime="2023-05-22">22 May</time><a href="https://github.com/RealKai42/qwerty-learner/pull/499">#499</a><a href="https://github.com/RealKai42/qwerty-learner/pull/505">#505</a><span class="who"><a href="https://github.com/ktKongTong">@ktKongTong</a><a href="https://github.com/lete114">@lete114</a></span></div></li>
+<li id="update-502"><div><b>Frequent Japanese words</b> Four dictionaries of frequent words for N1, N2, N3, and N4 with N5.</div><div class="facts"><time datetime="2023-05-22">22 May</time><a href="https://github.com/RealKai42/qwerty-learner/pull/502">#502</a><a href="https://github.com/RealKai42/qwerty-learner/pull/504">#504</a><span class="who"><a href="https://github.com/Tubring25">@Tubring25</a></span></div></li>
+<li id="update-409"><div><b>Meanings read aloud</b> Your browser can now read the Chinese meaning as well as the word.</div><div class="facts"><time datetime="2023-05-18">18 May</time><a href="https://github.com/RealKai42/qwerty-learner/pull/409">#409</a><a href="https://github.com/RealKai42/qwerty-learner/pull/498">#498</a><span class="who"><a href="https://github.com/Lv777F">@Lv777F</a><a href="https://github.com/TaksonyL">@TaksonyL</a></span></div></li>
+<li id="update-9a03a0c9"><div><b>Next word hidden</b> Dictation mode no longer reveals the next word early.</div><div class="facts"><time datetime="2023-05-17">17 May</time><a href="https://github.com/RealKai42/qwerty-learner/commit/9a03a0c9">9a03a0c9</a></div></li>
+<li id="update-490"><div><b>Japanese pronunciation fixed</b> Some Japanese words were read incorrectly and now sound right.</div><div class="facts"><time datetime="2023-05-17">17 May</time><a href="https://github.com/RealKai42/qwerty-learner/pull/490">#490</a><span class="who"><a href="https://github.com/skadandy">@skadandy</a></span></div></li>
+<li id="update-488"><div><b>Restart and pause screen</b> Restart the current chapter at any time. While paused, words are blurred and the button reads Continue.</div><div class="facts"><time datetime="2023-05-17">17 May</time><a href="https://github.com/RealKai42/qwerty-learner/pull/488">#488</a><a href="https://github.com/RealKai42/qwerty-learner/pull/484">#484</a><span class="who"><a href="https://github.com/NoManPlay">@NoManPlay</a><a href="https://github.com/DesnLee">@DesnLee</a></span></div></li>
+<li id="update-478"><div><b>Show and hide animation</b> A short animation for showing phonetics and meanings was tried for two days, then removed.</div><div class="facts"><time datetime="2023-05-17">17 May</time><a href="https://github.com/RealKai42/qwerty-learner/pull/478">#478</a><a href="https://github.com/RealKai42/qwerty-learner/pull/487">#487</a><span class="who"><a href="https://github.com/DesnLee">@DesnLee</a></span></div></li>
+<li id="update-475"><div><b>Meaning shortcut fixed</b> The shortcut for showing meanings works again, and one Kaoyan 2024 definition was fixed.</div><div class="facts"><time datetime="2023-05-14">14 May</time><a href="https://github.com/RealKai42/qwerty-learner/pull/475">#475</a><a href="https://github.com/RealKai42/qwerty-learner/pull/473">#473</a><span class="who"><a href="https://github.com/ktKongTong">@ktKongTong</a><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></li>
+<li id="update-51130fc5"><div><b>Copy words from results</b> Words on the result screen can be selected with the mouse.</div><div class="facts"><time datetime="2023-05-13">13 May</time><a href="https://github.com/RealKai42/qwerty-learner/commit/51130fc5">51130fc5</a></div></li>
+<li id="update-455"><div><b>Firefox space bar fixed</b> Space no longer counts as a mistake in Firefox, and stray spaces around phrases are removed.</div><div class="facts"><time datetime="2023-05-13">13 May</time><a href="https://github.com/RealKai42/qwerty-learner/pull/455">#455</a><a href="https://github.com/RealKai42/qwerty-learner/pull/460">#460</a><a href="https://github.com/RealKai42/qwerty-learner/pull/462">#462</a><a href="https://github.com/RealKai42/qwerty-learner/pull/461">#461</a><span class="who"><a href="https://github.com/soxft">@soxft</a><a href="https://github.com/Caratacus">@Caratacus</a><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></li>
+<li id="update-459"><div><b>Finger placement chart</b> Open a keyboard diagram that shows which finger presses each key.</div><div class="facts"><time datetime="2023-05-13">13 May</time><a href="https://github.com/RealKai42/qwerty-learner/pull/459">#459</a><span class="who"><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></li>
+<li id="update-454"><div><b>Peek during dictation</b> Turn it on in settings, then hover over the word to reveal it.</div><div class="facts"><time datetime="2023-05-13">13 May</time><a href="https://github.com/RealKai42/qwerty-learner/pull/454">#454</a><span class="who"><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></li>
+<li id="update-451"><div><b>Definition fixes</b> Wrong definitions in the frequency-based dictionaries were corrected.</div><div class="facts"><time datetime="2023-05-08">8 May</time><a href="https://github.com/RealKai42/qwerty-learner/pull/451">#451</a><span class="who"><a href="https://github.com/libregd">@libregd</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2023-04">
+<h3>April</h3>
+<div>
+<article id="update-428"><div><h4>Words ranked by frequency</h4><p>Top 2,000 words plus common nouns, verbs, adjectives, adverbs, pronouns and prepositions, and Kaoyan shanguo 2023.</p></div><div class="facts"><time datetime="2023-04-27">27 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/428">#428</a><a href="https://github.com/RealKai42/qwerty-learner/pull/431">#431</a><a href="https://github.com/RealKai42/qwerty-learner/pull/435">#435</a><a href="https://github.com/RealKai42/qwerty-learner/pull/437">#437</a><a href="https://github.com/RealKai42/qwerty-learner/pull/441">#441</a><span class="who"><a href="https://github.com/libregd">@libregd</a></span></div></article>
+<article id="update-414"><div><h4>A new Gallery</h4><p>Dictionaries are sorted by language and category, and chapters show how often you practiced and missed.</p></div><div class="facts"><time datetime="2023-04-24">24 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/414">#414</a></div></article>
+<article id="update-410"><div><h4>Export and import data</h4><p>Save your practice history to a file and bring it to another computer.</p></div><div class="facts"><time datetime="2023-04-19">19 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/410">#410</a></div></article>
+<article id="update-389" class="milestone"><div><h4>Practice history begins</h4><p>Every word and chapter result is saved in your browser. Statistics, the error book and review all grew from this.</p></div><div class="facts"><time datetime="2023-04-18">18 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/389">#389</a></div></article>
+<article id="update-385"><div><h4>Settings panel</h4><p>Adjust the volume of each sound, or choose to ignore upper and lower case.</p></div><div class="facts"><time datetime="2023-04-12">12 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/385">#385</a><a href="https://github.com/RealKai42/qwerty-learner/pull/386">#386</a></div></article>
+<article id="update-379"><div><h4>German arrives</h4><p>Two dictionaries, German to English and English to German, with German pronunciation.</p></div><div class="facts"><time datetime="2023-04-11">11 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/379">#379</a></div></article>
+<article id="update-375"><div><h4>A new toolbar</h4><p>Pronunciation, phonetic and meaning switches now sit at the top with their settings, and shortcuts were tidied up.</p></div><div class="facts"><time datetime="2023-04-09">9 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/375">#375</a></div></article>
+<article id="update-371"><div><h4>Share your results</h4><p>Turn a finished chapter into a picture you can send to friends.</p></div><div class="facts"><time datetime="2023-04-03">3 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/371">#371</a></div></article>
+<details><summary>19 smaller changes</summary>
+<ul>
+<li id="update-403"><div><b>A fresh icon set</b> Interface icons were replaced with a lighter, more consistent set.</div><div class="facts"><time datetime="2023-04-28">28 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/403">#403</a><a href="https://github.com/RealKai42/qwerty-learner/pull/439">#439</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a><a href="https://github.com/mancuoj">@mancuoj</a></span></div></li>
+<li id="update-434"><div><b>EF Levels 1 to 16</b> All 16 levels of EF vocabulary are added.</div><div class="facts"><time datetime="2023-04-27">27 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/434">#434</a><a href="https://github.com/RealKai42/qwerty-learner/pull/440">#440</a><span class="who"><a href="https://github.com/Caratacus">@Caratacus</a></span></div></li>
+<li id="update-194b6984"><div><b>Pronunciation speed</b> Slow down or speed up the spoken words.</div><div class="facts"><time datetime="2023-04-25">25 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/commit/194b6984">194b6984</a></div></li>
+<li id="update-b0079f4d"><div><b>PETS 2023</b> The 2023 PETS word list is added, with 4,449 words.</div><div class="facts"><time datetime="2023-04-25">25 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/commit/b0079f4d">b0079f4d</a></div></li>
+<li id="update-7eabce64"><div><b>Better chapter figures</b> The chapter list shows the average number of missed words and keystrokes.</div><div class="facts"><time datetime="2023-04-25">25 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/commit/7eabce64">7eabce64</a><a href="https://github.com/RealKai42/qwerty-learner/commit/17db3bba">17db3bba</a><a href="https://github.com/RealKai42/qwerty-learner/commit/c52050af">c52050af</a></div></li>
+<li id="update-423"><div><b>A loading screen</b> An animation is shown while a dictionary is loading.</div><div class="facts"><time datetime="2023-04-24">24 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/423">#423</a></div></li>
+<li id="update-a3000f52"><div><b>Kaoyan 2024</b> The 2024 Kaoyan English word list is added, with 3,731 words.</div><div class="facts"><time datetime="2023-04-22">22 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/commit/a3000f52">a3000f52</a></div></li>
+<li id="update-415"><div><b>C++ for kids</b> A 39-word C++ dictionary for young learners.</div><div class="facts"><time datetime="2023-04-21">21 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/415">#415</a><span class="who"><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></li>
+<li id="update-411"><div><b>Selectable text</b> Turn it on in settings to select and copy words and meanings.</div><div class="facts"><time datetime="2023-04-19">19 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/411">#411</a></div></li>
+<li id="update-404"><div><b>Python for kids</b> Two dictionaries for young learners, Python and Python Turtle.</div><div class="facts"><time datetime="2023-04-18">18 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/404">#404</a><a href="https://github.com/RealKai42/qwerty-learner/pull/406">#406</a><span class="who"><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></li>
+<li id="update-402"><div><b>Reshuffles on repeat</b> With shuffle on, repeating or dictating a chapter now uses a new order.</div><div class="facts"><time datetime="2023-04-18">18 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/402">#402</a><span class="who"><a href="https://github.com/Lv777F">@Lv777F</a></span></div></li>
+<li id="update-399"><div><b>Faster first load</b> Images and the initial download shrank, so the first word appears sooner.</div><div class="facts"><time datetime="2023-04-17">17 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/399">#399</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></li>
+<li id="update-393"><div><b>Gallery and timer fixes</b> Dictionary windows are no longer covered, switching starts at chapter one, and elapsed time reads correctly.</div><div class="facts"><time datetime="2023-04-17">17 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/393">#393</a><a href="https://github.com/RealKai42/qwerty-learner/pull/396">#396</a><a href="https://github.com/RealKai42/qwerty-learner/pull/397">#397</a><a href="https://github.com/RealKai42/qwerty-learner/pull/401">#401</a><span class="who"><a href="https://github.com/Lxin-gh">@Lxin-gh</a><a href="https://github.com/json13245">@json13245</a><a href="https://github.com/Yangthemob">@Yangthemob</a><a href="https://github.com/Lv777F">@Lv777F</a></span></div></li>
+<li id="update-394"><div><b>Version in the footer</b> The footer shows the current version, which helps when reporting a problem.</div><div class="facts"><time datetime="2023-04-16">16 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/394">#394</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></li>
+<li id="update-378"><div><b>Word loop returns</b> Press Ctrl + L to keep practicing the same word until you turn it off.</div><div class="facts"><time datetime="2023-04-12">12 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/378">#378</a></div></li>
+<li id="update-2a789901"><div><b>Correct percentages</b> Accuracy on the result screen is right again, word cards no longer repeat, and the space key works.</div><div class="facts"><time datetime="2023-04-11">11 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/commit/2a789901">2a789901</a><a href="https://github.com/RealKai42/qwerty-learner/commit/1272d6e1">1272d6e1</a><a href="https://github.com/RealKai42/qwerty-learner/commit/e46763a6">e46763a6</a></div></li>
+<li id="update-d9f74bbd"><div><b>Xiaohongshu</b> The footer and result screen link to the project's Xiaohongshu account.</div><div class="facts"><time datetime="2023-04-10">10 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/commit/d9f74bbd">d9f74bbd</a><a href="https://github.com/RealKai42/qwerty-learner/commit/151fffe6">151fffe6</a></div></li>
+<li id="update-374"><div><b>No next after the last</b> The next chapter button no longer appears after the final chapter.</div><div class="facts"><time datetime="2023-04-07">7 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/374">#374</a></div></li>
+<li id="update-a4e95c00"><div><b>Start with the space bar</b> Begin with any key, including space, and switch input methods freely.</div><div class="facts"><time datetime="2023-04-03">3 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/commit/a4e95c00">a4e95c00</a><a href="https://github.com/RealKai42/qwerty-learner/commit/91a5b37c">91a5b37c</a><a href="https://github.com/RealKai42/qwerty-learner/commit/acd3615f">acd3615f</a></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2023-03">
+<h3>March</h3>
+<div>
+<article id="update-346"><div><h4>Skip a stubborn word</h4><p>After several misses on the same word, a skip button appears.</p></div><div class="facts"><time datetime="2023-03-10">10 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/pull/346">#346</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></article>
+<details><summary>8 smaller changes</summary>
+<ul>
+<li id="update-352"><div><b>A reminder to bookmark</b> After some practice, a card suggests bookmarking the site so it is easy to find again.</div><div class="facts"><time datetime="2023-03-28">28 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/pull/352">#352</a><a href="https://github.com/RealKai42/qwerty-learner/pull/361">#361</a><span class="who"><a href="https://github.com/baldpsyduck">@baldpsyduck</a></span></div></li>
+<li id="update-367"><div><b>Community and project info</b> The footer opens details about the user group, donations and the VS Code extension.</div><div class="facts"><time datetime="2023-03-28">28 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/pull/367">#367</a></div></li>
+<li id="update-362"><div><b>Dictionaries and sounds load</b> Fixed failed loads on some addresses and a dictation switch that did not match its state.</div><div class="facts"><time datetime="2023-03-26">26 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/pull/362">#362</a><a href="https://github.com/RealKai42/qwerty-learner/pull/363">#363</a><a href="https://github.com/RealKai42/qwerty-learner/pull/364">#364</a><a href="https://github.com/RealKai42/qwerty-learner/pull/365">#365</a></div></li>
+<li id="update-366"><div><b>Hear words on the results</b> Click a missed word on the result screen to hear it.</div><div class="facts"><time datetime="2023-03-26">26 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/pull/366">#366</a></div></li>
+<li id="update-060abd7b"><div><b>Space and timer fixed</b> The space key works again, and the timer stops on the result screen.</div><div class="facts"><time datetime="2023-03-19">19 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/commit/060abd7b">060abd7b</a><a href="https://github.com/RealKai42/qwerty-learner/commit/3884e6c3">3884e6c3</a></div></li>
+<li id="update-349"><div><b>PETS-3</b> 1,942 frequent words for Level 3 of the Public English Test System.</div><div class="facts"><time datetime="2023-03-10">10 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/pull/349">#349</a><span class="who"><a href="https://github.com/anran758">@anran758</a></span></div></li>
+<li id="update-337"><div><b>Back from results</b> The result screen gains a back button, and each language uses its own pronunciation.</div><div class="facts"><time datetime="2023-03-04">4 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/pull/337">#337</a><a href="https://github.com/RealKai42/qwerty-learner/pull/339">#339</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a><a href="https://github.com/baldpsyduck">@baldpsyduck</a></span></div></li>
+<li id="update-342"><div><b>Key sounds stay level</b> Key sounds no longer pile up and grow louder over time.</div><div class="facts"><time datetime="2023-03-03">3 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/pull/342">#342</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2023-02">
+<h3>February</h3>
+<div>
+<article id="update-301"><div><h4>New result screen</h4><p>Accuracy, time, speed and missed words are shown together after each chapter.</p></div><div class="facts"><time datetime="2023-02-06">6 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/301">#301</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></article>
+<ul>
+<li id="update-326"><div><b>Apostrophes in Gaokao 3500</b> Apostrophes that keyboards cannot type were replaced.</div><div class="facts"><time datetime="2023-02-26">26 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/326">#326</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></li>
+<li id="update-316"><div><b>Better in small windows</b> Long definitions and narrow windows no longer distort the page.</div><div class="facts"><time datetime="2023-02-19">19 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/316">#316</a><a href="https://github.com/RealKai42/qwerty-learner/pull/320">#320</a><span class="who"><a href="https://github.com/Caffeine19">@Caffeine19</a><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></li>
+<li id="update-318"><div><b>Word loop taken out</b> The single-word loop was removed for now. It returned nearly two months later.</div><div class="facts"><time datetime="2023-02-17">17 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/318">#318</a></div></li>
+<li id="update-311"><div><b>Dictation across chapters</b> Dictation mode now behaves correctly when you switch chapters.</div><div class="facts"><time datetime="2023-02-15">15 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/311">#311</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></li>
+<li id="update-310"><div><b>Shanghai Oxford junior high</b> 1,270 words from the Shanghai Oxford junior high textbooks.</div><div class="facts"><time datetime="2023-02-10">10 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/310">#310</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></li>
+<li id="update-303"><div><b>Roots and Gaokao fixes</b> The word roots dictionary was corrected and unreadable characters in Gaokao 3500 were replaced.</div><div class="facts"><time datetime="2023-02-08">8 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/303">#303</a><a href="https://github.com/RealKai42/qwerty-learner/pull/307">#307</a><span class="who"><a href="https://github.com/kigawas">@kigawas</a><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month people"><h3>New people</h3><p><a href="https://github.com/kigawas">kigawas</a>
+<a href="https://github.com/Caffeine19">Caffeine19</a>
+<a href="https://github.com/baldpsyduck">baldpsyduck</a>
+<a href="https://github.com/anran758">anran758</a>
+<a href="https://github.com/Lxin-gh">Lxin-gh</a>
+<a href="https://github.com/json13245">json13245</a>
+<a href="https://github.com/Lv777F">Lv777F</a>
+<a href="https://github.com/Hemomoo">Hemomoo</a>
+<a href="https://github.com/NicoleRobin">NicoleRobin</a>
+<a href="https://github.com/libregd">libregd</a>
+<a href="https://github.com/Caratacus">Caratacus</a>
+<a href="https://github.com/mancuoj">mancuoj</a>
+<a href="https://github.com/nanoite">nanoite</a>
+<a href="https://github.com/soxft">soxft</a>
+<a href="https://github.com/ktKongTong">ktKongTong</a>
+<a href="https://github.com/DesnLee">DesnLee</a>
+<a href="https://github.com/mizuo4">mizuo4</a>
+<a href="https://github.com/NoManPlay">NoManPlay</a>
+<a href="https://github.com/skadandy">skadandy</a>
+<a href="https://github.com/Deuscx">Deuscx</a>
+<a href="https://github.com/TaksonyL">TaksonyL</a>
+<a href="https://github.com/gp0119">gp0119</a>
+<a href="https://github.com/lete114">lete114</a>
+<a href="https://github.com/Tubring25">Tubring25</a>
+<a href="https://github.com/AlphaBoom">AlphaBoom</a>
+<a href="https://github.com/hidaviddong">hidaviddong</a>
+<a href="https://github.com/MarushiruDonato">MarushiruDonato</a>
+<a href="https://github.com/Jasonw372">Jasonw372</a>
+<a href="https://github.com/lsdsjy">lsdsjy</a>
+<a href="https://github.com/JunJD">JunJD</a>
+<a href="https://github.com/faintout">faintout</a>
+<a href="https://github.com/zhang-yunqi">zhang-yunqi</a>
+<a href="https://github.com/accxiong">accxiong</a>
+<a href="https://github.com/unimu-cic">unimu-cic</a>
+<a href="https://github.com/Saltdust29">Saltdust29</a>
+<a href="https://github.com/zqqcee">zqqcee</a>
+<a href="https://github.com/zhaoygcq">zhaoygcq</a>
+<a href="https://github.com/anthonyhuanggr">anthonyhuanggr</a>
+<a href="https://github.com/EriksYang">EriksYang</a>
+<a href="https://github.com/Rotten-LKZ">Rotten-LKZ</a>
+<a href="https://github.com/reeswell">reeswell</a>
+<a href="https://github.com/eltociear">eltociear</a>
+<a href="https://github.com/KevinYouu">KevinYouu</a>
+<a href="https://github.com/Kusou1">Kusou1</a>
+<span>Dalufishe</span>
+<a href="https://github.com/a67793581">a67793581</a>
+<a href="https://github.com/HashCookie">HashCookie</a>
+<a href="https://github.com/niltor">niltor</a>
+<a href="https://github.com/CodeLancerA">CodeLancerA</a>
+<a href="https://github.com/supermanklk">supermanklk</a>
+<a href="https://github.com/Silence-dream">Silence-dream</a>
+<a href="https://github.com/nazhenhuiyi">nazhenhuiyi</a>
+<a href="https://github.com/yeshuchen">yeshuchen</a>
+<a href="https://github.com/iewnfod">iewnfod</a>
+<a href="https://github.com/qiqi0606">qiqi0606</a>
+<a href="https://github.com/Xinyuan-HAO">Xinyuan-HAO</a>
+<a href="https://github.com/pisces34">pisces34</a>
+<a href="https://github.com/Soya-xy">Soya-xy</a>
+<a href="https://github.com/zilan920">zilan920</a>
+<a href="https://github.com/litongjava">litongjava</a>
+<a href="https://github.com/ImSingee">ImSingee</a>
+<a href="https://github.com/yanquanfahei">yanquanfahei</a></p></section>
+</div>
+</section>
+<section class="year" id="2022">
+<div class="wrap">
+<header><div><h2>2022</h2><p>Shuffle, word loop, repeated audio and the chapter progress bar were all written by contributors, who also brought IELTS listening and PTE dictionaries.</p></div><figure><div class="frame"><img src="../../changelog/2022.webp" alt="The practice page, 14 December 2022, from running that day’s code" width="1600" height="1000" loading="lazy" /></div><figcaption>The practice page, 14 December 2022, from running that day’s code</figcaption></figure></header>
+<section class="month" id="2022-12">
+<h3>December</h3>
+<div>
+<ul>
+<li id="update-295"><div><b>Chapter progress bar</b> See how much of the chapter is left as you type.</div><div class="facts"><time datetime="2022-12-14">14 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/295">#295</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></li>
+<li id="update-284"><div><b>Percent signs work</b> Special characters such as % can be typed again.</div><div class="facts"><time datetime="2022-12-06">6 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/284">#284</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></li>
+<li id="update-281"><div><b>Six PTE dictionaries</b> PTE basic and advanced words, plus words from past reading, listening and WFD questions.</div><div class="facts"><time datetime="2022-12-04">4 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/281">#281</a><span class="who"><a href="https://github.com/N1nomiya">@N1nomiya</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2022-11">
+<h3>November</h3>
+<div>
+<ul>
+<li id="update-271"><div><b>Guide for your own lists</b> A tutorial explains how to add your own word list when running the site locally.</div><div class="facts"><time datetime="2022-11-15">15 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/271">#271</a><span class="who"><a href="https://github.com/suiuko">@suiuko</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2022-09">
+<h3>September</h3>
+<div>
+<ul>
+<li id="update-254"><div><b>IELTS listening corpus</b> Chapters 3, 4, 5 and 11 of the IELTS wang listening corpus are added.</div><div class="facts"><time datetime="2022-09-14">14 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/pull/254">#254</a><span class="who"><a href="https://github.com/ggehuliang">@ggehuliang</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2022-08">
+<h3>August</h3>
+<div>
+<article id="update-246"><div><h4>Looped pronunciation</h4><p>The word is read again and again until you finish typing it.</p></div><div class="facts"><time datetime="2022-08-17">17 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/246">#246</a><span class="who"><a href="https://github.com/flynn-eye">@flynn-eye</a></span></div></article>
+<ul>
+<li id="update-247"><div><b>Data follows the chapter</b> Practice data now updates when you switch chapters.</div><div class="facts"><time datetime="2022-08-14">14 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/247">#247</a><span class="who"><a href="https://github.com/mahoo12138">@mahoo12138</a></span></div></li>
+<li id="update-243"><div><b>Missing phonetics handled</b> Words without phonetics no longer cause errors, and non-English letters in some dictionaries were replaced.</div><div class="facts"><time datetime="2022-08-08">8 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/243">#243</a><span class="who"><a href="https://github.com/mahoo12138">@mahoo12138</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2022-07">
+<h3>July</h3>
+<div>
+<ul>
+<li id="update-237"><div><b>SQL statements</b> Common SQL statements are added in lower-case and upper-case versions.</div><div class="facts"><time datetime="2022-07-18">18 Jul</time><a href="https://github.com/RealKai42/qwerty-learner/pull/237">#237</a><span class="who"><a href="https://github.com/systemctls">@systemctls</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2022-06">
+<h3>June</h3>
+<div>
+<ul>
+<li id="update-224"><div><b>Gaokao 3500 corrected</b> Several mistakes in the Gaokao 3500 dictionary were fixed.</div><div class="facts"><time datetime="2022-06-09">9 Jun</time><a href="https://github.com/RealKai42/qwerty-learner/pull/224">#224</a><span class="who"><a href="https://github.com/wind8866">@wind8866</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2022-05">
+<h3>May</h3>
+<div>
+<article id="update-860db270" class="milestone"><div><h4>Gitee GVP in the README</h4><p>The README adds Gitee GVP, the platform's Most Valuable Project recognition.</p></div><div class="facts"><time datetime="2022-05-24">24 May</time><a href="https://github.com/RealKai42/qwerty-learner/commit/860db270">860db270</a></div></article>
+<ul>
+<li id="update-667ad336"><div><b>Icon size fixed</b> Some icons no longer appear too large.</div><div class="facts"><time datetime="2022-05-03">3 May</time><a href="https://github.com/RealKai42/qwerty-learner/commit/667ad336">667ad336</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2022-04">
+<h3>April</h3>
+<div>
+<article id="update-208"><div><h4>Loop a single word</h4><p>Loop mode repeats the same word, which helps with the hard ones.</p></div><div class="facts"><time datetime="2022-04-14">14 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/208">#208</a><span class="who"><a href="https://github.com/mahoo12138">@mahoo12138</a></span></div></article>
+<article id="update-201"><div><h4>Shuffled order</h4><p>Shuffle the words in a chapter so you cannot rely on their position.</p></div><div class="facts"><time datetime="2022-04-12">12 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/201">#201</a><span class="who"><a href="https://github.com/kamuiiiii">@kamuiiiii</a></span></div></article>
+<ul>
+<li id="update-211"><div><b>Self-hosting with Docker</b> A Docker script lets you run the site on your own machine with one command.</div><div class="facts"><time datetime="2022-04-21">21 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/211">#211</a><a href="https://github.com/RealKai42/qwerty-learner/pull/212">#212</a><span class="who"><a href="https://github.com/sevenyoungairye">@sevenyoungairye</a></span></div></li>
+<li id="update-196"><div><b>Real count for last chapters</b> Chapters with fewer than 20 words now show their true word count.</div><div class="facts"><time datetime="2022-04-07">7 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/196">#196</a><span class="who"><a href="https://github.com/yikayiyo">@yikayiyo</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2022-03">
+<h3>March</h3>
+<div>
+<ul>
+<li id="update-194"><div><b>Eight Python sets</b> Python functions for arrays, dates, files, classes, sets, math, strings and the system.</div><div class="facts"><time datetime="2022-03-28">28 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/pull/194">#194</a><span class="who"><a href="https://github.com/Oct1a">@Oct1a</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2022-02">
+<h3>February</h3>
+<div>
+<ul>
+<li id="update-187"><div><b>Gaokao 3500 words</b> The 3,500-word list for the Gaokao is added.</div><div class="facts"><time datetime="2022-02-19">19 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/187">#187</a><span class="who"><a href="https://github.com/ratchips">@ratchips</a></span></div></li>
+<li id="update-187-2"><div><b>New Concept Book 1 fixed</b> Errors in New Concept English Book 1 were corrected.</div><div class="facts"><time datetime="2022-02-16">16 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/187">#187</a><span class="who"><a href="https://github.com/ratchips">@ratchips</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month people"><h3>New people</h3><p><a href="https://github.com/kamuiiiii">kamuiiiii</a>
+<a href="https://github.com/mahoo12138">mahoo12138</a>
+<a href="https://github.com/sevenyoungairye">sevenyoungairye</a>
+<a href="https://github.com/wind8866">wind8866</a>
+<a href="https://github.com/systemctls">systemctls</a>
+<a href="https://github.com/flynn-eye">flynn-eye</a>
+<a href="https://github.com/ggehuliang">ggehuliang</a>
+<a href="https://github.com/suiuko">suiuko</a>
+<a href="https://github.com/N1nomiya">N1nomiya</a>
+<a href="https://github.com/Yangthemob">Yangthemob</a></p></section>
+</div>
+</section>
+<section class="year" id="2021">
+<div class="wrap">
+<header><div><h2>2021</h2><p>Sounds, dictation, pronunciation, dark mode, the gallery and the VS Code extension all came in February, a month of 208 commits. Japanese followed in November.</p></div><figure><div class="frame"><img src="../../changelog/2021.webp" alt="The practice page, 16 December 2021, from running that day’s code" width="1600" height="1000" loading="lazy" /></div><figcaption>The practice page, 16 December 2021, from running that day’s code</figcaption></figure></header>
+<section class="month" id="2021-12">
+<h3>December</h3>
+<div>
+<ul>
+<li id="update-169"><div><b>Grade 7 volumes corrected</b> The two grade 7 volumes no longer contain the same words.</div><div class="facts"><time datetime="2021-12-16">16 Dec</time><a href="https://github.com/RealKai42/qwerty-learner/pull/169">#169</a><span class="who"><a href="https://github.com/Oct1a">@Oct1a</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2021-11">
+<h3>November</h3>
+<div>
+<article id="update-156" class="milestone"><div><h4>Japanese arrives</h4><p>Six dictionaries, common words plus N5 to N1, typed in romaji. It is the first language beyond English.</p></div><div class="facts"><time datetime="2021-11-03">3 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/156">#156</a><span class="who"><a href="https://github.com/wetery">@wetery</a></span></div></article>
+<ul>
+<li id="update-164"><div><b>Core words, roots, suffixes</b> Two Essential Words dictionaries are added, plus one each for common suffixes and word roots.</div><div class="facts"><time datetime="2021-11-24">24 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/164">#164</a><span class="who"><a href="https://github.com/wetery">@wetery</a></span></div></li>
+<li id="update-160"><div><b>Kaoyan meanings corrected</b> Translation problems in the Kaoyan dictionary were fixed.</div><div class="facts"><time datetime="2021-11-08">8 Nov</time><a href="https://github.com/RealKai42/qwerty-learner/pull/160">#160</a><span class="who"><a href="https://github.com/ratchips">@ratchips</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2021-10">
+<h3>October</h3>
+<div>
+<ul>
+<li id="update-154"><div><b>SAT with English definitions</b> A 2,683-word SAT dictionary explained in English is added.</div><div class="facts"><time datetime="2021-10-29">29 Oct</time><a href="https://github.com/RealKai42/qwerty-learner/pull/154">#154</a><span class="who"><a href="https://github.com/wetery">@wetery</a></span></div></li>
+<li id="update-e573b873"><div><b>SAT and Kaoyan fixes</b> A wrong SAT word was corrected and the missing meaning of reform was added.</div><div class="facts"><time datetime="2021-10-27">27 Oct</time><a href="https://github.com/RealKai42/qwerty-learner/commit/e573b873">e573b873</a><a href="https://github.com/RealKai42/qwerty-learner/commit/901df530">901df530</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2021-09">
+<h3>September</h3>
+<div>
+<ul>
+<li id="update-141"><div><b>Python built-ins</b> A dictionary of 65 Python built-in functions is added.</div><div class="facts"><time datetime="2021-09-15">15 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/pull/141">#141</a><span class="who"><a href="https://github.com/ratchips">@ratchips</a></span></div></li>
+<li id="update-140"><div><b>Parts of speech in CET-6</b> CET-6 definitions now show the part of speech.</div><div class="facts"><time datetime="2021-09-14">14 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/pull/140">#140</a><span class="who"><a href="https://github.com/gkdgkdgkdgkd">@gkdgkdgkdgkd</a></span></div></li>
+<li id="update-138"><div><b>Steady stats bar</b> The stats bar no longer shakes as numbers change.</div><div class="facts"><time datetime="2021-09-11">11 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/pull/138">#138</a><span class="who"><a href="https://github.com/yikayiyo">@yikayiyo</a></span></div></li>
+<li id="update-61630f29"><div><b>More characters work</b> The equals sign can be typed, and stray Chinese punctuation and Roman numerals were cleaned up.</div><div class="facts"><time datetime="2021-09-08">8 Sept</time><a href="https://github.com/RealKai42/qwerty-learner/commit/61630f29">61630f29</a><a href="https://github.com/RealKai42/qwerty-learner/commit/78e022c6">78e022c6</a><a href="https://github.com/RealKai42/qwerty-learner/commit/21a43ce6">21a43ce6</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2021-08">
+<h3>August</h3>
+<div>
+<article id="update-af42454a"><div><h4>28 school textbooks</h4><p>Added PEP and BNU senior high books, 11 volumes each, and six FLTRP junior high volumes.</p></div><div class="facts"><time datetime="2021-08-24">24 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/commit/af42454a">af42454a</a></div></article>
+<article id="update-125"><div><h4>Replay the pronunciation</h4><p>An animated speaker icon sits beside the word. Click it or use a shortcut to hear it again.</p></div><div class="facts"><time datetime="2021-08-04">4 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/125">#125</a><span class="who"><a href="https://github.com/AEPKILL">@AEPKILL</a></span></div></article>
+<ul>
+<li id="update-133"><div><b>New Concept English 1 to 4</b> All four New Concept English books are added.</div><div class="facts"><time datetime="2021-08-19">19 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/133">#133</a><span class="who"><a href="https://github.com/Oct1a">@Oct1a</a></span></div></li>
+<li id="update-96"><div><b>Gallery opens at your place</b> The Gallery scrolls straight to the dictionary and chapter you are practicing.</div><div class="facts"><time datetime="2021-08-08">8 Aug</time><a href="https://github.com/RealKai42/qwerty-learner/pull/96">#96</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2021-07">
+<h3>July</h3>
+<div>
+<ul>
+<li id="update-124"><div><b>English README</b> An English README lets people who do not read Chinese learn about the project.</div><div class="facts"><time datetime="2021-07-24">24 Jul</time><a href="https://github.com/RealKai42/qwerty-learner/pull/124">#124</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></li>
+<li id="update-2e0c1e78"><div><b>First honors in the README</b> The README notes a spot on GitHub Trending and V2EX's hot list, plus features on Gitee and SSPAI's home page.</div><div class="facts"><time datetime="2021-07-13">13 Jul</time><a href="https://github.com/RealKai42/qwerty-learner/commit/2e0c1e78">2e0c1e78</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2021-04">
+<h3>April</h3>
+<div>
+<ul>
+<li id="update-115"><div><b>C# List API</b> The C# List API is added, and the meaning of the Linux command history is corrected.</div><div class="facts"><time datetime="2021-04-23">23 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/115">#115</a><span class="who"><a href="https://github.com/nidbCN">@nidbCN</a></span></div></li>
+<li id="update-113"><div><b>Linux commands</b> A dictionary of 575 Linux commands is added.</div><div class="facts"><time datetime="2021-04-11">11 Apr</time><a href="https://github.com/RealKai42/qwerty-learner/pull/113">#113</a><span class="who"><a href="https://github.com/vhxubo">@vhxubo</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2021-03">
+<h3>March</h3>
+<div>
+<article id="update-90c5cce1"><div><h4>A new icon</h4><p>A purpose-drawn icon appears in the header and the browser tab.</p></div><div class="facts"><time datetime="2021-03-22">22 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/commit/90c5cce1">90c5cce1</a><a href="https://github.com/RealKai42/qwerty-learner/commit/d45cc277">d45cc277</a><span class="who"><a href="https://github.com/libregd">@libregd</a></span></div></article>
+<details><summary>8 smaller changes</summary>
+<ul>
+<li id="update-3170b58b"><div><b>A note for phone visitors</b> Phone visitors are told that practice needs a keyboard and works best on a computer.</div><div class="facts"><time datetime="2021-03-28">28 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/commit/3170b58b">3170b58b</a><a href="https://github.com/RealKai42/qwerty-learner/commit/169c753d">169c753d</a></div></li>
+<li id="update-f20c6b5d"><div><b>Feedback on the page</b> A small feedback widget was added, and practice pauses while it is open.</div><div class="facts"><time datetime="2021-03-24">24 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/commit/f20c6b5d">f20c6b5d</a><a href="https://github.com/RealKai42/qwerty-learner/commit/9ca11dd1">9ca11dd1</a></div></li>
+<li id="update-50e54a42"><div><b>SAT dictionary corrected</b> An incorrect word in the SAT dictionary was fixed.</div><div class="facts"><time datetime="2021-03-16">16 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/commit/50e54a42">50e54a42</a></div></li>
+<li id="update-98"><div><b>BEC and dark phonetics fixed</b> The BEC dictionary loads again, and phonetics are readable in dark mode.</div><div class="facts"><time datetime="2021-03-08">8 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/pull/98">#98</a><span class="who"><a href="https://github.com/CLDXiang">@CLDXiang</a></span></div></li>
+<li id="update-94"><div><b>Clearer spaces</b> Spaces in phrases use a dedicated symbol, and the Gallery now hints at the shortcut for going back.</div><div class="facts"><time datetime="2021-03-07">7 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/pull/94">#94</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></li>
+<li id="update-4a79f954"><div><b>Phrases with ellipses</b> Ellipsis characters that keyboards cannot type were replaced with plain periods.</div><div class="facts"><time datetime="2021-03-05">5 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/commit/4a79f954">4a79f954</a></div></li>
+<li id="update-591a8b93"><div><b>A home of its own</b> The site moved to qwerty.kaiyi.cool, the address it still uses today.</div><div class="facts"><time datetime="2021-03-03">3 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/commit/591a8b93">591a8b93</a></div></li>
+<li id="update-89"><div><b>More symbols supported</b> Brackets, quotes and operators can be typed, so coding dictionaries can be completed.</div><div class="facts"><time datetime="2021-03-02">2 Mar</time><a href="https://github.com/RealKai42/qwerty-learner/pull/89">#89</a><span class="who"><a href="https://github.com/HollowMan6">@HollowMan6</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2021-02">
+<h3>February</h3>
+<div>
+<article id="update-dc49e401" class="milestone"><div><h4>VS Code extension</h4><p>Practice inside your editor. Words appear in the status bar and your files are left untouched.</p></div><div class="facts"><time datetime="2021-02-14">14 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/dc49e401">dc49e401</a><a href="https://github.com/RealKai42/qwerty-learner/commit/14828c47">14828c47</a></div></article>
+<article id="update-64"><div><h4>Dark mode</h4><p>Easier on the eyes at night. Switch with a button or a shortcut.</p></div><div class="facts"><time datetime="2021-02-10">10 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/64">#64</a><span class="who"><a href="https://github.com/CLDXiang">@CLDXiang</a></span></div></article>
+<article id="update-45" class="milestone"><div><h4>The Gallery</h4><p>Every dictionary now lives on one page, grouped by category, with a description, word count and chapter list.</p></div><div class="facts"><time datetime="2021-02-10">10 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/45">#45</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></article>
+<article id="update-50" class="milestone"><div><h4>Words are read aloud</h4><p>Each word is spoken as it appears, in American or British English, and can be muted.</p></div><div class="facts"><time datetime="2021-02-08">8 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/50">#50</a><span class="who"><a href="https://github.com/whexy">@whexy</a><a href="https://github.com/sdu-gyf">@sdu-gyf</a></span></div></article>
+<article id="update-32"><div><h4>A card-based interface</h4><p>The speed panel and page layout were redesigned, leaving a cleaner typing area.</p></div><div class="facts"><time datetime="2021-02-05">5 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/32">#32</a><span class="who"><a href="https://github.com/sdu-gyf">@sdu-gyf</a></span></div></article>
+<article id="update-d4b7cfef"><div><h4>Phonetics</h4><p>Show the phonetic transcription under each word, and toggle it with a button or shortcut.</p></div><div class="facts"><time datetime="2021-02-02">2 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/d4b7cfef">d4b7cfef</a><a href="https://github.com/RealKai42/qwerty-learner/commit/c774d188">c774d188</a><a href="https://github.com/RealKai42/qwerty-learner/commit/275c6e63">275c6e63</a></div></article>
+<article id="update-77569247" class="milestone"><div><h4>Dictation mode</h4><p>Hide the word and type it from its meaning. After a chapter, you can dictate the same words.</p></div><div class="facts"><time datetime="2021-02-02">2 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/77569247">77569247</a><a href="https://github.com/RealKai42/qwerty-learner/commit/ca219de6">ca219de6</a></div></article>
+<article id="update-21" class="milestone"><div><h4>Dictionaries for coders</h4><p>Coder Dict covers common programming words, alongside nine sets of JavaScript APIs such as Array, Date, String and Promise.</p></div><div class="facts"><time datetime="2021-02-02">2 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/21">#21</a><span class="who"><a href="https://github.com/sdu-gyf">@sdu-gyf</a></span></div></article>
+<article id="update-1" class="milestone"><div><h4>Typing gets sound</h4><p>Key presses, mistakes and finished words each have a sound. This was the first code contributed by the community.</p></div><div class="facts"><time datetime="2021-02-01">1 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1">#1</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></article>
+<details><summary>24 smaller changes</summary>
+<ul>
+<li id="update-d429fb87"><div><b>Instant letter colors</b> The color transition is gone, so typing feels more responsive. Outside links now open in a new tab.</div><div class="facts"><time datetime="2021-02-18">18 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/d429fb87">d429fb87</a><a href="https://github.com/RealKai42/qwerty-learner/commit/817cbeda">817cbeda</a><a href="https://github.com/RealKai42/qwerty-learner/commit/8ccab30f">8ccab30f</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></li>
+<li id="update-76"><div><b>Next chapter by keyboard</b> Press Enter for the next chapter or Shift + Enter to repeat. Consecutive identical words also advance properly.</div><div class="facts"><time datetime="2021-02-17">17 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/76">#76</a><a href="https://github.com/RealKai42/qwerty-learner/pull/77">#77</a><span class="who"><a href="https://github.com/district10">@district10</a></span></div></li>
+<li id="update-8e578e48"><div><b>Business English in the Gallery</b> Business English and BEC are back on the shelf in the new Gallery.</div><div class="facts"><time datetime="2021-02-14">14 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/8e578e48">8e578e48</a></div></li>
+<li id="update-72"><div><b>Tidier Gallery scrolling</b> Headings no longer overlap content while scrolling, and the horizontal scrollbar is fixed.</div><div class="facts"><time datetime="2021-02-14">14 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/72">#72</a><span class="who"><a href="https://github.com/sleepyfive">@sleepyfive</a></span></div></li>
+<li id="update-2351b63a"><div><b>Hyphens work</b> Words containing hyphens can now be typed in full.</div><div class="facts"><time datetime="2021-02-13">13 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/2351b63a">2351b63a</a></div></li>
+<li id="update-c7362b98"><div><b>Untypeable characters removed</b> French letters and Chinese characters mixed into English dictionaries were cleaned up so words can be finished.</div><div class="facts"><time datetime="2021-02-12">12 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/c7362b98">c7362b98</a><a href="https://github.com/RealKai42/qwerty-learner/commit/2035daee">2035daee</a><a href="https://github.com/RealKai42/qwerty-learner/commit/80d2a8f7">80d2a8f7</a></div></li>
+<li id="update-f748d54f"><div><b>Choosing a license</b> The project started under MIT and moved to GPL v3 ten days later. It has kept that license since.</div><div class="facts"><time datetime="2021-02-12">12 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/f748d54f">f748d54f</a><a href="https://github.com/RealKai42/qwerty-learner/commit/5e97c13c">5e97c13c</a></div></li>
+<li id="update-d500bbca"><div><b>Refreshing no longer breaks</b> Refreshing the Gallery and other pages no longer lands on a 404 error.</div><div class="facts"><time datetime="2021-02-10">10 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/d500bbca">d500bbca</a><a href="https://github.com/RealKai42/qwerty-learner/commit/68db4a20">68db4a20</a></div></li>
+<li id="update-89144803"><div><b>No timing while you decide</b> The timer stops while the end-of-chapter dialog is open and resumes once you choose.</div><div class="facts"><time datetime="2021-02-10">10 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/89144803">89144803</a></div></li>
+<li id="update-60"><div><b>Phonetics on mistakes</b> Phonetics briefly appeared after a mistake. It interfered with the next chapter and was removed a day later.</div><div class="facts"><time datetime="2021-02-10">10 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/60">#60</a><span class="who"><a href="https://github.com/sdu-gyf">@sdu-gyf</a></span></div></li>
+<li id="update-67"><div><b>Java API dictionaries</b> Six sets of common Java APIs are added.</div><div class="facts"><time datetime="2021-02-10">10 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/67">#67</a><span class="who"><a href="https://github.com/darkSheep404">@darkSheep404</a></span></div></li>
+<li id="update-be7baabb"><div><b>Phrases with spaces</b> Spaces inside phrases are visible, typeable and pronounced correctly.</div><div class="facts"><time datetime="2021-02-09">9 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/be7baabb">be7baabb</a><a href="https://github.com/RealKai42/qwerty-learner/commit/9933a894">9933a894</a></div></li>
+<li id="update-fdf5b8a0"><div><b>School and business words</b> New lists for the Zhongkao, Gaokao, Business English, BEC, and PEP grades 3 to 9.</div><div class="facts"><time datetime="2021-02-09">9 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/fdf5b8a0">fdf5b8a0</a></div></li>
+<li id="update-57"><div><b>Node.js dictionaries</b> Two sets of Node.js APIs, fs and path, are added.</div><div class="facts"><time datetime="2021-02-08">8 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/57">#57</a><span class="who"><a href="https://github.com/chrysalis1215">@chrysalis1215</a></span></div></li>
+<li id="update-f86de344"><div><b>Mirror for mainland China</b> The footer links to a mirror in mainland China for anyone who finds the main site slow.</div><div class="facts"><time datetime="2021-02-08">8 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/f86de344">f86de344</a><a href="https://github.com/RealKai42/qwerty-learner/commit/df63bb4c">df63bb4c</a></div></li>
+<li id="update-e561f976"><div><b>A way to donate</b> A donation link lets anyone who wants to support the project do so.</div><div class="facts"><time datetime="2021-02-07">7 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/e561f976">e561f976</a></div></li>
+<li id="update-23eb9d8d"><div><b>Older browsers supported</b> Slightly older browsers can be used for typing, and progress stays correct after switching dictionaries.</div><div class="facts"><time datetime="2021-02-07">7 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/23eb9d8d">23eb9d8d</a><a href="https://github.com/RealKai42/qwerty-learner/commit/c747594b">c747594b</a><a href="https://github.com/RealKai42/qwerty-learner/commit/e1db1dc3">e1db1dc3</a></div></li>
+<li id="update-ae24f17b"><div><b>Word centering fixed</b> Words are centered again, and switching dictionaries starts at the right chapter.</div><div class="facts"><time datetime="2021-02-05">5 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/ae24f17b">ae24f17b</a><a href="https://github.com/RealKai42/qwerty-learner/commit/aa5ed932">aa5ed932</a></div></li>
+<li id="update-b1d3e272"><div><b>Resumes mid-chapter</b> Leave halfway through a chapter and continue from the same word when you return.</div><div class="facts"><time datetime="2021-02-03">3 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/b1d3e272">b1d3e272</a><a href="https://github.com/RealKai42/qwerty-learner/commit/38f1bac2">38f1bac2</a><span class="who"><a href="https://github.com/sdu-gyf">@sdu-gyf</a></span></div></li>
+<li id="update-3f4b24b5"><div><b>Press any key to start</b> Any key resumes a paused session. Dialogs pause typing on their own and respond to shortcuts.</div><div class="facts"><time datetime="2021-02-02">2 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/3f4b24b5">3f4b24b5</a><a href="https://github.com/RealKai42/qwerty-learner/commit/d72b19f6">d72b19f6</a><a href="https://github.com/RealKai42/qwerty-learner/commit/69c6c39a">69c6c39a</a></div></li>
+<li id="update-3"><div><b>Turn sound on or off</b> Use the button or Ctrl + M to switch typing sounds on and off.</div><div class="facts"><time datetime="2021-02-01">1 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/3">#3</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></li>
+<li id="update-623e812e"><div><b>Capital letters work</b> Words with capitals can now be finished, and key combinations no longer count as mistakes.</div><div class="facts"><time datetime="2021-02-01">1 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/623e812e">623e812e</a><a href="https://github.com/RealKai42/qwerty-learner/commit/37198ced">37198ced</a><a href="https://github.com/RealKai42/qwerty-learner/commit/03bb48d0">03bb48d0</a></div></li>
+<li id="update-383fe811"><div><b>One line that stayed</b> The README first describes a tool for keyboard workers to memorize words and build English muscle memory. The line is still in use.</div><div class="facts"><time datetime="2021-02-01">1 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/commit/383fe811">383fe811</a></div></li>
+<li id="update-2"><div><b>Timer stops when you leave</b> Switching to another window pauses the timer, so time away no longer counts.</div><div class="facts"><time datetime="2021-02-01">1 Feb</time><a href="https://github.com/RealKai42/qwerty-learner/pull/2">#2</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2021-01">
+<h3>January</h3>
+<div>
+<article id="update-13857bef" class="milestone"><div><h4>Ten dictionaries</h4><p>GMAT, GRE, IELTS, Kaoyan, TEM-4, TEM-8, SAT and TOEFL join CET-4 and CET-6, ten in all.</p></div><div class="facts"><time datetime="2021-01-31">31 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/commit/13857bef">13857bef</a><a href="https://github.com/RealKai42/qwerty-learner/commit/da84bd23">da84bd23</a></div></article>
+<article id="update-e29718b3"><div><h4>Practice by chapter</h4><p>Dictionaries are split into chapters of 20 words. After each one, repeat it or move on to the next.</p></div><div class="facts"><time datetime="2021-01-31">31 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/commit/e29718b3">e29718b3</a><a href="https://github.com/RealKai42/qwerty-learner/commit/806de8fe">806de8fe</a><a href="https://github.com/RealKai42/qwerty-learner/commit/691698e2">691698e2</a></div></article>
+<article id="update-720c3f69"><div><h4>You can type words</h4><p>Pick CET-4 or CET-6 and type each word letter by letter, with your speed on screen. The page is now titled Qwerty Learner.</p></div><div class="facts"><time datetime="2021-01-23">23 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/commit/720c3f69">720c3f69</a><a href="https://github.com/RealKai42/qwerty-learner/commit/625f4ccf">625f4ccf</a></div></article>
+<ul>
+<li id="update-5f706920"><div><b>Remembers where you were</b> When you come back, the dictionary and chapter you last chose are still selected.</div><div class="facts"><time datetime="2021-01-31">31 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/commit/5f706920">5f706920</a></div></li>
+<li id="update-042c029f"><div><b>The first interface</b> A header, footer and speed panel arrive, with styles for the word, the start button and the dictionary menu.</div><div class="facts"><time datetime="2021-01-30">30 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/commit/042c029f">042c029f</a><a href="https://github.com/RealKai42/qwerty-learner/commit/e2d19ba2">e2d19ba2</a><a href="https://github.com/RealKai42/qwerty-learner/commit/04409997">04409997</a></div></li>
+</ul>
+<article id="update-afe6774b" class="milestone"><div><h4>The first commit</h4><p>At 1:05 a.m. the repository received its first commit, an empty web page template.</p></div><div class="facts"><time datetime="2021-01-23">23 Jan</time><a href="https://github.com/RealKai42/qwerty-learner/commit/afe6774b">afe6774b</a></div></article>
+</div>
+</section>
+<section class="month people"><h3>New people</h3><p><a href="https://github.com/chengluyu">chengluyu</a>
+<a href="https://github.com/sdu-gyf">sdu-gyf</a>
+<a href="https://github.com/chrysalis1215">chrysalis1215</a>
+<a href="https://github.com/dingxiaopi">dingxiaopi</a>
+<a href="https://github.com/whexy">whexy</a>
+<a href="https://github.com/CLDXiang">CLDXiang</a>
+<a href="https://github.com/darkSheep404">darkSheep404</a>
+<a href="https://github.com/sleepyfive">sleepyfive</a>
+<a href="https://github.com/district10">district10</a>
+<a href="https://github.com/HollowMan6">HollowMan6</a>
+<a href="https://github.com/vhxubo">vhxubo</a>
+<a href="https://github.com/nidbCN">nidbCN</a>
+<a href="https://github.com/AEPKILL">AEPKILL</a>
+<a href="https://github.com/Oct1a">Oct1a</a>
+<a href="https://github.com/yikayiyo">yikayiyo</a>
+<a href="https://github.com/gkdgkdgkdgkd">gkdgkdgkdgkd</a>
+<a href="https://github.com/ratchips">ratchips</a>
+<a href="https://github.com/wetery">wetery</a></p></section>
+</div>
+</section>
+<section class="first wrap">
+<div><time datetime="2021-01-23T01:05:02+08:00">23 January 2021</time><p>1:05 am, the first commit</p><a href="https://github.com/RealKai42/qwerty-learner/commit/afe6774b">afe6774b</a></div>
+<figure><div class="frame"><img src="../../changelog/2021-01.webp" alt="The practice page, 31 January 2021, from running that day’s code" width="1600" height="1000" loading="lazy" /></div><figcaption>The practice page, 31 January 2021, from running that day’s code</figcaption></figure>
+</section>
+</main>
+<footer><div class="wrap">
+<a href="../../">Practice</a>
+<a href="../../gallery">Dictionaries</a>
+<a href="../../articles">Articles</a>
+<a href="../../about/">About</a>
+<a href="https://github.com/RealKai42/qwerty-learner">GitHub</a>
+<a href="https://beian.miit.gov.cn">鲁ICP备2022030649号</a>
+</div></footer>
+<script>;(function () {
+  var years = document.querySelectorAll('.year')
+  var links = document.querySelectorAll('.years a')
+  var bar = document.querySelector('.years .wrap')
+  var folded = document.querySelectorAll('details')
+  var button = document.querySelector('.years button')
+  var current
+
+  function markYear() {
+    var line = innerHeight * 0.35
+    var found = -1
+    years.forEach(function (year, index) {
+      var place = year.getBoundingClientRect()
+      if (place.top <= line && place.bottom > line) found = index
+    })
+    if (found === current) return
+    current = found
+    links.forEach(function (link, index) {
+      if (index === found) {
+        link.setAttribute('aria-current', 'true')
+        bar.scrollLeft = link.offsetLeft - bar.clientWidth / 2
+      } else link.removeAttribute('aria-current')
+    })
+  }
+  addEventListener('scroll', markYear, { passive: true })
+  addEventListener('resize', markYear)
+  markYear()
+
+  // The years do not fill the history, so going back leaves the page.
+  bar.addEventListener('click', function (event) {
+    var link = event.target.closest('a')
+    if (!link || event.metaKey || event.ctrlKey || event.shiftKey) return
+    event.preventDefault()
+    history.replaceState(null, '', link.hash)
+    document.getElementById(link.hash.slice(1)).scrollIntoView()
+  })
+
+  // What the reader looks at stays where it is while the lists above it open or close.
+  button.addEventListener('click', function () {
+    var isOpen = button.classList.toggle('on')
+    var anchor = [].find.call(document.querySelectorAll('.year h2, article, .month li, summary, .people p'), function (item) {
+      // A browser can still know a place for what is in a closed list.
+      if (item.matches('details:not([open]) li')) return false
+      return item.getBoundingClientRect().bottom > 60
+    })
+    if (!isOpen && anchor && anchor.matches('details li')) anchor = anchor.closest('details').querySelector('summary')
+    var before = anchor && anchor.getBoundingClientRect().top
+    folded.forEach(function (list) {
+      list.open = isOpen
+    })
+    var text = button.textContent
+    button.textContent = button.dataset.other
+    button.dataset.other = text
+    if (anchor) scrollBy({ top: anchor.getBoundingClientRect().top - before, behavior: 'instant' })
+  })
+
+  // Somebody came for one update.
+  function showTarget() {
+    var target = location.hash && document.getElementById(location.hash.slice(1))
+    var list = target && target.closest('details')
+    if (!list || list.open) return
+    list.open = true
+    target.scrollIntoView()
+  }
+  addEventListener('hashchange', showTarget)
+  showTarget()
+})()
+</script>
+</body>
+</html>

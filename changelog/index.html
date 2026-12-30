@@ -1,0 +1,1868 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>更新日志：2021 年以来的 386 项更新 · Qwerty Learner</title>
+<meta name="description" content="Qwerty Learner 从 2021 年 1 月 23 日的第一个提交到今天，一共 386 项更新：词典、发音、默写、错题本、例句、文章、手机版。每一项都写明日期、改了什么、是谁做的。" />
+<link rel="canonical" href="https://qwerty.kaiyi.cool/changelog/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://qwerty.kaiyi.cool/changelog/" />
+<link rel="alternate" hreflang="en" href="https://qwerty.kaiyi.cool/changelog/en/" />
+<link rel="alternate" hreflang="x-default" href="https://qwerty.kaiyi.cool/changelog/" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://qwerty.kaiyi.cool/changelog/" />
+<meta property="og:title" content="更新日志：2021 年以来的 386 项更新 · Qwerty Learner" />
+<meta property="og:description" content="Qwerty Learner 从 2021 年 1 月 23 日的第一个提交到今天，一共 386 项更新：词典、发音、默写、错题本、例句、文章、手机版。每一项都写明日期、改了什么、是谁做的。" />
+<meta property="og:image" content="https://qwerty.kaiyi.cool/og-image.png" />
+<meta property="og:site_name" content="Qwerty Learner" />
+<meta property="og:locale" content="zh_CN" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="format-detection" content="telephone=no" />
+<link rel="icon" href="../favicon.ico" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3FTEQXFKNF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-3FTEQXFKNF')</script>
+<script>
+(function(){
+var saved=null
+try{saved=localStorage.getItem('isOpenDarkModeAtom')}catch(error){}
+var root=document.documentElement
+root.classList.add('js')
+if(saved==='true'||(saved!=='false'&&matchMedia('(prefers-color-scheme: dark)').matches))root.classList.add('dark')
+})()
+</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Qwerty Learner","item":"https://qwerty.kaiyi.cool/"},{"@type":"ListItem","position":2,"name":"更新日志"}]},{"@context":"https://schema.org","@type":"WebPage","name":"Qwerty Learner 更新日志","description":"Qwerty Learner 从 2021 年 1 月 23 日的第一个提交到今天，一共 386 项更新：词典、发音、默写、错题本、例句、文章、手机版。每一项都写明日期、改了什么、是谁做的。","url":"https://qwerty.kaiyi.cool/changelog/","inLanguage":"zh-Hans","datePublished":"2026-12-31","dateModified":"2026-12-31"}]</script>
+<style>@font-face {
+  font-family: Newsreader;
+  src: url(../changelog/serif-latin.woff2);
+  font-weight: 400 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Song Letters';
+  src: url(../changelog/serif-400.woff2);
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Song Letters';
+  src: url(../changelog/serif-600.woff2);
+  font-weight: 600;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --page: #fff;
+  --ink: #12152b;
+  --soft: #4a5068;
+  --faint: #666c85;
+  --line: #e4e6f0;
+  --hover: #f4f5fb;
+  --brand: #6366f1;
+  --brand-text: #4f46e5;
+  --brand-soft: #eceeff;
+  --float: 0 2px 6px rgb(30 27 75 / 0.05), 0 30px 70px -26px rgb(49 46 129 / 0.38);
+  --light-1: #818cf8;
+  --light-2: #c4b5fd;
+  --light: 0.3;
+}
+:root.dark {
+  color-scheme: dark;
+  --page: #0c0e1c;
+  --ink: #f2f3fa;
+  --soft: #bfc4d8;
+  --faint: #959bb5;
+  --line: #2a2f4a;
+  --hover: #14172a;
+  --brand: #818cf8;
+  --brand-text: #a5b0ff;
+  --brand-soft: #23264a;
+  --float: 0 30px 70px -26px rgb(0 0 0 / 0.8);
+  --light-1: #3730a3;
+  --light-2: #5b21b6;
+  --light: 0.42;
+}
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html {
+  overflow-anchor: none;
+  scroll-padding-top: 76px;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  overflow-x: clip;
+  background: var(--page);
+  color: var(--ink);
+  font:
+    16px/1.65 -apple-system,
+    BlinkMacSystemFont,
+    'PingFang SC',
+    'Hiragino Sans GB',
+    'Microsoft YaHei UI',
+    'Microsoft YaHei',
+    'Noto Sans SC',
+    'Noto Sans CJK SC',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+figure {
+  margin: 0;
+  padding: 0;
+}
+ul {
+  list-style: none;
+}
+h2 {
+  text-wrap: balance;
+}
+p,
+li > div {
+  text-wrap: pretty;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+.wrap {
+  width: 100%;
+  max-width: 1128px;
+  margin-inline: auto;
+  padding-inline: max(24px, env(safe-area-inset-left)) max(24px, env(safe-area-inset-right));
+}
+
+.top {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  height: 66px;
+  font-size: 15px;
+  white-space: nowrap;
+  color: var(--soft);
+  pointer-events: none;
+}
+.top a {
+  padding-block: 10px;
+  pointer-events: auto;
+}
+.top a:hover {
+  color: var(--ink);
+}
+.top .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+  font-weight: 600;
+}
+.top h1 {
+  margin: 0 auto 0 10px;
+  font-size: inherit;
+  font-weight: 400;
+}
+.top h1 ~ a + a {
+  margin-left: 24px;
+}
+
+.frame {
+  overflow: hidden;
+  aspect-ratio: 1.6;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: var(--float);
+}
+.frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+figcaption {
+  margin-top: 12px;
+  color: var(--faint);
+  font-size: 13.5px;
+  text-wrap: balance;
+}
+
+/* The opening: the real page of each year, one behind the other. */
+.opening {
+  position: relative;
+  padding-top: 92px;
+  overflow: clip;
+  text-align: center;
+  font-family: Newsreader, 'Song Letters', 'Songti SC', serif;
+}
+.opening::before,
+.opening::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: 110px;
+  left: -8%;
+  width: 64%;
+  height: 640px;
+  background: radial-gradient(closest-side, var(--light-1), transparent);
+  opacity: var(--light);
+}
+.opening::after {
+  top: 190px;
+  right: -8%;
+  left: auto;
+  background: radial-gradient(closest-side, var(--light-2), transparent);
+}
+.opening h2 {
+  font-size: clamp(34px, 5vw, 60px);
+  font-weight: 600;
+  line-height: 1.18;
+}
+.opening h2 span {
+  display: inline-block;
+}
+.lead {
+  max-width: 44em;
+  margin: 16px auto 0;
+  color: var(--soft);
+  font-size: clamp(16px, 1.6vw, 20px);
+}
+.stack {
+  --width: max(290px, min(720px, (100svh - 372px) * 1.24));
+  position: relative;
+  width: var(--width);
+  max-width: 100%;
+  aspect-ratio: 1.6;
+  margin: calc(var(--width) * 0.18 + 18px) auto 0;
+}
+.stack .frame {
+  position: absolute;
+  inset: 0;
+  transform: translateY(calc(var(--behind) * -7.4%)) scale(calc(1 - var(--behind) * 0.055));
+  transition:
+    transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1),
+    opacity 0.6s;
+}
+.stack .frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--brand-soft);
+  opacity: min(0.72, var(--behind) * 0.16);
+  transition: opacity 0.8s;
+}
+.stack .next {
+  transform: translateY(60px) scale(1.12);
+  opacity: 0;
+}
+.stack .next::after {
+  opacity: 0;
+}
+.screen-texts {
+  display: grid;
+  margin-top: 22px;
+}
+.screen-texts p {
+  grid-area: 1 / 1;
+  visibility: hidden;
+  color: var(--soft);
+  text-wrap: balance;
+}
+.screen-texts .on {
+  visibility: visible;
+}
+.screen-texts b {
+  display: block;
+  color: var(--ink);
+  font-size: 19px;
+  font-weight: 600;
+}
+.screen-texts b span {
+  display: inline-block;
+  white-space: pre-wrap;
+}
+.ticks {
+  display: none;
+  max-width: 760px;
+  margin: 10px auto 56px;
+}
+.js .ticks {
+  display: flex;
+}
+html:not(.js) .screen-texts {
+  margin-bottom: 72px;
+}
+.ticks button {
+  position: relative;
+  flex: 1;
+  min-height: 44px;
+  padding-top: 8px;
+  color: var(--faint);
+  font:
+    14px/1.6 -apple-system,
+    BlinkMacSystemFont,
+    'PingFang SC',
+    'Microsoft YaHei',
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.ticks button::before {
+  content: '';
+  position: absolute;
+  top: 4px;
+  right: 0;
+  left: 0;
+  height: 2px;
+  background: var(--line);
+  transition: background 0.4s;
+}
+.ticks .past::before {
+  background: var(--brand);
+}
+.ticks button:hover {
+  color: var(--ink);
+}
+.ticks [aria-pressed='true'] {
+  color: var(--brand-text);
+  font-weight: 600;
+}
+
+.years {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  border-bottom: 1px solid var(--line);
+  background: color-mix(in srgb, var(--page) 88%, transparent);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+.years .wrap {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 56px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.years a,
+.years button {
+  flex: none;
+  padding: 9px 13px;
+  border-radius: 99px;
+  color: var(--faint);
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+  transition:
+    color 0.2s,
+    background 0.2s;
+}
+.years a:hover {
+  color: var(--ink);
+}
+.years a[aria-current] {
+  background: var(--brand-soft);
+  color: var(--brand-text);
+  font-weight: 600;
+}
+.years button {
+  display: none;
+  margin: 0 -13px 0 auto;
+  color: var(--soft);
+  font-size: 14px;
+}
+.js .years button {
+  display: block;
+}
+.years button:hover {
+  background: var(--hover);
+  color: var(--ink);
+}
+
+/* The updates: the month on the left, what changed in the middle, and when, where and who on the right. */
+.year {
+  padding-top: 120px;
+  overflow-x: clip;
+  scroll-margin-top: -44px;
+}
+.years + .year {
+  padding-top: 88px;
+  scroll-margin-top: -12px;
+}
+.year header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 500px);
+  gap: 56px;
+  align-items: center;
+  margin-bottom: 56px;
+}
+.year h2 {
+  margin-left: -0.05em;
+  font-size: clamp(80px, 11.5vw, 152px);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.055em;
+  font-variant-numeric: tabular-nums;
+}
+.year header p {
+  max-width: 27em;
+  margin-top: 22px;
+  color: var(--soft);
+  font-size: 18px;
+  line-height: 1.75;
+  text-wrap: balance;
+}
+.year figure {
+  position: relative;
+}
+.year figure::before {
+  content: '';
+  position: absolute;
+  inset: -22% -16% -14%;
+  z-index: -1;
+  background:
+    radial-gradient(closest-side at 34% 50%, var(--light-1), transparent),
+    radial-gradient(closest-side at 72% 58%, var(--light-2), transparent);
+  opacity: calc(var(--light) * 0.62);
+}
+.month {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  gap: 0 32px;
+  margin-top: 52px;
+}
+.month h3 {
+  position: sticky;
+  top: 76px;
+  align-self: start;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 28px;
+  white-space: nowrap;
+}
+article,
+.month li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 232px;
+  gap: 0 56px;
+}
+article {
+  margin-bottom: 26px;
+}
+article h4 {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 28px;
+}
+article p {
+  max-width: 38em;
+  margin-top: 2px;
+  color: var(--soft);
+}
+.milestone {
+  margin: 36px 0 34px;
+}
+.milestone:first-child {
+  margin-top: 0;
+}
+.milestone h4 {
+  margin-top: -4px;
+  font-size: 26px;
+  line-height: 36px;
+  letter-spacing: -0.015em;
+}
+.milestone p {
+  margin-top: 4px;
+  font-size: 17px;
+}
+.month ul:first-child {
+  margin-top: -7px;
+}
+.month li {
+  padding: 7px 0;
+  color: var(--soft);
+  font-size: 15px;
+  line-height: 28px;
+}
+.month li b {
+  margin-right: 6px;
+  color: var(--ink);
+  font-weight: 600;
+}
+.month ul + .milestone {
+  margin-top: 26px;
+}
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: start;
+  gap: 0 12px;
+  color: var(--faint);
+  font-size: 14px;
+  line-height: 28px;
+  font-variant-numeric: tabular-nums;
+}
+.facts time {
+  min-width: 74px;
+}
+.facts a:hover,
+.people a:hover,
+.first a:hover {
+  color: var(--brand-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.who {
+  display: flex;
+  flex: 1 0 100%;
+  flex-wrap: wrap;
+  gap: 0 12px;
+  line-height: 24px;
+}
+summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  color: var(--brand-text);
+  font-size: 14.5px;
+  cursor: pointer;
+  list-style: none;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border: solid;
+  border-width: 0 1.5px 1.5px 0;
+  rotate: 45deg;
+  translate: 0 -2px;
+  transition: rotate 0.2s;
+}
+[open] summary::after {
+  rotate: 225deg;
+  translate: 0 1px;
+}
+.people {
+  margin-top: 64px;
+}
+.people p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  color: var(--soft);
+  font-size: 15px;
+  line-height: 28px;
+}
+:is(article, li):target {
+  border-radius: 4px;
+  background: var(--brand-soft);
+  box-shadow: 0 0 0 12px var(--brand-soft);
+  animation: target 2.4s ease-out forwards;
+}
+@keyframes target {
+  50% {
+    background: var(--brand-soft);
+    box-shadow: 0 0 0 12px var(--brand-soft);
+  }
+  to {
+    background: none;
+    box-shadow: none;
+  }
+}
+
+.first {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
+  gap: 28px 48px;
+  align-items: center;
+  margin-top: 130px;
+}
+.first::before {
+  content: '';
+  grid-column: 1 / -1;
+  height: 1px;
+  background: var(--line);
+}
+.first time {
+  display: block;
+  font-size: clamp(24px, 3.4vw, 36px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.first p {
+  margin-top: 6px;
+  color: var(--soft);
+}
+.first > div > a {
+  color: var(--brand-text);
+}
+footer {
+  margin-top: 110px;
+  border-top: 1px solid var(--line);
+  color: var(--faint);
+  font-size: 13px;
+}
+footer .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  padding-block: 20px calc(36px + env(safe-area-inset-bottom));
+}
+footer a {
+  padding-block: 6px;
+}
+footer a:hover {
+  color: var(--ink);
+}
+
+@media (min-width: 1100px) {
+  :lang(en) .opening h2 {
+    font-size: 44px;
+  }
+}
+@media (max-width: 900px) {
+  article,
+  .month li {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .facts {
+    gap: 0 14px;
+    line-height: 24px;
+  }
+  .facts time {
+    min-width: 0;
+  }
+  .who {
+    flex: none;
+    max-width: 100%;
+    gap: 0 14px;
+  }
+}
+@media (max-width: 760px) {
+  .wrap {
+    padding-inline: max(18px, env(safe-area-inset-left)) max(18px, env(safe-area-inset-right));
+  }
+  .top h1 ~ a + a {
+    margin-left: 16px;
+  }
+  .stack {
+    --width: calc(100vw - 36px);
+  }
+  .ticks button {
+    font-size: 13px;
+  }
+  .years .wrap {
+    gap: 0;
+  }
+  .years a,
+  .years button {
+    padding: 9px 8px;
+    font-size: 14px;
+  }
+  .years button {
+    margin-right: 0;
+    font-size: 13px;
+  }
+  .year,
+  .years + .year {
+    padding-top: 64px;
+    scroll-margin-top: -20px;
+  }
+  .year header {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    margin-bottom: 0;
+  }
+  .year h2 {
+    font-size: 96px;
+  }
+  .year header p {
+    margin-top: 14px;
+    font-size: 17px;
+  }
+  .year figure::before {
+    inset: -14% -5%;
+  }
+  .month {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-top: 44px;
+  }
+  .month h3 {
+    position: static;
+    font-size: 20px;
+  }
+  .milestone h4 {
+    font-size: 23px;
+    line-height: 32px;
+  }
+  .first {
+    grid-template-columns: 1fr;
+    margin-top: 90px;
+  }
+}
+@media (max-width: 379px) {
+  .brand span {
+    display: none;
+  }
+}
+@media (max-height: 660px) and (min-width: 761px) {
+  .opening {
+    padding-top: 66px;
+  }
+  .opening h2 {
+    font-size: 34px;
+  }
+  .lead {
+    margin-top: 6px;
+    font-size: 16px;
+  }
+  .stack {
+    --width: max(290px, min(720px, (100svh - 278px) * 1.24));
+  }
+  .screen-texts {
+    margin-top: 12px;
+  }
+  .screen-texts p {
+    font-size: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+</style>
+</head>
+<body>
+<header class="top wrap">
+<a class="brand" href="../"><img src="../about/logo.svg" width="30" height="30" alt="" /><span>Qwerty Learner</span></a>
+<h1>更新日志</h1>
+<a href="../changelog/en/" lang="en" hreflang="en">EN</a>
+<a href="../">返回练习</a>
+</header>
+<main>
+<section class="opening">
+<div class="wrap">
+<h2><span>近六年，</span><span>第一个单词</span><span>一直是 cancel</span></h2>
+<p class="lead">变的是它周围的一切。下面七张图，用当年的代码重新跑起来截的。</p>
+<div class="stack"><div class="frame" style="--behind:6"><img src="../changelog/2021-01.webp" alt="练习页，2021 年 1 月 31 日" width="1600" height="1000" /></div><div class="frame" style="--behind:5"><img src="../changelog/2021.webp" alt="练习页，2021 年 12 月 16 日" width="1600" height="1000" /></div><div class="frame" style="--behind:4"><img src="../changelog/2022.webp" alt="练习页，2022 年 12 月 14 日" width="1600" height="1000" /></div><div class="frame" style="--behind:3"><img src="../changelog/2023.webp" alt="练习页，2023 年 12 月 25 日" width="1600" height="1000" /></div><div class="frame" style="--behind:2"><img src="../changelog/2024.webp" alt="练习页，2024 年 12 月 24 日" width="1600" height="1000" /></div><div class="frame" style="--behind:1"><img src="../changelog/2025.webp" alt="练习页，2025 年 12 月 12 日" width="1600" height="1000" /></div><div class="frame on" style="--behind:0"><img src="../changelog/2026.webp" alt="练习页，2026 年 12 月 30 日" width="1600" height="1000" /></div></div>
+<div class="screen-texts"><p><b><span>2021 年 1 月 31 日，</span><span>第 10 天，10 本词典</span></b>最初的样子。选词典、选章节、打字，没有别的。</p><p><b><span>2021 年 12 月 16 日，</span><span>第 329 天，87 本词典</span></b>有了键帽图标、发音、默写、深色模式，还有日语。</p><p><b><span>2022 年 12 月 14 日，</span><span>第 692 天，108 本词典</span></b>多了乱序、循环朗读和章节进度条，大多来自社区。</p><p><b><span>2023 年 12 月 25 日，</span><span>第 1068 天，253 本词典</span></b>练习记录、数据统计、错题本，都在这一年。</p><p><b><span>2024 年 12 月 24 日，</span><span>第 1433 天，332 本词典</span></b>界面没怎么变，词典多了 79 本，包括哈萨克语和印尼语。</p><p><b><span>2025 年 12 月 12 日，</span><span>第 1786 天，373 本词典</span></b>错题可以导出，日语可以从五十音练起。</p><p class="on"><b><span>2026 年 12 月 30 日，</span><span>第 2169 天，704 本词典</span></b>重新设计。例句、句子、文章、记单词，都在一个页面里。</p></div>
+<div class="ticks" role="group" aria-label="各年的练习页"><button type="button" aria-label="2021 年 1 月 31 日" aria-pressed="false">2021.1</button><button type="button" aria-label="2021 年 12 月 16 日" aria-pressed="false">2021</button><button type="button" aria-label="2022 年 12 月 14 日" aria-pressed="false">2022</button><button type="button" aria-label="2023 年 12 月 25 日" aria-pressed="false">2023</button><button type="button" aria-label="2024 年 12 月 24 日" aria-pressed="false">2024</button><button type="button" aria-label="2025 年 12 月 12 日" aria-pressed="false">2025</button><button type="button" aria-label="2026 年 12 月 30 日" aria-pressed="true">2026</button></div>
+</div>
+</section>
+<script>// Runs right after the opening, before the browser shows it. The page is complete without it.
+;(function () {
+  var screens = document.querySelectorAll('.stack .frame')
+  var texts = document.querySelectorAll('.screen-texts p')
+  var ticks = document.querySelectorAll('.ticks button')
+  var last = screens.length - 1
+  var timer
+
+  function show(current) {
+    screens.forEach(function (screen, index) {
+      screen.style.setProperty('--behind', current - index)
+      screen.classList.toggle('on', index === current)
+      screen.classList.toggle('next', index > current)
+      texts[index].classList.toggle('on', index === current)
+      ticks[index].classList.toggle('past', index <= current)
+      ticks[index].setAttribute('aria-pressed', index === current)
+    })
+  }
+
+  function walk(current) {
+    show(current)
+    if (current < last) timer = setTimeout(walk, current > 2 && current < last - 1 ? 650 : 1200, current + 1)
+  }
+
+  ticks.forEach(function (tick, index) {
+    tick.addEventListener('click', function () {
+      clearTimeout(timer)
+      show(index)
+    })
+  })
+
+  // Who comes for one update, or comes back, does not wait for the years to go by.
+  var navigation = performance.getEntriesByType('navigation')[0]
+  var isBack = navigation && navigation.type !== 'navigate'
+  if (location.hash || isBack || matchMedia('(prefers-reduced-motion: reduce)').matches) show(last)
+  else walk(0)
+})()
+</script>
+<nav class="years" aria-label="年份"><div class="wrap"><a href="#2026">2026</a><a href="#2025">2025</a><a href="#2024">2024</a><a href="#2023">2023</a><a href="#2022">2022</a><a href="#2021">2021</a><button type="button" data-other="要点">全部</button></div></nav>
+<section class="year" id="2026">
+<div class="wrap">
+<header><div><h2>2026</h2><p>界面整体重做，有了生词本、今日复习、句子、文章、手机版和记单词，大多在十二月上线。词典从 373 本增加到 745 本。</p></div><figure><div class="frame"><img src="../changelog/2026.webp" alt="练习页，2026 年 12 月 30 日。用当时的代码重新运行后截图" width="1600" height="1000" loading="lazy" /></div><figcaption>练习页，2026 年 12 月 30 日。用当时的代码重新运行后截图</figcaption></figure></header>
+<section class="month" id="2026-12">
+<h3>12 月</h3>
+<div>
+<article id="update-1291"><div><h4>换词典更好找，几处叫法说清楚</h4><p>左侧栏加了「词库」，词库里的说明多显示一行，正在练的词典有标记。停着时点一下单词也能开始。</p></div><div class="facts"><time datetime="2026-12-31">12 月 31 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1291">#1291</a></div></article>
+<article id="update-1291-2"><div><h4>课标、高中和小学新教材 35 本</h4><p>新增 2022 年版课标词汇，沪外教、上教、北师大版的高中新教材，以及陕旅、川教、科普、湘鲁版的小学新教材。</p></div><div class="facts"><time datetime="2026-12-31">12 月 31 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1291">#1291</a></div></article>
+<article id="update-1291-3"><div><h4>六级、考研和高考每章配一篇短文</h4><p>打完六级、考研或高考 3500 的一章，可以接着打一篇用到这些词的短文，用法和四级一样。这次新写了 497 篇。</p></div><div class="facts"><time datetime="2026-12-31">12 月 31 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1291">#1291</a></div></article>
+<article id="update-1286"><div><h4>德语用普通键盘就能打</h4><p>ü 打 u 或 ue、ß 打 ss 都算对。三本德语词典补上了词典服务读不出的读音，两册大学德语的单词也整理过。</p></div><div class="facts"><time datetime="2026-12-30">12 月 30 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1286">#1286</a></div></article>
+<article id="update-1286-2"><div><h4>可以练韩语了，新增《延世韩国语》六册</h4><p>不用切换输入法，照着屏幕上的韩文键盘一个字母一个字母打，手机上也可以。</p></div><div class="facts"><time datetime="2026-12-30">12 月 30 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1286">#1286</a></div></article>
+<article id="update-1290"><div><h4>默写可以不显示字母个数</h4><p>关掉「显示字母个数」，单词的位置只留一条横线，更接近考试。默写、听写和复习都能用。</p></div><div class="facts"><time datetime="2026-12-30">12 月 30 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1290">#1290</a></div></article>
+<article id="update-1290-2"><div><h4>手机上练日语显示假名和汉字</h4><p>罗马字上面有原文和注音，错题本、生词本和统计里也显示日语原文。</p></div><div class="facts"><time datetime="2026-12-30">12 月 30 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1290">#1290</a></div></article>
+<article id="update-1288"><div><h4>新版教材和学科词汇 37 本</h4><p>新增北京、教科、鲁教、上海版中小学新教材，大学教材新版，以及数理化生经、时政、游戏和易拼错的词。</p></div><div class="facts"><time datetime="2026-12-30">12 月 30 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1288">#1288</a></div></article>
+<article id="update-1287"><div><h4>四级每章配一篇短文</h4><p>打完四级的一章，可以接着打一篇用到这些词的短文，再把这章的词挖空打一遍。</p></div><div class="facts"><time datetime="2026-12-30">12 月 30 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1287">#1287</a></div></article>
+<article id="update-1285-2"><div><h4>少儿、生活和日语 16 本</h4><p>新增剑桥少儿三级、四六级翻译、中职、不规则动词、家庭和职场英语，以及标日四册、高考日语。</p></div><div class="facts"><time datetime="2026-12-30">12 月 30 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1285">#1285</a></div></article>
+<article id="update-1283"><div><h4>中小学词典释义更短</h4><p>93 本中小学和 RAZ 词典只留常用意思，82 本考试词典把常用意思排到前面。</p></div><div class="facts"><time datetime="2026-12-30">12 月 30 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1283">#1283</a></div></article>
+<article id="update-1280" class="milestone"><div><h4>记单词、听写和自动复习</h4><p>先想意思再翻答案，或听读音拼出来。每章后面还会接着复习以前打过的词。</p></div><div class="facts"><time datetime="2026-12-29">12 月 29 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1280">#1280</a></div></article>
+<article id="update-1272"><div><h4>每日五词</h4><p>看几条挖空的搭配，猜出同一个词。每天五个，所有人的题目都一样。</p></div><div class="facts"><time datetime="2026-12-29">12 月 29 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1272">#1272</a></div></article>
+<article id="update-1262-3"><div><h4>职业和生活英语 13 本</h4><p>新增跨境电商、芯片、医药、心理学、理工、影视、新能源，以及旅行、留学、就医、外刊、求职和体育。</p></div><div class="facts"><time datetime="2026-12-27">12 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1262">#1262</a></div></article>
+<article id="update-1268"><div><h4>按住 Tab 看搭配</h4><p>打字时按住 Tab，看这个词的常用搭配和提示，松开接着打。</p></div><div class="facts"><time datetime="2026-12-27">12 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1268">#1268</a></div></article>
+<article id="update-1248-2"><div><h4>编程词汇和英语搭配</h4><p>重写 Coder Dict，新增动词短语、搭配、易混词、词根和 4 本编程词典。另有 6 本整句词典当天移除。</p></div><div class="facts"><time datetime="2026-12-27">12 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1248">#1248</a></div></article>
+<article id="update-1245" class="milestone"><div><h4>手机版</h4><p>不带键盘也能练。手机上可以打单词、句子和文章，整个网站都适合小屏幕。</p></div><div class="facts"><time datetime="2026-12-27">12 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1245">#1245</a></div></article>
+<article id="update-1240"><div><h4>九成以上的英语词有例句</h4><p>例句按释义配好，同一个词的不同意思各有例子。</p></div><div class="facts"><time datetime="2026-12-26">12 月 26 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1240">#1240</a></div></article>
+<article id="update-1239-3"><div><h4>又有 24 本小学新教材</h4><p>新增冀教、湘少、闽教和人教精通小学新教材，各 6 册。</p></div><div class="facts"><time datetime="2026-12-26">12 月 26 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1239">#1239</a></div></article>
+<article id="update-1239-5"><div><h4>2026 年度回顾</h4><p>年底可以看到这一年练了多少天、多少词，也能做成图片。</p></div><div class="facts"><time datetime="2026-12-26">12 月 26 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1239">#1239</a></div></article>
+<article id="update-1237-3" class="milestone"><div><h4>导入自己的词库</h4><p>支持 Excel、CSV、TXT 或直接粘贴，自动补上释义和音标，也能编辑和导出。</p></div><div class="facts"><time datetime="2026-12-25">12 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1237">#1237</a></div></article>
+<article id="update-1236-3"><div><h4>30 本大学英语教材</h4><p>新增全新版、精读、新编、新世纪、21 世纪、新目标和大学体验英语七套。</p></div><div class="facts"><time datetime="2026-12-25">12 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1236">#1236</a></div></article>
+<article id="update-1236-4"><div><h4>分享图重新设计</h4><p>四种样式，可以换插画、换深色、直接复制，句子和文章也能分享。</p></div><div class="facts"><time datetime="2026-12-25">12 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1236">#1236</a></div></article>
+<article id="update-1234"><div><h4>自动保存到文件夹</h4><p>在 Chrome 和 Edge 里选一个文件夹，每练完一章自动存一份，清空浏览器也能找回。</p></div><div class="facts"><time datetime="2026-12-25">12 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1234">#1234</a></div></article>
+<article id="update-1231"><div><h4>初中新教材等 17 本</h4><p>新增外研、译林、沪教初中新教材各 5 册，以及四级同根词版和雅思阅读主题词。</p></div><div class="facts"><time datetime="2026-12-25">12 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1231">#1231</a></div></article>
+<article id="update-1231-2" class="milestone"><div><h4>文章</h4><p>左侧栏多了「文章」，可以打文章库里的 40 篇，也可以贴自己的英文。</p></div><div class="facts"><time datetime="2026-12-25">12 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1231">#1231</a></div></article>
+<article id="update-1225"><div><h4>左侧栏和单词例句</h4><p>单词、句子、错题本等都在左侧栏，一步就到。英语单词下面有例句和翻译。</p></div><div class="facts"><time datetime="2026-12-24">12 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1225">#1225</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1228">#1228</a></div></article>
+<article id="update-1227"><div><h4>小学新教材 24 本</h4><p>新增外研、译林、沪教、北师大小学新教材各 6 册，18 本考试词典补上词性。</p></div><div class="facts"><time datetime="2026-12-24">12 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1227">#1227</a></div></article>
+<article id="update-1226-4"><div><h4>20 本大学英语教材</h4><p>新增新视野、大学进阶、新标准各 4 册，新世纪英专综合教程 6 册和高级英语 2 册。</p></div><div class="facts"><time datetime="2026-12-24">12 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1226">#1226</a></div></article>
+<article id="update-1225-2" class="milestone"><div><h4>句子练习</h4><p>从正在练的词典里选句子，先看着打，再挖空打，隔天只看中文写出来。</p></div><div class="facts"><time datetime="2026-12-24">12 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1225">#1225</a></div></article>
+<article id="update-1224"><div><h4>备份可以合并和撤销</h4><p>导入备份不再覆盖现有记录，导错了能撤销。结算页会提醒备份。</p></div><div class="facts"><time datetime="2026-12-24">12 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1224">#1224</a></div></article>
+<article id="update-1215"><div><h4>重做数据统计</h4><p>看得到每个单词记得怎么样、隔几天还能打对，以及哪些键最慢。</p></div><div class="facts"><time datetime="2026-12-24">12 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1215">#1215</a></div></article>
+<article id="update-1211"><div><h4>词库页按用途分类</h4><p>可以接着上次练，成套课本能直接找到下一册。</p></div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1211">#1211</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1213">#1213</a></div></article>
+<article id="update-1210"><div><h4>高中新教材等 30 本</h4><p>新增人教、北师大、外研高中新教材 17 本，新概念青少版 12 本，成人学士学位英语 1 本。</p></div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1210">#1210</a></div></article>
+<article id="update-1203"><div><h4>词库可以搜索</h4><p>输入「红宝书」「雅思」「人教版三年级」这类叫法就能找到词典。</p></div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1203">#1203</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1210">#1210</a></div></article>
+<article id="update-1208"><div><h4>今日复习</h4><p>每天把到了复习时间的单词排出来，练完就行。</p></div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1208">#1208</a></div></article>
+<article id="update-1208-2"><div><h4>熟词</h4><p>已经认识的单词可以标为熟词，以后的章节会跳过。</p></div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1208">#1208</a></div></article>
+<article id="update-1200"><div><h4>每本词典各记进度</h4><p>换到别的词典再回来，会从上次停下的单词接着练。</p></div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1200">#1200</a></div></article>
+<article id="update-1198" class="milestone"><div><h4>界面整体重做</h4><p>练习页、结算页、词库、错题本和数据统计重新设计，画面更安静，操作更一致。</p></div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1198">#1198</a></div></article>
+<article id="update-1195"><div><h4>界面有了英文</h4><p>按钮、设置和说明都能切换成英文。</p></div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1195">#1195</a><span class="who"><a href="https://github.com/ahmedsabryfr">@ahmedsabryfr</a></span></div></article>
+<article id="update-1193"><div><h4>生词本</h4><p>点书签图标或按 Ctrl + B 收进单词，之后可以查看、导出和单独练习。</p></div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1193">#1193</a><span class="who"><a href="https://github.com/javascriptpopo">@javascriptpopo</a></span></div></article>
+<article id="update-1194"><div><h4>打错不清空，刷新接着练</h4><p>可以保留输入、用退格改，也可以打完停一下。刷新页面后从原来的词继续。</p></div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1194">#1194</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1196">#1196</a><span class="who"><a href="https://github.com/AnyaReese">@AnyaReese</a><a href="https://github.com/glenncai">@glenncai</a><a href="https://github.com/WtecHtec">@WtecHtec</a><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></article>
+<article id="update-1196"><div><h4>自己设置快捷键</h4><p>练习页的快捷键都能修改、清除或恢复默认。</p></div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1196">#1196</a><span class="who"><a href="https://github.com/3DRX">@3DRX</a></span></div></article>
+<details><summary>还有 62 项小改动</summary>
+<ul>
+<li id="update-1291-4"><div><b>更新日志</b> 从 2021 年的第一个提交到今天，每一年改了什么、是谁做的，都写在这一页。</div><div class="facts"><time datetime="2026-12-31">12 月 31 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1291">#1291</a></div></li>
+<li id="update-1286-3"><div><b>日语的 ん 可以打 nn</b> 长音可以打「-」，「ぢ」「づ」可以打 di、du。手机和电脑的判断一样了，原来的打法都还能用。</div><div class="facts"><time datetime="2026-12-30">12 月 30 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1286">#1286</a></div></li>
+<li id="update-1290-3"><div><b>搜索、加单词和读音修正</b> 搜单词、连着加单词时，刚打的字不会丢。读音第一次没下载成功，再点喇叭就能听到。</div><div class="facts"><time datetime="2026-12-30">12 月 30 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1290">#1290</a></div></li>
+<li id="update-1289"><div><b>换词后不再读错单词</b> 换到下一个词，不会再读出上一个词。打完一章多按几个键，也不会离开结果页。</div><div class="facts"><time datetime="2026-12-30">12 月 30 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1289">#1289</a></div></li>
+<li id="update-1285"><div><b>KET 和 PET 补全</b> KET 增加到 2086 词，PET 增加到 3662 词，原来的顺序不变。</div><div class="facts"><time datetime="2026-12-30">12 月 30 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1285">#1285</a></div></li>
+<li id="update-1284"><div><b>左侧栏随时能点</b> 页面加载时点左侧栏不再没反应，删记录也不会多出备份文件。</div><div class="facts"><time datetime="2026-12-30">12 月 30 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1284">#1284</a></div></li>
+<li id="update-1281"><div><b>整理文字和字号</b> 界面说明更短，字号统一。听写可以正常暂停和继续，儿童词典的释义更适合孩子。</div><div class="facts"><time datetime="2026-12-30">12 月 30 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1281">#1281</a></div></li>
+<li id="update-1279"><div><b>背过的词</b> 在「记单词」里查看背过的词，可以搜索。多义词的每个常用意思都有例句。</div><div class="facts"><time datetime="2026-12-29">12 月 29 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1279">#1279</a></div></li>
+<li id="update-1276"><div><b>能打印的单词表</b> 21 本词典有了单词表网页，可以遮住自测、打印或下载成表格。</div><div class="facts"><time datetime="2026-12-29">12 月 29 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1276">#1276</a></div></li>
+<li id="update-1277"><div><b>手机可以关掉循环朗读</b> 释义开关会保持上次的选择，错题本先排还没记住的词。</div><div class="facts"><time datetime="2026-12-29">12 月 29 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1277">#1277</a></div></li>
+<li id="update-1278"><div><b>改正搭配和例句</b> 人名、地名不再配错搭配，38 句哈萨克语例句补上整句翻译。</div><div class="facts"><time datetime="2026-12-29">12 月 29 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1278">#1278</a></div></li>
+<li id="update-1275"><div><b>默认显示中文</b> 第一次打开都是中文，切换过语言才会记住。手机打开首页也不再跳走。</div><div class="facts"><time datetime="2026-12-29">12 月 29 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1275">#1275</a></div></li>
+<li id="update-1273"><div><b>打磨细节</b> 底部数字不再晃动，按钮提示不挡单词，快捷键写在提示里。</div><div class="facts"><time datetime="2026-12-29">12 月 29 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1273">#1273</a></div></li>
+<li id="update-1271"><div><b>打错后再读一遍</b> 输错时重新朗读单词，可以在声音设置里关掉。</div><div class="facts"><time datetime="2026-12-29">12 月 29 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1271">#1271</a></div></li>
+<li id="update-1270"><div><b>两个标签页不再互相影响</b> 同时开两个练习页，进度不会变回旧的，也不会丢字母。</div><div class="facts"><time datetime="2026-12-28">12 月 28 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1270">#1270</a></div></li>
+<li id="update-1262"><div><b>日语口语、语法和惯用句</b> 新增日剧日漫口语、JLPT N3 到 N1 语法词、复合动词与惯用句三本，词典共 651 本。</div><div class="facts"><time datetime="2026-12-27">12 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1262">#1262</a></div></li>
+<li id="update-1262-2"><div><b>9 本现代编程词典</b> 新增 Python、CSS 与 DOM、Java、Go、Rust、C++、SQL、算法和网络安全。</div><div class="facts"><time datetime="2026-12-27">12 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1262">#1262</a></div></li>
+<li id="update-1269"><div><b>移除 7 本整句词典</b> 整句改由句子和文章练习，雅思口语 900 句等 7 本不再保留，练过的记录还在。</div><div class="facts"><time datetime="2026-12-27">12 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1269">#1269</a></div></li>
+<li id="update-1267"><div><b>导入时改的释义会保留</b> 自动补充内容时，不再盖掉刚写的释义。</div><div class="facts"><time datetime="2026-12-27">12 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1267">#1267</a></div></li>
+<li id="update-1250"><div><b>按钮和弹窗统一</b> 全站按钮、菜单、开关和搜索框用同一种样式，按下去有反馈。</div><div class="facts"><time datetime="2026-12-27">12 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1250">#1250</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1266">#1266</a></div></li>
+<li id="update-1260"><div><b>3 本实用日语词典</b> 新增日本旅行、日本 IT 与职场敬语、日语拟声拟态词。</div><div class="facts"><time datetime="2026-12-27">12 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1260">#1260</a></div></li>
+<li id="update-1258"><div><b>4 本专业英语词典</b> 新增学术论文写作、金融与财会、产品设计与增长、商业合同与法律。</div><div class="facts"><time datetime="2026-12-27">12 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1258">#1258</a></div></li>
+<li id="update-1251"><div><b>介绍页有中英两版</b> 介绍页重做，中文和英文内容一致。</div><div class="facts"><time datetime="2026-12-27">12 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1251">#1251</a></div></li>
+<li id="update-1248"><div><b>日语和短语也有例句</b> JLPT 日语词和 1500 多条英语短语有了例句，部分单词附上用法提示。</div><div class="facts"><time datetime="2026-12-27">12 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1248">#1248</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1253">#1253</a></div></li>
+<li id="update-1252"><div><b>改正英美音标</b> 改正 385 处英式和美式音标写反的词。</div><div class="facts"><time datetime="2026-12-27">12 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1252">#1252</a></div></li>
+<li id="update-1254"><div><b>README 更新荣誉</b> 新写上打字练习类 Star 第一、GitHub 全球趋势榜第一、VS Code 安装量 5 万多，以及阮一峰周刊和 HelloGitHub 的推荐。</div><div class="facts"><time datetime="2026-12-27">12 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1254">#1254</a></div></li>
+<li id="update-1246"><div><b>手机上的弹窗和按键音</b> iPhone 上菜单和弹窗正常显示，切走再回来也有按键音。</div><div class="facts"><time datetime="2026-12-27">12 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1246">#1246</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1247">#1247</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1249">#1249</a></div></li>
+<li id="update-1241"><div><b>备份和朗读修正</b> 从文件夹找回时保留文章最新的内容，日语按原文朗读。</div><div class="facts"><time datetime="2026-12-26">12 月 26 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1241">#1241</a></div></li>
+<li id="update-1239"><div><b>常用词和 CEFR 等 6 本</b> 新增四级、六级、考研常用词，CEFR C1、C2 和高中作文主题词。</div><div class="facts"><time datetime="2026-12-26">12 月 26 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1239">#1239</a></div></li>
+<li id="update-1239-2"><div><b>初高中新教材 13 本</b> 新增沪外教七年级 2 册、外研高中 2 册、译林高中 3 册和上教版高中 6 册。</div><div class="facts"><time datetime="2026-12-26">12 月 26 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1239">#1239</a></div></li>
+<li id="update-1239-4"><div><b>文章增加到 314 篇</b> 新增 120 篇文章，优先推荐含有你练过的词的文章。词典也写明练过多少词。</div><div class="facts"><time datetime="2026-12-26">12 月 26 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1239">#1239</a></div></li>
+<li id="update-1238"><div><b>只再练没记住的词</b> 打完一章，可以只练打错和看过答案的词，直到都写对。默写时也能不朗读。</div><div class="facts"><time datetime="2026-12-26">12 月 26 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1238">#1238</a></div></li>
+<li id="update-1237"><div><b>初中新教材 15 本</b> 新增仁爱版、冀教版和北师大版初中新教材，各 5 册。</div><div class="facts"><time datetime="2026-12-25">12 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1237">#1237</a></div></li>
+<li id="update-1237-2"><div><b>分享数据统计</b> 数据统计页可以做成图片。粘贴文章后，先看整理结果再开始。</div><div class="facts"><time datetime="2026-12-25">12 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1237">#1237</a></div></li>
+<li id="update-1236"><div><b>文章增加到 194 篇</b> 一次新增 99 篇，按难度分成三段。</div><div class="facts"><time datetime="2026-12-25">12 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1236">#1236</a></div></li>
+<li id="update-1236-2"><div><b>BEC、考研词组等 10 本</b> 新增 BEC 三级、TOEIC、FCE、考研词组和熟词僻义、雅思词组、高中乱序和 Basic English。</div><div class="facts"><time datetime="2026-12-25">12 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1236">#1236</a></div></li>
+<li id="update-1233"><div><b>文章增加到 95 篇</b> 新增技术和故事两类，可以按标题、作者、题材和难度搜索，统计也算上句子和文章。</div><div class="facts"><time datetime="2026-12-25">12 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1233">#1233</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1235">#1235</a></div></li>
+<li id="update-1232"><div><b>单词列表看得出错在哪</b> 列表改成一行一个词，标出打错的字母。默写时遮住还没打的词。</div><div class="facts"><time datetime="2026-12-25">12 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1232">#1232</a></div></li>
+<li id="update-1229"><div><b>打字更跟手</b> 打字和计时反应更快，换词、换页有很轻的过渡。</div><div class="facts"><time datetime="2026-12-25">12 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1229">#1229</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1230">#1230</a></div></li>
+<li id="update-1228"><div><b>每一章各记进度</b> 换章再回来，从原处继续，也可以从头开始。Esc 和后退键都回到同一处。</div><div class="facts"><time datetime="2026-12-24">12 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1228">#1228</a></div></li>
+<li id="update-1226"><div><b>人教版新教材 7 本</b> 新增四下、五上、六上、七上、八上、八下和九上，并补全牛津 3000 词。</div><div class="facts"><time datetime="2026-12-24">12 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1226">#1226</a></div></li>
+<li id="update-1226-2"><div><b>PETS、ACT 等 11 本</b> 新增 PETS 四个级别、自考英语（一）、医学英语、ACT、AWL、雅思阅读和初高中短语。</div><div class="facts"><time datetime="2026-12-24">12 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1226">#1226</a></div></li>
+<li id="update-1226-3"><div><b>大学和研究生考试 11 本</b> 新增四六级、专四、专八、考研、考博、同等学力、英语应用能力和大学生竞赛等。</div><div class="facts"><time datetime="2026-12-24">12 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1226">#1226</a></div></li>
+<li id="update-1221"><div><b>在介绍页支持我们</b> 可以直接选金额，手机上能打开支付宝付款。</div><div class="facts"><time datetime="2026-12-24">12 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1221">#1221</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1223">#1223</a></div></li>
+<li id="update-1216"><div><b>刷新后不丢字母</b> 单词一出现就能打。随机顺序的错题复习，刷新后也按原来的顺序继续。</div><div class="facts"><time datetime="2026-12-24">12 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1216">#1216</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1218">#1218</a></div></li>
+<li id="update-1214"><div><b>用时和速度更准确</b> 暂停的时间不再算进去，中途离开也不会少算。</div><div class="facts"><time datetime="2026-12-24">12 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1214">#1214</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1215">#1215</a></div></li>
+<li id="update-1205"><div><b>小镇纪念图片</b> 捐赠后，小镇会亮起灯，送一张可以保存的纪念图片。</div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1205">#1205</a></div></li>
+<li id="update-1212"><div><b>新的介绍页</b> 手机和电脑都能看，说清这个网站能做什么。</div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1212">#1212</a></div></li>
+<li id="update-1202"><div><b>改正一大批词条</b> 改正 20 多本词典里的错词和释义、34 个日语罗马音，并清理 SAT 1700。</div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1202">#1202</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1207">#1207</a></div></li>
+<li id="update-1209"><div><b>平板和手机说明更清楚</b> 没有键盘的平板可以先翻看单词，手机上能复制链接到电脑打开。</div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1209">#1209</a></div></li>
+<li id="update-1202-2"><div><b>é 和 ñ 用普通字母就能打</b> 输入 cafe 就能打完 café。按退格也不会再离开页面。</div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1202">#1202</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1206">#1206</a></div></li>
+<li id="update-1206"><div><b>第一次打开更快</b> 首次打开少下载约三成脚本。</div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1206">#1206</a></div></li>
+<li id="update-1207"><div><b>人教版新教材 4 本</b> 新增人教版新教材三年级上下册、四年级上册和七年级下册。</div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1207">#1207</a></div></li>
+<li id="update-1202-3"><div><b>自己部署后词典能打开</b> 用 Docker 部署时，刷新页面和加载词典都正常。</div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1202">#1202</a></div></li>
+<li id="update-1200-2"><div><b>换词时发音立刻响起</b> 提前加载下一个词的声音，切过去就能听到。</div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1200">#1200</a></div></li>
+<li id="update-1200-3"><div><b>错题本可以直接练</b> 不同词典的错词能放在一起练。错题复习每次 20 个，错得多的先来。</div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1200">#1200</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1198">#1198</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1208">#1208</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1199">#1199</a></div></li>
+<li id="update-1197"><div><b>新界面更稳</b> 连续打字不丢字母，打开弹窗时自动暂停，断网时有说明和刷新按钮。</div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1197">#1197</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1198">#1198</a></div></li>
+<li id="update-1192"><div><b>日语支持训令式罗马音</b> si、tu 这类写法也算对，还可以把显示换成训令式。</div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1192">#1192</a><span class="who"><a href="https://github.com/lnuxe">@lnuxe</a><a href="https://github.com/LovelyRua">@LovelyRua</a></span></div></li>
+<li id="update-1191"><div><b>按书分章的雅思真经</b> 雅思词汇真经可以照书上的章节练，每章再分成 20 词一节。</div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1191">#1191</a><span class="who"><a href="https://github.com/Fujiihiroki99">@Fujiihiroki99</a></span></div></li>
+<li id="update-1185"><div><b>4 本社区词典</b> 新增 CET-6 高频词、译林版选择性必修 2、零基础到能交流和航空机场英语，并改正印尼语词典。</div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1185">#1185</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1181">#1181</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1190">#1190</a><span class="who"><a href="https://github.com/czunique">@czunique</a><a href="https://github.com/Kevin-blog">@Kevin-blog</a><a href="https://github.com/llao26022-mm">@llao26022-mm</a><a href="https://github.com/q74vhxtmvk-sys">@q74vhxtmvk-sys</a><a href="https://github.com/zhuaiyi">@zhuaiyi</a><a href="https://github.com/zhy-kszt">@zhy-kszt</a></span></div></li>
+<li id="update-1188"><div><b>更多日语词能发音</b> 片假名、星期等日语词恢复发音。</div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1188">#1188</a></div></li>
+<li id="update-1187"><div><b>练习和错题本不再出错</b> 遇到不完整的词条不再白屏，并改正牛津 5000、IELTS 词典和按键正确率。</div><div class="facts"><time datetime="2026-12-23">12 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1187">#1187</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1186">#1186</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1183">#1183</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1130">#1130</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1124">#1124</a><span class="who"><a href="https://github.com/ChangeNaming">@ChangeNaming</a><a href="https://github.com/touma4275-hub">@touma4275-hub</a><a href="https://github.com/menlieyijin">@menlieyijin</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2026-11">
+<h3>11 月</h3>
+<div>
+<article id="update-1076"><div><h4>8 本社区词典</h4><p>新增雅思阅读考点、刘夏来听力、SAT 1700、常用 5000 词、NGSL 2818 和 3 本 TOEFL。</p></div><div class="facts"><time datetime="2026-11-20">11 月 20 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1076">#1076</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1050">#1050</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1079">#1079</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1098">#1098</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1137">#1137</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1102">#1102</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1087">#1087</a><span class="who"><a href="https://github.com/cita-777">@cita-777</a><a href="https://github.com/bituion">@bituion</a><a href="https://github.com/Dean-999">@Dean-999</a><a href="https://github.com/moorebettyjyqlr9027-design">@moorebettyjyqlr9027-design</a><a href="https://github.com/Geckoyoco">@Geckoyoco</a><a href="https://github.com/wannabeyourfriend">@wannabeyourfriend</a><a href="https://github.com/AvalonskyAfar">@AvalonskyAfar</a></span></div></article>
+<details><summary>还有 9 项小改动</summary>
+<ul>
+<li id="update-1174"><div><b>全部跳过时成绩不再出错</b> 一章里没有打字时，正确率和速度也能正常显示。</div><div class="facts"><time datetime="2026-11-26">11 月 26 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1174">#1174</a></div></li>
+<li id="update-1168"><div><b>德语复数词能打完</b> 去掉打不出的复数符号，最后一个词也能用快捷键跳过。</div><div class="facts"><time datetime="2026-11-24">11 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1168">#1168</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1169">#1169</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1170">#1170</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1172">#1172</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1173">#1173</a></div></li>
+<li id="update-1160"><div><b>发音和输入更可靠</b> 开着输入法不再打断练习，进入新章节的第一个字母不会丢，更多日语、德语词能发音。</div><div class="facts"><time datetime="2026-11-23">11 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1160">#1160</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1161">#1161</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1163">#1163</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1164">#1164</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1165">#1165</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1166">#1166</a></div></li>
+<li id="update-1155"><div><b>设置能滚动，计时会停</b> 设置窗口可以滚到底，结算页上按字母键不会再继续计时。</div><div class="facts"><time datetime="2026-11-21">11 月 21 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1155">#1155</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1156">#1156</a></div></li>
+<li id="update-1143"><div><b>词典里的词都能打完</b> 改正多余写法和打不出的省略号，超频单词 2 级也能单独打开。</div><div class="facts"><time datetime="2026-11-20">11 月 20 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1143">#1143</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1144">#1144</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1151">#1151</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1154">#1154</a></div></li>
+<li id="update-1152"><div><b>跳过的错词也会记下</b> 打错后跳过的词会进错题本，词组和刚切到的词也能正常发音。</div><div class="facts"><time datetime="2026-11-20">11 月 20 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1152">#1152</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1153">#1153</a></div></li>
+<li id="update-1150"><div><b>国内镜像停止更新</b> Gitee 上的镜像不再同步，主站照常使用。</div><div class="facts"><time datetime="2026-11-20">11 月 20 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1150">#1150</a></div></li>
+<li id="update-1141"><div><b>清理一批老问题</b> 调整窗口不再刷新页面，功能键和输入法不再算打错，删除错词后列表立刻更新。</div><div class="facts"><time datetime="2026-11-20">11 月 20 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1141">#1141</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1142">#1142</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1145">#1145</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1146">#1146</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1147">#1147</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1149">#1149</a></div></li>
+<li id="update-1070"><div><b>德语、地球物理等 5 本</b> 新增新一代大学德语 1 和 2、译林四年级下册、地球物理学名词和 PTE WFD 易错词。</div><div class="facts"><time datetime="2026-11-20">11 月 20 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1070">#1070</a><a href="https://github.com/RealKai42/qwerty-learner/pull/982">#982</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1089">#1089</a><a href="https://github.com/RealKai42/qwerty-learner/pull/966">#966</a><span class="who"><a href="https://github.com/boatchanting">@boatchanting</a><a href="https://github.com/slc14211421">@slc14211421</a><a href="https://github.com/UPCzpc">@UPCzpc</a><a href="https://github.com/lesssweet121">@lesssweet121</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2026-09">
+<h3>9 月</h3>
+<div>
+<ul>
+<li id="update-1111"><div><b>更新小红书二维码</b> 旧二维码过期，换成新的。</div><div class="facts"><time datetime="2026-09-08">9 月 8 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1111">#1111</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2026-03">
+<h3>3 月</h3>
+<div>
+<ul>
+<li id="update-6867f4c3"><div><b>改写支持邀请</b> 捐赠提醒说明了维护成本，词典申请的说明也更清楚。</div><div class="facts"><time datetime="2026-03-09">3 月 9 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/6867f4c3">6867f4c3</a><a href="https://github.com/RealKai42/qwerty-learner/commit/2498f753">2498f753</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month people"><h3>新加入的人</h3><p><a href="https://github.com/AvalonskyAfar">AvalonskyAfar</a>
+<a href="https://github.com/UPCzpc">UPCzpc</a>
+<a href="https://github.com/wannabeyourfriend">wannabeyourfriend</a>
+<a href="https://github.com/lnuxe">lnuxe</a>
+<a href="https://github.com/LovelyRua">LovelyRua</a>
+<a href="https://github.com/cita-777">cita-777</a>
+<a href="https://github.com/bituion">bituion</a>
+<a href="https://github.com/Dean-999">Dean-999</a>
+<a href="https://github.com/moorebettyjyqlr9027-design">moorebettyjyqlr9027-design</a>
+<a href="https://github.com/Geckoyoco">Geckoyoco</a>
+<a href="https://github.com/boatchanting">boatchanting</a>
+<a href="https://github.com/slc14211421">slc14211421</a>
+<a href="https://github.com/ChangeNaming">ChangeNaming</a>
+<a href="https://github.com/touma4275-hub">touma4275-hub</a>
+<a href="https://github.com/menlieyijin">menlieyijin</a>
+<a href="https://github.com/DaHaiHuha">DaHaiHuha</a>
+<a href="https://github.com/czunique">czunique</a>
+<a href="https://github.com/Kevin-blog">Kevin-blog</a>
+<a href="https://github.com/llao26022-mm">llao26022-mm</a>
+<a href="https://github.com/q74vhxtmvk-sys">q74vhxtmvk-sys</a>
+<a href="https://github.com/Fujiihiroki99">Fujiihiroki99</a>
+<a href="https://github.com/zhy-kszt">zhy-kszt</a></p></section>
+</div>
+</section>
+<section class="year" id="2025">
+<div class="wrap">
+<header><div><h2>2025</h2><p>日语可以从平假名、片假名练起，错题本可以导出，编程词典里多了 Rust。</p></div><figure><div class="frame"><img src="../changelog/p2025.webp" alt="平假名，2025 年 12 月 12 日。用当时的代码重新运行后截图" width="1600" height="1000" loading="lazy" /></div><figcaption>平假名，2025 年 12 月 12 日。用当时的代码重新运行后截图</figcaption></figure></header>
+<section class="month" id="2025-12">
+<h3>12 月</h3>
+<div>
+<article id="update-951"><div><h4>平假名、片假名和生物医学</h4><p>可以从五十音练起，另有生物医学词汇和带助记的 zhanghongyan TOEFL。</p></div><div class="facts"><time datetime="2025-12-12">12 月 12 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/951">#951</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1034">#1034</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1004">#1004</a><span class="who"><a href="https://github.com/shicdev">@shicdev</a><a href="https://github.com/liuhangbin">@liuhangbin</a><a href="https://github.com/IVY-fyh">@IVY-fyh</a></span></div></article>
+<ul>
+<li id="update-1037"><div><b>改正 N5 和标点</b> 改正 N5 释义、雅思词典和中文标点，手机介绍页的图片轮播也恢复正常。</div><div class="facts"><time datetime="2025-12-12">12 月 12 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1037">#1037</a><a href="https://github.com/RealKai42/qwerty-learner/pull/989">#989</a><a href="https://github.com/RealKai42/qwerty-learner/pull/957">#957</a><a href="https://github.com/RealKai42/qwerty-learner/pull/974">#974</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1042">#1042</a><span class="who"><a href="https://github.com/SpiffyEight77">@SpiffyEight77</a><a href="https://github.com/JayMeDotDot">@JayMeDotDot</a><a href="https://github.com/OrezzerO">@OrezzerO</a><a href="https://github.com/hippieZhou">@hippieZhou</a></span></div></li>
+<li id="update-974"><div><b>改正雅思 wang C5</b> 改正雅思 wang C5 里的错误。</div><div class="facts"><time datetime="2025-12-12">12 月 12 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/974">#974</a><span class="who"><a href="https://github.com/hippieZhou">@hippieZhou</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2025-11">
+<h3>11 月</h3>
+<div>
+<ul>
+<li id="update-1007"><div><b>音效词典按国际分类</b> 游戏音效词典按 UCS 标准重新整理，并新增 UCS 分类词典。</div><div class="facts"><time datetime="2025-11-04">11 月 4 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1007">#1007</a><span class="who"><a href="https://github.com/YuboSound">@YuboSound</a></span></div></li>
+<li id="update-940"><div><b>游戏音效英语</b> 新增游戏音效库常用英语，共 535 词。</div><div class="facts"><time datetime="2025-11-04">11 月 4 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/940">#940</a><a href="https://github.com/RealKai42/qwerty-learner/pull/1007">#1007</a><span class="who"><a href="https://github.com/YuboSound">@YuboSound</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2025-08">
+<h3>8 月</h3>
+<div>
+<ul>
+<li id="update-1010"><div><b>手机介绍页改版</b> 手机上的介绍页重新设计，功能讲得更清楚。</div><div class="facts"><time datetime="2025-08-05">8 月 5 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1010">#1010</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2025-07">
+<h3>7 月</h3>
+<div>
+<ul>
+<li id="update-64956578"><div><b>Trendshift 徽章</b> README 首页放上 Trendshift 榜单徽章。</div><div class="facts"><time datetime="2025-07-07">7 月 7 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/64956578">64956578</a></div></li>
+<li id="update-1005"><div><b>一次导出全部错词</b> 导出时包含错题本里的所有词，不只当前这一页。</div><div class="facts"><time datetime="2025-07-07">7 月 7 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1005">#1005</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2025-03">
+<h3>3 月</h3>
+<div>
+<ul>
+<li id="update-a193b9f8"><div><b>2026 考研英语词汇</b> 新增 2026 考研英语 hongbaoshu，共 4858 词。</div><div class="facts"><time datetime="2025-03-07">3 月 7 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/a193b9f8">a193b9f8</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2025-02">
+<h3>2 月</h3>
+<div>
+<ul>
+<li id="update-938"><div><b>小学英语和上海六年级</b> 新增剑桥小学英语 JOIN IN 和上海新教材六年级下册，并改正雅思 wang C11。</div><div class="facts"><time datetime="2025-02-25">2 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/938">#938</a><a href="https://github.com/RealKai42/qwerty-learner/pull/937">#937</a><span class="who"><a href="https://github.com/jp311">@jp311</a><a href="https://github.com/hippieZhou">@hippieZhou</a></span></div></li>
+<li id="update-54994b2b"><div><b>PTE 和 FCE 常用短语</b> 新增 PTE、FCE 常用短语各一本。</div><div class="facts"><time datetime="2025-02-13">2 月 13 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/54994b2b">54994b2b</a></div></li>
+<li id="update-932"><div><b>改正 wanglu 807</b> 改正雅思 wanglu 807 的拼写。</div><div class="facts"><time datetime="2025-02-04">2 月 4 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/932">#932</a><span class="who"><a href="https://github.com/5dplay">@5dplay</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2025-01">
+<h3>1 月</h3>
+<div>
+<article id="update-921"><div><h4>6 本社区词典</h4><p>新增超高频词 3 级、2025 考研 shanguo、Roger's Words 和考研 926 词。</p></div><div class="facts"><time datetime="2025-01-21">1 月 21 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/921">#921</a><a href="https://github.com/RealKai42/qwerty-learner/pull/863">#863</a><a href="https://github.com/RealKai42/qwerty-learner/pull/887">#887</a><a href="https://github.com/RealKai42/qwerty-learner/pull/899">#899</a><a href="https://github.com/RealKai42/qwerty-learner/pull/923">#923</a><span class="who"><a href="https://github.com/Clownlys">@Clownlys</a><a href="https://github.com/patient-fyd">@patient-fyd</a><a href="https://github.com/Wenrh2004">@Wenrh2004</a><a href="https://github.com/479dypeiyao">@479dypeiyao</a></span></div></article>
+<details><summary>还有 7 项小改动</summary>
+<ul>
+<li id="update-869"><div><b>导出错题本</b> 错题可以存成 Excel 或 TXT，打印或换个工具复习。</div><div class="facts"><time datetime="2025-01-23">1 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/869">#869</a><span class="who"><a href="https://github.com/ljt990218">@ljt990218</a></span></div></li>
+<li id="update-925"><div><b>新外研七年级下册</b> 新增新版外研七年级下册，共 306 词。</div><div class="facts"><time datetime="2025-01-23">1 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/925">#925</a><span class="who"><a href="https://github.com/angrykg">@angrykg</a></span></div></li>
+<li id="update-7afe0f7c"><div><b>PTE WFD 高频词</b> 新增 PTE WFD 高频词汇，2025 年 4 月移除。</div><div class="facts"><time datetime="2025-01-22">1 月 22 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/7afe0f7c">7afe0f7c</a></div></li>
+<li id="update-902"><div><b>4 本 Rust 词典</b> 新增 Rust 关键字、String、Vector 和 HashMap。</div><div class="facts"><time datetime="2025-01-22">1 月 22 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/902">#902</a><span class="who"><a href="https://github.com/tendguo">@tendguo</a></span></div></li>
+<li id="update-866"><div><b>一批社区修正</b> 改正日语、2025 考研等词典，友情链接在深色模式下也能看清。</div><div class="facts"><time datetime="2025-01-21">1 月 21 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/866">#866</a><a href="https://github.com/RealKai42/qwerty-learner/pull/878">#878</a><a href="https://github.com/RealKai42/qwerty-learner/pull/882">#882</a><a href="https://github.com/RealKai42/qwerty-learner/pull/888">#888</a><a href="https://github.com/RealKai42/qwerty-learner/pull/914">#914</a><span class="who"><a href="https://github.com/0xAlbertChen">@0xAlbertChen</a><a href="https://github.com/zhenghaoyang24">@zhenghaoyang24</a><a href="https://github.com/hubingkang">@hubingkang</a><a href="https://github.com/xiaobinqt">@xiaobinqt</a><a href="https://github.com/ruirui-wang-study">@ruirui-wang-study</a></span></div></li>
+<li id="update-907"><div><b>雅思听力直通车 19 天</b> 新增 xdf 雅思听力直通车，共 19 天。</div><div class="facts"><time datetime="2025-01-16">1 月 16 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/907">#907</a><span class="who"><a href="https://github.com/chenting1">@chenting1</a><a href="https://github.com/104496727">@104496727</a></span></div></li>
+<li id="update-cca2e20e"><div><b>2024 PET 词典</b> 新增 2024 年 PET 词汇，共 1871 词。</div><div class="facts"><time datetime="2025-01-10">1 月 10 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/cca2e20e">cca2e20e</a></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month people"><h3>新加入的人</h3><p><a href="https://github.com/479dypeiyao">479dypeiyao</a>
+<a href="https://github.com/tendguo">tendguo</a>
+<a href="https://github.com/ElvisClaros">ElvisClaros</a>
+<a href="https://github.com/ruirui-wang-study">ruirui-wang-study</a>
+<a href="https://github.com/Clownlys">Clownlys</a>
+<a href="https://github.com/IvanTan15">IvanTan15</a>
+<a href="https://github.com/jp311">jp311</a>
+<a href="https://github.com/YuboSound">YuboSound</a>
+<a href="https://github.com/shicdev">shicdev</a>
+<a href="https://github.com/OrezzerO">OrezzerO</a>
+<a href="https://github.com/lesssweet121">lesssweet121</a>
+<a href="https://github.com/JayMeDotDot">JayMeDotDot</a>
+<a href="https://github.com/IVY-fyh">IVY-fyh</a>
+<a href="https://github.com/liuhangbin">liuhangbin</a>
+<a href="https://github.com/SpiffyEight77">SpiffyEight77</a></p></section>
+</div>
+</section>
+<section class="year" id="2024">
+<div class="wrap">
+<header><div><h2>2024</h2><p>社区带来了哈萨克语和印尼语，日语词典有了中文释义。词典从 253 本增加到 332 本。</p></div><figure><div class="frame"><img src="../changelog/p2024.webp" alt="哈萨克语「你好」，2024 年 12 月 24 日。用当时的代码重新运行后截图" width="1600" height="1000" loading="lazy" /></div><figcaption>哈萨克语「你好」，2024 年 12 月 24 日。用当时的代码重新运行后截图</figcaption></figure></header>
+<section class="month" id="2024-11">
+<h3>11 月</h3>
+<div>
+<ul>
+<li id="update-02ac8df3"><div><b>友情链接图片正常显示</b> 修复友情链接里打不开的图片。</div><div class="facts"><time datetime="2024-11-09">11 月 9 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/02ac8df3">02ac8df3</a><a href="https://github.com/RealKai42/qwerty-learner/commit/9370375f">9370375f</a></div></li>
+<li id="update-6061c4bb"><div><b>友情链接</b> 新增一页，放作者的博客、一档播客和另一个背单词应用。</div><div class="facts"><time datetime="2024-11-01">11 月 1 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/6061c4bb">6061c4bb</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2024-10">
+<h3>10 月</h3>
+<div>
+<ul>
+<li id="update-852"><div><b>考研、专升本和竞赛</b> 新增 2025 考研 hongbaoshu、专升本 3000 词、新外研七年级上册和 OI / XCPC 竞赛词汇。</div><div class="facts"><time datetime="2024-10-08">10 月 8 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/852">#852</a><a href="https://github.com/RealKai42/qwerty-learner/pull/854">#854</a><a href="https://github.com/RealKai42/qwerty-learner/pull/855">#855</a><a href="https://github.com/RealKai42/qwerty-learner/pull/857">#857</a><span class="who"><a href="https://github.com/eeseao">@eeseao</a><a href="https://github.com/usemain">@usemain</a><a href="https://github.com/hubingkang">@hubingkang</a><a href="https://github.com/angrykg">@angrykg</a><a href="https://github.com/shiquda">@shiquda</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2024-09">
+<h3>9 月</h3>
+<div>
+<article id="update-845"><div><h4>印尼语来了</h4><p>新增印尼语高频词汇，共 3043 词。</p></div><div class="facts"><time datetime="2024-09-09">9 月 9 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/845">#845</a><span class="who"><a href="https://github.com/zhuaiyi">@zhuaiyi</a></span></div></article>
+<details><summary>还有 7 项小改动</summary>
+<ul>
+<li id="update-cccccf71"><div><b>GitCode G-Star</b> README 写上 GitCode G-Star 计划毕业项目。</div><div class="facts"><time datetime="2024-09-12">9 月 12 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/cccccf71">cccccf71</a><a href="https://github.com/RealKai42/qwerty-learner/commit/92620a74">92620a74</a></div></li>
+<li id="update-9225776b"><div><b>更新雅思 9988</b> 更新雅思 9988 wangyong 词典的内容。</div><div class="facts"><time datetime="2024-09-09">9 月 9 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/9225776b">9225776b</a><a href="https://github.com/RealKai42/qwerty-learner/commit/5b9062d4">5b9062d4</a></div></li>
+<li id="update-849"><div><b>雅思听力 18 天</b> 新增 18 天的雅思听力词汇，每天一本。</div><div class="facts"><time datetime="2024-09-09">9 月 9 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/849">#849</a><a href="https://github.com/RealKai42/qwerty-learner/pull/850">#850</a><span class="who"><a href="https://github.com/104496727">@104496727</a><a href="https://github.com/chenting1">@chenting1</a></span></div></li>
+<li id="update-847"><div><b>手机上有了介绍页</b> 用手机打开，会看到网站介绍和功能图片。</div><div class="facts"><time datetime="2024-09-09">9 月 9 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/847">#847</a><span class="who"><a href="https://github.com/rainnoon">@rainnoon</a></span></div></li>
+<li id="update-793"><div><b>空格不再打开下拉框</b> 打字按空格时，不会误开顶部菜单。开始按钮会写明是开始还是暂停。</div><div class="facts"><time datetime="2024-09-09">9 月 9 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/793">#793</a><a href="https://github.com/RealKai42/qwerty-learner/pull/788">#788</a><span class="who"><a href="https://github.com/rainnoon">@rainnoon</a><a href="https://github.com/JayChou404">@JayChou404</a></span></div></li>
+<li id="update-836"><div><b>改正几本词典</b> 改正雅思 wang C11、雅思口语 900 句，以及 app 和 application 的释义。</div><div class="facts"><time datetime="2024-09-04">9 月 4 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/836">#836</a><a href="https://github.com/RealKai42/qwerty-learner/pull/843">#843</a><a href="https://github.com/RealKai42/qwerty-learner/pull/844">#844</a><span class="who"><a href="https://github.com/Onion-L">@Onion-L</a><a href="https://github.com/hippieZhou">@hippieZhou</a></span></div></li>
+<li id="update-838"><div><b>删除错词记录</b> 已经记住的词，可以从错题本里删掉。</div><div class="facts"><time datetime="2024-09-04">9 月 4 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/838">#838</a><a href="https://github.com/RealKai42/qwerty-learner/pull/841">#841</a><a href="https://github.com/RealKai42/qwerty-learner/pull/842">#842</a><span class="who"><a href="https://github.com/rainnoon">@rainnoon</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2024-08">
+<h3>8 月</h3>
+<div>
+<ul>
+<li id="update-830"><div><b>改正 RAZ、雅思和 GRE</b> 改正 RAZ AA、雅思口语 900 句和 GRE 词以类记里的错误。</div><div class="facts"><time datetime="2024-08-21">8 月 21 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/830">#830</a><a href="https://github.com/RealKai42/qwerty-learner/pull/834">#834</a><span class="who"><a href="https://github.com/wlbksy">@wlbksy</a><a href="https://github.com/hippieZhou">@hippieZhou</a></span></div></li>
+<li id="update-831"><div><b>Arduino 词典</b> 新增 Arduino 编程常用词，共 78 个。</div><div class="facts"><time datetime="2024-08-21">8 月 21 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/831">#831</a><span class="who"><a href="https://github.com/fmeng">@fmeng</a></span></div></li>
+<li id="update-820"><div><b>词典和错题本修正</b> 改正拼写和无效词条，人教版一年级下册可以打开，错题本能正常发音。</div><div class="facts"><time datetime="2024-08-14">8 月 14 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/820">#820</a><a href="https://github.com/RealKai42/qwerty-learner/pull/821">#821</a><a href="https://github.com/RealKai42/qwerty-learner/pull/824">#824</a><span class="who"><a href="https://github.com/HashCookie">@HashCookie</a><a href="https://github.com/winglechen">@winglechen</a><a href="https://github.com/baekilda">@baekilda</a></span></div></li>
+<li id="update-822"><div><b>日语版说明</b> 有了日语 README，日本用户也能看懂怎么用。</div><div class="facts"><time datetime="2024-08-14">8 月 14 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/822">#822</a><span class="who"><a href="https://github.com/eltociear">@eltociear</a></span></div></li>
+<li id="update-810"><div><b>北京初中词汇</b> 新增北京初中英语词汇，共 1844 词。</div><div class="facts"><time datetime="2024-08-14">8 月 14 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/810">#810</a><span class="who"><a href="https://github.com/YingbingGit">@YingbingGit</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2024-07">
+<h3>7 月</h3>
+<div>
+<ul>
+<li id="update-811"><div><b>再次改正新概念第一册</b> 修正新概念英语第一册里的错误单词。</div><div class="facts"><time datetime="2024-07-11">7 月 11 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/811">#811</a><span class="who"><a href="https://github.com/sankeyangshu">@sankeyangshu</a></span></div></li>
+<li id="update-c726aaef"><div><b>雅思口语 900 句</b> 新增雅思口语 900 句，练习整句表达。2026 年 12 月移除。</div><div class="facts"><time datetime="2024-07-10">7 月 10 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/c726aaef">c726aaef</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2024-06">
+<h3>6 月</h3>
+<div>
+<article id="update-772"><div><h4>哈萨克语来了</h4><p>新增哈萨克语基础 3000 词，分老文字和西里尔字母两本。</p></div><div class="facts"><time datetime="2024-06-11">6 月 11 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/772">#772</a><span class="who"><a href="https://github.com/HerbertHe">@HerbertHe</a></span></div></article>
+<ul>
+<li id="update-802"><div><b>GRE 重点 1500 词</b> 新增 GRE 重点 1500 词。</div><div class="facts"><time datetime="2024-06-24">6 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/802">#802</a><span class="who"><a href="https://github.com/Pupa-at-large">@Pupa-at-large</a></span></div></li>
+<li id="update-771"><div><b>自己部署更简单</b> 提供 Docker Compose 配置，一条命令就能启动自己的网站。</div><div class="facts"><time datetime="2024-06-11">6 月 11 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/771">#771</a><span class="who"><a href="https://github.com/luojiyin1987">@luojiyin1987</a></span></div></li>
+<li id="update-795"><div><b>100 个句子记雅思词</b> 新增「100 个句子记完 7000 个雅思单词」。</div><div class="facts"><time datetime="2024-06-11">6 月 11 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/795">#795</a><span class="who"><a href="https://github.com/sinjinshi">@sinjinshi</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2024-03">
+<h3>3 月</h3>
+<div>
+<article id="update-765"><div><h4>日语词典有了中文释义</h4><p>日语常见词和 N5 到 N1 新增中文释义版，共 6 本。</p></div><div class="facts"><time datetime="2024-03-27">3 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/765">#765</a><span class="who"><a href="https://github.com/tplog">@tplog</a></span></div></article>
+<ul>
+<li id="update-769"><div><b>听发音不再触发下载</b> 装了下载工具时，播放单词不会再弹出下载。</div><div class="facts"><time datetime="2024-03-28">3 月 28 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/769">#769</a><span class="who"><a href="https://github.com/grey6966">@grey6966</a></span></div></li>
+<li id="update-d8d4a1f3"><div><b>外研新起点和 GRE</b> 新增外研新起点三到六年级 8 册，以及 GRE 词以类记。</div><div class="facts"><time datetime="2024-03-25">3 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/d8d4a1f3">d8d4a1f3</a><a href="https://github.com/RealKai42/qwerty-learner/commit/5186eed7">5186eed7</a></div></li>
+<li id="update-762"><div><b>C# 关键字和字符串</b> 新增 C# 关键字和 String API 两本。</div><div class="facts"><time datetime="2024-03-11">3 月 11 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/762">#762</a><span class="who"><a href="https://github.com/ihuadz">@ihuadz</a></span></div></li>
+<li id="update-c56d44f0"><div><b>高考阅读和听说词汇</b> 新增高考英语阅读高频词和听说考试常见词。</div><div class="facts"><time datetime="2024-03-09">3 月 9 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/c56d44f0">c56d44f0</a><a href="https://github.com/RealKai42/qwerty-learner/commit/f2b13ef7">f2b13ef7</a></div></li>
+<li id="update-6ce88ffb"><div><b>人教版新起点 12 册</b> 新增人教版新起点一到六年级，以及专升本学士学位英语。</div><div class="facts"><time datetime="2024-03-06">3 月 6 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/6ce88ffb">6ce88ffb</a><a href="https://github.com/RealKai42/qwerty-learner/commit/bb81b325">bb81b325</a><a href="https://github.com/RealKai42/qwerty-learner/commit/e8daba3d">e8daba3d</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2024-02">
+<h3>2 月</h3>
+<div>
+<ul>
+<li id="update-755"><div><b>改正日语单词</b> 改正日语词典里「スピーチ」的写法。</div><div class="facts"><time datetime="2024-02-24">2 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/755">#755</a><span class="who"><a href="https://github.com/Oshibuki">@Oshibuki</a></span></div></li>
+<li id="update-c74c0438"><div><b>作者的其他作品</b> 点作者按钮，可以看到他的介绍和其他作品。</div><div class="facts"><time datetime="2024-02-20">2 月 20 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/c74c0438">c74c0438</a></div></li>
+<li id="update-741"><div><b>按 Tab 看释义</b> 关掉释义时，按住 Tab 可以看一眼。</div><div class="facts"><time datetime="2024-02-17">2 月 17 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/741">#741</a><span class="who"><a href="https://github.com/EnochGao">@EnochGao</a></span></div></li>
+<li id="update-f3287267"><div><b>专插本词典</b> 新增广东专插本英语词汇，共 3217 词。</div><div class="facts"><time datetime="2024-02-15">2 月 15 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/f3287267">f3287267</a><a href="https://github.com/RealKai42/qwerty-learner/commit/ccda6222">ccda6222</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2024-01">
+<h3>1 月</h3>
+<div>
+<ul>
+<li id="update-735"><div><b>单词列表显示日语汉字</b> 左侧单词列表里，日语词也显示原文。</div><div class="facts"><time datetime="2024-01-21">1 月 21 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/735">#735</a><span class="who"><a href="https://github.com/Tubring25">@Tubring25</a></span></div></li>
+<li id="update-db5bf54c"><div><b>冀教版 13 册</b> 新增冀教版三年级到九年级，共 13 册。</div><div class="facts"><time datetime="2024-01-20">1 月 20 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/db5bf54c">db5bf54c</a></div></li>
+<li id="update-6809c36c"><div><b>KET 词典</b> 新增剑桥 KET 词汇。</div><div class="facts"><time datetime="2024-01-20">1 月 20 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/6809c36c">6809c36c</a><a href="https://github.com/RealKai42/qwerty-learner/commit/432caa0f">432caa0f</a></div></li>
+<li id="update-738"><div><b>雅思阅读考点和听力 807</b> 新增雅思阅读 538 考点词和 wanglu 807 雅思听力。阅读考点词 2025 年 4 月移除。</div><div class="facts"><time datetime="2024-01-14">1 月 14 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/738">#738</a><span class="who"><a href="https://github.com/HashCookie">@HashCookie</a></span></div></li>
+<li id="update-731"><div><b>六年级下册可以打开</b> 修复外研社六年级下册无法选择的问题。</div><div class="facts"><time datetime="2024-01-01">1 月 1 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/731">#731</a><span class="who"><a href="https://github.com/aalexlin">@aalexlin</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month people"><h3>新加入的人</h3><p><a href="https://github.com/aalexlin">aalexlin</a>
+<a href="https://github.com/rubickecho">rubickecho</a>
+<a href="https://github.com/EnochGao">EnochGao</a>
+<a href="https://github.com/Oshibuki">Oshibuki</a>
+<a href="https://github.com/ihuadz">ihuadz</a>
+<a href="https://github.com/tplog">tplog</a>
+<a href="https://github.com/grey6966">grey6966</a>
+<a href="https://github.com/rainnoon">rainnoon</a>
+<a href="https://github.com/sinjinshi">sinjinshi</a>
+<a href="https://github.com/JayChou404">JayChou404</a>
+<a href="https://github.com/lofiski">lofiski</a>
+<a href="https://github.com/luojiyin1987">luojiyin1987</a>
+<a href="https://github.com/HerbertHe">HerbertHe</a>
+<a href="https://github.com/Pupa-at-large">Pupa-at-large</a>
+<a href="https://github.com/sankeyangshu">sankeyangshu</a>
+<a href="https://github.com/YingbingGit">YingbingGit</a>
+<a href="https://github.com/winglechen">winglechen</a>
+<a href="https://github.com/baekilda">baekilda</a>
+<a href="https://github.com/wlbksy">wlbksy</a>
+<a href="https://github.com/fmeng">fmeng</a>
+<a href="https://github.com/hippieZhou">hippieZhou</a>
+<a href="https://github.com/Onion-L">Onion-L</a>
+<a href="https://github.com/zhuaiyi">zhuaiyi</a>
+<a href="https://github.com/104496727">104496727</a>
+<a href="https://github.com/chenting1">chenting1</a>
+<a href="https://github.com/eeseao">eeseao</a>
+<a href="https://github.com/usemain">usemain</a>
+<a href="https://github.com/hubingkang">hubingkang</a>
+<a href="https://github.com/angrykg">angrykg</a>
+<a href="https://github.com/shiquda">shiquda</a>
+<a href="https://github.com/ljt990218">ljt990218</a>
+<a href="https://github.com/patient-fyd">patient-fyd</a>
+<a href="https://github.com/0xAlbertChen">0xAlbertChen</a>
+<a href="https://github.com/zhenghaoyang24">zhenghaoyang24</a>
+<a href="https://github.com/Wenrh2004">Wenrh2004</a>
+<a href="https://github.com/xiaobinqt">xiaobinqt</a></p></section>
+</div>
+</section>
+<section class="year" id="2023">
+<div class="wrap">
+<header><div><h2>2023</h2><p>练习记录开始保存在浏览器里，接着有了数据统计、错题本和错题复习。词典从 108 本增加到 253 本。</p></div><figure><div class="frame"><img src="../changelog/p2023.webp" alt="词库页，2023 年 12 月 25 日。用当时的代码重新运行后截图" width="1600" height="1000" loading="lazy" /></div><figcaption>词库页，2023 年 12 月 25 日。用当时的代码重新运行后截图</figcaption></figure></header>
+<section class="month" id="2023-12">
+<h3>12 月</h3>
+<div>
+<article id="update-728"><div><h4>错题复习</h4><p>每本词典都能单独复习打错的词，词典详情里有章节、错题和统计。</p></div><div class="facts"><time datetime="2023-12-25">12 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/728">#728</a><span class="who"><a href="https://github.com/WilliamYPY">@WilliamYPY</a></span></div></article>
+<ul>
+<li id="update-722"><div><b>结算页和单词提示修正</b> 结算页和单词提示不再被挡住，释义格式不对时也能打开。</div><div class="facts"><time datetime="2023-12-25">12 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/722">#722</a><a href="https://github.com/RealKai42/qwerty-learner/pull/724">#724</a><span class="who"><a href="https://github.com/yanquanfahei">@yanquanfahei</a></span></div></li>
+<li id="update-727"><div><b>雅思 9988 和分级词汇</b> 新增雅思 9988 wangyong，以及 B1、B2、C1 分级词汇。</div><div class="facts"><time datetime="2023-12-22">12 月 22 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/727">#727</a><a href="https://github.com/RealKai42/qwerty-learner/pull/723">#723</a><span class="who"><a href="https://github.com/HashCookie">@HashCookie</a></span></div></li>
+<li id="update-718"><div><b>改正拼写</b> 改正词典里的拼写错误。</div><div class="facts"><time datetime="2023-12-08">12 月 8 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/718">#718</a><span class="who"><a href="https://github.com/ImSingee">@ImSingee</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2023-11">
+<h3>11 月</h3>
+<div>
+<article id="update-705"><div><h4>在顶部直接换章节</h4><p>不用回词库页，点顶部的章节名就能换。</p></div><div class="facts"><time datetime="2023-11-25">11 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/705">#705</a><span class="who"><a href="https://github.com/zilan920">@zilan920</a></span></div></article>
+<article id="update-d07c0eba"><div><h4>RAZ 分级阅读 30 本</h4><p>新增 RAZ 从 AA 到 Z2 共 29 级，外加一本总词汇。</p></div><div class="facts"><time datetime="2023-11-12">11 月 12 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/d07c0eba">d07c0eba</a></div></article>
+<details><summary>还有 10 项小改动</summary>
+<ul>
+<li id="update-716"><div><b>可以做成桌面应用</b> 源码支持打包成桌面应用，喜欢独立窗口的人可以自己编译。</div><div class="facts"><time datetime="2023-11-30">11 月 30 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/716">#716</a><span class="who"><a href="https://github.com/litongjava">@litongjava</a></span></div></li>
+<li id="update-b42609af"><div><b>VOA 基础词库</b> 新增 VOA 慢速英语基础词，共 1505 词。</div><div class="facts"><time datetime="2023-11-28">11 月 28 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/b42609af">b42609af</a><a href="https://github.com/RealKai42/qwerty-learner/commit/d089910f">d089910f</a></div></li>
+<li id="update-607"><div><b>一键安装脚本</b> 在 Windows 和 macOS 上运行脚本，就能装好并打开网站。</div><div class="facts"><time datetime="2023-11-27">11 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/607">#607</a><a href="https://github.com/RealKai42/qwerty-learner/pull/674">#674</a><a href="https://github.com/RealKai42/qwerty-learner/pull/715">#715</a><span class="who"><a href="https://github.com/niltor">@niltor</a><a href="https://github.com/iewnfod">@iewnfod</a></span></div></li>
+<li id="update-711"><div><b>前后单词显示日语原文</b> 上一个和下一个单词也显示汉字，不只显示罗马音。</div><div class="facts"><time datetime="2023-11-25">11 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/711">#711</a><span class="who"><a href="https://github.com/Tubring25">@Tubring25</a></span></div></li>
+<li id="update-0b14802c"><div><b>雅思 wanglu 和 real</b> 新增雅思 wanglu 807，以及雅思 real 高频和 1 到 5 册。</div><div class="facts"><time datetime="2023-11-25">11 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/0b14802c">0b14802c</a><a href="https://github.com/RealKai42/qwerty-learner/commit/1c2348a6">1c2348a6</a></div></li>
+<li id="update-692"><div><b>改正自考和考研词典</b> 改正自考词典，补上 conservative 的释义，导出章节时释义不再为空。</div><div class="facts"><time datetime="2023-11-19">11 月 19 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/692">#692</a><a href="https://github.com/RealKai42/qwerty-learner/pull/696">#696</a><a href="https://github.com/RealKai42/qwerty-learner/pull/699">#699</a><a href="https://github.com/RealKai42/qwerty-learner/pull/706">#706</a><span class="who"><a href="https://github.com/HashCookie">@HashCookie</a><a href="https://github.com/pisces34">@pisces34</a><a href="https://github.com/Hemomoo">@Hemomoo</a><a href="https://github.com/NoManPlay">@NoManPlay</a></span></div></li>
+<li id="update-698"><div><b>外研社小学 12 册</b> 新增外研社一到六年级上下册。</div><div class="facts"><time datetime="2023-11-15">11 月 15 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/698">#698</a><a href="https://github.com/RealKai42/qwerty-learner/pull/701">#701</a><a href="https://github.com/RealKai42/qwerty-learner/pull/702">#702</a><a href="https://github.com/RealKai42/qwerty-learner/pull/703">#703</a><span class="who"><a href="https://github.com/HashCookie">@HashCookie</a></span></div></li>
+<li id="update-697"><div><b>发音按钮提示快捷键</b> 鼠标放到发音按钮上，会看到对应的快捷键。</div><div class="facts"><time datetime="2023-11-12">11 月 12 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/697">#697</a><span class="who"><a href="https://github.com/Soya-xy">@Soya-xy</a></span></div></li>
+<li id="update-a3885d49"><div><b>捐赠提醒更少出现</b> 同一个人至少隔 60 天才会再看到。</div><div class="facts"><time datetime="2023-11-10">11 月 10 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/a3885d49">a3885d49</a></div></li>
+<li id="update-17a8b38a"><div><b>heqiong 雅思听力</b> 新增 heqiong 雅思听力必考词汇。</div><div class="facts"><time datetime="2023-11-02">11 月 2 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/17a8b38a">17a8b38a</a></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2023-10">
+<h3>10 月</h3>
+<div>
+<article id="update-675"><div><h4>4 本 GRE 词典</h4><p>新增 GRE3000、再要你命 3000、等价词和机经词。</p></div><div class="facts"><time datetime="2023-10-25">10 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/675">#675</a><a href="https://github.com/RealKai42/qwerty-learner/pull/683">#683</a><a href="https://github.com/RealKai42/qwerty-learner/pull/684">#684</a><a href="https://github.com/RealKai42/qwerty-learner/pull/687">#687</a><span class="who"><a href="https://github.com/qiqi0606">@qiqi0606</a><a href="https://github.com/Xinyuan-HAO">@Xinyuan-HAO</a></span></div></article>
+<details><summary>还有 7 项小改动</summary>
+<ul>
+<li id="update-677"><div><b>捐赠提醒</b> 练习一段时间后会邀请支持。</div><div class="facts"><time datetime="2023-10-18">10 月 18 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/677">#677</a><a href="https://github.com/RealKai42/qwerty-learner/pull/680">#680</a></div></li>
+<li id="update-b25221cf"><div><b>修好少儿 C++ 和深色</b> 少儿 C++ 可以正常打开，深色模式显示正常。</div><div class="facts"><time datetime="2023-10-15">10 月 15 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/b25221cf">b25221cf</a><a href="https://github.com/RealKai42/qwerty-learner/commit/f726091d">f726091d</a></div></li>
+<li id="update-671"><div><b>3 本自考词典</b> 新增自考 1800 高频、自考英语二高频和英语二完整词汇。</div><div class="facts"><time datetime="2023-10-13">10 月 13 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/671">#671</a><a href="https://github.com/RealKai42/qwerty-learner/pull/672">#672</a><span class="who"><a href="https://github.com/HashCookie">@HashCookie</a></span></div></li>
+<li id="update-4bef1bce"><div><b>牛津 3000 词</b> 新增牛津 3000 词，先收录 1342 词。</div><div class="facts"><time datetime="2023-10-08">10 月 8 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/4bef1bce">4bef1bce</a></div></li>
+<li id="update-667"><div><b>收藏卡片更清楚</b> 收藏提醒换了新样式，部分词典的错误也已订正。</div><div class="facts"><time datetime="2023-10-07">10 月 7 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/667">#667</a><a href="https://github.com/RealKai42/qwerty-learner/pull/668">#668</a><span class="who"><a href="https://github.com/CLDXiang">@CLDXiang</a><a href="https://github.com/NoManPlay">@NoManPlay</a></span></div></li>
+<li id="update-665"><div><b>4 本 PTE xingji</b> 新增 PTE xingji 基础、高阶、阅读和听力机经词汇。</div><div class="facts"><time datetime="2023-10-05">10 月 5 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/665">#665</a><span class="who"><a href="https://github.com/HashCookie">@HashCookie</a></span></div></li>
+<li id="update-657"><div><b>译林版高中必修三册</b> 新增译林版高中必修一、二、三，并修好打不出的词。</div><div class="facts"><time datetime="2023-10-03">10 月 3 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/657">#657</a><a href="https://github.com/RealKai42/qwerty-learner/pull/660">#660</a><a href="https://github.com/RealKai42/qwerty-learner/pull/662">#662</a><a href="https://github.com/RealKai42/qwerty-learner/pull/664">#664</a><span class="who"><a href="https://github.com/yeshuchen">@yeshuchen</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2023-09">
+<h3>9 月</h3>
+<div>
+<ul>
+<li id="update-650"><div><b>下一章的第一个词会发音</b> 修复进入下一章时，第一个单词不出声的问题。</div><div class="facts"><time datetime="2023-09-18">9 月 18 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/650">#650</a><span class="who"><a href="https://github.com/NoManPlay">@NoManPlay</a></span></div></li>
+<li id="update-643"><div><b>两本雅思词典</b> 新增鸭圈雅思核心词和雅思词汇真经。</div><div class="facts"><time datetime="2023-09-15">9 月 15 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/643">#643</a><a href="https://github.com/RealKai42/qwerty-learner/pull/652">#652</a><span class="who"><a href="https://github.com/HashCookie">@HashCookie</a></span></div></li>
+<li id="update-620"><div><b>90 多本词典更新音标</b> 统一补齐、更新音标，也修好单词卡片的快捷键冲突。</div><div class="facts"><time datetime="2023-09-08">9 月 8 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/620">#620</a><a href="https://github.com/RealKai42/qwerty-learner/pull/640">#640</a><span class="who"><a href="https://github.com/supermanklk">@supermanklk</a><a href="https://github.com/MarushiruDonato">@MarushiruDonato</a></span></div></li>
+<li id="update-633"><div><b>错题也能听发音</b> 错题卡片加上发音按钮，并改正雅思听力场景词汇。</div><div class="facts"><time datetime="2023-09-07">9 月 7 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/633">#633</a><a href="https://github.com/RealKai42/qwerty-learner/pull/611">#611</a><span class="who"><a href="https://github.com/Silence-dream">@Silence-dream</a><a href="https://github.com/nazhenhuiyi">@nazhenhuiyi</a></span></div></li>
+<li id="update-618"><div><b>阅读教材和英语二</b> 新增 Reading Explorer 3 和考研英语二词汇。</div><div class="facts"><time datetime="2023-09-03">9 月 3 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/618">#618</a><a href="https://github.com/RealKai42/qwerty-learner/pull/619">#619</a><span class="who"><a href="https://github.com/CodeLancerA">@CodeLancerA</a><a href="https://github.com/HashCookie">@HashCookie</a></span></div></li>
+<li id="update-610"><div><b>默写时按 Tab 看答案</b> 想不起来时按住 Tab，显示完整单词。</div><div class="facts"><time datetime="2023-09-03">9 月 3 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/610">#610</a><span class="who"><a href="https://github.com/supermanklk">@supermanklk</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2023-08">
+<h3>8 月</h3>
+<div>
+<article id="update-584" class="milestone"><div><h4>错题本</h4><p>打错的词自动收进来，写明错了几次，点开可以看释义和听发音。</p></div><div class="facts"><time datetime="2023-08-19">8 月 19 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/584">#584</a><a href="https://github.com/RealKai42/qwerty-learner/pull/587">#587</a></div></article>
+<details><summary>还有 18 项小改动</summary>
+<ul>
+<li id="update-606"><div><b>Go 语言词典</b> 新增 Go 的关键字和内置函数两本。</div><div class="facts"><time datetime="2023-08-30">8 月 30 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/606">#606</a><span class="who"><a href="https://github.com/a67793581">@a67793581</a></span></div></li>
+<li id="update-604"><div><b>一本 TOEFL 词汇书</b> 新增 zhanghongyan TOEFL 词汇，共 4035 词。</div><div class="facts"><time datetime="2023-08-29">8 月 29 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/604">#604</a><span class="who"><a href="https://github.com/NoManPlay">@NoManPlay</a></span></div></li>
+<li id="update-f8cdf2c8"><div><b>功能键不再算打错</b> 音量、亮度等功能键不会被当成输入。</div><div class="facts"><time datetime="2023-08-26">8 月 26 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/f8cdf2c8">f8cdf2c8</a><span class="who"><span>@Dalufishe</span></span></div></li>
+<li id="update-599"><div><b>列表里点单词听发音</b> 在单词列表里点一下，就能听到读音。</div><div class="facts"><time datetime="2023-08-24">8 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/599">#599</a><span class="who"><a href="https://github.com/Kusou1">@Kusou1</a></span></div></li>
+<li id="update-594"><div><b>TOEIC、牛津和词根</b> 新增 TOEIC 词汇、牛津 5000 词和韦氏词根词典。</div><div class="facts"><time datetime="2023-08-23">8 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/594">#594</a><a href="https://github.com/RealKai42/qwerty-learner/pull/597">#597</a><span class="who"><a href="https://github.com/NoManPlay">@NoManPlay</a></span></div></li>
+<li id="update-596"><div><b>Docker 部署恢复正常</b> 修好无法构建的问题，镜像也变小了。</div><div class="facts"><time datetime="2023-08-22">8 月 22 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/596">#596</a><span class="who"><a href="https://github.com/KevinYouu">@KevinYouu</a></span></div></li>
+<li id="update-29ebaf7f"><div><b>提示浏览器插件冲突</b> 连续打不对时，提醒可能是浏览器插件的影响。</div><div class="facts"><time datetime="2023-08-22">8 月 22 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/29ebaf7f">29ebaf7f</a><a href="https://github.com/RealKai42/qwerty-learner/commit/174f7e22">174f7e22</a></div></li>
+<li id="update-589"><div><b>麦克米伦 7000 词</b> 新增麦克米伦 7000 词，收录 6268 词。</div><div class="facts"><time datetime="2023-08-21">8 月 21 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/589">#589</a><span class="who"><a href="https://github.com/reeswell">@reeswell</a></span></div></li>
+<li id="update-5f531f4e"><div><b>手机上可以正常打开</b> 修复手机打开网站时的错误。</div><div class="facts"><time datetime="2023-08-19">8 月 19 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/5f531f4e">5f531f4e</a><a href="https://github.com/RealKai42/qwerty-learner/commit/67ef5a61">67ef5a61</a></div></li>
+<li id="update-705e7944"><div><b>新概念英语新版</b> 新增新版新概念英语全四册。</div><div class="facts"><time datetime="2023-08-16">8 月 16 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/705e7944">705e7944</a></div></li>
+<li id="update-582"><div><b>更多词典有音标</b> 十多本词典补上音标，并修正新概念第一册。</div><div class="facts"><time datetime="2023-08-15">8 月 15 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/582">#582</a><a href="https://github.com/RealKai42/qwerty-learner/pull/583">#583</a><span class="who"><a href="https://github.com/Jasonw372">@Jasonw372</a></span></div></li>
+<li id="update-581"><div><b>雅思听力场景词汇</b> 新增雅思听力场景词，共 1207 词。</div><div class="facts"><time datetime="2023-08-14">8 月 14 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/581">#581</a><span class="who"><a href="https://github.com/Jasonw372">@Jasonw372</a></span></div></li>
+<li id="update-579"><div><b>调节字号</b> 单词和释义的字号都可以自己调。</div><div class="facts"><time datetime="2023-08-12">8 月 12 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/579">#579</a><span class="who"><a href="https://github.com/TaksonyL">@TaksonyL</a></span></div></li>
+<li id="update-576"><div><b>IELTS 完整版</b> 新增 IELTS 完整词汇，分乱序和正序，各 9389 词。</div><div class="facts"><time datetime="2023-08-07">8 月 7 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/576">#576</a><span class="who"><a href="https://github.com/Jasonw372">@Jasonw372</a></span></div></li>
+<li id="update-571"><div><b>看看哪个键常打错</b> 数据统计页新增键盘图，按错得多的键颜色更深。</div><div class="facts"><time datetime="2023-08-05">8 月 5 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/571">#571</a><span class="who"><a href="https://github.com/NoManPlay">@NoManPlay</a></span></div></li>
+<li id="update-515"><div><b>导出这一章的单词</b> 结算页可以把本章单词和错误次数存成 Excel 文件。</div><div class="facts"><time datetime="2023-08-05">8 月 5 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/515">#515</a><span class="who"><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></li>
+<li id="update-574"><div><b>改正日语词典</b> 改正日语词典中的错误，以及 utilise 的音标。</div><div class="facts"><time datetime="2023-08-05">8 月 5 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/574">#574</a><a href="https://github.com/RealKai42/qwerty-learner/pull/575">#575</a><span class="who"><a href="https://github.com/Jasonw372">@Jasonw372</a><a href="https://github.com/EriksYang">@EriksYang</a></span></div></li>
+<li id="update-570"><div><b>机器学习和科学词汇</b> 新增机器学习和科学研究两本专业词典。</div><div class="facts"><time datetime="2023-08-03">8 月 3 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/570">#570</a><span class="who"><a href="https://github.com/anthonyhuanggr">@anthonyhuanggr</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2023-07">
+<h3>7 月</h3>
+<div>
+<article id="update-545" class="milestone"><div><h4>数据统计</h4><p>用热力图和曲线看自己每天练了多少、速度和正确率怎么变。</p></div><div class="facts"><time datetime="2023-07-25">7 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/545">#545</a><a href="https://github.com/RealKai42/qwerty-learner/pull/561">#561</a><span class="who"><a href="https://github.com/NoManPlay">@NoManPlay</a></span></div></article>
+<details><summary>还有 7 项小改动</summary>
+<ul>
+<li id="update-565"><div><b>专升本词汇</b> 新增专升本英语词汇，共 3692 词。</div><div class="facts"><time datetime="2023-07-25">7 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/565">#565</a><span class="who"><a href="https://github.com/zhaoygcq">@zhaoygcq</a></span></div></li>
+<li id="update-564"><div><b>改正中文乱码</b> 修复词典里显示成乱码的中文。</div><div class="facts"><time datetime="2023-07-21">7 月 21 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/564">#564</a><span class="who"><a href="https://github.com/zqqcee">@zqqcee</a></span></div></li>
+<li id="update-562"><div><b>四六级巧记速记</b> 新增四级和六级巧记速记两本。</div><div class="facts"><time datetime="2023-07-20">7 月 20 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/562">#562</a><span class="who"><a href="https://github.com/Jasonw372">@Jasonw372</a></span></div></li>
+<li id="update-555"><div><b>手机上不再弹收藏卡片</b> 窄屏上不显示收藏提醒，避免挡住内容。</div><div class="facts"><time datetime="2023-07-16">7 月 16 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/555">#555</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></li>
+<li id="update-552"><div><b>2024 考研必考词</b> 新增 2024 考研英语 hongbaoshu 必考词，分上下两本。</div><div class="facts"><time datetime="2023-07-14">7 月 14 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/552">#552</a><span class="who"><a href="https://github.com/Saltdust29">@Saltdust29</a></span></div></li>
+<li id="update-541"><div><b>按钮和词典名显示完整</b> 发音按钮跟着文字变宽，词典卡片上的长文字不再乱掉。</div><div class="facts"><time datetime="2023-07-13">7 月 13 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/541">#541</a><a href="https://github.com/RealKai42/qwerty-learner/pull/551">#551</a><span class="who"><a href="https://github.com/accxiong">@accxiong</a><a href="https://github.com/unimu-cic">@unimu-cic</a></span></div></li>
+<li id="update-550"><div><b>朗文交流 3000 词</b> 新增 Longman Communication 3000，共 3168 词。</div><div class="facts"><time datetime="2023-07-10">7 月 10 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/550">#550</a><span class="who"><a href="https://github.com/unimu-cic">@unimu-cic</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2023-06">
+<h3>6 月</h3>
+<div>
+<article id="update-523"><div><h4>四种默写方式</h4><p>可以全部隐藏，也可以只藏元音、只藏辅音或随机隐藏。</p></div><div class="facts"><time datetime="2023-06-10">6 月 10 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/523">#523</a><span class="who"><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></article>
+<ul>
+<li id="update-543"><div><b>外研高中必修一和二</b> 新增外研版高中必修一、必修二。</div><div class="facts"><time datetime="2023-06-26">6 月 26 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/543">#543</a><span class="who"><a href="https://github.com/zhang-yunqi">@zhang-yunqi</a></span></div></li>
+<li id="update-acc1d26f"><div><b>默写默认关闭</b> 每次打开网站，先从看着单词打开始。</div><div class="facts"><time datetime="2023-06-23">6 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/acc1d26f">acc1d26f</a></div></li>
+<li id="update-533"><div><b>改正释义，补 PTE 音标</b> 改正错误释义和乱码字符，PTE 词典补上全部音标。</div><div class="facts"><time datetime="2023-06-21">6 月 21 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/533">#533</a><a href="https://github.com/RealKai42/qwerty-learner/pull/534">#534</a><a href="https://github.com/RealKai42/qwerty-learner/pull/538">#538</a><span class="who"><a href="https://github.com/Hemomoo">@Hemomoo</a><a href="https://github.com/faintout">@faintout</a><a href="https://github.com/Jasonw372">@Jasonw372</a></span></div></li>
+<li id="update-537"><div><b>COCA 20000 词</b> 新增 COCA 语料库词汇，共 20199 词。</div><div class="facts"><time datetime="2023-06-17">6 月 17 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/537">#537</a><span class="who"><a href="https://github.com/Jasonw372">@Jasonw372</a></span></div></li>
+<li id="update-525"><div><b>全对时有专门的评语</b> 一章没有打错时，结算页会换一句话。设置窗口滚动也更顺。</div><div class="facts"><time datetime="2023-06-09">6 月 9 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/525">#525</a><a href="https://github.com/RealKai42/qwerty-learner/pull/529">#529</a><span class="who"><a href="https://github.com/lsdsjy">@lsdsjy</a><a href="https://github.com/JunJD">@JunJD</a></span></div></li>
+<li id="update-524"><div><b>考研、中高考和专业英语</b> 新增 CET-4/6-Sub、单词的秘密英语一和英语二、高考真题核心、中考核心、计算机和建筑专业英语。</div><div class="facts"><time datetime="2023-06-09">6 月 9 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/524">#524</a><a href="https://github.com/RealKai42/qwerty-learner/pull/527">#527</a><span class="who"><a href="https://github.com/Jasonw372">@Jasonw372</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2023-05">
+<h3>5 月</h3>
+<div>
+<article id="update-500"><div><h4>日语显示假名</h4><p>罗马音下面可以看到日语原文和假名注音。</p></div><div class="facts"><time datetime="2023-05-28">5 月 28 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/500">#500</a><a href="https://github.com/RealKai42/qwerty-learner/pull/517">#517</a><span class="who"><a href="https://github.com/AlphaBoom">@AlphaBoom</a></span></div></article>
+<article id="update-477"><div><h4>单词列表</h4><p>从侧边打开，看到这一章的全部单词。打开时自动暂停。</p></div><div class="facts"><time datetime="2023-05-17">5 月 17 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/477">#477</a><span class="who"><a href="https://github.com/Deuscx">@Deuscx</a></span></div></article>
+<article id="update-474"><div><h4>上一个和下一个单词</h4><p>页面两侧显示前后两个词，点击或用快捷键就能跳过去。</p></div><div class="facts"><time datetime="2023-05-15">5 月 15 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/474">#474</a><a href="https://github.com/RealKai42/qwerty-learner/pull/472">#472</a><span class="who"><a href="https://github.com/DesnLee">@DesnLee</a><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></article>
+<article id="update-447"><div><h4>选一种按键声</h4><p>设置里有多种键盘音色，可以挑一种喜欢的。</p></div><div class="facts"><time datetime="2023-05-13">5 月 13 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/447">#447</a><span class="who"><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></article>
+<details><summary>还有 16 项小改动</summary>
+<ul>
+<li id="update-503"><div><b>弹层不再互相遮挡</b> 修复选择框、单词列表和收藏卡片的遮挡，以及章节选择错位。</div><div class="facts"><time datetime="2023-05-26">5 月 26 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/503">#503</a><a href="https://github.com/RealKai42/qwerty-learner/pull/506">#506</a><a href="https://github.com/RealKai42/qwerty-learner/pull/501">#501</a><a href="https://github.com/RealKai42/qwerty-learner/pull/486">#486</a><a href="https://github.com/RealKai42/qwerty-learner/pull/513">#513</a><span class="who"><a href="https://github.com/Hemomoo">@Hemomoo</a><a href="https://github.com/lete114">@lete114</a><a href="https://github.com/mizuo4">@mizuo4</a><a href="https://github.com/MarushiruDonato">@MarushiruDonato</a></span></div></li>
+<li id="update-509"><div><b>打完一章撒花</b> 进入结算页时，会有彩纸落下。</div><div class="facts"><time datetime="2023-05-26">5 月 26 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/509">#509</a><span class="who"><a href="https://github.com/hidaviddong">@hidaviddong</a></span></div></li>
+<li id="update-485"><div><b>选择循环次数</b> 设定每个词连着打几遍，再进入下一个。</div><div class="facts"><time datetime="2023-05-23">5 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/485">#485</a><span class="who"><a href="https://github.com/hidaviddong">@hidaviddong</a></span></div></li>
+<li id="update-499"><div><b>下一个词的发音更快</b> 提前准备下一个单词的声音，没开始练习时不再出声。</div><div class="facts"><time datetime="2023-05-22">5 月 22 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/499">#499</a><a href="https://github.com/RealKai42/qwerty-learner/pull/505">#505</a><span class="who"><a href="https://github.com/ktKongTong">@ktKongTong</a><a href="https://github.com/lete114">@lete114</a></span></div></li>
+<li id="update-502"><div><b>日语高频词</b> 新增 N1、N2、N3 和 N4N5 四本日语高频词。</div><div class="facts"><time datetime="2023-05-22">5 月 22 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/502">#502</a><a href="https://github.com/RealKai42/qwerty-learner/pull/504">#504</a><span class="who"><a href="https://github.com/Tubring25">@Tubring25</a></span></div></li>
+<li id="update-409"><div><b>朗读释义</b> 不只读单词，也可以让浏览器读出中文释义。</div><div class="facts"><time datetime="2023-05-18">5 月 18 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/409">#409</a><a href="https://github.com/RealKai42/qwerty-learner/pull/498">#498</a><span class="who"><a href="https://github.com/Lv777F">@Lv777F</a><a href="https://github.com/TaksonyL">@TaksonyL</a></span></div></li>
+<li id="update-9a03a0c9"><div><b>默写时藏住下一个词</b> 默写模式不再提前露出下一个单词。</div><div class="facts"><time datetime="2023-05-17">5 月 17 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/9a03a0c9">9a03a0c9</a></div></li>
+<li id="update-490"><div><b>改正日语发音</b> 修复部分日语单词读错的问题。</div><div class="facts"><time datetime="2023-05-17">5 月 17 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/490">#490</a><span class="who"><a href="https://github.com/skadandy">@skadandy</a></span></div></li>
+<li id="update-488"><div><b>重新开始和暂停画面</b> 可以重新开始这一章。暂停时单词会变模糊，按钮改为「继续」。</div><div class="facts"><time datetime="2023-05-17">5 月 17 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/488">#488</a><a href="https://github.com/RealKai42/qwerty-learner/pull/484">#484</a><span class="who"><a href="https://github.com/NoManPlay">@NoManPlay</a><a href="https://github.com/DesnLee">@DesnLee</a></span></div></li>
+<li id="update-478"><div><b>切换显示的动画</b> 音标和释义开关时曾有动画，试了两天后撤回。</div><div class="facts"><time datetime="2023-05-17">5 月 17 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/478">#478</a><a href="https://github.com/RealKai42/qwerty-learner/pull/487">#487</a><span class="who"><a href="https://github.com/DesnLee">@DesnLee</a></span></div></li>
+<li id="update-475"><div><b>释义快捷键恢复正常</b> 修复显示释义的快捷键，并改正 2024 考研词典的一处释义。</div><div class="facts"><time datetime="2023-05-14">5 月 14 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/475">#475</a><a href="https://github.com/RealKai42/qwerty-learner/pull/473">#473</a><span class="who"><a href="https://github.com/ktKongTong">@ktKongTong</a><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></li>
+<li id="update-51130fc5"><div><b>结算页可以复制单词</b> 结算页的单词能用鼠标选中。</div><div class="facts"><time datetime="2023-05-13">5 月 13 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/51130fc5">51130fc5</a></div></li>
+<li id="update-455"><div><b>火狐里空格不再算错</b> 修复火狐按空格后误算打错，以及词组前后多余空格的问题。</div><div class="facts"><time datetime="2023-05-13">5 月 13 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/455">#455</a><a href="https://github.com/RealKai42/qwerty-learner/pull/460">#460</a><a href="https://github.com/RealKai42/qwerty-learner/pull/462">#462</a><a href="https://github.com/RealKai42/qwerty-learner/pull/461">#461</a><span class="who"><a href="https://github.com/soxft">@soxft</a><a href="https://github.com/Caratacus">@Caratacus</a><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></li>
+<li id="update-459"><div><b>指法图</b> 打开一张键盘图，看看每个手指该按哪些键。</div><div class="facts"><time datetime="2023-05-13">5 月 13 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/459">#459</a><span class="who"><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></li>
+<li id="update-454"><div><b>默写时可以看一眼答案</b> 在设置里打开后，把鼠标放到单词上会显示原词。</div><div class="facts"><time datetime="2023-05-13">5 月 13 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/454">#454</a><span class="who"><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></li>
+<li id="update-451"><div><b>改正部分释义</b> 改正按频率排列的词典里的释义错误。</div><div class="facts"><time datetime="2023-05-08">5 月 8 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/451">#451</a><span class="who"><a href="https://github.com/libregd">@libregd</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2023-04">
+<h3>4 月</h3>
+<div>
+<article id="update-428"><div><h4>按使用频率排的词典</h4><p>新增最常用的 2000 词，以及名词、动词、形容词、副词、代词和介词，另有 2023 考研 shanguo。</p></div><div class="facts"><time datetime="2023-04-27">4 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/428">#428</a><a href="https://github.com/RealKai42/qwerty-learner/pull/431">#431</a><a href="https://github.com/RealKai42/qwerty-learner/pull/435">#435</a><a href="https://github.com/RealKai42/qwerty-learner/pull/437">#437</a><a href="https://github.com/RealKai42/qwerty-learner/pull/441">#441</a><span class="who"><a href="https://github.com/libregd">@libregd</a></span></div></article>
+<article id="update-414"><div><h4>新的词库页</h4><p>词典分语言和类别排列，章节里写明练过几次、平均错多少。</p></div><div class="facts"><time datetime="2023-04-24">4 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/414">#414</a></div></article>
+<article id="update-410"><div><h4>导出和导入数据</h4><p>练习记录可以存成文件，换电脑时再导入。</p></div><div class="facts"><time datetime="2023-04-19">4 月 19 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/410">#410</a></div></article>
+<article id="update-389" class="milestone"><div><h4>开始保存练习记录</h4><p>每个词、每一章的成绩都存在自己的浏览器里，后来的统计、错题本和复习都从这里来。</p></div><div class="facts"><time datetime="2023-04-18">4 月 18 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/389">#389</a></div></article>
+<article id="update-385"><div><h4>设置面板</h4><p>调节各种声音的音量，也可以忽略大小写。</p></div><div class="facts"><time datetime="2023-04-12">4 月 12 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/385">#385</a><a href="https://github.com/RealKai42/qwerty-learner/pull/386">#386</a></div></article>
+<article id="update-379"><div><h4>德语来了</h4><p>新增德语英译、英语德译两本词典，德语有对应的发音。</p></div><div class="facts"><time datetime="2023-04-11">4 月 11 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/379">#379</a></div></article>
+<article id="update-375"><div><h4>新的顶部工具栏</h4><p>发音、音标、释义等开关集中到顶部，点开就能设置，快捷键也重新整理。</p></div><div class="facts"><time datetime="2023-04-09">4 月 9 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/375">#375</a></div></article>
+<article id="update-371"><div><h4>分享成绩图</h4><p>打完一章，可以生成一张成绩图片，发给朋友。</p></div><div class="facts"><time datetime="2023-04-03">4 月 3 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/371">#371</a></div></article>
+<details><summary>还有 19 项小改动</summary>
+<ul>
+<li id="update-403"><div><b>换一套图标</b> 界面图标换成更细、更统一的一套。</div><div class="facts"><time datetime="2023-04-28">4 月 28 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/403">#403</a><a href="https://github.com/RealKai42/qwerty-learner/pull/439">#439</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a><a href="https://github.com/mancuoj">@mancuoj</a></span></div></li>
+<li id="update-434"><div><b>EF 1 到 16 级</b> 新增英孚 EF 分级词汇，共 16 级。</div><div class="facts"><time datetime="2023-04-27">4 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/434">#434</a><a href="https://github.com/RealKai42/qwerty-learner/pull/440">#440</a><span class="who"><a href="https://github.com/Caratacus">@Caratacus</a></span></div></li>
+<li id="update-194b6984"><div><b>调节发音速度</b> 单词发音可以放慢或加快。</div><div class="facts"><time datetime="2023-04-25">4 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/194b6984">194b6984</a></div></li>
+<li id="update-b0079f4d"><div><b>2023 PETS 词典</b> 新增 2023 年 PETS 词汇，共 4449 词。</div><div class="facts"><time datetime="2023-04-25">4 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/b0079f4d">b0079f4d</a></div></li>
+<li id="update-7eabce64"><div><b>章节统计更准</b> 词库页的章节列表写明平均打错的单词数和按键数。</div><div class="facts"><time datetime="2023-04-25">4 月 25 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/7eabce64">7eabce64</a><a href="https://github.com/RealKai42/qwerty-learner/commit/17db3bba">17db3bba</a><a href="https://github.com/RealKai42/qwerty-learner/commit/c52050af">c52050af</a></div></li>
+<li id="update-423"><div><b>加载时有提示</b> 词典没加载好时，会显示加载动画。</div><div class="facts"><time datetime="2023-04-24">4 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/423">#423</a></div></li>
+<li id="update-a3000f52"><div><b>2024 考研词典</b> 新增 2024 年考研英语词汇，共 3731 词。</div><div class="facts"><time datetime="2023-04-22">4 月 22 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/a3000f52">a3000f52</a></div></li>
+<li id="update-415"><div><b>少儿 C++ 词典</b> 新增少儿 C++，共 39 词。</div><div class="facts"><time datetime="2023-04-21">4 月 21 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/415">#415</a><span class="who"><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></li>
+<li id="update-411"><div><b>可以选中文字</b> 在设置里打开后，能用鼠标选中并复制单词和释义。</div><div class="facts"><time datetime="2023-04-19">4 月 19 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/411">#411</a></div></li>
+<li id="update-404"><div><b>少儿 Python 词典</b> 新增少儿 Python 和少儿 Python Turtle 两本。</div><div class="facts"><time datetime="2023-04-18">4 月 18 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/404">#404</a><a href="https://github.com/RealKai42/qwerty-learner/pull/406">#406</a><span class="who"><a href="https://github.com/Hemomoo">@Hemomoo</a></span></div></li>
+<li id="update-402"><div><b>重练时重新打乱</b> 打开乱序后，再练一遍或默写会换一种顺序。</div><div class="facts"><time datetime="2023-04-18">4 月 18 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/402">#402</a><span class="who"><a href="https://github.com/Lv777F">@Lv777F</a></span></div></li>
+<li id="update-399"><div><b>打开更快</b> 缩小图片和首次加载的内容，更快看到第一个单词。</div><div class="facts"><time datetime="2023-04-17">4 月 17 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/399">#399</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></li>
+<li id="update-393"><div><b>词库页和计时修正</b> 词典弹窗不再被挡住，切换词典后从第一章开始，用时显示正确。</div><div class="facts"><time datetime="2023-04-17">4 月 17 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/393">#393</a><a href="https://github.com/RealKai42/qwerty-learner/pull/396">#396</a><a href="https://github.com/RealKai42/qwerty-learner/pull/397">#397</a><a href="https://github.com/RealKai42/qwerty-learner/pull/401">#401</a><span class="who"><a href="https://github.com/Lxin-gh">@Lxin-gh</a><a href="https://github.com/json13245">@json13245</a><a href="https://github.com/Yangthemob">@Yangthemob</a><a href="https://github.com/Lv777F">@Lv777F</a></span></div></li>
+<li id="update-394"><div><b>页脚显示版本号</b> 反馈问题时，可以说清用的是哪一版。</div><div class="facts"><time datetime="2023-04-16">4 月 16 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/394">#394</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></li>
+<li id="update-378"><div><b>单词循环回来了</b> 按 Ctrl + L 打开，同一个词会反复练，直到关掉。</div><div class="facts"><time datetime="2023-04-12">4 月 12 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/378">#378</a></div></li>
+<li id="update-2a789901"><div><b>结算页的百分比正确</b> 结算页正确率显示正常，单词卡片不再反复朗读，空格也能正常输入。</div><div class="facts"><time datetime="2023-04-11">4 月 11 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/2a789901">2a789901</a><a href="https://github.com/RealKai42/qwerty-learner/commit/1272d6e1">1272d6e1</a><a href="https://github.com/RealKai42/qwerty-learner/commit/e46763a6">e46763a6</a></div></li>
+<li id="update-d9f74bbd"><div><b>小红书</b> 页脚和结算页可以打开项目的小红书。</div><div class="facts"><time datetime="2023-04-10">4 月 10 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/d9f74bbd">d9f74bbd</a><a href="https://github.com/RealKai42/qwerty-learner/commit/151fffe6">151fffe6</a></div></li>
+<li id="update-374"><div><b>最后一章不再提示下一章</b> 打完词典最后一章，不会再出现下一章按钮。</div><div class="facts"><time datetime="2023-04-07">4 月 7 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/374">#374</a></div></li>
+<li id="update-a4e95c00"><div><b>空格也能开始</b> 按任意键或空格开始练习，也可以正常切换输入法。</div><div class="facts"><time datetime="2023-04-03">4 月 3 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/a4e95c00">a4e95c00</a><a href="https://github.com/RealKai42/qwerty-learner/commit/91a5b37c">91a5b37c</a><a href="https://github.com/RealKai42/qwerty-learner/commit/acd3615f">acd3615f</a></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2023-03">
+<h3>3 月</h3>
+<div>
+<article id="update-346"><div><h4>卡住的词可以跳过</h4><p>同一个词连续打错几次，会出现跳过按钮。</p></div><div class="facts"><time datetime="2023-03-10">3 月 10 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/346">#346</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></article>
+<details><summary>还有 8 项小改动</summary>
+<ul>
+<li id="update-352"><div><b>收藏提醒</b> 练习一段时间后，会提醒你收藏网站，方便下次再来。</div><div class="facts"><time datetime="2023-03-28">3 月 28 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/352">#352</a><a href="https://github.com/RealKai42/qwerty-learner/pull/361">#361</a><span class="who"><a href="https://github.com/baldpsyduck">@baldpsyduck</a></span></div></li>
+<li id="update-367"><div><b>交流群和项目介绍</b> 页脚可以打开交流群、捐赠和 VS Code 插件的说明。</div><div class="facts"><time datetime="2023-03-28">3 月 28 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/367">#367</a></div></li>
+<li id="update-362"><div><b>词典和声音正常加载</b> 修复部分地址下词典、声音加载失败，以及默写开关不对的问题。</div><div class="facts"><time datetime="2023-03-26">3 月 26 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/362">#362</a><a href="https://github.com/RealKai42/qwerty-learner/pull/363">#363</a><a href="https://github.com/RealKai42/qwerty-learner/pull/364">#364</a><a href="https://github.com/RealKai42/qwerty-learner/pull/365">#365</a></div></li>
+<li id="update-366"><div><b>结算页点单词听发音</b> 打错的词点一下就能听。</div><div class="facts"><time datetime="2023-03-26">3 月 26 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/366">#366</a></div></li>
+<li id="update-060abd7b"><div><b>空格和计时恢复正常</b> 空格又能输入了，进入结算页后计时会停下。</div><div class="facts"><time datetime="2023-03-19">3 月 19 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/060abd7b">060abd7b</a><a href="https://github.com/RealKai42/qwerty-learner/commit/3884e6c3">3884e6c3</a></div></li>
+<li id="update-349"><div><b>PETS-3 词典</b> 新增全国英语等级考试三级高频词，共 1942 词。</div><div class="facts"><time datetime="2023-03-10">3 月 10 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/349">#349</a><span class="who"><a href="https://github.com/anran758">@anran758</a></span></div></li>
+<li id="update-337"><div><b>结算页可以返回</b> 结算页加上返回按钮。日语和其他词典各用对应的发音。</div><div class="facts"><time datetime="2023-03-04">3 月 4 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/337">#337</a><a href="https://github.com/RealKai42/qwerty-learner/pull/339">#339</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a><a href="https://github.com/baldpsyduck">@baldpsyduck</a></span></div></li>
+<li id="update-342"><div><b>按键音不再越来越响</b> 修复练久了按键音叠加变大的问题。</div><div class="facts"><time datetime="2023-03-03">3 月 3 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/342">#342</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2023-02">
+<h3>2 月</h3>
+<div>
+<article id="update-301"><div><h4>结算页重做</h4><p>打完一章，正确率、用时、速度和打错的词都在一页里。</p></div><div class="facts"><time datetime="2023-02-06">2 月 6 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/301">#301</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></article>
+<ul>
+<li id="update-326"><div><b>高考 3500 词的引号能打</b> 换掉键盘打不出的引号。</div><div class="facts"><time datetime="2023-02-26">2 月 26 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/326">#326</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></li>
+<li id="update-316"><div><b>小窗口和长释义更整齐</b> 释义很长或窗口较窄时，页面不再变形。</div><div class="facts"><time datetime="2023-02-19">2 月 19 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/316">#316</a><a href="https://github.com/RealKai42/qwerty-learner/pull/320">#320</a><span class="who"><a href="https://github.com/Caffeine19">@Caffeine19</a><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></li>
+<li id="update-318"><div><b>暂时去掉单个词循环</b> 单词循环模式先下线，近两个月后又回来了。</div><div class="facts"><time datetime="2023-02-17">2 月 17 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/318">#318</a></div></li>
+<li id="update-311"><div><b>换章后默写状态正确</b> 修复切换章节后默写模式混乱的问题。</div><div class="facts"><time datetime="2023-02-15">2 月 15 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/311">#311</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></li>
+<li id="update-310"><div><b>上海初中牛津词汇</b> 新增上海牛津版初中词汇，共 1270 词。</div><div class="facts"><time datetime="2023-02-10">2 月 10 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/310">#310</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></li>
+<li id="update-303"><div><b>改正词根和高考 3500 词</b> 改正词根词典，换掉高考 3500 词里无法显示的字符。</div><div class="facts"><time datetime="2023-02-08">2 月 8 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/303">#303</a><a href="https://github.com/RealKai42/qwerty-learner/pull/307">#307</a><span class="who"><a href="https://github.com/kigawas">@kigawas</a><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month people"><h3>新加入的人</h3><p><a href="https://github.com/kigawas">kigawas</a>
+<a href="https://github.com/Caffeine19">Caffeine19</a>
+<a href="https://github.com/baldpsyduck">baldpsyduck</a>
+<a href="https://github.com/anran758">anran758</a>
+<a href="https://github.com/Lxin-gh">Lxin-gh</a>
+<a href="https://github.com/json13245">json13245</a>
+<a href="https://github.com/Lv777F">Lv777F</a>
+<a href="https://github.com/Hemomoo">Hemomoo</a>
+<a href="https://github.com/NicoleRobin">NicoleRobin</a>
+<a href="https://github.com/libregd">libregd</a>
+<a href="https://github.com/Caratacus">Caratacus</a>
+<a href="https://github.com/mancuoj">mancuoj</a>
+<a href="https://github.com/nanoite">nanoite</a>
+<a href="https://github.com/soxft">soxft</a>
+<a href="https://github.com/ktKongTong">ktKongTong</a>
+<a href="https://github.com/DesnLee">DesnLee</a>
+<a href="https://github.com/mizuo4">mizuo4</a>
+<a href="https://github.com/NoManPlay">NoManPlay</a>
+<a href="https://github.com/skadandy">skadandy</a>
+<a href="https://github.com/Deuscx">Deuscx</a>
+<a href="https://github.com/TaksonyL">TaksonyL</a>
+<a href="https://github.com/gp0119">gp0119</a>
+<a href="https://github.com/lete114">lete114</a>
+<a href="https://github.com/Tubring25">Tubring25</a>
+<a href="https://github.com/AlphaBoom">AlphaBoom</a>
+<a href="https://github.com/hidaviddong">hidaviddong</a>
+<a href="https://github.com/MarushiruDonato">MarushiruDonato</a>
+<a href="https://github.com/Jasonw372">Jasonw372</a>
+<a href="https://github.com/lsdsjy">lsdsjy</a>
+<a href="https://github.com/JunJD">JunJD</a>
+<a href="https://github.com/faintout">faintout</a>
+<a href="https://github.com/zhang-yunqi">zhang-yunqi</a>
+<a href="https://github.com/accxiong">accxiong</a>
+<a href="https://github.com/unimu-cic">unimu-cic</a>
+<a href="https://github.com/Saltdust29">Saltdust29</a>
+<a href="https://github.com/zqqcee">zqqcee</a>
+<a href="https://github.com/zhaoygcq">zhaoygcq</a>
+<a href="https://github.com/anthonyhuanggr">anthonyhuanggr</a>
+<a href="https://github.com/EriksYang">EriksYang</a>
+<a href="https://github.com/Rotten-LKZ">Rotten-LKZ</a>
+<a href="https://github.com/reeswell">reeswell</a>
+<a href="https://github.com/eltociear">eltociear</a>
+<a href="https://github.com/KevinYouu">KevinYouu</a>
+<a href="https://github.com/Kusou1">Kusou1</a>
+<span>Dalufishe</span>
+<a href="https://github.com/a67793581">a67793581</a>
+<a href="https://github.com/HashCookie">HashCookie</a>
+<a href="https://github.com/niltor">niltor</a>
+<a href="https://github.com/CodeLancerA">CodeLancerA</a>
+<a href="https://github.com/supermanklk">supermanklk</a>
+<a href="https://github.com/Silence-dream">Silence-dream</a>
+<a href="https://github.com/nazhenhuiyi">nazhenhuiyi</a>
+<a href="https://github.com/yeshuchen">yeshuchen</a>
+<a href="https://github.com/iewnfod">iewnfod</a>
+<a href="https://github.com/qiqi0606">qiqi0606</a>
+<a href="https://github.com/Xinyuan-HAO">Xinyuan-HAO</a>
+<a href="https://github.com/pisces34">pisces34</a>
+<a href="https://github.com/Soya-xy">Soya-xy</a>
+<a href="https://github.com/zilan920">zilan920</a>
+<a href="https://github.com/litongjava">litongjava</a>
+<a href="https://github.com/ImSingee">ImSingee</a>
+<a href="https://github.com/yanquanfahei">yanquanfahei</a></p></section>
+</div>
+</section>
+<section class="year" id="2022">
+<div class="wrap">
+<header><div><h2>2022</h2><p>乱序、单词循环、循环朗读和章节进度条，都是社区贡献者写的。雅思听力和 PTE 词典也来自他们。</p></div><figure><div class="frame"><img src="../changelog/2022.webp" alt="练习页，2022 年 12 月 14 日。用当时的代码重新运行后截图" width="1600" height="1000" loading="lazy" /></div><figcaption>练习页，2022 年 12 月 14 日。用当时的代码重新运行后截图</figcaption></figure></header>
+<section class="month" id="2022-12">
+<h3>12 月</h3>
+<div>
+<ul>
+<li id="update-295"><div><b>章节进度条</b> 打字时看得到这一章还剩多少。</div><div class="facts"><time datetime="2022-12-14">12 月 14 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/295">#295</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></li>
+<li id="update-284"><div><b>百分号等符号能打了</b> 修复无法输入 % 等特殊字符的问题。</div><div class="facts"><time datetime="2022-12-06">12 月 6 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/284">#284</a><span class="who"><a href="https://github.com/Yangthemob">@Yangthemob</a></span></div></li>
+<li id="update-281"><div><b>6 本 PTE 词典</b> 新增 PTE 基础、高阶词汇，以及阅读、听力和 WFD 机经词汇。</div><div class="facts"><time datetime="2022-12-04">12 月 4 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/281">#281</a><span class="who"><a href="https://github.com/N1nomiya">@N1nomiya</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2022-11">
+<h3>11 月</h3>
+<div>
+<ul>
+<li id="update-271"><div><b>教你加入自己的单词表</b> 新增一份教程，说明怎样在本地加入自己的生词本。</div><div class="facts"><time datetime="2022-11-15">11 月 15 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/271">#271</a><span class="who"><a href="https://github.com/suiuko">@suiuko</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2022-09">
+<h3>9 月</h3>
+<div>
+<ul>
+<li id="update-254"><div><b>雅思听力语料库</b> 新增雅思 wang 听力语料 C3、C4、C5 和 C11。</div><div class="facts"><time datetime="2022-09-14">9 月 14 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/254">#254</a><span class="who"><a href="https://github.com/ggehuliang">@ggehuliang</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2022-08">
+<h3>8 月</h3>
+<div>
+<article id="update-246"><div><h4>循环发音</h4><p>打字时单词会反复朗读，直到打完。</p></div><div class="facts"><time datetime="2022-08-17">8 月 17 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/246">#246</a><span class="who"><a href="https://github.com/flynn-eye">@flynn-eye</a></span></div></article>
+<ul>
+<li id="update-247"><div><b>切换章节时数据正确</b> 换到另一章后，练习数据会一起更新。</div><div class="facts"><time datetime="2022-08-14">8 月 14 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/247">#247</a><span class="who"><a href="https://github.com/mahoo12138">@mahoo12138</a></span></div></li>
+<li id="update-243"><div><b>修好无音标和打不出的词</b> 没有音标的词不再出错，部分词典里的非英语字母已替换。</div><div class="facts"><time datetime="2022-08-08">8 月 8 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/243">#243</a><span class="who"><a href="https://github.com/mahoo12138">@mahoo12138</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2022-07">
+<h3>7 月</h3>
+<div>
+<ul>
+<li id="update-237"><div><b>SQL 语句词典</b> 新增常用 SQL 语句，分小写和大写两本。</div><div class="facts"><time datetime="2022-07-18">7 月 18 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/237">#237</a><span class="who"><a href="https://github.com/systemctls">@systemctls</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2022-06">
+<h3>6 月</h3>
+<div>
+<ul>
+<li id="update-224"><div><b>改正高考 3500 词</b> 解决高考 3500 词里的几处错误。</div><div class="facts"><time datetime="2022-06-09">6 月 9 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/224">#224</a><span class="who"><a href="https://github.com/wind8866">@wind8866</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2022-05">
+<h3>5 月</h3>
+<div>
+<article id="update-860db270" class="milestone"><div><h4>README 写上 Gitee GVP</h4><p>Gitee GVP 是 Gitee 评出的最有价值开源项目。</p></div><div class="facts"><time datetime="2022-05-24">5 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/860db270">860db270</a></div></article>
+<ul>
+<li id="update-667ad336"><div><b>图标大小恢复正常</b> 修复部分图标显示过大的问题。</div><div class="facts"><time datetime="2022-05-03">5 月 3 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/667ad336">667ad336</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2022-04">
+<h3>4 月</h3>
+<div>
+<article id="update-208"><div><h4>单个词反复打</h4><p>打开循环模式，同一个词会一直重复，适合记难词。</p></div><div class="facts"><time datetime="2022-04-14">4 月 14 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/208">#208</a><span class="who"><a href="https://github.com/mahoo12138">@mahoo12138</a></span></div></article>
+<article id="update-201"><div><h4>打乱顺序练</h4><p>打开乱序，章节里的单词随机出现，不再靠位置记。</p></div><div class="facts"><time datetime="2022-04-12">4 月 12 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/201">#201</a><span class="who"><a href="https://github.com/kamuiiiii">@kamuiiiii</a></span></div></article>
+<ul>
+<li id="update-211"><div><b>可以自己部署</b> 提供 Docker 脚本，一条命令就能在自己的机器上运行。</div><div class="facts"><time datetime="2022-04-21">4 月 21 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/211">#211</a><a href="https://github.com/RealKai42/qwerty-learner/pull/212">#212</a><span class="who"><a href="https://github.com/sevenyoungairye">@sevenyoungairye</a></span></div></li>
+<li id="update-196"><div><b>最后一章显示实际词数</b> 不满 20 个词的章节，写明到底有几个词。</div><div class="facts"><time datetime="2022-04-07">4 月 7 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/196">#196</a><span class="who"><a href="https://github.com/yikayiyo">@yikayiyo</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2022-03">
+<h3>3 月</h3>
+<div>
+<ul>
+<li id="update-194"><div><b>8 组 Python 词典</b> 新增 Python 的数组、日期、文件、类、集合、数学、字符串和系统函数。</div><div class="facts"><time datetime="2022-03-28">3 月 28 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/194">#194</a><span class="who"><a href="https://github.com/Oct1a">@Oct1a</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2022-02">
+<h3>2 月</h3>
+<div>
+<ul>
+<li id="update-187"><div><b>高考 3500 词</b> 新增高考 3500 词词典。</div><div class="facts"><time datetime="2022-02-19">2 月 19 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/187">#187</a><span class="who"><a href="https://github.com/ratchips">@ratchips</a></span></div></li>
+<li id="update-187-2"><div><b>改正新概念第一册</b> 修复新概念英语第一册的错误。</div><div class="facts"><time datetime="2022-02-16">2 月 16 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/187">#187</a><span class="who"><a href="https://github.com/ratchips">@ratchips</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month people"><h3>新加入的人</h3><p><a href="https://github.com/kamuiiiii">kamuiiiii</a>
+<a href="https://github.com/mahoo12138">mahoo12138</a>
+<a href="https://github.com/sevenyoungairye">sevenyoungairye</a>
+<a href="https://github.com/wind8866">wind8866</a>
+<a href="https://github.com/systemctls">systemctls</a>
+<a href="https://github.com/flynn-eye">flynn-eye</a>
+<a href="https://github.com/ggehuliang">ggehuliang</a>
+<a href="https://github.com/suiuko">suiuko</a>
+<a href="https://github.com/N1nomiya">N1nomiya</a>
+<a href="https://github.com/Yangthemob">Yangthemob</a></p></section>
+</div>
+</section>
+<section class="year" id="2021">
+<div class="wrap">
+<header><div><h2>2021</h2><p>声音、默写、发音、深色模式、词库页和 VS Code 插件，都来自二月，那个月有 208 次提交。十一月有了日语，这是英语以外的第一种语言。</p></div><figure><div class="frame"><img src="../changelog/2021.webp" alt="练习页，2021 年 12 月 16 日。用当时的代码重新运行后截图" width="1600" height="1000" loading="lazy" /></div><figcaption>练习页，2021 年 12 月 16 日。用当时的代码重新运行后截图</figcaption></figure></header>
+<section class="month" id="2021-12">
+<h3>12 月</h3>
+<div>
+<ul>
+<li id="update-169"><div><b>七年级上下册不再相同</b> 修正七年级上册和下册内容重复的问题。</div><div class="facts"><time datetime="2021-12-16">12 月 16 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/169">#169</a><span class="who"><a href="https://github.com/Oct1a">@Oct1a</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2021-11">
+<h3>11 月</h3>
+<div>
+<article id="update-156" class="milestone"><div><h4>日语来了</h4><p>新增日语常见词和 N5 到 N1 共 6 本，用罗马音输入。这是英语以外的第一种语言。</p></div><div class="facts"><time datetime="2021-11-03">11 月 3 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/156">#156</a><span class="who"><a href="https://github.com/wetery">@wetery</a></span></div></article>
+<ul>
+<li id="update-164"><div><b>核心词、词根和后缀</b> 新增 Essential Words 两本，以及常见后缀和词根各一本。</div><div class="facts"><time datetime="2021-11-24">11 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/164">#164</a><span class="who"><a href="https://github.com/wetery">@wetery</a></span></div></li>
+<li id="update-160"><div><b>改正考研释义</b> 修正考研词典里的翻译问题。</div><div class="facts"><time datetime="2021-11-08">11 月 8 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/160">#160</a><span class="who"><a href="https://github.com/ratchips">@ratchips</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2021-10">
+<h3>10 月</h3>
+<div>
+<ul>
+<li id="update-154"><div><b>SAT 英英词典</b> 新增用英语解释的 SAT 词典，共 2683 词。</div><div class="facts"><time datetime="2021-10-29">10 月 29 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/154">#154</a><span class="who"><a href="https://github.com/wetery">@wetery</a></span></div></li>
+<li id="update-e573b873"><div><b>改正 SAT 和考研词典</b> 改正 SAT 的错误单词，补上考研词汇 reform 的释义。</div><div class="facts"><time datetime="2021-10-27">10 月 27 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/e573b873">e573b873</a><a href="https://github.com/RealKai42/qwerty-learner/commit/901df530">901df530</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2021-09">
+<h3>9 月</h3>
+<div>
+<ul>
+<li id="update-141"><div><b>Python 内置函数词典</b> 新增 Python 内置函数，共 65 个。</div><div class="facts"><time datetime="2021-09-15">9 月 15 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/141">#141</a><span class="who"><a href="https://github.com/ratchips">@ratchips</a></span></div></li>
+<li id="update-140"><div><b>CET-6 标出词性</b> CET-6 的释义补上词性，更容易分清用法。</div><div class="facts"><time datetime="2021-09-14">9 月 14 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/140">#140</a><span class="who"><a href="https://github.com/gkdgkdgkdgkd">@gkdgkdgkdgkd</a></span></div></li>
+<li id="update-138"><div><b>速度栏不再抖动</b> 数字变化时，下方的数据栏保持不动。</div><div class="facts"><time datetime="2021-09-11">9 月 11 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/138">#138</a><span class="who"><a href="https://github.com/yikayiyo">@yikayiyo</a></span></div></li>
+<li id="update-61630f29"><div><b>更多字符可以输入</b> 等号能打了，单词里混入的中文标点和罗马数字也已清理。</div><div class="facts"><time datetime="2021-09-08">9 月 8 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/61630f29">61630f29</a><a href="https://github.com/RealKai42/qwerty-learner/commit/78e022c6">78e022c6</a><a href="https://github.com/RealKai42/qwerty-learner/commit/21a43ce6">21a43ce6</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2021-08">
+<h3>8 月</h3>
+<div>
+<article id="update-af42454a"><div><h4>28 本初高中课本词典</h4><p>新增人教版和北师大版高中各 11 册、外研版初中 6 册。</p></div><div class="facts"><time datetime="2021-08-24">8 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/af42454a">af42454a</a></div></article>
+<article id="update-125"><div><h4>点图标再听一遍</h4><p>单词旁有了会动的发音图标，点击或按快捷键可以重听。</p></div><div class="facts"><time datetime="2021-08-04">8 月 4 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/125">#125</a><span class="who"><a href="https://github.com/AEPKILL">@AEPKILL</a></span></div></article>
+<ul>
+<li id="update-133"><div><b>新概念英语 1 到 4 册</b> 新增新概念英语全四册。</div><div class="facts"><time datetime="2021-08-19">8 月 19 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/133">#133</a><span class="who"><a href="https://github.com/Oct1a">@Oct1a</a></span></div></li>
+<li id="update-96"><div><b>词库页自动滚到当前词典</b> 打开词库页，直接看到正在练的词典和章节。</div><div class="facts"><time datetime="2021-08-08">8 月 8 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/96">#96</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2021-07">
+<h3>7 月</h3>
+<div>
+<ul>
+<li id="update-124"><div><b>英文版说明</b> 有了英文 README，不懂中文的人也能了解这个项目。</div><div class="facts"><time datetime="2021-07-24">7 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/124">#124</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></li>
+<li id="update-2e0c1e78"><div><b>README 里的第一批荣誉</b> README 记下：登上 GitHub 全球趋势榜和 V2EX 全站热搜，获 Gitee 全站推荐、少数派首页推荐。</div><div class="facts"><time datetime="2021-07-13">7 月 13 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/2e0c1e78">2e0c1e78</a></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2021-04">
+<h3>4 月</h3>
+<div>
+<ul>
+<li id="update-115"><div><b>C# List API 词典</b> 新增 C# 的 List API，并改正 Linux 命令 history 的释义。</div><div class="facts"><time datetime="2021-04-23">4 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/115">#115</a><span class="who"><a href="https://github.com/nidbCN">@nidbCN</a></span></div></li>
+<li id="update-113"><div><b>Linux 命令词典</b> 新增常用 Linux 命令，共 575 个。</div><div class="facts"><time datetime="2021-04-11">4 月 11 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/113">#113</a><span class="who"><a href="https://github.com/vhxubo">@vhxubo</a></span></div></li>
+</ul>
+</div>
+</section>
+<section class="month" id="2021-03">
+<h3>3 月</h3>
+<div>
+<article id="update-90c5cce1"><div><h4>新图标</h4><p>换上专门设计的图标，页头和浏览器标签页都能看到。</p></div><div class="facts"><time datetime="2021-03-22">3 月 22 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/90c5cce1">90c5cce1</a><a href="https://github.com/RealKai42/qwerty-learner/commit/d45cc277">d45cc277</a><span class="who"><a href="https://github.com/libregd">@libregd</a></span></div></article>
+<details><summary>还有 8 项小改动</summary>
+<ul>
+<li id="update-3170b58b"><div><b>提醒手机用户用电脑练</b> 用手机打开时会提示，这个网站需要键盘，建议在电脑上用。</div><div class="facts"><time datetime="2021-03-28">3 月 28 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/3170b58b">3170b58b</a><a href="https://github.com/RealKai42/qwerty-learner/commit/169c753d">169c753d</a></div></li>
+<li id="update-f20c6b5d"><div><b>页面上可以直接反馈</b> 加上反馈小窗，打开时自动暂停练习。</div><div class="facts"><time datetime="2021-03-24">3 月 24 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/f20c6b5d">f20c6b5d</a><a href="https://github.com/RealKai42/qwerty-learner/commit/9ca11dd1">9ca11dd1</a></div></li>
+<li id="update-50e54a42"><div><b>改正 SAT 词典</b> 改正 SAT 词典里的错误单词。</div><div class="facts"><time datetime="2021-03-16">3 月 16 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/50e54a42">50e54a42</a></div></li>
+<li id="update-98"><div><b>修好 BEC 和深色音标</b> BEC 词典可以正常打开，深色模式下也能看清音标。</div><div class="facts"><time datetime="2021-03-08">3 月 8 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/98">#98</a><span class="who"><a href="https://github.com/CLDXiang">@CLDXiang</a></span></div></li>
+<li id="update-94"><div><b>空格看得更清楚</b> 词组里的空格改用专门的符号显示。词库页也提示怎么用快捷键返回。</div><div class="facts"><time datetime="2021-03-07">3 月 7 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/94">#94</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></li>
+<li id="update-4a79f954"><div><b>带省略号的词组能打完</b> 键盘打不出的省略号换成普通句点。</div><div class="facts"><time datetime="2021-03-05">3 月 5 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/4a79f954">4a79f954</a></div></li>
+<li id="update-591a8b93"><div><b>有了自己的域名</b> 网站搬到 qwerty.kaiyi.cool，这个地址一直用到现在。</div><div class="facts"><time datetime="2021-03-03">3 月 3 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/591a8b93">591a8b93</a></div></li>
+<li id="update-89"><div><b>支持更多符号</b> 括号、引号、运算符等符号都能输入，编程词典可以完整打完。</div><div class="facts"><time datetime="2021-03-02">3 月 2 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/89">#89</a><span class="who"><a href="https://github.com/HollowMan6">@HollowMan6</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2021-02">
+<h3>2 月</h3>
+<div>
+<article id="update-dc49e401" class="milestone"><div><h4>VS Code 插件</h4><p>在编辑器里也能练单词。单词显示在状态栏，不会改动正在写的文件。</p></div><div class="facts"><time datetime="2021-02-14">2 月 14 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/dc49e401">dc49e401</a><a href="https://github.com/RealKai42/qwerty-learner/commit/14828c47">14828c47</a></div></article>
+<article id="update-64"><div><h4>深色模式</h4><p>夜里也能舒服地打字，用按钮或快捷键切换。</p></div><div class="facts"><time datetime="2021-02-10">2 月 10 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/64">#64</a><span class="who"><a href="https://github.com/CLDXiang">@CLDXiang</a></span></div></article>
+<article id="update-45" class="milestone"><div><h4>词库页</h4><p>所有词典分类放在一页，看得到简介和词数，也能直接选章节。</p></div><div class="facts"><time datetime="2021-02-10">2 月 10 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/45">#45</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></article>
+<article id="update-50" class="milestone"><div><h4>单词有了发音</h4><p>每个词出现时自动朗读，可以选美音或英音，也可以关掉。</p></div><div class="facts"><time datetime="2021-02-08">2 月 8 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/50">#50</a><span class="who"><a href="https://github.com/whexy">@whexy</a><a href="https://github.com/sdu-gyf">@sdu-gyf</a></span></div></article>
+<article id="update-32"><div><h4>换成卡片式界面</h4><p>速度栏和页面布局重新设计，打字区更干净。</p></div><div class="facts"><time datetime="2021-02-05">2 月 5 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/32">#32</a><span class="who"><a href="https://github.com/sdu-gyf">@sdu-gyf</a></span></div></article>
+<article id="update-d4b7cfef"><div><h4>显示音标</h4><p>单词下面可以显示音标，用按钮或快捷键开关。</p></div><div class="facts"><time datetime="2021-02-02">2 月 2 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/d4b7cfef">d4b7cfef</a><a href="https://github.com/RealKai42/qwerty-learner/commit/c774d188">c774d188</a><a href="https://github.com/RealKai42/qwerty-learner/commit/275c6e63">275c6e63</a></div></article>
+<article id="update-77569247" class="milestone"><div><h4>默写模式</h4><p>把单词藏起来，只看释义打出来。打完一章，可以接着默写这一章。</p></div><div class="facts"><time datetime="2021-02-02">2 月 2 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/77569247">77569247</a><a href="https://github.com/RealKai42/qwerty-learner/commit/ca219de6">ca219de6</a></div></article>
+<article id="update-21" class="milestone"><div><h4>程序员也有词典</h4><p>新增常用编程词 Coder Dict，以及数组、日期、字符串、Promise 等 9 组 JavaScript API。</p></div><div class="facts"><time datetime="2021-02-02">2 月 2 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/21">#21</a><span class="who"><a href="https://github.com/sdu-gyf">@sdu-gyf</a></span></div></article>
+<article id="update-1" class="milestone"><div><h4>打字有了声音</h4><p>按键、打错和打完一个词都有声音。这是第一份来自社区的代码。</p></div><div class="facts"><time datetime="2021-02-01">2 月 1 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/1">#1</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></article>
+<details><summary>还有 24 项小改动</summary>
+<ul>
+<li id="update-d429fb87"><div><b>字母立刻变色</b> 去掉变色时的过渡，打字反馈更快。站外链接也改为在新标签页打开。</div><div class="facts"><time datetime="2021-02-18">2 月 18 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/d429fb87">d429fb87</a><a href="https://github.com/RealKai42/qwerty-learner/commit/817cbeda">817cbeda</a><a href="https://github.com/RealKai42/qwerty-learner/commit/8ccab30f">8ccab30f</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></li>
+<li id="update-76"><div><b>用键盘进入下一章</b> 打完一章，按 Enter 到下一章，按 Shift + Enter 再打一遍。连续相同的词也能正常切换。</div><div class="facts"><time datetime="2021-02-17">2 月 17 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/76">#76</a><a href="https://github.com/RealKai42/qwerty-learner/pull/77">#77</a><span class="who"><a href="https://github.com/district10">@district10</a></span></div></li>
+<li id="update-8e578e48"><div><b>商务英语和 BEC 进词库页</b> 新的词库页里补上商务英语和 BEC 两本词典。</div><div class="facts"><time datetime="2021-02-14">2 月 14 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/8e578e48">8e578e48</a></div></li>
+<li id="update-72"><div><b>词库页滚动更整齐</b> 滚动时标题和内容不再叠在一起，横向滚动条也修好了。</div><div class="facts"><time datetime="2021-02-14">2 月 14 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/72">#72</a><span class="who"><a href="https://github.com/sleepyfive">@sleepyfive</a></span></div></li>
+<li id="update-2351b63a"><div><b>短横线可以输入</b> 带短横线的单词能正常打完。</div><div class="facts"><time datetime="2021-02-13">2 月 13 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/2351b63a">2351b63a</a></div></li>
+<li id="update-c7362b98"><div><b>清理打不出的字符</b> 去掉混在英语词典里的法语字母、中文字符等，每个词都能打完。</div><div class="facts"><time datetime="2021-02-12">2 月 12 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/c7362b98">c7362b98</a><a href="https://github.com/RealKai42/qwerty-learner/commit/2035daee">2035daee</a><a href="https://github.com/RealKai42/qwerty-learner/commit/80d2a8f7">80d2a8f7</a></div></li>
+<li id="update-f748d54f"><div><b>选定开源协议</b> 先用 MIT，十天后改为 GPL v3。之后一直是这份协议。</div><div class="facts"><time datetime="2021-02-12">2 月 12 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/f748d54f">f748d54f</a><a href="https://github.com/RealKai42/qwerty-learner/commit/5e97c13c">5e97c13c</a></div></li>
+<li id="update-d500bbca"><div><b>刷新页面不再 404</b> 在词库等页面刷新，不会再打开错误页。</div><div class="facts"><time datetime="2021-02-10">2 月 10 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/d500bbca">d500bbca</a><a href="https://github.com/RealKai42/qwerty-learner/commit/68db4a20">68db4a20</a></div></li>
+<li id="update-89144803"><div><b>选下一步时不计时</b> 打完一章弹出选择时，计时先停下，选好再继续。</div><div class="facts"><time datetime="2021-02-10">2 月 10 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/89144803">89144803</a></div></li>
+<li id="update-60"><div><b>打错时显示音标</b> 打错后曾自动显示音标，因为会影响下一章，第二天就撤回了。</div><div class="facts"><time datetime="2021-02-10">2 月 10 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/60">#60</a><span class="who"><a href="https://github.com/sdu-gyf">@sdu-gyf</a></span></div></li>
+<li id="update-67"><div><b>Java API 词典</b> 新增 6 组常用 Java API。</div><div class="facts"><time datetime="2021-02-10">2 月 10 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/67">#67</a><span class="who"><a href="https://github.com/darkSheep404">@darkSheep404</a></span></div></li>
+<li id="update-be7baabb"><div><b>可以打带空格的词组</b> 词组里的空格能看见，也能正常输入和发音。</div><div class="facts"><time datetime="2021-02-09">2 月 9 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/be7baabb">be7baabb</a><a href="https://github.com/RealKai42/qwerty-learner/commit/9933a894">9933a894</a></div></li>
+<li id="update-fdf5b8a0"><div><b>中考、高考和人教版词典</b> 新增中考、高考、商务英语、BEC，以及人教版三到九年级词典。</div><div class="facts"><time datetime="2021-02-09">2 月 9 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/fdf5b8a0">fdf5b8a0</a></div></li>
+<li id="update-57"><div><b>Node.js 词典</b> 新增 Node.js 的 fs 和 path 两组 API。</div><div class="facts"><time datetime="2021-02-08">2 月 8 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/57">#57</a><span class="who"><a href="https://github.com/chrysalis1215">@chrysalis1215</a></span></div></li>
+<li id="update-f86de344"><div><b>国内镜像</b> 页脚给出国内镜像地址，访问慢的时候可以换一个打开。</div><div class="facts"><time datetime="2021-02-08">2 月 8 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/f86de344">f86de344</a><a href="https://github.com/RealKai42/qwerty-learner/commit/df63bb4c">df63bb4c</a></div></li>
+<li id="update-e561f976"><div><b>可以请作者喝杯咖啡</b> 加上捐赠入口，愿意的人可以支持这个项目。</div><div class="facts"><time datetime="2021-02-07">2 月 7 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/e561f976">e561f976</a></div></li>
+<li id="update-23eb9d8d"><div><b>旧浏览器也能用</b> 旧一些的浏览器可以正常打字，切换词典后进度和单词保持一致。</div><div class="facts"><time datetime="2021-02-07">2 月 7 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/23eb9d8d">23eb9d8d</a><a href="https://github.com/RealKai42/qwerty-learner/commit/c747594b">c747594b</a><a href="https://github.com/RealKai42/qwerty-learner/commit/e1db1dc3">e1db1dc3</a></div></li>
+<li id="update-ae24f17b"><div><b>单词居中，切换词典正常</b> 单词重新回到正中，切换词典后从正确的章节开始。</div><div class="facts"><time datetime="2021-02-05">2 月 5 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/ae24f17b">ae24f17b</a><a href="https://github.com/RealKai42/qwerty-learner/commit/aa5ed932">aa5ed932</a></div></li>
+<li id="update-b1d3e272"><div><b>记住打到第几个词</b> 章节打到一半离开，回来时从那个词接着打。</div><div class="facts"><time datetime="2021-02-03">2 月 3 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/b1d3e272">b1d3e272</a><a href="https://github.com/RealKai42/qwerty-learner/commit/38f1bac2">38f1bac2</a><span class="who"><a href="https://github.com/sdu-gyf">@sdu-gyf</a></span></div></li>
+<li id="update-3f4b24b5"><div><b>按任意键开始</b> 暂停时按任意键就能接着打。弹窗出现时自动暂停，也能用快捷键操作。</div><div class="facts"><time datetime="2021-02-02">2 月 2 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/3f4b24b5">3f4b24b5</a><a href="https://github.com/RealKai42/qwerty-learner/commit/d72b19f6">d72b19f6</a><a href="https://github.com/RealKai42/qwerty-learner/commit/69c6c39a">69c6c39a</a></div></li>
+<li id="update-3"><div><b>声音可以开关</b> 用按钮或 Ctrl + M 打开、关掉打字声音。</div><div class="facts"><time datetime="2021-02-01">2 月 1 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/3">#3</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></li>
+<li id="update-623e812e"><div><b>可以输入大写字母</b> 带大写字母的单词能打完了，按组合键时也不再算打错。</div><div class="facts"><time datetime="2021-02-01">2 月 1 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/623e812e">623e812e</a><a href="https://github.com/RealKai42/qwerty-learner/commit/37198ced">37198ced</a><a href="https://github.com/RealKai42/qwerty-learner/commit/03bb48d0">03bb48d0</a></div></li>
+<li id="update-383fe811"><div><b>一句口号</b> README 第一次写下「为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件」，这句话一直用到今天。</div><div class="facts"><time datetime="2021-02-01">2 月 1 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/383fe811">383fe811</a></div></li>
+<li id="update-2"><div><b>离开窗口时停止计时</b> 切到别的窗口，计时会停下，不再把走开的时间算进去。</div><div class="facts"><time datetime="2021-02-01">2 月 1 日</time><a href="https://github.com/RealKai42/qwerty-learner/pull/2">#2</a><span class="who"><a href="https://github.com/chengluyu">@chengluyu</a></span></div></li>
+</ul>
+</details>
+</div>
+</section>
+<section class="month" id="2021-01">
+<h3>1 月</h3>
+<div>
+<article id="update-13857bef" class="milestone"><div><h4>十本词典</h4><p>在四六级之外加上 GMAT、GRE、IELTS、考研、专四、专八、SAT 和 TOEFL，一共十本。</p></div><div class="facts"><time datetime="2021-01-31">1 月 31 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/13857bef">13857bef</a><a href="https://github.com/RealKai42/qwerty-learner/commit/da84bd23">da84bd23</a></div></article>
+<article id="update-e29718b3"><div><h4>按章节练习</h4><p>词典分成章节，每章 20 个词。打完一章，可以再打一遍或接着下一章。</p></div><div class="facts"><time datetime="2021-01-31">1 月 31 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/e29718b3">e29718b3</a><a href="https://github.com/RealKai42/qwerty-learner/commit/806de8fe">806de8fe</a><a href="https://github.com/RealKai42/qwerty-learner/commit/691698e2">691698e2</a></div></article>
+<article id="update-720c3f69"><div><h4>可以打单词了</h4><p>选 CET-4 或 CET-6，照着单词逐个字母打，页面会显示速度。网站定名 Qwerty Learner。</p></div><div class="facts"><time datetime="2021-01-23">1 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/720c3f69">720c3f69</a><a href="https://github.com/RealKai42/qwerty-learner/commit/625f4ccf">625f4ccf</a></div></article>
+<ul>
+<li id="update-5f706920"><div><b>记住上次的词典和章节</b> 下次打开网页，会回到上次选的词典和章节。</div><div class="facts"><time datetime="2021-01-31">1 月 31 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/5f706920">5f706920</a></div></li>
+<li id="update-042c029f"><div><b>第一版界面</b> 加上页头、页脚和速度栏，单词、开始按钮和词典选择都有了样式。</div><div class="facts"><time datetime="2021-01-30">1 月 30 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/042c029f">042c029f</a><a href="https://github.com/RealKai42/qwerty-learner/commit/e2d19ba2">e2d19ba2</a><a href="https://github.com/RealKai42/qwerty-learner/commit/04409997">04409997</a></div></li>
+</ul>
+<article id="update-afe6774b" class="milestone"><div><h4>第一个提交</h4><p>凌晨 1 点 05 分，仓库里有了第一个提交。那时只有一个空的网页模板。</p></div><div class="facts"><time datetime="2021-01-23">1 月 23 日</time><a href="https://github.com/RealKai42/qwerty-learner/commit/afe6774b">afe6774b</a></div></article>
+</div>
+</section>
+<section class="month people"><h3>新加入的人</h3><p><a href="https://github.com/chengluyu">chengluyu</a>
+<a href="https://github.com/sdu-gyf">sdu-gyf</a>
+<a href="https://github.com/chrysalis1215">chrysalis1215</a>
+<a href="https://github.com/dingxiaopi">dingxiaopi</a>
+<a href="https://github.com/whexy">whexy</a>
+<a href="https://github.com/CLDXiang">CLDXiang</a>
+<a href="https://github.com/darkSheep404">darkSheep404</a>
+<a href="https://github.com/sleepyfive">sleepyfive</a>
+<a href="https://github.com/district10">district10</a>
+<a href="https://github.com/HollowMan6">HollowMan6</a>
+<a href="https://github.com/vhxubo">vhxubo</a>
+<a href="https://github.com/nidbCN">nidbCN</a>
+<a href="https://github.com/AEPKILL">AEPKILL</a>
+<a href="https://github.com/Oct1a">Oct1a</a>
+<a href="https://github.com/yikayiyo">yikayiyo</a>
+<a href="https://github.com/gkdgkdgkdgkd">gkdgkdgkdgkd</a>
+<a href="https://github.com/ratchips">ratchips</a>
+<a href="https://github.com/wetery">wetery</a></p></section>
+</div>
+</section>
+<section class="first wrap">
+<div><time datetime="2021-01-23T01:05:02+08:00">2021 年 1 月 23 日</time><p>凌晨 1 点 05 分，第一个提交</p><a href="https://github.com/RealKai42/qwerty-learner/commit/afe6774b">afe6774b</a></div>
+<figure><div class="frame"><img src="../changelog/2021-01.webp" alt="练习页，2021 年 1 月 31 日。用当时的代码重新运行后截图" width="1600" height="1000" loading="lazy" /></div><figcaption>练习页，2021 年 1 月 31 日。用当时的代码重新运行后截图</figcaption></figure>
+</section>
+</main>
+<footer><div class="wrap">
+<a href="../">练习</a>
+<a href="../gallery">词库</a>
+<a href="../articles">文章</a>
+<a href="../wordlist/">单词表</a>
+<a href="../about/">介绍</a>
+<a href="https://github.com/RealKai42/qwerty-learner">GitHub</a>
+<a href="https://beian.miit.gov.cn">鲁ICP备2022030649号</a>
+</div></footer>
+<script>;(function () {
+  var years = document.querySelectorAll('.year')
+  var links = document.querySelectorAll('.years a')
+  var bar = document.querySelector('.years .wrap')
+  var folded = document.querySelectorAll('details')
+  var button = document.querySelector('.years button')
+  var current
+
+  function markYear() {
+    var line = innerHeight * 0.35
+    var found = -1
+    years.forEach(function (year, index) {
+      var place = year.getBoundingClientRect()
+      if (place.top <= line && place.bottom > line) found = index
+    })
+    if (found === current) return
+    current = found
+    links.forEach(function (link, index) {
+      if (index === found) {
+        link.setAttribute('aria-current', 'true')
+        bar.scrollLeft = link.offsetLeft - bar.clientWidth / 2
+      } else link.removeAttribute('aria-current')
+    })
+  }
+  addEventListener('scroll', markYear, { passive: true })
+  addEventListener('resize', markYear)
+  markYear()
+
+  // The years do not fill the history, so going back leaves the page.
+  bar.addEventListener('click', function (event) {
+    var link = event.target.closest('a')
+    if (!link || event.metaKey || event.ctrlKey || event.shiftKey) return
+    event.preventDefault()
+    history.replaceState(null, '', link.hash)
+    document.getElementById(link.hash.slice(1)).scrollIntoView()
+  })
+
+  // What the reader looks at stays where it is while the lists above it open or close.
+  button.addEventListener('click', function () {
+    var isOpen = button.classList.toggle('on')
+    var anchor = [].find.call(document.querySelectorAll('.year h2, article, .month li, summary, .people p'), function (item) {
+      // A browser can still know a place for what is in a closed list.
+      if (item.matches('details:not([open]) li')) return false
+      return item.getBoundingClientRect().bottom > 60
+    })
+    if (!isOpen && anchor && anchor.matches('details li')) anchor = anchor.closest('details').querySelector('summary')
+    var before = anchor && anchor.getBoundingClientRect().top
+    folded.forEach(function (list) {
+      list.open = isOpen
+    })
+    var text = button.textContent
+    button.textContent = button.dataset.other
+    button.dataset.other = text
+    if (anchor) scrollBy({ top: anchor.getBoundingClientRect().top - before, behavior: 'instant' })
+  })
+
+  // Somebody came for one update.
+  function showTarget() {
+    var target = location.hash && document.getElementById(location.hash.slice(1))
+    var list = target && target.closest('details')
+    if (!list || list.open) return
+    list.open = true
+    target.scrollIntoView()
+  }
+  addEventListener('hashchange', showTarget)
+  showTarget()
+})()
+</script>
+</body>
+</html>
