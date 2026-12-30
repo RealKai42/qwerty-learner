@@ -1,5 +1,5 @@
 import { listDictionaries } from '../../scripts/dictionaries'
-import { PHONE_OPTIONS, emulatePhone, openMenu, readPhoneWord } from './phone-helpers'
+import { PHONE_OPTIONS, emulateFinger, emulatePhone, openMenu, readPhoneWord } from './phone-helpers'
 import { type Page, expect, readWord, test } from './setup'
 import type { Locator } from '@playwright/test'
 
@@ -617,6 +617,9 @@ test('each amount of the introduction opens the invitation with it, and closing 
 test.describe('on a phone', () => {
   test.use({ viewport: { width: 320, height: 640 }, hasTouch: true, isMobile: true, permissions: ['clipboard-read', 'clipboard-write'] })
   test.skip(({ browserName }) => browserName !== 'chromium', 'Only Chromium emulates a phone with a clipboard.')
+  // While another page loads, Chromium takes the finger back from the page that is still there. That would then be a narrow window
+  // of a computer, which goes to the introduction. A real phone keeps its finger.
+  test.beforeEach(({ page }) => emulateFinger(page))
 
   test('the button to pay is in view at once, with the amount that was chosen', async ({ page }) => {
     // An iPhone SE while Safari shows its bars.
