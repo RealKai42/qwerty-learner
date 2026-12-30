@@ -1279,7 +1279,7 @@
         "for": [
           "形. 安全的"
         ],
-        "text": "Daerah ini aman.",
+        "text": "Ini daerah yang aman.",
         "zh": "这个地区很安全。"
       }
     ]
@@ -2648,7 +2648,7 @@
     "other": [
       {
         "for": [
-          "名. 猪"
+          "名. 猪；猪肉"
         ],
         "text": "Orang Islam tidak makan babi.",
         "zh": "穆斯林不吃猪肉。"
@@ -4345,6 +4345,10 @@
       }
     ]
   },
+  "belas": {
+    "text": "Umurnya lima belas tahun.",
+    "zh": "他十五岁。"
+  },
   "beli": {
     "text": "Saya mau beli buah di pasar sebentar.",
     "zh": "我去市场买点水果。",
@@ -4359,7 +4363,16 @@
       ]
     ],
     "k": "use",
-    "m": "口语常用beli，书面用membeli"
+    "m": "口语常用beli，书面用membeli",
+    "other": [
+      {
+        "for": [
+          "动. 买（口语）"
+        ],
+        "text": "Kamu beli apa di pasar?",
+        "zh": "你在市场买了什么？"
+      }
+    ]
   },
   "beliau": {
     "text": "Beliau sudah mengajar di sekolah ini selama puluhan tahun.",
@@ -4989,7 +5002,7 @@
         "for": [
           "动. 说话，讲（语言）"
         ],
-        "text": "Dia berbicara tiga bahasa.",
+        "text": "Dia bisa berbicara dalam tiga bahasa.",
         "zh": "他会说三种语言。"
       }
     ]
@@ -6509,7 +6522,16 @@
       ]
     ],
     "k": "diff",
-    "m": "biasanya通常；kebiasaan习惯"
+    "m": "biasanya通常；kebiasaan习惯",
+    "other": [
+      {
+        "for": [
+          "形. 平常的；习惯的"
+        ],
+        "text": "Ini masalah biasa.",
+        "zh": "这是很平常的问题。"
+      }
+    ]
   },
   "biasanya": {
     "text": "Biasanya saya berangkat ke kantor pukul tujuh pagi.",
@@ -8362,7 +8384,16 @@
       ]
     ],
     "k": "use",
-    "m": "mencari的口语简式"
+    "m": "mencari的口语简式",
+    "other": [
+      {
+        "for": [
+          "动. 找（口语）"
+        ],
+        "text": "Saya cari toko buku.",
+        "zh": "我在找书店。"
+      }
+    ]
   },
   "catatan": {
     "text": "Saya meminjam catatan pelajaran sejarah milik teman sebangku.",
@@ -8737,7 +8768,16 @@
       ]
     ],
     "k": "use",
-    "m": "置句首可缓和祈使语气；动词 mencoba"
+    "m": "置句首可缓和祈使语气；动词 mencoba",
+    "other": [
+      {
+        "for": [
+          "动. 试（口语）；副. 请……看"
+        ],
+        "text": "Coba dulu, pasti suka.",
+        "zh": "先试试，你一定喜欢。"
+      }
+    ]
   },
   "cobain": {
     "text": "Kamu harus cobain sambal buatan ibuku.",
@@ -9040,7 +9080,16 @@
       ]
     ],
     "k": "use",
-    "m": "口语常用；书面多用 hanya"
+    "m": "口语常用；书面多用 hanya",
+    "other": [
+      {
+        "for": [
+          "副. 只，仅仅（口语）"
+        ],
+        "text": "Saya cuma punya sepuluh ribu.",
+        "zh": "我只有一万盾。"
+      }
+    ]
   },
   "cuman": {
     "text": "Aku cuman mau tanya, kamu sudah makan belum?",
@@ -9136,7 +9185,16 @@
       ]
     ],
     "k": "use",
-    "m": "派生词 kedaerahan 意为地方性"
+    "m": "派生词 kedaerahan 意为地方性",
+    "other": [
+      {
+        "for": [
+          "名. 地区"
+        ],
+        "text": "Daerah ini sering banjir.",
+        "zh": "这个地区经常发洪水。"
+      }
+    ]
   },
   "daftar": {
     "text": "Nama kamu sudah ada di daftar peserta lomba.",
@@ -9419,7 +9477,16 @@
       ]
     ],
     "k": "diff",
-    "m": "表“能够”时较正式，口语多用bisa"
+    "m": "表“能够”时较正式，口语多用bisa",
+    "other": [
+      {
+        "for": [
+          "助. 能；动. 得到"
+        ],
+        "text": "Saya tidak dapat datang besok.",
+        "zh": "我明天不能来。"
+      }
+    ]
   },
   "dapet": {
     "text": "Aku dapet hadiah dari teman waktu ulang tahun.",
@@ -15814,7 +15881,16 @@
       ]
     ],
     "k": "diff",
-    "m": "hingga 直到；sehingga 以致"
+    "m": "hingga 直到；sehingga 以致",
+    "other": [
+      {
+        "for": [
+          "介. 直到（较正式）"
+        ],
+        "text": "Toko ini buka hingga malam.",
+        "zh": "这家店开到晚上。"
+      }
+    ]
   },
   "hitam": {
     "text": "Dia selalu memakai sepatu hitam saat pergi bekerja.",
@@ -16124,8 +16200,8 @@
     "m": "尊称成年女性，可简作 Bu"
   },
   "ibu kota": {
-    "text": "Jakarta adalah ibu kota Indonesia.",
-    "zh": "雅加达是印尼首都。"
+    "text": "Beijing adalah ibu kota Tiongkok.",
+    "zh": "北京是中国的首都。"
   },
   "ibunya": {
     "text": "Rina selalu membantu ibunya memasak setiap akhir pekan.",
@@ -19220,7 +19296,7 @@
     "other": [
       {
         "for": [
-          "名. 山羊"
+          "名. 山羊；羊肉"
         ],
         "text": "Saya mau sate kambing.",
         "zh": "我要羊肉串。"
@@ -20272,8 +20348,9 @@
     "m": "ke-+bebas(自由的)+-an"
   },
   "kebenaran": {
-    "text": "Saya mau tahu kebenaran.",
-    "zh": "我想知道真相。"
+    "text": "Saya mau tahu kebenarannya.",
+    "zh": "我想知道真相。",
+    "form": "kebenarannya"
   },
   "keberadaan": {
     "text": "Polisi masih menyelidiki keberadaan pelaku pencurian tersebut.",
@@ -20418,7 +20495,7 @@
     "other": [
       {
         "for": [
-          "名. 酱油"
+          "名. 酱油（多为甜的）"
         ],
         "text": "Saya suka telur dengan kecap.",
         "zh": "我喜欢鸡蛋蘸酱油。"
@@ -21094,7 +21171,7 @@
     "other": [
       {
         "for": [
-          "动. 出去"
+          "动. 出去，出来"
         ],
         "text": "Dia keluar dari kamar.",
         "zh": "他从房间里出来。"
@@ -25352,7 +25429,16 @@
       ]
     ],
     "k": "use",
-    "m": "口语直用lihat；书面常用melihat"
+    "m": "口语直用lihat；书面常用melihat",
+    "other": [
+      {
+        "for": [
+          "动. 看，看见（口语）"
+        ],
+        "text": "Coba lihat ini.",
+        "zh": "看看这个。"
+      }
+    ]
   },
   "like": {
     "text": "Jangan lupa like dan bagikan video ini, ya!",
@@ -33403,7 +33489,16 @@
       ]
     ],
     "k": "diff",
-    "m": "negeri可表“公立”，反义swasta"
+    "m": "negeri可表“公立”，反义swasta",
+    "other": [
+      {
+        "for": [
+          "名. 国家；形. 公立的"
+        ],
+        "text": "Dia kuliah di luar negeri.",
+        "zh": "他在国外上大学。"
+      }
+    ]
   },
   "neh": {
     "text": "Kamu udah mau pulang, neh?",
@@ -34125,7 +34220,16 @@
       ]
     ],
     "k": "split",
-    "m": "名词 kenyamanan：舒适"
+    "m": "名词 kenyamanan：舒适",
+    "other": [
+      {
+        "for": [
+          "形. 舒服的"
+        ],
+        "text": "Kursi ini nyaman sekali.",
+        "zh": "这把椅子很舒服。"
+      }
+    ]
   },
   "nyamuk": {
     "text": "Banyak nyamuk di kamar ini.",
@@ -34909,7 +35013,16 @@
       ]
     ],
     "k": "use",
-    "m": "口语常用原形；正式用 memakai"
+    "m": "口语常用原形；正式用 memakai",
+    "other": [
+      {
+        "for": [
+          "动. 用；穿戴（口语）"
+        ],
+        "text": "Pakai helm, ya!",
+        "zh": "戴好头盔！"
+      }
+    ]
   },
   "pakaian": {
     "text": "Ibu sedang menjemur pakaian di halaman belakang.",
@@ -35450,7 +35563,16 @@
       ]
     ],
     "k": "use",
-    "m": "置于指人名词前表复数，名词不重叠"
+    "m": "置于指人名词前表复数，名词不重叠",
+    "other": [
+      {
+        "for": [
+          "冠. 各位，们（放在指人的词前）"
+        ],
+        "text": "Para tamu sudah datang.",
+        "zh": "客人们已经到了。"
+      }
+    ]
   },
   "parah": {
     "text": "Kemacetan di jalan itu makin parah saat hujan.",
@@ -38136,7 +38258,7 @@
         "for": [
           "名. 旅程，旅途"
         ],
-        "text": "Perjalanan ini memakan dua jam.",
+        "text": "Perjalanan ini memakan waktu dua jam.",
         "zh": "这段路要两个小时。"
       }
     ]
@@ -40284,6 +40406,10 @@
       }
     ]
   },
+  "puluh": {
+    "text": "Harganya tiga puluh ribu.",
+    "zh": "价格是三万。"
+  },
   "puluhan": {
     "text": "Puluhan orang mengantre di depan toko sejak pagi.",
     "zh": "从早上起就有几十人在店门口排队。",
@@ -40893,6 +41019,10 @@
     ],
     "k": "diff",
     "m": "ratu女王，raja国王"
+  },
+  "ratus": {
+    "text": "Kami punya dua ratus kursi.",
+    "zh": "我们有两百把椅子。"
   },
   "ratusan": {
     "text": "Ratusan orang antre sejak pagi untuk membeli tiket.",
@@ -44676,7 +44806,16 @@
       ]
     ],
     "k": "use",
-    "m": "可表“暂时”，也作连词“而、同时”"
+    "m": "可表“暂时”，也作连词“而、同时”",
+    "other": [
+      {
+        "for": [
+          "副. 暂时；连. 而，同时"
+        ],
+        "text": "Saya tinggal di sini untuk sementara.",
+        "zh": "我暂时住在这里。"
+      }
+    ]
   },
   "seminggu": {
     "text": "Kami akan berlibur di Bali selama seminggu.",

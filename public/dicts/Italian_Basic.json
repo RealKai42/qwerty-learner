@@ -498,6 +498,48 @@
     ]
   },
   {
+    "name": "tredici",
+    "trans": [
+      "数. 十三"
+    ]
+  },
+  {
+    "name": "quattordici",
+    "trans": [
+      "数. 十四"
+    ]
+  },
+  {
+    "name": "quindici",
+    "trans": [
+      "数. 十五"
+    ]
+  },
+  {
+    "name": "sedici",
+    "trans": [
+      "数. 十六"
+    ]
+  },
+  {
+    "name": "diciassette",
+    "trans": [
+      "数. 十七"
+    ]
+  },
+  {
+    "name": "diciotto",
+    "trans": [
+      "数. 十八"
+    ]
+  },
+  {
+    "name": "diciannove",
+    "trans": [
+      "数. 十九"
+    ]
+  },
+  {
     "name": "venti",
     "trans": [
       "数. 二十"
@@ -3024,9 +3066,9 @@
     ]
   },
   {
-    "name": "l'andata e ritorno",
+    "name": "andata e ritorno",
     "trans": [
-      "名. 往返（阴性）"
+      "短语. 往返"
     ]
   },
   {
@@ -5757,6 +5799,42 @@
     "name": "la ragione",
     "trans": [
       "名. 道理；原因"
+    ]
+  },
+  {
+    "name": "quaranta",
+    "trans": [
+      "数. 四十"
+    ]
+  },
+  {
+    "name": "cinquanta",
+    "trans": [
+      "数. 五十"
+    ]
+  },
+  {
+    "name": "sessanta",
+    "trans": [
+      "数. 六十"
+    ]
+  },
+  {
+    "name": "settanta",
+    "trans": [
+      "数. 七十"
+    ]
+  },
+  {
+    "name": "ottanta",
+    "trans": [
+      "数. 八十"
+    ]
+  },
+  {
+    "name": "novanta",
+    "trans": [
+      "数. 九十"
     ]
   }
 ]

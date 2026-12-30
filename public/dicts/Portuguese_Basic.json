@@ -404,7 +404,7 @@
   {
     "name": "demais",
     "trans": [
-      "副. 太，过于"
+      "副. 太，过于（放在后面）"
     ]
   },
   {
@@ -582,6 +582,48 @@
     ]
   },
   {
+    "name": "treze",
+    "trans": [
+      "数. 十三"
+    ]
+  },
+  {
+    "name": "catorze",
+    "trans": [
+      "数. 十四（巴西也写 quatorze）"
+    ]
+  },
+  {
+    "name": "quinze",
+    "trans": [
+      "数. 十五"
+    ]
+  },
+  {
+    "name": "dezasseis",
+    "trans": [
+      "数. 十六（巴西写 dezesseis）"
+    ]
+  },
+  {
+    "name": "dezassete",
+    "trans": [
+      "数. 十七（巴西写 dezessete）"
+    ]
+  },
+  {
+    "name": "dezoito",
+    "trans": [
+      "数. 十八"
+    ]
+  },
+  {
+    "name": "dezanove",
+    "trans": [
+      "数. 十九（巴西写 dezenove）"
+    ]
+  },
+  {
     "name": "vinte",
     "trans": [
       "数. 二十"
@@ -728,7 +770,7 @@
   {
     "name": "juntos",
     "trans": [
-      "副. 一起（按主语变化）"
+      "形. 一起的（女性用 juntas）"
     ]
   },
   {
@@ -758,7 +800,7 @@
   {
     "name": "a rapariga",
     "trans": [
-      "名. 女孩（葡萄牙用；巴西说 moça）"
+      "名. 女孩（葡萄牙用；巴西有贬义，说 moça）"
     ]
   },
   {
@@ -1136,7 +1178,7 @@
   {
     "name": "embora",
     "trans": [
-      "连. 虽然（后接虚拟式）；副. 离开"
+      "副. 离开；连. 虽然（后接虚拟式）"
     ]
   },
   {
@@ -1400,7 +1442,7 @@
   {
     "name": "demasiado",
     "trans": [
-      "副. 太，过于"
+      "副. 太，过于（放在形容词前）"
     ]
   },
   {
@@ -2468,7 +2510,7 @@
   {
     "name": "a vaca",
     "trans": [
-      "名. 奶牛；牛肉"
+      "名. 母牛，奶牛；牛肉"
     ]
   },
   {
@@ -4172,7 +4214,7 @@
   {
     "name": "a constipação",
     "trans": [
-      "名. 感冒（巴西说 resfriado）"
+      "名. 感冒（巴西指便秘，感冒说 resfriado）"
     ]
   },
   {
@@ -5757,6 +5799,108 @@
     "name": "fumar",
     "trans": [
       "动. 抽烟"
+    ]
+  },
+  {
+    "name": "quarenta",
+    "trans": [
+      "数. 四十"
+    ]
+  },
+  {
+    "name": "cinquenta",
+    "trans": [
+      "数. 五十"
+    ]
+  },
+  {
+    "name": "sessenta",
+    "trans": [
+      "数. 六十"
+    ]
+  },
+  {
+    "name": "setenta",
+    "trans": [
+      "数. 七十"
+    ]
+  },
+  {
+    "name": "oitenta",
+    "trans": [
+      "数. 八十"
+    ]
+  },
+  {
+    "name": "noventa",
+    "trans": [
+      "数. 九十"
+    ]
+  },
+  {
+    "name": "o menino",
+    "trans": [
+      "名. 小男孩"
+    ]
+  },
+  {
+    "name": "a menina",
+    "trans": [
+      "名. 小女孩；小姐"
+    ]
+  },
+  {
+    "name": "lembrar",
+    "trans": [
+      "动. 提醒；使想起"
+    ]
+  },
+  {
+    "name": "existir",
+    "trans": [
+      "动. 存在"
+    ]
+  },
+  {
+    "name": "além",
+    "trans": [
+      "介. 除了……还（后接 de）"
+    ]
+  },
+  {
+    "name": "após",
+    "trans": [
+      "介. 在……之后（较正式）"
+    ]
+  },
+  {
+    "name": "a área",
+    "trans": [
+      "名. 地区；领域；面积"
+    ]
+  },
+  {
+    "name": "o sistema",
+    "trans": [
+      "名. 系统，制度"
+    ]
+  },
+  {
+    "name": "a importância",
+    "trans": [
+      "名. 重要性"
+    ]
+  },
+  {
+    "name": "profissional",
+    "trans": [
+      "形. 职业的，专业的"
+    ]
+  },
+  {
+    "name": "o transporte",
+    "trans": [
+      "名. 交通，运输"
     ]
   }
 ]

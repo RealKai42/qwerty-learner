@@ -40,7 +40,7 @@
     "zh": "枕头很软。"
   },
   "a arte": {
-    "text": "Ela estuda história de arte.",
+    "text": "Ela estuda História da Arte.",
     "zh": "她学艺术史。"
   },
   "a aula": {
@@ -401,6 +401,10 @@
     "text": "A Madeira é uma ilha linda.",
     "zh": "马德拉是个美丽的岛。"
   },
+  "a importância": {
+    "text": "Isso não tem importância.",
+    "zh": "那没关系。"
+  },
   "a informação": {
     "text": "Preciso de uma informação.",
     "zh": "我想打听一件事。"
@@ -476,6 +480,10 @@
   "a maçã": {
     "text": "Como uma maçã por dia.",
     "zh": "我每天吃一个苹果。"
+  },
+  "a menina": {
+    "text": "A menina tem uma boneca nova.",
+    "zh": "小女孩有个新娃娃。"
   },
   "a mensagem": {
     "text": "Mando-te uma mensagem.",
@@ -683,7 +691,7 @@
     "zh": "需要医生的处方。"
   },
   "a renda": {
-    "text": "A renda é seiscentos euros.",
+    "text": "A renda é de seiscentos euros.",
     "zh": "房租是六百欧元。"
   },
   "a reserva": {
@@ -859,6 +867,10 @@
     "text": "Uma garrafa de água, por favor.",
     "zh": "请来一瓶水。"
   },
+  "a área": {
+    "text": "Trabalho na área da saúde.",
+    "zh": "我在医疗领域工作。"
+  },
   "a árvore": {
     "text": "A árvore está cheia de maçãs.",
     "zh": "树上结满了苹果。"
@@ -985,6 +997,10 @@
     "zh": "我们在海边租一栋房子。",
     "form": "alugamos"
   },
+  "além": {
+    "text": "Além de inglês, falo chinês.",
+    "zh": "除了英语，我还会说中文。"
+  },
   "amanhã": {
     "text": "Amanhã parto para Braga.",
     "zh": "明天我出发去布拉加。"
@@ -1040,6 +1056,10 @@
     "text": "Apresento-te a minha irmã.",
     "zh": "我给你介绍我的妹妹。",
     "form": "apresento-te"
+  },
+  "após": {
+    "text": "Após a reunião, fomos almoçar.",
+    "zh": "会后我们去吃了午饭。"
   },
   "aquele": {
     "text": "Aquele é o meu irmão.",
@@ -1228,6 +1248,10 @@
     "text": "Ela tem cabelo castanho.",
     "zh": "她的头发是棕色的。"
   },
+  "catorze": {
+    "text": "A viagem dura catorze horas.",
+    "zh": "路上要十四个小时。"
+  },
   "cedo": {
     "text": "Amanhã levanto-me cedo.",
     "zh": "明天我早起。"
@@ -1275,6 +1299,10 @@
     "text": "São cinco horas.",
     "zh": "现在五点。"
   },
+  "cinquenta": {
+    "text": "Custa cinquenta euros.",
+    "zh": "这个五十欧元。"
+  },
   "cinzento": {
     "text": "Hoje o céu está cinzento.",
     "zh": "今天天空灰蒙蒙的。"
@@ -1292,7 +1320,7 @@
     "zh": "借过，我可以过去吗？"
   },
   "combinar": {
-    "text": "Combinámos às oito.",
+    "text": "Combinámos encontrar-nos às oito.",
     "zh": "我们约好八点。",
     "form": "combinámos"
   },
@@ -1526,9 +1554,25 @@
     "text": "São dez euros.",
     "zh": "一共十欧元。"
   },
+  "dezanove": {
+    "text": "A loja fecha às dezanove horas.",
+    "zh": "商店晚上七点关门。"
+  },
+  "dezasseis": {
+    "text": "O meu lugar é o número dezasseis.",
+    "zh": "我的座位是十六号。"
+  },
+  "dezassete": {
+    "text": "O voo parte às dezassete horas.",
+    "zh": "飞机下午五点起飞。"
+  },
   "dezembro": {
     "text": "O Natal é em dezembro.",
     "zh": "圣诞节在十二月。"
+  },
+  "dezoito": {
+    "text": "Aos dezoito anos já se pode votar.",
+    "zh": "十八岁就可以投票了。"
   },
   "diferente": {
     "text": "O meu plano é diferente.",
@@ -1737,6 +1781,11 @@
     "text": "Eu sou de Xangai.",
     "zh": "我是上海人。"
   },
+  "existir": {
+    "text": "Esse problema já não existe.",
+    "zh": "那个问题已经不存在了。",
+    "form": "existe"
+  },
   "experimentar": {
     "text": "Posso experimentar este casaco?",
     "zh": "我可以试试这件外套吗？"
@@ -1943,6 +1992,11 @@
     "text": "Quem lava os pratos?",
     "zh": "谁洗盘子？",
     "form": "lava"
+  },
+  "lembrar": {
+    "text": "Podes lembrar-me amanhã?",
+    "zh": "你明天能提醒我吗？",
+    "form": "lembrar-me"
   },
   "lembrar-se": {
     "text": "Não me lembro do nome dele.",
@@ -2152,6 +2206,10 @@
   "novembro": {
     "text": "Em novembro comemos castanhas.",
     "zh": "十一月我们吃栗子。"
+  },
+  "noventa": {
+    "text": "Faltam noventa quilómetros.",
+    "zh": "还有九十公里。"
   },
   "novo": {
     "text": "Tens um telemóvel novo?",
@@ -2823,6 +2881,10 @@
     "text": "Ponho mel no chá.",
     "zh": "我在茶里放蜂蜜。"
   },
+  "o menino": {
+    "text": "O menino está a brincar no jardim.",
+    "zh": "小男孩在花园里玩。"
+  },
   "o mercado": {
     "text": "O mercado só abre de manhã.",
     "zh": "市场只在上午开。"
@@ -3080,7 +3142,7 @@
     "zh": "这是您的收据。"
   },
   "o relógio": {
-    "text": "O relógio está adiantado cinco minutos.",
+    "text": "O relógio está cinco minutos adiantado.",
     "zh": "钟快了五分钟。"
   },
   "o restaurante": {
@@ -3119,6 +3181,10 @@
     "text": "Ele não esconde os sentimentos.",
     "zh": "他不掩饰自己的感情。",
     "form": "sentimentos"
+  },
+  "o sistema": {
+    "text": "O sistema está em baixo.",
+    "zh": "系统出故障了。"
   },
   "o site": {
     "text": "O site está em três línguas.",
@@ -3212,6 +3278,10 @@
     "text": "Procuro um trabalho novo.",
     "zh": "我在找新工作。"
   },
+  "o transporte": {
+    "text": "O transporte está incluído no preço.",
+    "zh": "价格包含交通费。"
+  },
   "o turista": {
     "text": "O turista pede informações.",
     "zh": "那位游客在问路。"
@@ -3273,6 +3343,10 @@
     "text": "Oferecemos-lhe um livro.",
     "zh": "我们送他一本书。",
     "form": "oferecemos-lhe"
+  },
+  "oitenta": {
+    "text": "O avô fez oitenta anos.",
+    "zh": "爷爷满八十岁了。"
   },
   "oito": {
     "text": "A loja abre às oito.",
@@ -3520,6 +3594,10 @@
     "zh": "你在找什么？",
     "form": "procuras"
   },
+  "profissional": {
+    "text": "Ela é fotógrafa profissional.",
+    "zh": "她是专业摄影师。"
+  },
   "prometer": {
     "text": "Prometo que volto.",
     "zh": "我答应你我会回来。",
@@ -3555,6 +3633,10 @@
     "text": "Quanto custa?",
     "zh": "多少钱？"
   },
+  "quarenta": {
+    "text": "O meu tio tem quarenta anos.",
+    "zh": "我叔叔四十岁。"
+  },
   "quase": {
     "text": "São quase oito horas.",
     "zh": "快八点了。"
@@ -3584,6 +3666,10 @@
     "text": "Queres um café?",
     "zh": "你想喝咖啡吗？",
     "form": "queres"
+  },
+  "quinze": {
+    "text": "Volto daqui a quinze minutos.",
+    "zh": "我十五分钟后回来。"
   },
   "receber": {
     "text": "Recebi a tua encomenda.",
@@ -3702,6 +3788,10 @@
     "zh": "我们是学生。",
     "form": "somos"
   },
+  "sessenta": {
+    "text": "Uma hora tem sessenta minutos.",
+    "zh": "一小时有六十分钟。"
+  },
   "sete": {
     "text": "Uma semana tem sete dias.",
     "zh": "一周有七天。"
@@ -3709,6 +3799,10 @@
   "setembro": {
     "text": "A escola começa em setembro.",
     "zh": "学校九月开学。"
+  },
+  "setenta": {
+    "text": "Peso setenta quilos.",
+    "zh": "我体重七十公斤。"
   },
   "seu": {
     "text": "O senhor esqueceu-se do seu chapéu.",
@@ -3852,8 +3946,12 @@
     "zh": "带件外套来，天冷。",
     "form": "traz"
   },
+  "treze": {
+    "text": "A minha filha tem treze anos.",
+    "zh": "我女儿十三岁。"
+  },
   "trinta": {
-    "text": "Espero há trinta minutos.",
+    "text": "Estou à espera há trinta minutos.",
     "zh": "我等了三十分钟了。"
   },
   "triste": {

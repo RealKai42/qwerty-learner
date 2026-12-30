@@ -256,7 +256,7 @@ for (const language of ['zh', 'en'])
       .getByRole('radiogroup', { name: language === 'zh' ? '语言' : 'Language' })
       .locator('[role=radio], [aria-expanded]')
       .locator('span:last-child')
-    await expect(names).toHaveCount(9)
+    await expect(names).toHaveCount(11)
     await page.getByRole('button', { name: language === 'zh' ? '更多' : 'More', exact: true }).tap()
     const boxes = await names.evaluateAll((spans) =>
       spans.map((span) => {

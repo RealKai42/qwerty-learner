@@ -105,6 +105,10 @@
     "zh": "我走路去学校。",
     "form": "vado"
   },
+  "andata e ritorno": {
+    "text": "Un biglietto di andata e ritorno.",
+    "zh": "一张往返票。"
+  },
   "antipatico": {
     "text": "Il nuovo capo è antipatico.",
     "zh": "新上司很讨厌。"
@@ -329,6 +333,10 @@
     "text": "Il tè cinese mi piace molto.",
     "zh": "我很喜欢中国茶。"
   },
+  "cinquanta": {
+    "text": "Costa cinquanta euro.",
+    "zh": "这个五十欧元。"
+  },
   "cinque": {
     "text": "Sono le cinque.",
     "zh": "现在五点。"
@@ -456,6 +464,18 @@
   "dicembre": {
     "text": "Natale è a dicembre.",
     "zh": "圣诞节在十二月。"
+  },
+  "diciannove": {
+    "text": "Il negozio chiude alle diciannove.",
+    "zh": "商店晚上七点关门。"
+  },
+  "diciassette": {
+    "text": "Il volo parte alle diciassette.",
+    "zh": "飞机下午五点起飞。"
+  },
+  "diciotto": {
+    "text": "A diciotto anni si può votare.",
+    "zh": "十八岁就可以投票。"
   },
   "dieci": {
     "text": "Costa dieci euro.",
@@ -1750,10 +1770,6 @@
   "l'amore": {
     "text": "È una storia d'amore.",
     "zh": "这是一个爱情故事。"
-  },
-  "l'andata e ritorno": {
-    "text": "Un biglietto di andata e ritorno.",
-    "zh": "一张往返票。"
   },
   "l'angolo": {
     "text": "Il bar è all'angolo.",
@@ -3083,6 +3099,10 @@
     "text": "Il nostro treno parte alle nove.",
     "zh": "我们的火车九点出发。"
   },
+  "novanta": {
+    "text": "Mancano novanta chilometri.",
+    "zh": "还有九十公里。"
+  },
   "nove": {
     "text": "La lezione inizia alle nove.",
     "zh": "课九点开始。"
@@ -3148,6 +3168,10 @@
   "ormai": {
     "text": "Ormai è troppo tardi.",
     "zh": "现在已经太晚了。"
+  },
+  "ottanta": {
+    "text": "Ho già letto ottanta pagine.",
+    "zh": "我已经读了八十页。"
   },
   "otto": {
     "text": "Il negozio apre alle otto.",
@@ -3401,9 +3425,17 @@
     "text": "Quanto costa?",
     "zh": "多少钱？"
   },
+  "quaranta": {
+    "text": "In classe siamo quaranta.",
+    "zh": "我们班有四十个人。"
+  },
   "quasi": {
     "text": "Sono quasi le otto.",
     "zh": "快八点了。"
+  },
+  "quattordici": {
+    "text": "Il viaggio dura quattordici ore.",
+    "zh": "路上要十四个小时。"
   },
   "quattro": {
     "text": "La casa ha quattro stanze.",
@@ -3424,6 +3456,10 @@
   "quindi": {
     "text": "Sono malato, quindi resto a letto.",
     "zh": "我病了，所以躺在床上。"
+  },
+  "quindici": {
+    "text": "Torno tra quindici minuti.",
+    "zh": "我十五分钟后回来。"
   },
   "raccontare": {
     "text": "La nonna racconta una favola.",
@@ -3582,6 +3618,10 @@
     "zh": "我们可以坐这里吗？",
     "form": "sederci"
   },
+  "sedici": {
+    "text": "Il mio posto è il numero sedici.",
+    "zh": "我的座位是十六号。"
+  },
   "seguire": {
     "text": "Segua quella macchina!",
     "zh": "跟上那辆车！",
@@ -3622,6 +3662,14 @@
     "text": "Ti serve una penna?",
     "zh": "你需要笔吗？",
     "form": "serve"
+  },
+  "sessanta": {
+    "text": "Un'ora ha sessanta minuti.",
+    "zh": "一小时有六十分钟。"
+  },
+  "settanta": {
+    "text": "Peso settanta chili.",
+    "zh": "我体重七十公斤。"
   },
   "sette": {
     "text": "Una settimana ha sette giorni.",
@@ -3837,6 +3885,10 @@
   "tre": {
     "text": "Restiamo tre giorni.",
     "zh": "我们待三天。"
+  },
+  "tredici": {
+    "text": "Mia figlia ha tredici anni.",
+    "zh": "我女儿十三岁。"
   },
   "trenta": {
     "text": "Aspetto da trenta minuti.",
