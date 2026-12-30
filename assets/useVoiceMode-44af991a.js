@@ -1,0 +1,1 @@
+import{f as t,g as c}from"./sentenceVoice-cb39e438.js";import{r as a}from"./index-dd50c3ff.js";globalThis.jotaiAtomCache=globalThis.jotaiAtomCache||{cache:new Map,get(e,o){return this.cache.has(e)?this.cache.get(e):(this.cache.set(e,o),o)}};const i=()=>a.useSyncExternalStore(t,c);export{i as u};
