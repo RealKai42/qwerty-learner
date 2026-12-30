@@ -540,6 +540,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'cet4-sub',
           'cet6-sub',
           'cet-phrases',
+          'cet-translation-china',
         ],
       },
       {

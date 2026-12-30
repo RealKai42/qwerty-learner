@@ -1,0 +1,4036 @@
+[
+  {
+    "name": "Spring Festival",
+    "trans": [
+      "春节"
+    ],
+    "usphone": "ˌsprɪŋ ˈfestɪvl",
+    "ukphone": "ˌsprɪŋ ˈfestɪvl"
+  },
+  {
+    "name": "lunar calendar",
+    "trans": [
+      "农历"
+    ],
+    "usphone": "ˌluːnər ˈkælɪndər",
+    "ukphone": "ˌluːnə(r) ˈkælɪndə(r)"
+  },
+  {
+    "name": "the lunar New Year",
+    "trans": [
+      "农历新年"
+    ],
+    "usphone": "ðə ˌluːnər nuː ˈjɪr",
+    "ukphone": "ðə ˌluːnə(r) njuː ˈjɪə(r)"
+  },
+  {
+    "name": "New Year's Eve",
+    "trans": [
+      "除夕（春节前一天）；元旦前夜"
+    ],
+    "usphone": "ˌnuː jɪrz ˈiːv",
+    "ukphone": "ˌnjuː jɪəz ˈiːv"
+  },
+  {
+    "name": "family reunion",
+    "trans": [
+      "家庭团聚"
+    ],
+    "usphone": "ˌfæməli ˌriːˈjuːniən",
+    "ukphone": "ˌfæməli ˌriːˈjuːniən"
+  },
+  {
+    "name": "reunion dinner",
+    "trans": [
+      "团圆饭；年夜饭"
+    ],
+    "usphone": "riːˌjuːniən ˈdɪnər",
+    "ukphone": "riːˌjuːniən ˈdɪnə(r)"
+  },
+  {
+    "name": "red envelope",
+    "trans": [
+      "红包"
+    ],
+    "usphone": "ˌred ˈenvəloʊp",
+    "ukphone": "ˌred ˈenvələʊp"
+  },
+  {
+    "name": "lucky money",
+    "trans": [
+      "压岁钱"
+    ],
+    "usphone": "ˌlʌki ˈmʌni",
+    "ukphone": "ˌlʌki ˈmʌni"
+  },
+  {
+    "name": "Spring Festival couplets",
+    "trans": [
+      "春联"
+    ],
+    "usphone": "ˌsprɪŋ festɪvl ˈkʌpləts",
+    "ukphone": "ˌsprɪŋ festɪvl ˈkʌpləts"
+  },
+  {
+    "name": "New Year pictures",
+    "trans": [
+      "年画"
+    ],
+    "usphone": "ˌnuː jɪr ˈpɪktʃərz",
+    "ukphone": "ˌnjuː jɪə(r) ˈpɪktʃəz"
+  },
+  {
+    "name": "Spring Festival Gala",
+    "trans": [
+      "（电视台的）春节联欢晚会"
+    ],
+    "usphone": "ˌsprɪŋ festɪvl ˈɡeɪlə",
+    "ukphone": "ˌsprɪŋ festɪvl ˈɡɑːlə"
+  },
+  {
+    "name": "Spring Festival travel rush",
+    "trans": [
+      "春运"
+    ],
+    "usphone": "ˌsprɪŋ festɪvl trævl ˈrʌʃ",
+    "ukphone": "ˌsprɪŋ festɪvl trævl ˈrʌʃ"
+  },
+  {
+    "name": "paste",
+    "trans": [
+      "v. 粘贴",
+      "n. 糊状物；糨糊"
+    ],
+    "usphone": "peɪst",
+    "ukphone": "peɪst"
+  },
+  {
+    "name": "firecracker",
+    "trans": [
+      "n. 鞭炮；爆竹"
+    ],
+    "usphone": "ˈfaɪərkrækər",
+    "ukphone": "ˈfaɪəkrækə(r)"
+  },
+  {
+    "name": "fireworks",
+    "trans": [
+      "n. 烟花；烟火"
+    ],
+    "usphone": "ˈfaɪərwɜːrks",
+    "ukphone": "ˈfaɪəwɜːks"
+  },
+  {
+    "name": "set off firecrackers",
+    "trans": [
+      "放鞭炮"
+    ],
+    "usphone": "ˌset ɔːf ˈfaɪərkrækərz",
+    "ukphone": "ˌset ɒf ˈfaɪəkrækəz"
+  },
+  {
+    "name": "temple fair",
+    "trans": [
+      "庙会"
+    ],
+    "usphone": "ˌtempl ˈfer",
+    "ukphone": "ˌtempl ˈfeə(r)"
+  },
+  {
+    "name": "lion dance",
+    "trans": [
+      "舞狮"
+    ],
+    "usphone": "ˌlaɪən ˈdæns",
+    "ukphone": "ˌlaɪən ˈdɑːns"
+  },
+  {
+    "name": "dragon dance",
+    "trans": [
+      "舞龙"
+    ],
+    "usphone": "ˌdræɡən ˈdæns",
+    "ukphone": "ˌdræɡən ˈdɑːns"
+  },
+  {
+    "name": "Lantern Festival",
+    "trans": [
+      "元宵节"
+    ],
+    "usphone": "ˌlæntərn ˈfestɪvl",
+    "ukphone": "ˌlæntn ˈfestɪvl"
+  },
+  {
+    "name": "lantern",
+    "trans": [
+      "n. 灯笼"
+    ],
+    "usphone": "ˈlæntərn",
+    "ukphone": "ˈlæntn"
+  },
+  {
+    "name": "lantern riddle",
+    "trans": [
+      "灯谜"
+    ],
+    "usphone": "ˌlæntərn ˈrɪdl",
+    "ukphone": "ˌlæntn ˈrɪdl"
+  },
+  {
+    "name": "Qingming Festival",
+    "trans": [
+      "清明节"
+    ],
+    "usphone": "tʃɪŋˌmɪŋ ˈfestɪvl",
+    "ukphone": "tʃɪŋˌmɪŋ ˈfestɪvl"
+  },
+  {
+    "name": "sweep the tomb",
+    "trans": [
+      "扫墓"
+    ],
+    "usphone": "ˌswiːp ðə ˈtuːm",
+    "ukphone": "ˌswiːp ðə ˈtuːm"
+  },
+  {
+    "name": "ancestor",
+    "trans": [
+      "n. 祖先；祖宗"
+    ],
+    "usphone": "ˈænsestər",
+    "ukphone": "ˈænsestə(r)"
+  },
+  {
+    "name": "Dragon Boat Festival",
+    "trans": [
+      "端午节"
+    ],
+    "usphone": "ˌdræɡən boʊt ˈfestɪvl",
+    "ukphone": "ˌdræɡən bəʊt ˈfestɪvl"
+  },
+  {
+    "name": "dragon boat race",
+    "trans": [
+      "赛龙舟；龙舟赛"
+    ],
+    "usphone": "ˌdræɡən boʊt ˈreɪs",
+    "ukphone": "ˌdræɡən bəʊt ˈreɪs"
+  },
+  {
+    "name": "Double Seventh Festival",
+    "trans": [
+      "七夕节"
+    ],
+    "usphone": "ˌdʌbl sevnθ ˈfestɪvl",
+    "ukphone": "ˌdʌbl sevnθ ˈfestɪvl"
+  },
+  {
+    "name": "Mid-Autumn Festival",
+    "trans": [
+      "中秋节"
+    ],
+    "usphone": "mɪd ˌɔːtəm ˈfestɪvl",
+    "ukphone": "mɪdˌɔːtəm ˈfestɪvl"
+  },
+  {
+    "name": "full moon",
+    "trans": [
+      "满月；圆月"
+    ],
+    "usphone": "ˌfʊl ˈmuːn",
+    "ukphone": "ˌfʊl ˈmuːn"
+  },
+  {
+    "name": "admire the moon",
+    "trans": [
+      "赏月"
+    ],
+    "usphone": "ədˌmaɪər ðə ˈmuːn",
+    "ukphone": "ədˌmaɪə(r) ðə ˈmuːn"
+  },
+  {
+    "name": "Double Ninth Festival",
+    "trans": [
+      "重阳节"
+    ],
+    "usphone": "ˌdʌbl naɪnθ ˈfestɪvl",
+    "ukphone": "ˌdʌbl naɪnθ ˈfestɪvl"
+  },
+  {
+    "name": "climb a mountain",
+    "trans": [
+      "登山；爬山"
+    ],
+    "usphone": "ˌklaɪm ə ˈmaʊntn",
+    "ukphone": "ˌklaɪm ə ˈmaʊntn"
+  },
+  {
+    "name": "Laba Festival",
+    "trans": [
+      "腊八节"
+    ],
+    "usphone": "lɑːˌbɑː ˈfestɪvl",
+    "ukphone": "lɑːˌbɑː ˈfestɪvl"
+  },
+  {
+    "name": "National Day",
+    "trans": [
+      "国庆节"
+    ],
+    "usphone": "ˌnæʃnəl ˈdeɪ",
+    "ukphone": "ˌnæʃnəl ˈdeɪ"
+  },
+  {
+    "name": "public holiday",
+    "trans": [
+      "公共假日；法定假日"
+    ],
+    "usphone": "ˌpʌblɪk ˈhɑːlədeɪ",
+    "ukphone": "ˌpʌblɪk ˈhɒlədeɪ"
+  },
+  {
+    "name": "Chinese zodiac",
+    "trans": [
+      "生肖；十二生肖"
+    ],
+    "usphone": "tʃaɪˌniːz ˈzoʊdiæk",
+    "ukphone": "tʃaɪˌniːz ˈzəʊdiæk"
+  },
+  {
+    "name": "zodiac sign",
+    "trans": [
+      "生肖；星座"
+    ],
+    "usphone": "ˌzoʊdiæk ˈsaɪn",
+    "ukphone": "ˌzəʊdiæk ˈsaɪn"
+  },
+  {
+    "name": "customs and traditions",
+    "trans": [
+      "风俗习惯"
+    ],
+    "usphone": "ˌkʌstəmz ən trəˈdɪʃnz",
+    "ukphone": "ˌkʌstəmz ən trəˈdɪʃnz"
+  },
+  {
+    "name": "auspicious",
+    "trans": [
+      "adj. 吉利的；吉祥的"
+    ],
+    "usphone": "ɔːˈspɪʃəs",
+    "ukphone": "ɔːˈspɪʃəs"
+  },
+  {
+    "name": "good fortune",
+    "trans": [
+      "好运；福气"
+    ],
+    "usphone": "ˌɡʊd ˈfɔːrtʃn",
+    "ukphone": "ˌɡʊd ˈfɔːtʃuːn"
+  },
+  {
+    "name": "longevity",
+    "trans": [
+      "n. 长寿"
+    ],
+    "usphone": "lɔːnˈdʒevəti",
+    "ukphone": "lɒnˈdʒevəti"
+  },
+  {
+    "name": "prosperity",
+    "trans": [
+      "n. 繁荣；兴旺"
+    ],
+    "usphone": "prɑːˈsperəti",
+    "ukphone": "prɒˈsperəti"
+  },
+  {
+    "name": "harvest",
+    "trans": [
+      "n. 收成；丰收",
+      "v. 收割"
+    ],
+    "usphone": "ˈhɑːrvɪst",
+    "ukphone": "ˈhɑːvɪst"
+  },
+  {
+    "name": "worship",
+    "trans": [
+      "v. 祭拜；崇拜",
+      "n. 崇拜"
+    ],
+    "usphone": "ˈwɜːrʃɪp",
+    "ukphone": "ˈwɜːʃɪp"
+  },
+  {
+    "name": "pray for a good harvest",
+    "trans": [
+      "祈求丰收"
+    ],
+    "usphone": "ˌpreɪ fər ə ɡʊd ˈhɑːrvɪst",
+    "ukphone": "ˌpreɪ fə(r) ə ɡʊd ˈhɑːvɪst"
+  },
+  {
+    "name": "ward off evil",
+    "trans": [
+      "辟邪；驱邪"
+    ],
+    "usphone": "ˌwɔːrd ɔːf ˈiːvl",
+    "ukphone": "ˌwɔːd ɒf ˈiːvl"
+  },
+  {
+    "name": "wedding ceremony",
+    "trans": [
+      "婚礼"
+    ],
+    "usphone": "ˌwedɪŋ ˈserəmoʊni",
+    "ukphone": "ˌwedɪŋ ˈserəməni"
+  },
+  {
+    "name": "pay a New Year call",
+    "trans": [
+      "拜年"
+    ],
+    "usphone": "ˌpeɪ ə nuː jɪr ˈkɔːl",
+    "ukphone": "ˌpeɪ ə njuː jɪə(r) ˈkɔːl"
+  },
+  {
+    "name": "solar term",
+    "trans": [
+      "节气"
+    ],
+    "usphone": "ˌsoʊlər ˈtɜːrm",
+    "ukphone": "ˌsəʊlə(r) ˈtɜːm"
+  },
+  {
+    "name": "the Twenty-Four Solar Terms",
+    "trans": [
+      "二十四节气"
+    ],
+    "usphone": "ðə twenti ˌfɔːr soʊlər ˈtɜːrmz",
+    "ukphone": "ðə twenti ˌfɔː(r) səʊlə(r) ˈtɜːmz"
+  },
+  {
+    "name": "Start of Spring",
+    "trans": [
+      "立春"
+    ],
+    "usphone": "ˌstɑːrt əv ˈsprɪŋ",
+    "ukphone": "ˌstɑːt əv ˈsprɪŋ"
+  },
+  {
+    "name": "Rain Water",
+    "trans": [
+      "雨水（节气）"
+    ],
+    "usphone": "ˌreɪn ˈwɔːtər",
+    "ukphone": "ˌreɪn ˈwɔːtə(r)"
+  },
+  {
+    "name": "Awakening of Insects",
+    "trans": [
+      "惊蛰"
+    ],
+    "usphone": "əˌweɪkənɪŋ əv ˈɪnsekts",
+    "ukphone": "əˌweɪkənɪŋ əv ˈɪnsekts"
+  },
+  {
+    "name": "Spring Equinox",
+    "trans": [
+      "春分"
+    ],
+    "usphone": "ˌsprɪŋ ˈekwɪnɑːks",
+    "ukphone": "ˌsprɪŋ ˈekwɪnɒks"
+  },
+  {
+    "name": "Grain Rain",
+    "trans": [
+      "谷雨"
+    ],
+    "usphone": "ˌɡreɪn ˈreɪn",
+    "ukphone": "ˌɡreɪn ˈreɪn"
+  },
+  {
+    "name": "Start of Summer",
+    "trans": [
+      "立夏"
+    ],
+    "usphone": "ˌstɑːrt əv ˈsʌmər",
+    "ukphone": "ˌstɑːt əv ˈsʌmə(r)"
+  },
+  {
+    "name": "Grain Buds",
+    "trans": [
+      "小满"
+    ],
+    "usphone": "ˌɡreɪn ˈbʌdz",
+    "ukphone": "ˌɡreɪn ˈbʌdz"
+  },
+  {
+    "name": "Grain in Ear",
+    "trans": [
+      "芒种"
+    ],
+    "usphone": "ˌɡreɪn ɪn ˈɪr",
+    "ukphone": "ˌɡreɪn ɪn ˈɪə(r)"
+  },
+  {
+    "name": "Summer Solstice",
+    "trans": [
+      "夏至"
+    ],
+    "usphone": "ˌsʌmər ˈsɑːlstɪs",
+    "ukphone": "ˌsʌmə(r) ˈsɒlstɪs"
+  },
+  {
+    "name": "Minor Heat",
+    "trans": [
+      "小暑"
+    ],
+    "usphone": "ˌmaɪnər ˈhiːt",
+    "ukphone": "ˌmaɪnə(r) ˈhiːt"
+  },
+  {
+    "name": "Major Heat",
+    "trans": [
+      "大暑"
+    ],
+    "usphone": "ˌmeɪdʒər ˈhiːt",
+    "ukphone": "ˌmeɪdʒə(r) ˈhiːt"
+  },
+  {
+    "name": "Start of Autumn",
+    "trans": [
+      "立秋"
+    ],
+    "usphone": "ˌstɑːrt əv ˈɔːtəm",
+    "ukphone": "ˌstɑːt əv ˈɔːtəm"
+  },
+  {
+    "name": "End of Heat",
+    "trans": [
+      "处暑"
+    ],
+    "usphone": "ˌend əv ˈhiːt",
+    "ukphone": "ˌend əv ˈhiːt"
+  },
+  {
+    "name": "White Dew",
+    "trans": [
+      "白露"
+    ],
+    "usphone": "ˌwaɪt ˈduː",
+    "ukphone": "ˌwaɪt ˈdjuː"
+  },
+  {
+    "name": "Autumn Equinox",
+    "trans": [
+      "秋分"
+    ],
+    "usphone": "ˌɔːtəm ˈekwɪnɑːks",
+    "ukphone": "ˌɔːtəm ˈekwɪnɒks"
+  },
+  {
+    "name": "Cold Dew",
+    "trans": [
+      "寒露"
+    ],
+    "usphone": "ˌkoʊld ˈduː",
+    "ukphone": "ˌkəʊld ˈdjuː"
+  },
+  {
+    "name": "Frost's Descent",
+    "trans": [
+      "霜降"
+    ],
+    "usphone": "ˌfrɔːsts dɪˈsent",
+    "ukphone": "ˌfrɒsts dɪˈsent"
+  },
+  {
+    "name": "Start of Winter",
+    "trans": [
+      "立冬"
+    ],
+    "usphone": "ˌstɑːrt əv ˈwɪntər",
+    "ukphone": "ˌstɑːt əv ˈwɪntə(r)"
+  },
+  {
+    "name": "Minor Snow",
+    "trans": [
+      "小雪（节气）"
+    ],
+    "usphone": "ˌmaɪnər ˈsnoʊ",
+    "ukphone": "ˌmaɪnə(r) ˈsnəʊ"
+  },
+  {
+    "name": "Major Snow",
+    "trans": [
+      "大雪（节气）"
+    ],
+    "usphone": "ˌmeɪdʒər ˈsnoʊ",
+    "ukphone": "ˌmeɪdʒə(r) ˈsnəʊ"
+  },
+  {
+    "name": "Winter Solstice",
+    "trans": [
+      "冬至"
+    ],
+    "usphone": "ˌwɪntər ˈsɑːlstɪs",
+    "ukphone": "ˌwɪntə(r) ˈsɒlstɪs"
+  },
+  {
+    "name": "Minor Cold",
+    "trans": [
+      "小寒"
+    ],
+    "usphone": "ˌmaɪnər ˈkoʊld",
+    "ukphone": "ˌmaɪnə(r) ˈkəʊld"
+  },
+  {
+    "name": "Major Cold",
+    "trans": [
+      "大寒"
+    ],
+    "usphone": "ˌmeɪdʒər ˈkoʊld",
+    "ukphone": "ˌmeɪdʒə(r) ˈkəʊld"
+  },
+  {
+    "name": "Chinese cuisine",
+    "trans": [
+      "中国菜；中餐"
+    ],
+    "usphone": "tʃaɪˌniːz kwɪˈziːn",
+    "ukphone": "tʃaɪˌniːz kwɪˈziːn"
+  },
+  {
+    "name": "Sichuan cuisine",
+    "trans": [
+      "川菜"
+    ],
+    "usphone": "sɪˌtʃwɑːn kwɪˈziːn",
+    "ukphone": "sɪˌtʃwɑːn kwɪˈziːn"
+  },
+  {
+    "name": "Cantonese cuisine",
+    "trans": [
+      "粤菜"
+    ],
+    "usphone": "kæntəˌniːz kwɪˈziːn",
+    "ukphone": "kæntəˌniːz kwɪˈziːn"
+  },
+  {
+    "name": "Shandong cuisine",
+    "trans": [
+      "鲁菜；山东菜"
+    ],
+    "usphone": "ʃænˌdɑːŋ kwɪˈziːn",
+    "ukphone": "ʃænˌdɒŋ kwɪˈziːn"
+  },
+  {
+    "name": "regional cuisine",
+    "trans": [
+      "地方菜"
+    ],
+    "usphone": "ˌriːdʒənl kwɪˈziːn",
+    "ukphone": "ˌriːdʒənl kwɪˈziːn"
+  },
+  {
+    "name": "local specialty",
+    "trans": [
+      "地方特产；当地特色菜"
+    ],
+    "usphone": "ˌloʊkl ˈspeʃəlti",
+    "ukphone": "ˌləʊkl ˈspeʃəlti"
+  },
+  {
+    "name": "staple food",
+    "trans": [
+      "主食"
+    ],
+    "usphone": "ˌsteɪpl ˈfuːd",
+    "ukphone": "ˌsteɪpl ˈfuːd"
+  },
+  {
+    "name": "chopsticks",
+    "trans": [
+      "n. 筷子"
+    ],
+    "usphone": "ˈtʃɑːpstɪks",
+    "ukphone": "ˈtʃɒpstɪks"
+  },
+  {
+    "name": "dumpling",
+    "trans": [
+      "n. 饺子（也写 jiaozi）；汤团"
+    ],
+    "usphone": "ˈdʌmplɪŋ",
+    "ukphone": "ˈdʌmplɪŋ"
+  },
+  {
+    "name": "make dumplings",
+    "trans": [
+      "包饺子"
+    ],
+    "usphone": "ˌmeɪk ˈdʌmplɪŋz",
+    "ukphone": "ˌmeɪk ˈdʌmplɪŋz"
+  },
+  {
+    "name": "steamed bun",
+    "trans": [
+      "馒头"
+    ],
+    "usphone": "ˌstiːmd ˈbʌn",
+    "ukphone": "ˌstiːmd ˈbʌn"
+  },
+  {
+    "name": "stuffed bun",
+    "trans": [
+      "包子"
+    ],
+    "usphone": "ˌstʌft ˈbʌn",
+    "ukphone": "ˌstʌft ˈbʌn"
+  },
+  {
+    "name": "glutinous rice",
+    "trans": [
+      "糯米"
+    ],
+    "usphone": "ˌɡluːtənəs ˈraɪs",
+    "ukphone": "ˌɡluːtənəs ˈraɪs"
+  },
+  {
+    "name": "sticky rice",
+    "trans": [
+      "糯米；糯米饭"
+    ],
+    "usphone": "ˌstɪki ˈraɪs",
+    "ukphone": "ˌstɪki ˈraɪs"
+  },
+  {
+    "name": "sticky rice dumpling",
+    "trans": [
+      "粽子（也写 zongzi）；糯米团子"
+    ],
+    "usphone": "ˌstɪki raɪs ˈdʌmplɪŋ",
+    "ukphone": "ˌstɪki raɪs ˈdʌmplɪŋ"
+  },
+  {
+    "name": "rice cake",
+    "trans": [
+      "年糕；米糕"
+    ],
+    "usphone": "ˌraɪs ˈkeɪk",
+    "ukphone": "ˌraɪs ˈkeɪk"
+  },
+  {
+    "name": "mooncake",
+    "trans": [
+      "n. 月饼"
+    ],
+    "usphone": "ˈmuːnkeɪk",
+    "ukphone": "ˈmuːnkeɪk"
+  },
+  {
+    "name": "tofu",
+    "trans": [
+      "n. 豆腐"
+    ],
+    "usphone": "ˈtoʊfuː",
+    "ukphone": "ˈtəʊfuː"
+  },
+  {
+    "name": "soybean milk",
+    "trans": [
+      "豆浆"
+    ],
+    "usphone": "ˌsɔɪbiːn ˈmɪlk",
+    "ukphone": "ˌsɔɪbiːn ˈmɪlk"
+  },
+  {
+    "name": "fried dough stick",
+    "trans": [
+      "油条"
+    ],
+    "usphone": "ˌfraɪd doʊ ˈstɪk",
+    "ukphone": "ˌfraɪd dəʊ ˈstɪk"
+  },
+  {
+    "name": "wonton",
+    "trans": [
+      "n. 馄饨"
+    ],
+    "usphone": "ˌwɑːnˈtɑːn",
+    "ukphone": "ˌwɒnˈtɒn"
+  },
+  {
+    "name": "spring roll",
+    "trans": [
+      "春卷"
+    ],
+    "usphone": "ˌsprɪŋ ˈroʊl",
+    "ukphone": "ˌsprɪŋ ˈrəʊl"
+  },
+  {
+    "name": "hand-pulled noodles",
+    "trans": [
+      "拉面"
+    ],
+    "usphone": "hænd ˌpʊld ˈnuːdlz",
+    "ukphone": "hænd ˌpʊld ˈnuːdlz"
+  },
+  {
+    "name": "rice noodles",
+    "trans": [
+      "米粉；米线"
+    ],
+    "usphone": "ˌraɪs ˈnuːdlz",
+    "ukphone": "ˌraɪs ˈnuːdlz"
+  },
+  {
+    "name": "fried rice",
+    "trans": [
+      "炒饭"
+    ],
+    "usphone": "ˌfraɪd ˈraɪs",
+    "ukphone": "ˌfraɪd ˈraɪs"
+  },
+  {
+    "name": "hotpot",
+    "trans": [
+      "n. 火锅"
+    ],
+    "usphone": "ˈhɑːtpɑːt",
+    "ukphone": "ˈhɒtpɒt"
+  },
+  {
+    "name": "Beijing roast duck",
+    "trans": [
+      "北京烤鸭"
+    ],
+    "usphone": "beɪˌdʒɪŋ roʊst ˈdʌk",
+    "ukphone": "beɪˌdʒɪŋ rəʊst ˈdʌk"
+  },
+  {
+    "name": "Mapo tofu",
+    "trans": [
+      "麻婆豆腐"
+    ],
+    "usphone": "ˌmɑːpoʊ ˈtoʊfuː",
+    "ukphone": "ˌmɑːpəʊ ˈtəʊfuː"
+  },
+  {
+    "name": "Kung Pao chicken",
+    "trans": [
+      "宫保鸡丁"
+    ],
+    "usphone": "ˌkʌŋ paʊ ˈtʃɪkɪn",
+    "ukphone": "ˌkʌŋ paʊ ˈtʃɪkɪn"
+  },
+  {
+    "name": "sweet and sour pork",
+    "trans": [
+      "咕噜肉；糖醋肉"
+    ],
+    "usphone": "ˌswiːt ən saʊər ˈpɔːrk",
+    "ukphone": "ˌswiːt ən saʊə(r) ˈpɔːk"
+  },
+  {
+    "name": "soy sauce",
+    "trans": [
+      "酱油"
+    ],
+    "usphone": "ˌsɔɪ ˈsɔːs",
+    "ukphone": "ˌsɔɪ ˈsɔːs"
+  },
+  {
+    "name": "vinegar",
+    "trans": [
+      "n. 醋"
+    ],
+    "usphone": "ˈvɪnɪɡər",
+    "ukphone": "ˈvɪnɪɡə(r)"
+  },
+  {
+    "name": "ginger",
+    "trans": [
+      "n. 姜"
+    ],
+    "usphone": "ˈdʒɪndʒər",
+    "ukphone": "ˈdʒɪndʒə(r)"
+  },
+  {
+    "name": "garlic",
+    "trans": [
+      "n. 蒜"
+    ],
+    "usphone": "ˈɡɑːrlɪk",
+    "ukphone": "ˈɡɑːlɪk"
+  },
+  {
+    "name": "seasoning",
+    "trans": [
+      "n. 调味料"
+    ],
+    "usphone": "ˈsiːzənɪŋ",
+    "ukphone": "ˈsiːzənɪŋ"
+  },
+  {
+    "name": "ingredient",
+    "trans": [
+      "n. 食材；原料；配料"
+    ],
+    "usphone": "ɪnˈɡriːdiənt",
+    "ukphone": "ɪnˈɡriːdiənt"
+  },
+  {
+    "name": "filling",
+    "trans": [
+      "n. 馅；馅料",
+      "adj. 能填饱肚子的"
+    ],
+    "usphone": "ˈfɪlɪŋ",
+    "ukphone": "ˈfɪlɪŋ"
+  },
+  {
+    "name": "flavor",
+    "trans": [
+      "n. 味道；风味（英式写 flavour）"
+    ],
+    "usphone": "ˈfleɪvər",
+    "ukphone": "ˈfleɪvə(r)"
+  },
+  {
+    "name": "spicy",
+    "trans": [
+      "adj. 辣的"
+    ],
+    "usphone": "ˈspaɪsi",
+    "ukphone": "ˈspaɪsi"
+  },
+  {
+    "name": "sour",
+    "trans": [
+      "adj. 酸的"
+    ],
+    "usphone": "ˈsaʊər",
+    "ukphone": "ˈsaʊə(r)"
+  },
+  {
+    "name": "stir-fry",
+    "trans": [
+      "v. 炒；快炒"
+    ],
+    "usphone": "ˈstɜːr fraɪ",
+    "ukphone": "ˈstɜː fraɪ"
+  },
+  {
+    "name": "steam",
+    "trans": [
+      "v. 蒸",
+      "n. 蒸汽"
+    ],
+    "usphone": "stiːm",
+    "ukphone": "stiːm"
+  },
+  {
+    "name": "stew",
+    "trans": [
+      "v. 炖；煨",
+      "n. 炖菜"
+    ],
+    "usphone": "stuː",
+    "ukphone": "stjuː"
+  },
+  {
+    "name": "boil",
+    "trans": [
+      "v. 煮；（使）沸腾"
+    ],
+    "usphone": "bɔɪl",
+    "ukphone": "bɔɪl"
+  },
+  {
+    "name": "roast",
+    "trans": [
+      "v. 烤；烘",
+      "adj. 烤的"
+    ],
+    "usphone": "roʊst",
+    "ukphone": "rəʊst"
+  },
+  {
+    "name": "cold dish",
+    "trans": [
+      "凉菜"
+    ],
+    "usphone": "ˌkoʊld ˈdɪʃ",
+    "ukphone": "ˌkəʊld ˈdɪʃ"
+  },
+  {
+    "name": "banquet",
+    "trans": [
+      "n. 宴席；宴会"
+    ],
+    "usphone": "ˈbæŋkwɪt",
+    "ukphone": "ˈbæŋkwɪt"
+  },
+  {
+    "name": "hospitality",
+    "trans": [
+      "n. 好客；热情款待"
+    ],
+    "usphone": "ˌhɑːspɪˈtæləti",
+    "ukphone": "ˌhɒspɪˈtæləti"
+  },
+  {
+    "name": "hospitable",
+    "trans": [
+      "adj. 好客的"
+    ],
+    "usphone": "hɑːˈspɪtəbl",
+    "ukphone": "hɒˈspɪtəbl"
+  },
+  {
+    "name": "propose a toast",
+    "trans": [
+      "提议干杯；敬酒"
+    ],
+    "usphone": "prəˌpoʊz ə ˈtoʊst",
+    "ukphone": "prəˌpəʊz ə ˈtəʊst"
+  },
+  {
+    "name": "tea culture",
+    "trans": [
+      "茶文化"
+    ],
+    "usphone": "ˌtiː ˈkʌltʃər",
+    "ukphone": "ˌtiː ˈkʌltʃə(r)"
+  },
+  {
+    "name": "tea ceremony",
+    "trans": [
+      "茶道；茶艺"
+    ],
+    "usphone": "ˌtiː ˈserəmoʊni",
+    "ukphone": "ˌtiː ˈserəməni"
+  },
+  {
+    "name": "tea house",
+    "trans": [
+      "茶馆"
+    ],
+    "usphone": "ˌtiː ˈhaʊs",
+    "ukphone": "ˌtiː ˈhaʊs"
+  },
+  {
+    "name": "green tea",
+    "trans": [
+      "绿茶"
+    ],
+    "usphone": "ˌɡriːn ˈtiː",
+    "ukphone": "ˌɡriːn ˈtiː"
+  },
+  {
+    "name": "black tea",
+    "trans": [
+      "红茶"
+    ],
+    "usphone": "ˌblæk ˈtiː",
+    "ukphone": "ˌblæk ˈtiː"
+  },
+  {
+    "name": "jasmine tea",
+    "trans": [
+      "茉莉花茶"
+    ],
+    "usphone": "ˌdʒæzmɪn ˈtiː",
+    "ukphone": "ˌdʒæzmɪn ˈtiː"
+  },
+  {
+    "name": "Longjing tea",
+    "trans": [
+      "龙井茶"
+    ],
+    "usphone": "lɔːŋˌdʒɪŋ ˈtiː",
+    "ukphone": "lɒŋˌdʒɪŋ ˈtiː"
+  },
+  {
+    "name": "tea plantation",
+    "trans": [
+      "茶园"
+    ],
+    "usphone": "ˌtiː plænˈteɪʃn",
+    "ukphone": "ˌtiː plɑːnˈteɪʃn"
+  },
+  {
+    "name": "teapot",
+    "trans": [
+      "n. 茶壶"
+    ],
+    "usphone": "ˈtiːpɑːt",
+    "ukphone": "ˈtiːpɒt"
+  },
+  {
+    "name": "liquor",
+    "trans": [
+      "n. 白酒；烈酒"
+    ],
+    "usphone": "ˈlɪkər",
+    "ukphone": "ˈlɪkə(r)"
+  },
+  {
+    "name": "brew",
+    "trans": [
+      "v. 泡（茶）；酿（酒）"
+    ],
+    "usphone": "bruː",
+    "ukphone": "bruː"
+  },
+  {
+    "name": "bubble tea",
+    "trans": [
+      "珍珠奶茶"
+    ],
+    "usphone": "ˌbʌbl ˈtiː",
+    "ukphone": "ˌbʌbl ˈtiː"
+  },
+  {
+    "name": "street food",
+    "trans": [
+      "街头小吃"
+    ],
+    "usphone": "ˌstriːt ˈfuːd",
+    "ukphone": "ˌstriːt ˈfuːd"
+  },
+  {
+    "name": "night market",
+    "trans": [
+      "夜市"
+    ],
+    "usphone": "ˌnaɪt ˈmɑːrkɪt",
+    "ukphone": "ˌnaɪt ˈmɑːkɪt"
+  },
+  {
+    "name": "calligraphy",
+    "trans": [
+      "n. 书法"
+    ],
+    "usphone": "kəˈlɪɡrəfi",
+    "ukphone": "kəˈlɪɡrəfi"
+  },
+  {
+    "name": "calligrapher",
+    "trans": [
+      "n. 书法家"
+    ],
+    "usphone": "kəˈlɪɡrəfər",
+    "ukphone": "kəˈlɪɡrəfə(r)"
+  },
+  {
+    "name": "writing brush",
+    "trans": [
+      "毛笔"
+    ],
+    "usphone": "ˌraɪtɪŋ ˈbrʌʃ",
+    "ukphone": "ˌraɪtɪŋ ˈbrʌʃ"
+  },
+  {
+    "name": "ink stick",
+    "trans": [
+      "墨；墨锭"
+    ],
+    "usphone": "ˌɪŋk ˈstɪk",
+    "ukphone": "ˌɪŋk ˈstɪk"
+  },
+  {
+    "name": "ink stone",
+    "trans": [
+      "砚台"
+    ],
+    "usphone": "ˌɪŋk ˈstoʊn",
+    "ukphone": "ˌɪŋk ˈstəʊn"
+  },
+  {
+    "name": "rice paper",
+    "trans": [
+      "宣纸"
+    ],
+    "usphone": "ˌraɪs ˈpeɪpər",
+    "ukphone": "ˌraɪs ˈpeɪpə(r)"
+  },
+  {
+    "name": "traditional Chinese painting",
+    "trans": [
+      "中国画；国画"
+    ],
+    "usphone": "trəˌdɪʃənl tʃaɪniːz ˈpeɪntɪŋ",
+    "ukphone": "trəˌdɪʃənl tʃaɪniːz ˈpeɪntɪŋ"
+  },
+  {
+    "name": "ink wash painting",
+    "trans": [
+      "水墨画"
+    ],
+    "usphone": "ˌɪŋk wɑːʃ ˈpeɪntɪŋ",
+    "ukphone": "ˌɪŋk wɒʃ ˈpeɪntɪŋ"
+  },
+  {
+    "name": "landscape painting",
+    "trans": [
+      "山水画；风景画"
+    ],
+    "usphone": "ˌlændskeɪp ˈpeɪntɪŋ",
+    "ukphone": "ˌlændskeɪp ˈpeɪntɪŋ"
+  },
+  {
+    "name": "seal engraving",
+    "trans": [
+      "篆刻"
+    ],
+    "usphone": "ˌsiːl ɪnˈɡreɪvɪŋ",
+    "ukphone": "ˌsiːl ɪnˈɡreɪvɪŋ"
+  },
+  {
+    "name": "paper-cut",
+    "trans": [
+      "n. 剪纸"
+    ],
+    "usphone": "ˈpeɪpər kʌt",
+    "ukphone": "ˈpeɪpə kʌt"
+  },
+  {
+    "name": "paper cutting",
+    "trans": [
+      "剪纸（艺术）"
+    ],
+    "usphone": "ˌpeɪpər ˈkʌtɪŋ",
+    "ukphone": "ˌpeɪpə(r) ˈkʌtɪŋ"
+  },
+  {
+    "name": "Peking Opera",
+    "trans": [
+      "京剧"
+    ],
+    "usphone": "piːˌkɪŋ ˈɑːprə",
+    "ukphone": "piːˌkɪŋ ˈɒprə"
+  },
+  {
+    "name": "Kunqu Opera",
+    "trans": [
+      "昆曲"
+    ],
+    "usphone": "kʊnˌtʃuː ˈɑːprə",
+    "ukphone": "kʊnˌtʃuː ˈɒprə"
+  },
+  {
+    "name": "Cantonese opera",
+    "trans": [
+      "粤剧"
+    ],
+    "usphone": "kæntəˌniːz ˈɑːprə",
+    "ukphone": "kæntəˌniːz ˈɒprə"
+  },
+  {
+    "name": "facial makeup",
+    "trans": [
+      "脸谱；面部妆容"
+    ],
+    "usphone": "ˌfeɪʃl ˈmeɪˌkʌp",
+    "ukphone": "ˌfeɪʃl ˈmeɪkʌp"
+  },
+  {
+    "name": "opera",
+    "trans": [
+      "n. 戏曲；歌剧"
+    ],
+    "usphone": "ˈɑːprə",
+    "ukphone": "ˈɒprə"
+  },
+  {
+    "name": "shadow puppetry",
+    "trans": [
+      "皮影戏"
+    ],
+    "usphone": "ˌʃædoʊ ˈpʌpɪtri",
+    "ukphone": "ˌʃædəʊ ˈpʌpɪtri"
+  },
+  {
+    "name": "puppet show",
+    "trans": [
+      "木偶戏"
+    ],
+    "usphone": "ˌpʌpɪt ˈʃoʊ",
+    "ukphone": "ˌpʌpɪt ˈʃəʊ"
+  },
+  {
+    "name": "crosstalk",
+    "trans": [
+      "n. 相声"
+    ],
+    "usphone": "ˈkrɔːstɔːk",
+    "ukphone": "ˈkrɒstɔːk"
+  },
+  {
+    "name": "acrobatics",
+    "trans": [
+      "n. 杂技"
+    ],
+    "usphone": "ˌækrəˈbætɪks",
+    "ukphone": "ˌækrəˈbætɪks"
+  },
+  {
+    "name": "folk song",
+    "trans": [
+      "民歌"
+    ],
+    "usphone": "ˌfoʊk ˈsɔːŋ",
+    "ukphone": "ˌfəʊk ˈsɒŋ"
+  },
+  {
+    "name": "folk dance",
+    "trans": [
+      "民间舞蹈"
+    ],
+    "usphone": "ˌfoʊk ˈdæns",
+    "ukphone": "ˌfəʊk ˈdɑːns"
+  },
+  {
+    "name": "folk art",
+    "trans": [
+      "民间艺术"
+    ],
+    "usphone": "ˌfoʊk ˈɑːrt",
+    "ukphone": "ˌfəʊk ˈɑːt"
+  },
+  {
+    "name": "folk tale",
+    "trans": [
+      "民间故事"
+    ],
+    "usphone": "ˌfoʊk ˈteɪl",
+    "ukphone": "ˌfəʊk ˈteɪl"
+  },
+  {
+    "name": "square dancing",
+    "trans": [
+      "广场舞"
+    ],
+    "usphone": "ˌskwer ˈdænsɪŋ",
+    "ukphone": "ˌskweə(r) ˈdɑːnsɪŋ"
+  },
+  {
+    "name": "musical instrument",
+    "trans": [
+      "乐器"
+    ],
+    "usphone": "ˌmjuːzɪkl ˈɪnstrəmənt",
+    "ukphone": "ˌmjuːzɪkl ˈɪnstrəmənt"
+  },
+  {
+    "name": "embroidery",
+    "trans": [
+      "n. 刺绣"
+    ],
+    "usphone": "ɪmˈbrɔɪdəri",
+    "ukphone": "ɪmˈbrɔɪdəri"
+  },
+  {
+    "name": "embroider",
+    "trans": [
+      "v. 刺绣；绣"
+    ],
+    "usphone": "ɪmˈbrɔɪdər",
+    "ukphone": "ɪmˈbrɔɪdə(r)"
+  },
+  {
+    "name": "Suzhou embroidery",
+    "trans": [
+      "苏绣"
+    ],
+    "usphone": "suːˌdʒoʊ ɪmˈbrɔɪdəri",
+    "ukphone": "suːˌdʒəʊ ɪmˈbrɔɪdəri"
+  },
+  {
+    "name": "silk",
+    "trans": [
+      "n. 丝绸；丝",
+      "adj. 丝绸的"
+    ],
+    "usphone": "sɪlk",
+    "ukphone": "sɪlk"
+  },
+  {
+    "name": "brocade",
+    "trans": [
+      "n. 锦；织锦"
+    ],
+    "usphone": "broʊˈkeɪd",
+    "ukphone": "brəˈkeɪd"
+  },
+  {
+    "name": "weave",
+    "trans": [
+      "v. 编织；织布"
+    ],
+    "usphone": "wiːv",
+    "ukphone": "wiːv"
+  },
+  {
+    "name": "batik",
+    "trans": [
+      "n. 蜡染"
+    ],
+    "usphone": "bəˈtiːk",
+    "ukphone": "bəˈtiːk"
+  },
+  {
+    "name": "porcelain",
+    "trans": [
+      "n. 瓷器"
+    ],
+    "usphone": "ˈpɔːrsəlɪn",
+    "ukphone": "ˈpɔːsəlɪn"
+  },
+  {
+    "name": "blue and white porcelain",
+    "trans": [
+      "青花瓷"
+    ],
+    "usphone": "ˌbluː ən waɪt ˈpɔːrsəlɪn",
+    "ukphone": "ˌbluː ən waɪt ˈpɔːsəlɪn"
+  },
+  {
+    "name": "celadon",
+    "trans": [
+      "n. 青瓷"
+    ],
+    "usphone": "ˈselədɑːn",
+    "ukphone": "ˈselədɒn"
+  },
+  {
+    "name": "pottery",
+    "trans": [
+      "n. 陶器"
+    ],
+    "usphone": "ˈpɑːtəri",
+    "ukphone": "ˈpɒtəri"
+  },
+  {
+    "name": "ceramics",
+    "trans": [
+      "n. 陶瓷；陶瓷制品"
+    ],
+    "usphone": "səˈræmɪks",
+    "ukphone": "sɪˈræmɪks"
+  },
+  {
+    "name": "bronze ware",
+    "trans": [
+      "青铜器"
+    ],
+    "usphone": "ˌbrɑːnz ˈwer",
+    "ukphone": "ˌbrɒnz ˈweə(r)"
+  },
+  {
+    "name": "lacquerware",
+    "trans": [
+      "n. 漆器"
+    ],
+    "usphone": "ˈlækərwer",
+    "ukphone": "ˈlækəweə(r)"
+  },
+  {
+    "name": "cloisonne",
+    "trans": [
+      "n. 景泰蓝；掐丝珐琅"
+    ],
+    "usphone": "ˌklɔɪzəˈneɪ",
+    "ukphone": "klwɑːˈzɒneɪ"
+  },
+  {
+    "name": "jade",
+    "trans": [
+      "n. 玉；翡翠"
+    ],
+    "usphone": "dʒeɪd",
+    "ukphone": "dʒeɪd"
+  },
+  {
+    "name": "jade carving",
+    "trans": [
+      "玉雕"
+    ],
+    "usphone": "ˌdʒeɪd ˈkɑːrvɪŋ",
+    "ukphone": "ˌdʒeɪd ˈkɑːvɪŋ"
+  },
+  {
+    "name": "clay figurine",
+    "trans": [
+      "泥人；泥塑"
+    ],
+    "usphone": "ˌkleɪ ˌfɪɡjəˈriːn",
+    "ukphone": "ˌkleɪ ˌfɪɡəˈriːn"
+  },
+  {
+    "name": "Chinese knot",
+    "trans": [
+      "中国结"
+    ],
+    "usphone": "tʃaɪˌniːz ˈnɑːt",
+    "ukphone": "tʃaɪˌniːz ˈnɒt"
+  },
+  {
+    "name": "folding fan",
+    "trans": [
+      "折扇"
+    ],
+    "usphone": "ˌfoʊldɪŋ ˈfæn",
+    "ukphone": "ˌfəʊldɪŋ ˈfæn"
+  },
+  {
+    "name": "kite",
+    "trans": [
+      "n. 风筝"
+    ],
+    "usphone": "kaɪt",
+    "ukphone": "kaɪt"
+  },
+  {
+    "name": "craft",
+    "trans": [
+      "n. 工艺；手艺",
+      "v. 精心制作"
+    ],
+    "usphone": "kræft",
+    "ukphone": "krɑːft"
+  },
+  {
+    "name": "handicraft",
+    "trans": [
+      "n. 手工艺；手工艺品"
+    ],
+    "usphone": "ˈhændikræft",
+    "ukphone": "ˈhændikrɑːft"
+  },
+  {
+    "name": "craftsman",
+    "trans": [
+      "n. 工匠；手艺人"
+    ],
+    "usphone": "ˈkræftsmən",
+    "ukphone": "ˈkrɑːftsmən"
+  },
+  {
+    "name": "craftsmanship",
+    "trans": [
+      "n. 手艺；工艺"
+    ],
+    "usphone": "ˈkræftsmənʃɪp",
+    "ukphone": "ˈkrɑːftsmənʃɪp"
+  },
+  {
+    "name": "exquisite",
+    "trans": [
+      "adj. 精美的；精致的"
+    ],
+    "usphone": "ɪkˈskwɪzɪt",
+    "ukphone": "ɪkˈskwɪzɪt"
+  },
+  {
+    "name": "pattern",
+    "trans": [
+      "n. 图案；模式"
+    ],
+    "usphone": "ˈpætərn",
+    "ukphone": "ˈpætn"
+  },
+  {
+    "name": "carve",
+    "trans": [
+      "v. 雕刻"
+    ],
+    "usphone": "kɑːrv",
+    "ukphone": "kɑːv"
+  },
+  {
+    "name": "sculpture",
+    "trans": [
+      "n. 雕塑"
+    ],
+    "usphone": "ˈskʌlptʃər",
+    "ukphone": "ˈskʌlptʃə(r)"
+  },
+  {
+    "name": "cheongsam",
+    "trans": [
+      "n. 旗袍（也写 qipao）"
+    ],
+    "usphone": "ˌtʃɔːŋˈsɑːm",
+    "ukphone": "ˌtʃɒŋˈsæm"
+  },
+  {
+    "name": "Tang suit",
+    "trans": [
+      "唐装"
+    ],
+    "usphone": "ˌtæŋ ˈsuːt",
+    "ukphone": "ˌtæŋ ˈsuːt"
+  },
+  {
+    "name": "Hanfu",
+    "trans": [
+      "n. 汉服"
+    ],
+    "usphone": "ˌhɑːnˈfuː",
+    "ukphone": "ˌhænˈfuː"
+  },
+  {
+    "name": "Chinese chess",
+    "trans": [
+      "象棋；中国象棋"
+    ],
+    "usphone": "tʃaɪˌniːz ˈtʃes",
+    "ukphone": "tʃaɪˌniːz ˈtʃes"
+  },
+  {
+    "name": "the game of Go",
+    "trans": [
+      "围棋"
+    ],
+    "usphone": "ðə ˌɡeɪm əv ˈɡoʊ",
+    "ukphone": "ðə ˌɡeɪm əv ˈɡəʊ"
+  },
+  {
+    "name": "abacus",
+    "trans": [
+      "n. 算盘"
+    ],
+    "usphone": "ˈæbəkəs",
+    "ukphone": "ˈæbəkəs"
+  },
+  {
+    "name": "martial arts",
+    "trans": [
+      "武术"
+    ],
+    "usphone": "ˌmɑːrʃl ˈɑːrts",
+    "ukphone": "ˌmɑːʃl ˈɑːts"
+  },
+  {
+    "name": "kung fu",
+    "trans": [
+      "n. 功夫"
+    ],
+    "usphone": "ˌkʌŋ ˈfuː",
+    "ukphone": "ˌkʌŋ ˈfuː"
+  },
+  {
+    "name": "Tai Chi",
+    "trans": [
+      "太极拳（也写 Taijiquan）"
+    ],
+    "usphone": "ˌtaɪ ˈtʃiː",
+    "ukphone": "ˌtaɪ ˈtʃiː"
+  },
+  {
+    "name": "self-defense",
+    "trans": [
+      "n. 自卫（英式写 self-defence）"
+    ],
+    "usphone": "ˌself dɪˈfens",
+    "ukphone": "ˌself dɪˈfens"
+  },
+  {
+    "name": "masterpiece",
+    "trans": [
+      "n. 杰作；代表作"
+    ],
+    "usphone": "ˈmæstərpiːs",
+    "ukphone": "ˈmɑːstəpiːs"
+  },
+  {
+    "name": "aesthetic",
+    "trans": [
+      "adj. 审美的；美学的"
+    ],
+    "usphone": "esˈθetɪk",
+    "ukphone": "iːsˈθetɪk"
+  },
+  {
+    "name": "Confucius",
+    "trans": [
+      "n. 孔子"
+    ],
+    "usphone": "kənˈfjuːʃəs",
+    "ukphone": "kənˈfjuːʃəs"
+  },
+  {
+    "name": "Confucianism",
+    "trans": [
+      "n. 儒家思想；儒学"
+    ],
+    "usphone": "kənˈfjuːʃənɪzəm",
+    "ukphone": "kənˈfjuːʃənɪzəm"
+  },
+  {
+    "name": "Confucian",
+    "trans": [
+      "adj. 儒家的",
+      "n. 儒家学者"
+    ],
+    "usphone": "kənˈfjuːʃn",
+    "ukphone": "kənˈfjuːʃn"
+  },
+  {
+    "name": "Mencius",
+    "trans": [
+      "n. 孟子"
+    ],
+    "usphone": "ˈmenʃiəs",
+    "ukphone": "ˈmensiəs"
+  },
+  {
+    "name": "Taoism",
+    "trans": [
+      "n. 道家思想；道教（也写 Daoism）"
+    ],
+    "usphone": "ˈdaʊɪzəm",
+    "ukphone": "ˈdaʊɪzəm"
+  },
+  {
+    "name": "Taoist",
+    "trans": [
+      "adj. 道家的；道教的",
+      "n. 道士"
+    ],
+    "usphone": "ˈdaʊɪst",
+    "ukphone": "ˈdaʊɪst"
+  },
+  {
+    "name": "Buddhism",
+    "trans": [
+      "n. 佛教"
+    ],
+    "usphone": "ˈbuːdɪzəm",
+    "ukphone": "ˈbʊdɪzəm"
+  },
+  {
+    "name": "Buddhist",
+    "trans": [
+      "adj. 佛教的",
+      "n. 佛教徒"
+    ],
+    "usphone": "ˈbʊdɪst",
+    "ukphone": "ˈbʊdɪst"
+  },
+  {
+    "name": "the Analects of Confucius",
+    "trans": [
+      "《论语》"
+    ],
+    "usphone": "ðə ˌænəlekts əv kənˈfjuːʃəs",
+    "ukphone": "ðə ˌænəlekts əv kənˈfjuːʃəs"
+  },
+  {
+    "name": "The Art of War",
+    "trans": [
+      "《孙子兵法》"
+    ],
+    "usphone": "ði ˌɑːrt əv ˈwɔːr",
+    "ukphone": "ði ˌɑːt əv ˈwɔː(r)"
+  },
+  {
+    "name": "the Four Books and Five Classics",
+    "trans": [
+      "四书五经"
+    ],
+    "usphone": "ðə ˌfɔːr bʊks ən faɪv ˈklæsɪks",
+    "ukphone": "ðə ˌfɔː(r) bʊks ən faɪv ˈklæsɪks"
+  },
+  {
+    "name": "the Book of Songs",
+    "trans": [
+      "《诗经》"
+    ],
+    "usphone": "ðə ˌbʊk əv ˈsɔːŋz",
+    "ukphone": "ðə ˌbʊk əv ˈsɒŋz"
+  },
+  {
+    "name": "Records of the Grand Historian",
+    "trans": [
+      "《史记》"
+    ],
+    "usphone": "ˌrekərdz əv ðə ˌɡrænd hɪˈstɔːriən",
+    "ukphone": "ˌrekɔːdz əv ðə ˌɡrænd hɪˈstɔːriən"
+  },
+  {
+    "name": "Tang poetry",
+    "trans": [
+      "唐诗"
+    ],
+    "usphone": "ˌtæŋ ˈpoʊətri",
+    "ukphone": "ˌtæŋ ˈpəʊətri"
+  },
+  {
+    "name": "Dream of the Red Chamber",
+    "trans": [
+      "《红楼梦》"
+    ],
+    "usphone": "ˌdriːm əv ðə red ˈtʃeɪmbər",
+    "ukphone": "ˌdriːm əv ðə red ˈtʃeɪmbə(r)"
+  },
+  {
+    "name": "Journey to the West",
+    "trans": [
+      "《西游记》"
+    ],
+    "usphone": "ˌdʒɜːrni tə ðə ˈwest",
+    "ukphone": "ˌdʒɜːni tə ðə ˈwest"
+  },
+  {
+    "name": "Romance of the Three Kingdoms",
+    "trans": [
+      "《三国演义》"
+    ],
+    "usphone": "roʊˌmæns əv ðə θriː ˈkɪŋdəmz",
+    "ukphone": "rəʊˌmæns əv ðə θriː ˈkɪŋdəmz"
+  },
+  {
+    "name": "Water Margin",
+    "trans": [
+      "《水浒传》"
+    ],
+    "usphone": "ˌwɔːtər ˈmɑːrdʒɪn",
+    "ukphone": "ˌwɔːtə(r) ˈmɑːdʒɪn"
+  },
+  {
+    "name": "the Four Great Classical Novels",
+    "trans": [
+      "四大名著"
+    ],
+    "usphone": "ðə ˌfɔːr ɡreɪt klæsɪkl ˈnɑːvlz",
+    "ukphone": "ðə ˌfɔː(r) ɡreɪt klæsɪkl ˈnɒvlz"
+  },
+  {
+    "name": "the Monkey King",
+    "trans": [
+      "美猴王；孙悟空"
+    ],
+    "usphone": "ðə ˌmʌŋki ˈkɪŋ",
+    "ukphone": "ðə ˌmʌŋki ˈkɪŋ"
+  },
+  {
+    "name": "benevolence",
+    "trans": [
+      "n. 仁；仁慈"
+    ],
+    "usphone": "bəˈnevələns",
+    "ukphone": "bəˈnevələns"
+  },
+  {
+    "name": "filial piety",
+    "trans": [
+      "孝；孝道"
+    ],
+    "usphone": "ˌfɪliəl ˈpaɪəti",
+    "ukphone": "ˌfɪliəl ˈpaɪəti"
+  },
+  {
+    "name": "respect the elderly",
+    "trans": [
+      "尊敬老人；敬老"
+    ],
+    "usphone": "rɪˌspekt ðə ˈeldərli",
+    "ukphone": "rɪˌspekt ðə ˈeldəli"
+  },
+  {
+    "name": "traditional virtue",
+    "trans": [
+      "传统美德"
+    ],
+    "usphone": "trəˌdɪʃənl ˈvɜːrtʃuː",
+    "ukphone": "trəˌdɪʃənl ˈvɜːtʃuː"
+  },
+  {
+    "name": "virtue",
+    "trans": [
+      "n. 美德；优点"
+    ],
+    "usphone": "ˈvɜːrtʃuː",
+    "ukphone": "ˈvɜːtʃuː"
+  },
+  {
+    "name": "harmony",
+    "trans": [
+      "n. 和谐；融洽"
+    ],
+    "usphone": "ˈhɑːrməni",
+    "ukphone": "ˈhɑːməni"
+  },
+  {
+    "name": "harmonious",
+    "trans": [
+      "adj. 和谐的"
+    ],
+    "usphone": "hɑːrˈmoʊniəs",
+    "ukphone": "hɑːˈməʊniəs"
+  },
+  {
+    "name": "modesty",
+    "trans": [
+      "n. 谦虚"
+    ],
+    "usphone": "ˈmɑːdəsti",
+    "ukphone": "ˈmɒdəsti"
+  },
+  {
+    "name": "diligence",
+    "trans": [
+      "n. 勤奋"
+    ],
+    "usphone": "ˈdɪlɪdʒəns",
+    "ukphone": "ˈdɪlɪdʒəns"
+  },
+  {
+    "name": "frugality",
+    "trans": [
+      "n. 节俭"
+    ],
+    "usphone": "fruˈɡæləti",
+    "ukphone": "fruːˈɡæləti"
+  },
+  {
+    "name": "self-reliance",
+    "trans": [
+      "n. 自力更生；自立"
+    ],
+    "usphone": "ˌself rɪˈlaɪəns",
+    "ukphone": "ˌself rɪˈlaɪəns"
+  },
+  {
+    "name": "self-discipline",
+    "trans": [
+      "n. 自律"
+    ],
+    "usphone": "ˌself ˈdɪsəplɪn",
+    "ukphone": "ˌself ˈdɪsəplɪn"
+  },
+  {
+    "name": "integrity",
+    "trans": [
+      "n. 诚信；正直"
+    ],
+    "usphone": "ɪnˈteɡrəti",
+    "ukphone": "ɪnˈteɡrəti"
+  },
+  {
+    "name": "yin and yang",
+    "trans": [
+      "阴阳"
+    ],
+    "usphone": "ˌjɪn ən ˈjæŋ",
+    "ukphone": "ˌjɪn ən ˈjæŋ"
+  },
+  {
+    "name": "feng shui",
+    "trans": [
+      "风水"
+    ],
+    "usphone": "ˌfʌŋ ˈʃweɪ",
+    "ukphone": "ˌfeŋ ˈʃuːi"
+  },
+  {
+    "name": "philosopher",
+    "trans": [
+      "n. 哲学家"
+    ],
+    "usphone": "fəˈlɑːsəfər",
+    "ukphone": "fəˈlɒsəfə(r)"
+  },
+  {
+    "name": "philosophical",
+    "trans": [
+      "adj. 哲学的"
+    ],
+    "usphone": "ˌfɪləˈsɑːfɪkl",
+    "ukphone": "ˌfɪləˈsɒfɪkl"
+  },
+  {
+    "name": "school of thought",
+    "trans": [
+      "学派；思想流派"
+    ],
+    "usphone": "ˌskuːl əv ˈθɔːt",
+    "ukphone": "ˌskuːl əv ˈθɔːt"
+  },
+  {
+    "name": "Chinese character",
+    "trans": [
+      "汉字"
+    ],
+    "usphone": "tʃaɪˌniːz ˈkærəktər",
+    "ukphone": "tʃaɪˌniːz ˈkærəktə(r)"
+  },
+  {
+    "name": "oracle bone inscriptions",
+    "trans": [
+      "甲骨文"
+    ],
+    "usphone": "ˌɔːrəkl boʊn ɪnˈskrɪpʃənz",
+    "ukphone": "ˌɒrəkl bəʊn ɪnˈskrɪpʃənz"
+  },
+  {
+    "name": "pictograph",
+    "trans": [
+      "n. 象形文字"
+    ],
+    "usphone": "ˈpɪktəɡræf",
+    "ukphone": "ˈpɪktəɡrɑːf"
+  },
+  {
+    "name": "stroke",
+    "trans": [
+      "n. 笔画；一笔；中风",
+      "v. 轻抚"
+    ],
+    "usphone": "stroʊk",
+    "ukphone": "strəʊk"
+  },
+  {
+    "name": "simplified Chinese",
+    "trans": [
+      "简体中文；简体字"
+    ],
+    "usphone": "ˌsɪmplɪfaɪd ˌtʃaɪˈniːz",
+    "ukphone": "ˌsɪmplɪfaɪd ˌtʃaɪˈniːz"
+  },
+  {
+    "name": "traditional Chinese characters",
+    "trans": [
+      "繁体字"
+    ],
+    "usphone": "trəˌdɪʃənl tʃaɪniːz ˈkærəktərz",
+    "ukphone": "trəˌdɪʃənl tʃaɪniːz ˈkærəktəz"
+  },
+  {
+    "name": "Mandarin",
+    "trans": [
+      "n. 普通话"
+    ],
+    "usphone": "ˈmændərɪn",
+    "ukphone": "ˈmændərɪn"
+  },
+  {
+    "name": "dialect",
+    "trans": [
+      "n. 方言"
+    ],
+    "usphone": "ˈdaɪəlekt",
+    "ukphone": "ˈdaɪəlekt"
+  },
+  {
+    "name": "idiom",
+    "trans": [
+      "n. 成语；习语"
+    ],
+    "usphone": "ˈɪdiəm",
+    "ukphone": "ˈɪdiəm"
+  },
+  {
+    "name": "proverb",
+    "trans": [
+      "n. 谚语"
+    ],
+    "usphone": "ˈprɑːvɜːrb",
+    "ukphone": "ˈprɒvɜːb"
+  },
+  {
+    "name": "ancient poem",
+    "trans": [
+      "古诗"
+    ],
+    "usphone": "ˌeɪnʃənt ˈpoʊəm",
+    "ukphone": "ˌeɪnʃənt ˈpəʊɪm"
+  },
+  {
+    "name": "poet",
+    "trans": [
+      "n. 诗人"
+    ],
+    "usphone": "ˈpoʊət",
+    "ukphone": "ˈpəʊɪt"
+  },
+  {
+    "name": "literary",
+    "trans": [
+      "adj. 文学的"
+    ],
+    "usphone": "ˈlɪtəreri",
+    "ukphone": "ˈlɪtərəri"
+  },
+  {
+    "name": "legend",
+    "trans": [
+      "n. 传说；传奇人物"
+    ],
+    "usphone": "ˈledʒənd",
+    "ukphone": "ˈledʒənd"
+  },
+  {
+    "name": "myth",
+    "trans": [
+      "n. 神话"
+    ],
+    "usphone": "mɪθ",
+    "ukphone": "mɪθ"
+  },
+  {
+    "name": "symbolize",
+    "trans": [
+      "v. 象征；代表"
+    ],
+    "usphone": "ˈsɪmbəlaɪz",
+    "ukphone": "ˈsɪmbəlaɪz"
+  },
+  {
+    "name": "be a symbol of",
+    "trans": [
+      "是……的象征"
+    ],
+    "usphone": "ˌbiː ə ˈsɪmbl əv",
+    "ukphone": "ˌbiː ə ˈsɪmbl əv"
+  },
+  {
+    "name": "imperial examination",
+    "trans": [
+      "科举；科举考试"
+    ],
+    "usphone": "ɪmˌpɪriəl ɪɡˌzæmɪˈneɪʃn",
+    "ukphone": "ɪmˌpɪəriəl ɪɡˌzæmɪˈneɪʃn"
+  },
+  {
+    "name": "dynasty",
+    "trans": [
+      "n. 朝代；王朝"
+    ],
+    "usphone": "ˈdaɪnəsti",
+    "ukphone": "ˈdɪnəsti"
+  },
+  {
+    "name": "the Shang Dynasty",
+    "trans": [
+      "商朝"
+    ],
+    "usphone": "ðə ˌʃɑːŋ ˈdaɪnəsti",
+    "ukphone": "ðə ˌʃæŋ ˈdɪnəsti"
+  },
+  {
+    "name": "the Zhou Dynasty",
+    "trans": [
+      "周朝"
+    ],
+    "usphone": "ðə ˌdʒoʊ ˈdaɪnəsti",
+    "ukphone": "ðə ˌdʒəʊ ˈdɪnəsti"
+  },
+  {
+    "name": "the Qin Dynasty",
+    "trans": [
+      "秦朝"
+    ],
+    "usphone": "ðə ˌtʃɪn ˈdaɪnəsti",
+    "ukphone": "ðə ˌtʃɪn ˈdɪnəsti"
+  },
+  {
+    "name": "the Han Dynasty",
+    "trans": [
+      "汉朝"
+    ],
+    "usphone": "ðə ˌhɑːn ˈdaɪnəsti",
+    "ukphone": "ðə ˌhæn ˈdɪnəsti"
+  },
+  {
+    "name": "the Tang Dynasty",
+    "trans": [
+      "唐朝"
+    ],
+    "usphone": "ðə ˌtæŋ ˈdaɪnəsti",
+    "ukphone": "ðə ˌtæŋ ˈdɪnəsti"
+  },
+  {
+    "name": "the Song Dynasty",
+    "trans": [
+      "宋朝"
+    ],
+    "usphone": "ðə ˌsɔːŋ ˈdaɪnəsti",
+    "ukphone": "ðə ˌsɒŋ ˈdɪnəsti"
+  },
+  {
+    "name": "the Yuan Dynasty",
+    "trans": [
+      "元朝"
+    ],
+    "usphone": "ðə juˌɑːn ˈdaɪnəsti",
+    "ukphone": "ðə juˌɑːn ˈdɪnəsti"
+  },
+  {
+    "name": "the Ming Dynasty",
+    "trans": [
+      "明朝"
+    ],
+    "usphone": "ðə ˌmɪŋ ˈdaɪnəsti",
+    "ukphone": "ðə ˌmɪŋ ˈdɪnəsti"
+  },
+  {
+    "name": "the Qing Dynasty",
+    "trans": [
+      "清朝"
+    ],
+    "usphone": "ðə ˌtʃɪŋ ˈdaɪnəsti",
+    "ukphone": "ðə ˌtʃɪŋ ˈdɪnəsti"
+  },
+  {
+    "name": "the Spring and Autumn Period",
+    "trans": [
+      "春秋时期"
+    ],
+    "usphone": "ðə ˌsprɪŋ ən ɔːtəm ˈpɪriəd",
+    "ukphone": "ðə ˌsprɪŋ ən ɔːtəm ˈpɪəriəd"
+  },
+  {
+    "name": "the Warring States Period",
+    "trans": [
+      "战国时期"
+    ],
+    "usphone": "ðə ˌwɔːrɪŋ steɪts ˈpɪriəd",
+    "ukphone": "ðə ˌwɔːrɪŋ steɪts ˈpɪəriəd"
+  },
+  {
+    "name": "emperor",
+    "trans": [
+      "n. 皇帝"
+    ],
+    "usphone": "ˈempərər",
+    "ukphone": "ˈempərə(r)"
+  },
+  {
+    "name": "empress",
+    "trans": [
+      "n. 女皇；皇后"
+    ],
+    "usphone": "ˈemprəs",
+    "ukphone": "ˈemprəs"
+  },
+  {
+    "name": "imperial",
+    "trans": [
+      "adj. 皇帝的；帝国的"
+    ],
+    "usphone": "ɪmˈpɪriəl",
+    "ukphone": "ɪmˈpɪəriəl"
+  },
+  {
+    "name": "imperial court",
+    "trans": [
+      "朝廷"
+    ],
+    "usphone": "ɪmˌpɪriəl ˈkɔːrt",
+    "ukphone": "ɪmˌpɪəriəl ˈkɔːt"
+  },
+  {
+    "name": "feudal society",
+    "trans": [
+      "封建社会"
+    ],
+    "usphone": "ˌfjuːdl səˈsaɪəti",
+    "ukphone": "ˌfjuːdl səˈsaɪəti"
+  },
+  {
+    "name": "official",
+    "trans": [
+      "n. 官员",
+      "adj. 官方的；正式的"
+    ],
+    "usphone": "əˈfɪʃl",
+    "ukphone": "əˈfɪʃl"
+  },
+  {
+    "name": "scholar",
+    "trans": [
+      "n. 学者"
+    ],
+    "usphone": "ˈskɑːlər",
+    "ukphone": "ˈskɒlə(r)"
+  },
+  {
+    "name": "Four Great Inventions",
+    "trans": [
+      "四大发明"
+    ],
+    "usphone": "ˌfɔːr ɡreɪt ɪnˈvenʃnz",
+    "ukphone": "ˌfɔː(r) ɡreɪt ɪnˈvenʃnz"
+  },
+  {
+    "name": "papermaking",
+    "trans": [
+      "n. 造纸术；造纸"
+    ],
+    "usphone": "ˈpeɪpərmeɪkɪŋ",
+    "ukphone": "ˈpeɪpəˌmeɪkɪŋ"
+  },
+  {
+    "name": "gunpowder",
+    "trans": [
+      "n. 火药"
+    ],
+    "usphone": "ˈɡʌnpaʊdər",
+    "ukphone": "ˈɡʌnpaʊdə(r)"
+  },
+  {
+    "name": "compass",
+    "trans": [
+      "n. 指南针；圆规"
+    ],
+    "usphone": "ˈkʌmpəs",
+    "ukphone": "ˈkʌmpəs"
+  },
+  {
+    "name": "printing",
+    "trans": [
+      "n. 印刷；印刷术"
+    ],
+    "usphone": "ˈprɪntɪŋ",
+    "ukphone": "ˈprɪntɪŋ"
+  },
+  {
+    "name": "movable-type printing",
+    "trans": [
+      "活字印刷术"
+    ],
+    "usphone": "muːvəbl ˌtaɪp ˈprɪntɪŋ",
+    "ukphone": "muːvəbl ˌtaɪp ˈprɪntɪŋ"
+  },
+  {
+    "name": "the Silk Road",
+    "trans": [
+      "丝绸之路"
+    ],
+    "usphone": "ðə ˌsɪlk ˈroʊd",
+    "ukphone": "ðə ˌsɪlk ˈrəʊd"
+  },
+  {
+    "name": "the Maritime Silk Road",
+    "trans": [
+      "海上丝绸之路"
+    ],
+    "usphone": "ðə ˌmerətaɪm sɪlk ˈroʊd",
+    "ukphone": "ðə ˌmærɪtaɪm sɪlk ˈrəʊd"
+  },
+  {
+    "name": "the Ancient Tea-Horse Road",
+    "trans": [
+      "茶马古道"
+    ],
+    "usphone": "ðə ˌeɪnʃənt tiː hɔːrs ˈroʊd",
+    "ukphone": "ðə ˌeɪnʃənt tiː hɔːs ˈrəʊd"
+  },
+  {
+    "name": "trade route",
+    "trans": [
+      "贸易路线；商路"
+    ],
+    "usphone": "ˌtreɪd ˈruːt",
+    "ukphone": "ˌtreɪd ˈruːt"
+  },
+  {
+    "name": "caravan",
+    "trans": [
+      "n. 商队；大篷车"
+    ],
+    "usphone": "ˈkærəvæn",
+    "ukphone": "ˈkærəvæn"
+  },
+  {
+    "name": "envoy",
+    "trans": [
+      "n. 使者；使节"
+    ],
+    "usphone": "ˈenvɔɪ",
+    "ukphone": "ˈenvɔɪ"
+  },
+  {
+    "name": "navigator",
+    "trans": [
+      "n. 航海家；领航员"
+    ],
+    "usphone": "ˈnævɪɡeɪtər",
+    "ukphone": "ˈnævɪɡeɪtə(r)"
+  },
+  {
+    "name": "voyage",
+    "trans": [
+      "n. 航行；航海"
+    ],
+    "usphone": "ˈvɔɪɪdʒ",
+    "ukphone": "ˈvɔɪɪdʒ"
+  },
+  {
+    "name": "Zheng He's voyages",
+    "trans": [
+      "郑和下西洋"
+    ],
+    "usphone": "ˌdʒʌŋ ˌhʌz ˈvɔɪɪdʒɪz",
+    "ukphone": "ˌdʒʌŋ ˌhɜːz ˈvɔɪɪdʒɪz"
+  },
+  {
+    "name": "Terracotta Warriors",
+    "trans": [
+      "兵马俑"
+    ],
+    "usphone": "ˌterəˌkɑːtə ˈwɔːriərz",
+    "ukphone": "ˌterəˌkɒtə ˈwɒriəz"
+  },
+  {
+    "name": "cultural relic",
+    "trans": [
+      "文物"
+    ],
+    "usphone": "ˌkʌltʃərəl ˈrelɪk",
+    "ukphone": "ˌkʌltʃərəl ˈrelɪk"
+  },
+  {
+    "name": "antique",
+    "trans": [
+      "n. 古董；古玩",
+      "adj. 古老而珍贵的"
+    ],
+    "usphone": "ænˈtiːk",
+    "ukphone": "ænˈtiːk"
+  },
+  {
+    "name": "archaeology",
+    "trans": [
+      "n. 考古学"
+    ],
+    "usphone": "ˌɑːrkiˈɑːlədʒi",
+    "ukphone": "ˌɑːkiˈɒlədʒi"
+  },
+  {
+    "name": "archaeologist",
+    "trans": [
+      "n. 考古学家"
+    ],
+    "usphone": "ˌɑːrkiˈɑːlədʒɪst",
+    "ukphone": "ˌɑːkiˈɒlədʒɪst"
+  },
+  {
+    "name": "excavate",
+    "trans": [
+      "v. 发掘；挖掘"
+    ],
+    "usphone": "ˈekskəveɪt",
+    "ukphone": "ˈekskəveɪt"
+  },
+  {
+    "name": "unearth",
+    "trans": [
+      "v. 出土；发掘"
+    ],
+    "usphone": "ʌnˈɜːrθ",
+    "ukphone": "ʌnˈɜːθ"
+  },
+  {
+    "name": "civilization",
+    "trans": [
+      "n. 文明"
+    ],
+    "usphone": "ˌsɪvələˈzeɪʃn",
+    "ukphone": "ˌsɪvəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "the Chinese nation",
+    "trans": [
+      "中华民族"
+    ],
+    "usphone": "ðə tʃaɪˌniːz ˈneɪʃn",
+    "ukphone": "ðə tʃaɪˌniːz ˈneɪʃn"
+  },
+  {
+    "name": "date back to",
+    "trans": [
+      "追溯到；始于"
+    ],
+    "usphone": "ˌdeɪt ˈbæk tə",
+    "ukphone": "ˌdeɪt ˈbæk tə"
+  },
+  {
+    "name": "originate",
+    "trans": [
+      "v. 起源；产生"
+    ],
+    "usphone": "əˈrɪdʒɪneɪt",
+    "ukphone": "əˈrɪdʒɪneɪt"
+  },
+  {
+    "name": "time-honored",
+    "trans": [
+      "adj. 历史悠久的；由来已久的"
+    ],
+    "usphone": "ˈtaɪm ɑːnərd",
+    "ukphone": "ˈtaɪm ɒnəd"
+  },
+  {
+    "name": "inherit",
+    "trans": [
+      "v. 继承；传承"
+    ],
+    "usphone": "ɪnˈherɪt",
+    "ukphone": "ɪnˈherɪt"
+  },
+  {
+    "name": "pass down",
+    "trans": [
+      "传下来；流传"
+    ],
+    "usphone": "ˌpæs ˈdaʊn",
+    "ukphone": "ˌpɑːs ˈdaʊn"
+  },
+  {
+    "name": "from generation to generation",
+    "trans": [
+      "一代又一代地；代代相传"
+    ],
+    "usphone": "frəm dʒenəˌreɪʃn tə ˌdʒenəˈreɪʃn",
+    "ukphone": "frəm dʒenəˌreɪʃn tə ˌdʒenəˈreɪʃn"
+  },
+  {
+    "name": "splendid",
+    "trans": [
+      "adj. 灿烂的；极好的"
+    ],
+    "usphone": "ˈsplendɪd",
+    "ukphone": "ˈsplendɪd"
+  },
+  {
+    "name": "profound",
+    "trans": [
+      "adj. 深远的；深刻的"
+    ],
+    "usphone": "prəˈfaʊnd",
+    "ukphone": "prəˈfaʊnd"
+  },
+  {
+    "name": "unify",
+    "trans": [
+      "v. 统一"
+    ],
+    "usphone": "ˈjuːnɪfaɪ",
+    "ukphone": "ˈjuːnɪfaɪ"
+  },
+  {
+    "name": "flourish",
+    "trans": [
+      "v. 繁荣；兴盛"
+    ],
+    "usphone": "ˈflɜːrɪʃ",
+    "ukphone": "ˈflʌrɪʃ"
+  },
+  {
+    "name": "the Great Wall",
+    "trans": [
+      "长城"
+    ],
+    "usphone": "ðə ˌɡreɪt ˈwɔːl",
+    "ukphone": "ðə ˌɡreɪt ˈwɔːl"
+  },
+  {
+    "name": "the Forbidden City",
+    "trans": [
+      "紫禁城"
+    ],
+    "usphone": "ðə fərˌbɪdn ˈsɪti",
+    "ukphone": "ðə fəˌbɪdn ˈsɪti"
+  },
+  {
+    "name": "the Palace Museum",
+    "trans": [
+      "故宫博物院"
+    ],
+    "usphone": "ðə ˌpæləs mjuˈziːəm",
+    "ukphone": "ðə ˌpæləs mjuˈziːəm"
+  },
+  {
+    "name": "the Summer Palace",
+    "trans": [
+      "颐和园"
+    ],
+    "usphone": "ðə ˌsʌmər ˈpæləs",
+    "ukphone": "ðə ˌsʌmə(r) ˈpæləs"
+  },
+  {
+    "name": "the Temple of Heaven",
+    "trans": [
+      "天坛"
+    ],
+    "usphone": "ðə ˌtempl əv ˈhevn",
+    "ukphone": "ðə ˌtempl əv ˈhevn"
+  },
+  {
+    "name": "Tian'anmen Square",
+    "trans": [
+      "天安门广场"
+    ],
+    "usphone": "ˌtjɑːnənmən ˈskwer",
+    "ukphone": "ˌtjænənmən ˈskweə(r)"
+  },
+  {
+    "name": "the Beijing Central Axis",
+    "trans": [
+      "北京中轴线"
+    ],
+    "usphone": "ðə beɪˌdʒɪŋ sentrəl ˈæksɪs",
+    "ukphone": "ðə beɪˌdʒɪŋ sentrəl ˈæksɪs"
+  },
+  {
+    "name": "the Grand Canal",
+    "trans": [
+      "大运河"
+    ],
+    "usphone": "ðə ˌɡrænd kəˈnæl",
+    "ukphone": "ðə ˌɡrænd kəˈnæl"
+  },
+  {
+    "name": "the Mogao Caves",
+    "trans": [
+      "莫高窟"
+    ],
+    "usphone": "ðə moʊˌɡaʊ ˈkeɪvz",
+    "ukphone": "ðə məʊˌɡaʊ ˈkeɪvz"
+  },
+  {
+    "name": "the Longmen Grottoes",
+    "trans": [
+      "龙门石窟"
+    ],
+    "usphone": "ðə lɔːŋˌmʌn ˈɡrɑːtoʊz",
+    "ukphone": "ðə lɒŋˌmʌn ˈɡrɒtəʊz"
+  },
+  {
+    "name": "the Yungang Grottoes",
+    "trans": [
+      "云冈石窟"
+    ],
+    "usphone": "ðə jʊnˌɡɑːŋ ˈɡrɑːtoʊz",
+    "ukphone": "ðə jʊnˌɡæŋ ˈɡrɒtəʊz"
+  },
+  {
+    "name": "the Potala Palace",
+    "trans": [
+      "布达拉宫"
+    ],
+    "usphone": "ðə ˌpoʊtələ ˈpæləs",
+    "ukphone": "ðə pəʊˌtɑːlə ˈpæləs"
+  },
+  {
+    "name": "the Leshan Giant Buddha",
+    "trans": [
+      "乐山大佛"
+    ],
+    "usphone": "ðə lʌˌʃɑːn dʒaɪənt ˈbuːdə",
+    "ukphone": "ðə lɜːˌʃæn dʒaɪənt ˈbʊdə"
+  },
+  {
+    "name": "the Classical Gardens of Suzhou",
+    "trans": [
+      "苏州古典园林"
+    ],
+    "usphone": "ðə ˌklæsɪkl ɡɑːrdnz əv ˌsuːˈdʒoʊ",
+    "ukphone": "ðə ˌklæsɪkl ɡɑːdnz əv ˌsuːˈdʒəʊ"
+  },
+  {
+    "name": "the Old Town of Lijiang",
+    "trans": [
+      "丽江古城"
+    ],
+    "usphone": "ðə ˌoʊld taʊn əv ˌliːˈdʒjɑːŋ",
+    "ukphone": "ðə ˌəʊld taʊn əv ˌliːˈdʒjæŋ"
+  },
+  {
+    "name": "the West Lake",
+    "trans": [
+      "西湖"
+    ],
+    "usphone": "ðə ˌwest ˈleɪk",
+    "ukphone": "ðə ˌwest ˈleɪk"
+  },
+  {
+    "name": "the Yellow River",
+    "trans": [
+      "黄河"
+    ],
+    "usphone": "ðə ˌjeloʊ ˈrɪvər",
+    "ukphone": "ðə ˌjeləʊ ˈrɪvə(r)"
+  },
+  {
+    "name": "the Yangtze River",
+    "trans": [
+      "长江"
+    ],
+    "usphone": "ðə ˌjæŋktsi ˈrɪvər",
+    "ukphone": "ðə ˌjæŋktsi ˈrɪvə(r)"
+  },
+  {
+    "name": "the Three Gorges",
+    "trans": [
+      "三峡"
+    ],
+    "usphone": "ðə ˌθriː ˈɡɔːrdʒɪz",
+    "ukphone": "ðə ˌθriː ˈɡɔːdʒɪz"
+  },
+  {
+    "name": "Mount Tai",
+    "trans": [
+      "泰山"
+    ],
+    "usphone": "ˌmaʊnt ˈtaɪ",
+    "ukphone": "ˌmaʊnt ˈtaɪ"
+  },
+  {
+    "name": "Mount Huangshan",
+    "trans": [
+      "黄山"
+    ],
+    "usphone": "ˌmaʊnt ˌhwɑːŋˈʃɑːn",
+    "ukphone": "ˌmaʊnt ˌhwæŋˈʃæn"
+  },
+  {
+    "name": "the Dujiangyan Irrigation System",
+    "trans": [
+      "都江堰水利工程"
+    ],
+    "usphone": "ðə duːdʒjɑːŋˌjɑːn ɪrɪɡeɪʃn ˈsɪstəm",
+    "ukphone": "ðə duːdʒjæŋˌjæn ɪrɪɡeɪʃn ˈsɪstəm"
+  },
+  {
+    "name": "Hukou Waterfall",
+    "trans": [
+      "壶口瀑布"
+    ],
+    "usphone": "huːˌkoʊ ˈwɔːtərfɔːl",
+    "ukphone": "huːˌkəʊ ˈwɔːtəfɔːl"
+  },
+  {
+    "name": "Poyang Lake",
+    "trans": [
+      "鄱阳湖"
+    ],
+    "usphone": "poʊˌjɑːŋ ˈleɪk",
+    "ukphone": "pəʊˌjæŋ ˈleɪk"
+  },
+  {
+    "name": "Qinghai Lake",
+    "trans": [
+      "青海湖"
+    ],
+    "usphone": "tʃɪŋˌhaɪ ˈleɪk",
+    "ukphone": "tʃɪŋˌhaɪ ˈleɪk"
+  },
+  {
+    "name": "scenic spot",
+    "trans": [
+      "景点；风景名胜"
+    ],
+    "usphone": "ˌsiːnɪk ˈspɑːt",
+    "ukphone": "ˌsiːnɪk ˈspɒt"
+  },
+  {
+    "name": "place of interest",
+    "trans": [
+      "名胜；景点"
+    ],
+    "usphone": "ˌpleɪs əv ˈɪntrəst",
+    "ukphone": "ˌpleɪs əv ˈɪntrəst"
+  },
+  {
+    "name": "tourist attraction",
+    "trans": [
+      "旅游景点"
+    ],
+    "usphone": "ˌtʊrɪst əˈtrækʃn",
+    "ukphone": "ˌtʊərɪst əˈtrækʃn"
+  },
+  {
+    "name": "world heritage site",
+    "trans": [
+      "世界遗产（地）"
+    ],
+    "usphone": "ˌwɜːrld herɪtɪdʒ ˈsaɪt",
+    "ukphone": "ˌwɜːld herɪtɪdʒ ˈsaɪt"
+  },
+  {
+    "name": "intangible cultural heritage",
+    "trans": [
+      "非物质文化遗产"
+    ],
+    "usphone": "ɪnˌtændʒəbl kʌltʃərəl ˈherɪtɪdʒ",
+    "ukphone": "ɪnˌtændʒəbl kʌltʃərəl ˈherɪtɪdʒ"
+  },
+  {
+    "name": "cultural heritage",
+    "trans": [
+      "文化遗产"
+    ],
+    "usphone": "ˌkʌltʃərəl ˈherɪtɪdʒ",
+    "ukphone": "ˌkʌltʃərəl ˈherɪtɪdʒ"
+  },
+  {
+    "name": "palace",
+    "trans": [
+      "n. 宫殿"
+    ],
+    "usphone": "ˈpæləs",
+    "ukphone": "ˈpæləs"
+  },
+  {
+    "name": "temple",
+    "trans": [
+      "n. 寺庙；庙宇"
+    ],
+    "usphone": "ˈtempl",
+    "ukphone": "ˈtempl"
+  },
+  {
+    "name": "pagoda",
+    "trans": [
+      "n. 宝塔；佛塔"
+    ],
+    "usphone": "pəˈɡoʊdə",
+    "ukphone": "pəˈɡəʊdə"
+  },
+  {
+    "name": "pavilion",
+    "trans": [
+      "n. 亭子；（展览会的）馆"
+    ],
+    "usphone": "pəˈvɪliən",
+    "ukphone": "pəˈvɪljən"
+  },
+  {
+    "name": "grotto",
+    "trans": [
+      "n. 石窟；洞穴"
+    ],
+    "usphone": "ˈɡrɑːtoʊ",
+    "ukphone": "ˈɡrɒtəʊ"
+  },
+  {
+    "name": "mural",
+    "trans": [
+      "n. 壁画"
+    ],
+    "usphone": "ˈmjʊərəl",
+    "ukphone": "ˈmjʊərəl"
+  },
+  {
+    "name": "statue",
+    "trans": [
+      "n. 雕像；塑像"
+    ],
+    "usphone": "ˈstætʃuː",
+    "ukphone": "ˈstætʃuː"
+  },
+  {
+    "name": "city wall",
+    "trans": [
+      "城墙"
+    ],
+    "usphone": "ˌsɪti ˈwɔːl",
+    "ukphone": "ˌsɪti ˈwɔːl"
+  },
+  {
+    "name": "watchtower",
+    "trans": [
+      "n. 瞭望塔；烽火台"
+    ],
+    "usphone": "ˈwɑːtʃtaʊər",
+    "ukphone": "ˈwɒtʃtaʊə(r)"
+  },
+  {
+    "name": "courtyard",
+    "trans": [
+      "n. 院子；庭院"
+    ],
+    "usphone": "ˈkɔːrtjɑːrd",
+    "ukphone": "ˈkɔːtjɑːd"
+  },
+  {
+    "name": "courtyard house",
+    "trans": [
+      "四合院"
+    ],
+    "usphone": "ˌkɔːrtjɑːrd ˈhaʊs",
+    "ukphone": "ˌkɔːtjɑːd ˈhaʊs"
+  },
+  {
+    "name": "hutong",
+    "trans": [
+      "n. 胡同"
+    ],
+    "usphone": "ˌhuːˈtɔːŋ",
+    "ukphone": "ˌhuːˈtɒŋ"
+  },
+  {
+    "name": "alley",
+    "trans": [
+      "n. 小巷；胡同"
+    ],
+    "usphone": "ˈæli",
+    "ukphone": "ˈæli"
+  },
+  {
+    "name": "tulou",
+    "trans": [
+      "n. 土楼"
+    ],
+    "usphone": "ˌtuːˈloʊ",
+    "ukphone": "ˌtuːˈləʊ"
+  },
+  {
+    "name": "stone lion",
+    "trans": [
+      "石狮子"
+    ],
+    "usphone": "ˌstoʊn ˈlaɪən",
+    "ukphone": "ˌstəʊn ˈlaɪən"
+  },
+  {
+    "name": "ancient town",
+    "trans": [
+      "古镇"
+    ],
+    "usphone": "ˌeɪnʃənt ˈtaʊn",
+    "ukphone": "ˌeɪnʃənt ˈtaʊn"
+  },
+  {
+    "name": "ancient architecture",
+    "trans": [
+      "古建筑"
+    ],
+    "usphone": "ˌeɪnʃənt ˈɑːrkɪtektʃər",
+    "ukphone": "ˌeɪnʃənt ˈɑːkɪtektʃə(r)"
+  },
+  {
+    "name": "wooden structure",
+    "trans": [
+      "木结构"
+    ],
+    "usphone": "ˌwʊdn ˈstrʌktʃər",
+    "ukphone": "ˌwʊdn ˈstrʌktʃə(r)"
+  },
+  {
+    "name": "arch bridge",
+    "trans": [
+      "拱桥"
+    ],
+    "usphone": "ˌɑːrtʃ ˈbrɪdʒ",
+    "ukphone": "ˌɑːtʃ ˈbrɪdʒ"
+  },
+  {
+    "name": "rice terrace",
+    "trans": [
+      "梯田"
+    ],
+    "usphone": "ˌraɪs ˈterəs",
+    "ukphone": "ˌraɪs ˈterəs"
+  },
+  {
+    "name": "karst",
+    "trans": [
+      "n. 喀斯特地貌；岩溶"
+    ],
+    "usphone": "kɑːrst",
+    "ukphone": "kɑːst"
+  },
+  {
+    "name": "stilt house",
+    "trans": [
+      "吊脚楼；高脚屋"
+    ],
+    "usphone": "ˌstɪlt ˈhaʊs",
+    "ukphone": "ˌstɪlt ˈhaʊs"
+  },
+  {
+    "name": "well-preserved",
+    "trans": [
+      "adj. 保存完好的"
+    ],
+    "usphone": "ˌwel prɪˈzɜːrvd",
+    "ukphone": "ˌwel prɪˈzɜːvd"
+  },
+  {
+    "name": "magnificent",
+    "trans": [
+      "adj. 宏伟的；壮丽的"
+    ],
+    "usphone": "mæɡˈnɪfɪsnt",
+    "ukphone": "mæɡˈnɪfɪsnt"
+  },
+  {
+    "name": "attract visitors",
+    "trans": [
+      "吸引游客"
+    ],
+    "usphone": "əˌtrækt ˈvɪzɪtərz",
+    "ukphone": "əˌtrækt ˈvɪzɪtəz"
+  },
+  {
+    "name": "giant panda",
+    "trans": [
+      "大熊猫"
+    ],
+    "usphone": "ˌdʒaɪənt ˈpændə",
+    "ukphone": "ˌdʒaɪənt ˈpændə"
+  },
+  {
+    "name": "bamboo",
+    "trans": [
+      "n. 竹子"
+    ],
+    "usphone": "ˌbæmˈbuː",
+    "ukphone": "ˌbæmˈbuː"
+  },
+  {
+    "name": "lotus",
+    "trans": [
+      "n. 荷花；莲花"
+    ],
+    "usphone": "ˈloʊtəs",
+    "ukphone": "ˈləʊtəs"
+  },
+  {
+    "name": "peony",
+    "trans": [
+      "n. 牡丹"
+    ],
+    "usphone": "ˈpiːəni",
+    "ukphone": "ˈpiːəni"
+  },
+  {
+    "name": "plum blossom",
+    "trans": [
+      "梅花"
+    ],
+    "usphone": "ˌplʌm ˈblɑːsəm",
+    "ukphone": "ˌplʌm ˈblɒsəm"
+  },
+  {
+    "name": "orchid",
+    "trans": [
+      "n. 兰花"
+    ],
+    "usphone": "ˈɔːrkɪd",
+    "ukphone": "ˈɔːkɪd"
+  },
+  {
+    "name": "chrysanthemum",
+    "trans": [
+      "n. 菊花"
+    ],
+    "usphone": "krɪˈzænθəməm",
+    "ukphone": "krɪˈzænθəməm"
+  },
+  {
+    "name": "pine tree",
+    "trans": [
+      "松树"
+    ],
+    "usphone": "ˌpaɪn ˈtriː",
+    "ukphone": "ˌpaɪn ˈtriː"
+  },
+  {
+    "name": "dragon",
+    "trans": [
+      "n. 龙"
+    ],
+    "usphone": "ˈdræɡən",
+    "ukphone": "ˈdræɡən"
+  },
+  {
+    "name": "phoenix",
+    "trans": [
+      "n. 凤凰"
+    ],
+    "usphone": "ˈfiːnɪks",
+    "ukphone": "ˈfiːnɪks"
+  },
+  {
+    "name": "crane",
+    "trans": [
+      "n. 鹤；起重机"
+    ],
+    "usphone": "kreɪn",
+    "ukphone": "kreɪn"
+  },
+  {
+    "name": "national treasure",
+    "trans": [
+      "国宝"
+    ],
+    "usphone": "ˌnæʃnəl ˈtreʒər",
+    "ukphone": "ˌnæʃnəl ˈtreʒə(r)"
+  },
+  {
+    "name": "natural scenery",
+    "trans": [
+      "自然风光"
+    ],
+    "usphone": "ˌnætʃrəl ˈsiːnəri",
+    "ukphone": "ˌnætʃrəl ˈsiːnəri"
+  },
+  {
+    "name": "mountainous",
+    "trans": [
+      "adj. 多山的"
+    ],
+    "usphone": "ˈmaʊntənəs",
+    "ukphone": "ˈmaʊntənəs"
+  },
+  {
+    "name": "plateau",
+    "trans": [
+      "n. 高原"
+    ],
+    "usphone": "plæˈtoʊ",
+    "ukphone": "ˈplætəʊ"
+  },
+  {
+    "name": "basin",
+    "trans": [
+      "n. 盆地；流域；盆"
+    ],
+    "usphone": "ˈbeɪsn",
+    "ukphone": "ˈbeɪsn"
+  },
+  {
+    "name": "plain",
+    "trans": [
+      "n. 平原",
+      "adj. 朴素的；清楚的"
+    ],
+    "usphone": "pleɪn",
+    "ukphone": "pleɪn"
+  },
+  {
+    "name": "desert",
+    "trans": [
+      "n. 沙漠"
+    ],
+    "usphone": "ˈdezərt",
+    "ukphone": "ˈdezət"
+  },
+  {
+    "name": "delta",
+    "trans": [
+      "n. 三角洲"
+    ],
+    "usphone": "ˈdeltə",
+    "ukphone": "ˈdeltə"
+  },
+  {
+    "name": "wetland",
+    "trans": [
+      "n. 湿地"
+    ],
+    "usphone": "ˈwetlənd",
+    "ukphone": "ˈwetlənd"
+  },
+  {
+    "name": "tributary",
+    "trans": [
+      "n. 支流"
+    ],
+    "usphone": "ˈtrɪbjəteri",
+    "ukphone": "ˈtrɪbjʊtəri"
+  },
+  {
+    "name": "the Qinghai-Tibet Plateau",
+    "trans": [
+      "青藏高原"
+    ],
+    "usphone": "ðə tʃɪŋhaɪ tɪˌbet plæˈtoʊ",
+    "ukphone": "ðə tʃɪŋhaɪ tɪˌbet ˈplætəʊ"
+  },
+  {
+    "name": "the South China Sea",
+    "trans": [
+      "南海"
+    ],
+    "usphone": "ðə ˌsaʊθ tʃaɪnə ˈsiː",
+    "ukphone": "ðə ˌsaʊθ tʃaɪnə ˈsiː"
+  },
+  {
+    "name": "Hong Kong",
+    "trans": [
+      "香港"
+    ],
+    "usphone": "ˌhɑːŋ ˈkɑːŋ",
+    "ukphone": "ˌhɒŋ ˈkɒŋ"
+  },
+  {
+    "name": "Macao",
+    "trans": [
+      "n. 澳门"
+    ],
+    "usphone": "məˈkaʊ",
+    "ukphone": "məˈkaʊ"
+  },
+  {
+    "name": "Tibet",
+    "trans": [
+      "n. 西藏"
+    ],
+    "usphone": "tɪˈbet",
+    "ukphone": "tɪˈbet"
+  },
+  {
+    "name": "Inner Mongolia",
+    "trans": [
+      "内蒙古"
+    ],
+    "usphone": "ˌɪnər mɑːŋˈɡoʊliə",
+    "ukphone": "ˌɪnə(r) mɒŋˈɡəʊliə"
+  },
+  {
+    "name": "province",
+    "trans": [
+      "n. 省"
+    ],
+    "usphone": "ˈprɑːvɪns",
+    "ukphone": "ˈprɒvɪns"
+  },
+  {
+    "name": "autonomous region",
+    "trans": [
+      "自治区"
+    ],
+    "usphone": "ɔːˌtɑːnəməs ˈriːdʒn",
+    "ukphone": "ɔːˌtɒnəməs ˈriːdʒn"
+  },
+  {
+    "name": "municipality",
+    "trans": [
+      "n. 直辖市；市政府"
+    ],
+    "usphone": "mjuːˌnɪsɪˈpæləti",
+    "ukphone": "mjuːˌnɪsɪˈpæləti"
+  },
+  {
+    "name": "special administrative region",
+    "trans": [
+      "特别行政区"
+    ],
+    "usphone": "ˌspeʃl ədmɪnɪstreɪtɪv ˈriːdʒn",
+    "ukphone": "ˌspeʃl ədmɪnɪstrətɪv ˈriːdʒn"
+  },
+  {
+    "name": "ethnic group",
+    "trans": [
+      "民族"
+    ],
+    "usphone": "ˌeθnɪk ˈɡruːp",
+    "ukphone": "ˌeθnɪk ˈɡruːp"
+  },
+  {
+    "name": "ethnic minority",
+    "trans": [
+      "少数民族"
+    ],
+    "usphone": "ˌeθnɪk maɪˈnɔːrəti",
+    "ukphone": "ˌeθnɪk maɪˈnɒrəti"
+  },
+  {
+    "name": "traditional Chinese medicine",
+    "trans": [
+      "中医；中药"
+    ],
+    "usphone": "trəˌdɪʃənl tʃaɪniːz ˈmedɪsn",
+    "ukphone": "trəˌdɪʃənl tʃaɪniːz ˈmedɪsn"
+  },
+  {
+    "name": "acupuncture",
+    "trans": [
+      "n. 针灸；针刺疗法"
+    ],
+    "usphone": "ˈækjupʌŋktʃər",
+    "ukphone": "ˈækjupʌŋktʃə(r)"
+  },
+  {
+    "name": "moxibustion",
+    "trans": [
+      "n. 艾灸"
+    ],
+    "usphone": "ˌmɑːksɪˈbʌstʃən",
+    "ukphone": "ˌmɒksɪˈbʌstʃən"
+  },
+  {
+    "name": "cupping",
+    "trans": [
+      "n. 拔罐"
+    ],
+    "usphone": "ˈkʌpɪŋ",
+    "ukphone": "ˈkʌpɪŋ"
+  },
+  {
+    "name": "herb",
+    "trans": [
+      "n. 药草；香草"
+    ],
+    "usphone": "ɜːrb",
+    "ukphone": "hɜːb"
+  },
+  {
+    "name": "herbal medicine",
+    "trans": [
+      "草药；草药疗法"
+    ],
+    "usphone": "ˌɜːrbl ˈmedɪsn",
+    "ukphone": "ˌhɜːbl ˈmedɪsn"
+  },
+  {
+    "name": "massage",
+    "trans": [
+      "n. 按摩；推拿",
+      "v. 按摩"
+    ],
+    "usphone": "məˈsɑːʒ",
+    "ukphone": "ˈmæsɑːʒ"
+  },
+  {
+    "name": "feel the pulse",
+    "trans": [
+      "把脉；诊脉"
+    ],
+    "usphone": "ˌfiːl ðə ˈpʌls",
+    "ukphone": "ˌfiːl ðə ˈpʌls"
+  },
+  {
+    "name": "remedy",
+    "trans": [
+      "n. 疗法；补救办法"
+    ],
+    "usphone": "ˈremədi",
+    "ukphone": "ˈremədi"
+  },
+  {
+    "name": "Compendium of Materia Medica",
+    "trans": [
+      "《本草纲目》"
+    ],
+    "usphone": "kəmˌpendiəm əv məˌtɪriə ˈmedɪkə",
+    "ukphone": "kəmˌpendiəm əv məˌtɪəriə ˈmedɪkə"
+  },
+  {
+    "name": "artemisinin",
+    "trans": [
+      "n. 青蒿素"
+    ],
+    "usphone": "ˌɑːrtɪˈmɪsɪnɪn",
+    "ukphone": "ˌɑːtɪˈmɪsɪnɪn"
+  },
+  {
+    "name": "public health",
+    "trans": [
+      "公共卫生"
+    ],
+    "usphone": "ˌpʌblɪk ˈhelθ",
+    "ukphone": "ˌpʌblɪk ˈhelθ"
+  },
+  {
+    "name": "medical insurance",
+    "trans": [
+      "医疗保险"
+    ],
+    "usphone": "ˌmedɪkl ɪnˈʃʊrəns",
+    "ukphone": "ˌmedɪkl ɪnˈʃʊərəns"
+  },
+  {
+    "name": "physical fitness",
+    "trans": [
+      "身体健康；体能"
+    ],
+    "usphone": "ˌfɪzɪkl ˈfɪtnəs",
+    "ukphone": "ˌfɪzɪkl ˈfɪtnəs"
+  },
+  {
+    "name": "rural revitalization",
+    "trans": [
+      "乡村振兴"
+    ],
+    "usphone": "ˌrʊrəl ˌriːˌvaɪtələˈzeɪʃn",
+    "ukphone": "ˌrʊərəl ˌriːˌvaɪtəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "rural area",
+    "trans": [
+      "农村地区"
+    ],
+    "usphone": "ˌrʊrəl ˈeriə",
+    "ukphone": "ˌrʊərəl ˈeəriə"
+  },
+  {
+    "name": "poverty alleviation",
+    "trans": [
+      "扶贫；脱贫"
+    ],
+    "usphone": "ˌpɑːvərti əˌliːviˈeɪʃn",
+    "ukphone": "ˌpɒvəti əˌliːviˈeɪʃn"
+  },
+  {
+    "name": "lift people out of poverty",
+    "trans": [
+      "使人们脱贫"
+    ],
+    "usphone": "ˌlɪft piːpl aʊt əv ˈpɑːvərti",
+    "ukphone": "ˌlɪft piːpl aʊt əv ˈpɒvəti"
+  },
+  {
+    "name": "migrant worker",
+    "trans": [
+      "农民工；外来务工人员"
+    ],
+    "usphone": "ˌmaɪɡrənt ˈwɜːrkər",
+    "ukphone": "ˌmaɪɡrənt ˈwɜːkə(r)"
+  },
+  {
+    "name": "left-behind children",
+    "trans": [
+      "留守儿童"
+    ],
+    "usphone": "left bɪˌhaɪnd ˈtʃɪldrən",
+    "ukphone": "left bɪˌhaɪnd ˈtʃɪldrən"
+  },
+  {
+    "name": "urbanization",
+    "trans": [
+      "n. 城市化；城镇化"
+    ],
+    "usphone": "ˌɜːrbənəˈzeɪʃn",
+    "ukphone": "ˌɜːbənaɪˈzeɪʃn"
+  },
+  {
+    "name": "aging population",
+    "trans": [
+      "老龄化人口；人口老龄化"
+    ],
+    "usphone": "ˌeɪdʒɪŋ ˌpɑːpjuˈleɪʃn",
+    "ukphone": "ˌeɪdʒɪŋ ˌpɒpjuˈleɪʃn"
+  },
+  {
+    "name": "senior citizen",
+    "trans": [
+      "老年人"
+    ],
+    "usphone": "ˌsiːnjər ˈsɪtɪzn",
+    "ukphone": "ˌsiːniə(r) ˈsɪtɪzn"
+  },
+  {
+    "name": "elderly care",
+    "trans": [
+      "养老；老年人照料"
+    ],
+    "usphone": "ˌeldərli ˈker",
+    "ukphone": "ˌeldəli ˈkeə(r)"
+  },
+  {
+    "name": "social security",
+    "trans": [
+      "社会保障"
+    ],
+    "usphone": "ˌsoʊʃl sɪˈkjʊrəti",
+    "ukphone": "ˌsəʊʃl sɪˈkjʊərəti"
+  },
+  {
+    "name": "compulsory education",
+    "trans": [
+      "义务教育"
+    ],
+    "usphone": "kəmˌpʌlsəri ˌedʒuˈkeɪʃn",
+    "ukphone": "kəmˌpʌlsəri ˌedjuˈkeɪʃn"
+  },
+  {
+    "name": "vocational education",
+    "trans": [
+      "职业教育"
+    ],
+    "usphone": "voʊˌkeɪʃənl ˌedʒuˈkeɪʃn",
+    "ukphone": "vəʊˌkeɪʃənl ˌedjuˈkeɪʃn"
+  },
+  {
+    "name": "college entrance examination",
+    "trans": [
+      "高考"
+    ],
+    "usphone": "ˌkɑːlɪdʒ entrəns ɪɡˌzæmɪˈneɪʃn",
+    "ukphone": "ˌkɒlɪdʒ entrəns ɪɡˌzæmɪˈneɪʃn"
+  },
+  {
+    "name": "enrollment",
+    "trans": [
+      "n. 招生；入学人数"
+    ],
+    "usphone": "ɪnˈroʊlmənt",
+    "ukphone": "ɪnˈrəʊlmənt"
+  },
+  {
+    "name": "tuition",
+    "trans": [
+      "n. 学费；教学"
+    ],
+    "usphone": "tuˈɪʃn",
+    "ukphone": "tjuˈɪʃn"
+  },
+  {
+    "name": "equal access to education",
+    "trans": [
+      "平等受教育的机会"
+    ],
+    "usphone": "ˌiːkwəl ækses tə ˌedʒuˈkeɪʃn",
+    "ukphone": "ˌiːkwəl ækses tə ˌedjuˈkeɪʃn"
+  },
+  {
+    "name": "public library",
+    "trans": [
+      "公共图书馆"
+    ],
+    "usphone": "ˌpʌblɪk ˈlaɪbreri",
+    "ukphone": "ˌpʌblɪk ˈlaɪbrəri"
+  },
+  {
+    "name": "community canteen",
+    "trans": [
+      "社区食堂"
+    ],
+    "usphone": "kəˌmjuːnəti kænˈtiːn",
+    "ukphone": "kəˌmjuːnəti kænˈtiːn"
+  },
+  {
+    "name": "convenience store",
+    "trans": [
+      "便利店"
+    ],
+    "usphone": "kənˌviːniəns ˈstɔːr",
+    "ukphone": "kənˌviːniəns ˈstɔː(r)"
+  },
+  {
+    "name": "living standard",
+    "trans": [
+      "生活水平"
+    ],
+    "usphone": "ˌlɪvɪŋ ˈstændərd",
+    "ukphone": "ˌlɪvɪŋ ˈstændəd"
+  },
+  {
+    "name": "quality of life",
+    "trans": [
+      "生活质量"
+    ],
+    "usphone": "ˌkwɑːləti əv ˈlaɪf",
+    "ukphone": "ˌkwɒləti əv ˈlaɪf"
+  },
+  {
+    "name": "sense of happiness",
+    "trans": [
+      "幸福感"
+    ],
+    "usphone": "ˌsens əv ˈhæpinəs",
+    "ukphone": "ˌsens əv ˈhæpinəs"
+  },
+  {
+    "name": "common prosperity",
+    "trans": [
+      "共同富裕"
+    ],
+    "usphone": "ˌkɑːmən prɑːˈsperəti",
+    "ukphone": "ˌkɒmən prɒˈsperəti"
+  },
+  {
+    "name": "moderately prosperous society",
+    "trans": [
+      "小康社会"
+    ],
+    "usphone": "ˌmɑːdərətli prɑːspərəs səˈsaɪəti",
+    "ukphone": "ˌmɒdərətli prɒspərəs səˈsaɪəti"
+  },
+  {
+    "name": "well-off",
+    "trans": [
+      "adj. 富裕的；小康的"
+    ],
+    "usphone": "ˌwel ˈɔːf",
+    "ukphone": "ˌwel ˈɒf"
+  },
+  {
+    "name": "employment",
+    "trans": [
+      "n. 就业；雇用"
+    ],
+    "usphone": "ɪmˈplɔɪmənt",
+    "ukphone": "ɪmˈplɔɪmənt"
+  },
+  {
+    "name": "volunteer",
+    "trans": [
+      "n. 志愿者",
+      "v. 自愿（做）"
+    ],
+    "usphone": "ˌvɑːlənˈtɪr",
+    "ukphone": "ˌvɒlənˈtɪə(r)"
+  },
+  {
+    "name": "low-carbon",
+    "trans": [
+      "adj. 低碳的"
+    ],
+    "usphone": "ˌloʊ ˈkɑːrbən",
+    "ukphone": "ˌləʊ ˈkɑːbən"
+  },
+  {
+    "name": "carbon neutrality",
+    "trans": [
+      "碳中和"
+    ],
+    "usphone": "ˌkɑːrbən nuːˈtræləti",
+    "ukphone": "ˌkɑːbən njuːˈtræləti"
+  },
+  {
+    "name": "environmental protection",
+    "trans": [
+      "环境保护"
+    ],
+    "usphone": "ɪnvaɪrənˌmentl prəˈtekʃn",
+    "ukphone": "ɪnvaɪrənˌmentl prəˈtekʃn"
+  },
+  {
+    "name": "sustainable development",
+    "trans": [
+      "可持续发展"
+    ],
+    "usphone": "səˌsteɪnəbl dɪˈveləpmənt",
+    "ukphone": "səˌsteɪnəbl dɪˈveləpmənt"
+  },
+  {
+    "name": "food security",
+    "trans": [
+      "粮食安全"
+    ],
+    "usphone": "ˌfuːd sɪˈkjʊrəti",
+    "ukphone": "ˌfuːd sɪˈkjʊərəti"
+  },
+  {
+    "name": "hybrid rice",
+    "trans": [
+      "杂交水稻"
+    ],
+    "usphone": "ˌhaɪbrɪd ˈraɪs",
+    "ukphone": "ˌhaɪbrɪd ˈraɪs"
+  },
+  {
+    "name": "resource-saving",
+    "trans": [
+      "adj. 节约资源的"
+    ],
+    "usphone": "ˈriːsɔːrs seɪvɪŋ",
+    "ukphone": "rɪˈzɔːs seɪvɪŋ"
+  },
+  {
+    "name": "Clean Plate Campaign",
+    "trans": [
+      "光盘行动"
+    ],
+    "usphone": "ˌkliːn pleɪt kæmˈpeɪn",
+    "ukphone": "ˌkliːn pleɪt kæmˈpeɪn"
+  },
+  {
+    "name": "traffic congestion",
+    "trans": [
+      "交通拥堵"
+    ],
+    "usphone": "ˌtræfɪk kənˈdʒestʃn",
+    "ukphone": "ˌtræfɪk kənˈdʒestʃn"
+  },
+  {
+    "name": "reform and opening-up",
+    "trans": [
+      "改革开放"
+    ],
+    "usphone": "rɪˌfɔːrm ən ˌoʊpənɪŋ ˈʌp",
+    "ukphone": "rɪˌfɔːm ən ˌəʊpənɪŋ ˈʌp"
+  },
+  {
+    "name": "the Belt and Road Initiative",
+    "trans": [
+      "“一带一路”倡议"
+    ],
+    "usphone": "ðə ˌbelt ən ˌroʊd ɪˈnɪʃətɪv",
+    "ukphone": "ðə ˌbelt ən ˌrəʊd ɪˈnɪʃətɪv"
+  },
+  {
+    "name": "market economy",
+    "trans": [
+      "市场经济"
+    ],
+    "usphone": "ˌmɑːrkɪt ɪˈkɑːnəmi",
+    "ukphone": "ˌmɑːkɪt ɪˈkɒnəmi"
+  },
+  {
+    "name": "the real economy",
+    "trans": [
+      "实体经济"
+    ],
+    "usphone": "ðə ˌriːəl ɪˈkɑːnəmi",
+    "ukphone": "ðə ˌriːəl ɪˈkɒnəmi"
+  },
+  {
+    "name": "the sharing economy",
+    "trans": [
+      "共享经济"
+    ],
+    "usphone": "ðə ˌʃerɪŋ ɪˈkɑːnəmi",
+    "ukphone": "ðə ˌʃeərɪŋ ɪˈkɒnəmi"
+  },
+  {
+    "name": "economic globalization",
+    "trans": [
+      "经济全球化"
+    ],
+    "usphone": "ekəˌnɑːmɪk ˌɡloʊbələˈzeɪʃn",
+    "ukphone": "iːkəˌnɒmɪk ˌɡləʊbəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "foreign trade",
+    "trans": [
+      "对外贸易"
+    ],
+    "usphone": "ˌfɔːrən ˈtreɪd",
+    "ukphone": "ˌfɒrən ˈtreɪd"
+  },
+  {
+    "name": "domestic demand",
+    "trans": [
+      "内需；国内需求"
+    ],
+    "usphone": "dəˌmestɪk dɪˈmænd",
+    "ukphone": "dəˌmestɪk dɪˈmɑːnd"
+  },
+  {
+    "name": "high-quality development",
+    "trans": [
+      "高质量发展"
+    ],
+    "usphone": "haɪ ˌkwɑːləti dɪˈveləpmənt",
+    "ukphone": "haɪ ˌkwɒləti dɪˈveləpmənt"
+  },
+  {
+    "name": "innovation",
+    "trans": [
+      "n. 创新；新方法"
+    ],
+    "usphone": "ˌɪnəˈveɪʃn",
+    "ukphone": "ˌɪnəˈveɪʃn"
+  },
+  {
+    "name": "e-commerce",
+    "trans": [
+      "n. 电子商务"
+    ],
+    "usphone": "ˈiː kɑːmɜːrs",
+    "ukphone": "ˈiː kɒmɜːs"
+  },
+  {
+    "name": "online shopping",
+    "trans": [
+      "网购；网上购物"
+    ],
+    "usphone": "ɑːnˌlaɪn ˈʃɑːpɪŋ",
+    "ukphone": "ɒnˌlaɪn ˈʃɒpɪŋ"
+  },
+  {
+    "name": "mobile payment",
+    "trans": [
+      "移动支付"
+    ],
+    "usphone": "ˌmoʊbl ˈpeɪmənt",
+    "ukphone": "ˌməʊbaɪl ˈpeɪmənt"
+  },
+  {
+    "name": "scan the QR code",
+    "trans": [
+      "扫二维码"
+    ],
+    "usphone": "ˌskæn ðə kjuː ɑːr ˈkoʊd",
+    "ukphone": "ˌskæn ðə kjuː ɑː(r) ˈkəʊd"
+  },
+  {
+    "name": "express delivery",
+    "trans": [
+      "快递"
+    ],
+    "usphone": "ɪkˌspres dɪˈlɪvəri",
+    "ukphone": "ɪkˌspres dɪˈlɪvəri"
+  },
+  {
+    "name": "food delivery",
+    "trans": [
+      "外卖；送餐服务"
+    ],
+    "usphone": "ˌfuːd dɪˈlɪvəri",
+    "ukphone": "ˌfuːd dɪˈlɪvəri"
+  },
+  {
+    "name": "bike-sharing",
+    "trans": [
+      "n. 共享单车"
+    ],
+    "usphone": "ˈbaɪk ʃerɪŋ",
+    "ukphone": "ˈbaɪk ʃeərɪŋ"
+  },
+  {
+    "name": "livestreaming",
+    "trans": [
+      "n. 直播"
+    ],
+    "usphone": "ˈlaɪvstriːmɪŋ",
+    "ukphone": "ˈlaɪvstriːmɪŋ"
+  },
+  {
+    "name": "short video",
+    "trans": [
+      "短视频"
+    ],
+    "usphone": "ˌʃɔːrt ˈvɪdioʊ",
+    "ukphone": "ˌʃɔːt ˈvɪdiəʊ"
+  },
+  {
+    "name": "social media",
+    "trans": [
+      "社交媒体"
+    ],
+    "usphone": "ˌsoʊʃl ˈmiːdiə",
+    "ukphone": "ˌsəʊʃl ˈmiːdiə"
+  },
+  {
+    "name": "smart phone",
+    "trans": [
+      "智能手机"
+    ],
+    "usphone": "ˌsmɑːrt ˈfoʊn",
+    "ukphone": "ˌsmɑːt ˈfəʊn"
+  },
+  {
+    "name": "high-speed rail",
+    "trans": [
+      "高铁"
+    ],
+    "usphone": "ˌhaɪ spiːd ˈreɪl",
+    "ukphone": "ˌhaɪ spiːd ˈreɪl"
+  },
+  {
+    "name": "high-speed train",
+    "trans": [
+      "高铁列车；高速列车"
+    ],
+    "usphone": "ˌhaɪ spiːd ˈtreɪn",
+    "ukphone": "ˌhaɪ spiːd ˈtreɪn"
+  },
+  {
+    "name": "new energy vehicle",
+    "trans": [
+      "新能源汽车"
+    ],
+    "usphone": "ˌnuː enərdʒi ˈviːəkl",
+    "ukphone": "ˌnjuː enədʒi ˈviːəkl"
+  },
+  {
+    "name": "electric vehicle",
+    "trans": [
+      "电动汽车"
+    ],
+    "usphone": "ɪˌlektrɪk ˈviːəkl",
+    "ukphone": "ɪˌlektrɪk ˈviːəkl"
+  },
+  {
+    "name": "infrastructure",
+    "trans": [
+      "n. 基础设施"
+    ],
+    "usphone": "ˈɪnfrəstrʌktʃər",
+    "ukphone": "ˈɪnfrəstrʌktʃə(r)"
+  },
+  {
+    "name": "artificial intelligence",
+    "trans": [
+      "人工智能"
+    ],
+    "usphone": "ɑːrtɪˌfɪʃl ɪnˈtelɪdʒəns",
+    "ukphone": "ɑːtɪˌfɪʃl ɪnˈtelɪdʒəns"
+  },
+  {
+    "name": "cloud computing",
+    "trans": [
+      "云计算"
+    ],
+    "usphone": "ˌklaʊd kəmˈpjuːtɪŋ",
+    "ukphone": "ˌklaʊd kəmˈpjuːtɪŋ"
+  },
+  {
+    "name": "big data",
+    "trans": [
+      "大数据"
+    ],
+    "usphone": "ˌbɪɡ ˈdeɪtə",
+    "ukphone": "ˌbɪɡ ˈdeɪtə"
+  },
+  {
+    "name": "5G network",
+    "trans": [
+      "5G 网络"
+    ],
+    "usphone": "faɪv ˌdʒiː ˈnetwɜːrk",
+    "ukphone": "faɪv ˌdʒiː ˈnetwɜːk"
+  },
+  {
+    "name": "space station",
+    "trans": [
+      "空间站；太空站"
+    ],
+    "usphone": "ˈspeɪs steɪʃn",
+    "ukphone": "ˈspeɪs steɪʃn"
+  },
+  {
+    "name": "Tiangong Space Station",
+    "trans": [
+      "天宫空间站"
+    ],
+    "usphone": "tjenˌɡʊŋ speɪs ˈsteɪʃn",
+    "ukphone": "tjenˌɡʊŋ speɪs ˈsteɪʃn"
+  },
+  {
+    "name": "manned spaceflight",
+    "trans": [
+      "载人航天"
+    ],
+    "usphone": "ˌmænd ˈspeɪsˌflaɪt",
+    "ukphone": "ˌmænd ˈspeɪsflaɪt"
+  },
+  {
+    "name": "astronaut",
+    "trans": [
+      "n. 宇航员；航天员"
+    ],
+    "usphone": "ˈæstrənɔːt",
+    "ukphone": "ˈæstrənɔːt"
+  },
+  {
+    "name": "lunar exploration",
+    "trans": [
+      "月球探测；探月"
+    ],
+    "usphone": "ˌluːnər ˌekspləˈreɪʃn",
+    "ukphone": "ˌluːnə(r) ˌekspləˈreɪʃn"
+  },
+  {
+    "name": "satellite",
+    "trans": [
+      "n. 卫星"
+    ],
+    "usphone": "ˈsætəlaɪt",
+    "ukphone": "ˈsætəlaɪt"
+  },
+  {
+    "name": "BeiDou Navigation Satellite System",
+    "trans": [
+      "北斗卫星导航系统"
+    ],
+    "usphone": "beɪˌdoʊ nævɪɡeɪʃn sætəlaɪt ˈsɪstəm",
+    "ukphone": "beɪˌdəʊ nævɪɡeɪʃn sætəlaɪt ˈsɪstəm"
+  },
+  {
+    "name": "the South-to-North Water Diversion Project",
+    "trans": [
+      "南水北调工程"
+    ],
+    "usphone": "ðə saʊθ tə ˌnɔːrθ wɔːtər daɪvɜːrʒn ˈprɑːdʒekt",
+    "ukphone": "ðə saʊθ tə ˌnɔːθ wɔːtə(r) daɪvɜːʃn ˈprɒdʒekt"
+  },
+  {
+    "name": "Hong Kong-Zhuhai-Macao Bridge",
+    "trans": [
+      "港珠澳大桥"
+    ],
+    "usphone": "ˌhɑːŋ kɑːŋ ˌdʒuːhaɪ məˌkaʊ ˈbrɪdʒ",
+    "ukphone": "ˌhɒŋ kɒŋ ˌdʒuːhaɪ məˌkaʊ ˈbrɪdʒ"
+  },
+  {
+    "name": "Greater Bay Area",
+    "trans": [
+      "（粤港澳）大湾区"
+    ],
+    "usphone": "ˌɡreɪtər beɪ ˈeriə",
+    "ukphone": "ˌɡreɪtə beɪ ˈeəriə"
+  },
+  {
+    "name": "state-owned enterprise",
+    "trans": [
+      "国有企业"
+    ],
+    "usphone": "steɪtˌoʊnd ˈentərpraɪz",
+    "ukphone": "steɪtˌəʊnd ˈentəpraɪz"
+  },
+  {
+    "name": "small and micro businesses",
+    "trans": [
+      "小微企业"
+    ],
+    "usphone": "ˌsmɔːl ən maɪkroʊ ˈbɪznəsɪz",
+    "ukphone": "ˌsmɔːl ən maɪkrəʊ ˈbɪznəsɪz"
+  },
+  {
+    "name": "gross domestic product",
+    "trans": [
+      "国内生产总值（缩写 GDP）"
+    ],
+    "usphone": "ˌɡroʊs dəmestɪk ˈprɑːdʌkt",
+    "ukphone": "ˌɡrəʊs dəmestɪk ˈprɒdʌkt"
+  },
+  {
+    "name": "per capita income",
+    "trans": [
+      "人均收入"
+    ],
+    "usphone": "ˌpɜːr kæpɪtə ˈɪnkʌm",
+    "ukphone": "ˌpɜː(r) kæpɪtə ˈɪnkʌm"
+  },
+  {
+    "name": "middle-income group",
+    "trans": [
+      "中等收入群体"
+    ],
+    "usphone": "mɪdl ˌɪnkʌm ˈɡruːp",
+    "ukphone": "mɪdl ˌɪnkʌm ˈɡruːp"
+  },
+  {
+    "name": "craftsman spirit",
+    "trans": [
+      "工匠精神"
+    ],
+    "usphone": "ˌkræftsmən ˈspɪrɪt",
+    "ukphone": "ˌkrɑːftsmən ˈspɪrɪt"
+  },
+  {
+    "name": "national rejuvenation",
+    "trans": [
+      "民族复兴"
+    ],
+    "usphone": "ˌnæʃnəl rɪˌdʒuːvəˈneɪʃn",
+    "ukphone": "ˌnæʃnəl rɪˌdʒuːvəˈneɪʃn"
+  }
+]

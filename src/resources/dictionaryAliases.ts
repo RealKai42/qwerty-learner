@@ -373,6 +373,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['云原生', 'Kubernetes', 'K8s', '分布式', '全栈'], ids: ['modern-fullstack-cloud'] },
   { words: ['Git', 'Docker', '命令行'], ids: ['modern-dev-cli'] },
   { words: ['TS', 'React', 'Hooks'], ids: ['typescript-react-api'] },
+  { words: ['四级翻译', '六级翻译', '四六级翻译', '段落翻译', '中国文化', '传统文化', '二十四节气', '节气'], ids: ['cet-translation-china'] },
   { words: ['不规则动词', '过去式', '过去分词', '动词变化', '动词三态', '动词过去式'], ids: ['irregular-verbs'] },
   { words: ['动词短语', '短语动词', '固定搭配'], ids: ['phrasal-verbs-core', 'golden-collocations'] },
   { words: ['形近词', '易混词', '近形词'], ids: ['confusable-words-pairs'] },

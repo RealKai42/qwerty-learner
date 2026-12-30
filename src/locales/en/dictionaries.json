@@ -306,6 +306,10 @@
       "name": "CET phrases",
       "description": "Common phrases and collocations in CET-4 and CET-6"
     },
+    "cet-translation-china": {
+      "name": "CET translation: Chinese culture and society",
+      "description": "Festivals, food, arts, history, places and social development for the CET translation task, by topic"
+    },
     "cet6-sub": {
       "description": "Vocabulary by Subtraction: CET-6, a short list with the most common words first"
     },

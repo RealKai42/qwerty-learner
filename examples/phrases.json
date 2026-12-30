@@ -120521,11 +120521,6 @@
     "zh": "他把那根树枝从树上锯了下来。",
     "form": "sawed"
   },
-  "shave shaved shaved": {
-    "en": "He shaved before the interview.",
-    "zh": "他面试前刮了胡子。",
-    "form": "shaved"
-  },
   "learn learnt learnt": {
     "en": "I learnt to swim when I was six.",
     "zh": "我六岁时学会了游泳。",
@@ -120570,5 +120565,829 @@
     "en": "The cat leapt onto the table.",
     "zh": "猫跳到了桌子上。",
     "form": "leapt"
+  },
+  "the lunar New Year": {
+    "en": "Many people go home for the lunar New Year.",
+    "zh": "许多人回家过农历新年。"
+  },
+  "reunion dinner": {
+    "en": "The whole family sat down for the reunion dinner.",
+    "zh": "全家人坐下来吃团圆饭。"
+  },
+  "red envelope": {
+    "en": "Grandma gave me a red envelope this morning.",
+    "zh": "今天早上奶奶给了我一个红包。"
+  },
+  "New Year pictures": {
+    "en": "People put New Year pictures on their doors.",
+    "zh": "人们在门上贴年画。"
+  },
+  "Spring Festival Gala": {
+    "en": "We watched the Spring Festival Gala together.",
+    "zh": "我们一起看了春节联欢晚会。"
+  },
+  "Spring Festival travel rush": {
+    "en": "Train tickets sell fast during the Spring Festival travel rush.",
+    "zh": "春运期间，火车票卖得很快。"
+  },
+  "set off firecrackers": {
+    "en": "People set off firecrackers to welcome the new year.",
+    "zh": "人们放鞭炮迎接新年。"
+  },
+  "lantern riddle": {
+    "en": "I solved the lantern riddle and won a prize.",
+    "zh": "我猜中了灯谜，得了奖。"
+  },
+  "Qingming Festival": {
+    "en": "Families visit the tombs of their ancestors at the Qingming Festival.",
+    "zh": "清明节时，一家人去给祖先扫墓。"
+  },
+  "sweep the tomb": {
+    "en": "We go to sweep the tomb of our grandfather every spring.",
+    "zh": "我们每年春天去给爷爷扫墓。"
+  },
+  "Double Seventh Festival": {
+    "en": "The Double Seventh Festival is based on a love story.",
+    "zh": "七夕节源于一个爱情故事。"
+  },
+  "full moon": {
+    "en": "There is a full moon in the sky tonight.",
+    "zh": "今晚天上有一轮满月。"
+  },
+  "admire the moon": {
+    "en": "We sat in the garden to admire the moon.",
+    "zh": "我们坐在花园里赏月。"
+  },
+  "Double Ninth Festival": {
+    "en": "People often climb mountains on the Double Ninth Festival.",
+    "zh": "重阳节时，人们常常去登山。"
+  },
+  "Laba Festival": {
+    "en": "Many families cook a special porridge for the Laba Festival.",
+    "zh": "腊八节时，许多家庭会煮腊八粥。"
+  },
+  "Chinese zodiac": {
+    "en": "The rat comes first in the Chinese zodiac.",
+    "zh": "鼠在十二生肖中排第一。"
+  },
+  "zodiac sign": {
+    "en": "My zodiac sign is the tiger.",
+    "zh": "我属虎。"
+  },
+  "customs and traditions": {
+    "en": "Every region has its own customs and traditions.",
+    "zh": "每个地区都有自己的风俗习惯。"
+  },
+  "good fortune": {
+    "en": "Red is believed to bring good fortune.",
+    "zh": "人们相信红色会带来好运。"
+  },
+  "pray for a good harvest": {
+    "en": "Farmers gathered to pray for a good harvest.",
+    "zh": "农民们聚在一起祈求丰收。"
+  },
+  "ward off evil": {
+    "en": "People once used red paper to ward off evil.",
+    "zh": "人们过去用红纸来辟邪。"
+  },
+  "pay a New Year call": {
+    "en": "We went to pay a New Year call on our neighbors.",
+    "zh": "我们去给邻居们拜年。"
+  },
+  "the Twenty-Four Solar Terms": {
+    "en": "Farmers planned their work by the Twenty-Four Solar Terms.",
+    "zh": "农民按照二十四节气安排农活。"
+  },
+  "Start of Spring": {
+    "en": "The Start of Spring comes in early February.",
+    "zh": "立春在二月初。"
+  },
+  "Rain Water": {
+    "en": "Rain Water is the second solar term of the year.",
+    "zh": "雨水是一年中的第二个节气。"
+  },
+  "Awakening of Insects": {
+    "en": "The weather warms up after the Awakening of Insects.",
+    "zh": "惊蛰过后，天气转暖。"
+  },
+  "Spring Equinox": {
+    "en": "Day and night are equal in length at the Spring Equinox.",
+    "zh": "春分时昼夜一样长。"
+  },
+  "Grain Rain": {
+    "en": "Grain Rain is the last solar term of spring.",
+    "zh": "谷雨是春季的最后一个节气。"
+  },
+  "Start of Summer": {
+    "en": "The Start of Summer usually falls in early May.",
+    "zh": "立夏通常在五月初。"
+  },
+  "Grain Buds": {
+    "en": "Wheat begins to ripen around Grain Buds.",
+    "zh": "小满前后，麦子开始成熟。"
+  },
+  "Grain in Ear": {
+    "en": "Farmers are busy in the fields during Grain in Ear.",
+    "zh": "芒种时节，农民在田里忙碌。"
+  },
+  "Summer Solstice": {
+    "en": "The Summer Solstice is the longest day of the year.",
+    "zh": "夏至是一年中白天最长的一天。"
+  },
+  "Minor Heat": {
+    "en": "Minor Heat comes in early July.",
+    "zh": "小暑在七月初。"
+  },
+  "Major Heat": {
+    "en": "Major Heat is often the hottest time of the year.",
+    "zh": "大暑往往是一年中最热的时候。"
+  },
+  "Start of Autumn": {
+    "en": "The days are still hot after the Start of Autumn.",
+    "zh": "立秋以后，天气仍然很热。"
+  },
+  "End of Heat": {
+    "en": "The weather slowly gets cooler after the End of Heat.",
+    "zh": "处暑过后，天气慢慢转凉。"
+  },
+  "White Dew": {
+    "en": "The nights turn cool around White Dew.",
+    "zh": "白露前后，夜里转凉。"
+  },
+  "Autumn Equinox": {
+    "en": "The nights grow longer after the Autumn Equinox.",
+    "zh": "秋分过后，夜晚越来越长。"
+  },
+  "Cold Dew": {
+    "en": "Cold Dew comes in early October.",
+    "zh": "寒露在十月初。"
+  },
+  "Frost's Descent": {
+    "en": "Frost's Descent is the last solar term of autumn.",
+    "zh": "霜降是秋季的最后一个节气。"
+  },
+  "Start of Winter": {
+    "en": "Many northern families eat dumplings at the Start of Winter.",
+    "zh": "立冬时，许多北方家庭吃饺子。"
+  },
+  "Minor Snow": {
+    "en": "Minor Snow usually falls in late November.",
+    "zh": "小雪通常在十一月下旬。"
+  },
+  "Major Snow": {
+    "en": "Major Snow comes two weeks after Minor Snow.",
+    "zh": "大雪在小雪之后两周左右。"
+  },
+  "Winter Solstice": {
+    "en": "The Winter Solstice has the longest night of the year.",
+    "zh": "冬至的夜晚是一年中最长的。"
+  },
+  "Minor Cold": {
+    "en": "Minor Cold comes in early January.",
+    "zh": "小寒在一月初。"
+  },
+  "Major Cold": {
+    "en": "Major Cold is the last of the solar terms.",
+    "zh": "大寒是最后一个节气。"
+  },
+  "Chinese cuisine": {
+    "en": "Chinese cuisine is popular all over the world.",
+    "zh": "中国菜在全世界都很受欢迎。"
+  },
+  "Sichuan cuisine": {
+    "en": "Sichuan cuisine is famous for its hot and spicy dishes.",
+    "zh": "川菜以麻辣菜肴闻名。"
+  },
+  "Cantonese cuisine": {
+    "en": "Cantonese cuisine is light and fresh.",
+    "zh": "粤菜清淡鲜美。"
+  },
+  "Shandong cuisine": {
+    "en": "Seafood plays a big part in Shandong cuisine.",
+    "zh": "海鲜在鲁菜中占重要地位。"
+  },
+  "regional cuisine": {
+    "en": "Travel is a good way to taste regional cuisine.",
+    "zh": "旅行是品尝地方菜的好办法。"
+  },
+  "local specialty": {
+    "en": "You should try this local specialty.",
+    "zh": "你应该尝尝这种当地特色菜。"
+  },
+  "make dumplings": {
+    "en": "We make dumplings together on New Year's Eve.",
+    "zh": "除夕那天我们一起包饺子。"
+  },
+  "stuffed bun": {
+    "en": "I had a stuffed bun for breakfast.",
+    "zh": "我早饭吃了一个包子。"
+  },
+  "glutinous rice": {
+    "en": "This cake is made from glutinous rice.",
+    "zh": "这种糕是用糯米做的。"
+  },
+  "sticky rice": {
+    "en": "She cooked sticky rice with red beans.",
+    "zh": "她用红豆煮了糯米饭。"
+  },
+  "sticky rice dumpling": {
+    "en": "He ate a sticky rice dumpling at the Dragon Boat Festival.",
+    "zh": "端午节他吃了一个粽子。"
+  },
+  "rice cake": {
+    "en": "My aunt gave us some rice cake for the new year.",
+    "zh": "过年时姑姑给了我们一些年糕。"
+  },
+  "soybean milk": {
+    "en": "I drink a cup of soybean milk every morning.",
+    "zh": "我每天早上喝一杯豆浆。"
+  },
+  "fried dough stick": {
+    "en": "He ordered a fried dough stick and a bowl of porridge.",
+    "zh": "他点了一根油条和一碗粥。"
+  },
+  "hand-pulled noodles": {
+    "en": "Lanzhou is famous for its hand-pulled noodles.",
+    "zh": "兰州以拉面闻名。"
+  },
+  "rice noodles": {
+    "en": "People in Guilin often eat rice noodles for breakfast.",
+    "zh": "桂林人早餐常吃米粉。"
+  },
+  "Kung Pao chicken": {
+    "en": "Kung Pao chicken is cooked with peanuts.",
+    "zh": "宫保鸡丁是和花生一起炒的。"
+  },
+  "sweet and sour pork": {
+    "en": "The children love sweet and sour pork.",
+    "zh": "孩子们很喜欢吃咕噜肉。"
+  },
+  "cold dish": {
+    "en": "We ordered one cold dish and two hot dishes.",
+    "zh": "我们点了一道凉菜和两道热菜。"
+  },
+  "tea culture": {
+    "en": "Tea culture in China has a long history.",
+    "zh": "中国的茶文化历史悠久。"
+  },
+  "tea ceremony": {
+    "en": "She learned the tea ceremony from her mother.",
+    "zh": "她跟妈妈学了茶道。"
+  },
+  "Longjing tea": {
+    "en": "Longjing tea comes from Hangzhou.",
+    "zh": "龙井茶产自杭州。"
+  },
+  "tea plantation": {
+    "en": "We picked tea leaves at a tea plantation.",
+    "zh": "我们在茶园里采了茶叶。"
+  },
+  "bubble tea": {
+    "en": "She bought a cup of bubble tea after school.",
+    "zh": "放学后她买了一杯珍珠奶茶。"
+  },
+  "street food": {
+    "en": "Tourists come here to try the street food.",
+    "zh": "游客来这里品尝街头小吃。"
+  },
+  "night market": {
+    "en": "The night market opens at six.",
+    "zh": "夜市六点开始营业。"
+  },
+  "writing brush": {
+    "en": "He picked up a writing brush and wrote his name.",
+    "zh": "他拿起毛笔，写下自己的名字。"
+  },
+  "ink stick": {
+    "en": "She rubbed the ink stick slowly with some water.",
+    "zh": "她加了点水，慢慢地磨墨。"
+  },
+  "rice paper": {
+    "en": "The artist painted on rice paper.",
+    "zh": "画家在宣纸上作画。"
+  },
+  "traditional Chinese painting": {
+    "en": "He has studied traditional Chinese painting for ten years.",
+    "zh": "他学了十年国画。"
+  },
+  "ink wash painting": {
+    "en": "This ink wash painting shows a mountain in the rain.",
+    "zh": "这幅水墨画画的是雨中的山。"
+  },
+  "landscape painting": {
+    "en": "A landscape painting hangs in the hall.",
+    "zh": "大厅里挂着一幅山水画。"
+  },
+  "seal engraving": {
+    "en": "My uncle teaches seal engraving at an art school.",
+    "zh": "我叔叔在艺术学校教篆刻。"
+  },
+  "Peking Opera": {
+    "en": "My grandfather loves Peking Opera.",
+    "zh": "我爷爷很喜欢京剧。"
+  },
+  "Kunqu Opera": {
+    "en": "Kunqu Opera began in the area around Suzhou.",
+    "zh": "昆曲起源于苏州一带。"
+  },
+  "Cantonese opera": {
+    "en": "She sings Cantonese opera with her friends.",
+    "zh": "她和朋友们一起唱粤剧。"
+  },
+  "facial makeup": {
+    "en": "The red facial makeup stands for loyalty.",
+    "zh": "红色的脸谱代表忠诚。"
+  },
+  "shadow puppetry": {
+    "en": "The old man has performed shadow puppetry all his life.",
+    "zh": "这位老人演了一辈子皮影戏。"
+  },
+  "folk dance": {
+    "en": "The girls performed a folk dance on the stage.",
+    "zh": "女孩们在台上表演了民间舞蹈。"
+  },
+  "square dancing": {
+    "en": "My mother goes square dancing every evening.",
+    "zh": "我妈妈每天晚上都去跳广场舞。"
+  },
+  "Suzhou embroidery": {
+    "en": "Suzhou embroidery is known for its fine work.",
+    "zh": "苏绣以做工精细著称。"
+  },
+  "blue and white porcelain": {
+    "en": "The museum has a fine collection of blue and white porcelain.",
+    "zh": "这家博物馆收藏了许多精美的青花瓷。"
+  },
+  "jade carving": {
+    "en": "Jade carving takes great skill and patience.",
+    "zh": "玉雕需要高超的技艺和耐心。"
+  },
+  "clay figurine": {
+    "en": "He made a clay figurine of a little boy.",
+    "zh": "他捏了一个小男孩的泥人。"
+  },
+  "Tang suit": {
+    "en": "My father wore a Tang suit to the party.",
+    "zh": "我爸爸穿着唐装去参加聚会。"
+  },
+  "the game of Go": {
+    "en": "He learned the game of Go at the age of five.",
+    "zh": "他五岁学会了下围棋。"
+  },
+  "the Analects of Confucius": {
+    "en": "We read the Analects of Confucius in class.",
+    "zh": "我们在课上读《论语》。"
+  },
+  "The Art of War": {
+    "en": "The Art of War was written by Sun Tzu.",
+    "zh": "《孙子兵法》是孙武写的。"
+  },
+  "the Four Books and Five Classics": {
+    "en": "Scholars had to study the Four Books and Five Classics.",
+    "zh": "读书人必须学习四书五经。"
+  },
+  "the Book of Songs": {
+    "en": "This poem comes from the Book of Songs.",
+    "zh": "这首诗出自《诗经》。"
+  },
+  "Records of the Grand Historian": {
+    "en": "Sima Qian wrote Records of the Grand Historian.",
+    "zh": "司马迁写了《史记》。"
+  },
+  "Tang poetry": {
+    "en": "Children learn Tang poetry at an early age.",
+    "zh": "孩子们很小就学唐诗。"
+  },
+  "Dream of the Red Chamber": {
+    "en": "She has read Dream of the Red Chamber three times.",
+    "zh": "她读过三遍《红楼梦》。"
+  },
+  "Romance of the Three Kingdoms": {
+    "en": "The film is based on Romance of the Three Kingdoms.",
+    "zh": "这部电影改编自《三国演义》。"
+  },
+  "Water Margin": {
+    "en": "Water Margin tells the stories of 108 heroes.",
+    "zh": "《水浒传》讲述了一百零八位好汉的故事。"
+  },
+  "the Four Great Classical Novels": {
+    "en": "Have you read any of the Four Great Classical Novels?",
+    "zh": "四大名著你读过哪一部？"
+  },
+  "the Monkey King": {
+    "en": "The Monkey King can change into seventy-two forms.",
+    "zh": "孙悟空会七十二变。"
+  },
+  "respect the elderly": {
+    "en": "Children are taught to respect the elderly.",
+    "zh": "孩子们从小就被教导要尊敬老人。"
+  },
+  "yin and yang": {
+    "en": "A healthy body needs a balance of yin and yang.",
+    "zh": "身体健康需要阴阳平衡。"
+  },
+  "feng shui": {
+    "en": "They chose the house for its good feng shui.",
+    "zh": "他们看中这所房子的风水好。"
+  },
+  "school of thought": {
+    "en": "Confucianism is an important school of thought.",
+    "zh": "儒家是一个重要的思想流派。"
+  },
+  "Chinese character": {
+    "en": "How do you write this Chinese character?",
+    "zh": "这个汉字怎么写？"
+  },
+  "oracle bone inscriptions": {
+    "en": "The oracle bone inscriptions are over 3,000 years old.",
+    "zh": "这些甲骨文有三千多年的历史。"
+  },
+  "simplified Chinese": {
+    "en": "The book is printed in simplified Chinese.",
+    "zh": "这本书是用简体中文印的。"
+  },
+  "traditional Chinese characters": {
+    "en": "People in Hong Kong use traditional Chinese characters.",
+    "zh": "香港人使用繁体字。"
+  },
+  "ancient poem": {
+    "en": "The boy can recite this ancient poem.",
+    "zh": "这个男孩会背这首古诗。"
+  },
+  "be a symbol of": {
+    "en": "The dove is thought to be a symbol of peace.",
+    "zh": "鸽子被看作是和平的象征。"
+  },
+  "imperial examination": {
+    "en": "He passed the imperial examination at the age of thirty.",
+    "zh": "他三十岁时考中了科举。"
+  },
+  "the Shang Dynasty": {
+    "en": "This bronze pot was made in the Shang Dynasty.",
+    "zh": "这件铜器是商朝制造的。"
+  },
+  "the Zhou Dynasty": {
+    "en": "The Zhou Dynasty lasted about 800 years.",
+    "zh": "周朝持续了大约八百年。"
+  },
+  "the Qin Dynasty": {
+    "en": "The Qin Dynasty was the first to unify China.",
+    "zh": "秦朝首次统一了中国。"
+  },
+  "the Han Dynasty": {
+    "en": "Paper was improved in the Han Dynasty.",
+    "zh": "汉朝时，造纸技术得到了改进。"
+  },
+  "the Song Dynasty": {
+    "en": "Trade was very active in the Song Dynasty.",
+    "zh": "宋朝的贸易十分活跃。"
+  },
+  "the Yuan Dynasty": {
+    "en": "Marco Polo came to China during the Yuan Dynasty.",
+    "zh": "马可·波罗在元朝时来到中国。"
+  },
+  "the Ming Dynasty": {
+    "en": "The wall was rebuilt in the Ming Dynasty.",
+    "zh": "这段城墙是明朝重修的。"
+  },
+  "the Qing Dynasty": {
+    "en": "This house was built in the Qing Dynasty.",
+    "zh": "这座房子建于清朝。"
+  },
+  "the Spring and Autumn Period": {
+    "en": "Confucius lived in the Spring and Autumn Period.",
+    "zh": "孔子生活在春秋时期。"
+  },
+  "imperial court": {
+    "en": "He served as an official at the imperial court.",
+    "zh": "他曾在朝廷做官。"
+  },
+  "feudal society": {
+    "en": "Women had few rights in feudal society.",
+    "zh": "在封建社会，妇女几乎没有什么权利。"
+  },
+  "Four Great Inventions": {
+    "en": "The compass is one of the Four Great Inventions.",
+    "zh": "指南针是四大发明之一。"
+  },
+  "movable-type printing": {
+    "en": "Bi Sheng invented movable-type printing.",
+    "zh": "毕昇发明了活字印刷术。"
+  },
+  "the Maritime Silk Road": {
+    "en": "Quanzhou was a major port on the Maritime Silk Road.",
+    "zh": "泉州是海上丝绸之路的重要港口。"
+  },
+  "the Ancient Tea-Horse Road": {
+    "en": "Lijiang was an important stop on the Ancient Tea-Horse Road.",
+    "zh": "丽江是茶马古道上的重要一站。"
+  },
+  "trade route": {
+    "en": "The river was once a busy trade route.",
+    "zh": "这条河曾是一条繁忙的商路。"
+  },
+  "Zheng He's voyages": {
+    "en": "Zheng He's voyages began in 1405.",
+    "zh": "郑和下西洋始于1405年。"
+  },
+  "cultural relic": {
+    "en": "This cup is a rare cultural relic.",
+    "zh": "这个杯子是一件罕见的文物。"
+  },
+  "the Chinese nation": {
+    "en": "The Yellow River is the cradle of the Chinese nation.",
+    "zh": "黄河是中华民族的摇篮。"
+  },
+  "from generation to generation": {
+    "en": "The skill has been handed down from generation to generation.",
+    "zh": "这门手艺代代相传。"
+  },
+  "the Temple of Heaven": {
+    "en": "Emperors prayed for good harvests at the Temple of Heaven.",
+    "zh": "皇帝在天坛祈求丰收。"
+  },
+  "the Beijing Central Axis": {
+    "en": "The Beijing Central Axis is 7.8 kilometers long.",
+    "zh": "北京中轴线全长7.8公里。"
+  },
+  "the Yungang Grottoes": {
+    "en": "The Yungang Grottoes are in Datong, Shanxi.",
+    "zh": "云冈石窟位于山西大同。"
+  },
+  "the Leshan Giant Buddha": {
+    "en": "The Leshan Giant Buddha is 71 meters tall.",
+    "zh": "乐山大佛高71米。"
+  },
+  "the Classical Gardens of Suzhou": {
+    "en": "We spent two days in the Classical Gardens of Suzhou.",
+    "zh": "我们在苏州古典园林玩了两天。"
+  },
+  "the Old Town of Lijiang": {
+    "en": "Small bridges cross the streams in the Old Town of Lijiang.",
+    "zh": "丽江古城里，一座座小桥架在溪流上。"
+  },
+  "the Three Gorges": {
+    "en": "We took a boat trip through the Three Gorges.",
+    "zh": "我们乘船游览了三峡。"
+  },
+  "Mount Tai": {
+    "en": "We watched the sunrise from the top of Mount Tai.",
+    "zh": "我们在泰山顶上看了日出。"
+  },
+  "the Dujiangyan Irrigation System": {
+    "en": "The Dujiangyan Irrigation System is still in use today.",
+    "zh": "都江堰水利工程至今仍在使用。"
+  },
+  "Hukou Waterfall": {
+    "en": "Hukou Waterfall is on the Yellow River.",
+    "zh": "壶口瀑布在黄河上。"
+  },
+  "Poyang Lake": {
+    "en": "Thousands of birds spend the winter at Poyang Lake.",
+    "zh": "成千上万只鸟在鄱阳湖过冬。"
+  },
+  "Qinghai Lake": {
+    "en": "Qinghai Lake is the largest lake in China.",
+    "zh": "青海湖是中国最大的湖。"
+  },
+  "world heritage site": {
+    "en": "The old town is a world heritage site.",
+    "zh": "这座古城是世界遗产。"
+  },
+  "intangible cultural heritage": {
+    "en": "Paper-cutting is part of China's intangible cultural heritage.",
+    "zh": "剪纸是中国的非物质文化遗产。"
+  },
+  "city wall": {
+    "en": "You can ride a bike on the city wall in Xi'an.",
+    "zh": "在西安，你可以在城墙上骑自行车。"
+  },
+  "courtyard house": {
+    "en": "He grew up in an old courtyard house in Beijing.",
+    "zh": "他在北京的一座老四合院里长大。"
+  },
+  "stone lion": {
+    "en": "A stone lion stands on each side of the gate.",
+    "zh": "大门两边各立着一只石狮子。"
+  },
+  "ancient town": {
+    "en": "The ancient town lies beside a quiet river.",
+    "zh": "古镇坐落在一条安静的河边。"
+  },
+  "wooden structure": {
+    "en": "The wooden structure has stood for 900 years.",
+    "zh": "这座木结构建筑已经矗立了九百年。"
+  },
+  "arch bridge": {
+    "en": "The stone arch bridge is over 1,000 years old.",
+    "zh": "这座石拱桥有一千多年历史了。"
+  },
+  "rice terrace": {
+    "en": "Each rice terrace is filled with water in spring.",
+    "zh": "春天，每块梯田里都灌满了水。"
+  },
+  "stilt house": {
+    "en": "They live in a stilt house beside the river.",
+    "zh": "他们住在河边的一座吊脚楼里。"
+  },
+  "attract visitors": {
+    "en": "The new museum will attract visitors from abroad.",
+    "zh": "新博物馆将吸引国外的游客。"
+  },
+  "plum blossom": {
+    "en": "The plum blossom opens in the cold of winter.",
+    "zh": "梅花在寒冬开放。"
+  },
+  "national treasure": {
+    "en": "The giant panda is a national treasure.",
+    "zh": "大熊猫是国宝。"
+  },
+  "the South China Sea": {
+    "en": "There are many islands in the South China Sea.",
+    "zh": "南海上有许多岛屿。"
+  },
+  "autonomous region": {
+    "en": "Guangxi is an autonomous region in southern China.",
+    "zh": "广西是中国南部的一个自治区。"
+  },
+  "special administrative region": {
+    "en": "Macao is a special administrative region of China.",
+    "zh": "澳门是中国的特别行政区。"
+  },
+  "ethnic group": {
+    "en": "Each ethnic group has its own festivals.",
+    "zh": "每个民族都有自己的节日。"
+  },
+  "ethnic minority": {
+    "en": "The song comes from an ethnic minority in Yunnan.",
+    "zh": "这首歌来自云南的一个少数民族。"
+  },
+  "traditional Chinese medicine": {
+    "en": "She studies traditional Chinese medicine at university.",
+    "zh": "她在大学学中医。"
+  },
+  "herbal medicine": {
+    "en": "The doctor gave him some herbal medicine.",
+    "zh": "医生给他开了些草药。"
+  },
+  "feel the pulse": {
+    "en": "The doctor will feel the pulse on both wrists.",
+    "zh": "医生会在两只手腕上把脉。"
+  },
+  "Compendium of Materia Medica": {
+    "en": "Li Shizhen spent 27 years on the Compendium of Materia Medica.",
+    "zh": "李时珍用了27年写《本草纲目》。"
+  },
+  "physical fitness": {
+    "en": "Running can improve your physical fitness.",
+    "zh": "跑步可以增强体质。"
+  },
+  "rural revitalization": {
+    "en": "Tourism has helped rural revitalization in this county.",
+    "zh": "旅游业帮助了这个县的乡村振兴。"
+  },
+  "poverty alleviation": {
+    "en": "Education plays a key role in poverty alleviation.",
+    "zh": "教育在扶贫中起关键作用。"
+  },
+  "lift people out of poverty": {
+    "en": "New roads helped lift people out of poverty.",
+    "zh": "新修的公路帮助人们脱贫。"
+  },
+  "migrant worker": {
+    "en": "His father is a migrant worker in Shenzhen.",
+    "zh": "他爸爸在深圳务工。"
+  },
+  "left-behind children": {
+    "en": "The volunteers read stories to left-behind children.",
+    "zh": "志愿者给留守儿童读故事。"
+  },
+  "elderly care": {
+    "en": "The town needs better elderly care services.",
+    "zh": "这个镇需要更好的养老服务。"
+  },
+  "vocational education": {
+    "en": "Vocational education helps young people find jobs.",
+    "zh": "职业教育帮助年轻人找到工作。"
+  },
+  "equal access to education": {
+    "en": "All children should have equal access to education.",
+    "zh": "所有孩子都应有平等的受教育机会。"
+  },
+  "community canteen": {
+    "en": "My grandparents have lunch at the community canteen.",
+    "zh": "我爷爷奶奶在社区食堂吃午饭。"
+  },
+  "living standard": {
+    "en": "The living standard in the village has improved a lot.",
+    "zh": "村里的生活水平提高了很多。"
+  },
+  "sense of happiness": {
+    "en": "Clean parks add to people's sense of happiness.",
+    "zh": "干净的公园增强了人们的幸福感。"
+  },
+  "common prosperity": {
+    "en": "The goal of the policy is common prosperity.",
+    "zh": "这项政策的目标是共同富裕。"
+  },
+  "moderately prosperous society": {
+    "en": "China set the goal of building a moderately prosperous society.",
+    "zh": "中国提出了建设小康社会的目标。"
+  },
+  "food security": {
+    "en": "New kinds of rice help protect food security.",
+    "zh": "新的水稻品种有助于保障粮食安全。"
+  },
+  "Clean Plate Campaign": {
+    "en": "The Clean Plate Campaign asks people not to waste food.",
+    "zh": "光盘行动呼吁人们不要浪费粮食。"
+  },
+  "the real economy": {
+    "en": "Banks should do more to support the real economy.",
+    "zh": "银行应该更多地支持实体经济。"
+  },
+  "the sharing economy": {
+    "en": "Shared bikes are part of the sharing economy.",
+    "zh": "共享单车是共享经济的一部分。"
+  },
+  "economic globalization": {
+    "en": "Economic globalization has changed the way we do business.",
+    "zh": "经济全球化改变了我们做生意的方式。"
+  },
+  "foreign trade": {
+    "en": "Foreign trade is important to this port city.",
+    "zh": "对外贸易对这座港口城市很重要。"
+  },
+  "domestic demand": {
+    "en": "The government hopes to increase domestic demand.",
+    "zh": "政府希望扩大内需。"
+  },
+  "high-quality development": {
+    "en": "Innovation is the key to high-quality development.",
+    "zh": "创新是高质量发展的关键。"
+  },
+  "scan the QR code": {
+    "en": "Please scan the QR code to pay.",
+    "zh": "请扫二维码付款。"
+  },
+  "express delivery": {
+    "en": "The package came by express delivery.",
+    "zh": "包裹是快递送来的。"
+  },
+  "food delivery": {
+    "en": "He works for a food delivery company.",
+    "zh": "他在一家外卖公司工作。"
+  },
+  "short video": {
+    "en": "She made a short video about her hometown.",
+    "zh": "她拍了一段介绍家乡的短视频。"
+  },
+  "new energy vehicle": {
+    "en": "Every new energy vehicle here has a green number plate.",
+    "zh": "这里的新能源汽车都挂绿色车牌。"
+  },
+  "5G network": {
+    "en": "The village now has a 5G network.",
+    "zh": "村里现在有了5G网络。"
+  },
+  "Tiangong Space Station": {
+    "en": "Three astronauts are working in the Tiangong Space Station.",
+    "zh": "三名航天员正在天宫空间站工作。"
+  },
+  "manned spaceflight": {
+    "en": "China's first manned spaceflight took place in 2003.",
+    "zh": "中国首次载人航天飞行是在2003年。"
+  },
+  "lunar exploration": {
+    "en": "The rocket was built for lunar exploration.",
+    "zh": "这枚火箭是为探月而造的。"
+  },
+  "BeiDou Navigation Satellite System": {
+    "en": "Many phones use the BeiDou Navigation Satellite System.",
+    "zh": "许多手机使用北斗卫星导航系统。"
+  },
+  "the South-to-North Water Diversion Project": {
+    "en": "The South-to-North Water Diversion Project brings water to Beijing.",
+    "zh": "南水北调工程把水送到北京。"
+  },
+  "Greater Bay Area": {
+    "en": "Shenzhen is one of the cities in the Greater Bay Area.",
+    "zh": "深圳是大湾区的城市之一。"
+  },
+  "small and micro businesses": {
+    "en": "The bank offers loans to small and micro businesses.",
+    "zh": "这家银行向小微企业提供贷款。"
+  },
+  "middle-income group": {
+    "en": "The middle-income group is growing quickly.",
+    "zh": "中等收入群体正在迅速扩大。"
+  },
+  "craftsman spirit": {
+    "en": "The craftsman spirit means doing every step with care.",
+    "zh": "工匠精神就是用心做好每一步。"
+  },
+  "national rejuvenation": {
+    "en": "Science and education are key to national rejuvenation.",
+    "zh": "科技和教育是民族复兴的关键。"
   }
 }
