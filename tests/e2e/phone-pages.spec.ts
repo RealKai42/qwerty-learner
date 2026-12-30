@@ -362,6 +362,8 @@ for (const width of [320, 390]) {
         expect(await getCutNames()).toEqual([])
       }
     }
+    const more = page.getByRole('button', { name: '更多', exact: true })
+    if (await more.count()) await more.click()
     for (const language of (await languages.all()).slice(1)) {
       await language.click()
       expect(await getCutNames()).toEqual([])
