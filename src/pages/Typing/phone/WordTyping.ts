@@ -195,6 +195,12 @@ export class WordTyping {
     return this.respell !== undefined && this.respell(this.text.slice(0, this.at) + letter) !== null
   }
 
+  /** Whether the letter still belongs to the end of the last word: the finger bounced, or it is the second n for ん. */
+  isEndAgain(letter: string, now: number): boolean {
+    const { lastEnd } = this.rhythm
+    return lastEnd != null && letter === lastEnd.letter && now - lastEnd.time < (lastEnd.canRepeat ? SPARE_KEY_TIME : BOUNCE_TIME)
+  }
+
   /** Whether the letter is right at this moment, so that it can count before the finger is up. */
   isRight(letter: string | null): boolean {
     return !this.isDone && letter !== null && letter === this.due
@@ -212,17 +218,8 @@ export class WordTyping {
       return { kind: 'right', from: at, isDone: true }
     }
 
-    const { lastEnd } = rhythm
-    // The finger bounced. A letter typed twice on purpose is never this one.
-    if (
-      lastEnd &&
-      letter === lastEnd.letter &&
-      letter !== due &&
-      at === this.firstPlace &&
-      now - lastEnd.time < (lastEnd.canRepeat ? SPARE_KEY_TIME : BOUNCE_TIME)
-    ) {
-      return { kind: 'ignored' }
-    }
+    // A letter typed twice on purpose is never this one.
+    if (letter !== due && at === this.firstPlace && this.isEndAgain(letter, now)) return { kind: 'ignored' }
     if (letter === 'e' && due !== 'e' && this.isSpare(now)) return { kind: 'ignored' }
     const gap = rhythm.lastKeyAt === null ? Infinity : now - rhythm.lastKeyAt
     const isBreak = gap > Math.max(MIN_BREAK, rhythm.pace * BREAK)
