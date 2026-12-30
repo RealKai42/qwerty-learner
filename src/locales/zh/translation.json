@@ -989,7 +989,8 @@
     "wrongRepeatedly": "一直输不对？请检查拼写和输入法，或关闭占用键盘的浏览器插件。",
     "loadFailed": "词典加载失败",
     "loadFailedDetail": "请检查网络，然后重试。",
-    "imeTip": "请关闭输入法。这次输入已忽略，不计错。"
+    "imeTip": "请关闭输入法。这次输入已忽略，不计错。",
+    "accentNote": "注意 {{letters}}"
   },
   "hotkeys": {
     "title": "练习页快捷键",

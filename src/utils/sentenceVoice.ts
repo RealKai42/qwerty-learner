@@ -1,4 +1,4 @@
-import { hasEnglishVoice, speakEnglish, stopSpeaking } from './englishVoice'
+import { hasVoice, speakText, stopSpeaking } from './systemVoice'
 import { hasLoadedWords, playText, playWord, preloadWords, stopWord, unloadWords } from './wordSounds'
 
 /**
@@ -38,9 +38,9 @@ export function subscribeToVoiceMode(listener: () => void) {
   listeners.add(listener)
   if (!isPrepared) {
     isPrepared = true
-    hasEnglishVoice()
+    hasVoice('en-US')
     window.setTimeout(() => {
-      if (mode !== 'unknown' || hasEnglishVoice() !== false) return
+      if (mode !== 'unknown' || hasVoice('en-US') !== false) return
       const onNoVoice = onNoVoiceYet
       stopSentence()
       setMode('words')
@@ -59,7 +59,7 @@ export function setIsWordChosen(isChosen: boolean) {
   isWordChosen = isChosen
   missedCount = 0
   // The next sentence shows whether this computer can read it.
-  setMode(isChosen || failedAt !== undefined || hasEnglishVoice() === false ? 'words' : 'unknown')
+  setMode(isChosen || failedAt !== undefined || hasVoice('en-US') === false ? 'words' : 'unknown')
 }
 
 /** Stops a sentence. A single word is over soon. */
@@ -82,12 +82,13 @@ export function unloadSounds() {
 /** Reads a sentence, instead of the one before. `onNoVoice` is called when it has to be read word by word. */
 export function readSentence(text: string, options: ReadOptions, onNoVoice: () => void) {
   stopSentence()
-  const canRetry = hasEnglishVoice() === true && (failedAt === undefined || Date.now() - failedAt > RETRY_AFTER)
+  const canRetry = hasVoice('en-US') === true && (failedAt === undefined || Date.now() - failedAt > RETRY_AFTER)
   if (isWordChosen || (isByWord() && !canRetry)) return onNoVoice()
   stopWord()
   onNoVoiceYet = onNoVoice
-  speakEnglish(text, {
+  speakText(text, {
     ...options,
+    locale: options.isBritish ? 'en-GB' : 'en-US',
     onStart: () => {
       onNoVoiceYet = undefined
       // While a slow voice was on its way, the user may have typed some words.
@@ -98,7 +99,7 @@ export function readSentence(text: string, options: ReadOptions, onNoVoice: () =
     onFailure: () => {
       onNoVoiceYet = undefined
       // Without any voice, one that is added later can be used at once.
-      if (hasEnglishVoice() !== false) failedAt = Date.now()
+      if (hasVoice('en-US') !== false) failedAt = Date.now()
       setMode('words')
       onNoVoice()
     },

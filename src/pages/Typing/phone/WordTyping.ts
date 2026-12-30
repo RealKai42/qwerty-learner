@@ -14,7 +14,12 @@ const RESTART_LENGTH = 3
 /** The usual time between two keys at the start, in milliseconds. */
 const FIRST_PACE = 350
 
-export const toPlain = (char: string) => (char.normalize('NFD')[0] ?? '').toLowerCase()
+/** A German e that belongs to the letter before, as in `fuer`, may also come this long after a word that ends in it. */
+const SPARE_KEY_TIME = 600
+
+/** The key of a letter. ß has none, and is typed as two s. */
+export const toPlain = (char: string) => (char.normalize('NFD')[0] ?? '').toLowerCase().replace('ß', 's')
+const isUmlaut = (char: string | undefined) => char !== undefined && /^[äöü]$/i.test(char)
 /** Whether the keyboard of the phone has a key for it. */
 export const isKeyLetter = (char: string) => /^[a-z]$/.test(toPlain(char))
 
@@ -24,7 +29,7 @@ export type Rhythm = {
   /** The usual time between two keys, in milliseconds. */
   pace: number
   /** The end of the last word. */
-  lastEnd: { letter: string; time: number } | null
+  lastEnd: { letter: string; time: number; isUmlaut: boolean } | null
 }
 
 export const createRhythm = (): Rhythm => ({ lastKeyAt: null, pace: FIRST_PACE, lastEnd: null })
@@ -75,12 +80,14 @@ export class WordTyping {
   /** The mistakes that say that the word is not remembered. */
   forgottenCount = 0
   private readonly firstPlace: number
-  /** The indexes of the letters that have a key. */
+  /** The indexes of the letters that have a key. ß is there twice. */
   private readonly places: number[]
   /** Those letters. */
   private readonly letters: string
   /** When the letters up to here were typed. */
   private typedAt: number[] = []
+  /** The e of `ue` for ü has come, and only one belongs to it. */
+  private isSpareUsed = false
 
   constructor(
     text: string,
@@ -93,7 +100,7 @@ export class WordTyping {
     this.text = text
     this.isShown = isShown
     this.hidden = hidden
-    this.places = text.split('').flatMap((char, index) => (isKeyLetter(char) ? [index] : []))
+    this.places = text.split('').flatMap((char, index) => (char === 'ß' ? [index, index] : isKeyLetter(char) ? [index] : []))
     this.letters = this.places.map((index) => toPlain(text[index])).join('')
     this.firstPlace = this.places[0] ?? text.length
     this.at = this.firstPlace
@@ -148,6 +155,7 @@ export class WordTyping {
     if (lastEnd && letter === lastEnd.letter && letter !== due && at === this.firstPlace && now - lastEnd.time < BOUNCE_TIME) {
       return { kind: 'ignored' }
     }
+    if (letter === 'e' && due !== 'e' && this.isSpare(now)) return { kind: 'ignored' }
     const gap = rhythm.lastKeyAt === null ? Infinity : now - rhythm.lastKeyAt
     const isBreak = gap > Math.max(MIN_BREAK, rhythm.pace * BREAK)
     if (!isBreak) rhythm.pace += (gap - rhythm.pace) * 0.2
@@ -156,6 +164,11 @@ export class WordTyping {
     if (this.unseen && isBreak) this.unseen = { right: 0, isSeen: true }
 
     if (letter === due) return this.accept(now)
+    // A German keyboard has a key for both s of ß.
+    if (letter === 'ß' && due === 's' && this.text[at] === 'ß') {
+      if (this.places[this.typedAt.length + 1] === at) this.goTo([...this.typedAt, now])
+      return this.accept(now)
+    }
     if (this.unseen) {
       // The hand still types on, and some of it can look like the beginning of the word. Or the user has started over by now.
       // A mistake in the first letters of the new try that looks like that, such as `cac` for `cancel`, goes back without being counted.
@@ -181,6 +194,21 @@ export class WordTyping {
     return { kind: 'wrong', at, letter }
   }
 
+  /** Whether an e now is the second letter of `ue`, after the u has already given the ü. */
+  private isSpare(now: number): boolean {
+    const { lastEnd } = this.rhythm
+    if (this.typedAt.length === 0) {
+      if (!lastEnd?.isUmlaut || now - lastEnd.time >= SPARE_KEY_TIME) return false
+      this.rhythm.lastEnd = null
+      return true
+    }
+    // In säen, the first e after the a can be either of the two.
+    const last = this.places[this.typedAt.length - 1]
+    if (this.isSpareUsed || !(isUmlaut(this.text[last]) || (this.text[last] === 'e' && isUmlaut(this.text[last - 1])))) return false
+    this.isSpareUsed = true
+    return true
+  }
+
   /** How many of the last letters are the beginning of the word, with a letter that is not the one that was due. */
   private countBeginning(letter: string): number {
     const typed = this.letters.slice(0, this.typedAt.length) + letter
@@ -195,13 +223,19 @@ export class WordTyping {
     this.rightCount++
     if (this.unseen && ++this.unseen.right > RESTART_LENGTH) this.unseen = null
     this.isDone = this.at >= this.text.length
-    if (this.isDone) this.rhythm.lastEnd = { letter: this.letters[this.letters.length - 1], time: now }
+    if (this.isDone)
+      this.rhythm.lastEnd = {
+        letter: this.letters[this.letters.length - 1],
+        time: now,
+        isUmlaut: isUmlaut(this.text[this.text.length - 1]),
+      }
     return { kind: 'right', from, isDone: this.isDone }
   }
 
   /** As many letters are typed as there are times. */
   private goTo(typedAt: number[]) {
     this.typedAt = typedAt
+    this.isSpareUsed = false
     this.at = this.places[typedAt.length] ?? this.text.length
     this.times = []
     typedAt.forEach((time, i) => {

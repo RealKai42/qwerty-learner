@@ -395,3 +395,34 @@ test('every word of CET-4 and of a textbook can be typed', () => {
     expect(user.wrongCount).toBe(0)
   }
 })
+
+test('German letters without a key are typed with the plain ones', () => {
+  for (const [name, ...ways] of [
+    ['Straße', 'strasse'],
+    ['grün', 'grun', 'gruen'],
+    ['säen', 'saen', 'saeen'],
+    ['Menü', 'menu', 'menue'],
+  ]) {
+    for (const way of ways) {
+      const user = practise([name, 'Mann'], false)
+      user.type(way)
+      user.type('mann')
+      expect([way, user.words.map(({ isDone, wrongCount }) => [isDone, wrongCount])]).toEqual([
+        way,
+        [
+          [true, 0],
+          [true, 0],
+        ],
+      ])
+    }
+  }
+  const user = practise(['Straße', 'grün'], false)
+  user.type('stras')
+  expect(user.word.at).toBe(4)
+  user.tap('e')
+  expect(user.wrongCount).toBe(1)
+  user.wait(1000)
+  user.type('strasse')
+  user.type('grueen')
+  expect(user.wrongCount).toBe(2)
+})

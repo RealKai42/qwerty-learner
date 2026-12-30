@@ -3,6 +3,7 @@ import { getCharacter } from '@/pages/Sentence/keys'
 import { CurrentWordContext } from '@/pages/Typing/store'
 import { currentDictInfoAtom } from '@/store'
 import { isImeText, isLegal } from '@/utils'
+import { hasAccentKeys } from '@/utils/accentKeys'
 import { canReadKeys } from '@/utils/inputMethod'
 import { useAtomValue } from 'jotai'
 import { useContext, useLayoutEffect, useRef } from 'react'
@@ -22,6 +23,7 @@ export default function KeyEventHandler({
 
   const { language } = useAtomValue(currentDictInfoAtom)
   const isLatin = canReadKeys(language)
+  const hasAccents = hasAccentKeys(language)
   const readKeysRef = useRef(readKeys)
 
   // The listeners stay in place while the word changes, and always call the latest handlers.
@@ -54,7 +56,9 @@ export default function KeyEventHandler({
         return
       }
 
-      if (isLegal(char) && !e.altKey && !e.ctrlKey && !e.metaKey) {
+      // Option+S on a Mac gives ß, and so does AltGr+S on the international keyboard. Windows reports AltGr as Ctrl+Alt.
+      const isAccented = hasAccents && !e.metaKey && e.altKey && /^[\u00c0-\u024f]$/.test(char)
+      if (isLegal(char) && ((!e.altKey && !e.ctrlKey && !e.metaKey) || isAccented)) {
         // Firefox uses these unmodified keys for find-as-you-type.
         if (char === "'" || char === '/') e.preventDefault()
         handlersRef.current.updateInput({ type: 'add', value: char, event: e })
@@ -72,7 +76,7 @@ export default function KeyEventHandler({
       window.removeEventListener('keydown', onKeydown)
       window.removeEventListener('compositionend', onCompositionEnd)
     }
-  }, [isTyping, isLatin])
+  }, [isTyping, isLatin, hasAccents])
 
   return <></>
 }

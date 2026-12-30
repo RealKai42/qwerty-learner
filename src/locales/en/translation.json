@@ -989,7 +989,8 @@
     "wrongRepeatedly": "Still not right? Check the spelling and your input method, or turn off extensions that take the keyboard.",
     "loadFailed": "The dictionary could not be loaded",
     "loadFailedDetail": "Check your connection, then try again.",
-    "imeTip": "Turn off your input method (IME). That input was ignored and does not count as a mistake."
+    "imeTip": "Turn off your input method (IME). That input was ignored and does not count as a mistake.",
+    "accentNote": "Mind the {{letters}}"
   },
   "hotkeys": {
     "title": "Practice page shortcuts",

@@ -1,4 +1,4 @@
-type SpeakOptions = { volume: number; rate: number; isBritish: boolean; onStart?: () => void; onEnd?: () => void; onFailure?: () => void }
+type SpeakOptions = { volume: number; rate: number; locale: string; onStart?: () => void; onEnd?: () => void; onFailure?: () => void }
 
 /** The effects and the old synthetic voices of macOS. Safari and Firefox list some of them first. */
 const POOR_VOICES =
@@ -12,13 +12,14 @@ const VOICES_TIMEOUT = 1000
 const getSynth = () => (typeof SpeechSynthesisUtterance === 'undefined' ? undefined : window.speechSynthesis)
 const getLocale = (voice: SpeechSynthesisVoice) => voice.lang.replace('_', '-').toLowerCase()
 
-/** The best English voice comes first. */
-export function sortEnglishVoices(voices: SpeechSynthesisVoice[], isBritish: boolean): SpeechSynthesisVoice[] {
-  const locale = isBritish ? 'en-gb' : 'en-us'
+/** The voices for the language of the locale, such as `en-US`. The best one comes first. */
+function sortVoices(voices: SpeechSynthesisVoice[], locale: string): SpeechSynthesisVoice[] {
+  const wanted = locale.toLowerCase()
+  const [language] = wanted.split('-')
   const getScore = (voice: SpeechSynthesisVoice) => {
     if (POOR_VOICES.test(voice.name)) return 0
     let score = 100
-    if (getLocale(voice) === locale) score += 20
+    if (getLocale(voice) === wanted) score += 20
     if (/natural/i.test(voice.name)) score += 10
     // Google cannot be reached everywhere.
     else if (!voice.localService) score -= 50
@@ -26,18 +27,18 @@ export function sortEnglishVoices(voices: SpeechSynthesisVoice[], isBritish: boo
     return score
   }
   return voices
-    .filter((voice) => /^en\b/.test(getLocale(voice)))
+    .filter((voice) => getLocale(voice).split('-')[0] === language)
     .map((voice) => ({ voice, score: getScore(voice) }))
     .sort((a, b) => b.score - a.score)
     .map(({ voice }) => voice)
 }
 
 /** Undefined if the browser does not tell. Some speak without a list of voices. */
-export function hasEnglishVoice(): boolean | undefined {
+export function hasVoice(locale: string): boolean | undefined {
   const synth = getSynth()
   if (!synth) return false
   const voices = synth.getVoices()
-  return voices.length === 0 ? undefined : sortEnglishVoices(voices, false).length > 0
+  return voices.length === 0 ? undefined : sortVoices(voices, locale).length > 0
 }
 
 /** Voices from the internet that did not work the last time. The voices of the system come before them. */
@@ -62,8 +63,8 @@ export function stopSpeaking() {
   synth.cancel()
 }
 
-/** Reads an English text with a voice of the system, instead of the one before. */
-export function speakEnglish(text: string, options: SpeakOptions) {
+/** Reads a text with a voice of the system, instead of the one before. */
+export function speakText(text: string, options: SpeakOptions) {
   const synth = getSynth()
   if (!synth) return options.onFailure?.()
   stopSpeaking()
@@ -74,7 +75,7 @@ export function speakEnglish(text: string, options: SpeakOptions) {
     // Another voice from the internet would most likely fail as well.
     const next = voice?.localService ? [] : others.filter(({ localService }) => localService)
     const utterance = new SpeechSynthesisUtterance(text)
-    utterance.lang = voice?.lang ?? (options.isBritish ? 'en-GB' : 'en-US')
+    utterance.lang = voice?.lang ?? options.locale
     if (voice) utterance.voice = voice
     utterance.volume = options.volume
     utterance.rate = options.rate
@@ -115,19 +116,19 @@ export function speakEnglish(text: string, options: SpeakOptions) {
   const start = (isLastTry: boolean) => {
     if (reading !== id) return
     const all = synth.getVoices()
-    const voices = sortEnglishVoices(all, options.isBritish)
+    const voices = sortVoices(all, options.locale)
     // The list can be empty at first, or have only some of the voices.
     if (voices.length === 0 && !isLastTry) return
     window.clearTimeout(timer)
     synth.removeEventListener?.('voiceschanged', onVoices)
-    // A Chinese voice spells the words out.
+    // A voice for another language spells the words out.
     if (all.length > 0 && voices.length === 0) return options.onFailure?.()
     const isBroken = ({ voiceURI }: SpeechSynthesisVoice) => brokenVoices.has(voiceURI)
     speakWith([...voices.filter((voice) => !isBroken(voice)), ...voices.filter(isBroken)])
   }
   const onVoices = () => start(false)
 
-  if (sortEnglishVoices(synth.getVoices(), options.isBritish).length === 0) {
+  if (sortVoices(synth.getVoices(), options.locale).length === 0) {
     synth.addEventListener?.('voiceschanged', onVoices)
     timer = window.setTimeout(() => start(true), VOICES_TIMEOUT)
   } else if (hasJustCancelled) {

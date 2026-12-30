@@ -1,4 +1,6 @@
 import type { LetterState } from './Letter'
+import type { OpenKeys } from '@/utils/accentKeys'
+import { NO_OPEN_KEYS } from '@/utils/accentKeys'
 import type { LetterMistakes } from '@/utils/db/record'
 
 export type WordState = {
@@ -20,6 +22,10 @@ export type WordState = {
   letterMistake: LetterMistakes
   // 用于随机隐藏字母功能
   randomLetterVisible: boolean[]
+  /** What the keys so far leave open, in a language with accents. */
+  openKeys: OpenKeys
+  /** The letters that were typed without their accent, as their indexes. */
+  plainLetters: number[]
 }
 
 export const initialWordState: WordState = {
@@ -37,4 +43,6 @@ export const initialWordState: WordState = {
   letterTimeArray: [],
   letterMistake: {},
   randomLetterVisible: [],
+  openKeys: NO_OPEN_KEYS,
+  plainLetters: [],
 }
