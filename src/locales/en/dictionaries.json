@@ -45,6 +45,11 @@
     "川教版": "Sichuan edition",
     "科普版": "Popular Science edition",
     "湘鲁版": "Hunan–Shandong edition",
+    "鲁科版": "Shandong Science and Technology edition",
+    "重大版": "Chongqing University edition",
+    "辽师大版": "Liaoning Normal University edition",
+    "接力版": "Jieli edition",
+    "粤教沪外教版": "Guangdong–Shanghai edition",
     "AI": "AI",
     "云原生": "Cloud-native",
     "职场实战": "Workplace",
@@ -1978,6 +1983,122 @@
       "name": "Hunan–Shandong Grade 6 Vol. 1 (new)",
       "description": "Hunan–Shandong edition Grade 6 Volume 1, new edition from autumn 2026"
     },
+    "luke-wusi-2024-san1": {
+      "name": "Shandong Science and Technology (5–4) Grade 3 Vol. 1 (new)",
+      "description": "Shandong Science and Technology (5–4) edition Grade 3 Volume 1, new edition from autumn 2024"
+    },
+    "luke-wusi-2024-san2": {
+      "name": "Shandong Science and Technology (5–4) Grade 3 Vol. 2 (new)",
+      "description": "Shandong Science and Technology (5–4) edition Grade 3 Volume 2, new edition from spring 2025"
+    },
+    "luke-wusi-2024-si1": {
+      "name": "Shandong Science and Technology (5–4) Grade 4 Vol. 1 (new)",
+      "description": "Shandong Science and Technology (5–4) edition Grade 4 Volume 1, new edition from autumn 2025"
+    },
+    "luke-wusi-2024-si2": {
+      "name": "Shandong Science and Technology (5–4) Grade 4 Vol. 2 (new)",
+      "description": "Shandong Science and Technology (5–4) edition Grade 4 Volume 2, new edition from spring 2026"
+    },
+    "luke-wusi-2024-wu1": {
+      "name": "Shandong Science and Technology (5–4) Grade 5 Vol. 1 (new)",
+      "description": "Shandong Science and Technology (5–4) edition Grade 5 Volume 1, new edition from autumn 2026"
+    },
+    "chongda-2024-san1": {
+      "name": "Chongqing University Grade 3 Vol. 1 (new)",
+      "description": "Chongqing University edition Grade 3 Volume 1, new edition from autumn 2024"
+    },
+    "chongda-2024-san2": {
+      "name": "Chongqing University Grade 3 Vol. 2 (new)",
+      "description": "Chongqing University edition Grade 3 Volume 2, new edition from spring 2025"
+    },
+    "chongda-2024-si1": {
+      "name": "Chongqing University Grade 4 Vol. 1 (new)",
+      "description": "Chongqing University edition Grade 4 Volume 1, new edition from autumn 2025"
+    },
+    "chongda-2024-si2": {
+      "name": "Chongqing University Grade 4 Vol. 2 (new)",
+      "description": "Chongqing University edition Grade 4 Volume 2, new edition from spring 2026"
+    },
+    "chongda-2024-wu1": {
+      "name": "Chongqing University Grade 5 Vol. 1 (new)",
+      "description": "Chongqing University edition Grade 5 Volume 1, new edition from autumn 2026"
+    },
+    "chongda-2024-liu1": {
+      "name": "Chongqing University Grade 6 Vol. 1 (new)",
+      "description": "Chongqing University edition Grade 6 Volume 1, new edition from autumn 2026"
+    },
+    "liaoshida-2024-san1": {
+      "name": "Liaoning Normal University Grade 3 Vol. 1 (new)",
+      "description": "Liaoning Normal University edition Grade 3 Volume 1, new edition from autumn 2024"
+    },
+    "liaoshida-2024-san2": {
+      "name": "Liaoning Normal University Grade 3 Vol. 2 (new)",
+      "description": "Liaoning Normal University edition Grade 3 Volume 2, new edition from spring 2025"
+    },
+    "liaoshida-2024-si1": {
+      "name": "Liaoning Normal University Grade 4 Vol. 1 (new)",
+      "description": "Liaoning Normal University edition Grade 4 Volume 1, new edition from autumn 2025"
+    },
+    "liaoshida-2024-si2": {
+      "name": "Liaoning Normal University Grade 4 Vol. 2 (new)",
+      "description": "Liaoning Normal University edition Grade 4 Volume 2, new edition from spring 2026"
+    },
+    "liaoshida-2024-wu1": {
+      "name": "Liaoning Normal University Grade 5 Vol. 1 (new)",
+      "description": "Liaoning Normal University edition Grade 5 Volume 1, new edition from autumn 2026"
+    },
+    "liaoshida-2024-liu1": {
+      "name": "Liaoning Normal University Grade 6 Vol. 1 (new)",
+      "description": "Liaoning Normal University edition Grade 6 Volume 1, new edition from autumn 2026"
+    },
+    "jieli-2024-san1": {
+      "name": "Jieli Grade 3 Vol. 1 (new)",
+      "description": "Jieli edition Grade 3 Volume 1, new edition from autumn 2024"
+    },
+    "jieli-2024-san2": {
+      "name": "Jieli Grade 3 Vol. 2 (new)",
+      "description": "Jieli edition Grade 3 Volume 2, new edition from spring 2025"
+    },
+    "jieli-2024-si1": {
+      "name": "Jieli Grade 4 Vol. 1 (new)",
+      "description": "Jieli edition Grade 4 Volume 1, new edition from autumn 2025"
+    },
+    "jieli-2024-si2": {
+      "name": "Jieli Grade 4 Vol. 2 (new)",
+      "description": "Jieli edition Grade 4 Volume 2, new edition from spring 2026"
+    },
+    "jieli-2024-wu1": {
+      "name": "Jieli Grade 5 Vol. 1 (new)",
+      "description": "Jieli edition Grade 5 Volume 1, new edition from autumn 2026"
+    },
+    "jieli-2024-liu1": {
+      "name": "Jieli Grade 6 Vol. 1 (new)",
+      "description": "Jieli edition Grade 6 Volume 1, new edition from autumn 2026"
+    },
+    "yuehuwai-2024-san1": {
+      "name": "Guangdong–Shanghai Grade 3 Vol. 1 (new)",
+      "description": "Guangdong–Shanghai edition Grade 3 Volume 1, new edition from autumn 2024"
+    },
+    "yuehuwai-2024-san2": {
+      "name": "Guangdong–Shanghai Grade 3 Vol. 2 (new)",
+      "description": "Guangdong–Shanghai edition Grade 3 Volume 2, new edition from spring 2025"
+    },
+    "yuehuwai-2024-si1": {
+      "name": "Guangdong–Shanghai Grade 4 Vol. 1 (new)",
+      "description": "Guangdong–Shanghai edition Grade 4 Volume 1, new edition from autumn 2025"
+    },
+    "yuehuwai-2024-si2": {
+      "name": "Guangdong–Shanghai Grade 4 Vol. 2 (new)",
+      "description": "Guangdong–Shanghai edition Grade 4 Volume 2, new edition from spring 2026"
+    },
+    "yuehuwai-2024-wu1": {
+      "name": "Guangdong–Shanghai Grade 5 Vol. 1 (new)",
+      "description": "Guangdong–Shanghai edition Grade 5 Volume 1, new edition from autumn 2026"
+    },
+    "yuehuwai-2024-liu1": {
+      "name": "Guangdong–Shanghai Grade 6 Vol. 1 (new)",
+      "description": "Guangdong–Shanghai edition Grade 6 Volume 1, new edition from autumn 2026"
+    },
     "fltrp-2024-san1": {
       "name": "FLTRP Grade 3 Vol. 1 (new)",
       "description": "FLTRP (editor Sun Youzhong) Grade 3 Vol. 1, new edition from autumn 2024"
@@ -3028,6 +3149,11 @@
     "川教版 新教材": "Sichuan, new edition",
     "科普版 新教材": "Popular Science, new edition",
     "湘鲁版 新教材": "Hunan–Shandong, new edition",
+    "鲁科版 新教材": "Shandong Science and Technology, new edition",
+    "重大版 新教材": "Chongqing University, new edition",
+    "辽师大版 新教材": "Liaoning Normal University, new edition",
+    "接力版 新教材": "Jieli, new edition",
+    "粤教沪外教版 新教材": "Guangdong–Shanghai, new edition",
     "动词变化 · 拼写 · 短语 · 句型": "Verb forms, spelling, phrases & sentences",
     "生活 · 场景": "Everyday scenes"
   }

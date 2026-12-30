@@ -16988,6 +16988,13 @@
         "zh": "考试前一晚，我总会复习一遍课堂笔记。",
         "k": "diff",
         "m": "go over是重温，不是走过去"
+      },
+      {
+        "for": [
+          "复习；仔细检查"
+        ],
+        "en": "Let's go over the new words before the test.",
+        "zh": "考试前我们来复习一下生词吧。"
       }
     ]
   },
@@ -18625,6 +18632,13 @@
         "zh": "公交车行驶时，请紧紧抓住扶手。",
         "k": "use",
         "m": "hold on to sth：抓牢某物"
+      },
+      {
+        "for": [
+          "别挂断电话；等一等"
+        ],
+        "en": "Hold on, please. I'll get Mum for you.",
+        "zh": "请别挂断，我去给你叫妈妈。"
       }
     ]
   },
@@ -31004,6 +31018,13 @@
         "zh": "我们整个上午都在帮爷爷拔杂草。",
         "k": "use",
         "m": "拔草可说pull up weeds，up含连根起之意"
+      },
+      {
+        "for": [
+          "把……向上拉；（单杠）引体向上"
+        ],
+        "en": "I can pull up the box with a rope.",
+        "zh": "我可以用绳子把箱子拉上来。"
       }
     ]
   },
@@ -31348,6 +31369,13 @@
         "zh": "尽管他早就知道了，却还是假装出一副吃惊的样子。",
         "k": "use",
         "m": "宾语多为表情、口音等外在姿态"
+      },
+      {
+        "for": [
+          "上演；穿上"
+        ],
+        "en": "The children will put on a play tomorrow.",
+        "zh": "孩子们明天要上演一出戏。"
       }
     ]
   },
@@ -31509,6 +31537,13 @@
         ],
         "en": "We put up lights at Christmas.",
         "zh": "圣诞节我们挂起彩灯。"
+      },
+      {
+        "for": [
+          "举起；挂起；搭建"
+        ],
+        "en": "Put up your hand if you know the answer.",
+        "zh": "知道答案的请举手。"
       }
     ]
   },
@@ -36146,7 +36181,16 @@
   },
   "soft drink": {
     "en": "Would you like a soft drink or a glass of wine?",
-    "zh": "你想来一杯不含酒精的饮料还是一杯葡萄酒？"
+    "zh": "你想来一杯不含酒精的饮料还是一杯葡萄酒？",
+    "other": [
+      {
+        "for": [
+          "软饮料（不含酒精）"
+        ],
+        "en": "Would you like a soft drink?",
+        "zh": "你想喝点软饮料吗？"
+      }
+    ]
   },
   "soft labels": {
     "en": "The student learns from soft labels produced by a larger teacher model.",
@@ -54200,7 +54244,16 @@
   },
   "get down": {
     "en": "Please get down from the table before you fall.",
-    "zh": "快从桌子上下来，免得摔着。"
+    "zh": "快从桌子上下来，免得摔着。",
+    "other": [
+      {
+        "for": [
+          "趴下，蹲下；下来"
+        ],
+        "en": "The cat won't get down from the tree.",
+        "zh": "那只猫不肯从树上下来。"
+      }
+    ]
   },
   "get fed up with": {
     "en": "Passengers soon get fed up with such long delays.",
@@ -55134,7 +55187,18 @@
   },
   "be born": {
     "en": "The baby is expected to be born in early May.",
-    "zh": "宝宝预计五月初出生。"
+    "zh": "宝宝预计五月初出生。",
+    "other": [
+      {
+        "for": [
+          "出生",
+          "出生；诞生"
+        ],
+        "en": "I was born in May.",
+        "zh": "我是五月出生的。",
+        "form": "was born"
+      }
+    ]
   },
   "be busy doing": {
     "en": "I'll be busy doing my homework all evening.",
@@ -69253,7 +69317,16 @@
   },
   "dragon boat": {
     "en": "Twenty strong paddlers sat in the brightly painted dragon boat.",
-    "zh": "二十名强壮的划手坐在色彩鲜艳的龙舟里。"
+    "zh": "二十名强壮的划手坐在色彩鲜艳的龙舟里。",
+    "other": [
+      {
+        "for": [
+          "龙舟"
+        ],
+        "en": "We watched the dragon boat race on the river.",
+        "zh": "我们在河边看了龙舟比赛。"
+      }
+    ]
   },
   "dragon boat race": {
     "en": "Thousands of people gathered by the river to watch the dragon boat race.",
@@ -133287,5 +133360,116 @@
   "get together for": {
     "en": "We get together for a big dinner at the Mid-Autumn Festival.",
     "zh": "中秋节我们聚在一起吃一顿丰盛的晚餐。"
+  },
+  "horse racing": {
+    "en": "Horse racing is popular in Hong Kong.",
+    "zh": "赛马在香港很受欢迎。"
+  },
+  "medical scientist": {
+    "en": "Tu Youyou is a great medical scientist.",
+    "zh": "屠呦呦是一位伟大的医学科学家。"
+  },
+  "before bed": {
+    "en": "I brush my teeth before bed.",
+    "zh": "我睡觉前刷牙。"
+  },
+  "my pleasure": {
+    "en": "\"Thank you for your help.\" \"My pleasure.\"",
+    "zh": "“谢谢你帮忙。”“不客气。”"
+  },
+  "make a plan": {
+    "en": "Let's make a plan for the weekend.",
+    "zh": "我们来为周末订个计划吧。"
+  },
+  "Chinese New Year": {
+    "en": "We eat dumplings at Chinese New Year.",
+    "zh": "我们过春节时吃饺子。"
+  },
+  "Mount Changbaishan": {
+    "en": "There is a big lake on Mount Changbaishan.",
+    "zh": "长白山上有一个大湖。"
+  },
+  "China Snow Town": {
+    "en": "Many people visit China Snow Town in winter.",
+    "zh": "冬天很多人去中国雪乡游玩。"
+  },
+  "the Changjiang River": {
+    "en": "The Changjiang River is the longest river in China.",
+    "zh": "长江是中国最长的河流。"
+  },
+  "take a rest": {
+    "en": "You look tired. Let's take a rest.",
+    "zh": "你看起来很累，我们休息一下吧。"
+  },
+  "lantern riddles": {
+    "en": "We guess lantern riddles at the Lantern Festival.",
+    "zh": "元宵节我们猜灯谜。"
+  },
+  "come here": {
+    "en": "Come here and look at this picture.",
+    "zh": "过来看看这张画。"
+  },
+  "want to": {
+    "en": "I want to be a doctor.",
+    "zh": "我想当一名医生。"
+  },
+  "metro station": {
+    "en": "The metro station is near my home.",
+    "zh": "地铁站在我家附近。"
+  },
+  "School Open Day": {
+    "en": "My parents will come to our School Open Day.",
+    "zh": "我爸爸妈妈会来参加我们的学校开放日。"
+  },
+  "sports meeting": {
+    "en": "Our school has a sports meeting every autumn.",
+    "zh": "我们学校每年秋天都开运动会。"
+  },
+  "the long jump": {
+    "en": "She won the long jump at the sports meeting.",
+    "zh": "她在运动会上赢得了跳远比赛。"
+  },
+  "get-well card": {
+    "en": "I made a get-well card for my sick friend.",
+    "zh": "我给生病的朋友做了一张祝早日康复的贺卡。",
+    "c": [
+      [
+        "a get-well card for him",
+        "给他的康复贺卡"
+      ],
+      [
+        "make a get-well card",
+        "做一张康复贺卡"
+      ]
+    ]
+  },
+  "do the washing": {
+    "en": "I help my mum do the washing on Sundays.",
+    "zh": "星期天我帮妈妈洗衣服。"
+  },
+  "the West": {
+    "en": "People in the West often eat with knives and forks.",
+    "zh": "西方人常用刀叉吃饭。"
+  },
+  "basketball player": {
+    "en": "Yao Ming is a famous basketball player.",
+    "zh": "姚明是著名的篮球运动员。"
+  },
+  "gave up": {
+    "en": "He gave up smoking last year.",
+    "zh": "他去年戒烟了。"
+  },
+  "Super Rice": {
+    "en": "Yuan Longping's team grew Super Rice.",
+    "zh": "袁隆平的团队种出了超级水稻。"
+  },
+  "bamboo slip": {
+    "en": "People wrote on bamboo slips long ago.",
+    "zh": "很久以前，人们在竹简上写字。",
+    "form": "bamboo slips"
+  },
+  "Han Dynasty": {
+    "en": "Paper was used in the Han Dynasty.",
+    "zh": "汉朝时人们已经在用纸了。"
   }
 }
