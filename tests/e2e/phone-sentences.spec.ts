@@ -308,7 +308,7 @@ test('the sheet has the whole name, other groups and other dictionaries', async 
   await touchKeys(page, 'icant')
   await expect(right(page)).toHaveCount("Ican't".length)
   await page.getByRole('button', { name: 'CET-4 第 1 组' }).tap()
-  await sheet.getByRole('button', { name: '换一本词典' }).tap()
+  await sheet.getByRole('button', { name: '换词典' }).tap()
   await expect(page).toHaveURL(/\/gallery/)
   await page.goBack()
   await expect.poll(() => readLine(page)).toBe(FIRST)
@@ -390,7 +390,7 @@ test('a dictionary without sentences says so, and leads to one that has some', a
   await page.route('**/examples/cet4.*.json', (route) => route.fulfill({ json: {} }))
   await page.goto('/sentences')
   await expect(page.getByText('这本词典还没有例句')).toBeVisible()
-  await expect(page.getByRole('button', { name: '换一本词典' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '换词典' })).toBeVisible()
 })
 
 const LONG =

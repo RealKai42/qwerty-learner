@@ -2,6 +2,7 @@ import Tooltip from '@/components/Tooltip'
 import { SoundIcon } from '@/components/WordPronunciationIcon/SoundIcon'
 import { useFadeOnChange } from '@/components/ui/motion'
 import useSpeech from '@/hooks/useSpeech'
+import { forgetStartClick, isLeftFromStart } from '@/pages/Typing/startClick'
 import { fontSizeConfigAtom, isTextSelectableAtom, pronunciationConfigAtom } from '@/store'
 import type { Word } from '@/typings'
 import { useAtomValue } from 'jotai'
@@ -44,8 +45,11 @@ function Translation({ word, trans, showTrans = true, onHoverChange }: Translati
       ref={ref}
       // The space above it is as high as a tooltip of the buttons there.
       className="flex items-center justify-center pt-[22px] pb-4"
-      onMouseEnter={() => onHoverChange?.(true)}
-      onMouseLeave={() => onHoverChange?.(false)}
+      onMouseEnter={(event) => !isLeftFromStart(event) && onHoverChange?.(true)}
+      onMouseLeave={() => {
+        forgetStartClick()
+        onHoverChange?.(false)
+      }}
     >
       <span
         // A new meaning starts at its top.

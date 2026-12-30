@@ -4,6 +4,7 @@ import ReviewNote from '../DailyReview/ReviewNote'
 import PrevAndNextWord from '../PrevAndNextWord'
 import Progress from '../Progress'
 import SkippedNote from '../SkippedNote'
+import ClickToStart from './components/ClickToStart'
 import Example, { StudyNotesPeek } from './components/Example'
 import KeyboardNotice from './components/KeyboardNotice'
 import Translation from './components/Translation'
@@ -119,7 +120,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
   // A text area starts from the start button instead.
   const { isOpen: isDictation, isListening } = useAtomValue(activeDictationConfigAtom)
   const canBrowse = isShowPrevAndNextWord && !isDictation && !usesTextArea(currentLanguage)
-  const onBrowse = useCallback(() => dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true }), [dispatch])
+  const start = useCallback(() => dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true }), [dispatch])
 
   useActionHotkey('prevWord', () => onSkipWord('prev'))
   useActionHotkey('nextWord', () => onSkipWord('next'))
@@ -168,20 +169,14 @@ function WordPanel({ skippedCount }: WordPanelProps) {
         )}
       </div>
       <div className="flex w-full grow flex-col items-center justify-center">
-        {isWaitingForKeyboard && <KeyboardNotice onBrowse={canBrowse ? onBrowse : undefined} />}
+        {isWaitingForKeyboard && <KeyboardNotice onBrowse={canBrowse ? start : undefined} />}
         {currentWord && (
           <div className={isWaitingForKeyboard ? 'hidden' : 'relative flex w-full justify-center'}>
-            {!isTyping && (
-              <div className="absolute flex h-full w-full justify-center">
-                <div className="z-10 flex w-full items-center bg-white/60 backdrop-blur-xs dark:bg-gray-900/60">
-                  <p className="w-full text-center text-lg text-secondary-foreground select-none">
-                    <span className="shiny-text">
-                      {t(hasStarted ? 'practice.continue' : isListening ? 'listening.start' : 'practice.start')}
-                    </span>
-                  </p>
-                </div>
-              </div>
-            )}
+            <ClickToStart
+              isTyping={isTyping}
+              text={t(hasStarted ? 'practice.continue' : isListening ? 'listening.start' : 'practice.start')}
+              onStart={start}
+            />
             <div className="relative max-w-full px-12 lg:px-20 max-md:[&:lang(en)]:px-14">
               {/* The next practice can begin with the word on show. What was typed of it belongs to the one before. */}
               <WordComponent

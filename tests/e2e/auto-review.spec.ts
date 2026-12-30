@@ -256,6 +256,20 @@ test('turning it off in the middle shows the results at once, and it stays off',
   expect(await readTable(page, 'chapterRecords')).toHaveLength(2)
 })
 
+test('the switch says what a click has done, for a moment', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  const on = page.getByText('自动复习已打开，每章后面接着复习几个词', { exact: true }).first()
+  const off = page.getByText('自动复习已关', { exact: true }).first()
+  await switchButton(page).click()
+  await expect(on).toBeVisible()
+  await switchButton(page).click()
+  await expect(off).toBeVisible()
+  await expect(on).toHaveCount(0)
+  // The pointer is still on the button.
+  await expect(off).toHaveCount(0)
+})
+
 test('in a narrow window, the switch is in the menu', async ({ page }) => {
   await prepare(page)
   await page.setViewportSize({ width: 899, height: 720 })

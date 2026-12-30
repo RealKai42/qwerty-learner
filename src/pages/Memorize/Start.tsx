@@ -42,10 +42,13 @@ export default function Start({ session, settings, onStart }: StartProps) {
       {t('memorize.start.change')}
     </button>
   )
+  // Words that were typed in the chapters. The home page counts them as words to review.
+  const metCount = words.filter(({ kind }) => kind === 'met').length
   const minutes = Math.max(1, Math.round((reviewCount * SECONDS.review + newCount * SECONDS.new) / 60))
   const parts = [
     reviewCount > 0 && t('memorize.start.reviews', { total: reviewCount }),
-    newCount > 0 && t('memorize.start.news', { total: newCount }),
+    metCount > 0 && t('memorize.start.met', { total: metCount }),
+    newCount > metCount && t('memorize.start.news', { total: newCount - metCount }),
     t('memorize.start.minutes', { total: minutes }),
   ].filter(Boolean)
 

@@ -1384,7 +1384,16 @@
   },
   "all right": {
     "en": "All right, I will help you with your homework tonight.",
-    "zh": "好吧，今晚我帮你做作业。"
+    "zh": "好吧，今晚我帮你做作业。",
+    "other": [
+      {
+        "for": [
+          "好的；可以"
+        ],
+        "en": "\"Let's go to the park.\" \"All right.\"",
+        "zh": "“我们去公园吧。”“好的。”"
+      }
+    ]
   },
   "all round": {
     "en": "The school aims to improve students' abilities all round.",
@@ -3661,7 +3670,17 @@
   },
   "be good for": {
     "en": "Regular exercise can be good for both body and mind.",
-    "zh": "经常锻炼对身心都有益。"
+    "zh": "经常锻炼对身心都有益。",
+    "other": [
+      {
+        "for": [
+          "对……有益"
+        ],
+        "en": "Apples are good for you.",
+        "zh": "苹果对你有好处。",
+        "form": "are good for"
+      }
+    ]
   },
   "be good with": {
     "en": "A nurse has to be good with children and old people.",
@@ -6148,6 +6167,14 @@
         "zh": "如果没人尽快更换，这根蜡烛就会烧尽。",
         "k": "diff",
         "m": "指燃料耗尽或烧坏；用于人则指身心耗竭"
+      },
+      {
+        "for": [
+          "烧尽，熄灭；精疲力竭"
+        ],
+        "en": "The fire burned out before morning.",
+        "zh": "火在天亮前烧尽了。",
+        "form": "burned out"
       }
     ]
   },
@@ -6663,6 +6690,14 @@
         "zh": "我们决定假期里去拜访以前的老师。",
         "k": "diff",
         "m": "call on拜访人；call at访地点"
+      },
+      {
+        "for": [
+          "拜访；号召，请求；请……（回答问题等）"
+        ],
+        "en": "We called on our old teacher last Sunday.",
+        "zh": "上周日我们拜访了以前的老师。",
+        "form": "called on"
       }
     ]
   },
@@ -6747,6 +6782,13 @@
         "zh": "今晚我要给姑妈打电话，祝她生日快乐。",
         "k": "diff",
         "m": "另有“征召入伍”义，看宾语和语境"
+      },
+      {
+        "for": [
+          "（给……）打电话；使回忆起"
+        ],
+        "en": "I will call up my parents tonight.",
+        "zh": "我今晚会给父母打电话。"
       }
     ]
   },
@@ -7671,6 +7713,13 @@
         "zh": "嘿，快看街对面那辆超棒的红色跑车！",
         "k": "use",
         "m": "口语祈使句：快看！"
+      },
+      {
+        "for": [
+          "查看；结账离开（旅馆）；借出（图书）"
+        ],
+        "en": "Check out our website for more details.",
+        "zh": "更多详情请查看我们的网站。"
       }
     ]
   },
@@ -8155,6 +8204,13 @@
         ],
         "en": "Please clear up the kitchen after you cook.",
         "zh": "做完饭请把厨房清理干净。"
+      },
+      {
+        "for": [
+          "（天气）放晴；整理；消除"
+        ],
+        "en": "I hope the weather will clear up soon.",
+        "zh": "我希望天气很快放晴。"
       }
     ]
   },
@@ -8636,6 +8692,13 @@
         "zh": "她在学校赛跑中获得第二名，非常激动。",
         "k": "use",
         "m": "come in first/second表名次"
+      },
+      {
+        "for": [
+          "进来；流行起来；起作用"
+        ],
+        "en": "Please come in and sit down.",
+        "zh": "请进来坐下。"
       }
     ]
   },
@@ -8889,6 +8952,14 @@
         "zh": "我们坐在海滩上看太阳升起。",
         "k": "use",
         "m": "日月升起用come up；落下用go down"
+      },
+      {
+        "for": [
+          "走近；（问题等）出现，被提出"
+        ],
+        "en": "A stranger came up and asked me the way.",
+        "zh": "一个陌生人走过来向我问路。",
+        "form": "came up"
       }
     ]
   },
@@ -10679,6 +10750,13 @@
         ],
         "en": "The snow cut off the village for a week.",
         "zh": "大雪使村子与外界隔绝了一周。"
+      },
+      {
+        "for": [
+          "切断；剪掉"
+        ],
+        "en": "He cut off some leaves.",
+        "zh": "他剪掉了一些叶子。"
       }
     ]
   },
@@ -14073,7 +14151,16 @@
   "fall down": {
     "en": "The old fence fell down during last night's storm.",
     "zh": "那道旧栅栏在昨晚的暴风雨中倒塌了。",
-    "form": "fell down"
+    "form": "fell down",
+    "other": [
+      {
+        "for": [
+          "跌倒；倒下"
+        ],
+        "en": "Don't run, or you will fall down.",
+        "zh": "别跑，不然会摔倒的。"
+      }
+    ]
   },
   "fall for": {
     "en": "Don't fall for emails that promise you free money.",
@@ -15883,7 +15970,16 @@
   },
   "get off": {
     "en": "We need to get off the bus at the next stop.",
-    "zh": "我们得在下一站下车。"
+    "zh": "我们得在下一站下车。",
+    "other": [
+      {
+        "for": [
+          "下（车、马等）"
+        ],
+        "en": "We get off the bus at the zoo.",
+        "zh": "我们在动物园下公交车。"
+      }
+    ]
   },
   "get off the ground": {
     "en": "Without enough money, the project will never get off the ground.",
@@ -16197,6 +16293,16 @@
         "zh": "他决定把自己的旧书捐给乡村学校。",
         "k": "diff",
         "m": "give away另有“泄露”义"
+      },
+      {
+        "for": [
+          "赠送；泄露"
+        ],
+        "en": "She gave away her old books to the children.",
+        "zh": "她把旧书送给了孩子们。",
+        "form": "gave away",
+        "k": "use",
+        "m": "give away 还有“泄露（秘密）”的意思"
       }
     ]
   },
@@ -18318,7 +18424,16 @@
   },
   "high jump": {
     "en": "He won the gold medal in the high jump last year.",
-    "zh": "去年他赢得了跳高金牌。"
+    "zh": "去年他赢得了跳高金牌。",
+    "other": [
+      {
+        "for": [
+          "跳高"
+        ],
+        "en": "He won the gold medal in the high jump last year.",
+        "zh": "去年他赢得了跳高金牌。"
+      }
+    ]
   },
   "high-bandwidth memory": {
     "en": "Modern AI accelerators rely on high-bandwidth memory to feed their compute units.",
@@ -18756,7 +18871,16 @@
   },
   "how long": {
     "en": "How long have you been learning to play the piano?",
-    "zh": "你学钢琴多久了？"
+    "zh": "你学钢琴多久了？",
+    "other": [
+      {
+        "for": [
+          "多长时间；多久"
+        ],
+        "en": "How long do you read every day?",
+        "zh": "你每天读多长时间的书？"
+      }
+    ]
   },
   "how many": {
     "en": "How many books did you borrow from the library?",
@@ -19227,7 +19351,16 @@
   },
   "in all": {
     "en": "There were about fifty people at the party in all.",
-    "zh": "参加聚会的总共约有五十人。"
+    "zh": "参加聚会的总共约有五十人。",
+    "other": [
+      {
+        "for": [
+          "总共"
+        ],
+        "en": "There are thirty students in all.",
+        "zh": "总共有三十个学生。"
+      }
+    ]
   },
   "in all probability": {
     "en": "In all probability, the flight will be delayed by the storm.",
@@ -21749,7 +21882,16 @@
   },
   "keep off": {
     "en": "Please keep off the grass while the seeds grow.",
-    "zh": "草籽生长期间，请勿踩踏草坪。"
+    "zh": "草籽生长期间，请勿踩踏草坪。",
+    "other": [
+      {
+        "for": [
+          "使远离，不接近"
+        ],
+        "en": "The fence helps keep off wild animals.",
+        "zh": "围栏有助于使野生动物远离。"
+      }
+    ]
   },
   "keep on": {
     "en": "They kept on walking despite the heavy rain.",
@@ -21819,7 +21961,16 @@
   },
   "keep out": {
     "en": "Thick curtains help keep out the cold at night.",
-    "zh": "厚窗帘有助于在夜间把寒气挡在外面。"
+    "zh": "厚窗帘有助于在夜间把寒气挡在外面。",
+    "other": [
+      {
+        "for": [
+          "不让……进入；挡在外面"
+        ],
+        "en": "Danger! Keep out!",
+        "zh": "危险！请勿进入！"
+      }
+    ]
   },
   "keep out of": {
     "en": "I try to keep out of my neighbors' arguments.",
@@ -22652,7 +22803,17 @@
   },
   "lead up to": {
     "en": "Historians studied the events that lead up to the war.",
-    "zh": "历史学家研究了导致这场战争的一系列事件。"
+    "zh": "历史学家研究了导致这场战争的一系列事件。",
+    "other": [
+      {
+        "for": [
+          "是……的前奏；渐渐引到"
+        ],
+        "en": "The film shows the events that led up to the war.",
+        "zh": "这部电影展现了战争爆发前的一系列事件。",
+        "form": "led up to"
+      }
+    ]
   },
   "leader election": {
     "en": "The cluster starts a leader election when the primary node fails.",
@@ -22696,7 +22857,16 @@
   },
   "learn from": {
     "en": "A wise person will learn from past mistakes.",
-    "zh": "聪明人会从过去的错误中吸取教训。"
+    "zh": "聪明人会从过去的错误中吸取教训。",
+    "other": [
+      {
+        "for": [
+          "向……学习；从……中学习"
+        ],
+        "en": "We should learn from each other.",
+        "zh": "我们应该互相学习。"
+      }
+    ]
   },
   "learn from mistakes": {
     "en": "Smart teams learn from their mistakes and improve quickly.",
@@ -22704,6 +22874,15 @@
     "form": [
       "learn from",
       "mistakes"
+    ],
+    "other": [
+      {
+        "for": [
+          "从错误中学习"
+        ],
+        "en": "We can learn from mistakes.",
+        "zh": "我们可以从错误中学习。"
+      }
     ]
   },
   "learn of": {
@@ -23322,6 +23501,13 @@
         ],
         "en": "His music will live on forever.",
         "zh": "他的音乐将永远继续存在下去。"
+      },
+      {
+        "for": [
+          "以……为主食；靠……生活"
+        ],
+        "en": "Pandas live on bamboo.",
+        "zh": "熊猫以竹子为主食。"
       }
     ]
   },
@@ -23607,6 +23793,13 @@
         "zh": "看墙上的那幅画。",
         "k": "diff",
         "m": "look at主动看；see看见；watch看动态"
+      },
+      {
+        "for": [
+          "看；瞧"
+        ],
+        "en": "Look at the blackboard, please.",
+        "zh": "请看黑板。"
       }
     ]
   },
@@ -24676,6 +24869,20 @@
         "zh": "我爸爸喜欢给我妹妹编睡前故事。",
         "k": "diff",
         "m": "make up 口头现编；write 书面写作"
+      },
+      {
+        "for": [
+          "构成；编造；弥补；化妆"
+        ],
+        "en": "Women make up half of the workforce.",
+        "zh": "女性构成了一半的劳动力。"
+      },
+      {
+        "for": [
+          "组成，构成；编造"
+        ],
+        "en": "Girls make up half of our class.",
+        "zh": "女生占我们班的一半。"
       }
     ]
   },
@@ -27332,6 +27539,13 @@
         "zh": "她在那叠文件上面压了一块重石头。",
         "k": "diff",
         "m": "此处表物理位置“在上面”，区别于“除…之外”。"
+      },
+      {
+        "for": [
+          "在……上面；除……之外"
+        ],
+        "en": "There is a clock on top of the bookcase.",
+        "zh": "书柜上面有一个钟。"
       }
     ]
   },
@@ -29272,7 +29486,16 @@
   },
   "play a joke on": {
     "en": "The boys decided to play a joke on their new roommate.",
-    "zh": "男孩们决定捉弄一下新来的室友。"
+    "zh": "男孩们决定捉弄一下新来的室友。",
+    "other": [
+      {
+        "for": [
+          "和……开玩笑；捉弄"
+        ],
+        "en": "Don't play a joke on him.",
+        "zh": "不要捉弄他。"
+      }
+    ]
   },
   "play a part in": {
     "en": "Everyone can play a part in protecting the environment.",
@@ -30963,6 +31186,15 @@
     "form": [
       "put",
       "back"
+    ],
+    "other": [
+      {
+        "for": [
+          "放回原处"
+        ],
+        "en": "Please put back the book.",
+        "zh": "请把书放回原处。"
+      }
     ]
   },
   "put behind": {
@@ -31270,6 +31502,13 @@
         "zh": "学校将在公告栏上张贴考试成绩。",
         "k": "diff",
         "m": "put up张贴，take down取下"
+      },
+      {
+        "for": [
+          "挂起；张贴；搭建"
+        ],
+        "en": "We put up lights at Christmas.",
+        "zh": "圣诞节我们挂起彩灯。"
       }
     ]
   },
@@ -33580,6 +33819,14 @@
         "zh": "那名出纳企图携公司的钱款潜逃。",
         "k": "use",
         "m": "run away with 指携…潜逃；也指失控"
+      },
+      {
+        "for": [
+          "逃跑；跑开"
+        ],
+        "en": "The cat ran away.",
+        "zh": "猫跑掉了。",
+        "form": "ran away"
       }
     ]
   },
@@ -33954,7 +34201,16 @@
   },
   "say hello to": {
     "en": "Please say hello to your parents for me.",
-    "zh": "请代我向你父母问好。"
+    "zh": "请代我向你父母问好。",
+    "other": [
+      {
+        "for": [
+          "向……问好"
+        ],
+        "en": "Say hello to your teacher.",
+        "zh": "向你的老师问好。"
+      }
+    ]
   },
   "say to oneself": {
     "en": "\"I can do this,\" she said to herself before the exam.",
@@ -34900,6 +35156,13 @@
         "zh": "我们一大早就出发了。",
         "k": "use",
         "m": "set out to do 指着手做某事。"
+      },
+      {
+        "for": [
+          "出发，动身；开始"
+        ],
+        "en": "They set out for the mountains at dawn.",
+        "zh": "他们黎明时出发去山里。"
       }
     ]
   },
@@ -36537,6 +36800,13 @@
         "zh": "我们老师绝不容忍任何粗鲁行为。",
         "k": "use",
         "m": "表忍受时多用于否定句；另指代表"
+      },
+      {
+        "for": [
+          "代表；象征"
+        ],
+        "en": "The letters \"UN\" stand for \"United Nations\".",
+        "zh": "字母 UN 代表“联合国”。"
       }
     ]
   },
@@ -36668,7 +36938,17 @@
   },
   "start with": {
     "en": "Let's start with a simple question about your hometown.",
-    "zh": "我们先从一个关于你家乡的简单问题开始吧。"
+    "zh": "我们先从一个关于你家乡的简单问题开始吧。",
+    "other": [
+      {
+        "for": [
+          "从……开始"
+        ],
+        "en": "The word \"book\" starts with \"b\".",
+        "zh": "单词 book 以字母 b 开头。",
+        "form": "starts with"
+      }
+    ]
   },
   "start with a clean slate": {
     "en": "After the apology, they agreed to start with a clean slate.",
@@ -39458,6 +39738,13 @@
         "zh": "你认为我们学校图书馆的新计划怎么样？",
         "k": "use",
         "m": "问看法用What，不用How"
+      },
+      {
+        "for": [
+          "认为；想起；考虑"
+        ],
+        "en": "What do you think of the film?",
+        "zh": "你觉得这部电影怎么样？"
       }
     ]
   },
@@ -42713,7 +43000,17 @@
   "wipe out": {
     "en": "A sudden power surge wiped out all the data on the drive.",
     "zh": "一次突然的电涌把硬盘上的数据全部清除了。",
-    "form": "wiped out"
+    "form": "wiped out",
+    "other": [
+      {
+        "for": [
+          "彻底消灭；擦去"
+        ],
+        "en": "The disease wiped out many fish in the river.",
+        "zh": "这种病使河里的许多鱼灭绝了。",
+        "form": "wiped out"
+      }
+    ]
   },
   "wipe up": {
     "en": "He grabbed a towel to wipe up the spilled coffee.",
@@ -45631,7 +45928,16 @@
   },
   "the West Lake": {
     "en": "Many visitors enjoy walking around the West Lake in Hangzhou.",
-    "zh": "许多游客喜欢在杭州西湖边漫步。"
+    "zh": "许多游客喜欢在杭州西湖边漫步。",
+    "other": [
+      {
+        "for": [
+          "西湖"
+        ],
+        "en": "Many visitors enjoy walking around the West Lake in Hangzhou.",
+        "zh": "许多游客喜欢在杭州西湖边漫步。"
+      }
+    ]
   },
   "the Western Regions": {
     "en": "Zhang Qian was sent to the Western Regions as an envoy.",
@@ -64699,7 +65005,16 @@
   },
   "do sports": {
     "en": "Many students do sports after class to stay healthy.",
-    "zh": "许多学生课后做运动以保持健康。"
+    "zh": "许多学生课后做运动以保持健康。",
+    "other": [
+      {
+        "for": [
+          "做体育运动"
+        ],
+        "en": "We do sports after school.",
+        "zh": "我们放学后做运动。"
+      }
+    ]
   },
   "do tai chi": {
     "en": "Every morning, my grandma and her friends do tai chi.",
@@ -66344,7 +66659,16 @@
   },
   "share ideas": {
     "en": "The online forum lets students share ideas about their projects.",
-    "zh": "这个网络论坛让学生们交流有关课题的想法。"
+    "zh": "这个网络论坛让学生们交流有关课题的想法。",
+    "other": [
+      {
+        "for": [
+          "交流想法"
+        ],
+        "en": "We share ideas in class.",
+        "zh": "我们在课堂上交流想法。"
+      }
+    ]
   },
   "share option": {
     "en": "Senior staff were offered a share option as part of their pay.",
@@ -70771,7 +71095,16 @@
   },
   "open day": {
     "en": "The university holds an open day for new applicants every June.",
-    "zh": "这所大学每年六月为新申请者举办开放日。"
+    "zh": "这所大学每年六月为新申请者举办开放日。",
+    "other": [
+      {
+        "for": [
+          "（学校等的）开放日"
+        ],
+        "en": "My parents come to our school on the open day.",
+        "zh": "开放日那天，我父母来到我们学校。"
+      }
+    ]
   },
   "open roof": {
     "en": "The restaurant has an open roof, so diners can see the stars.",
@@ -73478,7 +73811,16 @@
   },
   "salt water": {
     "en": "Gargling with warm salt water may ease a sore throat.",
-    "zh": "用温盐水漱口可以缓解喉咙痛。"
+    "zh": "用温盐水漱口可以缓解喉咙痛。",
+    "other": [
+      {
+        "for": [
+          "咸水；海水"
+        ],
+        "en": "There is salt water in the sea.",
+        "zh": "海里是咸水。"
+      }
+    ]
   },
   "same language": {
     "en": "The two neighbouring countries share the same language.",
@@ -105769,7 +106111,16 @@
   },
   "some more": {
     "en": "Would you like some more soup before dessert?",
-    "zh": "上甜点之前，你要不要再喝点汤？"
+    "zh": "上甜点之前，你要不要再喝点汤？",
+    "other": [
+      {
+        "for": [
+          "再来一些；更多的"
+        ],
+        "en": "Would you like some more rice?",
+        "zh": "你想再来一些米饭吗？"
+      }
+    ]
   },
   "not yet": {
     "en": "I have not yet finished my science homework.",
@@ -106352,7 +106703,17 @@
   },
   "sweet dumpling": {
     "en": "She gave me a warm sweet dumpling at the Lantern Festival.",
-    "zh": "元宵节那天，她给了我一个热乎乎的元宵。"
+    "zh": "元宵节那天，她给了我一个热乎乎的元宵。",
+    "other": [
+      {
+        "for": [
+          "汤圆"
+        ],
+        "en": "We eat sweet dumplings at the Lantern Festival.",
+        "zh": "元宵节我们吃汤圆。",
+        "form": "sweet dumplings"
+      }
+    ]
   },
   "the Pentagon": {
     "en": "Reporters gathered outside the Pentagon to wait for the news.",
@@ -106958,7 +107319,16 @@
   },
   "birthday card": {
     "en": "I drew a cat on the birthday card for my sister.",
-    "zh": "我在送给妹妹的生日贺卡上画了一只猫。"
+    "zh": "我在送给妹妹的生日贺卡上画了一只猫。",
+    "other": [
+      {
+        "for": [
+          "生日贺卡"
+        ],
+        "en": "This is a birthday card for you.",
+        "zh": "这是给你的生日贺卡。"
+      }
+    ]
   },
   "run into danger": {
     "en": "Hikers who leave the marked path may run into danger.",
@@ -111962,7 +112332,16 @@
   },
   "West Lake": {
     "en": "We took a boat ride across West Lake at sunset.",
-    "zh": "日落时分，我们乘船游览了西湖。"
+    "zh": "日落时分，我们乘船游览了西湖。",
+    "other": [
+      {
+        "for": [
+          "西湖"
+        ],
+        "en": "We took a boat ride across West Lake at sunset.",
+        "zh": "日落时分，我们乘船游览了西湖。"
+      }
+    ]
   },
   "Golden Beach": {
     "en": "The children built sandcastles all afternoon at Golden Beach.",
@@ -112796,7 +113175,16 @@
   },
   "so much": {
     "en": "Thank you so much for helping me with my bags.",
-    "zh": "非常感谢你帮我拿包。"
+    "zh": "非常感谢你帮我拿包。",
+    "other": [
+      {
+        "for": [
+          "这么多；非常"
+        ],
+        "en": "Thank you so much!",
+        "zh": "非常感谢你！"
+      }
+    ]
   },
   "help yourself": {
     "en": "There are fresh cookies on the plate, so please help yourself.",
@@ -112838,7 +113226,16 @@
   },
   "green beans": {
     "en": "Mom cooked green beans with garlic for dinner.",
-    "zh": "妈妈晚饭做了蒜蓉豆角。"
+    "zh": "妈妈晚饭做了蒜蓉豆角。",
+    "other": [
+      {
+        "for": [
+          "四季豆；青豆角"
+        ],
+        "en": "I don't like green beans.",
+        "zh": "我不喜欢四季豆。"
+      }
+    ]
   },
   "wash my clothes": {
     "en": "I usually wash my clothes on Sunday afternoon.",
@@ -112862,7 +113259,16 @@
   },
   "do kung fu": {
     "en": "My grandfather can still do kung fu in the garden.",
-    "zh": "我爷爷现在还能在花园里练武术。"
+    "zh": "我爷爷现在还能在花园里练武术。",
+    "other": [
+      {
+        "for": [
+          "练功夫"
+        ],
+        "en": "I can do kung fu.",
+        "zh": "我会练功夫。"
+      }
+    ]
   },
   "draw cartoons": {
     "en": "Ben likes to draw cartoons of his pet dog.",
@@ -120257,7 +120663,16 @@
   },
   "take a picture": {
     "en": "Could you take a picture of us by the lake?",
-    "zh": "你能给我们在湖边拍张照片吗？"
+    "zh": "你能给我们在湖边拍张照片吗？",
+    "other": [
+      {
+        "for": [
+          "拍照"
+        ],
+        "en": "Let's take a picture together.",
+        "zh": "我们一起拍张照吧。"
+      }
+    ]
   },
   "United States": {
     "en": "My aunt has lived in the United States for five years.",
@@ -120914,7 +121329,16 @@
   },
   "go straight": {
     "en": "Go straight and then turn left at the bookstore.",
-    "zh": "先直行，然后在书店处左转。"
+    "zh": "先直行，然后在书店处左转。",
+    "other": [
+      {
+        "for": [
+          "直走"
+        ],
+        "en": "Go straight and turn left.",
+        "zh": "直走，然后左转。"
+      }
+    ]
   },
   "buy toys": {
     "en": "Dad took us to the mall to buy toys.",
@@ -131983,5 +132407,885 @@
   "first-person view": {
     "en": "In first-person view, you see only your own hands.",
     "zh": "在第一人称视角下，你只能看到自己的手。"
+  },
+  "British Isles": {
+    "en": "Ireland is the second largest island in the British Isles.",
+    "zh": "爱尔兰岛是不列颠群岛的第二大岛。"
+  },
+  "Costa Rica": {
+    "en": "Costa Rica is famous for its rainforests and wildlife.",
+    "zh": "哥斯达黎加以雨林和野生动物闻名。"
+  },
+  "Easter Island": {
+    "en": "The stone statues on Easter Island are hundreds of years old.",
+    "zh": "复活节岛上的石像有几百年的历史。"
+  },
+  "Latin America": {
+    "en": "Spanish is spoken in most countries of Latin America.",
+    "zh": "拉丁美洲大多数国家说西班牙语。"
+  },
+  "Qinghai-Tibet Plateau": {
+    "en": "The Qinghai-Tibet Plateau is often called the roof of the world.",
+    "zh": "青藏高原常被称为世界屋脊。"
+  },
+  "South African": {
+    "en": "My new classmate has a South African father.",
+    "zh": "我的新同学有一位南非父亲。"
+  },
+  "South Korea": {
+    "en": "My aunt went to South Korea on business last week.",
+    "zh": "我姑姑上周去韩国出差了。"
+  },
+  "a new lease of life": {
+    "en": "The new roof gave the old theatre a new lease of life.",
+    "zh": "新屋顶让这座老剧院焕发了新生。"
+  },
+  "a sense of": {
+    "en": "Finishing the race gave him a sense of achievement.",
+    "zh": "跑完比赛给了他一种成就感。"
+  },
+  "be diagnosed with": {
+    "en": "She was shocked to be diagnosed with cancer.",
+    "zh": "得知自己被诊断患有癌症，她十分震惊。"
+  },
+  "beg the question": {
+    "en": "His plan sounds good, but it begs the question of who will pay.",
+    "zh": "他的计划听起来不错，但让人不禁想问由谁来付钱。",
+    "form": "begs the question"
+  },
+  "bucket list": {
+    "en": "Seeing the northern lights is at the top of my bucket list.",
+    "zh": "看北极光是我遗愿清单上的第一项。"
+  },
+  "burst open": {
+    "en": "The box was so full that it burst open.",
+    "zh": "盒子装得太满，一下子裂开了。"
+  },
+  "couple with": {
+    "en": "Hard work coupled with patience will bring good results.",
+    "zh": "努力加上耐心，会带来好结果。",
+    "form": "coupled with",
+    "k": "use",
+    "m": "常用被动形式 coupled with"
+  },
+  "fall for the scam": {
+    "en": "He lost all his savings because he fell for the scam.",
+    "zh": "他因为上当受骗，失去了全部积蓄。",
+    "form": "fell for the scam",
+    "k": "use",
+    "m": "fall for 表示“上……的当”"
+  },
+  "feel a lump in one's throat": {
+    "en": "I felt a lump in my throat when we said goodbye.",
+    "zh": "我们道别时，我喉咙哽住了。",
+    "form": "felt a lump in my throat"
+  },
+  "fill with": {
+    "en": "Her eyes filled with tears when she heard the news.",
+    "zh": "听到这个消息，她眼里充满了泪水。",
+    "form": "filled with"
+  },
+  "gender discrimination": {
+    "en": "The law protects women from gender discrimination at work.",
+    "zh": "这项法律保护女性在工作中不受性别歧视。"
+  },
+  "least developed country": {
+    "en": "The least developed countries need more help to fight hunger.",
+    "zh": "最不发达国家需要更多帮助来对抗饥饿。",
+    "form": "least developed countries",
+    "k": "use",
+    "m": "常缩写为 LDC"
+  },
+  "marine ecosystem": {
+    "en": "Plastic waste is harming the whole marine ecosystem.",
+    "zh": "塑料垃圾正在危害整个海洋生态系统。"
+  },
+  "nothing short of": {
+    "en": "Her recovery was nothing short of a miracle.",
+    "zh": "她的康复简直是个奇迹。"
+  },
+  "off the track": {
+    "en": "The train ran off the track in the heavy snow.",
+    "zh": "火车在大雪中脱轨了。"
+  },
+  "penalty area": {
+    "en": "He was knocked down inside the penalty area.",
+    "zh": "他在禁区内被撞倒了。"
+  },
+  "pep talk": {
+    "en": "The coach gave the team a pep talk before the final.",
+    "zh": "决赛前教练给球队讲话鼓劲。"
+  },
+  "radiocarbon dating": {
+    "en": "Scientists used radiocarbon dating to find the age of the bones.",
+    "zh": "科学家用放射性碳年代测定法来确定这些骨头的年代。"
+  },
+  "shower sb with": {
+    "en": "His fans showered him with gifts and flowers.",
+    "zh": "粉丝们送给他大量礼物和鲜花。",
+    "form": [
+      "showered",
+      "with"
+    ]
+  },
+  "sting ray": {
+    "en": "A sting ray has a long tail with a sharp spine.",
+    "zh": "刺鳐有一条带尖刺的长尾巴。",
+    "k": "spell",
+    "m": "也写作 stingray"
+  },
+  "tear oneself away from": {
+    "en": "He could not tear himself away from the exciting book.",
+    "zh": "他舍不得放下那本精彩的书。",
+    "form": "tear himself away from"
+  },
+  "the Middle Kingdom": {
+    "en": "China has long been known as the Middle Kingdom.",
+    "zh": "中国长期以来被称为“中央之国”。"
+  },
+  "the Strait of Malacca": {
+    "en": "Thousands of ships pass through the Strait of Malacca every year.",
+    "zh": "每年有成千上万艘船只通过马六甲海峡。"
+  },
+  "the tip of the iceberg": {
+    "en": "These complaints are only the tip of the iceberg.",
+    "zh": "这些投诉只是冰山一角。"
+  },
+  "tin cup": {
+    "en": "The old man drank water from a tin cup.",
+    "zh": "老人用锡杯喝水。"
+  },
+  "toy ship": {
+    "en": "The boy put his toy ship in the water.",
+    "zh": "男孩把玩具船放进了水里。"
+  },
+  "toy bear": {
+    "en": "She sleeps with her toy bear every night.",
+    "zh": "她每天晚上抱着玩具熊睡觉。"
+  },
+  "toy car": {
+    "en": "He is playing with a toy car.",
+    "zh": "他正在玩一辆玩具小汽车。"
+  },
+  "there be": {
+    "en": "There is a map on the wall.",
+    "zh": "墙上有一张地图。",
+    "form": "there is",
+    "k": "use",
+    "m": "单数用 there is，复数用 there are。"
+  },
+  "cross the street": {
+    "en": "Look left and right before you cross the street.",
+    "zh": "过马路前要左右看一看。"
+  },
+  "go out to play": {
+    "en": "You can go out to play after lunch.",
+    "zh": "吃完午饭你可以出去玩。"
+  },
+  "half past six": {
+    "en": "I get up at half past six.",
+    "zh": "我六点半起床。"
+  },
+  "play erhu": {
+    "en": "My grandpa can play erhu very well.",
+    "zh": "我爷爷二胡拉得很好。"
+  },
+  "take an umbrella": {
+    "en": "It's raining. Please take an umbrella.",
+    "zh": "下雨了，请带上雨伞。"
+  },
+  "wear a cap": {
+    "en": "It's sunny today, so wear a cap.",
+    "zh": "今天阳光很强，戴顶帽子吧。"
+  },
+  "put on a coat": {
+    "en": "It's cold outside. Put on a coat.",
+    "zh": "外面很冷，穿上外套吧。"
+  },
+  "labor education": {
+    "en": "We have labor education every Friday.",
+    "zh": "我们每周五上劳动教育课。"
+  },
+  "enjoy the moon": {
+    "en": "We enjoy the moon at the Mid-Autumn Festival.",
+    "zh": "中秋节我们赏月。"
+  },
+  "pack clothes": {
+    "en": "I help my mother pack clothes for the trip.",
+    "zh": "我帮妈妈收拾旅行要带的衣服。"
+  },
+  "win the game": {
+    "en": "Our team will win the game.",
+    "zh": "我们队会赢得比赛。"
+  },
+  "buy a gift": {
+    "en": "I want to buy a gift for my friend.",
+    "zh": "我想给朋友买一份礼物。"
+  },
+  "small size": {
+    "en": "This T-shirt is a small size.",
+    "zh": "这件 T 恤是小号的。"
+  },
+  "large size": {
+    "en": "Do you have this coat in a large size?",
+    "zh": "这件外套有大号的吗？"
+  },
+  "a pair of shoes": {
+    "en": "My mother bought me a pair of shoes.",
+    "zh": "妈妈给我买了一双鞋。"
+  },
+  "a moment ago": {
+    "en": "He was here a moment ago.",
+    "zh": "他刚才还在这里。"
+  },
+  "computer lab": {
+    "en": "We have a computer class in the computer lab.",
+    "zh": "我们在计算机房上电脑课。"
+  },
+  "public toilet": {
+    "en": "Excuse me, is there a public toilet near here?",
+    "zh": "请问，这附近有公共厕所吗？"
+  },
+  "kinds of": {
+    "en": "There are many kinds of flowers in the park.",
+    "zh": "公园里有各种各样的花。"
+  },
+  "have a football match": {
+    "en": "We will have a football match this Saturday.",
+    "zh": "这个星期六我们要举行足球比赛。"
+  },
+  "borrow a book": {
+    "en": "I want to borrow a book from the library.",
+    "zh": "我想从图书馆借一本书。"
+  },
+  "reading room": {
+    "en": "Please be quiet in the reading room.",
+    "zh": "在阅览室里请保持安静。"
+  },
+  "go water skiing": {
+    "en": "They will go water skiing at the beach.",
+    "zh": "他们要去海边滑水。"
+  },
+  "cartoon character": {
+    "en": "Who is your favourite cartoon character?",
+    "zh": "你最喜欢的卡通人物是谁？"
+  },
+  "watch a show": {
+    "en": "We watched a show last night.",
+    "zh": "昨晚我们看了一场表演。",
+    "form": "watched a show"
+  },
+  "100-meter race": {
+    "en": "He came first in the 100-meter race.",
+    "zh": "他在 100 米赛跑中得了第一名。"
+  },
+  "discus throwing": {
+    "en": "Discus throwing is an old sport.",
+    "zh": "掷铁饼是一项古老的运动。"
+  },
+  "school sale": {
+    "en": "We sold our old books at the school sale.",
+    "zh": "我们在学校义卖会上卖掉了旧书。"
+  },
+  "Hope School": {
+    "en": "They gave some books to a Hope School.",
+    "zh": "他们给一所希望学校送了一些书。"
+  },
+  "a plate of beef": {
+    "en": "I would like a plate of beef.",
+    "zh": "我想要一盘牛肉。"
+  },
+  "a piece of pizza": {
+    "en": "Can I have a piece of pizza?",
+    "zh": "我可以吃一块比萨饼吗？"
+  },
+  "a bowl of porridge": {
+    "en": "I had a bowl of porridge this morning.",
+    "zh": "我今天早上喝了一碗粥。"
+  },
+  "a bottle of water": {
+    "en": "Please give me a bottle of water.",
+    "zh": "请给我一瓶水。"
+  },
+  "a glass of juice": {
+    "en": "She drinks a glass of juice every day.",
+    "zh": "她每天喝一杯果汁。"
+  },
+  "visit relatives and friends": {
+    "en": "We visit relatives and friends at the Spring Festival.",
+    "zh": "春节时我们走亲访友。"
+  },
+  "put up couplets": {
+    "en": "My father and I put up couplets on the door.",
+    "zh": "我和爸爸在门上贴对联。"
+  },
+  "hang lanterns": {
+    "en": "People hang lanterns before the festival.",
+    "zh": "人们在节日前挂灯笼。"
+  },
+  "make paper-cuts": {
+    "en": "Grandma teaches me to make paper-cuts.",
+    "zh": "奶奶教我剪纸。"
+  },
+  "exchange greetings": {
+    "en": "People exchange greetings on New Year's Day.",
+    "zh": "元旦那天，人们互相问候。"
+  },
+  "do house cleaning": {
+    "en": "We do house cleaning before the Spring Festival.",
+    "zh": "春节前我们打扫房子。"
+  },
+  "letter card": {
+    "en": "Show me the letter card \"A\".",
+    "zh": "把字母卡片 A 给我看看。"
+  },
+  "feel much better": {
+    "en": "I feel much better now. Thank you.",
+    "zh": "我现在感觉好多了，谢谢你。"
+  },
+  "a good helper": {
+    "en": "Tom is a good helper at home.",
+    "zh": "汤姆在家是个好帮手。"
+  },
+  "make a fruit salad": {
+    "en": "Let's make a fruit salad.",
+    "zh": "我们来做水果沙拉吧。"
+  },
+  "try it": {
+    "en": "This cake is yummy. Try it!",
+    "zh": "这个蛋糕很好吃，尝一尝吧！"
+  },
+  "Happy New Year": {
+    "en": "Happy New Year, everyone!",
+    "zh": "大家新年快乐！"
+  },
+  "in a village": {
+    "en": "My grandparents live in a village.",
+    "zh": "我的爷爷奶奶住在村子里。"
+  },
+  "come after": {
+    "en": "Tuesday comes after Monday.",
+    "zh": "星期二在星期一之后。",
+    "form": "comes after"
+  },
+  "have no value": {
+    "en": "These old toys have no value, but I love them.",
+    "zh": "这些旧玩具不值钱，但我很喜欢它们。"
+  },
+  "black and white": {
+    "en": "The panda is black and white.",
+    "zh": "大熊猫是黑白相间的。"
+  },
+  "help people": {
+    "en": "Doctors help people.",
+    "zh": "医生帮助人们。"
+  },
+  "say cheese": {
+    "en": "Look at me and say cheese!",
+    "zh": "看着我，笑一个！",
+    "k": "use",
+    "m": "拍照时说，读 cheese 时嘴形像在笑。"
+  },
+  "one day at school": {
+    "en": "This story is about one day at school.",
+    "zh": "这个故事讲的是在学校的一天。"
+  },
+  "another day": {
+    "en": "Let's go to the zoo another day.",
+    "zh": "我们改天再去动物园吧。"
+  },
+  "many thanks": {
+    "en": "Many thanks for your help.",
+    "zh": "非常感谢你的帮助。"
+  },
+  "great place": {
+    "en": "The park is a great place to play.",
+    "zh": "公园是个玩耍的好地方。"
+  },
+  "speak English very well": {
+    "en": "My sister can speak English very well.",
+    "zh": "我姐姐英语说得很好。"
+  },
+  "in the same group": {
+    "en": "Lily and I are in the same group.",
+    "zh": "我和莉莉在同一组。"
+  },
+  "help each other": {
+    "en": "Good friends help each other.",
+    "zh": "好朋友互相帮助。"
+  },
+  "science class": {
+    "en": "We grow plants in science class.",
+    "zh": "我们在科学课上种植物。"
+  },
+  "body part": {
+    "en": "The nose is a body part.",
+    "zh": "鼻子是身体的一个部位。"
+  },
+  "every week": {
+    "en": "I go swimming every week.",
+    "zh": "我每周都去游泳。"
+  },
+  "school rules": {
+    "en": "We must follow the school rules.",
+    "zh": "我们必须遵守校规。"
+  },
+  "class rules": {
+    "en": "Let's read the class rules together.",
+    "zh": "我们一起来读一读班规。"
+  },
+  "get to school": {
+    "en": "I get to school at eight.",
+    "zh": "我八点到校。"
+  },
+  "ask questions": {
+    "en": "You can ask questions in class.",
+    "zh": "课堂上你可以提问。"
+  },
+  "sit straight": {
+    "en": "Please sit straight and listen.",
+    "zh": "请坐直，认真听。"
+  },
+  "wear a seat belt": {
+    "en": "Always wear a seat belt in the car.",
+    "zh": "坐车时一定要系安全带。"
+  },
+  "at the bus stop": {
+    "en": "We are waiting at the bus stop.",
+    "zh": "我们正在公交车站等车。"
+  },
+  "cry wolf": {
+    "en": "Don't cry wolf, or no one will help you.",
+    "zh": "别喊“狼来了”，不然没人会帮你。",
+    "k": "use",
+    "m": "来自《狼来了》的故事，指发假警报。"
+  },
+  "feel bored": {
+    "en": "The boy feels bored on the hill.",
+    "zh": "男孩在山上觉得很无聊。",
+    "form": "feels bored"
+  },
+  "rain hard": {
+    "en": "It is raining hard outside.",
+    "zh": "外面正下着大雨。",
+    "form": "raining hard"
+  },
+  "set off fireworks": {
+    "en": "We set off fireworks at the Spring Festival.",
+    "zh": "我们在春节放烟花。"
+  },
+  "plant trees": {
+    "en": "We plant trees in spring.",
+    "zh": "我们在春天植树。"
+  },
+  "give thanks to": {
+    "en": "We give thanks to our teachers on Teachers' Day.",
+    "zh": "教师节那天，我们感谢老师。"
+  },
+  "like a king": {
+    "en": "He eats breakfast like a king.",
+    "zh": "他早餐吃得像国王一样丰盛。"
+  },
+  "play badminton": {
+    "en": "I play badminton with my father.",
+    "zh": "我和爸爸打羽毛球。"
+  },
+  "wash my hands": {
+    "en": "I wash my hands before dinner.",
+    "zh": "我晚饭前洗手。"
+  },
+  "every night": {
+    "en": "I read a story every night.",
+    "zh": "我每晚都读一个故事。"
+  },
+  "after meals": {
+    "en": "Wash the dishes after meals.",
+    "zh": "饭后要洗碗。"
+  },
+  "brush one's teeth": {
+    "en": "I brush my teeth every morning.",
+    "zh": "我每天早上刷牙。",
+    "form": "brush my teeth",
+    "k": "use",
+    "m": "one's 要换成 my、your、his 等。"
+  },
+  "use the toilet": {
+    "en": "May I use the toilet, please?",
+    "zh": "请问我可以上厕所吗？"
+  },
+  "look fit": {
+    "en": "You look fit! Do you play sports?",
+    "zh": "你看上去很健康！你做运动吗？"
+  },
+  "school day": {
+    "en": "Monday is a school day.",
+    "zh": "星期一是上学日。"
+  },
+  "do maths": {
+    "en": "I do maths after school.",
+    "zh": "我放学后做算术题。"
+  },
+  "run fast": {
+    "en": "Rabbits can run fast.",
+    "zh": "兔子跑得快。"
+  },
+  "jump far": {
+    "en": "Frogs can jump far.",
+    "zh": "青蛙能跳得很远。"
+  },
+  "jump high": {
+    "en": "The cat can jump high.",
+    "zh": "这只猫能跳得很高。"
+  },
+  "run a relay race": {
+    "en": "Our class will run a relay race.",
+    "zh": "我们班要跑接力赛。"
+  },
+  "have a race": {
+    "en": "Let's have a race to the tree!",
+    "zh": "我们赛跑，看谁先到那棵树！"
+  },
+  "tea table": {
+    "en": "My glasses are on the tea table.",
+    "zh": "我的眼镜在茶几上。"
+  },
+  "fold the clothes": {
+    "en": "I can fold the clothes.",
+    "zh": "我会叠衣服。"
+  },
+  "water the flowers": {
+    "en": "I help Grandpa water the flowers.",
+    "zh": "我帮爷爷浇花。"
+  },
+  "blow down": {
+    "en": "The wolf can't blow down the brick house.",
+    "zh": "狼吹不倒砖房子。"
+  },
+  "different countries": {
+    "en": "My friends are from different countries.",
+    "zh": "我的朋友来自不同的国家。"
+  },
+  "Chinese painting": {
+    "en": "This Chinese painting is beautiful.",
+    "zh": "这幅中国画很美。"
+  },
+  "in the park": {
+    "en": "The children are playing in the park.",
+    "zh": "孩子们正在公园里玩。"
+  },
+  "turn dark": {
+    "en": "The sky is turning dark.",
+    "zh": "天空正在变暗。",
+    "form": "turning dark"
+  },
+  "see pandas": {
+    "en": "We can see pandas in Chengdu.",
+    "zh": "在成都我们可以看到熊猫。"
+  },
+  "look for something": {
+    "en": "Are you looking for something?",
+    "zh": "你在找东西吗？",
+    "form": "looking for something"
+  },
+  "very well": {
+    "en": "She can swim very well.",
+    "zh": "她游泳游得很好。"
+  },
+  "use a dictionary": {
+    "en": "I use a dictionary when I read English books.",
+    "zh": "我读英语书时会使用词典。"
+  },
+  "science show": {
+    "en": "We saw a robot at the science show.",
+    "zh": "我们在科学展上看到了一个机器人。"
+  },
+  "a few minutes later": {
+    "en": "A few minutes later, he came back.",
+    "zh": "几分钟后，他回来了。"
+  },
+  "family member": {
+    "en": "How many family members do you have?",
+    "zh": "你家有几口人？",
+    "form": "family members"
+  },
+  "enjoy the full moon": {
+    "en": "We eat mooncakes and enjoy the full moon.",
+    "zh": "我们吃月饼、赏圆月。"
+  },
+  "on the Internet": {
+    "en": "I read the news on the Internet.",
+    "zh": "我在网上看新闻。"
+  },
+  "stay at home": {
+    "en": "I stay at home on rainy days.",
+    "zh": "下雨天我待在家里。"
+  },
+  "ask for food": {
+    "en": "The monster came to the village to ask for food.",
+    "zh": "怪兽来到村子里讨要食物。"
+  },
+  "ever since then": {
+    "en": "Ever since then, they have been friends.",
+    "zh": "从那以后，他们一直是朋友。"
+  },
+  "traditional food": {
+    "en": "Dumplings are a traditional food in China.",
+    "zh": "饺子是中国的传统食物。"
+  },
+  "New Year cake": {
+    "en": "We eat New Year cake at the Spring Festival.",
+    "zh": "春节时我们吃年糕。"
+  },
+  "so many": {
+    "en": "There are so many stars in the sky!",
+    "zh": "天上有这么多星星！"
+  },
+  "many times": {
+    "en": "I have read this book many times.",
+    "zh": "这本书我读过很多次。"
+  },
+  "look great": {
+    "en": "You look great in that dress.",
+    "zh": "你穿那条连衣裙很好看。"
+  },
+  "a few days later": {
+    "en": "A few days later, the horse came home.",
+    "zh": "几天后，那匹马回家了。"
+  },
+  "be unfit to": {
+    "en": "He was unfit to be a soldier.",
+    "zh": "他不适合当兵。",
+    "form": "was unfit to"
+  },
+  "local people": {
+    "en": "The local people are very kind.",
+    "zh": "当地人非常友好。"
+  },
+  "get worse": {
+    "en": "The weather is getting worse.",
+    "zh": "天气变得越来越糟。",
+    "form": "getting worse"
+  },
+  "shout for help": {
+    "en": "If there is a fire, shout for help.",
+    "zh": "如果着火了，要大声呼救。"
+  },
+  "be quick": {
+    "en": "Be quick! The bus is coming.",
+    "zh": "快一点！公交车来了。"
+  },
+  "show pity on": {
+    "en": "Don't show pity on the bad wolf.",
+    "zh": "不要同情那只坏狼。"
+  },
+  "make out of": {
+    "en": "We made a robot out of old boxes.",
+    "zh": "我们用旧盒子做了一个机器人。",
+    "form": [
+      "made",
+      "out of"
+    ]
+  },
+  "word puzzle": {
+    "en": "I like doing word puzzles.",
+    "zh": "我喜欢玩填字游戏。",
+    "form": "word puzzles"
+  },
+  "have a headache": {
+    "en": "I have a headache and need some rest.",
+    "zh": "我头痛，需要休息一下。"
+  },
+  "have a toothache": {
+    "en": "Don't eat too much candy, or you will have a toothache.",
+    "zh": "别吃太多糖，不然会牙痛。"
+  },
+  "take some medicine": {
+    "en": "Take some medicine and go to bed.",
+    "zh": "吃点药，然后上床睡觉。"
+  },
+  "group jump rope": {
+    "en": "Our class won the group jump rope game.",
+    "zh": "我们班赢得了集体跳绳比赛。"
+  },
+  "sign language": {
+    "en": "She talks to him in sign language.",
+    "zh": "她用手语和他交谈。"
+  },
+  "not so good": {
+    "en": "\"How are you?\" \"Not so good.\"",
+    "zh": "“你好吗？”“不太好。”"
+  },
+  "sugar painting": {
+    "en": "Look! The sugar painting is a bird.",
+    "zh": "看！这个糖画是一只鸟。"
+  },
+  "take me home": {
+    "en": "Please take me home, Dad.",
+    "zh": "爸爸，请带我回家。"
+  },
+  "one year old": {
+    "en": "My little dog is one year old.",
+    "zh": "我的小狗一岁了。"
+  },
+  "eye exercises": {
+    "en": "We do eye exercises at school every day.",
+    "zh": "我们每天在学校做眼保健操。"
+  },
+  "make yourself at home": {
+    "en": "Please come in and make yourself at home.",
+    "zh": "请进，就当在自己家。",
+    "k": "use",
+    "m": "招待客人时说的客气话。"
+  },
+  "do some sports": {
+    "en": "Let's do some sports together.",
+    "zh": "我们一起做些运动吧。"
+  },
+  "do Tai Chi": {
+    "en": "My grandparents do Tai Chi in the park.",
+    "zh": "我爷爷奶奶在公园里打太极拳。"
+  },
+  "sports plan": {
+    "en": "This is my sports plan for this week.",
+    "zh": "这是我这周的运动计划。"
+  },
+  "play on the beach": {
+    "en": "The children play on the beach in summer.",
+    "zh": "夏天孩子们在沙滩上玩。"
+  },
+  "play in the snow": {
+    "en": "We can play in the snow in winter.",
+    "zh": "冬天我们可以在雪地里玩。"
+  },
+  "eat ice cream": {
+    "en": "I like to eat ice cream in summer.",
+    "zh": "我喜欢在夏天吃冰激凌。"
+  },
+  "have a walk": {
+    "en": "Let's have a walk by the lake.",
+    "zh": "我们去湖边散散步吧。"
+  },
+  "school fair": {
+    "en": "I sold my old toys at the school fair.",
+    "zh": "我在学校义卖会上卖掉了旧玩具。"
+  },
+  "total price": {
+    "en": "The total price is fifty yuan.",
+    "zh": "总价是五十元。"
+  },
+  "get well": {
+    "en": "I hope you get well soon.",
+    "zh": "希望你早日康复。"
+  },
+  "National Art Museum of China": {
+    "en": "We saw many paintings at the National Art Museum of China.",
+    "zh": "我们在中国美术馆看到了很多画。"
+  },
+  "Seal Bay": {
+    "en": "You can see sea lions at Seal Bay.",
+    "zh": "在海豹湾你可以看到海狮。"
+  },
+  "English corner": {
+    "en": "I made a new friend at the English corner.",
+    "zh": "我在英语角交了一个新朋友。"
+  },
+  "study in groups": {
+    "en": "We often study in groups in class.",
+    "zh": "我们在课堂上经常分组学习。"
+  },
+  "fall onto the ground": {
+    "en": "Many leaves fall onto the ground in autumn.",
+    "zh": "秋天，许多叶子落到地上。",
+    "other": [
+      {
+        "for": [
+          "摔倒在地上"
+        ],
+        "en": "Be careful not to fall onto the ground.",
+        "zh": "小心别摔倒在地上。"
+      }
+    ]
+  },
+  "cooking show": {
+    "en": "Mum likes to watch cooking shows.",
+    "zh": "妈妈喜欢看烹饪节目。",
+    "form": "cooking shows"
+  },
+  "musical notes": {
+    "en": "Can you read these musical notes?",
+    "zh": "你会看这些音符吗？"
+  },
+  "as brave as": {
+    "en": "You are as brave as a lion.",
+    "zh": "你像狮子一样勇敢。"
+  },
+  "can't wait": {
+    "en": "I can't wait to open my gift.",
+    "zh": "我迫不及待想打开礼物。"
+  },
+  "loved ones": {
+    "en": "We spend the Spring Festival with our loved ones.",
+    "zh": "我们和亲人一起过春节。"
+  },
+  "Snow White": {
+    "en": "Snow White lived with seven dwarfs.",
+    "zh": "白雪公主和七个小矮人住在一起。"
+  },
+  "live a hard life": {
+    "en": "The poor family lived a hard life.",
+    "zh": "那个贫穷的家庭过着艰苦的生活。",
+    "form": "lived a hard life"
+  },
+  "help the sick": {
+    "en": "He wanted to be a doctor to help the sick.",
+    "zh": "他想当医生帮助病人。"
+  },
+  "older people": {
+    "en": "We should help older people.",
+    "zh": "我们应该帮助老年人。"
+  },
+  "reduce air pollution": {
+    "en": "We can ride bikes to reduce air pollution.",
+    "zh": "我们可以骑自行车来减少空气污染。"
+  },
+  "reuse paper bags": {
+    "en": "We reuse paper bags when we go shopping.",
+    "zh": "我们购物时重复利用纸袋。"
+  },
+  "reduce dirty water": {
+    "en": "Factories must reduce dirty water.",
+    "zh": "工厂必须减少污水。"
+  },
+  "pieces of": {
+    "en": "I need two pieces of paper.",
+    "zh": "我需要两张纸。"
+  },
+  "ice cap": {
+    "en": "The ice cap is getting smaller.",
+    "zh": "冰盖正在变小。"
+  },
+  "good deal": {
+    "en": "You can get a good deal at the market.",
+    "zh": "你在市场上能买到划算的东西。"
+  },
+  "many animals": {
+    "en": "There are many animals on the farm.",
+    "zh": "农场里有许多动物。"
+  },
+  "live on the farm": {
+    "en": "My grandparents live on the farm.",
+    "zh": "我的爷爷奶奶住在农场。"
+  },
+  "pet shop": {
+    "en": "I got my dog from the pet shop.",
+    "zh": "我的狗是在宠物店买的。"
+  },
+  "after-school activities": {
+    "en": "We have many after-school activities at our school.",
+    "zh": "我们学校有很多课外活动。"
+  },
+  "get together for": {
+    "en": "We get together for a big dinner at the Mid-Autumn Festival.",
+    "zh": "中秋节我们聚在一起吃一顿丰盛的晚餐。"
   }
 }

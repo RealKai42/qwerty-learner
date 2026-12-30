@@ -129,7 +129,7 @@ Pick a dictionary and type through its chapters. The words you have typed come b
 
 ### Dictionaries & Custom Import
 
-**700+ built-in dictionaries (690,000+ entries)**, from school textbooks and Chinese college exams to IELTS, TOEFL and GRE, plus words for developers, programming APIs, Japanese, German, Korean and other languages. See [the full range below](#-dictionaries--api-thesaurus).
+**700+ built-in dictionaries (700,000+ entries)**, from school textbooks and Chinese college exams to IELTS, TOEFL and GRE, plus words for developers, programming APIs, Japanese, German, Korean and other languages. See [the full range below](#-dictionaries--api-thesaurus).
 
 If yours is missing, import your own list by pasting text or dragging in an Excel, CSV, TXT or Markdown file. Contributions of more dictionaries are always welcome.
 
@@ -196,6 +196,10 @@ Environment check & one-click install scripts:
 - Environment check: [scripts/pre-check.ps1](../scripts/pre-check.ps1) (Windows) / [scripts/pre-check.sh](../scripts/pre-check.sh) (macOS)
 - Install & start: [scripts/install.ps1](../scripts/install.ps1) (Windows 10 1709+ with `winget`) / [scripts/install.sh](../scripts/install.sh) (macOS with `homebrew`)
 
+## 📜 Changelog
+
+The [changelog](https://qwerty.kaiyi.cool/changelog/en/) has every year of updates since the first commit in January 2021, and the people who made them.
+
 ## 🏆 Honors
 
 - #1 Most-Starred Open-Source Typing Practice Project on GitHub (24,000+ Stars)
@@ -211,7 +215,7 @@ Environment check & one-click install scripts:
 
 ## 📕 Dictionaries & API Thesaurus
 
-Browse all **700+ dictionaries (690,000+ entries)** directly on the site's Dictionary Gallery:
+Browse all **700+ dictionaries (700,000+ entries)** directly on the site's Dictionary Gallery:
 
 | Category                 | Coverage                                                                                                                         |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |

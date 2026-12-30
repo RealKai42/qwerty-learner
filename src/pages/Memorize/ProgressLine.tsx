@@ -12,7 +12,7 @@ type ProgressLineProps = { progress: DictProgress; settings: PlanSettings; hasNa
 /** How much of the dictionary the user has learned, and how long the rest takes. */
 export default function ProgressLine({ progress, settings, hasName = true, className }: ProgressLineProps) {
   const { t, i18n } = useTranslation()
-  const { learnedCount, totalCount, days, isMeasured } = progress
+  const { learnedCount, knownCount, totalCount, days, isMeasured } = progress
   const dict = settings.place && idDictionaryMap[settings.place.dictId]
   const name = settings.source === 'wordBook' ? t('memorize.settings.wordBook') : dict && getDictionaryName(dict)
   if (!name || totalCount === 0) return null
@@ -20,19 +20,19 @@ export default function ProgressLine({ progress, settings, hasName = true, class
   const months = Math.round(days / 30)
   const time = days < MAX_DAYS ? t('memorize.pace.days', { count: days }) : t('memorize.pace.months', { count: months })
   const pace =
-    learnedCount === totalCount
+    learnedCount + knownCount === totalCount
       ? t('memorize.pace.finished')
       : months > MAX_MONTHS
         ? undefined
         : isMeasured
           ? t('memorize.pace.measured', { time })
           : t('memorize.pace.planned', { count: settings.newPerDay, time })
-  return (
-    <p className={className}>
-      {hasName
-        ? t('memorize.pace.learned', { name, learned: learnedCount, total: totalCount })
-        : t('memorize.pace.learnedOnly', { learned: learnedCount, total: totalCount })}
-      {pace && `${i18n.language === 'zh' ? '，' : '. '}${pace}`}
-    </p>
-  )
+  const parts = [
+    hasName
+      ? t('memorize.pace.learned', { name, learned: learnedCount, total: totalCount })
+      : t('memorize.pace.learnedOnly', { learned: learnedCount, total: totalCount }),
+    knownCount > 0 && t('memorize.pace.known', { total: knownCount }),
+    pace,
+  ].filter(Boolean)
+  return <p className={className}>{parts.join(i18n.language === 'zh' ? '，' : '. ')}</p>
 }

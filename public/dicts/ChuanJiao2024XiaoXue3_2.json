@@ -1,0 +1,1037 @@
+[
+  {
+    "name": "cow",
+    "trans": [
+      "n. 奶牛；母牛"
+    ],
+    "usphone": "kaʊ",
+    "ukphone": "kaʊ"
+  },
+  {
+    "name": "pig",
+    "trans": [
+      "n. 猪"
+    ],
+    "usphone": "pɪɡ",
+    "ukphone": "pɪɡ"
+  },
+  {
+    "name": "duck",
+    "trans": [
+      "n. 鸭子"
+    ],
+    "usphone": "dʌk",
+    "ukphone": "dʌk"
+  },
+  {
+    "name": "chick",
+    "trans": [
+      "n. 小鸡"
+    ],
+    "usphone": "tʃɪk",
+    "ukphone": "tʃɪk"
+  },
+  {
+    "name": "hen",
+    "trans": [
+      "n. 母鸡"
+    ],
+    "usphone": "hen",
+    "ukphone": "hen"
+  },
+  {
+    "name": "rabbit",
+    "trans": [
+      "n. 兔子"
+    ],
+    "usphone": "ˈræbɪt",
+    "ukphone": "ˈræbɪt"
+  },
+  {
+    "name": "bee",
+    "trans": [
+      "n. 蜜蜂"
+    ],
+    "usphone": "biː",
+    "ukphone": "biː"
+  },
+  {
+    "name": "black and white",
+    "trans": [
+      "黑白相间的"
+    ],
+    "usphone": "ˌblæk ən ˈwaɪt",
+    "ukphone": "ˌblæk ən ˈwaɪt"
+  },
+  {
+    "name": "farmer",
+    "trans": [
+      "n. 农场主；农民"
+    ],
+    "usphone": "ˈfɑːrmər",
+    "ukphone": "ˈfɑːmə(r)"
+  },
+  {
+    "name": "farm",
+    "trans": [
+      "n. 农场"
+    ],
+    "usphone": "fɑːrm",
+    "ukphone": "fɑːm"
+  },
+  {
+    "name": "animal",
+    "trans": [
+      "n. 动物"
+    ],
+    "usphone": "ˈænɪml",
+    "ukphone": "ˈænɪml"
+  },
+  {
+    "name": "sheep",
+    "trans": [
+      "n. 羊；绵羊"
+    ],
+    "usphone": "ʃiːp",
+    "ukphone": "ʃiːp"
+  },
+  {
+    "name": "horse",
+    "trans": [
+      "n. 马"
+    ],
+    "usphone": "hɔːrs",
+    "ukphone": "hɔːs"
+  },
+  {
+    "name": "bird",
+    "trans": [
+      "n. 鸟"
+    ],
+    "usphone": "bɜːrd",
+    "ukphone": "bɜːd"
+  },
+  {
+    "name": "mouse",
+    "trans": [
+      "n. 老鼠；鼠标（复数 mice）"
+    ],
+    "usphone": "maʊs",
+    "ukphone": "maʊs"
+  },
+  {
+    "name": "had",
+    "trans": [
+      "v. 有；吃，喝（have 的过去式）"
+    ],
+    "usphone": "hæd",
+    "ukphone": "hæd"
+  },
+  {
+    "name": "here",
+    "trans": [
+      "adv. 这里；到这里"
+    ],
+    "usphone": "hɪr",
+    "ukphone": "hɪə(r)"
+  },
+  {
+    "name": "there",
+    "trans": [
+      "adv. 那里；到那里；（与 be 动词连用）有"
+    ],
+    "usphone": "ðer",
+    "ukphone": "ðeə(r)"
+  },
+  {
+    "name": "everywhere",
+    "trans": [
+      "adv. 到处",
+      "pron. 每个地方"
+    ],
+    "usphone": "ˈevriwer",
+    "ukphone": "ˈevriweə(r)"
+  },
+  {
+    "name": "many animals",
+    "trans": [
+      "许多动物"
+    ],
+    "usphone": "ˌmeni ˈænɪmlz",
+    "ukphone": "ˌmeni ˈænɪmlz"
+  },
+  {
+    "name": "live on the farm",
+    "trans": [
+      "住在农场"
+    ],
+    "usphone": "ˌlɪv ɑːn ðə ˈfɑːrm",
+    "ukphone": "ˌlɪv ɒn ðə ˈfɑːm"
+  },
+  {
+    "name": "find out",
+    "trans": [
+      "弄清，查明"
+    ],
+    "usphone": "ˌfaɪnd ˈaʊt",
+    "ukphone": "ˌfaɪnd ˈaʊt"
+  },
+  {
+    "name": "cute",
+    "trans": [
+      "adj. 可爱的"
+    ],
+    "usphone": "kjuːt",
+    "ukphone": "kjuːt"
+  },
+  {
+    "name": "fish",
+    "trans": [
+      "n. 鱼"
+    ],
+    "usphone": "fɪʃ",
+    "ukphone": "fɪʃ"
+  },
+  {
+    "name": "big",
+    "trans": [
+      "adj. 大的"
+    ],
+    "usphone": "bɪɡ",
+    "ukphone": "bɪɡ"
+  },
+  {
+    "name": "small",
+    "trans": [
+      "adj. 小的"
+    ],
+    "usphone": "smɔːl",
+    "ukphone": "smɔːl"
+  },
+  {
+    "name": "clever",
+    "trans": [
+      "adj. 聪明的"
+    ],
+    "usphone": "ˈklevər",
+    "ukphone": "ˈklevə(r)"
+  },
+  {
+    "name": "fat",
+    "trans": [
+      "adj. 肥胖的；肥的"
+    ],
+    "usphone": "fæt",
+    "ukphone": "fæt"
+  },
+  {
+    "name": "thin",
+    "trans": [
+      "adj. 瘦的；细的；薄的"
+    ],
+    "usphone": "θɪn",
+    "ukphone": "θɪn"
+  },
+  {
+    "name": "too",
+    "trans": [
+      "adv. 太；也"
+    ],
+    "usphone": "tuː",
+    "ukphone": "tuː"
+  },
+  {
+    "name": "so",
+    "trans": [
+      "adv. 这么；如此",
+      "conj. 所以"
+    ],
+    "usphone": "soʊ",
+    "ukphone": "səʊ"
+  },
+  {
+    "name": "noisy",
+    "trans": [
+      "adj. 吵闹的，嘈杂的"
+    ],
+    "usphone": "ˈnɔɪzi",
+    "ukphone": "ˈnɔɪzi"
+  },
+  {
+    "name": "pet shop",
+    "trans": [
+      "宠物店"
+    ],
+    "usphone": "ˌpet ˈʃɑːp",
+    "ukphone": "ˌpet ˈʃɒp"
+  },
+  {
+    "name": "fish tank",
+    "trans": [
+      "鱼缸"
+    ],
+    "usphone": "ˌfɪʃ ˈtæŋk",
+    "ukphone": "ˌfɪʃ ˈtæŋk"
+  },
+  {
+    "name": "fisherman",
+    "trans": [
+      "n. 渔夫，渔民；钓鱼的人"
+    ],
+    "usphone": "ˈfɪʃərmən",
+    "ukphone": "ˈfɪʃəmən"
+  },
+  {
+    "name": "us",
+    "trans": [
+      "pron. 我们（宾格）"
+    ],
+    "usphone": "ʌs",
+    "ukphone": "ʌs"
+  },
+  {
+    "name": "men",
+    "trans": [
+      "n. 男人（man 的复数）"
+    ],
+    "usphone": "men",
+    "ukphone": "men"
+  },
+  {
+    "name": "friend",
+    "trans": [
+      "n. 朋友"
+    ],
+    "usphone": "frend",
+    "ukphone": "frend"
+  },
+  {
+    "name": "grandmother",
+    "trans": [
+      "n. 祖母；外祖母"
+    ],
+    "usphone": "ˈɡrænmʌðər",
+    "ukphone": "ˈɡrænmʌðə(r)"
+  },
+  {
+    "name": "grandfather",
+    "trans": [
+      "n. 祖父；外祖父"
+    ],
+    "usphone": "ˈɡrænfɑːðər",
+    "ukphone": "ˈɡrænfɑːðə(r)"
+  },
+  {
+    "name": "happy",
+    "trans": [
+      "adj. 高兴的；快乐的；幸福的"
+    ],
+    "usphone": "ˈhæpi",
+    "ukphone": "ˈhæpi"
+  },
+  {
+    "name": "cousin",
+    "trans": [
+      "n. 堂（表）兄弟；堂（表）姐妹"
+    ],
+    "usphone": "ˈkʌzn",
+    "ukphone": "ˈkʌzn"
+  },
+  {
+    "name": "father",
+    "trans": [
+      "n. 爸爸；父亲"
+    ],
+    "usphone": "ˈfɑːðər",
+    "ukphone": "ˈfɑːðə(r)"
+  },
+  {
+    "name": "mother",
+    "trans": [
+      "n. 妈妈；母亲"
+    ],
+    "usphone": "ˈmʌðər",
+    "ukphone": "ˈmʌðə(r)"
+  },
+  {
+    "name": "lovely",
+    "trans": [
+      "adj. 可爱的；美好的"
+    ],
+    "usphone": "ˈlʌvli",
+    "ukphone": "ˈlʌvli"
+  },
+  {
+    "name": "family photo",
+    "trans": [
+      "全家福；家庭合照"
+    ],
+    "usphone": "ˌfæməli ˈfoʊtoʊ",
+    "ukphone": "ˌfæməli ˈfəʊtəʊ"
+  },
+  {
+    "name": "job",
+    "trans": [
+      "n. 工作；职业；任务"
+    ],
+    "usphone": "dʒɑːb",
+    "ukphone": "dʒɒb"
+  },
+  {
+    "name": "driver",
+    "trans": [
+      "n. 司机"
+    ],
+    "usphone": "ˈdraɪvər",
+    "ukphone": "ˈdraɪvə(r)"
+  },
+  {
+    "name": "policeman",
+    "trans": [
+      "n. （男）警察"
+    ],
+    "usphone": "pəˈliːsmən",
+    "ukphone": "pəˈliːsmən"
+  },
+  {
+    "name": "teacher",
+    "trans": [
+      "n. 老师；教师"
+    ],
+    "usphone": "ˈtiːtʃər",
+    "ukphone": "ˈtiːtʃə(r)"
+  },
+  {
+    "name": "doctor",
+    "trans": [
+      "n. 医生"
+    ],
+    "usphone": "ˈdɑːktər",
+    "ukphone": "ˈdɒktə(r)"
+  },
+  {
+    "name": "nurse",
+    "trans": [
+      "n. 护士"
+    ],
+    "usphone": "nɜːrs",
+    "ukphone": "nɜːs"
+  },
+  {
+    "name": "cook",
+    "trans": [
+      "n. 厨师",
+      "v. 做饭；烹饪"
+    ],
+    "usphone": "kʊk",
+    "ukphone": "kʊk"
+  },
+  {
+    "name": "worker",
+    "trans": [
+      "n. 工人"
+    ],
+    "usphone": "ˈwɜːrkər",
+    "ukphone": "ˈwɜːkə(r)"
+  },
+  {
+    "name": "everyone",
+    "trans": [
+      "pron. 每人"
+    ],
+    "usphone": "ˈevriwʌn",
+    "ukphone": "ˈevriwʌn"
+  },
+  {
+    "name": "cool",
+    "trans": [
+      "adj. 很酷的；凉爽的"
+    ],
+    "usphone": "kuːl",
+    "ukphone": "kuːl"
+  },
+  {
+    "name": "people",
+    "trans": [
+      "n. 人；人们"
+    ],
+    "usphone": "ˈpiːpl",
+    "ukphone": "ˈpiːpl"
+  },
+  {
+    "name": "help people",
+    "trans": [
+      "帮助人们"
+    ],
+    "usphone": "ˌhelp ˈpiːpl",
+    "ukphone": "ˌhelp ˈpiːpl"
+  },
+  {
+    "name": "welcome",
+    "trans": [
+      "v. 欢迎",
+      "int. 欢迎"
+    ],
+    "usphone": "ˈwelkəm",
+    "ukphone": "ˈwelkəm"
+  },
+  {
+    "name": "thanks",
+    "trans": [
+      "int. 谢谢"
+    ],
+    "usphone": "θæŋks",
+    "ukphone": "θæŋks"
+  },
+  {
+    "name": "make",
+    "trans": [
+      "v. 制作；做；使"
+    ],
+    "usphone": "meɪk",
+    "ukphone": "meɪk"
+  },
+  {
+    "name": "birthday card",
+    "trans": [
+      "生日贺卡"
+    ],
+    "usphone": "ˌbɜːrθdeɪ ˈkɑːrd",
+    "ukphone": "ˌbɜːθdeɪ ˈkɑːd"
+  },
+  {
+    "name": "help",
+    "trans": [
+      "v. 帮助",
+      "n. 帮助"
+    ],
+    "usphone": "help",
+    "ukphone": "help"
+  },
+  {
+    "name": "best",
+    "trans": [
+      "adj. 最好的",
+      "adv. 最好地"
+    ],
+    "usphone": "best",
+    "ukphone": "best"
+  },
+  {
+    "name": "love",
+    "trans": [
+      "v. 喜爱；爱"
+    ],
+    "usphone": "lʌv",
+    "ukphone": "lʌv"
+  },
+  {
+    "name": "we",
+    "trans": [
+      "pron. 我们"
+    ],
+    "usphone": "wiː",
+    "ukphone": "wiː"
+  },
+  {
+    "name": "it",
+    "trans": [
+      "pron. 它"
+    ],
+    "usphone": "ɪt",
+    "ukphone": "ɪt"
+  },
+  {
+    "name": "look after",
+    "trans": [
+      "照顾"
+    ],
+    "usphone": "ˌlʊk ˈæftər",
+    "ukphone": "ˌlʊk ˈɑːftə(r)"
+  },
+  {
+    "name": "draw pictures",
+    "trans": [
+      "画画"
+    ],
+    "usphone": "ˌdrɔː ˈpɪktʃərz",
+    "ukphone": "ˌdrɔː ˈpɪktʃəz"
+  },
+  {
+    "name": "make a birthday card",
+    "trans": [
+      "做一张生日贺卡"
+    ],
+    "usphone": "ˌmeɪk ə bɜːrθdeɪ ˈkɑːrd",
+    "ukphone": "ˌmeɪk ə bɜːθdeɪ ˈkɑːd"
+  },
+  {
+    "name": "take a picture",
+    "trans": [
+      "拍照"
+    ],
+    "usphone": "ˌteɪk ə ˈpɪktʃər",
+    "ukphone": "ˌteɪk ə ˈpɪktʃə(r)"
+  },
+  {
+    "name": "say cheese",
+    "trans": [
+      "（拍照时说）笑一个"
+    ],
+    "usphone": "ˌseɪ ˈtʃiːz",
+    "ukphone": "ˌseɪ ˈtʃiːz"
+  },
+  {
+    "name": "swim",
+    "trans": [
+      "v. 游泳"
+    ],
+    "usphone": "swɪm",
+    "ukphone": "swɪm"
+  },
+  {
+    "name": "baby",
+    "trans": [
+      "n. 婴儿；动物幼崽"
+    ],
+    "usphone": "ˈbeɪbi",
+    "ukphone": "ˈbeɪbi"
+  },
+  {
+    "name": "do",
+    "trans": [
+      "v. 做；干（也用来构成疑问句和否定句）"
+    ],
+    "usphone": "duː",
+    "ukphone": "duː"
+  },
+  {
+    "name": "come on",
+    "trans": [
+      "快点；加油"
+    ],
+    "usphone": "ˌkʌm ˈɑːn",
+    "ukphone": "ˌkʌm ˈɒn"
+  },
+  {
+    "name": "schoolbag",
+    "trans": [
+      "n. 书包"
+    ],
+    "usphone": "ˈskuːlbæɡ",
+    "ukphone": "ˈskuːlbæɡ"
+  },
+  {
+    "name": "book",
+    "trans": [
+      "n. 书；书籍"
+    ],
+    "usphone": "bʊk",
+    "ukphone": "bʊk"
+  },
+  {
+    "name": "pencil box",
+    "trans": [
+      "铅笔盒，文具盒"
+    ],
+    "usphone": "ˌpensl ˈbɑːks",
+    "ukphone": "ˌpensl ˈbɒks"
+  },
+  {
+    "name": "ruler",
+    "trans": [
+      "n. 尺子；直尺"
+    ],
+    "usphone": "ˈruːlər",
+    "ukphone": "ˈruːlə(r)"
+  },
+  {
+    "name": "eraser",
+    "trans": [
+      "n. 橡皮"
+    ],
+    "usphone": "ɪˈreɪsər",
+    "ukphone": "ɪˈreɪzə(r)"
+  },
+  {
+    "name": "pencil",
+    "trans": [
+      "n. 铅笔"
+    ],
+    "usphone": "ˈpensl",
+    "ukphone": "ˈpensl"
+  },
+  {
+    "name": "pen",
+    "trans": [
+      "n. 钢笔"
+    ],
+    "usphone": "pen",
+    "ukphone": "pen"
+  },
+  {
+    "name": "classmate",
+    "trans": [
+      "n. 同班同学"
+    ],
+    "usphone": "ˈklæsmeɪt",
+    "ukphone": "ˈklɑːsmeɪt"
+  },
+  {
+    "name": "one day at school",
+    "trans": [
+      "在学校的一天"
+    ],
+    "usphone": "ˌwʌn deɪ ət ˈskuːl",
+    "ukphone": "ˌwʌn deɪ ət ˈskuːl"
+  },
+  {
+    "name": "another day",
+    "trans": [
+      "另一天；改天"
+    ],
+    "usphone": "əˌnʌðər ˈdeɪ",
+    "ukphone": "əˌnʌðə(r) ˈdeɪ"
+  },
+  {
+    "name": "sure",
+    "trans": [
+      "adv. 当然",
+      "adj. 确信的"
+    ],
+    "usphone": "ʃʊr",
+    "ukphone": "ʃʊə(r)"
+  },
+  {
+    "name": "Here you are",
+    "trans": [
+      "给你（递东西时说）"
+    ],
+    "usphone": "ˌhɪr juː ˈɑːr",
+    "ukphone": "ˌhɪə(r) juː ˈɑː(r)"
+  },
+  {
+    "name": "many thanks",
+    "trans": [
+      "非常感谢"
+    ],
+    "usphone": "ˌmeni ˈθæŋks",
+    "ukphone": "ˌmeni ˈθæŋks"
+  },
+  {
+    "name": "You're welcome",
+    "trans": [
+      "不客气；不用谢"
+    ],
+    "usphone": "jər ˈwelkəm",
+    "ukphone": "jə ˈwelkəm"
+  },
+  {
+    "name": "school",
+    "trans": [
+      "n. 学校"
+    ],
+    "usphone": "skuːl",
+    "ukphone": "skuːl"
+  },
+  {
+    "name": "beautiful",
+    "trans": [
+      "adj. 美丽的；漂亮的"
+    ],
+    "usphone": "ˈbjuːtɪfl",
+    "ukphone": "ˈbjuːtɪfl"
+  },
+  {
+    "name": "playground",
+    "trans": [
+      "n. 操场；游乐场"
+    ],
+    "usphone": "ˈpleɪɡraʊnd",
+    "ukphone": "ˈpleɪɡraʊnd"
+  },
+  {
+    "name": "classroom",
+    "trans": [
+      "n. 教室"
+    ],
+    "usphone": "ˈklæsruːm",
+    "ukphone": "ˈklɑːsruːm"
+  },
+  {
+    "name": "library",
+    "trans": [
+      "n. 图书馆；图书室"
+    ],
+    "usphone": "ˈlaɪbreri",
+    "ukphone": "ˈlaɪbrəri"
+  },
+  {
+    "name": "toilet",
+    "trans": [
+      "n. 厕所；马桶"
+    ],
+    "usphone": "ˈtɔɪlət",
+    "ukphone": "ˈtɔɪlət"
+  },
+  {
+    "name": "teaching building",
+    "trans": [
+      "教学楼"
+    ],
+    "usphone": "ˌtiːtʃɪŋ ˈbɪldɪŋ",
+    "ukphone": "ˌtiːtʃɪŋ ˈbɪldɪŋ"
+  },
+  {
+    "name": "great place",
+    "trans": [
+      "很棒的地方"
+    ],
+    "usphone": "ˌɡreɪt ˈpleɪs",
+    "ukphone": "ˌɡreɪt ˈpleɪs"
+  },
+  {
+    "name": "really",
+    "trans": [
+      "adv. 非常，确实；真正地"
+    ],
+    "usphone": "ˈriːəli",
+    "ukphone": "ˈriːəli"
+  },
+  {
+    "name": "English",
+    "trans": [
+      "n. 英语",
+      "adj. 英语的"
+    ],
+    "usphone": "ˈɪŋɡlɪʃ",
+    "ukphone": "ˈɪŋɡlɪʃ"
+  },
+  {
+    "name": "PE",
+    "trans": [
+      "n. 体育（课）"
+    ],
+    "usphone": "ˌpiː ˈiː",
+    "ukphone": "ˌpiː ˈiː"
+  },
+  {
+    "name": "Chinese",
+    "trans": [
+      "n. 语文；中文",
+      "adj. 中国的；中国人的"
+    ],
+    "usphone": "ˌtʃaɪˈniːz",
+    "ukphone": "ˌtʃaɪˈniːz"
+  },
+  {
+    "name": "maths",
+    "trans": [
+      "n. 数学"
+    ],
+    "usphone": "mæθs",
+    "ukphone": "mæθs"
+  },
+  {
+    "name": "music",
+    "trans": [
+      "n. 音乐"
+    ],
+    "usphone": "ˈmjuːzɪk",
+    "ukphone": "ˈmjuːzɪk"
+  },
+  {
+    "name": "art",
+    "trans": [
+      "n. 美术；艺术"
+    ],
+    "usphone": "ɑːrt",
+    "ukphone": "ɑːt"
+  },
+  {
+    "name": "IT",
+    "trans": [
+      "n. 信息科技"
+    ],
+    "usphone": "ˌaɪ ˈtiː",
+    "ukphone": "ˌaɪ ˈtiː"
+  },
+  {
+    "name": "helpful",
+    "trans": [
+      "adj. 有帮助的；乐于助人的"
+    ],
+    "usphone": "ˈhelpfl",
+    "ukphone": "ˈhelpfl"
+  },
+  {
+    "name": "speak English very well",
+    "trans": [
+      "英语说得很好"
+    ],
+    "usphone": "ˌspiːk ɪŋɡlɪʃ veri ˈwel",
+    "ukphone": "ˌspiːk ɪŋɡlɪʃ veri ˈwel"
+  },
+  {
+    "name": "be good at",
+    "trans": [
+      "擅长"
+    ],
+    "usphone": "ˌbiː ˈɡʊd ət",
+    "ukphone": "ˌbiː ˈɡʊd ət"
+  },
+  {
+    "name": "in the same group",
+    "trans": [
+      "在同一组"
+    ],
+    "usphone": "ˌɪn ðə seɪm ˈɡruːp",
+    "ukphone": "ˌɪn ðə seɪm ˈɡruːp"
+  },
+  {
+    "name": "grade",
+    "trans": [
+      "n. 年级；等级；成绩"
+    ],
+    "usphone": "ɡreɪd",
+    "ukphone": "ɡreɪd"
+  },
+  {
+    "name": "flower",
+    "trans": [
+      "n. 花"
+    ],
+    "usphone": "ˈflaʊər",
+    "ukphone": "ˈflaʊə(r)"
+  },
+  {
+    "name": "Ms",
+    "trans": [
+      "n. 女士"
+    ],
+    "usphone": "mɪz",
+    "ukphone": "mɪz"
+  },
+  {
+    "name": "kind",
+    "trans": [
+      "adj. 友好的；善良的",
+      "n. 种类"
+    ],
+    "usphone": "kaɪnd",
+    "ukphone": "kaɪnd"
+  },
+  {
+    "name": "chant",
+    "trans": [
+      "n. 歌谣",
+      "v. 反复喊唱"
+    ],
+    "usphone": "tʃænt",
+    "ukphone": "tʃɑːnt"
+  },
+  {
+    "name": "friendly",
+    "trans": [
+      "adj. 友好的"
+    ],
+    "usphone": "ˈfrendli",
+    "ukphone": "ˈfrendli"
+  },
+  {
+    "name": "subject",
+    "trans": [
+      "n. 学科；科目"
+    ],
+    "usphone": "ˈsʌbdʒekt",
+    "ukphone": "ˈsʌbdʒekt"
+  },
+  {
+    "name": "observe",
+    "trans": [
+      "v. 观察，注意到；遵守"
+    ],
+    "usphone": "əbˈzɜːrv",
+    "ukphone": "əbˈzɜːv"
+  },
+  {
+    "name": "step",
+    "trans": [
+      "n. 一步；脚步"
+    ],
+    "usphone": "step",
+    "ukphone": "step"
+  },
+  {
+    "name": "finding",
+    "trans": [
+      "n. 调查结果，研究发现"
+    ],
+    "usphone": "ˈfaɪndɪŋ",
+    "ukphone": "ˈfaɪndɪŋ"
+  },
+  {
+    "name": "have classes",
+    "trans": [
+      "上课"
+    ],
+    "usphone": "ˌhæv ˈklæsɪz",
+    "ukphone": "ˌhæv ˈklɑːsɪz"
+  },
+  {
+    "name": "help each other",
+    "trans": [
+      "互相帮助"
+    ],
+    "usphone": "ˌhelp iːtʃ ˈʌðər",
+    "ukphone": "ˌhelp iːtʃ ˈʌðə(r)"
+  },
+  {
+    "name": "class teacher",
+    "trans": [
+      "班主任"
+    ],
+    "usphone": "ˈklæs tiːtʃər",
+    "ukphone": "ˈklɑːs tiːtʃə(r)"
+  },
+  {
+    "name": "science class",
+    "trans": [
+      "科学课"
+    ],
+    "usphone": "ˌsaɪəns ˈklæs",
+    "ukphone": "ˌsaɪəns ˈklɑːs"
+  },
+  {
+    "name": "body part",
+    "trans": [
+      "身体部位"
+    ],
+    "usphone": "ˌbɑːdi ˈpɑːrt",
+    "ukphone": "ˌbɒdi ˈpɑːt"
+  },
+  {
+    "name": "every week",
+    "trans": [
+      "每周"
+    ],
+    "usphone": "ˌevri ˈwiːk",
+    "ukphone": "ˌevri ˈwiːk"
+  },
+  {
+    "name": "after-school activities",
+    "trans": [
+      "课外活动"
+    ],
+    "usphone": "æftər ˌskuːl ækˈtɪvətiz",
+    "ukphone": "ɑːftə ˌskuːl ækˈtɪvətiz"
+  },
+  {
+    "name": "line up",
+    "trans": [
+      "排队"
+    ],
+    "usphone": "ˌlaɪn ˈʌp",
+    "ukphone": "ˌlaɪn ˈʌp"
+  }
+]
