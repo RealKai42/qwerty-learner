@@ -1447,6 +1447,49 @@
           "存取时间"
         ]
       ]
+    },
+    {
+      "for": [
+        "vt. 接近，进入，使用",
+        "v. 进入；",
+        "v. 接近",
+        "vt. 接近，进入"
+      ],
+      "en": "The village can only be accessed by boat.",
+      "zh": "这个村子只能坐船进入。",
+      "form": "accessed",
+      "c": [
+        [
+          "access a building",
+          "进入大楼"
+        ],
+        [
+          "access the Internet",
+          "上网"
+        ]
+      ],
+      "k": "use",
+      "m": "名词接 to；动词直接接宾语。"
+    },
+    {
+      "for": [
+        "vt. 使用",
+        "v. 访问, 使用"
+      ],
+      "en": "You can access the files from your phone.",
+      "zh": "你可以用手机访问这些文件。",
+      "c": [
+        [
+          "access the Internet",
+          "上网"
+        ],
+        [
+          "access data",
+          "访问数据"
+        ]
+      ],
+      "k": "use",
+      "m": "名词接 to；动词直接接宾语。"
     }
   ],
   "accession": [
@@ -2937,9 +2980,7 @@
     {
       "for": [
         "n. 发展",
-        "n. 进步，进展",
-        "促进",
-        "促进, 改善, 加速"
+        "n. 进步，进展"
       ],
       "en": "Medicine has made great advances in the past century.",
       "zh": "医学在过去一个世纪里取得了巨大进步。",
@@ -3007,7 +3048,8 @@
       "for": [
         "vi. & vt. 前进，促进",
         "v.前进；取得进展",
-        "v. 前进"
+        "v. 前进",
+        "v. 前进， 前移；增长， 提高；预付；adj. 预先的；"
       ],
       "en": "The troops continued to advance slowly toward the city.",
       "zh": "部队继续向城市缓缓推进。",
@@ -3032,7 +3074,9 @@
       "for": [
         "v. 使向前移动；促进；提出建议；提前发生；前进，进展",
         "v. 推动，促进；前进",
-        "v. 推进，促进；前进"
+        "v. 推进，促进；前进",
+        "v. 促进",
+        "v. 促进, 改善, 加速"
       ],
       "en": "This research will advance our understanding of the disease.",
       "zh": "这项研究将增进我们对这种疾病的了解。",
@@ -3057,22 +3101,16 @@
       "for": [
         "adj.预先的，事先获得的"
       ],
-      "en": "You should pay your rent in advance.",
-      "zh": "你应该提前付租金。",
-      "tatoeba": {
-        "id": 9581,
-        "author": "CK",
-        "zhId": 1780763,
-        "zhAuthor": "sadhen"
-      },
+      "en": "Please give us advance notice of any changes.",
+      "zh": "如有变动，请提前通知我们。",
       "c": [
         [
           "advance notice",
-          "预先通知"
+          "提前通知"
         ],
         [
-          "an advance payment",
-          "预付款"
+          "advance booking",
+          "提前预订"
         ]
       ],
       "k": "diff",
@@ -5093,6 +5131,30 @@
       ],
       "k": "diff",
       "m": "appeal是要求复审；complaint是投诉"
+    },
+    {
+      "for": [
+        "v.呼吁，请求；上诉，申诉",
+        "v. 恳求；adj. 有吸引力；v. 上诉",
+        "v.恳求；吸引；上诉；申请：application; 起诉：charge, crime, accuse",
+        "v. 呼吁；恳求；对…上诉",
+        "v. 吸引，引起兴趣；呼吁，恳求"
+      ],
+      "en": "The police are appealing for information.",
+      "zh": "警方正在呼吁公众提供线索。",
+      "form": "appealing",
+      "c": [
+        [
+          "appeal for help",
+          "呼吁援助"
+        ],
+        [
+          "appeal against",
+          "对…上诉"
+        ]
+      ],
+      "k": "use",
+      "m": "表“吸引”用 appeal to，不直接接宾语。"
     }
   ],
   "appear": [
@@ -8250,6 +8312,47 @@
       ],
       "k": "spell",
       "m": "动词分写 back up，名词合写 backup"
+    },
+    {
+      "for": [
+        "adj. 后面的"
+      ],
+      "en": "We sat in the back row.",
+      "zh": "我们坐在后排。",
+      "c": [
+        [
+          "the back door",
+          "后门"
+        ],
+        [
+          "the back seat",
+          "后座"
+        ]
+      ],
+      "k": "diff",
+      "m": "at the back of 内部后方；behind 外部"
+    },
+    {
+      "for": [
+        "adv.向后, 以前, 回报, 回原处",
+        "adv. 回来；回原处",
+        "adv. 向后；回到；返回",
+        "adv. 回到，返回"
+      ],
+      "en": "I'll be back in ten minutes.",
+      "zh": "我十分钟后回来。",
+      "c": [
+        [
+          "come back",
+          "回来"
+        ],
+        [
+          "give back",
+          "归还"
+        ]
+      ],
+      "k": "diff",
+      "m": "at the back of 内部后方；behind 外部"
     }
   ],
   "background": [
@@ -12263,6 +12366,26 @@
       ],
       "k": "diff",
       "m": "此义拟低沉轰响；经济义则指“繁荣”。"
+    },
+    {
+      "for": [
+        "vt. 发隆隆声；使兴旺 vi. 发隆隆声；急速发展"
+      ],
+      "en": "Business is booming this year.",
+      "zh": "今年的生意发展得很快。",
+      "form": "booming",
+      "c": [
+        [
+          "boom out",
+          "发出隆隆声"
+        ],
+        [
+          "a booming voice",
+          "洪亮的声音"
+        ]
+      ],
+      "k": "diff",
+      "m": "boom 指繁荣激增，反义常用 slump。"
     }
   ],
   "boomer": [
@@ -12648,24 +12771,20 @@
       "for": [
         "n. 一跳，一跃"
       ],
-      "en": "He is bound to succeed.",
-      "zh": "他一定会成功。",
-      "tatoeba": {
-        "id": 289666,
-        "author": "CM",
-        "zhId": 2029434,
-        "zhAuthor": "ydcok"
-      },
+      "en": "The dog cleared the fence in one bound.",
+      "zh": "那条狗一跃跳过了栅栏。",
       "c": [
         [
           "in one bound",
           "一跃"
         ],
         [
-          "a single bound",
-          "纵身一跳"
+          "by leaps and bounds",
+          "突飞猛进"
         ]
-      ]
+      ],
+      "k": "use",
+      "m": "也是 bind 的过去式和过去分词。"
     }
   ],
   "bow": [
@@ -13523,6 +13642,25 @@
       ],
       "k": "use",
       "m": "固定结构brief sb on sth，介词用on"
+    },
+    {
+      "for": [
+        "n.摘要"
+      ],
+      "en": "She wrote a one-page brief on the project.",
+      "zh": "她写了一页纸的项目摘要。",
+      "c": [
+        [
+          "in brief",
+          "简言之"
+        ],
+        [
+          "a project brief",
+          "项目摘要"
+        ]
+      ],
+      "k": "spell",
+      "m": "注意是 ie：brief，i 在 e 前。"
     }
   ],
   "bright": [
@@ -16485,6 +16623,29 @@
       ],
       "k": "diff",
       "m": "此义指忧愁，不是“照料”；carefree 即无忧"
+    },
+    {
+      "for": [
+        "v. 关心",
+        "v. 关注，照顾",
+        "v. 在乎；关心；担忧；照顾",
+        "v. 关心，关注"
+      ],
+      "en": "She really cares about her friends.",
+      "zh": "她非常关心朋友。",
+      "form": "cares",
+      "c": [
+        [
+          "care about",
+          "关心"
+        ],
+        [
+          "care for",
+          "照顾"
+        ]
+      ],
+      "k": "diff",
+      "m": "care about 在乎；care for 照顾、喜欢。"
     }
   ],
   "caret": [
@@ -20386,6 +20547,30 @@
       ],
       "k": "use",
       "m": "clean build指清掉旧产物后从头构建"
+    },
+    {
+      "for": [
+        "adj.清洁的，干净的",
+        "adj.干净的",
+        "adj.洁净的，干净的；爱干净的，爱整洁的",
+        "adj. 清洁的",
+        "adj.清洁的；纯洁的",
+        "adj. 洁净的，干净的"
+      ],
+      "en": "Please keep your room clean.",
+      "zh": "请让你的房间保持干净。",
+      "c": [
+        [
+          "keep clean",
+          "保持干净"
+        ],
+        [
+          "clean water",
+          "干净的水"
+        ]
+      ],
+      "k": "diff",
+      "m": "clean 重在去污；tidy 重在整理整齐。"
     }
   ],
   "cleaned": [
@@ -22359,6 +22544,26 @@
           "命令行"
         ]
       ]
+    },
+    {
+      "for": [
+        "v. 命令， 指挥； 统帅， 支配； 控制； 掌握， 精通； 俯视； 赢得"
+      ],
+      "en": "The officer commanded his men to stop.",
+      "zh": "军官命令手下停下来。",
+      "form": "commanded",
+      "c": [
+        [
+          "command sb to do",
+          "命令某人做"
+        ],
+        [
+          "command an army",
+          "指挥军队"
+        ]
+      ],
+      "k": "diff",
+      "m": "command 是命令；commend 是表扬"
     }
   ],
   "commence": [
@@ -24418,7 +24623,12 @@
         "v.&n.组织",
         "v.组织；安排",
         "指挥（歌唱或音乐演奏）；实施",
-        "v. 实施；指挥（乐队）；传导；表现；n. 行为"
+        "v. 实施；指挥（乐队）；传导；表现；n. 行为",
+        "v. 指导，进行",
+        "vt. & vi.引导,带领,控制,传导vt.组织,安排,实施,执行adj.指挥，带领，护送vi.（在乐队里）当指挥,（在公共电汽车或火车上）当售票员,指路",
+        "v.进行; 组织, 实施; 处理; 管理; 表现, 为人; 指挥; 导电, 传热; 给…做向导, 陪同",
+        "v. 进行",
+        "vt. & vi. 组织，实施；指挥；引导；举止"
       ],
       "en": "The students will conduct a survey about their reading habits.",
       "zh": "学生们将进行一次关于阅读习惯的调查。",
@@ -25724,7 +25934,10 @@
     {
       "for": [
         "争辩",
-        "v. 对…提出质疑；争夺；n. 比赛"
+        "v. 对…提出质疑；争夺；n. 比赛",
+        "vt.争夺；争取；辩驳",
+        "v. 竞争； 质疑",
+        "vt. 争辩；提出质疑 vi. 竞争；争辩"
       ],
       "en": "The family decided to contest the will in court.",
       "zh": "这一家人决定上法庭，就这份遗嘱的效力展开争辩。",
@@ -26680,6 +26893,31 @@
       ],
       "k": "use",
       "m": "cook the books/accounts 做假账"
+    },
+    {
+      "for": [
+        "v.烹饪, 烹调, 煮（或烘烤、煎炸等）, 密谋",
+        "vt.烹调；煮",
+        "v. 做饭",
+        "v.做(饭菜)",
+        "v. 烹调，煮，烧，做(饭)",
+        "v. 烹调；煮；烧"
+      ],
+      "en": "My father cooks dinner every evening.",
+      "zh": "爸爸每天晚上做晚饭。",
+      "form": "cooks",
+      "c": [
+        [
+          "cook dinner",
+          "做晚饭"
+        ],
+        [
+          "learn to cook",
+          "学做饭"
+        ]
+      ],
+      "k": "diff",
+      "m": "cook是厨师，cooker是炊具"
     }
   ],
   "cool": [
@@ -29130,7 +29368,8 @@
     {
       "for": [
         "十字 (n.) - 十字形物体",
-        "n.交叉，十字准线"
+        "n.交叉，十字准线",
+        "adj.交叉"
       ],
       "en": "The two roads form a cross in the middle of town.",
       "zh": "两条路在镇中心交叉成一个十字。",
@@ -30325,14 +30564,15 @@
   "dandy": [
     {
       "for": [
-        "纨绔子弟，爱打扮的人"
+        "纨绔子弟，爱打扮的人",
+        "n.花花公子，好打扮的人；纨绔子弟，爱打扮的人：appearance；最佳的，最好的：very best kind"
       ],
       "en": "The young dandy wore a silk suit and a gold watch.",
       "zh": "那个纨绔子弟穿着丝绸西装，戴着金表。",
       "c": [
         [
           "a young dandy",
-          "年轻的纨绔子"
+          "年轻的纨绔子弟"
         ],
         [
           "dress like a dandy",
@@ -31866,7 +32106,9 @@
   "delegate": [
     {
       "for": [
-        "v. to give (control, responsibility, authority, etc.) to someone 托"
+        "v. to give (control, responsibility, authority, etc.) to someone 托",
+        "vt. 代表，委派",
+        "v.选派（某人做某事）；授权；委派"
       ],
       "en": "A good manager knows how to delegate tasks to her team.",
       "zh": "好的经理懂得把任务委派给团队。",
@@ -35130,6 +35372,44 @@
           "显示屏"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 显示, 展示, 显示器, 陈列",
+        "n. 显示；同义替换：show",
+        "n.展览"
+      ],
+      "en": "The children's paintings are on display in the hall.",
+      "zh": "孩子们的画正在大厅里展示。",
+      "c": [
+        [
+          "on display",
+          "展出"
+        ],
+        [
+          "a display of flowers",
+          "花卉展示"
+        ]
+      ],
+      "k": "use",
+      "m": "on display 表“展出中”，中间不加冠词。"
+    },
+    {
+      "for": [
+        "n. 显示器"
+      ],
+      "en": "The display on my phone is broken.",
+      "zh": "我手机的显示屏坏了。",
+      "c": [
+        [
+          "a large display",
+          "大显示器"
+        ],
+        [
+          "a display screen",
+          "显示屏"
+        ]
+      ]
     }
   ],
   "disposable": [
@@ -36450,7 +36730,8 @@
   "doubt": [
     {
       "for": [
-        "n. 疑惑；疑问"
+        "n. 疑惑；疑问",
+        "n.疑问, 疑惑, 不相信, 不确定"
       ],
       "en": "I have no doubt about it.",
       "zh": "我对此没有任何疑问。",
@@ -37665,7 +37946,6 @@
     {
       "for": [
         "adj．应得的 n．应得物；adj．到期的；预定的；适当的",
-        "n. 应付款；应得之物",
         "欠款的，应支付的；应给的，应得的"
       ],
       "en": "The electricity bill is due next Friday.",
@@ -37732,6 +38012,25 @@
       ],
       "k": "diff",
       "m": "due to常作表语，owing to多作状语。"
+    },
+    {
+      "for": [
+        "n. 应付款，应得之物"
+      ],
+      "en": "He finally got his due after years of hard work.",
+      "zh": "努力多年后，他终于得到了应得之物。",
+      "c": [
+        [
+          "give sb his due",
+          "给某人应有的评价"
+        ],
+        [
+          "membership dues",
+          "会费"
+        ]
+      ],
+      "k": "diff",
+      "m": "due 预期的、到期的；dew 露水。"
     }
   ],
   "dugout": [
@@ -41905,6 +42204,26 @@
       ],
       "k": "spell",
       "m": "ex后直接接e，勿写成excercise"
+    },
+    {
+      "for": [
+        "v. 练习，锻炼"
+      ],
+      "en": "She exercises for an hour every day.",
+      "zh": "她每天锻炼一个小时。",
+      "form": "exercises",
+      "c": [
+        [
+          "exercise regularly",
+          "经常锻炼"
+        ],
+        [
+          "exercise the body",
+          "锻炼身体"
+        ]
+      ],
+      "k": "use",
+      "m": "泛指锻炼不可数；指练习题或体操可数"
     }
   ],
   "exhaust": [
@@ -44378,6 +44697,32 @@
       ],
       "k": "use",
       "m": "fat 指钱多时带口语色彩，常含贬义"
+    },
+    {
+      "for": [
+        "adj.肥的",
+        "adj.肥的, 肥胖的, 厚的, 宽大的",
+        "adj. 胖的",
+        "adj. 肥的，肥胖的",
+        "adj. 肥胖的",
+        "adj. 胖的；肥的",
+        "adj. 肥的；胖的",
+        "adj. 胖的, 肥胖的"
+      ],
+      "en": "The cat is too fat to jump onto the table.",
+      "zh": "这只猫太胖了，跳不上桌子。",
+      "c": [
+        [
+          "get fat",
+          "长胖"
+        ],
+        [
+          "a fat cat",
+          "肥胖的猫"
+        ]
+      ],
+      "k": "use",
+      "m": "当面说人 fat 不礼貌，可用 overweight"
     }
   ],
   "fateful": [
@@ -44578,7 +44923,8 @@
     },
     {
       "for": [
-        "v. 更喜欢"
+        "v. 更喜欢",
+        "vt. 帮助； 赞同， 支持； 偏爱"
       ],
       "en": "Many voters favor the younger candidate over the old one.",
       "zh": "许多选民更喜欢那位年轻的候选人，而不是年长的那位。",
@@ -44589,7 +44935,7 @@
         ],
         [
           "favor the idea",
-          "更喜欢这个想法"
+          "赞同这个想法"
         ]
       ],
       "k": "use",
@@ -44743,7 +45089,8 @@
   "feature": [
     {
       "for": [
-        "v. 以…为特色；由…主演；n. 特征；特写"
+        "v. 以…为特色；由…主演；n. 特征；特写",
+        "v. 以……为特色"
       ],
       "en": "The exhibitions feature rare paintings from the early Ming dynasty.",
       "zh": "这些展览以明朝早期的珍稀画作为特色。",
@@ -45524,6 +45871,25 @@
           "提出投诉"
         ]
       ]
+    },
+    {
+      "for": [
+        "v. 编档保存"
+      ],
+      "en": "Please file these letters by date.",
+      "zh": "请把这些信按日期归档。",
+      "c": [
+        [
+          "file papers",
+          "把文件归档"
+        ],
+        [
+          "file away",
+          "归档保存"
+        ]
+      ],
+      "k": "diff",
+      "m": "file 文件、归档；fill 填满、填写"
     }
   ],
   "filing": [
@@ -48813,7 +49179,8 @@
     {
       "for": [
         "沉没； 失败",
-        "v. 失败；沉没；n. 创始人"
+        "v. 失败；沉没；n. 创始人",
+        "v.(船)沉没；(计划)失败；建立者：one establishes；完败：fail utterly；沉没：become submerged"
       ],
       "en": "The old ship foundered in the storm.",
       "zh": "那艘老船在暴风雨中沉没了。",
@@ -50732,7 +51099,8 @@
     },
     {
       "for": [
-        "调整(以配合)"
+        "调整(以配合)",
+        "adj. 齿轮的;轮的、杠杆等装置的;设备的;用具的;v. (使)相适合"
       ],
       "en": "We should gear our lessons to the needs of adult learners.",
       "zh": "我们应该调整课程，以配合成年学员的需求。",
@@ -51366,6 +51734,26 @@
       ],
       "k": "diff",
       "m": "常见义为一瞥，此处指光的一闪。"
+    },
+    {
+      "for": [
+        "n. 一目了然, 一瞥, 目光, 眼",
+        "n. 匆匆一看， 一瞥， 眼色"
+      ],
+      "en": "He took a quick glance at the newspaper.",
+      "zh": "他匆匆看了一眼报纸。",
+      "c": [
+        [
+          "at a glance",
+          "一眼就"
+        ],
+        [
+          "take a glance at",
+          "看一眼"
+        ]
+      ],
+      "k": "diff",
+      "m": "glance 是主动扫一眼；glimpse 是偶然瞥见。"
     }
   ],
   "glare": [
@@ -52450,6 +52838,27 @@
         [
           "research grant",
           "研究经费"
+        ]
+      ],
+      "k": "use",
+      "m": "补助金；作动词指正式给予或批准"
+    },
+    {
+      "for": [
+        "vt. 授予，赠与",
+        "v. 拨款；授予；同义替换：award, provide, approve funding"
+      ],
+      "en": "The bank granted him a loan.",
+      "zh": "银行同意授予他一笔贷款。",
+      "form": "granted",
+      "c": [
+        [
+          "grant a wish",
+          "满足愿望"
+        ],
+        [
+          "grant permission",
+          "准许"
         ]
       ],
       "k": "use",
@@ -64250,6 +64659,72 @@
       ],
       "k": "diff",
       "m": "表“已故”只作前置定语，区别于“迟的”。"
+    },
+    {
+      "for": [
+        "adj. 近日暮的；近深夜的；时间不早的"
+      ],
+      "en": "It's getting late, so let's go home.",
+      "zh": "时间不早了，我们回家吧。",
+      "c": [
+        [
+          "get late",
+          "天色变晚"
+        ],
+        [
+          "in the late afternoon",
+          "傍晚时分"
+        ]
+      ],
+      "k": "diff",
+      "m": "副词 late 是“晚”，lately 是“最近”。"
+    },
+    {
+      "for": [
+        "adj. 晚期的，末期的"
+      ],
+      "en": "The house was built in the late nineteenth century.",
+      "zh": "这座房子建于十九世纪晚期。",
+      "c": [
+        [
+          "in the late 1990s",
+          "20世纪90年代末"
+        ],
+        [
+          "late spring",
+          "晚春"
+        ]
+      ],
+      "k": "diff",
+      "m": "副词 late 是“晚”，lately 是“最近”。"
+    },
+    {
+      "for": [
+        "adj. 晚的， 迟到的",
+        "adj.迟的",
+        "adj.晚, 迟到, 晚期, 晚到；已故的；接近末期",
+        "adj. 迟的，迟到的；晚的",
+        "adj. 迟到",
+        "adj. 迟到的",
+        "adj. 迟到的；晚的",
+        "adj. 后来的，迟到的",
+        "adj. 晚的, 迟到",
+        "adj. 晚的，迟的"
+      ],
+      "en": "Don't be late for school.",
+      "zh": "上学不要迟到。",
+      "c": [
+        [
+          "be late for",
+          "迟到"
+        ],
+        [
+          "a late breakfast",
+          "晚吃的早餐"
+        ]
+      ],
+      "k": "diff",
+      "m": "副词 late 是“晚”，lately 是“最近”。"
     }
   ],
   "latency": [
@@ -66272,6 +66747,42 @@
       ],
       "k": "diff",
       "m": "界面配色中 light 指浅色，与 dark 相对。"
+    },
+    {
+      "for": [
+        "adj.明亮的；轻的；浅的",
+        "adj. 明亮的"
+      ],
+      "en": "The room is light and warm.",
+      "zh": "这个房间又明亮又暖和。",
+      "c": [
+        [
+          "a light room",
+          "明亮的房间"
+        ],
+        [
+          "get light",
+          "天亮"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "v. 点燃；照亮（过去式和过去分词都是 lit）"
+      ],
+      "en": "She lit a candle in the dark room.",
+      "zh": "她在漆黑的房间里点燃了一支蜡烛。",
+      "form": "lit",
+      "c": [
+        [
+          "light a fire",
+          "生火"
+        ],
+        [
+          "light up",
+          "照亮"
+        ]
+      ]
     }
   ],
   "lighten": [
@@ -69873,6 +70384,30 @@
       ],
       "k": "diff",
       "m": "镜像清单记录各层摘要，并非镜像内容本身。"
+    },
+    {
+      "for": [
+        "vt. 表现，显现；n. 清单",
+        "vt.表明，显示，显现",
+        "vt. 证明，表明；显示；vi. 显示，出现",
+        "v. [低频] 显示，表明",
+        "v. 出现，表现；同义替换：obvious"
+      ],
+      "en": "The illness often manifests itself as a high fever.",
+      "zh": "这种病常常表现为高烧。",
+      "form": "manifests",
+      "c": [
+        [
+          "manifest itself",
+          "显现出来"
+        ],
+        [
+          "manifest an interest",
+          "表现出兴趣"
+        ]
+      ],
+      "k": "use",
+      "m": "还可作形容词“明显的”和名词“货单”。"
     }
   ],
   "manner": [
@@ -70943,7 +71478,8 @@
       "for": [
         "n.主人；雇主",
         "主人",
-        "主人， 主管 (noun, vt.)"
+        "主人， 主管 (noun, vt.)",
+        "n. 主人, 大师, 掌握, 师父"
       ],
       "en": "The dog ran home to its master.",
       "zh": "那只狗跑回家去找它的主人。",
@@ -83775,6 +84311,25 @@
       ],
       "k": "diff",
       "m": "与peek（偷看）、pique（激起）同音"
+    },
+    {
+      "for": [
+        "adj. 高峰时期的"
+      ],
+      "en": "Try not to drive at peak hours.",
+      "zh": "尽量别在高峰时段开车。",
+      "c": [
+        [
+          "peak hours",
+          "高峰时段"
+        ],
+        [
+          "the peak season",
+          "旺季"
+        ]
+      ],
+      "k": "diff",
+      "m": "peak 顶峰，peek 偷看，二者同音。"
     }
   ],
   "pedestrian": [
@@ -88178,7 +88733,10 @@
     {
       "for": [
         "n. 邮政",
-        "n.邮政, 桩, 岗位, 职位"
+        "n.邮政, 桩, 岗位, 职位",
+        "n.邮件；adv.加速地",
+        "n. <英>邮政，邮递",
+        "n. 邮政,邮递;邮件;职位,职务;杆,桩,柱"
       ],
       "en": "I sent the book by post.",
       "zh": "我把书邮寄了过去。",
@@ -102432,6 +102990,29 @@
       ],
       "k": "use",
       "m": "表“废墟、遗迹”时常用复数 ruins。"
+    },
+    {
+      "for": [
+        "vt. 摧毁 - 彻底破坏",
+        "v.毁灭, 破坏, 毁坏, 糟蹋",
+        "v. [核心] 毁坏",
+        "v. 毁灭；同义替换：destroy"
+      ],
+      "en": "The heavy rain ruined our picnic.",
+      "zh": "大雨毁了我们的野餐。",
+      "form": "ruined",
+      "c": [
+        [
+          "ruin a plan",
+          "毁掉计划"
+        ],
+        [
+          "ruin one's health",
+          "毁坏健康"
+        ]
+      ],
+      "k": "use",
+      "m": "表“废墟、遗迹”时常用复数 ruins。"
     }
   ],
   "ruins": [
@@ -105391,7 +105972,8 @@
     {
       "for": [
         "获得",
-        "v. 获得；保护；固定；adj. 牢固的；安全的"
+        "v. 获得；保护；固定；adj. 牢固的；安全的",
+        "v. 得到某物，获得；防护，保卫"
       ],
       "en": "She secured a loan from the bank to open her shop.",
       "zh": "她从银行获得了一笔贷款，用来开店。",
@@ -105412,6 +105994,26 @@
       ],
       "k": "diff",
       "m": "比get正式，强调经过努力才弄到手。"
+    },
+    {
+      "for": [
+        "vt. 确保， 保护"
+      ],
+      "en": "The goal secured their victory.",
+      "zh": "这个进球确保了他们的胜利。",
+      "form": "secured",
+      "c": [
+        [
+          "secure victory",
+          "确保胜利"
+        ],
+        [
+          "secure a door",
+          "把门关牢"
+        ]
+      ],
+      "k": "diff",
+      "m": "safe 侧重没危险；secure 侧重有保障"
     }
   ],
   "security": [
@@ -108881,6 +109483,27 @@
       ],
       "k": "use",
       "m": "原指织布的梭子，引申出“往返运送”"
+    },
+    {
+      "for": [
+        "vi. 穿梭，往返",
+        "v. 穿梭移动， 往返运送",
+        "vi. 穿梭往返【搭配】space shuttle 航天飞机"
+      ],
+      "en": "Buses shuttle between the hotel and the airport.",
+      "zh": "大巴往返于酒店和机场之间。",
+      "c": [
+        [
+          "shuttle between",
+          "往返于…之间"
+        ],
+        [
+          "a shuttle bus",
+          "班车"
+        ]
+      ],
+      "k": "use",
+      "m": "原指织布的梭子，引申出“往返运送”"
     }
   ],
   "sick": [
@@ -109850,7 +110473,6 @@
     {
       "for": [
         "n. [低频] 概略 v. 概述",
-        "v. 概述",
         "v. 概述；画素描；n. 滑稽短剧；草图"
       ],
       "en": "The report gives a quick sketch of the company's history.",
@@ -109871,6 +110493,48 @@
       ],
       "k": "use",
       "m": "sketch out表示勾勒大意，不涉细节。"
+    },
+    {
+      "for": [
+        "n.草图",
+        "n.草图，略图，素描；简述，概要；小品",
+        "n.草图；梗概",
+        "n.草图，图样"
+      ],
+      "en": "She made a quick sketch of the house.",
+      "zh": "她很快画了一张房子的草图。",
+      "c": [
+        [
+          "a rough sketch",
+          "草图"
+        ],
+        [
+          "a sketch map",
+          "略图"
+        ]
+      ],
+      "k": "use",
+      "m": "sketch还可指喜剧小品"
+    },
+    {
+      "for": [
+        "v. 概述"
+      ],
+      "en": "He sketched out his plan for us.",
+      "zh": "他向我们概述了他的计划。",
+      "form": "sketched",
+      "c": [
+        [
+          "sketch out",
+          "概述"
+        ],
+        [
+          "sketch a plan",
+          "草拟计划"
+        ]
+      ],
+      "k": "use",
+      "m": "sketch还可指喜剧小品"
     }
   ],
   "skew": [
@@ -111795,7 +112459,8 @@
     {
       "for": [
         "adj. 合理的；健全的；酣畅的；v. 听起来",
-        "adj. in good health 健康的；adj. free from mistakes 正确的；adj. solid and strong 可靠的"
+        "adj. in good health 健康的；adj. free from mistakes 正确的；adj. solid and strong 可靠的",
+        "adj. 牢固的，不可动摇的；健康的，强壮的；(逻辑上)严谨的"
       ],
       "en": "Your idea is sound, so let's try it.",
       "zh": "你的想法很合理，我们试试吧。",
@@ -111834,29 +112499,6 @@
       ],
       "k": "diff",
       "m": "sound 重在不漏错；complete 重在不误报。"
-    },
-    {
-      "for": [
-        "adj. 牢固的，不可动摇的；健康的，强壮的；(逻辑上)严谨的"
-      ],
-      "en": "That's the most beautiful sound in the world.",
-      "zh": "这是世界上最美妙的声音。",
-      "tatoeba": {
-        "id": 8440108,
-        "author": "CK",
-        "zhId": 13204773,
-        "zhAuthor": "maina"
-      },
-      "c": [
-        [
-          "sound advice",
-          "合理的建议"
-        ],
-        [
-          "of sound mind",
-          "心智健全"
-        ]
-      ]
     }
   ],
   "sourcing": [
@@ -112493,6 +113135,27 @@
           "速度设为 5"
         ]
       ]
+    },
+    {
+      "for": [
+        "v.疾驶",
+        "v.快速前行"
+      ],
+      "en": "The car sped down the empty road.",
+      "zh": "汽车在空旷的路上疾驶。",
+      "form": "sped",
+      "c": [
+        [
+          "speed up",
+          "加速"
+        ],
+        [
+          "speed away",
+          "疾驶而去"
+        ]
+      ],
+      "k": "use",
+      "m": "speed up 的过去式通常用 speeded up。"
     }
   ],
   "spell": [
@@ -116417,23 +117080,6 @@
     },
     {
       "for": [
-        "adj. 普通的，常备的"
-      ],
-      "en": "The shop has a large stock of children's books.",
-      "zh": "这家商店有大量儿童图书存货。",
-      "c": [
-        [
-          "a stock size",
-          "常备尺码"
-        ],
-        [
-          "a stock answer",
-          "套话回答"
-        ]
-      ]
-    },
-    {
-      "for": [
         "n. 库存，储备"
       ],
       "en": "The shop has a large stock of children's books.",
@@ -116453,7 +117099,8 @@
     },
     {
       "for": [
-        "adj. 常用的， 常备的"
+        "adj. 常用的， 常备的",
+        "adj. 普通的，常备的"
       ],
       "en": "She gave her stock answer when asked about the delay.",
       "zh": "被问到延误的事时，她给出了一贯的套话回答。",
@@ -118000,7 +118647,8 @@
     {
       "for": [
         "书房",
-        "n. 书房；研究；v. 仔细端详"
+        "n. 书房；研究；v. 仔细端详",
+        "n. 书房；研究，课题"
       ],
       "en": "Dad is reading in his study.",
       "zh": "爸爸正在书房里看书。",
@@ -118035,6 +118683,25 @@
       ],
       "k": "diff",
       "m": "此处指仔细审议，不是“学习”"
+    },
+    {
+      "for": [
+        "n. 学习，研究；课题"
+      ],
+      "en": "A new study shows that sleep helps memory.",
+      "zh": "一项新研究表明，睡眠有助于记忆。",
+      "c": [
+        [
+          "a recent study",
+          "最近的一项研究"
+        ],
+        [
+          "a study plan",
+          "学习计划"
+        ]
+      ],
+      "k": "diff",
+      "m": "study 重学习过程，learn 重学会结果"
     }
   ],
   "stuff": [
@@ -121269,6 +121936,23 @@
         [
           "lazy tag",
           "懒标记"
+        ]
+      ]
+    },
+    {
+      "for": [
+        "v. 挂牌"
+      ],
+      "en": "Remember to tag your bags.",
+      "zh": "记得给行李挂上标签。",
+      "c": [
+        [
+          "tag a bag",
+          "给行李挂牌"
+        ],
+        [
+          "be tagged with",
+          "挂着…标签"
         ]
       ]
     }
@@ -140702,7 +141386,9 @@
   "welsh": [
     {
       "for": [
-        "vi. 赖账；不守诺言"
+        "vi. 赖账；不守诺言",
+        "v. 欠债不还； 失信",
+        "vi. 赖帐，赖赌债逃走；逃避责任 vt. 逃避责任；对…不守诺言"
       ],
       "en": "No honest trader would welsh on a debt to a supplier.",
       "zh": "诚实的商人绝不会赖掉欠供应商的账。",
@@ -146337,16 +147023,16 @@
       "for": [
         "n.伙食"
       ],
-      "en": "Boarding for flight 208 will begin in fifteen minutes at Gate 6.",
-      "zh": "208次航班将于十五分钟后在6号登机口开始登机。",
+      "en": "The school fees include boarding.",
+      "zh": "学费里包含了伙食。",
       "c": [
+        [
+          "boarding fees",
+          "膳宿费"
+        ],
         [
           "boarding school",
           "寄宿学校"
-        ],
-        [
-          "board and lodging",
-          "膳宿"
         ]
       ],
       "k": "use",
@@ -146792,18 +147478,20 @@
       "for": [
         "n.羊毛"
       ],
-      "en": "He wore a fleece vest to keep warm.",
-      "zh": "他穿了一件抓绒背心来保暖。",
+      "en": "The farmer cut the thick fleece off the sheep.",
+      "zh": "农夫剪下了绵羊身上厚厚的羊毛。",
       "c": [
         [
           "a sheep's fleece",
-          "绵羊的毛"
+          "羊身上的毛"
         ],
         [
-          "fleece jacket",
+          "a fleece jacket",
           "抓绒外套"
         ]
-      ]
+      ],
+      "k": "use",
+      "m": "本义“羊毛”，作动词引申为敲竹杠"
     }
   ],
   "floppy": [
@@ -147670,16 +148358,6 @@
       ],
       "k": "split",
       "m": "petr（石）+ -ify（使成为）。"
-    }
-  ],
-  "pi": [
-    {
-      "for": [
-        "abbr. 产品改进（Product Improve）"
-      ],
-      "en": "Pi is the ratio of a circle's circumference to its diameter.",
-      "zh": "圆周率是圆的周长与直径之比。",
-      "none": "没有合适的搭配"
     }
   ],
   "piracy": [
@@ -152003,6 +152681,746 @@
       ],
       "k": "use",
       "m": "std 是 standard（标准）的缩写。"
+    }
+  ],
+  "waste": [
+    {
+      "for": [
+        "n. 浪费，废物",
+        "n. 浪费, 废, 废弃物, 废料",
+        "n. 浪费，滥用",
+        "n. (金钱、技能等的) 浪费"
+      ],
+      "en": "That meeting was a complete waste of time.",
+      "zh": "那场会议纯粹是浪费时间。",
+      "c": [
+        [
+          "a waste of time",
+          "浪费时间"
+        ],
+        [
+          "a waste of money",
+          "浪费钱"
+        ]
+      ],
+      "k": "diff",
+      "m": "waste（浪费）与waist（腰）同音。"
+    },
+    {
+      "for": [
+        "n.废物",
+        "n.垃圾, 废物, 浪费, 废料, 排泄物",
+        "n. 废物，浪费，滥用，荒地",
+        "n. 垃圾",
+        "n. 废料；废弃物",
+        "n. 废物；垃圾；浪费",
+        "n. 废弃品, 废料, 废物, 垃圾"
+      ],
+      "en": "The factory must not put its waste into the river.",
+      "zh": "工厂不能把废物倒进河里。",
+      "c": [
+        [
+          "kitchen waste",
+          "厨余垃圾"
+        ],
+        [
+          "industrial waste",
+          "工业废料"
+        ]
+      ],
+      "k": "diff",
+      "m": "waste（浪费）与waist（腰）同音。"
+    }
+  ],
+  "drink": [
+    {
+      "for": [
+        "v.喝",
+        "v.喝, 喝酒, 饮, （尤指）酗酒"
+      ],
+      "en": "I drink a glass of milk every morning.",
+      "zh": "我每天早上喝一杯牛奶。",
+      "c": [
+        [
+          "drink water",
+          "喝水"
+        ],
+        [
+          "drink up",
+          "喝光"
+        ]
+      ],
+      "k": "spell",
+      "m": "不规则变化：drink-drank-drunk。"
+    }
+  ],
+  "transport": [
+    {
+      "for": [
+        "n. 运输, 交通, 传输, 交通工具",
+        "n.运输，运输工具",
+        "n. 交通",
+        "n. 运输业；交通",
+        "n. 交通运输系统，运输方式",
+        "n. 交通车辆；旅行方式",
+        "n. 交通运输系统；交通车辆；运输"
+      ],
+      "en": "The city has good public transport.",
+      "zh": "这座城市的公共交通很方便。",
+      "c": [
+        [
+          "public transport",
+          "公共交通"
+        ],
+        [
+          "means of transport",
+          "交通工具"
+        ]
+      ],
+      "k": "split",
+      "m": "trans- 跨越 + port 运"
+    }
+  ],
+  "accord": [
+    {
+      "for": [
+        "vt.使一致；给予"
+      ],
+      "en": "The town accorded him a warm welcome.",
+      "zh": "全镇给予他热烈的欢迎。",
+      "form": "accorded",
+      "c": [
+        [
+          "accord with",
+          "与…一致"
+        ],
+        [
+          "accord priority to",
+          "给予…优先权"
+        ]
+      ],
+      "k": "split",
+      "m": "ac（向）+cord（心）：心意一致"
+    }
+  ],
+  "anchor": [
+    {
+      "for": [
+        "v. to secure firmly 固定"
+      ],
+      "en": "They anchored the tent to the ground with ropes.",
+      "zh": "他们用绳子把帐篷固定在地上。",
+      "form": "anchored",
+      "c": [
+        [
+          "anchor a boat",
+          "把船泊住"
+        ],
+        [
+          "be anchored to",
+          "固定在"
+        ]
+      ],
+      "k": "spell",
+      "m": "ch 读 /k/。"
+    }
+  ],
+  "attack": [
+    {
+      "for": [
+        "v. 侵袭，侵蚀"
+      ],
+      "en": "The disease mainly attacks the lungs.",
+      "zh": "这种病主要侵袭肺部。",
+      "form": "attacks",
+      "c": [
+        [
+          "attack the lungs",
+          "侵袭肺部"
+        ],
+        [
+          "be attacked by",
+          "受到…侵袭"
+        ]
+      ],
+      "k": "spell",
+      "m": "中间双写 t：attack。"
+    },
+    {
+      "for": [
+        "v. 攻击，进攻，抨击；开始，着手",
+        "vt. 攻击，批评",
+        "vt. 进攻，袭击",
+        "v. 袭击，命中",
+        "v. 袭击，殴打，破坏"
+      ],
+      "en": "A dog attacked a man in the park.",
+      "zh": "一条狗在公园里袭击了一个人。",
+      "form": "attacked",
+      "c": [
+        [
+          "attack the enemy",
+          "攻击敌人"
+        ],
+        [
+          "be attacked by",
+          "被…袭击"
+        ]
+      ],
+      "k": "spell",
+      "m": "中间双写 t：attack。"
+    }
+  ],
+  "convertible": [
+    {
+      "for": [
+        "n.可换证券"
+      ],
+      "en": "The company raised money by selling convertibles.",
+      "zh": "这家公司靠发行可转换证券筹集资金。",
+      "form": "convertibles",
+      "c": [
+        [
+          "issue convertibles",
+          "发行可转换证券"
+        ],
+        [
+          "a convertible bond",
+          "可转换债券"
+        ]
+      ]
+    }
+  ],
+  "herald": [
+    {
+      "for": [
+        "adv.传令官；通报者"
+      ],
+      "en": "The king sent a herald to announce the news.",
+      "zh": "国王派传令官去宣布这个消息。",
+      "c": [
+        [
+          "the king's herald",
+          "国王的传令官"
+        ],
+        [
+          "send a herald",
+          "派出传令官"
+        ]
+      ],
+      "k": "use",
+      "m": "原指传令官，作动词指“预示；宣扬”。"
+    }
+  ],
+  "mop": [
+    {
+      "for": [
+        "n. 拖把",
+        "n.墩布，洗碗刷"
+      ],
+      "en": "There is a mop behind the door.",
+      "zh": "门后有一把拖把。",
+      "c": [
+        [
+          "a wet mop",
+          "湿拖把"
+        ],
+        [
+          "a mop and bucket",
+          "拖把和水桶"
+        ]
+      ],
+      "k": "spell",
+      "m": "变形要双写 p：mopped, mopping。"
+    }
+  ],
+  "orbit": [
+    {
+      "for": [
+        "n. 轨道， 轨道",
+        "n.轨道",
+        "n. [核心] 轨道",
+        "n. 轨道【搭配】planetary orbit行星轨道",
+        "n. （天体等运行的）轨道",
+        "n.（天体等的）运行轨道",
+        "n.运行轨道",
+        "n. （天体、人造卫星的）轨道"
+      ],
+      "en": "The satellite is in orbit around the Earth.",
+      "zh": "这颗卫星在环绕地球的轨道上运行。",
+      "c": [
+        [
+          "in orbit",
+          "在轨道上"
+        ],
+        [
+          "go into orbit",
+          "进入轨道"
+        ]
+      ]
+    }
+  ],
+  "peep": [
+    {
+      "for": [
+        "v. 偷看， 窥视",
+        "vt. 窥探，偷看"
+      ],
+      "en": "He peeped at us through the window.",
+      "zh": "他透过窗户偷看我们。",
+      "form": "peeped",
+      "c": [
+        [
+          "peep through",
+          "从…偷看"
+        ],
+        [
+          "peep at",
+          "偷看"
+        ]
+      ],
+      "k": "diff",
+      "m": "peep/peek 是偷看，peer 是费力细看。"
+    }
+  ],
+  "plough": [
+    {
+      "for": [
+        "v.犁地",
+        "vt. 耕；犁；vi. 用犁耕田；开路",
+        "v. （犁）地；（耕）地"
+      ],
+      "en": "The farmer ploughed the field in spring.",
+      "zh": "农夫在春天犁地。",
+      "form": "ploughed",
+      "c": [
+        [
+          "plough the field",
+          "犁地"
+        ],
+        [
+          "plough on",
+          "艰难地继续"
+        ]
+      ],
+      "k": "spell",
+      "m": "英式拼写，美式作 plow；读 /plaʊ/"
+    }
+  ],
+  "schedule": [
+    {
+      "for": [
+        "vt. 安排, 计划",
+        "vt. （日程）安排，（工作）计划",
+        "v. 排日程"
+      ],
+      "en": "The meeting is scheduled for Monday.",
+      "zh": "会议安排在星期一。",
+      "form": "scheduled",
+      "c": [
+        [
+          "be scheduled for",
+          "安排在"
+        ],
+        [
+          "schedule a meeting",
+          "安排会议"
+        ]
+      ],
+      "k": "spell",
+      "m": "开头是sch，结尾是dule"
+    }
+  ],
+  "whisper": [
+    {
+      "for": [
+        "n. 耳语, 低语, 私语, 窃窃私语"
+      ],
+      "en": "She answered in a whisper.",
+      "zh": "她低声耳语着回答。",
+      "c": [
+        [
+          "in a whisper",
+          "低声地"
+        ],
+        [
+          "a soft whisper",
+          "轻声低语"
+        ]
+      ],
+      "k": "spell",
+      "m": "wh 读 /w/，h 通常不发音。"
+    }
+  ],
+  "vail": [
+    {
+      "for": [
+        "vi. 降下；脱帽；有利；vt. 放下；脱下；有利于"
+      ],
+      "en": "The knights vailed their hats to the king.",
+      "zh": "骑士们向国王脱帽致敬。",
+      "form": "vailed",
+      "c": [
+        [
+          "vail to",
+          "向…致敬"
+        ],
+        [
+          "vail one's hat",
+          "脱帽"
+        ]
+      ],
+      "k": "diff",
+      "m": "古语词，意为降下；勿与 veil（面纱）混淆。"
+    }
+  ],
+  "divers": [
+    {
+      "for": [
+        "adj. 各种各样的"
+      ],
+      "en": "The book covers divers topics, from art to science.",
+      "zh": "这本书涵盖从艺术到科学的各种各样的主题。",
+      "c": [
+        [
+          "divers reasons",
+          "种种原因"
+        ],
+        [
+          "divers colours",
+          "各种颜色"
+        ]
+      ],
+      "k": "diff",
+      "m": "古语词；现代表示“多样的”用 diverse。"
+    }
+  ],
+  "dis": [
+    {
+      "for": [
+        "n. [计算机] 距离，常用于图论算法中的最短路径计算"
+      ],
+      "en": "The dis array stores the shortest distance to each node.",
+      "zh": "这个数组存放到每个节点的最短距离。",
+      "c": [
+        [
+          "the dis array",
+          "距离数组"
+        ],
+        [
+          "update dis",
+          "更新距离"
+        ]
+      ],
+      "k": "use",
+      "m": "指 distance；俚语 dis 则指贬损。"
+    }
+  ],
+  "res": [
+    {
+      "for": [
+        "n. [计算机] 结果，通常用于存储运算结果"
+      ],
+      "en": "Add each value to res and print it at the end.",
+      "zh": "把每个值累加到结果里，最后输出。",
+      "c": [
+        [
+          "return res",
+          "返回结果"
+        ],
+        [
+          "update res",
+          "更新结果"
+        ]
+      ],
+      "k": "use",
+      "m": "指 result；hi-res 中指分辨率。"
+    }
+  ],
+  "ret": [
+    {
+      "for": [
+        "n. [计算机] 返回值，通常用于函数的返回结果"
+      ],
+      "en": "Set ret to zero before the loop starts.",
+      "zh": "循环开始前，把返回值设为零。",
+      "c": [
+        [
+          "return ret",
+          "返回结果"
+        ],
+        [
+          "set ret to zero",
+          "把返回值设为零"
+        ]
+      ],
+      "k": "use",
+      "m": "代码中常作return或result的缩写。"
+    }
+  ],
+  "sledding": [
+    {
+      "for": [
+        "n. 进展"
+      ],
+      "en": "It was hard sledding for the team at first.",
+      "zh": "一开始，团队的进展很艰难。",
+      "c": [
+        [
+          "hard sledding",
+          "进展艰难"
+        ],
+        [
+          "easy sledding",
+          "进展顺利"
+        ]
+      ],
+      "k": "use",
+      "m": "喻“进展”时多见于美式 tough sledding"
+    }
+  ],
+  "struggle": [
+    {
+      "for": [
+        "n. 斗争, 奋斗, 挣扎, 拼搏"
+      ],
+      "en": "The struggle for freedom lasted many years.",
+      "zh": "争取自由的斗争持续了很多年。",
+      "c": [
+        [
+          "a struggle for",
+          "争取…的斗争"
+        ],
+        [
+          "a power struggle",
+          "权力斗争"
+        ]
+      ],
+      "k": "use",
+      "m": "struggle to do 强调费力，未必成功"
+    }
+  ],
+  "envy": [
+    {
+      "for": [
+        "n.嫉妒",
+        "n.羡慕；嫉妒"
+      ],
+      "en": "She looked at my new bike with envy.",
+      "zh": "她羡慕地看着我的新自行车。",
+      "c": [
+        [
+          "with envy",
+          "羡慕地"
+        ],
+        [
+          "green with envy",
+          "十分嫉妒"
+        ]
+      ],
+      "k": "diff",
+      "m": "envy 想要别人所有；jealousy 多怕失去。"
+    }
+  ],
+  "sting": [
+    {
+      "for": [
+        "v. 刺痛 - 用针扎",
+        "vt. & vi.刺，蜇；刺痛；刺激",
+        "v.刺",
+        "v. 刺，刺痛，刺激"
+      ],
+      "en": "Bees sting when they are scared.",
+      "zh": "蜜蜂受惊时会蜇刺人。",
+      "c": [
+        [
+          "be stung by",
+          "被…蜇"
+        ],
+        [
+          "sting badly",
+          "刺痛得厉害"
+        ]
+      ],
+      "k": "spell",
+      "m": "过去式和过去分词都是 stung。"
+    }
+  ],
+  "decay": [
+    {
+      "for": [
+        "vi. 腐烂， 退化",
+        "v.使腐烂",
+        "v. [高频] 腐烂",
+        "v. 腐烂， 腐朽； 衰退， 衰落",
+        "vi.腐烂,腐朽"
+      ],
+      "en": "Too much sugar can make your teeth decay.",
+      "zh": "吃太多糖会使牙齿腐烂。",
+      "c": [
+        [
+          "begin to decay",
+          "开始腐烂"
+        ],
+        [
+          "slowly decay",
+          "慢慢腐烂"
+        ]
+      ]
+    }
+  ],
+  "redress": [
+    {
+      "for": [
+        "vt. 改正； 调整",
+        "vt. 纠正， 矫正"
+      ],
+      "en": "The new law aims to redress this injustice.",
+      "zh": "新法律旨在纠正这种不公。",
+      "c": [
+        [
+          "redress a wrong",
+          "纠正错误"
+        ],
+        [
+          "redress the balance",
+          "恢复平衡"
+        ]
+      ],
+      "k": "use",
+      "m": "正式用语，名词常指赔偿或补救"
+    }
+  ],
+  "remain": [
+    {
+      "for": [
+        "n. 保留，遗迹"
+      ],
+      "en": "They found the remains of an old temple.",
+      "zh": "他们发现了一座古庙的遗迹。",
+      "form": "remains",
+      "c": [
+        [
+          "the remains of",
+          "…的遗迹"
+        ],
+        [
+          "human remains",
+          "遗骸"
+        ]
+      ],
+      "k": "use",
+      "m": "作“遗迹、残骸”时常用复数 remains。"
+    }
+  ],
+  "own": [
+    {
+      "for": [
+        "To own something means to have it. That thing belongs to you."
+      ],
+      "en": "Tom owns two houses and a boat.",
+      "zh": "汤姆拥有两套房子和一条船。",
+      "form": "owns",
+      "tatoeba": {
+        "id": 681677,
+        "author": "Source_VOA",
+        "zhId": 1737854,
+        "zhAuthor": "sadhen",
+        "edited": true
+      },
+      "c": [
+        [
+          "own a house",
+          "拥有一套房子"
+        ],
+        [
+          "own up to",
+          "承认"
+        ]
+      ],
+      "k": "use",
+      "m": "own 前须用所有格，不说 an own room。"
+    },
+    {
+      "for": [
+        "My grandfather owns that house."
+      ],
+      "en": "Tom owns two houses and a boat.",
+      "zh": "汤姆拥有两套房子和一条船。",
+      "form": "owns",
+      "tatoeba": {
+        "id": 681677,
+        "author": "Source_VOA",
+        "zhId": 1737854,
+        "zhAuthor": "sadhen",
+        "edited": true
+      },
+      "c": [
+        [
+          "own a house",
+          "拥有一套房子"
+        ],
+        [
+          "own up to",
+          "承认"
+        ]
+      ],
+      "k": "use",
+      "m": "own 前须用所有格，不说 an own room。"
+    },
+    {
+      "for": [
+        "To own is to have legal possession or control over something, often referring to property or assets."
+      ],
+      "en": "Tom owns two houses and a boat.",
+      "zh": "汤姆拥有两套房子和一条船。",
+      "form": "owns",
+      "tatoeba": {
+        "id": 681677,
+        "author": "Source_VOA",
+        "zhId": 1737854,
+        "zhAuthor": "sadhen",
+        "edited": true
+      },
+      "c": [
+        [
+          "own a house",
+          "拥有一套房子"
+        ],
+        [
+          "own up to",
+          "承认"
+        ]
+      ],
+      "k": "use",
+      "m": "own 前须用所有格，不说 an own room。"
+    },
+    {
+      "for": [
+        "v.拥有"
+      ],
+      "en": "Tom owns two houses and a boat.",
+      "zh": "汤姆拥有两套房子和一条船。",
+      "form": "owns",
+      "tatoeba": {
+        "id": 681677,
+        "author": "Source_VOA",
+        "zhId": 1737854,
+        "zhAuthor": "sadhen",
+        "edited": true
+      },
+      "c": [
+        [
+          "own a house",
+          "拥有一套房子"
+        ],
+        [
+          "own up to",
+          "承认"
+        ]
+      ],
+      "k": "use",
+      "m": "own 前须用所有格，不说 an own room。"
     }
   ]
 }
