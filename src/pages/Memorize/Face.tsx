@@ -12,7 +12,7 @@ import { useIsPhone } from '@/hooks/useIsPhone'
 import { ExampleText, StudyNotesCard, useDictExample, useDictNote } from '@/pages/Typing/components/WordPanel/components/Example'
 import Phonetic from '@/pages/Typing/components/WordPanel/components/Phonetic'
 import PhoneWord from '@/pages/Typing/phone/PhoneWord'
-import { hotkeyConfigAtom, phoneticConfigAtom, pronunciationConfigAtom } from '@/store'
+import { hotkeyConfigAtom, isLetterCountShownAtom, phoneticConfigAtom, pronunciationConfigAtom, wordDictationConfigAtom } from '@/store'
 import { useIsInWordBook, useToggleWordBook } from '@/utils/db/word-book'
 import type { CardWord } from '@/utils/memorize'
 import noop from '@/utils/noop'
@@ -57,6 +57,9 @@ export default function Face({ word, phase, typed, status, isRight, onFlip }: Fa
   const soundRef = useRef<WordPronunciationIconRef>(null)
 
   const isFront = phase === 'front'
+  const isLetterCountShown = useAtomValue(isLetterCountShownAtom)
+  // With the other ways to hide a word, the switch is on.
+  const { type: hiddenType } = useAtomValue(wordDictationConfigAtom)
   const isTyping = phase === 'copy' || phase === 'spell'
   // Its sound or its phonetic would tell the word.
   const isHidden = phase === 'spell' && !typing.isShown
@@ -99,6 +102,7 @@ export default function Face({ word, phase, typed, status, isRight, onFlip }: Fa
           width={isPhone ? Math.min(window.innerWidth, 520) - 16 : WIDTH}
           scale={isPhone && isLow ? 0.75 : 1}
           isPeeking={false}
+          isLetterCountHidden={phase === 'spell' && !isLetterCountShown && hiddenType === 'hideAll'}
           wrong={wrong}
           shakeCount={shakeCount}
           onPeek={noop}

@@ -3,6 +3,7 @@ import SelectBox from '@/components/ui/select-box'
 import { SettingGroup, SettingRow, SettingSwitch } from '@/components/ui/setting-row'
 import { useBackToPractice } from '@/hooks/useBackToPractice'
 import VoiceSettings from '@/pages/Sentence/components/VoiceSettings'
+import LetterCountSwitch from '@/pages/Typing/components/LetterCountSwitch'
 import { LOOP_TIMES, getLoopName } from '@/pages/Typing/components/LoopWordSwitcher'
 import DataSetting from '@/pages/Typing/components/Setting/DataSetting'
 import SoundSetting from '@/pages/Typing/components/Setting/SoundSetting'
@@ -72,6 +73,7 @@ export default function PhoneSettingsPage() {
               onChange={(type) => setDictationConfig((old) => ({ ...old, type }))}
             />
           </SettingRow>
+          <LetterCountSwitch />
           <SettingSwitch
             label={t('settings.advanced.random')}
             description={t('settings.advanced.randomDescription')}

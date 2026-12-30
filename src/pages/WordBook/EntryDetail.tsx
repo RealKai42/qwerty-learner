@@ -1,8 +1,10 @@
 import { useCurrentEntry } from './currentEntries'
 import { WordDetail, WordDialog } from '@/components/WordDetail'
+import WrittenWord from '@/components/WrittenWord'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { IWordBookEntry } from '@/utils/db/record'
+import { getPlainWord } from '@/utils/writtenWord'
 import { useTranslation } from 'react-i18next'
 
 type EntryDetailProps = {
@@ -14,7 +16,14 @@ type EntryDetailProps = {
 export default function EntryDetail({ entry, onClose }: EntryDetailProps) {
   const { t } = useTranslation()
   return (
-    <WordDialog item={entry} getName={({ name }) => name} getLabel={({ name }) => t('wordBook.openWord', { word: name })} onClose={onClose}>
+    <WordDialog
+      item={entry}
+      getName={({ name, notation, language }) => (
+        <WrittenWord name={name} notation={notation} language={language} isStacked typedClassName="text-base leading-6" />
+      )}
+      getLabel={(shown) => t('wordBook.openWord', { word: getPlainWord(shown, shown.language) })}
+      onClose={onClose}
+    >
       {(shown) => <Detail entry={shown} />}
     </WordDialog>
   )

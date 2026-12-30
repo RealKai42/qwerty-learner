@@ -1,5 +1,5 @@
 import { isKanji } from '@/utils/kana'
-import { useMemo } from 'react'
+import { Fragment, useMemo } from 'react'
 
 type NotationProps = {
   notation: string
@@ -23,24 +23,16 @@ export function NotationText({ notation, className }: NotationProps & { classNam
   const infos: NotationInfo[] = useMemo(() => getNotationInfo(notation), [notation])
   return (
     <ruby className={className}>
-      {infos.map(({ word, phonetic }) => {
-        const hasPhonetic = phonetic && phonetic.length > 0
-        const isEmptyPhonetic = hasPhonetic && phonetic.trim().length == 0
+      {infos.map(({ word, phonetic }, index) => {
+        const hasPhonetic = !!phonetic?.trim()
         return (
-          <>
+          <Fragment key={index}>
             {word}
-            {hasPhonetic && isEmptyPhonetic ? (
-              <>
-                <rt>{phonetic}</rt>
-              </>
-            ) : (
-              <>
-                <rp>{'('}</rp>
-                <rt>{phonetic}</rt>
-                <rp>{')'}</rp>
-              </>
-            )}
-          </>
+            {/* An empty reading keeps the next one from reaching over this part. It has no parentheses. */}
+            {hasPhonetic && <rp>{'('}</rp>}
+            <rt>{phonetic}</rt>
+            {hasPhonetic && <rp>{')'}</rp>}
+          </Fragment>
         )
       })}
     </ruby>

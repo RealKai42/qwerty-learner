@@ -245,6 +245,15 @@ export const isListeningAtom = atom(
   },
 )
 
+/** Each hidden letter has a place of its own, which tells how many there are. Without that, a dictation is closer to an exam. */
+export const isLetterCountShownAtom = atomWithSafeStorage('isLetterCountShown', readStoredValue('isLetterCountShown', true))
+
+/** Whether the current practice keeps the number of letters to itself. A word that is hidden in part shows where its letters are. */
+export const isLetterCountHiddenAtom = atom((get) => {
+  const { isOpen, type } = get(activeDictationConfigAtom)
+  return isOpen && type === 'hideAll' && !get(isLetterCountShownAtom)
+})
+
 /** The translation as it applies to the current practice. */
 export const activeTransVisibleAtom = atom(
   (get) => {

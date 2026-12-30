@@ -165,7 +165,7 @@ test('a saved word is found after the reading of its kanji was corrected', async
   await page.goto('/word-book')
   await expect(rows).toHaveCount(2)
   await expect(rows.last()).toContainText('kaku')
-  await page.getByRole('button', { name: '移除 kado' }).click()
+  await page.getByRole('button', { name: '移除 角' }).click()
   await expect(rows).toHaveCount(1)
   expect((await readData(page)).wordBook).toEqual([saved[1]])
   await page.getByRole('button', { name: '撤销' }).click()
