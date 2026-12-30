@@ -274,6 +274,7 @@ yarn build         # 生产环境构建（输出至 build/）
 - 王陆雅思王听力语料库 [@Saigyouji_WKKun](https://github.com/ggehuliang)
 - 日语常见词、N1 ～ N5 [@xiaojia](https://github.com/wetery)
 - 标准日本语的单词和课序参考 [smartsl/biaori](https://github.com/smartsl/biaori)（MIT）；高考日语的单词来自教育部《普通高中日语课程标准（2017 年版）》和《义务教育日语课程标准（2022 年版）》的附录
+- 游戏英语（农场经营、方块建造）的单词由项目自己整理，不是任何游戏的官方词表；时政翻译词典的译名参照政府工作报告和外交新闻的官方英文版
 - 哈萨克语基础 3000 词(哈拼版) 来源于 [@Elgar](https://github.com/Elgar17) 由 [@Herbert He](https://github.com/HerbertHe) 通过 [哈拼](https://ha-pin.js.org) 技术支持
 - JavaScript API [@sdu-gyf](https://github.com/sdu-gyf)
 - Node.js API [@chrysalis1215](https://github.com/chrysalis1215)

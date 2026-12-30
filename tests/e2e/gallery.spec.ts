@@ -223,15 +223,24 @@ test('a dictionary with a better twin is only listed for those who have practice
   await expect(twin).toHaveCount(1)
 })
 
-test('the descriptions of the exams can be read to their ends', async ({ page }) => {
-  await page.setViewportSize({ width: 1440, height: 900 })
-  await page.goto('/gallery')
-  await expect(page.getByRole('button', { name: /^CET-4 四级/ })).toBeVisible()
-  const cut = await page
-    .locator('main button[aria-current] > span:nth-child(2)')
-    .evaluateAll((all) => all.filter((it) => it.scrollHeight > it.clientHeight + 1).map((it) => it.textContent))
-  expect(cut).toEqual([])
-})
+// 1024 is where a card of the three in a row is the narrowest.
+for (const width of [1440, 1024])
+  test(`the descriptions of all dictionaries can be read to their ends (${width})`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 })
+    await page.goto('/gallery')
+    const text = page.locator('main button[aria-current] > span.line-clamp-2').first()
+    await expect(text).toBeVisible()
+    // Every description in the same card, as the cards of a row are equally wide.
+    const cut = await text.evaluate(
+      (element, descriptions) =>
+        descriptions.filter((it) => {
+          element.textContent = it
+          return element.scrollHeight > element.clientHeight + 1
+        }),
+      listDictionaries().map((it) => it.description),
+    )
+    expect(cut).toEqual([])
+  })
 
 for (const language of ['zh', 'en'])
   test(`on the smallest phone, the names of all languages have room in one line (${language})`, async ({ browser }) => {
