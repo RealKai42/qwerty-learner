@@ -28,11 +28,11 @@ function getTextWidth(text: string, fontSize: number) {
     .reduce((sum, width) => sum + width, 0)
 }
 
-/** The size with which the text fits in one line, and how wide it is then. */
-export function fitNotation(written: string, width: number, scale: number) {
+/** The size with which the text fits in one line, and how wide it is then. Beside the letters to type, it never takes a second line. */
+export function fitNotation(written: string, width: number, scale: number, isBeside: boolean) {
   const textWidth = getTextWidth(written, MAX_SIZE)
   const single = (width - SIDE * 2) / textWidth
-  const fontSize = Math.min(MAX_SIZE * scale, Math.max(MIN_SINGLE_LINE_SIZE * scale, single))
+  const fontSize = Math.min(MAX_SIZE * scale, isBeside ? single : Math.max(MIN_SINGLE_LINE_SIZE * scale, single))
   return { fontSize, width: getTextWidth(written, fontSize) * fontSize }
 }
 
@@ -40,7 +40,7 @@ type PhoneNotationProps = {
   written: string
   language: LanguageType
   fontSize: number
-  /** The least height over the letters to type. Beside them, it takes no room of its own. */
+  /** The least height over the letters to type. Beside them, it is 0: the readings reach over the line, which stays where it is. */
   height: number
   /** It gives the word away to a user who listens. It keeps its place. */
   isHidden: boolean
@@ -54,7 +54,7 @@ function PhoneNotation({ written, language, fontSize, height, isHidden }: PhoneN
       translate="no"
       data-testid="phone-notation"
       data-keep-clear
-      className={`shrink-0 leading-tight text-foreground ${height > 0 ? 'flex items-end justify-center px-5' : ''} ${
+      className={`shrink-0 leading-tight text-foreground ${height > 0 ? 'flex items-end justify-center px-5' : '-mt-5 whitespace-nowrap'} ${
         isHidden ? 'invisible' : ''
       }`}
       // The same height for every word, so that nothing below it moves.

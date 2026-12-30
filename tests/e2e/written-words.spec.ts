@@ -77,6 +77,34 @@ test.describe('on a phone', () => {
     await expect(notation(page)).toHaveCount(0)
   })
 
+  test('on its side, the letters stay in their place, and a long word is in one line with them', async ({ page }) => {
+    await page.setViewportSize({ width: 568, height: 320 })
+    const long = {
+      name: 'izatonaruto/izatonareba/izatonattara',
+      trans: ['一旦'],
+      notation: 'いざとなると/いざとなれば/いざとなったら',
+    }
+    await openPhone(page, [TAPE, BOY, long])
+    const letters = page.getByTestId('phone-word')
+    const getTop = () => letters.evaluate((element) => element.getBoundingClientRect().top)
+    await expect(letters).toBeVisible()
+    const top = await getTop()
+    await typePhoneWord(page, 'teepu')
+    await expect(notation(page).locator('rt').filter({ hasText: 'おとこ' })).toBeVisible()
+    expect(Math.abs((await getTop()) - top)).toBeLessThan(0.5)
+    await typePhoneWord(page, 'otokonoko')
+    const meaning = page.locator('div').getByText('一旦', { exact: true }).and(page.locator('div'))
+    await expect(meaning).toBeVisible()
+    expect(await meaning.evaluate((element) => element.scrollHeight - element.clientHeight)).toBeLessThanOrEqual(1)
+    const { left } = await notation(page).evaluate((element) => element.getBoundingClientRect().toJSON())
+    const right = await letters
+      .locator('[data-index]')
+      .last()
+      .evaluate((element) => element.getBoundingClientRect().right)
+    expect(left).toBeGreaterThanOrEqual(0)
+    expect(right).toBeLessThanOrEqual(568)
+  })
+
   for (const [name, viewport] of [
     ['upright', { width: 320, height: 460 }],
     ['on its side', { width: 667, height: 320 }],

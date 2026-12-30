@@ -62,7 +62,7 @@ const LOW_WORD_SCALE = 0.8
 const TIGHT_WORD_SCALE = 0.6
 
 /** The part of the width that the written word may take beside the letters to type. */
-const MAX_BESIDE = 0.4
+const MAX_BESIDE = 0.5
 
 /** The sizes that a user sets for a computer can be too much for a phone. */
 const toScale = (scale: number) => Math.min(1.4, Math.max(0.7, scale))
@@ -399,9 +399,10 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
 
   const { word, typing } = attemptRef.current
   const written = getWrittenWord(word, language)
-  const notation = written === word.name ? undefined : fitNotation(written, width, wordScale)
-  const isNotationBeside = isLow && !!notation && notation.width < width * MAX_BESIDE
-  const wordWidth = isNotationBeside ? width - notation.width : width
+  const isNotationBeside = isLow && written !== word.name
+  const notation =
+    written === word.name ? undefined : fitNotation(written, isNotationBeside ? width * MAX_BESIDE : width, wordScale, isNotationBeside)
+  const wordWidth = isNotationBeside && notation ? width - notation.width : width
   const [silentWord, setSilentWord] = useState<Word>()
   // The meaning stays, even when the sound comes after all.
   const onSoundFailedChange = useStableCallback((hasFailed: boolean) => {
