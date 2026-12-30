@@ -667123,5 +667123,251 @@
         "红色旗袍"
       ]
     ]
+  },
+  "Putonghua": {
+    "c": [
+      [
+        "speak Putonghua",
+        "说普通话"
+      ],
+      [
+        "standard Putonghua",
+        "标准普通话"
+      ]
+    ]
+  },
+  "Taijiquan": {
+    "c": [
+      [
+        "practice Taijiquan",
+        "打太极拳"
+      ]
+    ]
+  },
+  "coming-of-age": {
+    "c": [
+      [
+        "a coming-of-age ceremony",
+        "成人礼"
+      ],
+      [
+        "a coming-of-age story",
+        "成长故事"
+      ]
+    ]
+  },
+  "crossbar": {
+    "c": [
+      [
+        "hit the crossbar",
+        "击中横梁"
+      ]
+    ]
+  },
+  "drive-through": {
+    "c": [
+      [
+        "a drive-through window",
+        "免下车窗口"
+      ],
+      [
+        "a drive-through bank",
+        "免下车银行"
+      ]
+    ],
+    "k": "spell",
+    "m": "美式也写作 drive-thru"
+  },
+  "easy-care": {
+    "c": [
+      [
+        "easy-care fabric",
+        "易打理的面料"
+      ]
+    ]
+  },
+  "fearfully": {
+    "c": [
+      [
+        "look fearfully at",
+        "害怕地看着"
+      ],
+      [
+        "wait fearfully",
+        "提心吊胆地等"
+      ]
+    ]
+  },
+  "herd-boy": {
+    "c": [
+      [
+        "a young herd-boy",
+        "小牧童"
+      ]
+    ]
+  },
+  "inlay": {
+    "c": [
+      [
+        "be inlaid with gold",
+        "镶有金子"
+      ],
+      [
+        "gold inlay",
+        "金饰镶嵌"
+      ]
+    ],
+    "k": "use",
+    "m": "过去式和过去分词都是 inlaid"
+  },
+  "poo": {
+    "c": [
+      [
+        "dog poo",
+        "狗的粪便"
+      ]
+    ],
+    "k": "use",
+    "m": "儿童用语，比较随便"
+  },
+  "sanitiser": {
+    "c": [
+      [
+        "hand sanitiser",
+        "手部消毒剂"
+      ]
+    ],
+    "k": "spell",
+    "m": "美式拼写是 sanitizer"
+  },
+  "shortcake": {
+    "c": [
+      [
+        "strawberry shortcake",
+        "草莓酥饼"
+      ]
+    ]
+  },
+  "skydive": {
+    "c": [
+      [
+        "go skydiving",
+        "去跳伞"
+      ]
+    ]
+  },
+  "slideshow": {
+    "c": [
+      [
+        "a photo slideshow",
+        "照片幻灯片"
+      ]
+    ]
+  },
+  "space-age": {
+    "c": [
+      [
+        "space-age technology",
+        "尖端技术"
+      ],
+      [
+        "a space-age design",
+        "极现代的设计"
+      ]
+    ]
+  },
+  "sparkly": {
+    "c": [
+      [
+        "a sparkly dress",
+        "闪亮的裙子"
+      ],
+      [
+        "sparkly shoes",
+        "闪亮的鞋子"
+      ]
+    ]
+  },
+  "tear-stained": {
+    "c": [
+      [
+        "a tear-stained face",
+        "满是泪痕的脸"
+      ],
+      [
+        "a tear-stained letter",
+        "沾满泪水的信"
+      ]
+    ]
+  },
+  "telesurgery": {
+    "c": [
+      [
+        "carry out telesurgery",
+        "实施远程手术"
+      ]
+    ],
+    "k": "split",
+    "m": "tele-（远距离）+ surgery（手术）"
+  },
+  "trilithon": {
+    "c": [
+      [
+        "a stone trilithon",
+        "三石塔"
+      ]
+    ],
+    "k": "split",
+    "m": "tri-（三）+ lith（石头）"
+  },
+  "undying": {
+    "c": [
+      [
+        "undying love",
+        "永恒的爱"
+      ],
+      [
+        "undying gratitude",
+        "永远的感激"
+      ]
+    ]
+  },
+  "unscripted": {
+    "c": [
+      [
+        "an unscripted speech",
+        "即兴演讲"
+      ],
+      [
+        "unscripted television",
+        "无剧本电视节目"
+      ]
+    ],
+    "k": "split",
+    "m": "un-（不）+ script（剧本）+ -ed"
+  },
+  "upwind": {
+    "c": [
+      [
+        "move upwind",
+        "往上风处走"
+      ],
+      [
+        "stay upwind of",
+        "待在……的上风处"
+      ]
+    ],
+    "k": "use",
+    "m": "反义词是 downwind"
+  },
+  "vodcast": {
+    "c": [
+      [
+        "record a vodcast",
+        "录制视频播客"
+      ]
+    ],
+    "k": "split",
+    "m": "video（视频）+ podcast（播客）"
   }
 }

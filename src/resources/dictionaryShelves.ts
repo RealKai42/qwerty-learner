@@ -516,6 +516,7 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['bnu-2019-xuanbi1', '选必 1'],
               ['bnu-2019-xuanbi2', '选必 2'],
               ['bnu-2019-xuanbi3', '选必 3'],
+              ['bnu-2019-xuanbi4', '选必 4'],
             ],
           },
           {
@@ -528,6 +529,20 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['shangjiao-2020-xuanbi1', '选必 1'],
               ['shangjiao-2020-xuanbi2', '选必 2'],
               ['shangjiao-2020-xuanbi3', '选必 3'],
+              ['shangjiao-2020-xuanbi4', '选必 4'],
+            ],
+          },
+          {
+            name: '沪外教版 新教材',
+            next: 'volume',
+            volumes: [
+              ['huwai-2020-bixiu1', '必修 1'],
+              ['huwai-2020-bixiu2', '必修 2'],
+              ['huwai-2020-bixiu3', '必修 3'],
+              ['huwai-2020-xuanbi1', '选必 1'],
+              ['huwai-2020-xuanbi2', '选必 2'],
+              ['huwai-2020-xuanbi3', '选必 3'],
+              ['huwai-2020-xuanbi4', '选必 4'],
             ],
           },
           {

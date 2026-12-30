@@ -6148,6 +6148,14 @@
         "zh": "如果没人尽快更换，这根蜡烛就会烧尽。",
         "k": "diff",
         "m": "指燃料耗尽或烧坏；用于人则指身心耗竭"
+      },
+      {
+        "for": [
+          "烧尽，熄灭；精疲力竭"
+        ],
+        "en": "The fire burned out before morning.",
+        "zh": "火在天亮前烧尽了。",
+        "form": "burned out"
       }
     ]
   },
@@ -6663,6 +6671,14 @@
         "zh": "我们决定假期里去拜访以前的老师。",
         "k": "diff",
         "m": "call on拜访人；call at访地点"
+      },
+      {
+        "for": [
+          "拜访；号召，请求；请……（回答问题等）"
+        ],
+        "en": "We called on our old teacher last Sunday.",
+        "zh": "上周日我们拜访了以前的老师。",
+        "form": "called on"
       }
     ]
   },
@@ -6747,6 +6763,13 @@
         "zh": "今晚我要给姑妈打电话，祝她生日快乐。",
         "k": "diff",
         "m": "另有“征召入伍”义，看宾语和语境"
+      },
+      {
+        "for": [
+          "（给……）打电话；使回忆起"
+        ],
+        "en": "I will call up my parents tonight.",
+        "zh": "我今晚会给父母打电话。"
       }
     ]
   },
@@ -7671,6 +7694,13 @@
         "zh": "嘿，快看街对面那辆超棒的红色跑车！",
         "k": "use",
         "m": "口语祈使句：快看！"
+      },
+      {
+        "for": [
+          "查看；结账离开（旅馆）；借出（图书）"
+        ],
+        "en": "Check out our website for more details.",
+        "zh": "更多详情请查看我们的网站。"
       }
     ]
   },
@@ -8155,6 +8185,13 @@
         ],
         "en": "Please clear up the kitchen after you cook.",
         "zh": "做完饭请把厨房清理干净。"
+      },
+      {
+        "for": [
+          "（天气）放晴；整理；消除"
+        ],
+        "en": "I hope the weather will clear up soon.",
+        "zh": "我希望天气很快放晴。"
       }
     ]
   },
@@ -8636,6 +8673,13 @@
         "zh": "她在学校赛跑中获得第二名，非常激动。",
         "k": "use",
         "m": "come in first/second表名次"
+      },
+      {
+        "for": [
+          "进来；流行起来；起作用"
+        ],
+        "en": "Please come in and sit down.",
+        "zh": "请进来坐下。"
       }
     ]
   },
@@ -8889,6 +8933,14 @@
         "zh": "我们坐在海滩上看太阳升起。",
         "k": "use",
         "m": "日月升起用come up；落下用go down"
+      },
+      {
+        "for": [
+          "走近；（问题等）出现，被提出"
+        ],
+        "en": "A stranger came up and asked me the way.",
+        "zh": "一个陌生人走过来向我问路。",
+        "form": "came up"
       }
     ]
   },
@@ -16197,6 +16249,16 @@
         "zh": "他决定把自己的旧书捐给乡村学校。",
         "k": "diff",
         "m": "give away另有“泄露”义"
+      },
+      {
+        "for": [
+          "赠送；泄露"
+        ],
+        "en": "She gave away her old books to the children.",
+        "zh": "她把旧书送给了孩子们。",
+        "form": "gave away",
+        "k": "use",
+        "m": "give away 还有“泄露（秘密）”的意思"
       }
     ]
   },
@@ -21749,7 +21811,16 @@
   },
   "keep off": {
     "en": "Please keep off the grass while the seeds grow.",
-    "zh": "草籽生长期间，请勿踩踏草坪。"
+    "zh": "草籽生长期间，请勿踩踏草坪。",
+    "other": [
+      {
+        "for": [
+          "使远离，不接近"
+        ],
+        "en": "The fence helps keep off wild animals.",
+        "zh": "围栏有助于使野生动物远离。"
+      }
+    ]
   },
   "keep on": {
     "en": "They kept on walking despite the heavy rain.",
@@ -23322,6 +23393,13 @@
         ],
         "en": "His music will live on forever.",
         "zh": "他的音乐将永远继续存在下去。"
+      },
+      {
+        "for": [
+          "以……为主食；靠……生活"
+        ],
+        "en": "Pandas live on bamboo.",
+        "zh": "熊猫以竹子为主食。"
       }
     ]
   },
@@ -24676,6 +24754,13 @@
         "zh": "我爸爸喜欢给我妹妹编睡前故事。",
         "k": "diff",
         "m": "make up 口头现编；write 书面写作"
+      },
+      {
+        "for": [
+          "构成；编造；弥补；化妆"
+        ],
+        "en": "Women make up half of the workforce.",
+        "zh": "女性构成了一半的劳动力。"
       }
     ]
   },
@@ -27332,6 +27417,13 @@
         "zh": "她在那叠文件上面压了一块重石头。",
         "k": "diff",
         "m": "此处表物理位置“在上面”，区别于“除…之外”。"
+      },
+      {
+        "for": [
+          "在……上面；除……之外"
+        ],
+        "en": "There is a clock on top of the bookcase.",
+        "zh": "书柜上面有一个钟。"
       }
     ]
   },
@@ -34900,6 +34992,13 @@
         "zh": "我们一大早就出发了。",
         "k": "use",
         "m": "set out to do 指着手做某事。"
+      },
+      {
+        "for": [
+          "出发，动身；开始"
+        ],
+        "en": "They set out for the mountains at dawn.",
+        "zh": "他们黎明时出发去山里。"
       }
     ]
   },
@@ -36537,6 +36636,13 @@
         "zh": "我们老师绝不容忍任何粗鲁行为。",
         "k": "use",
         "m": "表忍受时多用于否定句；另指代表"
+      },
+      {
+        "for": [
+          "代表；象征"
+        ],
+        "en": "The letters \"UN\" stand for \"United Nations\".",
+        "zh": "字母 UN 代表“联合国”。"
       }
     ]
   },
@@ -42713,7 +42819,17 @@
   "wipe out": {
     "en": "A sudden power surge wiped out all the data on the drive.",
     "zh": "一次突然的电涌把硬盘上的数据全部清除了。",
-    "form": "wiped out"
+    "form": "wiped out",
+    "other": [
+      {
+        "for": [
+          "彻底消灭；擦去"
+        ],
+        "en": "The disease wiped out many fish in the river.",
+        "zh": "这种病使河里的许多鱼灭绝了。",
+        "form": "wiped out"
+      }
+    ]
   },
   "wipe up": {
     "en": "He grabbed a towel to wipe up the spilled coffee.",
@@ -131983,5 +132099,152 @@
   "first-person view": {
     "en": "In first-person view, you see only your own hands.",
     "zh": "在第一人称视角下，你只能看到自己的手。"
+  },
+  "British Isles": {
+    "en": "Ireland is the second largest island in the British Isles.",
+    "zh": "爱尔兰岛是不列颠群岛的第二大岛。"
+  },
+  "Costa Rica": {
+    "en": "Costa Rica is famous for its rainforests and wildlife.",
+    "zh": "哥斯达黎加以雨林和野生动物闻名。"
+  },
+  "Easter Island": {
+    "en": "The stone statues on Easter Island are hundreds of years old.",
+    "zh": "复活节岛上的石像有几百年的历史。"
+  },
+  "Latin America": {
+    "en": "Spanish is spoken in most countries of Latin America.",
+    "zh": "拉丁美洲大多数国家说西班牙语。"
+  },
+  "Qinghai-Tibet Plateau": {
+    "en": "The Qinghai-Tibet Plateau is often called the roof of the world.",
+    "zh": "青藏高原常被称为世界屋脊。"
+  },
+  "South African": {
+    "en": "My new classmate has a South African father.",
+    "zh": "我的新同学有一位南非父亲。"
+  },
+  "South Korea": {
+    "en": "My aunt went to South Korea on business last week.",
+    "zh": "我姑姑上周去韩国出差了。"
+  },
+  "a new lease of life": {
+    "en": "The new roof gave the old theatre a new lease of life.",
+    "zh": "新屋顶让这座老剧院焕发了新生。"
+  },
+  "a sense of": {
+    "en": "Finishing the race gave him a sense of achievement.",
+    "zh": "跑完比赛给了他一种成就感。"
+  },
+  "be diagnosed with": {
+    "en": "She was shocked to be diagnosed with cancer.",
+    "zh": "得知自己被诊断患有癌症，她十分震惊。"
+  },
+  "beg the question": {
+    "en": "His plan sounds good, but it begs the question of who will pay.",
+    "zh": "他的计划听起来不错，但让人不禁想问由谁来付钱。",
+    "form": "begs the question"
+  },
+  "bucket list": {
+    "en": "Seeing the northern lights is at the top of my bucket list.",
+    "zh": "看北极光是我遗愿清单上的第一项。"
+  },
+  "burst open": {
+    "en": "The box was so full that it burst open.",
+    "zh": "盒子装得太满，一下子裂开了。"
+  },
+  "couple with": {
+    "en": "Hard work coupled with patience will bring good results.",
+    "zh": "努力加上耐心，会带来好结果。",
+    "form": "coupled with",
+    "k": "use",
+    "m": "常用被动形式 coupled with"
+  },
+  "fall for the scam": {
+    "en": "He lost all his savings because he fell for the scam.",
+    "zh": "他因为上当受骗，失去了全部积蓄。",
+    "form": "fell for the scam",
+    "k": "use",
+    "m": "fall for 表示“上……的当”"
+  },
+  "feel a lump in one's throat": {
+    "en": "I felt a lump in my throat when we said goodbye.",
+    "zh": "我们道别时，我喉咙哽住了。",
+    "form": "felt a lump in my throat"
+  },
+  "fill with": {
+    "en": "Her eyes filled with tears when she heard the news.",
+    "zh": "听到这个消息，她眼里充满了泪水。",
+    "form": "filled with"
+  },
+  "gender discrimination": {
+    "en": "The law protects women from gender discrimination at work.",
+    "zh": "这项法律保护女性在工作中不受性别歧视。"
+  },
+  "least developed country": {
+    "en": "The least developed countries need more help to fight hunger.",
+    "zh": "最不发达国家需要更多帮助来对抗饥饿。",
+    "form": "least developed countries",
+    "k": "use",
+    "m": "常缩写为 LDC"
+  },
+  "marine ecosystem": {
+    "en": "Plastic waste is harming the whole marine ecosystem.",
+    "zh": "塑料垃圾正在危害整个海洋生态系统。"
+  },
+  "nothing short of": {
+    "en": "Her recovery was nothing short of a miracle.",
+    "zh": "她的康复简直是个奇迹。"
+  },
+  "off the track": {
+    "en": "The train ran off the track in the heavy snow.",
+    "zh": "火车在大雪中脱轨了。"
+  },
+  "penalty area": {
+    "en": "He was knocked down inside the penalty area.",
+    "zh": "他在禁区内被撞倒了。"
+  },
+  "pep talk": {
+    "en": "The coach gave the team a pep talk before the final.",
+    "zh": "决赛前教练给球队讲话鼓劲。"
+  },
+  "radiocarbon dating": {
+    "en": "Scientists used radiocarbon dating to find the age of the bones.",
+    "zh": "科学家用放射性碳年代测定法来确定这些骨头的年代。"
+  },
+  "shower sb with": {
+    "en": "His fans showered him with gifts and flowers.",
+    "zh": "粉丝们送给他大量礼物和鲜花。",
+    "form": [
+      "showered",
+      "with"
+    ]
+  },
+  "sting ray": {
+    "en": "A sting ray has a long tail with a sharp spine.",
+    "zh": "刺鳐有一条带尖刺的长尾巴。",
+    "k": "spell",
+    "m": "也写作 stingray"
+  },
+  "tear oneself away from": {
+    "en": "He could not tear himself away from the exciting book.",
+    "zh": "他舍不得放下那本精彩的书。",
+    "form": "tear himself away from"
+  },
+  "the Middle Kingdom": {
+    "en": "China has long been known as the Middle Kingdom.",
+    "zh": "中国长期以来被称为“中央之国”。"
+  },
+  "the Strait of Malacca": {
+    "en": "Thousands of ships pass through the Strait of Malacca every year.",
+    "zh": "每年有成千上万艘船只通过马六甲海峡。"
+  },
+  "the tip of the iceberg": {
+    "en": "These complaints are only the tip of the iceberg.",
+    "zh": "这些投诉只是冰山一角。"
+  },
+  "tin cup": {
+    "en": "The old man drank water from a tin cup.",
+    "zh": "老人用锡杯喝水。"
   }
 }
