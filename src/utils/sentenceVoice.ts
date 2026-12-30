@@ -12,6 +12,8 @@ type ReadOptions = { volume: number; rate: number; isBritish: boolean; onEnd?: (
 
 const LOCALES: Partial<Record<LanguageType, string>> = { de: 'de-DE', fr: 'fr-FR', es: 'es-ES', ko: 'ko-KR' }
 let locale = 'en-US'
+/** Whether sentences in the language can be read. */
+export const hasSentenceVoice = (language: LanguageType) => LOCALES[language] !== undefined
 
 /** In milliseconds. Browsers fill the list of voices only some time after it is asked for. */
 const VOICES_TIMEOUT = 1000

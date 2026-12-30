@@ -133,8 +133,11 @@ const UNTYPED = { position: 0, open: NO_OPEN_KEYS, keysToPass: 0 }
 /** Whether a character has to be typed. Punctuation can be left out. */
 export const isLetter = (character: string) =>
   /[a-z0-9ßœæ\u3131-\u3163\uac00-\ud7a3]/i.test(isHangul(character) ? character : withoutAccent(character))
-/** English keyboards have no key for é. */
-const toKey = (character: string) => (isHangul(character) ? character : straightenQuotes(withoutAccent(character)))
+/** English keyboards have no key for these. */
+const UPSIDE_DOWN: Record<string, string> = { '¿': '?', '¡': '!' }
+/** Nor for é. */
+const toKey = (character: string) =>
+  isHangul(character) ? character : (UPSIDE_DOWN[character] ?? straightenQuotes(withoutAccent(character)))
 /** All of its keys, in small letters. */
 const toKeys = (characters: string[]) => characters.flatMap(splitLetter).map((letter) => toKey(letter).toLowerCase())
 

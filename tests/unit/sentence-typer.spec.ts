@@ -62,3 +62,13 @@ test('after a wrong key, the letters that the fingers still type are no mistakes
   type('xe')
   expect(typer.word).toMatchObject({ mistakeCount: 1, open: { typed: [] } })
 })
+
+test('the signs before a Spanish question are typed with the usual ones', () => {
+  const { typer, results, type } = start('¿Qué tal? ¡Bien!', { isStrict: true })
+  type('?Que tal? !Bien!')
+  expect(typer.word.mistakeCount).toBe(0)
+  expect(results).toHaveLength(1)
+  const own = start('¿Qué tal? ¡Bien!', { isStrict: true })
+  own.type('¿Qué tal? ¡Bien!')
+  expect(own.results).toHaveLength(1)
+})

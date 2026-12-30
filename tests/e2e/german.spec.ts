@@ -155,6 +155,15 @@ test('from memory, the whole of ue at the end of a word is not pointed out', asy
   expect(await mistakes(page)).toBe(0)
 })
 
+test('the e of ue is no letter of the next word, and who types on after it does not wait', async ({ page }) => {
+  const words = ['Menü', 'essen', 'Menü', 'Mann', 'grüßen'].map((name) => ({ name, trans: [`释义 ${name}`] }))
+  await open(page, true, words)
+  await page.keyboard.type('MenueessenMenueMann', { delay: 40 })
+  await word(page, '______')
+  await expect(page.getByText('释义 grüßen')).toBeVisible()
+  expect(await mistakes(page)).toBe(0)
+})
+
 test('when mistakes stay, Backspace takes back a wrong space in the middle of ß', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('errorHandleConfig', JSON.stringify({ type: 'continue' })))
   await open(page)

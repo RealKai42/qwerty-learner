@@ -732,11 +732,18 @@ readTexts().forEach(({ id, title, titleZh, words, text, ...rest }) => {
   if (chapterTextIds.has(id)) report('has the id of another one')
   chapterTextIds.add(id)
   if (rest.language) {
+    if (!title || !titleZh || !words) return report('is malformed')
+    text.flat().forEach(({ en, zh }) => {
+      // The letters that src/utils/letterKeys.ts has keys for, and the signs of a keyboard, also upside down.
+      if (!en || !/^[\x20-\x7e¿¡àâäæçèéêëîïñòóôöùúûüœßíá가-힣]+$/i.test(en) || / {2}|^ | $/.test(en)) report(`cannot be typed: ${en}`)
+      if (!/[\u4e00-\u9fff]/.test(zh ?? '')) report(`has no translation: ${en}`)
+    })
     // It comes after the chapter with its last word, so that has to be in the dictionary as it is written here.
     const dictionary = entries.find((entry) => entry.id === rest.dict)
     if (dictionary?.language !== rest.language) report(`is for ${rest.dict}, which is no dictionary in its language`)
     else {
       const names = new Set(readWords(dictionary.url).map(({ name }) => name))
+      if (!names.has(rest.from)) report(`begins with ${rest.from}, which its dictionary does not have`)
       if (!names.has(rest.to)) report(`ends with ${rest.to}, which its dictionary does not have`)
       Object.keys(words)
         .filter((word) => !names.has(word))

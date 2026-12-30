@@ -564,9 +564,7 @@ export default function WordComponent({
   }, [word])
 
   /** Whether a letter ends the time that the finished word is on show. A user who listens has to hear the next word first. */
-  const canTypeOn = notedLetters.length > 0 && !isListening && !ownPauseConfig.isOpen && (willRepeat || wordIndex < words.length - 1)
-  const isFirstOfNext = (letter: string) =>
-    withoutAccent((willRepeat ? word : words[wordIndex + 1])?.name[0] ?? '').toLowerCase() === letter.toLowerCase()
+  const canTypeOn = !isListening && !ownPauseConfig.isOpen && (willRepeat || wordIndex < words.length - 1)
 
   const typeLetter = useStableCallback((action: WordUpdateAction) => {
     if (action.type === 'add') {
@@ -586,7 +584,7 @@ export default function WordComponent({
       action.type === 'add' &&
       action.value.toLowerCase() === spareAtEndRef.current.key &&
       Date.now() - spareAtEndRef.current.time < SPARE_KEY_TIME &&
-      (wordState.isFinished ? !(canTypeOn && isFirstOfNext(action.value)) : wordState.inputWord.length === 0 && !isNextLetter(action.value))
+      (wordState.isFinished || (wordState.inputWord.length === 0 && !isNextLetter(action.value)))
     ) {
       spareAtEndRef.current = { key: '', time: 0 }
       if (wordState.isFinished) {

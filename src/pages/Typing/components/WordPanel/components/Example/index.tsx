@@ -184,6 +184,8 @@ export function ExampleText({
   const hasNotesDict = Boolean(dictId && getNotesUrl(dictId))
   const textLang = example.ja ? 'ja' : example.lang && example.lang !== 'code' ? example.lang : undefined
   const isCodeExample = !example.ja && example.lang === 'code'
+  // It takes no room, or it could go to a line of its own.
+  const button = action && <span className="-mr-8 inline-block align-middle phone:-mr-11">{action}</span>
 
   return (
     <>
@@ -197,6 +199,7 @@ export function ExampleText({
           }`}
         >
           <Sentence example={example} word={word} isWordHidden={isWordHidden} />
+          {button}
         </p>
       ) : (
         /* The translator of a browser puts its own elements in place of the text. React then fails to change a part of the sentence, so another sentence is another element. */
@@ -207,8 +210,7 @@ export function ExampleText({
           className="text-[calc(17em/18)] leading-normal text-secondary-foreground phone:text-[1em]"
         >
           <Sentence example={example} word={word} isWordHidden={isWordHidden} />
-          {/* It takes no room, or it could go to a line of its own. */}
-          {action && <span className="-mr-8 inline-block align-middle phone:-mr-11">{action}</span>}
+          {button}
         </p>
       )}
       <p className="mt-0.5 text-[calc(14em/18)] leading-normal text-muted-foreground phone:text-[0.867em]">

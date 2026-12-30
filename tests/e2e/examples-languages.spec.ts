@@ -66,3 +66,29 @@ test('French and Spanish sentences show their word without its article, and dict
   await expect(example(page)).toContainText('est limitée à cinquante')
   await expect(example(page)).not.toContainText('vitesse')
 })
+
+test('the details of a French word read its sentence with a French voice', async ({ page }) => {
+  await page.addInitScript(() => {
+    const spoken: string[] = []
+    Object.assign(window, { __spoken: spoken })
+    const synth: SpeechSynthesis = Object.getPrototypeOf(window.speechSynthesis)
+    synth.getVoices = () =>
+      ['en-US', 'fr-FR'].map((lang) => ({ name: lang, lang, voiceURI: lang, localService: true, default: lang === 'en-US' }))
+    Object.defineProperty(SpeechSynthesisUtterance.prototype, 'voice', { writable: true, value: null })
+    synth.speak = (utterance) => {
+      if (utterance.text.trim()) spoken.push(`${utterance.voice?.lang} ${utterance.text}`)
+      setTimeout(() => utterance.onend?.({} as SpeechSynthesisEvent), 60)
+    }
+  })
+  await open(page, 'french-gaozhong', 'French_Gaozhong', "l'oignon")
+  await expect(example(page)).toBeVisible()
+  await page.keyboard.press('Enter')
+  await page.getByRole('button', { name: '加入生词本' }).click()
+  await expect(page.getByRole('button', { name: '移出生词本' })).toBeVisible()
+  await page.goto('/word-book')
+  await page.getByText("l'oignon", { exact: true }).first().click()
+  await page.getByRole('button', { name: '朗读例句' }).click()
+  await expect
+    .poll(() => page.evaluate(() => (window as Window & { __spoken?: string[] }).__spoken))
+    .toContain('fr-FR Je pleure quand je coupe des oignons.')
+})
