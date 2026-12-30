@@ -69,6 +69,8 @@ const canBegin = ({ readyState }: HTMLAudioElement) => readyState >= HTMLMediaEl
 const isReadyToPlay = (howl: Howl) => howl.state() === 'loaded' && getElements(howl).some(canBegin)
 
 function playNow(howl: Howl) {
+  // Howler would open a second player for it, which plays when it has loaded, whatever word it belongs to by then.
+  if (howl.playing()) return
   howl.play()
   if (howl.state() !== 'loading') return
   // Howler now waits until all of the sound is there, which may never come. The browser itself plays it as soon as it can.
@@ -218,13 +220,15 @@ export default function usePronunciationSound(
   const play = useCallback(() => {
     if (!sound) return
     // Howler would wait by itself, and then nothing could take it back when a break begins.
-    if (isUnwantedRef.current || !isReadyToPlay(sound)) isWantedRef.current = true
-    else playNow(sound)
+    isWantedRef.current = isUnwantedRef.current || !isReadyToPlay(sound)
+    if (!isWantedRef.current) playNow(sound)
   }, [sound])
 
   const stop = useCallback(() => {
     isWantedRef.current = false
     if (!sound) return
+    // The sound of the word before is gone. It never says that it plays, and the new one would wait for that in silence.
+    if (sound.state() === 'unloaded') return
     isUnwantedRef.current = isAboutToPlay(sound)
     if (!isUnwantedRef.current && sound.playing()) sound.stop()
   }, [sound])
