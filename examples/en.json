@@ -58925,15 +58925,8 @@
     }
   },
   "fine": {
-    "en": "You're going to do just fine.",
-    "zh": "你一定会做得很好的。",
-    "tatoeba": {
-      "id": 3345311,
-      "author": "CK",
-      "zhId": 13109451,
-      "zhAuthor": "maina",
-      "edited": true
-    }
+    "en": "Don't worry. Everything will be fine.",
+    "zh": "别担心，一切都会好的。"
   },
   "fine-tune": {
     "en": "We need to fine-tune the settings before the launch.",
@@ -80232,8 +80225,8 @@
     "zh": "我从祖父那里继承的是一个小农场。"
   },
   "inherited": {
-    "en": "She has inherited her grandmother's green eyes.",
-    "zh": "她遗传了奶奶那双绿色的眼睛。"
+    "en": "Eye color is an inherited trait.",
+    "zh": "眼睛的颜色是遗传下来的特征。"
   },
   "inheritor": {
     "en": "The eldest son became the inheritor of the family business.",
@@ -99415,15 +99408,9 @@
     "zh": "在显微镜下观察到了细菌的运动性。"
   },
   "motion": {
-    "en": "My father motioned for me to leave the meeting room.",
-    "zh": "我父亲示意我离开会议室。",
-    "form": "motioned",
-    "tatoeba": {
-      "id": 9506995,
-      "author": "BobbyLee",
-      "zhId": 8603763,
-      "zhAuthor": "slo_oth"
-    }
+    "en": "The dancer's motions were smooth and graceful.",
+    "zh": "舞者的动作流畅优美。",
+    "form": "motions"
   },
   "motionless": {
     "en": "The statue stood motionless in the garden.",
@@ -156008,9 +155995,9 @@
     "zh": "医生说我的心脏很健康。"
   },
   "ticket": {
-    "en": "The police ticketed him for speeding.",
-    "zh": "警察因为他超速给他开了罚单。",
-    "form": "ticketed"
+    "en": "Two tickets for the movie, please.",
+    "zh": "请给我两张电影票。",
+    "form": "tickets"
   },
   "tickets": {
     "en": "How many tickets do you have left?",

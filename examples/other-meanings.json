@@ -1609,7 +1609,14 @@
         "（银行）账户",
         "An account with a bank is an arrangement to keep one’s money there.",
         "After I paid for the new car, my bank account was nearly empty.",
-        "Konto"
+        "Konto",
+        "n. 账户，资料；v. 占比，解释",
+        "n. 账户 v. 解释",
+        "n. 帐户, 账户, 帐号, 账号；v. 占, 解释",
+        "n. 账目;账户;计算;vt. & vi. 说明",
+        "n. 账户 v. 说明，解释；占；",
+        "n. [核心] 账户；解释",
+        "n. 账户；账目；v. 说明；（在数量、比例方面）占；导致【搭配】on account of 因为，由于account for 解释，说明（原因等）"
       ],
       "en": "I opened an account at the bank.",
       "zh": "我在银行开了一个账户。",
@@ -4003,7 +4010,8 @@
     {
       "for": [
         "adj. 陌生的；外国的，异域的；n. 外国人",
-        "a person who has been estranged or excluded"
+        "a person who has been estranged or excluded",
+        "n. 外国人 adj. 陌生的；异域的；不相容的"
       ],
       "en": "The strict office rules felt completely alien to the new intern.",
       "zh": "严格的办公室规定让新实习生感到十分陌生。",
@@ -124010,6 +124018,24 @@
       ],
       "k": "diff",
       "m": "除“票”外，还指交通违章罚单"
+    },
+    {
+      "for": [
+        "To ticket is to issue or give someone a ticket for a violation or admission to an event."
+      ],
+      "en": "The police ticketed him for speeding.",
+      "zh": "警察因为他超速给他开了罚单。",
+      "form": "ticketed",
+      "c": [
+        [
+          "parking ticket",
+          "违停罚单"
+        ],
+        [
+          "ticket a driver",
+          "给司机开罚单"
+        ]
+      ]
     }
   ],
   "ticklish": [

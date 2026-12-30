@@ -5289,7 +5289,7 @@
     {"pos":"n.","zh":"发现","en":"The scientists made an important finding.","enZh":"科学家们有了一项重要发现。"}
   ],
   "fine": [
-    {"pos":"adv.","zh":"很好地"},
+    {"pos":"adj.","zh":"好的；美好的"},
     {"pos":"n.","zh":"罚款","en":"I got a fine for parking here.","enZh":"我在这里停车被罚了款。"}
   ],
   "finish": [
@@ -8799,8 +8799,8 @@
     {"pos":"n.","zh":"主题；主旨","en":"Love is a common motif in this novel.","enZh":"爱情是这部小说里常见的主题。"}
   ],
   "motion": [
-    {"pos":"n.","zh":"动作","en":"The dancer's motions were smooth and graceful.","enZh":"舞者的动作流畅优美。","form":"motions"},
-    {"pos":"v.","zh":"示意；打手势"}
+    {"pos":"n.","zh":"动作"},
+    {"pos":"v.","zh":"示意；打手势","en":"She motioned for me to sit down.","enZh":"她示意我坐下。","form":"motioned"}
   ],
   "mould": [
     {"pos":"n.","zh":"霉；霉菌"},
@@ -14304,8 +14304,8 @@
     {"pos":"n.","zh":"记号；勾号","en":"Put a tick next to each finished task.","enZh":"在每个完成的任务旁边打个勾。"}
   ],
   "ticket": [
-    {"pos":"n.","zh":"票","en":"Two tickets for the movie, please.","enZh":"请给我两张电影票。","form":"tickets"},
-    {"pos":"n.","zh":"罚单"}
+    {"pos":"n.","zh":"票"},
+    {"pos":"n.","zh":"罚单","en":"He got a ticket for speeding.","enZh":"他因为超速收到了一张罚单。"}
   ],
   "tickle": [
     {"pos":"v.","zh":"发痒"},
