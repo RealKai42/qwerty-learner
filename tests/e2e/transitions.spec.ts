@@ -137,7 +137,7 @@ test('the mark of the sidebar slides to the next page, also from halfway, and th
   expect(calls.filter(({ part }) => part === 'page').map(({ path }) => path)).toEqual(['/word-book', '/analysis', '/', '/word-book', '/'])
 })
 
-test('the first visit and a change on the same page do not fade, and the dictionaries leave the mark where it is', async ({ page }) => {
+test('the first visit and a change on the same page do not fade, and the mark goes to the dictionaries', async ({ page }) => {
   await page.goto('/')
   await expect(page.getByText('按任意键开始')).toBeVisible()
   await page
@@ -152,8 +152,8 @@ test('the first visit and a change on the same page do not fade, and the diction
   await page.locator('header a[href="/gallery"]').click()
   await expect(page).toHaveURL(/gallery$/)
   await expect(page.getByRole('searchbox').or(page.getByRole('combobox')).or(page.locator('input')).first()).toBeVisible()
-  expect((await takeCalls(page)).map(({ part, path }) => `${part} ${path}`)).toEqual(['page /gallery'])
-  await expect(link(page, '/').locator('> span[aria-hidden]')).toHaveCount(1)
+  expect((await takeCalls(page)).map(({ part, path }) => `${part} ${path}`)).toEqual(['mark /gallery', 'page /gallery'])
+  await expect(link(page, '/gallery').locator('> span[aria-hidden]')).toHaveCount(1)
 })
 
 test('the articles fade in once, when they come, and not again from the list to an article', async ({ page }) => {
