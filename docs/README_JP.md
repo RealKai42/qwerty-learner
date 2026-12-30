@@ -301,7 +301,7 @@ CEFR C1・C2 辞書は Octanove Learning Inc. の [Octanove Vocabulary Profile C
 
 「TOPIK 初級」の単語と、出典として『韓国語基礎辞典』を示した韓国語の例文は、韓国国立国語院の[『韓国語基礎辞典』](https://krdict.korean.go.kr)によるもので、[CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/) に基づき利用しています。変更した例文にはその旨を表示しています。中国語訳は AI によるもので、これらの例文と訳は同一ライセンスで提供されます。「ゲーテ A1」「ゲーテ A2」「TOPIK 初級」の辞書は、ゲーテ・インスティトゥートおよび TOPIK の主催者とは関係ありません。
 
-一部のドイツ語の単語の音声（`public/sounds/de`）は合成音声です。[Piper](https://github.com/OHF-Voice/piper1-gpl) と [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) の音声モデルで作成しました。元の録音は Thorsten Müller 氏が [CC0](https://creativecommons.org/publicdomain/zero/1.0/) で公開しています。
+一部のドイツ語の単語の音声（`public/sounds/de`）は合成音声です。[Piper](https://github.com/OHF-Voice/piper1-gpl) と [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) の音声モデルで作成しました。元の録音は Thorsten Müller 氏が [CC0](https://creativecommons.org/publicdomain/zero/1.0/) で公開しています。一部のスペイン語とフランス語の単語の音声（`public/sounds/es`、`public/sounds/fr`）も同じ方法で作成しました。スペイン語は [davefx](https://github.com/OHF-Voice/voice-datasets)（[CC0](https://creativecommons.org/publicdomain/zero/1.0/)）、フランス語は [SIWIS](https://datashare.is.ed.ac.uk/handle/10283/2353) の録音で学習した音声モデル（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）です。
 
 記事ライブラリはパブリックドメイン作品および MIT / CC BY / CC0 ライセンスのオープン記事を収録しています。出典・ライセンス・改変箇所は [docs/articles.md](./articles.md) および [public/article-licenses.txt](../public/article-licenses.txt) をご参照ください。
 

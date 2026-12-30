@@ -5,6 +5,7 @@ import type { DotState } from '../../Sentence/phone/PhoneDots'
 import PhoneTextPractice from '../../Sentence/phone/PhoneTextPractice'
 import { PhoneTyper } from '../../Sentence/phone/PhoneTyper'
 import TextResults from '../../Sentence/phone/TextResults'
+import { TextLanguageProvider, useTextLanguage } from '../../Sentence/textLanguage'
 import { getHeading, isStarted } from '../article'
 import ArticleSource from '../components/ArticleSource'
 import { useArticlePage } from '../useArticlePage'
@@ -74,75 +75,77 @@ export default function PhoneArticlePage({ id }: { id: string }) {
   }
 
   return (
-    <PhoneFrame hasKeys={isTyping}>
-      {page.hasSaveFailed ? <SaveFailed text={t('article.saveFailed')} onRetry={page.saveAgain} /> : <SaveFailureNotice />}
-      <header className="shrink-0">
-        <PracticeHeader
-          tab={article?.library?.chapterText ? 'words' : 'articles'}
-          place={{ name, ...place }}
-          onPlace={isTyping ? () => open('parts') : () => leave()}
-          onTab={() => {
-            settle()
-            leave()
-          }}
-          onMenu={() => open('menu')}
-        />
-        {article && round && (
-          <PartSheet
-            isOpen={openSheet === 'parts'}
-            onClose={close}
+    <TextLanguageProvider value={page.language}>
+      <PhoneFrame hasKeys={isTyping}>
+        {page.hasSaveFailed ? <SaveFailed text={t('article.saveFailed')} onRetry={page.saveAgain} /> : <SaveFailureNotice />}
+        <header className="shrink-0">
+          <PracticeHeader
+            tab={article?.library?.chapterText ? 'words' : 'articles'}
+            place={{ name, ...place }}
+            onPlace={isTyping ? () => open('parts') : () => leave()}
+            onTab={() => {
+              settle()
+              leave()
+            }}
+            onMenu={() => open('menu')}
+          />
+          {article && round && (
+            <PartSheet
+              isOpen={openSheet === 'parts'}
+              onClose={close}
+              article={article}
+              name={name}
+              results={round.results}
+              index={index}
+              hasParts={hasParts}
+              onRestart={isWhole && isStarted(round.progress) ? () => page.restart() : undefined}
+              onGoTo={page.goTo}
+              onLeave={() => runWhenClosed(leave)}
+            />
+          )}
+          <PhoneMenu isOpen={openSheet === 'menu'} onClose={close} isText />
+        </header>
+        {isTyping && mode && (
+          <VoiceNotice isDictation={mode === 'dictation'} way={article?.library ? 'translation' : 'copy'} {...page.voiceNotice} />
+        )}
+        {status === 'failed' ? (
+          <PhoneNotice
+            title={t('article.loadFailed')}
+            detail={t('practice.loadFailedDetail')}
+            actions={[
+              { text: t('article.back'), onClick: () => leave() },
+              { text: t('common.retry'), onClick: page.reload },
+            ]}
+          />
+        ) : page.isLoading || !article || !practice || (outcome && !results) ? (
+          <PhoneWaiting />
+        ) : outcome && results ? (
+          <Results
+            key={outcome.round}
             article={article}
-            name={name}
-            results={round.results}
-            index={index}
-            hasParts={hasParts}
-            onRestart={isWhole && isStarted(round.progress) ? () => page.restart() : undefined}
-            onGoTo={page.goTo}
-            onLeave={() => runWhenClosed(leave)}
+            outcome={outcome}
+            results={results}
+            onOpen={page.openArticle}
+            onLeave={leave}
+            onRestart={page.restart}
+            onGoOn={page.typeRest}
+            onExercise={page.startExercise}
+          />
+        ) : (
+          <Practice
+            {...practice}
+            key={practice.key}
+            later={later}
+            action={
+              !page.isExercise &&
+              mode && <HintButton hints={page.hints} value={mode} mode={mode} onChange={page.setMode} beforeOpen={settle} />
+            }
+            notice={page.notice}
+            onListen={page.listen}
           />
         )}
-        <PhoneMenu isOpen={openSheet === 'menu'} onClose={close} isText />
-      </header>
-      {isTyping && mode && (
-        <VoiceNotice isDictation={mode === 'dictation'} way={article?.library ? 'translation' : 'copy'} {...page.voiceNotice} />
-      )}
-      {status === 'failed' ? (
-        <PhoneNotice
-          title={t('article.loadFailed')}
-          detail={t('practice.loadFailedDetail')}
-          actions={[
-            { text: t('article.back'), onClick: () => leave() },
-            { text: t('common.retry'), onClick: page.reload },
-          ]}
-        />
-      ) : page.isLoading || !article || !practice || (outcome && !results) ? (
-        <PhoneWaiting />
-      ) : outcome && results ? (
-        <Results
-          key={outcome.round}
-          article={article}
-          outcome={outcome}
-          results={results}
-          onOpen={page.openArticle}
-          onLeave={leave}
-          onRestart={page.restart}
-          onGoOn={page.typeRest}
-          onExercise={page.startExercise}
-        />
-      ) : (
-        <Practice
-          {...practice}
-          key={practice.key}
-          later={later}
-          action={
-            !page.isExercise &&
-            mode && <HintButton hints={page.hints} value={mode} mode={mode} onChange={page.setMode} beforeOpen={settle} />
-          }
-          notice={page.notice}
-          onListen={page.listen}
-        />
-      )}
-    </PhoneFrame>
+      </PhoneFrame>
+    </TextLanguageProvider>
   )
 }
 
@@ -153,6 +156,7 @@ type PracticeProps = ArticlePracticeProps & {
 function Practice({ later, action, notice, onListen, ...props }: PracticeProps) {
   const { article, indexes, mode, results, label, readAloud } = props
   const { t, i18n } = useTranslation()
+  const language = useTextLanguage()
   const { isTranslationShown } = useAtomValue(articleConfigAtom)
   const practice = useArticlePractice(props, (lines, _, events) => new PhoneTyper(lines, events, (work) => later.add(work)))
   const { typer, current, step, goOn, partIndexes, getPartEnd } = practice
@@ -207,7 +211,7 @@ function Practice({ later, action, notice, onListen, ...props }: PracticeProps) 
               <span className="truncate">
                 {`${end.wpm} WPM${t('common.comma')}${end.accuracy}%`}
                 {end.words.length > 0 && `${t('common.comma')}${t('article.stuck')} `}
-                <span lang="en" translate="no" className="font-mono">
+                <span lang={language} translate="no" className="font-mono">
                   {end.words.join(', ')}
                 </span>
               </span>

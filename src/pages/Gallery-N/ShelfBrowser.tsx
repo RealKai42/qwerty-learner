@@ -1,9 +1,10 @@
 import DictionaryCard from './DictionaryCard'
 import DictionarySetRow from './DictionarySetRow'
+import LanguageSwitch, { OWN } from './LanguageSwitch'
 import MyDictionaries from './MyDictionaries'
 import type { DictPractice } from './hooks/useDictPractices'
 import type { ArrangedShelf, ShelfPosition } from './shelves'
-import { MY_TAB, arrangedTabs, isListed } from './shelves'
+import { MY_TAB, arrangedTabs, getLanguagePosition, getShelfPosition, isListed, languageShelves } from './shelves'
 import { toPill } from '@/components/phone/styles'
 import { useIndicator } from '@/components/ui/indicator'
 import { CHIP, FOCUS_RING } from '@/components/ui/styles'
@@ -12,25 +13,20 @@ import { getShelfText } from '@/i18n/dictionary'
 import type { DictionaryTab } from '@/resources/dictionaryShelves'
 import { RadioGroup } from 'radix-ui'
 import type { ComponentType, RefObject, SVGProps } from 'react'
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import IconBackpack from '~icons/tabler/backpack'
 import IconCode from '~icons/tabler/code'
-import IconHiragana from '~icons/tabler/language-hiragana'
 import IconMessage from '~icons/tabler/message-circle'
 import IconPlane from '~icons/tabler/plane-departure'
 import IconSchool from '~icons/tabler/school'
-import IconUser from '~icons/tabler/user'
-import IconWorld from '~icons/tabler/world'
 
-const ICONS: Record<DictionaryTab['icon'], ComponentType<SVGProps<SVGSVGElement>>> = {
+const ICONS: Record<NonNullable<DictionaryTab['icon']>, ComponentType<SVGProps<SVGSVGElement>>> = {
   school: IconBackpack,
   college: IconSchool,
   abroad: IconPlane,
   daily: IconMessage,
   code: IconCode,
-  ja: IconHiragana,
-  other: IconWorld,
 }
 
 type ShelfListProps = {
@@ -67,37 +63,55 @@ export default function ShelfBrowser({ position, onChangePosition, ...listProps 
   const shelvesRef = useRef<HTMLDivElement>(null)
   useChoiceInView(tabsRef, position.tab)
   useChoiceInView(shelvesRef, position)
+  // Those who come back to a language find it as they left it.
+  const leftRef = useRef(new Map<string, ShelfPosition>())
+  const language = isMine ? undefined : arrangedTabs[position.tab].language
+  useEffect(() => {
+    if (language) leftRef.current.set(language, position)
+  }, [language, position])
+  const onChangeLanguage = (language: string) => {
+    const current = getShelfPosition(listProps.currentDictId)
+    const isOfCurrent = current.tab !== MY_TAB && arrangedTabs[current.tab].language === language
+    onChangePosition(leftRef.current.get(language) ?? (isOfCurrent ? current : undefined) ?? getLanguagePosition(language) ?? position)
+  }
+  // Only a change of the language moves, and not the page when it opens.
+  const [shown, setShown] = useState({ language, isNew: false })
+  if (shown.language !== language) setShown({ language, isNew: true })
+  const tabs = languageShelves.find(({ id }) => id === language)?.tabs ?? []
   // The dictionaries of the user have a tab of their own, after the ones of the site.
   const { shelves, isOnePage } = isMine ? { shelves: [], isOnePage: false } : arrangedTabs[position.tab]
 
   return (
     <>
-      <RadioGroup.Root
-        ref={tabsRef}
-        value={`${position.tab}`}
-        onValueChange={(tab) => onChangePosition({ tab: Number(tab), shelf: 0 })}
-        aria-label={t('gallery.tabs')}
-        className="relative flex scrollbar-none gap-5 overflow-x-auto border-b border-border lg:gap-6 phone:-mx-column phone:overscroll-x-contain phone:px-column"
-      >
-        {arrangedTabs.map(({ name, icon }, index) => {
-          const Icon = ICONS[icon]
-          return (
-            <RadioGroup.Item key={name} value={`${index}`} className={TAB}>
-              <Icon className={TAB_ICON} aria-hidden />
-              {getShelfText(name)}
-            </RadioGroup.Item>
-          )
-        })}
-        <RadioGroup.Item value={`${MY_TAB}`} className={TAB}>
-          <IconUser className={TAB_ICON} aria-hidden />
-          {t('gallery.myTab')}
-        </RadioGroup.Item>
-        <span
-          aria-hidden
-          style={{ ...line, top: undefined, height: undefined }}
-          className="absolute bottom-0 h-0.5 rounded-full bg-primary motion-reduce:transition-none!"
-        />
-      </RadioGroup.Root>
+      <LanguageSwitch
+        value={language ?? OWN}
+        onChange={(value) => (value === OWN ? onChangePosition({ tab: MY_TAB, shelf: 0 }) : onChangeLanguage(value))}
+      />
+      {tabs.length > 1 && (
+        <RadioGroup.Root
+          ref={tabsRef}
+          value={`${position.tab}`}
+          onValueChange={(tab) => onChangePosition({ tab: Number(tab), shelf: 0 })}
+          aria-label={t('gallery.tabs')}
+          className="relative flex scrollbar-none gap-5 overflow-x-auto border-b border-border lg:gap-6 phone:-mx-column phone:overscroll-x-contain phone:px-column"
+        >
+          {tabs.map((index) => {
+            const { name, icon } = arrangedTabs[index]
+            const Icon = icon && ICONS[icon]
+            return (
+              <RadioGroup.Item key={name} value={`${index}`} className={TAB}>
+                {Icon && <Icon className={TAB_ICON} aria-hidden />}
+                {getShelfText(name)}
+              </RadioGroup.Item>
+            )
+          })}
+          <span
+            aria-hidden
+            style={{ ...line, top: undefined, height: undefined }}
+            className="absolute bottom-0 h-0.5 rounded-full bg-primary motion-reduce:transition-none!"
+          />
+        </RadioGroup.Root>
+      )}
 
       {shelves.length > 1 && !isOnePage && (
         <RadioGroup.Root
@@ -119,14 +133,14 @@ export default function ShelfBrowser({ position, onChangePosition, ...listProps 
         </RadioGroup.Root>
       )}
 
-      <div className="pt-4">
+      <div key={language ?? OWN} className={`pt-4 ${shown.isNew ? 'shelves-in' : ''}`}>
         {isMine ? (
           <MyDictionaries {...listProps} />
         ) : isOnePage ? (
-          <div className="flex flex-col gap-6">
+          <div className="flex flex-col gap-5 [&_section>div>.grid:first-child]:pt-2">
             {shelves.map((shelf) => (
               <section key={shelf.name}>
-                <h2 className="mb-2.5 text-[15px] font-medium text-foreground">{getShelfText(shelf.name)}</h2>
+                <h2 className="mb-1 text-[17px] leading-6 font-semibold text-foreground">{getShelfText(shelf.name)}</h2>
                 <ShelfContent shelf={shelf} {...listProps} />
               </section>
             ))}

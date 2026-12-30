@@ -9879,7 +9879,7 @@ const germanExam: DictionaryResource[] = [
     id: 'en2german',
     name: '英语 德译',
     description: '英语词汇，德语翻译',
-    category: '德语学习',
+    category: '英语学习',
     tags: ['基础'],
     url: '/dicts/en2german.json',
     length: 5025,
@@ -9907,6 +9907,35 @@ const germanExam: DictionaryResource[] = [
     length: 1136,
     language: 'de',
     languageCategory: 'de',
+  },
+]
+
+// 法语、西班牙语词典
+const frenchDicts: DictionaryResource[] = [
+  {
+    id: 'french-gaozhong',
+    name: '高中法语（课标词汇）',
+    description: '高中法语课程标准要求的词，中文释义，按主题排列',
+    category: '法语学习',
+    tags: ['高中课标'],
+    url: '/dicts/French_Gaozhong.json',
+    length: 2019,
+    language: 'fr',
+    languageCategory: 'fr',
+  },
+]
+
+const spanishDicts: DictionaryResource[] = [
+  {
+    id: 'spanish-gaozhong',
+    name: '高中西班牙语（课标词汇）',
+    description: '高中西班牙语课程标准要求的词，中文释义，按主题排列',
+    category: '西班牙语学习',
+    tags: ['高中课标'],
+    url: '/dicts/Spanish_Gaozhong.json',
+    length: 3137,
+    language: 'es',
+    languageCategory: 'es',
   },
 ]
 
@@ -11016,6 +11045,8 @@ export const dictionaryResources: DictionaryResource[] = [
   ...japaneseExam,
   ...germanExam,
   ...koreanDicts,
+  ...frenchDicts,
+  ...spanishDicts,
   ...kazakhHapinDicts,
   ...indonesianDicts,
 

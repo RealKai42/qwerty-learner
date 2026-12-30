@@ -144,21 +144,53 @@ test('a set takes one stop of the Tab key, and the arrow keys move in it', async
 test('shows every dictionary in one of the categories', async ({ page }) => {
   await page.goto('/gallery')
   await page.getByRole('searchbox').waitFor()
-  const tabs = page.getByRole('radiogroup', { name: '在学什么' }).getByRole('radio')
+  const languages = page.getByRole('radiogroup', { name: '语言' }).getByRole('radio')
   // The last one is for the dictionaries of the user, and has none here.
-  await expect(tabs).toHaveCount(8)
+  await expect(languages).toHaveText([/英语/, /日语/, /韩语/, /德语/, /法语/, /西班牙语/, /其他/, /我的词库/])
   let total = 0
-  for (const tab of await tabs.all()) {
-    await tab.click()
-    const shelves = await page.getByRole('radiogroup', { name: '分类' }).getByRole('radio').all()
-    for (const shelf of shelves.length > 0 ? shelves : [tab]) {
-      await shelf.click()
-      total += await page.getByRole('main').getByRole('button', { name: /\d 词/ }).count()
+  for (const language of await languages.all()) {
+    await language.click()
+    const tabs = await page.getByRole('radiogroup', { name: '在学什么' }).getByRole('radio').all()
+    for (const tab of tabs.length > 0 ? tabs : [language]) {
+      await tab.click()
+      const shelves = await page.getByRole('radiogroup', { name: '分类' }).getByRole('radio').all()
+      for (const shelf of shelves.length > 0 ? shelves : [tab]) {
+        await shelf.click()
+        total += await page.getByRole('main').getByRole('button', { name: /\d 词/ }).count()
+      }
     }
   }
   // Those with a better twin are not shown.
   const { supersededDictionaries } = loadResource('dictionaryShelves.ts')
   expect(total).toBe(listDictionaries().length - Object.keys(supersededDictionaries).length)
+})
+
+test('a language opens as it was left, and English at the college exams for those who learn another language', async ({ page }) => {
+  await setStorage(page, { currentDict: 'german2en', currentChapter: 0 })
+  await page.goto('/gallery')
+  const choice = (name: string) => page.getByRole('radio', { name, exact: true })
+  await expect(choice('德语')).toBeChecked()
+  await expect(page.getByRole('heading', { name: '教材' })).toBeVisible()
+  await expect(page.getByRole('radiogroup', { name: '在学什么' })).toHaveCount(0)
+  await choice('英语').click()
+  await expect(choice('四六级')).toBeChecked()
+  await choice('雅思 · 托福').click()
+  await choice('韩语').click()
+  await expect(page.getByRole('button', { name: /^延世韩国语 1，/ })).toBeVisible()
+  await choice('英语').click()
+  await expect(choice('雅思 · 托福')).toBeChecked()
+})
+
+test('a link opens the gallery at a language', async ({ page }) => {
+  await page.goto('/gallery?language=de')
+  const german = page.getByRole('radio', { name: '德语', exact: true })
+  await expect(german).toBeChecked()
+  await page.getByRole('button', { name: /^新一代大学德语 1，/ }).click()
+  await closeNewDialog(page)
+  await expect(german).toBeChecked()
+  // A language that is not there, or no longer.
+  await page.goto('/gallery?language=xx')
+  await expect(page.getByRole('radio', { name: '英语', exact: true })).toBeChecked()
 })
 
 test('a volume has the same name in the gallery and on the practice page', async ({ page }) => {

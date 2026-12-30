@@ -31,7 +31,7 @@ function spokenWord(word: string): string {
   const withoutLooseQuotes = withoutMarks.replace(/['‘’]+/g, (marks, offset, text) => {
     const before = text[offset - 1] ?? ''
     const after = text[offset + marks.length] ?? ''
-    if (/[A-Za-z]/.test(before) && /[A-Za-z]/.test(after)) return marks
+    if (/\p{L}/u.test(before) && /\p{L}/u.test(after)) return marks
     return ''
   })
   // Youdao rejects a space before ! or ?. "goodbye !" and "Auf Wiedersehen !"
@@ -43,7 +43,7 @@ function spokenWord(word: string): string {
 }
 
 /**
- * The German words that Youdao does not have are on this site, see public/sounds/de/README.md. A capital and an umlaut have
- * their code in the name: "der Tisch" is der_w_2cisch.
+ * The German, French and Spanish words that Youdao does not have are on this site, see public/sounds. A capital and a letter with
+ * an accent have their code in the name: "der Tisch" is der_w_2cisch.
  */
-export const toGermanSoundFile = (spoken: string) => `${spoken.replace(/[^a-z0-9]/g, (char) => `_${char.charCodeAt(0).toString(36)}`)}.mp3`
+export const toSoundFile = (spoken: string) => `${spoken.replace(/[^a-z0-9]/g, (char) => `_${char.charCodeAt(0).toString(36)}`)}.mp3`

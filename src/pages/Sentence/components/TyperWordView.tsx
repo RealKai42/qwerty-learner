@@ -1,5 +1,6 @@
 import type { SentenceTyper, TyperWord } from '../SentenceTyper'
 import styles from './Flow.module.css'
+import { drawTyped } from '@/utils/letterKeys'
 import classNames from 'classnames'
 import { memo, useSyncExternalStore } from 'react'
 
@@ -34,20 +35,23 @@ function TyperWordView({ typer, word, isTarget }: TyperWordViewProps) {
         const mark = word.marks[index]
         const isPunctuation = index < word.start || index >= word.end
         const isBlank = isHidden && !isPunctuation
-        const isShown = mark !== undefined || index - word.start < shownLength
+        const half = index === word.position ? drawTyped(word.open.typed) : ''
+        const isGiven = index - word.start < shownLength
+        const isShown = mark !== undefined || isGiven || half !== ''
         // The wrong letter tells more than the right one, as long as the word can be corrected.
-        const typed = typeof mark === 'object' && !word.isFinished ? mark.typed : character
+        const typed = typeof mark === 'object' && !word.isFinished ? mark.typed : isBlank && half && !isGiven ? half : character
         return (
           <span
             key={index}
-            data-state={mark === 'right' ? 'right' : mark ? 'wrong' : isBlank ? (isShown ? 'hint' : 'blank') : undefined}
+            data-state={mark === 'right' ? 'right' : mark ? 'wrong' : half ? 'half' : isBlank ? (isShown ? 'hint' : 'blank') : undefined}
             className={classNames(styles.character, {
               [styles.right]: mark === 'right',
+              [styles.half]: half !== '',
               [styles.wrong]: mark !== undefined && mark !== 'right',
               [styles.target]: isTarget && !isPunctuation && (mark === undefined || mark === 'right'),
               [styles.blank]: isBlank,
               [styles.empty]: isBlank && !isShown,
-              [styles.hint]: isBlank && isShown && mark === undefined,
+              [styles.hint]: isBlank && isShown && mark === undefined && !half,
             })}
           >
             {typed}

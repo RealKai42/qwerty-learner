@@ -148,6 +148,18 @@ export class PhoneTyper implements LineTyper {
     return typing.forgottenCount >= MISTAKES_TO_HINT ? 1 : 0
   }
 
+  /** Whether the keyboard may show the next key without giving a hidden letter away. */
+  get isDueGiven(): boolean {
+    const word = this.dueWord
+    return !!word && word.typing.at - word.start < this.getShownLength(word)
+  }
+
+  /** Changes with everything that the keyboard shows of the next key. */
+  get nextKeys(): string {
+    const { due, at, dueHangul } = this.due
+    return `${this.place} ${this.isDueGiven} ${at} ${due} ${dueHangul?.letter} ${dueHangul?.isAgain}`
+  }
+
   /** The keys and the time of the current sentence so far, while it is being typed. */
   get progress() {
     const { line } = this
