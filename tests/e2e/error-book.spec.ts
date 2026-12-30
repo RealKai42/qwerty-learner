@@ -335,6 +335,19 @@ test('says so when the browser does not let the page read the mistakes', async (
   await expect(page.getByText('检查浏览器是否允许本站存储数据')).toBeVisible()
 })
 
+test('says so when a word can not be deleted, and keeps it', async ({ page }) => {
+  await openErrorBook(page, [{ word: 'cancel', dict: 'cet4', wrongCount: 1 }])
+  await page.evaluate(() => {
+    IDBObjectStore.prototype.delete = () => {
+      throw new DOMException('denied', 'UnknownError')
+    }
+  })
+  await page.getByRole('button', { name: /^删除.*cancel/ }).click()
+  await expect(page.getByText('没有保存成功')).toBeVisible()
+  await expect(page.getByRole('listitem')).toHaveCount(1)
+  await expect(page.getByRole('button', { name: '撤销' })).toHaveCount(0)
+})
+
 test('stays on the page when a dictionary fails to load, and can try again', async ({ page }) => {
   await openErrorBook(page, [{ word: 'cancel', dict: 'cet4', wrongCount: 1 }])
   await page.route('**/dicts/CET4_T.json', (route) => route.abort())

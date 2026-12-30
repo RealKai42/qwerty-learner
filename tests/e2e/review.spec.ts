@@ -404,7 +404,16 @@ test('a review begins and goes on although the browser is out of space', async (
   await page.keyboard.press('Enter')
   await typeWord(page, first)
   await expect.poll(() => readWord(page)).toBe(second)
-  // The place is in the local storage.
+  // The place is in the local storage, and the gallery finds it there too.
+  await page.goto('/gallery')
+  await page
+    .getByRole('button', { name: /^CET-4 四级/ })
+    .first()
+    .click()
+  await page.getByRole('radio', { name: '错题复习' }).click()
+  await expect(page.getByText('2 / 2')).toBeVisible()
+  await page.getByRole('button', { name: '继续当前进度' }).click()
+  await expect.poll(() => readWord(page)).toBe(second)
   await page.reload()
   await expect.poll(() => readWord(page)).toBe(second)
   await page.keyboard.press('Enter')

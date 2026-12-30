@@ -25,11 +25,14 @@ async function getReviewRecords(dictID: string): Promise<ReviewRecord | undefine
   const records = await db.reviewRecords.where('dict').equals(dictID).toArray()
 
   const savedRecord = records.sort((a, b) => a.createTime - b.createTime).pop()
-  if (!savedRecord) return undefined
-
   // The practice saves each word here and in the local storage, and either can miss one. The browser drops a write to the
   // database that is not done when the page closes, and the local storage can be full.
   const { reviewRecord } = readStoredValue<{ reviewRecord?: ReviewRecord }>('reviewModeInfo', {})
+  // Without an id, it never got into the database, and is only here.
+  const isUnsaved = reviewRecord && reviewRecord.id === undefined && reviewRecord.dict === dictID && !reviewRecord.isFinished
+  if (isUnsaved && reviewRecord.createTime >= (savedRecord?.createTime ?? 0)) return reviewRecord
+  if (!savedRecord) return undefined
+
   const latestRecord =
     reviewRecord && isSameReview(reviewRecord, savedRecord) && !isNewerCopy(savedRecord, reviewRecord) ? reviewRecord : savedRecord
   return latestRecord.isFinished ? undefined : latestRecord
