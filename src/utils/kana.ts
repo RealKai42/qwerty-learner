@@ -177,10 +177,42 @@ export function formatRomajiDisplay(romaji: string, kunrei: boolean): string {
   })
 }
 
+const toHiragana = (kana: string) => kana.replace(/[ァ-ヶ]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60))
+
+const SHORT_KANA: Record<string, string> = { てぃ: 'ち', でぃ: 'ぢ', うぃ: 'ゐ', うぇ: 'ゑ', うぉ: 'を' }
+
+/**
+ * Other keys for a part of the romaji, by where the part starts. They are what a Japanese input method takes: the minus key for
+ * the ー of カレー, and di and du for ぢ and づ. Romaji alone does not tell them from かれえ, じ and ず, so the kana have to.
+ */
+function readInputMethodKeys(target: string, notation: string | undefined): Map<number, { length: number; keys: string[] }> {
+  const others = new Map<number, { length: number; keys: string[] }>()
+  const text = target.toLowerCase()
+  const kana = toHiragana(notationToKana(notation))
+  // The romaji for ティ and ウェ in the dictionaries is ti and we, which are one kana each on their own.
+  const short = kana.replace(/てぃ|でぃ|うぃ|うぇ|うぉ/g, (pair) => SHORT_KANA[pair])
+  const { length } = romajiToHiragana(text)
+  const reading = [kana, short].find((spelling) => spelling.length === length)
+  const kanaAt = (offset: number) => reading?.[romajiToHiragana(text.slice(0, offset)).length]
+  for (let i = 0; i < text.length; i += 1) {
+    const before = text[i - 1]
+    if (text[i] === '-' && before && isRomanVowel(before)) others.set(i, { length: 1, keys: [before] })
+    else if (isRomanVowel(text[i]) && before && isRomanVowel(before) && kanaAt(i) === 'ー') others.set(i, { length: 1, keys: ['-'] })
+    else if (text.startsWith('zu', i) && kanaAt(i) === 'づ') others.set(i, { length: 2, keys: ['du', 'dzu'] })
+    else if (/^[jz]/.test(text.slice(i)) && kanaAt(i) === 'ぢ') {
+      const syllable = /^(?:j|jy|zy)([aueo])|^(?:ji|zi)/.exec(text.slice(i))
+      if (syllable) others.set(i, { length: syllable[0].length, keys: [syllable[1] ? `dy${syllable[1]}` : 'di'] })
+    }
+  }
+  return others
+}
+
 /** Return a valid spelling continuing the input, or null for an invalid prefix.
  * Match each syllable independently so Hepburn and Kunrei can be mixed.
+ * With the notation of the word, the keys of a Japanese input method count too.
  */
-export function matchRomajiInput(target: string, input: string, ignoreCase = true): string | null {
+export function matchRomajiInput(target: string, input: string, ignoreCase = true, notation?: string): string | null {
+  const others = readInputMethodKeys(target, notation)
   const groups = romajiSpellingGroups.flatMap((spellings) => {
     const hepburn = spellings[0]
     const doubled = spellings.map((spelling) => spelling[0] + spelling)
@@ -213,6 +245,7 @@ export function matchRomajiInput(target: string, input: string, ignoreCase = tru
       offset += nasalLength
       continue
     }
+    const other = others.get(offset)
     const group = groups
       .flatMap((variants) => variants.map((variant) => ({ variants, variant })))
       .filter(({ variant }) => target.slice(offset, offset + variant.length).toLowerCase() === variant)
@@ -224,8 +257,12 @@ export function matchRomajiInput(target: string, input: string, ignoreCase = tru
         if (original[0] === original[0].toUpperCase()) return variant[0].toUpperCase() + variant.slice(1)
         return variant
       })
-      tokens.push([original, ...variants.filter((variant) => variant !== original)])
+      const extra = other?.length === group.variant.length ? other.keys : []
+      tokens.push([original, ...variants.filter((variant) => variant !== original), ...extra])
       offset += group.variant.length
+    } else if (other) {
+      tokens.push([target.slice(offset, offset + other.length), ...other.keys])
+      offset += other.length
     } else {
       tokens.push([target[offset++]])
     }

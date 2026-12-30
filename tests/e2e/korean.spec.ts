@@ -179,18 +179,17 @@ for (const [width, height] of [
   [1440, 900],
   [900, 700],
   [1280, 600],
+  [1280, 560],
 ]) {
   test(`the word, its meaning and the keyboard fit into ${width}×${height}`, async ({ page }) => {
     await page.setViewportSize({ width, height })
     await open(page, false, [{ name: '우체국', trans: ['名. 邮政局'] }, ...WORDS])
     const meaning = await page.getByText('名. 邮政局').first().boundingBox()
-    if (height > 640) {
-      const toggle = await page.getByRole('button', { name: '收起键盘' }).boundingBox()
-      const box = await keyboard(page).boundingBox()
-      expect(box?.y).toBeGreaterThan((meaning?.y ?? 0) + (meaning?.height ?? 0))
-      const speed = await page.getByText('WPM').first().boundingBox()
-      expect((toggle?.y ?? 0) + (toggle?.height ?? 0)).toBeLessThanOrEqual(speed?.y ?? 0)
-    } else await expect(keyboard(page)).toBeHidden()
+    const toggle = await page.getByRole('button', { name: '收起键盘' }).boundingBox()
+    const box = await keyboard(page).boundingBox()
+    expect(box?.y).toBeGreaterThan((meaning?.y ?? 0) + (meaning?.height ?? 0))
+    const speed = await page.getByText('WPM').first().boundingBox()
+    expect((toggle?.y ?? 0) + (toggle?.height ?? 0)).toBeLessThanOrEqual(speed?.y ?? 0)
     expect(meaning?.y).toBeGreaterThan(0)
   })
 }
@@ -214,7 +213,7 @@ test('on a phone, the keys have the Korean letters and show the next one', async
     marks.push((await next.getAttribute('aria-label')) ?? '')
     await next.tap()
   }
-  expect(marks.join('')).toBe('ㅎㅏㄱㄱㅛㄱㅗㅏㅇㅣㄹㄱㄱㅗㅊ')
+  expect(marks.join('')).toBe('ㅎㅏㄱㄱㅛㄱㅗㅏㅇㅣㄹㄲㄲㅗㅊ')
   await expect(page.getByText('100%').first()).toBeVisible()
   await context.close()
 })
@@ -232,5 +231,41 @@ test('on a phone, a word in Latin letters has them on the keys', async ({ browse
     .tap()
   for (const key of ['k', 't', 'x']) await page.getByRole('button', { name: key, exact: true }).tap()
   await expect(page.getByRole('button', { name: 'ㅎ', exact: true })).toBeVisible()
+  await context.close()
+})
+
+test('from memory, the edges of a word stay where they are from the first key to the last', async ({ page }) => {
+  await open(page, true, [{ name: '학교에', trans: ['去学校'] }, ...WORDS])
+  const place = () =>
+    page.evaluate(() => {
+      const letters = Array.from(document.querySelectorAll('[data-keep-clear] .font-mono'), (letter) => letter.getBoundingClientRect())
+      return [letters[0].left, ...letters.map(({ right }) => right)].map(Math.round)
+    })
+  const before = await place()
+  for (const key of 'gkrrydp'.slice(0, -1)) {
+    await type(page, key)
+    expect(await place()).toEqual(before)
+  }
+})
+
+test('on a phone, the key of a double letter shows it, and that it has been pressed once', async ({ browser }) => {
+  const context = await browser.newContext({ ...phone, locale: 'zh-CN' })
+  const page = await context.newPage()
+  await page.route('**/dicts/YonseiKorean1.json*', (route) => route.fulfill({ json: [{ name: '꽃', trans: ['花'] }, ...WORDS] }))
+  await page.addInitScript(() => localStorage.setItem('currentDict', JSON.stringify('yonsei-korean-1')))
+  await page.goto('/')
+  await page
+    .getByRole('button', { name: '开始练习' })
+    .or(page.getByRole('link', { name: '开始练习' }))
+    .first()
+    .tap()
+  const next = page.locator('[data-next]')
+  await expect(next).toHaveAttribute('data-twice', 'first')
+  await expect(next).toHaveAttribute('aria-label', 'ㄲ')
+  await next.tap()
+  await expect(next).toHaveAttribute('data-twice', 'again')
+  await next.tap()
+  await expect(next).toHaveAttribute('aria-label', 'ㅗ')
+  await expect(next).not.toHaveAttribute('data-twice', /./)
   await context.close()
 })

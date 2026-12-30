@@ -995,7 +995,8 @@
     "imeTip": "请关闭输入法。这次输入已忽略，不计错。",
     "hideKeyboard": "收起键盘",
     "showKeyboard": "看键盘",
-    "accentNote": "注意 {{letters}}"
+    "accentNote": "注意 {{letters}}",
+    "letterTip": "{{letter}} 可以打 {{keys}}"
   },
   "hotkeys": {
     "title": "练习页快捷键",

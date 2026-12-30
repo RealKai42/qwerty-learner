@@ -22,6 +22,7 @@ import type {
 } from '@/typings'
 import type { ReviewRecord } from '@/utils/db/record'
 import { defaultsBeside } from '@/utils/hotkeys'
+import { hasVoice, onVoicesChanged } from '@/utils/systemVoice'
 import { atom } from 'jotai'
 
 // The first render needs the saved place. Otherwise the word of another chapter shows for a moment, and the words
@@ -98,6 +99,9 @@ export const isTransVisibleAtom = atomWithSafeStorage('isTransVisible', readStor
 export const isShowKeyboardAtom = atomWithSafeStorage('isShowKeyboard', readStoredValue('isShowKeyboard', true))
 
 /** An example sentence under the translation. */
+/** The German letters that the user has typed on a usual keyboard, and needs no tip for any more. */
+export const knownLetterKeysAtom = atomWithSafeStorage<string[]>('knownLetterKeys', readStoredValue<string[]>('knownLetterKeys', []))
+
 export const isShowExampleAtom = atomWithSafeStorage('isShowExample', readStoredValue('isShowExample', true))
 
 export const isIgnoreCaseAtom = atomWithSafeStorage('isIgnoreCase', readStoredValue('isIgnoreCase', true))
@@ -188,12 +192,18 @@ export const chapterReviewAtom = atom<{
 /** The languages whose words are read aloud as they are spelled, and typed with letters. */
 const LISTENING_LANGUAGES = ['en', 'de', 'ko', 'id', 'romaji']
 
+/** Browsers take a moment until they tell which voices they have. */
+const hasGermanVoiceAtom = atom(hasVoice('de-DE') ?? true)
+hasGermanVoiceAtom.onMount = (set) => onVoicesChanged(() => set(hasVoice('de-DE') ?? false))
+
 /** The daily review asks for the meaning. A word that is only heard does not show that the user knows it. */
 export const canListenAtom = atom(
   (get) =>
     get(currentDictIdAtom) !== DAILY_REVIEW_ID &&
     !get(chapterReviewAtom) &&
-    LISTENING_LANGUAGES.includes(get(currentDictInfoAtom).language),
+    LISTENING_LANGUAGES.includes(get(currentDictInfoAtom).language) &&
+    // The dictionary service has less than half of the German words. Most of a chapter would have no sound.
+    (get(currentDictInfoAtom).language !== 'de' || get(hasGermanVoiceAtom)),
 )
 
 /**

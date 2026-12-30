@@ -16,7 +16,10 @@ const RESTART_LENGTH = 3
 /** The usual time between two keys at the start, in milliseconds. */
 const FIRST_PACE = 350
 
-/** A German e that belongs to the letter before, as in `fuer`, may also come this long after a word that ends in it. */
+/**
+ * A German e that belongs to the letter before, as in `fuer`, may also come this long after a word that ends in it. So may the
+ * second n for the ん at the end of a Japanese word, and the vowel for its ー.
+ */
 const SPARE_KEY_TIME = 600
 
 /** The key of a letter, or the first one of them. */
@@ -32,7 +35,7 @@ export type Rhythm = {
   /** The usual time between two keys, in milliseconds. */
   pace: number
   /** The end of the last word. */
-  lastEnd: { letter: string; time: number; isUmlaut: boolean } | null
+  lastEnd: { letter: string; time: number; isUmlaut: boolean; canRepeat?: boolean } | null
 }
 
 export const createRhythm = (): Rhythm => ({ lastKeyAt: null, pace: FIRST_PACE, lastEnd: null })
@@ -60,13 +63,14 @@ type TypeOptions = {
  * means that key.
  */
 export class WordTyping {
-  readonly text: string
+  /** What is typed. It changes with the spelling that the user chooses, as `tsuki` and `tuki`. */
+  text: string
   /** The letter that comes next, as its index in the text. */
   at = 0
   isDone = false
   isShown: boolean
   /** The letters that a dictation hides. Without it, all of them. */
-  readonly hidden?: readonly boolean[]
+  hidden?: readonly boolean[]
   isPeeked = false
   wrongCount = 0
   /** The right keys, also the ones that were typed again. */
@@ -83,11 +87,12 @@ export class WordTyping {
   /** The mistakes that say that the word is not remembered. */
   forgottenCount = 0
   readonly isHangul: boolean
-  private readonly firstPlace: number
+  private firstPlace = 0
   /** The indexes of the letters that have a key. A letter that takes several keys is there for each of them. */
-  private readonly places: number[]
+  private places: number[] = []
   /** Those letters. */
-  private readonly letters: string
+  private letters = ''
+  private readonly original: { text: string; hidden?: readonly boolean[] }
   /** When the letters up to here were typed. */
   private typedAt: number[] = []
   /** The e of `ue` for ü has come, and only one belongs to it. */
@@ -100,17 +105,25 @@ export class WordTyping {
     hidden?: readonly boolean[],
     /** After so many of these mistakes, a hidden word is shown. */
     private readonly maxForgotten = 2,
+    /** For a language with several spellings of a word: the one that begins with this, or null when there is none. */
+    private readonly respell?: (input: string) => string | null,
   ) {
     this.text = text
+    this.original = { text, hidden }
     this.isShown = isShown
-    this.hidden = hidden
     // The keys of a Korean word have no Latin letters. Those come by themselves, as digits do.
     this.isHangul = hasHangul(text)
+    this.spell(text, hidden)
+    this.at = this.firstPlace
+  }
+
+  private spell(text: string, hidden: readonly boolean[] | undefined) {
+    this.text = text
+    this.hidden = hidden
     const keys = text.split('').map((char) => (this.isHangul && isLatin(char) ? [] : toPlainKeys(char)))
     this.places = keys.flatMap((letters, index) => letters.map(() => index))
     this.letters = keys.flat().join('')
     this.firstPlace = this.places[0] ?? text.length
-    this.at = this.firstPlace
   }
 
   get due(): string | null {
@@ -125,6 +138,18 @@ export class WordTyping {
   /** Whether the letter that comes next has some of its keys already. */
   get isHalf(): boolean {
     return this.typedAt.length > 0 && !this.isDone && this.places[this.typedAt.length - 1] === this.at
+  }
+
+  /** The letter of a Korean syllable that comes next. A ㄲ takes its key twice, and `isAgain` says that this is the second time. */
+  get dueHangul(): { letter: string; isTwice: boolean; isAgain: boolean } | null {
+    if (!this.isHangul || this.isDone) return null
+    let left = this.typedAt.length - this.places.indexOf(this.at)
+    for (const letter of splitHangul(this.text[this.at] ?? '')) {
+      const { length } = toPlainKeys(letter)
+      if (left < length) return { letter, isTwice: length > 1, isAgain: left > 0 }
+      left -= length
+    }
+    return null
   }
 
   /** What a hidden Korean syllable looks like so far. */
@@ -178,7 +203,13 @@ export class WordTyping {
 
     const { lastEnd } = rhythm
     // The finger bounced. A letter typed twice on purpose is never this one.
-    if (lastEnd && letter === lastEnd.letter && letter !== due && at === this.firstPlace && now - lastEnd.time < BOUNCE_TIME) {
+    if (
+      lastEnd &&
+      letter === lastEnd.letter &&
+      letter !== due &&
+      at === this.firstPlace &&
+      now - lastEnd.time < (lastEnd.canRepeat ? SPARE_KEY_TIME : BOUNCE_TIME)
+    ) {
       return { kind: 'ignored' }
     }
     if (letter === 'e' && due !== 'e' && this.isSpare(now)) return { kind: 'ignored' }
@@ -205,6 +236,7 @@ export class WordTyping {
       this.goTo([...this.typedAt, now])
       return this.accept(now)
     }
+    if (this.takeOtherSpelling(letter)) return this.accept(now)
     if (this.unseen) {
       // The hand still types on, and some of it can look like the beginning of the word. Or the user has started over by now.
       // A mistake in the first letters of the new try that looks like that, such as `cac` for `cancel`, goes back without being counted.
@@ -219,16 +251,19 @@ export class WordTyping {
 
     this.wrongCount++
     const shown = (this.isHangul && HANGUL_KEYS[letter]) || letter
-    this.mistakes[at] = [...(this.mistakes[at] ?? []), shown]
-    this.goTo([])
+    const isHidden = !this.isLetterShown(at)
+    // The word goes back to its own spelling, which is the same from here on.
+    const place = Math.max(0, at + this.original.text.length - this.text.length)
+    this.mistakes[place] = [...(this.mistakes[place] ?? []), shown]
+    this.startOver()
     this.unseen = { right: 0, isSeen: false }
     // Some mistakes in hidden letters: the word is not remembered. Seeing it helps more than guessing on.
     // A finger on the near half of the key beside the right one only missed it.
-    if (!this.isLetterShown(at) && !(isFacing && isNeighbour(letter, due)) && ++this.forgottenCount >= this.maxForgotten) {
+    if (isHidden && !(isFacing && isNeighbour(letter, due)) && ++this.forgottenCount >= this.maxForgotten) {
       this.isShown = true
       this.isPeeked = true
     }
-    return { kind: 'wrong', at, letter: shown }
+    return { kind: 'wrong', at: place, letter: shown }
   }
 
   /** Whether an e now is the second letter of `ue`, after the u has already given the ü. */
@@ -244,6 +279,22 @@ export class WordTyping {
     if (this.isSpareUsed || !(isUmlaut(this.text[last]) || (this.text[last] === 'e' && isUmlaut(this.text[last - 1])))) return false
     this.isSpareUsed = true
     return true
+  }
+
+  /** Whether the letter belongs to another spelling of the word, such as the u of `tuki` for `tsuki`. The rest of the word follows it. */
+  private takeOtherSpelling(letter: string): boolean {
+    if (!this.respell) return false
+    const last = this.places[this.typedAt.length - 1] ?? -1
+    // A sign that has come by itself may not be there in the other spelling, as in kin'youbi and kinnyoubi.
+    for (const start of [this.text.slice(0, this.at), this.text.slice(0, last + 1)]) {
+      const text = this.respell(start + letter)
+      if (text === null) continue
+      const { hidden } = this
+      const added = text.length - this.text.length
+      this.spell(text, hidden && Array.from(text, (_, i) => hidden[i < start.length ? i : Math.max(start.length, i - added)] ?? true))
+      return true
+    }
+    return false
   }
 
   /** How many of the last letters are the beginning of the word, with a letter that is not the one that was due. */
@@ -265,6 +316,7 @@ export class WordTyping {
         letter: this.letters[this.letters.length - 1],
         time: now,
         isUmlaut: isUmlaut(this.text[this.text.length - 1]),
+        canRepeat: this.respell !== undefined && /[n-]$/.test(this.text),
       }
     return { kind: 'right', from, isDone: this.isDone }
   }
@@ -281,11 +333,16 @@ export class WordTyping {
     })
   }
 
+  private startOver() {
+    if (this.text !== this.original.text) this.spell(this.original.text, this.original.hidden)
+    this.goTo([])
+  }
+
   /** Another try from the first letter, for a word that was left. Its mistakes stay. */
   restart() {
     this.isDone = false
     this.unseen = null
-    this.goTo([])
+    this.startOver()
   }
 
   /** The mistakes from before a refresh. */

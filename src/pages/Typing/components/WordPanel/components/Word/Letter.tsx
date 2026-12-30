@@ -1,5 +1,6 @@
 import { EXPLICIT_SPACE } from '@/constants'
 import { fontSizeConfigAtom } from '@/store'
+import { isHangul } from '@/utils/hangul'
 import { useAtomValue } from 'jotai'
 import React from 'react'
 
@@ -28,15 +29,20 @@ export type LetterProps = {
   state?: LetterState
   visible?: boolean
   isSmall?: boolean
+  /** The whole syllable, when only a part of it is on show. */
+  syllable?: string
 }
 
-const Letter: React.FC<LetterProps> = ({ letter, state = 'normal', visible = true, isSmall = false }) => {
+/** The line for a hidden syllable, and the letters of it so far, are as wide as the syllable. Otherwise the word moves with every key. */
+const HANGUL = "inline-grid justify-items-center after:invisible after:h-0 after:overflow-hidden after:content-['가']"
+
+const Letter: React.FC<LetterProps> = ({ letter, state = 'normal', visible = true, isSmall = false, syllable = letter }) => {
   const { foreignFont } = useAtomValue(fontSizeConfigAtom)
   return (
     <span
       className={`m-0 p-0 font-mono font-normal ${
         stateClassNameMap[(letter === EXPLICIT_SPACE) as unknown as string][state]
-      } pr-[0.2rem] duration-0`}
+      } pr-[0.2rem] duration-0 ${isHangul(syllable) ? HANGUL : ''}`}
       style={{ fontSize: `${isSmall ? Math.min(foreignFont, 32) : foreignFont}px` }}
     >
       {visible ? letter : '_'}

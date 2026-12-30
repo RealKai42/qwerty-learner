@@ -29,6 +29,10 @@ type KeyboardProps = {
   labels?: Record<string, string | undefined>
   /** The key to press now, for letters whose places the user may not know. */
   nextKey?: string | null
+  /** What is on that key now, when Shift would change it. */
+  nextLabel?: string
+  /** Whether that key is pressed twice for the letter, and whether the first time is over. */
+  twice?: 'first' | 'again'
   layout: KeyboardLayout
   getWord: () => WordTyping
   onPress: (press: Press, now: number) => void
@@ -42,164 +46,170 @@ type KeyboardProps = {
  * The letters as keys on the screen. What a finger does to a key goes straight to its element, because a render for every
  * touch would come between the finger and the letter.
  */
-const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(({ labels, nextKey, layout, getWord, onPress, onTouch, onRelease }, ref) => {
-  const { t } = useTranslation()
-  const areaRef = useRef<HTMLElement>(null)
-  const padRef = useRef<HTMLDivElement>(null)
-  const layoutRef = useRef(layout)
-  layoutRef.current = layout
-  const lastTouchRef = useRef(-Infinity)
+const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(
+  ({ labels, nextKey, nextLabel, twice, layout, getWord, onPress, onTouch, onRelease }, ref) => {
+    const { t } = useTranslation()
+    const areaRef = useRef<HTMLElement>(null)
+    const padRef = useRef<HTMLDivElement>(null)
+    const layoutRef = useRef(layout)
+    layoutRef.current = layout
+    const lastTouchRef = useRef(-Infinity)
 
-  const handlers = {
-    getWord: useStableCallback(getWord),
-    onPress: useStableCallback(onPress),
-    onTouch: useStableCallback(onTouch),
-    onRelease: useStableCallback(onRelease),
-  }
-  const handlersRef = useRef(handlers)
-
-  const getKey = (letter: string) => padRef.current?.children[LETTERS.indexOf(letter)]
-
-  useImperativeHandle(ref, () => {
-    let timer = 0
-    return {
-      showWrong(letter) {
-        const clear = () => LETTERS.forEach((other) => getKey(other)?.classList.remove(style.wrongKey))
-        clear()
-        window.clearTimeout(timer)
-        getKey(letter)?.classList.add(style.wrongKey)
-        timer = window.setTimeout(clear, WRONG_TIME)
-      },
+    const handlers = {
+      getWord: useStableCallback(getWord),
+      onPress: useStableCallback(onPress),
+      onTouch: useStableCallback(onTouch),
+      onRelease: useStableCallback(onRelease),
     }
-  }, [])
+    const handlersRef = useRef(handlers)
 
-  useLayoutEffect(() => {
-    const area = areaRef.current
-    const pad = padRef.current
-    if (!area || !pad) return
-    const { getWord, onPress, onTouch, onRelease } = handlersRef.current
+    const getKey = (letter: string) => padRef.current?.children[LETTERS.indexOf(letter)]
 
-    const shownKeys = new Map<number, string>()
-    const release = (letter: string) => {
-      if (!Array.from(shownKeys.values()).includes(letter)) getKey(letter)?.classList.remove(style.pressedKey)
-    }
-    const fingers = new Fingers({
-      getWord,
-      getLayout: () => layoutRef.current,
-      onLetter: onPress,
-      onKey(id, letter) {
-        const before = shownKeys.get(id)
-        if (before === letter) return
-        if (before) {
-          shownKeys.delete(id)
-          if (letter) release(before)
-          else window.setTimeout(() => release(before), RELEASE_TIME)
-        }
-        if (!letter) return
-        shownKeys.set(id, letter)
-        getKey(letter)?.classList.add(style.pressedKey)
-      },
-    })
-
-    const toPlace = ({ clientX, clientY }: { clientX: number; clientY: number }): [number, number] => {
-      const { left, top } = pad.getBoundingClientRect()
-      return [clientX - left, clientY - top]
-    }
-    const listen = (type: string, handler: (event: TouchEvent) => void) => {
-      const listener = (event: Event) => {
-        // The page neither scrolls nor zooms under the thumbs.
-        if (event.cancelable) event.preventDefault()
-        handler(event as TouchEvent)
+    useImperativeHandle(ref, () => {
+      let timer = 0
+      return {
+        showWrong(letter) {
+          const clear = () => LETTERS.forEach((other) => getKey(other)?.classList.remove(style.wrongKey))
+          clear()
+          window.clearTimeout(timer)
+          getKey(letter)?.classList.add(style.wrongKey)
+          timer = window.setTimeout(clear, WRONG_TIME)
+        },
       }
-      area.addEventListener(type, listener, { passive: false })
-      return () => area.removeEventListener(type, listener)
-    }
-    const stopListening = [
-      listen('touchstart', ({ changedTouches, timeStamp }) => {
-        lastTouchRef.current = performance.now()
-        onTouch(timeStamp)
-        for (const touch of Array.from(changedTouches)) fingers.down(touch.identifier, ...toPlace(touch), timeStamp)
-      }),
-      listen('touchmove', ({ changedTouches }) => {
-        for (const touch of Array.from(changedTouches)) fingers.move(touch.identifier, ...toPlace(touch))
-      }),
-      listen('touchend', ({ changedTouches, timeStamp }) => {
-        for (const touch of Array.from(changedTouches)) fingers.up(touch.identifier, timeStamp)
-        onRelease()
-      }),
-      listen('touchcancel', ({ changedTouches }) => {
-        for (const touch of Array.from(changedTouches)) fingers.cancel(touch.identifier)
-      }),
-    ]
-    // The phone rings, or the user goes to another app. The finger never comes up here.
-    const onHide = () => {
-      if (!document.hidden) return
-      for (const id of Array.from(shownKeys.keys())) fingers.cancel(id)
-      fingers.clear()
-    }
-    document.addEventListener('visibilitychange', onHide)
-    return () => {
-      stopListening.forEach((stop) => stop())
-      document.removeEventListener('visibilitychange', onHide)
-    }
-  }, [])
+    }, [])
 
-  // A keyboard that is connected to the phone, or the one of a computer that shows the page for phones.
-  const hasLabelsRef = useRef(false)
-  hasLabelsRef.current = labels !== undefined
-  useEffect(() => {
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.metaKey || event.ctrlKey || event.altKey || event.repeat) return
-      const isInControl = (event.target as HTMLElement | null)?.closest?.('input, textarea, [role=dialog]')
-      if (isInControl) return
-      // The labels are for the places of the keys. Shift gives another letter there.
-      const hangul = hasLabelsRef.current ? readHangulKey(event) : undefined
-      const letter = hangul ? keyOfHangul(hangul) : /^[a-z]$/i.test(event.key) ? event.key.toLowerCase() : undefined
-      if (!letter) return
-      handlersRef.current.onTouch(event.timeStamp)
-      handlersRef.current.onPress(
-        { letter, key: letter.toLowerCase(), isFacing: false, isRescued: false, isHardware: true },
-        event.timeStamp,
-      )
-      handlersRef.current.onRelease()
-    }
-    window.addEventListener('keydown', onKeyDown)
-    return () => window.removeEventListener('keydown', onKeyDown)
-  }, [])
+    useLayoutEffect(() => {
+      const area = areaRef.current
+      const pad = padRef.current
+      if (!area || !pad) return
+      const { getWord, onPress, onTouch, onRelease } = handlersRef.current
 
-  const { unit, rowHeight, keys } = layout
-  return (
-    <section
-      ref={areaRef}
-      aria-label={t('phone.keyboard')}
-      className={`${style.keyboard} ${unit > MAX_COVERED_UNIT ? style.largeKeys : ''}`}
-    >
-      <div ref={padRef} className="relative" style={{ height: rowHeight * ROWS.length }}>
-        {LETTERS.map((letter) => (
-          <div
-            key={letter}
-            role="button"
-            aria-label={labels?.[letter] ?? letter}
-            data-next={letter === nextKey || undefined}
-            className={style.key}
-            style={{ left: keys[letter].x - unit / 2, top: keys[letter].y - rowHeight / 2, width: unit, height: rowHeight }}
-            onClick={({ timeStamp }) => {
-              if (performance.now() - lastTouchRef.current < CLICK_TIME) return
-              handlersRef.current.onTouch(timeStamp)
-              handlersRef.current.onPress({ letter, key: letter, isFacing: false, isRescued: false }, timeStamp)
-              handlersRef.current.onRelease()
-            }}
-          >
-            <span className={style.cap}>{labels?.[letter] ?? letter}</span>
-            <span className={style.bubble} aria-hidden="true">
-              {labels?.[letter] ?? letter}
-            </span>
-          </div>
-        ))}
-      </div>
-    </section>
-  )
-})
+      const shownKeys = new Map<number, string>()
+      const release = (letter: string) => {
+        if (!Array.from(shownKeys.values()).includes(letter)) getKey(letter)?.classList.remove(style.pressedKey)
+      }
+      const fingers = new Fingers({
+        getWord,
+        getLayout: () => layoutRef.current,
+        onLetter: onPress,
+        onKey(id, letter) {
+          const before = shownKeys.get(id)
+          if (before === letter) return
+          if (before) {
+            shownKeys.delete(id)
+            if (letter) release(before)
+            else window.setTimeout(() => release(before), RELEASE_TIME)
+          }
+          if (!letter) return
+          shownKeys.set(id, letter)
+          getKey(letter)?.classList.add(style.pressedKey)
+        },
+      })
+
+      const toPlace = ({ clientX, clientY }: { clientX: number; clientY: number }): [number, number] => {
+        const { left, top } = pad.getBoundingClientRect()
+        return [clientX - left, clientY - top]
+      }
+      const listen = (type: string, handler: (event: TouchEvent) => void) => {
+        const listener = (event: Event) => {
+          // The page neither scrolls nor zooms under the thumbs.
+          if (event.cancelable) event.preventDefault()
+          handler(event as TouchEvent)
+        }
+        area.addEventListener(type, listener, { passive: false })
+        return () => area.removeEventListener(type, listener)
+      }
+      const stopListening = [
+        listen('touchstart', ({ changedTouches, timeStamp }) => {
+          lastTouchRef.current = performance.now()
+          onTouch(timeStamp)
+          for (const touch of Array.from(changedTouches)) fingers.down(touch.identifier, ...toPlace(touch), timeStamp)
+        }),
+        listen('touchmove', ({ changedTouches }) => {
+          for (const touch of Array.from(changedTouches)) fingers.move(touch.identifier, ...toPlace(touch))
+        }),
+        listen('touchend', ({ changedTouches, timeStamp }) => {
+          for (const touch of Array.from(changedTouches)) fingers.up(touch.identifier, timeStamp)
+          onRelease()
+        }),
+        listen('touchcancel', ({ changedTouches }) => {
+          for (const touch of Array.from(changedTouches)) fingers.cancel(touch.identifier)
+        }),
+      ]
+      // The phone rings, or the user goes to another app. The finger never comes up here.
+      const onHide = () => {
+        if (!document.hidden) return
+        for (const id of Array.from(shownKeys.keys())) fingers.cancel(id)
+        fingers.clear()
+      }
+      document.addEventListener('visibilitychange', onHide)
+      return () => {
+        stopListening.forEach((stop) => stop())
+        document.removeEventListener('visibilitychange', onHide)
+      }
+    }, [])
+
+    // A keyboard that is connected to the phone, or the one of a computer that shows the page for phones.
+    const hasLabelsRef = useRef(false)
+    hasLabelsRef.current = labels !== undefined
+    useEffect(() => {
+      const onKeyDown = (event: KeyboardEvent) => {
+        if (event.metaKey || event.ctrlKey || event.altKey || event.repeat) return
+        const isInControl = (event.target as HTMLElement | null)?.closest?.('input, textarea, [role=dialog]')
+        if (isInControl) return
+        // The labels are for the places of the keys. Shift gives another letter there.
+        const hangul = hasLabelsRef.current ? readHangulKey(event) : undefined
+        const letter = hangul ? keyOfHangul(hangul) : /^[a-z]$/i.test(event.key) ? event.key.toLowerCase() : undefined
+        if (!letter) return
+        handlersRef.current.onTouch(event.timeStamp)
+        handlersRef.current.onPress(
+          { letter, key: letter.toLowerCase(), isFacing: false, isRescued: false, isHardware: true },
+          event.timeStamp,
+        )
+        handlersRef.current.onRelease()
+      }
+      window.addEventListener('keydown', onKeyDown)
+      return () => window.removeEventListener('keydown', onKeyDown)
+    }, [])
+
+    const { unit, rowHeight, keys } = layout
+    return (
+      <section
+        ref={areaRef}
+        aria-label={t('phone.keyboard')}
+        className={`${style.keyboard} ${unit > MAX_COVERED_UNIT ? style.largeKeys : ''}`}
+      >
+        <div ref={padRef} className="relative" style={{ height: rowHeight * ROWS.length }}>
+          {LETTERS.map((letter) => {
+            const label = (letter === nextKey && nextLabel) || (labels?.[letter] ?? letter)
+            return (
+              <div
+                key={letter}
+                role="button"
+                aria-label={label}
+                data-next={letter === nextKey || undefined}
+                data-twice={letter === nextKey ? twice : undefined}
+                className={style.key}
+                style={{ left: keys[letter].x - unit / 2, top: keys[letter].y - rowHeight / 2, width: unit, height: rowHeight }}
+                onClick={({ timeStamp }) => {
+                  if (performance.now() - lastTouchRef.current < CLICK_TIME) return
+                  handlersRef.current.onTouch(timeStamp)
+                  handlersRef.current.onPress({ letter, key: letter, isFacing: false, isRescued: false }, timeStamp)
+                  handlersRef.current.onRelease()
+                }}
+              >
+                <span className={style.cap}>{label}</span>
+                <span className={style.bubble} aria-hidden="true">
+                  {label}
+                </span>
+              </div>
+            )
+          })}
+        </div>
+      </section>
+    )
+  },
+)
 
 Keyboard.displayName = 'Keyboard'
 

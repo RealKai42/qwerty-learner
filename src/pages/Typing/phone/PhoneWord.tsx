@@ -2,7 +2,7 @@ import type { WordTyping } from './WordTyping'
 import { isKeyLetter } from './WordTyping'
 import style from './index.module.css'
 import { canMove } from '@/components/ui/motion'
-import { hasHangul } from '@/utils/hangul'
+import { hasHangul, isHangul } from '@/utils/hangul'
 import { memo, useLayoutEffect, useRef } from 'react'
 
 const MAX_SIZE = 46
@@ -86,7 +86,7 @@ function PhoneWord({ typing, width, scale, isPeeking, wrong, shakeCount, onPeek 
               const letter = isWrong && !isVisible ? wrong.letter : isVisible ? char : (isHalf && typing.drawn) || '_'
               const look = isWrong ? style.wrong : isTyped ? style.typed : isHalf && (isVisible || typing.drawn) ? style.half : ''
               return (
-                <span key={index} data-index={index} className={`${style.letter} ${look}`}>
+                <span key={index} data-index={index} className={`${style.letter} ${isHangul(char) ? style.hangul : ''} ${look}`}>
                   {letter === ' ' ? '\u00a0' : letter}
                 </span>
               )

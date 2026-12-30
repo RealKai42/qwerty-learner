@@ -6,17 +6,23 @@ import { kanaReading } from '@/utils/kana'
 import { hasVoice, speakText, stopSpeaking, unlockVoice } from '@/utils/systemVoice'
 import { Howl } from 'howler'
 import { useAtomValue } from 'jotai'
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
 const pronunciationApi = 'https://dict.youdao.com/dictvoice?audio='
 
 /** Youdao has only some of the words of these languages. A voice of the system reads the others. */
 const VOICE_LOCALES: Partial<Record<Exclude<PronunciationType, false>, string>> = { de: 'de-DE', ko: 'ko-KR' }
 
+/** When a voice could not read a word, for each language. */
+const voiceFailedAt = new Map<string, number>()
+/** A voice that has just failed is not asked again for this long, in milliseconds. Every word would wait for it in silence. */
+const VOICE_REST = 60_000
+
 /** The voice that can read words of this type when Youdao has no sound. */
 const getVoiceLocale = (type: PronunciationType) => {
   const locale = type && VOICE_LOCALES[type]
-  return locale && hasVoice(locale) !== false ? locale : undefined
+  if (!locale || hasVoice(locale) === false) return undefined
+  return Date.now() - (voiceFailedAt.get(locale) ?? -Infinity) > VOICE_REST ? locale : undefined
 }
 
 /** In German dictionaries, "der/die Bekannte" and "mit etw. vertraut sein". */
@@ -55,6 +61,10 @@ function spokenWord(word: string): string {
     .replace(/ ([!?])/g, '$1')
     .trim()
 }
+
+/** A German noun without its article. Youdao has "Tisch" more often than "der Tisch". */
+const withoutArticle = (word: string, type: PronunciationType) =>
+  type === 'de' ? readGerman(word).replace(/^(?:der|die|das) (?=\p{Lu})/u, '') : word
 
 type VoiceOptions = Omit<Parameters<typeof speakText>[1], 'locale'>
 
@@ -123,8 +133,19 @@ const isAboutToPlay = (howl: Howl) => (howl as unknown as { _playLock: boolean }
 /** Words that Youdao does not have, and that a voice reads. Asking for them again would only take time. */
 const missingSounds = new Set<string>()
 
-function createSound(src: string): Howl {
-  return new Howl({ src: [src], html5: true, format: ['mp3'], preload: !missingSounds.has(src) })
+/** The sound to begin with, and the one to try when Youdao does not have it. `whole` is the one with the article, once it is known to be missing. */
+function chooseSounds(word: string, type: PronunciationType, notation?: string): { src: string; fallback: string; whole?: string } {
+  const src = generateWordSoundSrc(word, type, notation)
+  // Youdao has らけっと but not ラケット. Retry a rejected notation as romaji.
+  const other = generateWordSoundSrc(withoutArticle(word, type), type)
+  const fallback = other === src ? '' : other
+  // A voice reads all of it.
+  if (fallback && missingSounds.has(src) && !getVoiceLocale(type)) return { src: fallback, fallback: '', whole: src }
+  return { src, fallback }
+}
+
+function createSound(src: string, isMissing = false): Howl {
+  return new Howl({ src: [src], html5: true, format: ['mp3'], preload: !isMissing })
 }
 
 /**
@@ -138,7 +159,7 @@ function discardPreloadedSound() {
   preloaded = null
 }
 
-function preloadSound(src: string, isForVoice: boolean) {
+function preloadSound({ src, fallback }: { src: string; fallback: string }, isForVoice: boolean) {
   if (preloaded?.src === src || missingSounds.has(src)) return
   discardPreloadedSound()
 
@@ -146,8 +167,10 @@ function preloadSound(src: string, isForVoice: boolean) {
   preloaded = { src, howl }
   // The word loads a failed sound again by itself, and handles the error.
   howl.once('loaderror', () => {
-    if (isForVoice) missingSounds.add(src)
-    if (preloaded?.howl === howl) discardPreloadedSound()
+    if (isForVoice || fallback) missingSounds.add(src)
+    if (preloaded?.howl !== howl) return
+    discardPreloadedSound()
+    if (fallback && !isForVoice) preloadSound({ src: fallback, fallback: '' }, false)
   })
 }
 
@@ -180,11 +203,13 @@ export default function usePronunciationSound(
   loopRef.current = loop
   const [isPlaying, setIsPlaying] = useState(false)
 
-  // Youdao has らけっと but not ラケット. Retry a rejected notation as romaji.
   const [rejectedSrc, setRejectedSrc] = useState('')
   const [failedSrc, setFailedSrc] = useState('')
-  const notationSrc = generateWordSoundSrc(word, type, notation)
-  const src = notationSrc === rejectedSrc ? generateWordSoundSrc(word, type) : notationSrc
+  // Chosen once for each word: what is known about the sounds changes while it is on show.
+  const sounds = useMemo(() => chooseSounds(word, type, notation), [word, type, notation])
+  const src = sounds.fallback && sounds.src === rejectedSrc ? sounds.fallback : sounds.src
+  /** The next sound to try, or nothing when this is the last one. */
+  const fallback = src === sounds.src ? sounds.fallback : ''
 
   const [sound, setSound] = useState<Howl | null>(null)
   /** Read the word as soon as its sound is there. */
@@ -215,6 +240,15 @@ export default function usePronunciationSound(
       readingRef.current = null
       setIsPlaying(false)
     }
+    const onFailure = () => {
+      onStopped()
+      missingSoundRef.current = null
+      const locale = type && VOICE_LOCALES[type]
+      if (locale) voiceFailedAt.set(locale, Date.now())
+      if (fallback) return setRejectedSrc(src)
+      missingSounds.delete(src)
+      setFailedSrc(src)
+    }
     const hasFound = speakWord(word, type, {
       volume,
       rate,
@@ -226,15 +260,10 @@ export default function usePronunciationSound(
         onStopped()
         if (loopRef.current) speak()
       },
-      onFailure: () => {
-        onStopped()
-        missingSoundRef.current = null
-        missingSounds.delete(src)
-        setFailedSrc(src)
-      },
+      onFailure,
       onStop: onStopped,
     })
-    if (!hasFound) onStopped()
+    if (!hasFound) onFailure()
   })
 
   // Every word gets its sound at once. Waiting for the first one to load would leave
@@ -242,7 +271,8 @@ export default function usePronunciationSound(
   useEffect(() => {
     if (!src) return
 
-    const howl = (canUsePreloaded && takePreloadedSound(src)) || createSound(src)
+    const isMissing = missingSounds.has(src) && getVoiceLocale(type) !== undefined
+    const howl = (canUsePreloaded && takePreloadedSound(src)) || createSound(src, isMissing)
     const onStopped = () => setIsPlaying(false)
     howl.on('play', () => {
       if (isUnwantedRef.current) stopAndPlayIfWanted()
@@ -263,7 +293,7 @@ export default function usePronunciationSound(
     })
     isWantedRef.current = false
     isUnwantedRef.current = false
-    missingSoundRef.current = missingSounds.has(src) ? howl : null
+    missingSoundRef.current = isMissing ? howl : null
     const playIfWanted = () => {
       if (!isWantedRef.current || isUnwantedRef.current || !isReadyToPlay(howl)) return
       isWantedRef.current = false
@@ -293,7 +323,10 @@ export default function usePronunciationSound(
         return
       }
       setFailedSrc(src)
-      if (src === notationSrc) setRejectedSrc(src)
+      if (fallback) setRejectedSrc(src)
+      // The next time, a German noun begins without its article. When nothing can be loaded, that says nothing about the noun.
+      if (fallback && type === 'de') missingSounds.add(src)
+      else if (!fallback) missingSounds.delete(sounds.whole ?? sounds.src)
     })
     // A preloaded sound does not report that again.
     if (howl.state() === 'loaded') setFailedSrc('')
@@ -381,12 +414,17 @@ export function usePreloadPronunciationSound(word: string | undefined, notation:
   const pronunciationConfig = useAtomValue(pronunciationConfigAtom)
   const isOpen = useAtomValue(pronunciationIsOpenAtom)
   const src = word && isOpen ? generateWordSoundSrc(word, pronunciationConfig.type, notation) : ''
+  const getSounds = useStableCallback(() => {
+    const sounds = chooseSounds(word ?? '', pronunciationConfig.type, notation)
+    // The romaji of a Japanese word is only seldom needed.
+    return pronunciationConfig.type === 'de' ? sounds : { ...sounds, fallback: '' }
+  })
 
   // When the word changes, the word itself takes its sound first: effects of children run before this one.
   useEffect(() => {
     if (!src) discardPreloadedSound()
-    else if (isTyping) preloadSound(src, getVoiceLocale(pronunciationConfig.type) !== undefined)
-  }, [src, isTyping, pronunciationConfig.type])
+    else if (isTyping) preloadSound(getSounds(), getVoiceLocale(pronunciationConfig.type) !== undefined)
+  }, [src, isTyping, pronunciationConfig.type, getSounds])
 
   useEffect(() => discardPreloadedSound, [])
 }

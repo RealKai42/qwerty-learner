@@ -995,7 +995,8 @@
     "imeTip": "Turn off your input method (IME). That input was ignored and does not count as a mistake.",
     "hideKeyboard": "Hide keyboard",
     "showKeyboard": "Show keyboard",
-    "accentNote": "Mind the {{letters}}"
+    "accentNote": "Mind the {{letters}}",
+    "letterTip": "For {{letter}}, type {{keys}}"
   },
   "hotkeys": {
     "title": "Practice page shortcuts",

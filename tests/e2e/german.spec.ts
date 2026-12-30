@@ -223,3 +223,84 @@ test('the lists of words use the voice too, and a missing word is asked for only
   await page.getByRole('button', { name: /发音/ }).first().click()
   await expect.poll(() => spoken(page)).toEqual(['de-DE Straße'])
 })
+
+/** A dictionary service with these sounds only. */
+async function serveSounds(page: Page, names: string[]) {
+  const asked: string[] = []
+  await page.route('https://dict.youdao.com/**', (route) => {
+    const name = new URL(route.request().url()).searchParams.get('audio') ?? ''
+    asked.push(name)
+    return names.includes(name)
+      ? route.fulfill({ path: 'public/sounds/correct.wav', contentType: 'audio/wav' })
+      : route.fulfill({ status: 500 })
+  })
+  return asked
+}
+const played = (page: Page) => page.evaluate(() => (window as Window & { __pronPlays?: string[] }).__pronPlays)
+const NOUNS = ['der Tisch', 'die Lampe', 'das Haus', 'der Stuhl'].map((name) => ({ name, trans: [`释义 ${name}`] }))
+
+test('without a German voice, a noun is read without its article when the service does not have both', async ({ page }) => {
+  await page.addInitScript(() => {
+    const synth: SpeechSynthesis = Object.getPrototypeOf(window.speechSynthesis)
+    synth.getVoices = () => [{ name: 'en', lang: 'en-US', voiceURI: 'en', localService: true, default: true }]
+  })
+  const asked = await serveSounds(page, ['Tisch', 'die Lampe', 'Haus'])
+  await open(page, false, NOUNS)
+  await expect.poll(() => played(page)).toEqual(['Tisch'])
+  // The next word has loaded in the meantime.
+  await expect.poll(() => asked).toContain('die Lampe')
+  await page.keyboard.type('der Tisch')
+  await expect.poll(() => played(page)).toEqual(['Tisch', 'die Lampe'])
+  await expect.poll(() => asked).toContain('Haus')
+  await page.keyboard.type('die Lampe')
+  await expect.poll(() => played(page)).toEqual(['Tisch', 'die Lampe', 'Haus'])
+  expect(asked.filter((name) => name === 'Haus')).toHaveLength(1)
+  // Most of the words would have no sound at all.
+  await expect(page.getByRole('button', { name: /^听写/ })).toHaveCount(0)
+})
+
+test('a German voice reads the whole noun, and the noun alone comes only when the voice fails', async ({ page }) => {
+  await useVoices(page, 'de-DE')
+  await serveSounds(page, ['Tisch', 'Lampe'])
+  await open(page, false, NOUNS)
+  await expect.poll(() => spoken(page)).toEqual(['de-DE der Tisch'])
+  await expect(page.getByRole('button', { name: /^听写/ })).toBeVisible()
+  await page.evaluate(() => {
+    const synth: SpeechSynthesis = Object.getPrototypeOf(window.speechSynthesis)
+    synth.speak = (utterance) => void setTimeout(() => utterance.onerror?.({ error: 'synthesis-failed' } as SpeechSynthesisErrorEvent), 10)
+  })
+  await page.keyboard.type('der Tisch')
+  await word(page, 'die Lampe')
+  await expect.poll(() => played(page)).toEqual(['Lampe'])
+})
+
+test('the first ß on show says how it is typed, until it has been typed once', async ({ page }) => {
+  const words = ['Straße', 'Fuß', 'grün', 'schön'].map((name) => ({ name, trans: [`释义 ${name}`] }))
+  await open(page, false, words)
+  await expect(page.getByText('ß 可以打 ss')).toBeVisible()
+  await page.keyboard.type('Stras')
+  await expect(page.getByText('ß 可以打 ss')).toBeVisible()
+  await page.keyboard.type('se')
+  await word(page, 'Fuß')
+  await expect(page.getByText('ß 可以打 ss')).toBeHidden()
+  await page.keyboard.type('Fuss')
+  await word(page, 'grün')
+  // An umlaut speaks for itself, unless somebody looks for its key.
+  await expect(page.getByText(/可以打/)).toBeHidden()
+  await page.keyboard.type('gr')
+  await typeMistake(page, 'y')
+  await expect(page.getByText('ü 可以打 u')).toBeVisible()
+  await page.keyboard.type('grun')
+  await word(page, 'schön')
+  await expect(page.getByText(/可以打/)).toBeHidden()
+  await page.reload()
+  await word(page, 'schön')
+  expect(await page.evaluate(() => localStorage.getItem('knownLetterKeys'))).toBe('["ß","ü"]')
+})
+
+test('from memory, no tip gives a letter away', async ({ page }) => {
+  await open(page, true, [{ name: 'Straße', trans: ['街'] }, ...WORDS])
+  await page.keyboard.type('Stra')
+  await typeMistake(page, 'x')
+  await expect(page.getByText(/可以打/)).toBeHidden()
+})

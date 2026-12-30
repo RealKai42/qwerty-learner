@@ -7,7 +7,8 @@ import { useTranslation } from 'react-i18next'
 import IconKeyboard from '~icons/tabler/keyboard'
 
 const ROWS = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm']
-const KEY = 'relative flex h-9 w-9 items-center justify-center rounded-md text-[15px] leading-none [@media(max-height:760px)]:h-8'
+const KEY =
+  'relative flex h-9 w-9 items-center justify-center rounded-md text-[15px] leading-none [@media(max-height:760px)]:h-8 [@media(max-height:640px)]:h-7 [@media(max-height:640px)]:w-7 [@media(max-height:640px)]:text-sm'
 const NEXT_KEY = 'bg-primary text-primary-foreground'
 const OTHER_KEY = 'key-cap text-secondary-foreground'
 
@@ -22,13 +23,16 @@ function LetterKeyboard({ nextKey }: LetterKeyboardProps) {
   const [isShown, setIsShown] = useAtom(isShowKeyboardAtom)
   const isShifted = nextKey !== undefined && nextKey !== nextKey.toLowerCase()
 
-  // In a low window, the word and its meaning need the room.
   return (
-    <div className="flex flex-col items-center [@media(max-height:640px)]:hidden">
+    <div className="flex flex-col items-center">
       {isShown && (
-        <div aria-hidden="true" data-testid="letter-keyboard" className="mb-1 flex flex-col items-center gap-1.5 select-none">
+        <div
+          aria-hidden="true"
+          data-testid="letter-keyboard"
+          className="mb-1 flex flex-col items-center gap-1.5 select-none [@media(max-height:640px)]:mb-0 [@media(max-height:640px)]:gap-1"
+        >
           {ROWS.map((row, index) => (
-            <div key={row} className="flex gap-1.5">
+            <div key={row} className="flex gap-1.5 [@media(max-height:640px)]:gap-1">
               {index === 2 && <span className={`${KEY} w-13! text-xs! ${isShifted ? NEXT_KEY : OTHER_KEY}`}>Shift</span>}
               {row.split('').map((key) => {
                 const isNext = nextKey?.toLowerCase() === key
@@ -44,7 +48,10 @@ function LetterKeyboard({ nextKey }: LetterKeyboardProps) {
               {index === 2 && <span className="w-13" />}
             </div>
           ))}
-          <span data-next={nextKey === ' ' || undefined} className={`${KEY} h-6! w-52! ${nextKey === ' ' ? NEXT_KEY : OTHER_KEY}`} />
+          <span
+            data-next={nextKey === ' ' || undefined}
+            className={`${KEY} h-6! w-52! [@media(max-height:640px)]:h-3! ${nextKey === ' ' ? NEXT_KEY : OTHER_KEY}`}
+          />
         </div>
       )}
       <Button
@@ -56,7 +63,7 @@ function LetterKeyboard({ nextKey }: LetterKeyboardProps) {
           setIsShown(!isShown)
           currentTarget.blur()
         }}
-        className="h-8 gap-1.5 px-2 text-xs text-muted-foreground"
+        className="h-8 gap-1.5 px-2 text-xs text-muted-foreground [@media(max-height:640px)]:h-6"
       >
         <IconKeyboard className="h-4 w-4" />
         {t(isShown ? 'practice.hideKeyboard' : 'practice.showKeyboard')}

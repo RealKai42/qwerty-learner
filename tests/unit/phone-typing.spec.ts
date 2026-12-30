@@ -3,6 +3,7 @@ import { Fingers } from '@/pages/Typing/phone/Fingers'
 import type { TypeResult } from '@/pages/Typing/phone/WordTyping'
 import { WordTyping, createRhythm } from '@/pages/Typing/phone/WordTyping'
 import { createLayout, isNeighbour, isWithin, keyAt, learnShift } from '@/pages/Typing/phone/keyLayout'
+import { matchRomajiInput } from '@/utils/kana'
 import { expect, test } from '@playwright/test'
 import { readFileSync } from 'node:fs'
 
@@ -443,4 +444,58 @@ test('Korean words are typed with the Latin keys of their letters, and a double 
   user.type('dur')
   user.type('rhk')
   expect(user.words.map(({ isDone, wrongCount }) => [isDone, wrongCount])).toEqual(Array.from({ length: 4 }, () => [true, 0]))
+})
+
+/** The romaji of these words, typed one after another. Returns the mistakes. */
+function practiseRomaji(words: { name: string; notation: string }[], keys: string[], gap = 200) {
+  const rhythm = createRhythm()
+  let now = 1000
+  let index = 0
+  const typings = words.map(
+    ({ name, notation }) =>
+      new WordTyping(name, true, rhythm, undefined, undefined, (input) => matchRomajiInput(name, input, true, notation)),
+  )
+  for (const key of keys.join('')) {
+    now += gap
+    const result = typings[index].type(key, now)
+    if ('isDone' in result && result.isDone && index < words.length - 1) index++
+  }
+  return { typings, index }
+}
+
+test('Japanese words take every spelling that a computer takes', () => {
+  const words = [
+    { name: 'tsuki', notation: '月(つき)' },
+    { name: "kin'youbi", notation: '金曜日(きんようび)' },
+    { name: 'shinbun', notation: '新聞(しんぶん)' },
+    { name: 'ko-hi-', notation: 'コーヒー' },
+    { name: 'hanaji', notation: '鼻血(はなぢ)' },
+    { name: 'yama', notation: '山(やま)' },
+  ]
+  for (const keys of [
+    ['tsuki', 'kinyoubi', 'shinbun', 'kohi', 'hanaji', 'yama'],
+    ['tuki', 'kinnyoubi', 'sinbunn', 'koohii', 'hanadi', 'yama'],
+  ]) {
+    const { typings } = practiseRomaji(words, keys)
+    expect(typings.map(({ wrongCount }) => wrongCount)).toEqual(words.map(() => 0))
+    expect(typings.every(({ isDone }) => isDone)).toBe(true)
+    for (const { times, text } of typings) expect(times).toHaveLength(text.length)
+  }
+})
+
+test('after a mistake, a Japanese word goes back to its own spelling', () => {
+  const { typings } = practiseRomaji([{ name: 'tsukue', notation: '机(つくえ)' }], ['tukx'])
+  expect(typings[0].text).toBe('tsukue')
+  // The k was the third letter of its own spelling, and the wrong one came after it.
+  expect(typings[0].mistakes).toEqual({ 4: ['x'] })
+  expect(typings[0].at).toBe(0)
+})
+
+test('the second press of a double Korean letter is told apart from the first', () => {
+  const typing = new WordTyping('꽃', true)
+  expect(typing.dueHangul).toEqual({ letter: 'ㄲ', isTwice: true, isAgain: false })
+  typing.type('r', 1000)
+  expect(typing.dueHangul).toEqual({ letter: 'ㄲ', isTwice: true, isAgain: true })
+  typing.type('r', 1200)
+  expect(typing.dueHangul).toEqual({ letter: 'ㅗ', isTwice: false, isAgain: false })
 })

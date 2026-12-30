@@ -28,3 +28,26 @@ test('shows the Kunrei spelling and still accepts Hepburn', async ({ page }) => 
   await page.keyboard.type('konnichiha', { delay: 60 })
   await expect.poll(() => readWord(page)).toBe('konbanha')
 })
+
+test('the keys of a Japanese input method count: a minus for ー, di for ぢ, and nn at the end', async ({ page }) => {
+  const words = [
+    { name: 'karee', notation: 'カレー' },
+    { name: 'hanaji', notation: '鼻血(はなぢ)' },
+    { name: 'shinbun', notation: '新聞(しんぶん)' },
+    { name: 'mizu', notation: '水(みず)' },
+    { name: 'yama', notation: '山(やま)' },
+  ].map((word) => ({ ...word, trans: [`释义 ${word.name}`] }))
+  await page.route('**/dicts/**', (route) => route.fulfill({ json: words }))
+  await page.addInitScript(() => localStorage.setItem('currentDict', JSON.stringify('japanese001')))
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('karee')
+  await page.keyboard.press('Enter')
+  await page.keyboard.type('kare-', { delay: 40 })
+  await expect.poll(() => readWord(page)).toBe('hanaji')
+  await page.keyboard.type('hanadi', { delay: 40 })
+  await expect.poll(() => readWord(page)).toBe('shinbun')
+  await page.keyboard.type('sinbunn', { delay: 40 })
+  await expect.poll(() => readWord(page)).toBe('mizu')
+  await page.keyboard.type('mizu', { delay: 40 })
+  await expect.poll(() => readWord(page)).toBe('yama')
+})
