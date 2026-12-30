@@ -516,6 +516,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
               version={version}
               width={wordWidth}
               scale={wordScale}
+              isOneLine={isNotationBeside}
               isPeeking={isPeeking}
               isLetterCountHidden={isLetterCountHidden}
               wrong={wrong}

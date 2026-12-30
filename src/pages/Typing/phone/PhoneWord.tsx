@@ -16,11 +16,12 @@ const LETTER_WIDTH = 0.66
 const SIDE = 14
 
 /** One line has the same height for every word, so that nothing below it moves. */
-function toSize(text: string, width: number, scale: number): { fontSize: number; lineHeight: string | number } {
+function toSize(text: string, width: number, scale: number, isOneLine: boolean): { fontSize: number; lineHeight: string | number } {
   const room = width - SIDE * 2
   const toFit = (length: number) => room / (length * LETTER_WIDTH)
   const single = toFit(text.length)
-  if (single >= MIN_SINGLE_LINE_SIZE) return { fontSize: Math.min(MAX_SIZE * scale, single), lineHeight: `${MAX_SIZE * scale * 1.25}px` }
+  if (isOneLine || single >= MIN_SINGLE_LINE_SIZE)
+    return { fontSize: Math.min(MAX_SIZE * scale, Math.max(MIN_SIZE, single)), lineHeight: `${MAX_SIZE * scale * 1.25}px` }
   const longest = Math.max(...text.split(' ').map((part) => part.length))
   return { fontSize: Math.min((text.length > LONG_TEXT_LENGTH ? 22 : 30) * scale, Math.max(MIN_SIZE, toFit(longest))), lineHeight: 1.25 }
 }
@@ -39,6 +40,8 @@ type PhoneWordProps = {
   width: number
   /** The size that the user has set, for a usual size of 1. */
   scale: number
+  /** Beside its own writing, there is no room for a second line, and a long phrase is smaller instead. */
+  isOneLine?: boolean
   isPeeking: boolean
   /** A line takes the place of the letters that are not typed yet. */
   isLetterCountHidden: boolean
@@ -49,7 +52,7 @@ type PhoneWordProps = {
   onPeek: (isPeeking: boolean) => void
 }
 
-function PhoneWord({ typing, width, scale, isPeeking, isLetterCountHidden, wrong, shakeCount, onPeek }: PhoneWordProps) {
+function PhoneWord({ typing, width, scale, isOneLine = false, isPeeking, isLetterCountHidden, wrong, shakeCount, onPeek }: PhoneWordProps) {
   const { text, at } = typing
   const ref = useRef<HTMLDivElement>(null)
 
@@ -72,7 +75,11 @@ function PhoneWord({ typing, width, scale, isPeeking, isLetterCountHidden, wrong
       data-testid="phone-word"
       data-keep-clear
       className={`shrink-0 font-mono text-secondary-foreground ${isOnLine ? `mx-auto w-fit max-w-[calc(100%-1.5rem)] text-left ${style.line}` : 'mx-3 text-center'}`}
-      style={isOnLine ? { ...toSize(`${drawnText}_`.padEnd(LINE_LENGTH, '_'), width, scale), ...LINE } : toSize(text, width, scale)}
+      style={
+        isOnLine
+          ? { ...toSize(`${drawnText}_`.padEnd(LINE_LENGTH, '_'), width, scale, isOneLine), ...LINE }
+          : toSize(text, width, scale, isOneLine)
+      }
       onPointerDown={() => onPeek(true)}
       onPointerUp={() => onPeek(false)}
       onPointerCancel={() => onPeek(false)}
