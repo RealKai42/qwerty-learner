@@ -16,6 +16,13 @@ const readGerman = (word: string) =>
     .replace(/^(der|die|das)\/(?:der|die|das) /, '$1 ')
     .replace(/(?:etw|jm|jmdm|jn|jmdn)\./g, (short) => GERMAN_SHORT_FORMS[short])
 
+/** French and Spanish nouns come with their article, and Youdao has many of them only without it. */
+const ARTICLES: Partial<Record<Exclude<PronunciationType, false>, RegExp>> = {
+  fr: /^(?:(?:les?|la|une?) |l['’])/i,
+  es: /^(?:el|la|los|las|una?) /i,
+}
+export const withoutArticle = (word: string, type: PronunciationType) => word.replace((type && ARTICLES[type]) || /^$/, '')
+
 /** What is read of a word. */
 export function toSpoken(word: string, type: PronunciationType): string {
   // Youdao rejects a slash, as in television/TV. Read the first spelling. The headword on screen is unchanged.
@@ -31,7 +38,7 @@ function spokenWord(word: string): string {
   const withoutLooseQuotes = withoutMarks.replace(/['‘’]+/g, (marks, offset, text) => {
     const before = text[offset - 1] ?? ''
     const after = text[offset + marks.length] ?? ''
-    if (/[A-Za-z]/.test(before) && /[A-Za-z]/.test(after)) return marks
+    if (/\p{L}/u.test(before) && /\p{L}/u.test(after)) return marks
     return ''
   })
   // Youdao rejects a space before ! or ?. "goodbye !" and "Auf Wiedersehen !"

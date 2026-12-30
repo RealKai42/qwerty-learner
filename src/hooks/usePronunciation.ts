@@ -3,7 +3,7 @@ import { pronunciationConfigAtom, pronunciationIsOpenAtom } from '@/store'
 import type { PronunciationType } from '@/typings'
 import { toEnglishAccent } from '@/utils/englishAccent'
 import { kanaReading } from '@/utils/kana'
-import { toGermanSoundFile, toSpoken } from '@/utils/spokenWord'
+import { toGermanSoundFile, toSpoken, withoutArticle } from '@/utils/spokenWord'
 import { hasVoice, speakText, stopSpeaking, unlockVoice } from '@/utils/systemVoice'
 import { Howl } from 'howler'
 import { useAtomValue } from 'jotai'
@@ -12,7 +12,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 const pronunciationApi = 'https://dict.youdao.com/dictvoice?audio='
 
 /** Youdao has only some of the words of these languages. A voice of the system reads the others. */
-const VOICE_LOCALES: Partial<Record<Exclude<PronunciationType, false>, string>> = { de: 'de-DE', ko: 'ko-KR' }
+const VOICE_LOCALES: Partial<Record<Exclude<PronunciationType, false>, string>> = { de: 'de-DE', fr: 'fr-FR', es: 'es-ES', ko: 'ko-KR' }
 
 /** The voice that can read words of this type when Youdao has no sound. */
 const getVoiceLocale = (type: PronunciationType) => {
@@ -51,6 +51,10 @@ export function generateWordSoundSrc(word: string, pronunciation: Exclude<Pronun
       return `${pronunciationApi}${spoken}&le=jap`
     case 'de':
       return `${pronunciationApi}${spoken}&le=de`
+    case 'fr':
+      return `${pronunciationApi}${spoken}&le=fr`
+    case 'es':
+      return `${pronunciationApi}${spoken}&le=es`
     case 'hapin':
     case 'kk':
       return `${pronunciationApi}${spoken}&le=ru` // 有道不支持哈萨克语, 暂时用俄语发音兜底
@@ -103,9 +107,10 @@ function chooseSounds(word: string, type: PronunciationType, notation?: string):
     const own = `${import.meta.env.BASE_URL}sounds/de/${toGermanSoundFile(toSpoken(word, type))}`
     return missingSounds.has(src) ? { src: own, fallback: '', replaced: src } : { src, fallback: own, replaced: src }
   }
-  // Youdao has らけっと but not ラケット. Retry a rejected notation as romaji.
-  const romaji = generateWordSoundSrc(word, type)
-  return { src, fallback: romaji === src ? '' : romaji }
+  // Youdao has らけっと but not ラケット. Retry a rejected notation as romaji. It also has livre but not every le livre.
+  const simpler = generateWordSoundSrc(withoutArticle(word, type), type)
+  if (simpler === src) return { src, fallback: '' }
+  return missingSounds.has(src) && type !== 'romaji' ? { src: simpler, fallback: '' } : { src, fallback: simpler }
 }
 
 function createSound(src: string, isMissing = false): Howl {
@@ -395,7 +400,7 @@ export function usePreloadPronunciationSound(word: string | undefined, notation:
   const getSounds = useStableCallback(() => {
     const sounds = chooseSounds(word ?? '', pronunciationConfig.type, notation)
     // The romaji of a Japanese word is only seldom needed.
-    return pronunciationConfig.type === 'de' ? sounds : { ...sounds, fallback: '' }
+    return pronunciationConfig.type === 'romaji' ? { ...sounds, fallback: '' } : sounds
   })
 
   // When the word changes, the word itself takes its sound first: effects of children run before this one.

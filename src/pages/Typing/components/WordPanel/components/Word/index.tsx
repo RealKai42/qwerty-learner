@@ -55,7 +55,7 @@ import { keyOfHangul, splitHangul } from '@/utils/hangul'
 import { formatHotkey, isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { readImePunctuation } from '@/utils/inputMethod'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
-import { NO_OPEN_KEYS, drawTyped, hasLetterKeys, readLetterKey } from '@/utils/letterKeys'
+import { NO_OPEN_KEYS, drawTyped, hasLatinAccents, hasLetterKeys, readLetterKey } from '@/utils/letterKeys'
 import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
@@ -181,7 +181,7 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
   const imeTipTimerRef = useRef<number>()
   // These languages are typed in Latin or ASCII. A CJK IME character is noise
   // unless the word itself asks for that character. Chinese and Japanese answers are not in this set.
-  const guardImeNoise = currentLanguage === 'en' || currentLanguage === 'de' || currentLanguage === 'romaji' || currentLanguage === 'code'
+  const guardImeNoise = ['en', 'romaji', 'code'].includes(currentLanguage) || hasLatinAccents(currentLanguage)
 
   const showImeTipForAWhile = useCallback(() => {
     setShowImeTip(true)

@@ -73,7 +73,7 @@ const UNTYPEABLE = {
   'medical-english': ['cystathionine β-synthase'],
 }
 /** Practice stops at a character that no key gives. Letters with an accent are on the keyboards of their languages. The app replaces "…". */
-const hasKey = (character) => /^[ -~ß…]$/.test(character) || /^[a-z][\u0300-\u036f]+$/i.test(character.normalize('NFD'))
+const hasKey = (character) => /^[ -~ßœæŒÆ…]$/.test(character) || /^[a-z][\u0300-\u036f]+$/i.test(character.normalize('NFD'))
 /** Syllables of Korean, which are typed letter by letter. */
 const isHangul = (character) => /^[\uac00-\ud7a3]$/.test(character)
 const checkKeys = (position, { id, language }, { name }) => {

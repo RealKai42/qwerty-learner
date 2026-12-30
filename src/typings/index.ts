@@ -2,10 +2,10 @@ import type { ChapterStats } from '@/pages/Typing/store/type'
 
 export * from './resource'
 
-export type PronunciationType = 'us' | 'uk' | 'romaji' | 'zh' | 'ja' | 'de' | 'hapin' | 'kk' | 'id' | 'ko'
-export type PhoneticType = 'us' | 'uk' | 'romaji' | 'zh' | 'ja' | 'de' | 'hapin' | 'kk' | 'id' | 'ko'
-export type LanguageType = 'en' | 'romaji' | 'zh' | 'ja' | 'code' | 'de' | 'kk' | 'hapin' | 'id' | 'ko'
-export type LanguageCategoryType = 'en' | 'ja' | 'de' | 'code' | 'kk' | 'id' | 'ko'
+export type PronunciationType = 'us' | 'uk' | 'romaji' | 'zh' | 'ja' | 'de' | 'fr' | 'es' | 'hapin' | 'kk' | 'id' | 'ko'
+export type PhoneticType = 'us' | 'uk' | 'romaji' | 'zh' | 'ja' | 'de' | 'fr' | 'es' | 'hapin' | 'kk' | 'id' | 'ko'
+export type LanguageType = 'en' | 'romaji' | 'zh' | 'ja' | 'code' | 'de' | 'fr' | 'es' | 'kk' | 'hapin' | 'id' | 'ko'
+export type LanguageCategoryType = 'en' | 'ja' | 'de' | 'fr' | 'es' | 'code' | 'kk' | 'id' | 'ko'
 
 type Pronunciation2PhoneticMap = Record<PronunciationType, PhoneticType>
 
@@ -16,6 +16,8 @@ export const PRONUNCIATION_PHONETIC_MAP: Pronunciation2PhoneticMap = {
   zh: 'zh',
   ja: 'ja',
   de: 'de',
+  fr: 'fr',
+  es: 'es',
   hapin: 'hapin',
   kk: 'kk',
   id: 'id',

@@ -50,6 +50,7 @@ import { hasPeekedOnPhoneAtom } from '@/store/phoneAtom'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import type { Word } from '@/typings'
 import { HANGUL_KEYS } from '@/utils/hangul'
+import { hasLatinAccents } from '@/utils/letterKeys'
 import { getPlainWord, getWrittenWord, hasOwnWriting } from '@/utils/writtenWord'
 import { useAtom, useAtomValue } from 'jotai'
 import { useContext, useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react'
@@ -525,7 +526,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
             )}
             <PhoneWord
               typing={typing}
-              lang={typing.isHangul ? 'ko' : language === 'de' ? 'de' : 'en'}
+              lang={typing.isHangul ? 'ko' : hasLatinAccents(language) ? language : 'en'}
               version={version}
               width={wordWidth}
               scale={wordScale}

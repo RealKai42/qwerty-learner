@@ -190,9 +190,14 @@ export class WordTyping {
   canTake(letter: string): boolean {
     const { due } = this
     if (!due || letter === due) return true
-    if (letter === 'ß' && this.text[this.at] === 'ß') return true
+    if (this.isPair(letter)) return true
     if (letter.toLowerCase() === due && this.following === due && this.places[this.typedAt.length + 1] === this.at) return true
     return this.respell !== undefined && this.respell(this.text.slice(0, this.at) + letter) !== null
+  }
+
+  /** Whether one key gives the whole of a letter that otherwise takes two. */
+  private isPair(letter: string): boolean {
+    return !/[a-z]/i.test(letter) && letter.toLowerCase() === this.text[this.at]?.toLowerCase() && toPlainKeys(letter).length > 1
   }
 
   /** Whether the letter is right at this moment, so that it can count before the finger is up. */
@@ -232,8 +237,8 @@ export class WordTyping {
     if (this.unseen && isBreak) this.unseen = { right: 0, isSeen: true }
 
     if (letter === due) return this.accept(now)
-    // A German keyboard has a key for both s of ß.
-    if (letter === 'ß' && due === 's' && this.text[at] === 'ß') {
+    // A German keyboard has a key for both s of ß, and a French one can give œ.
+    if (this.isPair(letter)) {
       if (this.places[this.typedAt.length + 1] === at) this.goTo([...this.typedAt, now])
       return this.accept(now)
     }

@@ -6,8 +6,16 @@ import type { KeyboardLayout } from './keyLayout'
 import { ROWS } from './keyLayout'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { keyOfHangul, readHangulKey } from '@/utils/hangul'
+import { toPlainKeys } from '@/utils/letterKeys'
 import { forwardRef, memo, useEffect, useImperativeHandle, useLayoutEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
+
+/** A letter of a keyboard that is connected. One with an accent counts as its key here, and ß and œ as both of theirs. */
+function readLetter(key: string): string | undefined {
+  if (key.length !== 1) return undefined
+  const keys = toPlainKeys(key)
+  return keys.length > 1 ? key.toLowerCase() : keys[0]
+}
 
 const LETTERS = ROWS.join('').split('')
 /** How long a key stays pressed after a very short tap, so that it is seen, in milliseconds. */
@@ -159,7 +167,7 @@ const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(
         if (isInControl) return
         // The labels are for the places of the keys. Shift gives another letter there.
         const hangul = hasLabelsRef.current ? readHangulKey(event) : undefined
-        const letter = hangul ? keyOfHangul(hangul) : /^[a-z]$/i.test(event.key) ? event.key.toLowerCase() : undefined
+        const letter = hangul ? keyOfHangul(hangul) : readLetter(event.key)
         if (!letter) return
         handlersRef.current.onTouch(event.timeStamp)
         handlersRef.current.onPress(
