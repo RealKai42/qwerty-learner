@@ -1,134 +1,26 @@
 [
-    {
-        "name": "Number.EPSILON",
-        "trans": [
-            "Number.EPSILON 属性表示 1 和大于 1 的最小的浮点数（可表示为 Number）的差值。"
-        ]
-    },
-    {
-        "name": "Number.MAX_SAFE_INTEGER",
-        "trans": [
-            "Number.MAX_SAFE_INTEGER 常量表示在 JavaScript 中最大的安全整数（2 的 53 次方减 1）。"
-        ]
-    },
-    {
-        "name": "Number.MAX_VALUE",
-        "trans": [
-            "Number.MAX_VALUE 属性表示在 JavaScript 里所能表示的最大数值。"
-        ]
-    },
-    {
-        "name": "Number.MIN_SAFE_INTEGER",
-        "trans": [
-            "Number.MIN_SAFE_INTEGER 常量表示在 JavaScript 中最小的安全整数，即 -(2 的 53 次方减 1)。"
-        ]
-    },
-    {
-        "name": "Number.MIN_VALUE",
-        "trans": [
-            "Number.MIN_VALUE 属性表示在 JavaScript 中所能表示的最小的正值。"
-        ]
-    },
-    {
-        "name": "Number.NEGATIVE_INFINITY",
-        "trans": [
-            "Number.NEGATIVE_INFINITY 属性表示负无穷大。"
-        ]
-    },
-    {
-        "name": "Number.NaN",
-        "trans": [
-            "Number.NaN 表示“非数字”（Not-A-Number）。和 NaN 相同。"
-        ]
-    },
-    {
-        "name": "Number.POSITIVE_INFINITY",
-        "trans": [
-            "Number.POSITIVE_INFINITY 属性表示正无穷大。"
-        ]
-    },
-    {
-        "name": "Number.isFinite()",
-        "trans": [
-            "Number.isFinite() 方法用来检测传入的参数是否是一个有穷数（finite number）。"
-        ]
-    },
-    {
-        "name": "Number.isInteger()",
-        "trans": [
-            "Number.isInteger() 方法用来判断给定的参数是否为整数。"
-        ]
-    },
-    {
-        "name": "Number.isNaN()",
-        "trans": [
-            "Number.isNaN() 方法确定传递的值是否为 NaN和其类型是 Number。它是原始的全局isNaN()的更强大的版本。"
-        ]
-    },
-    {
-        "name": "Number.isSafeInteger()",
-        "trans": [
-            "Number.isSafeInteger() 方法用来判断传入的参数值是否是一个“安全整数”。"
-        ]
-    },
-    {
-        "name": "Number.parseFloat()",
-        "trans": [
-            "Number.parseFloat() 方法可以把一个字符串解析成浮点数。该方法与全局的 parseFloat() 函数相同，并且处于 ECMAScript 6 规范中（用于全局变量的模块化）。"
-        ]
-    },
-    {
-        "name": "Number.parseInt()",
-        "trans": [
-            "Number.parseInt() 方法可以根据给定的进制数把一个字符串解析成整数。"
-        ]
-    },
-    {
-        "name": "toExponential()",
-        "trans": [
-            "toExponential() 方法以指数表示法返回该数值字符串表示形式。"
-        ]
-    },
-    {
-        "name": "toFixed()",
-        "trans": [
-            "toFixed() 方法使用定点表示法来格式化一个数。"
-        ]
-    },
-    {
-        "name": "toLocaleString()",
-        "trans": [
-            "toLocaleString() 方法返回这个数字在特定语言环境下的表示字符串。"
-        ]
-    },
-    {
-        "name": "toPrecision()",
-        "trans": [
-            "toPrecision() 方法以指定的精度返回该数值对象的字符串表示。"
-        ]
-    },
-    {
-        "name": "toSource()",
-        "trans": [
-            "toSource() 方法返回该对象源码的字符串表示。"
-        ]
-    },
-    {
-        "name": "toString()",
-        "trans": [
-            "toString() 方法返回指定 Number 对象的字符串表示形式。"
-        ]
-    },
-    {
-        "name": "valueOf()",
-        "trans": [
-            "valueOf() 方法返回一个被 Number 对象包装的原始值。"
-        ]
-    },
-    {
-        "name": "Number.toInteger()",
-        "trans": [
-            "Number.toInteger() 用来将参数转换成整数,但该方法的实现已被移除."
-        ]
-    }
+  { "name": "Number.EPSILON", "trans": ["1 和比 1 大的下一个浮点数之间的差，常用来比较小数"] },
+  { "name": "Number.MAX_SAFE_INTEGER", "trans": ["能精确表示的最大整数，2 的 53 次方减 1"] },
+  { "name": "Number.MAX_VALUE", "trans": ["能表示的最大数值，约为 1.79e308"] },
+  { "name": "Number.MIN_SAFE_INTEGER", "trans": ["能精确表示的最小整数，负的 2 的 53 次方加 1"] },
+  { "name": "Number.MIN_VALUE", "trans": ["能表示的最小正数，约为 5e-324"] },
+  { "name": "Number.NEGATIVE_INFINITY", "trans": ["负无穷大"] },
+  { "name": "Number.NaN", "trans": ["表示「不是数字」的特殊值，和自己也不相等"] },
+  { "name": "Number.POSITIVE_INFINITY", "trans": ["正无穷大"] },
+  { "name": "Number.isFinite()", "trans": ["判断是不是有限的数值，不会先转换类型"] },
+  { "name": "Number.isInteger()", "trans": ["判断是不是整数"] },
+  { "name": "Number.isNaN()", "trans": ["判断是不是「不是数字」这个特殊值，不会先转换类型"] },
+  { "name": "Number.isSafeInteger()", "trans": ["判断是不是能精确表示的整数"] },
+  { "name": "Number.parseFloat()", "trans": ["从字符串开头解析出一个小数"] },
+  { "name": "Number.parseInt()", "trans": ["从字符串开头解析出一个整数，可指定进制"] },
+  { "name": "toExponential()", "trans": ["返回科学计数法形式的字符串，如 1.23e+4"] },
+  { "name": "toFixed()", "trans": ["返回保留指定位数小数的字符串"] },
+  { "name": "toLocaleString()", "trans": ["返回符合地区习惯的字符串，如加上千位分隔符"] },
+  { "name": "toPrecision()", "trans": ["返回保留指定位数有效数字的字符串"] },
+  { "name": "BigInt()", "trans": ["把整数或字符串转换成任意大小的整数，结果末尾带 n"] },
+  { "name": "toString()", "trans": ["返回数字的字符串形式，可指定 2 到 36 进制"] },
+  { "name": "valueOf()", "trans": ["返回包装对象里的原始数字"] },
+  { "name": "Number()", "trans": ["把其他类型的值转换成数字，无法转换时得到 NaN"] },
+  { "name": "BigInt.asIntN()", "trans": ["把大整数截到指定的位数，结果按有符号整数解释"] },
+  { "name": "BigInt.asUintN()", "trans": ["把大整数截到指定的位数，结果按无符号整数解释"] }
 ]

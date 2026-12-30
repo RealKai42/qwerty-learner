@@ -1,134 +1,26 @@
 [
-    {
-        "name": "clear()",
-        "trans": [
-            "clear():删除 hashMap 中的所有键值对"
-        ]
-    },
-    {
-        "name": "clone()",
-        "trans": [
-            "clone():复制一份 hashMap"
-        ]
-    },
-    {
-        "name": "isEmpty()",
-        "trans": [
-            "isEmpty():判断 hashMap 是否为空"
-        ]
-    },
-    {
-        "name": "size()",
-        "trans": [
-            "size():计算 hashMap 中键值对的数量"
-        ]
-    },
-    {
-        "name": "put()",
-        "trans": [
-            "put():将键值对添加到 hashMap 中"
-        ]
-    },
-    {
-        "name": "putAll()",
-        "trans": [
-            "putAll():将所有键值对添加到 hashMap 中"
-        ]
-    },
-    {
-        "name": "putIfAbsent()",
-        "trans": [
-            "putIfAbsent():如果 hashMap 中不存在指定的键，则将指定的键值对插入到 hashMap 中。"
-        ]
-    },
-    {
-        "name": "remove()",
-        "trans": [
-            "remove():删除 hashMap 中指定键 key 的映射关系"
-        ]
-    },
-    {
-        "name": "containsKey()",
-        "trans": [
-            "containsKey():检查 hashMap 中是否存在指定的 key 对应的映射关系。"
-        ]
-    },
-    {
-        "name": "containsValue()",
-        "trans": [
-            "containsValue():检查 hashMap 中是否存在指定的 value 对应的映射关系。"
-        ]
-    },
-    {
-        "name": "replace()",
-        "trans": [
-            "replace():替换 hashMap 中是指定的 key 对应的 value。"
-        ]
-    },
-    {
-        "name": "replaceAll()",
-        "trans": [
-            "replaceAll():将 hashMap 中的所有映射关系替换成给定的函数所执行的结果。"
-        ]
-    },
-    {
-        "name": "get()",
-        "trans": [
-            "get():获取指定 key 对应对 value"
-        ]
-    },
-    {
-        "name": "getOrDefault()",
-        "trans": [
-            "getOrDefault():获取指定 key 对应对 value，如果找不到 key ，则返回设置的默认值"
-        ]
-    },
-    {
-        "name": "forEach()",
-        "trans": [
-            "forEach():对 hashMap 中的每个映射执行指定的操作。"
-        ]
-    },
-    {
-        "name": "entrySet()",
-        "trans": [
-            "entrySet():返回 hashMap 中所有映射项的集合集合视图。"
-        ]
-    },
-    {
-        "name": "keySet()",
-        "trans": [
-            "keySet():返回 hashMap 中所有 key 组成的集合视图。"
-        ]
-    },
-    {
-        "name": "values()",
-        "trans": [
-            "values():返回 hashMap 中存在的所有 value 值。"
-        ]
-    },
-    {
-        "name": "merge()",
-        "trans": [
-            "merge():添加键值对到 hashMap 中"
-        ]
-    },
-    {
-        "name": "compute()",
-        "trans": [
-            "compute():对 hashMap 中指定 key 的值进行重新计算"
-        ]
-    },
-    {
-        "name": "computeIfAbsent()",
-        "trans": [
-            "computeIfAbsent():对 hashMap 中指定 key 的值进行重新计算，如果不存在这个 key，则添加到 hasMap 中"
-        ]
-    },
-    {
-        "name": "computeIfPresent()",
-        "trans": [
-            "computeIfPresent():对 hashMap 中指定 key 的值进行重新计算，前提是该 key 存在于 hashMap 中。"
-        ]
-    }
+  { "name": "clear()", "trans": ["删除全部键值对"] },
+  { "name": "clone()", "trans": ["返回一份浅拷贝，键和值本身不复制"] },
+  { "name": "isEmpty()", "trans": ["判断是否一个键值对也没有"] },
+  { "name": "size()", "trans": ["返回键值对的个数"] },
+  { "name": "put()", "trans": ["存入一个键值对，键已存在时覆盖旧值"] },
+  { "name": "putAll()", "trans": ["把另一个映射里的键值对全部存进来"] },
+  { "name": "putIfAbsent()", "trans": ["键不存在时才存入，已存在则保留旧值"] },
+  { "name": "remove()", "trans": ["删除某个键和它的值，返回这个值"] },
+  { "name": "containsKey()", "trans": ["判断是否有某个键"] },
+  { "name": "containsValue()", "trans": ["判断是否有某个值，要逐个查找，比较慢"] },
+  { "name": "replace()", "trans": ["键已存在时才换成新值，不存在则什么也不做"] },
+  { "name": "replaceAll()", "trans": ["用函数的返回值换掉每一个值"] },
+  { "name": "get()", "trans": ["取出某个键的值，没有则返回 null"] },
+  { "name": "getOrDefault()", "trans": ["取出某个键的值，没有则返回指定的默认值"] },
+  { "name": "forEach()", "trans": ["对每个键值对执行一次操作"] },
+  { "name": "entrySet()", "trans": ["返回所有键值对的集合视图，常用来遍历"] },
+  { "name": "keySet()", "trans": ["返回所有键的集合视图"] },
+  { "name": "values()", "trans": ["返回所有值的集合视图"] },
+  { "name": "merge()", "trans": ["键不存在就存入给定的值，存在就用函数把新旧值合并，常用来计数"] },
+  { "name": "compute()", "trans": ["不论键是否存在，都用函数算出新值存入"] },
+  { "name": "computeIfAbsent()", "trans": ["键不存在时，用函数算出值存入，并返回最终的值"] },
+  { "name": "computeIfPresent()", "trans": ["键存在时，用函数由旧值算出新值"] },
+  { "name": "newHashMap()", "trans": ["静态方法：创建能装下指定个数的键值对而不用扩容的映射（Java 19）"] },
+  { "name": "equals()", "trans": ["判断两个映射的键值对是否完全相同"] }
 ]

@@ -1,0 +1,4258 @@
+[
+  {
+    "name": "hull",
+    "trans": [
+      "n. 船体，船壳"
+    ],
+    "usphone": "hʌl",
+    "ukphone": "hʌl"
+  },
+  {
+    "name": "bow",
+    "trans": [
+      "n. 船首"
+    ],
+    "usphone": "baʊ",
+    "ukphone": "baʊ"
+  },
+  {
+    "name": "stern",
+    "trans": [
+      "n. 船尾"
+    ],
+    "usphone": "stɜːrn",
+    "ukphone": "stɜːn"
+  },
+  {
+    "name": "port side",
+    "trans": [
+      "左舷"
+    ],
+    "usphone": "ˈpɔːrt ˈsaɪd",
+    "ukphone": "ˈpɔːt ˈsaɪd"
+  },
+  {
+    "name": "starboard side",
+    "trans": [
+      "右舷"
+    ],
+    "usphone": "ˈstɑːrbərd ˈsaɪd",
+    "ukphone": "ˈstɑːbəd ˈsaɪd"
+  },
+  {
+    "name": "amidships",
+    "trans": [
+      "adv. 在船中"
+    ],
+    "usphone": "əˈmɪdʃɪps",
+    "ukphone": "əˈmɪdʃɪps"
+  },
+  {
+    "name": "keel",
+    "trans": [
+      "n. 龙骨"
+    ],
+    "usphone": "kiːl",
+    "ukphone": "kiːl"
+  },
+  {
+    "name": "frame",
+    "trans": [
+      "n. 肋骨"
+    ],
+    "usphone": "freɪm",
+    "ukphone": "freɪm"
+  },
+  {
+    "name": "beam",
+    "trans": [
+      "n. 横梁；船宽；正横方向"
+    ],
+    "usphone": "biːm",
+    "ukphone": "biːm"
+  },
+  {
+    "name": "bulkhead",
+    "trans": [
+      "n. 舱壁"
+    ],
+    "usphone": "ˈbʌlkhed",
+    "ukphone": "ˈbʌlkhed"
+  },
+  {
+    "name": "watertight door",
+    "trans": [
+      "水密门"
+    ],
+    "usphone": "ˈwɔːtərtaɪt ˈdɔːr",
+    "ukphone": "ˈwɔːtətaɪt ˈdɔː"
+  },
+  {
+    "name": "double bottom",
+    "trans": [
+      "双层底"
+    ],
+    "usphone": "ˈdʌbl ˈbɑːtəm",
+    "ukphone": "ˈdʌbl ˈbɒtəm"
+  },
+  {
+    "name": "shell plating",
+    "trans": [
+      "外板，船壳板"
+    ],
+    "usphone": "ˈʃel ˈpleɪtɪŋ",
+    "ukphone": "ˈʃel ˈpleɪtɪŋ"
+  },
+  {
+    "name": "bilge",
+    "trans": [
+      "n. 舱底；污水沟"
+    ],
+    "usphone": "bɪldʒ",
+    "ukphone": "bɪldʒ"
+  },
+  {
+    "name": "cofferdam",
+    "trans": [
+      "n. 隔离空舱"
+    ],
+    "usphone": "ˈkɔːfərdæm",
+    "ukphone": "ˈkɒfədæm"
+  },
+  {
+    "name": "ballast tank",
+    "trans": [
+      "压载舱"
+    ],
+    "usphone": "ˈbæləst ˈtæŋk",
+    "ukphone": "ˈbæləst ˈtæŋk"
+  },
+  {
+    "name": "forepeak",
+    "trans": [
+      "n. 艏尖舱"
+    ],
+    "usphone": "ˈfɔːrpiːk",
+    "ukphone": "ˈfɔːpiːk"
+  },
+  {
+    "name": "main deck",
+    "trans": [
+      "主甲板"
+    ],
+    "usphone": "ˈmeɪn ˈdek",
+    "ukphone": "ˈmeɪn ˈdek"
+  },
+  {
+    "name": "forecastle",
+    "trans": [
+      "n. 艏楼"
+    ],
+    "usphone": "ˈfoʊksl",
+    "ukphone": "ˈfəʊksl"
+  },
+  {
+    "name": "superstructure",
+    "trans": [
+      "n. 上层建筑（主甲板以上的舱室）"
+    ],
+    "usphone": "ˈsuːpərstrʌktʃər",
+    "ukphone": "ˈsuːpəstrʌktʃə"
+  },
+  {
+    "name": "bridge",
+    "trans": [
+      "n. 驾驶台"
+    ],
+    "usphone": "brɪdʒ",
+    "ukphone": "brɪdʒ"
+  },
+  {
+    "name": "wheelhouse",
+    "trans": [
+      "n. 操舵室"
+    ],
+    "usphone": "ˈwiːlhaʊs",
+    "ukphone": "ˈwiːlhaʊs"
+  },
+  {
+    "name": "engine room",
+    "trans": [
+      "机舱"
+    ],
+    "usphone": "ˈendʒɪn ˈruːm",
+    "ukphone": "ˈendʒɪn ˈruːm"
+  },
+  {
+    "name": "accommodation",
+    "trans": [
+      "n. 生活区"
+    ],
+    "usphone": "əˌkɑːməˈdeɪʃn",
+    "ukphone": "əˌkɒməˈdeɪʃn"
+  },
+  {
+    "name": "hatch",
+    "trans": [
+      "n. 舱口"
+    ],
+    "usphone": "hætʃ",
+    "ukphone": "hætʃ"
+  },
+  {
+    "name": "hatch cover",
+    "trans": [
+      "舱口盖"
+    ],
+    "usphone": "ˈhætʃ ˈkʌvər",
+    "ukphone": "ˈhætʃ ˈkʌvə"
+  },
+  {
+    "name": "coaming",
+    "trans": [
+      "n. 舱口围板"
+    ],
+    "usphone": "ˈkoʊmɪŋ",
+    "ukphone": "ˈkəʊmɪŋ"
+  },
+  {
+    "name": "cargo hold",
+    "trans": [
+      "货舱"
+    ],
+    "usphone": "ˈkɑːrɡoʊ ˈhoʊld",
+    "ukphone": "ˈkɑːɡəʊ ˈhəʊld"
+  },
+  {
+    "name": "bulwark",
+    "trans": [
+      "n. 舷墙"
+    ],
+    "usphone": "ˈbʊlwɜːrk",
+    "ukphone": "ˈbʊlwək"
+  },
+  {
+    "name": "scupper",
+    "trans": [
+      "n. 甲板排水孔"
+    ],
+    "usphone": "ˈskʌpər",
+    "ukphone": "ˈskʌpə"
+  },
+  {
+    "name": "manhole",
+    "trans": [
+      "n. 人孔（进舱的圆口）"
+    ],
+    "usphone": "ˈmænˌhoʊl",
+    "ukphone": "ˈmænhəʊl"
+  },
+  {
+    "name": "sounding pipe",
+    "trans": [
+      "测深管"
+    ],
+    "usphone": "ˈsaʊndɪŋ ˈpaɪp",
+    "ukphone": "ˈsaʊndɪŋ ˈpaɪp"
+  },
+  {
+    "name": "gangway",
+    "trans": [
+      "n. 舷梯，登船梯（搭在船岸间）"
+    ],
+    "usphone": "ˈɡæŋweɪ",
+    "ukphone": "ˈɡæŋweɪ"
+  },
+  {
+    "name": "accommodation ladder",
+    "trans": [
+      "舷梯（沿船舷斜放）"
+    ],
+    "usphone": "əˌkɑːməˈdeɪʃn ˈlædər",
+    "ukphone": "əˌkɒməˈdeɪʃn ˈlædə"
+  },
+  {
+    "name": "bulk carrier",
+    "trans": [
+      "散货船"
+    ],
+    "usphone": "ˈbʌlk ˈkæriər",
+    "ukphone": "ˈbʌlk ˈkæriə"
+  },
+  {
+    "name": "container ship",
+    "trans": [
+      "集装箱船"
+    ],
+    "usphone": "kənˈteɪnər ˈʃɪp",
+    "ukphone": "kənˈteɪnə ˈʃɪp"
+  },
+  {
+    "name": "oil tanker",
+    "trans": [
+      "油轮"
+    ],
+    "usphone": "ˈɔɪl ˈtæŋkər",
+    "ukphone": "ˈɔɪl ˈtæŋkə"
+  },
+  {
+    "name": "general cargo ship",
+    "trans": [
+      "杂货船"
+    ],
+    "usphone": "ˈdʒenrəl ˈkɑːrɡoʊ ˈʃɪp",
+    "ukphone": "ˈdʒenərəl ˈkɑːɡəʊ ˈʃɪp"
+  },
+  {
+    "name": "ro-ro ship",
+    "trans": [
+      "滚装船"
+    ],
+    "usphone": "ˈroʊroʊ ˈʃɪp",
+    "ukphone": "ˈrəʊrəʊ ˈʃɪp"
+  },
+  {
+    "name": "tug",
+    "trans": [
+      "n. 拖轮"
+    ],
+    "usphone": "tʌɡ",
+    "ukphone": "tʌɡ"
+  },
+  {
+    "name": "barge",
+    "trans": [
+      "n. 驳船"
+    ],
+    "usphone": "bɑːrdʒ",
+    "ukphone": "bɑːdʒ"
+  },
+  {
+    "name": "length overall",
+    "trans": [
+      "总长"
+    ],
+    "usphone": "ˈleŋθ ˌoʊvərˈɔːl",
+    "ukphone": "ˈleŋθ ˌəʊvərˈɔːl"
+  },
+  {
+    "name": "breadth",
+    "trans": [
+      "n. 船宽，型宽"
+    ],
+    "usphone": "bredθ",
+    "ukphone": "bredθ"
+  },
+  {
+    "name": "draught",
+    "trans": [
+      "n. 吃水"
+    ],
+    "usphone": "dræft",
+    "ukphone": "drɑːft"
+  },
+  {
+    "name": "air draught",
+    "trans": [
+      "水面以上高度（到最高点）"
+    ],
+    "usphone": "ˈer ˈdræft",
+    "ukphone": "ˈeə ˈdrɑːft"
+  },
+  {
+    "name": "freeboard",
+    "trans": [
+      "n. 干舷"
+    ],
+    "usphone": "ˈfriːbɔːrd",
+    "ukphone": "ˈfriːbɔːd"
+  },
+  {
+    "name": "load line",
+    "trans": [
+      "载重线"
+    ],
+    "usphone": "ˈloʊd ˈlaɪn",
+    "ukphone": "ˈləʊd ˈlaɪn"
+  },
+  {
+    "name": "trim",
+    "trans": [
+      "n. 吃水差，纵倾"
+    ],
+    "usphone": "trɪm",
+    "ukphone": "trɪm"
+  },
+  {
+    "name": "even keel",
+    "trans": [
+      "平吃水（首尾吃水相等）"
+    ],
+    "usphone": "ˈiːvn ˈkiːl",
+    "ukphone": "ˈiːvən ˈkiːl"
+  },
+  {
+    "name": "gross tonnage",
+    "trans": [
+      "总吨位"
+    ],
+    "usphone": "ˈɡroʊs ˈtʌnɪdʒ",
+    "ukphone": "ˈɡrəʊs ˈtʌnɪdʒ"
+  },
+  {
+    "name": "deadweight",
+    "trans": [
+      "n. 载重吨"
+    ],
+    "usphone": "ˈdedweɪt",
+    "ukphone": "ˈdedweɪt"
+  },
+  {
+    "name": "displacement",
+    "trans": [
+      "n. 排水量"
+    ],
+    "usphone": "dɪsˈpleɪsmənt",
+    "ukphone": "dɪsˈpleɪsmənt"
+  },
+  {
+    "name": "stability",
+    "trans": [
+      "n. 稳性"
+    ],
+    "usphone": "stəˈbɪləti",
+    "ukphone": "stəˈbɪləti"
+  },
+  {
+    "name": "metacentric height",
+    "trans": [
+      "稳性高度，初稳性高"
+    ],
+    "usphone": "ˌmetəˈsentrɪk ˈhaɪt",
+    "ukphone": "ˌmetəˈsentrɪk ˈhaɪt"
+  },
+  {
+    "name": "free surface effect",
+    "trans": [
+      "自由液面影响"
+    ],
+    "usphone": "ˈfriː ˈsɜːrfɪs ɪˈfekt",
+    "ukphone": "ˈfriː ˈsɜːfɪs ɪˈfekt"
+  },
+  {
+    "name": "port of registry",
+    "trans": [
+      "船籍港"
+    ],
+    "usphone": "ˈpɔːrt əv ˈredʒɪstri",
+    "ukphone": "ˈpɔːt əv ˈredʒɪstri"
+  },
+  {
+    "name": "flag state",
+    "trans": [
+      "船旗国"
+    ],
+    "usphone": "ˈflæɡ ˈsteɪt",
+    "ukphone": "ˈflæɡ ˈsteɪt"
+  },
+  {
+    "name": "seaworthy",
+    "trans": [
+      "adj. 适航的"
+    ],
+    "usphone": "ˈsiːwɜːrði",
+    "ukphone": "ˈsiːwɜːði"
+  },
+  {
+    "name": "master",
+    "trans": [
+      "n. 船长"
+    ],
+    "usphone": "ˈmæstər",
+    "ukphone": "ˈmɑːstə"
+  },
+  {
+    "name": "chief mate",
+    "trans": [
+      "大副"
+    ],
+    "usphone": "ˈtʃiːf ˈmeɪt",
+    "ukphone": "ˈtʃiːf ˈmeɪt"
+  },
+  {
+    "name": "second mate",
+    "trans": [
+      "二副"
+    ],
+    "usphone": "ˈsekənd ˈmeɪt",
+    "ukphone": "ˈsekənd ˈmeɪt"
+  },
+  {
+    "name": "third mate",
+    "trans": [
+      "三副"
+    ],
+    "usphone": "ˈθɜːrd ˈmeɪt",
+    "ukphone": "ˈθɜːd ˈmeɪt"
+  },
+  {
+    "name": "chief engineer",
+    "trans": [
+      "轮机长"
+    ],
+    "usphone": "ˈtʃiːf ˌendʒɪˈnɪr",
+    "ukphone": "ˈtʃiːf ˌendʒɪˈnɪə"
+  },
+  {
+    "name": "bosun",
+    "trans": [
+      "n. 水手长"
+    ],
+    "usphone": "ˈboʊsn",
+    "ukphone": "ˈbəʊsn"
+  },
+  {
+    "name": "able seaman",
+    "trans": [
+      "一级水手"
+    ],
+    "usphone": "ˈeɪbl ˈsiːmən",
+    "ukphone": "ˈeɪbl ˈsiːmən"
+  },
+  {
+    "name": "ordinary seaman",
+    "trans": [
+      "二级水手"
+    ],
+    "usphone": "ˈɔːrdneri ˈsiːmən",
+    "ukphone": "ˈɔːdnri ˈsiːmən"
+  },
+  {
+    "name": "helmsman",
+    "trans": [
+      "n. 舵工"
+    ],
+    "usphone": "ˈhelmzmən",
+    "ukphone": "ˈhelmzmən"
+  },
+  {
+    "name": "oiler",
+    "trans": [
+      "n. 机工（加油工）"
+    ],
+    "usphone": "ˈɔɪlər",
+    "ukphone": "ˈɔɪlə"
+  },
+  {
+    "name": "cadet",
+    "trans": [
+      "n. 实习生"
+    ],
+    "usphone": "kəˈdet",
+    "ukphone": "kəˈdet"
+  },
+  {
+    "name": "rating",
+    "trans": [
+      "n. 普通船员（非高级船员）"
+    ],
+    "usphone": "ˈreɪtɪŋ",
+    "ukphone": "ˈreɪtɪŋ"
+  },
+  {
+    "name": "crew list",
+    "trans": [
+      "船员名单"
+    ],
+    "usphone": "ˈkruː ˈlɪst",
+    "ukphone": "ˈkruː ˈlɪst"
+  },
+  {
+    "name": "officer of the watch",
+    "trans": [
+      "值班驾驶员"
+    ],
+    "usphone": "ˈɑːfɪsər əv ðə ˈwɑːtʃ",
+    "ukphone": "ˈɒfɪsə əv ðə ˈwɒtʃ"
+  },
+  {
+    "name": "watchkeeping",
+    "trans": [
+      "n. 值班"
+    ],
+    "usphone": "ˈwɑːtʃkiːpɪŋ",
+    "ukphone": "ˈwɒtʃkiːpɪŋ"
+  },
+  {
+    "name": "navigational watch",
+    "trans": [
+      "航行值班"
+    ],
+    "usphone": "ˌnævɪˈɡeɪʃənl ˈwɑːtʃ",
+    "ukphone": "ˌnævɪˈɡeɪʃənl ˈwɒtʃ"
+  },
+  {
+    "name": "handover",
+    "trans": [
+      "n. 交接班（驾驶台）"
+    ],
+    "usphone": "ˈhændoʊvər",
+    "ukphone": "ˈhændəʊvə"
+  },
+  {
+    "name": "relieve",
+    "trans": [
+      "v. 接替（某人的班）"
+    ],
+    "usphone": "rɪˈliːv",
+    "ukphone": "rɪˈliːv"
+  },
+  {
+    "name": "lookout",
+    "trans": [
+      "n. 瞭望；瞭望人员"
+    ],
+    "usphone": "ˈlʊkaʊt",
+    "ukphone": "ˈlʊkaʊt"
+  },
+  {
+    "name": "unmanned machinery space",
+    "trans": [
+      "无人机舱"
+    ],
+    "usphone": "ˌʌnˈmænd məˈʃiːnəri ˈspeɪs",
+    "ukphone": "ˌʌnˈmænd məˈʃiːnəri ˈspeɪs"
+  },
+  {
+    "name": "safe manning",
+    "trans": [
+      "安全配员"
+    ],
+    "usphone": "ˈseɪf ˈmænɪŋ",
+    "ukphone": "ˈseɪf ˈmænɪŋ"
+  },
+  {
+    "name": "rest hours",
+    "trans": [
+      "休息时间"
+    ],
+    "usphone": "ˈrest ˈaʊərz",
+    "ukphone": "ˈrest ˈaʊəz"
+  },
+  {
+    "name": "fatigue",
+    "trans": [
+      "n. 疲劳（船员）"
+    ],
+    "usphone": "fəˈtiːɡ",
+    "ukphone": "fəˈtiːɡ"
+  },
+  {
+    "name": "sign on",
+    "trans": [
+      "上船任职，签约上船"
+    ],
+    "usphone": "ˈsaɪn ˈɑːn",
+    "ukphone": "ˈsaɪn ˈɒn"
+  },
+  {
+    "name": "sign off",
+    "trans": [
+      "离船（合同期满下船）"
+    ],
+    "usphone": "ˈsaɪn ˈɔːf",
+    "ukphone": "ˈsaɪn ˈɒf"
+  },
+  {
+    "name": "shore leave",
+    "trans": [
+      "上岸休息，登岸假"
+    ],
+    "usphone": "ˈʃɔːr ˈliːv",
+    "ukphone": "ˈʃɔː ˈliːv"
+  },
+  {
+    "name": "nautical chart",
+    "trans": [
+      "海图"
+    ],
+    "usphone": "ˈnɔːtɪkl ˈtʃɑːrt",
+    "ukphone": "ˈnɔːtɪkl ˈtʃɑːt"
+  },
+  {
+    "name": "electronic chart",
+    "trans": [
+      "电子海图"
+    ],
+    "usphone": "ɪˌlekˈtrɑːnɪk ˈtʃɑːrt",
+    "ukphone": "ɪˌlekˈtrɒnɪk ˈtʃɑːt"
+  },
+  {
+    "name": "chart datum",
+    "trans": [
+      "海图基准面，深度基准面"
+    ],
+    "usphone": "ˈtʃɑːrt ˈdeɪtəm",
+    "ukphone": "ˈtʃɑːt ˈdeɪtəm"
+  },
+  {
+    "name": "sounding",
+    "trans": [
+      "n. 水深；测深"
+    ],
+    "usphone": "ˈsaʊndɪŋ",
+    "ukphone": "ˈsaʊndɪŋ"
+  },
+  {
+    "name": "fathom",
+    "trans": [
+      "n. 拓（约 1.83 米）"
+    ],
+    "usphone": "ˈfæðəm",
+    "ukphone": "ˈfæðəm"
+  },
+  {
+    "name": "large-scale chart",
+    "trans": [
+      "大比例尺海图"
+    ],
+    "usphone": "ˌlɑːrdʒˈskeɪl ˈtʃɑːrt",
+    "ukphone": "ˌlɑːdʒˈskeɪl ˈtʃɑːt"
+  },
+  {
+    "name": "chart correction",
+    "trans": [
+      "海图改正"
+    ],
+    "usphone": "ˈtʃɑːrt kəˈrekʃn",
+    "ukphone": "ˈtʃɑːt kəˈrekʃn"
+  },
+  {
+    "name": "Notices to Mariners",
+    "trans": [
+      "航海通告"
+    ],
+    "usphone": "ˈnoʊtɪsɪz tə ˈmærɪnərz",
+    "ukphone": "ˈnəʊtɪsɪz tə ˈmærɪnəz"
+  },
+  {
+    "name": "navigational warning",
+    "trans": [
+      "航行警告"
+    ],
+    "usphone": "ˌnævɪˈɡeɪʃənl ˈwɔːrnɪŋ",
+    "ukphone": "ˌnævɪˈɡeɪʃənl ˈwɔːnɪŋ"
+  },
+  {
+    "name": "Sailing Directions",
+    "trans": [
+      "航路指南"
+    ],
+    "usphone": "ˈseɪlɪŋ dɪˈrekʃnz",
+    "ukphone": "ˈseɪlɪŋ dɪˈrekʃənz"
+  },
+  {
+    "name": "List of Lights",
+    "trans": [
+      "灯标表"
+    ],
+    "usphone": "ˈlɪst əv ˈlaɪts",
+    "ukphone": "ˈlɪst əv ˈlaɪts"
+  },
+  {
+    "name": "tide table",
+    "trans": [
+      "潮汐表"
+    ],
+    "usphone": "ˈtaɪd ˈteɪbl",
+    "ukphone": "ˈtaɪd ˈteɪbl"
+  },
+  {
+    "name": "passage plan",
+    "trans": [
+      "航次计划，航行计划"
+    ],
+    "usphone": "ˈpæsɪdʒ ˈplæn",
+    "ukphone": "ˈpæsɪdʒ ˈplæn"
+  },
+  {
+    "name": "waypoint",
+    "trans": [
+      "n. 转向点，航路点"
+    ],
+    "usphone": "ˈweɪpɔɪnt",
+    "ukphone": "ˈweɪpɔɪnt"
+  },
+  {
+    "name": "course",
+    "trans": [
+      "n. 航向"
+    ],
+    "usphone": "kɔːrs",
+    "ukphone": "kɔːs"
+  },
+  {
+    "name": "heading",
+    "trans": [
+      "n. 船首向"
+    ],
+    "usphone": "ˈhedɪŋ",
+    "ukphone": "ˈhedɪŋ"
+  },
+  {
+    "name": "course made good",
+    "trans": [
+      "航迹向，实际航向"
+    ],
+    "usphone": "ˈkɔːrs ˈmeɪd ˈɡʊd",
+    "ukphone": "ˈkɔːs ˈmeɪd ˈɡʊd"
+  },
+  {
+    "name": "true course",
+    "trans": [
+      "真航向"
+    ],
+    "usphone": "ˈtruː ˈkɔːrs",
+    "ukphone": "ˈtruː ˈkɔːs"
+  },
+  {
+    "name": "bearing",
+    "trans": [
+      "n. 方位（用度数表示）"
+    ],
+    "usphone": "ˈberɪŋ",
+    "ukphone": "ˈbeərɪŋ"
+  },
+  {
+    "name": "position fix",
+    "trans": [
+      "定位，船位"
+    ],
+    "usphone": "pəˈzɪʃn ˈfɪks",
+    "ukphone": "pəˈzɪʃn ˈfɪks"
+  },
+  {
+    "name": "dead reckoning",
+    "trans": [
+      "航迹推算"
+    ],
+    "usphone": "ˈded ˈrekənɪŋ",
+    "ukphone": "ˈded ˈrekənɪŋ"
+  },
+  {
+    "name": "celestial navigation",
+    "trans": [
+      "天文航海"
+    ],
+    "usphone": "səˈlestʃl ˌnævɪˈɡeɪʃn",
+    "ukphone": "səˈlestiəl ˌnævɪˈɡeɪʃn"
+  },
+  {
+    "name": "great circle",
+    "trans": [
+      "大圆（球面最短航线）"
+    ],
+    "usphone": "ˈɡreɪt ˈsɜːrkl",
+    "ukphone": "ˈɡreɪt ˈsɜːkl"
+  },
+  {
+    "name": "rhumb line",
+    "trans": [
+      "恒向线"
+    ],
+    "usphone": "ˈrʌm ˈlaɪn",
+    "ukphone": "ˈrʌm ˈlaɪn"
+  },
+  {
+    "name": "nautical mile",
+    "trans": [
+      "海里"
+    ],
+    "usphone": "ˈnɔːtɪkl ˈmaɪl",
+    "ukphone": "ˈnɔːtɪkl ˈmaɪl"
+  },
+  {
+    "name": "knot",
+    "trans": [
+      "n. 节（航速单位，海里每小时）"
+    ],
+    "usphone": "nɑːt",
+    "ukphone": "nɒt"
+  },
+  {
+    "name": "cable length",
+    "trans": [
+      "链（十分之一海里）"
+    ],
+    "usphone": "ˈkeɪbl ˈleŋθ",
+    "ukphone": "ˈkeɪbl ˈleŋθ"
+  },
+  {
+    "name": "magnetic variation",
+    "trans": [
+      "磁差"
+    ],
+    "usphone": "mæɡˈnetɪk ˌveriˈeɪʃn",
+    "ukphone": "mæɡˈnetɪk ˌveəriˈeɪʃn"
+  },
+  {
+    "name": "compass error",
+    "trans": [
+      "罗经差"
+    ],
+    "usphone": "ˈkʌmpəs ˈerər",
+    "ukphone": "ˈkʌmpəs ˈerə"
+  },
+  {
+    "name": "under-keel clearance",
+    "trans": [
+      "富余水深（船底到海底）"
+    ],
+    "usphone": "ˌʌndərˈkiːl ˈklɪrəns",
+    "ukphone": "ˌʌndəˈkiːl ˈklɪərəns"
+  },
+  {
+    "name": "shoal",
+    "trans": [
+      "n. 浅滩"
+    ],
+    "usphone": "ʃoʊl",
+    "ukphone": "ʃəʊl"
+  },
+  {
+    "name": "reef",
+    "trans": [
+      "n. 礁"
+    ],
+    "usphone": "riːf",
+    "ukphone": "riːf"
+  },
+  {
+    "name": "strait",
+    "trans": [
+      "n. 海峡"
+    ],
+    "usphone": "streɪt",
+    "ukphone": "streɪt"
+  },
+  {
+    "name": "abeam",
+    "trans": [
+      "adv. 在正横方向"
+    ],
+    "usphone": "əˈbiːm",
+    "ukphone": "əˈbiːm"
+  },
+  {
+    "name": "estimated time of arrival",
+    "trans": [
+      "预计抵达时间"
+    ],
+    "usphone": "ˈestɪmeɪtɪd ˈtaɪm əv əˈraɪvl",
+    "ukphone": "ˈestɪmeɪtɪd ˈtaɪm əv əˈraɪvl"
+  },
+  {
+    "name": "gyro compass",
+    "trans": [
+      "陀螺罗经，电罗经"
+    ],
+    "usphone": "ˈdʒaɪroʊ ˈkʌmpəs",
+    "ukphone": "ˈdʒaɪrəʊ ˈkʌmpəs"
+  },
+  {
+    "name": "magnetic compass",
+    "trans": [
+      "磁罗经"
+    ],
+    "usphone": "mæɡˈnetɪk ˈkʌmpəs",
+    "ukphone": "mæɡˈnetɪk ˈkʌmpəs"
+  },
+  {
+    "name": "gyro error",
+    "trans": [
+      "陀螺罗经差"
+    ],
+    "usphone": "ˈdʒaɪroʊ ˈerər",
+    "ukphone": "ˈdʒaɪrəʊ ˈerə"
+  },
+  {
+    "name": "radar",
+    "trans": [
+      "n. 雷达"
+    ],
+    "usphone": "ˈreɪdɑːr",
+    "ukphone": "ˈreɪdɑː"
+  },
+  {
+    "name": "radar echo",
+    "trans": [
+      "雷达回波"
+    ],
+    "usphone": "ˈreɪdɑːr ˈekoʊ",
+    "ukphone": "ˈreɪdɑː ˈekəʊ"
+  },
+  {
+    "name": "sea clutter",
+    "trans": [
+      "海浪干扰（雷达上的杂波）"
+    ],
+    "usphone": "ˈsiː ˈklʌtər",
+    "ukphone": "ˈsiː ˈklʌtə"
+  },
+  {
+    "name": "blind sector",
+    "trans": [
+      "盲区（雷达照不到的扇形）"
+    ],
+    "usphone": "ˈblaɪnd ˈsektər",
+    "ukphone": "ˈblaɪnd ˈsektə"
+  },
+  {
+    "name": "echo sounder",
+    "trans": [
+      "测深仪"
+    ],
+    "usphone": "ˈekoʊ ˈsaʊndər",
+    "ukphone": "ˈekəʊ ˈsaʊndə"
+  },
+  {
+    "name": "speed log",
+    "trans": [
+      "计程仪"
+    ],
+    "usphone": "ˈspiːd ˈlɔːɡ",
+    "ukphone": "ˈspiːd ˈlɒɡ"
+  },
+  {
+    "name": "sextant",
+    "trans": [
+      "n. 六分仪"
+    ],
+    "usphone": "ˈsekstənt",
+    "ukphone": "ˈsekstənt"
+  },
+  {
+    "name": "autopilot",
+    "trans": [
+      "n. 自动舵"
+    ],
+    "usphone": "ˈɔːtoʊpaɪlət",
+    "ukphone": "ˈɔːtəʊpaɪlət"
+  },
+  {
+    "name": "AIS",
+    "trans": [
+      "abbr. 船舶自动识别系统"
+    ],
+    "usphone": "ˌeɪaɪˈes",
+    "ukphone": "ˌeɪaɪˈes"
+  },
+  {
+    "name": "ECDIS",
+    "trans": [
+      "abbr. 电子海图显示与信息系统"
+    ],
+    "usphone": "ˈekdɪs",
+    "ukphone": "ˈekdɪs"
+  },
+  {
+    "name": "voyage data recorder",
+    "trans": [
+      "航行数据记录仪（黑匣子）"
+    ],
+    "usphone": "ˈvɔɪɪdʒ ˈdeɪtə rɪˈkɔːrdər",
+    "ukphone": "ˈvɔɪɪdʒ ˈdeɪtə rɪˈkɔːdə"
+  },
+  {
+    "name": "rate of turn indicator",
+    "trans": [
+      "回转速率指示器"
+    ],
+    "usphone": "ˈreɪt əv ˈtɜːrn ˈɪndɪkeɪtər",
+    "ukphone": "ˈreɪt əv ˈtɜːn ˈɪndɪkeɪtə"
+  },
+  {
+    "name": "rudder angle indicator",
+    "trans": [
+      "舵角指示器"
+    ],
+    "usphone": "ˈrʌdər ˈæŋɡl ˈɪndɪkeɪtər",
+    "ukphone": "ˈrʌdə ˈæŋɡl ˈɪndɪkeɪtə"
+  },
+  {
+    "name": "engine telegraph",
+    "trans": [
+      "车钟"
+    ],
+    "usphone": "ˈendʒɪn ˈtelɪɡræf",
+    "ukphone": "ˈendʒɪn ˈtelɪɡrɑːf"
+  },
+  {
+    "name": "binoculars",
+    "trans": [
+      "n. 望远镜"
+    ],
+    "usphone": "bɪˈnɑːkjələrz",
+    "ukphone": "bɪˈnɒkjələz"
+  },
+  {
+    "name": "Aldis lamp",
+    "trans": [
+      "信号灯（手持闪光通信灯）"
+    ],
+    "usphone": "ˈɔːldɪs ˈlæmp",
+    "ukphone": "ˈɔːldɪs ˈlæmp"
+  },
+  {
+    "name": "lighthouse",
+    "trans": [
+      "n. 灯塔"
+    ],
+    "usphone": "ˈlaɪthaʊs",
+    "ukphone": "ˈlaɪthaʊs"
+  },
+  {
+    "name": "buoy",
+    "trans": [
+      "n. 浮标"
+    ],
+    "usphone": "ˈbuːi",
+    "ukphone": "bɔɪ"
+  },
+  {
+    "name": "lateral mark",
+    "trans": [
+      "侧面标"
+    ],
+    "usphone": "ˈlætərəl ˈmɑːrk",
+    "ukphone": "ˈlætərəl ˈmɑːk"
+  },
+  {
+    "name": "cardinal buoy",
+    "trans": [
+      "方位标（浮标）"
+    ],
+    "usphone": "ˈkɑːrdɪnl ˈbuːi",
+    "ukphone": "ˈkɑːdɪnl ˈbɔɪ"
+  },
+  {
+    "name": "safe water mark",
+    "trans": [
+      "安全水域标"
+    ],
+    "usphone": "ˈseɪf ˈwɔːtər ˈmɑːrk",
+    "ukphone": "ˈseɪf ˈwɔːtə ˈmɑːk"
+  },
+  {
+    "name": "isolated danger mark",
+    "trans": [
+      "孤立危险物标"
+    ],
+    "usphone": "ˈaɪsəleɪtɪd ˈdeɪndʒər ˈmɑːrk",
+    "ukphone": "ˈaɪsəleɪtɪd ˈdeɪndʒə ˈmɑːk"
+  },
+  {
+    "name": "leading lights",
+    "trans": [
+      "导灯，叠标灯"
+    ],
+    "usphone": "ˈliːdɪŋ ˈlaɪts",
+    "ukphone": "ˈliːdɪŋ ˈlaɪts"
+  },
+  {
+    "name": "unlit",
+    "trans": [
+      "adj. 灯熄灭的"
+    ],
+    "usphone": "ˌʌnˈlɪt",
+    "ukphone": "ˌʌnˈlɪt"
+  },
+  {
+    "name": "off station",
+    "trans": [
+      "（浮标）移位的"
+    ],
+    "usphone": "ˈɔːf ˈsteɪʃn",
+    "ukphone": "ˈɒf ˈsteɪʃən"
+  },
+  {
+    "name": "racon",
+    "trans": [
+      "n. 雷达应答标"
+    ],
+    "usphone": "ˈreɪkɑːn",
+    "ukphone": "ˈreɪkɒn"
+  },
+  {
+    "name": "gale warning",
+    "trans": [
+      "大风警告（八至九级）"
+    ],
+    "usphone": "ˈɡeɪl ˈwɔːrnɪŋ",
+    "ukphone": "ˈɡeɪl ˈwɔːnɪŋ"
+  },
+  {
+    "name": "Beaufort scale",
+    "trans": [
+      "蒲福风级"
+    ],
+    "usphone": "ˈboʊfərt ˈskeɪl",
+    "ukphone": "ˈbəʊfət ˈskeɪl"
+  },
+  {
+    "name": "gust",
+    "trans": [
+      "n. 阵风"
+    ],
+    "usphone": "ɡʌst",
+    "ukphone": "ɡʌst"
+  },
+  {
+    "name": "squall",
+    "trans": [
+      "n. 飑（突起的短时狂风）"
+    ],
+    "usphone": "skwɔːl",
+    "ukphone": "skwɔːl"
+  },
+  {
+    "name": "back",
+    "trans": [
+      "v. （风向）逆时针转变"
+    ],
+    "usphone": "bæk",
+    "ukphone": "bæk"
+  },
+  {
+    "name": "veer",
+    "trans": [
+      "v. （风向）顺时针转变"
+    ],
+    "usphone": "vɪr",
+    "ukphone": "vɪə"
+  },
+  {
+    "name": "prevailing wind",
+    "trans": [
+      "盛行风"
+    ],
+    "usphone": "prɪˈveɪlɪŋ ˈwɪnd",
+    "ukphone": "prɪˈveɪlɪŋ ˈwɪnd"
+  },
+  {
+    "name": "monsoon",
+    "trans": [
+      "n. 季风"
+    ],
+    "usphone": "ˌmɑːnˈsuːn",
+    "ukphone": "ˌmɒnˈsuːn"
+  },
+  {
+    "name": "typhoon",
+    "trans": [
+      "n. 台风"
+    ],
+    "usphone": "taɪˈfuːn",
+    "ukphone": "taɪˈfuːn"
+  },
+  {
+    "name": "tropical storm",
+    "trans": [
+      "热带风暴"
+    ],
+    "usphone": "ˈtrɑːpɪkl ˈstɔːrm",
+    "ukphone": "ˈtrɒpɪkl ˈstɔːm"
+  },
+  {
+    "name": "tropical cyclone",
+    "trans": [
+      "热带气旋"
+    ],
+    "usphone": "ˈtrɑːpɪkl ˈsaɪkloʊn",
+    "ukphone": "ˈtrɒpɪkl ˈsaɪkləʊn"
+  },
+  {
+    "name": "dangerous semicircle",
+    "trans": [
+      "危险半圆"
+    ],
+    "usphone": "ˈdeɪndʒərəs ˈsemɪsɜːrkl",
+    "ukphone": "ˈdeɪndʒərəs ˈsemɪsɜːkl"
+  },
+  {
+    "name": "depression",
+    "trans": [
+      "n. 低气压"
+    ],
+    "usphone": "dɪˈpreʃn",
+    "ukphone": "dɪˈpreʃn"
+  },
+  {
+    "name": "ridge of high pressure",
+    "trans": [
+      "高压脊"
+    ],
+    "usphone": "ˈrɪdʒ əv ˈhaɪ ˈpreʃər",
+    "ukphone": "ˈrɪdʒ əv ˈhaɪ ˈpreʃə"
+  },
+  {
+    "name": "trough",
+    "trans": [
+      "n. 低压槽；波谷"
+    ],
+    "usphone": "trɔːf",
+    "ukphone": "trɒf"
+  },
+  {
+    "name": "cold front",
+    "trans": [
+      "冷锋"
+    ],
+    "usphone": "ˈkoʊld ˈfrʌnt",
+    "ukphone": "ˈkəʊld ˈfrʌnt"
+  },
+  {
+    "name": "barometer",
+    "trans": [
+      "n. 气压计"
+    ],
+    "usphone": "bəˈrɑːmɪtər",
+    "ukphone": "bəˈrɒmɪtə"
+  },
+  {
+    "name": "atmospheric pressure",
+    "trans": [
+      "大气压"
+    ],
+    "usphone": "ˌætməsˈferɪk ˈpreʃər",
+    "ukphone": "ˌætməsˈferɪk ˈpreʃə"
+  },
+  {
+    "name": "isobar",
+    "trans": [
+      "n. 等压线"
+    ],
+    "usphone": "ˈaɪsəbɑːr",
+    "ukphone": "ˈaɪsəbɑː"
+  },
+  {
+    "name": "visibility",
+    "trans": [
+      "n. 能见度"
+    ],
+    "usphone": "ˌvɪzəˈbɪləti",
+    "ukphone": "ˌvɪzəˈbɪləti"
+  },
+  {
+    "name": "sea state",
+    "trans": [
+      "海况"
+    ],
+    "usphone": "ˈsiː ˈsteɪt",
+    "ukphone": "ˈsiː ˈsteɪt"
+  },
+  {
+    "name": "swell",
+    "trans": [
+      "n. 涌浪"
+    ],
+    "usphone": "swel",
+    "ukphone": "swel"
+  },
+  {
+    "name": "flood tide",
+    "trans": [
+      "涨潮"
+    ],
+    "usphone": "ˈflʌd ˈtaɪd",
+    "ukphone": "ˈflʌd ˈtaɪd"
+  },
+  {
+    "name": "ebb tide",
+    "trans": [
+      "落潮"
+    ],
+    "usphone": "ˈeb ˈtaɪd",
+    "ukphone": "ˈeb ˈtaɪd"
+  },
+  {
+    "name": "high water",
+    "trans": [
+      "高潮"
+    ],
+    "usphone": "ˈhaɪ ˈwɔːtər",
+    "ukphone": "ˈhaɪ ˈwɔːtə"
+  },
+  {
+    "name": "slack water",
+    "trans": [
+      "平潮，平流"
+    ],
+    "usphone": "ˈslæk ˈwɔːtər",
+    "ukphone": "ˈslæk ˈwɔːtə"
+  },
+  {
+    "name": "spring tide",
+    "trans": [
+      "大潮"
+    ],
+    "usphone": "ˈsprɪŋ ˈtaɪd",
+    "ukphone": "ˈsprɪŋ ˈtaɪd"
+  },
+  {
+    "name": "neap tide",
+    "trans": [
+      "小潮"
+    ],
+    "usphone": "ˈniːp ˈtaɪd",
+    "ukphone": "ˈniːp ˈtaɪd"
+  },
+  {
+    "name": "tidal range",
+    "trans": [
+      "潮差"
+    ],
+    "usphone": "ˈtaɪdl ˈreɪndʒ",
+    "ukphone": "ˈtaɪdl ˈreɪndʒ"
+  },
+  {
+    "name": "tidal stream",
+    "trans": [
+      "潮流"
+    ],
+    "usphone": "ˈtaɪdl ˈstriːm",
+    "ukphone": "ˈtaɪdl ˈstriːm"
+  },
+  {
+    "name": "icing",
+    "trans": [
+      "n. 船体结冰"
+    ],
+    "usphone": "ˈaɪsɪŋ",
+    "ukphone": "ˈaɪsɪŋ"
+  },
+  {
+    "name": "fog bank",
+    "trans": [
+      "雾堤，雾团"
+    ],
+    "usphone": "ˈfɔːɡ ˈbæŋk",
+    "ukphone": "ˈfɒɡ ˈbæŋk"
+  },
+  {
+    "name": "collision regulations",
+    "trans": [
+      "避碰规则"
+    ],
+    "usphone": "kəˈlɪʒn ˌreɡjəˈleɪʃənz",
+    "ukphone": "kəˈlɪʒn ˌreɡjuˈleɪʃənz"
+  },
+  {
+    "name": "risk of collision",
+    "trans": [
+      "碰撞危险"
+    ],
+    "usphone": "ˈrɪsk əv kəˈlɪʒn",
+    "ukphone": "ˈrɪsk əv kəˈlɪʒn"
+  },
+  {
+    "name": "safe speed",
+    "trans": [
+      "安全航速"
+    ],
+    "usphone": "ˈseɪf ˈspiːd",
+    "ukphone": "ˈseɪf ˈspiːd"
+  },
+  {
+    "name": "give-way vessel",
+    "trans": [
+      "让路船"
+    ],
+    "usphone": "ˈɡɪvweɪ ˈvesl",
+    "ukphone": "ˈɡɪvweɪ ˈvesl"
+  },
+  {
+    "name": "stand-on vessel",
+    "trans": [
+      "直航船"
+    ],
+    "usphone": "ˈstændɑːn ˈvesl",
+    "ukphone": "ˈstændɒn ˈvesl"
+  },
+  {
+    "name": "give way",
+    "trans": [
+      "让路"
+    ],
+    "usphone": "ˈɡɪv ˈweɪ",
+    "ukphone": "ˈɡɪv ˈweɪ"
+  },
+  {
+    "name": "keep out of the way",
+    "trans": [
+      "避让，让开"
+    ],
+    "usphone": "ˈkiːp ˈaʊt əv ðə ˈweɪ",
+    "ukphone": "ˈkiːp ˈaʊt əv ðə ˈweɪ"
+  },
+  {
+    "name": "head-on situation",
+    "trans": [
+      "对遇局面"
+    ],
+    "usphone": "ˌhedˈɑːn ˌsɪtʃuˈeɪʃn",
+    "ukphone": "ˌhedˈɒn ˌsɪtʃuˈeɪʃn"
+  },
+  {
+    "name": "crossing situation",
+    "trans": [
+      "交叉相遇局面"
+    ],
+    "usphone": "ˈkrɔːsɪŋ ˌsɪtʃuˈeɪʃn",
+    "ukphone": "ˈkrɒsɪŋ ˌsɪtʃuˈeɪʃn"
+  },
+  {
+    "name": "overtake",
+    "trans": [
+      "v. 追越"
+    ],
+    "usphone": "ˌoʊvərˈteɪk",
+    "ukphone": "ˌəʊvəˈteɪk"
+  },
+  {
+    "name": "overtaking vessel",
+    "trans": [
+      "追越船"
+    ],
+    "usphone": "ˌoʊvərˈteɪkɪŋ ˈvesl",
+    "ukphone": "ˌəʊvəˈteɪkɪŋ ˈvesl"
+  },
+  {
+    "name": "power-driven vessel",
+    "trans": [
+      "机动船"
+    ],
+    "usphone": "ˈpaʊərdrɪvn ˈvesl",
+    "ukphone": "ˈpaʊədrɪvn ˈvesl"
+  },
+  {
+    "name": "not under command",
+    "trans": [
+      "失去控制的"
+    ],
+    "usphone": "ˈnɑːt ˈʌndər kəˈmænd",
+    "ukphone": "ˈnɒt ˈʌndə kəˈmɑːnd"
+  },
+  {
+    "name": "restricted in her ability to manoeuvre",
+    "trans": [
+      "操纵能力受到限制的"
+    ],
+    "usphone": "rɪˈstrɪktɪd ɪn ˈhɜːr əˈbɪləti tə məˈnuːvər",
+    "ukphone": "rɪˈstrɪktɪd ɪn ˈhɜː əˈbɪləti tə məˈnuːvə"
+  },
+  {
+    "name": "constrained by her draught",
+    "trans": [
+      "限于吃水的"
+    ],
+    "usphone": "kənˈstreɪnd baɪ ˈhɜːr ˈdræft",
+    "ukphone": "kənˈstreɪnd baɪ ˈhɜː ˈdrɑːft"
+  },
+  {
+    "name": "engaged in fishing",
+    "trans": [
+      "从事捕鱼的"
+    ],
+    "usphone": "ɪnˈɡeɪdʒd ɪn ˈfɪʃɪŋ",
+    "ukphone": "ɪnˈɡeɪdʒd ɪn ˈfɪʃɪŋ"
+  },
+  {
+    "name": "underway",
+    "trans": [
+      "adj. 在航的（未锚、系、搁浅）"
+    ],
+    "usphone": "ˌʌndərˈweɪ",
+    "ukphone": "ˌʌndəˈweɪ"
+  },
+  {
+    "name": "make way",
+    "trans": [
+      "对水移动"
+    ],
+    "usphone": "ˈmeɪk ˈweɪ",
+    "ukphone": "ˈmeɪk ˈweɪ"
+  },
+  {
+    "name": "narrow channel",
+    "trans": [
+      "狭水道"
+    ],
+    "usphone": "ˈnæroʊ ˈtʃænl",
+    "ukphone": "ˈnærəʊ ˈtʃænl"
+  },
+  {
+    "name": "traffic separation scheme",
+    "trans": [
+      "分道通航制"
+    ],
+    "usphone": "ˈtræfɪk ˌsepəˈreɪʃn ˈskiːm",
+    "ukphone": "ˈtræfɪk ˌsepəˈreɪʃn ˈskiːm"
+  },
+  {
+    "name": "traffic lane",
+    "trans": [
+      "通航分道"
+    ],
+    "usphone": "ˈtræfɪk ˈleɪn",
+    "ukphone": "ˈtræfɪk ˈleɪn"
+  },
+  {
+    "name": "separation zone",
+    "trans": [
+      "分隔带"
+    ],
+    "usphone": "ˌsepəˈreɪʃn ˈzoʊn",
+    "ukphone": "ˌsepəˈreɪʃn ˈzəʊn"
+  },
+  {
+    "name": "inshore traffic zone",
+    "trans": [
+      "沿岸通航带"
+    ],
+    "usphone": "ˌɪnˈʃɔːr ˈtræfɪk ˈzoʊn",
+    "ukphone": "ˌɪnˈʃɔː ˈtræfɪk ˈzəʊn"
+  },
+  {
+    "name": "close-quarters situation",
+    "trans": [
+      "紧迫局面"
+    ],
+    "usphone": "ˌkloʊsˈkwɔːrtərz ˌsɪtʃuˈeɪʃn",
+    "ukphone": "ˌkləʊsˈkwɔːtəz ˌsɪtʃuˈeɪʃn"
+  },
+  {
+    "name": "pass astern of",
+    "trans": [
+      "从……船尾通过"
+    ],
+    "usphone": "ˈpæs əˈstɜːrn əv",
+    "ukphone": "ˈpɑːs əˈstɜːn əv"
+  },
+  {
+    "name": "closest point of approach",
+    "trans": [
+      "最近会遇点；最近会遇距离"
+    ],
+    "usphone": "ˈkloʊsɪst ˈpɔɪnt əv əˈproʊtʃ",
+    "ukphone": "ˈkləʊsɪst ˈpɔɪnt əv əˈprəʊtʃ"
+  },
+  {
+    "name": "bold alteration",
+    "trans": [
+      "大幅度改向"
+    ],
+    "usphone": "ˈboʊld ˌɔːltəˈreɪʃn",
+    "ukphone": "ˈbəʊld ˌɔːltəˈreɪʃn"
+  },
+  {
+    "name": "good seamanship",
+    "trans": [
+      "良好船艺"
+    ],
+    "usphone": "ˈɡʊd ˈsiːmənʃɪp",
+    "ukphone": "ˈɡʊd ˈsiːmənʃɪp"
+  },
+  {
+    "name": "navigation lights",
+    "trans": [
+      "航行灯"
+    ],
+    "usphone": "ˌnævɪˈɡeɪʃn ˈlaɪts",
+    "ukphone": "ˌnævɪˈɡeɪʃn ˈlaɪts"
+  },
+  {
+    "name": "sidelight",
+    "trans": [
+      "n. 舷灯"
+    ],
+    "usphone": "ˈsaɪdlaɪt",
+    "ukphone": "ˈsaɪdlaɪt"
+  },
+  {
+    "name": "masthead light",
+    "trans": [
+      "桅灯"
+    ],
+    "usphone": "ˈmæsthed ˈlaɪt",
+    "ukphone": "ˈmɑːsthed ˈlaɪt"
+  },
+  {
+    "name": "stern light",
+    "trans": [
+      "尾灯"
+    ],
+    "usphone": "ˈstɜːrn ˈlaɪt",
+    "ukphone": "ˈstɜːn ˈlaɪt"
+  },
+  {
+    "name": "all-round light",
+    "trans": [
+      "环照灯"
+    ],
+    "usphone": "ˌɔːlˈraʊnd ˈlaɪt",
+    "ukphone": "ˌɔːlˈraʊnd ˈlaɪt"
+  },
+  {
+    "name": "towing light",
+    "trans": [
+      "拖带灯"
+    ],
+    "usphone": "ˈtoʊɪŋ ˈlaɪt",
+    "ukphone": "ˈtəʊɪŋ ˈlaɪt"
+  },
+  {
+    "name": "anchor light",
+    "trans": [
+      "锚灯"
+    ],
+    "usphone": "ˈæŋkər ˈlaɪt",
+    "ukphone": "ˈæŋkə ˈlaɪt"
+  },
+  {
+    "name": "anchor ball",
+    "trans": [
+      "锚球（白天锚泊挂的黑球）"
+    ],
+    "usphone": "ˈæŋkər ˈbɔːl",
+    "ukphone": "ˈæŋkə ˈbɔːl"
+  },
+  {
+    "name": "day shape",
+    "trans": [
+      "号型（白天挂的黑色信号）"
+    ],
+    "usphone": "ˈdeɪ ˈʃeɪp",
+    "ukphone": "ˈdeɪ ˈʃeɪp"
+  },
+  {
+    "name": "whistle",
+    "trans": [
+      "n. 号笛"
+    ],
+    "usphone": "ˈwɪsl",
+    "ukphone": "ˈwɪsl"
+  },
+  {
+    "name": "short blast",
+    "trans": [
+      "短声（约 1 秒）"
+    ],
+    "usphone": "ˈʃɔːrt ˈblæst",
+    "ukphone": "ˈʃɔːt ˈblɑːst"
+  },
+  {
+    "name": "prolonged blast",
+    "trans": [
+      "长声（4 至 6 秒）"
+    ],
+    "usphone": "prəˈlɔːŋd ˈblæst",
+    "ukphone": "prəˈlɒŋd ˈblɑːst"
+  },
+  {
+    "name": "fog signal",
+    "trans": [
+      "雾号"
+    ],
+    "usphone": "ˈfɔːɡ ˈsɪɡnl",
+    "ukphone": "ˈfɒɡ ˈsɪɡnl"
+  },
+  {
+    "name": "helm order",
+    "trans": [
+      "舵令"
+    ],
+    "usphone": "ˈhelm ˈɔːrdər",
+    "ukphone": "ˈhelm ˈɔːdə"
+  },
+  {
+    "name": "rudder",
+    "trans": [
+      "n. 舵"
+    ],
+    "usphone": "ˈrʌdər",
+    "ukphone": "ˈrʌdə"
+  },
+  {
+    "name": "midships",
+    "trans": [
+      "adv. 正舵（舵令）"
+    ],
+    "usphone": "ˈmɪdʃɪps",
+    "ukphone": "ˈmɪdʃɪps"
+  },
+  {
+    "name": "port ten",
+    "trans": [
+      "左舵十（舵令）"
+    ],
+    "usphone": "ˈpɔːrt ˈten",
+    "ukphone": "ˈpɔːt ˈten"
+  },
+  {
+    "name": "hard-a-starboard",
+    "trans": [
+      "adv. 右满舵（舵令）"
+    ],
+    "usphone": "ˌhɑːrdəˈstɑːrbərd",
+    "ukphone": "ˌhɑːdəˈstɑːbəd"
+  },
+  {
+    "name": "hard-a-port",
+    "trans": [
+      "adv. 左满舵（舵令）"
+    ],
+    "usphone": "ˌhɑːrdəˈpɔːrt",
+    "ukphone": "ˌhɑːdəˈpɔːt"
+  },
+  {
+    "name": "steady as she goes",
+    "trans": [
+      "照直走，把定（保持当前航向）"
+    ],
+    "usphone": "ˈstedi əz ˈʃi ˈɡoʊz",
+    "ukphone": "ˈstedi əz ˈʃiː ˈɡəʊz"
+  },
+  {
+    "name": "ease to five",
+    "trans": [
+      "回到五（减小舵角到 5 度）"
+    ],
+    "usphone": "ˈiːz tə ˈfaɪv",
+    "ukphone": "ˈiːz tə ˈfaɪv"
+  },
+  {
+    "name": "meet her",
+    "trans": [
+      "压舵（用反舵稳住船首）"
+    ],
+    "usphone": "ˈmiːt ˈhɜːr",
+    "ukphone": "ˈmiːt ˈhɜː"
+  },
+  {
+    "name": "nothing to port",
+    "trans": [
+      "不要偏左（舵令）"
+    ],
+    "usphone": "ˈnʌθɪŋ tə ˈpɔːrt",
+    "ukphone": "ˈnʌθɪŋ tə ˈpɔːt"
+  },
+  {
+    "name": "stand by engine",
+    "trans": [
+      "备车"
+    ],
+    "usphone": "ˈstænd baɪ ˈendʒɪn",
+    "ukphone": "ˈstænd baɪ ˈendʒɪn"
+  },
+  {
+    "name": "dead slow ahead",
+    "trans": [
+      "前进微速（车令）"
+    ],
+    "usphone": "ˈded ˈsloʊ əˈhed",
+    "ukphone": "ˈded ˈsləʊ əˈhed"
+  },
+  {
+    "name": "half astern",
+    "trans": [
+      "后退二（半速后退，车令）"
+    ],
+    "usphone": "ˈhæf əˈstɜːrn",
+    "ukphone": "ˈhɑːf əˈstɜːn"
+  },
+  {
+    "name": "full ahead",
+    "trans": [
+      "前进三（全速前进，车令）"
+    ],
+    "usphone": "ˈfʊl əˈhed",
+    "ukphone": "ˈfʊl əˈhed"
+  },
+  {
+    "name": "finished with engine",
+    "trans": [
+      "完车"
+    ],
+    "usphone": "ˈfɪnɪʃt wɪð ˈendʒɪn",
+    "ukphone": "ˈfɪnɪʃt wɪð ˈendʒɪn"
+  },
+  {
+    "name": "bow thruster",
+    "trans": [
+      "艏侧推器"
+    ],
+    "usphone": "ˈbaʊ ˈθrʌstər",
+    "ukphone": "ˈbaʊ ˈθrʌstə"
+  },
+  {
+    "name": "propeller",
+    "trans": [
+      "n. 螺旋桨"
+    ],
+    "usphone": "prəˈpelər",
+    "ukphone": "prəˈpelə"
+  },
+  {
+    "name": "fixed pitch propeller",
+    "trans": [
+      "定距桨"
+    ],
+    "usphone": "ˈfɪkst ˈpɪtʃ prəˈpelər",
+    "ukphone": "ˈfɪkst ˈpɪtʃ prəˈpelə"
+  },
+  {
+    "name": "transverse thrust",
+    "trans": [
+      "螺旋桨横向力"
+    ],
+    "usphone": "ˈtrænzvɜːrs ˈθrʌst",
+    "ukphone": "ˈtrænzvɜːs ˈθrʌst"
+  },
+  {
+    "name": "steerageway",
+    "trans": [
+      "n. 舵效航速（舵能起作用）"
+    ],
+    "usphone": "ˈstɪrɪdʒweɪ",
+    "ukphone": "ˈstɪərɪdʒweɪ"
+  },
+  {
+    "name": "turning circle",
+    "trans": [
+      "旋回圈"
+    ],
+    "usphone": "ˈtɜːrnɪŋ ˈsɜːrkl",
+    "ukphone": "ˈtɜːnɪŋ ˈsɜːkl"
+  },
+  {
+    "name": "tactical diameter",
+    "trans": [
+      "旋回初径（转 180 度时）"
+    ],
+    "usphone": "ˈtæktɪkl daɪˈæmɪtər",
+    "ukphone": "ˈtæktɪkl daɪˈæmɪtə"
+  },
+  {
+    "name": "stopping distance",
+    "trans": [
+      "冲程，停船距离"
+    ],
+    "usphone": "ˈstɑːpɪŋ ˈdɪstəns",
+    "ukphone": "ˈstɒpɪŋ ˈdɪstəns"
+  },
+  {
+    "name": "crash stop",
+    "trans": [
+      "紧急停船（全速倒车）"
+    ],
+    "usphone": "ˈkræʃ ˈstɑːp",
+    "ukphone": "ˈkræʃ ˈstɒp"
+  },
+  {
+    "name": "headway",
+    "trans": [
+      "n. 前进的速度；前冲"
+    ],
+    "usphone": "ˈhedweɪ",
+    "ukphone": "ˈhedweɪ"
+  },
+  {
+    "name": "sternway",
+    "trans": [
+      "n. 后退的速度；后缩"
+    ],
+    "usphone": "ˈstɜːrnweɪ",
+    "ukphone": "ˈstɜːnweɪ"
+  },
+  {
+    "name": "leeway",
+    "trans": [
+      "n. 风压差（被风吹偏）"
+    ],
+    "usphone": "ˈliːweɪ",
+    "ukphone": "ˈliːweɪ"
+  },
+  {
+    "name": "squat",
+    "trans": [
+      "n. 船体下沉（浅水快速时）"
+    ],
+    "usphone": "skwɑːt",
+    "ukphone": "skwɒt"
+  },
+  {
+    "name": "bank effect",
+    "trans": [
+      "岸壁效应"
+    ],
+    "usphone": "ˈbæŋk ɪˈfekt",
+    "ukphone": "ˈbæŋk ɪˈfekt"
+  },
+  {
+    "name": "interaction",
+    "trans": [
+      "n. 船吸，船间效应"
+    ],
+    "usphone": "ˌɪntərˈækʃn",
+    "ukphone": "ˌɪntəˈrækʃən"
+  },
+  {
+    "name": "heave to",
+    "trans": [
+      "滞航（顶浪低速，维持船位）"
+    ],
+    "usphone": "ˈhiːv ˈtuː",
+    "ukphone": "ˈhiːv ˈtuː"
+  },
+  {
+    "name": "windward",
+    "trans": [
+      "adj. 上风的"
+    ],
+    "usphone": "ˈwɪndwərd",
+    "ukphone": "ˈwɪndwəd"
+  },
+  {
+    "name": "leeward",
+    "trans": [
+      "adj. 下风的"
+    ],
+    "usphone": "ˈliːwərd",
+    "ukphone": "ˈliːwəd"
+  },
+  {
+    "name": "pitch",
+    "trans": [
+      "v. 纵摇"
+    ],
+    "usphone": "pɪtʃ",
+    "ukphone": "pɪtʃ"
+  },
+  {
+    "name": "roll",
+    "trans": [
+      "v. 横摇"
+    ],
+    "usphone": "roʊl",
+    "ukphone": "rəʊl"
+  },
+  {
+    "name": "yaw",
+    "trans": [
+      "v. 首摇，偏荡"
+    ],
+    "usphone": "jɔː",
+    "ukphone": "jɔː"
+  },
+  {
+    "name": "heavy weather",
+    "trans": [
+      "恶劣天气，大风浪"
+    ],
+    "usphone": "ˈhevi ˈweðər",
+    "ukphone": "ˈhevi ˈweðə"
+  },
+  {
+    "name": "pilot",
+    "trans": [
+      "n. 引航员，引水员"
+    ],
+    "usphone": "ˈpaɪlət",
+    "ukphone": "ˈpaɪlət"
+  },
+  {
+    "name": "pilotage",
+    "trans": [
+      "n. 引航"
+    ],
+    "usphone": "ˈpaɪlətɪdʒ",
+    "ukphone": "ˈpaɪlətɪdʒ"
+  },
+  {
+    "name": "pilot station",
+    "trans": [
+      "引航站，引航员登船点"
+    ],
+    "usphone": "ˈpaɪlət ˈsteɪʃn",
+    "ukphone": "ˈpaɪlət ˈsteɪʃən"
+  },
+  {
+    "name": "pilot boat",
+    "trans": [
+      "引航艇"
+    ],
+    "usphone": "ˈpaɪlət ˈboʊt",
+    "ukphone": "ˈpaɪlət ˈbəʊt"
+  },
+  {
+    "name": "pilot ladder",
+    "trans": [
+      "引航员软梯"
+    ],
+    "usphone": "ˈpaɪlət ˈlædər",
+    "ukphone": "ˈpaɪlət ˈlædə"
+  },
+  {
+    "name": "make a lee",
+    "trans": [
+      "做下风（用船身挡风浪）"
+    ],
+    "usphone": "ˈmeɪk ə ˈliː",
+    "ukphone": "ˈmeɪk ə ˈliː"
+  },
+  {
+    "name": "master-pilot exchange",
+    "trans": [
+      "船长与引航员信息交换"
+    ],
+    "usphone": "ˌmæstərˈpaɪlət ɪksˈtʃeɪndʒ",
+    "ukphone": "ˌmɑːstəˈpaɪlət ɪksˈtʃeɪndʒ"
+  },
+  {
+    "name": "fairway",
+    "trans": [
+      "n. 航道"
+    ],
+    "usphone": "ˈferweɪ",
+    "ukphone": "ˈfeəweɪ"
+  },
+  {
+    "name": "harbour master",
+    "trans": [
+      "港长"
+    ],
+    "usphone": "ˈhɑːrbər ˈmæstər",
+    "ukphone": "ˈhɑːbə ˈmɑːstə"
+  },
+  {
+    "name": "berth",
+    "trans": [
+      "n. 泊位"
+    ],
+    "usphone": "bɜːrθ",
+    "ukphone": "bɜːθ"
+  },
+  {
+    "name": "quay",
+    "trans": [
+      "n. 码头，岸壁"
+    ],
+    "usphone": "kiː",
+    "ukphone": "kiː"
+  },
+  {
+    "name": "jetty",
+    "trans": [
+      "n. 突堤码头，栈桥"
+    ],
+    "usphone": "ˈdʒeti",
+    "ukphone": "ˈdʒeti"
+  },
+  {
+    "name": "breakwater",
+    "trans": [
+      "n. 防波堤"
+    ],
+    "usphone": "ˈbreɪkwɔːtər",
+    "ukphone": "ˈbreɪkwɔːtə"
+  },
+  {
+    "name": "dolphin",
+    "trans": [
+      "n. 系缆墩"
+    ],
+    "usphone": "ˈdɑːlfɪn",
+    "ukphone": "ˈdɒlfɪn"
+  },
+  {
+    "name": "bollard",
+    "trans": [
+      "n. 缆桩（岸上带缆用）"
+    ],
+    "usphone": "ˈbɑːlərd",
+    "ukphone": "ˈbɒlɑːd"
+  },
+  {
+    "name": "fender",
+    "trans": [
+      "n. 碰垫"
+    ],
+    "usphone": "ˈfendər",
+    "ukphone": "ˈfendə"
+  },
+  {
+    "name": "mooring line",
+    "trans": [
+      "系泊缆"
+    ],
+    "usphone": "ˈmʊrɪŋ ˈlaɪn",
+    "ukphone": "ˈmʊərɪŋ ˈlaɪn"
+  },
+  {
+    "name": "head line",
+    "trans": [
+      "艏缆"
+    ],
+    "usphone": "ˈhed ˈlaɪn",
+    "ukphone": "ˈhed ˈlaɪn"
+  },
+  {
+    "name": "breast line",
+    "trans": [
+      "横缆"
+    ],
+    "usphone": "ˈbrest ˈlaɪn",
+    "ukphone": "ˈbrest ˈlaɪn"
+  },
+  {
+    "name": "spring",
+    "trans": [
+      "n. 倒缆"
+    ],
+    "usphone": "sprɪŋ",
+    "ukphone": "sprɪŋ"
+  },
+  {
+    "name": "heaving line",
+    "trans": [
+      "撇缆"
+    ],
+    "usphone": "ˈhiːvɪŋ ˈlaɪn",
+    "ukphone": "ˈhiːvɪŋ ˈlaɪn"
+  },
+  {
+    "name": "snap-back zone",
+    "trans": [
+      "断缆反弹危险区"
+    ],
+    "usphone": "ˈsnæpbæk ˈzoʊn",
+    "ukphone": "ˈsnæpbæk ˈzəʊn"
+  },
+  {
+    "name": "winch",
+    "trans": [
+      "n. 绞车"
+    ],
+    "usphone": "wɪntʃ",
+    "ukphone": "wɪntʃ"
+  },
+  {
+    "name": "windlass",
+    "trans": [
+      "n. 锚机"
+    ],
+    "usphone": "ˈwɪndləs",
+    "ukphone": "ˈwɪndləs"
+  },
+  {
+    "name": "fairlead",
+    "trans": [
+      "n. 导缆器"
+    ],
+    "usphone": "ˈferliːd",
+    "ukphone": "ˈfeəliːd"
+  },
+  {
+    "name": "make fast",
+    "trans": [
+      "系牢，带缆"
+    ],
+    "usphone": "ˈmeɪk ˈfæst",
+    "ukphone": "ˈmeɪk ˈfɑːst"
+  },
+  {
+    "name": "heave in",
+    "trans": [
+      "绞进（缆绳或锚链）"
+    ],
+    "usphone": "ˈhiːv ˈɪn",
+    "ukphone": "ˈhiːv ˈɪn"
+  },
+  {
+    "name": "pay out",
+    "trans": [
+      "松出（缆绳）"
+    ],
+    "usphone": "ˈpeɪ ˈaʊt",
+    "ukphone": "ˈpeɪ ˈaʊt"
+  },
+  {
+    "name": "slack away",
+    "trans": [
+      "松缆，放松"
+    ],
+    "usphone": "ˈslæk əˈweɪ",
+    "ukphone": "ˈslæk əˈweɪ"
+  },
+  {
+    "name": "take up the slack",
+    "trans": [
+      "收紧（松弛的缆绳）"
+    ],
+    "usphone": "ˈteɪk ˈʌp ðə ˈslæk",
+    "ukphone": "ˈteɪk ˈʌp ðə ˈslæk"
+  },
+  {
+    "name": "single up",
+    "trans": [
+      "单绑（离泊前只留少数缆）"
+    ],
+    "usphone": "ˈsɪŋɡl ˈʌp",
+    "ukphone": "ˈsɪŋɡl ˈʌp"
+  },
+  {
+    "name": "cast off",
+    "trans": [
+      "解缆，解掉"
+    ],
+    "usphone": "ˈkæst ˈɔːf",
+    "ukphone": "ˈkɑːst ˈɒf"
+  },
+  {
+    "name": "alongside",
+    "trans": [
+      "adv. 靠泊，傍靠"
+    ],
+    "usphone": "əˌlɔːŋˈsaɪd",
+    "ukphone": "əˌlɒŋˈsaɪd"
+  },
+  {
+    "name": "towline",
+    "trans": [
+      "n. 拖缆"
+    ],
+    "usphone": "ˈtoʊlaɪn",
+    "ukphone": "ˈtəʊlaɪn"
+  },
+  {
+    "name": "swinging basin",
+    "trans": [
+      "掉头区"
+    ],
+    "usphone": "ˈswɪŋɪŋ ˈbeɪsn",
+    "ukphone": "ˈswɪŋɪŋ ˈbeɪsn"
+  },
+  {
+    "name": "anchorage",
+    "trans": [
+      "n. 锚地"
+    ],
+    "usphone": "ˈæŋkərɪdʒ",
+    "ukphone": "ˈæŋkərɪdʒ"
+  },
+  {
+    "name": "drop anchor",
+    "trans": [
+      "抛锚"
+    ],
+    "usphone": "ˈdrɑːp ˈæŋkər",
+    "ukphone": "ˈdrɒp ˈæŋkə"
+  },
+  {
+    "name": "let go",
+    "trans": [
+      "抛（锚）；解掉（缆）"
+    ],
+    "usphone": "ˈlet ˈɡoʊ",
+    "ukphone": "ˈlet ˈɡəʊ"
+  },
+  {
+    "name": "weigh anchor",
+    "trans": [
+      "起锚"
+    ],
+    "usphone": "ˈweɪ ˈæŋkər",
+    "ukphone": "ˈweɪ ˈæŋkə"
+  },
+  {
+    "name": "anchor cable",
+    "trans": [
+      "锚链"
+    ],
+    "usphone": "ˈæŋkər ˈkeɪbl",
+    "ukphone": "ˈæŋkə ˈkeɪbl"
+  },
+  {
+    "name": "shackle",
+    "trans": [
+      "n. 节（锚链长度，约 27.5 米）；卸扣"
+    ],
+    "usphone": "ˈʃækl",
+    "ukphone": "ˈʃækl"
+  },
+  {
+    "name": "anchor chain locker",
+    "trans": [
+      "锚链舱"
+    ],
+    "usphone": "ˈæŋkər ˈtʃeɪn ˈlɑːkər",
+    "ukphone": "ˈæŋkə ˈtʃeɪn ˈlɒkə"
+  },
+  {
+    "name": "hawsepipe",
+    "trans": [
+      "n. 锚链筒"
+    ],
+    "usphone": "ˈhɔːzpaɪp",
+    "ukphone": "ˈhɔːzpaɪp"
+  },
+  {
+    "name": "fluke",
+    "trans": [
+      "n. 锚爪"
+    ],
+    "usphone": "fluːk",
+    "ukphone": "fluːk"
+  },
+  {
+    "name": "up and down",
+    "trans": [
+      "（锚链）垂直"
+    ],
+    "usphone": "ˈʌp ən ˈdaʊn",
+    "ukphone": "ˈʌp ən ˈdaʊn"
+  },
+  {
+    "name": "anchor aweigh",
+    "trans": [
+      "锚离底"
+    ],
+    "usphone": "ˈæŋkər əˈweɪ",
+    "ukphone": "ˈæŋkə əˈweɪ"
+  },
+  {
+    "name": "brought up",
+    "trans": [
+      "锚已抓牢，船已停稳"
+    ],
+    "usphone": "ˈbrɔːt ˈʌp",
+    "ukphone": "ˈbrɔːt ˈʌp"
+  },
+  {
+    "name": "holding ground",
+    "trans": [
+      "锚抓底质"
+    ],
+    "usphone": "ˈhoʊldɪŋ ˈɡraʊnd",
+    "ukphone": "ˈhəʊldɪŋ ˈɡraʊnd"
+  },
+  {
+    "name": "seabed",
+    "trans": [
+      "n. 海底"
+    ],
+    "usphone": "ˈsiːbed",
+    "ukphone": "ˈsiːbed"
+  },
+  {
+    "name": "dragging anchor",
+    "trans": [
+      "走锚"
+    ],
+    "usphone": "ˈdræɡɪŋ ˈæŋkər",
+    "ukphone": "ˈdræɡɪŋ ˈæŋkə"
+  },
+  {
+    "name": "dredge",
+    "trans": [
+      "v. 拖锚航行（有意让锚拖底）"
+    ],
+    "usphone": "dredʒ",
+    "ukphone": "dredʒ"
+  },
+  {
+    "name": "foul anchor",
+    "trans": [
+      "锚链绞缠的锚，不清爽"
+    ],
+    "usphone": "ˈfaʊl ˈæŋkər",
+    "ukphone": "ˈfaʊl ˈæŋkə"
+  },
+  {
+    "name": "clear",
+    "trans": [
+      "adj. 清爽的（锚或螺旋桨无缠绕）"
+    ],
+    "usphone": "klɪr",
+    "ukphone": "klɪə"
+  },
+  {
+    "name": "anchor watch",
+    "trans": [
+      "锚更（锚泊值班）"
+    ],
+    "usphone": "ˈæŋkər ˈwɑːtʃ",
+    "ukphone": "ˈæŋkə ˈwɒtʃ"
+  },
+  {
+    "name": "swinging room",
+    "trans": [
+      "回旋余地（锚泊时）"
+    ],
+    "usphone": "ˈswɪŋɪŋ ˈruːm",
+    "ukphone": "ˈswɪŋɪŋ ˈruːm"
+  },
+  {
+    "name": "walk back",
+    "trans": [
+      "用锚机慢慢松出（锚链）"
+    ],
+    "usphone": "ˈwɔːk ˈbæk",
+    "ukphone": "ˈwɔːk ˈbæk"
+  },
+  {
+    "name": "stowage plan",
+    "trans": [
+      "积载图，配载图"
+    ],
+    "usphone": "ˈstoʊɪdʒ ˈplæn",
+    "ukphone": "ˈstəʊɪdʒ ˈplæn"
+  },
+  {
+    "name": "bay plan",
+    "trans": [
+      "集装箱行箱位图"
+    ],
+    "usphone": "ˈbeɪ ˈplæn",
+    "ukphone": "ˈbeɪ ˈplæn"
+  },
+  {
+    "name": "bulk cargo",
+    "trans": [
+      "散货"
+    ],
+    "usphone": "ˈbʌlk ˈkɑːrɡoʊ",
+    "ukphone": "ˈbʌlk ˈkɑːɡəʊ"
+  },
+  {
+    "name": "reefer container",
+    "trans": [
+      "冷藏集装箱"
+    ],
+    "usphone": "ˈriːfər kənˈteɪnər",
+    "ukphone": "ˈriːfə kənˈteɪnə"
+  },
+  {
+    "name": "heavy lift",
+    "trans": [
+      "重大件（超重货）"
+    ],
+    "usphone": "ˈhevi ˈlɪft",
+    "ukphone": "ˈhevi ˈlɪft"
+  },
+  {
+    "name": "dangerous goods",
+    "trans": [
+      "危险货物"
+    ],
+    "usphone": "ˈdeɪndʒərəs ˈɡʊdz",
+    "ukphone": "ˈdeɪndʒərəs ˈɡʊdz"
+  },
+  {
+    "name": "segregation",
+    "trans": [
+      "n. 隔离（危险货物分开堆放）"
+    ],
+    "usphone": "ˌseɡrɪˈɡeɪʃn",
+    "ukphone": "ˌseɡrɪˈɡeɪʃn"
+  },
+  {
+    "name": "stevedore",
+    "trans": [
+      "n. 装卸工人，码头工人"
+    ],
+    "usphone": "ˈstiːvədɔːr",
+    "ukphone": "ˈstiːvɪdɔː"
+  },
+  {
+    "name": "tally",
+    "trans": [
+      "n. 理货，点数"
+    ],
+    "usphone": "ˈtæli",
+    "ukphone": "ˈtæli"
+  },
+  {
+    "name": "derrick",
+    "trans": [
+      "n. 吊杆"
+    ],
+    "usphone": "ˈderɪk",
+    "ukphone": "ˈderɪk"
+  },
+  {
+    "name": "deck crane",
+    "trans": [
+      "甲板起重机，克令吊"
+    ],
+    "usphone": "ˈdek ˈkreɪn",
+    "ukphone": "ˈdek ˈkreɪn"
+  },
+  {
+    "name": "grab",
+    "trans": [
+      "n. 抓斗"
+    ],
+    "usphone": "ɡræb",
+    "ukphone": "ɡræb"
+  },
+  {
+    "name": "sling",
+    "trans": [
+      "n. 吊索，吊货绳"
+    ],
+    "usphone": "slɪŋ",
+    "ukphone": "slɪŋ"
+  },
+  {
+    "name": "safe working load",
+    "trans": [
+      "安全工作负荷"
+    ],
+    "usphone": "ˈseɪf ˈwɜːrkɪŋ ˈloʊd",
+    "ukphone": "ˈseɪf ˈwɜːkɪŋ ˈləʊd"
+  },
+  {
+    "name": "dunnage",
+    "trans": [
+      "n. 垫舱物料"
+    ],
+    "usphone": "ˈdʌnɪdʒ",
+    "ukphone": "ˈdʌnɪdʒ"
+  },
+  {
+    "name": "lashing",
+    "trans": [
+      "n. 绑扎（用具）"
+    ],
+    "usphone": "ˈlæʃɪŋ",
+    "ukphone": "ˈlæʃɪŋ"
+  },
+  {
+    "name": "turnbuckle",
+    "trans": [
+      "n. 花篮螺丝，松紧螺旋扣"
+    ],
+    "usphone": "ˈtɜːrnbʌkl",
+    "ukphone": "ˈtɜːnbʌkl"
+  },
+  {
+    "name": "twist lock",
+    "trans": [
+      "扭锁（固定集装箱）"
+    ],
+    "usphone": "ˈtwɪst ˈlɑːk",
+    "ukphone": "ˈtwɪst ˈlɒk"
+  },
+  {
+    "name": "shift",
+    "trans": [
+      "v. （货物）移动，移位"
+    ],
+    "usphone": "ʃɪft",
+    "ukphone": "ʃɪft"
+  },
+  {
+    "name": "trimming",
+    "trans": [
+      "n. 平舱（把散货扒平）"
+    ],
+    "usphone": "ˈtrɪmɪŋ",
+    "ukphone": "ˈtrɪmɪŋ"
+  },
+  {
+    "name": "stowage factor",
+    "trans": [
+      "积载因数"
+    ],
+    "usphone": "ˈstoʊɪdʒ ˈfæktər",
+    "ukphone": "ˈstəʊɪdʒ ˈfæktə"
+  },
+  {
+    "name": "broken stowage",
+    "trans": [
+      "亏舱"
+    ],
+    "usphone": "ˈbroʊkən ˈstoʊɪdʒ",
+    "ukphone": "ˈbrəʊkən ˈstəʊɪdʒ"
+  },
+  {
+    "name": "ventilation",
+    "trans": [
+      "n. 通风"
+    ],
+    "usphone": "ˌventɪˈleɪʃn",
+    "ukphone": "ˌventɪˈleɪʃn"
+  },
+  {
+    "name": "ship's sweat",
+    "trans": [
+      "船体汗水（舱内凝水）"
+    ],
+    "usphone": "ˈʃɪps ˈswet",
+    "ukphone": "ˈʃɪps ˈswet"
+  },
+  {
+    "name": "liquefaction",
+    "trans": [
+      "n. （散货）液化，流态化"
+    ],
+    "usphone": "ˌlɪkwəˈfækʃən",
+    "ukphone": "ˌlɪkwɪˈfækʃən"
+  },
+  {
+    "name": "draught survey",
+    "trans": [
+      "水尺计重"
+    ],
+    "usphone": "ˈdræft ˈsɜːrveɪ",
+    "ukphone": "ˈdrɑːft ˈsɜːveɪ"
+  },
+  {
+    "name": "discharge",
+    "trans": [
+      "v. 卸货"
+    ],
+    "usphone": "dɪsˈtʃɑːrdʒ",
+    "ukphone": "dɪsˈtʃɑːdʒ"
+  },
+  {
+    "name": "inert gas",
+    "trans": [
+      "惰性气体"
+    ],
+    "usphone": "ɪˈnɜːrt ˈɡæs",
+    "ukphone": "ɪˈnɜːt ˈɡæs"
+  },
+  {
+    "name": "ullage",
+    "trans": [
+      "n. 空档（液面到舱顶）"
+    ],
+    "usphone": "ˈʌlɪdʒ",
+    "ukphone": "ˈʌlɪdʒ"
+  },
+  {
+    "name": "manifold",
+    "trans": [
+      "n. 总管接头，歧管"
+    ],
+    "usphone": "ˈmænɪfoʊld",
+    "ukphone": "ˈmænɪfəʊld"
+  },
+  {
+    "name": "stripping",
+    "trans": [
+      "n. 扫舱（抽净舱底残油）"
+    ],
+    "usphone": "ˈstrɪpɪŋ",
+    "ukphone": "ˈstrɪpɪŋ"
+  },
+  {
+    "name": "crude oil washing",
+    "trans": [
+      "原油洗舱"
+    ],
+    "usphone": "ˈkruːd ˈɔɪl ˈwɔːʃɪŋ",
+    "ukphone": "ˈkruːd ˈɔɪl ˈwɒʃɪŋ"
+  },
+  {
+    "name": "ballast water",
+    "trans": [
+      "压载水"
+    ],
+    "usphone": "ˈbæləst ˈwɔːtər",
+    "ukphone": "ˈbæləst ˈwɔːtə"
+  },
+  {
+    "name": "main engine",
+    "trans": [
+      "主机"
+    ],
+    "usphone": "ˈmeɪn ˈendʒɪn",
+    "ukphone": "ˈmeɪn ˈendʒɪn"
+  },
+  {
+    "name": "auxiliary engine",
+    "trans": [
+      "副机，辅机"
+    ],
+    "usphone": "ɔːɡˈzɪliəri ˈendʒɪn",
+    "ukphone": "ɔːɡˈzɪliəri ˈendʒɪn"
+  },
+  {
+    "name": "generator",
+    "trans": [
+      "n. 发电机（船上供电）"
+    ],
+    "usphone": "ˈdʒenəreɪtər",
+    "ukphone": "ˈdʒenəreɪtə"
+  },
+  {
+    "name": "emergency generator",
+    "trans": [
+      "应急发电机"
+    ],
+    "usphone": "ɪˈmɜːrdʒənsi ˈdʒenəreɪtər",
+    "ukphone": "ɪˈmɜːdʒənsi ˈdʒenəreɪtə"
+  },
+  {
+    "name": "blackout",
+    "trans": [
+      "n. 全船失电"
+    ],
+    "usphone": "ˈblækaʊt",
+    "ukphone": "ˈblækaʊt"
+  },
+  {
+    "name": "boiler",
+    "trans": [
+      "n. 锅炉"
+    ],
+    "usphone": "ˈbɔɪlər",
+    "ukphone": "ˈbɔɪlə"
+  },
+  {
+    "name": "heavy fuel oil",
+    "trans": [
+      "重油，重质燃油"
+    ],
+    "usphone": "ˈhevi ˈfjuːəl ˈɔɪl",
+    "ukphone": "ˈhevi ˈfjuːəl ˈɔɪl"
+  },
+  {
+    "name": "marine diesel oil",
+    "trans": [
+      "船用柴油"
+    ],
+    "usphone": "məˈriːn ˈdiːzl ˈɔɪl",
+    "ukphone": "məˈriːn ˈdiːzl ˈɔɪl"
+  },
+  {
+    "name": "low-sulphur fuel",
+    "trans": [
+      "低硫燃油"
+    ],
+    "usphone": "ˌloʊˈsʌlfər ˈfjuːəl",
+    "ukphone": "ˌləʊˈsʌlfə ˈfjuːəl"
+  },
+  {
+    "name": "lubricating oil",
+    "trans": [
+      "滑油，润滑油"
+    ],
+    "usphone": "ˈluːbrɪkeɪtɪŋ ˈɔɪl",
+    "ukphone": "ˈluːbrɪkeɪtɪŋ ˈɔɪl"
+  },
+  {
+    "name": "bunker",
+    "trans": [
+      "v. 加燃油"
+    ],
+    "usphone": "ˈbʌŋkər",
+    "ukphone": "ˈbʌŋkə"
+  },
+  {
+    "name": "crankshaft",
+    "trans": [
+      "n. 曲轴"
+    ],
+    "usphone": "ˈkræŋkʃæft",
+    "ukphone": "ˈkræŋkʃɑːft"
+  },
+  {
+    "name": "turbocharger",
+    "trans": [
+      "n. 涡轮增压器"
+    ],
+    "usphone": "ˈtɜːrboʊtʃɑːrdʒər",
+    "ukphone": "ˈtɜːbəʊtʃɑːdʒə"
+  },
+  {
+    "name": "fuel injector",
+    "trans": [
+      "喷油器"
+    ],
+    "usphone": "ˈfjuːəl ɪnˈdʒektər",
+    "ukphone": "ˈfjuːəl ɪnˈdʒektə"
+  },
+  {
+    "name": "purifier",
+    "trans": [
+      "n. 分油机"
+    ],
+    "usphone": "ˈpjʊrɪfaɪər",
+    "ukphone": "ˈpjʊərɪfaɪə"
+  },
+  {
+    "name": "centrifugal pump",
+    "trans": [
+      "离心泵"
+    ],
+    "usphone": "senˈtrɪfjəɡl ˈpʌmp",
+    "ukphone": "ˌsentrɪˈfjuːɡl ˈpʌmp"
+  },
+  {
+    "name": "valve",
+    "trans": [
+      "n. 阀"
+    ],
+    "usphone": "vælv",
+    "ukphone": "vælv"
+  },
+  {
+    "name": "sea chest",
+    "trans": [
+      "海底门（海水吸入箱）"
+    ],
+    "usphone": "ˈsiː ˈtʃest",
+    "ukphone": "ˈsiː ˈtʃest"
+  },
+  {
+    "name": "steering gear",
+    "trans": [
+      "舵机"
+    ],
+    "usphone": "ˈstɪrɪŋ ˈɡɪr",
+    "ukphone": "ˈstɪərɪŋ ˈɡɪə"
+  },
+  {
+    "name": "propeller shaft",
+    "trans": [
+      "艉轴，螺旋桨轴"
+    ],
+    "usphone": "prəˈpelər ˈʃæft",
+    "ukphone": "prəˈpelə ˈʃɑːft"
+  },
+  {
+    "name": "oily water separator",
+    "trans": [
+      "油水分离器"
+    ],
+    "usphone": "ˈɔɪli ˈwɔːtər ˈsepəreɪtər",
+    "ukphone": "ˈɔɪli ˈwɔːtə ˈsepəreɪtə"
+  },
+  {
+    "name": "sewage treatment plant",
+    "trans": [
+      "生活污水处理装置"
+    ],
+    "usphone": "ˈsuːɪdʒ ˈtriːtmənt ˈplænt",
+    "ukphone": "ˈsuːɪdʒ ˈtriːtmənt ˈplɑːnt"
+  },
+  {
+    "name": "incinerator",
+    "trans": [
+      "n. 焚烧炉"
+    ],
+    "usphone": "ɪnˈsɪnəreɪtər",
+    "ukphone": "ɪnˈsɪnəreɪtə"
+  },
+  {
+    "name": "switchboard",
+    "trans": [
+      "n. 配电板"
+    ],
+    "usphone": "ˈswɪtʃbɔːrd",
+    "ukphone": "ˈswɪtʃbɔːd"
+  },
+  {
+    "name": "overhaul",
+    "trans": [
+      "n. 大修，拆检"
+    ],
+    "usphone": "ˈoʊvərhɔːl",
+    "ukphone": "ˈəʊvəhɔːl"
+  },
+  {
+    "name": "dry dock",
+    "trans": [
+      "干船坞"
+    ],
+    "usphone": "ˈdraɪ ˈdɑːk",
+    "ukphone": "ˈdraɪ ˈdɒk"
+  },
+  {
+    "name": "lifeboat",
+    "trans": [
+      "n. 救生艇"
+    ],
+    "usphone": "ˈlaɪfboʊt",
+    "ukphone": "ˈlaɪfbəʊt"
+  },
+  {
+    "name": "free-fall lifeboat",
+    "trans": [
+      "自由降落式救生艇"
+    ],
+    "usphone": "ˈfriːfɔːl ˈlaɪfboʊt",
+    "ukphone": "ˈfriːfɔːl ˈlaɪfbəʊt"
+  },
+  {
+    "name": "rescue boat",
+    "trans": [
+      "救助艇"
+    ],
+    "usphone": "ˈreskjuː ˈboʊt",
+    "ukphone": "ˈreskjuː ˈbəʊt"
+  },
+  {
+    "name": "davit",
+    "trans": [
+      "n. 吊艇架"
+    ],
+    "usphone": "ˈdævɪt",
+    "ukphone": "ˈdævɪt"
+  },
+  {
+    "name": "painter",
+    "trans": [
+      "n. 艇首缆"
+    ],
+    "usphone": "ˈpeɪntər",
+    "ukphone": "ˈpeɪntə"
+  },
+  {
+    "name": "on-load release gear",
+    "trans": [
+      "承载脱钩装置"
+    ],
+    "usphone": "ˈɑːnloʊd rɪˈliːs ˈɡɪr",
+    "ukphone": "ˈɒnləʊd rɪˈliːs ˈɡɪə"
+  },
+  {
+    "name": "liferaft",
+    "trans": [
+      "n. 救生筏"
+    ],
+    "usphone": "ˈlaɪfræft",
+    "ukphone": "ˈlaɪfrɑːft"
+  },
+  {
+    "name": "hydrostatic release unit",
+    "trans": [
+      "静水压力释放器"
+    ],
+    "usphone": "ˌhaɪdrəˈstætɪk rɪˈliːs ˈjuːnɪt",
+    "ukphone": "ˌhaɪdrəˈstætɪk rɪˈliːs ˈjuːnɪt"
+  },
+  {
+    "name": "lifejacket",
+    "trans": [
+      "n. 救生衣"
+    ],
+    "usphone": "ˈlaɪfdʒækɪt",
+    "ukphone": "ˈlaɪfdʒækɪt"
+  },
+  {
+    "name": "lifebuoy",
+    "trans": [
+      "n. 救生圈"
+    ],
+    "usphone": "ˈlaɪfbuːi",
+    "ukphone": "ˈlaɪfbɔɪ"
+  },
+  {
+    "name": "immersion suit",
+    "trans": [
+      "浸水保温服"
+    ],
+    "usphone": "ɪˈmɜːrʒn ˈsuːt",
+    "ukphone": "ɪˈmɜːʃn ˈsuːt"
+  },
+  {
+    "name": "distress signal",
+    "trans": [
+      "遇险信号"
+    ],
+    "usphone": "dɪˈstres ˈsɪɡnl",
+    "ukphone": "dɪˈstres ˈsɪɡnl"
+  },
+  {
+    "name": "hand flare",
+    "trans": [
+      "手持火焰信号"
+    ],
+    "usphone": "ˈhænd ˈfler",
+    "ukphone": "ˈhænd ˈfleə"
+  },
+  {
+    "name": "rocket parachute flare",
+    "trans": [
+      "火箭降落伞火焰信号"
+    ],
+    "usphone": "ˈrɑːkɪt ˈpærəʃuːt ˈfler",
+    "ukphone": "ˈrɒkɪt ˈpærəʃuːt ˈfleə"
+  },
+  {
+    "name": "EPIRB",
+    "trans": [
+      "abbr. 应急无线电示位标"
+    ],
+    "usphone": "ˈiːpɜːrb",
+    "ukphone": "ˈiːpɜːb"
+  },
+  {
+    "name": "SART",
+    "trans": [
+      "abbr. 搜救雷达应答器"
+    ],
+    "usphone": "sɑːrt",
+    "ukphone": "sɑːt"
+  },
+  {
+    "name": "line-throwing appliance",
+    "trans": [
+      "抛绳设备"
+    ],
+    "usphone": "ˈlaɪnθroʊɪŋ əˈplaɪəns",
+    "ukphone": "ˈlaɪnθrəʊɪŋ əˈplaɪəns"
+  },
+  {
+    "name": "muster station",
+    "trans": [
+      "集合站，集合地点"
+    ],
+    "usphone": "ˈmʌstər ˈsteɪʃn",
+    "ukphone": "ˈmʌstə ˈsteɪʃən"
+  },
+  {
+    "name": "muster list",
+    "trans": [
+      "应变部署表"
+    ],
+    "usphone": "ˈmʌstər ˈlɪst",
+    "ukphone": "ˈmʌstə ˈlɪst"
+  },
+  {
+    "name": "boat drill",
+    "trans": [
+      "救生艇演习"
+    ],
+    "usphone": "ˈboʊt ˈdrɪl",
+    "ukphone": "ˈbəʊt ˈdrɪl"
+  },
+  {
+    "name": "survivor",
+    "trans": [
+      "n. 幸存者（落水获救的人）"
+    ],
+    "usphone": "sərˈvaɪvər",
+    "ukphone": "səˈvaɪvə"
+  },
+  {
+    "name": "hypothermia",
+    "trans": [
+      "n. 体温过低，失温"
+    ],
+    "usphone": "ˌhaɪpəˈθɜːrmiə",
+    "ukphone": "ˌhaɪpəˈθɜːmiə"
+  },
+  {
+    "name": "fire extinguisher",
+    "trans": [
+      "灭火器"
+    ],
+    "usphone": "ˈfaɪər ɪkˈstɪŋɡwɪʃər",
+    "ukphone": "ˈfaɪə ɪkˈstɪŋɡwɪʃə"
+  },
+  {
+    "name": "fire hose",
+    "trans": [
+      "消防水带"
+    ],
+    "usphone": "ˈfaɪər ˈhoʊz",
+    "ukphone": "ˈfaɪə ˈhəʊz"
+  },
+  {
+    "name": "hydrant",
+    "trans": [
+      "n. 消火栓"
+    ],
+    "usphone": "ˈhaɪdrənt",
+    "ukphone": "ˈhaɪdrənt"
+  },
+  {
+    "name": "nozzle",
+    "trans": [
+      "n. 水枪，喷嘴"
+    ],
+    "usphone": "ˈnɑːzl",
+    "ukphone": "ˈnɒzl"
+  },
+  {
+    "name": "fire main",
+    "trans": [
+      "消防总管"
+    ],
+    "usphone": "ˈfaɪər ˈmeɪn",
+    "ukphone": "ˈfaɪə ˈmeɪn"
+  },
+  {
+    "name": "fire damper",
+    "trans": [
+      "挡火闸，防火风门"
+    ],
+    "usphone": "ˈfaɪər ˈdæmpər",
+    "ukphone": "ˈfaɪə ˈdæmpə"
+  },
+  {
+    "name": "breathing apparatus",
+    "trans": [
+      "呼吸器"
+    ],
+    "usphone": "ˈbriːðɪŋ ˌæpəˈrætəs",
+    "ukphone": "ˈbriːðɪŋ ˌæpəˈreɪtəs"
+  },
+  {
+    "name": "firefighter's outfit",
+    "trans": [
+      "消防员装备"
+    ],
+    "usphone": "ˈfaɪərfaɪtərz ˈaʊtfɪt",
+    "ukphone": "ˈfaɪəfaɪtəz ˈaʊtfɪt"
+  },
+  {
+    "name": "carbon dioxide system",
+    "trans": [
+      "二氧化碳灭火系统"
+    ],
+    "usphone": "ˈkɑːrbən daɪˈɑːksaɪd ˈsɪstəm",
+    "ukphone": "ˈkɑːbən daɪˈɒksaɪd ˈsɪstəm"
+  },
+  {
+    "name": "boundary cooling",
+    "trans": [
+      "边界冷却（给火场四周降温）"
+    ],
+    "usphone": "ˈbaʊndri ˈkuːlɪŋ",
+    "ukphone": "ˈbaʊndri ˈkuːlɪŋ"
+  },
+  {
+    "name": "fire patrol",
+    "trans": [
+      "消防巡逻"
+    ],
+    "usphone": "ˈfaɪər pəˈtroʊl",
+    "ukphone": "ˈfaɪə pəˈtrəʊl"
+  },
+  {
+    "name": "fire party",
+    "trans": [
+      "消防队（船上的灭火小组）"
+    ],
+    "usphone": "ˈfaɪər ˈpɑːrti",
+    "ukphone": "ˈfaɪə ˈpɑːti"
+  },
+  {
+    "name": "fire control plan",
+    "trans": [
+      "防火控制图"
+    ],
+    "usphone": "ˈfaɪər kənˈtroʊl ˈplæn",
+    "ukphone": "ˈfaɪə kənˈtrəʊl ˈplæn"
+  },
+  {
+    "name": "international shore connection",
+    "trans": [
+      "国际通岸接头"
+    ],
+    "usphone": "ˌɪntərˈnæʃnl ˈʃɔːr kəˈnekʃn",
+    "ukphone": "ˌɪntəˈnæʃnl ˈʃɔː kəˈnekʃn"
+  },
+  {
+    "name": "enclosed space",
+    "trans": [
+      "封闭处所"
+    ],
+    "usphone": "ɪnˈkloʊzd ˈspeɪs",
+    "ukphone": "ɪnˈkləʊzd ˈspeɪs"
+  },
+  {
+    "name": "oxygen meter",
+    "trans": [
+      "测氧仪"
+    ],
+    "usphone": "ˈɑːksɪdʒən ˈmiːtər",
+    "ukphone": "ˈɒksɪdʒən ˈmiːtə"
+  },
+  {
+    "name": "hot work",
+    "trans": [
+      "热工作业（焊接、切割等）"
+    ],
+    "usphone": "ˈhɑːt ˈwɜːrk",
+    "ukphone": "ˈhɒt ˈwɜːk"
+  },
+  {
+    "name": "permit to work",
+    "trans": [
+      "作业许可证"
+    ],
+    "usphone": "ˈpɜːrmɪt tə ˈwɜːrk",
+    "ukphone": "ˈpɜːmɪt tə ˈwɜːk"
+  },
+  {
+    "name": "working aloft",
+    "trans": [
+      "高空作业"
+    ],
+    "usphone": "ˈwɜːrkɪŋ əˈlɔːft",
+    "ukphone": "ˈwɜːkɪŋ əˈlɒft"
+  },
+  {
+    "name": "safety harness",
+    "trans": [
+      "安全带"
+    ],
+    "usphone": "ˈseɪfti ˈhɑːrnɪs",
+    "ukphone": "ˈseɪfti ˈhɑːnɪs"
+  },
+  {
+    "name": "abandon ship",
+    "trans": [
+      "弃船"
+    ],
+    "usphone": "əˈbændən ˈʃɪp",
+    "ukphone": "əˈbændən ˈʃɪp"
+  },
+  {
+    "name": "general emergency alarm",
+    "trans": [
+      "通用紧急警报"
+    ],
+    "usphone": "ˈdʒenrəl ɪˈmɜːrdʒənsi əˈlɑːrm",
+    "ukphone": "ˈdʒenərəl ɪˈmɜːdʒənsi əˈlɑːm"
+  },
+  {
+    "name": "man overboard",
+    "trans": [
+      "有人落水"
+    ],
+    "usphone": "ˈmæn ˈoʊvərbɔːrd",
+    "ukphone": "ˈmæn ˈəʊvəbɔːd"
+  },
+  {
+    "name": "Williamson turn",
+    "trans": [
+      "威廉逊旋回（救落水者的转向法）"
+    ],
+    "usphone": "ˈwɪliəmsən ˈtɜːrn",
+    "ukphone": "ˈwɪliəmsən ˈtɜːn"
+  },
+  {
+    "name": "aground",
+    "trans": [
+      "adv. 搁浅"
+    ],
+    "usphone": "əˈɡraʊnd",
+    "ukphone": "əˈɡraʊnd"
+  },
+  {
+    "name": "refloat",
+    "trans": [
+      "v. 使起浮，脱浅"
+    ],
+    "usphone": "ˌriːˈfloʊt",
+    "ukphone": "ˌriːˈfləʊt"
+  },
+  {
+    "name": "beach",
+    "trans": [
+      "v. 抢滩（有意搁浅自救）"
+    ],
+    "usphone": "biːtʃ",
+    "ukphone": "biːtʃ"
+  },
+  {
+    "name": "flooding",
+    "trans": [
+      "n. 进水"
+    ],
+    "usphone": "ˈflʌdɪŋ",
+    "ukphone": "ˈflʌdɪŋ"
+  },
+  {
+    "name": "make water",
+    "trans": [
+      "（船体）进水，漏水"
+    ],
+    "usphone": "ˈmeɪk ˈwɔːtər",
+    "ukphone": "ˈmeɪk ˈwɔːtə"
+  },
+  {
+    "name": "list",
+    "trans": [
+      "n. 横倾"
+    ],
+    "usphone": "lɪst",
+    "ukphone": "lɪst"
+  },
+  {
+    "name": "capsize",
+    "trans": [
+      "v. 倾覆，翻船"
+    ],
+    "usphone": "kæpˈsaɪz",
+    "ukphone": "kæpˈsaɪz"
+  },
+  {
+    "name": "collision mat",
+    "trans": [
+      "堵漏毯"
+    ],
+    "usphone": "kəˈlɪʒn ˈmæt",
+    "ukphone": "kəˈlɪʒn ˈmæt"
+  },
+  {
+    "name": "damage control",
+    "trans": [
+      "船损控制，抢险堵漏"
+    ],
+    "usphone": "ˈdæmɪdʒ kənˈtroʊl",
+    "ukphone": "ˈdæmɪdʒ kənˈtrəʊl"
+  },
+  {
+    "name": "adrift",
+    "trans": [
+      "adj. 漂流中的（无人控制）"
+    ],
+    "usphone": "əˈdrɪft",
+    "ukphone": "əˈdrɪft"
+  },
+  {
+    "name": "disabled",
+    "trans": [
+      "adj. 丧失航行能力的"
+    ],
+    "usphone": "dɪsˈeɪbld",
+    "ukphone": "dɪsˈeɪbld"
+  },
+  {
+    "name": "emergency steering",
+    "trans": [
+      "应急操舵"
+    ],
+    "usphone": "ɪˈmɜːrdʒənsi ˈstɪrɪŋ",
+    "ukphone": "ɪˈmɜːdʒənsi ˈstɪərɪŋ"
+  },
+  {
+    "name": "salvage",
+    "trans": [
+      "n. 救助（船和货物财产）"
+    ],
+    "usphone": "ˈsælvɪdʒ",
+    "ukphone": "ˈsælvɪdʒ"
+  },
+  {
+    "name": "wreck",
+    "trans": [
+      "n. 沉船，残骸"
+    ],
+    "usphone": "rek",
+    "ukphone": "rek"
+  },
+  {
+    "name": "search and rescue",
+    "trans": [
+      "搜救"
+    ],
+    "usphone": "ˈsɜːrtʃ ən ˈreskjuː",
+    "ukphone": "ˈsɜːtʃ ən ˈreskjuː"
+  },
+  {
+    "name": "on-scene coordinator",
+    "trans": [
+      "现场协调人"
+    ],
+    "usphone": "ˈɑːnsiːn koʊˈɔːrdɪneɪtər",
+    "ukphone": "ˈɒnsiːn kəʊˈɔːdɪneɪtə"
+  },
+  {
+    "name": "search pattern",
+    "trans": [
+      "搜寻模式（搜索航线）"
+    ],
+    "usphone": "ˈsɜːrtʃ ˈpætərn",
+    "ukphone": "ˈsɜːtʃ ˈpætn"
+  },
+  {
+    "name": "helicopter operation",
+    "trans": [
+      "直升机作业"
+    ],
+    "usphone": "ˈhelɪkɑːptər ˌɑːpəˈreɪʃn",
+    "ukphone": "ˈhelɪkɒptə ˌɒpəˈreɪʃən"
+  },
+  {
+    "name": "medical evacuation",
+    "trans": [
+      "医疗撤离，紧急送医"
+    ],
+    "usphone": "ˈmedɪkl ɪˌvækjuˈeɪʃn",
+    "ukphone": "ˈmedɪkl ɪˌvækjuˈeɪʃn"
+  },
+  {
+    "name": "oil spill",
+    "trans": [
+      "溢油"
+    ],
+    "usphone": "ˈɔɪl ˈspɪl",
+    "ukphone": "ˈɔɪl ˈspɪl"
+  },
+  {
+    "name": "oil boom",
+    "trans": [
+      "围油栏"
+    ],
+    "usphone": "ˈɔɪl ˈbuːm",
+    "ukphone": "ˈɔɪl ˈbuːm"
+  },
+  {
+    "name": "jettison",
+    "trans": [
+      "v. 抛弃（货物入海以减载）"
+    ],
+    "usphone": "ˈdʒetɪsn",
+    "ukphone": "ˈdʒetɪsn"
+  },
+  {
+    "name": "piracy",
+    "trans": [
+      "n. 海盗行为"
+    ],
+    "usphone": "ˈpaɪrəsi",
+    "ukphone": "ˈpaɪrəsi"
+  },
+  {
+    "name": "citadel",
+    "trans": [
+      "n. 安全舱（躲避海盗的舱室）"
+    ],
+    "usphone": "ˈsɪtədl",
+    "ukphone": "ˈsɪtədl"
+  },
+  {
+    "name": "stowaway",
+    "trans": [
+      "n. 偷渡者"
+    ],
+    "usphone": "ˈstoʊəweɪ",
+    "ukphone": "ˈstəʊəweɪ"
+  },
+  {
+    "name": "VHF",
+    "trans": [
+      "abbr. 甚高频（无线电话）"
+    ],
+    "usphone": "ˌviːeɪtʃˈef",
+    "ukphone": "ˌviːeɪtʃˈef"
+  },
+  {
+    "name": "call sign",
+    "trans": [
+      "呼号"
+    ],
+    "usphone": "ˈkɔːl ˈsaɪn",
+    "ukphone": "ˈkɔːl ˈsaɪn"
+  },
+  {
+    "name": "MAYDAY",
+    "trans": [
+      "n. 遇险信号（人船有急迫危险）"
+    ],
+    "usphone": "ˈmeɪdeɪ",
+    "ukphone": "ˈmeɪdeɪ"
+  },
+  {
+    "name": "PAN-PAN",
+    "trans": [
+      "n. 紧急信号（次于遇险）"
+    ],
+    "usphone": "ˈpænpæn",
+    "ukphone": "ˈpænpæn"
+  },
+  {
+    "name": "SECURITE",
+    "trans": [
+      "n. 安全信号（航行或气象警告）"
+    ],
+    "usphone": "seɪˌkjʊrɪˈteɪ",
+    "ukphone": "seɪˌkjʊərɪˈteɪ"
+  },
+  {
+    "name": "distress alert",
+    "trans": [
+      "遇险报警"
+    ],
+    "usphone": "dɪˈstres əˈlɜːrt",
+    "ukphone": "dɪˈstres əˈlɜːt"
+  },
+  {
+    "name": "false alert",
+    "trans": [
+      "误报警"
+    ],
+    "usphone": "ˈfɔːls əˈlɜːrt",
+    "ukphone": "ˈfɔːls əˈlɜːt"
+  },
+  {
+    "name": "digital selective calling",
+    "trans": [
+      "数字选择性呼叫"
+    ],
+    "usphone": "ˈdɪdʒɪtl sɪˈlektɪv ˈkɔːlɪŋ",
+    "ukphone": "ˈdɪdʒɪtl sɪˈlektɪv ˈkɔːlɪŋ"
+  },
+  {
+    "name": "GMDSS",
+    "trans": [
+      "abbr. 全球海上遇险与安全系统"
+    ],
+    "usphone": "ˌdʒiːemdiːesˈes",
+    "ukphone": "ˌdʒiːemdiːesˈes"
+  },
+  {
+    "name": "MMSI",
+    "trans": [
+      "abbr. 海上移动业务识别码（九位数）"
+    ],
+    "usphone": "ˌememesˈaɪ",
+    "ukphone": "ˌememesˈaɪ"
+  },
+  {
+    "name": "NAVTEX",
+    "trans": [
+      "n. 航行警告电传系统"
+    ],
+    "usphone": "ˈnævteks",
+    "ukphone": "ˈnævteks"
+  },
+  {
+    "name": "radio check",
+    "trans": [
+      "无线电通话试验"
+    ],
+    "usphone": "ˈreɪdioʊ ˈtʃek",
+    "ukphone": "ˈreɪdiəʊ ˈtʃek"
+  },
+  {
+    "name": "channel",
+    "trans": [
+      "n. 频道；航道"
+    ],
+    "usphone": "ˈtʃænl",
+    "ukphone": "ˈtʃænl"
+  },
+  {
+    "name": "stand by on",
+    "trans": [
+      "在（某频道）守听"
+    ],
+    "usphone": "ˈstænd baɪ ˈɑːn",
+    "ukphone": "ˈstænd baɪ ˈɒn"
+  },
+  {
+    "name": "how do you read",
+    "trans": [
+      "信号听得怎么样"
+    ],
+    "usphone": "ˈhaʊ ˈduː ˈjuː ˈriːd",
+    "ukphone": "ˈhaʊ ˈduː ˈjuː ˈriːd"
+  },
+  {
+    "name": "over",
+    "trans": [
+      "int. 完毕，请回答"
+    ],
+    "usphone": "ˈoʊvər",
+    "ukphone": "ˈəʊvə"
+  },
+  {
+    "name": "out",
+    "trans": [
+      "int. 通话结束（不再等回答）"
+    ],
+    "usphone": "aʊt",
+    "ukphone": "aʊt"
+  },
+  {
+    "name": "say again",
+    "trans": [
+      "请重复"
+    ],
+    "usphone": "ˈseɪ əˈɡen",
+    "ukphone": "ˈseɪ əˈɡen"
+  },
+  {
+    "name": "I spell",
+    "trans": [
+      "我拼读（逐个字母说）"
+    ],
+    "usphone": "ˈaɪ ˈspel",
+    "ukphone": "ˈaɪ ˈspel"
+  },
+  {
+    "name": "correction",
+    "trans": [
+      "n. 更正"
+    ],
+    "usphone": "kəˈrekʃn",
+    "ukphone": "kəˈrekʃn"
+  },
+  {
+    "name": "stand by",
+    "trans": [
+      "请等待；待命"
+    ],
+    "usphone": "ˈstænd baɪ",
+    "ukphone": "ˈstænd baɪ"
+  },
+  {
+    "name": "message marker",
+    "trans": [
+      "信文标志（如「警告」「询问」）"
+    ],
+    "usphone": "ˈmesɪdʒ ˈmɑːrkər",
+    "ukphone": "ˈmesɪdʒ ˈmɑːkə"
+  },
+  {
+    "name": "instruction",
+    "trans": [
+      "n. 指示（须服从的）"
+    ],
+    "usphone": "ɪnˈstrʌkʃn",
+    "ukphone": "ɪnˈstrʌkʃn"
+  },
+  {
+    "name": "intention",
+    "trans": [
+      "n. 意图（下一步怎么走）"
+    ],
+    "usphone": "ɪnˈtenʃn",
+    "ukphone": "ɪnˈtenʃən"
+  },
+  {
+    "name": "nature of distress",
+    "trans": [
+      "遇险性质"
+    ],
+    "usphone": "ˈneɪtʃər əv dɪˈstres",
+    "ukphone": "ˈneɪtʃə əv dɪˈstres"
+  },
+  {
+    "name": "I require assistance",
+    "trans": [
+      "我需要援助"
+    ],
+    "usphone": "ˈaɪ rɪˈkwaɪr əˈsɪstəns",
+    "ukphone": "ˈaɪ rɪˈkwaɪə əˈsɪstəns"
+  },
+  {
+    "name": "port control",
+    "trans": [
+      "港口控制中心，港调"
+    ],
+    "usphone": "ˈpɔːrt kənˈtroʊl",
+    "ukphone": "ˈpɔːt kənˈtrəʊl"
+  },
+  {
+    "name": "vessel traffic service",
+    "trans": [
+      "船舶交通服务，船舶交管"
+    ],
+    "usphone": "ˈvesl ˈtræfɪk ˈsɜːrvɪs",
+    "ukphone": "ˈvesl ˈtræfɪk ˈsɜːvɪs"
+  },
+  {
+    "name": "reporting line",
+    "trans": [
+      "报告线"
+    ],
+    "usphone": "rɪˈpɔːrtɪŋ ˈlaɪn",
+    "ukphone": "rɪˈpɔːtɪŋ ˈlaɪn"
+  },
+  {
+    "name": "wide berth",
+    "trans": [
+      "宽裕的距离"
+    ],
+    "usphone": "ˈwaɪd ˈbɜːrθ",
+    "ukphone": "ˈwaɪd ˈbɜːθ"
+  },
+  {
+    "name": "SOLAS",
+    "trans": [
+      "n. 国际海上人命安全公约"
+    ],
+    "usphone": "ˈsoʊləs",
+    "ukphone": "ˈsəʊləs"
+  },
+  {
+    "name": "MARPOL",
+    "trans": [
+      "n. 国际防止船舶造成污染公约"
+    ],
+    "usphone": "ˈmɑːrpɑːl",
+    "ukphone": "ˈmɑːpɒl"
+  },
+  {
+    "name": "STCW",
+    "trans": [
+      "abbr. 海员培训、发证和值班标准公约"
+    ],
+    "usphone": "ˌestiːsiːˈdʌbəljuː",
+    "ukphone": "ˌestiːsiːˈdʌbəljuː"
+  },
+  {
+    "name": "Maritime Labour Convention",
+    "trans": [
+      "海事劳工公约"
+    ],
+    "usphone": "ˈmærɪtaɪm ˈleɪbər kənˈvenʃn",
+    "ukphone": "ˈmærɪtaɪm ˈleɪbə kənˈvenʃn"
+  },
+  {
+    "name": "certificate of competency",
+    "trans": [
+      "适任证书"
+    ],
+    "usphone": "sərˈtɪfɪkət əv ˈkɑːmpɪtənsi",
+    "ukphone": "səˈtɪfɪkət əv ˈkɒmpɪtənsi"
+  },
+  {
+    "name": "endorsement",
+    "trans": [
+      "n. 签证，背书"
+    ],
+    "usphone": "ɪnˈdɔːrsmənt",
+    "ukphone": "ɪnˈdɔːsmənt"
+  },
+  {
+    "name": "seafarer",
+    "trans": [
+      "n. 海员"
+    ],
+    "usphone": "ˈsiːferər",
+    "ukphone": "ˈsiːfeərə"
+  },
+  {
+    "name": "seaman's book",
+    "trans": [
+      "船员服务簿"
+    ],
+    "usphone": "ˈsiːmənz ˈbʊk",
+    "ukphone": "ˈsiːmənz ˈbʊk"
+  },
+  {
+    "name": "certificate of registry",
+    "trans": [
+      "船舶国籍证书"
+    ],
+    "usphone": "sərˈtɪfɪkət əv ˈredʒɪstri",
+    "ukphone": "səˈtɪfɪkət əv ˈredʒɪstri"
+  },
+  {
+    "name": "load line certificate",
+    "trans": [
+      "载重线证书"
+    ],
+    "usphone": "ˈloʊd ˈlaɪn sərˈtɪfɪkət",
+    "ukphone": "ˈləʊd ˈlaɪn səˈtɪfɪkət"
+  },
+  {
+    "name": "safety management certificate",
+    "trans": [
+      "安全管理证书"
+    ],
+    "usphone": "ˈseɪfti ˈmænɪdʒmənt sərˈtɪfɪkət",
+    "ukphone": "ˈseɪfti ˈmænɪdʒmənt səˈtɪfɪkət"
+  },
+  {
+    "name": "document of compliance",
+    "trans": [
+      "符合证明（发给公司）"
+    ],
+    "usphone": "ˈdɑːkjəmənt əv kəmˈplaɪəns",
+    "ukphone": "ˈdɒkjumənt əv kəmˈplaɪəns"
+  },
+  {
+    "name": "port state control",
+    "trans": [
+      "港口国监督"
+    ],
+    "usphone": "ˈpɔːrt ˈsteɪt kənˈtroʊl",
+    "ukphone": "ˈpɔːt ˈsteɪt kənˈtrəʊl"
+  },
+  {
+    "name": "deficiency",
+    "trans": [
+      "n. 缺陷"
+    ],
+    "usphone": "dɪˈfɪʃnsi",
+    "ukphone": "dɪˈfɪʃnsi"
+  },
+  {
+    "name": "detention",
+    "trans": [
+      "n. 滞留（扣船）"
+    ],
+    "usphone": "dɪˈtenʃn",
+    "ukphone": "dɪˈtenʃn"
+  },
+  {
+    "name": "rectify",
+    "trans": [
+      "v. 纠正，整改"
+    ],
+    "usphone": "ˈrektɪfaɪ",
+    "ukphone": "ˈrektɪfaɪ"
+  },
+  {
+    "name": "surveyor",
+    "trans": [
+      "n. 验船师；检验人"
+    ],
+    "usphone": "sərˈveɪər",
+    "ukphone": "səˈveɪə"
+  },
+  {
+    "name": "classification society",
+    "trans": [
+      "船级社"
+    ],
+    "usphone": "ˌklæsɪfɪˈkeɪʃn səˈsaɪɪti",
+    "ukphone": "ˌklæsɪfɪˈkeɪʃn səˈsaɪəti"
+  },
+  {
+    "name": "ISPS Code",
+    "trans": [
+      "国际船舶和港口设施保安规则"
+    ],
+    "usphone": "ˌaɪespiːˈes ˈkoʊd",
+    "ukphone": "ˌaɪespiːˈes ˈkəʊd"
+  },
+  {
+    "name": "security level",
+    "trans": [
+      "保安等级"
+    ],
+    "usphone": "sɪˈkjʊrəti ˈlevl",
+    "ukphone": "sɪˈkjʊərəti ˈlevl"
+  },
+  {
+    "name": "garbage management plan",
+    "trans": [
+      "垃圾管理计划"
+    ],
+    "usphone": "ˈɡɑːrbɪdʒ ˈmænɪdʒmənt ˈplæn",
+    "ukphone": "ˈɡɑːbɪdʒ ˈmænɪdʒmənt ˈplæn"
+  },
+  {
+    "name": "oil record book",
+    "trans": [
+      "油类记录簿"
+    ],
+    "usphone": "ˈɔɪl ˈrekərd ˈbʊk",
+    "ukphone": "ˈɔɪl ˈrekɔːd ˈbʊk"
+  },
+  {
+    "name": "special area",
+    "trans": [
+      "特殊区域（排放更严格）"
+    ],
+    "usphone": "ˈspeʃl ˈeriə",
+    "ukphone": "ˈspeʃl ˈeəriə"
+  },
+  {
+    "name": "emission control area",
+    "trans": [
+      "排放控制区"
+    ],
+    "usphone": "ɪˈmɪʃn kənˈtroʊl ˈeriə",
+    "ukphone": "ɪˈmɪʃən kənˈtrəʊl ˈeəriə"
+  },
+  {
+    "name": "port clearance",
+    "trans": [
+      "出口许可证，离港许可"
+    ],
+    "usphone": "ˈpɔːrt ˈklɪrəns",
+    "ukphone": "ˈpɔːt ˈklɪərəns"
+  },
+  {
+    "name": "free pratique",
+    "trans": [
+      "无疫通行证，检疫放行"
+    ],
+    "usphone": "ˈfriː præˈtiːk",
+    "ukphone": "ˈfriː præˈtiːk"
+  },
+  {
+    "name": "quarantine",
+    "trans": [
+      "n. 检疫"
+    ],
+    "usphone": "ˈkwɔːrəntiːn",
+    "ukphone": "ˈkwɒrəntiːn"
+  },
+  {
+    "name": "customs declaration",
+    "trans": [
+      "海关申报单"
+    ],
+    "usphone": "ˈkʌstəmz ˌdekləˈreɪʃn",
+    "ukphone": "ˈkʌstəmz ˌdekləˈreɪʃn"
+  },
+  {
+    "name": "logbook",
+    "trans": [
+      "n. 航海日志"
+    ],
+    "usphone": "ˈlɔːɡbʊk",
+    "ukphone": "ˈlɒɡbʊk"
+  },
+  {
+    "name": "deck log",
+    "trans": [
+      "甲板日志（甲板部的航海日志）"
+    ],
+    "usphone": "ˈdek ˈlɔːɡ",
+    "ukphone": "ˈdek ˈlɒɡ"
+  },
+  {
+    "name": "entry",
+    "trans": [
+      "n. 记载，记录（日志里的一条）"
+    ],
+    "usphone": "ˈentri",
+    "ukphone": "ˈentri"
+  },
+  {
+    "name": "bell book",
+    "trans": [
+      "车钟记录簿"
+    ],
+    "usphone": "ˈbel ˈbʊk",
+    "ukphone": "ˈbel ˈbʊk"
+  },
+  {
+    "name": "standing orders",
+    "trans": [
+      "常规命令（船长长期有效的）"
+    ],
+    "usphone": "ˈstændɪŋ ˈɔːrdərz",
+    "ukphone": "ˈstændɪŋ ˈɔːdəz"
+  },
+  {
+    "name": "night order book",
+    "trans": [
+      "夜航命令簿"
+    ],
+    "usphone": "ˈnaɪt ˈɔːrdər ˈbʊk",
+    "ukphone": "ˈnaɪt ˈɔːdə ˈbʊk"
+  },
+  {
+    "name": "noon report",
+    "trans": [
+      "午报"
+    ],
+    "usphone": "ˈnuːn rɪˈpɔːrt",
+    "ukphone": "ˈnuːn rɪˈpɔːt"
+  },
+  {
+    "name": "sea trial",
+    "trans": [
+      "试航"
+    ],
+    "usphone": "ˈsiː ˈtraɪl",
+    "ukphone": "ˈsiː ˈtraɪəl"
+  },
+  {
+    "name": "notice of readiness",
+    "trans": [
+      "装卸准备就绪通知书"
+    ],
+    "usphone": "ˈnoʊtɪs əv ˈredɪnəs",
+    "ukphone": "ˈnəʊtɪs əv ˈredɪnəs"
+  },
+  {
+    "name": "laytime",
+    "trans": [
+      "n. 装卸时间（合同允许的）"
+    ],
+    "usphone": "ˈleɪtaɪm",
+    "ukphone": "ˈleɪˌtaɪm"
+  },
+  {
+    "name": "demurrage",
+    "trans": [
+      "n. 滞期费"
+    ],
+    "usphone": "dɪˈmɜːrɪdʒ",
+    "ukphone": "dɪˈmʌrɪdʒ"
+  },
+  {
+    "name": "charter party",
+    "trans": [
+      "租船合同"
+    ],
+    "usphone": "ˈtʃɑːrtər ˈpɑːrti",
+    "ukphone": "ˈtʃɑːtə ˈpɑːti"
+  },
+  {
+    "name": "charterer",
+    "trans": [
+      "n. 承租人，租家"
+    ],
+    "usphone": "ˈtʃɑːrtərər",
+    "ukphone": "ˈtʃɑːtərə"
+  },
+  {
+    "name": "shipowner",
+    "trans": [
+      "n. 船东"
+    ],
+    "usphone": "ˈʃɪpˌoʊnər",
+    "ukphone": "ˈʃɪpˌəʊnə"
+  },
+  {
+    "name": "shipping agent",
+    "trans": [
+      "船舶代理"
+    ],
+    "usphone": "ˈʃɪpɪŋ ˈeɪdʒənt",
+    "ukphone": "ˈʃɪpɪŋ ˈeɪdʒənt"
+  },
+  {
+    "name": "shipper",
+    "trans": [
+      "n. 托运人，发货人"
+    ],
+    "usphone": "ˈʃɪpər",
+    "ukphone": "ˈʃɪpə"
+  },
+  {
+    "name": "consignee",
+    "trans": [
+      "n. 收货人"
+    ],
+    "usphone": "ˌkɑːnsaɪˈniː",
+    "ukphone": "ˌkɒnsaɪˈniː"
+  },
+  {
+    "name": "bill of lading",
+    "trans": [
+      "提单"
+    ],
+    "usphone": "ˈbɪl əv ˈleɪdɪŋ",
+    "ukphone": "ˈbɪl əv ˈleɪdɪŋ"
+  },
+  {
+    "name": "mate's receipt",
+    "trans": [
+      "大副收据"
+    ],
+    "usphone": "ˈmeɪts rɪˈsiːt",
+    "ukphone": "ˈmeɪts rɪˈsiːt"
+  },
+  {
+    "name": "clean on board",
+    "trans": [
+      "已装船清洁的（提单）"
+    ],
+    "usphone": "ˈkliːn ɑːn ˈbɔːrd",
+    "ukphone": "ˈkliːn ɒn ˈbɔːd"
+  },
+  {
+    "name": "letter of indemnity",
+    "trans": [
+      "保函"
+    ],
+    "usphone": "ˈletər əv ɪnˈdemnəti",
+    "ukphone": "ˈletə əv ɪnˈdemnəti"
+  },
+  {
+    "name": "cargo manifest",
+    "trans": [
+      "载货清单，舱单"
+    ],
+    "usphone": "ˈkɑːrɡoʊ ˈmænɪfest",
+    "ukphone": "ˈkɑːɡəʊ ˈmænɪfest"
+  },
+  {
+    "name": "sea protest",
+    "trans": [
+      "海事声明"
+    ],
+    "usphone": "ˈsiː ˈproʊtest",
+    "ukphone": "ˈsiː ˈprəʊtest"
+  },
+  {
+    "name": "letter of protest",
+    "trans": [
+      "抗议书"
+    ],
+    "usphone": "ˈletər əv ˈproʊtest",
+    "ukphone": "ˈletə əv ˈprəʊtest"
+  },
+  {
+    "name": "general average",
+    "trans": [
+      "共同海损"
+    ],
+    "usphone": "ˈdʒenrəl ˈævərɪdʒ",
+    "ukphone": "ˈdʒenərəl ˈævərɪdʒ"
+  },
+  {
+    "name": "incident report",
+    "trans": [
+      "事故报告"
+    ],
+    "usphone": "ˈɪnsɪdənt rɪˈpɔːrt",
+    "ukphone": "ˈɪnsɪdənt rɪˈpɔːt"
+  },
+  {
+    "name": "near miss",
+    "trans": [
+      "险情（差点出事）"
+    ],
+    "usphone": "ˈnɪr ˈmɪs",
+    "ukphone": "ˈnɪə ˈmɪs"
+  },
+  {
+    "name": "off-hire",
+    "trans": [
+      "n. 停租"
+    ],
+    "usphone": "ˌɔːfˈhaɪər",
+    "ukphone": "ˌɒfˈhaɪə"
+  },
+  {
+    "name": "port of call",
+    "trans": [
+      "挂靠港"
+    ],
+    "usphone": "ˈpɔːrt əv ˈkɔːl",
+    "ukphone": "ˈpɔːt əv ˈkɔːl"
+  },
+  {
+    "name": "stores",
+    "trans": [
+      "n. 物料，伙食补给"
+    ],
+    "usphone": "stɔːrz",
+    "ukphone": "stɔːz"
+  }
+]
