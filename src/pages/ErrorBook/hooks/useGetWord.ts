@@ -12,8 +12,8 @@ export default function useGetWord(name: string, dict: Dictionary) {
   // The sentence and the sound are the ones of the first word with this name.
   const word: Word | undefined = useMemo(() => found && { ...found.word, trans: found.trans }, [found])
 
-  // A missing word used to call setState inside this memo, which updates state during render.
-  const hasError = Boolean(error) || (wordList != null && word == null)
+  // The dictionary no longer has the word. Its records are kept.
+  const isRemoved = wordList != null && word == null
 
-  return { word, notation: found?.notation, isLoading, hasError }
+  return { word, notation: found?.notation, isLoading, hasError: Boolean(error), isRemoved }
 }

@@ -4,6 +4,7 @@ type RenamedNotation = [name: string, notation: string, newName: string, newNota
 const japanese001: RenamedNotation[] = [['tsurai', '辛(つら)い', 'karai', '辛(から)い']]
 
 const japanese002: RenamedNotation[] = [
+  ['nukui', '温(ぬく)い', 'nurui', '温(ぬる)い'],
   ['kakekakaru', '掛(かけ)かかる', 'kakaru', '掛(か)かる'],
   ['taisei', '大勢(たいせい)', 'oozei', '大勢(おおぜい)'],
   ['kaku', '角(かく)', 'kado', '角(かど)'],
@@ -24,9 +25,12 @@ const japanese002: RenamedNotation[] = [
   ['nijuunichi', '二(に)十(じゅう)日(にち)', 'hatsuka', '二十日(はつか)'],
   ['najiranai', '詰(なじ)らない', 'tsumaranai', '詰(つま)らない'],
   ['nijuusai', '二(に)十(じゅう)歳(さい)', 'hatachi', '二十歳(はたち)'],
+  ['ichinin', '一(いち)人(にん)', 'hitori', '一人(ひとり)'],
+  ['ninin', '二(に)人(にん)', 'futari', '二人(ふたり)'],
 ]
 
 const japanese003: RenamedNotation[] = [
+  ['ochiru', '落(おち)る', 'ochiru', '落(お)ちる'],
   ['hyou', '表(ひょう)', 'omote', '表(おもて)'],
   ['rakumu', '楽(らく)む', 'tanoshimu', '楽(たの)しむ'],
   ['juufun', '十(じゅう)分(ふん)', 'juubun', '十分(じゅうぶん)'],
@@ -40,6 +44,9 @@ const japanese003: RenamedNotation[] = [
 ]
 
 const japanese004: RenamedNotation[] = [
+  ['kouri', '氷(こおり)', 'koori', '氷(こおり)'],
+  ['hou', '頬(ほお)', 'hoo', '頬(ほお)'],
+  ['shoi', '所為(しょい)', 'sei', '所為(せい)'],
   ['azukeru', '預(あづ)ける', 'azukeru', '預(あず)ける'],
   ['nijuu', '二(に)十(じゅう)', 'hatachi', '二十(はたち)'],
   ['ki', '来(き)', 'rai', '来(らい)'],
@@ -76,6 +83,9 @@ const japanese004: RenamedNotation[] = [
 ]
 
 const japanese005: RenamedNotation[] = [
+  ['-choutan', '-長短(ちょうたん)', 'choutan', '長短(ちょうたん)'],
+  ['jouka', '上下(じょうか)', 'jouge', '上下(じょうげ)'],
+  ['hitotoori', '一通り(ひととおり', 'hitotoori', '一通(ひととお)り'],
   ['kazuhide', '和英(かずひで)', 'waei', '和英(わえい)'],
   ['mukou', '向(むこ)う', 'mukau', '向(む)かう'],
   ['shoutousan', '小(しょう)父(とう)さん', 'ojisan', '小父(おじ)さん'],
@@ -113,6 +123,10 @@ const japanese005: RenamedNotation[] = [
 ]
 
 const japanese006: RenamedNotation[] = [
+  ['oroka', '疎(おろ)か', 'orosoka', '疎(おろそ)か'],
+  ['igamu', '歪(いが)む', 'yugamu', '歪(ゆが)む'],
+  ['hatsujou', '発条(はつじょう)', 'bane', '発条(ばね)'],
+  ['jouka', '上下(じょうか)', 'jouge', '上下(じょうげ)'],
   ['ichimazu', '一(いち)まず', 'hitomazu', '一(ひと)まず'],
   ['yurumi', '弛(ゆる)み', 'tarumi', '弛(たる)み'],
   ['tomeru', '留(と)める', 'todomeru', '留(とど)める'],
@@ -296,6 +310,8 @@ const japanese006: RenamedNotation[] = [
   ['sonosoto', 'その外(そと)', 'sonohoka', 'その外(ほか)'],
   ['keiku', '佳(けい)句(く)', 'kaku', '佳句(かく)'],
   ['warui', '悪(わる)い', 'nikui', '悪(にく)い'],
+  ['ichinin', '一(いち)人(にん)', 'hitori', '一人(ひとり)'],
+  ['ninin', '二(に)人(にん)', 'futari', '二人(ふたり)'],
 ]
 
 const japanese007: RenamedNotation[] = [
@@ -323,6 +339,8 @@ const japanese009: RenamedNotation[] = [
   ['tsutsumigami', '包(つつみが)み紙()', 'tsutsumigami', '包(つつ)み紙(がみ)'],
 ]
 
+const japanese0010: RenamedNotation[] = [['shichi/nana', '七（しち/なな）②/', 'shichi/nana', '七（しち/なな）']]
+
 /**
  * Words whose notation had a wrong reading, by the id of the dictionary. The saved words are told apart by their notation,
  * so they need more than the new name in `renamedWords`.
@@ -343,4 +361,5 @@ export const renamedNotations: Record<string, RenamedNotation[]> = {
   japanese007,
   japanese008,
   japanese009,
+  japanese0010,
 }

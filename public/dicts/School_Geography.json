@@ -1,0 +1,3034 @@
+[
+  {
+    "name": "latitude",
+    "trans": [
+      "n. 纬度"
+    ],
+    "usphone": "ˈlætɪtuːd",
+    "ukphone": "ˈlætɪtjuːd"
+  },
+  {
+    "name": "longitude",
+    "trans": [
+      "n. 经度"
+    ],
+    "usphone": "ˈlɑːndʒɪtuːd",
+    "ukphone": "ˈlɒŋɡɪtjuːd"
+  },
+  {
+    "name": "equator",
+    "trans": [
+      "n. 赤道"
+    ],
+    "usphone": "ɪˈkweɪtər",
+    "ukphone": "ɪˈkweɪtə"
+  },
+  {
+    "name": "hemisphere",
+    "trans": [
+      "n. 半球"
+    ],
+    "usphone": "ˈhemɪsfɪr",
+    "ukphone": "ˈhemɪsfɪə"
+  },
+  {
+    "name": "tropic",
+    "trans": [
+      "n. 回归线；（the tropics）热带"
+    ],
+    "usphone": "ˈtrɑːpɪk",
+    "ukphone": "ˈtrɒpɪk"
+  },
+  {
+    "name": "prime meridian",
+    "trans": [
+      "本初子午线（0 度经线）"
+    ],
+    "usphone": "ˈpraɪm məˈrɪdiən",
+    "ukphone": "ˈpraɪm məˈrɪdiən"
+  },
+  {
+    "name": "scale",
+    "trans": [
+      "n. 比例尺；规模"
+    ],
+    "usphone": "skeɪl",
+    "ukphone": "skeɪl"
+  },
+  {
+    "name": "map symbol",
+    "trans": [
+      "地图符号"
+    ],
+    "usphone": "ˈmæp ˈsɪmbl",
+    "ukphone": "ˈmæp ˈsɪmbl"
+  },
+  {
+    "name": "grid reference",
+    "trans": [
+      "坐标格网编号（用来在地图上定位）"
+    ],
+    "usphone": "ˈɡrɪd ˈrefrəns",
+    "ukphone": "ˈɡrɪd ˈrefrəns"
+  },
+  {
+    "name": "compass",
+    "trans": [
+      "n. 指南针，罗盘"
+    ],
+    "usphone": "ˈkʌmpəs",
+    "ukphone": "ˈkʌmpəs"
+  },
+  {
+    "name": "bearing",
+    "trans": [
+      "n. 方位角"
+    ],
+    "usphone": "ˈberɪŋ",
+    "ukphone": "ˈbeərɪŋ"
+  },
+  {
+    "name": "contour line",
+    "trans": [
+      "等高线"
+    ],
+    "usphone": "ˈkɑːntʊr ˈlaɪn",
+    "ukphone": "ˈkɒntʊə ˈlaɪn"
+  },
+  {
+    "name": "spot height",
+    "trans": [
+      "高程点（地图上标出高度的点）"
+    ],
+    "usphone": "ˈspɑːt ˈhaɪt",
+    "ukphone": "ˈspɒt ˈhaɪt"
+  },
+  {
+    "name": "relief",
+    "trans": [
+      "n. 地势，地形起伏"
+    ],
+    "usphone": "rɪˈliːf",
+    "ukphone": "rɪˈliːf"
+  },
+  {
+    "name": "gradient",
+    "trans": [
+      "n. 坡度"
+    ],
+    "usphone": "ˈɡreɪdiənt",
+    "ukphone": "ˈɡreɪdiənt"
+  },
+  {
+    "name": "cross-section",
+    "trans": [
+      "n. 剖面图，横截面"
+    ],
+    "usphone": "ˈkrɔːssekʃn",
+    "ukphone": "ˈkrɒssekʃn"
+  },
+  {
+    "name": "transect",
+    "trans": [
+      "n. 样线（沿一条线做的调查）"
+    ],
+    "usphone": "ˈtrænsekt",
+    "ukphone": "ˈtrænsekt"
+  },
+  {
+    "name": "topographic map",
+    "trans": [
+      "地形图"
+    ],
+    "usphone": "ˌtɑːpəˈɡræfɪk ˈmæp",
+    "ukphone": "ˌtɒpəˈɡræfɪk ˈmæp"
+  },
+  {
+    "name": "choropleth map",
+    "trans": [
+      "分级统计图（用颜色深浅表示数值）"
+    ],
+    "usphone": "ˈkɔːrəpleθ ˈmæp",
+    "ukphone": "ˈkɒrəpleθ ˈmæp"
+  },
+  {
+    "name": "isoline",
+    "trans": [
+      "n. 等值线"
+    ],
+    "usphone": "ˈaɪsəlaɪn",
+    "ukphone": "ˈaɪsəlaɪn"
+  },
+  {
+    "name": "flow line map",
+    "trans": [
+      "流线图（用线的粗细表示流量）"
+    ],
+    "usphone": "ˈfloʊ ˈlaɪn ˈmæp",
+    "ukphone": "ˈfləʊ ˈlaɪn ˈmæp"
+  },
+  {
+    "name": "sketch map",
+    "trans": [
+      "草图，示意图"
+    ],
+    "usphone": "ˈsketʃ ˈmæp",
+    "ukphone": "ˈsketʃ ˈmæp"
+  },
+  {
+    "name": "population pyramid",
+    "trans": [
+      "人口金字塔（年龄、性别结构图）"
+    ],
+    "usphone": "ˌpɑːpjuˈleɪʃn ˈpɪrəmɪd",
+    "ukphone": "ˌpɒpjuˈleɪʃn ˈpɪrəmɪd"
+  },
+  {
+    "name": "climate graph",
+    "trans": [
+      "气候图（气温和降水）"
+    ],
+    "usphone": "ˈklaɪmət ˈɡræf",
+    "ukphone": "ˈklaɪmət ˈɡrɑːf"
+  },
+  {
+    "name": "scatter graph",
+    "trans": [
+      "散点图"
+    ],
+    "usphone": "ˈskætər ˈɡræf",
+    "ukphone": "ˈskætə ˈɡrɑːf"
+  },
+  {
+    "name": "rose diagram",
+    "trans": [
+      "玫瑰图（表示方向和频率）"
+    ],
+    "usphone": "ˈroʊz ˈdaɪəɡræm",
+    "ukphone": "ˈrəʊz ˈdaɪəɡræm"
+  },
+  {
+    "name": "aerial photograph",
+    "trans": [
+      "航空照片"
+    ],
+    "usphone": "ˈeriəl ˈfoʊtəɡræf",
+    "ukphone": "ˈeəriəl ˈfəʊtəɡrɑːf"
+  },
+  {
+    "name": "satellite image",
+    "trans": [
+      "卫星图像"
+    ],
+    "usphone": "ˈsætəlaɪt ˈɪmɪdʒ",
+    "ukphone": "ˈsætəlaɪt ˈɪmɪdʒ"
+  },
+  {
+    "name": "remote sensing",
+    "trans": [
+      "遥感"
+    ],
+    "usphone": "rɪˈmoʊt ˈsensɪŋ",
+    "ukphone": "rɪˈməʊt ˈsensɪŋ"
+  },
+  {
+    "name": "GIS",
+    "trans": [
+      "abbr. 地理信息系统（geographic information system）"
+    ],
+    "usphone": "ˌdʒiːaɪˈes",
+    "ukphone": "ˌdʒiːaɪˈes"
+  },
+  {
+    "name": "fieldwork",
+    "trans": [
+      "n. 实地考察，野外作业"
+    ],
+    "usphone": "ˈfiːldwɜːrk",
+    "ukphone": "ˈfiːldwɜːk"
+  },
+  {
+    "name": "hypothesis",
+    "trans": [
+      "n. （待检验的）假设"
+    ],
+    "usphone": "haɪˈpɑːθəsɪs",
+    "ukphone": "haɪˈpɒθəsɪs"
+  },
+  {
+    "name": "questionnaire",
+    "trans": [
+      "n. 调查问卷"
+    ],
+    "usphone": "ˌkwestʃəˈner",
+    "ukphone": "ˌkwestʃəˈneə"
+  },
+  {
+    "name": "sampling",
+    "trans": [
+      "n. 抽样，取样"
+    ],
+    "usphone": "ˈsæmplɪŋ",
+    "ukphone": "ˈsɑːmplɪŋ"
+  },
+  {
+    "name": "primary data",
+    "trans": [
+      "一手数据"
+    ],
+    "usphone": "ˈpraɪmeri ˈdeɪtə",
+    "ukphone": "ˈpraɪməri ˈdeɪtə"
+  },
+  {
+    "name": "secondary data",
+    "trans": [
+      "二手数据"
+    ],
+    "usphone": "ˈsekənderi ˈdeɪtə",
+    "ukphone": "ˈsekəndəri ˈdeɪtə"
+  },
+  {
+    "name": "risk assessment",
+    "trans": [
+      "风险评估"
+    ],
+    "usphone": "ˈrɪsk əˈsesmənt",
+    "ukphone": "ˈrɪsk əˈsesmənt"
+  },
+  {
+    "name": "clinometer",
+    "trans": [
+      "n. 测斜仪"
+    ],
+    "usphone": "klaɪˈnɑːmɪtər",
+    "ukphone": "klaɪˈnɒmɪtə"
+  },
+  {
+    "name": "quadrat",
+    "trans": [
+      "n. 样方（调查植物用的方框）"
+    ],
+    "usphone": "ˈkwɑːdrət",
+    "ukphone": "ˈkwɒdrət"
+  },
+  {
+    "name": "ranging pole",
+    "trans": [
+      "测杆，标杆"
+    ],
+    "usphone": "ˈreɪndʒɪŋ ˈpoʊl",
+    "ukphone": "ˈreɪndʒɪŋ ˈpəʊl"
+  },
+  {
+    "name": "water cycle",
+    "trans": [
+      "水循环"
+    ],
+    "usphone": "ˈwɔːtər ˈsaɪkl",
+    "ukphone": "ˈwɔːtə ˈsaɪkl"
+  },
+  {
+    "name": "hydrology",
+    "trans": [
+      "n. 水文学"
+    ],
+    "usphone": "haɪˈdrɑːlədʒi",
+    "ukphone": "haɪˈdrɒlədʒi"
+  },
+  {
+    "name": "drainage basin",
+    "trans": [
+      "流域"
+    ],
+    "usphone": "ˈdreɪnɪdʒ ˈbeɪsn",
+    "ukphone": "ˈdreɪnɪdʒ ˈbeɪsn"
+  },
+  {
+    "name": "watershed",
+    "trans": [
+      "n. 分水岭，流域边界"
+    ],
+    "usphone": "ˈwɔːtərʃed",
+    "ukphone": "ˈwɔːtəʃed"
+  },
+  {
+    "name": "source",
+    "trans": [
+      "n. （河流的）源头"
+    ],
+    "usphone": "sɔːrs",
+    "ukphone": "sɔːs"
+  },
+  {
+    "name": "mouth",
+    "trans": [
+      "n. 河口"
+    ],
+    "usphone": "maʊθ",
+    "ukphone": "maʊθ"
+  },
+  {
+    "name": "tributary",
+    "trans": [
+      "n. 支流"
+    ],
+    "usphone": "ˈtrɪbjəteri",
+    "ukphone": "ˈtrɪbjətri"
+  },
+  {
+    "name": "confluence",
+    "trans": [
+      "n. （河流的）汇合处"
+    ],
+    "usphone": "ˈkɑːnfluəns",
+    "ukphone": "ˈkɒnfluəns"
+  },
+  {
+    "name": "channel",
+    "trans": [
+      "n. 河道；海峡"
+    ],
+    "usphone": "ˈtʃænl",
+    "ukphone": "ˈtʃænl"
+  },
+  {
+    "name": "precipitation",
+    "trans": [
+      "n. 降水（雨、雪等）"
+    ],
+    "usphone": "prɪˌsɪpɪˈteɪʃn",
+    "ukphone": "prɪˌsɪpɪˈteɪʃn"
+  },
+  {
+    "name": "interception",
+    "trans": [
+      "n. （植被对雨水的）截留"
+    ],
+    "usphone": "ˌɪntərˈsepʃn",
+    "ukphone": "ˌɪntəˈsepʃn"
+  },
+  {
+    "name": "infiltration",
+    "trans": [
+      "n. 下渗（水渗入土壤）"
+    ],
+    "usphone": "ˌɪnfɪlˈtreɪʃn",
+    "ukphone": "ˌɪnfɪlˈtreɪʃn"
+  },
+  {
+    "name": "percolation",
+    "trans": [
+      "n. 渗漏（水往下渗进岩石）"
+    ],
+    "usphone": "ˌpɜːrkəˈleɪʃn",
+    "ukphone": "ˌpɜːkəˈleɪʃn"
+  },
+  {
+    "name": "overland flow",
+    "trans": [
+      "地表径流"
+    ],
+    "usphone": "ˈoʊvərlænd ˈfloʊ",
+    "ukphone": "ˈəʊvəlænd ˈfləʊ"
+  },
+  {
+    "name": "throughflow",
+    "trans": [
+      "n. 壤中流（水在土壤里流动）"
+    ],
+    "usphone": "ˈθruːfloʊ",
+    "ukphone": "ˈθruːfləʊ"
+  },
+  {
+    "name": "groundwater",
+    "trans": [
+      "n. 地下水"
+    ],
+    "usphone": "ˈɡraʊndwɔːtər",
+    "ukphone": "ˈɡraʊndwɔːtə"
+  },
+  {
+    "name": "water table",
+    "trans": [
+      "地下水位"
+    ],
+    "usphone": "ˈwɔːtər ˈteɪbl",
+    "ukphone": "ˈwɔːtə ˈteɪbl"
+  },
+  {
+    "name": "aquifer",
+    "trans": [
+      "n. 含水层"
+    ],
+    "usphone": "ˈækwɪfər",
+    "ukphone": "ˈækwɪfə"
+  },
+  {
+    "name": "permeable",
+    "trans": [
+      "adj. 可渗透的，透水的"
+    ],
+    "usphone": "ˈpɜːrmiəbl",
+    "ukphone": "ˈpɜːmiəbl"
+  },
+  {
+    "name": "impermeable",
+    "trans": [
+      "adj. 不透水的"
+    ],
+    "usphone": "ɪmˈpɜːrmiəbl",
+    "ukphone": "ɪmˈpɜːmiəbl"
+  },
+  {
+    "name": "transpiration",
+    "trans": [
+      "n. 蒸腾作用"
+    ],
+    "usphone": "ˌtrænspəˈreɪʃən",
+    "ukphone": "ˌtrænspɪˈreɪʃn"
+  },
+  {
+    "name": "evapotranspiration",
+    "trans": [
+      "n. 蒸散（蒸发和蒸腾的总和）"
+    ],
+    "usphone": "ɪˌvæpoʊˌtrænspəˈreɪʃn",
+    "ukphone": "ɪˌvæpəʊˌtrænspəˈreɪʃn"
+  },
+  {
+    "name": "discharge",
+    "trans": [
+      "n. 流量（河水每秒流过的体积）"
+    ],
+    "usphone": "ˈdɪstʃɑːrdʒ",
+    "ukphone": "ˈdɪstʃɑːdʒ"
+  },
+  {
+    "name": "velocity",
+    "trans": [
+      "n. 流速，速度"
+    ],
+    "usphone": "vəˈlɑːsəti",
+    "ukphone": "vəˈlɒsəti"
+  },
+  {
+    "name": "wetted perimeter",
+    "trans": [
+      "湿周（河床与水接触的长度）"
+    ],
+    "usphone": "ˈwetɪd pəˈrɪmɪtər",
+    "ukphone": "ˈwetɪd pəˈrɪmɪtə"
+  },
+  {
+    "name": "long profile",
+    "trans": [
+      "（河流的）纵剖面"
+    ],
+    "usphone": "ˈlɔːŋ ˈproʊfaɪl",
+    "ukphone": "ˈlɒŋ ˈprəʊfaɪl"
+  },
+  {
+    "name": "hydrograph",
+    "trans": [
+      "n. 水文过程线（流量随时间变化的图）"
+    ],
+    "usphone": "ˈhaɪdrəɡræf",
+    "ukphone": "ˈhaɪdrəɡrɑːf"
+  },
+  {
+    "name": "lag time",
+    "trans": [
+      "滞后时间（降雨高峰到流量高峰）"
+    ],
+    "usphone": "ˈlæɡ ˈtaɪm",
+    "ukphone": "ˈlæɡ ˈtaɪm"
+  },
+  {
+    "name": "erosion",
+    "trans": [
+      "n. 侵蚀"
+    ],
+    "usphone": "ɪˈroʊʒn",
+    "ukphone": "ɪˈrəʊʒn"
+  },
+  {
+    "name": "hydraulic action",
+    "trans": [
+      "水力作用（水的冲击力）"
+    ],
+    "usphone": "haɪˈdrɔːlɪk ˈækʃn",
+    "ukphone": "haɪˈdrɒlɪk ˈækʃən"
+  },
+  {
+    "name": "abrasion",
+    "trans": [
+      "n. 磨蚀（被泥沙石块磨损）"
+    ],
+    "usphone": "əˈbreɪʒn",
+    "ukphone": "əˈbreɪʒn"
+  },
+  {
+    "name": "attrition",
+    "trans": [
+      "n. 磨圆，磨耗（石块互相碰撞变小）"
+    ],
+    "usphone": "əˈtrɪʃn",
+    "ukphone": "əˈtrɪʃn"
+  },
+  {
+    "name": "corrosion",
+    "trans": [
+      "n. 溶蚀；腐蚀"
+    ],
+    "usphone": "kəˈroʊʒn",
+    "ukphone": "kəˈrəʊʒn"
+  },
+  {
+    "name": "transportation",
+    "trans": [
+      "n. （泥沙的）搬运；运输"
+    ],
+    "usphone": "ˌtrænspɔːrˈteɪʃn",
+    "ukphone": "ˌtrænspɔːˈteɪʃn"
+  },
+  {
+    "name": "traction",
+    "trans": [
+      "n. 推移（大石块沿河床滚动）"
+    ],
+    "usphone": "ˈtrækʃən",
+    "ukphone": "ˈtrækʃən"
+  },
+  {
+    "name": "saltation",
+    "trans": [
+      "n. 跃移（小石子跳跃前进）"
+    ],
+    "usphone": "sælˈteɪʃn",
+    "ukphone": "sælˈteɪʃn"
+  },
+  {
+    "name": "suspension",
+    "trans": [
+      "n. 悬移（细沙悬浮在水中）"
+    ],
+    "usphone": "səˈspenʃn",
+    "ukphone": "səˈspenʃn"
+  },
+  {
+    "name": "deposition",
+    "trans": [
+      "n. 沉积，堆积"
+    ],
+    "usphone": "ˌdepəˈzɪʃn",
+    "ukphone": "ˌdepəˈzɪʃn"
+  },
+  {
+    "name": "sediment",
+    "trans": [
+      "n. 沉积物，泥沙"
+    ],
+    "usphone": "ˈsedɪmənt",
+    "ukphone": "ˈsedɪmənt"
+  },
+  {
+    "name": "waterfall",
+    "trans": [
+      "n. 瀑布"
+    ],
+    "usphone": "ˈwɔːtərfɔːl",
+    "ukphone": "ˈwɔːtəfɔːl"
+  },
+  {
+    "name": "gorge",
+    "trans": [
+      "n. 峡谷"
+    ],
+    "usphone": "ɡɔːrdʒ",
+    "ukphone": "ɡɔːdʒ"
+  },
+  {
+    "name": "rapids",
+    "trans": [
+      "n. 急流，湍滩"
+    ],
+    "usphone": "ˈræpɪdz",
+    "ukphone": "ˈræpɪdz"
+  },
+  {
+    "name": "interlocking spurs",
+    "trans": [
+      "交错山嘴"
+    ],
+    "usphone": "ˌɪntərˈlɑːkɪŋ ˈspɜːrz",
+    "ukphone": "ˌɪntəˈlɒkɪŋ ˈspɜːz"
+  },
+  {
+    "name": "meander",
+    "trans": [
+      "n. 河曲，曲流"
+    ],
+    "usphone": "miˈændər",
+    "ukphone": "miˈændə"
+  },
+  {
+    "name": "oxbow lake",
+    "trans": [
+      "牛轭湖"
+    ],
+    "usphone": "ˈɑːksboʊ ˈleɪk",
+    "ukphone": "ˈɒksbəʊ ˈleɪk"
+  },
+  {
+    "name": "floodplain",
+    "trans": [
+      "n. 泛滥平原，河漫滩"
+    ],
+    "usphone": "ˈflʌdpleɪn",
+    "ukphone": "ˈflʌdpleɪn"
+  },
+  {
+    "name": "levee",
+    "trans": [
+      "n. 天然堤；防洪堤"
+    ],
+    "usphone": "ˈlevi",
+    "ukphone": "ˈlevi"
+  },
+  {
+    "name": "delta",
+    "trans": [
+      "n. 三角洲"
+    ],
+    "usphone": "ˈdeltə",
+    "ukphone": "ˈdeltə"
+  },
+  {
+    "name": "estuary",
+    "trans": [
+      "n. （有潮汐的）河口湾"
+    ],
+    "usphone": "ˈestʃueri",
+    "ukphone": "ˈestʃuəri"
+  },
+  {
+    "name": "dam",
+    "trans": [
+      "n. 水坝"
+    ],
+    "usphone": "dæm",
+    "ukphone": "dæm"
+  },
+  {
+    "name": "reservoir",
+    "trans": [
+      "n. 水库"
+    ],
+    "usphone": "ˈrezərvwɑːr",
+    "ukphone": "ˈrezəvwɑː"
+  },
+  {
+    "name": "flash flood",
+    "trans": [
+      "暴洪（突发的洪水）"
+    ],
+    "usphone": "ˈflæʃ ˈflʌd",
+    "ukphone": "ˈflæʃ ˈflʌd"
+  },
+  {
+    "name": "desalination",
+    "trans": [
+      "n. 海水淡化"
+    ],
+    "usphone": "ˌdiːˌsælɪˈneɪʃn",
+    "ukphone": "ˌdiːˌsælɪˈneɪʃn"
+  },
+  {
+    "name": "water scarcity",
+    "trans": [
+      "水资源短缺"
+    ],
+    "usphone": "ˈwɔːtər ˈskersəti",
+    "ukphone": "ˈwɔːtə ˈskeəsəti"
+  },
+  {
+    "name": "irrigation",
+    "trans": [
+      "n. 灌溉"
+    ],
+    "usphone": "ˌɪrɪˈɡeɪʃn",
+    "ukphone": "ˌɪrɪˈɡeɪʃn"
+  },
+  {
+    "name": "coastline",
+    "trans": [
+      "n. 海岸线"
+    ],
+    "usphone": "ˈkoʊstlaɪn",
+    "ukphone": "ˈkəʊstlaɪn"
+  },
+  {
+    "name": "concordant coastline",
+    "trans": [
+      "整合海岸线（岩层与海岸平行）"
+    ],
+    "usphone": "kənˈkɔːrdənt ˈkoʊstlaɪn",
+    "ukphone": "kənˈkɔːdənt ˈkəʊstlaɪn"
+  },
+  {
+    "name": "discordant coastline",
+    "trans": [
+      "不整合海岸线（岩层与海岸垂直）"
+    ],
+    "usphone": "dɪsˈkɔːrdənt ˈkoʊstlaɪn",
+    "ukphone": "dɪsˈkɔːdənt ˈkəʊstlaɪn"
+  },
+  {
+    "name": "fetch",
+    "trans": [
+      "n. 风区长度（风吹过海面的距离）"
+    ],
+    "usphone": "fetʃ",
+    "ukphone": "fetʃ"
+  },
+  {
+    "name": "swash",
+    "trans": [
+      "n. 冲流（浪冲上海滩的水）"
+    ],
+    "usphone": "swɑːʃ",
+    "ukphone": "swɒʃ"
+  },
+  {
+    "name": "backwash",
+    "trans": [
+      "n. 回流（从海滩退回的水）"
+    ],
+    "usphone": "ˈbækwɑːʃ",
+    "ukphone": "ˈbækwɒʃ"
+  },
+  {
+    "name": "constructive wave",
+    "trans": [
+      "建设性波浪（堆积泥沙）"
+    ],
+    "usphone": "kənˈstrʌktɪv ˈweɪv",
+    "ukphone": "kənˈstrʌktɪv ˈweɪv"
+  },
+  {
+    "name": "destructive wave",
+    "trans": [
+      "破坏性波浪（侵蚀海滩）"
+    ],
+    "usphone": "dɪˈstrʌktɪv ˈweɪv",
+    "ukphone": "dɪˈstrʌktɪv ˈweɪv"
+  },
+  {
+    "name": "wave refraction",
+    "trans": [
+      "波浪折射"
+    ],
+    "usphone": "ˈweɪv rɪˈfrækʃn",
+    "ukphone": "ˈweɪv rɪˈfrækʃn"
+  },
+  {
+    "name": "longshore drift",
+    "trans": [
+      "沿岸漂沙"
+    ],
+    "usphone": "ˈlɔːŋʃɔːr ˈdrɪft",
+    "ukphone": "ˈlɒŋʃɔː ˈdrɪft"
+  },
+  {
+    "name": "headland",
+    "trans": [
+      "n. 岬角"
+    ],
+    "usphone": "ˈhedlənd",
+    "ukphone": "ˈhedlənd"
+  },
+  {
+    "name": "bay",
+    "trans": [
+      "n. 海湾"
+    ],
+    "usphone": "beɪ",
+    "ukphone": "beɪ"
+  },
+  {
+    "name": "beach",
+    "trans": [
+      "n. 海滩"
+    ],
+    "usphone": "biːtʃ",
+    "ukphone": "biːtʃ"
+  },
+  {
+    "name": "cliff",
+    "trans": [
+      "n. 悬崖，海崖"
+    ],
+    "usphone": "klɪf",
+    "ukphone": "klɪf"
+  },
+  {
+    "name": "wave-cut platform",
+    "trans": [
+      "海蚀平台"
+    ],
+    "usphone": "ˈweɪvkʌt ˈplætfɔːrm",
+    "ukphone": "ˈweɪvkʌt ˈplætfɔːm"
+  },
+  {
+    "name": "sea cave",
+    "trans": [
+      "海蚀洞"
+    ],
+    "usphone": "ˈsiː ˈkeɪv",
+    "ukphone": "ˈsiː ˈkeɪv"
+  },
+  {
+    "name": "arch",
+    "trans": [
+      "n. 海蚀拱桥，天然拱"
+    ],
+    "usphone": "ɑːrtʃ",
+    "ukphone": "ɑːtʃ"
+  },
+  {
+    "name": "stack",
+    "trans": [
+      "n. 海蚀柱"
+    ],
+    "usphone": "stæk",
+    "ukphone": "stæk"
+  },
+  {
+    "name": "stump",
+    "trans": [
+      "n. 海蚀残柱"
+    ],
+    "usphone": "stʌmp",
+    "ukphone": "stʌmp"
+  },
+  {
+    "name": "spit",
+    "trans": [
+      "n. 沙嘴"
+    ],
+    "usphone": "spɪt",
+    "ukphone": "spɪt"
+  },
+  {
+    "name": "sand bar",
+    "trans": [
+      "沙坝"
+    ],
+    "usphone": "ˈsænd ˈbɑːr",
+    "ukphone": "ˈsænd ˈbɑː"
+  },
+  {
+    "name": "tombolo",
+    "trans": [
+      "n. 连岛沙坝"
+    ],
+    "usphone": "ˈtɑːmbəloʊ",
+    "ukphone": "ˈtɒmbələʊ"
+  },
+  {
+    "name": "lagoon",
+    "trans": [
+      "n. 潟湖"
+    ],
+    "usphone": "ləˈɡuːn",
+    "ukphone": "ləˈɡuːn"
+  },
+  {
+    "name": "sand dune",
+    "trans": [
+      "沙丘"
+    ],
+    "usphone": "ˈsænd ˈduːn",
+    "ukphone": "ˈsænd ˈdjuːn"
+  },
+  {
+    "name": "salt marsh",
+    "trans": [
+      "盐沼"
+    ],
+    "usphone": "ˈsɔːlt ˈmɑːrʃ",
+    "ukphone": "ˈsɔːlt ˈmɑːʃ"
+  },
+  {
+    "name": "mangrove",
+    "trans": [
+      "n. 红树林，红树"
+    ],
+    "usphone": "ˈmænˌɡroʊv",
+    "ukphone": "ˈmæŋɡrəʊv"
+  },
+  {
+    "name": "coral reef",
+    "trans": [
+      "珊瑚礁"
+    ],
+    "usphone": "ˈkɔːrəl ˈriːf",
+    "ukphone": "ˈkɒrəl ˈriːf"
+  },
+  {
+    "name": "tide",
+    "trans": [
+      "n. 潮汐，潮水"
+    ],
+    "usphone": "taɪd",
+    "ukphone": "taɪd"
+  },
+  {
+    "name": "hard engineering",
+    "trans": [
+      "硬工程（筑墙、修坝等防护）"
+    ],
+    "usphone": "ˈhɑːrd ˌendʒɪˈnɪrɪŋ",
+    "ukphone": "ˈhɑːd ˌendʒɪˈnɪərɪŋ"
+  },
+  {
+    "name": "soft engineering",
+    "trans": [
+      "软工程（顺应自然的防护）"
+    ],
+    "usphone": "ˈsɔːft ˌendʒɪˈnɪrɪŋ",
+    "ukphone": "ˈsɒft ˌendʒɪˈnɪərɪŋ"
+  },
+  {
+    "name": "sea wall",
+    "trans": [
+      "海堤，防波墙"
+    ],
+    "usphone": "ˈsiː ˈwɔːl",
+    "ukphone": "ˈsiː ˈwɔːl"
+  },
+  {
+    "name": "groyne",
+    "trans": [
+      "n. 丁坝，防砂堤（美式 groin）"
+    ],
+    "usphone": "ɡrɔɪn",
+    "ukphone": "ɡrɔɪn"
+  },
+  {
+    "name": "beach nourishment",
+    "trans": [
+      "人工补沙，海滩养护"
+    ],
+    "usphone": "ˈbiːtʃ ˈnɜːrɪʃmənt",
+    "ukphone": "ˈbiːtʃ ˈnʌrɪʃmənt"
+  },
+  {
+    "name": "managed retreat",
+    "trans": [
+      "有计划后撤（放弃部分海岸）"
+    ],
+    "usphone": "ˈmænɪdʒd rɪˈtriːt",
+    "ukphone": "ˈmænɪdʒd rɪˈtriːt"
+  },
+  {
+    "name": "storm surge",
+    "trans": [
+      "风暴潮"
+    ],
+    "usphone": "ˈstɔːrm ˈsɜːrdʒ",
+    "ukphone": "ˈstɔːm ˈsɜːdʒ"
+  },
+  {
+    "name": "atmosphere",
+    "trans": [
+      "n. 地球大气层"
+    ],
+    "usphone": "ˈætməsfɪr",
+    "ukphone": "ˈætməsfɪə"
+  },
+  {
+    "name": "weather",
+    "trans": [
+      "n. 天气"
+    ],
+    "usphone": "ˈweðər",
+    "ukphone": "ˈweðə"
+  },
+  {
+    "name": "climate",
+    "trans": [
+      "n. 气候"
+    ],
+    "usphone": "ˈklaɪmət",
+    "ukphone": "ˈklaɪmət"
+  },
+  {
+    "name": "humidity",
+    "trans": [
+      "n. 湿度"
+    ],
+    "usphone": "hjuːˈmɪdəti",
+    "ukphone": "hjuːˈmɪdəti"
+  },
+  {
+    "name": "air pressure",
+    "trans": [
+      "气压"
+    ],
+    "usphone": "ˈer ˈpreʃər",
+    "ukphone": "ˈeə ˈpreʃə"
+  },
+  {
+    "name": "prevailing wind",
+    "trans": [
+      "盛行风"
+    ],
+    "usphone": "prɪˈveɪlɪŋ ˈwɪnd",
+    "ukphone": "prɪˈveɪlɪŋ ˈwɪnd"
+  },
+  {
+    "name": "monsoon",
+    "trans": [
+      "n. 季风；雨季"
+    ],
+    "usphone": "ˌmɑːnˈsuːn",
+    "ukphone": "ˌmɒnˈsuːn"
+  },
+  {
+    "name": "condensation",
+    "trans": [
+      "n. 凝结"
+    ],
+    "usphone": "ˌkɑːndenˈseɪʃn",
+    "ukphone": "ˌkɒndenˈseɪʃn"
+  },
+  {
+    "name": "convectional rainfall",
+    "trans": [
+      "对流雨"
+    ],
+    "usphone": "kənˈvekʃənl ˈreɪnfɔːl",
+    "ukphone": "kənˈvekʃənl ˈreɪnfɔːl"
+  },
+  {
+    "name": "relief rainfall",
+    "trans": [
+      "地形雨"
+    ],
+    "usphone": "rɪˈliːf ˈreɪnfɔːl",
+    "ukphone": "rɪˈliːf ˈreɪnfɔːl"
+  },
+  {
+    "name": "frontal rainfall",
+    "trans": [
+      "锋面雨"
+    ],
+    "usphone": "ˈfrʌntl ˈreɪnfɔːl",
+    "ukphone": "ˈfrʌntl ˈreɪnfɔːl"
+  },
+  {
+    "name": "rain shadow",
+    "trans": [
+      "雨影区（山背风的少雨地带）"
+    ],
+    "usphone": "ˈreɪn ˈʃædoʊ",
+    "ukphone": "ˈreɪn ˈʃædəʊ"
+  },
+  {
+    "name": "rain gauge",
+    "trans": [
+      "雨量计"
+    ],
+    "usphone": "ˈreɪn ˈɡeɪdʒ",
+    "ukphone": "ˈreɪn ˈɡeɪdʒ"
+  },
+  {
+    "name": "anemometer",
+    "trans": [
+      "n. 风速计"
+    ],
+    "usphone": "ˌænɪˈmɑːmɪtər",
+    "ukphone": "ˌænɪˈmɒmɪtə"
+  },
+  {
+    "name": "barometer",
+    "trans": [
+      "n. 气压计"
+    ],
+    "usphone": "bəˈrɑːmɪtər",
+    "ukphone": "bəˈrɒmɪtə"
+  },
+  {
+    "name": "hygrometer",
+    "trans": [
+      "n. 湿度计"
+    ],
+    "usphone": "haɪˈɡrɑːmɪtər",
+    "ukphone": "haɪˈɡrɒmɪtə"
+  },
+  {
+    "name": "weather station",
+    "trans": [
+      "气象站"
+    ],
+    "usphone": "ˈweðər ˈsteɪʃn",
+    "ukphone": "ˈweðə ˈsteɪʃən"
+  },
+  {
+    "name": "albedo",
+    "trans": [
+      "n. 反照率（反射阳光的比例）"
+    ],
+    "usphone": "ælˈbiːdoʊ",
+    "ukphone": "ælˈbiːdəʊ"
+  },
+  {
+    "name": "jet stream",
+    "trans": [
+      "高空急流"
+    ],
+    "usphone": "ˈdʒet ˈstriːm",
+    "ukphone": "ˈdʒet ˈstriːm"
+  },
+  {
+    "name": "ocean current",
+    "trans": [
+      "洋流"
+    ],
+    "usphone": "ˈoʊʃn ˈkɜːrənt",
+    "ukphone": "ˈəʊʃn ˈkʌrənt"
+  },
+  {
+    "name": "El Nino",
+    "trans": [
+      "厄尔尼诺（太平洋海水异常变暖）"
+    ],
+    "usphone": "ˈel ˈniːnjoʊ",
+    "ukphone": "ˈel ˈniːnjəʊ"
+  },
+  {
+    "name": "tropical storm",
+    "trans": [
+      "热带风暴"
+    ],
+    "usphone": "ˈtrɑːpɪkl ˈstɔːrm",
+    "ukphone": "ˈtrɒpɪkl ˈstɔːm"
+  },
+  {
+    "name": "hurricane",
+    "trans": [
+      "n. 飓风"
+    ],
+    "usphone": "ˈhɜːrəkeɪn",
+    "ukphone": "ˈhʌrɪkən"
+  },
+  {
+    "name": "typhoon",
+    "trans": [
+      "n. 台风"
+    ],
+    "usphone": "taɪˈfuːn",
+    "ukphone": "taɪˈfuːn"
+  },
+  {
+    "name": "cyclone",
+    "trans": [
+      "n. 气旋"
+    ],
+    "usphone": "ˈsaɪkloʊn",
+    "ukphone": "ˈsaɪkləʊn"
+  },
+  {
+    "name": "drought",
+    "trans": [
+      "n. 干旱"
+    ],
+    "usphone": "draʊt",
+    "ukphone": "draʊt"
+  },
+  {
+    "name": "climate change",
+    "trans": [
+      "气候变化"
+    ],
+    "usphone": "ˈklaɪmət ˈtʃeɪndʒ",
+    "ukphone": "ˈklaɪmət ˈtʃeɪndʒ"
+  },
+  {
+    "name": "global warming",
+    "trans": [
+      "全球变暖"
+    ],
+    "usphone": "ˈɡloʊbl ˈwɔːrmɪŋ",
+    "ukphone": "ˈɡləʊbl ˈwɔːmɪŋ"
+  },
+  {
+    "name": "greenhouse effect",
+    "trans": [
+      "温室效应"
+    ],
+    "usphone": "ˈɡriːnhaʊs ɪˈfekt",
+    "ukphone": "ˈɡriːnhaʊs ɪˈfekt"
+  },
+  {
+    "name": "greenhouse gas",
+    "trans": [
+      "温室气体"
+    ],
+    "usphone": "ˈɡriːnhaʊs ˈɡæs",
+    "ukphone": "ˈɡriːnhaʊs ˈɡæs"
+  },
+  {
+    "name": "carbon dioxide",
+    "trans": [
+      "二氧化碳"
+    ],
+    "usphone": "ˈkɑːrbən daɪˈɑːksaɪd",
+    "ukphone": "ˈkɑːbən daɪˈɒksaɪd"
+  },
+  {
+    "name": "methane",
+    "trans": [
+      "n. 甲烷"
+    ],
+    "usphone": "ˈmeθeɪn",
+    "ukphone": "ˈmiːθeɪn"
+  },
+  {
+    "name": "ice core",
+    "trans": [
+      "冰芯"
+    ],
+    "usphone": "ˈaɪs ˈkɔːr",
+    "ukphone": "ˈaɪs ˈkɔː"
+  },
+  {
+    "name": "sea level rise",
+    "trans": [
+      "海平面上升"
+    ],
+    "usphone": "ˈsiː ˈlevl ˈraɪz",
+    "ukphone": "ˈsiː ˈlevl ˈraɪz"
+  },
+  {
+    "name": "mitigation",
+    "trans": [
+      "n. 减缓（减少气候变化的成因）；减轻"
+    ],
+    "usphone": "ˌmɪtɪˈɡeɪʃn",
+    "ukphone": "ˌmɪtɪˈɡeɪʃn"
+  },
+  {
+    "name": "adaptation",
+    "trans": [
+      "n. 适应（为气候变化的影响做准备）"
+    ],
+    "usphone": "ˌædæpˈteɪʃn",
+    "ukphone": "ˌædæpˈteɪʃn"
+  },
+  {
+    "name": "carbon footprint",
+    "trans": [
+      "碳足迹"
+    ],
+    "usphone": "ˈkɑːrbən ˈfʊtprɪnt",
+    "ukphone": "ˈkɑːbən ˈfʊtprɪnt"
+  },
+  {
+    "name": "net zero",
+    "trans": [
+      "净零排放"
+    ],
+    "usphone": "ˈnet ˈzɪroʊ",
+    "ukphone": "ˈnet ˈzɪərəʊ"
+  },
+  {
+    "name": "carbon capture and storage",
+    "trans": [
+      "碳捕集与封存（缩写 CCS）"
+    ],
+    "usphone": "ˈkɑːrbən ˈkæptʃər ən ˈstɔːrɪdʒ",
+    "ukphone": "ˈkɑːbən ˈkæptʃə ən ˈstɔːrɪdʒ"
+  },
+  {
+    "name": "tipping point",
+    "trans": [
+      "临界点"
+    ],
+    "usphone": "ˈtɪpɪŋ ˈpɔɪnt",
+    "ukphone": "ˈtɪpɪŋ ˈpɔɪnt"
+  },
+  {
+    "name": "permafrost",
+    "trans": [
+      "n. 永久冻土"
+    ],
+    "usphone": "ˈpɜːrməfrɔːst",
+    "ukphone": "ˈpɜːməfrɒst"
+  },
+  {
+    "name": "plate tectonics",
+    "trans": [
+      "板块构造学说"
+    ],
+    "usphone": "ˈpleɪt tekˈtɑːnɪks",
+    "ukphone": "ˈpleɪt tekˈtɒnɪks"
+  },
+  {
+    "name": "tectonic plate",
+    "trans": [
+      "构造板块"
+    ],
+    "usphone": "tekˈtɑːnɪk ˈpleɪt",
+    "ukphone": "tekˈtɒnɪk ˈpleɪt"
+  },
+  {
+    "name": "crust",
+    "trans": [
+      "n. 地壳"
+    ],
+    "usphone": "krʌst",
+    "ukphone": "krʌst"
+  },
+  {
+    "name": "mantle",
+    "trans": [
+      "n. 地幔"
+    ],
+    "usphone": "ˈmæntl",
+    "ukphone": "ˈmæntl"
+  },
+  {
+    "name": "outer core",
+    "trans": [
+      "（地球的）外核"
+    ],
+    "usphone": "ˈaʊtər ˈkɔːr",
+    "ukphone": "ˈaʊtə ˈkɔː"
+  },
+  {
+    "name": "inner core",
+    "trans": [
+      "（地球的）内核"
+    ],
+    "usphone": "ˈɪnər ˈkɔːr",
+    "ukphone": "ˈɪnə ˈkɔː"
+  },
+  {
+    "name": "lithosphere",
+    "trans": [
+      "n. 岩石圈"
+    ],
+    "usphone": "ˈlɪθəsfɪr",
+    "ukphone": "ˈlɪθəsfɪə"
+  },
+  {
+    "name": "convection current",
+    "trans": [
+      "对流"
+    ],
+    "usphone": "kənˈvekʃən ˈkɜːrənt",
+    "ukphone": "kənˈvekʃn ˈkʌrənt"
+  },
+  {
+    "name": "continental drift",
+    "trans": [
+      "大陆漂移"
+    ],
+    "usphone": "ˌkɑːntɪˈnentl ˈdrɪft",
+    "ukphone": "ˌkɒntɪˈnentl ˈdrɪft"
+  },
+  {
+    "name": "plate boundary",
+    "trans": [
+      "板块边界"
+    ],
+    "usphone": "ˈpleɪt ˈbaʊndri",
+    "ukphone": "ˈpleɪt ˈbaʊndri"
+  },
+  {
+    "name": "constructive boundary",
+    "trans": [
+      "生长边界（板块分离）"
+    ],
+    "usphone": "kənˈstrʌktɪv ˈbaʊndri",
+    "ukphone": "kənˈstrʌktɪv ˈbaʊndri"
+  },
+  {
+    "name": "destructive boundary",
+    "trans": [
+      "消亡边界（板块俯冲）"
+    ],
+    "usphone": "dɪˈstrʌktɪv ˈbaʊndri",
+    "ukphone": "dɪˈstrʌktɪv ˈbaʊndri"
+  },
+  {
+    "name": "collision boundary",
+    "trans": [
+      "碰撞边界（大陆板块相撞）"
+    ],
+    "usphone": "kəˈlɪʒn ˈbaʊndri",
+    "ukphone": "kəˈlɪʒn ˈbaʊndri"
+  },
+  {
+    "name": "conservative boundary",
+    "trans": [
+      "转换边界（板块相互错动）"
+    ],
+    "usphone": "kənˈsɜːrvətɪv ˈbaʊndri",
+    "ukphone": "kənˈsɜːvətɪv ˈbaʊndri"
+  },
+  {
+    "name": "subduction zone",
+    "trans": [
+      "俯冲带（板块插入另一板块下方的地方）"
+    ],
+    "usphone": "səbˈdʌkʃən ˈzoʊn",
+    "ukphone": "səbˈdʌkʃən ˈzəʊn"
+  },
+  {
+    "name": "ocean trench",
+    "trans": [
+      "海沟"
+    ],
+    "usphone": "ˈoʊʃn ˈtrentʃ",
+    "ukphone": "ˈəʊʃn ˈtrentʃ"
+  },
+  {
+    "name": "mid-ocean ridge",
+    "trans": [
+      "大洋中脊"
+    ],
+    "usphone": "ˌmɪdˈoʊʃn ˈrɪdʒ",
+    "ukphone": "ˌmɪdˈəʊʃn ˈrɪdʒ"
+  },
+  {
+    "name": "rift valley",
+    "trans": [
+      "裂谷"
+    ],
+    "usphone": "ˈrɪft ˈvæli",
+    "ukphone": "ˈrɪft ˈvæli"
+  },
+  {
+    "name": "fold mountain",
+    "trans": [
+      "褶皱山"
+    ],
+    "usphone": "ˈfoʊld ˈmaʊntn",
+    "ukphone": "ˈfəʊld ˈmaʊntən"
+  },
+  {
+    "name": "fault",
+    "trans": [
+      "n. 断层"
+    ],
+    "usphone": "fɔːlt",
+    "ukphone": "fɔːlt"
+  },
+  {
+    "name": "earthquake",
+    "trans": [
+      "n. 地震"
+    ],
+    "usphone": "ˈɜːrθkweɪk",
+    "ukphone": "ˈɜːθkweɪk"
+  },
+  {
+    "name": "focus",
+    "trans": [
+      "n. 震源"
+    ],
+    "usphone": "ˈfoʊkəs",
+    "ukphone": "ˈfəʊkəs"
+  },
+  {
+    "name": "epicentre",
+    "trans": [
+      "n. 震中（美式 epicenter）"
+    ],
+    "usphone": "ˈepɪsentər",
+    "ukphone": "ˈepɪsentə"
+  },
+  {
+    "name": "seismic wave",
+    "trans": [
+      "地震波"
+    ],
+    "usphone": "ˈsaɪzmɪk ˈweɪv",
+    "ukphone": "ˈsaɪzmɪk ˈweɪv"
+  },
+  {
+    "name": "seismometer",
+    "trans": [
+      "n. 地震仪"
+    ],
+    "usphone": "saɪzˈmɑːmətər",
+    "ukphone": "saɪzˈmɒmɪtə"
+  },
+  {
+    "name": "magnitude",
+    "trans": [
+      "n. 震级"
+    ],
+    "usphone": "ˈmæɡnɪtuːd",
+    "ukphone": "ˈmæɡnɪtjuːd"
+  },
+  {
+    "name": "Richter scale",
+    "trans": [
+      "里氏震级"
+    ],
+    "usphone": "ˈrɪktər ˈskeɪl",
+    "ukphone": "ˈrɪktə ˈskeɪl"
+  },
+  {
+    "name": "Mercalli scale",
+    "trans": [
+      "麦加利烈度表（按破坏程度分级）"
+    ],
+    "usphone": "mɜːrˈkɑːli ˈskeɪl",
+    "ukphone": "mɜːˈkæli ˈskeɪl"
+  },
+  {
+    "name": "aftershock",
+    "trans": [
+      "n. 余震"
+    ],
+    "usphone": "ˈæftərʃɑːk",
+    "ukphone": "ˈɑːftəʃɒk"
+  },
+  {
+    "name": "tsunami",
+    "trans": [
+      "n. 海啸"
+    ],
+    "usphone": "tsuːˈnɑːmi",
+    "ukphone": "tsuːˈnɑːmi"
+  },
+  {
+    "name": "liquefaction",
+    "trans": [
+      "n. （土壤）液化"
+    ],
+    "usphone": "ˌlɪkwəˈfækʃən",
+    "ukphone": "ˌlɪkwɪˈfækʃən"
+  },
+  {
+    "name": "volcano",
+    "trans": [
+      "n. 火山"
+    ],
+    "usphone": "vɑːlˈkeɪnoʊ",
+    "ukphone": "vɒlˈkeɪnəʊ"
+  },
+  {
+    "name": "active volcano",
+    "trans": [
+      "活火山"
+    ],
+    "usphone": "ˈæktɪv vɑːlˈkeɪnoʊ",
+    "ukphone": "ˈæktɪv vɒlˈkeɪnəʊ"
+  },
+  {
+    "name": "dormant",
+    "trans": [
+      "adj. 休眠的（暂不活动的）"
+    ],
+    "usphone": "ˈdɔːrmənt",
+    "ukphone": "ˈdɔːmənt"
+  },
+  {
+    "name": "extinct",
+    "trans": [
+      "adj. （火山）死的；灭绝的"
+    ],
+    "usphone": "ɪkˈstɪŋkt",
+    "ukphone": "ɪkˈstɪŋkt"
+  },
+  {
+    "name": "magma",
+    "trans": [
+      "n. 岩浆（在地下）"
+    ],
+    "usphone": "ˈmæɡmə",
+    "ukphone": "ˈmæɡmə"
+  },
+  {
+    "name": "lava",
+    "trans": [
+      "n. 熔岩（流出地面的岩浆）"
+    ],
+    "usphone": "ˈlɑːvə",
+    "ukphone": "ˈlɑːvə"
+  },
+  {
+    "name": "crater",
+    "trans": [
+      "n. 火山口；坑"
+    ],
+    "usphone": "ˈkreɪtər",
+    "ukphone": "ˈkreɪtə"
+  },
+  {
+    "name": "vent",
+    "trans": [
+      "n. 火山通道，喷口"
+    ],
+    "usphone": "vent",
+    "ukphone": "vent"
+  },
+  {
+    "name": "eruption",
+    "trans": [
+      "n. （火山）喷发"
+    ],
+    "usphone": "ɪˈrʌpʃn",
+    "ukphone": "ɪˈrʌpʃn"
+  },
+  {
+    "name": "strato-volcano",
+    "trans": [
+      "n. 层状火山，复式火山"
+    ],
+    "usphone": "ˌstrætoʊvɑːlˈkeɪnoʊ",
+    "ukphone": "ˌstrætəʊvɒlˈkeɪnəʊ"
+  },
+  {
+    "name": "shield volcano",
+    "trans": [
+      "盾状火山"
+    ],
+    "usphone": "ˈʃiːld vɑːlˈkeɪnoʊ",
+    "ukphone": "ˈʃiːld vɒlˈkeɪnəʊ"
+  },
+  {
+    "name": "volcanic ash",
+    "trans": [
+      "火山灰"
+    ],
+    "usphone": "vɑːlˈkænɪk ˈæʃ",
+    "ukphone": "vɒlˈkænɪk ˈæʃ"
+  },
+  {
+    "name": "pyroclastic flow",
+    "trans": [
+      "火山碎屑流"
+    ],
+    "usphone": "ˌpaɪroʊˈklæstɪk ˈfloʊ",
+    "ukphone": "ˌpaɪrəʊˈklæstɪk ˈfləʊ"
+  },
+  {
+    "name": "lahar",
+    "trans": [
+      "n. 火山泥流"
+    ],
+    "usphone": "ˈlɑːhɑːr",
+    "ukphone": "ˈlɑːhɑː"
+  },
+  {
+    "name": "hot spot",
+    "trans": [
+      "热点（地幔中特别热的地方）"
+    ],
+    "usphone": "ˈhɑːt ˈspɑːt",
+    "ukphone": "ˈhɒt ˈspɒt"
+  },
+  {
+    "name": "geyser",
+    "trans": [
+      "n. 间歇泉"
+    ],
+    "usphone": "ˈɡaɪzər",
+    "ukphone": "ˈɡiːzə"
+  },
+  {
+    "name": "natural hazard",
+    "trans": [
+      "自然灾害"
+    ],
+    "usphone": "ˈnætʃrəl ˈhæzərd",
+    "ukphone": "ˈnætʃrəl ˈhæzəd"
+  },
+  {
+    "name": "evacuate",
+    "trans": [
+      "v. 疏散，撤离"
+    ],
+    "usphone": "ɪˈvækjueɪt",
+    "ukphone": "ɪˈvækjueɪt"
+  },
+  {
+    "name": "early warning system",
+    "trans": [
+      "预警系统"
+    ],
+    "usphone": "ˈɜːrli ˈwɔːrnɪŋ ˈsɪstəm",
+    "ukphone": "ˈɜːli ˈwɔːnɪŋ ˈsɪstəm"
+  },
+  {
+    "name": "weathering",
+    "trans": [
+      "n. 风化"
+    ],
+    "usphone": "ˈweðərɪŋ",
+    "ukphone": "ˈweðərɪŋ"
+  },
+  {
+    "name": "freeze-thaw",
+    "trans": [
+      "n. 冻融（作用）"
+    ],
+    "usphone": "ˌfriːzˈθɔː",
+    "ukphone": "ˌfriːzˈθɔː"
+  },
+  {
+    "name": "igneous rock",
+    "trans": [
+      "火成岩"
+    ],
+    "usphone": "ˈɪɡniəs ˈrɑːk",
+    "ukphone": "ˈɪɡniəs ˈrɒk"
+  },
+  {
+    "name": "sedimentary rock",
+    "trans": [
+      "沉积岩"
+    ],
+    "usphone": "ˌsedɪˈmentri ˈrɑːk",
+    "ukphone": "ˌsedɪˈmentri ˈrɒk"
+  },
+  {
+    "name": "metamorphic rock",
+    "trans": [
+      "变质岩"
+    ],
+    "usphone": "ˌmetəˈmɔːrfɪk ˈrɑːk",
+    "ukphone": "ˌmetəˈmɔːfɪk ˈrɒk"
+  },
+  {
+    "name": "granite",
+    "trans": [
+      "n. 花岗岩"
+    ],
+    "usphone": "ˈɡrænɪt",
+    "ukphone": "ˈɡrænɪt"
+  },
+  {
+    "name": "limestone",
+    "trans": [
+      "n. 石灰岩"
+    ],
+    "usphone": "ˈlaɪmstoʊn",
+    "ukphone": "ˈlaɪmstəʊn"
+  },
+  {
+    "name": "basalt",
+    "trans": [
+      "n. 玄武岩"
+    ],
+    "usphone": "bəˈsɔːlt",
+    "ukphone": "ˈbæsɔːlt"
+  },
+  {
+    "name": "karst",
+    "trans": [
+      "n. 喀斯特地貌，岩溶地貌"
+    ],
+    "usphone": "kɑːrst",
+    "ukphone": "kɑːst"
+  },
+  {
+    "name": "landform",
+    "trans": [
+      "n. 地貌，地形"
+    ],
+    "usphone": "ˈlændfɔːrm",
+    "ukphone": "ˈlændfɔːm"
+  },
+  {
+    "name": "plateau",
+    "trans": [
+      "n. 高原"
+    ],
+    "usphone": "plæˈtoʊ",
+    "ukphone": "ˈplætəʊ"
+  },
+  {
+    "name": "plain",
+    "trans": [
+      "n. 平原"
+    ],
+    "usphone": "pleɪn",
+    "ukphone": "pleɪn"
+  },
+  {
+    "name": "peninsula",
+    "trans": [
+      "n. 半岛"
+    ],
+    "usphone": "pəˈnɪnsələ",
+    "ukphone": "pəˈnɪnsjələ"
+  },
+  {
+    "name": "glacier",
+    "trans": [
+      "n. 冰川"
+    ],
+    "usphone": "ˈɡleɪʃər",
+    "ukphone": "ˈɡlæsiə"
+  },
+  {
+    "name": "landslide",
+    "trans": [
+      "n. 滑坡，山崩"
+    ],
+    "usphone": "ˈlændslaɪd",
+    "ukphone": "ˈlændslaɪd"
+  },
+  {
+    "name": "mudflow",
+    "trans": [
+      "n. 泥流"
+    ],
+    "usphone": "ˈmʌdfloʊ",
+    "ukphone": "ˈmʌdfləʊ"
+  },
+  {
+    "name": "debris flow",
+    "trans": [
+      "泥石流"
+    ],
+    "usphone": "dəˈbriː ˈfloʊ",
+    "ukphone": "ˈdebriː ˈfləʊ"
+  },
+  {
+    "name": "mass movement",
+    "trans": [
+      "块体运动（岩土沿坡下滑）"
+    ],
+    "usphone": "ˈmæs ˈmuːvmənt",
+    "ukphone": "ˈmæs ˈmuːvmənt"
+  },
+  {
+    "name": "arid",
+    "trans": [
+      "adj. 干旱的"
+    ],
+    "usphone": "ˈærɪd",
+    "ukphone": "ˈærɪd"
+  },
+  {
+    "name": "semi-arid",
+    "trans": [
+      "adj. 半干旱的"
+    ],
+    "usphone": "ˌsemiˈærɪd",
+    "ukphone": "ˌsemiˈærɪd"
+  },
+  {
+    "name": "desert",
+    "trans": [
+      "n. 沙漠，荒漠"
+    ],
+    "usphone": "ˈdezərt",
+    "ukphone": "ˈdezət"
+  },
+  {
+    "name": "oasis",
+    "trans": [
+      "n. 绿洲"
+    ],
+    "usphone": "oʊˈeɪsɪs",
+    "ukphone": "əʊˈeɪsɪs"
+  },
+  {
+    "name": "wadi",
+    "trans": [
+      "n. 干河谷（只在雨后有水）"
+    ],
+    "usphone": "ˈwɑːdi",
+    "ukphone": "ˈwɒdi"
+  },
+  {
+    "name": "barchan",
+    "trans": [
+      "n. 新月形沙丘"
+    ],
+    "usphone": "bɑːrˈkɑːn",
+    "ukphone": "ˈbɑːkən"
+  },
+  {
+    "name": "desertification",
+    "trans": [
+      "n. 荒漠化"
+    ],
+    "usphone": "dɪˌzɜːrtɪfɪˈkeɪʃn",
+    "ukphone": "dɪˌzɜːtɪfɪˈkeɪʃn"
+  },
+  {
+    "name": "salinisation",
+    "trans": [
+      "n. 盐碱化（美式 salinization）"
+    ],
+    "usphone": "ˌsælɪnəˈzeɪʃn",
+    "ukphone": "ˌsælɪnaɪˈzeɪʃn"
+  },
+  {
+    "name": "ecosystem",
+    "trans": [
+      "n. 生态系统（生物和它们的环境）"
+    ],
+    "usphone": "ˈiːkoʊsɪstəm",
+    "ukphone": "ˈiːkəʊsɪstəm"
+  },
+  {
+    "name": "biome",
+    "trans": [
+      "n. （大范围的）生物群系"
+    ],
+    "usphone": "ˈbaɪoʊm",
+    "ukphone": "ˈbaɪəʊm"
+  },
+  {
+    "name": "biotic",
+    "trans": [
+      "adj. 生物的"
+    ],
+    "usphone": "baɪˈɑːtɪk",
+    "ukphone": "baɪˈɒtɪk"
+  },
+  {
+    "name": "abiotic",
+    "trans": [
+      "adj. 非生物的"
+    ],
+    "usphone": "ˌeɪbaɪˈɑːtɪk",
+    "ukphone": "ˌeɪbaɪˈɒtɪk"
+  },
+  {
+    "name": "flora",
+    "trans": [
+      "n. （某地的）植物群"
+    ],
+    "usphone": "ˈflɔːrə",
+    "ukphone": "ˈflɔːrə"
+  },
+  {
+    "name": "fauna",
+    "trans": [
+      "n. 动物群"
+    ],
+    "usphone": "ˈfɔːnə",
+    "ukphone": "ˈfɔːnə"
+  },
+  {
+    "name": "biodiversity",
+    "trans": [
+      "n. 生物多样性"
+    ],
+    "usphone": "ˌbaɪoʊdaɪˈvɜːrsəti",
+    "ukphone": "ˌbaɪəʊdaɪˈvɜːsəti"
+  },
+  {
+    "name": "tropical rainforest",
+    "trans": [
+      "热带雨林"
+    ],
+    "usphone": "ˈtrɑːpɪkl ˈreɪnfɔːrɪst",
+    "ukphone": "ˈtrɒpɪkl ˈreɪnfɒrɪst"
+  },
+  {
+    "name": "canopy",
+    "trans": [
+      "n. 林冠层"
+    ],
+    "usphone": "ˈkænəpi",
+    "ukphone": "ˈkænəpi"
+  },
+  {
+    "name": "buttress root",
+    "trans": [
+      "板状根"
+    ],
+    "usphone": "ˈbʌtrəs ˈruːt",
+    "ukphone": "ˈbʌtrəs ˈruːt"
+  },
+  {
+    "name": "savanna",
+    "trans": [
+      "n. 热带稀树草原"
+    ],
+    "usphone": "səˈvænə",
+    "ukphone": "səˈvænə"
+  },
+  {
+    "name": "tundra",
+    "trans": [
+      "n. 苔原，冻原"
+    ],
+    "usphone": "ˈtʌndrə",
+    "ukphone": "ˈtʌndrə"
+  },
+  {
+    "name": "wetland",
+    "trans": [
+      "n. 湿地"
+    ],
+    "usphone": "ˈwetlənd",
+    "ukphone": "ˈwetlənd"
+  },
+  {
+    "name": "grassland",
+    "trans": [
+      "n. 草原"
+    ],
+    "usphone": "ˈɡræslænd",
+    "ukphone": "ˈɡrɑːslænd"
+  },
+  {
+    "name": "deforestation",
+    "trans": [
+      "n. 砍伐森林，毁林"
+    ],
+    "usphone": "ˌdiːˌfɔːrɪˈsteɪʃn",
+    "ukphone": "ˌdiːˌfɒrɪˈsteɪʃn"
+  },
+  {
+    "name": "afforestation",
+    "trans": [
+      "n. 植树造林"
+    ],
+    "usphone": "æˌfɔːrəˈsteɪʃən",
+    "ukphone": "əˌfɒrɪˈsteɪʃən"
+  },
+  {
+    "name": "logging",
+    "trans": [
+      "n. 伐木"
+    ],
+    "usphone": "ˈlɔːɡɪŋ",
+    "ukphone": "ˈlɒɡɪŋ"
+  },
+  {
+    "name": "overgrazing",
+    "trans": [
+      "n. 过度放牧"
+    ],
+    "usphone": "ˌoʊvərˈɡreɪzɪŋ",
+    "ukphone": "ˌəʊvəˈɡreɪzɪŋ"
+  },
+  {
+    "name": "overfishing",
+    "trans": [
+      "n. 过度捕捞"
+    ],
+    "usphone": "ˌoʊvərˈfɪʃɪŋ",
+    "ukphone": "ˌəʊvəˈfɪʃɪŋ"
+  },
+  {
+    "name": "invasive species",
+    "trans": [
+      "入侵物种"
+    ],
+    "usphone": "ɪnˈveɪsɪv ˈspiːʃiːz",
+    "ukphone": "ɪnˈveɪsɪv ˈspiːʃiːz"
+  },
+  {
+    "name": "conservation",
+    "trans": [
+      "n. （自然）保护"
+    ],
+    "usphone": "ˌkɑːnsərˈveɪʃn",
+    "ukphone": "ˌkɒnsəˈveɪʃn"
+  },
+  {
+    "name": "national park",
+    "trans": [
+      "国家公园"
+    ],
+    "usphone": "ˈnæʃnl ˈpɑːrk",
+    "ukphone": "ˈnæʃənl ˈpɑːk"
+  },
+  {
+    "name": "Antarctica",
+    "trans": [
+      "n. 南极洲"
+    ],
+    "usphone": "ænˈtɑːrktɪkə",
+    "ukphone": "ænˈtɑːktɪkə"
+  },
+  {
+    "name": "ice sheet",
+    "trans": [
+      "冰盖"
+    ],
+    "usphone": "ˈaɪs ˈʃiːt",
+    "ukphone": "ˈaɪs ˈʃiːt"
+  },
+  {
+    "name": "population",
+    "trans": [
+      "n. 人口"
+    ],
+    "usphone": "ˌpɑːpjuˈleɪʃn",
+    "ukphone": "ˌpɒpjuˈleɪʃn"
+  },
+  {
+    "name": "population density",
+    "trans": [
+      "人口密度"
+    ],
+    "usphone": "ˌpɑːpjuˈleɪʃn ˈdensəti",
+    "ukphone": "ˌpɒpjuˈleɪʃn ˈdensəti"
+  },
+  {
+    "name": "population distribution",
+    "trans": [
+      "人口分布"
+    ],
+    "usphone": "ˌpɑːpjuˈleɪʃn ˌdɪstrɪˈbjuːʃn",
+    "ukphone": "ˌpɒpjuˈleɪʃn ˌdɪstrɪˈbjuːʃn"
+  },
+  {
+    "name": "densely populated",
+    "trans": [
+      "人口稠密的"
+    ],
+    "usphone": "ˈdensli ˈpɑːpjəleɪtɪd",
+    "ukphone": "ˈdensli ˈpɒpjəleɪtɪd"
+  },
+  {
+    "name": "sparsely populated",
+    "trans": [
+      "人口稀少的"
+    ],
+    "usphone": "ˈspɑːrsli ˈpɑːpjəleɪtɪd",
+    "ukphone": "ˈspɑːsli ˈpɒpjəleɪtɪd"
+  },
+  {
+    "name": "overpopulation",
+    "trans": [
+      "n. 人口过剩"
+    ],
+    "usphone": "ˌoʊvərˌpɑːpjəˈleɪʃn",
+    "ukphone": "ˌəʊvəˌpɒpjəˈleɪʃn"
+  },
+  {
+    "name": "birth rate",
+    "trans": [
+      "出生率"
+    ],
+    "usphone": "ˈbɜːrθ ˈreɪt",
+    "ukphone": "ˈbɜːθ ˈreɪt"
+  },
+  {
+    "name": "death rate",
+    "trans": [
+      "死亡率"
+    ],
+    "usphone": "ˈdeθ ˈreɪt",
+    "ukphone": "ˈdeθ ˈreɪt"
+  },
+  {
+    "name": "fertility rate",
+    "trans": [
+      "生育率"
+    ],
+    "usphone": "fərˈtɪləti ˈreɪt",
+    "ukphone": "fəˈtɪləti ˈreɪt"
+  },
+  {
+    "name": "infant mortality rate",
+    "trans": [
+      "婴儿死亡率"
+    ],
+    "usphone": "ˈɪnfənt mɔːrˈtæləti ˈreɪt",
+    "ukphone": "ˈɪnfənt mɔːˈtæləti ˈreɪt"
+  },
+  {
+    "name": "life expectancy",
+    "trans": [
+      "预期寿命"
+    ],
+    "usphone": "ˈlaɪf ɪkˈspektənsi",
+    "ukphone": "ˈlaɪf ɪkˈspektənsi"
+  },
+  {
+    "name": "natural increase",
+    "trans": [
+      "（人口）自然增长"
+    ],
+    "usphone": "ˈnætʃrəl ˈɪnkriːs",
+    "ukphone": "ˈnætʃrəl ˈɪnkriːs"
+  },
+  {
+    "name": "demographic transition model",
+    "trans": [
+      "人口转变模型（缩写 DTM）"
+    ],
+    "usphone": "ˌdeməˈɡræfɪk trænˈzɪʃn ˈmɑːdl",
+    "ukphone": "ˌdeməˈɡræfɪk trænˈzɪʃn ˈmɒdl"
+  },
+  {
+    "name": "ageing population",
+    "trans": [
+      "人口老龄化"
+    ],
+    "usphone": "ˈeɪdʒɪŋ ˌpɑːpjuˈleɪʃn",
+    "ukphone": "ˈeɪdʒɪŋ ˌpɒpjuˈleɪʃn"
+  },
+  {
+    "name": "youthful population",
+    "trans": [
+      "年轻型人口"
+    ],
+    "usphone": "ˈjuːθfl ˌpɑːpjuˈleɪʃn",
+    "ukphone": "ˈjuːθfl ˌpɒpjuˈleɪʃn"
+  },
+  {
+    "name": "dependency ratio",
+    "trans": [
+      "抚养比（非劳动人口与劳动人口之比）"
+    ],
+    "usphone": "dɪˈpendənsi ˈreɪʃioʊ",
+    "ukphone": "dɪˈpendənsi ˈreɪʃiəʊ"
+  },
+  {
+    "name": "census",
+    "trans": [
+      "n. 人口普查"
+    ],
+    "usphone": "ˈsensəs",
+    "ukphone": "ˈsensəs"
+  },
+  {
+    "name": "migration",
+    "trans": [
+      "n. 迁移，移民"
+    ],
+    "usphone": "maɪˈɡreɪʃn",
+    "ukphone": "maɪˈɡreɪʃn"
+  },
+  {
+    "name": "migrant",
+    "trans": [
+      "n. 移民，迁移者"
+    ],
+    "usphone": "ˈmaɪɡrənt",
+    "ukphone": "ˈmaɪɡrənt"
+  },
+  {
+    "name": "economic migrant",
+    "trans": [
+      "经济移民（为工作迁移的人）"
+    ],
+    "usphone": "ˌiːkəˈnɑːmɪk ˈmaɪɡrənt",
+    "ukphone": "ˌiːkəˈnɒmɪk ˈmaɪɡrənt"
+  },
+  {
+    "name": "immigration",
+    "trans": [
+      "n. 移入，移民入境"
+    ],
+    "usphone": "ˌɪmɪˈɡreɪʃn",
+    "ukphone": "ˌɪmɪˈɡreɪʃn"
+  },
+  {
+    "name": "emigration",
+    "trans": [
+      "n. 移出，移民出境"
+    ],
+    "usphone": "ˌemɪˈɡreɪʃn",
+    "ukphone": "ˌemɪˈɡreɪʃn"
+  },
+  {
+    "name": "refugee",
+    "trans": [
+      "n. 难民"
+    ],
+    "usphone": "ˌrefjuˈdʒiː",
+    "ukphone": "ˌrefjuˈdʒiː"
+  },
+  {
+    "name": "asylum seeker",
+    "trans": [
+      "寻求庇护者"
+    ],
+    "usphone": "əˈsaɪləm ˈsiːkər",
+    "ukphone": "əˈsaɪləm ˈsiːkə"
+  },
+  {
+    "name": "push factor",
+    "trans": [
+      "推力因素（迫使人离开）"
+    ],
+    "usphone": "ˈpʊʃ ˈfæktər",
+    "ukphone": "ˈpʊʃ ˈfæktə"
+  },
+  {
+    "name": "pull factor",
+    "trans": [
+      "拉力因素（吸引人迁入）"
+    ],
+    "usphone": "ˈpʊl ˈfæktər",
+    "ukphone": "ˈpʊl ˈfæktə"
+  },
+  {
+    "name": "remittance",
+    "trans": [
+      "n. （移民寄回家的）汇款"
+    ],
+    "usphone": "rɪˈmɪtns",
+    "ukphone": "rɪˈmɪtns"
+  },
+  {
+    "name": "brain drain",
+    "trans": [
+      "人才外流"
+    ],
+    "usphone": "ˈbreɪn ˈdreɪn",
+    "ukphone": "ˈbreɪn ˈdreɪn"
+  },
+  {
+    "name": "settlement",
+    "trans": [
+      "n. 聚落，定居点"
+    ],
+    "usphone": "ˈsetlmənt",
+    "ukphone": "ˈsetlmənt"
+  },
+  {
+    "name": "rural",
+    "trans": [
+      "adj. 农村的"
+    ],
+    "usphone": "ˈrʊrəl",
+    "ukphone": "ˈrʊərəl"
+  },
+  {
+    "name": "urban",
+    "trans": [
+      "adj. 城市的"
+    ],
+    "usphone": "ˈɜːrbən",
+    "ukphone": "ˈɜːbən"
+  },
+  {
+    "name": "urbanisation",
+    "trans": [
+      "n. 城市化（美式 urbanization）"
+    ],
+    "usphone": "ˌɜːrbənəˈzeɪʃn",
+    "ukphone": "ˌɜːbənaɪˈzeɪʃn"
+  },
+  {
+    "name": "counter-urbanisation",
+    "trans": [
+      "n. 逆城市化（人口迁出城市）"
+    ],
+    "usphone": "ˌkaʊntərˌɜːrbənəˈzeɪʃn",
+    "ukphone": "ˌkaʊntərˌɜːbənaɪˈzeɪʃn"
+  },
+  {
+    "name": "suburb",
+    "trans": [
+      "n. 郊区"
+    ],
+    "usphone": "ˈsʌbɜːrb",
+    "ukphone": "ˈsʌbɜːb"
+  },
+  {
+    "name": "urban sprawl",
+    "trans": [
+      "城市无序扩张"
+    ],
+    "usphone": "ˈɜːrbən ˈsprɔːl",
+    "ukphone": "ˈɜːbən ˈsprɔːl"
+  },
+  {
+    "name": "rural-urban fringe",
+    "trans": [
+      "城乡结合部"
+    ],
+    "usphone": "ˌrʊrəlˈɜːrbən ˈfrɪndʒ",
+    "ukphone": "ˌrʊərəlˈɜːbən ˈfrɪndʒ"
+  },
+  {
+    "name": "green belt",
+    "trans": [
+      "绿带（城市外围限制建房的绿地）"
+    ],
+    "usphone": "ˈɡriːn ˈbelt",
+    "ukphone": "ˈɡriːn ˈbelt"
+  },
+  {
+    "name": "megacity",
+    "trans": [
+      "n. 特大城市（一千万人以上）"
+    ],
+    "usphone": "ˈmeɡəˌsɪti",
+    "ukphone": "ˈmeɡəsɪti"
+  },
+  {
+    "name": "conurbation",
+    "trans": [
+      "n. 城市群，集合城市"
+    ],
+    "usphone": "ˌkɑːnərˈbeɪʃn",
+    "ukphone": "ˌkɒnəˈbeɪʃn"
+  },
+  {
+    "name": "central business district",
+    "trans": [
+      "中央商务区（缩写 CBD）"
+    ],
+    "usphone": "ˈsentrəl ˈbɪznəs ˈdɪstrɪkt",
+    "ukphone": "ˈsentrəl ˈbɪznəs ˈdɪstrɪkt"
+  },
+  {
+    "name": "inner city",
+    "trans": [
+      "内城，旧城区"
+    ],
+    "usphone": "ˈɪnər ˈsɪti",
+    "ukphone": "ˈɪnə ˈsɪti"
+  },
+  {
+    "name": "squatter settlement",
+    "trans": [
+      "棚户区，非法占地聚居区"
+    ],
+    "usphone": "ˈskwɑːtər ˈsetlmənt",
+    "ukphone": "ˈskwɒtə ˈsetlmənt"
+  },
+  {
+    "name": "slum",
+    "trans": [
+      "n. 贫民窟"
+    ],
+    "usphone": "slʌm",
+    "ukphone": "slʌm"
+  },
+  {
+    "name": "urban renewal",
+    "trans": [
+      "旧城改造，城市更新"
+    ],
+    "usphone": "ˈɜːrbən rɪˈnuːəl",
+    "ukphone": "ˈɜːbən rɪˈnjuːəl"
+  },
+  {
+    "name": "sphere of influence",
+    "trans": [
+      "服务范围，影响范围"
+    ],
+    "usphone": "ˈsfɪr əv ˈɪnfluəns",
+    "ukphone": "ˈsfɪə əv ˈɪnfluəns"
+  },
+  {
+    "name": "hierarchy",
+    "trans": [
+      "n. 等级体系（按大小排列）"
+    ],
+    "usphone": "ˈhaɪərɑːrki",
+    "ukphone": "ˈhaɪərɑːki"
+  },
+  {
+    "name": "land use",
+    "trans": [
+      "土地利用"
+    ],
+    "usphone": "ˈlænd ˈjuːs",
+    "ukphone": "ˈlænd ˈjuːs"
+  },
+  {
+    "name": "traffic congestion",
+    "trans": [
+      "交通拥堵"
+    ],
+    "usphone": "ˈtræfɪk kənˈdʒestʃən",
+    "ukphone": "ˈtræfɪk kənˈdʒestʃən"
+  },
+  {
+    "name": "infrastructure",
+    "trans": [
+      "n. 基础设施"
+    ],
+    "usphone": "ˈɪnfrəstrʌktʃər",
+    "ukphone": "ˈɪnfrəstrʌktʃə"
+  },
+  {
+    "name": "sanitation",
+    "trans": [
+      "n. 卫生设施，排污"
+    ],
+    "usphone": "ˌsænɪˈteɪʃn",
+    "ukphone": "ˌsænɪˈteɪʃn"
+  },
+  {
+    "name": "urban heat island",
+    "trans": [
+      "城市热岛"
+    ],
+    "usphone": "ˈɜːrbən ˈhiːt ˈaɪlənd",
+    "ukphone": "ˈɜːbən ˈhiːt ˈaɪlənd"
+  },
+  {
+    "name": "standard of living",
+    "trans": [
+      "生活水平"
+    ],
+    "usphone": "ˈstændərd əv ˈlɪvɪŋ",
+    "ukphone": "ˈstændəd əv ˈlɪvɪŋ"
+  },
+  {
+    "name": "quality of life",
+    "trans": [
+      "生活质量"
+    ],
+    "usphone": "ˈkwɑːləti əv ˈlaɪf",
+    "ukphone": "ˈkwɒləti əv ˈlaɪf"
+  },
+  {
+    "name": "literacy rate",
+    "trans": [
+      "识字率"
+    ],
+    "usphone": "ˈlɪtərəsi ˈreɪt",
+    "ukphone": "ˈlɪtərəsi ˈreɪt"
+  },
+  {
+    "name": "gross national income",
+    "trans": [
+      "国民总收入（缩写 GNI）"
+    ],
+    "usphone": "ˈɡroʊs ˈnæʃnl ˈɪnkʌm",
+    "ukphone": "ˈɡrəʊs ˈnæʃənl ˈɪnkʌm"
+  },
+  {
+    "name": "development gap",
+    "trans": [
+      "发展差距"
+    ],
+    "usphone": "dɪˈveləpmənt ˈɡæp",
+    "ukphone": "dɪˈveləpmənt ˈɡæp"
+  },
+  {
+    "name": "low-income country",
+    "trans": [
+      "低收入国家（缩写 LIC）"
+    ],
+    "usphone": "ˌloʊˈɪnkʌm ˈkʌntri",
+    "ukphone": "ˌləʊˈɪnkʌm ˈkʌntri"
+  },
+  {
+    "name": "high-income country",
+    "trans": [
+      "高收入国家（缩写 HIC）"
+    ],
+    "usphone": "ˌhaɪˈɪnkʌm ˈkʌntri",
+    "ukphone": "ˌhaɪˈɪnkʌm ˈkʌntri"
+  },
+  {
+    "name": "primary industry",
+    "trans": [
+      "第一产业（农、林、渔、矿）"
+    ],
+    "usphone": "ˈpraɪmeri ˈɪndəstri",
+    "ukphone": "ˈpraɪməri ˈɪndəstri"
+  },
+  {
+    "name": "secondary industry",
+    "trans": [
+      "第二产业（制造、建筑）"
+    ],
+    "usphone": "ˈsekənderi ˈɪndəstri",
+    "ukphone": "ˈsekəndəri ˈɪndəstri"
+  },
+  {
+    "name": "tertiary industry",
+    "trans": [
+      "第三产业（服务业）"
+    ],
+    "usphone": "ˈtɜːrʃieri ˈɪndəstri",
+    "ukphone": "ˈtɜːʃəri ˈɪndəstri"
+  },
+  {
+    "name": "quaternary industry",
+    "trans": [
+      "第四产业（研发、信息）"
+    ],
+    "usphone": "kwəˈtɜːrnəri ˈɪndəstri",
+    "ukphone": "kwəˈtɜːnəri ˈɪndəstri"
+  },
+  {
+    "name": "raw material",
+    "trans": [
+      "（工业）原材料"
+    ],
+    "usphone": "ˈrɔː məˈtɪriəl",
+    "ukphone": "ˈrɔː məˈtɪəriəl"
+  },
+  {
+    "name": "containerisation",
+    "trans": [
+      "n. 集装箱化（美式 containerization）"
+    ],
+    "usphone": "kənˌteɪnərəˈzeɪʃn",
+    "ukphone": "kənˌteɪnəraɪˈzeɪʃn"
+  },
+  {
+    "name": "transnational corporation",
+    "trans": [
+      "跨国公司（缩写 TNC）"
+    ],
+    "usphone": "ˌtrænzˈnæʃnl ˌkɔːrpəˈreɪʃn",
+    "ukphone": "ˌtrænzˈnæʃnl ˌkɔːpəˈreɪʃn"
+  },
+  {
+    "name": "export",
+    "trans": [
+      "n. 出口；出口商品"
+    ],
+    "usphone": "ˈekspɔːrt",
+    "ukphone": "ˈekspɔːt"
+  },
+  {
+    "name": "import",
+    "trans": [
+      "n. 进口；进口商品"
+    ],
+    "usphone": "ˈɪmpɔːrt",
+    "ukphone": "ˈɪmpɔːt"
+  },
+  {
+    "name": "trade bloc",
+    "trans": [
+      "贸易集团"
+    ],
+    "usphone": "ˈtreɪd ˈblɑːk",
+    "ukphone": "ˈtreɪd ˈblɒk"
+  },
+  {
+    "name": "international aid",
+    "trans": [
+      "国际援助"
+    ],
+    "usphone": "ˌɪntərˈnæʃnl ˈeɪd",
+    "ukphone": "ˌɪntəˈnæʃnl ˈeɪd"
+  },
+  {
+    "name": "debt relief",
+    "trans": [
+      "债务减免"
+    ],
+    "usphone": "ˈdet rɪˈliːf",
+    "ukphone": "ˈdet rɪˈliːf"
+  },
+  {
+    "name": "sustainable development",
+    "trans": [
+      "可持续发展"
+    ],
+    "usphone": "səˈsteɪnəbl dɪˈveləpmənt",
+    "ukphone": "səˈsteɪnəbl dɪˈveləpmənt"
+  },
+  {
+    "name": "ecotourism",
+    "trans": [
+      "n. 生态旅游"
+    ],
+    "usphone": "ˈiːkoʊtʊrɪzəm",
+    "ukphone": "ˈiːkəʊtʊərɪzəm"
+  },
+  {
+    "name": "carrying capacity",
+    "trans": [
+      "承载力，容量"
+    ],
+    "usphone": "ˈkærɪɪŋ kəˈpæsəti",
+    "ukphone": "ˈkærɪɪŋ kəˈpæsəti"
+  },
+  {
+    "name": "industrial estate",
+    "trans": [
+      "工业园区"
+    ],
+    "usphone": "ɪnˈdʌstriəl ɪˈsteɪt",
+    "ukphone": "ɪnˈdʌstriəl ɪˈsteɪt"
+  },
+  {
+    "name": "agriculture",
+    "trans": [
+      "n. 农业"
+    ],
+    "usphone": "ˈæɡrɪkʌltʃər",
+    "ukphone": "ˈæɡrɪkʌltʃə"
+  },
+  {
+    "name": "arable farming",
+    "trans": [
+      "种植业"
+    ],
+    "usphone": "ˈærəbl ˈfɑːrmɪŋ",
+    "ukphone": "ˈærəbl ˈfɑːmɪŋ"
+  },
+  {
+    "name": "pastoral farming",
+    "trans": [
+      "畜牧业"
+    ],
+    "usphone": "ˈpæstərəl ˈfɑːrmɪŋ",
+    "ukphone": "ˈpɑːstərəl ˈfɑːmɪŋ"
+  },
+  {
+    "name": "subsistence farming",
+    "trans": [
+      "自给农业"
+    ],
+    "usphone": "səbˈsɪstəns ˈfɑːrmɪŋ",
+    "ukphone": "səbˈsɪstəns ˈfɑːmɪŋ"
+  },
+  {
+    "name": "commercial farming",
+    "trans": [
+      "商业性农业"
+    ],
+    "usphone": "kəˈmɜːrʃl ˈfɑːrmɪŋ",
+    "ukphone": "kəˈmɜːʃl ˈfɑːmɪŋ"
+  },
+  {
+    "name": "intensive farming",
+    "trans": [
+      "集约农业"
+    ],
+    "usphone": "ɪnˈtensɪv ˈfɑːrmɪŋ",
+    "ukphone": "ɪnˈtensɪv ˈfɑːmɪŋ"
+  },
+  {
+    "name": "extensive farming",
+    "trans": [
+      "粗放农业"
+    ],
+    "usphone": "ɪkˈstensɪv ˈfɑːrmɪŋ",
+    "ukphone": "ɪkˈstensɪv ˈfɑːmɪŋ"
+  },
+  {
+    "name": "plantation",
+    "trans": [
+      "n. 种植园"
+    ],
+    "usphone": "plænˈteɪʃn",
+    "ukphone": "plænˈteɪʃn"
+  },
+  {
+    "name": "crop rotation",
+    "trans": [
+      "轮作"
+    ],
+    "usphone": "ˈkrɑːp roʊˈteɪʃn",
+    "ukphone": "ˈkrɒp rəʊˈteɪʃn"
+  },
+  {
+    "name": "terrace",
+    "trans": [
+      "n. 梯田"
+    ],
+    "usphone": "ˈterəs",
+    "ukphone": "ˈterəs"
+  },
+  {
+    "name": "hydroponics",
+    "trans": [
+      "n. 水培，无土栽培"
+    ],
+    "usphone": "ˌhaɪdrəˈpɑːnɪks",
+    "ukphone": "ˌhaɪdrəˈpɒnɪks"
+  },
+  {
+    "name": "fertiliser",
+    "trans": [
+      "n. 肥料（美式 fertilizer）"
+    ],
+    "usphone": "ˈfɜːrtəlaɪzər",
+    "ukphone": "ˈfɜːtəlaɪzə"
+  },
+  {
+    "name": "pesticide",
+    "trans": [
+      "n. 农药，杀虫剂"
+    ],
+    "usphone": "ˈpestɪsaɪd",
+    "ukphone": "ˈpestɪsaɪd"
+  },
+  {
+    "name": "yield",
+    "trans": [
+      "n. 产量"
+    ],
+    "usphone": "jiːld",
+    "ukphone": "jiːld"
+  },
+  {
+    "name": "Green Revolution",
+    "trans": [
+      "绿色革命（用良种和化肥增产）"
+    ],
+    "usphone": "ˈɡriːn ˌrevəˈluːʃn",
+    "ukphone": "ˈɡriːn ˌrevəˈluːʃn"
+  },
+  {
+    "name": "food security",
+    "trans": [
+      "粮食安全"
+    ],
+    "usphone": "ˈfuːd sɪˈkjʊrəti",
+    "ukphone": "ˈfuːd sɪˈkjʊərəti"
+  },
+  {
+    "name": "famine",
+    "trans": [
+      "n. 饥荒"
+    ],
+    "usphone": "ˈfæmɪn",
+    "ukphone": "ˈfæmɪn"
+  },
+  {
+    "name": "malnutrition",
+    "trans": [
+      "n. 营养不良"
+    ],
+    "usphone": "ˌmælnuːˈtrɪʃn",
+    "ukphone": "ˌmælnjuˈtrɪʃn"
+  },
+  {
+    "name": "fossil fuel",
+    "trans": [
+      "化石燃料"
+    ],
+    "usphone": "ˈfɑːsl ˈfjuːəl",
+    "ukphone": "ˈfɒsl ˈfjuːəl"
+  },
+  {
+    "name": "renewable energy",
+    "trans": [
+      "可再生能源"
+    ],
+    "usphone": "rɪˈnuːəbl ˈenərdʒi",
+    "ukphone": "rɪˈnjuːəbl ˈenədʒi"
+  },
+  {
+    "name": "non-renewable",
+    "trans": [
+      "adj. 不可再生的"
+    ],
+    "usphone": "ˌnɑːnrɪˈnuːəbl",
+    "ukphone": "ˌnɒnrɪˈnjuːəbl"
+  },
+  {
+    "name": "hydroelectric power",
+    "trans": [
+      "水力发电（缩写 HEP）"
+    ],
+    "usphone": "ˌhaɪdroʊɪˈlektrɪk ˈpaʊər",
+    "ukphone": "ˌhaɪdrəʊɪˈlektrɪk ˈpaʊə"
+  },
+  {
+    "name": "geothermal energy",
+    "trans": [
+      "地热能"
+    ],
+    "usphone": "ˌdʒiːoʊˈθɜːrml ˈenərdʒi",
+    "ukphone": "ˌdʒiːəʊˈθɜːml ˈenədʒi"
+  },
+  {
+    "name": "solar power",
+    "trans": [
+      "太阳能发电"
+    ],
+    "usphone": "ˈsoʊlər ˈpaʊər",
+    "ukphone": "ˈsəʊlə ˈpaʊə"
+  },
+  {
+    "name": "wind farm",
+    "trans": [
+      "风力发电场"
+    ],
+    "usphone": "ˈwɪnd ˈfɑːrm",
+    "ukphone": "ˈwɪnd ˈfɑːm"
+  },
+  {
+    "name": "tidal power",
+    "trans": [
+      "潮汐发电"
+    ],
+    "usphone": "ˈtaɪdl ˈpaʊər",
+    "ukphone": "ˈtaɪdl ˈpaʊə"
+  },
+  {
+    "name": "nuclear power",
+    "trans": [
+      "核能，核电"
+    ],
+    "usphone": "ˈnuːkliər ˈpaʊər",
+    "ukphone": "ˈnjuːkliə ˈpaʊə"
+  },
+  {
+    "name": "biomass",
+    "trans": [
+      "n. 生物质（木柴、秸秆等燃料）"
+    ],
+    "usphone": "ˈbaɪoʊmæs",
+    "ukphone": "ˈbaɪəʊmæs"
+  },
+  {
+    "name": "fuelwood",
+    "trans": [
+      "n. 薪柴"
+    ],
+    "usphone": "ˈfjuːəlwʊd",
+    "ukphone": "ˈfjuːəlwʊd"
+  },
+  {
+    "name": "energy mix",
+    "trans": [
+      "能源结构"
+    ],
+    "usphone": "ˈenərdʒi ˈmɪks",
+    "ukphone": "ˈenədʒi ˈmɪks"
+  },
+  {
+    "name": "energy security",
+    "trans": [
+      "能源安全"
+    ],
+    "usphone": "ˈenərdʒi sɪˈkjʊrəti",
+    "ukphone": "ˈenədʒi sɪˈkjʊərəti"
+  },
+  {
+    "name": "quarry",
+    "trans": [
+      "n. 采石场"
+    ],
+    "usphone": "ˈkwɑːri",
+    "ukphone": "ˈkwɒri"
+  },
+  {
+    "name": "acid rain",
+    "trans": [
+      "酸雨"
+    ],
+    "usphone": "ˈæsɪd ˈreɪn",
+    "ukphone": "ˈæsɪd ˈreɪn"
+  },
+  {
+    "name": "landfill",
+    "trans": [
+      "n. 垃圾填埋场"
+    ],
+    "usphone": "ˈlændfɪl",
+    "ukphone": "ˈlændfɪl"
+  }
+]

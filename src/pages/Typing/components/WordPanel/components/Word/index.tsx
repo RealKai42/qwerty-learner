@@ -56,7 +56,7 @@ import { keyOfHangul, splitHangul } from '@/utils/hangul'
 import { formatHotkey, isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { readImePunctuation } from '@/utils/inputMethod'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
-import { NO_OPEN_KEYS, drawTyped, hasLatinAccents, hasLetterKeys, readLetterKey } from '@/utils/letterKeys'
+import { NO_OPEN_KEYS, drawTyped, hasLatinAccents, hasLetterKeys, readLetterKey, readRest, readRestKey } from '@/utils/letterKeys'
 import { getThinkingTime } from '@/utils/review/slowRecall'
 import { hasOwnWriting, isWritingHidden } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
@@ -369,11 +369,17 @@ export default function WordComponent({
     wordState.inputWord.length >= wordState.displayWord.length &&
     wordState.letterStates.includes('wrong')
 
+  /** What a key means for the letter before, when that one was wrong and has more keys. */
+  const readRestOfWrong = useStableCallback((text: string) => {
+    const { displayWord, inputWord, keysToPass } = wordState
+    return keysToPass > 0 ? readRestKey(displayWord[inputWord.length - 1], text, keysToPass) : 'other'
+  })
+
   /** Whether the text is right as the next letter, by the same rules as a typed letter. */
   const isNextLetter = (text: string) => {
     const { displayWord, inputWord, isFinished, hasWrong, letterStates } = wordState
     const expected = displayWord[inputWord.length]
-    if (wordState.keysToPass > 0) return keyOfHangul(text) !== undefined
+    if (readRestOfWrong(text) !== 'other') return true
     if (isFinished || hasWrong || expected === undefined) return false
     if (currentLanguage === 'romaji' && !letterStates.includes('wrong')) {
       return matchRomajiInput(getHeadword(word, isKunreiShikiEnabled), inputWord + text, isIgnoreCase, word.notation) !== null
@@ -401,8 +407,10 @@ export default function WordComponent({
 
   const addLetters = useStableCallback((text: string) => {
     const at = wordState.inputWord.length
-    if (wordState.keysToPass > 0) {
+    const rest = readRestOfWrong(text)
+    if (rest !== 'other') {
       playKeySound()
+      if (rest === 'right') dispatch({ type: TypingStateActionType.REPORT_CORRECT_WORD })
       setWordState((state) => {
         state.keysToPass -= 1
       })
@@ -416,17 +424,24 @@ export default function WordComponent({
     }
     const reading = readLetterKey(wordState.displayWord[at], text, wordState.openKeys, isIgnoreCase)
     if (reading.kind === 'half' || reading.kind === 'spare') playKeySound()
-    if (reading.kind === 'half') noteFirstKey()
+    if (reading.kind === 'half') {
+      noteFirstKey()
+      // Every key counts, as on a phone. The last one of the letter does below.
+      dispatch({ type: TypingStateActionType.REPORT_CORRECT_WORD })
+    }
     if (reading.kind === 'letter') noteLetter(reading.letter)
     if (reading.kind === 'other' && !isRunningOnRef.current && isLetterGiven(at)) noteMissedLetter(wordState.displayWord[at])
     setWordState((state) => {
       state.openKeys = reading.open
+      state.keysToPass = 0
       // Whoever writes the e as well knows the accent.
-      if (reading.kind === 'spare') state.plainLetters.pop()
+      if (reading.kind === 'spare' && state.letterStates[at - 1] !== 'wrong') state.plainLetters.pop()
       if (reading.kind === 'other') {
         state.inputWord = state.inputWord + text
         if (canCorrectInput) {
-          state.keysToPass = Math.max(0, splitHangul(state.displayWord[at] ?? '').length - wordState.openKeys.typed.length - 1)
+          const { keysToPass, open } = readRest(wordState.displayWord[at] ?? '', wordState.openKeys)
+          state.keysToPass = keysToPass
+          state.openKeys = open
         }
       }
       if (reading.kind === 'letter') {
@@ -466,7 +481,7 @@ export default function WordComponent({
 
           if (wordState.hasWrong) return
           // A full word with a mistake waits for Backspace.
-          if (isWaitingForCorrection && (wordState.keysToPass === 0 || updateAction.value === ' ')) {
+          if (isWaitingForCorrection && (updateAction.value === ' ' || readRestOfWrong(updateAction.value) === 'other')) {
             if (updateAction.value === ' ') updateAction.event.preventDefault()
             playBeepSound()
             return
@@ -518,10 +533,10 @@ export default function WordComponent({
       isListening,
       isWaitingForCorrection,
       playBeepSound,
+      readRestOfWrong,
       wordState.hasWrong,
       wordState.isFinished,
       wordState.inputWord.length,
-      wordState.keysToPass,
       wordState.displayWord,
       setWordState,
     ],

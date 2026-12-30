@@ -1,0 +1,3506 @@
+[
+  {
+    "name": "single-phase",
+    "trans": [
+      "adj. 单相的"
+    ],
+    "usphone": "ˌsɪŋɡlˈfeɪz",
+    "ukphone": "ˌsɪŋɡlˈfeɪz"
+  },
+  {
+    "name": "three-phase",
+    "trans": [
+      "adj. 三相的"
+    ],
+    "usphone": "ˌθriːˈfeɪz",
+    "ukphone": "ˌθriːˈfeɪz"
+  },
+  {
+    "name": "phase voltage",
+    "trans": [
+      "相电压（相线对中性点）"
+    ],
+    "usphone": "ˈfeɪz ˈvoʊltɪdʒ",
+    "ukphone": "ˈfeɪz ˈvəʊltɪdʒ"
+  },
+  {
+    "name": "line voltage",
+    "trans": [
+      "线电压（两根相线之间）"
+    ],
+    "usphone": "ˈlaɪn ˈvoʊltɪdʒ",
+    "ukphone": "ˈlaɪn ˈvəʊltɪdʒ"
+  },
+  {
+    "name": "phase sequence",
+    "trans": [
+      "相序"
+    ],
+    "usphone": "ˈfeɪz ˈsiːkwəns",
+    "ukphone": "ˈfeɪz ˈsiːkwəns"
+  },
+  {
+    "name": "phase angle",
+    "trans": [
+      "相位角"
+    ],
+    "usphone": "ˈfeɪz ˈæŋɡl",
+    "ukphone": "ˈfeɪz ˈæŋɡl"
+  },
+  {
+    "name": "lag",
+    "trans": [
+      "v. 滞后"
+    ],
+    "usphone": "læɡ",
+    "ukphone": "læɡ"
+  },
+  {
+    "name": "impedance",
+    "trans": [
+      "n. 阻抗"
+    ],
+    "usphone": "ɪmˈpiːdəns",
+    "ukphone": "ɪmˈpiːdəns"
+  },
+  {
+    "name": "reactance",
+    "trans": [
+      "n. 电抗"
+    ],
+    "usphone": "riˈæktəns",
+    "ukphone": "riˈæktəns"
+  },
+  {
+    "name": "inductance",
+    "trans": [
+      "n. 电感（量）"
+    ],
+    "usphone": "ɪnˈdʌktəns",
+    "ukphone": "ɪnˈdʌktəns"
+  },
+  {
+    "name": "active power",
+    "trans": [
+      "有功功率"
+    ],
+    "usphone": "ˈæktɪv ˈpaʊər",
+    "ukphone": "ˈæktɪv ˈpaʊə"
+  },
+  {
+    "name": "reactive power",
+    "trans": [
+      "无功功率"
+    ],
+    "usphone": "riˈæktɪv ˈpaʊər",
+    "ukphone": "riˈæktɪv ˈpaʊə"
+  },
+  {
+    "name": "apparent power",
+    "trans": [
+      "视在功率"
+    ],
+    "usphone": "əˈpærənt ˈpaʊər",
+    "ukphone": "əˈpærənt ˈpaʊə"
+  },
+  {
+    "name": "power factor",
+    "trans": [
+      "功率因数"
+    ],
+    "usphone": "ˈpaʊər ˈfæktər",
+    "ukphone": "ˈpaʊə ˈfæktə"
+  },
+  {
+    "name": "harmonic",
+    "trans": [
+      "n. 谐波"
+    ],
+    "usphone": "hɑːrˈmɑːnɪk",
+    "ukphone": "hɑːˈmɒnɪk"
+  },
+  {
+    "name": "waveform",
+    "trans": [
+      "n. 波形"
+    ],
+    "usphone": "ˈweɪvfɔːrm",
+    "ukphone": "ˈweɪvfɔːm"
+  },
+  {
+    "name": "peak value",
+    "trans": [
+      "峰值"
+    ],
+    "usphone": "ˈpiːk ˈvæljuː",
+    "ukphone": "ˈpiːk ˈvæljuː"
+  },
+  {
+    "name": "load",
+    "trans": [
+      "n. 负载；负荷"
+    ],
+    "usphone": "loʊd",
+    "ukphone": "ləʊd"
+  },
+  {
+    "name": "no-load",
+    "trans": [
+      "adj. 空载的"
+    ],
+    "usphone": "ˌnoʊˈloʊd",
+    "ukphone": "ˌnəʊˈləʊd"
+  },
+  {
+    "name": "overload",
+    "trans": [
+      "n. 过载，过负荷"
+    ],
+    "usphone": "ˈoʊvərloʊd",
+    "ukphone": "ˈəʊvələʊd"
+  },
+  {
+    "name": "open circuit",
+    "trans": [
+      "开路，断路"
+    ],
+    "usphone": "ˈoʊpən ˈsɜːrkɪt",
+    "ukphone": "ˈəʊpən ˈsɜːkɪt"
+  },
+  {
+    "name": "voltage drop",
+    "trans": [
+      "电压降"
+    ],
+    "usphone": "ˈvoʊltɪdʒ ˈdrɑːp",
+    "ukphone": "ˈvəʊltɪdʒ ˈdrɒp"
+  },
+  {
+    "name": "inrush current",
+    "trans": [
+      "涌流（通电瞬间的大电流）"
+    ],
+    "usphone": "ˈɪnrʌʃ ˈkɜːrənt",
+    "ukphone": "ˈɪnrʌʃ ˈkʌrənt"
+  },
+  {
+    "name": "nominal voltage",
+    "trans": [
+      "标称电压"
+    ],
+    "usphone": "ˈnɑːmɪnl ˈvoʊltɪdʒ",
+    "ukphone": "ˈnɒmɪnl ˈvəʊltɪdʒ"
+  },
+  {
+    "name": "energise",
+    "trans": [
+      "v. 使带电，通电"
+    ],
+    "usphone": "ˈenərdʒaɪz",
+    "ukphone": "ˈenədʒaɪz"
+  },
+  {
+    "name": "polarity",
+    "trans": [
+      "n. 极性"
+    ],
+    "usphone": "pəˈlærəti",
+    "ukphone": "pəˈlærəti"
+  },
+  {
+    "name": "unbalanced load",
+    "trans": [
+      "不平衡负载"
+    ],
+    "usphone": "ˌənˈbælənst ˈloʊd",
+    "ukphone": "ˌʌnˈbælənst ˈləʊd"
+  },
+  {
+    "name": "varistor",
+    "trans": [
+      "n. 压敏电阻"
+    ],
+    "usphone": "vəˈrɪstər",
+    "ukphone": "vəˈrɪstə"
+  },
+  {
+    "name": "potentiometer",
+    "trans": [
+      "n. 电位器"
+    ],
+    "usphone": "pəˌtenʃiˈɑːmɪtər",
+    "ukphone": "pəˌtenʃiˈɒmɪtə"
+  },
+  {
+    "name": "electrolytic capacitor",
+    "trans": [
+      "电解电容器"
+    ],
+    "usphone": "ɪˌlektrəˈlɪtɪk kəˈpæsɪtər",
+    "ukphone": "ɪˌlektrəˈlɪtɪk kəˈpæsɪtə"
+  },
+  {
+    "name": "bleeder resistor",
+    "trans": [
+      "泄放电阻（给电容放电）"
+    ],
+    "usphone": "ˈbliːdər rɪˈzɪstər",
+    "ukphone": "ˈbliːdə rɪˈzɪstə"
+  },
+  {
+    "name": "Zener diode",
+    "trans": [
+      "稳压二极管，齐纳二极管"
+    ],
+    "usphone": "ˈziːnər ˈdaɪoʊd",
+    "ukphone": "ˈziːnə ˈdaɪəʊd"
+  },
+  {
+    "name": "light-emitting diode",
+    "trans": [
+      "发光二极管"
+    ],
+    "usphone": "ˈlaɪtɪˌmɪtɪŋ ˈdaɪoʊd",
+    "ukphone": "ˈlaɪtɪˌmɪtɪŋ ˈdaɪəʊd"
+  },
+  {
+    "name": "optocoupler",
+    "trans": [
+      "n. 光耦合器，光耦"
+    ],
+    "usphone": "ˈɑːptoʊˌkʌplər",
+    "ukphone": "ˈɒptəʊˌkʌplə"
+  },
+  {
+    "name": "bridge rectifier",
+    "trans": [
+      "桥式整流器"
+    ],
+    "usphone": "ˈbrɪdʒ ˈrektɪfaɪər",
+    "ukphone": "ˈbrɪdʒ ˈrektɪfaɪə"
+  },
+  {
+    "name": "relay",
+    "trans": [
+      "n. 继电器"
+    ],
+    "usphone": "ˈriːleɪ",
+    "ukphone": "ˈriːleɪ"
+  },
+  {
+    "name": "terminal block",
+    "trans": [
+      "接线端子排"
+    ],
+    "usphone": "ˈtɜːrmɪnl ˈblɑːk",
+    "ukphone": "ˈtɜːmɪnl ˈblɒk"
+  },
+  {
+    "name": "jumper",
+    "trans": [
+      "n. 跳线；短接片"
+    ],
+    "usphone": "ˈdʒʌmpər",
+    "ukphone": "ˈdʒʌmpə"
+  },
+  {
+    "name": "pushbutton",
+    "trans": [
+      "n. 按钮"
+    ],
+    "usphone": "ˈpʊʃbʌtn",
+    "ukphone": "ˈpʊʃbʌtn"
+  },
+  {
+    "name": "selector switch",
+    "trans": [
+      "选择开关，转换开关"
+    ],
+    "usphone": "sɪˈlektər ˈswɪtʃ",
+    "ukphone": "sɪˈlektə ˈswɪtʃ"
+  },
+  {
+    "name": "limit switch",
+    "trans": [
+      "行程开关，限位开关"
+    ],
+    "usphone": "ˈlɪmɪt ˈswɪtʃ",
+    "ukphone": "ˈlɪmɪt ˈswɪtʃ"
+  },
+  {
+    "name": "indicator light",
+    "trans": [
+      "指示灯"
+    ],
+    "usphone": "ˈɪndɪkeɪtər ˈlaɪt",
+    "ukphone": "ˈɪndɪkeɪtə ˈlaɪt"
+  },
+  {
+    "name": "normally open",
+    "trans": [
+      "常开的（不动作时断开）"
+    ],
+    "usphone": "ˈnɔːrməli ˈoʊpən",
+    "ukphone": "ˈnɔːməli ˈəʊpən"
+  },
+  {
+    "name": "normally closed",
+    "trans": [
+      "常闭的（不动作时接通）"
+    ],
+    "usphone": "ˈnɔːrməli ˈkloʊzd",
+    "ukphone": "ˈnɔːməli ˈkləʊzd"
+  },
+  {
+    "name": "contact",
+    "trans": [
+      "n. 触点，触头"
+    ],
+    "usphone": "ˈkɑːntækt",
+    "ukphone": "ˈkɒntækt"
+  },
+  {
+    "name": "auxiliary contact",
+    "trans": [
+      "辅助触点"
+    ],
+    "usphone": "ɔːɡˈzɪliəri ˈkɑːntækt",
+    "ukphone": "ɔːɡˈzɪliəri ˈkɒntækt"
+  },
+  {
+    "name": "interposing relay",
+    "trans": [
+      "中间继电器（隔开两个回路）"
+    ],
+    "usphone": "ˌɪntərˈpoʊzɪŋ ˈriːleɪ",
+    "ukphone": "ˌɪntəˈpəʊzɪŋ ˈriːleɪ"
+  },
+  {
+    "name": "snubber",
+    "trans": [
+      "n. 缓冲电路，吸收电路"
+    ],
+    "usphone": "ˈsnʌbər",
+    "ukphone": "ˈsnʌbə"
+  },
+  {
+    "name": "heat-shrink tubing",
+    "trans": [
+      "热缩管"
+    ],
+    "usphone": "ˈhiːtʃrɪŋk ˈtuːbɪŋ",
+    "ukphone": "ˈhiːtʃrɪŋk ˈtjuːbɪŋ"
+  },
+  {
+    "name": "clamp meter",
+    "trans": [
+      "钳形电流表，钳表"
+    ],
+    "usphone": "ˈklæmp ˈmiːtər",
+    "ukphone": "ˈklæmp ˈmiːtə"
+  },
+  {
+    "name": "insulation resistance tester",
+    "trans": [
+      "绝缘电阻表，兆欧表"
+    ],
+    "usphone": "ˌɪnsəˈleɪʃn rɪˈzɪstəns ˈtestər",
+    "ukphone": "ˌɪnsjuˈleɪʃn rɪˈzɪstəns ˈtestə"
+  },
+  {
+    "name": "voltage detector",
+    "trans": [
+      "验电器"
+    ],
+    "usphone": "ˈvoʊltɪdʒ dɪˈtektər",
+    "ukphone": "ˈvəʊltɪdʒ dɪˈtektə"
+  },
+  {
+    "name": "test lead",
+    "trans": [
+      "表笔线，测试线"
+    ],
+    "usphone": "ˈtest ˈliːd",
+    "ukphone": "ˈtest ˈliːd"
+  },
+  {
+    "name": "crocodile clip",
+    "trans": [
+      "鳄鱼夹"
+    ],
+    "usphone": "ˈkrɑːkədaɪl ˈklɪp",
+    "ukphone": "ˈkrɒkədaɪl ˈklɪp"
+  },
+  {
+    "name": "measuring range",
+    "trans": [
+      "量程"
+    ],
+    "usphone": "ˈmeʒərɪŋ ˈreɪndʒ",
+    "ukphone": "ˈmeʒərɪŋ ˈreɪndʒ"
+  },
+  {
+    "name": "true RMS",
+    "trans": [
+      "真有效值"
+    ],
+    "usphone": "ˈtruː ˌɑːremˈes",
+    "ukphone": "ˈtruː ˌɑːremˈes"
+  },
+  {
+    "name": "energy meter",
+    "trans": [
+      "电能表，电度表"
+    ],
+    "usphone": "ˈenərdʒi ˈmiːtər",
+    "ukphone": "ˈenədʒi ˈmiːtə"
+  },
+  {
+    "name": "power analyser",
+    "trans": [
+      "功率分析仪"
+    ],
+    "usphone": "ˈpaʊər ˈænəlaɪzər",
+    "ukphone": "ˈpaʊə ˈænəlaɪzə"
+  },
+  {
+    "name": "current transformer",
+    "trans": [
+      "电流互感器"
+    ],
+    "usphone": "ˈkɜːrənt trænsˈfɔːrmər",
+    "ukphone": "ˈkʌrənt trænsˈfɔːmə"
+  },
+  {
+    "name": "voltage transformer",
+    "trans": [
+      "电压互感器"
+    ],
+    "usphone": "ˈvoʊltɪdʒ trænsˈfɔːrmər",
+    "ukphone": "ˈvəʊltɪdʒ trænsˈfɔːmə"
+  },
+  {
+    "name": "shunt",
+    "trans": [
+      "n. 分流器"
+    ],
+    "usphone": "ʃʌnt",
+    "ukphone": "ʃʌnt"
+  },
+  {
+    "name": "burden",
+    "trans": [
+      "n. （互感器的）二次负荷"
+    ],
+    "usphone": "ˈbɜːrdn",
+    "ukphone": "ˈbɜːdn"
+  },
+  {
+    "name": "earth resistance tester",
+    "trans": [
+      "接地电阻测试仪"
+    ],
+    "usphone": "ˈɜːrθ rɪˈzɪstəns ˈtestər",
+    "ukphone": "ˈɜːθ rɪˈzɪstəns ˈtestə"
+  },
+  {
+    "name": "loop impedance",
+    "trans": [
+      "回路阻抗"
+    ],
+    "usphone": "ˈluːp ɪmˈpiːdəns",
+    "ukphone": "ˈluːp ɪmˈpiːdəns"
+  },
+  {
+    "name": "continuity test",
+    "trans": [
+      "导通测试"
+    ],
+    "usphone": "ˌkɑːntɪˈnuːəti ˈtest",
+    "ukphone": "ˌkɒntɪˈnjuːəti ˈtest"
+  },
+  {
+    "name": "thermal imager",
+    "trans": [
+      "红外热像仪"
+    ],
+    "usphone": "ˈθɜːrml ˈɪmɪdʒər",
+    "ukphone": "ˈθɜːml ˈɪmɪdʒə"
+  },
+  {
+    "name": "tachometer",
+    "trans": [
+      "n. 转速表"
+    ],
+    "usphone": "tæˈkɑːmɪtər",
+    "ukphone": "tæˈkɒmɪtə"
+  },
+  {
+    "name": "phase rotation meter",
+    "trans": [
+      "相序表"
+    ],
+    "usphone": "ˈfeɪz roʊˈteɪʃn ˈmiːtər",
+    "ukphone": "ˈfeɪz rəʊˈteɪʃn ˈmiːtə"
+  },
+  {
+    "name": "accuracy class",
+    "trans": [
+      "准确度等级"
+    ],
+    "usphone": "ˈækjərəsi ˈklæs",
+    "ukphone": "ˈækjərəsi ˈklɑːs"
+  },
+  {
+    "name": "nameplate",
+    "trans": [
+      "n. 铭牌"
+    ],
+    "usphone": "ˈneɪmpleɪt",
+    "ukphone": "ˈneɪmpleɪt"
+  },
+  {
+    "name": "squirrel-cage motor",
+    "trans": [
+      "笼型电动机"
+    ],
+    "usphone": "ˈskwɜːrəlkeɪdʒ ˈmoʊtər",
+    "ukphone": "ˈskwɪrəlkeɪdʒ ˈməʊtə"
+  },
+  {
+    "name": "wound-rotor motor",
+    "trans": [
+      "绕线转子电动机"
+    ],
+    "usphone": "ˌwaʊndˈroʊtər ˈmoʊtər",
+    "ukphone": "ˌwaʊndˈrəʊtə ˈməʊtə"
+  },
+  {
+    "name": "synchronous motor",
+    "trans": [
+      "同步电动机"
+    ],
+    "usphone": "ˈsɪŋkrənəs ˈmoʊtər",
+    "ukphone": "ˈsɪŋkrənəs ˈməʊtə"
+  },
+  {
+    "name": "armature",
+    "trans": [
+      "n. 电枢"
+    ],
+    "usphone": "ˈɑːrmətʃər",
+    "ukphone": "ˈɑːmətʃə"
+  },
+  {
+    "name": "commutator",
+    "trans": [
+      "n. 换向器"
+    ],
+    "usphone": "ˈkɑːmjəteɪtər",
+    "ukphone": "ˈkɒmjəteɪtə"
+  },
+  {
+    "name": "carbon brush",
+    "trans": [
+      "碳刷，电刷"
+    ],
+    "usphone": "ˈkɑːrbən ˈbrʌʃ",
+    "ukphone": "ˈkɑːbən ˈbrʌʃ"
+  },
+  {
+    "name": "slip ring",
+    "trans": [
+      "集电环，滑环"
+    ],
+    "usphone": "ˈslɪp ˈrɪŋ",
+    "ukphone": "ˈslɪp ˈrɪŋ"
+  },
+  {
+    "name": "winding",
+    "trans": [
+      "n. 绕组"
+    ],
+    "usphone": "ˈwaɪndɪŋ",
+    "ukphone": "ˈwaɪndɪŋ"
+  },
+  {
+    "name": "air gap",
+    "trans": [
+      "气隙"
+    ],
+    "usphone": "ˈer ˈɡæp",
+    "ukphone": "ˈeə ˈɡæp"
+  },
+  {
+    "name": "synchronous speed",
+    "trans": [
+      "同步转速"
+    ],
+    "usphone": "ˈsɪŋkrənəs ˈspiːd",
+    "ukphone": "ˈsɪŋkrənəs ˈspiːd"
+  },
+  {
+    "name": "slip",
+    "trans": [
+      "n. 转差率"
+    ],
+    "usphone": "slɪp",
+    "ukphone": "slɪp"
+  },
+  {
+    "name": "starting torque",
+    "trans": [
+      "起动转矩"
+    ],
+    "usphone": "ˈstɑːrtɪŋ ˈtɔːrk",
+    "ukphone": "ˈstɑːtɪŋ ˈtɔːk"
+  },
+  {
+    "name": "starting current",
+    "trans": [
+      "起动电流"
+    ],
+    "usphone": "ˈstɑːrtɪŋ ˈkɜːrənt",
+    "ukphone": "ˈstɑːtɪŋ ˈkʌrənt"
+  },
+  {
+    "name": "locked rotor",
+    "trans": [
+      "堵转（转子卡住不转）"
+    ],
+    "usphone": "ˈlɑːkt ˈroʊtər",
+    "ukphone": "ˈlɒkt ˈrəʊtə"
+  },
+  {
+    "name": "direct-on-line starting",
+    "trans": [
+      "直接起动，全压起动"
+    ],
+    "usphone": "dəˌrektɑːnˈlaɪn ˈstɑːrtɪŋ",
+    "ukphone": "dəˌrektɒnˈlaɪn ˈstɑːtɪŋ"
+  },
+  {
+    "name": "star-delta starter",
+    "trans": [
+      "星-三角起动器"
+    ],
+    "usphone": "ˌstɑːrˈdeltə ˈstɑːrtər",
+    "ukphone": "ˌstɑːˈdeltə ˈstɑːtə"
+  },
+  {
+    "name": "soft starter",
+    "trans": [
+      "软起动器"
+    ],
+    "usphone": "ˈsɔːft ˈstɑːrtər",
+    "ukphone": "ˈsɒft ˈstɑːtə"
+  },
+  {
+    "name": "duty cycle",
+    "trans": [
+      "负载持续率；占空比"
+    ],
+    "usphone": "ˈduːti ˈsaɪkl",
+    "ukphone": "ˈdjuːti ˈsaɪkl"
+  },
+  {
+    "name": "insulation class",
+    "trans": [
+      "绝缘等级，耐热等级"
+    ],
+    "usphone": "ˌɪnsəˈleɪʃn ˈklæs",
+    "ukphone": "ˌɪnsjuˈleɪʃn ˈklɑːs"
+  },
+  {
+    "name": "frame size",
+    "trans": [
+      "机座号"
+    ],
+    "usphone": "ˈfreɪm ˈsaɪz",
+    "ukphone": "ˈfreɪm ˈsaɪz"
+  },
+  {
+    "name": "service factor",
+    "trans": [
+      "服务系数（允许超载的倍数）"
+    ],
+    "usphone": "ˈsɜːrvɪs ˈfæktər",
+    "ukphone": "ˈsɜːvɪs ˈfæktə"
+  },
+  {
+    "name": "rewind",
+    "trans": [
+      "v. 重绕（线圈）"
+    ],
+    "usphone": "riˈwaɪnd",
+    "ukphone": "riːˈwaɪnd"
+  },
+  {
+    "name": "phase loss",
+    "trans": [
+      "缺相"
+    ],
+    "usphone": "ˈfeɪz ˈlɔːs",
+    "ukphone": "ˈfeɪz ˈlɒs"
+  },
+  {
+    "name": "alignment",
+    "trans": [
+      "n. （轴的）对中"
+    ],
+    "usphone": "əˈlaɪnmənt",
+    "ukphone": "əˈlaɪnmənt"
+  },
+  {
+    "name": "excitation",
+    "trans": [
+      "n. 励磁"
+    ],
+    "usphone": "ˌeksaɪˈteɪʃn",
+    "ukphone": "ˌeksɪˈteɪʃən"
+  },
+  {
+    "name": "primary winding",
+    "trans": [
+      "一次绕组，原边绕组"
+    ],
+    "usphone": "ˈpraɪmeri ˈwaɪndɪŋ",
+    "ukphone": "ˈpraɪməri ˈwaɪndɪŋ"
+  },
+  {
+    "name": "secondary winding",
+    "trans": [
+      "二次绕组，副边绕组"
+    ],
+    "usphone": "ˈsekənderi ˈwaɪndɪŋ",
+    "ukphone": "ˈsekəndəri ˈwaɪndɪŋ"
+  },
+  {
+    "name": "turns ratio",
+    "trans": [
+      "匝数比"
+    ],
+    "usphone": "ˈtɜːrnz ˈreɪʃioʊ",
+    "ukphone": "ˈtɜːnz ˈreɪʃiəʊ"
+  },
+  {
+    "name": "iron core",
+    "trans": [
+      "铁芯"
+    ],
+    "usphone": "ˈaɪərn ˈkɔːr",
+    "ukphone": "ˈaɪən ˈkɔː"
+  },
+  {
+    "name": "lamination",
+    "trans": [
+      "n. 叠片（铁芯的薄钢片）"
+    ],
+    "usphone": "ˌlæmɪˈneɪʃn",
+    "ukphone": "ˌlæmɪˈneɪʃn"
+  },
+  {
+    "name": "eddy current",
+    "trans": [
+      "涡流"
+    ],
+    "usphone": "ˈedi ˈkɜːrənt",
+    "ukphone": "ˈedi ˈkʌrənt"
+  },
+  {
+    "name": "hysteresis",
+    "trans": [
+      "n. 磁滞；回差"
+    ],
+    "usphone": "ˌhɪstəˈriːsɪs",
+    "ukphone": "ˌhɪstəˈriːsɪs"
+  },
+  {
+    "name": "copper loss",
+    "trans": [
+      "铜损"
+    ],
+    "usphone": "ˈkɑːpər ˈlɔːs",
+    "ukphone": "ˈkɒpə ˈlɒs"
+  },
+  {
+    "name": "core loss",
+    "trans": [
+      "铁损，铁芯损耗"
+    ],
+    "usphone": "ˈkɔːr ˈlɔːs",
+    "ukphone": "ˈkɔː ˈlɒs"
+  },
+  {
+    "name": "step-up transformer",
+    "trans": [
+      "升压变压器"
+    ],
+    "usphone": "ˈstepʌp trænsˈfɔːrmər",
+    "ukphone": "ˈstepʌp trænsˈfɔːmə"
+  },
+  {
+    "name": "step-down transformer",
+    "trans": [
+      "降压变压器"
+    ],
+    "usphone": "ˈstepdaʊn trænsˈfɔːrmər",
+    "ukphone": "ˈstepdaʊn trænsˈfɔːmə"
+  },
+  {
+    "name": "isolation transformer",
+    "trans": [
+      "隔离变压器"
+    ],
+    "usphone": "ˌaɪsəˈleɪʃn trænsˈfɔːrmər",
+    "ukphone": "ˌaɪsəˈleɪʃn trænsˈfɔːmə"
+  },
+  {
+    "name": "autotransformer",
+    "trans": [
+      "n. 自耦变压器"
+    ],
+    "usphone": "ˌɔːtoʊtrænsˈfɔːrmər",
+    "ukphone": "ˌɔːtəʊtrænsˈfɔːmə"
+  },
+  {
+    "name": "distribution transformer",
+    "trans": [
+      "配电变压器"
+    ],
+    "usphone": "ˌdɪstrɪˈbjuːʃn trænsˈfɔːrmər",
+    "ukphone": "ˌdɪstrɪˈbjuːʃn trænsˈfɔːmə"
+  },
+  {
+    "name": "oil-immersed transformer",
+    "trans": [
+      "油浸式变压器"
+    ],
+    "usphone": "ˈɔɪlɪˌmɜːrst trænsˈfɔːrmər",
+    "ukphone": "ˈɔɪlɪˌmɜːst trænsˈfɔːmə"
+  },
+  {
+    "name": "dry-type transformer",
+    "trans": [
+      "干式变压器"
+    ],
+    "usphone": "ˈdraɪtaɪp trænsˈfɔːrmər",
+    "ukphone": "ˈdraɪtaɪp trænsˈfɔːmə"
+  },
+  {
+    "name": "tap changer",
+    "trans": [
+      "分接开关"
+    ],
+    "usphone": "ˈtæp ˈtʃeɪndʒər",
+    "ukphone": "ˈtæp ˈtʃeɪndʒə"
+  },
+  {
+    "name": "on-load tap changer",
+    "trans": [
+      "有载分接开关"
+    ],
+    "usphone": "ˌɑːnˈloʊd ˈtæp ˈtʃeɪndʒər",
+    "ukphone": "ˌɒnˈləʊd ˈtæp ˈtʃeɪndʒə"
+  },
+  {
+    "name": "transformer oil",
+    "trans": [
+      "变压器油"
+    ],
+    "usphone": "trænsˈfɔːrmər ˈɔɪl",
+    "ukphone": "trænsˈfɔːmə ˈɔɪl"
+  },
+  {
+    "name": "conservator",
+    "trans": [
+      "n. 储油柜，油枕"
+    ],
+    "usphone": "kənˈsɜːrvətər",
+    "ukphone": "kənˈsɜːvətə"
+  },
+  {
+    "name": "Buchholz relay",
+    "trans": [
+      "气体继电器，瓦斯继电器"
+    ],
+    "usphone": "ˈbʊkhoʊlts ˈriːleɪ",
+    "ukphone": "ˈbʊkhəʊlts ˈriːleɪ"
+  },
+  {
+    "name": "breather",
+    "trans": [
+      "n. 呼吸器，吸湿器"
+    ],
+    "usphone": "ˈbriːðər",
+    "ukphone": "ˈbriːðə"
+  },
+  {
+    "name": "bushing",
+    "trans": [
+      "n. 套管（绝缘引出件）"
+    ],
+    "usphone": "ˈbʊʃɪŋ",
+    "ukphone": "ˈbʊʃɪŋ"
+  },
+  {
+    "name": "star connection",
+    "trans": [
+      "星形联结"
+    ],
+    "usphone": "ˈstɑːr kəˈnekʃn",
+    "ukphone": "ˈstɑː kəˈnekʃn"
+  },
+  {
+    "name": "delta connection",
+    "trans": [
+      "三角形联结"
+    ],
+    "usphone": "ˈdeltə kəˈnekʃn",
+    "ukphone": "ˈdeltə kəˈnekʃn"
+  },
+  {
+    "name": "vector group",
+    "trans": [
+      "联结组标号"
+    ],
+    "usphone": "ˈvektər ˈɡruːp",
+    "ukphone": "ˈvektə ˈɡruːp"
+  },
+  {
+    "name": "neutral point",
+    "trans": [
+      "中性点"
+    ],
+    "usphone": "ˈnuːtrəl ˈpɔɪnt",
+    "ukphone": "ˈnjuːtrəl ˈpɔɪnt"
+  },
+  {
+    "name": "short-circuit impedance",
+    "trans": [
+      "短路阻抗"
+    ],
+    "usphone": "ˌʃɔːrtˈsɜːrkɪt ɪmˈpiːdəns",
+    "ukphone": "ˌʃɔːtˈsɜːkɪt ɪmˈpiːdəns"
+  },
+  {
+    "name": "temperature rise",
+    "trans": [
+      "温升"
+    ],
+    "usphone": "ˈtemprətʃər ˈraɪz",
+    "ukphone": "ˈtemprətʃə ˈraɪz"
+  },
+  {
+    "name": "kilovolt-ampere",
+    "trans": [
+      "n. 千伏安（容量单位）"
+    ],
+    "usphone": "ˌkɪləvoʊltˈæmpɪr",
+    "ukphone": "ˌkɪləvəʊltˈæmpeə"
+  },
+  {
+    "name": "power grid",
+    "trans": [
+      "电网"
+    ],
+    "usphone": "ˈpaʊər ˈɡrɪd",
+    "ukphone": "ˈpaʊə ˈɡrɪd"
+  },
+  {
+    "name": "substation",
+    "trans": [
+      "n. 变电站"
+    ],
+    "usphone": "ˈsʌbˌsteɪʃən",
+    "ukphone": "ˈsʌbsteɪʃən"
+  },
+  {
+    "name": "switchyard",
+    "trans": [
+      "n. 户外开关场"
+    ],
+    "usphone": "ˈswɪtʃjɑːrd",
+    "ukphone": "ˈswɪtʃjɑːd"
+  },
+  {
+    "name": "overhead line",
+    "trans": [
+      "架空线路"
+    ],
+    "usphone": "ˌoʊvərˈhed ˈlaɪn",
+    "ukphone": "ˌəʊvəˈhed ˈlaɪn"
+  },
+  {
+    "name": "transmission tower",
+    "trans": [
+      "输电铁塔"
+    ],
+    "usphone": "trænzˈmɪʃn ˈtaʊər",
+    "ukphone": "trænzˈmɪʃn ˈtaʊə"
+  },
+  {
+    "name": "insulator string",
+    "trans": [
+      "绝缘子串"
+    ],
+    "usphone": "ˈɪnsəleɪtər ˈstrɪŋ",
+    "ukphone": "ˈɪnsjuleɪtə ˈstrɪŋ"
+  },
+  {
+    "name": "earth wire",
+    "trans": [
+      "架空地线，避雷线；接地线"
+    ],
+    "usphone": "ˈɜːrθ ˈwaɪər",
+    "ukphone": "ˈɜːθ ˈwaɪə"
+  },
+  {
+    "name": "sag",
+    "trans": [
+      "n. 弧垂（导线下垂的高度）"
+    ],
+    "usphone": "sæɡ",
+    "ukphone": "sæɡ"
+  },
+  {
+    "name": "span",
+    "trans": [
+      "n. 档距（两座杆塔之间）"
+    ],
+    "usphone": "spæn",
+    "ukphone": "spæn"
+  },
+  {
+    "name": "right of way",
+    "trans": [
+      "线路走廊"
+    ],
+    "usphone": "ˈraɪt əv ˈweɪ",
+    "ukphone": "ˈraɪt əv ˈweɪ"
+  },
+  {
+    "name": "corona discharge",
+    "trans": [
+      "电晕放电"
+    ],
+    "usphone": "kəˈroʊnə ˈdɪstʃɑːrdʒ",
+    "ukphone": "kəˈrəʊnə ˈdɪstʃɑːdʒ"
+  },
+  {
+    "name": "surge arrester",
+    "trans": [
+      "避雷器"
+    ],
+    "usphone": "ˈsɜːrdʒ əˈrestər",
+    "ukphone": "ˈsɜːdʒ əˈrestə"
+  },
+  {
+    "name": "lightning rod",
+    "trans": [
+      "避雷针，接闪杆"
+    ],
+    "usphone": "ˈlaɪtnɪŋ ˈrɑːd",
+    "ukphone": "ˈlaɪtnɪŋ ˈrɒd"
+  },
+  {
+    "name": "incoming feeder",
+    "trans": [
+      "进线"
+    ],
+    "usphone": "ˈɪnkʌmɪŋ ˈfiːdər",
+    "ukphone": "ˈɪnkʌmɪŋ ˈfiːdə"
+  },
+  {
+    "name": "feeder",
+    "trans": [
+      "n. 馈线，馈电线路"
+    ],
+    "usphone": "ˈfiːdər",
+    "ukphone": "ˈfiːdə"
+  },
+  {
+    "name": "bus tie",
+    "trans": [
+      "母联，母线联络"
+    ],
+    "usphone": "ˈbʌs ˈtaɪ",
+    "ukphone": "ˈbʌs ˈtaɪ"
+  },
+  {
+    "name": "busbar",
+    "trans": [
+      "n. 母线，母排"
+    ],
+    "usphone": "ˈbʌsbɑːr",
+    "ukphone": "ˈbʌsbɑː"
+  },
+  {
+    "name": "bay",
+    "trans": [
+      "n. （变电站的）间隔"
+    ],
+    "usphone": "beɪ",
+    "ukphone": "beɪ"
+  },
+  {
+    "name": "high voltage",
+    "trans": [
+      "高压"
+    ],
+    "usphone": "ˈhaɪ ˈvoʊltɪdʒ",
+    "ukphone": "ˈhaɪ ˈvəʊltɪdʒ"
+  },
+  {
+    "name": "low voltage",
+    "trans": [
+      "低压"
+    ],
+    "usphone": "ˈloʊ ˈvoʊltɪdʒ",
+    "ukphone": "ˈləʊ ˈvəʊltɪdʒ"
+  },
+  {
+    "name": "load shedding",
+    "trans": [
+      "切负荷，限电"
+    ],
+    "usphone": "ˈloʊd ˈʃedɪŋ",
+    "ukphone": "ˈləʊd ˈʃedɪŋ"
+  },
+  {
+    "name": "outage",
+    "trans": [
+      "n. 停电"
+    ],
+    "usphone": "ˈaʊtɪdʒ",
+    "ukphone": "ˈaʊtɪdʒ"
+  },
+  {
+    "name": "blackout",
+    "trans": [
+      "n. 大面积停电"
+    ],
+    "usphone": "ˈblækaʊt",
+    "ukphone": "ˈblækaʊt"
+  },
+  {
+    "name": "shunt reactor",
+    "trans": [
+      "并联电抗器"
+    ],
+    "usphone": "ˈʃʌnt riˈæktər",
+    "ukphone": "ˈʃʌnt riˈæktə"
+  },
+  {
+    "name": "capacitor bank",
+    "trans": [
+      "电容器组"
+    ],
+    "usphone": "kəˈpæsɪtər ˈbæŋk",
+    "ukphone": "kəˈpæsɪtə ˈbæŋk"
+  },
+  {
+    "name": "synchronise",
+    "trans": [
+      "v. 使同步，并网"
+    ],
+    "usphone": "ˈsɪŋkrənaɪz",
+    "ukphone": "ˈsɪŋkrənaɪz"
+  },
+  {
+    "name": "dispatch centre",
+    "trans": [
+      "调度中心"
+    ],
+    "usphone": "dɪˈspætʃ ˈsentər",
+    "ukphone": "dɪˈspætʃ ˈsentə"
+  },
+  {
+    "name": "underground cable",
+    "trans": [
+      "地下电缆"
+    ],
+    "usphone": "ˈʌndərɡraʊnd ˈkeɪbl",
+    "ukphone": "ˈʌndəɡraʊnd ˈkeɪbl"
+  },
+  {
+    "name": "distribution board",
+    "trans": [
+      "配电箱，配电盘"
+    ],
+    "usphone": "ˌdɪstrɪˈbjuːʃn ˈbɔːrd",
+    "ukphone": "ˌdɪstrɪˈbjuːʃn ˈbɔːd"
+  },
+  {
+    "name": "switchgear",
+    "trans": [
+      "n. 开关设备，开关柜"
+    ],
+    "usphone": "ˈswɪtʃɡɪr",
+    "ukphone": "ˈswɪtʃɡɪə"
+  },
+  {
+    "name": "switchboard",
+    "trans": [
+      "n. 配电屏，成套开关柜"
+    ],
+    "usphone": "ˈswɪtʃbɔːrd",
+    "ukphone": "ˈswɪtʃbɔːd"
+  },
+  {
+    "name": "motor control centre",
+    "trans": [
+      "电动机控制中心"
+    ],
+    "usphone": "ˈmoʊtər kənˈtroʊl ˈsentər",
+    "ukphone": "ˈməʊtə kənˈtrəʊl ˈsentə"
+  },
+  {
+    "name": "ring main unit",
+    "trans": [
+      "环网柜"
+    ],
+    "usphone": "ˈrɪŋ ˈmeɪn ˈjuːnɪt",
+    "ukphone": "ˈrɪŋ ˈmeɪn ˈjuːnɪt"
+  },
+  {
+    "name": "service entrance",
+    "trans": [
+      "进户处，电源引入处"
+    ],
+    "usphone": "ˈsɜːrvɪs ˈentrəns",
+    "ukphone": "ˈsɜːvɪs ˈentrəns"
+  },
+  {
+    "name": "branch circuit",
+    "trans": [
+      "分支回路"
+    ],
+    "usphone": "ˈbræntʃ ˈsɜːrkɪt",
+    "ukphone": "ˈbrɑːntʃ ˈsɜːkɪt"
+  },
+  {
+    "name": "busbar trunking",
+    "trans": [
+      "母线槽"
+    ],
+    "usphone": "ˈbʌsbɑːr ˈtrʌŋkɪŋ",
+    "ukphone": "ˈbʌsbɑː ˈtrʌŋkɪŋ"
+  },
+  {
+    "name": "withdrawable",
+    "trans": [
+      "adj. 抽出式的"
+    ],
+    "usphone": "wɪðˈdrɔːəbl",
+    "ukphone": "wɪðˈdrɔːəbl"
+  },
+  {
+    "name": "standby generator",
+    "trans": [
+      "备用发电机"
+    ],
+    "usphone": "ˈstændbaɪ ˈdʒenəreɪtər",
+    "ukphone": "ˈstændbaɪ ˈdʒenəreɪtə"
+  },
+  {
+    "name": "uninterruptible power supply",
+    "trans": [
+      "不间断电源"
+    ],
+    "usphone": "ˌʌnɪntəˈrʌptəbl ˈpaʊər səˈplaɪ",
+    "ukphone": "ˌʌnɪntəˈrʌptəbl ˈpaʊə səˈplaɪ"
+  },
+  {
+    "name": "automatic transfer switch",
+    "trans": [
+      "自动转换开关"
+    ],
+    "usphone": "ˌɔːtəˈmætɪk ˈtrænsfɜːr ˈswɪtʃ",
+    "ukphone": "ˌɔːtəˈmætɪk ˈtrænsfɜː ˈswɪtʃ"
+  },
+  {
+    "name": "switched-mode power supply",
+    "trans": [
+      "开关电源"
+    ],
+    "usphone": "ˌswɪtʃtˈmoʊd ˈpaʊər səˈplaɪ",
+    "ukphone": "ˌswɪtʃtˈməʊd ˈpaʊə səˈplaɪ"
+  },
+  {
+    "name": "maximum demand",
+    "trans": [
+      "最大需量"
+    ],
+    "usphone": "ˈmæksɪməm dɪˈmænd",
+    "ukphone": "ˈmæksɪməm dɪˈmɑːnd"
+  },
+  {
+    "name": "connected load",
+    "trans": [
+      "安装负荷，设备总容量"
+    ],
+    "usphone": "kəˈnektɪd ˈloʊd",
+    "ukphone": "kəˈnektɪd ˈləʊd"
+  },
+  {
+    "name": "power quality",
+    "trans": [
+      "电能质量"
+    ],
+    "usphone": "ˈpaʊər ˈkwɑːləti",
+    "ukphone": "ˈpaʊə ˈkwɒləti"
+  },
+  {
+    "name": "voltage dip",
+    "trans": [
+      "电压暂降"
+    ],
+    "usphone": "ˈvoʊltɪdʒ ˈdɪp",
+    "ukphone": "ˈvəʊltɪdʒ ˈdɪp"
+  },
+  {
+    "name": "flicker",
+    "trans": [
+      "n. （灯光）闪变，闪烁"
+    ],
+    "usphone": "ˈflɪkər",
+    "ukphone": "ˈflɪkə"
+  },
+  {
+    "name": "circuit breaker",
+    "trans": [
+      "断路器"
+    ],
+    "usphone": "ˈsɜːrkɪt ˈbreɪkər",
+    "ukphone": "ˈsɜːkɪt ˈbreɪkə"
+  },
+  {
+    "name": "miniature circuit breaker",
+    "trans": [
+      "微型断路器，小型断路器"
+    ],
+    "usphone": "ˈmɪnətʃər ˈsɜːrkɪt ˈbreɪkər",
+    "ukphone": "ˈmɪnətʃə ˈsɜːkɪt ˈbreɪkə"
+  },
+  {
+    "name": "moulded case circuit breaker",
+    "trans": [
+      "塑壳断路器"
+    ],
+    "usphone": "ˈmoʊldɪd ˈkeɪs ˈsɜːrkɪt ˈbreɪkər",
+    "ukphone": "ˈməʊldɪd ˈkeɪs ˈsɜːkɪt ˈbreɪkə"
+  },
+  {
+    "name": "air circuit breaker",
+    "trans": [
+      "框架断路器，空气断路器"
+    ],
+    "usphone": "ˈer ˈsɜːrkɪt ˈbreɪkər",
+    "ukphone": "ˈeə ˈsɜːkɪt ˈbreɪkə"
+  },
+  {
+    "name": "vacuum circuit breaker",
+    "trans": [
+      "真空断路器"
+    ],
+    "usphone": "ˈvækjuːm ˈsɜːrkɪt ˈbreɪkər",
+    "ukphone": "ˈvækjuːm ˈsɜːkɪt ˈbreɪkə"
+  },
+  {
+    "name": "residual current device",
+    "trans": [
+      "剩余电流保护器，漏电保护器"
+    ],
+    "usphone": "rɪˈzɪdʒuəl ˈkɜːrənt dɪˈvaɪs",
+    "ukphone": "rɪˈzɪdjuəl ˈkʌrənt dɪˈvaɪs"
+  },
+  {
+    "name": "disconnector",
+    "trans": [
+      "n. 隔离开关；隔离器"
+    ],
+    "usphone": "ˌdɪskəˈnektər",
+    "ukphone": "ˌdɪskəˈnektə"
+  },
+  {
+    "name": "switch-disconnector",
+    "trans": [
+      "n. 负荷隔离开关"
+    ],
+    "usphone": "ˌswɪtʃdɪskəˈnektər",
+    "ukphone": "ˌswɪtʃdɪskəˈnektə"
+  },
+  {
+    "name": "earthing switch",
+    "trans": [
+      "接地开关"
+    ],
+    "usphone": "ˈɜːrθɪŋ ˈswɪtʃ",
+    "ukphone": "ˈɜːθɪŋ ˈswɪtʃ"
+  },
+  {
+    "name": "fuse holder",
+    "trans": [
+      "熔断器座"
+    ],
+    "usphone": "ˈfjuːz ˈhoʊldər",
+    "ukphone": "ˈfjuːz ˈhəʊldə"
+  },
+  {
+    "name": "blown fuse",
+    "trans": [
+      "烧断的保险丝，熔断的熔体"
+    ],
+    "usphone": "ˈbloʊn ˈfjuːz",
+    "ukphone": "ˈbləʊn ˈfjuːz"
+  },
+  {
+    "name": "overcurrent",
+    "trans": [
+      "n. 过电流"
+    ],
+    "usphone": "ˌoʊvərˈkɜːrənt",
+    "ukphone": "ˌəʊvəˈkʌrənt"
+  },
+  {
+    "name": "fault current",
+    "trans": [
+      "故障电流"
+    ],
+    "usphone": "ˈfɔːlt ˈkɜːrənt",
+    "ukphone": "ˈfɔːlt ˈkʌrənt"
+  },
+  {
+    "name": "breaking capacity",
+    "trans": [
+      "分断能力"
+    ],
+    "usphone": "ˈbreɪkɪŋ kəˈpæsəti",
+    "ukphone": "ˈbreɪkɪŋ kəˈpæsəti"
+  },
+  {
+    "name": "rated current",
+    "trans": [
+      "额定电流"
+    ],
+    "usphone": "ˈreɪtɪd ˈkɜːrənt",
+    "ukphone": "ˈreɪtɪd ˈkʌrənt"
+  },
+  {
+    "name": "trip",
+    "trans": [
+      "v. 跳闸，脱扣"
+    ],
+    "usphone": "trɪp",
+    "ukphone": "trɪp"
+  },
+  {
+    "name": "nuisance tripping",
+    "trans": [
+      "误跳闸"
+    ],
+    "usphone": "ˈnuːsns ˈtrɪpɪŋ",
+    "ukphone": "ˈnjuːsns ˈtrɪpɪŋ"
+  },
+  {
+    "name": "trip unit",
+    "trans": [
+      "脱扣器"
+    ],
+    "usphone": "ˈtrɪp ˈjuːnɪt",
+    "ukphone": "ˈtrɪp ˈjuːnɪt"
+  },
+  {
+    "name": "shunt trip",
+    "trans": [
+      "分励脱扣器"
+    ],
+    "usphone": "ˈʃʌnt ˈtrɪp",
+    "ukphone": "ˈʃʌnt ˈtrɪp"
+  },
+  {
+    "name": "undervoltage release",
+    "trans": [
+      "欠电压脱扣器"
+    ],
+    "usphone": "ˌʌndərˈvoʊltɪdʒ rɪˈliːs",
+    "ukphone": "ˌʌndəˈvəʊltɪdʒ rɪˈliːs"
+  },
+  {
+    "name": "arc chute",
+    "trans": [
+      "灭弧罩，灭弧室"
+    ],
+    "usphone": "ˈɑːrk ˈʃuːt",
+    "ukphone": "ˈɑːk ˈʃuːt"
+  },
+  {
+    "name": "thermal overload relay",
+    "trans": [
+      "热过载继电器，热继电器"
+    ],
+    "usphone": "ˈθɜːrml ˈoʊvərloʊd ˈriːleɪ",
+    "ukphone": "ˈθɜːml ˈəʊvələʊd ˈriːleɪ"
+  },
+  {
+    "name": "protection relay",
+    "trans": [
+      "保护继电器，继电保护装置"
+    ],
+    "usphone": "prəˈtekʃn ˈriːleɪ",
+    "ukphone": "prəˈtekʃn ˈriːleɪ"
+  },
+  {
+    "name": "pickup current",
+    "trans": [
+      "（保护的）动作电流，启动电流"
+    ],
+    "usphone": "ˈpɪkʌp ˈkɜːrənt",
+    "ukphone": "ˈpɪkʌp ˈkʌrənt"
+  },
+  {
+    "name": "time delay",
+    "trans": [
+      "延时"
+    ],
+    "usphone": "ˈtaɪm dɪˈleɪ",
+    "ukphone": "ˈtaɪm dɪˈleɪ"
+  },
+  {
+    "name": "instantaneous trip",
+    "trans": [
+      "瞬时脱扣"
+    ],
+    "usphone": "ˌɪnstənˈteɪniəs ˈtrɪp",
+    "ukphone": "ˌɪnstənˈteɪniəs ˈtrɪp"
+  },
+  {
+    "name": "trip curve",
+    "trans": [
+      "脱扣曲线"
+    ],
+    "usphone": "ˈtrɪp ˈkɜːrv",
+    "ukphone": "ˈtrɪp ˈkɜːv"
+  },
+  {
+    "name": "discrimination",
+    "trans": [
+      "n. （上下级保护的）选择性"
+    ],
+    "usphone": "dɪˌskrɪmɪˈneɪʃn",
+    "ukphone": "dɪˌskrɪmɪˈneɪʃn"
+  },
+  {
+    "name": "overcurrent relay",
+    "trans": [
+      "过电流继电器"
+    ],
+    "usphone": "ˌoʊvərˈkɜːrənt ˈriːleɪ",
+    "ukphone": "ˌəʊvəˈkʌrənt ˈriːleɪ"
+  },
+  {
+    "name": "differential protection",
+    "trans": [
+      "差动保护"
+    ],
+    "usphone": "ˌdɪfəˈrenʃl prəˈtekʃn",
+    "ukphone": "ˌdɪfəˈrenʃl prəˈtekʃn"
+  },
+  {
+    "name": "distance protection",
+    "trans": [
+      "距离保护"
+    ],
+    "usphone": "ˈdɪstəns prəˈtekʃn",
+    "ukphone": "ˈdɪstəns prəˈtekʃn"
+  },
+  {
+    "name": "backup protection",
+    "trans": [
+      "后备保护"
+    ],
+    "usphone": "ˈbækʌp prəˈtekʃn",
+    "ukphone": "ˈbækʌp prəˈtekʃn"
+  },
+  {
+    "name": "earth fault",
+    "trans": [
+      "接地故障"
+    ],
+    "usphone": "ˈɜːrθ ˈfɔːlt",
+    "ukphone": "ˈɜːθ ˈfɔːlt"
+  },
+  {
+    "name": "zero-sequence current",
+    "trans": [
+      "零序电流"
+    ],
+    "usphone": "ˌzɪroʊˈsiːkwəns ˈkɜːrənt",
+    "ukphone": "ˌzɪərəʊˈsiːkwəns ˈkʌrənt"
+  },
+  {
+    "name": "auto-reclosing",
+    "trans": [
+      "n. 自动重合闸"
+    ],
+    "usphone": "ˌɔːtoʊriːˈkloʊzɪŋ",
+    "ukphone": "ˌɔːtəʊriːˈkləʊzɪŋ"
+  },
+  {
+    "name": "surge protective device",
+    "trans": [
+      "电涌保护器，浪涌保护器"
+    ],
+    "usphone": "ˈsɜːrdʒ prəˈtektɪv dɪˈvaɪs",
+    "ukphone": "ˈsɜːdʒ prəˈtektɪv dɪˈvaɪs"
+  },
+  {
+    "name": "interlock",
+    "trans": [
+      "n. 联锁，互锁"
+    ],
+    "usphone": "ˈɪntərlɑːk",
+    "ukphone": "ˈɪntəlɒk"
+  },
+  {
+    "name": "conductor",
+    "trans": [
+      "n. 导体；导线"
+    ],
+    "usphone": "kənˈdʌktər",
+    "ukphone": "kənˈdʌktə"
+  },
+  {
+    "name": "insulation",
+    "trans": [
+      "n. 绝缘（层）"
+    ],
+    "usphone": "ˌɪnsəˈleɪʃn",
+    "ukphone": "ˌɪnsjuˈleɪʃn"
+  },
+  {
+    "name": "sheath",
+    "trans": [
+      "n. 护套"
+    ],
+    "usphone": "ʃiːθ",
+    "ukphone": "ʃiːθ"
+  },
+  {
+    "name": "armoured cable",
+    "trans": [
+      "铠装电缆"
+    ],
+    "usphone": "ˈɑːrmərd ˈkeɪbl",
+    "ukphone": "ˈɑːməd ˈkeɪbl"
+  },
+  {
+    "name": "shielded cable",
+    "trans": [
+      "屏蔽电缆"
+    ],
+    "usphone": "ˈʃiːldɪd ˈkeɪbl",
+    "ukphone": "ˈʃiːldɪd ˈkeɪbl"
+  },
+  {
+    "name": "twisted pair",
+    "trans": [
+      "双绞线"
+    ],
+    "usphone": "ˈtwɪstɪd ˈper",
+    "ukphone": "ˈtwɪstɪd ˈpeə"
+  },
+  {
+    "name": "cross-sectional area",
+    "trans": [
+      "截面积"
+    ],
+    "usphone": "ˌkrɔːsˈsekʃənl ˈeriə",
+    "ukphone": "ˌkrɒsˈsekʃənl ˈeəriə"
+  },
+  {
+    "name": "current-carrying capacity",
+    "trans": [
+      "载流量"
+    ],
+    "usphone": "ˈkɜːrəntˌkæriɪŋ kəˈpæsəti",
+    "ukphone": "ˈkʌrəntˌkæriɪŋ kəˈpæsəti"
+  },
+  {
+    "name": "derating factor",
+    "trans": [
+      "降容系数，校正系数"
+    ],
+    "usphone": "ˌdiːˈreɪtɪŋ ˈfæktər",
+    "ukphone": "ˌdiːˈreɪtɪŋ ˈfæktə"
+  },
+  {
+    "name": "core",
+    "trans": [
+      "n. （电缆的）线芯"
+    ],
+    "usphone": "kɔːr",
+    "ukphone": "kɔː"
+  },
+  {
+    "name": "flexible cord",
+    "trans": [
+      "软线，软电缆"
+    ],
+    "usphone": "ˈfleksəbl ˈkɔːrd",
+    "ukphone": "ˈfleksəbl ˈkɔːd"
+  },
+  {
+    "name": "conduit",
+    "trans": [
+      "n. 导管，电线管"
+    ],
+    "usphone": "ˈkɑːnduɪt",
+    "ukphone": "ˈkɒndjuɪt"
+  },
+  {
+    "name": "cable tray",
+    "trans": [
+      "电缆托盘，电缆桥架"
+    ],
+    "usphone": "ˈkeɪbl ˈtreɪ",
+    "ukphone": "ˈkeɪbl ˈtreɪ"
+  },
+  {
+    "name": "cable trunking",
+    "trans": [
+      "线槽，电缆槽盒"
+    ],
+    "usphone": "ˈkeɪbl ˈtrʌŋkɪŋ",
+    "ukphone": "ˈkeɪbl ˈtrʌŋkɪŋ"
+  },
+  {
+    "name": "cable trench",
+    "trans": [
+      "电缆沟"
+    ],
+    "usphone": "ˈkeɪbl ˈtrentʃ",
+    "ukphone": "ˈkeɪbl ˈtrentʃ"
+  },
+  {
+    "name": "junction box",
+    "trans": [
+      "接线盒"
+    ],
+    "usphone": "ˈdʒʌŋkʃn ˈbɑːks",
+    "ukphone": "ˈdʒʌŋkʃn ˈbɒks"
+  },
+  {
+    "name": "cable gland",
+    "trans": [
+      "电缆密封接头，格兰头"
+    ],
+    "usphone": "ˈkeɪbl ˈɡlænd",
+    "ukphone": "ˈkeɪbl ˈɡlænd"
+  },
+  {
+    "name": "cable lug",
+    "trans": [
+      "接线端子，线鼻子"
+    ],
+    "usphone": "ˈkeɪbl ˈlʌɡ",
+    "ukphone": "ˈkeɪbl ˈlʌɡ"
+  },
+  {
+    "name": "ferrule",
+    "trans": [
+      "n. 管形端子，针形冷压端子"
+    ],
+    "usphone": "ˈferəl",
+    "ukphone": "ˈferuːl"
+  },
+  {
+    "name": "cable tie",
+    "trans": [
+      "扎带"
+    ],
+    "usphone": "ˈkeɪbl ˈtaɪ",
+    "ukphone": "ˈkeɪbl ˈtaɪ"
+  },
+  {
+    "name": "cable marker",
+    "trans": [
+      "线号管，电缆标记"
+    ],
+    "usphone": "ˈkeɪbl ˈmɑːrkər",
+    "ukphone": "ˈkeɪbl ˈmɑːkə"
+  },
+  {
+    "name": "strip",
+    "trans": [
+      "v. 剥（线皮）"
+    ],
+    "usphone": "strɪp",
+    "ukphone": "strɪp"
+  },
+  {
+    "name": "crimp",
+    "trans": [
+      "v. 压接"
+    ],
+    "usphone": "krɪmp",
+    "ukphone": "krɪmp"
+  },
+  {
+    "name": "splice",
+    "trans": [
+      "n. （导线的）接头，连接"
+    ],
+    "usphone": "splaɪs",
+    "ukphone": "splaɪs"
+  },
+  {
+    "name": "stranded wire",
+    "trans": [
+      "多股绞线"
+    ],
+    "usphone": "ˈstrændɪd ˈwaɪər",
+    "ukphone": "ˈstrændɪd ˈwaɪə"
+  },
+  {
+    "name": "bending radius",
+    "trans": [
+      "弯曲半径"
+    ],
+    "usphone": "ˈbendɪŋ ˈreɪdiəs",
+    "ukphone": "ˈbendɪŋ ˈreɪdiəs"
+  },
+  {
+    "name": "wire stripper",
+    "trans": [
+      "剥线钳"
+    ],
+    "usphone": "ˈwaɪər ˈstrɪpər",
+    "ukphone": "ˈwaɪə ˈstrɪpə"
+  },
+  {
+    "name": "socket outlet",
+    "trans": [
+      "插座"
+    ],
+    "usphone": "ˈsɑːkɪt ˈaʊtlet",
+    "ukphone": "ˈsɒkɪt ˈaʊtlet"
+  },
+  {
+    "name": "light fitting",
+    "trans": [
+      "灯具"
+    ],
+    "usphone": "ˈlaɪt ˈfɪtɪŋ",
+    "ukphone": "ˈlaɪt ˈfɪtɪŋ"
+  },
+  {
+    "name": "extension lead",
+    "trans": [
+      "接线板，延长线"
+    ],
+    "usphone": "ɪkˈstenʃn ˈliːd",
+    "ukphone": "ɪkˈstenʃn ˈliːd"
+  },
+  {
+    "name": "two-way switch",
+    "trans": [
+      "双控开关"
+    ],
+    "usphone": "ˌtuːˈweɪ ˈswɪtʃ",
+    "ukphone": "ˌtuːˈweɪ ˈswɪtʃ"
+  },
+  {
+    "name": "earthing",
+    "trans": [
+      "n. 接地"
+    ],
+    "usphone": "ˈɜːrθɪŋ",
+    "ukphone": "ˈɜːθɪŋ"
+  },
+  {
+    "name": "earth electrode",
+    "trans": [
+      "接地极"
+    ],
+    "usphone": "ˈɜːrθ ɪˈlektroʊd",
+    "ukphone": "ˈɜːθ ɪˈlektrəʊd"
+  },
+  {
+    "name": "earth resistance",
+    "trans": [
+      "接地电阻"
+    ],
+    "usphone": "ˈɜːrθ rɪˈzɪstəns",
+    "ukphone": "ˈɜːθ rɪˈzɪstəns"
+  },
+  {
+    "name": "earth bar",
+    "trans": [
+      "接地排，接地母排"
+    ],
+    "usphone": "ˈɜːrθ ˈbɑːr",
+    "ukphone": "ˈɜːθ ˈbɑː"
+  },
+  {
+    "name": "protective conductor",
+    "trans": [
+      "保护导体，保护线"
+    ],
+    "usphone": "prəˈtektɪv kənˈdʌktər",
+    "ukphone": "prəˈtektɪv kənˈdʌktə"
+  },
+  {
+    "name": "neutral conductor",
+    "trans": [
+      "中性导体，中性线，零线"
+    ],
+    "usphone": "ˈnuːtrəl kənˈdʌktər",
+    "ukphone": "ˈnjuːtrəl kənˈdʌktə"
+  },
+  {
+    "name": "line conductor",
+    "trans": [
+      "相线，火线"
+    ],
+    "usphone": "ˈlaɪn kənˈdʌktər",
+    "ukphone": "ˈlaɪn kənˈdʌktə"
+  },
+  {
+    "name": "equipotential bonding",
+    "trans": [
+      "等电位联结"
+    ],
+    "usphone": "ˌiːkwɪpəˈtenʃl ˈbɑːndɪŋ",
+    "ukphone": "ˌiːkwɪpəˈtenʃl ˈbɒndɪŋ"
+  },
+  {
+    "name": "bonding strap",
+    "trans": [
+      "跨接线，连接带"
+    ],
+    "usphone": "ˈbɑːndɪŋ ˈstræp",
+    "ukphone": "ˈbɒndɪŋ ˈstræp"
+  },
+  {
+    "name": "exposed conductive part",
+    "trans": [
+      "外露可导电部分"
+    ],
+    "usphone": "ɪkˈspoʊzd kənˈdʌktɪv ˈpɑːrt",
+    "ukphone": "ɪkˈspəʊzd kənˈdʌktɪv ˈpɑːt"
+  },
+  {
+    "name": "live part",
+    "trans": [
+      "带电部分"
+    ],
+    "usphone": "ˈlaɪv ˈpɑːrt",
+    "ukphone": "ˈlaɪv ˈpɑːt"
+  },
+  {
+    "name": "direct contact",
+    "trans": [
+      "直接接触（碰到带电部分）"
+    ],
+    "usphone": "dəˈrekt ˈkɑːntækt",
+    "ukphone": "dəˈrekt ˈkɒntækt"
+  },
+  {
+    "name": "touch voltage",
+    "trans": [
+      "接触电压"
+    ],
+    "usphone": "ˈtʌtʃ ˈvoʊltɪdʒ",
+    "ukphone": "ˈtʌtʃ ˈvəʊltɪdʒ"
+  },
+  {
+    "name": "step voltage",
+    "trans": [
+      "跨步电压"
+    ],
+    "usphone": "ˈstep ˈvoʊltɪdʒ",
+    "ukphone": "ˈstep ˈvəʊltɪdʒ"
+  },
+  {
+    "name": "double insulation",
+    "trans": [
+      "双重绝缘"
+    ],
+    "usphone": "ˈdʌbl ˌɪnsəˈleɪʃn",
+    "ukphone": "ˈdʌbl ˌɪnsjuˈleɪʃn"
+  },
+  {
+    "name": "extra-low voltage",
+    "trans": [
+      "特低电压"
+    ],
+    "usphone": "ˌekstrəˈloʊ ˈvoʊltɪdʒ",
+    "ukphone": "ˌekstrəˈləʊ ˈvəʊltɪdʒ"
+  },
+  {
+    "name": "functional earthing",
+    "trans": [
+      "功能接地"
+    ],
+    "usphone": "ˈfʌŋkʃənl ˈɜːrθɪŋ",
+    "ukphone": "ˈfʌŋkʃənl ˈɜːθɪŋ"
+  },
+  {
+    "name": "earth loop",
+    "trans": [
+      "接地环路"
+    ],
+    "usphone": "ˈɜːrθ ˈluːp",
+    "ukphone": "ˈɜːθ ˈluːp"
+  },
+  {
+    "name": "earthing system",
+    "trans": [
+      "接地系统；接地型式"
+    ],
+    "usphone": "ˈɜːrθɪŋ ˈsɪstəm",
+    "ukphone": "ˈɜːθɪŋ ˈsɪstəm"
+  },
+  {
+    "name": "unearthed system",
+    "trans": [
+      "不接地系统"
+    ],
+    "usphone": "ˌʌnˈɜːrθt ˈsɪstəm",
+    "ukphone": "ˌʌnˈɜːθt ˈsɪstəm"
+  },
+  {
+    "name": "soil resistivity",
+    "trans": [
+      "土壤电阻率"
+    ],
+    "usphone": "ˈsɔɪl ˌriːzɪˈstɪvəti",
+    "ukphone": "ˈsɔɪl ˌriːzɪˈstɪvəti"
+  },
+  {
+    "name": "down conductor",
+    "trans": [
+      "引下线"
+    ],
+    "usphone": "ˈdaʊn kənˈdʌktər",
+    "ukphone": "ˈdaʊn kənˈdʌktə"
+  },
+  {
+    "name": "creepage distance",
+    "trans": [
+      "爬电距离（沿绝缘表面）"
+    ],
+    "usphone": "ˈkriːpɪdʒ ˈdɪstəns",
+    "ukphone": "ˈkriːpɪdʒ ˈdɪstəns"
+  },
+  {
+    "name": "clearance",
+    "trans": [
+      "n. 电气间隙；安全距离"
+    ],
+    "usphone": "ˈklɪrəns",
+    "ukphone": "ˈklɪərəns"
+  },
+  {
+    "name": "enclosure",
+    "trans": [
+      "n. 外壳，柜体"
+    ],
+    "usphone": "ɪnˈkloʊʒər",
+    "ukphone": "ɪnˈkləʊʒə"
+  },
+  {
+    "name": "explosion-proof",
+    "trans": [
+      "adj. 防爆的，隔爆的"
+    ],
+    "usphone": "ɪkˈsploʊʒnpruːf",
+    "ukphone": "ɪkˈspləʊʒnpruːf"
+  },
+  {
+    "name": "intrinsically safe",
+    "trans": [
+      "本质安全的，本安的"
+    ],
+    "usphone": "ɪnˈtrɪnsɪkli ˈseɪf",
+    "ukphone": "ɪnˈtrɪnsɪkli ˈseɪf"
+  },
+  {
+    "name": "control circuit",
+    "trans": [
+      "控制回路，控制电路"
+    ],
+    "usphone": "kənˈtroʊl ˈsɜːrkɪt",
+    "ukphone": "kənˈtrəʊl ˈsɜːkɪt"
+  },
+  {
+    "name": "main circuit",
+    "trans": [
+      "主回路，主电路"
+    ],
+    "usphone": "ˈmeɪn ˈsɜːrkɪt",
+    "ukphone": "ˈmeɪn ˈsɜːkɪt"
+  },
+  {
+    "name": "contactor",
+    "trans": [
+      "n. 接触器"
+    ],
+    "usphone": "ˈkɑːntæktər",
+    "ukphone": "ˈkɒntæktə"
+  },
+  {
+    "name": "coil voltage",
+    "trans": [
+      "线圈电压"
+    ],
+    "usphone": "ˈkɔɪl ˈvoʊltɪdʒ",
+    "ukphone": "ˈkɔɪl ˈvəʊltɪdʒ"
+  },
+  {
+    "name": "seal-in contact",
+    "trans": [
+      "自锁触点，自保持触点"
+    ],
+    "usphone": "ˈsiːlɪn ˈkɑːntækt",
+    "ukphone": "ˈsiːlɪn ˈkɒntækt"
+  },
+  {
+    "name": "jogging",
+    "trans": [
+      "n. 点动"
+    ],
+    "usphone": "ˈdʒɑːɡɪŋ",
+    "ukphone": "ˈdʒɒɡɪŋ"
+  },
+  {
+    "name": "forward and reverse",
+    "trans": [
+      "正反转"
+    ],
+    "usphone": "ˈfɔːrwərd ən rɪˈvɜːrs",
+    "ukphone": "ˈfɔːwəd ən rɪˈvɜːs"
+  },
+  {
+    "name": "programmable logic controller",
+    "trans": [
+      "可编程逻辑控制器"
+    ],
+    "usphone": "ˈproʊɡræməbl ˈlɑːdʒɪk kənˈtroʊlər",
+    "ukphone": "ˈprəʊɡræməbl ˈlɒdʒɪk kənˈtrəʊlə"
+  },
+  {
+    "name": "ladder diagram",
+    "trans": [
+      "梯形图"
+    ],
+    "usphone": "ˈlædər ˈdaɪəɡræm",
+    "ukphone": "ˈlædə ˈdaɪəɡræm"
+  },
+  {
+    "name": "rung",
+    "trans": [
+      "n. （梯形图的）梯级"
+    ],
+    "usphone": "rʌŋ",
+    "ukphone": "rʌŋ"
+  },
+  {
+    "name": "function block",
+    "trans": [
+      "功能块"
+    ],
+    "usphone": "ˈfʌŋkʃn ˈblɑːk",
+    "ukphone": "ˈfʌŋkʃn ˈblɒk"
+  },
+  {
+    "name": "structured text",
+    "trans": [
+      "结构化文本（编程语言）"
+    ],
+    "usphone": "ˈstrʌktʃərd ˈtekst",
+    "ukphone": "ˈstrʌktʃəd ˈtekst"
+  },
+  {
+    "name": "scan cycle",
+    "trans": [
+      "扫描周期"
+    ],
+    "usphone": "ˈskæn ˈsaɪkl",
+    "ukphone": "ˈskæn ˈsaɪkl"
+  },
+  {
+    "name": "digital input",
+    "trans": [
+      "数字量输入，开关量输入"
+    ],
+    "usphone": "ˈdɪdʒɪtl ˈɪnpʊt",
+    "ukphone": "ˈdɪdʒɪtl ˈɪnpʊt"
+  },
+  {
+    "name": "digital output",
+    "trans": [
+      "数字量输出，开关量输出"
+    ],
+    "usphone": "ˈdɪdʒɪtl ˈaʊtpʊt",
+    "ukphone": "ˈdɪdʒɪtl ˈaʊtpʊt"
+  },
+  {
+    "name": "analogue input",
+    "trans": [
+      "模拟量输入"
+    ],
+    "usphone": "ˈænəlɔːɡ ˈɪnpʊt",
+    "ukphone": "ˈænəlɒɡ ˈɪnpʊt"
+  },
+  {
+    "name": "input module",
+    "trans": [
+      "输入模块"
+    ],
+    "usphone": "ˈɪnpʊt ˈmɑːdʒuːl",
+    "ukphone": "ˈɪnpʊt ˈmɒdjuːl"
+  },
+  {
+    "name": "expansion module",
+    "trans": [
+      "扩展模块"
+    ],
+    "usphone": "ɪkˈspænʃn ˈmɑːdʒuːl",
+    "ukphone": "ɪkˈspænʃən ˈmɒdjuːl"
+  },
+  {
+    "name": "on-delay timer",
+    "trans": [
+      "接通延时定时器"
+    ],
+    "usphone": "ˈɑːndɪˌleɪ ˈtaɪmər",
+    "ukphone": "ˈɒndɪˌleɪ ˈtaɪmə"
+  },
+  {
+    "name": "latch",
+    "trans": [
+      "v. 锁存，保持"
+    ],
+    "usphone": "lætʃ",
+    "ukphone": "lætʃ"
+  },
+  {
+    "name": "set point",
+    "trans": [
+      "设定值，给定值"
+    ],
+    "usphone": "ˈset ˈpɔɪnt",
+    "ukphone": "ˈset ˈpɔɪnt"
+  },
+  {
+    "name": "human-machine interface",
+    "trans": [
+      "人机界面"
+    ],
+    "usphone": "ˌhjuːmənməˈʃiːn ˈɪntərfeɪs",
+    "ukphone": "ˌhjuːmənməˈʃiːn ˈɪntəfeɪs"
+  },
+  {
+    "name": "fieldbus",
+    "trans": [
+      "n. 现场总线"
+    ],
+    "usphone": "ˈfiːldbʌs",
+    "ukphone": "ˈfiːldbʌs"
+  },
+  {
+    "name": "node address",
+    "trans": [
+      "站地址，节点地址"
+    ],
+    "usphone": "ˈnoʊd əˈdres",
+    "ukphone": "ˈnəʊd əˈdres"
+  },
+  {
+    "name": "baud rate",
+    "trans": [
+      "波特率"
+    ],
+    "usphone": "ˈbɔːd ˈreɪt",
+    "ukphone": "ˈbɔːd ˈreɪt"
+  },
+  {
+    "name": "terminating resistor",
+    "trans": [
+      "终端电阻"
+    ],
+    "usphone": "ˈtɜːrmɪneɪtɪŋ rɪˈzɪstər",
+    "ukphone": "ˈtɜːmɪneɪtɪŋ rɪˈzɪstə"
+  },
+  {
+    "name": "force",
+    "trans": [
+      "v. 强制（输入输出点）"
+    ],
+    "usphone": "fɔːrs",
+    "ukphone": "fɔːs"
+  },
+  {
+    "name": "download",
+    "trans": [
+      "v. 下载（程序到控制器）"
+    ],
+    "usphone": "ˌdaʊnˈloʊd",
+    "ukphone": "ˌdaʊnˈləʊd"
+  },
+  {
+    "name": "emergency stop",
+    "trans": [
+      "急停；急停按钮"
+    ],
+    "usphone": "ɪˈmɜːrdʒənsi ˈstɑːp",
+    "ukphone": "ɪˈmɜːdʒənsi ˈstɒp"
+  },
+  {
+    "name": "safety relay",
+    "trans": [
+      "安全继电器"
+    ],
+    "usphone": "ˈseɪfti ˈriːleɪ",
+    "ukphone": "ˈseɪfti ˈriːleɪ"
+  },
+  {
+    "name": "light curtain",
+    "trans": [
+      "安全光幕，光栅"
+    ],
+    "usphone": "ˈlaɪt ˈkɜːrtn",
+    "ukphone": "ˈlaɪt ˈkɜːtən"
+  },
+  {
+    "name": "transmitter",
+    "trans": [
+      "n. 变送器"
+    ],
+    "usphone": "trænzˈmɪtər",
+    "ukphone": "trænzˈmɪtə"
+  },
+  {
+    "name": "proximity switch",
+    "trans": [
+      "接近开关"
+    ],
+    "usphone": "prɑːkˈsɪməti ˈswɪtʃ",
+    "ukphone": "prɒkˈsɪməti ˈswɪtʃ"
+  },
+  {
+    "name": "photoelectric sensor",
+    "trans": [
+      "光电传感器"
+    ],
+    "usphone": "ˌfoʊtoʊɪˈlektrɪk ˈsensər",
+    "ukphone": "ˌfəʊtəʊɪˈlektrɪk ˈsensə"
+  },
+  {
+    "name": "inductive sensor",
+    "trans": [
+      "电感式传感器"
+    ],
+    "usphone": "ɪnˈdʌktɪv ˈsensər",
+    "ukphone": "ɪnˈdʌktɪv ˈsensə"
+  },
+  {
+    "name": "capacitive sensor",
+    "trans": [
+      "电容式传感器"
+    ],
+    "usphone": "kəˈpæsɪtɪv ˈsensər",
+    "ukphone": "kəˈpæsɪtɪv ˈsensə"
+  },
+  {
+    "name": "rotary encoder",
+    "trans": [
+      "旋转编码器"
+    ],
+    "usphone": "ˈroʊtəri ɪnˈkoʊdər",
+    "ukphone": "ˈrəʊtəri ɪnˈkəʊdə"
+  },
+  {
+    "name": "load cell",
+    "trans": [
+      "称重传感器"
+    ],
+    "usphone": "ˈloʊd ˈsel",
+    "ukphone": "ˈləʊd ˈsel"
+  },
+  {
+    "name": "strain gauge",
+    "trans": [
+      "应变片"
+    ],
+    "usphone": "ˈstreɪn ˈɡeɪdʒ",
+    "ukphone": "ˈstreɪn ˈɡeɪdʒ"
+  },
+  {
+    "name": "resistance thermometer",
+    "trans": [
+      "热电阻，电阻温度计"
+    ],
+    "usphone": "rɪˈzɪstəns θərˈmɑːmɪtər",
+    "ukphone": "rɪˈzɪstəns θəˈmɒmɪtə"
+  },
+  {
+    "name": "thermocouple",
+    "trans": [
+      "n. 热电偶"
+    ],
+    "usphone": "ˈθɜːrmoʊkʌpl",
+    "ukphone": "ˈθɜːməʊkʌpl"
+  },
+  {
+    "name": "cold junction compensation",
+    "trans": [
+      "冷端补偿"
+    ],
+    "usphone": "ˈkoʊld ˈdʒʌŋkʃn ˌkɑːmpenˈseɪʃn",
+    "ukphone": "ˈkəʊld ˈdʒʌŋkʃn ˌkɒmpenˈseɪʃn"
+  },
+  {
+    "name": "thermowell",
+    "trans": [
+      "n. 测温保护套管"
+    ],
+    "usphone": "ˈθɜːrmoʊwel",
+    "ukphone": "ˈθɜːməʊwel"
+  },
+  {
+    "name": "pressure switch",
+    "trans": [
+      "压力开关"
+    ],
+    "usphone": "ˈpreʃər ˈswɪtʃ",
+    "ukphone": "ˈpreʃə ˈswɪtʃ"
+  },
+  {
+    "name": "float switch",
+    "trans": [
+      "浮球开关"
+    ],
+    "usphone": "ˈfloʊt ˈswɪtʃ",
+    "ukphone": "ˈfləʊt ˈswɪtʃ"
+  },
+  {
+    "name": "level gauge",
+    "trans": [
+      "液位计"
+    ],
+    "usphone": "ˈlevl ˈɡeɪdʒ",
+    "ukphone": "ˈlevl ˈɡeɪdʒ"
+  },
+  {
+    "name": "flow meter",
+    "trans": [
+      "流量计"
+    ],
+    "usphone": "ˈfloʊ ˈmiːtər",
+    "ukphone": "ˈfləʊ ˈmiːtə"
+  },
+  {
+    "name": "differential pressure",
+    "trans": [
+      "差压，压差"
+    ],
+    "usphone": "ˌdɪfəˈrenʃl ˈpreʃər",
+    "ukphone": "ˌdɪfəˈrenʃl ˈpreʃə"
+  },
+  {
+    "name": "current loop",
+    "trans": [
+      "电流环，电流回路"
+    ],
+    "usphone": "ˈkɜːrənt ˈluːp",
+    "ukphone": "ˈkʌrənt ˈluːp"
+  },
+  {
+    "name": "two-wire transmitter",
+    "trans": [
+      "两线制变送器"
+    ],
+    "usphone": "ˌtuːˈwaɪər trænzˈmɪtər",
+    "ukphone": "ˌtuːˈwaɪə trænzˈmɪtə"
+  },
+  {
+    "name": "full scale",
+    "trans": [
+      "满量程，满度"
+    ],
+    "usphone": "ˈfʊl ˈskeɪl",
+    "ukphone": "ˈfʊl ˈskeɪl"
+  },
+  {
+    "name": "zero drift",
+    "trans": [
+      "零点漂移"
+    ],
+    "usphone": "ˈzɪroʊ ˈdrɪft",
+    "ukphone": "ˈzɪərəʊ ˈdrɪft"
+  },
+  {
+    "name": "span adjustment",
+    "trans": [
+      "量程调整"
+    ],
+    "usphone": "ˈspæn əˈdʒʌstmənt",
+    "ukphone": "ˈspæn əˈdʒʌstmənt"
+  },
+  {
+    "name": "control loop",
+    "trans": [
+      "控制回路（调节回路）"
+    ],
+    "usphone": "kənˈtroʊl ˈluːp",
+    "ukphone": "kənˈtrəʊl ˈluːp"
+  },
+  {
+    "name": "closed-loop control",
+    "trans": [
+      "闭环控制"
+    ],
+    "usphone": "ˌkloʊzdˈluːp kənˈtroʊl",
+    "ukphone": "ˌkləʊzdˈluːp kənˈtrəʊl"
+  },
+  {
+    "name": "process variable",
+    "trans": [
+      "过程变量，测量值"
+    ],
+    "usphone": "ˈprɑːses ˈveriəbl",
+    "ukphone": "ˈprəʊses ˈveəriəbl"
+  },
+  {
+    "name": "overshoot",
+    "trans": [
+      "n. 超调（冲过设定值）"
+    ],
+    "usphone": "ˈoʊvərʃuːt",
+    "ukphone": "ˈəʊvəʃuːt"
+  },
+  {
+    "name": "proportional gain",
+    "trans": [
+      "比例增益"
+    ],
+    "usphone": "prəˈpɔːrʃənl ˈɡeɪn",
+    "ukphone": "prəˈpɔːʃənl ˈɡeɪn"
+  },
+  {
+    "name": "integral time",
+    "trans": [
+      "积分时间"
+    ],
+    "usphone": "ˈɪntɪɡrəl ˈtaɪm",
+    "ukphone": "ˈɪntɪɡrəl ˈtaɪm"
+  },
+  {
+    "name": "deadband",
+    "trans": [
+      "n. 死区"
+    ],
+    "usphone": "ˈdedbænd",
+    "ukphone": "ˈdedbænd"
+  },
+  {
+    "name": "control valve",
+    "trans": [
+      "调节阀，控制阀"
+    ],
+    "usphone": "kənˈtroʊl ˈvælv",
+    "ukphone": "kənˈtrəʊl ˈvælv"
+  },
+  {
+    "name": "solenoid valve",
+    "trans": [
+      "电磁阀"
+    ],
+    "usphone": "ˈsoʊlənɔɪd ˈvælv",
+    "ukphone": "ˈsəʊlənɔɪd ˈvælv"
+  },
+  {
+    "name": "distributed control system",
+    "trans": [
+      "集散控制系统，分散控制系统"
+    ],
+    "usphone": "dɪˈstrɪbjuːtɪd kənˈtroʊl ˈsɪstəm",
+    "ukphone": "dɪˈstrɪbjuːtɪd kənˈtrəʊl ˈsɪstəm"
+  },
+  {
+    "name": "variable frequency drive",
+    "trans": [
+      "变频器"
+    ],
+    "usphone": "ˈveriəbl ˈfriːkwənsi ˈdraɪv",
+    "ukphone": "ˈveəriəbl ˈfriːkwənsi ˈdraɪv"
+  },
+  {
+    "name": "rectifier",
+    "trans": [
+      "n. 整流器"
+    ],
+    "usphone": "ˈrektɪfaɪər",
+    "ukphone": "ˈrektɪfaɪə"
+  },
+  {
+    "name": "inverter",
+    "trans": [
+      "n. 逆变器"
+    ],
+    "usphone": "ɪnˈvɜːrtər",
+    "ukphone": "ɪnˈvɜːtə"
+  },
+  {
+    "name": "thyristor",
+    "trans": [
+      "n. 晶闸管，可控硅"
+    ],
+    "usphone": "θaɪˈrɪstər",
+    "ukphone": "θaɪˈrɪstə"
+  },
+  {
+    "name": "insulated-gate bipolar transistor",
+    "trans": [
+      "绝缘栅双极晶体管"
+    ],
+    "usphone": "ˌɪnsəleɪtɪdˈɡeɪt ˌbaɪˈpoʊlər trænˈzɪstər",
+    "ukphone": "ˌɪnsjuleɪtɪdˈɡeɪt baɪˈpəʊlə trænˈzɪstə"
+  },
+  {
+    "name": "gate",
+    "trans": [
+      "n. 门极，栅极"
+    ],
+    "usphone": "ɡeɪt",
+    "ukphone": "ɡeɪt"
+  },
+  {
+    "name": "DC link",
+    "trans": [
+      "直流母线，直流环节"
+    ],
+    "usphone": "ˌdiːˈsiː ˈlɪŋk",
+    "ukphone": "ˌdiːˈsiː ˈlɪŋk"
+  },
+  {
+    "name": "pulse width modulation",
+    "trans": [
+      "脉宽调制"
+    ],
+    "usphone": "ˈpʌls ˈwɪdθ ˌmɑːdʒəˈleɪʃn",
+    "ukphone": "ˈpʌls ˈwɪdθ ˌmɒdjəˈleɪʃn"
+  },
+  {
+    "name": "switching frequency",
+    "trans": [
+      "开关频率"
+    ],
+    "usphone": "ˈswɪtʃɪŋ ˈfriːkwənsi",
+    "ukphone": "ˈswɪtʃɪŋ ˈfriːkwənsi"
+  },
+  {
+    "name": "carrier frequency",
+    "trans": [
+      "载波频率"
+    ],
+    "usphone": "ˈkæriər ˈfriːkwənsi",
+    "ukphone": "ˈkæriə ˈfriːkwənsi"
+  },
+  {
+    "name": "ramp-up time",
+    "trans": [
+      "加速时间"
+    ],
+    "usphone": "ˈræmpʌp ˈtaɪm",
+    "ukphone": "ˈræmpʌp ˈtaɪm"
+  },
+  {
+    "name": "ramp-down time",
+    "trans": [
+      "减速时间"
+    ],
+    "usphone": "ˈræmpdaʊn ˈtaɪm",
+    "ukphone": "ˈræmpdaʊn ˈtaɪm"
+  },
+  {
+    "name": "braking resistor",
+    "trans": [
+      "制动电阻"
+    ],
+    "usphone": "ˈbreɪkɪŋ rɪˈzɪstər",
+    "ukphone": "ˈbreɪkɪŋ rɪˈzɪstə"
+  },
+  {
+    "name": "line reactor",
+    "trans": [
+      "进线电抗器"
+    ],
+    "usphone": "ˈlaɪn riˈæktər",
+    "ukphone": "ˈlaɪn riˈæktə"
+  },
+  {
+    "name": "output filter",
+    "trans": [
+      "输出滤波器"
+    ],
+    "usphone": "ˈaʊtpʊt ˈfɪltər",
+    "ukphone": "ˈaʊtpʊt ˈfɪltə"
+  },
+  {
+    "name": "electromagnetic interference",
+    "trans": [
+      "电磁干扰"
+    ],
+    "usphone": "ɪˌlektroʊmæɡˈnetɪk ˌɪntərˈfɪrəns",
+    "ukphone": "ɪˌlektrəʊmæɡˈnetɪk ˌɪntəˈfɪərəns"
+  },
+  {
+    "name": "vector control",
+    "trans": [
+      "矢量控制"
+    ],
+    "usphone": "ˈvektər kənˈtroʊl",
+    "ukphone": "ˈvektə kənˈtrəʊl"
+  },
+  {
+    "name": "torque boost",
+    "trans": [
+      "转矩提升"
+    ],
+    "usphone": "ˈtɔːrk ˈbuːst",
+    "ukphone": "ˈtɔːk ˈbuːst"
+  },
+  {
+    "name": "base frequency",
+    "trans": [
+      "基本频率，基频"
+    ],
+    "usphone": "ˈbeɪs ˈfriːkwənsi",
+    "ukphone": "ˈbeɪs ˈfriːkwənsi"
+  },
+  {
+    "name": "auto-tuning",
+    "trans": [
+      "n. 自整定，自学习"
+    ],
+    "usphone": "ˈɔːtoʊˌtuːnɪŋ",
+    "ukphone": "ˈɔːtəʊˌtjuːnɪŋ"
+  },
+  {
+    "name": "keypad",
+    "trans": [
+      "n. 操作面板，键盘"
+    ],
+    "usphone": "ˈkiˌpæd",
+    "ukphone": "ˈkiːpæd"
+  },
+  {
+    "name": "overvoltage",
+    "trans": [
+      "n. 过电压"
+    ],
+    "usphone": "ˌoʊvərˈvoʊltɪdʒ",
+    "ukphone": "ˌəʊvəˈvəʊltɪdʒ"
+  },
+  {
+    "name": "undervoltage",
+    "trans": [
+      "n. 欠电压"
+    ],
+    "usphone": "ˌʌndərˈvoʊltɪdʒ",
+    "ukphone": "ˌʌndəˈvəʊltɪdʒ"
+  },
+  {
+    "name": "firing angle",
+    "trans": [
+      "触发角"
+    ],
+    "usphone": "ˈfaɪrɪŋ ˈæŋɡl",
+    "ukphone": "ˈfaɪərɪŋ ˈæŋɡl"
+  },
+  {
+    "name": "solid-state relay",
+    "trans": [
+      "固态继电器"
+    ],
+    "usphone": "ˌsɑːlɪdˈsteɪt ˈriːleɪ",
+    "ukphone": "ˌsɒlɪdˈsteɪt ˈriːleɪ"
+  },
+  {
+    "name": "bypass contactor",
+    "trans": [
+      "旁路接触器"
+    ],
+    "usphone": "ˈbaɪpæs ˈkɑːntæktər",
+    "ukphone": "ˈbaɪpɑːs ˈkɒntæktə"
+  },
+  {
+    "name": "wiring diagram",
+    "trans": [
+      "接线图"
+    ],
+    "usphone": "ˈwaɪərɪŋ ˈdaɪəɡræm",
+    "ukphone": "ˈwaɪərɪŋ ˈdaɪəɡræm"
+  },
+  {
+    "name": "circuit diagram",
+    "trans": [
+      "电路图，原理图"
+    ],
+    "usphone": "ˈsɜːrkɪt ˈdaɪəɡræm",
+    "ukphone": "ˈsɜːkɪt ˈdaɪəɡræm"
+  },
+  {
+    "name": "single-line diagram",
+    "trans": [
+      "单线图，一次系统图"
+    ],
+    "usphone": "ˌsɪŋɡlˈlaɪn ˈdaɪəɡræm",
+    "ukphone": "ˌsɪŋɡlˈlaɪn ˈdaɪəɡræm"
+  },
+  {
+    "name": "layout drawing",
+    "trans": [
+      "布置图"
+    ],
+    "usphone": "ˈleɪaʊt ˈdrɔːɪŋ",
+    "ukphone": "ˈleɪaʊt ˈdrɔːɪŋ"
+  },
+  {
+    "name": "cable schedule",
+    "trans": [
+      "电缆清册，电缆表"
+    ],
+    "usphone": "ˈkeɪbl ˈskedʒuːl",
+    "ukphone": "ˈkeɪbl ˈʃedjuːl"
+  },
+  {
+    "name": "as-built drawing",
+    "trans": [
+      "竣工图"
+    ],
+    "usphone": "ˌæzˈbɪlt ˈdrɔːɪŋ",
+    "ukphone": "ˌæzˈbɪlt ˈdrɔːɪŋ"
+  },
+  {
+    "name": "graphical symbol",
+    "trans": [
+      "图形符号"
+    ],
+    "usphone": "ˈɡræfɪkl ˈsɪmbl",
+    "ukphone": "ˈɡræfɪkl ˈsɪmbl"
+  },
+  {
+    "name": "legend",
+    "trans": [
+      "n. 图例（图纸上的符号说明）"
+    ],
+    "usphone": "ˈledʒənd",
+    "ukphone": "ˈledʒənd"
+  },
+  {
+    "name": "title block",
+    "trans": [
+      "标题栏"
+    ],
+    "usphone": "ˈtaɪtl ˈblɑːk",
+    "ukphone": "ˈtaɪtl ˈblɒk"
+  },
+  {
+    "name": "revision",
+    "trans": [
+      "n. 修订版，版次"
+    ],
+    "usphone": "rɪˈvɪʒn",
+    "ukphone": "rɪˈvɪʒn"
+  },
+  {
+    "name": "colour code",
+    "trans": [
+      "颜色代码，色标"
+    ],
+    "usphone": "ˈkʌlər ˈkoʊd",
+    "ukphone": "ˈkʌlə ˈkəʊd"
+  },
+  {
+    "name": "technical specification",
+    "trans": [
+      "技术规范，技术规格书"
+    ],
+    "usphone": "ˈteknɪkl ˌspesɪfɪˈkeɪʃn",
+    "ukphone": "ˈteknɪkl ˌspesɪfɪˈkeɪʃən"
+  },
+  {
+    "name": "data sheet",
+    "trans": [
+      "数据表，技术参数表"
+    ],
+    "usphone": "ˈdeɪtə ˈʃiːt",
+    "ukphone": "ˈdeɪtə ˈʃiːt"
+  },
+  {
+    "name": "wiring regulations",
+    "trans": [
+      "布线规程，电气安装规范"
+    ],
+    "usphone": "ˈwaɪərɪŋ ˌreɡjəˈleɪʃənz",
+    "ukphone": "ˈwaɪərɪŋ ˌreɡjuˈleɪʃənz"
+  },
+  {
+    "name": "code of practice",
+    "trans": [
+      "实施规程，操作守则"
+    ],
+    "usphone": "ˈkoʊd əv ˈpræktɪs",
+    "ukphone": "ˈkəʊd əv ˈpræktɪs"
+  },
+  {
+    "name": "type test",
+    "trans": [
+      "型式试验"
+    ],
+    "usphone": "ˈtaɪp ˈtest",
+    "ukphone": "ˈtaɪp ˈtest"
+  },
+  {
+    "name": "routine test",
+    "trans": [
+      "出厂试验，例行试验"
+    ],
+    "usphone": "ruːˈtiːn ˈtest",
+    "ukphone": "ruːˈtiːn ˈtest"
+  },
+  {
+    "name": "comply with",
+    "trans": [
+      "符合，遵守（标准）"
+    ],
+    "usphone": "kəmˈplaɪ wɪð",
+    "ukphone": "kəmˈplaɪ wɪð"
+  },
+  {
+    "name": "degree of protection",
+    "trans": [
+      "防护等级（防尘防水）"
+    ],
+    "usphone": "dɪˈɡriː əv prəˈtekʃn",
+    "ukphone": "dɪˈɡriː əv prəˈtekʃn"
+  },
+  {
+    "name": "ambient temperature",
+    "trans": [
+      "环境温度"
+    ],
+    "usphone": "ˈæmbiənt ˈtemprətʃər",
+    "ukphone": "ˈæmbiənt ˈtemprətʃə"
+  },
+  {
+    "name": "tag number",
+    "trans": [
+      "位号，设备编号"
+    ],
+    "usphone": "ˈtæɡ ˈnʌmbər",
+    "ukphone": "ˈtæɡ ˈnʌmbə"
+  },
+  {
+    "name": "DIN rail",
+    "trans": [
+      "标准导轨（装元件用）"
+    ],
+    "usphone": "ˈdɪn ˈreɪl",
+    "ukphone": "ˈdɪn ˈreɪl"
+  },
+  {
+    "name": "electric shock",
+    "trans": [
+      "触电，电击"
+    ],
+    "usphone": "ɪˈlektrɪk ˈʃɑːk",
+    "ukphone": "ɪˈlektrɪk ˈʃɒk"
+  },
+  {
+    "name": "electrocution",
+    "trans": [
+      "n. 触电死亡"
+    ],
+    "usphone": "ɪˌlektrəˈkjuːʃn",
+    "ukphone": "ɪˌlektrəˈkjuːʃn"
+  },
+  {
+    "name": "arc flash",
+    "trans": [
+      "电弧闪爆，电弧闪光"
+    ],
+    "usphone": "ˈɑːrk ˈflæʃ",
+    "ukphone": "ˈɑːk ˈflæʃ"
+  },
+  {
+    "name": "lockout",
+    "trans": [
+      "n. 上锁（防止误送电）"
+    ],
+    "usphone": "ˈlɑːkaʊt",
+    "ukphone": "ˈlɒkaʊt"
+  },
+  {
+    "name": "tagout",
+    "trans": [
+      "n. 挂牌（警示不要合闸）"
+    ],
+    "usphone": "ˈtæɡaʊt",
+    "ukphone": "ˈtæɡaʊt"
+  },
+  {
+    "name": "padlock",
+    "trans": [
+      "n. 挂锁"
+    ],
+    "usphone": "ˈpædlɑːk",
+    "ukphone": "ˈpædlɒk"
+  },
+  {
+    "name": "isolate",
+    "trans": [
+      "v. 隔离，断开电源"
+    ],
+    "usphone": "ˈaɪsəleɪt",
+    "ukphone": "ˈaɪsəleɪt"
+  },
+  {
+    "name": "de-energised",
+    "trans": [
+      "adj. 已停电的，不带电的"
+    ],
+    "usphone": "ˌdiːˈenərdʒaɪzd",
+    "ukphone": "ˌdiːˈenədʒaɪzd"
+  },
+  {
+    "name": "prove dead",
+    "trans": [
+      "验明无电"
+    ],
+    "usphone": "ˈpruːv ˈded",
+    "ukphone": "ˈpruːv ˈded"
+  },
+  {
+    "name": "portable earth",
+    "trans": [
+      "携带型接地线，临时接地线"
+    ],
+    "usphone": "ˈpɔːrtəbl ˈɜːrθ",
+    "ukphone": "ˈpɔːtəbl ˈɜːθ"
+  },
+  {
+    "name": "permit to work",
+    "trans": [
+      "工作票，作业许可证"
+    ],
+    "usphone": "ˈpɜːrmɪt tə ˈwɜːrk",
+    "ukphone": "ˈpɜːmɪt tə ˈwɜːk"
+  },
+  {
+    "name": "qualified person",
+    "trans": [
+      "有资质的人员"
+    ],
+    "usphone": "ˈkwɑːlɪfaɪd ˈpɜːrsn",
+    "ukphone": "ˈkwɒlɪfaɪd ˈpɜːsən"
+  },
+  {
+    "name": "live working",
+    "trans": [
+      "带电作业"
+    ],
+    "usphone": "ˈlaɪv ˈwɜːrkɪŋ",
+    "ukphone": "ˈlaɪv ˈwɜːkɪŋ"
+  },
+  {
+    "name": "stored energy",
+    "trans": [
+      "储存的能量，残余能量"
+    ],
+    "usphone": "ˈstɔːrd ˈenərdʒi",
+    "ukphone": "ˈstɔːd ˈenədʒi"
+  },
+  {
+    "name": "residual voltage",
+    "trans": [
+      "残余电压，残压"
+    ],
+    "usphone": "rɪˈzɪdʒuəl ˈvoʊltɪdʒ",
+    "ukphone": "rɪˈzɪdjuəl ˈvəʊltɪdʒ"
+  },
+  {
+    "name": "insulating gloves",
+    "trans": [
+      "绝缘手套"
+    ],
+    "usphone": "ˈɪnsəleɪtɪŋ ˈɡlʌvz",
+    "ukphone": "ˈɪnsjuleɪtɪŋ ˈɡlʌvz"
+  },
+  {
+    "name": "insulating mat",
+    "trans": [
+      "绝缘垫"
+    ],
+    "usphone": "ˈɪnsəleɪtɪŋ ˈmæt",
+    "ukphone": "ˈɪnsjuleɪtɪŋ ˈmæt"
+  },
+  {
+    "name": "hot stick",
+    "trans": [
+      "绝缘操作杆"
+    ],
+    "usphone": "ˈhɑːt ˈstɪk",
+    "ukphone": "ˈhɒt ˈstɪk"
+  },
+  {
+    "name": "face shield",
+    "trans": [
+      "防护面罩"
+    ],
+    "usphone": "ˈfeɪs ˈʃiːld",
+    "ukphone": "ˈfeɪs ˈʃiːld"
+  },
+  {
+    "name": "arc-rated clothing",
+    "trans": [
+      "防电弧服"
+    ],
+    "usphone": "ˌɑːrkˈreɪtɪd ˈkloʊðɪŋ",
+    "ukphone": "ˌɑːkˈreɪtɪd ˈkləʊðɪŋ"
+  },
+  {
+    "name": "barrier",
+    "trans": [
+      "n. 遮栏，隔板"
+    ],
+    "usphone": "ˈbæriər",
+    "ukphone": "ˈbæriə"
+  },
+  {
+    "name": "electrical fire",
+    "trans": [
+      "电气火灾"
+    ],
+    "usphone": "ɪˈlektrɪkl ˈfaɪər",
+    "ukphone": "ɪˈlektrɪkl ˈfaɪə"
+  },
+  {
+    "name": "commissioning",
+    "trans": [
+      "n. 调试，投运"
+    ],
+    "usphone": "kəˈmɪʃənɪŋ",
+    "ukphone": "kəˈmɪʃənɪŋ"
+  },
+  {
+    "name": "visual inspection",
+    "trans": [
+      "外观检查，目视检查"
+    ],
+    "usphone": "ˈvɪʒuəl ɪnˈspekʃn",
+    "ukphone": "ˈvɪʒuəl ɪnˈspekʃn"
+  },
+  {
+    "name": "acceptance test",
+    "trans": [
+      "验收试验"
+    ],
+    "usphone": "əkˈseptəns ˈtest",
+    "ukphone": "əkˈseptəns ˈtest"
+  },
+  {
+    "name": "factory acceptance test",
+    "trans": [
+      "出厂验收"
+    ],
+    "usphone": "ˈfæktri əkˈseptəns ˈtest",
+    "ukphone": "ˈfæktri əkˈseptəns ˈtest"
+  },
+  {
+    "name": "insulation resistance test",
+    "trans": [
+      "绝缘电阻试验"
+    ],
+    "usphone": "ˌɪnsəˈleɪʃn rɪˈzɪstəns ˈtest",
+    "ukphone": "ˌɪnsjuˈleɪʃn rɪˈzɪstəns ˈtest"
+  },
+  {
+    "name": "withstand voltage test",
+    "trans": [
+      "耐压试验"
+    ],
+    "usphone": "wɪðˈstænd ˈvoʊltɪdʒ ˈtest",
+    "ukphone": "wɪðˈstænd ˈvəʊltɪdʒ ˈtest"
+  },
+  {
+    "name": "partial discharge",
+    "trans": [
+      "局部放电"
+    ],
+    "usphone": "ˈpɑːrʃl ˈdɪstʃɑːrdʒ",
+    "ukphone": "ˈpɑːʃl ˈdɪstʃɑːdʒ"
+  },
+  {
+    "name": "primary injection test",
+    "trans": [
+      "一次通流试验（加大电流）"
+    ],
+    "usphone": "ˈpraɪmeri ɪnˈdʒekʃn ˈtest",
+    "ukphone": "ˈpraɪməri ɪnˈdʒekʃn ˈtest"
+  },
+  {
+    "name": "secondary injection test",
+    "trans": [
+      "二次注入试验"
+    ],
+    "usphone": "ˈsekənderi ɪnˈdʒekʃn ˈtest",
+    "ukphone": "ˈsekəndəri ɪnˈdʒekʃn ˈtest"
+  },
+  {
+    "name": "trial run",
+    "trans": [
+      "试运行"
+    ],
+    "usphone": "ˈtraɪl ˈrʌn",
+    "ukphone": "ˈtraɪəl ˈrʌn"
+  },
+  {
+    "name": "loop check",
+    "trans": [
+      "回路测试（逐个核对信号）"
+    ],
+    "usphone": "ˈluːp ˈtʃek",
+    "ukphone": "ˈluːp ˈtʃek"
+  },
+  {
+    "name": "torque screwdriver",
+    "trans": [
+      "扭力螺丝刀"
+    ],
+    "usphone": "ˈtɔːrk ˈskruːdraɪvər",
+    "ukphone": "ˈtɔːk ˈskruːdraɪvə"
+  },
+  {
+    "name": "retighten",
+    "trans": [
+      "v. 重新拧紧，复紧"
+    ],
+    "usphone": "ˌriːˈtaɪtn",
+    "ukphone": "ˌriːˈtaɪtn"
+  },
+  {
+    "name": "settings",
+    "trans": [
+      "n. 整定值，设置"
+    ],
+    "usphone": "ˈsetɪŋz",
+    "ukphone": "ˈsetɪŋz"
+  },
+  {
+    "name": "handover",
+    "trans": [
+      "n. 移交"
+    ],
+    "usphone": "ˈhændoʊvər",
+    "ukphone": "ˈhændəʊvə"
+  },
+  {
+    "name": "put into service",
+    "trans": [
+      "投入运行"
+    ],
+    "usphone": "ˈpʊt ˈɪntə ˈsɜːrvɪs",
+    "ukphone": "ˈpʊt ˈɪntə ˈsɜːvɪs"
+  },
+  {
+    "name": "direction of rotation",
+    "trans": [
+      "旋转方向，转向"
+    ],
+    "usphone": "dəˈrekʃn əv roʊˈteɪʃn",
+    "ukphone": "dəˈrekʃn əv rəʊˈteɪʃn"
+  },
+  {
+    "name": "punch list",
+    "trans": [
+      "尾项清单，遗留问题清单"
+    ],
+    "usphone": "ˈpʌntʃ ˈlɪst",
+    "ukphone": "ˈpʌntʃ ˈlɪst"
+  },
+  {
+    "name": "scheduled maintenance",
+    "trans": [
+      "计划检修"
+    ],
+    "usphone": "ˈskedʒəld ˈmeɪntənəns",
+    "ukphone": "ˈʃedjuːld ˈmeɪntənəns"
+  },
+  {
+    "name": "shutdown",
+    "trans": [
+      "n. 停机，停产检修"
+    ],
+    "usphone": "ˈʃʌtˌdaʊn",
+    "ukphone": "ˈʃʌtdaʊn"
+  },
+  {
+    "name": "troubleshooting",
+    "trans": [
+      "n. 故障排查"
+    ],
+    "usphone": "ˈtrʌblʃuːtɪŋ",
+    "ukphone": "ˈtrʌblʃuːtɪŋ"
+  },
+  {
+    "name": "short circuit",
+    "trans": [
+      "短路"
+    ],
+    "usphone": "ˈʃɔːrt ˈsɜːrkɪt",
+    "ukphone": "ˈʃɔːt ˈsɜːkɪt"
+  },
+  {
+    "name": "dead short",
+    "trans": [
+      "金属性短路，完全短路"
+    ],
+    "usphone": "ˈded ˈʃɔːrt",
+    "ukphone": "ˈded ˈʃɔːt"
+  },
+  {
+    "name": "loose connection",
+    "trans": [
+      "接触不良，接线松动"
+    ],
+    "usphone": "ˈluːs kəˈnekʃn",
+    "ukphone": "ˈluːs kəˈnekʃn"
+  },
+  {
+    "name": "hot spot",
+    "trans": [
+      "热点，局部过热处"
+    ],
+    "usphone": "ˈhɑːt ˈspɑːt",
+    "ukphone": "ˈhɒt ˈspɒt"
+  },
+  {
+    "name": "arcing",
+    "trans": [
+      "n. 拉弧，打火"
+    ],
+    "usphone": "ˈɑːrkɪŋ",
+    "ukphone": "ˈɑːkɪŋ"
+  },
+  {
+    "name": "insulation breakdown",
+    "trans": [
+      "绝缘击穿"
+    ],
+    "usphone": "ˌɪnsəˈleɪʃn ˈbreɪkdaʊn",
+    "ukphone": "ˌɪnsjuˈleɪʃn ˈbreɪkdaʊn"
+  },
+  {
+    "name": "flashover",
+    "trans": [
+      "n. 闪络（沿表面放电）"
+    ],
+    "usphone": "ˈflæʃoʊvər",
+    "ukphone": "ˈflæʃəʊvə"
+  },
+  {
+    "name": "intermittent fault",
+    "trans": [
+      "间歇性故障，时有时无的故障"
+    ],
+    "usphone": "ˌɪntərˈmɪtənt ˈfɔːlt",
+    "ukphone": "ˌɪntəˈmɪtənt ˈfɔːlt"
+  },
+  {
+    "name": "fault code",
+    "trans": [
+      "故障代码"
+    ],
+    "usphone": "ˈfɔːlt ˈkoʊd",
+    "ukphone": "ˈfɔːlt ˈkəʊd"
+  },
+  {
+    "name": "burn out",
+    "trans": [
+      "烧坏，烧毁"
+    ],
+    "usphone": "ˈbɜːrn ˈaʊt",
+    "ukphone": "ˈbɜːn ˈaʊt"
+  },
+  {
+    "name": "hum",
+    "trans": [
+      "n. 嗡嗡声"
+    ],
+    "usphone": "hʌm",
+    "ukphone": "hʌm"
+  },
+  {
+    "name": "chattering",
+    "trans": [
+      "n. （触点）抖动，反复吸合"
+    ],
+    "usphone": "ˈtʃætərɪŋ",
+    "ukphone": "ˈtʃætərɪŋ"
+  },
+  {
+    "name": "welded contacts",
+    "trans": [
+      "粘连的触头，触头熔焊"
+    ],
+    "usphone": "ˈweldɪd ˈkɑːntækts",
+    "ukphone": "ˈweldɪd ˈkɒntækts"
+  },
+  {
+    "name": "bridge out",
+    "trans": [
+      "短接，跨接（绕过）"
+    ],
+    "usphone": "ˈbrɪdʒ ˈaʊt",
+    "ukphone": "ˈbrɪdʒ ˈaʊt"
+  },
+  {
+    "name": "reset",
+    "trans": [
+      "v. 复位"
+    ],
+    "usphone": "ˌriːˈset",
+    "ukphone": "ˌriːˈset"
+  },
+  {
+    "name": "trace a wire",
+    "trans": [
+      "查线，顺着线查找"
+    ],
+    "usphone": "ˈtreɪs ə ˈwaɪər",
+    "ukphone": "ˈtreɪs ə ˈwaɪə"
+  },
+  {
+    "name": "corroded",
+    "trans": [
+      "adj. 腐蚀的，锈蚀的"
+    ],
+    "usphone": "kəˈroʊdɪd",
+    "ukphone": "kəˈrəʊdɪd"
+  },
+  {
+    "name": "logbook",
+    "trans": [
+      "n. 运行记录本，日志"
+    ],
+    "usphone": "ˈlɔːɡbʊk",
+    "ukphone": "ˈlɒɡbʊk"
+  }
+]

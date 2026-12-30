@@ -1,0 +1,3282 @@
+[
+  {
+    "name": "take a booking",
+    "trans": [
+      "接受预订"
+    ],
+    "usphone": "ˈteɪk ə ˈbʊkɪŋ",
+    "ukphone": "ˈteɪk ə ˈbʊkɪŋ"
+  },
+  {
+    "name": "availability",
+    "trans": [
+      "n. 空房情况；空位情况"
+    ],
+    "usphone": "əˌveɪləˈbɪləti",
+    "ukphone": "əˌveɪləˈbɪləti"
+  },
+  {
+    "name": "guaranteed booking",
+    "trans": [
+      "担保预订（已付款或押卡，房间保留）"
+    ],
+    "usphone": "ˌɡærənˈtiːd ˈbʊkɪŋ",
+    "ukphone": "ˌɡærənˈtiːd ˈbʊkɪŋ"
+  },
+  {
+    "name": "non-guaranteed",
+    "trans": [
+      "adj. 无担保的（过时不到就放掉）"
+    ],
+    "usphone": "ˌnɑːnɡærənˈtiːd",
+    "ukphone": "ˌnɒnɡærənˈtiːd"
+  },
+  {
+    "name": "tentative booking",
+    "trans": [
+      "暂定预订（还没最后确认）"
+    ],
+    "usphone": "ˈtentətɪv ˈbʊkɪŋ",
+    "ukphone": "ˈtentətɪv ˈbʊkɪŋ"
+  },
+  {
+    "name": "hold a room",
+    "trans": [
+      "保留房间"
+    ],
+    "usphone": "ˈhoʊld ə ˈruːm",
+    "ukphone": "ˈhəʊld ə ˈruːm"
+  },
+  {
+    "name": "release",
+    "trans": [
+      "v. 放出（保留的房间或桌位）"
+    ],
+    "usphone": "rɪˈliːs",
+    "ukphone": "rɪˈliːs"
+  },
+  {
+    "name": "prepayment",
+    "trans": [
+      "n. 预付款"
+    ],
+    "usphone": "ˌpriːˈpeɪmənt",
+    "ukphone": "ˌpriːˈpeɪmənt"
+  },
+  {
+    "name": "card on file",
+    "trans": [
+      "系统里留存的银行卡"
+    ],
+    "usphone": "ˈkɑːrd ɑːn ˈfaɪl",
+    "ukphone": "ˈkɑːd ɒn ˈfaɪl"
+  },
+  {
+    "name": "confirmation number",
+    "trans": [
+      "预订确认号"
+    ],
+    "usphone": "ˌkɑːnfərˈmeɪʃn ˈnʌmbər",
+    "ukphone": "ˌkɒnfəˈmeɪʃn ˈnʌmbə"
+  },
+  {
+    "name": "amend a booking",
+    "trans": [
+      "修改预订"
+    ],
+    "usphone": "əˈmend ə ˈbʊkɪŋ",
+    "ukphone": "əˈmend ə ˈbʊkɪŋ"
+  },
+  {
+    "name": "advance deposit",
+    "trans": [
+      "（入住前付的）预付订金"
+    ],
+    "usphone": "ədˈvæns dɪˈpɑːzɪt",
+    "ukphone": "ədˈvɑːns dɪˈpɒzɪt"
+  },
+  {
+    "name": "no-show",
+    "trans": [
+      "n. 订了却没来的客人"
+    ],
+    "usphone": "ˌnoʊˈʃoʊ",
+    "ukphone": "ˌnəʊˈʃəʊ"
+  },
+  {
+    "name": "overbooking",
+    "trans": [
+      "n. 超额预订（接的单比房间多）"
+    ],
+    "usphone": "ˌoʊvərˈbʊkɪŋ",
+    "ukphone": "ˌəʊvəˈbʊkɪŋ"
+  },
+  {
+    "name": "walk a guest",
+    "trans": [
+      "（因满房）把客人转送到别家酒店"
+    ],
+    "usphone": "ˈwɔːk ə ˈɡest",
+    "ukphone": "ˈwɔːk ə ˈɡest"
+  },
+  {
+    "name": "sister hotel",
+    "trans": [
+      "同集团的姐妹酒店"
+    ],
+    "usphone": "ˈsɪstər hoʊˈtel",
+    "ukphone": "ˈsɪstə həʊˈtel"
+  },
+  {
+    "name": "group booking",
+    "trans": [
+      "团队预订"
+    ],
+    "usphone": "ˈɡruːp ˈbʊkɪŋ",
+    "ukphone": "ˈɡruːp ˈbʊkɪŋ"
+  },
+  {
+    "name": "room block",
+    "trans": [
+      "（为团队或活动）预留的一批房"
+    ],
+    "usphone": "ˈruːm ˈblɑːk",
+    "ukphone": "ˈruːm ˈblɒk"
+  },
+  {
+    "name": "rooming list",
+    "trans": [
+      "（团队的）分房名单"
+    ],
+    "usphone": "ˈruːmɪŋ ˈlɪst",
+    "ukphone": "ˈruːmɪŋ ˈlɪst"
+  },
+  {
+    "name": "cut-off date",
+    "trans": [
+      "（团队预留房的）截止日期"
+    ],
+    "usphone": "ˈkʌtɔːf ˈdeɪt",
+    "ukphone": "ˈkʌtɒf ˈdeɪt"
+  },
+  {
+    "name": "lead time",
+    "trans": [
+      "提前预订的天数"
+    ],
+    "usphone": "ˈliːd ˈtaɪm",
+    "ukphone": "ˈliːd ˈtaɪm"
+  },
+  {
+    "name": "special request",
+    "trans": [
+      "特殊要求"
+    ],
+    "usphone": "ˈspeʃl rɪˈkwest",
+    "ukphone": "ˈspeʃl rɪˈkwest"
+  },
+  {
+    "name": "connecting rooms",
+    "trans": [
+      "（中间有门互通的）连通房"
+    ],
+    "usphone": "kəˈnektɪŋ ˈruːmz",
+    "ukphone": "kəˈnektɪŋ ˈruːmz"
+  },
+  {
+    "name": "adjoining rooms",
+    "trans": [
+      "相邻的房间"
+    ],
+    "usphone": "əˈdʒɔɪnɪŋ ˈruːmz",
+    "ukphone": "əˈdʒɔɪnɪŋ ˈruːmz"
+  },
+  {
+    "name": "room only",
+    "trans": [
+      "（房价）只含住宿、不含早餐"
+    ],
+    "usphone": "ˈruːm ˈoʊnli",
+    "ukphone": "ˈruːm ˈəʊnli"
+  },
+  {
+    "name": "half board",
+    "trans": [
+      "半食宿（含早餐加一顿正餐）"
+    ],
+    "usphone": "ˈhæf ˈbɔːrd",
+    "ukphone": "ˈhɑːf ˈbɔːd"
+  },
+  {
+    "name": "full board",
+    "trans": [
+      "全食宿（含一日三餐）"
+    ],
+    "usphone": "ˈfʊl ˈbɔːrd",
+    "ukphone": "ˈfʊl ˈbɔːd"
+  },
+  {
+    "name": "room status",
+    "trans": [
+      "房态"
+    ],
+    "usphone": "ˈruːm ˈsteɪtəs",
+    "ukphone": "ˈruːm ˈsteɪtəs"
+  },
+  {
+    "name": "vacant and ready",
+    "trans": [
+      "空房可售（已打扫并检查过）"
+    ],
+    "usphone": "ˈveɪkənt ən ˈredi",
+    "ukphone": "ˈveɪkənt ən ˈredi"
+  },
+  {
+    "name": "vacant dirty",
+    "trans": [
+      "空脏房（客人走了还没打扫）"
+    ],
+    "usphone": "ˈveɪkənt ˈdɜːrti",
+    "ukphone": "ˈveɪkənt ˈdɜːti"
+  },
+  {
+    "name": "occupied",
+    "trans": [
+      "adj. （房间）有人住的"
+    ],
+    "usphone": "ˈɑːkjupaɪd",
+    "ukphone": "ˈɒkjupaɪd"
+  },
+  {
+    "name": "stayover",
+    "trans": [
+      "n. 续住房，续住客人"
+    ],
+    "usphone": "ˈsteɪoʊvər",
+    "ukphone": "ˈsteɪəʊvə"
+  },
+  {
+    "name": "due out",
+    "trans": [
+      "（房间）今天预计退房的"
+    ],
+    "usphone": "ˈduː ˈaʊt",
+    "ukphone": "ˈdjuː ˈaʊt"
+  },
+  {
+    "name": "sleep out",
+    "trans": [
+      "外宿（开了房，人没回来睡）"
+    ],
+    "usphone": "ˈsliːp ˈaʊt",
+    "ukphone": "ˈsliːp ˈaʊt"
+  },
+  {
+    "name": "skipper",
+    "trans": [
+      "n. 逃账的客人"
+    ],
+    "usphone": "ˈskɪpər",
+    "ukphone": "ˈskɪpə"
+  },
+  {
+    "name": "out of order",
+    "trans": [
+      "（房间）待修停用，不能卖"
+    ],
+    "usphone": "ˈaʊt əv ˈɔːrdər",
+    "ukphone": "ˈaʊt əv ˈɔːdə"
+  },
+  {
+    "name": "back in service",
+    "trans": [
+      "（房间、设备）恢复使用"
+    ],
+    "usphone": "ˈbæk ɪn ˈsɜːrvɪs",
+    "ukphone": "ˈbæk ɪn ˈsɜːvɪs"
+  },
+  {
+    "name": "status discrepancy",
+    "trans": [
+      "房态不符（前台和客房部的记录不一致）"
+    ],
+    "usphone": "ˈsteɪtəs dɪˈskrepənsi",
+    "ukphone": "ˈsteɪtəs dɪˈskrepənsi"
+  },
+  {
+    "name": "back-to-back",
+    "trans": [
+      "adj. 前客走后客到、中间不空房的"
+    ],
+    "usphone": "ˌbæktəˈbæk",
+    "ukphone": "ˌbæktəˈbæk"
+  },
+  {
+    "name": "house count",
+    "trans": [
+      "在店客人总数"
+    ],
+    "usphone": "ˈhaʊs ˈkaʊnt",
+    "ukphone": "ˈhaʊs ˈkaʊnt"
+  },
+  {
+    "name": "arrivals list",
+    "trans": [
+      "当日抵店客人名单"
+    ],
+    "usphone": "əˈraɪvlz ˈlɪst",
+    "ukphone": "əˈraɪvlz ˈlɪst"
+  },
+  {
+    "name": "expected arrival",
+    "trans": [
+      "预计抵店的客人"
+    ],
+    "usphone": "ɪkˈspektɪd əˈraɪvl",
+    "ukphone": "ɪkˈspektɪd əˈraɪvl"
+  },
+  {
+    "name": "allocate a room",
+    "trans": [
+      "分配房间"
+    ],
+    "usphone": "ˈæləkeɪt ə ˈruːm",
+    "ukphone": "ˈæləkeɪt ə ˈruːm"
+  },
+  {
+    "name": "run of house",
+    "trans": [
+      "不指定房型（由酒店安排）"
+    ],
+    "usphone": "ˈrʌn əv ˈhaʊs",
+    "ukphone": "ˈrʌn əv ˈhaʊs"
+  },
+  {
+    "name": "guest profile",
+    "trans": [
+      "客史档案"
+    ],
+    "usphone": "ˈɡest ˈproʊfaɪl",
+    "ukphone": "ˈɡest ˈprəʊfaɪl"
+  },
+  {
+    "name": "property management system",
+    "trans": [
+      "酒店管理系统"
+    ],
+    "usphone": "ˈprɑːpərti ˈmænɪdʒmənt ˈsɪstəm",
+    "ukphone": "ˈprɒpəti ˈmænɪdʒmənt ˈsɪstəm"
+  },
+  {
+    "name": "night audit",
+    "trans": [
+      "夜审（夜里核对当天账目）"
+    ],
+    "usphone": "ˈnaɪt ˈɔːdɪt",
+    "ukphone": "ˈnaɪt ˈɔːdɪt"
+  },
+  {
+    "name": "night auditor",
+    "trans": [
+      "夜审员"
+    ],
+    "usphone": "ˈnaɪt ˈɔːdɪtər",
+    "ukphone": "ˈnaɪt ˈɔːdɪtə"
+  },
+  {
+    "name": "logbook",
+    "trans": [
+      "n. 交接班日志"
+    ],
+    "usphone": "ˈlɔːɡbʊk",
+    "ukphone": "ˈlɒɡbʊk"
+  },
+  {
+    "name": "graveyard shift",
+    "trans": [
+      "大夜班"
+    ],
+    "usphone": "ˈɡreɪvjɑːrd ˈʃɪft",
+    "ukphone": "ˈɡreɪvjɑːd ˈʃɪft"
+  },
+  {
+    "name": "check a guest in",
+    "trans": [
+      "给客人办理入住"
+    ],
+    "usphone": "ˈtʃek ə ˈɡest ˈɪn",
+    "ukphone": "ˈtʃek ə ˈɡest ˈɪn"
+  },
+  {
+    "name": "registration card",
+    "trans": [
+      "入住登记单"
+    ],
+    "usphone": "ˌredʒɪˈstreɪʃn ˈkɑːrd",
+    "ukphone": "ˌredʒɪˈstreɪʃn ˈkɑːd"
+  },
+  {
+    "name": "photo ID",
+    "trans": [
+      "带照片的证件"
+    ],
+    "usphone": "ˈfoʊtoʊ ˌaɪˈdiː",
+    "ukphone": "ˈfəʊtəʊ ˌaɪˈdiː"
+  },
+  {
+    "name": "copy of your passport",
+    "trans": [
+      "您的护照复印件"
+    ],
+    "usphone": "ˈkɑːpi əv jər ˈpæspɔːrt",
+    "ukphone": "ˈkɒpi əv jə ˈpɑːspɔːt"
+  },
+  {
+    "name": "pre-authorise",
+    "trans": [
+      "v. 预授权（冻结一笔钱，不扣款）"
+    ],
+    "usphone": "ˌpriːˈɔːθəraɪz",
+    "ukphone": "ˌpriːˈɔːθəraɪz"
+  },
+  {
+    "name": "decline",
+    "trans": [
+      "v. （银行）拒绝（刷卡）"
+    ],
+    "usphone": "dɪˈklaɪn",
+    "ukphone": "dɪˈklaɪn"
+  },
+  {
+    "name": "under the name of",
+    "trans": [
+      "以……的名字（预订）"
+    ],
+    "usphone": "ˈʌndər ðə ˈneɪm əv",
+    "ukphone": "ˈʌndə ðə ˈneɪm əv"
+  },
+  {
+    "name": "room move",
+    "trans": [
+      "换房"
+    ],
+    "usphone": "ˈruːm ˈmuːv",
+    "ukphone": "ˈruːm ˈmuːv"
+  },
+  {
+    "name": "complimentary upgrade",
+    "trans": [
+      "免费升级"
+    ],
+    "usphone": "ˌkɑːmplɪˈmentri ˈʌpɡreɪd",
+    "ukphone": "ˌkɒmplɪˈmentri ˈʌpɡreɪd"
+  },
+  {
+    "name": "welcome drink",
+    "trans": [
+      "迎宾饮料"
+    ],
+    "usphone": "ˈwelkəm ˈdrɪŋk",
+    "ukphone": "ˈwelkəm ˈdrɪŋk"
+  },
+  {
+    "name": "welcome pack",
+    "trans": [
+      "（房间里的）欢迎礼包"
+    ],
+    "usphone": "ˈwelkəm ˈpæk",
+    "ukphone": "ˈwelkəm ˈpæk"
+  },
+  {
+    "name": "key card sleeve",
+    "trans": [
+      "房卡套"
+    ],
+    "usphone": "ˈkiː ˈkɑːrd ˈsliːv",
+    "ukphone": "ˈkiː ˈkɑːd ˈsliːv"
+  },
+  {
+    "name": "tap your card",
+    "trans": [
+      "刷一下房卡"
+    ],
+    "usphone": "ˈtæp jər ˈkɑːrd",
+    "ukphone": "ˈtæp jə ˈkɑːd"
+  },
+  {
+    "name": "deactivate",
+    "trans": [
+      "v. 使（房卡）失效"
+    ],
+    "usphone": "ˌdiːˈæktɪveɪt",
+    "ukphone": "ˌdiːˈæktɪveɪt"
+  },
+  {
+    "name": "walk-in guest",
+    "trans": [
+      "没预订直接来的客人"
+    ],
+    "usphone": "ˈwɔːkɪn ˈɡest",
+    "ukphone": "ˈwɔːkɪn ˈɡest"
+  },
+  {
+    "name": "express check-in",
+    "trans": [
+      "快速入住"
+    ],
+    "usphone": "ɪkˈspres ˈtʃekɪn",
+    "ukphone": "ɪkˈspres ˈtʃekɪn"
+  },
+  {
+    "name": "show you to your room",
+    "trans": [
+      "带您去房间"
+    ],
+    "usphone": "ˈʃoʊ ˈjuː tə jər ˈruːm",
+    "ukphone": "ˈʃəʊ ˈjuː tə jə ˈruːm"
+  },
+  {
+    "name": "enjoy your stay",
+    "trans": [
+      "祝您住得愉快"
+    ],
+    "usphone": "ɪnˈdʒɔɪ jər ˈsteɪ",
+    "ukphone": "ɪnˈdʒɔɪ jə ˈsteɪ"
+  },
+  {
+    "name": "check a guest out",
+    "trans": [
+      "给客人办理退房"
+    ],
+    "usphone": "ˈtʃek ə ˈɡest ˈaʊt",
+    "ukphone": "ˈtʃek ə ˈɡest ˈaʊt"
+  },
+  {
+    "name": "guest folio",
+    "trans": [
+      "客人账单（住店期间的总账）"
+    ],
+    "usphone": "ˈɡest ˈfoʊlioʊ",
+    "ukphone": "ˈɡest ˈfəʊliəʊ"
+  },
+  {
+    "name": "settle the bill",
+    "trans": [
+      "结清账单"
+    ],
+    "usphone": "ˈsetl ðə ˈbɪl",
+    "ukphone": "ˈsetl ðə ˈbɪl"
+  },
+  {
+    "name": "charge to the room",
+    "trans": [
+      "记在房账上"
+    ],
+    "usphone": "ˈtʃɑːrdʒ tə ðə ˈruːm",
+    "ukphone": "ˈtʃɑːdʒ tə ðə ˈruːm"
+  },
+  {
+    "name": "minibar charge",
+    "trans": [
+      "迷你吧消费"
+    ],
+    "usphone": "ˈmɪnibɑːr ˈtʃɑːrdʒ",
+    "ukphone": "ˈmɪnibɑː ˈtʃɑːdʒ"
+  },
+  {
+    "name": "post a charge",
+    "trans": [
+      "（在系统里）记一笔账"
+    ],
+    "usphone": "ˈpoʊst ə ˈtʃɑːrdʒ",
+    "ukphone": "ˈpəʊst ə ˈtʃɑːdʒ"
+  },
+  {
+    "name": "late charge",
+    "trans": [
+      "（离店后才录入的）迟到账"
+    ],
+    "usphone": "ˈleɪt ˈtʃɑːrdʒ",
+    "ukphone": "ˈleɪt ˈtʃɑːdʒ"
+  },
+  {
+    "name": "disputed charge",
+    "trans": [
+      "客人有异议的收费"
+    ],
+    "usphone": "dɪˈspjuːtɪd ˈtʃɑːrdʒ",
+    "ukphone": "dɪˈspjuːtɪd ˈtʃɑːdʒ"
+  },
+  {
+    "name": "split folio",
+    "trans": [
+      "分开的账单"
+    ],
+    "usphone": "ˈsplɪt ˈfoʊlioʊ",
+    "ukphone": "ˈsplɪt ˈfəʊliəʊ"
+  },
+  {
+    "name": "city ledger",
+    "trans": [
+      "（公司等离店后付款的）外客挂账"
+    ],
+    "usphone": "ˈsɪti ˈledʒər",
+    "ukphone": "ˈsɪti ˈledʒə"
+  },
+  {
+    "name": "direct billing",
+    "trans": [
+      "（向公司）直接寄账单收款"
+    ],
+    "usphone": "dəˈrekt ˈbɪlɪŋ",
+    "ukphone": "dəˈrekt ˈbɪlɪŋ"
+  },
+  {
+    "name": "tax invoice",
+    "trans": [
+      "税务发票"
+    ],
+    "usphone": "ˈtæks ˈɪnvɔɪs",
+    "ukphone": "ˈtæks ˈɪnvɔɪs"
+  },
+  {
+    "name": "release the hold",
+    "trans": [
+      "解除（卡上的）冻结"
+    ],
+    "usphone": "rɪˈliːs ðə ˈhoʊld",
+    "ukphone": "rɪˈliːs ðə ˈhəʊld"
+  },
+  {
+    "name": "petty cash",
+    "trans": [
+      "备用金，小额现金（前台用）"
+    ],
+    "usphone": "ˈpeti ˈkæʃ",
+    "ukphone": "ˈpeti ˈkæʃ"
+  },
+  {
+    "name": "cash float",
+    "trans": [
+      "（开班时抽屉里的）找零底款"
+    ],
+    "usphone": "ˈkæʃ ˈfloʊt",
+    "ukphone": "ˈkæʃ ˈfləʊt"
+  },
+  {
+    "name": "till",
+    "trans": [
+      "n. 收银机，收银抽屉"
+    ],
+    "usphone": "tɪl",
+    "ukphone": "tɪl"
+  },
+  {
+    "name": "foreign currency exchange",
+    "trans": [
+      "外币兑换"
+    ],
+    "usphone": "ˈfɔːrən ˈkɜːrənsi ɪksˈtʃeɪndʒ",
+    "ukphone": "ˈfɒrən ˈkʌrənsi ɪksˈtʃeɪndʒ"
+  },
+  {
+    "name": "extend a stay",
+    "trans": [
+      "续住，延长入住"
+    ],
+    "usphone": "ɪkˈstend ə ˈsteɪ",
+    "ukphone": "ɪkˈstend ə ˈsteɪ"
+  },
+  {
+    "name": "overstay",
+    "trans": [
+      "v. 超过退房时间（或日期）不走"
+    ],
+    "usphone": "ˌoʊvərˈsteɪ",
+    "ukphone": "ˌəʊvəˈsteɪ"
+  },
+  {
+    "name": "early departure",
+    "trans": [
+      "提前离店"
+    ],
+    "usphone": "ˈɜːrli dɪˈpɑːrtʃər",
+    "ukphone": "ˈɜːli dɪˈpɑːtʃə"
+  },
+  {
+    "name": "have a safe trip",
+    "trans": [
+      "一路平安"
+    ],
+    "usphone": "ˈhæv ə ˈseɪf ˈtrɪp",
+    "ukphone": "ˈhæv ə ˈseɪf ˈtrɪp"
+  },
+  {
+    "name": "bell desk",
+    "trans": [
+      "行李台"
+    ],
+    "usphone": "ˈbel ˈdesk",
+    "ukphone": "ˈbel ˈdesk"
+  },
+  {
+    "name": "bellman",
+    "trans": [
+      "n. 行李员"
+    ],
+    "usphone": "ˈbelmən",
+    "ukphone": "ˈbelmən"
+  },
+  {
+    "name": "luggage trolley",
+    "trans": [
+      "行李推车"
+    ],
+    "usphone": "ˈlʌɡɪdʒ ˈtrɑːli",
+    "ukphone": "ˈlʌɡɪdʒ ˈtrɒli"
+  },
+  {
+    "name": "doorman",
+    "trans": [
+      "n. 门童"
+    ],
+    "usphone": "ˈdɔːrmən",
+    "ukphone": "ˈdɔːmən"
+  },
+  {
+    "name": "store luggage",
+    "trans": [
+      "寄存行李"
+    ],
+    "usphone": "ˈstɔːr ˈlʌɡɪdʒ",
+    "ukphone": "ˈstɔː ˈlʌɡɪdʒ"
+  },
+  {
+    "name": "luggage tag number",
+    "trans": [
+      "行李牌号码"
+    ],
+    "usphone": "ˈlʌɡɪdʒ ˈtæɡ ˈnʌmbər",
+    "ukphone": "ˈlʌɡɪdʒ ˈtæɡ ˈnʌmbə"
+  },
+  {
+    "name": "valet parking",
+    "trans": [
+      "代客泊车"
+    ],
+    "usphone": "ˈvæleɪ ˈpɑːrkɪŋ",
+    "ukphone": "ˈvæleɪ ˈpɑːkɪŋ"
+  },
+  {
+    "name": "flag down",
+    "trans": [
+      "挥手拦（车）"
+    ],
+    "usphone": "ˈflæɡ ˈdaʊn",
+    "ukphone": "ˈflæɡ ˈdaʊn"
+  },
+  {
+    "name": "airport transfer",
+    "trans": [
+      "机场接送"
+    ],
+    "usphone": "ˈerpɔːrt ˈtrænsfɜːr",
+    "ukphone": "ˈeəpɔːt ˈtrænsfɜː"
+  },
+  {
+    "name": "meet and greet",
+    "trans": [
+      "（机场、车站的）接站迎客"
+    ],
+    "usphone": "ˈmiːt ən ˈɡriːt",
+    "ukphone": "ˈmiːt ən ˈɡriːt"
+  },
+  {
+    "name": "name board",
+    "trans": [
+      "接机牌"
+    ],
+    "usphone": "ˈneɪm ˈbɔːrd",
+    "ukphone": "ˈneɪm ˈbɔːd"
+  },
+  {
+    "name": "house car",
+    "trans": [
+      "酒店专车"
+    ],
+    "usphone": "ˈhaʊs ˈkɑːr",
+    "ukphone": "ˈhaʊs ˈkɑː"
+  },
+  {
+    "name": "run an errand",
+    "trans": [
+      "跑腿办事"
+    ],
+    "usphone": "ˈrʌn ən ˈerənd",
+    "ukphone": "ˈrʌn ən ˈerənd"
+  },
+  {
+    "name": "courier",
+    "trans": [
+      "n. 快递员；快递公司（取送包裹）"
+    ],
+    "usphone": "ˈkʊriər",
+    "ukphone": "ˈkʊriə"
+  },
+  {
+    "name": "put you through",
+    "trans": [
+      "（电话）为您接通"
+    ],
+    "usphone": "ˈpʊt ˈjuː ˈθruː",
+    "ukphone": "ˈpʊt ˈjuː ˈθruː"
+  },
+  {
+    "name": "switchboard",
+    "trans": [
+      "n. 电话总机（前台转接电话）"
+    ],
+    "usphone": "ˈswɪtʃbɔːrd",
+    "ukphone": "ˈswɪtʃbɔːd"
+  },
+  {
+    "name": "pillow menu",
+    "trans": [
+      "枕头菜单（可选不同枕头）"
+    ],
+    "usphone": "ˈpɪloʊ ˈmenjuː",
+    "ukphone": "ˈpɪləʊ ˈmenjuː"
+  },
+  {
+    "name": "make up a room",
+    "trans": [
+      "打扫整理客房"
+    ],
+    "usphone": "ˈmeɪk ˈʌp ə ˈruːm",
+    "ukphone": "ˈmeɪk ˈʌp ə ˈruːm"
+  },
+  {
+    "name": "turndown service",
+    "trans": [
+      "夜床服务（睡前铺好床、调暗灯）"
+    ],
+    "usphone": "ˈtɜːrndaʊn ˈsɜːrvɪs",
+    "ukphone": "ˈtɜːndaʊn ˈsɜːvɪs"
+  },
+  {
+    "name": "room attendant",
+    "trans": [
+      "客房服务员"
+    ],
+    "usphone": "ˈruːm əˈtendənt",
+    "ukphone": "ˈruːm əˈtendənt"
+  },
+  {
+    "name": "housekeeping trolley",
+    "trans": [
+      "客房工作车"
+    ],
+    "usphone": "ˈhaʊskiːpɪŋ ˈtrɑːli",
+    "ukphone": "ˈhaʊskiːpɪŋ ˈtrɒli"
+  },
+  {
+    "name": "service the room",
+    "trans": [
+      "整理客房（住客房）"
+    ],
+    "usphone": "ˈsɜːrvɪs ðə ˈruːm",
+    "ukphone": "ˈsɜːvɪs ðə ˈruːm"
+  },
+  {
+    "name": "strip the bed",
+    "trans": [
+      "撤下床上用品"
+    ],
+    "usphone": "ˈstrɪp ðə ˈbed",
+    "ukphone": "ˈstrɪp ðə ˈbed"
+  },
+  {
+    "name": "make the bed",
+    "trans": [
+      "铺床"
+    ],
+    "usphone": "ˈmeɪk ðə ˈbed",
+    "ukphone": "ˈmeɪk ðə ˈbed"
+  },
+  {
+    "name": "hospital corner",
+    "trans": [
+      "（床单的）包角，信封角"
+    ],
+    "usphone": "ˈhɑːspɪtl ˈkɔːrnər",
+    "ukphone": "ˈhɒspɪtl ˈkɔːnə"
+  },
+  {
+    "name": "tuck in",
+    "trans": [
+      "把（床单边）塞进床垫下"
+    ],
+    "usphone": "ˈtʌk ˈɪn",
+    "ukphone": "ˈtʌk ˈɪn"
+  },
+  {
+    "name": "plump the pillows",
+    "trans": [
+      "拍松枕头"
+    ],
+    "usphone": "ˈplʌmp ðə ˈpɪloʊz",
+    "ukphone": "ˈplʌmp ðə ˈpɪləʊz"
+  },
+  {
+    "name": "vacuum",
+    "trans": [
+      "v. 用吸尘器吸"
+    ],
+    "usphone": "ˈvækjuːm",
+    "ukphone": "ˈvækjuːm"
+  },
+  {
+    "name": "mop",
+    "trans": [
+      "v. 用拖把拖（地）"
+    ],
+    "usphone": "mɑːp",
+    "ukphone": "mɒp"
+  },
+  {
+    "name": "dust",
+    "trans": [
+      "v. 擦灰，掸灰"
+    ],
+    "usphone": "dʌst",
+    "ukphone": "dʌst"
+  },
+  {
+    "name": "wipe down",
+    "trans": [
+      "（把表面）擦一遍"
+    ],
+    "usphone": "ˈwaɪp ˈdaʊn",
+    "ukphone": "ˈwaɪp ˈdaʊn"
+  },
+  {
+    "name": "scrub",
+    "trans": [
+      "v. 用力刷洗"
+    ],
+    "usphone": "skrʌb",
+    "ukphone": "skrʌb"
+  },
+  {
+    "name": "disinfect",
+    "trans": [
+      "v. 消毒（客房清洁）"
+    ],
+    "usphone": "ˌdɪsɪnˈfekt",
+    "ukphone": "ˌdɪsɪnˈfekt"
+  },
+  {
+    "name": "descale",
+    "trans": [
+      "v. 除水垢"
+    ],
+    "usphone": "ˌdiːˈskeɪl",
+    "ukphone": "ˌdiːˈskeɪl"
+  },
+  {
+    "name": "limescale",
+    "trans": [
+      "n. 水垢"
+    ],
+    "usphone": "ˈlaɪmskeɪl",
+    "ukphone": "ˈlaɪmskeɪl"
+  },
+  {
+    "name": "mould",
+    "trans": [
+      "n. 霉，霉斑"
+    ],
+    "usphone": "moʊld",
+    "ukphone": "məʊld"
+  },
+  {
+    "name": "stain",
+    "trans": [
+      "n. 污渍"
+    ],
+    "usphone": "steɪn",
+    "ukphone": "steɪn"
+  },
+  {
+    "name": "spotless",
+    "trans": [
+      "adj. 一尘不染的"
+    ],
+    "usphone": "ˈspɑːtləs",
+    "ukphone": "ˈspɒtləs"
+  },
+  {
+    "name": "streak",
+    "trans": [
+      "n. （擦过留下的）水痕、道子"
+    ],
+    "usphone": "striːk",
+    "ukphone": "striːk"
+  },
+  {
+    "name": "air out",
+    "trans": [
+      "给（房间）通风"
+    ],
+    "usphone": "ˈer ˈaʊt",
+    "ukphone": "ˈeə ˈaʊt"
+  },
+  {
+    "name": "empty the bin",
+    "trans": [
+      "倒垃圾桶"
+    ],
+    "usphone": "ˈempti ðə ˈbɪn",
+    "ukphone": "ˈempti ðə ˈbɪn"
+  },
+  {
+    "name": "deep clean",
+    "trans": [
+      "彻底清洁，大清洁"
+    ],
+    "usphone": "ˈdiːp ˈkliːn",
+    "ukphone": "ˈdiːp ˈkliːn"
+  },
+  {
+    "name": "room inspection",
+    "trans": [
+      "查房"
+    ],
+    "usphone": "ˈruːm ɪnˈspekʃn",
+    "ukphone": "ˈruːm ɪnˈspekʃn"
+  },
+  {
+    "name": "touch up",
+    "trans": [
+      "（对小地方）再收拾一下"
+    ],
+    "usphone": "ˈtʌtʃ ˈʌp",
+    "ukphone": "ˈtʌtʃ ˈʌp"
+  },
+  {
+    "name": "public area",
+    "trans": [
+      "（大堂等）公共区域"
+    ],
+    "usphone": "ˈpʌblɪk ˈeriə",
+    "ukphone": "ˈpʌblɪk ˈeəriə"
+  },
+  {
+    "name": "rush room",
+    "trans": [
+      "赶房（客人在等，优先打扫）"
+    ],
+    "usphone": "ˈrʌʃ ˈruːm",
+    "ukphone": "ˈrʌʃ ˈruːm"
+  },
+  {
+    "name": "cleaning caddy",
+    "trans": [
+      "清洁用品提篮"
+    ],
+    "usphone": "ˈkliːnɪŋ ˈkædi",
+    "ukphone": "ˈkliːnɪŋ ˈkædi"
+  },
+  {
+    "name": "linen",
+    "trans": [
+      "n. 布草（床单、毛巾、桌布等）"
+    ],
+    "usphone": "ˈlɪnɪn",
+    "ukphone": "ˈlɪnɪn"
+  },
+  {
+    "name": "linen room",
+    "trans": [
+      "布草房"
+    ],
+    "usphone": "ˈlɪnɪn ˈruːm",
+    "ukphone": "ˈlɪnɪn ˈruːm"
+  },
+  {
+    "name": "linen chute",
+    "trans": [
+      "布草井（把脏布草送到楼下的管道）"
+    ],
+    "usphone": "ˈlɪnɪn ˈʃuːt",
+    "ukphone": "ˈlɪnɪn ˈʃuːt"
+  },
+  {
+    "name": "par stock",
+    "trans": [
+      "标准库存量"
+    ],
+    "usphone": "ˈpɑːr ˈstɑːk",
+    "ukphone": "ˈpɑː ˈstɒk"
+  },
+  {
+    "name": "restock",
+    "trans": [
+      "v. 补充（用品）"
+    ],
+    "usphone": "ˌriːˈstɑːk",
+    "ukphone": "ˌriːˈstɒk"
+  },
+  {
+    "name": "run low on",
+    "trans": [
+      "快用完，剩得不多"
+    ],
+    "usphone": "ˈrʌn ˈloʊ ˈɑːn",
+    "ukphone": "ˈrʌn ˈləʊ ˈɒn"
+  },
+  {
+    "name": "guest supplies",
+    "trans": [
+      "客用品（牙具、拖鞋等）"
+    ],
+    "usphone": "ˈɡest səˈplaɪz",
+    "ukphone": "ˈɡest səˈplaɪz"
+  },
+  {
+    "name": "fitted sheet",
+    "trans": [
+      "床笠（四角有松紧带的床单）"
+    ],
+    "usphone": "ˈfɪtɪd ˈʃiːt",
+    "ukphone": "ˈfɪtɪd ˈʃiːt"
+  },
+  {
+    "name": "flat sheet",
+    "trans": [
+      "平床单"
+    ],
+    "usphone": "ˈflæt ˈʃiːt",
+    "ukphone": "ˈflæt ˈʃiːt"
+  },
+  {
+    "name": "duvet cover",
+    "trans": [
+      "被套"
+    ],
+    "usphone": "ˈduːveɪ ˈkʌvər",
+    "ukphone": "ˈduːveɪ ˈkʌvə"
+  },
+  {
+    "name": "pillowcase",
+    "trans": [
+      "n. 枕套"
+    ],
+    "usphone": "ˈpɪloʊkeɪs",
+    "ukphone": "ˈpɪləʊkeɪs"
+  },
+  {
+    "name": "mattress protector",
+    "trans": [
+      "床垫保护垫"
+    ],
+    "usphone": "ˈmætrəs prəˈtektər",
+    "ukphone": "ˈmætrəs prəˈtektə"
+  },
+  {
+    "name": "bed runner",
+    "trans": [
+      "床尾巾"
+    ],
+    "usphone": "ˈbed ˈrʌnər",
+    "ukphone": "ˈbed ˈrʌnə"
+  },
+  {
+    "name": "bath mat",
+    "trans": [
+      "（浴室防滑或吸水的）地巾"
+    ],
+    "usphone": "ˈbæθ ˈmæt",
+    "ukphone": "ˈbɑːθ ˈmæt"
+  },
+  {
+    "name": "face cloth",
+    "trans": [
+      "小方巾，洗脸巾"
+    ],
+    "usphone": "ˈfeɪs ˈklɔːθ",
+    "ukphone": "ˈfeɪs ˈklɒθ"
+  },
+  {
+    "name": "hand towel",
+    "trans": [
+      "擦手巾"
+    ],
+    "usphone": "ˈhænd ˈtaʊəl",
+    "ukphone": "ˈhænd ˈtaʊəl"
+  },
+  {
+    "name": "cot",
+    "trans": [
+      "n. 婴儿床"
+    ],
+    "usphone": "kɑːt",
+    "ukphone": "kɒt"
+  },
+  {
+    "name": "rollaway bed",
+    "trans": [
+      "可推走的折叠加床"
+    ],
+    "usphone": "ˈroʊləweɪ ˈbed",
+    "ukphone": "ˈrəʊləweɪ ˈbed"
+  },
+  {
+    "name": "laundry bag",
+    "trans": [
+      "洗衣袋"
+    ],
+    "usphone": "ˈlɔːndri ˈbæɡ",
+    "ukphone": "ˈlɔːndri ˈbæɡ"
+  },
+  {
+    "name": "laundry list",
+    "trans": [
+      "洗衣单"
+    ],
+    "usphone": "ˈlɔːndri ˈlɪst",
+    "ukphone": "ˈlɔːndri ˈlɪst"
+  },
+  {
+    "name": "dry cleaning",
+    "trans": [
+      "干洗"
+    ],
+    "usphone": "ˈdraɪ ˈkliːnɪŋ",
+    "ukphone": "ˈdraɪ ˈkliːnɪŋ"
+  },
+  {
+    "name": "express laundry",
+    "trans": [
+      "快洗服务"
+    ],
+    "usphone": "ɪkˈspres ˈlɔːndri",
+    "ukphone": "ɪkˈspres ˈlɔːndri"
+  },
+  {
+    "name": "shoe shine",
+    "trans": [
+      "擦鞋服务"
+    ],
+    "usphone": "ˈʃuː ˈʃaɪn",
+    "ukphone": "ˈʃuː ˈʃaɪn"
+  },
+  {
+    "name": "work order",
+    "trans": [
+      "维修单，工单"
+    ],
+    "usphone": "ˈwɜːrk ˈɔːrdər",
+    "ukphone": "ˈwɜːk ˈɔːdə"
+  },
+  {
+    "name": "send someone up",
+    "trans": [
+      "派人上去"
+    ],
+    "usphone": "ˈsend ˈsʌmwʌn ˈʌp",
+    "ukphone": "ˈsend ˈsʌmwʌn ˈʌp"
+  },
+  {
+    "name": "drip",
+    "trans": [
+      "v. 滴水"
+    ],
+    "usphone": "drɪp",
+    "ukphone": "drɪp"
+  },
+  {
+    "name": "clog",
+    "trans": [
+      "v. 堵塞"
+    ],
+    "usphone": "klɑːɡ",
+    "ukphone": "klɒɡ"
+  },
+  {
+    "name": "unblock",
+    "trans": [
+      "v. 疏通"
+    ],
+    "usphone": "ˌʌnˈblɑːk",
+    "ukphone": "ˌʌnˈblɒk"
+  },
+  {
+    "name": "overflow",
+    "trans": [
+      "v. （水）溢出来"
+    ],
+    "usphone": "ˌoʊvərˈfloʊ",
+    "ukphone": "ˌəʊvəˈfləʊ"
+  },
+  {
+    "name": "flush",
+    "trans": [
+      "v. （马桶）冲水"
+    ],
+    "usphone": "flʌʃ",
+    "ukphone": "flʌʃ"
+  },
+  {
+    "name": "water pressure",
+    "trans": [
+      "水压"
+    ],
+    "usphone": "ˈwɔːtər ˈpreʃər",
+    "ukphone": "ˈwɔːtə ˈpreʃə"
+  },
+  {
+    "name": "blow a fuse",
+    "trans": [
+      "烧断保险丝"
+    ],
+    "usphone": "ˈbloʊ ə ˈfjuːz",
+    "ukphone": "ˈbləʊ ə ˈfjuːz"
+  },
+  {
+    "name": "circuit breaker",
+    "trans": [
+      "断路器，空气开关"
+    ],
+    "usphone": "ˈsɜːrkɪt ˈbreɪkər",
+    "ukphone": "ˈsɜːkɪt ˈbreɪkə"
+  },
+  {
+    "name": "flicker",
+    "trans": [
+      "v. （灯）闪烁"
+    ],
+    "usphone": "ˈflɪkər",
+    "ukphone": "ˈflɪkə"
+  },
+  {
+    "name": "stuck",
+    "trans": [
+      "adj. 卡住的，打不开的"
+    ],
+    "usphone": "stʌk",
+    "ukphone": "stʌk"
+  },
+  {
+    "name": "reset",
+    "trans": [
+      "v. 重置，重启"
+    ],
+    "usphone": "ˌriːˈset",
+    "ukphone": "ˌriːˈset"
+  },
+  {
+    "name": "wear and tear",
+    "trans": [
+      "正常磨损"
+    ],
+    "usphone": "ˈwer ən ˈter",
+    "ukphone": "ˈweə ən ˈteə"
+  },
+  {
+    "name": "preventive maintenance",
+    "trans": [
+      "预防性维护（没坏先保养）"
+    ],
+    "usphone": "prɪˈventɪv ˈmeɪntənəns",
+    "ukphone": "prɪˈventɪv ˈmeɪntənəns"
+  },
+  {
+    "name": "pest control",
+    "trans": [
+      "除虫灭鼠"
+    ],
+    "usphone": "ˈpest kənˈtroʊl",
+    "ukphone": "ˈpest kənˈtrəʊl"
+  },
+  {
+    "name": "temporary fix",
+    "trans": [
+      "临时修好，应急处理"
+    ],
+    "usphone": "ˈtempəreri ˈfɪks",
+    "ukphone": "ˈtemprəri ˈfɪks"
+  },
+  {
+    "name": "host stand",
+    "trans": [
+      "领位台"
+    ],
+    "usphone": "ˈhoʊst ˈstænd",
+    "ukphone": "ˈhəʊst ˈstænd"
+  },
+  {
+    "name": "seat a guest",
+    "trans": [
+      "给客人安排座位、带位"
+    ],
+    "usphone": "ˈsiːt ə ˈɡest",
+    "ukphone": "ˈsiːt ə ˈɡest"
+  },
+  {
+    "name": "how many in your party",
+    "trans": [
+      "请问几位"
+    ],
+    "usphone": "ˈhaʊ ˈmeni ɪn jər ˈpɑːrti",
+    "ukphone": "ˈhaʊ ˈmeni ɪn jə ˈpɑːti"
+  },
+  {
+    "name": "right this way",
+    "trans": [
+      "这边请"
+    ],
+    "usphone": "ˈraɪt ˈðɪs ˈweɪ",
+    "ukphone": "ˈraɪt ˈðɪs ˈweɪ"
+  },
+  {
+    "name": "party of four",
+    "trans": [
+      "四人一桌"
+    ],
+    "usphone": "ˈpɑːrti əv ˈfɔːr",
+    "ukphone": "ˈpɑːti əv ˈfɔː"
+  },
+  {
+    "name": "two-top",
+    "trans": [
+      "n. 双人桌"
+    ],
+    "usphone": "ˈtuːtɑːp",
+    "ukphone": "ˈtuːtɒp"
+  },
+  {
+    "name": "high chair",
+    "trans": [
+      "（餐厅的）儿童高脚椅"
+    ],
+    "usphone": "ˈhaɪ ˈtʃer",
+    "ukphone": "ˈhaɪ ˈtʃeə"
+  },
+  {
+    "name": "booster seat",
+    "trans": [
+      "（儿童）加高坐垫"
+    ],
+    "usphone": "ˈbuːstər ˈsiːt",
+    "ukphone": "ˈbuːstə ˈsiːt"
+  },
+  {
+    "name": "private dining room",
+    "trans": [
+      "包间，包厢"
+    ],
+    "usphone": "ˈpraɪvət ˈdaɪnɪŋ ˈruːm",
+    "ukphone": "ˈpraɪvət ˈdaɪnɪŋ ˈruːm"
+  },
+  {
+    "name": "dress code",
+    "trans": [
+      "着装要求（餐厅）"
+    ],
+    "usphone": "ˈdres ˈkoʊd",
+    "ukphone": "ˈdres ˈkəʊd"
+  },
+  {
+    "name": "waitlist",
+    "trans": [
+      "n. 等位名单"
+    ],
+    "usphone": "ˈweɪtlɪst",
+    "ukphone": "ˈweɪtlɪst"
+  },
+  {
+    "name": "wait time",
+    "trans": [
+      "等候时间"
+    ],
+    "usphone": "ˈweɪt ˈtaɪm",
+    "ukphone": "ˈweɪt ˈtaɪm"
+  },
+  {
+    "name": "first come, first served",
+    "trans": [
+      "先到先得"
+    ],
+    "usphone": "ˈfɜːrst ˈkʌm ˈfɜːrst ˈsɜːrvd",
+    "ukphone": "ˈfɜːst ˈkʌm ˈfɜːst ˈsɜːvd"
+  },
+  {
+    "name": "section",
+    "trans": [
+      "n. （每个服务员负责的）区域"
+    ],
+    "usphone": "ˈsekʃn",
+    "ukphone": "ˈsekʃn"
+  },
+  {
+    "name": "floor plan",
+    "trans": [
+      "（餐厅的）桌位图"
+    ],
+    "usphone": "ˈflɔːr ˈplæn",
+    "ukphone": "ˈflɔː ˈplæn"
+  },
+  {
+    "name": "put two tables together",
+    "trans": [
+      "把两张桌子拼起来"
+    ],
+    "usphone": "ˈpʊt ˈtuː ˈteɪblz təˈɡeðər",
+    "ukphone": "ˈpʊt ˈtuː ˈteɪblz təˈɡeðə"
+  },
+  {
+    "name": "grace period",
+    "trans": [
+      "宽限时间（迟到还给留位）"
+    ],
+    "usphone": "ˈɡreɪs ˈpɪriəd",
+    "ukphone": "ˈɡreɪs ˈpɪəriəd"
+  },
+  {
+    "name": "last orders",
+    "trans": [
+      "最后点单时间"
+    ],
+    "usphone": "ˈlæst ˈɔːrdərz",
+    "ukphone": "ˈlɑːst ˈɔːdəz"
+  },
+  {
+    "name": "take your order",
+    "trans": [
+      "为您点单"
+    ],
+    "usphone": "ˈteɪk jər ˈɔːrdər",
+    "ukphone": "ˈteɪk jə ˈɔːdə"
+  },
+  {
+    "name": "start you off with",
+    "trans": [
+      "先给您上（饮料、小食）"
+    ],
+    "usphone": "ˈstɑːrt ˈjuː ˈɔːf wɪð",
+    "ukphone": "ˈstɑːt ˈjuː ˈɒf wɪð"
+  },
+  {
+    "name": "come with a choice of",
+    "trans": [
+      "可以选配（一样）"
+    ],
+    "usphone": "ˈkʌm wɪð ə ˈtʃɔɪs əv",
+    "ukphone": "ˈkʌm wɪð ə ˈtʃɔɪs əv"
+  },
+  {
+    "name": "pair with",
+    "trans": [
+      "（酒和菜）搭配"
+    ],
+    "usphone": "ˈper wɪð",
+    "ukphone": "ˈpeə wɪð"
+  },
+  {
+    "name": "house-made",
+    "trans": [
+      "adj. 本店自制的"
+    ],
+    "usphone": "ˈhaʊsmeɪd",
+    "ukphone": "ˈhaʊsmeɪd"
+  },
+  {
+    "name": "eighty-six",
+    "trans": [
+      "v. （菜）卖完了，停售"
+    ],
+    "usphone": "ˌeɪtiˈsɪks",
+    "ukphone": "ˌeɪtiˈsɪks"
+  },
+  {
+    "name": "repeat the order",
+    "trans": [
+      "复述点单"
+    ],
+    "usphone": "rɪˈpiːt ðə ˈɔːrdər",
+    "ukphone": "rɪˈpiːt ðə ˈɔːdə"
+  },
+  {
+    "name": "order ticket",
+    "trans": [
+      "（送进厨房的）点菜单"
+    ],
+    "usphone": "ˈɔːrdər ˈtɪkɪt",
+    "ukphone": "ˈɔːdə ˈtɪkɪt"
+  },
+  {
+    "name": "modifier",
+    "trans": [
+      "n. （点菜单上的）改动要求"
+    ],
+    "usphone": "ˈmɑːdɪfaɪər",
+    "ukphone": "ˈmɒdɪfaɪə"
+  },
+  {
+    "name": "point of sale",
+    "trans": [
+      "收银点单系统"
+    ],
+    "usphone": "ˈpɔɪnt əv ˈseɪl",
+    "ukphone": "ˈpɔɪnt əv ˈseɪl"
+  },
+  {
+    "name": "suggestive selling",
+    "trans": [
+      "推荐式销售（主动建议加点）"
+    ],
+    "usphone": "səˈdʒestɪv ˈselɪŋ",
+    "ukphone": "səˈdʒestɪv ˈselɪŋ"
+  },
+  {
+    "name": "cover",
+    "trans": [
+      "n. （餐厅的）一位用餐客人"
+    ],
+    "usphone": "ˈkʌvər",
+    "ukphone": "ˈkʌvə"
+  },
+  {
+    "name": "allergy card",
+    "trans": [
+      "过敏提示卡"
+    ],
+    "usphone": "ˈælərdʒi ˈkɑːrd",
+    "ukphone": "ˈælədʒi ˈkɑːd"
+  },
+  {
+    "name": "check with the kitchen",
+    "trans": [
+      "问一下厨房"
+    ],
+    "usphone": "ˈtʃek wɪð ðə ˈkɪtʃɪn",
+    "ukphone": "ˈtʃek wɪð ðə ˈkɪtʃɪn"
+  },
+  {
+    "name": "set lunch",
+    "trans": [
+      "午市套餐"
+    ],
+    "usphone": "ˈset ˈlʌntʃ",
+    "ukphone": "ˈset ˈlʌntʃ"
+  },
+  {
+    "name": "split a dish",
+    "trans": [
+      "两人分一道菜，分盘装"
+    ],
+    "usphone": "ˈsplɪt ə ˈdɪʃ",
+    "ukphone": "ˈsplɪt ə ˈdɪʃ"
+  },
+  {
+    "name": "mise en place",
+    "trans": [
+      "（开餐前的）备料备具"
+    ],
+    "usphone": "ˌmiːz ɑːn ˈplɑːs",
+    "ukphone": "ˌmiːz ɒn ˈplɑːs"
+  },
+  {
+    "name": "lay the table",
+    "trans": [
+      "摆台"
+    ],
+    "usphone": "ˈleɪ ðə ˈteɪbl",
+    "ukphone": "ˈleɪ ðə ˈteɪbl"
+  },
+  {
+    "name": "place setting",
+    "trans": [
+      "一套餐具摆位"
+    ],
+    "usphone": "ˈpleɪs ˈsetɪŋ",
+    "ukphone": "ˈpleɪs ˈsetɪŋ"
+  },
+  {
+    "name": "polish the glasses",
+    "trans": [
+      "擦亮杯子"
+    ],
+    "usphone": "ˈpɑːlɪʃ ðə ˈɡlæsɪz",
+    "ukphone": "ˈpɒlɪʃ ðə ˈɡlɑːsɪz"
+  },
+  {
+    "name": "fire",
+    "trans": [
+      "v. 开始做（某道菜）"
+    ],
+    "usphone": "ˈfaɪər",
+    "ukphone": "ˈfaɪə"
+  },
+  {
+    "name": "on the fly",
+    "trans": [
+      "马上加急（做）"
+    ],
+    "usphone": "ɑːn ðə ˈflaɪ",
+    "ukphone": "ɒn ðə ˈflaɪ"
+  },
+  {
+    "name": "the pass",
+    "trans": [
+      "（厨房的）出菜口"
+    ],
+    "usphone": "ðə ˈpæs",
+    "ukphone": "ðə ˈpɑːs"
+  },
+  {
+    "name": "food runner",
+    "trans": [
+      "传菜员"
+    ],
+    "usphone": "ˈfuːd ˈrʌnər",
+    "ukphone": "ˈfuːd ˈrʌnə"
+  },
+  {
+    "name": "expediter",
+    "trans": [
+      "n. 出菜口的调度员"
+    ],
+    "usphone": "ˈekspədaɪtər",
+    "ukphone": "ˈekspədaɪtə"
+  },
+  {
+    "name": "heat lamp",
+    "trans": [
+      "（菜品）保温灯"
+    ],
+    "usphone": "ˈhiːt ˈlæmp",
+    "ukphone": "ˈhiːt ˈlæmp"
+  },
+  {
+    "name": "be careful, the plate is hot",
+    "trans": [
+      "小心，盘子很烫"
+    ],
+    "usphone": "ˈbiː ˈkerfl ðə ˈpleɪt ˈɪz ˈhɑːt",
+    "ukphone": "ˈbiː ˈkeəfl ðə ˈpleɪt ˈɪz ˈhɒt"
+  },
+  {
+    "name": "who ordered",
+    "trans": [
+      "（这道菜）是哪位点的"
+    ],
+    "usphone": "ˈhuː ˈɔːrdərd",
+    "ukphone": "ˈhuː ˈɔːdəd"
+  },
+  {
+    "name": "check back",
+    "trans": [
+      "（上菜后）回来询问客人是否满意"
+    ],
+    "usphone": "ˈtʃek ˈbæk",
+    "ukphone": "ˈtʃek ˈbæk"
+  },
+  {
+    "name": "is everything all right",
+    "trans": [
+      "一切都还满意吗"
+    ],
+    "usphone": "ˈɪz ˈevriθɪŋ ˈɔːl ˈraɪt",
+    "ukphone": "ˈɪz ˈevriθɪŋ ˈɔːl ˈraɪt"
+  },
+  {
+    "name": "clear the table",
+    "trans": [
+      "收桌，撤盘"
+    ],
+    "usphone": "ˈklɪr ðə ˈteɪbl",
+    "ukphone": "ˈklɪə ðə ˈteɪbl"
+  },
+  {
+    "name": "still working on",
+    "trans": [
+      "还在吃（没吃完）"
+    ],
+    "usphone": "ˈstɪl ˈwɜːrkɪŋ ˈɑːn",
+    "ukphone": "ˈstɪl ˈwɜːkɪŋ ˈɒn"
+  },
+  {
+    "name": "crumb down",
+    "trans": [
+      "（上甜品前）清理桌上的面包屑"
+    ],
+    "usphone": "ˈkrʌm ˈdaʊn",
+    "ukphone": "ˈkrʌm ˈdaʊn"
+  },
+  {
+    "name": "bus the table",
+    "trans": [
+      "收走脏餐具"
+    ],
+    "usphone": "ˈbʌs ðə ˈteɪbl",
+    "ukphone": "ˈbʌs ðə ˈteɪbl"
+  },
+  {
+    "name": "turn a table",
+    "trans": [
+      "（一桌客人走后）翻台"
+    ],
+    "usphone": "ˈtɜːrn ə ˈteɪbl",
+    "ukphone": "ˈtɜːn ə ˈteɪbl"
+  },
+  {
+    "name": "in the weeds",
+    "trans": [
+      "忙不过来，忙得手忙脚乱"
+    ],
+    "usphone": "ɪn ðə ˈwiːdz",
+    "ukphone": "ɪn ðə ˈwiːdz"
+  },
+  {
+    "name": "side work",
+    "trans": [
+      "（开餐前后的）杂活，如折餐巾"
+    ],
+    "usphone": "ˈsaɪd ˈwɜːrk",
+    "ukphone": "ˈsaɪd ˈwɜːk"
+  },
+  {
+    "name": "box up",
+    "trans": [
+      "（剩菜）打包"
+    ],
+    "usphone": "ˈbɑːks ˈʌp",
+    "ukphone": "ˈbɒks ˈʌp"
+  },
+  {
+    "name": "buffet line",
+    "trans": [
+      "自助餐台"
+    ],
+    "usphone": "bəˈfeɪ ˈlaɪn",
+    "ukphone": "ˈbʌfeɪ ˈlaɪn"
+  },
+  {
+    "name": "top up",
+    "trans": [
+      "续，添满（杯子、菜盆）"
+    ],
+    "usphone": "ˈtɑːp ˈʌp",
+    "ukphone": "ˈtɒp ˈʌp"
+  },
+  {
+    "name": "chafing dish",
+    "trans": [
+      "自助餐保温炉"
+    ],
+    "usphone": "ˈtʃeɪfɪŋ ˈdɪʃ",
+    "ukphone": "ˈtʃeɪfɪŋ ˈdɪʃ"
+  },
+  {
+    "name": "serving tongs",
+    "trans": [
+      "分餐夹"
+    ],
+    "usphone": "ˈsɜːrvɪŋ ˈtɑːŋz",
+    "ukphone": "ˈsɜːvɪŋ ˈtɒŋz"
+  },
+  {
+    "name": "service station",
+    "trans": [
+      "（餐厅里放餐具的）工作台"
+    ],
+    "usphone": "ˈsɜːrvɪs ˈsteɪʃn",
+    "ukphone": "ˈsɜːvɪs ˈsteɪʃn"
+  },
+  {
+    "name": "service tray",
+    "trans": [
+      "托盘"
+    ],
+    "usphone": "ˈsɜːrvɪs ˈtreɪ",
+    "ukphone": "ˈsɜːvɪs ˈtreɪ"
+  },
+  {
+    "name": "bring the bill",
+    "trans": [
+      "拿账单来"
+    ],
+    "usphone": "ˈbrɪŋ ðə ˈbɪl",
+    "ukphone": "ˈbrɪŋ ðə ˈbɪl"
+  },
+  {
+    "name": "separate bills",
+    "trans": [
+      "分开的账单（各付各的）"
+    ],
+    "usphone": "ˈseprət ˈbɪlz",
+    "ukphone": "ˈseprət ˈbɪlz"
+  },
+  {
+    "name": "void",
+    "trans": [
+      "v. （在系统里）作废，取消"
+    ],
+    "usphone": "vɔɪd",
+    "ukphone": "vɔɪd"
+  },
+  {
+    "name": "sommelier",
+    "trans": [
+      "n. 侍酒师"
+    ],
+    "usphone": "ˌsʌməlˈjeɪ",
+    "ukphone": "səˈmelieɪ"
+  },
+  {
+    "name": "wine by the glass",
+    "trans": [
+      "单杯卖的葡萄酒"
+    ],
+    "usphone": "ˈwaɪn baɪ ðə ˈɡlæs",
+    "ukphone": "ˈwaɪn baɪ ðə ˈɡlɑːs"
+  },
+  {
+    "name": "present the bottle",
+    "trans": [
+      "（开瓶前）给客人看酒标"
+    ],
+    "usphone": "prɪˈzent ðə ˈbɑːtl",
+    "ukphone": "prɪˈzent ðə ˈbɒtl"
+  },
+  {
+    "name": "uncork",
+    "trans": [
+      "v. 拔出瓶塞，开瓶"
+    ],
+    "usphone": "ˌʌnˈkɔːrk",
+    "ukphone": "ˌʌnˈkɔːk"
+  },
+  {
+    "name": "decant",
+    "trans": [
+      "v. 醒酒，把酒倒进醒酒器"
+    ],
+    "usphone": "dɪˈkænt",
+    "ukphone": "dɪˈkænt"
+  },
+  {
+    "name": "corked",
+    "trans": [
+      "adj. （葡萄酒）有木塞霉味的"
+    ],
+    "usphone": "kɔːrkt",
+    "ukphone": "kɔːkt"
+  },
+  {
+    "name": "full-bodied",
+    "trans": [
+      "adj. （酒）酒体饱满的"
+    ],
+    "usphone": "ˌfʊlˈbɑːdɪd",
+    "ukphone": "ˌfʊlˈbɒdɪd"
+  },
+  {
+    "name": "dry",
+    "trans": [
+      "adj. （酒）干的，不甜的"
+    ],
+    "usphone": "draɪ",
+    "ukphone": "draɪ"
+  },
+  {
+    "name": "stemware",
+    "trans": [
+      "n. 高脚杯（总称）"
+    ],
+    "usphone": "ˈstemwer",
+    "ukphone": "ˈstemweə"
+  },
+  {
+    "name": "tasting note",
+    "trans": [
+      "品酒说明"
+    ],
+    "usphone": "ˈteɪstɪŋ ˈnoʊt",
+    "ukphone": "ˈteɪstɪŋ ˈnəʊt"
+  },
+  {
+    "name": "jigger",
+    "trans": [
+      "n. （调酒用的）量酒器"
+    ],
+    "usphone": "ˈdʒɪɡər",
+    "ukphone": "ˈdʒɪɡə"
+  },
+  {
+    "name": "garnish",
+    "trans": [
+      "n. （杯口或盘边的）装饰"
+    ],
+    "usphone": "ˈɡɑːrnɪʃ",
+    "ukphone": "ˈɡɑːnɪʃ"
+  },
+  {
+    "name": "muddle",
+    "trans": [
+      "v. （调酒时）捣压（薄荷、水果）"
+    ],
+    "usphone": "ˈmʌdl",
+    "ukphone": "ˈmʌdl"
+  },
+  {
+    "name": "ice bucket",
+    "trans": [
+      "冰桶"
+    ],
+    "usphone": "ˈaɪs ˈbʌkɪt",
+    "ukphone": "ˈaɪs ˈbʌkɪt"
+  },
+  {
+    "name": "coaster",
+    "trans": [
+      "n. 杯垫"
+    ],
+    "usphone": "ˈkoʊstər",
+    "ukphone": "ˈkəʊstə"
+  },
+  {
+    "name": "proof of age",
+    "trans": [
+      "年龄证明"
+    ],
+    "usphone": "ˈpruːf əv ˈeɪdʒ",
+    "ukphone": "ˈpruːf əv ˈeɪdʒ"
+  },
+  {
+    "name": "cut someone off",
+    "trans": [
+      "（因喝多了）不再给某人上酒"
+    ],
+    "usphone": "ˈkʌt ˈsʌmwʌn ˈɔːf",
+    "ukphone": "ˈkʌt ˈsʌmwʌn ˈɒf"
+  },
+  {
+    "name": "non-alcoholic",
+    "trans": [
+      "adj. 不含酒精的"
+    ],
+    "usphone": "ˌnɑːnælkəˈhɔːlɪk",
+    "ukphone": "ˌnɒnælkəˈhɒlɪk"
+  },
+  {
+    "name": "bar tab",
+    "trans": [
+      "酒吧挂账"
+    ],
+    "usphone": "ˈbɑːr ˈtæb",
+    "ukphone": "ˈbɑː ˈtæb"
+  },
+  {
+    "name": "function room",
+    "trans": [
+      "（酒店的）宴会厅，活动厅"
+    ],
+    "usphone": "ˈfʌŋkʃn ˈruːm",
+    "ukphone": "ˈfʌŋkʃn ˈruːm"
+  },
+  {
+    "name": "banquet event order",
+    "trans": [
+      "宴会通知单（活动的全部安排）"
+    ],
+    "usphone": "ˈbæŋkwɪt ɪˈvent ˈɔːrdər",
+    "ukphone": "ˈbæŋkwɪt ɪˈvent ˈɔːdə"
+  },
+  {
+    "name": "function sheet",
+    "trans": [
+      "活动通知单"
+    ],
+    "usphone": "ˈfʌŋkʃn ˈʃiːt",
+    "ukphone": "ˈfʌŋkʃn ˈʃiːt"
+  },
+  {
+    "name": "site visit",
+    "trans": [
+      "（客户的）看场地"
+    ],
+    "usphone": "ˈsaɪt ˈvɪzɪt",
+    "ukphone": "ˈsaɪt ˈvɪzɪt"
+  },
+  {
+    "name": "guaranteed number",
+    "trans": [
+      "保底人数"
+    ],
+    "usphone": "ˌɡærənˈtiːd ˈnʌmbər",
+    "ukphone": "ˌɡærənˈtiːd ˈnʌmbə"
+  },
+  {
+    "name": "minimum spend",
+    "trans": [
+      "最低消费"
+    ],
+    "usphone": "ˈmɪnɪməm ˈspend",
+    "ukphone": "ˈmɪnɪməm ˈspend"
+  },
+  {
+    "name": "theatre style",
+    "trans": [
+      "剧院式（只摆椅子、一排排坐）"
+    ],
+    "usphone": "ˈθiːətər ˈstaɪl",
+    "ukphone": "ˈθɪətə ˈstaɪl"
+  },
+  {
+    "name": "classroom style",
+    "trans": [
+      "课桌式（有桌有椅、一排排坐）"
+    ],
+    "usphone": "ˈklæsruːm ˈstaɪl",
+    "ukphone": "ˈklɑːsruːm ˈstaɪl"
+  },
+  {
+    "name": "U-shape",
+    "trans": [
+      "n. 马蹄形摆台（三面坐人）"
+    ],
+    "usphone": "ˈjuːʃeɪp",
+    "ukphone": "ˈjuːʃeɪp"
+  },
+  {
+    "name": "head table",
+    "trans": [
+      "主桌"
+    ],
+    "usphone": "ˈhed ˈteɪbl",
+    "ukphone": "ˈhed ˈteɪbl"
+  },
+  {
+    "name": "seating plan",
+    "trans": [
+      "座位表"
+    ],
+    "usphone": "ˈsiːtɪŋ ˈplæn",
+    "ukphone": "ˈsiːtɪŋ ˈplæn"
+  },
+  {
+    "name": "place card",
+    "trans": [
+      "席位卡，名牌"
+    ],
+    "usphone": "ˈpleɪs ˈkɑːrd",
+    "ukphone": "ˈpleɪs ˈkɑːd"
+  },
+  {
+    "name": "podium",
+    "trans": [
+      "n. 讲台，演讲台"
+    ],
+    "usphone": "ˈpoʊdiəm",
+    "ukphone": "ˈpəʊdiəm"
+  },
+  {
+    "name": "lapel microphone",
+    "trans": [
+      "领夹话筒"
+    ],
+    "usphone": "ləˈpel ˈmaɪkrəfoʊn",
+    "ukphone": "ləˈpel ˈmaɪkrəfəʊn"
+  },
+  {
+    "name": "sound check",
+    "trans": [
+      "试音"
+    ],
+    "usphone": "ˈsaʊnd ˈtʃek",
+    "ukphone": "ˈsaʊnd ˈtʃek"
+  },
+  {
+    "name": "dance floor",
+    "trans": [
+      "舞池"
+    ],
+    "usphone": "ˈdæns ˈflɔːr",
+    "ukphone": "ˈdɑːns ˈflɔː"
+  },
+  {
+    "name": "breakout room",
+    "trans": [
+      "分组讨论室"
+    ],
+    "usphone": "ˈbreɪkaʊt ˈruːm",
+    "ukphone": "ˈbreɪkaʊt ˈruːm"
+  },
+  {
+    "name": "coffee break",
+    "trans": [
+      "茶歇"
+    ],
+    "usphone": "ˈkɔːfi ˈbreɪk",
+    "ukphone": "ˈkɒfi ˈbreɪk"
+  },
+  {
+    "name": "plated dinner",
+    "trans": [
+      "位上晚宴（每人一份分好上桌）"
+    ],
+    "usphone": "ˈpleɪtɪd ˈdɪnər",
+    "ukphone": "ˈpleɪtɪd ˈdɪnə"
+  },
+  {
+    "name": "canape",
+    "trans": [
+      "n. （酒会上一口一个的）小点心"
+    ],
+    "usphone": "ˈkænəpeɪ",
+    "ukphone": "ˈkænəpeɪ"
+  },
+  {
+    "name": "wedding reception",
+    "trans": [
+      "婚宴"
+    ],
+    "usphone": "ˈwedɪŋ rɪˈsepʃn",
+    "ukphone": "ˈwedɪŋ rɪˈsepʃn"
+  },
+  {
+    "name": "set up",
+    "trans": [
+      "布置（场地）"
+    ],
+    "usphone": "ˈset ˈʌp",
+    "ukphone": "ˈset ˈʌp"
+  },
+  {
+    "name": "break down",
+    "trans": [
+      "（活动后）撤场，拆台"
+    ],
+    "usphone": "ˈbreɪk ˈdaʊn",
+    "ukphone": "ˈbreɪk ˈdaʊn"
+  },
+  {
+    "name": "banquet captain",
+    "trans": [
+      "宴会领班"
+    ],
+    "usphone": "ˈbæŋkwɪt ˈkæptɪn",
+    "ukphone": "ˈbæŋkwɪt ˈkæptɪn"
+  },
+  {
+    "name": "outside catering",
+    "trans": [
+      "到店外办的餐饮服务"
+    ],
+    "usphone": "ˌaʊtˈsaɪd ˈkeɪtərɪŋ",
+    "ukphone": "ˌaʊtˈsaɪd ˈkeɪtərɪŋ"
+  },
+  {
+    "name": "occupancy rate",
+    "trans": [
+      "入住率"
+    ],
+    "usphone": "ˈɑːkjəpənsi ˈreɪt",
+    "ukphone": "ˈɒkjəpənsi ˈreɪt"
+  },
+  {
+    "name": "ADR",
+    "trans": [
+      "abbr. 平均每日房价（只算卖出的房）"
+    ],
+    "usphone": "ˌeɪdiːˈɑːr",
+    "ukphone": "ˌeɪdiːˈɑː"
+  },
+  {
+    "name": "RevPAR",
+    "trans": [
+      "abbr. 每间可售房收入（没卖出的也算）"
+    ],
+    "usphone": "ˈrevpɑːr",
+    "ukphone": "ˈrevpɑː"
+  },
+  {
+    "name": "room night",
+    "trans": [
+      "间夜（一间房住一晚）"
+    ],
+    "usphone": "ˈruːm ˈnaɪt",
+    "ukphone": "ˈruːm ˈnaɪt"
+  },
+  {
+    "name": "rack rate",
+    "trans": [
+      "门市价，挂牌价"
+    ],
+    "usphone": "ˈræk ˈreɪt",
+    "ukphone": "ˈræk ˈreɪt"
+  },
+  {
+    "name": "corporate rate",
+    "trans": [
+      "公司协议价"
+    ],
+    "usphone": "ˈkɔːrpərət ˈreɪt",
+    "ukphone": "ˈkɔːpərət ˈreɪt"
+  },
+  {
+    "name": "best available rate",
+    "trans": [
+      "当日最优价"
+    ],
+    "usphone": "ˈbest əˈveɪləbl ˈreɪt",
+    "ukphone": "ˈbest əˈveɪləbl ˈreɪt"
+  },
+  {
+    "name": "package rate",
+    "trans": [
+      "套餐价"
+    ],
+    "usphone": "ˈpækɪdʒ ˈreɪt",
+    "ukphone": "ˈpækɪdʒ ˈreɪt"
+  },
+  {
+    "name": "yield management",
+    "trans": [
+      "收益管理（按需求调价）"
+    ],
+    "usphone": "ˈjiːld ˈmænɪdʒmənt",
+    "ukphone": "ˈjiːld ˈmænɪdʒmənt"
+  },
+  {
+    "name": "online travel agency",
+    "trans": [
+      "在线旅行社（订房平台）"
+    ],
+    "usphone": "ˌɑːnˈlaɪn ˈtrævl ˈeɪdʒənsi",
+    "ukphone": "ˌɒnˈlaɪn ˈtrævl ˈeɪdʒənsi"
+  },
+  {
+    "name": "direct booking",
+    "trans": [
+      "（客人向酒店）直接预订"
+    ],
+    "usphone": "dəˈrekt ˈbʊkɪŋ",
+    "ukphone": "dəˈrekt ˈbʊkɪŋ"
+  },
+  {
+    "name": "rate parity",
+    "trans": [
+      "各渠道价格一致"
+    ],
+    "usphone": "ˈreɪt ˈpærəti",
+    "ukphone": "ˈreɪt ˈpærəti"
+  },
+  {
+    "name": "walk-in rate",
+    "trans": [
+      "散客上门价"
+    ],
+    "usphone": "ˈwɔːkɪn ˈreɪt",
+    "ukphone": "ˈwɔːkɪn ˈreɪt"
+  },
+  {
+    "name": "upsell",
+    "trans": [
+      "v. 向客人推荐更贵的（房型、菜品）"
+    ],
+    "usphone": "ˈʌpsel",
+    "ukphone": "ˈʌpsel"
+  },
+  {
+    "name": "peak season",
+    "trans": [
+      "旺季"
+    ],
+    "usphone": "ˈpiːk ˈsiːzn",
+    "ukphone": "ˈpiːk ˈsiːzn"
+  },
+  {
+    "name": "shoulder season",
+    "trans": [
+      "平季（旺季和淡季之间）"
+    ],
+    "usphone": "ˈʃoʊldər ˈsiːzn",
+    "ukphone": "ˈʃəʊldə ˈsiːzn"
+  },
+  {
+    "name": "low season",
+    "trans": [
+      "淡季"
+    ],
+    "usphone": "ˈloʊ ˈsiːzn",
+    "ukphone": "ˈləʊ ˈsiːzn"
+  },
+  {
+    "name": "length of stay",
+    "trans": [
+      "停留晚数"
+    ],
+    "usphone": "ˈleŋθ əv ˈsteɪ",
+    "ukphone": "ˈleŋθ əv ˈsteɪ"
+  },
+  {
+    "name": "repeat guest",
+    "trans": [
+      "回头客"
+    ],
+    "usphone": "rɪˈpiːt ˈɡest",
+    "ukphone": "rɪˈpiːt ˈɡest"
+  },
+  {
+    "name": "loyalty programme",
+    "trans": [
+      "会员积分计划"
+    ],
+    "usphone": "ˈlɔɪəlti ˈproʊɡræm",
+    "ukphone": "ˈlɔɪəlti ˈprəʊɡræm"
+  },
+  {
+    "name": "comp",
+    "trans": [
+      "v. 免单，免费赠送"
+    ],
+    "usphone": "kɑːmp",
+    "ukphone": "kɒmp"
+  },
+  {
+    "name": "food cost",
+    "trans": [
+      "食材成本"
+    ],
+    "usphone": "ˈfuːd ˈkɔːst",
+    "ukphone": "ˈfuːd ˈkɒst"
+  },
+  {
+    "name": "table turnover",
+    "trans": [
+      "翻台率"
+    ],
+    "usphone": "ˈteɪbl ˈtɜːrnoʊvər",
+    "ukphone": "ˈteɪbl ˈtɜːnəʊvə"
+  },
+  {
+    "name": "stocktake",
+    "trans": [
+      "n. 盘点"
+    ],
+    "usphone": "ˈstɑːkteɪk",
+    "ukphone": "ˈstɒkteɪk"
+  },
+  {
+    "name": "mystery guest",
+    "trans": [
+      "神秘顾客（假扮客人来检查）"
+    ],
+    "usphone": "ˈmɪstəri ˈɡest",
+    "ukphone": "ˈmɪstri ˈɡest"
+  },
+  {
+    "name": "standard operating procedure",
+    "trans": [
+      "标准操作流程"
+    ],
+    "usphone": "ˈstændərd ˈɑːpəreɪtɪŋ prəˈsiːdʒər",
+    "ukphone": "ˈstændəd ˈɒpəreɪtɪŋ prəˈsiːdʒə"
+  },
+  {
+    "name": "guest satisfaction score",
+    "trans": [
+      "客人满意度得分"
+    ],
+    "usphone": "ˈɡest ˌsætɪsˈfækʃn ˈskɔːr",
+    "ukphone": "ˈɡest ˌsætɪsˈfækʃn ˈskɔː"
+  },
+  {
+    "name": "online review",
+    "trans": [
+      "网上评价"
+    ],
+    "usphone": "ˌɑːnˈlaɪn rɪˈvjuː",
+    "ukphone": "ˌɒnˈlaɪn rɪˈvjuː"
+  },
+  {
+    "name": "I do apologise",
+    "trans": [
+      "实在抱歉"
+    ],
+    "usphone": "ˈaɪ ˈduː əˈpɑːlədʒaɪz",
+    "ukphone": "ˈaɪ ˈduː əˈpɒlədʒaɪz"
+  },
+  {
+    "name": "sorry for the inconvenience",
+    "trans": [
+      "给您添麻烦了，很抱歉"
+    ],
+    "usphone": "ˈsɑːri fər ðə ˌɪnkənˈviːniəns",
+    "ukphone": "ˈsɒri fə ðə ˌɪnkənˈviːniəns"
+  },
+  {
+    "name": "sorry to hear that",
+    "trans": [
+      "听您这么说很抱歉"
+    ],
+    "usphone": "ˈsɑːri tə ˈhɪr ˈðæt",
+    "ukphone": "ˈsɒri tə ˈhɪə ˈðæt"
+  },
+  {
+    "name": "look into",
+    "trans": [
+      "调查，了解（情况）"
+    ],
+    "usphone": "ˈlʊk ˈɪntuː",
+    "ukphone": "ˈlʊk ˈɪntuː"
+  },
+  {
+    "name": "sort out",
+    "trans": [
+      "解决，处理好（客人的问题）"
+    ],
+    "usphone": "ˈsɔːrt ˈaʊt",
+    "ukphone": "ˈsɔːt ˈaʊt"
+  },
+  {
+    "name": "make it up to you",
+    "trans": [
+      "补偿您"
+    ],
+    "usphone": "ˈmeɪk ˈɪt ˈʌp tə ˈjuː",
+    "ukphone": "ˈmeɪk ˈɪt ˈʌp tə ˈjuː"
+  },
+  {
+    "name": "bring to our attention",
+    "trans": [
+      "向我们反映（问题）"
+    ],
+    "usphone": "ˈbrɪŋ tə ˈaʊr əˈtenʃn",
+    "ukphone": "ˈbrɪŋ tə ˈaʊə əˈtenʃn"
+  },
+  {
+    "name": "on the house",
+    "trans": [
+      "（由店里）免费送的"
+    ],
+    "usphone": "ɑːn ðə ˈhaʊs",
+    "ukphone": "ɒn ðə ˈhaʊs"
+  },
+  {
+    "name": "take off the bill",
+    "trans": [
+      "从账单上去掉"
+    ],
+    "usphone": "ˈteɪk ˈɔːf ðə ˈbɪl",
+    "ukphone": "ˈteɪk ˈɒf ðə ˈbɪl"
+  },
+  {
+    "name": "partial refund",
+    "trans": [
+      "部分退款（退房费）"
+    ],
+    "usphone": "ˈpɑːrʃl ˈriːfʌnd",
+    "ukphone": "ˈpɑːʃl ˈriːfʌnd"
+  },
+  {
+    "name": "goodwill gesture",
+    "trans": [
+      "（表示歉意的）心意，善意补偿"
+    ],
+    "usphone": "ˌɡʊdˈwɪl ˈdʒestʃər",
+    "ukphone": "ˌɡʊdˈwɪl ˈdʒestʃə"
+  },
+  {
+    "name": "service recovery",
+    "trans": [
+      "服务补救（出错后挽回客人）"
+    ],
+    "usphone": "ˈsɜːrvɪs rɪˈkʌvəri",
+    "ukphone": "ˈsɜːvɪs rɪˈkʌvəri"
+  },
+  {
+    "name": "noise complaint",
+    "trans": [
+      "噪音投诉"
+    ],
+    "usphone": "ˈnɔɪz kəmˈpleɪnt",
+    "ukphone": "ˈnɔɪz kəmˈpleɪnt"
+  },
+  {
+    "name": "keep the noise down",
+    "trans": [
+      "小声一点"
+    ],
+    "usphone": "ˈkiːp ðə ˈnɔɪz ˈdaʊn",
+    "ukphone": "ˈkiːp ðə ˈnɔɪz ˈdaʊn"
+  },
+  {
+    "name": "mix-up",
+    "trans": [
+      "n. 弄混，搞错"
+    ],
+    "usphone": "ˈmɪksʌp",
+    "ukphone": "ˈmɪksʌp"
+  },
+  {
+    "name": "double-booked",
+    "trans": [
+      "adj. （同一间房或桌）被重复预订的"
+    ],
+    "usphone": "ˌdʌblˈbʊkt",
+    "ukphone": "ˌdʌblˈbʊkt"
+  },
+  {
+    "name": "escalate",
+    "trans": [
+      "v. （把问题）上报给上级"
+    ],
+    "usphone": "ˈeskəleɪt",
+    "ukphone": "ˈeskəleɪt"
+  },
+  {
+    "name": "duty manager",
+    "trans": [
+      "值班经理"
+    ],
+    "usphone": "ˈduːti ˈmænɪdʒər",
+    "ukphone": "ˈdjuːti ˈmænɪdʒə"
+  },
+  {
+    "name": "incident report",
+    "trans": [
+      "事件报告"
+    ],
+    "usphone": "ˈɪnsɪdənt rɪˈpɔːrt",
+    "ukphone": "ˈɪnsɪdənt rɪˈpɔːt"
+  },
+  {
+    "name": "follow up with",
+    "trans": [
+      "（事后）跟进，回访"
+    ],
+    "usphone": "ˈfɑːloʊ ˈʌp wɪð",
+    "ukphone": "ˈfɒləʊ ˈʌp wɪð"
+  },
+  {
+    "name": "beyond our control",
+    "trans": [
+      "我们无法控制的"
+    ],
+    "usphone": "bɪˈjɑːnd ˈaʊr kənˈtroʊl",
+    "ukphone": "bɪˈjɒnd ˈaʊə kənˈtrəʊl"
+  },
+  {
+    "name": "accessible room",
+    "trans": [
+      "无障碍客房"
+    ],
+    "usphone": "əkˈsesəbl ˈruːm",
+    "ukphone": "əkˈsesəbl ˈruːm"
+  },
+  {
+    "name": "wheelchair ramp",
+    "trans": [
+      "轮椅坡道"
+    ],
+    "usphone": "ˈwiːltʃer ˈræmp",
+    "ukphone": "ˈwiːltʃeə ˈræmp"
+  },
+  {
+    "name": "grab rail",
+    "trans": [
+      "（浴室的）扶手"
+    ],
+    "usphone": "ˈɡræb ˈreɪl",
+    "ukphone": "ˈɡræb ˈreɪl"
+  },
+  {
+    "name": "shower chair",
+    "trans": [
+      "淋浴椅"
+    ],
+    "usphone": "ˈʃaʊər ˈtʃer",
+    "ukphone": "ˈʃaʊə ˈtʃeə"
+  },
+  {
+    "name": "step-free access",
+    "trans": [
+      "无台阶通道"
+    ],
+    "usphone": "ˌstepˈfriː ˈækses",
+    "ukphone": "ˌstepˈfriː ˈækses"
+  },
+  {
+    "name": "hard of hearing",
+    "trans": [
+      "听力不好的"
+    ],
+    "usphone": "ˈhɑːrd əv ˈhɪrɪŋ",
+    "ukphone": "ˈhɑːd əv ˈhɪərɪŋ"
+  },
+  {
+    "name": "guide dog",
+    "trans": [
+      "导盲犬"
+    ],
+    "usphone": "ˈɡaɪd ˈdɔːɡ",
+    "ukphone": "ˈɡaɪd ˈdɒɡ"
+  },
+  {
+    "name": "braille menu",
+    "trans": [
+      "盲文菜单"
+    ],
+    "usphone": "ˈbreɪl ˈmenjuː",
+    "ukphone": "ˈbreɪl ˈmenjuː"
+  },
+  {
+    "name": "pet-friendly",
+    "trans": [
+      "adj. 可带宠物的"
+    ],
+    "usphone": "ˌpetˈfrendli",
+    "ukphone": "ˌpetˈfrendli"
+  },
+  {
+    "name": "VIP amenity",
+    "trans": [
+      "给贵宾的房间赠礼"
+    ],
+    "usphone": "ˌviːaɪˈpiː əˈmenəti",
+    "ukphone": "ˌviːaɪˈpiː əˈmiːnəti"
+  },
+  {
+    "name": "prayer mat",
+    "trans": [
+      "礼拜毯"
+    ],
+    "usphone": "ˈprer ˈmæt",
+    "ukphone": "ˈpreə ˈmæt"
+  },
+  {
+    "name": "babysitting service",
+    "trans": [
+      "托婴服务"
+    ],
+    "usphone": "ˈbeɪbisɪtɪŋ ˈsɜːrvɪs",
+    "ukphone": "ˈbeɪbisɪtɪŋ ˈsɜːvɪs"
+  },
+  {
+    "name": "honeymoon couple",
+    "trans": [
+      "蜜月夫妇"
+    ],
+    "usphone": "ˈhʌnimuːn ˈkʌpl",
+    "ukphone": "ˈhʌnimuːn ˈkʌpl"
+  },
+  {
+    "name": "packed breakfast",
+    "trans": [
+      "打包早餐"
+    ],
+    "usphone": "ˈpækt ˈbrekfəst",
+    "ukphone": "ˈpækt ˈbrekfəst"
+  },
+  {
+    "name": "master key",
+    "trans": [
+      "（能开多间房的）总钥匙"
+    ],
+    "usphone": "ˈmæstər ˈkiː",
+    "ukphone": "ˈmɑːstə ˈkiː"
+  },
+  {
+    "name": "double-lock",
+    "trans": [
+      "v. 反锁"
+    ],
+    "usphone": "ˌdʌblˈlɑːk",
+    "ukphone": "ˌdʌblˈlɒk"
+  },
+  {
+    "name": "welfare check",
+    "trans": [
+      "（确认客人是否平安的）上门查看"
+    ],
+    "usphone": "ˈwelfer ˈtʃek",
+    "ukphone": "ˈwelfeə ˈtʃek"
+  },
+  {
+    "name": "fire drill",
+    "trans": [
+      "消防演习（通知客人）"
+    ],
+    "usphone": "ˈfaɪər ˈdrɪl",
+    "ukphone": "ˈfaɪə ˈdrɪl"
+  },
+  {
+    "name": "assembly point",
+    "trans": [
+      "（疏散后的）集合点"
+    ],
+    "usphone": "əˈsembli ˈpɔɪnt",
+    "ukphone": "əˈsembli ˈpɔɪnt"
+  },
+  {
+    "name": "evacuate the building",
+    "trans": [
+      "疏散，撤离大楼"
+    ],
+    "usphone": "ɪˈvækjueɪt ðə ˈbɪldɪŋ",
+    "ukphone": "ɪˈvækjueɪt ðə ˈbɪldɪŋ"
+  },
+  {
+    "name": "false alarm",
+    "trans": [
+      "误报，虚惊一场"
+    ],
+    "usphone": "ˈfɔːls əˈlɑːrm",
+    "ukphone": "ˈfɔːls əˈlɑːm"
+  },
+  {
+    "name": "fire door",
+    "trans": [
+      "防火门"
+    ],
+    "usphone": "ˈfaɪər ˈdɔːr",
+    "ukphone": "ˈfaɪə ˈdɔː"
+  },
+  {
+    "name": "smoke detector",
+    "trans": [
+      "烟雾探测器"
+    ],
+    "usphone": "ˈsmoʊk dɪˈtektər",
+    "ukphone": "ˈsməʊk dɪˈtektə"
+  },
+  {
+    "name": "wet floor sign",
+    "trans": [
+      "“小心地滑”牌子"
+    ],
+    "usphone": "ˈwet ˈflɔːr ˈsaɪn",
+    "ukphone": "ˈwet ˈflɔː ˈsaɪn"
+  },
+  {
+    "name": "mind the step",
+    "trans": [
+      "小心台阶"
+    ],
+    "usphone": "ˈmaɪnd ðə ˈstep",
+    "ukphone": "ˈmaɪnd ðə ˈstep"
+  },
+  {
+    "name": "first aider",
+    "trans": [
+      "急救员（受过急救培训的员工）"
+    ],
+    "usphone": "ˈfɜːrst ˈeɪdər",
+    "ukphone": "ˈfɜːst ˈeɪdə"
+  },
+  {
+    "name": "lost property",
+    "trans": [
+      "失物（招领）"
+    ],
+    "usphone": "ˈlɔːst ˈprɑːpərti",
+    "ukphone": "ˈlɒst ˈprɒpəti"
+  },
+  {
+    "name": "confidential",
+    "trans": [
+      "adj. 保密的"
+    ],
+    "usphone": "ˌkɑːnfɪˈdenʃl",
+    "ukphone": "ˌkɒnfɪˈdenʃl"
+  },
+  {
+    "name": "food hygiene",
+    "trans": [
+      "食品卫生"
+    ],
+    "usphone": "ˈfuːd ˈhaɪdʒiːn",
+    "ukphone": "ˈfuːd ˈhaɪdʒiːn"
+  },
+  {
+    "name": "hairnet",
+    "trans": [
+      "n. 发网"
+    ],
+    "usphone": "ˈhernet",
+    "ukphone": "ˈheənet"
+  },
+  {
+    "name": "cross-contaminate",
+    "trans": [
+      "v. 交叉污染"
+    ],
+    "usphone": "ˌkrɔːskənˈtæmɪneɪt",
+    "ukphone": "ˌkrɒskənˈtæmɪneɪt"
+  },
+  {
+    "name": "front office",
+    "trans": [
+      "前厅部"
+    ],
+    "usphone": "ˈfrʌnt ˈɔːfɪs",
+    "ukphone": "ˈfrʌnt ˈɒfɪs"
+  },
+  {
+    "name": "front of house",
+    "trans": [
+      "（直接接待客人的）前台区域、前场"
+    ],
+    "usphone": "ˈfrʌnt əv ˈhaʊs",
+    "ukphone": "ˈfrʌnt əv ˈhaʊs"
+  },
+  {
+    "name": "back of house",
+    "trans": [
+      "（客人看不到的）后场"
+    ],
+    "usphone": "ˈbæk əv ˈhaʊs",
+    "ukphone": "ˈbæk əv ˈhaʊs"
+  },
+  {
+    "name": "food and beverage",
+    "trans": [
+      "餐饮（部）"
+    ],
+    "usphone": "ˈfuːd ən ˈbevərɪdʒ",
+    "ukphone": "ˈfuːd ən ˈbevərɪdʒ"
+  },
+  {
+    "name": "general manager",
+    "trans": [
+      "总经理"
+    ],
+    "usphone": "ˈdʒenrəl ˈmænɪdʒər",
+    "ukphone": "ˈdʒenərəl ˈmænɪdʒə"
+  },
+  {
+    "name": "guest relations officer",
+    "trans": [
+      "宾客关系主任"
+    ],
+    "usphone": "ˈɡest rɪˈleɪʃnz ˈɑːfɪsər",
+    "ukphone": "ˈɡest rɪˈleɪʃnz ˈɒfɪsə"
+  },
+  {
+    "name": "floor supervisor",
+    "trans": [
+      "楼层主管"
+    ],
+    "usphone": "ˈflɔːr ˈsuːpərvaɪzər",
+    "ukphone": "ˈflɔː ˈsuːpəvaɪzə"
+  },
+  {
+    "name": "executive housekeeper",
+    "trans": [
+      "行政管家（客房部负责人）"
+    ],
+    "usphone": "ɪɡˈzekjətɪv ˈhaʊskiːpər",
+    "ukphone": "ɪɡˈzekjətɪv ˈhaʊskiːpə"
+  },
+  {
+    "name": "maitre d'",
+    "trans": [
+      "餐厅经理，领班"
+    ],
+    "usphone": "ˌmeɪtrə ˈdiː",
+    "ukphone": "ˌmetrə ˈdiː"
+  },
+  {
+    "name": "head waiter",
+    "trans": [
+      "服务员领班"
+    ],
+    "usphone": "ˈhed ˈweɪtər",
+    "ukphone": "ˈhed ˈweɪtə"
+  },
+  {
+    "name": "busser",
+    "trans": [
+      "n. 收盘员，餐厅助手"
+    ],
+    "usphone": "ˈbʌsər",
+    "ukphone": "ˈbʌsə"
+  },
+  {
+    "name": "kitchen porter",
+    "trans": [
+      "厨房杂工（洗碗、打扫）"
+    ],
+    "usphone": "ˈkɪtʃɪn ˈpɔːrtər",
+    "ukphone": "ˈkɪtʃɪn ˈpɔːtə"
+  },
+  {
+    "name": "sous chef",
+    "trans": [
+      "副厨师长"
+    ],
+    "usphone": "ˈsuː ˈʃef",
+    "ukphone": "ˈsuː ˈʃef"
+  },
+  {
+    "name": "pastry chef",
+    "trans": [
+      "西点师"
+    ],
+    "usphone": "ˈpeɪstri ˈʃef",
+    "ukphone": "ˈpeɪstri ˈʃef"
+  },
+  {
+    "name": "rota",
+    "trans": [
+      "n. 排班表"
+    ],
+    "usphone": "ˈroʊtə",
+    "ukphone": "ˈrəʊtə"
+  },
+  {
+    "name": "early shift",
+    "trans": [
+      "早班"
+    ],
+    "usphone": "ˈɜːrli ˈʃɪft",
+    "ukphone": "ˈɜːli ˈʃɪft"
+  },
+  {
+    "name": "split shift",
+    "trans": [
+      "两头班（中间休息几小时）"
+    ],
+    "usphone": "ˈsplɪt ˈʃɪft",
+    "ukphone": "ˈsplɪt ˈʃɪft"
+  },
+  {
+    "name": "swap shifts",
+    "trans": [
+      "换班"
+    ],
+    "usphone": "ˈswɑːp ˈʃɪfts",
+    "ukphone": "ˈswɒp ˈʃɪfts"
+  },
+  {
+    "name": "cover for",
+    "trans": [
+      "替（同事）顶班"
+    ],
+    "usphone": "ˈkʌvər fɔːr",
+    "ukphone": "ˈkʌvə fɔː"
+  },
+  {
+    "name": "handover",
+    "trans": [
+      "n. 交接班"
+    ],
+    "usphone": "ˈhændoʊvər",
+    "ukphone": "ˈhændəʊvə"
+  },
+  {
+    "name": "pre-shift briefing",
+    "trans": [
+      "班前会"
+    ],
+    "usphone": "ˌpriːˈʃɪft ˈbriːfɪŋ",
+    "ukphone": "ˌpriːˈʃɪft ˈbriːfɪŋ"
+  },
+  {
+    "name": "clock in",
+    "trans": [
+      "打卡上班"
+    ],
+    "usphone": "ˈklɑːk ˈɪn",
+    "ukphone": "ˈklɒk ˈɪn"
+  },
+  {
+    "name": "on duty",
+    "trans": [
+      "当班，值班"
+    ],
+    "usphone": "ɑːn ˈduːti",
+    "ukphone": "ɒn ˈdjuːti"
+  },
+  {
+    "name": "short-staffed",
+    "trans": [
+      "adj. 人手不足的（当班）"
+    ],
+    "usphone": "ˌʃɔːrtˈstæft",
+    "ukphone": "ˌʃɔːtˈstɑːft"
+  },
+  {
+    "name": "casual staff",
+    "trans": [
+      "临时工，小时工"
+    ],
+    "usphone": "ˈkæʒuəl ˈstæf",
+    "ukphone": "ˈkæʒuəl ˈstɑːf"
+  },
+  {
+    "name": "name badge",
+    "trans": [
+      "名牌，胸牌"
+    ],
+    "usphone": "ˈneɪm ˈbædʒ",
+    "ukphone": "ˈneɪm ˈbædʒ"
+  },
+  {
+    "name": "well-groomed",
+    "trans": [
+      "adj. 仪容整洁的"
+    ],
+    "usphone": "ˌwelˈɡruːmd",
+    "ukphone": "ˌwelˈɡruːmd"
+  },
+  {
+    "name": "cross-train",
+    "trans": [
+      "v. 交叉培训（学别的岗位）"
+    ],
+    "usphone": "ˌkrɔːsˈtreɪn",
+    "ukphone": "ˌkrɒsˈtreɪn"
+  },
+  {
+    "name": "tip pool",
+    "trans": [
+      "小费池（小费合在一起分）"
+    ],
+    "usphone": "ˈtɪp ˈpuːl",
+    "ukphone": "ˈtɪp ˈpuːl"
+  },
+  {
+    "name": "how may I help you",
+    "trans": [
+      "请问有什么可以帮您"
+    ],
+    "usphone": "ˈhaʊ ˈmeɪ ˈaɪ ˈhelp ˈjuː",
+    "ukphone": "ˈhaʊ ˈmeɪ ˈaɪ ˈhelp ˈjuː"
+  },
+  {
+    "name": "certainly",
+    "trans": [
+      "adv. 当然可以，好的"
+    ],
+    "usphone": "ˈsɜːrtnli",
+    "ukphone": "ˈsɜːtnli"
+  },
+  {
+    "name": "my pleasure",
+    "trans": [
+      "不客气，很乐意为您效劳"
+    ],
+    "usphone": "ˈmaɪ ˈpleʒər",
+    "ukphone": "ˈmaɪ ˈpleʒə"
+  },
+  {
+    "name": "bear with me",
+    "trans": [
+      "请稍等，请耐心等我一下"
+    ],
+    "usphone": "ˈber wɪð miː",
+    "ukphone": "ˈbeə wɪð miː"
+  },
+  {
+    "name": "thank you for waiting",
+    "trans": [
+      "让您久等了"
+    ],
+    "usphone": "ˈθæŋk ˈjuː fər ˈweɪtɪŋ",
+    "ukphone": "ˈθæŋk ˈjuː fə ˈweɪtɪŋ"
+  },
+  {
+    "name": "I'm afraid",
+    "trans": [
+      "（委婉拒绝时）很抱歉，恐怕"
+    ],
+    "usphone": "ˈaɪm əˈfreɪd",
+    "ukphone": "ˈaɪm əˈfreɪd"
+  },
+  {
+    "name": "may I suggest",
+    "trans": [
+      "我建议您"
+    ],
+    "usphone": "ˈmeɪ ˈaɪ səˈdʒest",
+    "ukphone": "ˈmeɪ ˈaɪ səˈdʒest"
+  },
+  {
+    "name": "would you care for",
+    "trans": [
+      "您想要……吗"
+    ],
+    "usphone": "ˈwʊd ˈjuː ˈker fər",
+    "ukphone": "ˈwʊd ˈjuː ˈkeə fə"
+  },
+  {
+    "name": "after you",
+    "trans": [
+      "您先请"
+    ],
+    "usphone": "ˈæftər ˈjuː",
+    "ukphone": "ˈɑːftə ˈjuː"
+  },
+  {
+    "name": "allow me",
+    "trans": [
+      "让我来（帮您）"
+    ],
+    "usphone": "əˈlaʊ miː",
+    "ukphone": "əˈlaʊ miː"
+  },
+  {
+    "name": "at your earliest convenience",
+    "trans": [
+      "在您方便时尽早"
+    ],
+    "usphone": "ət jər ˈɜːrliɪst kənˈviːniəns",
+    "ukphone": "ət jə ˈɜːliɪst kənˈviːniəns"
+  },
+  {
+    "name": "let me find out",
+    "trans": [
+      "我去问一下"
+    ],
+    "usphone": "ˈlet miː ˈfaɪnd ˈaʊt",
+    "ukphone": "ˈlet miː ˈfaɪnd ˈaʊt"
+  },
+  {
+    "name": "feel free to",
+    "trans": [
+      "请随意，尽管"
+    ],
+    "usphone": "ˈfiːl ˈfriː tə",
+    "ukphone": "ˈfiːl ˈfriː tə"
+  },
+  {
+    "name": "sorry to disturb you",
+    "trans": [
+      "抱歉打扰您"
+    ],
+    "usphone": "ˈsɑːri tə dɪˈstɜːrb ˈjuː",
+    "ukphone": "ˈsɒri tə dɪˈstɜːb ˈjuː"
+  },
+  {
+    "name": "anything else I can do",
+    "trans": [
+      "还有什么我能做的"
+    ],
+    "usphone": "ˈeniθɪŋ ˈels ˈaɪ ˈkæn ˈduː",
+    "ukphone": "ˈeniθɪŋ ˈels ˈaɪ ˈkæn ˈduː"
+  },
+  {
+    "name": "look forward to welcoming you",
+    "trans": [
+      "期待您的光临"
+    ],
+    "usphone": "ˈlʊk ˈfɔːrwərd tə ˈwelkəmɪŋ ˈjuː",
+    "ukphone": "ˈlʊk ˈfɔːwəd tə ˈwelkəmɪŋ ˈjuː"
+  }
+]
