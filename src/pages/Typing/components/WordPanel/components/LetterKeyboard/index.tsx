@@ -1,3 +1,4 @@
+import { KEY as KEY_SHAPE, NEXT_KEY, SPACE_HEIGHT, HEIGHT as USUAL_HEIGHT } from './keys'
 import { Button } from '@/components/ui/button'
 import { isShowKeyboardAtom } from '@/store'
 import { RUSSIAN_ROWS } from '@/utils/cyrillic'
@@ -16,10 +17,8 @@ const ROWS: Record<'ko' | 'ru', Key[][]> = {
   ),
   ru: RUSSIAN_ROWS.map((row) => row.map(({ letter, latin }) => ({ id: letter, label: letter, latin }))),
 }
-const KEY =
-  'relative flex w-9 items-center justify-center rounded-md text-[15px] leading-none [@media(max-height:740px)]:w-7 [@media(max-height:740px)]:text-sm'
-const HEIGHT = 'h-9 [@media(max-height:800px)]:h-8 [@media(max-height:740px)]:h-7!'
-const NEXT_KEY = 'bg-primary text-primary-foreground'
+const KEY = `relative w-9 text-[15px] [@media(max-height:740px)]:w-7 [@media(max-height:740px)]:text-sm ${KEY_SHAPE}`
+const HEIGHT = `${USUAL_HEIGHT} [@media(max-height:680px)]:h-7!`
 const OTHER_KEY = 'key-cap text-secondary-foreground'
 
 /** A comma or a semicolon is little at the size of a letter and hangs below the line, and the key to press is found by its mark. */
@@ -47,7 +46,7 @@ function LetterKeyboard({ language, nextKey, hint }: LetterKeyboardProps) {
   const nextId = nextKey === 'ё' ? 'е' : nextKey?.toLowerCase()
 
   return (
-    <div className="relative flex flex-col items-center">
+    <div data-below-word className="relative flex flex-col items-center">
       {isShown && (
         <div
           aria-hidden="true"
@@ -81,7 +80,7 @@ function LetterKeyboard({ language, nextKey, hint }: LetterKeyboardProps) {
           ))}
           <span
             data-next={nextKey === ' ' || undefined}
-            className={`${KEY} h-6 w-52! [@media(max-height:740px)]:h-4 ${nextKey === ' ' ? NEXT_KEY : OTHER_KEY}`}
+            className={`${KEY} ${SPACE_HEIGHT} w-52! ${nextKey === ' ' ? NEXT_KEY : OTHER_KEY}`}
           />
         </div>
       )}

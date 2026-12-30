@@ -1,5 +1,6 @@
 import { chooseRandomLetters, isLetterHidden } from '../../../../hiddenLetters'
 import { ANSWER_PAUSE, MISTAKES_TO_ANSWER, MISTAKES_TO_MEANING, useLateSound, useListeningRepeat } from '../../../../listening'
+import FingerKeyboard from '../FingerKeyboard'
 import type { WordUpdateAction } from '../InputHandler'
 import InputHandler from '../InputHandler'
 import LetterKeyboard from '../LetterKeyboard'
@@ -41,6 +42,7 @@ import {
   isLetterCountHiddenAtom,
   isShowAnswerOnHoverAtom,
   isShowKeyboardAtom,
+  isShowingFingersAtom,
   isTextSelectableAtom,
   phoneticConfigAtom,
   pronunciationConfigAtom,
@@ -55,11 +57,21 @@ import { keepInterruptedWord } from '@/utils/db/interruptedWords'
 import type { IWordRecord } from '@/utils/db/record'
 import type { WordDraft } from '@/utils/db/wordDraft'
 import { createWordDraft } from '@/utils/db/wordDraft'
-import { keyOfHangul, splitHangul } from '@/utils/hangul'
+import { getCharToPress } from '@/utils/fingers'
+import { keyOfHangul } from '@/utils/hangul'
 import { formatHotkey, isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { readImePunctuation } from '@/utils/inputMethod'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
-import { NO_OPEN_KEYS, drawTyped, hasLatinAccents, hasLetterKeys, readLetterKey, readRest, readRestKey } from '@/utils/letterKeys'
+import {
+  NO_OPEN_KEYS,
+  drawTyped,
+  hasLatinAccents,
+  hasLetterKeys,
+  readLetterKey,
+  readRest,
+  readRestKey,
+  splitLetter,
+} from '@/utils/letterKeys'
 import { getThinkingTime } from '@/utils/review/slowRecall'
 import { hasOwnWriting, isWritingHidden } from '@/utils/writtenWord'
 import { useAtom, useAtomValue } from 'jotai'
@@ -134,6 +146,8 @@ type WordComponentProps = {
   /** While the user listens: the meaning may be on show now. Stays the same function. */
   onMeaningDue: (word: Word) => void
   keyboardPlace: HTMLElement | null
+  /** The keyboard has the numbers and signs too. */
+  isFullKeyboard: boolean
 }
 
 export default function WordComponent({
@@ -144,6 +158,7 @@ export default function WordComponent({
   onMarkedKnown,
   onMeaningDue,
   keyboardPlace,
+  isFullKeyboard,
 }: WordComponentProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
@@ -202,6 +217,7 @@ export default function WordComponent({
   const currentLanguageCategory = useAtomValue(currentDictInfoAtom).languageCategory
   const isKunreiShikiEnabled = useAtomValue(isKunreiShikiEnabledAtom)
   const currentChapter = useAtomValue(currentChapterAtom)
+  const isShowingFingers = useAtomValue(isShowingFingersAtom)
   const isLetterCountHidden = useAtomValue(isLetterCountHiddenAtom)
   const { foreignFont } = useAtomValue(fontSizeConfigAtom)
 
@@ -415,6 +431,9 @@ export default function WordComponent({
   /** A key that can still belong to the word before: the e for an umlaut at its end, or the second n for ん. */
   const spareAtEndRef = useRef({ key: '', time: 0 })
 
+  /** The keys of the letter that were right before the mistake on show: the ㅎ and ㅏ of 한, or the o of œ. */
+  const rightKeysRef = useRef(0)
+
   const noteFirstKey = () => {
     if (appearedAtRef.current === undefined) return
     firstKeyTimeRef.current = Math.round(performance.now() - appearedAtRef.current)
@@ -439,6 +458,7 @@ export default function WordComponent({
       return
     }
     const reading = readLetterKey(wordState.displayWord[at], text, wordState.openKeys, isIgnoreCase)
+    if (reading.kind === 'other') rightKeysRef.current = wordState.openKeys.typed.length
     if (reading.kind === 'half' || reading.kind === 'spare') playKeySound()
     if (reading.kind === 'half') {
       noteFirstKey()
@@ -1031,16 +1051,20 @@ export default function WordComponent({
 
   /** For the keyboard under the word. A hidden letter is not given away there either. */
   const getNextKey = () => {
-    // After a mistake the word starts over.
-    const isRestarting = wordState.hasWrong
-    const keysToPass = isRestarting ? 0 : wordState.keysToPass
-    const at = isRestarting ? 0 : wordState.inputWord.length - (keysToPass > 0 ? 1 : 0)
+    const { keysToPass } = wordState
+    const typedCount = wordState.inputWord.length
+    // A mistake is on show for a moment before the word starts over. The right key stays until then.
+    const isMistakeOnShow = !canCorrectInput && wordState.letterStates[typedCount - 1] === 'wrong'
+    const at = typedCount - (keysToPass > 0 || isMistakeOnShow ? 1 : 0)
     const letter = wordState.displayWord[at]
     if (letter === undefined || wordState.isFinished || !isLetterGiven(at)) return undefined
     if (letter === EXPLICIT_SPACE) return ' '
-    const letters = splitHangul(letter)
-    const next = letters[keysToPass > 0 ? letters.length - keysToPass : isRestarting ? 0 : wordState.openKeys.typed.length]
-    return keyOfHangul(next ?? '') ?? letter.toLowerCase()
+    const letters = splitLetter(letter)
+    let lettersTyped = wordState.openKeys.typed.length
+    if (keysToPass > 0) lettersTyped = letters.length - keysToPass
+    else if (isMistakeOnShow) lettersTyped = hasKeys ? rightKeysRef.current : 0
+    if (isShowingFingers) return getCharToPress(letter, lettersTyped, isIgnoreCase)
+    return keyOfHangul(letters[lettersTyped] ?? '') ?? letter.toLowerCase()
   }
 
   const stress = currentLanguage === 'ru' ? findStress(word.notation) : []
@@ -1066,7 +1090,7 @@ export default function WordComponent({
       <InputHandler updateInput={typeLetter} onImeText={showImeTipForAWhile} />
       <div
         lang={currentLanguageCategory !== 'code' ? currentLanguageCategory : 'en'}
-        className="flex flex-col items-center justify-center pt-4 pb-1"
+        className="flex flex-col items-center justify-center pt-4 pb-1 [@media(max-height:680px)]:group-data-keyboard/keyboard:pt-1"
       >
         {hasNotation && (
           <div className={isNotationHidden && !isAnswerShown ? 'invisible' : undefined}>
@@ -1142,11 +1166,30 @@ export default function WordComponent({
       {hasLetterKeyboard &&
         keyboardPlace &&
         createPortal(<LetterKeyboard language={currentLanguage} nextKey={nextKey} hint={hint} />, keyboardPlace)}
+      {isShowingFingers &&
+        keyboardPlace &&
+        createPortal(
+          <FingerKeyboard
+            nextChar={getNextKey()}
+            note={
+              wordDictationConfig.isOpen && !wordState.isFinished
+                ? t(isListening ? 'fingerKeyboard.listening' : 'fingerKeyboard.dictation')
+                : ''
+            }
+            isFull={isFullKeyboard}
+          />,
+          keyboardPlace,
+        )}
       {hint && !isKeyboardShown && (
-        // Placed below the translation by the word panel, so that the word does not move.
+        // Placed below the translation by the word panel, so that the word does not move. In a low window, the keyboard is there.
         <p
           role="status"
-          className="absolute top-full left-1/2 mt-3 w-max max-w-[calc(100vw-4rem)] -translate-x-1/2 text-center text-sm text-muted-foreground"
+          className={`absolute top-full left-1/2 mt-3 w-max max-w-[calc(100vw-4rem)] -translate-x-1/2 text-center text-sm text-muted-foreground [@media(max-height:800px)]:group-data-keyboard/keyboard:top-auto [@media(max-height:800px)]:group-data-keyboard/keyboard:max-xl:max-w-85 ${
+            // The reading over a character reaches above its line.
+            hasNotation
+              ? '[@media(max-height:800px)]:group-data-keyboard/keyboard:bottom-[calc(100%+10px)]'
+              : '[@media(max-height:800px)]:group-data-keyboard/keyboard:bottom-[calc(100%-8px)]'
+          }`}
         >
           {hint}
         </p>

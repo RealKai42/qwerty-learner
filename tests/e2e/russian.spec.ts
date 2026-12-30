@@ -201,8 +201,9 @@ test('after a mistake, the keyboard shows the first letter again', async ({ page
   await page.keyboard.type('p')
   await expect(nextKey(page)).toHaveText('аF')
   await page.keyboard.type('q')
-  // At once, and not only when the word starts over.
-  expect(await nextKey(page).textContent()).toBe('зP')
+  // Not the letter after the wrong one. The word starts over in a moment.
+  await expect(nextKey(page)).not.toHaveText('мV')
+  await expect(nextKey(page)).toHaveText('зP')
 })
 
 test('the first three words say that no other keyboard has to be set up', async ({ page }) => {
