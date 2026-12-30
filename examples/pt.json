@@ -4696,7 +4696,7 @@
   },
   "a cólica": {
     "text": "As cólicas vêm e vão.",
-    "zh": "绞痛一阵一阵的。",
+    "zh": "肚子绞痛，疼一阵停一阵。",
     "form": "cólicas"
   },
   "a cópia": {
@@ -17518,7 +17518,7 @@
   "acusar": {
     "text": "Acusaram-me de chegar sempre atrasado.",
     "zh": "他们指责我老是迟到。",
-    "form": "acusaram",
+    "form": "acusaram-me",
     "other": [
       {
         "for": [
@@ -17621,7 +17621,8 @@
   },
   "adicionar": {
     "text": "Vou adicionar-te ao grupo da turma.",
-    "zh": "我把你加到班级群里。"
+    "zh": "我把你加到班级群里。",
+    "form": "adicionar-te"
   },
   "aditar": {
     "text": "A nova lei aditou dois artigos ao código.",
@@ -18716,7 +18717,7 @@
         ],
         "text": "A família apoiou-me quando mudei de curso.",
         "zh": "我转专业时家人支持我。",
-        "form": "apoiou"
+        "form": "apoiou-me"
       }
     ]
   },
@@ -18943,7 +18944,7 @@
   "arder": {
     "text": "Os olhos ardem-me muito.",
     "zh": "我眼睛火辣辣地疼。",
-    "form": "ardem"
+    "form": "ardem-me"
   },
   "armar-se em esperto": {
     "text": "Não te armes em esperto comigo.",
@@ -18973,7 +18974,7 @@
   "arrancar": {
     "text": "O dentista arrancou-me um dente.",
     "zh": "牙医给我拔了一颗牙。",
-    "form": "arrancou"
+    "form": "arrancou-me"
   },
   "arrancar um dente": {
     "text": "Tenho medo de arrancar um dente.",
@@ -21811,7 +21812,7 @@
   "conceder": {
     "text": "O banco concedeu-lhe um crédito a trinta anos.",
     "zh": "银行批给他一笔三十年的贷款。",
-    "form": "concedeu"
+    "form": "concedeu-lhe"
   },
   "conceder provimento": {
     "text": "Os juízes vão conceder provimento ao recurso da empresa.",
@@ -21870,7 +21871,7 @@
   "condenar": {
     "text": "O tribunal condenou-o a cinco anos de prisão.",
     "zh": "法院判了他五年监禁。",
-    "form": "condenou",
+    "form": "condenou-o",
     "other": [
       {
         "for": [
@@ -22117,7 +22118,7 @@
   "considerar": {
     "text": "Considero-o um bom amigo.",
     "zh": "我把他当作好朋友。",
-    "form": "considero"
+    "form": "considero-o"
   },
   "considerável": {
     "text": "Gastámos uma quantia considerável nas obras da casa.",
@@ -22641,7 +22642,8 @@
         "text": "Sabes coser um botão?",
         "zh": "你会缝扣子吗？"
       }
-    ]
+    ],
+    "form": "coser-me"
   },
   "costumar": {
     "text": "Costumo correr de manhã.",
@@ -23515,7 +23517,8 @@
   },
   "deem": {
     "text": "Deem-nos mais uma semana.",
-    "zh": "请你们再给我们一个星期。"
+    "zh": "请你们再给我们一个星期。",
+    "form": "deem-nos"
   },
   "defeituoso": {
     "text": "Separe os copos defeituosos dos outros.",
@@ -23888,7 +23891,8 @@
   },
   "deram": {
     "text": "Deram-me este livro nos anos.",
-    "zh": "我过生日时他们送了我这本书。"
+    "zh": "我过生日时他们送了我这本书。",
+    "form": "deram-me"
   },
   "derem": {
     "text": "Quando vos derem a resposta, liguem.",
@@ -23929,7 +23933,7 @@
   "desafiar": {
     "text": "O meu primo desafiou-me para um jogo.",
     "zh": "我表哥向我挑战，要比一场。",
-    "form": "desafiou"
+    "form": "desafiou-me"
   },
   "desagradável": {
     "text": "Há um cheiro desagradável no elevador.",
@@ -24600,7 +24604,8 @@
   },
   "deu": {
     "text": "A médica deu-me uma receita.",
-    "zh": "医生给我开了一张处方。"
+    "zh": "医生给我开了一张处方。",
+    "form": "deu-me"
   },
   "devagar": {
     "text": "Fale mais devagar, por favor.",
@@ -24708,7 +24713,7 @@
   "diagnosticar": {
     "text": "Diagnosticaram-lhe diabetes aos quarenta anos.",
     "zh": "他四十岁时被诊断出糖尿病。",
-    "form": "diagnosticaram"
+    "form": "diagnosticaram-lhe"
   },
   "difamar": {
     "text": "O empresário foi condenado por difamar um antigo sócio.",
@@ -24751,7 +24756,8 @@
   },
   "diga": {
     "text": "Diga-me o seu nome.",
-    "zh": "请告诉我您的名字。"
+    "zh": "请告诉我您的名字。",
+    "form": "diga-me"
   },
   "diga-se de passagem": {
     "text": "O hotel, diga-se de passagem, era caríssimo.",
@@ -24784,7 +24790,8 @@
   },
   "digo": {
     "text": "Digo-te a verdade.",
-    "zh": "我跟你说实话。"
+    "zh": "我跟你说实话。",
+    "form": "digo-te"
   },
   "diminuir": {
     "text": "O número de alunos diminuiu bastante nos últimos anos.",
@@ -24925,7 +24932,7 @@
   "dispensar": {
     "text": "O professor dispensou-a do exame oral.",
     "zh": "老师免了她的口试。",
-    "form": "dispensou",
+    "form": "dispensou-a",
     "other": [
       {
         "for": [
@@ -24982,7 +24989,8 @@
   },
   "disseram": {
     "text": "Disseram-me que o museu fecha hoje.",
-    "zh": "有人告诉我博物馆今天不开。"
+    "zh": "有人告诉我博物馆今天不开。",
+    "form": "disseram-me"
   },
   "disserem": {
     "text": "Aceito o que os meus pais disserem.",
@@ -25272,7 +25280,8 @@
   },
   "dou": {
     "text": "Dou-te o meu número.",
-    "zh": "我把我的号码给你。"
+    "zh": "我把我的号码给你。",
+    "form": "dou-te"
   },
   "doze": {
     "text": "Um ano tem doze meses.",
@@ -25346,7 +25355,8 @@
   },
   "dá": {
     "text": "O meu pai dá-me dinheiro todos os meses.",
-    "zh": "我爸爸每个月给我钱。"
+    "zh": "我爸爸每个月给我钱。",
+    "form": "dá-me"
   },
   "dá licença": {
     "text": "Dá licença, preciso descer aqui.",
@@ -25354,7 +25364,8 @@
   },
   "dás": {
     "text": "Dás-me um copo de água?",
-    "zh": "你给我一杯水好吗？"
+    "zh": "你给我一杯水好吗？",
+    "form": "dás-me"
   },
   "dão": {
     "text": "Eles dão comida aos gatos da rua.",
@@ -25370,7 +25381,8 @@
   },
   "dê": {
     "text": "Dê-me um momento, por favor.",
-    "zh": "请给我一点时间。"
+    "zh": "请给我一点时间。",
+    "form": "dê-me"
   },
   "dês": {
     "text": "Não dês chocolate ao cão.",
@@ -26042,7 +26054,8 @@
           "动. 借给（别人）；向人借来是 pedir emprestado"
         ],
         "text": "Podes emprestar-me vinte euros?",
-        "zh": "你能借给我二十欧吗？"
+        "zh": "你能借给我二十欧吗？",
+        "form": "emprestar-me"
       }
     ]
   },
@@ -26258,7 +26271,7 @@
   "enervar": {
     "text": "Este barulho enerva-me, não consigo estudar.",
     "zh": "这噪音让我心烦，我学不进去。",
-    "form": "enerva"
+    "form": "enerva-me"
   },
   "enfatizar": {
     "text": "O orador enfatizou a importância da leitura.",
@@ -26273,7 +26286,7 @@
   "enfraquecer": {
     "text": "A doença enfraqueceu-o bastante.",
     "zh": "这场病让他虚弱了不少。",
-    "form": "enfraqueceu"
+    "form": "enfraqueceu-o"
   },
   "enfrentar": {
     "text": "Tens de enfrentar o teu medo.",
@@ -26516,7 +26529,7 @@
   "entusiasmar": {
     "text": "A ideia de viver no estrangeiro entusiasma-me.",
     "zh": "一想到要去国外生活，我就很兴奋。",
-    "form": "entusiasma"
+    "form": "entusiasma-me"
   },
   "então": {
     "text": "Então, o que fazemos?",
@@ -28468,7 +28481,7 @@
   "ferir": {
     "text": "O vidro partido feriu-me a mão.",
     "zh": "碎玻璃弄伤了我的手。",
-    "form": "feriu"
+    "form": "feriu-me"
   },
   "ferrenho": {
     "text": "Mesmo com o clube na segunda divisão, continua a ser um adepto ferrenho.",
@@ -28696,7 +28709,7 @@
   },
   "fico a aguardar": {
     "text": "Fico a aguardar a sua resposta.",
-    "zh": "等您的回复。"
+    "zh": "我就等您的答复了。"
   },
   "fico à disposição": {
     "text": "Fico à disposição para qualquer dúvida.",
@@ -29237,7 +29250,7 @@
   "garantir": {
     "text": "Garanto-te que é verdade.",
     "zh": "我向你保证这是真的。",
-    "form": "garanto"
+    "form": "garanto-te"
   },
   "gastar": {
     "text": "Gastas demasiado dinheiro em roupa.",
@@ -29979,7 +29992,8 @@
         "text": "Podes imprimir três cópias para a reunião?",
         "zh": "你能为会议打印三份吗？"
       }
-    ]
+    ],
+    "form": "imprimir-me"
   },
   "improvisar": {
     "text": "Esqueci-me do discurso e tive de improvisar.",
@@ -30049,7 +30063,7 @@
   "incentivar": {
     "text": "Os meus pais incentivaram-me a estudar fora.",
     "zh": "爸妈鼓励我出国读书。",
-    "form": "incentivaram"
+    "form": "incentivaram-me"
   },
   "inchado": {
     "text": "Tenho os pés inchados.",
@@ -30162,7 +30176,7 @@
   "incumbir": {
     "text": "O diretor incumbiu-me de redigir a ata da reunião.",
     "zh": "主任委派我撰写会议记录。",
-    "form": "incumbiu"
+    "form": "incumbiu-me"
   },
   "incutir": {
     "text": "Os avós incutiram nele o gosto pela leitura.",
@@ -30673,7 +30687,7 @@
   "invejar": {
     "text": "Invejo-te, tens sempre tempo para tudo.",
     "zh": "真羡慕你，做什么都有时间。",
-    "form": "invejo"
+    "form": "invejo-te"
   },
   "inventar": {
     "text": "Ele inventou uma desculpa para não ir.",
@@ -31664,7 +31678,7 @@
   "magoar": {
     "text": "Estes sapatos magoam-me os pés.",
     "zh": "这双鞋磨得我脚疼。",
-    "form": "magoam"
+    "form": "magoam-me"
   },
   "magoar-se": {
     "text": "O meu filho magoou-se na escola.",
@@ -31793,7 +31807,7 @@
   "mandar": {
     "text": "Manda-me a morada por mensagem.",
     "zh": "发消息把地址告诉我。",
-    "form": "manda"
+    "form": "manda-me"
   },
   "mandar a": {
     "text": "Mandei um postal aos meus pais.",
@@ -53557,7 +53571,7 @@
   "pisar": {
     "text": "Desculpe, pisei-lhe o pé!",
     "zh": "对不起，踩到您的脚了！",
-    "form": "pisei"
+    "form": "pisei-lhe"
   },
   "pisar na bola": {
     "text": "Pisei na bola e esqueci o aniversário dela.",
@@ -54287,7 +54301,7 @@
   "prescrever": {
     "text": "O médico prescreveu-lhe um antibiótico.",
     "zh": "医生给他开了抗生素。",
-    "form": "prescreveu"
+    "form": "prescreveu-lhe"
   },
   "preservar": {
     "text": "É importante preservar os edifícios antigos do centro.",
@@ -54644,7 +54658,8 @@
   },
   "propuseram": {
     "text": "Propuseram-me um lugar em Braga.",
-    "zh": "他们提出给我一个在布拉加的职位。"
+    "zh": "他们提出给我一个在布拉加的职位。",
+    "form": "propuseram-me"
   },
   "propusesse": {
     "text": "Esperava que ele propusesse outra coisa.",
@@ -55730,7 +55745,7 @@
   "receitar": {
     "text": "O médico receitou-me um antibiótico.",
     "zh": "医生给我开了抗生素。",
-    "form": "receitou"
+    "form": "receitou-me"
   },
   "recente": {
     "text": "Tem uma fotografia recente?",
@@ -56729,7 +56744,7 @@
   "rotular": {
     "text": "Rotularam-no de preguiçoso logo na primeira semana.",
     "zh": "第一个星期他们就给他扣上了懒汉的帽子。",
-    "form": "rotularam"
+    "form": "rotularam-no"
   },
   "roubar": {
     "text": "Roubaram-me a bicicleta.",
@@ -57840,7 +57855,8 @@
   },
   "sinta": {
     "text": "Sinta-se em casa.",
-    "zh": "请您别拘束，就当在自己家。"
+    "zh": "请您别拘束，就当在自己家。",
+    "form": "sinta-se"
   },
   "sintam": {
     "text": "Quero que os clientes se sintam bem.",
@@ -59272,7 +59288,8 @@
   },
   "traga": {
     "text": "Traga-me a ementa, por favor.",
-    "zh": "请把菜单拿给我。"
+    "zh": "请把菜单拿给我。",
+    "form": "traga-me"
   },
   "tragam": {
     "text": "Tragam fato de banho e toalha.",
@@ -59310,7 +59327,8 @@
   },
   "transferir": {
     "text": "Vou transferir-te o dinheiro do jantar ainda hoje.",
-    "zh": "我今天就把晚饭钱转给你。"
+    "zh": "我今天就把晚饭钱转给你。",
+    "form": "transferir-te"
   },
   "transferir-se": {
     "text": "A aluna transferiu-se para outra escola.",
@@ -59341,7 +59359,8 @@
   },
   "transmitir": {
     "text": "Pode transmitir-lhe o meu recado, por favor?",
-    "zh": "麻烦您把我的话转告他，好吗？"
+    "zh": "麻烦您把我的话转告他，好吗？",
+    "form": "transmitir-lhe"
   },
   "transparecer": {
     "text": "O juiz não deixou transparecer qualquer emoção.",
@@ -59428,7 +59447,8 @@
           "动. 带来（朝说话人这边；带走、带去是 levar；不规则）"
         ],
         "text": "Podes trazer-me um copo de água?",
-        "zh": "你能给我拿杯水来吗？"
+        "zh": "你能给我拿杯水来吗？",
+        "form": "trazer-me"
       }
     ]
   },
@@ -60408,7 +60428,8 @@
   },
   "vislumbrar": {
     "text": "Ao fim de meses de negociações, começa a vislumbrar-se um acordo.",
-    "zh": "谈判数月之后，协议终于隐约可见。"
+    "zh": "谈判数月之后，协议终于隐约可见。",
+    "form": "vislumbrar-se"
   },
   "visse": {
     "text": "Se o visse na rua, não o reconhecia.",
