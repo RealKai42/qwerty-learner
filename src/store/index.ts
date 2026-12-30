@@ -97,10 +97,10 @@ export const isTransVisibleAtom = atomWithSafeStorage('isTransVisible', readStor
 /** For a language with letters of its own, the keyboard under the word that shows where they are. */
 export const isShowKeyboardAtom = atomWithSafeStorage('isShowKeyboard', readStoredValue('isShowKeyboard', true))
 
-/** An example sentence under the translation. */
 /** The German letters that the user has typed on a usual keyboard, and needs no tip for any more. */
 export const knownLetterKeysAtom = atomWithSafeStorage<string[]>('knownLetterKeys', readStoredValue<string[]>('knownLetterKeys', []))
 
+/** An example sentence under the translation. */
 export const isShowExampleAtom = atomWithSafeStorage('isShowExample', readStoredValue('isShowExample', true))
 
 export const isIgnoreCaseAtom = atomWithSafeStorage('isIgnoreCase', readStoredValue('isIgnoreCase', true))

@@ -181,9 +181,21 @@ const toHiragana = (kana: string) => kana.replace(/[ァ-ヶ]/g, (ch) => String.f
 
 const SHORT_KANA: Record<string, string> = { てぃ: 'ち', でぃ: 'ぢ', うぃ: 'ゐ', うぇ: 'ゑ', うぉ: 'を' }
 
+/** The n that are ん although a vowel or y follows, as in kinyoubi, and how many kana come before a place in the romaji. */
+function markNasals(romaji: string, kana: string) {
+  const nasals: number[] = []
+  const kanaBefore = (end: number) => {
+    const starts = [0, ...nasals.filter((offset) => offset < end).map((offset) => offset + 1)]
+    return starts.reduce((total, start, index) => total + romajiToHiragana(romaji.slice(start, starts[index + 1] ?? end)).length, 0)
+  }
+  for (let i = 0; i < romaji.length; i += 1) if (/^n[aeiouy]/.test(romaji.slice(i)) && kana[kanaBefore(i)] === 'ん') nasals.push(i)
+  return { nasals, kanaBefore }
+}
+
 /**
  * Other keys for a part of the romaji, by where the part starts. They are what a Japanese input method takes: the minus key for
- * the ー of カレー, and di and du for ぢ and づ. Romaji alone does not tell them from かれえ, じ and ず, so the kana have to.
+ * the ー of カレー, di and du for ぢ and づ, and nn for the ん of きんようび. Romaji alone does not tell them from かれえ, じ, ず
+ * and きにょうび, so the kana have to.
  */
 function readInputMethodKeys(target: string, notation: string | undefined): Map<number, { length: number; keys: string[] }> {
   const others = new Map<number, { length: number; keys: string[] }>()
@@ -191,9 +203,11 @@ function readInputMethodKeys(target: string, notation: string | undefined): Map<
   const kana = toHiragana(notationToKana(notation))
   // The romaji for ティ and ウェ in the dictionaries is ti and we, which are one kana each on their own.
   const short = kana.replace(/てぃ|でぃ|うぃ|うぇ|うぉ/g, (pair) => SHORT_KANA[pair])
-  const { length } = romajiToHiragana(text)
-  const reading = [kana, short].find((spelling) => spelling.length === length)
-  const kanaAt = (offset: number) => reading?.[romajiToHiragana(text.slice(0, offset)).length]
+  const reading = [kana, short]
+    .map((spelling) => ({ spelling, ...markNasals(text, spelling) }))
+    .find(({ spelling, kanaBefore }) => kanaBefore(text.length) === spelling.length)
+  const kanaAt = (offset: number) => reading?.spelling[reading.kanaBefore(offset)]
+  reading?.nasals.forEach((offset) => others.set(offset, { length: 1, keys: ['nn', "n'"] }))
   for (let i = 0; i < text.length; i += 1) {
     const before = text[i - 1]
     if (text[i] === '-' && before && isRomanVowel(before)) others.set(i, { length: 1, keys: [before] })

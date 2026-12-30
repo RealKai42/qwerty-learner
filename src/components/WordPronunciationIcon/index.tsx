@@ -68,7 +68,7 @@ const Icon = React.forwardRef<
     )
 
     // On a slow computer, a click can come before the sound that the pointer has asked for. The service may also turn that
-    // sound down after the click, and then another one takes its place.
+    // sound down after the click, and then another one takes its place. The click waits until one of them plays, or none can.
     const isWaitingRef = useRef(false)
     const playSound = useCallback(() => {
       isWaitingRef.current = true
@@ -90,11 +90,9 @@ const Icon = React.forwardRef<
 
     useEffect(() => {
       if (!isReady) return
-      const isWaiting = isWaitingRef.current
-      isWaitingRef.current = false
       // `play` is recreated when this word's Howl exists. Calling it then
       // queues playback if the file is still downloading.
-      if (autoPlay || isWaiting) playUnlessPlaying()
+      if (autoPlay || isWaitingRef.current) playUnlessPlaying()
     }, [autoPlay, isReady, playUnlessPlaying])
 
     useEffect(() => {
@@ -117,7 +115,10 @@ const Icon = React.forwardRef<
       () => ({
         play: playSound,
         playAgain,
-        stop,
+        stop: () => {
+          isWaitingRef.current = false
+          stop()
+        },
         isPlaying: () => isPlaying,
         isLoaded,
         isExpected: () => autoPlay && !hasPlayedRef.current && !hasFailed,

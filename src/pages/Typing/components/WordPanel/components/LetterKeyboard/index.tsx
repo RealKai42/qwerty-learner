@@ -8,7 +8,8 @@ import IconKeyboard from '~icons/tabler/keyboard'
 
 const ROWS = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm']
 const KEY =
-  'relative flex h-9 w-9 items-center justify-center rounded-md text-[15px] leading-none [@media(max-height:760px)]:h-8 [@media(max-height:640px)]:h-7 [@media(max-height:640px)]:w-7 [@media(max-height:640px)]:text-sm'
+  'relative flex w-9 items-center justify-center rounded-md text-[15px] leading-none [@media(max-height:740px)]:w-7 [@media(max-height:740px)]:text-sm'
+const HEIGHT = 'h-9 [@media(max-height:800px)]:h-8 [@media(max-height:740px)]:h-7!'
 const NEXT_KEY = 'bg-primary text-primary-foreground'
 const OTHER_KEY = 'key-cap text-secondary-foreground'
 
@@ -24,20 +25,20 @@ function LetterKeyboard({ nextKey }: LetterKeyboardProps) {
   const isShifted = nextKey !== undefined && nextKey !== nextKey.toLowerCase()
 
   return (
-    <div className="flex flex-col items-center">
+    <div className="relative flex flex-col items-center">
       {isShown && (
         <div
           aria-hidden="true"
           data-testid="letter-keyboard"
-          className="mb-1 flex flex-col items-center gap-1.5 select-none [@media(max-height:640px)]:mb-0 [@media(max-height:640px)]:gap-1"
+          className="flex flex-col items-center gap-1.5 select-none [@media(max-height:740px)]:gap-1"
         >
           {ROWS.map((row, index) => (
-            <div key={row} className="flex gap-1.5 [@media(max-height:640px)]:gap-1">
-              {index === 2 && <span className={`${KEY} w-13! text-xs! ${isShifted ? NEXT_KEY : OTHER_KEY}`}>Shift</span>}
+            <div key={row} className="flex gap-1.5 [@media(max-height:740px)]:gap-1">
+              {index === 2 && <span className={`${KEY} ${HEIGHT} w-13! text-xs! ${isShifted ? NEXT_KEY : OTHER_KEY}`}>Shift</span>}
               {row.split('').map((key) => {
                 const isNext = nextKey?.toLowerCase() === key
                 return (
-                  <span key={key} data-next={isNext || undefined} className={`${KEY} ${isNext ? NEXT_KEY : OTHER_KEY}`}>
+                  <span key={key} data-next={isNext || undefined} className={`${KEY} ${HEIGHT} ${isNext ? NEXT_KEY : OTHER_KEY}`}>
                     {HANGUL_KEYS[isNext && isShifted ? key.toUpperCase() : key]}
                     <span className={`absolute right-1 bottom-0.5 text-[9px] ${isNext ? 'opacity-70' : 'text-faint-foreground'}`}>
                       {key.toUpperCase()}
@@ -50,7 +51,7 @@ function LetterKeyboard({ nextKey }: LetterKeyboardProps) {
           ))}
           <span
             data-next={nextKey === ' ' || undefined}
-            className={`${KEY} h-6! w-52! [@media(max-height:640px)]:h-3! ${nextKey === ' ' ? NEXT_KEY : OTHER_KEY}`}
+            className={`${KEY} h-6 w-52! [@media(max-height:740px)]:h-4 ${nextKey === ' ' ? NEXT_KEY : OTHER_KEY}`}
           />
         </div>
       )}
@@ -63,7 +64,10 @@ function LetterKeyboard({ nextKey }: LetterKeyboardProps) {
           setIsShown(!isShown)
           currentTarget.blur()
         }}
-        className="h-8 gap-1.5 px-2 text-xs text-muted-foreground [@media(max-height:640px)]:h-6"
+        // Beside the space bar, it takes no height from the sentence above.
+        className={`gap-1.5 px-2 text-xs text-muted-foreground ${
+          isShown ? 'absolute bottom-0 left-1/2 ml-28 h-6 [@media(max-height:740px)]:-bottom-1' : 'h-8'
+        }`}
       >
         <IconKeyboard className="h-4 w-4" />
         {t(isShown ? 'practice.hideKeyboard' : 'practice.showKeyboard')}

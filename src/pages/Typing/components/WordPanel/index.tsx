@@ -212,7 +212,12 @@ function WordPanel({ skippedCount }: WordPanelProps) {
             </div>
           </div>
         )}
-        {!isWaitingForKeyboard && <div ref={setKeyboardPlace} className="not-empty:mt-10 [@media(max-height:760px)]:not-empty:mt-4" />}
+        {!isWaitingForKeyboard && (
+          <div
+            ref={setKeyboardPlace}
+            className="not-empty:mt-10 [@media(max-height:740px)]:not-empty:mt-2! [@media(max-height:800px)]:not-empty:mt-4"
+          />
+        )}
       </div>
       <div className="flex h-12 shrink-0 items-start justify-center gap-3">
         {isShowSkip && (
