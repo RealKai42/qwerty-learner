@@ -271,6 +271,29 @@ test('the introduction has all dictionaries of the site, in its numbers too', as
     .toBe(lengths.length)
 })
 
+test('the lines of the dictionaries stay in their column, however many there are', async ({ page }) => {
+  await page.goto('/about/')
+  const groups = page.locator('#dictionaries ul.shelves > li')
+  await expect(groups.locator('svg path').first()).toHaveAttribute('d', /^M/)
+  for (const width of [1440, 1024, 820, 768, 390]) {
+    await page.setViewportSize({ width, height: 900 })
+    const sizes = await groups.evaluateAll((items) =>
+      items.map((item) => {
+        const lines = item.querySelector('svg')
+        return {
+          lines: lines ? Number.parseFloat(getComputedStyle(lines).width) : 0,
+          column: Number.parseFloat(getComputedStyle(item).width),
+        }
+      }),
+    )
+    expect(sizes).toHaveLength(6)
+    for (const { lines, column } of sizes) {
+      expect(lines, `at ${width}`).toBeGreaterThan(0)
+      expect(lines, `at ${width}`).toBeLessThanOrEqual(column + 0.5)
+    }
+  }
+})
+
 test('what is typed into the search before the script has loaded stays, and is found', async ({ page }) => {
   let load: () => void = () => undefined
   const isWanted = new Promise<void>((resolve) => (load = resolve))
