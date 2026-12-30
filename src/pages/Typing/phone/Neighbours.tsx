@@ -60,7 +60,7 @@ function Neighbour({ direction, onStep }: NeighboursProps & { direction: 'prev' 
             )}
           </span>
           {/* Half of a phone has no room for a meaning, only for its first words. */}
-          {isTransVisible && !(isNext && isListening) && (
+          {(!isNext || (isTransVisible && !isListening)) && (
             <span className="hidden truncate text-[13px] leading-4 wide:block">{word.trans.join('；')}</span>
           )}
         </span>
