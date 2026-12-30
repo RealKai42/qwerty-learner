@@ -130,8 +130,8 @@
           "zh": "多萝西画了一块亲切的牌子，上面写着“欢迎进来！”"
         },
         {
-          "en": "Dorothy painted a friendly sign that said, \"Come in!\"",
-          "zh": "多萝西画了一块热情的招牌，上面写着“欢迎光临！”"
+          "en": "The first visitor was a neighbour with a broken radio.",
+          "zh": "第一位客人是个邻居，他的收音机坏了。"
         },
         {
           "en": "\"Could you lend me one of those parts?\" he asked.",
@@ -152,16 +152,14 @@
       "parcel": "包裹",
       "expect": "期待",
       "precious": "珍贵的",
-      "diamond": "钻石",
       "guard": "守卫",
       "pocket": "口袋",
       "detective": "侦探",
       "steal": "偷",
       "main": "主要的",
       "neat": "整齐的",
-      "stone": "石头；石子",
       "valuable": "贵重的",
-      "call": "打电话"
+      "competition": "比赛"
     },
     "text": [
       [
@@ -170,8 +168,8 @@
           "zh": "加文收到一张通知单：“你的包裹今天须本人签收。”"
         },
         {
-          "en": "Grandma had told him to expect something precious. He thought of a diamond.",
-          "zh": "奶奶让他等着收一样珍贵的东西。他马上想到了钻石。"
+          "en": "Grandma had told him to expect something precious. He thought of a gold watch.",
+          "zh": "奶奶让他等着收一样珍贵的东西。他马上想到了金表。"
         },
         {
           "en": "He asked his friend Noel to be the guard.",
@@ -202,20 +200,20 @@
           "zh": "两个男孩一起把沉甸甸的包裹抬进屋。"
         },
         {
-          "en": "Inside, they found a big grey stone and a neat little note.",
-          "zh": "打开一看，里面是一块灰色的大石头和一张叠得方方正正的小纸条。"
+          "en": "Inside, they found a huge cabbage and a neat little note.",
+          "zh": "打开一看，里面是一棵巨大的卷心菜和一张整整齐齐的小纸条。"
         },
         {
-          "en": "\"This stone is very valuable,\" Grandma wrote.",
-          "zh": "奶奶写道：“这块石头可贵重了。”"
+          "en": "\"This cabbage won a competition,\" Grandma wrote.",
+          "zh": "奶奶写道：“这棵卷心菜在比赛里得了第一。”"
         },
         {
-          "en": "\"Put it on your vegetables when you salt them.\"",
-          "zh": "“腌菜的时候，把它压在上面。”"
+          "en": "\"It is very valuable, so do not let anyone steal it.\"",
+          "zh": "“它可值钱了，千万别让人偷走。”"
         },
         {
-          "en": "\"Call me if you need a second one.\"",
-          "zh": "“要是还缺一块，给我打电话。”"
+          "en": "Noel ate his last biscuit and said, \"Don't worry. Nobody will.\"",
+          "zh": "诺埃尔吃掉最后一块饼干，说：“放心，没人会偷。”"
         }
       ]
     ]
@@ -314,11 +312,11 @@
     "text": [
       [
         {
-          "en": "Dear diary, Dad got his first salary and took us to the harbour.",
-          "zh": "亲爱的日记：爸爸领了第一笔工资，带我们去了港口。"
+          "en": "Dear diary, Dad got the first salary from his new job, so we went to the harbour.",
+          "zh": "亲爱的日记：爸爸领到了新工作的第一笔工资，我们就去了港口。"
         },
         {
-          "en": "\"This is an important occasion, and we deserve a treat,\" he said.",
+          "en": "\"This is an important occasion. We deserve a treat,\" he said.",
           "zh": "他说：“这可是个重要时刻，咱们该好好享受一下。”"
         },
         {
@@ -344,7 +342,7 @@
           "zh": "爸爸的脸都绿了，立刻躺倒了。"
         },
         {
-          "en": "Mum had never sailed before, but she got us back safely.",
+          "en": "Mum had never sailed, but she got us back safely.",
           "zh": "妈妈以前从没开过船，却把我们平安带了回来。"
         }
       ],
@@ -455,7 +453,7 @@
       "pity": "遗憾",
       "mad": "发疯的",
       "waste": "浪费",
-      "return": "返回；退回",
+      "return": "返回",
       "boot": "靴子",
       "sock": "短袜"
     },
@@ -523,7 +521,7 @@
       "dream": "梦想",
       "manager": "经理",
       "sympathetic": "体谅的；表示同情的",
-      "complete": "完整的；完成",
+      "complete": "完整的",
       "determined": "坚决的；坚定的",
       "modern": "现代的；新式的",
       "several": "几个",
@@ -1239,7 +1237,7 @@
       "extremely": "非常",
       "goods": "商品",
       "normal": "正常的",
-      "suggest": "建议；暗示",
+      "suggest": "建议",
       "pile": "堆"
     },
     "text": [
@@ -1758,12 +1756,12 @@
           "zh": "“不会，”艾薇说，“你今天要修咱家的院门门闩。”"
         },
         {
-          "en": "Elliot laughed. \"That latch is not faulty. I checked it at breakfast.",
-          "zh": "埃利奥特笑了：“那门闩没毛病，我吃早饭时刚看过。"
+          "en": "Elliot laughed. \"That latch is not faulty. I checked it at breakfast.\"",
+          "zh": "埃利奥特笑了：“那门闩没毛病，我吃早饭时刚看过。”"
         },
         {
-          "en": "I am an expert on gates.\"",
-          "zh": "修门我可是内行。”"
+          "en": "\"I am an expert on gates.\"",
+          "zh": "“修门我可是内行。”"
         }
       ],
       [
@@ -1791,9 +1789,9 @@
     ]
   },
   {
-    "id": "captain-of-the-bathroom",
-    "title": "Captain of the Bathroom",
-    "titleZh": "浴室船长",
+    "id": "attack-in-the-bathroom",
+    "title": "Attack in the Bathroom",
+    "titleZh": "浴室大战",
     "words": {
       "universe": "宇宙",
       "control": "控制",
@@ -1805,7 +1803,7 @@
       "spray": "喷射；喷撒",
       "quantity": "量，数量",
       "flood": "洪水",
-      "authority": "权威；当局",
+      "authority": "权威",
       "surrounding": "周围的",
       "destruction": "破坏，毁灭",
       "smoke": "烟"
@@ -2426,7 +2424,7 @@
       "palace": "宫殿",
       "nerve": "勇气",
       "concentration": "专心",
-      "parent": "父亲；父亲",
+      "parent": "父亲",
       "suffer": "受苦",
       "appetite": "食欲",
       "calm": "沉着的",

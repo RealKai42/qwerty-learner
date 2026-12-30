@@ -439,8 +439,8 @@
       ],
       [
         {
-          "en": "Mother: Whose is this? Is it yours, Nick?",
-          "zh": "妈妈：这是谁的？尼克，是你的吗？"
+          "en": "Mother: Whose is this?",
+          "zh": "妈妈：这是谁的？"
         },
         {
           "en": "Father: Ask your brother Nick, Lucy. Perhaps it's his.",
@@ -465,8 +465,8 @@
           "zh": "这时，尼克的小妹妹露西举起了手。"
         },
         {
-          "en": "Lucy: It's my paper frog!",
-          "zh": "露西：那是我的纸青蛙！"
+          "en": "Lucy: It's my toy frog!",
+          "zh": "露西：那是我的玩具青蛙！"
         },
         {
           "en": "It needs a bath.",
@@ -1033,36 +1033,34 @@
     "title": "Can a Boat Fly?",
     "titleZh": "船会飞吗",
     "words": {
+      "milk": "牛奶",
+      "drink": "喝",
       "day": "日子",
       "sun": "太阳",
-      "bridge": "桥",
       "sky": "天空",
-      "with": "和…在一起",
       "cloud": "云",
-      "river": "河",
+      "with": "随着；和…在一起",
       "boat": "小船；船",
       "fly": "飞",
       "aeroplane": "飞机",
       "ship": "船",
-      "over": "在…上方"
+      "over": "在…上方",
+      "bridge": "桥",
+      "river": "河"
     },
     "text": [
       [
         {
-          "en": "Polly is out with her dad, Ned, on a lovely day.",
-          "zh": "天气真好，波莉跟爸爸内德出门了。"
+          "en": "Polly is at the window with a glass of milk.",
+          "zh": "波莉端着一杯牛奶站在窗边。"
         },
         {
-          "en": "The sun is hot, so they stop on the bridge.",
-          "zh": "太阳很晒，两人在桥上停了下来。"
+          "en": "It is a grey day.",
+          "zh": "今天是阴天。"
         },
         {
-          "en": "There is only one small cloud in the sky.",
-          "zh": "天上只有一小朵云。"
-        },
-        {
-          "en": "Under them, little boats go up and down the river.",
-          "zh": "桥下，小船在河上来来往往。"
+          "en": "There is no sun in the sky, only one big cloud.",
+          "zh": "天上没有太阳，只有一大片云。"
         }
       ],
       [
@@ -1079,22 +1077,26 @@
           "zh": "波莉：那大轮船呢？"
         },
         {
-          "en": "Ned: No. Boats never, never, never...",
-          "zh": "内德：也不会。船呀，绝对、绝对、绝对……"
+          "en": "Ned: No. Drink your milk, please.",
+          "zh": "内德：也不会。快把牛奶喝了。"
         },
         {
-          "en": "Polly: Look up, Dad!",
-          "zh": "波莉：爸爸，快看上面！"
+          "en": "Polly: But I can see a boat over the bridge!",
+          "zh": "波莉：可是我看见桥的上面有一条船！"
         }
       ],
       [
         {
-          "en": "A little red boat is going over their heads!",
-          "zh": "一条红色的小船正从他们头顶上飞过去！"
+          "en": "Ned comes to the window.",
+          "zh": "内德走到窗边。"
         },
         {
-          "en": "A big crane is lifting it out of the river.",
-          "zh": "原来是一台大吊车正把它从河里吊起来。"
+          "en": "A little red boat is up in the air over the river!",
+          "zh": "一条红色的小船正悬在河的上空！"
+        },
+        {
+          "en": "A big crane is lifting it out of the water.",
+          "zh": "原来是一台大吊车正把它从水里吊起来。"
         },
         {
           "en": "Polly: Is it an aeroplane now, Dad?",
@@ -1198,12 +1200,12 @@
           "zh": "皮特正在一家花店门前干活。"
         },
         {
-          "en": "He is going to paint a seat pink.",
-          "zh": "他要把一张长椅刷成粉红色。"
+          "en": "He must paint the old seat by the door.",
+          "zh": "他得把门边那张旧长椅刷一遍。"
         },
         {
-          "en": "Pink is his favourite colour.",
-          "zh": "粉红色是他最喜欢的颜色。"
+          "en": "His favourite colour is blue, but the shop wants pink.",
+          "zh": "他最喜欢的颜色是蓝色，可店里要粉红色。"
         },
         {
           "en": "He likes to listen to loud music at work.",
@@ -2572,7 +2574,7 @@
       "Sydney": "悉尼",
       "Madrid": "马德里",
       "Moscow": "莫斯科",
-      "return": "返回；往返",
+      "return": "返回",
       "poor": "可怜的"
     },
     "text": [
@@ -3145,12 +3147,8 @@
       ],
       [
         {
-          "en": "Then he says, \"Please forget this.",
-          "zh": "接着他又说：“请把这事忘了吧。"
-        },
-        {
-          "en": "It will not happen again.\"",
-          "zh": "以后不会再发生了。”"
+          "en": "\"Please forget this,\" he says. \"It will not happen again.\"",
+          "zh": "“请把这事忘了吧，”他说，“以后不会再发生了。”"
         },
         {
           "en": "But Dot is already writing in her book.",
@@ -3446,12 +3444,12 @@
           "zh": "那位男士尴尬极了。"
         },
         {
-          "en": "\"Sorry! The camera was the wrong way round.",
-          "zh": "“对不起！我把相机拿反了。"
+          "en": "\"Sorry! The camera was the wrong way round.\"",
+          "zh": "“对不起！我把相机拿反了。”"
         },
         {
-          "en": "They are all of my ugly face!\"",
-          "zh": "拍的全是我这张丑脸！”"
+          "en": "\"The photos are all of my ugly face!\"",
+          "zh": "“拍的全是我这张丑脸！”"
         }
       ],
       [

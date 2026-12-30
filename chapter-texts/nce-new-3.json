@@ -659,7 +659,7 @@
     "words": {
       "band": "乐队",
       "thrifty": "节约的；节俭的",
-      "hire": "雇用；租出",
+      "hire": "雇用",
       "funeral": "葬礼",
       "memory": "回忆；纪念",
       "valiant": "英勇的",
@@ -747,8 +747,8 @@
     "text": [
       [
         {
-          "en": "Rupert, I aired my silk tie on Sunday, and now it has a spot of grease on it.",
-          "zh": "鲁珀特，星期天我把我的真丝领带拿出去晾了晾，现在上面多了一块油渍。"
+          "en": "Note on the fridge: Rupert, I aired my silk tie, and now it has a spot of grease on it.",
+          "zh": "冰箱上的便条：鲁珀特，我把真丝领带拿出去晾了晾，现在上面多了一块油渍。"
         },
         {
           "en": "You are the only other person here, so I accuse you of theft.",
@@ -882,8 +882,6 @@
     "title": "The Gnome's Ransom",
     "titleZh": "花园矮人的赎金",
     "words": {
-      "wealthy": "富有的；富的",
-      "orderly": "整齐的",
       "considerable": "相当大的",
       "shock": "震惊",
       "anonymous": "匿名的",
@@ -892,46 +890,46 @@
       "ransom": "赎金",
       "peculiar": "奇怪的；奇异的",
       "punctually": "准时地",
-      "cardboard": "硬纸板",
       "kidnapper": "绑匪；绑架者",
       "withdraw": "撤退",
-      "emotionally": "情绪上；感情上"
+      "emotionally": "情绪上；感情上",
+      "lord": "勋爵"
     },
     "text": [
       [
         {
-          "en": "Mr. Pemberton was a wealthy man with an orderly garden where no ball ever landed.",
-          "zh": "彭伯顿先生很有钱，花园收拾得整整齐齐，从来没有一个球落进去过。"
+          "en": "Tove and her friends had nowhere to play football, but Mr. Pemberton next door had a perfect lawn.",
+          "zh": "托芙和朋友们没地方踢球，可隔壁彭伯顿先生家有一片绝好的草坪。"
         },
         {
-          "en": "One Monday he got a considerable shock: his favourite gnome had gone.",
-          "zh": "一个星期一，他大受打击：他最心爱的花园矮人不见了。"
+          "en": "He sat there alone with his stone gnome, Lord Percy.",
+          "zh": "他总是一个人坐在那里，陪着他的是石头花园矮人珀西勋爵。"
         },
         {
-          "en": "An anonymous letter explained the disappearance.",
-          "zh": "一封匿名信说明了它的去向。"
+          "en": "On Monday he got a considerable shock: where Lord Percy had stood lay an anonymous letter.",
+          "zh": "星期一，他大吃一惊：珀西勋爵站的地方，躺着一封匿名信。"
         }
       ],
       [
         {
-          "en": "\"Dear Sir, your gnome's ransom is an afternoon of football on your lawn, Saturday at three.\"",
-          "zh": "“亲爱的先生：想赎回矮人，星期六三点起，让人在您的草坪上踢一下午球。”"
+          "en": "\"Dear Sir, your gnome's ransom is football on your lawn, Saturday at three.\"",
+          "zh": "“亲爱的先生：想赎回矮人，星期六三点，让人在您的草坪上踢球。”"
         },
         {
-          "en": "Every letter S in it faced the wrong way, which was peculiar.",
+          "en": "Every letter S faced the wrong way, which was peculiar.",
           "zh": "怪的是，信里每个字母S都是反的。"
         },
         {
-          "en": "On Saturday he stepped out punctually at three with a large cardboard box.",
-          "zh": "星期六三点整，他抱着一个大纸板箱准时出了门。"
+          "en": "He told nobody about the disappearance, and on Saturday he came out punctually at three.",
+          "zh": "矮人失踪的事他没告诉任何人，星期六三点整，他准时走了出来。"
         },
         {
-          "en": "A little girl called Tove was waiting with a ball and the gnome.",
-          "zh": "一个叫托芙的小姑娘带着球和矮人等在那里。"
+          "en": "Tove was waiting with a ball under one arm and Lord Percy under the other.",
+          "zh": "托芙等在那里，一只胳膊夹着球，另一只夹着珀西勋爵。"
         },
         {
-          "en": "He made the box into a goal and stood in front of it.",
-          "zh": "他把纸箱改成球门，然后往门前一站。"
+          "en": "He stood the gnome on the grass, put down his hat nearby and called it a goal.",
+          "zh": "他把矮人立在草地上，在旁边放下自己的帽子，说这就是球门。"
         }
       ],
       [
@@ -948,8 +946,8 @@
           "zh": "托芙刚要照办，彭伯顿先生却一动不动。"
         },
         {
-          "en": "\"She cannot withdraw now, madam,\" he said emotionally. \"It is two goals each!\"",
-          "zh": "“她现在可不能撤，太太！”他激动地说，“现在是二比二！”"
+          "en": "\"She cannot withdraw now,\" he said emotionally. \"It is two goals each!\"",
+          "zh": "“她现在可不能撤！”他激动地说，“现在是二比二！”"
         }
       ]
     ]
@@ -1042,10 +1040,8 @@
       "role": "角色",
       "part": "角色",
       "sire": "陛下",
-      "aristocrat": "贵族",
       "gaoler": "监狱看守",
       "imprison": "监禁；关押",
-      "Bastille": "巴士底狱",
       "curtain": "窗帘",
       "cell": "牢房；单人监房",
       "proceed": "继续进行",
@@ -1064,12 +1060,12 @@
           "zh": "他盼着演国王，好让人叫他一声“陛下”。"
         },
         {
-          "en": "Instead, he was a wicked aristocrat, and his gaoler, aged six, had to imprison him.",
-          "zh": "结果他演的是个坏贵族，六岁的小看守非把他关起来不可。"
+          "en": "Instead, he was a cruel duke, and his gaoler, aged six, had to imprison him.",
+          "zh": "结果他演的是个坏公爵，六岁的小看守非把他关起来不可。"
         },
         {
-          "en": "The Bastille was the cupboard under the stairs, with a blanket for a curtain.",
-          "zh": "“巴士底狱”就是楼梯下的储物间，挂条毯子当帘子。"
+          "en": "The prison was the cupboard under the stairs, with a blanket for a curtain.",
+          "zh": "监狱就是楼梯下的储物间，挂条毯子当帘子。"
         }
       ],
       [
@@ -1104,7 +1100,7 @@
           "zh": "半个钟头后，波比回来宣布他自由了。"
         },
         {
-          "en": "\"Free?\" said Vikram, hiding a wrapper. \"A man this wicked should get life!\"",
+          "en": "\"Free?\" said Vikram, hiding a wrapper. \"A man this cruel should get life!\"",
           "zh": "“自由？”维克拉姆藏起一张包装纸，“像我这么坏的人，应该判无期！”"
         }
       ]
@@ -1115,7 +1111,6 @@
     "title": "Number Seven",
     "titleZh": "七号",
     "words": {
-      "stroll": "散步",
       "impulse": "冲动",
       "dozen": "十二个",
       "snail": "蜗牛",
@@ -1132,8 +1127,8 @@
     "text": [
       [
         {
-          "en": "After the rain, Wim went for a stroll and, on a sudden impulse, carried home a dozen snails.",
-          "zh": "雨后，维姆出去散步，一时冲动带回了十二只蜗牛。"
+          "en": "On an impulse, Wim filled his lunch box with a dozen snails from the school wall.",
+          "zh": "维姆一时冲动，从学校墙上捉了十二只蜗牛，装满了饭盒。"
         },
         {
           "en": "He settled them in the bathroom, with wet leaves and every other luxury.",
@@ -1584,8 +1579,8 @@
           "zh": "他总是穿着睡袍在高出街面的前院里坐一整天，像坐在舞台上。"
         },
         {
-          "en": "His neighbour, Mrs. Crabb, has asked the council to reprimand him.",
-          "zh": "邻居克拉布太太已经要求社区出面训斥他。"
+          "en": "His neighbour, Mrs. Plunkett, has asked the council to reprimand him.",
+          "zh": "邻居普伦基特太太已经要求社区出面训斥他。"
         }
       ],
       [
@@ -1610,8 +1605,8 @@
           "zh": "我把它们修好摆到路边，谁都可以坐。"
         },
         {
-          "en": "Dorothy: Mrs. Crabb says that your chairs spoil the street.",
-          "zh": "多萝西：克拉布太太说您的椅子有损街容。"
+          "en": "Dorothy: Mrs. Plunkett says that your chairs spoil the street.",
+          "zh": "多萝西：普伦基特太太说您的椅子有损街容。"
         },
         {
           "en": "Fennick: She is a bit of a snob, but her legs get as tired as anyone's.",
@@ -1620,8 +1615,8 @@
       ],
       [
         {
-          "en": "Dorothy looked over the wall, and there was Mrs. Crabb, waiting for the bus on one of his chairs.",
-          "zh": "多萝西往墙外一看，克拉布太太正坐在他的一把椅子上等公交车。"
+          "en": "Dorothy looked over the wall, and there was Mrs. Plunkett, waiting for the bus on one of his chairs.",
+          "zh": "多萝西往墙外一看，普伦基特太太正坐在他的一把椅子上等公交车。"
         },
         {
           "en": "\"Tell her,\" said the lovable old man, \"that the blue one has a softer seat.\"",
@@ -2120,8 +2115,8 @@
       ],
       [
         {
-          "en": "It is very hard, so people often shape it with saws and files.",
-          "zh": "它很硬，所以人们常用锯子和锉刀给它整形。"
+          "en": "A knife hardly marks it, so people often shape it with saws and files.",
+          "zh": "刀在上面几乎划不出印子，所以人们常用锯子和锉刀给它整形。"
         },
         {
           "en": "In a shed, a worker may turn it on a machine and engrave a dot for an animal's eye.",
@@ -2317,7 +2312,7 @@
       "cockcrow": "黎明；鸡叫",
       "extol": "赞美",
       "rapture": "兴高采烈；欣喜",
-      "breed": "繁殖；培育",
+      "breed": "繁殖",
       "illusion": "错觉",
       "twitter": "鸟叫声；吱吱叫",
       "acquaintance": "熟人",
