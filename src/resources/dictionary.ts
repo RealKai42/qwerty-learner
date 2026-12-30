@@ -10045,6 +10045,28 @@ const italianDicts: DictionaryResource[] = [
     language: 'it',
     languageCategory: 'it',
   },
+  {
+    id: 'italian-health',
+    name: '意大利语看病买药',
+    description: '在意大利看病用的三百多个词：挂号、说症状、病名、检查、药房说明书上的话，每个词有例句',
+    category: '意大利语学习',
+    tags: ['日常用词'],
+    url: '/dicts/Italian_Health.json',
+    length: 339,
+    language: 'it',
+    languageCategory: 'it',
+  },
+  {
+    id: 'italian-home',
+    name: '意大利语租房和住家',
+    description: '在意大利租房、住家用的近三百个词：看房、合同、物业、报修、家具和打扫，每个词有例句',
+    category: '意大利语学习',
+    tags: ['日常用词'],
+    url: '/dicts/Italian_Home.json',
+    length: 288,
+    language: 'it',
+    languageCategory: 'it',
+  },
 ]
 
 // 韩语词典

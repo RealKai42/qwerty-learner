@@ -28,9 +28,17 @@
     "text": "Si può sostare a condizione che ci sia spazio.",
     "zh": "只要有地方就可以停放。"
   },
+  "a digiuno": {
+    "text": "Domani venga a digiuno.",
+    "zh": "明天请空腹来。"
+  },
   "a due": {
     "text": "I corni suonano a due.",
     "zh": "两支圆号齐奏。"
+  },
+  "a induzione": {
+    "text": "I fornelli a induzione sono sicuri.",
+    "zh": "电磁灶很安全。"
   },
   "a media cottura": {
     "text": "La vorrei a media cottura.",
@@ -100,6 +108,14 @@
   "a righe": {
     "text": "Preferisco la camicia a righe.",
     "zh": "我更喜欢条纹衬衫。"
+  },
+  "a stomaco pieno": {
+    "text": "È meglio a stomaco pieno.",
+    "zh": "最好饭后吃。"
+  },
+  "a stomaco vuoto": {
+    "text": "Non la prenda a stomaco vuoto.",
+    "zh": "不要空腹吃。"
   },
   "a tempo": {
     "text": "Dopo il ritardando, torna a tempo.",
@@ -419,6 +435,10 @@
     "zh": "我们在海边租一栋房子。",
     "form": "affittiamo"
   },
+  "affittasi": {
+    "text": "Sul portone c'è scritto affittasi.",
+    "zh": "大门上写着出租。"
+  },
   "affollato": {
     "text": "L'autobus è affollato.",
     "zh": "公交车很挤。"
@@ -456,6 +476,10 @@
   "aggiunto": {
     "text": "Ho aggiunto un po' di sale.",
     "zh": "我加了点盐。"
+  },
+  "aggiustare": {
+    "text": "Mio zio sa aggiustare tutto.",
+    "zh": "我叔叔什么都会修。"
   },
   "agire": {
     "text": "Dobbiamo agire subito.",
@@ -503,6 +527,10 @@
   "al banco": {
     "text": "Al banco o al tavolo?",
     "zh": "吧台喝还是坐着喝？"
+  },
+  "al bisogno": {
+    "text": "Le gocce si prendono al bisogno.",
+    "zh": "滴剂需要时再用。"
   },
   "al dente": {
     "text": "Mi piace la pasta al dente.",
@@ -574,6 +602,11 @@
   "allargando": {
     "text": "Il coro chiude allargando.",
     "zh": "合唱以渐宽收尾。"
+  },
+  "allattare": {
+    "text": "Sto allattando mio figlio.",
+    "zh": "我在给儿子喂奶。",
+    "form": "allattando"
   },
   "allegare": {
     "text": "Allego una foto all'email.",
@@ -846,9 +879,17 @@
     "text": "La ruota anteriore è sgonfia.",
     "zh": "前轮没气了。"
   },
+  "anticipare": {
+    "text": "Devo anticipare due mesi di affitto.",
+    "zh": "我要预付两个月房租。"
+  },
   "antico": {
     "text": "Questo ponte è molto antico.",
     "zh": "这座桥很古老。"
+  },
+  "anticoncezionale": {
+    "text": "Prendo la pillola anticoncezionale.",
+    "zh": "我吃避孕药。"
   },
   "antipatico": {
     "text": "Il nuovo capo è antipatico.",
@@ -937,6 +978,10 @@
   "appunto": {
     "text": "È proprio quello che dico, appunto.",
     "zh": "正是，我说的就是这个。"
+  },
+  "apra bene la bocca": {
+    "text": "Apra bene la bocca e dica aaa.",
+    "zh": "请把嘴张大，说「啊」。"
   },
   "aprile": {
     "text": "Ad aprile piove spesso.",
@@ -1115,6 +1160,10 @@
     "text": "Niente vino, sono astemio.",
     "zh": "不要酒，我不喝酒。"
   },
+  "astenersi agenzie": {
+    "text": "L'annuncio dice astenersi agenzie.",
+    "zh": "广告写着中介勿扰。"
+  },
   "ateo": {
     "text": "Mio padre è ateo.",
     "zh": "我爸爸是无神论者。"
@@ -1177,6 +1226,11 @@
     "zh": "价格年年涨。",
     "form": "aumentano"
   },
+  "auscultare": {
+    "text": "Il medico mi ausculta i polmoni.",
+    "zh": "医生听我的肺。",
+    "form": "ausculta"
+  },
   "autenticare": {
     "text": "Devo autenticare la firma.",
     "zh": "我要公证签名。"
@@ -1238,6 +1292,16 @@
       "ha",
       "la",
       "precedenza"
+    ]
+  },
+  "avere mal di testa": {
+    "text": "Quando non dormo ho mal di testa.",
+    "zh": "我睡不好就头疼。",
+    "form": [
+      "ho",
+      "mal",
+      "di",
+      "testa"
     ]
   },
   "avere ragione": {
@@ -1393,6 +1457,10 @@
     "text": "Il latte lo voglio ben caldo.",
     "zh": "牛奶我要热一点的。"
   },
+  "ben collegato": {
+    "text": "Il quartiere è ben collegato.",
+    "zh": "这个区交通方便。"
+  },
   "ben cotto": {
     "text": "La bistecca la vuole ben cotta?",
     "zh": "牛排要全熟吗？",
@@ -1408,6 +1476,10 @@
   "bene": {
     "text": "Parli bene italiano.",
     "zh": "你意大利语说得很好。"
+  },
+  "benigno": {
+    "text": "Per fortuna è benigno.",
+    "zh": "幸好是良性的。"
   },
   "benvenuto": {
     "text": "Benvenuti a Roma!",
@@ -2172,6 +2244,10 @@
     "text": "Le verdure le vorrei con poco olio.",
     "zh": "蔬菜请少放油。"
   },
+  "con ricetta": {
+    "text": "L'antibiotico si vende solo con ricetta.",
+    "zh": "抗生素只凭处方卖。"
+  },
   "con sentimento": {
     "text": "Suona la melodia con sentimento.",
     "zh": "带感情地演奏旋律。"
@@ -2550,6 +2626,10 @@
     "text": "Il passaggio è cromatico.",
     "zh": "这个经过句是半音进行。"
   },
+  "cronico": {
+    "text": "È un dolore cronico.",
+    "zh": "这是慢性疼痛。"
+  },
   "crudo": {
     "text": "Mio marito non mangia pesce crudo.",
     "zh": "我丈夫不吃生鱼。"
@@ -2605,6 +2685,10 @@
     "text": "Due pizze da portare via.",
     "zh": "两个披萨打包带走。"
   },
+  "da privato": {
+    "text": "Cerco un appartamento da privato.",
+    "zh": "我找房东直租的公寓。"
+  },
   "da qualche parte": {
     "text": "L'ho già visto da qualche parte.",
     "zh": "我在哪儿见过他。"
@@ -2612,6 +2696,14 @@
   "da quando": {
     "text": "Da quando vive qui è più felice.",
     "zh": "自从住在这里，他更快乐了。"
+  },
+  "da quanto tempo": {
+    "text": "Da quanto tempo ha la tosse?",
+    "zh": "您咳嗽多久了？"
+  },
+  "da ristrutturare": {
+    "text": "La casa costa poco perché è da ristrutturare.",
+    "zh": "房子便宜，因为要翻新。"
   },
   "da solo": {
     "text": "Vive da solo da due anni.",
@@ -2852,6 +2944,10 @@
     "text": "I lavori fanno deviare il traffico.",
     "zh": "施工让车流改道。"
   },
+  "devitalizzare": {
+    "text": "Bisogna devitalizzare il dente.",
+    "zh": "这颗牙要做根管治疗。"
+  },
   "devo": {
     "text": "Devo studiare.",
     "zh": "我得学习。"
@@ -2863,6 +2959,10 @@
   "di": {
     "text": "È la macchina di Luca.",
     "zh": "这是卢卡的车。"
+  },
+  "di fronte": {
+    "text": "Il supermercato è di fronte.",
+    "zh": "超市在对面。"
   },
   "di nuovo": {
     "text": "Prova di nuovo.",
@@ -2880,6 +2980,14 @@
     "text": "Di solito pranzo in ufficio.",
     "zh": "我平时在办公室吃午饭。"
   },
+  "di sopra": {
+    "text": "Di sopra vive una famiglia con due bambini.",
+    "zh": "楼上住着一家四口。"
+  },
+  "di sotto": {
+    "text": "Di sotto c'è un bar.",
+    "zh": "楼下是咖啡馆。"
+  },
   "di stagione": {
     "text": "Usiamo solo verdure di stagione.",
     "zh": "我们只用应季蔬菜。"
@@ -2887,6 +2995,10 @@
   "dia": {
     "text": "Mi dia un chilo di mele.",
     "zh": "请给我一公斤苹果。"
+  },
+  "diabetico": {
+    "text": "Sono diabetico, non mangio dolci.",
+    "zh": "我有糖尿病，不吃甜食。"
   },
   "diamo": {
     "text": "Diamo da bere alle piante.",
@@ -3023,6 +3135,11 @@
     "zh": "我忘了密码。",
     "form": "dimenticato"
   },
+  "dimettere": {
+    "text": "Mi dimettono venerdì.",
+    "zh": "他们让我星期五出院。",
+    "form": "dimettono"
+  },
   "dimettersi": {
     "text": "Il ministro si è dimesso.",
     "zh": "部长辞职了。",
@@ -3150,6 +3267,10 @@
   "disonesto": {
     "text": "È un commerciante disonesto.",
     "zh": "他是个不老实的商人。"
+  },
+  "disordinato": {
+    "text": "Il mio coinquilino è disordinato.",
+    "zh": "我室友邋遢。"
   },
   "disossare": {
     "text": "Il cuoco disossa il pollo.",
@@ -3282,9 +3403,17 @@
     "text": "Il gatto è un animale domestico.",
     "zh": "猫是宠物。"
   },
+  "donare il sangue": {
+    "text": "Vado a donare il sangue.",
+    "zh": "我去献血。"
+  },
   "dopo": {
     "text": "Ci sentiamo dopo.",
     "zh": "我们过会儿再联系。"
+  },
+  "dopo i pasti": {
+    "text": "Lo sciroppo va preso dopo i pasti.",
+    "zh": "糖浆饭后喝。"
   },
   "dopodomani": {
     "text": "L'esame è dopodomani.",
@@ -3302,6 +3431,10 @@
   "dove": {
     "text": "Dove abiti?",
     "zh": "你住在哪里？"
+  },
+  "dove le fa male": {
+    "text": "Mi dica, dove le fa male?",
+    "zh": "您说说，哪儿疼？"
   },
   "dovere": {
     "text": "Devo studiare.",
@@ -3652,6 +3785,14 @@
     "zh": "我们在家。",
     "form": "siamo"
   },
+  "essere dimesso": {
+    "text": "Il paziente sarà dimesso domani.",
+    "zh": "病人明天出院。",
+    "form": [
+      "sarà",
+      "dimesso"
+    ]
+  },
   "essere in grado": {
     "text": "Sei in grado di guidare?",
     "zh": "你能开车吗？",
@@ -3721,6 +3862,10 @@
   "faccia": {
     "text": "Voglio che tu faccia presto.",
     "zh": "我要你快点。"
+  },
+  "faccia un respiro profondo": {
+    "text": "Faccia un respiro profondo e lo trattenga.",
+    "zh": "请深吸一口气，然后屏住。"
   },
   "facciamo": {
     "text": "Facciamo una pausa.",
@@ -3847,6 +3992,18 @@
       "finta"
     ]
   },
+  "fare i raggi": {
+    "text": "Devo fare i raggi al torace.",
+    "zh": "我要拍胸部 X 光。"
+  },
+  "fare il bucato": {
+    "text": "Devo fare il bucato bianco.",
+    "zh": "我要洗白色衣物。"
+  },
+  "fare il letto": {
+    "text": "Ogni mattina devi fare il letto.",
+    "zh": "每天早上要铺床。"
+  },
   "fare il pieno": {
     "text": "Mi faccia il pieno, per favore.",
     "zh": "请加满。",
@@ -3878,6 +4035,10 @@
       "fila"
     ]
   },
+  "fare le pulizie": {
+    "text": "A chi tocca fare le pulizie?",
+    "zh": "轮到谁打扫了？"
+  },
   "fare lo sconto": {
     "text": "Vi facciamo lo sconto sul dolce.",
     "zh": "甜点给你们打折。",
@@ -3895,6 +4056,10 @@
   "fare rifornimento": {
     "text": "Dobbiamo fare rifornimento.",
     "zh": "我们得加油了。"
+  },
+  "fare rumore": {
+    "text": "Dopo le dieci non si può fare rumore.",
+    "zh": "十点后不能吵闹。"
   },
   "fare tardi": {
     "text": "Ieri ho fatto tardi al lavoro.",
@@ -4451,6 +4616,10 @@
     "text": "Stasera mangiamo gli avanzi.",
     "zh": "今晚我们吃剩菜。"
   },
+  "gli esami del sangue": {
+    "text": "Gli esami del sangue si fanno a digiuno.",
+    "zh": "验血要空腹。"
+  },
   "gli gnocchi": {
     "text": "Il giovedì mangiamo gli gnocchi.",
     "zh": "星期四我们吃土豆面疙瘩。"
@@ -4470,6 +4639,10 @@
   "gli occhiali da sole": {
     "text": "Ho perso gli occhiali da sole.",
     "zh": "我把太阳镜弄丢了。"
+  },
+  "gli orecchioni": {
+    "text": "Con gli orecchioni il viso si gonfia.",
+    "zh": "得腮腺炎脸会肿。"
   },
   "gli ottoni": {
     "text": "Gli ottoni coprono il coro.",
@@ -4506,6 +4679,11 @@
   "globale": {
     "text": "È un problema globale.",
     "zh": "这是全球性问题。"
+  },
+  "gocciolare": {
+    "text": "Il soffitto gocciola.",
+    "zh": "天花板在滴水。",
+    "form": "gocciola"
   },
   "gonfiare": {
     "text": "Devo gonfiare le gomme.",
@@ -4645,6 +4823,10 @@
     "text": "Mio zio ha i baffi.",
     "zh": "我叔叔留着小胡子。"
   },
+  "i brividi": {
+    "text": "Ho i brividi, forse ho la febbre.",
+    "zh": "我打寒战，可能发烧了。"
+  },
   "i bucatini": {
     "text": "I bucatini sono all'amatriciana.",
     "zh": "空心面配番茄腌肉酱。"
@@ -4652,6 +4834,10 @@
   "i calamari": {
     "text": "I calamari sono fritti.",
     "zh": "鱿鱼是炸的。"
+  },
+  "i calcoli": {
+    "text": "Ha i calcoli ai reni.",
+    "zh": "他有肾结石。"
   },
   "i calzini": {
     "text": "Mi servono dei calzini puliti.",
@@ -4717,6 +4903,10 @@
     "text": "I dischi dei freni sono da cambiare.",
     "zh": "刹车盘该换了。"
   },
+  "i doppi servizi": {
+    "text": "L'appartamento ha i doppi servizi.",
+    "zh": "公寓有两个卫生间。"
+  },
   "i fari": {
     "text": "Accendi i fari in galleria.",
     "zh": "进隧道要开灯。"
@@ -4724,6 +4914,10 @@
   "i fendinebbia": {
     "text": "Con la nebbia si accendono i fendinebbia.",
     "zh": "有雾时开雾灯。"
+  },
+  "i fermenti lattici": {
+    "text": "Con l'antibiotico prenda i fermenti lattici.",
+    "zh": "吃抗生素时配合吃益生菌。"
   },
   "i fiati": {
     "text": "I fiati devono respirare insieme.",
@@ -4756,6 +4950,10 @@
   "i guanti": {
     "text": "Ho perso i guanti.",
     "zh": "我把手套弄丢了。"
+  },
+  "i guanti monouso": {
+    "text": "L'infermiera mette i guanti monouso.",
+    "zh": "护士戴上一次性手套。"
   },
   "i jeans": {
     "text": "Porto sempre i jeans.",
@@ -4802,6 +5000,10 @@
     "text": "I piatti si suonano una volta sola.",
     "zh": "镲只敲一下。"
   },
+  "i pidocchi": {
+    "text": "A scuola girano i pidocchi.",
+    "zh": "学校里有虱子在传。"
+  },
   "i piselli": {
     "text": "Risotto con i piselli, buono!",
     "zh": "豌豆烩饭，真好吃！"
@@ -4809,6 +5011,10 @@
   "i primi soccorsi": {
     "text": "I primi soccorsi possono salvare la vita.",
     "zh": "急救可以救命。"
+  },
+  "i punti": {
+    "text": "Mi hanno messo cinque punti.",
+    "zh": "我缝了五针。"
   },
   "i ravioli": {
     "text": "I ravioli sono ripieni di ricotta.",
@@ -4902,6 +5108,10 @@
   "il CAP": {
     "text": "Qual è il CAP di Prato?",
     "zh": "普拉托的邮编是多少？"
+  },
+  "il CUP": {
+    "text": "Prenoti la visita al CUP.",
+    "zh": "请到预约中心预约看诊。"
   },
   "il Capodanno": {
     "text": "Cosa fate a Capodanno?",
@@ -5023,6 +5233,10 @@
     "text": "Il battistrada deve essere almeno di 1,6 millimetri.",
     "zh": "胎面花纹至少要有 1.6 毫米深。"
   },
+  "il battito": {
+    "text": "Il battito è regolare.",
+    "zh": "心跳很规律。"
+  },
   "il bel canto": {
     "text": "Il bel canto è nato in Italia.",
     "zh": "美声唱法诞生于意大利。"
@@ -5051,6 +5265,14 @@
     "text": "Un bicchiere di latte, grazie.",
     "zh": "一杯牛奶，谢谢。"
   },
+  "il bidet": {
+    "text": "In Italia ogni bagno ha il bidet.",
+    "zh": "意大利的卫生间都有坐浴盆。"
+  },
+  "il bidone": {
+    "text": "Il bidone del vetro è verde.",
+    "zh": "玻璃桶是绿色的。"
+  },
   "il biglietto": {
     "text": "Un biglietto per Firenze, per favore.",
     "zh": "请给我一张去佛罗伦萨的票。"
@@ -5058,6 +5280,10 @@
   "il bilancio": {
     "text": "Il bilancio familiare è in rosso.",
     "zh": "家里入不敷出。"
+  },
+  "il bilocale": {
+    "text": "Il bilocale va bene per una coppia.",
+    "zh": "一室一厅适合两口子。"
   },
   "il binario": {
     "text": "Da quale binario parte il treno?",
@@ -5088,6 +5314,10 @@
     "text": "Al bivio prendi la strada a destra.",
     "zh": "到岔路口走右边那条。"
   },
+  "il blackout": {
+    "text": "Il blackout è durato due ore.",
+    "zh": "停电持续了两小时。"
+  },
   "il blocco delle ruote": {
     "text": "Il blocco delle ruote fa slittare l'auto.",
     "zh": "车轮抱死会让车打滑。"
@@ -5099,6 +5329,10 @@
   "il bollettino": {
     "text": "Ho pagato il bollettino alla posta.",
     "zh": "我在邮局交了缴费单。"
+  },
+  "il bollitore": {
+    "text": "Accendi il bollitore per il tè.",
+    "zh": "开水壶烧水泡茶。"
   },
   "il bollo auto": {
     "text": "Il bollo auto si paga ogni anno.",
@@ -5147,6 +5381,19 @@
   "il brodo": {
     "text": "Quando sono malato bevo il brodo.",
     "zh": "我生病时喝肉汤。"
+  },
+  "il bruciore di stomaco": {
+    "text": "Il caffè mi dà bruciore di stomaco.",
+    "zh": "咖啡让我烧心。",
+    "form": [
+      "bruciore",
+      "di",
+      "stomaco"
+    ]
+  },
+  "il brufolo": {
+    "text": "Ho un brufolo sul naso.",
+    "zh": "我鼻子上长了个痘。"
   },
   "il bucato": {
     "text": "Faccio il bucato il sabato.",
@@ -5314,6 +5561,10 @@
     "text": "Il canone RAI è nella bolletta della luce.",
     "zh": "电视税包含在电费账单里。"
   },
+  "il canone mensile": {
+    "text": "Il canone mensile si paga entro il cinque.",
+    "zh": "月租五号前交。"
+  },
   "il cantante": {
     "text": "Il mio cantante preferito viene a Roma.",
     "zh": "我最喜欢的歌手要来罗马。"
@@ -5329,6 +5580,10 @@
   "il capo": {
     "text": "Il capo è in riunione.",
     "zh": "上司在开会。"
+  },
+  "il capogiro": {
+    "text": "Appena mi alzo ho un capogiro.",
+    "zh": "我一站起来就头晕。"
   },
   "il capolavoro": {
     "text": "Questo film è un capolavoro.",
@@ -5382,6 +5637,10 @@
   "il carcere": {
     "text": "È uscito dal carcere ieri.",
     "zh": "他昨天出狱了。"
+  },
+  "il cardiologo": {
+    "text": "Il cardiologo guarda l'elettrocardiogramma.",
+    "zh": "心脏科医生看心电图。"
   },
   "il caricabatterie": {
     "text": "Mi presti il caricabatterie?",
@@ -5450,6 +5709,10 @@
   "il catalizzatore": {
     "text": "Il catalizzatore riduce l'inquinamento.",
     "zh": "催化净化器减少污染。"
+  },
+  "il catarro": {
+    "text": "Quando tossisce esce catarro?",
+    "zh": "您咳嗽时有痰吗？"
   },
   "il catasto": {
     "text": "La casa è registrata al catasto.",
@@ -5539,6 +5802,10 @@
     "text": "Il cervello ha bisogno di riposo.",
     "zh": "大脑需要休息。"
   },
+  "il cesareo": {
+    "text": "Ha fatto il cesareo.",
+    "zh": "她做了剖宫产。"
+  },
   "il cestino": {
     "text": "Buttalo nel cestino.",
     "zh": "扔进废纸篓。"
@@ -5550,6 +5817,10 @@
   "il cetriolo": {
     "text": "Metto il cetriolo nell'insalata.",
     "zh": "我往沙拉里放黄瓜。"
+  },
+  "il check-up": {
+    "text": "Faccio un check-up all'anno.",
+    "zh": "我每年做一次体检。"
   },
   "il chilo": {
     "text": "Un chilo di pomodori, per favore.",
@@ -5687,6 +5958,14 @@
     "text": "Mi serve il suo codice fiscale.",
     "zh": "我需要您的税号。"
   },
+  "il codice rosso": {
+    "text": "Il codice rosso passa subito.",
+    "zh": "红色等级立刻处理。"
+  },
+  "il codice verde": {
+    "text": "Con il codice verde si aspetta ore.",
+    "zh": "绿色等级要等几个小时。"
+  },
   "il coefficiente di aderenza": {
     "text": "Sul ghiaccio il coefficiente di aderenza è basso.",
     "zh": "冰面上附着系数很低。"
@@ -5703,6 +5982,14 @@
     "text": "Come si scrive il cognome?",
     "zh": "姓怎么写？"
   },
+  "il coinquilino": {
+    "text": "Il mio coinquilino studia medicina.",
+    "zh": "我室友学医。"
+  },
+  "il colesterolo": {
+    "text": "Il colesterolo è un po' alto.",
+    "zh": "胆固醇有点高。"
+  },
   "il colino": {
     "text": "Passa il tè nel colino.",
     "zh": "用滤网过滤茶。"
@@ -5714,6 +6001,10 @@
   "il collega": {
     "text": "Pranzo con un collega.",
     "zh": "我和一位同事吃午饭。"
+  },
+  "il collirio": {
+    "text": "Metta il collirio la sera.",
+    "zh": "晚上滴眼药水。"
   },
   "il collo": {
     "text": "La giraffa ha il collo lungo.",
@@ -5763,6 +6054,10 @@
   "il commissariato": {
     "text": "Vada al commissariato più vicino.",
     "zh": "请去最近的警察分局。"
+  },
+  "il comodino": {
+    "text": "Il telefono è sul comodino.",
+    "zh": "手机在床头柜上。"
   },
   "il compagno": {
     "text": "È un mio compagno di classe.",
@@ -5817,6 +6112,10 @@
     "text": "Ha vinto un concorso pubblico.",
     "zh": "他考上了公职。"
   },
+  "il condizionatore": {
+    "text": "Il condizionatore perde acqua.",
+    "zh": "空调漏水。"
+  },
   "il condominio": {
     "text": "Nel mio condominio ci sono venti famiglie.",
     "zh": "我们楼里有二十户人家。"
@@ -5866,6 +6165,10 @@
     "text": "Cono o coppetta?",
     "zh": "蛋筒还是杯子？"
   },
+  "il consenso informato": {
+    "text": "Firmi il consenso informato.",
+    "zh": "请签知情同意书。"
+  },
   "il conservatorio": {
     "text": "Il conservatorio di Milano è famoso.",
     "zh": "米兰音乐学院很有名。"
@@ -5885,6 +6188,10 @@
   "il consulente del lavoro": {
     "text": "Le buste paga le fa il consulente del lavoro.",
     "zh": "工资单由劳动顾问做。"
+  },
+  "il consultorio": {
+    "text": "Il consultorio aiuta le donne incinte.",
+    "zh": "咨询所帮助孕妇。"
   },
   "il consumatore": {
     "text": "La legge protegge il consumatore.",
@@ -5971,9 +6278,17 @@
     "text": "Il contratto a termine scade a marzo.",
     "zh": "定期合同三月到期。"
   },
+  "il contratto di affitto": {
+    "text": "Il contratto di affitto va registrato.",
+    "zh": "租房合同要登记。"
+  },
   "il contratto registrato": {
     "text": "Serve un contratto registrato.",
     "zh": "需要已登记的合同。"
+  },
+  "il contratto transitorio": {
+    "text": "Il contratto transitorio dura fino a diciotto mesi.",
+    "zh": "短期租约最长十八个月。"
   },
   "il contribuente": {
     "text": "Ogni contribuente ha un codice fiscale.",
@@ -6006,6 +6321,10 @@
   "il coperto": {
     "text": "Il coperto costa due euro a persona.",
     "zh": "餐位费每人两欧元。"
+  },
+  "il copriletto": {
+    "text": "Il copriletto è di cotone.",
+    "zh": "床罩是棉的。"
   },
   "il coraggio": {
     "text": "Ci vuole coraggio.",
@@ -6055,6 +6374,10 @@
     "text": "I bambini giocano in cortile.",
     "zh": "孩子们在院子里玩。"
   },
+  "il cortisone": {
+    "text": "Il cortisone va usato con prudenza.",
+    "zh": "激素要谨慎用。"
+  },
   "il costo": {
     "text": "Il costo della vita è alto.",
     "zh": "生活成本很高。"
@@ -6066,6 +6389,14 @@
   "il cotone": {
     "text": "La camicia è di cotone.",
     "zh": "衬衫是棉的。"
+  },
+  "il cotone idrofilo": {
+    "text": "Serve il cotone idrofilo.",
+    "zh": "需要脱脂棉。"
+  },
+  "il crampo": {
+    "text": "Ho un crampo alla gamba.",
+    "zh": "我腿抽筋了。"
   },
   "il credente": {
     "text": "Sono credente ma non vado in chiesa.",
@@ -6121,7 +6452,16 @@
   },
   "il cuore": {
     "text": "Grazie di cuore.",
-    "zh": "衷心感谢。"
+    "zh": "衷心感谢。",
+    "other": [
+      {
+        "for": [
+          "名. 心脏"
+        ],
+        "text": "Ho il cuore che batte forte.",
+        "zh": "我心跳得很快。"
+      }
+    ]
   },
   "il curriculum": {
     "text": "Ho mandato il curriculum a tre aziende.",
@@ -6147,6 +6487,14 @@
       "datore",
       "di",
       "lavoro"
+    ]
+  },
+  "il day hospital": {
+    "text": "L'intervento si fa in day hospital.",
+    "zh": "手术当天做当天走。",
+    "form": [
+      "day",
+      "hospital"
     ]
   },
   "il debito": {
@@ -6199,6 +6547,10 @@
     "zh": "我牙疼。",
     "form": "denti"
   },
+  "il dente del giudizio": {
+    "text": "Il dente del giudizio va tolto.",
+    "zh": "智齿得拔掉。"
+  },
   "il dentifricio": {
     "text": "Il dentifricio è finito.",
     "zh": "牙膏用完了。"
@@ -6209,7 +6561,24 @@
   },
   "il deposito": {
     "text": "Vorrei fare un deposito.",
-    "zh": "我想存款。"
+    "zh": "我想存款。",
+    "other": [
+      {
+        "for": [
+          "名. 押金；存款"
+        ],
+        "text": "Il deposito è di due mesi.",
+        "zh": "押金是两个月房租。"
+      }
+    ]
+  },
+  "il deposito cauzionale": {
+    "text": "Il deposito cauzionale è di tre mesi.",
+    "zh": "押金三个月。"
+  },
+  "il dermatologo": {
+    "text": "Il dermatologo controlla i nei.",
+    "zh": "皮肤科医生检查痣。"
   },
   "il deserto": {
     "text": "Nel deserto piove poco.",
@@ -6338,6 +6707,18 @@
     "text": "È un disegno di mia figlia.",
     "zh": "这是我女儿的画。"
   },
+  "il disimpegno": {
+    "text": "Il disimpegno porta alle camere.",
+    "zh": "过道通向各个房间。"
+  },
+  "il disinfettante": {
+    "text": "Metta il disinfettante sulla ferita.",
+    "zh": "伤口上涂消毒液。"
+  },
+  "il disordine": {
+    "text": "Che disordine in questa stanza!",
+    "zh": "这房间真乱！"
+  },
   "il dispositivo": {
     "text": "Spegnete i dispositivi elettronici.",
     "zh": "请关闭电子设备。",
@@ -6355,6 +6736,10 @@
     "text": "L'agente mostra il distintivo.",
     "zh": "警察出示证章。"
   },
+  "il disturbo": {
+    "text": "Scusi il disturbo a quest'ora.",
+    "zh": "不好意思这么晚打扰。"
+  },
   "il dito": {
     "text": "Mi sono tagliato un dito.",
     "zh": "我割伤了一根手指。"
@@ -6362,6 +6747,10 @@
   "il divano": {
     "text": "Mi siedo sul divano.",
     "zh": "我坐在沙发上。"
+  },
+  "il divano letto": {
+    "text": "Gli ospiti dormono sul divano letto.",
+    "zh": "客人睡沙发床。"
   },
   "il divieto": {
     "text": "Qui c'è il divieto di sosta.",
@@ -6435,6 +6824,14 @@
     "text": "La strada è a doppio senso di circolazione.",
     "zh": "这条路双向通行。"
   },
+  "il doppio vetro": {
+    "text": "Il doppio vetro riduce il rumore.",
+    "zh": "双层玻璃降噪。"
+  },
+  "il dosaggio": {
+    "text": "Il dosaggio dipende dal peso.",
+    "zh": "剂量看体重。"
+  },
   "il dosso": {
     "text": "Prima del dosso si rallenta.",
     "zh": "过坡顶前要减速。"
@@ -6462,6 +6859,10 @@
   "il duplicato": {
     "text": "Ho chiesto un duplicato della patente.",
     "zh": "我申请补发驾照。"
+  },
+  "il fabbro": {
+    "text": "Sono rimasto fuori, chiamo il fabbro.",
+    "zh": "我被锁在外面了，叫锁匠。"
   },
   "il fagiolo": {
     "text": "Una zuppa di fagioli, per favore.",
@@ -6499,6 +6900,19 @@
   "il farmaco": {
     "text": "Questo farmaco si vende con ricetta.",
     "zh": "这种药凭处方出售。"
+  },
+  "il farmaco da banco": {
+    "text": "È un farmaco da banco.",
+    "zh": "这是非处方药。",
+    "form": [
+      "farmaco",
+      "da",
+      "banco"
+    ]
+  },
+  "il farmaco generico": {
+    "text": "Il farmaco generico costa meno.",
+    "zh": "仿制药更便宜。"
   },
   "il fascino": {
     "text": "Venezia ha un fascino unico.",
@@ -6564,6 +6978,10 @@
     "text": "Il filobus prende la corrente dai fili.",
     "zh": "无轨电车从电线取电。"
   },
+  "il filtro": {
+    "text": "Pulisci il filtro ogni mese.",
+    "zh": "每月清洗过滤网。"
+  },
   "il finale": {
     "text": "Il finale è veloce.",
     "zh": "末乐章很快。"
@@ -6588,6 +7006,10 @@
     "text": "Il vigile usa il fischietto.",
     "zh": "交警用哨子。"
   },
+  "il fisioterapista": {
+    "text": "Il fisioterapista mi fa muovere il ginocchio.",
+    "zh": "理疗师让我活动膝盖。"
+  },
   "il fiume": {
     "text": "Il fiume attraversa la città.",
     "zh": "河流穿过城市。"
@@ -6600,6 +7022,10 @@
     "text": "Il flauto traverso è di metallo.",
     "zh": "长笛是金属做的。"
   },
+  "il foglietto illustrativo": {
+    "text": "Legga il foglietto illustrativo.",
+    "zh": "请看说明书。"
+  },
   "il foglio rosa": {
     "text": "Con il foglio rosa ci si può esercitare.",
     "zh": "拿到学车许可就可以练车。"
@@ -6611,6 +7037,10 @@
   "il formaggio": {
     "text": "Vuoi il formaggio sulla pasta?",
     "zh": "意面上要加奶酪吗？"
+  },
+  "il formicolio": {
+    "text": "Sento un formicolio alle dita.",
+    "zh": "我手指发麻。"
   },
   "il fornello": {
     "text": "Hai spento il fornello?",
@@ -6659,6 +7089,10 @@
   "il fritto misto": {
     "text": "Il fritto misto è di pesce.",
     "zh": "什锦炸物是海鲜的。"
+  },
+  "il frullatore": {
+    "text": "Il frullatore fa rumore.",
+    "zh": "搅拌机很吵。"
   },
   "il frutto": {
     "text": "Il frutto non è ancora maturo.",
@@ -6778,6 +7212,10 @@
   "il genere": {
     "text": "Non mi piace questo genere di film.",
     "zh": "我不喜欢这类电影。"
+  },
+  "il gesso": {
+    "text": "Devo portare il gesso un mese.",
+    "zh": "我要打石膏一个月。"
   },
   "il gesto": {
     "text": "Con un gesto mi ha chiamato.",
@@ -6927,6 +7365,10 @@
     "zh": "阴凉处有三十度。",
     "form": "gradi"
   },
+  "il graffio": {
+    "text": "È solo un graffio.",
+    "zh": "只是擦破点皮。"
+  },
   "il grano": {
     "text": "A giugno il grano è giallo.",
     "zh": "六月麦子黄了。"
@@ -6942,6 +7384,10 @@
   "il gruppo": {
     "text": "Lavoriamo in gruppo.",
     "zh": "我们分组学习。"
+  },
+  "il gruppo sanguigno": {
+    "text": "Il mio gruppo sanguigno è zero positivo.",
+    "zh": "我的血型是 O 型阳性。"
   },
   "il guadagno": {
     "text": "Il guadagno è buono ma il lavoro è duro.",
@@ -7001,6 +7447,10 @@
     "text": "Hai visto quel lampo?",
     "zh": "你看见那道闪电了吗？"
   },
+  "il lassativo": {
+    "text": "Il lassativo si prende la sera.",
+    "zh": "泻药晚上吃。"
+  },
   "il lato": {
     "text": "Il bar è sull'altro lato della strada.",
     "zh": "咖啡馆在马路对面。"
@@ -7012,6 +7462,10 @@
   "il lattosio": {
     "text": "Non digerisco il lattosio.",
     "zh": "我乳糖不耐受。"
+  },
+  "il lavabo": {
+    "text": "Il lavabo è di ceramica.",
+    "zh": "洗脸盆是陶瓷的。"
   },
   "il lavandino": {
     "text": "Le tazze sono nel lavandino.",
@@ -7054,9 +7508,21 @@
     "text": "Il leone è il re degli animali.",
     "zh": "狮子是百兽之王。"
   },
+  "il lettino": {
+    "text": "Il lettino è coperto di carta.",
+    "zh": "诊床上铺着纸。"
+  },
   "il letto": {
     "text": "Il letto è comodo.",
     "zh": "床很舒服。"
+  },
+  "il letto a castello": {
+    "text": "I bambini dormono nel letto a castello.",
+    "zh": "孩子们睡上下铺。"
+  },
+  "il letto matrimoniale": {
+    "text": "Il letto matrimoniale occupa tutta la stanza.",
+    "zh": "双人床占满了房间。"
   },
   "il lettore": {
     "text": "Il giornale ha molti lettori.",
@@ -7083,6 +7549,10 @@
         "zh": "剧本是皮亚韦写的。"
       }
     ]
+  },
+  "il libretto delle vaccinazioni": {
+    "text": "Porti il libretto delle vaccinazioni.",
+    "zh": "请带疫苗本。"
   },
   "il libretto postale": {
     "text": "La nonna ha un libretto postale.",
@@ -7214,9 +7684,37 @@
     "text": "Il maiale in agrodolce è senza ananas.",
     "zh": "糖醋猪肉不放菠萝。"
   },
+  "il mal d'auto": {
+    "text": "Soffro il mal d'auto.",
+    "zh": "我晕车。"
+  },
+  "il mal di denti": {
+    "text": "Il mal di denti è terribile.",
+    "zh": "牙痛太难受了。"
+  },
+  "il mal di gola": {
+    "text": "Per il mal di gola bevi qualcosa di caldo.",
+    "zh": "喉咙痛就喝点热的。"
+  },
+  "il mal di schiena": {
+    "text": "Il mal di schiena dipende dal lavoro.",
+    "zh": "背痛是干活引起的。"
+  },
+  "il mal di stomaco": {
+    "text": "Dopo mangiato mi viene il mal di stomaco.",
+    "zh": "吃完饭我就胃痛。"
+  },
+  "il mal di testa": {
+    "text": "Il mal di testa non passa.",
+    "zh": "头痛一直不好。"
+  },
   "il malinteso": {
     "text": "È stato solo un malinteso.",
     "zh": "那只是个误会。"
+  },
+  "il manuale d'istruzioni": {
+    "text": "Il manuale d'istruzioni è in inglese.",
+    "zh": "说明书是英文的。"
   },
   "il manzo": {
     "text": "Il manzo costa più del pollo.",
@@ -7299,9 +7797,17 @@
     "text": "Il mediatore culturale parla cinese.",
     "zh": "文化调解员会说中文。"
   },
+  "il medicinale": {
+    "text": "Questo medicinale dà sonno.",
+    "zh": "这种药会犯困。"
+  },
   "il medico": {
     "text": "Il medico arriva subito.",
     "zh": "医生马上就到。"
+  },
+  "il medico curante": {
+    "text": "Il medico curante conosce la mia storia.",
+    "zh": "我的家庭医生了解我的病史。"
   },
   "il medico di base": {
     "text": "Ho scelto il medico di base.",
@@ -7359,6 +7865,18 @@
     "text": "La stanza è lunga quattro metri.",
     "zh": "房间长四米。",
     "form": "metri"
+  },
+  "il metro a nastro": {
+    "text": "Misura la parete con il metro a nastro.",
+    "zh": "用卷尺量墙。"
+  },
+  "il metro quadro": {
+    "text": "Quanto costa al metro quadro?",
+    "zh": "每平方米多少钱？",
+    "form": [
+      "metro",
+      "quadro"
+    ]
   },
   "il metronomo": {
     "text": "Studia lentamente con il metronomo.",
@@ -7424,9 +7942,17 @@
     "text": "Manca il nome del mittente.",
     "zh": "缺寄件人姓名。"
   },
+  "il mocio": {
+    "text": "Il mocio è nel secchio.",
+    "zh": "拖把在桶里。"
+  },
   "il modello": {
     "text": "È l'ultimo modello.",
     "zh": "这是最新款。"
+  },
+  "il modem": {
+    "text": "Spegni e riaccendi il modem.",
+    "zh": "把猫关掉再打开。"
   },
   "il modo": {
     "text": "C'è un modo più semplice.",
@@ -7468,9 +7994,17 @@
     "text": "Il Colosseo è un monumento famoso.",
     "zh": "斗兽场是著名的古迹。"
   },
+  "il morbillo": {
+    "text": "Contro il morbillo c'è il vaccino.",
+    "zh": "麻疹有疫苗。"
+  },
   "il mordente": {
     "text": "Il mordente orna la nota.",
     "zh": "波音装饰这个音。"
+  },
+  "il morso": {
+    "text": "Il morso del cane va controllato.",
+    "zh": "狗咬伤要检查。"
   },
   "il motivo": {
     "text": "Qual è il motivo del viaggio?",
@@ -7548,6 +8082,14 @@
     "text": "Ho il naso chiuso.",
     "zh": "我鼻子不通。"
   },
+  "il naso chiuso": {
+    "text": "Con il naso chiuso non dormo.",
+    "zh": "鼻塞让我睡不着。"
+  },
+  "il nastro adesivo": {
+    "text": "Chiudi lo scatolone con il nastro adesivo.",
+    "zh": "用胶带封箱。"
+  },
   "il negozio": {
     "text": "Il negozio è chiuso la domenica.",
     "zh": "商店星期天不开门。"
@@ -7561,9 +8103,21 @@
     "zh": "他没有敌人。",
     "form": "nemici"
   },
+  "il neo": {
+    "text": "Quel neo è cambiato colore.",
+    "zh": "那颗痣变了颜色。"
+  },
+  "il neonato": {
+    "text": "Il neonato pesa tre chili.",
+    "zh": "新生儿三公斤重。"
+  },
   "il neopatentato": {
     "text": "Il neopatentato non può superare i cento in autostrada.",
     "zh": "新手司机在高速上不得超过一百。"
+  },
+  "il neurologo": {
+    "text": "Il neurologo ha chiesto una TAC.",
+    "zh": "神经科医生要求做 CT。"
   },
   "il nipote": {
     "text": "Il nipote aiuta il nonno.",
@@ -7637,6 +8191,10 @@
     "text": "Mio padre è medico.",
     "zh": "我父亲是医生。"
   },
+  "il padrone di casa": {
+    "text": "Il padrone di casa abita di sotto.",
+    "zh": "房东住楼下。"
+  },
   "il paesaggio": {
     "text": "Dal treno si vede un bel paesaggio.",
     "zh": "从火车上能看到美丽的风景。"
@@ -7701,6 +8259,10 @@
     "text": "Il pannello integrativo sta sotto il segnale.",
     "zh": "辅助牌在标志下方。"
   },
+  "il pannolino": {
+    "text": "Cambio il pannolino al bambino.",
+    "zh": "我给孩子换尿布。"
+  },
   "il panorama": {
     "text": "Dal castello si vede un bel panorama.",
     "zh": "从城堡上能看到美丽的风景。"
@@ -7761,6 +8323,10 @@
   "il parmigiano": {
     "text": "Vuole il parmigiano sulla pasta?",
     "zh": "面上要加干酪吗？"
+  },
+  "il parquet": {
+    "text": "Il parquet si graffia facilmente.",
+    "zh": "木地板容易划伤。"
   },
   "il parrucchiere": {
     "text": "Ho un appuntamento dal parrucchiere.",
@@ -7896,6 +8462,10 @@
     "text": "Il pennello è troppo grosso.",
     "zh": "画笔太粗了。"
   },
+  "il pensile": {
+    "text": "I bicchieri sono nel pensile.",
+    "zh": "杯子在吊柜里。"
+  },
   "il pentagramma": {
     "text": "Il pentagramma ha cinque righe.",
     "zh": "五线谱有五条线。"
@@ -8002,6 +8572,10 @@
       }
     ]
   },
+  "il pezzo di ricambio": {
+    "text": "Il pezzo di ricambio arriva tra una settimana.",
+    "zh": "零件一周后到。"
+  },
   "il pianerottolo": {
     "text": "Lascia il pacco sul pianerottolo.",
     "zh": "把包裹放在楼梯口。"
@@ -8013,6 +8587,14 @@
   "il piano": {
     "text": "L'ufficio è al terzo piano.",
     "zh": "办公室在四楼。"
+  },
+  "il piano cottura": {
+    "text": "Il piano cottura è a induzione.",
+    "zh": "灶台是电磁的。"
+  },
+  "il piano rialzato": {
+    "text": "Abito al piano rialzato.",
+    "zh": "我住在高一楼。"
   },
   "il piano terra": {
     "text": "Il protocollo è al piano terra.",
@@ -8072,6 +8654,10 @@
     "text": "Il pittore vive a Firenze.",
     "zh": "那位画家住在佛罗伦萨。"
   },
+  "il piumone": {
+    "text": "D'inverno uso il piumone.",
+    "zh": "冬天我用羽绒被。"
+  },
   "il pizzaiolo": {
     "text": "Il pizzaiolo prepara l'impasto.",
     "zh": "披萨师傅在做面团。"
@@ -8087,6 +8673,10 @@
   "il poggiatesta": {
     "text": "Il poggiatesta protegge il collo.",
     "zh": "头枕保护颈部。"
+  },
+  "il poliambulatorio": {
+    "text": "Il poliambulatorio ha molti specialisti.",
+    "zh": "综合门诊部有很多专科医生。"
   },
   "il politico": {
     "text": "Quel politico non mi piace.",
@@ -8175,6 +8765,10 @@
     "text": "Il porto di Genova è grande.",
     "zh": "热那亚的港口很大。"
   },
+  "il portone": {
+    "text": "Il portone si chiude da solo.",
+    "zh": "大门会自动关。"
+  },
   "il porzionamento": {
     "text": "Il porzionamento si fa la mattina.",
     "zh": "早上把菜分好份。"
@@ -8198,6 +8792,10 @@
   "il posto di blocco": {
     "text": "C'è un posto di blocco all'uscita.",
     "zh": "出口有检查站。"
+  },
+  "il posto letto": {
+    "text": "Il posto letto costa trecento euro.",
+    "zh": "一个床位三百欧元。"
   },
   "il pranzo": {
     "text": "Il pranzo è pronto!",
@@ -8224,6 +8822,10 @@
     "text": "Il prelievo massimo è di mille euro.",
     "zh": "最多取一千欧元。"
   },
+  "il prelievo del sangue": {
+    "text": "Il prelievo del sangue è dalle sette alle nove.",
+    "zh": "抽血时间是七点到九点。"
+  },
   "il preludio": {
     "text": "Il preludio precede la fuga.",
     "zh": "前奏曲在赋格之前。"
@@ -8231,6 +8833,10 @@
   "il premio": {
     "text": "Ha vinto il primo premio.",
     "zh": "他得了一等奖。"
+  },
+  "il preservativo": {
+    "text": "Il preservativo protegge dalle infezioni.",
+    "zh": "避孕套能预防感染。"
   },
   "il preside": {
     "text": "Il preside vuole parlare con te.",
@@ -8247,6 +8853,10 @@
   "il prete": {
     "text": "Il prete saluta tutti all'uscita.",
     "zh": "神父在门口和大家告别。"
+  },
+  "il preventivo": {
+    "text": "L'idraulico mi ha fatto il preventivo.",
+    "zh": "水管工给我报了价。"
   },
   "il prezzemolo": {
     "text": "Manca il prezzemolo.",
@@ -8267,6 +8877,10 @@
   "il principe": {
     "text": "Il principe ha sposato Cenerentola.",
     "zh": "王子娶了灰姑娘。"
+  },
+  "il principio attivo": {
+    "text": "Il principio attivo è lo stesso.",
+    "zh": "有效成分相同。"
   },
   "il principio di incendio": {
     "text": "Con un principio di incendio spegni il motore.",
@@ -8354,6 +8968,10 @@
     "text": "Il comune ha preso un provvedimento.",
     "zh": "市政府采取了措施。"
   },
+  "il prurito": {
+    "text": "Il prurito aumenta di notte.",
+    "zh": "晚上更痒。"
+  },
   "il pubblico": {
     "text": "Il pubblico ha applaudito a lungo.",
     "zh": "观众鼓掌了很久。"
@@ -8391,6 +9009,10 @@
       "di",
       "vista"
     ]
+  },
+  "il pus": {
+    "text": "Se esce pus, vada dal medico.",
+    "zh": "流脓就去看医生。"
   },
   "il quaderno": {
     "text": "Il quaderno è nello zaino.",
@@ -8516,6 +9138,10 @@
     "text": "Il reddito imponibile è di ventimila euro.",
     "zh": "应税收入为两万欧元。"
   },
+  "il referto": {
+    "text": "Il referto si ritira online.",
+    "zh": "检查报告在网上取。"
+  },
   "il regalo": {
     "text": "Questo regalo è per te.",
     "zh": "这个礼物是给你的。"
@@ -8539,6 +9165,10 @@
   "il regno": {
     "text": "C'era una volta un piccolo regno.",
     "zh": "从前有个小王国。"
+  },
+  "il regolamento condominiale": {
+    "text": "Il regolamento condominiale vieta il rumore di notte.",
+    "zh": "住户公约禁止夜里吵闹。"
   },
   "il reparto": {
     "text": "Il reparto scarpe è al primo piano.",
@@ -8584,6 +9214,10 @@
   "il ribaltamento": {
     "text": "Il carico alto aumenta il rischio di ribaltamento.",
     "zh": "货物装得高会增加翻车风险。"
+  },
+  "il richiamo": {
+    "text": "Il richiamo è tra un mese.",
+    "zh": "加强针一个月后打。"
   },
   "il richiedente": {
     "text": "Il richiedente firma in basso.",
@@ -8642,6 +9276,10 @@
   "il ripieno": {
     "text": "Il ripieno è di carne e spinaci.",
     "zh": "馅是肉和菠菜的。"
+  },
+  "il ripostiglio": {
+    "text": "La scopa è nel ripostiglio.",
+    "zh": "扫帚在储物间。"
   },
   "il risarcimento": {
     "text": "Ha chiesto il risarcimento dei danni.",
@@ -8770,6 +9408,10 @@
     "text": "Porta il sacco a pelo.",
     "zh": "带上睡袋。"
   },
+  "il sacco della spazzatura": {
+    "text": "Chiudi bene il sacco della spazzatura.",
+    "zh": "把垃圾袋扎好。"
+  },
   "il saggio": {
     "text": "Il saggio è a giugno.",
     "zh": "汇报音乐会在六月。"
@@ -8797,6 +9439,10 @@
   "il salvagente": {
     "text": "I pedoni aspettano sul salvagente.",
     "zh": "行人在安全岛上等候。"
+  },
+  "il salvavita": {
+    "text": "È scattato il salvavita.",
+    "zh": "漏电开关跳了。"
   },
   "il sangue": {
     "text": "Domani faccio l'esame del sangue.",
@@ -8902,6 +9548,10 @@
     "text": "Ho piantato i semi di girasole.",
     "zh": "我种下了向日葵籽。",
     "form": "semi"
+  },
+  "il seminterrato": {
+    "text": "Il seminterrato è umido.",
+    "zh": "半地下室很潮。"
   },
   "il semitono": {
     "text": "Dal mi al fa c'è un semitono.",
@@ -9082,6 +9732,10 @@
     "text": "Ho sonno, vado a letto.",
     "zh": "我困了，去睡了。"
   },
+  "il sopralluogo": {
+    "text": "Facciamo un sopralluogo prima di firmare.",
+    "zh": "签字前我们去实地看看。"
+  },
   "il soprannome": {
     "text": "Il suo soprannome è Pippo.",
     "zh": "他的绰号叫皮波。"
@@ -9118,6 +9772,10 @@
     "text": "Ho comprato un souvenir per te.",
     "zh": "我给你买了件纪念品。"
   },
+  "il subaffitto": {
+    "text": "Il subaffitto è vietato dal contratto.",
+    "zh": "合同禁止转租。"
+  },
   "il successo": {
     "text": "Il film ha avuto un grande successo.",
     "zh": "电影大获成功。"
@@ -9129,6 +9787,10 @@
   "il sud": {
     "text": "Il sud è più caldo.",
     "zh": "南方更热。"
+  },
+  "il sudore": {
+    "text": "Mi sveglio pieno di sudore.",
+    "zh": "我醒来一身汗。"
   },
   "il sugo": {
     "text": "Il sugo di pomodoro è pronto.",
@@ -9190,6 +9852,10 @@
     "text": "Prendiamo un tagliere di salumi.",
     "zh": "我们要一份冷切肉拼盘。"
   },
+  "il taglio": {
+    "text": "Il taglio è profondo.",
+    "zh": "伤口很深。"
+  },
   "il talento": {
     "text": "Ha talento per la musica.",
     "zh": "他有音乐天赋。"
@@ -9205,6 +9871,10 @@
   "il tamponamento": {
     "text": "Il tamponamento è colpa di chi sta dietro.",
     "zh": "追尾通常是后车的责任。"
+  },
+  "il tampone": {
+    "text": "Il tampone è positivo.",
+    "zh": "拭子检测是阳性。"
   },
   "il tappeto": {
     "text": "Il cane dorme sul tappeto.",
@@ -9376,6 +10046,10 @@
     "zh": "暖气片是凉的。",
     "form": "termosifoni"
   },
+  "il termostato": {
+    "text": "Imposta il termostato a venti gradi.",
+    "zh": "把温控器设到二十度。"
+  },
   "il terrazzo": {
     "text": "D'estate mangiamo sul terrazzo.",
     "zh": "夏天我们在露台上吃饭。"
@@ -9391,6 +10065,10 @@
   "il tesoro": {
     "text": "Buonanotte, tesoro.",
     "zh": "晚安，宝贝。"
+  },
+  "il test di gravidanza": {
+    "text": "Il test di gravidanza è positivo.",
+    "zh": "验孕结果是阳性。"
   },
   "il test di italiano": {
     "text": "Ho superato il test di italiano A2.",
@@ -9413,13 +10091,26 @@
     "text": "Leggiamo il testo insieme.",
     "zh": "我们一起读课文。"
   },
+  "il tetano": {
+    "text": "Ha fatto il richiamo contro il tetano?",
+    "zh": "您打过破伤风加强针吗？"
+  },
   "il tetto": {
     "text": "Un gatto cammina sul tetto.",
     "zh": "一只猫在屋顶上走。"
   },
   "il ticket": {
     "text": "Il ticket per la visita è di trenta euro.",
-    "zh": "看诊自付三十欧元。"
+    "zh": "看诊自付三十欧元。",
+    "other": [
+      {
+        "for": [
+          "名. 看病自付费"
+        ],
+        "text": "Per la visita si paga il ticket.",
+        "zh": "看诊要付自付费。"
+      }
+    ]
   },
   "il tifoso": {
     "text": "Mio padre è un tifoso della Roma.",
@@ -9495,6 +10186,10 @@
     "text": "C'è un topo in cantina!",
     "zh": "地窖里有只老鼠！"
   },
+  "il torace": {
+    "text": "Respiri, le controllo il torace.",
+    "zh": "请呼吸，我检查您的胸部。"
+  },
   "il tornante": {
     "text": "In montagna ci sono molti tornanti.",
     "zh": "山路有很多发卡弯。",
@@ -9503,6 +10198,10 @@
   "il toro": {
     "text": "Il toro è un animale forte.",
     "zh": "公牛是强壮的动物。"
+  },
+  "il tostapane": {
+    "text": "Il pane è nel tostapane.",
+    "zh": "面包在烤面包机里。"
   },
   "il tovagliolo": {
     "text": "Mi passi un tovagliolo?",
@@ -9572,6 +10271,10 @@
     "text": "Il treno per Bologna è in ritardo.",
     "zh": "去博洛尼亚的火车晚点了。"
   },
+  "il triage": {
+    "text": "Al triage danno un codice colore.",
+    "zh": "分诊时给一个颜色编号。"
+  },
   "il triangolo": {
     "text": "Il cartello è un triangolo con il bordo rosso.",
     "zh": "标志是红边三角形。",
@@ -9592,6 +10295,10 @@
   "il trillo": {
     "text": "Il trillo è sul do.",
     "zh": "颤音在 do 上。"
+  },
+  "il trilocale": {
+    "text": "Il trilocale costa novecento euro.",
+    "zh": "两室一厅九百欧元。"
   },
   "il trio": {
     "text": "Il trio suona al festival.",
@@ -9617,6 +10324,10 @@
     "text": "Dal tubo di scarico esce fumo nero.",
     "zh": "排气管冒黑烟。"
   },
+  "il tumore": {
+    "text": "Il tumore è benigno.",
+    "zh": "肿瘤是良性的。"
+  },
   "il tuono": {
     "text": "Il cane ha paura dei tuoni.",
     "zh": "狗怕打雷。",
@@ -9633,6 +10344,10 @@
   "il turno": {
     "text": "Questa settimana faccio il turno di notte.",
     "zh": "这周我上夜班。"
+  },
+  "il turno delle pulizie": {
+    "text": "Il turno delle pulizie è sul frigorifero.",
+    "zh": "轮值表贴在冰箱上。"
   },
   "il turno di sera": {
     "text": "Faccio il turno di sera.",
@@ -9746,6 +10461,10 @@
     "text": "Il vicino ha un cane.",
     "zh": "邻居有一条狗。"
   },
+  "il vicino di sopra": {
+    "text": "Il vicino di sopra cammina con i tacchi.",
+    "zh": "楼上邻居穿高跟鞋走路。"
+  },
   "il vigile": {
     "text": "Il vigile regola il traffico.",
     "zh": "交警指挥交通。"
@@ -9830,6 +10549,10 @@
     "text": "Faccio il volontario in ospedale.",
     "zh": "我在医院当志愿者。"
   },
+  "il vomito": {
+    "text": "Ha vomito e febbre.",
+    "zh": "他又吐又发烧。"
+  },
   "il voto": {
     "text": "Ho preso un bel voto.",
     "zh": "我得了个好分数。"
@@ -9837,6 +10560,14 @@
   "il vulcano": {
     "text": "L'Etna è un vulcano attivo.",
     "zh": "埃特纳是一座活火山。"
+  },
+  "il water": {
+    "text": "Il water non scarica.",
+    "zh": "马桶不冲水。"
+  },
+  "il wifi": {
+    "text": "Il wifi non arriva in camera.",
+    "zh": "卧室没有无线信号。"
   },
   "il wok": {
     "text": "Il wok deve essere caldissimo.",
@@ -9858,6 +10589,10 @@
     "text": "Ci imbarchiamo tra mezz'ora.",
     "zh": "我们半小时后登机。",
     "form": "ci imbarchiamo"
+  },
+  "imbiancare": {
+    "text": "Bisogna imbiancare la camera.",
+    "zh": "卧室要刷墙。"
   },
   "immaginare": {
     "text": "Non puoi immaginare la mia gioia.",
@@ -10234,6 +10969,11 @@
     "zh": "油罐车运送易燃液体。",
     "form": "infiammabili"
   },
+  "infiammato": {
+    "text": "La gola è infiammata.",
+    "zh": "喉咙发炎了。",
+    "form": "infiammata"
+  },
   "infine": {
     "text": "Infine, vorrei ringraziare tutti.",
     "zh": "最后，我想感谢大家。"
@@ -10396,6 +11136,10 @@
   "intanto": {
     "text": "Io cucino, tu intanto apparecchia.",
     "zh": "我做饭，你先摆餐具。"
+  },
+  "intasato": {
+    "text": "Lo scarico è intasato.",
+    "zh": "下水道堵了。"
   },
   "integrare": {
     "text": "Deve integrare la documentazione.",
@@ -10607,6 +11351,10 @@
     "text": "Ha l'abitudine di alzarsi presto.",
     "zh": "他有早起的习惯。"
   },
+  "l'aborto": {
+    "text": "Dopo l'aborto ha avuto bisogno di riposo.",
+    "zh": "流产后她需要休息。"
+  },
   "l'abuso": {
     "text": "L'abuso di farmaci è pericoloso.",
     "zh": "滥用药物很危险。"
@@ -10668,13 +11416,29 @@
     "text": "Olio e aceto sono sul tavolo.",
     "zh": "油和醋在桌子上。"
   },
+  "l'acne": {
+    "text": "L'acne è comune tra i ragazzi.",
+    "zh": "青少年常长痤疮。"
+  },
   "l'acqua": {
     "text": "Una bottiglia d'acqua, per favore.",
     "zh": "请来一瓶水。"
   },
+  "l'acqua calda": {
+    "text": "Non c'è acqua calda.",
+    "zh": "没有热水。",
+    "form": [
+      "acqua",
+      "calda"
+    ]
+  },
   "l'acqua naturale": {
     "text": "L'acqua naturale o gassata?",
     "zh": "要不带气的水还是带气的？"
+  },
+  "l'acqua ossigenata": {
+    "text": "L'acqua ossigenata fa schiuma.",
+    "zh": "双氧水会起泡。"
   },
   "l'acquaplaning": {
     "text": "Con l'acquaplaning l'auto non risponde al volante.",
@@ -10687,6 +11451,10 @@
   "l'acustica": {
     "text": "L'acustica della sala è ottima.",
     "zh": "大厅的音响效果很好。"
+  },
+  "l'adattatore": {
+    "text": "Per la spina cinese serve l'adattatore.",
+    "zh": "中国插头需要转换头。"
   },
   "l'addebito": {
     "text": "L'addebito è il primo del mese.",
@@ -10721,9 +11489,17 @@
     "text": "Ti accompagno all'aeroporto.",
     "zh": "我送你去机场。"
   },
+  "l'aerosol": {
+    "text": "Il bambino fa l'aerosol la sera.",
+    "zh": "孩子晚上做雾化。"
+  },
   "l'afa": {
     "text": "Con quest'afa non si dorme.",
     "zh": "这么闷热没法睡觉。"
+  },
+  "l'affanno": {
+    "text": "Salendo le scale mi viene l'affanno.",
+    "zh": "上楼梯我会气喘。"
   },
   "l'affare": {
     "text": "Ha concluso un buon affare.",
@@ -10753,9 +11529,17 @@
     "text": "L'agente controlla i documenti.",
     "zh": "警察检查证件。"
   },
+  "l'agente immobiliare": {
+    "text": "L'agente immobiliare mi mostra la casa.",
+    "zh": "经纪人带我看房。"
+  },
   "l'agenzia": {
     "text": "Ho prenotato in agenzia.",
     "zh": "我在旅行社订的。"
+  },
+  "l'agenzia immobiliare": {
+    "text": "L'agenzia immobiliare chiede un mese di commissione.",
+    "zh": "中介收一个月租金做佣金。"
   },
   "l'aggiornamento": {
     "text": "L'aggiornamento dura dieci minuti.",
@@ -10915,6 +11699,10 @@
     "text": "Chiamate un'ambulanza!",
     "zh": "快叫救护车！"
   },
+  "l'ambulatorio": {
+    "text": "L'ambulatorio è al primo piano.",
+    "zh": "门诊室在二楼。"
+  },
   "l'amica": {
     "text": "La mia amica arriva domani.",
     "zh": "我的朋友明天到。"
@@ -10931,6 +11719,14 @@
     "text": "L'amido di mais rende densa la salsa.",
     "zh": "淀粉让酱汁变稠。"
   },
+  "l'amministratore di condominio": {
+    "text": "L'amministratore di condominio manda le spese.",
+    "zh": "物业管理员寄来费用单。"
+  },
+  "l'ammorbidente": {
+    "text": "L'ammorbidente profuma i panni.",
+    "zh": "柔顺剂让衣服香。"
+  },
   "l'amore": {
     "text": "È una storia d'amore.",
     "zh": "这是一个爱情故事。"
@@ -10942,6 +11738,10 @@
   "l'analisi": {
     "text": "L'analisi è molto precisa.",
     "zh": "分析很精确。"
+  },
+  "l'anamnesi": {
+    "text": "Il medico comincia dall'anamnesi.",
+    "zh": "医生先问病史。"
   },
   "l'ananas": {
     "text": "L'ananas è un po' acido.",
@@ -10956,6 +11756,18 @@
     "text": "L'anatra alla pechinese va ordinata prima.",
     "zh": "北京烤鸭要提前点。"
   },
+  "l'anemia": {
+    "text": "Per l'anemia prendo il ferro.",
+    "zh": "我贫血，在吃铁剂。"
+  },
+  "l'anestesia": {
+    "text": "L'anestesia è locale.",
+    "zh": "是局部麻醉。"
+  },
+  "l'anestesista": {
+    "text": "L'anestesista le farà alcune domande.",
+    "zh": "麻醉师会问您几个问题。"
+  },
   "l'angelo": {
     "text": "Sei un angelo!",
     "zh": "你真是个天使！"
@@ -10967,6 +11779,10 @@
   "l'angolo cieco": {
     "text": "La moto era nell'angolo cieco.",
     "zh": "摩托车当时在盲区里。"
+  },
+  "l'angolo cottura": {
+    "text": "Il soggiorno ha l'angolo cottura.",
+    "zh": "客厅带小厨房。"
   },
   "l'anguria": {
     "text": "D'estate mangiamo l'anguria fresca.",
@@ -10992,6 +11808,10 @@
     "text": "Ho letto l'annuncio su internet.",
     "zh": "我在网上看到了那则启事。"
   },
+  "l'annuncio di affitto": {
+    "text": "Ho visto l'annuncio di affitto online.",
+    "zh": "我在网上看到了租房广告。"
+  },
   "l'ansia": {
     "text": "Gli esami mi mettono ansia.",
     "zh": "考试让我焦虑。"
@@ -11001,6 +11821,18 @@
     "zh": "我的祖先是农民。",
     "form": "antenati"
   },
+  "l'antibiotico": {
+    "text": "L'antibiotico va finito tutto.",
+    "zh": "抗生素要吃完整个疗程。"
+  },
+  "l'antidolorifico": {
+    "text": "Mi serve un antidolorifico.",
+    "zh": "我需要止痛药。"
+  },
+  "l'antinfiammatorio": {
+    "text": "L'antinfiammatorio si prende a stomaco pieno.",
+    "zh": "抗炎止痛药要饭后吃。"
+  },
   "l'antipasto": {
     "text": "Come antipasto prendo i salumi.",
     "zh": "开胃菜我要冷切肉。"
@@ -11008,6 +11840,10 @@
   "l'antipasto misto": {
     "text": "L'antipasto misto basta per due.",
     "zh": "什锦前菜够两个人吃。"
+  },
+  "l'antistaminico": {
+    "text": "L'antistaminico può dare sonno.",
+    "zh": "抗过敏药可能犯困。"
   },
   "l'anziano": {
     "text": "L'anziano attraversa lentamente.",
@@ -11033,6 +11869,14 @@
     "text": "Cerchiamo un appartamento in centro.",
     "zh": "我们在市中心找公寓。"
   },
+  "l'appendiabiti": {
+    "text": "L'appendiabiti è all'ingresso.",
+    "zh": "衣帽架在门口。"
+  },
+  "l'appendicite": {
+    "text": "L'appendicite si opera subito.",
+    "zh": "阑尾炎要马上手术。"
+  },
   "l'applauso": {
     "text": "L'applauso è durato due minuti.",
     "zh": "掌声持续了两分钟。"
@@ -11051,7 +11895,16 @@
   },
   "l'appuntamento": {
     "text": "Ho un appuntamento alle tre.",
-    "zh": "我三点有约。"
+    "zh": "我三点有约。",
+    "other": [
+      {
+        "for": [
+          "名. 预约；约会"
+        ],
+        "text": "Ho un appuntamento dal medico alle tre.",
+        "zh": "我约了三点看医生。"
+      }
+    ]
   },
   "l'apribottiglie": {
     "text": "Dov'è l'apribottiglie?",
@@ -11166,6 +12019,10 @@
     "text": "L'arrangiamento è per pianoforte.",
     "zh": "编曲是为钢琴写的。"
   },
+  "l'arredamento": {
+    "text": "L'arredamento è moderno.",
+    "zh": "布置很现代。"
+  },
   "l'arrivo": {
     "text": "L'arrivo è alle venti.",
     "zh": "晚上八点到达。"
@@ -11190,6 +12047,10 @@
     "text": "L'artista vive a Firenze.",
     "zh": "那位艺术家住在佛罗伦萨。"
   },
+  "l'artrite": {
+    "text": "L'artrite colpisce le mani.",
+    "zh": "关节炎影响双手。"
+  },
   "l'ascensore": {
     "text": "L'ascensore non funziona.",
     "zh": "电梯坏了。"
@@ -11197,6 +12058,10 @@
   "l'asciugamano": {
     "text": "Mi serve un asciugamano pulito.",
     "zh": "我需要一条干净毛巾。"
+  },
+  "l'asciugatrice": {
+    "text": "L'asciugatrice consuma molto.",
+    "zh": "烘干机很费电。"
   },
   "l'asfalto": {
     "text": "L'asfalto bagnato è scivoloso.",
@@ -11222,6 +12087,10 @@
     "text": "L'asino porta la legna.",
     "zh": "驴子驮着柴火。"
   },
+  "l'asma": {
+    "text": "Per l'asma uso lo spray.",
+    "zh": "我用喷雾治哮喘。"
+  },
   "l'aspetto": {
     "text": "Non giudicare dall'aspetto.",
     "zh": "别以貌取人。"
@@ -11229,6 +12098,10 @@
   "l'aspirapolvere": {
     "text": "L'aspirapolvere fa troppo rumore.",
     "zh": "吸尘器太吵了。"
+  },
+  "l'aspirina": {
+    "text": "Per il mal di testa prendo un'aspirina.",
+    "zh": "头疼我吃片阿司匹林。"
   },
   "l'asporto": {
     "text": "La pizza è d'asporto?",
@@ -11238,6 +12111,10 @@
     "text": "Alla fine l'assassino è il medico.",
     "zh": "最后凶手是那个医生。"
   },
+  "l'asse da stiro": {
+    "text": "L'asse da stiro è dietro la porta.",
+    "zh": "熨衣板在门后。"
+  },
   "l'assegno": {
     "text": "Ha pagato con un assegno.",
     "zh": "他用支票付款。"
@@ -11245,6 +12122,10 @@
   "l'assegno unico": {
     "text": "L'assegno unico si chiede all'INPS.",
     "zh": "子女补助金向社保局申请。"
+  },
+  "l'assemblea di condominio": {
+    "text": "L'assemblea di condominio è giovedì sera.",
+    "zh": "业主大会星期四晚上开。"
   },
   "l'assenza": {
     "text": "La sua assenza mi preoccupa.",
@@ -11274,6 +12155,10 @@
     "text": "L'associazione aiuta gli stranieri.",
     "zh": "这个协会帮助外国人。"
   },
+  "l'assorbente": {
+    "text": "Avete un assorbente?",
+    "zh": "你们有卫生巾吗？"
+  },
   "l'assunzione": {
     "text": "L'assunzione parte dal primo marzo.",
     "zh": "三月一日起正式录用。"
@@ -11294,6 +12179,10 @@
     "text": "Il locale ha una bella atmosfera.",
     "zh": "这家店气氛很好。"
   },
+  "l'attacco di panico": {
+    "text": "Durante l'attacco di panico non respiravo.",
+    "zh": "惊恐发作时我喘不过气。"
+  },
   "l'atteggiamento": {
     "text": "Il suo atteggiamento non mi piace.",
     "zh": "我不喜欢他的态度。"
@@ -11309,6 +12198,10 @@
   "l'attesa": {
     "text": "L'attesa è di circa un'ora.",
     "zh": "大约要等一小时。"
+  },
+  "l'attico": {
+    "text": "L'attico ha un terrazzo grande.",
+    "zh": "顶层公寓有大露台。"
   },
   "l'attimo": {
     "text": "Un attimo, arrivo!",
@@ -11462,9 +12355,17 @@
     "text": "Per te faccio un'eccezione.",
     "zh": "我为你破个例。"
   },
+  "l'ecografia": {
+    "text": "L'ecografia non fa male.",
+    "zh": "做 B 超不疼。"
+  },
   "l'economia": {
     "text": "L'economia va un po' meglio.",
     "zh": "经济好了一点。"
+  },
+  "l'eczema": {
+    "text": "L'eczema peggiora con il freddo.",
+    "zh": "天冷湿疹会加重。"
   },
   "l'edicola": {
     "text": "I biglietti si comprano in edicola.",
@@ -11485,6 +12386,10 @@
   "l'effetto": {
     "text": "La medicina fa effetto subito.",
     "zh": "药马上见效。"
+  },
+  "l'effetto collaterale": {
+    "text": "L'effetto collaterale più comune è la nausea.",
+    "zh": "最常见的副作用是恶心。"
   },
   "l'efficienza": {
     "text": "L'efficienza del servizio è migliorata.",
@@ -11510,6 +12415,14 @@
   "l'elettricista": {
     "text": "L'elettricista ha riparato la luce.",
     "zh": "电工把灯修好了。"
+  },
+  "l'elettrocardiogramma": {
+    "text": "L'elettrocardiogramma è normale.",
+    "zh": "心电图正常。"
+  },
+  "l'elettrodomestico": {
+    "text": "Ogni elettrodomestico ha due anni di garanzia.",
+    "zh": "每件家电保修两年。"
   },
   "l'elicottero": {
     "text": "L'elicottero cerca i turisti.",
@@ -11547,9 +12460,17 @@
     "text": "Ha accettato con entusiasmo.",
     "zh": "他热情地接受了。"
   },
+  "l'epatite": {
+    "text": "Contro l'epatite B ci si vaccina.",
+    "zh": "乙型肝炎可以打疫苗。"
+  },
   "l'epidemia": {
     "text": "L'epidemia è finita.",
     "zh": "疫情结束了。"
+  },
+  "l'epilessia": {
+    "text": "L'epilessia si controlla con i farmaci.",
+    "zh": "癫痫可以用药控制。"
   },
   "l'episodio": {
     "text": "Ho perso il primo episodio.",
@@ -11579,6 +12500,10 @@
   "l'eredità": {
     "text": "Ha ricevuto la casa in eredità.",
     "zh": "他继承了这所房子。"
+  },
+  "l'ernia": {
+    "text": "L'ernia fa male quando sollevo pesi.",
+    "zh": "我一搬重物疝气就疼。"
   },
   "l'eroe": {
     "text": "Per me mio padre è un eroe.",
@@ -11648,6 +12573,10 @@
     "text": "L'esposizione presenta due temi.",
     "zh": "呈示部呈现两个主题。"
   },
+  "l'esposizione a sud": {
+    "text": "L'esposizione a sud porta molta luce.",
+    "zh": "朝南采光很好。"
+  },
   "l'espressione": {
     "text": "Che espressione triste!",
     "zh": "表情多难过！"
@@ -11709,6 +12638,10 @@
     "zh": "这个窗口办理非欧盟公民事务。",
     "form": "extracomunitari"
   },
+  "l'ictus": {
+    "text": "L'ictus richiede cure immediate.",
+    "zh": "中风要立刻治疗。"
+  },
   "l'idea": {
     "text": "Che bella idea!",
     "zh": "多好的主意！"
@@ -11741,6 +12674,10 @@
     "text": "L'imbarco è al cancello B dodici.",
     "zh": "在 B12 登机口登机。"
   },
+  "l'imbianchino": {
+    "text": "L'imbianchino finisce domani.",
+    "zh": "粉刷工明天完工。"
+  },
   "l'immaginazione": {
     "text": "È solo frutto della tua immaginazione.",
     "zh": "那只是你的想象。"
@@ -11766,6 +12703,10 @@
     "text": "L'impasto riposa un'ora.",
     "zh": "面团醒一个小时。"
   },
+  "l'impegnativa": {
+    "text": "Per l'esame serve l'impegnativa.",
+    "zh": "做检查需要转诊单。"
+  },
   "l'impegno": {
     "text": "Domani ho già un impegno.",
     "zh": "我明天已经有事了。"
@@ -11773,6 +12714,10 @@
   "l'impero": {
     "text": "L'impero romano è durato secoli.",
     "zh": "罗马帝国延续了几个世纪。"
+  },
+  "l'impianto elettrico": {
+    "text": "L'impianto elettrico è vecchio.",
+    "zh": "电路老旧。"
   },
   "l'impiegato": {
     "text": "L'impiegato risponde al telefono.",
@@ -11801,6 +12746,10 @@
   "l'impressione": {
     "text": "Ho l'impressione che sia stanco.",
     "zh": "我感觉他累了。"
+  },
+  "l'inappetenza": {
+    "text": "L'inappetenza dura da giorni.",
+    "zh": "没胃口好几天了。"
   },
   "l'incarico": {
     "text": "Ha accettato l'incarico.",
@@ -11848,6 +12797,10 @@
     "zh": "跟着去市中心的路标走。",
     "form": "indicazioni"
   },
+  "l'indifferenziata": {
+    "text": "L'indifferenziata va nel sacco grigio.",
+    "zh": "不可回收垃圾放灰袋。"
+  },
   "l'indipendenza": {
     "text": "Lavora per avere la sua indipendenza.",
     "zh": "她工作是为了独立。"
@@ -11883,6 +12836,14 @@
   "l'infezione": {
     "text": "L'infezione è sotto controllo.",
     "zh": "感染控制住了。"
+  },
+  "l'infiammazione": {
+    "text": "L'infiammazione passa con questa crema.",
+    "zh": "用这药膏炎症会消。"
+  },
+  "l'infiltrazione": {
+    "text": "Dal tetto c'è un'infiltrazione.",
+    "zh": "屋顶渗水。"
   },
   "l'influenza": {
     "text": "Sono a letto con l'influenza.",
@@ -11964,6 +12925,10 @@
     "text": "L'insegnante di canto mi corregge il fiato.",
     "zh": "声乐老师纠正我的气息。"
   },
+  "l'insetticida": {
+    "text": "Spruzza l'insetticida negli angoli.",
+    "zh": "在角落喷杀虫剂。"
+  },
   "l'insetto": {
     "text": "Ho paura degli insetti.",
     "zh": "我怕虫子。",
@@ -11973,9 +12938,17 @@
     "text": "Il caffè mi dà l'insonnia.",
     "zh": "咖啡让我失眠。"
   },
+  "l'insulina": {
+    "text": "Faccio l'insulina prima di cena.",
+    "zh": "我晚饭前打胰岛素。"
+  },
   "l'insulto": {
     "text": "Questo è un insulto!",
     "zh": "这是侮辱！"
+  },
+  "l'integratore": {
+    "text": "L'integratore non sostituisce la frutta.",
+    "zh": "补充剂不能代替水果。"
   },
   "l'intenzione": {
     "text": "Non era mia intenzione.",
@@ -12034,6 +13007,14 @@
     "text": "Lavora sull'intonazione.",
     "zh": "练音准。"
   },
+  "l'intossicazione alimentare": {
+    "text": "Per le cozze ho avuto un'intossicazione alimentare.",
+    "zh": "吃贻贝让我食物中毒。",
+    "form": [
+      "intossicazione",
+      "alimentare"
+    ]
+  },
   "l'introduzione": {
     "text": "L'introduzione è lenta.",
     "zh": "引子缓慢。"
@@ -12041,6 +13022,10 @@
   "l'invalidità": {
     "text": "Ha chiesto la pensione di invalidità.",
     "zh": "他申请了伤残金。"
+  },
+  "l'inventario": {
+    "text": "L'inventario elenca tutti i mobili.",
+    "zh": "清单列出所有家具。"
   },
   "l'invenzione": {
     "text": "La lavatrice è una grande invenzione.",
@@ -12295,6 +13280,10 @@
     "text": "Qual è l'orario di apertura?",
     "zh": "几点开门？"
   },
+  "l'orario di visita": {
+    "text": "L'orario di visita finisce alle otto.",
+    "zh": "探视时间到八点。"
+  },
   "l'orata": {
     "text": "L'orata è cotta al forno.",
     "zh": "金头鲷是烤箱烤的。"
@@ -12368,6 +13357,14 @@
     "text": "L'orso dorme tutto l'inverno.",
     "zh": "熊整个冬天都在睡觉。"
   },
+  "l'orticaria": {
+    "text": "Le fragole mi danno l'orticaria.",
+    "zh": "草莓让我起荨麻疹。"
+  },
+  "l'ortopedico": {
+    "text": "L'ortopedico ha tolto il gesso.",
+    "zh": "骨科医生拆了石膏。"
+  },
   "l'orzo": {
     "text": "Un orzo in tazza grande, grazie.",
     "zh": "一大杯大麦咖啡，谢谢。"
@@ -12376,14 +13373,31 @@
     "text": "L'ospedale è lontano da qui.",
     "zh": "医院离这里很远。"
   },
+  "l'ospitalità": {
+    "text": "Per l'ospitalità bisogna avvisare la questura.",
+    "zh": "留宿外国人要向警局申报。"
+  },
   "l'ospite": {
     "text": "Stasera abbiamo ospiti.",
     "zh": "今晚我们有客人。",
     "form": "ospiti"
   },
+  "l'ossigeno": {
+    "text": "Le danno l'ossigeno.",
+    "zh": "他们给她吸氧。"
+  },
   "l'osso": {
     "text": "Il cane mangia un osso.",
-    "zh": "狗在啃骨头。"
+    "zh": "狗在啃骨头。",
+    "other": [
+      {
+        "for": [
+          "名. 骨头（受伤、X 光，复数 le ossa）"
+        ],
+        "text": "L'osso non è rotto.",
+        "zh": "骨头没有断。"
+      }
+    ]
   },
   "l'ossobuco": {
     "text": "A Milano servono l'ossobuco con il risotto.",
@@ -12397,9 +13411,25 @@
     "text": "L'ostello è economico e pulito.",
     "zh": "旅舍又便宜又干净。"
   },
+  "l'osteoporosi": {
+    "text": "L'osteoporosi rende fragili le ossa.",
+    "zh": "骨质疏松让骨头变脆。"
+  },
   "l'osteria": {
     "text": "Nell'osteria si beve e si mangia bene.",
     "zh": "小酒馆里吃喝都不错。"
+  },
+  "l'ostetrica": {
+    "text": "L'ostetrica segue la gravidanza.",
+    "zh": "助产士跟进孕期。"
+  },
+  "l'otite": {
+    "text": "L'otite è frequente nei bambini.",
+    "zh": "孩子常得中耳炎。"
+  },
+  "l'otorino": {
+    "text": "L'otorino mi ha guardato la gola.",
+    "zh": "耳鼻喉医生看了我的喉咙。"
   },
   "l'ottava": {
     "text": "La voce sale di un'ottava.",
@@ -12408,6 +13438,10 @@
   "l'ottavino": {
     "text": "L'ottavino è acutissimo.",
     "zh": "短笛音极高。"
+  },
+  "l'otturazione": {
+    "text": "L'otturazione è caduta.",
+    "zh": "补牙的材料掉了。"
   },
   "l'ouverture": {
     "text": "L'ouverture apre l'opera.",
@@ -12449,6 +13483,10 @@
     "text": "Lottano per l'uguaglianza.",
     "zh": "他们为平等而斗争。"
   },
+  "l'ulcera": {
+    "text": "L'ulcera può sanguinare.",
+    "zh": "溃疡可能出血。"
+  },
   "l'ulivo": {
     "text": "La collina è coperta di ulivi.",
     "zh": "山丘上长满橄榄树。",
@@ -12457,6 +13495,10 @@
   "l'umanità": {
     "text": "È un pericolo per l'umanità.",
     "zh": "这对人类是个危险。"
+  },
+  "l'umido": {
+    "text": "L'umido si butta il lunedì.",
+    "zh": "厨余星期一扔。"
   },
   "l'umore": {
     "text": "Oggi sei di buon umore!",
@@ -12486,6 +13528,14 @@
   "l'uovo": {
     "text": "A colazione mangio un uovo.",
     "zh": "早餐我吃一个鸡蛋。"
+  },
+  "l'urina": {
+    "text": "L'urina è molto scura.",
+    "zh": "尿的颜色很深。"
+  },
+  "l'urologo": {
+    "text": "L'urologo ha visto i calcoli.",
+    "zh": "泌尿科医生看到了结石。"
   },
   "l'urto": {
     "text": "Nell'urto si è aperto l'airbag.",
@@ -12543,6 +13593,10 @@
   "la SIM": {
     "text": "Per la SIM serve un documento.",
     "zh": "办手机卡需要证件。"
+  },
+  "la TAC": {
+    "text": "Per la TAC c'è una lunga attesa.",
+    "zh": "做 CT 要等很久。"
   },
   "la TARI": {
     "text": "La TARI la paga chi abita in casa.",
@@ -12604,6 +13658,10 @@
     "text": "La barcarola imita le onde.",
     "zh": "船歌模仿波浪。"
   },
+  "la barella": {
+    "text": "Lo portano in barella.",
+    "zh": "他们用担架抬他。"
+  },
   "la barriera": {
     "text": "La barriera divide le due carreggiate.",
     "zh": "护栏隔开两边的行车道。"
@@ -12657,6 +13715,10 @@
     "text": "La besciamella è per le lasagne.",
     "zh": "白酱是做千层面用的。"
   },
+  "la biancheria": {
+    "text": "La biancheria pulita è nell'armadio.",
+    "zh": "干净床单在柜子里。"
+  },
   "la bibita": {
     "text": "Vuole una bibita fredda?",
     "zh": "您要冷饮吗？"
@@ -12668,6 +13730,10 @@
   "la bicicletta": {
     "text": "Vado al lavoro in bicicletta.",
     "zh": "我骑自行车上班。"
+  },
+  "la biopsia": {
+    "text": "La biopsia chiarirà la diagnosi.",
+    "zh": "活检会弄清诊断。"
   },
   "la biro": {
     "text": "Compila il modulo con una biro nera.",
@@ -12693,6 +13759,10 @@
     "text": "Non parlare con la bocca piena.",
     "zh": "嘴里有东西别说话。"
   },
+  "la bolla": {
+    "text": "Non rompere la bolla.",
+    "zh": "别把水泡弄破。"
+  },
   "la bolletta": {
     "text": "È arrivata la bolletta della luce.",
     "zh": "电费单到了。"
@@ -12700,6 +13770,10 @@
   "la bomba": {
     "text": "Hanno trovato una bomba della guerra.",
     "zh": "他们发现了一枚战时的炸弹。"
+  },
+  "la bombola del gas": {
+    "text": "La bombola del gas è finita.",
+    "zh": "煤气罐用完了。"
   },
   "la borsa": {
     "text": "La borsa è sulla sedia.",
@@ -12729,6 +13803,10 @@
     "text": "A Milano la brioche si mangia al bar.",
     "zh": "米兰人在吧台吃甜面包。"
   },
+  "la bronchite": {
+    "text": "La bronchite dà molta tosse.",
+    "zh": "支气管炎会让人咳得厉害。"
+  },
   "la bruschetta": {
     "text": "La bruschetta al pomodoro è l'antipasto più semplice.",
     "zh": "番茄烤面包片是最简单的前菜。"
@@ -12756,6 +13834,10 @@
   "la busta paga": {
     "text": "Controlla la busta paga ogni mese.",
     "zh": "每个月核对工资单。"
+  },
+  "la bustina": {
+    "text": "Sciolga la bustina in mezzo bicchiere d'acqua.",
+    "zh": "把一袋冲剂溶在半杯水里。"
   },
   "la cabaletta": {
     "text": "La cabaletta chiude l'aria.",
@@ -12787,7 +13869,16 @@
   },
   "la camera": {
     "text": "Vorrei una camera per due notti.",
-    "zh": "我想要一间房，住两晚。"
+    "zh": "我想要一间房，住两晚。",
+    "other": [
+      {
+        "for": [
+          "名. 卧室，房间"
+        ],
+        "text": "La camera dà sul cortile.",
+        "zh": "卧室朝着院子。"
+      }
+    ]
   },
   "la camera di commercio": {
     "text": "La ditta è iscritta alla camera di commercio.",
@@ -12808,6 +13899,10 @@
   "la campagna": {
     "text": "I nonni vivono in campagna.",
     "zh": "爷爷奶奶住在乡下。"
+  },
+  "la candeggina": {
+    "text": "La candeggina rovina i colori.",
+    "zh": "漂白水会毁掉颜色。"
   },
   "la candela": {
     "text": "Accendiamo una candela.",
@@ -12842,6 +13937,10 @@
     "text": "Ha grande capacità di ascolto.",
     "zh": "他很善于倾听。"
   },
+  "la caparra": {
+    "text": "Ho versato la caparra per la casa.",
+    "zh": "我付了房子的定金。"
+  },
   "la capitale": {
     "text": "Roma è la capitale d'Italia.",
     "zh": "罗马是意大利的首都。"
@@ -12866,6 +13965,10 @@
     "text": "La capricciosa ha funghi e carciofi.",
     "zh": "什锦披萨有蘑菇和洋蓟。"
   },
+  "la capsula": {
+    "text": "Non apra la capsula.",
+    "zh": "不要打开胶囊。"
+  },
   "la caraffa": {
     "text": "Una caraffa di vino rosso, grazie.",
     "zh": "来一壶红葡萄酒，谢谢。"
@@ -12885,6 +13988,10 @@
   "la carezza": {
     "text": "Il gatto vuole una carezza.",
     "zh": "猫想让人摸摸。"
+  },
+  "la carie": {
+    "text": "Ha una carie in fondo.",
+    "zh": "您最里面有颗蛀牙。"
   },
   "la carne": {
     "text": "Non mangio carne.",
@@ -12946,6 +14053,10 @@
     "text": "Salva il file in questa cartella.",
     "zh": "把文件存到这个文件夹。"
   },
+  "la cartella clinica": {
+    "text": "Posso avere la mia cartella clinica?",
+    "zh": "能给我我的病历吗？"
+  },
   "la cartella esattoriale": {
     "text": "Mi è arrivata una cartella esattoriale.",
     "zh": "我收到一张催缴税单。"
@@ -12998,9 +14109,17 @@
     "text": "Metti il burro nella casseruola.",
     "zh": "把黄油放进炖锅。"
   },
+  "la cassetta degli attrezzi": {
+    "text": "La cassetta degli attrezzi è in garage.",
+    "zh": "工具箱在车库。"
+  },
   "la cassetta delle lettere": {
     "text": "Scrivi il nome sulla cassetta delle lettere.",
     "zh": "在信箱上写上名字。"
+  },
+  "la cassettiera": {
+    "text": "Le magliette sono nella cassettiera.",
+    "zh": "T 恤在抽屉柜里。"
   },
   "la catastrofe": {
     "text": "L'alluvione è stata una catastrofe.",
@@ -13049,6 +14168,10 @@
   "la certificazione unica": {
     "text": "Il datore di lavoro consegna la certificazione unica.",
     "zh": "雇主发放年度收入证明。"
+  },
+  "la chemioterapia": {
+    "text": "La chemioterapia comincia lunedì.",
+    "zh": "化疗星期一开始。"
   },
   "la chiacchiera": {
     "text": "Facciamo due chiacchiere.",
@@ -13125,6 +14248,10 @@
     "text": "Siamo arrivati in cima.",
     "zh": "我们到山顶了。"
   },
+  "la cimice": {
+    "text": "Ho trovato una cimice nel letto.",
+    "zh": "我在床上发现一只臭虫。"
+  },
   "la cintura": {
     "text": "Allacciate le cinture.",
     "zh": "请系好安全带。",
@@ -13155,6 +14282,10 @@
     "zh": "要看情形。",
     "form": "circostanze"
   },
+  "la cistite": {
+    "text": "Con la cistite brucia quando fai pipì.",
+    "zh": "膀胱炎小便时会灼痛。"
+  },
   "la cittadinanza": {
     "text": "Per la cittadinanza serve il livello B1.",
     "zh": "入籍需要 B1 水平。"
@@ -13170,6 +14301,10 @@
   "la classe": {
     "text": "Nella mia classe siamo venti.",
     "zh": "我们班有二十个人。"
+  },
+  "la classe energetica": {
+    "text": "La classe energetica è A.",
+    "zh": "能效等级是 A。"
   },
   "la classifica": {
     "text": "Siamo primi in classifica.",
@@ -13269,6 +14404,10 @@
     "text": "Studia composizione a Milano.",
     "zh": "他在米兰学作曲。"
   },
+  "la compressa": {
+    "text": "Una compressa dopo i pasti.",
+    "zh": "饭后一片。"
+  },
   "la comunicazione": {
     "text": "La comunicazione è la base di tutto.",
     "zh": "沟通是一切的基础。"
@@ -13302,6 +14441,10 @@
     "text": "Alla confluenza lascia spazio agli altri.",
     "zh": "在汇流处给别人留出空间。"
   },
+  "la congiuntivite": {
+    "text": "La congiuntivite è contagiosa.",
+    "zh": "结膜炎会传染。"
+  },
   "la connessione": {
     "text": "La connessione è lenta.",
     "zh": "网速很慢。"
@@ -13317,6 +14460,10 @@
   "la consegna a domicilio": {
     "text": "La consegna a domicilio è gratuita.",
     "zh": "免费送外卖。"
+  },
+  "la consegna delle chiavi": {
+    "text": "La consegna delle chiavi è lunedì.",
+    "zh": "星期一交钥匙。"
   },
   "la conseguenza": {
     "text": "Pensa alle conseguenze.",
@@ -13335,9 +14482,17 @@
     "text": "La contravvenzione si paga entro sessanta giorni.",
     "zh": "违章罚款要在六十天内付。"
   },
+  "la controindicazione": {
+    "text": "La gravidanza è una controindicazione.",
+    "zh": "怀孕属于禁忌。"
+  },
   "la conversazione": {
     "text": "La conversazione era interessante.",
     "zh": "谈话很有意思。"
+  },
+  "la convivenza": {
+    "text": "La convivenza richiede regole.",
+    "zh": "合住需要规矩。"
   },
   "la convocazione": {
     "text": "La convocazione arriva per sms.",
@@ -13355,6 +14510,15 @@
   "la copia autentica": {
     "text": "Serve una copia autentica del diploma.",
     "zh": "需要文凭的公证副本。"
+  },
+  "la copia delle chiavi": {
+    "text": "Mi serve una copia delle chiavi.",
+    "zh": "我要一套备用钥匙。",
+    "form": [
+      "copia",
+      "delle",
+      "chiavi"
+    ]
   },
   "la coppetta": {
     "text": "Una coppetta piccola, grazie.",
@@ -13388,6 +14552,10 @@
   "la corona": {
     "text": "Sopra la nota c'è una corona.",
     "zh": "音符上方有一个延长记号。"
+  },
+  "la corrente": {
+    "text": "È andata via la corrente.",
+    "zh": "停电了。"
   },
   "la correzione": {
     "text": "Ho finito la correzione dei compiti.",
@@ -13461,9 +14629,26 @@
     "text": "Al lavoro porta sempre la cravatta.",
     "zh": "他上班总是打领带。"
   },
+  "la credenza": {
+    "text": "I piatti buoni stanno nella credenza.",
+    "zh": "好盘子放在餐具柜。"
+  },
   "la crema": {
     "text": "Metti la crema solare.",
-    "zh": "涂上防晒霜。"
+    "zh": "涂上防晒霜。",
+    "other": [
+      {
+        "for": [
+          "名. 药膏，乳膏"
+        ],
+        "text": "Metta la crema due volte al giorno.",
+        "zh": "药膏每天抹两次。"
+      }
+    ]
+  },
+  "la crema solare": {
+    "text": "Metti la crema solare ogni due ore.",
+    "zh": "每两小时涂一次防晒霜。"
   },
   "la crescita": {
     "text": "La crescita dell'economia è lenta.",
@@ -13506,6 +14691,14 @@
   "la cucina": {
     "text": "La mamma è in cucina.",
     "zh": "妈妈在厨房。"
+  },
+  "la cucina abitabile": {
+    "text": "Vorrei una cucina abitabile.",
+    "zh": "我想要能吃饭的厨房。",
+    "form": [
+      "cucina",
+      "abitabile"
+    ]
   },
   "la cucina è chiusa": {
     "text": "Dopo le undici la cucina è chiusa.",
@@ -13575,6 +14768,10 @@
     "text": "Cerca la definizione della parola.",
     "zh": "查一下这个词的定义。"
   },
+  "la degenza": {
+    "text": "La degenza è durata una settimana.",
+    "zh": "住院住了一周。"
+  },
   "la delega": {
     "text": "Con la delega può ritirare mio fratello.",
     "zh": "有委托书，我哥哥可以代领。"
@@ -13587,6 +14784,10 @@
     "text": "La democrazia ha bisogno di tutti.",
     "zh": "民主需要每个人。"
   },
+  "la dentiera": {
+    "text": "Il nonno ha perso la dentiera.",
+    "zh": "爷爷的假牙丢了。"
+  },
   "la denuncia": {
     "text": "Ho fatto la denuncia per il furto.",
     "zh": "我为失窃报了案。"
@@ -13594,6 +14795,10 @@
   "la denuncia di smarrimento": {
     "text": "Per il duplicato serve la denuncia di smarrimento.",
     "zh": "补办需要遗失报案书。"
+  },
+  "la depressione": {
+    "text": "La depressione è una malattia vera.",
+    "zh": "抑郁症是真正的病。"
   },
   "la derattizzazione": {
     "text": "La derattizzazione si fa due volte l'anno.",
@@ -13618,6 +14823,10 @@
   "la diagnosi": {
     "text": "La diagnosi è stata rapida.",
     "zh": "诊断很快就出来了。"
+  },
+  "la diarrea": {
+    "text": "Il bambino ha la diarrea da ieri.",
+    "zh": "孩子从昨天起拉肚子。"
   },
   "la dichiarazione": {
     "text": "Il ministro non ha fatto dichiarazioni.",
@@ -13713,6 +14922,10 @@
     "text": "La distanza di sicurezza aumenta con la velocità.",
     "zh": "车速越快，安全车距越大。"
   },
+  "la distorsione": {
+    "text": "La distorsione guarisce in due settimane.",
+    "zh": "扭伤两周就好。"
+  },
   "la distrazione": {
     "text": "Un attimo di distrazione basta.",
     "zh": "分心一秒就够出事了。"
@@ -13781,6 +14994,10 @@
     "text": "Quella donna è mia zia.",
     "zh": "那个女人是我阿姨。"
   },
+  "la donna delle pulizie": {
+    "text": "La donna delle pulizie viene il martedì.",
+    "zh": "保洁阿姨星期二来。"
+  },
   "la doppia cittadinanza": {
     "text": "La Cina non riconosce la doppia cittadinanza.",
     "zh": "中国不承认双重国籍。"
@@ -13800,6 +15017,10 @@
       "doppia",
       "fila"
     ]
+  },
+  "la dose": {
+    "text": "Non superi la dose.",
+    "zh": "不要超过用量。"
   },
   "la dozzina": {
     "text": "Vorrei una dozzina di uova.",
@@ -13862,6 +15083,14 @@
     "text": "C'è una farmacia qui vicino?",
     "zh": "这附近有药店吗？"
   },
+  "la farmacia di turno": {
+    "text": "La farmacia di turno è in centro.",
+    "zh": "值班药店在市中心。"
+  },
+  "la fasciatura": {
+    "text": "Cambi la fasciatura ogni giorno.",
+    "zh": "每天换绷带。"
+  },
   "la fatica": {
     "text": "Che fatica salire le scale!",
     "zh": "爬楼梯真累！"
@@ -13886,9 +15115,17 @@
     "text": "Il bambino ha la febbre.",
     "zh": "孩子发烧了。"
   },
+  "la febbre alta": {
+    "text": "Con la febbre alta resti a letto.",
+    "zh": "高烧要卧床。"
+  },
   "la fede": {
     "text": "La sua fede è forte.",
     "zh": "他信仰坚定。"
+  },
+  "la federa": {
+    "text": "Cambia la federa del cuscino.",
+    "zh": "换枕套。"
   },
   "la felicità": {
     "text": "La felicità sta nelle piccole cose.",
@@ -13923,6 +15160,10 @@
       }
     ]
   },
+  "la ferramenta": {
+    "text": "In ferramenta fanno anche le chiavi.",
+    "zh": "五金店也配钥匙。"
+  },
   "la festa": {
     "text": "Sabato facciamo una festa.",
     "zh": "星期六我们办一个聚会。"
@@ -13938,6 +15179,10 @@
   "la fiamma": {
     "text": "Abbassa la fiamma.",
     "zh": "把火关小。"
+  },
+  "la fibra": {
+    "text": "Nel palazzo c'è la fibra.",
+    "zh": "楼里有光纤。"
   },
   "la fideiussione": {
     "text": "La banca chiede una fideiussione.",
@@ -13994,6 +15239,18 @@
   "la fisica": {
     "text": "La fisica non mi piace.",
     "zh": "我不喜欢物理。"
+  },
+  "la fisioterapia": {
+    "text": "Con la fisioterapia cammino meglio.",
+    "zh": "理疗后我走路好多了。"
+  },
+  "la fitta": {
+    "text": "Sento una fitta al petto.",
+    "zh": "我胸口一阵刺痛。"
+  },
+  "la flebo": {
+    "text": "Gli hanno messo la flebo.",
+    "zh": "给他打上了点滴。"
   },
   "la focaccia": {
     "text": "La focaccia di Genova è morbida e salata.",
@@ -14159,6 +15416,15 @@
       }
     ]
   },
+  "la fuga di gas": {
+    "text": "Sento odore, forse è una fuga di gas.",
+    "zh": "我闻到味了，可能是煤气泄漏。",
+    "form": [
+      "fuga",
+      "di",
+      "gas"
+    ]
+  },
   "la funivia": {
     "text": "La funivia porta in cima al monte.",
     "zh": "缆车通到山顶。"
@@ -14187,13 +15453,25 @@
     "text": "La garanzia dura due anni.",
     "zh": "保修两年。"
   },
+  "la garza": {
+    "text": "Copra la ferita con una garza.",
+    "zh": "用纱布盖住伤口。"
+  },
   "la gassosa": {
     "text": "Mio nonno beve vino e gassosa.",
     "zh": "我爷爷喝葡萄酒兑汽水。"
   },
+  "la gastrite": {
+    "text": "Con la gastrite evito il piccante.",
+    "zh": "我有胃炎，不吃辣。"
+  },
   "la gastronomia": {
     "text": "La gastronomia vende piatti già pronti.",
     "zh": "熟食店卖现成的菜。"
+  },
+  "la gastroscopia": {
+    "text": "La gastroscopia si fa a digiuno.",
+    "zh": "胃镜要空腹做。"
   },
   "la gavotta": {
     "text": "La gavotta comincia in levare.",
@@ -14206,6 +15484,10 @@
   "la generazione": {
     "text": "La mia generazione è cresciuta senza internet.",
     "zh": "我们这代人是没有网络长大的。"
+  },
+  "la gengiva": {
+    "text": "La gengiva sanguina.",
+    "zh": "牙龈出血。"
   },
   "la gente": {
     "text": "C'è molta gente in piazza.",
@@ -14254,6 +15536,10 @@
   "la giustizia": {
     "text": "Chiediamo giustizia.",
     "zh": "我们要求公正。"
+  },
+  "la glicemia": {
+    "text": "La glicemia si misura a digiuno.",
+    "zh": "血糖要空腹测。"
   },
   "la gola": {
     "text": "Ho mal di gola.",
@@ -14332,6 +15618,10 @@
     "text": "La gru solleva le travi.",
     "zh": "起重机吊起横梁。"
   },
+  "la gruccia": {
+    "text": "Metti la giacca sulla gruccia.",
+    "zh": "把外套挂在衣架上。"
+  },
   "la guancia": {
     "text": "Hai le guance rosse.",
     "zh": "你脸颊红红的。",
@@ -14340,6 +15630,10 @@
   "la guardia di finanza": {
     "text": "La guardia di finanza ha controllato il negozio.",
     "zh": "财政警察检查了店铺。"
+  },
+  "la guardia medica": {
+    "text": "Di notte chiami la guardia medica.",
+    "zh": "夜里请打给值班医生。"
   },
   "la guerra": {
     "text": "La guerra è finita nel 1945.",
@@ -14361,6 +15655,10 @@
   "la lampada": {
     "text": "Accendi la lampada.",
     "zh": "把灯打开。"
+  },
+  "la lampada da tavolo": {
+    "text": "Accendi la lampada da tavolo.",
+    "zh": "打开台灯。"
   },
   "la lampadina": {
     "text": "Devo cambiare la lampadina.",
@@ -14397,6 +15695,10 @@
   "la lavanderia": {
     "text": "Porto il cappotto in lavanderia.",
     "zh": "我把大衣送去洗衣店。"
+  },
+  "la lavanderia a gettoni": {
+    "text": "Vicino all'università c'è una lavanderia a gettoni.",
+    "zh": "大学旁有家自助洗衣店。"
   },
   "la lavastoviglie": {
     "text": "La lavastoviglie è piena.",
@@ -14554,6 +15856,10 @@
     "text": "Misura la lunghezza del tavolo.",
     "zh": "量一下桌子的长度。"
   },
+  "la lussazione": {
+    "text": "La lussazione della spalla è dolorosa.",
+    "zh": "肩膀脱臼很疼。"
+  },
   "la macchia": {
     "text": "Questa macchia non va via.",
     "zh": "这个污渍去不掉。"
@@ -14598,6 +15904,10 @@
     "text": "È una malattia rara.",
     "zh": "这是一种罕见的病。"
   },
+  "la malattia ereditaria": {
+    "text": "In famiglia c'è una malattia ereditaria.",
+    "zh": "家里有遗传病。"
+  },
   "la malinconia": {
     "text": "L'autunno mi mette malinconia.",
     "zh": "秋天让我感伤。"
@@ -14605,6 +15915,10 @@
   "la mamma": {
     "text": "Mamma, ho fame!",
     "zh": "妈妈，我饿了！"
+  },
+  "la mammografia": {
+    "text": "La mammografia scopre il tumore in tempo.",
+    "zh": "乳腺检查能及早发现肿瘤。"
   },
   "la mancanza": {
     "text": "La mancanza di sonno fa male.",
@@ -14661,6 +15975,14 @@
     "text": "La manutenzione regolare allunga la vita dell'auto.",
     "zh": "定期保养延长车的寿命。"
   },
+  "la manutenzione ordinaria": {
+    "text": "La manutenzione ordinaria spetta all'inquilino.",
+    "zh": "日常维护由房客负责。"
+  },
+  "la manutenzione straordinaria": {
+    "text": "La manutenzione straordinaria spetta al proprietario.",
+    "zh": "大修由房东负责。"
+  },
   "la mappa": {
     "text": "Hai una mappa della città?",
     "zh": "你有这座城市的地图吗？"
@@ -14700,6 +16022,10 @@
   "la maschera": {
     "text": "A Carnevale porto una maschera.",
     "zh": "狂欢节我戴面具。"
+  },
+  "la mascherina": {
+    "text": "In reparto si porta la mascherina.",
+    "zh": "病区里要戴口罩。"
   },
   "la massa": {
     "text": "Ho una massa di cose da fare.",
@@ -14769,6 +16095,14 @@
     "text": "La mensa scolastica si paga in base all'ISEE.",
     "zh": "学校伙食费按家庭经济指数收。"
   },
+  "la mensilità": {
+    "text": "Pago due mensilità in anticipo.",
+    "zh": "我预付两个月租金。"
+  },
+  "la mensola": {
+    "text": "Metto i libri sulla mensola.",
+    "zh": "我把书放在搁板上。"
+  },
   "la meraviglia": {
     "text": "Questo giardino è una meraviglia.",
     "zh": "这花园真是美不胜收。"
@@ -14788,6 +16122,10 @@
   "la meta": {
     "text": "La nostra meta è la Sicilia.",
     "zh": "我们的目的地是西西里。"
+  },
+  "la metratura": {
+    "text": "La metratura è di ottanta metri quadri.",
+    "zh": "面积八十平方米。"
   },
   "la metropolitana": {
     "text": "Prendiamo la metropolitana.",
@@ -14841,6 +16179,14 @@
     "text": "Mia moglie insegna musica.",
     "zh": "我妻子教音乐。"
   },
+  "la moka": {
+    "text": "La moka è già sul fuoco.",
+    "zh": "摩卡壶已经在火上了。"
+  },
+  "la molletta": {
+    "text": "Mi passi una molletta?",
+    "zh": "递给我一个衣夹。"
+  },
   "la moneta": {
     "text": "Hai una moneta da un euro?",
     "zh": "你有一欧元硬币吗？"
@@ -14889,6 +16235,10 @@
     "text": "La mucca fa il latte.",
     "zh": "奶牛产奶。"
   },
+  "la muffa": {
+    "text": "C'è muffa nell'angolo.",
+    "zh": "角落里有霉。"
+  },
   "la multa": {
     "text": "Ho preso una multa di cento euro.",
     "zh": "我被罚了一百欧元。"
@@ -14896,6 +16246,10 @@
   "la multinazionale": {
     "text": "Lavora per una multinazionale.",
     "zh": "他在跨国公司工作。"
+  },
+  "la multipresa": {
+    "text": "Non collegare troppo alla multipresa.",
+    "zh": "排插上别插太多。"
   },
   "la musica": {
     "text": "Che musica ascolti?",
@@ -15037,7 +16391,16 @@
   },
   "la pancia": {
     "text": "Il cane dorme a pancia in su.",
-    "zh": "狗肚皮朝上睡着。"
+    "zh": "狗肚皮朝上睡着。",
+    "other": [
+      {
+        "for": [
+          "名. 肚子，腹部"
+        ],
+        "text": "Mi si gonfia la pancia dopo i pasti.",
+        "zh": "我饭后肚子胀。"
+      }
+    ]
   },
   "la paninoteca": {
     "text": "La paninoteca è aperta fino a tardi.",
@@ -15166,6 +16529,10 @@
     "text": "Con la patente di guida B si guidano le auto.",
     "zh": "持 B 类驾照可以开小汽车。"
   },
+  "la pattumiera": {
+    "text": "Svuota la pattumiera, per favore.",
+    "zh": "请倒一下垃圾桶。"
+  },
   "la paura": {
     "text": "Ho paura dei cani.",
     "zh": "我怕狗。"
@@ -15193,7 +16560,16 @@
   },
   "la pelle": {
     "text": "La sua pelle è molto chiara.",
-    "zh": "她的皮肤很白。"
+    "zh": "她的皮肤很白。",
+    "other": [
+      {
+        "for": [
+          "名. 皮肤"
+        ],
+        "text": "Ho la pelle molto secca.",
+        "zh": "我皮肤很干。"
+      }
+    ]
   },
   "la pellicola": {
     "text": "Copri l'impasto con la pellicola.",
@@ -15235,6 +16611,14 @@
     "text": "È stata una grave perdita.",
     "zh": "那是巨大的损失。"
   },
+  "la perdita d'acqua": {
+    "text": "C'è una perdita d'acqua sotto il lavandino.",
+    "zh": "水池下面漏水。",
+    "form": [
+      "perdita",
+      "d'acqua"
+    ]
+  },
   "la periferia": {
     "text": "Abitiamo in periferia.",
     "zh": "我们住在郊区。"
@@ -15242,6 +16626,10 @@
   "la permanenza": {
     "text": "Buona permanenza a Roma!",
     "zh": "祝您在罗马过得愉快！"
+  },
+  "la persiana": {
+    "text": "Chiudi la persiana, c'è troppo sole.",
+    "zh": "关上百叶窗，太阳太大。"
   },
   "la persona": {
     "text": "È una persona gentile.",
@@ -15291,6 +16679,14 @@
   "la pillola": {
     "text": "Prendo una pillola al giorno.",
     "zh": "我每天吃一片药。"
+  },
+  "la pillola del giorno dopo": {
+    "text": "La pillola del giorno dopo si compra in farmacia.",
+    "zh": "紧急避孕药在药店买。"
+  },
+  "la pinza": {
+    "text": "Usa la pinza per il filo.",
+    "zh": "用钳子夹线。"
   },
   "la pioggia": {
     "text": "La pioggia è finita.",
@@ -15365,6 +16761,10 @@
     "text": "La polizza scade a giugno.",
     "zh": "保单六月到期。"
   },
+  "la polmonite": {
+    "text": "La polmonite si cura con gli antibiotici.",
+    "zh": "肺炎用抗生素治疗。"
+  },
   "la poltrona": {
     "text": "Il nonno dorme in poltrona.",
     "zh": "爷爷在扶手椅上睡觉。"
@@ -15388,6 +16788,10 @@
   "la porta": {
     "text": "Chiudi la porta!",
     "zh": "关上门！"
+  },
+  "la porta blindata": {
+    "text": "La porta blindata è pesante.",
+    "zh": "防盗门很重。"
   },
   "la portata": {
     "text": "Non superare la portata massima.",
@@ -15473,6 +16877,18 @@
   "la pressione": {
     "text": "Controlla la pressione delle gomme.",
     "zh": "检查胎压。"
+  },
+  "la pressione alta": {
+    "text": "Prendo una pillola per la pressione alta.",
+    "zh": "我吃药治高血压。"
+  },
+  "la pressione bassa": {
+    "text": "D'estate ho la pressione bassa.",
+    "zh": "夏天我血压低。"
+  },
+  "la prevenzione": {
+    "text": "La prevenzione costa meno della cura.",
+    "zh": "预防比治疗省钱。"
   },
   "la prigione": {
     "text": "È stato in prigione due anni.",
@@ -15579,6 +16995,10 @@
     "text": "In tv c'è troppa pubblicità.",
     "zh": "电视上广告太多。"
   },
+  "la pulizia dei denti": {
+    "text": "La pulizia dei denti si fa ogni sei mesi.",
+    "zh": "洗牙半年一次。"
+  },
   "la punizione": {
     "text": "Per punizione niente tv.",
     "zh": "作为惩罚，不许看电视。"
@@ -15586,6 +17006,14 @@
   "la puntata": {
     "text": "Non perdere l'ultima puntata!",
     "zh": "别错过最后一集！"
+  },
+  "la puntura": {
+    "text": "La puntura non fa male.",
+    "zh": "打针不疼。"
+  },
+  "la puntura d'insetto": {
+    "text": "Metti la crema sulla puntura d'insetto.",
+    "zh": "虫咬的地方抹药膏。"
   },
   "la puzza": {
     "text": "Che puzza! Apri la finestra.",
@@ -15648,6 +17076,10 @@
     "text": "La radio è sempre accesa.",
     "zh": "收音机一直开着。"
   },
+  "la radiografia": {
+    "text": "Dalla radiografia non risulta nessuna frattura.",
+    "zh": "X 光片上没有骨折。"
+  },
   "la ragazza": {
     "text": "La ragazza suona il violino.",
     "zh": "那个女孩拉小提琴。"
@@ -15684,6 +17116,10 @@
     "text": "Ho letto una bella recensione.",
     "zh": "我读到一篇好评。"
   },
+  "la referenza": {
+    "text": "Il proprietario chiede una referenza.",
+    "zh": "房东要介绍信。"
+  },
   "la regina": {
     "text": "La regina abitava in questo palazzo.",
     "zh": "王后曾住在这座宫殿。"
@@ -15695,6 +17131,10 @@
   "la registrazione": {
     "text": "Ascolta la registrazione due volte.",
     "zh": "录音听两遍。"
+  },
+  "la registrazione del contratto": {
+    "text": "La registrazione del contratto è obbligatoria.",
+    "zh": "合同登记是强制的。"
   },
   "la regola": {
     "text": "Le regole sono semplici.",
@@ -15773,6 +17213,14 @@
     "text": "Ci vuole la ricetta del medico.",
     "zh": "需要医生的处方。"
   },
+  "la ricetta bianca": {
+    "text": "Con la ricetta bianca paghi tutto tu.",
+    "zh": "白处方要全自费。"
+  },
+  "la ricetta elettronica": {
+    "text": "La ricetta elettronica arriva sul telefono.",
+    "zh": "电子处方会发到手机上。"
+  },
   "la ricevuta": {
     "text": "Mi dà la ricevuta?",
     "zh": "能给我收据吗？"
@@ -15822,9 +17270,17 @@
     "text": "Qui c'è la rimozione forzata.",
     "zh": "这里违停会被拖走。"
   },
+  "la riparazione": {
+    "text": "La riparazione costa ottanta euro.",
+    "zh": "修理费八十欧元。"
+  },
   "la ripresa": {
     "text": "La ripresa torna nella tonalità iniziale.",
     "zh": "再现部回到主调。"
+  },
+  "la risonanza magnetica": {
+    "text": "La risonanza magnetica dura mezz'ora.",
+    "zh": "核磁共振要半小时。"
   },
   "la risorsa": {
     "text": "L'acqua è una risorsa preziosa.",
@@ -15837,6 +17293,10 @@
   "la risposta esatta": {
     "text": "La risposta esatta è vero.",
     "zh": "正确答案是「对」。"
+  },
+  "la ristrutturazione": {
+    "text": "La ristrutturazione dura tre mesi.",
+    "zh": "装修要三个月。"
   },
   "la riunione": {
     "text": "La riunione comincia alle nove.",
@@ -15914,6 +17374,14 @@
   "la sala interna": {
     "text": "La sala interna è più tranquilla.",
     "zh": "里面更安静。"
+  },
+  "la sala operatoria": {
+    "text": "È in sala operatoria da due ore.",
+    "zh": "他在手术室两个小时了。",
+    "form": [
+      "sala",
+      "operatoria"
+    ]
   },
   "la salita": {
     "text": "In salita si parte con il freno a mano.",
@@ -15997,6 +17465,10 @@
     "text": "La scala minore ha un colore triste.",
     "zh": "小调音阶听起来忧伤。"
   },
+  "la scarpiera": {
+    "text": "La scarpiera è troppo piccola.",
+    "zh": "鞋柜太小。"
+  },
   "la scatola": {
     "text": "Che cosa c'è nella scatola?",
     "zh": "盒子里有什么？"
@@ -16061,6 +17533,14 @@
   "la scorta": {
     "text": "Abbiamo una scorta di riso.",
     "zh": "我们有大米储备。"
+  },
+  "la scottatura": {
+    "text": "La scottatura va raffreddata con l'acqua.",
+    "zh": "烫伤要用水降温。"
+  },
+  "la scrivania": {
+    "text": "La scrivania è davanti alla finestra.",
+    "zh": "书桌在窗前。"
   },
   "la scultura": {
     "text": "È una scultura di Michelangelo.",
@@ -16248,9 +17728,17 @@
     "text": "Alla tua sinistra c'è il fiume.",
     "zh": "你左边是河。"
   },
+  "la sinusite": {
+    "text": "La sinusite dà dolore alla fronte.",
+    "zh": "鼻窦炎让额头疼。"
+  },
   "la sirena": {
     "text": "Se senti la sirena, accosta.",
     "zh": "听到警笛就靠边。"
+  },
+  "la siringa": {
+    "text": "La siringa si usa una volta sola.",
+    "zh": "注射器只用一次。"
   },
   "la situazione": {
     "text": "La situazione è migliorata.",
@@ -16401,6 +17889,14 @@
     "text": "La mia stanza è luminosa.",
     "zh": "我的房间很明亮。"
   },
+  "la stanza doppia": {
+    "text": "Il posto letto è in una stanza doppia.",
+    "zh": "床位在双人间里。"
+  },
+  "la stanza singola": {
+    "text": "Cerco una stanza singola.",
+    "zh": "我找单人间。"
+  },
   "la statua": {
     "text": "La statua è alta cinque metri.",
     "zh": "雕像高五米。"
@@ -16425,9 +17921,17 @@
       "michelin"
     ]
   },
+  "la stitichezza": {
+    "text": "Contro la stitichezza mangi più frutta.",
+    "zh": "便秘要多吃水果。"
+  },
   "la storia": {
     "text": "Mi piace la storia antica.",
     "zh": "我喜欢古代史。"
+  },
+  "la storta": {
+    "text": "Ho preso una storta alla caviglia.",
+    "zh": "我崴了脚踝。"
   },
   "la strada": {
     "text": "Questa strada porta al mare.",
@@ -16517,6 +18021,10 @@
     "text": "La superficie del lago è calma.",
     "zh": "湖面很平静。"
   },
+  "la supposta": {
+    "text": "Per il bambino c'è la supposta.",
+    "zh": "给孩子有栓剂。"
+  },
   "la svolta": {
     "text": "La svolta a sinistra è permessa.",
     "zh": "允许左转。"
@@ -16524,6 +18032,10 @@
   "la tabaccheria": {
     "text": "In tabaccheria vendono le marche da bollo.",
     "zh": "烟草店卖印花税票。"
+  },
+  "la tachipirina": {
+    "text": "Se hai febbre, prendi la tachipirina.",
+    "zh": "发烧就吃退烧药。"
   },
   "la taglia": {
     "text": "Che taglia porti?",
@@ -16544,6 +18056,14 @@
   "la targa": {
     "text": "Hai visto la targa?",
     "zh": "你看见车牌了吗？"
+  },
+  "la targhetta": {
+    "text": "Metti la targhetta sul citofono.",
+    "zh": "在对讲机上贴名牌。"
+  },
+  "la tarma": {
+    "text": "Una tarma ha bucato il maglione.",
+    "zh": "蛀虫把毛衣咬了个洞。"
   },
   "la tartaruga": {
     "text": "La tartaruga è lentissima.",
@@ -16614,6 +18134,10 @@
     "text": "Dormiamo in tenda.",
     "zh": "我们睡在帐篷里。"
   },
+  "la tenda da sole": {
+    "text": "D'estate apriamo la tenda da sole.",
+    "zh": "夏天我们打开遮阳篷。"
+  },
   "la tenerezza": {
     "text": "Lo guardava con tenerezza.",
     "zh": "她温柔地看着他。"
@@ -16632,6 +18156,14 @@
     "form": [
       "teoria",
       "musicale"
+    ]
+  },
+  "la terapia intensiva": {
+    "text": "Il nonno è in terapia intensiva.",
+    "zh": "爷爷在重症监护室。",
+    "form": [
+      "terapia",
+      "intensiva"
     ]
   },
   "la terra": {
@@ -16679,6 +18211,10 @@
     "zh": "卡车重十二吨。",
     "form": "tonnellate"
   },
+  "la tonsillite": {
+    "text": "Con la tonsillite non riesco a mangiare.",
+    "zh": "扁桃体炎让我吃不下东西。"
+  },
   "la torre": {
     "text": "La torre di Pisa è storta.",
     "zh": "比萨塔是斜的。"
@@ -16690,6 +18226,14 @@
   "la tosse": {
     "text": "Questa tosse non passa.",
     "zh": "这咳嗽总不好。"
+  },
+  "la tosse secca": {
+    "text": "Ho una tosse secca di notte.",
+    "zh": "我晚上干咳。",
+    "form": [
+      "tosse",
+      "secca"
+    ]
   },
   "la tovaglia": {
     "text": "La tovaglia è sporca di vino.",
@@ -16732,9 +18276,22 @@
     "text": "È caduto in una trappola.",
     "zh": "他掉进了陷阱。"
   },
+  "la trappola per topi": {
+    "text": "Metto una trappola per topi in cantina.",
+    "zh": "我在地下室放个捕鼠夹。",
+    "form": [
+      "trappola",
+      "per",
+      "topi"
+    ]
+  },
   "la trascrizione": {
     "text": "La trascrizione è di Liszt.",
     "zh": "改编者是李斯特。"
+  },
+  "la trasfusione": {
+    "text": "Ha avuto bisogno di una trasfusione.",
+    "zh": "他需要输血。"
   },
   "la trasmissione": {
     "text": "Guardo una trasmissione di cucina.",
@@ -16796,6 +18353,10 @@
   "la variazione": {
     "text": "La terza variazione è in minore.",
     "zh": "第三变奏是小调。"
+  },
+  "la varicella": {
+    "text": "La varicella lascia piccole cicatrici.",
+    "zh": "水痘会留下小疤。"
   },
   "la varietà": {
     "text": "C'è una grande varietà di formaggi.",
@@ -16861,6 +18422,10 @@
     "text": "Attenzione, vernice fresca!",
     "zh": "小心，油漆未干！"
   },
+  "la verruca": {
+    "text": "La verruca si toglie con il freddo.",
+    "zh": "疣用冷冻去除。"
+  },
   "la versione": {
     "text": "Ho visto la versione italiana del film.",
     "zh": "我看了这部电影的意大利语版。"
@@ -16880,6 +18445,10 @@
   "la villa": {
     "text": "Hanno una villa sul lago.",
     "zh": "他们在湖边有栋别墅。"
+  },
+  "la villetta": {
+    "text": "La villetta ha un giardino.",
+    "zh": "小别墅带花园。"
   },
   "la viola": {
     "text": "La viola è più grande del violino.",
@@ -16907,7 +18476,16 @@
   },
   "la visita": {
     "text": "È una visita guidata del castello.",
-    "zh": "这是一次有讲解的城堡参观。"
+    "zh": "这是一次有讲解的城堡参观。",
+    "other": [
+      {
+        "for": [
+          "名. 看诊，检查；参观"
+        ],
+        "text": "La visita dura venti minuti.",
+        "zh": "看诊要二十分钟。"
+      }
+    ]
   },
   "la visita fiscale": {
     "text": "Durante la malattia può arrivare la visita fiscale.",
@@ -16920,6 +18498,10 @@
   "la vista": {
     "text": "Ho problemi di vista.",
     "zh": "我视力有问题。"
+  },
+  "la vista mare": {
+    "text": "La camera ha la vista mare.",
+    "zh": "房间有海景。"
   },
   "la visura": {
     "text": "La visura costa pochi euro.",
@@ -16987,6 +18569,14 @@
     "text": "Mi ha punto una zanzara.",
     "zh": "一只蚊子叮了我。"
   },
+  "la zanzariera": {
+    "text": "Con la zanzariera dormo con la finestra aperta.",
+    "zh": "有纱窗我就开窗睡。"
+  },
+  "la zecca": {
+    "text": "Dopo il bosco cerca una zecca sulla pelle.",
+    "zh": "从树林回来检查皮肤上有没有蜱虫。"
+  },
   "la zia": {
     "text": "La zia ci porta i dolci.",
     "zh": "阿姨给我们带来甜点。"
@@ -17009,6 +18599,14 @@
     "form": [
       "zona",
       "residenziale"
+    ]
+  },
+  "la zona universitaria": {
+    "text": "Abito in zona universitaria.",
+    "zh": "我住在大学附近。",
+    "form": [
+      "zona",
+      "universitaria"
     ]
   },
   "la zuccheriera": {
@@ -17109,6 +18707,14 @@
     "text": "Le alghe sono nel brodo.",
     "zh": "高汤里有紫菜。"
   },
+  "le analisi": {
+    "text": "Le analisi sono pronte giovedì.",
+    "zh": "化验结果星期四出。"
+  },
+  "le analisi delle urine": {
+    "text": "Per le analisi delle urine serve un contenitore.",
+    "zh": "尿检需要一个容器。"
+  },
   "le bacchette": {
     "text": "Vuole le bacchette o la forchetta?",
     "zh": "您要筷子还是叉子？"
@@ -17150,6 +18756,10 @@
     "text": "Ieri ho dato le dimissioni.",
     "zh": "昨天我辞职了。"
   },
+  "le doglie": {
+    "text": "Le doglie sono cominciate stanotte.",
+    "zh": "昨夜开始阵痛。"
+  },
   "le elezioni": {
     "text": "Chi ha vinto le elezioni?",
     "zh": "谁赢了选举？"
@@ -17157,6 +18767,10 @@
   "le farfalle": {
     "text": "Le farfalle cuociono in dieci minuti.",
     "zh": "蝴蝶面十分钟就熟。"
+  },
+  "le feci": {
+    "text": "C'è sangue nelle feci.",
+    "zh": "大便里有血。"
   },
   "le ferie": {
     "text": "Quando vai in ferie?",
@@ -17169,6 +18783,10 @@
   "le forbici": {
     "text": "Le forbici sono nel cassetto.",
     "zh": "剪刀在抽屉里。"
+  },
+  "le gocce": {
+    "text": "Metta dieci gocce in un po' d'acqua.",
+    "zh": "滴十滴在少量水里。"
   },
   "le impronte digitali": {
     "text": "Oggi prendono le impronte digitali.",
@@ -17246,6 +18864,10 @@
     "text": "Le previsioni del tempo dicono pioggia.",
     "zh": "天气预报说有雨。"
   },
+  "le pulizie": {
+    "text": "Sabato facciamo le pulizie.",
+    "zh": "星期六我们大扫除。"
+  },
   "le quattro frecce": {
     "text": "In caso di guasto accendi le quattro frecce.",
     "zh": "出故障时开双闪。"
@@ -17278,9 +18900,17 @@
     "text": "Le spese sono comprese nell'affitto.",
     "zh": "杂费包含在房租里。"
   },
+  "le spese condominiali": {
+    "text": "Le spese condominiali sono escluse.",
+    "zh": "物业费另算。"
+  },
   "le spese mediche": {
     "text": "Conservi gli scontrini delle spese mediche.",
     "zh": "请保存好医疗费用的小票。"
+  },
+  "le stampelle": {
+    "text": "Cammino con le stampelle.",
+    "zh": "我拄拐走路。"
   },
   "le strisce bianche": {
     "text": "Le strisce bianche indicano la sosta gratuita.",
@@ -17301,6 +18931,10 @@
   "le tasse": {
     "text": "Le tasse sono troppo alte.",
     "zh": "税太高了。"
+  },
+  "le tonsille": {
+    "text": "Le tonsille sono gonfie.",
+    "zh": "扁桃体肿了。"
   },
   "le vongole": {
     "text": "Gli spaghetti con le vongole sono buonissimi.",
@@ -17384,6 +19018,10 @@
     "zh": "人质已获释。",
     "form": "liberati"
   },
+  "liberare la casa": {
+    "text": "Dobbiamo liberare la casa a fine mese.",
+    "zh": "我们月底要腾空房子。"
+  },
   "libero": {
     "text": "È libero questo posto?",
     "zh": "这个座位有人吗？"
@@ -17433,6 +19071,10 @@
     "text": "Lo chef consiglia il pesce.",
     "zh": "主厨推荐鱼。"
   },
+  "lo psichiatra": {
+    "text": "Lo psichiatra può prescrivere farmaci.",
+    "zh": "精神科医生可以开药。"
+  },
   "lo psicologo": {
     "text": "Lo psicologo mi ascolta e fa domande.",
     "zh": "心理医生听我说，再提问。"
@@ -17445,9 +19087,25 @@
     "text": "I libri sono sullo scaffale.",
     "zh": "书在架子上。"
   },
+  "lo scaldabagno": {
+    "text": "Lo scaldabagno perde acqua.",
+    "zh": "热水器漏水。"
+  },
   "lo scambio": {
     "text": "Faccio uno scambio linguistico con Anna.",
     "zh": "我和安娜做语言交换。"
+  },
+  "lo scarafaggio": {
+    "text": "Ho visto uno scarafaggio in cucina.",
+    "zh": "我在厨房看见一只蟑螂。"
+  },
+  "lo scarico": {
+    "text": "Lo scarico della doccia è lento.",
+    "zh": "淋浴下水很慢。"
+  },
+  "lo scatolone": {
+    "text": "Lo scatolone pesa troppo.",
+    "zh": "大纸箱太重了。"
   },
   "lo schermo": {
     "text": "Lo schermo è rotto.",
@@ -17469,6 +19127,10 @@
   "lo sci": {
     "text": "Lo sci è uno sport costoso.",
     "zh": "滑雪是项花钱的运动。"
+  },
+  "lo sciacquone": {
+    "text": "Tira lo sciacquone.",
+    "zh": "冲一下马桶。"
   },
   "lo scienziato": {
     "text": "Lo scienziato ha vinto un premio.",
@@ -17526,6 +19188,10 @@
     "text": "Rallenta quando lo scuolabus si ferma.",
     "zh": "校车停下时要减速。"
   },
+  "lo sfogo": {
+    "text": "Mi è venuto uno sfogo sul viso.",
+    "zh": "我脸上起了皮疹。"
+  },
   "lo sfondo": {
     "text": "Lo sfondo del cartello è bianco.",
     "zh": "标志的底色是白的。"
@@ -17533,6 +19199,10 @@
   "lo sforzo": {
     "text": "Fai un piccolo sforzo!",
     "zh": "再加把劲！"
+  },
+  "lo sfratto": {
+    "text": "Dopo sei mesi senza pagare è arrivato lo sfratto.",
+    "zh": "半年没交租，收到了驱逐令。"
   },
   "lo sguardo": {
     "text": "Ha uno sguardo triste.",
@@ -17599,6 +19269,10 @@
     "text": "Si guarda allo specchio.",
     "zh": "他在照镜子。"
   },
+  "lo specialista": {
+    "text": "Il medico mi manda dallo specialista.",
+    "zh": "医生让我去看专科。"
+  },
   "lo speck": {
     "text": "Lo speck viene dal Trentino.",
     "zh": "这种熏火腿产自特伦蒂诺。"
@@ -17614,6 +19288,10 @@
   "lo spezzatino": {
     "text": "Lo spezzatino è con le patate.",
     "zh": "炖肉里有土豆。"
+  },
+  "lo spioncino": {
+    "text": "Guarda dallo spioncino prima di aprire.",
+    "zh": "开门前先看猫眼。"
   },
   "lo spirito": {
     "text": "Ha uno spirito giovane.",
@@ -17652,6 +19330,10 @@
   "lo sposo": {
     "text": "Lo sposo era molto emozionato.",
     "zh": "新郎非常激动。"
+  },
+  "lo spray": {
+    "text": "Usi lo spray due volte al giorno.",
+    "zh": "喷雾每天用两次。"
   },
   "lo spreco": {
     "text": "Che spreco di soldi!",
@@ -17697,9 +19379,17 @@
     "text": "Il ferito è in stato di shock.",
     "zh": "伤者处于休克状态。"
   },
+  "lo stendino": {
+    "text": "Lo stendino è pieno.",
+    "zh": "晾衣架满了。"
+  },
   "lo sterzo": {
     "text": "Lo sterzo è troppo duro.",
     "zh": "方向盘太重了。"
+  },
+  "lo stetoscopio": {
+    "text": "Lo stetoscopio è freddo.",
+    "zh": "听诊器很凉。"
   },
   "lo stile": {
     "text": "Mi piace il tuo stile.",
@@ -17733,6 +19423,10 @@
     "text": "Oggi faccio due ore di straordinario.",
     "zh": "今天我加班两个小时。"
   },
+  "lo strappo muscolare": {
+    "text": "Lo strappo muscolare richiede riposo.",
+    "zh": "肌肉拉伤需要休息。"
+  },
   "lo stress": {
     "text": "Lo stress fa male al cuore.",
     "zh": "压力对心脏不好。"
@@ -17749,9 +19443,17 @@
     "text": "Lo studio è per la mano sinistra.",
     "zh": "这首练习曲是为左手写的。"
   },
+  "lo studio medico": {
+    "text": "Lo studio medico apre alle nove.",
+    "zh": "诊所九点开门。"
+  },
   "lo stupore": {
     "text": "Con mio grande stupore ha detto di sì.",
     "zh": "让我大为惊奇的是他答应了。"
+  },
+  "lo sturalavandini": {
+    "text": "Prendi lo sturalavandini.",
+    "zh": "拿皮搋子来。"
   },
   "lo stuzzicadenti": {
     "text": "Mi porta uno stuzzicadenti?",
@@ -17793,6 +19495,10 @@
   "lo zenzero": {
     "text": "Taglia lo zenzero sottile.",
     "zh": "把姜切薄片。"
+  },
+  "lo zerbino": {
+    "text": "La chiave è sotto lo zerbino.",
+    "zh": "钥匙在门垫下面。"
   },
   "lo zio": {
     "text": "Lo zio Carlo abita a Napoli.",
@@ -17944,6 +19650,10 @@
   "maleducato": {
     "text": "È maleducato parlare con la bocca piena.",
     "zh": "嘴里有东西时说话不礼貌。"
+  },
+  "maligno": {
+    "text": "Il medico teme che sia maligno.",
+    "zh": "医生担心是恶性的。"
   },
   "manca un documento": {
     "text": "Mi dispiace, manca un documento.",
@@ -18150,6 +19860,10 @@
     "text": "Mi dispiace, non lo sapevo.",
     "zh": "对不起，我不知道。"
   },
+  "mi fa male": {
+    "text": "Mi fa male la pancia.",
+    "zh": "我肚子疼。"
+  },
   "migliorare": {
     "text": "Il tuo italiano è migliorato molto.",
     "zh": "你的意大利语进步很大。",
@@ -18215,6 +19929,14 @@
     "zh": "把窗户量准。",
     "form": "misura"
   },
+  "misurare la febbre": {
+    "text": "Devo misurare la febbre.",
+    "zh": "我得量体温。"
+  },
+  "misurare la pressione": {
+    "text": "L'infermiera viene a misurare la pressione.",
+    "zh": "护士来量血压。"
+  },
   "moderare la velocità": {
     "text": "Bisogna moderare la velocità vicino alle scuole.",
     "zh": "学校附近要降低车速。"
@@ -18252,6 +19974,10 @@
   "montare": {
     "text": "Mi aiuti a montare l'armadio?",
     "zh": "你帮我组装衣柜好吗？"
+  },
+  "montare un mobile": {
+    "text": "Mi aiuti a montare un mobile?",
+    "zh": "帮我组装家具好吗？"
   },
   "morbido": {
     "text": "Questo pane è morbido.",
@@ -18492,6 +20218,10 @@
     "text": "Ti chiamo non appena arrivo.",
     "zh": "我一到就给你打电话。"
   },
+  "non arredato": {
+    "text": "Il bilocale è non arredato.",
+    "zh": "一室一厅不带家具。"
+  },
   "non ho capito": {
     "text": "Mi scusi, non ho capito.",
     "zh": "对不起，我没听懂。"
@@ -18499,6 +20229,10 @@
   "non legato": {
     "text": "Il passaggio va suonato non legato.",
     "zh": "这个经过句要弹非连奏。"
+  },
+  "non trattabile": {
+    "text": "Il canone è fisso e non trattabile.",
+    "zh": "租金固定不议价。"
   },
   "non è quello che ho ordinato": {
     "text": "Scusi, non è quello che ho ordinato.",
@@ -18660,6 +20394,10 @@
     "text": "Studio ogni giorno.",
     "zh": "我每天学习。"
   },
+  "ogni otto ore": {
+    "text": "Una compressa ogni otto ore.",
+    "zh": "每八小时一片。"
+  },
   "ogni tanto": {
     "text": "Ogni tanto andiamo al cinema.",
     "zh": "我们偶尔去看电影。"
@@ -18705,6 +20443,11 @@
   "ordinare": {
     "text": "Siete pronti per ordinare?",
     "zh": "你们可以点菜了吗？"
+  },
+  "ordinato": {
+    "text": "La casa è pulita e ordinata.",
+    "zh": "家里干净整齐。",
+    "form": "ordinata"
   },
   "organizzare": {
     "text": "Organizziamo una cena sabato.",
@@ -18808,6 +20551,10 @@
   "ottobre": {
     "text": "Il corso comincia a ottobre.",
     "zh": "课程十月开始。"
+  },
+  "otturare": {
+    "text": "Devo otturare due denti.",
+    "zh": "我要补两颗牙。"
   },
   "ovunque": {
     "text": "Ti seguirò ovunque.",
@@ -19004,6 +20751,10 @@
     "text": "Ho perso il treno.",
     "zh": "我错过了火车。",
     "form": "perso"
+  },
+  "perdere peso": {
+    "text": "Senza motivo continuo a perdere peso.",
+    "zh": "我无缘无故一直掉体重。"
   },
   "perdere tempo": {
     "text": "Non perdere tempo!",
@@ -19599,6 +21350,10 @@
     "text": "Prima mangiamo, poi usciamo.",
     "zh": "我们先吃饭，然后出门。"
   },
+  "prima dei pasti": {
+    "text": "Una compressa prima dei pasti.",
+    "zh": "饭前吃一片。"
+  },
   "prima o poi": {
     "text": "Prima o poi lo saprà.",
     "zh": "他迟早会知道。"
@@ -19759,6 +21514,11 @@
   "prudente": {
     "text": "Sii prudente alla guida.",
     "zh": "开车要小心。"
+  },
+  "prudere": {
+    "text": "Mi prude la schiena.",
+    "zh": "我背上痒。",
+    "form": "prude"
   },
   "pubblicare": {
     "text": "Ha pubblicato il suo primo romanzo.",
@@ -20120,6 +21880,10 @@
     "text": "Devo restituire i libri entro venerdì.",
     "zh": "我得在星期五之前还书。"
   },
+  "restituire la caparra": {
+    "text": "Il proprietario deve restituire la caparra.",
+    "zh": "房东必须退押金。"
+  },
   "rettangolare": {
     "text": "Il pannello rettangolare è blu.",
     "zh": "长方形的牌子是蓝色的。"
@@ -20476,6 +22240,10 @@
     "zh": "我们在翻修浴室。",
     "form": "ristrutturando"
   },
+  "ristrutturato": {
+    "text": "L'appartamento è appena ristrutturato.",
+    "zh": "公寓刚翻新过。"
+  },
   "risultare": {
     "text": "Il suo nome non risulta nella lista.",
     "zh": "名单上没有您的名字。",
@@ -20637,6 +22405,10 @@
   "saltare in padella": {
     "text": "Fai saltare in padella le verdure.",
     "zh": "把蔬菜炒一下。"
+  },
+  "saltare la luce": {
+    "text": "Con il forno acceso può saltare la luce.",
+    "zh": "开着烤箱可能会跳闸。"
   },
   "salutare": {
     "text": "Saluta la nonna da parte mia.",
@@ -20883,6 +22655,11 @@
     "text": "Il caffè qui è schifoso.",
     "zh": "这里的咖啡难喝死了。"
   },
+  "sciacquare": {
+    "text": "Sciacqui bene la bocca.",
+    "zh": "请好好漱口。",
+    "form": "sciacqui"
+  },
   "sciare": {
     "text": "A febbraio andiamo a sciare.",
     "zh": "二月我们去滑雪。"
@@ -21025,6 +22802,11 @@
       "scusato"
     ]
   },
+  "sdraiarsi": {
+    "text": "Ho bisogno di sdraiarmi un attimo.",
+    "zh": "我需要躺一会儿。",
+    "form": "sdraiarmi"
+  },
   "sdrucciolevole": {
     "text": "Con la pioggia la strada è sdrucciolevole.",
     "zh": "下雨路滑。"
@@ -21106,6 +22888,10 @@
     "zh": "你看起来很累。",
     "form": "sembri"
   },
+  "semiarredato": {
+    "text": "L'appartamento è semiarredato.",
+    "zh": "公寓带部分家具。"
+  },
   "semplice": {
     "text": "La ricetta è semplice.",
     "zh": "做法很简单。",
@@ -21161,6 +22947,10 @@
   "senza ghiaccio": {
     "text": "Una cola senza ghiaccio.",
     "zh": "一杯可乐不加冰。"
+  },
+  "senza ricetta": {
+    "text": "Posso averlo senza ricetta?",
+    "zh": "没有处方能买吗？"
   },
   "senza rigore": {
     "text": "Il recitativo va senza rigore.",
@@ -21290,6 +23080,10 @@
     "text": "L'accordo è sforzato.",
     "zh": "和弦要突强。"
   },
+  "sfrattare": {
+    "text": "Il padrone di casa vuole sfrattare la famiglia.",
+    "zh": "房东想赶走这家人。"
+  },
   "sfumare": {
     "text": "Sfuma la carne con il vino bianco.",
     "zh": "肉里淋白葡萄酒收汁。",
@@ -21304,6 +23098,14 @@
     "text": "La gomma è sgonfia.",
     "zh": "轮胎没气了。",
     "form": "sgonfia"
+  },
+  "si sdrai": {
+    "text": "Si sdrai sul lettino.",
+    "zh": "请躺在诊床上。"
+  },
+  "si spogli": {
+    "text": "Si spogli fino alla vita.",
+    "zh": "请把上身衣服脱掉。"
   },
   "sia": {
     "text": "Parla sia inglese sia francese.",
@@ -21483,6 +23285,15 @@
     "text": "Il vento soffia forte.",
     "zh": "风刮得很大。",
     "form": "soffia"
+  },
+  "soffiarsi il naso": {
+    "text": "Posso soffiarmi il naso?",
+    "zh": "我可以擤一下鼻涕吗？",
+    "form": [
+      "soffiarmi",
+      "il",
+      "naso"
+    ]
   },
   "soffocare": {
     "text": "Soffoca le fiamme con una coperta.",
@@ -21745,6 +23556,14 @@
     "zh": "我希望很快再见到你。",
     "form": "spero"
   },
+  "spese escluse": {
+    "text": "Il canone è seicento, spese escluse.",
+    "zh": "房租六百，不含杂费。"
+  },
+  "spese incluse": {
+    "text": "Sono cinquecento euro, spese incluse.",
+    "zh": "五百欧元，包杂费。"
+  },
   "speso": {
     "text": "Ho speso troppo.",
     "zh": "我花太多了。"
@@ -21752,6 +23571,11 @@
   "spesso": {
     "text": "Vado spesso a teatro.",
     "zh": "我经常去看戏。"
+  },
+  "spettare": {
+    "text": "A chi spetta la riparazione?",
+    "zh": "修理归谁负责？",
+    "form": "spetta"
   },
   "spiegare": {
     "text": "Mi spieghi questa regola?",
@@ -21938,6 +23762,10 @@
     "zh": "我把衣服晾在阳台上。",
     "form": "stendo"
   },
+  "stendere i panni": {
+    "text": "Si possono stendere i panni sul balcone?",
+    "zh": "能在阳台上晾衣服吗？"
+  },
   "sterrato": {
     "text": "Si arriva per una strada sterrata.",
     "zh": "走一条土路就到。",
@@ -21980,6 +23808,10 @@
   "stirare": {
     "text": "Devo stirare tre camicie.",
     "zh": "我得熨三件衬衫。"
+  },
+  "stitico": {
+    "text": "Sono stitico da una settimana.",
+    "zh": "我便秘一周了。"
   },
   "sto": {
     "text": "Sto bene, grazie.",
@@ -22053,6 +23885,10 @@
     "zh": "你不知道这事让我吃惊。",
     "form": "stupisce"
   },
+  "sturare": {
+    "text": "Devo sturare il lavandino.",
+    "zh": "我得疏通水池。"
+  },
   "su": {
     "text": "Il gatto dorme su una sedia.",
     "zh": "猫睡在一把椅子上。"
@@ -22060,6 +23896,10 @@
   "su appuntamento": {
     "text": "Si riceve solo su appuntamento.",
     "zh": "只接待预约的人。"
+  },
+  "subaffittare": {
+    "text": "Posso subaffittare la stanza?",
+    "zh": "我能转租房间吗？"
   },
   "subito": {
     "text": "Torno subito.",
@@ -22074,6 +23914,10 @@
       }
     ]
   },
+  "subito disponibile": {
+    "text": "La stanza è subito disponibile.",
+    "zh": "房间可以马上入住。"
+  },
   "succedere": {
     "text": "Che cosa è successo?",
     "zh": "发生什么事了？",
@@ -22087,6 +23931,11 @@
   "successo": {
     "text": "Che cosa è successo?",
     "zh": "发生什么事了？"
+  },
+  "sudare": {
+    "text": "Sudo molto di notte.",
+    "zh": "我晚上出很多汗。",
+    "form": "sudo"
   },
   "suddividere": {
     "text": "La strada è suddivisa in tre corsie.",
@@ -22356,6 +24205,10 @@
     "text": "Non fare il tirchio, offri tu!",
     "zh": "别小气，你请客！"
   },
+  "tiri fuori la lingua": {
+    "text": "Tiri fuori la lingua, per favore.",
+    "zh": "请伸出舌头。"
+  },
   "toccare": {
     "text": "Non toccare, è caldo!",
     "zh": "别碰，烫！"
@@ -22373,9 +24226,17 @@
     "text": "Posso togliere i piatti?",
     "zh": "可以撤盘子了吗？"
   },
+  "togliere i punti": {
+    "text": "Torni lunedì a togliere i punti.",
+    "zh": "星期一来拆线。"
+  },
   "togliere il casco": {
     "text": "Non togliere il casco al motociclista ferito.",
     "zh": "不要给受伤的摩托车手摘头盔。"
+  },
+  "togliere un dente": {
+    "text": "Mi deve togliere un dente?",
+    "zh": "您要给我拔牙吗？"
   },
   "tolgo": {
     "text": "Tolgo le scarpe in casa.",
@@ -22510,10 +24371,18 @@
     "zh": "这辆卡车运水果。",
     "form": "trasporta"
   },
+  "trattabile": {
+    "text": "Il prezzo è trattabile.",
+    "zh": "价格可以商量。"
+  },
   "trattare": {
     "text": "Mi trattano come un figlio.",
     "zh": "他们待我像儿子一样。",
     "form": "trattano"
+  },
+  "trattenga il respiro": {
+    "text": "Trattenga il respiro per tre secondi.",
+    "zh": "请屏住呼吸三秒。"
   },
   "travolgere": {
     "text": "L'auto ha travolto la bicicletta.",
@@ -22832,6 +24701,10 @@
     "text": "Vendono frutta e verdura.",
     "zh": "他们卖水果和蔬菜。",
     "form": "vendono"
+  },
+  "vendesi": {
+    "text": "Sul balcone c'è il cartello vendesi.",
+    "zh": "阳台上挂着出售的牌子。"
   },
   "venerdì": {
     "text": "Venerdì sera usciamo.",
