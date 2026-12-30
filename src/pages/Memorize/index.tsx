@@ -75,7 +75,12 @@ export default function MemorizePage() {
 
   const isShowingCards = isPlaying && !!session && session.words.length > 0
   const content = (
-    <PageFrame title={t('memorize.title')} meta={isShowingCards ? progress : undefined} sideAction={<Settings />} onClose={close}>
+    <PageFrame
+      title={t(isDirect ? 'phone.review' : 'memorize.title')}
+      meta={isShowingCards ? progress : undefined}
+      sideAction={<Settings />}
+      onClose={close}
+    >
       {hasFailed ? (
         <div className="flex min-h-0 flex-1 flex-col items-center justify-center pb-16">
           <div role="alert">

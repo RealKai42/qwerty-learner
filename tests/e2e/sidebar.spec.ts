@@ -15,7 +15,7 @@ for (const language of ['zh', 'en']) {
       for (const width of [640, 800, 820, 900, 1024, 1280, 1440]) {
         await page.setViewportSize({ width, height: 720 })
         await expect(page.locator('header').getByText('Qwerty Learner', { exact: true })).toBeVisible()
-        await expect(sidebar(page).getByRole('link')).toHaveCount(3)
+        await expect(sidebar(page).getByRole('link')).toHaveCount(4)
         const cut = await page.evaluate(() => {
           const name = Array.from(document.querySelectorAll('header h1 span')).find(({ textContent }) => textContent === 'Qwerty Learner')
           const items = Array.from(document.querySelectorAll('header a, header button'), (item) => item.getBoundingClientRect())
@@ -144,15 +144,17 @@ test('the sidebar stays in place on every page, and each page is one step from t
     await expect(page.locator('body')).toBeFocused()
   }
 
-  // These two are not in the sidebar. They belong to the practice that they were opened from.
-  for (const [path, heading] of [
-    ['/gallery', '词库'],
-    ['/known-words', '熟词'],
+  // The gallery has an item of its own, for the pages that belong to it too. The known words belong to the practice that they were opened from.
+  for (const [path, heading, link, mark] of [
+    ['/gallery', '词库', '词库', 'page'],
+    ['/import-dict', '导入词库', '词库', 'true'],
+    ['/known-words', '熟词', '单词', 'true'],
   ]) {
     await page.goto(path)
     await expect(page.getByRole('heading', { name: heading, exact: true })).toBeVisible()
     expect(await readShell(page)).toEqual(shell)
-    await expect(practiceLink(page, '单词')).toHaveAttribute('aria-current', 'true')
+    await expect(page.locator('main nav a[aria-current]')).toHaveCount(1)
+    await expect(practiceLink(page, link)).toHaveAttribute('aria-current', mark)
   }
   await page.goto('/friend-links')
   await expect(page.getByRole('heading', { name: '友情链接', exact: true })).toBeVisible()
@@ -174,10 +176,52 @@ test('from page to page, the way back still leads to the sentences', async ({ pa
 
   await page.locator('header').getByRole('link', { name: 'CET-4' }).click()
   await expect(page.getByRole('heading', { name: '词库', exact: true })).toBeVisible()
-  await expect(practiceLink(page, '句子')).toHaveAttribute('aria-current', 'true')
+  await expect(practiceLink(page, '词库')).toHaveAttribute('aria-current', 'page')
   await page.getByRole('link', { name: '查看错题本' }).click()
   await page.getByRole('button', { name: '返回练习' }).click()
   await expect(page).toHaveURL(/\/sentences$/)
+})
+
+test('the gallery opens from the sidebar, and leads back to the practice', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await practiceLink(page, '词库').click()
+  await expect(page).toHaveURL(/\/gallery$/)
+  // A second click changes nothing.
+  await practiceLink(page, '词库').click()
+  await page.keyboard.press('Escape')
+  await expect(page).toHaveURL(/\/$/)
+
+  // For the sentences, it chooses the dictionary of the sentences.
+  await practiceLink(page, '句子').click()
+  await expect(current(page)).toBeVisible()
+  await practiceLink(page, '词库').click()
+  await page
+    .getByRole('button', { name: /^CET-6/ })
+    .first()
+    .click()
+  await page
+    .getByRole('button', { name: /^第 1 章/ })
+    .first()
+    .click()
+  await expect(page).toHaveURL(/\/sentences/)
+  await expect(page.locator('header').getByRole('link', { name: 'CET-6' })).toBeVisible()
+})
+
+test('all items of the sidebar are in view in a low window', async ({ page }) => {
+  // The review of the year is there for a few days, and only for those who practiced: it is the longest that the sidebar gets.
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  for (const height of [650, 700, 726, 760, 791, 900]) {
+    await page.setViewportSize({ width: 1366, height })
+    const space = await sidebar(page).evaluate((nav) => {
+      const bar = nav.parentElement as HTMLElement
+      const last = Array.from(bar.querySelectorAll('a, button')).pop() as HTMLElement
+      // The lower edge fades out over 24 px. One more item takes up to 56 px.
+      return bar.getBoundingClientRect().bottom - 24 - last.getBoundingClientRect().bottom - (last.offsetHeight + 4)
+    })
+    expect(space, `at ${height}`).toBeGreaterThanOrEqual(0)
+  }
 })
 
 test('no page reaches under the sidebar or out of the window', async ({ page }) => {
