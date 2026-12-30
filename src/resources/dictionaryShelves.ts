@@ -20,8 +20,10 @@ export type DictionaryTab = {
 }
 
 export type DictionaryLanguage = {
-  id: 'en' | 'ja' | 'ko' | 'de' | 'other'
+  id: 'en' | 'ja' | 'ko' | 'de' | 'fr' | 'es' | 'other'
   name: string
+  /** For a key of a phone, which has no room for four characters. */
+  shortName?: string
   /** A letter that people know the language by, for the switch above the shelves. */
   letter?: string
 }
@@ -36,6 +38,8 @@ export const dictionaryLanguages: DictionaryLanguage[] = [
   { id: 'ja', name: '日语', letter: 'あ' },
   { id: 'ko', name: '韩语', letter: '한' },
   { id: 'de', name: '德语', letter: 'Ä' },
+  { id: 'fr', name: '法语', letter: 'Ç' },
+  { id: 'es', name: '西班牙语', shortName: '西语', letter: 'Ñ' },
   { id: 'other', name: '其他' },
 ]
 
@@ -1638,6 +1642,18 @@ export const dictionaryTabs: DictionaryTab[] = [
       { name: '考试', items: ['goethe-a1', 'goethe-a2'] },
       { name: '常用词和用法', accepts: (dict) => dict.languageCategory === 'de', items: ['german2en'] },
     ],
+  },
+  {
+    language: 'fr',
+    name: '法语',
+    isOnePage: true,
+    shelves: [{ name: '教材', accepts: (dict) => dict.languageCategory === 'fr', items: ['french-gaozhong'] }],
+  },
+  {
+    language: 'es',
+    name: '西班牙语',
+    isOnePage: true,
+    shelves: [{ name: '教材', accepts: (dict) => dict.languageCategory === 'es', items: ['spanish-gaozhong'] }],
   },
   {
     language: 'other',

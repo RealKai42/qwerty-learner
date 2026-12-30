@@ -2630,7 +2630,15 @@
     },
     "german-gaozhong": {
       "name": "German for High School",
-      "description": "Words that the German curriculum of Chinese high schools requires, with Chinese translations"
+      "description": "Words that the German curriculum of Chinese high schools requires, with Chinese translations and an example sentence for each"
+    },
+    "french-gaozhong": {
+      "name": "French for High School",
+      "description": "Words that the French curriculum of Chinese high schools requires, with Chinese translations and an example sentence for each"
+    },
+    "spanish-gaozhong": {
+      "name": "Spanish for High School",
+      "description": "Words that the Spanish curriculum of Chinese high schools requires, with Chinese translations and an example sentence for each"
     },
     "topik-1": {
       "name": "TOPIK Beginner (levels 1–2)",
@@ -3186,6 +3194,9 @@
     "生活和工作": "Life and work",
     "新一代大学德语": "New College German",
     "德语": "German",
+    "法语": "French",
+    "西班牙语": "Spanish",
+    "西语": "Spanish",
     "哈萨克语": "Kazakh",
     "韩语": "Korean",
     "延世韩国语": "Yonsei Korean",

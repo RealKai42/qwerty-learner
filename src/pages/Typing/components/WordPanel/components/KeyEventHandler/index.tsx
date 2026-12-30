@@ -5,6 +5,7 @@ import { currentDictInfoAtom } from '@/store'
 import { isImeText, isLegal } from '@/utils'
 import { readHangulKey } from '@/utils/hangul'
 import { canReadKeys } from '@/utils/inputMethod'
+import { hasLatinAccents } from '@/utils/letterKeys'
 import { useAtomValue } from 'jotai'
 import { useContext, useLayoutEffect, useRef } from 'react'
 
@@ -23,7 +24,7 @@ export default function KeyEventHandler({
 
   const { language } = useAtomValue(currentDictInfoAtom)
   const isLatin = canReadKeys(language) || language === 'ko'
-  const hasAccents = language === 'de'
+  const hasAccents = hasLatinAccents(language)
   const isKorean = language === 'ko'
   const readKeysRef = useRef(readKeys)
 

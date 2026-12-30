@@ -9986,6 +9986,35 @@ const germanExam: DictionaryResource[] = [
   },
 ]
 
+// 法语、西班牙语词典
+const frenchDicts: DictionaryResource[] = [
+  {
+    id: 'french-gaozhong',
+    name: '高中法语（课标词汇）',
+    description: '高中法语课程标准要求的词，中文释义，每个词有例句',
+    category: '法语学习',
+    tags: ['高中课标'],
+    url: '/dicts/French_Gaozhong.json',
+    length: 2019,
+    language: 'fr',
+    languageCategory: 'fr',
+  },
+]
+
+const spanishDicts: DictionaryResource[] = [
+  {
+    id: 'spanish-gaozhong',
+    name: '高中西班牙语（课标词汇）',
+    description: '高中西班牙语课程标准要求的词，中文释义，每个词有例句',
+    category: '西班牙语学习',
+    tags: ['高中课标'],
+    url: '/dicts/Spanish_Gaozhong.json',
+    length: 3137,
+    language: 'es',
+    languageCategory: 'es',
+  },
+]
+
 // 韩语词典
 const koreanDicts: DictionaryResource[] = [
   {
@@ -11164,6 +11193,8 @@ export const dictionaryResources: DictionaryResource[] = [
   ...japaneseExam,
   ...germanExam,
   ...koreanDicts,
+  ...frenchDicts,
+  ...spanishDicts,
   ...kazakhHapinDicts,
   ...indonesianDicts,
 

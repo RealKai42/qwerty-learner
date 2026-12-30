@@ -428,6 +428,34 @@ test('German letters without a key are typed with the plain ones', () => {
   expect(user.wrongCount).toBe(2)
 })
 
+test('from memory, the accents that were left out are noted, without a mistake', () => {
+  const words = ['été', 'grün', 'säen', 'Menü', 'Straße', 'où']
+  const user = practise(words, false)
+  user.type('ete')
+  user.type('grun')
+  user.type('saeen')
+  user.type('menue')
+  user.type('strasse')
+  user.type('ou')
+  expect(user.wrongCount).toBe(0)
+  // Whoever writes the e as well knows the umlaut, and ß has keys of its own.
+  expect(user.words.map(({ noted }) => noted)).toEqual([[0, 2], [2], [], [], [], [1]])
+  const again = practise(['été'], false)
+  again.type('etx')
+  expect(again.word.noted).toEqual([])
+  again.wait(1000)
+  again.type('ete')
+  expect(again.word.noted).toEqual([0, 2])
+  const shown = practise(['été'])
+  shown.type('ete')
+  expect(shown.word.noted).toEqual([])
+  const own = new WordTyping('été', false)
+  own.type('e', 1000, { isAccented: true })
+  own.type('t', 1200)
+  own.type('e', 1400)
+  expect(own.noted).toEqual([2])
+})
+
 test('Korean words are typed with the Latin keys of their letters, and a double letter with its key twice', () => {
   const user = practise(['학교', '꽃', 'KTX 역', '과'], false)
   user.type('gkr')

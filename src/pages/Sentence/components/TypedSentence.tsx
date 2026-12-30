@@ -1,4 +1,5 @@
 import type { SentenceTyper } from '../SentenceTyper'
+import { useTextLanguage } from '../textLanguage'
 import Caret from './Caret'
 import styles from './Flow.module.css'
 import TyperWordView from './TyperWordView'
@@ -15,9 +16,10 @@ type TypedSentenceProps = {
 
 /** The English words of a sentence, with the caret where the user types. */
 export default function TypedSentence({ typer, words, targets, isCurrent, isPaused }: TypedSentenceProps) {
+  const language = useTextLanguage()
   const sentenceRef = useRef<HTMLParagraphElement>(null)
   return (
-    <p ref={sentenceRef} lang="en" translate="no" className={styles.sentence}>
+    <p ref={sentenceRef} lang={language} translate="no" className={styles.sentence}>
       {words.map((word, index) => (
         <span key={index}>
           {index > 0 && ' '}

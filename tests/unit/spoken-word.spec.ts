@@ -1,4 +1,4 @@
-import { toGermanSoundFile, toSpoken } from '@/utils/spokenWord'
+import { toSoundFile, toSpoken } from '@/utils/spokenWord'
 import { expect, test } from '@playwright/test'
 import { existsSync, readdirSync } from 'node:fs'
 
@@ -11,9 +11,14 @@ test('a German word is read without the labels and short forms of the dictionary
 })
 
 test('the name of a German sound tells capitals and umlauts apart in any file system', () => {
-  expect(toGermanSoundFile('der Tisch')).toBe('der_w_2cisch.mp3')
-  expect(toGermanSoundFile('weg')).not.toBe(toGermanSoundFile('Weg').toLowerCase())
-  expect(existsSync(`public/sounds/de/${toGermanSoundFile('der Buchladen')}`)).toBe(true)
+  expect(toSoundFile('der Tisch')).toBe('der_w_2cisch.mp3')
+  expect(toSoundFile('weg')).not.toBe(toSoundFile('Weg').toLowerCase())
+  expect(existsSync(`public/sounds/de/${toSoundFile('der Buchladen')}`)).toBe(true)
   const files = readdirSync('public/sounds/de').filter((name) => name.endsWith('.mp3'))
   expect(files.filter((name) => !/^[a-z0-9_]+\.mp3$/.test(name))).toEqual([])
+})
+
+test('the sound of a French or Spanish word has its article', () => {
+  expect(toSpoken("l'œil", 'fr')).toBe("l'œil")
+  expect(toSoundFile(toSpoken('el niño', 'es'))).toBe('el_wni_6po.mp3')
 })

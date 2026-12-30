@@ -80,9 +80,9 @@ export default function PhoneResults() {
             <div className="mt-4 flex min-h-11 items-center justify-between gap-3">
               <p className="min-w-0 text-[15px] leading-snug text-secondary-foreground">
                 <Phrases
-                  text={t('chapterText.offer', {
+                  text={t(results.chapterText.total ? 'chapterText.offerForSeveral' : 'chapterText.offer', {
                     name: results.chapterText.titleZh,
-                    total: results.chapterText.words.length,
+                    total: results.chapterText.total ?? results.chapterText.words.length,
                   })}
                 />
               </p>

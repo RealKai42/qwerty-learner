@@ -1,4 +1,5 @@
 import { listDictionaries, loadResource } from '../../scripts/dictionaries'
+import { emulatePhone } from './phone-helpers'
 import { type Page, closeNewDialog, expect, readWord, test } from './setup'
 
 type ChapterRecord = { dict: string; chapter: number; timeStamp: number }
@@ -146,7 +147,7 @@ test('shows every dictionary in one of the categories', async ({ page }) => {
   await page.getByRole('searchbox').waitFor()
   const languages = page.getByRole('radiogroup', { name: '语言' }).getByRole('radio')
   // The last one is for the dictionaries of the user, and has none here.
-  await expect(languages).toHaveText([/英语/, /日语/, /韩语/, /德语/, /其他/, /我的词库/])
+  await expect(languages).toHaveText([/英语/, /日语/, /韩语/, /德语/, /法语/, /西班牙语/, /其他/, /我的词库/])
   let total = 0
   for (const language of await languages.all()) {
     await language.click()
@@ -231,3 +232,30 @@ test('the descriptions of the exams can be read to their ends', async ({ page })
     .evaluateAll((all) => all.filter((it) => it.scrollHeight > it.clientHeight + 1).map((it) => it.textContent))
   expect(cut).toEqual([])
 })
+
+for (const language of ['zh', 'en'])
+  test(`on the smallest phone, the names of all languages have room in one line (${language})`, async ({ browser }) => {
+    const context = await browser.newContext({ viewport: { width: 320, height: 640 }, hasTouch: true, locale: 'zh-CN' })
+    const page = await context.newPage()
+    await emulatePhone(page)
+    await page.addInitScript((language) => localStorage.setItem('interfaceLanguage', language), language)
+    await page.goto('/gallery')
+    const names = page
+      .getByRole('radiogroup', { name: language === 'zh' ? '语言' : 'Language' })
+      .getByRole('radio')
+      .locator('span:last-child')
+    await expect(names).toHaveCount(7)
+    const boxes = await names.evaluateAll((spans) =>
+      spans.map((span) => {
+        const range = document.createRange()
+        range.selectNodeContents(span)
+        const { left, right } = range.getBoundingClientRect()
+        return { left, right, lines: range.getClientRects().length }
+      }),
+    )
+    boxes.forEach(({ left, lines }, index) => {
+      expect(lines).toBe(1)
+      if (index > 0) expect(left).toBeGreaterThan(boxes[index - 1].right)
+    })
+    await context.close()
+  })

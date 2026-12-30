@@ -3,6 +3,7 @@ import ReadAloudButton from '../../Sentence/components/ReadAloudButton'
 import SaveFailed from '../../Sentence/components/SaveFailed'
 import SentenceSetting from '../../Sentence/components/SentenceSetting'
 import VoiceNotice from '../../Sentence/components/VoiceNotice'
+import { TextLanguageProvider } from '../../Sentence/textLanguage'
 import { useArticlePage } from '../useArticlePage'
 import { usePaste } from '../usePaste'
 import { ArticleNameButton, PartButton } from './ArticleButtons'
@@ -48,7 +49,7 @@ export default function ArticlePage({ id }: { id: string }) {
   if (status === 'missing') return <Navigate to="/articles" replace />
 
   return (
-    <>
+    <TextLanguageProvider value={page.language}>
       <ShellHeader>
         <div className="flex min-w-0 items-center">
           {article && <ArticleNameButton article={article} onLeave={leave} />}
@@ -148,6 +149,6 @@ export default function ArticlePage({ id }: { id: string }) {
           else page.start(name, lines, sameId)
         }}
       />
-    </>
+    </TextLanguageProvider>
   )
 }

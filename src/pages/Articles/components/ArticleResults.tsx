@@ -17,7 +17,7 @@ const MIN_TIME_TO_GO_ON = 500
 export default function ArticleResults(props: ArticleResultsProps) {
   const { library } = props.article
   const { t } = useTranslation()
-  const { title, place, facts, troubleWords, main, others, shareSource } = useArticleResults(props)
+  const { title, place, facts, troubleWords, findMeaning, main, others, shareSource } = useArticleResults(props)
   const isJustShown = useIsJustShown(MIN_TIME_TO_GO_ON)
 
   useHotkeys(
@@ -55,7 +55,7 @@ export default function ArticleResults(props: ArticleResultsProps) {
             <h3 className="mt-7 mb-2.5 text-[15px] font-semibold text-foreground">{t('sentence.result.trouble')}</h3>
             <ul className="grid grid-cols-[repeat(auto-fill,minmax(11.5rem,1fr))] gap-2.5">
               {troubleWords.slice(0, MAX_TROUBLE_WORDS).map((word) => (
-                <TroubleWordCard key={word.word} {...word} />
+                <TroubleWordCard key={word.word} {...word} known={findMeaning(word.word)} />
               ))}
             </ul>
           </>

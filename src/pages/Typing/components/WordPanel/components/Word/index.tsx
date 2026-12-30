@@ -56,7 +56,7 @@ import { keyOfHangul, splitHangul } from '@/utils/hangul'
 import { formatHotkey, isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { readImePunctuation } from '@/utils/inputMethod'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
-import { NO_OPEN_KEYS, drawTyped, hasLetterKeys, readLetterKey } from '@/utils/letterKeys'
+import { NO_OPEN_KEYS, drawTyped, hasLatinAccents, hasLetterKeys, readLetterKey } from '@/utils/letterKeys'
 import { hasOwnWriting, isWritingHidden } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
 import type { MutableRefObject } from 'react'
@@ -197,7 +197,7 @@ export default function WordComponent({
   const imeTipTimerRef = useRef<number>()
   // These languages are typed in Latin or ASCII. A CJK IME character is noise
   // unless the word itself asks for that character. Chinese and Japanese answers are not in this set.
-  const guardImeNoise = currentLanguage === 'en' || currentLanguage === 'de' || currentLanguage === 'romaji' || currentLanguage === 'code'
+  const guardImeNoise = ['en', 'romaji', 'code'].includes(currentLanguage) || hasLatinAccents(currentLanguage)
 
   const showImeTipForAWhile = useCallback(() => {
     setShowImeTip(true)
@@ -568,8 +568,10 @@ export default function WordComponent({
   }, [word])
 
   /** Whether a letter ends the time that the finished word is on show. A user who listens has to hear the next word first. */
-  const canTypeOn = isNotationHidden && !isListening && !ownPauseConfig.isOpen && (willRepeat || wordIndex < words.length - 1)
-  const isFirstOfNext = (letter: string) => (willRepeat ? word : words[wordIndex + 1])?.name[0].toLowerCase() === letter.toLowerCase()
+  const canTypeOn = !isListening && !ownPauseConfig.isOpen && (willRepeat || wordIndex < words.length - 1)
+  /** A second n for ん can be one. The e of `ue` for ü always belongs to the word before. */
+  const isFirstOfNext = (letter: string) =>
+    isNotationHidden && canTypeOn && (willRepeat ? word : words[wordIndex + 1])?.name[0].toLowerCase() === letter.toLowerCase()
 
   const typeLetter = useStableCallback((action: WordUpdateAction) => {
     if (action.type === 'add') {
