@@ -17,7 +17,7 @@ export type ChapterText = {
 /** The chapters of a dictionary that have a text, by their index. */
 type ChapterTexts = { [chapter: string]: ChapterText | undefined }
 
-const getUrl = (kind: 'dict' | 'text', id: string) => `/chapter-texts/${encodeURIComponent(`${kind}-${id}`)}.${CHAPTER_TEXTS.version}.json`
+const getUrl = (kind: 'dict' | 'text', id: string) => `/chapter-texts/${encodeURIComponent(`${kind}-${id}`)}.json?${CHAPTER_TEXTS.version}`
 
 /**
  * Its records and its place are kept under this id, as those of an article. The chapter is a part of it, because the same

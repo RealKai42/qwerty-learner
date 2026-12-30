@@ -11,7 +11,7 @@ import {
   typePhoneWord,
   waitForResults,
 } from './phone-helpers'
-import { type Page, expect, readWord, test } from './setup'
+import { type Page, expect, readWord, test, typeMistake } from './setup'
 import { readFileSync } from 'node:fs'
 
 const WORDS: { name: string; trans: string[] }[] = JSON.parse(readFileSync('public/dicts/CET4_T.json', 'utf-8'))
@@ -38,11 +38,12 @@ async function openAtEnd(page: Page, chapter = 0) {
   await page.goto('/')
   return words[words.length - 1]
 }
-async function finish(page: Page, chapter = 0) {
+async function finish(page: Page, chapter = 0, isMissed = false) {
   const word = await openAtEnd(page, chapter)
   await expect.poll(() => readWord(page)).toBe(word)
   await page.keyboard.press('Enter')
   await expect(page.getByText(/按任意键/)).toBeHidden()
+  if (isMissed) await typeMistake(page, '9')
   await page.keyboard.type(word, { delay: 30 })
   await expect(results(page)).toBeVisible()
 }
@@ -83,6 +84,13 @@ test('the text is typed to its end, then once more without the words of the chap
   await expect(results(page)).toContainText('短文打完了')
   await expect(results(page)).toContainText('CET-4 第 1 章的短文')
 
+  // A quotation would look like one from a book.
+  await page.getByRole('button', { name: '分享成绩' }).click()
+  const styles = page.getByRole('dialog', { name: '分享成绩' }).getByRole('group', { name: '样式' }).getByRole('button')
+  await expect(styles).toHaveText(['大数字', '成语', '打卡'])
+  await page.keyboard.press('Escape')
+  await expect(styles).toHaveCount(0)
+
   await page.getByRole('button', { name: /挖掉/ }).click()
   await expect(sentence(page)).toBeVisible()
   const hidden = (LINES[0].en.toLowerCase().match(/[a-z'-]+/g) ?? []).filter((word) => offer.words.includes(word))
@@ -105,6 +113,42 @@ test('the text can be left for the next chapter at any time, and goes on where i
   await expect.poll(() => readWord(page)).toBe(NAMES[20])
   await page.goto(url)
   await expect(sentence(page)).toContainText(LINES[1].en)
+})
+
+test('the text is offered after the missed words as well, and leads to the next chapter', async ({ page }) => {
+  await finish(page, 0, true)
+  await waitForKeys(page)
+  await page.keyboard.press('r')
+  await expect(results(page)).toBeHidden()
+  const word = NAMES[19]
+  await expect(page.getByText(/看释义默写/)).toBeVisible()
+  await page.keyboard.press('Enter')
+  await page.keyboard.type(word, { delay: 30 })
+  await expect(results(page)).toBeVisible()
+  await expect(offerRow(page)).toBeVisible()
+  await waitForKeys(page)
+  await page.keyboard.press('t')
+  await expect(sentence(page)).toContainText(LINES[0].en)
+  await page.keyboard.press('Escape')
+  await expect.poll(() => readWord(page)).toBe(NAMES[20])
+})
+
+test('a text that has moved to another chapter still has blanks', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('articleConfig', JSON.stringify({ mode: 'cloze' })))
+  await page.goto(`/articles?id=${encodeURIComponent(`chapter:cet4:${LAST_CHAPTER}:${offer.id}`)}`)
+  await expect(sentence(page)).toBeVisible()
+  await expect(sentence(page).locator('[data-state="blank"]')).not.toHaveCount(0)
+})
+
+test('a page from before a new version still finds the text', async ({ page, request }) => {
+  const asked = page.waitForRequest(/chapter-texts\/text-/)
+  await finish(page)
+  await startButton(page).click()
+  const url = new URL((await asked).url())
+  // The version is not a part of the name of the file, so a page with an older one gets the same.
+  expect(url.search).toMatch(/^\?[0-9a-f]{10}$/)
+  const old = await request.get(`${url.origin}${url.pathname}?0123456789`)
+  expect((await old.json()).titleZh).toBe(offer.titleZh)
 })
 
 test('the statistics call the text after its chapter', async ({ page }) => {

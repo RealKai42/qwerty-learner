@@ -14,17 +14,18 @@ import {
   touch,
 } from './article'
 import type { ArticleLocationState, ArticleNotice } from './articleState'
-import { articleNoticeAtom, getArticleUrl } from './articleState'
+import { articleNoticeAtom } from './articleState'
 import type { CleanLine } from './cleanText'
 import { createPastedArticle } from './pasteArticle'
 import { savePasteDraft } from './pasteDraft'
-import { finishRound } from './rounds'
+import { finishRound, recordFinishedArticle } from './rounds'
 import { useArticleSaving } from './useArticleSaving'
 import { useArticleInvite } from '@/components/Donation'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
 import { useLatestState } from '@/hooks/useLatestState'
 import { useLeaveArticle } from '@/hooks/useLeaveArticle'
 import { ARTICLE_MODES, articleConfigAtom } from '@/store/articleAtom'
+import { getArticleUrl } from '@/utils/articleUrl'
 import type { IArticleProgress } from '@/utils/db/articles'
 import {
   createRoundId,
@@ -36,7 +37,6 @@ import {
   saveProgress,
 } from '@/utils/db/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
-import { recordFinishedText } from '@/utils/mixpanel'
 import { useAtom } from 'jotai'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -99,7 +99,7 @@ export function useArticlePage({ id, isBlocked = false, onEditAgain }: ArticlePa
   const endRound = (article: Article, { progress, results }: Round, mode: SentenceMode) => {
     const end = finishRound(article, progress, results, mode)
     const isOver = end.progress.round !== progress.round
-    if (isOver) recordFinishedText('article')
+    if (isOver) recordFinishedArticle(article)
     saveProgress(end.progress)
     setRest(undefined)
     setRound({ progress: end.progress, results: isOver ? NO_RESULTS : results })

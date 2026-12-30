@@ -7,7 +7,6 @@ import { useRepeatChapter } from './useRepeatChapter'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useListPractice } from '@/hooks/useListPractice'
 import { getDictionaryName } from '@/i18n/dictionary'
-import { getArticleUrl } from '@/pages/Articles/articleState'
 import {
   currentChapterAtom,
   currentDictIdAtom,
@@ -20,9 +19,10 @@ import {
 } from '@/store'
 import { DAILY_REVIEW_ID, ERROR_BOOK_ID, WORD_BOOK_ID } from '@/store/wordBookAtom'
 import { getChapterName } from '@/utils'
+import { getArticleUrl } from '@/utils/articleUrl'
 import { useChapterText } from '@/utils/chapterTexts'
 import { isKnownWord } from '@/utils/db/known-words'
-import { recordMissedPracticeAction } from '@/utils/mixpanel'
+import { recordChapterText, recordMissedPracticeAction } from '@/utils/mixpanel'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useContext, useEffect, useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -160,11 +160,13 @@ export function useResults() {
   }
 
   const canRepeat = isChapter && !isMissedPractice
-  /** The text that uses the words of this chapter, once they were typed. */
+  /** The text that uses the words of this chapter, once they were typed. It is there after the missed words as well. */
   const textOfChapter = useChapterText(currentDictInfo.id, currentChapter)
-  const chapterText = canRepeat && practicedCount > 0 ? textOfChapter : undefined
+  const chapterText = isChapter && practicedCount > 0 ? textOfChapter : undefined
   const typeChapterText = useCallback(() => {
-    if (chapterText) navigate(getArticleUrl(chapterText.articleId))
+    if (!chapterText) return
+    recordChapterText('open')
+    navigate(getArticleUrl(chapterText.articleId))
   }, [chapterText, navigate])
   const canPracticeMissed = missedWords.length > 0
   const repeatChapter = useRepeatChapter()

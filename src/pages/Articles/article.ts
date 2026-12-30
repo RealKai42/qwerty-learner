@@ -151,11 +151,13 @@ const LONG_SENTENCE = 12
 
 /**
  * The words to hide in a sentence: the ones that the user had trouble with, and long ones, but no names.
- * In the text of a chapter, they are the words of the chapter instead of the long ones.
+ * In the text of a chapter, they are the words of the chapter instead of the long ones. A text that has moved to another
+ * chapter has none, and is as any other article.
  */
 export function pickBlanks(text: string, missed: string[], chapterWords?: string[]): string[] {
   const words = text.split(' ').map((word) => word.replace(/^[^a-z]+|[^a-z]+$/gi, ''))
-  if (chapterWords) return words.map((word) => word.toLowerCase()).filter((word) => chapterWords.includes(word) || missed.includes(word))
+  if (chapterWords?.length)
+    return words.map((word) => word.toLowerCase()).filter((word) => chapterWords.includes(word) || missed.includes(word))
   const count = words.length > LONG_SENTENCE ? 2 : 1
   const known = words.filter((word) => missed.includes(word.toLowerCase()))
   const long = words

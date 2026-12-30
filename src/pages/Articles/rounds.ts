@@ -4,7 +4,7 @@ import { findUntyped, loadArticle, startOver, toRecord, toResults } from './arti
 import type { IArticleProgress } from '@/utils/db/articles'
 import { readRound, saveProgress } from '@/utils/db/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
-import { recordFinishedText } from '@/utils/mixpanel'
+import { recordChapterText, recordFinishedText } from '@/utils/mixpanel'
 
 /** Ends a round, and returns its outcome and the progress after it. */
 export function finishRound(article: Article, progress: IArticleProgress, results: Results, mode: SentenceMode) {
@@ -31,6 +31,12 @@ export function finishRound(article: Article, progress: IArticleProgress, result
   return { outcome, progress: next }
 }
 
+/** Counts a round that was typed to its end. The text of a chapter is no article that the user has picked. */
+export function recordFinishedArticle({ library }: Article) {
+  if (library?.chapterText) recordChapterText('finish')
+  else recordFinishedText('article')
+}
+
 /** The page was closed after the last sentence, but before the results. */
 export async function finishTypedArticle(progress: IArticleProgress) {
   // Without a connection, the next visit does it.
@@ -41,5 +47,5 @@ export async function finishTypedArticle(progress: IArticleProgress) {
   const last = Array.from(results.values()).pop()
   if (!last) return
   await saveProgress(finishRound(article, progress, results, last.mode).progress)
-  recordFinishedText('article')
+  recordFinishedArticle(article)
 }

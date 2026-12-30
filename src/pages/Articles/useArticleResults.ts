@@ -73,9 +73,10 @@ export function useArticleResults(props: ArticleResultsProps) {
       wpm,
       accuracy,
       seconds,
+      // The text of a chapter is no book, and the picture would not say who wrote it.
       // Some licenses ask for more credit than fits on a picture, and the English of the Chinese classics is not by their authors.
       quote:
-        library && !library.authorZh && !needsCredit(library)
+        library && !library.chapterText && !library.authorZh && !needsCredit(library)
           ? { lines: article.lines.slice(0, QUOTE_SENTENCES).map((line) => line.text), title: library.title, author: library.author }
           : undefined,
     }),
@@ -122,7 +123,11 @@ export function useArticleResults(props: ArticleResultsProps) {
       ? [
           {
             text: t(
-              mode === 'copy' ? (library?.chapterText ? 'chapterText.againCloze' : 'article.result.againCloze') : 'article.result.again',
+              mode === 'copy'
+                ? library?.chapterText?.words.length
+                  ? 'chapterText.againCloze'
+                  : 'article.result.againCloze'
+                : 'article.result.again',
             ),
             onClick: () => onRestart(mode === 'copy' ? 'cloze' : mode),
           },

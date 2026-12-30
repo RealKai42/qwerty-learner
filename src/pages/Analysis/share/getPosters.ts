@@ -1,7 +1,7 @@
 import { formatDay, formatMonth, formatNumber, formatPercent, toDate } from '../format'
 import type { Stats } from '../stats/collect'
 import { getStage, getWeekday } from '../stats/collect'
-import { isFinishedArticle } from '../stats/collectTexts'
+import { isReadArticle } from '../stats/collectTexts'
 import { getChapterLevel, getDayLevel, isPause } from '../stats/levels'
 import {
   MIN_HABIT_DAYS,
@@ -186,7 +186,7 @@ function getPausesPoster(stats: Stats, t: TFunction): PausesPoster | undefined {
 }
 
 function getBooksPoster({ texts }: Stats, t: TFunction, isEnglish: boolean): BooksPoster | undefined {
-  const finished = texts.articles.filter(isFinishedArticle)
+  const finished = texts.articles.filter(isReadArticle)
   if (finished.length < MIN_BOOKS) return undefined
   const value = formatNumber(finished.length)
   const unit = t('analysis.share.books.unit')

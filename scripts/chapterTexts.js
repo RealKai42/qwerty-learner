@@ -82,7 +82,9 @@ const chapterTextsPlugin = () => {
       files.set(`dict-${dictionary.id}`, JSON.stringify(found))
       dicts.push(dictionary.id)
     })
-  return generatedFilesPlugin('chapter-texts', files, (version) => ({ CHAPTER_TEXTS: JSON.stringify({ version, dicts }) }))
+  return generatedFilesPlugin('chapter-texts', files, (version) => ({ CHAPTER_TEXTS: JSON.stringify({ version, dicts }) }), {
+    isKept: true,
+  })
 }
 
 module.exports = { FOLDER, chapterTextsPlugin, hasMeaning, listChapters, matchTexts, readTexts }
