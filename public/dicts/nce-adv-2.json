@@ -892,8 +892,8 @@
   {
     "name": "renewable",
     "trans": [
-      "n. 再生性能源",
-      "adj. 可再生的；可更新的；可继续的"
+      "adj. 可再生的；可更新的；可继续的",
+      "n. 再生性能源"
     ],
     "usphone": "rɪˈnuːəbl",
     "ukphone": "rɪˈnjuːəb(ə)l"
@@ -901,8 +901,8 @@
   {
     "name": "confusing",
     "trans": [
-      "v. 使迷惑；使混乱不清；使困窘（confuse的ing形式）",
-      "adj. 混乱的；混淆的；令人困惑的"
+      "adj. 令人困惑的；混乱的；混淆的",
+      "v. 使迷惑；使混乱不清；使困窘（confuse的ing形式）"
     ],
     "usphone": "kənˈfjuːzɪŋ",
     "ukphone": "kənˈfjuːzɪŋ"
@@ -1120,8 +1120,8 @@
   {
     "name": "long",
     "trans": [
-      "n. 长时间；[语] 长音节；（服装的）长尺寸；长裤",
       "adj. 长的；过长的；做多头的；长时间的；冗长的，长音",
+      "n. 长时间；[语] 长音节；（服装的）长尺寸；长裤",
       "vi. 渴望；热望",
       "adv. 长期地；始终"
     ],
@@ -1950,8 +1950,8 @@
   {
     "name": "reveal",
     "trans": [
-      "n. 揭露；暴露；门侧，窗侧",
-      "vt. 显示；透露；揭露；泄露"
+      "vt. 显示；透露；揭露；泄露",
+      "n. 揭露；暴露；门侧，窗侧"
     ],
     "usphone": "rɪˈviːl",
     "ukphone": "rɪˈviːl"
@@ -2124,8 +2124,8 @@
   {
     "name": "extended",
     "trans": [
-      "v. 延长；扩充（extend的过去分词）",
-      "adj. 延伸的；扩大的；长期的；广大的"
+      "adj. 延伸的；扩大的；长期的；广大的",
+      "v. 延长；扩充（extend的过去分词）"
     ],
     "usphone": "ɪkˈstendɪd",
     "ukphone": "ɪkˈstendɪd"
@@ -2613,8 +2613,8 @@
   {
     "name": "concerned",
     "trans": [
-      "v. 关心（concern的过去时和过去分词）；与…有关",
-      "adj. 有关的；关心的"
+      "adj. 关心的；有关的",
+      "v. 关心（concern的过去时和过去分词）；与…有关"
     ],
     "usphone": "kənˈsɜːrnd",
     "ukphone": "kənˈsɜːnd"
@@ -2781,8 +2781,8 @@
   {
     "name": "accustomed",
     "trans": [
-      "v. 使习惯于（accustom的过去分词）",
-      "adj. 习惯的；通常的；独有的"
+      "adj. 习惯的；通常的；独有的",
+      "v. 使习惯于（accustom的过去分词）"
     ],
     "usphone": "əˈkʌstəmd",
     "ukphone": "əˈkʌstəmd"
@@ -3172,8 +3172,8 @@
   {
     "name": "fluorescent",
     "trans": [
-      "n. 荧光；日光灯",
-      "adj. 荧光的；萤光的；发亮的"
+      "adj. 荧光的；萤光的；发亮的",
+      "n. 荧光；日光灯"
     ],
     "usphone": "fləˈresnt",
     "ukphone": "fləˈres(ə)nt"
@@ -3324,8 +3324,8 @@
   {
     "name": "provocative",
     "trans": [
-      "n. 刺激物，挑拨物；兴奋剂",
-      "adj. 刺激的，挑拨的；气人的"
+      "adj. 刺激的，挑拨的；气人的",
+      "n. 刺激物，挑拨物；兴奋剂"
     ],
     "usphone": "prəˈvɑːkətɪv",
     "ukphone": "prəˈvɒkətɪv"
@@ -3642,8 +3642,8 @@
   {
     "name": "cosmopolitan",
     "trans": [
-      "n. 四海为家者；世界主义者；世界各地都有的东西",
-      "adj. 世界性的；世界主义的，四海一家的"
+      "adj. 世界性的；世界主义的，四海一家的",
+      "n. 四海为家者；世界主义者；世界各地都有的东西"
     ],
     "usphone": "ˌkɑːzməˈpɑːlɪtən",
     "ukphone": "ˌkɒzməˈpɒlɪtən"
@@ -3743,8 +3743,8 @@
   {
     "name": "prospective",
     "trans": [
-      "n. 预期；展望",
-      "adj. 未来的；预期的"
+      "adj. 未来的；预期的",
+      "n. 预期；展望"
     ],
     "usphone": "prəˈspektɪv",
     "ukphone": "prəˈspektɪv"
@@ -3862,10 +3862,10 @@
   {
     "name": "elect",
     "trans": [
+      "vt. 选举；选择；推选",
       "n. 被选的人；特殊阶层；上帝的选民",
       "adj. 选出的；当选的；卓越的",
-      "vi. 作出选择；进行选举",
-      "vt. 选举；选择；推选"
+      "vi. 作出选择；进行选举"
     ],
     "usphone": "ɪˈlekt",
     "ukphone": "ɪˈlekt"
@@ -4222,8 +4222,8 @@
   {
     "name": "primitive",
     "trans": [
-      "n. 原始人",
-      "adj. 原始的，远古的；简单的，粗糙的"
+      "adj. 原始的，远古的；简单的，粗糙的",
+      "n. 原始人"
     ],
     "usphone": "ˈprɪmətɪv",
     "ukphone": "ˈprɪmətɪv"
@@ -4770,8 +4770,8 @@
   {
     "name": "surround",
     "trans": [
-      "n. 围绕物",
       "vt. 围绕；包围",
+      "n. 围绕物",
       "adj. 环绕立体声的"
     ],
     "usphone": "səˈraʊnd",
