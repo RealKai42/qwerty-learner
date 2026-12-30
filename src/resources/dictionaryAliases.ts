@@ -223,6 +223,13 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['高考法语', '法语高考', '法语课标'], ids: ['french-gaozhong'] },
   { words: ['高考西班牙语', '高考西语', '西语高考', '高中西语', '西语课标'], ids: ['spanish-gaozhong'] },
   { words: ['印尼语', '印度尼西亚语', '印尼文', 'yinniyu', 'Bahasa Indonesia', 'Indonesian'], categories: ['印尼语'] },
+  { words: ['BIPA', 'UKBI', '印尼语水平考试', '印尼语等级'], ids: ['indonesian-a2', 'indonesian-b1', 'indonesian-b2'] },
+  { words: ['巴厘岛', '雅加达', '印尼旅游'], ids: ['indonesian-travel'] },
+  { words: ['印尼镍矿', '莫罗瓦利', '青山园区', 'Morowali'], ids: ['indonesian-smelter'] },
+  { words: ['印尼工厂', '印尼车间'], ids: ['indonesian-factory', 'indonesian-safety'] },
+  { words: ['K3', '印尼安全'], ids: ['indonesian-safety'] },
+  { words: ['印尼工地', '印尼施工'], ids: ['indonesian-construction'] },
+  { words: ['印尼报税', '印尼社保', 'BPJS'], ids: ['indonesian-hr-tax'] },
   // 2026-12 整理名字以前的叫法，照旧搜得到
   { words: ['考研闪过 2023'], ids: ['kaoyanshanguo_2023'], wasName: true },
   { words: ['考研926词汇'], ids: ['926'], wasName: true },

@@ -1681,7 +1681,37 @@ export const dictionaryTabs: DictionaryTab[] = [
     isOnePage: true,
     shelves: [
       { name: '入门', items: ['indonesian-basic'] },
-      { name: '常用词和用法', accepts: (dict) => dict.languageCategory === 'id', items: ['indonesian_highFrequency_3043'] },
+      {
+        name: '常用词和用法',
+        accepts: (dict) => dict.languageCategory === 'id',
+        items: [
+          'indonesian-a2',
+          'indonesian-b1',
+          'indonesian-b2',
+          'indonesian-affixes',
+          'indonesian-colloquial',
+          'indonesian-idioms',
+          'indonesian-news',
+          'indonesian_highFrequency_3043',
+        ],
+      },
+      {
+        name: '生活和工作',
+        items: [
+          'indonesian-travel',
+          'indonesian-food',
+          'indonesian-paperwork',
+          'indonesian-health',
+          'indonesian-customs',
+          'indonesian-factory',
+          'indonesian-safety',
+          'indonesian-smelter',
+          'indonesian-construction',
+          'indonesian-business',
+          'indonesian-hr-tax',
+          'indonesian-trade',
+        ],
+      },
     ],
   },
   {

@@ -1,0 +1,4028 @@
+[
+  {
+    "name": "politik",
+    "trans": [
+      "名. 政治"
+    ]
+  },
+  {
+    "name": "demokrasi",
+    "trans": [
+      "名. 民主，民主制度"
+    ]
+  },
+  {
+    "name": "partai",
+    "trans": [
+      "名. 政党"
+    ]
+  },
+  {
+    "name": "gubernur",
+    "trans": [
+      "名. 省长"
+    ]
+  },
+  {
+    "name": "militer",
+    "trans": [
+      "名. 军队，军方"
+    ]
+  },
+  {
+    "name": "korupsi",
+    "trans": [
+      "名. 贪污，腐败"
+    ]
+  },
+  {
+    "name": "wakil presiden",
+    "trans": [
+      "名. 副总统"
+    ]
+  },
+  {
+    "name": "wapres",
+    "trans": [
+      "名. 副总统（新闻里常用的缩写）"
+    ]
+  },
+  {
+    "name": "kepala negara",
+    "trans": [
+      "名. 国家元首"
+    ]
+  },
+  {
+    "name": "pemerintah pusat",
+    "trans": [
+      "名. 中央政府"
+    ]
+  },
+  {
+    "name": "pemerintah daerah",
+    "trans": [
+      "名. 地方政府"
+    ]
+  },
+  {
+    "name": "pemprov",
+    "trans": [
+      "名. 省政府（缩写）"
+    ]
+  },
+  {
+    "name": "pemkot",
+    "trans": [
+      "名. 市政府（缩写）"
+    ]
+  },
+  {
+    "name": "pemkab",
+    "trans": [
+      "名. 县政府（缩写）"
+    ]
+  },
+  {
+    "name": "kepala daerah",
+    "trans": [
+      "名. 地方首长（省长、县长、市长的统称）"
+    ]
+  },
+  {
+    "name": "pemerintahan",
+    "trans": [
+      "名. 政府，执政；行政管理"
+    ]
+  },
+  {
+    "name": "kabinet",
+    "trans": [
+      "名. 内阁"
+    ]
+  },
+  {
+    "name": "menko",
+    "trans": [
+      "名. 统筹部长（管几个部的部长）"
+    ]
+  },
+  {
+    "name": "wamen",
+    "trans": [
+      "名. 副部长（缩写）"
+    ]
+  },
+  {
+    "name": "pihak Istana",
+    "trans": [
+      "名. 总统府方面"
+    ]
+  },
+  {
+    "name": "juru bicara",
+    "trans": [
+      "名. 发言人"
+    ]
+  },
+  {
+    "name": "pejabat publik",
+    "trans": [
+      "名. 公职人员，官员（正式说法）"
+    ]
+  },
+  {
+    "name": "ASN",
+    "trans": [
+      "名. 国家公务人员（含合同制，缩写）"
+    ]
+  },
+  {
+    "name": "PNS",
+    "trans": [
+      "名. 正式编制公务员（缩写）"
+    ]
+  },
+  {
+    "name": "birokrasi",
+    "trans": [
+      "名. 官僚体系；行政手续"
+    ]
+  },
+  {
+    "name": "reshuffle",
+    "trans": [
+      "名. 内阁改组"
+    ]
+  },
+  {
+    "name": "melantik",
+    "trans": [
+      "动. 任命就职，主持就职"
+    ]
+  },
+  {
+    "name": "pelantikan",
+    "trans": [
+      "名. 就职仪式"
+    ]
+  },
+  {
+    "name": "mencopot",
+    "trans": [
+      "动. 撤职，免去（职务）"
+    ]
+  },
+  {
+    "name": "masa jabatan",
+    "trans": [
+      "名. 任期"
+    ]
+  },
+  {
+    "name": "penjabat",
+    "trans": [
+      "名. 代理（省长、县长等）官员"
+    ]
+  },
+  {
+    "name": "pelaksana tugas",
+    "trans": [
+      "名. 代理人，代行职务的人"
+    ]
+  },
+  {
+    "name": "DPR",
+    "trans": [
+      "名. 国会（全称 Dewan Perwakilan Rakyat）"
+    ]
+  },
+  {
+    "name": "DPRD",
+    "trans": [
+      "名. 地方议会（省、县、市各有一个）"
+    ]
+  },
+  {
+    "name": "DPD",
+    "trans": [
+      "名. 地方代表理事会（各省的代表组成）"
+    ]
+  },
+  {
+    "name": "MPR",
+    "trans": [
+      "名. 人民协商会议（由国会和地方代表组成）"
+    ]
+  },
+  {
+    "name": "anggota dewan",
+    "trans": [
+      "名. 议员"
+    ]
+  },
+  {
+    "name": "legislator",
+    "trans": [
+      "名. 立法议员"
+    ]
+  },
+  {
+    "name": "parlemen",
+    "trans": [
+      "名. 议会"
+    ]
+  },
+  {
+    "name": "fraksi",
+    "trans": [
+      "名. 党团（议会里同一政党的议员）"
+    ]
+  },
+  {
+    "name": "rapat paripurna",
+    "trans": [
+      "名. （议会）全体会议"
+    ]
+  },
+  {
+    "name": "rapat dengar pendapat",
+    "trans": [
+      "名. 听证会"
+    ]
+  },
+  {
+    "name": "MK",
+    "trans": [
+      "名. 宪法法院（全称 Mahkamah Konstitusi）"
+    ]
+  },
+  {
+    "name": "Mahkamah Konstitusi",
+    "trans": [
+      "名. 宪法法院（全称）"
+    ]
+  },
+  {
+    "name": "MA",
+    "trans": [
+      "名. 最高法院（全称 Mahkamah Agung）"
+    ]
+  },
+  {
+    "name": "KY",
+    "trans": [
+      "名. 司法委员会（监督法官，缩写）"
+    ]
+  },
+  {
+    "name": "BPK",
+    "trans": [
+      "名. 国家审计署（缩写）"
+    ]
+  },
+  {
+    "name": "KPK",
+    "trans": [
+      "名. 肃贪委，反腐机构（缩写）"
+    ]
+  },
+  {
+    "name": "Kejagung",
+    "trans": [
+      "名. 总检察院（缩写）"
+    ]
+  },
+  {
+    "name": "Polri",
+    "trans": [
+      "名. 国家警察（缩写）"
+    ]
+  },
+  {
+    "name": "Kapolri",
+    "trans": [
+      "名. 国家警察总长（缩写）"
+    ]
+  },
+  {
+    "name": "Bareskrim",
+    "trans": [
+      "名. 国家警察刑侦总局（缩写）"
+    ]
+  },
+  {
+    "name": "TNI",
+    "trans": [
+      "名. 国民军（海陆空三军，缩写）"
+    ]
+  },
+  {
+    "name": "panglima",
+    "trans": [
+      "名. 军队司令，总司令"
+    ]
+  },
+  {
+    "name": "polda",
+    "trans": [
+      "名. 省级警察局（缩写）"
+    ]
+  },
+  {
+    "name": "kapolda",
+    "trans": [
+      "名. 省警察局长（缩写）"
+    ]
+  },
+  {
+    "name": "polres",
+    "trans": [
+      "名. 县市级警察局（缩写）"
+    ]
+  },
+  {
+    "name": "polsek",
+    "trans": [
+      "名. 乡区派出所（缩写）"
+    ]
+  },
+  {
+    "name": "Satpol PP",
+    "trans": [
+      "名. 城管，市容执法队"
+    ]
+  },
+  {
+    "name": "Densus 88",
+    "trans": [
+      "名. 警方反恐特遣队"
+    ]
+  },
+  {
+    "name": "BIN",
+    "trans": [
+      "名. 国家情报局（缩写）"
+    ]
+  },
+  {
+    "name": "BNN",
+    "trans": [
+      "名. 国家禁毒局（缩写）"
+    ]
+  },
+  {
+    "name": "BI",
+    "trans": [
+      "名. 印尼央行（全称 Bank Indonesia）"
+    ]
+  },
+  {
+    "name": "bank sentral",
+    "trans": [
+      "名. 中央银行"
+    ]
+  },
+  {
+    "name": "OJK",
+    "trans": [
+      "名. 金融服务管理局（监管银行、保险等，缩写）"
+    ]
+  },
+  {
+    "name": "BPS",
+    "trans": [
+      "名. 国家统计局（全称 Badan Pusat Statistik）"
+    ]
+  },
+  {
+    "name": "BMKG",
+    "trans": [
+      "名. 气象气候和地震局（缩写）"
+    ]
+  },
+  {
+    "name": "BNPB",
+    "trans": [
+      "名. 国家抗灾署（缩写）"
+    ]
+  },
+  {
+    "name": "BPBD",
+    "trans": [
+      "名. 地方抗灾局（缩写）"
+    ]
+  },
+  {
+    "name": "Basarnas",
+    "trans": [
+      "名. 国家搜救局（缩写）"
+    ]
+  },
+  {
+    "name": "Komnas HAM",
+    "trans": [
+      "名. 国家人权委员会"
+    ]
+  },
+  {
+    "name": "Ombudsman",
+    "trans": [
+      "名. 公共服务监察机构"
+    ]
+  },
+  {
+    "name": "Kemlu",
+    "trans": [
+      "名. 外交部（缩写）"
+    ]
+  },
+  {
+    "name": "menlu",
+    "trans": [
+      "名. 外交部长（缩写）"
+    ]
+  },
+  {
+    "name": "Kemendagri",
+    "trans": [
+      "名. 内政部（缩写）"
+    ]
+  },
+  {
+    "name": "menkeu",
+    "trans": [
+      "名. 财政部长（缩写）"
+    ]
+  },
+  {
+    "name": "Kemhan",
+    "trans": [
+      "名. 国防部（缩写）"
+    ]
+  },
+  {
+    "name": "Komdigi",
+    "trans": [
+      "名. 通信和数字部（缩写）"
+    ]
+  },
+  {
+    "name": "Kemendikdasmen",
+    "trans": [
+      "名. 中小学教育部（管基础和中等教育，缩写）"
+    ]
+  },
+  {
+    "name": "Kemdiktisaintek",
+    "trans": [
+      "名. 高教和科技部（缩写）"
+    ]
+  },
+  {
+    "name": "BP BUMN",
+    "trans": [
+      "名. 国有企业管理局（由原来的国企部改成）"
+    ]
+  },
+  {
+    "name": "IKN",
+    "trans": [
+      "名. 新首都努山塔拉（缩写）"
+    ]
+  },
+  {
+    "name": "otonomi daerah",
+    "trans": [
+      "名. 地方自治"
+    ]
+  },
+  {
+    "name": "Pancasila",
+    "trans": [
+      "名. 建国五项原则"
+    ]
+  },
+  {
+    "name": "UUD 1945",
+    "trans": [
+      "名. 1945 年宪法"
+    ]
+  },
+  {
+    "name": "konstitusi",
+    "trans": [
+      "名. 宪法（泛指）"
+    ]
+  },
+  {
+    "name": "RUU",
+    "trans": [
+      "名. 法律草案（缩写）"
+    ]
+  },
+  {
+    "name": "rancangan undang-undang",
+    "trans": [
+      "名. 法律草案（全称）"
+    ]
+  },
+  {
+    "name": "mengesahkan",
+    "trans": [
+      "动. 通过，正式批准（法律等）"
+    ]
+  },
+  {
+    "name": "pengesahan",
+    "trans": [
+      "名. （法律等的）通过，批准"
+    ]
+  },
+  {
+    "name": "uji materi",
+    "trans": [
+      "名. 违宪审查，合宪性审查"
+    ]
+  },
+  {
+    "name": "perpres",
+    "trans": [
+      "名. 总统条例（缩写）"
+    ]
+  },
+  {
+    "name": "perda",
+    "trans": [
+      "名. 地方法规（缩写）"
+    ]
+  },
+  {
+    "name": "inpres",
+    "trans": [
+      "名. 总统指示（缩写）"
+    ]
+  },
+  {
+    "name": "meneken",
+    "trans": [
+      "动. 签署（新闻用语）"
+    ]
+  },
+  {
+    "name": "menggodok",
+    "trans": [
+      "动. 酝酿，拟定（政策、法规）"
+    ]
+  },
+  {
+    "name": "kedaulatan",
+    "trans": [
+      "名. 主权"
+    ]
+  },
+  {
+    "name": "tata kelola",
+    "trans": [
+      "名. 治理，管理方式"
+    ]
+  },
+  {
+    "name": "transparansi",
+    "trans": [
+      "名. 透明，公开"
+    ]
+  },
+  {
+    "name": "akuntabel",
+    "trans": [
+      "形. 可问责的"
+    ]
+  },
+  {
+    "name": "pers",
+    "trans": [
+      "名. 新闻界，新闻媒体"
+    ]
+  },
+  {
+    "name": "jurnalis",
+    "trans": [
+      "名. 记者（较正式）"
+    ]
+  },
+  {
+    "name": "awak media",
+    "trans": [
+      "名. 媒体记者们"
+    ]
+  },
+  {
+    "name": "media massa",
+    "trans": [
+      "名. 大众媒体"
+    ]
+  },
+  {
+    "name": "media daring",
+    "trans": [
+      "名. 网络媒体"
+    ]
+  },
+  {
+    "name": "redaksi",
+    "trans": [
+      "名. 编辑部"
+    ]
+  },
+  {
+    "name": "berita utama",
+    "trans": [
+      "名. 头条新闻"
+    ]
+  },
+  {
+    "name": "liputan",
+    "trans": [
+      "名. 报道，采访报道"
+    ]
+  },
+  {
+    "name": "pemberitaan",
+    "trans": [
+      "名. 新闻报道（总称）"
+    ]
+  },
+  {
+    "name": "memberitakan",
+    "trans": [
+      "动. 报道"
+    ]
+  },
+  {
+    "name": "konferensi pers",
+    "trans": [
+      "名. 记者会，新闻发布会"
+    ]
+  },
+  {
+    "name": "siaran pers",
+    "trans": [
+      "名. 新闻稿"
+    ]
+  },
+  {
+    "name": "keterangan tertulis",
+    "trans": [
+      "名. 书面声明"
+    ]
+  },
+  {
+    "name": "keterangan resmi",
+    "trans": [
+      "名. 官方声明"
+    ]
+  },
+  {
+    "name": "kutipan",
+    "trans": [
+      "名. 引语，引用的话"
+    ]
+  },
+  {
+    "name": "mengutip",
+    "trans": [
+      "动. 引用，援引"
+    ]
+  },
+  {
+    "name": "dikutip dari",
+    "trans": [
+      "短语. 引自"
+    ]
+  },
+  {
+    "name": "melansir",
+    "trans": [
+      "动. 报道，发布（引用别家媒体时常用）"
+    ]
+  },
+  {
+    "name": "kantor berita",
+    "trans": [
+      "名. 通讯社"
+    ]
+  },
+  {
+    "name": "ujar",
+    "trans": [
+      "动. 说（放在引语后面）"
+    ]
+  },
+  {
+    "name": "tutur",
+    "trans": [
+      "动. 说，讲述（放在引语后面）"
+    ]
+  },
+  {
+    "name": "imbuh",
+    "trans": [
+      "动. 补充说（放在引语后面）"
+    ]
+  },
+  {
+    "name": "papar",
+    "trans": [
+      "动. 说明，阐述（放在引语后面）"
+    ]
+  },
+  {
+    "name": "pungkas",
+    "trans": [
+      "动. 最后说（放在最后一句引语后）"
+    ]
+  },
+  {
+    "name": "menegaskan",
+    "trans": [
+      "动. 强调，明确表示"
+    ]
+  },
+  {
+    "name": "membeberkan",
+    "trans": [
+      "动. 披露，公开说出"
+    ]
+  },
+  {
+    "name": "menepis",
+    "trans": [
+      "动. 驳斥，否定（传闻）"
+    ]
+  },
+  {
+    "name": "menampik",
+    "trans": [
+      "动. 否认；拒绝"
+    ]
+  },
+  {
+    "name": "mengklaim",
+    "trans": [
+      "动. 声称，宣称"
+    ]
+  },
+  {
+    "name": "mengimbau",
+    "trans": [
+      "动. 呼吁，劝告（官方对民众）"
+    ]
+  },
+  {
+    "name": "imbauan",
+    "trans": [
+      "名. 呼吁，劝告"
+    ]
+  },
+  {
+    "name": "menyerukan",
+    "trans": [
+      "动. 号召，发出呼吁"
+    ]
+  },
+  {
+    "name": "mendesak",
+    "trans": [
+      "动. 敦促，催促；形. 紧迫的"
+    ]
+  },
+  {
+    "name": "mengecam",
+    "trans": [
+      "动. 谴责"
+    ]
+  },
+  {
+    "name": "kecaman",
+    "trans": [
+      "名. 谴责（名词）"
+    ]
+  },
+  {
+    "name": "menuai",
+    "trans": [
+      "动. 招来，引来（批评、好评）；收割"
+    ]
+  },
+  {
+    "name": "menyayangkan",
+    "trans": [
+      "动. 对……表示遗憾"
+    ]
+  },
+  {
+    "name": "menyoroti",
+    "trans": [
+      "动. 重点关注，聚焦"
+    ]
+  },
+  {
+    "name": "mengapresiasi",
+    "trans": [
+      "动. 赞赏，肯定"
+    ]
+  },
+  {
+    "name": "tanggapan",
+    "trans": [
+      "名. 回应，看法"
+    ]
+  },
+  {
+    "name": "merespons",
+    "trans": [
+      "动. 对……作出反应（外来词）"
+    ]
+  },
+  {
+    "name": "mengisyaratkan",
+    "trans": [
+      "动. 暗示，示意"
+    ]
+  },
+  {
+    "name": "enggan berkomentar",
+    "trans": [
+      "短语. 不愿置评"
+    ]
+  },
+  {
+    "name": "saat dikonfirmasi",
+    "trans": [
+      "短语. 在（记者）求证时"
+    ]
+  },
+  {
+    "name": "saat dihubungi",
+    "trans": [
+      "短语. 在（记者）联系采访时"
+    ]
+  },
+  {
+    "name": "hingga berita ini diturunkan",
+    "trans": [
+      "短语. 截至本文发稿时"
+    ]
+  },
+  {
+    "name": "hingga saat ini",
+    "trans": [
+      "短语. 截至目前"
+    ]
+  },
+  {
+    "name": "sebelumnya diberitakan",
+    "trans": [
+      "短语. 此前报道（用来回顾前情）"
+    ]
+  },
+  {
+    "name": "menurut rencana",
+    "trans": [
+      "短语. 按计划"
+    ]
+  },
+  {
+    "name": "sementara itu",
+    "trans": [
+      "连. 与此同时；另一方面"
+    ]
+  },
+  {
+    "name": "secara terpisah",
+    "trans": [
+      "副. 另外，分别（采访）"
+    ]
+  },
+  {
+    "name": "adapun",
+    "trans": [
+      "连. 至于，而（引出另一项内容）"
+    ]
+  },
+  {
+    "name": "yakni",
+    "trans": [
+      "连. 即，也就是"
+    ]
+  },
+  {
+    "name": "kendati",
+    "trans": [
+      "连. 尽管（书面）"
+    ]
+  },
+  {
+    "name": "guna",
+    "trans": [
+      "介. 为了（书面，后接目的）"
+    ]
+  },
+  {
+    "name": "ihwal",
+    "trans": [
+      "介. 关于（书面）；名. 事情"
+    ]
+  },
+  {
+    "name": "menyusul",
+    "trans": [
+      "介. 继……之后，由于"
+    ]
+  },
+  {
+    "name": "di tengah",
+    "trans": [
+      "介. 在……之中，在……的情况下"
+    ]
+  },
+  {
+    "name": "per",
+    "trans": [
+      "介. 截至（某日）；每"
+    ]
+  },
+  {
+    "name": "pihaknya",
+    "trans": [
+      "名. 己方，他们方面（转述时用）"
+    ]
+  },
+  {
+    "name": "yang bersangkutan",
+    "trans": [
+      "名. 当事人，该人"
+    ]
+  },
+  {
+    "name": "pihak berwenang",
+    "trans": [
+      "名. 有关当局"
+    ]
+  },
+  {
+    "name": "pihak berwajib",
+    "trans": [
+      "名. 警方，执法机关（委婉说法）"
+    ]
+  },
+  {
+    "name": "oknum",
+    "trans": [
+      "名. （机构里）个别害群之马"
+    ]
+  },
+  {
+    "name": "berinisial",
+    "trans": [
+      "动. 姓名缩写为（新闻里隐去全名）"
+    ]
+  },
+  {
+    "name": "waktu setempat",
+    "trans": [
+      "名. 当地时间"
+    ]
+  },
+  {
+    "name": "WIB",
+    "trans": [
+      "名. 印尼西部时间（雅加达，东七区）"
+    ]
+  },
+  {
+    "name": "WITA",
+    "trans": [
+      "名. 印尼中部时间（巴厘、望加锡，东八区）"
+    ]
+  },
+  {
+    "name": "WIT",
+    "trans": [
+      "名. 印尼东部时间（巴布亚，东九区）"
+    ]
+  },
+  {
+    "name": "kronologi",
+    "trans": [
+      "名. 事情经过，时间顺序"
+    ]
+  },
+  {
+    "name": "pantauan di lokasi",
+    "trans": [
+      "名. 现场观察到的情况"
+    ]
+  },
+  {
+    "name": "tercatat",
+    "trans": [
+      "动. 有记录，据统计"
+    ]
+  },
+  {
+    "name": "diketahui",
+    "trans": [
+      "动. 已知，据了解"
+    ]
+  },
+  {
+    "name": "diperkirakan",
+    "trans": [
+      "动. 预计，估计"
+    ]
+  },
+  {
+    "name": "diprediksi",
+    "trans": [
+      "动. 被预测"
+    ]
+  },
+  {
+    "name": "diduga",
+    "trans": [
+      "动. 疑似，涉嫌"
+    ]
+  },
+  {
+    "name": "dugaan",
+    "trans": [
+      "名. 怀疑，涉嫌的事"
+    ]
+  },
+  {
+    "name": "dikabarkan",
+    "trans": [
+      "动. 据传，有消息说"
+    ]
+  },
+  {
+    "name": "disebut-sebut",
+    "trans": [
+      "动. 被普遍认为，盛传是"
+    ]
+  },
+  {
+    "name": "digadang-gadang",
+    "trans": [
+      "动. 被寄予厚望，被看好"
+    ]
+  },
+  {
+    "name": "dijadwalkan",
+    "trans": [
+      "动. 预定，安排在"
+    ]
+  },
+  {
+    "name": "digelar",
+    "trans": [
+      "动. 举行，举办（用于活动）"
+    ]
+  },
+  {
+    "name": "menggelar",
+    "trans": [
+      "动. 举行，举办"
+    ]
+  },
+  {
+    "name": "merilis",
+    "trans": [
+      "动. 发布，公布"
+    ]
+  },
+  {
+    "name": "mencuat",
+    "trans": [
+      "动. 浮出水面，突然受到关注"
+    ]
+  },
+  {
+    "name": "wacana",
+    "trans": [
+      "名. （还在讨论的）设想，话题"
+    ]
+  },
+  {
+    "name": "isu",
+    "trans": [
+      "名. 议题；传闻"
+    ]
+  },
+  {
+    "name": "polemik",
+    "trans": [
+      "名. 争论，论战"
+    ]
+  },
+  {
+    "name": "kontroversi",
+    "trans": [
+      "名. 争议"
+    ]
+  },
+  {
+    "name": "sorotan",
+    "trans": [
+      "名. 关注焦点；聚光灯"
+    ]
+  },
+  {
+    "name": "buntut",
+    "trans": [
+      "名. 后续影响，（事件的）后果；尾巴"
+    ]
+  },
+  {
+    "name": "pengamat",
+    "trans": [
+      "名. 观察家，评论员"
+    ]
+  },
+  {
+    "name": "tajuk rencana",
+    "trans": [
+      "名. 社论"
+    ]
+  },
+  {
+    "name": "kebebasan pers",
+    "trans": [
+      "名. 新闻自由"
+    ]
+  },
+  {
+    "name": "Dewan Pers",
+    "trans": [
+      "名. 新闻委员会（处理报道纠纷）"
+    ]
+  },
+  {
+    "name": "hak jawab",
+    "trans": [
+      "名. （被报道者的）答辩权"
+    ]
+  },
+  {
+    "name": "cek fakta",
+    "trans": [
+      "名. 事实核查"
+    ]
+  },
+  {
+    "name": "disinformasi",
+    "trans": [
+      "名. 虚假信息（故意散布）"
+    ]
+  },
+  {
+    "name": "ralat",
+    "trans": [
+      "名. 更正，勘误"
+    ]
+  },
+  {
+    "name": "pemilu",
+    "trans": [
+      "名. 大选，选举（缩写）"
+    ]
+  },
+  {
+    "name": "pilpres",
+    "trans": [
+      "名. 总统选举（缩写）"
+    ]
+  },
+  {
+    "name": "pilkada",
+    "trans": [
+      "名. 地方首长选举（缩写）"
+    ]
+  },
+  {
+    "name": "pileg",
+    "trans": [
+      "名. 议会选举（缩写）"
+    ]
+  },
+  {
+    "name": "KPU",
+    "trans": [
+      "名. 选举委员会（缩写）"
+    ]
+  },
+  {
+    "name": "Bawaslu",
+    "trans": [
+      "名. 选举监督局（缩写）"
+    ]
+  },
+  {
+    "name": "calon presiden",
+    "trans": [
+      "名. 总统候选人"
+    ]
+  },
+  {
+    "name": "capres",
+    "trans": [
+      "名. 总统候选人（缩写）"
+    ]
+  },
+  {
+    "name": "cawapres",
+    "trans": [
+      "名. 副总统候选人（缩写）"
+    ]
+  },
+  {
+    "name": "caleg",
+    "trans": [
+      "名. 议员候选人（缩写）"
+    ]
+  },
+  {
+    "name": "cagub",
+    "trans": [
+      "名. 省长候选人（缩写）"
+    ]
+  },
+  {
+    "name": "pasangan calon",
+    "trans": [
+      "名. 搭档参选的一组候选人"
+    ]
+  },
+  {
+    "name": "paslon",
+    "trans": [
+      "名. 一组正副搭档候选人（缩写）"
+    ]
+  },
+  {
+    "name": "petahana",
+    "trans": [
+      "名. 现任者（争取连任的）"
+    ]
+  },
+  {
+    "name": "kotak kosong",
+    "trans": [
+      "名. 空箱（唯一一组候选人的对手，选民可投它表示反对）"
+    ]
+  },
+  {
+    "name": "nomor urut",
+    "trans": [
+      "名. 候选人号码，排序号"
+    ]
+  },
+  {
+    "name": "mencalonkan diri",
+    "trans": [
+      "短语. 参选，自荐为候选人"
+    ]
+  },
+  {
+    "name": "mengusung",
+    "trans": [
+      "动. 推举（候选人）；主打（主题）"
+    ]
+  },
+  {
+    "name": "visi misi",
+    "trans": [
+      "名. 施政理念和纲领"
+    ]
+  },
+  {
+    "name": "janji kampanye",
+    "trans": [
+      "名. 竞选承诺"
+    ]
+  },
+  {
+    "name": "berkampanye",
+    "trans": [
+      "动. 做竞选活动，拉票"
+    ]
+  },
+  {
+    "name": "juru kampanye",
+    "trans": [
+      "名. 助选人，竞选宣传员"
+    ]
+  },
+  {
+    "name": "tim sukses",
+    "trans": [
+      "名. 竞选团队"
+    ]
+  },
+  {
+    "name": "masa tenang",
+    "trans": [
+      "名. 静默期（投票前禁止拉票）"
+    ]
+  },
+  {
+    "name": "elektabilitas",
+    "trans": [
+      "名. 当选可能，支持度"
+    ]
+  },
+  {
+    "name": "jajak pendapat",
+    "trans": [
+      "名. 民意调查"
+    ]
+  },
+  {
+    "name": "lembaga survei",
+    "trans": [
+      "名. 民调机构"
+    ]
+  },
+  {
+    "name": "debat publik",
+    "trans": [
+      "名. 公开辩论"
+    ]
+  },
+  {
+    "name": "pemungutan suara",
+    "trans": [
+      "名. 投票（环节）"
+    ]
+  },
+  {
+    "name": "hari pencoblosan",
+    "trans": [
+      "名. 投票日（字面：打孔的日子）"
+    ]
+  },
+  {
+    "name": "mencoblos",
+    "trans": [
+      "动. 投票（在选票上打孔）"
+    ]
+  },
+  {
+    "name": "TPS",
+    "trans": [
+      "名. 投票站；垃圾暂存点（缩写）"
+    ]
+  },
+  {
+    "name": "surat suara",
+    "trans": [
+      "名. 选票（纸）"
+    ]
+  },
+  {
+    "name": "kotak suara",
+    "trans": [
+      "名. 投票箱"
+    ]
+  },
+  {
+    "name": "bilik suara",
+    "trans": [
+      "名. 投票间"
+    ]
+  },
+  {
+    "name": "hak pilih",
+    "trans": [
+      "名. 投票权"
+    ]
+  },
+  {
+    "name": "hak suara",
+    "trans": [
+      "名. 表决权"
+    ]
+  },
+  {
+    "name": "memberikan suara",
+    "trans": [
+      "短语. 投下选票"
+    ]
+  },
+  {
+    "name": "daftar pemilih",
+    "trans": [
+      "名. 选民名册"
+    ]
+  },
+  {
+    "name": "golput",
+    "trans": [
+      "名. 故意不投票的人；弃投"
+    ]
+  },
+  {
+    "name": "hitung cepat",
+    "trans": [
+      "名. 快速计票（民调机构抽样估算）"
+    ]
+  },
+  {
+    "name": "penghitungan suara",
+    "trans": [
+      "名. 计票"
+    ]
+  },
+  {
+    "name": "perolehan suara",
+    "trans": [
+      "名. 得票数，得票情况"
+    ]
+  },
+  {
+    "name": "suara sah",
+    "trans": [
+      "名. 有效票"
+    ]
+  },
+  {
+    "name": "partisipasi pemilih",
+    "trans": [
+      "名. 投票率"
+    ]
+  },
+  {
+    "name": "meraup",
+    "trans": [
+      "动. 大量赢得（选票、利润）"
+    ]
+  },
+  {
+    "name": "putaran kedua",
+    "trans": [
+      "名. 第二轮（投票）"
+    ]
+  },
+  {
+    "name": "politik uang",
+    "trans": [
+      "名. 金钱政治，贿选"
+    ]
+  },
+  {
+    "name": "serangan fajar",
+    "trans": [
+      "名. 投票日清晨发钱买票；拂晓进攻"
+    ]
+  },
+  {
+    "name": "kecurangan",
+    "trans": [
+      "名. 舞弊，作弊行为"
+    ]
+  },
+  {
+    "name": "kampanye hitam",
+    "trans": [
+      "名. 抹黑式竞选"
+    ]
+  },
+  {
+    "name": "netralitas",
+    "trans": [
+      "名. 中立（性）"
+    ]
+  },
+  {
+    "name": "partai politik",
+    "trans": [
+      "名. 政党（全称说法）"
+    ]
+  },
+  {
+    "name": "parpol",
+    "trans": [
+      "名. 政党（缩写，标题常用）"
+    ]
+  },
+  {
+    "name": "ketua umum",
+    "trans": [
+      "名. 总主席（政党、团体的最高领导）"
+    ]
+  },
+  {
+    "name": "ketum",
+    "trans": [
+      "名. 总主席（缩写）"
+    ]
+  },
+  {
+    "name": "sekjen",
+    "trans": [
+      "名. 秘书长（缩写）"
+    ]
+  },
+  {
+    "name": "politikus",
+    "trans": [
+      "名. 从政者，政治人物"
+    ]
+  },
+  {
+    "name": "kader",
+    "trans": [
+      "名. 骨干党员，骨干"
+    ]
+  },
+  {
+    "name": "simpatisan",
+    "trans": [
+      "名. （政党、运动的）支持者，同情者"
+    ]
+  },
+  {
+    "name": "massa",
+    "trans": [
+      "名. 人群，群众（集会的）"
+    ]
+  },
+  {
+    "name": "kongres",
+    "trans": [
+      "名. 代表大会"
+    ]
+  },
+  {
+    "name": "koalisi",
+    "trans": [
+      "名. 联盟（政党之间）"
+    ]
+  },
+  {
+    "name": "koalisi pemerintah",
+    "trans": [
+      "名. 执政联盟"
+    ]
+  },
+  {
+    "name": "partai penguasa",
+    "trans": [
+      "名. 执政党"
+    ]
+  },
+  {
+    "name": "oposisi",
+    "trans": [
+      "名. 反对派，在野党"
+    ]
+  },
+  {
+    "name": "ambang batas",
+    "trans": [
+      "名. 门槛（得票率等）；临界值"
+    ]
+  },
+  {
+    "name": "daerah pemilihan",
+    "trans": [
+      "名. 选区"
+    ]
+  },
+  {
+    "name": "dapil",
+    "trans": [
+      "名. 选区（缩写）"
+    ]
+  },
+  {
+    "name": "presiden terpilih",
+    "trans": [
+      "名. 当选总统（尚未就职）"
+    ]
+  },
+  {
+    "name": "dua periode",
+    "trans": [
+      "名. 两届任期"
+    ]
+  },
+  {
+    "name": "menjabat",
+    "trans": [
+      "动. 担任（公职），在任"
+    ]
+  },
+  {
+    "name": "rangkap jabatan",
+    "trans": [
+      "名. 兼任多职"
+    ]
+  },
+  {
+    "name": "lengser",
+    "trans": [
+      "动. 下台"
+    ]
+  },
+  {
+    "name": "pemakzulan",
+    "trans": [
+      "名. 弹劾"
+    ]
+  },
+  {
+    "name": "kudeta",
+    "trans": [
+      "名. 政变"
+    ]
+  },
+  {
+    "name": "reformasi",
+    "trans": [
+      "名. 改革（也专指 1998 年后的民主改革）"
+    ]
+  },
+  {
+    "name": "Orde Baru",
+    "trans": [
+      "名. 新秩序时期（1966 到 1998 年）"
+    ]
+  },
+  {
+    "name": "dinasti politik",
+    "trans": [
+      "名. 政治家族，家族政治"
+    ]
+  },
+  {
+    "name": "nepotisme",
+    "trans": [
+      "名. 任人唯亲，裙带关系"
+    ]
+  },
+  {
+    "name": "pencitraan",
+    "trans": [
+      "名. 作秀，形象包装"
+    ]
+  },
+  {
+    "name": "lobi politik",
+    "trans": [
+      "名. 政治游说，幕后协商"
+    ]
+  },
+  {
+    "name": "manuver",
+    "trans": [
+      "名. 策略动作，（政治）手段"
+    ]
+  },
+  {
+    "name": "hak angket",
+    "trans": [
+      "名. （国会的）调查权"
+    ]
+  },
+  {
+    "name": "aspirasi",
+    "trans": [
+      "名. 诉求，心愿（民众的）"
+    ]
+  },
+  {
+    "name": "reses",
+    "trans": [
+      "名. （议会）休会期"
+    ]
+  },
+  {
+    "name": "publik",
+    "trans": [
+      "名. 公众；形. 公共的"
+    ]
+  },
+  {
+    "name": "masyarakat sipil",
+    "trans": [
+      "名. 公民社会，民间团体"
+    ]
+  },
+  {
+    "name": "LSM",
+    "trans": [
+      "名. 非政府组织（缩写）"
+    ]
+  },
+  {
+    "name": "aktivis",
+    "trans": [
+      "名. 活动人士，维权人士"
+    ]
+  },
+  {
+    "name": "ormas",
+    "trans": [
+      "名. 社会团体（缩写）"
+    ]
+  },
+  {
+    "name": "HAM",
+    "trans": [
+      "名. 人权（缩写）"
+    ]
+  },
+  {
+    "name": "kebebasan berpendapat",
+    "trans": [
+      "名. 言论自由"
+    ]
+  },
+  {
+    "name": "separatis",
+    "trans": [
+      "名. 分离主义者"
+    ]
+  },
+  {
+    "name": "kepolisian",
+    "trans": [
+      "名. 警方（机构）"
+    ]
+  },
+  {
+    "name": "aparat",
+    "trans": [
+      "名. 执法人员，军警"
+    ]
+  },
+  {
+    "name": "kejaksaan",
+    "trans": [
+      "名. 检察院"
+    ]
+  },
+  {
+    "name": "jaksa",
+    "trans": [
+      "名. 检察官"
+    ]
+  },
+  {
+    "name": "jaksa penuntut umum",
+    "trans": [
+      "名. 公诉人"
+    ]
+  },
+  {
+    "name": "penyidik",
+    "trans": [
+      "名. 侦查员，办案人员"
+    ]
+  },
+  {
+    "name": "penyidikan",
+    "trans": [
+      "名. （刑事）侦查阶段"
+    ]
+  },
+  {
+    "name": "terduga",
+    "trans": [
+      "名. 嫌疑对象（尚未正式认定）"
+    ]
+  },
+  {
+    "name": "terdakwa",
+    "trans": [
+      "名. 刑事被告人"
+    ]
+  },
+  {
+    "name": "terpidana",
+    "trans": [
+      "名. 已定罪的犯人"
+    ]
+  },
+  {
+    "name": "narapidana",
+    "trans": [
+      "名. 服刑人员，囚犯"
+    ]
+  },
+  {
+    "name": "napi",
+    "trans": [
+      "名. 囚犯（缩写）"
+    ]
+  },
+  {
+    "name": "lapas",
+    "trans": [
+      "名. 监狱（正式名称的缩写）"
+    ]
+  },
+  {
+    "name": "ditetapkan sebagai",
+    "trans": [
+      "短语. 被认定为，被定为"
+    ]
+  },
+  {
+    "name": "menjerat",
+    "trans": [
+      "动. 以（某法条）追究；套住"
+    ]
+  },
+  {
+    "name": "terjerat",
+    "trans": [
+      "动. 陷入（案件、债务）"
+    ]
+  },
+  {
+    "name": "tersandung",
+    "trans": [
+      "动. 卷入（案件）；绊倒"
+    ]
+  },
+  {
+    "name": "dimintai keterangan",
+    "trans": [
+      "短语. 被询问情况，接受问话"
+    ]
+  },
+  {
+    "name": "mangkir",
+    "trans": [
+      "动. 传唤不到，无故缺席"
+    ]
+  },
+  {
+    "name": "menggeledah",
+    "trans": [
+      "动. 搜查"
+    ]
+  },
+  {
+    "name": "penggeledahan",
+    "trans": [
+      "名. 搜查行动"
+    ]
+  },
+  {
+    "name": "menyita",
+    "trans": [
+      "动. 查扣，没收"
+    ]
+  },
+  {
+    "name": "barang bukti",
+    "trans": [
+      "名. 物证，证物"
+    ]
+  },
+  {
+    "name": "menggerebek",
+    "trans": [
+      "动. 突击搜捕"
+    ]
+  },
+  {
+    "name": "penggerebekan",
+    "trans": [
+      "名. 突击搜捕行动"
+    ]
+  },
+  {
+    "name": "meringkus",
+    "trans": [
+      "动. 抓获（罪犯）"
+    ]
+  },
+  {
+    "name": "membekuk",
+    "trans": [
+      "动. 逮住，擒获"
+    ]
+  },
+  {
+    "name": "menciduk",
+    "trans": [
+      "动. 逮走，带走（口语化的新闻用语）；舀"
+    ]
+  },
+  {
+    "name": "diamankan",
+    "trans": [
+      "动. 被带走控制（警方抓人的委婉说法）"
+    ]
+  },
+  {
+    "name": "ditahan",
+    "trans": [
+      "动. 被拘留，被羁押"
+    ]
+  },
+  {
+    "name": "penahanan",
+    "trans": [
+      "名. 拘留，羁押（措施）"
+    ]
+  },
+  {
+    "name": "praperadilan",
+    "trans": [
+      "名. 审前程序诉讼（质疑逮捕等是否合法）"
+    ]
+  },
+  {
+    "name": "OTT",
+    "trans": [
+      "名. 当场抓捕（肃贪委抓贪官的行动，缩写）"
+    ]
+  },
+  {
+    "name": "tertangkap tangan",
+    "trans": [
+      "短语. 被当场抓获"
+    ]
+  },
+  {
+    "name": "dakwaan",
+    "trans": [
+      "名. 起诉书，指控的罪名"
+    ]
+  },
+  {
+    "name": "didakwa",
+    "trans": [
+      "动. 被正式起诉"
+    ]
+  },
+  {
+    "name": "dituntut",
+    "trans": [
+      "动. 被（检方）求刑；被要求"
+    ]
+  },
+  {
+    "name": "nota pembelaan",
+    "trans": [
+      "名. 辩护书"
+    ]
+  },
+  {
+    "name": "majelis hakim",
+    "trans": [
+      "名. 合议庭"
+    ]
+  },
+  {
+    "name": "ruang sidang",
+    "trans": [
+      "名. 法庭（房间）"
+    ]
+  },
+  {
+    "name": "persidangan",
+    "trans": [
+      "名. 庭审过程，审判"
+    ]
+  },
+  {
+    "name": "sidang perdana",
+    "trans": [
+      "名. 首次开庭"
+    ]
+  },
+  {
+    "name": "bersaksi",
+    "trans": [
+      "动. 作证"
+    ]
+  },
+  {
+    "name": "kesaksian",
+    "trans": [
+      "名. 证词，证言"
+    ]
+  },
+  {
+    "name": "saksi mata",
+    "trans": [
+      "名. 目击者"
+    ]
+  },
+  {
+    "name": "saksi ahli",
+    "trans": [
+      "名. 专家证人"
+    ]
+  },
+  {
+    "name": "vonis",
+    "trans": [
+      "名. 判决，判刑结果"
+    ]
+  },
+  {
+    "name": "divonis",
+    "trans": [
+      "动. 被判刑"
+    ]
+  },
+  {
+    "name": "penjara seumur hidup",
+    "trans": [
+      "名. 终身监禁"
+    ]
+  },
+  {
+    "name": "hukuman mati",
+    "trans": [
+      "名. 死刑"
+    ]
+  },
+  {
+    "name": "vonis bebas",
+    "trans": [
+      "名. 无罪判决"
+    ]
+  },
+  {
+    "name": "eksekusi",
+    "trans": [
+      "名. 强制执行（判决）；处决"
+    ]
+  },
+  {
+    "name": "mengajukan banding",
+    "trans": [
+      "短语. 提出上诉"
+    ]
+  },
+  {
+    "name": "memperberat",
+    "trans": [
+      "动. 加重（刑罚、负担）"
+    ]
+  },
+  {
+    "name": "meringankan",
+    "trans": [
+      "动. 减轻（刑罚、负担）"
+    ]
+  },
+  {
+    "name": "remisi",
+    "trans": [
+      "名. 减刑（节日时常给囚犯）"
+    ]
+  },
+  {
+    "name": "grasi",
+    "trans": [
+      "名. （总统批准的）特赦，减免刑罚"
+    ]
+  },
+  {
+    "name": "amnesti",
+    "trans": [
+      "名. 大赦（多指政治案件）"
+    ]
+  },
+  {
+    "name": "bebas bersyarat",
+    "trans": [
+      "形. 假释的"
+    ]
+  },
+  {
+    "name": "KUHP",
+    "trans": [
+      "名. 刑法典（缩写）"
+    ]
+  },
+  {
+    "name": "KUHAP",
+    "trans": [
+      "名. 刑事诉讼法典（缩写）"
+    ]
+  },
+  {
+    "name": "penyuapan",
+    "trans": [
+      "名. 行贿受贿行为"
+    ]
+  },
+  {
+    "name": "menyuap",
+    "trans": [
+      "动. 行贿，收买"
+    ]
+  },
+  {
+    "name": "rasuah",
+    "trans": [
+      "名. 贪污贿赂（新闻书面语）"
+    ]
+  },
+  {
+    "name": "koruptor",
+    "trans": [
+      "名. 贪污犯，贪官"
+    ]
+  },
+  {
+    "name": "kerugian negara",
+    "trans": [
+      "名. 国家损失（贪腐案用语）"
+    ]
+  },
+  {
+    "name": "penggelembungan harga",
+    "trans": [
+      "名. 虚报高价"
+    ]
+  },
+  {
+    "name": "proyek fiktif",
+    "trans": [
+      "名. 虚假项目"
+    ]
+  },
+  {
+    "name": "pencucian uang",
+    "trans": [
+      "名. 洗钱"
+    ]
+  },
+  {
+    "name": "penyalahgunaan wewenang",
+    "trans": [
+      "名. 滥用职权"
+    ]
+  },
+  {
+    "name": "menggelapkan",
+    "trans": [
+      "动. 侵吞，挪用（经手的钱）"
+    ]
+  },
+  {
+    "name": "TKP",
+    "trans": [
+      "名. 案发现场（缩写）"
+    ]
+  },
+  {
+    "name": "olah TKP",
+    "trans": [
+      "名. 现场勘查"
+    ]
+  },
+  {
+    "name": "garis polisi",
+    "trans": [
+      "名. 警戒线（警方封锁用）"
+    ]
+  },
+  {
+    "name": "autopsi",
+    "trans": [
+      "名. 尸检"
+    ]
+  },
+  {
+    "name": "kriminal",
+    "trans": [
+      "形. 刑事的，犯罪的；名. 罪犯"
+    ]
+  },
+  {
+    "name": "kriminalitas",
+    "trans": [
+      "名. 犯罪现象，治安状况"
+    ]
+  },
+  {
+    "name": "DPO",
+    "trans": [
+      "名. 通缉犯，通缉名单（缩写）"
+    ]
+  },
+  {
+    "name": "residivis",
+    "trans": [
+      "名. 惯犯，有前科再犯的人"
+    ]
+  },
+  {
+    "name": "komplotan",
+    "trans": [
+      "名. 团伙"
+    ]
+  },
+  {
+    "name": "sindikat",
+    "trans": [
+      "名. 犯罪集团"
+    ]
+  },
+  {
+    "name": "dalang",
+    "trans": [
+      "名. 幕后主使；皮影戏艺人"
+    ]
+  },
+  {
+    "name": "buron",
+    "trans": [
+      "形. 在逃的"
+    ]
+  },
+  {
+    "name": "begal",
+    "trans": [
+      "名. 拦路抢劫（多抢摩托车）；劫匪"
+    ]
+  },
+  {
+    "name": "penjambretan",
+    "trans": [
+      "名. 飞车抢夺，抢包"
+    ]
+  },
+  {
+    "name": "perampokan",
+    "trans": [
+      "名. 抢劫（案）"
+    ]
+  },
+  {
+    "name": "penganiayaan",
+    "trans": [
+      "名. 殴打伤害，虐打"
+    ]
+  },
+  {
+    "name": "pengeroyokan",
+    "trans": [
+      "名. 群殴一人，围殴"
+    ]
+  },
+  {
+    "name": "tawuran",
+    "trans": [
+      "名. 打群架（学生、帮派之间）"
+    ]
+  },
+  {
+    "name": "penculikan",
+    "trans": [
+      "名. 绑架"
+    ]
+  },
+  {
+    "name": "pemerasan",
+    "trans": [
+      "名. 敲诈勒索"
+    ]
+  },
+  {
+    "name": "pemalsuan",
+    "trans": [
+      "名. 伪造"
+    ]
+  },
+  {
+    "name": "penyelundupan",
+    "trans": [
+      "名. 走私"
+    ]
+  },
+  {
+    "name": "menyelundupkan",
+    "trans": [
+      "动. 走私，偷运"
+    ]
+  },
+  {
+    "name": "menggagalkan",
+    "trans": [
+      "动. 挫败，阻止"
+    ]
+  },
+  {
+    "name": "narkoba",
+    "trans": [
+      "名. 毒品（总称）"
+    ]
+  },
+  {
+    "name": "narkotika",
+    "trans": [
+      "名. 麻醉品，毒品（法律用语）"
+    ]
+  },
+  {
+    "name": "sabu",
+    "trans": [
+      "名. 冰毒"
+    ]
+  },
+  {
+    "name": "bandar",
+    "trans": [
+      "名. 毒枭；庄家（赌博）"
+    ]
+  },
+  {
+    "name": "pengedar",
+    "trans": [
+      "名. 毒贩（零售的）"
+    ]
+  },
+  {
+    "name": "perdagangan orang",
+    "trans": [
+      "名. 人口贩运"
+    ]
+  },
+  {
+    "name": "kekerasan seksual",
+    "trans": [
+      "名. 性暴力"
+    ]
+  },
+  {
+    "name": "KDRT",
+    "trans": [
+      "名. 家庭暴力（缩写）"
+    ]
+  },
+  {
+    "name": "judi online",
+    "trans": [
+      "名. 网络赌博"
+    ]
+  },
+  {
+    "name": "judol",
+    "trans": [
+      "名. 网络赌博（缩写，标题常用）"
+    ]
+  },
+  {
+    "name": "pencemaran nama baik",
+    "trans": [
+      "名. 诽谤，损害名誉"
+    ]
+  },
+  {
+    "name": "UU ITE",
+    "trans": [
+      "名. 电子信息和交易法（管网络言论）"
+    ]
+  },
+  {
+    "name": "teroris",
+    "trans": [
+      "名. 恐怖分子"
+    ]
+  },
+  {
+    "name": "terorisme",
+    "trans": [
+      "名. 恐怖主义"
+    ]
+  },
+  {
+    "name": "baku tembak",
+    "trans": [
+      "名. 交火，枪战"
+    ]
+  },
+  {
+    "name": "perekonomian",
+    "trans": [
+      "名. 经济（整体状况）"
+    ]
+  },
+  {
+    "name": "pertumbuhan ekonomi",
+    "trans": [
+      "名. 经济增长"
+    ]
+  },
+  {
+    "name": "inflasi",
+    "trans": [
+      "名. 通货膨胀"
+    ]
+  },
+  {
+    "name": "deflasi",
+    "trans": [
+      "名. 通货紧缩"
+    ]
+  },
+  {
+    "name": "daya beli",
+    "trans": [
+      "名. 购买力"
+    ]
+  },
+  {
+    "name": "harga pangan",
+    "trans": [
+      "名. 食品价格"
+    ]
+  },
+  {
+    "name": "bahan pokok",
+    "trans": [
+      "名. 基本生活物资（米、油、糖等）"
+    ]
+  },
+  {
+    "name": "melonjak",
+    "trans": [
+      "动. 猛涨，激增"
+    ]
+  },
+  {
+    "name": "lonjakan",
+    "trans": [
+      "名. 激增，猛涨（名词）"
+    ]
+  },
+  {
+    "name": "meroket",
+    "trans": [
+      "动. 飙升（像火箭一样）"
+    ]
+  },
+  {
+    "name": "anjlok",
+    "trans": [
+      "动. 暴跌"
+    ]
+  },
+  {
+    "name": "merosot",
+    "trans": [
+      "动. 下滑，衰退"
+    ]
+  },
+  {
+    "name": "merangkak naik",
+    "trans": [
+      "短语. 缓慢上涨"
+    ]
+  },
+  {
+    "name": "fluktuasi",
+    "trans": [
+      "名. 波动"
+    ]
+  },
+  {
+    "name": "dibanding",
+    "trans": [
+      "介. 与……相比"
+    ]
+  },
+  {
+    "name": "secara tahunan",
+    "trans": [
+      "副. 按年，同比"
+    ]
+  },
+  {
+    "name": "kuartal",
+    "trans": [
+      "名. 季度（三个月）"
+    ]
+  },
+  {
+    "name": "suku bunga",
+    "trans": [
+      "名. 利率"
+    ]
+  },
+  {
+    "name": "suku bunga acuan",
+    "trans": [
+      "名. 基准利率"
+    ]
+  },
+  {
+    "name": "nilai tukar",
+    "trans": [
+      "名. 汇率（正式说法）"
+    ]
+  },
+  {
+    "name": "menguat",
+    "trans": [
+      "动. 走强，升值"
+    ]
+  },
+  {
+    "name": "cadangan devisa",
+    "trans": [
+      "名. 外汇储备"
+    ]
+  },
+  {
+    "name": "devisa",
+    "trans": [
+      "名. 外汇"
+    ]
+  },
+  {
+    "name": "pasar modal",
+    "trans": [
+      "名. 资本市场"
+    ]
+  },
+  {
+    "name": "IHSG",
+    "trans": [
+      "名. 印尼综合股价指数（缩写）"
+    ]
+  },
+  {
+    "name": "pasar saham",
+    "trans": [
+      "名. 股市"
+    ]
+  },
+  {
+    "name": "melantai di bursa",
+    "trans": [
+      "短语. 上市"
+    ]
+  },
+  {
+    "name": "obligasi",
+    "trans": [
+      "名. 债券"
+    ]
+  },
+  {
+    "name": "surat utang negara",
+    "trans": [
+      "名. 国债"
+    ]
+  },
+  {
+    "name": "utang luar negeri",
+    "trans": [
+      "名. 外债"
+    ]
+  },
+  {
+    "name": "APBN",
+    "trans": [
+      "名. 国家预算（缩写）"
+    ]
+  },
+  {
+    "name": "APBD",
+    "trans": [
+      "名. 地方预算（缩写）"
+    ]
+  },
+  {
+    "name": "defisit",
+    "trans": [
+      "名. 赤字，逆差"
+    ]
+  },
+  {
+    "name": "surplus",
+    "trans": [
+      "名. 顺差，盈余"
+    ]
+  },
+  {
+    "name": "neraca perdagangan",
+    "trans": [
+      "名. 贸易收支"
+    ]
+  },
+  {
+    "name": "penerimaan negara",
+    "trans": [
+      "名. 国家收入，财政收入"
+    ]
+  },
+  {
+    "name": "belanja negara",
+    "trans": [
+      "名. 财政支出"
+    ]
+  },
+  {
+    "name": "mengalokasikan",
+    "trans": [
+      "动. 划拨（预算、资金）"
+    ]
+  },
+  {
+    "name": "efisiensi anggaran",
+    "trans": [
+      "名. 压缩预算，节省开支"
+    ]
+  },
+  {
+    "name": "subsidi",
+    "trans": [
+      "名. 补贴"
+    ]
+  },
+  {
+    "name": "bersubsidi",
+    "trans": [
+      "形. 有补贴的"
+    ]
+  },
+  {
+    "name": "tepat sasaran",
+    "trans": [
+      "短语. 精准到位，给对了人"
+    ]
+  },
+  {
+    "name": "BBM",
+    "trans": [
+      "名. 燃油（缩写）"
+    ]
+  },
+  {
+    "name": "kelangkaan",
+    "trans": [
+      "名. 紧缺，短缺"
+    ]
+  },
+  {
+    "name": "penimbunan",
+    "trans": [
+      "名. 囤积"
+    ]
+  },
+  {
+    "name": "operasi pasar",
+    "trans": [
+      "名. 平价投放（政府低价卖粮平抑物价）"
+    ]
+  },
+  {
+    "name": "Bulog",
+    "trans": [
+      "名. 国家粮食储备机构（管大米收购和库存）"
+    ]
+  },
+  {
+    "name": "swasembada pangan",
+    "trans": [
+      "名. 粮食自给"
+    ]
+  },
+  {
+    "name": "ketahanan pangan",
+    "trans": [
+      "名. 粮食安全"
+    ]
+  },
+  {
+    "name": "gagal panen",
+    "trans": [
+      "名. 歉收，绝收"
+    ]
+  },
+  {
+    "name": "hilirisasi",
+    "trans": [
+      "名. 下游产业化（原料在国内加工再卖）"
+    ]
+  },
+  {
+    "name": "larangan ekspor",
+    "trans": [
+      "名. 出口禁令"
+    ]
+  },
+  {
+    "name": "tarif impor",
+    "trans": [
+      "名. 进口关税"
+    ]
+  },
+  {
+    "name": "perang dagang",
+    "trans": [
+      "名. 贸易战"
+    ]
+  },
+  {
+    "name": "penanaman modal",
+    "trans": [
+      "名. 投资（正式说法）"
+    ]
+  },
+  {
+    "name": "iklim investasi",
+    "trans": [
+      "名. 投资环境"
+    ]
+  },
+  {
+    "name": "infrastruktur",
+    "trans": [
+      "名. 基础设施"
+    ]
+  },
+  {
+    "name": "proyek strategis nasional",
+    "trans": [
+      "名. 国家战略项目"
+    ]
+  },
+  {
+    "name": "lapangan kerja",
+    "trans": [
+      "名. 就业岗位"
+    ]
+  },
+  {
+    "name": "tingkat pengangguran",
+    "trans": [
+      "名. 失业率"
+    ]
+  },
+  {
+    "name": "gelombang PHK",
+    "trans": [
+      "名. 裁员潮"
+    ]
+  },
+  {
+    "name": "pekerja informal",
+    "trans": [
+      "名. 非正规就业者（摊贩、零工等）"
+    ]
+  },
+  {
+    "name": "pekerja migran",
+    "trans": [
+      "名. 外出劳工（多指在国外打工）"
+    ]
+  },
+  {
+    "name": "kesejahteraan",
+    "trans": [
+      "名. 福利，生活水平"
+    ]
+  },
+  {
+    "name": "kesenjangan",
+    "trans": [
+      "名. 差距，悬殊"
+    ]
+  },
+  {
+    "name": "garis kemiskinan",
+    "trans": [
+      "名. 贫困线"
+    ]
+  },
+  {
+    "name": "kelas menengah",
+    "trans": [
+      "名. 中产阶层"
+    ]
+  },
+  {
+    "name": "bansos",
+    "trans": [
+      "名. 社会救助金或物资（缩写）"
+    ]
+  },
+  {
+    "name": "bantuan langsung tunai",
+    "trans": [
+      "名. 直接发放的现金补助"
+    ]
+  },
+  {
+    "name": "Danantara",
+    "trans": [
+      "名. 印尼主权财富基金（管国企投资）"
+    ]
+  },
+  {
+    "name": "sawit",
+    "trans": [
+      "名. 油棕；棕榈油"
+    ]
+  },
+  {
+    "name": "komoditas",
+    "trans": [
+      "名. 大宗商品，商品"
+    ]
+  },
+  {
+    "name": "minyak mentah",
+    "trans": [
+      "名. 原油"
+    ]
+  },
+  {
+    "name": "krisis ekonomi",
+    "trans": [
+      "名. 经济危机"
+    ]
+  },
+  {
+    "name": "resesi",
+    "trans": [
+      "名. 经济衰退"
+    ]
+  },
+  {
+    "name": "kebangkrutan",
+    "trans": [
+      "名. 破产（状态）"
+    ]
+  },
+  {
+    "name": "pemulihan",
+    "trans": [
+      "名. 恢复，复苏"
+    ]
+  },
+  {
+    "name": "proyeksi",
+    "trans": [
+      "名. 预测，展望（数字上的）"
+    ]
+  },
+  {
+    "name": "memangkas",
+    "trans": [
+      "动. 削减"
+    ]
+  },
+  {
+    "name": "menggelontorkan",
+    "trans": [
+      "动. 大量投入，拨出（资金）"
+    ]
+  },
+  {
+    "name": "menggenjot",
+    "trans": [
+      "动. 大力推动，猛增"
+    ]
+  },
+  {
+    "name": "mendongkrak",
+    "trans": [
+      "动. 拉高，带动；用千斤顶顶起"
+    ]
+  },
+  {
+    "name": "menyumbang",
+    "trans": [
+      "动. 贡献（份额）；捐献"
+    ]
+  },
+  {
+    "name": "berdampak",
+    "trans": [
+      "动. 产生影响"
+    ]
+  },
+  {
+    "name": "bencana alam",
+    "trans": [
+      "名. 自然灾害"
+    ]
+  },
+  {
+    "name": "mengguncang",
+    "trans": [
+      "动. 震动，撼动"
+    ]
+  },
+  {
+    "name": "magnitudo",
+    "trans": [
+      "名. （地震）震级"
+    ]
+  },
+  {
+    "name": "gempa susulan",
+    "trans": [
+      "名. 余震"
+    ]
+  },
+  {
+    "name": "pusat gempa",
+    "trans": [
+      "名. 震中"
+    ]
+  },
+  {
+    "name": "berpotensi tsunami",
+    "trans": [
+      "短语. 有引发海啸的可能"
+    ]
+  },
+  {
+    "name": "peringatan dini",
+    "trans": [
+      "名. 预警"
+    ]
+  },
+  {
+    "name": "gunung berapi",
+    "trans": [
+      "名. 火山"
+    ]
+  },
+  {
+    "name": "erupsi",
+    "trans": [
+      "名. （火山）喷发"
+    ]
+  },
+  {
+    "name": "abu vulkanik",
+    "trans": [
+      "名. 火山灰"
+    ]
+  },
+  {
+    "name": "awan panas",
+    "trans": [
+      "名. 火山热云（火山碎屑流）"
+    ]
+  },
+  {
+    "name": "lahar dingin",
+    "trans": [
+      "名. 冷泥石流（火山灰遇雨形成）"
+    ]
+  },
+  {
+    "name": "status siaga",
+    "trans": [
+      "名. 戒备级别（火山预警四级中的第三级）"
+    ]
+  },
+  {
+    "name": "radius",
+    "trans": [
+      "名. 半径范围"
+    ]
+  },
+  {
+    "name": "banjir bandang",
+    "trans": [
+      "名. 山洪暴发"
+    ]
+  },
+  {
+    "name": "banjir rob",
+    "trans": [
+      "名. 潮水倒灌（海水涨潮淹地）"
+    ]
+  },
+  {
+    "name": "merendam",
+    "trans": [
+      "动. 浸没，淹没"
+    ]
+  },
+  {
+    "name": "terendam",
+    "trans": [
+      "形. 被水淹的"
+    ]
+  },
+  {
+    "name": "jebol",
+    "trans": [
+      "动. 决口，垮塌"
+    ]
+  },
+  {
+    "name": "puting beliung",
+    "trans": [
+      "名. 小型龙卷风"
+    ]
+  },
+  {
+    "name": "cuaca ekstrem",
+    "trans": [
+      "名. 极端天气"
+    ]
+  },
+  {
+    "name": "kemarau panjang",
+    "trans": [
+      "名. 长期旱季"
+    ]
+  },
+  {
+    "name": "melanda",
+    "trans": [
+      "动. 袭击，席卷（灾害、危机）"
+    ]
+  },
+  {
+    "name": "menerjang",
+    "trans": [
+      "动. 冲击，猛扑"
+    ]
+  },
+  {
+    "name": "menewaskan",
+    "trans": [
+      "动. 造成……死亡"
+    ]
+  },
+  {
+    "name": "korban jiwa",
+    "trans": [
+      "名. 死者，遇难者"
+    ]
+  },
+  {
+    "name": "korban tewas",
+    "trans": [
+      "名. 死亡者（报道中的人数）"
+    ]
+  },
+  {
+    "name": "korban selamat",
+    "trans": [
+      "名. 幸存者"
+    ]
+  },
+  {
+    "name": "luka-luka",
+    "trans": [
+      "形. 受伤的（报道伤者时用）"
+    ]
+  },
+  {
+    "name": "luka berat",
+    "trans": [
+      "形. 重伤的"
+    ]
+  },
+  {
+    "name": "hilang kontak",
+    "trans": [
+      "短语. 失联"
+    ]
+  },
+  {
+    "name": "tim SAR",
+    "trans": [
+      "名. 搜救队"
+    ]
+  },
+  {
+    "name": "menyisir",
+    "trans": [
+      "动. 搜寻，逐片搜索；梳头"
+    ]
+  },
+  {
+    "name": "mengevakuasi",
+    "trans": [
+      "动. 转移，撤离（人员）"
+    ]
+  },
+  {
+    "name": "warga terdampak",
+    "trans": [
+      "名. 受灾居民，受影响的人"
+    ]
+  },
+  {
+    "name": "posko",
+    "trans": [
+      "名. 指挥站，救助点（缩写）"
+    ]
+  },
+  {
+    "name": "pengungsian",
+    "trans": [
+      "名. 疏散安置点；避难"
+    ]
+  },
+  {
+    "name": "dapur umum",
+    "trans": [
+      "名. 救灾伙房"
+    ]
+  },
+  {
+    "name": "logistik",
+    "trans": [
+      "名. 救灾物资；后勤"
+    ]
+  },
+  {
+    "name": "menyalurkan",
+    "trans": [
+      "动. 发放，输送"
+    ]
+  },
+  {
+    "name": "penyaluran",
+    "trans": [
+      "名. 发放，分发（名词）"
+    ]
+  },
+  {
+    "name": "penggalangan dana",
+    "trans": [
+      "名. 募捐"
+    ]
+  },
+  {
+    "name": "terisolasi",
+    "trans": [
+      "形. 与外界隔绝的"
+    ]
+  },
+  {
+    "name": "tanggap darurat",
+    "trans": [
+      "名. 应急响应"
+    ]
+  },
+  {
+    "name": "pascabencana",
+    "trans": [
+      "名. 灾后（时期）"
+    ]
+  },
+  {
+    "name": "kerugian materi",
+    "trans": [
+      "名. 财产损失"
+    ]
+  },
+  {
+    "name": "damkar",
+    "trans": [
+      "名. 消防队（缩写）"
+    ]
+  },
+  {
+    "name": "melalap",
+    "trans": [
+      "动. （火）吞噬"
+    ]
+  },
+  {
+    "name": "karhutla",
+    "trans": [
+      "名. 森林和土地火灾（缩写）"
+    ]
+  },
+  {
+    "name": "kebakaran hutan",
+    "trans": [
+      "名. 森林大火"
+    ]
+  },
+  {
+    "name": "kabut asap",
+    "trans": [
+      "名. 烟霾"
+    ]
+  },
+  {
+    "name": "titik api",
+    "trans": [
+      "名. 火点（卫星监测的）"
+    ]
+  },
+  {
+    "name": "lahan gambut",
+    "trans": [
+      "名. 泥炭地"
+    ]
+  },
+  {
+    "name": "deforestasi",
+    "trans": [
+      "名. 森林消失，毁林"
+    ]
+  },
+  {
+    "name": "pembalakan liar",
+    "trans": [
+      "名. 非法伐木"
+    ]
+  },
+  {
+    "name": "alih fungsi lahan",
+    "trans": [
+      "名. 改变土地用途"
+    ]
+  },
+  {
+    "name": "penghijauan",
+    "trans": [
+      "名. 绿化，植树"
+    ]
+  },
+  {
+    "name": "perubahan iklim",
+    "trans": [
+      "名. 气候变化"
+    ]
+  },
+  {
+    "name": "pemanasan global",
+    "trans": [
+      "名. 全球变暖"
+    ]
+  },
+  {
+    "name": "emisi karbon",
+    "trans": [
+      "名. 碳排放"
+    ]
+  },
+  {
+    "name": "gas rumah kaca",
+    "trans": [
+      "名. 温室气体"
+    ]
+  },
+  {
+    "name": "energi terbarukan",
+    "trans": [
+      "名. 可再生能源"
+    ]
+  },
+  {
+    "name": "energi surya",
+    "trans": [
+      "名. 太阳能"
+    ]
+  },
+  {
+    "name": "panas bumi",
+    "trans": [
+      "名. 地热"
+    ]
+  },
+  {
+    "name": "transisi energi",
+    "trans": [
+      "名. 能源转型"
+    ]
+  },
+  {
+    "name": "kualitas udara",
+    "trans": [
+      "名. 空气质量"
+    ]
+  },
+  {
+    "name": "pencemaran lingkungan",
+    "trans": [
+      "名. 环境污染"
+    ]
+  },
+  {
+    "name": "terancam punah",
+    "trans": [
+      "形. 濒危的"
+    ]
+  },
+  {
+    "name": "kepadatan penduduk",
+    "trans": [
+      "名. 人口密度"
+    ]
+  },
+  {
+    "name": "sensus",
+    "trans": [
+      "名. 人口普查，普查"
+    ]
+  },
+  {
+    "name": "angka kelahiran",
+    "trans": [
+      "名. 出生率"
+    ]
+  },
+  {
+    "name": "urbanisasi",
+    "trans": [
+      "名. 人口流向城市，城市化"
+    ]
+  },
+  {
+    "name": "permukiman kumuh",
+    "trans": [
+      "名. 贫民区"
+    ]
+  },
+  {
+    "name": "penggusuran",
+    "trans": [
+      "名. 强制拆迁"
+    ]
+  },
+  {
+    "name": "masyarakat adat",
+    "trans": [
+      "名. 原住民族群，传统社群"
+    ]
+  },
+  {
+    "name": "putus sekolah",
+    "trans": [
+      "短语. 辍学"
+    ]
+  },
+  {
+    "name": "guru honorer",
+    "trans": [
+      "名. 编外教师"
+    ]
+  },
+  {
+    "name": "MBG",
+    "trans": [
+      "名. 免费营养餐计划（政府项目，缩写）"
+    ]
+  },
+  {
+    "name": "demonstrasi",
+    "trans": [
+      "名. 示威游行"
+    ]
+  },
+  {
+    "name": "berunjuk rasa",
+    "trans": [
+      "动. 示威抗议"
+    ]
+  },
+  {
+    "name": "demonstran",
+    "trans": [
+      "名. 示威者"
+    ]
+  },
+  {
+    "name": "berorasi",
+    "trans": [
+      "动. （在集会上）演说"
+    ]
+  },
+  {
+    "name": "long march",
+    "trans": [
+      "名. 长距离徒步游行"
+    ]
+  },
+  {
+    "name": "kericuhan",
+    "trans": [
+      "名. 骚乱，混乱场面"
+    ]
+  },
+  {
+    "name": "bentrokan",
+    "trans": [
+      "名. 冲突（双方动手）"
+    ]
+  },
+  {
+    "name": "gas air mata",
+    "trans": [
+      "名. 催泪瓦斯"
+    ]
+  },
+  {
+    "name": "meriam air",
+    "trans": [
+      "名. 水炮（驱散人群）"
+    ]
+  },
+  {
+    "name": "penjarahan",
+    "trans": [
+      "名. 抢掠，哄抢"
+    ]
+  },
+  {
+    "name": "kerusuhan",
+    "trans": [
+      "名. 暴乱，动乱"
+    ]
+  },
+  {
+    "name": "jam puncak",
+    "trans": [
+      "名. 高峰时段"
+    ]
+  },
+  {
+    "name": "rekayasa lalu lintas",
+    "trans": [
+      "名. 交通疏导方案，临时改道安排"
+    ]
+  },
+  {
+    "name": "tabrakan beruntun",
+    "trans": [
+      "名. 连环追尾"
+    ]
+  },
+  {
+    "name": "kecelakaan maut",
+    "trans": [
+      "名. 致命车祸"
+    ]
+  },
+  {
+    "name": "tabrak lari",
+    "trans": [
+      "名. 肇事逃逸"
+    ]
+  },
+  {
+    "name": "karam",
+    "trans": [
+      "动. （船）沉没"
+    ]
+  },
+  {
+    "name": "hubungan bilateral",
+    "trans": [
+      "名. 双边关系"
+    ]
+  },
+  {
+    "name": "hubungan diplomatik",
+    "trans": [
+      "名. 外交关系"
+    ]
+  },
+  {
+    "name": "diplomasi",
+    "trans": [
+      "名. 外交（手段、活动）"
+    ]
+  },
+  {
+    "name": "diplomat",
+    "trans": [
+      "名. 外交官"
+    ]
+  },
+  {
+    "name": "duta besar",
+    "trans": [
+      "名. 大使"
+    ]
+  },
+  {
+    "name": "dubes",
+    "trans": [
+      "名. 大使（缩写）"
+    ]
+  },
+  {
+    "name": "KBRI",
+    "trans": [
+      "名. 印尼大使馆（缩写）"
+    ]
+  },
+  {
+    "name": "konsulat jenderal",
+    "trans": [
+      "名. 总领事馆"
+    ]
+  },
+  {
+    "name": "politik luar negeri",
+    "trans": [
+      "名. 外交政策"
+    ]
+  },
+  {
+    "name": "kunjungan kenegaraan",
+    "trans": [
+      "名. 国事访问"
+    ]
+  },
+  {
+    "name": "lawatan",
+    "trans": [
+      "名. 出访"
+    ]
+  },
+  {
+    "name": "bertolak",
+    "trans": [
+      "动. 启程，出发（正式）"
+    ]
+  },
+  {
+    "name": "KTT",
+    "trans": [
+      "名. 峰会（缩写）"
+    ]
+  },
+  {
+    "name": "konferensi tingkat tinggi",
+    "trans": [
+      "名. 峰会（全称）"
+    ]
+  },
+  {
+    "name": "di sela-sela",
+    "trans": [
+      "介. 在……间隙，在……期间"
+    ]
+  },
+  {
+    "name": "pertemuan tertutup",
+    "trans": [
+      "名. 闭门会议"
+    ]
+  },
+  {
+    "name": "perundingan",
+    "trans": [
+      "名. 谈判（国家、劳资间）"
+    ]
+  },
+  {
+    "name": "buntu",
+    "trans": [
+      "形. 陷入僵局的，不通的"
+    ]
+  },
+  {
+    "name": "pernyataan bersama",
+    "trans": [
+      "名. 联合声明"
+    ]
+  },
+  {
+    "name": "meratifikasi",
+    "trans": [
+      "动. 批准（条约）"
+    ]
+  },
+  {
+    "name": "traktat",
+    "trans": [
+      "名. 条约"
+    ]
+  },
+  {
+    "name": "ASEAN",
+    "trans": [
+      "名. 东南亚国家联盟，东盟"
+    ]
+  },
+  {
+    "name": "PBB",
+    "trans": [
+      "名. 联合国（缩写）；土地房产税"
+    ]
+  },
+  {
+    "name": "Dewan Keamanan",
+    "trans": [
+      "名. （联合国）安全理事会"
+    ]
+  },
+  {
+    "name": "resolusi",
+    "trans": [
+      "名. 决议；分辨率"
+    ]
+  },
+  {
+    "name": "negara anggota",
+    "trans": [
+      "名. 成员国"
+    ]
+  },
+  {
+    "name": "negara berkembang",
+    "trans": [
+      "名. 发展中国家"
+    ]
+  },
+  {
+    "name": "negara maju",
+    "trans": [
+      "名. 发达国家"
+    ]
+  },
+  {
+    "name": "negara tetangga",
+    "trans": [
+      "名. 邻国"
+    ]
+  },
+  {
+    "name": "Timur Tengah",
+    "trans": [
+      "名. 中东"
+    ]
+  },
+  {
+    "name": "Laut China Selatan",
+    "trans": [
+      "名. 南海（印尼媒体的写法）"
+    ]
+  },
+  {
+    "name": "ketegangan",
+    "trans": [
+      "名. 紧张局势"
+    ]
+  },
+  {
+    "name": "mereda",
+    "trans": [
+      "动. 缓和，平息"
+    ]
+  },
+  {
+    "name": "memanas",
+    "trans": [
+      "动. 升温，激化（局势）"
+    ]
+  },
+  {
+    "name": "perbatasan",
+    "trans": [
+      "名. 边境，边界"
+    ]
+  },
+  {
+    "name": "sanksi ekonomi",
+    "trans": [
+      "名. 经济制裁"
+    ]
+  },
+  {
+    "name": "embargo",
+    "trans": [
+      "名. 禁运"
+    ]
+  },
+  {
+    "name": "memboikot",
+    "trans": [
+      "动. 抵制"
+    ]
+  },
+  {
+    "name": "invasi",
+    "trans": [
+      "名. 入侵"
+    ]
+  },
+  {
+    "name": "agresi",
+    "trans": [
+      "名. 侵略"
+    ]
+  },
+  {
+    "name": "konflik bersenjata",
+    "trans": [
+      "名. 武装冲突"
+    ]
+  },
+  {
+    "name": "perang saudara",
+    "trans": [
+      "名. 内战"
+    ]
+  },
+  {
+    "name": "gencatan senjata",
+    "trans": [
+      "名. 停火"
+    ]
+  },
+  {
+    "name": "warga sipil",
+    "trans": [
+      "名. 平民"
+    ]
+  },
+  {
+    "name": "serangan udara",
+    "trans": [
+      "名. 空袭"
+    ]
+  },
+  {
+    "name": "rudal",
+    "trans": [
+      "名. 导弹（缩写）"
+    ]
+  },
+  {
+    "name": "pesawat nirawak",
+    "trans": [
+      "名. 无人机"
+    ]
+  },
+  {
+    "name": "pesawat tempur",
+    "trans": [
+      "名. 战斗机"
+    ]
+  },
+  {
+    "name": "kapal perang",
+    "trans": [
+      "名. 军舰"
+    ]
+  },
+  {
+    "name": "senjata nuklir",
+    "trans": [
+      "名. 核武器"
+    ]
+  },
+  {
+    "name": "pangkalan militer",
+    "trans": [
+      "名. 军事基地"
+    ]
+  },
+  {
+    "name": "latihan gabungan",
+    "trans": [
+      "名. 联合演习"
+    ]
+  },
+  {
+    "name": "wajib militer",
+    "trans": [
+      "名. 义务兵役"
+    ]
+  },
+  {
+    "name": "alutsista",
+    "trans": [
+      "名. 武器装备（军方缩写）"
+    ]
+  },
+  {
+    "name": "pasukan perdamaian",
+    "trans": [
+      "名. 维和部队"
+    ]
+  },
+  {
+    "name": "kelompok bersenjata",
+    "trans": [
+      "名. 武装组织"
+    ]
+  },
+  {
+    "name": "pemberontak",
+    "trans": [
+      "名. 叛军，反叛者"
+    ]
+  },
+  {
+    "name": "penyanderaan",
+    "trans": [
+      "名. 劫持人质（事件）"
+    ]
+  },
+  {
+    "name": "mata-mata",
+    "trans": [
+      "名. 间谍"
+    ]
+  },
+  {
+    "name": "suaka",
+    "trans": [
+      "名. 庇护，避难（政治上）；保护区"
+    ]
+  },
+  {
+    "name": "imigran",
+    "trans": [
+      "名. 移民（从外国来的人）"
+    ]
+  },
+  {
+    "name": "imigran gelap",
+    "trans": [
+      "名. 非法移民"
+    ]
+  },
+  {
+    "name": "ekstradisi",
+    "trans": [
+      "名. 引渡"
+    ]
+  },
+  {
+    "name": "dideportasi",
+    "trans": [
+      "动. 被驱逐出境"
+    ]
+  },
+  {
+    "name": "memulangkan",
+    "trans": [
+      "动. 遣返，送回国"
+    ]
+  },
+  {
+    "name": "kemanusiaan",
+    "trans": [
+      "名. 人道，人道主义"
+    ]
+  },
+  {
+    "name": "krisis kemanusiaan",
+    "trans": [
+      "名. 人道危机"
+    ]
+  },
+  {
+    "name": "geopolitik",
+    "trans": [
+      "名. 地缘政治"
+    ]
+  },
+  {
+    "name": "kawasan",
+    "trans": [
+      "名. 地区，区域"
+    ]
+  },
+  {
+    "name": "stabilitas",
+    "trans": [
+      "名. 稳定（局面）"
+    ]
+  },
+  {
+    "name": "pandemi",
+    "trans": [
+      "名. 大流行病，疫情"
+    ]
+  },
+  {
+    "name": "kejadian luar biasa",
+    "trans": [
+      "名. 突发疫情（官方认定，简称 KLB）"
+    ]
+  },
+  {
+    "name": "penularan",
+    "trans": [
+      "名. 传播，传染"
+    ]
+  },
+  {
+    "name": "penyakit menular",
+    "trans": [
+      "名. 传染病"
+    ]
+  },
+  {
+    "name": "flu burung",
+    "trans": [
+      "名. 禽流感"
+    ]
+  },
+  {
+    "name": "stunting",
+    "trans": [
+      "名. 儿童发育迟缓（营养不良引起）"
+    ]
+  },
+  {
+    "name": "gizi buruk",
+    "trans": [
+      "名. 严重营养不良"
+    ]
+  },
+  {
+    "name": "keracunan massal",
+    "trans": [
+      "名. 集体中毒"
+    ]
+  },
+  {
+    "name": "layanan kesehatan",
+    "trans": [
+      "名. 医疗服务"
+    ]
+  },
+  {
+    "name": "Kemenkes",
+    "trans": [
+      "名. 卫生部（缩写）"
+    ]
+  },
+  {
+    "name": "kecerdasan buatan",
+    "trans": [
+      "名. 人工智能"
+    ]
+  },
+  {
+    "name": "pusat data",
+    "trans": [
+      "名. 数据中心"
+    ]
+  },
+  {
+    "name": "kebocoran data",
+    "trans": [
+      "名. 数据泄露"
+    ]
+  },
+  {
+    "name": "peretas",
+    "trans": [
+      "名. 黑客"
+    ]
+  },
+  {
+    "name": "meretas",
+    "trans": [
+      "动. 入侵（账号、系统）；开辟（路）"
+    ]
+  },
+  {
+    "name": "keamanan siber",
+    "trans": [
+      "名. 网络安全"
+    ]
+  },
+  {
+    "name": "terobosan",
+    "trans": [
+      "名. 突破，创新举措"
+    ]
+  },
+  {
+    "name": "antariksa",
+    "trans": [
+      "名. 太空，航天"
+    ]
+  },
+  {
+    "name": "meluncurkan",
+    "trans": [
+      "动. 推出；发射"
+    ]
+  }
+]

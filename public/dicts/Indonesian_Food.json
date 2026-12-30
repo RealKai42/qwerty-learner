@@ -1,0 +1,2570 @@
+[
+  {
+    "name": "makan di sini",
+    "trans": [
+      "短语. 堂食，在店里吃"
+    ]
+  },
+  {
+    "name": "dibungkus",
+    "trans": [
+      "动. 打包（带走）"
+    ]
+  },
+  {
+    "name": "dibawa pulang",
+    "trans": [
+      "短语. 带回家"
+    ]
+  },
+  {
+    "name": "Mas",
+    "trans": [
+      "名. 小哥（叫年轻的男店员）"
+    ]
+  },
+  {
+    "name": "Mbak",
+    "trans": [
+      "名. 小姐姐（叫年轻的女店员）"
+    ]
+  },
+  {
+    "name": "porsi",
+    "trans": [
+      "量. 份（一人吃的量）"
+    ]
+  },
+  {
+    "name": "setengah porsi",
+    "trans": [
+      "短语. 半份"
+    ]
+  },
+  {
+    "name": "pesanan",
+    "trans": [
+      "名. 点的东西，订单"
+    ]
+  },
+  {
+    "name": "tambah",
+    "trans": [
+      "动. 加，再来（一份）"
+    ]
+  },
+  {
+    "name": "nasi putih",
+    "trans": [
+      "名. 白米饭"
+    ]
+  },
+  {
+    "name": "tidak pakai",
+    "trans": [
+      "短语. 不要放（某种料）"
+    ]
+  },
+  {
+    "name": "tidak pedas",
+    "trans": [
+      "短语. 不辣"
+    ]
+  },
+  {
+    "name": "level pedas",
+    "trans": [
+      "名. 辣度级别（数字越大越辣）"
+    ]
+  },
+  {
+    "name": "sedang",
+    "trans": [
+      "形. 中等的（辣度、大小）"
+    ]
+  },
+  {
+    "name": "dipisah",
+    "trans": [
+      "动. 分开放"
+    ]
+  },
+  {
+    "name": "mengurangi",
+    "trans": [
+      "动. 减少，少放"
+    ]
+  },
+  {
+    "name": "campur",
+    "trans": [
+      "动. 混在一起，拌在一起"
+    ]
+  },
+  {
+    "name": "habis",
+    "trans": [
+      "形. 卖完的，吃光的"
+    ]
+  },
+  {
+    "name": "meja kosong",
+    "trans": [
+      "短语. 空桌"
+    ]
+  },
+  {
+    "name": "untuk berapa orang",
+    "trans": [
+      "短语. 几位（问用餐人数）"
+    ]
+  },
+  {
+    "name": "minta bon",
+    "trans": [
+      "短语. 要账单，买单"
+    ]
+  },
+  {
+    "name": "bayar",
+    "trans": [
+      "动. 付钱（口语常用）"
+    ]
+  },
+  {
+    "name": "kasir",
+    "trans": [
+      "名. 收银台，收银员"
+    ]
+  },
+  {
+    "name": "menghitung",
+    "trans": [
+      "动. 数；算（账）"
+    ]
+  },
+  {
+    "name": "total",
+    "trans": [
+      "名. 总数，一共多少钱"
+    ]
+  },
+  {
+    "name": "bayar sendiri-sendiri",
+    "trans": [
+      "短语. 各付各的"
+    ]
+  },
+  {
+    "name": "patungan",
+    "trans": [
+      "动. 凑钱，大家分摊"
+    ]
+  },
+  {
+    "name": "mentraktir",
+    "trans": [
+      "动. 请客"
+    ]
+  },
+  {
+    "name": "QRIS",
+    "trans": [
+      "名. 印尼统一的扫码支付"
+    ]
+  },
+  {
+    "name": "uang pas",
+    "trans": [
+      "名. 正好的钱，不用找零"
+    ]
+  },
+  {
+    "name": "uang kecil",
+    "trans": [
+      "名. 零钱，小面额的钱"
+    ]
+  },
+  {
+    "name": "struk",
+    "trans": [
+      "名. 收银小票"
+    ]
+  },
+  {
+    "name": "biaya layanan",
+    "trans": [
+      "名. 服务费"
+    ]
+  },
+  {
+    "name": "menu andalan",
+    "trans": [
+      "名. 招牌菜"
+    ]
+  },
+  {
+    "name": "laris",
+    "trans": [
+      "形. 卖得好的，畅销的"
+    ]
+  },
+  {
+    "name": "paket",
+    "trans": [
+      "名. 套餐"
+    ]
+  },
+  {
+    "name": "prasmanan",
+    "trans": [
+      "名. 自助取餐"
+    ]
+  },
+  {
+    "name": "pesan antar",
+    "trans": [
+      "名. 外送，外卖"
+    ]
+  },
+  {
+    "name": "langganan",
+    "trans": [
+      "名. 常客；常去的店"
+    ]
+  },
+  {
+    "name": "selamat makan",
+    "trans": [
+      "感. 慢慢吃，请享用"
+    ]
+  },
+  {
+    "name": "rumah makan",
+    "trans": [
+      "名. 饭馆（比小吃摊正式）"
+    ]
+  },
+  {
+    "name": "rumah makan Padang",
+    "trans": [
+      "名. 巴东菜馆（菜摆满桌，吃了哪盘算哪盘）"
+    ]
+  },
+  {
+    "name": "warteg",
+    "trans": [
+      "名. 平价快餐店（隔着玻璃柜指菜，名字来自爪哇的直葛市）"
+    ]
+  },
+  {
+    "name": "warung tenda",
+    "trans": [
+      "名. 支棚子的路边摊（多在晚上开）"
+    ]
+  },
+  {
+    "name": "kaki lima",
+    "trans": [
+      "名. 路边摊，流动摊（街边做小生意的，不只卖吃的）"
+    ]
+  },
+  {
+    "name": "gerobak",
+    "trans": [
+      "名. 小吃推车"
+    ]
+  },
+  {
+    "name": "angkringan",
+    "trans": [
+      "名. 爪哇的推车小吃摊（卖小包饭、串串和热饮，边吃边聊）"
+    ]
+  },
+  {
+    "name": "lesehan",
+    "trans": [
+      "名. 坐席子上吃的饭馆或座位"
+    ]
+  },
+  {
+    "name": "kedai kopi",
+    "trans": [
+      "名. 咖啡馆"
+    ]
+  },
+  {
+    "name": "kantin",
+    "trans": [
+      "名. 食堂"
+    ]
+  },
+  {
+    "name": "pusat jajan",
+    "trans": [
+      "名. 美食广场（商场里也叫 food court）"
+    ]
+  },
+  {
+    "name": "jajanan",
+    "trans": [
+      "名. 小吃，零食"
+    ]
+  },
+  {
+    "name": "menghidangkan",
+    "trans": [
+      "动. 端上桌，上菜"
+    ]
+  },
+  {
+    "name": "lauk",
+    "trans": [
+      "名. 配饭的荤菜、豆腐天贝等"
+    ]
+  },
+  {
+    "name": "nasi rames",
+    "trans": [
+      "名. 盖浇拼饭（白饭加几样菜盛一盘）"
+    ]
+  },
+  {
+    "name": "nasi campur",
+    "trans": [
+      "名. 什锦饭（巴厘等地的叫法，白饭配多样小菜）"
+    ]
+  },
+  {
+    "name": "nasi bungkus",
+    "trans": [
+      "名. 包在纸或蕉叶里的盒饭"
+    ]
+  },
+  {
+    "name": "nasi kotak",
+    "trans": [
+      "名. 盒装饭（开会、办活动时发的）"
+    ]
+  },
+  {
+    "name": "nasi uduk",
+    "trans": [
+      "名. 椰浆香饭（雅加达常当早餐，配煎蛋、炸天贝）"
+    ]
+  },
+  {
+    "name": "nasi kuning",
+    "trans": [
+      "名. 姜黄椰浆饭（黄色，庆祝时常吃）"
+    ]
+  },
+  {
+    "name": "nasi padang",
+    "trans": [
+      "名. 巴东盖饭（白饭浇咖喱汁，配仁当等菜）"
+    ]
+  },
+  {
+    "name": "nasi kucing",
+    "trans": [
+      "名. 小包饭（分量极小，配一点小鱼或天贝）"
+    ]
+  },
+  {
+    "name": "nasi liwet",
+    "trans": [
+      "名. 椰浆焖饭（梭罗的配鸡丝和佛手瓜）"
+    ]
+  },
+  {
+    "name": "rendang",
+    "trans": [
+      "名. 仁当，椰浆香料炖牛肉（炖到汁干，香浓微辣）"
+    ]
+  },
+  {
+    "name": "gulai",
+    "trans": [
+      "名. 椰浆咖喱（汤多，黄色，菜单上也写 gule）"
+    ]
+  },
+  {
+    "name": "opor ayam",
+    "trans": [
+      "名. 白咖喱鸡（椰浆煮，不辣，开斋节常吃）"
+    ]
+  },
+  {
+    "name": "semur",
+    "trans": [
+      "名. 甜酱油炖菜（肉、蛋或豆腐，咸甜味）"
+    ]
+  },
+  {
+    "name": "tongseng",
+    "trans": [
+      "名. 甜酱油炒炖羊肉（带卷心菜和番茄，甜辣）"
+    ]
+  },
+  {
+    "name": "gudeg",
+    "trans": [
+      "名. 嫩菠萝蜜炖菜（椰糖椰浆久煮，很甜，日惹名菜）"
+    ]
+  },
+  {
+    "name": "ayam goreng",
+    "trans": [
+      "名. 炸鸡（多先用香料煮过再炸）"
+    ]
+  },
+  {
+    "name": "ayam bakar",
+    "trans": [
+      "名. 炭烤鸡（刷甜酱油）"
+    ]
+  },
+  {
+    "name": "ayam geprek",
+    "trans": [
+      "名. 压碎的裹粉炸鸡（和辣酱一起捣，很辣）"
+    ]
+  },
+  {
+    "name": "ayam penyet",
+    "trans": [
+      "名. 拍扁的炸鸡（配虾酱辣椒酱和生菜叶）"
+    ]
+  },
+  {
+    "name": "balado",
+    "trans": [
+      "名. 红辣椒酱炒的做法（巴东风味，配鸡蛋、茄子、鱼）"
+    ]
+  },
+  {
+    "name": "rica-rica",
+    "trans": [
+      "名. 万鸦老辣酱烧的做法（姜蒜辣椒味，很辣）"
+    ]
+  },
+  {
+    "name": "pecel lele",
+    "trans": [
+      "名. 炸鲶鱼配辣酱（晚上路边摊最常见）"
+    ]
+  },
+  {
+    "name": "soto",
+    "trans": [
+      "名. 香料肉汤（多为鸡肉或牛肉，常带姜黄色）"
+    ]
+  },
+  {
+    "name": "soto betawi",
+    "trans": [
+      "名. 雅加达牛肉汤（加椰浆或牛奶，奶白色）"
+    ]
+  },
+  {
+    "name": "rawon",
+    "trans": [
+      "名. 黑色牛肉汤（用黑果仁煮，味醇厚，东爪哇）"
+    ]
+  },
+  {
+    "name": "sop buntut",
+    "trans": [
+      "名. 牛尾汤（清汤，带胡萝卜土豆）"
+    ]
+  },
+  {
+    "name": "coto Makassar",
+    "trans": [
+      "名. 望加锡牛杂汤（加碎花生，浓香，配米糕）"
+    ]
+  },
+  {
+    "name": "sop konro",
+    "trans": [
+      "名. 望加锡牛排骨汤（深色，香料味重）"
+    ]
+  },
+  {
+    "name": "mi goreng",
+    "trans": [
+      "名. 炒面（多加甜酱油）"
+    ]
+  },
+  {
+    "name": "mi ayam",
+    "trans": [
+      "名. 鸡肉拌面（甜酱油鸡丁盖在面上，另配清汤）"
+    ]
+  },
+  {
+    "name": "mi kuah",
+    "trans": [
+      "名. 汤面"
+    ]
+  },
+  {
+    "name": "mi instan",
+    "trans": [
+      "名. 方便面"
+    ]
+  },
+  {
+    "name": "bihun",
+    "trans": [
+      "名. 米粉（细的）"
+    ]
+  },
+  {
+    "name": "kwetiau",
+    "trans": [
+      "名. 河粉，粿条"
+    ]
+  },
+  {
+    "name": "soun",
+    "trans": [
+      "名. 粉丝"
+    ]
+  },
+  {
+    "name": "capcai",
+    "trans": [
+      "名. 炒杂菜（华人菜，可做成干的或带汤的）"
+    ]
+  },
+  {
+    "name": "fuyunghai",
+    "trans": [
+      "名. 芙蓉蛋（厚煎蛋浇酸甜番茄汁）"
+    ]
+  },
+  {
+    "name": "bubur ayam",
+    "trans": [
+      "名. 鸡丝粥（撒炸豆、葱、薄脆，淋咸汁）"
+    ]
+  },
+  {
+    "name": "bubur Manado",
+    "trans": [
+      "名. 万鸦老蔬菜粥（加南瓜、玉米、空心菜，配小鱼干辣酱）"
+    ]
+  },
+  {
+    "name": "lontong",
+    "trans": [
+      "名. 蕉叶包的长条米糕（切块当主食）"
+    ]
+  },
+  {
+    "name": "ketupat",
+    "trans": [
+      "名. 椰叶编包的菱形米糕（开斋节必有）"
+    ]
+  },
+  {
+    "name": "lontong sayur",
+    "trans": [
+      "名. 椰浆菜汤泡米糕（常当早餐）"
+    ]
+  },
+  {
+    "name": "gado-gado",
+    "trans": [
+      "名. 花生酱拌熟蔬菜（配豆腐、天贝、鸡蛋、虾片）"
+    ]
+  },
+  {
+    "name": "pecel",
+    "trans": [
+      "名. 辣花生酱浇焯青菜（爪哇的，酱里有沙姜和青柠叶香）"
+    ]
+  },
+  {
+    "name": "karedok",
+    "trans": [
+      "名. 花生酱拌生蔬菜（巽他菜）"
+    ]
+  },
+  {
+    "name": "ketoprak",
+    "trans": [
+      "名. 花生酱拌豆腐米粉和米糕（雅加达小吃，蒜味重）"
+    ]
+  },
+  {
+    "name": "urap",
+    "trans": [
+      "名. 香料椰丝拌熟蔬菜"
+    ]
+  },
+  {
+    "name": "sayur asem",
+    "trans": [
+      "名. 罗望子酸味蔬菜汤（有玉米、花生、长豆角）"
+    ]
+  },
+  {
+    "name": "sayur lodeh",
+    "trans": [
+      "名. 椰浆煮杂蔬（茄子、长豆角、佛手瓜，不太辣）"
+    ]
+  },
+  {
+    "name": "tumis kangkung",
+    "trans": [
+      "名. 清炒空心菜（常加辣椒或虾酱）"
+    ]
+  },
+  {
+    "name": "sate padang",
+    "trans": [
+      "名. 巴东牛肉串（多用牛舌，浇浓稠的黄色辣汁）"
+    ]
+  },
+  {
+    "name": "iga bakar",
+    "trans": [
+      "名. 炭烤牛排骨（刷甜酱油）"
+    ]
+  },
+  {
+    "name": "babi guling",
+    "trans": [
+      "名. 烤乳猪（巴厘名菜，肚里塞香料，皮脆）"
+    ]
+  },
+  {
+    "name": "ikan bakar",
+    "trans": [
+      "名. 炭火烤鱼（刷酱，配辣酱）"
+    ]
+  },
+  {
+    "name": "pepes ikan",
+    "trans": [
+      "名. 蕉叶包香料蒸鱼（清香微辣）"
+    ]
+  },
+  {
+    "name": "pempek",
+    "trans": [
+      "名. 炸鱼糕（鱼肉加木薯粉，蘸酸甜辣的黑醋汁，巨港小吃）"
+    ]
+  },
+  {
+    "name": "otak-otak",
+    "trans": [
+      "名. 蕉叶包烤鱼肉条（鱼浆加椰奶，配花生辣酱）"
+    ]
+  },
+  {
+    "name": "papeda",
+    "trans": [
+      "名. 西谷淀粉糊（像透明胶，配黄鱼汤，巴布亚和马鲁古主食）"
+    ]
+  },
+  {
+    "name": "kapurung",
+    "trans": [
+      "名. 西谷淀粉团蔬菜鱼汤（南苏拉威西，酸辣）"
+    ]
+  },
+  {
+    "name": "gorengan",
+    "trans": [
+      "名. 油炸小吃的总称（炸豆腐、天贝、香蕉等）"
+    ]
+  },
+  {
+    "name": "bakwan",
+    "trans": [
+      "名. 炸蔬菜饼（卷心菜胡萝卜丝裹面糊；东爪哇指肉丸汤）"
+    ]
+  },
+  {
+    "name": "tahu isi",
+    "trans": [
+      "名. 夹馅炸豆腐（塞豆芽、胡萝卜丝）"
+    ]
+  },
+  {
+    "name": "tempe mendoan",
+    "trans": [
+      "名. 裹面糊的软炸天贝（薄片，不炸脆）"
+    ]
+  },
+  {
+    "name": "pisang goreng",
+    "trans": [
+      "名. 炸香蕉（裹面糊，外脆里甜）"
+    ]
+  },
+  {
+    "name": "martabak manis",
+    "trans": [
+      "名. 厚松饼夹甜馅（花生、巧克力、奶酪；有的地方叫 terang bulan）"
+    ]
+  },
+  {
+    "name": "martabak telur",
+    "trans": [
+      "名. 煎蛋肉饼（薄皮包鸡蛋、碎肉和葱）"
+    ]
+  },
+  {
+    "name": "siomai",
+    "trans": [
+      "名. 蒸鱼肉烧卖（配土豆、豆腐，浇花生酱）"
+    ]
+  },
+  {
+    "name": "batagor",
+    "trans": [
+      "名. 炸鱼肉豆腐（浇花生酱，万隆小吃）"
+    ]
+  },
+  {
+    "name": "cilok",
+    "trans": [
+      "名. 木薯粉丸子（很弹，蘸花生酱或辣酱）"
+    ]
+  },
+  {
+    "name": "seblak",
+    "trans": [
+      "名. 辣煮湿虾片（加蛋、香肠，有沙姜味，很辣）"
+    ]
+  },
+  {
+    "name": "risoles",
+    "trans": [
+      "名. 炸奶油卷（薄饼包鸡肉蔬菜或蛋黄酱，外裹面包糠）"
+    ]
+  },
+  {
+    "name": "pastel",
+    "trans": [
+      "名. 炸饺子形酥饼（包蔬菜、鸡蛋或米粉）"
+    ]
+  },
+  {
+    "name": "lumpia",
+    "trans": [
+      "名. 春卷（三宝垄的包竹笋）"
+    ]
+  },
+  {
+    "name": "lemper",
+    "trans": [
+      "名. 鸡肉馅糯米卷（蕉叶包）"
+    ]
+  },
+  {
+    "name": "cakwe",
+    "trans": [
+      "名. 油条（常切段配甜辣汁）"
+    ]
+  },
+  {
+    "name": "perkedel",
+    "trans": [
+      "名. 炸土豆饼（掺碎肉，配汤或饭）"
+    ]
+  },
+  {
+    "name": "kerupuk",
+    "trans": [
+      "名. 炸虾片、木薯脆片（几乎每餐都配）"
+    ]
+  },
+  {
+    "name": "emping",
+    "trans": [
+      "名. 倪藤果脆片（略苦）"
+    ]
+  },
+  {
+    "name": "rempeyek",
+    "trans": [
+      "名. 花生脆片（米浆薄饼炸成，口语 peyek）"
+    ]
+  },
+  {
+    "name": "keripik",
+    "trans": [
+      "名. 脆片（香蕉、木薯、天贝等切薄片炸）"
+    ]
+  },
+  {
+    "name": "jagung bakar",
+    "trans": [
+      "名. 炭烤玉米（刷黄油、辣酱）"
+    ]
+  },
+  {
+    "name": "roti bakar",
+    "trans": [
+      "名. 炭烤夹心面包（涂黄油，撒巧克力碎）"
+    ]
+  },
+  {
+    "name": "abon",
+    "trans": [
+      "名. 肉松（多是牛肉的）"
+    ]
+  },
+  {
+    "name": "klepon",
+    "trans": [
+      "名. 椰糖糯米丸（绿色，咬开流糖水，外滚椰丝）"
+    ]
+  },
+  {
+    "name": "onde-onde",
+    "trans": [
+      "名. 绿豆沙芝麻球（炸的）"
+    ]
+  },
+  {
+    "name": "kue lapis",
+    "trans": [
+      "名. 千层糕（一层层蒸，彩色，软糯）"
+    ]
+  },
+  {
+    "name": "serabi",
+    "trans": [
+      "名. 椰奶小煎饼（米粉做，陶锅烤，梭罗的很软）"
+    ]
+  },
+  {
+    "name": "kolak",
+    "trans": [
+      "名. 椰奶椰糖煮香蕉红薯（甜汤，斋月开斋常吃）"
+    ]
+  },
+  {
+    "name": "bolu",
+    "trans": [
+      "名. 海绵蛋糕"
+    ]
+  },
+  {
+    "name": "puding",
+    "trans": [
+      "名. 布丁，果冻类甜点"
+    ]
+  },
+  {
+    "name": "es teh manis",
+    "trans": [
+      "名. 甜冰茶（最常点的饮料）"
+    ]
+  },
+  {
+    "name": "es teh tawar",
+    "trans": [
+      "名. 无糖冰茶"
+    ]
+  },
+  {
+    "name": "teh hangat",
+    "trans": [
+      "名. 温茶"
+    ]
+  },
+  {
+    "name": "es jeruk",
+    "trans": [
+      "名. 冰橙汁（鲜榨兑糖水）"
+    ]
+  },
+  {
+    "name": "kopi hitam",
+    "trans": [
+      "名. 黑咖啡（一般已放糖）"
+    ]
+  },
+  {
+    "name": "kopi tubruk",
+    "trans": [
+      "名. 带渣咖啡（粗咖啡粉直接冲，沉底再喝）"
+    ]
+  },
+  {
+    "name": "kopi susu",
+    "trans": [
+      "名. 加奶咖啡（常用炼乳或椰糖）"
+    ]
+  },
+  {
+    "name": "kelapa muda",
+    "trans": [
+      "名. 嫩椰子（喝汁吃肉）"
+    ]
+  },
+  {
+    "name": "es cendol",
+    "trans": [
+      "名. 绿米粉条椰奶冰（加椰糖浆，也叫 dawet）"
+    ]
+  },
+  {
+    "name": "es campur",
+    "trans": [
+      "名. 什锦刨冰（果肉、果冻、糖浆、炼乳）"
+    ]
+  },
+  {
+    "name": "es teler",
+    "trans": [
+      "名. 牛油果椰肉菠萝蜜冰（加炼乳椰奶）"
+    ]
+  },
+  {
+    "name": "es pisang ijo",
+    "trans": [
+      "名. 绿皮香蕉冰（面皮包香蕉，浇椰奶糊和红糖浆，望加锡甜品）"
+    ]
+  },
+  {
+    "name": "jus alpukat",
+    "trans": [
+      "名. 牛油果奶昔（常淋巧克力酱）"
+    ]
+  },
+  {
+    "name": "wedang jahe",
+    "trans": [
+      "名. 热姜茶"
+    ]
+  },
+  {
+    "name": "bandrek",
+    "trans": [
+      "名. 椰糖香料热姜饮（巽他的，胡椒味，暖身）"
+    ]
+  },
+  {
+    "name": "bajigur",
+    "trans": [
+      "名. 椰奶椰糖热饮（巽他的，微姜味）"
+    ]
+  },
+  {
+    "name": "jamu",
+    "trans": [
+      "名. 草药饮料（姜黄等根茎煮的，保健用）"
+    ]
+  },
+  {
+    "name": "beras kencur",
+    "trans": [
+      "名. 沙姜米浆饮（微甜，草药饮里最好入口）"
+    ]
+  },
+  {
+    "name": "kunyit asam",
+    "trans": [
+      "名. 姜黄罗望子饮（酸甜，女性常喝）"
+    ]
+  },
+  {
+    "name": "air mineral",
+    "trans": [
+      "名. 瓶装水，矿泉水"
+    ]
+  },
+  {
+    "name": "es batu",
+    "trans": [
+      "名. 冰块"
+    ]
+  },
+  {
+    "name": "minuman bersoda",
+    "trans": [
+      "名. 汽水"
+    ]
+  },
+  {
+    "name": "susu kedelai",
+    "trans": [
+      "名. 豆浆"
+    ]
+  },
+  {
+    "name": "arak",
+    "trans": [
+      "名. 烈酒，蒸馏酒（巴厘的用椰花或米酿）"
+    ]
+  },
+  {
+    "name": "dada ayam",
+    "trans": [
+      "名. 鸡胸肉"
+    ]
+  },
+  {
+    "name": "paha",
+    "trans": [
+      "名. 腿肉（鸡腿或鸡大腿）"
+    ]
+  },
+  {
+    "name": "sayap",
+    "trans": [
+      "名. 翅膀，鸡翅"
+    ]
+  },
+  {
+    "name": "ceker",
+    "trans": [
+      "名. 鸡爪"
+    ]
+  },
+  {
+    "name": "ayam kampung",
+    "trans": [
+      "名. 土鸡"
+    ]
+  },
+  {
+    "name": "ayam potong",
+    "trans": [
+      "名. 肉鸡，白羽鸡（便宜，和土鸡相对）"
+    ]
+  },
+  {
+    "name": "bebek",
+    "trans": [
+      "名. 鸭子；鸭肉"
+    ]
+  },
+  {
+    "name": "burung puyuh",
+    "trans": [
+      "名. 鹌鹑"
+    ]
+  },
+  {
+    "name": "hati ampela",
+    "trans": [
+      "名. 鸡肝鸡胗"
+    ]
+  },
+  {
+    "name": "jeroan",
+    "trans": [
+      "名. 内脏，下水"
+    ]
+  },
+  {
+    "name": "babat",
+    "trans": [
+      "名. 牛肚"
+    ]
+  },
+  {
+    "name": "usus",
+    "trans": [
+      "名. 肠子（鸡肠、牛肠）"
+    ]
+  },
+  {
+    "name": "lidah",
+    "trans": [
+      "名. 牛舌；舌头"
+    ]
+  },
+  {
+    "name": "kikil",
+    "trans": [
+      "名. 牛蹄皮和蹄筋（炖得软糯）"
+    ]
+  },
+  {
+    "name": "iga",
+    "trans": [
+      "名. 排骨，肋排"
+    ]
+  },
+  {
+    "name": "has dalam",
+    "trans": [
+      "名. 里脊，菲力（最嫩）"
+    ]
+  },
+  {
+    "name": "sandung lamur",
+    "trans": [
+      "名. 牛腩，牛胸肉（带油花）"
+    ]
+  },
+  {
+    "name": "sengkel",
+    "trans": [
+      "名. 牛腱子"
+    ]
+  },
+  {
+    "name": "daging giling",
+    "trans": [
+      "名. 肉馅，绞肉"
+    ]
+  },
+  {
+    "name": "tetelan",
+    "trans": [
+      "名. 带筋带肥的碎肉（便宜，煮汤用）"
+    ]
+  },
+  {
+    "name": "lemak",
+    "trans": [
+      "名. 肥肉，油脂"
+    ]
+  },
+  {
+    "name": "tulang",
+    "trans": [
+      "名. 骨头"
+    ]
+  },
+  {
+    "name": "sosis",
+    "trans": [
+      "名. 香肠"
+    ]
+  },
+  {
+    "name": "telur asin",
+    "trans": [
+      "名. 咸鸭蛋"
+    ]
+  },
+  {
+    "name": "telur ceplok",
+    "trans": [
+      "名. 煎荷包蛋"
+    ]
+  },
+  {
+    "name": "telur dadar",
+    "trans": [
+      "名. 煎蛋饼，摊鸡蛋"
+    ]
+  },
+  {
+    "name": "ikan laut",
+    "trans": [
+      "名. 海鱼"
+    ]
+  },
+  {
+    "name": "ikan air tawar",
+    "trans": [
+      "名. 淡水鱼"
+    ]
+  },
+  {
+    "name": "lele",
+    "trans": [
+      "名. 鲶鱼"
+    ]
+  },
+  {
+    "name": "nila",
+    "trans": [
+      "名. 罗非鱼"
+    ]
+  },
+  {
+    "name": "gurami",
+    "trans": [
+      "名. 长丝鲈（淡水鱼，肉厚，常整条炸）"
+    ]
+  },
+  {
+    "name": "bandeng",
+    "trans": [
+      "名. 虱目鱼（肉香，细刺多）"
+    ]
+  },
+  {
+    "name": "kakap",
+    "trans": [
+      "名. 鲷鱼，红鲷（海里的，肉嫩）"
+    ]
+  },
+  {
+    "name": "kerapu",
+    "trans": [
+      "名. 石斑鱼"
+    ]
+  },
+  {
+    "name": "kembung",
+    "trans": [
+      "名. 羽鳃鲐，小青花鱼（便宜家常）"
+    ]
+  },
+  {
+    "name": "tongkol",
+    "trans": [
+      "名. 小金枪鱼（肉红，常做辣味）"
+    ]
+  },
+  {
+    "name": "tuna",
+    "trans": [
+      "名. 金枪鱼"
+    ]
+  },
+  {
+    "name": "teri",
+    "trans": [
+      "名. 小银鱼干，小鱼干"
+    ]
+  },
+  {
+    "name": "ikan asin",
+    "trans": [
+      "名. 咸鱼干"
+    ]
+  },
+  {
+    "name": "duri",
+    "trans": [
+      "名. 鱼刺；刺"
+    ]
+  },
+  {
+    "name": "cumi-cumi",
+    "trans": [
+      "名. 鱿鱼"
+    ]
+  },
+  {
+    "name": "kepiting",
+    "trans": [
+      "名. 螃蟹"
+    ]
+  },
+  {
+    "name": "kerang",
+    "trans": [
+      "名. 贝类，蛤蜊"
+    ]
+  },
+  {
+    "name": "lobster",
+    "trans": [
+      "名. 龙虾"
+    ]
+  },
+  {
+    "name": "makanan laut",
+    "trans": [
+      "名. 海鲜（菜单上多写 seafood）"
+    ]
+  },
+  {
+    "name": "rumput laut",
+    "trans": [
+      "名. 海带，紫菜"
+    ]
+  },
+  {
+    "name": "kangkung",
+    "trans": [
+      "名. 空心菜"
+    ]
+  },
+  {
+    "name": "bayam",
+    "trans": [
+      "名. 苋菜（印尼的苋菜是绿叶的）"
+    ]
+  },
+  {
+    "name": "sawi",
+    "trans": [
+      "名. 芥菜，菜心类青菜"
+    ]
+  },
+  {
+    "name": "sawi putih",
+    "trans": [
+      "名. 大白菜"
+    ]
+  },
+  {
+    "name": "pakcoy",
+    "trans": [
+      "名. 上海青，小油菜"
+    ]
+  },
+  {
+    "name": "kol",
+    "trans": [
+      "名. 卷心菜（正式名 kubis）"
+    ]
+  },
+  {
+    "name": "kembang kol",
+    "trans": [
+      "名. 花菜"
+    ]
+  },
+  {
+    "name": "brokoli",
+    "trans": [
+      "名. 西兰花"
+    ]
+  },
+  {
+    "name": "selada",
+    "trans": [
+      "名. 生菜"
+    ]
+  },
+  {
+    "name": "daun singkong",
+    "trans": [
+      "名. 木薯叶（巴东菜里常配，煮软吃）"
+    ]
+  },
+  {
+    "name": "daun bawang",
+    "trans": [
+      "名. 葱"
+    ]
+  },
+  {
+    "name": "seledri",
+    "trans": [
+      "名. 芹菜（细小、味浓，撒汤用）"
+    ]
+  },
+  {
+    "name": "tauge",
+    "trans": [
+      "名. 豆芽（也写 toge）"
+    ]
+  },
+  {
+    "name": "kacang panjang",
+    "trans": [
+      "名. 长豆角"
+    ]
+  },
+  {
+    "name": "buncis",
+    "trans": [
+      "名. 四季豆"
+    ]
+  },
+  {
+    "name": "terung",
+    "trans": [
+      "名. 茄子（口语 terong）"
+    ]
+  },
+  {
+    "name": "timun",
+    "trans": [
+      "名. 黄瓜（正式名 mentimun）"
+    ]
+  },
+  {
+    "name": "pare",
+    "trans": [
+      "名. 苦瓜"
+    ]
+  },
+  {
+    "name": "labu siam",
+    "trans": [
+      "名. 佛手瓜"
+    ]
+  },
+  {
+    "name": "labu kuning",
+    "trans": [
+      "名. 南瓜"
+    ]
+  },
+  {
+    "name": "lobak",
+    "trans": [
+      "名. 白萝卜"
+    ]
+  },
+  {
+    "name": "jagung",
+    "trans": [
+      "名. 玉米"
+    ]
+  },
+  {
+    "name": "singkong",
+    "trans": [
+      "名. 木薯"
+    ]
+  },
+  {
+    "name": "ubi",
+    "trans": [
+      "名. 红薯，甘薯"
+    ]
+  },
+  {
+    "name": "talas",
+    "trans": [
+      "名. 芋头"
+    ]
+  },
+  {
+    "name": "jamur",
+    "trans": [
+      "名. 蘑菇"
+    ]
+  },
+  {
+    "name": "nangka muda",
+    "trans": [
+      "名. 嫩菠萝蜜（当蔬菜煮）"
+    ]
+  },
+  {
+    "name": "petai",
+    "trans": [
+      "名. 臭豆（味冲，配辣酱吃，口语 pete）"
+    ]
+  },
+  {
+    "name": "jengkol",
+    "trans": [
+      "名. 圆扁形的臭豆子（个大，煮软吃，味道比长条的臭豆更重）"
+    ]
+  },
+  {
+    "name": "lalapan",
+    "trans": [
+      "名. 生菜叶小菜（黄瓜、卷心菜、罗勒，蘸辣酱）"
+    ]
+  },
+  {
+    "name": "oncom",
+    "trans": [
+      "名. 发酵豆渣饼（西爪哇的，橙色或黑色）"
+    ]
+  },
+  {
+    "name": "kacang tanah",
+    "trans": [
+      "名. 花生"
+    ]
+  },
+  {
+    "name": "kacang hijau",
+    "trans": [
+      "名. 绿豆"
+    ]
+  },
+  {
+    "name": "kacang merah",
+    "trans": [
+      "名. 红芸豆"
+    ]
+  },
+  {
+    "name": "alpukat",
+    "trans": [
+      "名. 牛油果"
+    ]
+  },
+  {
+    "name": "rambutan",
+    "trans": [
+      "名. 红毛丹"
+    ]
+  },
+  {
+    "name": "manggis",
+    "trans": [
+      "名. 山竹"
+    ]
+  },
+  {
+    "name": "salak",
+    "trans": [
+      "名. 蛇皮果"
+    ]
+  },
+  {
+    "name": "nangka",
+    "trans": [
+      "名. 菠萝蜜"
+    ]
+  },
+  {
+    "name": "duku",
+    "trans": [
+      "名. 杜古果（一串串的小圆果，酸甜，像龙宫果）"
+    ]
+  },
+  {
+    "name": "sirsak",
+    "trans": [
+      "名. 刺果番荔枝（果肉白，酸甜，常榨汁）"
+    ]
+  },
+  {
+    "name": "belimbing",
+    "trans": [
+      "名. 杨桃"
+    ]
+  },
+  {
+    "name": "jambu biji",
+    "trans": [
+      "名. 番石榴，芭乐"
+    ]
+  },
+  {
+    "name": "jambu air",
+    "trans": [
+      "名. 莲雾"
+    ]
+  },
+  {
+    "name": "buah naga",
+    "trans": [
+      "名. 火龙果"
+    ]
+  },
+  {
+    "name": "kelengkeng",
+    "trans": [
+      "名. 龙眼"
+    ]
+  },
+  {
+    "name": "melon",
+    "trans": [
+      "名. 甜瓜，哈密瓜"
+    ]
+  },
+  {
+    "name": "anggur",
+    "trans": [
+      "名. 葡萄；葡萄酒"
+    ]
+  },
+  {
+    "name": "jeruk bali",
+    "trans": [
+      "名. 柚子"
+    ]
+  },
+  {
+    "name": "rujak",
+    "trans": [
+      "名. 辣糖酱水果沙拉（生芒果、菠萝、黄瓜蘸椰糖辣酱）"
+    ]
+  },
+  {
+    "name": "bumbu",
+    "trans": [
+      "名. 调料，腌料"
+    ]
+  },
+  {
+    "name": "rempah",
+    "trans": [
+      "名. 香料（丁香、肉豆蔻等干料）"
+    ]
+  },
+  {
+    "name": "bawang merah",
+    "trans": [
+      "名. 小红葱头"
+    ]
+  },
+  {
+    "name": "bawang putih",
+    "trans": [
+      "名. 大蒜"
+    ]
+  },
+  {
+    "name": "bawang bombai",
+    "trans": [
+      "名. 洋葱"
+    ]
+  },
+  {
+    "name": "bawang goreng",
+    "trans": [
+      "名. 炸红葱酥"
+    ]
+  },
+  {
+    "name": "cabai rawit",
+    "trans": [
+      "名. 小米辣（最辣的一种）"
+    ]
+  },
+  {
+    "name": "cabai merah besar",
+    "trans": [
+      "名. 大红椒（粗长，不太辣）"
+    ]
+  },
+  {
+    "name": "cabai keriting",
+    "trans": [
+      "名. 皱皮红辣椒（细长弯曲，中等辣）"
+    ]
+  },
+  {
+    "name": "jahe",
+    "trans": [
+      "名. 生姜"
+    ]
+  },
+  {
+    "name": "kunyit",
+    "trans": [
+      "名. 姜黄"
+    ]
+  },
+  {
+    "name": "lengkuas",
+    "trans": [
+      "名. 南姜（口语 laos）"
+    ]
+  },
+  {
+    "name": "kencur",
+    "trans": [
+      "名. 沙姜"
+    ]
+  },
+  {
+    "name": "serai",
+    "trans": [
+      "名. 香茅（口语 sereh）"
+    ]
+  },
+  {
+    "name": "kemiri",
+    "trans": [
+      "名. 石栗（磨碎给汤汁增稠增香，不能生吃）"
+    ]
+  },
+  {
+    "name": "daun salam",
+    "trans": [
+      "名. 印尼月桂叶（炖煮去腥增香）"
+    ]
+  },
+  {
+    "name": "daun jeruk",
+    "trans": [
+      "名. 青柠叶，箭叶橙叶（香味清新，常切细丝）"
+    ]
+  },
+  {
+    "name": "daun pandan",
+    "trans": [
+      "名. 香兰叶"
+    ]
+  },
+  {
+    "name": "kemangi",
+    "trans": [
+      "名. 柠檬罗勒（配辣酱生吃）"
+    ]
+  },
+  {
+    "name": "ketumbar",
+    "trans": [
+      "名. 香菜籽，芫荽籽"
+    ]
+  },
+  {
+    "name": "daun ketumbar",
+    "trans": [
+      "名. 香菜"
+    ]
+  },
+  {
+    "name": "lada",
+    "trans": [
+      "名. 胡椒（口语 merica）"
+    ]
+  },
+  {
+    "name": "pala",
+    "trans": [
+      "名. 肉豆蔻"
+    ]
+  },
+  {
+    "name": "cengkih",
+    "trans": [
+      "名. 丁香"
+    ]
+  },
+  {
+    "name": "kayu manis",
+    "trans": [
+      "名. 肉桂，桂皮"
+    ]
+  },
+  {
+    "name": "kluwek",
+    "trans": [
+      "名. 黑果仁（也写 kluwak，把汤染黑，黑牛肉汤必用）"
+    ]
+  },
+  {
+    "name": "asam jawa",
+    "trans": [
+      "名. 罗望子，酸角"
+    ]
+  },
+  {
+    "name": "jeruk nipis",
+    "trans": [
+      "名. 青柠"
+    ]
+  },
+  {
+    "name": "santan",
+    "trans": [
+      "名. 椰浆"
+    ]
+  },
+  {
+    "name": "gula merah",
+    "trans": [
+      "名. 椰糖，棕榈糖（块状，红褐色）"
+    ]
+  },
+  {
+    "name": "gula pasir",
+    "trans": [
+      "名. 白砂糖"
+    ]
+  },
+  {
+    "name": "kecap manis",
+    "trans": [
+      "名. 甜酱油（浓稠，印尼菜最常用）"
+    ]
+  },
+  {
+    "name": "kecap asin",
+    "trans": [
+      "名. 咸酱油，生抽"
+    ]
+  },
+  {
+    "name": "saus sambal",
+    "trans": [
+      "名. 瓶装甜辣酱"
+    ]
+  },
+  {
+    "name": "saus tomat",
+    "trans": [
+      "名. 番茄酱"
+    ]
+  },
+  {
+    "name": "saus tiram",
+    "trans": [
+      "名. 蚝油"
+    ]
+  },
+  {
+    "name": "terasi",
+    "trans": [
+      "名. 虾酱块（味冲，烤过再捣进辣酱）"
+    ]
+  },
+  {
+    "name": "petis",
+    "trans": [
+      "名. 黑虾膏（甜咸浓稠，东爪哇多用）"
+    ]
+  },
+  {
+    "name": "tauco",
+    "trans": [
+      "名. 黄豆酱"
+    ]
+  },
+  {
+    "name": "cuka",
+    "trans": [
+      "名. 醋"
+    ]
+  },
+  {
+    "name": "sambal terasi",
+    "trans": [
+      "名. 虾酱辣椒酱"
+    ]
+  },
+  {
+    "name": "sambal matah",
+    "trans": [
+      "名. 巴厘生拌辣酱（红葱头、香茅、椰油）"
+    ]
+  },
+  {
+    "name": "sambal ijo",
+    "trans": [
+      "名. 青辣椒酱（巴东菜配的，油多，不太辣）"
+    ]
+  },
+  {
+    "name": "bumbu kacang",
+    "trans": [
+      "名. 花生酱（拌菜、蘸烤串用，咸甜味）"
+    ]
+  },
+  {
+    "name": "micin",
+    "trans": [
+      "名. 味精（口语；包装上写 MSG、penyedap rasa）"
+    ]
+  },
+  {
+    "name": "kaldu",
+    "trans": [
+      "名. 高汤；鸡精类调料"
+    ]
+  },
+  {
+    "name": "minyak goreng",
+    "trans": [
+      "名. 食用油"
+    ]
+  },
+  {
+    "name": "mentega",
+    "trans": [
+      "名. 黄油"
+    ]
+  },
+  {
+    "name": "keju",
+    "trans": [
+      "名. 奶酪，芝士"
+    ]
+  },
+  {
+    "name": "tepung terigu",
+    "trans": [
+      "名. 小麦面粉"
+    ]
+  },
+  {
+    "name": "tepung beras",
+    "trans": [
+      "名. 粘米粉（大米磨的粉，不是米线）"
+    ]
+  },
+  {
+    "name": "tepung tapioka",
+    "trans": [
+      "名. 木薯粉（勾芡、做丸子用）"
+    ]
+  },
+  {
+    "name": "kental manis",
+    "trans": [
+      "名. 炼乳"
+    ]
+  },
+  {
+    "name": "madu",
+    "trans": [
+      "名. 蜂蜜"
+    ]
+  },
+  {
+    "name": "selai",
+    "trans": [
+      "名. 果酱，涂面包的酱"
+    ]
+  },
+  {
+    "name": "masakan",
+    "trans": [
+      "名. 做好的菜；菜系"
+    ]
+  },
+  {
+    "name": "masak",
+    "trans": [
+      "动. 做饭；形. 熟的"
+    ]
+  },
+  {
+    "name": "resep",
+    "trans": [
+      "名. 菜谱，做法"
+    ]
+  },
+  {
+    "name": "digoreng",
+    "trans": [
+      "动. 被油炸"
+    ]
+  },
+  {
+    "name": "goreng kering",
+    "trans": [
+      "短语. 炸得干脆"
+    ]
+  },
+  {
+    "name": "merebus",
+    "trans": [
+      "动. 用水煮"
+    ]
+  },
+  {
+    "name": "mengukus",
+    "trans": [
+      "动. 蒸"
+    ]
+  },
+  {
+    "name": "menumis",
+    "trans": [
+      "动. 少油炒，爆香"
+    ]
+  },
+  {
+    "name": "membakar",
+    "trans": [
+      "动. 用炭火烤；烧"
+    ]
+  },
+  {
+    "name": "memanggang",
+    "trans": [
+      "动. 用烤箱烤，烘"
+    ]
+  },
+  {
+    "name": "menyangrai",
+    "trans": [
+      "动. 不放油干炒"
+    ]
+  },
+  {
+    "name": "mengungkep",
+    "trans": [
+      "动. 加香料焖煮到汁干（炸鸡前先做）"
+    ]
+  },
+  {
+    "name": "merendam",
+    "trans": [
+      "动. 浸泡，腌泡"
+    ]
+  },
+  {
+    "name": "melumuri",
+    "trans": [
+      "动. 抹（调料）腌"
+    ]
+  },
+  {
+    "name": "mengulek",
+    "trans": [
+      "动. 用石臼磨、捣碎"
+    ]
+  },
+  {
+    "name": "mengiris",
+    "trans": [
+      "动. 切片，切丝"
+    ]
+  },
+  {
+    "name": "mencincang",
+    "trans": [
+      "动. 剁碎"
+    ]
+  },
+  {
+    "name": "mengupas",
+    "trans": [
+      "动. 剥皮，削皮"
+    ]
+  },
+  {
+    "name": "memarut",
+    "trans": [
+      "动. 擦成丝或碎末"
+    ]
+  },
+  {
+    "name": "mengaduk",
+    "trans": [
+      "动. 搅拌"
+    ]
+  },
+  {
+    "name": "menaburkan",
+    "trans": [
+      "动. 撒上"
+    ]
+  },
+  {
+    "name": "mencicipi",
+    "trans": [
+      "动. 尝一尝"
+    ]
+  },
+  {
+    "name": "mendidih",
+    "trans": [
+      "动. 煮开，沸腾"
+    ]
+  },
+  {
+    "name": "api kecil",
+    "trans": [
+      "名. 小火"
+    ]
+  },
+  {
+    "name": "meresap",
+    "trans": [
+      "动. 入味，渗进去"
+    ]
+  },
+  {
+    "name": "rasa",
+    "trans": [
+      "名. 味道；口味"
+    ]
+  },
+  {
+    "name": "gurih",
+    "trans": [
+      "形. 咸香鲜的"
+    ]
+  },
+  {
+    "name": "asam manis",
+    "trans": [
+      "形. 酸甜的（做法名，糖醋）"
+    ]
+  },
+  {
+    "name": "hambar",
+    "trans": [
+      "形. 没味道的，淡的"
+    ]
+  },
+  {
+    "name": "tawar",
+    "trans": [
+      "形. 不加糖的；淡（水）的"
+    ]
+  },
+  {
+    "name": "keasinan",
+    "trans": [
+      "形. 太咸的"
+    ]
+  },
+  {
+    "name": "kemanisan",
+    "trans": [
+      "形. 太甜的"
+    ]
+  },
+  {
+    "name": "kepedasan",
+    "trans": [
+      "形. 被辣到的，太辣的"
+    ]
+  },
+  {
+    "name": "renyah",
+    "trans": [
+      "形. 脆的，酥脆的"
+    ]
+  },
+  {
+    "name": "garing",
+    "trans": [
+      "形. 干脆的（炸透的，口语）"
+    ]
+  },
+  {
+    "name": "empuk",
+    "trans": [
+      "形. 软烂的，嫩的（肉）"
+    ]
+  },
+  {
+    "name": "alot",
+    "trans": [
+      "形. 咬不动的，老的（肉）"
+    ]
+  },
+  {
+    "name": "kenyal",
+    "trans": [
+      "形. 弹牙的，有嚼劲的"
+    ]
+  },
+  {
+    "name": "lembek",
+    "trans": [
+      "形. 软塌的，太烂的"
+    ]
+  },
+  {
+    "name": "kental",
+    "trans": [
+      "形. 浓稠的"
+    ]
+  },
+  {
+    "name": "encer",
+    "trans": [
+      "形. 稀的"
+    ]
+  },
+  {
+    "name": "berminyak",
+    "trans": [
+      "形. 油腻的，油多的"
+    ]
+  },
+  {
+    "name": "bikin enek",
+    "trans": [
+      "短语. 让人腻，发腻"
+    ]
+  },
+  {
+    "name": "gosong",
+    "trans": [
+      "形. 烧焦的，糊的"
+    ]
+  },
+  {
+    "name": "mentah",
+    "trans": [
+      "形. 生的，没熟的"
+    ]
+  },
+  {
+    "name": "setengah matang",
+    "trans": [
+      "形. 半熟的"
+    ]
+  },
+  {
+    "name": "amis",
+    "trans": [
+      "形. 腥的"
+    ]
+  },
+  {
+    "name": "wangi",
+    "trans": [
+      "形. 香的，闻着香的"
+    ]
+  },
+  {
+    "name": "halal",
+    "trans": [
+      "形. 清真的，教规允许吃的"
+    ]
+  },
+  {
+    "name": "haram",
+    "trans": [
+      "形. 教规禁止的（猪肉、酒等）"
+    ]
+  },
+  {
+    "name": "nonhalal",
+    "trans": [
+      "形. 非清真的（超市和菜单上标猪肉区）"
+    ]
+  },
+  {
+    "name": "mengandung babi",
+    "trans": [
+      "短语. 含猪肉成分（包装上的提示）"
+    ]
+  },
+  {
+    "name": "minyak babi",
+    "trans": [
+      "名. 猪油"
+    ]
+  },
+  {
+    "name": "angciu",
+    "trans": [
+      "名. 料酒（华人菜用，不算清真）"
+    ]
+  },
+  {
+    "name": "mengandung alkohol",
+    "trans": [
+      "短语. 含酒精"
+    ]
+  },
+  {
+    "name": "alergi",
+    "trans": [
+      "名. 过敏"
+    ]
+  },
+  {
+    "name": "pantangan",
+    "trans": [
+      "名. 忌口，不能吃的东西"
+    ]
+  },
+  {
+    "name": "vegetarian",
+    "trans": [
+      "名. 吃素的人；形. 素食的"
+    ]
+  },
+  {
+    "name": "basi",
+    "trans": [
+      "形. 馊了的，变质的"
+    ]
+  },
+  {
+    "name": "pasar tradisional",
+    "trans": [
+      "名. 菜市场（可讲价）"
+    ]
+  },
+  {
+    "name": "tukang sayur",
+    "trans": [
+      "名. 卖菜的小贩（推车到家门口）"
+    ]
+  },
+  {
+    "name": "penjual",
+    "trans": [
+      "名. 卖东西的人，摊主"
+    ]
+  },
+  {
+    "name": "sayuran",
+    "trans": [
+      "名. 蔬菜（总称）"
+    ]
+  },
+  {
+    "name": "sembako",
+    "trans": [
+      "名. 米油糖等生活必需品（缩写词）"
+    ]
+  },
+  {
+    "name": "kilo",
+    "trans": [
+      "量. 公斤（口语）"
+    ]
+  },
+  {
+    "name": "seperempat",
+    "trans": [
+      "数. 四分之一（公斤）"
+    ]
+  },
+  {
+    "name": "ons",
+    "trans": [
+      "量. 一百克（买肉、辣椒、海鲜常用）"
+    ]
+  },
+  {
+    "name": "ikat",
+    "trans": [
+      "量. 把，捆（青菜）"
+    ]
+  },
+  {
+    "name": "sisir",
+    "trans": [
+      "量. 一梳（香蕉）"
+    ]
+  },
+  {
+    "name": "butir",
+    "trans": [
+      "量. 个，颗（蛋、椰子）"
+    ]
+  },
+  {
+    "name": "ekor",
+    "trans": [
+      "量. 只，条（鸡、鱼等）"
+    ]
+  },
+  {
+    "name": "tusuk",
+    "trans": [
+      "量. 串（烤串）"
+    ]
+  },
+  {
+    "name": "siung",
+    "trans": [
+      "量. 瓣（蒜）"
+    ]
+  },
+  {
+    "name": "batang",
+    "trans": [
+      "量. 根（香茅、葱、黄瓜等长条的）"
+    ]
+  },
+  {
+    "name": "lembar",
+    "trans": [
+      "量. 片，张（叶子、纸）"
+    ]
+  },
+  {
+    "name": "menimbang",
+    "trans": [
+      "动. 称重"
+    ]
+  },
+  {
+    "name": "timbangan",
+    "trans": [
+      "名. 秤"
+    ]
+  },
+  {
+    "name": "eceran",
+    "trans": [
+      "名. 零售，散卖"
+    ]
+  },
+  {
+    "name": "beras merah",
+    "trans": [
+      "名. 红米，糙米"
+    ]
+  },
+  {
+    "name": "curah",
+    "trans": [
+      "形. 散装的（油、米）"
+    ]
+  },
+  {
+    "name": "kemasan",
+    "trans": [
+      "名. 包装；形. 包装好的"
+    ]
+  },
+  {
+    "name": "harga pas",
+    "trans": [
+      "短语. 不讲价的价格，一口价"
+    ]
+  },
+  {
+    "name": "ranum",
+    "trans": [
+      "形. 熟透的（果子，正好吃）"
+    ]
+  },
+  {
+    "name": "mengkal",
+    "trans": [
+      "形. 半生不熟的（果子，发硬）"
+    ]
+  },
+  {
+    "name": "busuk",
+    "trans": [
+      "形. 烂的，臭的"
+    ]
+  },
+  {
+    "name": "layu",
+    "trans": [
+      "形. 蔫的，枯的"
+    ]
+  },
+  {
+    "name": "beku",
+    "trans": [
+      "形. 冷冻的"
+    ]
+  },
+  {
+    "name": "kalengan",
+    "trans": [
+      "形. 罐装的"
+    ]
+  },
+  {
+    "name": "berformalin",
+    "trans": [
+      "形. 泡过福尔马林的（食品安全隐患）"
+    ]
+  },
+  {
+    "name": "kantong plastik",
+    "trans": [
+      "名. 塑料袋（口语 kresek）"
+    ]
+  },
+  {
+    "name": "wajan",
+    "trans": [
+      "名. 炒锅"
+    ]
+  },
+  {
+    "name": "kukusan",
+    "trans": [
+      "名. 蒸锅，蒸笼"
+    ]
+  },
+  {
+    "name": "penanak nasi",
+    "trans": [
+      "名. 电饭锅（口语 rice cooker、magic com）"
+    ]
+  },
+  {
+    "name": "sutil",
+    "trans": [
+      "名. 锅铲（也写 sodet）"
+    ]
+  },
+  {
+    "name": "cobek",
+    "trans": [
+      "名. 石臼盘（磨辣酱的浅石盘）"
+    ]
+  },
+  {
+    "name": "ulekan",
+    "trans": [
+      "名. 石杵（和磨辣酱的石盘配套）"
+    ]
+  },
+  {
+    "name": "talenan",
+    "trans": [
+      "名. 砧板"
+    ]
+  },
+  {
+    "name": "saringan",
+    "trans": [
+      "名. 滤网，漏勺"
+    ]
+  },
+  {
+    "name": "pembuka botol",
+    "trans": [
+      "名. 开瓶器"
+    ]
+  },
+  {
+    "name": "tusuk gigi",
+    "trans": [
+      "名. 牙签"
+    ]
+  },
+  {
+    "name": "sedotan",
+    "trans": [
+      "名. 吸管"
+    ]
+  },
+  {
+    "name": "tisu",
+    "trans": [
+      "名. 纸巾"
+    ]
+  },
+  {
+    "name": "kobokan",
+    "trans": [
+      "名. 洗手碗（手抓饭前后用，不是喝的）"
+    ]
+  },
+  {
+    "name": "wastafel",
+    "trans": [
+      "名. 洗手池"
+    ]
+  },
+  {
+    "name": "asbak",
+    "trans": [
+      "名. 烟灰缸"
+    ]
+  },
+  {
+    "name": "nampan",
+    "trans": [
+      "名. 托盘"
+    ]
+  },
+  {
+    "name": "termos",
+    "trans": [
+      "名. 保温壶"
+    ]
+  },
+  {
+    "name": "makan pakai tangan",
+    "trans": [
+      "短语. 用手抓饭吃（用右手）"
+    ]
+  },
+  {
+    "name": "kuah",
+    "trans": [
+      "名. 汤汁"
+    ]
+  }
+]

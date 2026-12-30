@@ -1,0 +1,2204 @@
+[
+  {
+    "name": "smelter",
+    "trans": [
+      "名. 冶炼厂"
+    ]
+  },
+  {
+    "name": "nikel",
+    "trans": [
+      "名. 镍"
+    ]
+  },
+  {
+    "name": "ore",
+    "trans": [
+      "名. 矿石（现场说法）"
+    ]
+  },
+  {
+    "name": "bijih",
+    "trans": [
+      "名. 矿砂，矿石（正式说法）"
+    ]
+  },
+  {
+    "name": "mengolah",
+    "trans": [
+      "动. 加工，处理"
+    ]
+  },
+  {
+    "name": "tungku",
+    "trans": [
+      "名. 炉子，熔炼炉"
+    ]
+  },
+  {
+    "name": "furnace",
+    "trans": [
+      "名. 电炉（工人和图纸都用的英文说法）"
+    ]
+  },
+  {
+    "name": "tanur",
+    "trans": [
+      "名. 窑炉，熔炉（书面）"
+    ]
+  },
+  {
+    "name": "melebur",
+    "trans": [
+      "动. 熔炼（矿石、金属）"
+    ]
+  },
+  {
+    "name": "peleburan",
+    "trans": [
+      "名. 熔炼（名词）"
+    ]
+  },
+  {
+    "name": "meleleh",
+    "trans": [
+      "动. 熔化，化开"
+    ]
+  },
+  {
+    "name": "logam",
+    "trans": [
+      "名. 金属"
+    ]
+  },
+  {
+    "name": "cair",
+    "trans": [
+      "形. 液态的"
+    ]
+  },
+  {
+    "name": "besi",
+    "trans": [
+      "名. 铁"
+    ]
+  },
+  {
+    "name": "baja",
+    "trans": [
+      "名. 钢"
+    ]
+  },
+  {
+    "name": "baja tahan karat",
+    "trans": [
+      "名. 不锈钢"
+    ]
+  },
+  {
+    "name": "feronikel",
+    "trans": [
+      "名. 镍铁"
+    ]
+  },
+  {
+    "name": "NPI",
+    "trans": [
+      "名. 镍生铁（英文缩写）"
+    ]
+  },
+  {
+    "name": "nikel matte",
+    "trans": [
+      "名. 冰镍（含硫的镍中间产品）"
+    ]
+  },
+  {
+    "name": "produk",
+    "trans": [
+      "名. 产品"
+    ]
+  },
+  {
+    "name": "produk sampingan",
+    "trans": [
+      "名. 副产品"
+    ]
+  },
+  {
+    "name": "bahan baku",
+    "trans": [
+      "名. 原料"
+    ]
+  },
+  {
+    "name": "kadar",
+    "trans": [
+      "名. 含量，品位"
+    ]
+  },
+  {
+    "name": "kokas",
+    "trans": [
+      "名. 焦炭"
+    ]
+  },
+  {
+    "name": "semicoke",
+    "trans": [
+      "名. 兰炭（半焦）"
+    ]
+  },
+  {
+    "name": "antrasit",
+    "trans": [
+      "名. 无烟煤"
+    ]
+  },
+  {
+    "name": "batu kapur",
+    "trans": [
+      "名. 石灰石"
+    ]
+  },
+  {
+    "name": "kapur tohor",
+    "trans": [
+      "名. 生石灰"
+    ]
+  },
+  {
+    "name": "fluks",
+    "trans": [
+      "名. 熔剂，助熔剂"
+    ]
+  },
+  {
+    "name": "campuran",
+    "trans": [
+      "名. 混合料；混合物"
+    ]
+  },
+  {
+    "name": "takaran",
+    "trans": [
+      "名. 配比，用量"
+    ]
+  },
+  {
+    "name": "crusher",
+    "trans": [
+      "名. 破碎机"
+    ]
+  },
+  {
+    "name": "menghancurkan",
+    "trans": [
+      "动. 打碎，破碎；毁坏"
+    ]
+  },
+  {
+    "name": "menggiling",
+    "trans": [
+      "动. 磨碎，碾"
+    ]
+  },
+  {
+    "name": "ayakan",
+    "trans": [
+      "名. 筛子"
+    ]
+  },
+  {
+    "name": "mengayak",
+    "trans": [
+      "动. 过筛"
+    ]
+  },
+  {
+    "name": "bongkahan",
+    "trans": [
+      "名. 大块，块料"
+    ]
+  },
+  {
+    "name": "briket",
+    "trans": [
+      "名. 压块，团块"
+    ]
+  },
+  {
+    "name": "silo",
+    "trans": [
+      "名. 筒仓"
+    ]
+  },
+  {
+    "name": "hopper",
+    "trans": [
+      "名. 料斗"
+    ]
+  },
+  {
+    "name": "feeding",
+    "trans": [
+      "名. 投料，加料（现场说法）"
+    ]
+  },
+  {
+    "name": "dryer",
+    "trans": [
+      "名. 烘干窑"
+    ]
+  },
+  {
+    "name": "pengeringan",
+    "trans": [
+      "名. 烘干（名词）"
+    ]
+  },
+  {
+    "name": "rotary kiln",
+    "trans": [
+      "名. 回转窑"
+    ]
+  },
+  {
+    "name": "kalsin",
+    "trans": [
+      "名. 焙砂（回转窑出来的热料）"
+    ]
+  },
+  {
+    "name": "kalsinasi",
+    "trans": [
+      "名. 焙烧，煅烧"
+    ]
+  },
+  {
+    "name": "reduksi",
+    "trans": [
+      "名. 还原（化学反应）"
+    ]
+  },
+  {
+    "name": "reduktor",
+    "trans": [
+      "名. 还原剂；减速机"
+    ]
+  },
+  {
+    "name": "burner",
+    "trans": [
+      "名. 烧嘴，燃烧器"
+    ]
+  },
+  {
+    "name": "pemanasan",
+    "trans": [
+      "名. 预热，升温"
+    ]
+  },
+  {
+    "name": "elektroda",
+    "trans": [
+      "名. 电极"
+    ]
+  },
+  {
+    "name": "pasta elektroda",
+    "trans": [
+      "名. 电极糊"
+    ]
+  },
+  {
+    "name": "trafo",
+    "trans": [
+      "名. 变压器"
+    ]
+  },
+  {
+    "name": "daya",
+    "trans": [
+      "名. 功率；力量"
+    ]
+  },
+  {
+    "name": "stabil",
+    "trans": [
+      "形. 稳定的"
+    ]
+  },
+  {
+    "name": "termokopel",
+    "trans": [
+      "名. 热电偶（测温用）"
+    ]
+  },
+  {
+    "name": "bata tahan api",
+    "trans": [
+      "名. 耐火砖"
+    ]
+  },
+  {
+    "name": "refraktori",
+    "trans": [
+      "名. 耐火材料"
+    ]
+  },
+  {
+    "name": "castable",
+    "trans": [
+      "名. 浇注料（耐火用）"
+    ]
+  },
+  {
+    "name": "rontok",
+    "trans": [
+      "动. 脱落，掉下来"
+    ]
+  },
+  {
+    "name": "air pendingin",
+    "trans": [
+      "名. 冷却水"
+    ]
+  },
+  {
+    "name": "pendinginan",
+    "trans": [
+      "名. 冷却（名词）"
+    ]
+  },
+  {
+    "name": "tapping",
+    "trans": [
+      "名. 出铁，出渣（把熔体从炉里放出来）"
+    ]
+  },
+  {
+    "name": "tap hole",
+    "trans": [
+      "名. 出铁口"
+    ]
+  },
+  {
+    "name": "slag hole",
+    "trans": [
+      "名. 出渣口"
+    ]
+  },
+  {
+    "name": "tapper",
+    "trans": [
+      "名. 炉前工（负责出铁）"
+    ]
+  },
+  {
+    "name": "ladle",
+    "trans": [
+      "名. 铁水包"
+    ]
+  },
+  {
+    "name": "hoist crane",
+    "trans": [
+      "名. 行车，桥式吊车"
+    ]
+  },
+  {
+    "name": "menuang",
+    "trans": [
+      "动. 倒，浇"
+    ]
+  },
+  {
+    "name": "casting",
+    "trans": [
+      "名. 浇铸"
+    ]
+  },
+  {
+    "name": "ingot",
+    "trans": [
+      "名. 金属锭"
+    ]
+  },
+  {
+    "name": "slag",
+    "trans": [
+      "名. 炉渣（现场说法）"
+    ]
+  },
+  {
+    "name": "terak",
+    "trans": [
+      "名. 熔渣（书面说法，新闻和报告里用）"
+    ]
+  },
+  {
+    "name": "skimming",
+    "trans": [
+      "名. 扒渣（撇掉金属液面上的渣）"
+    ]
+  },
+  {
+    "name": "granulasi",
+    "trans": [
+      "名. 水淬，粒化"
+    ]
+  },
+  {
+    "name": "kental",
+    "trans": [
+      "形. 稠的，浓的"
+    ]
+  },
+  {
+    "name": "kerak",
+    "trans": [
+      "名. 结壳，水垢"
+    ]
+  },
+  {
+    "name": "menggumpal",
+    "trans": [
+      "动. 结块"
+    ]
+  },
+  {
+    "name": "membeku",
+    "trans": [
+      "动. 凝固；结冰"
+    ]
+  },
+  {
+    "name": "mengalir",
+    "trans": [
+      "动. 流，流动"
+    ]
+  },
+  {
+    "name": "menyembur",
+    "trans": [
+      "动. 喷出，喷溅"
+    ]
+  },
+  {
+    "name": "meluber",
+    "trans": [
+      "动. 溢出来，漫出"
+    ]
+  },
+  {
+    "name": "nyala api",
+    "trans": [
+      "名. 火焰"
+    ]
+  },
+  {
+    "name": "gas buang",
+    "trans": [
+      "名. 废气，烟气"
+    ]
+  },
+  {
+    "name": "cerobong",
+    "trans": [
+      "名. 烟囱"
+    ]
+  },
+  {
+    "name": "penangkap debu",
+    "trans": [
+      "名. 除尘器"
+    ]
+  },
+  {
+    "name": "ESP",
+    "trans": [
+      "名. 静电除尘器（英文缩写）"
+    ]
+  },
+  {
+    "name": "blower",
+    "trans": [
+      "名. 鼓风机"
+    ]
+  },
+  {
+    "name": "menyaring",
+    "trans": [
+      "动. 过滤"
+    ]
+  },
+  {
+    "name": "belerang",
+    "trans": [
+      "名. 硫，硫磺"
+    ]
+  },
+  {
+    "name": "desulfurisasi",
+    "trans": [
+      "名. 脱硫"
+    ]
+  },
+  {
+    "name": "karbon",
+    "trans": [
+      "名. 碳"
+    ]
+  },
+  {
+    "name": "silika",
+    "trans": [
+      "名. 二氧化硅"
+    ]
+  },
+  {
+    "name": "fosfor",
+    "trans": [
+      "名. 磷"
+    ]
+  },
+  {
+    "name": "kobalt",
+    "trans": [
+      "名. 钴"
+    ]
+  },
+  {
+    "name": "krom",
+    "trans": [
+      "名. 铬"
+    ]
+  },
+  {
+    "name": "pengotor",
+    "trans": [
+      "名. 杂质"
+    ]
+  },
+  {
+    "name": "pemurnian",
+    "trans": [
+      "名. 精炼，提纯"
+    ]
+  },
+  {
+    "name": "konverter",
+    "trans": [
+      "名. 转炉（也写 converter）"
+    ]
+  },
+  {
+    "name": "HPAL",
+    "trans": [
+      "名. 高压酸浸（工艺的英文缩写）"
+    ]
+  },
+  {
+    "name": "autoclave",
+    "trans": [
+      "名. 高压釜"
+    ]
+  },
+  {
+    "name": "pelindian",
+    "trans": [
+      "名. 浸出（用酸把金属溶出来）"
+    ]
+  },
+  {
+    "name": "larut",
+    "trans": [
+      "动. 溶解"
+    ]
+  },
+  {
+    "name": "larutan",
+    "trans": [
+      "名. 溶液"
+    ]
+  },
+  {
+    "name": "slurry",
+    "trans": [
+      "名. 矿浆"
+    ]
+  },
+  {
+    "name": "mengendap",
+    "trans": [
+      "动. 沉淀，沉底"
+    ]
+  },
+  {
+    "name": "endapan",
+    "trans": [
+      "名. 沉淀物，沉积物"
+    ]
+  },
+  {
+    "name": "netralisasi",
+    "trans": [
+      "名. 中和（酸碱）"
+    ]
+  },
+  {
+    "name": "MHP",
+    "trans": [
+      "名. 氢氧化镍钴（湿法中间产品，英文缩写）"
+    ]
+  },
+  {
+    "name": "tailing",
+    "trans": [
+      "名. 尾矿，尾渣"
+    ]
+  },
+  {
+    "name": "hilirisasi",
+    "trans": [
+      "名. 资源就地深加工（印尼的产业政策）"
+    ]
+  },
+  {
+    "name": "kendaraan listrik",
+    "trans": [
+      "名. 电动车"
+    ]
+  },
+  {
+    "name": "tambang",
+    "trans": [
+      "名. 矿山，矿"
+    ]
+  },
+  {
+    "name": "menambang",
+    "trans": [
+      "动. 采矿，开采"
+    ]
+  },
+  {
+    "name": "penambangan",
+    "trans": [
+      "名. 开采（名词）"
+    ]
+  },
+  {
+    "name": "penambang",
+    "trans": [
+      "名. 矿工，采矿的人"
+    ]
+  },
+  {
+    "name": "pertambangan",
+    "trans": [
+      "名. 矿业"
+    ]
+  },
+  {
+    "name": "tambang terbuka",
+    "trans": [
+      "名. 露天矿"
+    ]
+  },
+  {
+    "name": "pit",
+    "trans": [
+      "名. 采坑"
+    ]
+  },
+  {
+    "name": "front",
+    "trans": [
+      "名. 采矿工作面，作业面"
+    ]
+  },
+  {
+    "name": "laterit",
+    "trans": [
+      "名. 红土（含镍、铁的风化层）"
+    ]
+  },
+  {
+    "name": "limonit",
+    "trans": [
+      "名. 褐铁矿层（在上层，铁高镍低）"
+    ]
+  },
+  {
+    "name": "saprolit",
+    "trans": [
+      "名. 腐泥土层（在下层，镍较高）"
+    ]
+  },
+  {
+    "name": "overburden",
+    "trans": [
+      "名. 覆盖层，剥离土（正式说 tanah penutup）"
+    ]
+  },
+  {
+    "name": "pengupasan",
+    "trans": [
+      "名. 剥离（名词）"
+    ]
+  },
+  {
+    "name": "tanah pucuk",
+    "trans": [
+      "名. 表土（有养分，要留着复垦）"
+    ]
+  },
+  {
+    "name": "pembukaan lahan",
+    "trans": [
+      "名. 清表，开荒"
+    ]
+  },
+  {
+    "name": "menebang",
+    "trans": [
+      "动. 砍伐"
+    ]
+  },
+  {
+    "name": "menggali",
+    "trans": [
+      "动. 挖"
+    ]
+  },
+  {
+    "name": "eksplorasi",
+    "trans": [
+      "名. 勘探"
+    ]
+  },
+  {
+    "name": "cadangan",
+    "trans": [
+      "名. 储量；备用品"
+    ]
+  },
+  {
+    "name": "pengeboran",
+    "trans": [
+      "名. 钻探，打孔"
+    ]
+  },
+  {
+    "name": "titik bor",
+    "trans": [
+      "名. 钻孔点"
+    ]
+  },
+  {
+    "name": "core",
+    "trans": [
+      "名. 岩心"
+    ]
+  },
+  {
+    "name": "geolog",
+    "trans": [
+      "名. 地质师"
+    ]
+  },
+  {
+    "name": "blok",
+    "trans": [
+      "名. 区块（矿区的划分）；街区"
+    ]
+  },
+  {
+    "name": "patok",
+    "trans": [
+      "名. 界桩，木桩"
+    ]
+  },
+  {
+    "name": "IUP",
+    "trans": [
+      "名. 采矿许可证（缩写）"
+    ]
+  },
+  {
+    "name": "kontraktor",
+    "trans": [
+      "名. 承包商"
+    ]
+  },
+  {
+    "name": "batuan",
+    "trans": [
+      "名. 岩石，岩层"
+    ]
+  },
+  {
+    "name": "batuan dasar",
+    "trans": [
+      "名. 基岩"
+    ]
+  },
+  {
+    "name": "boulder",
+    "trans": [
+      "名. 大块石，孤石"
+    ]
+  },
+  {
+    "name": "lereng",
+    "trans": [
+      "名. 边坡，山坡"
+    ]
+  },
+  {
+    "name": "jenjang",
+    "trans": [
+      "名. 台阶（采坑的，现场也说 bench）；级别"
+    ]
+  },
+  {
+    "name": "tebing",
+    "trans": [
+      "名. 陡崖，陡坡"
+    ]
+  },
+  {
+    "name": "retakan",
+    "trans": [
+      "名. 裂缝"
+    ]
+  },
+  {
+    "name": "landai",
+    "trans": [
+      "形. 平缓的"
+    ]
+  },
+  {
+    "name": "peledakan",
+    "trans": [
+      "名. 爆破"
+    ]
+  },
+  {
+    "name": "meledakkan",
+    "trans": [
+      "动. 炸，引爆"
+    ]
+  },
+  {
+    "name": "bahan peledak",
+    "trans": [
+      "名. 炸药"
+    ]
+  },
+  {
+    "name": "detonator",
+    "trans": [
+      "名. 雷管"
+    ]
+  },
+  {
+    "name": "lubang ledak",
+    "trans": [
+      "名. 炮孔"
+    ]
+  },
+  {
+    "name": "juru ledak",
+    "trans": [
+      "名. 爆破员"
+    ]
+  },
+  {
+    "name": "jarak aman",
+    "trans": [
+      "名. 安全距离"
+    ]
+  },
+  {
+    "name": "batu terbang",
+    "trans": [
+      "名. 飞石（爆破时飞出的石块）"
+    ]
+  },
+  {
+    "name": "alat berat",
+    "trans": [
+      "名. 重型设备（挖机、推土机等）"
+    ]
+  },
+  {
+    "name": "unit",
+    "trans": [
+      "名. 台，设备（工人对车和重机的叫法）"
+    ]
+  },
+  {
+    "name": "ekskavator",
+    "trans": [
+      "名. 挖掘机（口语也叫 beko）"
+    ]
+  },
+  {
+    "name": "buldoser",
+    "trans": [
+      "名. 推土机（现场也叫 dozer）"
+    ]
+  },
+  {
+    "name": "wheel loader",
+    "trans": [
+      "名. 装载机，铲车"
+    ]
+  },
+  {
+    "name": "grader",
+    "trans": [
+      "名. 平地机"
+    ]
+  },
+  {
+    "name": "dump truck",
+    "trans": [
+      "名. 自卸车（口语简称 DT）"
+    ]
+  },
+  {
+    "name": "water truck",
+    "trans": [
+      "名. 洒水车"
+    ]
+  },
+  {
+    "name": "bucket",
+    "trans": [
+      "名. 铲斗，挖斗"
+    ]
+  },
+  {
+    "name": "bak",
+    "trans": [
+      "名. 车斗，车厢；水槽"
+    ]
+  },
+  {
+    "name": "kabin",
+    "trans": [
+      "名. 驾驶室"
+    ]
+  },
+  {
+    "name": "solar",
+    "trans": [
+      "名. 柴油"
+    ]
+  },
+  {
+    "name": "hauling",
+    "trans": [
+      "名. 运矿（从采场拉到堆场或码头）"
+    ]
+  },
+  {
+    "name": "jalan hauling",
+    "trans": [
+      "名. 运矿专用路"
+    ]
+  },
+  {
+    "name": "ritase",
+    "trans": [
+      "名. （运输）车次"
+    ]
+  },
+  {
+    "name": "muatan",
+    "trans": [
+      "名. 装的货，载重"
+    ]
+  },
+  {
+    "name": "bermuatan",
+    "trans": [
+      "动. 装着，载有"
+    ]
+  },
+  {
+    "name": "memuat",
+    "trans": [
+      "动. 装（车、船）"
+    ]
+  },
+  {
+    "name": "kelebihan muatan",
+    "trans": [
+      "短语. 超载"
+    ]
+  },
+  {
+    "name": "checker",
+    "trans": [
+      "名. 记车员（登记每辆车趟数的人）"
+    ]
+  },
+  {
+    "name": "spotter",
+    "trans": [
+      "名. 指挥员（指挥车辆倒车、卸料的人）"
+    ]
+  },
+  {
+    "name": "menyalip",
+    "trans": [
+      "动. 超车"
+    ]
+  },
+  {
+    "name": "jembatan timbang",
+    "trans": [
+      "名. 地磅，汽车衡"
+    ]
+  },
+  {
+    "name": "tonase",
+    "trans": [
+      "名. 吨位，吨数"
+    ]
+  },
+  {
+    "name": "ton",
+    "trans": [
+      "量. 吨"
+    ]
+  },
+  {
+    "name": "stockpile",
+    "trans": [
+      "名. 堆场，矿堆"
+    ]
+  },
+  {
+    "name": "timbunan",
+    "trans": [
+      "名. 堆起来的料堆、土堆"
+    ]
+  },
+  {
+    "name": "menimbun",
+    "trans": [
+      "动. 堆放；填埋"
+    ]
+  },
+  {
+    "name": "disposal",
+    "trans": [
+      "名. 排土场，弃土场"
+    ]
+  },
+  {
+    "name": "tanggul",
+    "trans": [
+      "名. 土堤，挡土墙"
+    ]
+  },
+  {
+    "name": "tanjakan",
+    "trans": [
+      "名. 上坡路"
+    ]
+  },
+  {
+    "name": "tikungan",
+    "trans": [
+      "名. 弯道"
+    ]
+  },
+  {
+    "name": "persimpangan",
+    "trans": [
+      "名. 路口，岔路"
+    ]
+  },
+  {
+    "name": "terperosok",
+    "trans": [
+      "动. 陷进去，掉进（坑、沟）"
+    ]
+  },
+  {
+    "name": "amblas",
+    "trans": [
+      "动. 下陷，塌陷"
+    ]
+  },
+  {
+    "name": "terguling",
+    "trans": [
+      "动. 翻倒，翻车"
+    ]
+  },
+  {
+    "name": "HT",
+    "trans": [
+      "名. 对讲机（缩写）"
+    ]
+  },
+  {
+    "name": "monitor",
+    "trans": [
+      "动. 收到，听着（对讲机用语）；名. 显示器"
+    ]
+  },
+  {
+    "name": "standby",
+    "trans": [
+      "动. 待命，原地等着"
+    ]
+  },
+  {
+    "name": "breakdown",
+    "trans": [
+      "动. （设备）坏了停用"
+    ]
+  },
+  {
+    "name": "lumpur",
+    "trans": [
+      "名. 泥，泥浆"
+    ]
+  },
+  {
+    "name": "becek",
+    "trans": [
+      "形. 泥泞的，积水的"
+    ]
+  },
+  {
+    "name": "berdebu",
+    "trans": [
+      "形. 灰尘多的"
+    ]
+  },
+  {
+    "name": "jarak pandang",
+    "trans": [
+      "名. 能见度"
+    ]
+  },
+  {
+    "name": "curah hujan",
+    "trans": [
+      "名. 降雨量"
+    ]
+  },
+  {
+    "name": "genangan",
+    "trans": [
+      "名. 积水"
+    ]
+  },
+  {
+    "name": "parit",
+    "trans": [
+      "名. 沟，排水沟"
+    ]
+  },
+  {
+    "name": "kolam pengendapan",
+    "trans": [
+      "名. 沉淀池"
+    ]
+  },
+  {
+    "name": "mengeruk",
+    "trans": [
+      "动. 清淤，挖（泥、沙）"
+    ]
+  },
+  {
+    "name": "reklamasi",
+    "trans": [
+      "名. 复垦；填海"
+    ]
+  },
+  {
+    "name": "kadar air",
+    "trans": [
+      "名. 含水率"
+    ]
+  },
+  {
+    "name": "penjemuran",
+    "trans": [
+      "名. 晾晒（把湿矿摊开晒干）"
+    ]
+  },
+  {
+    "name": "batu bara",
+    "trans": [
+      "名. 煤"
+    ]
+  },
+  {
+    "name": "PLTU",
+    "trans": [
+      "名. 蒸汽发电厂，火电厂（缩写）"
+    ]
+  },
+  {
+    "name": "pembangkit listrik",
+    "trans": [
+      "名. 发电厂（总称）"
+    ]
+  },
+  {
+    "name": "memasok",
+    "trans": [
+      "动. 供应"
+    ]
+  },
+  {
+    "name": "pasokan",
+    "trans": [
+      "名. 供应，供应量"
+    ]
+  },
+  {
+    "name": "boiler",
+    "trans": [
+      "名. 锅炉"
+    ]
+  },
+  {
+    "name": "uap",
+    "trans": [
+      "名. 蒸汽"
+    ]
+  },
+  {
+    "name": "turbin",
+    "trans": [
+      "名. 涡轮机，汽轮机"
+    ]
+  },
+  {
+    "name": "generator",
+    "trans": [
+      "名. 发电机"
+    ]
+  },
+  {
+    "name": "kondensor",
+    "trans": [
+      "名. 凝汽器"
+    ]
+  },
+  {
+    "name": "menara pendingin",
+    "trans": [
+      "名. 冷却塔"
+    ]
+  },
+  {
+    "name": "air laut",
+    "trans": [
+      "名. 海水"
+    ]
+  },
+  {
+    "name": "conveyor",
+    "trans": [
+      "名. 皮带输送机（现场说法）"
+    ]
+  },
+  {
+    "name": "belt",
+    "trans": [
+      "名. （输送机的）皮带"
+    ]
+  },
+  {
+    "name": "coal feeder",
+    "trans": [
+      "名. 给煤机"
+    ]
+  },
+  {
+    "name": "bunker",
+    "trans": [
+      "名. 煤仓（锅炉前）；掩体"
+    ]
+  },
+  {
+    "name": "pulverizer",
+    "trans": [
+      "名. 磨煤机；（化验室）磨样机"
+    ]
+  },
+  {
+    "name": "pembakaran",
+    "trans": [
+      "名. 燃烧（名词）"
+    ]
+  },
+  {
+    "name": "kalori",
+    "trans": [
+      "名. 热值；热量"
+    ]
+  },
+  {
+    "name": "swabakar",
+    "trans": [
+      "名. 自燃（煤堆自己着火）"
+    ]
+  },
+  {
+    "name": "berasap",
+    "trans": [
+      "动. 冒烟"
+    ]
+  },
+  {
+    "name": "abu",
+    "trans": [
+      "名. 灰，灰烬"
+    ]
+  },
+  {
+    "name": "fly ash",
+    "trans": [
+      "名. 粉煤灰，飞灰"
+    ]
+  },
+  {
+    "name": "bottom ash",
+    "trans": [
+      "名. 炉底渣（锅炉的）"
+    ]
+  },
+  {
+    "name": "pemadaman",
+    "trans": [
+      "名. 停电（有计划的或大面积的）"
+    ]
+  },
+  {
+    "name": "gardu induk",
+    "trans": [
+      "名. 变电站"
+    ]
+  },
+  {
+    "name": "jaringan",
+    "trans": [
+      "名. 电网；网络"
+    ]
+  },
+  {
+    "name": "megawatt",
+    "trans": [
+      "量. 兆瓦"
+    ]
+  },
+  {
+    "name": "beban puncak",
+    "trans": [
+      "名. 高峰负荷"
+    ]
+  },
+  {
+    "name": "trip",
+    "trans": [
+      "动. 跳闸，跳机"
+    ]
+  },
+  {
+    "name": "memulihkan",
+    "trans": [
+      "动. 恢复"
+    ]
+  },
+  {
+    "name": "laboratorium",
+    "trans": [
+      "名. 化验室，实验室"
+    ]
+  },
+  {
+    "name": "analis",
+    "trans": [
+      "名. 化验员；分析员"
+    ]
+  },
+  {
+    "name": "sampel",
+    "trans": [
+      "名. 样品"
+    ]
+  },
+  {
+    "name": "pengambilan sampel",
+    "trans": [
+      "名. 取样"
+    ]
+  },
+  {
+    "name": "mewakili",
+    "trans": [
+      "动. 代表"
+    ]
+  },
+  {
+    "name": "preparasi",
+    "trans": [
+      "名. 制样（化验前处理样品）"
+    ]
+  },
+  {
+    "name": "mesh",
+    "trans": [
+      "量. 目（筛子的细度）"
+    ]
+  },
+  {
+    "name": "hasil lab",
+    "trans": [
+      "名. 化验结果（口语）"
+    ]
+  },
+  {
+    "name": "XRF",
+    "trans": [
+      "名. X 射线荧光分析仪（缩写）"
+    ]
+  },
+  {
+    "name": "oven",
+    "trans": [
+      "名. 烘箱；烤箱"
+    ]
+  },
+  {
+    "name": "komposisi",
+    "trans": [
+      "名. 成分，组成"
+    ]
+  },
+  {
+    "name": "unsur",
+    "trans": [
+      "名. 元素；要素"
+    ]
+  },
+  {
+    "name": "akurat",
+    "trans": [
+      "形. 准确的"
+    ]
+  },
+  {
+    "name": "memenuhi syarat",
+    "trans": [
+      "短语. 合格，符合要求"
+    ]
+  },
+  {
+    "name": "surveyor",
+    "trans": [
+      "名. 第三方检验员；测量员"
+    ]
+  },
+  {
+    "name": "terkontaminasi",
+    "trans": [
+      "动. 被污染，混入杂质"
+    ]
+  },
+  {
+    "name": "jetty",
+    "trans": [
+      "名. 码头（现场说法，多指运矿的）"
+    ]
+  },
+  {
+    "name": "dermaga",
+    "trans": [
+      "名. 泊位，码头（正式说法）"
+    ]
+  },
+  {
+    "name": "tongkang",
+    "trans": [
+      "名. 驳船"
+    ]
+  },
+  {
+    "name": "tugboat",
+    "trans": [
+      "名. 拖轮（正式说 kapal tunda）"
+    ]
+  },
+  {
+    "name": "kapal kargo",
+    "trans": [
+      "名. 货轮"
+    ]
+  },
+  {
+    "name": "nakhoda",
+    "trans": [
+      "名. 船长"
+    ]
+  },
+  {
+    "name": "ABK",
+    "trans": [
+      "名. 船员（缩写）"
+    ]
+  },
+  {
+    "name": "pandu",
+    "trans": [
+      "名. 引航员；向导"
+    ]
+  },
+  {
+    "name": "bersandar",
+    "trans": [
+      "动. 靠泊；靠着"
+    ]
+  },
+  {
+    "name": "tali tambat",
+    "trans": [
+      "名. 缆绳"
+    ]
+  },
+  {
+    "name": "jangkar",
+    "trans": [
+      "名. 锚"
+    ]
+  },
+  {
+    "name": "berlabuh",
+    "trans": [
+      "动. 停泊，抛锚"
+    ]
+  },
+  {
+    "name": "berlayar",
+    "trans": [
+      "动. 开船，航行"
+    ]
+  },
+  {
+    "name": "pasang",
+    "trans": [
+      "名. 涨潮；动. 安装（口语）"
+    ]
+  },
+  {
+    "name": "surut",
+    "trans": [
+      "动. 退潮；（水）退下去"
+    ]
+  },
+  {
+    "name": "sarat air",
+    "trans": [
+      "名. （船的）吃水（现场也说 draft）"
+    ]
+  },
+  {
+    "name": "bongkar muat",
+    "trans": [
+      "名. 装卸"
+    ]
+  },
+  {
+    "name": "membongkar",
+    "trans": [
+      "动. 卸（船、货）；拆"
+    ]
+  },
+  {
+    "name": "TKBM",
+    "trans": [
+      "名. 码头装卸工（缩写）"
+    ]
+  },
+  {
+    "name": "palka",
+    "trans": [
+      "名. 货舱"
+    ]
+  },
+  {
+    "name": "ship unloader",
+    "trans": [
+      "名. 卸船机"
+    ]
+  },
+  {
+    "name": "grab",
+    "trans": [
+      "名. 抓斗"
+    ]
+  },
+  {
+    "name": "crane",
+    "trans": [
+      "名. 吊车，起重机（现场说法）"
+    ]
+  },
+  {
+    "name": "sling",
+    "trans": [
+      "名. 吊带，吊索"
+    ]
+  },
+  {
+    "name": "shackle",
+    "trans": [
+      "名. 卸扣（吊装用）"
+    ]
+  },
+  {
+    "name": "menggeser",
+    "trans": [
+      "动. 挪动，移位"
+    ]
+  },
+  {
+    "name": "seimbang",
+    "trans": [
+      "形. 平衡的"
+    ]
+  },
+  {
+    "name": "berayun",
+    "trans": [
+      "动. 晃荡，摆动"
+    ]
+  },
+  {
+    "name": "pengangkutan",
+    "trans": [
+      "名. 运输（名词）"
+    ]
+  },
+  {
+    "name": "kargo",
+    "trans": [
+      "名. 货物（船运、空运）"
+    ]
+  },
+  {
+    "name": "kontainer",
+    "trans": [
+      "名. 集装箱"
+    ]
+  },
+  {
+    "name": "bea cukai",
+    "trans": [
+      "名. 海关"
+    ]
+  },
+  {
+    "name": "syahbandar",
+    "trans": [
+      "名. 港务长，港务监督"
+    ]
+  },
+  {
+    "name": "manifes",
+    "trans": [
+      "名. 舱单"
+    ]
+  },
+  {
+    "name": "demurrage",
+    "trans": [
+      "名. 滞期费（装卸超时要付的钱）"
+    ]
+  },
+  {
+    "name": "mes",
+    "trans": [
+      "名. 员工宿舍（公司的）"
+    ]
+  },
+  {
+    "name": "asrama",
+    "trans": [
+      "名. 集体宿舍（学生的，也指工人的）"
+    ]
+  },
+  {
+    "name": "teman sekamar",
+    "trans": [
+      "名. 室友"
+    ]
+  },
+  {
+    "name": "loker",
+    "trans": [
+      "名. 储物柜"
+    ]
+  },
+  {
+    "name": "kos",
+    "trans": [
+      "名. 出租的单间"
+    ]
+  },
+  {
+    "name": "kantin",
+    "trans": [
+      "名. 食堂"
+    ]
+  },
+  {
+    "name": "katering",
+    "trans": [
+      "名. 送餐，团餐（公司）"
+    ]
+  },
+  {
+    "name": "jatah",
+    "trans": [
+      "名. 份额，该分到的一份"
+    ]
+  },
+  {
+    "name": "lauk",
+    "trans": [
+      "名. 下饭菜（肉、鱼、蛋等）"
+    ]
+  },
+  {
+    "name": "halal",
+    "trans": [
+      "形. 清真的，教规允许的"
+    ]
+  },
+  {
+    "name": "musala",
+    "trans": [
+      "名. 祈祷室"
+    ]
+  },
+  {
+    "name": "salat",
+    "trans": [
+      "动. 做礼拜"
+    ]
+  },
+  {
+    "name": "bus jemputan",
+    "trans": [
+      "名. 通勤车，班车"
+    ]
+  },
+  {
+    "name": "air bersih",
+    "trans": [
+      "名. 干净水，生活用水"
+    ]
+  },
+  {
+    "name": "galon",
+    "trans": [
+      "名. 大桶水；水桶"
+    ]
+  },
+  {
+    "name": "portal",
+    "trans": [
+      "名. 道闸，拦车杆；门户网站"
+    ]
+  },
+  {
+    "name": "warga",
+    "trans": [
+      "名. 村民，居民；公民"
+    ]
+  },
+  {
+    "name": "warga setempat",
+    "trans": [
+      "名. 当地居民"
+    ]
+  },
+  {
+    "name": "pendatang",
+    "trans": [
+      "名. 外来人口"
+    ]
+  },
+  {
+    "name": "penduduk asli",
+    "trans": [
+      "名. 原住民，本地人"
+    ]
+  },
+  {
+    "name": "kepala desa",
+    "trans": [
+      "名. 村长"
+    ]
+  },
+  {
+    "name": "bupati",
+    "trans": [
+      "名. 县长"
+    ]
+  },
+  {
+    "name": "Disnaker",
+    "trans": [
+      "名. 劳动局（缩写）"
+    ]
+  },
+  {
+    "name": "lahan",
+    "trans": [
+      "名. 土地，地块"
+    ]
+  },
+  {
+    "name": "pembebasan lahan",
+    "trans": [
+      "名. 征地"
+    ]
+  },
+  {
+    "name": "ganti rugi",
+    "trans": [
+      "名. 赔偿，补偿款"
+    ]
+  },
+  {
+    "name": "sengketa",
+    "trans": [
+      "名. 纠纷（多指土地、财产）"
+    ]
+  },
+  {
+    "name": "tanah adat",
+    "trans": [
+      "名. 部族世代共有的土地"
+    ]
+  },
+  {
+    "name": "mata pencaharian",
+    "trans": [
+      "名. 生计，谋生方式"
+    ]
+  },
+  {
+    "name": "tangkapan",
+    "trans": [
+      "名. 捕到的鱼，渔获"
+    ]
+  },
+  {
+    "name": "lingkungan",
+    "trans": [
+      "名. 环境；周围一带"
+    ]
+  },
+  {
+    "name": "amdal",
+    "trans": [
+      "名. 环境影响评估（缩写）"
+    ]
+  },
+  {
+    "name": "polusi",
+    "trans": [
+      "名. 污染（多指空气、噪声）"
+    ]
+  },
+  {
+    "name": "pencemaran",
+    "trans": [
+      "名. 污染（书面，多指水、土）"
+    ]
+  },
+  {
+    "name": "tercemar",
+    "trans": [
+      "动. 被污染"
+    ]
+  },
+  {
+    "name": "meluap",
+    "trans": [
+      "动. （河水）漫出来"
+    ]
+  },
+  {
+    "name": "menyengat",
+    "trans": [
+      "形. 刺鼻的；火辣的"
+    ]
+  },
+  {
+    "name": "emisi",
+    "trans": [
+      "名. （废气）排放"
+    ]
+  },
+  {
+    "name": "ISPA",
+    "trans": [
+      "名. 急性呼吸道感染（缩写）"
+    ]
+  },
+  {
+    "name": "dampak",
+    "trans": [
+      "名. 影响（多指不好的）"
+    ]
+  },
+  {
+    "name": "keluhan",
+    "trans": [
+      "名. 抱怨，投诉"
+    ]
+  },
+  {
+    "name": "mengeluh",
+    "trans": [
+      "动. 抱怨"
+    ]
+  },
+  {
+    "name": "menanggapi",
+    "trans": [
+      "动. 回应，答复"
+    ]
+  },
+  {
+    "name": "serikat pekerja",
+    "trans": [
+      "名. 工会"
+    ]
+  },
+  {
+    "name": "upah",
+    "trans": [
+      "名. 工资，工钱（工人、按时按件的）"
+    ]
+  },
+  {
+    "name": "tunjangan",
+    "trans": [
+      "名. 津贴，补贴"
+    ]
+  },
+  {
+    "name": "tuntutan",
+    "trans": [
+      "名. 诉求，要求"
+    ]
+  },
+  {
+    "name": "menuntut",
+    "trans": [
+      "动. 要求，索要；起诉"
+    ]
+  },
+  {
+    "name": "mogok kerja",
+    "trans": [
+      "动. 罢工"
+    ]
+  },
+  {
+    "name": "demo",
+    "trans": [
+      "名. 示威（口语）"
+    ]
+  },
+  {
+    "name": "unjuk rasa",
+    "trans": [
+      "名. 示威游行（正式）"
+    ]
+  },
+  {
+    "name": "ricuh",
+    "trans": [
+      "形. 混乱的，闹起来的"
+    ]
+  },
+  {
+    "name": "bentrok",
+    "trans": [
+      "动. 发生冲突"
+    ]
+  },
+  {
+    "name": "terprovokasi",
+    "trans": [
+      "动. 被煽动，被挑唆"
+    ]
+  },
+  {
+    "name": "berita bohong",
+    "trans": [
+      "名. 谣言，假消息"
+    ]
+  },
+  {
+    "name": "perwakilan",
+    "trans": [
+      "名. 代表（人或机构）"
+    ]
+  },
+  {
+    "name": "berunding",
+    "trans": [
+      "动. 谈判，商议"
+    ]
+  },
+  {
+    "name": "perundingan",
+    "trans": [
+      "名. 谈判（名词）"
+    ]
+  },
+  {
+    "name": "kesepakatan",
+    "trans": [
+      "名. 协议，一致意见"
+    ]
+  },
+  {
+    "name": "menengahi",
+    "trans": [
+      "动. 居中调解"
+    ]
+  },
+  {
+    "name": "PHK",
+    "trans": [
+      "名. 解雇，裁员（缩写）"
+    ]
+  },
+  {
+    "name": "dipecat",
+    "trans": [
+      "动. 被开除"
+    ]
+  },
+  {
+    "name": "tenaga kerja asing",
+    "trans": [
+      "名. 外籍员工（缩写 TKA）"
+    ]
+  },
+  {
+    "name": "tenaga kerja lokal",
+    "trans": [
+      "名. 本地劳动力"
+    ]
+  },
+  {
+    "name": "lowongan",
+    "trans": [
+      "名. 招工名额，空缺"
+    ]
+  },
+  {
+    "name": "foreman",
+    "trans": [
+      "名. 工段长，领班（招聘和名片上常见）"
+    ]
+  },
+  {
+    "name": "jubir",
+    "trans": [
+      "名. 随工翻译（园区里的叫法；别处指发言人）"
+    ]
+  },
+  {
+    "name": "menerjemahkan",
+    "trans": [
+      "动. 翻译"
+    ]
+  },
+  {
+    "name": "maksud",
+    "trans": [
+      "名. 意思；意图"
+    ]
+  },
+  {
+    "name": "salah paham",
+    "trans": [
+      "短语. 误会"
+    ]
+  },
+  {
+    "name": "kurang jelas",
+    "trans": [
+      "短语. 不太清楚"
+    ]
+  },
+  {
+    "name": "membentak",
+    "trans": [
+      "动. 吼，大声训斥"
+    ]
+  },
+  {
+    "name": "memarahi",
+    "trans": [
+      "动. 骂，训（某人）"
+    ]
+  },
+  {
+    "name": "menghargai",
+    "trans": [
+      "动. 尊重；珍惜"
+    ]
+  },
+  {
+    "name": "sungkan",
+    "trans": [
+      "形. 不好意思的，拘束的"
+    ]
+  },
+  {
+    "name": "minta maaf",
+    "trans": [
+      "短语. 道歉"
+    ]
+  },
+  {
+    "name": "bekerja sama",
+    "trans": [
+      "动. 合作"
+    ]
+  },
+  {
+    "name": "usul",
+    "trans": [
+      "名. 建议，提议"
+    ]
+  }
+]
