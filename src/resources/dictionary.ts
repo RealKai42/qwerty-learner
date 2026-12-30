@@ -10269,7 +10269,7 @@ const indonesianDicts: DictionaryResource[] = [
   {
     id: 'indonesian-b1',
     name: '印尼语进阶词汇 B1',
-    description: '工作、教育、旅行见闻、爱好和讲故事，按印尼官方课程标准第三级的话题选词，不是官方词表',
+    description: '工作、教育、爱好和讲故事，按印尼官方课程标准第三级的话题选词，不是官方词表',
     category: '印尼语',
     tags: ['日常用词'],
     url: '/dicts/Indonesian_B1.json',
@@ -10291,7 +10291,7 @@ const indonesianDicts: DictionaryResource[] = [
   {
     id: 'indonesian-affixes',
     name: '印尼语前后缀和词族',
-    description: '同一个词根的词排在一起，看清 me-、ber-、pe-、-kan、-i 各带来什么意思',
+    description: '同词根的词排在一起，看清 me-、ber-、-kan、-i 的意思',
     category: '印尼语',
     tags: ['用法'],
     url: '/dicts/Indonesian_Affixes.json',
