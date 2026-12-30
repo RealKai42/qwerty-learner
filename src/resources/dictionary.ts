@@ -9955,7 +9955,7 @@ const koreanDicts: DictionaryResource[] = [
   {
     id: 'topik-2',
     name: 'TOPIK 中级（3–4 级）',
-    description: '韩国语能力考试中级的词，中文释义，按主题排列',
+    description: '韩国语能力考试中级的词，中文释义，每个词有例句',
     category: '韩语学习',
     tags: ['TOPIK'],
     url: '/dicts/Topik2.json',
