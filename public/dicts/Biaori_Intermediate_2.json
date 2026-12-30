@@ -1,0 +1,12609 @@
+[
+  {
+    "name": "seika",
+    "trans": [
+      "名 成果，成就"
+    ],
+    "notation": "成果(せいか)"
+  },
+  {
+    "name": "ijou",
+    "trans": [
+      "名 以上；上述"
+    ],
+    "notation": "以上(いじょう)"
+  },
+  {
+    "name": "ichirei",
+    "trans": [
+      "名 一个例子"
+    ],
+    "notation": "一例(いちれい)"
+  },
+  {
+    "name": "oseji",
+    "trans": [
+      "名 奉承话，恭维话"
+    ],
+    "notation": "お世辞(せじ)"
+  },
+  {
+    "name": "kokunai",
+    "trans": [
+      "名 国内"
+    ],
+    "notation": "国内(こくない)"
+  },
+  {
+    "name": "urikomu",
+    "trans": [
+      "他动1 推销，出售；（情报等）兜售"
+    ],
+    "notation": "売(う)り込(こ)む"
+  },
+  {
+    "name": "senryaku",
+    "trans": [
+      "名 战略，斗争策略"
+    ],
+    "notation": "戦略(せんりゃく)"
+  },
+  {
+    "name": "shiinsuru",
+    "trans": [
+      "他动3 试饮，品尝（饮料）"
+    ],
+    "notation": "試飲(しいん)する"
+  },
+  {
+    "name": "binkan",
+    "trans": [
+      "名·ナ形 敏感，感觉敏锐"
+    ],
+    "notation": "敏感(びんかん)"
+  },
+  {
+    "name": "aida",
+    "trans": [
+      "名 中间；期间；间隔"
+    ],
+    "notation": "間(あいだ)"
+  },
+  {
+    "name": "taishita",
+    "trans": [
+      "连体 了不起的；（后接否定）不值一提的"
+    ],
+    "notation": "たいした"
+  },
+  {
+    "name": "raberu",
+    "trans": [
+      "名 商品标签；商标"
+    ],
+    "notation": "ラベル"
+  },
+  {
+    "name": "domo",
+    "trans": [
+      "接尾 （自谦或轻视的复数）……们"
+    ],
+    "notation": "～ども"
+  },
+  {
+    "name": "igai",
+    "trans": [
+      "名·ナ形 意外；意想不到的"
+    ],
+    "notation": "意外(いがい)"
+  },
+  {
+    "name": "angai",
+    "trans": [
+      "副·ナ形 意想不到，出乎意料"
+    ],
+    "notation": "案外(あんがい)"
+  },
+  {
+    "name": "kashikoi",
+    "trans": [
+      "イ形 聪明的，伶俐的"
+    ],
+    "notation": "賢(かしこ)い"
+  },
+  {
+    "name": "gairyaku",
+    "trans": [
+      "名 概况，概要，概略"
+    ],
+    "notation": "概略(がいりゃく)"
+  },
+  {
+    "name": "katakurushii",
+    "trans": [
+      "イ形 拘谨的，过于严肃的"
+    ],
+    "notation": "堅苦(かたくる)しい"
+  },
+  {
+    "name": "taiwan",
+    "trans": [
+      "名 台湾"
+    ],
+    "notation": "台湾(たいわん)"
+  },
+  {
+    "name": "ondan",
+    "trans": [
+      "名·ナ形 温暖"
+    ],
+    "notation": "温暖(おんだん)"
+  },
+  {
+    "name": "kikou",
+    "trans": [
+      "名 气候"
+    ],
+    "notation": "気候(きこう)"
+  },
+  {
+    "name": "tobikomu",
+    "trans": [
+      "自动1 跳入；突然进入"
+    ],
+    "notation": "飛(と)び込(こ)む"
+  },
+  {
+    "name": "houru",
+    "trans": [
+      "他动1 抛，扔；置之不顾"
+    ],
+    "notation": "放(ほう)る"
+  },
+  {
+    "name": "nagekomu",
+    "trans": [
+      "他动1 投进，扔进"
+    ],
+    "notation": "投(な)げ込(こ)む"
+  },
+  {
+    "name": "hourikomu",
+    "trans": [
+      "他动1 扔进去，投进去"
+    ],
+    "notation": "放(ほう)り込(こ)む"
+  },
+  {
+    "name": "mochikomu",
+    "trans": [
+      "他动1 带入，拿进来；提出（意见、问题等）"
+    ],
+    "notation": "持(も)ち込(こ)む"
+  },
+  {
+    "name": "nagarekomu",
+    "trans": [
+      "自动1 流入，流进"
+    ],
+    "notation": "流(なが)れ込(こ)む"
+  },
+  {
+    "name": "mogurikomu",
+    "trans": [
+      "自动1 钻进，潜入；偷偷混入"
+    ],
+    "notation": "潜(もぐ)り込(こ)む"
+  },
+  {
+    "name": "ochikomu",
+    "trans": [
+      "自动1 掉入，坠入；（情绪）低落；下陷，塌陷"
+    ],
+    "notation": "落(お)ち込(こ)む"
+  },
+  {
+    "name": "shounen",
+    "trans": [
+      "名 少年"
+    ],
+    "notation": "少年(しょうねん)"
+  },
+  {
+    "name": "benkyouninaru",
+    "trans": [
+      "连语 长见识，有收获"
+    ],
+    "notation": "勉強(べんきょう)になる"
+  },
+  {
+    "name": "mei",
+    "trans": [
+      "接头 有名的……，出色的……"
+    ],
+    "notation": "名(めい)～"
+  },
+  {
+    "name": "komu",
+    "trans": [
+      "接尾 （接动词连用形）……进，……入；……得透、深"
+    ],
+    "notation": "～込(こ)む"
+  },
+  {
+    "name": "migoto",
+    "trans": [
+      "ナ形 美丽的；精彩的；彻底，完全"
+    ],
+    "notation": "見事(みごと)"
+  },
+  {
+    "name": "karorii",
+    "trans": [
+      "名 卡路里，热量"
+    ],
+    "notation": "カロリー"
+  },
+  {
+    "name": "minaosu",
+    "trans": [
+      "他动1 重新看，重新认识；重新估价"
+    ],
+    "notation": "見直(みなお)す"
+  },
+  {
+    "name": "chuukounen",
+    "trans": [
+      "名 中老年"
+    ],
+    "notation": "中高年(ちゅうこうねん)"
+  },
+  {
+    "name": "keitaishousetsu",
+    "trans": [
+      "名 手机小说"
+    ],
+    "notation": "携帯小説(けいたいしょうせつ)"
+  },
+  {
+    "name": "ichiji",
+    "trans": [
+      "名 一个时期；一时，临时"
+    ],
+    "notation": "一時(いちじ)"
+  },
+  {
+    "name": "ichijiteki",
+    "trans": [
+      "ナ形 一时的，暂时的"
+    ],
+    "notation": "一時的(いちじてき)"
+  },
+  {
+    "name": "ikoi",
+    "trans": [
+      "名 休息，休憩"
+    ],
+    "notation": "憩(いこ)い"
+  },
+  {
+    "name": "kappuru",
+    "trans": [
+      "名 情侣，恋人"
+    ],
+    "notation": "カップル"
+  },
+  {
+    "name": "kazokuzure",
+    "trans": [
+      "名 带着家人，一家人同行"
+    ],
+    "notation": "家族連(かぞくづ)れ"
+  },
+  {
+    "name": "shuui",
+    "trans": [
+      "名 四周；外界，环境"
+    ],
+    "notation": "周囲(しゅうい)"
+  },
+  {
+    "name": "roji",
+    "trans": [
+      "名 胡同，小巷"
+    ],
+    "notation": "路地(ろじ)"
+  },
+  {
+    "name": "musuu",
+    "trans": [
+      "名·ナ形 无数"
+    ],
+    "notation": "無数(むすう)"
+  },
+  {
+    "name": "sonzaisuru",
+    "trans": [
+      "自动3 存在"
+    ],
+    "notation": "存在(そんざい)する"
+  },
+  {
+    "name": "sakanoboru",
+    "trans": [
+      "自动1 追溯；逆流而上"
+    ],
+    "notation": "さかのぼる"
+  },
+  {
+    "name": "gen",
+    "trans": [
+      "名 （中国的）元朝，元代"
+    ],
+    "notation": "元(げん)"
+  },
+  {
+    "name": "teki",
+    "trans": [
+      "名 敌人，对手"
+    ],
+    "notation": "敵(てき)"
+  },
+  {
+    "name": "ishigaki",
+    "trans": [
+      "名 石墙，石垣"
+    ],
+    "notation": "石垣(いしがき)"
+  },
+  {
+    "name": "juukyo",
+    "trans": [
+      "名 住所，住宅"
+    ],
+    "notation": "住居(じゅうきょ)"
+  },
+  {
+    "name": "torikakomu",
+    "trans": [
+      "他动1 围住，包围"
+    ],
+    "notation": "取(と)り囲(かこ)む"
+  },
+  {
+    "name": "asaichi",
+    "trans": [
+      "名 早市"
+    ],
+    "notation": "朝市(あさいち)"
+  },
+  {
+    "name": "hinpan",
+    "trans": [
+      "名·ナ形 频繁，屡次"
+    ],
+    "notation": "頻繁(ひんぱん)"
+  },
+  {
+    "name": "yatai",
+    "trans": [
+      "名 小摊，流动货摊"
+    ],
+    "notation": "屋台(やたい)"
+  },
+  {
+    "name": "tokiniha",
+    "trans": [
+      "副 有时"
+    ],
+    "notation": "時(とき)には"
+  },
+  {
+    "name": "jitenshaokiba",
+    "trans": [
+      "名 自行车停放处"
+    ],
+    "notation": "自転車置(じてんしゃお)き場(ば)"
+  },
+  {
+    "name": "kinsen",
+    "trans": [
+      "名 金钱"
+    ],
+    "notation": "金銭(きんせん)"
+  },
+  {
+    "name": "torihikijo",
+    "trans": [
+      "名 交易所"
+    ],
+    "notation": "取引所(とりひきじょ)"
+  },
+  {
+    "name": "hamono",
+    "trans": [
+      "名 刀具，利器"
+    ],
+    "notation": "刃物(はもの)"
+  },
+  {
+    "name": "togu",
+    "trans": [
+      "他动1 磨光，磨快；擦亮；淘（米）"
+    ],
+    "notation": "研(と)ぐ"
+  },
+  {
+    "name": "shokunin",
+    "trans": [
+      "名 工匠；行家"
+    ],
+    "notation": "職人(しょくにん)"
+  },
+  {
+    "name": "shigouin",
+    "trans": [
+      "名 四合院"
+    ],
+    "notation": "四合院(しごういん)"
+  },
+  {
+    "name": "kaoku",
+    "trans": [
+      "名 房屋，住房"
+    ],
+    "notation": "家屋(かおく)"
+  },
+  {
+    "name": "touzainanboku",
+    "trans": [
+      "名 东南西北"
+    ],
+    "notation": "東西南北(とうざいなんぼく)"
+  },
+  {
+    "name": "mune",
+    "trans": [
+      "名 屋脊，房顶；大梁"
+    ],
+    "notation": "棟(むね)"
+  },
+  {
+    "name": "kaizousuru",
+    "trans": [
+      "他动3 改造，改建"
+    ],
+    "notation": "改造(かいぞう)する"
+  },
+  {
+    "name": "seizei",
+    "trans": [
+      "副 尽可能，尽量；最多，充其量"
+    ],
+    "notation": "せいぜい"
+  },
+  {
+    "name": "tsunagu",
+    "trans": [
+      "他动1 连接，接上；拴，系；牵（手）"
+    ],
+    "notation": "つなぐ"
+  },
+  {
+    "name": "ugoki",
+    "trans": [
+      "名 活动；动向"
+    ],
+    "notation": "動(うご)き"
+  },
+  {
+    "name": "rekishibunkahogoku",
+    "trans": [
+      "名 历史文化保护区"
+    ],
+    "notation": "歴史文化保護区(れきしぶんかほごく)"
+  },
+  {
+    "name": "shiteisuru",
+    "trans": [
+      "他动3 指定"
+    ],
+    "notation": "指定(してい)する"
+  },
+  {
+    "name": "hozonsuru",
+    "trans": [
+      "他动3 保存"
+    ],
+    "notation": "保存(ほぞん)する"
+  },
+  {
+    "name": "konzaisuru",
+    "trans": [
+      "自动3 并存，混在一起"
+    ],
+    "notation": "混在(こんざい)する"
+  },
+  {
+    "name": "henkaku",
+    "trans": [
+      "名·自他动3 变革，改革"
+    ],
+    "notation": "変革(へんかく)"
+  },
+  {
+    "name": "kasho",
+    "trans": [
+      "接尾 ……处，……个地方"
+    ],
+    "notation": "～か所(しょ)"
+  },
+  {
+    "name": "zure",
+    "trans": [
+      "接尾 带着……，与……同行"
+    ],
+    "notation": "～連(づ)れ"
+  },
+  {
+    "name": "nenpai",
+    "trans": [
+      "名 大致年龄；上了年纪"
+    ],
+    "notation": "年配(ねんぱい)"
+  },
+  {
+    "name": "tabi",
+    "trans": [
+      "名 旅行，旅途"
+    ],
+    "notation": "旅(たび)"
+  },
+  {
+    "name": "yozora",
+    "trans": [
+      "名 夜空"
+    ],
+    "notation": "夜空(よぞら)"
+  },
+  {
+    "name": "miageru",
+    "trans": [
+      "他动2 仰视，抬头看；尊重，敬佩"
+    ],
+    "notation": "見上(みあ)げる"
+  },
+  {
+    "name": "senzo",
+    "trans": [
+      "名 祖先"
+    ],
+    "notation": "先祖(せんぞ)"
+  },
+  {
+    "name": "nantou",
+    "trans": [
+      "名 东南"
+    ],
+    "notation": "南東(なんとう)"
+  },
+  {
+    "name": "hokusei",
+    "trans": [
+      "名 西北"
+    ],
+    "notation": "北西(ほくせい)"
+  },
+  {
+    "name": "hokutou",
+    "trans": [
+      "名 东北"
+    ],
+    "notation": "北東(ほくとう)"
+  },
+  {
+    "name": "nansei",
+    "trans": [
+      "名 西南"
+    ],
+    "notation": "南西(なんせい)"
+  },
+  {
+    "name": "tounan",
+    "trans": [
+      "名 东南"
+    ],
+    "notation": "東南(とうなん)"
+  },
+  {
+    "name": "tounan'ajia",
+    "trans": [
+      "名 东南亚"
+    ],
+    "notation": "東南(とうなん)アジア"
+  },
+  {
+    "name": "hougaku",
+    "trans": [
+      "名 方向，方位"
+    ],
+    "notation": "方角(ほうがく)"
+  },
+  {
+    "name": "oubosuru",
+    "trans": [
+      "自动3 报名，应征"
+    ],
+    "notation": "応募(おうぼ)する"
+  },
+  {
+    "name": "soshuu",
+    "trans": [
+      "名 苏州"
+    ],
+    "notation": "蘇州(そしゅう)"
+  },
+  {
+    "name": "benisu",
+    "trans": [
+      "名 威尼斯"
+    ],
+    "notation": "ベニス"
+  },
+  {
+    "name": "hokori",
+    "trans": [
+      "名 自豪，骄傲"
+    ],
+    "notation": "誇(ほこ)り"
+  },
+  {
+    "name": "horu",
+    "trans": [
+      "他动1 刻，雕刻"
+    ],
+    "notation": "彫(ほ)る"
+  },
+  {
+    "name": "imanimo",
+    "trans": [
+      "副 眼看，就要"
+    ],
+    "notation": "今(いま)にも"
+  },
+  {
+    "name": "tsukamaru",
+    "trans": [
+      "自动1 抓住；被逮捕"
+    ],
+    "notation": "捕(つか)まる"
+  },
+  {
+    "name": "juu",
+    "trans": [
+      "名 枪"
+    ],
+    "notation": "銃(じゅう)"
+  },
+  {
+    "name": "jisatsusuru",
+    "trans": [
+      "自动3 自杀"
+    ],
+    "notation": "自殺(じさつ)する"
+  },
+  {
+    "name": "kago",
+    "trans": [
+      "名 篮子，筐；笼子"
+    ],
+    "notation": "かご"
+  },
+  {
+    "name": "hei",
+    "trans": [
+      "名 围墙，院墙"
+    ],
+    "notation": "塀(へい)"
+  },
+  {
+    "name": "chiheisen",
+    "trans": [
+      "名 地平线"
+    ],
+    "notation": "地平線(ちへいせん)"
+  },
+  {
+    "name": "izumi",
+    "trans": [
+      "名 泉水；源泉"
+    ],
+    "notation": "泉(いずみ)"
+  },
+  {
+    "name": "seikaku",
+    "trans": [
+      "名·ナ形 正确，准确"
+    ],
+    "notation": "正確(せいかく)"
+  },
+  {
+    "name": "jinkoueisei",
+    "trans": [
+      "名 人造卫星"
+    ],
+    "notation": "人工衛星(じんこうえいせい)"
+  },
+  {
+    "name": "jinkou",
+    "trans": [
+      "名 人工，人造"
+    ],
+    "notation": "人工(じんこう)"
+  },
+  {
+    "name": "uchiage",
+    "trans": [
+      "名 发射；演出结束，比赛结束"
+    ],
+    "notation": "打(う)ち上(あ)げ"
+  },
+  {
+    "name": "hiatari",
+    "trans": [
+      "名 向阳处，阳光照射处"
+    ],
+    "notation": "日当(ひあ)たり"
+  },
+  {
+    "name": "ueru",
+    "trans": [
+      "他动2 种植"
+    ],
+    "notation": "植(う)える"
+  },
+  {
+    "name": "bengoshi",
+    "trans": [
+      "名 律师"
+    ],
+    "notation": "弁護士(べんごし)"
+  },
+  {
+    "name": "chuukanabe",
+    "trans": [
+      "名 中式炒锅"
+    ],
+    "notation": "中華鍋(ちゅうかなべ)"
+  },
+  {
+    "name": "konro",
+    "trans": [
+      "名 炉子，灶"
+    ],
+    "notation": "コンロ"
+  },
+  {
+    "name": "kakasu",
+    "trans": [
+      "他动1 缺少"
+    ],
+    "notation": "欠(か)かす"
+  },
+  {
+    "name": "joukamachi",
+    "trans": [
+      "名 （以城堡为中心发展起来的）城下町"
+    ],
+    "notation": "城下町(じょうかまち)"
+  },
+  {
+    "name": "shiro",
+    "trans": [
+      "名 城池，城堡"
+    ],
+    "notation": "城(しろ)"
+  },
+  {
+    "name": "shihou",
+    "trans": [
+      "名 四周，四面八方"
+    ],
+    "notation": "四方(しほう)"
+  },
+  {
+    "name": "enbun",
+    "trans": [
+      "名 盐分"
+    ],
+    "notation": "塩分(えんぶん)"
+  },
+  {
+    "name": "kondate",
+    "trans": [
+      "名 菜单，食谱"
+    ],
+    "notation": "献立(こんだて)"
+  },
+  {
+    "name": "kadan",
+    "trans": [
+      "名 花坛"
+    ],
+    "notation": "花壇(かだん)"
+  },
+  {
+    "name": "pinku",
+    "trans": [
+      "名 粉红色"
+    ],
+    "notation": "ピンク"
+  },
+  {
+    "name": "murasaki",
+    "trans": [
+      "名 紫色"
+    ],
+    "notation": "紫(むらさき)"
+  },
+  {
+    "name": "kifusuru",
+    "trans": [
+      "他动3 捐献，捐赠"
+    ],
+    "notation": "寄付(きふ)する"
+  },
+  {
+    "name": "saiwai",
+    "trans": [
+      "名·ナ形·副 幸福，幸运；幸亏，幸好"
+    ],
+    "notation": "幸(さいわ)い"
+  },
+  {
+    "name": "jojoni",
+    "trans": [
+      "副 渐渐，逐步"
+    ],
+    "notation": "徐々(じょじょ)に"
+  },
+  {
+    "name": "konkuuru",
+    "trans": [
+      "名 （表演、作文等的）竞赛，比赛"
+    ],
+    "notation": "コンクール"
+  },
+  {
+    "name": "nyuushousuru",
+    "trans": [
+      "自动3 获奖"
+    ],
+    "notation": "入賞(にゅうしょう)する"
+  },
+  {
+    "name": "benki",
+    "trans": [
+      "名 马桶，便器"
+    ],
+    "notation": "便器(べんき)"
+  },
+  {
+    "name": "sou",
+    "trans": [
+      "自动1 沿着，顺着；按照"
+    ],
+    "notation": "沿(そ)う"
+  },
+  {
+    "name": "yanagi",
+    "trans": [
+      "名 柳树"
+    ],
+    "notation": "柳(やなぎ)"
+  },
+  {
+    "name": "mori",
+    "trans": [
+      "名 森林"
+    ],
+    "notation": "森(もり)"
+  },
+  {
+    "name": "fudousangaisha",
+    "trans": [
+      "名 房地产公司"
+    ],
+    "notation": "不動産会社(ふどうさんがいしゃ)"
+  },
+  {
+    "name": "kougi",
+    "trans": [
+      "名·自他动3 抗议"
+    ],
+    "notation": "抗議(こうぎ)"
+  },
+  {
+    "name": "zoi",
+    "trans": [
+      "接尾 沿着……"
+    ],
+    "notation": "～沿(ぞ)い"
+  },
+  {
+    "name": "urikomi",
+    "trans": [
+      "名 推销，兜售"
+    ],
+    "notation": "売(う)り込(こ)み"
+  },
+  {
+    "name": "shoujiki",
+    "trans": [
+      "名·ナ形·副 老实，正直"
+    ],
+    "notation": "正直(しょうじき)"
+  },
+  {
+    "name": "hakushu",
+    "trans": [
+      "名 （中国的）白酒"
+    ],
+    "notation": "白酒(はくしゅ)"
+  },
+  {
+    "name": "beesu",
+    "trans": [
+      "名 基础，基本；基地；（棒球）垒"
+    ],
+    "notation": "ベース"
+  },
+  {
+    "name": "monotarinai",
+    "trans": [
+      "イ形 感到有欠缺的，不十分满意的；不够充分的，美中不足的"
+    ],
+    "notation": "物足(ものた)りない"
+  },
+  {
+    "name": "tou",
+    "trans": [
+      "接头 本……，这……；该……"
+    ],
+    "notation": "当(とう)～"
+  },
+  {
+    "name": "hei",
+    "trans": [
+      "接头 （自谦）敝……"
+    ],
+    "notation": "弊(へい)～"
+  },
+  {
+    "name": "socchoku",
+    "trans": [
+      "ナ形 坦率的，爽快的"
+    ],
+    "notation": "率直(そっちょく)"
+  },
+  {
+    "name": "deeta",
+    "trans": [
+      "名 数据，资料，材料"
+    ],
+    "notation": "データ"
+  },
+  {
+    "name": "kyoumibukai",
+    "trans": [
+      "イ形 很有意思的，耐人寻味的"
+    ],
+    "notation": "興味深(きょうみぶか)い"
+  },
+  {
+    "name": "urikire",
+    "trans": [
+      "名 售罄，销售一空"
+    ],
+    "notation": "売(う)り切(き)れ"
+  },
+  {
+    "name": "mottomo",
+    "trans": [
+      "接续·名·ナ形 不过，话虽如此；有道理，理所当然"
+    ],
+    "notation": "もっとも"
+  },
+  {
+    "name": "kagiri",
+    "trans": [
+      "名 限度；极限"
+    ],
+    "notation": "限(かぎ)り"
+  },
+  {
+    "name": "kyuureki",
+    "trans": [
+      "名 农历，阴历"
+    ],
+    "notation": "旧暦(きゅうれき)"
+  },
+  {
+    "name": "shinreki",
+    "trans": [
+      "名 公历，阳历"
+    ],
+    "notation": "新暦(しんれき)"
+  },
+  {
+    "name": "hatake",
+    "trans": [
+      "名 田地；专业领域"
+    ],
+    "notation": "畑(はたけ)"
+  },
+  {
+    "name": "shitsugyousha",
+    "trans": [
+      "名 失业者"
+    ],
+    "notation": "失業者(しつぎょうしゃ)"
+  },
+  {
+    "name": "sagyou",
+    "trans": [
+      "名·自动3 作业，操作，劳动"
+    ],
+    "notation": "作業(さぎょう)"
+  },
+  {
+    "name": "misu",
+    "trans": [
+      "名·自动3 失误，错误"
+    ],
+    "notation": "ミス"
+  },
+  {
+    "name": "koshou",
+    "trans": [
+      "名·自动3 故障"
+    ],
+    "notation": "故障(こしょう)"
+  },
+  {
+    "name": "shousha",
+    "trans": [
+      "名 敝公司；小公司"
+    ],
+    "notation": "小社(しょうしゃ)"
+  },
+  {
+    "name": "jouhou",
+    "trans": [
+      "名 信息，情报"
+    ],
+    "notation": "情報(じょうほう)"
+  },
+  {
+    "name": "ekorojii",
+    "trans": [
+      "名 生态学；环保"
+    ],
+    "notation": "エコロジー"
+  },
+  {
+    "name": "konseputo",
+    "trans": [
+      "名 （设计、企划的）理念，概念"
+    ],
+    "notation": "コンセプト"
+  },
+  {
+    "name": "sozai",
+    "trans": [
+      "名 素材；原材料"
+    ],
+    "notation": "素材(そざい)"
+  },
+  {
+    "name": "fude",
+    "trans": [
+      "名 笔，毛笔"
+    ],
+    "notation": "筆(ふで)"
+  },
+  {
+    "name": "okinimesu",
+    "trans": [
+      "连语 （尊敬语）中意，喜欢"
+    ],
+    "notation": "お気(き)に召(め)す"
+  },
+  {
+    "name": "hakkiri",
+    "trans": [
+      "副 清楚地，明确地"
+    ],
+    "notation": "はっきり"
+  },
+  {
+    "name": "saisensuru",
+    "trans": [
+      "自他动3 再次当选，连任"
+    ],
+    "notation": "再選(さいせん)する"
+  },
+  {
+    "name": "kajitsushu",
+    "trans": [
+      "名 果酒"
+    ],
+    "notation": "果実酒(かじつしゅ)"
+  },
+  {
+    "name": "kenkouinryou",
+    "trans": [
+      "名 保健饮料"
+    ],
+    "notation": "健康飲料(けんこういんりょう)"
+  },
+  {
+    "name": "kabocha",
+    "trans": [
+      "名 南瓜"
+    ],
+    "notation": "カボチャ"
+  },
+  {
+    "name": "yooguruto",
+    "trans": [
+      "名 酸奶"
+    ],
+    "notation": "ヨーグルト"
+  },
+  {
+    "name": "ranchi",
+    "trans": [
+      "名 午餐"
+    ],
+    "notation": "ランチ"
+  },
+  {
+    "name": "atsumari",
+    "trans": [
+      "名 集会，会合"
+    ],
+    "notation": "集(あつ)まり"
+  },
+  {
+    "name": "kiroku",
+    "trans": [
+      "名·他动3 记录，记载；（比赛的）成绩，纪录"
+    ],
+    "notation": "記録(きろく)"
+  },
+  {
+    "name": "keisaisuru",
+    "trans": [
+      "他动3 刊登，登载"
+    ],
+    "notation": "掲載(けいさい)する"
+  },
+  {
+    "name": "setsu",
+    "trans": [
+      "名 学说；见解"
+    ],
+    "notation": "説(せつ)"
+  },
+  {
+    "name": "shisutemu",
+    "trans": [
+      "名 系统"
+    ],
+    "notation": "システム"
+  },
+  {
+    "name": "jidouunten",
+    "trans": [
+      "名 自动驾驶"
+    ],
+    "notation": "自動運転(じどううんてん)"
+  },
+  {
+    "name": "zen",
+    "trans": [
+      "接头 前……，前任……"
+    ],
+    "notation": "前(ぜん)～"
+  },
+  {
+    "name": "haikei",
+    "trans": [
+      "名 （书信）敬启"
+    ],
+    "notation": "拝啓(はいけい)"
+  },
+  {
+    "name": "minasama",
+    "trans": [
+      "名 （郑重）诸位，各位"
+    ],
+    "notation": "皆様(みなさま)"
+  },
+  {
+    "name": "zonzuru",
+    "trans": [
+      "自动3 （自谦）想，认为；知道，认识"
+    ],
+    "notation": "存(ぞん)ずる"
+  },
+  {
+    "name": "shitsurei",
+    "trans": [
+      "名·ナ形·自动3 不礼貌；对不起；告辞"
+    ],
+    "notation": "失礼(しつれい)"
+  },
+  {
+    "name": "yurusu",
+    "trans": [
+      "他动1 允许，准许；原谅"
+    ],
+    "notation": "許(ゆる)す"
+  },
+  {
+    "name": "onsha",
+    "trans": [
+      "名 （面谈时称对方公司）贵公司"
+    ],
+    "notation": "御社(おんしゃ)"
+  },
+  {
+    "name": "shurui",
+    "trans": [
+      "名 酒类"
+    ],
+    "notation": "酒類(しゅるい)"
+  },
+  {
+    "name": "hanbairuuto",
+    "trans": [
+      "名 销售渠道"
+    ],
+    "notation": "販売(はんばい)ルート"
+  },
+  {
+    "name": "gojitsu",
+    "trans": [
+      "名 改日，日后"
+    ],
+    "notation": "後日(ごじつ)"
+  },
+  {
+    "name": "ori",
+    "trans": [
+      "名 时候，时机"
+    ],
+    "notation": "折(おり)"
+  },
+  {
+    "name": "katte",
+    "trans": [
+      "名·ナ形 任意，随便"
+    ],
+    "notation": "勝手(かって)"
+  },
+  {
+    "name": "keigu",
+    "trans": [
+      "名 （书信用语）谨启，敬上"
+    ],
+    "notation": "敬具(けいぐ)"
+  },
+  {
+    "name": "seikyuusuru",
+    "trans": [
+      "他动3 请求，要求"
+    ],
+    "notation": "請求(せいきゅう)する"
+  },
+  {
+    "name": "makotoni",
+    "trans": [
+      "副 实在，真，衷心"
+    ],
+    "notation": "まことに"
+  },
+  {
+    "name": "soufusuru",
+    "trans": [
+      "他动3 发送，寄送"
+    ],
+    "notation": "送付(そうふ)する"
+  },
+  {
+    "name": "nao",
+    "trans": [
+      "接续·副 另外，此外；仍然，还；更加"
+    ],
+    "notation": "なお"
+  },
+  {
+    "name": "fumei",
+    "trans": [
+      "名·ナ形 不明，不清楚；无才，无能"
+    ],
+    "notation": "不明(ふめい)"
+  },
+  {
+    "name": "kigaru",
+    "trans": [
+      "ナ形 爽快的，轻松愉快的"
+    ],
+    "notation": "気軽(きがる)"
+  },
+  {
+    "name": "toiawaseru",
+    "trans": [
+      "他动2 打听，询问"
+    ],
+    "notation": "問(と)い合(あ)わせる"
+  },
+  {
+    "name": "shinshunnokou",
+    "trans": [
+      "连语 （书信）时值新春"
+    ],
+    "notation": "新春(しんしゅん)の候(こう)"
+  },
+  {
+    "name": "omenikakaru",
+    "trans": [
+      "连语 （自谦）见到（您），拜见"
+    ],
+    "notation": "お目(め)にかかる"
+  },
+  {
+    "name": "nokou",
+    "trans": [
+      "接尾 （书信的时令问候）……时节"
+    ],
+    "notation": "～の候(こう)"
+  },
+  {
+    "name": "on",
+    "trans": [
+      "接头 （表示尊敬、郑重）贵……，您的……"
+    ],
+    "notation": "御(おん)～"
+  },
+  {
+    "name": "kichijitsu",
+    "trans": [
+      "名 吉日，好日子"
+    ],
+    "notation": "吉日(きちじつ)"
+  },
+  {
+    "name": "gantan",
+    "trans": [
+      "名 元旦"
+    ],
+    "notation": "元旦(がんたん)"
+  },
+  {
+    "name": "onchuu",
+    "trans": [
+      "名 （书信）公启，收启"
+    ],
+    "notation": "御中(おんちゅう)"
+  },
+  {
+    "name": "wakaba",
+    "trans": [
+      "名 嫩叶，新叶"
+    ],
+    "notation": "若葉(わかば)"
+  },
+  {
+    "name": "shundan",
+    "trans": [
+      "名 春暖，春天的和暖"
+    ],
+    "notation": "春暖(しゅんだん)"
+  },
+  {
+    "name": "aoba",
+    "trans": [
+      "名 绿叶，青翠的树叶"
+    ],
+    "notation": "青葉(あおば)"
+  },
+  {
+    "name": "ryoufuu",
+    "trans": [
+      "名 凉风"
+    ],
+    "notation": "涼風(りょうふう)"
+  },
+  {
+    "name": "gojiai",
+    "trans": [
+      "名 （书信）保重身体"
+    ],
+    "notation": "ご自愛(じあい)"
+  },
+  {
+    "name": "issou",
+    "trans": [
+      "副 更加，越发"
+    ],
+    "notation": "一層(いっそう)"
+  },
+  {
+    "name": "shime",
+    "trans": [
+      "名 （写在信封封口处）封，缄"
+    ],
+    "notation": "〆(しめ)"
+  },
+  {
+    "name": "iin",
+    "trans": [
+      "名 委员"
+    ],
+    "notation": "委員(いいん)"
+  },
+  {
+    "name": "mokugekisha",
+    "trans": [
+      "名 目击者"
+    ],
+    "notation": "目撃者(もくげきしゃ)"
+  },
+  {
+    "name": "kenkyuujo",
+    "trans": [
+      "名 研究所"
+    ],
+    "notation": "研究所(けんきゅうじょ)"
+  },
+  {
+    "name": "shinka",
+    "trans": [
+      "名·自动3 进化；进步"
+    ],
+    "notation": "進化(しんか)"
+  },
+  {
+    "name": "kisha",
+    "trans": [
+      "名 （书信中称对方公司）贵公司"
+    ],
+    "notation": "貴社(きしゃ)"
+  },
+  {
+    "name": "onkou",
+    "trans": [
+      "名 （面谈时称对方银行）贵行"
+    ],
+    "notation": "御行(おんこう)"
+  },
+  {
+    "name": "kikou",
+    "trans": [
+      "名 （书信中称对方银行）贵行"
+    ],
+    "notation": "貴行(きこう)"
+  },
+  {
+    "name": "kikou",
+    "trans": [
+      "名 （书信中称对方学校）贵校"
+    ],
+    "notation": "貴校(きこう)"
+  },
+  {
+    "name": "tousha",
+    "trans": [
+      "名 本公司；该公司"
+    ],
+    "notation": "当社(とうしゃ)"
+  },
+  {
+    "name": "seikyuusho",
+    "trans": [
+      "名 账单，付款通知单"
+    ],
+    "notation": "請求書(せいきゅうしょ)"
+  },
+  {
+    "name": "myougonichi",
+    "trans": [
+      "名 后天"
+    ],
+    "notation": "明後日(みょうごにち)"
+  },
+  {
+    "name": "pikapika",
+    "trans": [
+      "副·自动3 闪闪发光"
+    ],
+    "notation": "ぴかぴか"
+  },
+  {
+    "name": "tenjihin",
+    "trans": [
+      "名 展品"
+    ],
+    "notation": "展示品(てんじひん)"
+  },
+  {
+    "name": "setsu",
+    "trans": [
+      "名 季节，节气；时候；贞节，节操"
+    ],
+    "notation": "節(せつ)"
+  },
+  {
+    "name": "kyoushuku",
+    "trans": [
+      "名·自动3 惶恐；不好意思"
+    ],
+    "notation": "恐縮(きょうしゅく)"
+  },
+  {
+    "name": "chuushoku",
+    "trans": [
+      "名 午饭"
+    ],
+    "notation": "昼食(ちゅうしょく)"
+  },
+  {
+    "name": "gappeisuru",
+    "trans": [
+      "自他动3 合并"
+    ],
+    "notation": "合併(がっぺい)する"
+  },
+  {
+    "name": "geemusentaa",
+    "trans": [
+      "名 游戏厅，电玩城"
+    ],
+    "notation": "ゲームセンター"
+  },
+  {
+    "name": "kauntaa",
+    "trans": [
+      "名 柜台；服务台"
+    ],
+    "notation": "カウンター"
+  },
+  {
+    "name": "omenikakeru",
+    "trans": [
+      "连语 （自谦）给您看，出示"
+    ],
+    "notation": "お目(め)にかける"
+  },
+  {
+    "name": "dono",
+    "trans": [
+      "接尾 （书信、证书等，接在姓名、职务后）……先生/女士，……台启"
+    ],
+    "notation": "～殿(どの)"
+  },
+  {
+    "name": "ate",
+    "trans": [
+      "接尾 寄给……，致……"
+    ],
+    "notation": "～宛(あ)て"
+  },
+  {
+    "name": "koeru",
+    "trans": [
+      "自动2 超出，超过"
+    ],
+    "notation": "超(こ)える"
+  },
+  {
+    "name": "memosuru",
+    "trans": [
+      "他动3 笔记；做笔记"
+    ],
+    "notation": "メモする"
+  },
+  {
+    "name": "kouji",
+    "trans": [
+      "名 施工，工程"
+    ],
+    "notation": "工事(こうじ)"
+  },
+  {
+    "name": "untenmenkyo",
+    "trans": [
+      "名 驾照，驾驶证"
+    ],
+    "notation": "運転免許(うんてんめんきょ)"
+  },
+  {
+    "name": "hanabi",
+    "trans": [
+      "名 烟花，焰火"
+    ],
+    "notation": "花火(はなび)"
+  },
+  {
+    "name": "isshun",
+    "trans": [
+      "名 一瞬间，一刹那"
+    ],
+    "notation": "一瞬(いっしゅん)"
+  },
+  {
+    "name": "kaki",
+    "trans": [
+      "名 下述，下列"
+    ],
+    "notation": "下記(かき)"
+  },
+  {
+    "name": "shishuu",
+    "trans": [
+      "名 诗集"
+    ],
+    "notation": "詩集(ししゅう)"
+  },
+  {
+    "name": "kansou",
+    "trans": [
+      "名 感想，读后感"
+    ],
+    "notation": "感想(かんそう)"
+  },
+  {
+    "name": "koubaikeikou",
+    "trans": [
+      "名 购买倾向"
+    ],
+    "notation": "購買傾向(こうばいけいこう)"
+  },
+  {
+    "name": "saido",
+    "trans": [
+      "副 再次，第二次"
+    ],
+    "notation": "再度(さいど)"
+  },
+  {
+    "name": "kakariin",
+    "trans": [
+      "名 工作人员，办事员"
+    ],
+    "notation": "係員(かかりいん)"
+  },
+  {
+    "name": "ryoushou",
+    "trans": [
+      "名·他动3 知悉，了解；同意；谅解"
+    ],
+    "notation": "了承(りょうしょう)"
+  },
+  {
+    "name": "negau",
+    "trans": [
+      "他动1 请求；希望"
+    ],
+    "notation": "願(ねが)う"
+  },
+  {
+    "name": "attoiuma",
+    "trans": [
+      "连语 转眼之间，一眨眼的工夫"
+    ],
+    "notation": "あっという間(ま)"
+  },
+  {
+    "name": "kureemu",
+    "trans": [
+      "名 不平，不满；索赔"
+    ],
+    "notation": "クレーム"
+  },
+  {
+    "name": "hibi",
+    "trans": [
+      "名 裂缝，裂纹；皲裂"
+    ],
+    "notation": "ひび"
+  },
+  {
+    "name": "ikari",
+    "trans": [
+      "名 愤怒，生气"
+    ],
+    "notation": "怒(いか)り"
+  },
+  {
+    "name": "nantoka",
+    "trans": [
+      "副 想办法，设法"
+    ],
+    "notation": "何(なん)とか"
+  },
+  {
+    "name": "kankan",
+    "trans": [
+      "副 （阳光、火焰）强烈；大发雷霆"
+    ],
+    "notation": "かんかん"
+  },
+  {
+    "name": "owabi",
+    "trans": [
+      "名·自动3 道歉"
+    ],
+    "notation": "お詫(わ)び"
+  },
+  {
+    "name": "wazawaza",
+    "trans": [
+      "副 特地，特意；故意地"
+    ],
+    "notation": "わざわざ"
+  },
+  {
+    "name": "douittakoto",
+    "trans": [
+      "连语 怎么回事，什么样的事"
+    ],
+    "notation": "どういったこと"
+  },
+  {
+    "name": "hibigahairu",
+    "trans": [
+      "连语 出现裂痕，产生裂缝"
+    ],
+    "notation": "ひびが入(はい)る"
+  },
+  {
+    "name": "chuu",
+    "trans": [
+      "接尾 （某状态）正在……中；……之中，在……期间"
+    ],
+    "notation": "～中(ちゅう)"
+  },
+  {
+    "name": "shidai",
+    "trans": [
+      "接尾 一……就……；取决于……"
+    ],
+    "notation": "～次第(しだい)"
+  },
+  {
+    "name": "daikin",
+    "trans": [
+      "名 价款，货款"
+    ],
+    "notation": "代金(だいきん)"
+  },
+  {
+    "name": "motodoori",
+    "trans": [
+      "名 恢复原样，照原来那样"
+    ],
+    "notation": "元通(もとどお)り"
+  },
+  {
+    "name": "shirase",
+    "trans": [
+      "名 通知，告知"
+    ],
+    "notation": "知(し)らせ"
+  },
+  {
+    "name": "shihei",
+    "trans": [
+      "名 纸币，钞票"
+    ],
+    "notation": "紙幣(しへい)"
+  },
+  {
+    "name": "kouka",
+    "trans": [
+      "名·ナ形 高价，大价钱"
+    ],
+    "notation": "高価(こうか)"
+  },
+  {
+    "name": "setonaikai",
+    "trans": [
+      "名 （日本本州、四国、九州之间的）濑户内海"
+    ],
+    "notation": "瀬戸内海(せとないかい)"
+  },
+  {
+    "name": "youshu",
+    "trans": [
+      "名 洋酒"
+    ],
+    "notation": "洋酒(ようしゅ)"
+  },
+  {
+    "name": "toomawarisuru",
+    "trans": [
+      "自动3·ナ形 绕远，绕路"
+    ],
+    "notation": "遠回(とおまわ)りする"
+  },
+  {
+    "name": "hone",
+    "trans": [
+      "名 骨头；（伞等的）骨架"
+    ],
+    "notation": "骨(ほね)"
+  },
+  {
+    "name": "nayamu",
+    "trans": [
+      "自动1 烦恼"
+    ],
+    "notation": "悩(なや)む"
+  },
+  {
+    "name": "kata",
+    "trans": [
+      "名 肩膀"
+    ],
+    "notation": "肩(かた)"
+  },
+  {
+    "name": "masuku",
+    "trans": [
+      "名 面具；口罩"
+    ],
+    "notation": "マスク"
+  },
+  {
+    "name": "zekkousuru",
+    "trans": [
+      "自动3 绝交，断绝来往"
+    ],
+    "notation": "絶交(ぜっこう)する"
+  },
+  {
+    "name": "hanseisuru",
+    "trans": [
+      "他动3 反省，自我检查"
+    ],
+    "notation": "反省(はんせい)する"
+  },
+  {
+    "name": "kanryousuru",
+    "trans": [
+      "自他动3 完结，完毕"
+    ],
+    "notation": "完了(かんりょう)する"
+  },
+  {
+    "name": "ryuunensuru",
+    "trans": [
+      "自动3 留级"
+    ],
+    "notation": "留年(りゅうねん)する"
+  },
+  {
+    "name": "ryouji",
+    "trans": [
+      "名 领事"
+    ],
+    "notation": "領事(りょうじ)"
+  },
+  {
+    "name": "ishi",
+    "trans": [
+      "名 石头"
+    ],
+    "notation": "石(いし)"
+  },
+  {
+    "name": "akikan",
+    "trans": [
+      "名 空罐，空易拉罐"
+    ],
+    "notation": "空(あ)き缶(かん)"
+  },
+  {
+    "name": "hizashi",
+    "trans": [
+      "名 阳光，阳光照射"
+    ],
+    "notation": "日差(ひざ)し"
+  },
+  {
+    "name": "teritsukeru",
+    "trans": [
+      "自动2 （太阳）暴晒，火辣辣地照射"
+    ],
+    "notation": "照(て)りつける"
+  },
+  {
+    "name": "wazato",
+    "trans": [
+      "副 故意，有意"
+    ],
+    "notation": "わざと"
+  },
+  {
+    "name": "ijiwaru",
+    "trans": [
+      "名·ナ形 心眼坏；刁难，捉弄"
+    ],
+    "notation": "意地悪(いじわる)"
+  },
+  {
+    "name": "yarinaosu",
+    "trans": [
+      "他动1 重做"
+    ],
+    "notation": "やり直(なお)す"
+  },
+  {
+    "name": "shiageru",
+    "trans": [
+      "他动2 做完，完成"
+    ],
+    "notation": "仕上(しあ)げる"
+  },
+  {
+    "name": "suidousui",
+    "trans": [
+      "名 自来水"
+    ],
+    "notation": "水道水(すいどうすい)"
+  },
+  {
+    "name": "daimeishi",
+    "trans": [
+      "名 代名词；（语法）代词"
+    ],
+    "notation": "代名詞(だいめいし)"
+  },
+  {
+    "name": "kabi",
+    "trans": [
+      "名 霉，霉菌"
+    ],
+    "notation": "かび"
+  },
+  {
+    "name": "kujou",
+    "trans": [
+      "名 牢骚，抱怨；请求，要求"
+    ],
+    "notation": "苦情(くじょう)"
+  },
+  {
+    "name": "suidoukyoku",
+    "trans": [
+      "名 自来水局"
+    ],
+    "notation": "水道局(すいどうきょく)"
+  },
+  {
+    "name": "jousuiki",
+    "trans": [
+      "名 净水器"
+    ],
+    "notation": "浄水器(じょうすいき)"
+  },
+  {
+    "name": "tokoroga",
+    "trans": [
+      "接续 可是，然而"
+    ],
+    "notation": "ところが"
+  },
+  {
+    "name": "tochou",
+    "trans": [
+      "名 东京都政府（大楼）"
+    ],
+    "notation": "都庁(とちょう)"
+  },
+  {
+    "name": "oote",
+    "trans": [
+      "名 大企业，大公司"
+    ],
+    "notation": "大手(おおて)"
+  },
+  {
+    "name": "inryoumeekaa",
+    "trans": [
+      "名 饮料厂家"
+    ],
+    "notation": "飲料(いんりょう)メーカー"
+  },
+  {
+    "name": "mineraruwootaa",
+    "trans": [
+      "名 矿泉水"
+    ],
+    "notation": "ミネラルウォーター"
+  },
+  {
+    "name": "to",
+    "trans": [
+      "名 都，首都"
+    ],
+    "notation": "都(と)"
+  },
+  {
+    "name": "genzairyou",
+    "trans": [
+      "名 原材料"
+    ],
+    "notation": "原材料(げんざいりょう)"
+  },
+  {
+    "name": "tonai",
+    "trans": [
+      "名 整个东京都，东京都中心区"
+    ],
+    "notation": "都内(とない)"
+  },
+  {
+    "name": "jousuijou",
+    "trans": [
+      "名 净水厂"
+    ],
+    "notation": "浄水場(じょうすいじょう)"
+  },
+  {
+    "name": "shorisuru",
+    "trans": [
+      "他动3 处理，处置"
+    ],
+    "notation": "処理(しょり)する"
+  },
+  {
+    "name": "tsumeru",
+    "trans": [
+      "他动2 填，塞；挤紧"
+    ],
+    "notation": "詰(つ)める"
+  },
+  {
+    "name": "chosuichi",
+    "trans": [
+      "名 蓄水池"
+    ],
+    "notation": "貯水池(ちょすいち)"
+  },
+  {
+    "name": "kasen",
+    "trans": [
+      "名 河川"
+    ],
+    "notation": "河川(かせん)"
+  },
+  {
+    "name": "suishitsu",
+    "trans": [
+      "名 水质"
+    ],
+    "notation": "水質(すいしつ)"
+  },
+  {
+    "name": "jousuishorishisetsu",
+    "trans": [
+      "名 净水处理设施"
+    ],
+    "notation": "浄水処理施設(じょうすいしょりしせつ)"
+  },
+  {
+    "name": "ozon",
+    "trans": [
+      "名 臭氧"
+    ],
+    "notation": "オゾン"
+  },
+  {
+    "name": "kasseitan",
+    "trans": [
+      "名 活性炭"
+    ],
+    "notation": "活性炭(かっせいたん)"
+  },
+  {
+    "name": "biseibutsu",
+    "trans": [
+      "名 微生物"
+    ],
+    "notation": "微生物(びせいぶつ)"
+  },
+  {
+    "name": "torinozoku",
+    "trans": [
+      "他动1 除掉，去掉；拆掉"
+    ],
+    "notation": "取(と)り除(のぞ)く"
+  },
+  {
+    "name": "chosuisou",
+    "trans": [
+      "名 蓄水槽，水箱"
+    ],
+    "notation": "貯水槽(ちょすいそう)"
+  },
+  {
+    "name": "suidoukan",
+    "trans": [
+      "名 自来水管"
+    ],
+    "notation": "水道管(すいどうかん)"
+  },
+  {
+    "name": "taisaku",
+    "trans": [
+      "名 对策"
+    ],
+    "notation": "対策(たいさく)"
+  },
+  {
+    "name": "tomonau",
+    "trans": [
+      "自他动1 伴随；随着；带领"
+    ],
+    "notation": "伴(ともな)う"
+  },
+  {
+    "name": "suigen",
+    "trans": [
+      "名 水源"
+    ],
+    "notation": "水源(すいげん)"
+  },
+  {
+    "name": "jimen",
+    "trans": [
+      "名 地面，地上；土地"
+    ],
+    "notation": "地面(じめん)"
+  },
+  {
+    "name": "ochiba",
+    "trans": [
+      "名 落叶"
+    ],
+    "notation": "落(お)ち葉(ば)"
+  },
+  {
+    "name": "tsuukasuru",
+    "trans": [
+      "自动3 通过，经过"
+    ],
+    "notation": "通過(つうか)する"
+  },
+  {
+    "name": "tsuchi",
+    "trans": [
+      "名 土，土壤；土地"
+    ],
+    "notation": "土(つち)"
+  },
+  {
+    "name": "shimikomu",
+    "trans": [
+      "自动1 渗；渗入；铭刻（于心）"
+    ],
+    "notation": "染(し)み込(こ)む"
+  },
+  {
+    "name": "dosha",
+    "trans": [
+      "名 沙土"
+    ],
+    "notation": "土砂(どしゃ)"
+  },
+  {
+    "name": "kusai",
+    "trans": [
+      "接尾 有……的味道；给人某种感觉"
+    ],
+    "notation": "～臭(くさ)い"
+  },
+  {
+    "name": "zutsu",
+    "trans": [
+      "接尾 （分配）各……；（数量）每次……"
+    ],
+    "notation": "～ずつ"
+  },
+  {
+    "name": "shichousha",
+    "trans": [
+      "名 观众，收看者"
+    ],
+    "notation": "視聴者(しちょうしゃ)"
+  },
+  {
+    "name": "jiten",
+    "trans": [
+      "名 词典"
+    ],
+    "notation": "辞典(じてん)"
+  },
+  {
+    "name": "mudan",
+    "trans": [
+      "名 无故，擅自，私自"
+    ],
+    "notation": "無断(むだん)"
+  },
+  {
+    "name": "ten",
+    "trans": [
+      "名 天，天空；上天；天国"
+    ],
+    "notation": "天(てん)"
+  },
+  {
+    "name": "chi",
+    "trans": [
+      "名 地，大地；地方，土地"
+    ],
+    "notation": "地(ち)"
+  },
+  {
+    "name": "gikai",
+    "trans": [
+      "名 议会，国会"
+    ],
+    "notation": "議会(ぎかい)"
+  },
+  {
+    "name": "houan",
+    "trans": [
+      "名 法案，法律草案"
+    ],
+    "notation": "法案(ほうあん)"
+  },
+  {
+    "name": "yosan'an",
+    "trans": [
+      "名 预算案"
+    ],
+    "notation": "予算案(よさんあん)"
+  },
+  {
+    "name": "kaketsusuru",
+    "trans": [
+      "他动3 通过"
+    ],
+    "notation": "可決(かけつ)する"
+  },
+  {
+    "name": "ryokuka",
+    "trans": [
+      "名·自他动3 绿化"
+    ],
+    "notation": "緑化(りょくか)"
+  },
+  {
+    "name": "reisen",
+    "trans": [
+      "名 冷战"
+    ],
+    "notation": "冷戦(れいせん)"
+  },
+  {
+    "name": "shuuketsu",
+    "trans": [
+      "名·自他动3 终结，结束"
+    ],
+    "notation": "終結(しゅうけつ)"
+  },
+  {
+    "name": "kyouchousuru",
+    "trans": [
+      "他动3 强调"
+    ],
+    "notation": "強調(きょうちょう)する"
+  },
+  {
+    "name": "dentou",
+    "trans": [
+      "名 电灯"
+    ],
+    "notation": "電灯(でんとう)"
+  },
+  {
+    "name": "hata",
+    "trans": [
+      "名 旗帜"
+    ],
+    "notation": "旗(はた)"
+  },
+  {
+    "name": "sekinin",
+    "trans": [
+      "名 责任"
+    ],
+    "notation": "責任(せきにん)"
+  },
+  {
+    "name": "kakkoku",
+    "trans": [
+      "名 各国"
+    ],
+    "notation": "各国(かっこく)"
+  },
+  {
+    "name": "funsou",
+    "trans": [
+      "名·自动3 纷争，纠纷"
+    ],
+    "notation": "紛争(ふんそう)"
+  },
+  {
+    "name": "mezasu",
+    "trans": [
+      "他动1 以……为目标"
+    ],
+    "notation": "目指(めざ)す"
+  },
+  {
+    "name": "kikan",
+    "trans": [
+      "名 机关，机构"
+    ],
+    "notation": "機関(きかん)"
+  },
+  {
+    "name": "gensoku",
+    "trans": [
+      "名 原则"
+    ],
+    "notation": "原則(げんそく)"
+  },
+  {
+    "name": "mainasu",
+    "trans": [
+      "名·他动3 负面，不利；减号，负数；减去"
+    ],
+    "notation": "マイナス"
+  },
+  {
+    "name": "fubuki",
+    "trans": [
+      "名 暴风雪"
+    ],
+    "notation": "吹雪(ふぶき)"
+  },
+  {
+    "name": "kansoku",
+    "trans": [
+      "名·他动3 观测；观察"
+    ],
+    "notation": "観測(かんそく)"
+  },
+  {
+    "name": "keizokusuru",
+    "trans": [
+      "自他动3 继续，连续"
+    ],
+    "notation": "継続(けいぞく)する"
+  },
+  {
+    "name": "genryou",
+    "trans": [
+      "名 原料"
+    ],
+    "notation": "原料(げんりょう)"
+  },
+  {
+    "name": "tetsu",
+    "trans": [
+      "名 铁"
+    ],
+    "notation": "鉄(てつ)"
+  },
+  {
+    "name": "tekkouseki",
+    "trans": [
+      "名 铁矿石"
+    ],
+    "notation": "鉄鉱石(てっこうせき)"
+  },
+  {
+    "name": "tayoru",
+    "trans": [
+      "自动1 依靠，依赖"
+    ],
+    "notation": "頼(たよ)る"
+  },
+  {
+    "name": "tetsugaku",
+    "trans": [
+      "名 哲学；人生观，世界观"
+    ],
+    "notation": "哲学(てつがく)"
+  },
+  {
+    "name": "daiku",
+    "trans": [
+      "名 木匠；木工活儿"
+    ],
+    "notation": "大工(だいく)"
+  },
+  {
+    "name": "nusumi",
+    "trans": [
+      "名 偷盗，偷窃"
+    ],
+    "notation": "盗(ぬす)み"
+  },
+  {
+    "name": "nasakenai",
+    "trans": [
+      "イ形 可悲的，可怜的；没出息的，丢人的"
+    ],
+    "notation": "情(なさ)けない"
+  },
+  {
+    "name": "ishi",
+    "trans": [
+      "名 医生，大夫"
+    ],
+    "notation": "医師(いし)"
+  },
+  {
+    "name": "sewawosuru",
+    "trans": [
+      "连语 照顾，照料"
+    ],
+    "notation": "世話(せわ)をする"
+  },
+  {
+    "name": "kasei",
+    "trans": [
+      "名 火星"
+    ],
+    "notation": "火星(かせい)"
+  },
+  {
+    "name": "akiraka",
+    "trans": [
+      "ナ形 明显的，清楚的，显然的"
+    ],
+    "notation": "明(あき)らか"
+  },
+  {
+    "name": "rikuchi",
+    "trans": [
+      "名 陆地"
+    ],
+    "notation": "陸地(りくち)"
+  },
+  {
+    "name": "youyaku",
+    "trans": [
+      "副 渐渐；终于，好不容易"
+    ],
+    "notation": "ようやく"
+  },
+  {
+    "name": "mitomeru",
+    "trans": [
+      "他动2 承认；认可，准许；看到，断定"
+    ],
+    "notation": "認(みと)める"
+  },
+  {
+    "name": "fukkyuusuru",
+    "trans": [
+      "自他动3 复原，修复"
+    ],
+    "notation": "復旧(ふっきゅう)する"
+  },
+  {
+    "name": "nyuugakukin",
+    "trans": [
+      "名 入学金"
+    ],
+    "notation": "入学金(にゅうがくきん)"
+  },
+  {
+    "name": "jugyouryou",
+    "trans": [
+      "名 学费"
+    ],
+    "notation": "授業料(じゅぎょうりょう)"
+  },
+  {
+    "name": "moushikomiyoushi",
+    "trans": [
+      "名 申请表，报名表"
+    ],
+    "notation": "申(もう)し込(こ)み用紙(ようし)"
+  },
+  {
+    "name": "shimei",
+    "trans": [
+      "名 姓名"
+    ],
+    "notation": "氏名(しめい)"
+  },
+  {
+    "name": "seinengappi",
+    "trans": [
+      "名 出生年月日"
+    ],
+    "notation": "生年月日(せいねんがっぴ)"
+  },
+  {
+    "name": "kinyuusuru",
+    "trans": [
+      "他动3 记上，填写，写上"
+    ],
+    "notation": "記入(きにゅう)する"
+  },
+  {
+    "name": "shisan",
+    "trans": [
+      "名 资产，财产"
+    ],
+    "notation": "資産(しさん)"
+  },
+  {
+    "name": "tonneru",
+    "trans": [
+      "名 隧道"
+    ],
+    "notation": "トンネル"
+  },
+  {
+    "name": "mawarimichi",
+    "trans": [
+      "名·自动3 绕道，绕远"
+    ],
+    "notation": "回(まわ)り道(みち)"
+  },
+  {
+    "name": "tsuugaku",
+    "trans": [
+      "名·自动3 上下学"
+    ],
+    "notation": "通学(つうがく)"
+  },
+  {
+    "name": "tanshukusuru",
+    "trans": [
+      "他动3 缩短，缩减"
+    ],
+    "notation": "短縮(たんしゅく)する"
+  },
+  {
+    "name": "shokuseikatsu",
+    "trans": [
+      "名 饮食生活，饮食习惯"
+    ],
+    "notation": "食生活(しょくせいかつ)"
+  },
+  {
+    "name": "shokuryou",
+    "trans": [
+      "名 粮食"
+    ],
+    "notation": "食糧(しょくりょう)"
+  },
+  {
+    "name": "gen'yu",
+    "trans": [
+      "名 原油"
+    ],
+    "notation": "原油(げんゆ)"
+  },
+  {
+    "name": "kakaku",
+    "trans": [
+      "名 价格"
+    ],
+    "notation": "価格(かかく)"
+  },
+  {
+    "name": "sapurimento",
+    "trans": [
+      "名 营养补品；增刊；附录"
+    ],
+    "notation": "サプリメント"
+  },
+  {
+    "name": "dairekutomeeru",
+    "trans": [
+      "名 广告邮件，直邮广告"
+    ],
+    "notation": "ダイレクトメール"
+  },
+  {
+    "name": "enujiioo",
+    "trans": [
+      "名 非政府组织，民间公益团体"
+    ],
+    "notation": "NGO"
+  },
+  {
+    "name": "matsubayashi",
+    "trans": [
+      "名 松林"
+    ],
+    "notation": "松林(まつばやし)"
+  },
+  {
+    "name": "borantia",
+    "trans": [
+      "名 志愿者"
+    ],
+    "notation": "ボランティア"
+  },
+  {
+    "name": "kokusaikouryuu",
+    "trans": [
+      "名 国际交流"
+    ],
+    "notation": "国際交流(こくさいこうりゅう)"
+  },
+  {
+    "name": "keijidousha",
+    "trans": [
+      "名 （日本的）轻型汽车"
+    ],
+    "notation": "軽自動車(けいじどうしゃ)"
+  },
+  {
+    "name": "minaoshi",
+    "trans": [
+      "名 重新审视，修改"
+    ],
+    "notation": "見直(みなお)し"
+  },
+  {
+    "name": "jigyou",
+    "trans": [
+      "名 事业；（公司的）业务，项目"
+    ],
+    "notation": "事業(じぎょう)"
+  },
+  {
+    "name": "shi",
+    "trans": [
+      "名 （行政区划）市"
+    ],
+    "notation": "市(し)"
+  },
+  {
+    "name": "hi",
+    "trans": [
+      "名 灯，灯光"
+    ],
+    "notation": "灯(ひ)"
+  },
+  {
+    "name": "kangaegoto",
+    "trans": [
+      "名 想事情，思考；心事"
+    ],
+    "notation": "考(かんが)え事(ごと)"
+  },
+  {
+    "name": "kaiyakusuru",
+    "trans": [
+      "他动3 解约，解除合同"
+    ],
+    "notation": "解約(かいやく)する"
+  },
+  {
+    "name": "kujikeru",
+    "trans": [
+      "自动2 气馁，灰心；扭伤"
+    ],
+    "notation": "くじける"
+  },
+  {
+    "name": "kotowaza",
+    "trans": [
+      "名 谚语"
+    ],
+    "notation": "ことわざ"
+  },
+  {
+    "name": "keshiki",
+    "trans": [
+      "名 景色"
+    ],
+    "notation": "景色(けしき)"
+  },
+  {
+    "name": "shonbori",
+    "trans": [
+      "副·自动3 无精打采，垂头丧气"
+    ],
+    "notation": "しょんぼり"
+  },
+  {
+    "name": "imeejikyarakutaa",
+    "trans": [
+      "名 形象代言人，品牌吉祥物"
+    ],
+    "notation": "イメージキャラクター"
+  },
+  {
+    "name": "darake",
+    "trans": [
+      "接尾 满是……，净是……"
+    ],
+    "notation": "～だらけ"
+  },
+  {
+    "name": "nanakorobiyaoki",
+    "trans": [
+      "连语 百折不挠，屡败屡战"
+    ],
+    "notation": "七転(ななころ)び八起(やお)き"
+  },
+  {
+    "name": "henniomou",
+    "trans": [
+      "连语 觉得奇怪"
+    ],
+    "notation": "変(へん)に思(おも)う"
+  },
+  {
+    "name": "arigatou",
+    "trans": [
+      "寒暄 谢谢"
+    ],
+    "notation": "ありがとう"
+  },
+  {
+    "name": "yunomi",
+    "trans": [
+      "名 （喝茶的）茶杯"
+    ],
+    "notation": "湯飲(ゆの)み"
+  },
+  {
+    "name": "shinpaigoto",
+    "trans": [
+      "名 担心的事，操心的事"
+    ],
+    "notation": "心配事(しんぱいごと)"
+  },
+  {
+    "name": "hiku",
+    "trans": [
+      "他动1 （车）撞，轧"
+    ],
+    "notation": "ひく"
+  },
+  {
+    "name": "gussuri",
+    "trans": [
+      "副 酣睡，熟睡"
+    ],
+    "notation": "ぐっすり"
+  },
+  {
+    "name": "ichidanto",
+    "trans": [
+      "副 更加，愈发，格外"
+    ],
+    "notation": "一段(いちだん)と"
+  },
+  {
+    "name": "shouko",
+    "trans": [
+      "名 证据，事实根据"
+    ],
+    "notation": "証拠(しょうこ)"
+  },
+  {
+    "name": "saitensuru",
+    "trans": [
+      "他动3 评分，判分"
+    ],
+    "notation": "採点(さいてん)する"
+  },
+  {
+    "name": "doro",
+    "trans": [
+      "名 泥，泥巴"
+    ],
+    "notation": "泥(どろ)"
+  },
+  {
+    "name": "tsuini",
+    "trans": [
+      "副 终于，最终；直到最后"
+    ],
+    "notation": "ついに"
+  },
+  {
+    "name": "koushou",
+    "trans": [
+      "名·自动3 交涉，商谈；联系"
+    ],
+    "notation": "交渉(こうしょう)"
+  },
+  {
+    "name": "zenshinsuru",
+    "trans": [
+      "自动3 前进"
+    ],
+    "notation": "前進(ぜんしん)する"
+  },
+  {
+    "name": "hasshasuru",
+    "trans": [
+      "自动3 开车，发车"
+    ],
+    "notation": "発車(はっしゃ)する"
+  },
+  {
+    "name": "kyuuteishasuru",
+    "trans": [
+      "自动3 紧急停车"
+    ],
+    "notation": "急停車(きゅうていしゃ)する"
+  },
+  {
+    "name": "sassato",
+    "trans": [
+      "副 赶快，迅速地，痛快地"
+    ],
+    "notation": "さっさと"
+  },
+  {
+    "name": "kushinsuru",
+    "trans": [
+      "自动3 费心思，煞费苦心"
+    ],
+    "notation": "苦心(くしん)する"
+  },
+  {
+    "name": "tachiagaru",
+    "trans": [
+      "自动1 站起来；恢复，重振"
+    ],
+    "notation": "立(た)ち上(あ)がる"
+  },
+  {
+    "name": "hahaoya",
+    "trans": [
+      "名 母亲"
+    ],
+    "notation": "母親(ははおや)"
+  },
+  {
+    "name": "otsukai",
+    "trans": [
+      "名 （受人差遣）跑腿，办事；（“使い”的礼貌说法）使者"
+    ],
+    "notation": "お使(つか)い"
+  },
+  {
+    "name": "tsuikasuru",
+    "trans": [
+      "他动3 追加"
+    ],
+    "notation": "追加(ついか)する"
+  },
+  {
+    "name": "kyarakutaa",
+    "trans": [
+      "名 性格，个性；角色"
+    ],
+    "notation": "キャラクター"
+  },
+  {
+    "name": "chikagoro",
+    "trans": [
+      "名 近来，近日"
+    ],
+    "notation": "近頃(ちかごろ)"
+  },
+  {
+    "name": "mane",
+    "trans": [
+      "名·自他动3 模仿；（不好的）举动"
+    ],
+    "notation": "まね"
+  },
+  {
+    "name": "gomisuteba",
+    "trans": [
+      "名 垃圾场，扔垃圾的地方"
+    ],
+    "notation": "ごみ捨(す)て場(ば)"
+  },
+  {
+    "name": "daiyamondo",
+    "trans": [
+      "名 钻石；（棒球）内场"
+    ],
+    "notation": "ダイヤモンド"
+  },
+  {
+    "name": "tokihakanenari",
+    "trans": [
+      "连语 时间就是金钱"
+    ],
+    "notation": "時(とき)は金(かね)なり"
+  },
+  {
+    "name": "zenhaisoge",
+    "trans": [
+      "连语 好事要趁早，好事不宜迟"
+    ],
+    "notation": "善(ぜん)は急(いそ)げ"
+  },
+  {
+    "name": "shakkin",
+    "trans": [
+      "名·自动3 借钱，欠债"
+    ],
+    "notation": "借金(しゃっきん)"
+  },
+  {
+    "name": "yopparau",
+    "trans": [
+      "自动1 喝醉；晕车，晕船"
+    ],
+    "notation": "酔(よ)っ払(ぱら)う"
+  },
+  {
+    "name": "hara",
+    "trans": [
+      "名 肚子；内心，想法"
+    ],
+    "notation": "腹(はら)"
+  },
+  {
+    "name": "shusshasuru",
+    "trans": [
+      "自动3 上班"
+    ],
+    "notation": "出社(しゅっしゃ)する"
+  },
+  {
+    "name": "todana",
+    "trans": [
+      "名 橱，柜"
+    ],
+    "notation": "戸棚(とだな)"
+  },
+  {
+    "name": "shinjin",
+    "trans": [
+      "名 新人，新手"
+    ],
+    "notation": "新人(しんじん)"
+  },
+  {
+    "name": "senro",
+    "trans": [
+      "名 （火车、电车的）线路，轨道"
+    ],
+    "notation": "線路(せんろ)"
+  },
+  {
+    "name": "tozan",
+    "trans": [
+      "名·自动3 登山，爬山"
+    ],
+    "notation": "登山(とざん)"
+  },
+  {
+    "name": "teikyuubi",
+    "trans": [
+      "名 （商店的）固定休息日"
+    ],
+    "notation": "定休日(ていきゅうび)"
+  },
+  {
+    "name": "harawotateru",
+    "trans": [
+      "连语 生气，发火"
+    ],
+    "notation": "腹(はら)を立(た)てる"
+  },
+  {
+    "name": "kenpou",
+    "trans": [
+      "名 拳法，拳术"
+    ],
+    "notation": "拳法(けんぽう)"
+  },
+  {
+    "name": "tsumari",
+    "trans": [
+      "副 也就是说，总之"
+    ],
+    "notation": "つまり"
+  },
+  {
+    "name": "ki",
+    "trans": [
+      "名 精神，意识；心情；心意"
+    ],
+    "notation": "気(き)"
+  },
+  {
+    "name": "tatakau",
+    "trans": [
+      "自动1 战斗；比赛；与……斗争"
+    ],
+    "notation": "戦(たたか)う"
+  },
+  {
+    "name": "goshinjutsu",
+    "trans": [
+      "名 防身术"
+    ],
+    "notation": "護身術(ごしんじゅつ)"
+  },
+  {
+    "name": "kenkouhou",
+    "trans": [
+      "名 健身法，养生法"
+    ],
+    "notation": "健康法(けんこうほう)"
+  },
+  {
+    "name": "hiroba",
+    "trans": [
+      "名 广场"
+    ],
+    "notation": "広場(ひろば)"
+  },
+  {
+    "name": "kankanijuuyonshikitaikyokuken",
+    "trans": [
+      "名 二十四式简化太极拳"
+    ],
+    "notation": "簡化二十四式太極拳(かんかにじゅうよんしきたいきょくけん)"
+  },
+  {
+    "name": "seiteisuru",
+    "trans": [
+      "他动3 制定（法律、规则等）"
+    ],
+    "notation": "制定(せいてい)する"
+  },
+  {
+    "name": "mushiro",
+    "trans": [
+      "副 宁可，与其……倒不如……"
+    ],
+    "notation": "むしろ"
+  },
+  {
+    "name": "ketsueki",
+    "trans": [
+      "名 血液"
+    ],
+    "notation": "血液(けつえき)"
+  },
+  {
+    "name": "junkan",
+    "trans": [
+      "名·自动3 循环"
+    ],
+    "notation": "循環(じゅんかん)"
+  },
+  {
+    "name": "naizou",
+    "trans": [
+      "名 内脏"
+    ],
+    "notation": "内臓(ないぞう)"
+  },
+  {
+    "name": "katakori",
+    "trans": [
+      "名 肩膀酸痛，肩颈僵硬"
+    ],
+    "notation": "肩(かた)こり"
+  },
+  {
+    "name": "youtsuu",
+    "trans": [
+      "名 腰痛"
+    ],
+    "notation": "腰痛(ようつう)"
+  },
+  {
+    "name": "fuchou",
+    "trans": [
+      "名·ナ形 （谈判等）破裂；状态不佳"
+    ],
+    "notation": "不調(ふちょう)"
+  },
+  {
+    "name": "kaishousuru",
+    "trans": [
+      "自他动3 解除，取消"
+    ],
+    "notation": "解消(かいしょう)する"
+  },
+  {
+    "name": "kouyou",
+    "trans": [
+      "名 用途，用处；功效"
+    ],
+    "notation": "効用(こうよう)"
+  },
+  {
+    "name": "aikousha",
+    "trans": [
+      "名 爱好者"
+    ],
+    "notation": "愛好者(あいこうしゃ)"
+  },
+  {
+    "name": "aikousuru",
+    "trans": [
+      "他动3 爱好"
+    ],
+    "notation": "愛好(あいこう)する"
+  },
+  {
+    "name": "shichou",
+    "trans": [
+      "名 市长"
+    ],
+    "notation": "市長(しちょう)"
+  },
+  {
+    "name": "suishinsuru",
+    "trans": [
+      "他动3 推进，推动"
+    ],
+    "notation": "推進(すいしん)する"
+  },
+  {
+    "name": "yakudateru",
+    "trans": [
+      "他动2 使……有用"
+    ],
+    "notation": "役立(やくだ)てる"
+  },
+  {
+    "name": "renshuujo",
+    "trans": [
+      "名 练习场，训练场"
+    ],
+    "notation": "練習所(れんしゅうじょ)"
+  },
+  {
+    "name": "taiikukan",
+    "trans": [
+      "名 体育馆"
+    ],
+    "notation": "体育館(たいいくかん)"
+  },
+  {
+    "name": "koushuu",
+    "trans": [
+      "名·他动3 讲习，学习"
+    ],
+    "notation": "講習(こうしゅう)"
+  },
+  {
+    "name": "kazukazu",
+    "trans": [
+      "名 许多，种种"
+    ],
+    "notation": "数々(かずかず)"
+  },
+  {
+    "name": "kaigo",
+    "trans": [
+      "名·他动3 护理，照顾"
+    ],
+    "notation": "介護(かいご)"
+  },
+  {
+    "name": "kakawaru",
+    "trans": [
+      "自动1 关系到，涉及"
+    ],
+    "notation": "関(かか)わる"
+  },
+  {
+    "name": "zaisei",
+    "trans": [
+      "名 财政"
+    ],
+    "notation": "財政(ざいせい)"
+  },
+  {
+    "name": "futan",
+    "trans": [
+      "名·他动3 承担，负担"
+    ],
+    "notation": "負担(ふたん)"
+  },
+  {
+    "name": "keigensuru",
+    "trans": [
+      "他动3 减轻"
+    ],
+    "notation": "軽減(けいげん)する"
+  },
+  {
+    "name": "tanni",
+    "trans": [
+      "副 仅仅，只"
+    ],
+    "notation": "単(たん)に"
+  },
+  {
+    "name": "sokumen",
+    "trans": [
+      "名 侧面，间接；一面，片面"
+    ],
+    "notation": "側面(そくめん)"
+  },
+  {
+    "name": "tsunagari",
+    "trans": [
+      "名 联系，关系；连接"
+    ],
+    "notation": "つながり"
+  },
+  {
+    "name": "yakume",
+    "trans": [
+      "名 任务，职责"
+    ],
+    "notation": "役目(やくめ)"
+  },
+  {
+    "name": "hatasu",
+    "trans": [
+      "他动1 完成，实现"
+    ],
+    "notation": "果(は)たす"
+  },
+  {
+    "name": "honke",
+    "trans": [
+      "名 发源地，正宗；本家，嫡系"
+    ],
+    "notation": "本家(ほんけ)"
+  },
+  {
+    "name": "sakai",
+    "trans": [
+      "名 交界，分界；境界"
+    ],
+    "notation": "境(さかい)"
+  },
+  {
+    "name": "mirai",
+    "trans": [
+      "名 未来"
+    ],
+    "notation": "未来(みらい)"
+  },
+  {
+    "name": "miwomusubu",
+    "trans": [
+      "连语 取得成果；结果实"
+    ],
+    "notation": "実(み)を結(むす)ぶ"
+  },
+  {
+    "name": "yakumewohatasu",
+    "trans": [
+      "连语 完成任务，尽到职责"
+    ],
+    "notation": "役目(やくめ)を果(は)たす"
+  },
+  {
+    "name": "kokorowohitotsunisuru",
+    "trans": [
+      "连语 团结一心"
+    ],
+    "notation": "心(こころ)を一(ひと)つにする"
+  },
+  {
+    "name": "moto",
+    "trans": [
+      "接头 原……，前……"
+    ],
+    "notation": "元(もと)～"
+  },
+  {
+    "name": "zen",
+    "trans": [
+      "接头 全……，整个……"
+    ],
+    "notation": "全(ぜん)～"
+  },
+  {
+    "name": "hodou",
+    "trans": [
+      "名 人行道"
+    ],
+    "notation": "歩道(ほどう)"
+  },
+  {
+    "name": "tekisetsu",
+    "trans": [
+      "名·ナ形 合适，恰当，妥当"
+    ],
+    "notation": "適切(てきせつ)"
+  },
+  {
+    "name": "zabuton",
+    "trans": [
+      "名 坐垫"
+    ],
+    "notation": "座布団(ざぶとん)"
+  },
+  {
+    "name": "omowazu",
+    "trans": [
+      "副 不由得，禁不住"
+    ],
+    "notation": "思(おも)わず"
+  },
+  {
+    "name": "unazuku",
+    "trans": [
+      "自动1 点头，首肯"
+    ],
+    "notation": "うなずく"
+  },
+  {
+    "name": "kasho",
+    "trans": [
+      "名 地方，处所，部位"
+    ],
+    "notation": "箇所(かしょ)"
+  },
+  {
+    "name": "neji",
+    "trans": [
+      "名 螺丝；发条"
+    ],
+    "notation": "ねじ"
+  },
+  {
+    "name": "kurushii",
+    "trans": [
+      "イ形 痛苦的；艰难的；苦恼的"
+    ],
+    "notation": "苦(くる)しい"
+  },
+  {
+    "name": "machigau",
+    "trans": [
+      "自他动1 错；弄错，搞错"
+    ],
+    "notation": "間違(まちが)う"
+  },
+  {
+    "name": "awatadashii",
+    "trans": [
+      "イ形 匆忙的，慌张的，忙乱的"
+    ],
+    "notation": "あわただしい"
+  },
+  {
+    "name": "kunan",
+    "trans": [
+      "名 苦难，困难"
+    ],
+    "notation": "苦難(くなん)"
+  },
+  {
+    "name": "norikoeru",
+    "trans": [
+      "自动2 跨过，越过；渡过（危机）；超越（前人）"
+    ],
+    "notation": "乗(の)り越(こ)える"
+  },
+  {
+    "name": "hakase",
+    "trans": [
+      "名 博士"
+    ],
+    "notation": "博士(はかせ)"
+  },
+  {
+    "name": "nooberushou",
+    "trans": [
+      "名 诺贝尔奖"
+    ],
+    "notation": "ノーベル賞(しょう)"
+  },
+  {
+    "name": "inochi",
+    "trans": [
+      "名 生命；最关键的东西"
+    ],
+    "notation": "命(いのち)"
+  },
+  {
+    "name": "uchuukaihatsu",
+    "trans": [
+      "名 宇宙开发，航天开发"
+    ],
+    "notation": "宇宙開発(うちゅうかいはつ)"
+  },
+  {
+    "name": "kokusaikankei",
+    "trans": [
+      "名 国际关系"
+    ],
+    "notation": "国際関係(こくさいかんけい)"
+  },
+  {
+    "name": "ore",
+    "trans": [
+      "代 （男子的随意或粗俗自称）我，咱"
+    ],
+    "notation": "おれ"
+  },
+  {
+    "name": "mentsu",
+    "trans": [
+      "名 面子，体面"
+    ],
+    "notation": "面子(めんつ)"
+  },
+  {
+    "name": "kanpouyaku",
+    "trans": [
+      "名 中药"
+    ],
+    "notation": "漢方薬(かんぽうやく)"
+  },
+  {
+    "name": "ozonsou",
+    "trans": [
+      "名 臭氧层"
+    ],
+    "notation": "オゾン層(そう)"
+  },
+  {
+    "name": "saegiru",
+    "trans": [
+      "他动1 遮挡；阻拦，阻挡"
+    ],
+    "notation": "遮(さえぎ)る"
+  },
+  {
+    "name": "niigataken",
+    "trans": [
+      "名 新潟县"
+    ],
+    "notation": "新潟県(にいがたけん)"
+  },
+  {
+    "name": "shakai",
+    "trans": [
+      "名 社会"
+    ],
+    "notation": "社会(しゃかい)"
+  },
+  {
+    "name": "nanimokamo",
+    "trans": [
+      "连语 什么都，全部"
+    ],
+    "notation": "何(なに)もかも"
+  },
+  {
+    "name": "aiyousuru",
+    "trans": [
+      "他动3 爱用，喜欢用"
+    ],
+    "notation": "愛用(あいよう)する"
+  },
+  {
+    "name": "seishinmen",
+    "trans": [
+      "名 精神方面"
+    ],
+    "notation": "精神面(せいしんめん)"
+  },
+  {
+    "name": "yowasa",
+    "trans": [
+      "名 弱点，软弱"
+    ],
+    "notation": "弱(よわ)さ"
+  },
+  {
+    "name": "kanemouke",
+    "trans": [
+      "名·自动3 赚钱"
+    ],
+    "notation": "金儲(かねもう)け"
+  },
+  {
+    "name": "keieisha",
+    "trans": [
+      "名 经营者"
+    ],
+    "notation": "経営者(けいえいしゃ)"
+  },
+  {
+    "name": "tairyokuzukuri",
+    "trans": [
+      "名 增强体力，锻炼身体"
+    ],
+    "notation": "体力作(たいりょくづく)り"
+  },
+  {
+    "name": "tabearuki",
+    "trans": [
+      "名·他动3 四处品尝美食；边走边吃"
+    ],
+    "notation": "食(た)べ歩(ある)き"
+  },
+  {
+    "name": "boushi",
+    "trans": [
+      "名·他动3 防止"
+    ],
+    "notation": "防止(ぼうし)"
+  },
+  {
+    "name": "i",
+    "trans": [
+      "名 胃"
+    ],
+    "notation": "胃(い)"
+  },
+  {
+    "name": "nouyaku",
+    "trans": [
+      "名 农药"
+    ],
+    "notation": "農薬(のうやく)"
+  },
+  {
+    "name": "tsukemono",
+    "trans": [
+      "名 腌菜，咸菜，酱菜"
+    ],
+    "notation": "漬物(つけもの)"
+  },
+  {
+    "name": "baizousuru",
+    "trans": [
+      "自他动3 倍增，成倍增加"
+    ],
+    "notation": "倍増(ばいぞう)する"
+  },
+  {
+    "name": "nouka",
+    "trans": [
+      "名 农家，农户"
+    ],
+    "notation": "農家(のうか)"
+  },
+  {
+    "name": "shinken",
+    "trans": [
+      "ナ形 认真的，一丝不苟的"
+    ],
+    "notation": "真剣(しんけん)"
+  },
+  {
+    "name": "konzatsusuru",
+    "trans": [
+      "自动3 混乱，拥挤"
+    ],
+    "notation": "混雑(こんざつ)する"
+  },
+  {
+    "name": "sakugen",
+    "trans": [
+      "名·他动3 削减，缩减，减少"
+    ],
+    "notation": "削減(さくげん)"
+  },
+  {
+    "name": "oomono",
+    "trans": [
+      "名 大人物；巨著；大生意"
+    ],
+    "notation": "大物(おおもの)"
+  },
+  {
+    "name": "sukyandaru",
+    "trans": [
+      "名 丑闻；丑事"
+    ],
+    "notation": "スキャンダル"
+  },
+  {
+    "name": "shin'you",
+    "trans": [
+      "名·他动3 信任，信用；信誉"
+    ],
+    "notation": "信用(しんよう)"
+  },
+  {
+    "name": "sonzoku",
+    "trans": [
+      "名·自他动3 长存，延续"
+    ],
+    "notation": "存続(そんぞく)"
+  },
+  {
+    "name": "chishiki",
+    "trans": [
+      "名 知识，见识"
+    ],
+    "notation": "知識(ちしき)"
+  },
+  {
+    "name": "gijutsu",
+    "trans": [
+      "名 技术，工艺"
+    ],
+    "notation": "技術(ぎじゅつ)"
+  },
+  {
+    "name": "koujou",
+    "trans": [
+      "名·自动3 向上；提高；进步"
+    ],
+    "notation": "向上(こうじょう)"
+  },
+  {
+    "name": "seimei",
+    "trans": [
+      "名 生命"
+    ],
+    "notation": "生命(せいめい)"
+  },
+  {
+    "name": "mu",
+    "trans": [
+      "接头 无……，没……"
+    ],
+    "notation": "無(む)～"
+  },
+  {
+    "name": "nikkei",
+    "trans": [
+      "名 日资，日系"
+    ],
+    "notation": "日系(にっけい)"
+  },
+  {
+    "name": "dokugaku",
+    "trans": [
+      "名·自他动3 自学，独自学习"
+    ],
+    "notation": "独学(どくがく)"
+  },
+  {
+    "name": "unnanshou",
+    "trans": [
+      "名 云南省"
+    ],
+    "notation": "雲南省(うんなんしょう)"
+  },
+  {
+    "name": "puuarucha",
+    "trans": [
+      "名 普洱茶"
+    ],
+    "notation": "プーアル茶(ちゃ)"
+  },
+  {
+    "name": "jukuseisuru",
+    "trans": [
+      "自动3 熟练，成熟"
+    ],
+    "notation": "熟成(じゅくせい)する"
+  },
+  {
+    "name": "fukami",
+    "trans": [
+      "名 深度，醇厚"
+    ],
+    "notation": "深(ふか)み"
+  },
+  {
+    "name": "dokutoku",
+    "trans": [
+      "ナ形 独特的，独有的"
+    ],
+    "notation": "独特(どくとく)"
+  },
+  {
+    "name": "ajiwai",
+    "trans": [
+      "名 味道；趣味，韵味"
+    ],
+    "notation": "味(あじ)わい"
+  },
+  {
+    "name": "tokkyuu",
+    "trans": [
+      "名 特级"
+    ],
+    "notation": "特級(とっきゅう)"
+  },
+  {
+    "name": "awaseru",
+    "trans": [
+      "他动2 合并；加在一起；配合，调和，使适应"
+    ],
+    "notation": "合(あ)わせる"
+  },
+  {
+    "name": "omake",
+    "trans": [
+      "名 赠品；附加的东西"
+    ],
+    "notation": "おまけ"
+  },
+  {
+    "name": "tiibaggu",
+    "trans": [
+      "名 茶包，袋泡茶"
+    ],
+    "notation": "ティーバッグ"
+  },
+  {
+    "name": "saabisusuru",
+    "trans": [
+      "自他动3 附送，优惠；招待，服务"
+    ],
+    "notation": "サービスする"
+  },
+  {
+    "name": "iinedan",
+    "trans": [
+      "连语 价格不菲，相当贵"
+    ],
+    "notation": "いい値段(ねだん)"
+  },
+  {
+    "name": "kei",
+    "trans": [
+      "接尾 ……系，……类，……方面"
+    ],
+    "notation": "～系(けい)"
+  },
+  {
+    "name": "gen",
+    "trans": [
+      "接尾 （中国货币单位）……元"
+    ],
+    "notation": "～元(げん)"
+  },
+  {
+    "name": "nenmono",
+    "trans": [
+      "接尾 陈放……年的（酒、茶等）"
+    ],
+    "notation": "～年物(ねんもの)"
+  },
+  {
+    "name": "kyuu",
+    "trans": [
+      "接尾 ……级"
+    ],
+    "notation": "～級(きゅう)"
+  },
+  {
+    "name": "goukei",
+    "trans": [
+      "名·他动3 共计，合计"
+    ],
+    "notation": "合計(ごうけい)"
+  },
+  {
+    "name": "zeikomi",
+    "trans": [
+      "名 含税（价格）"
+    ],
+    "notation": "税込(ぜいこ)み"
+  },
+  {
+    "name": "jitaku",
+    "trans": [
+      "名 自己家，自己的房子"
+    ],
+    "notation": "自宅(じたく)"
+  },
+  {
+    "name": "amaru",
+    "trans": [
+      "自动1 多余；力不能及，承担不了"
+    ],
+    "notation": "余(あま)る"
+  },
+  {
+    "name": "ita",
+    "trans": [
+      "名 板，木板"
+    ],
+    "notation": "板(いた)"
+  },
+  {
+    "name": "madobe",
+    "trans": [
+      "名 窗边"
+    ],
+    "notation": "窓辺(まどべ)"
+  },
+  {
+    "name": "mekureru",
+    "trans": [
+      "自动2 翻卷，掀起，卷边"
+    ],
+    "notation": "めくれる"
+  },
+  {
+    "name": "kinko",
+    "trans": [
+      "名 保险柜，金库"
+    ],
+    "notation": "金庫(きんこ)"
+  },
+  {
+    "name": "tobira",
+    "trans": [
+      "名 门，门扉"
+    ],
+    "notation": "扉(とびら)"
+  },
+  {
+    "name": "omedetai",
+    "trans": [
+      "イ形 可喜可贺的，喜庆的"
+    ],
+    "notation": "おめでたい"
+  },
+  {
+    "name": "hanshokusuru",
+    "trans": [
+      "自动3 繁殖，滋生"
+    ],
+    "notation": "繁殖(はんしょく)する"
+  },
+  {
+    "name": "kagayaku",
+    "trans": [
+      "自动1 闪耀，放光；充满，洋溢（喜悦等）"
+    ],
+    "notation": "輝(かがや)く"
+  },
+  {
+    "name": "noukou",
+    "trans": [
+      "ナ形 浓厚的，浓郁的"
+    ],
+    "notation": "濃厚(のうこう)"
+  },
+  {
+    "name": "kotteri",
+    "trans": [
+      "副·自动3 （味道）浓重，油腻；狠狠地"
+    ],
+    "notation": "こってり"
+  },
+  {
+    "name": "usuaji",
+    "trans": [
+      "名 口味清淡"
+    ],
+    "notation": "薄味(うすあじ)"
+  },
+  {
+    "name": "tanpaku",
+    "trans": [
+      "名·ナ形 淡；坦率，爽直；淡泊"
+    ],
+    "notation": "淡泊(たんぱく)"
+  },
+  {
+    "name": "assari",
+    "trans": [
+      "副·自动3 (味道)清淡；素雅，朴素；轻松，干脆"
+    ],
+    "notation": "あっさり"
+  },
+  {
+    "name": "sappari",
+    "trans": [
+      "副·自动3 完全，彻底；整洁，利落；直爽，坦率；清淡"
+    ],
+    "notation": "さっぱり"
+  },
+  {
+    "name": "amami",
+    "trans": [
+      "名 甜味"
+    ],
+    "notation": "甘(あま)み"
+  },
+  {
+    "name": "karami",
+    "trans": [
+      "名 辣味"
+    ],
+    "notation": "辛(から)み"
+  },
+  {
+    "name": "nigami",
+    "trans": [
+      "名 苦味"
+    ],
+    "notation": "苦(にが)み"
+  },
+  {
+    "name": "ajiwau",
+    "trans": [
+      "他动1 品尝；玩味，鉴赏；体验"
+    ],
+    "notation": "味(あじ)わう"
+  },
+  {
+    "name": "fuumi",
+    "trans": [
+      "名 风味，味道"
+    ],
+    "notation": "風味(ふうみ)"
+  },
+  {
+    "name": "seiritsusuru",
+    "trans": [
+      "自动3 成立，完成，实现"
+    ],
+    "notation": "成立(せいりつ)する"
+  },
+  {
+    "name": "shiagari",
+    "trans": [
+      "名 完成（的情况），成品效果"
+    ],
+    "notation": "仕上(しあ)がり"
+  },
+  {
+    "name": "raibu",
+    "trans": [
+      "名 现场演出，演唱会；直播"
+    ],
+    "notation": "ライブ"
+  },
+  {
+    "name": "nyuushu",
+    "trans": [
+      "名·他动3 得到，到手"
+    ],
+    "notation": "入手(にゅうしゅ)"
+  },
+  {
+    "name": "denryuu",
+    "trans": [
+      "名 电流"
+    ],
+    "notation": "電流(でんりゅう)"
+  },
+  {
+    "name": "seishin",
+    "trans": [
+      "名 精神；思想"
+    ],
+    "notation": "精神(せいしん)"
+  },
+  {
+    "name": "kuchi",
+    "trans": [
+      "接尾 口味……；……口；入口"
+    ],
+    "notation": "～口(くち)"
+  },
+  {
+    "name": "shijou",
+    "trans": [
+      "名·他动3 试乘，试驾"
+    ],
+    "notation": "試乗(しじょう)"
+  },
+  {
+    "name": "hikiniku",
+    "trans": [
+      "名 肉末，肉馅"
+    ],
+    "notation": "ひき肉(にく)"
+  },
+  {
+    "name": "akawain",
+    "trans": [
+      "名 红葡萄酒"
+    ],
+    "notation": "赤(あか)ワイン"
+  },
+  {
+    "name": "shanpan",
+    "trans": [
+      "名 香槟（酒）"
+    ],
+    "notation": "シャンパン"
+  },
+  {
+    "name": "toranpu",
+    "trans": [
+      "名 扑克牌"
+    ],
+    "notation": "トランプ"
+  },
+  {
+    "name": "chasaji",
+    "trans": [
+      "名 茶匙，小勺"
+    ],
+    "notation": "茶(ちゃ)さじ"
+  },
+  {
+    "name": "kiihorudaa",
+    "trans": [
+      "名 钥匙扣，钥匙圈"
+    ],
+    "notation": "キーホルダー"
+  },
+  {
+    "name": "hakkousuru",
+    "trans": [
+      "自动3 发酵"
+    ],
+    "notation": "発酵(はっこう)する"
+  },
+  {
+    "name": "hoshibudou",
+    "trans": [
+      "名 葡萄干"
+    ],
+    "notation": "干(ほ)しブドウ"
+  },
+  {
+    "name": "kansousuru",
+    "trans": [
+      "自他动3 干燥，干巴；枯燥无味"
+    ],
+    "notation": "乾燥(かんそう)する"
+  },
+  {
+    "name": "onshitsu",
+    "trans": [
+      "名 温室，暖房"
+    ],
+    "notation": "温室(おんしつ)"
+  },
+  {
+    "name": "gochisou",
+    "trans": [
+      "名·他动3 丰盛的菜肴；请客，款待"
+    ],
+    "notation": "ごちそう"
+  },
+  {
+    "name": "ryourinin",
+    "trans": [
+      "名 厨师"
+    ],
+    "notation": "料理人(りょうりにん)"
+  },
+  {
+    "name": "gakkai",
+    "trans": [
+      "名 学会（学术团体），学术会议"
+    ],
+    "notation": "学会(がっかい)"
+  },
+  {
+    "name": "saraarai",
+    "trans": [
+      "名 洗盘子，刷碗"
+    ],
+    "notation": "皿洗(さらあら)い"
+  },
+  {
+    "name": "arubaitoryou",
+    "trans": [
+      "名 打工的工钱"
+    ],
+    "notation": "アルバイト料(りょう)"
+  },
+  {
+    "name": "benshousuru",
+    "trans": [
+      "他动3 赔偿"
+    ],
+    "notation": "弁償(べんしょう)する"
+  },
+  {
+    "name": "sudare",
+    "trans": [
+      "名 帘子，竹帘"
+    ],
+    "notation": "すだれ"
+  },
+  {
+    "name": "bunmei",
+    "trans": [
+      "名 文明，物质文化"
+    ],
+    "notation": "文明(ぶんめい)"
+  },
+  {
+    "name": "chuugokucha",
+    "trans": [
+      "名 中国茶"
+    ],
+    "notation": "中国茶(ちゅうごくちゃ)"
+  },
+  {
+    "name": "sukkiri",
+    "trans": [
+      "副·自动3 （心情）爽快，痛快；流畅"
+    ],
+    "notation": "すっきり"
+  },
+  {
+    "name": "ryuumachi",
+    "trans": [
+      "名 风湿病"
+    ],
+    "notation": "リューマチ"
+  },
+  {
+    "name": "itami",
+    "trans": [
+      "名 疼痛；痛苦，悲痛"
+    ],
+    "notation": "痛(いた)み"
+  },
+  {
+    "name": "yawarageru",
+    "trans": [
+      "他动2 使……缓和，使……柔和"
+    ],
+    "notation": "和(やわ)らげる"
+  },
+  {
+    "name": "nurigusuri",
+    "trans": [
+      "名 外敷药"
+    ],
+    "notation": "塗(ぬ)り薬(ぐすり)"
+  },
+  {
+    "name": "shikouhin",
+    "trans": [
+      "名 （烟、酒、茶、咖啡等）嗜好品"
+    ],
+    "notation": "嗜好品(しこうひん)"
+  },
+  {
+    "name": "saibaisuru",
+    "trans": [
+      "他动3 栽培，种植"
+    ],
+    "notation": "栽培(さいばい)する"
+  },
+  {
+    "name": "hiyakuteki",
+    "trans": [
+      "ナ形 飞跃的，突飞猛进的"
+    ],
+    "notation": "飛躍的(ひやくてき)"
+  },
+  {
+    "name": "kakuchi",
+    "trans": [
+      "名 各地"
+    ],
+    "notation": "各地(かくち)"
+  },
+  {
+    "name": "dokuji",
+    "trans": [
+      "名·ナ形 独自，个人；独特的"
+    ],
+    "notation": "独自(どくじ)"
+  },
+  {
+    "name": "hinshu",
+    "trans": [
+      "名 种类，品种"
+    ],
+    "notation": "品種(ひんしゅ)"
+  },
+  {
+    "name": "hanacha",
+    "trans": [
+      "名 花茶"
+    ],
+    "notation": "花茶(はなちゃ)"
+  },
+  {
+    "name": "daihyou",
+    "trans": [
+      "名·他动3 代表"
+    ],
+    "notation": "代表(だいひょう)"
+  },
+  {
+    "name": "jasumin",
+    "trans": [
+      "名 茉莉花"
+    ],
+    "notation": "ジャスミン"
+  },
+  {
+    "name": "kinmokusei",
+    "trans": [
+      "名 桂花，丹桂"
+    ],
+    "notation": "キンモクセイ"
+  },
+  {
+    "name": "sanchi",
+    "trans": [
+      "名 产地"
+    ],
+    "notation": "産地(さんち)"
+  },
+  {
+    "name": "tainai",
+    "trans": [
+      "名 体内"
+    ],
+    "notation": "体内(たいない)"
+  },
+  {
+    "name": "shibou",
+    "trans": [
+      "名 脂肪"
+    ],
+    "notation": "脂肪(しぼう)"
+  },
+  {
+    "name": "chuutou",
+    "trans": [
+      "名 中东"
+    ],
+    "notation": "中東(ちゅうとう)"
+  },
+  {
+    "name": "ruutsu",
+    "trans": [
+      "名 根源，起源；祖先"
+    ],
+    "notation": "ルーツ"
+  },
+  {
+    "name": "kagon",
+    "trans": [
+      "名 （多用于“……と言っても過言ではない”）言过其实"
+    ],
+    "notation": "過言(かごん)"
+  },
+  {
+    "name": "on",
+    "trans": [
+      "名 （汉字的）音读；声音"
+    ],
+    "notation": "音(おん)"
+  },
+  {
+    "name": "hindiigo",
+    "trans": [
+      "名 印地语"
+    ],
+    "notation": "ヒンディー語(ご)"
+  },
+  {
+    "name": "arabiago",
+    "trans": [
+      "名 阿拉伯语"
+    ],
+    "notation": "アラビア語(ご)"
+  },
+  {
+    "name": "torukogo",
+    "trans": [
+      "名 土耳其语"
+    ],
+    "notation": "トルコ語(ご)"
+  },
+  {
+    "name": "orandago",
+    "trans": [
+      "名 荷兰语"
+    ],
+    "notation": "オランダ語(ご)"
+  },
+  {
+    "name": "doitsugo",
+    "trans": [
+      "名 德语"
+    ],
+    "notation": "ドイツ語(ご)"
+  },
+  {
+    "name": "moppara",
+    "trans": [
+      "副 专门，净，主要"
+    ],
+    "notation": "もっぱら"
+  },
+  {
+    "name": "mochiiru",
+    "trans": [
+      "他动2 用，使用；采用；录用"
+    ],
+    "notation": "用(もち)いる"
+  },
+  {
+    "name": "kanarazushimo",
+    "trans": [
+      "副 （后接否定）不一定，未必"
+    ],
+    "notation": "必(かなら)ずしも"
+  },
+  {
+    "name": "shikou",
+    "trans": [
+      "名·他动3 嗜好，爱好"
+    ],
+    "notation": "嗜好(しこう)"
+  },
+  {
+    "name": "kagami",
+    "trans": [
+      "名 镜子"
+    ],
+    "notation": "鏡(かがみ)"
+  },
+  {
+    "name": "manabu",
+    "trans": [
+      "他动1 学习"
+    ],
+    "notation": "学(まな)ぶ"
+  },
+  {
+    "name": "shinkousuru",
+    "trans": [
+      "他动3 信仰"
+    ],
+    "notation": "信仰(しんこう)する"
+  },
+  {
+    "name": "kuniguni",
+    "trans": [
+      "名 各国，许多国家"
+    ],
+    "notation": "国々(くにぐに)"
+  },
+  {
+    "name": "kyakushitsu",
+    "trans": [
+      "名 （酒店等的）客房；（飞机、船的）客舱"
+    ],
+    "notation": "客室(きゃくしつ)"
+  },
+  {
+    "name": "touitsusuru",
+    "trans": [
+      "他动3 统一；集中；一致"
+    ],
+    "notation": "統一(とういつ)する"
+  },
+  {
+    "name": "haburashi",
+    "trans": [
+      "名 牙刷"
+    ],
+    "notation": "歯(は)ブラシ"
+  },
+  {
+    "name": "seihatsuryou",
+    "trans": [
+      "名 发胶，定型剂"
+    ],
+    "notation": "整髪料(せいはつりょう)"
+  },
+  {
+    "name": "tairiku",
+    "trans": [
+      "名 大陆"
+    ],
+    "notation": "大陸(たいりく)"
+  },
+  {
+    "name": "doukou",
+    "trans": [
+      "名 动向"
+    ],
+    "notation": "動向(どうこう)"
+  },
+  {
+    "name": "sennensuru",
+    "trans": [
+      "自他动3 一心一意地做"
+    ],
+    "notation": "専念(せんねん)する"
+  },
+  {
+    "name": "hirou",
+    "trans": [
+      "名·自动3 疲劳，疲乏"
+    ],
+    "notation": "疲労(ひろう)"
+  },
+  {
+    "name": "ningendokku",
+    "trans": [
+      "名 （短期住院或当天的）全面体检"
+    ],
+    "notation": "人間(にんげん)ドック"
+  },
+  {
+    "name": "kenkoushindan",
+    "trans": [
+      "名 体检，健康检查"
+    ],
+    "notation": "健康診断(けんこうしんだん)"
+  },
+  {
+    "name": "metaborikkushoukougun",
+    "trans": [
+      "名 代谢综合征"
+    ],
+    "notation": "メタボリック症候群(しょうこうぐん)"
+  },
+  {
+    "name": "tounyoubyou",
+    "trans": [
+      "名 糖尿病"
+    ],
+    "notation": "糖尿病(とうにょうびょう)"
+  },
+  {
+    "name": "tsuufuu",
+    "trans": [
+      "名 痛风"
+    ],
+    "notation": "痛風(つうふう)"
+  },
+  {
+    "name": "hizakansetsuen",
+    "trans": [
+      "名 膝关节炎"
+    ],
+    "notation": "ひざ関節炎(かんせつえん)"
+  },
+  {
+    "name": "dai",
+    "trans": [
+      "接尾 ……费；（年龄）……多岁；（年代）……年代"
+    ],
+    "notation": "～代(だい)"
+  },
+  {
+    "name": "gamansuru",
+    "trans": [
+      "他动3 忍耐，容忍"
+    ],
+    "notation": "我慢(がまん)する"
+  },
+  {
+    "name": "tsuuyousuru",
+    "trans": [
+      "自动3 通用，流通"
+    ],
+    "notation": "通用(つうよう)する"
+  },
+  {
+    "name": "denshijisho",
+    "trans": [
+      "名 电子词典"
+    ],
+    "notation": "電子辞書(でんしじしょ)"
+  },
+  {
+    "name": "daidokoro",
+    "trans": [
+      "名 厨房"
+    ],
+    "notation": "台所(だいどころ)"
+  },
+  {
+    "name": "sofaa",
+    "trans": [
+      "名 沙发"
+    ],
+    "notation": "ソファー"
+  },
+  {
+    "name": "shitagi",
+    "trans": [
+      "名 内衣，贴身衣物"
+    ],
+    "notation": "下着(したぎ)"
+  },
+  {
+    "name": "bijutsuhin",
+    "trans": [
+      "名 美术品"
+    ],
+    "notation": "美術品(びじゅつひん)"
+  },
+  {
+    "name": "kokku",
+    "trans": [
+      "名 厨师"
+    ],
+    "notation": "コック"
+  },
+  {
+    "name": "kisokutadashii",
+    "trans": [
+      "イ形 有规律的"
+    ],
+    "notation": "規則正(きそくただ)しい"
+  },
+  {
+    "name": "hiketsu",
+    "trans": [
+      "名 秘诀，诀窍"
+    ],
+    "notation": "秘訣(ひけつ)"
+  },
+  {
+    "name": "jinrui",
+    "trans": [
+      "名 人类"
+    ],
+    "notation": "人類(じんるい)"
+  },
+  {
+    "name": "sasageru",
+    "trans": [
+      "他动2 捧举；献，供奉；贡献"
+    ],
+    "notation": "捧(ささ)げる"
+  },
+  {
+    "name": "shitekisuru",
+    "trans": [
+      "他动3 指出；指摘"
+    ],
+    "notation": "指摘(してき)する"
+  },
+  {
+    "name": "youhin",
+    "trans": [
+      "接尾 ……用品"
+    ],
+    "notation": "～用品(ようひん)"
+  },
+  {
+    "name": "daihon",
+    "trans": [
+      "名 剧本，脚本"
+    ],
+    "notation": "台本(だいほん)"
+  },
+  {
+    "name": "uketamawaru",
+    "trans": [
+      "他动1 （洗耳）恭听；接受；知道；听说，传闻"
+    ],
+    "notation": "承(うけたまわ)る"
+  },
+  {
+    "name": "dejitarukamera",
+    "trans": [
+      "名 数码相机"
+    ],
+    "notation": "デジタルカメラ"
+  },
+  {
+    "name": "denwagatooi",
+    "trans": [
+      "连语 （电话里）听不清楚"
+    ],
+    "notation": "電話(でんわ)が遠(とお)い"
+  },
+  {
+    "name": "hazusu",
+    "trans": [
+      "他动1 取下，摘下；错过；离开（座位）"
+    ],
+    "notation": "外(はず)す"
+  },
+  {
+    "name": "orikaesu",
+    "trans": [
+      "他动1 返回，折返；（稍后）回电话；翻折"
+    ],
+    "notation": "折(お)り返(かえ)す"
+  },
+  {
+    "name": "denpa",
+    "trans": [
+      "名 电波"
+    ],
+    "notation": "電波(でんぱ)"
+  },
+  {
+    "name": "kyuuyou",
+    "trans": [
+      "名 急事"
+    ],
+    "notation": "急用(きゅうよう)"
+  },
+  {
+    "name": "saikuringu",
+    "trans": [
+      "名 骑车郊游，骑自行车旅行"
+    ],
+    "notation": "サイクリング"
+  },
+  {
+    "name": "shinsa",
+    "trans": [
+      "名·他动3 审查"
+    ],
+    "notation": "審査(しんさ)"
+  },
+  {
+    "name": "edamame",
+    "trans": [
+      "名 毛豆"
+    ],
+    "notation": "枝豆(えだまめ)"
+  },
+  {
+    "name": "hanbaiin",
+    "trans": [
+      "名 销售员，售货员"
+    ],
+    "notation": "販売員(はんばいいん)"
+  },
+  {
+    "name": "shiire",
+    "trans": [
+      "名 进货，采购"
+    ],
+    "notation": "仕入(しい)れ"
+  },
+  {
+    "name": "sekiwohazusu",
+    "trans": [
+      "连语 （暂时）离开座位，不在"
+    ],
+    "notation": "席(せき)を外(はず)す"
+  },
+  {
+    "name": "gomenkudasai",
+    "trans": [
+      "寒暄 （在门口）有人在吗；（告别、挂电话时）再见，告辞了"
+    ],
+    "notation": "ごめんください"
+  },
+  {
+    "name": "mimigatooi",
+    "trans": [
+      "连语 耳背，听力不好"
+    ],
+    "notation": "耳(みみ)が遠(とお)い"
+  },
+  {
+    "name": "okoshiitadaku",
+    "trans": [
+      "连语 （自谦）承蒙光临，请您来"
+    ],
+    "notation": "お越(こ)しいただく"
+  },
+  {
+    "name": "keiri",
+    "trans": [
+      "名 财务，会计"
+    ],
+    "notation": "経理(けいり)"
+  },
+  {
+    "name": "soumu",
+    "trans": [
+      "名 总务"
+    ],
+    "notation": "総務(そうむ)"
+  },
+  {
+    "name": "kisha",
+    "trans": [
+      "名·自动3 回公司"
+    ],
+    "notation": "帰社(きしゃ)"
+  },
+  {
+    "name": "mitsumori",
+    "trans": [
+      "名 估算，估价"
+    ],
+    "notation": "見積(みつ)もり"
+  },
+  {
+    "name": "konpakuto",
+    "trans": [
+      "ナ形 小巧的，紧凑的"
+    ],
+    "notation": "コンパクト"
+  },
+  {
+    "name": "juujitsusuru",
+    "trans": [
+      "自动3 充实，丰富"
+    ],
+    "notation": "充実(じゅうじつ)する"
+  },
+  {
+    "name": "mansaisuru",
+    "trans": [
+      "自他动3 满载；（报刊等）登满"
+    ],
+    "notation": "満載(まんさい)する"
+  },
+  {
+    "name": "kanousei",
+    "trans": [
+      "名 可能性"
+    ],
+    "notation": "可能性(かのうせい)"
+  },
+  {
+    "name": "rakuraku",
+    "trans": [
+      "副 轻松地，毫不费力地；舒服地"
+    ],
+    "notation": "楽々(らくらく)"
+  },
+  {
+    "name": "daiyaru",
+    "trans": [
+      "名·自动3 拨号盘；（调节用）旋钮；拨号"
+    ],
+    "notation": "ダイヤル"
+  },
+  {
+    "name": "yuuyake",
+    "trans": [
+      "名 晚霞"
+    ],
+    "notation": "夕焼(ゆうや)け"
+  },
+  {
+    "name": "hakuryoku",
+    "trans": [
+      "名 感染力"
+    ],
+    "notation": "迫力(はくりょく)"
+  },
+  {
+    "name": "uchiagehanabi",
+    "trans": [
+      "名 升空烟花"
+    ],
+    "notation": "打(う)ち上(あ)げ花火(はなび)"
+  },
+  {
+    "name": "renzu",
+    "trans": [
+      "名 镜头，透镜；镜片"
+    ],
+    "notation": "レンズ"
+  },
+  {
+    "name": "kanou",
+    "trans": [
+      "名·ナ形 可能，可行"
+    ],
+    "notation": "可能(かのう)"
+  },
+  {
+    "name": "douga",
+    "trans": [
+      "名 视频，动态影像；动画"
+    ],
+    "notation": "動画(どうが)"
+  },
+  {
+    "name": "tousaisuru",
+    "trans": [
+      "他动3 装备，搭载，配有"
+    ],
+    "notation": "搭載(とうさい)する"
+  },
+  {
+    "name": "shiin",
+    "trans": [
+      "名 场面，镜头；情景"
+    ],
+    "notation": "シーン"
+  },
+  {
+    "name": "omoidoori",
+    "trans": [
+      "名 称心如意，如愿"
+    ],
+    "notation": "思(おも)い通(どお)り"
+  },
+  {
+    "name": "moodo",
+    "trans": [
+      "名 （机器的）模式；（服装的）流行式样"
+    ],
+    "notation": "モード"
+  },
+  {
+    "name": "joutai",
+    "trans": [
+      "名 状态，情况"
+    ],
+    "notation": "状態(じょうたい)"
+  },
+  {
+    "name": "saisei",
+    "trans": [
+      "名·自他动3 再生，新生；重新播放"
+    ],
+    "notation": "再生(さいせい)"
+  },
+  {
+    "name": "rebaa",
+    "trans": [
+      "名 操纵杆，把手；（食用的）肝"
+    ],
+    "notation": "レバー"
+  },
+  {
+    "name": "haichi",
+    "trans": [
+      "名·他动3 配置，布置"
+    ],
+    "notation": "配置(はいち)"
+  },
+  {
+    "name": "juuden",
+    "trans": [
+      "名·自动3 充电"
+    ],
+    "notation": "充電(じゅうでん)"
+  },
+  {
+    "name": "kandenchi",
+    "trans": [
+      "名 干电池"
+    ],
+    "notation": "乾電池(かんでんち)"
+  },
+  {
+    "name": "tenohira",
+    "trans": [
+      "名 手掌"
+    ],
+    "notation": "手(て)のひら"
+  },
+  {
+    "name": "kogata",
+    "trans": [
+      "名 小型"
+    ],
+    "notation": "小型(こがた)"
+  },
+  {
+    "name": "keiryou",
+    "trans": [
+      "名 轻量，重量轻"
+    ],
+    "notation": "軽量(けいりょう)"
+  },
+  {
+    "name": "sutairisshu",
+    "trans": [
+      "ナ形 时尚的，漂亮的"
+    ],
+    "notation": "スタイリッシュ"
+  },
+  {
+    "name": "bodi",
+    "trans": [
+      "名 身体；机身，车身"
+    ],
+    "notation": "ボディ"
+  },
+  {
+    "name": "arumi",
+    "trans": [
+      "名 铝"
+    ],
+    "notation": "アルミ"
+  },
+  {
+    "name": "aichaku",
+    "trans": [
+      "名·自动3 留恋，深厚的感情"
+    ],
+    "notation": "愛着(あいちゃく)"
+  },
+  {
+    "name": "kodawari",
+    "trans": [
+      "名 讲究，执着；拘泥"
+    ],
+    "notation": "こだわり"
+  },
+  {
+    "name": "shirubaa",
+    "trans": [
+      "名 银色，银；老年人（的）"
+    ],
+    "notation": "シルバー"
+  },
+  {
+    "name": "memorikaado",
+    "trans": [
+      "名 存储卡"
+    ],
+    "notation": "メモリカード"
+  },
+  {
+    "name": "setsuzoku",
+    "trans": [
+      "名·自他动3 连接，接续"
+    ],
+    "notation": "接続(せつぞく)"
+  },
+  {
+    "name": "keeburu",
+    "trans": [
+      "名 缆绳；电缆"
+    ],
+    "notation": "ケーブル"
+  },
+  {
+    "name": "setto",
+    "trans": [
+      "名 一套，一组"
+    ],
+    "notation": "セット"
+  },
+  {
+    "name": "dejitaruraifu",
+    "trans": [
+      "名 数字生活，数码生活"
+    ],
+    "notation": "デジタルライフ"
+  },
+  {
+    "name": "gata",
+    "trans": [
+      "接尾 ……型，……式"
+    ],
+    "notation": "～型(がた)"
+  },
+  {
+    "name": "tabini",
+    "trans": [
+      "连语 每当……就……"
+    ],
+    "notation": "～たびに"
+  },
+  {
+    "name": "shoku",
+    "trans": [
+      "接尾 ……色；……特色"
+    ],
+    "notation": "～色(しょく)"
+  },
+  {
+    "name": "shidaide",
+    "trans": [
+      "连语 取决于……，根据……"
+    ],
+    "notation": "～次第(しだい)で"
+  },
+  {
+    "name": "daigakusei",
+    "trans": [
+      "名 大学生"
+    ],
+    "notation": "大学生(だいがくせい)"
+  },
+  {
+    "name": "sakebu",
+    "trans": [
+      "自动1 喊叫；呼吁"
+    ],
+    "notation": "叫(さけ)ぶ"
+  },
+  {
+    "name": "ketsuekigata",
+    "trans": [
+      "名 血型"
+    ],
+    "notation": "血液型(けつえきがた)"
+  },
+  {
+    "name": "eegata",
+    "trans": [
+      "名 A型（血）；甲型"
+    ],
+    "notation": "A型(がた)"
+  },
+  {
+    "name": "oogata",
+    "trans": [
+      "名·ナ形 大型"
+    ],
+    "notation": "大型(おおがた)"
+  },
+  {
+    "name": "eichitsuugatamisairu",
+    "trans": [
+      "名 H2型导弹"
+    ],
+    "notation": "H2型(がた)ミサイル"
+  },
+  {
+    "name": "kiatsuhaichi",
+    "trans": [
+      "名 气压分布"
+    ],
+    "notation": "気圧配置(きあつはいち)"
+  },
+  {
+    "name": "piramiddo",
+    "trans": [
+      "名 金字塔"
+    ],
+    "notation": "ピラミッド"
+  },
+  {
+    "name": "robotto",
+    "trans": [
+      "名 机器人"
+    ],
+    "notation": "ロボット"
+  },
+  {
+    "name": "shefu",
+    "trans": [
+      "名 主厨，厨师长"
+    ],
+    "notation": "シェフ"
+  },
+  {
+    "name": "nozomu",
+    "trans": [
+      "他动1 眺望；希望，期望"
+    ],
+    "notation": "望(のぞ)む"
+  },
+  {
+    "name": "shataku",
+    "trans": [
+      "名 公司宿舍，员工住宅"
+    ],
+    "notation": "社宅(しゃたく)"
+  },
+  {
+    "name": "zenkai",
+    "trans": [
+      "名 上次，上回"
+    ],
+    "notation": "前回(ぜんかい)"
+  },
+  {
+    "name": "shouri",
+    "trans": [
+      "名·自动3 胜利，成功"
+    ],
+    "notation": "勝利(しょうり)"
+  },
+  {
+    "name": "taisa",
+    "trans": [
+      "名 很大差别，悬殊"
+    ],
+    "notation": "大差(たいさ)"
+  },
+  {
+    "name": "kinkyuu",
+    "trans": [
+      "名·ナ形 紧急，急迫"
+    ],
+    "notation": "緊急(きんきゅう)"
+  },
+  {
+    "name": "buji",
+    "trans": [
+      "名·ナ形 安全；顺利"
+    ],
+    "notation": "無事(ぶじ)"
+  },
+  {
+    "name": "hinansuru",
+    "trans": [
+      "自动3 避难，逃难"
+    ],
+    "notation": "避難(ひなん)する"
+  },
+  {
+    "name": "kunren",
+    "trans": [
+      "名·他动3 训练"
+    ],
+    "notation": "訓練(くんれん)"
+  },
+  {
+    "name": "oboreru",
+    "trans": [
+      "自动2 溺水；沉溺"
+    ],
+    "notation": "おぼれる"
+  },
+  {
+    "name": "yorokobi",
+    "trans": [
+      "名 喜悦，高兴"
+    ],
+    "notation": "喜(よろこ)び"
+  },
+  {
+    "name": "kouchousensei",
+    "trans": [
+      "名 校长"
+    ],
+    "notation": "校長先生(こうちょうせんせい)"
+  },
+  {
+    "name": "hanko",
+    "trans": [
+      "名 印章，图章"
+    ],
+    "notation": "判子(はんこ)"
+  },
+  {
+    "name": "kushami",
+    "trans": [
+      "名 喷嚏"
+    ],
+    "notation": "くしゃみ"
+  },
+  {
+    "name": "kizuato",
+    "trans": [
+      "名 伤疤，伤痕"
+    ],
+    "notation": "傷跡(きずあと)"
+  },
+  {
+    "name": "ashikoshi",
+    "trans": [
+      "名 腰腿，下肢"
+    ],
+    "notation": "足腰(あしこし)"
+  },
+  {
+    "name": "otoroeru",
+    "trans": [
+      "自动2 衰弱；衰退；衰亡"
+    ],
+    "notation": "衰(おとろ)える"
+  },
+  {
+    "name": "kodawaru",
+    "trans": [
+      "自动1 讲究；拘泥，计较"
+    ],
+    "notation": "こだわる"
+  },
+  {
+    "name": "kuichigai",
+    "trans": [
+      "名 分歧，不一致；交叉"
+    ],
+    "notation": "食(く)い違(ちが)い"
+  },
+  {
+    "name": "kamigata",
+    "trans": [
+      "名 发型"
+    ],
+    "notation": "髪型(かみがた)"
+  },
+  {
+    "name": "biyouin",
+    "trans": [
+      "名 美容院，理发馆"
+    ],
+    "notation": "美容院(びよういん)"
+  },
+  {
+    "name": "shougen",
+    "trans": [
+      "名·他动3 证言；作证"
+    ],
+    "notation": "証言(しょうげん)"
+  },
+  {
+    "name": "hikoku",
+    "trans": [
+      "名 被告"
+    ],
+    "notation": "被告(ひこく)"
+  },
+  {
+    "name": "yuuzai",
+    "trans": [
+      "名 有罪"
+    ],
+    "notation": "有罪(ゆうざい)"
+  },
+  {
+    "name": "nouryoku",
+    "trans": [
+      "名 能力"
+    ],
+    "notation": "能力(のうりょく)"
+  },
+  {
+    "name": "tsumami",
+    "trans": [
+      "名 （锅盖、器具的）抓手，旋钮；（下酒的）小菜"
+    ],
+    "notation": "つまみ"
+  },
+  {
+    "name": "totte",
+    "trans": [
+      "名 把手，拉手"
+    ],
+    "notation": "取(と)っ手(て)"
+  },
+  {
+    "name": "hontai",
+    "trans": [
+      "名 （机器的）主体，机身；本来面目"
+    ],
+    "notation": "本体(ほんたい)"
+  },
+  {
+    "name": "bamen",
+    "trans": [
+      "名 场面，场景"
+    ],
+    "notation": "場面(ばめん)"
+  },
+  {
+    "name": "youshiki",
+    "trans": [
+      "名 样式，方式；（艺术作品等的）风格"
+    ],
+    "notation": "様式(ようしき)"
+  },
+  {
+    "name": "ato",
+    "trans": [
+      "接尾 ……痕迹；……遗迹"
+    ],
+    "notation": "～跡(あと)"
+  },
+  {
+    "name": "renjitsu",
+    "trans": [
+      "名 连日，连续几天"
+    ],
+    "notation": "連日(れんじつ)"
+  },
+  {
+    "name": "dejitaruoodio",
+    "trans": [
+      "名 数字音响，数码音频（播放器）"
+    ],
+    "notation": "デジタルオーディオ"
+  },
+  {
+    "name": "sanzan",
+    "trans": [
+      "副·ナ形 狠狠地；深深地；凄惨，狼狈"
+    ],
+    "notation": "さんざん"
+  },
+  {
+    "name": "kyoufuu",
+    "trans": [
+      "名 强风，大风"
+    ],
+    "notation": "強風(きょうふう)"
+  },
+  {
+    "name": "pettofuudo",
+    "trans": [
+      "名 宠物食品"
+    ],
+    "notation": "ペットフード"
+  },
+  {
+    "name": "eiseijoutai",
+    "trans": [
+      "名 卫生状况"
+    ],
+    "notation": "衛生状態(えいせいじょうたい)"
+  },
+  {
+    "name": "shokuhi",
+    "trans": [
+      "名 伙食费"
+    ],
+    "notation": "食費(しょくひ)"
+  },
+  {
+    "name": "butsuzou",
+    "trans": [
+      "名 佛像"
+    ],
+    "notation": "仏像(ぶつぞう)"
+  },
+  {
+    "name": "hakaru",
+    "trans": [
+      "他动1 称，量；计量"
+    ],
+    "notation": "量(はか)る"
+  },
+  {
+    "name": "jikkousuru",
+    "trans": [
+      "他动3 实行，执行"
+    ],
+    "notation": "実行(じっこう)する"
+  },
+  {
+    "name": "saigai",
+    "trans": [
+      "名 灾害，灾祸"
+    ],
+    "notation": "災害(さいがい)"
+  },
+  {
+    "name": "shokuryou",
+    "trans": [
+      "名 食材，食物"
+    ],
+    "notation": "食料(しょくりょう)"
+  },
+  {
+    "name": "hojuu",
+    "trans": [
+      "名·他动3 补充"
+    ],
+    "notation": "補充(ほじゅう)"
+  },
+  {
+    "name": "honnin",
+    "trans": [
+      "名 本人"
+    ],
+    "notation": "本人(ほんにん)"
+  },
+  {
+    "name": "kensa",
+    "trans": [
+      "名·他动3 检查，检验"
+    ],
+    "notation": "検査(けんさ)"
+  },
+  {
+    "name": "kawara",
+    "trans": [
+      "名 瓦"
+    ],
+    "notation": "瓦(かわら)"
+  },
+  {
+    "name": "kawarayane",
+    "trans": [
+      "名 瓦屋顶"
+    ],
+    "notation": "瓦屋根(かわらやね)"
+  },
+  {
+    "name": "utsuru",
+    "trans": [
+      "自动1 （影像）映，照"
+    ],
+    "notation": "映(うつ)る"
+  },
+  {
+    "name": "uhousen",
+    "trans": [
+      "名 乌篷船"
+    ],
+    "notation": "烏蓬船(うほうせん)"
+  },
+  {
+    "name": "kame",
+    "trans": [
+      "名 缸，坛子"
+    ],
+    "notation": "かめ"
+  },
+  {
+    "name": "tsumu",
+    "trans": [
+      "自他动1 堆积；装载；积累"
+    ],
+    "notation": "積(つ)む"
+  },
+  {
+    "name": "irai",
+    "trans": [
+      "名·副 以来，以后"
+    ],
+    "notation": "以来(いらい)"
+  },
+  {
+    "name": "shuhou",
+    "trans": [
+      "名 手法，技巧，方法"
+    ],
+    "notation": "手法(しゅほう)"
+  },
+  {
+    "name": "sakaeru",
+    "trans": [
+      "自动2 兴盛，繁荣；显赫"
+    ],
+    "notation": "栄(さか)える"
+  },
+  {
+    "name": "masaka",
+    "trans": [
+      "副 万一；怎能，怎会，不会是……吧"
+    ],
+    "notation": "まさか"
+  },
+  {
+    "name": "shuzou",
+    "trans": [
+      "名 酿酒"
+    ],
+    "notation": "酒造(しゅぞう)"
+  },
+  {
+    "name": "deshitara",
+    "trans": [
+      "接续 那么，如果那样的话（礼貌）"
+    ],
+    "notation": "でしたら"
+  },
+  {
+    "name": "mensuru",
+    "trans": [
+      "自动3 面对，朝向；面临"
+    ],
+    "notation": "面(めん)する"
+  },
+  {
+    "name": "kyoukasho",
+    "trans": [
+      "名 课本，教科书"
+    ],
+    "notation": "教科書(きょうかしょ)"
+  },
+  {
+    "name": "noru",
+    "trans": [
+      "自动1 刊载，登载；放，搁"
+    ],
+    "notation": "載(の)る"
+  },
+  {
+    "name": "tachiyoru",
+    "trans": [
+      "自动1 靠近；顺路去"
+    ],
+    "notation": "立(た)ち寄(よ)る"
+  },
+  {
+    "name": "zukuri",
+    "trans": [
+      "接尾 制作……，打造……；……制"
+    ],
+    "notation": "～作(づく)り"
+  },
+  {
+    "name": "kankei",
+    "trans": [
+      "接尾 与……有关，……方面"
+    ],
+    "notation": "～関係(かんけい)"
+  },
+  {
+    "name": "migite",
+    "trans": [
+      "名 右手"
+    ],
+    "notation": "右手(みぎて)"
+  },
+  {
+    "name": "hidarite",
+    "trans": [
+      "名 左手"
+    ],
+    "notation": "左手(ひだりて)"
+  },
+  {
+    "name": "jiin",
+    "trans": [
+      "名 寺院，寺庙"
+    ],
+    "notation": "寺院(じいん)"
+  },
+  {
+    "name": "yousai",
+    "trans": [
+      "名 要塞"
+    ],
+    "notation": "要塞(ようさい)"
+  },
+  {
+    "name": "ashimoto",
+    "trans": [
+      "名 脚下，身边；脚步"
+    ],
+    "notation": "足元(あしもと)"
+  },
+  {
+    "name": "fureru",
+    "trans": [
+      "自他动2 接触，触碰；涉及，提到；感觉到"
+    ],
+    "notation": "触(ふ)れる"
+  },
+  {
+    "name": "funsui",
+    "trans": [
+      "名 喷泉"
+    ],
+    "notation": "噴水(ふんすい)"
+  },
+  {
+    "name": "suigou",
+    "trans": [
+      "名 水乡"
+    ],
+    "notation": "水郷(すいごう)"
+  },
+  {
+    "name": "chiizu",
+    "trans": [
+      "名 芝士，奶酪"
+    ],
+    "notation": "チーズ"
+  },
+  {
+    "name": "gyakkou",
+    "trans": [
+      "名 逆光"
+    ],
+    "notation": "逆光(ぎゃっこう)"
+  },
+  {
+    "name": "midokoro",
+    "trans": [
+      "名 看点，精彩之处"
+    ],
+    "notation": "見(み)どころ"
+  },
+  {
+    "name": "meisan",
+    "trans": [
+      "名 著名产品，特产"
+    ],
+    "notation": "名産(めいさん)"
+  },
+  {
+    "name": "yuukyuu",
+    "trans": [
+      "名·ナ形 悠久"
+    ],
+    "notation": "悠久(ゆうきゅう)"
+  },
+  {
+    "name": "ichiitaisui",
+    "trans": [
+      "名 一衣带水"
+    ],
+    "notation": "一衣帯水(いちいたいすい)"
+  },
+  {
+    "name": "ringoku",
+    "trans": [
+      "名 邻国"
+    ],
+    "notation": "隣国(りんごく)"
+  },
+  {
+    "name": "itai",
+    "trans": [
+      "名 衣带，腰带"
+    ],
+    "notation": "衣帯(いたい)"
+  },
+  {
+    "name": "obi",
+    "trans": [
+      "名 腰带；带子"
+    ],
+    "notation": "帯(おび)"
+  },
+  {
+    "name": "hedateru",
+    "trans": [
+      "他动2 隔开，间隔"
+    ],
+    "notation": "隔(へだ)てる"
+  },
+  {
+    "name": "tonariau",
+    "trans": [
+      "自动1 相邻，紧挨着"
+    ],
+    "notation": "隣(とな)り合(あ)う"
+  },
+  {
+    "name": "kyouin",
+    "trans": [
+      "名 教员，教师"
+    ],
+    "notation": "教員(きょういん)"
+  },
+  {
+    "name": "giseisha",
+    "trans": [
+      "名 遇难者，牺牲者"
+    ],
+    "notation": "犠牲者(ぎせいしゃ)"
+  },
+  {
+    "name": "sutajiamu",
+    "trans": [
+      "名 运动场，比赛场"
+    ],
+    "notation": "スタジアム"
+  },
+  {
+    "name": "kin'yuu",
+    "trans": [
+      "名 金融"
+    ],
+    "notation": "金融(きんゆう)"
+  },
+  {
+    "name": "omotedoori",
+    "trans": [
+      "名 主要街道，大马路"
+    ],
+    "notation": "表通(おもてどお)り"
+  },
+  {
+    "name": "yuuhi",
+    "trans": [
+      "名 夕阳"
+    ],
+    "notation": "夕日(ゆうひ)"
+  },
+  {
+    "name": "bukkyou",
+    "trans": [
+      "名 佛教"
+    ],
+    "notation": "仏教(ぶっきょう)"
+  },
+  {
+    "name": "nakaba",
+    "trans": [
+      "名 一半；中间；中途"
+    ],
+    "notation": "半(なか)ば"
+  },
+  {
+    "name": "minato",
+    "trans": [
+      "名 港口"
+    ],
+    "notation": "港(みなと)"
+  },
+  {
+    "name": "boueki",
+    "trans": [
+      "名·自动3 贸易"
+    ],
+    "notation": "貿易(ぼうえき)"
+  },
+  {
+    "name": "edo",
+    "trans": [
+      "名 江户（东京旧称）"
+    ],
+    "notation": "江戸(えど)"
+  },
+  {
+    "name": "kinkakuji",
+    "trans": [
+      "名 （京都）金阁寺"
+    ],
+    "notation": "金閣寺(きんかくじ)"
+  },
+  {
+    "name": "muromachi",
+    "trans": [
+      "名 （日本历史）室町；室町时代"
+    ],
+    "notation": "室町(むろまち)"
+  },
+  {
+    "name": "ijuusuru",
+    "trans": [
+      "自动3 移居（国外）"
+    ],
+    "notation": "移住(いじゅう)する"
+  },
+  {
+    "name": "kiyomizudera",
+    "trans": [
+      "名 （京都）清水寺"
+    ],
+    "notation": "清水寺(きよみずでら)"
+  },
+  {
+    "name": "meguru",
+    "trans": [
+      "自动1 围绕，绕着；循环；巡游"
+    ],
+    "notation": "巡(めぐ)る"
+  },
+  {
+    "name": "teiki",
+    "trans": [
+      "名 定期；一定的期限"
+    ],
+    "notation": "定期(ていき)"
+  },
+  {
+    "name": "rainichisuru",
+    "trans": [
+      "自动3 来日本"
+    ],
+    "notation": "来日(らいにち)する"
+  },
+  {
+    "name": "goukakyakusen",
+    "trans": [
+      "名 豪华客轮"
+    ],
+    "notation": "豪華客船(ごうかきゃくせん)"
+  },
+  {
+    "name": "tanjousuru",
+    "trans": [
+      "自动3 出生，诞生；成立，创办"
+    ],
+    "notation": "誕生(たんじょう)する"
+  },
+  {
+    "name": "kyodai",
+    "trans": [
+      "ナ形 巨大的"
+    ],
+    "notation": "巨大(きょだい)"
+  },
+  {
+    "name": "tsunami",
+    "trans": [
+      "名 海啸"
+    ],
+    "notation": "津波(つなみ)"
+  },
+  {
+    "name": "taiheiyou",
+    "trans": [
+      "名 太平洋"
+    ],
+    "notation": "太平洋(たいへいよう)"
+  },
+  {
+    "name": "hyouryuusuru",
+    "trans": [
+      "自动3 漂流，漂泊"
+    ],
+    "notation": "漂流(ひょうりゅう)する"
+  },
+  {
+    "name": "shuu",
+    "trans": [
+      "接尾 ……圈，……周"
+    ],
+    "notation": "～周(しゅう)"
+  },
+  {
+    "name": "kounankochin",
+    "trans": [
+      "名 江南古镇"
+    ],
+    "notation": "江南古鎮(こうなんこちん)"
+  },
+  {
+    "name": "choukou",
+    "trans": [
+      "名 长江"
+    ],
+    "notation": "長江(ちょうこう)"
+  },
+  {
+    "name": "karyuu",
+    "trans": [
+      "名 下游"
+    ],
+    "notation": "下流(かりゅう)"
+  },
+  {
+    "name": "nangan",
+    "trans": [
+      "名 南岸"
+    ],
+    "notation": "南岸(なんがん)"
+  },
+  {
+    "name": "kochin",
+    "trans": [
+      "名 （中国的）古镇"
+    ],
+    "notation": "古鎮(こちん)"
+  },
+  {
+    "name": "suijou",
+    "trans": [
+      "名 水上，水面"
+    ],
+    "notation": "水上(すいじょう)"
+  },
+  {
+    "name": "shoshun",
+    "trans": [
+      "名 初春，早春"
+    ],
+    "notation": "初春(しょしゅん)"
+  },
+  {
+    "name": "hitokiwa",
+    "trans": [
+      "副 格外，尤其"
+    ],
+    "notation": "ひときわ"
+  },
+  {
+    "name": "soboku",
+    "trans": [
+      "名·ナ形 朴素，淳朴；单纯"
+    ],
+    "notation": "素朴(そぼく)"
+  },
+  {
+    "name": "ishidatami",
+    "trans": [
+      "名 石板路，铺石路"
+    ],
+    "notation": "石畳(いしだたみ)"
+  },
+  {
+    "name": "en'en",
+    "trans": [
+      "副·ナ形 没完没了，接连不断"
+    ],
+    "notation": "延々(えんえん)"
+  },
+  {
+    "name": "hikken",
+    "trans": [
+      "名 值得一看，必看"
+    ],
+    "notation": "必見(ひっけん)"
+  },
+  {
+    "name": "kongeki",
+    "trans": [
+      "名 昆曲，昆剧"
+    ],
+    "notation": "昆劇(こんげき)"
+  },
+  {
+    "name": "etsugeki",
+    "trans": [
+      "名 越剧"
+    ],
+    "notation": "越劇(えつげき)"
+  },
+  {
+    "name": "zehitomo",
+    "trans": [
+      "副 一定，务必"
+    ],
+    "notation": "ぜひとも"
+  },
+  {
+    "name": "sendou",
+    "trans": [
+      "名 船夫，船老大"
+    ],
+    "notation": "船頭(せんどう)"
+  },
+  {
+    "name": "hashira",
+    "trans": [
+      "名 柱子；支柱"
+    ],
+    "notation": "柱(はしら)"
+  },
+  {
+    "name": "hodokosu",
+    "trans": [
+      "他动1 施舍，救济；施加，施行"
+    ],
+    "notation": "施(ほどこ)す"
+  },
+  {
+    "name": "amekaze",
+    "trans": [
+      "名 风雨"
+    ],
+    "notation": "雨風(あめかぜ)"
+  },
+  {
+    "name": "hisashi",
+    "trans": [
+      "名 房檐，屋檐；帽檐"
+    ],
+    "notation": "ひさし"
+  },
+  {
+    "name": "miharu",
+    "trans": [
+      "他动1 瞠目而视；看守，监视"
+    ],
+    "notation": "見張(みは)る"
+  },
+  {
+    "name": "fugou",
+    "trans": [
+      "名 富豪，富翁"
+    ],
+    "notation": "富豪(ふごう)"
+  },
+  {
+    "name": "miakiru",
+    "trans": [
+      "自动2 看腻，看厌"
+    ],
+    "notation": "見飽(みあ)きる"
+  },
+  {
+    "name": "shoutengai",
+    "trans": [
+      "名 商店街，商业街"
+    ],
+    "notation": "商店街(しょうてんがい)"
+  },
+  {
+    "name": "irokoi",
+    "trans": [
+      "イ形 浓郁的，明显的"
+    ],
+    "notation": "色濃(いろこ)い"
+  },
+  {
+    "name": "michihaba",
+    "trans": [
+      "名 路宽"
+    ],
+    "notation": "道幅(みちはば)"
+  },
+  {
+    "name": "ryougawa",
+    "trans": [
+      "名 两侧"
+    ],
+    "notation": "両側(りょうがわ)"
+  },
+  {
+    "name": "issengai",
+    "trans": [
+      "名 （西塘等古镇的）一线街，极窄的小巷"
+    ],
+    "notation": "一線街(いっせんがい)"
+  },
+  {
+    "name": "shinboru",
+    "trans": [
+      "名 象征；符号"
+    ],
+    "notation": "シンボル"
+  },
+  {
+    "name": "mewomiharu",
+    "trans": [
+      "连语 （因惊讶、感叹）睁大眼睛"
+    ],
+    "notation": "目(め)を見張(みは)る"
+  },
+  {
+    "name": "meguri",
+    "trans": [
+      "接尾 ……巡游，……之旅"
+    ],
+    "notation": "～巡(めぐ)り"
+  },
+  {
+    "name": "shiki",
+    "trans": [
+      "名 四季"
+    ],
+    "notation": "四季(しき)"
+  },
+  {
+    "name": "zaigaku",
+    "trans": [
+      "名·自动3 在校，上学"
+    ],
+    "notation": "在学(ざいがく)"
+  },
+  {
+    "name": "shitsudo",
+    "trans": [
+      "名 湿度"
+    ],
+    "notation": "湿度(しつど)"
+  },
+  {
+    "name": "mushiatsui",
+    "trans": [
+      "イ形 闷热的"
+    ],
+    "notation": "蒸(む)し暑(あつ)い"
+  },
+  {
+    "name": "youchien",
+    "trans": [
+      "名 幼儿园"
+    ],
+    "notation": "幼稚園(ようちえん)"
+  },
+  {
+    "name": "zokuzoku",
+    "trans": [
+      "副 接连不断地，陆续"
+    ],
+    "notation": "続々(ぞくぞく)"
+  },
+  {
+    "name": "moumou",
+    "trans": [
+      "副 （烟、尘等）弥漫，滚滚"
+    ],
+    "notation": "もうもう"
+  },
+  {
+    "name": "kemuri",
+    "trans": [
+      "名 烟，烟状物"
+    ],
+    "notation": "煙(けむり)"
+  },
+  {
+    "name": "mania",
+    "trans": [
+      "名 ……迷，爱好者"
+    ],
+    "notation": "マニア"
+  },
+  {
+    "name": "bokin",
+    "trans": [
+      "名·自动3 募捐"
+    ],
+    "notation": "募金(ぼきん)"
+  },
+  {
+    "name": "keshou",
+    "trans": [
+      "名·自动3 化妆，打扮"
+    ],
+    "notation": "化粧(けしょう)"
+  },
+  {
+    "name": "sousakukatsudou",
+    "trans": [
+      "名 搜索行动"
+    ],
+    "notation": "捜索活動(そうさくかつどう)"
+  },
+  {
+    "name": "kenkyuukaihatsu",
+    "trans": [
+      "名 研究开发，研发"
+    ],
+    "notation": "研究開発(けんきゅうかいはつ)"
+  },
+  {
+    "name": "shujinkou",
+    "trans": [
+      "名 主人公，主角"
+    ],
+    "notation": "主人公(しゅじんこう)"
+  },
+  {
+    "name": "akiru",
+    "trans": [
+      "自动2 腻烦，厌烦"
+    ],
+    "notation": "飽(あ)きる"
+  },
+  {
+    "name": "tabeakiru",
+    "trans": [
+      "他动2 吃腻，吃厌"
+    ],
+    "notation": "食(た)べ飽(あ)きる"
+  },
+  {
+    "name": "kikiakiru",
+    "trans": [
+      "他动2 听腻，听厌"
+    ],
+    "notation": "聞(き)き飽(あ)きる"
+  },
+  {
+    "name": "gaka",
+    "trans": [
+      "名 画家"
+    ],
+    "notation": "画家(がか)"
+  },
+  {
+    "name": "kurabu",
+    "trans": [
+      "名 俱乐部"
+    ],
+    "notation": "クラブ"
+  },
+  {
+    "name": "seisaku",
+    "trans": [
+      "名 政策"
+    ],
+    "notation": "政策(せいさく)"
+  },
+  {
+    "name": "kyuujinnan",
+    "trans": [
+      "名 招工难"
+    ],
+    "notation": "求人難(きゅうじんなん)"
+  },
+  {
+    "name": "imasara",
+    "trans": [
+      "副 事到如今；（后接否定）现在再……（也没用）"
+    ],
+    "notation": "今(いま)さら"
+  },
+  {
+    "name": "fuzei",
+    "trans": [
+      "名 情趣，风情，韵味"
+    ],
+    "notation": "風情(ふぜい)"
+  },
+  {
+    "name": "iwayuru",
+    "trans": [
+      "连体 所谓，常说的"
+    ],
+    "notation": "いわゆる"
+  },
+  {
+    "name": "byoushasuru",
+    "trans": [
+      "他动3 描写，描绘"
+    ],
+    "notation": "描写(びょうしゃ)する"
+  },
+  {
+    "name": "sho",
+    "trans": [
+      "接头 初……，早……"
+    ],
+    "notation": "初(しょ)～"
+  },
+  {
+    "name": "ban",
+    "trans": [
+      "接头 晚……"
+    ],
+    "notation": "晩(ばん)～"
+  },
+  {
+    "name": "shoki",
+    "trans": [
+      "名 初期"
+    ],
+    "notation": "初期(しょき)"
+  },
+  {
+    "name": "oshisusumeru",
+    "trans": [
+      "他动2 推进，推动，推行"
+    ],
+    "notation": "推(お)し進(すす)める"
+  },
+  {
+    "name": "tekisuru",
+    "trans": [
+      "自动3 适合，适于"
+    ],
+    "notation": "適(てき)する"
+  },
+  {
+    "name": "shougai",
+    "trans": [
+      "名 一生，终生"
+    ],
+    "notation": "生涯(しょうがい)"
+  },
+  {
+    "name": "shinraikankei",
+    "trans": [
+      "名 信赖关系，互信"
+    ],
+    "notation": "信頼関係(しんらいかんけい)"
+  },
+  {
+    "name": "koto",
+    "trans": [
+      "名 古都"
+    ],
+    "notation": "古都(こと)"
+  },
+  {
+    "name": "yuukou",
+    "trans": [
+      "名 友好"
+    ],
+    "notation": "友好(ゆうこう)"
+  },
+  {
+    "name": "heibayou",
+    "trans": [
+      "名 兵马俑"
+    ],
+    "notation": "兵馬俑(へいばよう)"
+  },
+  {
+    "name": "riidaashippu",
+    "trans": [
+      "名 领导力，统率力"
+    ],
+    "notation": "リーダーシップ"
+  },
+  {
+    "name": "misuteriitsuaa",
+    "trans": [
+      "名 神秘旅行（目的地保密的旅行团）"
+    ],
+    "notation": "ミステリーツアー"
+  },
+  {
+    "name": "kenbutsu",
+    "trans": [
+      "名·他动3 参观，游览"
+    ],
+    "notation": "見物(けんぶつ)"
+  },
+  {
+    "name": "umetsukusu",
+    "trans": [
+      "他动1 挤满，填满"
+    ],
+    "notation": "埋(う)め尽(つ)くす"
+  },
+  {
+    "name": "ketsuron",
+    "trans": [
+      "名·自动3 结论"
+    ],
+    "notation": "結論(けつろん)"
+  },
+  {
+    "name": "sanchou",
+    "trans": [
+      "名 山顶，山峰"
+    ],
+    "notation": "山頂(さんちょう)"
+  },
+  {
+    "name": "tankyuushin",
+    "trans": [
+      "名 探求心，求知欲"
+    ],
+    "notation": "探求心(たんきゅうしん)"
+  },
+  {
+    "name": "shin",
+    "trans": [
+      "接尾 ……心"
+    ],
+    "notation": "～心(しん)"
+  },
+  {
+    "name": "nante",
+    "trans": [
+      "副·助 多么，竟然；……之类的，说什么……"
+    ],
+    "notation": "なんて"
+  },
+  {
+    "name": "nagameru",
+    "trans": [
+      "他动2 眺望；注视"
+    ],
+    "notation": "眺(なが)める"
+  },
+  {
+    "name": "fushizen",
+    "trans": [
+      "名·ナ形 不自然，做作"
+    ],
+    "notation": "不自然(ふしぜん)"
+  },
+  {
+    "name": "naitokuruujingu",
+    "trans": [
+      "名 夜间游船，夜航观光"
+    ],
+    "notation": "ナイトクルージング"
+  },
+  {
+    "name": "kaijou",
+    "trans": [
+      "名 海上"
+    ],
+    "notation": "海上(かいじょう)"
+  },
+  {
+    "name": "teihakusuru",
+    "trans": [
+      "自动3 停泊"
+    ],
+    "notation": "停泊(ていはく)する"
+  },
+  {
+    "name": "sorenara",
+    "trans": [
+      "接续 如果那样"
+    ],
+    "notation": "それなら"
+  },
+  {
+    "name": "issai",
+    "trans": [
+      "名·副 一切，全部，都"
+    ],
+    "notation": "一切(いっさい)"
+  },
+  {
+    "name": "kyouretsu",
+    "trans": [
+      "ナ形 强烈的（地震、刺激、作用等）"
+    ],
+    "notation": "強烈(きょうれつ)"
+  },
+  {
+    "name": "shinario",
+    "trans": [
+      "名 脚本，剧本"
+    ],
+    "notation": "シナリオ"
+  },
+  {
+    "name": "shuuseisuru",
+    "trans": [
+      "他动3 修正，改正"
+    ],
+    "notation": "修正(しゅうせい)する"
+  },
+  {
+    "name": "hyakumandorunoyakei",
+    "trans": [
+      "连语 百万美元夜景（形容极美的夜景）"
+    ],
+    "notation": "百万(ひゃくまん)ドルの夜景(やけい)"
+  },
+  {
+    "name": "touhounoshinju",
+    "trans": [
+      "连语 （香港的美称）东方之珠"
+    ],
+    "notation": "東方(とうほう)の真珠(しんじゅ)"
+  },
+  {
+    "name": "oo",
+    "trans": [
+      "感叹 （惊讶、感叹、应答）哦，啊"
+    ],
+    "notation": "おお"
+  },
+  {
+    "name": "tsuru",
+    "trans": [
+      "他动1 钓（鱼）；引诱"
+    ],
+    "notation": "釣(つ)る"
+  },
+  {
+    "name": "tanomoshii",
+    "trans": [
+      "イ形 可靠的，有把握的；有出息的"
+    ],
+    "notation": "頼(たの)もしい"
+  },
+  {
+    "name": "oshaberi",
+    "trans": [
+      "名·ナ形·自动3 爱说话，健谈；闲谈"
+    ],
+    "notation": "おしゃべり"
+  },
+  {
+    "name": "kawairashii",
+    "trans": [
+      "イ形 可爱的，惹人喜爱的"
+    ],
+    "notation": "かわいらしい"
+  },
+  {
+    "name": "nousanbutsu",
+    "trans": [
+      "名 农产品"
+    ],
+    "notation": "農産物(のうさんぶつ)"
+  },
+  {
+    "name": "fuyasu",
+    "trans": [
+      "他动1 增加"
+    ],
+    "notation": "増(ふ)やす"
+  },
+  {
+    "name": "mushiba",
+    "trans": [
+      "名 虫牙，龋齿"
+    ],
+    "notation": "虫歯(むしば)"
+  },
+  {
+    "name": "haisha",
+    "trans": [
+      "名 牙科医生"
+    ],
+    "notation": "歯医者(はいしゃ)"
+  },
+  {
+    "name": "nomikai",
+    "trans": [
+      "名 聚餐，酒会"
+    ],
+    "notation": "飲(の)み会(かい)"
+  },
+  {
+    "name": "atehamaru",
+    "trans": [
+      "自动1 适用，符合，恰当"
+    ],
+    "notation": "当(あ)てはまる"
+  },
+  {
+    "name": "sukaafu",
+    "trans": [
+      "名 围巾，披肩"
+    ],
+    "notation": "スカーフ"
+  },
+  {
+    "name": "gyanburu",
+    "trans": [
+      "名 赌博"
+    ],
+    "notation": "ギャンブル"
+  },
+  {
+    "name": "sekininwotoru",
+    "trans": [
+      "连语 负责任，（引咎）承担责任"
+    ],
+    "notation": "責任(せきにん)を取(と)る"
+  },
+  {
+    "name": "eigakantoku",
+    "trans": [
+      "名 电影导演"
+    ],
+    "notation": "映画監督(えいがかんとく)"
+  },
+  {
+    "name": "tengoku",
+    "trans": [
+      "名 天堂，天国"
+    ],
+    "notation": "天国(てんごく)"
+  },
+  {
+    "name": "jigoku",
+    "trans": [
+      "名 地狱"
+    ],
+    "notation": "地獄(じごく)"
+  },
+  {
+    "name": "yokogiru",
+    "trans": [
+      "自动1 横过，横穿"
+    ],
+    "notation": "横切(よこぎ)る"
+  },
+  {
+    "name": "nagareboshi",
+    "trans": [
+      "名 流星"
+    ],
+    "notation": "流(なが)れ星(ぼし)"
+  },
+  {
+    "name": "biza",
+    "trans": [
+      "名 签证"
+    ],
+    "notation": "ビザ"
+  },
+  {
+    "name": "naritatsu",
+    "trans": [
+      "自动1 成立，谈妥；构成；划得来"
+    ],
+    "notation": "成(な)り立(た)つ"
+  },
+  {
+    "name": "nouritsu",
+    "trans": [
+      "名 效率；劳动生产率"
+    ],
+    "notation": "能率(のうりつ)"
+  },
+  {
+    "name": "saikensuru",
+    "trans": [
+      "他动3 重建"
+    ],
+    "notation": "再建(さいけん)する"
+  },
+  {
+    "name": "mukougishi",
+    "trans": [
+      "名 对岸"
+    ],
+    "notation": "向(む)こう岸(ぎし)"
+  },
+  {
+    "name": "kyori",
+    "trans": [
+      "名 距离，间隔"
+    ],
+    "notation": "距離(きょり)"
+  },
+  {
+    "name": "hakaru",
+    "trans": [
+      "他动1 丈量，测量"
+    ],
+    "notation": "測(はか)る"
+  },
+  {
+    "name": "kizutsukeru",
+    "trans": [
+      "他动2 弄伤，伤害；损坏"
+    ],
+    "notation": "傷(きず)つける"
+  },
+  {
+    "name": "kakujitsu",
+    "trans": [
+      "名·ナ形 准确，确凿；可靠"
+    ],
+    "notation": "確実(かくじつ)"
+  },
+  {
+    "name": "yumewomiru",
+    "trans": [
+      "连语 做梦；梦想"
+    ],
+    "notation": "夢(ゆめ)を見(み)る"
+  },
+  {
+    "name": "kinpakusuru",
+    "trans": [
+      "自动3 紧迫，紧张"
+    ],
+    "notation": "緊迫(きんぱく)する"
+  },
+  {
+    "name": "chuudansuru",
+    "trans": [
+      "自他动3 中断，断开，中止"
+    ],
+    "notation": "中断(ちゅうだん)する"
+  },
+  {
+    "name": "housoukyoku",
+    "trans": [
+      "名 电视台，广播电台"
+    ],
+    "notation": "放送局(ほうそうきょく)"
+  },
+  {
+    "name": "koukokushuunyuu",
+    "trans": [
+      "名 广告收入"
+    ],
+    "notation": "広告収入(こうこくしゅうにゅう)"
+  },
+  {
+    "name": "un'eisuru",
+    "trans": [
+      "他动3 运营，经营，管理"
+    ],
+    "notation": "運営(うんえい)する"
+  },
+  {
+    "name": "shitagatte",
+    "trans": [
+      "接续 因此，因而"
+    ],
+    "notation": "したがって"
+  },
+  {
+    "name": "mokuteki",
+    "trans": [
+      "名 目的"
+    ],
+    "notation": "目的(もくてき)"
+  },
+  {
+    "name": "koukokunushi",
+    "trans": [
+      "名 广告主，广告客户"
+    ],
+    "notation": "広告主(こうこくぬし)"
+  },
+  {
+    "name": "rigai",
+    "trans": [
+      "名 利害，得失"
+    ],
+    "notation": "利害(りがい)"
+  },
+  {
+    "name": "tsuneni",
+    "trans": [
+      "副 经常，时常"
+    ],
+    "notation": "常(つね)に"
+  },
+  {
+    "name": "tairitsusuru",
+    "trans": [
+      "自动3 对立，冲突"
+    ],
+    "notation": "対立(たいりつ)する"
+  },
+  {
+    "name": "channeru",
+    "trans": [
+      "名 频道，波段；航道"
+    ],
+    "notation": "チャンネル"
+  },
+  {
+    "name": "kioku",
+    "trans": [
+      "名·他动3 记忆，记住"
+    ],
+    "notation": "記憶(きおく)"
+  },
+  {
+    "name": "shiiemusongu",
+    "trans": [
+      "名 广告歌曲"
+    ],
+    "notation": "CMソング"
+  },
+  {
+    "name": "shitashimu",
+    "trans": [
+      "自动1 亲切，亲密；爱好，喜好"
+    ],
+    "notation": "親(した)しむ"
+  },
+  {
+    "name": "tarento",
+    "trans": [
+      "名 艺人，明星；才能"
+    ],
+    "notation": "タレント"
+  },
+  {
+    "name": "kiyousuru",
+    "trans": [
+      "他动3 起用，任用"
+    ],
+    "notation": "起用(きよう)する"
+  },
+  {
+    "name": "ichiryuu",
+    "trans": [
+      "名 一流，头等；一个流派"
+    ],
+    "notation": "一流(いちりゅう)"
+  },
+  {
+    "name": "shutsuensuru",
+    "trans": [
+      "自动3 演出，登台表演"
+    ],
+    "notation": "出演(しゅつえん)する"
+  },
+  {
+    "name": "merodi",
+    "trans": [
+      "名 旋律，曲调"
+    ],
+    "notation": "メロディ"
+  },
+  {
+    "name": "shibashiba",
+    "trans": [
+      "副 屡次，常常"
+    ],
+    "notation": "しばしば"
+  },
+  {
+    "name": "tsukuriageru",
+    "trans": [
+      "他动2 做成，创作出，建立"
+    ],
+    "notation": "作(つく)り上(あ)げる"
+  },
+  {
+    "name": "kouken",
+    "trans": [
+      "名·自动3 贡献"
+    ],
+    "notation": "貢献(こうけん)"
+  },
+  {
+    "name": "messeeji",
+    "trans": [
+      "名 消息，信息"
+    ],
+    "notation": "メッセージ"
+  },
+  {
+    "name": "hasshinsuru",
+    "trans": [
+      "自他动3 发信，发报"
+    ],
+    "notation": "発信(はっしん)する"
+  },
+  {
+    "name": "bakudai",
+    "trans": [
+      "名·ナ形 莫大，巨大"
+    ],
+    "notation": "莫大(ばくだい)"
+  },
+  {
+    "name": "tema",
+    "trans": [
+      "名 工夫，劳力和时间"
+    ],
+    "notation": "手間(てま)"
+  },
+  {
+    "name": "gawa",
+    "trans": [
+      "接尾 ……一侧，……方面"
+    ],
+    "notation": "～側(がわ)"
+  },
+  {
+    "name": "anotekonotewotsukatte",
+    "trans": [
+      "连语 想方设法，千方百计"
+    ],
+    "notation": "あの手(て)この手(て)を使(つか)って"
+  },
+  {
+    "name": "shirazushirazunouchini",
+    "trans": [
+      "连语 不知不觉中"
+    ],
+    "notation": "知(し)らず知(し)らずのうちに"
+  },
+  {
+    "name": "chou",
+    "trans": [
+      "接头 超……，非常……"
+    ],
+    "notation": "超(ちょう)～"
+  },
+  {
+    "name": "koui",
+    "trans": [
+      "名 行为，举动"
+    ],
+    "notation": "行為(こうい)"
+  },
+  {
+    "name": "meiwakusuru",
+    "trans": [
+      "自动3 麻烦，烦恼；为难，添麻烦"
+    ],
+    "notation": "迷惑(めいわく)する"
+  },
+  {
+    "name": "yuubin'uke",
+    "trans": [
+      "名 （自家的）信箱，邮件箱"
+    ],
+    "notation": "郵便受(ゆうびんう)け"
+  },
+  {
+    "name": "juumin",
+    "trans": [
+      "名 居民"
+    ],
+    "notation": "住民(じゅうみん)"
+  },
+  {
+    "name": "souon",
+    "trans": [
+      "名 噪声"
+    ],
+    "notation": "騒音(そうおん)"
+  },
+  {
+    "name": "benpi",
+    "trans": [
+      "名·自动3 便秘"
+    ],
+    "notation": "便秘(べんぴ)"
+  },
+  {
+    "name": "sakkakusuru",
+    "trans": [
+      "自动3 错觉，误会"
+    ],
+    "notation": "錯覚(さっかく)する"
+  },
+  {
+    "name": "jikochuushinteki",
+    "trans": [
+      "ナ形 以自我为中心的，自私的"
+    ],
+    "notation": "自己中心的(じこちゅうしんてき)"
+  },
+  {
+    "name": "shuunin",
+    "trans": [
+      "名·自动3 就任，上任"
+    ],
+    "notation": "就任(しゅうにん)"
+  },
+  {
+    "name": "inemuri",
+    "trans": [
+      "名·自动3 瞌睡，打盹儿"
+    ],
+    "notation": "居眠(いねむ)り"
+  },
+  {
+    "name": "ouensuru",
+    "trans": [
+      "他动3 声援；支援，援助"
+    ],
+    "notation": "応援(おうえん)する"
+  },
+  {
+    "name": "hisho",
+    "trans": [
+      "名 秘书"
+    ],
+    "notation": "秘書(ひしょ)"
+  },
+  {
+    "name": "kounyuusuru",
+    "trans": [
+      "他动3 购买，采购"
+    ],
+    "notation": "購入(こうにゅう)する"
+  },
+  {
+    "name": "kinmedaru",
+    "trans": [
+      "名 金牌"
+    ],
+    "notation": "金(きん)メダル"
+  },
+  {
+    "name": "choujo",
+    "trans": [
+      "名 长女，大女儿"
+    ],
+    "notation": "長女(ちょうじょ)"
+  },
+  {
+    "name": "dantaikoudou",
+    "trans": [
+      "名·自动3 集体行动"
+    ],
+    "notation": "団体行動(だんたいこうどう)"
+  },
+  {
+    "name": "yuudou",
+    "trans": [
+      "名·他动3 引导，诱导"
+    ],
+    "notation": "誘導(ゆうどう)"
+  },
+  {
+    "name": "songai",
+    "trans": [
+      "名·自他动3 损害，损失，损伤"
+    ],
+    "notation": "損害(そんがい)"
+  },
+  {
+    "name": "sonshitsu",
+    "trans": [
+      "名·自他动3 损失；损耗"
+    ],
+    "notation": "損失(そんしつ)"
+  },
+  {
+    "name": "kakaeru",
+    "trans": [
+      "他动2 抱着；承担，担负"
+    ],
+    "notation": "抱(かか)える"
+  },
+  {
+    "name": "dai",
+    "trans": [
+      "接尾 （题目的数量）……题；题目"
+    ],
+    "notation": "～題(だい)"
+  },
+  {
+    "name": "nengajou",
+    "trans": [
+      "名 贺年卡"
+    ],
+    "notation": "年賀状(ねんがじょう)"
+  },
+  {
+    "name": "igaito",
+    "trans": [
+      "副 意外地，出乎意料"
+    ],
+    "notation": "意外(いがい)と"
+  },
+  {
+    "name": "jitsuryoku",
+    "trans": [
+      "名 实力"
+    ],
+    "notation": "実力(じつりょく)"
+  },
+  {
+    "name": "mihon",
+    "trans": [
+      "名 样品；榜样，范例"
+    ],
+    "notation": "見本(みほん)"
+  },
+  {
+    "name": "kouhai",
+    "trans": [
+      "名 晚辈；学弟，学妹"
+    ],
+    "notation": "後輩(こうはい)"
+  },
+  {
+    "name": "hikkurikaeru",
+    "trans": [
+      "自动1 翻倒，翻过来；颠倒，逆转"
+    ],
+    "notation": "引(ひ)っくり返(かえ)る"
+  },
+  {
+    "name": "orosoka",
+    "trans": [
+      "ナ形 马虎，疏忽，不认真"
+    ],
+    "notation": "おろそか"
+  },
+  {
+    "name": "shiteiken",
+    "trans": [
+      "名 对号票，对号入座票"
+    ],
+    "notation": "指定券(していけん)"
+  },
+  {
+    "name": "shougo",
+    "trans": [
+      "名 正午，中午十二点"
+    ],
+    "notation": "正午(しょうご)"
+  },
+  {
+    "name": "kanreki",
+    "trans": [
+      "名 花甲，满六十岁"
+    ],
+    "notation": "還暦(かんれき)"
+  },
+  {
+    "name": "senkou",
+    "trans": [
+      "名·他动3 甄选，选拔"
+    ],
+    "notation": "選考(せんこう)"
+  },
+  {
+    "name": "gesuto",
+    "trans": [
+      "名 客人；嘉宾"
+    ],
+    "notation": "ゲスト"
+  },
+  {
+    "name": "yatta",
+    "trans": [
+      "感叹 太好了，太棒了，成功了"
+    ],
+    "notation": "やった"
+  },
+  {
+    "name": "kosu",
+    "trans": [
+      "他动1 超过，胜过；越过，度过"
+    ],
+    "notation": "超(こ)す"
+  },
+  {
+    "name": "bumon",
+    "trans": [
+      "名 部门"
+    ],
+    "notation": "部門(ぶもん)"
+  },
+  {
+    "name": "osaeru",
+    "trans": [
+      "他动2 按住，压住；抓住，掌握；控制，抑制"
+    ],
+    "notation": "押(お)さえる"
+  },
+  {
+    "name": "zuiichi",
+    "trans": [
+      "名 首屈一指，第一"
+    ],
+    "notation": "随一(ずいいち)"
+  },
+  {
+    "name": "souryourichou",
+    "trans": [
+      "名 行政总厨，总厨师长"
+    ],
+    "notation": "総料理長(そうりょうりちょう)"
+  },
+  {
+    "name": "tokkyuuchourishi",
+    "trans": [
+      "名 特级厨师"
+    ],
+    "notation": "特級調理師(とっきゅうちょうりし)"
+  },
+  {
+    "name": "udemae",
+    "trans": [
+      "名 能力，本事"
+    ],
+    "notation": "腕前(うでまえ)"
+  },
+  {
+    "name": "nintei",
+    "trans": [
+      "名·他动3 认定，认可"
+    ],
+    "notation": "認定(にんてい)"
+  },
+  {
+    "name": "rankuzuke",
+    "trans": [
+      "名·他动3 评定等级，排名"
+    ],
+    "notation": "ランク付(づ)け"
+  },
+  {
+    "name": "ashiwohakobu",
+    "trans": [
+      "连语 特意前往，亲自去"
+    ],
+    "notation": "足(あし)を運(はこ)ぶ"
+  },
+  {
+    "name": "suu",
+    "trans": [
+      "接头 几……，数……"
+    ],
+    "notation": "数(すう)～"
+  },
+  {
+    "name": "kon'yakusuru",
+    "trans": [
+      "自动3 婚约；订婚"
+    ],
+    "notation": "婚約(こんやく)する"
+  },
+  {
+    "name": "susumeru",
+    "trans": [
+      "他动2 劝，劝告；推荐"
+    ],
+    "notation": "すすめる"
+  },
+  {
+    "name": "hitokuchi",
+    "trans": [
+      "名 一口；（投资等的）一份"
+    ],
+    "notation": "一口(ひとくち)"
+  },
+  {
+    "name": "uuru",
+    "trans": [
+      "名 羊毛，毛织品"
+    ],
+    "notation": "ウール"
+  },
+  {
+    "name": "tezawari",
+    "trans": [
+      "名 手感，触感"
+    ],
+    "notation": "手触(てざわ)り"
+  },
+  {
+    "name": "sutorappu",
+    "trans": [
+      "名 （手机等的）挂绳，吊带；肩带"
+    ],
+    "notation": "ストラップ"
+  },
+  {
+    "name": "igirisujin",
+    "trans": [
+      "名 英国人"
+    ],
+    "notation": "イギリス人(じん)"
+  },
+  {
+    "name": "hige",
+    "trans": [
+      "名 胡子，胡须"
+    ],
+    "notation": "ひげ"
+  },
+  {
+    "name": "hayasu",
+    "trans": [
+      "他动1 使（植物等）生长；留（胡子）"
+    ],
+    "notation": "生(は)やす"
+  },
+  {
+    "name": "kappu",
+    "trans": [
+      "名 杯子"
+    ],
+    "notation": "カップ"
+  },
+  {
+    "name": "midareru",
+    "trans": [
+      "自动2 乱，不太平；杂乱；混乱"
+    ],
+    "notation": "乱(みだ)れる"
+  },
+  {
+    "name": "nenmatsu",
+    "trans": [
+      "名 年底"
+    ],
+    "notation": "年末(ねんまつ)"
+  },
+  {
+    "name": "koushiki",
+    "trans": [
+      "名 正式；（数学）公式"
+    ],
+    "notation": "公式(こうしき)"
+  },
+  {
+    "name": "muron",
+    "trans": [
+      "副 不用说，当然"
+    ],
+    "notation": "無論(むろん)"
+  },
+  {
+    "name": "hiza",
+    "trans": [
+      "名 膝盖"
+    ],
+    "notation": "ひざ"
+  },
+  {
+    "name": "chuushoukigyou",
+    "trans": [
+      "名 中小企业"
+    ],
+    "notation": "中小企業(ちゅうしょうきぎょう)"
+  },
+  {
+    "name": "yuunou",
+    "trans": [
+      "名·ナ形 有才能（的人），能干"
+    ],
+    "notation": "有能(ゆうのう)"
+  },
+  {
+    "name": "keikokusuru",
+    "trans": [
+      "自他动3 警告"
+    ],
+    "notation": "警告(けいこく)する"
+  },
+  {
+    "name": "chou",
+    "trans": [
+      "名 肠，肠子"
+    ],
+    "notation": "腸(ちょう)"
+  },
+  {
+    "name": "kanzou",
+    "trans": [
+      "名 肝脏"
+    ],
+    "notation": "肝臓(かんぞう)"
+  },
+  {
+    "name": "suujitsu",
+    "trans": [
+      "名 几天，数日"
+    ],
+    "notation": "数日(すうじつ)"
+  },
+  {
+    "name": "osewasamadeshita",
+    "trans": [
+      "寒暄 承蒙关照，麻烦您了"
+    ],
+    "notation": "お世話様(せわさま)でした"
+  },
+  {
+    "name": "katagata",
+    "trans": [
+      "名·副 各位，诸位；这个那个，种种"
+    ],
+    "notation": "方々(かたがた)"
+  },
+  {
+    "name": "henshuubu",
+    "trans": [
+      "名 编辑部"
+    ],
+    "notation": "編集部(へんしゅうぶ)"
+  },
+  {
+    "name": "okurimukae",
+    "trans": [
+      "名·他动3 接送，迎送"
+    ],
+    "notation": "送(おく)り迎(むか)え"
+  },
+  {
+    "name": "tehai",
+    "trans": [
+      "名·他动3 筹备，安排"
+    ],
+    "notation": "手配(てはい)"
+  },
+  {
+    "name": "kekkin",
+    "trans": [
+      "名·自动3 缺勤，请假"
+    ],
+    "notation": "欠勤(けっきん)"
+  },
+  {
+    "name": "yaruki",
+    "trans": [
+      "名 干劲，积极性"
+    ],
+    "notation": "やる気(き)"
+  },
+  {
+    "name": "tenjikai",
+    "trans": [
+      "名 展览会，展示会"
+    ],
+    "notation": "展示会(てんじかい)"
+  },
+  {
+    "name": "geemu",
+    "trans": [
+      "名 游戏；竞技，比赛"
+    ],
+    "notation": "ゲーム"
+  },
+  {
+    "name": "toreeningusuru",
+    "trans": [
+      "自动3 练习，训练"
+    ],
+    "notation": "トレーニングする"
+  },
+  {
+    "name": "kansouki",
+    "trans": [
+      "名 烘干机，干燥机"
+    ],
+    "notation": "乾燥機(かんそうき)"
+  },
+  {
+    "name": "senzai",
+    "trans": [
+      "名 洗涤剂，洗衣剂"
+    ],
+    "notation": "洗剤(せんざい)"
+  },
+  {
+    "name": "kanwa",
+    "trans": [
+      "名·自他动3 缓和，放宽"
+    ],
+    "notation": "緩和(かんわ)"
+  },
+  {
+    "name": "betonamugo",
+    "trans": [
+      "名 越南语"
+    ],
+    "notation": "ベトナム語(ご)"
+  },
+  {
+    "name": "kinsei",
+    "trans": [
+      "名 近世（日本史上多指江户时代）"
+    ],
+    "notation": "近世(きんせい)"
+  },
+  {
+    "name": "ki",
+    "trans": [
+      "接尾 ……机，……器"
+    ],
+    "notation": "～機(き)"
+  },
+  {
+    "name": "kazoeru",
+    "trans": [
+      "他动2 数，计算；列举"
+    ],
+    "notation": "数(かぞ)える"
+  },
+  {
+    "name": "makizushi",
+    "trans": [
+      "名 卷寿司，寿司卷"
+    ],
+    "notation": "巻(ま)き寿司(ずし)"
+  },
+  {
+    "name": "nigirizushi",
+    "trans": [
+      "名 握寿司，手捏寿司"
+    ],
+    "notation": "握(にぎ)り寿司(ずし)"
+  },
+  {
+    "name": "namazakana",
+    "trans": [
+      "名 生鱼"
+    ],
+    "notation": "生魚(なまざかな)"
+  },
+  {
+    "name": "oujiru",
+    "trans": [
+      "自动2 响应，接受；答应；按照，根据"
+    ],
+    "notation": "応(おう)じる"
+  },
+  {
+    "name": "sousakuryouri",
+    "trans": [
+      "名 创意菜，新创菜式"
+    ],
+    "notation": "創作料理(そうさくりょうり)"
+  },
+  {
+    "name": "nori",
+    "trans": [
+      "名 紫菜，海苔"
+    ],
+    "notation": "のり"
+  },
+  {
+    "name": "norimaki",
+    "trans": [
+      "名 紫菜卷寿司"
+    ],
+    "notation": "のり巻(ま)き"
+  },
+  {
+    "name": "sotogawa",
+    "trans": [
+      "名 外侧"
+    ],
+    "notation": "外側(そとがわ)"
+  },
+  {
+    "name": "maku",
+    "trans": [
+      "自他动1 卷；缠绕；拧，上发条"
+    ],
+    "notation": "巻(ま)く"
+  },
+  {
+    "name": "uramaki",
+    "trans": [
+      "名 反卷寿司（紫菜在里、米饭在外）"
+    ],
+    "notation": "裏巻(うらま)き"
+  },
+  {
+    "name": "abokado",
+    "trans": [
+      "名 牛油果，鳄梨"
+    ],
+    "notation": "アボカド"
+  },
+  {
+    "name": "kanikama",
+    "trans": [
+      "名 蟹味棒，仿蟹肉"
+    ],
+    "notation": "カニカマ"
+  },
+  {
+    "name": "saamon",
+    "trans": [
+      "名 三文鱼，鲑鱼"
+    ],
+    "notation": "サーモン"
+  },
+  {
+    "name": "maguro",
+    "trans": [
+      "名 金枪鱼"
+    ],
+    "notation": "マグロ"
+  },
+  {
+    "name": "soosu",
+    "trans": [
+      "名 调味汁"
+    ],
+    "notation": "ソース"
+  },
+  {
+    "name": "tsukeru",
+    "trans": [
+      "他动2 腌，泡"
+    ],
+    "notation": "漬(つ)ける"
+  },
+  {
+    "name": "furai",
+    "trans": [
+      "名 油炸食品；（棒球）腾空球"
+    ],
+    "notation": "フライ"
+  },
+  {
+    "name": "neta",
+    "trans": [
+      "名 （寿司的）配料；（新闻、文章的）素材"
+    ],
+    "notation": "ねた"
+  },
+  {
+    "name": "namahamu",
+    "trans": [
+      "名 生火腿"
+    ],
+    "notation": "生(なま)ハム"
+  },
+  {
+    "name": "kouansuru",
+    "trans": [
+      "他动3 设计出，想出，发明"
+    ],
+    "notation": "考案(こうあん)する"
+  },
+  {
+    "name": "korasu",
+    "trans": [
+      "他动1 凝聚，倾注（心思等）；使冻凝"
+    ],
+    "notation": "こらす"
+  },
+  {
+    "name": "juurai",
+    "trans": [
+      "名·副 从来，直到现在"
+    ],
+    "notation": "従来(じゅうらい)"
+  },
+  {
+    "name": "arenjisuru",
+    "trans": [
+      "他动3 布置；改编；安排"
+    ],
+    "notation": "アレンジする"
+  },
+  {
+    "name": "tarako",
+    "trans": [
+      "名 鳕鱼子，咸鳕鱼子"
+    ],
+    "notation": "たらこ"
+  },
+  {
+    "name": "supageti",
+    "trans": [
+      "名 意大利面"
+    ],
+    "notation": "スパゲティ"
+  },
+  {
+    "name": "nattou",
+    "trans": [
+      "名 纳豆"
+    ],
+    "notation": "納豆(なっとう)"
+  },
+  {
+    "name": "sokusu",
+    "trans": [
+      "自动1 符合，适应，按照"
+    ],
+    "notation": "即(そく)す"
+  },
+  {
+    "name": "edomae",
+    "trans": [
+      "名 江户风味，江户式；（东京湾出产的）江户前海鲜"
+    ],
+    "notation": "江戸前(えどまえ)"
+  },
+  {
+    "name": "nyuujiirando",
+    "trans": [
+      "名 新西兰"
+    ],
+    "notation": "ニュージーランド"
+  },
+  {
+    "name": "gyakuyunyuusuru",
+    "trans": [
+      "他动3 返销进口，再进口"
+    ],
+    "notation": "逆輸入(ぎゃくゆにゅう)する"
+  },
+  {
+    "name": "sushi",
+    "trans": [
+      "名 寿司"
+    ],
+    "notation": "すし"
+  },
+  {
+    "name": "souikufuu",
+    "trans": [
+      "名·自动3 动脑筋创新，独具匠心"
+    ],
+    "notation": "創意工夫(そういくふう)"
+  },
+  {
+    "name": "mae",
+    "trans": [
+      "接尾 ……式，……风味；……前；（量词）……人份"
+    ],
+    "notation": "～前(まえ)"
+  },
+  {
+    "name": "shinnen",
+    "trans": [
+      "名 信念"
+    ],
+    "notation": "信念(しんねん)"
+  },
+  {
+    "name": "tsuranuku",
+    "trans": [
+      "他动1 贯通，穿过；贯彻，坚持"
+    ],
+    "notation": "貫(つらぬ)く"
+  },
+  {
+    "name": "picchaa",
+    "trans": [
+      "名 投手"
+    ],
+    "notation": "ピッチャー"
+  },
+  {
+    "name": "saishuukai",
+    "trans": [
+      "名 （棒球的）最后一局；（连续剧等的）最后一集"
+    ],
+    "notation": "最終回(さいしゅうかい)"
+  },
+  {
+    "name": "tochuu",
+    "trans": [
+      "名 途中，中途"
+    ],
+    "notation": "途中(とちゅう)"
+  },
+  {
+    "name": "sushimeshi",
+    "trans": [
+      "名 寿司饭，醋饭"
+    ],
+    "notation": "すし飯(めし)"
+  },
+  {
+    "name": "chirashizushi",
+    "trans": [
+      "名 散寿司饭，什锦寿司饭"
+    ],
+    "notation": "ちらし寿司(ずし)"
+  },
+  {
+    "name": "chingin",
+    "trans": [
+      "名 工资，薪金"
+    ],
+    "notation": "賃金(ちんぎん)"
+  },
+  {
+    "name": "iwa",
+    "trans": [
+      "名 岩石"
+    ],
+    "notation": "岩(いわ)"
+  },
+  {
+    "name": "moufu",
+    "trans": [
+      "名 毛毯"
+    ],
+    "notation": "毛布(もうふ)"
+  },
+  {
+    "name": "genjou",
+    "trans": [
+      "名 现状"
+    ],
+    "notation": "現状(げんじょう)"
+  },
+  {
+    "name": "rakkanteki",
+    "trans": [
+      "ナ形 乐观的"
+    ],
+    "notation": "楽観的(らっかんてき)"
+  },
+  {
+    "name": "tousho",
+    "trans": [
+      "名 当初，起初"
+    ],
+    "notation": "当初(とうしょ)"
+  },
+  {
+    "name": "teryouri",
+    "trans": [
+      "名 亲手做的菜，家常菜"
+    ],
+    "notation": "手料理(てりょうり)"
+  },
+  {
+    "name": "yotsuba",
+    "trans": [
+      "名 四片叶子，四叶"
+    ],
+    "notation": "四(よ)つ葉(ば)"
+  },
+  {
+    "name": "kuroobaa",
+    "trans": [
+      "名 三叶草"
+    ],
+    "notation": "クローバー"
+  },
+  {
+    "name": "itsutsuba",
+    "trans": [
+      "名 五片叶子，五叶"
+    ],
+    "notation": "五(いつ)つ葉(ば)"
+  },
+  {
+    "name": "toosu",
+    "trans": [
+      "接尾 （接动词连用形）……到底，一直……"
+    ],
+    "notation": "～通(とお)す"
+  },
+  {
+    "name": "tane",
+    "trans": [
+      "名 种子；原因，根源；材料，话题"
+    ],
+    "notation": "種(たね)"
+  },
+  {
+    "name": "hachi",
+    "trans": [
+      "名 钵，盆"
+    ],
+    "notation": "鉢(はち)"
+  },
+  {
+    "name": "joukyaku",
+    "trans": [
+      "名 乘客"
+    ],
+    "notation": "乗客(じょうきゃく)"
+  },
+  {
+    "name": "sakujosuru",
+    "trans": [
+      "他动3 删除，删掉"
+    ],
+    "notation": "削除(さくじょ)する"
+  },
+  {
+    "name": "gogaku",
+    "trans": [
+      "名 外语学习；语言学"
+    ],
+    "notation": "語学(ごがく)"
+  },
+  {
+    "name": "kako",
+    "trans": [
+      "名 过去"
+    ],
+    "notation": "過去(かこ)"
+  },
+  {
+    "name": "rei",
+    "trans": [
+      "名 例子"
+    ],
+    "notation": "例(れい)"
+  },
+  {
+    "name": "shobun",
+    "trans": [
+      "名·他动3 处理；扔掉；处分"
+    ],
+    "notation": "処分(しょぶん)"
+  },
+  {
+    "name": "shibaru",
+    "trans": [
+      "他动1 捆，绑；束缚，限制"
+    ],
+    "notation": "縛(しば)る"
+  },
+  {
+    "name": "jitsujou",
+    "trans": [
+      "名 实际情况"
+    ],
+    "notation": "実情(じつじょう)"
+  },
+  {
+    "name": "shukushousuru",
+    "trans": [
+      "自他动3 缩小，缩减"
+    ],
+    "notation": "縮小(しゅくしょう)する"
+  },
+  {
+    "name": "tachiba",
+    "trans": [
+      "名 立场"
+    ],
+    "notation": "立場(たちば)"
+  },
+  {
+    "name": "iikagen",
+    "trans": [
+      "ナ形 马虎，敷衍，不负责任；适可而止"
+    ],
+    "notation": "いいかげん"
+  },
+  {
+    "name": "sekyuriti",
+    "trans": [
+      "名 安全，安保；（计算机）安全防护"
+    ],
+    "notation": "セキュリティ"
+  },
+  {
+    "name": "geppei",
+    "trans": [
+      "名 月饼"
+    ],
+    "notation": "月餅(げっぺい)"
+  },
+  {
+    "name": "surudoi",
+    "trans": [
+      "イ形 锋利的；敏锐的"
+    ],
+    "notation": "鋭(するど)い"
+  },
+  {
+    "name": "toshin",
+    "trans": [
+      "名 市中心"
+    ],
+    "notation": "都心(としん)"
+  },
+  {
+    "name": "kaabu",
+    "trans": [
+      "名·自动3 弯曲，转弯"
+    ],
+    "notation": "カーブ"
+  },
+  {
+    "name": "supootsukurabu",
+    "trans": [
+      "名 体育俱乐部，健身房"
+    ],
+    "notation": "スポーツクラブ"
+  },
+  {
+    "name": "kaiteki",
+    "trans": [
+      "ナ形 舒适的，舒服的"
+    ],
+    "notation": "快適(かいてき)"
+  },
+  {
+    "name": "onsei",
+    "trans": [
+      "名 声音，语音"
+    ],
+    "notation": "音声(おんせい)"
+  },
+  {
+    "name": "pen",
+    "trans": [
+      "名 钢笔"
+    ],
+    "notation": "ペン"
+  },
+  {
+    "name": "ninshikisuru",
+    "trans": [
+      "他动3 认识，了解，理解"
+    ],
+    "notation": "認識(にんしき)する"
+  },
+  {
+    "name": "zen'ya",
+    "trans": [
+      "名 前夜，前一天晚上"
+    ],
+    "notation": "前夜(ぜんや)"
+  },
+  {
+    "name": "ibentohooru",
+    "trans": [
+      "名 活动大厅，会场"
+    ],
+    "notation": "イベントホール"
+  },
+  {
+    "name": "shouene",
+    "trans": [
+      "名 节省能源"
+    ],
+    "notation": "省(しょう)エネ"
+  },
+  {
+    "name": "hyoushousuru",
+    "trans": [
+      "他动3 表彰"
+    ],
+    "notation": "表彰(ひょうしょう)する"
+  },
+  {
+    "name": "chuubou",
+    "trans": [
+      "名 厨房"
+    ],
+    "notation": "厨房(ちゅうぼう)"
+  },
+  {
+    "name": "chikarashigoto",
+    "trans": [
+      "名 体力劳动，力气活儿"
+    ],
+    "notation": "力仕事(ちからしごと)"
+  },
+  {
+    "name": "juuyaku",
+    "trans": [
+      "名 董事，高层管理人员"
+    ],
+    "notation": "重役(じゅうやく)"
+  },
+  {
+    "name": "dandori",
+    "trans": [
+      "名 安排；打算，计划"
+    ],
+    "notation": "段取(だんど)り"
+  },
+  {
+    "name": "datte",
+    "trans": [
+      "接续 但是，可是"
+    ],
+    "notation": "だって"
+  },
+  {
+    "name": "jirettai",
+    "trans": [
+      "イ形 令人着急的，急死人的"
+    ],
+    "notation": "じれったい"
+  },
+  {
+    "name": "nibui",
+    "trans": [
+      "イ形 钝的；迟钝的，迟缓的"
+    ],
+    "notation": "鈍(にぶ)い"
+  },
+  {
+    "name": "honbu",
+    "trans": [
+      "名 总部，本部"
+    ],
+    "notation": "本部(ほんぶ)"
+  },
+  {
+    "name": "shima",
+    "trans": [
+      "名 岛，岛屿"
+    ],
+    "notation": "島(しま)"
+  },
+  {
+    "name": "toumin",
+    "trans": [
+      "名 岛民，岛上居民"
+    ],
+    "notation": "島民(とうみん)"
+  },
+  {
+    "name": "hou",
+    "trans": [
+      "名 法律，法；方法"
+    ],
+    "notation": "法(ほう)"
+  },
+  {
+    "name": "heikinten",
+    "trans": [
+      "名 平均分"
+    ],
+    "notation": "平均点(へいきんてん)"
+  },
+  {
+    "name": "nakimushi",
+    "trans": [
+      "名 爱哭的人，爱哭鬼"
+    ],
+    "notation": "泣(な)き虫(むし)"
+  },
+  {
+    "name": "senmu",
+    "trans": [
+      "名 专职；专务董事"
+    ],
+    "notation": "専務(せんむ)"
+  },
+  {
+    "name": "naze",
+    "trans": [
+      "副 为什么，为何"
+    ],
+    "notation": "なぜ"
+  },
+  {
+    "name": "haitatsu",
+    "trans": [
+      "名·他动3 配送，投递"
+    ],
+    "notation": "配達(はいたつ)"
+  },
+  {
+    "name": "donkan",
+    "trans": [
+      "名·ナ形 感觉迟钝"
+    ],
+    "notation": "鈍感(どんかん)"
+  },
+  {
+    "name": "mettani",
+    "trans": [
+      "副 （后接否定）很少，难得"
+    ],
+    "notation": "めったに"
+  },
+  {
+    "name": "gakubu",
+    "trans": [
+      "接尾 （大学）……学院，……系"
+    ],
+    "notation": "～学部(がくぶ)"
+  },
+  {
+    "name": "zurarito",
+    "trans": [
+      "副 一长排，成排地"
+    ],
+    "notation": "ずらりと"
+  },
+  {
+    "name": "kozukai",
+    "trans": [
+      "名 零花钱，零用钱"
+    ],
+    "notation": "こづかい"
+  },
+  {
+    "name": "ryougae",
+    "trans": [
+      "名·他动3 兑换，换钱"
+    ],
+    "notation": "両替(りょうがえ)"
+  },
+  {
+    "name": "meibo",
+    "trans": [
+      "名 名册，名簿"
+    ],
+    "notation": "名簿(めいぼ)"
+  },
+  {
+    "name": "aishiau",
+    "trans": [
+      "自动1 相爱"
+    ],
+    "notation": "愛(あい)し合(あ)う"
+  },
+  {
+    "name": "tagaini",
+    "trans": [
+      "副 互相，相互"
+    ],
+    "notation": "互(たが)いに"
+  },
+  {
+    "name": "deeto",
+    "trans": [
+      "名·自动3 约会"
+    ],
+    "notation": "デート"
+  },
+  {
+    "name": "zurui",
+    "trans": [
+      "イ形 狡猾的，滑头的"
+    ],
+    "notation": "ずるい"
+  },
+  {
+    "name": "ijoukishou",
+    "trans": [
+      "名 异常天气，气候异常"
+    ],
+    "notation": "異常気象(いじょうきしょう)"
+  },
+  {
+    "name": "gouu",
+    "trans": [
+      "名 暴雨"
+    ],
+    "notation": "豪雨(ごうう)"
+  },
+  {
+    "name": "kanbatsu",
+    "trans": [
+      "名 旱，干旱"
+    ],
+    "notation": "干(かん)ばつ"
+  },
+  {
+    "name": "harikeen",
+    "trans": [
+      "名 飓风"
+    ],
+    "notation": "ハリケーン"
+  },
+  {
+    "name": "nankyoku",
+    "trans": [
+      "名 南极"
+    ],
+    "notation": "南極(なんきょく)"
+  },
+  {
+    "name": "shimaguni",
+    "trans": [
+      "名 岛国"
+    ],
+    "notation": "島国(しまぐに)"
+  },
+  {
+    "name": "taiki",
+    "trans": [
+      "名 大气，空气；度量大，宽宏大量"
+    ],
+    "notation": "大気(たいき)"
+  },
+  {
+    "name": "onshitsukoukagasu",
+    "trans": [
+      "名 温室气体"
+    ],
+    "notation": "温室効果(おんしつこうか)ガス"
+  },
+  {
+    "name": "ittei",
+    "trans": [
+      "名·自他动3 某种程度，一定；规定，统一；固定"
+    ],
+    "notation": "一定(いってい)"
+  },
+  {
+    "name": "atatakasa",
+    "trans": [
+      "名 温暖，暖和（的程度）"
+    ],
+    "notation": "暖(あたた)かさ"
+  },
+  {
+    "name": "oyobosu",
+    "trans": [
+      "他动1 波及，牵涉，影响到"
+    ],
+    "notation": "及(およ)ぼす"
+  },
+  {
+    "name": "nisankatanso",
+    "trans": [
+      "名 二氧化碳"
+    ],
+    "notation": "二酸化炭素(にさんかたんそ)"
+  },
+  {
+    "name": "hatsuden",
+    "trans": [
+      "名·自动3 发电"
+    ],
+    "notation": "発電(はつでん)"
+  },
+  {
+    "name": "haishutsusuru",
+    "trans": [
+      "他动3 排放，排出"
+    ],
+    "notation": "排出(はいしゅつ)する"
+  },
+  {
+    "name": "sabaku",
+    "trans": [
+      "名 沙漠"
+    ],
+    "notation": "砂漠(さばく)"
+  },
+  {
+    "name": "shinrinhakai",
+    "trans": [
+      "名 森林破坏，毁林"
+    ],
+    "notation": "森林破壊(しんりんはかい)"
+  },
+  {
+    "name": "kyuushuusuru",
+    "trans": [
+      "他动3 吸收，吸取"
+    ],
+    "notation": "吸収(きゅうしゅう)する"
+  },
+  {
+    "name": "kyuushuugen",
+    "trans": [
+      "名 （二氧化碳等的）吸收源"
+    ],
+    "notation": "吸収源(きゅうしゅうげん)"
+  },
+  {
+    "name": "gekigensuru",
+    "trans": [
+      "自动3 骤减，锐减"
+    ],
+    "notation": "激減(げきげん)する"
+  },
+  {
+    "name": "youin",
+    "trans": [
+      "名 主要原因"
+    ],
+    "notation": "要因(よういん)"
+  },
+  {
+    "name": "eakon",
+    "trans": [
+      "名 空调"
+    ],
+    "notation": "エアコン"
+  },
+  {
+    "name": "fuuryoku",
+    "trans": [
+      "名 风力，风速"
+    ],
+    "notation": "風力(ふうりょく)"
+  },
+  {
+    "name": "shokurinkatsudou",
+    "trans": [
+      "名 植树活动"
+    ],
+    "notation": "植林活動(しょくりんかつどう)"
+  },
+  {
+    "name": "koujiru",
+    "trans": [
+      "他动2 采取（措施）；讲授"
+    ],
+    "notation": "講(こう)じる"
+  },
+  {
+    "name": "taisakuwokoujiru",
+    "trans": [
+      "连语 采取对策"
+    ],
+    "notation": "対策(たいさく)を講(こう)じる"
+  },
+  {
+    "name": "puroguramu",
+    "trans": [
+      "名 计划，进程；程序"
+    ],
+    "notation": "プログラム"
+  },
+  {
+    "name": "senpuuki",
+    "trans": [
+      "名 电风扇"
+    ],
+    "notation": "扇風機(せんぷうき)"
+  },
+  {
+    "name": "kami",
+    "trans": [
+      "名 神灵"
+    ],
+    "notation": "神(かみ)"
+  },
+  {
+    "name": "shinbunsha",
+    "trans": [
+      "名 报社"
+    ],
+    "notation": "新聞社(しんぶんしゃ)"
+  },
+  {
+    "name": "shasetsu",
+    "trans": [
+      "名 社论"
+    ],
+    "notation": "社説(しゃせつ)"
+  },
+  {
+    "name": "omomi",
+    "trans": [
+      "名 重量，分量；重要性"
+    ],
+    "notation": "重(おも)み"
+  },
+  {
+    "name": "jintai",
+    "trans": [
+      "名 人体"
+    ],
+    "notation": "人体(じんたい)"
+  },
+  {
+    "name": "chakushokuryou",
+    "trans": [
+      "名 着色剂，色素"
+    ],
+    "notation": "着色料(ちゃくしょくりょう)"
+  },
+  {
+    "name": "heibon",
+    "trans": [
+      "名·ナ形 平凡，普通"
+    ],
+    "notation": "平凡(へいぼん)"
+  },
+  {
+    "name": "kakuhosuru",
+    "trans": [
+      "他动3 确保"
+    ],
+    "notation": "確保(かくほ)する"
+  },
+  {
+    "name": "shouenerugii",
+    "trans": [
+      "名 节能"
+    ],
+    "notation": "省(しょう)エネルギー"
+  },
+  {
+    "name": "waruguchi",
+    "trans": [
+      "名 坏话"
+    ],
+    "notation": "悪口(わるぐち)"
+  },
+  {
+    "name": "shishutsu",
+    "trans": [
+      "名·他动3 支出，开支"
+    ],
+    "notation": "支出(ししゅつ)"
+  },
+  {
+    "name": "hirune",
+    "trans": [
+      "名·自动3 午睡"
+    ],
+    "notation": "昼寝(ひるね)"
+  },
+  {
+    "name": "rizumu",
+    "trans": [
+      "名 节奏，韵律"
+    ],
+    "notation": "リズム"
+  },
+  {
+    "name": "kuzusu",
+    "trans": [
+      "他动1 拆毁；打乱，搅乱；换成零钱"
+    ],
+    "notation": "崩(くず)す"
+  },
+  {
+    "name": "jikyuu",
+    "trans": [
+      "名·他动3 自给，满足自己的需要"
+    ],
+    "notation": "自給(じきゅう)"
+  },
+  {
+    "name": "hangensuru",
+    "trans": [
+      "自他动3 减半，减少一半"
+    ],
+    "notation": "半減(はんげん)する"
+  },
+  {
+    "name": "suponsaa",
+    "trans": [
+      "名 赞助者，广告主"
+    ],
+    "notation": "スポンサー"
+  },
+  {
+    "name": "youkyuu",
+    "trans": [
+      "名·他动3 要求"
+    ],
+    "notation": "要求(ようきゅう)"
+  },
+  {
+    "name": "ryoushi",
+    "trans": [
+      "名 渔民，渔夫"
+    ],
+    "notation": "漁師(りょうし)"
+  },
+  {
+    "name": "bouenkyou",
+    "trans": [
+      "名 望远镜"
+    ],
+    "notation": "望遠鏡(ぼうえんきょう)"
+  },
+  {
+    "name": "kahansuu",
+    "trans": [
+      "名 过半数，半数以上"
+    ],
+    "notation": "過半数(かはんすう)"
+  },
+  {
+    "name": "kigu",
+    "trans": [
+      "名 器具，用具"
+    ],
+    "notation": "器具(きぐ)"
+  },
+  {
+    "name": "taiseki",
+    "trans": [
+      "名 体积"
+    ],
+    "notation": "体積(たいせき)"
+  },
+  {
+    "name": "souryou",
+    "trans": [
+      "名 运费，邮费"
+    ],
+    "notation": "送料(そうりょう)"
+  },
+  {
+    "name": "waku",
+    "trans": [
+      "自动1 涌出，涌现；产生"
+    ],
+    "notation": "湧(わ)く"
+  },
+  {
+    "name": "hakushu",
+    "trans": [
+      "名·自动3 拍手，鼓掌"
+    ],
+    "notation": "拍手(はくしゅ)"
+  },
+  {
+    "name": "kaette",
+    "trans": [
+      "副 反而，反倒"
+    ],
+    "notation": "かえって"
+  },
+  {
+    "name": "shusaisuru",
+    "trans": [
+      "他动3 主办，举办"
+    ],
+    "notation": "主催(しゅさい)する"
+  },
+  {
+    "name": "seikyou",
+    "trans": [
+      "名 盛况"
+    ],
+    "notation": "盛況(せいきょう)"
+  },
+  {
+    "name": "suupaamaaketto",
+    "trans": [
+      "名 超市"
+    ],
+    "notation": "スーパーマーケット"
+  },
+  {
+    "name": "kyaa",
+    "trans": [
+      "感叹 （惊叫声）呀，啊"
+    ],
+    "notation": "キャー"
+  },
+  {
+    "name": "rieki",
+    "trans": [
+      "名 利益；盈利"
+    ],
+    "notation": "利益(りえき)"
+  },
+  {
+    "name": "zuihitsu",
+    "trans": [
+      "名 随笔，散文"
+    ],
+    "notation": "随筆(ずいひつ)"
+  },
+  {
+    "name": "keekiya",
+    "trans": [
+      "名 蛋糕店"
+    ],
+    "notation": "ケーキ屋(や)"
+  },
+  {
+    "name": "tomeru",
+    "trans": [
+      "他动2 停（车），停放"
+    ],
+    "notation": "停(と)める"
+  },
+  {
+    "name": "hekomu",
+    "trans": [
+      "自动1 凹下，陷下；屈服"
+    ],
+    "notation": "凹(へこ)む"
+  },
+  {
+    "name": "kyakuma",
+    "trans": [
+      "名 客厅"
+    ],
+    "notation": "客間(きゃくま)"
+  },
+  {
+    "name": "kanzume",
+    "trans": [
+      "名 罐头"
+    ],
+    "notation": "缶詰(かんづめ)"
+  },
+  {
+    "name": "mama",
+    "trans": [
+      "名 妈妈"
+    ],
+    "notation": "ママ"
+  },
+  {
+    "name": "raitaa",
+    "trans": [
+      "名 打火机"
+    ],
+    "notation": "ライター"
+  },
+  {
+    "name": "kokusaishakai",
+    "trans": [
+      "名 国际社会"
+    ],
+    "notation": "国際社会(こくさいしゃかい)"
+  },
+  {
+    "name": "bando",
+    "trans": [
+      "名 乐队；腰带，皮带"
+    ],
+    "notation": "バンド"
+  },
+  {
+    "name": "manzaikonbi",
+    "trans": [
+      "名 漫才（日本对口相声）搭档"
+    ],
+    "notation": "漫才(まんざい)コンビ"
+  },
+  {
+    "name": "setsuritsusuru",
+    "trans": [
+      "他动3 设立，创立"
+    ],
+    "notation": "設立(せつりつ)する"
+  },
+  {
+    "name": "hagemashi",
+    "trans": [
+      "名 鼓励，激励"
+    ],
+    "notation": "励(はげ)まし"
+  },
+  {
+    "name": "dakyousuru",
+    "trans": [
+      "自动3 妥协，和解"
+    ],
+    "notation": "妥協(だきょう)する"
+  },
+  {
+    "name": "tounin",
+    "trans": [
+      "名 当事人，本人"
+    ],
+    "notation": "当人(とうにん)"
+  },
+  {
+    "name": "nasu",
+    "trans": [
+      "他动1 做，为；完成，形成，构成"
+    ],
+    "notation": "なす"
+  },
+  {
+    "name": "yuuki",
+    "trans": [
+      "名 勇气"
+    ],
+    "notation": "勇気(ゆうき)"
+  },
+  {
+    "name": "jitai",
+    "trans": [
+      "名 事态，局势"
+    ],
+    "notation": "事態(じたい)"
+  },
+  {
+    "name": "tsuujou",
+    "trans": [
+      "名 通常，平常，普通，一般"
+    ],
+    "notation": "通常(つうじょう)"
+  },
+  {
+    "name": "saiaku",
+    "trans": [
+      "名·ナ形 最坏，最糟糕"
+    ],
+    "notation": "最悪(さいあく)"
+  },
+  {
+    "name": "souteisuru",
+    "trans": [
+      "他动3 估计，设想，假想"
+    ],
+    "notation": "想定(そうてい)する"
+  },
+  {
+    "name": "chuunen",
+    "trans": [
+      "名 中年"
+    ],
+    "notation": "中年(ちゅうねん)"
+  },
+  {
+    "name": "sutando",
+    "trans": [
+      "名 台灯；看台；台，座"
+    ],
+    "notation": "スタンド"
+  },
+  {
+    "name": "akari",
+    "trans": [
+      "名 光线；灯；希望"
+    ],
+    "notation": "明(あ)かり"
+  },
+  {
+    "name": "obake",
+    "trans": [
+      "名 鬼，妖怪"
+    ],
+    "notation": "おばけ"
+  },
+  {
+    "name": "bungaku",
+    "trans": [
+      "名 文学"
+    ],
+    "notation": "文学(ぶんがく)"
+  },
+  {
+    "name": "gisshiri",
+    "trans": [
+      "副 满满地"
+    ],
+    "notation": "ぎっしり"
+  },
+  {
+    "name": "arasuji",
+    "trans": [
+      "名 梗概，故事梗概"
+    ],
+    "notation": "あらすじ"
+  },
+  {
+    "name": "shijitsu",
+    "trans": [
+      "名 史实"
+    ],
+    "notation": "史実(しじつ)"
+  },
+  {
+    "name": "kousei",
+    "trans": [
+      "名·他动3 构成，组成"
+    ],
+    "notation": "構成(こうせい)"
+  },
+  {
+    "name": "kumiawase",
+    "trans": [
+      "名 组合，搭配"
+    ],
+    "notation": "組(く)み合(あ)わせ"
+  },
+  {
+    "name": "esuefushousetsu",
+    "trans": [
+      "名 科幻小说"
+    ],
+    "notation": "SF小説(しょうせつ)"
+  },
+  {
+    "name": "dokusha",
+    "trans": [
+      "名 读者"
+    ],
+    "notation": "読者(どくしゃ)"
+  },
+  {
+    "name": "settei",
+    "trans": [
+      "名·他动3 设立，制定"
+    ],
+    "notation": "設定(せってい)"
+  },
+  {
+    "name": "su",
+    "trans": [
+      "名 巢，窝；（动物的）巢穴"
+    ],
+    "notation": "巣(す)"
+  },
+  {
+    "name": "shikin",
+    "trans": [
+      "名 资金"
+    ],
+    "notation": "資金(しきん)"
+  },
+  {
+    "name": "kyoka",
+    "trans": [
+      "名·他动3 许可，准许"
+    ],
+    "notation": "許可(きょか)"
+  },
+  {
+    "name": "nattoku",
+    "trans": [
+      "名·他动3 理解；同意，信服"
+    ],
+    "notation": "納得(なっとく)"
+  },
+  {
+    "name": "joutatsu",
+    "trans": [
+      "名·自动3 进步，长进"
+    ],
+    "notation": "上達(じょうたつ)"
+  },
+  {
+    "name": "fukkou",
+    "trans": [
+      "名·自他动3 复兴，重建"
+    ],
+    "notation": "復興(ふっこう)"
+  },
+  {
+    "name": "tsukamaeru",
+    "trans": [
+      "他动2 抓住；逮捕"
+    ],
+    "notation": "捕(つか)まえる"
+  },
+  {
+    "name": "kaika",
+    "trans": [
+      "名·自动3 （植物）开花；有成果"
+    ],
+    "notation": "開花(かいか)"
+  },
+  {
+    "name": "momu",
+    "trans": [
+      "他动1 揉，按摩；（多用被动）推挤，磨炼"
+    ],
+    "notation": "もむ"
+  },
+  {
+    "name": "kishouchou",
+    "trans": [
+      "名 （日本）气象厅"
+    ],
+    "notation": "気象庁(きしょうちょう)"
+  },
+  {
+    "name": "suupaakonpyuuta",
+    "trans": [
+      "名 超级计算机"
+    ],
+    "notation": "スーパーコンピュータ"
+  },
+  {
+    "name": "koushinsuru",
+    "trans": [
+      "他动3 更新；刷新；革新"
+    ],
+    "notation": "更新(こうしん)する"
+  },
+  {
+    "name": "banzen",
+    "trans": [
+      "名 万无一失，万全"
+    ],
+    "notation": "万全(ばんぜん)"
+  },
+  {
+    "name": "taisei",
+    "trans": [
+      "名 体制，体系"
+    ],
+    "notation": "体制(たいせい)"
+  },
+  {
+    "name": "nozomu",
+    "trans": [
+      "自动1 面临；出席，参加"
+    ],
+    "notation": "臨(のぞ)む"
+  },
+  {
+    "name": "shiki",
+    "trans": [
+      "名 式子，算式，公式；仪式"
+    ],
+    "notation": "式(しき)"
+  },
+  {
+    "name": "atehameru",
+    "trans": [
+      "他动2 适用，套用；填入"
+    ],
+    "notation": "当(あ)てはめる"
+  },
+  {
+    "name": "michibikidasu",
+    "trans": [
+      "他动1 推导出，得出"
+    ],
+    "notation": "導(みちび)き出(だ)す"
+  },
+  {
+    "name": "kanpa",
+    "trans": [
+      "名 寒潮，寒流"
+    ],
+    "notation": "寒波(かんぱ)"
+  },
+  {
+    "name": "aitsugu",
+    "trans": [
+      "自动1 相继发生，接连不断"
+    ],
+    "notation": "相次(あいつ)ぐ"
+  },
+  {
+    "name": "hatashite",
+    "trans": [
+      "副 果然；果真；到底，究竟"
+    ],
+    "notation": "果(は)たして"
+  },
+  {
+    "name": "mukanshin",
+    "trans": [
+      "名·ナ形 不关心，不感兴趣"
+    ],
+    "notation": "無関心(むかんしん)"
+  },
+  {
+    "name": "sengen",
+    "trans": [
+      "名·他动3 宣布，宣言，宣告"
+    ],
+    "notation": "宣言(せんげん)"
+  },
+  {
+    "name": "tobikau",
+    "trans": [
+      "自动1 飞来飞去，漫天飞舞"
+    ],
+    "notation": "飛(と)び交(か)う"
+  },
+  {
+    "name": "hanami",
+    "trans": [
+      "名 赏花；赏樱花"
+    ],
+    "notation": "花見(はなみ)"
+  },
+  {
+    "name": "shokuba",
+    "trans": [
+      "名 工作单位"
+    ],
+    "notation": "職場(しょくば)"
+  },
+  {
+    "name": "micchakusuru",
+    "trans": [
+      "自动3 贴近，紧贴"
+    ],
+    "notation": "密着(みっちゃく)する"
+  },
+  {
+    "name": "shiozuke",
+    "trans": [
+      "名·他动3 腌制，盐渍"
+    ],
+    "notation": "塩漬(しおづ)け"
+  },
+  {
+    "name": "sakuracha",
+    "trans": [
+      "名 樱花茶"
+    ],
+    "notation": "桜茶(さくらちゃ)"
+  },
+  {
+    "name": "anpan",
+    "trans": [
+      "名 豆沙面包"
+    ],
+    "notation": "あんパン"
+  },
+  {
+    "name": "sakuramochi",
+    "trans": [
+      "名 樱饼，樱叶糕"
+    ],
+    "notation": "桜餅(さくらもち)"
+  },
+  {
+    "name": "mokuzai",
+    "trans": [
+      "名 木材，木料"
+    ],
+    "notation": "木材(もくざい)"
+  },
+  {
+    "name": "mokkou",
+    "trans": [
+      "名 木工，木工活"
+    ],
+    "notation": "木工(もっこう)"
+  },
+  {
+    "name": "youzai",
+    "trans": [
+      "名 木材，木料"
+    ],
+    "notation": "用材(ようざい)"
+  },
+  {
+    "name": "juhi",
+    "trans": [
+      "名 树皮"
+    ],
+    "notation": "樹皮(じゅひ)"
+  },
+  {
+    "name": "chazutsu",
+    "trans": [
+      "名 茶叶筒"
+    ],
+    "notation": "茶筒(ちゃづつ)"
+  },
+  {
+    "name": "kougeihin",
+    "trans": [
+      "名 工艺品"
+    ],
+    "notation": "工芸品(こうげいひん)"
+  },
+  {
+    "name": "kizousuru",
+    "trans": [
+      "他动3 赠送，捐赠"
+    ],
+    "notation": "寄贈(きぞう)する"
+  },
+  {
+    "name": "chinamini",
+    "trans": [
+      "接续 顺便，附带"
+    ],
+    "notation": "ちなみに"
+  },
+  {
+    "name": "kiwomomu",
+    "trans": [
+      "连语 焦急，担心，坐立不安"
+    ],
+    "notation": "気(き)をもむ"
+  },
+  {
+    "name": "bu",
+    "trans": [
+      "接尾 （十分之几）……分，……成；（利率、比率）百分之……"
+    ],
+    "notation": "～分(ぶ)"
+  },
+  {
+    "name": "buzaki",
+    "trans": [
+      "接尾 （花）开……成"
+    ],
+    "notation": "～分咲(ぶざ)き"
+  },
+  {
+    "name": "jidou",
+    "trans": [
+      "名 儿童"
+    ],
+    "notation": "児童(じどう)"
+  },
+  {
+    "name": "aishiitagu",
+    "trans": [
+      "名 IC标签，电子标签"
+    ],
+    "notation": "ICタグ"
+  },
+  {
+    "name": "kandan",
+    "trans": [
+      "名 冷暖，寒暖"
+    ],
+    "notation": "寒暖(かんだん)"
+  },
+  {
+    "name": "sa",
+    "trans": [
+      "名 差别，差异；（数学）差值"
+    ],
+    "notation": "差(さ)"
+  },
+  {
+    "name": "nihonrettou",
+    "trans": [
+      "名 日本列岛"
+    ],
+    "notation": "日本列島(にほんれっとう)"
+  },
+  {
+    "name": "arekore",
+    "trans": [
+      "代·副 这个那个，种种"
+    ],
+    "notation": "あれこれ"
+  },
+  {
+    "name": "totonoeru",
+    "trans": [
+      "他动2 整理，整顿；准备好，备齐"
+    ],
+    "notation": "整(ととの)える"
+  },
+  {
+    "name": "shutsudairei",
+    "trans": [
+      "名 例题，出题示例"
+    ],
+    "notation": "出題例(しゅつだいれい)"
+  },
+  {
+    "name": "shoppu",
+    "trans": [
+      "名 商店，店铺"
+    ],
+    "notation": "ショップ"
+  },
+  {
+    "name": "sainan",
+    "trans": [
+      "名 灾难，灾祸"
+    ],
+    "notation": "災難(さいなん)"
+  },
+  {
+    "name": "shoubu",
+    "trans": [
+      "名·自动3 胜负；比赛"
+    ],
+    "notation": "勝負(しょうぶ)"
+  },
+  {
+    "name": "shouhai",
+    "trans": [
+      "名 胜败，胜负"
+    ],
+    "notation": "勝敗(しょうはい)"
+  },
+  {
+    "name": "gobugobu",
+    "trans": [
+      "名 五五开，不相上下"
+    ],
+    "notation": "五分五分(ごぶごぶ)"
+  },
+  {
+    "name": "hikiwake",
+    "trans": [
+      "名 （比赛）平局"
+    ],
+    "notation": "引(ひ)き分(わ)け"
+  },
+  {
+    "name": "tsubuan",
+    "trans": [
+      "名 （带颗粒的）红豆馅"
+    ],
+    "notation": "粒(つぶ)あん"
+  },
+  {
+    "name": "koshian",
+    "trans": [
+      "名 细豆沙，豆沙馅"
+    ],
+    "notation": "こしあん"
+  },
+  {
+    "name": "shigaken",
+    "trans": [
+      "名 滋贺县"
+    ],
+    "notation": "滋賀県(しがけん)"
+  },
+  {
+    "name": "ibarakiken",
+    "trans": [
+      "名 茨城县"
+    ],
+    "notation": "茨城県(いばらきけん)"
+  },
+  {
+    "name": "kijunboku",
+    "trans": [
+      "名 （观测开花用的）基准树，标准木"
+    ],
+    "notation": "基準木(きじゅんぼく)"
+  },
+  {
+    "name": "kaikazensen",
+    "trans": [
+      "名 开花前线（花期推进的界线）"
+    ],
+    "notation": "開花前線(かいかぜんせん)"
+  },
+  {
+    "name": "sakurazensenhokujouchuu",
+    "trans": [
+      "连语 樱花前线正在北上"
+    ],
+    "notation": "桜前線北上中(さくらぜんせんほくじょうちゅう)"
+  },
+  {
+    "name": "bun",
+    "trans": [
+      "接尾 ……份，……的量；（分数）……分之……"
+    ],
+    "notation": "～分(ぶん)"
+  },
+  {
+    "name": "kousha",
+    "trans": [
+      "名 校舍"
+    ],
+    "notation": "校舎(こうしゃ)"
+  },
+  {
+    "name": "raishun",
+    "trans": [
+      "名 明年春天"
+    ],
+    "notation": "来春(らいしゅん)"
+  },
+  {
+    "name": "hitto",
+    "trans": [
+      "名·自动3 （棒球）安打；大受欢迎，畅销"
+    ],
+    "notation": "ヒット"
+  },
+  {
+    "name": "gendouryoku",
+    "trans": [
+      "名 原动力，动力"
+    ],
+    "notation": "原動力(げんどうりょく)"
+  },
+  {
+    "name": "puro",
+    "trans": [
+      "名 专业，职业"
+    ],
+    "notation": "プロ"
+  },
+  {
+    "name": "shuseki",
+    "trans": [
+      "名 （国家、团体的）主席；首席，第一名"
+    ],
+    "notation": "主席(しゅせき)"
+  },
+  {
+    "name": "usugata",
+    "trans": [
+      "ナ形 超薄的，薄的"
+    ],
+    "notation": "薄型(うすがた)"
+  },
+  {
+    "name": "kishu",
+    "trans": [
+      "名 机型，型号"
+    ],
+    "notation": "機種(きしゅ)"
+  },
+  {
+    "name": "kaisuiyoku",
+    "trans": [
+      "名 海水浴"
+    ],
+    "notation": "海水浴(かいすいよく)"
+  },
+  {
+    "name": "arukooru",
+    "trans": [
+      "名 酒；酒精"
+    ],
+    "notation": "アルコール"
+  },
+  {
+    "name": "chuudoku",
+    "trans": [
+      "名·自动3 中毒"
+    ],
+    "notation": "中毒(ちゅうどく)"
+  },
+  {
+    "name": "ketten",
+    "trans": [
+      "名 缺点"
+    ],
+    "notation": "欠点(けってん)"
+  },
+  {
+    "name": "antei",
+    "trans": [
+      "名·自动3 安定，稳定"
+    ],
+    "notation": "安定(あんてい)"
+  },
+  {
+    "name": "iya",
+    "trans": [
+      "感叹 不，不对；哎呀，啊"
+    ],
+    "notation": "いや"
+  },
+  {
+    "name": "you",
+    "trans": [
+      "名 事情"
+    ],
+    "notation": "用(よう)"
+  },
+  {
+    "name": "tsuide",
+    "trans": [
+      "名 顺便，顺路（的机会）"
+    ],
+    "notation": "ついで"
+  },
+  {
+    "name": "dainashi",
+    "trans": [
+      "名 弄坏，糟蹋"
+    ],
+    "notation": "台無(だいな)し"
+  },
+  {
+    "name": "yuukizukeru",
+    "trans": [
+      "他动2 鼓励，给……勇气"
+    ],
+    "notation": "勇気(ゆうき)づける"
+  },
+  {
+    "name": "daiichi",
+    "trans": [
+      "接尾 ……第一，……最重要"
+    ],
+    "notation": "～第一(だいいち)"
+  },
+  {
+    "name": "kawaigaru",
+    "trans": [
+      "他动1 喜爱，疼爱"
+    ],
+    "notation": "かわいがる"
+  },
+  {
+    "name": "kogasu",
+    "trans": [
+      "他动1 烧焦；（心情）焦急"
+    ],
+    "notation": "焦(こ)がす"
+  },
+  {
+    "name": "tsukurinaosu",
+    "trans": [
+      "他动1 重做"
+    ],
+    "notation": "作(つく)り直(なお)す"
+  },
+  {
+    "name": "an'i",
+    "trans": [
+      "名·ナ形 容易，简单；安逸"
+    ],
+    "notation": "安易(あんい)"
+  },
+  {
+    "name": "kizuku",
+    "trans": [
+      "他动1 修建；建立"
+    ],
+    "notation": "築(きず)く"
+  },
+  {
+    "name": "eigasai",
+    "trans": [
+      "名 电影节"
+    ],
+    "notation": "映画祭(えいがさい)"
+  },
+  {
+    "name": "maiku",
+    "trans": [
+      "名 麦克风，话筒，扩音器"
+    ],
+    "notation": "マイク"
+  },
+  {
+    "name": "tawaa",
+    "trans": [
+      "名 塔，高塔"
+    ],
+    "notation": "タワー"
+  },
+  {
+    "name": "tenboudai",
+    "trans": [
+      "名 瞭望台，观景台"
+    ],
+    "notation": "展望台(てんぼうだい)"
+  },
+  {
+    "name": "kakehashi",
+    "trans": [
+      "名 桥梁"
+    ],
+    "notation": "架(か)け橋(はし)"
+  },
+  {
+    "name": "kanau",
+    "trans": [
+      "自动1 （愿望）实现，如愿"
+    ],
+    "notation": "かなう"
+  },
+  {
+    "name": "nekomu",
+    "trans": [
+      "自动1 卧床不起；熟睡"
+    ],
+    "notation": "寝込(ねこ)む"
+  },
+  {
+    "name": "genkizukeru",
+    "trans": [
+      "他动2 使振作，给……打气"
+    ],
+    "notation": "元気(げんき)づける"
+  },
+  {
+    "name": "kakkizukeru",
+    "trans": [
+      "他动2 使有活力，使活跃"
+    ],
+    "notation": "活気(かっき)づける"
+  },
+  {
+    "name": "jimoto",
+    "trans": [
+      "名 当地，本地"
+    ],
+    "notation": "地元(じもと)"
+  },
+  {
+    "name": "kasseika",
+    "trans": [
+      "名·自他动3 活化作用；激活，使活跃"
+    ],
+    "notation": "活性化(かっせいか)"
+  },
+  {
+    "name": "iinkai",
+    "trans": [
+      "名 委员会"
+    ],
+    "notation": "委員会(いいんかい)"
+  },
+  {
+    "name": "shippainiowaru",
+    "trans": [
+      "连语 以失败告终"
+    ],
+    "notation": "失敗(しっぱい)に終(お)わる"
+  },
+  {
+    "name": "sai",
+    "trans": [
+      "接尾 ……节，……活动"
+    ],
+    "notation": "～祭(さい)"
+  },
+  {
+    "name": "kuyokuyo",
+    "trans": [
+      "副·自动3 闷闷不乐，耿耿于怀"
+    ],
+    "notation": "くよくよ"
+  },
+  {
+    "name": "otousama",
+    "trans": [
+      "名 令尊，（尊称）父亲"
+    ],
+    "notation": "お父様(とうさま)"
+  },
+  {
+    "name": "kinodoku",
+    "trans": [
+      "名·ナ形 可怜，可悲；可惜，遗憾"
+    ],
+    "notation": "気(き)の毒(どく)"
+  },
+  {
+    "name": "miru",
+    "trans": [
+      "他动2 看（病），诊察"
+    ],
+    "notation": "診(み)る"
+  },
+  {
+    "name": "supootsuwea",
+    "trans": [
+      "名 运动服"
+    ],
+    "notation": "スポーツウェア"
+  },
+  {
+    "name": "kouseibusshitsu",
+    "trans": [
+      "名 抗生素"
+    ],
+    "notation": "抗生物質(こうせいぶっしつ)"
+  },
+  {
+    "name": "sekidome",
+    "trans": [
+      "名 止咳药"
+    ],
+    "notation": "せき止(ど)め"
+  },
+  {
+    "name": "kayui",
+    "trans": [
+      "イ形 痒，发痒"
+    ],
+    "notation": "かゆい"
+  },
+  {
+    "name": "itamidome",
+    "trans": [
+      "名 止痛药"
+    ],
+    "notation": "痛(いた)み止(ど)め"
+  },
+  {
+    "name": "okinodokuni",
+    "trans": [
+      "寒暄 真可怜，真令人同情"
+    ],
+    "notation": "お気(き)の毒(どく)に"
+  },
+  {
+    "name": "ashiwonobasu",
+    "trans": [
+      "连语 顺便去更远的地方；伸开腿"
+    ],
+    "notation": "足(あし)を伸(の)ばす"
+  },
+  {
+    "name": "chekokyouwakoku",
+    "trans": [
+      "名 捷克共和国"
+    ],
+    "notation": "チェコ共和国(きょうわこく)"
+  },
+  {
+    "name": "shinzentaishi",
+    "trans": [
+      "名 亲善大使，友好大使"
+    ],
+    "notation": "親善大使(しんぜんたいし)"
+  },
+  {
+    "name": "nisokuhokourobotto",
+    "trans": [
+      "名 双足步行机器人"
+    ],
+    "notation": "二足歩行(にそくほこう)ロボット"
+  },
+  {
+    "name": "bansankai",
+    "trans": [
+      "名 （正式的）晚宴"
+    ],
+    "notation": "晩餐会(ばんさんかい)"
+  },
+  {
+    "name": "chekogo",
+    "trans": [
+      "名 捷克语"
+    ],
+    "notation": "チェコ語(ご)"
+  },
+  {
+    "name": "kassai",
+    "trans": [
+      "名·自动3 喝彩，欢呼"
+    ],
+    "notation": "喝采(かっさい)"
+  },
+  {
+    "name": "hansuru",
+    "trans": [
+      "自动3 违反；相反，相悖"
+    ],
+    "notation": "反(はん)する"
+  },
+  {
+    "name": "sangyou",
+    "trans": [
+      "名 产业，实业"
+    ],
+    "notation": "産業(さんぎょう)"
+  },
+  {
+    "name": "seigyosuru",
+    "trans": [
+      "他动3 控制，驾驭"
+    ],
+    "notation": "制御(せいぎょ)する"
+  },
+  {
+    "name": "ude",
+    "trans": [
+      "名 手臂；本领，技能"
+    ],
+    "notation": "腕(うで)"
+  },
+  {
+    "name": "kyuujo",
+    "trans": [
+      "名·他动3 救助，拯救，抢救"
+    ],
+    "notation": "救助(きゅうじょ)"
+  },
+  {
+    "name": "moguru",
+    "trans": [
+      "自动1 潜入（水中）；潜藏，藏入"
+    ],
+    "notation": "潜(もぐ)る"
+  },
+  {
+    "name": "seizonsha",
+    "trans": [
+      "名 幸存者，生还者"
+    ],
+    "notation": "生存者(せいぞんしゃ)"
+  },
+  {
+    "name": "hebi",
+    "trans": [
+      "名 蛇"
+    ],
+    "notation": "蛇(へび)"
+  },
+  {
+    "name": "hosonagai",
+    "trans": [
+      "イ形 细长的"
+    ],
+    "notation": "細長(ほそなが)い"
+  },
+  {
+    "name": "aruiha",
+    "trans": [
+      "接续·副 或者；也许，或许"
+    ],
+    "notation": "あるいは"
+  },
+  {
+    "name": "dorei",
+    "trans": [
+      "名 奴隶，被某种东西束缚的人"
+    ],
+    "notation": "奴隷(どれい)"
+  },
+  {
+    "name": "roujin",
+    "trans": [
+      "名 老年人"
+    ],
+    "notation": "老人(ろうじん)"
+  },
+  {
+    "name": "bun'ya",
+    "trans": [
+      "名 领域"
+    ],
+    "notation": "分野(ぶんや)"
+  },
+  {
+    "name": "choujukoku",
+    "trans": [
+      "名 长寿国家"
+    ],
+    "notation": "長寿国(ちょうじゅこく)"
+  },
+  {
+    "name": "hanashiaite",
+    "trans": [
+      "名 聊天对象，说话的伴儿"
+    ],
+    "notation": "話(はな)し相手(あいて)"
+  },
+  {
+    "name": "man'ichi",
+    "trans": [
+      "副 万一，倘若，假如"
+    ],
+    "notation": "万一(まんいち)"
+  },
+  {
+    "name": "shujin",
+    "trans": [
+      "名 主人；丈夫"
+    ],
+    "notation": "主人(しゅじん)"
+  },
+  {
+    "name": "tasuke",
+    "trans": [
+      "名 帮助，救助"
+    ],
+    "notation": "助(たす)け"
+  },
+  {
+    "name": "kiku",
+    "trans": [
+      "名 菊花"
+    ],
+    "notation": "菊(きく)"
+  },
+  {
+    "name": "hanran",
+    "trans": [
+      "名·自动3 叛乱"
+    ],
+    "notation": "反乱(はんらん)"
+  },
+  {
+    "name": "horobosu",
+    "trans": [
+      "他动1 毁灭，使……灭亡"
+    ],
+    "notation": "滅(ほろ)ぼす"
+  },
+  {
+    "name": "tomo",
+    "trans": [
+      "名 朋友"
+    ],
+    "notation": "友(とも)"
+  },
+  {
+    "name": "uminooya",
+    "trans": [
+      "连语 创始人，创造者；生身父母"
+    ],
+    "notation": "生(う)みの親(おや)"
+  },
+  {
+    "name": "raijousha",
+    "trans": [
+      "名 到场者，来宾"
+    ],
+    "notation": "来場者(らいじょうしゃ)"
+  },
+  {
+    "name": "chuutaisuru",
+    "trans": [
+      "自动3 中途退学"
+    ],
+    "notation": "中退(ちゅうたい)する"
+  },
+  {
+    "name": "mataha",
+    "trans": [
+      "接续 或者"
+    ],
+    "notation": "または"
+  },
+  {
+    "name": "moshikuha",
+    "trans": [
+      "接续 或，或者"
+    ],
+    "notation": "もしくは"
+  },
+  {
+    "name": "moshimo",
+    "trans": [
+      "副 假如，万一"
+    ],
+    "notation": "もしも"
+  },
+  {
+    "name": "mangaichi",
+    "trans": [
+      "副 万一"
+    ],
+    "notation": "万(まん)が一(いち)"
+  },
+  {
+    "name": "sonaeru",
+    "trans": [
+      "他动2 具备，具有；准备；设置"
+    ],
+    "notation": "備(そな)える"
+  },
+  {
+    "name": "hijoushoku",
+    "trans": [
+      "名 应急食品，储备食品"
+    ],
+    "notation": "非常食(ひじょうしょく)"
+  },
+  {
+    "name": "souko",
+    "trans": [
+      "名 仓库"
+    ],
+    "notation": "倉庫(そうこ)"
+  },
+  {
+    "name": "chozousuru",
+    "trans": [
+      "他动3 储藏，储存"
+    ],
+    "notation": "貯蔵(ちょぞう)する"
+  },
+  {
+    "name": "tokutensuru",
+    "trans": [
+      "自动3 得分"
+    ],
+    "notation": "得点(とくてん)する"
+  },
+  {
+    "name": "yuuryoku",
+    "trans": [
+      "ナ形 有势力的；有权威的；最有希望的"
+    ],
+    "notation": "有力(ゆうりょく)"
+  },
+  {
+    "name": "kouho",
+    "trans": [
+      "名 候选人"
+    ],
+    "notation": "候補(こうほ)"
+  },
+  {
+    "name": "rakusensuru",
+    "trans": [
+      "自动3 落选"
+    ],
+    "notation": "落選(らくせん)する"
+  },
+  {
+    "name": "guruupuhoomu",
+    "trans": [
+      "名 （老人、残疾人）互助之家，小型照护院"
+    ],
+    "notation": "グループホーム"
+  },
+  {
+    "name": "kyoudou",
+    "trans": [
+      "名·自动3 共同"
+    ],
+    "notation": "共同(きょうどう)"
+  },
+  {
+    "name": "ikasu",
+    "trans": [
+      "他动1 救活；有效利用"
+    ],
+    "notation": "生(い)かす"
+  },
+  {
+    "name": "hokenshou",
+    "trans": [
+      "名 （医疗）保险证"
+    ],
+    "notation": "保険証(ほけんしょう)"
+  },
+  {
+    "name": "chuujun",
+    "trans": [
+      "名 中旬"
+    ],
+    "notation": "中旬(ちゅうじゅん)"
+  },
+  {
+    "name": "gejun",
+    "trans": [
+      "名 下旬"
+    ],
+    "notation": "下旬(げじゅん)"
+  },
+  {
+    "name": "keijiban",
+    "trans": [
+      "名 告示牌，告示栏"
+    ],
+    "notation": "掲示板(けいじばん)"
+  },
+  {
+    "name": "machiawase",
+    "trans": [
+      "名 碰头，会面，见面"
+    ],
+    "notation": "待(ま)ち合(あ)わせ"
+  },
+  {
+    "name": "kihaku",
+    "trans": [
+      "ナ形 稀薄；（意识等）淡薄"
+    ],
+    "notation": "希薄(きはく)"
+  },
+  {
+    "name": "konransuru",
+    "trans": [
+      "自动3 混乱，乱七八糟"
+    ],
+    "notation": "混乱(こんらん)する"
+  },
+  {
+    "name": "katazuke",
+    "trans": [
+      "名 收拾，整理"
+    ],
+    "notation": "片(かた)づけ"
+  },
+  {
+    "name": "shou",
+    "trans": [
+      "接尾 ……证，……证件"
+    ],
+    "notation": "～証(しょう)"
+  },
+  {
+    "name": "hankyou",
+    "trans": [
+      "名·自动3 反应，反响；回响"
+    ],
+    "notation": "反響(はんきょう)"
+  },
+  {
+    "name": "gonbaojiidin",
+    "trans": [
+      "名 宫保鸡丁"
+    ],
+    "notation": "宮保鶏丁(ゴンバオジーディン)"
+  },
+  {
+    "name": "mukuchi",
+    "trans": [
+      "名·ナ形 沉默寡言"
+    ],
+    "notation": "無口(むくち)"
+  },
+  {
+    "name": "eiten",
+    "trans": [
+      "名·自动3 荣升，高升"
+    ],
+    "notation": "栄転(えいてん)"
+  },
+  {
+    "name": "kai",
+    "trans": [
+      "名 价值，意义；效果"
+    ],
+    "notation": "かい"
+  },
+  {
+    "name": "shinpaiwokakeru",
+    "trans": [
+      "连语 让……担心"
+    ],
+    "notation": "心配(しんぱい)をかける"
+  },
+  {
+    "name": "sonokininaru",
+    "trans": [
+      "连语 有那个念头，动心；信以为真"
+    ],
+    "notation": "その気(き)になる"
+  },
+  {
+    "name": "kekkonkinenbi",
+    "trans": [
+      "名 结婚纪念日"
+    ],
+    "notation": "結婚記念日(けっこんきねんび)"
+  },
+  {
+    "name": "gurume",
+    "trans": [
+      "名 美食家；美食"
+    ],
+    "notation": "グルメ"
+  },
+  {
+    "name": "choudaisuru",
+    "trans": [
+      "他动3 （自谦语）领受，接受；吃，喝"
+    ],
+    "notation": "頂戴(ちょうだい)する"
+  },
+  {
+    "name": "hairyosuru",
+    "trans": [
+      "他动3 关怀，照顾，照料"
+    ],
+    "notation": "配慮(はいりょ)する"
+  },
+  {
+    "name": "enkai",
+    "trans": [
+      "名 宴会"
+    ],
+    "notation": "宴会(えんかい)"
+  },
+  {
+    "name": "chuukosha",
+    "trans": [
+      "名 二手车"
+    ],
+    "notation": "中古車(ちゅうこしゃ)"
+  },
+  {
+    "name": "kyuugyou",
+    "trans": [
+      "名·自动3 休业，停工"
+    ],
+    "notation": "休業(きゅうぎょう)"
+  },
+  {
+    "name": "kigaeru",
+    "trans": [
+      "他动2 换衣服"
+    ],
+    "notation": "着替(きが)える"
+  },
+  {
+    "name": "gisei",
+    "trans": [
+      "名 牺牲"
+    ],
+    "notation": "犠牲(ぎせい)"
+  },
+  {
+    "name": "kuriiningu",
+    "trans": [
+      "名 洗衣服，干洗"
+    ],
+    "notation": "クリーニング"
+  },
+  {
+    "name": "yakunin",
+    "trans": [
+      "名 官员，公务员"
+    ],
+    "notation": "役人(やくにん)"
+  },
+  {
+    "name": "daijin",
+    "trans": [
+      "名 大臣，部长；国务大臣"
+    ],
+    "notation": "大臣(だいじん)"
+  },
+  {
+    "name": "idai",
+    "trans": [
+      "ナ形 伟大的"
+    ],
+    "notation": "偉大(いだい)"
+  },
+  {
+    "name": "nyuugakushiken",
+    "trans": [
+      "名 入学考试"
+    ],
+    "notation": "入学試験(にゅうがくしけん)"
+  },
+  {
+    "name": "yokatta",
+    "trans": [
+      "连语 太好了"
+    ],
+    "notation": "よかった"
+  },
+  {
+    "name": "shikataganai",
+    "trans": [
+      "イ形 没有办法的；受不了的；不像话的"
+    ],
+    "notation": "仕方(しかた)がない"
+  },
+  {
+    "name": "ppuri",
+    "trans": [
+      "接尾 （接动词连用形、名词）……的样子，……的劲头"
+    ],
+    "notation": "～っぷり"
+  },
+  {
+    "name": "kigae",
+    "trans": [
+      "名·自动3 替换的衣服；换衣服"
+    ],
+    "notation": "着替(きが)え"
+  },
+  {
+    "name": "junbiundou",
+    "trans": [
+      "名·自动3 热身运动，准备活动"
+    ],
+    "notation": "準備運動(じゅんびうんどう)"
+  },
+  {
+    "name": "keisanki",
+    "trans": [
+      "名 计算器；计算机"
+    ],
+    "notation": "計算機(けいさんき)"
+  },
+  {
+    "name": "shitenchou",
+    "trans": [
+      "名 分店经理，分公司负责人"
+    ],
+    "notation": "支店長(してんちょう)"
+  },
+  {
+    "name": "mafuyu",
+    "trans": [
+      "名 隆冬，严冬"
+    ],
+    "notation": "真冬(まふゆ)"
+  },
+  {
+    "name": "ukaru",
+    "trans": [
+      "自动1 （考试）及格，考上"
+    ],
+    "notation": "受(う)かる"
+  },
+  {
+    "name": "jooku",
+    "trans": [
+      "名 玩笑，笑话"
+    ],
+    "notation": "ジョーク"
+  },
+  {
+    "name": "uchuushoku",
+    "trans": [
+      "名 太空食品，航天食品"
+    ],
+    "notation": "宇宙食(うちゅうしょく)"
+  },
+  {
+    "name": "hokyuu",
+    "trans": [
+      "名·他动3 补给，补充"
+    ],
+    "notation": "補給(ほきゅう)"
+  },
+  {
+    "name": "juuryoku",
+    "trans": [
+      "名 重力"
+    ],
+    "notation": "重力(じゅうりょく)"
+  },
+  {
+    "name": "shotou",
+    "trans": [
+      "名 初，初期"
+    ],
+    "notation": "初頭(しょとう)"
+  },
+  {
+    "name": "chuubu",
+    "trans": [
+      "名 软管，管子"
+    ],
+    "notation": "チューブ"
+  },
+  {
+    "name": "peesuto",
+    "trans": [
+      "名 糊状物，酱"
+    ],
+    "notation": "ペースト"
+  },
+  {
+    "name": "chijou",
+    "trans": [
+      "名 地上，地面；地球上；人间"
+    ],
+    "notation": "地上(ちじょう)"
+  },
+  {
+    "name": "itsumademo",
+    "trans": [
+      "副 永远，始终"
+    ],
+    "notation": "いつまでも"
+  },
+  {
+    "name": "nozomashii",
+    "trans": [
+      "イ形 最理想的，最好的"
+    ],
+    "notation": "望(のぞ)ましい"
+  },
+  {
+    "name": "nanishiro",
+    "trans": [
+      "副 无论怎样，总之"
+    ],
+    "notation": "何(なに)しろ"
+  },
+  {
+    "name": "uchuusen",
+    "trans": [
+      "名 宇宙飞船"
+    ],
+    "notation": "宇宙船(うちゅうせん)"
+  },
+  {
+    "name": "tobichiru",
+    "trans": [
+      "自动1 飞散；飘落；人群跑散"
+    ],
+    "notation": "飛(と)び散(ち)る"
+  },
+  {
+    "name": "shiru",
+    "trans": [
+      "名 汁；汤；利益，好处"
+    ],
+    "notation": "汁(しる)"
+  },
+  {
+    "name": "bisshiri",
+    "trans": [
+      "副 密密麻麻地，满满地"
+    ],
+    "notation": "びっしり"
+  },
+  {
+    "name": "tsumaru",
+    "trans": [
+      "自动1 堵塞；挤满，塞满"
+    ],
+    "notation": "詰(つ)まる"
+  },
+  {
+    "name": "seimitsukiki",
+    "trans": [
+      "名 精密仪器"
+    ],
+    "notation": "精密機器(せいみつきき)"
+  },
+  {
+    "name": "ninmu",
+    "trans": [
+      "名 任务"
+    ],
+    "notation": "任務(にんむ)"
+  },
+  {
+    "name": "suikou",
+    "trans": [
+      "名·他动3 完成，贯彻；执行"
+    ],
+    "notation": "遂行(すいこう)"
+  },
+  {
+    "name": "norikumiin",
+    "trans": [
+      "名 （船、飞机、飞船的）乘务员，机组人员，船员"
+    ],
+    "notation": "乗組員(のりくみいん)"
+  },
+  {
+    "name": "supeesushatoru",
+    "trans": [
+      "名 航天飞机"
+    ],
+    "notation": "スペースシャトル"
+  },
+  {
+    "name": "toujousuru",
+    "trans": [
+      "自动3 搭乘（飞机等）"
+    ],
+    "notation": "搭乗(とうじょう)する"
+  },
+  {
+    "name": "inarizushi",
+    "trans": [
+      "名 油豆腐寿司，稻荷寿司"
+    ],
+    "notation": "いなり寿司(ずし)"
+  },
+  {
+    "name": "takoyaki",
+    "trans": [
+      "名 章鱼烧，章鱼小丸子"
+    ],
+    "notation": "たこ焼(や)き"
+  },
+  {
+    "name": "nandai",
+    "trans": [
+      "名 难题"
+    ],
+    "notation": "難題(なんだい)"
+  },
+  {
+    "name": "torinikunokashuunattsuitame",
+    "trans": [
+      "名 宫保鸡丁（鸡肉炒腰果）"
+    ],
+    "notation": "とり肉(にく)のカシューナッツ炒(いた)め"
+  },
+  {
+    "name": "butanikunoshisenfuutougarashiitame",
+    "trans": [
+      "名 鱼香肉丝（川味辣炒猪肉）"
+    ],
+    "notation": "豚肉(ぶたにく)の四川風唐辛子炒(シセンふうとうがらしいた)め"
+  },
+  {
+    "name": "yuishanrousuu",
+    "trans": [
+      "名 鱼香肉丝"
+    ],
+    "notation": "魚香肉絲(ユイシャンロウスー)"
+  },
+  {
+    "name": "hakusuru",
+    "trans": [
+      "他动3 博得，赢得"
+    ],
+    "notation": "博(はく)する"
+  },
+  {
+    "name": "nandemonai",
+    "trans": [
+      "连语 没什么，算不了什么"
+    ],
+    "notation": "何(なん)でもない"
+  },
+  {
+    "name": "jou",
+    "trans": [
+      "接尾 ……状，……形状；……书，……信"
+    ],
+    "notation": "～状(じょう)"
+  },
+  {
+    "name": "hatsu",
+    "trans": [
+      "接尾 首次……，最早……"
+    ],
+    "notation": "～初(はつ)"
+  },
+  {
+    "name": "tagaku",
+    "trans": [
+      "名 巨额，大笔（金钱）"
+    ],
+    "notation": "多額(たがく)"
+  },
+  {
+    "name": "kaichou",
+    "trans": [
+      "名 会长；董事长"
+    ],
+    "notation": "会長(かいちょう)"
+  },
+  {
+    "name": "rikkouhosuru",
+    "trans": [
+      "自动3 参加竞选，报名候选"
+    ],
+    "notation": "立候補(りっこうほ)する"
+  },
+  {
+    "name": "shougai",
+    "trans": [
+      "名 障碍，妨碍；故障，毛病"
+    ],
+    "notation": "障害(しょうがい)"
+  },
+  {
+    "name": "konnan",
+    "trans": [
+      "名·ナ形 困难；贫穷"
+    ],
+    "notation": "困難(こんなん)"
+  },
+  {
+    "name": "hakari",
+    "trans": [
+      "名 秤，天平"
+    ],
+    "notation": "はかり"
+  },
+  {
+    "name": "koufunsuru",
+    "trans": [
+      "自动3 兴奋，激动"
+    ],
+    "notation": "興奮(こうふん)する"
+  },
+  {
+    "name": "kurashi",
+    "trans": [
+      "名 生活，生计"
+    ],
+    "notation": "暮(く)らし"
+  },
+  {
+    "name": "heigen",
+    "trans": [
+      "名 平原"
+    ],
+    "notation": "平原(へいげん)"
+  },
+  {
+    "name": "hikagen",
+    "trans": [
+      "名 火候"
+    ],
+    "notation": "火加減(ひかげん)"
+  },
+  {
+    "name": "chousetsusuru",
+    "trans": [
+      "他动3 调节，调整"
+    ],
+    "notation": "調節(ちょうせつ)する"
+  },
+  {
+    "name": "bounenkai",
+    "trans": [
+      "名 忘年会，年末聚会"
+    ],
+    "notation": "忘年会(ぼうねんかい)"
+  },
+  {
+    "name": "jourikusuru",
+    "trans": [
+      "自动3 登陆，登岸"
+    ],
+    "notation": "上陸(じょうりく)する"
+  },
+  {
+    "name": "abura",
+    "trans": [
+      "名 油"
+    ],
+    "notation": "油(あぶら)"
+  },
+  {
+    "name": "teikiken",
+    "trans": [
+      "名 月票，定期票"
+    ],
+    "notation": "定期券(ていきけん)"
+  },
+  {
+    "name": "kagen",
+    "trans": [
+      "接尾 ……程度，……情况；（接动词）略有……，有点……"
+    ],
+    "notation": "～加減(かげん)"
+  },
+  {
+    "name": "mondaiten",
+    "trans": [
+      "名 问题所在，有待解决的问题"
+    ],
+    "notation": "問題点(もんだいてん)"
+  },
+  {
+    "name": "oitsuku",
+    "trans": [
+      "自动1 追上，赶上"
+    ],
+    "notation": "追(お)いつく"
+  },
+  {
+    "name": "oogoe",
+    "trans": [
+      "名 大声"
+    ],
+    "notation": "大声(おおごえ)"
+  },
+  {
+    "name": "kinai",
+    "trans": [
+      "名 飞机内，机舱内"
+    ],
+    "notation": "機内(きない)"
+  },
+  {
+    "name": "shiriau",
+    "trans": [
+      "自动1 相识，结识；互相了解"
+    ],
+    "notation": "知(し)り合(あ)う"
+  },
+  {
+    "name": "shishunki",
+    "trans": [
+      "名 青春期"
+    ],
+    "notation": "思春期(ししゅんき)"
+  },
+  {
+    "name": "misuteru",
+    "trans": [
+      "他动2 抛弃，弃之不顾"
+    ],
+    "notation": "見捨(みす)てる"
+  },
+  {
+    "name": "shoudaku",
+    "trans": [
+      "名·他动3 同意，应允，允许"
+    ],
+    "notation": "承諾(しょうだく)"
+  },
+  {
+    "name": "taipu",
+    "trans": [
+      "名 类型"
+    ],
+    "notation": "タイプ"
+  },
+  {
+    "name": "ichiin",
+    "trans": [
+      "名 一员，一分子"
+    ],
+    "notation": "一員(いちいん)"
+  },
+  {
+    "name": "temoto",
+    "trans": [
+      "名 手头，手边；身边"
+    ],
+    "notation": "手元(てもと)"
+  },
+  {
+    "name": "sakidatsu",
+    "trans": [
+      "自动1 在……之前；率先，带头"
+    ],
+    "notation": "先立(さきだ)つ"
+  },
+  {
+    "name": "menmitsu",
+    "trans": [
+      "名·ナ形 周密，细致"
+    ],
+    "notation": "綿密(めんみつ)"
+  },
+  {
+    "name": "minareru",
+    "trans": [
+      "自动2 司空见惯，眼熟"
+    ],
+    "notation": "見慣(みな)れる"
+  },
+  {
+    "name": "odoroki",
+    "trans": [
+      "名 惊讶，吃惊；震惊"
+    ],
+    "notation": "驚(おどろ)き"
+  },
+  {
+    "name": "kougai",
+    "trans": [
+      "名 郊外"
+    ],
+    "notation": "郊外(こうがい)"
+  },
+  {
+    "name": "riten",
+    "trans": [
+      "名 长处，优点"
+    ],
+    "notation": "利点(りてん)"
+  },
+  {
+    "name": "hosoku",
+    "trans": [
+      "名·他动3 补充，补足"
+    ],
+    "notation": "補足(ほそく)"
+  },
+  {
+    "name": "kaishi",
+    "trans": [
+      "名·自他动3 开始"
+    ],
+    "notation": "開始(かいし)"
+  },
+  {
+    "name": "suisan",
+    "trans": [
+      "名 水产"
+    ],
+    "notation": "水産(すいさん)"
+  },
+  {
+    "name": "kyoutsuu",
+    "trans": [
+      "名·自动3·ナ形 共同，共通"
+    ],
+    "notation": "共通(きょうつう)"
+  },
+  {
+    "name": "ryoukoku",
+    "trans": [
+      "名 两国"
+    ],
+    "notation": "両国(りょうこく)"
+  },
+  {
+    "name": "sougo",
+    "trans": [
+      "名 互相，相互；轮流，交替"
+    ],
+    "notation": "相互(そうご)"
+  },
+  {
+    "name": "dairinin",
+    "trans": [
+      "名 代理人"
+    ],
+    "notation": "代理人(だいりにん)"
+  },
+  {
+    "name": "komento",
+    "trans": [
+      "名·自动3 评论，说明；发表意见"
+    ],
+    "notation": "コメント"
+  },
+  {
+    "name": "gensaku",
+    "trans": [
+      "名 原作，原著"
+    ],
+    "notation": "原作(げんさく)"
+  },
+  {
+    "name": "suniikaa",
+    "trans": [
+      "名 运动鞋"
+    ],
+    "notation": "スニーカー"
+  },
+  {
+    "name": "hyakuyakunochou",
+    "trans": [
+      "连语 （酒为）百药之长"
+    ],
+    "notation": "百薬(ひゃくやく)の長(ちょう)"
+  },
+  {
+    "name": "appusuru",
+    "trans": [
+      "自他动3 增高，提高"
+    ],
+    "notation": "アップする"
+  },
+  {
+    "name": "keisatsusho",
+    "trans": [
+      "名 警察署，警察局"
+    ],
+    "notation": "警察署(けいさつしょ)"
+  },
+  {
+    "name": "hanzai",
+    "trans": [
+      "名 犯罪"
+    ],
+    "notation": "犯罪(はんざい)"
+  },
+  {
+    "name": "kaimaku",
+    "trans": [
+      "名·自他动3 开幕，开始"
+    ],
+    "notation": "開幕(かいまく)"
+  },
+  {
+    "name": "zen'yasai",
+    "trans": [
+      "名 前夜祭，节日前夜的庆祝活动"
+    ],
+    "notation": "前夜祭(ぜんやさい)"
+  },
+  {
+    "name": "toukan",
+    "trans": [
+      "名 本馆"
+    ],
+    "notation": "当館(とうかん)"
+  },
+  {
+    "name": "kanchou",
+    "trans": [
+      "名 馆长"
+    ],
+    "notation": "館長(かんちょう)"
+  },
+  {
+    "name": "gishiki",
+    "trans": [
+      "名 仪式，典礼"
+    ],
+    "notation": "儀式(ぎしき)"
+  },
+  {
+    "name": "douri",
+    "trans": [
+      "名 道理，情理"
+    ],
+    "notation": "道理(どうり)"
+  },
+  {
+    "name": "intaahon",
+    "trans": [
+      "名 门禁对讲机，内线电话"
+    ],
+    "notation": "インターホン"
+  },
+  {
+    "name": "oogesa",
+    "trans": [
+      "ナ形 夸大的，夸张的"
+    ],
+    "notation": "大(おお)げさ"
+  },
+  {
+    "name": "shitagau",
+    "trans": [
+      "自动1 跟随；服从，遵从；依据，按照"
+    ],
+    "notation": "従(したが)う"
+  },
+  {
+    "name": "aruteido",
+    "trans": [
+      "连语 某种程度，一定程度"
+    ],
+    "notation": "ある程度(ていど)"
+  },
+  {
+    "name": "shisha",
+    "trans": [
+      "名 死者"
+    ],
+    "notation": "死者(ししゃ)"
+  },
+  {
+    "name": "fushousha",
+    "trans": [
+      "名 伤者，受伤的人"
+    ],
+    "notation": "負傷者(ふしょうしゃ)"
+  },
+  {
+    "name": "jiware",
+    "trans": [
+      "名·自动3 地裂，地面开裂"
+    ],
+    "notation": "地割(じわ)れ"
+  },
+  {
+    "name": "kasai",
+    "trans": [
+      "名 火灾"
+    ],
+    "notation": "火災(かさい)"
+  },
+  {
+    "name": "indoneshia",
+    "trans": [
+      "名 印度尼西亚"
+    ],
+    "notation": "インドネシア"
+  },
+  {
+    "name": "indoyou",
+    "trans": [
+      "名 印度洋"
+    ],
+    "notation": "インド洋(よう)"
+  },
+  {
+    "name": "engan",
+    "trans": [
+      "名 沿岸，沿海"
+    ],
+    "notation": "沿岸(えんがん)"
+  },
+  {
+    "name": "oshiyoseru",
+    "trans": [
+      "自他动2 蜂拥而至；推到一边"
+    ],
+    "notation": "押(お)し寄(よ)せる"
+  },
+  {
+    "name": "jindai",
+    "trans": [
+      "ナ形 （损失、影响）极大的，巨大的"
+    ],
+    "notation": "甚大(じんだい)"
+  },
+  {
+    "name": "motarasu",
+    "trans": [
+      "他动1 带来；招致，造成"
+    ],
+    "notation": "もたらす"
+  },
+  {
+    "name": "kaitei",
+    "trans": [
+      "名 海底"
+    ],
+    "notation": "海底(かいてい)"
+  },
+  {
+    "name": "pureeto",
+    "trans": [
+      "名 （地质）板块；板，金属板"
+    ],
+    "notation": "プレート"
+  },
+  {
+    "name": "ganban",
+    "trans": [
+      "名 岩盘，岩层"
+    ],
+    "notation": "岩盤(がんばん)"
+  },
+  {
+    "name": "betsu",
+    "trans": [
+      "名·ナ形 区别；别的，另外"
+    ],
+    "notation": "別(べつ)"
+  },
+  {
+    "name": "oshiau",
+    "trans": [
+      "自动1 互相推挤"
+    ],
+    "notation": "押(お)し合(あ)う"
+  },
+  {
+    "name": "atsuryoku",
+    "trans": [
+      "名 压力"
+    ],
+    "notation": "圧力(あつりょく)"
+  },
+  {
+    "name": "taeru",
+    "trans": [
+      "自动2 忍耐，忍受；担负，承担；耐，对抗；值得"
+    ],
+    "notation": "耐(た)える"
+  },
+  {
+    "name": "ikkini",
+    "trans": [
+      "副 一口气，一下子"
+    ],
+    "notation": "一気(いっき)に"
+  },
+  {
+    "name": "zureru",
+    "trans": [
+      "自动2 移动，离开；偏离"
+    ],
+    "notation": "ずれる"
+  },
+  {
+    "name": "chisou",
+    "trans": [
+      "名 地层"
+    ],
+    "notation": "地層(ちそう)"
+  },
+  {
+    "name": "yugami",
+    "trans": [
+      "名 歪斜，变形；（形状、心理的）扭曲"
+    ],
+    "notation": "ゆがみ"
+  },
+  {
+    "name": "kokudo",
+    "trans": [
+      "名 国土，领土"
+    ],
+    "notation": "国土(こくど)"
+  },
+  {
+    "name": "kyoukai",
+    "trans": [
+      "名 边界，疆界"
+    ],
+    "notation": "境界(きょうかい)"
+  },
+  {
+    "name": "ichisuru",
+    "trans": [
+      "自动3 位于"
+    ],
+    "notation": "位置(いち)する"
+  },
+  {
+    "name": "kagakugijutsu",
+    "trans": [
+      "名 科学技术，科技"
+    ],
+    "notation": "科学技術(かがくぎじゅつ)"
+  },
+  {
+    "name": "yochi",
+    "trans": [
+      "名·他动3 预知，预测"
+    ],
+    "notation": "予知(よち)"
+  },
+  {
+    "name": "kouseido",
+    "trans": [
+      "名·ナ形 高精度"
+    ],
+    "notation": "高精度(こうせいど)"
+  },
+  {
+    "name": "tou",
+    "trans": [
+      "接尾 （建筑物）……栋，……幢"
+    ],
+    "notation": "～棟(とう)"
+  },
+  {
+    "name": "teemapaaku",
+    "trans": [
+      "名 主题公园"
+    ],
+    "notation": "テーマパーク"
+  },
+  {
+    "name": "oopunsuru",
+    "trans": [
+      "自动3 开业；开放"
+    ],
+    "notation": "オープンする"
+  },
+  {
+    "name": "higeki",
+    "trans": [
+      "名 悲剧"
+    ],
+    "notation": "悲劇(ひげき)"
+  },
+  {
+    "name": "uchiau",
+    "trans": [
+      "他动1 对打，互打；对射"
+    ],
+    "notation": "打(う)ち合(あ)う"
+  },
+  {
+    "name": "junjo",
+    "trans": [
+      "名 顺序，步骤"
+    ],
+    "notation": "順序(じゅんじょ)"
+  },
+  {
+    "name": "geshasuru",
+    "trans": [
+      "自动3 下车"
+    ],
+    "notation": "下車(げしゃ)する"
+  },
+  {
+    "name": "sotsugyouronbun",
+    "trans": [
+      "名 毕业论文"
+    ],
+    "notation": "卒業論文(そつぎょうろんぶん)"
+  },
+  {
+    "name": "iiau",
+    "trans": [
+      "自他动1 争论，争吵；各说各的"
+    ],
+    "notation": "言(い)い合(あ)う"
+  },
+  {
+    "name": "ana",
+    "trans": [
+      "名 洞，孔，穴"
+    ],
+    "notation": "穴(あな)"
+  },
+  {
+    "name": "nikomu",
+    "trans": [
+      "他动1 炖，熬；煮透，煮熟"
+    ],
+    "notation": "煮込(にこ)む"
+  },
+  {
+    "name": "kasaneru",
+    "trans": [
+      "他动2 摞；再加上；反复，屡次"
+    ],
+    "notation": "重(かさ)ねる"
+  },
+  {
+    "name": "hankousuru",
+    "trans": [
+      "自动3 反抗，对抗"
+    ],
+    "notation": "反抗(はんこう)する"
+  },
+  {
+    "name": "akumade",
+    "trans": [
+      "副 到底，彻底；始终"
+    ],
+    "notation": "あくまで"
+  },
+  {
+    "name": "dairi",
+    "trans": [
+      "名·他动3 代理，代替；代办"
+    ],
+    "notation": "代理(だいり)"
+  },
+  {
+    "name": "nishi",
+    "trans": [
+      "名 西，西边"
+    ],
+    "notation": "西(にし)"
+  },
+  {
+    "name": "rakudai",
+    "trans": [
+      "名·自动3 不及格，留级"
+    ],
+    "notation": "落第(らくだい)"
+  },
+  {
+    "name": "junjoyoku",
+    "trans": [
+      "副 按顺序，井然有序地"
+    ],
+    "notation": "順序(じゅんじょ)よく"
+  },
+  {
+    "name": "kyuuraku",
+    "trans": [
+      "名·自动3 暴跌，骤降"
+    ],
+    "notation": "急落(きゅうらく)"
+  },
+  {
+    "name": "okure",
+    "trans": [
+      "名 迟，晚；落后，延误"
+    ],
+    "notation": "遅(おく)れ"
+  },
+  {
+    "name": "danketsusuru",
+    "trans": [
+      "自动3 团结"
+    ],
+    "notation": "団結(だんけつ)する"
+  },
+  {
+    "name": "semeru",
+    "trans": [
+      "他动2 攻击，进攻"
+    ],
+    "notation": "攻(せ)める"
+  },
+  {
+    "name": "shisei",
+    "trans": [
+      "名 姿势；态度，姿态"
+    ],
+    "notation": "姿勢(しせい)"
+  },
+  {
+    "name": "kokufukusuru",
+    "trans": [
+      "他动3 克服，征服"
+    ],
+    "notation": "克服(こくふく)する"
+  },
+  {
+    "name": "kokusan",
+    "trans": [
+      "名 国产"
+    ],
+    "notation": "国産(こくさん)"
+  },
+  {
+    "name": "gendo",
+    "trans": [
+      "名 限度，界限"
+    ],
+    "notation": "限度(げんど)"
+  },
+  {
+    "name": "tegakakaru",
+    "trans": [
+      "连语 费事，麻烦，费心"
+    ],
+    "notation": "手(て)がかかる"
+  },
+  {
+    "name": "shinsetsusuru",
+    "trans": [
+      "他动3 新设，新开设"
+    ],
+    "notation": "新設(しんせつ)する"
+  },
+  {
+    "name": "kaigaijigyoubu",
+    "trans": [
+      "名 海外业务部，海外事业部"
+    ],
+    "notation": "海外事業部(かいがいじぎょうぶ)"
+  },
+  {
+    "name": "nagusameru",
+    "trans": [
+      "他动2 安慰，慰问；使舒畅"
+    ],
+    "notation": "慰(なぐさ)める"
+  },
+  {
+    "name": "omae",
+    "trans": [
+      "代 （男性对平辈、晚辈的随意称呼）你"
+    ],
+    "notation": "おまえ"
+  },
+  {
+    "name": "ganko",
+    "trans": [
+      "ナ形 顽固的，固执的"
+    ],
+    "notation": "頑固(がんこ)"
+  },
+  {
+    "name": "tatsu",
+    "trans": [
+      "自动1 出发，动身，启程"
+    ],
+    "notation": "発(た)つ"
+  },
+  {
+    "name": "dokyou",
+    "trans": [
+      "名 胆量，胆子"
+    ],
+    "notation": "度胸(どきょう)"
+  },
+  {
+    "name": "kigakawaru",
+    "trans": [
+      "连语 改变主意"
+    ],
+    "notation": "気(き)が変(か)わる"
+  },
+  {
+    "name": "goujou",
+    "trans": [
+      "名·ナ形 固执，倔强"
+    ],
+    "notation": "強情(ごうじょう)"
+  },
+  {
+    "name": "daiichiinshou",
+    "trans": [
+      "名 第一印象"
+    ],
+    "notation": "第一印象(だいいちいんしょう)"
+  },
+  {
+    "name": "kuruu",
+    "trans": [
+      "自动1 精神失常；沉迷；出故障；打乱"
+    ],
+    "notation": "狂(くる)う"
+  },
+  {
+    "name": "shiriai",
+    "trans": [
+      "名 熟人"
+    ],
+    "notation": "知(し)り合(あ)い"
+  },
+  {
+    "name": "touki",
+    "trans": [
+      "名 陶器"
+    ],
+    "notation": "陶器(とうき)"
+  },
+  {
+    "name": "fuku",
+    "trans": [
+      "他动1 擦，拭"
+    ],
+    "notation": "拭(ふ)く"
+  },
+  {
+    "name": "jougi",
+    "trans": [
+      "名 尺；尺度，标准"
+    ],
+    "notation": "定規(じょうぎ)"
+  },
+  {
+    "name": "fasunaa",
+    "trans": [
+      "名 拉链，拉锁"
+    ],
+    "notation": "ファスナー"
+  },
+  {
+    "name": "sainou",
+    "trans": [
+      "名 才能，才华"
+    ],
+    "notation": "才能(さいのう)"
+  },
+  {
+    "name": "byoudou",
+    "trans": [
+      "名·ナ形 平等，同等"
+    ],
+    "notation": "平等(びょうどう)"
+  },
+  {
+    "name": "chuusen",
+    "trans": [
+      "名·自动3 抽签"
+    ],
+    "notation": "抽選(ちゅうせん)"
+  },
+  {
+    "name": "kaikai",
+    "trans": [
+      "名·自他动3 开会，会议开始"
+    ],
+    "notation": "開会(かいかい)"
+  },
+  {
+    "name": "monogatari",
+    "trans": [
+      "名 故事"
+    ],
+    "notation": "物語(ものがたり)"
+  },
+  {
+    "name": "mootaa",
+    "trans": [
+      "名 马达，电动机"
+    ],
+    "notation": "モーター"
+  },
+  {
+    "name": "kumitateru",
+    "trans": [
+      "他动2 装配（零件），组织，构成"
+    ],
+    "notation": "組(く)み立(た)てる"
+  },
+  {
+    "name": "yogore",
+    "trans": [
+      "名 污垢，污渍"
+    ],
+    "notation": "汚(よご)れ"
+  },
+  {
+    "name": "su",
+    "trans": [
+      "名 醋"
+    ],
+    "notation": "酢(す)"
+  },
+  {
+    "name": "oozappa",
+    "trans": [
+      "ナ形 粗枝大叶的；粗略的；粗心大意的"
+    ],
+    "notation": "おおざっぱ"
+  },
+  {
+    "name": "shinsou",
+    "trans": [
+      "名 真相"
+    ],
+    "notation": "真相(しんそう)"
+  },
+  {
+    "name": "yado",
+    "trans": [
+      "名 房屋；旅馆"
+    ],
+    "notation": "宿(やど)"
+  },
+  {
+    "name": "makkura",
+    "trans": [
+      "名·ナ形 黑暗，漆黑；（前景）暗淡"
+    ],
+    "notation": "真(ま)っ暗(くら)"
+  },
+  {
+    "name": "shishagonyuu",
+    "trans": [
+      "名·他动3 四舍五入"
+    ],
+    "notation": "四捨五入(ししゃごにゅう)"
+  },
+  {
+    "name": "kuu",
+    "trans": [
+      "他动1 吃；生活"
+    ],
+    "notation": "食(く)う"
+  },
+  {
+    "name": "shoushin",
+    "trans": [
+      "名·自动3 升职，晋升"
+    ],
+    "notation": "昇進(しょうしん)"
+  },
+  {
+    "name": "omoikiru",
+    "trans": [
+      "自他动1 下决心，狠下心；死心，断念"
+    ],
+    "notation": "思(おも)い切(き)る"
+  },
+  {
+    "name": "shimeru",
+    "trans": [
+      "他动2 系，绑紧"
+    ],
+    "notation": "締(し)める"
+  },
+  {
+    "name": "shihaisuru",
+    "trans": [
+      "他动3 支配；管理，统治"
+    ],
+    "notation": "支配(しはい)する"
+  },
+  {
+    "name": "hoshousuru",
+    "trans": [
+      "他动3 保证，担保"
+    ],
+    "notation": "保証(ほしょう)する"
+  },
+  {
+    "name": "soujiki",
+    "trans": [
+      "名 吸尘器"
+    ],
+    "notation": "掃除機(そうじき)"
+  },
+  {
+    "name": "suitoru",
+    "trans": [
+      "他动1 吸收，吸取；吸走"
+    ],
+    "notation": "吸(す)い取(と)る"
+  },
+  {
+    "name": "kyacchifureezu",
+    "trans": [
+      "名 广告语，宣传口号"
+    ],
+    "notation": "キャッチフレーズ"
+  },
+  {
+    "name": "zuuzuushii",
+    "trans": [
+      "イ形 厚脸皮的，无耻的"
+    ],
+    "notation": "ずうずうしい"
+  },
+  {
+    "name": "sosokkashii",
+    "trans": [
+      "イ形 毛手毛脚的，粗心大意的"
+    ],
+    "notation": "そそっかしい"
+  },
+  {
+    "name": "seken",
+    "trans": [
+      "名 世间，社会；交际，社交范围"
+    ],
+    "notation": "世間(せけん)"
+  },
+  {
+    "name": "kumo",
+    "trans": [
+      "名 蜘蛛"
+    ],
+    "notation": "クモ"
+  },
+  {
+    "name": "ito",
+    "trans": [
+      "名 线"
+    ],
+    "notation": "糸(いと)"
+  },
+  {
+    "name": "zainin",
+    "trans": [
+      "名 罪人"
+    ],
+    "notation": "罪人(ざいにん)"
+  },
+  {
+    "name": "haruka",
+    "trans": [
+      "ナ形·副 遥远，远远；程度相差很大"
+    ],
+    "notation": "はるか"
+  },
+  {
+    "name": "gokuraku",
+    "trans": [
+      "名 天堂"
+    ],
+    "notation": "極楽(ごくらく)"
+  },
+  {
+    "name": "yoku",
+    "trans": [
+      "名 欲望"
+    ],
+    "notation": "欲(よく)"
+  },
+  {
+    "name": "futatabi",
+    "trans": [
+      "副 再次，又，重"
+    ],
+    "notation": "再(ふたた)び"
+  },
+  {
+    "name": "shouchou",
+    "trans": [
+      "名·他动3 象征"
+    ],
+    "notation": "象徴(しょうちょう)"
+  },
+  {
+    "name": "sasaeru",
+    "trans": [
+      "他动2 支，支撑；维持"
+    ],
+    "notation": "支(ささ)える"
+  },
+  {
+    "name": "koganegumo",
+    "trans": [
+      "名 金蛛（一种蜘蛛）"
+    ],
+    "notation": "コガネグモ"
+  },
+  {
+    "name": "tabaneru",
+    "trans": [
+      "他动2 捆，扎；管理，整顿"
+    ],
+    "notation": "束(たば)ねる"
+  },
+  {
+    "name": "roopu",
+    "trans": [
+      "名 绳索，缆绳"
+    ],
+    "notation": "ロープ"
+  },
+  {
+    "name": "chokkei",
+    "trans": [
+      "名 直径"
+    ],
+    "notation": "直径(ちょっけい)"
+  },
+  {
+    "name": "wa",
+    "trans": [
+      "名 圈，环，轮"
+    ],
+    "notation": "輪(わ)"
+  },
+  {
+    "name": "hanmokku",
+    "trans": [
+      "名 吊床"
+    ],
+    "notation": "ハンモック"
+  },
+  {
+    "name": "tsurisageru",
+    "trans": [
+      "他动2 吊，挂，悬挂"
+    ],
+    "notation": "つり下(さ)げる"
+  },
+  {
+    "name": "mizukara",
+    "trans": [
+      "名·副 自己；亲身，亲自"
+    ],
+    "notation": "自(みずか)ら"
+  },
+  {
+    "name": "buranko",
+    "trans": [
+      "名 秋千"
+    ],
+    "notation": "ぶらんこ"
+  },
+  {
+    "name": "yurasu",
+    "trans": [
+      "他动1 摇晃，摇动"
+    ],
+    "notation": "揺(ゆ)らす"
+  },
+  {
+    "name": "nairon",
+    "trans": [
+      "名 尼龙"
+    ],
+    "notation": "ナイロン"
+  },
+  {
+    "name": "shinshuku",
+    "trans": [
+      "名·自他动3 伸缩"
+    ],
+    "notation": "伸縮(しんしゅく)"
+  },
+  {
+    "name": "seishitsu",
+    "trans": [
+      "名 性质；性情"
+    ],
+    "notation": "性質(せいしつ)"
+  },
+  {
+    "name": "kokoromi",
+    "trans": [
+      "名 尝试"
+    ],
+    "notation": "試(こころ)み"
+  },
+  {
+    "name": "kaimu",
+    "trans": [
+      "名·ナ形 完全没有"
+    ],
+    "notation": "皆無(かいむ)"
+  },
+  {
+    "name": "muzukashisa",
+    "trans": [
+      "名 难，困难（程度）"
+    ],
+    "notation": "難(むずか)しさ"
+  },
+  {
+    "name": "nikushoku",
+    "trans": [
+      "名·自动3 肉食，食肉；吃肉"
+    ],
+    "notation": "肉食(にくしょく)"
+  },
+  {
+    "name": "esa",
+    "trans": [
+      "名 饵食，饲料；诱饵"
+    ],
+    "notation": "えさ"
+  },
+  {
+    "name": "nawabari",
+    "trans": [
+      "名 地盘，势力范围"
+    ],
+    "notation": "縄張(なわば)り"
+  },
+  {
+    "name": "tomogui",
+    "trans": [
+      "名·自动3 同类相食；同行相争"
+    ],
+    "notation": "共食(ともぐ)い"
+  },
+  {
+    "name": "kouzou",
+    "trans": [
+      "名 构造，结构"
+    ],
+    "notation": "構造(こうぞう)"
+  },
+  {
+    "name": "bunkaisuru",
+    "trans": [
+      "自他动3 拆开，拆卸；（化学用语）分解"
+    ],
+    "notation": "分解(ぶんかい)する"
+  },
+  {
+    "name": "sen'i",
+    "trans": [
+      "名 纤维"
+    ],
+    "notation": "繊維(せんい)"
+  },
+  {
+    "name": "yokuwodasu",
+    "trans": [
+      "连语 起贪心"
+    ],
+    "notation": "欲(よく)を出(だ)す"
+  },
+  {
+    "name": "teniireru",
+    "trans": [
+      "连语 得到，弄到手"
+    ],
+    "notation": "手(て)に入(い)れる"
+  },
+  {
+    "name": "yokubari",
+    "trans": [
+      "名·ナ形 贪心，贪得无厌（的人）"
+    ],
+    "notation": "欲張(よくば)り"
+  },
+  {
+    "name": "koushuu",
+    "trans": [
+      "名 公共，公众"
+    ],
+    "notation": "公衆(こうしゅう)"
+  },
+  {
+    "name": "menzen",
+    "trans": [
+      "名 面前"
+    ],
+    "notation": "面前(めんぜん)"
+  },
+  {
+    "name": "rougo",
+    "trans": [
+      "名 晚年，老后"
+    ],
+    "notation": "老後(ろうご)"
+  },
+  {
+    "name": "netsuppoi",
+    "trans": [
+      "イ形 感觉发烧的；热情洋溢的"
+    ],
+    "notation": "熱(ねつ)っぽい"
+  },
+  {
+    "name": "darui",
+    "trans": [
+      "イ形 慵懒的，疲乏的"
+    ],
+    "notation": "だるい"
+  },
+  {
+    "name": "taion",
+    "trans": [
+      "名 体温"
+    ],
+    "notation": "体温(たいおん)"
+  },
+  {
+    "name": "koutaisuru",
+    "trans": [
+      "自他动3 换班，轮换，替换"
+    ],
+    "notation": "交代(こうたい)する"
+  },
+  {
+    "name": "kenkyuukai",
+    "trans": [
+      "名 研究会，研讨会"
+    ],
+    "notation": "研究会(けんきゅうかい)"
+  },
+  {
+    "name": "yuujin'uchuuhikou",
+    "trans": [
+      "名 载人航天"
+    ],
+    "notation": "有人宇宙飛行(ゆうじんうちゅうひこう)"
+  },
+  {
+    "name": "osore",
+    "trans": [
+      "名 畏惧，害怕；担心，忧虑"
+    ],
+    "notation": "恐(おそ)れ"
+  },
+  {
+    "name": "densensuru",
+    "trans": [
+      "自动3 （疾病、习惯）传染"
+    ],
+    "notation": "伝染(でんせん)する"
+  },
+  {
+    "name": "kopiiyoushi",
+    "trans": [
+      "名 复印纸"
+    ],
+    "notation": "コピー用紙(ようし)"
+  },
+  {
+    "name": "yokugafukai",
+    "trans": [
+      "连语 贪心，欲望强"
+    ],
+    "notation": "欲(よく)が深(ふか)い"
+  },
+  {
+    "name": "susunde",
+    "trans": [
+      "副 主动地，积极地"
+    ],
+    "notation": "進(すす)んで"
+  },
+  {
+    "name": "nissuu",
+    "trans": [
+      "名 日数，天数"
+    ],
+    "notation": "日数(にっすう)"
+  },
+  {
+    "name": "genchi",
+    "trans": [
+      "名 现场；当地"
+    ],
+    "notation": "現地(げんち)"
+  },
+  {
+    "name": "riidaa",
+    "trans": [
+      "名 领导，领袖"
+    ],
+    "notation": "リーダー"
+  },
+  {
+    "name": "furiitaa",
+    "trans": [
+      "名 自由职业者"
+    ],
+    "notation": "フリーター"
+  },
+  {
+    "name": "nouhinsuru",
+    "trans": [
+      "他动3 交的货，交付的物品；交货，交付"
+    ],
+    "notation": "納品(のうひん)する"
+  },
+  {
+    "name": "kouhan",
+    "trans": [
+      "名 后半，后一半"
+    ],
+    "notation": "後半(こうはん)"
+  },
+  {
+    "name": "undounouryoku",
+    "trans": [
+      "名 运动能力"
+    ],
+    "notation": "運動能力(うんどうのうりょく)"
+  },
+  {
+    "name": "tairyoku",
+    "trans": [
+      "名 体力"
+    ],
+    "notation": "体力(たいりょく)"
+  },
+  {
+    "name": "noomaikaadee",
+    "trans": [
+      "名 无车日"
+    ],
+    "notation": "ノーマイカーデー"
+  },
+  {
+    "name": "daisuu",
+    "trans": [
+      "名 （车辆、机器的）台数"
+    ],
+    "notation": "台数(だいすう)"
+  },
+  {
+    "name": "sowasowa",
+    "trans": [
+      "副·自动3 坐立不安，心神不定"
+    ],
+    "notation": "そわそわ"
+  },
+  {
+    "name": "kokuhakusuru",
+    "trans": [
+      "他动3 表白；坦白"
+    ],
+    "notation": "告白(こくはく)する"
+  },
+  {
+    "name": "monku",
+    "trans": [
+      "名 不满，牢骚"
+    ],
+    "notation": "文句(もんく)"
+  },
+  {
+    "name": "taishasuru",
+    "trans": [
+      "自动3 下班；辞职，退出公司"
+    ],
+    "notation": "退社(たいしゃ)する"
+  },
+  {
+    "name": "ochitsuku",
+    "trans": [
+      "自动1 沉着；稳定"
+    ],
+    "notation": "落(お)ち着(つ)く"
+  },
+  {
+    "name": "hagemasu",
+    "trans": [
+      "他动1 鼓励，激励"
+    ],
+    "notation": "励(はげ)ます"
+  },
+  {
+    "name": "otsukaresamadesu",
+    "trans": [
+      "寒暄 您辛苦了"
+    ],
+    "notation": "お疲(つか)れさまです"
+  },
+  {
+    "name": "shukujitsu",
+    "trans": [
+      "名 节日"
+    ],
+    "notation": "祝日(しゅくじつ)"
+  },
+  {
+    "name": "rokuonsuru",
+    "trans": [
+      "他动3 录音"
+    ],
+    "notation": "録音(ろくおん)する"
+  },
+  {
+    "name": "eibun",
+    "trans": [
+      "名 英文"
+    ],
+    "notation": "英文(えいぶん)"
+  },
+  {
+    "name": "yure",
+    "trans": [
+      "名 摇晃，晃动"
+    ],
+    "notation": "揺(ゆ)れ"
+  },
+  {
+    "name": "oneechan",
+    "trans": [
+      "名 （亲昵）姐姐；大姐姐"
+    ],
+    "notation": "お姉(ねえ)ちゃん"
+  },
+  {
+    "name": "teidensuru",
+    "trans": [
+      "自动3 停电"
+    ],
+    "notation": "停電(ていでん)する"
+  },
+  {
+    "name": "kirau",
+    "trans": [
+      "他动1 讨厌，厌恶"
+    ],
+    "notation": "嫌(きら)う"
+  },
+  {
+    "name": "biyoushi",
+    "trans": [
+      "名 美发师，美容师"
+    ],
+    "notation": "美容師(びようし)"
+  },
+  {
+    "name": "hanninmae",
+    "trans": [
+      "名 不成熟，半吊子，不能独当一面；半人份"
+    ],
+    "notation": "半人前(はんにんまえ)"
+  },
+  {
+    "name": "gomennasai",
+    "trans": [
+      "寒暄 对不起"
+    ],
+    "notation": "ごめんなさい"
+  },
+  {
+    "name": "gokurousamadesu",
+    "trans": [
+      "寒暄 （上对下）你辛苦了"
+    ],
+    "notation": "ご苦労様(くろうさま)です"
+  },
+  {
+    "name": "shouganai",
+    "trans": [
+      "イ形 没办法的，不得已的"
+    ],
+    "notation": "しょうがない"
+  },
+  {
+    "name": "natsumono",
+    "trans": [
+      "名 夏季衣物，夏季用品"
+    ],
+    "notation": "夏物(なつもの)"
+  },
+  {
+    "name": "jinjiidou",
+    "trans": [
+      "名 人事调动"
+    ],
+    "notation": "人事異動(じんじいどう)"
+  },
+  {
+    "name": "kigakari",
+    "trans": [
+      "名·ナ形 担心，挂念"
+    ],
+    "notation": "気(き)がかり"
+  },
+  {
+    "name": "hiketsusuru",
+    "trans": [
+      "他动3 否决"
+    ],
+    "notation": "否決(ひけつ)する"
+  },
+  {
+    "name": "puraido",
+    "trans": [
+      "名 自尊心"
+    ],
+    "notation": "プライド"
+  },
+  {
+    "name": "kizutsuku",
+    "trans": [
+      "自动1 受伤；受伤害；受损"
+    ],
+    "notation": "傷(きず)つく"
+  },
+  {
+    "name": "toki",
+    "trans": [
+      "名 朱鹮"
+    ],
+    "notation": "トキ"
+  },
+  {
+    "name": "zetsumetsu",
+    "trans": [
+      "名·自他动3 灭绝，根绝"
+    ],
+    "notation": "絶滅(ぜつめつ)"
+  },
+  {
+    "name": "kiki",
+    "trans": [
+      "名 危机，险关"
+    ],
+    "notation": "危機(きき)"
+  },
+  {
+    "name": "chokumensuru",
+    "trans": [
+      "自动3 直面，面对"
+    ],
+    "notation": "直面(ちょくめん)する"
+  },
+  {
+    "name": "chousenhantou",
+    "trans": [
+      "名 朝鲜半岛"
+    ],
+    "notation": "朝鮮半島(ちょうせんはんとう)"
+  },
+  {
+    "name": "higashiajia",
+    "trans": [
+      "名 东亚"
+    ],
+    "notation": "東(ひがし)アジア"
+  },
+  {
+    "name": "ittai",
+    "trans": [
+      "名 附近一带；一条（山脉）"
+    ],
+    "notation": "一帯(いったい)"
+  },
+  {
+    "name": "bunpusuru",
+    "trans": [
+      "自他动3 分布"
+    ],
+    "notation": "分布(ぶんぷ)する"
+  },
+  {
+    "name": "rankaku",
+    "trans": [
+      "名·他动3 滥捕，滥猎"
+    ],
+    "notation": "乱獲(らんかく)"
+  },
+  {
+    "name": "akka",
+    "trans": [
+      "名·自动3 恶化"
+    ],
+    "notation": "悪化(あっか)"
+  },
+  {
+    "name": "zetsumetsukigushu",
+    "trans": [
+      "名 濒危物种"
+    ],
+    "notation": "絶滅危惧種(ぜつめつきぐしゅ)"
+  },
+  {
+    "name": "yasei",
+    "trans": [
+      "名·自动3 野生"
+    ],
+    "notation": "野生(やせい)"
+  },
+  {
+    "name": "seisokusuru",
+    "trans": [
+      "自动3 栖息，生息"
+    ],
+    "notation": "生息(せいそく)する"
+  },
+  {
+    "name": "senseishou",
+    "trans": [
+      "名 陕西省"
+    ],
+    "notation": "陝西省(せんせいしょう)"
+  },
+  {
+    "name": "seian",
+    "trans": [
+      "名 西安"
+    ],
+    "notation": "西安(せいあん)"
+  },
+  {
+    "name": "seisokuchi",
+    "trans": [
+      "名 栖息地"
+    ],
+    "notation": "生息地(せいそくち)"
+  },
+  {
+    "name": "ichijiki",
+    "trans": [
+      "名 一段时期，一度"
+    ],
+    "notation": "一時期(いちじき)"
+  },
+  {
+    "name": "eisouchi",
+    "trans": [
+      "名 筑巢地，营巢地"
+    ],
+    "notation": "営巣地(えいそうち)"
+  },
+  {
+    "name": "kanshi",
+    "trans": [
+      "名·他动3 监视"
+    ],
+    "notation": "監視(かんし)"
+  },
+  {
+    "name": "hogo",
+    "trans": [
+      "名·他动3 保护，庇护"
+    ],
+    "notation": "保護(ほご)"
+  },
+  {
+    "name": "torikumu",
+    "trans": [
+      "自动1 埋头苦干；和……比赛"
+    ],
+    "notation": "取(と)り組(く)む"
+  },
+  {
+    "name": "katawara",
+    "trans": [
+      "名 旁边；（多用“……のかたわら”）一边……，一边……"
+    ],
+    "notation": "かたわら"
+  },
+  {
+    "name": "shiikusuru",
+    "trans": [
+      "他动3 饲养"
+    ],
+    "notation": "飼育(しいく)する"
+  },
+  {
+    "name": "keihatsu",
+    "trans": [
+      "名·他动3 启发，开导；提高认识"
+    ],
+    "notation": "啓発(けいはつ)"
+  },
+  {
+    "name": "koushita",
+    "trans": [
+      "连体 这样的，如此的"
+    ],
+    "notation": "こうした"
+  },
+  {
+    "name": "shien",
+    "trans": [
+      "名·他动3 支援，援助"
+    ],
+    "notation": "支援(しえん)"
+  },
+  {
+    "name": "tsunoru",
+    "trans": [
+      "自他动1 招募，募集；（某种情况、倾向）越来越厉害"
+    ],
+    "notation": "募(つの)る"
+  },
+  {
+    "name": "hakensuru",
+    "trans": [
+      "他动3 派遣，派出"
+    ],
+    "notation": "派遣(はけん)する"
+  },
+  {
+    "name": "kansatsu",
+    "trans": [
+      "名·他动3 观察，仔细查看"
+    ],
+    "notation": "観察(かんさつ)"
+  },
+  {
+    "name": "fukameru",
+    "trans": [
+      "他动2 加深，加强"
+    ],
+    "notation": "深(ふか)める"
+  },
+  {
+    "name": "jiten",
+    "trans": [
+      "名 时间点"
+    ],
+    "notation": "時点(じてん)"
+  },
+  {
+    "name": "kokoromiru",
+    "trans": [
+      "他动2 尝试"
+    ],
+    "notation": "試(こころ)みる"
+  },
+  {
+    "name": "kenmei",
+    "trans": [
+      "ナ形 拼命的，奋力的"
+    ],
+    "notation": "懸命(けんめい)"
+  },
+  {
+    "name": "sukui",
+    "trans": [
+      "名 救助，拯救；宽慰"
+    ],
+    "notation": "救(すく)い"
+  },
+  {
+    "name": "sashinoberu",
+    "trans": [
+      "他动2 伸出（手等）"
+    ],
+    "notation": "差(さ)し伸(の)べる"
+  },
+  {
+    "name": "saisuru",
+    "trans": [
+      "自动3 正值，在……之际"
+    ],
+    "notation": "際(さい)する"
+  },
+  {
+    "name": "zoutei",
+    "trans": [
+      "名·他动3 赠送，捐赠"
+    ],
+    "notation": "贈呈(ぞうてい)"
+  },
+  {
+    "name": "osu",
+    "trans": [
+      "名 雄性，公的"
+    ],
+    "notation": "雄(おす)"
+  },
+  {
+    "name": "mesu",
+    "trans": [
+      "名 雌性，母的"
+    ],
+    "notation": "雌(めす)"
+  },
+  {
+    "name": "nomi",
+    "trans": [
+      "接尾 仅，只，只有"
+    ],
+    "notation": "～のみ"
+  },
+  {
+    "name": "yoku",
+    "trans": [
+      "接头 次……，第二……"
+    ],
+    "notation": "翌(よく)～"
+  },
+  {
+    "name": "dansui",
+    "trans": [
+      "名·自他动3 断水，停水"
+    ],
+    "notation": "断水(だんすい)"
+  },
+  {
+    "name": "akegata",
+    "trans": [
+      "名 黎明，拂晓"
+    ],
+    "notation": "明(あ)け方(がた)"
+  },
+  {
+    "name": "shikata",
+    "trans": [
+      "名 做法，方法"
+    ],
+    "notation": "仕方(しかた)"
+  },
+  {
+    "name": "shoutotsu",
+    "trans": [
+      "名·自动3 撞上，相撞；冲突，矛盾"
+    ],
+    "notation": "衝突(しょうとつ)"
+  },
+  {
+    "name": "kansensuru",
+    "trans": [
+      "自动3 感染，传染；沾染"
+    ],
+    "notation": "感染(かんせん)する"
+  },
+  {
+    "name": "kyuukousochi",
+    "trans": [
+      "名 停课措施"
+    ],
+    "notation": "休校措置(きゅうこうそち)"
+  },
+  {
+    "name": "koochi",
+    "trans": [
+      "名 教练，技术指导"
+    ],
+    "notation": "コーチ"
+  },
+  {
+    "name": "shinpan",
+    "trans": [
+      "名·他动3 审判，裁判"
+    ],
+    "notation": "審判(しんぱん)"
+  },
+  {
+    "name": "hisaichi",
+    "trans": [
+      "名 灾区"
+    ],
+    "notation": "被災地(ひさいち)"
+  },
+  {
+    "name": "gin",
+    "trans": [
+      "名 银；银色"
+    ],
+    "notation": "銀(ぎん)"
+  },
+  {
+    "name": "antena",
+    "trans": [
+      "名 天线"
+    ],
+    "notation": "アンテナ"
+  },
+  {
+    "name": "shomen",
+    "trans": [
+      "名 书面形式"
+    ],
+    "notation": "書面(しょめん)"
+  },
+  {
+    "name": "hon",
+    "trans": [
+      "接头 本……，这个……；正式的……"
+    ],
+    "notation": "本(ほん)～"
+  },
+  {
+    "name": "kokkyou",
+    "trans": [
+      "名 国境，边境"
+    ],
+    "notation": "国境(こっきょう)"
+  },
+  {
+    "name": "fukin",
+    "trans": [
+      "名 附近"
+    ],
+    "notation": "付近(ふきん)"
+  },
+  {
+    "name": "kaikansuru",
+    "trans": [
+      "自动3 开馆，开门；建馆"
+    ],
+    "notation": "開館(かいかん)する"
+  },
+  {
+    "name": "rekishishousetsu",
+    "trans": [
+      "名 历史小说"
+    ],
+    "notation": "歴史小説(れきししょうせつ)"
+  },
+  {
+    "name": "giin",
+    "trans": [
+      "名 议员"
+    ],
+    "notation": "議員(ぎいん)"
+  },
+  {
+    "name": "heiwakatsudou",
+    "trans": [
+      "名 和平活动"
+    ],
+    "notation": "平和活動(へいわかつどう)"
+  },
+  {
+    "name": "heisasuru",
+    "trans": [
+      "自他动3 关闭，封锁"
+    ],
+    "notation": "閉鎖(へいさ)する"
+  },
+  {
+    "name": "aiko",
+    "trans": [
+      "名·他动3 惠顾，光顾"
+    ],
+    "notation": "愛顧(あいこ)"
+  },
+  {
+    "name": "shainwaribikiseido",
+    "trans": [
+      "名 员工折扣制度"
+    ],
+    "notation": "社員割引制度(しゃいんわりびきせいど)"
+  },
+  {
+    "name": "waribiki",
+    "trans": [
+      "名·他动3 折扣，打折"
+    ],
+    "notation": "割引(わりびき)"
+  },
+  {
+    "name": "kenzoubutsu",
+    "trans": [
+      "名 建筑物"
+    ],
+    "notation": "建造物(けんぞうぶつ)"
+  },
+  {
+    "name": "tachinoki",
+    "trans": [
+      "名 搬走，腾退；离开，撤离"
+    ],
+    "notation": "立(た)ち退(の)き"
+  },
+  {
+    "name": "ka",
+    "trans": [
+      "接尾 可以……，可……"
+    ],
+    "notation": "～可(か)"
+  },
+  {
+    "name": "undou",
+    "trans": [
+      "接尾 ……活动，……运动"
+    ],
+    "notation": "～運動(うんどう)"
+  }
+]
