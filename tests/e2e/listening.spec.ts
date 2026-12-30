@@ -3,7 +3,7 @@ import { PHONE_OPTIONS, expectToFitPhone, openWords, phoneResults, readPhoneWord
 import { type Page, expect, readWord, test, typeMistake } from './setup'
 
 /** How long a finished word stays, in milliseconds. */
-const LISTENING_PAUSE = 1000
+const ANSWER_PAUSE = 1000
 
 const WORDS = ['cancel', 'remote', 'govern']
 const hidden = (word: string) => '_'.repeat(word.length)
@@ -365,7 +365,7 @@ test.describe('on a phone', () => {
       const { setTimeout } = window
       window.setTimeout = ((run: TimerHandler, delay?: number, ...rest: unknown[]) =>
         setTimeout(run, delay === pause ? 30_000 : delay, ...rest)) as typeof window.setTimeout
-    }, LISTENING_PAUSE)
+    }, ANSWER_PAUSE)
     await openWords(page, WORDS, { isListening: true })
     // A touch before the words are there is lost.
     await expect.poll(() => readPhoneWord(page)).toBe(hidden('cancel'))
