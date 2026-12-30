@@ -9,7 +9,7 @@ const root = path.join(__dirname, '..')
 const REPOSITORY = 'https://github.com/RealKai42/qwerty-learner'
 const FIRST_DAY = '2021-01-23'
 /** The day this page went online, not that of the first update in it. */
-const PUBLISHED = '2026-12-30'
+const PUBLISHED = '2026-12-31'
 /** The day the site was first online. The donation dialog and the introduction count from it too (PROJECT_START in src/constants). */
 const PROJECT_START = '2021-01-21'
 /** More small changes than this in a month are folded, when the month also has bigger ones. */
@@ -108,6 +108,7 @@ const TEXTS = {
 const readChangelog = () => {
   const entries = readJson('changelog/entries.json')
   const { screens, years } = readJson('changelog/years.json')
+  const places = {}
   entries.forEach((entry, index) => {
     const fail = (problem) => {
       throw new Error(`changelog/entries.json, ${entry.date} ${entry.zh?.[0]}: ${problem}`)
@@ -117,6 +118,10 @@ const readChangelog = () => {
     if (entry.level && !['milestone', 'major'].includes(entry.level)) fail('the level is milestone, major or nothing')
     for (const language of ['zh', 'en']) if (entry[language]?.filter(Boolean).length !== 2) fail(`${language} needs a title and a text`)
     if (!entry.refs?.length) fail('it needs a pull request or a commit in refs')
+    // An address below the page for each update, from its first reference, which several updates can share.
+    const place = `update-${entry.refs[0]}`
+    places[place] = (places[place] ?? 0) + 1
+    entry.place = places[place] > 1 ? `${place}-${places[place]}` : place
   })
   return { entries, screens, years }
 }
@@ -165,22 +170,14 @@ const createChangelogPage = (language) => {
   const missing = [...new Set(letters)].filter((letter) => letter.trim() && !SERIF_LETTERS.includes(letter))
   if (missing.length) throw new Error(`The serif letters in public/changelog lack ${missing.join('')}, see changelog/README.md`)
 
-  // An address below the page for each update, from its first reference. Two updates in one pull request share it, so the first has it.
-  const ids = new Set()
-  const createId = ({ refs: [ref] }) => {
-    const id = `update-${ref}`
-    if (ids.has(id)) return ''
-    ids.add(id)
-    return ` id="${id}"`
-  }
   const renderFacts = ({ date, refs, by }) =>
     `<div class="facts"><time datetime="${date}">${texts.shortDate(date)}</time>${refs.map(toReference).join('')}${
       by ? `<span class="who">${by.map((name) => toPerson(name, `@${name}`)).join('')}</span>` : ''
     }</div>`
   const renderBig = (entry) =>
-    `<article${createId(entry)}${entry.level === 'milestone' ? ' class="milestone"' : ''}><div><h4>${escapeHtml(entry[language][0])}</h4><p>${escapeHtml(entry[language][1])}</p></div>${renderFacts(entry)}</article>`
+    `<article id="${entry.place}"${entry.level === 'milestone' ? ' class="milestone"' : ''}><div><h4>${escapeHtml(entry[language][0])}</h4><p>${escapeHtml(entry[language][1])}</p></div>${renderFacts(entry)}</article>`
   const renderSmall = (entry) =>
-    `<li${createId(entry)}><div><b>${escapeHtml(entry[language][0])}</b> ${escapeHtml(entry[language][1])}</div>${renderFacts(entry)}</li>`
+    `<li id="${entry.place}"><div><b>${escapeHtml(entry[language][0])}</b> ${escapeHtml(entry[language][1])}</div>${renderFacts(entry)}</li>`
 
   const renderMonth = (month) => {
     const ofMonth = entries.filter(({ date }) => date.startsWith(month))
@@ -294,8 +291,8 @@ ${link('https://beian.miit.gov.cn', '鲁ICP备2022030649号')}
 
 /** The last update with new dictionaries, for the page of the dictionaries. */
 const readNewDictionaries = () => {
-  const { dictionaries, refs } = readChangelog().entries.find((entry) => entry.dictionaries)
-  return { count: dictionaries, place: `update-${refs[0]}` }
+  const { dictionaries, place } = readChangelog().entries.find((entry) => entry.dictionaries)
+  return { count: dictionaries, place }
 }
 
 /** The latest of the bigger updates, for the introduction. */
@@ -304,7 +301,7 @@ const readLatestUpdates = () => {
   return entries
     .filter(({ level }) => level)
     .slice(0, 3)
-    .map(({ date, refs, zh, en }) => ({ date, place: `update-${refs[0]}`, zh, en }))
+    .map(({ date, place, zh, en }) => ({ date, place, zh, en }))
 }
 
 module.exports = { CHANGELOG_PAGES: PAGES, createChangelogPage, readChangelog, readLatestUpdates, readNewDictionaries }
