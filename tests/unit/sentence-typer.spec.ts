@@ -151,6 +151,47 @@ for (const [text, keys] of [
   })
 }
 
+for (const [text, keys, wrongCount] of [
+  ['A well-known one', 'a well0known one', 1],
+  ['A well-known one', 'a wellpknown one', 1],
+  ["I don't know", 'i donlt know', 1],
+  ['It is 3.5 kg', 'it is 3l5 kg', 1],
+  ['An der Nord-Süd', 'an der nordpsud', 1],
+  ["Voilà l'été", 'voila lmete', 1],
+  ['"Oh no', 'ih no', 1],
+  ['저는 K-팝을', 'ㅈㅓㄴㅡㄴ ㅏㅂㅏㅂㅇㅡㄹ', 1],
+] as const) {
+  test(`with mistakes that stay, ${keys} for ${text} has ${wrongCount} wrong`, () => {
+    const { results, type } = start(text, { onMistake: 'continue' })
+    type(keys)
+    expect(results.map((result) => result.wrongCount)).toEqual([wrongCount])
+  })
+}
+
+test('the time of a letter is that since the key before it, also when that one was taken back', async () => {
+  const { typer, results, type } = start('cat')
+  const gaps = [
+    ['c', 0],
+    ['a', 100],
+    ['BACK', 0],
+    ['a', 700],
+    ['t', 100],
+  ] as const
+  let time = 1000
+  const { now } = performance
+  performance.now = () => time
+  try {
+    for (const [key, gap] of gaps) {
+      time += gap
+      if (key === 'BACK') typer.deleteBackward(false)
+      else type(key)
+    }
+  } finally {
+    performance.now = now
+  }
+  expect(results[0].keys?.[0].timing).toEqual([700, 100])
+})
+
 test('a wrong letter that goes away is on show in its own place', () => {
   const { typer, type } = start('"한국"')
   type('ㅎㅓ')

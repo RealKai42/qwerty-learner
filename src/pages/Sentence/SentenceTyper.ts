@@ -523,6 +523,15 @@ export class SentenceTyper implements LineTyper {
     return next < 0 ? position : next
   }
 
+  /**
+   * The place where a wrong key shows. A key beside the hyphen of `well-known` stands for the hyphen, or all of `known` would be
+   * wrong after it. A Korean letter never does.
+   */
+  private findWrongPlace(word: TyperWord, character: string, aim: number): number {
+    const isBefore = word.position < word.start
+    return isBefore || (keyOfHangul(character) !== undefined && isHangul(word.characters[aim])) ? aim : word.position
+  }
+
   /** The punctuation before a letter can be left out. */
   private goToPlace(word: TyperWord, place: number) {
     while (word.position < place) word.marks[word.position++] = 'right'
@@ -629,11 +638,12 @@ export class SentenceTyper implements LineTyper {
   private miss(word: TyperWord, character: string, now: number) {
     this.countKey(false)
     word.mistakeCount++
-    const place = this.findAim(word, character)
+    const aim = this.findAim(word, character)
+    const place = this.findWrongPlace(word, character, aim)
     this.goToPlace(word, place)
     // A space too early is not a key next to the right one. The word counts as wrong all the same.
     if (character !== ' ') {
-      word.wrongKeys[place] = [...(word.wrongKeys[place] ?? []), character]
+      word.wrongKeys[aim] = [...(word.wrongKeys[aim] ?? []), character]
     }
     if (word.mistakeCount >= MISTAKES_TO_SHOW && this.isHidden(word)) word.isPeeked = true
     this.reportDraft()
