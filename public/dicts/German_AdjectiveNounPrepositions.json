@@ -1,0 +1,1208 @@
+[
+  {
+    "name": "stolz auf",
+    "trans": [
+      "短. 为……骄傲的（+A）"
+    ]
+  },
+  {
+    "name": "neugierig auf",
+    "trans": [
+      "短. 对……好奇的，很想知道的（+A）"
+    ]
+  },
+  {
+    "name": "gespannt auf",
+    "trans": [
+      "短. （怀着期待的心情）急着想知道……的（+A）"
+    ]
+  },
+  {
+    "name": "angewiesen auf",
+    "trans": [
+      "短. 离不开……的，只能依靠……的（+A）"
+    ]
+  },
+  {
+    "name": "böse auf",
+    "trans": [
+      "短. 生（某人的）气的（日常说法；+A）"
+    ]
+  },
+  {
+    "name": "wütend auf",
+    "trans": [
+      "短. 对（某人）非常愤怒的，大为恼火的（+A）"
+    ]
+  },
+  {
+    "name": "sauer auf",
+    "trans": [
+      "短. 对（某人）不高兴的，窝火的（口语；+A）"
+    ]
+  },
+  {
+    "name": "neidisch auf",
+    "trans": [
+      "短. 嫉妒、眼红（别人拥有的东西）的（+A）"
+    ]
+  },
+  {
+    "name": "eifersüchtig auf",
+    "trans": [
+      "短. （怕失去某人的爱而）吃醋的（+A）"
+    ]
+  },
+  {
+    "name": "vorbereitet auf",
+    "trans": [
+      "短. 对……有准备的，准备好了的（+A）"
+    ]
+  },
+  {
+    "name": "aufmerksam auf",
+    "trans": [
+      "短. 注意到……的，留意到……的（多与“变得、使”连用；+A）"
+    ]
+  },
+  {
+    "name": "spezialisiert auf",
+    "trans": [
+      "短. 专门从事……的，专攻……的（+A）"
+    ]
+  },
+  {
+    "name": "beschränkt auf",
+    "trans": [
+      "短. 仅限于……的（+A）"
+    ]
+  },
+  {
+    "name": "zurückzuführen auf",
+    "trans": [
+      "短. 起因于……的，可以归因于……的（书面；+A）"
+    ]
+  },
+  {
+    "name": "verantwortlich für",
+    "trans": [
+      "短. 对……负有责任的（出了问题要承担后果；+A）"
+    ]
+  },
+  {
+    "name": "zuständig für",
+    "trans": [
+      "短. （按职责分工）主管……的，负责办理……的（+A）"
+    ]
+  },
+  {
+    "name": "typisch für",
+    "trans": [
+      "短. 对……来说很典型的，……常有的（+A）"
+    ]
+  },
+  {
+    "name": "wichtig für",
+    "trans": [
+      "短. 对……重要的（+A）"
+    ]
+  },
+  {
+    "name": "gut für",
+    "trans": [
+      "短. 对……有好处的（+A）"
+    ]
+  },
+  {
+    "name": "schädlich für",
+    "trans": [
+      "短. 对……有害的（+A）"
+    ]
+  },
+  {
+    "name": "dankbar für",
+    "trans": [
+      "短. 对……心怀感激的（+A）"
+    ]
+  },
+  {
+    "name": "bekannt für",
+    "trans": [
+      "短. 以……出名的（+A）"
+    ]
+  },
+  {
+    "name": "geeignet für",
+    "trans": [
+      "短. 适合……的（+A）"
+    ]
+  },
+  {
+    "name": "nützlich für",
+    "trans": [
+      "短. 对……有用的（+A）"
+    ]
+  },
+  {
+    "name": "interessant für",
+    "trans": [
+      "短. 对……来说有意思、有吸引力的（+A）"
+    ]
+  },
+  {
+    "name": "offen für",
+    "trans": [
+      "短. 愿意接受（新想法、建议）的（+A）"
+    ]
+  },
+  {
+    "name": "entscheidend für",
+    "trans": [
+      "短. 对……起决定作用的（+A）"
+    ]
+  },
+  {
+    "name": "ausschlaggebend für",
+    "trans": [
+      "短. （在几个因素中）最终决定……的（书面；+A）"
+    ]
+  },
+  {
+    "name": "charakteristisch für",
+    "trans": [
+      "短. 是……的特征的（较书面，用于特点、风格；+A）"
+    ]
+  },
+  {
+    "name": "anfällig für",
+    "trans": [
+      "短. 容易得（病）的，容易出（故障）的（+A）"
+    ]
+  },
+  {
+    "name": "unerlässlich für",
+    "trans": [
+      "短. 对……必不可少的（书面；+A）"
+    ]
+  },
+  {
+    "name": "repräsentativ für",
+    "trans": [
+      "短. 能代表……（整体情况）的（+A）"
+    ]
+  },
+  {
+    "name": "abhängig von",
+    "trans": [
+      "短. 依赖……的；取决于……的（+D）"
+    ]
+  },
+  {
+    "name": "unabhängig von",
+    "trans": [
+      "短. 不依赖……的；不受……影响的（+D）"
+    ]
+  },
+  {
+    "name": "überzeugt von",
+    "trans": [
+      "短. 深信……的，对……有把握的（+D）"
+    ]
+  },
+  {
+    "name": "enttäuscht von",
+    "trans": [
+      "短. 对……感到失望的（+D）"
+    ]
+  },
+  {
+    "name": "zufrieden mit",
+    "trans": [
+      "短. 对……满意的（+D）"
+    ]
+  },
+  {
+    "name": "beschäftigt mit",
+    "trans": [
+      "短. 正忙着做……的（+D）"
+    ]
+  },
+  {
+    "name": "sparsam mit",
+    "trans": [
+      "短. 使用……时很节省的（+D）"
+    ]
+  },
+  {
+    "name": "interessiert an",
+    "trans": [
+      "短. 对……感兴趣的（+D）"
+    ]
+  },
+  {
+    "name": "begeistert von",
+    "trans": [
+      "短. 对……赞不绝口的，觉得……好极了的（+D）"
+    ]
+  },
+  {
+    "name": "beeindruckt von",
+    "trans": [
+      "短. 被……打动、折服的，对……印象深刻的（+D）"
+    ]
+  },
+  {
+    "name": "betroffen von",
+    "trans": [
+      "短. 受到（灾害、措施等）影响的，波及的（+D）"
+    ]
+  },
+  {
+    "name": "frei von",
+    "trans": [
+      "短. 没有……的，不含……的（+D）"
+    ]
+  },
+  {
+    "name": "geprägt von",
+    "trans": [
+      "短. 深受……影响的，带有……鲜明特点的（书面；+D）"
+    ]
+  },
+  {
+    "name": "entfernt von",
+    "trans": [
+      "短. 离……有（一段距离）的（+D）"
+    ]
+  },
+  {
+    "name": "einverstanden mit",
+    "trans": [
+      "短. 同意……的（+D）"
+    ]
+  },
+  {
+    "name": "fertig mit",
+    "trans": [
+      "短. 做完了……的（+D）"
+    ]
+  },
+  {
+    "name": "verheiratet mit",
+    "trans": [
+      "短. 跟……结了婚的（+D）"
+    ]
+  },
+  {
+    "name": "befreundet mit",
+    "trans": [
+      "短. 跟……是朋友的（+D）"
+    ]
+  },
+  {
+    "name": "verwandt mit",
+    "trans": [
+      "短. 跟……有亲戚关系的（+D）"
+    ]
+  },
+  {
+    "name": "vorsichtig mit",
+    "trans": [
+      "短. 使用、对待……时小心的（+D）"
+    ]
+  },
+  {
+    "name": "vertraut mit",
+    "trans": [
+      "短. 熟悉……的，对……了如指掌的（+D）"
+    ]
+  },
+  {
+    "name": "verbunden mit",
+    "trans": [
+      "短. 与……联系在一起的，伴随着……的（+D）"
+    ]
+  },
+  {
+    "name": "vergleichbar mit",
+    "trans": [
+      "短. 可以跟……相比的，与……差不多的（+D）"
+    ]
+  },
+  {
+    "name": "identisch mit",
+    "trans": [
+      "短. 跟……完全相同的（+D）"
+    ]
+  },
+  {
+    "name": "vereinbar mit",
+    "trans": [
+      "短. 跟……不冲突的，能与……兼顾的（书面；+D）"
+    ]
+  },
+  {
+    "name": "überfordert mit",
+    "trans": [
+      "短. 应付不了……的，（任务）超出能力的（+D）"
+    ]
+  },
+  {
+    "name": "schuld an",
+    "trans": [
+      "短. 造成……有责任的，（坏事）怪……的（+D）"
+    ]
+  },
+  {
+    "name": "beteiligt an",
+    "trans": [
+      "短. 参与了……的，与……有份的（+D）"
+    ]
+  },
+  {
+    "name": "reich an",
+    "trans": [
+      "短. 富含……的，……丰富的（+D）"
+    ]
+  },
+  {
+    "name": "arm an",
+    "trans": [
+      "短. 缺乏……的，含……少的（+D）"
+    ]
+  },
+  {
+    "name": "gewöhnt an",
+    "trans": [
+      "短. 习惯了……的（+A）"
+    ]
+  },
+  {
+    "name": "gebunden an",
+    "trans": [
+      "短. 受……约束的，跟……绑定的（+A）"
+    ]
+  },
+  {
+    "name": "nett zu",
+    "trans": [
+      "短. 对（某人）和气的，好心的（日常说法；+D）"
+    ]
+  },
+  {
+    "name": "freundlich zu",
+    "trans": [
+      "短. 对（某人）友好、客气的（+D）"
+    ]
+  },
+  {
+    "name": "bereit zu",
+    "trans": [
+      "短. 愿意做……的，准备好做……的（+D）"
+    ]
+  },
+  {
+    "name": "fähig zu",
+    "trans": [
+      "短. 有能力做……的，做得出……的（+D）"
+    ]
+  },
+  {
+    "name": "entschlossen zu",
+    "trans": [
+      "短. 决心做……的（+D）"
+    ]
+  },
+  {
+    "name": "verpflichtet zu",
+    "trans": [
+      "短. 有义务做……的（+D）"
+    ]
+  },
+  {
+    "name": "berechtigt zu",
+    "trans": [
+      "短. 有权做、享受……的（+D）"
+    ]
+  },
+  {
+    "name": "gezwungen zu",
+    "trans": [
+      "短. 被迫做……的，不得不……的（+D）"
+    ]
+  },
+  {
+    "name": "passend zu",
+    "trans": [
+      "短. 与……相配的（+D）"
+    ]
+  },
+  {
+    "name": "parallel zu",
+    "trans": [
+      "短. 与……平行的；与……同时进行的（+D）"
+    ]
+  },
+  {
+    "name": "froh über",
+    "trans": [
+      "短. 为……感到高兴、庆幸的（+A）"
+    ]
+  },
+  {
+    "name": "glücklich über",
+    "trans": [
+      "短. 为……感到幸福、非常开心的（+A）"
+    ]
+  },
+  {
+    "name": "traurig über",
+    "trans": [
+      "短. 为……感到难过的（+A）"
+    ]
+  },
+  {
+    "name": "informiert über",
+    "trans": [
+      "短. 了解……情况的，知情的（+A）"
+    ]
+  },
+  {
+    "name": "erstaunt über",
+    "trans": [
+      "短. 对……感到惊讶的（+A）"
+    ]
+  },
+  {
+    "name": "erleichtert über",
+    "trans": [
+      "短. 因……松了一口气的（+A）"
+    ]
+  },
+  {
+    "name": "verärgert über",
+    "trans": [
+      "短. 对……感到恼火的（较正式；+A）"
+    ]
+  },
+  {
+    "name": "besorgt über",
+    "trans": [
+      "短. （因某个情况、发展）感到忧虑的（+A）"
+    ]
+  },
+  {
+    "name": "besorgt um",
+    "trans": [
+      "短. 担心（某人、某物的安危）的（+A）"
+    ]
+  },
+  {
+    "name": "entsetzt über",
+    "trans": [
+      "短. 对……感到震惊、惊骇的（+A）"
+    ]
+  },
+  {
+    "name": "empört über",
+    "trans": [
+      "短. 对……感到愤慨的（觉得不公道；+A）"
+    ]
+  },
+  {
+    "name": "bemüht um",
+    "trans": [
+      "短. 尽力争取……的，努力做到……的（+A）"
+    ]
+  },
+  {
+    "name": "allergisch gegen",
+    "trans": [
+      "短. 对……过敏的（+A）"
+    ]
+  },
+  {
+    "name": "immun gegen",
+    "trans": [
+      "短. 对……有免疫力的；不受……影响的（+A）"
+    ]
+  },
+  {
+    "name": "resistent gegen",
+    "trans": [
+      "短. 对（药物等）有抗药性、耐受力的（+A）"
+    ]
+  },
+  {
+    "name": "misstrauisch gegenüber",
+    "trans": [
+      "短. 对……不信任的，起疑心的（+D）"
+    ]
+  },
+  {
+    "name": "skeptisch gegenüber",
+    "trans": [
+      "短. 对（计划、方法等）持怀疑态度的（+D）"
+    ]
+  },
+  {
+    "name": "aufgeschlossen gegenüber",
+    "trans": [
+      "短. 乐于接触、接受（新事物）的（+D）"
+    ]
+  },
+  {
+    "name": "verliebt in",
+    "trans": [
+      "短. 爱上了……的（+A）"
+    ]
+  },
+  {
+    "name": "verrückt nach",
+    "trans": [
+      "短. 对……喜欢得发疯的（口语；+D）"
+    ]
+  },
+  {
+    "name": "die Reaktion auf",
+    "trans": [
+      "短. 对……的反应（+A）"
+    ]
+  },
+  {
+    "name": "die Rücksicht auf",
+    "trans": [
+      "短. （做事时）对……的顾及、照顾，不去打扰（+A）"
+    ]
+  },
+  {
+    "name": "die Lust auf",
+    "trans": [
+      "短. （一时）想要、想做……的兴致（不只指吃的；+A）"
+    ]
+  },
+  {
+    "name": "der Appetit auf",
+    "trans": [
+      "短. 想吃……的胃口（+A）"
+    ]
+  },
+  {
+    "name": "die Vorfreude auf",
+    "trans": [
+      "短. 对（即将到来的好事）满怀喜悦的期待（+A）"
+    ]
+  },
+  {
+    "name": "der Zweifel an",
+    "trans": [
+      "短. 对……的怀疑（+D）"
+    ]
+  },
+  {
+    "name": "tolerant gegenüber",
+    "trans": [
+      "短. 对……宽容的，包容的（+D）"
+    ]
+  },
+  {
+    "name": "gleichgültig gegenüber",
+    "trans": [
+      "短. 对……漠不关心的（+D）"
+    ]
+  },
+  {
+    "name": "gut in",
+    "trans": [
+      "短. 在（某科目、某方面）很拿手的（+D）"
+    ]
+  },
+  {
+    "name": "erfahren in",
+    "trans": [
+      "短. 在……方面有经验的（+D）"
+    ]
+  },
+  {
+    "name": "beliebt bei",
+    "trans": [
+      "短. 受……欢迎的（+D）"
+    ]
+  },
+  {
+    "name": "behilflich bei",
+    "trans": [
+      "短. 在……方面帮忙的（礼貌、较正式；+D）"
+    ]
+  },
+  {
+    "name": "sicher vor",
+    "trans": [
+      "短. 不会受到……伤害的，安全的（+D）"
+    ]
+  },
+  {
+    "name": "geschützt vor",
+    "trans": [
+      "短. 受到保护、不受……侵害的（+D）"
+    ]
+  },
+  {
+    "name": "süchtig nach",
+    "trans": [
+      "短. 对……上瘾的（+D）"
+    ]
+  },
+  {
+    "name": "der Einfluss auf",
+    "trans": [
+      "短. 对……的影响（指影响力；+A）"
+    ]
+  },
+  {
+    "name": "die Auswirkung auf",
+    "trans": [
+      "短. 对……造成的影响、后果（+A）"
+    ]
+  },
+  {
+    "name": "die Wirkung auf",
+    "trans": [
+      "短. 对……产生的效果、作用（+A）"
+    ]
+  },
+  {
+    "name": "die Antwort auf",
+    "trans": [
+      "短. 对……的回答、答复（+A）"
+    ]
+  },
+  {
+    "name": "die Hoffnung auf",
+    "trans": [
+      "短. 对……的希望、盼望（+A）"
+    ]
+  },
+  {
+    "name": "das Recht auf",
+    "trans": [
+      "短. 享有……的权利（人人应有或法律给予；+A）"
+    ]
+  },
+  {
+    "name": "der Anspruch auf",
+    "trans": [
+      "短. （符合规定条件而）可以要求得到……的权利（+A）"
+    ]
+  },
+  {
+    "name": "der Antrag auf",
+    "trans": [
+      "短. 要求得到……的（书面）申请（+A）"
+    ]
+  },
+  {
+    "name": "die Aussicht auf",
+    "trans": [
+      "短. 得到……的前景、可能；看到……的景色（+A）"
+    ]
+  },
+  {
+    "name": "der Hinweis auf",
+    "trans": [
+      "短. 关于……的线索、提示（+A）"
+    ]
+  },
+  {
+    "name": "die Vorbereitung auf",
+    "trans": [
+      "短. 为……做的准备（+A）"
+    ]
+  },
+  {
+    "name": "der Verzicht auf",
+    "trans": [
+      "短. 对……的放弃、舍弃（+A）"
+    ]
+  },
+  {
+    "name": "der Zugriff auf",
+    "trans": [
+      "短. 对（数据、文件）的访问、调用（+A）"
+    ]
+  },
+  {
+    "name": "das Interesse an",
+    "trans": [
+      "短. 对……的兴趣（+D）"
+    ]
+  },
+  {
+    "name": "der Spaß an",
+    "trans": [
+      "短. （做……时感到的）乐趣（日常说法；+D）"
+    ]
+  },
+  {
+    "name": "die Freude an",
+    "trans": [
+      "短. （长期从……中得到的）快乐、喜爱（+D）"
+    ]
+  },
+  {
+    "name": "der Mangel an",
+    "trans": [
+      "短. ……的缺乏、不足（+D）"
+    ]
+  },
+  {
+    "name": "der Bedarf an",
+    "trans": [
+      "短. 对……的需要量（+D）"
+    ]
+  },
+  {
+    "name": "die Kritik an",
+    "trans": [
+      "短. 对……的批评（+D）"
+    ]
+  },
+  {
+    "name": "die Schuld an",
+    "trans": [
+      "短. （造成坏事的）责任、过错（+D）"
+    ]
+  },
+  {
+    "name": "der Anteil an",
+    "trans": [
+      "短. 在……中所占的份额、比例（+D）"
+    ]
+  },
+  {
+    "name": "die Teilnahme an",
+    "trans": [
+      "短. 对……的参加（+D）"
+    ]
+  },
+  {
+    "name": "die Auswahl an",
+    "trans": [
+      "短. （可供挑选的）……的种类、品种（+D）"
+    ]
+  },
+  {
+    "name": "die Erinnerung an",
+    "trans": [
+      "短. 对……的回忆（+A）"
+    ]
+  },
+  {
+    "name": "der Glaube an",
+    "trans": [
+      "短. 对……的信念、信仰（+A）"
+    ]
+  },
+  {
+    "name": "die Anforderung an",
+    "trans": [
+      "短. 对……提出的要求（须达到的标准；+A）"
+    ]
+  },
+  {
+    "name": "die Anpassung an",
+    "trans": [
+      "短. 对……的适应（+A）"
+    ]
+  },
+  {
+    "name": "der Grund für",
+    "trans": [
+      "短. ……的理由、原因（+A）"
+    ]
+  },
+  {
+    "name": "die Ursache für",
+    "trans": [
+      "短. 导致……的起因（客观上引起事情的；+A）"
+    ]
+  },
+  {
+    "name": "die Voraussetzung für",
+    "trans": [
+      "短. ……的前提条件（+A）"
+    ]
+  },
+  {
+    "name": "das Verständnis für",
+    "trans": [
+      "短. 对……的理解、谅解（+A）"
+    ]
+  },
+  {
+    "name": "die Verantwortung für",
+    "trans": [
+      "短. 对……的责任（要照管、承担后果；+A）"
+    ]
+  },
+  {
+    "name": "das Beispiel für",
+    "trans": [
+      "短. ……的例子（+A）"
+    ]
+  },
+  {
+    "name": "der Beweis für",
+    "trans": [
+      "短. ……的证据、证明（+A）"
+    ]
+  },
+  {
+    "name": "das Argument für",
+    "trans": [
+      "短. 支持……的论据、理由（+A）"
+    ]
+  },
+  {
+    "name": "die Vorliebe für",
+    "trans": [
+      "短. 对……的偏爱（+A）"
+    ]
+  },
+  {
+    "name": "die Begeisterung für",
+    "trans": [
+      "短. 对……的热情、热爱（+A）"
+    ]
+  },
+  {
+    "name": "der Ersatz für",
+    "trans": [
+      "短. ……的替代品，代替（+A）"
+    ]
+  },
+  {
+    "name": "das Gefühl für",
+    "trans": [
+      "短. 对……的感觉、敏锐度（+A）"
+    ]
+  },
+  {
+    "name": "der Zugang zu",
+    "trans": [
+      "短. （进入某处、使用某物的）途径、机会（+D）"
+    ]
+  },
+  {
+    "name": "die Einladung zu",
+    "trans": [
+      "短. 参加……的邀请（+D）"
+    ]
+  },
+  {
+    "name": "der Beitrag zu",
+    "trans": [
+      "短. 对……的贡献（+D）"
+    ]
+  },
+  {
+    "name": "die Beziehung zu",
+    "trans": [
+      "短. 跟（某人）的关系（指感情、交往；+D）"
+    ]
+  },
+  {
+    "name": "das Verhältnis zu",
+    "trans": [
+      "短. 跟（某人）相处的好坏、融洽程度（+D）"
+    ]
+  },
+  {
+    "name": "der Kontakt zu",
+    "trans": [
+      "短. 跟（某人）的联系、来往（+D）"
+    ]
+  },
+  {
+    "name": "die Einstellung zu",
+    "trans": [
+      "短. 对……的（基本）态度、看法（+D）"
+    ]
+  },
+  {
+    "name": "die Alternative zu",
+    "trans": [
+      "短. ……之外的另一种选择（+D）"
+    ]
+  },
+  {
+    "name": "die Gelegenheit zu",
+    "trans": [
+      "短. 做……的机会（+D）"
+    ]
+  },
+  {
+    "name": "die Bereitschaft zu",
+    "trans": [
+      "短. 做……的意愿（+D）"
+    ]
+  },
+  {
+    "name": "die Neigung zu",
+    "trans": [
+      "短. 容易……的倾向（+D）"
+    ]
+  },
+  {
+    "name": "der Mut zu",
+    "trans": [
+      "短. 做……的勇气（+D）"
+    ]
+  },
+  {
+    "name": "die Stellungnahme zu",
+    "trans": [
+      "短. 对……的（正式）表态、书面意见（+D）"
+    ]
+  },
+  {
+    "name": "die Frage nach",
+    "trans": [
+      "短. 关于……的问题，对……的询问（+D）"
+    ]
+  },
+  {
+    "name": "die Suche nach",
+    "trans": [
+      "短. 对……的寻找（+D）"
+    ]
+  },
+  {
+    "name": "die Nachfrage nach",
+    "trans": [
+      "短. （市场上）对……的需求（+D）"
+    ]
+  },
+  {
+    "name": "der Wunsch nach",
+    "trans": [
+      "短. 想得到……的愿望（+D）"
+    ]
+  },
+  {
+    "name": "das Bedürfnis nach",
+    "trans": [
+      "短. （内心、身体上）对……的需要（+D）"
+    ]
+  },
+  {
+    "name": "die Sehnsucht nach",
+    "trans": [
+      "短. 对……的渴望、思念（+D）"
+    ]
+  },
+  {
+    "name": "die Angst vor",
+    "trans": [
+      "短. 对……的害怕（+D）"
+    ]
+  },
+  {
+    "name": "der Respekt vor",
+    "trans": [
+      "短. 对……的尊重、敬意（+D）"
+    ]
+  },
+  {
+    "name": "der Schutz vor",
+    "trans": [
+      "短. 免受……侵害的保护（+D）"
+    ]
+  },
+  {
+    "name": "die Vorstellung von",
+    "trans": [
+      "短. 对……的想象、概念（+D）"
+    ]
+  },
+  {
+    "name": "die Ahnung von",
+    "trans": [
+      "短. ……方面的一点儿知识（多用于“一窍不通”；口语；+D）"
+    ]
+  },
+  {
+    "name": "die Erfahrung mit",
+    "trans": [
+      "短. 使用……、跟……打交道的经验（+D）"
+    ]
+  },
+  {
+    "name": "der Umgang mit",
+    "trans": [
+      "短. 对待、使用……的方式（+D）"
+    ]
+  },
+  {
+    "name": "die Geduld mit",
+    "trans": [
+      "短. 对……的耐心（+D）"
+    ]
+  },
+  {
+    "name": "die Bitte um",
+    "trans": [
+      "短. （想得到……的）请求（+A）"
+    ]
+  },
+  {
+    "name": "das Mittel gegen",
+    "trans": [
+      "短. 治、防……的药或办法（+A）"
+    ]
+  },
+  {
+    "name": "das Vorurteil gegen",
+    "trans": [
+      "短. 对……的偏见（+A）"
+    ]
+  },
+  {
+    "name": "das Vertrauen in",
+    "trans": [
+      "短. 对……的信任、信心（+A）"
+    ]
+  },
+  {
+    "name": "der Unterschied zwischen",
+    "trans": [
+      "短. ……之间的区别（+D）"
+    ]
+  },
+  {
+    "name": "die Warnung vor",
+    "trans": [
+      "短. 要当心……的警告（+D）"
+    ]
+  },
+  {
+    "name": "die Flucht vor",
+    "trans": [
+      "短. 为躲避……的逃离（+D）"
+    ]
+  },
+  {
+    "name": "die Abhängigkeit von",
+    "trans": [
+      "短. 对……的依赖（+D）"
+    ]
+  },
+  {
+    "name": "der Eindruck von",
+    "trans": [
+      "短. 对……的印象（+D）"
+    ]
+  },
+  {
+    "name": "der Abschied von",
+    "trans": [
+      "短. 跟……的告别（+D）"
+    ]
+  },
+  {
+    "name": "die Zusammenarbeit mit",
+    "trans": [
+      "短. 跟……的合作（+D）"
+    ]
+  },
+  {
+    "name": "der Vergleich mit",
+    "trans": [
+      "短. 跟……的比较（+D）"
+    ]
+  },
+  {
+    "name": "das Mitleid mit",
+    "trans": [
+      "短. 对……的同情（+D）"
+    ]
+  },
+  {
+    "name": "der Überblick über",
+    "trans": [
+      "短. 对……的概览、全面了解（+A）"
+    ]
+  },
+  {
+    "name": "die Information über",
+    "trans": [
+      "短. 关于……的信息（+A）"
+    ]
+  },
+  {
+    "name": "die Beschwerde über",
+    "trans": [
+      "短. 对……的投诉（+A）"
+    ]
+  },
+  {
+    "name": "der Ärger über",
+    "trans": [
+      "短. 对……的恼火、气愤（+A）"
+    ]
+  },
+  {
+    "name": "die Kontrolle über",
+    "trans": [
+      "短. 对……的控制（+A）"
+    ]
+  },
+  {
+    "name": "die Sorge um",
+    "trans": [
+      "短. 对（某人、某事）的担心（+A）"
+    ]
+  },
+  {
+    "name": "der Kampf um",
+    "trans": [
+      "短. 争夺……的斗争（+A）"
+    ]
+  },
+  {
+    "name": "der Kampf gegen",
+    "trans": [
+      "短. 反对……的斗争，与……的抗争（+A）"
+    ]
+  },
+  {
+    "name": "der Protest gegen",
+    "trans": [
+      "短. 对……的抗议（+A）"
+    ]
+  },
+  {
+    "name": "der Verstoß gegen",
+    "trans": [
+      "短. 对（规定、法律）的违反（+A）"
+    ]
+  },
+  {
+    "name": "der Einblick in",
+    "trans": [
+      "短. 对……内部情况的了解（+A）"
+    ]
+  },
+  {
+    "name": "die Investition in",
+    "trans": [
+      "短. 对……的投资（+A）"
+    ]
+  },
+  {
+    "name": "der Zusammenhang zwischen",
+    "trans": [
+      "短. ……之间的关联（+D）"
+    ]
+  }
+]

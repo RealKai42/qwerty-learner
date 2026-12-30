@@ -1,0 +1,1820 @@
+[
+  {
+    "id": "de-b2-die-rampe",
+    "language": "de",
+    "dict": "german-b2",
+    "from": "die Würde",
+    "to": "das Defizit",
+    "title": "Die Rampe",
+    "titleZh": "坡道",
+    "words": {
+      "alleinerziehend": "独自抚养孩子的，单亲的",
+      "die Bürgerinitiative": "（居民自发组织的）公民行动团体（复数 -n）",
+      "barrierefrei": "无障碍的，方便轮椅通行的",
+      "weiterleiten": "转发，转交（可分）",
+      "die Anfrage": "询问，咨询（函）（复数 -n）",
+      "der Stadtrat": "市议会；市议员（复数 -e，元音变音）",
+      "die Bürokratie": "官僚体制，繁琐的手续（复数 -n）",
+      "der Ausschuss": "委员会；次品，废品（复数 -e，元音变音）",
+      "das Gutachten": "专家鉴定（书），评估报告（复数同形）",
+      "das Defizit": "赤字，亏空；不足（复数 -e）",
+      "die Kundgebung": "（公开的）集会（复数 -en）",
+      "spenden": "捐，捐赠；献（血）",
+      "der Inhaber": "店主，所有者；持有人（复数同形；女性 -in）",
+      "umsetzen": "落实，实施（计划、想法）；给……换座位（可分）",
+      "die Klausel": "（合同中的）条款（复数 -n）",
+      "die Gegenleistung": "回报，对等的付出（复数 -en）",
+      "bewilligen": "（机关）批准，准许（申请、款项）",
+      "der Zeitplan": "时间表，进度安排（复数 -e，元音变音）",
+      "der Lieferant": "供货商；送货人（第二、三、四格加 -en；复数 -en；女性 -in）",
+      "die Fertigstellung": "完工，完成（一般不用复数）",
+      "die Würde": "尊严（一般不用复数）",
+      "die Teilhabe": "（人人都能）参与社会生活（的权利）（an +D；一般不用复数）",
+      "der Zusammenhalt": "团结，凝聚力（无复数）",
+      "der Spender": "捐赠人；献血者（复数同形；女性 -in）",
+      "die Allgemeinheit": "公众，大众（一般不用复数）"
+    },
+    "text": [
+      [
+        {
+          "en": "Frau Yilmaz ist alleinerziehend und kommt mit dem Kinderwagen kaum ins Rathaus.",
+          "zh": "伊尔马兹女士一个人带孩子，推着婴儿车很难进市政厅。"
+        },
+        {
+          "en": "Deshalb gründet sie eine Bürgerinitiative: Das Gebäude soll barrierefrei werden.",
+          "zh": "于是她发起了一个居民行动小组：这座楼应该改成无障碍的。"
+        },
+        {
+          "en": "Eine Beamtin leitet ihre Anfrage an den Stadtrat weiter, und dort beginnt die Bürokratie.",
+          "zh": "一位女公务员把她的询问转给了市议会，繁琐的手续就从那里开始了。"
+        },
+        {
+          "en": "Ein Ausschuss verlangt ein Gutachten, und dann hat die Stadt plötzlich ein Defizit.",
+          "zh": "一个委员会要求出具评估报告，接着市里又突然出现了赤字。"
+        }
+      ],
+      [
+        {
+          "en": "Frau Yilmaz organisiert eine Kundgebung vor der Treppe, und viele Leute spenden.",
+          "zh": "伊尔马兹女士在台阶前组织了一场集会，很多人捐了钱。"
+        },
+        {
+          "en": "Der Inhaber einer Baufirma will den Plan sogar kostenlos umsetzen.",
+          "zh": "一家建筑公司的老板甚至愿意免费把这个计划落实。"
+        },
+        {
+          "en": "Im Vertrag steht nur eine kleine Klausel: Als Gegenleistung möchte er einen Kuchen.",
+          "zh": "合同里只有一个小条款：作为回报，他想要一个蛋糕。"
+        }
+      ],
+      [
+        {
+          "en": "Nun bewilligt die Stadt den Bau samt Zeitplan.",
+          "zh": "这下市里批准了施工和进度安排。"
+        },
+        {
+          "en": "Leider bringt der Lieferant die falschen Steine, und die Fertigstellung dauert vier Wochen länger.",
+          "zh": "可惜供货商送错了石料，完工晚了四个星期。"
+        },
+        {
+          "en": "Im Mai spricht der Bürgermeister vor der neuen Rampe über Würde, Teilhabe und Zusammenhalt.",
+          "zh": "五月，市长在新坡道前讲起了尊严、参与和团结。"
+        },
+        {
+          "en": "Er dankt jedem Spender im Namen der Allgemeinheit.",
+          "zh": "他代表公众感谢了每一位捐款人。"
+        },
+        {
+          "en": "Dann fährt eine alte Dame im Rollstuhl als Erste nach oben.",
+          "zh": "然后一位坐轮椅的老太太第一个上去了。"
+        },
+        {
+          "en": "An der Tür hängt ein Schild: \"Heute wegen der Feier geschlossen.\"",
+          "zh": "门上挂着一块牌子：“今日因庆祝活动不开放。”"
+        }
+      ]
+    ],
+    "forms": {
+      "alleinerziehend": "alleinerziehend",
+      "bürgerinitiative": "die Bürgerinitiative",
+      "barrierefrei": "barrierefrei",
+      "leitet": "weiterleiten",
+      "anfrage": "die Anfrage",
+      "stadtrat": "der Stadtrat",
+      "weiter": "weiterleiten",
+      "bürokratie": "die Bürokratie",
+      "ausschuss": "der Ausschuss",
+      "gutachten": "das Gutachten",
+      "defizit": "das Defizit",
+      "kundgebung": "die Kundgebung",
+      "spenden": "spenden",
+      "inhaber": "der Inhaber",
+      "umsetzen": "umsetzen",
+      "klausel": "die Klausel",
+      "gegenleistung": "die Gegenleistung",
+      "bewilligt": "bewilligen",
+      "zeitplan": "der Zeitplan",
+      "lieferant": "der Lieferant",
+      "fertigstellung": "die Fertigstellung",
+      "würde": "die Würde",
+      "teilhabe": "die Teilhabe",
+      "zusammenhalt": "der Zusammenhalt",
+      "spender": "der Spender",
+      "allgemeinheit": "die Allgemeinheit"
+    }
+  },
+  {
+    "id": "de-b2-das-geruecht",
+    "language": "de",
+    "dict": "german-b2",
+    "from": "die Insolvenz",
+    "to": "defekt",
+    "title": "Das Gerücht",
+    "titleZh": "传言",
+    "words": {
+      "die Redaktion": "编辑部；编辑工作（复数 -en）",
+      "das Gerücht": "传言，谣言（复数 -e）",
+      "der Teich": "池塘（复数 -e）",
+      "der Beton": "混凝土（一般不用复数）",
+      "die Bauarbeiten": "施工，建筑工程（只用复数）",
+      "der Radweg": "自行车道（复数 -e）",
+      "der Fahrgast": "（公共交通的）乘客（复数 -e，元音变音）",
+      "der Umweg": "绕路，弯路（复数 -e）",
+      "aufdecken": "揭露，查明；揭开（可分）",
+      "der Fragebogen": "问卷，调查表（复数只有元音变音，或同形）",
+      "befragen": "询问，（问卷）调查",
+      "der Autofahrer": "开车的人，汽车司机（复数同形；女性 -in）",
+      "der Klimaschutz": "气候保护（一般不用复数）",
+      "das Insekt": "昆虫（复数 -en）",
+      "die Skizze": "草图，略图（复数 -n）",
+      "das Rohr": "管子，管道（复数 -e）",
+      "defekt": "坏了的，有故障的",
+      "der Riss": "裂缝，裂口（复数 -e）",
+      "die Verschwendung": "浪费（复数 -en）",
+      "die Sanierung": "（建筑的）整修，翻新改造（复数 -en）",
+      "das Fazit": "总结，结论（复数 -s 或 -e）",
+      "die Suchmaschine": "搜索引擎（复数 -n）",
+      "der Eintrag": "条目，记录（复数 -e，元音变音）",
+      "die Kolumne": "（报刊的）专栏（文章）（复数 -n）",
+      "die Ironie": "反讽，说反话（复数 -n）",
+      "die Satire": "讽刺（作品）（复数 -n）"
+    },
+    "text": [
+      [
+        {
+          "en": "In der Redaktion klingelt seit Montag ständig das Telefon.",
+          "zh": "从星期一起，编辑部的电话就响个不停。"
+        },
+        {
+          "en": "Es gibt ein Gerücht: Die Stadt will den Teich im Park mit Beton füllen.",
+          "zh": "有个传言说：市里要用混凝土把公园的池塘填平。"
+        },
+        {
+          "en": "Dort haben nämlich Bauarbeiten begonnen, und der Radweg ist gesperrt.",
+          "zh": "因为那里已经开始施工，自行车道也封了。"
+        },
+        {
+          "en": "Die Fahrgäste der Linie 4 müssen einen Umweg machen.",
+          "zh": "坐4路车的乘客得绕路。"
+        },
+        {
+          "en": "Die junge Journalistin Lena will die Wahrheit aufdecken.",
+          "zh": "年轻的女记者莱娜想查明真相。"
+        }
+      ],
+      [
+        {
+          "en": "Mit einem Fragebogen befragt sie Nachbarn und Autofahrer.",
+          "zh": "她拿着一份问卷去调查附近的居民和开车的人。"
+        },
+        {
+          "en": "Die einen sorgen sich um den Klimaschutz, die anderen um seltene Insekten.",
+          "zh": "有的人操心气候保护，有的人担心稀有的昆虫。"
+        },
+        {
+          "en": "Dann zeigt ihr ein Ingenieur eine Skizze.",
+          "zh": "后来，一位工程师给她看了一张草图。"
+        },
+        {
+          "en": "\"Hier ist nur ein Rohr defekt\", sagt er.",
+          "zh": "“这里只是有根管子坏了，”他说。"
+        },
+        {
+          "en": "\"Durch den Riss läuft Wasser weg, und das ist reine Verschwendung.\"",
+          "zh": "“水从裂缝里流走，纯粹是浪费。”"
+        },
+        {
+          "en": "Nach der Sanierung sieht alles wieder aus wie vorher.",
+          "zh": "整修完以后，一切又会和原来一样。"
+        }
+      ],
+      [
+        {
+          "en": "Lena schreibt ihr Fazit, doch sie will auch wissen, wer das erfunden hat.",
+          "zh": "莱娜写好了结论，不过她还想知道这是谁编出来的。"
+        },
+        {
+          "en": "Mit einer Suchmaschine findet sie den ersten Eintrag in einem Forum.",
+          "zh": "她用搜索引擎在一个论坛里找到了最早的那条记录。"
+        },
+        {
+          "en": "Jemand hat dort eine Kolumne zum ersten April kopiert und die Ironie nicht verstanden.",
+          "zh": "有人把一篇愚人节专栏贴了上去，却没看出那是反话。"
+        },
+        {
+          "en": "Unter der Satire steht Lenas eigener Name.",
+          "zh": "这篇讽刺文章下面，写着莱娜自己的名字。"
+        }
+      ]
+    ],
+    "forms": {
+      "redaktion": "die Redaktion",
+      "gerücht": "das Gerücht",
+      "teich": "der Teich",
+      "beton": "der Beton",
+      "bauarbeiten": "die Bauarbeiten",
+      "radweg": "der Radweg",
+      "fahrgäste": "der Fahrgast",
+      "umweg": "der Umweg",
+      "aufdecken": "aufdecken",
+      "fragebogen": "der Fragebogen",
+      "befragt": "befragen",
+      "autofahrer": "der Autofahrer",
+      "klimaschutz": "der Klimaschutz",
+      "insekten": "das Insekt",
+      "skizze": "die Skizze",
+      "rohr": "das Rohr",
+      "defekt": "defekt",
+      "riss": "der Riss",
+      "verschwendung": "die Verschwendung",
+      "sanierung": "die Sanierung",
+      "fazit": "das Fazit",
+      "suchmaschine": "die Suchmaschine",
+      "eintrag": "der Eintrag",
+      "kolumne": "die Kolumne",
+      "ironie": "die Ironie",
+      "satire": "die Satire"
+    }
+  },
+  {
+    "id": "de-b2-ein-hund-fuer-herrn-kunz",
+    "language": "de",
+    "dict": "german-b2",
+    "from": "überschreiten",
+    "to": "die Belohnung",
+    "title": "Ein Hund für Herrn Kunz",
+    "titleZh": "给昆茨先生的狗",
+    "words": {
+      "das Pflegeheim": "养老护理院（复数 -e）",
+      "brüllen": "大吼，咆哮",
+      "die Genesung": "康复，痊愈（一般不用复数）",
+      "die Ausrede": "借口，托词（复数 -n）",
+      "der Nachdruck": "强调，坚决的语气；重印（一般不用复数）",
+      "geduldig": "有耐心的",
+      "hartnäckig": "顽强的，执着的；（病等）难以治好的",
+      "skeptisch": "怀疑的，持怀疑态度的",
+      "zutrauen": "相信……有能力做到（可分；+D +A）",
+      "streicheln": "抚摸，轻抚",
+      "der Zorn": "愤怒，怒火（无复数）",
+      "flüstern": "低声说，耳语",
+      "tapfer": "勇敢的，坚强的",
+      "das Ritual": "（固定的）习惯，仪式（复数 -e）",
+      "die Ausdauer": "耐力，毅力（无复数）",
+      "die Zuversicht": "（对未来的）信心，乐观（无复数）",
+      "gesellig": "爱交际的，合群的；热闹愉快的",
+      "quatschen": "闲聊；胡扯（口语）",
+      "das Lob": "表扬，称赞（一般不用复数）",
+      "die Belohnung": "奖励；酬谢（复数 -en）",
+      "gönnen": "（sich）犒劳自己，享受一下；为别人得到（好事）而高兴（+D +A）",
+      "der Rückschlag": "挫折，倒退（复数 -e，元音变音）",
+      "der Ehrgeiz": "上进心，进取心；野心（一般不用复数）",
+      "grinsen": "咧嘴笑，（得意地）笑"
+    },
+    "text": [
+      [
+        {
+          "en": "Herr Kunz wohnt seit einer Operation im Pflegeheim und brüllt dort gern.",
+          "zh": "昆茨先生做完手术后就住进了养老院，在那里动不动就大吼。"
+        },
+        {
+          "en": "Für seine Genesung soll er täglich laufen, aber er hat immer eine Ausrede.",
+          "zh": "为了康复，他应该每天走走路，可他总有借口。"
+        },
+        {
+          "en": "\"Ich bin zu müde\", sagt er mit Nachdruck.",
+          "zh": "“我太累了，”他说得斩钉截铁。"
+        },
+        {
+          "en": "Die Pflegerin Amina bleibt geduldig, aber auch hartnäckig.",
+          "zh": "护理员阿米娜很有耐心，但也很执着。"
+        },
+        {
+          "en": "Ihre Kollegen sind skeptisch und trauen ihm keine zehn Meter zu.",
+          "zh": "她的同事们很怀疑，不相信他能走上十米。"
+        }
+      ],
+      [
+        {
+          "en": "Am Dienstag darf ihr Hund Bruno mitkommen.",
+          "zh": "星期二，她的狗布鲁诺获准一起来了。"
+        },
+        {
+          "en": "Herr Kunz streichelt ihn, und sein Zorn ist vorbei.",
+          "zh": "昆茨先生摸了摸它，火气一下子就没了。"
+        },
+        {
+          "en": "\"Bruno möchte in den Garten\", flüstert Amina.",
+          "zh": "“布鲁诺想去花园，”阿米娜小声说。"
+        },
+        {
+          "en": "Da nimmt Herr Kunz tapfer seinen Stock und geht los.",
+          "zh": "于是昆茨先生勇敢地拿起拐杖出发了。"
+        }
+      ],
+      [
+        {
+          "en": "Bald ist der Spaziergang ein Ritual, und Ausdauer und Zuversicht wachsen.",
+          "zh": "没多久，散步成了固定的习惯，耐力和信心也越来越足。"
+        },
+        {
+          "en": "Er wird gesellig und quatscht unterwegs mit allen.",
+          "zh": "他变得爱跟人来往，一路上和谁都聊。"
+        },
+        {
+          "en": "Amina spart nicht mit Lob, und als Belohnung gönnt er sich abends Schokolade.",
+          "zh": "阿米娜从不吝啬表扬，他晚上也会吃块巧克力犒劳自己。"
+        },
+        {
+          "en": "Dann kommt ein Rückschlag: Bruno liegt im Flur und steht nicht auf.",
+          "zh": "后来出了个挫折：布鲁诺趴在走廊里，不肯起来。"
+        },
+        {
+          "en": "Herr Kunz steht schon mit Ehrgeiz und Hut an der Tür und grinst.",
+          "zh": "昆茨先生却已经戴好帽子，干劲十足地站在门口，咧嘴笑了。"
+        },
+        {
+          "en": "\"Dieser Hund\", sagt er, \"hat immer eine Ausrede.\"",
+          "zh": "“这只狗啊，”他说，“总有借口。”"
+        }
+      ]
+    ],
+    "forms": {
+      "pflegeheim": "das Pflegeheim",
+      "brüllt": "brüllen",
+      "genesung": "die Genesung",
+      "ausrede": "die Ausrede",
+      "nachdruck": "der Nachdruck",
+      "geduldig": "geduldig",
+      "hartnäckig": "hartnäckig",
+      "skeptisch": "skeptisch",
+      "trauen": "zutrauen",
+      "streichelt": "streicheln",
+      "zorn": "der Zorn",
+      "flüstert": "flüstern",
+      "tapfer": "tapfer",
+      "ritual": "das Ritual",
+      "ausdauer": "die Ausdauer",
+      "zuversicht": "die Zuversicht",
+      "gesellig": "gesellig",
+      "quatscht": "quatschen",
+      "lob": "das Lob",
+      "belohnung": "die Belohnung",
+      "gönnt": "gönnen",
+      "rückschlag": "der Rückschlag",
+      "ehrgeiz": "der Ehrgeiz",
+      "grinst": "grinsen"
+    }
+  },
+  {
+    "id": "de-b2-ohne-stuehle",
+    "language": "de",
+    "dict": "german-b2",
+    "from": "belegen",
+    "to": "unbefristet",
+    "title": "Die Sitzung ohne Stühle",
+    "titleZh": "没有椅子的会议",
+    "words": {
+      "befristet": "（合同等）有期限的，定期的",
+      "der Vorgesetzte": "上司，上级（按形容词变化）",
+      "beanspruchen": "占用（时间、空间）；要求得到",
+      "derzeit": "目前，眼下",
+      "umdenken": "转变观念，改变思路（可分）",
+      "verkürzen": "缩短",
+      "heikel": "棘手的，敏感的",
+      "zumal": "尤其因为，更何况",
+      "kurzerhand": "当机立断地，干脆",
+      "nacheinander": "一个接一个地，先后",
+      "bemängeln": "指出（缺点），批评",
+      "andauernd": "不断的，持续的",
+      "beharren": "坚持（不肯让步）（auf +D）",
+      "riskieren": "冒险，冒……的风险",
+      "nachgeben": "让步，妥协（可分；现在时 e 变 i）",
+      "harmlos": "无害的，不要紧的",
+      "vorübergehend": "暂时的，临时的",
+      "üblicherweise": "通常，一般",
+      "übertreffen": "超过，胜过（现在时 e 变 i）",
+      "letztendlich": "最终，归根结底",
+      "durchaus": "完全，确实（表示肯定、认可）",
+      "belohnen": "奖励，犒赏",
+      "umgehend": "立即的，马上的（正式用语）",
+      "unbefristet": "（合同等）无固定期限的，长期的"
+    },
+    "text": [
+      [
+        {
+          "en": "Jonas war neu in der Firma, und sein Vertrag war befristet.",
+          "zh": "约纳斯刚进公司，签的是有期限的合同。"
+        },
+        {
+          "en": "Eines Tages bat ihn seine Vorgesetzte um eine Idee.",
+          "zh": "有一天，他的女上司请他出个主意。"
+        },
+        {
+          "en": "\"Unsere Sitzungen beanspruchen derzeit zu viel Zeit\", sagte sie.",
+          "zh": "“我们的会议目前占用的时间太多了，”她说。"
+        },
+        {
+          "en": "\"Wir müssen umdenken und sie verkürzen.\"",
+          "zh": "“我们得换个思路，把会开短一点。”"
+        },
+        {
+          "en": "Das Thema war heikel, zumal die Kollegen sehr gern redeten.",
+          "zh": "这个话题很敏感，何况同事们都特别爱说话。"
+        },
+        {
+          "en": "Jonas trug kurzerhand alle Stühle aus dem Raum in den Keller.",
+          "zh": "约纳斯干脆把会议室里的椅子全搬到了地下室。"
+        }
+      ],
+      [
+        {
+          "en": "Am nächsten Morgen standen alle im Kreis und sprachen nacheinander.",
+          "zh": "第二天早上，大家站成一圈，一个接一个地发言。"
+        },
+        {
+          "en": "Herr Vogt bemängelte andauernd die neue Regel und beharrte auf seinem Stuhl.",
+          "zh": "福格特先生不停地挑新规定的毛病，坚持要他的椅子。"
+        },
+        {
+          "en": "Jonas wollte keinen Streit riskieren, aber auch nicht nachgeben.",
+          "zh": "约纳斯不想冒吵架的风险，但也不想让步。"
+        },
+        {
+          "en": "\"Das ist doch harmlos\", sagte er, \"und vorübergehend.\"",
+          "zh": "“这又没什么要紧，”他说，“而且只是暂时的。”"
+        },
+        {
+          "en": "Nach zwölf Minuten war alles besprochen, obwohl es üblicherweise eine Stunde dauerte.",
+          "zh": "十二分钟就全谈完了，而平时要一个小时。"
+        }
+      ],
+      [
+        {
+          "en": "Der Erfolg übertraf alle Erwartungen, und letztendlich war Herr Vogt durchaus zufrieden.",
+          "zh": "效果超出了所有人的预期，最后福格特先生也确实挺满意。"
+        },
+        {
+          "en": "Die Chefin wollte Jonas belohnen und bot ihm umgehend einen unbefristeten Vertrag an.",
+          "zh": "女老板想奖励约纳斯，马上提出和他签长期合同。"
+        },
+        {
+          "en": "Er unterschrieb im Stehen, denn die Stühle waren immer noch im Keller.",
+          "zh": "他是站着签的字，因为椅子还在地下室里。"
+        }
+      ]
+    ],
+    "forms": {
+      "befristet": "befristet",
+      "vorgesetzte": "der Vorgesetzte",
+      "beanspruchen": "beanspruchen",
+      "derzeit": "derzeit",
+      "umdenken": "umdenken",
+      "verkürzen": "verkürzen",
+      "heikel": "heikel",
+      "zumal": "zumal",
+      "kurzerhand": "kurzerhand",
+      "nacheinander": "nacheinander",
+      "bemängelte": "bemängeln",
+      "andauernd": "andauernd",
+      "beharrte": "beharren",
+      "riskieren": "riskieren",
+      "nachgeben": "nachgeben",
+      "harmlos": "harmlos",
+      "vorübergehend": "vorübergehend",
+      "üblicherweise": "üblicherweise",
+      "übertraf": "übertreffen",
+      "letztendlich": "letztendlich",
+      "durchaus": "durchaus",
+      "belohnen": "belohnen",
+      "umgehend": "umgehend",
+      "unbefristeten": "unbefristet"
+    }
+  },
+  {
+    "id": "de-b2-der-joghurtprozess",
+    "language": "de",
+    "dict": "german-b2",
+    "from": "überdurchschnittlich",
+    "to": "hilfsbereit",
+    "title": "Der Joghurtprozess",
+    "titleZh": "酸奶审判",
+    "words": {
+      "klauen": "偷（口语）（+D +A）",
+      "die Straftat": "犯罪行为，刑事罪（复数 -en）",
+      "verdächtigen": "怀疑（某人做了坏事）（+A +G）",
+      "unschuldig": "无罪的，无辜的；天真的",
+      "einschüchtern": "恐吓，吓住（可分）",
+      "die Geschäftsführung": "公司管理层；经营管理（复数 -en）",
+      "delegieren": "把（任务）交给别人做，下放（an +A）",
+      "zügig": "迅速的，不拖延的",
+      "das Gerichtsverfahren": "诉讼程序，官司（复数同形）",
+      "hilfsbereit": "乐于助人的",
+      "die Anklage": "起诉，指控；控方（复数 -n）",
+      "beschuldigen": "指责，指控（+A +G）",
+      "die Geldstrafe": "罚金，罚款（复数 -n）",
+      "die Rückmeldung": "反馈，回复；（大学每学期的）续注册（复数 -en）",
+      "der Zeitdruck": "时间压力（无复数）",
+      "freisprechen": "宣判无罪（可分；现在时 e 变 i）",
+      "haften": "（依法）承担责任，赔偿（für +A）；附着，粘住",
+      "der Stimmzettel": "选票（纸）（复数同形）",
+      "der Konsens": "共识，一致意见（复数 -e）",
+      "machbar": "可行的，做得到的",
+      "der Zuschuss": "补贴，资助（复数 -e，元音变音）",
+      "respektlos": "不尊重人的，无礼的",
+      "der Gutschein": "代金券，礼品券（复数 -e）",
+      "einlösen": "兑换，兑现（券、支票、诺言）（可分）"
+    },
+    "text": [
+      [
+        {
+          "en": "Seit Wochen verschwand Joghurt aus dem Bürokühlschrank.",
+          "zh": "几个星期以来，办公室冰箱里的酸奶不断消失。"
+        },
+        {
+          "en": "\"Jemand klaut!\", rief Frau Seidel, \"das ist eine Straftat!\"",
+          "zh": "“有人偷东西！”赛德尔女士喊道，“这是犯罪！”"
+        },
+        {
+          "en": "Sie verdächtigte den Praktikanten Emil, denn er hatte immer Hunger.",
+          "zh": "她怀疑实习生埃米尔，因为他总是喊饿。"
+        },
+        {
+          "en": "\"Ich bin unschuldig!\", rief er und ließ sich nicht einschüchtern.",
+          "zh": "“我是无辜的！”他喊道，并没有被吓住。"
+        },
+        {
+          "en": "Die Geschäftsführung delegierte das Problem zügig an die Kollegen.",
+          "zh": "管理层很快就把这个问题交给了同事们。"
+        }
+      ],
+      [
+        {
+          "en": "So gab es am Freitag in der Küche ein Gerichtsverfahren.",
+          "zh": "于是星期五，厨房里开了一场庭审。"
+        },
+        {
+          "en": "Der hilfsbereite Hausmeister war Richter, und Frau Seidel las die Anklage vor.",
+          "zh": "热心的楼管当法官，赛德尔女士宣读指控。"
+        },
+        {
+          "en": "Sie beschuldigte Emil und verlangte eine Geldstrafe.",
+          "zh": "她指控埃米尔，要求罚他的钱。"
+        },
+        {
+          "en": "Da kam vom Putzdienst eine Rückmeldung: Abgelaufene Joghurts landen abends im Müll.",
+          "zh": "这时保洁那边来了回复：过期的酸奶每天晚上都会扔进垃圾桶。"
+        },
+        {
+          "en": "Frau Seidel hatte unter Zeitdruck nie auf das Datum geachtet.",
+          "zh": "赛德尔女士一直赶时间，从来没留意过日期。"
+        }
+      ],
+      [
+        {
+          "en": "Der Richter sprach Emil frei, denn für alte Joghurts haftet niemand.",
+          "zh": "法官宣布埃米尔无罪，因为过期酸奶没人负责赔。"
+        },
+        {
+          "en": "Alle fanden per Stimmzettel einen Konsens: Joghurt zahlt nun die gemeinsame Kasse.",
+          "zh": "大家通过投票达成了共识：以后酸奶由公共的钱来付。"
+        },
+        {
+          "en": "Das war machbar, denn die Firma gab einen Zuschuss.",
+          "zh": "这办得到，因为公司给了补贴。"
+        },
+        {
+          "en": "Frau Seidel fand sich selbst respektlos und schenkte Emil einen Gutschein der Kantine.",
+          "zh": "赛德尔女士也觉得自己太不尊重人，就送了埃米尔一张食堂代金券。"
+        },
+        {
+          "en": "Er löste ihn sofort ein und nahm einen Joghurt.",
+          "zh": "他马上就用掉了，拿了一杯酸奶。"
+        }
+      ]
+    ],
+    "forms": {
+      "klaut": "klauen",
+      "straftat": "die Straftat",
+      "verdächtigte": "verdächtigen",
+      "unschuldig": "unschuldig",
+      "einschüchtern": "einschüchtern",
+      "geschäftsführung": "die Geschäftsführung",
+      "delegierte": "delegieren",
+      "zügig": "zügig",
+      "gerichtsverfahren": "das Gerichtsverfahren",
+      "hilfsbereite": "hilfsbereit",
+      "anklage": "die Anklage",
+      "beschuldigte": "beschuldigen",
+      "geldstrafe": "die Geldstrafe",
+      "rückmeldung": "die Rückmeldung",
+      "zeitdruck": "der Zeitdruck",
+      "sprach": "freisprechen",
+      "frei": "freisprechen",
+      "haftet": "haften",
+      "stimmzettel": "der Stimmzettel",
+      "konsens": "der Konsens",
+      "machbar": "machbar",
+      "zuschuss": "der Zuschuss",
+      "respektlos": "respektlos",
+      "gutschein": "der Gutschein",
+      "löste": "einlösen"
+    }
+  },
+  {
+    "id": "de-b2-oma-im-radio",
+    "language": "de",
+    "dict": "german-b2",
+    "from": "das Schuljahr",
+    "to": "fruchtbar",
+    "title": "Omas Garten im Radio",
+    "titleZh": "奶奶的花园上广播",
+    "words": {
+      "der Doktorand": "博士生（第二、三、四格加 -en；复数 -en；女性 -in）",
+      "die Doktorarbeit": "博士论文（复数 -en）",
+      "der Klimawandel": "气候变化（无复数）",
+      "der Rundfunk": "广播电视；广播电台（无复数）",
+      "die Hypothese": "假设，假说（复数 -n）",
+      "anschaulich": "形象的，生动易懂的",
+      "die Abkürzung": "缩写；近路（复数 -en）",
+      "der Moderator": "主持人（复数 -en；女性 -in）",
+      "die Einleitung": "引言，开头部分（复数 -en）",
+      "die Überarbeitung": "修改，修订；过度劳累（复数 -en）",
+      "umschreiben": "换个说法，委婉地表达（不可分）；（可分）改写",
+      "das Ökosystem": "生态系统（复数 -e）",
+      "der Frost": "霜冻，严寒（复数 -e，元音变音）",
+      "das Hochwasser": "洪水，涨水（复数同形）",
+      "nachvollziehen": "理解，跟上（别人的思路、感受）（可分）",
+      "argumentieren": "论证，说理",
+      "die Überschwemmung": "水灾，淹水（复数 -en）",
+      "fruchtbar": "肥沃的；有成果的",
+      "widerlegen": "反驳，推翻（论点）（不可分）",
+      "die Schlussfolgerung": "结论，推论（复数 -en）",
+      "recherchieren": "查找资料，调查",
+      "die Glaubwürdigkeit": "可信度，信誉（无复数）",
+      "der Ausschnitt": "片段，节选；（衣服的）领口（复数 -e）",
+      "die Startseite": "（网站）首页，主页（复数 -n）",
+      "die Thematik": "主题范围，议题（复数 -en）"
+    },
+    "text": [
+      [
+        {
+          "en": "Tarek ist Doktorand und schreibt seine Doktorarbeit über den Klimawandel.",
+          "zh": "塔雷克是博士生，正在写关于气候变化的博士论文。"
+        },
+        {
+          "en": "Am Montag soll er im Rundfunk seine Hypothese erklären.",
+          "zh": "星期一，他要上广播讲解自己的假说。"
+        },
+        {
+          "en": "\"Bitte anschaulich und ohne Abkürzungen\", hat der Moderator gesagt.",
+          "zh": "“请讲得生动些，别用缩写，”主持人说过。"
+        },
+        {
+          "en": "Tarek übt mit seiner Oma, aber schon nach der Einleitung schläft sie ein.",
+          "zh": "塔雷克对着奶奶练习，可刚讲完开头她就睡着了。"
+        }
+      ],
+      [
+        {
+          "en": "Also beginnt die Überarbeitung, und er umschreibt jeden schwierigen Begriff.",
+          "zh": "于是他开始修改，把每个难懂的概念都换个说法。"
+        },
+        {
+          "en": "Aus dem Ökosystem wird einfach Omas Garten.",
+          "zh": "生态系统现在干脆成了奶奶的花园。"
+        },
+        {
+          "en": "Dort gab es zuletzt Frost im Mai und Hochwasser im Juli.",
+          "zh": "那里最近五月有霜冻，七月又发了大水。"
+        },
+        {
+          "en": "Jetzt kann Oma alles nachvollziehen und argumentiert sogar dagegen.",
+          "zh": "这下奶奶全都能听懂，甚至还能反驳。"
+        },
+        {
+          "en": "Der Boden sei nach der Überschwemmung nicht weniger fruchtbar gewesen, sagt sie.",
+          "zh": "她说，淹过水以后，土地的肥力并没有下降。"
+        },
+        {
+          "en": "Damit widerlegt sie eine seiner Schlussfolgerungen.",
+          "zh": "这就推翻了他的一个结论。"
+        },
+        {
+          "en": "Tarek recherchiert die halbe Nacht und findet heraus: Hier hat sie recht.",
+          "zh": "塔雷克查了半夜资料，发现这一点她说得对。"
+        }
+      ],
+      [
+        {
+          "en": "In der Sendung erzählt er ehrlich davon, und das stärkt seine Glaubwürdigkeit.",
+          "zh": "他在节目里老实讲了这件事，这让他更可信了。"
+        },
+        {
+          "en": "Ein Ausschnitt steht am Abend auf der Startseite des Senders.",
+          "zh": "当晚，电台首页就放上了一段节选。"
+        },
+        {
+          "en": "Viele Hörer schreiben, doch kaum jemand fragt nach Tareks Thematik.",
+          "zh": "很多听众写信来，却几乎没人问塔雷克研究的课题。"
+        },
+        {
+          "en": "Alle wollen wissen, wann seine Oma eine eigene Sendung bekommt.",
+          "zh": "大家都想知道，他奶奶什么时候能有自己的节目。"
+        }
+      ]
+    ],
+    "forms": {
+      "doktorand": "der Doktorand",
+      "doktorarbeit": "die Doktorarbeit",
+      "klimawandel": "der Klimawandel",
+      "rundfunk": "der Rundfunk",
+      "hypothese": "die Hypothese",
+      "anschaulich": "anschaulich",
+      "abkürzungen": "die Abkürzung",
+      "moderator": "der Moderator",
+      "einleitung": "die Einleitung",
+      "überarbeitung": "die Überarbeitung",
+      "umschreibt": "umschreiben",
+      "ökosystem": "das Ökosystem",
+      "frost": "der Frost",
+      "hochwasser": "das Hochwasser",
+      "nachvollziehen": "nachvollziehen",
+      "argumentiert": "argumentieren",
+      "überschwemmung": "die Überschwemmung",
+      "fruchtbar": "fruchtbar",
+      "widerlegt": "widerlegen",
+      "schlussfolgerungen": "die Schlussfolgerung",
+      "recherchiert": "recherchieren",
+      "glaubwürdigkeit": "die Glaubwürdigkeit",
+      "ausschnitt": "der Ausschnitt",
+      "startseite": "die Startseite",
+      "thematik": "die Thematik"
+    }
+  },
+  {
+    "id": "de-b2-ein-stock-zu-hoch",
+    "language": "de",
+    "dict": "german-b2",
+    "from": "die Altstadt",
+    "to": "der Quatsch",
+    "title": "Ein Stock zu hoch",
+    "titleZh": "高了一层",
+    "words": {
+      "der Altbau": "老房子，老式建筑（楼层高，多建于二战前）（复数 -ten）",
+      "der Kumpel": "哥们儿，好朋友（口语）；矿工（复数同形）",
+      "der Makler": "房产中介；经纪人（复数同形；女性 -in）",
+      "selbstbewusst": "自信的",
+      "der Karton": "纸箱；硬纸板（复数 -s）",
+      "wackeln": "摇晃，松动",
+      "angespannt": "紧张的，绷紧的",
+      "das Obergeschoss": "（地面层以上的）楼层，德国的第一层即中国的二楼（复数 -e）",
+      "der Vorrat": "储备，存货（复数 -e，元音变音）",
+      "der Deckel": "盖子（复数同形）",
+      "klebrig": "黏的，黏糊糊的",
+      "hektisch": "忙乱的，慌忙的",
+      "der Lappen": "抹布（复数同形）",
+      "der Schwamm": "海绵（复数 -e，元音变音）",
+      "reiben": "擦，揉；擦碎（奶酪等）",
+      "der Nacken": "后颈，脖子后部（复数同形）",
+      "schmerzhaft": "疼的，令人痛苦的",
+      "verärgert": "恼火的，生气的",
+      "klarstellen": "澄清，说清楚（可分）",
+      "der Quatsch": "胡说，废话；胡闹（口语）（无复数）",
+      "verunsichern": "使不安，使没把握",
+      "der Mietvertrag": "租房合同（复数 -e，元音变音）",
+      "die Erleichterung": "如释重负；减轻，便利（复数 -en）",
+      "schmunzeln": "（觉得有趣而）微微一笑",
+      "gelassen": "沉着的，从容的"
+    },
+    "text": [
+      [
+        {
+          "en": "Sofia zieht in einen schönen Altbau, und ihr Kumpel Ben hilft ihr.",
+          "zh": "索菲亚要搬进一栋漂亮的老房子，她的好哥们儿本恩来帮忙。"
+        },
+        {
+          "en": "Den Schlüssel hat sie gestern vom Makler bekommen.",
+          "zh": "钥匙是她昨天从中介那里拿到的。"
+        },
+        {
+          "en": "Ben ist selbstbewusst und trägt gleich drei Kartons auf einmal.",
+          "zh": "本恩很自信，一次就搬三个纸箱。"
+        },
+        {
+          "en": "\"Pass auf, der oberste wackelt!\", ruft Sofia angespannt.",
+          "zh": "“小心，最上面那个在晃！”索菲亚紧张地喊。"
+        }
+      ],
+      [
+        {
+          "en": "Im zweiten Obergeschoss passiert es dann doch.",
+          "zh": "到了三楼，还是出事了。"
+        },
+        {
+          "en": "Ein Glas Honig aus Omas Vorrat verliert seinen Deckel, und die Treppe wird klebrig.",
+          "zh": "奶奶存货里的一罐蜂蜜掉了盖子，楼梯变得黏糊糊的。"
+        },
+        {
+          "en": "Sofia sucht hektisch einen Lappen und einen Schwamm.",
+          "zh": "索菲亚手忙脚乱地找抹布和海绵。"
+        },
+        {
+          "en": "Ben reibt sich den Nacken und findet Umzüge plötzlich sehr schmerzhaft.",
+          "zh": "本恩揉着后颈，突然觉得搬家真够疼的。"
+        },
+        {
+          "en": "Da öffnet eine fremde Frau verärgert die Wohnungstür.",
+          "zh": "这时，一个陌生女人恼火地打开了房门。"
+        }
+      ],
+      [
+        {
+          "en": "\"Ich möchte kurz etwas klarstellen\", sagt Sofia, \"ich wohne ab heute hier.\"",
+          "zh": "“我想说明一下，”索菲亚说，“从今天起我住这儿。”"
+        },
+        {
+          "en": "\"Quatsch, hier wohne ich seit zehn Jahren!\"",
+          "zh": "“胡说，我在这儿都住了十年了！”"
+        },
+        {
+          "en": "Sofia liest verunsichert ihren Mietvertrag: Ihre Wohnung liegt im ersten Obergeschoss.",
+          "zh": "索菲亚心里没底，看了看租房合同：她的房子在二楼。"
+        },
+        {
+          "en": "Zu ihrer Erleichterung muss die Nachbarin schmunzeln und holt einen Eimer.",
+          "zh": "让她松了口气的是，邻居忍不住笑了，去拿了个水桶来。"
+        },
+        {
+          "en": "Auch Ben bleibt gelassen und nimmt den ersten Karton.",
+          "zh": "本恩也很淡定，拿起了第一个纸箱。"
+        },
+        {
+          "en": "\"Ab jetzt\", sagt er, \"geht es nur noch abwärts.\"",
+          "zh": "“从现在起，”他说，“就只剩往下走了。”"
+        }
+      ]
+    ],
+    "forms": {
+      "altbau": "der Altbau",
+      "kumpel": "der Kumpel",
+      "makler": "der Makler",
+      "selbstbewusst": "selbstbewusst",
+      "kartons": "der Karton",
+      "wackelt": "wackeln",
+      "angespannt": "angespannt",
+      "obergeschoss": "das Obergeschoss",
+      "vorrat": "der Vorrat",
+      "deckel": "der Deckel",
+      "klebrig": "klebrig",
+      "hektisch": "hektisch",
+      "lappen": "der Lappen",
+      "schwamm": "der Schwamm",
+      "reibt": "reiben",
+      "nacken": "der Nacken",
+      "schmerzhaft": "schmerzhaft",
+      "verärgert": "verärgert",
+      "klarstellen": "klarstellen",
+      "quatsch": "der Quatsch",
+      "verunsichert": "verunsichern",
+      "mietvertrag": "der Mietvertrag",
+      "erleichterung": "die Erleichterung",
+      "schmunzeln": "schmunzeln",
+      "gelassen": "gelassen"
+    }
+  },
+  {
+    "id": "de-b2-wochenende-ohne-handy",
+    "language": "de",
+    "dict": "german-b2",
+    "from": "lästern",
+    "to": "die Gemeinsamkeit",
+    "title": "Ein Wochenende ohne Handy",
+    "titleZh": "没有手机的周末",
+    "words": {
+      "neuerdings": "最近，近来（才开始的）",
+      "vernachlässigen": "忽视，疏于照顾",
+      "drastisch": "剧烈的，大幅的；（措施）严厉的",
+      "obligatorisch": "必须的，强制性的",
+      "der Verzicht": "放弃，舍弃（auf +A）（复数 -e）",
+      "absurd": "荒唐的，荒谬的",
+      "durchhalten": "坚持到底，挺住（可分；现在时 a 变 ä）",
+      "allenfalls": "至多，充其量；必要时",
+      "abwarten": "等待，等等看（可分）",
+      "umständlich": "繁琐的，费事的",
+      "veraltet": "过时的，陈旧的",
+      "vergebens": "徒劳地，白白地",
+      "glücklicherweise": "幸好，幸运的是",
+      "ohnehin": "反正，本来就",
+      "hintereinander": "一个接一个，接连",
+      "ablenken": "使分心；转移（注意力）（可分）",
+      "immerhin": "至少，好歹，毕竟",
+      "unterhaltsam": "有趣的，有娱乐性的",
+      "die Gemeinsamkeit": "共同点（复数 -en）",
+      "lästern": "背后说闲话，说坏话（über +A）",
+      "nahezu": "几乎，差不多",
+      "mitunter": "有时，间或（书面语）",
+      "versehentlich": "不小心，误（做）；误做的，无意的",
+      "die Wahrscheinlichkeit": "可能性，概率（复数 -en）"
+    },
+    "text": [
+      [
+        {
+          "en": "Neuerdings sah bei Familie Berger jeder nur auf sein Handy.",
+          "zh": "最近，贝格尔一家人人都只盯着自己的手机。"
+        },
+        {
+          "en": "\"Wir vernachlässigen uns\", sagte die Mutter und plante etwas Drastisches.",
+          "zh": "“我们都不关心彼此了，”妈妈说，她打算来点狠的。"
+        },
+        {
+          "en": "Ein Wochenende ohne Handy, obligatorisch für alle!",
+          "zh": "一个周末不用手机，所有人都得参加！"
+        },
+        {
+          "en": "Der Vater lobte den Verzicht, doch die Kinder fanden ihn absurd.",
+          "zh": "爸爸称赞这种放弃，孩子们却觉得太荒唐。"
+        },
+        {
+          "en": "\"Einen Tag halten wir allenfalls durch\", meinte Paul, doch die Mutter sagte nur: \"Abwarten!\"",
+          "zh": "“我们顶多能坚持一天，”保罗说，妈妈却只回了一句：“等着瞧吧！”"
+        }
+      ],
+      [
+        {
+          "en": "Am Samstag war alles umständlich.",
+          "zh": "星期六果然什么都很费事。"
+        },
+        {
+          "en": "Mit einer veralteten Karte suchten sie vergebens den Weg zum See.",
+          "zh": "他们拿着一张过时的地图，怎么也找不到去湖边的路。"
+        },
+        {
+          "en": "Glücklicherweise half ihnen eine Wanderin, denn Handys hätten dort ohnehin nicht funktioniert.",
+          "zh": "幸好有位徒步的女士帮了他们，因为手机在那里反正也用不了。"
+        },
+        {
+          "en": "Abends spielten sie vier Stunden hintereinander Karten, und nichts lenkte sie ab.",
+          "zh": "晚上他们一连打了四个小时的牌，没有任何东西让他们分心。"
+        },
+        {
+          "en": "Das war immerhin unterhaltsam, und sie fanden eine Gemeinsamkeit: Alle lästerten gern über Onkel Rolf.",
+          "zh": "这至少挺有意思，他们还发现了一个共同点：大家都爱在背后说罗尔夫叔叔的闲话。"
+        }
+      ],
+      [
+        {
+          "en": "Am Sonntag wollte nahezu niemand sein Handy zurück.",
+          "zh": "到了星期天，几乎没有人想要回自己的手机。"
+        },
+        {
+          "en": "Nur der Vater verschwand mitunter für zehn Minuten in der Garage.",
+          "zh": "只有爸爸时不时去车库里待上十分钟。"
+        },
+        {
+          "en": "Paul folgte ihm und sah ein blaues Licht.",
+          "zh": "保罗跟了过去，看见一道蓝光。"
+        },
+        {
+          "en": "\"Ich habe es nur versehentlich eingeschaltet\", sagte der Vater.",
+          "zh": "“我只是不小心开了机，”爸爸说。"
+        },
+        {
+          "en": "\"Die Wahrscheinlichkeit dafür ist gering\", antwortete Paul.",
+          "zh": "“这种可能性不大，”保罗回答。"
+        }
+      ]
+    ],
+    "forms": {
+      "neuerdings": "neuerdings",
+      "vernachlässigen": "vernachlässigen",
+      "drastisches": "drastisch",
+      "obligatorisch": "obligatorisch",
+      "verzicht": "der Verzicht",
+      "absurd": "absurd",
+      "halten": "durchhalten",
+      "allenfalls": "allenfalls",
+      "abwarten": "abwarten",
+      "umständlich": "umständlich",
+      "veralteten": "veraltet",
+      "vergebens": "vergebens",
+      "glücklicherweise": "glücklicherweise",
+      "ohnehin": "ohnehin",
+      "hintereinander": "hintereinander",
+      "lenkte": "ablenken",
+      "immerhin": "immerhin",
+      "unterhaltsam": "unterhaltsam",
+      "gemeinsamkeit": "die Gemeinsamkeit",
+      "lästerten": "lästern",
+      "nahezu": "nahezu",
+      "mitunter": "mitunter",
+      "versehentlich": "versehentlich",
+      "wahrscheinlichkeit": "die Wahrscheinlichkeit"
+    }
+  },
+  {
+    "id": "de-b2-huete-zu-erben",
+    "language": "de",
+    "dict": "german-b2",
+    "from": "die Sitte",
+    "to": "die Auswertung",
+    "title": "Hüte zu erben",
+    "titleZh": "继承来的帽子",
+    "words": {
+      "das Testament": "遗嘱（复数 -e）",
+      "erben": "继承（von +D）",
+      "der Gründer": "创始人，创办者（复数同形；女性 -in）",
+      "die Filiale": "分店，分行（复数 -n）",
+      "der Dozent": "大学讲师，授课教师（第二、三、四格加 -en；复数 -en；女性 -in）",
+      "der Einzelhandel": "零售业（无复数）",
+      "der Steuerberater": "税务顾问，报税师（复数同形；女性 -in）",
+      "die Bilanz": "（对一段时间、一件事的）总结，总的结果；资产负债表（复数 -en）",
+      "der Umsatz": "营业额，销售额（复数 -e，元音变音）",
+      "die Rate": "分期付款的一期款项；比率（复数 -n）",
+      "der Nachfolger": "继任者，接班人（复数同形；女性 -in）",
+      "das Geschäftsmodell": "商业模式（复数 -e）",
+      "die Priorität": "优先事项，优先地位（复数 -en）",
+      "das Budget": "预算（复数 -s）",
+      "die Befragung": "问卷调查；询问（复数 -en）",
+      "die Auswertung": "（数据、结果的）分析评估（复数 -en）",
+      "begabt": "有天赋的，有才华的",
+      "experimentieren": "做实验；尝试（mit +D）",
+      "koordinieren": "协调，统筹",
+      "vermarkten": "推销，包装推向市场",
+      "der Überschuss": "盈余；过剩（复数 -e，元音变音）",
+      "zurückzahlen": "偿还，退还（钱）（可分）",
+      "die Prämie": "奖金，奖励；保险费（复数 -n）",
+      "auszahlen": "付给，支付（钱款）；（sich）值得，有回报（可分）",
+      "dienstlich": "公务的，因公的"
+    },
+    "text": [
+      [
+        {
+          "en": "Im Testament von Onkel Theo steht eine Überraschung: Nina erbt sein Hutgeschäft.",
+          "zh": "特奥叔叔的遗嘱里有个惊喜：尼娜继承他的帽子店。"
+        },
+        {
+          "en": "Er war der Gründer, und früher hatte die Firma drei Filialen.",
+          "zh": "他是创始人，以前这家店还有过三家分店。"
+        },
+        {
+          "en": "Nina ist aber Dozentin und weiß wenig über den Einzelhandel.",
+          "zh": "可尼娜是大学讲师，对零售业了解不多。"
+        },
+        {
+          "en": "Der Steuerberater zeigt ihr die Bilanz und seufzt.",
+          "zh": "税务顾问给她看了资产负债表，叹了口气。"
+        },
+        {
+          "en": "Der Umsatz sinkt, und die Bank wartet auf die nächste Rate.",
+          "zh": "营业额在下降，银行还等着下一期还款。"
+        },
+        {
+          "en": "\"Als Nachfolgerin brauchen Sie ein neues Geschäftsmodell\", sagt er.",
+          "zh": "“您接手的话，得有新的商业模式，”他说。"
+        }
+      ],
+      [
+        {
+          "en": "Ninas Priorität ist klar: Sie will den Laden retten.",
+          "zh": "尼娜的首要目标很明确：她要救活这家店。"
+        },
+        {
+          "en": "Das Budget reicht nur für eine kleine Befragung auf der Straße.",
+          "zh": "预算只够在街上做个小调查。"
+        },
+        {
+          "en": "Die Auswertung ist lustig, denn viele Leute wünschen sich Hüte für ihre Hunde.",
+          "zh": "分析结果很有趣，因为很多人想给自己的狗买帽子。"
+        },
+        {
+          "en": "Eine begabte Studentin experimentiert mit altem Stoff, und Nina koordiniert die Arbeit.",
+          "zh": "一个有天赋的女学生用旧布料做试验，尼娜负责统筹。"
+        },
+        {
+          "en": "Zusammen vermarkten sie den ersten Hundehut im Internet.",
+          "zh": "她们一起在网上推销第一顶狗狗帽。"
+        }
+      ],
+      [
+        {
+          "en": "Nach einem Jahr gibt es einen Überschuss.",
+          "zh": "一年后，店里有了盈余。"
+        },
+        {
+          "en": "Nina kann den Kredit zurückzahlen und ihrer Studentin eine Prämie auszahlen.",
+          "zh": "尼娜能还上贷款，还给她的学生发了奖金。"
+        },
+        {
+          "en": "Der Steuerberater kommt mit dienstlicher Miene ins Geschäft.",
+          "zh": "税务顾问一脸公事公办地走进店里。"
+        },
+        {
+          "en": "\"Haben Sie auch etwas für Dackel?\", fragt er leise.",
+          "zh": "“您这儿有腊肠狗戴的吗？”他小声问。"
+        }
+      ]
+    ],
+    "forms": {
+      "testament": "das Testament",
+      "erbt": "erben",
+      "gründer": "der Gründer",
+      "filialen": "die Filiale",
+      "dozentin": "der Dozent",
+      "einzelhandel": "der Einzelhandel",
+      "steuerberater": "der Steuerberater",
+      "bilanz": "die Bilanz",
+      "umsatz": "der Umsatz",
+      "rate": "die Rate",
+      "nachfolgerin": "der Nachfolger",
+      "geschäftsmodell": "das Geschäftsmodell",
+      "priorität": "die Priorität",
+      "budget": "das Budget",
+      "befragung": "die Befragung",
+      "auswertung": "die Auswertung",
+      "begabte": "begabt",
+      "experimentiert": "experimentieren",
+      "koordiniert": "koordinieren",
+      "vermarkten": "vermarkten",
+      "überschuss": "der Überschuss",
+      "zurückzahlen": "zurückzahlen",
+      "prämie": "die Prämie",
+      "auszahlen": "auszahlen",
+      "dienstlicher": "dienstlich"
+    }
+  },
+  {
+    "id": "de-b2-zwei-paare-ein-bad",
+    "language": "de",
+    "dict": "german-b2",
+    "from": "die Berufsschule",
+    "to": "die Neugier",
+    "title": "Zwei Paare, ein Bad",
+    "titleZh": "两对夫妻，一间浴室",
+    "words": {
+      "die Vorfreude": "（对将要发生的好事的）期待，盼望的喜悦（auf +A；无复数）",
+      "die Ferienwohnung": "（按天、按周租的）度假公寓（复数 -en）",
+      "das Dachgeschoss": "顶层，阁楼层（屋顶下带斜墙的一层）（复数 -e）",
+      "der Dom": "大教堂，主教座堂（复数 -e）",
+      "der Brunnen": "（广场上的）喷泉；水井（复数同形）",
+      "das Waschbecken": "洗手池，洗脸盆（复数同形）",
+      "der Irrtum": "错误，误会（复数 -er，元音变音）",
+      "der Akku": "充电电池，（手机等的）电池（复数 -s）",
+      "das Unwetter": "恶劣天气，暴风雨（复数同形）",
+      "der Stromausfall": "停电（复数 -e，元音变音）",
+      "der Backofen": "烤箱（复数只有元音变音）",
+      "die Mikrowelle": "微波炉（复数 -n）",
+      "der Kofferraum": "（汽车）后备箱（复数 -e，元音变音）",
+      "die Neugier": "好奇心（无复数）",
+      "der Korrespondent": "（驻外）记者（第二、三、四格加 -en；复数 -en；女性 -in）",
+      "der Zahnarzt": "牙医（复数 -e，元音变音；女性 -in，元音变音）",
+      "der Erzähler": "（小说的）叙述者；讲故事的人（复数同形；女性 -in）",
+      "widersprüchlich": "自相矛盾的",
+      "hinzufügen": "补充说；添加（可分）",
+      "die Matratze": "床垫（复数 -n）",
+      "lüften": "开窗通风，换气",
+      "das Missverständnis": "误解，误会（复数 -se）",
+      "die Vermutung": "猜测，推测（复数 -en）",
+      "plausibel": "说得通的，有道理的"
+    },
+    "text": [
+      [
+        {
+          "en": "Voller Vorfreude öffnen Ole und Miriam die Tür ihrer Ferienwohnung.",
+          "zh": "奥勒和米丽娅姆满怀期待地打开了度假公寓的门。"
+        },
+        {
+          "en": "Sie liegt im Dachgeschoss, mit Blick auf Dom und Brunnen.",
+          "zh": "公寓在顶层，能看到大教堂和喷泉。"
+        },
+        {
+          "en": "Doch am Waschbecken putzt sich gerade ein fremder Mann die Zähne.",
+          "zh": "可是洗脸池前，一个陌生男人正在刷牙。"
+        },
+        {
+          "en": "\"Das ist wohl ein Irrtum\", sagt Miriam.",
+          "zh": "“这恐怕是弄错了吧，”米丽娅姆说。"
+        },
+        {
+          "en": "Der Mann heißt Viktor, und auch er und seine Frau haben einen Schlüssel.",
+          "zh": "男人叫维克托，他和妻子手里也有一把钥匙。"
+        }
+      ],
+      [
+        {
+          "en": "Oles Akku ist leer, und Viktor erreicht den Vermieter nicht.",
+          "zh": "奥勒的手机没电了，维克托也联系不上房东。"
+        },
+        {
+          "en": "Draußen beginnt ein Unwetter, und kurz darauf folgt ein Stromausfall.",
+          "zh": "外面来了暴风雨，没过多久又停电了。"
+        },
+        {
+          "en": "Backofen und Mikrowelle bleiben kalt, also holt Ole Brot aus dem Kofferraum.",
+          "zh": "烤箱和微波炉都用不了，奥勒就去后备箱拿来了面包。"
+        },
+        {
+          "en": "Im Dunkeln wächst die Neugier: Viktor ist Korrespondent, seine Frau Elena Zahnärztin.",
+          "zh": "黑暗中，大家越来越好奇：原来维克托是驻外记者，他的妻子埃莲娜是牙医。"
+        },
+        {
+          "en": "Er ist ein guter Erzähler, aber manches klingt widersprüchlich.",
+          "zh": "他很会讲故事，不过有些地方听着自相矛盾。"
+        },
+        {
+          "en": "Elena fügt dann lachend die Wahrheit hinzu.",
+          "zh": "这时埃莲娜就笑着把实情补上。"
+        },
+        {
+          "en": "Spät am Abend bekommt jedes Paar eine Matratze.",
+          "zh": "夜深了，每对夫妻分到一张床垫。"
+        }
+      ],
+      [
+        {
+          "en": "Morgens lüftet Miriam gerade, als der Vermieter kommt und das Missverständnis aufklärt.",
+          "zh": "早上米丽娅姆正在开窗通风，房东来了，把误会解释清楚了。"
+        },
+        {
+          "en": "Seine Vermutung ist plausibel: Er hat Viktor den falschen Schlüssel geschickt.",
+          "zh": "他的猜测很合理：他给维克托寄错了钥匙。"
+        },
+        {
+          "en": "Die Wohnung nebenan war die ganze Nacht frei.",
+          "zh": "隔壁那套公寓空了一整夜。"
+        }
+      ]
+    ],
+    "forms": {
+      "vorfreude": "die Vorfreude",
+      "ferienwohnung": "die Ferienwohnung",
+      "dachgeschoss": "das Dachgeschoss",
+      "dom": "der Dom",
+      "brunnen": "der Brunnen",
+      "waschbecken": "das Waschbecken",
+      "irrtum": "der Irrtum",
+      "akku": "der Akku",
+      "unwetter": "das Unwetter",
+      "stromausfall": "der Stromausfall",
+      "backofen": "der Backofen",
+      "mikrowelle": "die Mikrowelle",
+      "kofferraum": "der Kofferraum",
+      "neugier": "die Neugier",
+      "korrespondent": "der Korrespondent",
+      "zahnärztin": "der Zahnarzt",
+      "erzähler": "der Erzähler",
+      "widersprüchlich": "widersprüchlich",
+      "fügt": "hinzufügen",
+      "hinzu": "hinzufügen",
+      "matratze": "die Matratze",
+      "lüftet": "lüften",
+      "missverständnis": "das Missverständnis",
+      "vermutung": "die Vermutung",
+      "plausibel": "plausibel"
+    }
+  },
+  {
+    "id": "de-b2-das-geheime-rezept",
+    "language": "de",
+    "dict": "german-b2",
+    "from": "die Zuneigung",
+    "to": "leugnen",
+    "title": "Das geheime Rezept",
+    "titleZh": "秘方",
+    "words": {
+      "angesehen": "有声望的，受人尊敬的",
+      "herausragend": "杰出的，出类拔萃的",
+      "uralt": "非常古老的，很老的",
+      "kostbar": "珍贵的，贵重的",
+      "leidenschaftlich": "热爱的，充满激情的",
+      "neidisch": "羡慕的，嫉妒的（auf +A）",
+      "eingebildet": "自以为了不起的，自负的；臆想的",
+      "schüchtern": "害羞的，腼腆的",
+      "vage": "模糊的，不明确的",
+      "präzise": "精准的，（表达）明确的",
+      "liebevoll": "充满爱意的，体贴的",
+      "hilfreich": "有帮助的，有用的",
+      "geradezu": "简直，几乎可以说",
+      "lächerlich": "可笑的，荒唐的",
+      "ausgerechnet": "偏偏",
+      "hilflos": "无助的，束手无策的",
+      "ausnahmsweise": "破例，例外地",
+      "wahrnehmen": "察觉，注意到；利用（机会）；赴（约）（可分；现在时 e 变 i）",
+      "schämen": "感到羞愧，难为情（sich；für +A / wegen +G）",
+      "leugnen": "否认，抵赖",
+      "der Albtraum": "噩梦（复数 -e，元音变音）",
+      "die Ehrlichkeit": "诚实，坦诚（无复数）",
+      "die Empörung": "愤慨，义愤（über +A；一般不用复数）",
+      "vermeintlich": "所谓的，被误以为是的"
+    },
+    "text": [
+      [
+        {
+          "en": "Frau Albrecht ist in der Straße sehr angesehen, denn ihr Kuchen ist herausragend.",
+          "zh": "阿尔布雷希特太太在这条街上很受敬重，因为她的蛋糕好得出奇。"
+        },
+        {
+          "en": "Das Rezept ist angeblich uralt und ein kostbares Geheimnis ihrer Familie.",
+          "zh": "据说配方非常古老，是她家珍贵的秘密。"
+        },
+        {
+          "en": "Ihr Nachbar Jochen backt auch leidenschaftlich, aber sein Kuchen wird immer trocken.",
+          "zh": "她的邻居约亨也热爱烘焙，可他的蛋糕总是很干。"
+        },
+        {
+          "en": "Er ist neidisch und hält sie für eingebildet.",
+          "zh": "他有些嫉妒，觉得她自以为了不起。"
+        }
+      ],
+      [
+        {
+          "en": "Vor dem Straßenfest fragt er sie schüchtern nach dem Rezept, doch ihre Antwort bleibt vage.",
+          "zh": "街道节前，他腼腆地向她要配方，可她的回答很含糊。"
+        },
+        {
+          "en": "\"Arbeiten Sie einfach präzise und liebevoll\", sagt sie.",
+          "zh": "“做得精准些、用心些就行，”她说。"
+        },
+        {
+          "en": "Das ist nicht hilfreich, sondern geradezu lächerlich.",
+          "zh": "这一点用都没有，简直可笑。"
+        },
+        {
+          "en": "Ausgerechnet am Abend vor dem Fest geht ihr Ofen kaputt.",
+          "zh": "偏偏就在节日前一晚，她的烤箱坏了。"
+        },
+        {
+          "en": "Hilflos steht sie vor Jochens Tür, und er lässt sie ausnahmsweise in seine Küche.",
+          "zh": "她束手无策地站在约亨门口，他破例让她进了自己的厨房。"
+        }
+      ],
+      [
+        {
+          "en": "Da nimmt er in ihrer Tasche etwas Buntes wahr: eine Backmischung.",
+          "zh": "这时，他注意到她包里有个花花绿绿的东西：一盒蛋糕预拌粉。"
+        },
+        {
+          "en": "Frau Albrecht schämt sich und leugnet nichts.",
+          "zh": "阿尔布雷希特太太很难为情，什么也没否认。"
+        },
+        {
+          "en": "\"Omas Kuchen war ein Albtraum\", gibt sie zu.",
+          "zh": "“我奶奶做的蛋糕简直是噩梦，”她承认。"
+        },
+        {
+          "en": "Ihre Ehrlichkeit gefällt Jochen, und seine Empörung ist schnell vorbei.",
+          "zh": "约亨喜欢她的坦诚，他的气愤很快就过去了。"
+        },
+        {
+          "en": "Er behält das vermeintliche Familiengeheimnis für sich.",
+          "zh": "这个所谓的家族秘密，他没有告诉别人。"
+        },
+        {
+          "en": "Beim Fest schmecken beide Kuchen verdächtig gleich.",
+          "zh": "节日上，两个人的蛋糕味道一样得可疑。"
+        }
+      ]
+    ],
+    "forms": {
+      "angesehen": "angesehen",
+      "herausragend": "herausragend",
+      "uralt": "uralt",
+      "kostbares": "kostbar",
+      "leidenschaftlich": "leidenschaftlich",
+      "neidisch": "neidisch",
+      "eingebildet": "eingebildet",
+      "schüchtern": "schüchtern",
+      "vage": "vage",
+      "präzise": "präzise",
+      "liebevoll": "liebevoll",
+      "hilfreich": "hilfreich",
+      "geradezu": "geradezu",
+      "lächerlich": "lächerlich",
+      "ausgerechnet": "ausgerechnet",
+      "hilflos": "hilflos",
+      "ausnahmsweise": "ausnahmsweise",
+      "nimmt": "wahrnehmen",
+      "wahr": "wahrnehmen",
+      "schämt": "schämen",
+      "leugnet": "leugnen",
+      "albtraum": "der Albtraum",
+      "ehrlichkeit": "die Ehrlichkeit",
+      "empörung": "die Empörung",
+      "vermeintliche": "vermeintlich"
+    }
+  },
+  {
+    "id": "de-b2-zweimal-mitternacht",
+    "language": "de",
+    "dict": "german-b2",
+    "from": "bedenken",
+    "to": "annähernd",
+    "title": "Zweimal Mitternacht",
+    "titleZh": "两次零点",
+    "words": {
+      "das Silvester": "除夕，跨年夜（指公历 12 月 31 日）（复数同形）",
+      "das Jubiläum": "周年纪念（日）（复数 -um 变 -en）",
+      "jammern": "诉苦，抱怨，唉声叹气（über +A）",
+      "trösten": "安慰",
+      "der Entschluss": "决心，决定（复数 -e，元音变音）",
+      "einspringen": "临时顶替，代班（für +A；可分；完成时用 sein）",
+      "hinkriegen": "搞定，办成（可分；口语）",
+      "beibringen": "教会（某人某事）（+D +A；可分）",
+      "die Abwechslung": "变化，调剂（复数 -en）",
+      "abends": "晚上，每天晚上",
+      "stocken": "停滞，中断，不顺畅",
+      "ermutigen": "鼓励（zu +D）",
+      "meckern": "发牢骚，挑毛病（über +A；口语）",
+      "erneut": "再次，又一次（偏书面）",
+      "irritieren": "使困惑，使不知所措",
+      "plaudern": "闲聊，聊天",
+      "die Mitternacht": "午夜，夜里十二点（一般不用复数）",
+      "ausgesprochen": "特别，格外；明显的",
+      "die Ewigkeit": "（感觉上）极长的时间；永恒（复数 -en）",
+      "die Uhrzeit": "钟点，（几点几分的）时间（复数 -en）",
+      "nachgehen": "追查，深入了解；从事；（钟表）走慢（+D；可分；完成时用 sein）",
+      "annähernd": "将近，差不多",
+      "wahrnehmen": "察觉，注意到；利用（机会）；赴（约）（可分；现在时 e 变 i）",
+      "anstatt": "而不是，不去做…（常接带 zu 的动词原形）；代替（+G）"
+    },
+    "text": [
+      [
+        {
+          "en": "An Silvester feierte das Café \"Mond\" sein zehnjähriges Jubiläum.",
+          "zh": "跨年夜，“月亮”咖啡馆庆祝开业十周年。"
+        },
+        {
+          "en": "Kurz vor dem Fest wurde der Pianist krank, und der Wirt Karim jammerte.",
+          "zh": "庆祝活动快开始时，钢琴师病了，老板卡里姆唉声叹气。"
+        },
+        {
+          "en": "Seine Frau Olga tröstete ihn und fasste einen Entschluss.",
+          "zh": "他的妻子奥尔加安慰了他，然后做了个决定。"
+        },
+        {
+          "en": "Der Kellner Tom sollte einspringen, obwohl er nur drei Lieder kannte.",
+          "zh": "她让服务员汤姆来顶替，虽然他只会三首曲子。"
+        },
+        {
+          "en": "\"Das kriegen wir hin\", sagte sie und brachte ihm zur Abwechslung ein viertes bei.",
+          "zh": "“咱们能搞定，”她说，又教了他第四首，好换换花样。"
+        }
+      ],
+      [
+        {
+          "en": "Abends war das Café voll, und am Anfang stockte die Musik noch.",
+          "zh": "晚上咖啡馆坐满了人，刚开始音乐还断断续续的。"
+        },
+        {
+          "en": "Olga ermutigte Tom, und er spielte immer lauter.",
+          "zh": "奥尔加鼓励汤姆，他弹得越来越响。"
+        },
+        {
+          "en": "Ein Gast meckerte, weil er erneut dasselbe Lied hörte.",
+          "zh": "有个客人发牢骚，因为他又听到了同一首曲子。"
+        },
+        {
+          "en": "Die anderen irritierte das nicht, und sie plauderten weiter.",
+          "zh": "其他人倒没觉得奇怪，接着聊天。"
+        },
+        {
+          "en": "Um Mitternacht zählten alle von zehn bis null und rannten hinaus.",
+          "zh": "到了零点，大家一起从十数到零，然后跑了出去。"
+        }
+      ],
+      [
+        {
+          "en": "Draußen roch es nach Feuerwerk, aber es war ausgesprochen ruhig.",
+          "zh": "外面有股烟花味，却安静得出奇。"
+        },
+        {
+          "en": "Es dauerte eine Ewigkeit, bis jemand die richtige Uhrzeit nannte.",
+          "zh": "过了好半天，才有人说出正确的时间。"
+        },
+        {
+          "en": "Die Uhr im Café ging annähernd zwanzig Minuten nach!",
+          "zh": "咖啡馆的钟慢了将近二十分钟！"
+        },
+        {
+          "en": "Wegen der Musik hatte niemand das Feuerwerk wahrgenommen.",
+          "zh": "因为音乐声太大，谁都没注意到烟花。"
+        },
+        {
+          "en": "Anstatt sich zu ärgern, zählten alle noch einmal.",
+          "zh": "大家没有生气，而是又倒数了一遍。"
+        }
+      ]
+    ],
+    "forms": {
+      "silvester": "das Silvester",
+      "jubiläum": "das Jubiläum",
+      "jammerte": "jammern",
+      "tröstete": "trösten",
+      "entschluss": "der Entschluss",
+      "einspringen": "einspringen",
+      "kriegen": "hinkriegen",
+      "brachte": "beibringen",
+      "abwechslung": "die Abwechslung",
+      "abends": "abends",
+      "stockte": "stocken",
+      "ermutigte": "ermutigen",
+      "meckerte": "meckern",
+      "erneut": "erneut",
+      "irritierte": "irritieren",
+      "plauderten": "plaudern",
+      "mitternacht": "die Mitternacht",
+      "ausgesprochen": "ausgesprochen",
+      "ewigkeit": "die Ewigkeit",
+      "uhrzeit": "die Uhrzeit",
+      "ging": "nachgehen",
+      "annähernd": "annähernd",
+      "wahrgenommen": "wahrnehmen",
+      "anstatt": "anstatt"
+    }
+  },
+  {
+    "id": "de-b2-der-ritter-und-die-ziege",
+    "language": "de",
+    "dict": "german-b2",
+    "from": "die Ziege",
+    "to": "die Wette",
+    "title": "Der Ritter und die Ziege",
+    "titleZh": "骑士和山羊",
+    "words": {
+      "mittelalterlich": "中世纪的",
+      "der Wettkampf": "（体育）比赛，竞赛（复数 -e，元音变音）",
+      "antreten": "出场，参赛；就任，开始（工作、行程）（可分；现在时 e 变 i；表示出场时完成时用 sein）",
+      "der Ritter": "骑士（复数同形）",
+      "der Favorit": "（比赛中）最有希望获胜的人，热门；最喜欢的（第二、三、四格加 -en；复数 -en；女性 -in）",
+      "der Helm": "头盔，安全帽（复数 -e）",
+      "die Feder": "羽毛；弹簧（复数 -n）",
+      "die Ente": "鸭子（复数 -n）",
+      "der Esel": "驴；（骂人）笨蛋（复数同形）",
+      "die Ziege": "山羊（复数 -n）",
+      "die Taktik": "战术，策略（复数 -en）",
+      "die Wette": "打赌（复数 -n）",
+      "die Glocke": "钟，铃（复数 -n）",
+      "der Applaus": "掌声，鼓掌（一般不用复数）",
+      "die Warnung": "警告，提醒（复数 -en）",
+      "das Seil": "绳索，粗绳（复数 -e）",
+      "der Zaun": "篱笆，围栏（复数 -e，元音变音）",
+      "das Futter": "（动物的）饲料，吃的（无复数）",
+      "der Keks": "饼干（复数 -e）",
+      "wegnehmen": "拿走，夺走（可分；现在时 e 变 i）",
+      "der Mist": "糟糕的事，破玩意（口语）；粪肥（无复数）",
+      "der Scherz": "玩笑（复数 -e）",
+      "dreckig": "脏的（口语）",
+      "der Pokal": "奖杯；杯赛（复数 -e）",
+      "schwören": "发誓",
+      "die Rache": "报复，复仇（无复数）",
+      "das Fell": "（动物的）皮毛（复数 -e）"
+    },
+    "text": [
+      [
+        {
+          "en": "Auf der Burg gibt es ein mittelalterliches Fest mit einem Wettkampf.",
+          "zh": "城堡里在办中世纪风格的集会，还有一场比武。"
+        },
+        {
+          "en": "Felix tritt als Ritter an und ist der Favorit.",
+          "zh": "费利克斯扮成骑士出场，是夺冠热门。"
+        },
+        {
+          "en": "Auf seinem Helm steckt eine lange rote Feder.",
+          "zh": "他的头盔上插着一根长长的红羽毛。"
+        },
+        {
+          "en": "Seine Schwester Ida passt auf die Tiere auf: zwei Enten, einen Esel und eine Ziege.",
+          "zh": "他的妹妹伊达负责照看动物：两只鸭子、一头驴和一只山羊。"
+        },
+        {
+          "en": "\"Meine Taktik ist perfekt\", sagt Felix, \"jede Wette, dass ich gewinne.\"",
+          "zh": "“我的战术完美无缺，”费利克斯说，“打赌，我肯定赢。”"
+        }
+      ],
+      [
+        {
+          "en": "Dann läutet die Glocke, und Felix verbeugt sich im lauten Applaus.",
+          "zh": "钟声响了，费利克斯在热烈的掌声中鞠了一躬。"
+        },
+        {
+          "en": "Ida ruft eine Warnung, aber er hört sie nicht.",
+          "zh": "伊达喊着提醒他，可他没听见。"
+        },
+        {
+          "en": "Das Seil am Zaun ist gerissen, und die Ziege sucht Futter.",
+          "zh": "篱笆上的绳子断了，山羊正到处找吃的。"
+        },
+        {
+          "en": "Den Keks in seiner Hand mag sie nicht.",
+          "zh": "他手里的饼干，它不喜欢。"
+        },
+        {
+          "en": "Stattdessen nimmt sie ihm die Feder weg und frisst sie.",
+          "zh": "它反而抢走了他的羽毛，吃了下去。"
+        },
+        {
+          "en": "Felix erschrickt, rutscht aus und landet im Mist.",
+          "zh": "费利克斯吓了一跳，脚一滑，摔进了粪堆里。"
+        }
+      ],
+      [
+        {
+          "en": "Das Publikum hält alles für einen Scherz und lacht.",
+          "zh": "观众以为这全是开玩笑，都笑了。"
+        },
+        {
+          "en": "Am Ende bekommt nicht der dreckige Ritter den Pokal, sondern die Ziege.",
+          "zh": "最后得到奖杯的不是脏兮兮的骑士，而是山羊。"
+        },
+        {
+          "en": "Felix schwört Rache, doch dann krault er ihr das Fell.",
+          "zh": "费利克斯发誓要报仇，可接着又给它挠了挠毛。"
+        },
+        {
+          "en": "Zum Dank frisst sie auch noch seine Urkunde.",
+          "zh": "为了表示感谢，它把他的证书也吃了。"
+        }
+      ]
+    ],
+    "forms": {
+      "mittelalterliches": "mittelalterlich",
+      "wettkampf": "der Wettkampf",
+      "tritt": "antreten",
+      "ritter": "der Ritter",
+      "favorit": "der Favorit",
+      "helm": "der Helm",
+      "feder": "die Feder",
+      "enten": "die Ente",
+      "esel": "der Esel",
+      "ziege": "die Ziege",
+      "taktik": "die Taktik",
+      "wette": "die Wette",
+      "glocke": "die Glocke",
+      "applaus": "der Applaus",
+      "warnung": "die Warnung",
+      "seil": "das Seil",
+      "zaun": "der Zaun",
+      "futter": "das Futter",
+      "keks": "der Keks",
+      "nimmt": "wegnehmen",
+      "mist": "der Mist",
+      "scherz": "der Scherz",
+      "dreckige": "dreckig",
+      "pokal": "der Pokal",
+      "schwört": "schwören",
+      "rache": "die Rache",
+      "fell": "das Fell"
+    }
+  },
+  {
+    "id": "de-b2-die-rueckseite",
+    "language": "de",
+    "dict": "german-b2",
+    "from": "der Rückstand",
+    "to": "die Rückseite",
+    "title": "Die Rückseite",
+    "titleZh": "背面",
+    "words": {
+      "der Assistent": "助理，助手（第二、三、四格加 -en；复数 -en；女性 -in）",
+      "innovativ": "创新的，有新意的",
+      "vortragen": "朗诵，当众演讲；陈述（可分；现在时 a 变 ä）",
+      "kommunizieren": "沟通，交流（mit +D）",
+      "überreichen": "（郑重地）递交，颁发（不可分；+D +A）",
+      "die Version": "版本（复数 -en）",
+      "der Akzent": "口音；重音；重点（复数 -e）",
+      "die Hürde": "障碍，难关；（赛跑用的）栏架（复数 -n）",
+      "solide": "结实的；扎实的，可靠的",
+      "der Entwickler": "（软件、产品的）开发人员（复数同形；女性 -in）",
+      "die Konstruktion": "结构，构造；设计（复数 -en）",
+      "die Ausstattung": "（房间、汽车等的）配备，设施（复数 -en）",
+      "die Rückseite": "背面，反面（复数 -n）",
+      "ausdenken": "（sich +D）想出，编造（可分）",
+      "weitermachen": "继续做，接着干（可分）",
+      "die Hauptsache": "最重要的事（一般不用复数）",
+      "simpel": "简单的，不复杂的",
+      "entspannt": "放松的，轻松的",
+      "schleppen": "（费力地）搬，拖",
+      "authentisch": "地道的，原汁原味的；真实可信的",
+      "überzeugend": "有说服力的，令人信服的",
+      "unterzeichnen": "签署（合同、协议等；正式）",
+      "clever": "聪明的，机灵的",
+      "gelungen": "成功的，办得好的",
+      "befördern": "提拔，使晋升；运送"
+    },
+    "text": [
+      [
+        {
+          "en": "Hanna ist Assistentin bei einer Firma für innovative Lastenräder.",
+          "zh": "汉娜在一家做新型载货自行车的公司当助理。"
+        },
+        {
+          "en": "Heute soll ihr Chef vor wichtigen Kunden eine Rede vortragen.",
+          "zh": "今天，她的老板要在重要客户面前发表讲话。"
+        },
+        {
+          "en": "Doch er ist heiser und kann nur mit Zetteln kommunizieren.",
+          "zh": "可他嗓子哑了，只能写纸条跟人交流。"
+        },
+        {
+          "en": "\"Du machst das!\", schreibt er und überreicht ihr die letzte Version.",
+          "zh": "“你来讲！”他写道，然后郑重地把最终版讲稿交给她。"
+        },
+        {
+          "en": "Wegen ihres Akzents ist das für Hanna eine Hürde.",
+          "zh": "因为有口音，这对汉娜来说是道难关。"
+        }
+      ],
+      [
+        {
+          "en": "Sie beginnt solide und lobt die Entwickler, die Konstruktion und die Ausstattung.",
+          "zh": "她开头讲得很稳，称赞了开发人员、车的构造和配置。"
+        },
+        {
+          "en": "Dann dreht sie das Blatt um und sieht auf der Rückseite eine Einkaufsliste.",
+          "zh": "然后她把纸翻过来，看到背面是一张购物清单。"
+        },
+        {
+          "en": "Dort stehen nur Butter, Eier und zwölf Rollen Papier.",
+          "zh": "上面只写着黄油、鸡蛋和十二卷纸。"
+        },
+        {
+          "en": "Hanna muss sich schnell etwas ausdenken und weitermachen.",
+          "zh": "汉娜得赶快编点什么，接着讲下去。"
+        },
+        {
+          "en": "\"Die Hauptsache ist simpel\", sagt sie entspannt.",
+          "zh": "“最重要的一点很简单，”她说得很轻松。"
+        },
+        {
+          "en": "\"Mit diesem Rad müssen Sie nie wieder zwölf Rollen Papier nach Hause schleppen.\"",
+          "zh": "“有了这辆车，您再也不用把十二卷纸费劲地拖回家了。”"
+        }
+      ],
+      [
+        {
+          "en": "Alle lachen, denn das klingt authentisch und überzeugend.",
+          "zh": "大家都笑了，因为这话听起来又真实又有说服力。"
+        },
+        {
+          "en": "Noch am Abend unterzeichnet ein Kunde den ersten Vertrag.",
+          "zh": "当天晚上，一位客户就签下了第一份合同。"
+        },
+        {
+          "en": "\"Clever und sehr gelungen, ich möchte dich befördern\", schreibt der Chef.",
+          "zh": "“真机灵，讲得很成功，我想给你升职，”老板写道。"
+        },
+        {
+          "en": "Auf der Rückseite seines Zettels steht: \"Hast du die Butter gekauft?\"",
+          "zh": "他那张纸条的背面写着：“黄油你买了吗？”"
+        }
+      ]
+    ],
+    "forms": {
+      "assistentin": "der Assistent",
+      "innovative": "innovativ",
+      "vortragen": "vortragen",
+      "kommunizieren": "kommunizieren",
+      "überreicht": "überreichen",
+      "version": "die Version",
+      "akzents": "der Akzent",
+      "hürde": "die Hürde",
+      "solide": "solide",
+      "entwickler": "der Entwickler",
+      "konstruktion": "die Konstruktion",
+      "ausstattung": "die Ausstattung",
+      "rückseite": "die Rückseite",
+      "ausdenken": "ausdenken",
+      "weitermachen": "weitermachen",
+      "hauptsache": "die Hauptsache",
+      "simpel": "simpel",
+      "entspannt": "entspannt",
+      "schleppen": "schleppen",
+      "authentisch": "authentisch",
+      "überzeugend": "überzeugend",
+      "unterzeichnet": "unterzeichnen",
+      "clever": "clever",
+      "gelungen": "gelungen",
+      "befördern": "befördern"
+    }
+  }
+]

@@ -15,6 +15,8 @@ type IndexedDictionary = { dictionary: Dictionary; fields: SearchField[] }
 const CHINESE_DIGITS = '零一二三四五六七八九'
 /** Words that people add to the name of a book. A dictionary may lack them, and having them does not make it a better result. */
 const FILLERS = new Set(['英语', '单词', '词汇', '词库', '词典', '词书', '课本', '教材', '的', '书', '词', '本', '版'])
+/** 英语 can be left out for these only: who looks for 高级英语 does not want the advanced list of another language. */
+const ENGLISH_CATEGORIES = new Set(['en', 'code'])
 
 /** A name that has the words of the query in one piece comes before one that has them apart. */
 const CUT_PENALTY = 1
@@ -113,9 +115,15 @@ function scorePiece(piece: string, fields: SearchField[], isWholeWordOfQuery: bo
 }
 
 /** Score a word of the query, or return null. 「考研红宝书」 matches as 考研 and 红宝书. */
-function scoreWord({ text, starts }: SearchText, fields: SearchField[], isOnlyWord: boolean): { score: number; isFiller: boolean } | null {
+function scoreWord(
+  { text, starts }: SearchText,
+  fields: SearchField[],
+  isOnlyWord: boolean,
+  isEnglish: boolean,
+): { score: number; isFiller: boolean } | null {
   type Score = { score: number; isFiller: boolean }
   const known = new Map<number, Score | null>()
+  const isFiller = (piece: string) => FILLERS.has(piece) && (isEnglish || piece !== '英语')
 
   /** The best way to cut the rest of the word: 「人教版三年级」 is in the description in one piece, but 人教版 and 三年级 in the name say more. */
   const scoreFrom = (from: number): Score | null => {
@@ -130,11 +138,11 @@ function scoreWord({ text, starts }: SearchText, fields: SearchField[], isOnlyWo
       // One character says too little on its own, unless it is all there is, or a number at the end, as in 「新概念 2」.
       const isMeaningful = piece.length > 1 || isWholeWord || (/\d/.test(piece) && end === text.length)
       const score = isMeaningful ? scorePiece(piece, fields, isWholeWord) : 0
-      if (!score && !FILLERS.has(piece)) continue
+      if (!score && !isFiller(piece)) continue
       const rest = scoreFrom(end)
       if (!rest) continue
       const total =
-        (FILLERS.has(piece) && !(isWholeWord && isOnlyWord) ? 0 : score * piece.length) + rest.score - (end < text.length ? CUT_PENALTY : 0)
+        (isFiller(piece) && !(isWholeWord && isOnlyWord) ? 0 : score * piece.length) + rest.score - (end < text.length ? CUT_PENALTY : 0)
       if (!best || total > best.score) best = { score: total, isFiller: !score && rest.isFiller }
     }
     known.set(from, best)
@@ -165,7 +173,8 @@ export function searchDictionaries(query: string): Dictionary[] {
 
   return [...index, ...indexOwn()]
     .map(({ dictionary, fields }) => {
-      const scores = words.map((word) => scoreWord(word, fields, words.length === 1))
+      const isEnglish = ENGLISH_CATEGORIES.has(dictionary.languageCategory) || isCustomDictId(dictionary.id)
+      const scores = words.map((word) => scoreWord(word, fields, words.length === 1, isEnglish))
       const isMatch = scores.every(Boolean) && scores.some((score) => !score?.isFiller)
       return { dictionary, isMatch, score: scores.reduce((sum, score) => sum + (score?.score ?? 0), 0) }
     })

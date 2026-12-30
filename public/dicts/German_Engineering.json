@@ -1,0 +1,3890 @@
+[
+  {
+    "name": "die Werkhalle",
+    "trans": [
+      "名. 厂房，车间（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Fertigung",
+    "trans": [
+      "名. 生产，制造（也指工厂里的生产部门；复数 -en）"
+    ]
+  },
+  {
+    "name": "die Montage",
+    "trans": [
+      "名. 装配，安装；（被公司派去外地的）安装工作（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Schicht",
+    "trans": [
+      "名. （轮班的）班；层；阶层（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Frühschicht",
+    "trans": [
+      "名. 早班（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Schichtleiter",
+    "trans": [
+      "名. 班长，当班负责人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Schichtübergabe",
+    "trans": [
+      "名. 交接班（上一班向下一班交代情况；复数 -n）"
+    ]
+  },
+  {
+    "name": "der Facharbeiter",
+    "trans": [
+      "名. 技术工人（学完一门职业、有证书的；复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Industriemechaniker",
+    "trans": [
+      "名. 工业机械工（德国的一种培训职业，做零件、装机器、修设备；复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Zerspanungsmechaniker",
+    "trans": [
+      "名. 切削加工技工（德国的一种培训职业，开车床、铣床；复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Maschinenführer",
+    "trans": [
+      "名. 机器操作工，机长（负责看管一台机器；复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Auszubildende",
+    "trans": [
+      "名. 学徒，培训生（正式用语；按形容词变化）"
+    ]
+  },
+  {
+    "name": "die Lehrwerkstatt",
+    "trans": [
+      "名. （工厂里的）培训车间，实训车间（复数 -en，元音变音）"
+    ]
+  },
+  {
+    "name": "das Berichtsheft",
+    "trans": [
+      "名. 培训日志（学徒记录每天学了什么，毕业考试前要交；复数 -e）"
+    ]
+  },
+  {
+    "name": "die Werkbank",
+    "trans": [
+      "名. 工作台，钳工台（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Spind",
+    "trans": [
+      "名. （更衣室里能上锁的）更衣柜，储物柜（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Gabelstapler",
+    "trans": [
+      "名. 叉车（复数同形）"
+    ]
+  },
+  {
+    "name": "der Hubwagen",
+    "trans": [
+      "名. 手动搬运车，地牛（复数同形）"
+    ]
+  },
+  {
+    "name": "die Palette",
+    "trans": [
+      "名. （运货用的）托盘，栈板（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Kran",
+    "trans": [
+      "名. 起重机，吊车，行车（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Schutzbrille",
+    "trans": [
+      "名. 护目镜，防护眼镜（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Gehörschutz",
+    "trans": [
+      "名. 护耳用品（耳塞、耳罩；一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Sicherheitsschuh",
+    "trans": [
+      "名. 安全鞋，劳保鞋（鞋头有护板；复数 -e）"
+    ]
+  },
+  {
+    "name": "der Schutzhandschuh",
+    "trans": [
+      "名. 防护手套（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Warnweste",
+    "trans": [
+      "名. 反光背心（复数 -n）"
+    ]
+  },
+  {
+    "name": "unbefugt",
+    "trans": [
+      "形. 未经许可的，无权的（多见于「闲人免进」的牌子）"
+    ]
+  },
+  {
+    "name": "die Betriebsanweisung",
+    "trans": [
+      "名. 安全操作规程（老板给员工的书面规定，贴在机器旁边；复数 -en）"
+    ]
+  },
+  {
+    "name": "die Unterweisung",
+    "trans": [
+      "名. 安全培训，安全交底（上岗前和之后定期要参加并签字；复数 -en）"
+    ]
+  },
+  {
+    "name": "die Gefährdungsbeurteilung",
+    "trans": [
+      "名. 危险评估，风险评估（法律要求老板对每个岗位做；复数 -en）"
+    ]
+  },
+  {
+    "name": "der Schraubenschlüssel",
+    "trans": [
+      "名. 扳手（总称；复数同形）"
+    ]
+  },
+  {
+    "name": "der Maulschlüssel",
+    "trans": [
+      "名. 开口扳手，呆扳手（复数同形）"
+    ]
+  },
+  {
+    "name": "die Wasserpumpenzange",
+    "trans": [
+      "名. 水泵钳（钳口能调大小；复数 -n）"
+    ]
+  },
+  {
+    "name": "der Hammer",
+    "trans": [
+      "名. 锤子（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "der Schraubstock",
+    "trans": [
+      "名. 台虎钳，虎钳（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Gewinde",
+    "trans": [
+      "名. 螺纹（复数同形）"
+    ]
+  },
+  {
+    "name": "das Linksgewinde",
+    "trans": [
+      "名. 左旋螺纹（往反方向拧才紧；复数同形）"
+    ]
+  },
+  {
+    "name": "die Schlüsselweite",
+    "trans": [
+      "名. 对边宽度（决定用几号扳手；复数 -n）"
+    ]
+  },
+  {
+    "name": "anziehen",
+    "trans": [
+      "动. 拧紧（螺丝）（可分）"
+    ]
+  },
+  {
+    "name": "lösen",
+    "trans": [
+      "动. 松开，拧松（螺丝）"
+    ]
+  },
+  {
+    "name": "das Lager",
+    "trans": [
+      "名. 轴承；仓库（复数同形）"
+    ]
+  },
+  {
+    "name": "die Schutzvorrichtung",
+    "trans": [
+      "名. （机器上的）防护装置（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Not-Aus-Schalter",
+    "trans": [
+      "名. 急停开关（黄底红色的大按钮；复数同形）"
+    ]
+  },
+  {
+    "name": "die Quetschgefahr",
+    "trans": [
+      "名. 挤压危险，当心夹手（警示牌用语；一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Gefahrstoff",
+    "trans": [
+      "名. 危险物质，有害化学品（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Absaugung",
+    "trans": [
+      "名. 抽风装置，吸尘排烟装置（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Augendusche",
+    "trans": [
+      "名. 洗眼器（化学品溅到眼睛时用；复数 -n）"
+    ]
+  },
+  {
+    "name": "der Feuerlöscher",
+    "trans": [
+      "名. 灭火器（复数同形）"
+    ]
+  },
+  {
+    "name": "der Fluchtweg",
+    "trans": [
+      "名. 逃生通道，疏散路线（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Ersthelfer",
+    "trans": [
+      "名. 急救员（在公司里受过急救培训的同事；复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Verbandskasten",
+    "trans": [
+      "名. 急救箱（复数同形，也可元音变音）"
+    ]
+  },
+  {
+    "name": "der Beinaheunfall",
+    "trans": [
+      "名. 险些发生的事故，未遂事故（没人受伤也要上报；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Schraubendreher",
+    "trans": [
+      "名. 螺丝刀，螺钉旋具（复数同形）"
+    ]
+  },
+  {
+    "name": "der Ringschlüssel",
+    "trans": [
+      "名. 梅花扳手（复数同形）"
+    ]
+  },
+  {
+    "name": "der Innensechskantschlüssel",
+    "trans": [
+      "名. 内六角扳手（复数同形）"
+    ]
+  },
+  {
+    "name": "die Ratsche",
+    "trans": [
+      "名. 棘轮扳手（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Drehmomentschlüssel",
+    "trans": [
+      "名. 扭力扳手，力矩扳手（复数同形）"
+    ]
+  },
+  {
+    "name": "die Kombizange",
+    "trans": [
+      "名. 钢丝钳，老虎钳（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Seitenschneider",
+    "trans": [
+      "名. 斜口钳（剪线、剪扎带用；复数同形）"
+    ]
+  },
+  {
+    "name": "der Meißel",
+    "trans": [
+      "名. 凿子，錾子（复数同形）"
+    ]
+  },
+  {
+    "name": "die Feile",
+    "trans": [
+      "名. 锉刀（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Bügelsäge",
+    "trans": [
+      "名. （手工锯金属用的）弓锯，钢锯（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Schraubzwinge",
+    "trans": [
+      "名. （F 形的）夹紧器，木工夹（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Gewindebohrer",
+    "trans": [
+      "名. 丝锥（攻内螺纹用；复数同形）"
+    ]
+  },
+  {
+    "name": "der Akkuschrauber",
+    "trans": [
+      "名. 充电式电动螺丝刀（复数同形）"
+    ]
+  },
+  {
+    "name": "der Winkelschleifer",
+    "trans": [
+      "名. 角磨机（复数同形）"
+    ]
+  },
+  {
+    "name": "das Cuttermesser",
+    "trans": [
+      "名. 美工刀（复数同形）"
+    ]
+  },
+  {
+    "name": "das Messgerät",
+    "trans": [
+      "名. 测量仪器，量具（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Messschieber",
+    "trans": [
+      "名. 游标卡尺（复数同形）"
+    ]
+  },
+  {
+    "name": "der Nonius",
+    "trans": [
+      "名. 游标（卡尺上的滑动小刻度；复数 -se 或 -us 变 -en）"
+    ]
+  },
+  {
+    "name": "ablesen",
+    "trans": [
+      "动. 读（表上的数字）；照着念（可分；现在时 e 变 ie）"
+    ]
+  },
+  {
+    "name": "die Skala",
+    "trans": [
+      "名. 刻度，标尺（复数 -a 变 -en）"
+    ]
+  },
+  {
+    "name": "der Messwert",
+    "trans": [
+      "名. 测量值，读数（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Genauigkeit",
+    "trans": [
+      "名. 精度，准确性（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Bügelmessschraube",
+    "trans": [
+      "名. 外径千分尺（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Messuhr",
+    "trans": [
+      "名. 百分表（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Endmaß",
+    "trans": [
+      "名. 量块（检查其他量具的标准件；复数 -e）"
+    ]
+  },
+  {
+    "name": "kalibrieren",
+    "trans": [
+      "动. 校准（检查量具准不准）"
+    ]
+  },
+  {
+    "name": "die Lehre",
+    "trans": [
+      "名. 量规（只判断合格不合格，不读数；复数 -n）"
+    ]
+  },
+  {
+    "name": "der Grenzlehrdorn",
+    "trans": [
+      "名. 极限塞规（检查孔，一头能进，一头不能进；复数 -e）"
+    ]
+  },
+  {
+    "name": "die Fühlerlehre",
+    "trans": [
+      "名. 塞尺，厚薄规（量缝隙用；复数 -n）"
+    ]
+  },
+  {
+    "name": "das Haarlineal",
+    "trans": [
+      "名. 刀口尺（检查平不平用；复数 -e）"
+    ]
+  },
+  {
+    "name": "der Anschlagwinkel",
+    "trans": [
+      "名. 宽座直角尺（复数同形）"
+    ]
+  },
+  {
+    "name": "die Wasserwaage",
+    "trans": [
+      "名. 水平仪，水平尺（复数 -n）"
+    ]
+  },
+  {
+    "name": "anreißen",
+    "trans": [
+      "动. 划线（加工前在工件上画出位置）；简单提到（可分）"
+    ]
+  },
+  {
+    "name": "die Reißnadel",
+    "trans": [
+      "名. 划针（在金属上划线用；复数 -n）"
+    ]
+  },
+  {
+    "name": "der Körner",
+    "trans": [
+      "名. 样冲（钻孔前打定位小坑；复数同形）"
+    ]
+  },
+  {
+    "name": "die Schraube",
+    "trans": [
+      "名. 螺钉，螺丝，螺栓（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Mutter",
+    "trans": [
+      "名. 螺母（复数 -n，跟「母亲」的复数不一样）"
+    ]
+  },
+  {
+    "name": "die Unterlegscheibe",
+    "trans": [
+      "名. 垫圈，平垫（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Federring",
+    "trans": [
+      "名. 弹簧垫圈（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Schraubenkopf",
+    "trans": [
+      "名. 螺丝头，螺钉头部（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Sechskantschraube",
+    "trans": [
+      "名. 六角头螺栓（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Zylinderschraube",
+    "trans": [
+      "名. 圆柱头螺钉（多为内六角；复数 -n）"
+    ]
+  },
+  {
+    "name": "die Senkschraube",
+    "trans": [
+      "名. 沉头螺钉（拧紧后头部与表面齐平；复数 -n）"
+    ]
+  },
+  {
+    "name": "der Gewindestift",
+    "trans": [
+      "名. 紧定螺钉，无头螺钉（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Bolzen",
+    "trans": [
+      "名. 销轴，螺栓（粗的圆柱形连接件；复数同形）"
+    ]
+  },
+  {
+    "name": "der Stift",
+    "trans": [
+      "名. 销，销钉（定位用；复数 -e）"
+    ]
+  },
+  {
+    "name": "der Splint",
+    "trans": [
+      "名. 开口销（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Niet",
+    "trans": [
+      "名. 铆钉（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Sicherungsring",
+    "trans": [
+      "名. 弹性挡圈，卡簧（防止轴承等沿轴移动；复数 -e）"
+    ]
+  },
+  {
+    "name": "kontern",
+    "trans": [
+      "动. （用第二个螺母）并紧，锁死；反驳"
+    ]
+  },
+  {
+    "name": "der Antrieb",
+    "trans": [
+      "名. 驱动装置，传动；动力，干劲（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Welle",
+    "trans": [
+      "名. 轴（带着零件一起转、传递扭矩；复数 -n）"
+    ]
+  },
+  {
+    "name": "das Wälzlager",
+    "trans": [
+      "名. 滚动轴承（总称；复数同形）"
+    ]
+  },
+  {
+    "name": "das Kugellager",
+    "trans": [
+      "名. 滚珠轴承，球轴承（复数同形）"
+    ]
+  },
+  {
+    "name": "das Gleitlager",
+    "trans": [
+      "名. 滑动轴承（复数同形）"
+    ]
+  },
+  {
+    "name": "das Zahnrad",
+    "trans": [
+      "名. 齿轮（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "der Zahn",
+    "trans": [
+      "名. （齿轮、锯子的）齿；牙齿（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Übersetzung",
+    "trans": [
+      "名. 传动比；翻译，译文（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Riemen",
+    "trans": [
+      "名. 传动带，皮带；背带（复数同形）"
+    ]
+  },
+  {
+    "name": "der Keilriemen",
+    "trans": [
+      "名. 三角带，V 带（复数同形）"
+    ]
+  },
+  {
+    "name": "die Riemenscheibe",
+    "trans": [
+      "名. 带轮，皮带轮（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Kette",
+    "trans": [
+      "名. 链条；项链（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Kettenrad",
+    "trans": [
+      "名. 链轮（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "die Nabe",
+    "trans": [
+      "名. 轮毂（轮子中间套在轴上的部分；复数 -n）"
+    ]
+  },
+  {
+    "name": "die Passfeder",
+    "trans": [
+      "名. 平键（装在轴和轮毂的槽里传递扭矩；复数 -n）"
+    ]
+  },
+  {
+    "name": "das Bauteil",
+    "trans": [
+      "名. 零件，构件（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Gehäuse",
+    "trans": [
+      "名. 外壳，壳体，箱体（复数同形）"
+    ]
+  },
+  {
+    "name": "der Deckel",
+    "trans": [
+      "名. 盖子（复数同形）"
+    ]
+  },
+  {
+    "name": "die Bohrung",
+    "trans": [
+      "名. （钻出来的）孔（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Nut",
+    "trans": [
+      "名. 槽，键槽（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Fase",
+    "trans": [
+      "名. 倒角（把锋利的棱边削成斜面；复数 -n）"
+    ]
+  },
+  {
+    "name": "der Werkstoff",
+    "trans": [
+      "名. 材料（做零件用的，如钢、塑料；复数 -e）"
+    ]
+  },
+  {
+    "name": "der Edelstahl",
+    "trans": [
+      "名. 不锈钢，优质钢（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "rostfrei",
+    "trans": [
+      "形. 不生锈的，不锈的"
+    ]
+  },
+  {
+    "name": "die technische Zeichnung",
+    "trans": [
+      "短. 工程图，机械图纸（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Schriftfeld",
+    "trans": [
+      "名. 标题栏（图纸右下角写名称、材料、比例的表格；复数 -er）"
+    ]
+  },
+  {
+    "name": "der Maßstab",
+    "trans": [
+      "名. 比例，比例尺；标准（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Draufsicht",
+    "trans": [
+      "名. 俯视图（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Schnitt",
+    "trans": [
+      "名. 剖视图，剖面；切口；平均（复数 -e）"
+    ]
+  },
+  {
+    "name": "bemaßen",
+    "trans": [
+      "动. （在图上）标注尺寸"
+    ]
+  },
+  {
+    "name": "das CAD-Programm",
+    "trans": [
+      "名. 计算机绘图软件，制图软件（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Konstrukteur",
+    "trans": [
+      "名. 设计工程师（复数 -e；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Toleranz",
+    "trans": [
+      "名. 公差（允许的尺寸误差范围）；宽容（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Istmaß",
+    "trans": [
+      "名. 实际尺寸（量出来的；复数 -e）"
+    ]
+  },
+  {
+    "name": "das Höchstmaß",
+    "trans": [
+      "名. 上极限尺寸，最大允许尺寸；最高限度（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Mindestmaß",
+    "trans": [
+      "名. 下极限尺寸，最小允许尺寸；最低限度（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Abweichung",
+    "trans": [
+      "名. 偏差，偏离（复数 -en）"
+    ]
+  },
+  {
+    "name": "maßhaltig",
+    "trans": [
+      "形. 尺寸合格的，在公差范围内的"
+    ]
+  },
+  {
+    "name": "der Durchmesser",
+    "trans": [
+      "名. 直径（复数同形）"
+    ]
+  },
+  {
+    "name": "der Keil",
+    "trans": [
+      "名. 楔子，楔键（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Baugruppe",
+    "trans": [
+      "名. 组件，部件（几个零件装在一起；复数 -n）"
+    ]
+  },
+  {
+    "name": "die Dichtung",
+    "trans": [
+      "名. 密封件，密封垫；诗歌（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Wellendichtring",
+    "trans": [
+      "名. 轴用油封（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Flansch",
+    "trans": [
+      "名. 法兰，凸缘（连接管子或零件的带孔圆盘；复数 -e）"
+    ]
+  },
+  {
+    "name": "die Feder",
+    "trans": [
+      "名. 弹簧；羽毛（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Buchse",
+    "trans": [
+      "名. 衬套，轴套；插口，插座（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Spindel",
+    "trans": [
+      "名. （机床的）主轴；丝杠（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Führung",
+    "trans": [
+      "名. 导轨，导向装置；导览，讲解（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Schlitten",
+    "trans": [
+      "名. （机床上的）滑板，溜板；雪橇（复数同形）"
+    ]
+  },
+  {
+    "name": "der Kolben",
+    "trans": [
+      "名. 活塞（复数同形）"
+    ]
+  },
+  {
+    "name": "die Düse",
+    "trans": [
+      "名. 喷嘴（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Hebel",
+    "trans": [
+      "名. 操纵杆，手柄；杠杆（复数同形）"
+    ]
+  },
+  {
+    "name": "der Stahl",
+    "trans": [
+      "名. 钢（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Baustahl",
+    "trans": [
+      "名. 结构钢（便宜、好焊，用得最多；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Gusseisen",
+    "trans": [
+      "名. 铸铁（无复数）"
+    ]
+  },
+  {
+    "name": "die Legierung",
+    "trans": [
+      "名. 合金（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Hartmetall",
+    "trans": [
+      "名. 硬质合金（做刀具用；复数 -e）"
+    ]
+  },
+  {
+    "name": "das Aluminium",
+    "trans": [
+      "名. 铝（无复数）"
+    ]
+  },
+  {
+    "name": "das Kupfer",
+    "trans": [
+      "名. 铜，紫铜（无复数）"
+    ]
+  },
+  {
+    "name": "das Messing",
+    "trans": [
+      "名. 黄铜（无复数）"
+    ]
+  },
+  {
+    "name": "das Zink",
+    "trans": [
+      "名. 锌（无复数）"
+    ]
+  },
+  {
+    "name": "das Titan",
+    "trans": [
+      "名. 钛（无复数）"
+    ]
+  },
+  {
+    "name": "der Kunststoff",
+    "trans": [
+      "名. 塑料，合成材料（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Granulat",
+    "trans": [
+      "名. （注塑用的）颗粒料，粒料（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Gummi",
+    "trans": [
+      "名. 橡胶；橡皮筋（复数 -s；也用中性）"
+    ]
+  },
+  {
+    "name": "der Verbundwerkstoff",
+    "trans": [
+      "名. 复合材料（如碳纤维加树脂；复数 -e）"
+    ]
+  },
+  {
+    "name": "das Halbzeug",
+    "trans": [
+      "名. 半成品材料，型材（还要加工的板、管、棒；复数 -e）"
+    ]
+  },
+  {
+    "name": "das Blech",
+    "trans": [
+      "名. 金属薄板，板材；烤盘（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Rohteil",
+    "trans": [
+      "名. 毛坯（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Schrott",
+    "trans": [
+      "名. 废金属，废铁；破烂（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Härte",
+    "trans": [
+      "名. 硬度；严厉（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Festigkeit",
+    "trans": [
+      "名. 强度（承受力而不坏的能力；一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Zugfestigkeit",
+    "trans": [
+      "名. 抗拉强度（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Streckgrenze",
+    "trans": [
+      "名. 屈服强度，屈服点（超过它材料就回不到原样；复数 -n）"
+    ]
+  },
+  {
+    "name": "die Dehnung",
+    "trans": [
+      "名. 应变，伸长量；拉伸（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Zugversuch",
+    "trans": [
+      "名. 拉伸试验（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Bruch",
+    "trans": [
+      "名. 断裂，断口；（数学）分数（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "zäh",
+    "trans": [
+      "形. 有韧性的，不易断的；（肉）咬不动的；黏稠的"
+    ]
+  },
+  {
+    "name": "spröde",
+    "trans": [
+      "形. 脆的，易碎的；（皮肤）干裂的"
+    ]
+  },
+  {
+    "name": "elastisch",
+    "trans": [
+      "形. 有弹性的；弹性的（去掉力能恢复原状）"
+    ]
+  },
+  {
+    "name": "plastisch",
+    "trans": [
+      "形. 塑性的（变形后不恢复）；立体的，形象的"
+    ]
+  },
+  {
+    "name": "verformen",
+    "trans": [
+      "动. 使变形；（sich）变形"
+    ]
+  },
+  {
+    "name": "der Verschleiß",
+    "trans": [
+      "名. 磨损，损耗（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Korrosion",
+    "trans": [
+      "名. 腐蚀，锈蚀（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Gefüge",
+    "trans": [
+      "名. （金属的）显微组织，金相组织；结构（复数同形）"
+    ]
+  },
+  {
+    "name": "die Wärmebehandlung",
+    "trans": [
+      "名. 热处理（复数 -en）"
+    ]
+  },
+  {
+    "name": "härten",
+    "trans": [
+      "动. 淬火，使变硬；（胶、漆）固化"
+    ]
+  },
+  {
+    "name": "anlassen",
+    "trans": [
+      "动. 回火（淬火后再加热，减少脆性）；发动（汽车）；让（灯、机器）开着（可分；现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "vergüten",
+    "trans": [
+      "动. 调质（淬火加高温回火）；付酬，补偿"
+    ]
+  },
+  {
+    "name": "die Stückliste",
+    "trans": [
+      "名. 明细表，物料清单（列出所有零件和数量；复数 -n）"
+    ]
+  },
+  {
+    "name": "die Vorderansicht",
+    "trans": [
+      "名. 主视图，正视图（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Seitenansicht",
+    "trans": [
+      "名. 侧视图（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Schraffur",
+    "trans": [
+      "名. 剖面线（图上表示切开的地方的斜线；复数 -en）"
+    ]
+  },
+  {
+    "name": "gestrichelt",
+    "trans": [
+      "形. （线条）虚线的"
+    ]
+  },
+  {
+    "name": "die Mittellinie",
+    "trans": [
+      "名. 中心线（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Skizze",
+    "trans": [
+      "名. 草图，略图（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Explosionszeichnung",
+    "trans": [
+      "名. 爆炸图，分解图（把零件拆开画，看装配顺序；复数 -en）"
+    ]
+  },
+  {
+    "name": "konstruieren",
+    "trans": [
+      "动. （用图纸）设计（机器、零件）；构造"
+    ]
+  },
+  {
+    "name": "die Konstruktion",
+    "trans": [
+      "名. 设计，设计部；结构（复数 -en）"
+    ]
+  },
+  {
+    "name": "auslegen",
+    "trans": [
+      "动. 设计计算，按（某个要求）设计（auf +A）；铺开，陈列；垫付（可分）"
+    ]
+  },
+  {
+    "name": "die Norm",
+    "trans": [
+      "名. 标准，规范（如德国工业标准、国际标准；复数 -en）"
+    ]
+  },
+  {
+    "name": "das Nennmaß",
+    "trans": [
+      "名. 公称尺寸（图纸上标的理论尺寸；复数 -e）"
+    ]
+  },
+  {
+    "name": "die Passung",
+    "trans": [
+      "名. 配合（孔和轴装在一起的松紧关系；复数 -en）"
+    ]
+  },
+  {
+    "name": "das Spiel",
+    "trans": [
+      "名. 间隙（两个零件之间留的空隙，能轻微晃动；这个意思一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Spielpassung",
+    "trans": [
+      "名. 间隙配合（轴比孔小，能活动；复数 -en）"
+    ]
+  },
+  {
+    "name": "die Presspassung",
+    "trans": [
+      "名. 过盈配合（轴比孔大，压进去就不动；复数 -en）"
+    ]
+  },
+  {
+    "name": "das Übermaß",
+    "trans": [
+      "名. 过盈（轴比孔大出的量）；过量，过度（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Radius",
+    "trans": [
+      "名. 半径；圆角（复数 -us 变 -en）"
+    ]
+  },
+  {
+    "name": "die Wandstärke",
+    "trans": [
+      "名. 壁厚（复数 -n）"
+    ]
+  },
+  {
+    "name": "rechtwinklig",
+    "trans": [
+      "形. 成直角的，垂直的"
+    ]
+  },
+  {
+    "name": "die Ebenheit",
+    "trans": [
+      "名. 平面度，平整程度（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Rundlauf",
+    "trans": [
+      "名. 圆跳动（转动时圆不圆、偏不偏；一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Oberflächenrauheit",
+    "trans": [
+      "名. 表面粗糙度（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Rautiefe",
+    "trans": [
+      "名. （表面粗糙度参数）轮廓最大高度（最高点到最低点的距离；复数 -n）"
+    ]
+  },
+  {
+    "name": "die Werkzeugmaschine",
+    "trans": [
+      "名. 机床（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Fräsmaschine",
+    "trans": [
+      "名. 铣床（复数 -n）"
+    ]
+  },
+  {
+    "name": "fräsen",
+    "trans": [
+      "动. 铣削（在铣床上加工）"
+    ]
+  },
+  {
+    "name": "bohren",
+    "trans": [
+      "动. 钻，钻孔"
+    ]
+  },
+  {
+    "name": "senken",
+    "trans": [
+      "动. 锪孔（把孔口扩成锥形或平底，让螺丝头沉进去）；降低"
+    ]
+  },
+  {
+    "name": "die Drehmaschine",
+    "trans": [
+      "名. 车床（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Werkstück",
+    "trans": [
+      "名. 工件（正在加工的零件；复数 -e）"
+    ]
+  },
+  {
+    "name": "einspannen",
+    "trans": [
+      "动. 装夹，夹紧；（人）使忙得脱不开身（可分）"
+    ]
+  },
+  {
+    "name": "das Spannfutter",
+    "trans": [
+      "名. 卡盘（车床上夹工件的装置；复数同形）"
+    ]
+  },
+  {
+    "name": "drehen",
+    "trans": [
+      "动. 车削（在车床上加工）；转动；拍摄（电影）"
+    ]
+  },
+  {
+    "name": "reiben",
+    "trans": [
+      "动. 铰孔（用铰刀把孔加工精确）；擦，揉"
+    ]
+  },
+  {
+    "name": "schleifen",
+    "trans": [
+      "动. 磨削，打磨；磨快（刀）"
+    ]
+  },
+  {
+    "name": "schruppen",
+    "trans": [
+      "动. 粗加工（先快速切掉大部分材料）"
+    ]
+  },
+  {
+    "name": "schlichten",
+    "trans": [
+      "动. 精加工（最后切薄薄一层，让表面光滑）；调解（争端）"
+    ]
+  },
+  {
+    "name": "das Aufmaß",
+    "trans": [
+      "名. 加工余量（留给下一道工序的厚度）；（建筑）现场测量记录（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Vorschub",
+    "trans": [
+      "名. 进给，进给量（刀具往前走的快慢；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Schnittgeschwindigkeit",
+    "trans": [
+      "名. 切削速度（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Span",
+    "trans": [
+      "名. 切屑，铁屑（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Kühlschmierstoff",
+    "trans": [
+      "名. 切削液，冷却润滑液（复数 -e）"
+    ]
+  },
+  {
+    "name": "entgraten",
+    "trans": [
+      "动. 去毛刺（把加工后锋利的边清理掉）"
+    ]
+  },
+  {
+    "name": "das Fertigungsverfahren",
+    "trans": [
+      "名. 制造方法，加工工艺（复数同形）"
+    ]
+  },
+  {
+    "name": "gießen",
+    "trans": [
+      "动. 铸造，浇铸；浇（花）；倒，灌"
+    ]
+  },
+  {
+    "name": "die Gussform",
+    "trans": [
+      "名. 铸模，铸型（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Spritzguss",
+    "trans": [
+      "名. 注塑，注射成型（一般不用复数）"
+    ]
+  },
+  {
+    "name": "schmieden",
+    "trans": [
+      "动. 锻造，打（铁）；制定（计划）"
+    ]
+  },
+  {
+    "name": "walzen",
+    "trans": [
+      "动. 轧制（把金属压薄、压长）"
+    ]
+  },
+  {
+    "name": "stanzen",
+    "trans": [
+      "动. 冲裁，冲压（用模具从薄板上冲下来）"
+    ]
+  },
+  {
+    "name": "tiefziehen",
+    "trans": [
+      "动. 拉深，拉伸成形（把薄板压成杯状、盆状；可分）"
+    ]
+  },
+  {
+    "name": "biegen",
+    "trans": [
+      "动. 弯曲，弄弯；转弯（作「转弯」时完成时用 sein）"
+    ]
+  },
+  {
+    "name": "abkanten",
+    "trans": [
+      "动. 折弯（把薄板沿直线折出角度；可分）"
+    ]
+  },
+  {
+    "name": "die Presse",
+    "trans": [
+      "名. 压力机，冲床；新闻界，报刊（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Laserschneiden",
+    "trans": [
+      "名. 激光切割（无复数）"
+    ]
+  },
+  {
+    "name": "schweißen",
+    "trans": [
+      "动. 焊接（把金属熔化连在一起）"
+    ]
+  },
+  {
+    "name": "die Stückzahl",
+    "trans": [
+      "名. 件数，产量（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Qualitätssicherung",
+    "trans": [
+      "名. 质量保证；质保部，质检部（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Stichprobe",
+    "trans": [
+      "名. 抽样检查，抽样样本（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Prüfprotokoll",
+    "trans": [
+      "名. 检验记录，检测报告（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Ausschuss",
+    "trans": [
+      "名. 废品，次品（一般不用复数）；委员会（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Nacharbeit",
+    "trans": [
+      "名. 返工，返修（复数 -en）"
+    ]
+  },
+  {
+    "name": "sperren",
+    "trans": [
+      "动. 封存，冻结（禁止使用或发货）；封锁，封闭"
+    ]
+  },
+  {
+    "name": "die Fehlerursache",
+    "trans": [
+      "名. 出错原因，故障原因（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Charge",
+    "trans": [
+      "名. （同一批生产的）批次（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Freigabe",
+    "trans": [
+      "名. 放行，批准（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Drehzahl",
+    "trans": [
+      "名. 转速（每分钟转多少圈；复数 -en）"
+    ]
+  },
+  {
+    "name": "die Wärmeausdehnung",
+    "trans": [
+      "名. 热膨胀（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Schweißnaht",
+    "trans": [
+      "名. 焊缝（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Lichtbogen",
+    "trans": [
+      "名. 电弧（复数只有元音变音，也可同形）"
+    ]
+  },
+  {
+    "name": "das Schutzgas",
+    "trans": [
+      "名. 保护气体（焊接时隔开空气，如氩气；复数 -e）"
+    ]
+  },
+  {
+    "name": "löten",
+    "trans": [
+      "动. 钎焊，锡焊（用焊锡等把金属连在一起）"
+    ]
+  },
+  {
+    "name": "lackieren",
+    "trans": [
+      "动. 喷漆，上漆"
+    ]
+  },
+  {
+    "name": "beschichten",
+    "trans": [
+      "动. 涂覆，加涂层"
+    ]
+  },
+  {
+    "name": "verzinken",
+    "trans": [
+      "动. 镀锌（防锈）"
+    ]
+  },
+  {
+    "name": "montieren",
+    "trans": [
+      "动. 装配，安装"
+    ]
+  },
+  {
+    "name": "demontieren",
+    "trans": [
+      "动. 拆卸，拆开"
+    ]
+  },
+  {
+    "name": "die Montageanleitung",
+    "trans": [
+      "名. 装配说明书，安装说明（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Arbeitsplan",
+    "trans": [
+      "名. 工艺卡，工序计划（写明按什么顺序做、用什么机器；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Vorrichtung",
+    "trans": [
+      "名. 夹具，工装；装置（复数 -en）"
+    ]
+  },
+  {
+    "name": "ausrichten",
+    "trans": [
+      "动. 对齐，找正；转告（可分）"
+    ]
+  },
+  {
+    "name": "einpressen",
+    "trans": [
+      "动. 压入，压装（可分）"
+    ]
+  },
+  {
+    "name": "verschrauben",
+    "trans": [
+      "动. 用螺丝固定，拧在一起"
+    ]
+  },
+  {
+    "name": "einrasten",
+    "trans": [
+      "动. 卡到位，卡入（听到「咔嗒」一声；可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "justieren",
+    "trans": [
+      "动. 精确调整，校正（机器、仪器）"
+    ]
+  },
+  {
+    "name": "schmieren",
+    "trans": [
+      "动. 润滑，上油；涂，抹"
+    ]
+  },
+  {
+    "name": "das Schmierfett",
+    "trans": [
+      "名. 润滑脂，黄油（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Probelauf",
+    "trans": [
+      "名. 试运行，试车（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Fließband",
+    "trans": [
+      "名. 流水线，装配传送线（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "die Taktzeit",
+    "trans": [
+      "名. 节拍时间（流水线上每个工位干一件的时间；复数 -en）"
+    ]
+  },
+  {
+    "name": "rüsten",
+    "trans": [
+      "动. 换型，调机（为下一批活换刀具、夹具、程序）；扩充军备"
+    ]
+  },
+  {
+    "name": "der Prototyp",
+    "trans": [
+      "名. 样机，原型（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Serienfertigung",
+    "trans": [
+      "名. 批量生产（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Losgröße",
+    "trans": [
+      "名. 批量（一次连续生产的件数；复数 -n）"
+    ]
+  },
+  {
+    "name": "der Prüfplan",
+    "trans": [
+      "名. 检验计划（写明检查什么、怎么查、多久一次；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Wareneingang",
+    "trans": [
+      "名. 收货，来料；收货处（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Sichtprüfung",
+    "trans": [
+      "名. 目视检查，外观检查（只用眼睛看；复数 -en）"
+    ]
+  },
+  {
+    "name": "der Kratzer",
+    "trans": [
+      "名. 划痕（复数同形）"
+    ]
+  },
+  {
+    "name": "beanstanden",
+    "trans": [
+      "动. 提出（质量）异议，指出毛病"
+    ]
+  },
+  {
+    "name": "die Reklamation",
+    "trans": [
+      "名. 投诉，（对商品、账单）提出异议（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Seriennummer",
+    "trans": [
+      "名. 序列号，出厂编号（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Rückverfolgbarkeit",
+    "trans": [
+      "名. 可追溯性（能查出零件哪天、用哪批料做的；无复数）"
+    ]
+  },
+  {
+    "name": "das Erstmuster",
+    "trans": [
+      "名. 首批样件（批量生产前送客户认可；复数同形）"
+    ]
+  },
+  {
+    "name": "die Endkontrolle",
+    "trans": [
+      "名. 最终检验，出厂检验（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Audit",
+    "trans": [
+      "名. （对质量体系的）审核（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Kraft",
+    "trans": [
+      "名. 力；力气，力量（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Hebelarm",
+    "trans": [
+      "名. 力臂（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Drehmoment",
+    "trans": [
+      "名. 扭矩，转矩，力矩（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Gleichgewicht",
+    "trans": [
+      "名. 平衡（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Schwerpunkt",
+    "trans": [
+      "名. 重心；重点（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Statik",
+    "trans": [
+      "名. 静力学（研究不动的物体受力）；（建筑的）受力计算（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Träger",
+    "trans": [
+      "名. （承重的）梁；承担者，主办机构（复数同形）"
+    ]
+  },
+  {
+    "name": "das Auflager",
+    "trans": [
+      "名. （梁、桥的）支座，支承（复数同形）"
+    ]
+  },
+  {
+    "name": "die Belastung",
+    "trans": [
+      "名. 载荷，负荷；负担，压力（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Festigkeitslehre",
+    "trans": [
+      "名. 材料力学（课程名；无复数）"
+    ]
+  },
+  {
+    "name": "der Querschnitt",
+    "trans": [
+      "名. 横截面，截面积（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Zug",
+    "trans": [
+      "名. 拉力，受拉；火车（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Biegung",
+    "trans": [
+      "名. 弯曲；弯道（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Biegemoment",
+    "trans": [
+      "名. 弯矩（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Torsion",
+    "trans": [
+      "名. 扭转（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Scherung",
+    "trans": [
+      "名. 剪切（像剪刀那样错开的受力；复数 -en）"
+    ]
+  },
+  {
+    "name": "knicken",
+    "trans": [
+      "动. （细长的杆受压）失稳弯折；折，折断（作「弯折」时完成时用 sein）"
+    ]
+  },
+  {
+    "name": "der Elastizitätsmodul",
+    "trans": [
+      "名. 弹性模量（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Sicherheitsfaktor",
+    "trans": [
+      "名. 安全系数（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Beschleunigung",
+    "trans": [
+      "名. 加速度；加速（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Trägheit",
+    "trans": [
+      "名. 惯性；懒散（无复数）"
+    ]
+  },
+  {
+    "name": "die Fliehkraft",
+    "trans": [
+      "名. 离心力（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Schwingung",
+    "trans": [
+      "名. 振动（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Reibung",
+    "trans": [
+      "名. 摩擦，摩擦力；（人之间的）摩擦（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Arbeit",
+    "trans": [
+      "名. 功（物理，力乘以距离）；工作（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Leistung",
+    "trans": [
+      "名. 功率；成绩，成就（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Wirkungsgrad",
+    "trans": [
+      "名. 效率（输出能量与输入能量之比；复数 -e）"
+    ]
+  },
+  {
+    "name": "der Überdruck",
+    "trans": [
+      "名. 过压，正压（高于大气压的部分；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Strömung",
+    "trans": [
+      "名. 流动，气流，水流（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Viskosität",
+    "trans": [
+      "名. 黏度（液体稠不稠；复数 -en）"
+    ]
+  },
+  {
+    "name": "die Thermodynamik",
+    "trans": [
+      "名. 热力学（无复数）"
+    ]
+  },
+  {
+    "name": "die Wärmeleitung",
+    "trans": [
+      "名. 热传导，导热（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Wärmekapazität",
+    "trans": [
+      "名. 热容（升高一度要吸收多少热；复数 -en）"
+    ]
+  },
+  {
+    "name": "der Wärmetauscher",
+    "trans": [
+      "名. 换热器，热交换器（复数同形）"
+    ]
+  },
+  {
+    "name": "verdampfen",
+    "trans": [
+      "动. （受热）蒸发，汽化（完成时用 sein）；使蒸发"
+    ]
+  },
+  {
+    "name": "der Verdichter",
+    "trans": [
+      "名. 压缩机，压气机（复数同形）"
+    ]
+  },
+  {
+    "name": "der Kreisprozess",
+    "trans": [
+      "名. 热力循环（工质经过几步又回到开始状态；复数 -e）"
+    ]
+  },
+  {
+    "name": "die Karosserie",
+    "trans": [
+      "名. 车身，汽车的金属外壳（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Motorhaube",
+    "trans": [
+      "名. 引擎盖，发动机舱盖（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Kotflügel",
+    "trans": [
+      "名. 翼子板，车轮上方的车身外板（复数同形）"
+    ]
+  },
+  {
+    "name": "die Stoßstange",
+    "trans": [
+      "名. 保险杠（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Windschutzscheibe",
+    "trans": [
+      "名. 前挡风玻璃（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Scheibenwischer",
+    "trans": [
+      "名. 雨刮器（复数同形）"
+    ]
+  },
+  {
+    "name": "der Blinker",
+    "trans": [
+      "名. （汽车）转向灯（复数同形）"
+    ]
+  },
+  {
+    "name": "das Rücklicht",
+    "trans": [
+      "名. （车的）尾灯，后位灯（复数 -er）"
+    ]
+  },
+  {
+    "name": "die Heckklappe",
+    "trans": [
+      "名. 尾门，后备箱盖（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Unterboden",
+    "trans": [
+      "名. （汽车）底板，车底（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "der Sicherheitsgurt",
+    "trans": [
+      "名. （汽车、飞机上的）安全带（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Querlenker",
+    "trans": [
+      "名. （悬架的）横向控制臂，下摆臂（复数同形）"
+    ]
+  },
+  {
+    "name": "der Stoßdämpfer",
+    "trans": [
+      "名. 减振器，避震器（复数同形）"
+    ]
+  },
+  {
+    "name": "das Radlager",
+    "trans": [
+      "名. 轮毂轴承（复数同形）"
+    ]
+  },
+  {
+    "name": "die Radmutter",
+    "trans": [
+      "名. 车轮螺母（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Reifendruck",
+    "trans": [
+      "名. 胎压（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Profil",
+    "trans": [
+      "名. （轮胎的）花纹；（金属、塑料的）型材；侧面轮廓（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Bremsscheibe",
+    "trans": [
+      "名. 制动盘，刹车盘（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Bremsbelag",
+    "trans": [
+      "名. 制动摩擦片，刹车片（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Bremssattel",
+    "trans": [
+      "名. 制动卡钳（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "die Hebebühne",
+    "trans": [
+      "名. （修车用的）举升机；升降平台（复数 -n）"
+    ]
+  },
+  {
+    "name": "anspringen",
+    "trans": [
+      "动. （发动机）发动起来，打着火（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "der Leerlauf",
+    "trans": [
+      "名. 怠速；空挡；空转（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Kühlflüssigkeit",
+    "trans": [
+      "名. 冷却液，防冻液（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Ölstand",
+    "trans": [
+      "名. 机油液位（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Auspuff",
+    "trans": [
+      "名. 排气管，排气装置（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Scheinwerfer",
+    "trans": [
+      "名. 前照灯，车头大灯（复数同形）"
+    ]
+  },
+  {
+    "name": "der Außenspiegel",
+    "trans": [
+      "名. 车外后视镜（复数同形）"
+    ]
+  },
+  {
+    "name": "der Lack",
+    "trans": [
+      "名. 车漆，油漆（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Delle",
+    "trans": [
+      "名. （车身上被撞出的）凹坑，瘪痕（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Armaturenbrett",
+    "trans": [
+      "名. （汽车）仪表板，仪表台（复数 -er）"
+    ]
+  },
+  {
+    "name": "der Airbag",
+    "trans": [
+      "名. 安全气囊（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Kopfstütze",
+    "trans": [
+      "名. （座椅的）头枕（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Verkleidung",
+    "trans": [
+      "名. 装饰板，护板，罩壳；化装，装扮（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Fahrgestellnummer",
+    "trans": [
+      "名. 车架号，车辆识别代号（17 位，查配件、查召回时要报；复数 -n）"
+    ]
+  },
+  {
+    "name": "das Fahrwerk",
+    "trans": [
+      "名. （汽车的）底盘，行走系统；（飞机的）起落架（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Achse",
+    "trans": [
+      "名. 车桥，车轴；轴线（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Radaufhängung",
+    "trans": [
+      "名. （车轮）悬架（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Felge",
+    "trans": [
+      "名. 轮辋，轮圈（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Lenkung",
+    "trans": [
+      "名. 转向系统，转向装置（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Servolenkung",
+    "trans": [
+      "名. 助力转向（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Spurstange",
+    "trans": [
+      "名. 转向横拉杆（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Bremsflüssigkeit",
+    "trans": [
+      "名. 制动液，刹车油（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Feststellbremse",
+    "trans": [
+      "名. 驻车制动器，手刹（复数 -n）"
+    ]
+  },
+  {
+    "name": "auswuchten",
+    "trans": [
+      "动. （给车轮、转动件）做动平衡（可分）"
+    ]
+  },
+  {
+    "name": "der Verbrennungsmotor",
+    "trans": [
+      "名. 内燃机（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Zylinder",
+    "trans": [
+      "名. （发动机的）气缸；（液压、气动的）缸（复数同形）"
+    ]
+  },
+  {
+    "name": "die Pleuelstange",
+    "trans": [
+      "名. （发动机的）连杆（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Kurbelwelle",
+    "trans": [
+      "名. 曲轴（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Nockenwelle",
+    "trans": [
+      "名. 凸轮轴（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Zylinderkopf",
+    "trans": [
+      "名. 气缸盖（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Zylinderkopfdichtung",
+    "trans": [
+      "名. 气缸垫（气缸盖和缸体之间的密封垫；复数 -en）"
+    ]
+  },
+  {
+    "name": "der Hubraum",
+    "trans": [
+      "名. （发动机的）排量（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Zündkerze",
+    "trans": [
+      "名. 火花塞（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Einspritzdüse",
+    "trans": [
+      "名. 喷油嘴，喷油器（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Turbolader",
+    "trans": [
+      "名. 涡轮增压器（复数同形）"
+    ]
+  },
+  {
+    "name": "der Zahnriemen",
+    "trans": [
+      "名. 正时皮带，同步带（复数同形）"
+    ]
+  },
+  {
+    "name": "die Steuerkette",
+    "trans": [
+      "名. 正时链条（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Lichtmaschine",
+    "trans": [
+      "名. （汽车上的）发电机（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Anlasser",
+    "trans": [
+      "名. （发动机的）起动机，启动马达（复数同形）"
+    ]
+  },
+  {
+    "name": "der Kühler",
+    "trans": [
+      "名. 散热器，水箱（复数同形）"
+    ]
+  },
+  {
+    "name": "das Motoröl",
+    "trans": [
+      "名. 机油，发动机润滑油（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Ölwechsel",
+    "trans": [
+      "名. 换机油（复数同形）"
+    ]
+  },
+  {
+    "name": "der Ölfilter",
+    "trans": [
+      "名. 机油滤清器（复数同形）"
+    ]
+  },
+  {
+    "name": "der Luftfilter",
+    "trans": [
+      "名. 空气滤清器（复数同形）"
+    ]
+  },
+  {
+    "name": "das Getriebe",
+    "trans": [
+      "名. 变速器，变速箱；齿轮箱（复数同形）"
+    ]
+  },
+  {
+    "name": "das Schaltgetriebe",
+    "trans": [
+      "名. 手动变速器，手动挡（复数同形）"
+    ]
+  },
+  {
+    "name": "das Automatikgetriebe",
+    "trans": [
+      "名. 自动变速器，自动挡（复数同形）"
+    ]
+  },
+  {
+    "name": "die Kupplung",
+    "trans": [
+      "名. 离合器；联轴器；（拖车的）连接装置（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Gang",
+    "trans": [
+      "名. （汽车）挡，挡位（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Antriebswelle",
+    "trans": [
+      "名. 驱动轴，传动轴（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Differenzial",
+    "trans": [
+      "名. 差速器（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Allradantrieb",
+    "trans": [
+      "名. 四轮驱动，四驱（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Antriebsstrang",
+    "trans": [
+      "名. 动力总成，动力传动系统（从发动机到车轮的整套部件；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Kraftstoff",
+    "trans": [
+      "名. （发动机用的）燃料，燃油（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Tank",
+    "trans": [
+      "名. 油箱；（装液体的）罐（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Schalldämpfer",
+    "trans": [
+      "名. 消声器（复数同形）"
+    ]
+  },
+  {
+    "name": "der Katalysator",
+    "trans": [
+      "名. （汽车的）三元催化器；（化学）催化剂（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Partikelfilter",
+    "trans": [
+      "名. （排气系统的）颗粒捕集器（复数同形）"
+    ]
+  },
+  {
+    "name": "der Elektromotor",
+    "trans": [
+      "名. 电动机，电机（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Antriebsbatterie",
+    "trans": [
+      "名. 动力电池（驱动电动车行驶的大电池；复数 -n）"
+    ]
+  },
+  {
+    "name": "die Batteriezelle",
+    "trans": [
+      "名. 电芯，单体电池（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Batteriemanagementsystem",
+    "trans": [
+      "名. 电池管理系统（监控电压、温度和电量；复数 -e）"
+    ]
+  },
+  {
+    "name": "die Kapazität",
+    "trans": [
+      "名. （电池的）容量；（工厂的）产能（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Reichweite",
+    "trans": [
+      "名. （车的）续航里程；（信号、影响的）范围（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Ladesäule",
+    "trans": [
+      "名. （路边、停车场的）充电桩（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Wallbox",
+    "trans": [
+      "名. （装在家里或车库墙上的）家用充电桩（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Ladekabel",
+    "trans": [
+      "名. 充电线，充电电缆（复数同形）"
+    ]
+  },
+  {
+    "name": "die Ladeleistung",
+    "trans": [
+      "名. 充电功率（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Ladezustand",
+    "trans": [
+      "名. （电池的）荷电状态，剩余电量（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "laden",
+    "trans": [
+      "动. 充电；装货，装载（现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "entladen",
+    "trans": [
+      "动. 放电；（sich）（电池）自行放电；卸货（现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "die Rekuperation",
+    "trans": [
+      "名. 制动能量回收（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Wechselrichter",
+    "trans": [
+      "名. 逆变器（把直流电变成交流电；复数同形）"
+    ]
+  },
+  {
+    "name": "das Hochvoltsystem",
+    "trans": [
+      "名. （电动车的）高压系统（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Bordnetz",
+    "trans": [
+      "名. 车载电网，全车电气线路（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Starterbatterie",
+    "trans": [
+      "名. （启动发动机用的）蓄电池，电瓶（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Hybridantrieb",
+    "trans": [
+      "名. 混合动力（系统）（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Brennstoffzelle",
+    "trans": [
+      "名. 燃料电池（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Spannung",
+    "trans": [
+      "名. 电压；（材料的）应力；紧张（气氛）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Stromstärke",
+    "trans": [
+      "名. 电流强度，电流大小（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Volt",
+    "trans": [
+      "名. 伏特（电压单位；复数同形）"
+    ]
+  },
+  {
+    "name": "das Ampere",
+    "trans": [
+      "名. 安培（电流单位；复数同形）"
+    ]
+  },
+  {
+    "name": "das Ohm",
+    "trans": [
+      "名. 欧姆（电阻单位；复数同形）"
+    ]
+  },
+  {
+    "name": "der Gleichstrom",
+    "trans": [
+      "名. 直流电（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Wechselstrom",
+    "trans": [
+      "名. 交流电（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Widerstand",
+    "trans": [
+      "名. 电阻，电阻器；阻力；反抗（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Drehstrom",
+    "trans": [
+      "名. 三相交流电（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Frequenz",
+    "trans": [
+      "名. 频率（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Stromkreis",
+    "trans": [
+      "名. 电路，回路（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Stromquelle",
+    "trans": [
+      "名. 电源，供电的来源（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Pol",
+    "trans": [
+      "名. （电池、磁铁的）极；（地球的）极点（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Reihenschaltung",
+    "trans": [
+      "名. 串联（电路）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Parallelschaltung",
+    "trans": [
+      "名. 并联（电路）（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Leiter",
+    "trans": [
+      "名. 导体，导线；负责人（复数同形）"
+    ]
+  },
+  {
+    "name": "leitfähig",
+    "trans": [
+      "形. 导电的，能传导的"
+    ]
+  },
+  {
+    "name": "der Isolator",
+    "trans": [
+      "名. 绝缘体；绝缘子（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Ladung",
+    "trans": [
+      "名. 电荷；（车、船装的）货物（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Magnetfeld",
+    "trans": [
+      "名. 磁场（复数 -er）"
+    ]
+  },
+  {
+    "name": "der Kurzschluss",
+    "trans": [
+      "名. 短路（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Stromschlag",
+    "trans": [
+      "名. 触电，电击（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Erdung",
+    "trans": [
+      "名. 接地（装置）（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Schutzleiter",
+    "trans": [
+      "名. 保护导体，地线（黄绿双色；复数同形）"
+    ]
+  },
+  {
+    "name": "der Neutralleiter",
+    "trans": [
+      "名. 中性导体，零线（一般是蓝色；复数同形）"
+    ]
+  },
+  {
+    "name": "der Außenleiter",
+    "trans": [
+      "名. 相线，火线（复数同形）"
+    ]
+  },
+  {
+    "name": "die Netzspannung",
+    "trans": [
+      "名. 电网电压，市电电压（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Niederspannung",
+    "trans": [
+      "名. 低压（电工上指交流 1000 伏以下；一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Hochspannung",
+    "trans": [
+      "名. 高压（电工上指交流 1000 伏以上；一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Verbraucher",
+    "trans": [
+      "名. 用电器，负载；消费者（复数同形）"
+    ]
+  },
+  {
+    "name": "die Überlastung",
+    "trans": [
+      "名. 过载，超负荷（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Sicherung",
+    "trans": [
+      "名. 保险丝，熔断器；保障；备份（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Leitungsschutzschalter",
+    "trans": [
+      "名. 小型断路器，空气开关（线路过载、短路时跳闸；复数同形）"
+    ]
+  },
+  {
+    "name": "der Fehlerstromschutzschalter",
+    "trans": [
+      "名. 漏电保护器（有人触电、设备漏电时断电；复数同形）"
+    ]
+  },
+  {
+    "name": "die Isolierung",
+    "trans": [
+      "名. 绝缘层，绝缘；保温（层）（复数 -en）"
+    ]
+  },
+  {
+    "name": "freischalten",
+    "trans": [
+      "动. 断开电源，使与电网隔离（电工作业第一步）；开通（账号等）（可分）"
+    ]
+  },
+  {
+    "name": "spannungsfrei",
+    "trans": [
+      "形. 无电压的，不带电的"
+    ]
+  },
+  {
+    "name": "der Spannungsprüfer",
+    "trans": [
+      "名. 验电器，测电笔（复数同形）"
+    ]
+  },
+  {
+    "name": "der Schaltschrank",
+    "trans": [
+      "名. 电气控制柜，配电柜（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Elektrofachkraft",
+    "trans": [
+      "名. 电气专业人员，有资质的电工（男女通用；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Schalter",
+    "trans": [
+      "名. 开关；（银行、车站的）窗口，柜台（复数同形）"
+    ]
+  },
+  {
+    "name": "der Schaltplan",
+    "trans": [
+      "名. 电路图，接线图（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Kabel",
+    "trans": [
+      "名. 电线，电缆，数据线（复数同形）"
+    ]
+  },
+  {
+    "name": "die Abzweigdose",
+    "trans": [
+      "名. （电线分路用的）接线盒（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Klemme",
+    "trans": [
+      "名. 接线端子；夹子（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Verdrahtung",
+    "trans": [
+      "名. 布线，接线（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Grenzwert",
+    "trans": [
+      "名. 极限值，限值（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Taster",
+    "trans": [
+      "名. 按钮开关（按下接通，松手断开；复数同形）"
+    ]
+  },
+  {
+    "name": "das Relais",
+    "trans": [
+      "名. 继电器（复数同形）"
+    ]
+  },
+  {
+    "name": "das Schütz",
+    "trans": [
+      "名. 接触器（接通大电流的电磁开关；复数 -e）"
+    ]
+  },
+  {
+    "name": "der Kondensator",
+    "trans": [
+      "名. 电容器；冷凝器（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Spule",
+    "trans": [
+      "名. 线圈；（缠线的）卷轴（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Diode",
+    "trans": [
+      "名. 二极管（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Leuchtdiode",
+    "trans": [
+      "名. 发光二极管（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Transistor",
+    "trans": [
+      "名. 晶体管，三极管（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Halbleiter",
+    "trans": [
+      "名. 半导体（复数同形）"
+    ]
+  },
+  {
+    "name": "der Chip",
+    "trans": [
+      "名. 芯片；薯片（多用复数）；筹码（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Leiterplatte",
+    "trans": [
+      "名. 印制电路板（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Transformator",
+    "trans": [
+      "名. 变压器（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Gleichrichter",
+    "trans": [
+      "名. 整流器（把交流电变成直流电；复数同形）"
+    ]
+  },
+  {
+    "name": "der Verstärker",
+    "trans": [
+      "名. 放大器；功放（复数同形）"
+    ]
+  },
+  {
+    "name": "das Netzteil",
+    "trans": [
+      "名. 电源模块；电源适配器（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Bauelement",
+    "trans": [
+      "名. （电子）元器件，元件（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Steuergerät",
+    "trans": [
+      "名. （汽车的）电子控制单元，电控单元（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Schaltung",
+    "trans": [
+      "名. 电路，线路；换挡（装置）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Leitung",
+    "trans": [
+      "名. （电、水、气的）线路，管路；领导（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Ader",
+    "trans": [
+      "名. （电缆的）线芯；血管（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Kabelbaum",
+    "trans": [
+      "名. 线束（捆在一起的整套电线；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Kabelkanal",
+    "trans": [
+      "名. 线槽，走线槽（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Kabelbinder",
+    "trans": [
+      "名. 扎带，束线带（复数同形）"
+    ]
+  },
+  {
+    "name": "der Steckverbinder",
+    "trans": [
+      "名. 电连接器，接插件（复数同形）"
+    ]
+  },
+  {
+    "name": "anklemmen",
+    "trans": [
+      "动. 接线，把线接到端子上（可分）"
+    ]
+  },
+  {
+    "name": "abklemmen",
+    "trans": [
+      "动. 拆线，把线从端子上断开（可分）"
+    ]
+  },
+  {
+    "name": "verpolen",
+    "trans": [
+      "动. 接反极性，把正负极接反（多用被动态）"
+    ]
+  },
+  {
+    "name": "abisolieren",
+    "trans": [
+      "动. 剥线，剥去（电线的）绝缘皮（可分）"
+    ]
+  },
+  {
+    "name": "die Aderendhülse",
+    "trans": [
+      "名. 管形冷压端子（套在多股线线头上；复数 -n）"
+    ]
+  },
+  {
+    "name": "crimpen",
+    "trans": [
+      "动. 压接（用压线钳把端子压紧在导线上）"
+    ]
+  },
+  {
+    "name": "der Lötkolben",
+    "trans": [
+      "名. 电烙铁（复数同形）"
+    ]
+  },
+  {
+    "name": "der Schrumpfschlauch",
+    "trans": [
+      "名. 热缩管（加热后收紧，包住接头；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Isolierband",
+    "trans": [
+      "名. 绝缘胶带，电工胶布（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "der Wackelkontakt",
+    "trans": [
+      "名. 接触不良（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Multimeter",
+    "trans": [
+      "名. 万用表（复数同形）"
+    ]
+  },
+  {
+    "name": "der Messbereich",
+    "trans": [
+      "名. 量程，测量范围（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Sollwert",
+    "trans": [
+      "名. 设定值，目标值（应该达到的数值；复数 -e）"
+    ]
+  },
+  {
+    "name": "der Istwert",
+    "trans": [
+      "名. 实际值（当前测到的数值；复数 -e）"
+    ]
+  },
+  {
+    "name": "eichen",
+    "trans": [
+      "动. （由计量部门依法）检定（秤、计量表等）"
+    ]
+  },
+  {
+    "name": "auslesen",
+    "trans": [
+      "动. 读取（存储的数据、故障码）（可分；现在时 e 变 ie）"
+    ]
+  },
+  {
+    "name": "der Fehlerspeicher",
+    "trans": [
+      "名. （控制单元的）故障码存储器（复数同形）"
+    ]
+  },
+  {
+    "name": "der Fehlercode",
+    "trans": [
+      "名. 故障码（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Anzeige",
+    "trans": [
+      "名. （仪表的）显示，显示屏；广告，启事（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Sensor",
+    "trans": [
+      "名. 传感器（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Fühler",
+    "trans": [
+      "名. 探头，（测温度等的）感应头；（昆虫的）触角（复数同形）"
+    ]
+  },
+  {
+    "name": "die Lichtschranke",
+    "trans": [
+      "名. 光电开关，光电传感器（光束被挡住就发信号；复数 -n）"
+    ]
+  },
+  {
+    "name": "der Näherungsschalter",
+    "trans": [
+      "名. 接近开关（不接触就能感应到物体；复数同形）"
+    ]
+  },
+  {
+    "name": "das Manometer",
+    "trans": [
+      "名. 压力表（复数同形）"
+    ]
+  },
+  {
+    "name": "der Drehzahlmesser",
+    "trans": [
+      "名. 转速表（复数同形）"
+    ]
+  },
+  {
+    "name": "der Füllstand",
+    "trans": [
+      "名. （罐、箱里的）液位，料位（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Oszilloskop",
+    "trans": [
+      "名. 示波器（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Steuerung",
+    "trans": [
+      "名. 控制（系统），操控（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Regelung",
+    "trans": [
+      "名. 闭环控制，自动调节（不断测量并修正）；规定（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Regler",
+    "trans": [
+      "名. 调节器，控制器；调节旋钮（复数同形）"
+    ]
+  },
+  {
+    "name": "der Regelkreis",
+    "trans": [
+      "名. 闭环控制回路（复数 -e）"
+    ]
+  },
+  {
+    "name": "die SPS",
+    "trans": [
+      "名. 可编程逻辑控制器（工厂设备的控制计算机；缩写词；复数同形）"
+    ]
+  },
+  {
+    "name": "programmieren",
+    "trans": [
+      "动. 编程，编写程序"
+    ]
+  },
+  {
+    "name": "der Eingang",
+    "trans": [
+      "名. （信号的）输入端；入口；收到（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Ausgang",
+    "trans": [
+      "名. （信号的）输出端；出口（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Schnittstelle",
+    "trans": [
+      "名. （电脑、软件）接口；衔接点（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Bedienfeld",
+    "trans": [
+      "名. 操作面板（复数 -er）"
+    ]
+  },
+  {
+    "name": "die Kontrollleuchte",
+    "trans": [
+      "名. 指示灯，警示灯（复数 -n）"
+    ]
+  },
+  {
+    "name": "quittieren",
+    "trans": [
+      "动. 确认（报警、故障信息）；签收"
+    ]
+  },
+  {
+    "name": "die Betriebsart",
+    "trans": [
+      "名. 运行模式，工作方式（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Automatikbetrieb",
+    "trans": [
+      "名. 自动运行，自动模式（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Handbetrieb",
+    "trans": [
+      "名. 手动操作，手动模式（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Endschalter",
+    "trans": [
+      "名. 限位开关，行程开关（复数同形）"
+    ]
+  },
+  {
+    "name": "der Aktor",
+    "trans": [
+      "名. 执行器（把控制信号变成动作的部件；复数 -en）"
+    ]
+  },
+  {
+    "name": "der Servomotor",
+    "trans": [
+      "名. 伺服电机（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Frequenzumrichter",
+    "trans": [
+      "名. 变频器（复数同形）"
+    ]
+  },
+  {
+    "name": "ansteuern",
+    "trans": [
+      "动. （用信号）控制，驱动（设备）；驶向（可分）"
+    ]
+  },
+  {
+    "name": "die Automatisierung",
+    "trans": [
+      "名. 自动化（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Industrieroboter",
+    "trans": [
+      "名. 工业机器人（复数同形）"
+    ]
+  },
+  {
+    "name": "der Roboterarm",
+    "trans": [
+      "名. 机械臂（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Greifer",
+    "trans": [
+      "名. （机器人的）抓手，夹爪（复数同形）"
+    ]
+  },
+  {
+    "name": "der Sauggreifer",
+    "trans": [
+      "名. 真空吸盘抓手（复数同形）"
+    ]
+  },
+  {
+    "name": "die Traglast",
+    "trans": [
+      "名. （机器人、吊具的）负载能力，额定载重（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Wiederholgenauigkeit",
+    "trans": [
+      "名. 重复定位精度（每次回到同一点的误差大小；一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Arbeitsraum",
+    "trans": [
+      "名. （机器人的）工作空间，活动范围（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Grundstellung",
+    "trans": [
+      "名. 初始位置，原位（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Kollision",
+    "trans": [
+      "名. 碰撞，相撞（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Bildverarbeitung",
+    "trans": [
+      "名. 图像处理，机器视觉（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Simulation",
+    "trans": [
+      "名. 仿真，模拟（复数 -en）"
+    ]
+  },
+  {
+    "name": "vernetzen",
+    "trans": [
+      "动. 联网，使互相连接；（sich）建立人脉"
+    ]
+  },
+  {
+    "name": "das Förderband",
+    "trans": [
+      "名. 传送带，输送带（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "der Drehtisch",
+    "trans": [
+      "名. 转台，回转工作台（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Druckluft",
+    "trans": [
+      "名. 压缩空气（无复数）"
+    ]
+  },
+  {
+    "name": "der Schlauch",
+    "trans": [
+      "名. 软管；（自行车）内胎（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Ventil",
+    "trans": [
+      "名. 阀，阀门；（发动机的）气门；气门嘴（复数 -e）"
+    ]
+  },
+  {
+    "name": "undicht",
+    "trans": [
+      "形. 漏的，不严密的（漏水、漏气、漏风）"
+    ]
+  },
+  {
+    "name": "die Instandhaltung",
+    "trans": [
+      "名. 设备维护（包括保养、检查和维修；也指维修部门；一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Wartungsplan",
+    "trans": [
+      "名. 保养计划，维护计划（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Störung",
+    "trans": [
+      "名. （机器的）故障；打扰（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Ausfall",
+    "trans": [
+      "名. （设备）停机，失效；停运，取消（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Fehlersuche",
+    "trans": [
+      "名. 查找故障，排查（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Autohersteller",
+    "trans": [
+      "名. 汽车制造商，整车厂（复数同形）"
+    ]
+  },
+  {
+    "name": "der Serienanlauf",
+    "trans": [
+      "名. 批量投产，量产启动（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Fertigungslinie",
+    "trans": [
+      "名. 生产线（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Lieferverzug",
+    "trans": [
+      "名. 逾期交货，交货延误（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Sofortmaßnahme",
+    "trans": [
+      "名. 应急措施，临时措施（复数 -n）"
+    ]
+  },
+  {
+    "name": "zuführen",
+    "trans": [
+      "动. （给机器）送料，输送（可分）"
+    ]
+  },
+  {
+    "name": "bestücken",
+    "trans": [
+      "动. （给机器、电路板）装料，装上（零件）"
+    ]
+  },
+  {
+    "name": "das Magazin",
+    "trans": [
+      "名. （机器的）料仓，刀库；杂志（复数 -e）"
+    ]
+  },
+  {
+    "name": "das fahrerlose Transportsystem",
+    "trans": [
+      "短. 无人搬运车系统（在厂区自动运送物料；复数 -e）"
+    ]
+  },
+  {
+    "name": "der Barcode",
+    "trans": [
+      "名. 条形码（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Hydraulik",
+    "trans": [
+      "名. 液压系统；液压技术（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Pneumatik",
+    "trans": [
+      "名. 气动系统；气动技术（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Kompressor",
+    "trans": [
+      "名. 空气压缩机，压气机（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Druckbehälter",
+    "trans": [
+      "名. 压力容器（复数同形）"
+    ]
+  },
+  {
+    "name": "der Betriebsdruck",
+    "trans": [
+      "名. 工作压力（设备正常运行时的压力；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Pumpe",
+    "trans": [
+      "名. 泵（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Hydrauliköl",
+    "trans": [
+      "名. 液压油（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Rohrleitung",
+    "trans": [
+      "名. 管道，管路（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Magnetventil",
+    "trans": [
+      "名. 电磁阀（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Rückschlagventil",
+    "trans": [
+      "名. 单向阀，止回阀（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Drossel",
+    "trans": [
+      "名. 节流阀（用来调小流量、放慢动作；复数 -n）"
+    ]
+  },
+  {
+    "name": "der Durchfluss",
+    "trans": [
+      "名. 流量，流过（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Unterdruck",
+    "trans": [
+      "名. 负压（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Vakuum",
+    "trans": [
+      "名. 真空（复数 -um 变 -en）"
+    ]
+  },
+  {
+    "name": "das Leck",
+    "trans": [
+      "名. 漏点，漏洞，泄漏处（复数 -s）"
+    ]
+  },
+  {
+    "name": "entlüften",
+    "trans": [
+      "动. （给液压、制动、冷却系统）排气，排出空气"
+    ]
+  },
+  {
+    "name": "die Wartung",
+    "trans": [
+      "名. 保养，维护（复数 -en）"
+    ]
+  },
+  {
+    "name": "warten",
+    "trans": [
+      "动. 保养，维护（机器）；等待"
+    ]
+  },
+  {
+    "name": "die Inspektion",
+    "trans": [
+      "名. （汽车、设备的）定期检查，例行保养（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Betriebsstunde",
+    "trans": [
+      "名. 运行小时（机器累计工作的时间；复数 -n）"
+    ]
+  },
+  {
+    "name": "das Verschleißteil",
+    "trans": [
+      "名. 易损件（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Ersatzteil",
+    "trans": [
+      "名. 备件，配件（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Lebensdauer",
+    "trans": [
+      "名. 使用寿命（一般不用复数）"
+    ]
+  },
+  {
+    "name": "nachziehen",
+    "trans": [
+      "动. （过一段时间后）再拧紧，复紧（螺栓）（可分）"
+    ]
+  },
+  {
+    "name": "überhitzen",
+    "trans": [
+      "动. 过热；使过热"
+    ]
+  },
+  {
+    "name": "beheben",
+    "trans": [
+      "动. 排除（故障），消除（缺陷）"
+    ]
+  },
+  {
+    "name": "ausbauen",
+    "trans": [
+      "动. 拆下，卸下（零件）；扩建，扩大（可分）"
+    ]
+  },
+  {
+    "name": "austauschen",
+    "trans": [
+      "动. 更换；交流（可分）"
+    ]
+  },
+  {
+    "name": "überholen",
+    "trans": [
+      "动. 大修，检修；超过，超车"
+    ]
+  },
+  {
+    "name": "die Fernwartung",
+    "trans": [
+      "名. 远程维护（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Zulieferer",
+    "trans": [
+      "名. （给整车厂供零部件的）配套供应商（复数同形）"
+    ]
+  },
+  {
+    "name": "die Ausschreibung",
+    "trans": [
+      "名. 招标，公开征集（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Lastenheft",
+    "trans": [
+      "名. 需求说明书（客户写明要什么；复数 -e）"
+    ]
+  },
+  {
+    "name": "das Pflichtenheft",
+    "trans": [
+      "名. 技术方案书（供应商写明怎样实现客户要求；复数 -e）"
+    ]
+  },
+  {
+    "name": "die Machbarkeitsstudie",
+    "trans": [
+      "名. 可行性研究（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Bauraum",
+    "trans": [
+      "名. （零件可用的）安装空间（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Baureihe",
+    "trans": [
+      "名. （汽车、机器的）车系，系列（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Fahrerassistenzsystem",
+    "trans": [
+      "名. 驾驶辅助系统（如车道保持、自动刹车；复数 -e）"
+    ]
+  },
+  {
+    "name": "der Prüfstand",
+    "trans": [
+      "名. 试验台，测试台架（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Windkanal",
+    "trans": [
+      "名. 风洞（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Luftwiderstand",
+    "trans": [
+      "名. 空气阻力，风阻（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Crashtest",
+    "trans": [
+      "名. （汽车）碰撞试验（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Teststrecke",
+    "trans": [
+      "名. 试车道，试验道路（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Erprobung",
+    "trans": [
+      "名. （投产前的）试验，验证（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Typgenehmigung",
+    "trans": [
+      "名. （车型的）型式批准（上市前必须取得的官方许可；复数 -en）"
+    ]
+  },
+  {
+    "name": "die Vorserie",
+    "trans": [
+      "名. 试生产批次，预批量（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Baujahr",
+    "trans": [
+      "名. 出厂年份，制造年份（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Inbetriebnahme",
+    "trans": [
+      "名. （设备的）调试投产，投入运行（复数 -n）"
+    ]
+  },
+  {
+    "name": "hochfahren",
+    "trans": [
+      "动. 启动（设备、电脑）；提高（产量）（可分；现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "der Takt",
+    "trans": [
+      "名. （生产的）节拍；拍子；（发动机的）冲程（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Auslastung",
+    "trans": [
+      "名. （设备、工厂的）利用率，开工率（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Engpass",
+    "trans": [
+      "名. 瓶颈；短缺（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Durchlaufzeit",
+    "trans": [
+      "名. 生产周期，通过时间（一件产品从投料到完成；复数 -en）"
+    ]
+  },
+  {
+    "name": "der Materialfluss",
+    "trans": [
+      "名. 物流，物料流动（工厂内部；一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Zwischenlager",
+    "trans": [
+      "名. 中间仓库，周转库（复数同形）"
+    ]
+  },
+  {
+    "name": "die Rüstzeit",
+    "trans": [
+      "名. 换型时间，准备时间（换模、调机用掉的时间；复数 -en）"
+    ]
+  },
+  {
+    "name": "der Stillstand",
+    "trans": [
+      "名. 停机，停产；停滞（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Lieferkette",
+    "trans": [
+      "名. 供应链（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Rahmenvertrag",
+    "trans": [
+      "名. 框架合同（先定价格和条件，具体数量以后再定；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Abruf",
+    "trans": [
+      "名. （按框架合同分批的）要货通知；调取（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Ursachenanalyse",
+    "trans": [
+      "名. 原因分析（找出问题的根源；复数 -n）"
+    ]
+  },
+  {
+    "name": "der Rückruf",
+    "trans": [
+      "名. （问题产品的）召回；回电话（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Gewährleistung",
+    "trans": [
+      "名. （法律规定的）瑕疵担保责任，质保（一般不用复数）"
+    ]
+  }
+]

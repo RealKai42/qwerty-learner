@@ -114,12 +114,16 @@ const resolveJapaneseEntry = (jaLibrary, word) => {
   return item
 }
 
-/** The entry of a code, German, Indonesian, or Kazakh word, preferring the one in its `other` for this very meaning. */
-const resolveSimpleEntry = (library, key, { trans }) => {
+/**
+ * The entry of a word in a language other than English and Japanese, preferring the one in its `other` for this very meaning.
+ * One with a `dict` is only for that dictionary, and comes before the others.
+ */
+const resolveSimpleEntry = (library, key, { trans }, dictId) => {
   if (!Object.hasOwn(library, key)) return undefined
   const item = library[key]
   const mk = meaningKey(trans)
-  return item?.other?.find((other) => other.for.some((text) => meaningKey(text) === mk)) ?? item
+  const matched = item?.other?.filter((other) => other.for.some((text) => meaningKey(text) === mk)) ?? []
+  return matched.find(({ dict }) => dict !== undefined && dict === dictId) ?? matched.find(({ dict }) => dict === undefined) ?? item
 }
 
 /** The examples of a Japanese dictionary, keyed by "name\tnotation", or nothing when no word has one. */
@@ -191,7 +195,7 @@ const pickSimpleLangExamples = (library, lang, { id, url }, useDictPrefix = fals
     const name = (word.name || '').trim()
     if (!name) return
     const lookup = useDictPrefix ? codeWordKey(id, name) : name
-    const item = resolveSimpleEntry(library, lookup, word)
+    const item = resolveSimpleEntry(library, lookup, word, id)
     if (!item || !item.text || !item.zh) return
     const outKey = useNotationKey && word.notation ? jaWordKey(word) : word.name
     const { text, zh, form, krdict } = item
@@ -208,7 +212,7 @@ const pickSimpleLangNotes = (library, { id, url }, useDictPrefix = false, useNot
     const name = (word.name || '').trim()
     if (!name) return
     const lookup = useDictPrefix ? codeWordKey(id, name) : name
-    const entry = resolveSimpleEntry(library, lookup, word)
+    const entry = resolveSimpleEntry(library, lookup, word, id)
     // A meaning with only a sentence of its own, such as an easier one, shares the collocations and the tip.
     const hasNote = entry && (entry.c || entry.m || entry.none)
     const note = entry && toNote(hasNote ? entry : library[lookup])
