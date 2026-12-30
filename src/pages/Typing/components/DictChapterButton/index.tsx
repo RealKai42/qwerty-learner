@@ -13,7 +13,7 @@ import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import { getChapterName } from '@/utils'
 import range from '@/utils/range'
 import { useAtom, useAtomValue } from 'jotai'
-import { useContext, useEffect, useRef } from 'react'
+import { useContext, useLayoutEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import { NavLink } from 'react-router-dom'
 import IconChevronDown from '~icons/tabler/chevron-down'
@@ -62,8 +62,9 @@ export const DictChapterButton = () => {
   }
 
   // The words of the new chapter arrive a moment later. Going on before that would read the old word aloud again.
+  // A layout effect, so that the new words are never on show with the practice paused: Enter would then pause it again.
   const words = status?.words
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!shouldResumeRef.current || !words?.length) return
     shouldResumeRef.current = false
     dispatch?.({ type: TypingStateActionType.SET_IS_TYPING, payload: true })

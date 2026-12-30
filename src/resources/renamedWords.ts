@@ -912,6 +912,7 @@ export const renamedWords: Record<string, Record<string, string>> = {
   },
   ket: {
     'aero plane': 'aeroplane',
+    'at/@': '@',
   },
   level4: {
     barometre: 'barometer',
@@ -955,6 +956,8 @@ export const renamedWords: Record<string, Record<string, string>> = {
   },
   'pet-2024': {
     'aero plane': 'aeroplane',
+    'at!@': '@',
+    'cafe I': 'cafe',
   },
   'pets3-2023': {
     reservior: 'reservoir',

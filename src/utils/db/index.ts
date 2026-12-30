@@ -3,9 +3,11 @@ import type { IChapterRecord, IReviewRecord, IRevisionDictRecord, IWordRecord, L
 import { ChapterRecord, MISSED_PRACTICE_CHAPTER, ReviewRecord, WordRecord, getWordContent } from './record'
 import { countFailedWord } from './saveFailure'
 import type { WordDraft } from './wordDraft'
+import i18n from '@/i18n'
 import { TypingDispatchContext, TypingStateActionType } from '@/pages/Typing/store'
 import type { TypingState } from '@/pages/Typing/store/type'
 import { chapterReviewAtom, currentChapterAtom, currentDictIdAtom, isReviewModeAtom, missedPracticeAtom } from '@/store'
+import { showNotice } from '@/store/noticeAtom'
 import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
 import type { WordDictationType } from '@/typings'
 import { countUpTo, noteRemaining, readSavedEnds } from '@/utils/backup-folder/removed'
@@ -273,6 +275,7 @@ export function useDeleteMistakes() {
       return deleted.records
     } catch (error) {
       console.error(`删除单词记录时出错：`, error)
+      showNotice(i18n.t('wordBook.saveFailed'))
       return []
     }
   }, [])

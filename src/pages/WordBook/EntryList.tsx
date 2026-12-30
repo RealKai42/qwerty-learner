@@ -4,9 +4,11 @@ import ToastRow from '@/components/ToastRow'
 import UndoToast from '@/components/UndoToast'
 import { usePageMemory, useScrollMemory } from '@/hooks/usePageMemory'
 import Pagination, { ITEM_PER_PAGE } from '@/pages/ErrorBook/Pagination'
+import { showNotice } from '@/store/noticeAtom'
 import type { LanguageType } from '@/typings'
 import type { IWordBookEntry } from '@/utils/db/record'
 import { useEffect, useMemo, useState } from 'react'
+import { useTranslation } from 'react-i18next'
 
 const UNDO_DURATION = 6000
 
@@ -34,6 +36,7 @@ type EntryListProps = {
 
 /** The pages of a word list. A removed word can be put back for a while. */
 export default function EntryList({ name, entries, language, removeText, getRemovedText, onRemove, onRestore }: EntryListProps) {
+  const { t } = useTranslation()
   // Another language starts at its first page.
   const [selected, setSelected] = usePageMemory(`${name}/page`, { language, page: 1 })
   const setPage = (page: number) => setSelected({ language, page })
@@ -51,15 +54,25 @@ export default function EntryList({ name, entries, language, removeText, getRemo
   }, [removed])
 
   const remove = async (entry: IWordBookEntry) => {
-    setRemoved({ name: entry.name, entries: await onRemove(entry) })
+    try {
+      setRemoved({ name: entry.name, entries: await onRemove(entry) })
+    } catch (error) {
+      console.error('删除单词时出错：', error)
+      showNotice(t('wordBook.saveFailed'))
+    }
   }
 
   const [opened, setOpened] = useState<IWordBookEntry | null>(null)
 
   const undo = async () => {
     if (!removed) return
-    await onRestore(removed.entries)
-    setRemoved(undefined)
+    try {
+      await onRestore(removed.entries)
+      setRemoved(undefined)
+    } catch (error) {
+      console.error('恢复单词时出错：', error)
+      showNotice(t('wordBook.saveFailed'))
+    }
   }
 
   return (
