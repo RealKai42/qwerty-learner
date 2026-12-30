@@ -113,7 +113,8 @@ test('a word whose sound could not be loaded is heard when the user asks for it 
   const isHeard = () =>
     page.evaluate(() => {
       const { __sounds = [] } = window as Window & { __sounds?: HTMLAudioElement[] }
-      return __sounds.some(({ paused, error, readyState }) => !paused && !error && readyState >= HTMLMediaElement.HAVE_CURRENT_DATA)
+      // The player of the failed download never has data. An error says nothing: without an audio device, Firefox reports one for every sound.
+      return __sounds.some(({ paused, readyState }) => !paused && readyState >= HTMLMediaElement.HAVE_CURRENT_DATA)
     })
   await expect.poll(isHeard).toBe(true)
 })
