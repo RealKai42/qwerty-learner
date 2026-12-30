@@ -5,11 +5,11 @@ import type { TroubleWord } from '../session'
 import ShareResultButton from '@/components/ShareCard/ShareResultButton'
 import SupportButton from '@/components/phone/SupportButton'
 import { PHONE_BUTTON, PHONE_ICON_BUTTON, PHONE_PRIMARY_BUTTON, TYPED, UNTYPED } from '@/components/phone/styles'
+import { useIsJustShown } from '@/hooks/useIsJustShown'
 import BackupReminder from '@/pages/Typing/components/ResultScreen/BackupReminder'
 import HomeScreenTip from '@/pages/Typing/phone/HomeScreenTip'
 import style from '@/pages/Typing/phone/index.module.css'
 import type { ComponentProps, MouseEvent, ReactNode } from 'react'
-import { useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 
 /** The last letters of a sentence that was typed on are not a choice, in milliseconds. */
@@ -38,9 +38,9 @@ type TextResultsProps = {
 export default function TextResults(props: TextResultsProps) {
   const { title, place, facts, troubleWords, findMeaning, shareSource, notes, others, main, children } = props
   const { t } = useTranslation()
-  const shownAtRef = useRef(performance.now())
+  const isJustShown = useIsJustShown(GRACE_TIME)
   const ignoreEarlyTap = (event: MouseEvent) => {
-    if (performance.now() - shownAtRef.current > GRACE_TIME) return
+    if (!isJustShown()) return
     event.preventDefault()
     event.stopPropagation()
   }

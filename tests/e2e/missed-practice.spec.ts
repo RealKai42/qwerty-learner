@@ -191,24 +191,26 @@ for (const [kind, dictId] of [
     await giveWords(page, dictId)
     await page.goto('/')
     await start(page)
-    // The key comes 100 milliseconds after the results for the page, also when a busy computer sends it much later.
+    // A slow computer needs a moment to draw the results. The key comes 50 milliseconds after they are on the screen.
     await page.evaluate(() => {
-      const { now } = Date
       const observer = new MutationObserver(() => {
         if (!document.querySelector('section[aria-label="练习结果"]')) return
         observer.disconnect()
-        const time = now() + 100
-        Date.now = () => time
-        Object.assign(window, { __goOn: () => (Date.now = now) })
+        const start = performance.now()
+        while (performance.now() - start < 700);
+        const press = () => {
+          document.body.dispatchEvent(new KeyboardEvent('keydown', { key: 'r', code: 'KeyR', bubbles: true, cancelable: true }))
+          document.body.dispatchEvent(new KeyboardEvent('keyup', { key: 'r', code: 'KeyR', bubbles: true }))
+          document.body.dataset.hasPressed = 'true'
+        }
+        requestAnimationFrame(() => requestAnimationFrame(() => window.setTimeout(press, 50)))
       })
       observer.observe(document.body, { childList: true, subtree: true })
     })
     await typeChapter(page, ['kettle'])
-    await page.keyboard.press('r')
-    await page.waitForTimeout(300)
-    await expect(result(page)).toBeVisible()
-    await page.evaluate(() => (window as Window & { __goOn?: () => void }).__goOn?.())
+    await expect(page.locator('body')).toHaveAttribute('data-has-pressed', 'true')
     await page.waitForTimeout(700)
+    await expect(result(page)).toBeVisible()
     await page.keyboard.down('r')
     await expect(result(page)).toBeHidden()
     expect(await readHiddenWord(page)).toBe('kettle')
