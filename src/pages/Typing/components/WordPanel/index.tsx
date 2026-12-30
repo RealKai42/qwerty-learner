@@ -43,7 +43,7 @@ import { useTranslation } from 'react-i18next'
 
 /** The same height for a short and a long sentence, as far as the window has the room, so that the keyboard stays where it is. */
 const ABOVE_KEYBOARD =
-  'group/keyboard flex w-full flex-col items-center justify-center min-h-[min(22rem,100vh-476px-var(--more-rows))] [@media(max-height:740px)]:min-h-[min(22rem,100vh-428px-var(--more-rows))]'
+  'group/keyboard flex w-full flex-col items-center justify-center min-h-[min(22rem,100vh-502px-var(--more-rows)*42px)] [@media(max-height:800px)]:min-h-[min(22rem,100vh-476px-var(--more-rows)*38px)] [@media(max-height:740px)]:min-h-[min(22rem,100vh-428px-var(--more-rows)*32px)]'
 
 type WordPanelProps = {
   /** How many words of the chapter are left out, because the user knows them. */
@@ -197,7 +197,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
         <div
           data-keyboard={hasKeyboard || undefined}
           className={hasKeyboard ? ABOVE_KEYBOARD : 'contents'}
-          style={{ '--more-rows': isFullKeyboard ? '38px' : '0px' } as CSSProperties}
+          style={{ '--more-rows': isFullKeyboard ? 1 : 0 } as CSSProperties}
         >
           {isWaitingForKeyboard && <KeyboardNotice onBrowse={canBrowse ? start : undefined} />}
           {currentWord && (
@@ -248,7 +248,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
           />
         )}
       </div>
-      <div className="flex h-12 shrink-0 items-start justify-center gap-3">
+      <div className={`flex h-12 shrink-0 items-start justify-center gap-3 ${hasKeyboard ? '[@media(max-height:740px)]:pt-2' : ''}`}>
         {isShowSkip && (
           <Button type="button" variant="outline" onClick={() => dispatch({ type: TypingStateActionType.SKIP_WORD })}>
             {t('practice.skip')}

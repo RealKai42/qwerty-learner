@@ -49,6 +49,7 @@ export default function MoreMenu() {
   const [isOpenDarkMode, setIsOpenDarkMode] = useAtom(isOpenDarkModeAtom)
   const [isAutoReview, setIsAutoReview] = useAtom(isAutoReviewAtom)
   const [isShowFingers, setIsShowFingers] = useAtom(isShowFingersAtom)
+  // Sentences and texts have this menu too, but not the keyboard.
   const canShowFingers = useAtomValue(canShowFingersAtom)
   const canAutoReview = useAtomValue(canAutoReviewAtom)
   const isInReview = useAtomValue(chapterReviewAtom) !== null
@@ -100,8 +101,15 @@ export default function MoreMenu() {
             onChange={(isOpen) => setHintSoundsConfig((old) => ({ ...old, isOpen }))}
           />
           <ToggleItem label={t('header.darkMode')} icon={IconMoon} checked={isOpenDarkMode} onChange={setIsOpenDarkMode} />
-          {canShowFingers && (
-            <ToggleItem label={t('fingerKeyboard.title')} icon={IconKeyboardShow} checked={isShowFingers} onChange={setIsShowFingers} />
+          {dispatch && canShowFingers && (
+            <ToggleItem
+              // The keyboard does not fit in a narrower window.
+              className="max-[560px]:hidden"
+              label={t('fingerKeyboard.title')}
+              icon={IconKeyboardShow}
+              checked={isShowFingers}
+              onChange={setIsShowFingers}
+            />
           )}
           <MenuSeparator />
           <MenuItem onSelect={() => navigate('/known-words', { state: nextPageState })}>

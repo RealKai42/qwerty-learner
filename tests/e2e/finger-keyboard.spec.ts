@@ -135,6 +135,9 @@ test('Korean keeps its own keyboard, without a second switch', async ({ page }) 
 })
 
 for (const [width, height] of [
+  [1280, 845],
+  [1280, 820],
+  [1280, 801],
   [1280, 800],
   [1366, 650],
   [1280, 600],
@@ -143,6 +146,8 @@ for (const [width, height] of [
     await page.setViewportSize({ width, height })
     await open(page, ['cancel', 'be'])
     await expect(page.getByText('正确率')).toBeInViewport({ ratio: 1 })
+    await expect(page.locator('footer')).toBeInViewport({ ratio: 0.9 })
+    if (height > 740) await expect(page.getByTestId('example')).toBeVisible()
     const box = async () => (await keyboard(page).boundingBox()) as { x: number; y: number; width: number; height: number }
     const before = await box()
     for (let i = 0; i < 4; i++) {
@@ -158,3 +163,24 @@ for (const [width, height] of [
     if (y < word.y) expect(y + tipHeight).toBeLessThanOrEqual(word.y + 8)
   })
 }
+
+test('with the numbers, the keyboard fits too', async ({ page }) => {
+  await open(page, ['f(1)', 'be'])
+  for (const [width, height] of [
+    [1280, 845],
+    [1280, 801],
+    [1280, 741],
+    [620, 800],
+  ]) {
+    await page.setViewportSize({ width, height })
+    await expect(keyboard(page)).toBeInViewport({ ratio: 1 })
+    await expect(page.locator('footer')).toBeInViewport({ ratio: 0.9 })
+  }
+})
+
+test('the menu of the sentences does not offer it', async ({ page }) => {
+  await page.goto('/sentences')
+  await page.getByRole('button', { name: '更多' }).click()
+  await expect(page.getByRole('menuitemcheckbox', { name: '深色模式' })).toBeVisible()
+  await expect(page.getByRole('menuitemcheckbox', { name: '键盘提示' })).toHaveCount(0)
+})

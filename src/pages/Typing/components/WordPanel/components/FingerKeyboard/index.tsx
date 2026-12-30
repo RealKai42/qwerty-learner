@@ -55,8 +55,8 @@ function FingerKeyboard({ nextChar, note, isFull }: FingerKeyboardProps) {
       aria-hidden="true"
       data-testid="finger-keyboard"
       // It does not fit in a window as narrow as that of a phone.
-      className={`flex flex-col gap-1.5 text-[13px] select-none [--key:42px] [@media(max-height:740px)]:gap-1 [@media(max-height:740px)]:[--key:36px] ${
-        isFull ? 'max-[720px]:hidden' : 'max-[560px]:hidden'
+      className={`flex flex-col gap-1.5 text-[13px] select-none [--key:42px] max-[560px]:hidden [@media(max-height:740px)]:gap-1 [@media(max-height:740px)]:[--key:36px] ${
+        isFull ? 'max-[720px]:[--key:36px]' : ''
       }`}
       style={keys(isFull ? 14.5 : 10.75)}
     >

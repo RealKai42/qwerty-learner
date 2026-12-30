@@ -1016,7 +1016,7 @@ export default function WordComponent({
     const letter = wordState.displayWord[at]
     if (letter === undefined || wordState.isFinished || !isLetterGiven(at)) return undefined
     if (letter === EXPLICIT_SPACE) return ' '
-    if (currentLanguage !== 'ko') return getCharToPress(letter, wordState.openKeys.typed.length, isIgnoreCase)
+    if (isShowingFingers) return getCharToPress(letter, wordState.openKeys.typed.length, isIgnoreCase)
     const letters = splitHangul(letter)
     const next = letters[keysToPass > 0 ? letters.length - keysToPass : wordState.openKeys.typed.length]
     return keyOfHangul(next ?? '') ?? letter.toLowerCase()
@@ -1131,7 +1131,7 @@ export default function WordComponent({
         // Placed below the translation by the word panel, so that the word does not move. In a low window, the keyboard is there.
         <p
           role="status"
-          className="absolute top-full left-1/2 mt-3 w-max max-w-[calc(100vw-4rem)] -translate-x-1/2 text-center text-sm text-muted-foreground [@media(max-height:800px)]:group-data-keyboard/keyboard:-top-3 [@media(max-height:800px)]:group-data-keyboard/keyboard:mt-0"
+          className="absolute top-full left-1/2 mt-3 w-max max-w-[calc(100vw-4rem)] -translate-x-1/2 text-center text-sm text-muted-foreground [@media(max-height:800px)]:group-data-keyboard/keyboard:top-auto [@media(max-height:800px)]:group-data-keyboard/keyboard:bottom-[calc(100%-8px)] [@media(max-height:800px)]:group-data-keyboard/keyboard:max-xl:max-w-85"
         >
           {hint}
         </p>
