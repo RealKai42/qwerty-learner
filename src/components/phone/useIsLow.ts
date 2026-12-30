@@ -19,5 +19,5 @@ export const useIsTight = createHook('(orientation: landscape) and (max-height: 
 /** Whether not even the word has room above the keys. */
 export const useIsTooLow = createHook('(orientation: landscape) and (max-height: 299px)')
 
-/** Whether a sheet has room for its buttons only, as on a small phone with the bars of the browser. */
+/** Whether a sheet or a dialog has room for its buttons only, as on a small phone with the bars of the browser. */
 export const useIsShort = createHook('(max-height: 560px)')
