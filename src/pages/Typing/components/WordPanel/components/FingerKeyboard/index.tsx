@@ -1,4 +1,4 @@
-import { HEIGHT as USUAL_HEIGHT, KEY, NEXT_KEY, SPACE_HEIGHT } from '../LetterKeyboard/keys'
+import { KEY, NEXT_KEY, SPACE_HEIGHT, HEIGHT as USUAL_HEIGHT } from '../LetterKeyboard/keys'
 import { ALL_ROWS, LETTER_ROWS, THUMB, findKey } from '@/utils/fingers'
 import { memo } from 'react'
 import { useTranslation } from 'react-i18next'

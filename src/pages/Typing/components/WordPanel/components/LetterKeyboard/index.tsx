@@ -1,4 +1,4 @@
-import { HEIGHT as USUAL_HEIGHT, KEY as KEY_SHAPE, NEXT_KEY, SPACE_HEIGHT } from './keys'
+import { KEY as KEY_SHAPE, NEXT_KEY, SPACE_HEIGHT, HEIGHT as USUAL_HEIGHT } from './keys'
 import { Button } from '@/components/ui/button'
 import { isShowKeyboardAtom } from '@/store'
 import { HANGUL_KEYS } from '@/utils/hangul'
