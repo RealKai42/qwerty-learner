@@ -49,7 +49,7 @@ const PhoneSound = forwardRef<PhoneSoundRef, PhoneSoundProps>(
     useImperativeHandle(ref, () => ({ play, playAgain, isPlaying: () => isPlaying, isLoaded }), [play, playAgain, isPlaying, isLoaded])
     useEffect(() => onFailedChange(hasFailed), [hasFailed, onFailedChange])
 
-    /** The user has asked for the sound, and another one may take its place before it plays. */
+    /** The user has asked for the sound. Another one may take its place before it plays. */
     const isWaitingRef = useRef(false)
     useEffect(() => stop, [word, stop])
     useEffect(
@@ -59,10 +59,7 @@ const PhoneSound = forwardRef<PhoneSoundRef, PhoneSoundProps>(
       [word],
     )
     useEffect(() => {
-      if (!isReady) return
-      const isWaiting = isWaitingRef.current
-      isWaitingRef.current = false
-      if (canAutoPlay || isWaiting) playUnlessPlaying()
+      if (isReady && (canAutoPlay || isWaitingRef.current)) playUnlessPlaying()
     }, [isReady, canAutoPlay, playUnlessPlaying])
     useEffect(() => {
       if (isPlaying || hasFailed) isWaitingRef.current = false

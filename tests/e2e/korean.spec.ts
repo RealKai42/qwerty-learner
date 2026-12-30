@@ -194,6 +194,25 @@ for (const [width, height] of [
   })
 }
 
+for (const height of [720, 768, 800])
+  test(`an example sentence has room beside the keyboard in a window of ${height}`, async ({ page }) => {
+    await page.setViewportSize({ width: 1366, height })
+    await page.addInitScript(() => localStorage.setItem('isShowExample', 'false'))
+    await open(page, false, [{ name: '우체국', trans: ['名. 邮政局'] }, ...WORDS])
+    await expect(keyboard(page)).toBeVisible()
+    const bottom = await page
+      .getByText('名. 邮政局')
+      .first()
+      .evaluate((meaning) => {
+        // As high as a sentence with its translation.
+        const sentence = document.createElement('div')
+        sentence.style.height = '86px'
+        meaning.after(sentence)
+        return document.querySelector('footer')?.getBoundingClientRect().bottom
+      })
+    expect(bottom).toBeLessThanOrEqual(height)
+  })
+
 test('on a phone, the keys have the Korean letters and show the next one', async ({ browser }) => {
   const context = await browser.newContext({ ...phone, locale: 'zh-CN' })
   const page = await context.newPage()

@@ -193,7 +193,8 @@ test('a word that the voice is reading becomes quiet when another one is asked f
   await expect.poll(() => isMoving(1)).toBe(true)
   await icons.nth(1).click()
   await icons.nth(2).click()
-  expect(await isMoving(2)).toBe(true)
+  // The voice begins once neither the service nor this site has turned out to have the word.
+  await expect.poll(() => isMoving(2)).toBe(true)
   expect(await isMoving(1)).toBe(false)
   await expect.poll(() => isMoving(2)).toBe(false)
 })
@@ -316,6 +317,23 @@ test('a word that the service fails to send for once is asked for again', async 
   canSend = true
   await sound.click()
   await expect.poll(() => played(page)).toEqual(['die Lampe'])
+})
+
+test('a word of the list is read when its sounds are slow to fail, for all who ask', async ({ page }) => {
+  await useVoices(page, 'de-DE')
+  await page.route('**/sounds/de/*', async (route) => {
+    await new Promise((resolve) => setTimeout(resolve, 1200))
+    await route.fulfill({ status: 404 })
+  })
+  await open(page)
+  await page.keyboard.type('g')
+  await page
+    .getByRole('button', { name: /词表|单词列表/ })
+    .first()
+    .click()
+  // The practice is asking for this word too.
+  await page.getByRole('dialog').getByRole('button', { name: /发音$/ }).nth(1).click()
+  await expect.poll(() => spoken(page)).toContain('de-DE Straße')
 })
 
 test('after one failed request, the service reads the word and no voice does', async ({ page }) => {
