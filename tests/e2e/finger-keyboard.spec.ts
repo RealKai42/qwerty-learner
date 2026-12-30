@@ -300,16 +300,21 @@ test('with the numbers, the keyboard fits too', async ({ page }) => {
 for (const [language, words, writing] of [
   ['french', ["l'œil", 'été']],
   ['japanese', ['anohito', 'watashi'], 'あの 人(ひと)'],
+  ['korean', ['한국', '나']],
 ] as const) {
   test(`${language}: everything is in view in the low window of a small laptop, without scrolling`, async ({ page }) => {
     await page.setViewportSize({ width: 1366, height: 600 })
     await openLanguage(page, language, [...words], {}, writing)
-    await expect(keyboard(page)).toBeInViewport({ ratio: 1 })
+    const shownKeyboard = language === 'korean' ? page.getByTestId('letter-keyboard') : keyboard(page)
+    await expect(shownKeyboard).toBeInViewport({ ratio: 1 })
+    // Two signs stand on a Korean key, one above the other.
+    const key = (await shownKeyboard.locator('[data-next]').boundingBox()) as { height: number }
+    expect(key.height).toBe(language === 'korean' ? 28 : 24)
     await expect(page.getByText('正确率')).toBeInViewport({ ratio: 1 })
     await expect(page.locator('footer')).toBeInViewport({ ratio: 1 })
     expect(await page.evaluate(() => document.documentElement.scrollHeight - window.innerHeight)).toBeLessThanOrEqual(0)
     const word = (await page.locator('.tooltip-info').boundingBox()) as { y: number; height: number }
-    const keys = (await keyboard(page).boundingBox()) as { y: number }
+    const keys = (await shownKeyboard.boundingBox()) as { y: number }
     expect(word.y).toBeGreaterThan(100)
     expect(word.y + word.height).toBeLessThan(keys.y)
   })

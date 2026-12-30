@@ -1,4 +1,4 @@
-import { HEIGHT, KEY as KEY_SHAPE, NEXT_KEY, SPACE_HEIGHT } from './keys'
+import { HEIGHT as USUAL_HEIGHT, KEY as KEY_SHAPE, NEXT_KEY, SPACE_HEIGHT } from './keys'
 import { Button } from '@/components/ui/button'
 import { isShowKeyboardAtom } from '@/store'
 import { HANGUL_KEYS } from '@/utils/hangul'
@@ -9,6 +9,7 @@ import IconKeyboard from '~icons/tabler/keyboard'
 
 const ROWS = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm']
 const KEY = `relative w-9 text-[15px] [@media(max-height:740px)]:w-7 [@media(max-height:740px)]:text-sm ${KEY_SHAPE}`
+const HEIGHT = `${USUAL_HEIGHT} [@media(max-height:680px)]:h-7!`
 const OTHER_KEY = 'key-cap text-secondary-foreground'
 
 type LetterKeyboardProps = {

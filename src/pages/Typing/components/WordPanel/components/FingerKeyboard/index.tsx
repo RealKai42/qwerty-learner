@@ -1,8 +1,9 @@
-import { HEIGHT, KEY, NEXT_KEY, SPACE_HEIGHT } from '../LetterKeyboard/keys'
+import { HEIGHT as USUAL_HEIGHT, KEY, NEXT_KEY, SPACE_HEIGHT } from '../LetterKeyboard/keys'
 import { ALL_ROWS, LETTER_ROWS, THUMB, findKey } from '@/utils/fingers'
 import { memo } from 'react'
 import { useTranslation } from 'react-i18next'
 
+const HEIGHT = `${USUAL_HEIGHT} [@media(max-height:680px)]:h-6!`
 const OTHER_KEY = 'key-cap text-muted-foreground'
 const HOME_KEY = 'bg-brand-soft text-brand shadow-[inset_0_0_0_1px_var(--brand-line)]'
 /** How far a row starts from the one with Q, in keys. */
