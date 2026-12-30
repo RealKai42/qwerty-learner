@@ -10169,7 +10169,7 @@ const italianDicts: DictionaryResource[] = [
   },
   {
     id: 'italian-b2',
-    name: '意大利语 B2',
+    name: '意大利语 B2 词汇',
     description: '接在 B1 后面的词：议论文和新闻里的名词、动词、形容词，还有连接词和固定说法，每个词都有例句',
     category: '意大利语学习',
     tags: ['考试'],
