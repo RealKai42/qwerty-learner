@@ -36,6 +36,7 @@ test('switches the category', async ({ page }) => {
 
   await chooseRadio(page, '日语')
   await expect(page.getByRole('button', { name: /^日语常见词/ }).first()).toBeVisible()
+  await chooseRadio(page, '英语')
   await chooseRadio(page, '编程')
   await expect(page.getByRole('button', { name: /^程序员常用词/ })).toBeVisible()
 })

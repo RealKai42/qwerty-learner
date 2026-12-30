@@ -185,10 +185,10 @@ test.describe('on a phone', () => {
     await openMenu(page)
     await page.getByRole('button', { name: '更新日志' }).click()
     await expect(page).toHaveURL(/\/changelog\/$/)
-    // What a finger presses is large enough.
+    // What a finger presses is at least 44 pixels high. Firefox may say a tiny fraction less.
     for (const target of await page.locator('.ticks button, summary').all()) {
       const box = await target.boundingBox()
-      if (box) expect(box.height).toBeGreaterThanOrEqual(44)
+      if (box) expect(box.height).toBeGreaterThanOrEqual(43.5)
     }
   })
 })

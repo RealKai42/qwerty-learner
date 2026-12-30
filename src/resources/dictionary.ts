@@ -9944,7 +9944,7 @@ const germanExam: DictionaryResource[] = [
     id: 'en2german',
     name: '英语 德译',
     description: '英语词汇，德语翻译',
-    category: '德语学习',
+    category: '英语学习',
     tags: ['基础'],
     url: '/dicts/en2german.json',
     length: 5025,

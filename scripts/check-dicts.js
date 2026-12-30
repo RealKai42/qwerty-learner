@@ -650,6 +650,7 @@ const checkShelfText = (text) => {
   if (text && /[\u4e00-\u9fff]/.test(text) && !shelfTexts[text.replace(/\d+/g, '{n}')]) errors.push(`shelves: no English text for ${text}`)
 }
 const shelvedIds = new Set()
+shelves.dictionaryLanguages.forEach(({ name }) => checkShelfText(name))
 shelves.dictionaryTabs.forEach((tab) => {
   checkShelfText(tab.name)
   tab.shelves.forEach((shelf) => {
