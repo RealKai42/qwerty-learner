@@ -114,6 +114,31 @@ test('each chapter goes on where it was left, with its counts, and its records a
   await expect.poll(() => readWord(page)).toBe('cancel')
 })
 
+test('a practice that goes on in another chapter is never shown as paused there', async ({ page }) => {
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/^按任意键/)).toBeHidden()
+  await page.locator('header').getByRole('button', { name: '第 1 章' }).click()
+  // Every state that the page is drawn in, from the open list on.
+  await page.evaluate(() => {
+    const states: string[] = []
+    Object.assign(window, { __states: states })
+    const look = () => {
+      const chapter = /第 \d+ 章/.exec(document.querySelector('header')?.textContent ?? '')?.[0]
+      const state = `${chapter} ${document.body.innerText.includes('按任意键') ? 'paused' : 'going on'}`
+      if (states[states.length - 1] !== state) states.push(state)
+      requestAnimationFrame(look)
+    }
+    look()
+  })
+  await page.getByRole('option', { name: '第 2 章', exact: true }).click()
+  await expect(page.locator('header').getByRole('button', { name: '第 2 章' })).toBeVisible()
+  await page.waitForTimeout(500)
+  const states = await page.evaluate(() => (window as Window & { __states?: string[] }).__states)
+  expect(states).toEqual(['第 1 章 paused', '第 2 章 going on'])
+})
+
 test('a word with a mistake that is left for another chapter is not counted there', async ({ page }) => {
   await page.goto('/')
   await start(page)
