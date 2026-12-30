@@ -1235,8 +1235,8 @@ test('an empty phone goes on where the computer has stopped, and does not show t
 
   await page.getByRole('button', { name: '返回练习' }).click()
   await expect(page.getByRole('button', { name: /第 82 章/ })).toBeVisible()
-  // A new visit. The fixture sets the chapter back.
-  await page.goto('/')
+  // A new visit. The fixture sets the chapter back. Firefox often never says that the page has loaded, see practice-list.spec.ts.
+  await page.goto('/', { waitUntil: 'domcontentloaded' })
   await expect.poll(() => readPhoneWord(page)).toBe('cancel')
 })
 
