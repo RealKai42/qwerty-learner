@@ -1,5 +1,5 @@
 [
-  { "name": "altzone", "trans": ["time 模块：夏令时期间本地时间比世界时慢多少秒，东部地区为负数"] },
+  { "name": "altzone", "trans": ["time 模块：夏令时期间本地时间比世界时慢多少秒，世界时以东的地区为负数"] },
   { "name": "asctime()", "trans": ["time 模块：把时间元组转换成英文文字，如 Thu Jan  1 00:00:00 1970"] },
   { "name": "perf_counter()", "trans": ["time 模块：返回高精度的计时秒数，两次相减得到用时"] },
   { "name": "ctime()", "trans": ["time 模块：把时间戳转换成本地时间的英文文字，不带参数时用现在"] },

@@ -65,7 +65,7 @@
   { "name": "throw", "trans": ["抛出异常"] },
   { "name": "true", "trans": ["布尔值：真"] },
   { "name": "try", "trans": ["放可能出现异常的代码"] },
-  { "name": "typeof", "trans": ["得到某个类型的 Type 对象，参数是类型名"] },
+  { "name": "typeof", "trans": ["得到某个类型的类型信息对象，参数是类型名"] },
   { "name": "uint", "trans": ["32 位无符号整数"] },
   { "name": "ulong", "trans": ["64 位无符号整数"] },
   { "name": "unchecked", "trans": ["不检查整数运算的溢出，直接截断"] },

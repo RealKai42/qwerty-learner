@@ -41887,7 +41887,7 @@
       ],
       [
         "new HashMap<>(100)",
-        "75 对就扩容"
+        "放不下 100 对"
       ]
     ],
     "k": "diff",
@@ -44212,6 +44212,16 @@
   "javeArrayList\ttoArray()": {
     "text": "String[] arr = list.toArray(new String[0]);",
     "zh": "把字符串列表转换为 String 数组",
+    "c": [
+      [
+        "list.toArray()",
+        "转对象数组"
+      ],
+      [
+        "toArray(String[]::new)",
+        "Java 11 写法"
+      ]
+    ],
     "k": "use",
     "m": "无参版返回Object[]，不能强转String[]"
   },
@@ -76774,7 +76784,7 @@
     "m": "未定义__str__时str()也用它"
   },
   "python-class\t__setattr__(self, name, value)": {
-    "text": "def __setattr__(self, name, attr): super().__setattr__(name, attr)",
+    "text": "def __setattr__(self, name, value): super().__setattr__(name, value)",
     "zh": "拦截属性赋值，再交给父类实际保存",
     "c": [
       [

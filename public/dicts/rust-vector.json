@@ -26,7 +26,7 @@
   { "name": "Vec::binary_search()", "trans": ["在排好序的数组里折半查找，找到返回 Ok(位置)"] },
   { "name": "Vec::dedup()", "trans": ["去掉相邻的重复元素，先排序才能去掉全部重复"] },
   { "name": "Vec::dedup_by()", "trans": ["用自定义的函数判断相邻元素是否重复，去掉重复的"] },
-  { "name": "Vec::into_boxed_slice()", "trans": ["转换成固定长度的 Box<[T]>，去掉多余的容量"] },
+  { "name": "Vec::into_boxed_slice()", "trans": ["转换成堆上固定长度的切片，去掉多余的容量"] },
   { "name": "Vec::from()", "trans": ["由数组、切片等转换成动态数组"] },
   { "name": "Vec::last()", "trans": ["返回最后一个元素的引用，为空时返回 None"] },
   { "name": "Vec::iter()", "trans": ["返回迭代器，依次借出每个元素的引用"] },
