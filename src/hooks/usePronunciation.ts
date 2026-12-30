@@ -3,7 +3,7 @@ import { pronunciationConfigAtom, pronunciationIsOpenAtom } from '@/store'
 import type { PronunciationType } from '@/typings'
 import { toEnglishAccent } from '@/utils/englishAccent'
 import { kanaReading } from '@/utils/kana'
-import { SITE_SOUND_LANGUAGES, toSoundFile, toSpoken } from '@/utils/spokenWord'
+import { SITE_SOUND_LANGUAGES, toSoundFile, toSpoken, toTwin } from '@/utils/spokenWord'
 import { hasVoice, speakText, stopSpeaking, unlockVoice } from '@/utils/systemVoice'
 import { Howl } from 'howler'
 import { useAtomValue } from 'jotai'
@@ -116,8 +116,16 @@ const missingSounds = new Set<string>()
 /** `replaced` is the sound of Youdao, for a word that this site may have a sound of too. */
 type Sounds = { src: string; fallback: string; replaced?: string }
 
+/** The sound of this site for a word whose letters can be read in two ways, or nothing for other words. */
+export function getTwinSoundSrc(type: PronunciationType, notation?: string): string {
+  const twin = toTwin(type, notation)
+  return twin ? `${import.meta.env.BASE_URL}sounds/${type}/${toSoundFile(twin)}` : ''
+}
+
 /** The sound to begin with, and the one to try when Youdao does not have it. */
 function chooseSounds(word: string, type: PronunciationType, notation?: string): Sounds {
+  const twin = getTwinSoundSrc(type, notation)
+  if (twin) return { src: twin, fallback: '' }
   const src = generateWordSoundSrc(word, type, notation)
   if (type && SITE_SOUND_LANGUAGES.has(type) && src) {
     const own = `${import.meta.env.BASE_URL}sounds/${type}/${toSoundFile(toSpoken(word, type))}`

@@ -132,6 +132,18 @@ test('a word that the service does not have is read by the sound of this site', 
   await expect.poll(() => page.evaluate(() => (window as Window & { __own?: string[] }).__own?.[0])).toBe('_ud_u6_u8.mp3')
 })
 
+test('a word that could be read in two ways is read by the sound of this site alone', async ({ page }) => {
+  const asked: string[] = []
+  page.on('request', (request) => {
+    const url = decodeURIComponent(request.url())
+    if (url.includes('dictvoice') || url.includes('/sounds/ru/')) asked.push(url)
+  })
+  await page.route('https://dict.youdao.com/**', (route) => route.fulfill({ status: 500 }))
+  await open(page, false, WORDS.slice(0, 1))
+  await expect.poll(() => asked.some((url) => url.endsWith('/sounds/ru/_tz_ts_u4_u6_ld_u2.mp3'))).toBe(true)
+  expect(asked.filter((url) => url.includes('замок'))).toEqual([])
+})
+
 test('the sentence of a word shows it in the form that it has there, and dictation takes it out', async ({ page }) => {
   const words = [{ name: 'аптека', notation: 'апте́ка' }].map((word) => ({ ...word, trans: ['名. 药店'] }))
   await open(page, false, words)

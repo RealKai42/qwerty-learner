@@ -1821,7 +1821,7 @@ export const dictionaryTabs: DictionaryTab[] = [
         items: ['russian-chuzhong', 'russian-gaozhong', 'russian-daxue-3'],
       },
       { name: '考试', items: ['russian-a1', 'russian-a2', 'russian-b1'] },
-      { name: '常用词和用法', items: ['russian-verbs-aspect', 'russian-cases', 'russian-upper', 'russian-idioms'] },
+      { name: '常用词和用法', items: ['russian-verbs-aspect', 'russian-cases', 'russian-forms', 'russian-upper', 'russian-idioms'] },
       {
         name: '生活和工作',
         items: [

@@ -50,3 +50,21 @@ export const SITE_SOUND_LANGUAGES: ReadonlySet<PronunciationType> = new Set<Pron
  * an accent have their code in the name: "der Tisch" is der_w_2cisch.
  */
 export const toSoundFile = (spoken: string) => `${spoken.replace(/[^a-z0-9]/g, (char) => `_${char.charCodeAt(0).toString(36)}`)}.mp3`
+
+/**
+ * Russian words with a twin that has the same letters and another stress, as замо́к (a lock) and за́мок (a castle). Youdao
+ * can not be told which one to read, so this site has the right one, in a file with the name of the stressed spelling.
+ */
+const RUSSIAN_TWINS: ReadonlySet<string> = new Set(
+  `
+  замо́к мука́ виски́ бело́к хло́пок пропа́сть вина́ вести́ вы́резать наре́зать посы́пать рассы́пать засыпа́ть
+  жарко́е характе́рный кру́жка ло́жа мокро́та по́лис и́скра жи́ла уха́ бло́хи весы́ до́ма здо́рово круго́м
+  сово́к о́стро пода́ть ко́ротко плачу́ стою́ е́ду мо́ю се́ла города́ учителя́ профессора́ доктора́ поезда́
+  паспорта́ адреса́ дома́ острова́ берега́ леса́ голоса́ номера́ повара́ цвета́ глаза́ господа́ яи́ц ви́лок
+  ка́пель досо́к ма́тери бога́че сорока́ откро́ю пла́чет деньга́ми стате́й учителе́й приму́
+  `.match(/\S+/g),
+)
+
+/** The spelling that says which one of two words is read, or nothing when there is only one. */
+export const toTwin = (type: PronunciationType, notation?: string) =>
+  type === 'ru' && notation !== undefined && RUSSIAN_TWINS.has(notation) ? notation : undefined

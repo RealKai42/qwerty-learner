@@ -10553,7 +10553,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'goethe-a1',
     name: '歌德 A1',
-    description: '德语 A1 考试要求的词，中文释义，按主题排列',
+    description: '德语 A1 考试要求的词，按主题排列',
     category: '德语学习',
     tags: ['歌德考试'],
     url: '/dicts/GoetheA1.json',
@@ -10564,7 +10564,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'goethe-a2',
     name: '歌德 A2',
-    description: '德语 A2 考试比 A1 多要求的词，中文释义，按主题排列',
+    description: '德语 A2 考试比 A1 多要求的词，按主题排列',
     category: '德语学习',
     tags: ['歌德考试'],
     url: '/dicts/GoetheA2.json',
@@ -10575,7 +10575,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'goethe-b1',
     name: '歌德 B1',
-    description: '德语 B1 考试比 A1、A2 多要求的词，中文释义，每个词有例句',
+    description: '德语 B1 考试比 A1、A2 多要求的词',
     category: '德语学习',
     tags: ['歌德考试'],
     url: '/dicts/GoetheB1.json',
@@ -10586,7 +10586,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-b2',
     name: '德语 B2 进阶词',
-    description: 'B1 考试词表以外、B2 阶段常用的词，中文释义，每个词有例句',
+    description: 'B1 考试词表以外、B2 阶段常用的词',
     category: '德语学习',
     tags: ['B2'],
     url: '/dicts/German_B2.json',
@@ -10597,7 +10597,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-academic',
     name: '学术德语和德福词汇',
-    description: '上课、看图表、写论文和参加德福考试用的词，中文释义，每个词有例句',
+    description: '上课、看图表、写论文和参加德福考试用的词',
     category: '德语学习',
     tags: ['德福'],
     url: '/dicts/German_Academic.json',
@@ -10608,7 +10608,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-irregular-verbs',
     name: '德语不规则动词',
-    description: '动词原形、过去式和第二分词一起打，中文释义，每个词有例句',
+    description: '动词原形、过去式和第二分词一起打',
     category: '德语学习',
     tags: ['动词变化'],
     url: '/dicts/German_IrregularVerbs.json',
@@ -10619,7 +10619,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-verb-prepositions',
     name: '德语动词加介词',
-    description: '动词和它固定搭配的介词，注明支配第几格，中文释义，每个词有例句',
+    description: '动词和它固定搭配的介词，注明支配第几格',
     category: '德语学习',
     tags: ['介词搭配'],
     url: '/dicts/German_VerbPrepositions.json',
@@ -10630,7 +10630,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-adjective-noun-prepositions',
     name: '德语形容词、名词加介词',
-    description: '形容词、名词和固定搭配的介词，注明支配第几格，中文释义，每个词有例句',
+    description: '形容词、名词和固定搭配的介词，注明支配第几格',
     category: '德语学习',
     tags: ['介词搭配'],
     url: '/dicts/German_AdjectiveNounPrepositions.json',
@@ -10641,7 +10641,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-noun-verb-phrases',
     name: '德语功能动词词组',
-    description: '名词加动词的固定说法，书面语和考试常见，每个词有例句',
+    description: '名词加动词的固定说法，书面语和考试常见',
     category: '德语学习',
     tags: ['词组'],
     url: '/dicts/German_NounVerbPhrases.json',
@@ -10652,7 +10652,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-verb-families',
     name: '德语同根动词',
-    description: '多数是学过的动词，练分清只差前缀的一组词，每个词有例句',
+    description: '多数是学过的动词，练分清只差前缀的一组词',
     category: '德语学习',
     tags: ['易混词'],
     url: '/dicts/German_VerbFamilies.json',
@@ -10663,7 +10663,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-idioms',
     name: '德语常用惯用语',
-    description: '日常说话常用的惯用语，中文释义，每个词有例句',
+    description: '日常说话常用的惯用语',
     category: '德语学习',
     tags: ['惯用语'],
     url: '/dicts/German_Idioms.json',
@@ -10674,7 +10674,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-office-visits',
     name: '在德国办事',
-    description: '登记住址、签证、租房、开户、保险和报税时遇到的词，中文释义，每个词有例句',
+    description: '登记住址、签证、租房、开户、保险和报税时遇到的词',
     category: '德语学习',
     tags: ['生活'],
     url: '/dicts/German_OfficeVisits.json',
@@ -10685,7 +10685,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-doctor',
     name: '在德国看病和买药',
-    description: '预约、描述症状、检查、拿药和报销用的词，中文释义，每个词有例句',
+    description: '预约、描述症状、检查、拿药和报销用的词',
     category: '德语学习',
     tags: ['生活'],
     url: '/dicts/German_Doctor.json',
@@ -10696,7 +10696,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-food',
     name: '德国超市、厨房和点餐',
-    description: '买菜、看标签、做饭和下馆子用的词，中文释义，每个词有例句',
+    description: '买菜、看标签、做饭和下馆子用的词',
     category: '德语学习',
     tags: ['生活'],
     url: '/dicts/German_Food.json',
@@ -10707,7 +10707,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-driving',
     name: '德国驾照和开车',
-    description: '学车、考理论、路上标志、修车和事故用的词，中文释义，每个词有例句',
+    description: '学车、考理论、路上标志、修车和事故用的词',
     category: '德语学习',
     tags: ['驾照'],
     url: '/dicts/German_Driving.json',
@@ -10718,7 +10718,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-work',
     name: '德语求职和办公室',
-    description: '求职、面试、合同、开会和写邮件用的词，中文释义，每个词有例句',
+    description: '求职、面试、合同、开会和写邮件用的词',
     category: '德语学习',
     tags: ['工作'],
     url: '/dicts/German_Work.json',
@@ -10729,7 +10729,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-nursing',
     name: '护理德语',
-    description: '病房护理、量体征、用药和交接班用的词，中文释义，每个词有例句',
+    description: '病房护理、量体征、用药和交接班用的词',
     category: '德语学习',
     tags: ['行业'],
     url: '/dicts/German_Nursing.json',
@@ -10740,7 +10740,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-engineering',
     name: '机械、汽车和电气德语',
-    description: '机械制造、汽车、电气和工厂里的词，中文释义，每个词有例句',
+    description: '机械制造、汽车、电气和工厂里的词',
     category: '德语学习',
     tags: ['行业'],
     url: '/dicts/German_Engineering.json',
@@ -10751,7 +10751,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-business',
     name: '经济和外贸德语',
-    description: '经济新闻、公司、财务、合同和外贸用的词，中文释义，每个词有例句',
+    description: '经济新闻、公司、财务、合同和外贸用的词',
     category: '德语学习',
     tags: ['行业'],
     url: '/dicts/German_Business.json',
@@ -10762,7 +10762,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-studienkolleg',
     name: '德国预科（数理化和经济）',
-    description: '预科数学、物理、化学、信息和经济课上的词，中文释义，每个词有例句',
+    description: '预科数学、物理、化学、信息和经济课上的词',
     category: '德语学习',
     tags: ['预科'],
     url: '/dicts/German_Studienkolleg.json',
@@ -10773,7 +10773,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-gaozhong',
     name: '高中德语（课标词汇）',
-    description: '高中德语课程标准要求的词，中文释义，每个词有例句',
+    description: '高中德语课程标准要求的词',
     category: '德语学习',
     tags: ['高中课标'],
     url: '/dicts/German_Gaozhong.json',
@@ -10806,7 +10806,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'NewGenerationCollegeGerman1',
     name: '新一代大学德语 1',
-    description: '《新一代大学德语》第 1 册的词，中文释义',
+    description: '《新一代大学德语》第 1 册的词',
     category: '德语学习',
     tags: ['基础'],
     url: '/dicts/NewGenerationCollegeGerman1.json',
@@ -10817,7 +10817,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'NewGenerationCollegeGerman2',
     name: '新一代大学德语 2',
-    description: '《新一代大学德语》第 2 册的词，中文释义',
+    description: '《新一代大学德语》第 2 册的词',
     category: '德语学习',
     tags: ['基础'],
     url: '/dicts/NewGenerationCollegeGerman2.json',
@@ -10832,7 +10832,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-common',
     name: '法语常用词',
-    description: '法语常用的 1,888 个词，每个词有例句；可用来备考 TCF、DELF，不是官方词表',
+    description: '法语常用的词，备考 TCF、DELF 也能用，非官方词表',
     category: '法语学习',
     tags: ['常用词'],
     url: '/dicts/French_Common.json',
@@ -10843,7 +10843,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-advanced-1',
     name: '法语进阶词（上）',
-    description: '学完常用词以后接着学，按常用程度排，每个词有例句',
+    description: '学完常用词以后接着学，按常用程度排',
     category: '法语学习',
     tags: ['进阶词'],
     url: '/dicts/French_Advanced_1.json',
@@ -10854,7 +10854,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-advanced-2',
     name: '法语进阶词（下）',
-    description: '读新闻和小说会碰到的词，每个词有例句；最后几章按主题补上 B2 的词',
+    description: '读新闻和小说会碰到的词；最后几章按主题补上 B2 的词',
     category: '法语学习',
     tags: ['进阶词'],
     url: '/dicts/French_Advanced_2.json',
@@ -10865,7 +10865,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-conjugation',
     name: '法语动词变位',
-    description: '常用动词最容易写错的变位，按时态分组，每个有例句',
+    description: '常用动词最容易写错的变位，按时态分组',
     category: '法语学习',
     tags: ['用法'],
     url: '/dicts/French_Conjugation.json',
@@ -10876,7 +10876,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-verb-prepositions',
     name: '法语动词和介词搭配',
-    description: '哪个动词后面用 à、哪个用 de，每个有例句',
+    description: '哪个动词后面用 à、哪个用 de',
     category: '法语学习',
     tags: ['用法'],
     url: '/dicts/French_Verb_Prepositions.json',
@@ -10887,7 +10887,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-connectors',
     name: '法语连接词和议论表达',
-    description: '写作文、口头陈述时用来承接、让步、下结论的词和短语，每个有例句',
+    description: '写作文、口头陈述时用来承接、让步、下结论的词和短语',
     category: '法语学习',
     tags: ['用法'],
     url: '/dicts/French_Connectors.json',
@@ -10898,7 +10898,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-expressions',
     name: '法语惯用语',
-    description: '法国人聊天常说、照字面看不懂的说法，每个有例句',
+    description: '法国人聊天常说、照字面看不懂的说法',
     category: '法语学习',
     tags: ['用法'],
     url: '/dicts/French_Expressions.json',
@@ -10909,7 +10909,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-colloquial',
     name: '法语口语说法',
-    description: '朋友聊天、发消息时说的词，课本里很少教，每个有例句',
+    description: '朋友聊天、发消息时说的词，课本里很少教',
     category: '法语学习',
     tags: ['用法'],
     url: '/dicts/French_Colloquial.json',
@@ -10920,7 +10920,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-false-friends',
     name: '和英语长得像的法语词',
-    description: '看着像英语，意思或拼写却不同；多数词学过，专练别弄错，每个有例句',
+    description: '像英语，意思或拼写却不同；多数词学过，专练别弄错',
     category: '法语学习',
     tags: ['用法'],
     url: '/dicts/French_False_Friends.json',
@@ -10931,7 +10931,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-genders',
     name: '容易弄错阴阳性的法语名词',
-    description: '多数词学过，按词尾规律分组，连冠词一起打，专练阴阳性，每个有例句',
+    description: '多数词学过，按词尾规律分组，连冠词一起打，专练阴阳性',
     category: '法语学习',
     tags: ['用法'],
     url: '/dicts/French_Genders.json',
@@ -10942,7 +10942,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-travel',
     name: '法语旅行用语',
-    description: '机场、火车、酒店、问路、买东西会用到的词和短语，每个有例句',
+    description: '机场、火车、酒店、问路、买东西会用到的词和短语',
     category: '法语学习',
     tags: ['生活和工作'],
     url: '/dicts/French_Travel.json',
@@ -10953,7 +10953,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-food',
     name: '法语点餐和做菜',
-    description: '看菜单、点餐、买菜、照菜谱做菜的词，每个有例句',
+    description: '看菜单、点餐、买菜、照菜谱做菜的词',
     category: '法语学习',
     tags: ['生活和工作'],
     url: '/dicts/French_Food.json',
@@ -10964,7 +10964,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-settling',
     name: '法国留学和安家',
-    description: '注册入学、租房、开户、办居留、装网络的词，每个有例句',
+    description: '注册入学、租房、开户、办居留、装网络的词',
     category: '法语学习',
     tags: ['生活和工作'],
     url: '/dicts/French_Settling.json',
@@ -10975,7 +10975,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-health',
     name: '法语看病用语',
-    description: '身体、症状、预约、检查、取药的词，每个有例句',
+    description: '身体、症状、预约、检查、取药的词',
     category: '法语学习',
     tags: ['生活和工作'],
     url: '/dicts/French_Health.json',
@@ -10986,7 +10986,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-work',
     name: '法语求职和职场',
-    description: '简历、面试、开会、邮件、合同的词，每个有例句',
+    description: '简历、面试、开会、邮件、合同的词',
     category: '法语学习',
     tags: ['生活和工作'],
     url: '/dicts/French_Work.json',
@@ -10997,7 +10997,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-canada',
     name: '加拿大法语：移民和生活',
-    description: '办移民、找工作和在魁北克过日子会遇到的词，标出和法国不同的说法，每个有例句',
+    description: '办移民、找工作和在魁北克过日子会遇到的词，标出和法国不同的说法',
     category: '法语学习',
     tags: ['生活和工作'],
     url: '/dicts/French_Canada.json',
@@ -11008,7 +11008,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-university',
     name: '用法语上课和写论文',
-    description: '听课、讨论、查资料、写论文、答辩的词，每个有例句',
+    description: '听课、讨论、查资料、写论文、答辩的词',
     category: '法语学习',
     tags: ['生活和工作'],
     url: '/dicts/French_University.json',
@@ -11019,7 +11019,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-home',
     name: '法语说家里的东西和家务',
-    description: '家具、厨房、卫生间、文具、打扫、带孩子的词，每个有例句',
+    description: '家具、厨房、卫生间、文具、打扫、带孩子的词',
     category: '法语学习',
     tags: ['生活和工作'],
     url: '/dicts/French_Home.json',
@@ -11030,7 +11030,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-news',
     name: '法语新闻用词',
-    description: '选举、司法、经济、环境、灾害等新闻里常见的词，每个有例句',
+    description: '选举、司法、经济、环境、灾害等新闻里常见的词',
     category: '法语学习',
     tags: ['生活和工作'],
     url: '/dicts/French_News.json',
@@ -11041,7 +11041,7 @@ const frenchDicts: DictionaryResource[] = [
   {
     id: 'french-gaozhong',
     name: '高中法语（课标词汇）',
-    description: '高中法语课程标准要求的词，中文释义，每个词有例句',
+    description: '高中法语课程标准要求的词',
     category: '法语学习',
     tags: ['高中课标'],
     url: '/dicts/French_Gaozhong.json',
@@ -11055,7 +11055,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-common',
     name: '西班牙语常用词',
-    description: '西语常用的 2,864 个词，每个词有例句；可用来备考 DELE，不是官方词表',
+    description: '西语常用的词，备考 DELE 也能用，非官方词表',
     category: '西班牙语学习',
     tags: ['常用词'],
     url: '/dicts/Spanish_Common.json',
@@ -11066,7 +11066,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-advanced-1',
     name: '西班牙语进阶词（上）',
-    description: '学完常用词以后接着学，按常用程度排，每个词有例句',
+    description: '学完常用词以后接着学，按常用程度排',
     category: '西班牙语学习',
     tags: ['进阶词'],
     url: '/dicts/Spanish_Advanced_1.json',
@@ -11077,7 +11077,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-advanced-2',
     name: '西班牙语进阶词（下）',
-    description: '读新闻和小说会碰到的词，每个词有例句；最后几章按主题补上 B2 的词',
+    description: '读新闻和小说会碰到的词；最后几章按主题补上 B2 的词',
     category: '西班牙语学习',
     tags: ['进阶词'],
     url: '/dicts/Spanish_Advanced_2.json',
@@ -11088,7 +11088,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-conjugation',
     name: '西班牙语动词变位',
-    description: '常用动词最容易写错的变位，按时态分组，每个有例句',
+    description: '常用动词最容易写错的变位，按时态分组',
     category: '西班牙语学习',
     tags: ['用法'],
     url: '/dicts/Spanish_Conjugation.json',
@@ -11099,7 +11099,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-verb-prepositions',
     name: '西班牙语动词和前置词搭配',
-    description: '哪个动词后面用 a、de、en、con，每个有例句',
+    description: '哪个动词后面用 a、de、en、con',
     category: '西班牙语学习',
     tags: ['用法'],
     url: '/dicts/Spanish_Verb_Prepositions.json',
@@ -11110,7 +11110,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-connectors',
     name: '西班牙语连接词和议论表达',
-    description: '写作文、口头陈述时用来承接、让步、下结论的词和短语，每个有例句',
+    description: '写作文、口头陈述时用来承接、让步、下结论的词和短语',
     category: '西班牙语学习',
     tags: ['用法'],
     url: '/dicts/Spanish_Connectors.json',
@@ -11121,7 +11121,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-expressions',
     name: '西班牙语惯用语',
-    description: '西班牙人聊天常说、照字面看不懂的说法，每个有例句',
+    description: '西班牙人聊天常说、照字面看不懂的说法',
     category: '西班牙语学习',
     tags: ['用法'],
     url: '/dicts/Spanish_Expressions.json',
@@ -11132,7 +11132,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-colloquial',
     name: '西班牙语口语说法',
-    description: '在西班牙和朋友聊天、发消息时说的词，每个有例句',
+    description: '在西班牙和朋友聊天、发消息时说的词',
     category: '西班牙语学习',
     tags: ['用法'],
     url: '/dicts/Spanish_Colloquial.json',
@@ -11143,7 +11143,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-false-friends',
     name: '和英语长得像的西班牙语词',
-    description: '看着像英语，意思或拼写却不同；多数词学过，专练别弄错，每个有例句',
+    description: '像英语，意思或拼写却不同；多数词学过，专练别弄错',
     category: '西班牙语学习',
     tags: ['用法'],
     url: '/dicts/Spanish_False_Friends.json',
@@ -11154,7 +11154,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-genders',
     name: '容易弄错阴阳性和复数的西班牙语名词',
-    description: '多数词学过，按词尾规律分组，连冠词一起打，专练阴阳性和复数，每个有例句',
+    description: '多数词学过，按词尾规律分组，连冠词一起打，专练阴阳性和复数',
     category: '西班牙语学习',
     tags: ['用法'],
     url: '/dicts/Spanish_Genders.json',
@@ -11165,7 +11165,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-latin-america',
     name: '拉美西班牙语',
-    description: '和西班牙说法不同的词，标出哪里用，每个有例句',
+    description: '和西班牙说法不同的词，标出哪里用',
     category: '西班牙语学习',
     tags: ['用法'],
     url: '/dicts/Spanish_Latin_America.json',
@@ -11176,7 +11176,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-travel',
     name: '西班牙语旅行用语',
-    description: '机场、火车、酒店、问路、买东西会用到的词和短语，每个有例句',
+    description: '机场、火车、酒店、问路、买东西会用到的词和短语',
     category: '西班牙语学习',
     tags: ['生活和工作'],
     url: '/dicts/Spanish_Travel.json',
@@ -11187,7 +11187,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-food',
     name: '西班牙语点餐和做菜',
-    description: '看菜单、点餐、买菜、照菜谱做菜的词，每个有例句',
+    description: '看菜单、点餐、买菜、照菜谱做菜的词',
     category: '西班牙语学习',
     tags: ['生活和工作'],
     url: '/dicts/Spanish_Food.json',
@@ -11198,7 +11198,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-settling',
     name: '西班牙留学和安家',
-    description: '注册入学、租房、开户、办居留、装网络的词，每个有例句',
+    description: '注册入学、租房、开户、办居留、装网络的词',
     category: '西班牙语学习',
     tags: ['生活和工作'],
     url: '/dicts/Spanish_Settling.json',
@@ -11209,7 +11209,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-health',
     name: '西班牙语看病用语',
-    description: '身体、症状、预约、检查、取药的词，每个有例句',
+    description: '身体、症状、预约、检查、取药的词',
     category: '西班牙语学习',
     tags: ['生活和工作'],
     url: '/dicts/Spanish_Health.json',
@@ -11220,7 +11220,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-business',
     name: '西班牙语外贸和商务',
-    description: '询价、报价、发货、付款、开会、展会的词，每个有例句',
+    description: '询价、报价、发货、付款、开会、展会的词',
     category: '西班牙语学习',
     tags: ['生活和工作'],
     url: '/dicts/Spanish_Business.json',
@@ -11231,7 +11231,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-university',
     name: '用西班牙语上课和写论文',
-    description: '听课、讨论、查资料、写论文、答辩的词，每个有例句',
+    description: '听课、讨论、查资料、写论文、答辩的词',
     category: '西班牙语学习',
     tags: ['生活和工作'],
     url: '/dicts/Spanish_University.json',
@@ -11242,7 +11242,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-home',
     name: '西班牙语说家里的东西和家务',
-    description: '家具、厨房、卫生间、文具、打扫、带孩子的词，每个有例句',
+    description: '家具、厨房、卫生间、文具、打扫、带孩子的词',
     category: '西班牙语学习',
     tags: ['生活和工作'],
     url: '/dicts/Spanish_Home.json',
@@ -11253,7 +11253,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-news',
     name: '西班牙语新闻用词',
-    description: '选举、司法、经济、环境、灾害等新闻里常见的词，每个有例句',
+    description: '选举、司法、经济、环境、灾害等新闻里常见的词',
     category: '西班牙语学习',
     tags: ['生活和工作'],
     url: '/dicts/Spanish_News.json',
@@ -11264,7 +11264,7 @@ const spanishDicts: DictionaryResource[] = [
   {
     id: 'spanish-gaozhong',
     name: '高中西班牙语（课标词汇）',
-    description: '高中西班牙语课程标准要求的词，中文释义，每个词有例句',
+    description: '高中西班牙语课程标准要求的词',
     category: '西班牙语学习',
     tags: ['高中课标'],
     url: '/dicts/Spanish_Gaozhong.json',
@@ -11360,6 +11360,17 @@ const russianDicts: DictionaryResource[] = [
     tags: ['语法'],
     url: '/dicts/Russian_Cases.json',
     length: 477,
+    language: 'ru',
+    languageCategory: 'ru',
+  },
+  {
+    id: 'russian-forms',
+    name: '俄语不规则变化',
+    description: '「我写」「很多朋友」「三个人一起」里要单独记的形式，按时、格、命令式分组',
+    category: '俄语学习',
+    tags: ['语法'],
+    url: '/dicts/Russian_Forms.json',
+    length: 460,
     language: 'ru',
     languageCategory: 'ru',
   },
@@ -11991,7 +12002,7 @@ const indonesianDicts: DictionaryResource[] = [
   {
     id: 'indonesian-a2',
     name: '印尼语进阶词汇 A2',
-    description: '感受、天气、办事和校园，按印尼官方课程标准第二级的话题选词，不是官方词表',
+    description: '感受、天气、办事等，按印尼课标第二级选，非官方词表',
     category: '印尼语',
     tags: ['日常用词'],
     url: '/dicts/Indonesian_A2.json',
@@ -12002,7 +12013,7 @@ const indonesianDicts: DictionaryResource[] = [
   {
     id: 'indonesian-b1',
     name: '印尼语进阶词汇 B1',
-    description: '工作、教育、爱好和讲故事，按印尼官方课程标准第三级的话题选词，不是官方词表',
+    description: '工作、教育、爱好等，按印尼课标第三级选，非官方词表',
     category: '印尼语',
     tags: ['日常用词'],
     url: '/dicts/Indonesian_B1.json',
@@ -12013,7 +12024,7 @@ const indonesianDicts: DictionaryResource[] = [
   {
     id: 'indonesian-b2',
     name: '印尼语进阶词汇 B2',
-    description: '发表意见、写文章、读小说和影评，按印尼官方课程第四级的话题选词，非官方词表',
+    description: '发表意见、读小说等，按印尼课标第四级选，非官方词表',
     category: '印尼语',
     tags: ['日常用词'],
     url: '/dicts/Indonesian_B2.json',
@@ -12024,7 +12035,7 @@ const indonesianDicts: DictionaryResource[] = [
   {
     id: 'indonesian-affixes',
     name: '印尼语前后缀和词族',
-    description: '同词根的词排在一起，看清 me-、ber-、-kan、-i 的意思',
+    description: '同词根的词排在一起，看清 me‑、ber‑、‑kan、‑i 的意思',
     category: '印尼语',
     tags: ['用法'],
     url: '/dicts/Indonesian_Affixes.json',
