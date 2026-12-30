@@ -1,6 +1,5 @@
 import { WordTyping } from '@/pages/Typing/phone/WordTyping'
 import { NO_OPEN_KEYS, readLetterKey, toPlainKeys } from '@/utils/letterKeys'
-import { toSpoken, withoutArticle } from '@/utils/spokenWord'
 import { expect, test } from '@playwright/test'
 
 /** The letters that the keys give, `null` at a mistake, and the letters that were typed without their accent. */
@@ -91,14 +90,4 @@ test('another letter is still a mistake', () => {
   expect(type('œil', 'e')).toBeNull()
   expect(typeOnPhone('œil', 'œil')).toEqual({ isDone: true, wrongCount: 0 })
   expect(toPlainKeys('Œ')).toEqual(['o', 'e'])
-})
-
-test('the article is left out only when the word is asked for without it', () => {
-  expect(toSpoken("l'œil", 'fr')).toBe("l'œil")
-  expect(withoutArticle("l'œil", 'fr')).toBe('œil')
-  expect(withoutArticle('les vacances', 'fr')).toBe('vacances')
-  expect(withoutArticle('leçon', 'fr')).toBe('leçon')
-  expect(withoutArticle('la canción', 'es')).toBe('canción')
-  expect(withoutArticle('elegir', 'es')).toBe('elegir')
-  expect(withoutArticle('la main', 'us')).toBe('la main')
 })

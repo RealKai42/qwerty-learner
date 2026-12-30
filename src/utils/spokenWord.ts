@@ -16,13 +16,6 @@ const readGerman = (word: string) =>
     .replace(/^(der|die|das)\/(?:der|die|das) /, '$1 ')
     .replace(/(?:etw|jm|jmdm|jn|jmdn)\./g, (short) => GERMAN_SHORT_FORMS[short])
 
-/** French and Spanish nouns come with their article, and Youdao has many of them only without it. */
-const ARTICLES: Partial<Record<Exclude<PronunciationType, false>, RegExp>> = {
-  fr: /^(?:(?:les?|la|une?) |l['’])/i,
-  es: /^(?:el|la|los|las|una?) /i,
-}
-export const withoutArticle = (word: string, type: PronunciationType) => word.replace((type && ARTICLES[type]) || /^$/, '')
-
 /** What is read of a word. */
 export function toSpoken(word: string, type: PronunciationType): string {
   // Youdao rejects a slash, as in television/TV. Read the first spelling. The headword on screen is unchanged.
@@ -50,7 +43,7 @@ function spokenWord(word: string): string {
 }
 
 /**
- * The German words that Youdao does not have are on this site, see public/sounds/de/README.md. A capital and an umlaut have
- * their code in the name: "der Tisch" is der_w_2cisch.
+ * The German, French and Spanish words that Youdao does not have are on this site, see public/sounds. A capital and a letter with
+ * an accent have their code in the name: "der Tisch" is der_w_2cisch.
  */
-export const toGermanSoundFile = (spoken: string) => `${spoken.replace(/[^a-z0-9]/g, (char) => `_${char.charCodeAt(0).toString(36)}`)}.mp3`
+export const toSoundFile = (spoken: string) => `${spoken.replace(/[^a-z0-9]/g, (char) => `_${char.charCodeAt(0).toString(36)}`)}.mp3`

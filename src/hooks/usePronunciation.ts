@@ -3,7 +3,7 @@ import { pronunciationConfigAtom, pronunciationIsOpenAtom } from '@/store'
 import type { PronunciationType } from '@/typings'
 import { toEnglishAccent } from '@/utils/englishAccent'
 import { kanaReading } from '@/utils/kana'
-import { toGermanSoundFile, toSpoken, withoutArticle } from '@/utils/spokenWord'
+import { toSoundFile, toSpoken } from '@/utils/spokenWord'
 import { hasVoice, speakText, stopSpeaking, unlockVoice } from '@/utils/systemVoice'
 import { Howl } from 'howler'
 import { useAtomValue } from 'jotai'
@@ -92,8 +92,8 @@ function playNow(howl: Howl) {
 const isAboutToPlay = (howl: Howl) => (howl as unknown as { _playLock: boolean })._playLock
 
 /**
- * Sounds that Youdao does not have. Asking for them again would only take time. A request can also fail for once, so a German
- * one stays here only while the sound of this site can be loaded in its place.
+ * Sounds that Youdao does not have. Asking for them again would only take time. A request can also fail for once, so where
+ * this site may have the word, its sound stays here only while the one of this site can be loaded in its place.
  */
 const missingSounds = new Set<string>()
 
@@ -103,14 +103,13 @@ type Sounds = { src: string; fallback: string; replaced?: string }
 /** The sound to begin with, and the one to try when Youdao does not have it. */
 function chooseSounds(word: string, type: PronunciationType, notation?: string): Sounds {
   const src = generateWordSoundSrc(word, type, notation)
-  if (type === 'de' && src) {
-    const own = `${import.meta.env.BASE_URL}sounds/de/${toGermanSoundFile(toSpoken(word, type))}`
+  if ((type === 'de' || type === 'fr' || type === 'es') && src) {
+    const own = `${import.meta.env.BASE_URL}sounds/${type}/${toSoundFile(toSpoken(word, type))}`
     return missingSounds.has(src) ? { src: own, fallback: '', replaced: src } : { src, fallback: own, replaced: src }
   }
-  // Youdao has らけっと but not ラケット. Retry a rejected notation as romaji. It also has livre but not every le livre.
-  const simpler = generateWordSoundSrc(withoutArticle(word, type), type)
-  if (simpler === src) return { src, fallback: '' }
-  return missingSounds.has(src) && type !== 'romaji' ? { src: simpler, fallback: '' } : { src, fallback: simpler }
+  // Youdao has らけっと but not ラケット. Retry a rejected notation as romaji.
+  const romaji = generateWordSoundSrc(word, type)
+  return { src, fallback: romaji === src ? '' : romaji }
 }
 
 function createSound(src: string, isMissing = false): Howl {
