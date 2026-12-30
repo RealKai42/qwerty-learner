@@ -15,11 +15,12 @@ import Tooltip from '@/components/Tooltip'
 import { Button, buttonVariants } from '@/components/ui/button'
 import { Kbd, Shortcut } from '@/components/ui/kbd'
 import { FOCUS_RING, ICON_BUTTON } from '@/components/ui/styles'
+import { useIsJustShown } from '@/hooks/useIsJustShown'
 import { getDictionaryName } from '@/i18n/dictionary'
 import { formatDuration, getChapterName, recordOpenInfoPanelAction } from '@/utils'
 import { isDialogOpen, isKeyTaken } from '@/utils/hotkeys'
 import { useSetAtom } from 'jotai'
-import { useEffect, useRef } from 'react'
+import { useEffect } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import IconDonationHouse from '~icons/my-icons/donation-house'
@@ -52,7 +53,7 @@ function ignoreUntilKeyUp(code: string) {
 
 const ResultScreen = () => {
   const { t } = useTranslation()
-  const shownAtRef = useRef(Date.now())
+  const isJustShown = useIsJustShown(GRACE_TIME)
   const setDonationDialog = useSetAtom(donationDialogAtom)
   const {
     state,
@@ -109,7 +110,7 @@ const ResultScreen = () => {
         event.preventDefault()
         event.stopImmediatePropagation()
         // The end of a word that was typed on is not a choice.
-        if (Date.now() - shownAtRef.current < GRACE_TIME) return
+        if (isJustShown()) return
         ignoreUntilKeyUp(event.code)
         practiceMissed()
         return
@@ -118,7 +119,7 @@ const ResultScreen = () => {
       if (isT && chapterText && !isDialogOpen()) {
         event.preventDefault()
         event.stopImmediatePropagation()
-        if (Date.now() - shownAtRef.current < GRACE_TIME) return
+        if (isJustShown()) return
         ignoreUntilKeyUp(event.code)
         typeChapterText()
         return
@@ -130,14 +131,14 @@ const ResultScreen = () => {
       event.preventDefault()
       event.stopImmediatePropagation()
       // A Space meant for the last word must not throw the results away.
-      if (Date.now() - shownAtRef.current < GRACE_TIME) return
+      if (isJustShown()) return
       beginIgnoringRepeatSpace()
       void repeat()
     }
 
     window.addEventListener('keydown', onKeyDown, true)
     return () => window.removeEventListener('keydown', onKeyDown, true)
-  }, [canPracticeMissed, practiceMissed, repeat, chapterText, typeChapterText])
+  }, [canPracticeMissed, isJustShown, practiceMissed, repeat, chapterText, typeChapterText])
 
   useHotkeys(
     'shift+enter',
