@@ -1,0 +1,2882 @@
+[
+  {
+    "name": "die Wohnungssuche",
+    "trans": [
+      "名. 找房子，找住处（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Wohnungsanzeige",
+    "trans": [
+      "名. 租房或卖房的广告（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Inserat",
+    "trans": [
+      "名. （报纸或网站上的）分类广告（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Kaltmiete",
+    "trans": [
+      "名. 净房租，不含暖气、水和公摊费用的租金，广告上写的常是这个价（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Warmmiete",
+    "trans": [
+      "名. 含暖气和公摊费用的总房租，电费和网费通常另付（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Nebenkosten",
+    "trans": [
+      "名. 房租以外的杂费，如水、暖气、垃圾清运、楼道清洁，每月预付，每年结算一次（只用复数）"
+    ]
+  },
+  {
+    "name": "die Heizkosten",
+    "trans": [
+      "名. 暖气费（只用复数）"
+    ]
+  },
+  {
+    "name": "die Wohnfläche",
+    "trans": [
+      "名. 居住面积，租房广告里按平方米标出（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Einbauküche",
+    "trans": [
+      "名. 整体厨房，带灶台、水槽和橱柜；德国很多出租房不带，要自己买（复数 -n）"
+    ]
+  },
+  {
+    "name": "möbliert",
+    "trans": [
+      "形. 带家具的"
+    ]
+  },
+  {
+    "name": "unmöbliert",
+    "trans": [
+      "形. 不带家具的；在德国有时连灯和厨房都没有"
+    ]
+  },
+  {
+    "name": "der Altbau",
+    "trans": [
+      "名. 老房子，多指二战前建的楼，天花板高、常有老式木地板（复数 -ten）"
+    ]
+  },
+  {
+    "name": "der Neubau",
+    "trans": [
+      "名. 新建的楼房（复数 -ten）"
+    ]
+  },
+  {
+    "name": "das Dachgeschoss",
+    "trans": [
+      "名. 顶楼，屋顶下面带斜顶的那一层（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Erdgeschoss",
+    "trans": [
+      "名. 一楼，与地面平的那层，德国的楼层从上面一层才开始数（复数 -e）"
+    ]
+  },
+  {
+    "name": "befristet",
+    "trans": [
+      "形. 有期限的，到期自动结束的（合同、居留、工作）"
+    ]
+  },
+  {
+    "name": "unbefristet",
+    "trans": [
+      "形. 无固定期限的（合同、居留、工作）"
+    ]
+  },
+  {
+    "name": "bezugsfrei",
+    "trans": [
+      "形. （房子）已腾空可以入住的，广告用语"
+    ]
+  },
+  {
+    "name": "die Zwischenmiete",
+    "trans": [
+      "名. 短期转租，原房客外出几个月时把房间临时租给别人（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Energieausweis",
+    "trans": [
+      "名. 房屋能耗证书，看房时房东应当出示，从中能看出暖气费高不高（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Wohngemeinschaft",
+    "trans": [
+      "名. 合租（房），几个人各住一间，共用厨房和卫生间（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Mitbewohner",
+    "trans": [
+      "名. 室友，合租的人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Wohnheimplatz",
+    "trans": [
+      "名. 宿舍床位、宿舍名额，拿到录取后要尽早申请（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Warteliste",
+    "trans": [
+      "名. 等候名单（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Besichtigungstermin",
+    "trans": [
+      "名. 约好的看房时间（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Selbstauskunft",
+    "trans": [
+      "名. （租房申请人填的）个人情况表，写明职业、收入和同住人数（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Schufa-Auskunft",
+    "trans": [
+      "名. 信用记录证明，由德国的信用机构出具，租房时房东几乎都要看（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Bonität",
+    "trans": [
+      "名. 信用状况，付款能力（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Gehaltsabrechnung",
+    "trans": [
+      "名. 工资单，租房时常要交最近三个月的（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Mietvertrag",
+    "trans": [
+      "名. 租房合同（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Vermieter",
+    "trans": [
+      "名. 房东（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Kaution",
+    "trans": [
+      "名. 押金，租房时最多收三个月的净房租，搬走并结清后退还（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Schlüsselübergabe",
+    "trans": [
+      "名. 交接钥匙，入住和搬走时和房东当面进行（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Hausmeister",
+    "trans": [
+      "名. 楼房管理员，负责小修小补和打扫（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "das Treppenhaus",
+    "trans": [
+      "名. 楼梯间，楼道（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "der Rauchmelder",
+    "trans": [
+      "名. 烟雾报警器，德国的住房必须安装（复数同形）"
+    ]
+  },
+  {
+    "name": "der Heizkörper",
+    "trans": [
+      "名. 暖气片（复数同形）"
+    ]
+  },
+  {
+    "name": "entlüften",
+    "trans": [
+      "动. 给（暖气片）放气，暖气不热、有咕噜声时要做"
+    ]
+  },
+  {
+    "name": "der Wasserhahn",
+    "trans": [
+      "名. 水龙头（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "tropfen",
+    "trans": [
+      "动. 滴水，漏水"
+    ]
+  },
+  {
+    "name": "das Studentenwohnheim",
+    "trans": [
+      "名. 学生宿舍（楼）（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Hauptmieter",
+    "trans": [
+      "名. 直接和房东签合同的房客，对整套房子负责（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Untermieter",
+    "trans": [
+      "名. 二房客，从房客手里转租房间的人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "untervermieten",
+    "trans": [
+      "动. （房客把房间）转租给别人，要先得到房东同意（可分）"
+    ]
+  },
+  {
+    "name": "der Nachmieter",
+    "trans": [
+      "名. 接租的人，下一任房客；想提前退租时常要自己找，但房东不一定同意（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Ablöse",
+    "trans": [
+      "名. 转让费，接手前任房客留下的厨房、家具时付的钱（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Besichtigung",
+    "trans": [
+      "名. 看房；参观（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Einkommensnachweis",
+    "trans": [
+      "名. 收入证明，租房、办签证时常要交（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Bürgschaft",
+    "trans": [
+      "名. 担保（书），如父母保证在你付不出房租时代付（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Makler",
+    "trans": [
+      "名. 房产中介（人）（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Provision",
+    "trans": [
+      "名. （中介的）佣金，租房时谁请的中介谁付（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Übergabeprotokoll",
+    "trans": [
+      "名. 交房记录，入住和搬走时双方写明房屋状况并签字，退押金时以此为准（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Mangel",
+    "trans": [
+      "名. （房屋、商品的）缺陷，毛病；缺乏（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "der Zählerstand",
+    "trans": [
+      "名. （水、电、煤气）表上的读数，入住和搬走时都要记下（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Einzug",
+    "trans": [
+      "名. 搬入，入住（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Auszug",
+    "trans": [
+      "名. 搬出；（账户等的）清单（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Kündigungsfrist",
+    "trans": [
+      "名. 解约要提前的期限；房客退租一般要提前三个月（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Mieterhöhung",
+    "trans": [
+      "名. 涨房租，房东要书面通知并说明理由（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Staffelmiete",
+    "trans": [
+      "名. 阶梯式房租，合同里事先写好每年涨多少（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Eigenbedarf",
+    "trans": [
+      "名. （房东收回房子的）自住需要，可以成为解约的理由（无复数）"
+    ]
+  },
+  {
+    "name": "die Schönheitsreparatur",
+    "trans": [
+      "名. （租房合同里说的）室内小翻新，如刷墙、补钉子眼，多用复数（复数 -en）"
+    ]
+  },
+  {
+    "name": "besenrein",
+    "trans": [
+      "形. 打扫干净的，指搬走时把房子扫净、腾空，不必深度清洁"
+    ]
+  },
+  {
+    "name": "die Nebenkostenabrechnung",
+    "trans": [
+      "名. 杂费年度结算单，每年一次，多退少补（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Nachzahlung",
+    "trans": [
+      "名. 补缴款，年度结算后要补的钱（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Guthaben",
+    "trans": [
+      "名. （账户、预付卡里的）余额；结算后多出来的钱（复数同形）"
+    ]
+  },
+  {
+    "name": "der Mieterverein",
+    "trans": [
+      "名. 房客协会，交会费后可以得到租房方面的法律咨询（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Halteverbotszone",
+    "trans": [
+      "名. 禁止停车区；搬家前可以向市里申请，在门口临时空出车位（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Hausordnung",
+    "trans": [
+      "名. 住户守则，规定安静时间、楼道清洁、倒垃圾等（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Ruhezeit",
+    "trans": [
+      "名. 安静时间，多指夜里和整个星期天，这时不能吵闹、钻墙（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Nachtruhe",
+    "trans": [
+      "名. 夜间安静时间，通常是晚上十点到早上六点（无复数）"
+    ]
+  },
+  {
+    "name": "die Zimmerlautstärke",
+    "trans": [
+      "名. 不传到屋外的音量（无复数）"
+    ]
+  },
+  {
+    "name": "der Nachbar",
+    "trans": [
+      "名. 邻居（复数 -n；第二、三、四格加 -n；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Hausverwaltung",
+    "trans": [
+      "名. 物业公司，代房东管理整栋楼（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Aushang",
+    "trans": [
+      "名. （贴在楼道、公告栏的）通知（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Waschkeller",
+    "trans": [
+      "名. 地下室的公用洗衣房（复数同形）"
+    ]
+  },
+  {
+    "name": "die Kehrwoche",
+    "trans": [
+      "名. （德国西南部）轮流打扫楼道和人行道的一周（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Hinterhof",
+    "trans": [
+      "名. （楼房围成的）后院，常放自行车和垃圾桶（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Klingelschild",
+    "trans": [
+      "名. 门铃上的姓名牌，没有你的姓，邮递员会把信退回（复数 -er）"
+    ]
+  },
+  {
+    "name": "der Ersatzschlüssel",
+    "trans": [
+      "名. 备用钥匙（复数同形）"
+    ]
+  },
+  {
+    "name": "aussperren",
+    "trans": [
+      "动. 把……关在门外；（sich）把自己锁在门外（可分）"
+    ]
+  },
+  {
+    "name": "der Schlüsseldienst",
+    "trans": [
+      "名. 开锁公司，夜间和周末很贵，先问好价钱（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Stellplatz",
+    "trans": [
+      "名. 固定停车位，常要另外付租金（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Fahrradkeller",
+    "trans": [
+      "名. （楼里）停放自行车的地下室（复数同形）"
+    ]
+  },
+  {
+    "name": "die Heizung",
+    "trans": [
+      "名. 暖气，供暖设备（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Thermostat",
+    "trans": [
+      "名. （暖气片上的）温控阀，恒温器（冠词也可以用 das；复数 -e）"
+    ]
+  },
+  {
+    "name": "lüften",
+    "trans": [
+      "动. 开窗通风，德国房东会要求每天开几次，防止发霉"
+    ]
+  },
+  {
+    "name": "die Feuchtigkeit",
+    "trans": [
+      "名. 潮湿，湿气（无复数）"
+    ]
+  },
+  {
+    "name": "der Schimmel",
+    "trans": [
+      "名. 霉，霉斑，一发现就要拍照并书面告诉房东（无复数）"
+    ]
+  },
+  {
+    "name": "undicht",
+    "trans": [
+      "形. 漏的，不严密的（漏水、漏气、漏风）"
+    ]
+  },
+  {
+    "name": "der Abfluss",
+    "trans": [
+      "名. 下水口，排水管（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "verstopft",
+    "trans": [
+      "形. 堵住的（下水道、鼻子）"
+    ]
+  },
+  {
+    "name": "der Rohrbruch",
+    "trans": [
+      "名. 水管爆裂（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Wasserschaden",
+    "trans": [
+      "名. （漏水、淹水造成的）水损（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "der Stromausfall",
+    "trans": [
+      "名. 停电（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Sicherung",
+    "trans": [
+      "名. 保险丝，（电路的）跳闸开关；保障，保护（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Handwerker",
+    "trans": [
+      "名. 上门维修的工人，手艺人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "das Bürgeramt",
+    "trans": [
+      "名. 市民办事处，办住址登记、证件等，要预约（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "die Meldepflicht",
+    "trans": [
+      "名. 登记住址的义务，在德国搬家后两周内必须办（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Anmeldung",
+    "trans": [
+      "名. 登记（住址）；报名，注册（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Wohnungsgeberbestätigung",
+    "trans": [
+      "名. 房东（或其代理人）签字的入住证明，登记住址时必须交，租房合同不能代替（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Meldebescheinigung",
+    "trans": [
+      "名. 住址登记证明，开户、签证、办手机卡都可能要用（复数 -en）"
+    ]
+  },
+  {
+    "name": "ummelden",
+    "trans": [
+      "动. （sich）搬家后变更住址登记；（把汽车等）过户登记（可分）"
+    ]
+  },
+  {
+    "name": "ledig",
+    "trans": [
+      "形. 单身的，未婚的"
+    ]
+  },
+  {
+    "name": "das Bußgeld",
+    "trans": [
+      "名. （违反规定的）罚款（复数 -er）"
+    ]
+  },
+  {
+    "name": "der Termin",
+    "trans": [
+      "名. 预约；约定的时间（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Terminvereinbarung",
+    "trans": [
+      "名. 预约时间，约定时间（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Wartenummer",
+    "trans": [
+      "名. 排队号，在取号机上领（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Sachbearbeiter",
+    "trans": [
+      "名. 经办人，负责你这件事的办事员（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "zuständig",
+    "trans": [
+      "形. 主管的，负责的（für +A）"
+    ]
+  },
+  {
+    "name": "das Formular",
+    "trans": [
+      "名. 表格（复数 -e）"
+    ]
+  },
+  {
+    "name": "ausfüllen",
+    "trans": [
+      "动. 填写（表格）（可分）"
+    ]
+  },
+  {
+    "name": "ankreuzen",
+    "trans": [
+      "动. （在方框里）打叉选中，德国表格用叉表示选择（可分）"
+    ]
+  },
+  {
+    "name": "in Druckbuchstaben",
+    "trans": [
+      "短. 用印刷体（填写），字母不连写"
+    ]
+  },
+  {
+    "name": "der Vorname",
+    "trans": [
+      "名. 名（不含姓），表格栏目（第二格加 -ns，第三、四格加 -n；复数 -n）"
+    ]
+  },
+  {
+    "name": "der Geburtsort",
+    "trans": [
+      "名. 出生地（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Staatsangehörigkeit",
+    "trans": [
+      "名. 国籍（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Anschrift",
+    "trans": [
+      "名. 地址，通信地址（复数 -en；正式用语）"
+    ]
+  },
+  {
+    "name": "das Merkblatt",
+    "trans": [
+      "名. （机关发的）须知，说明单（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "die Öffnungszeiten",
+    "trans": [
+      "名. 办公时间，营业时间（多用复数）"
+    ]
+  },
+  {
+    "name": "ablaufen",
+    "trans": [
+      "动. 到期；进行（可分；现在时 au 变 äu；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "die Mängelanzeige",
+    "trans": [
+      "名. （写给房东的）书面报修信，写明毛病并要求在某个日期前修好（复数 -n）"
+    ]
+  },
+  {
+    "name": "beheben",
+    "trans": [
+      "动. 排除（故障），消除（缺陷）"
+    ]
+  },
+  {
+    "name": "die Mietminderung",
+    "trans": [
+      "名. （房子有严重毛病时）少付房租，事先最好咨询专业人士（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Mülltrennung",
+    "trans": [
+      "名. 垃圾分类（无复数）"
+    ]
+  },
+  {
+    "name": "die Mülltonne",
+    "trans": [
+      "名. （楼外的）大垃圾桶，按颜色分类（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Restmüll",
+    "trans": [
+      "名. 其他垃圾，不能回收的剩余部分（无复数）"
+    ]
+  },
+  {
+    "name": "der Biomüll",
+    "trans": [
+      "名. 厨余、花草等有机垃圾，不能连塑料袋一起扔（无复数）"
+    ]
+  },
+  {
+    "name": "das Altpapier",
+    "trans": [
+      "名. 废纸，纸类垃圾（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Gelbe Sack",
+    "trans": [
+      "名. 装塑料、金属等包装垃圾的半透明塑料袋，有的城市用垃圾桶代替（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Altglascontainer",
+    "trans": [
+      "名. 路边的废玻璃回收箱，分白、棕、绿三种，星期天不能用（复数同形）"
+    ]
+  },
+  {
+    "name": "der Sperrmüll",
+    "trans": [
+      "名. 大件垃圾，如旧床、旧沙发，要向市里预约收运（无复数）"
+    ]
+  },
+  {
+    "name": "der Elektroschrott",
+    "trans": [
+      "名. 废旧电器，不能扔进普通垃圾桶（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Wertstoffhof",
+    "trans": [
+      "名. 市里的回收站，可以自己把旧家具、电器、油漆送过去（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Sondermüll",
+    "trans": [
+      "名. 有害垃圾，如电池、油漆、化学品（无复数）"
+    ]
+  },
+  {
+    "name": "der Abfuhrkalender",
+    "trans": [
+      "名. 收垃圾日程表，写明哪天收哪种垃圾，市里的网站上能查（复数同形）"
+    ]
+  },
+  {
+    "name": "entsorgen",
+    "trans": [
+      "动. （按规定）处理掉，丢弃（垃圾、旧物）"
+    ]
+  },
+  {
+    "name": "das Pfand",
+    "trans": [
+      "名. （瓶子、杯子的）押金，退瓶时拿回（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Pfandflasche",
+    "trans": [
+      "名. 可以退押金的瓶子（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Pfandautomat",
+    "trans": [
+      "名. （超市里的）退瓶机（第二、三、四格加 -en；复数 -en）"
+    ]
+  },
+  {
+    "name": "der Pfandbon",
+    "trans": [
+      "名. 退瓶机打出的小票，在收银台换钱或抵扣（复数 -s）"
+    ]
+  },
+  {
+    "name": "das Leergut",
+    "trans": [
+      "名. 可退的空瓶、空箱（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Einwegflasche",
+    "trans": [
+      "名. 一次性瓶子，回收后不再灌装，押金较高（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Mehrwegflasche",
+    "trans": [
+      "名. 可以重复灌装的瓶子，押金较低（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Einwohnermeldeamt",
+    "trans": [
+      "名. 户籍登记处，登记住址的机关，很多城市归在市民办事处里（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "abmelden",
+    "trans": [
+      "动. （sich）注销住址登记，搬离德国时要办；取消注册（可分）"
+    ]
+  },
+  {
+    "name": "der Hauptwohnsitz",
+    "trans": [
+      "名. 主要住所，在德国有多处住址时常住的那个（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Nebenwohnsitz",
+    "trans": [
+      "名. 第二住所，次要住址（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Zweitwohnungssteuer",
+    "trans": [
+      "名. 第二住所税，有些城市向登记了次要住址的人征收（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Religionszugehörigkeit",
+    "trans": [
+      "名. 宗教信仰（表格栏目）；在德国登记为教会成员就要交教会税（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Geburtsurkunde",
+    "trans": [
+      "名. 出生证明，在德国用时常要认证并翻译（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Heiratsurkunde",
+    "trans": [
+      "名. 结婚证（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Standesamt",
+    "trans": [
+      "名. 婚姻和出生登记处，在这里登记结婚、给新生儿开证明（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "beglaubigen",
+    "trans": [
+      "动. 认证（复印件、签名属实），公证"
+    ]
+  },
+  {
+    "name": "vereidigt",
+    "trans": [
+      "形. （译员、鉴定人）经法院宣誓认可的，译文因此有官方效力"
+    ]
+  },
+  {
+    "name": "das Führungszeugnis",
+    "trans": [
+      "名. 无犯罪记录证明，入职学校、托儿所等单位时要交（复数 -se）"
+    ]
+  },
+  {
+    "name": "der Geburtsname",
+    "trans": [
+      "名. 出生时的姓，婚前姓；没改过姓就填现在的（第二格加 -ns，第三、四格加 -n；复数 -n）"
+    ]
+  },
+  {
+    "name": "biometrisch",
+    "trans": [
+      "形. 生物识别的；（证件照）符合护照规格的，正面、不笑"
+    ]
+  },
+  {
+    "name": "der Dolmetscher",
+    "trans": [
+      "名. 口译员（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Vollmacht",
+    "trans": [
+      "名. 授权书，委托书，请别人代办时要写（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Bearbeitungsgebühr",
+    "trans": [
+      "名. 手续费（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Ausländerbehörde",
+    "trans": [
+      "名. 外国人管理局，外管局，办居留、延签（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Visum",
+    "trans": [
+      "名. 签证（复数 -um 变 -a 或 -en）"
+    ]
+  },
+  {
+    "name": "die Einreise",
+    "trans": [
+      "名. 入境（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Aufenthaltstitel",
+    "trans": [
+      "名. 居留许可（总称），包括签证、各种居留卡（复数同形）"
+    ]
+  },
+  {
+    "name": "die Aufenthaltserlaubnis",
+    "trans": [
+      "名. 有期限的居留许可，留学、工作时发的居留卡（复数 -se）"
+    ]
+  },
+  {
+    "name": "der Aufenthaltszweck",
+    "trans": [
+      "名. 居留目的，如留学、工作、家庭团聚，改变时要重新申请（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Sperrkonto",
+    "trans": [
+      "名. 限制提款账户，签证前存入一年生活费，到德国后每月只能取固定数额（复数 -o 变 -en）"
+    ]
+  },
+  {
+    "name": "die Verpflichtungserklärung",
+    "trans": [
+      "名. 经济担保书，由在德国的人到官方签署，保证承担你的生活费用（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Finanzierungsnachweis",
+    "trans": [
+      "名. 资金证明，申请留学签证时证明有钱生活（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Lebensunterhalt",
+    "trans": [
+      "名. 生活费用，生计（无复数）"
+    ]
+  },
+  {
+    "name": "der Fingerabdruck",
+    "trans": [
+      "名. 指纹（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "verlängern",
+    "trans": [
+      "动. 延长，续期"
+    ]
+  },
+  {
+    "name": "die Verlängerung",
+    "trans": [
+      "名. 延期，延长（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Fiktionsbescheinigung",
+    "trans": [
+      "名. 临时居留证明，旧居留到期而新的还没批下来时由外管局发给（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Zusatzblatt",
+    "trans": [
+      "名. （居留卡的）附页，写明能否工作等限制，要和卡一起带（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "die Nebenbestimmung",
+    "trans": [
+      "名. 附加规定，如居留许可上关于能否工作的限制（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Erwerbstätigkeit",
+    "trans": [
+      "名. 有收入的工作，包括受雇和自己经营（一般不用复数；正式用语）"
+    ]
+  },
+  {
+    "name": "die Arbeitserlaubnis",
+    "trans": [
+      "名. 工作许可（复数 -se）"
+    ]
+  },
+  {
+    "name": "die Ausreise",
+    "trans": [
+      "名. 出境，离境（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Blaue Karte",
+    "trans": [
+      "名. 欧盟蓝卡，发给高学历、达到一定工资的外国员工的居留卡，能较快换永居（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Fachkraft",
+    "trans": [
+      "名. 专业人员，技术人才（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Anerkennung",
+    "trans": [
+      "名. （对外国学历、职业资格的）认可；赞赏（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Arbeitgeber",
+    "trans": [
+      "名. 雇主（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Beschäftigung",
+    "trans": [
+      "名. 工作，受雇（复数 -en；正式用语）"
+    ]
+  },
+  {
+    "name": "der Familiennachzug",
+    "trans": [
+      "名. 家属团聚，配偶和孩子来德国同住（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Ehegatte",
+    "trans": [
+      "名. 配偶（第二、三、四格加 -n；复数 -n；女性 -in，去掉词尾 e；正式用语）"
+    ]
+  },
+  {
+    "name": "der Integrationskurs",
+    "trans": [
+      "名. 融入课程，包括德语课和德国社会知识课（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Sprachnachweis",
+    "trans": [
+      "名. 语言水平证明（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Niederlassungserlaubnis",
+    "trans": [
+      "名. 永久居留许可，没有期限（复数 -se）"
+    ]
+  },
+  {
+    "name": "die Voraussetzung",
+    "trans": [
+      "名. 前提，条件（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Rentenbeitrag",
+    "trans": [
+      "名. 养老保险缴费，申请永居时要看交了多少个月（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Einbürgerung",
+    "trans": [
+      "名. 入籍（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Einbürgerungstest",
+    "trans": [
+      "名. 入籍考试，选择题，考德国法律、历史和社会常识（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Urkunde",
+    "trans": [
+      "名. 证书，文书（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Grundgesetz",
+    "trans": [
+      "名. 德国的宪法（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Beratungsstelle",
+    "trans": [
+      "名. 咨询处，如免费为外国人提供帮助的机构（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Girokonto",
+    "trans": [
+      "名. 活期账户，收工资、付房租都用它（复数 -o 变 -en）"
+    ]
+  },
+  {
+    "name": "der Kontoinhaber",
+    "trans": [
+      "名. 账户持有人，开户人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die IBAN",
+    "trans": [
+      "名. 国际银行账号，德国的以国家代码开头，共 22 位（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Empfänger",
+    "trans": [
+      "名. 收款人，收件人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Verwendungszweck",
+    "trans": [
+      "名. （转账单上的）附言，用途，写账单号、学号等（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Dauerauftrag",
+    "trans": [
+      "名. 定期自动转账，自己设定每月固定转出多少，常用来交房租（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Lastschrift",
+    "trans": [
+      "名. （经你同意后由对方从账户）自动扣款（复数 -en）"
+    ]
+  },
+  {
+    "name": "abbuchen",
+    "trans": [
+      "动. （从账户）扣款（可分）"
+    ]
+  },
+  {
+    "name": "der Kontostand",
+    "trans": [
+      "名. 账户余额（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Online-Banking",
+    "trans": [
+      "名. 网上银行（无复数）"
+    ]
+  },
+  {
+    "name": "freigeben",
+    "trans": [
+      "动. 确认放行（付款、操作）；公开，开放（可分；现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "der Geldautomat",
+    "trans": [
+      "名. 自动取款机（第二、三、四格加 -en；复数 -en）"
+    ]
+  },
+  {
+    "name": "abheben",
+    "trans": [
+      "动. 取（钱）；接（电话）；（飞机）起飞（可分；作「起飞」时完成时用 sein）"
+    ]
+  },
+  {
+    "name": "die Girokarte",
+    "trans": [
+      "名. （德国银行的）借记卡，本地商店大多能刷，国外和网上常用不了（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Kreditkarte",
+    "trans": [
+      "名. 信用卡（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Geheimzahl",
+    "trans": [
+      "名. （银行卡的）密码，四位数字（复数 -en）"
+    ]
+  },
+  {
+    "name": "sperren",
+    "trans": [
+      "动. 冻结，挂失（卡、账户、手机号）；封锁"
+    ]
+  },
+  {
+    "name": "die Zinsen",
+    "trans": [
+      "名. 利息（复数形式）"
+    ]
+  },
+  {
+    "name": "das Tagesgeldkonto",
+    "trans": [
+      "名. 随存随取的储蓄账户，有利息（复数 -o 变 -en）"
+    ]
+  },
+  {
+    "name": "die Echtzeitüberweisung",
+    "trans": [
+      "名. 实时转账，几秒钟到账，节假日也行（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Gebühr",
+    "trans": [
+      "名. 手续费，规费（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Betrug",
+    "trans": [
+      "名. 诈骗，欺诈（一般不用复数）"
+    ]
+  },
+  {
+    "name": "rückgängig machen",
+    "trans": [
+      "短. 撤销，取消（已经做了的操作、预订）"
+    ]
+  },
+  {
+    "name": "die Filiale",
+    "trans": [
+      "名. 分行，分店，网点（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Rechtsanwalt",
+    "trans": [
+      "名. 律师（复数 -e，元音变音；女性 -in，元音变音）"
+    ]
+  },
+  {
+    "name": "die Botschaft",
+    "trans": [
+      "名. 大使馆；消息（复数 -en）"
+    ]
+  },
+  {
+    "name": "erlöschen",
+    "trans": [
+      "动. （许可、权利）失效；（火、灯）熄灭（现在时 ö 变 i；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "die Kontoeröffnung",
+    "trans": [
+      "名. 开户（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Bankverbindung",
+    "trans": [
+      "名. 银行账户信息，写在表格、账单上（复数 -en）"
+    ]
+  },
+  {
+    "name": "überweisen",
+    "trans": [
+      "动. 转账，汇款；（医生）转诊（不可分）"
+    ]
+  },
+  {
+    "name": "die Überweisung",
+    "trans": [
+      "名. 转账，汇款；（医生开的）转诊单（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Lastschriftmandat",
+    "trans": [
+      "名. 自动扣款授权书，签了以后对方才能从你的账户收钱（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Kontoauszug",
+    "trans": [
+      "名. 银行对账单，流水（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Gutschrift",
+    "trans": [
+      "名. 入账，退回到账户或购物账号里的款项（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Kontoführungsgebühr",
+    "trans": [
+      "名. 账户管理费，按月收，学生常免（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Freistellungsauftrag",
+    "trans": [
+      "名. 利息免税申请，交给银行后，一定数额以内的利息不扣税（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "einzahlen",
+    "trans": [
+      "动. 存入（钱）（可分）"
+    ]
+  },
+  {
+    "name": "kontaktlos",
+    "trans": [
+      "形. 非接触式的，刷卡时靠近一下就行"
+    ]
+  },
+  {
+    "name": "das Bargeld",
+    "trans": [
+      "名. 现金，在德国的小店、市场上还常用到（无复数）"
+    ]
+  },
+  {
+    "name": "das Kleingeld",
+    "trans": [
+      "名. 零钱（无复数）"
+    ]
+  },
+  {
+    "name": "überziehen",
+    "trans": [
+      "动. 透支（账户）；给……套上（不可分）"
+    ]
+  },
+  {
+    "name": "der Dispokredit",
+    "trans": [
+      "名. 账户透支额度，方便但利息很高（复数 -e；口语常只说前半）"
+    ]
+  },
+  {
+    "name": "die Rate",
+    "trans": [
+      "名. （分期付款的）一期款；比率（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Krankenversicherung",
+    "trans": [
+      "名. 医疗保险，在德国人人必须有，注册大学和办居留都要看（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Krankenkasse",
+    "trans": [
+      "名. 医保公司，指公立医疗保险机构（复数 -n）"
+    ]
+  },
+  {
+    "name": "gesetzlich versichert",
+    "trans": [
+      "短. 有公立医疗保险的，看病一般不用自己先付钱"
+    ]
+  },
+  {
+    "name": "privat versichert",
+    "trans": [
+      "短. 有私立医疗保险的，看病自己先付，再找保险报销"
+    ]
+  },
+  {
+    "name": "die Versicherungspflicht",
+    "trans": [
+      "名. 参保义务，法律规定必须上的保险（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Gesundheitskarte",
+    "trans": [
+      "名. 医保卡，带照片，看病时要出示（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Versicherungsbescheinigung",
+    "trans": [
+      "名. 参保证明，办签证、找工作时要交（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Beitrag",
+    "trans": [
+      "名. （保险、协会每月的）缴费，会费；贡献；文章（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Zusatzbeitrag",
+    "trans": [
+      "名. 附加保费，各家公立医保公司收得不一样（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Familienversicherung",
+    "trans": [
+      "名. 家庭连带保险，没有收入或收入很低的配偶和孩子可以免费一起保（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Krankschreibung",
+    "trans": [
+      "名. 病假条，由医生开（复数 -en；口语）"
+    ]
+  },
+  {
+    "name": "die Arbeitsunfähigkeitsbescheinigung",
+    "trans": [
+      "名. （医生开的）病假证明，写明不能上班的天数（复数 -en；正式用语）"
+    ]
+  },
+  {
+    "name": "das Rezept",
+    "trans": [
+      "名. 处方；菜谱（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Facharzt",
+    "trans": [
+      "名. 专科医生，常要先预约很久（复数 -e，元音变音；女性 -in，元音变音）"
+    ]
+  },
+  {
+    "name": "die Zuzahlung",
+    "trans": [
+      "名. （买药、住院时）自己要付的一小部分（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Eigenanteil",
+    "trans": [
+      "名. 自付部分，保险不报销、要自己承担的钱（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Kostenübernahme",
+    "trans": [
+      "名. （保险、单位）承担费用，做治疗前要先申请批准（复数 -n）"
+    ]
+  },
+  {
+    "name": "erstatten",
+    "trans": [
+      "动. 退还，报销（费用）（+D +A）"
+    ]
+  },
+  {
+    "name": "die Pflegeversicherung",
+    "trans": [
+      "名. 护理保险，和医保一起交，年老或失能需要人照顾时用（复数 -en）"
+    ]
+  },
+  {
+    "name": "befreien",
+    "trans": [
+      "动. 免除（义务、费用）（von +D）；解救"
+    ]
+  },
+  {
+    "name": "die Haftpflichtversicherung",
+    "trans": [
+      "名. 个人责任险，不小心弄坏别人东西、伤到别人时赔付，在德国很多人都买（复数 -en）"
+    ]
+  },
+  {
+    "name": "haften",
+    "trans": [
+      "动. （依法）承担赔偿责任（für +A）；粘住"
+    ]
+  },
+  {
+    "name": "die Hausratversicherung",
+    "trans": [
+      "名. 家财险，家里东西被偷、被烧、被水泡时赔付（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Rechtsschutzversicherung",
+    "trans": [
+      "名. 法律费用险，打官司时付律师费和诉讼费（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Berufsunfähigkeitsversicherung",
+    "trans": [
+      "名. 丧失职业能力险，因病不能再从事原来的职业时每月领钱（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Unfallversicherung",
+    "trans": [
+      "名. （法定的）工伤保险，上学、上班路上也保；（自己买的）意外险（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Reiseversicherung",
+    "trans": [
+      "名. 旅行保险（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Kfz-Versicherung",
+    "trans": [
+      "名. 汽车保险，没有它不能给车上牌（复数 -en）"
+    ]
+  },
+  {
+    "name": "abschließen",
+    "trans": [
+      "动. 签订（合同），买（保险）；锁上；完成（可分）"
+    ]
+  },
+  {
+    "name": "der Versicherungsschutz",
+    "trans": [
+      "名. 保险保障，保障范围（无复数）"
+    ]
+  },
+  {
+    "name": "der Tarif",
+    "trans": [
+      "名. 收费标准，（保险、手机）套餐（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Police",
+    "trans": [
+      "名. 保险单（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Versicherungsnehmer",
+    "trans": [
+      "名. 投保人，签保险合同的人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Selbstbeteiligung",
+    "trans": [
+      "名. 自付额，出事后先由自己承担的那部分，定得越高保费越低（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Kleingedruckte",
+    "trans": [
+      "名. 合同里的小字条款，不利的内容常写在这里（无复数；按形容词变化）"
+    ]
+  },
+  {
+    "name": "der Schadensfall",
+    "trans": [
+      "名. 出险，损失发生的情况（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Schadensmeldung",
+    "trans": [
+      "名. 报损单，向保险公司报告损失（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Schadensersatz",
+    "trans": [
+      "名. 损害赔偿（无复数）"
+    ]
+  },
+  {
+    "name": "verursachen",
+    "trans": [
+      "动. 造成，引起"
+    ]
+  },
+  {
+    "name": "fahrlässig",
+    "trans": [
+      "形. 疏忽大意的，过失的（保险、法律用语）"
+    ]
+  },
+  {
+    "name": "das Finanzamt",
+    "trans": [
+      "名. 税务局（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "der Briefkasten",
+    "trans": [
+      "名. 信箱，要贴上自己的姓；邮筒（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "die Steueridentifikationsnummer",
+    "trans": [
+      "名. 个人税号，十一位，终身不变，第一次登记住址后寄到家里（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Steuerklasse",
+    "trans": [
+      "名. 税级，按婚姻状况等分为六级，决定每月扣多少税（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Lohnsteuer",
+    "trans": [
+      "名. 工资税，雇主每月直接从工资里扣（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Lohnsteuerbescheinigung",
+    "trans": [
+      "名. 年度工资税单，年初由雇主发给，报税时照着填（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Kirchensteuer",
+    "trans": [
+      "名. 教会税，登记为天主教、新教等教会成员的人要交（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Kirchenaustritt",
+    "trans": [
+      "名. 退出教会，到官方办手续，之后不再交教会税（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Solidaritätszuschlag",
+    "trans": [
+      "名. 团结附加税，现在主要由高收入者和公司缴纳（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Steuererklärung",
+    "trans": [
+      "名. 报税表，年度报税；自己多交的税要靠它拿回来（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Steuerberater",
+    "trans": [
+      "名. 税务师，付费代人报税（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "absetzen",
+    "trans": [
+      "动. （从应税收入里）扣除（费用）；摘下；放下（乘客）（可分）"
+    ]
+  },
+  {
+    "name": "die Werbungskosten",
+    "trans": [
+      "名. 为工作花的、可以抵税的费用，如通勤、专业书、求职（只用复数）"
+    ]
+  },
+  {
+    "name": "die Entfernungspauschale",
+    "trans": [
+      "名. 通勤抵税额，按住处到单位的公里数算，坐车骑车都行（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Beleg",
+    "trans": [
+      "名. 收据，凭证，报税时用来证明花了多少钱（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Grundfreibetrag",
+    "trans": [
+      "名. 基本免税额，年收入在这以下不用交所得税（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Steuerbescheid",
+    "trans": [
+      "名. 税务局的核定通知，报税之后寄来，写明退多少或补多少（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Steuererstattung",
+    "trans": [
+      "名. 退税，多交的税退回账户（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Internetanschluss",
+    "trans": [
+      "名. 上网线路，宽带接入（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Techniker",
+    "trans": [
+      "名. 技术员，上门装机的人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Störung",
+    "trans": [
+      "名. （网络、线路、设备的）故障；打扰（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Datenvolumen",
+    "trans": [
+      "名. 手机流量（复数同形）"
+    ]
+  },
+  {
+    "name": "der Empfang",
+    "trans": [
+      "名. （手机、电视的）信号；接待；接收（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Tarifwechsel",
+    "trans": [
+      "名. 换套餐（复数同形）"
+    ]
+  },
+  {
+    "name": "der Anbieterwechsel",
+    "trans": [
+      "名. 换供应商（电、网、手机）（复数同形）"
+    ]
+  },
+  {
+    "name": "die Mindestlaufzeit",
+    "trans": [
+      "名. （合同）最短期限，这段时间内不能普通解约（复数 -en）"
+    ]
+  },
+  {
+    "name": "kündigen",
+    "trans": [
+      "动. 解约，退订；辞职，解雇（+D）"
+    ]
+  },
+  {
+    "name": "das Kündigungsschreiben",
+    "trans": [
+      "名. 解约信，辞职信（复数同形）"
+    ]
+  },
+  {
+    "name": "die Kündigungsbestätigung",
+    "trans": [
+      "名. 解约确认信，收到后要留好（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Sonderkündigungsrecht",
+    "trans": [
+      "名. 特别解约权，涨价等情况下可以提前解约（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Preiserhöhung",
+    "trans": [
+      "名. 涨价（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Reklamation",
+    "trans": [
+      "名. 投诉，（对商品、账单）提出异议（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Postfiliale",
+    "trans": [
+      "名. 邮局网点，常开在小店、超市里（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Umschlag",
+    "trans": [
+      "名. 信封；书皮（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Absender",
+    "trans": [
+      "名. 寄件人（姓名和地址）（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "das Einschreiben",
+    "trans": [
+      "名. 挂号信，能证明寄出和送达，解约时最稳妥（复数同形）"
+    ]
+  },
+  {
+    "name": "der Rückschein",
+    "trans": [
+      "名. （挂号信的）回执，收件人签字后寄回给你（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Paket",
+    "trans": [
+      "名. 包裹（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Sendungsnummer",
+    "trans": [
+      "名. 快递单号，用来查包裹到哪儿了（复数 -n）"
+    ]
+  },
+  {
+    "name": "zustellen",
+    "trans": [
+      "动. 投递，送达（可分）"
+    ]
+  },
+  {
+    "name": "die Abholkarte",
+    "trans": [
+      "名. 取件通知单，没人在家时邮递员留下，凭它去取包裹（复数 -n）"
+    ]
+  },
+  {
+    "name": "nachzahlen",
+    "trans": [
+      "动. 补交，补付（可分）"
+    ]
+  },
+  {
+    "name": "das Kindergeld",
+    "trans": [
+      "名. 子女补贴，国家每月发给有孩子的家庭（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Mehrwertsteuer",
+    "trans": [
+      "名. 增值税，商店标价里已经包含（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Arbeitsvertrag",
+    "trans": [
+      "名. 劳动合同（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Bruttogehalt",
+    "trans": [
+      "名. 税前工资，合同上写的是这个数（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "das Nettogehalt",
+    "trans": [
+      "名. 税后工资，实际到手的钱（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "die Probezeit",
+    "trans": [
+      "名. 试用期，一般最长六个月，期间双方都可以很快解约（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Mindestlohn",
+    "trans": [
+      "名. 法定最低工资，按小时算（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Minijob",
+    "trans": [
+      "名. 小额兼职，月收入不超过规定上限、自己基本不用交税和社保的工作（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Werkstudent",
+    "trans": [
+      "名. 在公司做兼职的在校生，学期中每周最多二十小时（第二、三、四格加 -en；复数 -en；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Sozialversicherung",
+    "trans": [
+      "名. 社会保险，包括医疗、养老、失业、护理和工伤（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Sozialversicherungsnummer",
+    "trans": [
+      "名. 社保号，第一次工作时发给，一辈子用同一个（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Abgaben",
+    "trans": [
+      "名. 税费，从工资里扣的税和社保（多用复数）"
+    ]
+  },
+  {
+    "name": "die Rentenversicherung",
+    "trans": [
+      "名. 养老保险（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Arbeitslosenversicherung",
+    "trans": [
+      "名. 失业保险（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Urlaubsanspruch",
+    "trans": [
+      "名. 应休的假期，法律或合同规定的每年带薪休假天数（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Überstunde",
+    "trans": [
+      "名. 加班（时间）（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Arbeitszeugnis",
+    "trans": [
+      "名. （离职时雇主写的）工作鉴定，在德国求职时要附上（复数 -se）"
+    ]
+  },
+  {
+    "name": "die Arbeitsagentur",
+    "trans": [
+      "名. 劳动局，负责找工作和发失业金（复数 -en；口语）"
+    ]
+  },
+  {
+    "name": "arbeitssuchend",
+    "trans": [
+      "形. 正在找工作的；最晚在合同到期前三个月去登记这一身份"
+    ]
+  },
+  {
+    "name": "das Arbeitslosengeld",
+    "trans": [
+      "名. 失业金（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Elterngeld",
+    "trans": [
+      "名. 育儿津贴，父母在家带新生儿时由国家发放（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Gewerbe",
+    "trans": [
+      "名. 工商经营，生意；自己开店、开网店前要去登记（复数同形）"
+    ]
+  },
+  {
+    "name": "der Stromanbieter",
+    "trans": [
+      "名. 供电公司，可以自己选（复数同形）"
+    ]
+  },
+  {
+    "name": "der Stromzähler",
+    "trans": [
+      "名. 电表（复数同形）"
+    ]
+  },
+  {
+    "name": "ablesen",
+    "trans": [
+      "动. 读（表上的数字）；照着念（可分；现在时 e 变 ie）"
+    ]
+  },
+  {
+    "name": "die Kilowattstunde",
+    "trans": [
+      "名. 度，千瓦时（电量单位）（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Abschlag",
+    "trans": [
+      "名. （电费、煤气费）每月预付的固定数额，每年结算一次；折扣（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Grundversorgung",
+    "trans": [
+      "名. （水电煤的）基本供应；没自己选供电公司时默认的合同，常较贵（一般不用复数）"
+    ]
+  },
+  {
+    "name": "freischalten",
+    "trans": [
+      "动. 开通，激活（线路、手机卡、账号）（可分）"
+    ]
+  },
+  {
+    "name": "die SIM-Karte",
+    "trans": [
+      "名. 手机卡，买的时候要用护照验证身份（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Prepaidkarte",
+    "trans": [
+      "名. 预付费手机卡，没有合同，用多少充多少（复数 -n）"
+    ]
+  },
+  {
+    "name": "aufladen",
+    "trans": [
+      "动. 充值（手机卡）；给……充电（可分；现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "die Flatrate",
+    "trans": [
+      "名. （上网、通话）包月不限量套餐（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Rufnummernmitnahme",
+    "trans": [
+      "名. 携号转网，换运营商时保留原来的号码（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Kundenkonto",
+    "trans": [
+      "名. （公司网站上的）用户账号，可查账单、改资料（复数 -o 变 -en）"
+    ]
+  },
+  {
+    "name": "der Rundfunkbeitrag",
+    "trans": [
+      "名. 广播电视费，每套住房每月都要交，没有电视也要交（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Beitragsnummer",
+    "trans": [
+      "名. 缴费编号，广播费来信右上方的号码，联系时要写（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Befreiung",
+    "trans": [
+      "名. （费用、义务的）免除；解放（复数 -en）"
+    ]
+  },
+  {
+    "name": "stillschweigend",
+    "trans": [
+      "形. 默示的，双方都不说话就算同意的（合同自动续期）"
+    ]
+  },
+  {
+    "name": "fristlos",
+    "trans": [
+      "形. 不必提前通知、立即生效的（解约、解雇）"
+    ]
+  },
+  {
+    "name": "widerrufen",
+    "trans": [
+      "动. 撤销，反悔（网购、上门推销签的合同）；收回（说过的话）（不可分）"
+    ]
+  },
+  {
+    "name": "das Widerrufsrecht",
+    "trans": [
+      "名. 反悔权，网购后 14 天内一般不说理由就能退（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Abonnement",
+    "trans": [
+      "名. 订阅，长期票，按期自动付款（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Abofalle",
+    "trans": [
+      "名. 订阅陷阱，看似免费或试用，点一下就签了收费的长期合同（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Mahnung",
+    "trans": [
+      "名. 催款单；告诫（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Mahngebühr",
+    "trans": [
+      "名. 催款手续费，逾期付款时另加的钱（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Inkassobüro",
+    "trans": [
+      "名. 讨债公司，长期不付账单时会来信（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Verbraucherzentrale",
+    "trans": [
+      "名. 消费者协会，遇到不公平合同、诈骗时可以咨询（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Briefmarke",
+    "trans": [
+      "名. 邮票（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Porto",
+    "trans": [
+      "名. 邮资（复数 -s 或 -o 变 -i）"
+    ]
+  },
+  {
+    "name": "frankieren",
+    "trans": [
+      "动. 给（信、包裹）付邮资，贴邮票"
+    ]
+  },
+  {
+    "name": "das Päckchen",
+    "trans": [
+      "名. 小包裹，便宜，但不保价（复数同形）"
+    ]
+  },
+  {
+    "name": "die Nachnahme",
+    "trans": [
+      "名. 货到付款，收件时把钱交给邮递员（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Lagerfrist",
+    "trans": [
+      "名. （包裹在邮局的）保管期限，过期退回寄件人（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Nachsendeauftrag",
+    "trans": [
+      "名. 信件转寄服务，搬家后把寄到旧址的信转到新址（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Zollamt",
+    "trans": [
+      "名. 海关办事处，国外寄来的包裹有时要自己去取（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "der Zoll",
+    "trans": [
+      "名. 海关；关税（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Retoure",
+    "trans": [
+      "名. 退货，退回的商品（复数 -n）"
+    ]
+  },
+  {
+    "name": "einwerfen",
+    "trans": [
+      "动. 投（信、硬币）（可分；现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "der Fahrausweis",
+    "trans": [
+      "名. 车票（公文和车上广播的说法）（复数 -e；正式用语）"
+    ]
+  },
+  {
+    "name": "die Einzelfahrkarte",
+    "trans": [
+      "名. 单程票，只能坐一次（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Tageskarte",
+    "trans": [
+      "名. 日票，一天内随便坐；（餐馆的）当日菜单（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Monatskarte",
+    "trans": [
+      "名. 月票（复数 -n）"
+    ]
+  },
+  {
+    "name": "entwerten",
+    "trans": [
+      "动. （上车前把车票）打上时间，不打等于无票"
+    ]
+  },
+  {
+    "name": "der Entwerter",
+    "trans": [
+      "名. 打票机，在站台或车门旁（复数同形）"
+    ]
+  },
+  {
+    "name": "die Tarifzone",
+    "trans": [
+      "名. 计价区，坐得越远跨区越多、票越贵（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Verkehrsverbund",
+    "trans": [
+      "名. （一个地区的）公交联合体，一张票可坐公交、电车、地铁（复数 -e，元音可变可不变）"
+    ]
+  },
+  {
+    "name": "die Ermäßigung",
+    "trans": [
+      "名. 优惠，减价（学生、老人、儿童）（复数 -en）"
+    ]
+  },
+  {
+    "name": "schwarzfahren",
+    "trans": [
+      "动. 逃票，无票乘车（可分；现在时 a 变 ä；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "der Kontrolleur",
+    "trans": [
+      "名. 查票员，多穿便衣（复数 -e；女性 -in）"
+    ]
+  },
+  {
+    "name": "das erhöhte Beförderungsentgelt",
+    "trans": [
+      "名. 逃票罚款（公交公司的正式说法），没带票也要先收（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Fahrgast",
+    "trans": [
+      "名. 乘客（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Verspätung",
+    "trans": [
+      "名. 晚点，迟到（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Zugausfall",
+    "trans": [
+      "名. 列车停运，车次取消（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Schienenersatzverkehr",
+    "trans": [
+      "名. （修路、故障时）代替火车、地铁的公交车（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Anschlusszug",
+    "trans": [
+      "名. 接下来要换乘的那班火车（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Zugbindung",
+    "trans": [
+      "名. 限定车次（便宜票只能坐票上写的那趟）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Fahrgastrechte",
+    "trans": [
+      "名. 乘客权利，如火车晚点太久可以要求退一部分票款（只用复数）"
+    ]
+  },
+  {
+    "name": "das Fundbüro",
+    "trans": [
+      "名. 失物招领处（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Studiengang",
+    "trans": [
+      "名. （大学的）专业，学位课程（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Matrikelnummer",
+    "trans": [
+      "名. 学号，考试、写邮件给学校都要写（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Pflichtmodul",
+    "trans": [
+      "名. 必修课模块（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Sprechstunde",
+    "trans": [
+      "名. （教授、机关的）答疑时间，接待时间；（医生的）门诊时间（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Prüfungsamt",
+    "trans": [
+      "名. 考试办公室，管报名、成绩和病假条（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "die Klausur",
+    "trans": [
+      "名. 笔试，大考（复数 -en）"
+    ]
+  },
+  {
+    "name": "beantragen",
+    "trans": [
+      "动. 申请"
+    ]
+  },
+  {
+    "name": "der Antrag",
+    "trans": [
+      "名. 申请（书）（auf +A；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "einreichen",
+    "trans": [
+      "动. 提交，递交（申请、材料）（可分）"
+    ]
+  },
+  {
+    "name": "beifügen",
+    "trans": [
+      "动. 随信附上（可分）"
+    ]
+  },
+  {
+    "name": "der Nachweis",
+    "trans": [
+      "名. 证明，凭证（复数 -e）"
+    ]
+  },
+  {
+    "name": "versäumen",
+    "trans": [
+      "动. 错过，耽误"
+    ]
+  },
+  {
+    "name": "die Bearbeitungszeit",
+    "trans": [
+      "名. 办理时间，审批要等多久（复数 -en）"
+    ]
+  },
+  {
+    "name": "formlos",
+    "trans": [
+      "形. 不用专门表格的，自己写几句就行的（申请）"
+    ]
+  },
+  {
+    "name": "sehr geehrte Damen und Herren",
+    "trans": [
+      "短. 尊敬的女士们、先生们（正式信件开头，不知道收信人姓名时用）"
+    ]
+  },
+  {
+    "name": "hiermit",
+    "trans": [
+      "副. 特此，以此（公文用语）"
+    ]
+  },
+  {
+    "name": "das Anliegen",
+    "trans": [
+      "名. （来办的）事情，请求（复数同形）"
+    ]
+  },
+  {
+    "name": "unverzüglich",
+    "trans": [
+      "形. 立即的，毫不拖延的（公文用语，看到这个词就要马上办）"
+    ]
+  },
+  {
+    "name": "genehmigen",
+    "trans": [
+      "动. 批准，许可"
+    ]
+  },
+  {
+    "name": "die Begründung",
+    "trans": [
+      "名. 理由，说明（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Hochschulzugangsberechtigung",
+    "trans": [
+      "名. 大学入学资格，外国学历要先证明够得上（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Bewerbungsfrist",
+    "trans": [
+      "名. 申请截止日期（复数 -en）"
+    ]
+  },
+  {
+    "name": "zulassungsbeschränkt",
+    "trans": [
+      "形. （专业）限制录取名额的"
+    ]
+  },
+  {
+    "name": "zulassungsfrei",
+    "trans": [
+      "形. （专业）不限名额的，符合条件就能上"
+    ]
+  },
+  {
+    "name": "das Studienkolleg",
+    "trans": [
+      "名. 大学预科，外国高中学历还不够直接上大学时读一年（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Zulassungsbescheid",
+    "trans": [
+      "名. 录取通知书（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Immatrikulation",
+    "trans": [
+      "名. 大学注册入学，拿到录取后在规定日期内办（复数 -en）"
+    ]
+  },
+  {
+    "name": "immatrikulieren",
+    "trans": [
+      "动. （sich）注册入学；（学校）给……注册"
+    ]
+  },
+  {
+    "name": "die Immatrikulationsbescheinigung",
+    "trans": [
+      "名. 在读证明，办居留、买学生票都要用，每学期可下载（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Semesterbeitrag",
+    "trans": [
+      "名. 每学期交给大学的杂费，不是学费，多数含交通票（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Studiengebühr",
+    "trans": [
+      "名. 学费，多用复数；公立大学大多不收（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Studierendenausweis",
+    "trans": [
+      "名. 学生证（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Studentenwerk",
+    "trans": [
+      "名. 大学生服务中心，管宿舍、食堂、助学金和心理咨询，有的城市已改用中性的新名称（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Rückmeldung",
+    "trans": [
+      "名. 每学期的续注册，按时交杂费就算办好；反馈（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Urlaubssemester",
+    "trans": [
+      "名. 休学的学期，因实习、生病等申请（复数同形）"
+    ]
+  },
+  {
+    "name": "die Exmatrikulation",
+    "trans": [
+      "名. 注销学籍，毕业或退学时办（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Semesterticket",
+    "trans": [
+      "名. 大学生学期交通票（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Fachschaft",
+    "trans": [
+      "名. 院系学生会，帮新生选课、有往年试题（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Wintersemester",
+    "trans": [
+      "名. 冬季学期，十月开始，多数专业从这时入学（复数同形）"
+    ]
+  },
+  {
+    "name": "das Vorlesungsverzeichnis",
+    "trans": [
+      "名. 课程目录，选课时查时间和教室（复数 -se）"
+    ]
+  },
+  {
+    "name": "die Studienordnung",
+    "trans": [
+      "名. 培养方案，规定要修哪些课、怎样才算修完（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Wahlmodul",
+    "trans": [
+      "名. 选修课模块（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Leistungspunkt",
+    "trans": [
+      "名. 学分，多用复数（复数 -e）"
+    ]
+  },
+  {
+    "name": "anrechnen",
+    "trans": [
+      "动. 承认并计入（以前修的学分、工龄）；把……算进（可分）"
+    ]
+  },
+  {
+    "name": "die Regelstudienzeit",
+    "trans": [
+      "名. 标准学制，本科多为六个学期，超过也可以继续读（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Prüfungsanmeldung",
+    "trans": [
+      "名. 考试报名，德国的大学要自己报，错过就不能考（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Hausarbeit",
+    "trans": [
+      "名. 学期论文，课程论文；家务活（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Abgabefrist",
+    "trans": [
+      "名. 交稿期限，交作业的截止日期（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Rücktritt",
+    "trans": [
+      "名. 退考，退出（合同、预订）；辞职，下台（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Attest",
+    "trans": [
+      "名. 医生证明，因病不能考试时要交（复数 -e）"
+    ]
+  },
+  {
+    "name": "durchfallen",
+    "trans": [
+      "动. （考试）不及格，没通过（bei / in +D；可分；现在时 a 变 ä；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "die Wiederholungsprüfung",
+    "trans": [
+      "名. 补考，重考，次数有限，用完就不能再读这个专业（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Stipendium",
+    "trans": [
+      "名. 奖学金（复数 -um 变 -en）"
+    ]
+  },
+  {
+    "name": "die Notenübersicht",
+    "trans": [
+      "名. 成绩单（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Antragsteller",
+    "trans": [
+      "名. 申请人，表格用语（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Unterlagen",
+    "trans": [
+      "名. 材料，文件（复数形式）"
+    ]
+  },
+  {
+    "name": "die Anlage",
+    "trans": [
+      "名. （信、邮件的）附件；设施；投资（复数 -n）"
+    ]
+  },
+  {
+    "name": "nachreichen",
+    "trans": [
+      "动. 补交（缺的材料）（可分）"
+    ]
+  },
+  {
+    "name": "vorlegen",
+    "trans": [
+      "动. 出示，提交（可分）"
+    ]
+  },
+  {
+    "name": "vollständig",
+    "trans": [
+      "形. 齐全的，完整的"
+    ]
+  },
+  {
+    "name": "das Original",
+    "trans": [
+      "名. 原件；原作（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Frist",
+    "trans": [
+      "名. 期限（复数 -en）"
+    ]
+  },
+  {
+    "name": "fristgerecht",
+    "trans": [
+      "形. 按期的，在规定期限内的（公文用语）"
+    ]
+  },
+  {
+    "name": "rückwirkend",
+    "trans": [
+      "形. 追溯的，从过去某天算起有效的"
+    ]
+  },
+  {
+    "name": "die Eingangsbestätigung",
+    "trans": [
+      "名. 收件确认，证明材料已收到，不代表批准（复数 -en）"
+    ]
+  },
+  {
+    "name": "persönlich erscheinen",
+    "trans": [
+      "短. 本人到场（公文用语）"
+    ]
+  },
+  {
+    "name": "das Schreiben",
+    "trans": [
+      "名. （正式的）信函（复数同形）"
+    ]
+  },
+  {
+    "name": "der Betreff",
+    "trans": [
+      "名. （信、邮件的）主题行（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Aktenzeichen",
+    "trans": [
+      "名. 案卷编号，机关来信右上方的号，回信和打电话时要报（复数同形）"
+    ]
+  },
+  {
+    "name": "bezüglich",
+    "trans": [
+      "介. 关于（+G；公文用语）"
+    ]
+  },
+  {
+    "name": "die Rückfrage",
+    "trans": [
+      "名. （对方回过头来的）追问，进一步询问（复数 -n）"
+    ]
+  },
+  {
+    "name": "mitteilen",
+    "trans": [
+      "动. 告知，通知（可分；+D）"
+    ]
+  },
+  {
+    "name": "der Bescheid",
+    "trans": [
+      "名. （机关的）正式决定通知书，写明批准还是拒绝；消息（复数 -e）"
+    ]
+  },
+  {
+    "name": "bewilligen",
+    "trans": [
+      "动. 批准，准予（补助、款项）"
+    ]
+  },
+  {
+    "name": "ablehnen",
+    "trans": [
+      "动. 拒绝，驳回（可分）"
+    ]
+  },
+  {
+    "name": "Widerspruch einlegen",
+    "trans": [
+      "短. （对机关的决定）提出异议，多要在一个月内书面进行"
+    ]
+  },
+  {
+    "name": "die Rechtsbehelfsbelehrung",
+    "trans": [
+      "名. 申诉权利说明，决定书末尾的一段，写明向哪里、多久内可以申诉（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Anspruch",
+    "trans": [
+      "名. （依法应得的）权利，资格（auf +A）；要求（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "wahrheitsgemäß",
+    "trans": [
+      "形. 如实的（填表用语）"
+    ]
+  },
+  {
+    "name": "mit freundlichen Grüßen",
+    "trans": [
+      "短. 此致敬礼（正式信件和邮件的结尾）"
+    ]
+  }
+]

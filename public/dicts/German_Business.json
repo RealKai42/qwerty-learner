@@ -1,0 +1,2762 @@
+[
+  {
+    "name": "das Familienunternehmen",
+    "trans": [
+      "名. 家族企业（复数同形）"
+    ]
+  },
+  {
+    "name": "der Mittelstand",
+    "trans": [
+      "名. 中小企业（总称）；中产阶层（无复数）"
+    ]
+  },
+  {
+    "name": "der Kleinunternehmer",
+    "trans": [
+      "名. 小规模经营者，营业额低于规定上限、不用收增值税（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Rechtsform",
+    "trans": [
+      "名. （企业的）法律形式（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Kapitalgesellschaft",
+    "trans": [
+      "名. 资合公司，以出资为基础、公司自己承担责任（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Personengesellschaft",
+    "trans": [
+      "名. 人合公司，合伙企业，合伙人通常要用私人财产承担责任（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Aktiengesellschaft",
+    "trans": [
+      "名. 股份公司（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Gesellschafter",
+    "trans": [
+      "名. （有限责任公司或合伙企业的）股东，合伙人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Aktionär",
+    "trans": [
+      "名. 股东（复数 -e；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Hauptversammlung",
+    "trans": [
+      "名. （股份公司的）股东大会（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Aufsichtsrat",
+    "trans": [
+      "名. 监事会，负责任命和监督董事会；监事（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Vorstand",
+    "trans": [
+      "名. 董事会，理事会（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Prokurist",
+    "trans": [
+      "名. 有登记代理权的经理人，可代表公司签字（第二、三、四格加 -en；复数 -en；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Vollmacht",
+    "trans": [
+      "名. 授权书，代理权（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Handelsregister",
+    "trans": [
+      "名. 商业登记簿，可查到公司的法人代表、资本等信息（复数同形）"
+    ]
+  },
+  {
+    "name": "der Firmensitz",
+    "trans": [
+      "名. 公司总部所在地，注册地（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Stammkapital",
+    "trans": [
+      "名. （有限责任公司的）注册资本（无复数）"
+    ]
+  },
+  {
+    "name": "die Satzung",
+    "trans": [
+      "名. （公司、协会的）章程（复数 -en）"
+    ]
+  },
+  {
+    "name": "haften",
+    "trans": [
+      "动. （依法）承担责任，赔偿（für +A）；附着，粘住"
+    ]
+  },
+  {
+    "name": "der Inhaber",
+    "trans": [
+      "名. 所有者，业主；持有人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Wettbewerber",
+    "trans": [
+      "名. 竞争对手，竞争企业（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Marktanteil",
+    "trans": [
+      "名. 市场份额（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Nachfrage",
+    "trans": [
+      "名. 需求；询问（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Marktforschung",
+    "trans": [
+      "名. 市场调研（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Zielgruppe",
+    "trans": [
+      "名. 目标群体，目标客户（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Alleinstellungsmerkmal",
+    "trans": [
+      "名. 独特卖点，别家没有的优势（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Marktlücke",
+    "trans": [
+      "名. 市场空白，尚无人满足的需求（复数 -n）"
+    ]
+  },
+  {
+    "name": "gesättigt",
+    "trans": [
+      "形. （市场、溶液）饱和的；吃饱的"
+    ]
+  },
+  {
+    "name": "die Werbekampagne",
+    "trans": [
+      "名. 广告宣传活动（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Werbeagentur",
+    "trans": [
+      "名. 广告公司（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Markteinführung",
+    "trans": [
+      "名. （新产品）上市，投放市场（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Markenzeichen",
+    "trans": [
+      "名. 商标，标志；（人或企业的）招牌特征（复数同形）"
+    ]
+  },
+  {
+    "name": "der Bekanntheitsgrad",
+    "trans": [
+      "名. 知名度（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Rabattaktion",
+    "trans": [
+      "名. 打折促销活动（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Werbegeschenk",
+    "trans": [
+      "名. 宣传小礼品，如印有公司标志的圆珠笔（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Pressemitteilung",
+    "trans": [
+      "名. 新闻稿（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Stammkunde",
+    "trans": [
+      "名. 老客户，常客（第二、三、四格加 -n；复数 -n；女性 -in，去掉词尾 -e）"
+    ]
+  },
+  {
+    "name": "der Neukunde",
+    "trans": [
+      "名. 新客户（第二、三、四格加 -n；复数 -n；女性 -in，去掉词尾 -e）"
+    ]
+  },
+  {
+    "name": "der Umsatz",
+    "trans": [
+      "名. 营业额，销售额（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Verkaufszahlen",
+    "trans": [
+      "名. 销量，销售数据（只用复数）"
+    ]
+  },
+  {
+    "name": "der Gründer",
+    "trans": [
+      "名. 创始人，创办者（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Geschäftsidee",
+    "trans": [
+      "名. 创业点子，经营构想（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Geschäftsplan",
+    "trans": [
+      "名. 商业计划书，向银行贷款时常要提交（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Startkapital",
+    "trans": [
+      "名. 启动资金（无复数）"
+    ]
+  },
+  {
+    "name": "das Geschäftsmodell",
+    "trans": [
+      "名. 商业模式（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Kerngeschäft",
+    "trans": [
+      "名. 核心业务，主营业务（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Geschäftsfeld",
+    "trans": [
+      "名. 业务领域（复数 -er）"
+    ]
+  },
+  {
+    "name": "expandieren",
+    "trans": [
+      "动. （企业）扩张，拓展业务"
+    ]
+  },
+  {
+    "name": "die Niederlassung",
+    "trans": [
+      "名. 分公司，分支机构（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Mutterkonzern",
+    "trans": [
+      "名. 母公司（集团）（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Tochtergesellschaft",
+    "trans": [
+      "名. 子公司（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Gemeinschaftsunternehmen",
+    "trans": [
+      "名. 合资企业（复数同形）"
+    ]
+  },
+  {
+    "name": "die Beteiligung",
+    "trans": [
+      "名. 参股，股份；参与（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Übernahme",
+    "trans": [
+      "名. （对公司的）收购；接管，接受（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Fusion",
+    "trans": [
+      "名. （公司）合并（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Umstrukturierung",
+    "trans": [
+      "名. （企业）重组，结构调整（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Stellenabbau",
+    "trans": [
+      "名. 裁员，削减岗位（无复数）"
+    ]
+  },
+  {
+    "name": "zahlungsunfähig",
+    "trans": [
+      "形. 无支付能力的，付不出到期款项的"
+    ]
+  },
+  {
+    "name": "die Insolvenz",
+    "trans": [
+      "名. 破产，无力偿债（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Insolvenzverwalter",
+    "trans": [
+      "名. 破产管理人，由法院指定（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Wettbewerb",
+    "trans": [
+      "名. （市场）竞争；比赛，竞赛（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Marktführer",
+    "trans": [
+      "名. 市场领导者，行业龙头（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "das Kaufverhalten",
+    "trans": [
+      "名. 购买行为，消费习惯（无复数）"
+    ]
+  },
+  {
+    "name": "die Kaufkraft",
+    "trans": [
+      "名. 购买力（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Endverbraucher",
+    "trans": [
+      "名. 最终消费者（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "wettbewerbsfähig",
+    "trans": [
+      "形. 有竞争力的"
+    ]
+  },
+  {
+    "name": "der Absatzmarkt",
+    "trans": [
+      "名. 销售市场（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Binnenmarkt",
+    "trans": [
+      "名. 国内市场；（欧盟）单一市场（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Preiskampf",
+    "trans": [
+      "名. 价格战（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Preisabsprache",
+    "trans": [
+      "名. （企业间违法的）串通定价（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Monopol",
+    "trans": [
+      "名. 垄断，独家经营权（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Kartellamt",
+    "trans": [
+      "名. 反垄断局（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "bewerben",
+    "trans": [
+      "动. （为产品）做广告，宣传；（sich）申请，应聘（现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "vermarkten",
+    "trans": [
+      "动. 推销，包装推向市场"
+    ]
+  },
+  {
+    "name": "die Vermarktung",
+    "trans": [
+      "名. 营销，推向市场（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Sortiment",
+    "trans": [
+      "名. （商店的）商品种类（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Produktpalette",
+    "trans": [
+      "名. 产品系列，全部产品种类（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Preisgestaltung",
+    "trans": [
+      "名. 定价，定价策略（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Öffentlichkeitsarbeit",
+    "trans": [
+      "名. 公关，公共关系工作（无复数）"
+    ]
+  },
+  {
+    "name": "die Kundenbindung",
+    "trans": [
+      "名. 维系客户，提高客户忠诚度（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Kundenstamm",
+    "trans": [
+      "名. 固定客户群（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Kundenzufriedenheit",
+    "trans": [
+      "名. 客户满意度（无复数）"
+    ]
+  },
+  {
+    "name": "der Vertrieb",
+    "trans": [
+      "名. 销售（部门）（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Absatz",
+    "trans": [
+      "名. 销量，销售；段落；鞋跟（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Außendienst",
+    "trans": [
+      "名. 外勤，上门拜访客户的销售工作（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Handelsvertreter",
+    "trans": [
+      "名. （独立的）销售代理，靠提成代理推销（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Provision",
+    "trans": [
+      "名. 佣金，提成（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Großhandel",
+    "trans": [
+      "名. 批发业（无复数）"
+    ]
+  },
+  {
+    "name": "der Großhändler",
+    "trans": [
+      "名. 批发商（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Einzelhandel",
+    "trans": [
+      "名. 零售业（无复数）"
+    ]
+  },
+  {
+    "name": "der Zwischenhändler",
+    "trans": [
+      "名. 中间商（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Onlinehandel",
+    "trans": [
+      "名. 电商，网上零售（无复数）"
+    ]
+  },
+  {
+    "name": "der Versandhandel",
+    "trans": [
+      "名. 邮购业，把货寄到顾客家里的零售方式（无复数）"
+    ]
+  },
+  {
+    "name": "die Filiale",
+    "trans": [
+      "名. 分店，分行（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Vertriebspartner",
+    "trans": [
+      "名. 经销合作伙伴（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Lizenz",
+    "trans": [
+      "名. 许可证，（软件等的）使用授权（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Einkaufspreis",
+    "trans": [
+      "名. 进货价（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Verkaufspreis",
+    "trans": [
+      "名. 售价（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Handelsspanne",
+    "trans": [
+      "名. 进销差价，商业毛利（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Anfrage",
+    "trans": [
+      "名. 询价（函）；询问，咨询（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Angebot",
+    "trans": [
+      "名. 报价；特价（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Stückpreis",
+    "trans": [
+      "名. 单价（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Muster",
+    "trans": [
+      "名. 样品；图案；榜样（复数同形）"
+    ]
+  },
+  {
+    "name": "der Mengenrabatt",
+    "trans": [
+      "名. 批量折扣，买得多给的优惠（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Preisnachlass",
+    "trans": [
+      "名. 减价，降价优惠（复数 -e，或 -e 加元音变音）"
+    ]
+  },
+  {
+    "name": "das Skonto",
+    "trans": [
+      "名. 提前付款的现金折扣，通常为百分之二到三（复数 -s）"
+    ]
+  },
+  {
+    "name": "verhandeln",
+    "trans": [
+      "动. 谈判，商谈（über +A）；审理（案件）"
+    ]
+  },
+  {
+    "name": "der Verhandlungspartner",
+    "trans": [
+      "名. 谈判对手，谈判的对方（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Verhandlungsspielraum",
+    "trans": [
+      "名. 谈判余地，还价空间（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Schmerzgrenze",
+    "trans": [
+      "名. 底线，能承受的极限（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Bedenkzeit",
+    "trans": [
+      "名. 考虑的时间（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Zugeständnis",
+    "trans": [
+      "名. 让步（复数 -se）"
+    ]
+  },
+  {
+    "name": "nachgeben",
+    "trans": [
+      "动. 让步，妥协（可分；现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "die Auftragsbestätigung",
+    "trans": [
+      "名. 订单确认书（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Lieferant",
+    "trans": [
+      "名. 供货商；送货人（第二、三、四格加 -en；复数 -en；女性 -in）"
+    ]
+  },
+  {
+    "name": "auf Lager",
+    "trans": [
+      "短. 有库存，有现货"
+    ]
+  },
+  {
+    "name": "die Lieferzeit",
+    "trans": [
+      "名. 交货所需时间，供货周期（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Kaufvertrag",
+    "trans": [
+      "名. 买卖合同，购销合同（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "unterzeichnen",
+    "trans": [
+      "动. 签署（合同、协议等；正式）"
+    ]
+  },
+  {
+    "name": "frei Haus",
+    "trans": [
+      "短. 送货上门、运费由卖方承担"
+    ]
+  },
+  {
+    "name": "der Ladenhüter",
+    "trans": [
+      "名. 滞销货（复数同形）"
+    ]
+  },
+  {
+    "name": "anfordern",
+    "trans": [
+      "动. （向对方）索取，要求提供（可分）"
+    ]
+  },
+  {
+    "name": "der Kostenvoranschlag",
+    "trans": [
+      "名. 费用预估单，施工或维修前的估价（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Preisliste",
+    "trans": [
+      "名. 价目表（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Listenpreis",
+    "trans": [
+      "名. 目录价，（打折前的）标价（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Nettopreis",
+    "trans": [
+      "名. 不含税价格，净价（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Bruttopreis",
+    "trans": [
+      "名. 含税价格（复数 -e）"
+    ]
+  },
+  {
+    "name": "zuzüglich",
+    "trans": [
+      "介. 另加，不含在内（+G）"
+    ]
+  },
+  {
+    "name": "abzüglich",
+    "trans": [
+      "介. 扣除，减去（+G）"
+    ]
+  },
+  {
+    "name": "die Stückzahl",
+    "trans": [
+      "名. 件数，数量（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Mindestbestellmenge",
+    "trans": [
+      "名. 最低起订量（复数 -n）"
+    ]
+  },
+  {
+    "name": "unverbindlich",
+    "trans": [
+      "形. 没有约束力的，不必承担义务的"
+    ]
+  },
+  {
+    "name": "freibleibend",
+    "trans": [
+      "形. （报价）无约束力的，卖方保留更改权的"
+    ]
+  },
+  {
+    "name": "die Ausschreibung",
+    "trans": [
+      "名. 招标；招聘启事（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Verhandlung",
+    "trans": [
+      "名. 谈判；（法庭）审理（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Geschäftspartner",
+    "trans": [
+      "名. 生意伙伴，合作方（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Geschäftsbeziehung",
+    "trans": [
+      "名. 业务往来，商业关系（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Preisvorstellung",
+    "trans": [
+      "名. 心理价位，期望的价格（复数 -en）"
+    ]
+  },
+  {
+    "name": "überteuert",
+    "trans": [
+      "形. 价格过高的，太贵的"
+    ]
+  },
+  {
+    "name": "das Gegenangebot",
+    "trans": [
+      "名. 还盘，还价（复数 -e）"
+    ]
+  },
+  {
+    "name": "feilschen",
+    "trans": [
+      "动. 讨价还价（um +A）"
+    ]
+  },
+  {
+    "name": "die Rücksprache",
+    "trans": [
+      "名. 商量，（向负责人）请示（复数 -n）"
+    ]
+  },
+  {
+    "name": "aushandeln",
+    "trans": [
+      "动. 谈妥，通过谈判达成（可分）"
+    ]
+  },
+  {
+    "name": "die Einigung",
+    "trans": [
+      "名. 一致，协议；统一（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Absichtserklärung",
+    "trans": [
+      "名. 意向书（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Geheimhaltung",
+    "trans": [
+      "名. 保密（无复数）"
+    ]
+  },
+  {
+    "name": "die Konditionen",
+    "trans": [
+      "名. （价格、付款等方面的）条件（只用复数）"
+    ]
+  },
+  {
+    "name": "die Bestellung",
+    "trans": [
+      "名. 订单，订购；（餐馆）点的菜（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Auftrag",
+    "trans": [
+      "名. 订单；任务（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Auftraggeber",
+    "trans": [
+      "名. 委托方，客户，甲方（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Auftragnehmer",
+    "trans": [
+      "名. 承接方，承包方，乙方（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Auftragslage",
+    "trans": [
+      "名. 订单状况，接单情况（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Großauftrag",
+    "trans": [
+      "名. 大订单（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Artikelnummer",
+    "trans": [
+      "名. 货号（复数 -n）"
+    ]
+  },
+  {
+    "name": "beliefern",
+    "trans": [
+      "动. 供货给，给……送货（mit +D）"
+    ]
+  },
+  {
+    "name": "lieferbar",
+    "trans": [
+      "形. 可供货的，有货的"
+    ]
+  },
+  {
+    "name": "vorrätig",
+    "trans": [
+      "形. 有现货的"
+    ]
+  },
+  {
+    "name": "die Lieferfrist",
+    "trans": [
+      "名. 交货期限（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Liefertermin",
+    "trans": [
+      "名. 交货日期（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Teillieferung",
+    "trans": [
+      "名. 分批交货，部分交货（复数 -en）"
+    ]
+  },
+  {
+    "name": "stornieren",
+    "trans": [
+      "动. 取消（订单、预订）"
+    ]
+  },
+  {
+    "name": "nachbestellen",
+    "trans": [
+      "动. 补订，追加订购（可分）"
+    ]
+  },
+  {
+    "name": "die Nachbestellung",
+    "trans": [
+      "名. 追加订单，补订（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Rahmenvertrag",
+    "trans": [
+      "名. 框架合同（先定价格和条件，具体数量以后再定；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Vertragspartner",
+    "trans": [
+      "名. 合同当事人，签约方（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Vertragsentwurf",
+    "trans": [
+      "名. 合同草案（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Vertragsabschluss",
+    "trans": [
+      "名. 签订合同，签约（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Laufzeit",
+    "trans": [
+      "名. （合同、贷款的）期限，有效期（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Kündigungsfrist",
+    "trans": [
+      "名. 解约要提前的期限；房客退租一般要提前三个月（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Klausel",
+    "trans": [
+      "名. （合同中的）条款（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Geschäftsbedingungen",
+    "trans": [
+      "名. 交易条款，合同中附的通用条款（只用复数）"
+    ]
+  },
+  {
+    "name": "die Lieferbedingungen",
+    "trans": [
+      "名. 交货条件，规定谁付运费、谁担风险（只用复数）"
+    ]
+  },
+  {
+    "name": "die Zahlungsbedingungen",
+    "trans": [
+      "名. 付款条件（只用复数）"
+    ]
+  },
+  {
+    "name": "der Eigentumsvorbehalt",
+    "trans": [
+      "名. 所有权保留，货款付清前货物仍归卖方（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Vertragsstrafe",
+    "trans": [
+      "名. 违约金（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Schadensersatz",
+    "trans": [
+      "名. 损害赔偿（无复数）"
+    ]
+  },
+  {
+    "name": "die Haftung",
+    "trans": [
+      "名. （法律上的）赔偿责任（一般不用复数）"
+    ]
+  },
+  {
+    "name": "höhere Gewalt",
+    "trans": [
+      "短. 不可抗力，如地震、洪水、战争"
+    ]
+  },
+  {
+    "name": "der Erfüllungsort",
+    "trans": [
+      "名. （合同规定的）履行地（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Gerichtsstand",
+    "trans": [
+      "名. 管辖法院所在地，合同中约定打官司的地方（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Schiedsgericht",
+    "trans": [
+      "名. 仲裁庭，仲裁机构（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Versand",
+    "trans": [
+      "名. 寄送，发货（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Spedition",
+    "trans": [
+      "名. 货运公司，货运代理公司（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Spediteur",
+    "trans": [
+      "名. 货运代理人，承运商（复数 -e；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Fracht",
+    "trans": [
+      "名. 货物；运费（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Frachtkosten",
+    "trans": [
+      "名. 运费（只用复数）"
+    ]
+  },
+  {
+    "name": "der Frachtbrief",
+    "trans": [
+      "名. （公路、铁路、空运的）运单（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Lieferschein",
+    "trans": [
+      "名. 送货单，随货的清单，收货时要核对（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Packliste",
+    "trans": [
+      "名. 装箱单；（旅行）行李清单（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Seefracht",
+    "trans": [
+      "名. 海运，海运货物；海运费（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Luftfracht",
+    "trans": [
+      "名. 空运，空运货物；空运费（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Güterzug",
+    "trans": [
+      "名. 货运列车（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Frachter",
+    "trans": [
+      "名. 货船；货机（复数同形）"
+    ]
+  },
+  {
+    "name": "der Container",
+    "trans": [
+      "名. 集装箱；（装建筑垃圾的）大垃圾箱（复数同形）"
+    ]
+  },
+  {
+    "name": "die Lieferkette",
+    "trans": [
+      "名. 供应链（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Bestimmungsort",
+    "trans": [
+      "名. 目的地（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Transportversicherung",
+    "trans": [
+      "名. 货物运输保险（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Versandkosten",
+    "trans": [
+      "名. 寄送费，邮费（只用复数）"
+    ]
+  },
+  {
+    "name": "ab Werk",
+    "trans": [
+      "短. 工厂交货（价），运费和风险由买方承担"
+    ]
+  },
+  {
+    "name": "zustellen",
+    "trans": [
+      "动. 投递，送达（可分）"
+    ]
+  },
+  {
+    "name": "die Verpackung",
+    "trans": [
+      "名. 包装（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Palette",
+    "trans": [
+      "名. （装货用的）托盘；（产品等的）系列（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Gabelstapler",
+    "trans": [
+      "名. 叉车（复数同形）"
+    ]
+  },
+  {
+    "name": "der Zoll",
+    "trans": [
+      "名. 海关；关税（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Zollanmeldung",
+    "trans": [
+      "名. 报关，报关单（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Zollabfertigung",
+    "trans": [
+      "名. 清关，海关办理放行手续（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Zollamt",
+    "trans": [
+      "名. 海关办事处，国外寄来的包裹有时要自己去取（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "die Handelsrechnung",
+    "trans": [
+      "名. 商业发票，报关用的单据（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Ursprungszeugnis",
+    "trans": [
+      "名. 原产地证明（复数 -se）"
+    ]
+  },
+  {
+    "name": "importieren",
+    "trans": [
+      "动. 进口"
+    ]
+  },
+  {
+    "name": "der Exporteur",
+    "trans": [
+      "名. 出口商（复数 -e；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Messe",
+    "trans": [
+      "名. 展览会，博览会（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Aussteller",
+    "trans": [
+      "名. 参展商；开具人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Messestand",
+    "trans": [
+      "名. 展位，展台（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Messehalle",
+    "trans": [
+      "名. 展馆，展厅（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Fachbesucher",
+    "trans": [
+      "名. 专业观众，业内参观者（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Neuheit",
+    "trans": [
+      "名. 新产品，新事物（复数 -en）"
+    ]
+  },
+  {
+    "name": "vorführen",
+    "trans": [
+      "动. 演示，展示（可分）"
+    ]
+  },
+  {
+    "name": "die Rechnung",
+    "trans": [
+      "名. 账单，发票（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Anzahlung",
+    "trans": [
+      "名. 预付款，订金（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Laderampe",
+    "trans": [
+      "名. 装卸台（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Ladung",
+    "trans": [
+      "名. （车、船装载的）货物，一车货（复数 -en）"
+    ]
+  },
+  {
+    "name": "beladen",
+    "trans": [
+      "动. 给（车、船）装货（mit +D；现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "entladen",
+    "trans": [
+      "动. 卸货，卸空（现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "verladen",
+    "trans": [
+      "动. 把（货物）装上车或船（现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "das Bruttogewicht",
+    "trans": [
+      "名. 毛重，含包装的重量（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Nettogewicht",
+    "trans": [
+      "名. 净重（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Gefahrgut",
+    "trans": [
+      "名. 危险品，运输时有特殊规定（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "das Zwischenlager",
+    "trans": [
+      "名. 中间仓库，周转库（复数同形）"
+    ]
+  },
+  {
+    "name": "der Lagerist",
+    "trans": [
+      "名. 仓库管理员（第二、三、四格加 -en；复数 -en；女性 -in）"
+    ]
+  },
+  {
+    "name": "lagern",
+    "trans": [
+      "动. 存放，储存；给（病人）摆放体位"
+    ]
+  },
+  {
+    "name": "die Lagerhaltung",
+    "trans": [
+      "名. 仓储，库存管理（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Lagerbestand",
+    "trans": [
+      "名. 库存量（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Engpass",
+    "trans": [
+      "名. （人手、供货的）紧缺，瓶颈（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Sendungsnummer",
+    "trans": [
+      "名. 快递单号，用来查包裹到哪儿了（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Wareneingang",
+    "trans": [
+      "名. 收货，来料；收货处（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "ausliefern",
+    "trans": [
+      "动. 发货，送货（可分）"
+    ]
+  },
+  {
+    "name": "verzollen",
+    "trans": [
+      "动. 为……缴纳关税，报关"
+    ]
+  },
+  {
+    "name": "zollfrei",
+    "trans": [
+      "形. 免关税的"
+    ]
+  },
+  {
+    "name": "der Zolltarif",
+    "trans": [
+      "名. 关税税则，关税税率表（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Einfuhr",
+    "trans": [
+      "名. 进口；进口货物（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Ausfuhr",
+    "trans": [
+      "名. 出口；出口货物（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Einfuhrumsatzsteuer",
+    "trans": [
+      "名. 进口增值税，从欧盟以外进口时由海关征收（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Ursprungsland",
+    "trans": [
+      "名. 原产国（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "der Warenwert",
+    "trans": [
+      "名. 货物价值，货值（复数 -e）"
+    ]
+  },
+  {
+    "name": "exportieren",
+    "trans": [
+      "动. 出口"
+    ]
+  },
+  {
+    "name": "der Importeur",
+    "trans": [
+      "名. 进口商（复数 -e；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Konformitätserklärung",
+    "trans": [
+      "名. 符合性声明（也叫合格声明），厂家声明产品符合欧盟规定（复数 -en）"
+    ]
+  },
+  {
+    "name": "beschlagnahmen",
+    "trans": [
+      "动. （官方）没收，扣押"
+    ]
+  },
+  {
+    "name": "der Außenhandel",
+    "trans": [
+      "名. 对外贸易，外贸（无复数）"
+    ]
+  },
+  {
+    "name": "der Handelspartner",
+    "trans": [
+      "名. 贸易伙伴（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Freihandel",
+    "trans": [
+      "名. 自由贸易（无复数）"
+    ]
+  },
+  {
+    "name": "das Freihandelsabkommen",
+    "trans": [
+      "名. 自由贸易协定（复数同形）"
+    ]
+  },
+  {
+    "name": "der Strafzoll",
+    "trans": [
+      "名. 惩罚性关税（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Handelshemmnis",
+    "trans": [
+      "名. 贸易壁垒（复数 -se）"
+    ]
+  },
+  {
+    "name": "das Embargo",
+    "trans": [
+      "名. 禁运（复数 -s）"
+    ]
+  },
+  {
+    "name": "das Drittland",
+    "trans": [
+      "名. （欧盟以外的）第三国（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "die Ausfuhrgenehmigung",
+    "trans": [
+      "名. 出口许可证（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Messegelände",
+    "trans": [
+      "名. 展览中心，展会场地（复数同形）"
+    ]
+  },
+  {
+    "name": "ausstellen",
+    "trans": [
+      "动. 展出；开具（证件等）（可分）"
+    ]
+  },
+  {
+    "name": "die Vorführung",
+    "trans": [
+      "名. 演示；（电影）放映（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Kontaktaufnahme",
+    "trans": [
+      "名. 取得联系，初次联系（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Rechnungsbetrag",
+    "trans": [
+      "名. 账单金额（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Rechnungsnummer",
+    "trans": [
+      "名. 账单号，发票号（复数 -n）"
+    ]
+  },
+  {
+    "name": "in Rechnung stellen",
+    "trans": [
+      "短. 把（费用）记在账上，向（某人）收费（书面；+D 某人，+A 费用）"
+    ]
+  },
+  {
+    "name": "die Überweisung",
+    "trans": [
+      "名. 转账；转诊单（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Kontoverbindung",
+    "trans": [
+      "名. 银行账户信息，收款账号（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Vorkasse",
+    "trans": [
+      "名. 预付全款，款到发货（无复数）"
+    ]
+  },
+  {
+    "name": "der Restbetrag",
+    "trans": [
+      "名. 余款，尾款（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Nachnahme",
+    "trans": [
+      "名. 货到付款，收件时把钱交给邮递员（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Ratenzahlung",
+    "trans": [
+      "名. 分期付款（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Zahlungsziel",
+    "trans": [
+      "名. 付款期限，赊账期（复数 -e）"
+    ]
+  },
+  {
+    "name": "fällig",
+    "trans": [
+      "形. 到期的"
+    ]
+  },
+  {
+    "name": "der Zahlungseingang",
+    "trans": [
+      "名. 款项到账，收款（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "begleichen",
+    "trans": [
+      "动. 付清，结清（账单）（正式）"
+    ]
+  },
+  {
+    "name": "das Akkreditiv",
+    "trans": [
+      "名. 信用证，银行保证凭单据付款，外贸常用（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Bankgarantie",
+    "trans": [
+      "名. 银行保函，银行担保（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Wechselkurs",
+    "trans": [
+      "名. 汇率（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Fremdwährung",
+    "trans": [
+      "名. 外币（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Devisen",
+    "trans": [
+      "名. 外汇（只用复数）"
+    ]
+  },
+  {
+    "name": "der Zahlungsverzug",
+    "trans": [
+      "名. 逾期付款，拖欠（无复数）"
+    ]
+  },
+  {
+    "name": "die Zahlungserinnerung",
+    "trans": [
+      "名. 付款提醒（函），比催款单客气（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Mahnung",
+    "trans": [
+      "名. 催款单；告诫（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Verzugszinsen",
+    "trans": [
+      "名. 逾期利息，滞纳利息（只用复数）"
+    ]
+  },
+  {
+    "name": "die Außenstände",
+    "trans": [
+      "名. 应收未收的款项，外面欠的账（只用复数）"
+    ]
+  },
+  {
+    "name": "das Inkassounternehmen",
+    "trans": [
+      "名. 催收公司，讨债公司（复数同形）"
+    ]
+  },
+  {
+    "name": "der Schuldner",
+    "trans": [
+      "名. 债务人，欠债的人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Gläubiger",
+    "trans": [
+      "名. 债权人，债主（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Forderung",
+    "trans": [
+      "名. 债权，应收账款；要求（复数 -en）"
+    ]
+  },
+  {
+    "name": "kreditwürdig",
+    "trans": [
+      "形. 信用良好的，有资格贷款的"
+    ]
+  },
+  {
+    "name": "der Kontoauszug",
+    "trans": [
+      "名. 银行对账单，流水（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Reklamation",
+    "trans": [
+      "名. 投诉，（对商品、账单）提出异议（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Kulanz",
+    "trans": [
+      "名. （商家出于好意的）通融，额外照顾（无复数）"
+    ]
+  },
+  {
+    "name": "der Buchhalter",
+    "trans": [
+      "名. 会计（人员）（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "verbuchen",
+    "trans": [
+      "动. 入账，记账；取得（成绩）"
+    ]
+  },
+  {
+    "name": "der Jahresabschluss",
+    "trans": [
+      "名. 年度决算，年度财务报表（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Bilanz",
+    "trans": [
+      "名. 资产负债表；总的结果（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Verlust",
+    "trans": [
+      "名. 亏损；失去，损失（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Wirtschaftsprüfer",
+    "trans": [
+      "名. 审计师，注册会计师（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Kostenstelle",
+    "trans": [
+      "名. 成本中心，费用归属的部门编号（复数 -n）"
+    ]
+  },
+  {
+    "name": "anmahnen",
+    "trans": [
+      "动. 催促，催缴（可分）"
+    ]
+  },
+  {
+    "name": "die Verbindlichkeit",
+    "trans": [
+      "名. （多用复数）应付账款，债务；约束力（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Bonität",
+    "trans": [
+      "名. 信用状况，付款能力（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Bürgschaft",
+    "trans": [
+      "名. 担保（书），如父母保证在你付不出房租时代付（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Gutschrift",
+    "trans": [
+      "名. 入账，退回到账户或购物账号里的款项（复数 -en）"
+    ]
+  },
+  {
+    "name": "erstatten",
+    "trans": [
+      "动. 退还，报销（费用）（+D +A）"
+    ]
+  },
+  {
+    "name": "die Zahlungsweise",
+    "trans": [
+      "名. 付款方式（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Verwendungszweck",
+    "trans": [
+      "名. （转账单上的）附言，用途，写账单号、学号等（复数 -e）"
+    ]
+  },
+  {
+    "name": "netto",
+    "trans": [
+      "副. 不含税；税后，净得；净重"
+    ]
+  },
+  {
+    "name": "reklamieren",
+    "trans": [
+      "动. （因质量等问题向商家）投诉，要求退换"
+    ]
+  },
+  {
+    "name": "der Mangel",
+    "trans": [
+      "名. 缺陷，瑕疵；缺乏（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "mangelhaft",
+    "trans": [
+      "形. 有缺陷的，不合格的（在学校里相当于 5 分，不及格）"
+    ]
+  },
+  {
+    "name": "einwandfrei",
+    "trans": [
+      "形. 完好无损的，无可挑剔的"
+    ]
+  },
+  {
+    "name": "beanstanden",
+    "trans": [
+      "动. 提出（质量）异议，指出毛病"
+    ]
+  },
+  {
+    "name": "die Beschädigung",
+    "trans": [
+      "名. 损坏，破损（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Transportschaden",
+    "trans": [
+      "名. 运输途中的损坏（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "der Lieferverzug",
+    "trans": [
+      "名. 逾期交货，交货延误（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Gewährleistung",
+    "trans": [
+      "名. （法律规定的）瑕疵担保责任，质保（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Nachbesserung",
+    "trans": [
+      "名. （对不合格产品的）返修，补救（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Ersatzlieferung",
+    "trans": [
+      "名. 补发货物，换货重发（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Rücksendung",
+    "trans": [
+      "名. 退货，寄回（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Preisminderung",
+    "trans": [
+      "名. （因质量问题的）减价（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Rücktritt",
+    "trans": [
+      "名. 退出（合同），解约；辞职，下台（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Rückruf",
+    "trans": [
+      "名. （问题产品的）召回；回电话（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Qualitätskontrolle",
+    "trans": [
+      "名. 质量检验，质检（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Stichprobe",
+    "trans": [
+      "名. 抽查，抽样（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Ausschuss",
+    "trans": [
+      "名. 次品，废品；委员会（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Buchhaltung",
+    "trans": [
+      "名. 会计部门；记账，簿记（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Soll",
+    "trans": [
+      "名. 借方，账目的左栏；（要完成的）定额（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Geschäftsjahr",
+    "trans": [
+      "名. 会计年度，财年（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Anlagevermögen",
+    "trans": [
+      "名. 固定资产，长期使用的资产，如厂房、机器（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Umlaufvermögen",
+    "trans": [
+      "名. 流动资产，如库存、应收账款（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Eigenkapital",
+    "trans": [
+      "名. 自有资本，股东权益（无复数）"
+    ]
+  },
+  {
+    "name": "das Fremdkapital",
+    "trans": [
+      "名. 借入资本，负债（无复数）"
+    ]
+  },
+  {
+    "name": "die Rücklage",
+    "trans": [
+      "名. 公积金，储备金（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Rückstellung",
+    "trans": [
+      "名. 准备金，预计负债，为金额或时间未定的支出预提的款项（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Abschreibung",
+    "trans": [
+      "名. 折旧，摊销（复数 -en）"
+    ]
+  },
+  {
+    "name": "abschreiben",
+    "trans": [
+      "动. 计提折旧，摊销；抄写；抄袭（可分）"
+    ]
+  },
+  {
+    "name": "der Aufwand",
+    "trans": [
+      "名. （会计上的）费用，支出；花费的精力（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Ertrag",
+    "trans": [
+      "名. 收益；收成（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Gewinn",
+    "trans": [
+      "名. 利润；奖金，奖品（复数 -e）"
+    ]
+  },
+  {
+    "name": "rote Zahlen schreiben",
+    "trans": [
+      "短. 亏损，入不敷出"
+    ]
+  },
+  {
+    "name": "die Inventur",
+    "trans": [
+      "名. 盘点，清点库存（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Steuerberater",
+    "trans": [
+      "名. 税务顾问，报税师（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Umsatzsteuer",
+    "trans": [
+      "名. 增值税（税法和发票上的正式说法）（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Vorsteuer",
+    "trans": [
+      "名. 进项税，企业采购时付的、可以抵扣的增值税（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Gewerbesteuer",
+    "trans": [
+      "名. 营业税（也译工商税），企业按盈利向所在市镇缴纳，和中国过去的营业税不同（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Liquidität",
+    "trans": [
+      "名. 流动性，随时能付款的能力（无复数）"
+    ]
+  },
+  {
+    "name": "das Budget",
+    "trans": [
+      "名. 预算（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Kalkulation",
+    "trans": [
+      "名. 成本核算，报价测算（复数 -en）"
+    ]
+  },
+  {
+    "name": "kalkulieren",
+    "trans": [
+      "动. 核算，估算（成本、价格）"
+    ]
+  },
+  {
+    "name": "die Fixkosten",
+    "trans": [
+      "名. 固定成本（只用复数）"
+    ]
+  },
+  {
+    "name": "die Personalkosten",
+    "trans": [
+      "名. 人工成本（只用复数）"
+    ]
+  },
+  {
+    "name": "die Materialkosten",
+    "trans": [
+      "名. 材料费，材料成本（只用复数）"
+    ]
+  },
+  {
+    "name": "die Gemeinkosten",
+    "trans": [
+      "名. 间接成本，不能直接算到某个产品上的费用，如行政、照明（只用复数）"
+    ]
+  },
+  {
+    "name": "die Herstellungskosten",
+    "trans": [
+      "名. 生产成本，制造成本（只用复数）"
+    ]
+  },
+  {
+    "name": "der Deckungsbeitrag",
+    "trans": [
+      "名. 边际贡献，售价减去变动成本后的余额（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Gewinnspanne",
+    "trans": [
+      "名. 利润率，利润空间（复数 -n）"
+    ]
+  },
+  {
+    "name": "rentabel",
+    "trans": [
+      "形. 有利可图的，盈利的（加词尾时去掉 e）"
+    ]
+  },
+  {
+    "name": "die Kennzahl",
+    "trans": [
+      "名. （反映经营状况的）指标，关键数据（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Aktie",
+    "trans": [
+      "名. 股票（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Börse",
+    "trans": [
+      "名. 证券交易所；钱包（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Börsengang",
+    "trans": [
+      "名. （公司）上市（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Aktienkurs",
+    "trans": [
+      "名. 股价（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Kursgewinn",
+    "trans": [
+      "名. （证券）涨价收益，买卖差价赚的钱（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Kursverlust",
+    "trans": [
+      "名. （证券）跌价损失（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Kursschwankung",
+    "trans": [
+      "名. 行情波动，价格涨跌（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Dividende",
+    "trans": [
+      "名. 股息，红利（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Wertpapier",
+    "trans": [
+      "名. 有价证券（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Anleihe",
+    "trans": [
+      "名. 债券（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Fonds",
+    "trans": [
+      "名. 基金（复数同形）"
+    ]
+  },
+  {
+    "name": "das Depot",
+    "trans": [
+      "名. 证券账户；仓库；（公交）车库（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Anleger",
+    "trans": [
+      "名. 投资人，投资者（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Kapitalanlage",
+    "trans": [
+      "名. （资金的）投资，投资项目（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Rendite",
+    "trans": [
+      "名. （投资的）收益率，回报（复数 -n）"
+    ]
+  },
+  {
+    "name": "spekulieren",
+    "trans": [
+      "动. 投机，炒作（auf +A）；猜测（über +A）"
+    ]
+  },
+  {
+    "name": "der Geldgeber",
+    "trans": [
+      "名. 出资人，投资方（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Konjunktur",
+    "trans": [
+      "名. 经济形势，景气（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Aufschwung",
+    "trans": [
+      "名. （经济）回升，上行（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "stagnieren",
+    "trans": [
+      "动. 停滞不前"
+    ]
+  },
+  {
+    "name": "der Strukturwandel",
+    "trans": [
+      "名. （经济、产业的）结构转型（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Globalisierung",
+    "trans": [
+      "名. 全球化（无复数）"
+    ]
+  },
+  {
+    "name": "der Führungsstil",
+    "trans": [
+      "名. 领导风格，管理方式（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Standort",
+    "trans": [
+      "名. 所在地，（企业）地点（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Einkauf",
+    "trans": [
+      "名. 采购（部门）；购物（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Zulieferer",
+    "trans": [
+      "名. （给整车厂供零部件的）配套供应商（复数同形）"
+    ]
+  },
+  {
+    "name": "der Rohstoff",
+    "trans": [
+      "名. 原材料（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Fertigung",
+    "trans": [
+      "名. 生产，制造（也指工厂里的生产部门；复数 -en）"
+    ]
+  },
+  {
+    "name": "die Auslastung",
+    "trans": [
+      "名. （设备、工厂的）利用率，开工率（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Produktivität",
+    "trans": [
+      "名. 生产率，工作效率（无复数）"
+    ]
+  },
+  {
+    "name": "die Wertschöpfungskette",
+    "trans": [
+      "名. 价值链，从原料到成品的各个增值环节（复数 -n）"
+    ]
+  },
+  {
+    "name": "auslagern",
+    "trans": [
+      "动. 外包，把（业务、生产）转移出去（可分）"
+    ]
+  },
+  {
+    "name": "die Schwachstelle",
+    "trans": [
+      "名. 薄弱环节，弱点（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Nachhaltigkeit",
+    "trans": [
+      "名. 可持续性（无复数）"
+    ]
+  },
+  {
+    "name": "beschaffen",
+    "trans": [
+      "动. 弄到，置办"
+    ]
+  },
+  {
+    "name": "beauftragen",
+    "trans": [
+      "动. 委托（mit +D）"
+    ]
+  },
+  {
+    "name": "rentieren",
+    "trans": [
+      "动. （sich）划算，有收益，值得投入"
+    ]
+  },
+  {
+    "name": "einsparen",
+    "trans": [
+      "动. 节省，省下（可分）"
+    ]
+  },
+  {
+    "name": "senken",
+    "trans": [
+      "动. 降低，使下降"
+    ]
+  },
+  {
+    "name": "schwanken",
+    "trans": [
+      "动. 波动；摇晃；犹豫不决"
+    ]
+  },
+  {
+    "name": "das Risikokapital",
+    "trans": [
+      "名. 风险投资，风投资金（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Vermögensverwaltung",
+    "trans": [
+      "名. 资产管理，理财服务（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Altersvorsorge",
+    "trans": [
+      "名. 养老储备，为养老做的准备（无复数）"
+    ]
+  },
+  {
+    "name": "das Darlehen",
+    "trans": [
+      "名. 贷款，借款（复数同形）"
+    ]
+  },
+  {
+    "name": "der Zinssatz",
+    "trans": [
+      "名. 利率（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Tilgung",
+    "trans": [
+      "名. （分期）偿还本金，还款（复数 -en）"
+    ]
+  },
+  {
+    "name": "tilgen",
+    "trans": [
+      "动. 偿还，还清（债务）"
+    ]
+  },
+  {
+    "name": "der Kreditgeber",
+    "trans": [
+      "名. 贷款方，放贷人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Kreditnehmer",
+    "trans": [
+      "名. 借款人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Sicherheit",
+    "trans": [
+      "名. 担保物，抵押品；安全；把握（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Hypothek",
+    "trans": [
+      "名. （房产）抵押，抵押贷款（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Leasing",
+    "trans": [
+      "名. 融资租赁，长期租用车辆或设备（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Zentralbank",
+    "trans": [
+      "名. 中央银行（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Leitzins",
+    "trans": [
+      "名. 基准利率（中央银行规定的）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Geldpolitik",
+    "trans": [
+      "名. 货币政策（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Inflation",
+    "trans": [
+      "名. 通货膨胀（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Inflationsrate",
+    "trans": [
+      "名. 通胀率（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Deflation",
+    "trans": [
+      "名. 通货紧缩（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Lebenshaltungskosten",
+    "trans": [
+      "名. 生活费用，生活成本（只用复数）"
+    ]
+  },
+  {
+    "name": "das Bruttoinlandsprodukt",
+    "trans": [
+      "名. 国内生产总值（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Wirtschaftswachstum",
+    "trans": [
+      "名. 经济增长（无复数）"
+    ]
+  },
+  {
+    "name": "der Abschwung",
+    "trans": [
+      "名. （经济）下滑，衰退期（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Rezession",
+    "trans": [
+      "名. 经济衰退（复数 -en）"
+    ]
+  },
+  {
+    "name": "ankurbeln",
+    "trans": [
+      "动. 刺激，带动（经济、销售）（可分）"
+    ]
+  },
+  {
+    "name": "die Subvention",
+    "trans": [
+      "名. （国家给企业、行业的）补贴（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Staatshaushalt",
+    "trans": [
+      "名. 国家财政预算（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Haushaltsdefizit",
+    "trans": [
+      "名. 财政赤字（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Staatsverschuldung",
+    "trans": [
+      "名. 国家债务，政府负债（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Handelsbilanz",
+    "trans": [
+      "名. 贸易差额，贸易收支（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Handelsüberschuss",
+    "trans": [
+      "名. 贸易顺差（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Arbeitslosenquote",
+    "trans": [
+      "名. 失业率（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Fachkräftemangel",
+    "trans": [
+      "名. 专业人才短缺（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Volkswirtschaft",
+    "trans": [
+      "名. 国民经济；国民经济学（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Betriebswirtschaft",
+    "trans": [
+      "名. 企业管理学，工商管理（专业）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Marktwirtschaft",
+    "trans": [
+      "名. 市场经济（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Planwirtschaft",
+    "trans": [
+      "名. 计划经济（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Wirtschaftszweig",
+    "trans": [
+      "名. 经济部门，行业（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Prognose",
+    "trans": [
+      "名. 预测（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Unternehmensführung",
+    "trans": [
+      "名. 企业管理；公司管理层（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Unternehmenskultur",
+    "trans": [
+      "名. 企业文化（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Entscheidungsträger",
+    "trans": [
+      "名. 决策者（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Beschaffung",
+    "trans": [
+      "名. 采购（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Serienfertigung",
+    "trans": [
+      "名. 批量生产（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Kapazität",
+    "trans": [
+      "名. （生产、接待等的）能力，容量（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Wertschöpfung",
+    "trans": [
+      "名. （生产中的）价值创造，增值（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Produktionsausfall",
+    "trans": [
+      "名. 停产，产量损失（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "erwirtschaften",
+    "trans": [
+      "动. （通过经营）赚得，创收"
+    ]
+  },
+  {
+    "name": "beziehen",
+    "trans": [
+      "动. 购进，进（货）；领取；（sich）涉及，指（auf +A）"
+    ]
+  },
+  {
+    "name": "vertreiben",
+    "trans": [
+      "动. 经销，销售；赶走"
+    ]
+  },
+  {
+    "name": "absetzen",
+    "trans": [
+      "动. 卖出，销售；（在报税时）扣除；停（药）（可分）"
+    ]
+  },
+  {
+    "name": "fertigen",
+    "trans": [
+      "动. 制造，生产"
+    ]
+  },
+  {
+    "name": "abwickeln",
+    "trans": [
+      "动. 办理，处理完（订单、业务）（可分）"
+    ]
+  },
+  {
+    "name": "gewähren",
+    "trans": [
+      "动. 给予，准予（正式）（+D +A）"
+    ]
+  },
+  {
+    "name": "einräumen",
+    "trans": [
+      "动. 给予（折扣、期限、权利）；承认；放进（柜子等）（可分）"
+    ]
+  },
+  {
+    "name": "verrechnen",
+    "trans": [
+      "动. 抵扣，冲抵（mit +D）；（sich）算错"
+    ]
+  },
+  {
+    "name": "veranschlagen",
+    "trans": [
+      "动. 预估，估算（费用、时间）（auf +A）"
+    ]
+  },
+  {
+    "name": "belaufen",
+    "trans": [
+      "动. （sich）总计为，达到（某一金额）（auf +A；现在时 au 变 äu；正式）"
+    ]
+  },
+  {
+    "name": "steigern",
+    "trans": [
+      "动. 提高，增加"
+    ]
+  },
+  {
+    "name": "überschreiten",
+    "trans": [
+      "动. 超过（限度）；越过（不可分）"
+    ]
+  },
+  {
+    "name": "schrumpfen",
+    "trans": [
+      "动. 缩小，减少（完成时用 sein）"
+    ]
+  }
+]
