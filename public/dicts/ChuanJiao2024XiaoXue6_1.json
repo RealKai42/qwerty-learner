@@ -144,6 +144,23 @@
     "ukphone": "pʊt"
   },
   {
+    "name": "heavy",
+    "trans": [
+      "adj. 重的；沉的"
+    ],
+    "usphone": "ˈhevi",
+    "ukphone": "ˈhevi"
+  },
+  {
+    "name": "light",
+    "trans": [
+      "adj. 轻的；浅色的",
+      "n. 灯；光"
+    ],
+    "usphone": "laɪt",
+    "ukphone": "laɪt"
+  },
+  {
     "name": "coin",
     "trans": [
       "n. 硬币"
@@ -274,12 +291,28 @@
     "ukphone": "dres"
   },
   {
+    "name": "good deal",
+    "trans": [
+      "划算的交易"
+    ],
+    "usphone": "ˌɡʊd ˈdiːl",
+    "ukphone": "ˌɡʊd ˈdiːl"
+  },
+  {
     "name": "skirt",
     "trans": [
       "n. 裙子；半身裙"
     ],
     "usphone": "skɜːrt",
     "ukphone": "skɜːt"
+  },
+  {
+    "name": "save",
+    "trans": [
+      "v. 节约；储蓄；救"
+    ],
+    "usphone": "seɪv",
+    "ukphone": "seɪv"
   },
   {
     "name": "shirt",
@@ -330,12 +363,12 @@
     "ukphone": "ˈtraʊzəz"
   },
   {
-    "name": "gave",
+    "name": "give",
     "trans": [
-      "v. 给（give 的过去式）"
+      "v. 给；赠送"
     ],
-    "usphone": "ɡeɪv",
-    "ukphone": "ɡeɪv"
+    "usphone": "ɡɪv",
+    "ukphone": "ɡɪv"
   },
   {
     "name": "cheap",
@@ -352,14 +385,6 @@
     ],
     "usphone": "ɪkˈspensɪv",
     "ukphone": "ɪkˈspensɪv"
-  },
-  {
-    "name": "speech contest",
-    "trans": [
-      "演讲比赛"
-    ],
-    "usphone": "ˌspiːtʃ ˈkɑːntest",
-    "ukphone": "ˌspiːtʃ ˈkɒntest"
   },
   {
     "name": "a little",
@@ -474,6 +499,14 @@
     ],
     "usphone": "ˌriːˈsaɪkl",
     "ukphone": "ˌriːˈsaɪkl"
+  },
+  {
+    "name": "rubbish",
+    "trans": [
+      "n. 垃圾，废弃物"
+    ],
+    "usphone": "ˈrʌbɪʃ",
+    "ukphone": "ˈrʌbɪʃ"
   },
   {
     "name": "in need",
@@ -613,6 +646,14 @@
     "ukphone": "ˈenəmi"
   },
   {
+    "name": "because of",
+    "trans": [
+      "因为；由于"
+    ],
+    "usphone": "bɪˈkɔːz əv",
+    "ukphone": "bɪˈkɒz əv"
+  },
+  {
     "name": "be unfit to",
     "trans": [
       "不适合做……"
@@ -627,14 +668,6 @@
     ],
     "usphone": "ˈsoʊldʒər",
     "ukphone": "ˈsəʊldʒə(r)"
-  },
-  {
-    "name": "because of",
-    "trans": [
-      "因为；由于"
-    ],
-    "usphone": "bɪˈkɔːz əv",
-    "ukphone": "bɪˈkɒz əv"
   },
   {
     "name": "fire",
@@ -700,6 +733,14 @@
     ],
     "usphone": "ˈfɔːrənər",
     "ukphone": "ˈfɒrənə(r)"
+  },
+  {
+    "name": "wall",
+    "trans": [
+      "n. 墙"
+    ],
+    "usphone": "wɔːl",
+    "ukphone": "wɔːl"
   },
   {
     "name": "terrible",
@@ -798,6 +839,31 @@
     ],
     "usphone": "tuːl",
     "ukphone": "tuːl"
+  },
+  {
+    "name": "machine",
+    "trans": [
+      "n. 机器"
+    ],
+    "usphone": "məˈʃiːn",
+    "ukphone": "məˈʃiːn"
+  },
+  {
+    "name": "leave",
+    "trans": [
+      "v. 离开；留下"
+    ],
+    "usphone": "liːv",
+    "ukphone": "liːv"
+  },
+  {
+    "name": "smoke",
+    "trans": [
+      "n. 烟",
+      "v. 冒烟；抽烟"
+    ],
+    "usphone": "smoʊk",
+    "ukphone": "sməʊk"
   },
   {
     "name": "shout",
@@ -930,12 +996,21 @@
     "ukphone": "ˌbiː ˈkwɪk"
   },
   {
-    "name": "save",
+    "name": "hoe",
     "trans": [
-      "v. 救；节约；储蓄"
+      "n. 锄头",
+      "v. 锄地"
     ],
-    "usphone": "seɪv",
-    "ukphone": "seɪv"
+    "usphone": "hoʊ",
+    "ukphone": "həʊ"
+  },
+  {
+    "name": "tie up",
+    "trans": [
+      "系紧；捆绑"
+    ],
+    "usphone": "ˌtaɪ ˈʌp",
+    "ukphone": "ˌtaɪ ˈʌp"
   },
   {
     "name": "after all",

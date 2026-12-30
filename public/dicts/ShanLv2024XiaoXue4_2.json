@@ -209,6 +209,14 @@
     "ukphone": "ʃiːp"
   },
   {
+    "name": "hen",
+    "trans": [
+      "n. 母鸡"
+    ],
+    "usphone": "hen",
+    "ukphone": "hen"
+  },
+  {
     "name": "bee",
     "trans": [
       "n. 蜜蜂"
@@ -231,14 +239,6 @@
     ],
     "usphone": "ˌθɜːrˈtiːn",
     "ukphone": "ˌθɜːˈtiːn"
-  },
-  {
-    "name": "hen",
-    "trans": [
-      "n. 母鸡"
-    ],
-    "usphone": "hen",
-    "ukphone": "hen"
   },
   {
     "name": "back",
@@ -639,6 +639,14 @@
     "ukphone": "ˌriːd əˈlaʊd"
   },
   {
+    "name": "other",
+    "trans": [
+      "adj. 其他的；另外的"
+    ],
+    "usphone": "ˈʌðər",
+    "ukphone": "ˈʌðə(r)"
+  },
+  {
     "name": "usually",
     "trans": [
       "adv. 通常"
@@ -653,14 +661,6 @@
     ],
     "usphone": "ə ˈlɑːt əv",
     "ukphone": "ə ˈlɒt əv"
-  },
-  {
-    "name": "other",
-    "trans": [
-      "adj. 其他的；另外的"
-    ],
-    "usphone": "ˈʌðər",
-    "ukphone": "ˈʌðə(r)"
   },
   {
     "name": "weather",

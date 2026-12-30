@@ -218,14 +218,6 @@
     "ukphone": "jə ˈwelkəm"
   },
   {
-    "name": "goodbye",
-    "trans": [
-      "int. 再见"
-    ],
-    "usphone": "ˌɡʊdˈbaɪ",
-    "ukphone": "ˌɡʊdˈbaɪ"
-  },
-  {
     "name": "book",
     "trans": [
       "n. 书；书籍"
@@ -337,14 +329,6 @@
     ],
     "usphone": "bʌs",
     "ukphone": "bʌs"
-  },
-  {
-    "name": "have",
-    "trans": [
-      "v. 有；吃，喝；举办"
-    ],
-    "usphone": "hæv",
-    "ukphone": "hæv"
   },
   {
     "name": "play",
@@ -547,9 +531,8 @@
   {
     "name": "right",
     "trans": [
-      "adj. 正确的",
+      "adj. 正确的；右边的",
       "n. 右边",
-      "adj. 右边的",
       "adv. 向右"
     ],
     "usphone": "raɪt",
@@ -890,28 +873,13 @@
     "ukphone": "dʒɒb"
   },
   {
-    "name": "man",
-    "trans": [
-      "n. 成年男子；男人"
-    ],
-    "usphone": "mæn",
-    "ukphone": "mæn"
-  },
-  {
     "name": "his",
     "trans": [
-      "pron. 他的"
+      "adj. 他的",
+      "pron. 他的（东西）"
     ],
     "usphone": "hɪz",
     "ukphone": "hɪz"
-  },
-  {
-    "name": "woman",
-    "trans": [
-      "n. 成年女子；妇女"
-    ],
-    "usphone": "ˈwʊmən",
-    "ukphone": "ˈwʊmən"
   },
   {
     "name": "or",
@@ -1003,12 +971,12 @@
     "ukphone": "æt"
   },
   {
-    "name": "excuse",
+    "name": "excuse me",
     "trans": [
-      "v. 原谅；宽恕"
+      "劳驾；打扰一下；对不起"
     ],
-    "usphone": "ɪkˈskjuːz",
-    "ukphone": "ɪkˈskjuːz"
+    "usphone": "ɪkˈskjuːz miː",
+    "ukphone": "ɪkˈskjuːz miː"
   },
   {
     "name": "milkman",

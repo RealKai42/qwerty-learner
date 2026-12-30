@@ -492,7 +492,8 @@
   {
     "name": "his",
     "trans": [
-      "pron. 他的"
+      "adj. 他的",
+      "pron. 他的（东西）"
     ],
     "usphone": "hɪz",
     "ukphone": "hɪz"
@@ -596,13 +597,20 @@
     "ukphone": "bɜːd"
   },
   {
-    "name": "no",
+    "name": "do",
     "trans": [
-      "adv. 不",
-      "adj. 没有"
+      "v. 做；干（也用来构成疑问句和否定句）"
     ],
-    "usphone": "noʊ",
-    "ukphone": "nəʊ"
+    "usphone": "duː",
+    "ukphone": "duː"
+  },
+  {
+    "name": "not",
+    "trans": [
+      "adv. 不；没有"
+    ],
+    "usphone": "nɑːt",
+    "ukphone": "nɒt"
   },
   {
     "name": "rabbit",

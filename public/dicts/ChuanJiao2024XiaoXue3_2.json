@@ -153,12 +153,101 @@
     "ukphone": "ˈevriweə(r)"
   },
   {
+    "name": "many animals",
+    "trans": [
+      "许多动物"
+    ],
+    "usphone": "ˌmeni ˈænɪmlz",
+    "ukphone": "ˌmeni ˈænɪmlz"
+  },
+  {
+    "name": "live on the farm",
+    "trans": [
+      "住在农场"
+    ],
+    "usphone": "ˌlɪv ɑːn ðə ˈfɑːrm",
+    "ukphone": "ˌlɪv ɒn ðə ˈfɑːm"
+  },
+  {
     "name": "find out",
     "trans": [
       "弄清，查明"
     ],
     "usphone": "ˌfaɪnd ˈaʊt",
     "ukphone": "ˌfaɪnd ˈaʊt"
+  },
+  {
+    "name": "cute",
+    "trans": [
+      "adj. 可爱的"
+    ],
+    "usphone": "kjuːt",
+    "ukphone": "kjuːt"
+  },
+  {
+    "name": "fish",
+    "trans": [
+      "n. 鱼"
+    ],
+    "usphone": "fɪʃ",
+    "ukphone": "fɪʃ"
+  },
+  {
+    "name": "big",
+    "trans": [
+      "adj. 大的"
+    ],
+    "usphone": "bɪɡ",
+    "ukphone": "bɪɡ"
+  },
+  {
+    "name": "small",
+    "trans": [
+      "adj. 小的"
+    ],
+    "usphone": "smɔːl",
+    "ukphone": "smɔːl"
+  },
+  {
+    "name": "clever",
+    "trans": [
+      "adj. 聪明的"
+    ],
+    "usphone": "ˈklevər",
+    "ukphone": "ˈklevə(r)"
+  },
+  {
+    "name": "fat",
+    "trans": [
+      "adj. 肥胖的；肥的"
+    ],
+    "usphone": "fæt",
+    "ukphone": "fæt"
+  },
+  {
+    "name": "thin",
+    "trans": [
+      "adj. 瘦的；细的；薄的"
+    ],
+    "usphone": "θɪn",
+    "ukphone": "θɪn"
+  },
+  {
+    "name": "too",
+    "trans": [
+      "adv. 太；也"
+    ],
+    "usphone": "tuː",
+    "ukphone": "tuː"
+  },
+  {
+    "name": "so",
+    "trans": [
+      "adv. 这么；如此",
+      "conj. 所以"
+    ],
+    "usphone": "soʊ",
+    "ukphone": "səʊ"
   },
   {
     "name": "noisy",
@@ -169,12 +258,44 @@
     "ukphone": "ˈnɔɪzi"
   },
   {
+    "name": "pet shop",
+    "trans": [
+      "宠物店"
+    ],
+    "usphone": "ˌpet ˈʃɑːp",
+    "ukphone": "ˌpet ˈʃɒp"
+  },
+  {
     "name": "fish tank",
     "trans": [
       "鱼缸"
     ],
     "usphone": "ˌfɪʃ ˈtæŋk",
     "ukphone": "ˌfɪʃ ˈtæŋk"
+  },
+  {
+    "name": "fisherman",
+    "trans": [
+      "n. 渔夫，渔民；钓鱼的人"
+    ],
+    "usphone": "ˈfɪʃərmən",
+    "ukphone": "ˈfɪʃəmən"
+  },
+  {
+    "name": "us",
+    "trans": [
+      "pron. 我们（宾格）"
+    ],
+    "usphone": "ʌs",
+    "ukphone": "ʌs"
+  },
+  {
+    "name": "men",
+    "trans": [
+      "n. 男人（man 的复数）"
+    ],
+    "usphone": "men",
+    "ukphone": "men"
   },
   {
     "name": "friend",
@@ -249,30 +370,6 @@
     "ukphone": "ˌfæməli ˈfəʊtəʊ"
   },
   {
-    "name": "fisherman",
-    "trans": [
-      "n. 渔夫，渔民；钓鱼的人"
-    ],
-    "usphone": "ˈfɪʃərmən",
-    "ukphone": "ˈfɪʃəmən"
-  },
-  {
-    "name": "us",
-    "trans": [
-      "pron. 我们（宾格）"
-    ],
-    "usphone": "ʌs",
-    "ukphone": "ʌs"
-  },
-  {
-    "name": "men",
-    "trans": [
-      "n. 男人（man 的复数）"
-    ],
-    "usphone": "men",
-    "ukphone": "men"
-  },
-  {
     "name": "job",
     "trans": [
       "n. 工作；职业；任务"
@@ -338,6 +435,14 @@
     "ukphone": "ˈwɜːkə(r)"
   },
   {
+    "name": "everyone",
+    "trans": [
+      "pron. 每人"
+    ],
+    "usphone": "ˈevriwʌn",
+    "ukphone": "ˈevriwʌn"
+  },
+  {
     "name": "cool",
     "trans": [
       "adj. 很酷的；凉爽的"
@@ -377,14 +482,6 @@
     ],
     "usphone": "θæŋks",
     "ukphone": "θæŋks"
-  },
-  {
-    "name": "everyone",
-    "trans": [
-      "pron. 每人"
-    ],
-    "usphone": "ˈevriwʌn",
-    "ukphone": "ˈevriwʌn"
   },
   {
     "name": "make",
@@ -825,12 +922,21 @@
     "ukphone": "kaɪnd"
   },
   {
-    "name": "story",
+    "name": "chant",
     "trans": [
-      "n. 故事"
+      "n. 歌谣",
+      "v. 反复喊唱"
     ],
-    "usphone": "ˈstɔːri",
-    "ukphone": "ˈstɔːri"
+    "usphone": "tʃænt",
+    "ukphone": "tʃɑːnt"
+  },
+  {
+    "name": "friendly",
+    "trans": [
+      "adj. 友好的"
+    ],
+    "usphone": "ˈfrendli",
+    "ukphone": "ˈfrendli"
   },
   {
     "name": "subject",
@@ -911,6 +1017,14 @@
     ],
     "usphone": "ˌevri ˈwiːk",
     "ukphone": "ˌevri ˈwiːk"
+  },
+  {
+    "name": "after-school activities",
+    "trans": [
+      "课外活动"
+    ],
+    "usphone": "æftər ˌskuːl ækˈtɪvətiz",
+    "ukphone": "ɑːftə ˌskuːl ækˈtɪvətiz"
   },
   {
     "name": "line up",

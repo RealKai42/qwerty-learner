@@ -18424,7 +18424,16 @@
   },
   "high jump": {
     "en": "He won the gold medal in the high jump last year.",
-    "zh": "去年他赢得了跳高金牌。"
+    "zh": "去年他赢得了跳高金牌。",
+    "other": [
+      {
+        "for": [
+          "跳高"
+        ],
+        "en": "He won the gold medal in the high jump last year.",
+        "zh": "去年他赢得了跳高金牌。"
+      }
+    ]
   },
   "high-bandwidth memory": {
     "en": "Modern AI accelerators rely on high-bandwidth memory to feed their compute units.",
@@ -20662,16 +20671,7 @@
   },
   "in this way": {
     "en": "In this way, we can save both time and money.",
-    "zh": "这样一来，我们既省时间又省钱。",
-    "other": [
-      {
-        "for": [
-          "用这种方法"
-        ],
-        "en": "In this way, she learned to read.",
-        "zh": "她用这种方法学会了阅读。"
-      }
-    ]
+    "zh": "这样一来，我们既省时间又省钱。"
   },
   "in time": {
     "en": "We arrived just in time to catch the last train.",
@@ -23793,6 +23793,13 @@
         "zh": "看墙上的那幅画。",
         "k": "diff",
         "m": "look at主动看；see看见；watch看动态"
+      },
+      {
+        "for": [
+          "看；瞧"
+        ],
+        "en": "Look at the blackboard, please.",
+        "zh": "请看黑板。"
       }
     ]
   },
@@ -45921,7 +45928,16 @@
   },
   "the West Lake": {
     "en": "Many visitors enjoy walking around the West Lake in Hangzhou.",
-    "zh": "许多游客喜欢在杭州西湖边漫步。"
+    "zh": "许多游客喜欢在杭州西湖边漫步。",
+    "other": [
+      {
+        "for": [
+          "西湖"
+        ],
+        "en": "Many visitors enjoy walking around the West Lake in Hangzhou.",
+        "zh": "许多游客喜欢在杭州西湖边漫步。"
+      }
+    ]
   },
   "the Western Regions": {
     "en": "Zhang Qian was sent to the Western Regions as an envoy.",
@@ -70294,16 +70310,7 @@
   },
   "collect money": {
     "en": "The volunteers collect money for children in poor areas.",
-    "zh": "志愿者为贫困地区的儿童募款。",
-    "other": [
-      {
-        "for": [
-          "筹钱"
-        ],
-        "en": "We collect money to help sick children.",
-        "zh": "我们筹钱帮助生病的孩子。"
-      }
-    ]
+    "zh": "志愿者为贫困地区的儿童募款。"
   },
   "collect stamps": {
     "en": "My grandfather used to collect stamps from around the world.",
@@ -112325,7 +112332,16 @@
   },
   "West Lake": {
     "en": "We took a boat ride across West Lake at sunset.",
-    "zh": "日落时分，我们乘船游览了西湖。"
+    "zh": "日落时分，我们乘船游览了西湖。",
+    "other": [
+      {
+        "for": [
+          "西湖"
+        ],
+        "en": "We took a boat ride across West Lake at sunset.",
+        "zh": "日落时分，我们乘船游览了西湖。"
+      }
+    ]
   },
   "Golden Beach": {
     "en": "The children built sandcastles all afternoon at Golden Beach.",
@@ -132979,26 +132995,6 @@
     "en": "I use a dictionary when I read English books.",
     "zh": "我读英语书时会使用词典。"
   },
-  "have a bad fever": {
-    "en": "The baby has a bad fever.",
-    "zh": "小宝宝发高烧了。",
-    "form": "has a bad fever"
-  },
-  "with one's help": {
-    "en": "With my teacher's help, I finished the work.",
-    "zh": "在老师的帮助下，我完成了作业。",
-    "form": "with my teacher's help",
-    "k": "use",
-    "m": "one's 要换成 my、his、Tom's 等。"
-  },
-  "go to college": {
-    "en": "My sister will go to college this year.",
-    "zh": "我姐姐今年要上大学了。"
-  },
-  "study hard": {
-    "en": "If you study hard, you will do well.",
-    "zh": "如果你努力学习，就会取得好成绩。"
-  },
   "science show": {
     "en": "We saw a robot at the science show.",
     "zh": "我们在科学展上看到了一个机器人。"
@@ -133047,10 +133043,6 @@
   "many times": {
     "en": "I have read this book many times.",
     "zh": "这本书我读过很多次。"
-  },
-  "speech contest": {
-    "en": "She won the English speech contest.",
-    "zh": "她在英语演讲比赛中获胜了。"
   },
   "look great": {
     "en": "You look great in that dress.",
@@ -133271,5 +133263,29 @@
   "ice cap": {
     "en": "The ice cap is getting smaller.",
     "zh": "冰盖正在变小。"
+  },
+  "good deal": {
+    "en": "You can get a good deal at the market.",
+    "zh": "你在市场上能买到划算的东西。"
+  },
+  "many animals": {
+    "en": "There are many animals on the farm.",
+    "zh": "农场里有许多动物。"
+  },
+  "live on the farm": {
+    "en": "My grandparents live on the farm.",
+    "zh": "我的爷爷奶奶住在农场。"
+  },
+  "pet shop": {
+    "en": "I got my dog from the pet shop.",
+    "zh": "我的狗是在宠物店买的。"
+  },
+  "after-school activities": {
+    "en": "We have many after-school activities at our school.",
+    "zh": "我们学校有很多课外活动。"
+  },
+  "get together for": {
+    "en": "We get together for a big dinner at the Mid-Autumn Festival.",
+    "zh": "中秋节我们聚在一起吃一顿丰盛的晚餐。"
   }
 }
