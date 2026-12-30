@@ -50,7 +50,7 @@ import { hasPeekedOnPhoneAtom } from '@/store/phoneAtom'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import type { Word } from '@/typings'
 import { HANGUL_KEYS } from '@/utils/hangul'
-import { getPlainWord, getWrittenWord, hasOwnWriting } from '@/utils/writtenWord'
+import { getPlainWord, getWrittenWord, hasOwnWriting, isWritingHidden } from '@/utils/writtenWord'
 import { useAtom, useAtomValue } from 'jotai'
 import { useContext, useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
@@ -158,9 +158,11 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     draw()
   }
 
-  /** While the user listens, a finished word stays with its meaning. This goes on from it. */
+  /** A finished word that was hidden stays with its meaning for a moment. This goes on from it. */
   const goOnRef = useRef<() => void>()
   const goOnTimerRef = useRef(0)
+  /** Whether the next letter goes on, and is the first one of the next word. A user who listens has to hear that one first. */
+  const canTypeOnRef = useRef(false)
   const takeGoOn = () => {
     window.clearTimeout(goOnTimerRef.current)
     const goOn = goOnRef.current
@@ -279,7 +281,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
       })
 
     // A word that was only heard is seen before the next one is read, and so are the kana of one that was typed from memory.
-    if (!isListening && !(isDictation && getWrittenWord(attempt.word, language) !== attempt.word.name)) {
+    if (!isListening && !(isDictation && isWritingHidden(attempt.word, language, isListening))) {
       showNext()
       later.add(() => {
         save()
@@ -297,6 +299,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
       goOn()
       showNext()
     }
+    canTypeOnRef.current = !isListening && (isLoop || !isLast)
     goOnTimerRef.current = window.setTimeout(settle, ANSWER_PAUSE)
   }
 
@@ -319,6 +322,11 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     if (isStartTouchRef.current) return
     const attempt = attemptRef.current
     if (!attempt) return
+    if (press.letter && goOnRef.current && canTypeOnRef.current && !attempt.typing.isEndAgain(press.letter, now)) {
+      settle()
+      onPress(press, now)
+      return
+    }
     const { typing } = attempt
     const { due } = typing
     const isExpected = press.letter !== null && typing.canTake(press.letter)
@@ -521,7 +529,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
                 language={language}
                 fontSize={notation.fontSize}
                 height={isNotationBeside ? 0 : NOTATION * wordScale}
-                isHidden={!typing.isShown && !typing.isDone && !isPeeking}
+                isHidden={isDictation && isWritingHidden(word, language, isListening) && !typing.isShown && !typing.isDone && !isPeeking}
               />
             )}
             <PhoneWord

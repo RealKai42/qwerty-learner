@@ -56,10 +56,11 @@ import { formatHotkey, isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { readImePunctuation } from '@/utils/inputMethod'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
 import { NO_OPEN_KEYS, drawTyped, hasLetterKeys, readLetterKey } from '@/utils/letterKeys'
-import { hasOwnWriting } from '@/utils/writtenWord'
+import { hasOwnWriting, isWritingHidden } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
+import type { MutableRefObject } from 'react'
 import { useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { createPortal } from 'react-dom'
+import { createPortal, flushSync } from 'react-dom'
 import { useTranslation } from 'react-i18next'
 import { useImmer } from 'use-immer'
 
@@ -112,16 +113,26 @@ type WordComponentProps = {
   /** Whether the word comes once more after this time. */
   willRepeat: boolean
   onFinish: () => void
+  /** Types a letter in the word on show, which can be another component after the end of a word. */
+  typeLetterRef: MutableRefObject<((action: WordUpdateAction) => void) | undefined>
   onMarkedKnown: (word: Word) => void
   /** While the user listens: the meaning may be on show now. Stays the same function. */
   onMeaningDue: (word: Word) => void
   keyboardPlace: HTMLElement | null
 }
 
-export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnown, onMeaningDue, keyboardPlace }: WordComponentProps) {
+export default function WordComponent({
+  word,
+  willRepeat,
+  onFinish,
+  typeLetterRef,
+  onMarkedKnown,
+  onMeaningDue,
+  keyboardPlace,
+}: WordComponentProps) {
   const { t } = useTranslation()
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
-  const { practiceId, index: wordIndex, isTyping, isFinished: isChapterFinished, startKey } = useContext(CurrentWordContext)!
+  const { practiceId, words, index: wordIndex, isTyping, isFinished: isChapterFinished, startKey } = useContext(CurrentWordContext)!
   // eslint-disable-next-line  @typescript-eslint/no-non-null-assertion
   const dispatch = useContext(TypingDispatchContext)!
   const phoneticConfig = useAtomValue(phoneticConfigAtom)
@@ -145,11 +156,11 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
           isLetterHidden(wordDictationConfig.type, wordState.displayWord[index], wordState.randomLetterVisible[index]),
         )
       : []
-  // The kana tell how to type a Japanese word, so they stay hidden in dictation like the letters.
   const hasNotation = hasOwnWriting(currentLanguage) && Boolean(word.notation)
+  const isNotationHidden = wordDictationConfig.isOpen && isWritingHidden(word, currentLanguage, isListening)
   // A word that was only heard is seen with its meaning before the next one is read, and so is a Japanese one that was hidden.
   const answerPauseConfig =
-    isListening || (wordDictationConfig.isOpen && hasNotation)
+    isListening || isNotationHidden
       ? {
           isOpen: true,
           duration: Math.max(ownPauseConfig.isOpen ? ownPauseConfig.duration : 0, ANSWER_PAUSE),
@@ -583,6 +594,21 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
       }
       return
     }
+    // Who types on does not wait. The letter is the first one of the next word, which has not been read yet by a user who listens.
+    if (
+      action.type === 'add' &&
+      action.value !== ' ' &&
+      wordState.isFinished &&
+      isNotationHidden &&
+      !isListening &&
+      !ownPauseConfig.isOpen &&
+      (willRepeat || wordIndex < words.length - 1) &&
+      finishPauseRef.current
+    ) {
+      flushSync(finishPauseRef.current)
+      typeLetterRef.current?.(action)
+      return
+    }
     const startLetter = startLetterRef.current
     startLetterRef.current = undefined
     if (action.type === 'add' && startLetter !== undefined && action.value === startLetter) {
@@ -595,6 +621,9 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
       startLetterRef.current = action.value
     handleUpdateInput(action)
   })
+  useLayoutEffect(() => {
+    typeLetterRef.current = typeLetter
+  }, [typeLetterRef, typeLetter])
 
   // "Press any key" is often answered with the word itself. Losing its first letter would make the second one a mistake.
   const wasTypingRef = useRef(isTyping)
@@ -1009,7 +1038,7 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
         className="flex flex-col items-center justify-center pt-4 pb-1"
       >
         {hasNotation && (
-          <div className={wordDictationConfig.isOpen && !isAnswerShown ? 'invisible' : undefined}>
+          <div className={isNotationHidden && !isAnswerShown ? 'invisible' : undefined}>
             <Notation notation={word.notation ?? ''} />
           </div>
         )}

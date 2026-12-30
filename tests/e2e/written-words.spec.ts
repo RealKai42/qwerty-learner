@@ -1,4 +1,4 @@
-import { addData, wordRecord } from './backup-helpers'
+import { addData, readTable, wordRecord } from './backup-helpers'
 import { PHONE_OPTIONS, emulatePhone, phoneResults, setBefore, touchKeys, typePhoneWord, waitForResults } from './phone-helpers'
 import { type Page, closeNewDialog, expect, test, typeMistake } from './setup'
 import type { Locator } from '@playwright/test'
@@ -9,6 +9,9 @@ const BOY = { name: 'otokonoko', trans: ['男孩'], notation: '男(おとこ)の
 const FLOWER = { name: 'hana', trans: ['花'], notation: '花(はな)' }
 const NOSE = { name: 'hana', trans: ['鼻子'], notation: '鼻(はな)' }
 const DICTATION = { wordDictationConfig: { isOpen: true, type: 'hideAll', openBy: 'user' } }
+/** The tables of kana have no meanings. */
+const KANA = { name: 'aiueo', trans: [], notation: 'あいうえお' }
+const BOOK = { name: 'hon', trans: ['书'], notation: '本(ほん)' }
 const TAPE = { name: 'teepu', trans: ['磁带'], notation: 'テープ' }
 
 async function openJapanese(page: Page, words: object[], storage: Record<string, unknown> = {}) {
@@ -90,6 +93,30 @@ test.describe('on a phone', () => {
     expect(await getPlace()).toBeCloseTo(top, 0)
     // It goes on by itself, and the next word is hidden again.
     await expect(letters).toHaveText('_____')
+    await expect(notation(page)).toBeHidden()
+  })
+
+  test('who types on after a word does not wait, and no letter is lost', async ({ page }) => {
+    await openPhone(page, [FLOWER, TAPE], { ...DICTATION, loopWordConfig: { times: 2 } })
+    await expect(page.getByTestId('phone-word')).toHaveText('____')
+    for (const word of ['hana', 'hana', 'teepu', 'teepu']) await touchKeys(page, word)
+    await waitForResults(page)
+    await expect.poll(() => readTable(page, 'wordRecords')).toHaveLength(4)
+    expect(
+      (await readTable<{ word: string; wrongCount: number }>(page, 'wordRecords')).map(({ word, wrongCount }) => [word, wrongCount]),
+    ).toEqual([
+      ['hana', 0],
+      ['hana', 0],
+      ['teepu', 0],
+      ['teepu', 0],
+    ])
+  })
+
+  test('kana without a meaning are what a dictation asks for, and stay hidden from a user who listens', async ({ page }) => {
+    await openPhone(page, [KANA, BOY], DICTATION)
+    await expect(notation(page)).toBeVisible()
+    await expect(page.getByTestId('phone-word')).toHaveText('_____')
+    await page.getByRole('button', { name: '听写', exact: true }).click()
     await expect(notation(page)).toBeHidden()
   })
 
@@ -219,6 +246,30 @@ test('on a computer, the kana stay hidden in dictation until the word is looked 
   const tape = page.locator('ruby').filter({ hasText: 'テープ' })
   await expect(tape).toBeAttached()
   await expect(tape).toBeHidden()
+})
+
+test('on a computer, who types on after a word does not wait, and no letter is lost', async ({ page }) => {
+  await openJapanese(page, [BOOK, FLOWER, TAPE], { ...DICTATION, loopWordConfig: { times: 2 } })
+  await expect(page.getByText('按任意键开始')).toBeVisible()
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
+  // The second n of ん still belongs to the word before.
+  for (const word of ['honn', 'honn', 'hana', 'hana', 'teepu', 'teepu']) await page.keyboard.type(word, { delay: 40 })
+  await expect(page.getByRole('region', { name: '练习结果' })).toBeVisible()
+  await expect.poll(() => readTable(page, 'wordRecords')).toHaveLength(6)
+  expect(
+    (await readTable<{ word: string; wrongCount: number }>(page, 'wordRecords')).map(({ word, wrongCount }) => [word, wrongCount]),
+  ).toEqual(['hon', 'hon', 'hana', 'hana', 'teepu', 'teepu'].map((word) => [word, 0]))
+})
+
+test('on a computer, kana without a meaning are what a dictation asks for', async ({ page }) => {
+  await openJapanese(page, [KANA, BOY], DICTATION)
+  await expect(page.getByText('按任意键开始')).toBeVisible()
+  await page.keyboard.press('Enter')
+  const kana = page.locator('ruby').filter({ hasText: 'あいうえお' })
+  await expect(kana).toBeVisible()
+  await page.getByRole('button', { name: /^听写/ }).click()
+  await expect(kana).toBeHidden()
 })
 
 test('the results show a missed Japanese word as it is written', async ({ page }) => {
