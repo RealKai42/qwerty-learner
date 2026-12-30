@@ -1244,6 +1244,22 @@ export const dictionaryTabs: DictionaryTab[] = [
             ],
           },
           {
+            name: '标准日本语',
+            volumes: [
+              ['biaori-chuji-1', '初级上'],
+              ['biaori-chuji-2', '初级下'],
+              ['biaori-zhongji-1', '中级上'],
+              ['biaori-zhongji-2', '中级下'],
+            ],
+          },
+          {
+            name: '高考日语',
+            volumes: [
+              ['gaokao-japanese-1', '基础词'],
+              ['gaokao-japanese-2', '高中词'],
+            ],
+          },
+          {
             name: '日语单词',
             note: '中文释义',
             next: 'level',

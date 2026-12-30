@@ -185,6 +185,8 @@ export const dictionaryAliases: DictionaryAlias[] = [
 
   // 其他语言
   { words: ['日语', '日文', 'JLPT', '日语能力考', 'riyu'], categories: ['日语学习'] },
+  { words: ['标日', '新标日', '标准日本语', '新版标日', '中日交流标准日本语', 'biaori'], tags: ['标准日本语'] },
+  { words: ['高考日语', '日语高考', '高中日语', '日语课标', '日语高考词汇'], tags: ['高考日语'] },
   { words: ['日剧', '日漫', '二次元', '日本生活', '日语口语', '租房日语'], ids: ['ja-anime-daily-spoken'] },
   { words: ['日语语法', '接续词', '機能語', '日语副词', 'N1语法', 'N2语法', 'N3语法'], ids: ['ja-jlpt-grammar-connectors'] },
   ...['一', '二', '三', '四', '五'].map((level, index) => ({

@@ -7,6 +7,8 @@
     "上海版": "Shanghai",
     "专业英语": "Professional English",
     "基础": "Basic",
+    "标准日本语": "Standard Japanese (Biaori)",
+    "高考日语": "Gaokao Japanese",
     "五十音": "Kana",
     "平假名": "Hiragana",
     "片假名": "Katakana",
@@ -2536,6 +2538,30 @@
     "ja-compound-verbs-idioms": {
       "name": "Japanese compound verbs & everyday idioms",
       "description": "312 practical Japanese compound verbs (~komu/~dasu/~kiru/~au) and high-frequency body/daily idioms"
+    },
+    "biaori-chuji-1": {
+      "name": "Biaori Elementary 1",
+      "description": "Words of Standard Japanese (2nd ed.) Elementary, lessons 1–24, with Chinese translations"
+    },
+    "biaori-chuji-2": {
+      "name": "Biaori Elementary 2",
+      "description": "Words of Standard Japanese (2nd ed.) Elementary, lessons 25–48, with Chinese translations"
+    },
+    "biaori-zhongji-1": {
+      "name": "Biaori Intermediate 1",
+      "description": "Words of Standard Japanese (2nd ed.) Intermediate, lessons 1–16, with Chinese translations"
+    },
+    "biaori-zhongji-2": {
+      "name": "Biaori Intermediate 2",
+      "description": "Words of Standard Japanese (2nd ed.) Intermediate, lessons 17–32, with Chinese translations"
+    },
+    "gaokao-japanese-1": {
+      "name": "Gaokao Japanese: basic words",
+      "description": "Words of the junior high Japanese curriculum (2022), with Chinese translations"
+    },
+    "gaokao-japanese-2": {
+      "name": "Gaokao Japanese: senior high words",
+      "description": "Words of the senior high Japanese curriculum (2017), with Chinese translations"
     }
   },
   "shelves": {
@@ -2680,6 +2706,14 @@
     "八下": "8B",
     "九上": "9A",
     "九下": "9B",
+    "标准日本语": "Standard Japanese (Biaori)",
+    "高考日语": "Gaokao Japanese",
+    "初级上": "Elementary 1",
+    "初级下": "Elementary 2",
+    "中级上": "Intermediate 1",
+    "中级下": "Intermediate 2",
+    "基础词": "Basic words",
+    "高中词": "Senior high words",
     "日语单词": "Japanese words",
     "日语高频单词": "Frequent Japanese words",
     "译林版 旧版": "Yilin, old edition",
