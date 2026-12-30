@@ -1,4 +1,4 @@
-import { ALL, FOR_DICTIONARIES, listJobs } from '../../scripts/e2e-jobs'
+import { ALL, FOR_DICTIONARIES, listChosenJobs, listJobs } from '../../scripts/e2e-jobs'
 import { expect, test } from '@playwright/test'
 import { existsSync } from 'node:fs'
 
@@ -55,4 +55,24 @@ test('new dictionaries run all of Chromium, and the pages of the dictionaries in
 
 test('documents run no browser', () => {
   expect(listJobs(['README.md', 'docs/Screenshot.png', '.github/stale.yml', 'examples/README.md'])).toEqual([])
+})
+
+test('a run by hand can have only some tests, on one machine for each browser', () => {
+  expect(listChosenJobs({ tests: 'e2e/phone  e2e/gallery.spec.ts:58' })).toEqual(
+    ['chromium', 'firefox', 'webkit'].map((name) => ({
+      name: `${name}, chosen`,
+      args: `--project=${name} e2e/phone e2e/gallery.spec.ts:58`,
+    })),
+  )
+  expect(listChosenJobs({ tests: 'e2e/phone', browsers: 'webkit', repeat: '50' })).toEqual([
+    { name: 'webkit, chosen', args: '--project=webkit --repeat-each=50 --retries=0 e2e/phone' },
+  ])
+})
+
+test('nothing but tests gets into the command', () => {
+  for (const tests of [' ', 'phone', 'e2e/phone; ls', 'e2e/$(ls)', '--retries=9', 'e2e/../unit/x', 'e2e/phone.spec.ts:1`ls`'])
+    expect(() => listChosenJobs({ tests }), tests).toThrow(/Not a test/)
+  expect(() => listChosenJobs({ tests: 'e2e/phone', browsers: 'webkit;ls' })).toThrow(/Not a browser/)
+  for (const repeat of ['0', '-1', '1.5', '2;ls', 'x'])
+    expect(() => listChosenJobs({ tests: 'e2e/phone', repeat }), repeat).toThrow(/Not a number/)
 })
