@@ -77,6 +77,8 @@ const searches: [query: string, first: string, total?: number][] = [
   ['日语 N2', '日语单词 N2', 4],
   // The English words with German translations come after those for learning German.
   ['德语', '新一代大学德语 1'],
+  ['TOPIK', 'TOPIK 初级（1–2 级）'],
+  ['韩语能力考', 'TOPIK 初级（1–2 级）'],
   ['标日', '标准日本语 初级上', 4],
   ['标日初级', '标准日本语 初级上'],
   ['标准日本语中级', '标准日本语 中级上'],
