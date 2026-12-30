@@ -1,0 +1,3122 @@
+[
+  {
+    "name": "die Ziffer",
+    "trans": [
+      "名. 数字（0 到 9 的单个符号），数位上的数（复数 -n）"
+    ]
+  },
+  {
+    "name": "die natürliche Zahl",
+    "trans": [
+      "短. 自然数"
+    ]
+  },
+  {
+    "name": "die ganze Zahl",
+    "trans": [
+      "短. 整数（包括负数）"
+    ]
+  },
+  {
+    "name": "rational",
+    "trans": [
+      "形. （数）有理的"
+    ]
+  },
+  {
+    "name": "irrational",
+    "trans": [
+      "形. （数）无理的"
+    ]
+  },
+  {
+    "name": "reell",
+    "trans": [
+      "形. （数）实的，实数的"
+    ]
+  },
+  {
+    "name": "gerade",
+    "trans": [
+      "形. （数）偶的，能被二整除的；直的"
+    ]
+  },
+  {
+    "name": "ungerade",
+    "trans": [
+      "形. （数）奇的，不能被二整除的"
+    ]
+  },
+  {
+    "name": "die Primzahl",
+    "trans": [
+      "名. 质数，素数（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Vielfache",
+    "trans": [
+      "名. 倍数（按形容词变化）"
+    ]
+  },
+  {
+    "name": "das Vorzeichen",
+    "trans": [
+      "名. 正负号（复数同形）"
+    ]
+  },
+  {
+    "name": "der Betrag",
+    "trans": [
+      "名. 绝对值；（向量的）模（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "addieren",
+    "trans": [
+      "动. 加，相加"
+    ]
+  },
+  {
+    "name": "subtrahieren",
+    "trans": [
+      "动. 减，减去"
+    ]
+  },
+  {
+    "name": "multiplizieren",
+    "trans": [
+      "动. 乘，相乘（用 mit +D 引出乘数）"
+    ]
+  },
+  {
+    "name": "mal",
+    "trans": [
+      "副. 乘以（读算式时用）"
+    ]
+  },
+  {
+    "name": "teilen durch",
+    "trans": [
+      "动. 除以（+A）（读算式时用过去分词）"
+    ]
+  },
+  {
+    "name": "die Summe",
+    "trans": [
+      "名. 和，总和（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Differenz",
+    "trans": [
+      "名. （相减得到的）差（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Produkt",
+    "trans": [
+      "名. （相乘得到的）积（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Quotient",
+    "trans": [
+      "名. （相除得到的）商（第二、三、四格加 -en；复数 -en）"
+    ]
+  },
+  {
+    "name": "der Bruch",
+    "trans": [
+      "名. 分数，分式（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Zähler",
+    "trans": [
+      "名. （分数的）分子（复数同形）"
+    ]
+  },
+  {
+    "name": "die Wurzel",
+    "trans": [
+      "名. （方）根（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Term",
+    "trans": [
+      "名. 式子，代数式；项（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Variable",
+    "trans": [
+      "名. 变量，字母（表示的数）（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Gleichung",
+    "trans": [
+      "名. 等式，方程（复数 -en）"
+    ]
+  },
+  {
+    "name": "einsetzen",
+    "trans": [
+      "动. 代入（可分）"
+    ]
+  },
+  {
+    "name": "lösen",
+    "trans": [
+      "动. 解（方程、题目）"
+    ]
+  },
+  {
+    "name": "die Probe",
+    "trans": [
+      "名. 验算，检验（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Lösungsmenge",
+    "trans": [
+      "名. 解集（复数 -n）"
+    ]
+  },
+  {
+    "name": "eindeutig",
+    "trans": [
+      "形. 唯一的（只有一个解、一个值）"
+    ]
+  },
+  {
+    "name": "quadratisch",
+    "trans": [
+      "形. 二次的，平方的"
+    ]
+  },
+  {
+    "name": "die Diskriminante",
+    "trans": [
+      "名. （二次方程的）判别式（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Funktion",
+    "trans": [
+      "名. 函数（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Koordinatensystem",
+    "trans": [
+      "名. 坐标系（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Achse",
+    "trans": [
+      "名. （坐标）轴；（对称）轴（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Graph",
+    "trans": [
+      "名. （函数的）图象（第二、三、四格加 -en；复数 -en）"
+    ]
+  },
+  {
+    "name": "die Parabel",
+    "trans": [
+      "名. 抛物线（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Nullstelle",
+    "trans": [
+      "名. （函数的）零点（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Nenner",
+    "trans": [
+      "名. （分数的）分母（复数同形）"
+    ]
+  },
+  {
+    "name": "kürzen",
+    "trans": [
+      "动. 约分"
+    ]
+  },
+  {
+    "name": "erweitern",
+    "trans": [
+      "动. 扩分（分子分母同乘一个数）"
+    ]
+  },
+  {
+    "name": "der Kehrwert",
+    "trans": [
+      "名. 倒数（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Dezimalzahl",
+    "trans": [
+      "名. （十进制）小数（复数 -en）"
+    ]
+  },
+  {
+    "name": "runden",
+    "trans": [
+      "动. 四舍五入，取近似值"
+    ]
+  },
+  {
+    "name": "die Potenz",
+    "trans": [
+      "名. 幂，乘方（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Exponent",
+    "trans": [
+      "名. 指数（幂右上角的数）（第二、三、四格加 -en；复数 -en）"
+    ]
+  },
+  {
+    "name": "hoch",
+    "trans": [
+      "副. （多少）次方（读乘方时用）"
+    ]
+  },
+  {
+    "name": "der Logarithmus",
+    "trans": [
+      "名. 对数（复数 -us 变 -en）"
+    ]
+  },
+  {
+    "name": "die Klammer",
+    "trans": [
+      "名. 括号（复数 -n）"
+    ]
+  },
+  {
+    "name": "ausklammern",
+    "trans": [
+      "动. 提取公因式（可分）"
+    ]
+  },
+  {
+    "name": "ausmultiplizieren",
+    "trans": [
+      "动. 去括号，（把乘积）展开（可分）"
+    ]
+  },
+  {
+    "name": "zusammenfassen",
+    "trans": [
+      "动. 合并（同类项）（可分）"
+    ]
+  },
+  {
+    "name": "vereinfachen",
+    "trans": [
+      "动. 化简"
+    ]
+  },
+  {
+    "name": "die binomische Formel",
+    "trans": [
+      "短. 完全平方公式或平方差公式（德国课本共分三条）"
+    ]
+  },
+  {
+    "name": "der Koeffizient",
+    "trans": [
+      "名. 系数（第二、三、四格加 -en；复数 -en）"
+    ]
+  },
+  {
+    "name": "die Unbekannte",
+    "trans": [
+      "名. 未知数（按形容词变化）"
+    ]
+  },
+  {
+    "name": "umformen",
+    "trans": [
+      "动. （对等式、式子作恒等）变形（可分）"
+    ]
+  },
+  {
+    "name": "auflösen",
+    "trans": [
+      "动. （把等式）变形求出（某个字母）（可分；nach +D）"
+    ]
+  },
+  {
+    "name": "gleichsetzen",
+    "trans": [
+      "动. 使相等，联立（可分）"
+    ]
+  },
+  {
+    "name": "das Gleichungssystem",
+    "trans": [
+      "名. 方程组（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Ungleichung",
+    "trans": [
+      "名. 不等式（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Fallunterscheidung",
+    "trans": [
+      "名. 分类讨论（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Menge",
+    "trans": [
+      "名. 集合（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Teilmenge",
+    "trans": [
+      "名. 子集（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Funktionswert",
+    "trans": [
+      "名. 函数值（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Definitionsbereich",
+    "trans": [
+      "名. 定义域（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Wertebereich",
+    "trans": [
+      "名. 值域（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Ursprung",
+    "trans": [
+      "名. （坐标系的）原点（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Gerade",
+    "trans": [
+      "名. 直线（按形容词变化；复数 -n）"
+    ]
+  },
+  {
+    "name": "die Steigung",
+    "trans": [
+      "名. 斜率（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Achsenabschnitt",
+    "trans": [
+      "名. 截距（复数 -e）"
+    ]
+  },
+  {
+    "name": "proportional",
+    "trans": [
+      "形. 成正比的（zu +D）"
+    ]
+  },
+  {
+    "name": "der Scheitelpunkt",
+    "trans": [
+      "名. （抛物线的）顶点（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Schnittpunkt",
+    "trans": [
+      "名. 交点（复数 -e）"
+    ]
+  },
+  {
+    "name": "verschieben",
+    "trans": [
+      "动. 平移"
+    ]
+  },
+  {
+    "name": "die Umkehrfunktion",
+    "trans": [
+      "名. 反函数（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Exponentialfunktion",
+    "trans": [
+      "名. 指数函数（复数 -en）"
+    ]
+  },
+  {
+    "name": "monoton",
+    "trans": [
+      "形. 单调的"
+    ]
+  },
+  {
+    "name": "die Strecke",
+    "trans": [
+      "名. 线段（复数 -n）"
+    ]
+  },
+  {
+    "name": "parallel",
+    "trans": [
+      "形. 平行的（zu +D）"
+    ]
+  },
+  {
+    "name": "senkrecht",
+    "trans": [
+      "形. 垂直的；竖直的（auf +D）"
+    ]
+  },
+  {
+    "name": "der Winkel",
+    "trans": [
+      "名. 角；角落（复数同形）"
+    ]
+  },
+  {
+    "name": "das Dreieck",
+    "trans": [
+      "名. 三角形（复数 -e）"
+    ]
+  },
+  {
+    "name": "rechtwinklig",
+    "trans": [
+      "形. 直角的，有直角的"
+    ]
+  },
+  {
+    "name": "gleichseitig",
+    "trans": [
+      "形. （三角形）等边的"
+    ]
+  },
+  {
+    "name": "gleichschenklig",
+    "trans": [
+      "形. （三角形、梯形）等腰的"
+    ]
+  },
+  {
+    "name": "spitz",
+    "trans": [
+      "形. （角）锐的，小于直角的"
+    ]
+  },
+  {
+    "name": "stumpf",
+    "trans": [
+      "形. （角）钝的，大于直角的"
+    ]
+  },
+  {
+    "name": "die Höhe",
+    "trans": [
+      "名. （图形的）高；高度（复数 -n）"
+    ]
+  },
+  {
+    "name": "kongruent",
+    "trans": [
+      "形. （图形）全等的（zu +D）"
+    ]
+  },
+  {
+    "name": "ähnlich",
+    "trans": [
+      "形. （图形）相似的（zu +D 或直接 +D）"
+    ]
+  },
+  {
+    "name": "das Rechteck",
+    "trans": [
+      "名. 长方形，矩形（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Quadrat",
+    "trans": [
+      "名. 正方形；平方（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Parallelogramm",
+    "trans": [
+      "名. 平行四边形（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Trapez",
+    "trans": [
+      "名. 梯形（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Diagonale",
+    "trans": [
+      "名. 对角线（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Flächeninhalt",
+    "trans": [
+      "名. （图形的）面积（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Kreis",
+    "trans": [
+      "名. 圆（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Radius",
+    "trans": [
+      "名. 半径（复数 -us 变 -en）"
+    ]
+  },
+  {
+    "name": "der Durchmesser",
+    "trans": [
+      "名. 直径（复数同形）"
+    ]
+  },
+  {
+    "name": "die Kante",
+    "trans": [
+      "名. （立体的）棱（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Würfel",
+    "trans": [
+      "名. 正方体，立方体；骰子（复数同形）"
+    ]
+  },
+  {
+    "name": "die Pyramide",
+    "trans": [
+      "名. 棱锥（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Zylinder",
+    "trans": [
+      "名. 圆柱（复数同形）"
+    ]
+  },
+  {
+    "name": "der Kegel",
+    "trans": [
+      "名. 圆锥（复数同形）"
+    ]
+  },
+  {
+    "name": "die Kugel",
+    "trans": [
+      "名. 球，球体（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Volumen",
+    "trans": [
+      "名. 体积，容积（复数同形）"
+    ]
+  },
+  {
+    "name": "die Mantelfläche",
+    "trans": [
+      "名. 侧面积；侧面（不含底面）（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Wahrscheinlichkeit",
+    "trans": [
+      "名. 概率（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Zufallsexperiment",
+    "trans": [
+      "名. 随机试验（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Ereignis",
+    "trans": [
+      "名. （概率中的）事件（复数 -se）"
+    ]
+  },
+  {
+    "name": "das Baumdiagramm",
+    "trans": [
+      "名. 树状图（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Urne",
+    "trans": [
+      "名. （概率题里装球的）袋子，罐子（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Zurücklegen",
+    "trans": [
+      "名. （抽取后）放回（无复数）"
+    ]
+  },
+  {
+    "name": "der Erwartungswert",
+    "trans": [
+      "名. 期望值，数学期望（复数 -e）"
+    ]
+  },
+  {
+    "name": "berechnen",
+    "trans": [
+      "动. 计算，算出"
+    ]
+  },
+  {
+    "name": "bestimmen",
+    "trans": [
+      "动. 求，确定（过程可以自选）"
+    ]
+  },
+  {
+    "name": "zeichnen",
+    "trans": [
+      "动. （按尺寸准确地）画，作图"
+    ]
+  },
+  {
+    "name": "der Umfang",
+    "trans": [
+      "名. 周长（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Tangente",
+    "trans": [
+      "名. 切线（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Hypotenuse",
+    "trans": [
+      "名. （直角三角形的）斜边（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Kathete",
+    "trans": [
+      "名. （直角三角形的）直角边（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Sinus",
+    "trans": [
+      "名. 正弦（复数同形或 -se）"
+    ]
+  },
+  {
+    "name": "der Kosinus",
+    "trans": [
+      "名. 余弦（复数同形或 -se）"
+    ]
+  },
+  {
+    "name": "der Tangens",
+    "trans": [
+      "名. 正切（复数同形）"
+    ]
+  },
+  {
+    "name": "das Bogenmaß",
+    "trans": [
+      "名. 弧度制，弧度（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Körper",
+    "trans": [
+      "名. 立体，几何体；物体（复数同形）"
+    ]
+  },
+  {
+    "name": "der Quader",
+    "trans": [
+      "名. 长方体（复数同形）"
+    ]
+  },
+  {
+    "name": "der Vektor",
+    "trans": [
+      "名. 向量，矢量（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Skalar",
+    "trans": [
+      "名. 标量，数量（只有大小、没有方向）（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Komponente",
+    "trans": [
+      "名. （向量的）分量（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Einheitsvektor",
+    "trans": [
+      "名. 单位向量（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Skalarprodukt",
+    "trans": [
+      "名. 数量积，点积（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Kreuzprodukt",
+    "trans": [
+      "名. 向量积，叉积（复数 -e）"
+    ]
+  },
+  {
+    "name": "orthogonal",
+    "trans": [
+      "形. 正交的，互相垂直的（zu +D）"
+    ]
+  },
+  {
+    "name": "linear unabhängig",
+    "trans": [
+      "短. 线性无关"
+    ]
+  },
+  {
+    "name": "der Richtungsvektor",
+    "trans": [
+      "名. 方向向量（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Normalenvektor",
+    "trans": [
+      "名. 法向量（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Ebene",
+    "trans": [
+      "名. 平面（复数 -n）"
+    ]
+  },
+  {
+    "name": "aufspannen",
+    "trans": [
+      "动. 张成（平面、空间）（可分）"
+    ]
+  },
+  {
+    "name": "der Abstand",
+    "trans": [
+      "名. 距离，间隔（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "windschief",
+    "trans": [
+      "形. （两直线）异面的"
+    ]
+  },
+  {
+    "name": "die Matrix",
+    "trans": [
+      "名. 矩阵（复数 -x 变 -zen）"
+    ]
+  },
+  {
+    "name": "die Zeile",
+    "trans": [
+      "名. （矩阵、表格的）行（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Spalte",
+    "trans": [
+      "名. （矩阵、表格的）列（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Determinante",
+    "trans": [
+      "名. 行列式（复数 -n）"
+    ]
+  },
+  {
+    "name": "transponieren",
+    "trans": [
+      "动. 转置（矩阵行列互换）"
+    ]
+  },
+  {
+    "name": "die inverse Matrix",
+    "trans": [
+      "短. 逆矩阵"
+    ]
+  },
+  {
+    "name": "die Folge",
+    "trans": [
+      "名. 数列（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Grenzwert",
+    "trans": [
+      "名. 极限，极限值（复数 -e）"
+    ]
+  },
+  {
+    "name": "konvergieren",
+    "trans": [
+      "动. 收敛（gegen +A）"
+    ]
+  },
+  {
+    "name": "unendlich",
+    "trans": [
+      "形. 无穷的，无限的"
+    ]
+  },
+  {
+    "name": "stetig",
+    "trans": [
+      "形. （函数）连续的"
+    ]
+  },
+  {
+    "name": "die Ableitung",
+    "trans": [
+      "名. 导数，导函数（复数 -en）"
+    ]
+  },
+  {
+    "name": "ableiten",
+    "trans": [
+      "动. 求导（可分）"
+    ]
+  },
+  {
+    "name": "differenzierbar",
+    "trans": [
+      "形. 可导的，可微的"
+    ]
+  },
+  {
+    "name": "die Kettenregel",
+    "trans": [
+      "名. 链式法则（复合函数求导）（无复数）"
+    ]
+  },
+  {
+    "name": "die Extremstelle",
+    "trans": [
+      "名. 极值点（函数取极值的位置）（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Maximum",
+    "trans": [
+      "名. 极大值，最大值（复数 -um 变 -a）"
+    ]
+  },
+  {
+    "name": "das Minimum",
+    "trans": [
+      "名. 极小值，最小值（复数 -um 变 -a）"
+    ]
+  },
+  {
+    "name": "der Wendepunkt",
+    "trans": [
+      "名. （曲线的）拐点（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Krümmung",
+    "trans": [
+      "名. （曲线的）弯曲，曲率，凹凸性（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Asymptote",
+    "trans": [
+      "名. 渐近线（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Kurvendiskussion",
+    "trans": [
+      "名. 函数性质的完整讨论（求零点、极值、拐点等，德国考试常见大题）（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Integral",
+    "trans": [
+      "名. 积分（复数 -e）"
+    ]
+  },
+  {
+    "name": "integrieren",
+    "trans": [
+      "动. 求积分，对（函数）积分"
+    ]
+  },
+  {
+    "name": "die Stammfunktion",
+    "trans": [
+      "名. 原函数（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Konstante",
+    "trans": [
+      "名. 常数（复数 -n）"
+    ]
+  },
+  {
+    "name": "unabhängig",
+    "trans": [
+      "形. （事件）相互独立的（von +D）"
+    ]
+  },
+  {
+    "name": "die Fakultät",
+    "trans": [
+      "名. 阶乘（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Permutation",
+    "trans": [
+      "名. 全排列（全部元素的一种排法）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Zufallsgröße",
+    "trans": [
+      "名. 随机变量（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Binomialverteilung",
+    "trans": [
+      "名. 二项分布（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Normalverteilung",
+    "trans": [
+      "名. 正态分布（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Statistik",
+    "trans": [
+      "名. 统计学；统计数据（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Stichprobe",
+    "trans": [
+      "名. 样本，抽样（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Aufgabe",
+    "trans": [
+      "名. 题目，习题（复数 -n）"
+    ]
+  },
+  {
+    "name": "gegeben",
+    "trans": [
+      "形. 已知的（题目给出的）"
+    ]
+  },
+  {
+    "name": "gesucht",
+    "trans": [
+      "形. 所求的，要求出的"
+    ]
+  },
+  {
+    "name": "ermitteln",
+    "trans": [
+      "动. 求出，得出（可用计算、作图或实验）"
+    ]
+  },
+  {
+    "name": "die Skizze",
+    "trans": [
+      "名. 草图，示意图（复数 -n）"
+    ]
+  },
+  {
+    "name": "überprüfen",
+    "trans": [
+      "动. 检验，验证"
+    ]
+  },
+  {
+    "name": "der Rechenweg",
+    "trans": [
+      "名. 计算过程，解题步骤（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Formelsammlung",
+    "trans": [
+      "名. 公式手册（部分考试允许带）（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Versuch",
+    "trans": [
+      "名. 实验（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Masse",
+    "trans": [
+      "名. 质量（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Dichte",
+    "trans": [
+      "名. 密度，密集程度（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Weg",
+    "trans": [
+      "名. 路程（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Geschwindigkeit",
+    "trans": [
+      "名. 速度（复数 -en）"
+    ]
+  },
+  {
+    "name": "der freie Fall",
+    "trans": [
+      "短. 自由落体运动"
+    ]
+  },
+  {
+    "name": "vernachlässigen",
+    "trans": [
+      "动. 忽略不计"
+    ]
+  },
+  {
+    "name": "die Kraft",
+    "trans": [
+      "名. （物理的）力（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Reibung",
+    "trans": [
+      "名. 摩擦，摩擦力；（人之间的）摩擦（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Feder",
+    "trans": [
+      "名. 弹簧；羽毛（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Bewegungsenergie",
+    "trans": [
+      "名. 动能（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Lageenergie",
+    "trans": [
+      "名. （重力）势能（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Energieerhaltungssatz",
+    "trans": [
+      "名. 能量守恒定律（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Stoß",
+    "trans": [
+      "名. 碰撞（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Häufigkeit",
+    "trans": [
+      "名. 频数，频率（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Mittelwert",
+    "trans": [
+      "名. 平均数，均值（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Median",
+    "trans": [
+      "名. 中位数（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Varianz",
+    "trans": [
+      "名. 方差（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Standardabweichung",
+    "trans": [
+      "名. 标准差（复数 -en）"
+    ]
+  },
+  {
+    "name": "angeben",
+    "trans": [
+      "动. 写出，给出（答案，不必写过程）（可分；现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "skizzieren",
+    "trans": [
+      "动. 画出草图"
+    ]
+  },
+  {
+    "name": "ablesen",
+    "trans": [
+      "动. （从图、表、仪器上）读出（可分；现在时 e 变 ie）"
+    ]
+  },
+  {
+    "name": "begründen",
+    "trans": [
+      "动. 说明理由"
+    ]
+  },
+  {
+    "name": "herleiten",
+    "trans": [
+      "动. 推导（可分）"
+    ]
+  },
+  {
+    "name": "beweisen",
+    "trans": [
+      "动. 证明"
+    ]
+  },
+  {
+    "name": "die Behauptung",
+    "trans": [
+      "名. （要证明的）命题，结论（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Satz",
+    "trans": [
+      "名. 定理（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die vollständige Induktion",
+    "trans": [
+      "短. 数学归纳法"
+    ]
+  },
+  {
+    "name": "die Größe",
+    "trans": [
+      "名. （物理）量（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Einheit",
+    "trans": [
+      "名. （计量）单位（复数 -en）"
+    ]
+  },
+  {
+    "name": "messen",
+    "trans": [
+      "动. 测量（现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "der Messwert",
+    "trans": [
+      "名. 测量值，读数（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Messfehler",
+    "trans": [
+      "名. 测量误差（复数同形）"
+    ]
+  },
+  {
+    "name": "die Bewegung",
+    "trans": [
+      "名. 运动（复数 -en）"
+    ]
+  },
+  {
+    "name": "gleichförmig",
+    "trans": [
+      "形. （运动）匀速的"
+    ]
+  },
+  {
+    "name": "die Beschleunigung",
+    "trans": [
+      "名. 加速度；加速（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Wurf",
+    "trans": [
+      "名. 抛体运动；投掷（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Kreisbewegung",
+    "trans": [
+      "名. 圆周运动（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Winkelgeschwindigkeit",
+    "trans": [
+      "名. 角速度（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Zentripetalkraft",
+    "trans": [
+      "名. 向心力（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Umlaufbahn",
+    "trans": [
+      "名. （行星、卫星的）运行轨道（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Gewichtskraft",
+    "trans": [
+      "名. 重力（物体所受的）（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Gravitation",
+    "trans": [
+      "名. 万有引力（无复数）"
+    ]
+  },
+  {
+    "name": "die Trägheit",
+    "trans": [
+      "名. 惯性；懒散（无复数）"
+    ]
+  },
+  {
+    "name": "das Kräftegleichgewicht",
+    "trans": [
+      "名. 受力平衡（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Resultierende",
+    "trans": [
+      "名. 合力（按形容词变化）"
+    ]
+  },
+  {
+    "name": "der Hebel",
+    "trans": [
+      "名. 杠杆（复数同形）"
+    ]
+  },
+  {
+    "name": "das Drehmoment",
+    "trans": [
+      "名. 扭矩，转矩，力矩（复数 -e）"
+    ]
+  },
+  {
+    "name": "die schiefe Ebene",
+    "trans": [
+      "短. 斜面"
+    ]
+  },
+  {
+    "name": "die Arbeit",
+    "trans": [
+      "名. 功（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Leistung",
+    "trans": [
+      "名. 功率（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Wirkungsgrad",
+    "trans": [
+      "名. 效率（输出能量与输入能量之比；复数 -e）"
+    ]
+  },
+  {
+    "name": "der Impuls",
+    "trans": [
+      "名. 动量（质量乘以速度）（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Schwerelosigkeit",
+    "trans": [
+      "名. 失重（状态）（无复数）"
+    ]
+  },
+  {
+    "name": "der Druck",
+    "trans": [
+      "名. 压强，压力（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Auftrieb",
+    "trans": [
+      "名. 浮力（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Temperatur",
+    "trans": [
+      "名. 温度（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Thermometer",
+    "trans": [
+      "名. 温度计（复数同形）"
+    ]
+  },
+  {
+    "name": "die Wärme",
+    "trans": [
+      "名. 热，热量（无复数）"
+    ]
+  },
+  {
+    "name": "die Wärmekapazität",
+    "trans": [
+      "名. 热容（升高一度要吸收多少热；复数 -en）"
+    ]
+  },
+  {
+    "name": "die Wärmeleitung",
+    "trans": [
+      "名. 热传导，导热（一般不用复数）"
+    ]
+  },
+  {
+    "name": "ausdehnen",
+    "trans": [
+      "动. （sich）（体积）膨胀；使扩大（可分）"
+    ]
+  },
+  {
+    "name": "das ideale Gas",
+    "trans": [
+      "短. 理想气体"
+    ]
+  },
+  {
+    "name": "der Kolben",
+    "trans": [
+      "名. 活塞；烧瓶（复数同形）"
+    ]
+  },
+  {
+    "name": "der Aggregatzustand",
+    "trans": [
+      "名. 物态，聚集状态（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "fest",
+    "trans": [
+      "形. 固态的；牢固的"
+    ]
+  },
+  {
+    "name": "flüssig",
+    "trans": [
+      "形. 液态的；流利的"
+    ]
+  },
+  {
+    "name": "gasförmig",
+    "trans": [
+      "形. 气态的"
+    ]
+  },
+  {
+    "name": "schmelzen",
+    "trans": [
+      "动. 融化，熔化；使熔化（现在时 e 变 i；作「融化」时完成时用 sein）"
+    ]
+  },
+  {
+    "name": "erstarren",
+    "trans": [
+      "动. 凝固（完成时用 sein）"
+    ]
+  },
+  {
+    "name": "verdampfen",
+    "trans": [
+      "动. （受热）蒸发，汽化（完成时用 sein）；使蒸发"
+    ]
+  },
+  {
+    "name": "kondensieren",
+    "trans": [
+      "动. （气体）液化，凝结（完成时用 sein 或 haben）"
+    ]
+  },
+  {
+    "name": "der Schmelzpunkt",
+    "trans": [
+      "名. 熔点（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Siedepunkt",
+    "trans": [
+      "名. 沸点（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Ladung",
+    "trans": [
+      "名. 电荷；（车船的）货物（复数 -en）"
+    ]
+  },
+  {
+    "name": "anziehen",
+    "trans": [
+      "动. 吸引；穿上（可分）"
+    ]
+  },
+  {
+    "name": "abstoßen",
+    "trans": [
+      "动. 排斥（可分；现在时 o 变 ö）"
+    ]
+  },
+  {
+    "name": "das Feld",
+    "trans": [
+      "名. （电场、磁场等的）场（复数 -er）"
+    ]
+  },
+  {
+    "name": "die Feldlinie",
+    "trans": [
+      "名. （电场、磁场的）场线（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Stromkreis",
+    "trans": [
+      "名. 电路，回路（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Spannung",
+    "trans": [
+      "名. 电压（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Stromstärke",
+    "trans": [
+      "名. 电流强度，电流大小（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Widerstand",
+    "trans": [
+      "名. 电阻（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Leiter",
+    "trans": [
+      "名. 导体（复数同形）"
+    ]
+  },
+  {
+    "name": "die Reihenschaltung",
+    "trans": [
+      "名. 串联（电路）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Parallelschaltung",
+    "trans": [
+      "名. 并联（电路）（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Kondensator",
+    "trans": [
+      "名. 电容器；冷凝器（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Spule",
+    "trans": [
+      "名. 线圈；（缠线的）卷轴（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Gleichstrom",
+    "trans": [
+      "名. 直流电（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Wechselstrom",
+    "trans": [
+      "名. 交流电（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Magnetfeld",
+    "trans": [
+      "名. 磁场（复数 -er）"
+    ]
+  },
+  {
+    "name": "die Induktion",
+    "trans": [
+      "名. 电磁感应（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Transformator",
+    "trans": [
+      "名. 变压器（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Halbleiter",
+    "trans": [
+      "名. 半导体（复数同形）"
+    ]
+  },
+  {
+    "name": "die Schwingung",
+    "trans": [
+      "名. 振动（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Pendel",
+    "trans": [
+      "名. 摆（复数同形）"
+    ]
+  },
+  {
+    "name": "die Amplitude",
+    "trans": [
+      "名. 振幅（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Frequenz",
+    "trans": [
+      "名. 频率（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Periodendauer",
+    "trans": [
+      "名. （振动的）周期（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Resonanz",
+    "trans": [
+      "名. 共振（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Welle",
+    "trans": [
+      "名. 波（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Wellenlänge",
+    "trans": [
+      "名. 波长（复数 -n）"
+    ]
+  },
+  {
+    "name": "ausbreiten",
+    "trans": [
+      "动. （sich）传播，扩散；铺开（可分）"
+    ]
+  },
+  {
+    "name": "der Schall",
+    "trans": [
+      "名. 声音，声波（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Lichtstrahl",
+    "trans": [
+      "名. 光线，光束（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Reflexion",
+    "trans": [
+      "名. （光、声的）反射（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Brechung",
+    "trans": [
+      "名. 折射（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Spektrum",
+    "trans": [
+      "名. 光谱（复数 -um 变 -en 或 -a）"
+    ]
+  },
+  {
+    "name": "das Amperemeter",
+    "trans": [
+      "名. 电流表（复数同形）"
+    ]
+  },
+  {
+    "name": "konstant",
+    "trans": [
+      "形. 恒定的，持续不变的"
+    ]
+  },
+  {
+    "name": "das Eisen",
+    "trans": [
+      "名. 铁（化学元素；一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Kupfer",
+    "trans": [
+      "名. 铜，紫铜（无复数）"
+    ]
+  },
+  {
+    "name": "entstehen",
+    "trans": [
+      "动. 生成，产生（完成时用 sein）"
+    ]
+  },
+  {
+    "name": "die Schutzbrille",
+    "trans": [
+      "名. 护目镜，防护眼镜（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Einfallswinkel",
+    "trans": [
+      "名. 入射角（复数同形）"
+    ]
+  },
+  {
+    "name": "die Linse",
+    "trans": [
+      "名. 透镜（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Brennpunkt",
+    "trans": [
+      "名. （透镜的）焦点（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Brennweite",
+    "trans": [
+      "名. 焦距（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Beugung",
+    "trans": [
+      "名. 衍射（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Interferenz",
+    "trans": [
+      "名. （波的）干涉（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Lichtgeschwindigkeit",
+    "trans": [
+      "名. 光速（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Photon",
+    "trans": [
+      "名. 光子（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Photoeffekt",
+    "trans": [
+      "名. 光电效应（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Energieniveau",
+    "trans": [
+      "名. 能级（复数 -s）"
+    ]
+  },
+  {
+    "name": "absorbieren",
+    "trans": [
+      "动. 吸收（光、辐射）"
+    ]
+  },
+  {
+    "name": "aussenden",
+    "trans": [
+      "动. 发射，放出（光、粒子）（可分）"
+    ]
+  },
+  {
+    "name": "der Atomkern",
+    "trans": [
+      "名. 原子核（复数 -e）"
+    ]
+  },
+  {
+    "name": "radioaktiv",
+    "trans": [
+      "形. 放射性的"
+    ]
+  },
+  {
+    "name": "der Zerfall",
+    "trans": [
+      "名. 衰变（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Halbwertszeit",
+    "trans": [
+      "名. 半衰期（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Gammastrahlung",
+    "trans": [
+      "名. 伽马射线（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Kernspaltung",
+    "trans": [
+      "名. 核裂变（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Kettenreaktion",
+    "trans": [
+      "名. 链式反应（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Kernfusion",
+    "trans": [
+      "名. 核聚变（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Messgerät",
+    "trans": [
+      "名. 测量仪器，仪表（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Waage",
+    "trans": [
+      "名. 天平，秤（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Voltmeter",
+    "trans": [
+      "名. 电压表（复数同形）"
+    ]
+  },
+  {
+    "name": "die Messreihe",
+    "trans": [
+      "名. 一组测量数据，系列测量（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Stoff",
+    "trans": [
+      "名. 物质（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Reinstoff",
+    "trans": [
+      "名. 纯净物（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Gemisch",
+    "trans": [
+      "名. 混合物（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Element",
+    "trans": [
+      "名. （化学）元素（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Verbindung",
+    "trans": [
+      "名. 化合物（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Teilchen",
+    "trans": [
+      "名. 微粒，粒子（复数同形）"
+    ]
+  },
+  {
+    "name": "das Atom",
+    "trans": [
+      "名. 原子（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Molekül",
+    "trans": [
+      "名. 分子（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Proton",
+    "trans": [
+      "名. 质子（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Neutron",
+    "trans": [
+      "名. 中子（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Elektron",
+    "trans": [
+      "名. 电子（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Elektronenhülle",
+    "trans": [
+      "名. （原子核外的）全部电子，核外电子层（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Außenelektron",
+    "trans": [
+      "名. 最外层电子（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Ordnungszahl",
+    "trans": [
+      "名. 原子序数（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Isotop",
+    "trans": [
+      "名. 同位素（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Periodensystem",
+    "trans": [
+      "名. 元素周期表（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Hauptgruppe",
+    "trans": [
+      "名. （周期表的）主族（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Edelgas",
+    "trans": [
+      "名. 稀有气体（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Metall",
+    "trans": [
+      "名. 金属（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Nichtmetall",
+    "trans": [
+      "名. 非金属（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Wasserstoff",
+    "trans": [
+      "名. 氢，氢气（无复数）"
+    ]
+  },
+  {
+    "name": "der Sauerstoff",
+    "trans": [
+      "名. 氧，氧气（无复数）"
+    ]
+  },
+  {
+    "name": "der Stickstoff",
+    "trans": [
+      "名. 氮，氮气（无复数）"
+    ]
+  },
+  {
+    "name": "der Kohlenstoff",
+    "trans": [
+      "名. 碳（无复数）"
+    ]
+  },
+  {
+    "name": "der Schwefel",
+    "trans": [
+      "名. 硫，硫磺（无复数）"
+    ]
+  },
+  {
+    "name": "das Chlor",
+    "trans": [
+      "名. 氯，氯气（无复数）"
+    ]
+  },
+  {
+    "name": "das Natrium",
+    "trans": [
+      "名. 钠（无复数）"
+    ]
+  },
+  {
+    "name": "das Calcium",
+    "trans": [
+      "名. 钙（无复数）"
+    ]
+  },
+  {
+    "name": "das Ion",
+    "trans": [
+      "名. 离子（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Kation",
+    "trans": [
+      "名. 阳离子（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Anion",
+    "trans": [
+      "名. 阴离子（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Ionenbindung",
+    "trans": [
+      "名. 离子键（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Kristallgitter",
+    "trans": [
+      "名. 晶格（复数同形）"
+    ]
+  },
+  {
+    "name": "die Atombindung",
+    "trans": [
+      "名. 共价键（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Reaktion",
+    "trans": [
+      "名. （化学）反应（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Reaktionsgleichung",
+    "trans": [
+      "名. 化学方程式（复数 -en）"
+    ]
+  },
+  {
+    "name": "exotherm",
+    "trans": [
+      "形. 放热的"
+    ]
+  },
+  {
+    "name": "die Säure",
+    "trans": [
+      "名. 酸；酸味（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Base",
+    "trans": [
+      "名. 碱（复数 -n）"
+    ]
+  },
+  {
+    "name": "sauer",
+    "trans": [
+      "形. 酸性的"
+    ]
+  },
+  {
+    "name": "basisch",
+    "trans": [
+      "形. 碱性的"
+    ]
+  },
+  {
+    "name": "neutral",
+    "trans": [
+      "形. 中性的"
+    ]
+  },
+  {
+    "name": "der pH-Wert",
+    "trans": [
+      "名. 酸碱度数值（常温下七为中性）（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Indikator",
+    "trans": [
+      "名. （酸碱）指示剂；指标（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Salzsäure",
+    "trans": [
+      "名. 盐酸（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Natronlauge",
+    "trans": [
+      "名. 氢氧化钠溶液，烧碱溶液（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Salz",
+    "trans": [
+      "名. 盐（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Neutralisation",
+    "trans": [
+      "名. 中和（反应）（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Reagenzglas",
+    "trans": [
+      "名. 试管（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "das Becherglas",
+    "trans": [
+      "名. 烧杯（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "die Pipette",
+    "trans": [
+      "名. 滴管；移液管（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Brenner",
+    "trans": [
+      "名. （实验室的）燃气灯（复数同形）"
+    ]
+  },
+  {
+    "name": "erhitzen",
+    "trans": [
+      "动. （用高温）加热"
+    ]
+  },
+  {
+    "name": "die Lösung",
+    "trans": [
+      "名. 溶液；答案，解（复数 -en）"
+    ]
+  },
+  {
+    "name": "verdünnen",
+    "trans": [
+      "动. 稀释"
+    ]
+  },
+  {
+    "name": "filtrieren",
+    "trans": [
+      "动. 过滤"
+    ]
+  },
+  {
+    "name": "das Elektronenpaar",
+    "trans": [
+      "名. 电子对（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Elektronegativität",
+    "trans": [
+      "名. 电负性（复数 -en）"
+    ]
+  },
+  {
+    "name": "polar",
+    "trans": [
+      "形. （分子、键）极性的"
+    ]
+  },
+  {
+    "name": "die Wasserstoffbrückenbindung",
+    "trans": [
+      "名. 氢键（复数 -en）"
+    ]
+  },
+  {
+    "name": "reagieren",
+    "trans": [
+      "动. 发生反应（mit +D；zu +D）"
+    ]
+  },
+  {
+    "name": "das Edukt",
+    "trans": [
+      "名. 反应物（复数 -e）"
+    ]
+  },
+  {
+    "name": "ausgleichen",
+    "trans": [
+      "动. 配平（化学方程式）；使平衡（可分）"
+    ]
+  },
+  {
+    "name": "die Stoffmenge",
+    "trans": [
+      "名. 物质的量（以摩尔为单位）（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Mol",
+    "trans": [
+      "名. 摩尔（复数 -e，数词后不变）"
+    ]
+  },
+  {
+    "name": "die molare Masse",
+    "trans": [
+      "短. 摩尔质量"
+    ]
+  },
+  {
+    "name": "die Verbrennung",
+    "trans": [
+      "名. 燃烧（复数 -en）"
+    ]
+  },
+  {
+    "name": "endotherm",
+    "trans": [
+      "形. 吸热的"
+    ]
+  },
+  {
+    "name": "die Aktivierungsenergie",
+    "trans": [
+      "名. 活化能（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Katalysator",
+    "trans": [
+      "名. 催化剂；（汽车尾气）催化转化器（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Reaktionsgeschwindigkeit",
+    "trans": [
+      "名. 反应速率（复数 -en）"
+    ]
+  },
+  {
+    "name": "umkehrbar",
+    "trans": [
+      "形. （反应、过程）可逆的"
+    ]
+  },
+  {
+    "name": "das Gleichgewicht",
+    "trans": [
+      "名. 平衡（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Ausbeute",
+    "trans": [
+      "名. 产率，产量（复数 -n）"
+    ]
+  },
+  {
+    "name": "zersetzen",
+    "trans": [
+      "动. （sich）（物质）分解；使分解"
+    ]
+  },
+  {
+    "name": "der Niederschlag",
+    "trans": [
+      "名. （溶液中生成的）沉淀；降水（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Schwefelsäure",
+    "trans": [
+      "名. 硫酸（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Oxidation",
+    "trans": [
+      "名. 氧化（反应）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Reduktion",
+    "trans": [
+      "名. 还原（反应）（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Oxid",
+    "trans": [
+      "名. 氧化物（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Oxidationsmittel",
+    "trans": [
+      "名. 氧化剂（复数同形）"
+    ]
+  },
+  {
+    "name": "die Oxidationszahl",
+    "trans": [
+      "名. 氧化数（中学常说化合价）（复数 -en）"
+    ]
+  },
+  {
+    "name": "rosten",
+    "trans": [
+      "动. 生锈（完成时用 haben 或 sein）"
+    ]
+  },
+  {
+    "name": "die Elektrolyse",
+    "trans": [
+      "名. 电解（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Elektrode",
+    "trans": [
+      "名. 电极（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Kohlenwasserstoff",
+    "trans": [
+      "名. 烃（只含两种元素的有机物）（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Alkan",
+    "trans": [
+      "名. 烷烃（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Doppelbindung",
+    "trans": [
+      "名. 双键（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Strukturformel",
+    "trans": [
+      "名. 结构式（复数 -n）"
+    ]
+  },
+  {
+    "name": "die funktionelle Gruppe",
+    "trans": [
+      "短. 官能团"
+    ]
+  },
+  {
+    "name": "der Alkohol",
+    "trans": [
+      "名. 醇；酒精（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Polymer",
+    "trans": [
+      "名. 聚合物，高分子（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Abzug",
+    "trans": [
+      "名. （实验室的）通风橱（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Messzylinder",
+    "trans": [
+      "名. 量筒（复数同形）"
+    ]
+  },
+  {
+    "name": "gesättigt",
+    "trans": [
+      "形. （溶液）饱和的"
+    ]
+  },
+  {
+    "name": "destillieren",
+    "trans": [
+      "动. 蒸馏"
+    ]
+  },
+  {
+    "name": "der Algorithmus",
+    "trans": [
+      "名. 算法（复数 -us 变 -en）"
+    ]
+  },
+  {
+    "name": "die Programmiersprache",
+    "trans": [
+      "名. 编程语言（复数 -n）"
+    ]
+  },
+  {
+    "name": "programmieren",
+    "trans": [
+      "动. 编程，编写程序"
+    ]
+  },
+  {
+    "name": "der Quelltext",
+    "trans": [
+      "名. 源代码（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Anweisung",
+    "trans": [
+      "名. （程序中的）语句，指令（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Zuweisung",
+    "trans": [
+      "名. 赋值（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Datentyp",
+    "trans": [
+      "名. 数据类型（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Zeichenkette",
+    "trans": [
+      "名. 字符串（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Eingabe",
+    "trans": [
+      "名. 输入（的内容）（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Ausgabe",
+    "trans": [
+      "名. （程序的）输出（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Verzweigung",
+    "trans": [
+      "名. （程序的）分支，选择结构（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Schleife",
+    "trans": [
+      "名. 循环（复数 -n）"
+    ]
+  },
+  {
+    "name": "sortieren",
+    "trans": [
+      "动. 排序；分类"
+    ]
+  },
+  {
+    "name": "der Compiler",
+    "trans": [
+      "名. 编译器（复数同形）"
+    ]
+  },
+  {
+    "name": "das Binärsystem",
+    "trans": [
+      "名. 二进制（无复数）"
+    ]
+  },
+  {
+    "name": "das Bit",
+    "trans": [
+      "名. 比特，二进制位（复数 -s，数词后不变）"
+    ]
+  },
+  {
+    "name": "der Arbeitsspeicher",
+    "trans": [
+      "名. 内存（复数同形）"
+    ]
+  },
+  {
+    "name": "der Prozessor",
+    "trans": [
+      "名. 处理器（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Betriebssystem",
+    "trans": [
+      "名. （电脑、手机）操作系统（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Datenbank",
+    "trans": [
+      "名. 数据库（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Bedürfnis",
+    "trans": [
+      "名. 需要，需求（人觉得缺少而想得到满足的）（复数 -se）"
+    ]
+  },
+  {
+    "name": "das Gut",
+    "trans": [
+      "名. （经济学的）物品，商品（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "der Haushalt",
+    "trans": [
+      "名. （经济学的）家庭，住户；财政预算（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Markt",
+    "trans": [
+      "名. 市场（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Angebot",
+    "trans": [
+      "名. 供给（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Nachfrage",
+    "trans": [
+      "名. 需求；询问（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Gleichgewichtspreis",
+    "trans": [
+      "名. 均衡价格（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Wettbewerb",
+    "trans": [
+      "名. （市场）竞争；比赛，竞赛（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Monopol",
+    "trans": [
+      "名. 垄断（只有一个卖方）（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Gewinn",
+    "trans": [
+      "名. 利润；奖金，奖品（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Währung",
+    "trans": [
+      "名. 货币（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Kaufkraft",
+    "trans": [
+      "名. 购买力（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Inflation",
+    "trans": [
+      "名. 通货膨胀（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Zentralbank",
+    "trans": [
+      "名. 中央银行（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Geldmenge",
+    "trans": [
+      "名. 货币供应量（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Geldpolitik",
+    "trans": [
+      "名. 货币政策（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Bruttoinlandsprodukt",
+    "trans": [
+      "名. 国内生产总值（复数 -e）"
+    ]
+  },
+  {
+    "name": "nominal",
+    "trans": [
+      "形. 名义的（没有扣除物价变动的）"
+    ]
+  },
+  {
+    "name": "real",
+    "trans": [
+      "形. 实际的（扣除了物价变动的）"
+    ]
+  },
+  {
+    "name": "die Marktwirtschaft",
+    "trans": [
+      "名. 市场经济（复数 -en）"
+    ]
+  },
+  {
+    "name": "knapp",
+    "trans": [
+      "形. 稀缺的，不够的"
+    ]
+  },
+  {
+    "name": "die Opportunitätskosten",
+    "trans": [
+      "名. 机会成本（为选一样而放弃的最大收益；只用复数）"
+    ]
+  },
+  {
+    "name": "der Produktionsfaktor",
+    "trans": [
+      "名. 生产要素（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Wirtschaftskreislauf",
+    "trans": [
+      "名. 经济循环（家庭、企业等之间的货币和物品流动）（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Arbeitsteilung",
+    "trans": [
+      "名. （工作的）分工（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Nachfrager",
+    "trans": [
+      "名. 需求方，买方（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Angebotsüberschuss",
+    "trans": [
+      "名. 供给过剩，供过于求（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Elastizität",
+    "trans": [
+      "名. （需求、供给的）弹性（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Substitutionsgut",
+    "trans": [
+      "名. 替代品（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "das Oligopol",
+    "trans": [
+      "名. 寡头垄断（只有少数卖方）（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Kartell",
+    "trans": [
+      "名. 卡特尔（同行企业串通定价等的联盟）（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Fixkosten",
+    "trans": [
+      "名. 固定成本（只用复数）"
+    ]
+  },
+  {
+    "name": "die variablen Kosten",
+    "trans": [
+      "短. 可变成本（随产量变化）"
+    ]
+  },
+  {
+    "name": "die Stückkosten",
+    "trans": [
+      "名. 单位成本（只用复数）"
+    ]
+  },
+  {
+    "name": "die Grenzkosten",
+    "trans": [
+      "名. 边际成本（只用复数）"
+    ]
+  },
+  {
+    "name": "der Umsatz",
+    "trans": [
+      "名. 营业额，销售额（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Verlust",
+    "trans": [
+      "名. 亏损；失去，损失（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Gewinnschwelle",
+    "trans": [
+      "名. 盈亏平衡点（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Produktivität",
+    "trans": [
+      "名. 生产率，工作效率（无复数）"
+    ]
+  },
+  {
+    "name": "die Rentabilität",
+    "trans": [
+      "名. 盈利率，收益率（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Beschaffung",
+    "trans": [
+      "名. 采购（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Absatz",
+    "trans": [
+      "名. 销量，销售；段落；鞋跟（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Investition",
+    "trans": [
+      "名. 投资（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Abschreibung",
+    "trans": [
+      "名. 折旧，摊销（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Bilanz",
+    "trans": [
+      "名. 资产负债表；总的结果（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Eigenkapital",
+    "trans": [
+      "名. 自有资本，股东权益（无复数）"
+    ]
+  },
+  {
+    "name": "das Fremdkapital",
+    "trans": [
+      "名. 借入资本，负债（无复数）"
+    ]
+  },
+  {
+    "name": "die Rechtsform",
+    "trans": [
+      "名. （企业的）法律形式（复数 -en）"
+    ]
+  },
+  {
+    "name": "haften",
+    "trans": [
+      "动. （依法）承担责任，赔偿（für +A）；附着，粘住"
+    ]
+  },
+  {
+    "name": "der Gesellschafter",
+    "trans": [
+      "名. （有限责任公司或合伙企业的）股东，合伙人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "das Zahlungsmittel",
+    "trans": [
+      "名. 支付手段（复数同形）"
+    ]
+  },
+  {
+    "name": "das Preisniveau",
+    "trans": [
+      "名. 物价水平（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Warenkorb",
+    "trans": [
+      "名. （计算物价指数用的）一篮子商品；购物车（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Deflation",
+    "trans": [
+      "名. 通货紧缩（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Leitzins",
+    "trans": [
+      "名. 基准利率（中央银行规定的）（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Zins",
+    "trans": [
+      "名. 利息（复数 -en；多用复数）"
+    ]
+  },
+  {
+    "name": "der Kredit",
+    "trans": [
+      "名. 贷款（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Geschäftsbank",
+    "trans": [
+      "名. 商业银行（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Wechselkurs",
+    "trans": [
+      "名. 汇率（复数 -e）"
+    ]
+  },
+  {
+    "name": "aufwerten",
+    "trans": [
+      "动. 使（货币）升值（可分）"
+    ]
+  },
+  {
+    "name": "die Börse",
+    "trans": [
+      "名. 证券交易所；钱包（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Aktie",
+    "trans": [
+      "名. 股票（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Dividende",
+    "trans": [
+      "名. 股息，红利（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Anleihe",
+    "trans": [
+      "名. 债券（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Volkswirtschaft",
+    "trans": [
+      "名. 国民经济；国民经济学（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Wirtschaftswachstum",
+    "trans": [
+      "名. 经济增长（无复数）"
+    ]
+  },
+  {
+    "name": "die Konjunktur",
+    "trans": [
+      "名. 经济形势，景气（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Aufschwung",
+    "trans": [
+      "名. （经济）复苏，上行（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Rezession",
+    "trans": [
+      "名. 经济衰退（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Arbeitslosenquote",
+    "trans": [
+      "名. 失业率（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Wirtschaftssektor",
+    "trans": [
+      "名. 产业（部门）（第一、第二、第三产业）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Planwirtschaft",
+    "trans": [
+      "名. 计划经济（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Subvention",
+    "trans": [
+      "名. （国家给企业、行业的）补贴（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Mindestlohn",
+    "trans": [
+      "名. （法定）最低工资（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Staatsverschuldung",
+    "trans": [
+      "名. 国家债务，政府负债（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Fiskalpolitik",
+    "trans": [
+      "名. 财政政策（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Export",
+    "trans": [
+      "名. 出口（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Import",
+    "trans": [
+      "名. 进口（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Handelsbilanz",
+    "trans": [
+      "名. 贸易差额，贸易收支（复数 -en）"
+    ]
+  },
+  {
+    "name": "der externe Effekt",
+    "trans": [
+      "短. 外部性（经济活动对无关者的影响，价格里不体现）"
+    ]
+  }
+]

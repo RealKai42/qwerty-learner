@@ -1,0 +1,761 @@
+[
+  {
+    "id": "de-nursing-das-kaputte-bett",
+    "language": "de",
+    "dict": "german-nursing",
+    "from": "die Pflegefachkraft",
+    "to": "desinfizieren",
+    "title": "Das kaputte Bett",
+    "titleZh": "坏掉的床",
+    "words": {
+      "der Azubi": "学徒，培训生（口语；复数 -s）",
+      "der Frühdienst": "早班（医院一般早上六点左右开始；复数 -e）",
+      "die Station": "病区，（医院的）科室；车站（复数 -en）",
+      "unterbesetzt": "人手不足的",
+      "krankmelden": "（sich）请病假（可分）",
+      "die Übergabe": "交接班（会）；交付（复数 -n）",
+      "der Praxisanleiter": "带教老师（在病区指导培训生实操的护士；复数同形；女性 -in）",
+      "der Rundgang": "巡视病房，查看一圈（复数 -e，元音变音）",
+      "klingeln": "按铃（呼叫护士）；（电话、门铃）响",
+      "aufnehmen": "收治，接收（住院）；录音；拿起（可分；现在时 e 变 i）",
+      "desinfizieren": "消毒",
+      "das Kopfteil": "（床的）床头部分（复数 -e）",
+      "hochstellen": "调高，抬高（可分）",
+      "das Pflegebett": "护理床（可以电动升降；复数 -en）",
+      "die Fernbedienung": "遥控器（复数 -en）",
+      "die Bremse": "刹车，制动器（复数 -n）",
+      "der Zimmernachbar": "同屋病友，隔壁房间的人（第二、三、四格加 -n；复数 -n；女性 -in）",
+      "die Bettdecke": "被子（复数 -n）",
+      "das Kissen": "枕头，靠垫（复数同形）",
+      "verstellen": "调节（高低、位置）；挡住",
+      "der Nachtschrank": "床头柜（复数 -e，元音变音）",
+      "beziehen": "（给床、被子）套上，铺上干净床品；领取（津贴）；（sich）涉及（auf +A）",
+      "die Bettwäsche": "床上用品（被套、床单、枕套；无复数）",
+      "der Wäschesack": "脏衣袋，污衣袋（复数 -e，元音变音）"
+    },
+    "text": [
+      [
+        {
+          "en": "Jana ist Azubi und hat heute ihren ersten Frühdienst auf der Station.",
+          "zh": "亚娜是培训生，今天在病区上她的第一个早班。"
+        },
+        {
+          "en": "Das Team ist unterbesetzt, denn zwei Kollegen haben sich krankgemeldet.",
+          "zh": "人手不够，因为有两个同事请了病假。"
+        },
+        {
+          "en": "Nach der Übergabe macht sie mit ihrem Praxisanleiter den ersten Rundgang.",
+          "zh": "交接班之后，她跟着带教老师第一次巡视病房。"
+        }
+      ],
+      [
+        {
+          "en": "Um acht klingelt Herr Krause, der gestern aufgenommen wurde.",
+          "zh": "八点钟，昨天刚住院的克劳泽先生按了铃。"
+        },
+        {
+          "en": "Jana desinfiziert sich die Hände und geht zu ihm.",
+          "zh": "亚娜给手消了毒，走到他那儿。"
+        },
+        {
+          "en": "\"Ich will das Kopfteil hochstellen, aber dieses Pflegebett ist kaputt!\"",
+          "zh": "“我想把床头调高，可这张护理床坏了！”"
+        },
+        {
+          "en": "Er drückt auf die Fernbedienung, doch nur der Fernseher wird immer lauter.",
+          "zh": "他按了按遥控器，可是只有电视声音越来越大。"
+        }
+      ],
+      [
+        {
+          "en": "Jana prüft das Kabel und die Bremsen, aber alles ist in Ordnung.",
+          "zh": "亚娜检查了电线和刹车，一切正常。"
+        },
+        {
+          "en": "Da lacht der Zimmernachbar: \"Er hat seit zehn Minuten die falsche Fernbedienung!\"",
+          "zh": "这时同屋的病友笑了：“他拿错遥控器了，都十分钟了！”"
+        },
+        {
+          "en": "Die richtige liegt unter der Bettdecke neben dem Kissen.",
+          "zh": "对的那个在被子底下，就在枕头旁边。"
+        }
+      ],
+      [
+        {
+          "en": "Jana verstellt das Bett, bis Herr Krause bequem sitzt.",
+          "zh": "亚娜调好床，让克劳泽先生坐得舒舒服服。"
+        },
+        {
+          "en": "Dann legt sie beide Geräte auf den Nachtschrank.",
+          "zh": "然后她把两个遥控器都放到床头柜上。"
+        },
+        {
+          "en": "Danach bezieht sie ein leeres Bett, und die alte Bettwäsche kommt in den Wäschesack.",
+          "zh": "接着她给一张空床换上干净床品，换下来的放进脏衣袋。"
+        },
+        {
+          "en": "\"Erster Tag und schon ein Bett repariert\", sagt der Praxisanleiter, \"ganz ohne Werkzeug!\"",
+          "zh": "“第一天就修好了一张床，”带教老师说，“还没用工具！”"
+        }
+      ]
+    ],
+    "forms": {
+      "azubi": "der Azubi",
+      "frühdienst": "der Frühdienst",
+      "station": "die Station",
+      "unterbesetzt": "unterbesetzt",
+      "krankgemeldet": "krankmelden",
+      "übergabe": "die Übergabe",
+      "praxisanleiter": "der Praxisanleiter",
+      "rundgang": "der Rundgang",
+      "klingelt": "klingeln",
+      "aufgenommen": "aufnehmen",
+      "desinfiziert": "desinfizieren",
+      "kopfteil": "das Kopfteil",
+      "hochstellen": "hochstellen",
+      "pflegebett": "das Pflegebett",
+      "fernbedienung": "die Fernbedienung",
+      "bremsen": "die Bremse",
+      "zimmernachbar": "der Zimmernachbar",
+      "bettdecke": "die Bettdecke",
+      "kissen": "das Kissen",
+      "verstellt": "verstellen",
+      "nachtschrank": "der Nachtschrank",
+      "bezieht": "beziehen",
+      "bettwäsche": "die Bettwäsche",
+      "wäschesack": "der Wäschesack"
+    }
+  },
+  {
+    "id": "de-nursing-tanz-um-zehn",
+    "language": "de",
+    "dict": "german-nursing",
+    "from": "die Waschschüssel",
+    "to": "weglaufen",
+    "title": "Tanz um zehn",
+    "titleZh": "十点钟跳舞",
+    "words": {
+      "aufstehen": "起身，站起来；起床（可分；完成时用 sein）",
+      "bettlägerig": "卧床不起的",
+      "umdrehen": "（sich）翻身，转过身；把……翻过来（可分）",
+      "die Waschschüssel": "洗脸盆，擦洗用的水盆（复数 -n）",
+      "lauwarm": "温的，不冷不热的",
+      "das Nachthemd": "（连身）睡衣，睡裙（复数 -en）",
+      "ausziehen": "脱（衣服）（可分）；搬出去（可分；完成时用 sein）",
+      "der Waschlappen": "（手套形的）洗脸巾，擦澡巾（复数同形）",
+      "abtrocknen": "擦干（可分）",
+      "eincremen": "涂润肤霜，抹油（可分）",
+      "das Hörgerät": "助听器（复数 -e）",
+      "die Zahnprothese": "假牙（正式用语；复数 -n）",
+      "kämmen": "梳（头发）",
+      "der Kompressionsstrumpf": "（医用）压力袜（腿静脉不好、腿肿的人白天活动时穿；复数 -e，元音变音）",
+      "anziehen": "穿（衣服）（可分）",
+      "aufsetzen": "（sich）坐起来；戴上（眼镜、帽子）（可分）",
+      "die Bettkante": "床沿（复数 -n）",
+      "schwindelig": "头晕的",
+      "durchatmen": "深呼吸；松一口气（可分）",
+      "rutschfest": "防滑的",
+      "der Rollator": "（四轮带刹车的）助行车（复数 -en）",
+      "begleiten": "陪同，陪着去",
+      "der Gehstock": "手杖，拐棍（复数 -e，元音变音）",
+      "weglaufen": "走失，跑掉（可分；现在时 au 变 äu；完成时用 sein）"
+    },
+    "text": [
+      [
+        {
+          "en": "Frau Berger will heute nicht aufstehen.",
+          "zh": "贝格尔太太今天不想起床。"
+        },
+        {
+          "en": "\"Ab jetzt bin ich bettlägerig\", sagt sie und dreht sich zur Wand um.",
+          "zh": "“从现在起，我就卧床不起了。”她说着翻身对着墙。"
+        },
+        {
+          "en": "Pfleger Deniz stellt trotzdem eine Waschschüssel mit lauwarmem Wasser ans Bett.",
+          "zh": "护士德尼兹还是把一盆温水放到了床边。"
+        },
+        {
+          "en": "Seufzend lässt sie sich das Nachthemd ausziehen und nimmt den Waschlappen.",
+          "zh": "她叹着气，让他帮忙脱下睡衣，拿起了洗脸巾。"
+        }
+      ],
+      [
+        {
+          "en": "Beim Rücken hilft Deniz, trocknet ihn ab und cremt ihn ein.",
+          "zh": "后背由德尼兹帮着洗，洗完擦干，再抹上润肤霜。"
+        },
+        {
+          "en": "\"Um zehn kommt übrigens ein Tanzlehrer ins Haus\", erzählt er.",
+          "zh": "“对了，十点有个舞蹈老师要来院里。”他说。"
+        },
+        {
+          "en": "Plötzlich braucht Frau Berger Hörgerät, Zahnprothese und die gute Bluse.",
+          "zh": "贝格尔太太一下子又要助听器，又要假牙，还要那件好衬衫。"
+        },
+        {
+          "en": "\"Kämmen Sie mich bitte ordentlich!\"",
+          "zh": "“请您把我的头发好好梳一梳！”"
+        }
+      ],
+      [
+        {
+          "en": "Die Kompressionsstrümpfe zieht Deniz ihr noch im Liegen an.",
+          "zh": "压力袜，德尼兹趁她还躺着就给她穿好了。"
+        },
+        {
+          "en": "Dann setzt sie sich langsam auf und bleibt kurz auf der Bettkante sitzen.",
+          "zh": "然后她慢慢坐起来，在床沿上坐了一会儿。"
+        },
+        {
+          "en": "\"Mir ist nicht schwindelig, ich bin nur aufgeregt\", sagt sie und atmet tief durch.",
+          "zh": "“我不头晕，就是有点激动。”她说着深深吸了口气。"
+        },
+        {
+          "en": "In rutschfesten Schuhen geht sie mit dem Rollator los, und Deniz begleitet sie.",
+          "zh": "她穿着防滑鞋，推着助行车出发，德尼兹陪着她。"
+        }
+      ],
+      [
+        {
+          "en": "Der Tanzlehrer ist fast neunzig und stützt sich auf einen Gehstock.",
+          "zh": "舞蹈老师快九十岁了，拄着一根手杖。"
+        },
+        {
+          "en": "Frau Berger strahlt und flüstert: \"Endlich ein Mann, der mir nicht weglaufen kann!\"",
+          "zh": "贝格尔太太眉开眼笑，小声说：“总算来了个跑不掉的男人！”"
+        }
+      ]
+    ],
+    "forms": {
+      "aufstehen": "aufstehen",
+      "bettlägerig": "bettlägerig",
+      "dreht": "umdrehen",
+      "waschschüssel": "die Waschschüssel",
+      "lauwarmem": "lauwarm",
+      "nachthemd": "das Nachthemd",
+      "ausziehen": "ausziehen",
+      "waschlappen": "der Waschlappen",
+      "trocknet": "abtrocknen",
+      "cremt": "eincremen",
+      "hörgerät": "das Hörgerät",
+      "zahnprothese": "die Zahnprothese",
+      "kämmen": "kämmen",
+      "kompressionsstrümpfe": "der Kompressionsstrumpf",
+      "zieht": "anziehen",
+      "setzt": "aufsetzen",
+      "bettkante": "die Bettkante",
+      "schwindelig": "schwindelig",
+      "atmet": "durchatmen",
+      "rutschfesten": "rutschfest",
+      "rollator": "der Rollator",
+      "begleitet": "begleiten",
+      "gehstock": "der Gehstock",
+      "weglaufen": "weglaufen"
+    }
+  },
+  {
+    "id": "de-nursing-der-letzte-zug",
+    "language": "de",
+    "dict": "german-nursing",
+    "from": "das Pflegeheim",
+    "to": "Schritt für Schritt",
+    "title": "Der letzte Zug",
+    "titleZh": "末班火车",
+    "words": {
+      "dement": "失智的，患痴呆症的",
+      "das Pflegeheim": "养老院，护理院（住着需要长期照护的人；复数 -e）",
+      "einleben": "（sich）适应新环境，住惯（可分）",
+      "die Unruhe": "躁动不安；动荡（一般不用复数）",
+      "verwirrt": "神志不清的，糊涂的；困惑的",
+      "das Trinkprotokoll": "饮水记录表（记录病人一天喝了多少；复数 -e）",
+      "die Trinkmenge": "饮水量（复数 -n）",
+      "verweigern": "拒绝（进食、服药等）",
+      "die Betreuungskraft": "陪护员（在养老院陪老人聊天、做活动，不做护理；复数 -e，元音变音）",
+      "ernst nehmen": "认真对待，重视（现在时 e 变 i）",
+      "zuhören": "倾听，听（别人说话）（可分；+D）",
+      "die Biografiearbeit": "生平回顾（了解老人的经历和喜好，用在护理中；无复数）",
+      "weglaufen": "走失，跑掉（可分；现在时 au 变 äu；完成时用 sein）",
+      "kümmern": "（sich）照顾，负责处理（um +A）",
+      "einfühlsam": "体贴的，善解人意的",
+      "die Geduld": "耐心（无复数）",
+      "Schritt für Schritt": "一步一步地",
+      "die Zwischenmahlzeit": "加餐，两餐之间的点心（复数 -en）",
+      "beruhigen": "使平静，安抚；（sich）平静下来",
+      "in Ruhe": "慢慢地，不慌不忙地；安静地，不受打扰地",
+      "keine Sorge": "别担心，放心",
+      "respektvoll": "尊重人的，有礼貌的"
+    },
+    "text": [
+      [
+        {
+          "en": "Herr Albers ist dement und hat sich im Pflegeheim noch nicht eingelebt.",
+          "zh": "阿尔贝斯先生患有失智症，还没住惯养老院。"
+        },
+        {
+          "en": "Gegen Abend wächst seine Unruhe, und heute steht er verwirrt an der Haustür.",
+          "zh": "一到傍晚他就越来越坐立不安，今天他糊里糊涂地站在大门口。"
+        },
+        {
+          "en": "Laut Trinkprotokoll ist seine Trinkmenge zu gering, denn er verweigert jedes Glas.",
+          "zh": "饮水记录显示他喝得太少，因为递给他的水他一口都不肯喝。"
+        }
+      ],
+      [
+        {
+          "en": "\"Mein Zug fährt gleich!\", ruft er der Betreuungskraft Sofia zu.",
+          "zh": "“我的火车马上就开了！”他冲陪护员索菲娅喊道。"
+        },
+        {
+          "en": "Sofia nimmt ihn ernst und hört ihm zu.",
+          "zh": "索菲娅认真对待他的话，听他说。"
+        },
+        {
+          "en": "Aus der Biografiearbeit weiß sie, dass er früher Schaffner war.",
+          "zh": "做生平回顾时她了解到，他以前是列车员。"
+        },
+        {
+          "en": "Er will nicht weglaufen, er will sich um seine Fahrgäste kümmern.",
+          "zh": "他不是想跑出去，他是要去照顾他的乘客。"
+        }
+      ],
+      [
+        {
+          "en": "\"Dann öffnen wir zuerst den Speisewagen\", sagt sie einfühlsam.",
+          "zh": "“那我们先把餐车打开吧。”她体贴地说。"
+        },
+        {
+          "en": "Mit viel Geduld führt sie ihn Schritt für Schritt zu einem Tisch.",
+          "zh": "她很有耐心，一步一步把他领到一张桌子旁。"
+        },
+        {
+          "en": "Dort stehen Saft und als Zwischenmahlzeit ein Stück Kuchen.",
+          "zh": "桌上有果汁，还有一块蛋糕当加餐。"
+        },
+        {
+          "en": "Herr Albers beruhigt sich und trinkt in Ruhe zwei Gläser leer.",
+          "zh": "阿尔贝斯先生平静下来，不慌不忙地喝光了两杯。"
+        }
+      ],
+      [
+        {
+          "en": "Eine Pflegerin kommt vorbei und fragt, ob alles in Ordnung ist.",
+          "zh": "一位护士路过，问是不是一切都好。"
+        },
+        {
+          "en": "\"Keine Sorge, wir haben nur fünf Minuten Verspätung\", antwortet Sofia.",
+          "zh": "“别担心，我们只晚点五分钟。”索菲娅回答。"
+        },
+        {
+          "en": "Herr Albers sieht die Kollegin respektvoll, aber streng an: \"Ihre Fahrkarte, bitte!\"",
+          "zh": "阿尔贝斯先生看着这位同事，客气却严肃地说：“请出示您的车票！”"
+        }
+      ]
+    ],
+    "forms": {
+      "dement": "dement",
+      "pflegeheim": "das Pflegeheim",
+      "eingelebt": "einleben",
+      "unruhe": "die Unruhe",
+      "verwirrt": "verwirrt",
+      "trinkprotokoll": "das Trinkprotokoll",
+      "trinkmenge": "die Trinkmenge",
+      "verweigert": "verweigern",
+      "betreuungskraft": "die Betreuungskraft",
+      "nimmt": "ernst nehmen",
+      "ernst": "ernst nehmen",
+      "hört": "zuhören",
+      "biografiearbeit": "die Biografiearbeit",
+      "weglaufen": "weglaufen",
+      "kümmern": "kümmern",
+      "einfühlsam": "einfühlsam",
+      "geduld": "die Geduld",
+      "schritt": "Schritt für Schritt",
+      "zwischenmahlzeit": "die Zwischenmahlzeit",
+      "beruhigt": "beruhigen",
+      "ruhe": "in Ruhe",
+      "sorge": "keine Sorge",
+      "respektvoll": "respektvoll"
+    }
+  },
+  {
+    "id": "de-nursing-hoher-blutdruck",
+    "language": "de",
+    "dict": "german-nursing",
+    "from": "der Oberarm",
+    "to": "zittern",
+    "title": "Hoher Blutdruck um elf",
+    "titleZh": "夜里十一点的高血压",
+    "words": {
+      "die Niere": "肾，肾脏（复数 -n）",
+      "der Allgemeinzustand": "全身状况，总体情况（记录里常见的开头）（一般不用复数）",
+      "orientiert": "定向力正常的（清楚自己是谁、在哪儿、今天几号）",
+      "beschwerdefrei": "没有不适的，无症状的",
+      "die Vitalzeichen": "生命体征（血压、脉搏、呼吸、体温等）（一般只用复数）",
+      "die Manschette": "（血压计的）袖带；（衬衫的）袖口（复数 -n）",
+      "der Oberarm": "上臂（复数 -e）",
+      "das Blutdruckmessgerät": "血压计（复数 -e）",
+      "erhöht": "（数值）偏高的，升高的",
+      "stabil": "（病情）稳定的；结实的",
+      "tasten": "触摸，用手指摸（检查用，如摸脉搏）；（nach +D）摸索着找",
+      "das Handgelenk": "手腕（复数 -e）",
+      "der Puls": "脉搏（一般不用复数）",
+      "die Körpertemperatur": "体温（复数 -en）",
+      "die Sauerstoffsättigung": "血氧饱和度（一般不用复数）",
+      "unauffällig": "（检查结果）正常的，未见异常的；不显眼的",
+      "das Herzrasen": "心慌，心跳得很快（病人自己常用的说法）（无复数）",
+      "unruhig": "烦躁不安的；（睡眠）不安稳的",
+      "zittern": "发抖，颤抖",
+      "gerötet": "（皮肤）发红的",
+      "systolisch": "收缩压的（量血压时较高的那个数）",
+      "absinken": "（数值）下降，降低（可分；完成时用 sein）",
+      "der Blutdruck": "血压（一般不用复数）"
+    },
+    "text": [
+      [
+        {
+          "en": "Herr Novak ist wegen seiner Nieren im Krankenhaus, aber sein Allgemeinzustand ist gut.",
+          "zh": "诺瓦克先生因为肾的问题住院，不过总体情况不错。"
+        },
+        {
+          "en": "Er ist orientiert, beschwerdefrei und langweilt sich.",
+          "zh": "他头脑清楚，没有不舒服，就是无聊。"
+        },
+        {
+          "en": "Kurz vor elf Uhr abends kontrolliert Pflegerin Lea seine Vitalzeichen.",
+          "zh": "晚上快十一点时，护士莱娅来量他的生命体征。"
+        },
+        {
+          "en": "Sie legt ihm die Manschette um den Oberarm und startet das Blutdruckmessgerät.",
+          "zh": "她把袖带绑在他的上臂上，打开血压计。"
+        }
+      ],
+      [
+        {
+          "en": "Der Wert ist deutlich erhöht, obwohl er sonst stabil war.",
+          "zh": "数值明显偏高，可平时一直很稳定。"
+        },
+        {
+          "en": "Lea tastet am Handgelenk seinen Puls, auch er ist zu schnell.",
+          "zh": "莱娅在他手腕上摸了摸脉搏，也太快了。"
+        },
+        {
+          "en": "Körpertemperatur und Sauerstoffsättigung sind dagegen unauffällig.",
+          "zh": "体温和血氧饱和度倒是正常。"
+        },
+        {
+          "en": "\"Haben Sie Schmerzen in der Brust oder Herzrasen?\", fragt sie.",
+          "zh": "“您胸口疼吗？心慌吗？”她问。"
+        },
+        {
+          "en": "\"Nein\", sagt er, aber er wirkt unruhig, und seine Hände zittern.",
+          "zh": "“没有。”他说，可他看上去坐立不安，手还在抖。"
+        }
+      ],
+      [
+        {
+          "en": "Da hört Lea unter der Decke eine leise Männerstimme.",
+          "zh": "这时，莱娅听见被子底下有个男人在小声说话。"
+        },
+        {
+          "en": "Dort läuft auf einem Handy gerade ein Elfmeterschießen.",
+          "zh": "原来那儿有一部手机，正在播点球大战。"
+        },
+        {
+          "en": "\"Ich wollte niemanden wecken\", flüstert Herr Novak mit gerötetem Gesicht.",
+          "zh": "“我是不想把别人吵醒。”诺瓦克先生脸涨得通红，小声说。"
+        }
+      ],
+      [
+        {
+          "en": "Lea informiert trotzdem die Ärztin und misst nach einer ruhigen Viertelstunde noch einmal.",
+          "zh": "莱娅还是报告了医生，等他安静休息了一刻钟，又量了一次。"
+        },
+        {
+          "en": "Nun ist der systolische Wert abgesunken, und der Blutdruck ist wieder normal.",
+          "zh": "这回收缩压降下来了，血压恢复了正常。"
+        },
+        {
+          "en": "Die Ärztin hat nur noch eine Frage: \"Wer hat gewonnen?\"",
+          "zh": "医生只剩一个问题：“谁赢了？”"
+        }
+      ]
+    ],
+    "forms": {
+      "nieren": "die Niere",
+      "allgemeinzustand": "der Allgemeinzustand",
+      "orientiert": "orientiert",
+      "beschwerdefrei": "beschwerdefrei",
+      "vitalzeichen": "die Vitalzeichen",
+      "manschette": "die Manschette",
+      "oberarm": "der Oberarm",
+      "blutdruckmessgerät": "das Blutdruckmessgerät",
+      "erhöht": "erhöht",
+      "stabil": "stabil",
+      "tastet": "tasten",
+      "handgelenk": "das Handgelenk",
+      "puls": "der Puls",
+      "körpertemperatur": "die Körpertemperatur",
+      "sauerstoffsättigung": "die Sauerstoffsättigung",
+      "unauffällig": "unauffällig",
+      "herzrasen": "das Herzrasen",
+      "unruhig": "unruhig",
+      "zittern": "zittern",
+      "gerötetem": "gerötet",
+      "systolische": "systolisch",
+      "abgesunken": "absinken",
+      "blutdruck": "der Blutdruck"
+    }
+  },
+  {
+    "id": "de-nursing-der-starke-herr-lang",
+    "language": "de",
+    "dict": "german-nursing",
+    "from": "ausstrahlen",
+    "to": "die Anordnung",
+    "title": "Der starke Herr Lang",
+    "titleZh": "壮汉朗先生",
+    "words": {
+      "akut": "急性的；紧急的",
+      "ausstrahlen": "（疼痛）放射，扩散到（in +A）；散发（可分）",
+      "die Übelkeit": "恶心，想吐（复数 -en）",
+      "erbrechen": "呕吐（也常说 sich）（不可分；现在时 e 变 i）",
+      "die Schmerzskala": "疼痛评分尺（0 到 10 分，10 分最痛）（复数 -a 变 -en，或直接加 -s）",
+      "die Vorerkrankung": "既往病史，以前得过的或已有的病（复数 -en）",
+      "der Diabetes": "糖尿病（无复数）",
+      "der Bluthochdruck": "高血压（对病人说的叫法）（无复数）",
+      "das EKG": "心电图（复数 -s 或同形）",
+      "die Blutentnahme": "抽血，采血（复数 -n）",
+      "der Stauschlauch": "（抽血时扎在上臂的）止血带（复数 -e，元音变音）",
+      "das Röhrchen": "小试管，采血管（复数同形）",
+      "der Zugang": "（静脉）留置针，输液通道；入口（复数 -e，元音变音）",
+      "legen": "插，置入（导管、胃管、留置针）；平放",
+      "das Labor": "化验室；实验室（复数 -s 或 -e）",
+      "die Anordnung": "医嘱；指示；排列（复数 -en）",
+      "anhängen": "挂上（输液瓶）；添加（邮件附件）（可分）",
+      "die Infusion": "输液，打点滴（复数 -en）",
+      "lindern": "减轻，缓解（疼痛、症状）",
+      "abtasten": "（用手）触诊，摸着检查（可分）",
+      "der Ultraschall": "超声检查，B 超（对病人说的叫法）（一般不用复数）",
+      "die Diagnose": "诊断（复数 -n）",
+      "die Entzündung": "炎症，发炎（复数 -en）",
+      "der Befund": "检查结果，检查报告（复数 -e）"
+    },
+    "text": [
+      [
+        {
+          "en": "Herr Lang ist zwei Meter groß und voller Tattoos.",
+          "zh": "朗先生身高两米，满身都是纹身。"
+        },
+        {
+          "en": "Seit der Nacht hat er akute Bauchschmerzen, die in die rechte Schulter ausstrahlen.",
+          "zh": "从夜里开始，他突然肚子疼，一直疼到右肩。"
+        },
+        {
+          "en": "Dazu kommt Übelkeit, und zweimal hat er erbrochen.",
+          "zh": "他还觉得恶心，吐了两次。"
+        },
+        {
+          "en": "\"Auf der Schmerzskala ist das eine Acht\", stöhnt er in der Notaufnahme.",
+          "zh": "“按疼痛评分，这得有八分。”他在急诊室里哼哼着说。"
+        }
+      ],
+      [
+        {
+          "en": "Vorerkrankungen wie Diabetes oder Bluthochdruck hat er nicht.",
+          "zh": "糖尿病、高血压这类病史，他都没有。"
+        },
+        {
+          "en": "Pfleger Amir schreibt ein EKG und bereitet die Blutentnahme vor.",
+          "zh": "护士阿米尔给他做了心电图，然后准备抽血。"
+        },
+        {
+          "en": "Als er Stauschlauch und Röhrchen hinlegt, wird Herr Lang blass.",
+          "zh": "他刚把止血带和采血管摆好，朗先生就脸色发白。"
+        },
+        {
+          "en": "\"Ich kann keine Nadeln sehen\", flüstert er, \"bei den Tattoos war meine Mutter dabei.\"",
+          "zh": "“我见不得针，”他小声说，“纹身的时候有我妈陪着。”"
+        }
+      ],
+      [
+        {
+          "en": "Er bleibt liegen und schaut weg, während Amir einen Zugang legt.",
+          "zh": "他躺着，把头转开，让阿米尔扎留置针。"
+        },
+        {
+          "en": "Das Blut geht ins Labor.",
+          "zh": "血样送去了化验室。"
+        },
+        {
+          "en": "Auf Anordnung hängt Amir eine Infusion an, die die Schmerzen lindert.",
+          "zh": "阿米尔按医嘱给他挂上了能止痛的点滴。"
+        }
+      ],
+      [
+        {
+          "en": "Danach tastet die Ärztin seinen Bauch ab und macht einen Ultraschall.",
+          "zh": "随后医生给他摸了摸肚子，又做了B超。"
+        },
+        {
+          "en": "Ihre Diagnose: Gallensteine, aber zum Glück keine Entzündung.",
+          "zh": "她的诊断是胆结石，幸好没有发炎。"
+        },
+        {
+          "en": "\"Den Befund erkläre ich Ihnen gleich\", sagt sie.",
+          "zh": "“检查结果我马上讲给您听。”她说。"
+        },
+        {
+          "en": "Herr Lang hat aber schon das Telefon am Ohr: \"Mama, kommst du?\"",
+          "zh": "可朗先生已经把电话贴到耳边：“妈，你来一下行吗？”"
+        }
+      ]
+    ],
+    "forms": {
+      "akute": "akut",
+      "ausstrahlen": "ausstrahlen",
+      "übelkeit": "die Übelkeit",
+      "erbrochen": "erbrechen",
+      "schmerzskala": "die Schmerzskala",
+      "vorerkrankungen": "die Vorerkrankung",
+      "diabetes": "der Diabetes",
+      "bluthochdruck": "der Bluthochdruck",
+      "ekg": "das EKG",
+      "blutentnahme": "die Blutentnahme",
+      "stauschlauch": "der Stauschlauch",
+      "röhrchen": "das Röhrchen",
+      "zugang": "der Zugang",
+      "legt": "legen",
+      "labor": "das Labor",
+      "anordnung": "die Anordnung",
+      "hängt": "anhängen",
+      "infusion": "die Infusion",
+      "lindert": "lindern",
+      "tastet": "abtasten",
+      "ultraschall": "der Ultraschall",
+      "diagnose": "die Diagnose",
+      "entzündung": "die Entzündung",
+      "befund": "der Befund"
+    }
+  },
+  {
+    "id": "de-nursing-nuechtern",
+    "language": "de",
+    "dict": "german-nursing",
+    "from": "oral",
+    "to": "die Atemwege",
+    "title": "Nüchtern",
+    "titleZh": "空腹",
+    "words": {
+      "der Eingriff": "（较小的）手术；干预（复数 -e）",
+      "die Narkose": "（全身）麻醉（复数 -n）",
+      "der Chirurg": "外科医生（第二、三、四格加 -en；复数 -en；女性 -in）",
+      "der Anästhesist": "麻醉医生（第二、三、四格加 -en；复数 -en；女性 -in）",
+      "aufklären": "（医生术前）向（病人）讲清风险；查清（可分）",
+      "die Einverständniserklärung": "（手术等的）知情同意书（复数 -en）",
+      "die Patientenakte": "病历，患者档案（复数 -n）",
+      "präoperativ": "术前的（记录和表格里用的专业词）",
+      "die Allergie": "过敏（gegen +A）（复数 -n）",
+      "der Blutverdünner": "抗凝药（防血栓，出血不易止住；口语）（复数同形）",
+      "absetzen": "停（药）；放下；让（人）下车（可分）",
+      "nüchtern": "空腹的，没吃没喝的；没喝醉的；冷静客观的",
+      "der Operationssaal": "手术室（复数 -e，元音变音，并且少写一个 a）",
+      "die Atemwege": "呼吸道，气道（一般只用复数）",
+      "die Komplikation": "并发症；麻烦（复数 -en）",
+      "dokumentieren": "记录在案（做过的护理和用药必须写下来）",
+      "wertfrei": "（描述）客观的，不带评价的（写护理记录的要求）",
+      "der Pflegebericht": "护理记录（每班写，记病人情况和变化）（复数 -e）",
+      "die Visite": "（医生）查房（复数 -n）",
+      "die Naht": "缝合处，缝线；（衣服的）接缝（复数 -e，元音变音）",
+      "der Aufwachraum": "麻醉苏醒室（复数 -e，元音变音）"
+    },
+    "text": [
+      [
+        {
+          "en": "Herr Weiß soll am Morgen einen Eingriff unter Narkose bekommen.",
+          "zh": "魏斯先生早上要在全麻下做个手术。"
+        },
+        {
+          "en": "Chirurg und Anästhesist haben ihn am Vortag aufgeklärt.",
+          "zh": "前一天，外科医生和麻醉医生都给他讲清了风险。"
+        },
+        {
+          "en": "Die Einverständniserklärung liegt schon unterschrieben in der Patientenakte.",
+          "zh": "知情同意书他已经签好，放进了病历里。"
+        }
+      ],
+      [
+        {
+          "en": "Um sieben geht Pflegerin Hana mit ihm die präoperative Checkliste durch.",
+          "zh": "七点钟，护士哈娜和他一起核对术前清单。"
+        },
+        {
+          "en": "Er hat keine Allergie, und den Blutverdünner hat sein Arzt rechtzeitig abgesetzt.",
+          "zh": "他没有过敏，抗凝药也早就由他的医生按时停掉了。"
+        },
+        {
+          "en": "\"Und Sie sind nüchtern?\", fragt Hana.",
+          "zh": "“您是nüchtern（空腹）吧？”哈娜问。"
+        },
+        {
+          "en": "\"Natürlich, ich trinke nie Alkohol!\", antwortet er stolz.",
+          "zh": "“当然，我从来不喝酒！”他得意地回答。"
+        },
+        {
+          "en": "Dann wischt er sich Brötchenkrümel vom Hemd.",
+          "zh": "说着，他掸掉衣服上的面包屑。"
+        }
+      ],
+      [
+        {
+          "en": "Hana ruft sofort im Operationssaal an, denn mit vollem Magen ist eine Narkose gefährlich.",
+          "zh": "哈娜马上给手术室打电话，因为胃里有东西时全麻很危险。"
+        },
+        {
+          "en": "Essen könnte in die Atemwege kommen, und solche Komplikationen will niemand riskieren.",
+          "zh": "食物可能会进到呼吸道里，这种并发症谁也不敢冒险。"
+        },
+        {
+          "en": "Der Eingriff wird verschoben, und Hana dokumentiert den Grund wertfrei im Pflegebericht.",
+          "zh": "手术推迟了，哈娜把原因客观地写进护理记录。"
+        },
+        {
+          "en": "Bei der Visite erklärt der Chirurg: \"Nüchtern heißt auch ohne Frühstück.\"",
+          "zh": "查房时，外科医生解释说：“nüchtern不光是没喝酒，也指没吃早饭。”"
+        }
+      ],
+      [
+        {
+          "en": "Am nächsten Morgen hängt am Bett ein Schild von Herrn Weiß: \"Kein Bier, kein Brötchen!\"",
+          "zh": "第二天早上，床边挂着魏斯先生写的牌子：“不喝啤酒，不吃面包！”"
+        },
+        {
+          "en": "Diesmal klappt alles, die Naht ist sauber, und im Aufwachraum fragt er nach dem Frühstück.",
+          "zh": "这次一切顺利，缝合处很干净，在苏醒室里他就问起了早饭。"
+        }
+      ]
+    ],
+    "forms": {
+      "eingriff": "der Eingriff",
+      "narkose": "die Narkose",
+      "chirurg": "der Chirurg",
+      "anästhesist": "der Anästhesist",
+      "aufgeklärt": "aufklären",
+      "einverständniserklärung": "die Einverständniserklärung",
+      "patientenakte": "die Patientenakte",
+      "präoperative": "präoperativ",
+      "allergie": "die Allergie",
+      "blutverdünner": "der Blutverdünner",
+      "abgesetzt": "absetzen",
+      "nüchtern": "nüchtern",
+      "operationssaal": "der Operationssaal",
+      "atemwege": "die Atemwege",
+      "komplikationen": "die Komplikation",
+      "dokumentiert": "dokumentieren",
+      "wertfrei": "wertfrei",
+      "pflegebericht": "der Pflegebericht",
+      "visite": "die Visite",
+      "naht": "die Naht",
+      "aufwachraum": "der Aufwachraum"
+    }
+  }
+]

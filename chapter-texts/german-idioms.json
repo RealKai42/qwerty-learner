@@ -1,0 +1,347 @@
+[
+  {
+    "id": "de-idioms-das-summen",
+    "language": "de",
+    "dict": "german-idioms",
+    "from": "die Nase voll haben",
+    "to": "unter vier Augen",
+    "title": "Das Summen",
+    "titleZh": "嗡嗡声",
+    "words": {
+      "ein offenes Ohr haben": "愿意倾听，乐意听人诉说（字面：有一只打开的耳朵；für +A）",
+      "auf die Nerven gehen": "惹人烦，让人心烦（字面：走到神经上；+D 某人）",
+      "durch die Blume sagen": "委婉地说，拐着弯说（字面：透过花说；多是说不好听的事；+D +A）",
+      "mit dem falschen Fuß aufstehen": "一早起来就心情不好（字面：用错的脚下床；也说「左脚」；完成时用 sein）",
+      "die Nase voll haben": "受够了，烦透了（字面：鼻子满了；口语；von +D）",
+      "unter vier Augen": "私下，单独（谈）（字面：在四只眼睛之间，只有两个人）",
+      "um den heißen Brei herumreden": "绕圈子，不说正题（字面：围着热粥说来说去）",
+      "auf die Palme bringen": "把人惹火，气得人跳脚（字面：把人弄到棕榈树上；口语；+A 某人）",
+      "aus allen Wolken fallen": "大吃一惊，完全没想到（字面：从所有的云里掉下来；完成时用 sein）",
+      "ins Herz schließen": "喜欢上，疼爱（字面：锁进心里；+A 某人；一般不指爱情）"
+    },
+    "text": [
+      [
+        {
+          "en": "Seit drei Wochen teilt Sabine ein Büro mit Herrn Brandt.",
+          "zh": "三个星期以来，萨比内和布兰特先生共用一间办公室。"
+        },
+        {
+          "en": "Er ist nett und hat immer ein offenes Ohr für sie.",
+          "zh": "他人很好，总是愿意听她说心事。"
+        },
+        {
+          "en": "Aber den ganzen Tag hört sie ein leises Summen.",
+          "zh": "可是她整天都听见轻轻的嗡嗡声。"
+        },
+        {
+          "en": "Das geht ihr langsam auf die Nerven.",
+          "zh": "这渐渐让她心烦起来。"
+        }
+      ],
+      [
+        {
+          "en": "Zuerst will sie es ihm durch die Blume sagen.",
+          "zh": "一开始，她想委婉地告诉他。"
+        },
+        {
+          "en": "\"Ist Ruhe nicht etwas Schönes?\", fragt sie.",
+          "zh": "“安静不是挺好的吗？”她问。"
+        },
+        {
+          "en": "Herr Brandt nickt, aber das Summen hört nicht auf.",
+          "zh": "布兰特先生点点头，可嗡嗡声并没有停。"
+        },
+        {
+          "en": "Am Donnerstag ist sie schon mit dem falschen Fuß aufgestanden, und nun hat sie die Nase voll.",
+          "zh": "星期四，她一早起来就心情不好，这下她受够了。"
+        }
+      ],
+      [
+        {
+          "en": "In der Pause spricht sie mit ihm unter vier Augen.",
+          "zh": "休息时，她私下跟他谈。"
+        },
+        {
+          "en": "Sie redet nicht mehr um den heißen Brei herum: \"Ihr Summen bringt mich auf die Palme!\"",
+          "zh": "她不再绕圈子：“您哼哼个不停，都快把我气疯了！”"
+        },
+        {
+          "en": "Herr Brandt fällt aus allen Wolken.",
+          "zh": "布兰特先生大吃一惊。"
+        },
+        {
+          "en": "\"Mein Summen? Ich dachte, das sind Sie!\"",
+          "zh": "“我哼哼？我还以为是您呢！”"
+        },
+        {
+          "en": "Beide schweigen und hören genau hin.",
+          "zh": "两人都不说话，仔细听。"
+        },
+        {
+          "en": "Es ist der alte Drucker.",
+          "zh": "原来是那台旧打印机。"
+        },
+        {
+          "en": "Sie haben ihn trotzdem ins Herz geschlossen und nennen ihn jetzt \"Herr Summ\".",
+          "zh": "不过他们还是喜欢上了它，现在管它叫“嗡嗡先生”。"
+        }
+      ]
+    ],
+    "forms": {
+      "offenes": "ein offenes Ohr haben",
+      "ohr": "ein offenes Ohr haben",
+      "geht": "auf die Nerven gehen",
+      "nerven": "auf die Nerven gehen",
+      "blume": "durch die Blume sagen",
+      "sagen": "durch die Blume sagen",
+      "falschen": "mit dem falschen Fuß aufstehen",
+      "fuß": "mit dem falschen Fuß aufstehen",
+      "aufgestanden": "mit dem falschen Fuß aufstehen",
+      "nase": "die Nase voll haben",
+      "voll": "die Nase voll haben",
+      "vier": "unter vier Augen",
+      "augen": "unter vier Augen",
+      "redet": "um den heißen Brei herumreden",
+      "heißen": "um den heißen Brei herumreden",
+      "brei": "um den heißen Brei herumreden",
+      "herum": "um den heißen Brei herumreden",
+      "bringt": "auf die Palme bringen",
+      "palme": "auf die Palme bringen",
+      "fällt": "aus allen Wolken fallen",
+      "allen": "aus allen Wolken fallen",
+      "wolken": "aus allen Wolken fallen",
+      "herz": "ins Herz schließen",
+      "geschlossen": "ins Herz schließen"
+    }
+  },
+  {
+    "id": "de-idioms-der-schrank",
+    "language": "de",
+    "dict": "german-idioms",
+    "from": "auf dem Laufenden sein",
+    "to": "im Handumdrehen",
+    "title": "Der Schrank",
+    "titleZh": "衣柜",
+    "words": {
+      "knapp bei Kasse sein": "手头紧，缺钱（口语）",
+      "für einen Apfel und ein Ei": "（买卖）便宜得很，几乎白给（字面：用一个苹果和一个鸡蛋换；口语）",
+      "einen Haken haben": "有个问题，暗藏麻烦（字面：带个钩子；主语是看起来很好的事）",
+      "zwei linke Hände haben": "笨手笨脚，不会干手工活（字面：有两只左手）",
+      "die Ärmel hochkrempeln": "撸起袖子大干，鼓足劲干活（字面就是把袖子卷起来）",
+      "auf dem Schlauch stehen": "一时反应不过来，脑子卡住（字面：站在水管上；口语）",
+      "das Handtuch werfen": "认输，放弃不干了（字面：扔毛巾，来自拳击）",
+      "ein alter Hase sein": "老手，经验丰富的人（字面：是一只老兔子）",
+      "ein Licht aufgehen": "恍然大悟，一下子明白了（字面：一盏灯亮起来；+D 某人；完成时用 sein）",
+      "im Handumdrehen": "一转眼，三两下就（字面：翻一下手的工夫）",
+      "Schwein haben": "走运，运气真好（字面：有猪；口语）"
+    },
+    "text": [
+      [
+        {
+          "en": "Murat braucht einen Schrank, aber er ist gerade knapp bei Kasse.",
+          "zh": "穆拉特需要一个衣柜，可他最近手头紧。"
+        },
+        {
+          "en": "Im Internet findet er einen für einen Apfel und ein Ei.",
+          "zh": "他在网上找到一个，便宜得几乎白送。"
+        },
+        {
+          "en": "Die Sache hat nur einen Haken: Der Schrank besteht aus sechzig Teilen, und die Anleitung fehlt.",
+          "zh": "只有一个问题：衣柜有六十个零件，说明书却没了。"
+        },
+        {
+          "en": "Außerdem hat Murat zwei linke Hände.",
+          "zh": "而且穆拉特笨手笨脚的。"
+        }
+      ],
+      [
+        {
+          "en": "Trotzdem krempelt er am Samstag die Ärmel hoch.",
+          "zh": "不过星期六，他还是撸起袖子干了起来。"
+        },
+        {
+          "en": "Nach drei Stunden sieht der Schrank wie ein Boot aus.",
+          "zh": "三个小时后，衣柜看着像条船。"
+        },
+        {
+          "en": "Murat steht völlig auf dem Schlauch und will schon das Handtuch werfen.",
+          "zh": "穆拉特完全转不过弯来，已经打算放弃了。"
+        }
+      ],
+      [
+        {
+          "en": "Da kommt Frau Petersen von nebenan.",
+          "zh": "这时，隔壁的彼得森太太来了。"
+        },
+        {
+          "en": "Sie war vierzig Jahre lang Tischlerin und ist ein alter Hase.",
+          "zh": "她当了四十年木匠，是个老手。"
+        },
+        {
+          "en": "\"Welcher Schrank?\", fragt sie. \"Das wird ein Bett!\"",
+          "zh": "“什么衣柜？”她问，“这装出来是张床！”"
+        },
+        {
+          "en": "Endlich geht Murat ein Licht auf: Der Verkäufer hat die Pakete verwechselt.",
+          "zh": "穆拉特终于明白了：卖家把包裹弄混了。"
+        }
+      ],
+      [
+        {
+          "en": "Zusammen bauen sie das Bett im Handumdrehen auf.",
+          "zh": "两人一起，三两下就把床装好了。"
+        },
+        {
+          "en": "Eigentlich hat Murat sogar Schwein gehabt, denn sein altes Bett war kaputt.",
+          "zh": "其实穆拉特还挺走运，因为他的旧床本来就坏了。"
+        },
+        {
+          "en": "Nur seine Hemden liegen weiter auf dem Stuhl.",
+          "zh": "只是他的衬衫还得继续堆在椅子上。"
+        }
+      ]
+    ],
+    "forms": {
+      "knapp": "knapp bei Kasse sein",
+      "kasse": "knapp bei Kasse sein",
+      "apfel": "für einen Apfel und ein Ei",
+      "ei": "für einen Apfel und ein Ei",
+      "haken": "einen Haken haben",
+      "zwei": "zwei linke Hände haben",
+      "linke": "zwei linke Hände haben",
+      "hände": "zwei linke Hände haben",
+      "krempelt": "die Ärmel hochkrempeln",
+      "ärmel": "die Ärmel hochkrempeln",
+      "hoch": "die Ärmel hochkrempeln",
+      "steht": "auf dem Schlauch stehen",
+      "schlauch": "auf dem Schlauch stehen",
+      "handtuch": "das Handtuch werfen",
+      "werfen": "das Handtuch werfen",
+      "alter": "ein alter Hase sein",
+      "hase": "ein alter Hase sein",
+      "geht": "ein Licht aufgehen",
+      "licht": "ein Licht aufgehen",
+      "handumdrehen": "im Handumdrehen",
+      "schwein": "Schwein haben",
+      "gehabt": "Schwein haben"
+    }
+  },
+  {
+    "id": "de-idioms-wandern-mit-karl",
+    "language": "de",
+    "dict": "german-idioms",
+    "from": "hinter die Ohren schreiben",
+    "to": "die Zähne zusammenbeißen",
+    "title": "Wandern mit Karl",
+    "titleZh": "和卡尔去爬山",
+    "words": {
+      "die Seele baumeln lassen": "彻底放松，放空自己（字面：让灵魂晃悠）",
+      "einen Strich durch die Rechnung machen": "打乱计划，坏了好事（字面：在账单上划一道；+D 某人）",
+      "in aller Herrgottsfrühe": "一大清早，天不亮（口语，嫌太早）",
+      "in den sauren Apfel beißen": "硬着头皮做（不想做的事）（字面：咬那个酸苹果）",
+      "fit wie ein Turnschuh sein": "身体倍儿棒，精力充沛（字面：像运动鞋一样健康；口语，好玩）",
+      "fix und fertig sein": "累垮了，精疲力尽（口语；有时指「全都弄好了」）",
+      "die Zähne zusammenbeißen": "咬紧牙关，硬挺过去（字面就是这个意思）",
+      "einen Bärenhunger haben": "饿极了，饿坏了（字面：有熊一样的饥饿；口语）",
+      "auf Nummer sicher gehen": "求稳，保险起见（口语；完成时用 sein）",
+      "das Wasser im Mund zusammenlaufen": "馋得流口水（字面：口水在嘴里流到一起；+D 某人；完成时用 sein）"
+    },
+    "text": [
+      [
+        {
+          "en": "Lukas wollte am Wochenende nur die Seele baumeln lassen.",
+          "zh": "卢卡斯周末只想彻底放松一下。"
+        },
+        {
+          "en": "Aber sein Schwiegervater Karl machte ihm einen Strich durch die Rechnung.",
+          "zh": "可是岳父卡尔打乱了他的计划。"
+        },
+        {
+          "en": "\"Morgen gehen wir in aller Herrgottsfrühe auf den Berg\", sagte er am Freitag.",
+          "zh": "“明天一大早我们去爬山。”他星期五说。"
+        },
+        {
+          "en": "Lukas biss in den sauren Apfel und stellte den Wecker auf fünf.",
+          "zh": "卢卡斯只好硬着头皮，把闹钟定在五点。"
+        }
+      ],
+      [
+        {
+          "en": "Karl war 71 und fit wie ein Turnschuh.",
+          "zh": "卡尔七十一岁，身体倍儿棒。"
+        },
+        {
+          "en": "Er pfiff fröhlich und war immer hundert Meter voraus.",
+          "zh": "他高兴地吹着口哨，总是走在前面一百米。"
+        },
+        {
+          "en": "Lukas war schon nach einer Stunde fix und fertig.",
+          "zh": "卢卡斯才走了一个小时就累垮了。"
+        },
+        {
+          "en": "Aber er wollte die Zähne zusammenbeißen und ging weiter.",
+          "zh": "可他想咬牙挺住，就继续往上走。"
+        }
+      ],
+      [
+        {
+          "en": "Oben hatten beide einen Bärenhunger.",
+          "zh": "到了山顶，两人都饿坏了。"
+        },
+        {
+          "en": "Doch Karls Brote lagen zu Hause auf dem Küchentisch.",
+          "zh": "可是卡尔的面包落在家里的餐桌上了。"
+        },
+        {
+          "en": "Zum Glück war Lukas auf Nummer sicher gegangen und hatte sechs Brötchen dabei.",
+          "zh": "幸好卢卡斯为保险起见，带了六个小面包。"
+        },
+        {
+          "en": "Karl lief sofort das Wasser im Mund zusammen.",
+          "zh": "卡尔马上馋得直流口水。"
+        }
+      ],
+      [
+        {
+          "en": "Auf dem Rückweg ging er plötzlich ganz langsam neben Lukas.",
+          "zh": "回去的路上，他突然慢下来，走在卢卡斯身边。"
+        },
+        {
+          "en": "\"Bist du müde?\", fragte Lukas.",
+          "zh": "“你累了吗？”卢卡斯问。"
+        },
+        {
+          "en": "\"Nein\", sagte Karl, \"aber du hast noch zwei Brötchen.\"",
+          "zh": "“不累，”卡尔说，“不过你还有两个小面包呢。”"
+        }
+      ]
+    ],
+    "forms": {
+      "seele": "die Seele baumeln lassen",
+      "baumeln": "die Seele baumeln lassen",
+      "lassen": "die Seele baumeln lassen",
+      "machte": "einen Strich durch die Rechnung machen",
+      "strich": "einen Strich durch die Rechnung machen",
+      "rechnung": "einen Strich durch die Rechnung machen",
+      "aller": "in aller Herrgottsfrühe",
+      "herrgottsfrühe": "in aller Herrgottsfrühe",
+      "biss": "in den sauren Apfel beißen",
+      "sauren": "in den sauren Apfel beißen",
+      "apfel": "in den sauren Apfel beißen",
+      "fit": "fit wie ein Turnschuh sein",
+      "turnschuh": "fit wie ein Turnschuh sein",
+      "fix": "fix und fertig sein",
+      "fertig": "fix und fertig sein",
+      "zähne": "die Zähne zusammenbeißen",
+      "zusammenbeißen": "die Zähne zusammenbeißen",
+      "bärenhunger": "einen Bärenhunger haben",
+      "nummer": "auf Nummer sicher gehen",
+      "sicher": "auf Nummer sicher gehen",
+      "gegangen": "auf Nummer sicher gehen",
+      "lief": "das Wasser im Mund zusammenlaufen",
+      "wasser": "das Wasser im Mund zusammenlaufen",
+      "mund": "das Wasser im Mund zusammenlaufen",
+      "zusammen": "das Wasser im Mund zusammenlaufen"
+    }
+  }
+]

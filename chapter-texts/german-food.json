@@ -1,0 +1,655 @@
+[
+  {
+    "id": "de-food-welcher-kohl",
+    "language": "de",
+    "dict": "german-food",
+    "from": "der Einkaufswagen",
+    "to": "das Hackfleisch",
+    "title": "Welcher Kohl?",
+    "titleZh": "哪种菜？",
+    "words": {
+      "der Einkaufszettel": "购物清单（复数同形）",
+      "das Hackfleisch": "肉末，绞肉（无复数）",
+      "der Ingwer": "姜（无复数）",
+      "die Frühlingszwiebel": "小葱，最接近中国的葱（复数 -n）",
+      "das Leergut": "可退的空瓶、空箱（一般不用复数）",
+      "der Pfandautomat": "（超市里的）退瓶机（第二、三、四格加 -en；复数 -en）",
+      "der Einkaufswagen": "（超市的）购物推车，常要投一枚硬币解锁（复数同形）",
+      "die Fleischtheke": "（超市的）鲜肉柜台，可以让店员现切（复数 -n）",
+      "der Knoblauch": "大蒜（无复数）",
+      "der Weißkohl": "圆白菜，卷心菜（一般不用复数；南德和奥地利叫 Kraut）",
+      "der Rotkohl": "紫甘蓝，常炖成酸甜的配菜（一般不用复数；南方叫 Blaukraut）",
+      "der Rosenkohl": "抱子甘蓝，像迷你卷心菜，略苦（无复数）",
+      "der Grünkohl": "羽衣甘蓝，北德冬天炖着配香肠吃（一般不用复数）",
+      "der Blumenkohl": "花菜，菜花（一般不用复数；奥地利叫 Karfiol）",
+      "der Kohlrabi": "苤蓝，球茎甘蓝，可生吃、清炒（复数 -s）",
+      "die Selbstbedienungskasse": "自助收银台，自己扫码付款（复数 -n）",
+      "die Tragetasche": "（收银台买的）购物袋，手提袋（复数 -n）",
+      "der Chinakohl": "大白菜（一般不用复数）",
+      "ausverkauft": "卖完了的，售罄的",
+      "der Kassenbon": "购物小票，退换货时要用（复数 -s）",
+      "das Sonderangebot": "特价，特价商品（复数 -e）",
+      "reduziert": "降价的，打折的（常见于快到期的食品）",
+      "kernlos": "无籽的，无核的",
+      "die Mandarine": "橘子（复数 -n）"
+    },
+    "text": [
+      [
+        {
+          "en": "Hui will Teigtaschen machen und schickt ihren Mann Jonas einkaufen.",
+          "zh": "小慧要包饺子，让丈夫约纳斯去买菜。"
+        },
+        {
+          "en": "Auf dem Einkaufszettel stehen Hackfleisch, Ingwer, Frühlingszwiebeln und Kohl.",
+          "zh": "购物清单上写着肉末、姜、小葱和 Kohl。"
+        }
+      ],
+      [
+        {
+          "en": "Jonas bringt das Leergut zum Pfandautomaten und holt einen Einkaufswagen.",
+          "zh": "约纳斯把空瓶送到退瓶机，又推了一辆购物车。"
+        },
+        {
+          "en": "An der Fleischtheke geht alles schnell, und auch den Knoblauch vergisst er nicht.",
+          "zh": "鲜肉柜台那边很快就买好了，大蒜他也没忘。"
+        },
+        {
+          "en": "Aber beim Gemüse bleibt er ratlos stehen.",
+          "zh": "可是到了蔬菜区，他站在那儿不知道怎么办了。"
+        },
+        {
+          "en": "Es gibt Weißkohl, Rotkohl, Rosenkohl, Grünkohl und Blumenkohl.",
+          "zh": "有圆白菜、紫甘蓝、抱子甘蓝、羽衣甘蓝和花菜。"
+        },
+        {
+          "en": "Und gehört Kohlrabi eigentlich auch dazu?",
+          "zh": "苤蓝到底算不算呢？"
+        },
+        {
+          "en": "Hui geht nicht ans Telefon, also nimmt er von allem etwas.",
+          "zh": "小慧不接电话，他就每样都拿了一点。"
+        },
+        {
+          "en": "An der Selbstbedienungskasse füllt er damit drei große Tragetaschen.",
+          "zh": "在自助收银台，这些菜装了满满三大袋。"
+        }
+      ],
+      [
+        {
+          "en": "\"Ich meinte doch Chinakohl!\", ruft Hui zu Hause.",
+          "zh": "“我说的是大白菜啊！”小慧在家里喊道。"
+        },
+        {
+          "en": "\"Der war sicher ausverkauft\", sagt Jonas und zeigt schnell den Kassenbon.",
+          "zh": "“那肯定是卖完了。”约纳斯说着，赶紧拿出小票。"
+        },
+        {
+          "en": "\"Schau, der Rotkohl war im Sonderangebot und der Rosenkohl sogar reduziert!\"",
+          "zh": "“你看，紫甘蓝是特价，抱子甘蓝还打折呢！”"
+        }
+      ],
+      [
+        {
+          "en": "Hui lacht und nimmt für die Füllung einfach den Weißkohl.",
+          "zh": "小慧笑了，干脆用圆白菜做馅。"
+        },
+        {
+          "en": "Es schmeckt wunderbar, und zum Schluss gibt es kernlose Mandarinen.",
+          "zh": "味道好极了，最后还有无籽橘子吃。"
+        },
+        {
+          "en": "Danach essen die beiden eine Woche lang jeden Tag Kohl.",
+          "zh": "之后整整一个星期，两人天天吃各种甘蓝。"
+        }
+      ]
+    ],
+    "forms": {
+      "einkaufszettel": "der Einkaufszettel",
+      "hackfleisch": "das Hackfleisch",
+      "ingwer": "der Ingwer",
+      "frühlingszwiebeln": "die Frühlingszwiebel",
+      "leergut": "das Leergut",
+      "pfandautomaten": "der Pfandautomat",
+      "einkaufswagen": "der Einkaufswagen",
+      "fleischtheke": "die Fleischtheke",
+      "knoblauch": "der Knoblauch",
+      "weißkohl": "der Weißkohl",
+      "rotkohl": "der Rotkohl",
+      "rosenkohl": "der Rosenkohl",
+      "grünkohl": "der Grünkohl",
+      "blumenkohl": "der Blumenkohl",
+      "kohlrabi": "der Kohlrabi",
+      "selbstbedienungskasse": "die Selbstbedienungskasse",
+      "tragetaschen": "die Tragetasche",
+      "chinakohl": "der Chinakohl",
+      "ausverkauft": "ausverkauft",
+      "kassenbon": "der Kassenbon",
+      "sonderangebot": "das Sonderangebot",
+      "reduziert": "reduziert",
+      "kernlose": "kernlos",
+      "mandarinen": "die Mandarine"
+    }
+  },
+  {
+    "id": "de-food-fruehstueck-im-buero",
+    "language": "de",
+    "dict": "german-food",
+    "from": "reif",
+    "to": "aufbacken",
+    "title": "Frühstück im Büro",
+    "titleZh": "办公室早餐",
+    "words": {
+      "das Vollkornbrot": "全麦面包，扎实、颜色深，切片卖（复数 -e）",
+      "das Roggenbrot": "黑麦面包，味道偏酸，能放好几天（复数 -e）",
+      "die Kruste": "（面包、烤肉的）硬脆外皮（复数 -n）",
+      "die Brezel": "碱水扭结面包，外面撒粗盐（复数 -n）",
+      "aufbacken": "（把半成品或放凉的小面包）放进烤箱再烤热、烤脆（可分）",
+      "der Aufschnitt": "切成薄片的冷肉肠，夹面包吃（无复数）",
+      "der Schnittkäse": "切片吃的半硬奶酪，味道较温和（复数同形）",
+      "der Frischkäse": "奶油奶酪，抹面包、做芝士蛋糕（复数同形）",
+      "geräuchert": "烟熏的",
+      "der Lachs": "三文鱼，鲑鱼（复数 -e）",
+      "die Vollmilch": "全脂牛奶（无复数）",
+      "der Haferdrink": "燕麦奶（包装上不能写“奶”，所以用这个名字；复数 -s）",
+      "laktosefrei": "不含乳糖的，喝牛奶肚子不舒服的人可以买",
+      "der Quark": "新鲜软白奶酪，像很稠的酸奶，可配果酱吃、做蛋糕（无复数；奥地利叫 Topfen）",
+      "der Naturjoghurt": "不加糖的原味酸奶（复数 -s）",
+      "die Leberwurst": "猪肝肠，软的，涂面包吃（复数 -e，元音变音）",
+      "die Fleischwurst": "细腻的粉色熟肉肠，接近国内的火腿肠，可直接吃（复数 -e，元音变音；也叫 Lyoner）",
+      "das Mett": "调好味、可以生吃的猪肉末，抹在小面包上，当天就要吃完（无复数）",
+      "der Kochschinken": "熟火腿，粉色，味道淡（复数同形）",
+      "das Eiweiß": "蛋清；（营养表上的）蛋白质（复数 -e；奥地利蛋清叫 Eiklar）",
+      "das Eigelb": "蛋黄（复数 -e；奥地利叫 Dotter）",
+      "der Streuselkuchen": "表面撒满酥粒的发面蛋糕（复数同形）",
+      "der Käsekuchen": "德式芝士蛋糕，用鲜奶酪做，不太甜（复数同形）",
+      "der Matjes": "盐渍的嫩鲱鱼，生吃，配洋葱和面包（复数同形）"
+    },
+    "text": [
+      [
+        {
+          "en": "Freitags frühstückt Yings Abteilung immer zusammen.",
+          "zh": "每到星期五，小英的部门总是一起吃早饭。"
+        },
+        {
+          "en": "Es gibt Vollkornbrot, Roggenbrot mit dunkler Kruste, Brezeln und frisch aufgebackene Brötchen.",
+          "zh": "有全麦面包、深色硬皮的黑麦面包、碱水扭结面包，还有刚烤热的小面包。"
+        },
+        {
+          "en": "Daneben stehen Aufschnitt, Schnittkäse, Frischkäse und geräucherter Lachs.",
+          "zh": "旁边摆着冷肉片、切片奶酪、奶油奶酪和熏三文鱼。"
+        },
+        {
+          "en": "Weil Ying keine normale Vollmilch trinken kann, gibt es auch Haferdrink, laktosefreien Quark und Naturjoghurt.",
+          "zh": "因为小英不能喝普通的全脂牛奶，桌上还有燕麦奶、无乳糖的鲜奶酪和原味酸奶。"
+        }
+      ],
+      [
+        {
+          "en": "Dann reicht der Kollege Uwe ihr eine Schüssel mit rosa Fleisch.",
+          "zh": "这时，同事乌韦递给她一碗粉红色的肉。"
+        },
+        {
+          "en": "\"Ist das Leberwurst oder Fleischwurst?\", fragt sie.",
+          "zh": "“这是肝肠还是熟肉肠？”她问。"
+        },
+        {
+          "en": "\"Das ist Mett, also rohes Schweinefleisch, ganz frisch von heute.\"",
+          "zh": "“这是生猪肉末，今天刚做的，特别新鲜。”"
+        },
+        {
+          "en": "\"Roh? Und ihr lebt noch?\"",
+          "zh": "“生的？那你们还活着？”"
+        },
+        {
+          "en": "Ying probiert eine winzige Ecke und nimmt dann lieber Kochschinken.",
+          "zh": "小英尝了一丁点，然后还是选了熟火腿。"
+        }
+      ],
+      [
+        {
+          "en": "Am nächsten Freitag bringt sie selbst eine Spezialität mit: schwarze Eier aus China.",
+          "zh": "下一个星期五，她自己也带来了一样特产：中国的皮蛋。"
+        },
+        {
+          "en": "Das Eiweiß ist dunkel wie Tee, das Eigelb grün und weich.",
+          "zh": "蛋清颜色深得像茶，蛋黄又绿又软。"
+        },
+        {
+          "en": "Jetzt wird Uwe blass: \"Und ihr lebt noch?\"",
+          "zh": "这回轮到乌韦脸色发白了：“那你们还活着？”"
+        }
+      ],
+      [
+        {
+          "en": "Tapfer isst er ein Stück und danach sehr schnell Streuselkuchen und Käsekuchen.",
+          "zh": "他勇敢地吃了一块，接着飞快地吃起酥粒蛋糕和芝士蛋糕。"
+        },
+        {
+          "en": "\"Interessant\", sagt er, \"aber morgens bleibe ich bei Mett und Matjes.\"",
+          "zh": "“挺有意思，”他说，“不过早上我还是吃生肉末和腌鲱鱼吧。”"
+        }
+      ]
+    ],
+    "forms": {
+      "vollkornbrot": "das Vollkornbrot",
+      "roggenbrot": "das Roggenbrot",
+      "kruste": "die Kruste",
+      "brezeln": "die Brezel",
+      "aufgebackene": "aufbacken",
+      "aufschnitt": "der Aufschnitt",
+      "schnittkäse": "der Schnittkäse",
+      "frischkäse": "der Frischkäse",
+      "geräucherter": "geräuchert",
+      "lachs": "der Lachs",
+      "vollmilch": "die Vollmilch",
+      "haferdrink": "der Haferdrink",
+      "laktosefreien": "laktosefrei",
+      "quark": "der Quark",
+      "naturjoghurt": "der Naturjoghurt",
+      "leberwurst": "die Leberwurst",
+      "fleischwurst": "die Fleischwurst",
+      "mett": "das Mett",
+      "kochschinken": "der Kochschinken",
+      "eiweiß": "das Eiweiß",
+      "eigelb": "das Eigelb",
+      "streuselkuchen": "der Streuselkuchen",
+      "käsekuchen": "der Käsekuchen",
+      "matjes": "der Matjes"
+    }
+  },
+  {
+    "id": "de-food-der-falsche-kuemmel",
+    "language": "de",
+    "dict": "german-food",
+    "from": "der Rundkornreis",
+    "to": "der Keks",
+    "title": "Der falsche Kümmel",
+    "titleZh": "买错的孜然",
+    "words": {
+      "die Sojasoße": "酱油，分深色和浅色，接近老抽和生抽（复数 -n）",
+      "das Rapsöl": "菜籽油，味淡，炒中餐很合适（复数 -e）",
+      "das Paprikapulver": "红甜椒粉，分不辣和辣两种（一般不用复数）",
+      "der Kreuzkümmel": "孜然（一般不用复数）",
+      "der Kümmel": "葛缕子，德国人放在酸菜、烤肉、面包里，样子像孜然但味道不同（一般不用复数）",
+      "alkoholfrei": "不含酒精的（啤酒可能仍有极少量）",
+      "die Apfelschorle": "苹果汁兑气泡水，德国最常见的清爽饮料（复数 -n）",
+      "der Kasten": "（装啤酒、水的）塑料箱，整箱买，箱子也收押金；盒子（复数只有元音变音）",
+      "der Sprudel": "气泡水，带气矿泉水（复数同形；南德说法）",
+      "die Glasnudeln": "粉丝（只用复数）",
+      "der Reisessig": "米醋，味道淡，凉拌、做寿司用（一般不用复数）",
+      "das Sesamöl": "芝麻油，深色的是香油，出锅前滴几滴（复数 -e）",
+      "der Honig": "蜂蜜（复数 -e）",
+      "die Prise": "（盐、糖等的）一小撮（复数 -n）",
+      "brauner Zucker": "黄糖，红糖的近似替代，味道较淡",
+      "gemahlen": "磨成粉的",
+      "der Szechuanpfeffer": "花椒，亚洲超市最便宜（无复数）",
+      "das Sauerkraut": "德国酸菜，用圆白菜丝发酵，可代替东北酸菜（无复数）",
+      "der Senf": "芥末酱，黄色，不像绿芥末那么冲，配香肠（复数 -e）",
+      "das Weizenbier": "小麦啤酒，浑浊、有果香，用高杯喝（复数 -e）",
+      "die Petersilie": "欧芹，西餐最常用的香草，看着像香菜，不是一回事（一般不用复数）",
+      "der Koriander": "香菜，盆栽或小把卖；（香料）芫荽籽（无复数）",
+      "der Keks": "饼干（复数 -e）",
+      "der Schnaps": "烈酒，如水果蒸馏酒，常饭后喝一小杯（复数 -e，元音变音）"
+    },
+    "text": [
+      [
+        {
+          "en": "Am Samstag will Ming für seine Nachbarn Lammspieße grillen.",
+          "zh": "星期六，小明想给邻居们烤羊肉串。"
+        },
+        {
+          "en": "Das Rezept seiner Oma ist einfach: Sojasoße, Rapsöl, Paprikapulver und viel Kreuzkümmel.",
+          "zh": "奶奶的做法很简单：酱油、菜籽油、红椒粉，再加很多孜然。"
+        },
+        {
+          "en": "Im Supermarkt findet er aber nur \"Kümmel\" und denkt, das ist dasselbe.",
+          "zh": "可他在超市只找到“葛缕子”，还以为是同一种东西。"
+        },
+        {
+          "en": "Außerdem kauft er alkoholfreies Bier, Apfelschorle und einen Kasten Sprudel.",
+          "zh": "他还买了无酒精啤酒、苹果汁气泡水和一箱气泡水。"
+        }
+      ],
+      [
+        {
+          "en": "Zu Hause macht er einen Salat aus Glasnudeln mit Reisessig, Sesamöl und Honig.",
+          "zh": "回到家，他用米醋、香油和蜂蜜拌了个粉丝沙拉。"
+        },
+        {
+          "en": "Ins Fleisch kommen eine Prise brauner Zucker, gemahlener Szechuanpfeffer und viel Kümmel.",
+          "zh": "肉里放了一小撮黄糖、花椒粉和很多葛缕子。"
+        },
+        {
+          "en": "Bald riecht der ganze Hof nach Sauerkraut.",
+          "zh": "不久，整个院子都是德国酸菜的味道。"
+        },
+        {
+          "en": "Ming probiert, erschrickt und will schon Pizza bestellen.",
+          "zh": "小明尝了一口，吓了一跳，都想订披萨了。"
+        }
+      ],
+      [
+        {
+          "en": "Doch Frau Huber nimmt gerade den dritten Spieß.",
+          "zh": "可是胡贝尔太太正在拿第三串。"
+        },
+        {
+          "en": "\"Das schmeckt ja wie bei meiner Mutter in Bayern!\", ruft sie.",
+          "zh": "“这味道就像我妈妈在巴伐利亚做的一样！”她喊道。"
+        },
+        {
+          "en": "Ihr Mann holt Senf und Weizenbier und ist auch zufrieden.",
+          "zh": "她丈夫拿来芥末酱和小麦啤酒，也很满意。"
+        },
+        {
+          "en": "\"Nur die Petersilie ist seltsam\", sagt er und meint den Koriander.",
+          "zh": "“就是这欧芹味道怪。”他说，其实他指的是香菜。"
+        }
+      ],
+      [
+        {
+          "en": "Später gibt es Kekse und einen kleinen Schnaps.",
+          "zh": "后来大家又吃了饼干，喝了一小杯烈酒。"
+        },
+        {
+          "en": "\"Das Rezept müssen Sie mir geben!\", sagt Frau Huber.",
+          "zh": "“这个做法您一定要告诉我！”胡贝尔太太说。"
+        },
+        {
+          "en": "\"Gern\", antwortet Ming, \"aber sagen Sie es nicht meiner Oma.\"",
+          "zh": "“好啊，”小明回答，“不过别告诉我奶奶。”"
+        }
+      ]
+    ],
+    "forms": {
+      "sojasoße": "die Sojasoße",
+      "rapsöl": "das Rapsöl",
+      "paprikapulver": "das Paprikapulver",
+      "kreuzkümmel": "der Kreuzkümmel",
+      "kümmel": "der Kümmel",
+      "alkoholfreies": "alkoholfrei",
+      "apfelschorle": "die Apfelschorle",
+      "kasten": "der Kasten",
+      "sprudel": "der Sprudel",
+      "glasnudeln": "die Glasnudeln",
+      "reisessig": "der Reisessig",
+      "sesamöl": "das Sesamöl",
+      "honig": "der Honig",
+      "prise": "die Prise",
+      "brauner": "brauner Zucker",
+      "zucker": "brauner Zucker",
+      "gemahlener": "gemahlen",
+      "szechuanpfeffer": "der Szechuanpfeffer",
+      "sauerkraut": "das Sauerkraut",
+      "senf": "der Senf",
+      "weizenbier": "das Weizenbier",
+      "petersilie": "die Petersilie",
+      "koriander": "der Koriander",
+      "kekse": "der Keks",
+      "schnaps": "der Schnaps"
+    }
+  },
+  {
+    "id": "de-food-hermann-im-kuehlschrank",
+    "language": "de",
+    "dict": "german-food",
+    "from": "der Sauerteig",
+    "to": "der Teelöffel",
+    "title": "Hermann im Kühlschrank",
+    "titleZh": "冰箱里的赫尔曼",
+    "words": {
+      "der Putzlappen": "抹布（复数同形）",
+      "der Schwamm": "海绵（复数 -e，元音变音）",
+      "das Spülmittel": "洗洁精（复数同形）",
+      "der Allzweckreiniger": "多用途清洁剂，擦地、擦台面都行（复数同形）",
+      "die Herdplatte": "灶眼，炉盘，德国多是电的（复数 -n）",
+      "der Backofen": "烤箱（复数只有元音变音）",
+      "der Wasserkocher": "电热水壶（复数同形）",
+      "der Entkalker": "除垢剂，德国水硬，水壶、咖啡机要定期用（复数同形）",
+      "der Reiskocher": "电饭锅（复数同形）",
+      "das Geschirrtuch": "擦餐具的干布（复数 -er，元音变音）",
+      "ungeöffnet": "未开封的",
+      "abgelaufen": "过期的（食品、证件都能说）",
+      "der Müllbeutel": "垃圾袋，买时看多少升（复数同形）",
+      "das Mindesthaltbarkeitsdatum": "最佳赏味期，过了这天不一定坏，看、闻、尝没问题就能吃（复数 -um 变 -en）",
+      "der Deckel": "盖子（复数同形）",
+      "der Teelöffel": "茶匙，小勺；（菜谱量词）一小勺，约 5 毫升（复数同形）",
+      "das Verbrauchsdatum": "最后食用日期，印在鲜肉末、生鱼上，过了就不能再吃（复数 -um 变 -en）",
+      "die Erdnuss": "花生，多是烤过加盐的（复数 -e，元音变音）",
+      "haltbar": "能保存的；耐用的",
+      "tiefgekühlt": "速冻的，深度冷冻的",
+      "die Folie": "塑料膜，包装膜（复数 -n）",
+      "der Sauerteig": "酸面种，老面，让面包发酵、带酸味（复数 -e）",
+      "vegan": "纯素的，不含肉、蛋、奶、蜂蜜",
+      "der Konservierungsstoff": "防腐剂（复数 -e）"
+    },
+    "text": [
+      [
+        {
+          "en": "Morgen kommen Qiangs Eltern, also putzt er die Küche der WG.",
+          "zh": "明天小强的父母要来，所以他在打扫合租房的厨房。"
+        },
+        {
+          "en": "Mit Putzlappen, Schwamm, Spülmittel und Allzweckreiniger macht er Herdplatten und Backofen sauber.",
+          "zh": "他用抹布、海绵、洗洁精和多用途清洁剂把灶眼和烤箱擦干净。"
+        },
+        {
+          "en": "In den Wasserkocher kommt Entkalker, und den Reiskocher poliert er mit einem Geschirrtuch.",
+          "zh": "电热水壶里放了除垢剂，电饭锅他用干布擦得发亮。"
+        }
+      ],
+      [
+        {
+          "en": "Im Kühlschrank steht ein ungeöffneter Joghurt.",
+          "zh": "冰箱里有一盒没开封的酸奶。"
+        },
+        {
+          "en": "\"Seit drei Tagen abgelaufen!\", ruft Qiang und holt einen Müllbeutel.",
+          "zh": "“过期三天了！”小强喊着，拿来一个垃圾袋。"
+        },
+        {
+          "en": "\"Halt, das ist nur das Mindesthaltbarkeitsdatum\", sagt sein Mitbewohner Lukas.",
+          "zh": "“等等，那只是最佳赏味期。”室友卢卡斯说。"
+        },
+        {
+          "en": "Er öffnet den Deckel, riecht, nimmt einen Teelöffel und isst alles auf.",
+          "zh": "他打开盖子闻了闻，拿起小勺，全吃光了。"
+        },
+        {
+          "en": "\"Beim Hackfleisch ist es anders, da steht ein Verbrauchsdatum.\"",
+          "zh": "“肉末就不一样了，上面写的是最后食用日期。”"
+        },
+        {
+          "en": "Die Erdnüsse sind noch lange haltbar, das tiefgekühlte Gemüse auch.",
+          "zh": "花生还能放很久，速冻蔬菜也一样。"
+        }
+      ],
+      [
+        {
+          "en": "Ganz hinten entdeckt Qiang ein Glas unter einer Folie.",
+          "zh": "在最里面，小强发现一个蒙着塑料膜的玻璃罐。"
+        },
+        {
+          "en": "Darin ist etwas Graues mit Blasen.",
+          "zh": "里面有一团灰色的东西，还冒着泡。"
+        },
+        {
+          "en": "\"Nicht wegwerfen!\", schreit Lukas, \"das ist Hermann, mein Sauerteig!\"",
+          "zh": "“别扔！”卢卡斯大叫，“这是赫尔曼，我的酸面种！”"
+        },
+        {
+          "en": "\"Er ist vegan, ohne Konservierungsstoffe und älter als unsere Freundschaft.\"",
+          "zh": "“它是纯素的，没有防腐剂，年纪比我们的友谊还大。”"
+        }
+      ],
+      [
+        {
+          "en": "Am nächsten Tag loben die Eltern das frische Brot.",
+          "zh": "第二天，父母夸面包新鲜好吃。"
+        },
+        {
+          "en": "\"Das ist von Hermann\", sagt Qiang, und seine Mutter fragt: \"Kommt er auch zum Essen?\"",
+          "zh": "“这是赫尔曼的功劳。”小强说，妈妈问：“他也来吃饭吗？”"
+        }
+      ]
+    ],
+    "forms": {
+      "putzlappen": "der Putzlappen",
+      "schwamm": "der Schwamm",
+      "spülmittel": "das Spülmittel",
+      "allzweckreiniger": "der Allzweckreiniger",
+      "herdplatten": "die Herdplatte",
+      "backofen": "der Backofen",
+      "wasserkocher": "der Wasserkocher",
+      "entkalker": "der Entkalker",
+      "reiskocher": "der Reiskocher",
+      "geschirrtuch": "das Geschirrtuch",
+      "ungeöffneter": "ungeöffnet",
+      "abgelaufen": "abgelaufen",
+      "müllbeutel": "der Müllbeutel",
+      "mindesthaltbarkeitsdatum": "das Mindesthaltbarkeitsdatum",
+      "deckel": "der Deckel",
+      "teelöffel": "der Teelöffel",
+      "verbrauchsdatum": "das Verbrauchsdatum",
+      "erdnüsse": "die Erdnuss",
+      "haltbar": "haltbar",
+      "tiefgekühlte": "tiefgekühlt",
+      "folie": "die Folie",
+      "sauerteig": "der Sauerteig",
+      "vegan": "vegan",
+      "konservierungsstoffe": "der Konservierungsstoff"
+    }
+  },
+  {
+    "id": "de-food-wer-zahlt",
+    "language": "de",
+    "dict": "german-food",
+    "from": "schälen",
+    "to": "der Vegetarier",
+    "title": "Wer zahlt?",
+    "titleZh": "谁来付钱？",
+    "words": {
+      "die Bedienung": "服务员，服务；（机器的）操作（复数 -en）",
+      "das Besteck": "（一套）刀叉勺（复数 -e）",
+      "die Getränkekarte": "酒水单（复数 -n）",
+      "die Empfehlung": "推荐，建议（复数 -en）",
+      "die Spezialität": "特色菜，特产（复数 -en）",
+      "die Schweinshaxe": "巴伐利亚烤猪肘，皮脆，份量大（复数 -n）",
+      "knusprig": "脆的，外皮酥脆的",
+      "zart": "（肉）嫩的；娇嫩的，轻柔的",
+      "saftig": "多汁的；（价格、罚款）高得离谱的",
+      "der Vegetarier": "吃素的人，多数仍吃蛋和奶（复数同形；女性 -in）",
+      "hausgemacht": "自家做的，本店手工的",
+      "die Spätzle": "施瓦本鸡蛋面疙瘩，配肉汁或奶酪（复数形式）",
+      "die Vorspeise": "前菜，开胃菜（复数 -n）",
+      "der Kartoffelpuffer": "土豆丝煎饼，配苹果泥（复数同形；莱茵地区叫 Reibekuchen）",
+      "das Hauptgericht": "主菜（复数 -e）",
+      "die Beilage": "配菜，如土豆、米饭、蔬菜；（报纸）附页（复数 -n）",
+      "der Knödel": "（德国南部、奥地利的）团子（复数同形）",
+      "Guten Appetit": "祝好胃口，慢用（开吃前大家互相说）",
+      "der Nachtisch": "饭后甜点（复数 -e）",
+      "der Kaiserschmarrn": "奥地利的撕碎松饼，撒糖粉，配李子酱，能当主食（复数同形）",
+      "getrennt zahlen": "各付各的，AA 制，在德国很平常",
+      "zusammen zahlen": "一起结账，一个人付全部",
+      "das Trinkgeld": "小费（复数 -er）",
+      "zum Mitnehmen": "（食物）打包带走，外带"
+    },
+    "text": [
+      [
+        {
+          "en": "Hao ist beruflich in München und geht mit seinem Kollegen Stefan essen.",
+          "zh": "小浩到慕尼黑出差，和同事斯特凡去吃饭。"
+        },
+        {
+          "en": "Die Bedienung bringt Besteck und die Getränkekarte.",
+          "zh": "服务员拿来了刀叉和酒水单。"
+        },
+        {
+          "en": "\"Meine Empfehlung ist unsere Spezialität, die Schweinshaxe: außen knusprig, innen zart und saftig.\"",
+          "zh": "“我推荐我们的特色菜烤猪肘：外面脆，里面又嫩又多汁。”"
+        },
+        {
+          "en": "Stefan ist Vegetarier und nimmt hausgemachte Spätzle mit Käse.",
+          "zh": "斯特凡吃素，点了自家做的奶酪面疙瘩。"
+        }
+      ],
+      [
+        {
+          "en": "Als Vorspeise teilen sie einen Kartoffelpuffer, dann kommt das Hauptgericht.",
+          "zh": "前菜他们分吃了一个土豆饼，然后主菜来了。"
+        },
+        {
+          "en": "Die Haxe ist riesig, und als Beilage gibt es zwei Knödel.",
+          "zh": "猪肘大得吓人，配菜是两个团子。"
+        },
+        {
+          "en": "\"Ist das für den ganzen Tisch?\", fragt Hao erschrocken.",
+          "zh": "“这是给全桌人吃的吗？”小浩吃惊地问。"
+        },
+        {
+          "en": "\"Guten Appetit!\", sagt Stefan und lacht.",
+          "zh": "斯特凡笑着说：“慢用！”"
+        },
+        {
+          "en": "Den Nachtisch, einen Kaiserschmarrn, schafft später nur noch Stefan.",
+          "zh": "后来的甜点是撕碎松饼，只有斯特凡还吃得下。"
+        }
+      ],
+      [
+        {
+          "en": "Hao weiß, dass Kollegen in Deutschland oft getrennt zahlen.",
+          "zh": "小浩知道，在德国同事之间常常各付各的。"
+        },
+        {
+          "en": "Trotzdem will er Stefan einladen, sagt \"Toilette\" und geht heimlich zur Kasse.",
+          "zh": "但他还是想请斯特凡，就说去“洗手间”，悄悄走到收银台。"
+        },
+        {
+          "en": "\"Zusammen zahlen, bitte!\", flüstert er.",
+          "zh": "“一起结，谢谢！”他小声说。"
+        },
+        {
+          "en": "\"Ihr Kollege hat schon bezahlt, sogar mit Trinkgeld\", antwortet die Bedienung.",
+          "zh": "“您的同事已经付过了，连小费都给了。”服务员回答。"
+        }
+      ],
+      [
+        {
+          "en": "Hao bekommt den Rest der Haxe zum Mitnehmen und fragt Stefan: \"Wann denn?\"",
+          "zh": "小浩拿到打包好的剩猪肘，问斯特凡：“什么时候付的？”"
+        },
+        {
+          "en": "\"Als ich auf der Toilette war\", sagt Stefan, \"das habe ich in Shanghai gelernt.\"",
+          "zh": "“我去洗手间的时候，”斯特凡说，“这招我是在上海学的。”"
+        }
+      ]
+    ],
+    "forms": {
+      "bedienung": "die Bedienung",
+      "besteck": "das Besteck",
+      "getränkekarte": "die Getränkekarte",
+      "empfehlung": "die Empfehlung",
+      "spezialität": "die Spezialität",
+      "schweinshaxe": "die Schweinshaxe",
+      "knusprig": "knusprig",
+      "zart": "zart",
+      "saftig": "saftig",
+      "vegetarier": "der Vegetarier",
+      "hausgemachte": "hausgemacht",
+      "spätzle": "die Spätzle",
+      "vorspeise": "die Vorspeise",
+      "kartoffelpuffer": "der Kartoffelpuffer",
+      "hauptgericht": "das Hauptgericht",
+      "beilage": "die Beilage",
+      "knödel": "der Knödel",
+      "guten": "Guten Appetit",
+      "appetit": "Guten Appetit",
+      "nachtisch": "der Nachtisch",
+      "kaiserschmarrn": "der Kaiserschmarrn",
+      "getrennt": "getrennt zahlen",
+      "zusammen": "zusammen zahlen",
+      "trinkgeld": "das Trinkgeld",
+      "mitnehmen": "zum Mitnehmen"
+    }
+  }
+]
