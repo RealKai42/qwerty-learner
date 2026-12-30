@@ -296,6 +296,21 @@ export class SentenceTyper implements LineTyper {
     return word.mistakeCount >= MISTAKES_TO_HINT ? 1 : 0
   }
 
+  /** The key for the keyboard under the sentence, a capital with Shift. Nothing when it would give a hidden letter away. */
+  get nextKey(): string | undefined {
+    const { word } = this
+    if (this.isDone || this.isClearing(word)) return undefined
+    const { characters, open, keysToPass } = word
+    // The rest of a wrong syllable belongs to the place before.
+    const from = keysToPass > 0 ? word.position - 1 : word.position
+    if (keysToPass === 0 && this.isComplete(word)) return ' '
+    const place = characters.findIndex((other, index) => index >= from && isLetter(other))
+    if (place < 0 || (this.isHidden(word) && place - word.start >= this.getShownLength(word))) return undefined
+    const letters = splitLetter(characters[place])
+    const next = letters[keysToPass > 0 ? letters.length - keysToPass : open.typed.length]
+    return keyOfHangul(next) ?? toKey(next).toLowerCase()
+  }
+
   /** Hides more words in the sentences after the current one. */
   addBlanks(line: number, blanks: string[]) {
     this.words.forEach((word) => {

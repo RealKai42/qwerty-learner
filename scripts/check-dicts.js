@@ -685,6 +685,8 @@ Object.keys(articleNames.articleWords).forEach((id) => {
 // The texts for the chapters. The practice records tell a sentence by its number, so a text with other lines needs a new id.
 const chapterTextIds = new Set()
 readTexts().forEach(({ id, title, titleZh, words, text, ...rest }) => {
+  // A text in another language is checked with the dictionary that it is for.
+  if (rest.language) return
   const report = (problem) => errors.push(`chapter text ${id}: ${problem}`)
   if (!/^[a-z0-9-]+$/.test(id ?? '')) report('has an id that cannot be in an address')
   if (chapterTextIds.has(id)) report('has the id of another one')
@@ -705,7 +707,12 @@ readTexts().forEach(({ id, title, titleZh, words, text, ...rest }) => {
 // A chapter whose words have moved can lose its text. It then needs another one, or the text can go.
 const cet4 = entries.find(({ id }) => id === 'cet4')
 const cet4Chapters = listChapters(cet4, readWords(cet4.url))
-const withText = Object.keys(matchTexts(readTexts(), cet4Chapters)).length
+const withText = Object.keys(
+  matchTexts(
+    readTexts().filter(({ language }) => !language),
+    cet4Chapters,
+  ),
+).length
 const textCount = readJson(`${FOLDER}/cet4.json`).length
 if (withText < textCount) errors.push(`chapter texts: cet4 has ${textCount} texts, but only ${withText} chapters find one`)
 

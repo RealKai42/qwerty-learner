@@ -155,7 +155,7 @@ const LONG_SENTENCE = 12
  * chapter has none, and is as any other article.
  */
 export function pickBlanks(text: string, missed: string[], chapterWords?: string[]): string[] {
-  const words = text.split(' ').map((word) => word.replace(/^[^a-z]+|[^a-z]+$/gi, ''))
+  const words = text.split(' ').map((word) => word.replace(/^[^\p{L}]+|[^\p{L}]+$/gu, ''))
   if (chapterWords?.length)
     return words.map((word) => word.toLowerCase()).filter((word) => chapterWords.includes(word) || missed.includes(word))
   const count = words.length > LONG_SENTENCE ? 2 : 1

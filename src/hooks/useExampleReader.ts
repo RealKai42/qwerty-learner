@@ -1,7 +1,7 @@
 import { useStableCallback } from './useStableCallback'
 import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
 import { pronunciationConfigAtom } from '@/store'
-import { readText, setIsWordChosen, stopReading, unloadSounds } from '@/utils/sentenceVoice'
+import { readText, setIsWordChosen, setVoiceLanguage, stopReading, unloadSounds } from '@/utils/sentenceVoice'
 import { unlockWordSounds } from '@/utils/wordSounds'
 import { useAtomValue } from 'jotai'
 import type { RefObject } from 'react'
@@ -32,6 +32,7 @@ export function useExampleReader(text: string | undefined, wordRef: RefObject<Wo
   useEffect(() => {
     // That choice is for the typing of sentences. Here, a sentence is always read as a whole.
     setIsWordChosen(false)
+    setVoiceLanguage('en')
     unlockWordSounds()
     return stopReading
   }, [])

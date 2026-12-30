@@ -14,6 +14,7 @@ export type ChapterText = {
   /** The words of the chapter that it has, in small letters. */
   words: string[]
 }
+type ChapterTextFile = { text: { en: string; zh: string }[][] } & Pick<NonNullable<LibraryArticle['chapterText']>, 'language' | 'forms'>
 /** The chapters of a dictionary that have a text, by their index. */
 type ChapterTexts = { [chapter: string]: ChapterText | undefined }
 
@@ -61,8 +62,8 @@ export function useChapterText(dict: string, chapter: number): (ChapterText & { 
 export async function fetchChapterText(id: string) {
   const parsed = parseArticleId(id)
   if (!parsed) return undefined
-  const [{ title, titleZh, text }, chapters] = await Promise.all([
-    fetchJson<{ title: string; titleZh: string; text: { en: string; zh: string }[][] }>(getUrl('text', parsed.text)),
+  const [{ title, titleZh, text, language, forms }, chapters] = await Promise.all([
+    fetchJson<Pick<LibraryArticle, 'title' | 'titleZh'> & ChapterTextFile>(getUrl('text', parsed.text)),
     CHAPTER_TEXTS.dicts.includes(parsed.dict) ? fetchTexts(getUrl('dict', parsed.dict)) : undefined,
   ])
   const current = chapters?.[parsed.chapter]
@@ -77,7 +78,13 @@ export async function fetchChapterText(id: string) {
     source: '',
     lineCount: text.flat().length,
     wordCount: 0,
-    chapterText: { dict: parsed.dict, chapter: parsed.chapter, words: current?.id === parsed.text ? current.words : [] },
+    chapterText: {
+      dict: parsed.dict,
+      chapter: parsed.chapter,
+      words: current?.id === parsed.text ? current.words : [],
+      language,
+      forms,
+    },
   }
   return { library, paragraphs: text }
 }
