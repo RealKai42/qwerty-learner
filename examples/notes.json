@@ -660048,5 +660048,575 @@
   },
   "slack off": {
     "none": "直观短语"
+  },
+  "expecting": {
+    "c": [
+      [
+        "expecting a baby",
+        "怀孕了"
+      ],
+      [
+        "expecting twins",
+        "怀着双胞胎"
+      ]
+    ],
+    "k": "use",
+    "m": "比 pregnant 委婉；本义是“期待”"
+  },
+  "morning sickness": {
+    "k": "use",
+    "m": "虽叫 morning，其实一整天都可能有"
+  },
+  "baby bump": {
+    "k": "use",
+    "m": "bump 本义是“隆起、肿块”"
+  },
+  "maternity clothes": {
+    "none": "直观短语"
+  },
+  "go into labor": {
+    "k": "spell",
+    "m": "美式 labor，英式 labour"
+  },
+  "C-section": {
+    "c": [
+      [
+        "have a C-section",
+        "做剖宫产"
+      ],
+      [
+        "born by C-section",
+        "剖宫产出生"
+      ]
+    ],
+    "k": "use",
+    "m": "Caesarean section 的缩写"
+  },
+  "natural birth": {
+    "k": "use",
+    "m": "有时专指不打无痛针的分娩"
+  },
+  "delivery room": {
+    "none": "直观短语"
+  },
+  "baby shower": {
+    "k": "use",
+    "m": "shower 在这里指“送礼的聚会”"
+  },
+  "breastfeed": {
+    "c": [
+      [
+        "breastfeed a baby",
+        "给宝宝喂母乳"
+      ],
+      [
+        "stop breastfeeding",
+        "停止母乳喂养"
+      ]
+    ],
+    "k": "spell",
+    "m": "过去式和过去分词都是 breastfed"
+  },
+  "breast milk": {
+    "none": "直观短语"
+  },
+  "breast pump": {
+    "none": "直观短语"
+  },
+  "baby bottle": {
+    "none": "直观短语"
+  },
+  "bottle warmer": {
+    "none": "直观短语"
+  },
+  "burp cloth": {
+    "none": "直观短语"
+  },
+  "spit up": {
+    "k": "diff",
+    "m": "spit up 吐奶，throw up 呕吐"
+  },
+  "solid food": {
+    "k": "use",
+    "m": "常说 start solids（开始吃辅食）"
+  },
+  "baby food": {
+    "none": "直观短语"
+  },
+  "rice cereal": {
+    "none": "直观短语"
+  },
+  "finger food": {
+    "k": "use",
+    "m": "也指聚会上用手拿着吃的小点心"
+  },
+  "high chair": {
+    "none": "直观短语"
+  },
+  "bib": {
+    "c": [
+      [
+        "a baby bib",
+        "婴儿围嘴"
+      ],
+      [
+        "put on a bib",
+        "戴上围嘴"
+      ]
+    ]
+  },
+  "sippy cup": {
+    "k": "split",
+    "m": "sip 是“小口喝”"
+  },
+  "spoon-feed": {
+    "c": [
+      [
+        "spoon-feed a baby",
+        "用勺子喂宝宝"
+      ],
+      [
+        "spoon-feed students",
+        "对学生填鸭"
+      ]
+    ],
+    "k": "use",
+    "m": "也比喻“包办、填鸭式地教”"
+  },
+  "picky eater": {
+    "none": "直观短语"
+  },
+  "disposable diaper": {
+    "none": "直观短语"
+  },
+  "cloth diaper": {
+    "none": "直观短语"
+  },
+  "change a diaper": {
+    "none": "直观短语"
+  },
+  "changing table": {
+    "none": "直观短语"
+  },
+  "diaper bag": {
+    "none": "直观短语"
+  },
+  "diaper rash": {
+    "none": "直观短语"
+  },
+  "baby wipes": {
+    "k": "use",
+    "m": "一张说 a baby wipe"
+  },
+  "onesie": {
+    "c": [
+      [
+        "a baby onesie",
+        "婴儿连体衣"
+      ],
+      [
+        "a cotton onesie",
+        "纯棉连体衣"
+      ]
+    ],
+    "k": "split",
+    "m": "one（一）+ -sie：一件式的衣服"
+  },
+  "swaddle": {
+    "c": [
+      [
+        "swaddle a baby",
+        "包裹宝宝"
+      ],
+      [
+        "a cotton swaddle",
+        "纯棉襁褓"
+      ]
+    ],
+    "k": "use",
+    "m": "名词也指包宝宝用的布"
+  },
+  "baby lotion": {
+    "none": "直观短语"
+  },
+  "baby shampoo": {
+    "none": "直观短语"
+  },
+  "potty": {
+    "c": [
+      [
+        "go potty",
+        "上厕所（儿语）"
+      ],
+      [
+        "a plastic potty",
+        "塑料便盆"
+      ]
+    ],
+    "k": "use",
+    "m": "多用于跟小孩子说话"
+  },
+  "potty training": {
+    "k": "use",
+    "m": "英式也说 toilet training"
+  },
+  "wet the bed": {
+    "k": "use",
+    "m": "过去式常用 wet，也有人说 wetted"
+  },
+  "hand-me-down": {
+    "c": [
+      [
+        "hand-me-down clothes",
+        "别人穿过的旧衣服"
+      ],
+      [
+        "wear hand-me-downs",
+        "穿旧衣服"
+      ]
+    ],
+    "k": "split",
+    "m": "hand down 是“传下来”"
+  },
+  "playpen": {
+    "c": [
+      [
+        "a baby playpen",
+        "婴儿围栏"
+      ],
+      [
+        "sit in a playpen",
+        "坐在围栏里"
+      ]
+    ],
+    "k": "split",
+    "m": "play（玩）+ pen（围栏）"
+  },
+  "baby monitor": {
+    "none": "直观短语"
+  },
+  "night light": {
+    "none": "直观短语"
+  },
+  "bedtime story": {
+    "none": "直观短语"
+  },
+  "nap time": {
+    "none": "直观短语"
+  },
+  "sleep through the night": {
+    "none": "直观短语"
+  },
+  "pacifier": {
+    "c": [
+      [
+        "a baby pacifier",
+        "婴儿安抚奶嘴"
+      ],
+      [
+        "suck on a pacifier",
+        "吮安抚奶嘴"
+      ]
+    ],
+    "k": "split",
+    "m": "pacify（使平静）+ -er"
+  },
+  "stuffed animal": {
+    "none": "直观短语"
+  },
+  "throw a tantrum": {
+    "k": "use",
+    "m": "也说 have a tantrum"
+  },
+  "baby carrier": {
+    "none": "直观短语"
+  },
+  "baby sling": {
+    "none": "直观短语"
+  },
+  "car seat": {
+    "none": "直观短语"
+  },
+  "booster seat": {
+    "none": "直观短语"
+  },
+  "childproof": {
+    "c": [
+      [
+        "a childproof lock",
+        "儿童安全锁"
+      ],
+      [
+        "childproof the house",
+        "给家里做防护"
+      ]
+    ],
+    "k": "split",
+    "m": "child（孩子）+ -proof（防……的）"
+  },
+  "baby gate": {
+    "none": "直观短语"
+  },
+  "outlet cover": {
+    "none": "直观短语"
+  },
+  "corner guard": {
+    "none": "直观短语"
+  },
+  "jungle gym": {
+    "none": "直观短语"
+  },
+  "monkey bars": {
+    "none": "直观短语"
+  },
+  "balance bike": {
+    "none": "直观短语"
+  },
+  "training wheels": {
+    "none": "直观短语"
+  },
+  "knee pads": {
+    "none": "直观短语"
+  },
+  "twins": {
+    "c": [
+      [
+        "identical twins",
+        "同卵双胞胎"
+      ],
+      [
+        "a pair of twins",
+        "一对双胞胎"
+      ]
+    ],
+    "k": "use",
+    "m": "其中一个说 a twin"
+  },
+  "baby talk": {
+    "none": "直观短语"
+  },
+  "first steps": {
+    "none": "直观短语"
+  },
+  "baby tooth": {
+    "k": "use",
+    "m": "复数 baby teeth，也叫 milk tooth"
+  },
+  "tooth fairy": {
+    "k": "use",
+    "m": "西方传说，把掉的牙换成零钱"
+  },
+  "growth spurt": {
+    "none": "直观短语"
+  },
+  "gross motor skills": {
+    "k": "diff",
+    "m": "gross 大肌肉动作，fine 精细动作"
+  },
+  "fine motor skills": {
+    "k": "diff",
+    "m": "fine 精细动作，gross 大肌肉动作"
+  },
+  "clingy": {
+    "c": [
+      [
+        "a clingy child",
+        "黏人的孩子"
+      ],
+      [
+        "feel clingy",
+        "想黏着人"
+      ]
+    ],
+    "k": "split",
+    "m": "cling（紧抓不放）+ -y"
+  },
+  "well-behaved": {
+    "c": [
+      [
+        "a well-behaved child",
+        "乖孩子"
+      ],
+      [
+        "polite and well-behaved",
+        "懂礼貌又听话"
+      ]
+    ],
+    "k": "diff",
+    "m": "反义 badly behaved 不听话的"
+  },
+  "ear infection": {
+    "none": "直观短语"
+  },
+  "hand, foot, and mouth disease": {
+    "k": "use",
+    "m": "常缩写为 HFMD"
+  },
+  "head lice": {
+    "k": "use",
+    "m": "lice 是复数，单数是 louse"
+  },
+  "toy chest": {
+    "k": "use",
+    "m": "chest 在这里是“箱子”"
+  },
+  "building blocks": {
+    "none": "直观短语"
+  },
+  "dollhouse": {
+    "c": [
+      [
+        "a wooden dollhouse",
+        "木制娃娃屋"
+      ],
+      [
+        "play with a dollhouse",
+        "玩娃娃屋"
+      ]
+    ],
+    "k": "split",
+    "m": "doll（娃娃）+ house（房子）"
+  },
+  "action figure": {
+    "none": "直观短语"
+  },
+  "remote-control car": {
+    "none": "直观短语"
+  },
+  "play dough": {
+    "k": "use",
+    "m": "来自商标 Play-Doh"
+  },
+  "coloring book": {
+    "k": "spell",
+    "m": "美式 coloring，英式 colouring"
+  },
+  "picture book": {
+    "none": "直观短语"
+  },
+  "pop-up book": {
+    "none": "直观短语"
+  },
+  "finger painting": {
+    "none": "直观短语"
+  },
+  "paper airplane": {
+    "k": "spell",
+    "m": "美式 airplane，英式 aeroplane"
+  },
+  "water gun": {
+    "none": "直观短语"
+  },
+  "peekaboo": {
+    "c": [
+      [
+        "play peekaboo",
+        "玩躲猫猫"
+      ],
+      [
+        "a game of peekaboo",
+        "一场躲猫猫"
+      ]
+    ],
+    "k": "use",
+    "m": "露出脸时会喊 Peekaboo!"
+  },
+  "hopscotch": {
+    "c": [
+      [
+        "play hopscotch",
+        "玩跳房子"
+      ],
+      [
+        "a hopscotch grid",
+        "跳房子的格子"
+      ]
+    ],
+    "k": "split",
+    "m": "hop（单脚跳）+ scotch（划线）"
+  },
+  "pretend play": {
+    "none": "直观短语"
+  },
+  "piggyback ride": {
+    "k": "use",
+    "m": "常说 give sb a piggyback ride"
+  },
+  "circle time": {
+    "none": "直观短语"
+  },
+  "snack time": {
+    "none": "直观短语"
+  },
+  "show-and-tell": {
+    "c": [
+      [
+        "bring to show-and-tell",
+        "带去课堂展示"
+      ],
+      [
+        "show-and-tell day",
+        "展示讲述日"
+      ]
+    ]
+  },
+  "cubby": {
+    "c": [
+      [
+        "a shoe cubby",
+        "鞋格"
+      ],
+      [
+        "in your cubby",
+        "在你的储物格里"
+      ]
+    ]
+  },
+  "name tag": {
+    "none": "直观短语"
+  },
+  "school bus": {
+    "none": "直观短语"
+  },
+  "permission slip": {
+    "none": "直观短语"
+  },
+  "parent-teacher conference": {
+    "k": "use",
+    "m": "英式说 parents' evening"
+  },
+  "set limits": {
+    "none": "直观短语"
+  },
+  "sticker chart": {
+    "none": "直观短语"
+  },
+  "quality time": {
+    "k": "use",
+    "m": "指全心投入的陪伴，重质不重量"
+  },
+  "stay-at-home mom": {
+    "k": "use",
+    "m": "全职爸爸是 stay-at-home dad"
+  },
+  "working mom": {
+    "none": "直观短语"
+  },
+  "single parent": {
+    "none": "直观短语"
+  },
+  "kid-friendly": {
+    "c": [
+      [
+        "a kid-friendly menu",
+        "儿童友好菜单"
+      ],
+      [
+        "kid-friendly movies",
+        "适合孩子看的电影"
+      ]
+    ],
+    "k": "split",
+    "m": "-friendly 表示“对……友好的”"
   }
 }

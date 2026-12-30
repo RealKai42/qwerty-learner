@@ -1066,6 +1066,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'home-daily-life',
           'study-abroad-campus-life',
           'health-clinic-fitness',
+          'parenting-childcare',
           'job-interview-career',
           'office-daily-english',
           'sports-outdoor-gaming-english',

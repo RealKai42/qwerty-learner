@@ -5790,6 +5790,16 @@
         "zh": "独自抚养三个孩子并不容易。",
         "k": "diff",
         "m": "指养育成人；另有“提出话题”义。grow up 是自己长大"
+      },
+      {
+        "for": [
+          "抚养，养大；提出"
+        ],
+        "en": "She brought up four children on her own.",
+        "zh": "她一个人养大了四个孩子。",
+        "form": "brought up",
+        "k": "diff",
+        "m": "bring up 抚养别人；grow up 自己长大"
       }
     ]
   },
@@ -12260,6 +12270,15 @@
         "zh": "爷爷晚饭后常常在电视机前打起瞌睡来。",
         "k": "diff",
         "m": "drop off 不觉打盹；fall asleep 入睡"
+      },
+      {
+        "for": [
+          "送到（某地），送去"
+        ],
+        "en": "I drop off my son at school at eight.",
+        "zh": "我八点送儿子到学校。",
+        "k": "use",
+        "m": "接孩子是 pick up"
       }
     ]
   },
@@ -12352,7 +12371,18 @@
   },
   "due date": {
     "en": "Please submit your report before the due date.",
-    "zh": "请在截止日期前提交报告。"
+    "zh": "请在截止日期前提交报告。",
+    "other": [
+      {
+        "for": [
+          "预产期；截止日期"
+        ],
+        "en": "Her due date is March 5.",
+        "zh": "她的预产期是三月五日。",
+        "k": "use",
+        "m": "工作中还指“截止日期”"
+      }
+    ]
   },
   "due diligence": {
     "en": "The buyer completed due diligence before signing the merger agreement.",
@@ -15531,7 +15561,18 @@
   },
   "get lost": {
     "en": "Take a map with you in case you get lost in the old town.",
-    "zh": "带上地图，以防在老城区迷路。"
+    "zh": "带上地图，以防在老城区迷路。",
+    "other": [
+      {
+        "for": [
+          "走失，迷路"
+        ],
+        "en": "Stay close to me so you don't get lost.",
+        "zh": "跟紧我，别走丢了。",
+        "k": "use",
+        "m": "Get lost! 是“走开”，很不客气"
+      }
+    ]
   },
   "get mad at": {
     "en": "Please don't get mad at me for forgetting your birthday.",
@@ -28510,6 +28551,15 @@
         "zh": "我五点钟去学校接女儿。",
         "k": "diff",
         "m": "pick up接走，drop off送到"
+      },
+      {
+        "for": [
+          "接（人）；捡起"
+        ],
+        "en": "Who is going to pick up the kids today?",
+        "zh": "今天谁去接孩子？",
+        "k": "use",
+        "m": "送孩子是 drop off"
       }
     ]
   },
@@ -34795,6 +34845,15 @@
         "zh": "他不得不熬了一整夜才写完报告。",
         "k": "diff",
         "m": "sit up 熬夜不睡，近 stay up"
+      },
+      {
+        "for": [
+          "坐起来，坐直"
+        ],
+        "en": "Our baby can sit up without help now.",
+        "zh": "我们家宝宝现在不用扶就能坐起来了。",
+        "k": "use",
+        "m": "还可以表示“晚睡、熬夜”"
       }
     ]
   },
@@ -37825,7 +37884,18 @@
   },
   "take turns": {
     "en": "The two nurses take turns looking after the patient at night.",
-    "zh": "两名护士夜里轮流照看病人。"
+    "zh": "两名护士夜里轮流照看病人。",
+    "other": [
+      {
+        "for": [
+          "轮流"
+        ],
+        "en": "Take turns on the swing, please.",
+        "zh": "请轮流荡秋千。",
+        "k": "use",
+        "m": "turn 要用复数"
+      }
+    ]
   },
   "take unpaid leave": {
     "en": "He had to take unpaid leave to care for his sick mother.",
@@ -120897,5 +120967,354 @@
     "en": "He slacks off when the boss is away.",
     "zh": "老板一不在，他就摸鱼。",
     "form": "slacks off"
+  },
+  "morning sickness": {
+    "en": "She had bad morning sickness for the first three months.",
+    "zh": "头三个月，她孕吐得很厉害。"
+  },
+  "baby bump": {
+    "en": "She was five months pregnant and had a small baby bump.",
+    "zh": "她怀孕五个月，已经有一点孕肚了。"
+  },
+  "maternity clothes": {
+    "en": "She started wearing maternity clothes in her fourth month.",
+    "zh": "从第四个月起，她开始穿孕妇装。"
+  },
+  "go into labor": {
+    "en": "She went into labor in the middle of the night.",
+    "zh": "她半夜开始临产。",
+    "form": "went into labor"
+  },
+  "natural birth": {
+    "en": "She hopes to have a natural birth.",
+    "zh": "她希望能顺产。"
+  },
+  "delivery room": {
+    "en": "The father was in the delivery room when the baby was born.",
+    "zh": "孩子出生时，爸爸就在产房里。"
+  },
+  "baby shower": {
+    "en": "Her friends brought gifts to the baby shower.",
+    "zh": "朋友们带着礼物来参加准妈妈派对。"
+  },
+  "breast milk": {
+    "en": "She keeps breast milk in small bags in the freezer.",
+    "zh": "她把母乳装进小袋，放在冷冻室里。"
+  },
+  "breast pump": {
+    "en": "She takes a breast pump to work.",
+    "zh": "她带着吸奶器去上班。"
+  },
+  "baby bottle": {
+    "en": "Wash the baby bottle with hot water.",
+    "zh": "用热水洗奶瓶。"
+  },
+  "bottle warmer": {
+    "en": "The bottle warmer heats the milk in a few minutes.",
+    "zh": "温奶器几分钟就能把奶热好。"
+  },
+  "burp cloth": {
+    "en": "Put a burp cloth on your shoulder before you burp the baby.",
+    "zh": "给宝宝拍嗝前，先在肩上垫一块拍嗝巾。"
+  },
+  "spit up": {
+    "en": "The baby spit up on my shirt again.",
+    "zh": "宝宝又吐奶吐到我衬衫上了。"
+  },
+  "solid food": {
+    "en": "Our baby has just started eating solid food.",
+    "zh": "我们家宝宝刚开始吃辅食。"
+  },
+  "baby food": {
+    "en": "She makes her own baby food from carrots and apples.",
+    "zh": "她用胡萝卜和苹果自己做辅食。"
+  },
+  "rice cereal": {
+    "en": "The baby's first solid food was rice cereal.",
+    "zh": "宝宝吃的第一口辅食是米粉。"
+  },
+  "finger food": {
+    "en": "Soft pieces of banana make a good finger food.",
+    "zh": "软软的香蕉块是很好的手指食物。"
+  },
+  "high chair": {
+    "en": "The baby sits in a high chair to eat with us.",
+    "zh": "宝宝坐在餐椅上和我们一起吃饭。"
+  },
+  "sippy cup": {
+    "en": "He drinks water from a sippy cup.",
+    "zh": "他用学饮杯喝水。"
+  },
+  "picky eater": {
+    "en": "My son is a picky eater. He won't touch vegetables.",
+    "zh": "我儿子很挑食，蔬菜碰都不碰。"
+  },
+  "disposable diaper": {
+    "en": "We use disposable diapers when we travel.",
+    "zh": "出门旅行时，我们用一次性纸尿裤。",
+    "form": "disposable diapers"
+  },
+  "cloth diaper": {
+    "en": "Cloth diapers can be washed and used again.",
+    "zh": "布尿布可以洗了再用。",
+    "form": "cloth diapers"
+  },
+  "change a diaper": {
+    "en": "Dad learned to change a diaper in one day.",
+    "zh": "爸爸一天就学会了换尿布。"
+  },
+  "changing table": {
+    "en": "There is a changing table in the restroom.",
+    "zh": "洗手间里有尿布台。"
+  },
+  "diaper bag": {
+    "en": "Did you put the wipes in the diaper bag?",
+    "zh": "你把湿巾放进妈咪包了吗？"
+  },
+  "diaper rash": {
+    "en": "The baby has a diaper rash and cries when we change her.",
+    "zh": "宝宝得了尿布疹，一换尿布就哭。"
+  },
+  "baby wipes": {
+    "en": "We always carry a pack of baby wipes.",
+    "zh": "我们总是随身带一包婴儿湿巾。"
+  },
+  "baby lotion": {
+    "en": "She puts baby lotion on him after his bath.",
+    "zh": "洗完澡后，她给宝宝抹润肤露。"
+  },
+  "baby shampoo": {
+    "en": "This baby shampoo doesn't sting the eyes.",
+    "zh": "这款婴儿洗发水不刺激眼睛。"
+  },
+  "potty training": {
+    "en": "Potty training took us about a month.",
+    "zh": "如厕训练花了我们大约一个月。"
+  },
+  "wet the bed": {
+    "en": "My son still wets the bed sometimes.",
+    "zh": "我儿子有时候还会尿床。",
+    "form": "wets the bed"
+  },
+  "baby monitor": {
+    "en": "We heard her crying on the baby monitor.",
+    "zh": "我们从婴儿监护器里听到她在哭。"
+  },
+  "night light": {
+    "en": "She can't sleep without her night light.",
+    "zh": "没有小夜灯，她就睡不着。"
+  },
+  "bedtime story": {
+    "en": "Dad reads me a bedtime story every night.",
+    "zh": "爸爸每天晚上给我读睡前故事。"
+  },
+  "nap time": {
+    "en": "Please be quiet. It's nap time.",
+    "zh": "请安静，现在是午睡时间。"
+  },
+  "sleep through the night": {
+    "en": "Our baby finally sleeps through the night.",
+    "zh": "我们家宝宝终于能睡整觉了。",
+    "form": "sleeps through the night"
+  },
+  "stuffed animal": {
+    "en": "She sleeps with three stuffed animals.",
+    "zh": "她抱着三只毛绒玩具睡觉。",
+    "form": "stuffed animals"
+  },
+  "throw a tantrum": {
+    "en": "He threw a tantrum because I didn't buy the toy.",
+    "zh": "我没给他买玩具，他就大哭大闹。",
+    "form": "threw a tantrum"
+  },
+  "baby carrier": {
+    "en": "He walked around the park with the baby in a baby carrier.",
+    "zh": "他用背带背着宝宝在公园里散步。"
+  },
+  "baby sling": {
+    "en": "A baby sling leaves both hands free.",
+    "zh": "用婴儿背巾，两只手都能空出来。"
+  },
+  "car seat": {
+    "en": "Is the baby's car seat fixed tightly?",
+    "zh": "宝宝的安全座椅装牢了吗？"
+  },
+  "booster seat": {
+    "en": "She is five and still uses a booster seat in the car.",
+    "zh": "她五岁了，坐车还要用增高座椅。"
+  },
+  "baby gate": {
+    "en": "We put a baby gate at the top of the stairs.",
+    "zh": "我们在楼梯口装了婴儿安全门栏。"
+  },
+  "outlet cover": {
+    "en": "Put an outlet cover on every socket the baby can reach.",
+    "zh": "宝宝够得着的插座都要装上保护盖。"
+  },
+  "corner guard": {
+    "en": "We put corner guards on the coffee table.",
+    "zh": "我们给茶几装上了防撞角。",
+    "form": "corner guards"
+  },
+  "jungle gym": {
+    "en": "The kids are climbing on the jungle gym.",
+    "zh": "孩子们在攀爬架上爬上爬下。"
+  },
+  "monkey bars": {
+    "en": "He fell off the monkey bars and hurt his arm.",
+    "zh": "他从云梯上掉下来，伤了胳膊。"
+  },
+  "balance bike": {
+    "en": "She learned to ride on a balance bike.",
+    "zh": "她是用平衡车学会骑车的。"
+  },
+  "training wheels": {
+    "en": "He is ready to ride without training wheels.",
+    "zh": "他可以不用辅助轮骑车了。"
+  },
+  "knee pads": {
+    "en": "Put on your knee pads before you skate.",
+    "zh": "滑冰前先戴上护膝。"
+  },
+  "baby talk": {
+    "en": "She uses baby talk with her little brother.",
+    "zh": "她用儿语跟小弟弟说话。"
+  },
+  "first steps": {
+    "en": "He took his first steps at eleven months.",
+    "zh": "他十一个月时迈出了头几步。"
+  },
+  "baby tooth": {
+    "en": "She lost her first baby tooth yesterday.",
+    "zh": "她昨天掉了第一颗乳牙。"
+  },
+  "tooth fairy": {
+    "en": "The tooth fairy left a coin under her pillow.",
+    "zh": "牙仙在她枕头底下放了一枚硬币。"
+  },
+  "growth spurt": {
+    "en": "He is always hungry because he's going through a growth spurt.",
+    "zh": "他正处在猛长期，所以老是饿。"
+  },
+  "gross motor skills": {
+    "en": "Running and jumping help build gross motor skills.",
+    "zh": "跑和跳有助于发展大运动能力。"
+  },
+  "fine motor skills": {
+    "en": "Playing with beads is good for fine motor skills.",
+    "zh": "玩珠子有助于锻炼精细动作能力。"
+  },
+  "ear infection": {
+    "en": "The baby had an ear infection and couldn't sleep.",
+    "zh": "宝宝耳朵发炎，睡不着觉。"
+  },
+  "hand, foot, and mouth disease": {
+    "en": "Two children in her class have hand, foot, and mouth disease.",
+    "zh": "她班上有两个孩子得了手足口病。"
+  },
+  "head lice": {
+    "en": "The school told parents to check for head lice.",
+    "zh": "学校让家长检查孩子有没有头虱。"
+  },
+  "toy chest": {
+    "en": "Put your blocks back in the toy chest.",
+    "zh": "把积木放回玩具箱里。"
+  },
+  "building blocks": {
+    "en": "He made a tall tower with his building blocks.",
+    "zh": "他用积木搭了一座高塔。"
+  },
+  "action figure": {
+    "en": "He has an action figure of every hero in the movie.",
+    "zh": "电影里每个英雄的人偶他都有。"
+  },
+  "remote-control car": {
+    "en": "He got a remote-control car for his birthday.",
+    "zh": "他生日时收到一辆遥控车。"
+  },
+  "play dough": {
+    "en": "The kids made animals out of play dough.",
+    "zh": "孩子们用彩泥捏小动物。"
+  },
+  "coloring book": {
+    "en": "She filled in the whole coloring book in one day.",
+    "zh": "她一天就把整本涂色书涂完了。"
+  },
+  "picture book": {
+    "en": "We read a picture book together every night.",
+    "zh": "我们每晚一起读一本绘本。"
+  },
+  "pop-up book": {
+    "en": "A dinosaur jumps out when you open the pop-up book.",
+    "zh": "一打开这本立体书，就会跳出一只恐龙。"
+  },
+  "finger painting": {
+    "en": "Finger painting is messy but fun.",
+    "zh": "手指画会弄得一团糟，但很好玩。"
+  },
+  "paper airplane": {
+    "en": "He folded a paper airplane and threw it across the room.",
+    "zh": "他折了一架纸飞机，扔到了房间另一头。"
+  },
+  "water gun": {
+    "en": "The boys were playing with water guns in the yard.",
+    "zh": "男孩们在院子里玩水枪。",
+    "form": "water guns"
+  },
+  "pretend play": {
+    "en": "In pretend play, the children act as doctors and patients.",
+    "zh": "玩过家家时，孩子们扮演医生和病人。"
+  },
+  "piggyback ride": {
+    "en": "Dad gave me a piggyback ride home.",
+    "zh": "爸爸把我背回了家。"
+  },
+  "circle time": {
+    "en": "At circle time, the children sing and talk about the weather.",
+    "zh": "围圈活动时，孩子们唱歌、聊天气。"
+  },
+  "snack time": {
+    "en": "We have fruit at snack time.",
+    "zh": "点心时间我们吃水果。"
+  },
+  "name tag": {
+    "en": "Every child wears a name tag on the first day.",
+    "zh": "第一天，每个孩子都戴着姓名牌。"
+  },
+  "school bus": {
+    "en": "The school bus stops in front of our building.",
+    "zh": "校车就停在我们楼前。"
+  },
+  "permission slip": {
+    "en": "You need a signed permission slip to go on the trip.",
+    "zh": "要有家长签字的同意书才能参加这次外出活动。"
+  },
+  "parent-teacher conference": {
+    "en": "We talked about his reading at the parent-teacher conference.",
+    "zh": "家长会上，我们谈了他的阅读情况。"
+  },
+  "set limits": {
+    "en": "Parents need to set limits on screen time.",
+    "zh": "父母需要给看屏幕的时间定个规矩。"
+  },
+  "sticker chart": {
+    "en": "He gets a star on his sticker chart when he brushes his teeth.",
+    "zh": "他刷了牙，就能在奖励表上贴一颗星星。"
+  },
+  "quality time": {
+    "en": "I try to spend quality time with my kids every evening.",
+    "zh": "我每天晚上都尽量专心陪孩子。"
+  },
+  "stay-at-home mom": {
+    "en": "She was a stay-at-home mom for five years.",
+    "zh": "她当了五年全职妈妈。"
+  },
+  "working mom": {
+    "en": "As a working mom, she gets up very early.",
+    "zh": "身为职场妈妈，她每天起得很早。"
+  },
+  "single parent": {
+    "en": "He raised two daughters as a single parent.",
+    "zh": "他是单亲爸爸，独自养大了两个女儿。"
   }
 }
