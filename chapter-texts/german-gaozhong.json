@@ -1,0 +1,4413 @@
+[
+  {
+    "id": "de-familienfest",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "die Oma",
+    "to": "das Rad",
+    "title": "Das Familienfest",
+    "titleZh": "家庭聚会",
+    "words": {
+      "an": "在……旁；在……（日子）（+D/+A）",
+      "der Samstag": "星期六（复数 -e）",
+      "die Oma": "奶奶，外婆（口语）（复数 -s）",
+      "ganz": "整个的；相当，完全",
+      "die Familie": "家庭，家人（复数 -n）",
+      "zu": "去，到（+D）",
+      "der Besuch": "拜访；来客（复数 -e）",
+      "die Tante": "姑姑，姨妈，婶婶，舅妈（复数 -n）",
+      "der Onkel": "叔叔，舅舅，姑父，姨父（复数同形）",
+      "die Mutter": "母亲（复数只有元音变音）",
+      "decken": "铺，盖；摆（餐桌）",
+      "in": "在……里（+D/+A）",
+      "der Garten": "花园（复数只有元音变音）",
+      "fragen": "问",
+      "der Nachbar": "邻居（复数 -n；第二、三、四格加 -n；女性 -in）",
+      "der Schuh": "鞋（复数 -e）",
+      "das Fahrrad": "自行车（复数 -er，元音变音）",
+      "nicht": "不，没有",
+      "sagen": "说",
+      "besorgt": "担心的（um +A）",
+      "steigen": "上升；登上（完成时用 sein）",
+      "das Rad": "自行车；轮子（复数 -er，元音变音）",
+      "das Gesicht": "脸（复数 -er）",
+      "die Entschuldigung": "对不起；道歉（复数 -en）",
+      "ich": "我",
+      "schwimmen": "游泳（完成时用 sein）",
+      "der Geburtstag": "生日（复数 -e）",
+      "natürlich": "当然；天然的",
+      "die Zeit": "时间（复数 -en）",
+      "setzen": "（sich）坐下；放"
+    },
+    "text": [
+      [
+        {
+          "en": "Am Samstag wird meine Oma siebzig Jahre alt.",
+          "zh": "星期六我奶奶七十岁了。"
+        },
+        {
+          "en": "Die ganze Familie kommt zu Besuch: meine Tante, mein Onkel und fünf Cousins.",
+          "zh": "全家人都来做客：我姑姑、叔叔和五个堂兄弟。"
+        },
+        {
+          "en": "Meine Mutter backt zwei Kuchen, und mein Vater deckt den Tisch im Garten.",
+          "zh": "妈妈烤了两个蛋糕，爸爸在花园里摆桌子。"
+        }
+      ],
+      [
+        {
+          "en": "\"Wo ist denn das Geburtstagskind?\", fragt mein Onkel.",
+          "zh": "“寿星在哪儿呢？”叔叔问。"
+        },
+        {
+          "en": "Niemand weiß es. Wir suchen Oma im Haus, im Keller und bei den Nachbarn.",
+          "zh": "谁也不知道。我们在屋里、地下室和邻居家找奶奶。"
+        },
+        {
+          "en": "Ihre Schuhe sind weg, und ihr Fahrrad steht auch nicht mehr da.",
+          "zh": "她的鞋不见了，自行车也不在了。"
+        },
+        {
+          "en": "\"Sie ist doch nicht mehr die Jüngste\", sagt meine Tante besorgt.",
+          "zh": "“她年纪可不小了。”姑姑担心地说。"
+        }
+      ],
+      [
+        {
+          "en": "Nach einer Stunde hören wir eine Klingel vor dem Haus.",
+          "zh": "一个小时后，我们听到房子前面有铃声。"
+        },
+        {
+          "en": "Oma steigt vom Rad. Ihr Gesicht ist ganz rot, aber sie lacht.",
+          "zh": "奶奶下了自行车，满脸通红，却在笑。"
+        },
+        {
+          "en": "\"Entschuldigung! Ich war mit meinen Freundinnen schwimmen\", sagt sie.",
+          "zh": "“对不起！我跟朋友们游泳去了。”她说。"
+        },
+        {
+          "en": "\"Heute? An deinem Geburtstag?\"",
+          "zh": "“今天？你过生日的时候？”"
+        }
+      ],
+      [
+        {
+          "en": "\"Natürlich! Mit siebzig hat man keine Zeit mehr zum Warten.\"",
+          "zh": "“当然！都七十岁了，可没时间等了。”"
+        },
+        {
+          "en": "Dann setzt sie sich an den Tisch und isst drei Stück Kuchen.",
+          "zh": "然后她在桌旁坐下，吃了三块蛋糕。"
+        }
+      ]
+    ],
+    "forms": {
+      "am": "an",
+      "samstag": "der Samstag",
+      "oma": "die Oma",
+      "ganze": "ganz",
+      "familie": "die Familie",
+      "zu": "zu",
+      "besuch": "der Besuch",
+      "tante": "die Tante",
+      "onkel": "der Onkel",
+      "mutter": "die Mutter",
+      "deckt": "decken",
+      "im": "in",
+      "garten": "der Garten",
+      "fragt": "fragen",
+      "nachbarn": "der Nachbar",
+      "schuhe": "der Schuh",
+      "fahrrad": "das Fahrrad",
+      "nicht": "nicht",
+      "sagt": "sagen",
+      "besorgt": "besorgt",
+      "steigt": "steigen",
+      "rad": "das Rad",
+      "gesicht": "das Gesicht",
+      "ganz": "ganz",
+      "entschuldigung": "die Entschuldigung",
+      "ich": "ich",
+      "schwimmen": "schwimmen",
+      "an": "an",
+      "geburtstag": "der Geburtstag",
+      "natürlich": "natürlich",
+      "zeit": "die Zeit",
+      "zum": "zu",
+      "setzt": "setzen"
+    }
+  },
+  {
+    "id": "de-wg-kueche",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "wohnen",
+    "to": "kommen",
+    "title": "Die Küche in der WG",
+    "titleZh": "合租房的厨房",
+    "words": {
+      "wohnen": "居住",
+      "mit": "和……一起；用（+D）",
+      "der Student": "大学生（复数 -en；女性 -in）",
+      "zusammen": "一起",
+      "das Zimmer": "房间（复数同形）",
+      "hell": "明亮的；浅色的",
+      "die": "这个，这些（用于阴性名词和复数名词前）；这个（人），这些（人）",
+      "die Miete": "房租（复数 -n）",
+      "hoch": "高的",
+      "das Problem": "问题，难题（复数 -e）",
+      "die Küche": "厨房（复数 -n）",
+      "liegen": "躺着；位于；（平着）放着",
+      "grün": "绿色的",
+      "das": "这个，那个（用于中性名词前）；这，那",
+      "gestern": "昨天",
+      "auch": "也",
+      "putzen": "打扫，擦；刷（牙）",
+      "der Plan": "计划（复数 -e，元音变音）",
+      "der Dienstag": "星期二（复数 -e）",
+      "der Mittwoch": "星期三（复数 -e）",
+      "der Donnerstag": "星期四（复数 -e）",
+      "zwei": "二",
+      "lang": "长的",
+      "sauber": "干净的",
+      "schmutzig": "脏的",
+      "der Freitag": "星期五（复数 -e）",
+      "kommen": "来；来自（完成时用 sein）",
+      "der": "这个，那个（用于阳性名词前）；这个（人），那个（人）",
+      "die Blume": "花（复数 -n）",
+      "toll": "很棒的"
+    },
+    "text": [
+      [
+        {
+          "en": "Jana wohnt seit einem Monat mit drei Studenten zusammen.",
+          "zh": "雅娜和三个大学生一起住了一个月。"
+        },
+        {
+          "en": "Ihr Zimmer ist klein und hell, und die Miete ist nicht hoch.",
+          "zh": "她的房间又小又亮，房租也不高。"
+        },
+        {
+          "en": "Es gibt nur ein Problem: die Küche.",
+          "zh": "只有一个问题：厨房。"
+        }
+      ],
+      [
+        {
+          "en": "Auf dem Herd steht ein alter Topf, und im Kühlschrank liegt eine grüne Wurst.",
+          "zh": "炉子上放着一口旧锅，冰箱里有一根发绿的香肠。"
+        },
+        {
+          "en": "\"Wer hat heute das Geschirr gespült?\", fragt Jana.",
+          "zh": "“今天谁洗碗了？”雅娜问。"
+        },
+        {
+          "en": "\"Ich nicht\", sagt Felix. \"Ich habe gestern den Müll rausgebracht.\"",
+          "zh": "“不是我，”费利克斯说，“我昨天倒了垃圾。”"
+        },
+        {
+          "en": "\"Ich auch nicht\", sagt Ole. \"Ich habe letzte Woche geputzt. Oder vorletzte.\"",
+          "zh": "“也不是我，”奥勒说，“我上星期打扫过，也可能是上上星期。”"
+        }
+      ],
+      [
+        {
+          "en": "Jana schreibt einen Plan und hängt ihn an die Tür.",
+          "zh": "雅娜写了一份计划，挂在门上。"
+        },
+        {
+          "en": "Montag: Felix. Dienstag: Ole. Mittwoch: Mia. Donnerstag: Jana.",
+          "zh": "星期一费利克斯，星期二奥勒，星期三米娅，星期四雅娜。"
+        },
+        {
+          "en": "Zwei Tage lang ist alles sauber. Dann sind die Teller wieder schmutzig.",
+          "zh": "头两天，一切都很干净。然后盘子又脏了。"
+        }
+      ],
+      [
+        {
+          "en": "Am Freitag kommt Jana nach Hause und kann es nicht glauben.",
+          "zh": "星期五雅娜回到家，简直不敢相信。"
+        },
+        {
+          "en": "Der Boden glänzt, die Fenster sind offen, und auf dem Tisch stehen Blumen.",
+          "zh": "地板闪亮，窗户开着，桌上还摆着花。"
+        },
+        {
+          "en": "\"Danke, Jungs! Das habt ihr toll gemacht!\"",
+          "zh": "“谢谢你们，小伙子们！干得真棒！”"
+        },
+        {
+          "en": "\"Na ja\", sagt Felix. \"Meine Mutter war zu Besuch.\"",
+          "zh": "“这个嘛，”费利克斯说，“是我妈妈来过了。”"
+        }
+      ]
+    ],
+    "forms": {
+      "wohnt": "wohnen",
+      "mit": "mit",
+      "studenten": "der Student",
+      "zusammen": "zusammen",
+      "zimmer": "das Zimmer",
+      "hell": "hell",
+      "die": "die",
+      "miete": "die Miete",
+      "hoch": "hoch",
+      "problem": "das Problem",
+      "küche": "die Küche",
+      "liegt": "liegen",
+      "grüne": "grün",
+      "das": "das",
+      "gestern": "gestern",
+      "auch": "auch",
+      "geputzt": "putzen",
+      "plan": "der Plan",
+      "dienstag": "der Dienstag",
+      "mittwoch": "der Mittwoch",
+      "donnerstag": "der Donnerstag",
+      "zwei": "zwei",
+      "lang": "lang",
+      "sauber": "sauber",
+      "schmutzig": "schmutzig",
+      "freitag": "der Freitag",
+      "kommt": "kommen",
+      "der": "der",
+      "blumen": "die Blume",
+      "toll": "toll"
+    }
+  },
+  {
+    "id": "de-im-restaurant",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "das Restaurant",
+    "to": "übrig",
+    "title": "Die falsche Bestellung",
+    "titleZh": "上错的菜",
+    "words": {
+      "sein": "是（不规则）；他的，它的",
+      "das Restaurant": "餐馆（复数 -s）",
+      "und": "和",
+      "die Hälfte": "一半（复数 -n）",
+      "trinken": "喝",
+      "ein": "一个（用于阳性、中性名词前）；一",
+      "das Wasser": "水（一般不用复数）",
+      "ansehen": "看，观看（可分；现在时 e 变 ie）",
+      "überraschen": "使惊喜，使惊讶",
+      "sicher": "安全的；确定的",
+      "ja": "是，对",
+      "haben": "有（不规则）",
+      "der Hunger": "饥饿（无复数）",
+      "zehn": "十",
+      "die Minute": "分钟（复数 -n）",
+      "riesig": "巨大的",
+      "die Platte": "板；唱片；拼盘（复数 -n）",
+      "das Fleisch": "肉（无复数）",
+      "die Kartoffel": "土豆（复数 -n）",
+      "das Brot": "面包（复数 -e）",
+      "eigentlich": "其实；到底",
+      "die Person": "人；人称（复数 -en）",
+      "rot": "红色的",
+      "hören": "听，听见",
+      "drei": "三",
+      "der Tisch": "桌子（复数 -e）",
+      "das Ende": "结束；末尾（复数 -n）",
+      "das Stück": "块，件（复数 -e）",
+      "übrig": "剩下的"
+    },
+    "text": [
+      [
+        {
+          "en": "Li Na ist zum ersten Mal in einem Restaurant in München.",
+          "zh": "李娜第一次在慕尼黑的餐馆吃饭。"
+        },
+        {
+          "en": "Die Speisekarte ist lang, und sie versteht nur die Hälfte.",
+          "zh": "菜单很长，她只看懂了一半。"
+        },
+        {
+          "en": "\"Was möchten Sie trinken?\", fragt der Kellner.",
+          "zh": "“您想喝点什么？”服务员问。"
+        },
+        {
+          "en": "\"Ein Wasser, bitte. Und ich nehme das hier.\" Sie zeigt auf ein Wort auf der Karte.",
+          "zh": "“请来一杯水。我要这个。”她指着菜单上的一个词。"
+        }
+      ],
+      [
+        {
+          "en": "Der Kellner sieht sie überrascht an. \"Sind Sie sicher?\"",
+          "zh": "服务员惊讶地看着她：“您确定吗？”"
+        },
+        {
+          "en": "\"Ja, ich habe großen Hunger\", antwortet Li Na.",
+          "zh": "“对，我很饿。”李娜回答。"
+        },
+        {
+          "en": "Zehn Minuten später bringt er eine riesige Platte.",
+          "zh": "十分钟后，他端来一大盘拼盘。"
+        },
+        {
+          "en": "Darauf liegen Fleisch, Würste, Kartoffeln, Kraut und Brot.",
+          "zh": "上面有肉、香肠、土豆、酸菜和面包。"
+        }
+      ],
+      [
+        {
+          "en": "\"Das ist alles für mich?\", fragt sie leise.",
+          "zh": "“这些都是给我的？”她小声问。"
+        },
+        {
+          "en": "\"Eigentlich ist das für vier Personen\", sagt der Kellner.",
+          "zh": "“其实这是四人份。”服务员说。"
+        },
+        {
+          "en": "Li Na wird rot. Da hört sie Lachen am Nebentisch.",
+          "zh": "李娜脸红了。这时她听见邻桌有人在笑。"
+        },
+        {
+          "en": "Dort sitzen drei Studentinnen mit einem kleinen Salat.",
+          "zh": "那儿坐着三个女大学生，面前是一小份沙拉。"
+        }
+      ],
+      [
+        {
+          "en": "\"Haben Sie auch Hunger?\", fragt Li Na mutig.",
+          "zh": "“你们也饿吗？”李娜鼓起勇气问。"
+        },
+        {
+          "en": "Eine Minute später sitzen vier junge Frauen an einem Tisch.",
+          "zh": "一分钟后，四个年轻女孩坐到了一张桌子旁。"
+        },
+        {
+          "en": "Am Ende bleibt nur ein Stück Brot übrig, und Li Na hat drei neue Freundinnen.",
+          "zh": "最后只剩下一块面包，李娜也有了三个新朋友。"
+        }
+      ]
+    ],
+    "forms": {
+      "ist": "sein",
+      "restaurant": "das Restaurant",
+      "und": "und",
+      "hälfte": "die Hälfte",
+      "trinken": "trinken",
+      "ein": "ein",
+      "wasser": "das Wasser",
+      "sieht": "ansehen",
+      "überrascht": "überraschen",
+      "sind": "sein",
+      "sicher": "sicher",
+      "ja": "ja",
+      "habe": "haben",
+      "hunger": "der Hunger",
+      "zehn": "zehn",
+      "minuten": "die Minute",
+      "riesige": "riesig",
+      "platte": "die Platte",
+      "fleisch": "das Fleisch",
+      "kartoffeln": "die Kartoffel",
+      "brot": "das Brot",
+      "eigentlich": "eigentlich",
+      "personen": "die Person",
+      "rot": "rot",
+      "hört": "hören",
+      "drei": "drei",
+      "haben": "haben",
+      "minute": "die Minute",
+      "tisch": "der Tisch",
+      "ende": "das Ende",
+      "stück": "das Stück",
+      "übrig": "übrig",
+      "hat": "haben"
+    }
+  },
+  {
+    "id": "de-zu-spaet",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "der November",
+    "to": "der Saal",
+    "title": "Der Wecker",
+    "titleZh": "闹钟",
+    "words": {
+      "es": "它",
+      "der November": "十一月（复数同形）",
+      "sieben": "七",
+      "aufmachen": "打开（可分）",
+      "fünf": "五",
+      "denken": "想，思考（an +A）",
+      "dann": "然后",
+      "sehen": "看见，看（现在时 e 变 ie）",
+      "wieder": "又，再",
+      "auf": "在……上（+D/+A）",
+      "neun": "九",
+      "springen": "跳（完成时用 sein）",
+      "das Bett": "床（复数 -en）",
+      "anziehen": "穿上（可分）",
+      "die Prüfung": "考试（复数 -en）",
+      "der Bus": "公共汽车（复数 -se）",
+      "schon": "已经",
+      "zwanzig": "二十",
+      "also": "那么；所以",
+      "der Regen": "雨（一般不用复数）",
+      "die Universität": "大学（复数 -en）",
+      "der Saal": "大厅（复数 -e，元音变音，只写一个 a）",
+      "all": "所有的",
+      "umdrehen": "转动，翻转；（sich）转过身；掉头（可分；作「掉头」时完成时多用 sein）",
+      "der Professor": "教授（复数 -en；女性 -in）",
+      "anschauen": "看，观看（可分）",
+      "Sie": "您；你们（尊称）",
+      "freundlich": "友好的，亲切的",
+      "die Mathematik": "数学（无复数）"
+    },
+    "text": [
+      [
+        {
+          "en": "Es ist Montag, der dritte November, sieben Uhr morgens.",
+          "zh": "十一月三日，星期一，早上七点。"
+        },
+        {
+          "en": "Der Wecker klingelt, aber Jonas macht die Augen nicht auf.",
+          "zh": "闹钟响了，约纳斯却不睁眼。"
+        },
+        {
+          "en": "\"Noch fünf Minuten\", denkt er.",
+          "zh": "“再睡五分钟。”他想。"
+        },
+        {
+          "en": "Dann sieht er wieder auf die Uhr. Es ist halb neun!",
+          "zh": "等他再看表时，已经八点半了！"
+        }
+      ],
+      [
+        {
+          "en": "Jonas springt aus dem Bett und zieht sich schnell an.",
+          "zh": "约纳斯从床上跳起来，飞快地穿好衣服。"
+        },
+        {
+          "en": "Um neun Uhr hat er eine wichtige Prüfung.",
+          "zh": "九点他有一场重要的考试。"
+        },
+        {
+          "en": "Der Bus ist schon weg, und der nächste kommt erst in zwanzig Minuten.",
+          "zh": "公交车已经开走了，下一班要二十分钟以后才来。"
+        },
+        {
+          "en": "Also läuft er durch den Regen zur Universität.",
+          "zh": "于是他冒雨跑到大学。"
+        }
+      ],
+      [
+        {
+          "en": "Genau um neun öffnet er die Tür zum Saal.",
+          "zh": "九点整，他推开大厅的门。"
+        },
+        {
+          "en": "Alle Studenten drehen sich um. Der Professor schaut ihn an.",
+          "zh": "所有学生都转过头来，教授看着他。"
+        },
+        {
+          "en": "\"Guten Morgen. Sie sind pünktlich\", sagt er freundlich.",
+          "zh": "“早上好，您很准时。”他友好地说。"
+        }
+      ],
+      [
+        {
+          "en": "Jonas setzt sich und liest die erste Frage. Er versteht kein Wort.",
+          "zh": "约纳斯坐下来读第一道题，一个字也看不懂。"
+        },
+        {
+          "en": "\"Entschuldigung\", flüstert er. \"Ist das hier Mathematik?\"",
+          "zh": "“打扰一下，”他小声说，“这里考的是数学吗？”"
+        },
+        {
+          "en": "\"Nein\", sagt das Mädchen neben ihm. \"Das ist Altgriechisch. Mathematik ist morgen.\"",
+          "zh": "“不是，”旁边的女孩说，“这是古希腊语，数学是明天。”"
+        }
+      ]
+    ],
+    "forms": {
+      "es": "es",
+      "november": "der November",
+      "sieben": "sieben",
+      "macht": "aufmachen",
+      "auf": "auf",
+      "fünf": "fünf",
+      "denkt": "denken",
+      "dann": "dann",
+      "sieht": "sehen",
+      "wieder": "wieder",
+      "neun": "neun",
+      "springt": "springen",
+      "bett": "das Bett",
+      "zieht": "anziehen",
+      "prüfung": "die Prüfung",
+      "bus": "der Bus",
+      "schon": "schon",
+      "zwanzig": "zwanzig",
+      "also": "also",
+      "regen": "der Regen",
+      "universität": "die Universität",
+      "saal": "der Saal",
+      "alle": "all",
+      "drehen": "umdrehen",
+      "professor": "der Professor",
+      "schaut": "anschauen",
+      "sie": "Sie",
+      "freundlich": "freundlich",
+      "mathematik": "die Mathematik"
+    }
+  },
+  {
+    "id": "de-mit-dem-zug",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "der Zug",
+    "to": "fast",
+    "title": "Mit dem Zug nach Hamburg",
+    "titleZh": "坐火车去汉堡",
+    "words": {
+      "der Zug": "火车（复数 -e，元音变音）",
+      "der Platz": "座位；地方；广场（复数 -e，元音变音）",
+      "der Bahnhof": "火车站（复数 -e，元音变音）",
+      "sie": "她；他们；它",
+      "schwer": "难的；重的",
+      "der Koffer": "箱子（复数同形）",
+      "aber": "但是",
+      "wo": "在哪里",
+      "der Wagen": "汽车；车厢（复数同形）",
+      "fehlen": "缺少（+D）；缺席",
+      "heute": "今天",
+      "leider": "可惜，遗憾",
+      "sollen": "应该（不规则）",
+      "er": "他；它",
+      "führen": "通向；带领；经营，进行",
+      "klein": "小的；矮的",
+      "der Fahrer": "司机（复数同形；女性 -in）",
+      "die Scheibe": "片，薄片；玻璃窗（复数 -n）",
+      "das Feld": "田地；领域（复数 -er）",
+      "der Fluss": "河（复数 -e，元音变音）",
+      "stehen": "站着；（竖着）放着",
+      "ihr": "你们；她的，他们的；她（第三格）；您的（首字母大写）",
+      "die Tochter": "女儿（复数只有元音变音）",
+      "die Mama": "妈妈（复数 -s）",
+      "schlecht": "差的，坏的",
+      "die Reise": "旅行（复数 -n）",
+      "die Bahn": "铁路，火车（复数 -en）",
+      "das Gegenteil": "反义词；相反（复数 -e）",
+      "fast": "几乎，差不多"
+    },
+    "text": [
+      [
+        {
+          "en": "Frau Schulz fährt mit dem Zug von Köln nach Hamburg.",
+          "zh": "舒尔茨太太坐火车从科隆去汉堡。"
+        },
+        {
+          "en": "Sie hat eine Fahrkarte und einen Platz am Fenster reserviert.",
+          "zh": "她买了票，还订了靠窗的座位。"
+        },
+        {
+          "en": "Am Bahnhof hört sie eine Durchsage: \"Der Zug hat vierzig Minuten Verspätung.\"",
+          "zh": "在车站，她听到广播：“列车晚点四十分钟。”"
+        }
+      ],
+      [
+        {
+          "en": "Auf Gleis fünf warten viele Reisende mit schweren Koffern.",
+          "zh": "五号站台上，许多带着沉重箱子的旅客在等车。"
+        },
+        {
+          "en": "Endlich kommt der Zug. Aber wo ist Wagen zwölf?",
+          "zh": "火车终于来了。可是十二号车厢在哪儿？"
+        },
+        {
+          "en": "\"Der Wagen fehlt heute leider\", erklärt der Schaffner.",
+          "zh": "“很抱歉，今天没有这节车厢。”列车员解释说。"
+        },
+        {
+          "en": "Frau Schulz ist sauer. \"Und wo soll ich jetzt sitzen?\"",
+          "zh": "舒尔茨太太很恼火：“那我现在坐哪儿？”"
+        }
+      ],
+      [
+        {
+          "en": "Der Schaffner überlegt kurz. \"Kommen Sie bitte mit.\"",
+          "zh": "列车员想了一下：“请跟我来。”"
+        },
+        {
+          "en": "Er führt sie durch den ganzen Zug bis nach vorn.",
+          "zh": "他带她穿过整列火车，一直走到最前面。"
+        },
+        {
+          "en": "Dort ist ein kleiner Platz direkt hinter dem Fahrer.",
+          "zh": "那里有个小座位，就在司机后面。"
+        },
+        {
+          "en": "Durch die große Scheibe sieht sie die Schienen, die Felder und den Fluss.",
+          "zh": "透过大玻璃，她看见铁轨、田野和河流。"
+        }
+      ],
+      [
+        {
+          "en": "In Hamburg steht ihre Tochter am Bahnsteig.",
+          "zh": "在汉堡，女儿站在站台上。"
+        },
+        {
+          "en": "\"Arme Mama! Schon wieder eine schlechte Reise mit der Bahn?\"",
+          "zh": "“可怜的妈妈！坐火车又遭罪了吧？”"
+        },
+        {
+          "en": "\"Im Gegenteil\", sagt Frau Schulz. \"Ich habe den Zug fast selbst gefahren.\"",
+          "zh": "“正好相反，”舒尔茨太太说，“这火车差不多是我自己开来的。”"
+        }
+      ]
+    ],
+    "forms": {
+      "zug": "der Zug",
+      "platz": "der Platz",
+      "bahnhof": "der Bahnhof",
+      "schweren": "schwer",
+      "koffern": "der Koffer",
+      "aber": "aber",
+      "wo": "wo",
+      "wagen": "der Wagen",
+      "fehlt": "fehlen",
+      "heute": "heute",
+      "leider": "leider",
+      "soll": "sollen",
+      "er": "er",
+      "führt": "führen",
+      "kleiner": "klein",
+      "fahrer": "der Fahrer",
+      "scheibe": "die Scheibe",
+      "felder": "das Feld",
+      "fluss": "der Fluss",
+      "steht": "stehen",
+      "ihre": "ihr",
+      "tochter": "die Tochter",
+      "mama": "die Mama",
+      "schlechte": "schlecht",
+      "reise": "die Reise",
+      "bahn": "die Bahn",
+      "gegenteil": "das Gegenteil",
+      "fast": "fast"
+    }
+  },
+  {
+    "id": "de-hausaufgaben",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "der Aufsatz",
+    "to": "aus",
+    "title": "Der Hund und die Hausaufgaben",
+    "titleZh": "狗和作业",
+    "words": {
+      "dein": "你的",
+      "mein": "我的",
+      "der Hund": "狗（复数 -e）",
+      "alt": "年老的；旧的；……岁",
+      "die Welt": "世界（复数 -en）",
+      "der Aufsatz": "作文，文章（复数 -e，元音变音）",
+      "bitte": "请；不客气",
+      "noch": "还，仍然",
+      "einmal": "一次；曾经",
+      "diesmal": "这次",
+      "die Wahrheit": "真相，真话（复数 -en）",
+      "sich": "自己",
+      "der Schreibtisch": "写字台，办公桌（复数 -e）",
+      "benutzen": "使用",
+      "legen": "（平着）放",
+      "das Heft": "本子（复数 -e）",
+      "oben": "上面；楼上",
+      "das Regal": "架子（复数 -e）",
+      "weg": "离开，不见了",
+      "nur": "只，仅仅",
+      "das Papier": "纸；证件（复数 -e）",
+      "nehmen": "拿；乘坐；点（现在时 e 变 i）",
+      "das Handy": "手机（复数 -s）",
+      "aus": "来自；从……出来（+D）",
+      "das Bild": "图片，画（复数 -er）",
+      "glauben": "相信；认为",
+      "was": "什么",
+      "das Thema": "主题（复数 -a 变 -en）",
+      "der Freund": "朋友；男朋友（复数 -e；女性 -in）"
+    },
+    "text": [
+      [
+        {
+          "en": "\"Wo sind deine Hausaufgaben, Lukas?\", fragt die Lehrerin.",
+          "zh": "“你的作业呢，卢卡斯？”老师问。"
+        },
+        {
+          "en": "\"Mein Hund hat sie gefressen\", antwortet Lukas.",
+          "zh": "“被我的狗吃了。”卢卡斯回答。"
+        },
+        {
+          "en": "Die ganze Klasse lacht. Die Lehrerin lacht nicht.",
+          "zh": "全班都笑了，老师没有笑。"
+        },
+        {
+          "en": "\"Das ist die älteste Ausrede der Welt. Schreib den Aufsatz bitte noch einmal.\"",
+          "zh": "“这是世界上最老的借口。请把作文再写一遍。”"
+        }
+      ],
+      [
+        {
+          "en": "Lukas ist verzweifelt, denn diesmal ist es die Wahrheit.",
+          "zh": "卢卡斯很绝望，因为这一次是真的。"
+        },
+        {
+          "en": "Zu Hause setzt er sich wieder an den Schreibtisch.",
+          "zh": "回到家，他又坐到书桌前。"
+        },
+        {
+          "en": "Er schreibt zwei Seiten und benutzt sogar ein Wörterbuch.",
+          "zh": "他写了两页，还用了词典。"
+        },
+        {
+          "en": "Diesmal legt er das Heft ganz oben ins Regal.",
+          "zh": "这一次，他把本子放到了书架最上面。"
+        }
+      ],
+      [
+        {
+          "en": "Am nächsten Morgen ist das Heft wieder weg.",
+          "zh": "第二天早上，本子又不见了。"
+        },
+        {
+          "en": "Auf dem Boden liegen nur ein paar kleine Stücke Papier.",
+          "zh": "地上只剩几小片碎纸。"
+        },
+        {
+          "en": "Lukas nimmt sein Handy und macht ein Foto.",
+          "zh": "卢卡斯拿起手机拍了张照片。"
+        },
+        {
+          "en": "Darauf sieht man den Hund. Aus seinem Maul hängt eine halbe Seite.",
+          "zh": "照片上能看到那只狗，嘴边还挂着半页纸。"
+        }
+      ],
+      [
+        {
+          "en": "Die Lehrerin sieht sich das Bild lange an.",
+          "zh": "老师看了那张照片很久。"
+        },
+        {
+          "en": "\"Na gut, ich glaube dir\", sagt sie. \"Aber was stand denn in dem Aufsatz?\"",
+          "zh": "“好吧，我相信你，”她说，“不过作文写的是什么呢？”"
+        },
+        {
+          "en": "\"Das Thema war: Mein bester Freund\", sagt Lukas.",
+          "zh": "“题目是《我最好的朋友》。”卢卡斯说。"
+        }
+      ]
+    ],
+    "forms": {
+      "deine": "dein",
+      "mein": "mein",
+      "hund": "der Hund",
+      "älteste": "alt",
+      "welt": "die Welt",
+      "aufsatz": "der Aufsatz",
+      "bitte": "bitte",
+      "noch": "noch",
+      "einmal": "einmal",
+      "diesmal": "diesmal",
+      "wahrheit": "die Wahrheit",
+      "sich": "sich",
+      "schreibtisch": "der Schreibtisch",
+      "benutzt": "benutzen",
+      "legt": "legen",
+      "heft": "das Heft",
+      "oben": "oben",
+      "regal": "das Regal",
+      "weg": "weg",
+      "nur": "nur",
+      "papier": "das Papier",
+      "nimmt": "nehmen",
+      "handy": "das Handy",
+      "aus": "aus",
+      "bild": "das Bild",
+      "glaube": "glauben",
+      "was": "was",
+      "thema": "das Thema",
+      "freund": "der Freund"
+    }
+  },
+  {
+    "id": "de-beim-arzt",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "stark",
+    "to": "hier",
+    "title": "Husten im Theater",
+    "titleZh": "剧院里的咳嗽",
+    "words": {
+      "stark": "强壮的；强烈的",
+      "der Hals": "脖子；喉咙（复数 -e，元音变音）",
+      "die Nase": "鼻子（复数 -n）",
+      "der Arzt": "医生（复数 -e，元音变音；女性 -in，元音变音）",
+      "die Frau": "女士；女人；妻子（复数 -en）",
+      "ach": "啊，唉",
+      "bisschen": "（与 ein 连用）一点儿",
+      "das Theater": "剧院；戏剧（复数同形）",
+      "die Karte": "卡；票；地图（复数 -n）",
+      "teuer": "贵的",
+      "werden": "成为，变得（现在时 e 变 i；完成时用 sein）",
+      "dunkel": "暗的，黑的；深色的",
+      "die Bühne": "舞台（复数 -n）",
+      "der König": "国王（复数 -e）",
+      "laut": "吵闹的，大声的",
+      "helfen": "帮助（现在时 e 变 i；+D）",
+      "das Auge": "眼睛（复数 -n）",
+      "das Publikum": "观众，听众（无复数）",
+      "von": "从；……的（+D）",
+      "brauchen": "需要",
+      "dringend": "紧急的，急迫的",
+      "lachen": "笑",
+      "die Pause": "休息（复数 -n）",
+      "hier": "这里",
+      "bleiben": "留下，待（完成时用 sein）",
+      "der Dank": "感谢（无复数）",
+      "schwach": "虚弱的；弱的",
+      "wer": "谁"
+    },
+    "text": [
+      [
+        {
+          "en": "Seit Tagen hat Herr Wolf eine starke Erkältung.",
+          "zh": "沃尔夫先生重感冒好几天了。"
+        },
+        {
+          "en": "Sein Hals tut weh, die Nase läuft, und er hustet die ganze Nacht.",
+          "zh": "他嗓子疼，流鼻涕，整夜咳嗽。"
+        },
+        {
+          "en": "\"Geh doch zum Arzt\", sagt seine Frau.",
+          "zh": "“去看看医生吧。”妻子说。"
+        },
+        {
+          "en": "\"Ach was, das ist nur ein bisschen Husten.\"",
+          "zh": "“没事，就是有点咳嗽。”"
+        }
+      ],
+      [
+        {
+          "en": "Am Abend gehen sie ins Theater. Die Karten waren teuer.",
+          "zh": "晚上他们去看戏，票可不便宜。"
+        },
+        {
+          "en": "Es wird dunkel, und auf der Bühne liegt ein König im Sterben.",
+          "zh": "灯暗下来，舞台上，一个国王快要死了。"
+        },
+        {
+          "en": "Alle sind ganz still. Da muss Herr Wolf laut husten.",
+          "zh": "大家鸦雀无声。这时沃尔夫先生忍不住大声咳嗽起来。"
+        },
+        {
+          "en": "Er nimmt ein Bonbon, aber es hilft nicht. Er hustet noch lauter.",
+          "zh": "他吃了块糖，可是没用，咳得更响了。"
+        }
+      ],
+      [
+        {
+          "en": "Der König öffnet ein Auge und sieht ins Publikum.",
+          "zh": "国王睁开一只眼睛，看向观众席。"
+        },
+        {
+          "en": "\"Einer von uns beiden braucht dringend einen Arzt\", sagt er.",
+          "zh": "“我们两个人里，有一个急需医生。”他说。"
+        },
+        {
+          "en": "Die Leute lachen und klatschen. Herr Wolf möchte am liebsten verschwinden.",
+          "zh": "大家又笑又鼓掌。沃尔夫先生真想消失。"
+        }
+      ],
+      [
+        {
+          "en": "In der Pause kommt eine Frau zu ihm.",
+          "zh": "中场休息时，一位女士走到他面前。"
+        },
+        {
+          "en": "\"Ich bin Ärztin. Hier ist ein Rezept, und morgen bleiben Sie im Bett.\"",
+          "zh": "“我是医生。这是处方，明天您躺在床上休息。”"
+        },
+        {
+          "en": "\"Vielen Dank\", sagt er mit schwacher Stimme. \"Und wer hilft dem König?\"",
+          "zh": "“太感谢了，”他用虚弱的声音说，“那谁来救国王呢？”"
+        }
+      ]
+    ],
+    "forms": {
+      "starke": "stark",
+      "hals": "der Hals",
+      "nase": "die Nase",
+      "arzt": "der Arzt",
+      "frau": "die Frau",
+      "ach": "ach",
+      "bisschen": "bisschen",
+      "theater": "das Theater",
+      "karten": "die Karte",
+      "teuer": "teuer",
+      "wird": "werden",
+      "dunkel": "dunkel",
+      "bühne": "die Bühne",
+      "könig": "der König",
+      "laut": "laut",
+      "hilft": "helfen",
+      "auge": "das Auge",
+      "publikum": "das Publikum",
+      "von": "von",
+      "braucht": "brauchen",
+      "dringend": "dringend",
+      "lachen": "lachen",
+      "pause": "die Pause",
+      "ärztin": "der Arzt",
+      "hier": "hier",
+      "bleiben": "bleiben",
+      "dank": "der Dank",
+      "schwacher": "schwach",
+      "wer": "wer"
+    }
+  },
+  {
+    "id": "de-die-jacke-im-schaufenster",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "die Größe",
+    "to": "woher",
+    "title": "Die rote Jacke",
+    "titleZh": "红夹克",
+    "words": {
+      "für": "为了，给（+A）",
+      "finden": "找到；觉得",
+      "warm": "暖和的，热的",
+      "der Spiegel": "镜子（复数同形）",
+      "die Größe": "尺码；大小（复数 -n）",
+      "passen": "合身；合适（+D）",
+      "die Farbe": "颜色（复数 -n）",
+      "sehr": "很，非常",
+      "gut": "好的",
+      "der Verkäufer": "售货员（复数同形；女性 -in）",
+      "kosten": "花费，值（多少钱）",
+      "hängen": "挂",
+      "nun": "现在；那么",
+      "sparen": "存钱；节省",
+      "die Woche": "星期，周（复数 -n）",
+      "aufpassen": "注意；照看（可分）",
+      "nach": "去（城市、国家）；在……之后（+D）",
+      "der Monat": "月（复数 -e）",
+      "genug": "足够",
+      "der Laden": "商店（复数只有元音变音）",
+      "der Bruder": "兄弟（复数只有元音变音）",
+      "das Paket": "包裹（复数 -e）",
+      "hoffen": "希望",
+      "gefallen": "使喜欢（现在时 a 变 ä；+D）",
+      "öffnen": "打开",
+      "da": "那里；在",
+      "woher": "从哪里",
+      "malen": "（用颜料）画",
+      "der Tag": "天；白天（复数 -e）"
+    },
+    "text": [
+      [
+        {
+          "en": "Mia braucht eine neue Jacke für den Winter.",
+          "zh": "米娅需要一件冬天穿的新夹克。"
+        },
+        {
+          "en": "Im Kaufhaus findet sie eine rote aus warmer Wolle.",
+          "zh": "在百货商店，她找到一件暖和的红色羊毛夹克。"
+        },
+        {
+          "en": "Sie zieht sie an und sieht in den Spiegel. Die Größe passt genau.",
+          "zh": "她穿上照了照镜子，大小正合适。"
+        },
+        {
+          "en": "\"Die Farbe steht Ihnen sehr gut\", sagt die Verkäuferin.",
+          "zh": "“这个颜色很适合您。”售货员说。"
+        }
+      ],
+      [
+        {
+          "en": "Die Jacke kostet hundertzwanzig Euro. Das ist viel Geld für eine Schülerin.",
+          "zh": "夹克要一百二十欧元，对一个中学生来说是一大笔钱。"
+        },
+        {
+          "en": "Mia hängt sie zurück und geht traurig nach Hause.",
+          "zh": "米娅把它挂了回去，难过地回家了。"
+        },
+        {
+          "en": "Von nun an spart sie jede Woche zehn Euro.",
+          "zh": "从此，她每星期存十欧元。"
+        },
+        {
+          "en": "Sie passt auf die Kinder der Nachbarn auf und trägt Zeitungen aus.",
+          "zh": "她帮邻居看孩子，还去送报纸。"
+        }
+      ],
+      [
+        {
+          "en": "Nach drei Monaten hat sie endlich genug. Aber die Jacke hängt nicht mehr im Laden.",
+          "zh": "三个月后，她终于攒够了。可是夹克已经不在店里了。"
+        },
+        {
+          "en": "\"Tut mir leid, die letzte haben wir gestern verkauft\", sagt die Verkäuferin.",
+          "zh": "“很抱歉，最后一件昨天卖掉了。”售货员说。"
+        },
+        {
+          "en": "Zu Hause wartet ihr Bruder mit einem Paket.",
+          "zh": "家里，哥哥拿着一个包裹在等她。"
+        },
+        {
+          "en": "\"Alles Gute zum Geburtstag! Ich hoffe, sie gefällt dir.\"",
+          "zh": "“生日快乐！希望你喜欢。”"
+        }
+      ],
+      [
+        {
+          "en": "Mia öffnet das Paket, und da liegt die rote Jacke.",
+          "zh": "米娅打开包裹，里面正是那件红夹克。"
+        },
+        {
+          "en": "\"Woher hast du das gewusst?\"",
+          "zh": "“你怎么知道的？”"
+        },
+        {
+          "en": "\"Du hast sie drei Monate lang jeden Tag gemalt\", sagt er.",
+          "zh": "“你三个月来天天都在画它。”他说。"
+        }
+      ]
+    ],
+    "forms": {
+      "für": "für",
+      "findet": "finden",
+      "warmer": "warm",
+      "spiegel": "der Spiegel",
+      "größe": "die Größe",
+      "farbe": "die Farbe",
+      "sehr": "sehr",
+      "gut": "gut",
+      "verkäuferin": "der Verkäufer",
+      "kostet": "kosten",
+      "hängt": "hängen",
+      "nach": "nach",
+      "nun": "nun",
+      "spart": "sparen",
+      "woche": "die Woche",
+      "monaten": "der Monat",
+      "genug": "genug",
+      "laden": "der Laden",
+      "bruder": "der Bruder",
+      "paket": "das Paket",
+      "hoffe": "hoffen",
+      "gefällt": "gefallen",
+      "öffnet": "öffnen",
+      "da": "da",
+      "woher": "woher",
+      "monate": "der Monat",
+      "tag": "der Tag",
+      "gemalt": "malen"
+    }
+  },
+  {
+    "id": "de-im-wald",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "der Wald",
+    "to": "die Kirche",
+    "title": "Pilze im Wald",
+    "titleZh": "林中采蘑菇",
+    "words": {
+      "der Herbst": "秋天（复数 -e）",
+      "gehen": "走，去（完成时用 sein）",
+      "der Sonntag": "星期日（复数 -e）",
+      "der Wald": "森林（复数 -er，元音变音）",
+      "dort": "那里",
+      "der Vogel": "鸟（复数只有元音变音）",
+      "dürfen": "可以，允许（不规则）",
+      "wir": "我们",
+      "essen": "吃（现在时 e 变 i）",
+      "erklären": "解释",
+      "warum": "为什么",
+      "der Himmel": "天空（一般不用复数）",
+      "blau": "蓝色的",
+      "schlafen": "睡觉（现在时 a 变 ä）",
+      "die Sonne": "太阳（复数 -n）",
+      "die Angst": "害怕（复数 -e，元音变音）",
+      "antworten": "回答（+D）",
+      "achten": "注意（auf +A）；尊重",
+      "die Stelle": "职位；位置（复数 -n）",
+      "langsam": "慢的",
+      "regnen": "下雨",
+      "verlaufen": "进行；（道路等）延伸（完成时用 sein）；（sich）迷路（现在时 au 变 äu）",
+      "der Opa": "爷爷，外公（口语）（复数 -s）",
+      "zugeben": "承认（可分；现在时 e 变 i）",
+      "kein": "没有，不是（一个）",
+      "unterwegs": "在路上，在途中",
+      "der Boden": "地面，地板；土壤（复数只有元音变音）",
+      "das Märchen": "童话（复数同形）",
+      "die Kirche": "教堂（复数 -n）"
+    },
+    "text": [
+      [
+        {
+          "en": "Im Herbst geht Herr Baumann jeden Sonntag in den Wald.",
+          "zh": "秋天，鲍曼先生每个星期天都去森林。"
+        },
+        {
+          "en": "Er kennt dort jeden Weg, jeden Baum und jeden Vogel.",
+          "zh": "他认识那里的每一条路、每一棵树和每一只鸟。"
+        },
+        {
+          "en": "Heute nimmt er seine Enkelin Emma mit. Sie wollen Pilze sammeln.",
+          "zh": "今天他带上了孙女艾玛，他们要去采蘑菇。"
+        }
+      ],
+      [
+        {
+          "en": "\"Den hier dürfen wir nicht essen, der ist giftig\", erklärt er.",
+          "zh": "“这个不能吃，有毒。”他解释说。"
+        },
+        {
+          "en": "Emma ist sechs und stellt hundert Fragen.",
+          "zh": "艾玛六岁，有一百个问题。"
+        },
+        {
+          "en": "\"Warum ist der Himmel blau? Schläft die Sonne nachts? Haben Pilze Angst?\"",
+          "zh": "“天为什么是蓝的？太阳夜里睡觉吗？蘑菇会害怕吗？”"
+        },
+        {
+          "en": "Herr Baumann antwortet geduldig und achtet nicht auf den Weg.",
+          "zh": "鲍曼先生耐心地回答，没有注意路。"
+        }
+      ],
+      [
+        {
+          "en": "Plötzlich bleibt er stehen. Diese Stelle kennt er nicht.",
+          "zh": "突然他停下脚步，这个地方他不认识。"
+        },
+        {
+          "en": "Es wird langsam dunkel, und es beginnt zu regnen.",
+          "zh": "天渐渐黑了，还下起雨来。"
+        },
+        {
+          "en": "\"Haben wir uns verlaufen, Opa?\"",
+          "zh": "“爷爷，我们迷路了吗？”"
+        },
+        {
+          "en": "\"Ein bisschen\", gibt er zu.",
+          "zh": "“有一点。”他承认。"
+        }
+      ],
+      [
+        {
+          "en": "\"Kein Problem\", sagt Emma. \"Ich habe unterwegs Brot auf den Boden geworfen, wie im Märchen.\"",
+          "zh": "“没关系，”艾玛说，“我一路上在地上扔了面包屑，像童话里那样。”"
+        },
+        {
+          "en": "Leider hatten die Vögel auch Hunger. Aber hinter dem Hügel hören sie die Glocke der Kirche.",
+          "zh": "可惜鸟儿们也饿了。不过，他们听见山丘后面传来教堂的钟声。"
+        },
+        {
+          "en": "Zu Hause gibt es Pilzsuppe, und Emma stellt Frage hundertundeins.",
+          "zh": "回到家，他们喝蘑菇汤，艾玛又提出了第一百零一个问题。"
+        }
+      ]
+    ],
+    "forms": {
+      "herbst": "der Herbst",
+      "geht": "gehen",
+      "sonntag": "der Sonntag",
+      "wald": "der Wald",
+      "dort": "dort",
+      "vogel": "der Vogel",
+      "dürfen": "dürfen",
+      "wir": "wir",
+      "essen": "essen",
+      "erklärt": "erklären",
+      "warum": "warum",
+      "himmel": "der Himmel",
+      "blau": "blau",
+      "schläft": "schlafen",
+      "sonne": "die Sonne",
+      "angst": "die Angst",
+      "antwortet": "antworten",
+      "achtet": "achten",
+      "stelle": "die Stelle",
+      "langsam": "langsam",
+      "regnen": "regnen",
+      "verlaufen": "verlaufen",
+      "opa": "der Opa",
+      "kein": "kein",
+      "unterwegs": "unterwegs",
+      "boden": "der Boden",
+      "märchen": "das Märchen",
+      "vögel": "der Vogel",
+      "kirche": "die Kirche"
+    }
+  },
+  {
+    "id": "de-das-konzert",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "spielen",
+    "to": "laufen",
+    "title": "Der Mann mit der Geige",
+    "titleZh": "拉小提琴的人",
+    "words": {
+      "der Morgen": "早晨（复数同形）",
+      "spielen": "玩；演奏；踢（球）",
+      "die Station": "车站；（医院）科室，病区（复数 -en）",
+      "tragen": "穿，戴；提，搬（现在时 a 变 ä）",
+      "der Mantel": "大衣（复数只有元音变音）",
+      "grau": "灰色的",
+      "können": "能，会（不规则）",
+      "gern": "喜欢，乐意",
+      "lächeln": "微笑",
+      "denn": "因为",
+      "das Geld": "钱（一般不用复数）",
+      "der Winter": "冬天（复数同形）",
+      "der März": "三月（复数 -e）",
+      "plötzlich": "突然；突然的",
+      "leer": "空的",
+      "machen": "做",
+      "die Sorge": "担心，忧虑（复数 -n）",
+      "später": "以后，过一会儿",
+      "das Konzert": "音乐会（复数 -e）",
+      "die Oper": "歌剧；歌剧院（复数 -n）",
+      "das Orchester": "管弦乐队（复数同形）",
+      "trauen": "（sich）敢；相信（+D）",
+      "vorn": "前面",
+      "sitzen": "坐着",
+      "laufen": "跑；走（现在时 au 变 äu；完成时用 sein）",
+      "zuhören": "听，倾听（可分；+D）",
+      "besser": "更好的",
+      "der Lohn": "工资；报酬（复数 -e，元音变音）"
+    },
+    "text": [
+      [
+        {
+          "en": "Jeden Morgen spielt ein Mann in der U-Bahn-Station Geige.",
+          "zh": "每天早上，一个男人在地铁站拉小提琴。"
+        },
+        {
+          "en": "Er trägt einen alten Mantel und eine graue Mütze.",
+          "zh": "他穿着旧大衣，戴着灰帽子。"
+        },
+        {
+          "en": "Die meisten Leute haben keine Zeit und gehen schnell vorbei.",
+          "zh": "大多数人没有时间，匆匆走过。"
+        },
+        {
+          "en": "Nur Hannah bleibt immer ein paar Minuten stehen.",
+          "zh": "只有汉娜总会停下来听几分钟。"
+        }
+      ],
+      [
+        {
+          "en": "\"Können Sie auch Bach spielen?\", fragt sie eines Tages.",
+          "zh": "“您也会拉巴赫吗？”有一天她问。"
+        },
+        {
+          "en": "\"Für dich gern\", sagt der Mann und lächelt.",
+          "zh": "“为你，很乐意。”男人微笑着说。"
+        },
+        {
+          "en": "Hannah gibt ihm ihr Pausenbrot, denn Geld hat sie nicht.",
+          "zh": "汉娜把课间吃的面包给了他，因为她没有钱。"
+        },
+        {
+          "en": "So geht es den ganzen Winter lang.",
+          "zh": "整个冬天都是这样。"
+        }
+      ],
+      [
+        {
+          "en": "Im März ist der Platz plötzlich leer. Hannah macht sich Sorgen.",
+          "zh": "三月，那个位置突然空了。汉娜很担心。"
+        },
+        {
+          "en": "Eine Woche später geht sie mit ihrer Klasse zu einem Konzert in die Oper.",
+          "zh": "一星期后，她和全班一起去歌剧院听音乐会。"
+        },
+        {
+          "en": "Der Vorhang geht auf, und das Orchester beginnt zu spielen.",
+          "zh": "大幕拉开，乐队开始演奏。"
+        },
+        {
+          "en": "Hannah traut ihren Augen nicht. Ganz vorn sitzt der Mann aus der U-Bahn!",
+          "zh": "汉娜不敢相信自己的眼睛。坐在最前面的就是地铁里的那个男人！"
+        }
+      ],
+      [
+        {
+          "en": "Nach dem Konzert läuft sie zu ihm. \"Warum haben Sie in der Station gespielt?\"",
+          "zh": "音乐会后，她跑到他面前：“您为什么在地铁站拉琴？”"
+        },
+        {
+          "en": "\"Ich wollte wissen, wer wirklich zuhört\", sagt er.",
+          "zh": "“我想知道谁是真的在听。”他说。"
+        },
+        {
+          "en": "\"Und dein Brot war besser als mein Lohn.\"",
+          "zh": "“而且你的面包比我的工资好多了。”"
+        }
+      ]
+    ],
+    "forms": {
+      "morgen": "der Morgen",
+      "spielt": "spielen",
+      "u-bahn-station": "die Station",
+      "trägt": "tragen",
+      "mantel": "der Mantel",
+      "graue": "grau",
+      "können": "können",
+      "spielen": "spielen",
+      "gern": "gern",
+      "lächelt": "lächeln",
+      "denn": "denn",
+      "geld": "das Geld",
+      "winter": "der Winter",
+      "märz": "der März",
+      "plötzlich": "plötzlich",
+      "leer": "leer",
+      "macht": "machen",
+      "sorgen": "die Sorge",
+      "später": "später",
+      "konzert": "das Konzert",
+      "oper": "die Oper",
+      "orchester": "das Orchester",
+      "traut": "trauen",
+      "vorn": "vorn",
+      "sitzt": "sitzen",
+      "läuft": "laufen",
+      "station": "die Station",
+      "gespielt": "spielen",
+      "zuhört": "zuhören",
+      "besser": "besser",
+      "lohn": "der Lohn"
+    }
+  },
+  {
+    "id": "de-das-praktikum",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "das Praktikum",
+    "to": "daneben",
+    "title": "Kaffee für den Chef",
+    "titleZh": "给老板的咖啡",
+    "words": {
+      "das Praktikum": "实习（复数 -um 变 -a）",
+      "groß": "大的；高的",
+      "die Firma": "公司（复数 -a 变 -en）",
+      "kochen": "做饭；煮",
+      "der Kaffee": "咖啡（一般不用复数）",
+      "wichtig": "重要的",
+      "der Kunde": "顾客（复数 -n；女性 -in，去掉词尾 e）",
+      "bringen": "带来；送",
+      "der Raum": "房间，空间（复数 -e，元音变音）",
+      "wollen": "想要（不规则）",
+      "merken": "察觉；（sich）记住",
+      "dass": "（引导从句，本身不译）",
+      "der Übersetzer": "译者，翻译（复数同形；女性 -in）",
+      "krank": "生病的",
+      "der Chef": "老板，上司（复数 -s；女性 -in）",
+      "der Gast": "客人（复数 -e，元音变音）",
+      "die Uhr": "钟，表；（钟点）点（复数 -en）",
+      "stellen": "（竖着）放",
+      "die Vorsicht": "小心，谨慎（无复数）",
+      "heiß": "热的，烫的",
+      "starren": "盯着看（auf +A）",
+      "nie": "从不",
+      "die Stunde": "小时；课时（复数 -n）",
+      "der Vertrag": "合同（复数 -e，元音变音）",
+      "unterschreiben": "签名",
+      "daneben": "旁边",
+      "der Zettel": "纸条（复数同形）"
+    },
+    "text": [
+      [
+        {
+          "en": "Tobias macht ein Praktikum in einer großen Firma.",
+          "zh": "托比亚斯在一家大公司实习。"
+        },
+        {
+          "en": "In der ersten Woche kopiert er Unterlagen und kocht Kaffee.",
+          "zh": "第一周，他复印文件，煮咖啡。"
+        },
+        {
+          "en": "\"Ist das alles, was ich hier lerne?\", fragt er sich.",
+          "zh": "“我在这里就学这些吗？”他问自己。"
+        }
+      ],
+      [
+        {
+          "en": "Am Montag gibt es eine wichtige Besprechung mit Kunden aus Japan.",
+          "zh": "星期一有个重要的会，客户来自日本。"
+        },
+        {
+          "en": "Tobias bringt den Kaffee in den Raum und will wieder gehen.",
+          "zh": "托比亚斯把咖啡送进房间，正要离开。"
+        },
+        {
+          "en": "Da merkt er, dass niemand mehr spricht. Die Übersetzerin ist krank geworden.",
+          "zh": "这时他发现，没有人说话了。翻译病了。"
+        },
+        {
+          "en": "Der Chef schwitzt, und die Gäste sehen auf ihre Uhren.",
+          "zh": "老板直冒汗，客人们在看手表。"
+        }
+      ],
+      [
+        {
+          "en": "Tobias stellt die Tassen auf den Tisch und sagt auf Japanisch: \"Vorsicht, heiß.\"",
+          "zh": "托比亚斯把杯子放到桌上，用日语说：“小心，烫。”"
+        },
+        {
+          "en": "Die Kunden lachen erleichtert. Der Chef starrt ihn an.",
+          "zh": "客户们松了口气，笑了。老板瞪大眼睛看着他。"
+        },
+        {
+          "en": "\"Sie sprechen Japanisch? Warum haben Sie das nie gesagt?\"",
+          "zh": "“您会说日语？为什么从来没说过？”"
+        },
+        {
+          "en": "\"Es hat mich niemand gefragt\", antwortet Tobias.",
+          "zh": "“没有人问过我。”托比亚斯回答。"
+        }
+      ],
+      [
+        {
+          "en": "Zwei Stunden später ist der Vertrag unterschrieben.",
+          "zh": "两个小时后，合同签好了。"
+        },
+        {
+          "en": "Am nächsten Morgen steht eine Tasse Kaffee auf seinem Platz.",
+          "zh": "第二天早上，他的位子上放着一杯咖啡。"
+        },
+        {
+          "en": "Daneben liegt ein Zettel: \"Diesmal habe ich ihn gekocht. Ihr Chef.\"",
+          "zh": "旁边有张纸条：“这次是我煮的。您的老板。”"
+        }
+      ]
+    ],
+    "forms": {
+      "praktikum": "das Praktikum",
+      "großen": "groß",
+      "firma": "die Firma",
+      "kocht": "kochen",
+      "kaffee": "der Kaffee",
+      "wichtige": "wichtig",
+      "kunden": "der Kunde",
+      "bringt": "bringen",
+      "raum": "der Raum",
+      "will": "wollen",
+      "merkt": "merken",
+      "dass": "dass",
+      "übersetzerin": "der Übersetzer",
+      "krank": "krank",
+      "chef": "der Chef",
+      "gäste": "der Gast",
+      "uhren": "die Uhr",
+      "stellt": "stellen",
+      "vorsicht": "die Vorsicht",
+      "heiß": "heiß",
+      "starrt": "starren",
+      "nie": "nie",
+      "stunden": "die Stunde",
+      "vertrag": "der Vertrag",
+      "unterschrieben": "unterschreiben",
+      "daneben": "daneben",
+      "zettel": "der Zettel",
+      "gekocht": "kochen"
+    }
+  },
+  {
+    "id": "de-der-anruf",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "hallo",
+    "to": "draußen",
+    "title": "Der Anruf",
+    "titleZh": "电话",
+    "words": {
+      "hallo": "你好",
+      "fertig": "完成的；准备好的",
+      "bestellen": "点菜；订购",
+      "der Käse": "奶酪（复数同形）",
+      "der Name": "名字（复数 -n）",
+      "allein": "独自的",
+      "mögen": "喜欢（不规则）",
+      "kurz": "短的",
+      "erster": "第一",
+      "die Stimme": "嗓音，声音；选票（复数 -n）",
+      "aufschreiben": "写下，记下（可分）",
+      "wohl": "舒服，健康；大概，可能",
+      "falsch": "错误的",
+      "die Nummer": "号码（复数 -n）",
+      "jetzt": "现在",
+      "böse": "生气的；坏的",
+      "nachdenken": "思考（可分；über +A）",
+      "draußen": "外面",
+      "kalt": "冷的",
+      "schicken": "寄，发送",
+      "wirklich": "真的；真实的",
+      "mehr": "更多",
+      "die Leute": "人们（复数形式）",
+      "dieser": "这个",
+      "das Mal": "次，回（复数 -e）",
+      "der Teller": "盘子（复数同形）"
+    },
+    "text": [
+      [
+        {
+          "en": "\"Hallo, hier ist die Pizzeria Roma. Ihre Bestellung ist fertig.\"",
+          "zh": "“您好，这里是罗马披萨店。您点的餐好了。”"
+        },
+        {
+          "en": "\"Ich habe keine Pizza bestellt\", sagt Frau Keller.",
+          "zh": "“我没有点披萨。”凯勒太太说。"
+        },
+        {
+          "en": "\"Drei große Pizzen mit Käse, auf den Namen Köhler.\"",
+          "zh": "“三个大份奶酪披萨，姓克勒。”"
+        },
+        {
+          "en": "\"Das muss ein Irrtum sein. Ich wohne allein, und ich mag keinen Käse.\"",
+          "zh": "“一定弄错了。我一个人住，而且不喜欢奶酪。”"
+        }
+      ],
+      [
+        {
+          "en": "Am anderen Ende ist es kurz still.",
+          "zh": "电话那头安静了一会儿。"
+        },
+        {
+          "en": "\"Es tut mir leid. Heute ist mein erster Tag\", sagt eine junge Stimme.",
+          "zh": "“对不起，今天是我第一天上班。”一个年轻的声音说。"
+        },
+        {
+          "en": "\"Ich habe wohl die falsche Nummer aufgeschrieben. Jetzt wird mein Chef böse.\"",
+          "zh": "“我大概记错了号码。这下老板要生气了。”"
+        },
+        {
+          "en": "Frau Keller denkt nach. Draußen ist es kalt, und sie hat noch nichts gegessen.",
+          "zh": "凯勒太太想了想。外面很冷，她也还没吃饭。"
+        }
+      ],
+      [
+        {
+          "en": "\"Wissen Sie was?\", sagt sie. \"Schicken Sie mir die Pizzen.\"",
+          "zh": "“这样吧，”她说，“把披萨送过来。”"
+        },
+        {
+          "en": "\"Wirklich? Alle drei?\"",
+          "zh": "“真的吗？三个都要？”"
+        },
+        {
+          "en": "\"Ja. Im Haus wohnen noch mehr Leute, die allein sind.\"",
+          "zh": "“对。这栋楼里还有别的人也是一个人住。”"
+        }
+      ],
+      [
+        {
+          "en": "An diesem Abend klingelt sie zum ersten Mal bei ihren Nachbarn.",
+          "zh": "这天晚上，她第一次按响了邻居们的门铃。"
+        },
+        {
+          "en": "Sie sitzen bis Mitternacht zusammen, essen und erzählen.",
+          "zh": "他们一起坐到半夜，边吃边聊。"
+        },
+        {
+          "en": "Nur den Käse lässt Frau Keller auf dem Teller liegen.",
+          "zh": "只有奶酪，凯勒太太留在了盘子里。"
+        }
+      ]
+    ],
+    "forms": {
+      "hallo": "hallo",
+      "fertig": "fertig",
+      "bestellt": "bestellen",
+      "käse": "der Käse",
+      "namen": "der Name",
+      "allein": "allein",
+      "mag": "mögen",
+      "kurz": "kurz",
+      "erster": "erster",
+      "stimme": "die Stimme",
+      "wohl": "wohl",
+      "falsche": "falsch",
+      "nummer": "die Nummer",
+      "aufgeschrieben": "aufschreiben",
+      "jetzt": "jetzt",
+      "böse": "böse",
+      "denkt": "nachdenken",
+      "draußen": "draußen",
+      "kalt": "kalt",
+      "schicken": "schicken",
+      "wirklich": "wirklich",
+      "mehr": "mehr",
+      "leute": "die Leute",
+      "diesem": "dieser",
+      "mal": "das Mal",
+      "teller": "der Teller"
+    }
+  },
+  {
+    "id": "de-der-streit",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "das Geheimnis",
+    "to": "etwas",
+    "title": "Der Streit",
+    "titleZh": "争吵",
+    "words": {
+      "seit": "自从……以来（+D）",
+      "sprechen": "说话，讲（现在时 e 变 i）",
+      "miteinander": "互相，一起",
+      "der Kindergarten": "幼儿园（复数只有元音变音）",
+      "beginnen": "开始",
+      "das Geheimnis": "秘密（复数 -se）",
+      "du": "你（熟人之间）",
+      "versprechen": "答应，许诺（现在时 e 变 i）；（sich）说错",
+      "schreien": "喊叫，哭叫",
+      "entschuldigen": "原谅；（sich）道歉",
+      "stolz": "自豪的，骄傲的（auf +A）",
+      "die Ecke": "角落，拐角（复数 -n）",
+      "die Klasse": "班级；年级（复数 -n）",
+      "beide": "两个都",
+      "unglücklich": "不幸福的，不幸的",
+      "der Junge": "男孩（复数 -n）",
+      "ärgern": "（sich）生气；惹恼",
+      "zurückgeben": "归还（可分；现在时 e 变 i）",
+      "sofort": "立刻",
+      "rufen": "喊，叫",
+      "fallen": "掉落，摔倒（完成时用 sein；现在时 a 变 ä）",
+      "der Moment": "片刻，时刻（复数 -e）",
+      "niemand": "没有人",
+      "etwas": "某事，一些；有点",
+      "leise": "小声的，轻的",
+      "wegen": "因为，由于（+G）",
+      "die Katze": "猫（复数 -n）"
+    },
+    "text": [
+      [
+        {
+          "en": "Seit drei Tagen sprechen Leonie und Paula nicht miteinander.",
+          "zh": "三天来，莱奥妮和保拉没有说过话。"
+        },
+        {
+          "en": "Dabei sind sie seit dem Kindergarten beste Freundinnen.",
+          "zh": "可她们从幼儿园起就是最好的朋友。"
+        },
+        {
+          "en": "Es begann mit einem kleinen Geheimnis, das Paula weitererzählt hat.",
+          "zh": "事情是从保拉说出去的一个小秘密开始的。"
+        }
+      ],
+      [
+        {
+          "en": "\"Du hast es mir versprochen!\", hat Leonie geschrien.",
+          "zh": "“你答应过我的！”莱奥妮当时喊道。"
+        },
+        {
+          "en": "Paula wollte sich entschuldigen, aber sie war zu stolz.",
+          "zh": "保拉想道歉，却拉不下面子。"
+        },
+        {
+          "en": "Jetzt sitzt jede in einer anderen Ecke der Klasse, und beide sind unglücklich.",
+          "zh": "现在两人各坐在教室的一角，都不开心。"
+        }
+      ],
+      [
+        {
+          "en": "Auf dem Heimweg sieht Paula, wie zwei Jungen Leonie ärgern.",
+          "zh": "回家路上，保拉看见两个男孩在欺负莱奥妮。"
+        },
+        {
+          "en": "Sie nehmen ihr den Rucksack weg und lachen.",
+          "zh": "他们抢走她的书包，哈哈大笑。"
+        },
+        {
+          "en": "Paula denkt nicht lange nach. \"Gebt ihn sofort zurück!\", ruft sie laut.",
+          "zh": "保拉想都没想，大声喊道：“马上还给她！”"
+        },
+        {
+          "en": "Die Jungen lassen den Rucksack fallen und laufen weg.",
+          "zh": "男孩们扔下书包跑了。"
+        }
+      ],
+      [
+        {
+          "en": "Einen Moment lang sagt niemand etwas.",
+          "zh": "有一会儿，谁也没说话。"
+        },
+        {
+          "en": "\"Danke\", sagt Leonie leise. \"Das war mutig.\"",
+          "zh": "“谢谢，”莱奥妮小声说，“你真勇敢。”"
+        },
+        {
+          "en": "\"Es tut mir so leid wegen neulich\", sagt Paula.",
+          "zh": "“上次的事，真对不起。”保拉说。"
+        },
+        {
+          "en": "\"Schon gut. Aber das nächste Geheimnis erzähle ich meiner Katze.\"",
+          "zh": "“没事了。不过下一个秘密，我要讲给我的猫听。”"
+        }
+      ]
+    ],
+    "forms": {
+      "seit": "seit",
+      "sprechen": "sprechen",
+      "miteinander": "miteinander",
+      "kindergarten": "der Kindergarten",
+      "begann": "beginnen",
+      "geheimnis": "das Geheimnis",
+      "du": "du",
+      "versprochen": "versprechen",
+      "geschrien": "schreien",
+      "entschuldigen": "entschuldigen",
+      "stolz": "stolz",
+      "ecke": "die Ecke",
+      "klasse": "die Klasse",
+      "beide": "beide",
+      "unglücklich": "unglücklich",
+      "jungen": "der Junge",
+      "ärgern": "ärgern",
+      "gebt": "zurückgeben",
+      "sofort": "sofort",
+      "ruft": "rufen",
+      "fallen": "fallen",
+      "moment": "der Moment",
+      "niemand": "niemand",
+      "etwas": "etwas",
+      "leise": "leise",
+      "wegen": "wegen",
+      "katze": "die Katze"
+    }
+  },
+  {
+    "id": "de-das-fahrrad",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "der Polizist",
+    "to": "zurück",
+    "title": "Das gestohlene Fahrrad",
+    "titleZh": "被偷的自行车",
+    "words": {
+      "als": "当……时（过去一次）；比",
+      "die Bibliothek": "图书馆（复数 -en）",
+      "das Schloss": "城堡，宫殿；锁（复数 -er，元音变音）",
+      "die Polizei": "警察；警察局（一般不用复数）",
+      "ausfüllen": "填写（可分）",
+      "viel": "许多",
+      "die Hoffnung": "希望（复数 -en）",
+      "der Polizist": "警察（复数 -en；第二、三、四格加 -en；女性 -in）",
+      "das Internet": "互联网（无复数）",
+      "die Anzeige": "广告，启事（复数 -n）",
+      "vorkommen": "发生，出现；觉得，显得（+D）（可分；完成时用 sein）",
+      "bekannt": "有名的；熟悉的",
+      "neu": "新的",
+      "sechzig": "六十",
+      "erkennen": "认出，看清；认识到",
+      "der Park": "公园（复数 -s）",
+      "hinter": "在……后面（+D/+A）",
+      "der Baum": "树（复数 -e，元音变音）",
+      "warten": "等",
+      "der Herr": "先生（复数 -en）",
+      "kaufen": "买",
+      "achtzig": "八十",
+      "bekommen": "得到，收到",
+      "zurück": "回来，返回",
+      "ohne": "没有，不带（+A）",
+      "überlegen": "考虑，思考"
+    },
+    "text": [
+      [
+        {
+          "en": "Als Kemal aus der Bibliothek kommt, ist sein Fahrrad verschwunden.",
+          "zh": "凯末尔从图书馆出来，自行车不见了。"
+        },
+        {
+          "en": "Nur das kaputte Schloss liegt noch auf dem Boden.",
+          "zh": "地上只剩下那把坏了的锁。"
+        },
+        {
+          "en": "Er geht zur Polizei und füllt ein langes Formular aus.",
+          "zh": "他去警察局，填了一张长长的表格。"
+        },
+        {
+          "en": "\"Machen Sie sich nicht zu viel Hoffnung\", sagt der Polizist.",
+          "zh": "“别抱太大希望。”警察说。"
+        }
+      ],
+      [
+        {
+          "en": "Zwei Wochen später sucht Kemal im Internet ein gebrauchtes Rad.",
+          "zh": "两星期后，凯末尔在网上找二手自行车。"
+        },
+        {
+          "en": "Eine Anzeige kommt ihm bekannt vor: \"Blaues Fahrrad, fast neu, sechzig Euro.\"",
+          "zh": "有条广告看着眼熟：“蓝色自行车，几乎全新，六十欧元。”"
+        },
+        {
+          "en": "Auf dem Foto erkennt er den Aufkleber, den er selbst angebracht hat.",
+          "zh": "在照片上，他认出了自己贴的贴纸。"
+        }
+      ],
+      [
+        {
+          "en": "Er trifft sich mit dem Verkäufer im Park. Hinter einem Baum wartet die Polizei.",
+          "zh": "他约卖家在公园见面，警察等在一棵树后面。"
+        },
+        {
+          "en": "Der Verkäufer ist ein älterer Herr mit Krawatte.",
+          "zh": "卖家是一位打领带的老先生。"
+        },
+        {
+          "en": "\"Ich habe es letzte Woche auf dem Flohmarkt gekauft\", sagt er erschrocken. \"Für achtzig Euro!\"",
+          "zh": "“这是我上星期在跳蚤市场买的，”他吃惊地说，“花了八十欧元！”"
+        },
+        {
+          "en": "Er hat sogar eine Quittung.",
+          "zh": "他甚至有收据。"
+        }
+      ],
+      [
+        {
+          "en": "Kemal bekommt sein Rad zurück, und der Herr steht ohne Geld und ohne Rad da.",
+          "zh": "凯末尔拿回了自行车，那位先生却钱和车都没了。"
+        },
+        {
+          "en": "\"Es war für meinen Enkel, aber es ist ihm zu groß\", sagt er traurig.",
+          "zh": "“是买给我孙子的，可是对他来说太大了。”他难过地说。"
+        },
+        {
+          "en": "Kemal überlegt. \"Ich habe noch mein altes Kinderrad im Keller. Möchten Sie es haben?\"",
+          "zh": "凯末尔想了想：“我地下室里还有小时候的旧自行车，您想要吗？”"
+        }
+      ]
+    ],
+    "forms": {
+      "als": "als",
+      "bibliothek": "die Bibliothek",
+      "schloss": "das Schloss",
+      "polizei": "die Polizei",
+      "füllt": "ausfüllen",
+      "viel": "viel",
+      "hoffnung": "die Hoffnung",
+      "polizist": "der Polizist",
+      "internet": "das Internet",
+      "anzeige": "die Anzeige",
+      "bekannt": "bekannt",
+      "neu": "neu",
+      "sechzig": "sechzig",
+      "erkennt": "erkennen",
+      "park": "der Park",
+      "hinter": "hinter",
+      "baum": "der Baum",
+      "wartet": "warten",
+      "herr": "der Herr",
+      "gekauft": "kaufen",
+      "achtzig": "achtzig",
+      "bekommt": "bekommen",
+      "zurück": "zurück",
+      "ohne": "ohne",
+      "überlegt": "überlegen"
+    }
+  },
+  {
+    "id": "de-schneetag",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "glatt",
+    "to": "weiter",
+    "title": "Schneefrei",
+    "titleZh": "下雪停课",
+    "words": {
+      "halb": "一半的；（钟点）差半小时",
+      "der Meter": "米（复数同形）",
+      "glatt": "光滑的；平整的",
+      "melden": "报告，通知；（sich）联系，报到，举手",
+      "das Radio": "收音机，广播（复数 -s）",
+      "ausfallen": "取消，停课；脱落（可分；现在时 a 变 ä；完成时用 sein）",
+      "der Unterricht": "课，上课（一般不用复数）",
+      "tanzen": "跳舞",
+      "die Freude": "高兴，喜悦（复数 -n）",
+      "durch": "穿过（+A）",
+      "holen": "去拿，去取",
+      "der Berg": "山（复数 -e）",
+      "der Schnee": "雪（无复数）",
+      "das Dach": "屋顶（复数 -er，元音变音）",
+      "die Tür": "门（复数 -en）",
+      "doch": "（反驳否定问句）不，……；可是；到底",
+      "frei": "空着的；自由的，有空的",
+      "die Hand": "手（复数 -e，元音变音）",
+      "herein": "进来",
+      "das Paar": "一对（伴侣）；一双（复数 -e）",
+      "golden": "金色的，金的",
+      "etwa": "大约；难道",
+      "morgen": "明天",
+      "wie": "怎样，如何；像……一样",
+      "man": "人们，有人",
+      "hoffentlich": "但愿",
+      "weiter": "继续；更远"
+    },
+    "text": [
+      [
+        {
+          "en": "In der Nacht hat es einen halben Meter geschneit.",
+          "zh": "夜里下了半米厚的雪。"
+        },
+        {
+          "en": "Die Straßen sind glatt, und kein Bus fährt.",
+          "zh": "路很滑，公交车都停了。"
+        },
+        {
+          "en": "Um sieben Uhr meldet das Radio: \"Heute fällt der Unterricht aus.\"",
+          "zh": "七点，广播里说：“今天停课。”"
+        },
+        {
+          "en": "Ben und Lotte tanzen vor Freude durch die Küche.",
+          "zh": "本和洛特高兴得在厨房里跳舞。"
+        }
+      ],
+      [
+        {
+          "en": "Sie holen den Schlitten aus der Garage und laufen auf den Berg.",
+          "zh": "他们从车库里拿出雪橇，跑到山上。"
+        },
+        {
+          "en": "Der Schnee liegt auf den Dächern, auf den Zäunen und auf den Ästen.",
+          "zh": "屋顶上、篱笆上、树枝上，到处是雪。"
+        },
+        {
+          "en": "Hinter dem letzten Haus wohnt der alte Herr Voss.",
+          "zh": "最后一座房子后面住着福斯老先生。"
+        },
+        {
+          "en": "Vor seiner Tür liegt so viel Schnee, dass er nicht hinauskommt.",
+          "zh": "他门前的雪太厚，他出不来。"
+        }
+      ],
+      [
+        {
+          "en": "\"Wir haben doch frei\", sagt Ben, aber Lotte nimmt schon die Schaufel.",
+          "zh": "“我们放假呢。”本说，可洛特已经拿起了铲子。"
+        },
+        {
+          "en": "Nach einer Stunde ist der Weg zum Haus frei, und ihre Hände sind eiskalt.",
+          "zh": "一个小时后，通往房子的路清出来了，他们的手冻得冰凉。"
+        },
+        {
+          "en": "Herr Voss bittet sie herein und kocht heiße Schokolade.",
+          "zh": "福斯先生请他们进屋，煮了热巧克力。"
+        }
+      ],
+      [
+        {
+          "en": "An der Wand hängt ein Paar alte Skier und eine goldene Medaille.",
+          "zh": "墙上挂着一副旧滑雪板和一枚金牌。"
+        },
+        {
+          "en": "\"Sind Sie etwa ein Olympiasieger?\", fragt Lotte.",
+          "zh": "“您该不会是奥运冠军吧？”洛特问。"
+        },
+        {
+          "en": "\"Das ist lange her\", sagt er. \"Morgen zeige ich euch, wie man richtig Ski fährt.\"",
+          "zh": "“那是很久以前的事了，”他说，“明天我教你们怎么好好滑雪。”"
+        },
+        {
+          "en": "\"Hoffentlich schneit es weiter\", flüstert Ben.",
+          "zh": "“但愿雪一直下。”本小声说。"
+        }
+      ]
+    ],
+    "forms": {
+      "halben": "halb",
+      "meter": "der Meter",
+      "glatt": "glatt",
+      "meldet": "melden",
+      "radio": "das Radio",
+      "fällt": "ausfallen",
+      "unterricht": "der Unterricht",
+      "tanzen": "tanzen",
+      "freude": "die Freude",
+      "durch": "durch",
+      "holen": "holen",
+      "berg": "der Berg",
+      "schnee": "der Schnee",
+      "dächern": "das Dach",
+      "tür": "die Tür",
+      "doch": "doch",
+      "frei": "frei",
+      "hände": "die Hand",
+      "herein": "herein",
+      "paar": "das Paar",
+      "goldene": "golden",
+      "etwa": "etwa",
+      "morgen": "morgen",
+      "wie": "wie",
+      "man": "man",
+      "hoffentlich": "hoffentlich",
+      "weiter": "weiter"
+    }
+  },
+  {
+    "id": "de-bewerbung",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "arbeitslos",
+    "to": "bei",
+    "title": "Das Vorstellungsgespräch",
+    "titleZh": "面试",
+    "words": {
+      "arbeitslos": "失业的",
+      "schreiben": "写",
+      "vierzig": "四十",
+      "die Bewerbung": "申请，求职信（复数 -en）",
+      "meistens": "大多，通常",
+      "manchmal": "有时",
+      "erfahren": "得知；经历（现在时 a 变 ä）；有经验的",
+      "bei": "在……附近；在……那里（+D）",
+      "jung": "年轻的",
+      "das Unternehmen": "企业，公司（复数同形）",
+      "der Mitarbeiter": "员工（复数同形；女性 -in）",
+      "höchstens": "最多，至多",
+      "ehrlich": "诚实的",
+      "verstehen": "理解，听懂",
+      "das Spiel": "游戏；比赛（复数 -e）",
+      "das Büro": "办公室（复数 -s）",
+      "die Rechnung": "账单（复数 -en）",
+      "Ihr": "您的，你们的（尊称）",
+      "der Vermieter": "房东（复数同形；女性 -in）",
+      "enden": "结束",
+      "die Wand": "墙（复数 -e，元音变音）",
+      "kreativ": "有创意的",
+      "ruhig": "安静的",
+      "die Ordnung": "整齐；秩序（一般不用复数）",
+      "müssen": "必须（不规则）",
+      "gewöhnen": "（sich）习惯（an +A）"
+    },
+    "text": [
+      [
+        {
+          "en": "Herr Yilmaz ist fünfundfünfzig und seit einem Jahr arbeitslos.",
+          "zh": "伊尔马兹先生五十五岁，失业一年了。"
+        },
+        {
+          "en": "Seine Firma hat geschlossen, und er hat schon vierzig Bewerbungen geschrieben.",
+          "zh": "他的公司倒闭了，他已经写了四十封求职信。"
+        },
+        {
+          "en": "Meistens bekommt er keine Antwort. Manchmal steht dort: \"Sie sind leider zu erfahren.\"",
+          "zh": "多数时候没有回音，有时信里写着：“很遗憾，您资历太深了。”"
+        }
+      ],
+      [
+        {
+          "en": "Heute hat er einen Termin bei einem jungen Unternehmen für Computerspiele.",
+          "zh": "今天，他要去一家年轻的电脑游戏公司面试。"
+        },
+        {
+          "en": "Alle Mitarbeiter tragen Turnschuhe. Er trägt seinen besten Anzug.",
+          "zh": "所有员工都穿运动鞋，他却穿着最好的西装。"
+        },
+        {
+          "en": "\"Warum möchten Sie hier arbeiten?\", fragt die Chefin. Sie ist höchstens dreißig.",
+          "zh": "“您为什么想在这儿工作？”老板问。她最多三十岁。"
+        },
+        {
+          "en": "\"Ehrlich gesagt verstehe ich nichts von Spielen\", antwortet er.",
+          "zh": "“说实话，我不懂游戏。”他回答。"
+        }
+      ],
+      [
+        {
+          "en": "\"Aber auf dem Weg zu diesem Büro habe ich drei Rechnungen auf dem Boden gesehen.\"",
+          "zh": "“不过在来办公室的路上，我看见地上有三张账单。”"
+        },
+        {
+          "en": "\"In der Küche brennt am helllichten Tag das Licht, und Ihr Vertrag mit dem Vermieter endet morgen. Er hängt an der Wand.\"",
+          "zh": "“大白天的，厨房还亮着灯，你们的租房合同明天就到期了，它就挂在墙上。”"
+        },
+        {
+          "en": "Die Chefin wird blass und sieht auf das Papier.",
+          "zh": "老板脸色发白，看了看那张纸。"
+        }
+      ],
+      [
+        {
+          "en": "\"Sie können kreative Spiele machen\", sagt er ruhig. \"Ich kann Ordnung machen.\"",
+          "zh": "“你们会做有创意的游戏，”他平静地说，“我会把事情管得井井有条。”"
+        },
+        {
+          "en": "Eine Woche später hat Herr Yilmaz einen Schreibtisch und einen Schlüssel.",
+          "zh": "一星期后，伊尔马兹先生有了办公桌和钥匙。"
+        },
+        {
+          "en": "Nur an die Turnschuhe muss er sich noch gewöhnen.",
+          "zh": "只有运动鞋，他还得慢慢习惯。"
+        }
+      ]
+    ],
+    "forms": {
+      "arbeitslos": "arbeitslos",
+      "vierzig": "vierzig",
+      "bewerbungen": "die Bewerbung",
+      "geschrieben": "schreiben",
+      "meistens": "meistens",
+      "manchmal": "manchmal",
+      "erfahren": "erfahren",
+      "bei": "bei",
+      "jungen": "jung",
+      "unternehmen": "das Unternehmen",
+      "mitarbeiter": "der Mitarbeiter",
+      "höchstens": "höchstens",
+      "ehrlich": "ehrlich",
+      "verstehe": "verstehen",
+      "spielen": "das Spiel",
+      "büro": "das Büro",
+      "rechnungen": "die Rechnung",
+      "ihr": "Ihr",
+      "vermieter": "der Vermieter",
+      "endet": "enden",
+      "wand": "die Wand",
+      "kreative": "kreativ",
+      "spiele": "das Spiel",
+      "ruhig": "ruhig",
+      "ordnung": "die Ordnung",
+      "muss": "müssen",
+      "gewöhnen": "gewöhnen"
+    }
+  },
+  {
+    "id": "de-erfindung",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "das Experiment",
+    "to": "über",
+    "title": "Der Versuch",
+    "titleZh": "实验",
+    "words": {
+      "das Experiment": "实验（复数 -e）",
+      "mischen": "混合；洗（牌）",
+      "weiß": "白色的",
+      "das Salz": "盐（无复数）",
+      "so": "这样；这么",
+      "meinen": "认为；指的是",
+      "das Glas": "玻璃杯；玻璃（复数 -er，元音变音）",
+      "passieren": "发生（完成时用 sein）",
+      "über": "在……上方；关于（+D/+A）",
+      "der Stuhl": "椅子（复数 -e，元音变音）",
+      "der Schüler": "（中小学）学生（复数同形；女性 -in）",
+      "das Fenster": "窗户（复数同形）",
+      "hart": "硬的；艰苦的",
+      "aussehen": "看起来（现在时 e 变 ie；可分）",
+      "vorsichtig": "小心的",
+      "darauf": "对此；在它上面",
+      "leicht": "容易的；轻的",
+      "stabil": "稳固的，稳定的",
+      "völlig": "完全；完全的",
+      "interessant": "有趣的",
+      "genau": "准确的；正是",
+      "beschreiben": "描述",
+      "notieren": "记下",
+      "das Glück": "运气；幸福（一般不用复数）",
+      "eins": "一"
+    },
+    "text": [
+      [
+        {
+          "en": "\"Heute machen wir ein Experiment\", sagt die Chemielehrerin.",
+          "zh": "“今天我们做个实验。”化学老师说。"
+        },
+        {
+          "en": "\"Arbeitet zu zweit, und lest zuerst die Anleitung.\"",
+          "zh": "“两人一组，先看说明。”"
+        },
+        {
+          "en": "Finn und Amira mischen eine weiße Flüssigkeit mit Salz.",
+          "zh": "芬恩和阿米拉把一种白色液体和盐混在一起。"
+        },
+        {
+          "en": "\"Muss man das nicht erst erhitzen?\", fragt Amira.",
+          "zh": "“不是要先加热吗？”阿米拉问。"
+        },
+        {
+          "en": "\"Das geht auch so\", meint Finn und schüttelt das Glas.",
+          "zh": "“这样也行。”芬恩说着，摇了摇杯子。"
+        }
+      ],
+      [
+        {
+          "en": "Es passiert nichts. Dann beginnt es leise zu zischen.",
+          "zh": "什么也没发生。然后，杯子里开始轻轻地嘶嘶作响。"
+        },
+        {
+          "en": "Weißer Schaum läuft über den Tisch, auf die Stühle und in Finns Tasche.",
+          "zh": "白色泡沫流到桌上、椅子上，还流进了芬恩的包里。"
+        },
+        {
+          "en": "Einige Schüler schreien, andere filmen mit dem Handy.",
+          "zh": "有些学生尖叫，有些用手机拍视频。"
+        }
+      ],
+      [
+        {
+          "en": "\"Nicht anfassen! Alle ans Fenster!\", ruft die Lehrerin.",
+          "zh": "“别碰！都到窗边去！”老师喊道。"
+        },
+        {
+          "en": "Der Schaum wird langsam hart und sieht aus wie ein kleiner Berg.",
+          "zh": "泡沫慢慢变硬，看上去像座小山。"
+        },
+        {
+          "en": "Die Lehrerin klopft vorsichtig darauf. Er ist leicht und sehr stabil.",
+          "zh": "老师小心地敲了敲，它又轻又结实。"
+        }
+      ],
+      [
+        {
+          "en": "\"Das ist völlig falsch\", sagt sie, \"und sehr interessant.\"",
+          "zh": "“这完全做错了，”她说，“而且非常有意思。”"
+        },
+        {
+          "en": "\"Könnt ihr genau beschreiben, was ihr gemacht habt?\"",
+          "zh": "“你们能准确描述一下做了什么吗？”"
+        },
+        {
+          "en": "Finn sieht Amira an. Amira hat zum Glück alles notiert.",
+          "zh": "芬恩看看阿米拉。幸好阿米拉全都记下来了。"
+        },
+        {
+          "en": "Seitdem steht der kleine Berg im Schrank der Schule, mit einem Schild: \"Fehler Nummer eins\".",
+          "zh": "从那以后，那座小山就摆在学校的柜子里，牌子上写着：“一号错误”。"
+        }
+      ]
+    ],
+    "forms": {
+      "experiment": "das Experiment",
+      "mischen": "mischen",
+      "weiße": "weiß",
+      "salz": "das Salz",
+      "so": "so",
+      "meint": "meinen",
+      "glas": "das Glas",
+      "passiert": "passieren",
+      "weißer": "weiß",
+      "über": "über",
+      "stühle": "der Stuhl",
+      "schüler": "der Schüler",
+      "fenster": "das Fenster",
+      "hart": "hart",
+      "vorsichtig": "vorsichtig",
+      "darauf": "darauf",
+      "leicht": "leicht",
+      "stabil": "stabil",
+      "völlig": "völlig",
+      "interessant": "interessant",
+      "genau": "genau",
+      "beschreiben": "beschreiben",
+      "glück": "das Glück",
+      "notiert": "notieren",
+      "eins": "eins"
+    }
+  },
+  {
+    "id": "de-die-mauer",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "die Grenze",
+    "to": "unter",
+    "title": "Der Brief aus dem Osten",
+    "titleZh": "来自东边的信",
+    "words": {
+      "die Mauer": "墙，围墙（复数 -n）",
+      "bauen": "建造",
+      "das Jahr": "年（复数 -e）",
+      "der Westen": "西方，西部（无复数）",
+      "die Stadt": "城市（复数 -e，元音变音）",
+      "der Osten": "东方，东部（无复数）",
+      "die Nacht": "夜里（复数 -e，元音变音）",
+      "die Grenze": "边界；限度（复数 -n）",
+      "winken": "挥手，招手（+D）",
+      "die Seite": "边，面；页（复数 -n）",
+      "der Brief": "信（复数 -e）",
+      "ankommen": "到达（可分；完成时用 sein）",
+      "heiraten": "结婚",
+      "selten": "稀少的，罕见的；很少",
+      "vor": "在……前（+D/+A）",
+      "der Fernseher": "电视机（复数同形）",
+      "der Mensch": "人（复数 -en）",
+      "weinen": "哭",
+      "der Mann": "男人；丈夫（复数 -er，元音变音）",
+      "das Haar": "头发（复数 -e）",
+      "unter": "在……下（+D/+A）",
+      "der Arm": "胳膊（复数 -e）",
+      "stören": "打扰",
+      "die Post": "邮局；邮件（一般不用复数）"
+    },
+    "text": [
+      [
+        {
+          "en": "Als die Mauer gebaut wurde, war Renate neunzehn Jahre alt.",
+          "zh": "柏林墙修起来的时候，雷娜特十九岁。"
+        },
+        {
+          "en": "Sie lebte im Westen der Stadt, ihr Freund Karl im Osten.",
+          "zh": "她住在城市的西边，男朋友卡尔住在东边。"
+        },
+        {
+          "en": "Über Nacht wurde aus einer Straße eine Grenze.",
+          "zh": "一夜之间，一条街变成了边界。"
+        }
+      ],
+      [
+        {
+          "en": "Anfangs winkten sie sich von zwei Fenstern aus zu.",
+          "zh": "起初，他们隔着两扇窗户互相挥手。"
+        },
+        {
+          "en": "Dann wurden die Fenster auf der anderen Seite zugemauert.",
+          "zh": "后来，对面的窗户被砖封上了。"
+        },
+        {
+          "en": "Karl schrieb Briefe, doch viele kamen nie an, und andere waren geöffnet worden.",
+          "zh": "卡尔写信来，可许多信没有寄到，还有些被人拆开过。"
+        },
+        {
+          "en": "\"Warte nicht auf mich\", stand im letzten.",
+          "zh": "最后一封信里写着：“别等我了。”"
+        }
+      ],
+      [
+        {
+          "en": "Renate heiratete, bekam zwei Kinder und sprach selten von früher.",
+          "zh": "雷娜特结了婚，有了两个孩子，很少说起从前。"
+        },
+        {
+          "en": "Im November 1989 saß sie vor dem Fernseher und traute ihren Augen nicht.",
+          "zh": "1989 年 11 月，她坐在电视机前，不敢相信自己的眼睛。"
+        },
+        {
+          "en": "Die Grenze war offen. Tausende Menschen umarmten sich und weinten.",
+          "zh": "边界开放了，成千上万的人拥抱着，哭着。"
+        }
+      ],
+      [
+        {
+          "en": "Drei Tage später klingelte es an ihrer Tür.",
+          "zh": "三天后，她家的门铃响了。"
+        },
+        {
+          "en": "Draußen stand ein Mann mit grauen Haaren und einem Paket unter dem Arm.",
+          "zh": "门外站着一个头发花白的男人，胳膊下夹着一个包裹。"
+        },
+        {
+          "en": "\"Ich wollte nicht stören\", sagte er. \"Ich bringe nur die Post.\"",
+          "zh": "“我不想打扰你，”他说，“我只是来送信的。”"
+        },
+        {
+          "en": "In dem Paket lagen achtundzwanzig Briefe, für jedes Jahr einer.",
+          "zh": "包裹里有二十八封信，一年一封。"
+        }
+      ]
+    ],
+    "forms": {
+      "mauer": "die Mauer",
+      "gebaut": "bauen",
+      "jahre": "das Jahr",
+      "westen": "der Westen",
+      "stadt": "die Stadt",
+      "osten": "der Osten",
+      "nacht": "die Nacht",
+      "grenze": "die Grenze",
+      "winkten": "winken",
+      "seite": "die Seite",
+      "briefe": "der Brief",
+      "kamen": "ankommen",
+      "heiratete": "heiraten",
+      "selten": "selten",
+      "vor": "vor",
+      "fernseher": "der Fernseher",
+      "menschen": "der Mensch",
+      "weinten": "weinen",
+      "mann": "der Mann",
+      "haaren": "das Haar",
+      "unter": "unter",
+      "arm": "der Arm",
+      "stören": "stören",
+      "post": "die Post",
+      "jahr": "das Jahr"
+    }
+  },
+  {
+    "id": "de-klimawandel",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "der Stein",
+    "to": "der Abstand",
+    "title": "Der Gletscher",
+    "titleZh": "冰川",
+    "words": {
+      "der Tourist": "游客（复数 -en；第二、三、四格加 -en；女性 -in）",
+      "das Eis": "冰淇淋；冰（无复数）",
+      "direkt": "直接的；直接，正好",
+      "das Hotel": "酒店，宾馆（复数 -s）",
+      "die Gruppe": "小组，一群（复数 -n）",
+      "der Stein": "石头（复数 -e）",
+      "wandern": "徒步（完成时用 sein）",
+      "das Mädchen": "女孩（复数同形）",
+      "zeigen": "给……看；指",
+      "neben": "在……旁边（+D/+A）",
+      "der Weg": "路，道路（复数 -e）",
+      "die Zahl": "数字；数目（复数 -en）",
+      "der Sohn": "儿子（复数 -e，元音变音）",
+      "geboren": "出生的",
+      "damals": "当时，那时",
+      "reichen": "足够；递给",
+      "bis": "到……为止（+A）",
+      "hierher": "到这里来",
+      "die Kurve": "弯道；曲线（复数 -n）",
+      "der Abstand": "距离，间隔（复数 -e，元音变音）",
+      "endlich": "终于",
+      "der Wissenschaftler": "科学家（复数同形；女性 -in）",
+      "verschwinden": "消失，不见（完成时用 sein）",
+      "hundert": "一百",
+      "die Frage": "问题（复数 -n）",
+      "das Wort": "单词，词（复数 -er，元音变音）",
+      "der Abend": "晚上（复数 -e）"
+    },
+    "text": [
+      [
+        {
+          "en": "Seit vierzig Jahren führt Urs Touristen auf den Gletscher.",
+          "zh": "四十年来，乌尔斯一直带游客上冰川。"
+        },
+        {
+          "en": "Früher begann das Eis direkt hinter dem Hotel.",
+          "zh": "从前，酒店后面就是冰。"
+        },
+        {
+          "en": "Heute muss die Gruppe erst zwei Stunden über graue Steine wandern.",
+          "zh": "如今，一队人得先在灰色的石头上走两个小时。"
+        }
+      ],
+      [
+        {
+          "en": "\"Wo ist denn der Gletscher?\", fragt ein Mädchen aus Spanien.",
+          "zh": "“冰川在哪儿呢？”一个来自西班牙的女孩问。"
+        },
+        {
+          "en": "Urs zeigt auf einen Pfahl neben dem Weg. Darauf steht eine Zahl: 1985.",
+          "zh": "乌尔斯指着路边的一根木桩，上面写着一个数字：1985。"
+        },
+        {
+          "en": "\"In dem Jahr wurde mein Sohn geboren. Damals reichte das Eis bis hierher.\"",
+          "zh": "“那年我儿子出生，当时冰一直到这里。”"
+        },
+        {
+          "en": "Nach jeder Kurve kommt ein neuer Pfahl: 1995, 2005, 2015.",
+          "zh": "每转过一个弯就有一根新木桩：1995、2005、2015。"
+        },
+        {
+          "en": "Die Abstände werden immer größer. Niemand macht mehr Witze.",
+          "zh": "间距越来越大，没有人再开玩笑了。"
+        }
+      ],
+      [
+        {
+          "en": "Endlich stehen sie vor dem Eis. Man hört es tropfen.",
+          "zh": "他们终于站在了冰前，能听见滴水的声音。"
+        },
+        {
+          "en": "\"Wissenschaftler sagen, dass er in dreißig Jahren verschwunden sein wird\", erklärt Urs.",
+          "zh": "“科学家说，三十年后它就会消失。”乌尔斯解释说。"
+        },
+        {
+          "en": "\"Und was machen Sie dann?\", fragt das Mädchen.",
+          "zh": "“那您怎么办呢？”女孩问。"
+        },
+        {
+          "en": "\"Dann bin ich hundert. Die Frage ist, was du dann machst.\"",
+          "zh": "“那时我一百岁了。问题是，那时你做什么。”"
+        }
+      ],
+      [
+        {
+          "en": "Auf dem Rückweg spricht sie kein Wort.",
+          "zh": "回去的路上，她一句话也没说。"
+        },
+        {
+          "en": "Am Abend fragt sie an der Rezeption nach dem Bus. Den Mietwagen gibt ihre Familie zurück.",
+          "zh": "晚上，她去前台打听公共汽车。她家把租来的车退掉了。"
+        }
+      ]
+    ],
+    "forms": {
+      "touristen": "der Tourist",
+      "eis": "das Eis",
+      "direkt": "direkt",
+      "hotel": "das Hotel",
+      "gruppe": "die Gruppe",
+      "steine": "der Stein",
+      "wandern": "wandern",
+      "mädchen": "das Mädchen",
+      "zeigt": "zeigen",
+      "neben": "neben",
+      "weg": "der Weg",
+      "zahl": "die Zahl",
+      "sohn": "der Sohn",
+      "geboren": "geboren",
+      "damals": "damals",
+      "reichte": "reichen",
+      "bis": "bis",
+      "hierher": "hierher",
+      "kurve": "die Kurve",
+      "abstände": "der Abstand",
+      "endlich": "endlich",
+      "wissenschaftler": "der Wissenschaftler",
+      "verschwunden": "verschwinden",
+      "hundert": "hundert",
+      "frage": "die Frage",
+      "wort": "das Wort",
+      "abend": "der Abend"
+    }
+  },
+  {
+    "id": "de-die-wahl",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "der Bürgermeister",
+    "to": "der Parkplatz",
+    "title": "Die jüngste Kandidatin",
+    "titleZh": "最年轻的候选人",
+    "words": {
+      "der Ort": "地方，地点（复数 -e）",
+      "schließen": "关上；关门",
+      "der Bürgermeister": "市长（复数同形；女性 -in）",
+      "der Jugendliche": "青少年（按形容词变化）",
+      "protestieren": "抗议（gegen +A）",
+      "das Rathaus": "市政厅（复数 -er，元音变音）",
+      "beschließen": "决定，决议",
+      "gerade": "正在；刚刚",
+      "achtzehn": "十八",
+      "die Erfahrung": "经验（复数 -en）",
+      "der Vater": "父亲（复数只有元音变音）",
+      "das Haus": "房子（复数 -er，元音变音）",
+      "derselbe": "同一个",
+      "die Antwort": "回答，答案（复数 -en）",
+      "wünschen": "祝愿；希望得到",
+      "der Parkplatz": "停车场，停车位（复数 -e，元音变音）",
+      "jemand": "有人，某人",
+      "die Eltern": "父母（复数形式）",
+      "suchen": "找",
+      "die Betreuung": "照料；指导（无复数）",
+      "der Vorschlag": "建议（复数 -e，元音变音）",
+      "der Club": "俱乐部；夜店（复数 -s）",
+      "das Kind": "孩子（复数 -er）",
+      "die Jugend": "青年时代；青年人（无复数）"
+    },
+    "text": [
+      [
+        {
+          "en": "In dem kleinen Ort Neudorf soll der Jugendclub geschlossen werden.",
+          "zh": "在小镇诺伊多夫，青少年活动中心要关门了。"
+        },
+        {
+          "en": "\"Dafür ist kein Geld da\", erklärt der Bürgermeister.",
+          "zh": "“没有这笔钱。”镇长解释说。"
+        },
+        {
+          "en": "Die Jugendlichen protestieren vor dem Rathaus, aber niemand hört ihnen zu.",
+          "zh": "年轻人在市政厅前抗议，可是没人听他们的。"
+        }
+      ],
+      [
+        {
+          "en": "Da beschließt Elif, für den Gemeinderat zu kandidieren. Sie ist gerade achtzehn geworden.",
+          "zh": "于是艾丽芙决定竞选镇议员，她刚满十八岁。"
+        },
+        {
+          "en": "\"Dir fehlt die Erfahrung\", sagt ihr Vater.",
+          "zh": "“你缺少经验。”爸爸对她说。"
+        },
+        {
+          "en": "\"Dann sammle ich welche\", antwortet sie.",
+          "zh": "“那我就去积累。”她回答。"
+        },
+        {
+          "en": "Sechs Wochen lang geht sie von Haus zu Haus und stellt allen dieselbe Frage: \"Was fehlt Ihnen hier?\"",
+          "zh": "六个星期里，她挨家挨户地走访，问大家同一个问题：“您觉得这里缺什么？”"
+        }
+      ],
+      [
+        {
+          "en": "Die Antworten überraschen sie.",
+          "zh": "得到的回答让她吃惊。"
+        },
+        {
+          "en": "Die Alten wünschen sich keinen neuen Parkplatz, sondern jemanden zum Reden.",
+          "zh": "老人们想要的不是新停车场，而是有人说说话。"
+        },
+        {
+          "en": "Die Eltern suchen eine Betreuung für den Nachmittag.",
+          "zh": "家长们在找下午能照看孩子的地方。"
+        }
+      ],
+      [
+        {
+          "en": "In ihrer ersten Rede im Rathaus macht Elif einen Vorschlag.",
+          "zh": "艾丽芙第一次在市政厅发言时，提出了一个建议。"
+        },
+        {
+          "en": "\"Wir schließen den Club nicht. Wir öffnen ihn für alle.\"",
+          "zh": "“我们不关活动中心，我们让它对所有人开放。”"
+        },
+        {
+          "en": "Vormittags treffen sich dort nun die Senioren, nachmittags lernen die Kinder, abends gehört er der Jugend.",
+          "zh": "现在，上午老年人在那里聚会，下午孩子们学习，晚上归年轻人。"
+        },
+        {
+          "en": "Der Bürgermeister kommt jeden Donnerstag. Zum Kartenspielen, sagt er.",
+          "zh": "镇长每个星期四都来。他说是来打牌的。"
+        }
+      ]
+    ],
+    "forms": {
+      "ort": "der Ort",
+      "geschlossen": "schließen",
+      "bürgermeister": "der Bürgermeister",
+      "jugendlichen": "der Jugendliche",
+      "protestieren": "protestieren",
+      "rathaus": "das Rathaus",
+      "beschließt": "beschließen",
+      "gerade": "gerade",
+      "achtzehn": "achtzehn",
+      "erfahrung": "die Erfahrung",
+      "vater": "der Vater",
+      "haus": "das Haus",
+      "dieselbe": "derselbe",
+      "antworten": "die Antwort",
+      "wünschen": "wünschen",
+      "parkplatz": "der Parkplatz",
+      "jemanden": "jemand",
+      "eltern": "die Eltern",
+      "suchen": "suchen",
+      "betreuung": "die Betreuung",
+      "vorschlag": "der Vorschlag",
+      "schließen": "schließen",
+      "club": "der Club",
+      "kinder": "das Kind",
+      "jugend": "die Jugend"
+    }
+  },
+  {
+    "id": "de-nachtschicht",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "der Schmerz",
+    "to": "der Kapitän",
+    "title": "Nachtschicht",
+    "titleZh": "夜班",
+    "words": {
+      "um": "（钟点）在；围绕（+A）",
+      "still": "安静的",
+      "acht": "八",
+      "der Schmerz": "疼痛（复数 -en）",
+      "nein": "不，不是",
+      "operieren": "做手术",
+      "gegen": "反对；对着；将近（+A）",
+      "früher": "以前；更早",
+      "der Kapitän": "船长；队长（复数 -e；女性 -in）",
+      "erzählen": "讲，讲述",
+      "der Sturm": "暴风雨，风暴（复数 -e，元音变音）",
+      "der Stern": "星星（复数 -e）",
+      "das Land": "国家；乡下；陆地（复数 -er，元音变音）",
+      "schlimm": "糟糕的，严重的",
+      "singen": "唱歌",
+      "der Koch": "厨师（复数 -e，元音变音；女性 -in，元音变音）",
+      "seitdem": "从那以后；自从",
+      "einschlafen": "睡着（可分；现在时 a 变 ä；完成时用 sein）",
+      "die Operation": "手术（复数 -en）",
+      "dauern": "持续",
+      "vier": "四",
+      "aufwachen": "醒来（可分；完成时用 sein）",
+      "der Flur": "走廊，过道（复数 -e）",
+      "ziemlich": "相当；相当大的",
+      "leben": "生活；活着"
+    },
+    "text": [
+      [
+        {
+          "en": "Um drei Uhr nachts ist es auf der Station still.",
+          "zh": "凌晨三点，病房里很安静。"
+        },
+        {
+          "en": "Krankenpfleger Samuel geht mit einer kleinen Lampe von Zimmer zu Zimmer.",
+          "zh": "护士萨穆埃尔拿着一盏小灯，一间一间地查房。"
+        },
+        {
+          "en": "In Zimmer acht liegt Herr Brandt, zweiundneunzig, und kann nicht schlafen.",
+          "zh": "八号房里躺着九十二岁的勃兰特先生，他睡不着。"
+        }
+      ],
+      [
+        {
+          "en": "\"Haben Sie Schmerzen?\", fragt Samuel leise.",
+          "zh": "“您疼吗？”萨穆埃尔轻声问。"
+        },
+        {
+          "en": "\"Nein. Aber morgen werde ich operiert, und ich habe Angst.\"",
+          "zh": "“不疼。可是明天要做手术，我害怕。”"
+        },
+        {
+          "en": "Samuel weiß, dass gegen Angst keine Tablette hilft. Er setzt sich ans Bett.",
+          "zh": "萨穆埃尔知道，害怕是没有药可治的。他在床边坐下。"
+        },
+        {
+          "en": "\"Was haben Sie früher gemacht?\"",
+          "zh": "“您以前是做什么的？”"
+        }
+      ],
+      [
+        {
+          "en": "\"Ich war Kapitän.\" Und der alte Mann beginnt zu erzählen.",
+          "zh": "“我是船长。”老人开始讲起来。"
+        },
+        {
+          "en": "Von Stürmen vor Afrika, von Walen und von Sternen, die man an Land nie sieht.",
+          "zh": "讲非洲海边的风暴，讲鲸鱼，讲陆地上永远看不到的星星。"
+        },
+        {
+          "en": "\"In der schlimmsten Nacht hat unser Koch gesungen, bis die Sonne aufging\", sagt er. \"Seitdem weiß ich: Man muss nur jemanden hören.\"",
+          "zh": "“在最可怕的那一夜，我们的厨师一直唱到太阳升起，”他说，“从那以后我明白了：只要能听见有人在就行。”"
+        }
+      ],
+      [
+        {
+          "en": "Kurz darauf schläft Herr Brandt ein.",
+          "zh": "不久，勃兰特先生睡着了。"
+        },
+        {
+          "en": "Die Operation dauert vier Stunden. Als er aufwacht, ist es wieder Nacht.",
+          "zh": "手术做了四个小时。他醒来时，又是夜里。"
+        },
+        {
+          "en": "Auf dem Flur hört er jemanden singen, ziemlich falsch, aber sehr laut.",
+          "zh": "他听见走廊里有人在唱歌，跑调得厉害，声音却很大。"
+        },
+        {
+          "en": "\"Samuel\", ruft er schwach. \"Bitte. Ich lebe ja noch.\"",
+          "zh": "“萨穆埃尔，”他虚弱地喊道，“行行好，我还活着呢。”"
+        }
+      ]
+    ],
+    "forms": {
+      "um": "um",
+      "still": "still",
+      "acht": "acht",
+      "schmerzen": "der Schmerz",
+      "nein": "nein",
+      "operiert": "operieren",
+      "gegen": "gegen",
+      "früher": "früher",
+      "kapitän": "der Kapitän",
+      "erzählen": "erzählen",
+      "stürmen": "der Sturm",
+      "sternen": "der Stern",
+      "land": "das Land",
+      "schlimmsten": "schlimm",
+      "koch": "der Koch",
+      "gesungen": "singen",
+      "seitdem": "seitdem",
+      "schläft": "einschlafen",
+      "operation": "die Operation",
+      "dauert": "dauern",
+      "vier": "vier",
+      "aufwacht": "aufwachen",
+      "flur": "der Flur",
+      "singen": "singen",
+      "ziemlich": "ziemlich",
+      "lebe": "leben"
+    }
+  },
+  {
+    "id": "de-das-foto",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "der Mund",
+    "to": "darunter",
+    "title": "Das Foto im Internet",
+    "titleZh": "网上的照片",
+    "words": {
+      "die Party": "聚会，派对（复数 -s）",
+      "lustig": "好笑的，有趣的",
+      "die Brille": "眼镜（复数 -n）",
+      "darunter": "在那下面；其中",
+      "der Kommentar": "评论（复数 -e）",
+      "wenig": "少，不多",
+      "die Schule": "学校（复数 -n）",
+      "der Spaß": "乐趣，开心（一般不用复数）",
+      "löschen": "熄灭；删除",
+      "speichern": "保存，存储",
+      "das Netz": "网；网络（复数 -e）",
+      "lassen": "让；留下（现在时 a 变 ä）",
+      "einfach": "简单的",
+      "der Montag": "星期一（复数 -e）",
+      "erscheinen": "出版；出现；显得（完成时用 sein）",
+      "offen": "开着的；坦率的",
+      "der Mund": "嘴（复数 -er，元音变音）",
+      "der Kopf": "头（复数 -e，元音变音）",
+      "veröffentlichen": "发表，出版",
+      "selbst": "亲自，自己",
+      "dran": "（口语）在那上面；轮到",
+      "ausschalten": "关掉（电器）（可分）"
+    },
+    "text": [
+      [
+        {
+          "en": "Auf der Party war es lustig, und Tim hatte viel gelacht.",
+          "zh": "聚会很有意思，蒂姆笑了很久。"
+        },
+        {
+          "en": "Am nächsten Tag findet er im Internet ein Foto von sich.",
+          "zh": "第二天，他在网上发现一张自己的照片。"
+        },
+        {
+          "en": "Er schläft auf dem Sofa, und jemand hat ihm eine Brille ins Gesicht gemalt.",
+          "zh": "他睡在沙发上，有人在他脸上画了副眼镜。"
+        },
+        {
+          "en": "Darunter stehen siebzig Kommentare. Die wenigsten sind freundlich.",
+          "zh": "下面有七十条评论，友好的没几条。"
+        }
+      ],
+      [
+        {
+          "en": "Tim fühlt sich, als würde ihn die ganze Schule anstarren.",
+          "zh": "蒂姆觉得好像全校的人都在盯着他看。"
+        },
+        {
+          "en": "Er meldet sich krank und spricht mit niemandem.",
+          "zh": "他请了病假，不跟任何人说话。"
+        },
+        {
+          "en": "\"Das ist doch nur Spaß\", schreibt Moritz, der das Bild hochgeladen hat.",
+          "zh": "“开个玩笑而已。”上传照片的莫里茨写道。"
+        },
+        {
+          "en": "\"Für wen?\", antwortet Tim.",
+          "zh": "“对谁来说是玩笑？”蒂姆回复。"
+        }
+      ],
+      [
+        {
+          "en": "Moritz starrt lange auf diese zwei Wörter.",
+          "zh": "莫里茨盯着这句话看了很久。"
+        },
+        {
+          "en": "Am Abend löscht er das Foto, aber er weiß, dass viele es längst gespeichert haben.",
+          "zh": "晚上他删掉了照片，但他知道，很多人早就存下来了。"
+        },
+        {
+          "en": "Was einmal im Netz ist, lässt sich nicht einfach zurückholen.",
+          "zh": "东西一旦上了网，就没那么容易收回来。"
+        }
+      ],
+      [
+        {
+          "en": "Am Montag erscheint auf der Seite ein neues Bild.",
+          "zh": "星期一，页面上出现了一张新照片。"
+        },
+        {
+          "en": "Diesmal schläft Moritz, mit offenem Mund und einer Banane auf dem Kopf.",
+          "zh": "这次睡着的是莫里茨，张着嘴，头上放着一根香蕉。"
+        },
+        {
+          "en": "Er hat es selbst veröffentlicht. \"Jetzt bin ich dran\", steht darunter. \"Entschuldige, Tim.\"",
+          "zh": "是他自己发的。下面写着：“现在轮到我了。对不起，蒂姆。”"
+        },
+        {
+          "en": "Tim lacht zum ersten Mal seit Tagen. Dann schaltet er das Handy aus und geht zur Schule.",
+          "zh": "蒂姆几天来第一次笑了。然后他关掉手机，去上学。"
+        }
+      ]
+    ],
+    "forms": {
+      "party": "die Party",
+      "lustig": "lustig",
+      "brille": "die Brille",
+      "darunter": "darunter",
+      "kommentare": "der Kommentar",
+      "wenigsten": "wenig",
+      "schule": "die Schule",
+      "spaß": "der Spaß",
+      "löscht": "löschen",
+      "gespeichert": "speichern",
+      "netz": "das Netz",
+      "lässt": "lassen",
+      "einfach": "einfach",
+      "montag": "der Montag",
+      "erscheint": "erscheinen",
+      "offenem": "offen",
+      "mund": "der Mund",
+      "kopf": "der Kopf",
+      "selbst": "selbst",
+      "veröffentlicht": "veröffentlichen",
+      "dran": "dran",
+      "schaltet": "ausschalten"
+    }
+  },
+  {
+    "id": "de-die-bibliothek",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "der Roman",
+    "to": "betreten",
+    "title": "Das verspätete Buch",
+    "titleZh": "迟还的书",
+    "words": {
+      "die Dame": "女士（复数 -n）",
+      "betreten": "走进，踏上（现在时 e 变 i）",
+      "das Buch": "书（复数 -er，元音变音）",
+      "spät": "晚的",
+      "der Mai": "五月（复数 -e）",
+      "heimlich": "偷偷的，秘密的",
+      "der Roman": "长篇小说（复数 -e）",
+      "entdecken": "发现",
+      "erst": "才；首先",
+      "der Umzug": "搬家（复数 -e，元音变音）",
+      "auftauchen": "出现，浮现（可分；完成时用 sein）",
+      "der Schlüssel": "钥匙（复数同形）",
+      "rechnen": "计算；（mit）料到",
+      "die Gebühr": "费用（复数 -en）",
+      "betragen": "总计为，达（现在时 a 变 ä）",
+      "mehrere": "好几个，若干",
+      "der Euro": "欧元（复数 -s）",
+      "die Tasche": "包；口袋（复数 -n）",
+      "schnell": "快的",
+      "lesen": "读，看书（现在时 e 变 ie）",
+      "wenigstens": "至少，起码",
+      "dreißig": "三十",
+      "schieben": "推；推迟",
+      "der Tee": "茶（一般不用复数）",
+      "sechs": "六"
+    },
+    "text": [
+      [
+        {
+          "en": "Eine alte Dame betritt die Stadtbibliothek und legt ein Buch auf den Tisch.",
+          "zh": "一位老太太走进市图书馆，把一本书放到桌上。"
+        },
+        {
+          "en": "\"Ich möchte das zurückgeben\", sagt sie. \"Es ist ein wenig zu spät.\"",
+          "zh": "“我想还这本书，”她说，“有点晚了。”"
+        },
+        {
+          "en": "Die Bibliothekarin schlägt es auf und sucht den Stempel.",
+          "zh": "图书管理员翻开书，找日期章。"
+        },
+        {
+          "en": "Dort steht: zwölfter Mai 1961.",
+          "zh": "上面写着：1961 年 5 月 12 日。"
+        }
+      ],
+      [
+        {
+          "en": "\"Als junges Mädchen habe ich es heimlich ausgeliehen\", erzählt die Dame.",
+          "zh": "“我还是小姑娘的时候偷偷借的，”老太太说。"
+        },
+        {
+          "en": "\"Mein Vater hielt Romane für Zeitverschwendung. Er hat es entdeckt und eingeschlossen.\"",
+          "zh": "“我父亲认为看小说是浪费时间。他发现后把书锁了起来。”"
+        },
+        {
+          "en": "\"Erst jetzt, beim Umzug, ist der Schlüssel wieder aufgetaucht.\"",
+          "zh": "“直到现在搬家，钥匙才又找到。”"
+        },
+        {
+          "en": "Die Bibliothekarin rechnet nach. Die Gebühr beträgt mehrere Tausend Euro.",
+          "zh": "图书管理员算了算，罚款有好几千欧元。"
+        }
+      ],
+      [
+        {
+          "en": "Die Dame öffnet mit zitternden Händen ihre Tasche.",
+          "zh": "老太太双手颤抖着打开提包。"
+        },
+        {
+          "en": "\"Lassen Sie das\", sagt die Bibliothekarin schnell. \"Eine Frage habe ich aber.\"",
+          "zh": "“不用了，”图书管理员赶紧说，“不过我有个问题。”"
+        },
+        {
+          "en": "\"Haben Sie es wenigstens zu Ende gelesen?\"",
+          "zh": "“您至少把它看完了吧？”"
+        }
+      ],
+      [
+        {
+          "en": "\"Nein. Mir fehlen genau dreißig Seiten.\"",
+          "zh": "“没有，正好还差三十页。”"
+        },
+        {
+          "en": "Die Bibliothekarin schiebt ihr einen Sessel ans Fenster und bringt eine Tasse Tee.",
+          "zh": "图书管理员把一张扶手椅推到窗边，又端来一杯茶。"
+        },
+        {
+          "en": "\"Wir schließen um sechs\", sagt sie. \"Sie haben also noch genug Zeit.\"",
+          "zh": "“我们六点关门，”她说，“您的时间还够。”"
+        }
+      ]
+    ],
+    "forms": {
+      "dame": "die Dame",
+      "betritt": "betreten",
+      "buch": "das Buch",
+      "spät": "spät",
+      "mai": "der Mai",
+      "heimlich": "heimlich",
+      "romane": "der Roman",
+      "entdeckt": "entdecken",
+      "erst": "erst",
+      "umzug": "der Umzug",
+      "schlüssel": "der Schlüssel",
+      "aufgetaucht": "auftauchen",
+      "rechnet": "rechnen",
+      "gebühr": "die Gebühr",
+      "beträgt": "betragen",
+      "mehrere": "mehrere",
+      "euro": "der Euro",
+      "tasche": "die Tasche",
+      "schnell": "schnell",
+      "wenigstens": "wenigstens",
+      "gelesen": "lesen",
+      "dreißig": "dreißig",
+      "schiebt": "schieben",
+      "tee": "der Tee",
+      "sechs": "sechs"
+    }
+  },
+  {
+    "id": "de-die-baeckerei",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "backen",
+    "to": "der Zeitraum",
+    "title": "Die letzte Bäckerei",
+    "titleZh": "最后一家面包店",
+    "words": {
+      "brennen": "燃烧；（灯）亮着",
+      "das Licht": "灯；光（复数 -er）",
+      "der Großvater": "祖父，外祖父（复数只有元音变音）",
+      "fünfzehn": "十五",
+      "der Dezember": "十二月（复数同形）",
+      "aufhören": "停止（可分）",
+      "heißen": "叫做，名叫",
+      "zögern": "犹豫",
+      "bezahlen": "付钱",
+      "kaum": "几乎不",
+      "die Probe": "排练；样品；试验（复数 -n）",
+      "schließlich": "最后，终于；毕竟",
+      "lernen": "学习",
+      "backen": "烤，烘焙",
+      "dafür": "赞成；为此",
+      "der Meister": "师傅；大师；冠军（复数同形；女性 -in）",
+      "süß": "甜的；可爱的",
+      "bald": "不久，很快",
+      "die Schlange": "蛇；（排的）队（复数 -n）",
+      "sogar": "甚至",
+      "erschrecken": "使受惊；受惊（作「受惊」时现在时 e 变 i，完成时用 sein）"
+    },
+    "text": [
+      [
+        {
+          "en": "Um halb drei morgens brennt in der Hauptstraße nur ein Licht.",
+          "zh": "凌晨两点半，主街上只亮着一盏灯。"
+        },
+        {
+          "en": "Bäckermeister Hofer knetet den Teig, so wie sein Vater und sein Großvater.",
+          "zh": "面包师傅霍费尔在揉面，就像他父亲和祖父那样。"
+        },
+        {
+          "en": "Aber die Kunden werden weniger, denn der Supermarkt verkauft Brötchen für fünfzehn Cent.",
+          "zh": "可是顾客越来越少，因为超市的小面包只卖十五欧分。"
+        },
+        {
+          "en": "\"Im Dezember höre ich auf\", sagt er zu seiner Frau.",
+          "zh": "“十二月我就不干了。”他对妻子说。"
+        }
+      ],
+      [
+        {
+          "en": "Eines Morgens steht ein junger Mann vor der Tür. Er heißt Yusuf und kommt aus Syrien.",
+          "zh": "一天早上，门口站着一个年轻人。他叫优素福，来自叙利亚。"
+        },
+        {
+          "en": "\"In Aleppo hatte meine Familie eine Bäckerei\", sagt er. \"Darf ich Ihnen helfen?\"",
+          "zh": "“在阿勒颇，我家开过面包店，”他说，“我可以给您帮忙吗？”"
+        },
+        {
+          "en": "Hofer zögert. Bezahlen kann er kaum jemanden.",
+          "zh": "霍费尔犹豫了，他几乎雇不起人。"
+        },
+        {
+          "en": "\"Eine Woche zur Probe\", brummt er schließlich.",
+          "zh": "“先试一个星期。”他最后咕哝道。"
+        }
+      ],
+      [
+        {
+          "en": "Yusuf lernt schnell, wie man dunkles Roggenbrot backt.",
+          "zh": "优素福很快学会了烤黑麦面包。"
+        },
+        {
+          "en": "Dafür zeigt er dem Meister Fladenbrot mit Sesam und süßes Gebäck mit Honig und Nüssen.",
+          "zh": "作为交换，他教师傅做芝麻薄饼和蜂蜜坚果甜点。"
+        },
+        {
+          "en": "Der Duft zieht durch die ganze Straße.",
+          "zh": "香味飘满了整条街。"
+        }
+      ],
+      [
+        {
+          "en": "Bald stehen die Leute wieder Schlange, sogar bei Regen.",
+          "zh": "很快，人们又排起了队，连下雨天也不例外。"
+        },
+        {
+          "en": "Im Dezember hängt ein Schild im Fenster, und viele Kunden erschrecken.",
+          "zh": "十二月，橱窗里挂出一块牌子，许多顾客吓了一跳。"
+        },
+        {
+          "en": "Dann lesen sie genauer: \"Wir suchen einen Lehrling.\"",
+          "zh": "然后他们仔细一看：“本店招学徒。”"
+        }
+      ]
+    ],
+    "forms": {
+      "brennt": "brennen",
+      "licht": "das Licht",
+      "großvater": "der Großvater",
+      "fünfzehn": "fünfzehn",
+      "dezember": "der Dezember",
+      "höre": "aufhören",
+      "heißt": "heißen",
+      "zögert": "zögern",
+      "bezahlen": "bezahlen",
+      "kaum": "kaum",
+      "probe": "die Probe",
+      "schließlich": "schließlich",
+      "lernt": "lernen",
+      "backt": "backen",
+      "dafür": "dafür",
+      "meister": "der Meister",
+      "süßes": "süß",
+      "bald": "bald",
+      "schlange": "die Schlange",
+      "sogar": "sogar",
+      "erschrecken": "erschrecken"
+    }
+  },
+  {
+    "id": "de-umzug-aufs-land",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "funktionieren",
+    "to": "fahren",
+    "title": "Aufs Land",
+    "titleZh": "搬到乡下",
+    "words": {
+      "die Ruhe": "安静；休息（无复数）",
+      "besitzen": "拥有",
+      "wach": "醒着的",
+      "eigen": "自己的",
+      "das Herz": "心脏；心（复数 -en；第二格加 -ens，第三格加 -en）",
+      "starten": "开始；出发，起飞（作「出发、起飞」时完成时用 sein）",
+      "der Bauer": "农民（复数 -n；第二、三、四格加 -n）",
+      "die Wiese": "草地（复数 -n）",
+      "funktionieren": "运转，正常工作",
+      "vierzehn": "十四",
+      "der Kilometer": "公里（复数同形）",
+      "vielleicht": "也许",
+      "der Fehler": "错误（复数同形）",
+      "klopfen": "敲（门）；（心）跳",
+      "das Werkzeug": "工具（复数 -e）",
+      "das Ei": "蛋，鸡蛋（复数 -er）",
+      "der Frühling": "春天（复数 -e）",
+      "besuchen": "拜访；参观",
+      "fahren": "（乘车）去；开车（现在时 a 变 ä；完成时用 sein）",
+      "planen": "计划",
+      "einzig": "唯一的"
+    },
+    "text": [
+      [
+        {
+          "en": "\"Endlich Ruhe!\", ruft Herr Neumann, als der Möbelwagen wegfährt.",
+          "zh": "“终于清静了！”搬家的车开走时，诺伊曼先生喊道。"
+        },
+        {
+          "en": "Zwanzig Jahre lang haben er und seine Frau an einer lauten Kreuzung gewohnt.",
+          "zh": "二十年来，他和妻子一直住在一个吵闹的十字路口。"
+        },
+        {
+          "en": "Nun besitzen sie ein altes Bauernhaus mit einem riesigen Garten.",
+          "zh": "现在他们有了一座老农舍，还带一个巨大的花园。"
+        }
+      ],
+      [
+        {
+          "en": "In der ersten Nacht liegen beide wach. Es ist so still, dass sie ihre eigenen Herzen hören.",
+          "zh": "第一夜，两人都睡不着。四周静得能听见自己的心跳。"
+        },
+        {
+          "en": "Um vier Uhr kräht der Hahn. Um fünf startet der Bauer nebenan seinen Traktor.",
+          "zh": "四点，公鸡叫了。五点，隔壁的农民发动了拖拉机。"
+        },
+        {
+          "en": "Um sechs läuten die Glocken, und auf der Wiese brüllen die Kühe.",
+          "zh": "六点钟声响起，草地上的牛也叫了起来。"
+        }
+      ],
+      [
+        {
+          "en": "Das Dach ist undicht, die Heizung funktioniert nicht, und zum nächsten Supermarkt sind es vierzehn Kilometer.",
+          "zh": "屋顶漏水，暖气坏了，离最近的超市有十四公里。"
+        },
+        {
+          "en": "\"Vielleicht war es ein Fehler\", sagt Frau Neumann nach einer Woche.",
+          "zh": "“也许我们错了。”一个星期后，诺伊曼太太说。"
+        },
+        {
+          "en": "Da klopft es. Draußen stehen drei Nachbarn mit Werkzeug, Eiern und einem Apfelkuchen.",
+          "zh": "这时有人敲门。外面站着三位邻居，带着工具、鸡蛋和一个苹果蛋糕。"
+        },
+        {
+          "en": "\"Wir haben gehört, dass das Dach kaputt ist\", sagt der Bauer.",
+          "zh": "“听说你们的屋顶坏了。”那个农民说。"
+        }
+      ],
+      [
+        {
+          "en": "Bis zum Abend ist das Dach repariert und der Kuchen gegessen.",
+          "zh": "到了晚上，屋顶修好了，蛋糕也吃完了。"
+        },
+        {
+          "en": "Im Frühling besuchen die Neumanns ihre Tochter in der Stadt.",
+          "zh": "春天，诺伊曼夫妇去城里看女儿。"
+        },
+        {
+          "en": "Nach zwei Nächten fahren sie früher als geplant zurück.",
+          "zh": "住了两晚，他们就提前回去了。"
+        },
+        {
+          "en": "\"Zu laut?\", fragt die Tochter. \"Zu still\", sagt ihr Vater. \"Kein einziger Hahn.\"",
+          "zh": "“太吵了？”女儿问。“太安静了，”爸爸说，“一只公鸡都没有。”"
+        }
+      ]
+    ],
+    "forms": {
+      "ruhe": "die Ruhe",
+      "besitzen": "besitzen",
+      "wach": "wach",
+      "eigenen": "eigen",
+      "herzen": "das Herz",
+      "startet": "starten",
+      "bauer": "der Bauer",
+      "wiese": "die Wiese",
+      "funktioniert": "funktionieren",
+      "vierzehn": "vierzehn",
+      "kilometer": "der Kilometer",
+      "vielleicht": "vielleicht",
+      "fehler": "der Fehler",
+      "klopft": "klopfen",
+      "werkzeug": "das Werkzeug",
+      "eiern": "das Ei",
+      "frühling": "der Frühling",
+      "besuchen": "besuchen",
+      "fahren": "fahren",
+      "geplant": "planen",
+      "einziger": "einzig"
+    }
+  },
+  {
+    "id": "de-der-roboter",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "der Lehrer",
+    "to": "beträchtlich",
+    "title": "Der höfliche Roboter",
+    "titleZh": "有礼貌的机器人",
+    "words": {
+      "arbeiten": "工作",
+      "der Januar": "一月（复数 -e）",
+      "das Getränk": "饮料（复数 -e）",
+      "tausend": "一千",
+      "der Witz": "笑话（复数 -e）",
+      "die Leitung": "领导；管道，线路（复数 -en）",
+      "begeistern": "使着迷；（sich für）热衷于",
+      "die Zeitung": "报纸（复数 -en）",
+      "darüber": "关于这件事；在它上面",
+      "ehemalig": "以前的，前任的",
+      "der Lehrer": "老师（复数同形；女性 -in）",
+      "behaupten": "声称，断言",
+      "korrekt": "正确的；得体的",
+      "wenn": "如果；每当",
+      "traurig": "难过的",
+      "die Sekunde": "秒（复数 -n）",
+      "der Computer": "电脑（复数同形）",
+      "der Nachmittag": "下午（复数 -e）",
+      "wundern": "使惊奇；（sich）感到奇怪（über +A）",
+      "der Termin": "预约；约定的时间（复数 -e）"
+    },
+    "text": [
+      [
+        {
+          "en": "Im Pflegeheim \"Sonnenhof\" arbeitet seit Januar ein Roboter namens Robi.",
+          "zh": "从一月起，“阳光院”养老院里有个叫罗比的机器人在工作。"
+        },
+        {
+          "en": "Er bringt Getränke, erkennt Gesichter und kann mehr als tausend Witze erzählen.",
+          "zh": "他会送饮料、认脸，还能讲一千多个笑话。"
+        },
+        {
+          "en": "Die Leitung ist begeistert, die Zeitung schreibt darüber.",
+          "zh": "院方非常高兴，报纸也报道了。"
+        }
+      ],
+      [
+        {
+          "en": "Nur Frau Lindner, eine ehemalige Lehrerin, bleibt skeptisch.",
+          "zh": "只有退休教师林德纳太太一直不以为然。"
+        },
+        {
+          "en": "\"Er versteht doch gar nicht, was er sagt\", behauptet sie.",
+          "zh": "“他根本不懂自己在说什么。”她断言。"
+        },
+        {
+          "en": "\"Das ist korrekt\", antwortet Robi höflich. \"Möchten Sie einen Witz hören?\"",
+          "zh": "“正确，”罗比有礼貌地回答，“您想听个笑话吗？”"
+        },
+        {
+          "en": "\"Nein. Aber ich möchte wissen, was du machst, wenn du traurig bist.\"",
+          "zh": "“不想。不过我想知道，你难过的时候怎么办。”"
+        }
+      ],
+      [
+        {
+          "en": "Robi schweigt vier Sekunden. Für einen Computer ist das eine Ewigkeit.",
+          "zh": "罗比沉默了四秒钟。对电脑来说，这已经是很久很久了。"
+        },
+        {
+          "en": "\"Zu dieser Frage habe ich keine Daten. Was machen Sie dann?\"",
+          "zh": "“关于这个问题，我没有数据。您会怎么办呢？”"
+        },
+        {
+          "en": "Frau Lindner sieht aus dem Fenster. \"Ich warte, bis jemand fragt.\"",
+          "zh": "林德纳太太望着窗外：“我等着有人来问我。”"
+        }
+      ],
+      [
+        {
+          "en": "Von da an fährt Robi jeden Nachmittag um vier in ihr Zimmer.",
+          "zh": "从那以后，罗比每天下午四点都来她的房间。"
+        },
+        {
+          "en": "\"Sind Sie heute traurig?\", fragt er. Und dann hört er zu.",
+          "zh": "“您今天难过吗？”他问，然后就听着。"
+        },
+        {
+          "en": "Die Techniker wundern sich über diesen Termin, denn niemand hat ihn programmiert.",
+          "zh": "技术员们对这个安排很惊讶，因为没有人给它编过这个程序。"
+        },
+        {
+          "en": "\"Doch\", sagt Frau Lindner. \"Ich. Ich war vierzig Jahre lang Lehrerin.\"",
+          "zh": "“有人编过，”林德纳太太说，“是我。我可当了四十年老师。”"
+        }
+      ]
+    ],
+    "forms": {
+      "arbeitet": "arbeiten",
+      "januar": "der Januar",
+      "getränke": "das Getränk",
+      "tausend": "tausend",
+      "witze": "der Witz",
+      "leitung": "die Leitung",
+      "begeistert": "begeistern",
+      "zeitung": "die Zeitung",
+      "darüber": "darüber",
+      "ehemalige": "ehemalig",
+      "lehrerin": "der Lehrer",
+      "behauptet": "behaupten",
+      "korrekt": "korrekt",
+      "witz": "der Witz",
+      "wenn": "wenn",
+      "traurig": "traurig",
+      "sekunden": "die Sekunde",
+      "computer": "der Computer",
+      "nachmittag": "der Nachmittag",
+      "wundern": "wundern",
+      "termin": "der Termin"
+    }
+  },
+  {
+    "id": "de-interview-gaertner",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "die Erscheinung",
+    "to": "vielfach",
+    "title": "Der Garten hinter dem Bahnhof",
+    "titleZh": "车站后面的花园",
+    "words": {
+      "voll": "满的",
+      "fühlen": "（sich）感觉",
+      "zuständig": "主管的，负责的（für +A）",
+      "verlieren": "丢失；输",
+      "die Arbeit": "工作（复数 -en）",
+      "der Teil": "部分（复数 -e）",
+      "fremd": "陌生的；外来的",
+      "danach": "然后，此后",
+      "der Ingenieur": "工程师（复数 -e；女性 -in）",
+      "der Sommer": "夏天（复数同形）",
+      "zwölf": "十二",
+      "streiten": "争吵",
+      "die Musik": "音乐（一般不用复数）",
+      "richtig": "正确的",
+      "die Versammlung": "集会，会议（复数 -en）",
+      "mitbringen": "带来（可分）",
+      "die Rede": "讲话，演说（复数 -n）",
+      "sondern": "而是",
+      "zuerst": "首先，先",
+      "welcher": "哪个，哪些",
+      "die Genehmigung": "批准，许可（复数 -en）"
+    },
+    "text": [
+      [
+        {
+          "en": "Hinter dem Bahnhof lag früher ein Platz voller Müll und alter Reifen.",
+          "zh": "火车站后面，以前有一块空地，堆满了垃圾和旧轮胎。"
+        },
+        {
+          "en": "Jeder ärgerte sich darüber, aber keiner fühlte sich zuständig.",
+          "zh": "人人都为此生气，却没有人觉得该自己管。"
+        },
+        {
+          "en": "Dann verlor Gülay ihre Arbeit und hatte auf einmal viel Zeit.",
+          "zh": "后来居莱丢了工作，一下子有了很多时间。"
+        }
+      ],
+      [
+        {
+          "en": "Sie räumte einen kleinen Teil auf und pflanzte Tomaten.",
+          "zh": "她清理出一小块地方，种上了西红柿。"
+        },
+        {
+          "en": "Am nächsten Tag stand ein fremder Junge neben ihr. \"Darf ich gießen?\"",
+          "zh": "第二天，一个陌生男孩站到她旁边：“我可以浇水吗？”"
+        },
+        {
+          "en": "Eine Woche später kam seine Großmutter mit Bohnen, danach ein pensionierter Ingenieur mit einem Plan.",
+          "zh": "一个星期后，他奶奶带着豆子来了，接着又来了一位退休工程师，还带来一张设计图。"
+        },
+        {
+          "en": "Im Sommer waren es dreißig Leute aus zwölf Ländern.",
+          "zh": "到了夏天，已经有来自十二个国家的三十个人。"
+        }
+      ],
+      [
+        {
+          "en": "Sie stritten über den Kompost, über die Musik und über das richtige Rezept für Suppe.",
+          "zh": "他们为堆肥争吵，为音乐争吵，为汤的正确做法争吵。"
+        },
+        {
+          "en": "Aber abends saßen alle an einem langen Tisch und aßen, was sie geerntet hatten.",
+          "zh": "可是晚上，大家坐在一张长桌旁，吃自己收获的东西。"
+        },
+        {
+          "en": "Im Herbst schickte die Stadt einen Brief: \"Der Garten ist nicht genehmigt.\"",
+          "zh": "秋天，市里寄来一封信：“该花园未经批准。”"
+        }
+      ],
+      [
+        {
+          "en": "Zur Versammlung im Rathaus brachte Gülay keine Rede mit, sondern einen großen Topf.",
+          "zh": "去市政厅开会时，居莱没带讲稿，却带了一口大锅。"
+        },
+        {
+          "en": "Der Beamte probierte die Suppe, zuerst aus Höflichkeit, dann noch zwei Teller.",
+          "zh": "那位官员尝了尝汤，起初是出于礼貌，后来又喝了两盘。"
+        },
+        {
+          "en": "\"Welche Genehmigung brauchen Sie denn genau?\", fragte er.",
+          "zh": "“您究竟需要什么许可？”他问。"
+        },
+        {
+          "en": "Heute hat der Garten einen Namen, einen Brunnen und eine eigene Haltestelle.",
+          "zh": "如今，花园有了名字，有了一口井，还有了自己的公交站。"
+        }
+      ]
+    ],
+    "forms": {
+      "voller": "voll",
+      "fühlte": "fühlen",
+      "zuständig": "zuständig",
+      "verlor": "verlieren",
+      "arbeit": "die Arbeit",
+      "teil": "der Teil",
+      "fremder": "fremd",
+      "danach": "danach",
+      "ingenieur": "der Ingenieur",
+      "sommer": "der Sommer",
+      "zwölf": "zwölf",
+      "stritten": "streiten",
+      "musik": "die Musik",
+      "richtige": "richtig",
+      "versammlung": "die Versammlung",
+      "brachte": "mitbringen",
+      "rede": "die Rede",
+      "sondern": "sondern",
+      "zuerst": "zuerst",
+      "welche": "welcher",
+      "genehmigung": "die Genehmigung"
+    }
+  },
+  {
+    "id": "de-der-kuenstler",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "die Kunst",
+    "to": "der Führer",
+    "title": "Kunst oder Müll?",
+    "titleZh": "艺术还是垃圾？",
+    "words": {
+      "das Museum": "博物馆（复数 -um 变 -en）",
+      "modern": "现代的，时髦的",
+      "die Kunst": "艺术（复数 -e，元音变音）",
+      "die Ausstellung": "展览（复数 -en）",
+      "eröffnen": "开业，开幕；开（账户）",
+      "das Werk": "作品；工厂（复数 -e）",
+      "die Flasche": "瓶子（复数 -n）",
+      "der Kritiker": "批评者，评论家（复数同形；女性 -in）",
+      "loben": "表扬",
+      "die Tiefe": "深度，深处（复数 -n）",
+      "die Gesellschaft": "社会；公司；陪伴（复数 -en）",
+      "der Direktor": "校长，经理（复数 -en；女性 -in）",
+      "die Nachricht": "消息；新闻（复数 -en）",
+      "verbreiten": "传播，散布；（sich）蔓延",
+      "der Künstler": "艺术家（复数同形；女性 -in）",
+      "erwarten": "期待，等待",
+      "der Skandal": "丑闻（复数 -e）",
+      "betrachten": "看作（als +A）；观看，端详",
+      "wunderbar": "极好的",
+      "der Anfang": "开始（复数 -e，元音变音）",
+      "gemeinsam": "共同的，一起的"
+    },
+    "text": [
+      [
+        {
+          "en": "Im Museum für moderne Kunst wird eine Ausstellung eröffnet.",
+          "zh": "现代艺术博物馆有个展览开幕。"
+        },
+        {
+          "en": "Das teuerste Werk besteht aus einem Eimer, einem Besen und drei leeren Flaschen.",
+          "zh": "最贵的一件作品由一个水桶、一把扫帚和三个空瓶子组成。"
+        },
+        {
+          "en": "Es heißt \"Das Ende der Ordnung\" und kostet neunzigtausend Euro.",
+          "zh": "作品名叫《秩序的终结》，价格九万欧元。"
+        }
+      ],
+      [
+        {
+          "en": "Kritiker loben die Tiefe des Werks. \"Es spiegelt unsere Gesellschaft\", sagt einer.",
+          "zh": "评论家称赞作品深刻。“它反映了我们的社会。”一个人说。"
+        },
+        {
+          "en": "Am nächsten Morgen ist die Ecke leer.",
+          "zh": "第二天早上，那个角落空了。"
+        },
+        {
+          "en": "Der Direktor ruft entsetzt die Polizei, und die Nachricht verbreitet sich schnell.",
+          "zh": "馆长大惊失色，叫来警察，消息很快传开了。"
+        },
+        {
+          "en": "Dann meldet sich Herr Özdemir von der Reinigungsfirma.",
+          "zh": "这时，清洁公司的厄兹德米尔先生来了。"
+        }
+      ],
+      [
+        {
+          "en": "\"Ich habe dort nur aufgeräumt\", sagt er. \"Den Besen habe ich noch benutzt. Er ist sehr gut.\"",
+          "zh": "“我只是打扫了一下，”他说，“那把扫帚我还用了，很好用。”"
+        },
+        {
+          "en": "Alle sehen den Künstler an und erwarten einen Skandal.",
+          "zh": "所有人都看着艺术家，等着他大闹一场。"
+        },
+        {
+          "en": "Der Künstler betrachtet lange den sauberen Boden.",
+          "zh": "艺术家久久地看着干净的地板。"
+        },
+        {
+          "en": "\"Wunderbar\", sagt er schließlich. \"Endlich hat jemand das Werk verstanden.\"",
+          "zh": "“太好了，”他终于说道，“总算有人看懂了这件作品。”"
+        }
+      ],
+      [
+        {
+          "en": "Die leere Ecke bekommt ein neues Schild: \"Der Anfang der Ordnung. Gemeinsam mit M. Özdemir.\"",
+          "zh": "空角落挂上了新牌子：“《秩序的开始》，与厄兹德米尔先生合作。”"
+        },
+        {
+          "en": "Sie wird am selben Tag verkauft, für das Doppelte.",
+          "zh": "它当天就卖掉了，价钱翻了一倍。"
+        }
+      ]
+    ],
+    "forms": {
+      "museum": "das Museum",
+      "moderne": "modern",
+      "kunst": "die Kunst",
+      "ausstellung": "die Ausstellung",
+      "eröffnet": "eröffnen",
+      "werk": "das Werk",
+      "flaschen": "die Flasche",
+      "kritiker": "der Kritiker",
+      "loben": "loben",
+      "tiefe": "die Tiefe",
+      "werks": "das Werk",
+      "gesellschaft": "die Gesellschaft",
+      "direktor": "der Direktor",
+      "nachricht": "die Nachricht",
+      "verbreitet": "verbreiten",
+      "künstler": "der Künstler",
+      "erwarten": "erwarten",
+      "skandal": "der Skandal",
+      "betrachtet": "betrachten",
+      "wunderbar": "wunderbar",
+      "anfang": "der Anfang",
+      "gemeinsam": "gemeinsam"
+    }
+  },
+  {
+    "id": "de-wochenmarkt",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "der Stand",
+    "to": "steuern",
+    "title": "Auf dem Wochenmarkt",
+    "titleZh": "集市上",
+    "words": {
+      "der Stand": "摊位；状况，水平（复数 -e，元音变音）",
+      "verkaufen": "卖",
+      "der Apfel": "苹果（复数只有元音变音）",
+      "ebenfalls": "也，同样",
+      "reden": "说话，谈",
+      "neunzig": "九十",
+      "freuen": "使高兴；（与 sich 连用）感到高兴",
+      "der Streit": "争吵（复数 -e）",
+      "der Preis": "价格（复数 -e）",
+      "sinken": "下降；下沉（完成时用 sein）",
+      "das Krankenhaus": "医院（复数 -er，元音变音）",
+      "die Halle": "大厅；体育馆（复数 -n）",
+      "die Schulter": "肩膀（复数 -n）",
+      "der Vormittag": "上午（复数 -e）",
+      "links": "左边",
+      "rechts": "右边",
+      "gleich": "马上；相同的",
+      "zählen": "数；算作（zu +D）",
+      "langweilig": "无聊的",
+      "übrigens": "顺便说一下，对了"
+    },
+    "text": [
+      [
+        {
+          "en": "Seit sechs Uhr steht Marlene hinter ihrem Stand und verkauft Äpfel.",
+          "zh": "从六点起，马莱娜就站在摊位后面卖苹果。"
+        },
+        {
+          "en": "Zwei Meter weiter verkauft Horst ebenfalls Äpfel. Sie reden seit zwölf Jahren nicht miteinander.",
+          "zh": "两米外，霍斯特也在卖苹果。他们十二年没说过话了。"
+        },
+        {
+          "en": "Schreibt Marlene \"Zwei Euro das Kilo\", dann schreibt Horst \"Eins neunzig\".",
+          "zh": "马莱娜写“每公斤两欧元”，霍斯特就写“一欧九”。"
+        },
+        {
+          "en": "Die Kunden freuen sich über den Streit, denn die Preise sinken jede Woche.",
+          "zh": "顾客们喜欢看他们斗，因为价格每星期都在降。"
+        }
+      ],
+      [
+        {
+          "en": "An einem kalten Samstag bleibt der Stand von Horst leer.",
+          "zh": "一个寒冷的星期六，霍斯特的摊位空着。"
+        },
+        {
+          "en": "\"Er liegt im Krankenhaus\", erzählt die Käsefrau. \"Und seine Ernte verfault in der Halle.\"",
+          "zh": "“他住院了，”卖奶酪的女人说，“他收的苹果都要烂在仓库里了。”"
+        },
+        {
+          "en": "Marlene zuckt mit den Schultern. Eigentlich müsste sie sich freuen.",
+          "zh": "马莱娜耸耸肩。按理说她应该高兴。"
+        },
+        {
+          "en": "Doch den ganzen Vormittag vergisst sie, den Kunden das Wechselgeld zu geben.",
+          "zh": "可是整个上午，她总忘记给顾客找零钱。"
+        }
+      ],
+      [
+        {
+          "en": "Am nächsten Markttag hängen über ihrem Stand zwei Schilder.",
+          "zh": "下一个集市日，她的摊位上挂着两块牌子。"
+        },
+        {
+          "en": "Links liegen ihre Äpfel, rechts liegen seine. Beide kosten gleich viel.",
+          "zh": "左边是她的苹果，右边是他的，价钱一样。"
+        },
+        {
+          "en": "Am Abend legt sie einen Umschlag auf seine Bettdecke. \"Vierhundertdreißig Euro. Du kannst nachzählen.\"",
+          "zh": "晚上，她把一个信封放到他的被子上：“四百三十欧元，你可以数一数。”"
+        }
+      ],
+      [
+        {
+          "en": "Horst zählt nicht. \"Warum hast du das gemacht?\"",
+          "zh": "霍斯特没有数：“你为什么这样做？”"
+        },
+        {
+          "en": "\"Allein ist es langweilig\", brummt sie.",
+          "zh": "“一个人太无聊了。”她嘟哝道。"
+        },
+        {
+          "en": "\"Übrigens\", sagt er und lächelt zum ersten Mal, \"deine sind süßer.\"",
+          "zh": "“对了，”他说着，第一次笑了，“你的更甜。”"
+        }
+      ]
+    ],
+    "forms": {
+      "stand": "der Stand",
+      "verkauft": "verkaufen",
+      "äpfel": "der Apfel",
+      "ebenfalls": "ebenfalls",
+      "reden": "reden",
+      "neunzig": "neunzig",
+      "freuen": "freuen",
+      "streit": "der Streit",
+      "preise": "der Preis",
+      "sinken": "sinken",
+      "krankenhaus": "das Krankenhaus",
+      "halle": "die Halle",
+      "schultern": "die Schulter",
+      "vormittag": "der Vormittag",
+      "links": "links",
+      "rechts": "rechts",
+      "gleich": "gleich",
+      "zählt": "zählen",
+      "langweilig": "langweilig",
+      "übrigens": "übrigens"
+    }
+  },
+  {
+    "id": "de-auswanderer",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "der Abschied",
+    "to": "einsteigen",
+    "title": "Die erste Woche",
+    "titleZh": "第一个星期",
+    "words": {
+      "elf": "十一",
+      "Deutschland": "德国（无冠词）",
+      "danke": "谢谢",
+      "der Fußball": "足球（复数 -e，元音变音）",
+      "beobachten": "观察",
+      "fliegen": "飞，坐飞机（完成时用 sein）",
+      "der Ball": "球；舞会（复数 -e，元音变音）",
+      "der Fuß": "脚（复数 -e，元音变音）",
+      "annehmen": "接受；猜想（可分；现在时 e 变 i）",
+      "schießen": "射击；射门",
+      "das Tor": "大门；球门，进球（复数 -e）",
+      "der Hof": "院子；农庄；宫廷（复数 -e，元音变音）",
+      "mal": "一下；某个时候",
+      "los": "松脱的；快，出发；（与 sein 连用）发生",
+      "super": "超棒的（口语）",
+      "beherrschen": "掌握，精通；统治",
+      "perfekt": "完美的",
+      "schauen": "看",
+      "hinaus": "出去",
+      "die Heimat": "家乡；祖国（一般不用复数）",
+      "rollen": "滚动（完成时用 sein）；使滚动",
+      "die Position": "位置；职位；立场（复数 -en）"
+    },
+    "text": [
+      [
+        {
+          "en": "Mit elf Jahren kam Nabil nach Deutschland. Er konnte drei Wörter: Hallo, danke und Fußball.",
+          "zh": "纳比勒十一岁来到德国，只会三个词：你好、谢谢、足球。"
+        },
+        {
+          "en": "In der Pause stand er allein am Zaun und beobachtete die anderen.",
+          "zh": "课间，他独自站在围栏边，看着别人。"
+        },
+        {
+          "en": "Er verstand nicht, warum sie lachten, und dachte, sie lachten über ihn.",
+          "zh": "他不明白他们为什么笑，以为他们在笑话他。"
+        }
+      ],
+      [
+        {
+          "en": "Am Mittwoch flog ein Ball direkt vor seine Füße.",
+          "zh": "星期三，一个球正好飞到他脚边。"
+        },
+        {
+          "en": "Nabil nahm ihn an, dribbelte an drei Jungen vorbei und schoss ins Tor.",
+          "zh": "纳比勒停住球，带球过了三个男孩，射门得分。"
+        },
+        {
+          "en": "Auf dem Hof wurde es still. Dann schrien alle durcheinander.",
+          "zh": "操场上安静下来，接着大家都七嘴八舌地叫了起来。"
+        },
+        {
+          "en": "Ein Junge mit Zahnspange zeigte auf sich: \"Leon.\" Dann zeigte er auf ihn.",
+          "zh": "一个戴牙套的男孩指着自己：“莱昂。”然后又指指他。"
+        }
+      ],
+      [
+        {
+          "en": "Von diesem Tag an lernte Nabil jeden Tag zehn neue Wörter.",
+          "zh": "从那天起，纳比勒每天学十个新词。"
+        },
+        {
+          "en": "Abseits, Ecke, Schiedsrichter, foul, noch mal, los, super.",
+          "zh": "越位、角球、裁判、犯规、再来、快、棒极了。"
+        },
+        {
+          "en": "Seine Lehrerin staunte: Den Dativ beherrschte er nicht, aber streiten konnte er perfekt.",
+          "zh": "老师很惊讶：第三格他还没掌握，吵起架来却溜得很。"
+        }
+      ],
+      [
+        {
+          "en": "Zwanzig Jahre später steht Nabil selbst vor einer Klasse.",
+          "zh": "二十年后，纳比勒自己站在了讲台上。"
+        },
+        {
+          "en": "Am Fenster sitzt ein Mädchen aus der Ukraine und schaut stumm hinaus.",
+          "zh": "窗边坐着一个乌克兰女孩，默默地望着外面。"
+        },
+        {
+          "en": "Er setzt sich neben sie und fragt nicht nach ihrer Heimat.",
+          "zh": "他在她旁边坐下，没有问她的家乡。"
+        },
+        {
+          "en": "Er zeigt auf den Hof, wo gerade ein Ball rollt. \"Welche Position spielst du?\"",
+          "zh": "他指着操场，那里正滚着一个球：“你踢什么位置？”"
+        }
+      ]
+    ],
+    "forms": {
+      "elf": "elf",
+      "deutschland": "Deutschland",
+      "danke": "danke",
+      "fußball": "der Fußball",
+      "beobachtete": "beobachten",
+      "flog": "fliegen",
+      "ball": "der Ball",
+      "füße": "der Fuß",
+      "nahm": "annehmen",
+      "schoss": "schießen",
+      "tor": "das Tor",
+      "hof": "der Hof",
+      "mal": "mal",
+      "los": "los",
+      "super": "super",
+      "beherrschte": "beherrschen",
+      "perfekt": "perfekt",
+      "schaut": "schauen",
+      "hinaus": "hinaus",
+      "heimat": "die Heimat",
+      "rollt": "rollen",
+      "position": "die Position"
+    }
+  },
+  {
+    "id": "de-gericht",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "anklagen",
+    "to": "stammen",
+    "title": "Im Namen des Hahns",
+    "titleZh": "公鸡案",
+    "words": {
+      "ungewöhnlich": "不寻常的；特别",
+      "der Fall": "情况；案件（复数 -e，元音变音）",
+      "verhandeln": "谈判，商谈（über +A）；审理（案件）",
+      "anklagen": "控告，起诉（可分）",
+      "das Verbrechen": "犯罪，罪行（复数同形）",
+      "die Großstadt": "大城市（复数 -e，元音变音）",
+      "das Recht": "权利；法律（复数 -e）",
+      "der Schlaf": "睡眠（无复数）",
+      "das Tier": "动物（复数 -e）",
+      "verletzen": "使受伤",
+      "die Gesundheit": "健康（无复数）",
+      "vorlegen": "出示，提交（可分）",
+      "der Lärm": "噪音（无复数）",
+      "der Besitzer": "物主，老板（复数同形；女性 -in）",
+      "der Anwalt": "律师（复数 -e，元音变音；女性 -in，元音变音）",
+      "wann": "什么时候",
+      "das Dorf": "村庄（复数 -er，元音变音）",
+      "der Richter": "法官（复数同形；女性 -in）",
+      "der Zeuge": "证人，目击者（复数 -n；第二、三、四格加 -n；女性 -in，去掉词尾 e）",
+      "der Bürger": "公民，市民（复数同形；女性 -in）",
+      "feststellen": "发现，查明（可分）",
+      "die Klage": "诉讼；抱怨（复数 -n）",
+      "je": "曾经；每，各；越（与 desto 连用）",
+      "zuvor": "以前，在这之前"
+    },
+    "text": [
+      [
+        {
+          "en": "Vor dem Amtsgericht wird heute ein ungewöhnlicher Fall verhandelt.",
+          "zh": "今天，地方法院审理一个不寻常的案子。"
+        },
+        {
+          "en": "Angeklagt ist Napoleon, ein Hahn. Sein Verbrechen: Er kräht jeden Morgen um halb fünf.",
+          "zh": "被告叫拿破仑，是只公鸡。罪名：每天早上四点半打鸣。"
+        },
+        {
+          "en": "Der Kläger, ein Rechtsanwalt aus der Großstadt, hat dieses Jahr das Nachbarhaus gekauft.",
+          "zh": "原告是从大城市来的律师，今年买下了隔壁的房子。"
+        }
+      ],
+      [
+        {
+          "en": "\"Ich habe ein Recht auf Schlaf\", erklärt er. \"Dieses Tier verletzt meine Gesundheit.\"",
+          "zh": "“我有睡觉的权利，”他说，“这只动物损害了我的健康。”"
+        },
+        {
+          "en": "Er legt ein Gutachten vor, das den Lärm in Dezibel beweist.",
+          "zh": "他拿出一份鉴定报告，用分贝证明噪音有多大。"
+        },
+        {
+          "en": "Die Besitzerin, Frau Huber, hat keinen Anwalt. Sie hat nur einen Karton mitgebracht.",
+          "zh": "主人胡贝尔太太没有请律师，只带来一个纸箱。"
+        },
+        {
+          "en": "\"Seit wann gibt es Hähne auf dem Dorf?\", fragt die Richterin.",
+          "zh": "“村里从什么时候开始有公鸡的？”法官问。"
+        },
+        {
+          "en": "\"Seit etwa tausend Jahren\", antwortet Frau Huber. \"Den Herrn gibt es seit März.\"",
+          "zh": "“差不多一千年前，”胡贝尔太太回答，“这位先生是三月才来的。”"
+        }
+      ],
+      [
+        {
+          "en": "Im Saal wird gelacht. Die Richterin bittet um Ruhe und lässt den Zeugen vorführen.",
+          "zh": "法庭里一片笑声。法官要求安静，并让人把“证人”带上来。"
+        },
+        {
+          "en": "Frau Huber öffnet den Karton. Napoleon schaut sich um, streckt den Hals und schweigt.",
+          "zh": "胡贝尔太太打开纸箱。拿破仑四下看看，伸长脖子，一声不吭。"
+        },
+        {
+          "en": "\"Ein vorbildlicher Bürger\", stellt die Richterin fest.",
+          "zh": "“真是模范公民。”法官下了结论。"
+        }
+      ],
+      [
+        {
+          "en": "Die Klage wird abgewiesen: Wer aufs Land zieht, muss mit dem Land leben.",
+          "zh": "起诉被驳回：搬到乡下，就得过乡下的日子。"
+        },
+        {
+          "en": "Am nächsten Morgen um halb fünf kräht Napoleon lauter als je zuvor.",
+          "zh": "第二天早上四点半，拿破仑叫得比以往任何时候都响。"
+        }
+      ]
+    ],
+    "forms": {
+      "ungewöhnlicher": "ungewöhnlich",
+      "fall": "der Fall",
+      "verhandelt": "verhandeln",
+      "angeklagt": "anklagen",
+      "verbrechen": "das Verbrechen",
+      "großstadt": "die Großstadt",
+      "recht": "das Recht",
+      "schlaf": "der Schlaf",
+      "tier": "das Tier",
+      "verletzt": "verletzen",
+      "gesundheit": "die Gesundheit",
+      "legt": "vorlegen",
+      "lärm": "der Lärm",
+      "besitzerin": "der Besitzer",
+      "anwalt": "der Anwalt",
+      "wann": "wann",
+      "dorf": "das Dorf",
+      "richterin": "der Richter",
+      "zeugen": "der Zeuge",
+      "bürger": "der Bürger",
+      "stellt": "feststellen",
+      "klage": "die Klage",
+      "je": "je",
+      "zuvor": "zuvor"
+    }
+  },
+  {
+    "id": "de-grossvaters-uhr",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "sterben",
+    "to": "einerseits",
+    "title": "Großvaters Uhr",
+    "titleZh": "爷爷的表",
+    "words": {
+      "sterben": "去世，死（现在时 e 变 i；完成时用 sein）",
+      "lohnen": "（sich）值得",
+      "die Großmutter": "祖母，外祖母（复数只有元音变音）",
+      "schweigen": "沉默",
+      "vorbereiten": "准备；（sich auf +A）为……做准备（可分）",
+      "die Träne": "眼泪（复数 -n；多用复数）",
+      "die Kuh": "奶牛，母牛（复数 -e，元音变音）",
+      "der Krieg": "战争（复数 -e）",
+      "nichts": "什么也没有",
+      "geben": "给（现在时 e 变 i）",
+      "die Milch": "牛奶（无复数）",
+      "retten": "救，拯救",
+      "unser": "我们的",
+      "anhalten": "（使）停下；持续（可分；现在时 a 变 ä）",
+      "die Kette": "项链；链子（复数 -n）",
+      "werfen": "扔，投（现在时 e 变 i）",
+      "der Blick": "目光；景色，视野（复数 -e）",
+      "immer": "总是",
+      "irgendwie": "不管怎样，总归；有点",
+      "beruhigen": "使平静；（sich）平静下来"
+    },
+    "text": [
+      [
+        {
+          "en": "Als Großvater starb, erbte Johanna seine alte Taschenuhr.",
+          "zh": "爷爷去世后，约翰娜继承了他的旧怀表。"
+        },
+        {
+          "en": "Sie ging nicht mehr. Die Zeiger standen auf zehn nach vier.",
+          "zh": "表已经不走了，指针停在四点十分。"
+        },
+        {
+          "en": "\"Die Reparatur lohnt sich nicht\", sagte der Uhrmacher. \"Aber da ist etwas eingraviert.\"",
+          "zh": "“不值得修，”钟表匠说，“不过里面刻着字。”"
+        },
+        {
+          "en": "Auf der Innenseite stand ein Name, den Johanna noch nie gehört hatte: Elsa.",
+          "zh": "盖子里面有一个约翰娜从没听过的名字：埃尔莎。"
+        }
+      ],
+      [
+        {
+          "en": "Ihre Großmutter hieß Gertrud.",
+          "zh": "她奶奶叫格特鲁德。"
+        },
+        {
+          "en": "Johanna schwieg wochenlang, doch die Frage ließ sie nicht los.",
+          "zh": "约翰娜好几个星期没有说，可这个问题一直放不下。"
+        },
+        {
+          "en": "Schließlich zeigte sie Großmutter die Uhr und bereitete sich auf Tränen vor.",
+          "zh": "最后，她把表拿给奶奶看，做好了奶奶会哭的准备。"
+        },
+        {
+          "en": "Aber Großmutter lachte, bis sie husten musste.",
+          "zh": "可是奶奶笑得直咳嗽。"
+        }
+      ],
+      [
+        {
+          "en": "\"Elsa war eine Kuh\", sagte sie.",
+          "zh": "“埃尔莎是一头牛。”她说。"
+        },
+        {
+          "en": "\"Nach dem Krieg hatten wir nichts. Diese Kuh gab uns Milch, und die Milch rettete unser erstes Kind.\"",
+          "zh": "“战后我们什么都没有。这头牛给我们奶喝，这些奶救活了我们的第一个孩子。”"
+        },
+        {
+          "en": "\"Als sie starb, um zehn nach vier, hat er die Uhr angehalten.\"",
+          "zh": "“它死的时候是四点十分，他就把表停了下来。”"
+        }
+      ],
+      [
+        {
+          "en": "Johanna trägt die Uhr heute an einer Kette.",
+          "zh": "如今，约翰娜把怀表挂在链子上。"
+        },
+        {
+          "en": "Wenn sie es eilig hat, wirft sie einen Blick darauf.",
+          "zh": "赶时间的时候，她就看上一眼。"
+        },
+        {
+          "en": "Es ist immer zehn nach vier, und irgendwie beruhigt sie das.",
+          "zh": "表上永远是四点十分，不知为什么，这让她安心。"
+        }
+      ]
+    ],
+    "forms": {
+      "starb": "sterben",
+      "lohnt": "lohnen",
+      "großmutter": "die Großmutter",
+      "schwieg": "schweigen",
+      "bereitete": "vorbereiten",
+      "tränen": "die Träne",
+      "kuh": "die Kuh",
+      "krieg": "der Krieg",
+      "nichts": "nichts",
+      "gab": "geben",
+      "milch": "die Milch",
+      "rettete": "retten",
+      "unser": "unser",
+      "angehalten": "anhalten",
+      "kette": "die Kette",
+      "wirft": "werfen",
+      "blick": "der Blick",
+      "immer": "immer",
+      "irgendwie": "irgendwie",
+      "beruhigt": "beruhigen"
+    }
+  },
+  {
+    "id": "de-marathon",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "die Brust",
+    "to": "unterbringen",
+    "title": "Der letzte Läufer",
+    "titleZh": "最后一名",
+    "words": {
+      "die Strecke": "路段，路线（复数 -n）",
+      "das Auto": "汽车（复数 -s）",
+      "längst": "早就",
+      "das Ziel": "目的地；目标（复数 -e）",
+      "der Helfer": "帮手，志愿者（复数同形；女性 -in）",
+      "sammeln": "收集",
+      "das Tempo": "速度（复数 -s）",
+      "der Beamte": "公务员（按形容词变化）",
+      "schütteln": "摇，摇晃",
+      "der Unfall": "事故（复数 -e，元音变音）",
+      "wahrscheinlich": "很可能；可能的",
+      "treten": "踩，走进（完成时用 sein）；踢（现在时 e 变 i，写两个 t）",
+      "die Brust": "胸；乳房（复数 -e，元音变音）",
+      "einschalten": "打开（电器）（可分）",
+      "die Straße": "街，马路（复数 -n）",
+      "sperren": "封锁，封闭；冻结（账户等）",
+      "erreichen": "赶上；联系上；达到",
+      "halten": "停；拿着（现在时 a 变 ä）",
+      "davor": "在那前面；在那之前",
+      "atmen": "呼吸"
+    },
+    "text": [
+      [
+        {
+          "en": "Um achtzehn Uhr wird die Strecke des Marathons wieder für Autos geöffnet.",
+          "zh": "十八点，马拉松赛道就要重新对汽车开放了。"
+        },
+        {
+          "en": "Fast alle Läufer sind längst im Ziel, und die Helfer sammeln Becher ein.",
+          "zh": "几乎所有选手早就到了终点，志愿者们在收杯子。"
+        },
+        {
+          "en": "Nur ein Mann ist noch unterwegs. Seine Startnummer ist 4711, sein Tempo erbärmlich.",
+          "zh": "只有一个人还在路上。他的号码是 4711，速度慢得可怜。"
+        }
+      ],
+      [
+        {
+          "en": "Hinter ihm fährt ein Polizeimotorrad, und der Beamte sieht auf die Uhr.",
+          "zh": "他身后跟着一辆警用摩托，警察看了看表。"
+        },
+        {
+          "en": "\"Sie dürfen jetzt aufhören\", ruft er. \"Das ist keine Schande.\"",
+          "zh": "“您可以停下了，”他喊道，“这不丢人。”"
+        },
+        {
+          "en": "Der Mann schüttelt den Kopf. Vor zwei Jahren hatte er einen schweren Unfall.",
+          "zh": "男人摇摇头。两年前，他出过一次严重的事故。"
+        },
+        {
+          "en": "Damals erklärten ihm die Ärzte, dass er wahrscheinlich nie wieder gehen werde.",
+          "zh": "当时医生对他说，他很可能再也不能走路了。"
+        }
+      ],
+      [
+        {
+          "en": "Eine Kellnerin tritt vor die Tür und beginnt zu klatschen.",
+          "zh": "一个女服务员走出门，开始鼓掌。"
+        },
+        {
+          "en": "Aus den Fenstern rufen Leute die Nummer, die sie auf seiner Brust lesen.",
+          "zh": "人们从窗口喊着他胸前的号码。"
+        },
+        {
+          "en": "Jemand läuft ein Stück mit, dann noch jemand, dann eine ganze Schulklasse.",
+          "zh": "有人陪他跑了一段，又来了一个，后来是整整一班学生。"
+        },
+        {
+          "en": "Der Polizist schaltet das Blaulicht ein. \"Straße bleibt gesperrt\", sagt er ins Funkgerät.",
+          "zh": "警察打开警灯，对着对讲机说：“道路继续封闭。”"
+        }
+      ],
+      [
+        {
+          "en": "Um neunzehn Uhr zwölf erreicht der letzte Läufer das Ziel.",
+          "zh": "十九点十二分，最后一名选手到达终点。"
+        },
+        {
+          "en": "Das Band hängt längst nicht mehr. Zwei Kinder halten einen Schal hoch.",
+          "zh": "终点的带子早就撤了，两个孩子举起了一条围巾。"
+        },
+        {
+          "en": "Er zerreißt ihn nicht. Er bleibt davor stehen, atmet und geht ganz langsam hindurch.",
+          "zh": "他没有冲过去撞它。他在前面停下，喘了口气，然后慢慢地走了过去。"
+        }
+      ]
+    ],
+    "forms": {
+      "strecke": "die Strecke",
+      "autos": "das Auto",
+      "längst": "längst",
+      "ziel": "das Ziel",
+      "helfer": "der Helfer",
+      "sammeln": "sammeln",
+      "tempo": "das Tempo",
+      "beamte": "der Beamte",
+      "schüttelt": "schütteln",
+      "unfall": "der Unfall",
+      "wahrscheinlich": "wahrscheinlich",
+      "tritt": "treten",
+      "brust": "die Brust",
+      "schaltet": "einschalten",
+      "straße": "die Straße",
+      "gesperrt": "sperren",
+      "erreicht": "erreichen",
+      "halten": "halten",
+      "davor": "davor",
+      "atmet": "atmen"
+    }
+  },
+  {
+    "id": "de-brief-an-die-zukunft",
+    "language": "de",
+    "dict": "german-gaozhong",
+    "from": "das Gespräch",
+    "to": "voraussetzen",
+    "title": "Der Schlüssel",
+    "titleZh": "钥匙",
+    "words": {
+      "das Abitur": "高中毕业考试（复数 -e）",
+      "schenken": "赠送",
+      "herausfinden": "查明，弄清楚（可分）",
+      "einige": "一些，几个",
+      "oder": "或者；还是",
+      "vergessen": "忘记（现在时 e 变 i）",
+      "mitnehmen": "带走，带上（现在时 e 变 i；可分）",
+      "das Studium": "大学学业（复数 -um 变 -en）",
+      "ziehen": "拉，拽；搬迁（作「搬迁」时完成时用 sein）",
+      "probieren": "尝；试",
+      "der Schrank": "柜子（复数 -e，元音变音）",
+      "das Klavier": "钢琴（复数 -e）",
+      "das Gespräch": "谈话（复数 -e）",
+      "der Keller": "地下室（复数同形）",
+      "kennen": "认识；了解",
+      "treffen": "遇见，碰面（现在时 e 变 i）",
+      "inzwischen": "在此期间，现在已经",
+      "verraten": "泄露，透露；出卖（现在时 a 变 ä）",
+      "bitten": "请求",
+      "gar": "完全（不），根本（不）；（食物）熟的"
+    },
+    "text": [
+      [
+        {
+          "en": "Zum Abitur schenkte Frau Albrecht jedem ihrer Schüler einen Schlüssel.",
+          "zh": "高中毕业时，阿尔布雷希特老师送给每个学生一把钥匙。"
+        },
+        {
+          "en": "\"Wozu passt der?\", wollten alle wissen.",
+          "zh": "“这是开什么的？”大家都想知道。"
+        },
+        {
+          "en": "\"Das findet ihr selbst heraus\", antwortete sie, und mehr sagte sie nicht.",
+          "zh": "“你们自己会找到答案。”她回答，别的什么也没说。"
+        }
+      ],
+      [
+        {
+          "en": "Einige warfen ihn weg. Andere hängten ihn an die Wand oder vergaßen ihn in einer Schublade.",
+          "zh": "有些人把它扔了，有些人挂在墙上，还有些人把它忘在抽屉里。"
+        },
+        {
+          "en": "Simon nahm ihn mit, als er zum Studium nach Leipzig zog.",
+          "zh": "西蒙去莱比锡上大学时带上了它。"
+        },
+        {
+          "en": "Er probierte ihn an Kellertüren, an Schränken und einmal sogar an einem Klavier.",
+          "zh": "他在地下室的门上、柜子上试过，有一次甚至在一架钢琴上试过。"
+        },
+        {
+          "en": "Er passte nirgends, aber jedes Mal kam Simon mit jemandem ins Gespräch.",
+          "zh": "哪儿都打不开，可每次西蒙都会跟人聊起来。"
+        }
+      ],
+      [
+        {
+          "en": "Durch den Keller lernte er seinen besten Freund kennen, durch das Klavier seine Frau.",
+          "zh": "因为地下室，他认识了最好的朋友；因为钢琴，他认识了妻子。"
+        },
+        {
+          "en": "Nach fünfzehn Jahren traf sich die Klasse wieder.",
+          "zh": "十五年后，全班又聚到一起。"
+        },
+        {
+          "en": "Frau Albrecht war inzwischen pensioniert und ging am Stock.",
+          "zh": "阿尔布雷希特老师已经退休了，拄着拐杖。"
+        }
+      ],
+      [
+        {
+          "en": "\"Verraten Sie es uns jetzt?\", bat Simon. \"Welche Tür öffnet er?\"",
+          "zh": "“现在可以告诉我们了吧？”西蒙请求道，“它能开哪扇门？”"
+        },
+        {
+          "en": "\"Gar keine\", sagte sie. \"Ich habe dreißig alte Schlüssel auf dem Flohmarkt gekauft.\"",
+          "zh": "“哪扇也开不了，”她说，“是我在跳蚤市场买的三十把旧钥匙。”"
+        },
+        {
+          "en": "\"Aber wer einen Schlüssel hat, sucht nach Türen.\"",
+          "zh": "“可是手里有钥匙的人，会去找门。”"
+        }
+      ]
+    ],
+    "forms": {
+      "abitur": "das Abitur",
+      "schenkte": "schenken",
+      "findet": "herausfinden",
+      "einige": "einige",
+      "oder": "oder",
+      "vergaßen": "vergessen",
+      "nahm": "mitnehmen",
+      "studium": "das Studium",
+      "zog": "ziehen",
+      "probierte": "probieren",
+      "schränken": "der Schrank",
+      "klavier": "das Klavier",
+      "gespräch": "das Gespräch",
+      "keller": "der Keller",
+      "kennen": "kennen",
+      "traf": "treffen",
+      "inzwischen": "inzwischen",
+      "verraten": "verraten",
+      "bat": "bitten",
+      "gar": "gar"
+    }
+  }
+]

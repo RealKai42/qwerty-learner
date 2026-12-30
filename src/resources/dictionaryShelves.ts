@@ -20,8 +20,10 @@ export type DictionaryTab = {
 }
 
 export type DictionaryLanguage = {
-  id: 'en' | 'ja' | 'ko' | 'de' | 'other'
+  id: 'en' | 'ja' | 'ko' | 'de' | 'fr' | 'es' | 'other'
   name: string
+  /** For a key of a phone, which has no room for four characters. */
+  shortName?: string
   /** A letter that people know the language by, for the switch above the shelves. */
   letter?: string
 }
@@ -36,6 +38,8 @@ export const dictionaryLanguages: DictionaryLanguage[] = [
   { id: 'ja', name: '日语', letter: 'あ' },
   { id: 'ko', name: '韩语', letter: '한' },
   { id: 'de', name: '德语', letter: 'Ä' },
+  { id: 'fr', name: '法语', letter: 'Ç' },
+  { id: 'es', name: '西班牙语', shortName: '西语', letter: 'Ñ' },
   { id: 'other', name: '其他' },
 ]
 
@@ -615,6 +619,8 @@ export const dictionaryTabs: DictionaryTab[] = [
           'zhongzhi-2020',
           'senior-phrases',
           'writing-topic-words',
+          'gaokao-story-writing',
+          'gaokao-practical-writing',
           {
             name: '人教版 新教材',
             next: 'volume',
@@ -768,6 +774,9 @@ export const dictionaryTabs: DictionaryTab[] = [
           'kaoyan-common',
           'kaoyan-exam-words',
           'kaoyan-phrases',
+          'cet-kaoyan-writing',
+          'kaoyan-interview',
+          'linguistics-literature',
           'kaoyan-rare-senses',
           '926',
           'dancimimi_1',
@@ -810,7 +819,7 @@ export const dictionaryTabs: DictionaryTab[] = [
         ],
       },
       { name: '公共英语', items: ['pets1', 'pets2', 'pets3-2023', 'pets3', 'pets4', 'pets5'] },
-      { name: '其他考试', items: ['neccs-c', 'english-ab', 'politics-news-translation'] },
+      { name: '其他考试', items: ['neccs-c', 'english-ab', 'english-teacher-certificate', 'politics-news-translation'] },
       {
         name: '大学教材',
         accepts: hasTag('大学教材'),
@@ -998,6 +1007,8 @@ export const dictionaryTabs: DictionaryTab[] = [
           'ielts-leonwang-22',
           'awl',
           'ielts-reading-words',
+          'ielts-writing-topics',
+          'ielts-speaking-topics',
           'IELTS_tinglichangjing',
           'liuxialai-ielts-listening-highfreq',
           'ielts_disorder',
@@ -1143,7 +1154,17 @@ export const dictionaryTabs: DictionaryTab[] = [
       {
         name: '国际课程',
         accepts: hasTag('国际课程'),
-        items: ['intl-mathematics', 'intl-physics', 'intl-chemistry', 'intl-biology', 'intl-economics'],
+        items: [
+          'intl-mathematics',
+          'intl-physics',
+          'intl-chemistry',
+          'intl-biology',
+          'intl-economics',
+          'intl-business',
+          'intl-computer-science',
+          'intl-geography',
+          'ap-psychology',
+        ],
       },
       {
         name: '商务 · 托业',
@@ -1330,6 +1351,9 @@ export const dictionaryTabs: DictionaryTab[] = [
           'travel-survival-english',
           'countries-capitals-cities',
           'home-daily-life',
+          'food-cooking-menu',
+          'beauty-shopping',
+          'internet-slang',
           'study-abroad-campus-life',
           'health-clinic-fitness',
           'parenting-childcare',
@@ -1354,11 +1378,17 @@ export const dictionaryTabs: DictionaryTab[] = [
         items: [
           'academic-paper-writing',
           'finance-accounting-core',
+          'accounting-audit',
           'product-design-growth',
           'legal-contracts-compliance',
+          'legal-english',
           'cross-border-ecommerce',
+          'foreign-trade-logistics',
+          'hotel-restaurant-service',
           'hardware-semiconductor-ev',
           'mechanical-automotive',
+          'electrical-automation',
+          'construction-site',
           'biotech-pharma-clinical',
           'psychology-cognitive-science',
           'math-physics-stem-english',
@@ -1369,7 +1399,9 @@ export const dictionaryTabs: DictionaryTab[] = [
           'Geophysics1988',
           'biomedical-terms',
           'medical-english',
+          'nursing-english',
           'aviation',
+          'maritime-english',
         ],
       },
     ],
@@ -1516,6 +1548,13 @@ export const dictionaryTabs: DictionaryTab[] = [
             ],
           },
           {
+            name: '大家的日语',
+            volumes: [
+              ['minna-no-nihongo-1', '初级 1'],
+              ['minna-no-nihongo-2', '初级 2'],
+            ],
+          },
+          {
             name: '高考日语',
             volumes: [
               ['gaokao-japanese-1', '基础词'],
@@ -1552,6 +1591,13 @@ export const dictionaryTabs: DictionaryTab[] = [
             ],
           },
           {
+            name: '日语留考',
+            volumes: [
+              ['ja-eju-science', '数学和理科'],
+              ['ja-eju-japan-world', '综合科目'],
+            ],
+          },
+          {
             name: '日语高频单词',
             next: 'level',
             volumes: [
@@ -1566,11 +1612,31 @@ export const dictionaryTabs: DictionaryTab[] = [
       {
         name: '常用词和用法',
         accepts: (dict) => dict.languageCategory === 'ja',
-        items: ['japanese001-zh', 'japanese001', 'ja-jlpt-grammar-connectors', 'ja-compound-verbs-idioms', 'ja-onomatopoeia-300'],
+        items: [
+          'japanese001-zh',
+          'japanese001',
+          'ja-numbers-counters',
+          'ja-special-readings',
+          'ja-transitive-pairs',
+          'ja-false-friends',
+          'ja-loanwords',
+          'ja-jlpt-grammar-connectors',
+          'ja-compound-verbs-idioms',
+          'ja-yojijukugo',
+          'ja-onomatopoeia-300',
+        ],
       },
       {
         name: '生活和工作',
-        items: ['ja-travel-survival', 'ja-it-workplace', 'ja-anime-daily-spoken'],
+        items: [
+          'ja-travel-survival',
+          'ja-living-in-japan',
+          'ja-part-time-job',
+          'ja-it-workplace',
+          'ja-news',
+          'ja-anime-daily-spoken',
+          'ja-anime-novels',
+        ],
       },
     ],
   },
@@ -1622,6 +1688,18 @@ export const dictionaryTabs: DictionaryTab[] = [
       { name: '考试', items: ['goethe-a1', 'goethe-a2'] },
       { name: '常用词和用法', accepts: (dict) => dict.languageCategory === 'de', items: ['german2en'] },
     ],
+  },
+  {
+    language: 'fr',
+    name: '法语',
+    isOnePage: true,
+    shelves: [{ name: '教材', accepts: (dict) => dict.languageCategory === 'fr', items: ['french-gaozhong'] }],
+  },
+  {
+    language: 'es',
+    name: '西班牙语',
+    isOnePage: true,
+    shelves: [{ name: '教材', accepts: (dict) => dict.languageCategory === 'es', items: ['spanish-gaozhong'] }],
   },
   {
     language: 'other',

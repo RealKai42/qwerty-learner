@@ -129,7 +129,7 @@ Pick a dictionary and type through its chapters. The words you have typed come b
 
 ### Dictionaries & Custom Import
 
-**700+ built-in dictionaries (700,000+ entries)**, from school textbooks and Chinese college exams to IELTS, TOEFL and GRE, plus words for developers, programming APIs, Japanese, German, Korean and other languages. See [the full range below](#-dictionaries--api-thesaurus).
+**800+ built-in dictionaries (700,000+ entries)**, from school textbooks and Chinese college exams to IELTS, TOEFL and GRE, plus words for developers, programming APIs, Japanese, German, Korean, French, Spanish and other languages. See [the full range below](#-dictionaries--api-thesaurus).
 
 If yours is missing, import your own list by pasting text or dragging in an Excel, CSV, TXT or Markdown file. Contributions of more dictionaries are always welcome.
 
@@ -215,16 +215,16 @@ The [changelog](https://qwerty.kaiyi.cool/changelog/en/) has every year of updat
 
 ## 📕 Dictionaries & API Thesaurus
 
-Browse all **700+ dictionaries (700,000+ entries)** directly on the site's Dictionary Gallery:
+Browse all **800+ dictionaries (700,000+ entries)** directly on the site's Dictionary Gallery:
 
-| Category                 | Coverage                                                                                                                         |
-| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
-| **K-12 Textbooks**       | Major Chinese primary, middle, and high school textbook series (new & classic), Zhongkao / Gaokao core vocabularies              |
-| **College & Grad Exams** | CET-4 / CET-6, Kaoyan, TEM-4 / TEM-8, PETS, college English textbooks                                                            |
-| **International Exams**  | IELTS, TOEFL, GRE, GMAT, SAT / ACT, PTE, KET / PET / FCE, CEFR C1/C2, BEC / TOEIC, Duolingo                                      |
-| **Everyday & Domain**    | High-frequency word lists (COCA, Oxford 3000/5000, NGSL), New Concept English, RAZ / EF leveled readers, roots, medical/aviation |
-| **Coding & APIs**        | Developer vocabulary, Linux commands, OI / XCPC, JavaScript, Python, Java, Rust, C#, Go, SQL APIs & keywords, AI terms           |
-| **Other Languages**      | Japanese (Kana, JLPT N1–N5, Hepburn & Kunrei romaji), German, Korean, Kazakh ([Hapin](https://ha-pin.js.org)), Indonesian        |
+| Category                 | Coverage                                                                                                                                   |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| **K-12 Textbooks**       | Major Chinese primary, middle, and high school textbook series (new & classic), Zhongkao / Gaokao core vocabularies                        |
+| **College & Grad Exams** | CET-4 / CET-6, Kaoyan, TEM-4 / TEM-8, PETS, college English textbooks                                                                      |
+| **International Exams**  | IELTS, TOEFL, GRE, GMAT, SAT / ACT, PTE, KET / PET / FCE, CEFR C1/C2, BEC / TOEIC, Duolingo                                                |
+| **Everyday & Domain**    | High-frequency word lists (COCA, Oxford 3000/5000, NGSL), New Concept English, RAZ / EF leveled readers, roots, medical/aviation           |
+| **Coding & APIs**        | Developer vocabulary, Linux commands, OI / XCPC, JavaScript, Python, Java, Rust, C#, Go, SQL APIs & keywords, AI terms                     |
+| **Other Languages**      | Japanese (Kana, JLPT N1–N5, Hepburn & Kunrei romaji), German, Korean, French, Spanish, Kazakh ([Hapin](https://ha-pin.js.org)), Indonesian |
 
 Special thanks to early community dictionary & API contributors:
 
@@ -294,7 +294,7 @@ This project is inspired by many other excellent works.
 
 - **TOPIK and Goethe Dictionaries**: The words of the TOPIK dictionary and the Korean sentences that name it as their source come from the [Basic Korean Dictionary](https://krdict.korean.go.kr) of the National Institute of Korean Language, under [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/). Sentences that were changed are marked. The Chinese is translated by AI, and these sentences and their translations are provided under the same license. The TOPIK and Goethe dictionaries are not affiliated with the organizers of TOPIK or with the Goethe-Institut.
 
-The sounds of some German words (`public/sounds/de`) are synthetic. They were made with [Piper](https://github.com/OHF-Voice/piper1-gpl) and the [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) voice, whose recordings Thorsten Müller has released under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+The sounds of some German words (`public/sounds/de`) are synthetic. They were made with [Piper](https://github.com/OHF-Voice/piper1-gpl) and the [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) voice, whose recordings Thorsten Müller has released under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Those of some Spanish and French words (`public/sounds/es`, `public/sounds/fr`) were made in the same way, with the [davefx](https://github.com/OHF-Voice/voice-datasets) voice ([CC0](https://creativecommons.org/publicdomain/zero/1.0/)) and with a voice trained on the [SIWIS](https://datashare.is.ed.ac.uk/handle/10283/2353) French Speech Synthesis Database ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 - **Article Library**: Contains public-domain works and open-licensed texts (MIT / CC BY / CC0). See [docs/articles.md](./articles.md) and [public/article-licenses.txt](../public/article-licenses.txt) for sources, licenses, and modifications.
 

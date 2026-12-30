@@ -7,6 +7,8 @@ const {
   CODE_LIBRARY,
   DE_LIBRARY,
   KO_LIBRARY,
+  FR_LIBRARY,
+  ES_LIBRARY,
   ID_LIBRARY,
   JA_LIBRARY,
   KK_LIBRARY,
@@ -21,6 +23,8 @@ const {
   listEnglishDictionaries,
   listGermanDictionaries,
   listKoreanDictionaries,
+  listFrenchDictionaries,
+  listSpanishDictionaries,
   listIndonesianDictionaries,
   listJapaneseDictionaries,
   listKazakhDictionaries,
@@ -29,7 +33,7 @@ const {
   pickNote,
 } = require('./examples')
 
-const { FOLDER, listChapters, matchTexts, readTexts } = require('./chapterTexts')
+const { FOLDER, listChapters, matchTexts, placeTexts, readTexts } = require('./chapterTexts')
 
 const root = path.join(__dirname, '..')
 const entries = listDictionaries()
@@ -75,7 +79,7 @@ const UNTYPEABLE = {
   'medical-english': ['cystathionine β-synthase'],
 }
 /** Practice stops at a character that no key gives. Letters with an accent are on the keyboards of their languages. The app replaces "…". */
-const hasKey = (character) => /^[ -~ß…]$/.test(character) || /^[a-z][\u0300-\u036f]+$/i.test(character.normalize('NFD'))
+const hasKey = (character) => /^[ -~ßœæŒÆ…]$/.test(character) || /^[a-z][\u0300-\u036f]+$/i.test(character.normalize('NFD'))
 /** Syllables of Korean, which are typed letter by letter. */
 const isHangul = (character) => /^[\uac00-\ud7a3]$/.test(character)
 const checkKeys = (position, { id, language }, { name }) => {
@@ -356,6 +360,8 @@ const jaHasWord = (sentence, notation) => {
 
   return candidates.some((part) => {
     if (sentence.includes(part)) return true
+    // A pattern with a gap, e.g. ちょっと～まで
+    if (/[～〜~]/.test(part) && part.split(/[～〜~]/).every((piece) => sentence.includes(piece))) return true
     if (part.endsWith('する') && part.length >= 3 && sentence.includes(part.slice(0, -2))) return true
     if (Object.hasOwn(KANA_2CHAR_VERBS, part) && KANA_2CHAR_VERBS[part].some((form) => sentence.includes(form))) return true
     const hasKanji = /[\u4e00-\u9fff々]/.test(part)
@@ -526,6 +532,8 @@ const trimmedName = ({ name }) => name.trim()
 checkTranslations(JA_LIBRARY, definitionsOf(listJapaneseDictionaries(), jaWordKey))
 checkTranslations(DE_LIBRARY, definitionsOf(listGermanDictionaries(), trimmedName))
 checkTranslations(KO_LIBRARY, definitionsOf(listKoreanDictionaries(), trimmedName))
+checkTranslations(FR_LIBRARY, definitionsOf(listFrenchDictionaries(), trimmedName))
+checkTranslations(ES_LIBRARY, definitionsOf(listSpanishDictionaries(), trimmedName))
 checkTranslations(ID_LIBRARY, definitionsOf(listIndonesianDictionaries(), trimmedName))
 checkTranslations(KK_LIBRARY, definitionsOf(listKazakhDictionaries(), trimmedName))
 
@@ -580,13 +588,23 @@ listKoreanDictionaries().forEach(({ url }) =>
 )
 checkSimpleLibrary(KO_LIBRARY, koWordKeys, 'Korean', definitionsOf(listKoreanDictionaries(), trimmedName))
 
-// All Korean sentences, and the German ones with a `form`, show their word apart, and leave it out in dictation.
-;[DE_LIBRARY, KO_LIBRARY].forEach((relativePath) =>
+// In French and Spanish the article of a noun changes in a sentence, as in toForm.
+const EXAMPLE_ARTICLES = { [FR_LIBRARY]: /^(?:(?:le|la|les) |l')/, [ES_LIBRARY]: /^(?:el|la|los|las) / }
+;[
+  [FR_LIBRARY, listFrenchDictionaries(), 'French'],
+  [ES_LIBRARY, listSpanishDictionaries(), 'Spanish'],
+].forEach(([relativePath, dictionaries, label]) => {
+  const definitions = definitionsOf(dictionaries, trimmedName)
+  checkSimpleLibrary(relativePath, new Set(definitions.keys()), label, definitions)
+})
+
+// All Korean, French and Spanish sentences, and the German ones with a `form`, show their word apart, and leave it out in dictation.
+;[DE_LIBRARY, KO_LIBRARY, FR_LIBRARY, ES_LIBRARY].forEach((relativePath) =>
   Object.entries(readJson(relativePath)).forEach(([key, entry]) =>
     [entry, ...(entry.other ?? [])].forEach(({ text, form, krdict }) => {
       const position = `the example of ${key} in ${relativePath}`
-      if (text && (form || relativePath === KO_LIBRARY)) {
-        const parts = form ?? key.toLowerCase()
+      if (text && (form || relativePath !== DE_LIBRARY)) {
+        const parts = form ?? key.replace(EXAMPLE_ARTICLES[relativePath] ?? /^$/, '').toLowerCase()
         if (!(Array.isArray(parts) || /\s/.test(parts) ? hasPhraseForm : hasWord)(text, parts))
           errors.push(`${position} does not contain ${JSON.stringify(parts)}`)
       }
@@ -716,6 +734,35 @@ readTexts().forEach(({ id, title, titleZh, words, text, ...rest }) => {
   if (!/^[a-z0-9-]+$/.test(id ?? '')) report('has an id that cannot be in an address')
   if (chapterTextIds.has(id)) report('has the id of another one')
   chapterTextIds.add(id)
+  if (rest.language) {
+    if (!title || !titleZh || !words) return report('is malformed')
+    text.flat().forEach(({ en, zh }) => {
+      // The letters that src/utils/letterKeys.ts has keys for, and the signs of a keyboard, also upside down.
+      if (!en || !/^[\x20-\x7e¿¡àâäæçèéêëîïñòóôöùúûüœßíá가-힣]+$/i.test(en) || / {2}|^ | $/.test(en)) report(`cannot be typed: ${en}`)
+      if (!/[\u4e00-\u9fff]/.test(zh ?? '')) report(`has no translation: ${en}`)
+    })
+    // It comes after the chapter with its last word, so that has to be in the dictionary as it is written here.
+    const dictionary = entries.find((entry) => entry.id === rest.dict)
+    if (dictionary?.language !== rest.language) report(`is for ${rest.dict}, which is no dictionary in its language`)
+    else {
+      const names = new Set(readWords(dictionary.url).map(({ name }) => name))
+      if (!names.has(rest.from)) report(`begins with ${rest.from}, which its dictionary does not have`)
+      if (!names.has(rest.to)) report(`ends with ${rest.to}, which its dictionary does not have`)
+      Object.keys(words)
+        .filter((word) => !names.has(word))
+        .forEach((word) => report(`has ${word} in its words, which its dictionary does not have`))
+    }
+    const written = text
+      .flat()
+      .map(({ en }) => en)
+      .join(' ')
+      .toLowerCase()
+    Object.entries(rest.forms ?? {}).forEach(([form, name]) => {
+      if (!written.includes(form)) report(`does not have ${form}, which is in its forms`)
+      if (!Object.hasOwn(words, name)) report(`has ${form} as a form of ${name}, which is not in its words`)
+    })
+    return
+  }
   if (!title || !titleZh || !words || Object.keys(rest).length > 0) return report('is malformed')
   const lines = text.flat()
   const written = new Set(lines.flatMap(({ en }) => en.split(' ')).map((word) => word.replace(/^[^a-z]+|[^a-z]+$/gi, '').toLowerCase()))
@@ -737,9 +784,18 @@ fs.readdirSync(path.join(root, FOLDER))
   .forEach((file) => {
     const dictionary = entries.find(({ id }) => id === path.basename(file, '.json'))
     if (!dictionary) return errors.push(`${FOLDER}/${file} is not named after a dictionary`)
-    const offered = new Set(
-      Object.values(matchTexts(chapterTexts, listChapters(dictionary, readWords(dictionary.url)))).map(({ id }) => id),
-    )
+    const chapters = listChapters(dictionary, readWords(dictionary.url))
+    const found =
+      dictionary.language === 'en'
+        ? matchTexts(
+            chapterTexts.filter(({ language }) => !language),
+            chapters,
+          )
+        : placeTexts(
+            chapterTexts.filter(({ dict }) => dict === dictionary.id),
+            chapters,
+          )
+    const offered = new Set(Object.values(found).map(({ id }) => id))
     readJson(path.join(FOLDER, file)).forEach(({ id }) => {
       if (!offered.has(id)) errors.push(`${FOLDER}/${file}: no chapter of ${dictionary.id} finds the text ${id}`)
     })

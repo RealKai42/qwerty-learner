@@ -48,9 +48,38 @@ function listJobs(files) {
   return ALL
 }
 
-module.exports = { listJobs, ALL, FOR_DICTIONARIES }
+const BROWSERS = ['chromium', 'firefox', 'webkit']
+
+/**
+ * Only some tests, for a run that somebody starts by hand: one machine for each browser. `tests` are places such as
+ * `e2e/phone.spec.ts e2e/gallery.spec.ts:58`; `e2e/phone` is every file that begins like this. They end up in a command, so nothing else may be in them.
+ */
+function listChosenJobs({ tests = '', browsers = '', repeat = '' }) {
+  const places = tests.split(/\s+/).filter(Boolean)
+  const wrong = places.find((place) => !/^e2e\/[a-z0-9-]+(\.spec\.ts(:\d+)?)?$/.test(place))
+  if (places.length === 0 || wrong) throw new Error(`Not a test: ${wrong ?? 'nothing'}. Write it as e2e/phone or e2e/phone.spec.ts:58`)
+  const names = browsers.split(/\s+/).filter(Boolean)
+  const unknown = names.find((name) => !BROWSERS.includes(name))
+  if (unknown) throw new Error(`Not a browser: ${unknown}`)
+  const count = Number(repeat || 1)
+  if (!Number.isInteger(count) || count < 1) throw new Error(`Not a number of times: ${repeat}`)
+  // Whoever repeats a test wants to know how often it fails.
+  const times = count > 1 ? ` --repeat-each=${count} --retries=0` : ''
+  return (names.length > 0 ? names : BROWSERS).map((name) => ({
+    name: `${name}, chosen`,
+    args: `--project=${name}${times} ${places.join(' ')}`,
+  }))
+}
+
+module.exports = { listJobs, listChosenJobs, ALL, FOR_DICTIONARIES }
 
 if (require.main === module) {
+  const { TESTS, BROWSERS: browsers, REPEAT: repeat } = process.env
+  // Without tests, the other two are a mistake. It should not run everything.
+  if (TESTS || browsers || repeat) {
+    console.log(JSON.stringify(listChosenJobs({ tests: TESTS, browsers, repeat })))
+    process.exit()
+  }
   const files = require('fs').readFileSync(0, 'utf-8').split('\n').filter(Boolean)
   console.log(JSON.stringify(listJobs(files)))
 }

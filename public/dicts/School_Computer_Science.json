@@ -1,0 +1,2714 @@
+[
+  {
+    "name": "binary",
+    "trans": [
+      "adj. 二进制的"
+    ],
+    "usphone": "ˈbaɪnəri",
+    "ukphone": "ˈbaɪnəri"
+  },
+  {
+    "name": "denary",
+    "trans": [
+      "adj. 十进制的（同 decimal）"
+    ],
+    "usphone": "ˈdiːnəri",
+    "ukphone": "ˈdiːnəri"
+  },
+  {
+    "name": "hexadecimal",
+    "trans": [
+      "adj. 十六进制的"
+    ],
+    "usphone": "ˌheksəˈdesɪml",
+    "ukphone": "ˌheksəˈdesɪml"
+  },
+  {
+    "name": "bit",
+    "trans": [
+      "n. 比特，位（一个 0 或 1）"
+    ],
+    "usphone": "bɪt",
+    "ukphone": "bɪt"
+  },
+  {
+    "name": "nibble",
+    "trans": [
+      "n. 半字节（4 位）"
+    ],
+    "usphone": "ˈnɪbl",
+    "ukphone": "ˈnɪbl"
+  },
+  {
+    "name": "byte",
+    "trans": [
+      "n. 字节（8 位）"
+    ],
+    "usphone": "baɪt",
+    "ukphone": "baɪt"
+  },
+  {
+    "name": "kibibyte",
+    "trans": [
+      "n. 千字节（KiB，1024 字节）"
+    ],
+    "usphone": "ˈkɪbibaɪt",
+    "ukphone": "ˈkɪbibaɪt"
+  },
+  {
+    "name": "mebibyte",
+    "trans": [
+      "n. 兆字节（MiB，1024 KiB）"
+    ],
+    "usphone": "ˈmebibaɪt",
+    "ukphone": "ˈmebibaɪt"
+  },
+  {
+    "name": "overflow",
+    "trans": [
+      "n. 溢出（结果超出可存的位数）"
+    ],
+    "usphone": "ˈoʊvərfloʊ",
+    "ukphone": "ˈəʊvəfləʊ"
+  },
+  {
+    "name": "register",
+    "trans": [
+      "n. 寄存器"
+    ],
+    "usphone": "ˈredʒɪstər",
+    "ukphone": "ˈredʒɪstə"
+  },
+  {
+    "name": "logical shift",
+    "trans": [
+      "逻辑移位"
+    ],
+    "usphone": "ˈlɑːdʒɪkl ˈʃɪft",
+    "ukphone": "ˈlɒdʒɪkl ˈʃɪft"
+  },
+  {
+    "name": "two's complement",
+    "trans": [
+      "补码（表示负数的方法）"
+    ],
+    "usphone": "ˈtuːz ˈkɑːmplɪment",
+    "ukphone": "ˈtuːz ˈkɒmplɪment"
+  },
+  {
+    "name": "most significant bit",
+    "trans": [
+      "最高有效位（缩写 MSB）"
+    ],
+    "usphone": "ˈmoʊst sɪɡˈnɪfɪkənt ˈbɪt",
+    "ukphone": "ˈməʊst sɪɡˈnɪfɪkənt ˈbɪt"
+  },
+  {
+    "name": "least significant bit",
+    "trans": [
+      "最低有效位（缩写 LSB）"
+    ],
+    "usphone": "ˈliːst sɪɡˈnɪfɪkənt ˈbɪt",
+    "ukphone": "ˈliːst sɪɡˈnɪfɪkənt ˈbɪt"
+  },
+  {
+    "name": "character set",
+    "trans": [
+      "字符集"
+    ],
+    "usphone": "ˈkærəktər ˈset",
+    "ukphone": "ˈkærəktə ˈset"
+  },
+  {
+    "name": "ASCII",
+    "trans": [
+      "abbr. 美国信息交换标准码"
+    ],
+    "usphone": "ˈæski",
+    "ukphone": "ˈæski"
+  },
+  {
+    "name": "Unicode",
+    "trans": [
+      "n. 统一码，万国码"
+    ],
+    "usphone": "ˈjuːnɪkoʊd",
+    "ukphone": "ˈjuːnɪkəʊd"
+  },
+  {
+    "name": "pixel",
+    "trans": [
+      "n. 像素"
+    ],
+    "usphone": "ˈpɪksl",
+    "ukphone": "ˈpɪksl"
+  },
+  {
+    "name": "resolution",
+    "trans": [
+      "n. 分辨率"
+    ],
+    "usphone": "ˌrezəˈluːʃn",
+    "ukphone": "ˌrezəˈluːʃn"
+  },
+  {
+    "name": "colour depth",
+    "trans": [
+      "颜色深度，色深（每个像素的位数）"
+    ],
+    "usphone": "ˈkʌlər ˈdepθ",
+    "ukphone": "ˈkʌlə ˈdepθ"
+  },
+  {
+    "name": "bitmap image",
+    "trans": [
+      "位图"
+    ],
+    "usphone": "ˈbɪtmæp ˈɪmɪdʒ",
+    "ukphone": "ˈbɪtmæp ˈɪmɪdʒ"
+  },
+  {
+    "name": "vector graphic",
+    "trans": [
+      "矢量图"
+    ],
+    "usphone": "ˈvektər ˈɡræfɪk",
+    "ukphone": "ˈvektə ˈɡræfɪk"
+  },
+  {
+    "name": "metadata",
+    "trans": [
+      "n. 元数据（描述数据的数据）"
+    ],
+    "usphone": "ˈmetədeɪtə",
+    "ukphone": "ˈmetədeɪtə"
+  },
+  {
+    "name": "analogue",
+    "trans": [
+      "adj. 模拟的（美式 analog）"
+    ],
+    "usphone": "ˈænəlɔːɡ",
+    "ukphone": "ˈænəlɒɡ"
+  },
+  {
+    "name": "digital",
+    "trans": [
+      "adj. 数字的"
+    ],
+    "usphone": "ˈdɪdʒɪtl",
+    "ukphone": "ˈdɪdʒɪtl"
+  },
+  {
+    "name": "sample rate",
+    "trans": [
+      "采样率（每秒采样的次数）"
+    ],
+    "usphone": "ˈsæmpl ˈreɪt",
+    "ukphone": "ˈsɑːmpl ˈreɪt"
+  },
+  {
+    "name": "sample resolution",
+    "trans": [
+      "采样精度（每次采样的位数）"
+    ],
+    "usphone": "ˈsæmpl ˌrezəˈluːʃn",
+    "ukphone": "ˈsɑːmpl ˌrezəˈluːʃn"
+  },
+  {
+    "name": "compression",
+    "trans": [
+      "n. （数据）压缩"
+    ],
+    "usphone": "kəmˈpreʃən",
+    "ukphone": "kəmˈpreʃən"
+  },
+  {
+    "name": "lossy",
+    "trans": [
+      "adj. 有损的"
+    ],
+    "usphone": "ˈlɔːsi",
+    "ukphone": "ˈlɒsi"
+  },
+  {
+    "name": "lossless",
+    "trans": [
+      "adj. 无损的"
+    ],
+    "usphone": "ˈlɔːsləs",
+    "ukphone": "ˈlɒsləs"
+  },
+  {
+    "name": "run-length encoding",
+    "trans": [
+      "行程编码（缩写 RLE）"
+    ],
+    "usphone": "ˈrʌnleŋθ ɪnˈkoʊdɪŋ",
+    "ukphone": "ˈrʌnleŋθ ɪnˈkəʊdɪŋ"
+  },
+  {
+    "name": "file size",
+    "trans": [
+      "文件大小"
+    ],
+    "usphone": "ˈfaɪl ˈsaɪz",
+    "ukphone": "ˈfaɪl ˈsaɪz"
+  },
+  {
+    "name": "floating point",
+    "trans": [
+      "浮点（数）"
+    ],
+    "usphone": "ˈfloʊtɪŋ ˈpɔɪnt",
+    "ukphone": "ˈfləʊtɪŋ ˈpɔɪnt"
+  },
+  {
+    "name": "mantissa",
+    "trans": [
+      "n. 尾数（浮点数的有效数字部分）"
+    ],
+    "usphone": "mænˈtɪsə",
+    "ukphone": "mænˈtɪsə"
+  },
+  {
+    "name": "exponent",
+    "trans": [
+      "n. 指数"
+    ],
+    "usphone": "ɪkˈspoʊnənt",
+    "ukphone": "ɪkˈspəʊnənt"
+  },
+  {
+    "name": "rounding error",
+    "trans": [
+      "舍入误差"
+    ],
+    "usphone": "ˈraʊndɪŋ ˈerər",
+    "ukphone": "ˈraʊndɪŋ ˈerə"
+  },
+  {
+    "name": "data transmission",
+    "trans": [
+      "数据传输"
+    ],
+    "usphone": "ˈdeɪtə trænzˈmɪʃn",
+    "ukphone": "ˈdeɪtə trænzˈmɪʃn"
+  },
+  {
+    "name": "packet",
+    "trans": [
+      "n. 数据包"
+    ],
+    "usphone": "ˈpækɪt",
+    "ukphone": "ˈpækɪt"
+  },
+  {
+    "name": "packet switching",
+    "trans": [
+      "分组交换"
+    ],
+    "usphone": "ˈpækɪt ˈswɪtʃɪŋ",
+    "ukphone": "ˈpækɪt ˈswɪtʃɪŋ"
+  },
+  {
+    "name": "header",
+    "trans": [
+      "n. （数据包的）头部"
+    ],
+    "usphone": "ˈhedər",
+    "ukphone": "ˈhedə"
+  },
+  {
+    "name": "payload",
+    "trans": [
+      "n. 有效载荷（数据包里的实际数据）"
+    ],
+    "usphone": "ˈpeɪloʊd",
+    "ukphone": "ˈpeɪləʊd"
+  },
+  {
+    "name": "trailer",
+    "trans": [
+      "n. （数据包的）尾部"
+    ],
+    "usphone": "ˈtreɪlər",
+    "ukphone": "ˈtreɪlə"
+  },
+  {
+    "name": "serial transmission",
+    "trans": [
+      "串行传输"
+    ],
+    "usphone": "ˈsɪriəl trænzˈmɪʃn",
+    "ukphone": "ˈsɪəriəl trænzˈmɪʃn"
+  },
+  {
+    "name": "parallel transmission",
+    "trans": [
+      "并行传输"
+    ],
+    "usphone": "ˈpærəlel trænzˈmɪʃn",
+    "ukphone": "ˈpærəlel trænzˈmɪʃn"
+  },
+  {
+    "name": "simplex",
+    "trans": [
+      "adj. 单工的（只能单向传）"
+    ],
+    "usphone": "ˈsɪmpleks",
+    "ukphone": "ˈsɪmpleks"
+  },
+  {
+    "name": "half-duplex",
+    "trans": [
+      "adj. 半双工的（双向但不能同时）"
+    ],
+    "usphone": "ˌhæfˈduːpleks",
+    "ukphone": "ˌhɑːfˈdjuːpleks"
+  },
+  {
+    "name": "full-duplex",
+    "trans": [
+      "adj. 全双工的（可同时双向传）"
+    ],
+    "usphone": "ˌfʊlˈduːpleks",
+    "ukphone": "ˌfʊlˈdjuːpleks"
+  },
+  {
+    "name": "bandwidth",
+    "trans": [
+      "n. 带宽"
+    ],
+    "usphone": "ˈbændwɪdθ",
+    "ukphone": "ˈbændwɪdθ"
+  },
+  {
+    "name": "latency",
+    "trans": [
+      "n. 延迟"
+    ],
+    "usphone": "ˈleɪtənsi",
+    "ukphone": "ˈleɪtənsi"
+  },
+  {
+    "name": "interference",
+    "trans": [
+      "n. 干扰"
+    ],
+    "usphone": "ˌɪntərˈfɪrəns",
+    "ukphone": "ˌɪntəˈfɪərəns"
+  },
+  {
+    "name": "parity check",
+    "trans": [
+      "奇偶校验"
+    ],
+    "usphone": "ˈpærəti ˈtʃek",
+    "ukphone": "ˈpærəti ˈtʃek"
+  },
+  {
+    "name": "parity bit",
+    "trans": [
+      "奇偶校验位"
+    ],
+    "usphone": "ˈpærəti ˈbɪt",
+    "ukphone": "ˈpærəti ˈbɪt"
+  },
+  {
+    "name": "checksum",
+    "trans": [
+      "n. 校验和"
+    ],
+    "usphone": "ˈtʃeksʌm",
+    "ukphone": "ˈtʃeksʌm"
+  },
+  {
+    "name": "echo check",
+    "trans": [
+      "回送校验（发回来比对）"
+    ],
+    "usphone": "ˈekoʊ ˈtʃek",
+    "ukphone": "ˈekəʊ ˈtʃek"
+  },
+  {
+    "name": "check digit",
+    "trans": [
+      "校验码（末位数字）"
+    ],
+    "usphone": "ˈtʃek ˈdɪdʒɪt",
+    "ukphone": "ˈtʃek ˈdɪdʒɪt"
+  },
+  {
+    "name": "automatic repeat request",
+    "trans": [
+      "自动重传请求（缩写 ARQ）"
+    ],
+    "usphone": "ˌɔːtəˈmætɪk rɪˈpiːt rɪˈkwest",
+    "ukphone": "ˌɔːtəˈmætɪk rɪˈpiːt rɪˈkwest"
+  },
+  {
+    "name": "acknowledgement",
+    "trans": [
+      "n. 确认（信号）"
+    ],
+    "usphone": "əkˈnɑːlɪdʒmənt",
+    "ukphone": "əkˈnɒlɪdʒmənt"
+  },
+  {
+    "name": "timeout",
+    "trans": [
+      "n. 超时"
+    ],
+    "usphone": "ˈtaɪmaʊt",
+    "ukphone": "ˈtaɪmaʊt"
+  },
+  {
+    "name": "encryption",
+    "trans": [
+      "n. 加密"
+    ],
+    "usphone": "ɪnˈkrɪpʃn",
+    "ukphone": "ɪnˈkrɪpʃən"
+  },
+  {
+    "name": "decryption",
+    "trans": [
+      "n. 解密"
+    ],
+    "usphone": "diːˈkrɪpʃən",
+    "ukphone": "diːˈkrɪpʃən"
+  },
+  {
+    "name": "plaintext",
+    "trans": [
+      "n. 明文"
+    ],
+    "usphone": "ˈpleɪntekst",
+    "ukphone": "ˈpleɪntekst"
+  },
+  {
+    "name": "ciphertext",
+    "trans": [
+      "n. 密文"
+    ],
+    "usphone": "ˈsaɪfərtekst",
+    "ukphone": "ˈsaɪfətekst"
+  },
+  {
+    "name": "symmetric encryption",
+    "trans": [
+      "对称加密（加密解密用同一密钥）"
+    ],
+    "usphone": "sɪˈmetrɪk ɪnˈkrɪpʃn",
+    "ukphone": "sɪˈmetrɪk ɪnˈkrɪpʃən"
+  },
+  {
+    "name": "asymmetric encryption",
+    "trans": [
+      "非对称加密（公钥加密、私钥解密）"
+    ],
+    "usphone": "ˌeɪsɪˈmetrɪk ɪnˈkrɪpʃn",
+    "ukphone": "ˌeɪsɪˈmetrɪk ɪnˈkrɪpʃən"
+  },
+  {
+    "name": "public key",
+    "trans": [
+      "公钥"
+    ],
+    "usphone": "ˈpʌblɪk ˈkiː",
+    "ukphone": "ˈpʌblɪk ˈkiː"
+  },
+  {
+    "name": "private key",
+    "trans": [
+      "私钥"
+    ],
+    "usphone": "ˈpraɪvət ˈkiː",
+    "ukphone": "ˈpraɪvət ˈkiː"
+  },
+  {
+    "name": "digital signature",
+    "trans": [
+      "数字签名"
+    ],
+    "usphone": "ˈdɪdʒɪtl ˈsɪɡnətʃər",
+    "ukphone": "ˈdɪdʒɪtl ˈsɪɡnətʃə"
+  },
+  {
+    "name": "network",
+    "trans": [
+      "n. 计算机网络"
+    ],
+    "usphone": "ˈnetwɜːrk",
+    "ukphone": "ˈnetwɜːk"
+  },
+  {
+    "name": "local area network",
+    "trans": [
+      "局域网（缩写 LAN）"
+    ],
+    "usphone": "ˈloʊkl ˈeriə ˈnetwɜːrk",
+    "ukphone": "ˈləʊkl ˈeəriə ˈnetwɜːk"
+  },
+  {
+    "name": "wide area network",
+    "trans": [
+      "广域网（缩写 WAN）"
+    ],
+    "usphone": "ˈwaɪd ˈeriə ˈnetwɜːrk",
+    "ukphone": "ˈwaɪd ˈeəriə ˈnetwɜːk"
+  },
+  {
+    "name": "router",
+    "trans": [
+      "n. 路由器（连接不同网络的设备）"
+    ],
+    "usphone": "ˈruːtər",
+    "ukphone": "ˈruːtə"
+  },
+  {
+    "name": "network switch",
+    "trans": [
+      "网络交换机"
+    ],
+    "usphone": "ˈnetwɜːrk ˈswɪtʃ",
+    "ukphone": "ˈnetwɜːk ˈswɪtʃ"
+  },
+  {
+    "name": "network interface card",
+    "trans": [
+      "网卡（缩写 NIC）"
+    ],
+    "usphone": "ˈnetwɜːrk ˈɪntərfeɪs ˈkɑːrd",
+    "ukphone": "ˈnetwɜːk ˈɪntəfeɪs ˈkɑːd"
+  },
+  {
+    "name": "MAC address",
+    "trans": [
+      "媒体访问控制地址，物理地址"
+    ],
+    "usphone": "ˈmæk əˈdres",
+    "ukphone": "ˈmæk əˈdres"
+  },
+  {
+    "name": "IP address",
+    "trans": [
+      "网际协议地址"
+    ],
+    "usphone": "ˌaɪˈpiː əˈdres",
+    "ukphone": "ˌaɪˈpiː əˈdres"
+  },
+  {
+    "name": "static IP address",
+    "trans": [
+      "静态网际协议地址（固定不变）"
+    ],
+    "usphone": "ˈstætɪk ˌaɪˈpiː əˈdres",
+    "ukphone": "ˈstætɪk ˌaɪˈpiː əˈdres"
+  },
+  {
+    "name": "dynamic IP address",
+    "trans": [
+      "动态网际协议地址（会重新分配）"
+    ],
+    "usphone": "daɪˈnæmɪk ˌaɪˈpiː əˈdres",
+    "ukphone": "daɪˈnæmɪk ˌaɪˈpiː əˈdres"
+  },
+  {
+    "name": "protocol",
+    "trans": [
+      "n. 协议"
+    ],
+    "usphone": "ˈproʊtəkɑːl",
+    "ukphone": "ˈprəʊtəkɒl"
+  },
+  {
+    "name": "topology",
+    "trans": [
+      "n. （网络的）拓扑结构"
+    ],
+    "usphone": "təˈpɑːlədʒi",
+    "ukphone": "təˈpɒlədʒi"
+  },
+  {
+    "name": "client-server model",
+    "trans": [
+      "客户端－服务器模式"
+    ],
+    "usphone": "ˌklaɪəntˈsɜːrvər ˈmɑːdl",
+    "ukphone": "ˌklaɪəntˈsɜːvə ˈmɒdl"
+  },
+  {
+    "name": "peer-to-peer",
+    "trans": [
+      "adj. 点对点的（缩写 P2P）"
+    ],
+    "usphone": "ˌpɪrtəˈpɪr",
+    "ukphone": "ˌpɪətəˈpɪə"
+  },
+  {
+    "name": "fibre-optic cable",
+    "trans": [
+      "光纤电缆（美式 fiber-optic）"
+    ],
+    "usphone": "ˌfaɪbərˈɑːptɪk ˈkeɪbl",
+    "ukphone": "ˌfaɪbəˈɒptɪk ˈkeɪbl"
+  },
+  {
+    "name": "hardware",
+    "trans": [
+      "n. 硬件"
+    ],
+    "usphone": "ˈhɑːrdwer",
+    "ukphone": "ˈhɑːdweə"
+  },
+  {
+    "name": "central processing unit",
+    "trans": [
+      "中央处理器（缩写 CPU）"
+    ],
+    "usphone": "ˈsentrəl ˈprɑːsesɪŋ ˈjuːnɪt",
+    "ukphone": "ˈsentrəl ˈprəʊsesɪŋ ˈjuːnɪt"
+  },
+  {
+    "name": "microprocessor",
+    "trans": [
+      "n. 微处理器"
+    ],
+    "usphone": "ˌmaɪkroʊˈprɑːsesər",
+    "ukphone": "ˌmaɪkrəʊˈprəʊsesə"
+  },
+  {
+    "name": "Von Neumann architecture",
+    "trans": [
+      "冯·诺依曼结构"
+    ],
+    "usphone": "ˈvɑːn ˈnɔɪmən ˈɑːrkɪtektʃər",
+    "ukphone": "ˈvɒn ˈnɔɪmən ˈɑːkɪtektʃə"
+  },
+  {
+    "name": "arithmetic logic unit",
+    "trans": [
+      "算术逻辑单元（缩写 ALU）"
+    ],
+    "usphone": "ˌærɪθˈmetɪk ˈlɑːdʒɪk ˈjuːnɪt",
+    "ukphone": "ˌærɪθˈmetɪk ˈlɒdʒɪk ˈjuːnɪt"
+  },
+  {
+    "name": "control unit",
+    "trans": [
+      "控制单元（缩写 CU）"
+    ],
+    "usphone": "kənˈtroʊl ˈjuːnɪt",
+    "ukphone": "kənˈtrəʊl ˈjuːnɪt"
+  },
+  {
+    "name": "program counter",
+    "trans": [
+      "程序计数器（缩写 PC）"
+    ],
+    "usphone": "ˈproʊɡræm ˈkaʊntər",
+    "ukphone": "ˈprəʊɡræm ˈkaʊntə"
+  },
+  {
+    "name": "memory address register",
+    "trans": [
+      "存储器地址寄存器（缩写 MAR）"
+    ],
+    "usphone": "ˈmeməri əˈdres ˈredʒɪstər",
+    "ukphone": "ˈmeməri əˈdres ˈredʒɪstə"
+  },
+  {
+    "name": "memory data register",
+    "trans": [
+      "存储器数据寄存器（缩写 MDR）"
+    ],
+    "usphone": "ˈmeməri ˈdeɪtə ˈredʒɪstər",
+    "ukphone": "ˈmeməri ˈdeɪtə ˈredʒɪstə"
+  },
+  {
+    "name": "current instruction register",
+    "trans": [
+      "当前指令寄存器（缩写 CIR）"
+    ],
+    "usphone": "ˈkɜːrənt ɪnˈstrʌkʃn ˈredʒɪstər",
+    "ukphone": "ˈkʌrənt ɪnˈstrʌkʃn ˈredʒɪstə"
+  },
+  {
+    "name": "accumulator",
+    "trans": [
+      "n. 累加器"
+    ],
+    "usphone": "əˈkjuːmjəleɪtər",
+    "ukphone": "əˈkjuːmjəleɪtə"
+  },
+  {
+    "name": "address bus",
+    "trans": [
+      "地址总线"
+    ],
+    "usphone": "əˈdres ˈbʌs",
+    "ukphone": "əˈdres ˈbʌs"
+  },
+  {
+    "name": "data bus",
+    "trans": [
+      "数据总线"
+    ],
+    "usphone": "ˈdeɪtə ˈbʌs",
+    "ukphone": "ˈdeɪtə ˈbʌs"
+  },
+  {
+    "name": "control bus",
+    "trans": [
+      "控制总线"
+    ],
+    "usphone": "kənˈtroʊl ˈbʌs",
+    "ukphone": "kənˈtrəʊl ˈbʌs"
+  },
+  {
+    "name": "fetch-decode-execute cycle",
+    "trans": [
+      "取指－译码－执行周期"
+    ],
+    "usphone": "ˌfetʃdiːˌkoʊdˈeksɪkjuːt ˈsaɪkl",
+    "ukphone": "ˌfetʃdiːˌkəʊdˈeksɪkjuːt ˈsaɪkl"
+  },
+  {
+    "name": "instruction set",
+    "trans": [
+      "指令集"
+    ],
+    "usphone": "ɪnˈstrʌkʃn ˈset",
+    "ukphone": "ɪnˈstrʌkʃn ˈset"
+  },
+  {
+    "name": "machine code",
+    "trans": [
+      "机器码"
+    ],
+    "usphone": "məˈʃiːn ˈkoʊd",
+    "ukphone": "məˈʃiːn ˈkəʊd"
+  },
+  {
+    "name": "core",
+    "trans": [
+      "n. （处理器的）核心"
+    ],
+    "usphone": "kɔːr",
+    "ukphone": "kɔː"
+  },
+  {
+    "name": "cache",
+    "trans": [
+      "n. （处理器的）高速缓存"
+    ],
+    "usphone": "kæʃ",
+    "ukphone": "kæʃ"
+  },
+  {
+    "name": "clock speed",
+    "trans": [
+      "时钟频率"
+    ],
+    "usphone": "ˈklɑːk ˈspiːd",
+    "ukphone": "ˈklɒk ˈspiːd"
+  },
+  {
+    "name": "embedded system",
+    "trans": [
+      "嵌入式系统"
+    ],
+    "usphone": "ɪmˈbedɪd ˈsɪstəm",
+    "ukphone": "ɪmˈbedɪd ˈsɪstəm"
+  },
+  {
+    "name": "input device",
+    "trans": [
+      "输入设备"
+    ],
+    "usphone": "ˈɪnpʊt dɪˈvaɪs",
+    "ukphone": "ˈɪnpʊt dɪˈvaɪs"
+  },
+  {
+    "name": "output device",
+    "trans": [
+      "输出设备"
+    ],
+    "usphone": "ˈaʊtpʊt dɪˈvaɪs",
+    "ukphone": "ˈaʊtpʊt dɪˈvaɪs"
+  },
+  {
+    "name": "peripheral",
+    "trans": [
+      "n. 外围设备，外设"
+    ],
+    "usphone": "pəˈrɪfərəl",
+    "ukphone": "pəˈrɪfərəl"
+  },
+  {
+    "name": "sensor",
+    "trans": [
+      "n. 传感器"
+    ],
+    "usphone": "ˈsensər",
+    "ukphone": "ˈsensə"
+  },
+  {
+    "name": "actuator",
+    "trans": [
+      "n. 执行器（把信号变成动作）"
+    ],
+    "usphone": "ˈæktʃueɪtər",
+    "ukphone": "ˈæktʃueɪtə"
+  },
+  {
+    "name": "accelerometer",
+    "trans": [
+      "n. 加速度计"
+    ],
+    "usphone": "əkˌseləˈrɑːmɪtər",
+    "ukphone": "əkˌseləˈrɒmɪtə"
+  },
+  {
+    "name": "touch screen",
+    "trans": [
+      "触摸屏"
+    ],
+    "usphone": "ˈtʌtʃ ˈskriːn",
+    "ukphone": "ˈtʌtʃ ˈskriːn"
+  },
+  {
+    "name": "barcode scanner",
+    "trans": [
+      "条形码扫描器"
+    ],
+    "usphone": "ˈbɑːrkoʊd ˈskænər",
+    "ukphone": "ˈbɑːkəʊd ˈskænə"
+  },
+  {
+    "name": "QR code",
+    "trans": [
+      "二维码"
+    ],
+    "usphone": "ˌkjuːˈɑːr ˈkoʊd",
+    "ukphone": "ˌkjuːˈɑː ˈkəʊd"
+  },
+  {
+    "name": "inkjet printer",
+    "trans": [
+      "喷墨打印机"
+    ],
+    "usphone": "ˈɪŋkdʒet ˈprɪntər",
+    "ukphone": "ˈɪŋkdʒet ˈprɪntə"
+  },
+  {
+    "name": "laser printer",
+    "trans": [
+      "激光打印机"
+    ],
+    "usphone": "ˈleɪzər ˈprɪntər",
+    "ukphone": "ˈleɪzə ˈprɪntə"
+  },
+  {
+    "name": "3D printer",
+    "trans": [
+      "三维打印机"
+    ],
+    "usphone": "ˌθriːˈdiː ˈprɪntər",
+    "ukphone": "ˌθriːˈdiː ˈprɪntə"
+  },
+  {
+    "name": "projector",
+    "trans": [
+      "n. 投影仪"
+    ],
+    "usphone": "prəˈdʒektər",
+    "ukphone": "prəˈdʒektə"
+  },
+  {
+    "name": "primary storage",
+    "trans": [
+      "主存储器"
+    ],
+    "usphone": "ˈpraɪmeri ˈstɔːrɪdʒ",
+    "ukphone": "ˈpraɪməri ˈstɔːrɪdʒ"
+  },
+  {
+    "name": "secondary storage",
+    "trans": [
+      "辅助存储器，外存"
+    ],
+    "usphone": "ˈsekənderi ˈstɔːrɪdʒ",
+    "ukphone": "ˈsekəndəri ˈstɔːrɪdʒ"
+  },
+  {
+    "name": "random access memory",
+    "trans": [
+      "随机存取存储器，内存（缩写 RAM）"
+    ],
+    "usphone": "ˈrændəm ˈækses ˈmeməri",
+    "ukphone": "ˈrændəm ˈækses ˈmeməri"
+  },
+  {
+    "name": "read-only memory",
+    "trans": [
+      "只读存储器（缩写 ROM）"
+    ],
+    "usphone": "ˌriːdˈoʊnli ˈmeməri",
+    "ukphone": "ˌriːdˈəʊnli ˈmeməri"
+  },
+  {
+    "name": "volatile",
+    "trans": [
+      "adj. （存储器）易失的，断电即丢失的"
+    ],
+    "usphone": "ˈvɑːlətl",
+    "ukphone": "ˈvɒlətaɪl"
+  },
+  {
+    "name": "hard disk drive",
+    "trans": [
+      "机械硬盘（缩写 HDD）"
+    ],
+    "usphone": "ˈhɑːrd ˈdɪsk ˈdraɪv",
+    "ukphone": "ˈhɑːd ˈdɪsk ˈdraɪv"
+  },
+  {
+    "name": "solid-state drive",
+    "trans": [
+      "固态硬盘（缩写 SSD）"
+    ],
+    "usphone": "ˌsɑːlɪdˈsteɪt ˈdraɪv",
+    "ukphone": "ˌsɒlɪdˈsteɪt ˈdraɪv"
+  },
+  {
+    "name": "flash memory",
+    "trans": [
+      "闪存"
+    ],
+    "usphone": "ˈflæʃ ˈmeməri",
+    "ukphone": "ˈflæʃ ˈmeməri"
+  },
+  {
+    "name": "magnetic storage",
+    "trans": [
+      "磁存储"
+    ],
+    "usphone": "mæɡˈnetɪk ˈstɔːrɪdʒ",
+    "ukphone": "mæɡˈnetɪk ˈstɔːrɪdʒ"
+  },
+  {
+    "name": "optical storage",
+    "trans": [
+      "光存储"
+    ],
+    "usphone": "ˈɑːptɪkl ˈstɔːrɪdʒ",
+    "ukphone": "ˈɒptɪkl ˈstɔːrɪdʒ"
+  },
+  {
+    "name": "virtual memory",
+    "trans": [
+      "虚拟内存"
+    ],
+    "usphone": "ˈvɜːrtʃuəl ˈmeməri",
+    "ukphone": "ˈvɜːtʃuəl ˈmeməri"
+  },
+  {
+    "name": "cloud storage",
+    "trans": [
+      "云存储"
+    ],
+    "usphone": "ˈklaʊd ˈstɔːrɪdʒ",
+    "ukphone": "ˈklaʊd ˈstɔːrɪdʒ"
+  },
+  {
+    "name": "transistor",
+    "trans": [
+      "n. 晶体管"
+    ],
+    "usphone": "trænˈzɪstər",
+    "ukphone": "trænˈzɪstə"
+  },
+  {
+    "name": "buffer",
+    "trans": [
+      "n. 缓冲区"
+    ],
+    "usphone": "ˈbʌfər",
+    "ukphone": "ˈbʌfə"
+  },
+  {
+    "name": "motherboard",
+    "trans": [
+      "n. 主板"
+    ],
+    "usphone": "ˈmʌðərbɔːrd",
+    "ukphone": "ˈmʌðəbɔːd"
+  },
+  {
+    "name": "software",
+    "trans": [
+      "n. 软件"
+    ],
+    "usphone": "ˈsɔːftwer",
+    "ukphone": "ˈsɒftweə"
+  },
+  {
+    "name": "system software",
+    "trans": [
+      "系统软件"
+    ],
+    "usphone": "ˈsɪstəm ˈsɔːftwer",
+    "ukphone": "ˈsɪstəm ˈsɒftweə"
+  },
+  {
+    "name": "application software",
+    "trans": [
+      "应用软件"
+    ],
+    "usphone": "ˌæplɪˈkeɪʃn ˈsɔːftwer",
+    "ukphone": "ˌæplɪˈkeɪʃn ˈsɒftweə"
+  },
+  {
+    "name": "operating system",
+    "trans": [
+      "操作系统（缩写 OS）"
+    ],
+    "usphone": "ˈɑːpəreɪtɪŋ ˈsɪstəm",
+    "ukphone": "ˈɒpəreɪtɪŋ ˈsɪstəm"
+  },
+  {
+    "name": "utility software",
+    "trans": [
+      "实用工具软件"
+    ],
+    "usphone": "juːˈtɪləti ˈsɔːftwer",
+    "ukphone": "juːˈtɪləti ˈsɒftweə"
+  },
+  {
+    "name": "user interface",
+    "trans": [
+      "用户界面"
+    ],
+    "usphone": "ˈjuːzər ˈɪntərfeɪs",
+    "ukphone": "ˈjuːzə ˈɪntəfeɪs"
+  },
+  {
+    "name": "graphical user interface",
+    "trans": [
+      "图形用户界面（缩写 GUI）"
+    ],
+    "usphone": "ˈɡræfɪkl ˈjuːzər ˈɪntərfeɪs",
+    "ukphone": "ˈɡræfɪkl ˈjuːzə ˈɪntəfeɪs"
+  },
+  {
+    "name": "command line interface",
+    "trans": [
+      "命令行界面（缩写 CLI）"
+    ],
+    "usphone": "kəˈmænd ˈlaɪn ˈɪntərfeɪs",
+    "ukphone": "kəˈmɑːnd ˈlaɪn ˈɪntəfeɪs"
+  },
+  {
+    "name": "device driver",
+    "trans": [
+      "设备驱动程序"
+    ],
+    "usphone": "dɪˈvaɪs ˈdraɪvər",
+    "ukphone": "dɪˈvaɪs ˈdraɪvə"
+  },
+  {
+    "name": "firmware",
+    "trans": [
+      "n. 固件"
+    ],
+    "usphone": "ˈfɜːrmwer",
+    "ukphone": "ˈfɜːmweə"
+  },
+  {
+    "name": "bootloader",
+    "trans": [
+      "n. 引导加载程序"
+    ],
+    "usphone": "ˈbuːtˌloʊdər",
+    "ukphone": "ˈbuːtˌləʊdə"
+  },
+  {
+    "name": "interrupt",
+    "trans": [
+      "n. 中断（信号）"
+    ],
+    "usphone": "ˈɪntərʌpt",
+    "ukphone": "ˈɪntərʌpt"
+  },
+  {
+    "name": "interrupt service routine",
+    "trans": [
+      "中断服务程序（缩写 ISR）"
+    ],
+    "usphone": "ˈɪntərʌpt ˈsɜːrvɪs ruːˈtiːn",
+    "ukphone": "ˈɪntərʌpt ˈsɜːvɪs ruːˈtiːn"
+  },
+  {
+    "name": "multitasking",
+    "trans": [
+      "n. 多任务处理"
+    ],
+    "usphone": "ˈmʌltiˌtæskɪŋ",
+    "ukphone": "ˌmʌltɪˈtɑːskɪŋ"
+  },
+  {
+    "name": "memory management",
+    "trans": [
+      "内存管理"
+    ],
+    "usphone": "ˈmeməri ˈmænɪdʒmənt",
+    "ukphone": "ˈmeməri ˈmænɪdʒmənt"
+  },
+  {
+    "name": "process scheduling",
+    "trans": [
+      "进程调度"
+    ],
+    "usphone": "ˈprɑːses ˈskedʒuːlɪŋ",
+    "ukphone": "ˈprəʊses ˈʃedjuːlɪŋ"
+  },
+  {
+    "name": "high-level language",
+    "trans": [
+      "高级语言"
+    ],
+    "usphone": "ˌhaɪˈlevl ˈlæŋɡwɪdʒ",
+    "ukphone": "ˌhaɪˈlevl ˈlæŋɡwɪdʒ"
+  },
+  {
+    "name": "low-level language",
+    "trans": [
+      "低级语言"
+    ],
+    "usphone": "ˌloʊˈlevl ˈlæŋɡwɪdʒ",
+    "ukphone": "ˌləʊˈlevl ˈlæŋɡwɪdʒ"
+  },
+  {
+    "name": "assembly language",
+    "trans": [
+      "汇编语言"
+    ],
+    "usphone": "əˈsembli ˈlæŋɡwɪdʒ",
+    "ukphone": "əˈsembli ˈlæŋɡwɪdʒ"
+  },
+  {
+    "name": "mnemonic",
+    "trans": [
+      "n. 助记符"
+    ],
+    "usphone": "nɪˈmɑːnɪk",
+    "ukphone": "nɪˈmɒnɪk"
+  },
+  {
+    "name": "assembler",
+    "trans": [
+      "n. 汇编程序，汇编器"
+    ],
+    "usphone": "əˈsemblər",
+    "ukphone": "əˈsemblə"
+  },
+  {
+    "name": "compiler",
+    "trans": [
+      "n. 编译器"
+    ],
+    "usphone": "kəmˈpaɪlər",
+    "ukphone": "kəmˈpaɪlə"
+  },
+  {
+    "name": "interpreter",
+    "trans": [
+      "n. 解释器（逐行翻译执行）"
+    ],
+    "usphone": "ɪnˈtɜːrprətər",
+    "ukphone": "ɪnˈtɜːprətə"
+  },
+  {
+    "name": "source code",
+    "trans": [
+      "源代码"
+    ],
+    "usphone": "ˈsɔːrs ˈkoʊd",
+    "ukphone": "ˈsɔːs ˈkəʊd"
+  },
+  {
+    "name": "object code",
+    "trans": [
+      "目标代码"
+    ],
+    "usphone": "ˈɑːbdʒɪkt ˈkoʊd",
+    "ukphone": "ˈɒbdʒɪkt ˈkəʊd"
+  },
+  {
+    "name": "executable file",
+    "trans": [
+      "可执行文件"
+    ],
+    "usphone": "ˌeksɪˈkjuːtəbl ˈfaɪl",
+    "ukphone": "ˌeksɪˈkjuːtəbl ˈfaɪl"
+  },
+  {
+    "name": "integrated development environment",
+    "trans": [
+      "集成开发环境（缩写 IDE）"
+    ],
+    "usphone": "ˈɪntɪɡreɪtɪd dɪˈveləpmənt ɪnˈvaɪrənmənt",
+    "ukphone": "ˈɪntɪɡreɪtɪd dɪˈveləpmənt ɪnˈvaɪrənmənt"
+  },
+  {
+    "name": "run-time error",
+    "trans": [
+      "运行时错误"
+    ],
+    "usphone": "ˈrʌntaɪm ˈerər",
+    "ukphone": "ˈrʌntaɪm ˈerə"
+  },
+  {
+    "name": "syntax error",
+    "trans": [
+      "语法错误"
+    ],
+    "usphone": "ˈsɪntæks ˈerər",
+    "ukphone": "ˈsɪntæks ˈerə"
+  },
+  {
+    "name": "logic error",
+    "trans": [
+      "逻辑错误"
+    ],
+    "usphone": "ˈlɑːdʒɪk ˈerər",
+    "ukphone": "ˈlɒdʒɪk ˈerə"
+  },
+  {
+    "name": "open source",
+    "trans": [
+      "开源的"
+    ],
+    "usphone": "ˈoʊpən ˈsɔːrs",
+    "ukphone": "ˈəʊpən ˈsɔːs"
+  },
+  {
+    "name": "freeware",
+    "trans": [
+      "n. 免费软件"
+    ],
+    "usphone": "ˈfriːwer",
+    "ukphone": "ˈfriːweə"
+  },
+  {
+    "name": "copyright",
+    "trans": [
+      "n. 版权"
+    ],
+    "usphone": "ˈkɑːpɪraɪt",
+    "ukphone": "ˈkɒpɪraɪt"
+  },
+  {
+    "name": "internet",
+    "trans": [
+      "n. 互联网"
+    ],
+    "usphone": "ˈɪntərnet",
+    "ukphone": "ˈɪntənet"
+  },
+  {
+    "name": "World Wide Web",
+    "trans": [
+      "万维网"
+    ],
+    "usphone": "ˈwɜːrld ˈwaɪd ˈweb",
+    "ukphone": "ˈwɜːld ˈwaɪd ˈweb"
+  },
+  {
+    "name": "web browser",
+    "trans": [
+      "网页浏览器"
+    ],
+    "usphone": "ˈweb ˈbraʊzər",
+    "ukphone": "ˈweb ˈbraʊzə"
+  },
+  {
+    "name": "uniform resource locator",
+    "trans": [
+      "统一资源定位符，网址（缩写 URL）"
+    ],
+    "usphone": "ˈjuːnɪfɔːrm ˈriːsɔːrs loʊˈkeɪtər",
+    "ukphone": "ˈjuːnɪfɔːm rɪˈsɔːs ləʊˈkeɪtə"
+  },
+  {
+    "name": "domain name",
+    "trans": [
+      "域名"
+    ],
+    "usphone": "doʊˈmeɪn ˈneɪm",
+    "ukphone": "dəˈmeɪn ˈneɪm"
+  },
+  {
+    "name": "domain name server",
+    "trans": [
+      "域名服务器（缩写 DNS）"
+    ],
+    "usphone": "doʊˈmeɪn ˈneɪm ˈsɜːrvər",
+    "ukphone": "dəˈmeɪn ˈneɪm ˈsɜːvə"
+  },
+  {
+    "name": "HTML",
+    "trans": [
+      "abbr. 超文本标记语言"
+    ],
+    "usphone": "ˌeɪtʃtiːemˈel",
+    "ukphone": "ˌeɪtʃtiːemˈel"
+  },
+  {
+    "name": "HTTP",
+    "trans": [
+      "abbr. 超文本传输协议"
+    ],
+    "usphone": "ˌeɪtʃtiːtiːˈpiː",
+    "ukphone": "ˌeɪtʃtiːtiːˈpiː"
+  },
+  {
+    "name": "HTTPS",
+    "trans": [
+      "abbr. 安全的超文本传输协议"
+    ],
+    "usphone": "ˌeɪtʃtiːtiːpiːˈes",
+    "ukphone": "ˌeɪtʃtiːtiːpiːˈes"
+  },
+  {
+    "name": "web server",
+    "trans": [
+      "网络服务器"
+    ],
+    "usphone": "ˈweb ˈsɜːrvər",
+    "ukphone": "ˈweb ˈsɜːvə"
+  },
+  {
+    "name": "hyperlink",
+    "trans": [
+      "n. 超链接"
+    ],
+    "usphone": "ˈhaɪpərˌlɪŋk",
+    "ukphone": "ˈhaɪpəˌlɪŋk"
+  },
+  {
+    "name": "cookie",
+    "trans": [
+      "n. 小型文本文件（网站存在浏览器里的信息）"
+    ],
+    "usphone": "ˈkʊki",
+    "ukphone": "ˈkʊki"
+  },
+  {
+    "name": "session cookie",
+    "trans": [
+      "会话型小文件（关闭浏览器就删除）"
+    ],
+    "usphone": "ˈseʃn ˈkʊki",
+    "ukphone": "ˈseʃn ˈkʊki"
+  },
+  {
+    "name": "persistent cookie",
+    "trans": [
+      "持久型小文件（到期才删除）"
+    ],
+    "usphone": "pərˈsɪstənt ˈkʊki",
+    "ukphone": "pəˈsɪstənt ˈkʊki"
+  },
+  {
+    "name": "digital currency",
+    "trans": [
+      "数字货币"
+    ],
+    "usphone": "ˈdɪdʒɪtl ˈkɜːrənsi",
+    "ukphone": "ˈdɪdʒɪtl ˈkʌrənsi"
+  },
+  {
+    "name": "blockchain",
+    "trans": [
+      "n. 区块链"
+    ],
+    "usphone": "ˈblɑːktʃeɪn",
+    "ukphone": "ˈblɒktʃeɪn"
+  },
+  {
+    "name": "cyber security",
+    "trans": [
+      "网络安全"
+    ],
+    "usphone": "ˈsaɪbər sɪˈkjʊrəti",
+    "ukphone": "ˈsaɪbə sɪˈkjʊərəti"
+  },
+  {
+    "name": "brute-force attack",
+    "trans": [
+      "暴力破解攻击（逐个试密码）"
+    ],
+    "usphone": "ˈbruːtfɔːrs əˈtæk",
+    "ukphone": "ˈbruːtfɔːs əˈtæk"
+  },
+  {
+    "name": "data interception",
+    "trans": [
+      "数据截取"
+    ],
+    "usphone": "ˈdeɪtə ˌɪntərˈsepʃn",
+    "ukphone": "ˈdeɪtə ˌɪntəˈsepʃn"
+  },
+  {
+    "name": "denial of service attack",
+    "trans": [
+      "拒绝服务攻击（缩写 DoS）"
+    ],
+    "usphone": "dɪˈnaɪəl əv ˈsɜːrvɪs əˈtæk",
+    "ukphone": "dɪˈnaɪəl əv ˈsɜːvɪs əˈtæk"
+  },
+  {
+    "name": "distributed denial of service attack",
+    "trans": [
+      "分布式拒绝服务攻击（缩写 DDoS）"
+    ],
+    "usphone": "dɪˈstrɪbjuːtɪd dɪˈnaɪəl əv ˈsɜːrvɪs əˈtæk",
+    "ukphone": "dɪˈstrɪbjuːtɪd dɪˈnaɪəl əv ˈsɜːvɪs əˈtæk"
+  },
+  {
+    "name": "hacker",
+    "trans": [
+      "n. 黑客"
+    ],
+    "usphone": "ˈhækər",
+    "ukphone": "ˈhækə"
+  },
+  {
+    "name": "hacking",
+    "trans": [
+      "n. 黑客行为，非法入侵"
+    ],
+    "usphone": "ˈhækɪŋ",
+    "ukphone": "ˈhækɪŋ"
+  },
+  {
+    "name": "malware",
+    "trans": [
+      "n. 恶意软件"
+    ],
+    "usphone": "ˈmælwer",
+    "ukphone": "ˈmælweə"
+  },
+  {
+    "name": "virus",
+    "trans": [
+      "n. 计算机病毒"
+    ],
+    "usphone": "ˈvaɪrəs",
+    "ukphone": "ˈvaɪrəs"
+  },
+  {
+    "name": "worm",
+    "trans": [
+      "n. 蠕虫病毒（能自行传播）"
+    ],
+    "usphone": "wɜːrm",
+    "ukphone": "wɜːm"
+  },
+  {
+    "name": "Trojan horse",
+    "trans": [
+      "特洛伊木马（伪装成正常软件）"
+    ],
+    "usphone": "ˈtroʊdʒən ˈhɔːrs",
+    "ukphone": "ˈtrəʊdʒən ˈhɔːs"
+  },
+  {
+    "name": "spyware",
+    "trans": [
+      "n. 间谍软件"
+    ],
+    "usphone": "ˈspaɪwer",
+    "ukphone": "ˈspaɪweə"
+  },
+  {
+    "name": "adware",
+    "trans": [
+      "n. 广告软件"
+    ],
+    "usphone": "ˈædwer",
+    "ukphone": "ˈædweə"
+  },
+  {
+    "name": "ransomware",
+    "trans": [
+      "n. 勒索软件"
+    ],
+    "usphone": "ˈrænsəmwer",
+    "ukphone": "ˈrænsəmweə"
+  },
+  {
+    "name": "phishing",
+    "trans": [
+      "n. 网络钓鱼（用假邮件骗信息）"
+    ],
+    "usphone": "ˈfɪʃɪŋ",
+    "ukphone": "ˈfɪʃɪŋ"
+  },
+  {
+    "name": "pharming",
+    "trans": [
+      "n. 域欺骗（把人引到假网站）"
+    ],
+    "usphone": "ˈfɑːrmɪŋ",
+    "ukphone": "ˈfɑːmɪŋ"
+  },
+  {
+    "name": "social engineering",
+    "trans": [
+      "社会工程学（骗取信任来获取信息）"
+    ],
+    "usphone": "ˈsoʊʃl ˌendʒɪˈnɪrɪŋ",
+    "ukphone": "ˈsəʊʃl ˌendʒɪˈnɪərɪŋ"
+  },
+  {
+    "name": "firewall",
+    "trans": [
+      "n. 防火墙"
+    ],
+    "usphone": "ˈfaɪərwɔːl",
+    "ukphone": "ˈfaɪəwɔːl"
+  },
+  {
+    "name": "proxy server",
+    "trans": [
+      "代理服务器"
+    ],
+    "usphone": "ˈprɑːksi ˈsɜːrvər",
+    "ukphone": "ˈprɒksi ˈsɜːvə"
+  },
+  {
+    "name": "anti-virus software",
+    "trans": [
+      "杀毒软件"
+    ],
+    "usphone": "ˈæntaɪvaɪrəs ˈsɔːftwer",
+    "ukphone": "ˈæntivaɪrəs ˈsɒftweə"
+  },
+  {
+    "name": "authentication",
+    "trans": [
+      "n. 身份验证"
+    ],
+    "usphone": "ɔːˌθentɪˈkeɪʃən",
+    "ukphone": "ɔːˌθentɪˈkeɪʃən"
+  },
+  {
+    "name": "biometrics",
+    "trans": [
+      "n. 生物识别技术"
+    ],
+    "usphone": "ˌbaɪoʊˈmetrɪks",
+    "ukphone": "ˌbaɪəʊˈmetrɪks"
+  },
+  {
+    "name": "two-step verification",
+    "trans": [
+      "两步验证"
+    ],
+    "usphone": "ˈtuːstep ˌverɪfɪˈkeɪʃn",
+    "ukphone": "ˈtuːstep ˌverɪfɪˈkeɪʃn"
+  },
+  {
+    "name": "access level",
+    "trans": [
+      "访问权限级别"
+    ],
+    "usphone": "ˈækses ˈlevl",
+    "ukphone": "ˈækses ˈlevl"
+  },
+  {
+    "name": "privacy settings",
+    "trans": [
+      "隐私设置"
+    ],
+    "usphone": "ˈpraɪvəsi ˈsetɪŋz",
+    "ukphone": "ˈprɪvəsi ˈsetɪŋz"
+  },
+  {
+    "name": "backup",
+    "trans": [
+      "n. 备份"
+    ],
+    "usphone": "ˈbækʌp",
+    "ukphone": "ˈbækʌp"
+  },
+  {
+    "name": "data integrity",
+    "trans": [
+      "数据完整性（数据准确、没被改动）"
+    ],
+    "usphone": "ˈdeɪtə ɪnˈteɡrəti",
+    "ukphone": "ˈdeɪtə ɪnˈteɡrəti"
+  },
+  {
+    "name": "plagiarism",
+    "trans": [
+      "n. 剽窃，抄袭"
+    ],
+    "usphone": "ˈpleɪdʒərɪzəm",
+    "ukphone": "ˈpleɪdʒərɪzəm"
+  },
+  {
+    "name": "automation",
+    "trans": [
+      "n. 自动化"
+    ],
+    "usphone": "ˌɔːtəˈmeɪʃn",
+    "ukphone": "ˌɔːtəˈmeɪʃn"
+  },
+  {
+    "name": "automated system",
+    "trans": [
+      "自动化系统"
+    ],
+    "usphone": "ˈɔːtəmeɪtɪd ˈsɪstəm",
+    "ukphone": "ˈɔːtəmeɪtɪd ˈsɪstəm"
+  },
+  {
+    "name": "robotics",
+    "trans": [
+      "n. 机器人技术"
+    ],
+    "usphone": "roʊˈbɑːtɪks",
+    "ukphone": "rəʊˈbɒtɪks"
+  },
+  {
+    "name": "robot",
+    "trans": [
+      "n. 机器人"
+    ],
+    "usphone": "ˈroʊbɑːt",
+    "ukphone": "ˈrəʊbɒt"
+  },
+  {
+    "name": "drone",
+    "trans": [
+      "n. 无人机（遥控飞行器）"
+    ],
+    "usphone": "droʊn",
+    "ukphone": "drəʊn"
+  },
+  {
+    "name": "artificial intelligence",
+    "trans": [
+      "人工智能（缩写 AI）"
+    ],
+    "usphone": "ˌɑːrtɪˈfɪʃl ɪnˈtelɪdʒəns",
+    "ukphone": "ˌɑːtɪˈfɪʃl ɪnˈtelɪdʒəns"
+  },
+  {
+    "name": "machine learning",
+    "trans": [
+      "机器学习"
+    ],
+    "usphone": "məˈʃiːn ˈlɜːrnɪŋ",
+    "ukphone": "məˈʃiːn ˈlɜːnɪŋ"
+  },
+  {
+    "name": "deep learning",
+    "trans": [
+      "深度学习"
+    ],
+    "usphone": "ˈdiːp ˈlɜːrnɪŋ",
+    "ukphone": "ˈdiːp ˈlɜːnɪŋ"
+  },
+  {
+    "name": "neural network",
+    "trans": [
+      "神经网络"
+    ],
+    "usphone": "ˈnʊrəl ˈnetwɜːrk",
+    "ukphone": "ˈnjʊərəl ˈnetwɜːk"
+  },
+  {
+    "name": "training data",
+    "trans": [
+      "训练数据"
+    ],
+    "usphone": "ˈtreɪnɪŋ ˈdeɪtə",
+    "ukphone": "ˈtreɪnɪŋ ˈdeɪtə"
+  },
+  {
+    "name": "expert system",
+    "trans": [
+      "专家系统"
+    ],
+    "usphone": "ˈekspɜːrt ˈsɪstəm",
+    "ukphone": "ˈekspɜːt ˈsɪstəm"
+  },
+  {
+    "name": "knowledge base",
+    "trans": [
+      "知识库"
+    ],
+    "usphone": "ˈnɑːlɪdʒ ˈbeɪs",
+    "ukphone": "ˈnɒlɪdʒ ˈbeɪs"
+  },
+  {
+    "name": "rule base",
+    "trans": [
+      "规则库"
+    ],
+    "usphone": "ˈruːl ˈbeɪs",
+    "ukphone": "ˈruːl ˈbeɪs"
+  },
+  {
+    "name": "inference engine",
+    "trans": [
+      "推理机"
+    ],
+    "usphone": "ˈɪnfərəns ˈendʒɪn",
+    "ukphone": "ˈɪnfərəns ˈendʒɪn"
+  },
+  {
+    "name": "simulation",
+    "trans": [
+      "n. 模拟，仿真"
+    ],
+    "usphone": "ˌsɪmjəˈleɪʃn",
+    "ukphone": "ˌsɪmjuˈleɪʃn"
+  },
+  {
+    "name": "virtual reality",
+    "trans": [
+      "虚拟现实（缩写 VR）"
+    ],
+    "usphone": "ˈvɜːrtʃuəl riˈæləti",
+    "ukphone": "ˈvɜːtʃuəl riˈæləti"
+  },
+  {
+    "name": "algorithm",
+    "trans": [
+      "n. 算法"
+    ],
+    "usphone": "ˈælɡərɪðəm",
+    "ukphone": "ˈælɡərɪðəm"
+  },
+  {
+    "name": "flowchart",
+    "trans": [
+      "n. 流程图"
+    ],
+    "usphone": "ˈfloʊtʃɑːrt",
+    "ukphone": "ˈfləʊtʃɑːt"
+  },
+  {
+    "name": "pseudocode",
+    "trans": [
+      "n. 伪代码"
+    ],
+    "usphone": "ˈsuːdoʊkoʊd",
+    "ukphone": "ˈsjuːdəʊkəʊd"
+  },
+  {
+    "name": "decomposition",
+    "trans": [
+      "n. 分解（把大问题拆成小问题）"
+    ],
+    "usphone": "ˌdiːˌkɑːmpəˈzɪʃn",
+    "ukphone": "ˌdiːˌkɒmpəˈzɪʃn"
+  },
+  {
+    "name": "abstraction",
+    "trans": [
+      "n. 抽象（去掉不必要的细节）"
+    ],
+    "usphone": "æbˈstrækʃn",
+    "ukphone": "æbˈstrækʃn"
+  },
+  {
+    "name": "structure diagram",
+    "trans": [
+      "结构图"
+    ],
+    "usphone": "ˈstrʌktʃər ˈdaɪəɡræm",
+    "ukphone": "ˈstrʌktʃə ˈdaɪəɡræm"
+  },
+  {
+    "name": "program development life cycle",
+    "trans": [
+      "程序开发生命周期"
+    ],
+    "usphone": "ˈproʊɡræm dɪˈveləpmənt ˈlaɪf ˈsaɪkl",
+    "ukphone": "ˈprəʊɡræm dɪˈveləpmənt ˈlaɪf ˈsaɪkl"
+  },
+  {
+    "name": "linear search",
+    "trans": [
+      "线性查找"
+    ],
+    "usphone": "ˈlɪniər ˈsɜːrtʃ",
+    "ukphone": "ˈlɪniə ˈsɜːtʃ"
+  },
+  {
+    "name": "binary search",
+    "trans": [
+      "二分查找"
+    ],
+    "usphone": "ˈbaɪnəri ˈsɜːrtʃ",
+    "ukphone": "ˈbaɪnəri ˈsɜːtʃ"
+  },
+  {
+    "name": "bubble sort",
+    "trans": [
+      "冒泡排序"
+    ],
+    "usphone": "ˈbʌbl ˈsɔːrt",
+    "ukphone": "ˈbʌbl ˈsɔːt"
+  },
+  {
+    "name": "insertion sort",
+    "trans": [
+      "插入排序"
+    ],
+    "usphone": "ɪnˈsɜːrʃn ˈsɔːrt",
+    "ukphone": "ɪnˈsɜːʃn ˈsɔːt"
+  },
+  {
+    "name": "merge sort",
+    "trans": [
+      "归并排序"
+    ],
+    "usphone": "ˈmɜːrdʒ ˈsɔːrt",
+    "ukphone": "ˈmɜːdʒ ˈsɔːt"
+  },
+  {
+    "name": "validation",
+    "trans": [
+      "n. 有效性检查（数据是否合理）"
+    ],
+    "usphone": "ˌvæləˈdeɪʃən",
+    "ukphone": "ˌvælɪˈdeɪʃən"
+  },
+  {
+    "name": "verification",
+    "trans": [
+      "n. 核对，验证（输入是否和原文一致）"
+    ],
+    "usphone": "ˌverɪfɪˈkeɪʃn",
+    "ukphone": "ˌverɪfɪˈkeɪʃn"
+  },
+  {
+    "name": "range check",
+    "trans": [
+      "范围检查"
+    ],
+    "usphone": "ˈreɪndʒ ˈtʃek",
+    "ukphone": "ˈreɪndʒ ˈtʃek"
+  },
+  {
+    "name": "length check",
+    "trans": [
+      "长度检查"
+    ],
+    "usphone": "ˈleŋθ ˈtʃek",
+    "ukphone": "ˈleŋθ ˈtʃek"
+  },
+  {
+    "name": "type check",
+    "trans": [
+      "类型检查"
+    ],
+    "usphone": "ˈtaɪp ˈtʃek",
+    "ukphone": "ˈtaɪp ˈtʃek"
+  },
+  {
+    "name": "presence check",
+    "trans": [
+      "存在检查（不能为空）"
+    ],
+    "usphone": "ˈprezns ˈtʃek",
+    "ukphone": "ˈprezns ˈtʃek"
+  },
+  {
+    "name": "format check",
+    "trans": [
+      "格式检查"
+    ],
+    "usphone": "ˈfɔːrmæt ˈtʃek",
+    "ukphone": "ˈfɔːmæt ˈtʃek"
+  },
+  {
+    "name": "test data",
+    "trans": [
+      "测试数据"
+    ],
+    "usphone": "ˈtest ˈdeɪtə",
+    "ukphone": "ˈtest ˈdeɪtə"
+  },
+  {
+    "name": "extreme data",
+    "trans": [
+      "极限数据（允许范围的边缘值）"
+    ],
+    "usphone": "ɪkˈstriːm ˈdeɪtə",
+    "ukphone": "ɪkˈstriːm ˈdeɪtə"
+  },
+  {
+    "name": "normal data",
+    "trans": [
+      "正常数据"
+    ],
+    "usphone": "ˈnɔːrml ˈdeɪtə",
+    "ukphone": "ˈnɔːml ˈdeɪtə"
+  },
+  {
+    "name": "abnormal data",
+    "trans": [
+      "异常数据"
+    ],
+    "usphone": "æbˈnɔːrml ˈdeɪtə",
+    "ukphone": "æbˈnɔːml ˈdeɪtə"
+  },
+  {
+    "name": "boundary data",
+    "trans": [
+      "边界数据"
+    ],
+    "usphone": "ˈbaʊndri ˈdeɪtə",
+    "ukphone": "ˈbaʊndri ˈdeɪtə"
+  },
+  {
+    "name": "trace table",
+    "trans": [
+      "跟踪表（记录变量变化）"
+    ],
+    "usphone": "ˈtreɪs ˈteɪbl",
+    "ukphone": "ˈtreɪs ˈteɪbl"
+  },
+  {
+    "name": "dry run",
+    "trans": [
+      "人工走查（用纸笔逐步执行）"
+    ],
+    "usphone": "ˈdraɪ ˈrʌn",
+    "ukphone": "ˈdraɪ ˈrʌn"
+  },
+  {
+    "name": "debug",
+    "trans": [
+      "v. 调试，排错"
+    ],
+    "usphone": "ˌdiːˈbʌɡ",
+    "ukphone": "ˌdiːˈbʌɡ"
+  },
+  {
+    "name": "bug",
+    "trans": [
+      "n. 程序错误，漏洞"
+    ],
+    "usphone": "bʌɡ",
+    "ukphone": "bʌɡ"
+  },
+  {
+    "name": "time complexity",
+    "trans": [
+      "时间复杂度"
+    ],
+    "usphone": "ˈtaɪm kəmˈpleksəti",
+    "ukphone": "ˈtaɪm kəmˈpleksəti"
+  },
+  {
+    "name": "recursion",
+    "trans": [
+      "n. 递归"
+    ],
+    "usphone": "rɪˈkɜːrʒn",
+    "ukphone": "rɪˈkɜːʃn"
+  },
+  {
+    "name": "base case",
+    "trans": [
+      "基本情形（递归停止的条件）"
+    ],
+    "usphone": "ˈbeɪs ˈkeɪs",
+    "ukphone": "ˈbeɪs ˈkeɪs"
+  },
+  {
+    "name": "programming",
+    "trans": [
+      "n. 编程"
+    ],
+    "usphone": "ˈproʊɡræmɪŋ",
+    "ukphone": "ˈprəʊɡræmɪŋ"
+  },
+  {
+    "name": "variable",
+    "trans": [
+      "n. （程序中的）变量"
+    ],
+    "usphone": "ˈveriəbl",
+    "ukphone": "ˈveəriəbl"
+  },
+  {
+    "name": "constant",
+    "trans": [
+      "n. （程序中的）常量"
+    ],
+    "usphone": "ˈkɑːnstənt",
+    "ukphone": "ˈkɒnstənt"
+  },
+  {
+    "name": "data type",
+    "trans": [
+      "数据类型"
+    ],
+    "usphone": "ˈdeɪtə ˈtaɪp",
+    "ukphone": "ˈdeɪtə ˈtaɪp"
+  },
+  {
+    "name": "integer",
+    "trans": [
+      "n. 整数"
+    ],
+    "usphone": "ˈɪntɪdʒər",
+    "ukphone": "ˈɪntɪdʒə"
+  },
+  {
+    "name": "real number",
+    "trans": [
+      "实数（可带小数）"
+    ],
+    "usphone": "ˈriːəl ˈnʌmbər",
+    "ukphone": "ˈriːəl ˈnʌmbə"
+  },
+  {
+    "name": "character",
+    "trans": [
+      "n. 字符"
+    ],
+    "usphone": "ˈkærəktər",
+    "ukphone": "ˈkærəktə"
+  },
+  {
+    "name": "string",
+    "trans": [
+      "n. 字符串"
+    ],
+    "usphone": "strɪŋ",
+    "ukphone": "strɪŋ"
+  },
+  {
+    "name": "Boolean",
+    "trans": [
+      "adj. 布尔的（只有真、假两个值）"
+    ],
+    "usphone": "ˈbuːliən",
+    "ukphone": "ˈbuːliən"
+  },
+  {
+    "name": "declare",
+    "trans": [
+      "v. 声明（变量等）"
+    ],
+    "usphone": "dɪˈkler",
+    "ukphone": "dɪˈkleə"
+  },
+  {
+    "name": "assignment",
+    "trans": [
+      "n. 赋值"
+    ],
+    "usphone": "əˈsaɪnmənt",
+    "ukphone": "əˈsaɪnmənt"
+  },
+  {
+    "name": "statement",
+    "trans": [
+      "n. 语句"
+    ],
+    "usphone": "ˈsteɪtmənt",
+    "ukphone": "ˈsteɪtmənt"
+  },
+  {
+    "name": "comment",
+    "trans": [
+      "n. 注释"
+    ],
+    "usphone": "ˈkɑːment",
+    "ukphone": "ˈkɒment"
+  },
+  {
+    "name": "identifier",
+    "trans": [
+      "n. 标识符（变量、函数等的名字）"
+    ],
+    "usphone": "aɪˈdentɪfaɪər",
+    "ukphone": "aɪˈdentɪfaɪə"
+  },
+  {
+    "name": "operator",
+    "trans": [
+      "n. 运算符"
+    ],
+    "usphone": "ˈɑːpəreɪtər",
+    "ukphone": "ˈɒpəreɪtə"
+  },
+  {
+    "name": "sequence",
+    "trans": [
+      "n. 顺序（结构）"
+    ],
+    "usphone": "ˈsiːkwəns",
+    "ukphone": "ˈsiːkwəns"
+  },
+  {
+    "name": "selection",
+    "trans": [
+      "n. 选择（结构）"
+    ],
+    "usphone": "sɪˈlekʃn",
+    "ukphone": "sɪˈlekʃn"
+  },
+  {
+    "name": "iteration",
+    "trans": [
+      "n. 循环，迭代"
+    ],
+    "usphone": "ˌɪtəˈreɪʃn",
+    "ukphone": "ˌɪtəˈreɪʃn"
+  },
+  {
+    "name": "loop",
+    "trans": [
+      "n. （程序中的）循环"
+    ],
+    "usphone": "luːp",
+    "ukphone": "luːp"
+  },
+  {
+    "name": "count-controlled loop",
+    "trans": [
+      "计数循环"
+    ],
+    "usphone": "ˈkaʊntkənˌtroʊld ˈluːp",
+    "ukphone": "ˈkaʊntkənˌtrəʊld ˈluːp"
+  },
+  {
+    "name": "condition-controlled loop",
+    "trans": [
+      "条件循环"
+    ],
+    "usphone": "kənˈdɪʃnkənˌtroʊld ˈluːp",
+    "ukphone": "kənˈdɪʃnkənˌtrəʊld ˈluːp"
+  },
+  {
+    "name": "pre-condition loop",
+    "trans": [
+      "先判断的循环（先检查条件再执行）"
+    ],
+    "usphone": "ˌpriːkənˈdɪʃn ˈluːp",
+    "ukphone": "ˌpriːkənˈdɪʃn ˈluːp"
+  },
+  {
+    "name": "post-condition loop",
+    "trans": [
+      "后判断的循环（执行后再检查条件）"
+    ],
+    "usphone": "ˌpoʊstkənˈdɪʃn ˈluːp",
+    "ukphone": "ˌpəʊstkənˈdɪʃn ˈluːp"
+  },
+  {
+    "name": "infinite loop",
+    "trans": [
+      "死循环，无限循环"
+    ],
+    "usphone": "ˈɪnfɪnət ˈluːp",
+    "ukphone": "ˈɪnfɪnət ˈluːp"
+  },
+  {
+    "name": "nested",
+    "trans": [
+      "adj. 嵌套的"
+    ],
+    "usphone": "ˈnestɪd",
+    "ukphone": "ˈnestɪd"
+  },
+  {
+    "name": "procedure",
+    "trans": [
+      "n. 过程（不返回值的子程序）"
+    ],
+    "usphone": "prəˈsiːdʒər",
+    "ukphone": "prəˈsiːdʒə"
+  },
+  {
+    "name": "function",
+    "trans": [
+      "n. 函数（返回值的子程序）"
+    ],
+    "usphone": "ˈfʌŋkʃn",
+    "ukphone": "ˈfʌŋkʃn"
+  },
+  {
+    "name": "subroutine",
+    "trans": [
+      "n. 子程序"
+    ],
+    "usphone": "ˈsʌbruːtiːn",
+    "ukphone": "ˈsʌbruːtiːn"
+  },
+  {
+    "name": "parameter",
+    "trans": [
+      "n. 参数，形参"
+    ],
+    "usphone": "pəˈræmɪtər",
+    "ukphone": "pəˈræmɪtə"
+  },
+  {
+    "name": "argument",
+    "trans": [
+      "n. 实参（调用时传入的值）"
+    ],
+    "usphone": "ˈɑːrɡjʊmənt",
+    "ukphone": "ˈɑːɡjumənt"
+  },
+  {
+    "name": "return value",
+    "trans": [
+      "返回值"
+    ],
+    "usphone": "rɪˈtɜːrn ˈvæljuː",
+    "ukphone": "rɪˈtɜːn ˈvæljuː"
+  },
+  {
+    "name": "local variable",
+    "trans": [
+      "局部变量"
+    ],
+    "usphone": "ˈloʊkl ˈveriəbl",
+    "ukphone": "ˈləʊkl ˈveəriəbl"
+  },
+  {
+    "name": "global variable",
+    "trans": [
+      "全局变量"
+    ],
+    "usphone": "ˈɡloʊbl ˈveriəbl",
+    "ukphone": "ˈɡləʊbl ˈveəriəbl"
+  },
+  {
+    "name": "scope",
+    "trans": [
+      "n. 作用域"
+    ],
+    "usphone": "skoʊp",
+    "ukphone": "skəʊp"
+  },
+  {
+    "name": "library routine",
+    "trans": [
+      "库例程，库函数"
+    ],
+    "usphone": "ˈlaɪbreri ruːˈtiːn",
+    "ukphone": "ˈlaɪbrəri ruːˈtiːn"
+  },
+  {
+    "name": "array",
+    "trans": [
+      "n. 数组"
+    ],
+    "usphone": "əˈreɪ",
+    "ukphone": "əˈreɪ"
+  },
+  {
+    "name": "index",
+    "trans": [
+      "n. 下标，索引"
+    ],
+    "usphone": "ˈɪndeks",
+    "ukphone": "ˈɪndeks"
+  },
+  {
+    "name": "two-dimensional array",
+    "trans": [
+      "二维数组"
+    ],
+    "usphone": "ˌtuːdaɪˈmenʃənl əˈreɪ",
+    "ukphone": "ˌtuːdaɪˈmenʃənl əˈreɪ"
+  },
+  {
+    "name": "file handling",
+    "trans": [
+      "文件处理"
+    ],
+    "usphone": "ˈfaɪl ˈhændlɪŋ",
+    "ukphone": "ˈfaɪl ˈhændlɪŋ"
+  },
+  {
+    "name": "modular programming",
+    "trans": [
+      "模块化编程"
+    ],
+    "usphone": "ˈmɑːdʒələr ˈproʊɡræmɪŋ",
+    "ukphone": "ˈmɒdjələ ˈprəʊɡræmɪŋ"
+  },
+  {
+    "name": "data structure",
+    "trans": [
+      "数据结构"
+    ],
+    "usphone": "ˈdeɪtə ˈstrʌktʃər",
+    "ukphone": "ˈdeɪtə ˈstrʌktʃə"
+  },
+  {
+    "name": "linked list",
+    "trans": [
+      "链表"
+    ],
+    "usphone": "ˈlɪŋkt ˈlɪst",
+    "ukphone": "ˈlɪŋkt ˈlɪst"
+  },
+  {
+    "name": "pointer",
+    "trans": [
+      "n. 指针（存放内存地址）"
+    ],
+    "usphone": "ˈpɔɪntər",
+    "ukphone": "ˈpɔɪntə"
+  },
+  {
+    "name": "stack",
+    "trans": [
+      "n. 栈（后进先出）"
+    ],
+    "usphone": "stæk",
+    "ukphone": "stæk"
+  },
+  {
+    "name": "queue",
+    "trans": [
+      "n. 队列（先进先出）"
+    ],
+    "usphone": "kjuː",
+    "ukphone": "kjuː"
+  },
+  {
+    "name": "binary tree",
+    "trans": [
+      "二叉树"
+    ],
+    "usphone": "ˈbaɪnəri ˈtriː",
+    "ukphone": "ˈbaɪnəri ˈtriː"
+  },
+  {
+    "name": "node",
+    "trans": [
+      "n. （树、链表的）节点"
+    ],
+    "usphone": "noʊd",
+    "ukphone": "nəʊd"
+  },
+  {
+    "name": "hash table",
+    "trans": [
+      "哈希表，散列表"
+    ],
+    "usphone": "ˈhæʃ ˈteɪbl",
+    "ukphone": "ˈhæʃ ˈteɪbl"
+  },
+  {
+    "name": "object-oriented programming",
+    "trans": [
+      "面向对象编程（缩写 OOP）"
+    ],
+    "usphone": "ˌɑːbdʒɪktˈɔːrientɪd ˈproʊɡræmɪŋ",
+    "ukphone": "ˌɒbdʒɪktˈɔːrientɪd ˈprəʊɡræmɪŋ"
+  },
+  {
+    "name": "class",
+    "trans": [
+      "n. 类"
+    ],
+    "usphone": "klæs",
+    "ukphone": "klɑːs"
+  },
+  {
+    "name": "object",
+    "trans": [
+      "n. 对象"
+    ],
+    "usphone": "ˈɑːbdʒɪkt",
+    "ukphone": "ˈɒbdʒɪkt"
+  },
+  {
+    "name": "attribute",
+    "trans": [
+      "n. 属性"
+    ],
+    "usphone": "ˈætrɪbjuːt",
+    "ukphone": "ˈætrɪbjuːt"
+  },
+  {
+    "name": "method",
+    "trans": [
+      "n. 方法（类里的函数）"
+    ],
+    "usphone": "ˈmeθəd",
+    "ukphone": "ˈmeθəd"
+  },
+  {
+    "name": "inheritance",
+    "trans": [
+      "n. 继承"
+    ],
+    "usphone": "ɪnˈherɪtəns",
+    "ukphone": "ɪnˈherɪtəns"
+  },
+  {
+    "name": "polymorphism",
+    "trans": [
+      "n. 多态"
+    ],
+    "usphone": "ˌpɑːliˈmɔːrfɪzəm",
+    "ukphone": "ˌpɒlɪˈmɔːfɪzəm"
+  },
+  {
+    "name": "encapsulation",
+    "trans": [
+      "n. 封装"
+    ],
+    "usphone": "ɪnˌkæpsəˈleɪʃən",
+    "ukphone": "ɪnˌkæpsjuˈleɪʃn"
+  },
+  {
+    "name": "constructor",
+    "trans": [
+      "n. 构造函数"
+    ],
+    "usphone": "kənˈstrʌktər",
+    "ukphone": "kənˈstrʌktə"
+  },
+  {
+    "name": "exception",
+    "trans": [
+      "n. 异常"
+    ],
+    "usphone": "ɪkˈsepʃn",
+    "ukphone": "ɪkˈsepʃn"
+  },
+  {
+    "name": "database",
+    "trans": [
+      "n. 数据库"
+    ],
+    "usphone": "ˈdeɪtəbeɪs",
+    "ukphone": "ˈdeɪtəbeɪs"
+  },
+  {
+    "name": "table",
+    "trans": [
+      "n. 数据库中的表"
+    ],
+    "usphone": "ˈteɪbl",
+    "ukphone": "ˈteɪbl"
+  },
+  {
+    "name": "record",
+    "trans": [
+      "n. 记录（表中的一行）"
+    ],
+    "usphone": "ˈrekərd",
+    "ukphone": "ˈrekɔːd"
+  },
+  {
+    "name": "field",
+    "trans": [
+      "n. 字段（表中的一列）"
+    ],
+    "usphone": "fiːld",
+    "ukphone": "fiːld"
+  },
+  {
+    "name": "primary key",
+    "trans": [
+      "主键"
+    ],
+    "usphone": "ˈpraɪmeri ˈkiː",
+    "ukphone": "ˈpraɪməri ˈkiː"
+  },
+  {
+    "name": "foreign key",
+    "trans": [
+      "外键"
+    ],
+    "usphone": "ˈfɔːrən ˈkiː",
+    "ukphone": "ˈfɒrən ˈkiː"
+  },
+  {
+    "name": "relational database",
+    "trans": [
+      "关系数据库"
+    ],
+    "usphone": "rɪˈleɪʃənl ˈdeɪtəbeɪs",
+    "ukphone": "rɪˈleɪʃənl ˈdeɪtəbeɪs"
+  },
+  {
+    "name": "entity",
+    "trans": [
+      "n. （数据库中的）实体"
+    ],
+    "usphone": "ˈentəti",
+    "ukphone": "ˈentəti"
+  },
+  {
+    "name": "query",
+    "trans": [
+      "n. 查询"
+    ],
+    "usphone": "ˈkwɪri",
+    "ukphone": "ˈkwɪəri"
+  },
+  {
+    "name": "structured query language",
+    "trans": [
+      "结构化查询语言（缩写 SQL）"
+    ],
+    "usphone": "ˈstrʌktʃərd ˈkwɪri ˈlæŋɡwɪdʒ",
+    "ukphone": "ˈstrʌktʃəd ˈkwɪəri ˈlæŋɡwɪdʒ"
+  },
+  {
+    "name": "normalisation",
+    "trans": [
+      "n. （数据库的）规范化（美式 normalization）"
+    ],
+    "usphone": "ˌnɔːrmələˈzeɪʃən",
+    "ukphone": "ˌnɔːməlaɪˈzeɪʃən"
+  },
+  {
+    "name": "data redundancy",
+    "trans": [
+      "数据冗余"
+    ],
+    "usphone": "ˈdeɪtə rɪˈdʌndənsi",
+    "ukphone": "ˈdeɪtə rɪˈdʌndənsi"
+  },
+  {
+    "name": "database management system",
+    "trans": [
+      "数据库管理系统（缩写 DBMS）"
+    ],
+    "usphone": "ˈdeɪtəbeɪs ˈmænɪdʒmənt ˈsɪstəm",
+    "ukphone": "ˈdeɪtəbeɪs ˈmænɪdʒmənt ˈsɪstəm"
+  },
+  {
+    "name": "logic gate",
+    "trans": [
+      "逻辑门"
+    ],
+    "usphone": "ˈlɑːdʒɪk ˈɡeɪt",
+    "ukphone": "ˈlɒdʒɪk ˈɡeɪt"
+  },
+  {
+    "name": "truth table",
+    "trans": [
+      "真值表"
+    ],
+    "usphone": "ˈtruːθ ˈteɪbl",
+    "ukphone": "ˈtruːθ ˈteɪbl"
+  },
+  {
+    "name": "logic circuit",
+    "trans": [
+      "逻辑电路"
+    ],
+    "usphone": "ˈlɑːdʒɪk ˈsɜːrkɪt",
+    "ukphone": "ˈlɒdʒɪk ˈsɜːkɪt"
+  },
+  {
+    "name": "logic expression",
+    "trans": [
+      "逻辑表达式"
+    ],
+    "usphone": "ˈlɑːdʒɪk ɪkˈspreʃn",
+    "ukphone": "ˈlɒdʒɪk ɪkˈspreʃn"
+  },
+  {
+    "name": "AND gate",
+    "trans": [
+      "与门"
+    ],
+    "usphone": "ˈænd ˈɡeɪt",
+    "ukphone": "ˈænd ˈɡeɪt"
+  },
+  {
+    "name": "OR gate",
+    "trans": [
+      "或门"
+    ],
+    "usphone": "ˈɔːr ˈɡeɪt",
+    "ukphone": "ˈɔː ˈɡeɪt"
+  },
+  {
+    "name": "NOT gate",
+    "trans": [
+      "非门"
+    ],
+    "usphone": "ˈnɑːt ˈɡeɪt",
+    "ukphone": "ˈnɒt ˈɡeɪt"
+  },
+  {
+    "name": "NAND gate",
+    "trans": [
+      "与非门"
+    ],
+    "usphone": "ˈnænd ˈɡeɪt",
+    "ukphone": "ˈnænd ˈɡeɪt"
+  },
+  {
+    "name": "NOR gate",
+    "trans": [
+      "或非门"
+    ],
+    "usphone": "ˈnɔːr ˈɡeɪt",
+    "ukphone": "ˈnɔː ˈɡeɪt"
+  },
+  {
+    "name": "XOR gate",
+    "trans": [
+      "异或门"
+    ],
+    "usphone": "ˈeksɔːr ˈɡeɪt",
+    "ukphone": "ˈeksɔː ˈɡeɪt"
+  },
+  {
+    "name": "half adder",
+    "trans": [
+      "半加器"
+    ],
+    "usphone": "ˈhæf ˈædər",
+    "ukphone": "ˈhɑːf ˈædə"
+  },
+  {
+    "name": "flip-flop",
+    "trans": [
+      "n. 触发器（能存一位的电路）"
+    ],
+    "usphone": "ˈflɪpflɑːp",
+    "ukphone": "ˈflɪpflɒp"
+  },
+  {
+    "name": "Karnaugh map",
+    "trans": [
+      "卡诺图"
+    ],
+    "usphone": "ˈkɑːrnoʊ ˈmæp",
+    "ukphone": "ˈkɑːnəʊ ˈmæp"
+  }
+]

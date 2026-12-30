@@ -49,21 +49,24 @@ function PhoneFlowWord({ typer, word, isTarget, isPast }: PhoneFlowWordProps) {
         const isRight = index < typedLength
         const isWrong = index === wrong?.at
         const isBlank = isCovered && !isTyped && index >= start && index < end
-        const isShown = isRight || isWrong || index - start < shownLength
+        const isGiven = index - start < shownLength
+        const half = isCurrent && !wrong && !isTyped && index === at && typing.isHalf ? typing.drawn : ''
+        const isShown = isRight || isWrong || isGiven || half !== ''
         return (
           <span
             key={index}
-            data-state={isRight ? 'right' : isWrong ? 'wrong' : isBlank ? (isShown ? 'hint' : 'blank') : undefined}
+            data-state={isRight ? 'right' : isWrong ? 'wrong' : half ? 'half' : isBlank ? (isShown ? 'hint' : 'blank') : undefined}
             className={classNames(styles.letter, {
               [styles.right]: isRight,
               [styles.wrong]: isWrong,
+              [styles.half]: half !== '',
               [styles.blank]: isBlank,
               [styles.empty]: isBlank && !isShown,
-              [styles.hint]: isBlank && isShown && !isRight && !isWrong,
+              [styles.hint]: isBlank && isShown && !isRight && !isWrong && !half,
             })}
           >
             {isCurrent && index === at && <i className={styles.caret} />}
-            {isWrong ? wrong?.letter : character}
+            {isWrong ? wrong?.letter : isBlank && half && !isGiven ? half : character}
           </span>
         )
       })}

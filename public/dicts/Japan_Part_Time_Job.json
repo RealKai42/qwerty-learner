@@ -1,0 +1,2102 @@
+[
+  {
+    "name": "kyuujin",
+    "trans": [
+      "名 招工；招聘信息"
+    ],
+    "notation": "求人(きゅうじん)"
+  },
+  {
+    "name": "shifutosei",
+    "trans": [
+      "名 排班制"
+    ],
+    "notation": "シフト制(せい)"
+  },
+  {
+    "name": "mikeikenshakangei",
+    "trans": [
+      "连语 没经验也欢迎"
+    ],
+    "notation": "未経験者歓迎(みけいけんしゃかんげい)"
+  },
+  {
+    "name": "hibarai",
+    "trans": [
+      "名 日结（工资）"
+    ],
+    "notation": "日払(ひばら)い"
+  },
+  {
+    "name": "oisogashiitokoroshitsureiitashimasu",
+    "trans": [
+      "句子 百忙之中打扰了"
+    ],
+    "notation": "お忙(いそが)しいところ失礼(しつれい)いたします"
+  },
+  {
+    "name": "boshuuwomiteodenwashimashita",
+    "trans": [
+      "句子 我看到招聘打来电话"
+    ],
+    "notation": "募集(ぼしゅう)を見(み)てお電話(でんわ)しました"
+  },
+  {
+    "name": "saiyoutantounokatahairasshaimasuka",
+    "trans": [
+      "句子 请问负责招聘的人在吗？"
+    ],
+    "notation": "採用担当(さいようたんとう)の方(かた)はいらっしゃいますか"
+  },
+  {
+    "name": "ryuugakuseidemooubodekimasuka",
+    "trans": [
+      "句子 留学生也能应聘吗？"
+    ],
+    "notation": "留学生(りゅうがくせい)でも応募(おうぼ)できますか"
+  },
+  {
+    "name": "mensetsuwoonegaishitainodesuga",
+    "trans": [
+      "句子 我想申请面试"
+    ],
+    "notation": "面接(めんせつ)をお願(ねが)いしたいのですが"
+  },
+  {
+    "name": "rirekishowoomochikudasai",
+    "trans": [
+      "句子 请带上简历"
+    ],
+    "notation": "履歴書(りれきしょ)をお持(も)ちください"
+  },
+  {
+    "name": "orikaeshiodenwaitashimasu",
+    "trans": [
+      "句子 稍后给您回电话"
+    ],
+    "notation": "折(お)り返(かえ)しお電話(でんわ)いたします"
+  },
+  {
+    "name": "odenwaarigatougozaimasu",
+    "trans": [
+      "句子 感谢您的来电（接电话）"
+    ],
+    "notation": "お電話(でんわ)ありがとうございます"
+  },
+  {
+    "name": "tenchounikawarimasu",
+    "trans": [
+      "句子 我请店长来听电话"
+    ],
+    "notation": "店長(てんちょう)に代(か)わります"
+  },
+  {
+    "name": "sekiwohazushiteorimasu",
+    "trans": [
+      "句子 现在不在（座位上）"
+    ],
+    "notation": "席(せき)を外(はず)しております"
+  },
+  {
+    "name": "mouichidoonegaidekimasuka",
+    "trans": [
+      "句子 能请您再说一遍吗？"
+    ],
+    "notation": "もう一度(いちど)お願(ねが)いできますか"
+  },
+  {
+    "name": "mensetsunimairimashita",
+    "trans": [
+      "句子 我是来面试的"
+    ],
+    "notation": "面接(めんせつ)に参(まい)りました"
+  },
+  {
+    "name": "honjitsuhayoroshikuonegaiitashimasu",
+    "trans": [
+      "寒暄 今天请多关照"
+    ],
+    "notation": "本日(ほんじつ)はよろしくお願(ねが)いいたします"
+  },
+  {
+    "name": "shiboudouki",
+    "trans": [
+      "名 应聘理由"
+    ],
+    "notation": "志望動機(しぼうどうき)"
+  },
+  {
+    "name": "sekkyakuhahajimetedesu",
+    "trans": [
+      "句子 我第一次做接待客人的工作"
+    ],
+    "notation": "接客(せっきゃく)は初(はじ)めてです"
+  },
+  {
+    "name": "donichihahairemasuka",
+    "trans": [
+      "句子 周末能上班吗？"
+    ],
+    "notation": "土日(どにち)は入(はい)れますか"
+  },
+  {
+    "name": "shuumikkahairemasu",
+    "trans": [
+      "句子 一周能上三天班"
+    ],
+    "notation": "週三日入(しゅうみっかはい)れます"
+  },
+  {
+    "name": "raishuukarahatarakemasu",
+    "trans": [
+      "句子 我下周起能上班"
+    ],
+    "notation": "来週(らいしゅう)から働(はたら)けます"
+  },
+  {
+    "name": "gakugyoutoryouritsudekimasu",
+    "trans": [
+      "句子 能和学习兼顾"
+    ],
+    "notation": "学業(がくぎょう)と両立(りょうりつ)できます"
+  },
+  {
+    "name": "zairyuukaado",
+    "trans": [
+      "名 在留卡"
+    ],
+    "notation": "在留(ざいりゅう)カード"
+  },
+  {
+    "name": "shikakugaikatsudoukyoka",
+    "trans": [
+      "名 资格外活动许可（留学生打工许可）"
+    ],
+    "notation": "資格外活動許可(しかくがいかつどうきょか)"
+  },
+  {
+    "name": "koutsuuhishikyuu",
+    "trans": [
+      "名 报销交通费"
+    ],
+    "notation": "交通費支給(こうつうひしきゅう)"
+  },
+  {
+    "name": "kenshuukikan",
+    "trans": [
+      "名 培训期；实习期"
+    ],
+    "notation": "研修期間(けんしゅうきかん)"
+  },
+  {
+    "name": "kamiirojiyuu",
+    "trans": [
+      "连语 发色不限"
+    ],
+    "notation": "髪色自由(かみいろじゆう)"
+  },
+  {
+    "name": "saiyou",
+    "trans": [
+      "名·他动3 录用"
+    ],
+    "notation": "採用(さいよう)"
+  },
+  {
+    "name": "saiyounobaaihagorenrakushimasu",
+    "trans": [
+      "句子 录用的话会联系您"
+    ],
+    "notation": "採用(さいよう)の場合(ばあい)はご連絡(れんらく)します"
+  },
+  {
+    "name": "roudoujoukentsuuchisho",
+    "trans": [
+      "名 劳动条件通知书"
+    ],
+    "notation": "労働条件通知書(ろうどうじょうけんつうちしょ)"
+  },
+  {
+    "name": "ohayougozaimasu",
+    "trans": [
+      "寒暄 （上班时）你好，我来了；早上好"
+    ],
+    "notation": "おはようございます"
+  },
+  {
+    "name": "kyoukaraosewaninarimasu",
+    "trans": [
+      "寒暄 从今天起请多关照"
+    ],
+    "notation": "今日(きょう)からお世話(せわ)になります"
+  },
+  {
+    "name": "taimukaado",
+    "trans": [
+      "名 考勤卡；打卡记录"
+    ],
+    "notation": "タイムカード"
+  },
+  {
+    "name": "dakoku",
+    "trans": [
+      "名·自动3 （上下班）打卡"
+    ],
+    "notation": "打刻(だこく)"
+  },
+  {
+    "name": "taikin",
+    "trans": [
+      "名·自动3 下班"
+    ],
+    "notation": "退勤(たいきん)"
+  },
+  {
+    "name": "kouishitsu",
+    "trans": [
+      "名 更衣室"
+    ],
+    "notation": "更衣室(こういしつ)"
+  },
+  {
+    "name": "nafuda",
+    "trans": [
+      "名 胸牌；姓名牌"
+    ],
+    "notation": "名札(なふだ)"
+  },
+  {
+    "name": "midashinami",
+    "trans": [
+      "名 仪容仪表"
+    ],
+    "notation": "身(み)だしなみ"
+  },
+  {
+    "name": "tsumewomijikakukiru",
+    "trans": [
+      "连语 把指甲剪短"
+    ],
+    "notation": "爪(つめ)を短(みじか)く切(き)る"
+  },
+  {
+    "name": "kamiwomatomeru",
+    "trans": [
+      "连语 把头发扎好"
+    ],
+    "notation": "髪(かみ)をまとめる"
+  },
+  {
+    "name": "sankakukin",
+    "trans": [
+      "名 三角头巾"
+    ],
+    "notation": "三角巾(さんかくきん)"
+  },
+  {
+    "name": "memowotottemoiidesuka",
+    "trans": [
+      "句子 我可以记一下吗？"
+    ],
+    "notation": "メモを取(と)ってもいいですか"
+  },
+  {
+    "name": "sekkyakuyougo",
+    "trans": [
+      "名 接待客人的用语"
+    ],
+    "notation": "接客用語(せっきゃくようご)"
+  },
+  {
+    "name": "chourei",
+    "trans": [
+      "名 早会；班前会"
+    ],
+    "notation": "朝礼(ちょうれい)"
+  },
+  {
+    "name": "kyuukeinihairimasu",
+    "trans": [
+      "句子 我去休息了"
+    ],
+    "notation": "休憩(きゅうけい)に入(はい)ります"
+  },
+  {
+    "name": "modorimashita",
+    "trans": [
+      "句子 我回来了（休息、办事后）"
+    ],
+    "notation": "戻(もど)りました"
+  },
+  {
+    "name": "otsukaresamadeshita",
+    "trans": [
+      "寒暄 辛苦了（下班时）"
+    ],
+    "notation": "お疲(つか)れ様(さま)でした"
+  },
+  {
+    "name": "osakinishitsureishimasu",
+    "trans": [
+      "寒暄 我先下班了"
+    ],
+    "notation": "お先(さき)に失礼(しつれい)します"
+  },
+  {
+    "name": "irasshaimasenanmeisamadeshouka",
+    "trans": [
+      "寒暄 欢迎光临，请问几位？"
+    ],
+    "notation": "いらっしゃいませ、何名様(なんめいさま)でしょうか"
+  },
+  {
+    "name": "goyoyakunookyakusamadeshouka",
+    "trans": [
+      "句子 请问您有预约吗？"
+    ],
+    "notation": "ご予約(よやく)のお客様(きゃくさま)でしょうか"
+  },
+  {
+    "name": "kochiranionamaewookakikudasai",
+    "trans": [
+      "句子 请在这里写上您的名字"
+    ],
+    "notation": "こちらにお名前(なまえ)をお書(か)きください"
+  },
+  {
+    "name": "tadaimamansekidegozaimasu",
+    "trans": [
+      "句子 现在客满了"
+    ],
+    "notation": "ただいま満席(まんせき)でございます"
+  },
+  {
+    "name": "aisekidemoyoroshiidesuka",
+    "trans": [
+      "句子 和别人拼桌可以吗？"
+    ],
+    "notation": "相席(あいせき)でもよろしいですか"
+  },
+  {
+    "name": "zensekikin'endegozaimasu",
+    "trans": [
+      "句子 全店禁烟"
+    ],
+    "notation": "全席禁煙(ぜんせききんえん)でございます"
+  },
+  {
+    "name": "kashikiri",
+    "trans": [
+      "名 包场"
+    ],
+    "notation": "貸(か)し切(き)り"
+  },
+  {
+    "name": "osekihegoannaiitashimasu",
+    "trans": [
+      "句子 我带您去座位"
+    ],
+    "notation": "お席(せき)へご案内(あんない)いたします"
+  },
+  {
+    "name": "osukinasekihedouzo",
+    "trans": [
+      "句子 请随便坐"
+    ],
+    "notation": "お好(す)きな席(せき)へどうぞ"
+  },
+  {
+    "name": "onimotsuhakochiranioirekudasai",
+    "trans": [
+      "句子 行李请放在这里面"
+    ],
+    "notation": "お荷物(にもつ)はこちらにお入(い)れください"
+  },
+  {
+    "name": "okosamayounoisuwoomochishimashouka",
+    "trans": [
+      "句子 要给您拿儿童椅吗？"
+    ],
+    "notation": "お子様用(こさまよう)の椅子(いす)をお持(も)ちしましょうか"
+  },
+  {
+    "name": "shinki",
+    "trans": [
+      "名 新来的客人；新的"
+    ],
+    "notation": "新規(しんき)"
+  },
+  {
+    "name": "takuban",
+    "trans": [
+      "名 桌号"
+    ],
+    "notation": "卓番(たくばん)"
+  },
+  {
+    "name": "ohiya",
+    "trans": [
+      "名 （店里给客人的）冰水"
+    ],
+    "notation": "お冷(ひや)"
+  },
+  {
+    "name": "sakinionomimonowooukagaishimasu",
+    "trans": [
+      "句子 先给您点饮料"
+    ],
+    "notation": "先(さき)にお飲(の)み物(もの)をお伺(うかが)いします"
+  },
+  {
+    "name": "toriaezunama",
+    "trans": [
+      "连语 先来生啤"
+    ],
+    "notation": "とりあえず生(なま)"
+  },
+  {
+    "name": "okimarininarimashitaraoyobikudasai",
+    "trans": [
+      "句子 决定好了请叫我"
+    ],
+    "notation": "お決(き)まりになりましたらお呼(よ)びください"
+  },
+  {
+    "name": "yobidashibotan",
+    "trans": [
+      "名 呼叫铃；叫服务员的按钮"
+    ],
+    "notation": "呼(よ)び出(だ)しボタン"
+  },
+  {
+    "name": "gochuumonhaokimaridesuka",
+    "trans": [
+      "句子 您决定好点什么了吗？"
+    ],
+    "notation": "ご注文(ちゅうもん)はお決(き)まりですか"
+  },
+  {
+    "name": "kashikomarimashita",
+    "trans": [
+      "句子 好的；明白了（对客人）"
+    ],
+    "notation": "かしこまりました"
+  },
+  {
+    "name": "shoushouomachikudasai",
+    "trans": [
+      "句子 请稍等"
+    ],
+    "notation": "少々(しょうしょう)お待(ま)ちください"
+  },
+  {
+    "name": "arerugiihagozaimasuka",
+    "trans": [
+      "句子 您有过敏的食物吗？"
+    ],
+    "notation": "アレルギーはございますか"
+  },
+  {
+    "name": "higawari",
+    "trans": [
+      "名 每日更换（的套餐）"
+    ],
+    "notation": "日替(ひが)わり"
+  },
+  {
+    "name": "tanpin",
+    "trans": [
+      "名 单点；单件商品"
+    ],
+    "notation": "単品(たんぴん)"
+  },
+  {
+    "name": "sukuname",
+    "trans": [
+      "名 （分量）少一点"
+    ],
+    "notation": "少(すく)なめ"
+  },
+  {
+    "name": "neginuki",
+    "trans": [
+      "连语 不加葱"
+    ],
+    "notation": "ネギ抜(ぬ)き"
+  },
+  {
+    "name": "okawari",
+    "trans": [
+      "名·他动3 续（饭、饮料）；再来一份"
+    ],
+    "notation": "お代(か)わり"
+  },
+  {
+    "name": "honjitsunoosusume",
+    "trans": [
+      "连语 今日推荐"
+    ],
+    "notation": "本日(ほんじつ)のおすすめ"
+  },
+  {
+    "name": "ijoudeyoroshiidesuka",
+    "trans": [
+      "句子 就这些吗？"
+    ],
+    "notation": "以上(いじょう)でよろしいですか"
+  },
+  {
+    "name": "gochuumonwokakunin'itashimasu",
+    "trans": [
+      "句子 我跟您核对一下点单"
+    ],
+    "notation": "ご注文(ちゅうもん)を確認(かくにん)いたします"
+  },
+  {
+    "name": "osekihanijikanseidegozaimasu",
+    "trans": [
+      "句子 座位限时两小时"
+    ],
+    "notation": "お席(せき)は二時間制(にじかんせい)でございます"
+  },
+  {
+    "name": "tennaideomeshiagaridesuka",
+    "trans": [
+      "句子 您在店里吃吗？"
+    ],
+    "notation": "店内(てんない)でお召(め)し上(あ)がりですか"
+  },
+  {
+    "name": "shokkenwookaimotomekudasai",
+    "trans": [
+      "句子 请先买餐券"
+    ],
+    "notation": "食券(しょっけん)をお買(か)い求(もと)めください"
+  },
+  {
+    "name": "shokken",
+    "trans": [
+      "名 餐券（先付钱再换餐的票）"
+    ],
+    "notation": "食券(しょっけん)"
+  },
+  {
+    "name": "handi",
+    "trans": [
+      "名 手持点单机"
+    ],
+    "notation": "ハンディ"
+  },
+  {
+    "name": "otooshi",
+    "trans": [
+      "名 （居酒屋的）开胃小菜"
+    ],
+    "notation": "お通(とお)し"
+  },
+  {
+    "name": "rasutooodaa",
+    "trans": [
+      "名 最后点单（时间）"
+    ],
+    "notation": "ラストオーダー"
+  },
+  {
+    "name": "hooru",
+    "trans": [
+      "名 （餐厅的）前厅；前厅服务工作"
+    ],
+    "notation": "ホール"
+  },
+  {
+    "name": "deshappu",
+    "trans": [
+      "名 出菜口；出菜台"
+    ],
+    "notation": "デシャップ"
+  },
+  {
+    "name": "teikyouonegaishimasu",
+    "trans": [
+      "句子 （后厨喊）菜好了，请上菜"
+    ],
+    "notation": "提供(ていきょう)お願(ねが)いします"
+  },
+  {
+    "name": "haizen",
+    "trans": [
+      "名·他动3 端菜上桌"
+    ],
+    "notation": "配膳(はいぜん)"
+  },
+  {
+    "name": "omataseitashimashita",
+    "trans": [
+      "句子 让您久等了"
+    ],
+    "notation": "お待(ま)たせいたしました"
+  },
+  {
+    "name": "atsuinodeokiwotsukekudasai",
+    "trans": [
+      "句子 很烫，请小心"
+    ],
+    "notation": "熱(あつ)いのでお気(き)をつけください"
+  },
+  {
+    "name": "tadaimaomochishimasu",
+    "trans": [
+      "句子 马上给您拿来"
+    ],
+    "notation": "ただいまお持(も)ちします"
+  },
+  {
+    "name": "suguniukagaimasu",
+    "trans": [
+      "句子 我马上过来"
+    ],
+    "notation": "すぐに伺(うかが)います"
+  },
+  {
+    "name": "torizara",
+    "trans": [
+      "名 分餐用的小盘子"
+    ],
+    "notation": "取(と)り皿(ざら)"
+  },
+  {
+    "name": "gochuumonnoshinahasoroimashitaka",
+    "trans": [
+      "句子 您点的都上齐了吗？"
+    ],
+    "notation": "ご注文(ちゅうもん)の品(しな)はそろいましたか"
+  },
+  {
+    "name": "goyukkuridouzo",
+    "trans": [
+      "句子 请慢用"
+    ],
+    "notation": "ごゆっくりどうぞ"
+  },
+  {
+    "name": "tadaimaotsukurishiteorimasu",
+    "trans": [
+      "句子 正在为您做"
+    ],
+    "notation": "ただいまお作(つく)りしております"
+  },
+  {
+    "name": "osageshitemoyoroshiidesuka",
+    "trans": [
+      "句子 可以撤下去吗？"
+    ],
+    "notation": "お下(さ)げしてもよろしいですか"
+  },
+  {
+    "name": "basshingu",
+    "trans": [
+      "名·他动3 收桌（撤餐具、擦桌子）；猛烈抨击"
+    ],
+    "notation": "バッシング"
+  },
+  {
+    "name": "dasutaa",
+    "trans": [
+      "名 抹布（擦桌子用）"
+    ],
+    "notation": "ダスター"
+  },
+  {
+    "name": "denpyou",
+    "trans": [
+      "名 （餐桌上的）账单；单据"
+    ],
+    "notation": "伝票(でんぴょう)"
+  },
+  {
+    "name": "okaikeiharejideonegaiitashimasu",
+    "trans": [
+      "句子 请到收银台结账"
+    ],
+    "notation": "お会計(かいけい)はレジでお願(ねが)いいたします"
+  },
+  {
+    "name": "okaikeihagoisshodesuka",
+    "trans": [
+      "句子 一起结账吗？"
+    ],
+    "notation": "お会計(かいけい)はご一緒(いっしょ)ですか"
+  },
+  {
+    "name": "kuuponhaomochidesuka",
+    "trans": [
+      "句子 您有优惠券吗？"
+    ],
+    "notation": "クーポンはお持(も)ちですか"
+  },
+  {
+    "name": "owasuremonohagozaimasenka",
+    "trans": [
+      "句子 您没有落下东西吧？"
+    ],
+    "notation": "お忘(わす)れ物(もの)はございませんか"
+  },
+  {
+    "name": "mataokoshikudasaimase",
+    "trans": [
+      "句子 欢迎再来"
+    ],
+    "notation": "またお越(こ)しくださいませ"
+  },
+  {
+    "name": "rejiuchi",
+    "trans": [
+      "名·自动3 收银；打收款机"
+    ],
+    "notation": "レジ打(う)ち"
+  },
+  {
+    "name": "rejionegaishimasu",
+    "trans": [
+      "句子 请来收银（叫同事）"
+    ],
+    "notation": "レジお願(ねが)いします"
+  },
+  {
+    "name": "otsuginookyakusamadouzo",
+    "trans": [
+      "句子 下一位顾客请"
+    ],
+    "notation": "お次(つぎ)のお客様(きゃくさま)どうぞ"
+  },
+  {
+    "name": "retsunionarabikudasai",
+    "trans": [
+      "句子 请排队"
+    ],
+    "notation": "列(れつ)にお並(なら)びください"
+  },
+  {
+    "name": "pointokaadohaomochidesuka",
+    "trans": [
+      "句子 您有积分卡吗？"
+    ],
+    "notation": "ポイントカードはお持(も)ちですか"
+  },
+  {
+    "name": "obentouhaatatamemasuka",
+    "trans": [
+      "句子 便当要加热吗？"
+    ],
+    "notation": "お弁当(べんとう)は温(あたた)めますか"
+  },
+  {
+    "name": "rejibukurohagoriyoudesuka",
+    "trans": [
+      "句子 您需要购物袋吗？"
+    ],
+    "notation": "レジ袋(ぶくろ)はご利用(りよう)ですか"
+  },
+  {
+    "name": "yuuryoudegozaimasu",
+    "trans": [
+      "句子 是收费的"
+    ],
+    "notation": "有料(ゆうりょう)でございます"
+  },
+  {
+    "name": "ohashihananzen'otsukeshimasuka",
+    "trans": [
+      "句子 筷子要几双？"
+    ],
+    "notation": "お箸(はし)は何膳(なんぜん)お付(つ)けしますか"
+  },
+  {
+    "name": "endegozaimasu",
+    "trans": [
+      "句子 一共……日元"
+    ],
+    "notation": "～円(えん)でございます"
+  },
+  {
+    "name": "oshiharaihouhouhaikaganasaimasuka",
+    "trans": [
+      "句子 您用什么方式付款？"
+    ],
+    "notation": "お支払(しはら)い方法(ほうほう)はいかがなさいますか"
+  },
+  {
+    "name": "oazukarishimasu",
+    "trans": [
+      "句子 收您（多少钱）；我先替您保管"
+    ],
+    "notation": "お預(あず)かりします"
+  },
+  {
+    "name": "ennookaeshidegozaimasu",
+    "trans": [
+      "句子 找您……日元"
+    ],
+    "notation": "～円(えん)のお返(かえ)しでございます"
+  },
+  {
+    "name": "choudoitadakimasu",
+    "trans": [
+      "句子 （钱）正好，收下了"
+    ],
+    "notation": "ちょうどいただきます"
+  },
+  {
+    "name": "otashikamekudasai",
+    "trans": [
+      "句子 请您核对一下"
+    ],
+    "notation": "お確(たし)かめください"
+  },
+  {
+    "name": "kochiranikazashitekudasai",
+    "trans": [
+      "句子 请在这里贴一下（卡、手机）"
+    ],
+    "notation": "こちらにかざしてください"
+  },
+  {
+    "name": "gamennobotanwooshitekudasai",
+    "trans": [
+      "句子 请按屏幕上的按钮"
+    ],
+    "notation": "画面(がめん)のボタンを押(お)してください"
+  },
+  {
+    "name": "anshoubangouwogonyuuryokukudasai",
+    "trans": [
+      "句子 请输入密码"
+    ],
+    "notation": "暗証番号(あんしょうばんごう)をご入力(にゅうりょく)ください"
+  },
+  {
+    "name": "ikkaibaraideyoroshiidesuka",
+    "trans": [
+      "句子 一次付清可以吗？"
+    ],
+    "notation": "一回払(いっかいばら)いでよろしいですか"
+  },
+  {
+    "name": "zandakabusoku",
+    "trans": [
+      "名 余额不足"
+    ],
+    "notation": "残高不足(ざんだかぶそく)"
+  },
+  {
+    "name": "chaaji",
+    "trans": [
+      "名·他动3 （给卡）充值"
+    ],
+    "notation": "チャージ"
+  },
+  {
+    "name": "serufureji",
+    "trans": [
+      "名 自助收银机"
+    ],
+    "notation": "セルフレジ"
+  },
+  {
+    "name": "reshiitohagoriyoudesuka",
+    "trans": [
+      "句子 您要小票吗？"
+    ],
+    "notation": "レシートはご利用(りよう)ですか"
+  },
+  {
+    "name": "ryoushuushohagoiriyoudesuka",
+    "trans": [
+      "句子 您需要收据吗？"
+    ],
+    "notation": "領収書(りょうしゅうしょ)はご入用(いりよう)ですか"
+  },
+  {
+    "name": "atena",
+    "trans": [
+      "名 （收据的）抬头；收件人姓名"
+    ],
+    "notation": "宛名(あてな)"
+  },
+  {
+    "name": "fukurozume",
+    "trans": [
+      "名·他动3 装袋"
+    ],
+    "notation": "袋詰(ふくろづ)め"
+  },
+  {
+    "name": "ryougaehaokotowarishiteorimasu",
+    "trans": [
+      "句子 我们不办理换零钱"
+    ],
+    "notation": "両替(りょうがえ)はお断(ことわ)りしております"
+  },
+  {
+    "name": "tsurisen",
+    "trans": [
+      "名 找零用的钱"
+    ],
+    "notation": "釣(つ)り銭(せん)"
+  },
+  {
+    "name": "rejijime",
+    "trans": [
+      "名·自动3 收银结账（核对当天现金）"
+    ],
+    "notation": "レジ締(じ)め"
+  },
+  {
+    "name": "koukyouryoukin",
+    "trans": [
+      "名 水电煤气等公共费用"
+    ],
+    "notation": "公共料金(こうきょうりょうきん)"
+  },
+  {
+    "name": "haraikomihyou",
+    "trans": [
+      "名 缴费单"
+    ],
+    "notation": "払込票(はらいこみひょう)"
+  },
+  {
+    "name": "hikae",
+    "trans": [
+      "名 （交给客人的）存根；副本"
+    ],
+    "notation": "控(ひか)え"
+  },
+  {
+    "name": "takuhaibin",
+    "trans": [
+      "名 快递"
+    ],
+    "notation": "宅配便(たくはいびん)"
+  },
+  {
+    "name": "okurijou",
+    "trans": [
+      "名 快递单"
+    ],
+    "notation": "送(おく)り状(じょう)"
+  },
+  {
+    "name": "motobarai",
+    "trans": [
+      "名 寄件人付运费"
+    ],
+    "notation": "元払(もとばら)い"
+  },
+  {
+    "name": "chakubarai",
+    "trans": [
+      "名 到付；收件人付运费"
+    ],
+    "notation": "着払(ちゃくばら)い"
+  },
+  {
+    "name": "onimotsunonakamihanandeshouka",
+    "trans": [
+      "句子 请问里面是什么东西？"
+    ],
+    "notation": "お荷物(にもつ)の中身(なかみ)は何(なん)でしょうか"
+  },
+  {
+    "name": "waremono",
+    "trans": [
+      "名 易碎品"
+    ],
+    "notation": "割(わ)れ物(もの)"
+  },
+  {
+    "name": "saizuwoohakarishimasu",
+    "trans": [
+      "句子 我量一下尺寸"
+    ],
+    "notation": "サイズをお測(はか)りします"
+  },
+  {
+    "name": "tentouuketori",
+    "trans": [
+      "名 到店自取"
+    ],
+    "notation": "店頭受(てんとうう)け取(と)り"
+  },
+  {
+    "name": "hottosunakku",
+    "trans": [
+      "名 （收银台旁的）热食"
+    ],
+    "notation": "ホットスナック"
+  },
+  {
+    "name": "tongu",
+    "trans": [
+      "名 食品夹"
+    ],
+    "notation": "トング"
+  },
+  {
+    "name": "fukurowoowakeshimasuka",
+    "trans": [
+      "句子 要分开装吗？"
+    ],
+    "notation": "袋(ふくろ)をお分(わ)けしますか"
+  },
+  {
+    "name": "nenreikakuninwoonegaishimasu",
+    "trans": [
+      "句子 请确认一下年龄"
+    ],
+    "notation": "年齢確認(ねんれいかくにん)をお願(ねが)いします"
+  },
+  {
+    "name": "mibunshouwoomiseitadakemasuka",
+    "trans": [
+      "句子 能出示一下证件吗？"
+    ],
+    "notation": "身分証(みぶんしょう)をお見(み)せいただけますか"
+  },
+  {
+    "name": "hatachimimannokatanihahanbaidekimasen",
+    "trans": [
+      "句子 不能卖给未满20岁的人"
+    ],
+    "notation": "二十歳未満(はたちみまん)の方(かた)には販売(はんばい)できません"
+  },
+  {
+    "name": "meigara",
+    "trans": [
+      "名 （烟、酒等的）牌子"
+    ],
+    "notation": "銘柄(めいがら)"
+  },
+  {
+    "name": "bangoudeonegaidekimasuka",
+    "trans": [
+      "句子 能告诉我号码吗？"
+    ],
+    "notation": "番号(ばんごう)でお願(ねが)いできますか"
+  },
+  {
+    "name": "kaaton",
+    "trans": [
+      "名·量 （香烟的）条"
+    ],
+    "notation": "カートン"
+  },
+  {
+    "name": "otearaihaachiradegozaimasu",
+    "trans": [
+      "句子 洗手间在那边"
+    ],
+    "notation": "お手洗(てあら)いはあちらでございます"
+  },
+  {
+    "name": "kamizumari",
+    "trans": [
+      "名 卡纸"
+    ],
+    "notation": "紙詰(かみづ)まり"
+  },
+  {
+    "name": "nanikaosagashidesuka",
+    "trans": [
+      "句子 您在找什么吗？"
+    ],
+    "notation": "何(なに)かお探(さが)しですか"
+  },
+  {
+    "name": "uribamadegoannaiitashimasu",
+    "trans": [
+      "句子 我带您过去（到柜台）"
+    ],
+    "notation": "売(う)り場(ば)までご案内(あんない)いたします"
+  },
+  {
+    "name": "kochiranotananigozaimasu",
+    "trans": [
+      "句子 在这个货架上"
+    ],
+    "notation": "こちらの棚(たな)にございます"
+  },
+  {
+    "name": "tadaimashinagiredegozaimasu",
+    "trans": [
+      "句子 现在缺货"
+    ],
+    "notation": "ただいま品切(しなぎ)れでございます"
+  },
+  {
+    "name": "zaikowokakuninshitemairimasu",
+    "trans": [
+      "句子 我去查一下库存"
+    ],
+    "notation": "在庫(ざいこ)を確認(かくにん)してまいります"
+  },
+  {
+    "name": "jikainonyuukahamiteidegozaimasu",
+    "trans": [
+      "句子 下次到货时间还没定"
+    ],
+    "notation": "次回(じかい)の入荷(にゅうか)は未定(みてい)でございます"
+  },
+  {
+    "name": "ohitorisamaittenkagiri",
+    "trans": [
+      "连语 每人限购一件"
+    ],
+    "notation": "お一人様一点限(ひとりさまいってんかぎ)り"
+  },
+  {
+    "name": "bakkuyaado",
+    "trans": [
+      "名 （店铺的）后仓；员工区"
+    ],
+    "notation": "バックヤード"
+  },
+  {
+    "name": "nouhin",
+    "trans": [
+      "名·他动3 （供货方）送货；交货"
+    ],
+    "notation": "納品(のうひん)"
+  },
+  {
+    "name": "kenpin",
+    "trans": [
+      "名·他动3 验货；核对到货"
+    ],
+    "notation": "検品(けんぴん)"
+  },
+  {
+    "name": "daisha",
+    "trans": [
+      "名 手推平板车"
+    ],
+    "notation": "台車(だいしゃ)"
+  },
+  {
+    "name": "shinadashi",
+    "trans": [
+      "名·他动3 （往货架上）上货；理货"
+    ],
+    "notation": "品出(しなだ)し"
+  },
+  {
+    "name": "maedashi",
+    "trans": [
+      "名·他动3 把商品往前排整齐"
+    ],
+    "notation": "前出(まえだ)し"
+  },
+  {
+    "name": "sakiiresakidashi",
+    "trans": [
+      "名 先进先出（旧货先卖）"
+    ],
+    "notation": "先入(さきい)れ先出(さきだ)し"
+  },
+  {
+    "name": "danbooruwotsubusu",
+    "trans": [
+      "连语 把纸箱拆开压平"
+    ],
+    "notation": "段(だん)ボールを潰(つぶ)す"
+  },
+  {
+    "name": "nefuda",
+    "trans": [
+      "名 价签"
+    ],
+    "notation": "値札(ねふだ)"
+  },
+  {
+    "name": "poppu",
+    "trans": [
+      "名 （手写的）商品宣传牌"
+    ],
+    "notation": "ポップ"
+  },
+  {
+    "name": "kigengire",
+    "trans": [
+      "名 过期"
+    ],
+    "notation": "期限切(きげんぎ)れ"
+  },
+  {
+    "name": "shouhikigen",
+    "trans": [
+      "名 （易坏食品的）食用期限"
+    ],
+    "notation": "消費期限(しょうひきげん)"
+  },
+  {
+    "name": "shoumikigen",
+    "trans": [
+      "名 最佳食用期限"
+    ],
+    "notation": "賞味期限(しょうみきげん)"
+  },
+  {
+    "name": "nebikishiiru",
+    "trans": [
+      "名 打折标签"
+    ],
+    "notation": "値引(ねび)きシール"
+  },
+  {
+    "name": "mikirihin",
+    "trans": [
+      "名 （快过期等的）清仓打折品"
+    ],
+    "notation": "見切(みき)り品(ひん)"
+  },
+  {
+    "name": "haiki",
+    "trans": [
+      "名·他动3 （过期商品）下架处理；报废"
+    ],
+    "notation": "廃棄(はいき)"
+  },
+  {
+    "name": "keppin",
+    "trans": [
+      "名·自动3 缺货"
+    ],
+    "notation": "欠品(けっぴん)"
+  },
+  {
+    "name": "hacchuu",
+    "trans": [
+      "名·他动3 （向供货方）订货"
+    ],
+    "notation": "発注(はっちゅう)"
+  },
+  {
+    "name": "tanaoroshi",
+    "trans": [
+      "名·他动3 盘点库存"
+    ],
+    "notation": "棚卸(たなおろ)し"
+  },
+  {
+    "name": "souzai",
+    "trans": [
+      "名 熟食；现成的菜"
+    ],
+    "notation": "惣菜(そうざい)"
+  },
+  {
+    "name": "seika",
+    "trans": [
+      "名 蔬菜水果"
+    ],
+    "notation": "青果(せいか)"
+  },
+  {
+    "name": "sakkaadai",
+    "trans": [
+      "名 （超市）装袋台"
+    ],
+    "notation": "サッカー台(だい)"
+  },
+  {
+    "name": "wookuin",
+    "trans": [
+      "名 （人能进去的）大冷库"
+    ],
+    "notation": "ウォークイン"
+  },
+  {
+    "name": "shikomi",
+    "trans": [
+      "名 （开店前的）备料"
+    ],
+    "notation": "仕込(しこ)み"
+  },
+  {
+    "name": "sengiri",
+    "trans": [
+      "名·他动3 切丝；切成的细丝"
+    ],
+    "notation": "千切(せんぎ)り"
+  },
+  {
+    "name": "kowake",
+    "trans": [
+      "名·他动3 分成小份"
+    ],
+    "notation": "小分(こわ)け"
+  },
+  {
+    "name": "manaita",
+    "trans": [
+      "名 菜板"
+    ],
+    "notation": "まな板(いた)"
+  },
+  {
+    "name": "moritsuke",
+    "trans": [
+      "名·他动3 装盘；摆盘"
+    ],
+    "notation": "盛(も)り付(つ)け"
+  },
+  {
+    "name": "oodaahairimasu",
+    "trans": [
+      "句子 来单子了（对后厨喊）"
+    ],
+    "notation": "オーダー入(はい)ります"
+  },
+  {
+    "name": "ichininmae",
+    "trans": [
+      "名 一人份；能独当一面"
+    ],
+    "notation": "一人前(いちにんまえ)"
+  },
+  {
+    "name": "agarimashita",
+    "trans": [
+      "句子 （菜）做好了"
+    ],
+    "notation": "上(あ)がりました"
+  },
+  {
+    "name": "furaiyaa",
+    "trans": [
+      "名 油炸机"
+    ],
+    "notation": "フライヤー"
+  },
+  {
+    "name": "ushirotoorimasu",
+    "trans": [
+      "句子 借过，我从后面过"
+    ],
+    "notation": "後(うし)ろ通(とお)ります"
+  },
+  {
+    "name": "araiba",
+    "trans": [
+      "名 洗碗区；洗碗的岗位"
+    ],
+    "notation": "洗(あら)い場(ば)"
+  },
+  {
+    "name": "shokusenki",
+    "trans": [
+      "名 洗碗机"
+    ],
+    "notation": "食洗機(しょくせんき)"
+  },
+  {
+    "name": "fukiage",
+    "trans": [
+      "名·他动3 擦干；擦亮"
+    ],
+    "notation": "拭(ふ)き上(あ)げ"
+  },
+  {
+    "name": "shokuchuudoku",
+    "trans": [
+      "名 食物中毒"
+    ],
+    "notation": "食中毒(しょくちゅうどく)"
+  },
+  {
+    "name": "hyouhakuzai",
+    "trans": [
+      "名 漂白剂"
+    ],
+    "notation": "漂白剤(ひょうはくざい)"
+  },
+  {
+    "name": "gurisutorappu",
+    "trans": [
+      "名 （厨房排水的）隔油池"
+    ],
+    "notation": "グリストラップ"
+  },
+  {
+    "name": "namagomi",
+    "trans": [
+      "名 厨余垃圾"
+    ],
+    "notation": "生(なま)ゴミ"
+  },
+  {
+    "name": "bunbetsu",
+    "trans": [
+      "名·他动3 （垃圾）分类"
+    ],
+    "notation": "分別(ぶんべつ)"
+  },
+  {
+    "name": "moppuwokakeru",
+    "trans": [
+      "连语 用拖把拖地"
+    ],
+    "notation": "モップをかける"
+  },
+  {
+    "name": "makanai",
+    "trans": [
+      "名 员工餐"
+    ],
+    "notation": "まかない"
+  },
+  {
+    "name": "katazuketoite",
+    "trans": [
+      "连语 把……收拾好"
+    ],
+    "notation": "片付(かたづ)けといて"
+  },
+  {
+    "name": "tegaaitara",
+    "trans": [
+      "连语 手头没事了的话；有空时"
+    ],
+    "notation": "手(て)が空(あ)いたら"
+  },
+  {
+    "name": "onegaishiteii",
+    "trans": [
+      "句子 能麻烦你吗？"
+    ],
+    "notation": "お願(ねが)いしていい"
+  },
+  {
+    "name": "rejinihairu",
+    "trans": [
+      "连语 去收银；站收银台"
+    ],
+    "notation": "レジに入(はい)る"
+  },
+  {
+    "name": "isogide",
+    "trans": [
+      "连语 赶快；加急"
+    ],
+    "notation": "急(いそ)ぎで"
+  },
+  {
+    "name": "atomawashi",
+    "trans": [
+      "名 往后放；以后再做"
+    ],
+    "notation": "後回(あとまわ)し"
+  },
+  {
+    "name": "tekitouni",
+    "trans": [
+      "副 看着办；随便"
+    ],
+    "notation": "適当(てきとう)に"
+  },
+  {
+    "name": "koewokakeru",
+    "trans": [
+      "连语 打声招呼；叫一声"
+    ],
+    "notation": "声(こえ)をかける"
+  },
+  {
+    "name": "hourensou",
+    "trans": [
+      "名 报告、联络、商量"
+    ],
+    "notation": "報連相(ほうれんそう)"
+  },
+  {
+    "name": "motonimodosu",
+    "trans": [
+      "连语 放回原处；恢复原样"
+    ],
+    "notation": "元(もと)に戻(もど)す"
+  },
+  {
+    "name": "foroo",
+    "trans": [
+      "名·他动3 帮忙补救；照应"
+    ],
+    "notation": "フォロー"
+  },
+  {
+    "name": "misewomawasu",
+    "trans": [
+      "连语 让店里正常运转"
+    ],
+    "notation": "店(みせ)を回(まわ)す"
+  },
+  {
+    "name": "makaseru",
+    "trans": [
+      "他动2 交给（某人）做"
+    ],
+    "notation": "任(まか)せる"
+  },
+  {
+    "name": "tasukaru",
+    "trans": [
+      "自动1 帮了大忙；得救"
+    ],
+    "notation": "助(たす)かる"
+  },
+  {
+    "name": "shouchishimashita",
+    "trans": [
+      "句子 知道了；明白了（对店长、客人）"
+    ],
+    "notation": "承知(しょうち)しました"
+  },
+  {
+    "name": "koredeatteimasuka",
+    "trans": [
+      "句子 这样对吗？"
+    ],
+    "notation": "これで合(あ)っていますか"
+  },
+  {
+    "name": "mousukoshiyukkurionegaishimasu",
+    "trans": [
+      "句子 请再说慢一点"
+    ],
+    "notation": "もう少(すこ)しゆっくりお願(ねが)いします"
+  },
+  {
+    "name": "tsugihananiwoshimashouka",
+    "trans": [
+      "句子 接下来做什么？"
+    ],
+    "notation": "次(つぎ)は何(なに)をしましょうか"
+  },
+  {
+    "name": "hikitsugi",
+    "trans": [
+      "名 交接（工作）"
+    ],
+    "notation": "引(ひ)き継(つ)ぎ"
+  },
+  {
+    "name": "shifuto",
+    "trans": [
+      "名 排班；班次"
+    ],
+    "notation": "シフト"
+  },
+  {
+    "name": "shifutokibou",
+    "trans": [
+      "名 （交给店里的）排班申请"
+    ],
+    "notation": "シフト希望(きぼう)"
+  },
+  {
+    "name": "shifutowokumu",
+    "trans": [
+      "连语 排班；做排班表"
+    ],
+    "notation": "シフトを組(く)む"
+  },
+  {
+    "name": "hayaban",
+    "trans": [
+      "名 早班"
+    ],
+    "notation": "早番(はやばん)"
+  },
+  {
+    "name": "osoban",
+    "trans": [
+      "名 晚班"
+    ],
+    "notation": "遅番(おそばん)"
+  },
+  {
+    "name": "yakin",
+    "trans": [
+      "名·自动3 夜班"
+    ],
+    "notation": "夜勤(やきん)"
+  },
+  {
+    "name": "kiboukyuu",
+    "trans": [
+      "名 （排班前申请的）希望休息日"
+    ],
+    "notation": "希望休(きぼうきゅう)"
+  },
+  {
+    "name": "ashitahaireru",
+    "trans": [
+      "句子 明天能来上班吗？"
+    ],
+    "notation": "明日入(あしたはい)れる"
+  },
+  {
+    "name": "sonohihatsugougawaruidesu",
+    "trans": [
+      "句子 那天我不方便"
+    ],
+    "notation": "その日(ひ)は都合(つごう)が悪(わる)いです"
+  },
+  {
+    "name": "kawarinidemasu",
+    "trans": [
+      "句子 我替（他）上班"
+    ],
+    "notation": "代(か)わりに出(で)ます"
+  },
+  {
+    "name": "shifutowokawattemoraemasenka",
+    "trans": [
+      "句子 能替我上个班吗？"
+    ],
+    "notation": "シフトを代(か)わってもらえませんか"
+  },
+  {
+    "name": "shifutowoherashiteitadakemasuka",
+    "trans": [
+      "句子 能帮我少排点班吗？"
+    ],
+    "notation": "シフトを減(へ)らしていただけますか"
+  },
+  {
+    "name": "yasumaseteitadakemasuka",
+    "trans": [
+      "句子 能让我请个假吗？"
+    ],
+    "notation": "休(やす)ませていただけますか"
+  },
+  {
+    "name": "soutai",
+    "trans": [
+      "名·自动3 早退；提前下班"
+    ],
+    "notation": "早退(そうたい)"
+  },
+  {
+    "name": "okuresoudesu",
+    "trans": [
+      "句子 可能要迟到"
+    ],
+    "notation": "遅(おく)れそうです"
+  },
+  {
+    "name": "mudankekkin",
+    "trans": [
+      "名·自动3 旷工；没打招呼就不来"
+    ],
+    "notation": "無断欠勤(むだんけっきん)"
+  },
+  {
+    "name": "yuukyuu",
+    "trans": [
+      "名 带薪休假"
+    ],
+    "notation": "有休(ゆうきゅう)"
+  },
+  {
+    "name": "ichijikikoku",
+    "trans": [
+      "名·自动3 临时回国"
+    ],
+    "notation": "一時帰国(いちじきこく)"
+  },
+  {
+    "name": "hitodebusoku",
+    "trans": [
+      "名 人手不足"
+    ],
+    "notation": "人手不足(ひとでぶそく)"
+  },
+  {
+    "name": "renkin",
+    "trans": [
+      "名·自动3 连续上班（好几天）"
+    ],
+    "notation": "連勤(れんきん)"
+  },
+  {
+    "name": "wan'ope",
+    "trans": [
+      "名 一个人看店；一个人干所有活"
+    ],
+    "notation": "ワンオペ"
+  },
+  {
+    "name": "kakemochi",
+    "trans": [
+      "名·他动3 同时打几份工；身兼数职"
+    ],
+    "notation": "掛(か)け持(も)ち"
+  },
+  {
+    "name": "mouagatteiiyo",
+    "trans": [
+      "句子 可以下班了"
+    ],
+    "notation": "もう上(あ)がっていいよ"
+  },
+  {
+    "name": "kyuuryoubi",
+    "trans": [
+      "名 发工资的日子"
+    ],
+    "notation": "給料日(きゅうりょうび)"
+  },
+  {
+    "name": "shimebi",
+    "trans": [
+      "名 （工资的）截止计算日"
+    ],
+    "notation": "締(し)め日(び)"
+  },
+  {
+    "name": "kyuuyomeisai",
+    "trans": [
+      "名 工资条"
+    ],
+    "notation": "給与明細(きゅうよめいさい)"
+  },
+  {
+    "name": "shin'yateate",
+    "trans": [
+      "名 夜班补贴"
+    ],
+    "notation": "深夜手当(しんやてあて)"
+  },
+  {
+    "name": "zangyoudai",
+    "trans": [
+      "名 加班费"
+    ],
+    "notation": "残業代(ざんぎょうだい)"
+  },
+  {
+    "name": "tedori",
+    "trans": [
+      "名 到手工资"
+    ],
+    "notation": "手取(てど)り"
+  },
+  {
+    "name": "koujo",
+    "trans": [
+      "名·他动3 扣除"
+    ],
+    "notation": "控除(こうじょ)"
+  },
+  {
+    "name": "gensenchoushuuhyou",
+    "trans": [
+      "名 工资和扣税证明"
+    ],
+    "notation": "源泉徴収票(げんせんちょうしゅうひょう)"
+  },
+  {
+    "name": "saiteichingin",
+    "trans": [
+      "名 最低工资"
+    ],
+    "notation": "最低賃金(さいていちんぎん)"
+  },
+  {
+    "name": "kyuuryounokeisangachigauyounanodesuga",
+    "trans": [
+      "句子 工资好像算得不对"
+    ],
+    "notation": "給料(きゅうりょう)の計算(けいさん)が違(ちが)うようなのですが"
+  },
+  {
+    "name": "roudoukijunkantokusho",
+    "trans": [
+      "名 劳动基准监督署"
+    ],
+    "notation": "労働基準監督署(ろうどうきじゅんかんとくしょ)"
+  },
+  {
+    "name": "moushiwakegozaimasen",
+    "trans": [
+      "句子 非常抱歉"
+    ],
+    "notation": "申(もう)し訳(わけ)ございません"
+  },
+  {
+    "name": "shitsureiitashimashita",
+    "trans": [
+      "句子 对不起，失礼了"
+    ],
+    "notation": "失礼(しつれい)いたしました"
+  },
+  {
+    "name": "sugunikakunin'itashimasu",
+    "trans": [
+      "句子 我马上确认"
+    ],
+    "notation": "すぐに確認(かくにん)いたします"
+  },
+  {
+    "name": "kochiranotechigaidegozaimasu",
+    "trans": [
+      "句子 是我们弄错了"
+    ],
+    "notation": "こちらの手違(てちが)いでございます"
+  },
+  {
+    "name": "ossharutooridegozaimasu",
+    "trans": [
+      "句子 您说得对"
+    ],
+    "notation": "おっしゃる通(とお)りでございます"
+  },
+  {
+    "name": "gomeiwakuwookakeshimashita",
+    "trans": [
+      "句子 给您添麻烦了"
+    ],
+    "notation": "ご迷惑(めいわく)をおかけしました"
+  },
+  {
+    "name": "suguniotorikaeitashimasu",
+    "trans": [
+      "句子 马上给您换"
+    ],
+    "notation": "すぐにお取(と)り替(か)えいたします"
+  },
+  {
+    "name": "tsukurinaoshitemairimasu",
+    "trans": [
+      "句子 我去重新做"
+    ],
+    "notation": "作(つく)り直(なお)してまいります"
+  },
+  {
+    "name": "henkin'itashimasu",
+    "trans": [
+      "句子 我们给您退款"
+    ],
+    "notation": "返金(へんきん)いたします"
+  },
+  {
+    "name": "reshiitowoomochidesuka",
+    "trans": [
+      "句子 您带小票了吗？"
+    ],
+    "notation": "レシートをお持(も)ちですか"
+  },
+  {
+    "name": "itashikanemasu",
+    "trans": [
+      "句子 （很抱歉）没办法做到"
+    ],
+    "notation": "いたしかねます"
+  },
+  {
+    "name": "goenryokudasai",
+    "trans": [
+      "句子 请不要……"
+    ],
+    "notation": "ご遠慮(えんりょ)ください"
+  },
+  {
+    "name": "hokanookyakusamanogomeiwakuninarimasu",
+    "trans": [
+      "句子 会影响其他客人"
+    ],
+    "notation": "ほかのお客様(きゃくさま)のご迷惑(めいわく)になります"
+  },
+  {
+    "name": "kuwashiimononikawarimasu",
+    "trans": [
+      "句子 我请熟悉的人来（接待）"
+    ],
+    "notation": "詳(くわ)しい者(もの)に代(か)わります"
+  },
+  {
+    "name": "tenchouwoyondemairimasu",
+    "trans": [
+      "句子 我去叫店长来"
+    ],
+    "notation": "店長(てんちょう)を呼(よ)んでまいります"
+  },
+  {
+    "name": "kureemu",
+    "trans": [
+      "名 投诉"
+    ],
+    "notation": "クレーム"
+  },
+  {
+    "name": "kasuhara",
+    "trans": [
+      "名 顾客骚扰（店员）"
+    ],
+    "notation": "カスハラ"
+  },
+  {
+    "name": "oodaamisu",
+    "trans": [
+      "名 点单出错；下错单"
+    ],
+    "notation": "オーダーミス"
+  },
+  {
+    "name": "ibutsukonnyuu",
+    "trans": [
+      "名 （食品里）混进异物"
+    ],
+    "notation": "異物混入(いぶつこんにゅう)"
+  },
+  {
+    "name": "irewasure",
+    "trans": [
+      "名 忘了放进去"
+    ],
+    "notation": "入(い)れ忘(わす)れ"
+  },
+  {
+    "name": "isan",
+    "trans": [
+      "名 账款不符（现金和记录对不上）"
+    ],
+    "notation": "違算(いさん)"
+  },
+  {
+    "name": "osarawowatteshimaimashita",
+    "trans": [
+      "句子 我把盘子打碎了"
+    ],
+    "notation": "お皿(さら)を割(わ)ってしまいました"
+  },
+  {
+    "name": "okegahagozaimasenka",
+    "trans": [
+      "句子 您没受伤吧？"
+    ],
+    "notation": "お怪我(けが)はございませんか"
+  },
+  {
+    "name": "yakedo",
+    "trans": [
+      "名·自动3 烫伤；烧伤"
+    ],
+    "notation": "火傷(やけど)"
+  },
+  {
+    "name": "igokiwotsukemasu",
+    "trans": [
+      "句子 以后我会注意"
+    ],
+    "notation": "以後気(いごき)をつけます"
+  },
+  {
+    "name": "manbiki",
+    "trans": [
+      "名·他动3 在店里偷东西"
+    ],
+    "notation": "万引(まんび)き"
+  },
+  {
+    "name": "keisatsuwoyondekudasai",
+    "trans": [
+      "句子 请叫警察"
+    ],
+    "notation": "警察(けいさつ)を呼(よ)んでください"
+  },
+  {
+    "name": "kyuukyuushawoyobimasu",
+    "trans": [
+      "句子 我叫救护车"
+    ],
+    "notation": "救急車(きゅうきゅうしゃ)を呼(よ)びます"
+  },
+  {
+    "name": "ochitsuitekoudoushitekudasai",
+    "trans": [
+      "句子 请冷静行动"
+    ],
+    "notation": "落(お)ち着(つ)いて行動(こうどう)してください"
+  },
+  {
+    "name": "hijouguchi",
+    "trans": [
+      "名 紧急出口"
+    ],
+    "notation": "非常口(ひじょうぐち)"
+  },
+  {
+    "name": "ohanashishitaikotogaarunodesuga",
+    "trans": [
+      "句子 我有事想跟您谈谈"
+    ],
+    "notation": "お話(はな)ししたいことがあるのですが"
+  },
+  {
+    "name": "yamesaseteitadakitainodesuga",
+    "trans": [
+      "句子 我想辞职"
+    ],
+    "notation": "辞(や)めさせていただきたいのですが"
+  },
+  {
+    "name": "raigetsuippaide",
+    "trans": [
+      "连语 做到下个月底"
+    ],
+    "notation": "来月(らいげつ)いっぱいで"
+  },
+  {
+    "name": "gakugyounisennensuru",
+    "trans": [
+      "连语 专心学习"
+    ],
+    "notation": "学業(がくぎょう)に専念(せんねん)する"
+  },
+  {
+    "name": "taishokutodoke",
+    "trans": [
+      "名 辞职书"
+    ],
+    "notation": "退職届(たいしょくとどけ)"
+  },
+  {
+    "name": "seifukuwookaeshishimasu",
+    "trans": [
+      "句子 我来还制服"
+    ],
+    "notation": "制服(せいふく)をお返(かえ)しします"
+  },
+  {
+    "name": "osewaninarimashita",
+    "trans": [
+      "寒暄 承蒙关照了（告别时）"
+    ],
+    "notation": "お世話(せわ)になりました"
+  },
+  {
+    "name": "kashiori",
+    "trans": [
+      "名 （送人的）盒装点心"
+    ],
+    "notation": "菓子折(かしお)り"
+  },
+  {
+    "name": "bakkureru",
+    "trans": [
+      "自动2 （不打招呼）就不干了；溜走"
+    ],
+    "notation": "ばっくれる"
+  }
+]
