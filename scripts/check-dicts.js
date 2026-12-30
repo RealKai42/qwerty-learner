@@ -9,6 +9,8 @@ const {
   KO_LIBRARY,
   FR_LIBRARY,
   ES_LIBRARY,
+  IT_LIBRARY,
+  PT_LIBRARY,
   ID_LIBRARY,
   JA_LIBRARY,
   KK_LIBRARY,
@@ -25,6 +27,8 @@ const {
   listKoreanDictionaries,
   listFrenchDictionaries,
   listSpanishDictionaries,
+  listItalianDictionaries,
+  listPortugueseDictionaries,
   listIndonesianDictionaries,
   listJapaneseDictionaries,
   listKazakhDictionaries,
@@ -534,6 +538,8 @@ checkTranslations(DE_LIBRARY, definitionsOf(listGermanDictionaries(), trimmedNam
 checkTranslations(KO_LIBRARY, definitionsOf(listKoreanDictionaries(), trimmedName))
 checkTranslations(FR_LIBRARY, definitionsOf(listFrenchDictionaries(), trimmedName))
 checkTranslations(ES_LIBRARY, definitionsOf(listSpanishDictionaries(), trimmedName))
+checkTranslations(IT_LIBRARY, definitionsOf(listItalianDictionaries(), trimmedName))
+checkTranslations(PT_LIBRARY, definitionsOf(listPortugueseDictionaries(), trimmedName))
 checkTranslations(ID_LIBRARY, definitionsOf(listIndonesianDictionaries(), trimmedName))
 checkTranslations(KK_LIBRARY, definitionsOf(listKazakhDictionaries(), trimmedName))
 
@@ -603,18 +609,25 @@ listKoreanDictionaries().forEach(({ url }) =>
 )
 checkSimpleLibrary(KO_LIBRARY, koWordKeys, 'Korean', definitionsOf(listKoreanDictionaries(), trimmedName))
 
-// In French and Spanish the article of a noun changes in a sentence, as in toForm.
-const EXAMPLE_ARTICLES = { [FR_LIBRARY]: /^(?:(?:le|la|les) |l')/, [ES_LIBRARY]: /^(?:el|la|los|las) / }
+// In French, Spanish, Italian and Portuguese the article of a noun changes in a sentence, as in toForm.
+const EXAMPLE_ARTICLES = {
+  [FR_LIBRARY]: /^(?:(?:le|la|les) |l')/,
+  [ES_LIBRARY]: /^(?:el|la|los|las) /,
+  [IT_LIBRARY]: /^(?:(?:il|lo|la|i|gli|le) |l')/,
+  [PT_LIBRARY]: /^(?:o|a|os|as) /,
+}
 ;[
   [FR_LIBRARY, listFrenchDictionaries(), 'French'],
   [ES_LIBRARY, listSpanishDictionaries(), 'Spanish'],
+  [IT_LIBRARY, listItalianDictionaries(), 'Italian'],
+  [PT_LIBRARY, listPortugueseDictionaries(), 'Portuguese'],
 ].forEach(([relativePath, dictionaries, label]) => {
   const definitions = definitionsOf(dictionaries, trimmedName)
   checkSimpleLibrary(relativePath, new Set(definitions.keys()), label, definitions)
 })
 
-// All Korean, French and Spanish sentences, and the German ones with a `form`, show their word apart, and leave it out in dictation.
-;[DE_LIBRARY, KO_LIBRARY, FR_LIBRARY, ES_LIBRARY].forEach((relativePath) =>
+// All Korean, French, Spanish, Italian, Portuguese and Indonesian sentences, and the German ones with a `form`, show their word apart, and leave it out in dictation.
+;[DE_LIBRARY, KO_LIBRARY, FR_LIBRARY, ES_LIBRARY, IT_LIBRARY, PT_LIBRARY, ID_LIBRARY].forEach((relativePath) =>
   Object.entries(readJson(relativePath)).forEach(([key, entry]) =>
     [entry, ...(entry.other ?? [])].forEach(({ text, form, krdict }) => {
       const position = `the example of ${key} in ${relativePath}`
@@ -634,7 +647,7 @@ listIndonesianDictionaries().forEach(({ url }) =>
     if (typeof name === 'string' && name.trim()) idWordKeys.add(name.trim())
   }),
 )
-checkSimpleLibrary(ID_LIBRARY, idWordKeys, 'Indonesian')
+checkSimpleLibrary(ID_LIBRARY, idWordKeys, 'Indonesian', definitionsOf(listIndonesianDictionaries(), trimmedName))
 
 const kkWordKeys = new Set()
 listKazakhDictionaries().forEach(({ url }) =>

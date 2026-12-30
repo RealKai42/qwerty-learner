@@ -1,0 +1,4094 @@
+[
+  {
+    "name": "divisi",
+    "trans": [
+      "名. 部门（公司里较大的一块）"
+    ]
+  },
+  {
+    "name": "bagian keuangan",
+    "trans": [
+      "名. 财务部"
+    ]
+  },
+  {
+    "name": "bagian umum",
+    "trans": [
+      "名. 总务部，行政部"
+    ]
+  },
+  {
+    "name": "bagian pembelian",
+    "trans": [
+      "名. 采购部"
+    ]
+  },
+  {
+    "name": "staf",
+    "trans": [
+      "名. 职员，工作人员"
+    ]
+  },
+  {
+    "name": "jabatan",
+    "trans": [
+      "名. 职位，职务"
+    ]
+  },
+  {
+    "name": "direktur",
+    "trans": [
+      "名. 总监，公司负责人；（登记的）董事"
+    ]
+  },
+  {
+    "name": "direktur utama",
+    "trans": [
+      "名. 总经理，总裁（公司一把手，常缩写成 Dirut）"
+    ]
+  },
+  {
+    "name": "wakil direktur",
+    "trans": [
+      "名. 副总"
+    ]
+  },
+  {
+    "name": "kepala cabang",
+    "trans": [
+      "名. 分公司经理，分行行长"
+    ]
+  },
+  {
+    "name": "asisten",
+    "trans": [
+      "名. 助理"
+    ]
+  },
+  {
+    "name": "staf administrasi",
+    "trans": [
+      "名. 行政文员"
+    ]
+  },
+  {
+    "name": "rekan kerja",
+    "trans": [
+      "名. 同事"
+    ]
+  },
+  {
+    "name": "supervisor",
+    "trans": [
+      "名. 主管（部门经理之下的一级）"
+    ]
+  },
+  {
+    "name": "owner",
+    "trans": [
+      "名. 老板，业主（口语）"
+    ]
+  },
+  {
+    "name": "penerjemah lisan",
+    "trans": [
+      "名. 口译员"
+    ]
+  },
+  {
+    "name": "kantor pusat",
+    "trans": [
+      "名. 总部，总公司"
+    ]
+  },
+  {
+    "name": "kantor perwakilan",
+    "trans": [
+      "名. 代表处，办事处"
+    ]
+  },
+  {
+    "name": "jam kerja",
+    "trans": [
+      "名. 工作时间"
+    ]
+  },
+  {
+    "name": "masuk kantor",
+    "trans": [
+      "动. 上班，到岗"
+    ]
+  },
+  {
+    "name": "pulang kerja",
+    "trans": [
+      "动. 下班"
+    ]
+  },
+  {
+    "name": "ruang kerja",
+    "trans": [
+      "名. 办公室（一间）"
+    ]
+  },
+  {
+    "name": "meja kerja",
+    "trans": [
+      "名. 办公桌，工位"
+    ]
+  },
+  {
+    "name": "pantri",
+    "trans": [
+      "名. 茶水间"
+    ]
+  },
+  {
+    "name": "OB",
+    "trans": [
+      "名. 办公室勤杂员（office boy 的缩写，负责倒茶、打扫）"
+    ]
+  },
+  {
+    "name": "alat tulis kantor",
+    "trans": [
+      "名. 办公文具（常缩写成 ATK）"
+    ]
+  },
+  {
+    "name": "kertas HVS",
+    "trans": [
+      "名. 复印纸，打印纸"
+    ]
+  },
+  {
+    "name": "stapler",
+    "trans": [
+      "名. 订书机"
+    ]
+  },
+  {
+    "name": "isi stapler",
+    "trans": [
+      "名. 订书钉"
+    ]
+  },
+  {
+    "name": "klip kertas",
+    "trans": [
+      "名. 回形针"
+    ]
+  },
+  {
+    "name": "map plastik",
+    "trans": [
+      "名. 塑料文件夹"
+    ]
+  },
+  {
+    "name": "ordner",
+    "trans": [
+      "名. 硬皮档案夹（带金属扣，立着放）"
+    ]
+  },
+  {
+    "name": "amplop cokelat",
+    "trans": [
+      "名. 牛皮纸信封"
+    ]
+  },
+  {
+    "name": "kalkulator",
+    "trans": [
+      "名. 计算器"
+    ]
+  },
+  {
+    "name": "printer",
+    "trans": [
+      "名. 打印机"
+    ]
+  },
+  {
+    "name": "nge-print",
+    "trans": [
+      "动. 打印（口语）"
+    ]
+  },
+  {
+    "name": "tinta",
+    "trans": [
+      "名. 墨水"
+    ]
+  },
+  {
+    "name": "toner",
+    "trans": [
+      "名. 碳粉，硒鼓"
+    ]
+  },
+  {
+    "name": "hitam putih",
+    "trans": [
+      "形. 黑白的"
+    ]
+  },
+  {
+    "name": "dua sisi",
+    "trans": [
+      "形. 双面的（也说 bolak-balik）"
+    ]
+  },
+  {
+    "name": "memfotokopi",
+    "trans": [
+      "动. 复印"
+    ]
+  },
+  {
+    "name": "memindai",
+    "trans": [
+      "动. 扫描（口语说 scan）"
+    ]
+  },
+  {
+    "name": "hasil pindai",
+    "trans": [
+      "名. 扫描件"
+    ]
+  },
+  {
+    "name": "menjilid",
+    "trans": [
+      "动. 装订成册"
+    ]
+  },
+  {
+    "name": "mesin penghancur kertas",
+    "trans": [
+      "名. 碎纸机"
+    ]
+  },
+  {
+    "name": "proyektor",
+    "trans": [
+      "名. 投影仪"
+    ]
+  },
+  {
+    "name": "stempel",
+    "trans": [
+      "名. 图章，公章"
+    ]
+  },
+  {
+    "name": "arsip",
+    "trans": [
+      "名. 存档，档案"
+    ]
+  },
+  {
+    "name": "mengarsipkan",
+    "trans": [
+      "动. 归档"
+    ]
+  },
+  {
+    "name": "surat masuk",
+    "trans": [
+      "名. 来文，收到的信函"
+    ]
+  },
+  {
+    "name": "surat keluar",
+    "trans": [
+      "名. 发文，寄出的信函"
+    ]
+  },
+  {
+    "name": "folder",
+    "trans": [
+      "名. 文件夹（电脑里的）"
+    ]
+  },
+  {
+    "name": "file",
+    "trans": [
+      "名. 电子文件"
+    ]
+  },
+  {
+    "name": "tautan",
+    "trans": [
+      "名. 链接（口语说 link）"
+    ]
+  },
+  {
+    "name": "flashdisk",
+    "trans": [
+      "名. U盘"
+    ]
+  },
+  {
+    "name": "soft copy",
+    "trans": [
+      "名. 电子版"
+    ]
+  },
+  {
+    "name": "hard copy",
+    "trans": [
+      "名. 纸质版"
+    ]
+  },
+  {
+    "name": "grup kerja",
+    "trans": [
+      "名. 工作群"
+    ]
+  },
+  {
+    "name": "disposisi",
+    "trans": [
+      "名. 领导批示（写在来文上，指定谁去办）"
+    ]
+  },
+  {
+    "name": "persetujuan",
+    "trans": [
+      "名. 批准，同意"
+    ]
+  },
+  {
+    "name": "menyetujui",
+    "trans": [
+      "动. 批准，同意（某事）"
+    ]
+  },
+  {
+    "name": "minta petunjuk",
+    "trans": [
+      "短语. 请示，请求指示"
+    ]
+  },
+  {
+    "name": "tembusan",
+    "trans": [
+      "名. 抄送（件），副本抄送"
+    ]
+  },
+  {
+    "name": "lampiran",
+    "trans": [
+      "名. 附件"
+    ]
+  },
+  {
+    "name": "melampirkan",
+    "trans": [
+      "动. 附上（文件）"
+    ]
+  },
+  {
+    "name": "batas waktu",
+    "trans": [
+      "名. 截止时间，期限"
+    ]
+  },
+  {
+    "name": "prioritas",
+    "trans": [
+      "名. 优先事项"
+    ]
+  },
+  {
+    "name": "memprioritaskan",
+    "trans": [
+      "动. 优先处理"
+    ]
+  },
+  {
+    "name": "menugaskan",
+    "trans": [
+      "动. 指派（某人做事）"
+    ]
+  },
+  {
+    "name": "mendelegasikan",
+    "trans": [
+      "动. 把工作交给下属"
+    ]
+  },
+  {
+    "name": "perjalanan dinas",
+    "trans": [
+      "名. 出差（名词）"
+    ]
+  },
+  {
+    "name": "dinas luar",
+    "trans": [
+      "动. 外出办公，出外勤"
+    ]
+  },
+  {
+    "name": "surat tugas",
+    "trans": [
+      "名. 派遣函，出差任务书"
+    ]
+  },
+  {
+    "name": "uang saku",
+    "trans": [
+      "名. 出差补贴，零用钱"
+    ]
+  },
+  {
+    "name": "penggantian biaya",
+    "trans": [
+      "名. 费用报销（口语说 reimburse）"
+    ]
+  },
+  {
+    "name": "merangkap",
+    "trans": [
+      "动. 兼任"
+    ]
+  },
+  {
+    "name": "mutasi",
+    "trans": [
+      "名. 调岗，人员调动"
+    ]
+  },
+  {
+    "name": "wewenang",
+    "trans": [
+      "名. 权限，职权"
+    ]
+  },
+  {
+    "name": "berwenang",
+    "trans": [
+      "动. 有权（做某事）"
+    ]
+  },
+  {
+    "name": "tugas pokok",
+    "trans": [
+      "名. 主要职责"
+    ]
+  },
+  {
+    "name": "dokumen asli",
+    "trans": [
+      "名. 原件"
+    ]
+  },
+  {
+    "name": "akses",
+    "trans": [
+      "名. 访问权限；使用权"
+    ]
+  },
+  {
+    "name": "kabar terbaru",
+    "trans": [
+      "名. 最新消息，最新情况"
+    ]
+  },
+  {
+    "name": "update",
+    "trans": [
+      "名. 最新进展（办公室口语）"
+    ]
+  },
+  {
+    "name": "follow up",
+    "trans": [
+      "动. 跟进（办公室口语里直接用英语）"
+    ]
+  },
+  {
+    "name": "urgent",
+    "trans": [
+      "形. 紧急的（办公室口语）"
+    ]
+  },
+  {
+    "name": "budget",
+    "trans": [
+      "名. 预算（办公室口语，正式说 anggaran）"
+    ]
+  },
+  {
+    "name": "approval",
+    "trans": [
+      "名. 批准，签批（办公室口语）"
+    ]
+  },
+  {
+    "name": "reschedule",
+    "trans": [
+      "动. 改时间（办公室口语）"
+    ]
+  },
+  {
+    "name": "cancel",
+    "trans": [
+      "动. 取消（办公室口语）"
+    ]
+  },
+  {
+    "name": "briefing",
+    "trans": [
+      "名. 简短说明会，碰头会"
+    ]
+  },
+  {
+    "name": "sudah saya kirim",
+    "trans": [
+      "短语. 我已经发了"
+    ]
+  },
+  {
+    "name": "sedang saya kerjakan",
+    "trans": [
+      "短语. 我正在做"
+    ]
+  },
+  {
+    "name": "bisa dibantu",
+    "trans": [
+      "短语. （请人或问人时）能帮个忙吗；需要帮忙吗"
+    ]
+  },
+  {
+    "name": "agenda",
+    "trans": [
+      "名. 议程；日程安排"
+    ]
+  },
+  {
+    "name": "susunan acara",
+    "trans": [
+      "名. 活动流程，程序单"
+    ]
+  },
+  {
+    "name": "ruang rapat",
+    "trans": [
+      "名. 会议室"
+    ]
+  },
+  {
+    "name": "peserta rapat",
+    "trans": [
+      "名. 与会人员"
+    ]
+  },
+  {
+    "name": "rapat mingguan",
+    "trans": [
+      "名. 周会"
+    ]
+  },
+  {
+    "name": "rapat mendadak",
+    "trans": [
+      "名. 临时召开的会"
+    ]
+  },
+  {
+    "name": "rapat daring",
+    "trans": [
+      "名. 线上会议"
+    ]
+  },
+  {
+    "name": "berbagi layar",
+    "trans": [
+      "动. 共享屏幕"
+    ]
+  },
+  {
+    "name": "suaranya putus-putus",
+    "trans": [
+      "短语. 声音断断续续"
+    ]
+  },
+  {
+    "name": "mikrofon",
+    "trans": [
+      "名. 麦克风"
+    ]
+  },
+  {
+    "name": "berhalangan hadir",
+    "trans": [
+      "动. 因故不能出席"
+    ]
+  },
+  {
+    "name": "kuorum",
+    "trans": [
+      "名. 法定人数"
+    ]
+  },
+  {
+    "name": "memimpin rapat",
+    "trans": [
+      "动. 主持会议"
+    ]
+  },
+  {
+    "name": "moderator",
+    "trans": [
+      "名. （讨论的）主持人"
+    ]
+  },
+  {
+    "name": "kita mulai saja",
+    "trans": [
+      "短语. 我们开始吧（开会时说）"
+    ]
+  },
+  {
+    "name": "Bapak dan Ibu sekalian",
+    "trans": [
+      "短语. 各位先生女士（发言时称呼大家）"
+    ]
+  },
+  {
+    "name": "langsung saja",
+    "trans": [
+      "短语. 直接进入正题"
+    ]
+  },
+  {
+    "name": "notulen",
+    "trans": [
+      "名. 会议纪要（标准写法 notula）"
+    ]
+  },
+  {
+    "name": "notulis",
+    "trans": [
+      "名. 会议记录员"
+    ]
+  },
+  {
+    "name": "poin",
+    "trans": [
+      "名. 要点，（议程中的）一点"
+    ]
+  },
+  {
+    "name": "pembahasan",
+    "trans": [
+      "名. 讨论（名词），商议"
+    ]
+  },
+  {
+    "name": "menyela",
+    "trans": [
+      "动. 插话，打断"
+    ]
+  },
+  {
+    "name": "izin menambahkan",
+    "trans": [
+      "短语. 我补充一点（发言时的客气话）"
+    ]
+  },
+  {
+    "name": "usulan",
+    "trans": [
+      "名. 提议，建议方案"
+    ]
+  },
+  {
+    "name": "mengusulkan",
+    "trans": [
+      "动. 提议"
+    ]
+  },
+  {
+    "name": "sependapat",
+    "trans": [
+      "形. 意见相同的"
+    ]
+  },
+  {
+    "name": "tidak sependapat",
+    "trans": [
+      "短语. 看法不同，不赞同"
+    ]
+  },
+  {
+    "name": "secara prinsip",
+    "trans": [
+      "短语. 原则上"
+    ]
+  },
+  {
+    "name": "dengan catatan",
+    "trans": [
+      "短语. 但有个条件，附带条件地"
+    ]
+  },
+  {
+    "name": "di sisi lain",
+    "trans": [
+      "短语. 另一方面"
+    ]
+  },
+  {
+    "name": "dari sisi kami",
+    "trans": [
+      "短语. 从我们这边来看"
+    ]
+  },
+  {
+    "name": "menurut hemat saya",
+    "trans": [
+      "短语. 依我之见（正式、客气）"
+    ]
+  },
+  {
+    "name": "mempertimbangkan",
+    "trans": [
+      "动. 考虑，斟酌"
+    ]
+  },
+  {
+    "name": "pertimbangan",
+    "trans": [
+      "名. 考虑因素，斟酌"
+    ]
+  },
+  {
+    "name": "keluar dari topik",
+    "trans": [
+      "短语. 跑题"
+    ]
+  },
+  {
+    "name": "kembali ke topik",
+    "trans": [
+      "短语. 回到正题"
+    ]
+  },
+  {
+    "name": "pemungutan suara",
+    "trans": [
+      "名. 投票表决"
+    ]
+  },
+  {
+    "name": "suara terbanyak",
+    "trans": [
+      "名. 多数票"
+    ]
+  },
+  {
+    "name": "abstain",
+    "trans": [
+      "动. 弃权"
+    ]
+  },
+  {
+    "name": "mufakat",
+    "trans": [
+      "名. （商量后的）一致意见"
+    ]
+  },
+  {
+    "name": "musyawarah",
+    "trans": [
+      "名. 协商，共同商议（印尼人看重的议事方式）"
+    ]
+  },
+  {
+    "name": "menyimpulkan",
+    "trans": [
+      "动. 总结，得出结论"
+    ]
+  },
+  {
+    "name": "kesimpulan",
+    "trans": [
+      "名. 结论"
+    ]
+  },
+  {
+    "name": "merangkum",
+    "trans": [
+      "动. 概括，归纳要点"
+    ]
+  },
+  {
+    "name": "ringkasan",
+    "trans": [
+      "名. 摘要，概要"
+    ]
+  },
+  {
+    "name": "tindak lanjut",
+    "trans": [
+      "名. 后续行动，跟进"
+    ]
+  },
+  {
+    "name": "menjadwalkan",
+    "trans": [
+      "动. 安排时间"
+    ]
+  },
+  {
+    "name": "dijadwalkan ulang",
+    "trans": [
+      "动. 被改期"
+    ]
+  },
+  {
+    "name": "dibahas lain kali",
+    "trans": [
+      "短语. 下次再议"
+    ]
+  },
+  {
+    "name": "belum bisa diputuskan",
+    "trans": [
+      "短语. 现在还定不下来"
+    ]
+  },
+  {
+    "name": "rapat berikutnya",
+    "trans": [
+      "名. 下次会议"
+    ]
+  },
+  {
+    "name": "menutup rapat",
+    "trans": [
+      "动. 宣布散会"
+    ]
+  },
+  {
+    "name": "sesi",
+    "trans": [
+      "名. （会议的）一场，一节"
+    ]
+  },
+  {
+    "name": "sesi tanya jawab",
+    "trans": [
+      "名. 问答环节"
+    ]
+  },
+  {
+    "name": "rehat kopi",
+    "trans": [
+      "名. 茶歇（口语说 coffee break）"
+    ]
+  },
+  {
+    "name": "narasumber",
+    "trans": [
+      "名. （讲座）主讲人；（采访）受访者"
+    ]
+  },
+  {
+    "name": "hadirin",
+    "trans": [
+      "名. 在场的各位来宾"
+    ]
+  },
+  {
+    "name": "presentasi",
+    "trans": [
+      "名. 演示，演讲报告"
+    ]
+  },
+  {
+    "name": "mempresentasikan",
+    "trans": [
+      "动. 向人演示、讲解"
+    ]
+  },
+  {
+    "name": "memaparkan",
+    "trans": [
+      "动. 阐述，详细说明"
+    ]
+  },
+  {
+    "name": "slide",
+    "trans": [
+      "名. 幻灯片（标准说法 salindia）"
+    ]
+  },
+  {
+    "name": "grafik",
+    "trans": [
+      "名. 曲线图，图表"
+    ]
+  },
+  {
+    "name": "tabel",
+    "trans": [
+      "名. 表格（列数据的）"
+    ]
+  },
+  {
+    "name": "bahan rapat",
+    "trans": [
+      "名. 会议资料"
+    ]
+  },
+  {
+    "name": "jadi begini",
+    "trans": [
+      "短语. 是这样的（开始解释时说）"
+    ]
+  },
+  {
+    "name": "intinya",
+    "trans": [
+      "短语. 说到底，重点是"
+    ]
+  },
+  {
+    "name": "sepengetahuan saya",
+    "trans": [
+      "短语. 据我所知"
+    ]
+  },
+  {
+    "name": "kalau tidak salah",
+    "trans": [
+      "短语. 如果没记错的话"
+    ]
+  },
+  {
+    "name": "maksud beliau",
+    "trans": [
+      "短语. 他（她）的意思是（替人翻译、转述时用）"
+    ]
+  },
+  {
+    "name": "bisa diulang",
+    "trans": [
+      "短语. 能再说一遍吗"
+    ]
+  },
+  {
+    "name": "bisa diperjelas",
+    "trans": [
+      "短语. 能说得更清楚些吗"
+    ]
+  },
+  {
+    "name": "kalau boleh tahu",
+    "trans": [
+      "短语. 冒昧问一下"
+    ]
+  },
+  {
+    "name": "saya cek dulu",
+    "trans": [
+      "短语. 我先查一下"
+    ]
+  },
+  {
+    "name": "boleh saya lanjutkan",
+    "trans": [
+      "短语. 我可以继续吗"
+    ]
+  },
+  {
+    "name": "ada pertanyaan",
+    "trans": [
+      "短语. 有问题吗（讲完后问大家）"
+    ]
+  },
+  {
+    "name": "sekian dari saya",
+    "trans": [
+      "短语. 我就讲到这里（发言结尾）"
+    ]
+  },
+  {
+    "name": "alamat email",
+    "trans": [
+      "名. 邮箱地址"
+    ]
+  },
+  {
+    "name": "subjek",
+    "trans": [
+      "名. 邮件标题"
+    ]
+  },
+  {
+    "name": "perihal",
+    "trans": [
+      "名. 事由（公函开头的一栏）"
+    ]
+  },
+  {
+    "name": "kotak masuk",
+    "trans": [
+      "名. 收件箱"
+    ]
+  },
+  {
+    "name": "masuk spam",
+    "trans": [
+      "短语. 进了垃圾邮件"
+    ]
+  },
+  {
+    "name": "balas semua",
+    "trans": [
+      "短语. 全部回复（邮件按钮）"
+    ]
+  },
+  {
+    "name": "CC",
+    "trans": [
+      "动. 抄送给（写邮件时用）"
+    ]
+  },
+  {
+    "name": "surat resmi",
+    "trans": [
+      "名. 公函，正式信函"
+    ]
+  },
+  {
+    "name": "kop surat",
+    "trans": [
+      "名. 信头（印有公司名称、地址的抬头）"
+    ]
+  },
+  {
+    "name": "nomor surat",
+    "trans": [
+      "名. 公函编号"
+    ]
+  },
+  {
+    "name": "surat edaran",
+    "trans": [
+      "名. 通告，通知函（发给全体）"
+    ]
+  },
+  {
+    "name": "surat undangan",
+    "trans": [
+      "名. 邀请函"
+    ]
+  },
+  {
+    "name": "surat penawaran",
+    "trans": [
+      "名. 报价函"
+    ]
+  },
+  {
+    "name": "surat permohonan",
+    "trans": [
+      "名. 申请函"
+    ]
+  },
+  {
+    "name": "surat pemberitahuan",
+    "trans": [
+      "名. 通知书"
+    ]
+  },
+  {
+    "name": "surat balasan",
+    "trans": [
+      "名. 回函"
+    ]
+  },
+  {
+    "name": "ditujukan kepada",
+    "trans": [
+      "短语. 写给，致（某人）"
+    ]
+  },
+  {
+    "name": "u.p.",
+    "trans": [
+      "短语. 烦请……亲收（untuk perhatian 的缩写，写在公函收件单位下）"
+    ]
+  },
+  {
+    "name": "a.n.",
+    "trans": [
+      "短语. 户名为，以……名义；代表（某人签字）（atas nama 的缩写）"
+    ]
+  },
+  {
+    "name": "Yth.",
+    "trans": [
+      "形. 尊敬的（Yang terhormat 的缩写，写在收信人前）"
+    ]
+  },
+  {
+    "name": "di tempat",
+    "trans": [
+      "短语. 收信人地址处的套话（写在“致某某”下面，不写详细地址）"
+    ]
+  },
+  {
+    "name": "dengan hormat",
+    "trans": [
+      "短语. 敬启者（公函正文开头）"
+    ]
+  },
+  {
+    "name": "hormat kami",
+    "trans": [
+      "短语. 此致敬礼（公函结尾，用公司名义）"
+    ]
+  },
+  {
+    "name": "hormat saya",
+    "trans": [
+      "短语. 敬上（信末，用个人名义）"
+    ]
+  },
+  {
+    "name": "bersama ini",
+    "trans": [
+      "短语. 随函，兹（公函用语）"
+    ]
+  },
+  {
+    "name": "dengan ini",
+    "trans": [
+      "短语. 特此，兹（声明、通知时用）"
+    ]
+  },
+  {
+    "name": "berikut kami lampirkan",
+    "trans": [
+      "短语. 现附上（文件）"
+    ]
+  },
+  {
+    "name": "terlampir",
+    "trans": [
+      "形. 附在后面的，见附件"
+    ]
+  },
+  {
+    "name": "sehubungan dengan",
+    "trans": [
+      "介. 就……一事，因……（公函用语）"
+    ]
+  },
+  {
+    "name": "menindaklanjuti",
+    "trans": [
+      "动. 接续（此前的来信、会谈），就……跟进"
+    ]
+  },
+  {
+    "name": "merujuk pada",
+    "trans": [
+      "动. 根据，参照（某函件）"
+    ]
+  },
+  {
+    "name": "sesuai pembicaraan",
+    "trans": [
+      "短语. 按照我们谈过的"
+    ]
+  },
+  {
+    "name": "sesuai permintaan",
+    "trans": [
+      "短语. 应……的要求，按要求"
+    ]
+  },
+  {
+    "name": "memberitahukan",
+    "trans": [
+      "动. 通知，告知"
+    ]
+  },
+  {
+    "name": "pemberitahuan",
+    "trans": [
+      "名. 通知（名词）"
+    ]
+  },
+  {
+    "name": "menginformasikan",
+    "trans": [
+      "动. 告知，通报（邮件常用）"
+    ]
+  },
+  {
+    "name": "terkait",
+    "trans": [
+      "介. 关于，涉及"
+    ]
+  },
+  {
+    "name": "mohon konfirmasi",
+    "trans": [
+      "短语. 请确认"
+    ]
+  },
+  {
+    "name": "mengonfirmasi",
+    "trans": [
+      "动. 确认"
+    ]
+  },
+  {
+    "name": "mohon balasannya",
+    "trans": [
+      "短语. 盼复"
+    ]
+  },
+  {
+    "name": "mohon arahan",
+    "trans": [
+      "短语. 请指示（对上级）"
+    ]
+  },
+  {
+    "name": "mohon bantuannya",
+    "trans": [
+      "短语. 请多帮忙"
+    ]
+  },
+  {
+    "name": "mohon dicek",
+    "trans": [
+      "短语. 请查收、请核对"
+    ]
+  },
+  {
+    "name": "mohon maaf",
+    "trans": [
+      "短语. 非常抱歉，恕我（正式）"
+    ]
+  },
+  {
+    "name": "mohon maklum",
+    "trans": [
+      "短语. 敬请谅解"
+    ]
+  },
+  {
+    "name": "atas keterlambatannya",
+    "trans": [
+      "短语. 对于迟到、延误（接在道歉后面）"
+    ]
+  },
+  {
+    "name": "ketidaknyamanan",
+    "trans": [
+      "名. 不便，不舒适"
+    ]
+  },
+  {
+    "name": "atas perhatian Anda",
+    "trans": [
+      "短语. 承蒙关注（公函结尾致谢用）"
+    ]
+  },
+  {
+    "name": "atas kerja samanya",
+    "trans": [
+      "短语. 对于（您的）配合（接在感谢后面）"
+    ]
+  },
+  {
+    "name": "izin bertanya",
+    "trans": [
+      "短语. 请问一下（工作群里对上级、长辈）"
+    ]
+  },
+  {
+    "name": "salam kenal",
+    "trans": [
+      "短语. 很高兴认识您（初次联系时用）"
+    ]
+  },
+  {
+    "name": "perkenalkan",
+    "trans": [
+      "感. 请允许我自我介绍"
+    ]
+  },
+  {
+    "name": "draf",
+    "trans": [
+      "名. 草稿"
+    ]
+  },
+  {
+    "name": "revisi",
+    "trans": [
+      "名. 修改，修订稿"
+    ]
+  },
+  {
+    "name": "merevisi",
+    "trans": [
+      "动. 修改（文件）"
+    ]
+  },
+  {
+    "name": "versi final",
+    "trans": [
+      "名. 定稿，最终版"
+    ]
+  },
+  {
+    "name": "formal",
+    "trans": [
+      "形. 正式的（语气、场合）"
+    ]
+  },
+  {
+    "name": "tanda tangan basah",
+    "trans": [
+      "名. 亲笔签名（笔签在纸上的）"
+    ]
+  },
+  {
+    "name": "tanda tangan elektronik",
+    "trans": [
+      "名. 电子签名"
+    ]
+  },
+  {
+    "name": "diteruskan ke",
+    "trans": [
+      "动. 被转给，被转到"
+    ]
+  },
+  {
+    "name": "kirim ulang",
+    "trans": [
+      "动. 重发，再发一次"
+    ]
+  },
+  {
+    "name": "disambungkan",
+    "trans": [
+      "动. 被接通，被转接"
+    ]
+  },
+  {
+    "name": "nomor ekstensi",
+    "trans": [
+      "名. 分机号"
+    ]
+  },
+  {
+    "name": "dengan siapa saya bicara",
+    "trans": [
+      "短语. 请问您是哪位（电话里）"
+    ]
+  },
+  {
+    "name": "dari mana",
+    "trans": [
+      "短语. 请问您是哪个单位的（前台、电话里）"
+    ]
+  },
+  {
+    "name": "ada keperluan apa",
+    "trans": [
+      "短语. 有什么事（接待来客、来电时问）"
+    ]
+  },
+  {
+    "name": "bisa bicara dengan",
+    "trans": [
+      "短语. 请找……接电话"
+    ]
+  },
+  {
+    "name": "sedang rapat",
+    "trans": [
+      "短语. 正在开会"
+    ]
+  },
+  {
+    "name": "sedang keluar",
+    "trans": [
+      "短语. 外出了，不在办公室"
+    ]
+  },
+  {
+    "name": "meninggalkan pesan",
+    "trans": [
+      "动. 留言，留口信"
+    ]
+  },
+  {
+    "name": "telepon balik",
+    "trans": [
+      "动. 回电话"
+    ]
+  },
+  {
+    "name": "membuat janji",
+    "trans": [
+      "动. 约时间，预约（见面）"
+    ]
+  },
+  {
+    "name": "jadwal kosong",
+    "trans": [
+      "名. 空档，没安排的时间"
+    ]
+  },
+  {
+    "name": "bentrok",
+    "trans": [
+      "动. （时间）冲突"
+    ]
+  },
+  {
+    "name": "dimajukan",
+    "trans": [
+      "动. 被提前"
+    ]
+  },
+  {
+    "name": "diundur",
+    "trans": [
+      "动. 被推迟"
+    ]
+  },
+  {
+    "name": "panggilan video",
+    "trans": [
+      "名. 视频通话"
+    ]
+  },
+  {
+    "name": "pembatalan",
+    "trans": [
+      "名. 取消（名词）"
+    ]
+  },
+  {
+    "name": "tepat jam",
+    "trans": [
+      "短语. 准点，正好……点"
+    ]
+  },
+  {
+    "name": "paling lambat",
+    "trans": [
+      "短语. 最迟，不晚于"
+    ]
+  },
+  {
+    "name": "negosiasi",
+    "trans": [
+      "名. 谈判，商谈"
+    ]
+  },
+  {
+    "name": "bernegosiasi",
+    "trans": [
+      "动. 谈判（动词）"
+    ]
+  },
+  {
+    "name": "alot",
+    "trans": [
+      "形. （谈判）艰难、僵持的；（肉）咬不动的"
+    ]
+  },
+  {
+    "name": "tawar-menawar",
+    "trans": [
+      "动. 讨价还价"
+    ]
+  },
+  {
+    "name": "penawaran harga",
+    "trans": [
+      "名. 报价（单）（口语也说 quotation）"
+    ]
+  },
+  {
+    "name": "meminta penawaran",
+    "trans": [
+      "动. 询价"
+    ]
+  },
+  {
+    "name": "menawar harga",
+    "trans": [
+      "动. 还价，砍价"
+    ]
+  },
+  {
+    "name": "nego",
+    "trans": [
+      "动. 议价（口语，negosiasi 的缩略）"
+    ]
+  },
+  {
+    "name": "daftar harga",
+    "trans": [
+      "名. 价目表（口语也说 pricelist）"
+    ]
+  },
+  {
+    "name": "harga satuan",
+    "trans": [
+      "名. 单价"
+    ]
+  },
+  {
+    "name": "harga grosir",
+    "trans": [
+      "名. 批发价"
+    ]
+  },
+  {
+    "name": "harga eceran",
+    "trans": [
+      "名. 零售价"
+    ]
+  },
+  {
+    "name": "harga pabrik",
+    "trans": [
+      "名. 出厂价"
+    ]
+  },
+  {
+    "name": "harga pokok",
+    "trans": [
+      "名. 成本价"
+    ]
+  },
+  {
+    "name": "harga pasar",
+    "trans": [
+      "名. 市场价，行情价"
+    ]
+  },
+  {
+    "name": "harga khusus",
+    "trans": [
+      "名. 特价，优惠价（给老客户等）"
+    ]
+  },
+  {
+    "name": "harga nett",
+    "trans": [
+      "名. 净价，不能再降的价"
+    ]
+  },
+  {
+    "name": "franco",
+    "trans": [
+      "形. 含运费送到指定地点的（报价用语，也写 franko）"
+    ]
+  },
+  {
+    "name": "harga miring",
+    "trans": [
+      "名. 低价，便宜价（口语）"
+    ]
+  },
+  {
+    "name": "potongan harga",
+    "trans": [
+      "名. 减价，折让"
+    ]
+  },
+  {
+    "name": "masih bisa turun",
+    "trans": [
+      "短语. （价格）还能再降"
+    ]
+  },
+  {
+    "name": "penawaran terbaik",
+    "trans": [
+      "名. 最优报价"
+    ]
+  },
+  {
+    "name": "di atas anggaran",
+    "trans": [
+      "短语. 超出预算"
+    ]
+  },
+  {
+    "name": "syarat dan ketentuan",
+    "trans": [
+      "名. 条款和条件（固定说法，常缩写成 S&K）"
+    ]
+  },
+  {
+    "name": "rincian",
+    "trans": [
+      "名. 明细"
+    ]
+  },
+  {
+    "name": "memerinci",
+    "trans": [
+      "动. 逐项列明"
+    ]
+  },
+  {
+    "name": "cara pembayaran",
+    "trans": [
+      "名. 付款方式"
+    ]
+  },
+  {
+    "name": "termin",
+    "trans": [
+      "名. （分期付款的）期；付款条件"
+    ]
+  },
+  {
+    "name": "DP",
+    "trans": [
+      "名. 预付款，首付（口语常用缩写，正式说 uang muka）"
+    ]
+  },
+  {
+    "name": "sisa pembayaran",
+    "trans": [
+      "名. 尾款"
+    ]
+  },
+  {
+    "name": "pembayaran di muka",
+    "trans": [
+      "名. 预先付款"
+    ]
+  },
+  {
+    "name": "tempo",
+    "trans": [
+      "名. 账期，宽限期"
+    ]
+  },
+  {
+    "name": "rekening perusahaan",
+    "trans": [
+      "名. 对公账户"
+    ]
+  },
+  {
+    "name": "letter of credit",
+    "trans": [
+      "名. 信用证（简称 L/C）"
+    ]
+  },
+  {
+    "name": "giro",
+    "trans": [
+      "名. 转账支票，远期支票（印尼商家常用来付款）"
+    ]
+  },
+  {
+    "name": "terbilang",
+    "trans": [
+      "形. 大写金额（收据、发票上的一栏，用文字写数目）"
+    ]
+  },
+  {
+    "name": "waktu pengiriman",
+    "trans": [
+      "名. 交货期"
+    ]
+  },
+  {
+    "name": "siap kirim",
+    "trans": [
+      "形. 有现货可发的"
+    ]
+  },
+  {
+    "name": "ready stock",
+    "trans": [
+      "形. 有现货的（口语，网店、批发商常写）"
+    ]
+  },
+  {
+    "name": "barang pesanan",
+    "trans": [
+      "名. 定制货，预订的货"
+    ]
+  },
+  {
+    "name": "pemesanan ulang",
+    "trans": [
+      "名. 再次订货，返单"
+    ]
+  },
+  {
+    "name": "minimal pembelian",
+    "trans": [
+      "名. 最低起订量（口语也说 MOQ）"
+    ]
+  },
+  {
+    "name": "PO",
+    "trans": [
+      "名. 采购订单（purchase order 的缩写）"
+    ]
+  },
+  {
+    "name": "invoice",
+    "trans": [
+      "名. 账单，付款通知（做生意时常用的外来说法，标准说法 faktur）"
+    ]
+  },
+  {
+    "name": "contoh barang",
+    "trans": [
+      "名. 样品，货样"
+    ]
+  },
+  {
+    "name": "katalog",
+    "trans": [
+      "名. 产品目录"
+    ]
+  },
+  {
+    "name": "negara asal",
+    "trans": [
+      "名. 原产国"
+    ]
+  },
+  {
+    "name": "vendor",
+    "trans": [
+      "名. 供应商，外包服务商"
+    ]
+  },
+  {
+    "name": "rekanan",
+    "trans": [
+      "名. 合作单位，协作方（多指长期承接业务的公司）"
+    ]
+  },
+  {
+    "name": "distributor",
+    "trans": [
+      "名. 经销商，分销商"
+    ]
+  },
+  {
+    "name": "agen tunggal",
+    "trans": [
+      "名. 独家代理商"
+    ]
+  },
+  {
+    "name": "eksklusif",
+    "trans": [
+      "形. 独家的，排他的；高档专享的"
+    ]
+  },
+  {
+    "name": "pengecer",
+    "trans": [
+      "名. 零售商"
+    ]
+  },
+  {
+    "name": "calon pembeli",
+    "trans": [
+      "名. 潜在买家"
+    ]
+  },
+  {
+    "name": "pihak pembeli",
+    "trans": [
+      "名. 买方"
+    ]
+  },
+  {
+    "name": "pihak penjual",
+    "trans": [
+      "名. 卖方"
+    ]
+  },
+  {
+    "name": "mitra",
+    "trans": [
+      "名. 合作伙伴"
+    ]
+  },
+  {
+    "name": "kemitraan",
+    "trans": [
+      "名. 伙伴关系，合作模式"
+    ]
+  },
+  {
+    "name": "nota kesepahaman",
+    "trans": [
+      "名. 谅解备忘录（也说 MoU）"
+    ]
+  },
+  {
+    "name": "perjanjian kerja sama",
+    "trans": [
+      "名. 合作协议（常缩写成 PKS）"
+    ]
+  },
+  {
+    "name": "penjajakan",
+    "trans": [
+      "名. 初步接触，摸底（正式谈合作前）"
+    ]
+  },
+  {
+    "name": "menjajaki",
+    "trans": [
+      "动. 探讨，试探（合作的可能）"
+    ]
+  },
+  {
+    "name": "deal",
+    "trans": [
+      "动. 谈妥，成交（口语）"
+    ]
+  },
+  {
+    "name": "titik temu",
+    "trans": [
+      "名. 共识点，双方都能接受的方案"
+    ]
+  },
+  {
+    "name": "jalan tengah",
+    "trans": [
+      "名. 折中办法"
+    ]
+  },
+  {
+    "name": "kompromi",
+    "trans": [
+      "名. 妥协"
+    ]
+  },
+  {
+    "name": "saling menguntungkan",
+    "trans": [
+      "形. 互利的"
+    ]
+  },
+  {
+    "name": "kelonggaran",
+    "trans": [
+      "名. 通融，宽限"
+    ]
+  },
+  {
+    "name": "bersikeras",
+    "trans": [
+      "动. 坚持不让步"
+    ]
+  },
+  {
+    "name": "pikir-pikir dulu",
+    "trans": [
+      "短语. 先考虑一下（也常是委婉拒绝）"
+    ]
+  },
+  {
+    "name": "saya bicarakan dulu",
+    "trans": [
+      "短语. 我先商量一下（回去问上司等）"
+    ]
+  },
+  {
+    "name": "sudah final",
+    "trans": [
+      "短语. 已经定死了，不能再改"
+    ]
+  },
+  {
+    "name": "modal",
+    "trans": [
+      "名. 本钱，资本"
+    ]
+  },
+  {
+    "name": "laba",
+    "trans": [
+      "名. 利润，盈利"
+    ]
+  },
+  {
+    "name": "margin",
+    "trans": [
+      "名. 利润率，利润空间"
+    ]
+  },
+  {
+    "name": "omzet",
+    "trans": [
+      "名. 营业额，流水"
+    ]
+  },
+  {
+    "name": "balik modal",
+    "trans": [
+      "动. 回本"
+    ]
+  },
+  {
+    "name": "komisi",
+    "trans": [
+      "名. 佣金，提成"
+    ]
+  },
+  {
+    "name": "tender",
+    "trans": [
+      "名. 招标，投标项目"
+    ]
+  },
+  {
+    "name": "memenangkan tender",
+    "trans": [
+      "动. 中标"
+    ]
+  },
+  {
+    "name": "dokumen penawaran",
+    "trans": [
+      "名. 标书，投标文件"
+    ]
+  },
+  {
+    "name": "lelang",
+    "trans": [
+      "名. 拍卖；公开招标"
+    ]
+  },
+  {
+    "name": "pesaing",
+    "trans": [
+      "名. 竞争对手，同行对手"
+    ]
+  },
+  {
+    "name": "perjanjian",
+    "trans": [
+      "名. 协议，合约"
+    ]
+  },
+  {
+    "name": "surat perjanjian",
+    "trans": [
+      "名. 协议书"
+    ]
+  },
+  {
+    "name": "kontrak kerja sama",
+    "trans": [
+      "名. 合作合同"
+    ]
+  },
+  {
+    "name": "kedua belah pihak",
+    "trans": [
+      "名. 双方"
+    ]
+  },
+  {
+    "name": "para pihak",
+    "trans": [
+      "名. 各方当事人（合同用语）"
+    ]
+  },
+  {
+    "name": "pihak pertama",
+    "trans": [
+      "名. 甲方"
+    ]
+  },
+  {
+    "name": "pihak kedua",
+    "trans": [
+      "名. 乙方"
+    ]
+  },
+  {
+    "name": "pihak ketiga",
+    "trans": [
+      "名. 第三方"
+    ]
+  },
+  {
+    "name": "selanjutnya disebut",
+    "trans": [
+      "短语. 以下简称（合同开头用语）"
+    ]
+  },
+  {
+    "name": "pasal",
+    "trans": [
+      "名. （合同、法律的）条"
+    ]
+  },
+  {
+    "name": "ayat",
+    "trans": [
+      "名. （条文下的）款"
+    ]
+  },
+  {
+    "name": "klausul",
+    "trans": [
+      "名. （合同）条款"
+    ]
+  },
+  {
+    "name": "adendum",
+    "trans": [
+      "名. 补充协议，增补条款"
+    ]
+  },
+  {
+    "name": "dituangkan dalam",
+    "trans": [
+      "动. 被写入，被落实到（文件里）"
+    ]
+  },
+  {
+    "name": "lisan",
+    "trans": [
+      "形. 口头的"
+    ]
+  },
+  {
+    "name": "secara tertulis",
+    "trans": [
+      "短语. 以书面形式"
+    ]
+  },
+  {
+    "name": "hak dan kewajiban",
+    "trans": [
+      "名. 权利和义务"
+    ]
+  },
+  {
+    "name": "ruang lingkup",
+    "trans": [
+      "名. 范围（工作、合作的）"
+    ]
+  },
+  {
+    "name": "jangka waktu",
+    "trans": [
+      "名. 期限，时间长度"
+    ]
+  },
+  {
+    "name": "masa kontrak",
+    "trans": [
+      "名. 合同期"
+    ]
+  },
+  {
+    "name": "mulai berlaku",
+    "trans": [
+      "动. 生效，开始施行"
+    ]
+  },
+  {
+    "name": "terhitung sejak",
+    "trans": [
+      "短语. 从……起算"
+    ]
+  },
+  {
+    "name": "perpanjangan kontrak",
+    "trans": [
+      "名. 续约，续签合同"
+    ]
+  },
+  {
+    "name": "diperpanjang otomatis",
+    "trans": [
+      "短语. 自动续期"
+    ]
+  },
+  {
+    "name": "pemutusan kontrak",
+    "trans": [
+      "名. 解约，解除合同"
+    ]
+  },
+  {
+    "name": "sepihak",
+    "trans": [
+      "形. 单方面的"
+    ]
+  },
+  {
+    "name": "batal demi hukum",
+    "trans": [
+      "短语. （依法）自始无效"
+    ]
+  },
+  {
+    "name": "penandatanganan",
+    "trans": [
+      "名. 签署，签字仪式"
+    ]
+  },
+  {
+    "name": "ditandatangani",
+    "trans": [
+      "动. 被签字"
+    ]
+  },
+  {
+    "name": "yang bertanda tangan di bawah ini",
+    "trans": [
+      "短语. 以下签字人（公文、声明开头）"
+    ]
+  },
+  {
+    "name": "membubuhkan",
+    "trans": [
+      "动. 加盖（章），签上（名）"
+    ]
+  },
+  {
+    "name": "rangkap dua",
+    "trans": [
+      "形. 一式两份的"
+    ]
+  },
+  {
+    "name": "bermeterai",
+    "trans": [
+      "形. 贴有印花税票的"
+    ]
+  },
+  {
+    "name": "disaksikan",
+    "trans": [
+      "动. 由……见证"
+    ]
+  },
+  {
+    "name": "di hadapan notaris",
+    "trans": [
+      "短语. 当着公证人的面"
+    ]
+  },
+  {
+    "name": "akta",
+    "trans": [
+      "名. （有法律效力的）文书，契据"
+    ]
+  },
+  {
+    "name": "kekuatan hukum",
+    "trans": [
+      "名. 法律效力"
+    ]
+  },
+  {
+    "name": "dwibahasa",
+    "trans": [
+      "形. 双语的"
+    ]
+  },
+  {
+    "name": "versi bahasa Indonesia",
+    "trans": [
+      "名. 印尼文版本"
+    ]
+  },
+  {
+    "name": "penafsiran",
+    "trans": [
+      "名. 解释，理解（条文的）"
+    ]
+  },
+  {
+    "name": "multitafsir",
+    "trans": [
+      "形. 有歧义的，可作多种理解的"
+    ]
+  },
+  {
+    "name": "tercantum",
+    "trans": [
+      "动. 载明，列有"
+    ]
+  },
+  {
+    "name": "mencantumkan",
+    "trans": [
+      "动. 写明，列入"
+    ]
+  },
+  {
+    "name": "berbunyi",
+    "trans": [
+      "动. （条文）写道，内容是"
+    ]
+  },
+  {
+    "name": "tunduk pada",
+    "trans": [
+      "动. 受……约束，适用（某国法律）"
+    ]
+  },
+  {
+    "name": "kecuali disepakati lain",
+    "trans": [
+      "短语. 另有约定的除外（合同用语）"
+    ]
+  },
+  {
+    "name": "mengalihkan",
+    "trans": [
+      "动. 转让（权利、合同）"
+    ]
+  },
+  {
+    "name": "wanprestasi",
+    "trans": [
+      "名. 违约（法律用语）"
+    ]
+  },
+  {
+    "name": "ingkar janji",
+    "trans": [
+      "动. 说话不算数，食言"
+    ]
+  },
+  {
+    "name": "melanggar kontrak",
+    "trans": [
+      "动. 违反合同"
+    ]
+  },
+  {
+    "name": "denda keterlambatan",
+    "trans": [
+      "名. 滞纳金，逾期罚款"
+    ]
+  },
+  {
+    "name": "penalti",
+    "trans": [
+      "名. 违约金"
+    ]
+  },
+  {
+    "name": "kompensasi",
+    "trans": [
+      "名. 补偿，赔偿金"
+    ]
+  },
+  {
+    "name": "kerugian",
+    "trans": [
+      "名. 损失；亏损"
+    ]
+  },
+  {
+    "name": "merugikan",
+    "trans": [
+      "动. 使受损失，对……不利"
+    ]
+  },
+  {
+    "name": "penyelesaian sengketa",
+    "trans": [
+      "名. 争议解决"
+    ]
+  },
+  {
+    "name": "arbitrase",
+    "trans": [
+      "名. 仲裁"
+    ]
+  },
+  {
+    "name": "secara kekeluargaan",
+    "trans": [
+      "短语. 友好协商地，私下好好商量着（印尼合同常见说法）"
+    ]
+  },
+  {
+    "name": "jalur hukum",
+    "trans": [
+      "名. 法律途径"
+    ]
+  },
+  {
+    "name": "tim legal",
+    "trans": [
+      "名. 法务团队"
+    ]
+  },
+  {
+    "name": "keadaan kahar",
+    "trans": [
+      "名. 不可抗力（也说 force majeure）"
+    ]
+  },
+  {
+    "name": "kerahasiaan",
+    "trans": [
+      "名. 保密，机密性"
+    ]
+  },
+  {
+    "name": "perjanjian kerahasiaan",
+    "trans": [
+      "名. 保密协议（也说 NDA）"
+    ]
+  },
+  {
+    "name": "rahasia dagang",
+    "trans": [
+      "名. 商业秘密"
+    ]
+  },
+  {
+    "name": "membocorkan",
+    "trans": [
+      "动. 泄露"
+    ]
+  },
+  {
+    "name": "merek dagang",
+    "trans": [
+      "名. 商标"
+    ]
+  },
+  {
+    "name": "hak cipta",
+    "trans": [
+      "名. 版权，著作权"
+    ]
+  },
+  {
+    "name": "hak paten",
+    "trans": [
+      "名. 专利权"
+    ]
+  },
+  {
+    "name": "lisensi",
+    "trans": [
+      "名. 授权，许可（软件、品牌的使用权）"
+    ]
+  },
+  {
+    "name": "menjamin",
+    "trans": [
+      "动. 保证，担保"
+    ]
+  },
+  {
+    "name": "jaminan",
+    "trans": [
+      "名. 担保，保证；抵押"
+    ]
+  },
+  {
+    "name": "bank garansi",
+    "trans": [
+      "名. 银行保函"
+    ]
+  },
+  {
+    "name": "itikad baik",
+    "trans": [
+      "名. 诚意，善意（词典写 iktikad，合同里多写 itikad）"
+    ]
+  },
+  {
+    "name": "apabila terjadi",
+    "trans": [
+      "短语. 如发生（合同用语）"
+    ]
+  },
+  {
+    "name": "berhak",
+    "trans": [
+      "动. 有权利，有资格（得到、做）"
+    ]
+  },
+  {
+    "name": "berkewajiban",
+    "trans": [
+      "动. 有义务"
+    ]
+  },
+  {
+    "name": "klien",
+    "trans": [
+      "名. 客户（接受服务的一方）"
+    ]
+  },
+  {
+    "name": "relasi",
+    "trans": [
+      "名. 生意上的往来伙伴，人脉"
+    ]
+  },
+  {
+    "name": "kartu nama",
+    "trans": [
+      "名. 名片"
+    ]
+  },
+  {
+    "name": "bertukar kartu nama",
+    "trans": [
+      "动. 交换名片"
+    ]
+  },
+  {
+    "name": "nomor yang bisa dihubungi",
+    "trans": [
+      "短语. 联系电话"
+    ]
+  },
+  {
+    "name": "menemui klien",
+    "trans": [
+      "动. 拜访客户，见客户"
+    ]
+  },
+  {
+    "name": "delegasi",
+    "trans": [
+      "名. 代表团"
+    ]
+  },
+  {
+    "name": "kunjungan kerja",
+    "trans": [
+      "名. 工作访问，考察"
+    ]
+  },
+  {
+    "name": "kunjungan balasan",
+    "trans": [
+      "名. 回访（对方来过之后去拜访）"
+    ]
+  },
+  {
+    "name": "tur pabrik",
+    "trans": [
+      "名. 参观工厂"
+    ]
+  },
+  {
+    "name": "studi banding",
+    "trans": [
+      "名. 考察学习（去别的单位取经）"
+    ]
+  },
+  {
+    "name": "akomodasi",
+    "trans": [
+      "名. 住宿安排"
+    ]
+  },
+  {
+    "name": "menjamu",
+    "trans": [
+      "动. 设宴招待"
+    ]
+  },
+  {
+    "name": "jamuan makan malam",
+    "trans": [
+      "名. 晚宴，宴请"
+    ]
+  },
+  {
+    "name": "makan siang bersama",
+    "trans": [
+      "短语. 一起吃午饭（谈生意时常用的邀约）"
+    ]
+  },
+  {
+    "name": "saya yang traktir",
+    "trans": [
+      "短语. 我请客"
+    ]
+  },
+  {
+    "name": "ada pantangan makanan",
+    "trans": [
+      "短语. 有忌口吗，饮食有禁忌"
+    ]
+  },
+  {
+    "name": "tidak minum alkohol",
+    "trans": [
+      "短语. 不喝酒"
+    ]
+  },
+  {
+    "name": "bingkisan",
+    "trans": [
+      "名. 礼品，节日礼包"
+    ]
+  },
+  {
+    "name": "parsel",
+    "trans": [
+      "名. 礼篮（开斋节、圣诞节送客户的）"
+    ]
+  },
+  {
+    "name": "cendera mata",
+    "trans": [
+      "名. 纪念品（正式）"
+    ]
+  },
+  {
+    "name": "plakat",
+    "trans": [
+      "名. 纪念牌（活动上赠送的）"
+    ]
+  },
+  {
+    "name": "foto bersama",
+    "trans": [
+      "名. 合影"
+    ]
+  },
+  {
+    "name": "berjabat tangan",
+    "trans": [
+      "动. 握手"
+    ]
+  },
+  {
+    "name": "berbincang",
+    "trans": [
+      "动. 交谈，闲谈"
+    ]
+  },
+  {
+    "name": "mempererat",
+    "trans": [
+      "动. 加强，增进（关系）"
+    ]
+  },
+  {
+    "name": "menjalin",
+    "trans": [
+      "动. 建立（关系、合作）"
+    ]
+  },
+  {
+    "name": "suatu kehormatan",
+    "trans": [
+      "短语. （是我们的）荣幸"
+    ]
+  },
+  {
+    "name": "senang bertemu dengan Anda",
+    "trans": [
+      "短语. 很高兴见到您"
+    ]
+  },
+  {
+    "name": "sudah lama menunggu",
+    "trans": [
+      "短语. 等很久了吗"
+    ]
+  },
+  {
+    "name": "silakan duduk",
+    "trans": [
+      "短语. 请坐"
+    ]
+  },
+  {
+    "name": "merepotkan",
+    "trans": [
+      "动. 给人添麻烦"
+    ]
+  },
+  {
+    "name": "tidak perlu repot-repot",
+    "trans": [
+      "短语. 别麻烦了，不用客气"
+    ]
+  },
+  {
+    "name": "bagaimana perjalanannya",
+    "trans": [
+      "短语. 路上顺利吗（接到客人时的寒暄）"
+    ]
+  },
+  {
+    "name": "sudah berapa lama di Indonesia",
+    "trans": [
+      "短语. 来印尼多久了（印尼人常问的寒暄）"
+    ]
+  },
+  {
+    "name": "asli mana",
+    "trans": [
+      "短语. 老家是哪里（寒暄）"
+    ]
+  },
+  {
+    "name": "sudah berkeluarga",
+    "trans": [
+      "短语. 成家了吗，已成家（印尼人寒暄常问）"
+    ]
+  },
+  {
+    "name": "titip salam untuk",
+    "trans": [
+      "短语. 代我向……问好"
+    ]
+  },
+  {
+    "name": "mohon pamit",
+    "trans": [
+      "短语. 告辞（客气）"
+    ]
+  },
+  {
+    "name": "semoga lancar",
+    "trans": [
+      "短语. 祝一切顺利"
+    ]
+  },
+  {
+    "name": "semoga sukses",
+    "trans": [
+      "短语. 祝成功，生意兴隆"
+    ]
+  },
+  {
+    "name": "selamat atas",
+    "trans": [
+      "短语. 祝贺（后面接喜事）"
+    ]
+  },
+  {
+    "name": "terima kasih atas waktunya",
+    "trans": [
+      "短语. 感谢您抽出时间"
+    ]
+  },
+  {
+    "name": "kesan pertama",
+    "trans": [
+      "名. 第一印象"
+    ]
+  },
+  {
+    "name": "nama baik",
+    "trans": [
+      "名. 名声，声誉"
+    ]
+  },
+  {
+    "name": "reputasi",
+    "trans": [
+      "名. 信誉，口碑（专业上的）"
+    ]
+  },
+  {
+    "name": "bonafide",
+    "trans": [
+      "形. 信得过的，有实力的（公司）"
+    ]
+  },
+  {
+    "name": "profil perusahaan",
+    "trans": [
+      "名. 公司简介（口语也说 compro）"
+    ]
+  },
+  {
+    "name": "koneksi",
+    "trans": [
+      "名. 门路，关系"
+    ]
+  },
+  {
+    "name": "rekomendasi",
+    "trans": [
+      "名. 推荐，建议"
+    ]
+  },
+  {
+    "name": "merekomendasikan",
+    "trans": [
+      "动. 推荐"
+    ]
+  },
+  {
+    "name": "pelanggan tetap",
+    "trans": [
+      "名. 固定客户，老主顾"
+    ]
+  },
+  {
+    "name": "pelanggan lama",
+    "trans": [
+      "名. 老客户"
+    ]
+  },
+  {
+    "name": "kepuasan pelanggan",
+    "trans": [
+      "名. 客户满意度"
+    ]
+  },
+  {
+    "name": "layanan purnajual",
+    "trans": [
+      "名. 售后服务"
+    ]
+  },
+  {
+    "name": "kementerian",
+    "trans": [
+      "名. （政府的）部"
+    ]
+  },
+  {
+    "name": "buka puasa bersama",
+    "trans": [
+      "名. 开斋聚餐（斋月傍晚公司、客户间常办，缩写成 bukber）"
+    ]
+  },
+  {
+    "name": "peresmian",
+    "trans": [
+      "名. 揭幕，落成典礼"
+    ]
+  },
+  {
+    "name": "potong pita",
+    "trans": [
+      "动. 剪彩"
+    ]
+  },
+  {
+    "name": "potong tumpeng",
+    "trans": [
+      "动. 切姜黄饭塔（印尼开业、周年的庆祝仪式）"
+    ]
+  },
+  {
+    "name": "kata sambutan",
+    "trans": [
+      "名. 致辞"
+    ]
+  },
+  {
+    "name": "yang saya hormati",
+    "trans": [
+      "短语. 尊敬的（致辞时放在人名前）"
+    ]
+  },
+  {
+    "name": "tamu undangan",
+    "trans": [
+      "名. 受邀来宾"
+    ]
+  },
+  {
+    "name": "tata krama",
+    "trans": [
+      "名. 礼节，礼仪"
+    ]
+  },
+  {
+    "name": "menyinggung perasaan",
+    "trans": [
+      "动. 冒犯，伤人感情"
+    ]
+  },
+  {
+    "name": "pemasaran",
+    "trans": [
+      "名. 市场营销"
+    ]
+  },
+  {
+    "name": "memasarkan",
+    "trans": [
+      "动. 推销，投放市场"
+    ]
+  },
+  {
+    "name": "tenaga penjualan",
+    "trans": [
+      "名. 销售人员（口语说 sales）"
+    ]
+  },
+  {
+    "name": "target penjualan",
+    "trans": [
+      "名. 销售指标"
+    ]
+  },
+  {
+    "name": "pangsa pasar",
+    "trans": [
+      "名. 市场份额"
+    ]
+  },
+  {
+    "name": "target pasar",
+    "trans": [
+      "名. 目标客户群，目标市场"
+    ]
+  },
+  {
+    "name": "segmen",
+    "trans": [
+      "名. 细分市场"
+    ]
+  },
+  {
+    "name": "konsumen",
+    "trans": [
+      "名. 消费者"
+    ]
+  },
+  {
+    "name": "daya beli",
+    "trans": [
+      "名. 购买力"
+    ]
+  },
+  {
+    "name": "riset pasar",
+    "trans": [
+      "名. 市场调研"
+    ]
+  },
+  {
+    "name": "kuesioner",
+    "trans": [
+      "名. 调查问卷"
+    ]
+  },
+  {
+    "name": "responden",
+    "trans": [
+      "名. 受访者，填问卷的人"
+    ]
+  },
+  {
+    "name": "persaingan",
+    "trans": [
+      "名. 竞争（名词）"
+    ]
+  },
+  {
+    "name": "bersaing",
+    "trans": [
+      "动. 竞争，较量"
+    ]
+  },
+  {
+    "name": "harga bersaing",
+    "trans": [
+      "名. 有竞争力的价格"
+    ]
+  },
+  {
+    "name": "perang harga",
+    "trans": [
+      "名. 价格战"
+    ]
+  },
+  {
+    "name": "kompetitor",
+    "trans": [
+      "名. 同行竞争者（外来词，公司里常说）"
+    ]
+  },
+  {
+    "name": "unggul",
+    "trans": [
+      "形. 占优势的，领先的"
+    ]
+  },
+  {
+    "name": "keunggulan",
+    "trans": [
+      "名. 优势"
+    ]
+  },
+  {
+    "name": "nilai tambah",
+    "trans": [
+      "名. 附加价值，加分项"
+    ]
+  },
+  {
+    "name": "promosi",
+    "trans": [
+      "名. 促销，推广；升职"
+    ]
+  },
+  {
+    "name": "mempromosikan",
+    "trans": [
+      "动. 推广，宣传（产品）"
+    ]
+  },
+  {
+    "name": "beriklan",
+    "trans": [
+      "动. 做广告，打广告"
+    ]
+  },
+  {
+    "name": "spanduk",
+    "trans": [
+      "名. 横幅"
+    ]
+  },
+  {
+    "name": "baliho",
+    "trans": [
+      "名. 大型广告牌"
+    ]
+  },
+  {
+    "name": "brosur",
+    "trans": [
+      "名. 宣传册"
+    ]
+  },
+  {
+    "name": "selebaran",
+    "trans": [
+      "名. 传单"
+    ]
+  },
+  {
+    "name": "slogan",
+    "trans": [
+      "名. 广告语，口号"
+    ]
+  },
+  {
+    "name": "kampanye",
+    "trans": [
+      "名. 宣传活动；竞选活动"
+    ]
+  },
+  {
+    "name": "peluncuran",
+    "trans": [
+      "名. 发布，上市（活动）"
+    ]
+  },
+  {
+    "name": "meluncurkan",
+    "trans": [
+      "动. 推出（新品）"
+    ]
+  },
+  {
+    "name": "citra merek",
+    "trans": [
+      "名. 品牌形象"
+    ]
+  },
+  {
+    "name": "loyal",
+    "trans": [
+      "形. 忠诚的（顾客、员工）"
+    ]
+  },
+  {
+    "name": "desain",
+    "trans": [
+      "名. 设计"
+    ]
+  },
+  {
+    "name": "cuci gudang",
+    "trans": [
+      "动. 清仓甩卖"
+    ]
+  },
+  {
+    "name": "beli satu gratis satu",
+    "trans": [
+      "短语. 买一送一"
+    ]
+  },
+  {
+    "name": "voucher",
+    "trans": [
+      "名. 代金券，优惠券"
+    ]
+  },
+  {
+    "name": "undian",
+    "trans": [
+      "名. 抽奖"
+    ]
+  },
+  {
+    "name": "stan",
+    "trans": [
+      "名. 展位，摊位"
+    ]
+  },
+  {
+    "name": "pameran dagang",
+    "trans": [
+      "名. 贸易展会"
+    ]
+  },
+  {
+    "name": "laku",
+    "trans": [
+      "形. 卖得动的，有销路的"
+    ]
+  },
+  {
+    "name": "laris manis",
+    "trans": [
+      "形. 十分畅销的"
+    ]
+  },
+  {
+    "name": "sepi pembeli",
+    "trans": [
+      "形. 生意冷清的"
+    ]
+  },
+  {
+    "name": "pasar lokal",
+    "trans": [
+      "名. 本地市场"
+    ]
+  },
+  {
+    "name": "ekspansi",
+    "trans": [
+      "名. （业务）扩张"
+    ]
+  },
+  {
+    "name": "merambah",
+    "trans": [
+      "动. 进军，拓展到（新领域）"
+    ]
+  },
+  {
+    "name": "tren",
+    "trans": [
+      "名. 趋势，潮流"
+    ]
+  },
+  {
+    "name": "peluang",
+    "trans": [
+      "名. 机会，商机"
+    ]
+  },
+  {
+    "name": "potensi",
+    "trans": [
+      "名. 潜力"
+    ]
+  },
+  {
+    "name": "prospek",
+    "trans": [
+      "名. 前景"
+    ]
+  },
+  {
+    "name": "distribusi",
+    "trans": [
+      "名. 分销，配送"
+    ]
+  },
+  {
+    "name": "mendistribusikan",
+    "trans": [
+      "动. 分发，配送（到各地）"
+    ]
+  },
+  {
+    "name": "waralaba",
+    "trans": [
+      "名. 特许经营，加盟"
+    ]
+  },
+  {
+    "name": "umpan balik",
+    "trans": [
+      "名. 反馈意见"
+    ]
+  },
+  {
+    "name": "testimoni",
+    "trans": [
+      "名. 客户好评（宣传用）"
+    ]
+  },
+  {
+    "name": "melonjak",
+    "trans": [
+      "动. 猛增，暴涨"
+    ]
+  },
+  {
+    "name": "merosot",
+    "trans": [
+      "动. 大幅下滑"
+    ]
+  },
+  {
+    "name": "naik turun",
+    "trans": [
+      "动. 起伏不定，时高时低"
+    ]
+  },
+  {
+    "name": "stagnan",
+    "trans": [
+      "形. 停滞不前的"
+    ]
+  },
+  {
+    "name": "triwulan",
+    "trans": [
+      "名. 季度（三个月）"
+    ]
+  },
+  {
+    "name": "semester pertama",
+    "trans": [
+      "名. 上半年（谈业绩时）"
+    ]
+  },
+  {
+    "name": "dibanding tahun lalu",
+    "trans": [
+      "短语. 与去年相比"
+    ]
+  },
+  {
+    "name": "strategi",
+    "trans": [
+      "名. 策略，战略"
+    ]
+  },
+  {
+    "name": "menyasar",
+    "trans": [
+      "动. 瞄准（某类顾客）"
+    ]
+  },
+  {
+    "name": "menjangkau",
+    "trans": [
+      "动. 触达，覆盖到"
+    ]
+  },
+  {
+    "name": "kunjungan toko",
+    "trans": [
+      "名. 巡店，走访门店"
+    ]
+  },
+  {
+    "name": "stok terbatas",
+    "trans": [
+      "短语. 数量有限"
+    ]
+  },
+  {
+    "name": "selama persediaan masih ada",
+    "trans": [
+      "短语. 售完即止"
+    ]
+  },
+  {
+    "name": "produk unggulan",
+    "trans": [
+      "名. 主打产品，拳头产品"
+    ]
+  },
+  {
+    "name": "proposal",
+    "trans": [
+      "名. 方案书，提案"
+    ]
+  },
+  {
+    "name": "manajer proyek",
+    "trans": [
+      "名. 项目经理"
+    ]
+  },
+  {
+    "name": "lini masa",
+    "trans": [
+      "名. 时间表，时间线（口语说 timeline）"
+    ]
+  },
+  {
+    "name": "studi kelayakan",
+    "trans": [
+      "名. 可行性研究"
+    ]
+  },
+  {
+    "name": "anggaran",
+    "trans": [
+      "名. 预算"
+    ]
+  },
+  {
+    "name": "menganggarkan",
+    "trans": [
+      "动. 编入预算，拨出（款项）"
+    ]
+  },
+  {
+    "name": "membengkak",
+    "trans": [
+      "动. （费用）超支，膨胀"
+    ]
+  },
+  {
+    "name": "menekan biaya",
+    "trans": [
+      "动. 压缩成本"
+    ]
+  },
+  {
+    "name": "biaya tak terduga",
+    "trans": [
+      "名. 意外开支，不可预见费"
+    ]
+  },
+  {
+    "name": "dana",
+    "trans": [
+      "名. 资金，款项"
+    ]
+  },
+  {
+    "name": "cair",
+    "trans": [
+      "动. （款项）到账，拨下来"
+    ]
+  },
+  {
+    "name": "pencairan",
+    "trans": [
+      "名. 拨款，放款"
+    ]
+  },
+  {
+    "name": "menyisihkan",
+    "trans": [
+      "动. 留出，拨出一部分"
+    ]
+  },
+  {
+    "name": "pengajuan",
+    "trans": [
+      "名. 申请，提请（审批）"
+    ]
+  },
+  {
+    "name": "alur persetujuan",
+    "trans": [
+      "名. 审批流程"
+    ]
+  },
+  {
+    "name": "lampu hijau",
+    "trans": [
+      "名. 许可，绿灯"
+    ]
+  },
+  {
+    "name": "progres",
+    "trans": [
+      "名. 进度，进展"
+    ]
+  },
+  {
+    "name": "laporan mingguan",
+    "trans": [
+      "名. 周报"
+    ]
+  },
+  {
+    "name": "laporan akhir",
+    "trans": [
+      "名. 总结报告，终稿报告"
+    ]
+  },
+  {
+    "name": "rekap",
+    "trans": [
+      "名. 汇总，汇总表"
+    ]
+  },
+  {
+    "name": "merekap",
+    "trans": [
+      "动. 汇总（数据）"
+    ]
+  },
+  {
+    "name": "memperbarui",
+    "trans": [
+      "动. 更新"
+    ]
+  },
+  {
+    "name": "sesuai jadwal",
+    "trans": [
+      "短语. 按计划，如期"
+    ]
+  },
+  {
+    "name": "di luar rencana",
+    "trans": [
+      "短语. 计划之外的"
+    ]
+  },
+  {
+    "name": "terhambat",
+    "trans": [
+      "动. 受阻"
+    ]
+  },
+  {
+    "name": "hambatan",
+    "trans": [
+      "名. 障碍，阻力"
+    ]
+  },
+  {
+    "name": "mengantisipasi",
+    "trans": [
+      "动. 提前应对，预先防备"
+    ]
+  },
+  {
+    "name": "rencana cadangan",
+    "trans": [
+      "名. 备用方案"
+    ]
+  },
+  {
+    "name": "alternatif",
+    "trans": [
+      "名. 替代方案，别的选择"
+    ]
+  },
+  {
+    "name": "opsi",
+    "trans": [
+      "名. 选项"
+    ]
+  },
+  {
+    "name": "skala prioritas",
+    "trans": [
+      "名. 轻重缓急，优先顺序"
+    ]
+  },
+  {
+    "name": "koordinasi",
+    "trans": [
+      "名. 协调"
+    ]
+  },
+  {
+    "name": "berkoordinasi",
+    "trans": [
+      "动. 协调，对接"
+    ]
+  },
+  {
+    "name": "kolaborasi",
+    "trans": [
+      "名. 联合协作，联名合作"
+    ]
+  },
+  {
+    "name": "komitmen",
+    "trans": [
+      "名. 承诺，投入的决心"
+    ]
+  },
+  {
+    "name": "berkomitmen",
+    "trans": [
+      "动. 承诺做到，致力于"
+    ]
+  },
+  {
+    "name": "konsisten",
+    "trans": [
+      "形. 一贯的，始终如一的"
+    ]
+  },
+  {
+    "name": "efisien",
+    "trans": [
+      "形. 效率高的"
+    ]
+  },
+  {
+    "name": "efektif",
+    "trans": [
+      "形. 有效果的，奏效的"
+    ]
+  },
+  {
+    "name": "produktif",
+    "trans": [
+      "形. 高产的，工作成果多的"
+    ]
+  },
+  {
+    "name": "inisiatif",
+    "trans": [
+      "名. 主动性；倡议"
+    ]
+  },
+  {
+    "name": "terobosan",
+    "trans": [
+      "名. 突破，创新举措"
+    ]
+  },
+  {
+    "name": "mengevaluasi",
+    "trans": [
+      "动. 评估，复盘"
+    ]
+  },
+  {
+    "name": "meninjau",
+    "trans": [
+      "动. 视察；审视"
+    ]
+  },
+  {
+    "name": "ditinjau ulang",
+    "trans": [
+      "动. 被重新审视"
+    ]
+  },
+  {
+    "name": "rampung",
+    "trans": [
+      "形. 完工的，办妥的（书面）"
+    ]
+  },
+  {
+    "name": "menuntaskan",
+    "trans": [
+      "动. 彻底完成，了结"
+    ]
+  },
+  {
+    "name": "bertahap",
+    "trans": [
+      "形. 分阶段的，逐步的"
+    ]
+  },
+  {
+    "name": "serentak",
+    "trans": [
+      "副. 同时，一齐"
+    ]
+  },
+  {
+    "name": "menerapkan",
+    "trans": [
+      "动. 推行，应用"
+    ]
+  },
+  {
+    "name": "melibatkan",
+    "trans": [
+      "动. 让……参与，牵涉"
+    ]
+  },
+  {
+    "name": "pemangku kepentingan",
+    "trans": [
+      "名. 利益相关方"
+    ]
+  },
+  {
+    "name": "realisasi",
+    "trans": [
+      "名. 落实情况，实际完成数"
+    ]
+  },
+  {
+    "name": "merealisasikan",
+    "trans": [
+      "动. 落实，实现（计划）"
+    ]
+  },
+  {
+    "name": "pelaksanaan",
+    "trans": [
+      "名. 实施，举办"
+    ]
+  },
+  {
+    "name": "panitia",
+    "trans": [
+      "名. 筹备组，组委会"
+    ]
+  },
+  {
+    "name": "tim inti",
+    "trans": [
+      "名. 核心团队"
+    ]
+  },
+  {
+    "name": "beban kerja",
+    "trans": [
+      "名. 工作量"
+    ]
+  },
+  {
+    "name": "diserahterimakan",
+    "trans": [
+      "动. 被移交，被交接"
+    ]
+  },
+  {
+    "name": "paling cepat",
+    "trans": [
+      "短语. 最快，最早"
+    ]
+  },
+  {
+    "name": "sejauh ini",
+    "trans": [
+      "短语. 到目前为止"
+    ]
+  },
+  {
+    "name": "sudah sampai mana",
+    "trans": [
+      "短语. 进行到哪一步了"
+    ]
+  },
+  {
+    "name": "masih dalam proses",
+    "trans": [
+      "短语. 还在办理中"
+    ]
+  },
+  {
+    "name": "tunggu kabar dari saya",
+    "trans": [
+      "短语. 等我消息"
+    ]
+  },
+  {
+    "name": "sudah beres semua",
+    "trans": [
+      "短语. 全都办妥了"
+    ]
+  },
+  {
+    "name": "saya usahakan",
+    "trans": [
+      "短语. 我尽量（也可能是委婉地说做不到）"
+    ]
+  },
+  {
+    "name": "PT",
+    "trans": [
+      "名. 有限责任公司，股份公司（Perseroan Terbatas 的缩写，写在公司名前）"
+    ]
+  },
+  {
+    "name": "CV",
+    "trans": [
+      "名. 两合公司（小企业常用的形式，不是法人）；简历"
+    ]
+  },
+  {
+    "name": "Tbk",
+    "trans": [
+      "形. 上市的（Terbuka 的缩写，写在公司名后）"
+    ]
+  },
+  {
+    "name": "badan usaha",
+    "trans": [
+      "名. 经营实体（公司、合伙等的总称）"
+    ]
+  },
+  {
+    "name": "badan hukum",
+    "trans": [
+      "名. 法人"
+    ]
+  },
+  {
+    "name": "pinjam nama",
+    "trans": [
+      "动. 借用别人名义（股份代持；法律上代持协议无效）"
+    ]
+  },
+  {
+    "name": "perusahaan swasta",
+    "trans": [
+      "名. 私营企业，民企"
+    ]
+  },
+  {
+    "name": "BUMN",
+    "trans": [
+      "名. 国有企业（Badan Usaha Milik Negara 的缩写）"
+    ]
+  },
+  {
+    "name": "UMKM",
+    "trans": [
+      "名. 中小微企业（Usaha Mikro Kecil dan Menengah 的缩写）"
+    ]
+  },
+  {
+    "name": "usaha keluarga",
+    "trans": [
+      "名. 家族生意"
+    ]
+  },
+  {
+    "name": "perusahaan rintisan",
+    "trans": [
+      "名. 初创公司（口语说 startup）"
+    ]
+  },
+  {
+    "name": "perusahaan induk",
+    "trans": [
+      "名. 母公司"
+    ]
+  },
+  {
+    "name": "anak perusahaan",
+    "trans": [
+      "名. 子公司"
+    ]
+  },
+  {
+    "name": "perusahaan patungan",
+    "trans": [
+      "名. 合资公司（口语也说 joint venture）"
+    ]
+  },
+  {
+    "name": "PMA",
+    "trans": [
+      "名. 外商投资（Penanaman Modal Asing 的缩写），外资企业"
+    ]
+  },
+  {
+    "name": "PMDN",
+    "trans": [
+      "名. 国内投资（Penanaman Modal Dalam Negeri 的缩写），内资企业"
+    ]
+  },
+  {
+    "name": "direksi",
+    "trans": [
+      "名. 董事会，公司管理层（负责经营）"
+    ]
+  },
+  {
+    "name": "komisaris",
+    "trans": [
+      "名. 监事（印尼公司里监督董事的人）"
+    ]
+  },
+  {
+    "name": "dewan komisaris",
+    "trans": [
+      "名. 监事会"
+    ]
+  },
+  {
+    "name": "pemegang saham",
+    "trans": [
+      "名. 股东"
+    ]
+  },
+  {
+    "name": "pemegang saham mayoritas",
+    "trans": [
+      "名. 大股东，控股股东"
+    ]
+  },
+  {
+    "name": "saham",
+    "trans": [
+      "名. 股份，股票"
+    ]
+  },
+  {
+    "name": "RUPS",
+    "trans": [
+      "名. 股东大会（Rapat Umum Pemegang Saham 的缩写）"
+    ]
+  },
+  {
+    "name": "dividen",
+    "trans": [
+      "名. 股息，分红"
+    ]
+  },
+  {
+    "name": "pendiri",
+    "trans": [
+      "名. 创始人"
+    ]
+  },
+  {
+    "name": "mendirikan",
+    "trans": [
+      "动. 创办，成立"
+    ]
+  },
+  {
+    "name": "pendirian",
+    "trans": [
+      "名. 成立，设立"
+    ]
+  },
+  {
+    "name": "akta pendirian",
+    "trans": [
+      "名. 公司成立证书（公证人出具）"
+    ]
+  },
+  {
+    "name": "anggaran dasar",
+    "trans": [
+      "名. 公司章程"
+    ]
+  },
+  {
+    "name": "modal dasar",
+    "trans": [
+      "名. 注册资本（章程里定的总额）"
+    ]
+  },
+  {
+    "name": "modal disetor",
+    "trans": [
+      "名. 实缴资本"
+    ]
+  },
+  {
+    "name": "menyetor modal",
+    "trans": [
+      "动. 注资，缴纳出资"
+    ]
+  },
+  {
+    "name": "menanamkan modal",
+    "trans": [
+      "动. 投资，投入资金"
+    ]
+  },
+  {
+    "name": "investor",
+    "trans": [
+      "名. 投资人，投资方"
+    ]
+  },
+  {
+    "name": "investasi",
+    "trans": [
+      "名. 投资"
+    ]
+  },
+  {
+    "name": "NIB",
+    "trans": [
+      "名. 企业识别号（Nomor Induk Berusaha 的缩写，相当于营业执照）"
+    ]
+  },
+  {
+    "name": "OSS",
+    "trans": [
+      "名. 印尼政府的网上营业许可系统（英语缩写）"
+    ]
+  },
+  {
+    "name": "KBLI",
+    "trans": [
+      "名. 印尼标准行业分类代码（缩写）"
+    ]
+  },
+  {
+    "name": "izin usaha",
+    "trans": [
+      "名. 营业许可"
+    ]
+  },
+  {
+    "name": "perizinan",
+    "trans": [
+      "名. 各类许可手续"
+    ]
+  },
+  {
+    "name": "dicabut",
+    "trans": [
+      "动. （证照、许可）被吊销"
+    ]
+  },
+  {
+    "name": "BKPM",
+    "trans": [
+      "名. 投资协调委员会（缩写，管外资，现在和投资部是一家）"
+    ]
+  },
+  {
+    "name": "LKPM",
+    "trans": [
+      "名. 投资活动报告（缩写，企业定期向政府提交）"
+    ]
+  },
+  {
+    "name": "Kadin",
+    "trans": [
+      "名. 印尼工商会（缩写）"
+    ]
+  },
+  {
+    "name": "TKDN",
+    "trans": [
+      "名. 国产化率（Tingkat Komponen Dalam Negeri 的缩写，投标常要求）"
+    ]
+  },
+  {
+    "name": "kebijakan",
+    "trans": [
+      "名. 政策，公司规定"
+    ]
+  },
+  {
+    "name": "regulasi",
+    "trans": [
+      "名. 法规，监管规定"
+    ]
+  },
+  {
+    "name": "instansi",
+    "trans": [
+      "名. 政府机关，单位"
+    ]
+  },
+  {
+    "name": "dinas",
+    "trans": [
+      "名. （地方政府的）局；公务"
+    ]
+  },
+  {
+    "name": "audiensi",
+    "trans": [
+      "名. （对官员、领导的）正式拜会"
+    ]
+  },
+  {
+    "name": "pejabat",
+    "trans": [
+      "名. 官员"
+    ]
+  },
+  {
+    "name": "struktur organisasi",
+    "trans": [
+      "名. 组织架构"
+    ]
+  },
+  {
+    "name": "bergerak di bidang",
+    "trans": [
+      "短语. 从事……行业"
+    ]
+  },
+  {
+    "name": "bidang usaha",
+    "trans": [
+      "名. 经营范围，行业领域"
+    ]
+  },
+  {
+    "name": "alamat terdaftar",
+    "trans": [
+      "名. 注册地址"
+    ]
+  },
+  {
+    "name": "kantor virtual",
+    "trans": [
+      "名. 虚拟办公室（只租地址）"
+    ]
+  },
+  {
+    "name": "kawasan industri",
+    "trans": [
+      "名. 工业园区"
+    ]
+  },
+  {
+    "name": "membuka cabang",
+    "trans": [
+      "动. 开分公司，开分店"
+    ]
+  },
+  {
+    "name": "mengakuisisi",
+    "trans": [
+      "动. 收购"
+    ]
+  },
+  {
+    "name": "akuisisi",
+    "trans": [
+      "名. 收购（名词）"
+    ]
+  },
+  {
+    "name": "triliun",
+    "trans": [
+      "数. 万亿"
+    ]
+  },
+  {
+    "name": "merger",
+    "trans": [
+      "名. 合并"
+    ]
+  },
+  {
+    "name": "mengambil alih",
+    "trans": [
+      "动. 接管，接手"
+    ]
+  },
+  {
+    "name": "bangkrut",
+    "trans": [
+      "形. 破产的，倒闭的"
+    ]
+  },
+  {
+    "name": "pailit",
+    "trans": [
+      "形. 被法院宣告破产的"
+    ]
+  },
+  {
+    "name": "bursa efek",
+    "trans": [
+      "名. 证券交易所"
+    ]
+  },
+  {
+    "name": "visi dan misi",
+    "trans": [
+      "名. 愿景和使命"
+    ]
+  },
+  {
+    "name": "budaya perusahaan",
+    "trans": [
+      "名. 企业文化"
+    ]
+  },
+  {
+    "name": "transparan",
+    "trans": [
+      "形. 透明的，公开的"
+    ]
+  },
+  {
+    "name": "suap",
+    "trans": [
+      "名. 贿赂"
+    ]
+  },
+  {
+    "name": "gratifikasi",
+    "trans": [
+      "名. 给公职人员的好处费、礼品（可能构成受贿）"
+    ]
+  },
+  {
+    "name": "kode etik",
+    "trans": [
+      "名. 行为准则，职业操守"
+    ]
+  },
+  {
+    "name": "konflik kepentingan",
+    "trans": [
+      "名. 利益冲突"
+    ]
+  }
+]

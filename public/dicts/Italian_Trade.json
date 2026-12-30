@@ -1,0 +1,1886 @@
+[
+  {
+    "name": "l'importazione",
+    "trans": [
+      "名. 进口"
+    ]
+  },
+  {
+    "name": "l'esportazione",
+    "trans": [
+      "名. 出口"
+    ]
+  },
+  {
+    "name": "importare",
+    "trans": [
+      "动. 进口"
+    ]
+  },
+  {
+    "name": "esportare",
+    "trans": [
+      "动. 出口"
+    ]
+  },
+  {
+    "name": "l'importatore",
+    "trans": [
+      "名. 进口商"
+    ]
+  },
+  {
+    "name": "l'esportatore",
+    "trans": [
+      "名. 出口商"
+    ]
+  },
+  {
+    "name": "il commercio estero",
+    "trans": [
+      "名. 对外贸易"
+    ]
+  },
+  {
+    "name": "il distributore",
+    "trans": [
+      "名. 经销商；自动售货机"
+    ]
+  },
+  {
+    "name": "l'agente di commercio",
+    "trans": [
+      "名. 销售代理（阴阳同形）"
+    ]
+  },
+  {
+    "name": "la provvigione",
+    "trans": [
+      "名. 佣金"
+    ]
+  },
+  {
+    "name": "il produttore",
+    "trans": [
+      "名. 生产商，厂家"
+    ]
+  },
+  {
+    "name": "la controparte",
+    "trans": [
+      "名. 对方（合同、谈判）"
+    ]
+  },
+  {
+    "name": "la richiesta di offerta",
+    "trans": [
+      "名. 询价"
+    ]
+  },
+  {
+    "name": "la quotazione",
+    "trans": [
+      "名. 报价；行情"
+    ]
+  },
+  {
+    "name": "il prezzo unitario",
+    "trans": [
+      "名. 单价"
+    ]
+  },
+  {
+    "name": "il quantitativo minimo",
+    "trans": [
+      "名. 最小起订量"
+    ]
+  },
+  {
+    "name": "l'accordo quadro",
+    "trans": [
+      "名. 框架协议"
+    ]
+  },
+  {
+    "name": "l'esclusiva",
+    "trans": [
+      "名. 独家权"
+    ]
+  },
+  {
+    "name": "la proforma",
+    "trans": [
+      "名. 形式发票"
+    ]
+  },
+  {
+    "name": "la fattura commerciale",
+    "trans": [
+      "名. 商业发票"
+    ]
+  },
+  {
+    "name": "la distinta di carico",
+    "trans": [
+      "名. 装箱单（单证上常直接写 packing list）"
+    ]
+  },
+  {
+    "name": "la polizza di carico",
+    "trans": [
+      "名. 提单（海运）"
+    ]
+  },
+  {
+    "name": "il certificato di origine",
+    "trans": [
+      "名. 原产地证书"
+    ]
+  },
+  {
+    "name": "la dichiarazione doganale",
+    "trans": [
+      "名. 报关单"
+    ]
+  },
+  {
+    "name": "lo sdoganamento",
+    "trans": [
+      "名. 清关"
+    ]
+  },
+  {
+    "name": "sdoganare",
+    "trans": [
+      "动. 清关"
+    ]
+  },
+  {
+    "name": "lo spedizioniere",
+    "trans": [
+      "名. 货运代理"
+    ]
+  },
+  {
+    "name": "il dazio",
+    "trans": [
+      "名. 关税"
+    ]
+  },
+  {
+    "name": "il codice doganale",
+    "trans": [
+      "名. 海关编码"
+    ]
+  },
+  {
+    "name": "spedire via mare",
+    "trans": [
+      "短语. 海运"
+    ]
+  },
+  {
+    "name": "spedire via aerea",
+    "trans": [
+      "短语. 空运"
+    ]
+  },
+  {
+    "name": "il container",
+    "trans": [
+      "名. 集装箱"
+    ]
+  },
+  {
+    "name": "l'imballaggio",
+    "trans": [
+      "名. 包装（运输用）"
+    ]
+  },
+  {
+    "name": "imballare",
+    "trans": [
+      "动. 打包，装箱"
+    ]
+  },
+  {
+    "name": "la cassa di legno",
+    "trans": [
+      "名. 木箱"
+    ]
+  },
+  {
+    "name": "il peso lordo",
+    "trans": [
+      "名. 毛重"
+    ]
+  },
+  {
+    "name": "il peso netto",
+    "trans": [
+      "名. 净重"
+    ]
+  },
+  {
+    "name": "franco fabbrica",
+    "trans": [
+      "短语. 工厂交货（EXW）"
+    ]
+  },
+  {
+    "name": "franco a bordo",
+    "trans": [
+      "短语. 船上交货（FOB）"
+    ]
+  },
+  {
+    "name": "a carico di",
+    "trans": [
+      "短语. 由……承担"
+    ]
+  },
+  {
+    "name": "i termini di consegna",
+    "trans": [
+      "名. 交货条件，交货期（复数）"
+    ]
+  },
+  {
+    "name": "il tempo di consegna",
+    "trans": [
+      "名. 交货时间"
+    ]
+  },
+  {
+    "name": "la data di consegna",
+    "trans": [
+      "名. 交货日期"
+    ]
+  },
+  {
+    "name": "la consegna parziale",
+    "trans": [
+      "名. 分批交货"
+    ]
+  },
+  {
+    "name": "il ritardo di consegna",
+    "trans": [
+      "名. 延迟交货"
+    ]
+  },
+  {
+    "name": "la penale",
+    "trans": [
+      "名. 违约金"
+    ]
+  },
+  {
+    "name": "i termini di pagamento",
+    "trans": [
+      "名. 付款条件（复数）"
+    ]
+  },
+  {
+    "name": "la lettera di credito",
+    "trans": [
+      "名. 信用证"
+    ]
+  },
+  {
+    "name": "il pagamento anticipato",
+    "trans": [
+      "名. 预付"
+    ]
+  },
+  {
+    "name": "a trenta giorni",
+    "trans": [
+      "短语. 三十天账期"
+    ]
+  },
+  {
+    "name": "il tasso di cambio",
+    "trans": [
+      "名. 汇率"
+    ]
+  },
+  {
+    "name": "l'insoluto",
+    "trans": [
+      "名. 未收回的账款"
+    ]
+  },
+  {
+    "name": "la contestazione",
+    "trans": [
+      "名. 质量异议；争议"
+    ]
+  },
+  {
+    "name": "la merce danneggiata",
+    "trans": [
+      "名. 受损货物"
+    ]
+  },
+  {
+    "name": "conforme a",
+    "trans": [
+      "短语. 符合"
+    ]
+  },
+  {
+    "name": "la nota di credito",
+    "trans": [
+      "名. 贷项通知单，红字发票"
+    ]
+  },
+  {
+    "name": "lo stand",
+    "trans": [
+      "名. 展位"
+    ]
+  },
+  {
+    "name": "il padiglione",
+    "trans": [
+      "名. 展馆"
+    ]
+  },
+  {
+    "name": "l'espositore",
+    "trans": [
+      "名. 参展商；陈列架"
+    ]
+  },
+  {
+    "name": "il pass",
+    "trans": [
+      "名. 入场证"
+    ]
+  },
+  {
+    "name": "la dimostrazione",
+    "trans": [
+      "名. 演示"
+    ]
+  },
+  {
+    "name": "il potenziale cliente",
+    "trans": [
+      "名. 潜在客户"
+    ]
+  },
+  {
+    "name": "la visita in fabbrica",
+    "trans": [
+      "名. 参观工厂"
+    ]
+  },
+  {
+    "name": "fissare un incontro",
+    "trans": [
+      "短语. 约见面"
+    ]
+  },
+  {
+    "name": "in attesa di un riscontro",
+    "trans": [
+      "短语. 盼复（信末）"
+    ]
+  },
+  {
+    "name": "restiamo a disposizione",
+    "trans": [
+      "短语. 随时为您效劳（信末）"
+    ]
+  },
+  {
+    "name": "come da accordi",
+    "trans": [
+      "短语. 按约定"
+    ]
+  },
+  {
+    "name": "lo stabilimento",
+    "trans": [
+      "名. 工厂，厂区"
+    ]
+  },
+  {
+    "name": "il capannone",
+    "trans": [
+      "名. 厂房"
+    ]
+  },
+  {
+    "name": "la linea di produzione",
+    "trans": [
+      "名. 生产线"
+    ]
+  },
+  {
+    "name": "il ciclo di lavorazione",
+    "trans": [
+      "名. 加工周期，工序"
+    ]
+  },
+  {
+    "name": "la lavorazione",
+    "trans": [
+      "名. 加工"
+    ]
+  },
+  {
+    "name": "la macchina utensile",
+    "trans": [
+      "名. 机床"
+    ]
+  },
+  {
+    "name": "la fresatrice",
+    "trans": [
+      "名. 铣床"
+    ]
+  },
+  {
+    "name": "la pressa",
+    "trans": [
+      "名. 压力机，冲床"
+    ]
+  },
+  {
+    "name": "la rettificatrice",
+    "trans": [
+      "名. 磨床"
+    ]
+  },
+  {
+    "name": "la sega",
+    "trans": [
+      "名. 锯"
+    ]
+  },
+  {
+    "name": "la saldatrice",
+    "trans": [
+      "名. 焊机"
+    ]
+  },
+  {
+    "name": "saldare",
+    "trans": [
+      "动. 焊接；付清"
+    ]
+  },
+  {
+    "name": "la saldatura",
+    "trans": [
+      "名. 焊接，焊缝"
+    ]
+  },
+  {
+    "name": "il controllo numerico",
+    "trans": [
+      "名. 数控"
+    ]
+  },
+  {
+    "name": "il taglio laser",
+    "trans": [
+      "名. 激光切割"
+    ]
+  },
+  {
+    "name": "lo stampo",
+    "trans": [
+      "名. 模具"
+    ]
+  },
+  {
+    "name": "lo stampaggio",
+    "trans": [
+      "名. 注塑，冲压"
+    ]
+  },
+  {
+    "name": "la fonderia",
+    "trans": [
+      "名. 铸造厂"
+    ]
+  },
+  {
+    "name": "il robot",
+    "trans": [
+      "名. 机器人"
+    ]
+  },
+  {
+    "name": "il nastro trasportatore",
+    "trans": [
+      "名. 传送带"
+    ]
+  },
+  {
+    "name": "la confezionatrice",
+    "trans": [
+      "名. 包装机"
+    ]
+  },
+  {
+    "name": "l'etichettatrice",
+    "trans": [
+      "名. 贴标机"
+    ]
+  },
+  {
+    "name": "il motore elettrico",
+    "trans": [
+      "名. 电动机"
+    ]
+  },
+  {
+    "name": "la pompa",
+    "trans": [
+      "名. 泵"
+    ]
+  },
+  {
+    "name": "la valvola",
+    "trans": [
+      "名. 阀门"
+    ]
+  },
+  {
+    "name": "il cilindro",
+    "trans": [
+      "名. 气缸，油缸；圆柱"
+    ]
+  },
+  {
+    "name": "il compressore",
+    "trans": [
+      "名. 空气压缩机"
+    ]
+  },
+  {
+    "name": "il cuscinetto",
+    "trans": [
+      "名. 轴承"
+    ]
+  },
+  {
+    "name": "l'ingranaggio",
+    "trans": [
+      "名. 齿轮"
+    ]
+  },
+  {
+    "name": "la cinghia",
+    "trans": [
+      "名. 传动带"
+    ]
+  },
+  {
+    "name": "la molla",
+    "trans": [
+      "名. 弹簧"
+    ]
+  },
+  {
+    "name": "il bullone",
+    "trans": [
+      "名. 螺栓"
+    ]
+  },
+  {
+    "name": "il dado",
+    "trans": [
+      "名. 螺母；骰子"
+    ]
+  },
+  {
+    "name": "la rondella",
+    "trans": [
+      "名. 垫圈"
+    ]
+  },
+  {
+    "name": "la guarnizione",
+    "trans": [
+      "名. 密封圈，垫片"
+    ]
+  },
+  {
+    "name": "il quadro elettrico",
+    "trans": [
+      "名. 配电柜"
+    ]
+  },
+  {
+    "name": "il sensore",
+    "trans": [
+      "名. 传感器"
+    ]
+  },
+  {
+    "name": "il pulsante di emergenza",
+    "trans": [
+      "名. 急停按钮"
+    ]
+  },
+  {
+    "name": "il pannello di controllo",
+    "trans": [
+      "名. 控制面板"
+    ]
+  },
+  {
+    "name": "la tolleranza",
+    "trans": [
+      "名. 公差；容忍"
+    ]
+  },
+  {
+    "name": "il diametro",
+    "trans": [
+      "名. 直径"
+    ]
+  },
+  {
+    "name": "la lamiera",
+    "trans": [
+      "名. 金属板，钢板"
+    ]
+  },
+  {
+    "name": "l'acciaio inox",
+    "trans": [
+      "名. 不锈钢"
+    ]
+  },
+  {
+    "name": "il rame",
+    "trans": [
+      "名. 铜"
+    ]
+  },
+  {
+    "name": "l'ottone",
+    "trans": [
+      "名. 黄铜"
+    ]
+  },
+  {
+    "name": "la ghisa",
+    "trans": [
+      "名. 铸铁"
+    ]
+  },
+  {
+    "name": "il semilavorato",
+    "trans": [
+      "名. 半成品"
+    ]
+  },
+  {
+    "name": "il prodotto finito",
+    "trans": [
+      "名. 成品"
+    ]
+  },
+  {
+    "name": "il montaggio",
+    "trans": [
+      "名. 安装，组装"
+    ]
+  },
+  {
+    "name": "collaudare",
+    "trans": [
+      "动. 试机验收"
+    ]
+  },
+  {
+    "name": "la messa in funzione",
+    "trans": [
+      "名. 投入运行，调试启动"
+    ]
+  },
+  {
+    "name": "avviare",
+    "trans": [
+      "动. 启动"
+    ]
+  },
+  {
+    "name": "la taratura",
+    "trans": [
+      "名. 校准"
+    ]
+  },
+  {
+    "name": "lubrificare",
+    "trans": [
+      "动. 上润滑油"
+    ]
+  },
+  {
+    "name": "il fermo macchina",
+    "trans": [
+      "名. 停机"
+    ]
+  },
+  {
+    "name": "il manuale d'uso",
+    "trans": [
+      "名. 使用说明书"
+    ]
+  },
+  {
+    "name": "il disegno tecnico",
+    "trans": [
+      "名. 工程图"
+    ]
+  },
+  {
+    "name": "la norma",
+    "trans": [
+      "名. 标准，规范"
+    ]
+  },
+  {
+    "name": "scartare",
+    "trans": [
+      "动. 淘汰，报废；拆（包装）"
+    ]
+  },
+  {
+    "name": "la certificazione",
+    "trans": [
+      "名. 认证"
+    ]
+  },
+  {
+    "name": "il brevetto",
+    "trans": [
+      "名. 专利"
+    ]
+  },
+  {
+    "name": "il fatturato",
+    "trans": [
+      "名. 营业额"
+    ]
+  },
+  {
+    "name": "la capacità produttiva",
+    "trans": [
+      "名. 产能"
+    ]
+  },
+  {
+    "name": "in serie",
+    "trans": [
+      "短语. 批量（生产）"
+    ]
+  },
+  {
+    "name": "il responsabile di produzione",
+    "trans": [
+      "名. 生产主管（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il caporeparto",
+    "trans": [
+      "名. 车间主任，工段长"
+    ]
+  },
+  {
+    "name": "i dispositivi di protezione",
+    "trans": [
+      "名. 防护用品（复数）"
+    ]
+  },
+  {
+    "name": "i guanti da lavoro",
+    "trans": [
+      "名. 劳保手套（复数）"
+    ]
+  },
+  {
+    "name": "gli occhiali protettivi",
+    "trans": [
+      "名. 护目镜（复数）"
+    ]
+  },
+  {
+    "name": "le cuffie antirumore",
+    "trans": [
+      "名. 防噪耳罩（复数）"
+    ]
+  },
+  {
+    "name": "il grossista",
+    "trans": [
+      "名. 批发商，大经销商（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il listino prezzi",
+    "trans": [
+      "名. 价目表，报价单"
+    ]
+  },
+  {
+    "name": "il campione",
+    "trans": [
+      "名. 样品"
+    ]
+  },
+  {
+    "name": "la trattativa",
+    "trans": [
+      "名. 谈判，商谈"
+    ]
+  },
+  {
+    "name": "trattare",
+    "trans": [
+      "动. 谈价，商谈"
+    ]
+  },
+  {
+    "name": "il margine",
+    "trans": [
+      "名. 利润空间"
+    ]
+  },
+  {
+    "name": "la spedizione",
+    "trans": [
+      "名. 发货，托运"
+    ]
+  },
+  {
+    "name": "il pallet",
+    "trans": [
+      "名. 托盘，栈板"
+    ]
+  },
+  {
+    "name": "il muletto",
+    "trans": [
+      "名. 叉车"
+    ]
+  },
+  {
+    "name": "fragile",
+    "trans": [
+      "形. 易碎的"
+    ]
+  },
+  {
+    "name": "il carico",
+    "trans": [
+      "名. 货物，一车或一船货"
+    ]
+  },
+  {
+    "name": "la tonnellata",
+    "trans": [
+      "名. 吨"
+    ]
+  },
+  {
+    "name": "sollecitare",
+    "trans": [
+      "动. 催，催促"
+    ]
+  },
+  {
+    "name": "l'acconto",
+    "trans": [
+      "名. 定金，预付款"
+    ]
+  },
+  {
+    "name": "il saldo",
+    "trans": [
+      "名. 尾款"
+    ]
+  },
+  {
+    "name": "difettoso",
+    "trans": [
+      "形. 有缺陷的，残次的"
+    ]
+  },
+  {
+    "name": "la fiera",
+    "trans": [
+      "名. 展会，博览会"
+    ]
+  },
+  {
+    "name": "l'interprete",
+    "trans": [
+      "名. 口译员（阴阳同形）"
+    ]
+  },
+  {
+    "name": "in allegato",
+    "trans": [
+      "短语. 附件是，随信附上"
+    ]
+  },
+  {
+    "name": "l'officina",
+    "trans": [
+      "名. 车间"
+    ]
+  },
+  {
+    "name": "il tornio",
+    "trans": [
+      "名. 车床"
+    ]
+  },
+  {
+    "name": "il trapano",
+    "trans": [
+      "名. 钻床，电钻"
+    ]
+  },
+  {
+    "name": "l'albero",
+    "trans": [
+      "名. 轴（传动）；树"
+    ]
+  },
+  {
+    "name": "la catena",
+    "trans": [
+      "名. 链条"
+    ]
+  },
+  {
+    "name": "la vite",
+    "trans": [
+      "名. 螺丝，螺钉"
+    ]
+  },
+  {
+    "name": "il tubo",
+    "trans": [
+      "名. 管子，管道"
+    ]
+  },
+  {
+    "name": "il cavo",
+    "trans": [
+      "名. 电缆"
+    ]
+  },
+  {
+    "name": "l'interruttore",
+    "trans": [
+      "名. 开关，电闸"
+    ]
+  },
+  {
+    "name": "il pezzo di ricambio",
+    "trans": [
+      "名. 备件"
+    ]
+  },
+  {
+    "name": "la tensione",
+    "trans": [
+      "名. 电压；张力"
+    ]
+  },
+  {
+    "name": "la potenza",
+    "trans": [
+      "名. 功率"
+    ]
+  },
+  {
+    "name": "la pressione",
+    "trans": [
+      "名. 压力，气压"
+    ]
+  },
+  {
+    "name": "la velocità",
+    "trans": [
+      "名. 速度，转速"
+    ]
+  },
+  {
+    "name": "la portata",
+    "trans": [
+      "名. 承重，起重量"
+    ]
+  },
+  {
+    "name": "lo spessore",
+    "trans": [
+      "名. 厚度，板厚"
+    ]
+  },
+  {
+    "name": "l'alluminio",
+    "trans": [
+      "名. 铝，铝材"
+    ]
+  },
+  {
+    "name": "la gomma",
+    "trans": [
+      "名. 橡胶"
+    ]
+  },
+  {
+    "name": "la materia prima",
+    "trans": [
+      "名. 原材料"
+    ]
+  },
+  {
+    "name": "montare",
+    "trans": [
+      "动. 安装，组装"
+    ]
+  },
+  {
+    "name": "smontare",
+    "trans": [
+      "动. 拆卸，拆开"
+    ]
+  },
+  {
+    "name": "il collaudo",
+    "trans": [
+      "名. 试机，验收"
+    ]
+  },
+  {
+    "name": "spegnere",
+    "trans": [
+      "动. 关掉（机器）"
+    ]
+  },
+  {
+    "name": "regolare",
+    "trans": [
+      "动. 调节，校正"
+    ]
+  },
+  {
+    "name": "la manutenzione",
+    "trans": [
+      "名. 保养，维护"
+    ]
+  },
+  {
+    "name": "il guasto",
+    "trans": [
+      "名. 故障，毛病"
+    ]
+  },
+  {
+    "name": "l'usura",
+    "trans": [
+      "名. 磨损，损耗"
+    ]
+  },
+  {
+    "name": "la scheda tecnica",
+    "trans": [
+      "名. 技术参数表"
+    ]
+  },
+  {
+    "name": "la marcatura CE",
+    "trans": [
+      "名. CE 标志（欧盟）"
+    ]
+  },
+  {
+    "name": "il controllo qualità",
+    "trans": [
+      "名. 质检，质量检验"
+    ]
+  },
+  {
+    "name": "il lotto",
+    "trans": [
+      "名. 批次，批号"
+    ]
+  },
+  {
+    "name": "su misura",
+    "trans": [
+      "短语. 定制的"
+    ]
+  },
+  {
+    "name": "l'operaio",
+    "trans": [
+      "名. 工人（阴性 operaia）"
+    ]
+  },
+  {
+    "name": "il tecnico",
+    "trans": [
+      "名. 技术员，技师"
+    ]
+  },
+  {
+    "name": "il casco",
+    "trans": [
+      "名. 安全帽"
+    ]
+  },
+  {
+    "name": "il catalogo",
+    "trans": [
+      "名. 产品目录"
+    ]
+  },
+  {
+    "name": "il cliente",
+    "trans": [
+      "名. 客户"
+    ]
+  },
+  {
+    "name": "il prezzo",
+    "trans": [
+      "名. 价格，单价"
+    ]
+  },
+  {
+    "name": "lo sconto",
+    "trans": [
+      "名. 折扣，优惠"
+    ]
+  },
+  {
+    "name": "l'offerta",
+    "trans": [
+      "名. 报价"
+    ]
+  },
+  {
+    "name": "ordinare",
+    "trans": [
+      "动. 订购，下单"
+    ]
+  },
+  {
+    "name": "la macchina",
+    "trans": [
+      "名. 机器"
+    ]
+  },
+  {
+    "name": "il motore",
+    "trans": [
+      "名. 电机，发动机"
+    ]
+  },
+  {
+    "name": "l'olio",
+    "trans": [
+      "名. 机油，油"
+    ]
+  },
+  {
+    "name": "l'aria",
+    "trans": [
+      "名. 空气，气源"
+    ]
+  },
+  {
+    "name": "la dogana",
+    "trans": [
+      "名. 海关（进出口）"
+    ]
+  },
+  {
+    "name": "la nave",
+    "trans": [
+      "名. 船，货轮"
+    ]
+  },
+  {
+    "name": "il porto",
+    "trans": [
+      "名. 港口，码头"
+    ]
+  },
+  {
+    "name": "il camion",
+    "trans": [
+      "名. 卡车，货车"
+    ]
+  },
+  {
+    "name": "consegnare",
+    "trans": [
+      "动. 交货"
+    ]
+  },
+  {
+    "name": "la scadenza",
+    "trans": [
+      "名. 付款到期日"
+    ]
+  },
+  {
+    "name": "il modello",
+    "trans": [
+      "名. 型号，款式"
+    ]
+  },
+  {
+    "name": "la temperatura",
+    "trans": [
+      "名. 温度（机器、模具）"
+    ]
+  },
+  {
+    "name": "la misura",
+    "trans": [
+      "名. 尺寸，规格"
+    ]
+  },
+  {
+    "name": "rotto",
+    "trans": [
+      "形. 坏的，断的"
+    ]
+  },
+  {
+    "name": "la plastica",
+    "trans": [
+      "名. 塑料（材料）"
+    ]
+  },
+  {
+    "name": "la batteria",
+    "trans": [
+      "名. 电池"
+    ]
+  },
+  {
+    "name": "la garanzia",
+    "trans": [
+      "名. 质保"
+    ]
+  },
+  {
+    "name": "l'assistenza",
+    "trans": [
+      "名. 售后服务"
+    ]
+  },
+  {
+    "name": "gentile",
+    "trans": [
+      "形. 尊敬的（信件开头）；客气的"
+    ]
+  },
+  {
+    "name": "l'acciaio",
+    "trans": [
+      "名. 钢"
+    ]
+  },
+  {
+    "name": "la bozza",
+    "trans": [
+      "名. 草案（合同等），初稿"
+    ]
+  },
+  {
+    "name": "le istruzioni",
+    "trans": [
+      "名. 说明，操作说明（复数）"
+    ]
+  },
+  {
+    "name": "gli attrezzi",
+    "trans": [
+      "名. 工具（复数）"
+    ]
+  },
+  {
+    "name": "la chiave inglese",
+    "trans": [
+      "名. 活动扳手"
+    ]
+  },
+  {
+    "name": "la società",
+    "trans": [
+      "名. 公司；社会"
+    ]
+  },
+  {
+    "name": "il pericolo",
+    "trans": [
+      "名. 危险（操作时）"
+    ]
+  },
+  {
+    "name": "il costo",
+    "trans": [
+      "名. 成本，费用"
+    ]
+  },
+  {
+    "name": "la vendita",
+    "trans": [
+      "名. 销售"
+    ]
+  },
+  {
+    "name": "l'investimento",
+    "trans": [
+      "名. 投资（设备、业务）"
+    ]
+  },
+  {
+    "name": "la produzione",
+    "trans": [
+      "名. 生产（工厂）"
+    ]
+  },
+  {
+    "name": "il preventivo",
+    "trans": [
+      "名. 报价，预算单"
+    ]
+  },
+  {
+    "name": "il pezzo",
+    "trans": [
+      "名. 零件；件，个"
+    ]
+  },
+  {
+    "name": "il foro",
+    "trans": [
+      "名. 孔"
+    ]
+  },
+  {
+    "name": "il reparto",
+    "trans": [
+      "名. 车间，部门"
+    ]
+  },
+  {
+    "name": "l'etichetta",
+    "trans": [
+      "名. 标签（货品）"
+    ]
+  },
+  {
+    "name": "il filtro",
+    "trans": [
+      "名. 滤芯，过滤器"
+    ]
+  },
+  {
+    "name": "la gru",
+    "trans": [
+      "名. 起重机，吊车"
+    ]
+  },
+  {
+    "name": "il serbatoio",
+    "trans": [
+      "名. 罐，储液箱"
+    ]
+  },
+  {
+    "name": "la ruota",
+    "trans": [
+      "名. 轮子"
+    ]
+  },
+  {
+    "name": "la corrente",
+    "trans": [
+      "名. 电流，电"
+    ]
+  },
+  {
+    "name": "la spina",
+    "trans": [
+      "名. 插头"
+    ]
+  },
+  {
+    "name": "l'assicurazione",
+    "trans": [
+      "名. 保险（运输）"
+    ]
+  },
+  {
+    "name": "il documento",
+    "trans": [
+      "名. 单证，文件"
+    ]
+  },
+  {
+    "name": "il ritardo",
+    "trans": [
+      "名. 延误"
+    ]
+  },
+  {
+    "name": "spedire",
+    "trans": [
+      "动. 寄，发货"
+    ]
+  },
+  {
+    "name": "caricare",
+    "trans": [
+      "动. 装货；充电"
+    ]
+  },
+  {
+    "name": "scaricare",
+    "trans": [
+      "动. 卸货；下载"
+    ]
+  },
+  {
+    "name": "stringere",
+    "trans": [
+      "动. 拧紧；握紧"
+    ]
+  },
+  {
+    "name": "avvitare",
+    "trans": [
+      "动. 拧上（螺丝）"
+    ]
+  },
+  {
+    "name": "negoziare",
+    "trans": [
+      "动. 谈判，商谈"
+    ]
+  },
+  {
+    "name": "la valuta",
+    "trans": [
+      "名. 货币，外币"
+    ]
+  },
+  {
+    "name": "il dollaro",
+    "trans": [
+      "名. 美元"
+    ]
+  },
+  {
+    "name": "il chilo",
+    "trans": [
+      "名. 公斤"
+    ]
+  },
+  {
+    "name": "il millimetro",
+    "trans": [
+      "名. 毫米"
+    ]
+  },
+  {
+    "name": "la merce",
+    "trans": [
+      "名. 货物"
+    ]
+  },
+  {
+    "name": "il fornitore",
+    "trans": [
+      "名. 供应商"
+    ]
+  },
+  {
+    "name": "il prodotto",
+    "trans": [
+      "名. 产品"
+    ]
+  },
+  {
+    "name": "la qualità",
+    "trans": [
+      "名. 质量"
+    ]
+  },
+  {
+    "name": "la quantità",
+    "trans": [
+      "名. 数量"
+    ]
+  },
+  {
+    "name": "la fattura",
+    "trans": [
+      "名. 发票"
+    ]
+  },
+  {
+    "name": "la consegna",
+    "trans": [
+      "名. 交货，送达"
+    ]
+  },
+  {
+    "name": "il contratto",
+    "trans": [
+      "名. 合同"
+    ]
+  },
+  {
+    "name": "firmare",
+    "trans": [
+      "动. 签字"
+    ]
+  },
+  {
+    "name": "la firma",
+    "trans": [
+      "名. 签名"
+    ]
+  },
+  {
+    "name": "il magazzino",
+    "trans": [
+      "名. 仓库"
+    ]
+  },
+  {
+    "name": "la fabbrica",
+    "trans": [
+      "名. 工厂"
+    ]
+  },
+  {
+    "name": "il macchinario",
+    "trans": [
+      "名. 机器设备"
+    ]
+  },
+  {
+    "name": "l'azienda",
+    "trans": [
+      "名. 公司，企业（阴性）"
+    ]
+  },
+  {
+    "name": "l'impresa",
+    "trans": [
+      "名. 企业；壮举"
+    ]
+  },
+  {
+    "name": "la ditta",
+    "trans": [
+      "名. 公司，商号"
+    ]
+  },
+  {
+    "name": "il direttore",
+    "trans": [
+      "名. 主任，经理（阴性 direttrice）"
+    ]
+  },
+  {
+    "name": "il capo",
+    "trans": [
+      "名. 上司，领导"
+    ]
+  },
+  {
+    "name": "il collega",
+    "trans": [
+      "名. 同事（复数 -ghi）"
+    ]
+  },
+  {
+    "name": "l'ufficio",
+    "trans": [
+      "名. 办公室（阳性，复数 -ci）"
+    ]
+  },
+  {
+    "name": "la riunione",
+    "trans": [
+      "名. 会议"
+    ]
+  },
+  {
+    "name": "la telefonata",
+    "trans": [
+      "名. 一通电话"
+    ]
+  },
+  {
+    "name": "il bonifico",
+    "trans": [
+      "名. 转账"
+    ]
+  },
+  {
+    "name": "la banca",
+    "trans": [
+      "名. 银行（复数 -che）"
+    ]
+  },
+  {
+    "name": "pagare",
+    "trans": [
+      "动. 付钱"
+    ]
+  },
+  {
+    "name": "il pagamento",
+    "trans": [
+      "名. 付款"
+    ]
+  },
+  {
+    "name": "comprare",
+    "trans": [
+      "动. 买"
+    ]
+  },
+  {
+    "name": "vendere",
+    "trans": [
+      "动. 卖"
+    ]
+  },
+  {
+    "name": "la concorrenza",
+    "trans": [
+      "名. 竞争"
+    ]
+  },
+  {
+    "name": "il socio",
+    "trans": [
+      "名. 合伙人；会员（阴性 -a）"
+    ]
+  },
+  {
+    "name": "il trasporto",
+    "trans": [
+      "名. 运输"
+    ]
+  },
+  {
+    "name": "l'ordine",
+    "trans": [
+      "名. 订单；命令"
+    ]
+  },
+  {
+    "name": "il pacco",
+    "trans": [
+      "名. 包裹"
+    ]
+  },
+  {
+    "name": "la scatola",
+    "trans": [
+      "名. 盒子"
+    ]
+  },
+  {
+    "name": "il peso",
+    "trans": [
+      "名. 重量"
+    ]
+  },
+  {
+    "name": "il legno",
+    "trans": [
+      "名. 木头"
+    ]
+  },
+  {
+    "name": "il ferro",
+    "trans": [
+      "名. 铁"
+    ]
+  },
+  {
+    "name": "il martello",
+    "trans": [
+      "名. 锤子"
+    ]
+  },
+  {
+    "name": "il cacciavite",
+    "trans": [
+      "名. 螺丝刀"
+    ]
+  },
+  {
+    "name": "riparare",
+    "trans": [
+      "动. 修理"
+    ]
+  },
+  {
+    "name": "la riparazione",
+    "trans": [
+      "名. 修理"
+    ]
+  },
+  {
+    "name": "sostituire",
+    "trans": [
+      "动. 更换；代替"
+    ]
+  },
+  {
+    "name": "funzionare",
+    "trans": [
+      "动. 运转，好用"
+    ]
+  },
+  {
+    "name": "accendere",
+    "trans": [
+      "动. 打开（电器），点燃（不规则）"
+    ]
+  },
+  {
+    "name": "premere",
+    "trans": [
+      "动. 按"
+    ]
+  },
+  {
+    "name": "il pulsante",
+    "trans": [
+      "名. 按钮"
+    ]
+  },
+  {
+    "name": "il tasto",
+    "trans": [
+      "名. 按键"
+    ]
+  },
+  {
+    "name": "la sicurezza",
+    "trans": [
+      "名. 安全"
+    ]
+  },
+  {
+    "name": "il turno",
+    "trans": [
+      "名. 班次；轮到的次序"
+    ]
+  },
+  {
+    "name": "produrre",
+    "trans": [
+      "动. 生产"
+    ]
+  },
+  {
+    "name": "il marchio",
+    "trans": [
+      "名. 商标，品牌"
+    ]
+  },
+  {
+    "name": "il reclamo",
+    "trans": [
+      "名. 投诉"
+    ]
+  },
+  {
+    "name": "il reso",
+    "trans": [
+      "名. 退货"
+    ]
+  },
+  {
+    "name": "il biglietto da visita",
+    "trans": [
+      "名. 名片"
+    ]
+  },
+  {
+    "name": "urgente",
+    "trans": [
+      "形. 紧急的"
+    ]
+  },
+  {
+    "name": "disponibile",
+    "trans": [
+      "形. 有空的，可用的"
+    ]
+  },
+  {
+    "name": "l'ingegnere",
+    "trans": [
+      "名. 工程师"
+    ]
+  },
+  {
+    "name": "il corriere",
+    "trans": [
+      "名. 快递员，快递公司"
+    ]
+  },
+  {
+    "name": "l'altezza",
+    "trans": [
+      "名. 高度，身高"
+    ]
+  },
+  {
+    "name": "la larghezza",
+    "trans": [
+      "名. 宽度"
+    ]
+  },
+  {
+    "name": "la lunghezza",
+    "trans": [
+      "名. 长度"
+    ]
+  },
+  {
+    "name": "cordiali saluti",
+    "trans": [
+      "短语. 此致敬礼（邮件结尾）"
+    ]
+  },
+  {
+    "name": "il mercato",
+    "trans": [
+      "名. 市场"
+    ]
+  }
+]

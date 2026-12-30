@@ -123,7 +123,7 @@ docker compose up -d
 
 ### 词库 & 导入自定义词库
 
-内置 **800+ 本词典、70 万+ 词条**，从中小学课本、四六级、考研到雅思、托福、GRE，也有程序员常用词、编程语言 API 和日语、德语、韩语、法语、西班牙语等其他语言，[完整范围见下方](#-词库概览与-api-词库)。搜「红宝书」「人教版三年级」这样的叫法也能找到。
+内置 **800+ 本词典、70 万+ 词条**，从中小学课本、四六级、考研到雅思、托福、GRE，也有程序员常用词、编程语言 API 和日语、德语、韩语、法语、西班牙语、意大利语、葡萄牙语、印尼语等其他语言，[完整范围见下方](#-词库概览与-api-词库)。搜「红宝书」「人教版三年级」这样的叫法也能找到。
 
 没有你要的词典，可以粘贴文字，或拖入 Excel、CSV、TXT、Markdown 文件，导入自己的词库，也非常欢迎社区贡献更多的词库。
 
@@ -260,14 +260,14 @@ yarn build         # 生产环境构建（输出至 build/）
 
 目前内置 **800+ 本词典、70 万+ 词条**，完整列表可在网站「词库」页按分类浏览与搜索：
 
-| 分类              | 收录范围                                                                                                                                                                                                                                                                                                 |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **中小学**        | 人教版、外研版、译林版、沪教版、北师大版、冀教版、仁爱版、湘少版、闽教版、北京版、教科版（广州）、五四学制等新旧课本成套词汇，中考 / 高考核心词与短语                                                                                                                                                    |
-| **四六级 · 考研** | CET-4 / CET-6、考研大纲 / 红宝书 / 闪过、专四 / 专八、专升本 / 自考、PETS、写作和复试、教师资格证及主流大学英语教材                                                                                                                                                                                      |
-| **雅思 · 托福**   | IELTS（真经、王陆听力语料库等）、TOEFL、GRE、GMAT、SAT / ACT、PTE、KET / PET / FCE、CEFR C1/C2、BEC / TOEIC、多邻国                                                                                                                                                                                      |
-| **日常与专业**    | 常用高频词（COCA / Oxford / NGSL 等）、新概念英语（含青少版）、RAZ / EF 分级阅读、词根词缀、国际课程（数理化生、经济、商务、计算机、地理、AP 心理学）、做饭点餐、护肤网购、网络俚语、游戏英语、时政翻译、医学 / 护理 / 航空 / 航海 / 法律 / 外贸 / 会计 / 酒店 / 电气 / 施工 / IT 等专业词汇             |
-| **编程与 API**    | 程序员常用词、Linux 命令、OI / XCPC、JavaScript / Python / Java / Rust / C# / Go / SQL 常用 API 与关键字、AI 词汇                                                                                                                                                                                        |
-| **其他语言**      | 日语（五十音、N1–N5、高频词、标准日本语初级和中级、大家的日语初级、高考日语、数字和量词、汉字特殊读法、外来语、四字熟语、中日同形词、自他动词、在日生活、打工接客、动漫轻小说、新闻、日语留考，支持平文式与训令式罗马音）、德语、韩语、法语、西班牙语、哈萨克语（[哈拼](https://ha-pin.js.org)）、印尼语 |
+| 分类              | 收录范围                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **中小学**        | 人教版、外研版、译林版、沪教版、北师大版、冀教版、仁爱版、湘少版、闽教版、北京版、教科版（广州）、五四学制等新旧课本成套词汇，中考 / 高考核心词与短语                                                                                                                                                                                                                                                                 |
+| **四六级 · 考研** | CET-4 / CET-6、考研大纲 / 红宝书 / 闪过、专四 / 专八、专升本 / 自考、PETS、写作和复试、教师资格证及主流大学英语教材                                                                                                                                                                                                                                                                                                   |
+| **雅思 · 托福**   | IELTS（真经、王陆听力语料库等）、TOEFL、GRE、GMAT、SAT / ACT、PTE、KET / PET / FCE、CEFR C1/C2、BEC / TOEIC、多邻国                                                                                                                                                                                                                                                                                                   |
+| **日常与专业**    | 常用高频词（COCA / Oxford / NGSL 等）、新概念英语（含青少版）、RAZ / EF 分级阅读、词根词缀、国际课程（数理化生、经济、商务、计算机、地理、AP 心理学）、做饭点餐、护肤网购、网络俚语、游戏英语、时政翻译、医学 / 护理 / 航空 / 航海 / 法律 / 外贸 / 会计 / 酒店 / 电气 / 施工 / IT 等专业词汇                                                                                                                          |
+| **编程与 API**    | 程序员常用词、Linux 命令、OI / XCPC、JavaScript / Python / Java / Rust / C# / Go / SQL 常用 API 与关键字、AI 词汇                                                                                                                                                                                                                                                                                                     |
+| **其他语言**      | 日语（五十音、N1–N5、高频词、标准日本语初级和中级、大家的日语初级、高考日语、数字和量词、汉字特殊读法、外来语、四字熟语、中日同形词、自他动词、在日生活、打工接客、动漫轻小说、新闻、日语留考，支持平文式与训令式罗马音）、德语、韩语、法语、西班牙语、葡萄牙语、意大利语（入门到 B2、驾照理论、动词变化、新闻、口语、办事、餐馆、看病、租房、旅行、乐谱、歌剧等）、印尼语、哈萨克语（[哈拼](https://ha-pin.js.org)） |
 
 特别感谢早期及持续参与词库与 API 词库建设的社区贡献者（完整贡献记录见仓库提交历史）：
 
@@ -357,7 +357,11 @@ CEFR C1、C2 词汇选自 Octanove Learning Inc. 的 [Octanove Vocabulary Profil
 
 「法语常用词」和「法语进阶词」的选词和顺序参考 Boris New 和 Christophe Pallier 的 [Lexique 3.83](http://www.lexique.org) 词频，按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 使用；「西班牙语常用词」和「西班牙语进阶词」参考 [spanish_data](https://github.com/doozan/spanish_data) 的词频表，它由 [FrequencyWords](https://github.com/hermitdave/FrequencyWords) 整理而来，按 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 使用。我们去掉了人名、字母和粗话，补了一些词，顺序围着短文调整过；中文释义和例句是另外写的。这六本词典也按同样的协议提供。
 
-部分德语单词的读音（`public/sounds/de`）是预先合成的：用 [Piper](https://github.com/OHF-Voice/piper1-gpl) 的 [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) 音色生成，录音由 Thorsten Müller 以 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) 发布。部分西班牙语、法语单词的读音（`public/sounds/es`、`public/sounds/fr`）也这样合成：西班牙语用 [davefx](https://github.com/OHF-Voice/voice-datasets) 音色（[CC0](https://creativecommons.org/publicdomain/zero/1.0/)），法语用以 [SIWIS](https://datashare.is.ed.ac.uk/handle/10283/2353) 录音训练的音色（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。
+「印尼语进阶词汇 A2、B1、B2」按印尼教育和文化部 2017 年第 27 号令里对外印尼语课程第二到第四级的话题选词。印尼没有公布过分级词表，这三本不是官方词表。
+
+意大利语、葡萄牙语、印尼语的词典（「印尼语高频词汇」除外）按日常场景和难度选词，不是官方考试词表，每个词都有例句。「意大利语驾照理论」的用词对照过公开的练习题。「意大利语歌剧唱词」的例句多取自已进入公版的歌剧剧本，并注明出处。「意大利语口语、习语和手势」里的粗话有标注。葡萄牙语按葡萄牙的写法和读音，巴西的不同说法写在释义里。
+
+部分德语单词的读音（`public/sounds/de`）是预先合成的：用 [Piper](https://github.com/OHF-Voice/piper1-gpl) 的 [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) 音色生成，录音由 Thorsten Müller 以 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) 发布。部分西班牙语、法语单词的读音（`public/sounds/es`、`public/sounds/fr`）也这样合成：西班牙语用 [davefx](https://github.com/OHF-Voice/voice-datasets) 音色（[CC0](https://creativecommons.org/publicdomain/zero/1.0/)），法语用以 [SIWIS](https://datashare.is.ed.ac.uk/handle/10283/2353) 录音训练的音色（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。意大利语、葡萄牙语、印尼语里在线词典没有的单词（`public/sounds/it`、`public/sounds/pt`、`public/sounds/id`）用 [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) 合成，模型按 [OpenRAIL-M](https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE) 发布。
 
 「每日五词」的题目由 AI 编写、另由 AI 审过，单词的难度级别来自 CEFR-J Wordlist 1.5（东京外国语大学投野由纪夫研究室编制，可免费用于研究和商业用途，需注明出处），说明见 [src/resources/clueGuess](./src/resources/clueGuess/README.md)。
 

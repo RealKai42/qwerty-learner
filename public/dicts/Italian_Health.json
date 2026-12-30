@@ -1,0 +1,2036 @@
+[
+  {
+    "name": "la guardia medica",
+    "trans": [
+      "名. 夜间和节假日值班医生"
+    ]
+  },
+  {
+    "name": "il medico curante",
+    "trans": [
+      "名. 主治医生，家庭医生"
+    ]
+  },
+  {
+    "name": "lo studio medico",
+    "trans": [
+      "名. 诊所"
+    ]
+  },
+  {
+    "name": "l'ambulatorio",
+    "trans": [
+      "名. 门诊室"
+    ]
+  },
+  {
+    "name": "il poliambulatorio",
+    "trans": [
+      "名. 综合门诊部"
+    ]
+  },
+  {
+    "name": "lo specialista",
+    "trans": [
+      "名. 专科医生（阴阳同形）"
+    ]
+  },
+  {
+    "name": "l'impegnativa",
+    "trans": [
+      "名. 转诊单（家庭医生开的检查单）"
+    ]
+  },
+  {
+    "name": "la ricetta elettronica",
+    "trans": [
+      "名. 电子处方"
+    ]
+  },
+  {
+    "name": "la ricetta bianca",
+    "trans": [
+      "名. 白处方（自费）"
+    ]
+  },
+  {
+    "name": "il CUP",
+    "trans": [
+      "名. 看病预约中心"
+    ]
+  },
+  {
+    "name": "il triage",
+    "trans": [
+      "名. 急诊分诊"
+    ]
+  },
+  {
+    "name": "il codice rosso",
+    "trans": [
+      "名. 红色等级（危重，马上处理）"
+    ]
+  },
+  {
+    "name": "il codice verde",
+    "trans": [
+      "名. 绿色等级（不急）"
+    ]
+  },
+  {
+    "name": "la degenza",
+    "trans": [
+      "名. 住院（期间）"
+    ]
+  },
+  {
+    "name": "essere dimesso",
+    "trans": [
+      "短语. 出院"
+    ]
+  },
+  {
+    "name": "dimettere",
+    "trans": [
+      "动. 让……出院（过去分词 dimesso）"
+    ]
+  },
+  {
+    "name": "l'orario di visita",
+    "trans": [
+      "名. 探视时间"
+    ]
+  },
+  {
+    "name": "il consenso informato",
+    "trans": [
+      "名. 知情同意书"
+    ]
+  },
+  {
+    "name": "la cartella clinica",
+    "trans": [
+      "名. 病历"
+    ]
+  },
+  {
+    "name": "l'anamnesi",
+    "trans": [
+      "名. 病史问询"
+    ]
+  },
+  {
+    "name": "la malattia ereditaria",
+    "trans": [
+      "名. 遗传病"
+    ]
+  },
+  {
+    "name": "il gruppo sanguigno",
+    "trans": [
+      "名. 血型"
+    ]
+  },
+  {
+    "name": "la pressione alta",
+    "trans": [
+      "名. 高血压"
+    ]
+  },
+  {
+    "name": "la pressione bassa",
+    "trans": [
+      "名. 低血压"
+    ]
+  },
+  {
+    "name": "misurare la pressione",
+    "trans": [
+      "短语. 量血压"
+    ]
+  },
+  {
+    "name": "misurare la febbre",
+    "trans": [
+      "短语. 量体温"
+    ]
+  },
+  {
+    "name": "il battito",
+    "trans": [
+      "名. 心跳"
+    ]
+  },
+  {
+    "name": "auscultare",
+    "trans": [
+      "动. 听诊"
+    ]
+  },
+  {
+    "name": "lo stetoscopio",
+    "trans": [
+      "名. 听诊器"
+    ]
+  },
+  {
+    "name": "tiri fuori la lingua",
+    "trans": [
+      "短语. 请伸舌头"
+    ]
+  },
+  {
+    "name": "faccia un respiro profondo",
+    "trans": [
+      "短语. 请深呼吸"
+    ]
+  },
+  {
+    "name": "trattenga il respiro",
+    "trans": [
+      "短语. 请屏住呼吸"
+    ]
+  },
+  {
+    "name": "si spogli",
+    "trans": [
+      "短语. 请脱衣服（检查）"
+    ]
+  },
+  {
+    "name": "si sdrai",
+    "trans": [
+      "短语. 请躺下"
+    ]
+  },
+  {
+    "name": "sdraiarsi",
+    "trans": [
+      "动. 躺下"
+    ]
+  },
+  {
+    "name": "il lettino",
+    "trans": [
+      "名. 诊床；小床"
+    ]
+  },
+  {
+    "name": "dove le fa male",
+    "trans": [
+      "短语. 您哪儿疼"
+    ]
+  },
+  {
+    "name": "da quanto tempo",
+    "trans": [
+      "短语. 多久了"
+    ]
+  },
+  {
+    "name": "mi fa male",
+    "trans": [
+      "短语. 我……疼（后接身体部位）"
+    ]
+  },
+  {
+    "name": "avere mal di testa",
+    "trans": [
+      "短语. 头疼"
+    ]
+  },
+  {
+    "name": "il mal di testa",
+    "trans": [
+      "名. 头痛"
+    ]
+  },
+  {
+    "name": "il mal di gola",
+    "trans": [
+      "名. 喉咙痛"
+    ]
+  },
+  {
+    "name": "il mal di denti",
+    "trans": [
+      "名. 牙痛"
+    ]
+  },
+  {
+    "name": "il mal di stomaco",
+    "trans": [
+      "名. 胃痛"
+    ]
+  },
+  {
+    "name": "il mal di schiena",
+    "trans": [
+      "名. 腰背痛"
+    ]
+  },
+  {
+    "name": "il mal d'auto",
+    "trans": [
+      "名. 晕车"
+    ]
+  },
+  {
+    "name": "la fitta",
+    "trans": [
+      "名. 一阵刺痛"
+    ]
+  },
+  {
+    "name": "il crampo",
+    "trans": [
+      "名. 抽筋"
+    ]
+  },
+  {
+    "name": "il formicolio",
+    "trans": [
+      "名. 发麻，刺痒感"
+    ]
+  },
+  {
+    "name": "il prurito",
+    "trans": [
+      "名. 痒"
+    ]
+  },
+  {
+    "name": "prudere",
+    "trans": [
+      "动. 发痒"
+    ]
+  },
+  {
+    "name": "il bruciore di stomaco",
+    "trans": [
+      "名. 烧心"
+    ]
+  },
+  {
+    "name": "la diarrea",
+    "trans": [
+      "名. 腹泻"
+    ]
+  },
+  {
+    "name": "la stitichezza",
+    "trans": [
+      "名. 便秘"
+    ]
+  },
+  {
+    "name": "stitico",
+    "trans": [
+      "形. 便秘的"
+    ]
+  },
+  {
+    "name": "il vomito",
+    "trans": [
+      "名. 呕吐"
+    ]
+  },
+  {
+    "name": "i brividi",
+    "trans": [
+      "名. 寒战（复数）"
+    ]
+  },
+  {
+    "name": "la febbre alta",
+    "trans": [
+      "名. 高烧"
+    ]
+  },
+  {
+    "name": "il naso chiuso",
+    "trans": [
+      "名. 鼻塞"
+    ]
+  },
+  {
+    "name": "soffiarsi il naso",
+    "trans": [
+      "短语. 擤鼻涕"
+    ]
+  },
+  {
+    "name": "il catarro",
+    "trans": [
+      "名. 痰"
+    ]
+  },
+  {
+    "name": "la tosse secca",
+    "trans": [
+      "名. 干咳"
+    ]
+  },
+  {
+    "name": "l'affanno",
+    "trans": [
+      "名. 气喘"
+    ]
+  },
+  {
+    "name": "cronico",
+    "trans": [
+      "形. 慢性的"
+    ]
+  },
+  {
+    "name": "il capogiro",
+    "trans": [
+      "名. 头晕（一个词的说法）"
+    ]
+  },
+  {
+    "name": "l'inappetenza",
+    "trans": [
+      "名. 没胃口"
+    ]
+  },
+  {
+    "name": "perdere peso",
+    "trans": [
+      "短语. 体重下降，减肥"
+    ]
+  },
+  {
+    "name": "il sudore",
+    "trans": [
+      "名. 汗"
+    ]
+  },
+  {
+    "name": "sudare",
+    "trans": [
+      "动. 出汗"
+    ]
+  },
+  {
+    "name": "lo sfogo",
+    "trans": [
+      "名. 皮疹"
+    ]
+  },
+  {
+    "name": "l'orticaria",
+    "trans": [
+      "名. 荨麻疹"
+    ]
+  },
+  {
+    "name": "l'eczema",
+    "trans": [
+      "名. 湿疹"
+    ]
+  },
+  {
+    "name": "la bolla",
+    "trans": [
+      "名. 水泡；气泡"
+    ]
+  },
+  {
+    "name": "il brufolo",
+    "trans": [
+      "名. 痘，粉刺"
+    ]
+  },
+  {
+    "name": "l'acne",
+    "trans": [
+      "名. 痤疮"
+    ]
+  },
+  {
+    "name": "il neo",
+    "trans": [
+      "名. 痣"
+    ]
+  },
+  {
+    "name": "la verruca",
+    "trans": [
+      "名. 疣"
+    ]
+  },
+  {
+    "name": "il graffio",
+    "trans": [
+      "名. 抓伤，划痕"
+    ]
+  },
+  {
+    "name": "il taglio",
+    "trans": [
+      "名. 割伤；剪裁"
+    ]
+  },
+  {
+    "name": "il morso",
+    "trans": [
+      "名. 咬伤"
+    ]
+  },
+  {
+    "name": "la puntura",
+    "trans": [
+      "名. 打针；（蚊虫）叮咬"
+    ]
+  },
+  {
+    "name": "la puntura d'insetto",
+    "trans": [
+      "名. 虫咬"
+    ]
+  },
+  {
+    "name": "la zecca",
+    "trans": [
+      "名. 蜱虫"
+    ]
+  },
+  {
+    "name": "la scottatura",
+    "trans": [
+      "名. 晒伤，烫伤"
+    ]
+  },
+  {
+    "name": "la storta",
+    "trans": [
+      "名. 崴伤"
+    ]
+  },
+  {
+    "name": "la distorsione",
+    "trans": [
+      "名. 扭伤"
+    ]
+  },
+  {
+    "name": "lo strappo muscolare",
+    "trans": [
+      "名. 肌肉拉伤"
+    ]
+  },
+  {
+    "name": "la lussazione",
+    "trans": [
+      "名. 脱臼"
+    ]
+  },
+  {
+    "name": "il gesso",
+    "trans": [
+      "名. 石膏；粉笔"
+    ]
+  },
+  {
+    "name": "le stampelle",
+    "trans": [
+      "名. 拐杖（复数）"
+    ]
+  },
+  {
+    "name": "la fasciatura",
+    "trans": [
+      "名. 包扎，绷带"
+    ]
+  },
+  {
+    "name": "la garza",
+    "trans": [
+      "名. 纱布"
+    ]
+  },
+  {
+    "name": "i punti",
+    "trans": [
+      "名. 缝线（复数）"
+    ]
+  },
+  {
+    "name": "togliere i punti",
+    "trans": [
+      "短语. 拆线"
+    ]
+  },
+  {
+    "name": "il pus",
+    "trans": [
+      "名. 脓"
+    ]
+  },
+  {
+    "name": "infiammato",
+    "trans": [
+      "形. 发炎的"
+    ]
+  },
+  {
+    "name": "l'infiammazione",
+    "trans": [
+      "名. 炎症"
+    ]
+  },
+  {
+    "name": "la polmonite",
+    "trans": [
+      "名. 肺炎"
+    ]
+  },
+  {
+    "name": "la bronchite",
+    "trans": [
+      "名. 支气管炎"
+    ]
+  },
+  {
+    "name": "l'asma",
+    "trans": [
+      "名. 哮喘"
+    ]
+  },
+  {
+    "name": "la sinusite",
+    "trans": [
+      "名. 鼻窦炎"
+    ]
+  },
+  {
+    "name": "la tonsillite",
+    "trans": [
+      "名. 扁桃体炎"
+    ]
+  },
+  {
+    "name": "le tonsille",
+    "trans": [
+      "名. 扁桃体（复数）"
+    ]
+  },
+  {
+    "name": "l'otite",
+    "trans": [
+      "名. 中耳炎"
+    ]
+  },
+  {
+    "name": "la congiuntivite",
+    "trans": [
+      "名. 结膜炎"
+    ]
+  },
+  {
+    "name": "la gastrite",
+    "trans": [
+      "名. 胃炎"
+    ]
+  },
+  {
+    "name": "l'ulcera",
+    "trans": [
+      "名. 溃疡"
+    ]
+  },
+  {
+    "name": "l'appendicite",
+    "trans": [
+      "名. 阑尾炎"
+    ]
+  },
+  {
+    "name": "la cistite",
+    "trans": [
+      "名. 膀胱炎"
+    ]
+  },
+  {
+    "name": "i calcoli",
+    "trans": [
+      "名. 结石（复数）"
+    ]
+  },
+  {
+    "name": "l'ernia",
+    "trans": [
+      "名. 疝气；（椎间盘）突出"
+    ]
+  },
+  {
+    "name": "l'artrite",
+    "trans": [
+      "名. 关节炎"
+    ]
+  },
+  {
+    "name": "l'osteoporosi",
+    "trans": [
+      "名. 骨质疏松"
+    ]
+  },
+  {
+    "name": "l'anemia",
+    "trans": [
+      "名. 贫血"
+    ]
+  },
+  {
+    "name": "il colesterolo",
+    "trans": [
+      "名. 胆固醇"
+    ]
+  },
+  {
+    "name": "la glicemia",
+    "trans": [
+      "名. 血糖"
+    ]
+  },
+  {
+    "name": "diabetico",
+    "trans": [
+      "形. 有糖尿病的"
+    ]
+  },
+  {
+    "name": "l'ictus",
+    "trans": [
+      "名. 中风"
+    ]
+  },
+  {
+    "name": "l'epilessia",
+    "trans": [
+      "名. 癫痫"
+    ]
+  },
+  {
+    "name": "la depressione",
+    "trans": [
+      "名. 抑郁症"
+    ]
+  },
+  {
+    "name": "l'attacco di panico",
+    "trans": [
+      "名. 惊恐发作"
+    ]
+  },
+  {
+    "name": "l'intossicazione alimentare",
+    "trans": [
+      "名. 食物中毒"
+    ]
+  },
+  {
+    "name": "la varicella",
+    "trans": [
+      "名. 水痘"
+    ]
+  },
+  {
+    "name": "il morbillo",
+    "trans": [
+      "名. 麻疹"
+    ]
+  },
+  {
+    "name": "gli orecchioni",
+    "trans": [
+      "名. 腮腺炎（复数）"
+    ]
+  },
+  {
+    "name": "i pidocchi",
+    "trans": [
+      "名. 虱子（复数）"
+    ]
+  },
+  {
+    "name": "il tetano",
+    "trans": [
+      "名. 破伤风"
+    ]
+  },
+  {
+    "name": "l'epatite",
+    "trans": [
+      "名. 肝炎"
+    ]
+  },
+  {
+    "name": "il tumore",
+    "trans": [
+      "名. 肿瘤"
+    ]
+  },
+  {
+    "name": "benigno",
+    "trans": [
+      "形. 良性的"
+    ]
+  },
+  {
+    "name": "maligno",
+    "trans": [
+      "形. 恶性的"
+    ]
+  },
+  {
+    "name": "la chemioterapia",
+    "trans": [
+      "名. 化疗"
+    ]
+  },
+  {
+    "name": "gli esami del sangue",
+    "trans": [
+      "名. 验血（复数）"
+    ]
+  },
+  {
+    "name": "le analisi",
+    "trans": [
+      "名. 化验（复数）"
+    ]
+  },
+  {
+    "name": "le analisi delle urine",
+    "trans": [
+      "名. 尿检（复数）"
+    ]
+  },
+  {
+    "name": "l'urina",
+    "trans": [
+      "名. 尿"
+    ]
+  },
+  {
+    "name": "le feci",
+    "trans": [
+      "名. 大便（复数）"
+    ]
+  },
+  {
+    "name": "a digiuno",
+    "trans": [
+      "短语. 空腹"
+    ]
+  },
+  {
+    "name": "il prelievo del sangue",
+    "trans": [
+      "名. 抽血"
+    ]
+  },
+  {
+    "name": "il referto",
+    "trans": [
+      "名. 检查报告"
+    ]
+  },
+  {
+    "name": "la radiografia",
+    "trans": [
+      "名. X 光片"
+    ]
+  },
+  {
+    "name": "fare i raggi",
+    "trans": [
+      "短语. 拍 X 光"
+    ]
+  },
+  {
+    "name": "il torace",
+    "trans": [
+      "名. 胸部"
+    ]
+  },
+  {
+    "name": "l'ecografia",
+    "trans": [
+      "名. 超声检查，B 超"
+    ]
+  },
+  {
+    "name": "la TAC",
+    "trans": [
+      "名. CT 检查"
+    ]
+  },
+  {
+    "name": "la risonanza magnetica",
+    "trans": [
+      "名. 核磁共振"
+    ]
+  },
+  {
+    "name": "l'elettrocardiogramma",
+    "trans": [
+      "名. 心电图"
+    ]
+  },
+  {
+    "name": "la gastroscopia",
+    "trans": [
+      "名. 胃镜"
+    ]
+  },
+  {
+    "name": "la biopsia",
+    "trans": [
+      "名. 活检"
+    ]
+  },
+  {
+    "name": "il tampone",
+    "trans": [
+      "名. 拭子（核酸、咽拭子）；卫生棉条"
+    ]
+  },
+  {
+    "name": "il check-up",
+    "trans": [
+      "名. 全面体检"
+    ]
+  },
+  {
+    "name": "la prevenzione",
+    "trans": [
+      "名. 预防"
+    ]
+  },
+  {
+    "name": "la fisioterapia",
+    "trans": [
+      "名. 理疗，康复训练"
+    ]
+  },
+  {
+    "name": "il fisioterapista",
+    "trans": [
+      "名. 理疗师（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il cardiologo",
+    "trans": [
+      "名. 心脏科医生（阴性 -a）"
+    ]
+  },
+  {
+    "name": "il dermatologo",
+    "trans": [
+      "名. 皮肤科医生（阴性 -a）"
+    ]
+  },
+  {
+    "name": "l'ortopedico",
+    "trans": [
+      "名. 骨科医生（阴性 -a）"
+    ]
+  },
+  {
+    "name": "l'otorino",
+    "trans": [
+      "名. 耳鼻喉科医生"
+    ]
+  },
+  {
+    "name": "il neurologo",
+    "trans": [
+      "名. 神经科医生（阴性 -a）"
+    ]
+  },
+  {
+    "name": "lo psichiatra",
+    "trans": [
+      "名. 精神科医生（阴阳同形）"
+    ]
+  },
+  {
+    "name": "l'urologo",
+    "trans": [
+      "名. 泌尿科医生（阴性 -a）"
+    ]
+  },
+  {
+    "name": "l'ostetrica",
+    "trans": [
+      "名. 助产士"
+    ]
+  },
+  {
+    "name": "l'anestesista",
+    "trans": [
+      "名. 麻醉师（阴阳同形）"
+    ]
+  },
+  {
+    "name": "l'anestesia",
+    "trans": [
+      "名. 麻醉"
+    ]
+  },
+  {
+    "name": "il day hospital",
+    "trans": [
+      "名. 日间住院（当天出院）"
+    ]
+  },
+  {
+    "name": "la sala operatoria",
+    "trans": [
+      "名. 手术室"
+    ]
+  },
+  {
+    "name": "la terapia intensiva",
+    "trans": [
+      "名. 重症监护"
+    ]
+  },
+  {
+    "name": "la flebo",
+    "trans": [
+      "名. 输液，点滴"
+    ]
+  },
+  {
+    "name": "la trasfusione",
+    "trans": [
+      "名. 输血"
+    ]
+  },
+  {
+    "name": "donare il sangue",
+    "trans": [
+      "短语. 献血"
+    ]
+  },
+  {
+    "name": "l'ossigeno",
+    "trans": [
+      "名. 氧气"
+    ]
+  },
+  {
+    "name": "la barella",
+    "trans": [
+      "名. 担架"
+    ]
+  },
+  {
+    "name": "la carie",
+    "trans": [
+      "名. 蛀牙"
+    ]
+  },
+  {
+    "name": "l'otturazione",
+    "trans": [
+      "名. 补牙，补牙材料"
+    ]
+  },
+  {
+    "name": "otturare",
+    "trans": [
+      "动. 补（牙）"
+    ]
+  },
+  {
+    "name": "il dente del giudizio",
+    "trans": [
+      "名. 智齿"
+    ]
+  },
+  {
+    "name": "togliere un dente",
+    "trans": [
+      "短语. 拔牙"
+    ]
+  },
+  {
+    "name": "la gengiva",
+    "trans": [
+      "名. 牙龈"
+    ]
+  },
+  {
+    "name": "la pulizia dei denti",
+    "trans": [
+      "名. 洗牙"
+    ]
+  },
+  {
+    "name": "la dentiera",
+    "trans": [
+      "名. 假牙"
+    ]
+  },
+  {
+    "name": "devitalizzare",
+    "trans": [
+      "动. 做根管治疗"
+    ]
+  },
+  {
+    "name": "sciacquare",
+    "trans": [
+      "动. 漱口；冲洗"
+    ]
+  },
+  {
+    "name": "apra bene la bocca",
+    "trans": [
+      "短语. 请把嘴张大"
+    ]
+  },
+  {
+    "name": "la farmacia di turno",
+    "trans": [
+      "名. 值班药店"
+    ]
+  },
+  {
+    "name": "il medicinale",
+    "trans": [
+      "名. 药"
+    ]
+  },
+  {
+    "name": "il farmaco da banco",
+    "trans": [
+      "名. 非处方药"
+    ]
+  },
+  {
+    "name": "con ricetta",
+    "trans": [
+      "短语. 凭处方的"
+    ]
+  },
+  {
+    "name": "senza ricetta",
+    "trans": [
+      "短语. 不用处方"
+    ]
+  },
+  {
+    "name": "il farmaco generico",
+    "trans": [
+      "名. 仿制药"
+    ]
+  },
+  {
+    "name": "il principio attivo",
+    "trans": [
+      "名. 有效成分"
+    ]
+  },
+  {
+    "name": "il foglietto illustrativo",
+    "trans": [
+      "名. 药品说明书"
+    ]
+  },
+  {
+    "name": "il dosaggio",
+    "trans": [
+      "名. 剂量（规格）"
+    ]
+  },
+  {
+    "name": "la dose",
+    "trans": [
+      "名. 一次用量"
+    ]
+  },
+  {
+    "name": "l'effetto collaterale",
+    "trans": [
+      "名. 副作用"
+    ]
+  },
+  {
+    "name": "la controindicazione",
+    "trans": [
+      "名. 禁忌"
+    ]
+  },
+  {
+    "name": "la compressa",
+    "trans": [
+      "名. 药片（压制的，说明书用语）"
+    ]
+  },
+  {
+    "name": "la capsula",
+    "trans": [
+      "名. 胶囊"
+    ]
+  },
+  {
+    "name": "le gocce",
+    "trans": [
+      "名. 滴剂（复数）"
+    ]
+  },
+  {
+    "name": "la supposta",
+    "trans": [
+      "名. 栓剂"
+    ]
+  },
+  {
+    "name": "la bustina",
+    "trans": [
+      "名. 小袋（冲剂）"
+    ]
+  },
+  {
+    "name": "lo spray",
+    "trans": [
+      "名. 喷雾"
+    ]
+  },
+  {
+    "name": "il collirio",
+    "trans": [
+      "名. 眼药水"
+    ]
+  },
+  {
+    "name": "l'aerosol",
+    "trans": [
+      "名. 雾化吸入"
+    ]
+  },
+  {
+    "name": "la siringa",
+    "trans": [
+      "名. 注射器"
+    ]
+  },
+  {
+    "name": "prima dei pasti",
+    "trans": [
+      "短语. 饭前"
+    ]
+  },
+  {
+    "name": "dopo i pasti",
+    "trans": [
+      "短语. 饭后"
+    ]
+  },
+  {
+    "name": "a stomaco vuoto",
+    "trans": [
+      "短语. 空腹（吃药）"
+    ]
+  },
+  {
+    "name": "a stomaco pieno",
+    "trans": [
+      "短语. 饭后（胃里有食物时）"
+    ]
+  },
+  {
+    "name": "ogni otto ore",
+    "trans": [
+      "短语. 每八小时"
+    ]
+  },
+  {
+    "name": "al bisogno",
+    "trans": [
+      "短语. 需要时（才用）"
+    ]
+  },
+  {
+    "name": "l'antibiotico",
+    "trans": [
+      "名. 抗生素"
+    ]
+  },
+  {
+    "name": "l'antidolorifico",
+    "trans": [
+      "名. 止痛药"
+    ]
+  },
+  {
+    "name": "l'antinfiammatorio",
+    "trans": [
+      "名. 抗炎止痛药（不是抗生素）"
+    ]
+  },
+  {
+    "name": "l'antistaminico",
+    "trans": [
+      "名. 抗过敏药"
+    ]
+  },
+  {
+    "name": "l'aspirina",
+    "trans": [
+      "名. 阿司匹林"
+    ]
+  },
+  {
+    "name": "la tachipirina",
+    "trans": [
+      "名. 对乙酰氨基酚（常见退烧药商品名）"
+    ]
+  },
+  {
+    "name": "il cortisone",
+    "trans": [
+      "名. 可的松，激素"
+    ]
+  },
+  {
+    "name": "l'insulina",
+    "trans": [
+      "名. 胰岛素"
+    ]
+  },
+  {
+    "name": "il lassativo",
+    "trans": [
+      "名. 泻药"
+    ]
+  },
+  {
+    "name": "i fermenti lattici",
+    "trans": [
+      "名. 益生菌（复数）"
+    ]
+  },
+  {
+    "name": "l'integratore",
+    "trans": [
+      "名. 营养补充剂"
+    ]
+  },
+  {
+    "name": "la crema solare",
+    "trans": [
+      "名. 防晒霜"
+    ]
+  },
+  {
+    "name": "la mascherina",
+    "trans": [
+      "名. 口罩"
+    ]
+  },
+  {
+    "name": "i guanti monouso",
+    "trans": [
+      "名. 一次性手套（复数）"
+    ]
+  },
+  {
+    "name": "il disinfettante",
+    "trans": [
+      "名. 消毒液"
+    ]
+  },
+  {
+    "name": "l'acqua ossigenata",
+    "trans": [
+      "名. 双氧水"
+    ]
+  },
+  {
+    "name": "il cotone idrofilo",
+    "trans": [
+      "名. 脱脂棉"
+    ]
+  },
+  {
+    "name": "l'assorbente",
+    "trans": [
+      "名. 卫生巾"
+    ]
+  },
+  {
+    "name": "il pannolino",
+    "trans": [
+      "名. 尿布"
+    ]
+  },
+  {
+    "name": "il preservativo",
+    "trans": [
+      "名. 避孕套"
+    ]
+  },
+  {
+    "name": "la pillola del giorno dopo",
+    "trans": [
+      "名. 紧急避孕药"
+    ]
+  },
+  {
+    "name": "anticoncezionale",
+    "trans": [
+      "形. 避孕的"
+    ]
+  },
+  {
+    "name": "il test di gravidanza",
+    "trans": [
+      "名. 验孕棒"
+    ]
+  },
+  {
+    "name": "il consultorio",
+    "trans": [
+      "名. 妇幼咨询所（免费）"
+    ]
+  },
+  {
+    "name": "la mammografia",
+    "trans": [
+      "名. 乳腺 X 光检查"
+    ]
+  },
+  {
+    "name": "le doglie",
+    "trans": [
+      "名. 产前阵痛（复数）"
+    ]
+  },
+  {
+    "name": "il cesareo",
+    "trans": [
+      "名. 剖宫产"
+    ]
+  },
+  {
+    "name": "allattare",
+    "trans": [
+      "动. 喂奶"
+    ]
+  },
+  {
+    "name": "l'aborto",
+    "trans": [
+      "名. 流产，堕胎"
+    ]
+  },
+  {
+    "name": "il neonato",
+    "trans": [
+      "名. 新生儿"
+    ]
+  },
+  {
+    "name": "il richiamo",
+    "trans": [
+      "名. 加强针；提醒"
+    ]
+  },
+  {
+    "name": "il libretto delle vaccinazioni",
+    "trans": [
+      "名. 疫苗本"
+    ]
+  },
+  {
+    "name": "la visita",
+    "trans": [
+      "名. 看诊，检查；参观"
+    ]
+  },
+  {
+    "name": "l'appuntamento",
+    "trans": [
+      "名. 预约；约会"
+    ]
+  },
+  {
+    "name": "il cuore",
+    "trans": [
+      "名. 心脏"
+    ]
+  },
+  {
+    "name": "la pancia",
+    "trans": [
+      "名. 肚子，腹部"
+    ]
+  },
+  {
+    "name": "l'osso",
+    "trans": [
+      "名. 骨头（受伤、X 光，复数 le ossa）"
+    ]
+  },
+  {
+    "name": "la pelle",
+    "trans": [
+      "名. 皮肤"
+    ]
+  },
+  {
+    "name": "la crema",
+    "trans": [
+      "名. 药膏，乳膏"
+    ]
+  },
+  {
+    "name": "il ticket",
+    "trans": [
+      "名. 看病自付费"
+    ]
+  },
+  {
+    "name": "il medico",
+    "trans": [
+      "名. 医生（复数 -ci）"
+    ]
+  },
+  {
+    "name": "l'infermiere",
+    "trans": [
+      "名. 护士（阳性）"
+    ]
+  },
+  {
+    "name": "il dentista",
+    "trans": [
+      "名. 牙医"
+    ]
+  },
+  {
+    "name": "il farmacista",
+    "trans": [
+      "名. 药剂师（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il pediatra",
+    "trans": [
+      "名. 儿科医生（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il ginecologo",
+    "trans": [
+      "名. 妇科医生（阴性 -a）"
+    ]
+  },
+  {
+    "name": "l'oculista",
+    "trans": [
+      "名. 眼科医生（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il chirurgo",
+    "trans": [
+      "名. 外科医生"
+    ]
+  },
+  {
+    "name": "lo psicologo",
+    "trans": [
+      "名. 心理医生（阴性 -a）"
+    ]
+  },
+  {
+    "name": "l'ospedale",
+    "trans": [
+      "名. 医院（阳性）"
+    ]
+  },
+  {
+    "name": "la farmacia",
+    "trans": [
+      "名. 药店"
+    ]
+  },
+  {
+    "name": "il pronto soccorso",
+    "trans": [
+      "名. 急诊"
+    ]
+  },
+  {
+    "name": "l'ambulanza",
+    "trans": [
+      "名. 救护车"
+    ]
+  },
+  {
+    "name": "la clinica",
+    "trans": [
+      "名. 私立医院，诊所"
+    ]
+  },
+  {
+    "name": "il paziente",
+    "trans": [
+      "名. 病人（阴阳同形）"
+    ]
+  },
+  {
+    "name": "la medicina",
+    "trans": [
+      "名. 药；医学"
+    ]
+  },
+  {
+    "name": "il farmaco",
+    "trans": [
+      "名. 药品"
+    ]
+  },
+  {
+    "name": "la ricetta",
+    "trans": [
+      "名. 处方；食谱"
+    ]
+  },
+  {
+    "name": "la pillola",
+    "trans": [
+      "名. 药丸，药片；避孕药"
+    ]
+  },
+  {
+    "name": "lo sciroppo",
+    "trans": [
+      "名. 糖浆"
+    ]
+  },
+  {
+    "name": "la pomata",
+    "trans": [
+      "名. 药膏"
+    ]
+  },
+  {
+    "name": "il cerotto",
+    "trans": [
+      "名. 创可贴"
+    ]
+  },
+  {
+    "name": "la benda",
+    "trans": [
+      "名. 绷带"
+    ]
+  },
+  {
+    "name": "il termometro",
+    "trans": [
+      "名. 体温计"
+    ]
+  },
+  {
+    "name": "la malattia",
+    "trans": [
+      "名. 疾病"
+    ]
+  },
+  {
+    "name": "il sintomo",
+    "trans": [
+      "名. 症状"
+    ]
+  },
+  {
+    "name": "la diagnosi",
+    "trans": [
+      "名. 诊断"
+    ]
+  },
+  {
+    "name": "la cura",
+    "trans": [
+      "名. 治疗；照料"
+    ]
+  },
+  {
+    "name": "curare",
+    "trans": [
+      "动. 治疗；照料"
+    ]
+  },
+  {
+    "name": "guarire",
+    "trans": [
+      "动. 痊愈"
+    ]
+  },
+  {
+    "name": "ammalarsi",
+    "trans": [
+      "动. 生病"
+    ]
+  },
+  {
+    "name": "l'operazione",
+    "trans": [
+      "名. 手术；操作"
+    ]
+  },
+  {
+    "name": "operare",
+    "trans": [
+      "动. 做手术"
+    ]
+  },
+  {
+    "name": "il ricovero",
+    "trans": [
+      "名. 住院"
+    ]
+  },
+  {
+    "name": "il vaccino",
+    "trans": [
+      "名. 疫苗"
+    ]
+  },
+  {
+    "name": "vaccinarsi",
+    "trans": [
+      "动. 打疫苗"
+    ]
+  },
+  {
+    "name": "l'iniezione",
+    "trans": [
+      "名. 打针"
+    ]
+  },
+  {
+    "name": "la febbre",
+    "trans": [
+      "名. 发烧"
+    ]
+  },
+  {
+    "name": "il raffreddore",
+    "trans": [
+      "名. 感冒"
+    ]
+  },
+  {
+    "name": "la tosse",
+    "trans": [
+      "名. 咳嗽"
+    ]
+  },
+  {
+    "name": "l'influenza",
+    "trans": [
+      "名. 流感；影响"
+    ]
+  },
+  {
+    "name": "il dolore",
+    "trans": [
+      "名. 疼痛"
+    ]
+  },
+  {
+    "name": "la ferita",
+    "trans": [
+      "名. 伤口"
+    ]
+  },
+  {
+    "name": "l'infezione",
+    "trans": [
+      "名. 感染"
+    ]
+  },
+  {
+    "name": "contagioso",
+    "trans": [
+      "形. 传染的"
+    ]
+  },
+  {
+    "name": "il virus",
+    "trans": [
+      "名. 病毒"
+    ]
+  },
+  {
+    "name": "l'allergia",
+    "trans": [
+      "名. 过敏"
+    ]
+  },
+  {
+    "name": "allergico",
+    "trans": [
+      "形. 过敏的（后接 a）"
+    ]
+  },
+  {
+    "name": "la nausea",
+    "trans": [
+      "名. 恶心"
+    ]
+  },
+  {
+    "name": "vomitare",
+    "trans": [
+      "动. 呕吐"
+    ]
+  },
+  {
+    "name": "svenire",
+    "trans": [
+      "动. 晕倒"
+    ]
+  },
+  {
+    "name": "il giramento di testa",
+    "trans": [
+      "名. 头晕（三个词的说法）"
+    ]
+  },
+  {
+    "name": "l'infarto",
+    "trans": [
+      "名. 心肌梗塞"
+    ]
+  },
+  {
+    "name": "il diabete",
+    "trans": [
+      "名. 糖尿病"
+    ]
+  },
+  {
+    "name": "il cancro",
+    "trans": [
+      "名. 癌症"
+    ]
+  },
+  {
+    "name": "gonfio",
+    "trans": [
+      "形. 肿的"
+    ]
+  },
+  {
+    "name": "sanguinare",
+    "trans": [
+      "动. 流血"
+    ]
+  },
+  {
+    "name": "l'ustione",
+    "trans": [
+      "名. 烫伤，烧伤"
+    ]
+  },
+  {
+    "name": "il livido",
+    "trans": [
+      "名. 淤青"
+    ]
+  },
+  {
+    "name": "incinta",
+    "trans": [
+      "形. 怀孕的"
+    ]
+  },
+  {
+    "name": "la gravidanza",
+    "trans": [
+      "名. 怀孕期"
+    ]
+  },
+  {
+    "name": "il parto",
+    "trans": [
+      "名. 分娩"
+    ]
+  },
+  {
+    "name": "tossire",
+    "trans": [
+      "动. 咳嗽"
+    ]
+  },
+  {
+    "name": "respirare",
+    "trans": [
+      "动. 呼吸"
+    ]
+  },
+  {
+    "name": "il corpo",
+    "trans": [
+      "名. 身体"
+    ]
+  },
+  {
+    "name": "la testa",
+    "trans": [
+      "名. 头"
+    ]
+  },
+  {
+    "name": "la gola",
+    "trans": [
+      "名. 喉咙"
+    ]
+  },
+  {
+    "name": "il petto",
+    "trans": [
+      "名. 胸，胸部"
+    ]
+  },
+  {
+    "name": "lo stomaco",
+    "trans": [
+      "名. 胃"
+    ]
+  },
+  {
+    "name": "la schiena",
+    "trans": [
+      "名. 背"
+    ]
+  },
+  {
+    "name": "il fegato",
+    "trans": [
+      "名. 肝"
+    ]
+  },
+  {
+    "name": "il polmone",
+    "trans": [
+      "名. 肺"
+    ]
+  },
+  {
+    "name": "il sangue",
+    "trans": [
+      "名. 血"
+    ]
+  },
+  {
+    "name": "il muscolo",
+    "trans": [
+      "名. 肌肉"
+    ]
+  },
+  {
+    "name": "il dente",
+    "trans": [
+      "名. 牙齿"
+    ]
+  },
+  {
+    "name": "la gamba",
+    "trans": [
+      "名. 腿"
+    ]
+  },
+  {
+    "name": "il braccio",
+    "trans": [
+      "名. 手臂（复数为阴性 -a）"
+    ]
+  },
+  {
+    "name": "il piede",
+    "trans": [
+      "名. 脚"
+    ]
+  },
+  {
+    "name": "la mano",
+    "trans": [
+      "名. 手（复数 -i）"
+    ]
+  },
+  {
+    "name": "l'occhio",
+    "trans": [
+      "名. 眼睛（阳性，复数 -chi）"
+    ]
+  },
+  {
+    "name": "l'orecchio",
+    "trans": [
+      "名. 耳朵（阳性，复数 -chi）"
+    ]
+  },
+  {
+    "name": "l'emorragia",
+    "trans": [
+      "名. 大出血"
+    ]
+  },
+  {
+    "name": "la frattura",
+    "trans": [
+      "名. 骨折"
+    ]
+  },
+  {
+    "name": "la tessera sanitaria",
+    "trans": [
+      "名. 医保卡"
+    ]
+  },
+  {
+    "name": "il medico di base",
+    "trans": [
+      "名. 家庭医生"
+    ]
+  },
+  {
+    "name": "l'emergenza",
+    "trans": [
+      "名. 紧急情况"
+    ]
+  },
+  {
+    "name": "riposare",
+    "trans": [
+      "动. 休息"
+    ]
+  },
+  {
+    "name": "farsi male",
+    "trans": [
+      "短语. 受伤，弄疼自己"
+    ]
+  },
+  {
+    "name": "rompersi",
+    "trans": [
+      "动. 摔断；坏掉"
+    ]
+  }
+]

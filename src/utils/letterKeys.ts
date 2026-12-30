@@ -54,7 +54,7 @@ export function readRestKey(expected: string, key: string, keysToPass: number): 
 }
 
 /** Languages in Latin letters, some of which the usual keyboard does not have. */
-export const hasLatinAccents = (language: LanguageType) => ['de', 'fr', 'es'].includes(language)
+export const hasLatinAccents = (language: LanguageType) => ['de', 'fr', 'es', 'it', 'pt'].includes(language)
 
 /** Languages with letters that take more than their own key. */
 export const hasLetterKeys = (language: LanguageType) => hasLatinAccents(language) || language === 'ko'
@@ -67,7 +67,7 @@ export const drawTyped = (typed: string[]) => (keyOfHangul(typed[0] ?? '') ? joi
 
 /**
  * Reads a key for a language with letters that the usual keyboard does not have. In German, the letter itself is right, and so
- * is its plain spelling: `u` or `ue` for ü, and `ss` for ß. So are the `e` for é in French and the `n` for ñ in Spanish. A Korean syllable takes all of its letters.
+ * is its plain spelling: `u` or `ue` for ü, and `ss` for ß. So are the `e` for é in French, the `n` for ñ in Spanish and the `a` for ã in Portuguese. A Korean syllable takes all of its letters.
  */
 export function readLetterKey(expected: string | undefined, key: string, open: OpenKeys, isIgnoreCase: boolean): AccentReading {
   const isSame = (letter: string) => (isIgnoreCase ? key.toLowerCase() === letter.toLowerCase() : key === letter)

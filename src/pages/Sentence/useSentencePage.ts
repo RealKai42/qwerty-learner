@@ -130,6 +130,8 @@ export function useSentencePage() {
     hasSaveFailed,
     saveAgain: () => track(saveUnsavedSentences()),
     isEmpty,
+    // A dictionary of another language may have sentences, which are shown with its words only.
+    emptyTitle: ['en', 'code'].includes(dictionary.language) ? 'sentence.empty' : 'sentence.notEnglish',
     isFinished,
     isLoading,
     isTyping,

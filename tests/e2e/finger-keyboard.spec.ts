@@ -130,6 +130,7 @@ const LANGUAGES = {
   german: ['NewGenerationCollegeGerman1', 'NewGenerationCollegeGerman1'],
   korean: ['yonsei-korean-1', 'YonseiKorean1'],
   japanese: ['minna-no-nihongo-1', 'Minna_no_Nihongo_1'],
+  italian: ['italian-basic', 'Italian_Basic'],
 }
 
 async function openLanguage(
@@ -165,6 +166,7 @@ const watchKeys = (page: Page, testId: string) =>
 for (const [language, words, keys] of [
   ['french', ["l'œil", 'garçon'], ['L', "'", 'O', 'E', 'I', 'L', 'G', 'A', 'R', 'C']],
   ['german', ['süß', 'Übung'], ['S', 'U', 'S', 'S', 'U', 'B', 'U']],
+  ['italian', ['perché', "l'età"], ['P', 'E', 'R', 'C', 'H', 'E', 'L', "'", 'E', 'T', 'A']],
 ] as const) {
   test(`${language}: a letter without a key of its own shows the plain ones, one by one`, async ({ page }) => {
     await openLanguage(page, language, [...words])

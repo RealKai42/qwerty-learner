@@ -1,0 +1,3026 @@
+[
+  {
+    "name": "rekrutmen",
+    "trans": [
+      "名. 招聘（工作）"
+    ]
+  },
+  {
+    "name": "merekrut",
+    "trans": [
+      "动. 招聘，招（人）"
+    ]
+  },
+  {
+    "name": "lowongan kerja",
+    "trans": [
+      "名. 招聘启事；职位空缺"
+    ]
+  },
+  {
+    "name": "pelamar",
+    "trans": [
+      "名. 应聘者，求职者"
+    ]
+  },
+  {
+    "name": "melamar kerja",
+    "trans": [
+      "动. 应聘，求职"
+    ]
+  },
+  {
+    "name": "lamaran kerja",
+    "trans": [
+      "名. 求职申请"
+    ]
+  },
+  {
+    "name": "surat lamaran",
+    "trans": [
+      "名. 求职信"
+    ]
+  },
+  {
+    "name": "CV",
+    "trans": [
+      "名. 简历（口语里最常说的叫法）"
+    ]
+  },
+  {
+    "name": "daftar riwayat hidup",
+    "trans": [
+      "名. 履历表（正式叫法）"
+    ]
+  },
+  {
+    "name": "pengalaman kerja",
+    "trans": [
+      "名. 工作经验"
+    ]
+  },
+  {
+    "name": "kualifikasi",
+    "trans": [
+      "名. 任职资格，条件"
+    ]
+  },
+  {
+    "name": "latar belakang",
+    "trans": [
+      "名. 背景（学历、经历等）"
+    ]
+  },
+  {
+    "name": "lulusan",
+    "trans": [
+      "名. 毕业生"
+    ]
+  },
+  {
+    "name": "lulusan baru",
+    "trans": [
+      "名. 应届毕业生（也说 fresh graduate）"
+    ]
+  },
+  {
+    "name": "keahlian",
+    "trans": [
+      "名. 专长，专业技能"
+    ]
+  },
+  {
+    "name": "kandidat",
+    "trans": [
+      "名. 候选人"
+    ]
+  },
+  {
+    "name": "seleksi",
+    "trans": [
+      "名. 选拔，筛选"
+    ]
+  },
+  {
+    "name": "tes tertulis",
+    "trans": [
+      "名. 笔试"
+    ]
+  },
+  {
+    "name": "wawancara kerja",
+    "trans": [
+      "名. 求职面试"
+    ]
+  },
+  {
+    "name": "pewawancara",
+    "trans": [
+      "名. 面试官"
+    ]
+  },
+  {
+    "name": "mewawancarai",
+    "trans": [
+      "动. 面试（某人）；采访"
+    ]
+  },
+  {
+    "name": "HRD",
+    "trans": [
+      "名. 人事部（日常最常用的叫法）"
+    ]
+  },
+  {
+    "name": "gaji yang diharapkan",
+    "trans": [
+      "短语. 期望薪资"
+    ]
+  },
+  {
+    "name": "bersedia ditempatkan",
+    "trans": [
+      "短语. 愿意服从派驻"
+    ]
+  },
+  {
+    "name": "negosiasi gaji",
+    "trans": [
+      "名. 谈薪水"
+    ]
+  },
+  {
+    "name": "surat penawaran kerja",
+    "trans": [
+      "名. 录用通知书（也说 offering letter）"
+    ]
+  },
+  {
+    "name": "diterima kerja",
+    "trans": [
+      "短语. 被录用"
+    ]
+  },
+  {
+    "name": "medical check-up",
+    "trans": [
+      "名. 体检（入职、年度，口语简称 MCU）"
+    ]
+  },
+  {
+    "name": "calon karyawan",
+    "trans": [
+      "名. 准员工"
+    ]
+  },
+  {
+    "name": "orientasi",
+    "trans": [
+      "名. 入职培训，熟悉环境"
+    ]
+  },
+  {
+    "name": "nomor induk karyawan",
+    "trans": [
+      "名. 工号"
+    ]
+  },
+  {
+    "name": "data pribadi",
+    "trans": [
+      "名. 个人信息"
+    ]
+  },
+  {
+    "name": "masa percobaan",
+    "trans": [
+      "名. 试用期"
+    ]
+  },
+  {
+    "name": "lulus masa percobaan",
+    "trans": [
+      "短语. 通过试用期，转正"
+    ]
+  },
+  {
+    "name": "perjanjian kerja",
+    "trans": [
+      "名. 劳动合同（法律用语）"
+    ]
+  },
+  {
+    "name": "kontrak kerja",
+    "trans": [
+      "名. 工作合同（日常说法）"
+    ]
+  },
+  {
+    "name": "PKWT",
+    "trans": [
+      "名. 固定期限劳动合同（缩写）"
+    ]
+  },
+  {
+    "name": "PKWTT",
+    "trans": [
+      "名. 无固定期限劳动合同（缩写）"
+    ]
+  },
+  {
+    "name": "karyawan kontrak",
+    "trans": [
+      "名. 合同工（签定期合同的）"
+    ]
+  },
+  {
+    "name": "pekerja harian",
+    "trans": [
+      "名. 日薪工，按天算钱的工人"
+    ]
+  },
+  {
+    "name": "paruh waktu",
+    "trans": [
+      "形. 兼职的，非全日制的"
+    ]
+  },
+  {
+    "name": "penuh waktu",
+    "trans": [
+      "形. 全职的"
+    ]
+  },
+  {
+    "name": "alih daya",
+    "trans": [
+      "名. 劳务外包（法规用语，口语说 outsourcing）"
+    ]
+  },
+  {
+    "name": "outsourcing",
+    "trans": [
+      "名. 外包（口语常用）"
+    ]
+  },
+  {
+    "name": "uraian tugas",
+    "trans": [
+      "名. 岗位职责说明"
+    ]
+  },
+  {
+    "name": "penempatan",
+    "trans": [
+      "名. 派驻，岗位分配"
+    ]
+  },
+  {
+    "name": "masa kerja",
+    "trans": [
+      "名. 工龄"
+    ]
+  },
+  {
+    "name": "golongan jabatan",
+    "trans": [
+      "名. 职级"
+    ]
+  },
+  {
+    "name": "promosi jabatan",
+    "trans": [
+      "名. 升职"
+    ]
+  },
+  {
+    "name": "naik jabatan",
+    "trans": [
+      "动. 升职，升任"
+    ]
+  },
+  {
+    "name": "penurunan jabatan",
+    "trans": [
+      "名. 降职（书面也说 demosi）"
+    ]
+  },
+  {
+    "name": "penilaian kinerja",
+    "trans": [
+      "名. 绩效考核"
+    ]
+  },
+  {
+    "name": "KPI",
+    "trans": [
+      "名. 关键绩效指标"
+    ]
+  },
+  {
+    "name": "peraturan perusahaan",
+    "trans": [
+      "名. 公司规章制度（须报劳动部门批准的正式文件）"
+    ]
+  },
+  {
+    "name": "kode etik",
+    "trans": [
+      "名. 职业道德准则"
+    ]
+  },
+  {
+    "name": "rahasia perusahaan",
+    "trans": [
+      "名. 商业机密"
+    ]
+  },
+  {
+    "name": "benturan kepentingan",
+    "trans": [
+      "名. 利益冲突"
+    ]
+  },
+  {
+    "name": "kehadiran",
+    "trans": [
+      "名. 出勤"
+    ]
+  },
+  {
+    "name": "absensi",
+    "trans": [
+      "名. 考勤；考勤记录"
+    ]
+  },
+  {
+    "name": "mesin absensi",
+    "trans": [
+      "名. 考勤机，打卡机"
+    ]
+  },
+  {
+    "name": "absen masuk",
+    "trans": [
+      "动. 上班打卡"
+    ]
+  },
+  {
+    "name": "absen pulang",
+    "trans": [
+      "动. 下班打卡"
+    ]
+  },
+  {
+    "name": "pulang cepat",
+    "trans": [
+      "短语. 提前下班；早退"
+    ]
+  },
+  {
+    "name": "mangkir",
+    "trans": [
+      "动. 旷工"
+    ]
+  },
+  {
+    "name": "tanpa keterangan",
+    "trans": [
+      "短语. 无故，没有说明理由"
+    ]
+  },
+  {
+    "name": "tidak masuk kerja",
+    "trans": [
+      "短语. 没来上班，缺勤"
+    ]
+  },
+  {
+    "name": "jam kerja fleksibel",
+    "trans": [
+      "名. 弹性工作时间"
+    ]
+  },
+  {
+    "name": "waktu istirahat",
+    "trans": [
+      "名. 休息时间"
+    ]
+  },
+  {
+    "name": "istirahat mingguan",
+    "trans": [
+      "名. 每周休息日（法规用语）"
+    ]
+  },
+  {
+    "name": "libur pengganti",
+    "trans": [
+      "名. 调休，补休"
+    ]
+  },
+  {
+    "name": "kerja dari rumah",
+    "trans": [
+      "动. 居家办公"
+    ]
+  },
+  {
+    "name": "cuti",
+    "trans": [
+      "名. 休假，假（工作单位批的）"
+    ]
+  },
+  {
+    "name": "cuti tahunan",
+    "trans": [
+      "名. 年假"
+    ]
+  },
+  {
+    "name": "cuti sakit",
+    "trans": [
+      "名. 病假"
+    ]
+  },
+  {
+    "name": "surat keterangan dokter",
+    "trans": [
+      "名. 医生开的病假证明"
+    ]
+  },
+  {
+    "name": "cuti melahirkan",
+    "trans": [
+      "名. 产假"
+    ]
+  },
+  {
+    "name": "cuti keguguran",
+    "trans": [
+      "名. 流产假"
+    ]
+  },
+  {
+    "name": "cuti haid",
+    "trans": [
+      "名. 生理假，月经假"
+    ]
+  },
+  {
+    "name": "cuti menikah",
+    "trans": [
+      "名. 婚假"
+    ]
+  },
+  {
+    "name": "cuti ayah",
+    "trans": [
+      "名. 陪产假（丈夫休的）"
+    ]
+  },
+  {
+    "name": "cuti duka",
+    "trans": [
+      "名. 丧假"
+    ]
+  },
+  {
+    "name": "cuti besar",
+    "trans": [
+      "名. 长假（工龄长的员工才有）"
+    ]
+  },
+  {
+    "name": "cuti di luar tanggungan",
+    "trans": [
+      "名. 无薪假，停薪留职"
+    ]
+  },
+  {
+    "name": "sisa cuti",
+    "trans": [
+      "名. 剩余假期天数"
+    ]
+  },
+  {
+    "name": "jatah cuti",
+    "trans": [
+      "名. 假期额度"
+    ]
+  },
+  {
+    "name": "cuti hangus",
+    "trans": [
+      "短语. 假期过期作废"
+    ]
+  },
+  {
+    "name": "gaji pokok",
+    "trans": [
+      "名. 基本工资"
+    ]
+  },
+  {
+    "name": "gaji kotor",
+    "trans": [
+      "名. 税前工资（也说 gaji bruto）"
+    ]
+  },
+  {
+    "name": "gaji bersih",
+    "trans": [
+      "名. 到手工资，实发工资"
+    ]
+  },
+  {
+    "name": "take home pay",
+    "trans": [
+      "名. 每月实际到手总额（含津贴，招聘时常说）"
+    ]
+  },
+  {
+    "name": "gajian",
+    "trans": [
+      "动. 发工资，领工资（口语）"
+    ]
+  },
+  {
+    "name": "penggajian",
+    "trans": [
+      "名. 工资核算发放（也说 payroll）"
+    ]
+  },
+  {
+    "name": "slip gaji",
+    "trans": [
+      "名. 工资条"
+    ]
+  },
+  {
+    "name": "komponen gaji",
+    "trans": [
+      "名. 工资构成"
+    ]
+  },
+  {
+    "name": "struktur dan skala upah",
+    "trans": [
+      "名. 薪酬结构和等级（法定要求企业制定）"
+    ]
+  },
+  {
+    "name": "kenaikan gaji",
+    "trans": [
+      "名. 加薪"
+    ]
+  },
+  {
+    "name": "naik gaji",
+    "trans": [
+      "动. 涨工资（口语）"
+    ]
+  },
+  {
+    "name": "potong gaji",
+    "trans": [
+      "动. 扣工资"
+    ]
+  },
+  {
+    "name": "potongan gaji",
+    "trans": [
+      "名. 工资扣款"
+    ]
+  },
+  {
+    "name": "upah minimum",
+    "trans": [
+      "名. 最低工资"
+    ]
+  },
+  {
+    "name": "UMP",
+    "trans": [
+      "名. 省最低工资（缩写）"
+    ]
+  },
+  {
+    "name": "UMK",
+    "trans": [
+      "名. 县市最低工资（缩写）"
+    ]
+  },
+  {
+    "name": "upah minimum sektoral",
+    "trans": [
+      "名. 行业最低工资"
+    ]
+  },
+  {
+    "name": "upah per jam",
+    "trans": [
+      "名. 时薪"
+    ]
+  },
+  {
+    "name": "upah lembur",
+    "trans": [
+      "名. 加班费"
+    ]
+  },
+  {
+    "name": "surat perintah lembur",
+    "trans": [
+      "名. 加班单"
+    ]
+  },
+  {
+    "name": "jam lembur",
+    "trans": [
+      "名. 加班时数"
+    ]
+  },
+  {
+    "name": "tunjangan",
+    "trans": [
+      "名. 津贴，补贴"
+    ]
+  },
+  {
+    "name": "tunjangan tetap",
+    "trans": [
+      "名. 固定津贴（不看出勤）"
+    ]
+  },
+  {
+    "name": "tunjangan tidak tetap",
+    "trans": [
+      "名. 浮动津贴（按出勤等）"
+    ]
+  },
+  {
+    "name": "uang makan",
+    "trans": [
+      "名. 餐补，伙食费"
+    ]
+  },
+  {
+    "name": "tunjangan transportasi",
+    "trans": [
+      "名. 交通补贴"
+    ]
+  },
+  {
+    "name": "tunjangan jabatan",
+    "trans": [
+      "名. 岗位津贴"
+    ]
+  },
+  {
+    "name": "tunjangan keluarga",
+    "trans": [
+      "名. 家属津贴"
+    ]
+  },
+  {
+    "name": "tunjangan perumahan",
+    "trans": [
+      "名. 住房补贴"
+    ]
+  },
+  {
+    "name": "THR",
+    "trans": [
+      "名. 宗教节日津贴，节日奖（缩写）"
+    ]
+  },
+  {
+    "name": "Tunjangan Hari Raya",
+    "trans": [
+      "名. 节日津贴（全称）"
+    ]
+  },
+  {
+    "name": "hak pekerja",
+    "trans": [
+      "名. 劳动者权益"
+    ]
+  },
+  {
+    "name": "insentif",
+    "trans": [
+      "名. 奖励金，激励"
+    ]
+  },
+  {
+    "name": "bonus tahunan",
+    "trans": [
+      "名. 年终奖"
+    ]
+  },
+  {
+    "name": "bonus kehadiran",
+    "trans": [
+      "名. 全勤奖"
+    ]
+  },
+  {
+    "name": "uang lembur",
+    "trans": [
+      "名. 加班的钱（口语）"
+    ]
+  },
+  {
+    "name": "gaji ketiga belas",
+    "trans": [
+      "名. 第十三个月工资"
+    ]
+  },
+  {
+    "name": "natura",
+    "trans": [
+      "名. 实物福利（房、车、餐等，税务用语）"
+    ]
+  },
+  {
+    "name": "fasilitas kantor",
+    "trans": [
+      "名. 公司配给的待遇（车、手机、宿舍等）"
+    ]
+  },
+  {
+    "name": "rekening gaji",
+    "trans": [
+      "名. 工资卡，工资账户"
+    ]
+  },
+  {
+    "name": "telat bayar gaji",
+    "trans": [
+      "短语. 拖欠工资，晚发工资（口语）"
+    ]
+  },
+  {
+    "name": "rapel",
+    "trans": [
+      "名. 补发的工资差额"
+    ]
+  },
+  {
+    "name": "kelebihan bayar",
+    "trans": [
+      "短语. 多付，多缴"
+    ]
+  },
+  {
+    "name": "kurang bayar",
+    "trans": [
+      "短语. 少付，少缴"
+    ]
+  },
+  {
+    "name": "prorata",
+    "trans": [
+      "形. 按天数或比例折算的"
+    ]
+  },
+  {
+    "name": "rekapitulasi",
+    "trans": [
+      "名. 汇总表"
+    ]
+  },
+  {
+    "name": "hari kerja efektif",
+    "trans": [
+      "名. 实际工作日"
+    ]
+  },
+  {
+    "name": "tanggungan",
+    "trans": [
+      "名. 需抚养的家属"
+    ]
+  },
+  {
+    "name": "pinjaman karyawan",
+    "trans": [
+      "名. 员工借款"
+    ]
+  },
+  {
+    "name": "iuran serikat",
+    "trans": [
+      "名. 工会会费"
+    ]
+  },
+  {
+    "name": "kesejahteraan karyawan",
+    "trans": [
+      "名. 员工福利"
+    ]
+  },
+  {
+    "name": "jaminan sosial",
+    "trans": [
+      "名. 社会保险，社会保障"
+    ]
+  },
+  {
+    "name": "BPJS Ketenagakerjaan",
+    "trans": [
+      "名. 劳动社保局（管工伤、养老等，不管医保）"
+    ]
+  },
+  {
+    "name": "BPJS Kesehatan",
+    "trans": [
+      "名. 医保局（管全民医保）"
+    ]
+  },
+  {
+    "name": "JHT",
+    "trans": [
+      "名. 养老储蓄险（退休或离职后可领，缩写）"
+    ]
+  },
+  {
+    "name": "Jaminan Hari Tua",
+    "trans": [
+      "名. 养老储蓄险（全称）"
+    ]
+  },
+  {
+    "name": "JKK",
+    "trans": [
+      "名. 工伤保险（缩写）"
+    ]
+  },
+  {
+    "name": "Jaminan Kecelakaan Kerja",
+    "trans": [
+      "名. 工伤保险（全称）"
+    ]
+  },
+  {
+    "name": "JKM",
+    "trans": [
+      "名. 死亡抚恤险（非工伤，缩写）"
+    ]
+  },
+  {
+    "name": "Jaminan Kematian",
+    "trans": [
+      "名. 死亡抚恤险（全称）"
+    ]
+  },
+  {
+    "name": "JP",
+    "trans": [
+      "名. 退休金保险（按月领，缩写）"
+    ]
+  },
+  {
+    "name": "Jaminan Pensiun",
+    "trans": [
+      "名. 退休金保险（全称）"
+    ]
+  },
+  {
+    "name": "JKP",
+    "trans": [
+      "名. 失业保险（缩写）"
+    ]
+  },
+  {
+    "name": "Jaminan Kehilangan Pekerjaan",
+    "trans": [
+      "名. 失业保险（全称）"
+    ]
+  },
+  {
+    "name": "JKN",
+    "trans": [
+      "名. 国家医疗保险（缩写）"
+    ]
+  },
+  {
+    "name": "iuran bulanan",
+    "trans": [
+      "名. 每月保费，月缴费用"
+    ]
+  },
+  {
+    "name": "peserta BPJS",
+    "trans": [
+      "名. 参保人"
+    ]
+  },
+  {
+    "name": "kepesertaan",
+    "trans": [
+      "名. 参保资格，参保状态"
+    ]
+  },
+  {
+    "name": "pemberi kerja",
+    "trans": [
+      "名. 雇主，用人单位"
+    ]
+  },
+  {
+    "name": "penerima upah",
+    "trans": [
+      "名. 受薪者（社保参保类别）"
+    ]
+  },
+  {
+    "name": "upah dilaporkan",
+    "trans": [
+      "短语. 申报的工资（缴社保的依据）"
+    ]
+  },
+  {
+    "name": "menonaktifkan",
+    "trans": [
+      "动. 停用；停保"
+    ]
+  },
+  {
+    "name": "mencairkan",
+    "trans": [
+      "动. 支取，提现（存款、保险金）"
+    ]
+  },
+  {
+    "name": "ahli waris",
+    "trans": [
+      "名. 继承人"
+    ]
+  },
+  {
+    "name": "fasilitas kesehatan",
+    "trans": [
+      "名. 医疗机构（医保定点，简称 faskes）"
+    ]
+  },
+  {
+    "name": "kelas rawat",
+    "trans": [
+      "名. 医保住院等级"
+    ]
+  },
+  {
+    "name": "asuransi kesehatan swasta",
+    "trans": [
+      "名. 商业医疗保险"
+    ]
+  },
+  {
+    "name": "WLKP",
+    "trans": [
+      "名. 企业劳动用工申报（每年必做，缩写）"
+    ]
+  },
+  {
+    "name": "Kemnaker",
+    "trans": [
+      "名. 印尼人力部（缩写）"
+    ]
+  },
+  {
+    "name": "TKA",
+    "trans": [
+      "名. 外籍员工，外籍劳工（缩写）"
+    ]
+  },
+  {
+    "name": "RPTKA",
+    "trans": [
+      "名. 外籍员工使用计划（缩写，用外国人前先办）"
+    ]
+  },
+  {
+    "name": "pengesahan RPTKA",
+    "trans": [
+      "名. 外籍用工计划的批文"
+    ]
+  },
+  {
+    "name": "DKPTKA",
+    "trans": [
+      "名. 外籍用工补偿金（缩写，按人按月交给政府）"
+    ]
+  },
+  {
+    "name": "tenaga pendamping",
+    "trans": [
+      "名. 印尼籍陪同学习人员（配给外籍员工）"
+    ]
+  },
+  {
+    "name": "alih teknologi",
+    "trans": [
+      "名. 技术转让"
+    ]
+  },
+  {
+    "name": "alih keahlian",
+    "trans": [
+      "名. 技能传授（外籍教本地员工）"
+    ]
+  },
+  {
+    "name": "jabatan yang dilarang",
+    "trans": [
+      "短语. 禁止担任的岗位"
+    ]
+  },
+  {
+    "name": "VITAS",
+    "trans": [
+      "名. 限期居留签证（缩写，入境前办）"
+    ]
+  },
+  {
+    "name": "ITAS",
+    "trans": [
+      "名. 限期居留许可（缩写）"
+    ]
+  },
+  {
+    "name": "perusahaan penjamin",
+    "trans": [
+      "名. 担保公司"
+    ]
+  },
+  {
+    "name": "lokasi kerja",
+    "trans": [
+      "名. 工作地点（许可上写明的）"
+    ]
+  },
+  {
+    "name": "tenaga ahli asing",
+    "trans": [
+      "名. 外籍专家"
+    ]
+  },
+  {
+    "name": "pemulangan",
+    "trans": [
+      "名. 遣返，送回国"
+    ]
+  },
+  {
+    "name": "mengundurkan diri",
+    "trans": [
+      "动. 辞职（正式说法）"
+    ]
+  },
+  {
+    "name": "resign",
+    "trans": [
+      "动. 辞职（办公室口语）"
+    ]
+  },
+  {
+    "name": "surat pengunduran diri",
+    "trans": [
+      "名. 辞职信"
+    ]
+  },
+  {
+    "name": "PHK",
+    "trans": [
+      "名. 解除劳动关系，裁员（缩写）"
+    ]
+  },
+  {
+    "name": "pemutusan hubungan kerja",
+    "trans": [
+      "名. 解除劳动关系（全称）"
+    ]
+  },
+  {
+    "name": "di-PHK",
+    "trans": [
+      "动. 被裁员（口语）"
+    ]
+  },
+  {
+    "name": "PHK massal",
+    "trans": [
+      "名. 大规模裁员"
+    ]
+  },
+  {
+    "name": "dirumahkan",
+    "trans": [
+      "动. 被安排停工待岗"
+    ]
+  },
+  {
+    "name": "efisiensi",
+    "trans": [
+      "名. 精简，降本（常作裁员理由）"
+    ]
+  },
+  {
+    "name": "habis kontrak",
+    "trans": [
+      "短语. 合同到期"
+    ]
+  },
+  {
+    "name": "putus kontrak",
+    "trans": [
+      "短语. 提前终止合同"
+    ]
+  },
+  {
+    "name": "pesangon",
+    "trans": [
+      "名. 遣散费"
+    ]
+  },
+  {
+    "name": "uang pesangon",
+    "trans": [
+      "名. 离职补偿金（法规用语）"
+    ]
+  },
+  {
+    "name": "uang penghargaan masa kerja",
+    "trans": [
+      "名. 工龄奖励金（离职时发）"
+    ]
+  },
+  {
+    "name": "uang penggantian hak",
+    "trans": [
+      "名. 权益补偿金（未休年假等折现）"
+    ]
+  },
+  {
+    "name": "uang pisah",
+    "trans": [
+      "名. 离职慰问金（主动辞职等情况给）"
+    ]
+  },
+  {
+    "name": "uang kompensasi",
+    "trans": [
+      "名. 定期合同到期补偿金"
+    ]
+  },
+  {
+    "name": "surat keterangan kerja",
+    "trans": [
+      "名. 工作证明，离职证明（也说 paklaring）"
+    ]
+  },
+  {
+    "name": "exit interview",
+    "trans": [
+      "名. 离职面谈"
+    ]
+  },
+  {
+    "name": "serah terima pekerjaan",
+    "trans": [
+      "名. 工作交接"
+    ]
+  },
+  {
+    "name": "hari kerja terakhir",
+    "trans": [
+      "名. 最后工作日"
+    ]
+  },
+  {
+    "name": "usia pensiun",
+    "trans": [
+      "名. 退休年龄"
+    ]
+  },
+  {
+    "name": "pensiun dini",
+    "trans": [
+      "名. 提前退休；动. 提前退休"
+    ]
+  },
+  {
+    "name": "surat peringatan",
+    "trans": [
+      "名. 警告信"
+    ]
+  },
+  {
+    "name": "SP1",
+    "trans": [
+      "名. 第一次书面警告"
+    ]
+  },
+  {
+    "name": "SP3",
+    "trans": [
+      "名. 第三次书面警告（最后一次）"
+    ]
+  },
+  {
+    "name": "teguran lisan",
+    "trans": [
+      "名. 口头警告"
+    ]
+  },
+  {
+    "name": "teguran tertulis",
+    "trans": [
+      "名. 书面批评"
+    ]
+  },
+  {
+    "name": "skorsing",
+    "trans": [
+      "名. 停职（处分）"
+    ]
+  },
+  {
+    "name": "sanksi disiplin",
+    "trans": [
+      "名. 纪律处分"
+    ]
+  },
+  {
+    "name": "pelanggaran berat",
+    "trans": [
+      "名. 严重违纪"
+    ]
+  },
+  {
+    "name": "berita acara",
+    "trans": [
+      "名. 事实记录，经过笔录（双方签字）"
+    ]
+  },
+  {
+    "name": "penggelapan",
+    "trans": [
+      "名. 侵占，挪用（公款）"
+    ]
+  },
+  {
+    "name": "pelecehan",
+    "trans": [
+      "名. 骚扰，侵犯（性、言语）"
+    ]
+  },
+  {
+    "name": "diskriminasi",
+    "trans": [
+      "名. 歧视"
+    ]
+  },
+  {
+    "name": "perselisihan",
+    "trans": [
+      "名. 纠纷，争议"
+    ]
+  },
+  {
+    "name": "hubungan industrial",
+    "trans": [
+      "名. 劳资关系"
+    ]
+  },
+  {
+    "name": "serikat pekerja",
+    "trans": [
+      "名. 工会"
+    ]
+  },
+  {
+    "name": "pengurus serikat",
+    "trans": [
+      "名. 工会干部"
+    ]
+  },
+  {
+    "name": "perjanjian kerja bersama",
+    "trans": [
+      "名. 集体劳动合同（公司和工会签，缩写 PKB）"
+    ]
+  },
+  {
+    "name": "LKS Bipartit",
+    "trans": [
+      "名. 劳资协商委员会（企业内部，缩写）"
+    ]
+  },
+  {
+    "name": "perundingan bipartit",
+    "trans": [
+      "名. 劳资双方协商（纠纷第一步）"
+    ]
+  },
+  {
+    "name": "mediasi",
+    "trans": [
+      "名. 调解"
+    ]
+  },
+  {
+    "name": "mediator",
+    "trans": [
+      "名. 调解员"
+    ]
+  },
+  {
+    "name": "dinas tenaga kerja",
+    "trans": [
+      "名. 地方劳动局（全称，常简称 Disnaker）"
+    ]
+  },
+  {
+    "name": "pengawas ketenagakerjaan",
+    "trans": [
+      "名. 劳动监察员"
+    ]
+  },
+  {
+    "name": "Pengadilan Hubungan Industrial",
+    "trans": [
+      "名. 劳资关系法庭（缩写 PHI）"
+    ]
+  },
+  {
+    "name": "anjuran tertulis",
+    "trans": [
+      "名. 书面调解建议（调解员出具）"
+    ]
+  },
+  {
+    "name": "ketenagakerjaan",
+    "trans": [
+      "名. 劳动用工事务"
+    ]
+  },
+  {
+    "name": "UU Cipta Kerja",
+    "trans": [
+      "名. 创造就业法（修改了很多用工规定）"
+    ]
+  },
+  {
+    "name": "undang-undang",
+    "trans": [
+      "名. 法律（国会通过的，缩写 UU）"
+    ]
+  },
+  {
+    "name": "peraturan pemerintah",
+    "trans": [
+      "名. 政府条例（缩写 PP，级别在法律之下）"
+    ]
+  },
+  {
+    "name": "peraturan presiden",
+    "trans": [
+      "名. 总统条例（缩写 Perpres）"
+    ]
+  },
+  {
+    "name": "peraturan menteri",
+    "trans": [
+      "名. 部长条例，部门规章"
+    ]
+  },
+  {
+    "name": "peraturan daerah",
+    "trans": [
+      "名. 地方法规（缩写 Perda）"
+    ]
+  },
+  {
+    "name": "perppu",
+    "trans": [
+      "名. 代替法律的政府紧急条例（缩写，法条里写 perpu）"
+    ]
+  },
+  {
+    "name": "surat edaran",
+    "trans": [
+      "名. 通告，通函"
+    ]
+  },
+  {
+    "name": "surat keputusan",
+    "trans": [
+      "名. 决定书，任命文件（缩写 SK）"
+    ]
+  },
+  {
+    "name": "dicabut",
+    "trans": [
+      "动. 被废止；被吊销"
+    ]
+  },
+  {
+    "name": "tidak berlaku lagi",
+    "trans": [
+      "短语. 不再有效"
+    ]
+  },
+  {
+    "name": "kepatuhan",
+    "trans": [
+      "名. 合规"
+    ]
+  },
+  {
+    "name": "bagian hukum",
+    "trans": [
+      "名. 法务部"
+    ]
+  },
+  {
+    "name": "konsultan hukum",
+    "trans": [
+      "名. 法律顾问"
+    ]
+  },
+  {
+    "name": "kantor hukum",
+    "trans": [
+      "名. 律师事务所"
+    ]
+  },
+  {
+    "name": "kuasa hukum",
+    "trans": [
+      "名. 诉讼代理人，代理律师"
+    ]
+  },
+  {
+    "name": "pemberi kuasa",
+    "trans": [
+      "名. 授权人，委托人"
+    ]
+  },
+  {
+    "name": "penerima kuasa",
+    "trans": [
+      "名. 被授权人，受托人"
+    ]
+  },
+  {
+    "name": "surat kuasa khusus",
+    "trans": [
+      "名. 特别授权书（诉讼、办税用）"
+    ]
+  },
+  {
+    "name": "anggaran dasar",
+    "trans": [
+      "名. 公司章程"
+    ]
+  },
+  {
+    "name": "akta notaris",
+    "trans": [
+      "名. 公证文书"
+    ]
+  },
+  {
+    "name": "direksi",
+    "trans": [
+      "名. 董事会，管理层"
+    ]
+  },
+  {
+    "name": "force majeure",
+    "trans": [
+      "名. 不可抗力（合同里也写 keadaan kahar）"
+    ]
+  },
+  {
+    "name": "tuntutan ganti rugi",
+    "trans": [
+      "名. 索赔"
+    ]
+  },
+  {
+    "name": "somasi",
+    "trans": [
+      "名. 律师函，催告函"
+    ]
+  },
+  {
+    "name": "menggugat",
+    "trans": [
+      "动. 起诉（民事）"
+    ]
+  },
+  {
+    "name": "gugatan",
+    "trans": [
+      "名. 民事诉讼，诉状"
+    ]
+  },
+  {
+    "name": "penggugat",
+    "trans": [
+      "名. 原告"
+    ]
+  },
+  {
+    "name": "tergugat",
+    "trans": [
+      "名. 被告（民事）"
+    ]
+  },
+  {
+    "name": "sidang",
+    "trans": [
+      "名. 开庭，庭审"
+    ]
+  },
+  {
+    "name": "perdata",
+    "trans": [
+      "形. 民事的"
+    ]
+  },
+  {
+    "name": "pidana",
+    "trans": [
+      "形. 刑事的"
+    ]
+  },
+  {
+    "name": "berkekuatan hukum tetap",
+    "trans": [
+      "短语. 已生效的，终审的（判决）"
+    ]
+  },
+  {
+    "name": "banding",
+    "trans": [
+      "名. 上诉（二审）；税务申诉"
+    ]
+  },
+  {
+    "name": "kasasi",
+    "trans": [
+      "名. 向最高法院上诉（三审）"
+    ]
+  },
+  {
+    "name": "Mahkamah Agung",
+    "trans": [
+      "名. 印尼最高法院"
+    ]
+  },
+  {
+    "name": "pengadilan negeri",
+    "trans": [
+      "名. 地方法院（一审）"
+    ]
+  },
+  {
+    "name": "arbitrase",
+    "trans": [
+      "名. 仲裁"
+    ]
+  },
+  {
+    "name": "BANI",
+    "trans": [
+      "名. 印尼国家仲裁机构（缩写）"
+    ]
+  },
+  {
+    "name": "kesepakatan damai",
+    "trans": [
+      "名. 和解协议"
+    ]
+  },
+  {
+    "name": "pailit",
+    "trans": [
+      "形. 破产的（法院宣告）"
+    ]
+  },
+  {
+    "name": "PKPU",
+    "trans": [
+      "名. 暂缓偿债程序（缩写，避免破产用）"
+    ]
+  },
+  {
+    "name": "kreditur",
+    "trans": [
+      "名. 债权人（也写 kreditor）"
+    ]
+  },
+  {
+    "name": "debitur",
+    "trans": [
+      "名. 债务人（也写 debitor）"
+    ]
+  },
+  {
+    "name": "penyitaan",
+    "trans": [
+      "名. 查封，扣押"
+    ]
+  },
+  {
+    "name": "akuntansi",
+    "trans": [
+      "名. 会计（学科、工作）"
+    ]
+  },
+  {
+    "name": "akuntan",
+    "trans": [
+      "名. 会计师"
+    ]
+  },
+  {
+    "name": "staf keuangan",
+    "trans": [
+      "名. 财务人员"
+    ]
+  },
+  {
+    "name": "kasir",
+    "trans": [
+      "名. 出纳；收银员"
+    ]
+  },
+  {
+    "name": "kas",
+    "trans": [
+      "名. 现金（账上的）"
+    ]
+  },
+  {
+    "name": "kas kecil",
+    "trans": [
+      "名. 备用金（小额现金）"
+    ]
+  },
+  {
+    "name": "kas opname",
+    "trans": [
+      "名. 现金盘点"
+    ]
+  },
+  {
+    "name": "pembukuan",
+    "trans": [
+      "名. 记账，账务"
+    ]
+  },
+  {
+    "name": "tutup buku",
+    "trans": [
+      "动. 关账，结账"
+    ]
+  },
+  {
+    "name": "tahun buku",
+    "trans": [
+      "名. 会计年度"
+    ]
+  },
+  {
+    "name": "jurnal",
+    "trans": [
+      "名. 会计分录"
+    ]
+  },
+  {
+    "name": "menjurnal",
+    "trans": [
+      "动. 做分录，入账"
+    ]
+  },
+  {
+    "name": "jurnal penyesuaian",
+    "trans": [
+      "名. 调整分录"
+    ]
+  },
+  {
+    "name": "buku besar",
+    "trans": [
+      "名. 总账"
+    ]
+  },
+  {
+    "name": "buku pembantu",
+    "trans": [
+      "名. 明细账"
+    ]
+  },
+  {
+    "name": "bagan akun",
+    "trans": [
+      "名. 会计科目表"
+    ]
+  },
+  {
+    "name": "kode akun",
+    "trans": [
+      "名. 科目编号"
+    ]
+  },
+  {
+    "name": "debit",
+    "trans": [
+      "名. 借方"
+    ]
+  },
+  {
+    "name": "kredit",
+    "trans": [
+      "名. 贷方；贷款"
+    ]
+  },
+  {
+    "name": "mendebit",
+    "trans": [
+      "动. 扣款（银行从账户扣）"
+    ]
+  },
+  {
+    "name": "neraca saldo",
+    "trans": [
+      "名. 试算平衡表"
+    ]
+  },
+  {
+    "name": "selisih kas",
+    "trans": [
+      "名. 现金差额"
+    ]
+  },
+  {
+    "name": "transaksi",
+    "trans": [
+      "名. 交易，业务往来"
+    ]
+  },
+  {
+    "name": "bukti transaksi",
+    "trans": [
+      "名. 交易凭证"
+    ]
+  },
+  {
+    "name": "bukti kas keluar",
+    "trans": [
+      "名. 付款凭证"
+    ]
+  },
+  {
+    "name": "bukti kas masuk",
+    "trans": [
+      "名. 收款凭证"
+    ]
+  },
+  {
+    "name": "memposting",
+    "trans": [
+      "动. 过账"
+    ]
+  },
+  {
+    "name": "rekonsiliasi bank",
+    "trans": [
+      "名. 银行对账"
+    ]
+  },
+  {
+    "name": "rekening koran",
+    "trans": [
+      "名. 银行对账单"
+    ]
+  },
+  {
+    "name": "aset",
+    "trans": [
+      "名. 资产"
+    ]
+  },
+  {
+    "name": "aset tetap",
+    "trans": [
+      "名. 固定资产"
+    ]
+  },
+  {
+    "name": "aset lancar",
+    "trans": [
+      "名. 流动资产"
+    ]
+  },
+  {
+    "name": "aset tidak berwujud",
+    "trans": [
+      "名. 无形资产"
+    ]
+  },
+  {
+    "name": "nomor aset",
+    "trans": [
+      "名. 资产编号"
+    ]
+  },
+  {
+    "name": "liabilitas",
+    "trans": [
+      "名. 负债（报表用语）"
+    ]
+  },
+  {
+    "name": "kewajiban lancar",
+    "trans": [
+      "名. 流动负债"
+    ]
+  },
+  {
+    "name": "ekuitas",
+    "trans": [
+      "名. 所有者权益"
+    ]
+  },
+  {
+    "name": "modal",
+    "trans": [
+      "名. 资本，本钱"
+    ]
+  },
+  {
+    "name": "laba ditahan",
+    "trans": [
+      "名. 留存收益，未分配利润"
+    ]
+  },
+  {
+    "name": "dividen",
+    "trans": [
+      "名. 股息，分红"
+    ]
+  },
+  {
+    "name": "setoran modal",
+    "trans": [
+      "名. 股东出资"
+    ]
+  },
+  {
+    "name": "pinjaman pemegang saham",
+    "trans": [
+      "名. 股东借款"
+    ]
+  },
+  {
+    "name": "piutang usaha",
+    "trans": [
+      "名. 应收账款"
+    ]
+  },
+  {
+    "name": "utang usaha",
+    "trans": [
+      "名. 应付账款"
+    ]
+  },
+  {
+    "name": "umur piutang",
+    "trans": [
+      "名. 应收账龄"
+    ]
+  },
+  {
+    "name": "piutang tak tertagih",
+    "trans": [
+      "名. 坏账，收不回的应收款"
+    ]
+  },
+  {
+    "name": "penagihan",
+    "trans": [
+      "名. 催收，收款"
+    ]
+  },
+  {
+    "name": "beban",
+    "trans": [
+      "名. 费用（会计科目）"
+    ]
+  },
+  {
+    "name": "biaya operasional",
+    "trans": [
+      "名. 运营费用"
+    ]
+  },
+  {
+    "name": "beban gaji",
+    "trans": [
+      "名. 工资费用"
+    ]
+  },
+  {
+    "name": "beban bunga",
+    "trans": [
+      "名. 利息支出"
+    ]
+  },
+  {
+    "name": "biaya dibayar di muka",
+    "trans": [
+      "名. 预付费用"
+    ]
+  },
+  {
+    "name": "biaya yang masih harus dibayar",
+    "trans": [
+      "名. 应计费用"
+    ]
+  },
+  {
+    "name": "uang muka pembelian",
+    "trans": [
+      "名. 采购预付款"
+    ]
+  },
+  {
+    "name": "harga pokok penjualan",
+    "trans": [
+      "名. 销售成本（缩写 HPP）"
+    ]
+  },
+  {
+    "name": "harga pokok produksi",
+    "trans": [
+      "名. 生产成本"
+    ]
+  },
+  {
+    "name": "biaya bahan baku",
+    "trans": [
+      "名. 原材料成本"
+    ]
+  },
+  {
+    "name": "biaya tetap",
+    "trans": [
+      "名. 固定成本"
+    ]
+  },
+  {
+    "name": "biaya variabel",
+    "trans": [
+      "名. 变动成本"
+    ]
+  },
+  {
+    "name": "penyusutan",
+    "trans": [
+      "名. 折旧"
+    ]
+  },
+  {
+    "name": "masa manfaat",
+    "trans": [
+      "名. 使用年限"
+    ]
+  },
+  {
+    "name": "nilai buku",
+    "trans": [
+      "名. 账面价值"
+    ]
+  },
+  {
+    "name": "amortisasi",
+    "trans": [
+      "名. 摊销"
+    ]
+  },
+  {
+    "name": "persediaan akhir",
+    "trans": [
+      "名. 期末存货"
+    ]
+  },
+  {
+    "name": "saldo awal",
+    "trans": [
+      "名. 期初余额"
+    ]
+  },
+  {
+    "name": "saldo akhir",
+    "trans": [
+      "名. 期末余额"
+    ]
+  },
+  {
+    "name": "penjualan bersih",
+    "trans": [
+      "名. 净销售额"
+    ]
+  },
+  {
+    "name": "pendapatan",
+    "trans": [
+      "名. 收入"
+    ]
+  },
+  {
+    "name": "pendapatan lain-lain",
+    "trans": [
+      "名. 其他收入，营业外收入"
+    ]
+  },
+  {
+    "name": "laba",
+    "trans": [
+      "名. 利润"
+    ]
+  },
+  {
+    "name": "laba kotor",
+    "trans": [
+      "名. 毛利"
+    ]
+  },
+  {
+    "name": "laba bersih",
+    "trans": [
+      "名. 净利润"
+    ]
+  },
+  {
+    "name": "laba sebelum pajak",
+    "trans": [
+      "名. 税前利润"
+    ]
+  },
+  {
+    "name": "kerugian",
+    "trans": [
+      "名. 亏损；损失"
+    ]
+  },
+  {
+    "name": "rugi selisih kurs",
+    "trans": [
+      "名. 汇兑损失"
+    ]
+  },
+  {
+    "name": "titik impas",
+    "trans": [
+      "名. 盈亏平衡点（也说 BEP）"
+    ]
+  },
+  {
+    "name": "arus kas",
+    "trans": [
+      "名. 现金流"
+    ]
+  },
+  {
+    "name": "laporan arus kas",
+    "trans": [
+      "名. 现金流量表"
+    ]
+  },
+  {
+    "name": "laporan keuangan",
+    "trans": [
+      "名. 财务报表"
+    ]
+  },
+  {
+    "name": "laporan laba rugi",
+    "trans": [
+      "名. 利润表，损益表"
+    ]
+  },
+  {
+    "name": "laporan posisi keuangan",
+    "trans": [
+      "名. 资产负债表（现行准则叫法）"
+    ]
+  },
+  {
+    "name": "neraca",
+    "trans": [
+      "名. 资产负债表（口语仍常用的老叫法）"
+    ]
+  },
+  {
+    "name": "catatan atas laporan keuangan",
+    "trans": [
+      "名. 财务报表附注"
+    ]
+  },
+  {
+    "name": "laporan bulanan",
+    "trans": [
+      "名. 月报"
+    ]
+  },
+  {
+    "name": "mata uang pelaporan",
+    "trans": [
+      "名. 报表货币，列报货币"
+    ]
+  },
+  {
+    "name": "anggaran",
+    "trans": [
+      "名. 预算"
+    ]
+  },
+  {
+    "name": "realisasi anggaran",
+    "trans": [
+      "名. 预算执行情况"
+    ]
+  },
+  {
+    "name": "melebihi anggaran",
+    "trans": [
+      "短语. 超预算"
+    ]
+  },
+  {
+    "name": "pengajuan dana",
+    "trans": [
+      "名. 用款申请"
+    ]
+  },
+  {
+    "name": "penggantian",
+    "trans": [
+      "名. 报销（也说 reimburse）"
+    ]
+  },
+  {
+    "name": "reimburse",
+    "trans": [
+      "动. 报销（办公室口语）"
+    ]
+  },
+  {
+    "name": "pertanggungjawaban",
+    "trans": [
+      "名. 交代，报账（用完款后）"
+    ]
+  },
+  {
+    "name": "tukar faktur",
+    "trans": [
+      "动. 交单对账（供应商上门交发票等付款）"
+    ]
+  },
+  {
+    "name": "giro",
+    "trans": [
+      "名. 转账票据（像支票，只能转账不能取现）；活期存款账户"
+    ]
+  },
+  {
+    "name": "cek kosong",
+    "trans": [
+      "名. 空头支票"
+    ]
+  },
+  {
+    "name": "bilyet",
+    "trans": [
+      "名. 票据（giro 的正式凭证单）"
+    ]
+  },
+  {
+    "name": "audit",
+    "trans": [
+      "名. 审计"
+    ]
+  },
+  {
+    "name": "auditor",
+    "trans": [
+      "名. 审计师"
+    ]
+  },
+  {
+    "name": "audit internal",
+    "trans": [
+      "名. 内部审计"
+    ]
+  },
+  {
+    "name": "mengaudit",
+    "trans": [
+      "动. 审计（动作）"
+    ]
+  },
+  {
+    "name": "kantor akuntan publik",
+    "trans": [
+      "名. 会计师事务所（缩写 KAP）"
+    ]
+  },
+  {
+    "name": "opini wajar tanpa pengecualian",
+    "trans": [
+      "名. 无保留审计意见"
+    ]
+  },
+  {
+    "name": "temuan audit",
+    "trans": [
+      "名. 审计发现的问题"
+    ]
+  },
+  {
+    "name": "pengendalian internal",
+    "trans": [
+      "名. 内部控制"
+    ]
+  },
+  {
+    "name": "SAK",
+    "trans": [
+      "名. 印尼财务会计准则（缩写）"
+    ]
+  },
+  {
+    "name": "perusahaan induk",
+    "trans": [
+      "名. 母公司"
+    ]
+  },
+  {
+    "name": "anak perusahaan",
+    "trans": [
+      "名. 子公司"
+    ]
+  },
+  {
+    "name": "laporan konsolidasi",
+    "trans": [
+      "名. 合并报表"
+    ]
+  },
+  {
+    "name": "wajib pajak",
+    "trans": [
+      "名. 纳税人（缩写 WP）"
+    ]
+  },
+  {
+    "name": "NPWP",
+    "trans": [
+      "名. 纳税人识别号，税号（缩写）"
+    ]
+  },
+  {
+    "name": "NITKU",
+    "trans": [
+      "名. 营业场所识别码（缩写，标明总部或分支）"
+    ]
+  },
+  {
+    "name": "wajib pajak badan",
+    "trans": [
+      "名. 企业纳税人"
+    ]
+  },
+  {
+    "name": "wajib pajak orang pribadi",
+    "trans": [
+      "名. 个人纳税人"
+    ]
+  },
+  {
+    "name": "Direktorat Jenderal Pajak",
+    "trans": [
+      "名. 印尼税务总局（全称）"
+    ]
+  },
+  {
+    "name": "DJP",
+    "trans": [
+      "名. 税务总局（缩写）"
+    ]
+  },
+  {
+    "name": "kantor pajak",
+    "trans": [
+      "名. 税务局（日常说法）"
+    ]
+  },
+  {
+    "name": "KPP",
+    "trans": [
+      "名. 基层税务所（缩写，按辖区管纳税人）"
+    ]
+  },
+  {
+    "name": "Kementerian Keuangan",
+    "trans": [
+      "名. 财政部"
+    ]
+  },
+  {
+    "name": "petugas pajak",
+    "trans": [
+      "名. 税务人员"
+    ]
+  },
+  {
+    "name": "account representative",
+    "trans": [
+      "名. 税务专管员（简称 AR）"
+    ]
+  },
+  {
+    "name": "konsultan pajak",
+    "trans": [
+      "名. 税务顾问"
+    ]
+  },
+  {
+    "name": "perpajakan",
+    "trans": [
+      "名. 税务，税收事务"
+    ]
+  },
+  {
+    "name": "pajak penghasilan",
+    "trans": [
+      "名. 所得税（缩写 PPh）"
+    ]
+  },
+  {
+    "name": "PPh",
+    "trans": [
+      "名. 所得税（缩写，后面常跟条款号）"
+    ]
+  },
+  {
+    "name": "PPh 21",
+    "trans": [
+      "名. 工资薪金等个人所得预扣税"
+    ]
+  },
+  {
+    "name": "PPh 22",
+    "trans": [
+      "名. 进口和特定交易预征所得税"
+    ]
+  },
+  {
+    "name": "PPh 23",
+    "trans": [
+      "名. 服务费、股息、利息等预扣税（付给境内方）"
+    ]
+  },
+  {
+    "name": "PPh 25",
+    "trans": [
+      "名. 按月分期预缴的所得税"
+    ]
+  },
+  {
+    "name": "PPh 26",
+    "trans": [
+      "名. 付给境外个人或企业的预扣税"
+    ]
+  },
+  {
+    "name": "PPh 29",
+    "trans": [
+      "名. 年度汇算应补的所得税"
+    ]
+  },
+  {
+    "name": "PPh final",
+    "trans": [
+      "名. 最终所得税（扣完不再并入汇算）"
+    ]
+  },
+  {
+    "name": "PPh badan",
+    "trans": [
+      "名. 企业所得税"
+    ]
+  },
+  {
+    "name": "PPN",
+    "trans": [
+      "名. 增值税（缩写）"
+    ]
+  },
+  {
+    "name": "pajak pertambahan nilai",
+    "trans": [
+      "名. 增值税（全称）"
+    ]
+  },
+  {
+    "name": "PPnBM",
+    "trans": [
+      "名. 奢侈品销售税（缩写）"
+    ]
+  },
+  {
+    "name": "PKP",
+    "trans": [
+      "名. 增值税登记企业（缩写，可开税务发票；算个税时也指应纳税所得额）"
+    ]
+  },
+  {
+    "name": "pengusaha kena pajak",
+    "trans": [
+      "名. 增值税应税企业（全称）"
+    ]
+  },
+  {
+    "name": "pajak masukan",
+    "trans": [
+      "名. 进项税"
+    ]
+  },
+  {
+    "name": "pajak keluaran",
+    "trans": [
+      "名. 销项税"
+    ]
+  },
+  {
+    "name": "mengkreditkan",
+    "trans": [
+      "动. 抵扣（税款）"
+    ]
+  },
+  {
+    "name": "dasar pengenaan pajak",
+    "trans": [
+      "名. 计税基础（缩写 DPP）"
+    ]
+  },
+  {
+    "name": "tarif pajak",
+    "trans": [
+      "名. 税率"
+    ]
+  },
+  {
+    "name": "objek pajak",
+    "trans": [
+      "名. 应税项目"
+    ]
+  },
+  {
+    "name": "penghasilan kena pajak",
+    "trans": [
+      "名. 应纳税所得额"
+    ]
+  },
+  {
+    "name": "penghasilan bruto",
+    "trans": [
+      "名. 总收入，毛所得（税务用语）"
+    ]
+  },
+  {
+    "name": "PTKP",
+    "trans": [
+      "名. 个人免税额（缩写）"
+    ]
+  },
+  {
+    "name": "tarif efektif rata-rata",
+    "trans": [
+      "名. 平均有效税率（每月算个税用，缩写 TER）"
+    ]
+  },
+  {
+    "name": "faktur pajak",
+    "trans": [
+      "名. 增值税发票，税务发票"
+    ]
+  },
+  {
+    "name": "e-Faktur",
+    "trans": [
+      "名. 电子税务发票（系统）"
+    ]
+  },
+  {
+    "name": "nomor seri faktur pajak",
+    "trans": [
+      "名. 税务发票编号（缩写 NSFP）"
+    ]
+  },
+  {
+    "name": "kode transaksi",
+    "trans": [
+      "名. 交易代码（税务发票开头几位）"
+    ]
+  },
+  {
+    "name": "faktur pengganti",
+    "trans": [
+      "名. 更正发票（替换开错的）"
+    ]
+  },
+  {
+    "name": "membatalkan faktur",
+    "trans": [
+      "动. 作废发票"
+    ]
+  },
+  {
+    "name": "faktur fiktif",
+    "trans": [
+      "名. 虚开发票，假发票"
+    ]
+  },
+  {
+    "name": "nota retur",
+    "trans": [
+      "名. 退货单（冲减增值税用）"
+    ]
+  },
+  {
+    "name": "lawan transaksi",
+    "trans": [
+      "名. 交易对方"
+    ]
+  },
+  {
+    "name": "Coretax",
+    "trans": [
+      "名. 税务总局的新核心系统（登记、开票、申报、缴税都在上面）"
+    ]
+  },
+  {
+    "name": "kode otorisasi",
+    "trans": [
+      "名. 授权码（在税务系统上做电子签名用）"
+    ]
+  },
+  {
+    "name": "sertifikat elektronik",
+    "trans": [
+      "名. 电子证书（由持牌机构签发，签名用）"
+    ]
+  },
+  {
+    "name": "pemotong pajak",
+    "trans": [
+      "名. 扣缴义务人"
+    ]
+  },
+  {
+    "name": "memotong pajak",
+    "trans": [
+      "动. 代扣税款"
+    ]
+  },
+  {
+    "name": "menyetor",
+    "trans": [
+      "动. 缴（税款），存入"
+    ]
+  },
+  {
+    "name": "setoran pajak",
+    "trans": [
+      "名. 上缴的税款"
+    ]
+  },
+  {
+    "name": "bukti potong",
+    "trans": [
+      "名. 扣税凭证（口语简称 bupot）"
+    ]
+  },
+  {
+    "name": "e-Bupot",
+    "trans": [
+      "名. 电子扣税凭证（系统）"
+    ]
+  },
+  {
+    "name": "bukti potong A1",
+    "trans": [
+      "名. 员工年度个税凭证（报个税用）"
+    ]
+  },
+  {
+    "name": "kode billing",
+    "trans": [
+      "名. 缴税码（先生成再付款）"
+    ]
+  },
+  {
+    "name": "NTPN",
+    "trans": [
+      "名. 国库收款编号（缩写，证明税已缴）"
+    ]
+  },
+  {
+    "name": "deposit pajak",
+    "trans": [
+      "名. 预存税款（税务账户里的余额）"
+    ]
+  },
+  {
+    "name": "kode jenis setoran",
+    "trans": [
+      "名. 缴款类别代码"
+    ]
+  },
+  {
+    "name": "pemindahbukuan",
+    "trans": [
+      "名. 税款划转（缴错税种、期间时用）"
+    ]
+  },
+  {
+    "name": "SPT",
+    "trans": [
+      "名. 纳税申报表（缩写）"
+    ]
+  },
+  {
+    "name": "SPT Masa",
+    "trans": [
+      "名. 按月申报表"
+    ]
+  },
+  {
+    "name": "SPT Tahunan",
+    "trans": [
+      "名. 年度申报表"
+    ]
+  },
+  {
+    "name": "lapor pajak",
+    "trans": [
+      "动. 报税（口语）"
+    ]
+  },
+  {
+    "name": "bukti penerimaan elektronik",
+    "trans": [
+      "名. 电子回执（申报成功的证明，缩写 BPE）"
+    ]
+  },
+  {
+    "name": "masa pajak",
+    "trans": [
+      "名. 纳税期间（一般指某个月）"
+    ]
+  },
+  {
+    "name": "tahun pajak",
+    "trans": [
+      "名. 纳税年度"
+    ]
+  },
+  {
+    "name": "batas pelaporan",
+    "trans": [
+      "名. 申报截止日"
+    ]
+  },
+  {
+    "name": "pembetulan SPT",
+    "trans": [
+      "名. 更正申报"
+    ]
+  },
+  {
+    "name": "nihil",
+    "trans": [
+      "形. 零（税额为零的）"
+    ]
+  },
+  {
+    "name": "lebih bayar",
+    "trans": [
+      "短语. 多缴（税）状态"
+    ]
+  },
+  {
+    "name": "pajak terutang",
+    "trans": [
+      "名. 应纳税额"
+    ]
+  },
+  {
+    "name": "kredit pajak",
+    "trans": [
+      "名. 可抵免税额"
+    ]
+  },
+  {
+    "name": "restitusi",
+    "trans": [
+      "名. 退税（多缴后申请退回）"
+    ]
+  },
+  {
+    "name": "dikompensasikan",
+    "trans": [
+      "动. 结转抵扣（留到以后各期）"
+    ]
+  },
+  {
+    "name": "kompensasi kerugian",
+    "trans": [
+      "名. 亏损弥补（用以后的利润抵）"
+    ]
+  },
+  {
+    "name": "rekonsiliasi fiskal",
+    "trans": [
+      "名. 税务调整（会计利润调成税务利润）"
+    ]
+  },
+  {
+    "name": "koreksi fiskal",
+    "trans": [
+      "名. 纳税调整项"
+    ]
+  },
+  {
+    "name": "laba fiskal",
+    "trans": [
+      "名. 税务利润（调整后用来算税）"
+    ]
+  },
+  {
+    "name": "biaya yang tidak boleh dikurangkan",
+    "trans": [
+      "名. 不得税前扣除的费用"
+    ]
+  },
+  {
+    "name": "ekualisasi",
+    "trans": [
+      "名. 申报数据比对（核对不同税种的数字）"
+    ]
+  },
+  {
+    "name": "omzet",
+    "trans": [
+      "名. 营业额"
+    ]
+  },
+  {
+    "name": "bebas pajak",
+    "trans": [
+      "形. 免税的"
+    ]
+  },
+  {
+    "name": "dibebaskan dari pajak",
+    "trans": [
+      "短语. 被免征税款"
+    ]
+  },
+  {
+    "name": "surat keterangan bebas",
+    "trans": [
+      "名. 免扣税证明（缩写 SKB）"
+    ]
+  },
+  {
+    "name": "pembebasan pajak",
+    "trans": [
+      "名. 免税待遇"
+    ]
+  },
+  {
+    "name": "insentif pajak",
+    "trans": [
+      "名. 税收优惠"
+    ]
+  },
+  {
+    "name": "tax holiday",
+    "trans": [
+      "名. 企业所得税减免期（大额投资可申请）"
+    ]
+  },
+  {
+    "name": "ditanggung pemerintah",
+    "trans": [
+      "短语. 由政府承担（税款，缩写 DTP）"
+    ]
+  },
+  {
+    "name": "subjek pajak luar negeri",
+    "trans": [
+      "名. 非税收居民"
+    ]
+  },
+  {
+    "name": "subjek pajak dalam negeri",
+    "trans": [
+      "名. 税收居民"
+    ]
+  },
+  {
+    "name": "bentuk usaha tetap",
+    "trans": [
+      "名. 常设机构（缩写 BUT）"
+    ]
+  },
+  {
+    "name": "P3B",
+    "trans": [
+      "名. 避免双重征税协定（缩写）"
+    ]
+  },
+  {
+    "name": "surat keterangan domisili",
+    "trans": [
+      "名. 税收居民证明（缩写 SKD，享受协定用）"
+    ]
+  },
+  {
+    "name": "pajak berganda",
+    "trans": [
+      "名. 双重征税"
+    ]
+  },
+  {
+    "name": "transfer pricing",
+    "trans": [
+      "名. 关联交易定价（法规里说 penentuan harga transfer）"
+    ]
+  },
+  {
+    "name": "hubungan istimewa",
+    "trans": [
+      "名. 关联关系（税务用语）"
+    ]
+  },
+  {
+    "name": "pajak daerah",
+    "trans": [
+      "名. 地方税"
+    ]
+  },
+  {
+    "name": "Pajak Bumi dan Bangunan",
+    "trans": [
+      "名. 房地产税，土地房屋税（缩写 PBB）"
+    ]
+  },
+  {
+    "name": "BPHTB",
+    "trans": [
+      "名. 土地房屋权取得税（缩写，买方交）"
+    ]
+  },
+  {
+    "name": "bea meterai",
+    "trans": [
+      "名. 印花税"
+    ]
+  },
+  {
+    "name": "e-meterai",
+    "trans": [
+      "名. 电子印花"
+    ]
+  },
+  {
+    "name": "sanksi administrasi",
+    "trans": [
+      "名. 行政处罚（税务上指罚款、利息）"
+    ]
+  },
+  {
+    "name": "surat tagihan pajak",
+    "trans": [
+      "名. 税款催缴单，罚款通知（缩写 STP）"
+    ]
+  },
+  {
+    "name": "SP2DK",
+    "trans": [
+      "名. 税务问询函（要求解释数据，缩写）"
+    ]
+  },
+  {
+    "name": "klarifikasi",
+    "trans": [
+      "名. 说明，澄清"
+    ]
+  },
+  {
+    "name": "pemeriksaan pajak",
+    "trans": [
+      "名. 税务检查，稽查"
+    ]
+  },
+  {
+    "name": "pemeriksa pajak",
+    "trans": [
+      "名. 税务检查员"
+    ]
+  },
+  {
+    "name": "surat ketetapan pajak",
+    "trans": [
+      "名. 税务核定书（缩写 SKP）"
+    ]
+  },
+  {
+    "name": "SKPKB",
+    "trans": [
+      "名. 少缴税款核定书（缩写）"
+    ]
+  },
+  {
+    "name": "keberatan pajak",
+    "trans": [
+      "名. 税务异议（不服核定时提）"
+    ]
+  },
+  {
+    "name": "Pengadilan Pajak",
+    "trans": [
+      "名. 税务法院"
+    ]
+  },
+  {
+    "name": "peninjauan kembali",
+    "trans": [
+      "名. 再审（缩写 PK）"
+    ]
+  },
+  {
+    "name": "surat teguran",
+    "trans": [
+      "名. 催告函（逾期申报或欠税时发）"
+    ]
+  },
+  {
+    "name": "surat paksa",
+    "trans": [
+      "名. 强制征收令"
+    ]
+  },
+  {
+    "name": "penghindaran pajak",
+    "trans": [
+      "名. 避税"
+    ]
+  },
+  {
+    "name": "penggelapan pajak",
+    "trans": [
+      "名. 逃税"
+    ]
+  },
+  {
+    "name": "pengampunan pajak",
+    "trans": [
+      "名. 税收特赦（也说 tax amnesty）"
+    ]
+  },
+  {
+    "name": "penghapusan sanksi",
+    "trans": [
+      "名. 罚款减免"
+    ]
+  },
+  {
+    "name": "validasi",
+    "trans": [
+      "名. 核验，验证（数据）"
+    ]
+  }
+]

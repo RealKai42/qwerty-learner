@@ -2894,6 +2894,94 @@
       "name": "Spanish for High School",
       "description": "Words that the Spanish curriculum of Chinese high schools requires, with Chinese translations and an example sentence for each"
     },
+    "portuguese-basic": {
+      "name": "First Portuguese words",
+      "description": "About a thousand words of everyday life, as written and spoken in Portugal, with the words that Brazil uses instead"
+    },
+    "italian-basic": {
+      "name": "First Italian words",
+      "description": "About a thousand words of everyday life"
+    },
+    "italian-a2": {
+      "name": "Italian A2 words",
+      "description": "About nine hundred words to learn after the first Italian words, for offices, travel, housework, health, and school"
+    },
+    "italian-b1": {
+      "name": "Italian B1 words",
+      "description": "About thirteen hundred words to learn after Italian A2, for opinions, work and money, society, health, technology, and culture"
+    },
+    "italian-verb-forms": {
+      "name": "Italian verb forms",
+      "description": "Forms of the most common Italian verbs that have to be learned one by one: present, past participles, future, subjunctive, and more"
+    },
+    "italian-driving": {
+      "name": "Italian driving theory",
+      "description": "Over six hundred words for the Italian driving theory exam: signs, junctions, car parts, penalties, and first aid"
+    },
+    "italian-paperwork": {
+      "name": "Italian for offices and paperwork",
+      "description": "Over four hundred words and phrases for residence permits, taxes, banks, and post offices in Italy"
+    },
+    "italian-restaurant": {
+      "name": "Italian for restaurants and cafés",
+      "description": "About five hundred words for working or ordering in Italian restaurants and cafés"
+    },
+    "italian-music-terms": {
+      "name": "Italian in musical scores",
+      "description": "About four hundred Italian words in scores and rehearsals: tempo, dynamics, expression, form, instruments, and voices"
+    },
+    "italian-health": {
+      "name": "Italian for health",
+      "description": "Over three hundred words for seeing a doctor and buying medicine in Italy: symptoms, illnesses, tests, and leaflets"
+    },
+    "italian-home": {
+      "name": "Italian for renting and home",
+      "description": "About three hundred words for renting and living in an Italian home: contracts, repairs, furniture, and cleaning"
+    },
+    "italian-shop": {
+      "name": "Italian for shopkeepers",
+      "description": "Over two hundred words for running or working in a shop in Italy: greeting customers, taking payments, returns, and stock"
+    },
+    "italian-fashion": {
+      "name": "Italian for fashion and leather",
+      "description": "Over two hundred words for clothing and leather goods: styles, fabrics, cutting, sewing, bags, and shoes"
+    },
+    "italian-university": {
+      "name": "Italian for university",
+      "description": "Over two hundred words for studying at an Italian university: enrolment, courses, exams, and theses"
+    },
+    "italian-travel": {
+      "name": "Italian for travel and museums",
+      "description": "Over three hundred words for travelling in Italy: tickets, museums, churches, hotels, trains, and directions"
+    },
+    "italian-art": {
+      "name": "Italian for art and design",
+      "description": "Over three hundred words for studying art and design in Italian: drawing, painting, sculpture, graphics, interiors, and exhibitions"
+    },
+    "italian-trade": {
+      "name": "Italian for trade and machinery",
+      "description": "Over three hundred words for trading with Italian companies and buying machines: quotes, contracts, customs, machine tools, and parts"
+    },
+    "italian-news": {
+      "name": "Italian for the news",
+      "description": "About three hundred words for following Italian news: elections, the economy, crime, disasters, and social issues"
+    },
+    "italian-spoken": {
+      "name": "Spoken Italian, idioms, and gestures",
+      "description": "About three hundred expressions heard in conversation but rare in textbooks: fillers, idioms, gestures, and texting short forms"
+    },
+    "italian-opera": {
+      "name": "Italian for opera lyrics",
+      "description": "Over 280 words for reading opera and art song texts: poetic forms, plus theatre and singing terms"
+    },
+    "italian-b2": {
+      "name": "Italian B2 words",
+      "description": "Words to learn after Italian B1: words from essays and news, plus connectives and set phrases"
+    },
+    "indonesian-basic": {
+      "name": "First Indonesian words",
+      "description": "About a thousand words of everyday life"
+    },
     "topik-1": {
       "name": "TOPIK Beginner (levels 1–2)",
       "description": "Words for the beginner level of the Korean proficiency test by topic, with Chinese translations"
@@ -2989,6 +3077,82 @@
     "kazakh_basic_3000_cyrillic_hapin": {
       "name": "3000 basic words (Cyrillic)",
       "description": "3000 basic Kazakh words (Hapin, Cyrillic script)"
+    },
+    "indonesian-a2": {
+      "name": "Indonesian A2 words",
+      "description": "Words to learn after the first Indonesian words, for feelings, weather, errands, campus, and the body, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-b1": {
+      "name": "Indonesian B1 words",
+      "description": "Words to learn after Indonesian A2, for work, education, travel, hobbies, and stories, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-b2": {
+      "name": "Indonesian B2 words",
+      "description": "Words to learn after Indonesian B1, for opinions, essays, fiction, and film reviews, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-affixes": {
+      "name": "Indonesian prefixes and suffixes",
+      "description": "Words of the same root side by side, to see what me-, ber-, pe-, -kan, and -i add, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-colloquial": {
+      "name": "Everyday spoken Indonesian",
+      "description": "What textbooks leave out: particles, forms of address, and short forms in messages, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-idioms": {
+      "name": "Indonesian idioms and set phrases",
+      "description": "Idioms, word pairs, and sixty proverbs that are still in use, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-news": {
+      "name": "Indonesian for the news",
+      "description": "Words of newspapers and TV news: state bodies, elections, courts, the economy, disasters, and diplomacy, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-travel": {
+      "name": "Indonesian for travel",
+      "description": "Airports, drivers, ferries, hotels, volcanoes, snorkelling, temples, bargaining, and the police, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-food": {
+      "name": "Indonesian for eating out and markets",
+      "description": "Dishes, cooking, tastes, and diets in restaurants and street stalls, and shopping at the market, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-paperwork": {
+      "name": "Indonesian for renting and paperwork",
+      "description": "Renting, utilities, residence permits, banks, parcels, driving licences, landlords, and drivers, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-health": {
+      "name": "Indonesian for doctors and pharmacies",
+      "description": "Appointments, symptoms, tests, hospital stays, medicines, insurance, and common tropical diseases, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-customs": {
+      "name": "Indonesian religions, holidays, and customs",
+      "description": "Prayer, Ramadan, Eid, weddings, funerals, and local customs, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-factory": {
+      "name": "Indonesian for factories",
+      "description": "Teams, tools, repairs, quality, and warehouses on the shop floor, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-safety": {
+      "name": "Indonesian for safety at work",
+      "description": "Protective gear, warning signs, accidents, fire, first aid, and work permits, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-smelter": {
+      "name": "Indonesian for nickel mines and smelters",
+      "description": "Mines, furnaces, power plants, jetties, laboratories, and life in the industrial parks, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-construction": {
+      "name": "Indonesian for building sites",
+      "description": "Drawings, earthworks, concrete, steel, finishing, plumbing, and handover, with the slang of the site, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-business": {
+      "name": "Indonesian for offices and business",
+      "description": "Meetings, emails, quotations, contracts, clients, and company registration, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-hr-tax": {
+      "name": "Indonesian for HR, accounting, and tax",
+      "description": "Hiring, pay, social insurance, leaving a job, bookkeeping, and tax returns, with Chinese translations and an example sentence for each"
+    },
+    "indonesian-trade": {
+      "name": "Indonesian for trade and logistics",
+      "description": "Purchasing, documents, customs, shipping, warehouses, and customer service for online shops, with Chinese translations and an example sentence for each"
     },
     "indonesian_highFrequency_3043": {
       "name": "Frequent Indonesian words",

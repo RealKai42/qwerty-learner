@@ -1,0 +1,5840 @@
+[
+  {
+    "name": "ciao",
+    "trans": [
+      "感. 你好；再见（熟人之间）"
+    ]
+  },
+  {
+    "name": "buongiorno",
+    "trans": [
+      "感. 早上好；您好"
+    ]
+  },
+  {
+    "name": "buonasera",
+    "trans": [
+      "感. 晚上好"
+    ]
+  },
+  {
+    "name": "buonanotte",
+    "trans": [
+      "感. 晚安"
+    ]
+  },
+  {
+    "name": "arrivederci",
+    "trans": [
+      "感. 再见"
+    ]
+  },
+  {
+    "name": "grazie",
+    "trans": [
+      "感. 谢谢"
+    ]
+  },
+  {
+    "name": "prego",
+    "trans": [
+      "感. 不客气；请"
+    ]
+  },
+  {
+    "name": "scusa",
+    "trans": [
+      "感. 对不起；劳驾（对熟人）"
+    ]
+  },
+  {
+    "name": "per favore",
+    "trans": [
+      "副. 请，麻烦"
+    ]
+  },
+  {
+    "name": "sì",
+    "trans": [
+      "副. 是，对"
+    ]
+  },
+  {
+    "name": "no",
+    "trans": [
+      "副. 不，不是"
+    ]
+  },
+  {
+    "name": "piacere",
+    "trans": [
+      "感. 很高兴认识你；动. 使喜欢（不规则）"
+    ]
+  },
+  {
+    "name": "benvenuto",
+    "trans": [
+      "形. 受欢迎的"
+    ]
+  },
+  {
+    "name": "il nome",
+    "trans": [
+      "名. 名字"
+    ]
+  },
+  {
+    "name": "il cognome",
+    "trans": [
+      "名. 姓"
+    ]
+  },
+  {
+    "name": "il signore",
+    "trans": [
+      "名. 先生"
+    ]
+  },
+  {
+    "name": "la signora",
+    "trans": [
+      "名. 女士，太太"
+    ]
+  },
+  {
+    "name": "chiamarsi",
+    "trans": [
+      "动. 名叫"
+    ]
+  },
+  {
+    "name": "presentare",
+    "trans": [
+      "动. 介绍"
+    ]
+  },
+  {
+    "name": "salutare",
+    "trans": [
+      "动. 打招呼；道别"
+    ]
+  },
+  {
+    "name": "io",
+    "trans": [
+      "代. 我"
+    ]
+  },
+  {
+    "name": "tu",
+    "trans": [
+      "代. 你"
+    ]
+  },
+  {
+    "name": "lui",
+    "trans": [
+      "代. 他"
+    ]
+  },
+  {
+    "name": "lei",
+    "trans": [
+      "代. 她；您"
+    ]
+  },
+  {
+    "name": "noi",
+    "trans": [
+      "代. 我们"
+    ]
+  },
+  {
+    "name": "voi",
+    "trans": [
+      "代. 你们"
+    ]
+  },
+  {
+    "name": "loro",
+    "trans": [
+      "代. 他们，她们；他们的"
+    ]
+  },
+  {
+    "name": "mio",
+    "trans": [
+      "形. 我的；代. 我的（东西）"
+    ]
+  },
+  {
+    "name": "tuo",
+    "trans": [
+      "形. 你的；代. 你的（东西）"
+    ]
+  },
+  {
+    "name": "suo",
+    "trans": [
+      "形. 他的，她的；您的；代. 他的（东西）"
+    ]
+  },
+  {
+    "name": "nostro",
+    "trans": [
+      "形. 我们的；代. 我们的（东西）"
+    ]
+  },
+  {
+    "name": "vostro",
+    "trans": [
+      "形. 你们的；代. 你们的（东西）"
+    ]
+  },
+  {
+    "name": "questo",
+    "trans": [
+      "形. 这个；代. 这个"
+    ]
+  },
+  {
+    "name": "quello",
+    "trans": [
+      "形. 那个；代. 那个"
+    ]
+  },
+  {
+    "name": "essere",
+    "trans": [
+      "动. 是；在（不规则）"
+    ]
+  },
+  {
+    "name": "avere",
+    "trans": [
+      "动. 有（不规则）"
+    ]
+  },
+  {
+    "name": "fare",
+    "trans": [
+      "动. 做（不规则）"
+    ]
+  },
+  {
+    "name": "andare",
+    "trans": [
+      "动. 去（不规则，助动词用 essere）"
+    ]
+  },
+  {
+    "name": "venire",
+    "trans": [
+      "动. 来（不规则，助动词用 essere）"
+    ]
+  },
+  {
+    "name": "stare",
+    "trans": [
+      "动. 处于；待在（不规则，助动词用 essere）"
+    ]
+  },
+  {
+    "name": "chi",
+    "trans": [
+      "代. 谁"
+    ]
+  },
+  {
+    "name": "che cosa",
+    "trans": [
+      "代. 什么"
+    ]
+  },
+  {
+    "name": "dove",
+    "trans": [
+      "副. 哪里"
+    ]
+  },
+  {
+    "name": "quando",
+    "trans": [
+      "副. 什么时候；连. 当……时"
+    ]
+  },
+  {
+    "name": "come",
+    "trans": [
+      "副. 怎么样；连. 像，如同"
+    ]
+  },
+  {
+    "name": "perché",
+    "trans": [
+      "副. 为什么；连. 因为"
+    ]
+  },
+  {
+    "name": "quanto",
+    "trans": [
+      "形. 多少；副. 多么"
+    ]
+  },
+  {
+    "name": "quale",
+    "trans": [
+      "形. 哪一个，什么样的；代. 哪一个"
+    ]
+  },
+  {
+    "name": "e",
+    "trans": [
+      "连. 和；而"
+    ]
+  },
+  {
+    "name": "o",
+    "trans": [
+      "连. 或者"
+    ]
+  },
+  {
+    "name": "ma",
+    "trans": [
+      "连. 但是"
+    ]
+  },
+  {
+    "name": "se",
+    "trans": [
+      "连. 如果；是否"
+    ]
+  },
+  {
+    "name": "anche",
+    "trans": [
+      "副. 也"
+    ]
+  },
+  {
+    "name": "non",
+    "trans": [
+      "副. 不，没有"
+    ]
+  },
+  {
+    "name": "molto",
+    "trans": [
+      "副. 很；形. 许多的"
+    ]
+  },
+  {
+    "name": "poco",
+    "trans": [
+      "副. 少，不太；形. 少的"
+    ]
+  },
+  {
+    "name": "troppo",
+    "trans": [
+      "副. 太，过于"
+    ]
+  },
+  {
+    "name": "così",
+    "trans": [
+      "副. 这样；如此"
+    ]
+  },
+  {
+    "name": "qui",
+    "trans": [
+      "副. 这里"
+    ]
+  },
+  {
+    "name": "lì",
+    "trans": [
+      "副. 那里"
+    ]
+  },
+  {
+    "name": "a",
+    "trans": [
+      "介. 在；到；给"
+    ]
+  },
+  {
+    "name": "di",
+    "trans": [
+      "介. ……的；关于"
+    ]
+  },
+  {
+    "name": "da",
+    "trans": [
+      "介. 从；在……那里"
+    ]
+  },
+  {
+    "name": "in",
+    "trans": [
+      "介. 在……里；乘坐"
+    ]
+  },
+  {
+    "name": "con",
+    "trans": [
+      "介. 和……一起；用"
+    ]
+  },
+  {
+    "name": "su",
+    "trans": [
+      "介. 在……上；关于"
+    ]
+  },
+  {
+    "name": "per",
+    "trans": [
+      "介. 为了；给；持续"
+    ]
+  },
+  {
+    "name": "tra",
+    "trans": [
+      "介. 在……之间；过（多久）"
+    ]
+  },
+  {
+    "name": "senza",
+    "trans": [
+      "介. 没有，不带"
+    ]
+  },
+  {
+    "name": "fino a",
+    "trans": [
+      "介. 直到"
+    ]
+  },
+  {
+    "name": "zero",
+    "trans": [
+      "数. 零"
+    ]
+  },
+  {
+    "name": "uno",
+    "trans": [
+      "数. 一；冠. 一个"
+    ]
+  },
+  {
+    "name": "due",
+    "trans": [
+      "数. 二"
+    ]
+  },
+  {
+    "name": "tre",
+    "trans": [
+      "数. 三"
+    ]
+  },
+  {
+    "name": "quattro",
+    "trans": [
+      "数. 四"
+    ]
+  },
+  {
+    "name": "cinque",
+    "trans": [
+      "数. 五"
+    ]
+  },
+  {
+    "name": "sei",
+    "trans": [
+      "数. 六"
+    ]
+  },
+  {
+    "name": "sette",
+    "trans": [
+      "数. 七"
+    ]
+  },
+  {
+    "name": "otto",
+    "trans": [
+      "数. 八"
+    ]
+  },
+  {
+    "name": "nove",
+    "trans": [
+      "数. 九"
+    ]
+  },
+  {
+    "name": "dieci",
+    "trans": [
+      "数. 十"
+    ]
+  },
+  {
+    "name": "undici",
+    "trans": [
+      "数. 十一"
+    ]
+  },
+  {
+    "name": "dodici",
+    "trans": [
+      "数. 十二"
+    ]
+  },
+  {
+    "name": "tredici",
+    "trans": [
+      "数. 十三"
+    ]
+  },
+  {
+    "name": "quattordici",
+    "trans": [
+      "数. 十四"
+    ]
+  },
+  {
+    "name": "quindici",
+    "trans": [
+      "数. 十五"
+    ]
+  },
+  {
+    "name": "sedici",
+    "trans": [
+      "数. 十六"
+    ]
+  },
+  {
+    "name": "diciassette",
+    "trans": [
+      "数. 十七"
+    ]
+  },
+  {
+    "name": "diciotto",
+    "trans": [
+      "数. 十八"
+    ]
+  },
+  {
+    "name": "diciannove",
+    "trans": [
+      "数. 十九"
+    ]
+  },
+  {
+    "name": "venti",
+    "trans": [
+      "数. 二十"
+    ]
+  },
+  {
+    "name": "trenta",
+    "trans": [
+      "数. 三十"
+    ]
+  },
+  {
+    "name": "cento",
+    "trans": [
+      "数. 一百"
+    ]
+  },
+  {
+    "name": "mille",
+    "trans": [
+      "数. 一千"
+    ]
+  },
+  {
+    "name": "primo",
+    "trans": [
+      "形. 第一的"
+    ]
+  },
+  {
+    "name": "secondo",
+    "trans": [
+      "形. 第二的；介. 根据；名. 秒"
+    ]
+  },
+  {
+    "name": "ultimo",
+    "trans": [
+      "形. 最后的；最近的"
+    ]
+  },
+  {
+    "name": "la famiglia",
+    "trans": [
+      "名. 家庭，家人"
+    ]
+  },
+  {
+    "name": "il padre",
+    "trans": [
+      "名. 父亲"
+    ]
+  },
+  {
+    "name": "la madre",
+    "trans": [
+      "名. 母亲"
+    ]
+  },
+  {
+    "name": "i genitori",
+    "trans": [
+      "名. 父母"
+    ]
+  },
+  {
+    "name": "il figlio",
+    "trans": [
+      "名. 儿子"
+    ]
+  },
+  {
+    "name": "la figlia",
+    "trans": [
+      "名. 女儿"
+    ]
+  },
+  {
+    "name": "il fratello",
+    "trans": [
+      "名. 哥哥，弟弟"
+    ]
+  },
+  {
+    "name": "la sorella",
+    "trans": [
+      "名. 姐姐，妹妹"
+    ]
+  },
+  {
+    "name": "il nonno",
+    "trans": [
+      "名. 爷爷，外公"
+    ]
+  },
+  {
+    "name": "la nonna",
+    "trans": [
+      "名. 奶奶，外婆"
+    ]
+  },
+  {
+    "name": "lo zio",
+    "trans": [
+      "名. 叔叔，舅舅（复数 -ii）"
+    ]
+  },
+  {
+    "name": "la zia",
+    "trans": [
+      "名. 阿姨，姑姑"
+    ]
+  },
+  {
+    "name": "il cugino",
+    "trans": [
+      "名. 堂兄弟，表兄弟"
+    ]
+  },
+  {
+    "name": "il marito",
+    "trans": [
+      "名. 丈夫"
+    ]
+  },
+  {
+    "name": "la moglie",
+    "trans": [
+      "名. 妻子（复数 -i）"
+    ]
+  },
+  {
+    "name": "il nipote",
+    "trans": [
+      "名. 孙子；侄子，外甥"
+    ]
+  },
+  {
+    "name": "sposato",
+    "trans": [
+      "形. 已婚的"
+    ]
+  },
+  {
+    "name": "insieme",
+    "trans": [
+      "副. 一起"
+    ]
+  },
+  {
+    "name": "l'uomo",
+    "trans": [
+      "名. 男人；人（阳性，复数变为 -ini）"
+    ]
+  },
+  {
+    "name": "la donna",
+    "trans": [
+      "名. 女人"
+    ]
+  },
+  {
+    "name": "il bambino",
+    "trans": [
+      "名. 小孩，男孩"
+    ]
+  },
+  {
+    "name": "il ragazzo",
+    "trans": [
+      "名. 男孩，小伙子；男朋友"
+    ]
+  },
+  {
+    "name": "la ragazza",
+    "trans": [
+      "名. 女孩，姑娘；女朋友"
+    ]
+  },
+  {
+    "name": "la persona",
+    "trans": [
+      "名. 人"
+    ]
+  },
+  {
+    "name": "la gente",
+    "trans": [
+      "名. 人们"
+    ]
+  },
+  {
+    "name": "l'amico",
+    "trans": [
+      "名. 朋友（阳性，复数 -ci）"
+    ]
+  },
+  {
+    "name": "l'amica",
+    "trans": [
+      "名. 女性朋友（阴性，复数 -che）"
+    ]
+  },
+  {
+    "name": "il vicino",
+    "trans": [
+      "名. 邻居"
+    ]
+  },
+  {
+    "name": "l'adulto",
+    "trans": [
+      "名. 成年人（阳性）"
+    ]
+  },
+  {
+    "name": "giovane",
+    "trans": [
+      "形. 年轻的"
+    ]
+  },
+  {
+    "name": "vecchio",
+    "trans": [
+      "形. 老的，旧的"
+    ]
+  },
+  {
+    "name": "l'età",
+    "trans": [
+      "名. 年龄（阴性，单复数同形）"
+    ]
+  },
+  {
+    "name": "nascere",
+    "trans": [
+      "动. 出生（不规则，助动词用 essere）"
+    ]
+  },
+  {
+    "name": "vivere",
+    "trans": [
+      "动. 生活；居住（不规则）"
+    ]
+  },
+  {
+    "name": "abitare",
+    "trans": [
+      "动. 居住"
+    ]
+  },
+  {
+    "name": "la vita",
+    "trans": [
+      "名. 生活；生命"
+    ]
+  },
+  {
+    "name": "il bacio",
+    "trans": [
+      "名. 吻"
+    ]
+  },
+  {
+    "name": "l'amore",
+    "trans": [
+      "名. 爱，爱情（阳性）"
+    ]
+  },
+  {
+    "name": "la Cina",
+    "trans": [
+      "名. 中国"
+    ]
+  },
+  {
+    "name": "cinese",
+    "trans": [
+      "形. 中国的；名. 中国人；中文"
+    ]
+  },
+  {
+    "name": "l'Italia",
+    "trans": [
+      "名. 意大利（阴性）"
+    ]
+  },
+  {
+    "name": "italiano",
+    "trans": [
+      "形. 意大利的；名. 意大利人；意大利语"
+    ]
+  },
+  {
+    "name": "inglese",
+    "trans": [
+      "形. 英国的；名. 英国人；英语"
+    ]
+  },
+  {
+    "name": "francese",
+    "trans": [
+      "形. 法国的；名. 法国人；法语"
+    ]
+  },
+  {
+    "name": "tedesco",
+    "trans": [
+      "形. 德国的；名. 德国人；德语（复数 -chi）"
+    ]
+  },
+  {
+    "name": "spagnolo",
+    "trans": [
+      "形. 西班牙的；名. 西班牙人；西班牙语"
+    ]
+  },
+  {
+    "name": "l'Europa",
+    "trans": [
+      "名. 欧洲（阴性）"
+    ]
+  },
+  {
+    "name": "il paese",
+    "trans": [
+      "名. 国家；村镇"
+    ]
+  },
+  {
+    "name": "la lingua",
+    "trans": [
+      "名. 语言；舌头"
+    ]
+  },
+  {
+    "name": "straniero",
+    "trans": [
+      "形. 外国的；名. 外国人"
+    ]
+  },
+  {
+    "name": "parlare",
+    "trans": [
+      "动. 说话"
+    ]
+  },
+  {
+    "name": "capire",
+    "trans": [
+      "动. 明白，听懂（变位带 -isc-）"
+    ]
+  },
+  {
+    "name": "ripetere",
+    "trans": [
+      "动. 重复"
+    ]
+  },
+  {
+    "name": "significare",
+    "trans": [
+      "动. 意思是"
+    ]
+  },
+  {
+    "name": "la parola",
+    "trans": [
+      "名. 单词；话"
+    ]
+  },
+  {
+    "name": "la frase",
+    "trans": [
+      "名. 句子"
+    ]
+  },
+  {
+    "name": "la domanda",
+    "trans": [
+      "名. 问题"
+    ]
+  },
+  {
+    "name": "la risposta",
+    "trans": [
+      "名. 回答，答案"
+    ]
+  },
+  {
+    "name": "il lavoro",
+    "trans": [
+      "名. 工作"
+    ]
+  },
+  {
+    "name": "lavorare",
+    "trans": [
+      "动. 工作"
+    ]
+  },
+  {
+    "name": "il medico",
+    "trans": [
+      "名. 医生（复数 -ci）"
+    ]
+  },
+  {
+    "name": "l'infermiere",
+    "trans": [
+      "名. 护士（阳性）"
+    ]
+  },
+  {
+    "name": "l'insegnante",
+    "trans": [
+      "名. 老师（阴阳同形）"
+    ]
+  },
+  {
+    "name": "lo studente",
+    "trans": [
+      "名. 学生"
+    ]
+  },
+  {
+    "name": "l'avvocato",
+    "trans": [
+      "名. 律师（阳性）"
+    ]
+  },
+  {
+    "name": "l'impiegato",
+    "trans": [
+      "名. 职员（阳性）"
+    ]
+  },
+  {
+    "name": "il cuoco",
+    "trans": [
+      "名. 厨师（复数 -chi）"
+    ]
+  },
+  {
+    "name": "il cameriere",
+    "trans": [
+      "名. 服务员"
+    ]
+  },
+  {
+    "name": "il commesso",
+    "trans": [
+      "名. 店员"
+    ]
+  },
+  {
+    "name": "l'operaio",
+    "trans": [
+      "名. 工人（阳性，复数 -ai）"
+    ]
+  },
+  {
+    "name": "il poliziotto",
+    "trans": [
+      "名. 警察"
+    ]
+  },
+  {
+    "name": "l'artista",
+    "trans": [
+      "名. 艺术家（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il musicista",
+    "trans": [
+      "名. 音乐家"
+    ]
+  },
+  {
+    "name": "l'architetto",
+    "trans": [
+      "名. 建筑师（阳性）"
+    ]
+  },
+  {
+    "name": "il giornalista",
+    "trans": [
+      "名. 记者"
+    ]
+  },
+  {
+    "name": "il capo",
+    "trans": [
+      "名. 上司，领导"
+    ]
+  },
+  {
+    "name": "il collega",
+    "trans": [
+      "名. 同事（复数 -ghi）"
+    ]
+  },
+  {
+    "name": "l'ufficio",
+    "trans": [
+      "名. 办公室（阳性，复数 -ci）"
+    ]
+  },
+  {
+    "name": "l'azienda",
+    "trans": [
+      "名. 公司，企业（阴性）"
+    ]
+  },
+  {
+    "name": "lo stipendio",
+    "trans": [
+      "名. 工资"
+    ]
+  },
+  {
+    "name": "il giorno",
+    "trans": [
+      "名. 天，日子"
+    ]
+  },
+  {
+    "name": "la settimana",
+    "trans": [
+      "名. 星期，周"
+    ]
+  },
+  {
+    "name": "il mese",
+    "trans": [
+      "名. 月"
+    ]
+  },
+  {
+    "name": "l'anno",
+    "trans": [
+      "名. 年（阳性）"
+    ]
+  },
+  {
+    "name": "lunedì",
+    "trans": [
+      "名. 星期一（阳性）"
+    ]
+  },
+  {
+    "name": "martedì",
+    "trans": [
+      "名. 星期二（阳性）"
+    ]
+  },
+  {
+    "name": "mercoledì",
+    "trans": [
+      "名. 星期三（阳性）"
+    ]
+  },
+  {
+    "name": "giovedì",
+    "trans": [
+      "名. 星期四（阳性）"
+    ]
+  },
+  {
+    "name": "venerdì",
+    "trans": [
+      "名. 星期五（阳性）"
+    ]
+  },
+  {
+    "name": "sabato",
+    "trans": [
+      "名. 星期六（阳性）"
+    ]
+  },
+  {
+    "name": "la domenica",
+    "trans": [
+      "名. 星期日"
+    ]
+  },
+  {
+    "name": "il fine settimana",
+    "trans": [
+      "名. 周末"
+    ]
+  },
+  {
+    "name": "oggi",
+    "trans": [
+      "副. 今天"
+    ]
+  },
+  {
+    "name": "ieri",
+    "trans": [
+      "副. 昨天"
+    ]
+  },
+  {
+    "name": "domani",
+    "trans": [
+      "副. 明天"
+    ]
+  },
+  {
+    "name": "dopodomani",
+    "trans": [
+      "副. 后天"
+    ]
+  },
+  {
+    "name": "la data",
+    "trans": [
+      "名. 日期"
+    ]
+  },
+  {
+    "name": "il calendario",
+    "trans": [
+      "名. 日历"
+    ]
+  },
+  {
+    "name": "la festa",
+    "trans": [
+      "名. 节日；聚会"
+    ]
+  },
+  {
+    "name": "il compleanno",
+    "trans": [
+      "名. 生日"
+    ]
+  },
+  {
+    "name": "salve",
+    "trans": [
+      "感. 您好，你好"
+    ]
+  },
+  {
+    "name": "d'accordo",
+    "trans": [
+      "副. 同意；好的"
+    ]
+  },
+  {
+    "name": "mi dispiace",
+    "trans": [
+      "短语. 对不起；很遗憾"
+    ]
+  },
+  {
+    "name": "permesso",
+    "trans": [
+      "感. 借过，打扰了；名. 许可"
+    ]
+  },
+  {
+    "name": "bravo",
+    "trans": [
+      "形. 出色的，能干的"
+    ]
+  },
+  {
+    "name": "auguri",
+    "trans": [
+      "感. 恭喜，祝好运"
+    ]
+  },
+  {
+    "name": "allora",
+    "trans": [
+      "副. 那么；当时"
+    ]
+  },
+  {
+    "name": "però",
+    "trans": [
+      "连. 但是，不过"
+    ]
+  },
+  {
+    "name": "oppure",
+    "trans": [
+      "连. 或者，要不然（较长的说法）"
+    ]
+  },
+  {
+    "name": "infatti",
+    "trans": [
+      "连. 的确；果然"
+    ]
+  },
+  {
+    "name": "magari",
+    "trans": [
+      "副. 也许；感. 但愿"
+    ]
+  },
+  {
+    "name": "ormai",
+    "trans": [
+      "副. 已经（到了这一步）"
+    ]
+  },
+  {
+    "name": "proprio",
+    "trans": [
+      "副. 正是；真正；形. 自己的"
+    ]
+  },
+  {
+    "name": "va bene",
+    "trans": [
+      "短语. 好的，行"
+    ]
+  },
+  {
+    "name": "tanto",
+    "trans": [
+      "形. 很多的；副. 非常"
+    ]
+  },
+  {
+    "name": "neanche",
+    "trans": [
+      "副. 也不，连……也不"
+    ]
+  },
+  {
+    "name": "un po'",
+    "trans": [
+      "短语. 一点儿"
+    ]
+  },
+  {
+    "name": "soltanto",
+    "trans": [
+      "副. 仅仅，只"
+    ]
+  },
+  {
+    "name": "in fretta",
+    "trans": [
+      "短语. 匆忙地，很快"
+    ]
+  },
+  {
+    "name": "giù",
+    "trans": [
+      "副. 下面，向下"
+    ]
+  },
+  {
+    "name": "contro",
+    "trans": [
+      "介. 反对；对着"
+    ]
+  },
+  {
+    "name": "verso",
+    "trans": [
+      "介. 朝，向；大约（时间）"
+    ]
+  },
+  {
+    "name": "oltre",
+    "trans": [
+      "介. 超过；在……那边"
+    ]
+  },
+  {
+    "name": "intorno",
+    "trans": [
+      "副. 在周围（后接 a）"
+    ]
+  },
+  {
+    "name": "vero",
+    "trans": [
+      "形. 真的"
+    ]
+  },
+  {
+    "name": "falso",
+    "trans": [
+      "形. 假的"
+    ]
+  },
+  {
+    "name": "speciale",
+    "trans": [
+      "形. 特别的"
+    ]
+  },
+  {
+    "name": "normale",
+    "trans": [
+      "形. 正常的"
+    ]
+  },
+  {
+    "name": "perfetto",
+    "trans": [
+      "形. 完美的"
+    ]
+  },
+  {
+    "name": "grosso",
+    "trans": [
+      "形. 大的，粗的"
+    ]
+  },
+  {
+    "name": "prossimo",
+    "trans": [
+      "形. 下一个的"
+    ]
+  },
+  {
+    "name": "scorso",
+    "trans": [
+      "形. 上一个的，过去的"
+    ]
+  },
+  {
+    "name": "il papà",
+    "trans": [
+      "名. 爸爸（单复数同形）"
+    ]
+  },
+  {
+    "name": "la mamma",
+    "trans": [
+      "名. 妈妈"
+    ]
+  },
+  {
+    "name": "il dottore",
+    "trans": [
+      "名. 医生；大学毕业生的称呼"
+    ]
+  },
+  {
+    "name": "la signorina",
+    "trans": [
+      "名. 小姐"
+    ]
+  },
+  {
+    "name": "il re",
+    "trans": [
+      "名. 国王（单复数同形）"
+    ]
+  },
+  {
+    "name": "il castello",
+    "trans": [
+      "名. 城堡"
+    ]
+  },
+  {
+    "name": "il posto",
+    "trans": [
+      "名. 地方；座位"
+    ]
+  },
+  {
+    "name": "il luogo",
+    "trans": [
+      "名. 地点（复数 -ghi）"
+    ]
+  },
+  {
+    "name": "la zona",
+    "trans": [
+      "名. 地区，区域"
+    ]
+  },
+  {
+    "name": "la capitale",
+    "trans": [
+      "名. 首都"
+    ]
+  },
+  {
+    "name": "il bisogno",
+    "trans": [
+      "名. 需要"
+    ]
+  },
+  {
+    "name": "la voglia",
+    "trans": [
+      "名. 愿望，想要"
+    ]
+  },
+  {
+    "name": "il sonno",
+    "trans": [
+      "名. 困意；睡眠"
+    ]
+  },
+  {
+    "name": "la fretta",
+    "trans": [
+      "名. 匆忙"
+    ]
+  },
+  {
+    "name": "il motivo",
+    "trans": [
+      "名. 原因，理由"
+    ]
+  },
+  {
+    "name": "la decisione",
+    "trans": [
+      "名. 决定"
+    ]
+  },
+  {
+    "name": "la situazione",
+    "trans": [
+      "名. 情况，形势"
+    ]
+  },
+  {
+    "name": "la possibilità",
+    "trans": [
+      "名. 可能性；机会（单复数同形）"
+    ]
+  },
+  {
+    "name": "la differenza",
+    "trans": [
+      "名. 区别"
+    ]
+  },
+  {
+    "name": "il pezzo",
+    "trans": [
+      "名. 块，件"
+    ]
+  },
+  {
+    "name": "il paio",
+    "trans": [
+      "名. 双，对（复数为阴性 -a）"
+    ]
+  },
+  {
+    "name": "il chilo",
+    "trans": [
+      "名. 公斤"
+    ]
+  },
+  {
+    "name": "il metro",
+    "trans": [
+      "名. 米；卷尺"
+    ]
+  },
+  {
+    "name": "il chilometro",
+    "trans": [
+      "名. 公里"
+    ]
+  },
+  {
+    "name": "passare",
+    "trans": [
+      "动. 经过；度过；递"
+    ]
+  },
+  {
+    "name": "iniziare",
+    "trans": [
+      "动. 开始，着手"
+    ]
+  },
+  {
+    "name": "sembrare",
+    "trans": [
+      "动. 看起来，好像（助动词用 essere）"
+    ]
+  },
+  {
+    "name": "riuscire",
+    "trans": [
+      "动. 做得到（不规则，助动词用 essere）"
+    ]
+  },
+  {
+    "name": "controllare",
+    "trans": [
+      "动. 检查"
+    ]
+  },
+  {
+    "name": "organizzare",
+    "trans": [
+      "动. 组织，安排"
+    ]
+  },
+  {
+    "name": "preparare",
+    "trans": [
+      "动. 准备"
+    ]
+  },
+  {
+    "name": "la memoria",
+    "trans": [
+      "名. 记忆，记性"
+    ]
+  },
+  {
+    "name": "ringraziare",
+    "trans": [
+      "动. 感谢"
+    ]
+  },
+  {
+    "name": "nascondere",
+    "trans": [
+      "动. 藏（不规则）"
+    ]
+  },
+  {
+    "name": "lamentarsi",
+    "trans": [
+      "动. 抱怨"
+    ]
+  },
+  {
+    "name": "abbracciare",
+    "trans": [
+      "动. 拥抱"
+    ]
+  },
+  {
+    "name": "gennaio",
+    "trans": [
+      "名. 一月（阳性）"
+    ]
+  },
+  {
+    "name": "febbraio",
+    "trans": [
+      "名. 二月（阳性）"
+    ]
+  },
+  {
+    "name": "marzo",
+    "trans": [
+      "名. 三月（阳性）"
+    ]
+  },
+  {
+    "name": "aprile",
+    "trans": [
+      "名. 四月（阳性）"
+    ]
+  },
+  {
+    "name": "maggio",
+    "trans": [
+      "名. 五月（阳性）"
+    ]
+  },
+  {
+    "name": "giugno",
+    "trans": [
+      "名. 六月（阳性）"
+    ]
+  },
+  {
+    "name": "luglio",
+    "trans": [
+      "名. 七月（阳性）"
+    ]
+  },
+  {
+    "name": "agosto",
+    "trans": [
+      "名. 八月（阳性）"
+    ]
+  },
+  {
+    "name": "settembre",
+    "trans": [
+      "名. 九月（阳性）"
+    ]
+  },
+  {
+    "name": "ottobre",
+    "trans": [
+      "名. 十月（阳性）"
+    ]
+  },
+  {
+    "name": "novembre",
+    "trans": [
+      "名. 十一月（阳性）"
+    ]
+  },
+  {
+    "name": "dicembre",
+    "trans": [
+      "名. 十二月（阳性）"
+    ]
+  },
+  {
+    "name": "la primavera",
+    "trans": [
+      "名. 春天"
+    ]
+  },
+  {
+    "name": "l'estate",
+    "trans": [
+      "名. 夏天（阴性）"
+    ]
+  },
+  {
+    "name": "l'autunno",
+    "trans": [
+      "名. 秋天（阳性）"
+    ]
+  },
+  {
+    "name": "l'inverno",
+    "trans": [
+      "名. 冬天（阳性）"
+    ]
+  },
+  {
+    "name": "la stagione",
+    "trans": [
+      "名. 季节"
+    ]
+  },
+  {
+    "name": "il Natale",
+    "trans": [
+      "名. 圣诞节"
+    ]
+  },
+  {
+    "name": "la Pasqua",
+    "trans": [
+      "名. 复活节"
+    ]
+  },
+  {
+    "name": "la vacanza",
+    "trans": [
+      "名. 假期"
+    ]
+  },
+  {
+    "name": "l'ora",
+    "trans": [
+      "名. 小时；钟点（阴性）"
+    ]
+  },
+  {
+    "name": "il minuto",
+    "trans": [
+      "名. 分钟"
+    ]
+  },
+  {
+    "name": "il quarto",
+    "trans": [
+      "名. 一刻钟；四分之一"
+    ]
+  },
+  {
+    "name": "mezzo",
+    "trans": [
+      "形. 一半的"
+    ]
+  },
+  {
+    "name": "la mattina",
+    "trans": [
+      "名. 早上，上午"
+    ]
+  },
+  {
+    "name": "il mezzogiorno",
+    "trans": [
+      "名. 中午"
+    ]
+  },
+  {
+    "name": "il pomeriggio",
+    "trans": [
+      "名. 下午"
+    ]
+  },
+  {
+    "name": "la sera",
+    "trans": [
+      "名. 晚上，傍晚"
+    ]
+  },
+  {
+    "name": "la notte",
+    "trans": [
+      "名. 夜里"
+    ]
+  },
+  {
+    "name": "stasera",
+    "trans": [
+      "副. 今晚"
+    ]
+  },
+  {
+    "name": "adesso",
+    "trans": [
+      "副. 现在"
+    ]
+  },
+  {
+    "name": "subito",
+    "trans": [
+      "副. 马上，立刻"
+    ]
+  },
+  {
+    "name": "presto",
+    "trans": [
+      "副. 早；很快"
+    ]
+  },
+  {
+    "name": "tardi",
+    "trans": [
+      "副. 晚，迟"
+    ]
+  },
+  {
+    "name": "prima",
+    "trans": [
+      "副. 之前；首先"
+    ]
+  },
+  {
+    "name": "dopo",
+    "trans": [
+      "副. 之后；介. 在……之后"
+    ]
+  },
+  {
+    "name": "poi",
+    "trans": [
+      "副. 然后"
+    ]
+  },
+  {
+    "name": "sempre",
+    "trans": [
+      "副. 总是"
+    ]
+  },
+  {
+    "name": "spesso",
+    "trans": [
+      "副. 经常"
+    ]
+  },
+  {
+    "name": "a volte",
+    "trans": [
+      "副. 有时"
+    ]
+  },
+  {
+    "name": "mai",
+    "trans": [
+      "副. 从不（和 non 连用）"
+    ]
+  },
+  {
+    "name": "già",
+    "trans": [
+      "副. 已经"
+    ]
+  },
+  {
+    "name": "ancora",
+    "trans": [
+      "副. 还；再"
+    ]
+  },
+  {
+    "name": "appena",
+    "trans": [
+      "副. 刚刚"
+    ]
+  },
+  {
+    "name": "durante",
+    "trans": [
+      "介. 在……期间"
+    ]
+  },
+  {
+    "name": "il tempo",
+    "trans": [
+      "名. 时间；天气"
+    ]
+  },
+  {
+    "name": "il momento",
+    "trans": [
+      "名. 时刻，片刻"
+    ]
+  },
+  {
+    "name": "il passato",
+    "trans": [
+      "名. 过去"
+    ]
+  },
+  {
+    "name": "il futuro",
+    "trans": [
+      "名. 将来"
+    ]
+  },
+  {
+    "name": "la casa",
+    "trans": [
+      "名. 房子，家"
+    ]
+  },
+  {
+    "name": "l'appartamento",
+    "trans": [
+      "名. 公寓（阳性）"
+    ]
+  },
+  {
+    "name": "la stanza",
+    "trans": [
+      "名. 房间"
+    ]
+  },
+  {
+    "name": "la camera",
+    "trans": [
+      "名. 卧室；（酒店）客房"
+    ]
+  },
+  {
+    "name": "la cucina",
+    "trans": [
+      "名. 厨房；烹饪"
+    ]
+  },
+  {
+    "name": "il bagno",
+    "trans": [
+      "名. 浴室，厕所"
+    ]
+  },
+  {
+    "name": "il soggiorno",
+    "trans": [
+      "名. 客厅；逗留"
+    ]
+  },
+  {
+    "name": "il balcone",
+    "trans": [
+      "名. 阳台"
+    ]
+  },
+  {
+    "name": "il giardino",
+    "trans": [
+      "名. 花园"
+    ]
+  },
+  {
+    "name": "la porta",
+    "trans": [
+      "名. 门"
+    ]
+  },
+  {
+    "name": "la finestra",
+    "trans": [
+      "名. 窗户"
+    ]
+  },
+  {
+    "name": "la scala",
+    "trans": [
+      "名. 楼梯；梯子"
+    ]
+  },
+  {
+    "name": "l'ascensore",
+    "trans": [
+      "名. 电梯（阳性）"
+    ]
+  },
+  {
+    "name": "il piano",
+    "trans": [
+      "名. 楼层；计划；钢琴"
+    ]
+  },
+  {
+    "name": "il muro",
+    "trans": [
+      "名. 墙"
+    ]
+  },
+  {
+    "name": "il tetto",
+    "trans": [
+      "名. 屋顶"
+    ]
+  },
+  {
+    "name": "il pavimento",
+    "trans": [
+      "名. 地板"
+    ]
+  },
+  {
+    "name": "la chiave",
+    "trans": [
+      "名. 钥匙"
+    ]
+  },
+  {
+    "name": "l'affitto",
+    "trans": [
+      "名. 房租；出租（阳性）"
+    ]
+  },
+  {
+    "name": "affittare",
+    "trans": [
+      "动. 租"
+    ]
+  },
+  {
+    "name": "traslocare",
+    "trans": [
+      "动. 搬家"
+    ]
+  },
+  {
+    "name": "il tavolo",
+    "trans": [
+      "名. 桌子"
+    ]
+  },
+  {
+    "name": "la sedia",
+    "trans": [
+      "名. 椅子"
+    ]
+  },
+  {
+    "name": "il letto",
+    "trans": [
+      "名. 床"
+    ]
+  },
+  {
+    "name": "il divano",
+    "trans": [
+      "名. 沙发"
+    ]
+  },
+  {
+    "name": "l'armadio",
+    "trans": [
+      "名. 衣柜（阳性）"
+    ]
+  },
+  {
+    "name": "lo specchio",
+    "trans": [
+      "名. 镜子（复数 -chi）"
+    ]
+  },
+  {
+    "name": "la lampada",
+    "trans": [
+      "名. 灯"
+    ]
+  },
+  {
+    "name": "la luce",
+    "trans": [
+      "名. 光；电灯"
+    ]
+  },
+  {
+    "name": "il frigorifero",
+    "trans": [
+      "名. 冰箱"
+    ]
+  },
+  {
+    "name": "il forno",
+    "trans": [
+      "名. 烤箱"
+    ]
+  },
+  {
+    "name": "la lavatrice",
+    "trans": [
+      "名. 洗衣机"
+    ]
+  },
+  {
+    "name": "la doccia",
+    "trans": [
+      "名. 淋浴（复数 -ce）"
+    ]
+  },
+  {
+    "name": "il televisore",
+    "trans": [
+      "名. 电视机"
+    ]
+  },
+  {
+    "name": "la coperta",
+    "trans": [
+      "名. 毯子"
+    ]
+  },
+  {
+    "name": "il cuscino",
+    "trans": [
+      "名. 枕头，靠垫"
+    ]
+  },
+  {
+    "name": "l'asciugamano",
+    "trans": [
+      "名. 毛巾（阳性）"
+    ]
+  },
+  {
+    "name": "il sapone",
+    "trans": [
+      "名. 肥皂"
+    ]
+  },
+  {
+    "name": "lo spazzolino",
+    "trans": [
+      "名. 牙刷"
+    ]
+  },
+  {
+    "name": "il dentifricio",
+    "trans": [
+      "名. 牙膏"
+    ]
+  },
+  {
+    "name": "la spazzatura",
+    "trans": [
+      "名. 垃圾"
+    ]
+  },
+  {
+    "name": "la scatola",
+    "trans": [
+      "名. 盒子"
+    ]
+  },
+  {
+    "name": "pulire",
+    "trans": [
+      "动. 打扫，弄干净（变位带 -isc-）"
+    ]
+  },
+  {
+    "name": "lavare",
+    "trans": [
+      "动. 洗"
+    ]
+  },
+  {
+    "name": "pulito",
+    "trans": [
+      "形. 干净的"
+    ]
+  },
+  {
+    "name": "sporco",
+    "trans": [
+      "形. 脏的（复数 -chi）"
+    ]
+  },
+  {
+    "name": "accendere",
+    "trans": [
+      "动. 打开（电器），点燃（不规则）"
+    ]
+  },
+  {
+    "name": "spegnere",
+    "trans": [
+      "动. 关掉（电器），熄灭（不规则）"
+    ]
+  },
+  {
+    "name": "aprire",
+    "trans": [
+      "动. 打开（不规则）"
+    ]
+  },
+  {
+    "name": "chiudere",
+    "trans": [
+      "动. 关上（不规则）"
+    ]
+  },
+  {
+    "name": "il cibo",
+    "trans": [
+      "名. 食物"
+    ]
+  },
+  {
+    "name": "mangiare",
+    "trans": [
+      "动. 吃"
+    ]
+  },
+  {
+    "name": "bere",
+    "trans": [
+      "动. 喝（不规则）"
+    ]
+  },
+  {
+    "name": "la colazione",
+    "trans": [
+      "名. 早餐"
+    ]
+  },
+  {
+    "name": "il pranzo",
+    "trans": [
+      "名. 午饭"
+    ]
+  },
+  {
+    "name": "la cena",
+    "trans": [
+      "名. 晚饭"
+    ]
+  },
+  {
+    "name": "cucinare",
+    "trans": [
+      "动. 做饭，烹饪"
+    ]
+  },
+  {
+    "name": "il pane",
+    "trans": [
+      "名. 面包"
+    ]
+  },
+  {
+    "name": "la pasta",
+    "trans": [
+      "名. 意大利面；面团"
+    ]
+  },
+  {
+    "name": "il riso",
+    "trans": [
+      "名. 米饭，大米；笑"
+    ]
+  },
+  {
+    "name": "la pizza",
+    "trans": [
+      "名. 比萨饼"
+    ]
+  },
+  {
+    "name": "la carne",
+    "trans": [
+      "名. 肉"
+    ]
+  },
+  {
+    "name": "il pollo",
+    "trans": [
+      "名. 鸡肉；鸡"
+    ]
+  },
+  {
+    "name": "il manzo",
+    "trans": [
+      "名. 牛肉"
+    ]
+  },
+  {
+    "name": "il maiale",
+    "trans": [
+      "名. 猪；猪肉"
+    ]
+  },
+  {
+    "name": "il prosciutto",
+    "trans": [
+      "名. 火腿"
+    ]
+  },
+  {
+    "name": "il pesce",
+    "trans": [
+      "名. 鱼"
+    ]
+  },
+  {
+    "name": "l'uovo",
+    "trans": [
+      "名. 鸡蛋（阳性，复数为阴性 -a）"
+    ]
+  },
+  {
+    "name": "il formaggio",
+    "trans": [
+      "名. 奶酪"
+    ]
+  },
+  {
+    "name": "il burro",
+    "trans": [
+      "名. 黄油"
+    ]
+  },
+  {
+    "name": "la zuppa",
+    "trans": [
+      "名. 汤"
+    ]
+  },
+  {
+    "name": "l'insalata",
+    "trans": [
+      "名. 沙拉；生菜（阴性）"
+    ]
+  },
+  {
+    "name": "la verdura",
+    "trans": [
+      "名. 蔬菜"
+    ]
+  },
+  {
+    "name": "il pomodoro",
+    "trans": [
+      "名. 西红柿"
+    ]
+  },
+  {
+    "name": "la patata",
+    "trans": [
+      "名. 土豆"
+    ]
+  },
+  {
+    "name": "la cipolla",
+    "trans": [
+      "名. 洋葱"
+    ]
+  },
+  {
+    "name": "l'aglio",
+    "trans": [
+      "名. 大蒜（阳性）"
+    ]
+  },
+  {
+    "name": "la carota",
+    "trans": [
+      "名. 胡萝卜"
+    ]
+  },
+  {
+    "name": "il peperone",
+    "trans": [
+      "名. 甜椒"
+    ]
+  },
+  {
+    "name": "il fungo",
+    "trans": [
+      "名. 蘑菇（复数 -ghi）"
+    ]
+  },
+  {
+    "name": "il fagiolo",
+    "trans": [
+      "名. 豆子"
+    ]
+  },
+  {
+    "name": "la frutta",
+    "trans": [
+      "名. 水果"
+    ]
+  },
+  {
+    "name": "la mela",
+    "trans": [
+      "名. 苹果"
+    ]
+  },
+  {
+    "name": "la pera",
+    "trans": [
+      "名. 梨"
+    ]
+  },
+  {
+    "name": "l'arancia",
+    "trans": [
+      "名. 橙子（阴性，复数 -ce）"
+    ]
+  },
+  {
+    "name": "la banana",
+    "trans": [
+      "名. 香蕉"
+    ]
+  },
+  {
+    "name": "la fragola",
+    "trans": [
+      "名. 草莓"
+    ]
+  },
+  {
+    "name": "l'uva",
+    "trans": [
+      "名. 葡萄（阴性）"
+    ]
+  },
+  {
+    "name": "la pesca",
+    "trans": [
+      "名. 桃子；钓鱼"
+    ]
+  },
+  {
+    "name": "il limone",
+    "trans": [
+      "名. 柠檬"
+    ]
+  },
+  {
+    "name": "l'anguria",
+    "trans": [
+      "名. 西瓜（阴性）"
+    ]
+  },
+  {
+    "name": "il dolce",
+    "trans": [
+      "名. 甜点"
+    ]
+  },
+  {
+    "name": "il gelato",
+    "trans": [
+      "名. 冰激凌"
+    ]
+  },
+  {
+    "name": "la torta",
+    "trans": [
+      "名. 蛋糕"
+    ]
+  },
+  {
+    "name": "il biscotto",
+    "trans": [
+      "名. 饼干"
+    ]
+  },
+  {
+    "name": "il cioccolato",
+    "trans": [
+      "名. 巧克力"
+    ]
+  },
+  {
+    "name": "lo zucchero",
+    "trans": [
+      "名. 糖"
+    ]
+  },
+  {
+    "name": "il sale",
+    "trans": [
+      "名. 盐"
+    ]
+  },
+  {
+    "name": "il pepe",
+    "trans": [
+      "名. 胡椒"
+    ]
+  },
+  {
+    "name": "l'olio",
+    "trans": [
+      "名. 油（阳性）"
+    ]
+  },
+  {
+    "name": "l'aceto",
+    "trans": [
+      "名. 醋（阳性）"
+    ]
+  },
+  {
+    "name": "il miele",
+    "trans": [
+      "名. 蜂蜜"
+    ]
+  },
+  {
+    "name": "l'acqua",
+    "trans": [
+      "名. 水（阴性）"
+    ]
+  },
+  {
+    "name": "il caffè",
+    "trans": [
+      "名. 咖啡；咖啡馆（单复数同形）"
+    ]
+  },
+  {
+    "name": "il tè",
+    "trans": [
+      "名. 茶（单复数同形）"
+    ]
+  },
+  {
+    "name": "il latte",
+    "trans": [
+      "名. 牛奶"
+    ]
+  },
+  {
+    "name": "il succo",
+    "trans": [
+      "名. 果汁（复数 -chi）"
+    ]
+  },
+  {
+    "name": "il vino",
+    "trans": [
+      "名. 葡萄酒"
+    ]
+  },
+  {
+    "name": "la birra",
+    "trans": [
+      "名. 啤酒"
+    ]
+  },
+  {
+    "name": "il ghiaccio",
+    "trans": [
+      "名. 冰"
+    ]
+  },
+  {
+    "name": "il bicchiere",
+    "trans": [
+      "名. 玻璃杯"
+    ]
+  },
+  {
+    "name": "la tazza",
+    "trans": [
+      "名. 杯子（带把的）"
+    ]
+  },
+  {
+    "name": "la bottiglia",
+    "trans": [
+      "名. 瓶子"
+    ]
+  },
+  {
+    "name": "il piatto",
+    "trans": [
+      "名. 盘子；一道菜"
+    ]
+  },
+  {
+    "name": "la forchetta",
+    "trans": [
+      "名. 叉子"
+    ]
+  },
+  {
+    "name": "il coltello",
+    "trans": [
+      "名. 刀"
+    ]
+  },
+  {
+    "name": "il cucchiaio",
+    "trans": [
+      "名. 勺子（复数 -ai）"
+    ]
+  },
+  {
+    "name": "il tovagliolo",
+    "trans": [
+      "名. 餐巾"
+    ]
+  },
+  {
+    "name": "la pentola",
+    "trans": [
+      "名. 锅"
+    ]
+  },
+  {
+    "name": "la fame",
+    "trans": [
+      "名. 饿"
+    ]
+  },
+  {
+    "name": "la sete",
+    "trans": [
+      "名. 渴"
+    ]
+  },
+  {
+    "name": "buono",
+    "trans": [
+      "形. 好的；好吃的"
+    ]
+  },
+  {
+    "name": "dolce",
+    "trans": [
+      "形. 甜的；温柔的"
+    ]
+  },
+  {
+    "name": "salato",
+    "trans": [
+      "形. 咸的"
+    ]
+  },
+  {
+    "name": "amaro",
+    "trans": [
+      "形. 苦的"
+    ]
+  },
+  {
+    "name": "piccante",
+    "trans": [
+      "形. 辣的"
+    ]
+  },
+  {
+    "name": "fresco",
+    "trans": [
+      "形. 新鲜的；凉爽的（复数 -chi）"
+    ]
+  },
+  {
+    "name": "il ristorante",
+    "trans": [
+      "名. 餐馆"
+    ]
+  },
+  {
+    "name": "la trattoria",
+    "trans": [
+      "名. 小饭馆"
+    ]
+  },
+  {
+    "name": "il bar",
+    "trans": [
+      "名. 咖啡馆，酒吧（单复数同形）"
+    ]
+  },
+  {
+    "name": "il menù",
+    "trans": [
+      "名. 菜单（单复数同形）"
+    ]
+  },
+  {
+    "name": "il conto",
+    "trans": [
+      "名. 账单；账户"
+    ]
+  },
+  {
+    "name": "ordinare",
+    "trans": [
+      "动. 点（菜）；订购"
+    ]
+  },
+  {
+    "name": "prenotare",
+    "trans": [
+      "动. 预订"
+    ]
+  },
+  {
+    "name": "la mancia",
+    "trans": [
+      "名. 小费（复数 -ce）"
+    ]
+  },
+  {
+    "name": "vegetariano",
+    "trans": [
+      "形. 素食的；名. 素食者"
+    ]
+  },
+  {
+    "name": "la città",
+    "trans": [
+      "名. 城市（单复数同形）"
+    ]
+  },
+  {
+    "name": "il centro",
+    "trans": [
+      "名. 市中心；中心"
+    ]
+  },
+  {
+    "name": "la strada",
+    "trans": [
+      "名. 路，街道"
+    ]
+  },
+  {
+    "name": "la via",
+    "trans": [
+      "名. 街，路"
+    ]
+  },
+  {
+    "name": "la piazza",
+    "trans": [
+      "名. 广场"
+    ]
+  },
+  {
+    "name": "il ponte",
+    "trans": [
+      "名. 桥"
+    ]
+  },
+  {
+    "name": "il palazzo",
+    "trans": [
+      "名. 大楼；宫殿"
+    ]
+  },
+  {
+    "name": "la chiesa",
+    "trans": [
+      "名. 教堂"
+    ]
+  },
+  {
+    "name": "il duomo",
+    "trans": [
+      "名. 主教座堂，大教堂"
+    ]
+  },
+  {
+    "name": "il museo",
+    "trans": [
+      "名. 博物馆"
+    ]
+  },
+  {
+    "name": "il parco",
+    "trans": [
+      "名. 公园（复数 -chi）"
+    ]
+  },
+  {
+    "name": "la biblioteca",
+    "trans": [
+      "名. 图书馆（复数 -che）"
+    ]
+  },
+  {
+    "name": "la libreria",
+    "trans": [
+      "名. 书店；书架"
+    ]
+  },
+  {
+    "name": "l'ospedale",
+    "trans": [
+      "名. 医院（阳性）"
+    ]
+  },
+  {
+    "name": "la farmacia",
+    "trans": [
+      "名. 药店"
+    ]
+  },
+  {
+    "name": "la banca",
+    "trans": [
+      "名. 银行（复数 -che）"
+    ]
+  },
+  {
+    "name": "la posta",
+    "trans": [
+      "名. 邮局；邮件"
+    ]
+  },
+  {
+    "name": "l'albergo",
+    "trans": [
+      "名. 酒店，旅馆（阳性，复数 -ghi）"
+    ]
+  },
+  {
+    "name": "il mercato",
+    "trans": [
+      "名. 市场"
+    ]
+  },
+  {
+    "name": "il supermercato",
+    "trans": [
+      "名. 超市"
+    ]
+  },
+  {
+    "name": "il negozio",
+    "trans": [
+      "名. 商店"
+    ]
+  },
+  {
+    "name": "il teatro",
+    "trans": [
+      "名. 剧院；戏剧"
+    ]
+  },
+  {
+    "name": "il cinema",
+    "trans": [
+      "名. 电影院；电影（单复数同形）"
+    ]
+  },
+  {
+    "name": "lo stadio",
+    "trans": [
+      "名. 体育场"
+    ]
+  },
+  {
+    "name": "la questura",
+    "trans": [
+      "名. 警察局"
+    ]
+  },
+  {
+    "name": "il semaforo",
+    "trans": [
+      "名. 红绿灯"
+    ]
+  },
+  {
+    "name": "l'angolo",
+    "trans": [
+      "名. 角落，拐角（阳性）"
+    ]
+  },
+  {
+    "name": "la mappa",
+    "trans": [
+      "名. 地图"
+    ]
+  },
+  {
+    "name": "la destra",
+    "trans": [
+      "名. 右边"
+    ]
+  },
+  {
+    "name": "la sinistra",
+    "trans": [
+      "名. 左边"
+    ]
+  },
+  {
+    "name": "dritto",
+    "trans": [
+      "副. 一直往前；形. 直的"
+    ]
+  },
+  {
+    "name": "vicino",
+    "trans": [
+      "副. 近；形. 近的"
+    ]
+  },
+  {
+    "name": "lontano",
+    "trans": [
+      "副. 远；形. 远的"
+    ]
+  },
+  {
+    "name": "sopra",
+    "trans": [
+      "介. 在……上方；副. 在上面"
+    ]
+  },
+  {
+    "name": "sotto",
+    "trans": [
+      "介. 在……下面；副. 在下面"
+    ]
+  },
+  {
+    "name": "davanti",
+    "trans": [
+      "副. 在前面（后接 a）"
+    ]
+  },
+  {
+    "name": "dietro",
+    "trans": [
+      "介. 在……后面；副. 在后面"
+    ]
+  },
+  {
+    "name": "dentro",
+    "trans": [
+      "副. 在里面；介. 在……里面"
+    ]
+  },
+  {
+    "name": "fuori",
+    "trans": [
+      "副. 在外面"
+    ]
+  },
+  {
+    "name": "accanto",
+    "trans": [
+      "副. 在旁边（后接 a）"
+    ]
+  },
+  {
+    "name": "l'indirizzo",
+    "trans": [
+      "名. 地址（阳性）"
+    ]
+  },
+  {
+    "name": "il viaggio",
+    "trans": [
+      "名. 旅行"
+    ]
+  },
+  {
+    "name": "viaggiare",
+    "trans": [
+      "动. 旅行"
+    ]
+  },
+  {
+    "name": "il turista",
+    "trans": [
+      "名. 游客"
+    ]
+  },
+  {
+    "name": "il treno",
+    "trans": [
+      "名. 火车"
+    ]
+  },
+  {
+    "name": "la stazione",
+    "trans": [
+      "名. 车站"
+    ]
+  },
+  {
+    "name": "il binario",
+    "trans": [
+      "名. 站台；轨道"
+    ]
+  },
+  {
+    "name": "l'autobus",
+    "trans": [
+      "名. 公共汽车（阳性，单复数同形）"
+    ]
+  },
+  {
+    "name": "la metropolitana",
+    "trans": [
+      "名. 地铁"
+    ]
+  },
+  {
+    "name": "il tram",
+    "trans": [
+      "名. 有轨电车（单复数同形）"
+    ]
+  },
+  {
+    "name": "la macchina",
+    "trans": [
+      "名. 汽车；机器"
+    ]
+  },
+  {
+    "name": "la bicicletta",
+    "trans": [
+      "名. 自行车"
+    ]
+  },
+  {
+    "name": "la moto",
+    "trans": [
+      "名. 摩托车（单复数同形）"
+    ]
+  },
+  {
+    "name": "il taxi",
+    "trans": [
+      "名. 出租车（单复数同形）"
+    ]
+  },
+  {
+    "name": "l'aereo",
+    "trans": [
+      "名. 飞机（阳性）"
+    ]
+  },
+  {
+    "name": "l'aeroporto",
+    "trans": [
+      "名. 机场（阳性）"
+    ]
+  },
+  {
+    "name": "la nave",
+    "trans": [
+      "名. 船"
+    ]
+  },
+  {
+    "name": "il porto",
+    "trans": [
+      "名. 港口"
+    ]
+  },
+  {
+    "name": "la fermata",
+    "trans": [
+      "名. 车站，停靠站"
+    ]
+  },
+  {
+    "name": "il volo",
+    "trans": [
+      "名. 航班；飞行"
+    ]
+  },
+  {
+    "name": "il biglietto",
+    "trans": [
+      "名. 票"
+    ]
+  },
+  {
+    "name": "andata e ritorno",
+    "trans": [
+      "短语. 往返"
+    ]
+  },
+  {
+    "name": "il passaporto",
+    "trans": [
+      "名. 护照"
+    ]
+  },
+  {
+    "name": "il visto",
+    "trans": [
+      "名. 签证"
+    ]
+  },
+  {
+    "name": "la dogana",
+    "trans": [
+      "名. 海关"
+    ]
+  },
+  {
+    "name": "la valigia",
+    "trans": [
+      "名. 行李箱"
+    ]
+  },
+  {
+    "name": "il bagaglio",
+    "trans": [
+      "名. 行李"
+    ]
+  },
+  {
+    "name": "la prenotazione",
+    "trans": [
+      "名. 预订"
+    ]
+  },
+  {
+    "name": "la chiusura",
+    "trans": [
+      "名. 关闭，关门"
+    ]
+  },
+  {
+    "name": "l'orario",
+    "trans": [
+      "名. 时刻表；时间安排（阳性）"
+    ]
+  },
+  {
+    "name": "il ritardo",
+    "trans": [
+      "名. 迟到，晚点"
+    ]
+  },
+  {
+    "name": "partire",
+    "trans": [
+      "动. 出发（助动词用 essere）"
+    ]
+  },
+  {
+    "name": "arrivare",
+    "trans": [
+      "动. 到达（助动词用 essere）"
+    ]
+  },
+  {
+    "name": "tornare",
+    "trans": [
+      "动. 回来，返回（助动词用 essere）"
+    ]
+  },
+  {
+    "name": "entrare",
+    "trans": [
+      "动. 进入（助动词用 essere）"
+    ]
+  },
+  {
+    "name": "uscire",
+    "trans": [
+      "动. 出去（不规则，助动词用 essere）"
+    ]
+  },
+  {
+    "name": "salire",
+    "trans": [
+      "动. 上（楼、车）（不规则）"
+    ]
+  },
+  {
+    "name": "scendere",
+    "trans": [
+      "动. 下（楼、车）（不规则）"
+    ]
+  },
+  {
+    "name": "guidare",
+    "trans": [
+      "动. 开车，驾驶"
+    ]
+  },
+  {
+    "name": "camminare",
+    "trans": [
+      "动. 走路"
+    ]
+  },
+  {
+    "name": "correre",
+    "trans": [
+      "动. 跑（不规则）"
+    ]
+  },
+  {
+    "name": "attraversare",
+    "trans": [
+      "动. 穿过"
+    ]
+  },
+  {
+    "name": "girare",
+    "trans": [
+      "动. 转弯；转动"
+    ]
+  },
+  {
+    "name": "fermarsi",
+    "trans": [
+      "动. 停下（日常说法）"
+    ]
+  },
+  {
+    "name": "visitare",
+    "trans": [
+      "动. 参观"
+    ]
+  },
+  {
+    "name": "prendere",
+    "trans": [
+      "动. 拿；乘坐；点（吃喝的）（不规则）"
+    ]
+  },
+  {
+    "name": "portare",
+    "trans": [
+      "动. 带；穿戴"
+    ]
+  },
+  {
+    "name": "la spesa",
+    "trans": [
+      "名. 买菜，日常采购；花费"
+    ]
+  },
+  {
+    "name": "comprare",
+    "trans": [
+      "动. 买"
+    ]
+  },
+  {
+    "name": "vendere",
+    "trans": [
+      "动. 卖"
+    ]
+  },
+  {
+    "name": "costare",
+    "trans": [
+      "动. 价格是（助动词用 essere）"
+    ]
+  },
+  {
+    "name": "pagare",
+    "trans": [
+      "动. 付钱"
+    ]
+  },
+  {
+    "name": "i soldi",
+    "trans": [
+      "名. 钱"
+    ]
+  },
+  {
+    "name": "l'euro",
+    "trans": [
+      "名. 欧元（阳性，单复数同形）"
+    ]
+  },
+  {
+    "name": "il prezzo",
+    "trans": [
+      "名. 价格"
+    ]
+  },
+  {
+    "name": "la moneta",
+    "trans": [
+      "名. 硬币"
+    ]
+  },
+  {
+    "name": "i contanti",
+    "trans": [
+      "名. 现金"
+    ]
+  },
+  {
+    "name": "la carta di credito",
+    "trans": [
+      "名. 信用卡"
+    ]
+  },
+  {
+    "name": "lo scontrino",
+    "trans": [
+      "名. 购物小票"
+    ]
+  },
+  {
+    "name": "lo sconto",
+    "trans": [
+      "名. 折扣"
+    ]
+  },
+  {
+    "name": "i saldi",
+    "trans": [
+      "名. 打折季，减价"
+    ]
+  },
+  {
+    "name": "economico",
+    "trans": [
+      "形. 便宜的；经济的（复数 -ci）"
+    ]
+  },
+  {
+    "name": "caro",
+    "trans": [
+      "形. 贵的；亲爱的"
+    ]
+  },
+  {
+    "name": "gratis",
+    "trans": [
+      "副. 免费地；形. 免费的"
+    ]
+  },
+  {
+    "name": "il cliente",
+    "trans": [
+      "名. 顾客"
+    ]
+  },
+  {
+    "name": "la cassa",
+    "trans": [
+      "名. 收银台；箱子"
+    ]
+  },
+  {
+    "name": "la borsa",
+    "trans": [
+      "名. 包，手提包"
+    ]
+  },
+  {
+    "name": "lo zaino",
+    "trans": [
+      "名. 背包"
+    ]
+  },
+  {
+    "name": "il portafoglio",
+    "trans": [
+      "名. 钱包"
+    ]
+  },
+  {
+    "name": "il vestito",
+    "trans": [
+      "名. 连衣裙；西装；衣服"
+    ]
+  },
+  {
+    "name": "la camicia",
+    "trans": [
+      "名. 衬衫（复数 -cie）"
+    ]
+  },
+  {
+    "name": "la maglietta",
+    "trans": [
+      "名. T 恤衫"
+    ]
+  },
+  {
+    "name": "il maglione",
+    "trans": [
+      "名. 毛衣"
+    ]
+  },
+  {
+    "name": "i pantaloni",
+    "trans": [
+      "名. 裤子"
+    ]
+  },
+  {
+    "name": "i jeans",
+    "trans": [
+      "名. 牛仔裤"
+    ]
+  },
+  {
+    "name": "la gonna",
+    "trans": [
+      "名. 裙子"
+    ]
+  },
+  {
+    "name": "la giacca",
+    "trans": [
+      "名. 外套，夹克（复数 -che）"
+    ]
+  },
+  {
+    "name": "il cappotto",
+    "trans": [
+      "名. 大衣"
+    ]
+  },
+  {
+    "name": "le scarpe",
+    "trans": [
+      "名. 鞋子"
+    ]
+  },
+  {
+    "name": "gli stivali",
+    "trans": [
+      "名. 靴子"
+    ]
+  },
+  {
+    "name": "i calzini",
+    "trans": [
+      "名. 短袜"
+    ]
+  },
+  {
+    "name": "il cappello",
+    "trans": [
+      "名. 帽子"
+    ]
+  },
+  {
+    "name": "la sciarpa",
+    "trans": [
+      "名. 围巾"
+    ]
+  },
+  {
+    "name": "i guanti",
+    "trans": [
+      "名. 手套"
+    ]
+  },
+  {
+    "name": "gli occhiali",
+    "trans": [
+      "名. 眼镜"
+    ]
+  },
+  {
+    "name": "l'ombrello",
+    "trans": [
+      "名. 雨伞（阳性）"
+    ]
+  },
+  {
+    "name": "l'orologio",
+    "trans": [
+      "名. 手表，钟（阳性）"
+    ]
+  },
+  {
+    "name": "la taglia",
+    "trans": [
+      "名. 尺码"
+    ]
+  },
+  {
+    "name": "provare",
+    "trans": [
+      "动. 试；尝试"
+    ]
+  },
+  {
+    "name": "vestirsi",
+    "trans": [
+      "动. 穿衣服"
+    ]
+  },
+  {
+    "name": "mettere",
+    "trans": [
+      "动. 放；穿上（不规则）"
+    ]
+  },
+  {
+    "name": "togliere",
+    "trans": [
+      "动. 拿走；脱掉（不规则）"
+    ]
+  },
+  {
+    "name": "cambiare",
+    "trans": [
+      "动. 换；改变"
+    ]
+  },
+  {
+    "name": "elegante",
+    "trans": [
+      "形. 优雅的，讲究的"
+    ]
+  },
+  {
+    "name": "stretto",
+    "trans": [
+      "形. 窄的，紧的"
+    ]
+  },
+  {
+    "name": "largo",
+    "trans": [
+      "形. 宽的（复数 -ghi）"
+    ]
+  },
+  {
+    "name": "il colore",
+    "trans": [
+      "名. 颜色"
+    ]
+  },
+  {
+    "name": "rosso",
+    "trans": [
+      "形. 红色的"
+    ]
+  },
+  {
+    "name": "blu",
+    "trans": [
+      "形. 蓝色的（不变化）"
+    ]
+  },
+  {
+    "name": "azzurro",
+    "trans": [
+      "形. 天蓝色的"
+    ]
+  },
+  {
+    "name": "giallo",
+    "trans": [
+      "形. 黄色的"
+    ]
+  },
+  {
+    "name": "verde",
+    "trans": [
+      "形. 绿色的"
+    ]
+  },
+  {
+    "name": "bianco",
+    "trans": [
+      "形. 白色的（复数 -chi）"
+    ]
+  },
+  {
+    "name": "nero",
+    "trans": [
+      "形. 黑色的"
+    ]
+  },
+  {
+    "name": "grigio",
+    "trans": [
+      "形. 灰色的（复数 -gi）"
+    ]
+  },
+  {
+    "name": "marrone",
+    "trans": [
+      "形. 棕色的"
+    ]
+  },
+  {
+    "name": "rosa",
+    "trans": [
+      "形. 粉色的（不变化）"
+    ]
+  },
+  {
+    "name": "arancione",
+    "trans": [
+      "形. 橙色的"
+    ]
+  },
+  {
+    "name": "viola",
+    "trans": [
+      "形. 紫色的（不变化）"
+    ]
+  },
+  {
+    "name": "chiaro",
+    "trans": [
+      "形. 浅色的；明亮的；清楚的"
+    ]
+  },
+  {
+    "name": "scuro",
+    "trans": [
+      "形. 深色的；暗的"
+    ]
+  },
+  {
+    "name": "grande",
+    "trans": [
+      "形. 大的"
+    ]
+  },
+  {
+    "name": "piccolo",
+    "trans": [
+      "形. 小的"
+    ]
+  },
+  {
+    "name": "lungo",
+    "trans": [
+      "形. 长的（复数 -ghi）"
+    ]
+  },
+  {
+    "name": "corto",
+    "trans": [
+      "形. 短的"
+    ]
+  },
+  {
+    "name": "alto",
+    "trans": [
+      "形. 高的"
+    ]
+  },
+  {
+    "name": "basso",
+    "trans": [
+      "形. 矮的，低的"
+    ]
+  },
+  {
+    "name": "nuovo",
+    "trans": [
+      "形. 新的"
+    ]
+  },
+  {
+    "name": "bello",
+    "trans": [
+      "形. 漂亮的；美好的"
+    ]
+  },
+  {
+    "name": "brutto",
+    "trans": [
+      "形. 丑的；糟糕的"
+    ]
+  },
+  {
+    "name": "pesante",
+    "trans": [
+      "形. 重的"
+    ]
+  },
+  {
+    "name": "leggero",
+    "trans": [
+      "形. 轻的；清淡的"
+    ]
+  },
+  {
+    "name": "caldo",
+    "trans": [
+      "形. 热的；名. 热"
+    ]
+  },
+  {
+    "name": "freddo",
+    "trans": [
+      "形. 冷的；名. 冷"
+    ]
+  },
+  {
+    "name": "veloce",
+    "trans": [
+      "形. 快的"
+    ]
+  },
+  {
+    "name": "lento",
+    "trans": [
+      "形. 慢的"
+    ]
+  },
+  {
+    "name": "pieno",
+    "trans": [
+      "形. 满的"
+    ]
+  },
+  {
+    "name": "vuoto",
+    "trans": [
+      "形. 空的"
+    ]
+  },
+  {
+    "name": "aperto",
+    "trans": [
+      "形. 开着的"
+    ]
+  },
+  {
+    "name": "chiuso",
+    "trans": [
+      "形. 关着的"
+    ]
+  },
+  {
+    "name": "facile",
+    "trans": [
+      "形. 容易的"
+    ]
+  },
+  {
+    "name": "difficile",
+    "trans": [
+      "形. 困难的"
+    ]
+  },
+  {
+    "name": "importante",
+    "trans": [
+      "形. 重要的"
+    ]
+  },
+  {
+    "name": "giusto",
+    "trans": [
+      "形. 正确的；公正的"
+    ]
+  },
+  {
+    "name": "sbagliato",
+    "trans": [
+      "形. 错误的"
+    ]
+  },
+  {
+    "name": "stesso",
+    "trans": [
+      "形. 相同的；自己的"
+    ]
+  },
+  {
+    "name": "diverso",
+    "trans": [
+      "形. 不同的"
+    ]
+  },
+  {
+    "name": "altro",
+    "trans": [
+      "形. 别的，另一个"
+    ]
+  },
+  {
+    "name": "ogni",
+    "trans": [
+      "形. 每一个（不变化）"
+    ]
+  },
+  {
+    "name": "tutto",
+    "trans": [
+      "形. 全部的；代. 一切"
+    ]
+  },
+  {
+    "name": "qualche",
+    "trans": [
+      "形. 几个，某个（后接单数）"
+    ]
+  },
+  {
+    "name": "nessuno",
+    "trans": [
+      "代. 没有人"
+    ]
+  },
+  {
+    "name": "qualcuno",
+    "trans": [
+      "代. 某人，有人"
+    ]
+  },
+  {
+    "name": "qualcosa",
+    "trans": [
+      "代. 某事，某物"
+    ]
+  },
+  {
+    "name": "niente",
+    "trans": [
+      "代. 没有什么"
+    ]
+  },
+  {
+    "name": "il corpo",
+    "trans": [
+      "名. 身体"
+    ]
+  },
+  {
+    "name": "la testa",
+    "trans": [
+      "名. 头"
+    ]
+  },
+  {
+    "name": "i capelli",
+    "trans": [
+      "名. 头发"
+    ]
+  },
+  {
+    "name": "la faccia",
+    "trans": [
+      "名. 脸（复数 -ce）"
+    ]
+  },
+  {
+    "name": "l'occhio",
+    "trans": [
+      "名. 眼睛（阳性，复数 -chi）"
+    ]
+  },
+  {
+    "name": "l'orecchio",
+    "trans": [
+      "名. 耳朵（阳性，复数 -chi）"
+    ]
+  },
+  {
+    "name": "il naso",
+    "trans": [
+      "名. 鼻子"
+    ]
+  },
+  {
+    "name": "la bocca",
+    "trans": [
+      "名. 嘴（复数 -che）"
+    ]
+  },
+  {
+    "name": "il dente",
+    "trans": [
+      "名. 牙齿"
+    ]
+  },
+  {
+    "name": "il collo",
+    "trans": [
+      "名. 脖子"
+    ]
+  },
+  {
+    "name": "la spalla",
+    "trans": [
+      "名. 肩膀"
+    ]
+  },
+  {
+    "name": "il braccio",
+    "trans": [
+      "名. 手臂（复数为阴性 -a）"
+    ]
+  },
+  {
+    "name": "la mano",
+    "trans": [
+      "名. 手（复数 -i）"
+    ]
+  },
+  {
+    "name": "il dito",
+    "trans": [
+      "名. 手指（复数为阴性 -a）"
+    ]
+  },
+  {
+    "name": "la gamba",
+    "trans": [
+      "名. 腿"
+    ]
+  },
+  {
+    "name": "il ginocchio",
+    "trans": [
+      "名. 膝盖（复数常为阴性 -a）"
+    ]
+  },
+  {
+    "name": "il piede",
+    "trans": [
+      "名. 脚"
+    ]
+  },
+  {
+    "name": "la schiena",
+    "trans": [
+      "名. 背"
+    ]
+  },
+  {
+    "name": "la pancia",
+    "trans": [
+      "名. 肚子（复数 -ce）"
+    ]
+  },
+  {
+    "name": "il cuore",
+    "trans": [
+      "名. 心，心脏"
+    ]
+  },
+  {
+    "name": "la pelle",
+    "trans": [
+      "名. 皮肤；皮革"
+    ]
+  },
+  {
+    "name": "il sangue",
+    "trans": [
+      "名. 血"
+    ]
+  },
+  {
+    "name": "la voce",
+    "trans": [
+      "名. 嗓音，声音"
+    ]
+  },
+  {
+    "name": "la salute",
+    "trans": [
+      "名. 健康"
+    ]
+  },
+  {
+    "name": "la malattia",
+    "trans": [
+      "名. 疾病"
+    ]
+  },
+  {
+    "name": "malato",
+    "trans": [
+      "形. 生病的；名. 病人"
+    ]
+  },
+  {
+    "name": "il dolore",
+    "trans": [
+      "名. 疼痛"
+    ]
+  },
+  {
+    "name": "la febbre",
+    "trans": [
+      "名. 发烧"
+    ]
+  },
+  {
+    "name": "il raffreddore",
+    "trans": [
+      "名. 感冒"
+    ]
+  },
+  {
+    "name": "la tosse",
+    "trans": [
+      "名. 咳嗽"
+    ]
+  },
+  {
+    "name": "la medicina",
+    "trans": [
+      "名. 药；医学"
+    ]
+  },
+  {
+    "name": "la ricetta",
+    "trans": [
+      "名. 处方；食谱"
+    ]
+  },
+  {
+    "name": "il dentista",
+    "trans": [
+      "名. 牙医"
+    ]
+  },
+  {
+    "name": "il pronto soccorso",
+    "trans": [
+      "名. 急诊"
+    ]
+  },
+  {
+    "name": "la visita",
+    "trans": [
+      "名. 看望，参观；体检"
+    ]
+  },
+  {
+    "name": "aiutare",
+    "trans": [
+      "动. 帮助"
+    ]
+  },
+  {
+    "name": "l'aiuto",
+    "trans": [
+      "名. 帮助（阳性）"
+    ]
+  },
+  {
+    "name": "stanco",
+    "trans": [
+      "形. 累的（复数 -chi）"
+    ]
+  },
+  {
+    "name": "riposare",
+    "trans": [
+      "动. 休息"
+    ]
+  },
+  {
+    "name": "dormire",
+    "trans": [
+      "动. 睡觉"
+    ]
+  },
+  {
+    "name": "svegliarsi",
+    "trans": [
+      "动. 醒来"
+    ]
+  },
+  {
+    "name": "alzarsi",
+    "trans": [
+      "动. 起床，起身"
+    ]
+  },
+  {
+    "name": "sedersi",
+    "trans": [
+      "动. 坐下（不规则）"
+    ]
+  },
+  {
+    "name": "forte",
+    "trans": [
+      "形. 强壮的；（声音）大的"
+    ]
+  },
+  {
+    "name": "debole",
+    "trans": [
+      "形. 虚弱的"
+    ]
+  },
+  {
+    "name": "magro",
+    "trans": [
+      "形. 瘦的"
+    ]
+  },
+  {
+    "name": "grasso",
+    "trans": [
+      "形. 胖的；油腻的"
+    ]
+  },
+  {
+    "name": "morire",
+    "trans": [
+      "动. 死（不规则，助动词用 essere）"
+    ]
+  },
+  {
+    "name": "il sentimento",
+    "trans": [
+      "名. 感情"
+    ]
+  },
+  {
+    "name": "felice",
+    "trans": [
+      "形. 幸福的，高兴的"
+    ]
+  },
+  {
+    "name": "contento",
+    "trans": [
+      "形. 高兴的，满意的"
+    ]
+  },
+  {
+    "name": "triste",
+    "trans": [
+      "形. 难过的"
+    ]
+  },
+  {
+    "name": "arrabbiato",
+    "trans": [
+      "形. 生气的"
+    ]
+  },
+  {
+    "name": "preoccupato",
+    "trans": [
+      "形. 担心的"
+    ]
+  },
+  {
+    "name": "nervoso",
+    "trans": [
+      "形. 紧张的；烦躁的"
+    ]
+  },
+  {
+    "name": "tranquillo",
+    "trans": [
+      "形. 安静的；平静的"
+    ]
+  },
+  {
+    "name": "sorpreso",
+    "trans": [
+      "形. 惊讶的"
+    ]
+  },
+  {
+    "name": "la paura",
+    "trans": [
+      "名. 害怕"
+    ]
+  },
+  {
+    "name": "la gioia",
+    "trans": [
+      "名. 喜悦"
+    ]
+  },
+  {
+    "name": "ridere",
+    "trans": [
+      "动. 笑（不规则）"
+    ]
+  },
+  {
+    "name": "sorridere",
+    "trans": [
+      "动. 微笑（不规则）"
+    ]
+  },
+  {
+    "name": "piangere",
+    "trans": [
+      "动. 哭（不规则）"
+    ]
+  },
+  {
+    "name": "amare",
+    "trans": [
+      "动. 爱"
+    ]
+  },
+  {
+    "name": "odiare",
+    "trans": [
+      "动. 讨厌，恨"
+    ]
+  },
+  {
+    "name": "preferire",
+    "trans": [
+      "动. 更喜欢（变位带 -isc-）"
+    ]
+  },
+  {
+    "name": "sperare",
+    "trans": [
+      "动. 希望"
+    ]
+  },
+  {
+    "name": "sentire",
+    "trans": [
+      "动. 听见；感觉到"
+    ]
+  },
+  {
+    "name": "sentirsi",
+    "trans": [
+      "动. 觉得（自己怎么样）"
+    ]
+  },
+  {
+    "name": "simpatico",
+    "trans": [
+      "形. 讨人喜欢的（复数 -ci）"
+    ]
+  },
+  {
+    "name": "antipatico",
+    "trans": [
+      "形. 讨厌的（复数 -ci）"
+    ]
+  },
+  {
+    "name": "gentile",
+    "trans": [
+      "形. 和气的，亲切的"
+    ]
+  },
+  {
+    "name": "timido",
+    "trans": [
+      "形. 害羞的"
+    ]
+  },
+  {
+    "name": "intelligente",
+    "trans": [
+      "形. 聪明的"
+    ]
+  },
+  {
+    "name": "stupido",
+    "trans": [
+      "形. 愚蠢的"
+    ]
+  },
+  {
+    "name": "pigro",
+    "trans": [
+      "形. 懒的"
+    ]
+  },
+  {
+    "name": "curioso",
+    "trans": [
+      "形. 好奇的"
+    ]
+  },
+  {
+    "name": "allegro",
+    "trans": [
+      "形. 快活的"
+    ]
+  },
+  {
+    "name": "serio",
+    "trans": [
+      "形. 严肃的；严重的"
+    ]
+  },
+  {
+    "name": "onesto",
+    "trans": [
+      "形. 诚实的"
+    ]
+  },
+  {
+    "name": "educato",
+    "trans": [
+      "形. 有礼貌的"
+    ]
+  },
+  {
+    "name": "divertente",
+    "trans": [
+      "形. 有趣的，好玩的"
+    ]
+  },
+  {
+    "name": "noioso",
+    "trans": [
+      "形. 无聊的"
+    ]
+  },
+  {
+    "name": "strano",
+    "trans": [
+      "形. 奇怪的"
+    ]
+  },
+  {
+    "name": "libero",
+    "trans": [
+      "形. 自由的；空闲的"
+    ]
+  },
+  {
+    "name": "occupato",
+    "trans": [
+      "形. 忙的；被占用的"
+    ]
+  },
+  {
+    "name": "solo",
+    "trans": [
+      "形. 独自的；副. 只"
+    ]
+  },
+  {
+    "name": "pronto",
+    "trans": [
+      "形. 准备好的；感. 喂（接电话）"
+    ]
+  },
+  {
+    "name": "sicuro",
+    "trans": [
+      "形. 确定的；安全的"
+    ]
+  },
+  {
+    "name": "possibile",
+    "trans": [
+      "形. 可能的"
+    ]
+  },
+  {
+    "name": "impossibile",
+    "trans": [
+      "形. 不可能的"
+    ]
+  },
+  {
+    "name": "necessario",
+    "trans": [
+      "形. 必要的"
+    ]
+  },
+  {
+    "name": "famoso",
+    "trans": [
+      "形. 有名的"
+    ]
+  },
+  {
+    "name": "ricco",
+    "trans": [
+      "形. 富有的（复数 -chi）"
+    ]
+  },
+  {
+    "name": "povero",
+    "trans": [
+      "形. 贫穷的；可怜的"
+    ]
+  },
+  {
+    "name": "il carattere",
+    "trans": [
+      "名. 性格；字"
+    ]
+  },
+  {
+    "name": "la scuola",
+    "trans": [
+      "名. 学校"
+    ]
+  },
+  {
+    "name": "l'università",
+    "trans": [
+      "名. 大学（阴性，单复数同形）"
+    ]
+  },
+  {
+    "name": "l'asilo",
+    "trans": [
+      "名. 幼儿园（阳性）"
+    ]
+  },
+  {
+    "name": "la classe",
+    "trans": [
+      "名. 班级；教室"
+    ]
+  },
+  {
+    "name": "la lezione",
+    "trans": [
+      "名. 课"
+    ]
+  },
+  {
+    "name": "il corso",
+    "trans": [
+      "名. 课程"
+    ]
+  },
+  {
+    "name": "il compito",
+    "trans": [
+      "名. 作业；任务"
+    ]
+  },
+  {
+    "name": "l'esame",
+    "trans": [
+      "名. 考试（阳性）"
+    ]
+  },
+  {
+    "name": "il voto",
+    "trans": [
+      "名. 分数；选票"
+    ]
+  },
+  {
+    "name": "l'errore",
+    "trans": [
+      "名. 错误（阳性）"
+    ]
+  },
+  {
+    "name": "l'esercizio",
+    "trans": [
+      "名. 练习（阳性）"
+    ]
+  },
+  {
+    "name": "la grammatica",
+    "trans": [
+      "名. 语法"
+    ]
+  },
+  {
+    "name": "la pronuncia",
+    "trans": [
+      "名. 发音"
+    ]
+  },
+  {
+    "name": "il significato",
+    "trans": [
+      "名. 意思，含义"
+    ]
+  },
+  {
+    "name": "il vocabolario",
+    "trans": [
+      "名. 词典；词汇"
+    ]
+  },
+  {
+    "name": "il libro",
+    "trans": [
+      "名. 书"
+    ]
+  },
+  {
+    "name": "il quaderno",
+    "trans": [
+      "名. 练习本"
+    ]
+  },
+  {
+    "name": "la penna",
+    "trans": [
+      "名. 钢笔，圆珠笔"
+    ]
+  },
+  {
+    "name": "la matita",
+    "trans": [
+      "名. 铅笔"
+    ]
+  },
+  {
+    "name": "la carta",
+    "trans": [
+      "名. 纸；卡片"
+    ]
+  },
+  {
+    "name": "la lavagna",
+    "trans": [
+      "名. 黑板"
+    ]
+  },
+  {
+    "name": "la pagina",
+    "trans": [
+      "名. 页"
+    ]
+  },
+  {
+    "name": "il testo",
+    "trans": [
+      "名. 课文，文字"
+    ]
+  },
+  {
+    "name": "la storia",
+    "trans": [
+      "名. 历史；故事"
+    ]
+  },
+  {
+    "name": "la matematica",
+    "trans": [
+      "名. 数学"
+    ]
+  },
+  {
+    "name": "la scienza",
+    "trans": [
+      "名. 科学"
+    ]
+  },
+  {
+    "name": "l'arte",
+    "trans": [
+      "名. 艺术（阴性）"
+    ]
+  },
+  {
+    "name": "la letteratura",
+    "trans": [
+      "名. 文学"
+    ]
+  },
+  {
+    "name": "studiare",
+    "trans": [
+      "动. 学习"
+    ]
+  },
+  {
+    "name": "imparare",
+    "trans": [
+      "动. 学会"
+    ]
+  },
+  {
+    "name": "insegnare",
+    "trans": [
+      "动. 教"
+    ]
+  },
+  {
+    "name": "leggere",
+    "trans": [
+      "动. 读（不规则）"
+    ]
+  },
+  {
+    "name": "scrivere",
+    "trans": [
+      "动. 写（不规则）"
+    ]
+  },
+  {
+    "name": "ascoltare",
+    "trans": [
+      "动. 听"
+    ]
+  },
+  {
+    "name": "guardare",
+    "trans": [
+      "动. 看"
+    ]
+  },
+  {
+    "name": "vedere",
+    "trans": [
+      "动. 看见（不规则）"
+    ]
+  },
+  {
+    "name": "chiedere",
+    "trans": [
+      "动. 问；请求（不规则）"
+    ]
+  },
+  {
+    "name": "rispondere",
+    "trans": [
+      "动. 回答（不规则）"
+    ]
+  },
+  {
+    "name": "spiegare",
+    "trans": [
+      "动. 解释"
+    ]
+  },
+  {
+    "name": "conoscere",
+    "trans": [
+      "动. 认识；了解（不规则）"
+    ]
+  },
+  {
+    "name": "sapere",
+    "trans": [
+      "动. 知道；会（不规则）"
+    ]
+  },
+  {
+    "name": "pensare",
+    "trans": [
+      "动. 想，认为"
+    ]
+  },
+  {
+    "name": "credere",
+    "trans": [
+      "动. 相信；认为"
+    ]
+  },
+  {
+    "name": "ricordare",
+    "trans": [
+      "动. 记得"
+    ]
+  },
+  {
+    "name": "dimenticare",
+    "trans": [
+      "动. 忘记"
+    ]
+  },
+  {
+    "name": "decidere",
+    "trans": [
+      "动. 决定（不规则）"
+    ]
+  },
+  {
+    "name": "scegliere",
+    "trans": [
+      "动. 选择（不规则）"
+    ]
+  },
+  {
+    "name": "cominciare",
+    "trans": [
+      "动. 开始（最口语的说法）"
+    ]
+  },
+  {
+    "name": "finire",
+    "trans": [
+      "动. 结束，完成（变位带 -isc-）"
+    ]
+  },
+  {
+    "name": "continuare",
+    "trans": [
+      "动. 继续"
+    ]
+  },
+  {
+    "name": "smettere",
+    "trans": [
+      "动. 停止；戒掉（不规则）"
+    ]
+  },
+  {
+    "name": "potere",
+    "trans": [
+      "动. 能，可以（不规则）"
+    ]
+  },
+  {
+    "name": "volere",
+    "trans": [
+      "动. 想要（不规则）"
+    ]
+  },
+  {
+    "name": "dovere",
+    "trans": [
+      "动. 必须，应该（不规则）"
+    ]
+  },
+  {
+    "name": "dire",
+    "trans": [
+      "动. 说，告诉（不规则）"
+    ]
+  },
+  {
+    "name": "raccontare",
+    "trans": [
+      "动. 讲述"
+    ]
+  },
+  {
+    "name": "discutere",
+    "trans": [
+      "动. 讨论；争论（不规则）"
+    ]
+  },
+  {
+    "name": "chiamare",
+    "trans": [
+      "动. 叫；打电话给"
+    ]
+  },
+  {
+    "name": "gridare",
+    "trans": [
+      "动. 喊叫"
+    ]
+  },
+  {
+    "name": "la verità",
+    "trans": [
+      "名. 真相，实话（单复数同形）"
+    ]
+  },
+  {
+    "name": "la bugia",
+    "trans": [
+      "名. 谎言"
+    ]
+  },
+  {
+    "name": "l'idea",
+    "trans": [
+      "名. 主意，想法（阴性）"
+    ]
+  },
+  {
+    "name": "il problema",
+    "trans": [
+      "名. 问题，难题（阳性，复数 -i）"
+    ]
+  },
+  {
+    "name": "la soluzione",
+    "trans": [
+      "名. 解决办法"
+    ]
+  },
+  {
+    "name": "l'esempio",
+    "trans": [
+      "名. 例子（阳性）"
+    ]
+  },
+  {
+    "name": "la cosa",
+    "trans": [
+      "名. 东西；事情"
+    ]
+  },
+  {
+    "name": "il modo",
+    "trans": [
+      "名. 方式"
+    ]
+  },
+  {
+    "name": "la parte",
+    "trans": [
+      "名. 部分"
+    ]
+  },
+  {
+    "name": "il gruppo",
+    "trans": [
+      "名. 小组，团体"
+    ]
+  },
+  {
+    "name": "il numero",
+    "trans": [
+      "名. 数字；号码"
+    ]
+  },
+  {
+    "name": "la volta",
+    "trans": [
+      "名. 次"
+    ]
+  },
+  {
+    "name": "la natura",
+    "trans": [
+      "名. 大自然；本性"
+    ]
+  },
+  {
+    "name": "il mare",
+    "trans": [
+      "名. 海"
+    ]
+  },
+  {
+    "name": "la spiaggia",
+    "trans": [
+      "名. 海滩（复数 -ge）"
+    ]
+  },
+  {
+    "name": "l'isola",
+    "trans": [
+      "名. 岛（阴性）"
+    ]
+  },
+  {
+    "name": "la montagna",
+    "trans": [
+      "名. 山"
+    ]
+  },
+  {
+    "name": "il lago",
+    "trans": [
+      "名. 湖（复数 -ghi）"
+    ]
+  },
+  {
+    "name": "il fiume",
+    "trans": [
+      "名. 河"
+    ]
+  },
+  {
+    "name": "il bosco",
+    "trans": [
+      "名. 树林（复数 -chi）"
+    ]
+  },
+  {
+    "name": "la campagna",
+    "trans": [
+      "名. 乡下；田野"
+    ]
+  },
+  {
+    "name": "il cielo",
+    "trans": [
+      "名. 天空"
+    ]
+  },
+  {
+    "name": "il sole",
+    "trans": [
+      "名. 太阳；阳光"
+    ]
+  },
+  {
+    "name": "la luna",
+    "trans": [
+      "名. 月亮"
+    ]
+  },
+  {
+    "name": "la stella",
+    "trans": [
+      "名. 星星"
+    ]
+  },
+  {
+    "name": "la terra",
+    "trans": [
+      "名. 土地；地球"
+    ]
+  },
+  {
+    "name": "il mondo",
+    "trans": [
+      "名. 世界"
+    ]
+  },
+  {
+    "name": "l'aria",
+    "trans": [
+      "名. 空气（阴性）"
+    ]
+  },
+  {
+    "name": "il fuoco",
+    "trans": [
+      "名. 火（复数 -chi）"
+    ]
+  },
+  {
+    "name": "l'albero",
+    "trans": [
+      "名. 树（阳性）"
+    ]
+  },
+  {
+    "name": "il fiore",
+    "trans": [
+      "名. 花"
+    ]
+  },
+  {
+    "name": "la rosa",
+    "trans": [
+      "名. 玫瑰"
+    ]
+  },
+  {
+    "name": "la foglia",
+    "trans": [
+      "名. 叶子"
+    ]
+  },
+  {
+    "name": "l'erba",
+    "trans": [
+      "名. 草（阴性）"
+    ]
+  },
+  {
+    "name": "la pietra",
+    "trans": [
+      "名. 石头"
+    ]
+  },
+  {
+    "name": "la pioggia",
+    "trans": [
+      "名. 雨（复数 -ge）"
+    ]
+  },
+  {
+    "name": "la neve",
+    "trans": [
+      "名. 雪"
+    ]
+  },
+  {
+    "name": "il vento",
+    "trans": [
+      "名. 风"
+    ]
+  },
+  {
+    "name": "la nuvola",
+    "trans": [
+      "名. 云"
+    ]
+  },
+  {
+    "name": "la nebbia",
+    "trans": [
+      "名. 雾"
+    ]
+  },
+  {
+    "name": "il temporale",
+    "trans": [
+      "名. 雷雨"
+    ]
+  },
+  {
+    "name": "piovere",
+    "trans": [
+      "动. 下雨（不规则）"
+    ]
+  },
+  {
+    "name": "nevicare",
+    "trans": [
+      "动. 下雪"
+    ]
+  },
+  {
+    "name": "il grado",
+    "trans": [
+      "名. 度"
+    ]
+  },
+  {
+    "name": "il nord",
+    "trans": [
+      "名. 北方"
+    ]
+  },
+  {
+    "name": "il sud",
+    "trans": [
+      "名. 南方"
+    ]
+  },
+  {
+    "name": "l'est",
+    "trans": [
+      "名. 东方（阳性）"
+    ]
+  },
+  {
+    "name": "l'ovest",
+    "trans": [
+      "名. 西方（阳性）"
+    ]
+  },
+  {
+    "name": "l'animale",
+    "trans": [
+      "名. 动物（阳性）"
+    ]
+  },
+  {
+    "name": "il cane",
+    "trans": [
+      "名. 狗"
+    ]
+  },
+  {
+    "name": "il gatto",
+    "trans": [
+      "名. 猫"
+    ]
+  },
+  {
+    "name": "il cavallo",
+    "trans": [
+      "名. 马"
+    ]
+  },
+  {
+    "name": "la mucca",
+    "trans": [
+      "名. 奶牛（复数 -che）"
+    ]
+  },
+  {
+    "name": "la pecora",
+    "trans": [
+      "名. 绵羊"
+    ]
+  },
+  {
+    "name": "il coniglio",
+    "trans": [
+      "名. 兔子"
+    ]
+  },
+  {
+    "name": "il topo",
+    "trans": [
+      "名. 老鼠"
+    ]
+  },
+  {
+    "name": "l'uccello",
+    "trans": [
+      "名. 鸟（阳性）"
+    ]
+  },
+  {
+    "name": "l'orso",
+    "trans": [
+      "名. 熊（阳性）"
+    ]
+  },
+  {
+    "name": "il leone",
+    "trans": [
+      "名. 狮子"
+    ]
+  },
+  {
+    "name": "la farfalla",
+    "trans": [
+      "名. 蝴蝶"
+    ]
+  },
+  {
+    "name": "la zanzara",
+    "trans": [
+      "名. 蚊子"
+    ]
+  },
+  {
+    "name": "il telefono",
+    "trans": [
+      "名. 电话，手机"
+    ]
+  },
+  {
+    "name": "il cellulare",
+    "trans": [
+      "名. 手机"
+    ]
+  },
+  {
+    "name": "il computer",
+    "trans": [
+      "名. 电脑（单复数同形）"
+    ]
+  },
+  {
+    "name": "lo schermo",
+    "trans": [
+      "名. 屏幕"
+    ]
+  },
+  {
+    "name": "la tastiera",
+    "trans": [
+      "名. 键盘"
+    ]
+  },
+  {
+    "name": "la rete",
+    "trans": [
+      "名. 网，网络"
+    ]
+  },
+  {
+    "name": "il sito",
+    "trans": [
+      "名. 网站"
+    ]
+  },
+  {
+    "name": "il messaggio",
+    "trans": [
+      "名. 短信，消息"
+    ]
+  },
+  {
+    "name": "la lettera",
+    "trans": [
+      "名. 信；字母"
+    ]
+  },
+  {
+    "name": "la foto",
+    "trans": [
+      "名. 照片（单复数同形）"
+    ]
+  },
+  {
+    "name": "la macchina fotografica",
+    "trans": [
+      "名. 照相机（复数 -che）"
+    ]
+  },
+  {
+    "name": "la batteria",
+    "trans": [
+      "名. 电池；架子鼓"
+    ]
+  },
+  {
+    "name": "l'informazione",
+    "trans": [
+      "名. 信息（阴性）"
+    ]
+  },
+  {
+    "name": "la notizia",
+    "trans": [
+      "名. 消息，新闻"
+    ]
+  },
+  {
+    "name": "il giornale",
+    "trans": [
+      "名. 报纸"
+    ]
+  },
+  {
+    "name": "la rivista",
+    "trans": [
+      "名. 杂志"
+    ]
+  },
+  {
+    "name": "la televisione",
+    "trans": [
+      "名. 电视"
+    ]
+  },
+  {
+    "name": "mandare",
+    "trans": [
+      "动. 寄，发送"
+    ]
+  },
+  {
+    "name": "ricevere",
+    "trans": [
+      "动. 收到"
+    ]
+  },
+  {
+    "name": "funzionare",
+    "trans": [
+      "动. 运转，好用"
+    ]
+  },
+  {
+    "name": "usare",
+    "trans": [
+      "动. 使用"
+    ]
+  },
+  {
+    "name": "aspettare",
+    "trans": [
+      "动. 等待"
+    ]
+  },
+  {
+    "name": "incontrare",
+    "trans": [
+      "动. 遇见；见面"
+    ]
+  },
+  {
+    "name": "invitare",
+    "trans": [
+      "动. 邀请"
+    ]
+  },
+  {
+    "name": "l'appuntamento",
+    "trans": [
+      "名. 约会；预约（阳性）"
+    ]
+  },
+  {
+    "name": "la musica",
+    "trans": [
+      "名. 音乐"
+    ]
+  },
+  {
+    "name": "la canzone",
+    "trans": [
+      "名. 歌曲"
+    ]
+  },
+  {
+    "name": "cantare",
+    "trans": [
+      "动. 唱歌"
+    ]
+  },
+  {
+    "name": "ballare",
+    "trans": [
+      "动. 跳舞"
+    ]
+  },
+  {
+    "name": "suonare",
+    "trans": [
+      "动. 演奏；响"
+    ]
+  },
+  {
+    "name": "la chitarra",
+    "trans": [
+      "名. 吉他"
+    ]
+  },
+  {
+    "name": "l'opera",
+    "trans": [
+      "名. 歌剧；作品（阴性）"
+    ]
+  },
+  {
+    "name": "il concerto",
+    "trans": [
+      "名. 音乐会"
+    ]
+  },
+  {
+    "name": "il film",
+    "trans": [
+      "名. 电影（单复数同形）"
+    ]
+  },
+  {
+    "name": "la mostra",
+    "trans": [
+      "名. 展览"
+    ]
+  },
+  {
+    "name": "il quadro",
+    "trans": [
+      "名. 画"
+    ]
+  },
+  {
+    "name": "la pittura",
+    "trans": [
+      "名. 绘画；油漆"
+    ]
+  },
+  {
+    "name": "il disegno",
+    "trans": [
+      "名. 素描，图画"
+    ]
+  },
+  {
+    "name": "la moda",
+    "trans": [
+      "名. 时尚"
+    ]
+  },
+  {
+    "name": "disegnare",
+    "trans": [
+      "动. 画，设计"
+    ]
+  },
+  {
+    "name": "lo sport",
+    "trans": [
+      "名. 运动（单复数同形）"
+    ]
+  },
+  {
+    "name": "il calcio",
+    "trans": [
+      "名. 足球（运动）"
+    ]
+  },
+  {
+    "name": "la partita",
+    "trans": [
+      "名. 比赛"
+    ]
+  },
+  {
+    "name": "la squadra",
+    "trans": [
+      "名. 队伍"
+    ]
+  },
+  {
+    "name": "il giocatore",
+    "trans": [
+      "名. 运动员，玩家"
+    ]
+  },
+  {
+    "name": "giocare",
+    "trans": [
+      "动. 玩；打（球）"
+    ]
+  },
+  {
+    "name": "nuotare",
+    "trans": [
+      "动. 游泳"
+    ]
+  },
+  {
+    "name": "vincere",
+    "trans": [
+      "动. 赢（不规则）"
+    ]
+  },
+  {
+    "name": "perdere",
+    "trans": [
+      "动. 输；丢失；错过（不规则）"
+    ]
+  },
+  {
+    "name": "la palla",
+    "trans": [
+      "名. 球"
+    ]
+  },
+  {
+    "name": "il gioco",
+    "trans": [
+      "名. 游戏（复数 -chi）"
+    ]
+  },
+  {
+    "name": "la passeggiata",
+    "trans": [
+      "名. 散步"
+    ]
+  },
+  {
+    "name": "il regalo",
+    "trans": [
+      "名. 礼物"
+    ]
+  },
+  {
+    "name": "la fortuna",
+    "trans": [
+      "名. 运气"
+    ]
+  },
+  {
+    "name": "gli auguri",
+    "trans": [
+      "名. 祝福，祝贺"
+    ]
+  },
+  {
+    "name": "il sogno",
+    "trans": [
+      "名. 梦；梦想"
+    ]
+  },
+  {
+    "name": "la guerra",
+    "trans": [
+      "名. 战争"
+    ]
+  },
+  {
+    "name": "la pace",
+    "trans": [
+      "名. 和平；安宁"
+    ]
+  },
+  {
+    "name": "la legge",
+    "trans": [
+      "名. 法律"
+    ]
+  },
+  {
+    "name": "il governo",
+    "trans": [
+      "名. 政府"
+    ]
+  },
+  {
+    "name": "la società",
+    "trans": [
+      "名. 社会；公司（单复数同形）"
+    ]
+  },
+  {
+    "name": "la cultura",
+    "trans": [
+      "名. 文化"
+    ]
+  },
+  {
+    "name": "la religione",
+    "trans": [
+      "名. 宗教"
+    ]
+  },
+  {
+    "name": "il pericolo",
+    "trans": [
+      "名. 危险"
+    ]
+  },
+  {
+    "name": "pericoloso",
+    "trans": [
+      "形. 危险的"
+    ]
+  },
+  {
+    "name": "attento",
+    "trans": [
+      "形. 当心的；专心的"
+    ]
+  },
+  {
+    "name": "l'incidente",
+    "trans": [
+      "名. 事故（阳性）"
+    ]
+  },
+  {
+    "name": "il ladro",
+    "trans": [
+      "名. 小偷"
+    ]
+  },
+  {
+    "name": "rubare",
+    "trans": [
+      "动. 偷"
+    ]
+  },
+  {
+    "name": "la polizia",
+    "trans": [
+      "名. 警方"
+    ]
+  },
+  {
+    "name": "aiuto",
+    "trans": [
+      "感. 救命"
+    ]
+  },
+  {
+    "name": "dare",
+    "trans": [
+      "动. 给（不规则）"
+    ]
+  },
+  {
+    "name": "trovare",
+    "trans": [
+      "动. 找到；觉得"
+    ]
+  },
+  {
+    "name": "cercare",
+    "trans": [
+      "动. 寻找"
+    ]
+  },
+  {
+    "name": "lasciare",
+    "trans": [
+      "动. 留下；离开；让"
+    ]
+  },
+  {
+    "name": "tenere",
+    "trans": [
+      "动. 拿着；保留（不规则）"
+    ]
+  },
+  {
+    "name": "restare",
+    "trans": [
+      "动. 留下，待着（助动词用 essere）"
+    ]
+  },
+  {
+    "name": "diventare",
+    "trans": [
+      "动. 变成（助动词用 essere）"
+    ]
+  },
+  {
+    "name": "succedere",
+    "trans": [
+      "动. 发生（不规则，助动词用 essere）"
+    ]
+  },
+  {
+    "name": "cadere",
+    "trans": [
+      "动. 掉下，摔倒（不规则，助动词用 essere）"
+    ]
+  },
+  {
+    "name": "rompere",
+    "trans": [
+      "动. 打破，弄坏（不规则）"
+    ]
+  },
+  {
+    "name": "riparare",
+    "trans": [
+      "动. 修理"
+    ]
+  },
+  {
+    "name": "tagliare",
+    "trans": [
+      "动. 切；剪"
+    ]
+  },
+  {
+    "name": "sbagliare",
+    "trans": [
+      "动. 弄错"
+    ]
+  },
+  {
+    "name": "servire",
+    "trans": [
+      "动. 需要，有用；服务"
+    ]
+  },
+  {
+    "name": "permettere",
+    "trans": [
+      "动. 允许（不规则）"
+    ]
+  },
+  {
+    "name": "promettere",
+    "trans": [
+      "动. 答应，承诺（不规则）"
+    ]
+  },
+  {
+    "name": "accompagnare",
+    "trans": [
+      "动. 陪伴，送"
+    ]
+  },
+  {
+    "name": "seguire",
+    "trans": [
+      "动. 跟随；听（课）"
+    ]
+  },
+  {
+    "name": "regalare",
+    "trans": [
+      "动. 赠送"
+    ]
+  },
+  {
+    "name": "prestare",
+    "trans": [
+      "动. 借给"
+    ]
+  },
+  {
+    "name": "fumare",
+    "trans": [
+      "动. 抽烟"
+    ]
+  },
+  {
+    "name": "bene",
+    "trans": [
+      "副. 好"
+    ]
+  },
+  {
+    "name": "male",
+    "trans": [
+      "副. 坏，糟糕"
+    ]
+  },
+  {
+    "name": "meglio",
+    "trans": [
+      "副. 更好"
+    ]
+  },
+  {
+    "name": "peggio",
+    "trans": [
+      "副. 更糟"
+    ]
+  },
+  {
+    "name": "migliore",
+    "trans": [
+      "形. 更好的；最好的"
+    ]
+  },
+  {
+    "name": "più",
+    "trans": [
+      "副. 更；加"
+    ]
+  },
+  {
+    "name": "meno",
+    "trans": [
+      "副. 更少；减"
+    ]
+  },
+  {
+    "name": "abbastanza",
+    "trans": [
+      "副. 足够；相当"
+    ]
+  },
+  {
+    "name": "quasi",
+    "trans": [
+      "副. 几乎，差不多"
+    ]
+  },
+  {
+    "name": "circa",
+    "trans": [
+      "副. 大约"
+    ]
+  },
+  {
+    "name": "piano",
+    "trans": [
+      "副. 慢慢地；轻声地"
+    ]
+  },
+  {
+    "name": "davvero",
+    "trans": [
+      "副. 真的"
+    ]
+  },
+  {
+    "name": "forse",
+    "trans": [
+      "副. 也许"
+    ]
+  },
+  {
+    "name": "certo",
+    "trans": [
+      "副. 当然；形. 确定的"
+    ]
+  },
+  {
+    "name": "purtroppo",
+    "trans": [
+      "副. 可惜，不幸"
+    ]
+  },
+  {
+    "name": "finalmente",
+    "trans": [
+      "副. 终于"
+    ]
+  },
+  {
+    "name": "di nuovo",
+    "trans": [
+      "副. 重新，又一次"
+    ]
+  },
+  {
+    "name": "soprattutto",
+    "trans": [
+      "副. 尤其"
+    ]
+  },
+  {
+    "name": "anche se",
+    "trans": [
+      "连. 虽然，即使"
+    ]
+  },
+  {
+    "name": "mentre",
+    "trans": [
+      "连. 当……的时候；而"
+    ]
+  },
+  {
+    "name": "quindi",
+    "trans": [
+      "连. 所以"
+    ]
+  },
+  {
+    "name": "invece",
+    "trans": [
+      "副. 相反，却"
+    ]
+  },
+  {
+    "name": "né",
+    "trans": [
+      "连. 也不（两个连用是既不……也不……）"
+    ]
+  },
+  {
+    "name": "che",
+    "trans": [
+      "连. 引出从句；代. 什么"
+    ]
+  },
+  {
+    "name": "la ragione",
+    "trans": [
+      "名. 道理；原因"
+    ]
+  },
+  {
+    "name": "quaranta",
+    "trans": [
+      "数. 四十"
+    ]
+  },
+  {
+    "name": "cinquanta",
+    "trans": [
+      "数. 五十"
+    ]
+  },
+  {
+    "name": "sessanta",
+    "trans": [
+      "数. 六十"
+    ]
+  },
+  {
+    "name": "settanta",
+    "trans": [
+      "数. 七十"
+    ]
+  },
+  {
+    "name": "ottanta",
+    "trans": [
+      "数. 八十"
+    ]
+  },
+  {
+    "name": "novanta",
+    "trans": [
+      "数. 九十"
+    ]
+  }
+]
