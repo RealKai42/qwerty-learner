@@ -1,4 +1,5 @@
 import { articleWordsPlugin } from './scripts/articleWords'
+import { chapterTextsPlugin } from './scripts/chapterTexts'
 import { examplesPlugin, notesPlugin, sensesPlugin } from './scripts/examples'
 import { introductionPlugin } from './scripts/introduction'
 import { meaningsPlugin } from './scripts/meanings'
@@ -41,6 +42,7 @@ export default defineConfig(async ({ mode }) => {
       meaningsPlugin() as PluginOption,
       wordLibraryPlugin() as PluginOption,
       articleWordsPlugin() as PluginOption,
+      chapterTextsPlugin() as PluginOption,
       introductionPlugin() as PluginOption,
       searchPagesPlugin() as PluginOption,
       plainPreviewPlugin(),

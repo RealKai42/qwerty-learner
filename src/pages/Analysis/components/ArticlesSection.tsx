@@ -1,13 +1,13 @@
 import { formatDay, formatDuration, formatNumber, formatPercent } from '../format'
 import { getCopySpeedName } from '../getCopySpeedName'
 import type { ArticleStats, RoundStats, TextStats } from '../stats/collectTexts'
-import { getTextAccuracy, getTextSpeed, isFinishedArticle } from '../stats/collectTexts'
+import { getTextAccuracy, getTextSpeed, isReadArticle } from '../stats/collectTexts'
 import Chips from './Chips'
 import { Figure, Section, Totals } from './Section'
 import { Button } from '@/components/ui/button'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useIsPhone } from '@/hooks/useIsPhone'
-import { getArticleUrl } from '@/pages/Articles/articleState'
+import { getArticleUrl } from '@/utils/articleUrl'
 import { toDay } from '@/utils/review/schedule'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -97,7 +97,7 @@ export default function ArticlesSection({ texts, today }: { texts: TextStats; to
   const { t } = useTranslation()
   const [isShowingAll, setIsShowingAll] = useState(false)
   const { articles, articleTotals: totals, articleMistakes } = texts
-  const finished = articles.filter(isFinishedArticle)
+  const finished = articles.filter(isReadArticle)
   const copySpeed = Math.round(getTextSpeed(texts.articleCopy))
 
   const gains = articles.flatMap((article) => {

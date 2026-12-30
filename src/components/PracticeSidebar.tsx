@@ -14,6 +14,7 @@ import {
   YearReviewPage,
 } from '@/pages'
 import { recordAnalysisAction, recordErrorBookAction } from '@/utils'
+import { isChapterTextId } from '@/utils/chapterTexts'
 import { REVIEW_PATH, REVIEW_YEAR } from '@/utils/yearReview'
 import type { ComponentType, MouseEvent, ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -78,7 +79,8 @@ const PRACTICE_SUBPAGES = ['/gallery', '/import-dict', '/own-dict', '/known-word
 export default function PracticeSidebar({ children }: { children?: ReactNode }) {
   const { t } = useTranslation()
   const { pathname, search, state } = useLocation()
-  const isInArticle = pathname === '/articles' && search !== ''
+  const isInChapterText = pathname === '/articles' && isChapterTextId(new URLSearchParams(search).get('id'))
+  const isInArticle = pathname === '/articles' && search !== '' && !isInChapterText
   const leaveArticle = useLeaveArticle()
   const practicePath = usePracticePath()
   const nextPageState = useNextPageState()
@@ -96,9 +98,10 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
             Icon={Icon}
             text={t(`sentence.switch.${name}`)}
             current={
-              pathname === path && !isInArticle
+              pathname === path && !isInArticle && !isInChapterText
                 ? 'page'
-                : practicePath === path && (isInArticle || PRACTICE_SUBPAGES.includes(pathname))
+                : (isInChapterText ? '/' : practicePath) === path &&
+                    (isInArticle || isInChapterText || PRACTICE_SUBPAGES.includes(pathname))
                   ? 'true'
                   : undefined
             }

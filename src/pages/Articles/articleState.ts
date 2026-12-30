@@ -13,8 +13,6 @@ export type ArticleLocationState = {
   outcome?: Outcome
 }
 
-export const getArticleUrl = (id: string) => `/articles?id=${encodeURIComponent(id)}`
-
 export type ArticleNotice = { kind: 'resumed' | 'pastedBefore' | 'unsavedEdit' }
 
 /** The message above an article. It goes with the article that opens, and not into the history. */

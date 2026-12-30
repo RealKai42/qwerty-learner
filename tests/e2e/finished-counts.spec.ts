@@ -1,7 +1,9 @@
+import { listChapters, matchTexts, readTexts as readChapterTexts } from '../../scripts/chapterTexts'
 import { ID, dict, words, writeDicts } from './custom-dict-helpers'
 import { currentText, pasteEntry, startPasted } from './paste-helpers'
+import { setBefore } from './phone-helpers'
 import type { Page } from './setup'
-import { expect, test } from './setup'
+import { expect, readWord, test } from './setup'
 import { readFileSync } from 'node:fs'
 
 const readTexts = (id: string): string[] =>
@@ -162,6 +164,36 @@ test.describe('articles', () => {
     await expect(pasteEntry(page)).toBeVisible()
     await expect.poll(() => events.count('Article'), { timeout: 15_000 }).toBe(1)
   })
+})
+
+test('the text of a chapter is counted when it is opened and when it is finished, and not as an article', async ({ page }) => {
+  test.slow()
+  const events = await watchEvents(page)
+  const words = JSON.parse(readFileSync('public/dicts/CET4_T.json', 'utf-8')) as { name: string; trans: string[] }[]
+  const chapterTexts = readChapterTexts()
+  const offer = matchTexts(chapterTexts, listChapters({}, words))[0]
+  const sentences = chapterTexts.find(({ id }) => id === offer.id)?.text.flat() ?? []
+  await setBefore(page, {
+    chapterProgress: { dictId: 'cet4', chapter: 0, index: 19, order: Array.from({ length: 20 }, (_, index) => index) },
+  })
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe(words[19].name)
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  await page.keyboard.type(words[19].name, { delay: 30 })
+  await page.getByRole('button', { name: '打短文' }).click()
+  for (const { en } of sentences) {
+    await expect(currentText(page)).toHaveText(en)
+    await page.keyboard.type(`${en} `)
+  }
+  await expect(results(page)).toContainText('短文打完了')
+  await expect.poll(() => events.count('chapter-text'), { timeout: 15_000 }).toBe(2)
+  await events.wait()
+  const sent = events.all.filter(({ event }) => event === 'chapter-text')
+  expect(sent.map(({ properties }) => properties.action)).toEqual(['open', 'finish'])
+  expect(events.count('Article')).toBe(0)
+  sent.forEach((event) => expect(addedBySite(event)).toEqual(['action']))
+  for (const text of [offer.id, offer.titleZh, 'cet4']) expect(JSON.stringify(sent)).not.toContain(text)
 })
 
 test.describe('the title of the page, which the statistics get', () => {

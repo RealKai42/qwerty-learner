@@ -5,6 +5,7 @@ import { findUntyped, preloadArticle, toRecord } from './article'
 import { readKind } from './articleState'
 import type { LibraryArticle } from '@/resources/articles'
 import { libraryArticles, needsCredit } from '@/resources/articles'
+import { getChapterTextName } from '@/utils/chapterTexts'
 import { readAllProgress } from '@/utils/db/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
 import { useEffect, useMemo, useState } from 'react'
@@ -15,7 +16,7 @@ const QUOTE_SENTENCES = 2
 
 /** The next article of the library that was never finished, of the kind that the user has chosen. */
 async function findNext({ library }: Article): Promise<LibraryArticle | undefined> {
-  if (!library) return undefined
+  if (!library || library.chapterText) return undefined
   const finished = new Set((await readAllProgress()).filter(({ finishCount }) => finishCount > 0).map(({ id }) => id))
   const place = libraryArticles.indexOf(library)
   const others = [...libraryArticles.slice(place + 1), ...libraryArticles.slice(0, place)].filter(({ id }) => !finished.has(id))
@@ -72,9 +73,10 @@ export function useArticleResults(props: ArticleResultsProps) {
       wpm,
       accuracy,
       seconds,
+      // The text of a chapter is no book, and the picture would not say who wrote it.
       // Some licenses ask for more credit than fits on a picture, and the English of the Chinese classics is not by their authors.
       quote:
-        library && !library.authorZh && !needsCredit(library)
+        library && !library.chapterText && !library.authorZh && !needsCredit(library)
           ? { lines: article.lines.slice(0, QUOTE_SENTENCES).map((line) => line.text), title: library.title, author: library.author }
           : undefined,
     }),
@@ -85,16 +87,18 @@ export function useArticleResults(props: ArticleResultsProps) {
       ? count > 0
         ? [t('article.result.typeRest', { total: untyped.length }), onGoOn]
         : [t('article.restart'), () => onRestart()]
-      : next
-        ? [t('article.result.next', { name: getName(next) }), () => onOpen(next.id)]
-        : [t('article.back'), onLeave]
+      : library?.chapterText
+        ? [t('result.next'), onLeave]
+        : next
+          ? [t('article.result.next', { name: getName(next) }), () => onOpen(next.id)]
+          : [t('article.back'), onLeave]
   const isReady = kind === 'open' || next !== undefined
 
   const title =
     kind === 'exercise'
       ? t(count > 0 ? 'article.result.exercise' : 'article.result.skipped')
       : kind === 'finished'
-        ? t('article.result.finished')
+        ? t(library?.chapterText ? 'chapterText.finished' : 'article.result.finished')
         : count > 0
           ? t('article.result.open', { total: untyped.length })
           : t('article.result.skipped')
@@ -118,17 +122,23 @@ export function useArticleResults(props: ArticleResultsProps) {
     ...(kind === 'finished'
       ? [
           {
-            text: t(mode === 'copy' ? 'article.result.againCloze' : 'article.result.again'),
+            text: t(
+              mode === 'copy'
+                ? library?.chapterText?.words.length
+                  ? 'chapterText.againCloze'
+                  : 'article.result.againCloze'
+                : 'article.result.again',
+            ),
             onClick: () => onRestart(mode === 'copy' ? 'cloze' : mode),
           },
         ]
       : []),
-    ...(kind === 'open' || next ? [{ text: t('article.back'), onClick: onLeave }] : []),
+    ...(kind === 'open' || next ? [{ text: t(library?.chapterText ? 'result.next' : 'article.back'), onClick: onLeave }] : []),
   ]
 
   return {
     title,
-    place: `${(library ? getName(library) : text?.name) ?? ''}${
+    place: `${library?.chapterText ? `${getChapterTextName(library.id)}${t('common.comma')}` : ''}${(library ? getName(library) : text?.name) ?? ''}${
       hasSkipped ? t('article.result.skippedSome', { total: untyped.length }) : ''
     }`,
     facts: count > 0 ? facts : [],

@@ -2,5 +2,6 @@ build
 node_modules
 public/dicts
 public/article-texts
+chapter-texts/*.json
 examples/*.json
 public/about

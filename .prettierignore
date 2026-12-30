@@ -2,6 +2,7 @@ build
 node_modules
 public/dicts
 public/article-texts
+chapter-texts/*.json
 examples/*.json
 stats.html
 scripts/data

@@ -2,6 +2,7 @@ import type { DayStats, Stage } from './collect'
 import { GAP_LIMITS, getMonday, getStage, getWeekday } from './collect'
 import { GROUP_LENGTH } from '@/pages/Sentence/session'
 import { libraryArticles } from '@/resources/articles'
+import { getChapterTextName, isChapterTextId } from '@/utils/chapterTexts'
 import type { IArticleProgress, IArticleRecord } from '@/utils/db/articles'
 import { isProgressRow, isRecordRow, readAllProgress, readArticleRecords, readArticleTexts } from '@/utils/db/articles'
 import type { ISentenceRecord, SentenceMistake, SentenceMode, WordKeys } from '@/utils/db/sentences'
@@ -50,8 +51,11 @@ export type ArticleStats = {
   lastTime: number
 }
 
-export const isFinishedArticle = ({ progress, rounds }: ArticleStats) =>
+const isFinishedArticle = ({ progress, rounds }: ArticleStats) =>
   (progress?.finishCount ?? 0) > 0 || rounds.some(({ isComplete }) => isComplete)
+
+/** For the number of articles that the user has read. The text of a chapter is a part of its words, and does not count. */
+export const isReadArticle = (article: ArticleStats) => isFinishedArticle(article) && !isChapterTextId(article.id)
 
 export type TroubleWord = { word: string; count: number; isPeeked: boolean }
 
@@ -225,7 +229,7 @@ function collectArticles(
   /** The last record of each sentence in each round of each article. */
   const rounds = new Map<string, Map<string, Map<number, IArticleRecord>>>()
   withTime(records).forEach((record) => {
-    const { dayStats } = addTyped(stats, context, record, !libraryIds.has(record.article))
+    const { dayStats } = addTyped(stats, context, record, !libraryIds.has(record.article) && !isChapterTextId(record.article))
     dayStats.articles.set(record.article, (dayStats.articles.get(record.article) ?? 0) + 1)
     addKeys(stats.articleTotals, record)
     if (record.mode === 'copy') addKeys(copy[getDevice(record)], record)
@@ -262,7 +266,7 @@ function collectArticles(
     }).sort((a, b) => a.lastTime - b.lastTime)
     return {
       id,
-      name: library?.title ?? names.get(id),
+      name: library?.title ?? names.get(id) ?? getChapterTextName(id),
       nameZh: library?.titleZh,
       lineCount,
       // It does not tell when the article was finished, so for one year only the typed sentences count.
