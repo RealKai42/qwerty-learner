@@ -40,6 +40,7 @@ import { leaveFinishedAtom } from '@/store/leaveFinishedAtom'
 import { isLegal } from '@/utils'
 import { useSaveChapterRecord } from '@/utils/db'
 import { isCustomDictId } from '@/utils/db/custom-dict-db'
+import { readHangulKey } from '@/utils/hangul'
 import { isKeyForControl, isKeyTaken, leaveControl } from '@/utils/hotkeys'
 import { useMixPanelChapterLogUploader } from '@/utils/mixpanel'
 import { holdResults } from '@/utils/openResults'
@@ -66,7 +67,7 @@ const App: React.FC = () => {
 
   const currentDictId = useAtomValue(currentDictIdAtom)
   const currentChapter = useAtomValue(currentChapterAtom)
-  const currentDictInfoId = useAtomValue(currentDictInfoAtom).id
+  const { id: currentDictInfoId, language } = useAtomValue(currentDictInfoAtom)
   const getSavedPlace = useAtomValue(savedPlaceAtom)
   const openChapter = useSetAtom(openChapterAtom)
   const randomConfig = useAtomValue(randomConfigAtom)
@@ -129,15 +130,17 @@ const App: React.FC = () => {
 
     const onKeyDown = (e: KeyboardEvent) => {
       if (isKeyTaken(e) || isKeyForControl(e)) return
-      if (!isLoading && e.key !== 'Enter' && (isLegal(e.key) || e.key === ' ') && !e.altKey && !e.ctrlKey && !e.metaKey) {
+      // With an input method on, the key itself does not tell its letter.
+      const key = (language === 'ko' && readHangulKey(e)) || e.key
+      if (!isLoading && key !== 'Enter' && (isLegal(key) || key === ' ') && !e.altKey && !e.ctrlKey && !e.metaKey) {
         e.preventDefault()
-        dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true, key: e.key })
+        dispatch({ type: TypingStateActionType.SET_IS_TYPING, payload: true, key })
       }
     }
     window.addEventListener('keydown', onKeyDown)
 
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [state.isTyping, state.isFinished, isLoading, isPhone, dispatch])
+  }, [state.isTyping, state.isFinished, isLoading, isPhone, language, dispatch])
 
   useLayoutEffect(() => {
     if (state.isTyping) leaveControl()

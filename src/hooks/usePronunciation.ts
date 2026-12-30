@@ -11,7 +11,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 const pronunciationApi = 'https://dict.youdao.com/dictvoice?audio='
 
 /** Youdao has only some of the words of these languages. A voice of the system reads the others. */
-const VOICE_LOCALES: Partial<Record<Exclude<PronunciationType, false>, string>> = { de: 'de-DE' }
+const VOICE_LOCALES: Partial<Record<Exclude<PronunciationType, false>, string>> = { de: 'de-DE', ko: 'ko-KR' }
 
 /** The voice that can read words of this type when Youdao has no sound. */
 const getVoiceLocale = (type: PronunciationType) => {
@@ -92,6 +92,8 @@ export function generateWordSoundSrc(word: string, pronunciation: Exclude<Pronun
       return `${pronunciationApi}${spoken}&le=ru` // 有道不支持哈萨克语, 暂时用俄语发音兜底
     case 'id':
       return `${pronunciationApi}${spoken}&le=id`
+    case 'ko':
+      return `${pronunciationApi}${spoken}&le=ko`
     default:
       return ''
   }

@@ -45,6 +45,7 @@ import {
 import { hasPeekedOnPhoneAtom } from '@/store/phoneAtom'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import type { Word } from '@/typings'
+import { HANGUL_KEYS } from '@/utils/hangul'
 import { useAtom, useAtomValue } from 'jotai'
 import { useContext, useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
@@ -502,6 +503,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
       </div>
       <Keyboard
         ref={keyboardRef}
+        labels={typing.isHangul ? HANGUL_KEYS : undefined}
+        nextKey={typing.isHangul && typing.isLetterShown(typing.at) ? typing.due : undefined}
         layout={layout}
         getWord={() => (attemptRef.current as WordAttempt).typing}
         onPress={onPress}

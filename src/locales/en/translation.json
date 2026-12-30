@@ -622,6 +622,7 @@
     "ja": "Japanese",
     "de": "German",
     "kk": "Kazakh",
+    "ko": "Korean",
     "id": "Indonesian",
     "code": "Code"
   },
@@ -672,6 +673,7 @@
     "zh": "Mandarin",
     "ja": "Japanese",
     "kk": "Kazakh",
+    "ko": "Korean",
     "id": "Indonesian"
   },
   "result": {
@@ -990,6 +992,8 @@
     "loadFailed": "The dictionary could not be loaded",
     "loadFailedDetail": "Check your connection, then try again.",
     "imeTip": "Turn off your input method (IME). That input was ignored and does not count as a mistake.",
+    "hideKeyboard": "Hide keyboard",
+    "showKeyboard": "Show keyboard",
     "accentNote": "Mind the {{letters}}"
   },
   "hotkeys": {
@@ -1052,6 +1056,7 @@
       "de": "German",
       "kk": "Kazakh",
       "hapin": "Kazakh (Hapin)",
+      "ko": "Korean",
       "id": "Indonesian"
     },
     "pagination": "Pages",

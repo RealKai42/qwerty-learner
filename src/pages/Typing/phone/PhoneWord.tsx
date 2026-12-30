@@ -2,6 +2,7 @@ import type { WordTyping } from './WordTyping'
 import { isKeyLetter } from './WordTyping'
 import style from './index.module.css'
 import { canMove } from '@/components/ui/motion'
+import { hasHangul } from '@/utils/hangul'
 import { memo, useLayoutEffect, useRef } from 'react'
 
 const MAX_SIZE = 46
@@ -11,12 +12,14 @@ const MIN_SINGLE_LINE_SIZE = 26
 const LONG_TEXT_LENGTH = 40
 /** The width of a letter with its gap, for a font size of 1. */
 const LETTER_WIDTH = 0.66
+/** The same for a Korean syllable. */
+const HANGUL_WIDTH = 1.05
 const SIDE = 14
 
 /** One line has the same height for every word, so that nothing below it moves. */
 function toSize(text: string, width: number, scale: number): { fontSize: number; lineHeight: string | number } {
   const room = width - SIDE * 2
-  const toFit = (length: number) => room / (length * LETTER_WIDTH)
+  const toFit = (length: number) => room / (length * (hasHangul(text) ? HANGUL_WIDTH : LETTER_WIDTH))
   const single = toFit(text.length)
   if (single >= MIN_SINGLE_LINE_SIZE) return { fontSize: Math.min(MAX_SIZE * scale, single), lineHeight: `${MAX_SIZE * scale * 1.25}px` }
   const longest = Math.max(...text.split(' ').map((part) => part.length))
@@ -57,7 +60,7 @@ function PhoneWord({ typing, width, scale, isPeeking, wrong, shakeCount, onPeek 
   return (
     <div
       ref={ref}
-      lang="en"
+      lang={typing.isHangul ? 'ko' : 'en'}
       translate="no"
       data-testid="phone-word"
       data-keep-clear
@@ -79,8 +82,9 @@ function PhoneWord({ typing, width, scale, isPeeking, wrong, shakeCount, onPeek 
               const isTyped = index < (wrong?.at ?? at)
               const isVisible = typing.isLetterShown(index) || isPeeking || isTyped || !isKeyLetter(char)
               // From memory, the letter that was typed. A shown word keeps its own.
-              const letter = isWrong && !isVisible ? wrong.letter : isVisible ? char : '_'
-              const look = isWrong ? style.wrong : isTyped ? style.typed : ''
+              const isHalf = !wrong && typing.isHalf && index === at
+              const letter = isWrong && !isVisible ? wrong.letter : isVisible ? char : (isHalf && typing.drawn) || '_'
+              const look = isWrong ? style.wrong : isTyped ? style.typed : isHalf && (isVisible || typing.drawn) ? style.half : ''
               return (
                 <span key={index} data-index={index} className={`${style.letter} ${look}`}>
                   {letter === ' ' ? '\u00a0' : letter}

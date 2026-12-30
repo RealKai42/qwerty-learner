@@ -1,0 +1,68 @@
+import { Button } from '@/components/ui/button'
+import { isShowKeyboardAtom } from '@/store'
+import { HANGUL_KEYS } from '@/utils/hangul'
+import { useAtom } from 'jotai'
+import { memo } from 'react'
+import { useTranslation } from 'react-i18next'
+import IconKeyboard from '~icons/tabler/keyboard'
+
+const ROWS = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm']
+const KEY = 'relative flex h-9 w-9 items-center justify-center rounded-md text-[15px] leading-none [@media(max-height:760px)]:h-8'
+const NEXT_KEY = 'bg-primary text-primary-foreground'
+const OTHER_KEY = 'key-cap text-secondary-foreground'
+
+type LetterKeyboardProps = {
+  /** The key that comes next, or nothing when the word is not to be given away. A capital is the key with Shift. */
+  nextKey: string | undefined
+}
+
+/** Where the Korean letters are. Only the place of a key counts, so nobody has to set up a Korean keyboard first. */
+function LetterKeyboard({ nextKey }: LetterKeyboardProps) {
+  const { t } = useTranslation()
+  const [isShown, setIsShown] = useAtom(isShowKeyboardAtom)
+  const isShifted = nextKey !== undefined && nextKey !== nextKey.toLowerCase()
+
+  // In a low window, the word and its meaning need the room.
+  return (
+    <div className="flex flex-col items-center [@media(max-height:640px)]:hidden">
+      {isShown && (
+        <div aria-hidden="true" data-testid="letter-keyboard" className="mb-1 flex flex-col items-center gap-1.5 select-none">
+          {ROWS.map((row, index) => (
+            <div key={row} className="flex gap-1.5">
+              {index === 2 && <span className={`${KEY} w-13! text-xs! ${isShifted ? NEXT_KEY : OTHER_KEY}`}>Shift</span>}
+              {row.split('').map((key) => {
+                const isNext = nextKey?.toLowerCase() === key
+                return (
+                  <span key={key} data-next={isNext || undefined} className={`${KEY} ${isNext ? NEXT_KEY : OTHER_KEY}`}>
+                    {HANGUL_KEYS[isNext && isShifted ? key.toUpperCase() : key]}
+                    <span className={`absolute right-1 bottom-0.5 text-[9px] ${isNext ? 'opacity-70' : 'text-faint-foreground'}`}>
+                      {key.toUpperCase()}
+                    </span>
+                  </span>
+                )
+              })}
+              {index === 2 && <span className="w-13" />}
+            </div>
+          ))}
+          <span data-next={nextKey === ' ' || undefined} className={`${KEY} h-6! w-52! ${nextKey === ' ' ? NEXT_KEY : OTHER_KEY}`} />
+        </div>
+      )}
+      <Button
+        type="button"
+        variant="ghost"
+        aria-expanded={isShown}
+        // The next Space is for the word.
+        onClick={({ currentTarget }) => {
+          setIsShown(!isShown)
+          currentTarget.blur()
+        }}
+        className="h-8 gap-1.5 px-2 text-xs text-muted-foreground"
+      >
+        <IconKeyboard className="h-4 w-4" />
+        {t(isShown ? 'practice.hideKeyboard' : 'practice.showKeyboard')}
+      </Button>
+    </div>
+  )
+}
+
+export default memo(LetterKeyboard)

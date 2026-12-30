@@ -47,6 +47,8 @@ function WordPanel({ skippedCount }: WordPanelProps) {
   const isShowPrevAndNextWord = useAtomValue(isShowPrevAndNextWordAtom)
   const isWaitingForKeyboard = useNeedsKeyboard() && !isTyping
   const [wordComponentKey, setWordComponentKey] = useState(0)
+  /** Below the word and its example, where the keyboard of the language stands. */
+  const [keyboardPlace, setKeyboardPlace] = useState<HTMLElement | null>(null)
   const [currentWordExerciseCount, setCurrentWordExerciseCount] = useState(0)
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
   const isReviewing = useAtomValue(chapterReviewAtom) !== null
@@ -188,6 +190,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
                 onFinish={onFinish}
                 onMarkedKnown={onMarkedKnown}
                 onMeaningDue={setExplainedWord}
+                keyboardPlace={keyboardPlace}
               />
               <Translation
                 word={currentWord}
@@ -209,6 +212,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
             </div>
           </div>
         )}
+        {!isWaitingForKeyboard && <div ref={setKeyboardPlace} className="not-empty:mt-10 [@media(max-height:760px)]:not-empty:mt-4" />}
       </div>
       <div className="flex h-12 shrink-0 items-start justify-center gap-3">
         {isShowSkip && (

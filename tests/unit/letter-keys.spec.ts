@@ -1,4 +1,4 @@
-import { NO_OPEN_KEYS, readAccentKey } from '@/utils/accentKeys'
+import { NO_OPEN_KEYS, readLetterKey } from '@/utils/letterKeys'
 import { expect, test } from '@playwright/test'
 
 /** The letters that the keys give, `null` at a mistake, and the letters that were typed without their accent. */
@@ -7,7 +7,7 @@ function type(word: string, keys: string, isIgnoreCase = true) {
   let typed = ''
   let plain: string[] = []
   for (const key of keys) {
-    const reading = readAccentKey(word[typed.length], key, open, isIgnoreCase)
+    const reading = readLetterKey(word[typed.length], key, open, isIgnoreCase)
     open = reading.open
     if (reading.kind === 'other') return null
     if (reading.kind === 'spare') plain = plain.slice(0, -1)

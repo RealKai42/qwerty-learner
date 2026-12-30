@@ -123,7 +123,7 @@ docker compose up -d
 
 ### 辞書 & カスタム辞書のインポート
 
-**650 種類以上・65 万語以上**の辞書を内蔵。中国の小中高校の教科書、CET-4 / CET-6、大学院入試から IELTS、TOEFL、GRE まで、プログラマー向けの単語や各種言語の API、日本語（五十音、N1〜N5 など）、ドイツ語などもあります。
+**650 種類以上・65 万語以上**の辞書を内蔵。中国の小中高校の教科書、CET-4 / CET-6、大学院入試から IELTS、TOEFL、GRE まで、プログラマー向けの単語や各種言語の API、日本語（五十音、N1〜N5 など）、ドイツ語、韓国語などもあります。
 
 ほしい辞書がないときは、テキストの貼り付けや Excel / CSV / TXT / Markdown ファイルのドラッグ＆ドロップで、自分の辞書をインポートできます。辞書の貢献も大歓迎です。
 
@@ -219,14 +219,14 @@ macOS ユーザーの場合、[install.sh](../scripts/install.sh) スクリプ�
 
 現在 **650+ 辞書・65 万+ 語**を収録しています：
 
-| カテゴリ             | 収録内容                                                                                                                                  |
-| -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| **小中高校教材**     | 中国の小中高校向け新旧主要教科書シリーズ、高校入試・大学入試向けコア語彙                                                                  |
-| **大学・大学院試験** | CET-4 / CET-6、大学院入試（考研）、TEM-4 / TEM-8、PETS、大学英語教材                                                                      |
-| **国際試験**         | IELTS、TOEFL、GRE、GMAT、SAT / ACT、PTE、KET / PET / FCE、CEFR C1/C2、BEC / TOEIC、Duolingo                                               |
-| **日常・専門英語**   | 頻出単語（COCA / Oxford / NGSL など）、New Concept English、RAZ / EF レベル別読本、語根・接辞、医学・航空・IT 専門用語                    |
-| **プログラミング**   | 開発者向け英単語、Linux コマンド、OI / XCPC、JavaScript / Python / Java / Rust / C# / Go / SQL の API・キーワード                         |
-| **その他言語**       | 日本語（五十音・JLPT N1〜N5・頻出語、ヘボン式／訓令式ローマ字対応）、ドイツ語、カザフ語（[Hapin](https://ha-pin.js.org)）、インドネシア語 |
+| カテゴリ             | 収録内容                                                                                                                                          |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **小中高校教材**     | 中国の小中高校向け新旧主要教科書シリーズ、高校入試・大学入試向けコア語彙                                                                          |
+| **大学・大学院試験** | CET-4 / CET-6、大学院入試（考研）、TEM-4 / TEM-8、PETS、大学英語教材                                                                              |
+| **国際試験**         | IELTS、TOEFL、GRE、GMAT、SAT / ACT、PTE、KET / PET / FCE、CEFR C1/C2、BEC / TOEIC、Duolingo                                                       |
+| **日常・専門英語**   | 頻出単語（COCA / Oxford / NGSL など）、New Concept English、RAZ / EF レベル別読本、語根・接辞、医学・航空・IT 専門用語                            |
+| **プログラミング**   | 開発者向け英単語、Linux コマンド、OI / XCPC、JavaScript / Python / Java / Rust / C# / Go / SQL の API・キーワード                                 |
+| **その他言語**       | 日本語（五十音・JLPT N1〜N5・頻出語、ヘボン式／訓令式ローマ字対応）、ドイツ語、韓国語、カザフ語（[Hapin](https://ha-pin.js.org)）、インドネシア語 |
 
 初期から辞書・API 辞書に貢献いただいたコミュニティの皆さまに感謝いたします：
 
@@ -292,6 +292,8 @@ Qwerty Learner をご利用いただき、誠にありがとうございます�
 出典付きの例文は [Tatoeba](https://tatoeba.org) の貢献者によるもので、[CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/) に基づき利用しています（その他は AI 生成）。詳細は [examples/README.md](../examples/README.md) をご覧ください。
 
 CEFR C1・C2 辞書は Octanove Learning Inc. の [Octanove Vocabulary Profile C1/C2 1.0](https://github.com/openlanguageprofiles/olp-en-cefrj) より [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) に基づき作成しており、両辞書も同一ライセンスで提供されます。
+
+「延世韓国語」6 冊の辞書の単語と品詞は、Open Yonsei Korean Vocabulary contributors の [Open Yonsei Korean Vocabulary dataset 0.1.0](https://github.com/Amulopapa67/open-yonsei-korean-vocabulary)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）に基づき、記号の削除、同じ冊の重複語の統合、まとめて書かれた語の分割、誤字と品詞の修正を加えたものです。元データの品詞は韓国国立国語院『韓国語基礎辞典』を参考にしています。中国語訳は独自に書いたもので、元データの訳を写したものではありません。書き終えた後、誤りを見つけるためにだけ元データと照合しました。辞書は同一ライセンスで提供され、延世大学とは関係ありません。
 
 記事ライブラリはパブリックドメイン作品および MIT / CC BY / CC0 ライセンスのオープン記事を収録しています。出典・ライセンス・改変箇所は [docs/articles.md](./articles.md) および [public/article-licenses.txt](../public/article-licenses.txt) をご参照ください。
 

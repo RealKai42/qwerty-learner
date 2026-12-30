@@ -5,6 +5,7 @@ import style from './index.module.css'
 import type { KeyboardLayout } from './keyLayout'
 import { ROWS } from './keyLayout'
 import { useStableCallback } from '@/hooks/useStableCallback'
+import { keyOfHangul, readHangulKey } from '@/utils/hangul'
 import { forwardRef, memo, useEffect, useImperativeHandle, useLayoutEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -24,6 +25,10 @@ export type KeyboardRef = {
 }
 
 type KeyboardProps = {
+  /** What is on the keys, when it is not the Latin letters. */
+  labels?: Record<string, string | undefined>
+  /** The key to press now, for letters whose places the user may not know. */
+  nextKey?: string | null
   layout: KeyboardLayout
   getWord: () => WordTyping
   onPress: (press: Press, now: number) => void
@@ -37,7 +42,7 @@ type KeyboardProps = {
  * The letters as keys on the screen. What a finger does to a key goes straight to its element, because a render for every
  * touch would come between the finger and the letter.
  */
-const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(({ layout, getWord, onPress, onTouch, onRelease }, ref) => {
+const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(({ labels, nextKey, layout, getWord, onPress, onTouch, onRelease }, ref) => {
   const { t } = useTranslation()
   const areaRef = useRef<HTMLElement>(null)
   const padRef = useRef<HTMLDivElement>(null)
@@ -140,14 +145,22 @@ const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(({ layout, getWord, onPr
   }, [])
 
   // A keyboard that is connected to the phone, or the one of a computer that shows the page for phones.
+  const hasLabelsRef = useRef(false)
+  hasLabelsRef.current = labels !== undefined
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.metaKey || event.ctrlKey || event.altKey || event.repeat) return
       const isInControl = (event.target as HTMLElement | null)?.closest?.('input, textarea, [role=dialog]')
-      if (isInControl || !/^[a-z]$/i.test(event.key)) return
-      const letter = event.key.toLowerCase()
+      if (isInControl) return
+      // The labels are for the places of the keys. Shift gives another letter there.
+      const hangul = hasLabelsRef.current ? readHangulKey(event) : undefined
+      const letter = hangul ? keyOfHangul(hangul) : /^[a-z]$/i.test(event.key) ? event.key.toLowerCase() : undefined
+      if (!letter) return
       handlersRef.current.onTouch(event.timeStamp)
-      handlersRef.current.onPress({ letter, key: letter, isFacing: false, isRescued: false, isHardware: true }, event.timeStamp)
+      handlersRef.current.onPress(
+        { letter, key: letter.toLowerCase(), isFacing: false, isRescued: false, isHardware: true },
+        event.timeStamp,
+      )
       handlersRef.current.onRelease()
     }
     window.addEventListener('keydown', onKeyDown)
@@ -166,7 +179,8 @@ const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(({ layout, getWord, onPr
           <div
             key={letter}
             role="button"
-            aria-label={letter}
+            aria-label={labels?.[letter] ?? letter}
+            data-next={letter === nextKey || undefined}
             className={style.key}
             style={{ left: keys[letter].x - unit / 2, top: keys[letter].y - rowHeight / 2, width: unit, height: rowHeight }}
             onClick={({ timeStamp }) => {
@@ -176,9 +190,9 @@ const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(({ layout, getWord, onPr
               handlersRef.current.onRelease()
             }}
           >
-            <span className={style.cap}>{letter}</span>
+            <span className={style.cap}>{labels?.[letter] ?? letter}</span>
             <span className={style.bubble} aria-hidden="true">
-              {letter}
+              {labels?.[letter] ?? letter}
             </span>
           </div>
         ))}

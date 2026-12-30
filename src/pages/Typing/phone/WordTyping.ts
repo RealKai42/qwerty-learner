@@ -1,5 +1,7 @@
 import type { KeyboardLayout, Reach } from './keyLayout'
 import { isNeighbour, isWithin, keyAt } from './keyLayout'
+import { HANGUL_KEYS, hasHangul, splitHangul } from '@/utils/hangul'
+import { drawTyped, toPlainKeys } from '@/utils/letterKeys'
 
 /**
  * After a mistake the hand types on until it is seen. A break this much longer than the usual time between two keys says
@@ -17,11 +19,12 @@ const FIRST_PACE = 350
 /** A German e that belongs to the letter before, as in `fuer`, may also come this long after a word that ends in it. */
 const SPARE_KEY_TIME = 600
 
-/** The key of a letter. ß has none, and is typed as two s. */
-export const toPlain = (char: string) => (char.normalize('NFD')[0] ?? '').toLowerCase().replace('ß', 's')
+/** The key of a letter, or the first one of them. */
+export const toPlain = (char: string) => toPlainKeys(char)[0] ?? char
+const isLatin = (char: string) => /^[a-z]$/i.test(char)
 const isUmlaut = (char: string | undefined) => char !== undefined && /^[äöü]$/i.test(char)
 /** Whether the keyboard of the phone has a key for it. */
-export const isKeyLetter = (char: string) => /^[a-z]$/.test(toPlain(char))
+export const isKeyLetter = (char: string) => toPlainKeys(char).length > 0
 
 /** What goes on from one word to the next. */
 export type Rhythm = {
@@ -79,8 +82,9 @@ export class WordTyping {
   private unseen: { right: number; isSeen: boolean } | null = null
   /** The mistakes that say that the word is not remembered. */
   forgottenCount = 0
+  readonly isHangul: boolean
   private readonly firstPlace: number
-  /** The indexes of the letters that have a key. ß is there twice. */
+  /** The indexes of the letters that have a key. A letter that takes several keys is there for each of them. */
   private readonly places: number[]
   /** Those letters. */
   private readonly letters: string
@@ -100,8 +104,11 @@ export class WordTyping {
     this.text = text
     this.isShown = isShown
     this.hidden = hidden
-    this.places = text.split('').flatMap((char, index) => (char === 'ß' ? [index, index] : isKeyLetter(char) ? [index] : []))
-    this.letters = this.places.map((index) => toPlain(text[index])).join('')
+    // The keys of a Korean word have no Latin letters. Those come by themselves, as digits do.
+    this.isHangul = hasHangul(text)
+    const keys = text.split('').map((char) => (this.isHangul && isLatin(char) ? [] : toPlainKeys(char)))
+    this.places = keys.flatMap((letters, index) => letters.map(() => index))
+    this.letters = keys.flat().join('')
     this.firstPlace = this.places[0] ?? text.length
     this.at = this.firstPlace
   }
@@ -113,6 +120,25 @@ export class WordTyping {
   /** The letter after the one that is due. */
   get following(): string | null {
     return this.letters[this.typedAt.length + 1] ?? null
+  }
+
+  /** Whether the letter that comes next has some of its keys already. */
+  get isHalf(): boolean {
+    return this.typedAt.length > 0 && !this.isDone && this.places[this.typedAt.length - 1] === this.at
+  }
+
+  /** What a hidden Korean syllable looks like so far. */
+  get drawn(): string {
+    if (!this.isHalf || !this.isHangul) return ''
+    let left = this.typedAt.length - this.places.indexOf(this.at)
+    const typed: string[] = []
+    for (const letter of splitHangul(this.text[this.at])) {
+      const keys = toPlainKeys(letter)
+      // Half of a ㄲ looks like a ㄱ, so that the first press is seen.
+      if (left > 0) typed.push(left < keys.length ? (HANGUL_KEYS[keys[0]] ?? letter) : letter)
+      left -= keys.length
+    }
+    return drawTyped(typed)
   }
 
   isLetterShown(index: number): boolean {
@@ -169,6 +195,16 @@ export class WordTyping {
       if (this.places[this.typedAt.length + 1] === at) this.goTo([...this.typedAt, now])
       return this.accept(now)
     }
+    // On a keyboard with Shift, ㄲ is one key and not two.
+    if (
+      letter !== letter.toLowerCase() &&
+      letter.toLowerCase() === due &&
+      this.following === due &&
+      this.places[this.typedAt.length + 1] === at
+    ) {
+      this.goTo([...this.typedAt, now])
+      return this.accept(now)
+    }
     if (this.unseen) {
       // The hand still types on, and some of it can look like the beginning of the word. Or the user has started over by now.
       // A mistake in the first letters of the new try that looks like that, such as `cac` for `cancel`, goes back without being counted.
@@ -182,7 +218,8 @@ export class WordTyping {
     }
 
     this.wrongCount++
-    this.mistakes[at] = [...(this.mistakes[at] ?? []), letter]
+    const shown = (this.isHangul && HANGUL_KEYS[letter]) || letter
+    this.mistakes[at] = [...(this.mistakes[at] ?? []), shown]
     this.goTo([])
     this.unseen = { right: 0, isSeen: false }
     // Some mistakes in hidden letters: the word is not remembered. Seeing it helps more than guessing on.
@@ -191,7 +228,7 @@ export class WordTyping {
       this.isShown = true
       this.isPeeked = true
     }
-    return { kind: 'wrong', at, letter }
+    return { kind: 'wrong', at, letter: shown }
   }
 
   /** Whether an e now is the second letter of `ue`, after the u has already given the ü. */

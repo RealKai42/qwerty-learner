@@ -1,7 +1,7 @@
 import type { LetterState } from './Letter'
-import type { OpenKeys } from '@/utils/accentKeys'
-import { NO_OPEN_KEYS } from '@/utils/accentKeys'
 import type { LetterMistakes } from '@/utils/db/record'
+import type { OpenKeys } from '@/utils/letterKeys'
+import { NO_OPEN_KEYS } from '@/utils/letterKeys'
 
 export type WordState = {
   displayWord: string
@@ -22,8 +22,10 @@ export type WordState = {
   letterMistake: LetterMistakes
   // 用于随机隐藏字母功能
   randomLetterVisible: boolean[]
-  /** What the keys so far leave open, in a language with accents. */
+  /** What the keys so far leave open, in a language whose letters take more than one key. */
   openKeys: OpenKeys
+  /** After a mistake in a Korean syllable that stays: how many of its keys are still on their way. They are part of that mistake. */
+  keysToPass: number
   /** The letters that were typed without their accent, as their indexes. */
   plainLetters: number[]
 }
@@ -44,5 +46,6 @@ export const initialWordState: WordState = {
   letterMistake: {},
   randomLetterVisible: [],
   openKeys: NO_OPEN_KEYS,
+  keysToPass: 0,
   plainLetters: [],
 }

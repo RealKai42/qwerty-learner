@@ -3,7 +3,7 @@ import { getCharacter } from '@/pages/Sentence/keys'
 import { CurrentWordContext } from '@/pages/Typing/store'
 import { currentDictInfoAtom } from '@/store'
 import { isImeText, isLegal } from '@/utils'
-import { hasAccentKeys } from '@/utils/accentKeys'
+import { readHangulKey } from '@/utils/hangul'
 import { canReadKeys } from '@/utils/inputMethod'
 import { useAtomValue } from 'jotai'
 import { useContext, useLayoutEffect, useRef } from 'react'
@@ -22,8 +22,9 @@ export default function KeyEventHandler({
   const { isTyping } = useContext(CurrentWordContext)!
 
   const { language } = useAtomValue(currentDictInfoAtom)
-  const isLatin = canReadKeys(language)
-  const hasAccents = hasAccentKeys(language)
+  const isLatin = canReadKeys(language) || language === 'ko'
+  const hasAccents = language === 'de'
+  const isKorean = language === 'ko'
   const readKeysRef = useRef(readKeys)
 
   // The listeners stay in place while the word changes, and always call the latest handlers.
@@ -41,6 +42,13 @@ export default function KeyEventHandler({
         const isInField = e.target instanceof HTMLElement && e.target.matches('input, textarea, [contenteditable]')
         if (e.keyCode !== 229 && !isInField) e.preventDefault()
         handlersRef.current.updateInput({ type: 'delete', length: 1 })
+        return
+      }
+
+      // The place of the key is enough. A Korean or Chinese input method may be on, and may think that it composes something.
+      const hangul = isKorean && !e.altKey && !e.ctrlKey && !e.metaKey ? readHangulKey(e) : undefined
+      if (hangul) {
+        if (!e.repeat) handlersRef.current.updateInput({ type: 'add', value: hangul, event: e })
         return
       }
 
@@ -76,7 +84,7 @@ export default function KeyEventHandler({
       window.removeEventListener('keydown', onKeydown)
       window.removeEventListener('compositionend', onCompositionEnd)
     }
-  }, [isTyping, isLatin, hasAccents])
+  }, [isTyping, isLatin, hasAccents, isKorean])
 
   return <></>
 }

@@ -81,6 +81,10 @@
 .pressedKey .bubble {
   opacity: 1;
 }
+.key[data-next]:not(.pressedKey) {
+  --cap: var(--primary);
+  --cap-ink: var(--primary-foreground);
+}
 .wrongKey {
   --cap: #dc2626 !important;
   --cap-ink: #fff !important;
@@ -96,6 +100,12 @@
 }
 :global(html.dark) .typed {
   color: #4ade80;
+}
+.half {
+  color: color-mix(in srgb, #16a34a 50%, transparent);
+}
+:global(html.dark) .half {
+  color: color-mix(in srgb, #4ade80 50%, transparent);
 }
 .wrong {
   color: #dc2626;

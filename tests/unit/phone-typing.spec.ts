@@ -426,3 +426,21 @@ test('German letters without a key are typed with the plain ones', () => {
   user.type('grueen')
   expect(user.wrongCount).toBe(2)
 })
+
+test('Korean words are typed with the Latin keys of their letters, and a double letter with its key twice', () => {
+  const user = practise(['학교', '꽃', 'KTX 역', '과'], false)
+  user.type('gkr')
+  expect([user.word.at, user.word.isHalf]).toEqual([1, false])
+  user.type('r')
+  expect([user.word.at, user.word.isHalf, user.word.drawn]).toEqual([1, true, 'ㄱ'])
+  user.type('y')
+  user.type('r')
+  // Half of the ㄲ is seen as a ㄱ.
+  expect(user.word.drawn).toBe('ㄱ')
+  user.type('rh')
+  expect(user.word.drawn).toBe('꼬')
+  user.type('c')
+  user.type('dur')
+  user.type('rhk')
+  expect(user.words.map(({ isDone, wrongCount }) => [isDone, wrongCount])).toEqual(Array.from({ length: 4 }, () => [true, 0]))
+})

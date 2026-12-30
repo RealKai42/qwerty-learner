@@ -1285,6 +1285,24 @@ export const dictionaryTabs: DictionaryTab[] = [
         items: ['NewGenerationCollegeGerman1', 'NewGenerationCollegeGerman2', 'german2en', 'en2german'],
       },
       {
+        name: '韩语',
+        accepts: (dict) => dict.languageCategory === 'ko',
+        items: [
+          {
+            name: '延世韩国语',
+            next: 'volume',
+            volumes: [
+              ['yonsei-korean-1', '1'],
+              ['yonsei-korean-2', '2'],
+              ['yonsei-korean-3', '3'],
+              ['yonsei-korean-4', '4'],
+              ['yonsei-korean-5', '5'],
+              ['yonsei-korean-6', '6'],
+            ],
+          },
+        ],
+      },
+      {
         name: '哈萨克语',
         accepts: (dict) => dict.languageCategory === 'kk',
         items: ['kazakh_basic_3000_arabic_hapin', 'kazakh_basic_3000_cyrillic_hapin'],

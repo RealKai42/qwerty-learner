@@ -1,4 +1,5 @@
 import type { WordDictationType } from '@/typings'
+import { isHangul } from '@/utils/hangul'
 import { withoutAccent } from '@/utils/text'
 
 export const DICTATION_TYPES: WordDictationType[] = ['hideAll', 'hideVowel', 'hideConsonant', 'randomHide']
@@ -20,6 +21,8 @@ export function chooseRandomLetters(text: string, random = Math.random): boolean
 export function isLetterHidden(type: WordDictationType, letter: string, isChosen: boolean): boolean {
   if (type === 'hideAll') return true
   if (type === 'randomHide') return !isChosen
+  // Each syllable has both.
+  if (isHangul(letter)) return true
   const isVowel = VOWELS.includes(withoutAccent(letter).toUpperCase())
   return type === 'hideVowel' ? isVowel : !isVowel
 }
