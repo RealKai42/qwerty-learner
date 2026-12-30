@@ -946,7 +946,10 @@ test('the first sound that is tried in the settings can be heard, also when its 
 test('a tap in the place of the last one counts again as soon as another place was tapped', async ({ page }) => {
   await openWords(page, ['cancel', 'remote'])
   await openMenu(page)
-  const reached = await page.getByRole('button', { name: '全部设置' }).evaluate(async (button: HTMLElement) => {
+  const settings = page.getByRole('button', { name: '全部设置' })
+  // Until the sheet has come to rest, the button can still be below the screen, where nothing can be tapped.
+  await settings.click({ trial: true })
+  const reached = await settings.evaluate(async (button: HTMLElement) => {
     const { left, top, width, height } = button.getBoundingClientRect()
     const here = { bubbles: true, cancelable: true, clientX: left + width / 2, clientY: top + height / 2 }
     const places: string[] = []
