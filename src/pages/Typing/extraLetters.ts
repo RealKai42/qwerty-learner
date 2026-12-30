@@ -8,8 +8,8 @@ const MAX_COUNT = 3
 let end: { word: Word; time: number; count: number } | undefined
 
 /**
- * The time is that of the page, not of the last key: a busy page shows the next word long after that key went down, and what is typed
- * until then can not be meant for a word that nobody has seen.
+ * The time is that of the page, not of the last key: a busy page comes to the next word long after that key went down, and what is typed
+ * until then is not an answer to it.
  */
 export const noteWordEnd = (word: Word) => {
   end = { word, time: performance.now(), count: 0 }
