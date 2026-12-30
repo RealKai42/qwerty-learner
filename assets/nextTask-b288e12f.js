@@ -1,0 +1,1 @@
+globalThis.jotaiAtomCache=globalThis.jotaiAtomCache||{cache:new Map,get(e,t){return this.cache.has(e)?this.cache.get(e):(this.cache.set(e,t),t)}};const a=()=>new Promise(e=>window.setTimeout(e));export{a as n};
