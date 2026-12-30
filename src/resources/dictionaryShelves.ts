@@ -1002,6 +1002,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'ielts-leonwang-22',
           'awl',
           'ielts-reading-words',
+          'ielts-writing-topics',
           'IELTS_tinglichangjing',
           'liuxialai-ielts-listening-highfreq',
           'ielts_disorder',

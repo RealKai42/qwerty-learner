@@ -668507,6 +668507,9 @@
   "computer-aided design": {
     "none": "直观短语"
   },
+  "computer-aided manufacture": {
+    "none": "直观短语"
+  },
   "capacity utilisation": {
     "none": "直观短语"
   },
@@ -668553,6 +668556,9 @@
     "none": "直观短语"
   },
   "current liability": {
+    "none": "直观短语"
+  },
+  "non-current liability": {
     "none": "直观短语"
   },
   "trade receivables": {
@@ -668640,7 +668646,8 @@
     "none": "直观短语"
   },
   "automatic repeat request": {
-    "none": "直观短语"
+    "k": "use",
+    "m": "也叫 automatic repeat query"
   },
   "local area network": {
     "none": "直观短语"
@@ -668660,6 +668667,12 @@
   "IP address": {
     "none": "直观短语"
   },
+  "static IP address": {
+    "none": "直观短语"
+  },
+  "dynamic IP address": {
+    "none": "直观短语"
+  },
   "client-server model": {
     "none": "直观短语"
   },
@@ -668676,6 +668689,15 @@
     "none": "直观短语"
   },
   "program counter": {
+    "none": "直观短语"
+  },
+  "memory address register": {
+    "none": "直观短语"
+  },
+  "memory data register": {
+    "none": "直观短语"
+  },
+  "current instruction register": {
     "none": "直观短语"
   },
   "address bus": {
@@ -668819,6 +668841,9 @@
   "denial of service attack": {
     "none": "直观短语"
   },
+  "distributed denial of service attack": {
+    "none": "直观短语"
+  },
   "Trojan horse": {
     "none": "直观短语"
   },
@@ -668894,6 +668919,9 @@
   "test data": {
     "none": "直观短语"
   },
+  "extreme data": {
+    "none": "直观短语"
+  },
   "normal data": {
     "none": "直观短语"
   },
@@ -668916,6 +668944,12 @@
     "none": "直观短语"
   },
   "condition-controlled loop": {
+    "none": "直观短语"
+  },
+  "pre-condition loop": {
+    "none": "直观短语"
+  },
+  "post-condition loop": {
     "none": "直观短语"
   },
   "infinite loop": {
@@ -669068,6 +669102,12 @@
   "oxbow lake": {
     "none": "直观短语"
   },
+  "concordant coastline": {
+    "none": "直观短语"
+  },
+  "discordant coastline": {
+    "none": "直观短语"
+  },
   "constructive wave": {
     "none": "直观短语"
   },
@@ -669203,6 +669243,9 @@
   "metamorphic rock": {
     "none": "直观短语"
   },
+  "debris flow": {
+    "none": "直观短语"
+  },
   "mass movement": {
     "none": "直观短语"
   },
@@ -669333,6 +669376,317 @@
     "none": "直观短语"
   },
   "energy mix": {
+    "none": "直观短语"
+  },
+  "mixed-ability class": {
+    "none": "直观短语"
+  },
+  "acquire knowledge": {
+    "none": "直观短语"
+  },
+  "instil discipline": {
+    "k": "spell",
+    "m": "美式写作 instill"
+  },
+  "strict discipline": {
+    "none": "直观短语"
+  },
+  "technological advance": {
+    "none": "直观短语"
+  },
+  "instant messaging": {
+    "none": "直观短语"
+  },
+  "labour-saving device": {
+    "k": "spell",
+    "m": "美式写作 labor-saving"
+  },
+  "replace human workers": {
+    "none": "直观短语"
+  },
+  "space exploration": {
+    "none": "直观短语"
+  },
+  "scientific breakthrough": {
+    "none": "直观短语"
+  },
+  "access to information": {
+    "none": "直观短语"
+  },
+  "childhood obesity": {
+    "none": "直观短语"
+  },
+  "preventive medicine": {
+    "none": "直观短语"
+  },
+  "medical treatment": {
+    "none": "直观短语"
+  },
+  "sugar tax": {
+    "none": "直观短语"
+  },
+  "raise awareness of": {
+    "none": "直观短语"
+  },
+  "alternative medicine": {
+    "none": "直观短语"
+  },
+  "exhaust fumes": {
+    "none": "直观短语"
+  },
+  "renewable energy source": {
+    "none": "直观短语"
+  },
+  "throwaway society": {
+    "none": "直观短语"
+  },
+  "take effective measures": {
+    "none": "直观短语"
+  },
+  "future generations": {
+    "none": "直观短语"
+  },
+  "public spending": {
+    "none": "直观短语"
+  },
+  "taxpayers' money": {
+    "none": "直观短语"
+  },
+  "public services": {
+    "none": "直观短语"
+  },
+  "government funding": {
+    "none": "直观短语"
+  },
+  "impose a ban on": {
+    "none": "直观短语"
+  },
+  "introduce a law": {
+    "none": "直观短语"
+  },
+  "policy maker": {
+    "none": "直观短语"
+  },
+  "heavy burden": {
+    "none": "直观短语"
+  },
+  "financial support": {
+    "none": "直观短语"
+  },
+  "single-parent family": {
+    "none": "直观短语"
+  },
+  "working mother": {
+    "none": "直观短语"
+  },
+  "ageing society": {
+    "none": "直观短语"
+  },
+  "retirement age": {
+    "none": "直观短语"
+  },
+  "gender stereotype": {
+    "none": "直观短语"
+  },
+  "moral values": {
+    "none": "直观短语"
+  },
+  "social norm": {
+    "none": "直观短语"
+  },
+  "job security": {
+    "none": "直观短语"
+  },
+  "flexible working hours": {
+    "none": "直观短语"
+  },
+  "career prospects": {
+    "none": "直观短语"
+  },
+  "skilled worker": {
+    "none": "直观短语"
+  },
+  "labour shortage": {
+    "k": "spell",
+    "m": "美式写作 labor"
+  },
+  "heavy workload": {
+    "none": "直观短语"
+  },
+  "change career": {
+    "none": "直观短语"
+  },
+  "gain experience": {
+    "none": "直观短语"
+  },
+  "petty crime": {
+    "none": "直观短语"
+  },
+  "serious offence": {
+    "k": "spell",
+    "m": "美式写作 offense"
+  },
+  "prison sentence": {
+    "none": "直观短语"
+  },
+  "community service": {
+    "none": "直观短语"
+  },
+  "obey the law": {
+    "none": "直观短语"
+  },
+  "break the law": {
+    "none": "直观短语"
+  },
+  "severe punishment": {
+    "none": "直观短语"
+  },
+  "gun control": {
+    "none": "直观短语"
+  },
+  "news coverage": {
+    "none": "直观短语"
+  },
+  "freedom of speech": {
+    "none": "直观短语"
+  },
+  "impulse buying": {
+    "none": "直观短语"
+  },
+  "celebrity endorsement": {
+    "none": "直观短语"
+  },
+  "violent content": {
+    "none": "直观短语"
+  },
+  "exert an influence on": {
+    "none": "直观短语"
+  },
+  "invade one's privacy": {
+    "none": "直观短语"
+  },
+  "local customs": {
+    "none": "直观短语"
+  },
+  "traditional craft": {
+    "none": "直观短语"
+  },
+  "endangered language": {
+    "none": "直观短语"
+  },
+  "minority language": {
+    "none": "直观短语"
+  },
+  "artistic creativity": {
+    "none": "直观短语"
+  },
+  "mass tourism": {
+    "none": "直观短语"
+  },
+  "source of income": {
+    "none": "直观短语"
+  },
+  "first-hand experience": {
+    "none": "直观短语"
+  },
+  "national pride": {
+    "none": "直观短语"
+  },
+  "preserve traditions": {
+    "none": "直观短语"
+  },
+  "rapid urbanisation": {
+    "k": "spell",
+    "m": "美式写作 urbanization"
+  },
+  "housing shortage": {
+    "none": "直观短语"
+  },
+  "high-rise building": {
+    "none": "直观短语"
+  },
+  "green space": {
+    "none": "直观短语"
+  },
+  "private car": {
+    "none": "直观短语"
+  },
+  "congestion charge": {
+    "none": "直观短语"
+  },
+  "cycle lane": {
+    "none": "直观短语"
+  },
+  "road safety": {
+    "none": "直观短语"
+  },
+  "developed country": {
+    "none": "直观短语"
+  },
+  "foreign aid": {
+    "none": "直观短语"
+  },
+  "international cooperation": {
+    "none": "直观短语"
+  },
+  "economic downturn": {
+    "none": "直观短语"
+  },
+  "local business": {
+    "none": "直观短语"
+  },
+  "global village": {
+    "none": "直观短语"
+  },
+  "alleviate poverty": {
+    "none": "直观短语"
+  },
+  "controversial issue": {
+    "none": "直观短语"
+  },
+  "from my perspective": {
+    "none": "直观短语"
+  },
+  "it is argued that": {
+    "none": "直观短语"
+  },
+  "a growing number of": {
+    "none": "直观短语"
+  },
+  "play a vital role in": {
+    "none": "直观短语"
+  },
+  "have a detrimental effect on": {
+    "none": "直观短语"
+  },
+  "have a positive impact on": {
+    "none": "直观短语"
+  },
+  "tackle the problem": {
+    "none": "直观短语"
+  },
+  "long-term solution": {
+    "none": "直观短语"
+  },
+  "outweigh the disadvantages": {
+    "none": "直观短语"
+  },
+  "increase dramatically": {
+    "none": "直观短语"
+  },
+  "rise steadily": {
+    "none": "直观短语"
+  },
+  "decline sharply": {
+    "none": "直观短语"
+  },
+  "fall slightly": {
+    "none": "直观短语"
+  },
+  "remain stable": {
+    "none": "直观短语"
+  },
+  "reach a peak": {
     "none": "直观短语"
   }
 }

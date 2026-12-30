@@ -705,6 +705,14 @@
         ],
         "en": "How do you account for this mistake?",
         "zh": "这个错误你作何解释？"
+      },
+      {
+        "for": [
+          "占（比例）"
+        ],
+        "en": "Women account for 60% of the students.",
+        "zh": "女生占学生总数的 60%。",
+        "none": "直观短语"
       }
     ]
   },
@@ -1042,7 +1050,17 @@
   },
   "admission fee": {
     "en": "The museum charges no admission fee on Sundays.",
-    "zh": "这家博物馆周日不收门票费。"
+    "zh": "这家博物馆周日不收门票费。",
+    "other": [
+      {
+        "for": [
+          "入场费"
+        ],
+        "en": "The museum has no admission fee.",
+        "zh": "这家博物馆不收入场费。",
+        "none": "直观短语"
+      }
+    ]
   },
   "admit doing sth.": {
     "en": "The boy finally admitted breaking the neighbor's window.",
@@ -1101,7 +1119,17 @@
   },
   "affordable housing": {
     "en": "The city plans to build more affordable housing for young families.",
-    "zh": "该市计划为年轻家庭建设更多可负担住房。"
+    "zh": "该市计划为年轻家庭建设更多可负担住房。",
+    "other": [
+      {
+        "for": [
+          "买得起的住房，经济适用房"
+        ],
+        "en": "Young workers need affordable housing.",
+        "zh": "年轻的上班族需要买得起的住房。",
+        "none": "直观短语"
+      }
+    ]
   },
   "after a while": {
     "en": "After a while, the rain stopped and the sun came out.",
@@ -3145,7 +3173,18 @@
   },
   "be addicted to": {
     "en": "Many teenagers seem to be addicted to online games.",
-    "zh": "许多青少年似乎沉迷于网络游戏。"
+    "zh": "许多青少年似乎沉迷于网络游戏。",
+    "other": [
+      {
+        "for": [
+          "对……上瘾"
+        ],
+        "en": "Some children are addicted to games.",
+        "zh": "有些孩子玩游戏上瘾。",
+        "form": "are addicted to",
+        "none": "直观短语"
+      }
+    ]
   },
   "be admitted into": {
     "en": "Only ticket holders will be admitted into the concert hall.",
@@ -12570,6 +12609,14 @@
         "zh": "有些学生因为家境贫困而辍学。",
         "k": "use",
         "m": "退学接 of：drop out of school"
+      },
+      {
+        "for": [
+          "辍学，退学"
+        ],
+        "en": "Some teenagers drop out because school bores them.",
+        "zh": "有些青少年因为觉得上学无聊而辍学。",
+        "none": "直观短语"
       }
     ]
   },
@@ -13636,6 +13683,14 @@
         "en": "The exchange rate changes every day.",
         "zh": "汇率每天都在变。",
         "none": "直观短语"
+      },
+      {
+        "for": [
+          "（两种货币的）汇率"
+        ],
+        "en": "A weak exchange rate helps exporters.",
+        "zh": "本币汇率走低对出口商有利。",
+        "none": "直观短语"
       }
     ]
   },
@@ -13851,7 +13906,17 @@
   },
   "extended family": {
     "en": "She grew up in an extended family with grandparents, aunts and cousins.",
-    "zh": "她在一个有祖父母、姑姑和堂兄妹的大家庭中长大。"
+    "zh": "她在一个有祖父母、姑姑和堂兄妹的大家庭中长大。",
+    "other": [
+      {
+        "for": [
+          "大家庭（几代同住或往来）"
+        ],
+        "en": "He grew up in an extended family.",
+        "zh": "他在一个大家庭里长大。",
+        "none": "直观短语"
+      }
+    ]
   },
   "extended thinking": {
     "en": "Enable extended thinking when the task requires careful multi-step reasoning.",
@@ -18201,6 +18266,14 @@
         "for": [
           "医疗保险"
         ]
+      },
+      {
+        "for": [
+          "健康保险，医保"
+        ],
+        "en": "Health insurance pays most of the bill.",
+        "zh": "医保支付大部分费用。",
+        "none": "直观短语"
       }
     ]
   },
@@ -18277,7 +18350,17 @@
   },
   "heated debate": {
     "en": "The new tax plan sparked a heated debate in parliament.",
-    "zh": "新税收方案在议会引发了激烈的辩论。"
+    "zh": "新税收方案在议会引发了激烈的辩论。",
+    "other": [
+      {
+        "for": [
+          "激烈的争论"
+        ],
+        "en": "The plan caused a heated debate.",
+        "zh": "这项计划引起了激烈的争论。",
+        "none": "直观短语"
+      }
+    ]
   },
   "heating pad": {
     "en": "She placed a heating pad on her lower back to ease the pain.",
@@ -18958,7 +19041,17 @@
   },
   "hustle and bustle": {
     "en": "He moved to a village to escape the hustle and bustle of city life.",
-    "zh": "他搬到村里，以躲避城市生活的喧嚣忙碌。"
+    "zh": "他搬到村里，以躲避城市生活的喧嚣忙碌。",
+    "other": [
+      {
+        "for": [
+          "熙熙攘攘，喧闹"
+        ],
+        "en": "She left the hustle and bustle of the city.",
+        "zh": "她离开了喧闹的城市。",
+        "none": "直观短语"
+      }
+    ]
   },
   "hustle culture": {
     "en": "Many young workers are pushing back against hustle culture.",
@@ -26666,7 +26759,17 @@
   },
   "nuclear family": {
     "en": "The nuclear family has become common in modern cities.",
-    "zh": "核心家庭在现代城市中已很普遍。"
+    "zh": "核心家庭在现代城市中已很普遍。",
+    "other": [
+      {
+        "for": [
+          "核心家庭（只有父母和孩子）"
+        ],
+        "en": "The nuclear family is common in cities.",
+        "zh": "核心家庭在城市里很普遍。",
+        "none": "直观短语"
+      }
+    ]
   },
   "null hypothesis": {
     "en": "The results were strong enough to reject the null hypothesis.",
@@ -27307,7 +27410,17 @@
   },
   "on the grounds that": {
     "en": "They rejected the plan on the grounds that it cost too much.",
-    "zh": "他们以花费过高为由否决了这项计划。"
+    "zh": "他们以花费过高为由否决了这项计划。",
+    "other": [
+      {
+        "for": [
+          "理由是，因为"
+        ],
+        "en": "He refused on the grounds that it was unsafe.",
+        "zh": "他拒绝了，理由是不安全。",
+        "none": "直观短语"
+      }
+    ]
   },
   "on the horizon": {
     "en": "Big changes are on the horizon for the car industry.",
@@ -30782,7 +30895,17 @@
   },
   "public opinion": {
     "en": "Public opinion has shifted sharply against the proposed tax.",
-    "zh": "民意已急剧转向反对拟议中的税项。"
+    "zh": "民意已急剧转向反对拟议中的税项。",
+    "other": [
+      {
+        "for": [
+          "公众舆论"
+        ],
+        "en": "Public opinion turned against the plan.",
+        "zh": "公众舆论转而反对这项计划。",
+        "none": "直观短语"
+      }
+    ]
   },
   "public outcry": {
     "en": "The plan to close the library sparked a public outcry.",
@@ -32667,7 +32790,17 @@
   },
   "reliable source": {
     "en": "I heard from a reliable source that the store is closing.",
-    "zh": "我从可靠来源得知，那家店要关门了。"
+    "zh": "我从可靠来源得知，那家店要关门了。",
+    "other": [
+      {
+        "for": [
+          "可靠的来源"
+        ],
+        "en": "A government website is a reliable source.",
+        "zh": "政府网站是可靠的来源。",
+        "none": "直观短语"
+      }
+    ]
   },
   "relieve ... of": {
     "en": "The new system will relieve teachers of much paperwork.",
@@ -32781,7 +32914,17 @@
   },
   "remote work": {
     "en": "Many employees now prefer remote work to commuting every day.",
-    "zh": "如今许多员工宁愿远程办公，也不想每天通勤。"
+    "zh": "如今许多员工宁愿远程办公，也不想每天通勤。",
+    "other": [
+      {
+        "for": [
+          "远程工作"
+        ],
+        "en": "Remote work cuts travel time.",
+        "zh": "远程工作减少了路上的时间。",
+        "none": "直观短语"
+      }
+    ]
   },
   "removal van": {
     "en": "The removal van arrived early to collect our furniture.",
@@ -33714,6 +33857,14 @@
         ],
         "k": "use",
         "m": "常与 trace/identify/address 搭配"
+      },
+      {
+        "for": [
+          "根本原因，根源"
+        ],
+        "en": "Poverty is the root cause of many crimes.",
+        "zh": "贫困是许多犯罪的根本原因。",
+        "none": "直观短语"
       }
     ]
   },
@@ -35005,7 +35156,7 @@
     "other": [
       {
         "for": [
-          "会话缓存文件（关闭浏览器就删除）"
+          "会话型小文件（关闭浏览器就删除）"
         ],
         "en": "A session cookie is gone when you close the browser.",
         "zh": "关闭浏览器，这种小文件就没了。",
@@ -35833,7 +35984,17 @@
   },
   "single-use plastic": {
     "en": "The city has banned single-use plastic in restaurants.",
-    "zh": "该市已禁止餐厅使用一次性塑料。"
+    "zh": "该市已禁止餐厅使用一次性塑料。",
+    "other": [
+      {
+        "for": [
+          "一次性塑料制品"
+        ],
+        "en": "The city banned single-use plastic.",
+        "zh": "这座城市禁用了一次性塑料制品。",
+        "none": "直观短语"
+      }
+    ]
   },
   "single-use plastics": {
     "en": "The city plans to ban single-use plastics by next year.",
@@ -38653,7 +38814,18 @@
   },
   "take into account": {
     "en": "Please take into account the cost of shipping.",
-    "zh": "请把运费考虑在内。"
+    "zh": "请把运费考虑在内。",
+    "other": [
+      {
+        "for": [
+          "考虑到"
+        ],
+        "en": "We must take cost into account.",
+        "zh": "我们必须考虑到成本。",
+        "form": "take cost into account",
+        "none": "直观短语"
+      }
+    ]
   },
   "take issue with": {
     "en": "Several experts take issue with the findings of the report.",
@@ -40503,7 +40675,17 @@
   },
   "top priority": {
     "en": "Passenger safety is our top priority on every flight.",
-    "zh": "每次航班中，乘客安全都是我们的首要任务。"
+    "zh": "每次航班中，乘客安全都是我们的首要任务。",
+    "other": [
+      {
+        "for": [
+          "首要任务，最优先的事"
+        ],
+        "en": "Clean water should be the top priority.",
+        "zh": "清洁用水应当是首要任务。",
+        "none": "直观短语"
+      }
+    ]
   },
   "topic cluster": {
     "en": "Each topic cluster links several articles to one central page.",
@@ -44008,7 +44190,17 @@
   },
   "profit sharing": {
     "en": "Our profit sharing program pays out after audited results.",
-    "zh": "公司的分红计划在业绩审计后发放。"
+    "zh": "公司的分红计划在业绩审计后发放。",
+    "other": [
+      {
+        "for": [
+          "利润分享（把部分利润发给员工）"
+        ],
+        "en": "Profit sharing makes workers care about sales.",
+        "zh": "利润分享让员工关心销售。",
+        "none": "直观短语"
+      }
+    ]
   },
   "paid time off": {
     "en": "Employees accrue paid time off from their very first month.",
@@ -44688,7 +44880,17 @@
   },
   "raw material": {
     "en": "Rising raw material prices forced the vendor to requote.",
-    "zh": "原材料涨价迫使供货方重新报价。"
+    "zh": "原材料涨价迫使供货方重新报价。",
+    "other": [
+      {
+        "for": [
+          "（工业）原材料"
+        ],
+        "en": "Iron ore is a raw material for steel.",
+        "zh": "铁矿石是炼钢的原材料。",
+        "none": "直观短语"
+      }
+    ]
   },
   "corrective action": {
     "en": "Please submit a corrective action plan within three working days.",
@@ -53139,7 +53341,17 @@
   },
   "tertiary education": {
     "en": "More young people now have access to tertiary education.",
-    "zh": "如今有更多年轻人能够接受高等教育。"
+    "zh": "如今有更多年轻人能够接受高等教育。",
+    "other": [
+      {
+        "for": [
+          "（中学之后的）高等教育"
+        ],
+        "en": "More girls now go on to tertiary education.",
+        "zh": "现在有更多女孩继续接受高等教育。",
+        "none": "直观短语"
+      }
+    ]
   },
   "test on": {
     "en": "We will have a test on English grammar this Friday.",
@@ -54210,7 +54422,17 @@
   },
   "security camera": {
     "en": "The security camera recorded a man entering the building at midnight.",
-    "zh": "监视摄影机拍到一名男子在午夜进入大楼。"
+    "zh": "监视摄影机拍到一名男子在午夜进入大楼。",
+    "other": [
+      {
+        "for": [
+          "监控摄像头"
+        ],
+        "en": "There is a security camera at every door.",
+        "zh": "每扇门都有监控摄像头。",
+        "none": "直观短语"
+      }
+    ]
   },
   "security check": {
     "en": "All passengers must go through a security check before boarding.",
@@ -55544,7 +55766,17 @@
   },
   "nursing home": {
     "en": "Her grandmother moved into a nursing home near the park last year.",
-    "zh": "她奶奶去年搬进了公园附近的一家养老院。"
+    "zh": "她奶奶去年搬进了公园附近的一家养老院。",
+    "other": [
+      {
+        "for": [
+          "养老院"
+        ],
+        "en": "His grandmother lives in a nursing home.",
+        "zh": "他祖母住在养老院。",
+        "none": "直观短语"
+      }
+    ]
   },
   "nutrition supplement": {
     "en": "The doctor suggested a nutrition supplement to help him regain strength.",
@@ -58498,7 +58730,17 @@
   },
   "urban area": {
     "en": "More than half of the factory workers live in an urban area.",
-    "zh": "超过一半的工厂工人住在城市地区。"
+    "zh": "超过一半的工厂工人住在城市地区。",
+    "other": [
+      {
+        "for": [
+          "城区"
+        ],
+        "en": "Most jobs are in the urban area.",
+        "zh": "大多数工作在城区。",
+        "none": "直观短语"
+      }
+    ]
   },
   "urban areas": {
     "en": "House prices are usually much higher in urban areas.",
@@ -60789,7 +61031,17 @@
   },
   "gap year": {
     "en": "She took a gap year to travel before starting university.",
-    "zh": "上大学前，她过了一个间隔年去旅行。"
+    "zh": "上大学前，她过了一个间隔年去旅行。",
+    "other": [
+      {
+        "for": [
+          "间隔年（上大学前休学一年）"
+        ],
+        "en": "He worked on a farm in his gap year.",
+        "zh": "他在间隔年里去农场干活。",
+        "none": "直观短语"
+      }
+    ]
   },
   "garden lounge": {
     "en": "Guests can enjoy afternoon tea in the hotel's garden lounge.",
@@ -65092,7 +65344,17 @@
   },
   "distance learning": {
     "en": "Distance learning allows working adults to study from home.",
-    "zh": "远程教育让在职成年人可以在家学习。"
+    "zh": "远程教育让在职成年人可以在家学习。",
+    "other": [
+      {
+        "for": [
+          "远程学习"
+        ],
+        "en": "Distance learning suits people with jobs.",
+        "zh": "远程学习适合有工作的人。",
+        "none": "直观短语"
+      }
+    ]
   },
   "distant deadline": {
     "en": "With such a distant deadline, nobody felt any pressure yet.",
@@ -66062,7 +66324,17 @@
   },
   "single-sex school": {
     "en": "My sister attended a single-sex school for six years.",
-    "zh": "我姐姐在一所女校读了六年书。"
+    "zh": "我姐姐在一所女校读了六年书。",
+    "other": [
+      {
+        "for": [
+          "单性别学校（男校或女校）"
+        ],
+        "en": "She went to a single-sex school until she was sixteen.",
+        "zh": "她十六岁以前一直上女校。",
+        "none": "直观短语"
+      }
+    ]
   },
   "single-storey house": {
     "en": "My grandparents live in a single-storey house near the lake.",
@@ -67003,7 +67275,17 @@
   },
   "work from home": {
     "en": "Many employees now work from home two days a week.",
-    "zh": "现在许多员工每周有两天居家办公。"
+    "zh": "现在许多员工每周有两天居家办公。",
+    "other": [
+      {
+        "for": [
+          "在家工作"
+        ],
+        "en": "More people work from home on Fridays.",
+        "zh": "周五在家工作的人更多。",
+        "none": "直观短语"
+      }
+    ]
   },
   "work hard": {
     "en": "If you work hard, you will pass the final exam.",
@@ -67181,7 +67463,17 @@
   },
   "rote learning": {
     "en": "Many teachers believe rote learning does little to develop critical thinking.",
-    "zh": "许多老师认为，机械学习对培养批判性思维帮助不大。"
+    "zh": "许多老师认为，机械学习对培养批判性思维帮助不大。",
+    "other": [
+      {
+        "for": [
+          "死记硬背"
+        ],
+        "en": "Rote learning does not teach children to think.",
+        "zh": "死记硬背教不会孩子思考。",
+        "none": "直观短语"
+      }
+    ]
   },
   "round down": {
     "en": "The cashier agreed to round down the bill to fifty dollars.",
@@ -71888,7 +72180,17 @@
   },
   "public health": {
     "en": "Clean drinking water is essential for protecting public health.",
-    "zh": "清洁的饮用水对保护公共健康至关重要。"
+    "zh": "清洁的饮用水对保护公共健康至关重要。",
+    "other": [
+      {
+        "for": [
+          "公共卫生，公众健康"
+        ],
+        "en": "Smoking is a public health problem.",
+        "zh": "吸烟是一个公共卫生问题。",
+        "none": "直观短语"
+      }
+    ]
   },
   "public holiday": {
     "en": "Most shops are closed because today is a public holiday.",
@@ -72672,7 +72974,17 @@
   },
   "social isolation": {
     "en": "Working from home for years can lead to social isolation.",
-    "zh": "多年居家办公可能导致与他人隔绝、缺乏交流。"
+    "zh": "多年居家办公可能导致与他人隔绝、缺乏交流。",
+    "other": [
+      {
+        "for": [
+          "社会孤立，与人隔绝"
+        ],
+        "en": "Working from home can cause social isolation.",
+        "zh": "在家工作可能使人与社会隔绝。",
+        "none": "直观短语"
+      }
+    ]
   },
   "social issues": {
     "en": "The documentary focuses on social issues such as poverty and homelessness.",
@@ -73658,11 +73970,12 @@
     "other": [
       {
         "for": [
-          "厄尔尼诺（太平洋海水异常变暖，也写作 El Niño）"
+          "厄尔尼诺（太平洋海水异常变暖）"
         ],
         "en": "El Nino can bring drought to Australia.",
         "zh": "厄尔尼诺会给澳大利亚带来干旱。",
-        "none": "直观短语"
+        "k": "spell",
+        "m": "原文是西班牙语，n 上有波浪线"
       }
     ]
   },
@@ -73948,7 +74261,17 @@
   },
   "sense of community": {
     "en": "Local festivals help to build a strong sense of community.",
-    "zh": "地方节庆活动有助于培养强烈的社区意识。"
+    "zh": "地方节庆活动有助于培养强烈的社区意识。",
+    "other": [
+      {
+        "for": [
+          "社区归属感"
+        ],
+        "en": "Street parties build a sense of community.",
+        "zh": "街坊聚会能增强社区归属感。",
+        "none": "直观短语"
+      }
+    ]
   },
   "sense of humour": {
     "en": "Our new teacher has a wonderful sense of humour.",
@@ -105817,7 +106140,17 @@
   },
   "freedom of the press": {
     "en": "Freedom of the press is important in a democratic society.",
-    "zh": "新闻自由在民主社会中非常重要。"
+    "zh": "新闻自由在民主社会中非常重要。",
+    "other": [
+      {
+        "for": [
+          "新闻自由"
+        ],
+        "en": "The law protects freedom of the press.",
+        "zh": "法律保护新闻自由。",
+        "none": "直观短语"
+      }
+    ]
   },
   "private affair": {
     "en": "She considers her health a private affair and rarely discusses it.",
@@ -109165,7 +109498,18 @@
   },
   "cheap labour": {
     "en": "Some companies move their factories abroad in search of cheap labour.",
-    "zh": "一些公司为了寻找廉价劳动力而把工厂迁到国外。"
+    "zh": "一些公司为了寻找廉价劳动力而把工厂迁到国外。",
+    "other": [
+      {
+        "for": [
+          "廉价劳动力"
+        ],
+        "en": "Firms move abroad to find cheap labour.",
+        "zh": "公司为寻找廉价劳动力迁往国外。",
+        "k": "spell",
+        "m": "美式写作 labor"
+      }
+    ]
   },
   "40 kg": {
     "en": "Each passenger may check in up to 40 kg of luggage.",
@@ -112321,7 +112665,17 @@
   },
   "capital punishment": {
     "en": "Many countries have abolished capital punishment over the past century.",
-    "zh": "在过去的一个世纪里，许多国家废除了死刑。"
+    "zh": "在过去的一个世纪里，许多国家废除了死刑。",
+    "other": [
+      {
+        "for": [
+          "死刑"
+        ],
+        "en": "Many countries have ended capital punishment.",
+        "zh": "许多国家废除了死刑。",
+        "none": "直观短语"
+      }
+    ]
   },
   "high street": {
     "en": "There is a small bookshop on the high street.",
@@ -119970,7 +120324,17 @@
   },
   "extracurricular activity": {
     "en": "Joining the chess club is a popular extracurricular activity at our school.",
-    "zh": "加入国际象棋社是我们学校很受欢迎的课外活动。"
+    "zh": "加入国际象棋社是我们学校很受欢迎的课外活动。",
+    "other": [
+      {
+        "for": [
+          "课外活动"
+        ],
+        "en": "Each pupil joins one extracurricular activity.",
+        "zh": "每个学生参加一项课外活动。",
+        "none": "直观短语"
+      }
+    ]
   },
   "molecule content": {
     "en": "Scientists measured the water molecule content of the soil sample.",
@@ -120989,7 +121353,17 @@
   },
   "local authority": {
     "en": "The local authority is responsible for repairing these roads.",
-    "zh": "地方当局负责维修这些道路。"
+    "zh": "地方当局负责维修这些道路。",
+    "other": [
+      {
+        "for": [
+          "地方当局"
+        ],
+        "en": "The local authority runs the library.",
+        "zh": "这座图书馆由地方当局管理。",
+        "none": "直观短语"
+      }
+    ]
   },
   "Third World": {
     "en": "The report discussed economic growth in the Third World.",
@@ -121415,7 +121789,18 @@
   },
   "pay rise": {
     "en": "After a year of hard work, Dad finally got a pay rise.",
-    "zh": "辛苦工作一年后，爸爸终于涨工资了。"
+    "zh": "辛苦工作一年后，爸爸终于涨工资了。",
+    "other": [
+      {
+        "for": [
+          "加薪"
+        ],
+        "en": "She asked for a pay rise.",
+        "zh": "她要求加薪。",
+        "k": "use",
+        "m": "美式说 pay raise"
+      }
+    ]
   },
   "name... after": {
     "en": "They named their baby girl after her great-grandmother.",
@@ -127604,7 +127989,17 @@
   },
   "the vast majority of": {
     "en": "The vast majority of students live on campus.",
-    "zh": "绝大多数学生住校。"
+    "zh": "绝大多数学生住校。",
+    "other": [
+      {
+        "for": [
+          "绝大多数"
+        ],
+        "en": "The vast majority of homes have a television.",
+        "zh": "绝大多数家庭都有电视。",
+        "none": "直观短语"
+      }
+    ]
   },
   "the arrival of": {
     "en": "Everyone is waiting for the arrival of spring.",
@@ -134879,7 +135274,17 @@
   },
   "job satisfaction": {
     "en": "Good teams have high job satisfaction.",
-    "zh": "好团队的工作满意度高。"
+    "zh": "好团队的工作满意度高。",
+    "other": [
+      {
+        "for": [
+          "工作满意度"
+        ],
+        "en": "Job satisfaction matters more than money to some people.",
+        "zh": "对有些人来说，工作满意度比钱更重要。",
+        "none": "直观短语"
+      }
+    ]
   },
   "communication barrier": {
     "en": "Language can be a communication barrier.",
@@ -134969,6 +135374,10 @@
     "en": "Computer-aided design shows the car in 3D.",
     "zh": "计算机辅助设计能立体地展示汽车。"
   },
+  "computer-aided manufacture": {
+    "en": "Computer-aided manufacture cuts waste in the factory.",
+    "zh": "计算机辅助制造减少了工厂里的浪费。"
+  },
   "capacity utilisation": {
     "en": "Capacity utilisation fell to 60%.",
     "zh": "产能利用率降到了 60%。"
@@ -135032,6 +135441,10 @@
   "current liability": {
     "en": "An overdraft is a current liability.",
     "zh": "透支是流动负债。"
+  },
+  "non-current liability": {
+    "en": "A ten-year loan is a non-current liability.",
+    "zh": "十年期贷款是非流动负债。"
   },
   "trade receivables": {
     "en": "Trade receivables are what customers owe us.",
@@ -135171,7 +135584,15 @@
   },
   "IP address": {
     "en": "Your IP address may change every day.",
-    "zh": "你的网络地址可能每天都变。"
+    "zh": "你的网际协议地址可能每天都变。"
+  },
+  "static IP address": {
+    "en": "The server has a static IP address.",
+    "zh": "这台服务器用的是静态网际协议地址。"
+  },
+  "dynamic IP address": {
+    "en": "A dynamic IP address can change each time you connect.",
+    "zh": "动态网际协议地址每次连接都可能改变。"
   },
   "client-server model": {
     "en": "In a client-server model, the files are on the server.",
@@ -135196,6 +135617,18 @@
   "program counter": {
     "en": "The program counter holds the address of the next instruction.",
     "zh": "程序计数器存放下一条指令的地址。"
+  },
+  "memory address register": {
+    "en": "The memory address register holds the address to read next.",
+    "zh": "存储器地址寄存器存放下一个要读取的地址。"
+  },
+  "memory data register": {
+    "en": "The memory data register holds the data just read from memory.",
+    "zh": "存储器数据寄存器存放刚从内存读出的数据。"
+  },
+  "current instruction register": {
+    "en": "The current instruction register holds the instruction being run.",
+    "zh": "当前指令寄存器存放正在执行的指令。"
   },
   "address bus": {
     "en": "The address bus only goes one way.",
@@ -135385,6 +135818,10 @@
     "en": "The denial of service attack closed the site for hours.",
     "zh": "拒绝服务攻击使网站关闭了几个小时。"
   },
+  "distributed denial of service attack": {
+    "en": "A distributed denial of service attack uses many computers at once.",
+    "zh": "分布式拒绝服务攻击同时动用许多台计算机。"
+  },
   "Trojan horse": {
     "en": "The free game was a Trojan horse.",
     "zh": "那款免费游戏其实是特洛伊木马。"
@@ -135485,6 +135922,10 @@
     "en": "Choose test data that will find mistakes.",
     "zh": "选择能找出错误的测试数据。"
   },
+  "extreme data": {
+    "en": "If marks go from 0 to 100, then 100 is extreme data.",
+    "zh": "如果分数从 0 到 100，那么 100 就是极限数据。"
+  },
   "normal data": {
     "en": "The program should accept normal data.",
     "zh": "程序应当接受正常数据。"
@@ -135516,6 +135957,14 @@
   "condition-controlled loop": {
     "en": "A condition-controlled loop stops when the answer is right.",
     "zh": "答案正确时，条件循环就停止。"
+  },
+  "pre-condition loop": {
+    "en": "A pre-condition loop may not run at all.",
+    "zh": "先判断的循环可能一次也不执行。"
+  },
+  "post-condition loop": {
+    "en": "A post-condition loop always runs at least once.",
+    "zh": "后判断的循环至少执行一次。"
   },
   "infinite loop": {
     "en": "The program is stuck in an infinite loop.",
@@ -135717,6 +136166,14 @@
     "en": "An oxbow lake forms when the river cuts off a bend.",
     "zh": "河流截断弯道时会形成牛轭湖。"
   },
+  "concordant coastline": {
+    "en": "A concordant coastline has few bays.",
+    "zh": "整合海岸线上海湾很少。"
+  },
+  "discordant coastline": {
+    "en": "A discordant coastline has many bays and headlands.",
+    "zh": "不整合海岸线上有许多海湾和岬角。"
+  },
   "constructive wave": {
     "en": "A constructive wave builds up the beach.",
     "zh": "建设性波浪使海滩变大。"
@@ -135855,8 +136312,8 @@
     "zh": "转换边界上没有火山。"
   },
   "subduction zone": {
-    "en": "The plate melts in the subduction zone.",
-    "zh": "板块在俯冲带熔化。"
+    "en": "One plate sinks under another in a subduction zone.",
+    "zh": "在俯冲带，一个板块沉到另一个板块下面。"
   },
   "ocean trench": {
     "en": "The ocean trench is 11 kilometres deep.",
@@ -135899,6 +136356,10 @@
   "metamorphic rock": {
     "en": "Marble is a metamorphic rock.",
     "zh": "大理岩是一种变质岩。"
+  },
+  "debris flow": {
+    "en": "The debris flow carried rocks and trees down the valley.",
+    "zh": "泥石流裹着石头和树木冲下山谷。"
   },
   "mass movement": {
     "en": "Steep wet slopes often have mass movement.",
@@ -135971,7 +136432,7 @@
   },
   "green belt": {
     "en": "You cannot build on the green belt.",
-    "zh": "绿化带上不能盖房子。"
+    "zh": "绿带上不能盖房子。"
   },
   "central business district": {
     "en": "Office rents are high in the central business district.",
@@ -136076,5 +136537,422 @@
   "energy mix": {
     "en": "Solar is a growing part of the energy mix.",
     "zh": "太阳能在能源结构中的比重在上升。"
+  },
+  "mixed-ability class": {
+    "en": "In a mixed-ability class, strong pupils help weak ones.",
+    "zh": "在混合能力班里，强的学生帮助弱的学生。"
+  },
+  "acquire knowledge": {
+    "en": "We acquire knowledge through reading.",
+    "zh": "我们通过阅读获取知识。"
+  },
+  "instil discipline": {
+    "en": "Uniforms help to instil discipline.",
+    "zh": "校服有助于培养纪律性。"
+  },
+  "strict discipline": {
+    "en": "Not every child does well under strict discipline.",
+    "zh": "不是每个孩子都适合严格的纪律。"
+  },
+  "technological advance": {
+    "en": "Each technological advance creates new jobs.",
+    "zh": "每一次技术进步都会创造新工作。"
+  },
+  "instant messaging": {
+    "en": "Instant messaging has replaced many phone calls.",
+    "zh": "即时通信取代了许多电话。"
+  },
+  "labour-saving device": {
+    "en": "The washing machine is a labour-saving device.",
+    "zh": "洗衣机是一种省力的设备。"
+  },
+  "replace human workers": {
+    "en": "Robots will replace human workers in some factories.",
+    "zh": "机器人会在一些工厂取代人工。"
+  },
+  "space exploration": {
+    "en": "Space exploration costs billions of dollars.",
+    "zh": "太空探索要花费数十亿美元。"
+  },
+  "scientific breakthrough": {
+    "en": "The vaccine was a scientific breakthrough.",
+    "zh": "这种疫苗是一项科学突破。"
+  },
+  "access to information": {
+    "en": "The internet gives us quick access to information.",
+    "zh": "互联网让我们能快速获取信息。"
+  },
+  "childhood obesity": {
+    "en": "Sugary drinks are one cause of childhood obesity.",
+    "zh": "含糖饮料是儿童肥胖的原因之一。"
+  },
+  "preventive medicine": {
+    "en": "Preventive medicine is cheaper than treatment.",
+    "zh": "预防医学比治疗便宜。"
+  },
+  "medical treatment": {
+    "en": "Some people cannot afford medical treatment.",
+    "zh": "有些人负担不起治疗费用。"
+  },
+  "sugar tax": {
+    "en": "A sugar tax makes fizzy drinks dearer.",
+    "zh": "糖税使汽水变贵。"
+  },
+  "raise awareness of": {
+    "en": "The campaign will raise awareness of heart disease.",
+    "zh": "这项活动将提高人们对心脏病的认识。"
+  },
+  "alternative medicine": {
+    "en": "Many patients try alternative medicine.",
+    "zh": "许多病人尝试替代疗法。"
+  },
+  "exhaust fumes": {
+    "en": "Exhaust fumes make city air dirty.",
+    "zh": "汽车尾气使城市空气变脏。"
+  },
+  "renewable energy source": {
+    "en": "The sun is a renewable energy source.",
+    "zh": "太阳是一种可再生能源。"
+  },
+  "throwaway society": {
+    "en": "In a throwaway society, few people repair things.",
+    "zh": "在用完即扔的社会里，很少有人修东西。"
+  },
+  "take effective measures": {
+    "en": "Governments must take effective measures now.",
+    "zh": "政府现在必须采取有效措施。"
+  },
+  "future generations": {
+    "en": "We should protect the forests for future generations.",
+    "zh": "我们应当为子孙后代保护森林。"
+  },
+  "public spending": {
+    "en": "Public spending on parks has fallen.",
+    "zh": "公园方面的公共开支减少了。"
+  },
+  "taxpayers' money": {
+    "en": "Taxpayers' money should not pay for fireworks.",
+    "zh": "不该用纳税人的钱放烟花。"
+  },
+  "public services": {
+    "en": "Taxes pay for public services.",
+    "zh": "公共服务靠税收支撑。"
+  },
+  "government funding": {
+    "en": "Small theatres need government funding.",
+    "zh": "小剧院需要政府资助。"
+  },
+  "impose a ban on": {
+    "en": "The city may impose a ban on old cars.",
+    "zh": "这座城市可能会禁止旧车上路。"
+  },
+  "introduce a law": {
+    "en": "They should introduce a law against loud music.",
+    "zh": "他们应当出台法律限制噪音音乐。"
+  },
+  "policy maker": {
+    "en": "Each policy maker should listen to teachers.",
+    "zh": "每位政策制定者都应听听教师的意见。"
+  },
+  "heavy burden": {
+    "en": "Rent is a heavy burden for young families.",
+    "zh": "房租是年轻家庭的沉重负担。"
+  },
+  "financial support": {
+    "en": "Poor students need financial support.",
+    "zh": "贫困学生需要经济支持。"
+  },
+  "single-parent family": {
+    "en": "She was raised in a single-parent family.",
+    "zh": "她在单亲家庭长大。"
+  },
+  "working mother": {
+    "en": "A working mother has little free time.",
+    "zh": "职场妈妈几乎没有空闲时间。"
+  },
+  "ageing society": {
+    "en": "An ageing society needs more nurses.",
+    "zh": "老龄化社会需要更多护士。"
+  },
+  "retirement age": {
+    "en": "Some countries have raised the retirement age.",
+    "zh": "一些国家提高了退休年龄。"
+  },
+  "gender stereotype": {
+    "en": "Pink for girls is a gender stereotype.",
+    "zh": "女孩就该穿粉色是一种性别刻板印象。"
+  },
+  "moral values": {
+    "en": "Children learn moral values at home.",
+    "zh": "孩子在家里学到道德观念。"
+  },
+  "social norm": {
+    "en": "Queuing is a social norm in Britain.",
+    "zh": "排队在英国是一种社会规范。"
+  },
+  "job security": {
+    "en": "Civil servants enjoy good job security.",
+    "zh": "公务员的工作很稳定。"
+  },
+  "flexible working hours": {
+    "en": "Parents like flexible working hours.",
+    "zh": "做父母的喜欢弹性工作时间。"
+  },
+  "career prospects": {
+    "en": "A degree improves your career prospects.",
+    "zh": "学位能改善职业前景。"
+  },
+  "skilled worker": {
+    "en": "A skilled worker can earn a good wage.",
+    "zh": "技术工人能挣到不错的工资。"
+  },
+  "labour shortage": {
+    "en": "The labour shortage pushed up wages.",
+    "zh": "劳动力短缺推高了工资。"
+  },
+  "heavy workload": {
+    "en": "A heavy workload makes nurses leave.",
+    "zh": "繁重的工作量使护士离职。"
+  },
+  "change career": {
+    "en": "Many adults change careers in their forties.",
+    "zh": "许多成年人四十多岁时转行。",
+    "form": "change careers"
+  },
+  "gain experience": {
+    "en": "Summer jobs help students gain experience.",
+    "zh": "暑期工作帮助学生积累经验。"
+  },
+  "petty crime": {
+    "en": "Stealing sweets is a petty crime.",
+    "zh": "偷糖果是轻微犯罪。"
+  },
+  "serious offence": {
+    "en": "Drink-driving is a serious offence.",
+    "zh": "酒后驾车是严重的违法行为。"
+  },
+  "prison sentence": {
+    "en": "He got a two-year prison sentence.",
+    "zh": "他被判了两年徒刑。"
+  },
+  "community service": {
+    "en": "The judge ordered 100 hours of community service.",
+    "zh": "法官判处 100 小时社区服务。"
+  },
+  "obey the law": {
+    "en": "Most people obey the law.",
+    "zh": "大多数人都守法。"
+  },
+  "break the law": {
+    "en": "Drivers who break the law lose points.",
+    "zh": "违法的司机会被扣分。"
+  },
+  "severe punishment": {
+    "en": "Severe punishment does not always work.",
+    "zh": "严厉的惩罚并不总是有效。"
+  },
+  "gun control": {
+    "en": "Gun control divides the country.",
+    "zh": "枪支管制问题使这个国家意见分裂。"
+  },
+  "news coverage": {
+    "en": "News coverage of the war was poor.",
+    "zh": "对那场战争的新闻报道很差。"
+  },
+  "freedom of speech": {
+    "en": "Freedom of speech has its limits.",
+    "zh": "言论自由也有界限。"
+  },
+  "impulse buying": {
+    "en": "Bright signs lead to impulse buying.",
+    "zh": "醒目的招牌会引起冲动消费。"
+  },
+  "celebrity endorsement": {
+    "en": "Celebrity endorsement sells trainers.",
+    "zh": "名人代言能让运动鞋大卖。"
+  },
+  "violent content": {
+    "en": "Young children should not see violent content.",
+    "zh": "幼儿不应看到暴力内容。"
+  },
+  "exert an influence on": {
+    "en": "Films exert an influence on young minds.",
+    "zh": "电影会影响年轻人的思想。"
+  },
+  "invade one's privacy": {
+    "en": "Reporters often invade stars' privacy.",
+    "zh": "记者常常侵犯明星的隐私。",
+    "form": "invade stars' privacy"
+  },
+  "local customs": {
+    "en": "Visitors should respect local customs.",
+    "zh": "游客应当尊重当地风俗。"
+  },
+  "traditional craft": {
+    "en": "Few young people learn this traditional craft.",
+    "zh": "很少有年轻人学这门传统手工艺。"
+  },
+  "endangered language": {
+    "en": "Only ten people speak this endangered language.",
+    "zh": "只有十个人会说这种濒危语言。"
+  },
+  "minority language": {
+    "en": "The school teaches a minority language.",
+    "zh": "这所学校教一种少数民族语言。"
+  },
+  "artistic creativity": {
+    "en": "Drawing develops artistic creativity.",
+    "zh": "画画能培养艺术创造力。"
+  },
+  "mass tourism": {
+    "en": "Mass tourism has spoiled the beach.",
+    "zh": "大众旅游破坏了这片海滩。"
+  },
+  "source of income": {
+    "en": "Tourism is their main source of income.",
+    "zh": "旅游业是他们的主要收入来源。"
+  },
+  "first-hand experience": {
+    "en": "Travel gives you first-hand experience.",
+    "zh": "旅行给你亲身经历。"
+  },
+  "national pride": {
+    "en": "The Olympic Games build national pride.",
+    "zh": "奥运会能增强民族自豪感。"
+  },
+  "preserve traditions": {
+    "en": "Festivals help to preserve traditions.",
+    "zh": "节日有助于保留传统。"
+  },
+  "rapid urbanisation": {
+    "en": "Rapid urbanisation has led to crowded housing.",
+    "zh": "快速城市化导致住房拥挤。"
+  },
+  "housing shortage": {
+    "en": "The housing shortage pushes prices up.",
+    "zh": "住房短缺推高了房价。"
+  },
+  "high-rise building": {
+    "en": "They live in a high-rise building.",
+    "zh": "他们住在一栋高层建筑里。"
+  },
+  "green space": {
+    "en": "Children need green space to play in.",
+    "zh": "孩子需要有绿地玩耍。"
+  },
+  "private car": {
+    "en": "A private car sits unused most of the day.",
+    "zh": "私家车一天里大部分时间都闲着。"
+  },
+  "congestion charge": {
+    "en": "The congestion charge cut traffic in London.",
+    "zh": "拥堵费减少了伦敦的车流量。"
+  },
+  "cycle lane": {
+    "en": "The new cycle lane is safe for children.",
+    "zh": "新的自行车道对孩子很安全。"
+  },
+  "road safety": {
+    "en": "Schools should teach road safety.",
+    "zh": "学校应当教道路安全。"
+  },
+  "developed country": {
+    "en": "A developed country should help poorer ones.",
+    "zh": "发达国家应当帮助较穷的国家。"
+  },
+  "foreign aid": {
+    "en": "Foreign aid paid for the new hospital.",
+    "zh": "新医院是用对外援助款建的。"
+  },
+  "international cooperation": {
+    "en": "Climate change calls for international cooperation.",
+    "zh": "气候变化需要国际合作。"
+  },
+  "economic downturn": {
+    "en": "Many shops closed in the economic downturn.",
+    "zh": "经济下滑时，许多商店关门了。"
+  },
+  "local business": {
+    "en": "A local business often knows its customers by name.",
+    "zh": "本地商家往往叫得出顾客的名字。"
+  },
+  "global village": {
+    "en": "The internet has made the world a global village.",
+    "zh": "互联网把世界变成了地球村。"
+  },
+  "alleviate poverty": {
+    "en": "Small loans can alleviate poverty.",
+    "zh": "小额贷款能减轻贫困。"
+  },
+  "controversial issue": {
+    "en": "Animal testing is a controversial issue.",
+    "zh": "动物实验是个有争议的问题。"
+  },
+  "from my perspective": {
+    "en": "From my perspective, exams are still useful.",
+    "zh": "在我看来，考试仍然有用。"
+  },
+  "it is argued that": {
+    "en": "It is argued that homework is a waste of time.",
+    "zh": "有人认为作业是浪费时间。"
+  },
+  "a growing number of": {
+    "en": "A growing number of people live alone.",
+    "zh": "越来越多的人独自生活。"
+  },
+  "play a vital role in": {
+    "en": "Parents play a vital role in education.",
+    "zh": "父母在教育中起重要作用。"
+  },
+  "have a detrimental effect on": {
+    "en": "Smoking has a detrimental effect on health.",
+    "zh": "吸烟对健康有害。",
+    "form": "has a detrimental effect on"
+  },
+  "have a positive impact on": {
+    "en": "Music can have a positive impact on children.",
+    "zh": "音乐能对孩子产生积极影响。"
+  },
+  "tackle the problem": {
+    "en": "Higher fines may tackle the problem.",
+    "zh": "提高罚款或许能解决这个问题。"
+  },
+  "long-term solution": {
+    "en": "Education is a long-term solution.",
+    "zh": "教育是长远的解决办法。"
+  },
+  "outweigh the disadvantages": {
+    "en": "The advantages outweigh the disadvantages.",
+    "zh": "好处大于坏处。"
+  },
+  "increase dramatically": {
+    "en": "Car sales increased dramatically in 2010.",
+    "zh": "2010 年汽车销量大幅增加。",
+    "form": "increased dramatically"
+  },
+  "rise steadily": {
+    "en": "The number of visitors rose steadily.",
+    "zh": "游客人数稳步上升。",
+    "form": "rose steadily"
+  },
+  "decline sharply": {
+    "en": "Newspaper sales declined sharply.",
+    "zh": "报纸销量急剧下降。",
+    "form": "declined sharply"
+  },
+  "fall slightly": {
+    "en": "The price of milk fell slightly in May.",
+    "zh": "五月牛奶价格略微下降。",
+    "form": "fell slightly"
+  },
+  "remain stable": {
+    "en": "The birth rate remained stable for years.",
+    "zh": "出生率多年保持稳定。",
+    "form": "remained stable"
+  },
+  "reach a peak": {
+    "en": "Sales reached a peak in December.",
+    "zh": "销量在十二月达到顶峰。",
+    "form": "reached a peak"
   }
 }

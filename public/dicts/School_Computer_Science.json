@@ -218,7 +218,7 @@
   {
     "name": "compression",
     "trans": [
-      "n. 压缩"
+      "n. （数据）压缩"
     ],
     "usphone": "kəmˈpreʃən",
     "ukphone": "kəmˈpreʃən"
@@ -562,7 +562,7 @@
   {
     "name": "router",
     "trans": [
-      "n. 路由器"
+      "n. 路由器（连接不同网络的设备）"
     ],
     "usphone": "ˈruːtər",
     "ukphone": "ˈruːtə"
@@ -598,6 +598,22 @@
     ],
     "usphone": "ˌaɪˈpiː əˈdres",
     "ukphone": "ˌaɪˈpiː əˈdres"
+  },
+  {
+    "name": "static IP address",
+    "trans": [
+      "静态网际协议地址（固定不变）"
+    ],
+    "usphone": "ˈstætɪk ˌaɪˈpiː əˈdres",
+    "ukphone": "ˈstætɪk ˌaɪˈpiː əˈdres"
+  },
+  {
+    "name": "dynamic IP address",
+    "trans": [
+      "动态网际协议地址（会重新分配）"
+    ],
+    "usphone": "daɪˈnæmɪk ˌaɪˈpiː əˈdres",
+    "ukphone": "daɪˈnæmɪk ˌaɪˈpiː əˈdres"
   },
   {
     "name": "protocol",
@@ -696,6 +712,30 @@
     "ukphone": "ˈprəʊɡræm ˈkaʊntə"
   },
   {
+    "name": "memory address register",
+    "trans": [
+      "存储器地址寄存器（缩写 MAR）"
+    ],
+    "usphone": "ˈmeməri əˈdres ˈredʒɪstər",
+    "ukphone": "ˈmeməri əˈdres ˈredʒɪstə"
+  },
+  {
+    "name": "memory data register",
+    "trans": [
+      "存储器数据寄存器（缩写 MDR）"
+    ],
+    "usphone": "ˈmeməri ˈdeɪtə ˈredʒɪstər",
+    "ukphone": "ˈmeməri ˈdeɪtə ˈredʒɪstə"
+  },
+  {
+    "name": "current instruction register",
+    "trans": [
+      "当前指令寄存器（缩写 CIR）"
+    ],
+    "usphone": "ˈkɜːrənt ɪnˈstrʌkʃn ˈredʒɪstər",
+    "ukphone": "ˈkʌrənt ɪnˈstrʌkʃn ˈredʒɪstə"
+  },
+  {
     "name": "accumulator",
     "trans": [
       "n. 累加器"
@@ -762,7 +802,7 @@
   {
     "name": "cache",
     "trans": [
-      "n. 高速缓存"
+      "n. （处理器的）高速缓存"
     ],
     "usphone": "kæʃ",
     "ukphone": "kæʃ"
@@ -1100,16 +1140,16 @@
     "trans": [
       "n. 中断（信号）"
     ],
-    "usphone": "ˌɪntəˈrʌpt",
-    "ukphone": "ˌɪntəˈrʌpt"
+    "usphone": "ˈɪntərʌpt",
+    "ukphone": "ˈɪntərʌpt"
   },
   {
     "name": "interrupt service routine",
     "trans": [
       "中断服务程序（缩写 ISR）"
     ],
-    "usphone": "ˌɪntəˈrʌpt ˈsɜːrvɪs ruːˈtiːn",
-    "ukphone": "ˌɪntəˈrʌpt ˈsɜːvɪs ruːˈtiːn"
+    "usphone": "ˈɪntərʌpt ˈsɜːrvɪs ruːˈtiːn",
+    "ukphone": "ˈɪntərʌpt ˈsɜːvɪs ruːˈtiːn"
   },
   {
     "name": "multitasking",
@@ -1336,6 +1376,14 @@
     "ukphone": "ˌeɪtʃtiːtiːˈpiː"
   },
   {
+    "name": "HTTPS",
+    "trans": [
+      "abbr. 安全的超文本传输协议"
+    ],
+    "usphone": "ˌeɪtʃtiːtiːpiːˈes",
+    "ukphone": "ˌeɪtʃtiːtiːpiːˈes"
+  },
+  {
     "name": "web server",
     "trans": [
       "网络服务器"
@@ -1362,7 +1410,7 @@
   {
     "name": "session cookie",
     "trans": [
-      "会话缓存文件（关闭浏览器就删除）"
+      "会话型小文件（关闭浏览器就删除）"
     ],
     "usphone": "ˈseʃn ˈkʊki",
     "ukphone": "ˈseʃn ˈkʊki"
@@ -1370,7 +1418,7 @@
   {
     "name": "persistent cookie",
     "trans": [
-      "持久缓存文件（到期才删除）"
+      "持久型小文件（到期才删除）"
     ],
     "usphone": "pərˈsɪstənt ˈkʊki",
     "ukphone": "pəˈsɪstənt ˈkʊki"
@@ -1422,6 +1470,14 @@
     ],
     "usphone": "dɪˈnaɪəl əv ˈsɜːrvɪs əˈtæk",
     "ukphone": "dɪˈnaɪəl əv ˈsɜːvɪs əˈtæk"
+  },
+  {
+    "name": "distributed denial of service attack",
+    "trans": [
+      "分布式拒绝服务攻击（缩写 DDoS）"
+    ],
+    "usphone": "dɪˈstrɪbjuːtɪd dɪˈnaɪəl əv ˈsɜːrvɪs əˈtæk",
+    "ukphone": "dɪˈstrɪbjuːtɪd dɪˈnaɪəl əv ˈsɜːvɪs əˈtæk"
   },
   {
     "name": "hacker",
@@ -1642,7 +1698,7 @@
   {
     "name": "drone",
     "trans": [
-      "n. 无人机"
+      "n. 无人机（遥控飞行器）"
     ],
     "usphone": "droʊn",
     "ukphone": "drəʊn"
@@ -1824,6 +1880,14 @@
     "ukphone": "ɪnˈsɜːʃn ˈsɔːt"
   },
   {
+    "name": "merge sort",
+    "trans": [
+      "归并排序"
+    ],
+    "usphone": "ˈmɜːrdʒ ˈsɔːrt",
+    "ukphone": "ˈmɜːdʒ ˈsɔːt"
+  },
+  {
     "name": "validation",
     "trans": [
       "n. 有效性检查（数据是否合理）"
@@ -1886,6 +1950,14 @@
     ],
     "usphone": "ˈtest ˈdeɪtə",
     "ukphone": "ˈtest ˈdeɪtə"
+  },
+  {
+    "name": "extreme data",
+    "trans": [
+      "极限数据（允许范围的边缘值）"
+    ],
+    "usphone": "ɪkˈstriːm ˈdeɪtə",
+    "ukphone": "ɪkˈstriːm ˈdeɪtə"
   },
   {
     "name": "normal data",
@@ -2136,6 +2208,22 @@
     "ukphone": "kənˈdɪʃnkənˌtrəʊld ˈluːp"
   },
   {
+    "name": "pre-condition loop",
+    "trans": [
+      "先判断的循环（先检查条件再执行）"
+    ],
+    "usphone": "ˌpriːkənˈdɪʃn ˈluːp",
+    "ukphone": "ˌpriːkənˈdɪʃn ˈluːp"
+  },
+  {
+    "name": "post-condition loop",
+    "trans": [
+      "后判断的循环（执行后再检查条件）"
+    ],
+    "usphone": "ˌpoʊstkənˈdɪʃn ˈluːp",
+    "ukphone": "ˌpəʊstkənˈdɪʃn ˈluːp"
+  },
+  {
     "name": "infinite loop",
     "trans": [
       "死循环，无限循环"
@@ -2322,7 +2410,7 @@
   {
     "name": "node",
     "trans": [
-      "n. 节点"
+      "n. （树、链表的）节点"
     ],
     "usphone": "noʊd",
     "ukphone": "nəʊd"

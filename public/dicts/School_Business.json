@@ -570,7 +570,7 @@
   {
     "name": "discrimination",
     "trans": [
-      "n. 歧视"
+      "n. （招聘、工作中的）歧视"
     ],
     "usphone": "dɪˌskrɪmɪˈneɪʃn",
     "ukphone": "dɪˌskrɪmɪˈneɪʃn"
@@ -666,7 +666,7 @@
   {
     "name": "profit sharing",
     "trans": [
-      "利润分享"
+      "利润分享（把部分利润发给员工）"
     ],
     "usphone": "ˈprɑːfɪt ˈʃerɪŋ",
     "ukphone": "ˈprɒfɪt ˈʃeərɪŋ"
@@ -846,6 +846,14 @@
     ],
     "usphone": "ˈsɜːrveɪ",
     "ukphone": "ˈsɜːveɪ"
+  },
+  {
+    "name": "questionnaire",
+    "trans": [
+      "n. （调查）问卷"
+    ],
+    "usphone": "ˌkwestʃəˈner",
+    "ukphone": "ˌkwestʃəˈneə"
   },
   {
     "name": "competitor",
@@ -1198,6 +1206,14 @@
     ],
     "usphone": "kəmˈpjuːtərˌeɪdɪd dɪˈzaɪn",
     "ukphone": "kəmˈpjuːtəˌeɪdɪd dɪˈzaɪn"
+  },
+  {
+    "name": "computer-aided manufacture",
+    "trans": [
+      "计算机辅助制造（缩写 CAM）"
+    ],
+    "usphone": "kəmˈpjuːtərˌeɪdɪd ˌmænjəˈfæktʃər",
+    "ukphone": "kəmˈpjuːtəˌeɪdɪd ˌmænjuˈfæktʃə"
   },
   {
     "name": "capacity",
@@ -1576,6 +1592,14 @@
     "ukphone": "ˈnet ˈprɒfɪt"
   },
   {
+    "name": "profit margin",
+    "trans": [
+      "利润率"
+    ],
+    "usphone": "ˈprɑːfɪt ˈmɑːrdʒɪn",
+    "ukphone": "ˈprɒfɪt ˈmɑːdʒɪn"
+  },
+  {
     "name": "statement of profit or loss",
     "trans": [
       "损益表，利润表"
@@ -1632,6 +1656,14 @@
     "ukphone": "ˈkʌrənt ˌlaɪəˈbɪləti"
   },
   {
+    "name": "non-current liability",
+    "trans": [
+      "非流动负债（一年以后才还）"
+    ],
+    "usphone": "ˌnɑːnˈkɜːrənt ˌlaɪəˈbɪləti",
+    "ukphone": "ˌnɒnˈkʌrənt ˌlaɪəˈbɪləti"
+  },
+  {
     "name": "trade receivables",
     "trans": [
       "应收账款"
@@ -1674,7 +1706,7 @@
   {
     "name": "budget",
     "trans": [
-      "n. 预算"
+      "n. 预算（收支计划）"
     ],
     "usphone": "ˈbʌdʒɪt",
     "ukphone": "ˈbʌdʒɪt"
@@ -1818,7 +1850,7 @@
   {
     "name": "exchange rate",
     "trans": [
-      "汇率"
+      "（两种货币的）汇率"
     ],
     "usphone": "ɪksˈtʃeɪndʒ ˈreɪt",
     "ukphone": "ɪksˈtʃeɪndʒ ˈreɪt"

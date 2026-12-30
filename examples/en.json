@@ -189675,6 +189675,10 @@
     "en": "Browsers use HTTP to ask for pages.",
     "zh": "浏览器用超文本传输协议请求网页。"
   },
+  "HTTPS": {
+    "en": "The bank website uses HTTPS.",
+    "zh": "这家银行的网站使用安全的超文本传输协议。"
+  },
   "blockchain": {
     "en": "Every payment is recorded on the blockchain.",
     "zh": "每笔付款都记录在区块链上。"
@@ -189785,7 +189789,7 @@
   },
   "mudflow": {
     "en": "Heavy rain started a mudflow.",
-    "zh": "大雨引发了泥石流。"
+    "zh": "大雨引发了泥流。"
   },
   "semi-arid": {
     "en": "The semi-arid region gets little rain.",
@@ -189818,5 +189822,17 @@
   "fuelwood": {
     "en": "Women walk miles to collect fuelwood.",
     "zh": "妇女要走好几英里去捡薪柴。"
+  },
+  "overreliance": {
+    "en": "Overreliance on phones weakens our memory.",
+    "zh": "过度依赖手机会削弱我们的记忆力。"
+  },
+  "reoffend": {
+    "en": "Prisoners with jobs are less likely to reoffend.",
+    "zh": "有工作的刑满者不太可能再犯罪。"
+  },
+  "overtourism": {
+    "en": "Overtourism makes life hard for local people.",
+    "zh": "游客过多让当地人生活不便。"
   }
 }

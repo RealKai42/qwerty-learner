@@ -1,0 +1,2242 @@
+[
+  {
+    "name": "compulsory education",
+    "trans": [
+      "义务教育"
+    ],
+    "usphone": "kəmˈpʌlsəri ˌedʒəˈkeɪʃən",
+    "ukphone": "kəmˈpʌlsəri ˌedʒʊˈkeɪʃn"
+  },
+  {
+    "name": "higher education",
+    "trans": [
+      "高等教育"
+    ],
+    "usphone": "ˈhaɪər ˌedʒəˈkeɪʃən",
+    "ukphone": "ˈhaɪə ˌedʒʊˈkeɪʃn"
+  },
+  {
+    "name": "tuition fee",
+    "trans": [
+      "学费"
+    ],
+    "usphone": "tʊˈɪʃən ˈfiː",
+    "ukphone": "tjuˈɪʃn ˈfiː"
+  },
+  {
+    "name": "tertiary education",
+    "trans": [
+      "（中学之后的）高等教育"
+    ],
+    "usphone": "ˈtɜːrʃieri ˌedʒəˈkeɪʃən",
+    "ukphone": "ˈtɜːʃəri ˌedʒʊˈkeɪʃn"
+  },
+  {
+    "name": "vocational training",
+    "trans": [
+      "职业培训"
+    ],
+    "usphone": "voʊˈkeɪʃənl ˈtreɪnɪŋ",
+    "ukphone": "vəʊˈkeɪʃənl ˈtreɪnɪŋ"
+  },
+  {
+    "name": "academic performance",
+    "trans": [
+      "学业成绩"
+    ],
+    "usphone": "ˌækəˈdemɪk pərˈfɔːrməns",
+    "ukphone": "ˌækəˈdemɪk pəˈfɔːməns"
+  },
+  {
+    "name": "well-rounded",
+    "trans": [
+      "adj. 全面发展的"
+    ],
+    "usphone": "ˌwelˈraʊndɪd",
+    "ukphone": "ˌwelˈraʊndɪd"
+  },
+  {
+    "name": "rote learning",
+    "trans": [
+      "死记硬背"
+    ],
+    "usphone": "ˈroʊt ˈlɜːrnɪŋ",
+    "ukphone": "ˈrəʊt ˈlɜːnɪŋ"
+  },
+  {
+    "name": "critical thinking",
+    "trans": [
+      "批判性思维"
+    ],
+    "usphone": "ˈkrɪtɪkl ˈθɪŋkɪŋ",
+    "ukphone": "ˈkrɪtɪkl ˈθɪŋkɪŋ"
+  },
+  {
+    "name": "curriculum",
+    "trans": [
+      "n. （全部）课程"
+    ],
+    "usphone": "kəˈrɪkjələm",
+    "ukphone": "kəˈrɪkjələm"
+  },
+  {
+    "name": "extracurricular activity",
+    "trans": [
+      "课外活动"
+    ],
+    "usphone": "ˌekstrəkəˈrɪkjələr ækˈtɪvəti",
+    "ukphone": "ˌekstrəkəˈrɪkjələ ækˈtɪvəti"
+  },
+  {
+    "name": "distance learning",
+    "trans": [
+      "远程学习"
+    ],
+    "usphone": "ˈdɪstəns ˈlɜːrnɪŋ",
+    "ukphone": "ˈdɪstəns ˈlɜːnɪŋ"
+  },
+  {
+    "name": "face-to-face",
+    "trans": [
+      "adj. 面对面的"
+    ],
+    "usphone": "ˌfeɪstəˈfeɪs",
+    "ukphone": "ˌfeɪstəˈfeɪs"
+  },
+  {
+    "name": "mixed-ability class",
+    "trans": [
+      "混合能力班（不按成绩分班）"
+    ],
+    "usphone": "ˌmɪkstəˈbɪləti ˈklæs",
+    "ukphone": "ˌmɪkstəˈbɪləti ˈklɑːs"
+  },
+  {
+    "name": "single-sex school",
+    "trans": [
+      "单性别学校（男校或女校）"
+    ],
+    "usphone": "ˌsɪŋɡlˈseks ˈskuːl",
+    "ukphone": "ˌsɪŋɡlˈseks ˈskuːl"
+  },
+  {
+    "name": "gap year",
+    "trans": [
+      "间隔年（上大学前休学一年）"
+    ],
+    "usphone": "ˈɡæp ˈjɪr",
+    "ukphone": "ˈɡæp ˈjɪə"
+  },
+  {
+    "name": "drop out",
+    "trans": [
+      "辍学，退学"
+    ],
+    "usphone": "ˈdrɑːp ˈaʊt",
+    "ukphone": "ˈdrɒp ˈaʊt"
+  },
+  {
+    "name": "play truant",
+    "trans": [
+      "逃学"
+    ],
+    "usphone": "ˈpleɪ ˈtruːənt",
+    "ukphone": "ˈpleɪ ˈtruːənt"
+  },
+  {
+    "name": "literacy",
+    "trans": [
+      "n. 读写能力"
+    ],
+    "usphone": "ˈlɪtərəsi",
+    "ukphone": "ˈlɪtərəsi"
+  },
+  {
+    "name": "lifelong learning",
+    "trans": [
+      "终身学习"
+    ],
+    "usphone": "ˈlaɪflɔːŋ ˈlɜːrnɪŋ",
+    "ukphone": "ˈlaɪflɒŋ ˈlɜːnɪŋ"
+  },
+  {
+    "name": "acquire knowledge",
+    "trans": [
+      "获取知识"
+    ],
+    "usphone": "əˈkwaɪr ˈnɑːlɪdʒ",
+    "ukphone": "əˈkwaɪə ˈnɒlɪdʒ"
+  },
+  {
+    "name": "broaden one's horizons",
+    "trans": [
+      "开阔眼界"
+    ],
+    "usphone": "ˈbrɔːdn ˈwʌnz həˈraɪznz",
+    "ukphone": "ˈbrɔːdn ˈwʌnz həˈraɪznz"
+  },
+  {
+    "name": "instil discipline",
+    "trans": [
+      "培养纪律性"
+    ],
+    "usphone": "ɪnˈstɪl ˈdɪsəplɪn",
+    "ukphone": "ɪnˈstɪl ˈdɪsəplɪn"
+  },
+  {
+    "name": "peer pressure",
+    "trans": [
+      "同伴压力"
+    ],
+    "usphone": "ˈpɪr ˈpreʃər",
+    "ukphone": "ˈpɪə ˈpreʃə"
+  },
+  {
+    "name": "strict discipline",
+    "trans": [
+      "严格的纪律"
+    ],
+    "usphone": "ˈstrɪkt ˈdɪsəplɪn",
+    "ukphone": "ˈstrɪkt ˈdɪsəplɪn"
+  },
+  {
+    "name": "technological advance",
+    "trans": [
+      "技术进步"
+    ],
+    "usphone": "ˌteknəˈlɑːdʒɪkl ədˈvæns",
+    "ukphone": "ˌteknəˈlɒdʒɪkl ədˈvɑːns"
+  },
+  {
+    "name": "cutting-edge",
+    "trans": [
+      "adj. 尖端的，最先进的"
+    ],
+    "usphone": "ˌkʌtɪŋˈedʒ",
+    "ukphone": "ˌkʌtɪŋˈedʒ"
+  },
+  {
+    "name": "digital divide",
+    "trans": [
+      "数字鸿沟"
+    ],
+    "usphone": "ˈdɪdʒɪtl dɪˈvaɪd",
+    "ukphone": "ˈdɪdʒɪtl dɪˈvaɪd"
+  },
+  {
+    "name": "online shopping",
+    "trans": [
+      "网上购物"
+    ],
+    "usphone": "ˌɑːnˈlaɪn ˈʃɑːpɪŋ",
+    "ukphone": "ˌɒnˈlaɪn ˈʃɒpɪŋ"
+  },
+  {
+    "name": "screen time",
+    "trans": [
+      "看屏幕的时间"
+    ],
+    "usphone": "ˈskriːn ˈtaɪm",
+    "ukphone": "ˈskriːn ˈtaɪm"
+  },
+  {
+    "name": "social media",
+    "trans": [
+      "社交媒体"
+    ],
+    "usphone": "ˈsoʊʃl ˈmiːdiə",
+    "ukphone": "ˈsəʊʃl ˈmiːdiə"
+  },
+  {
+    "name": "instant messaging",
+    "trans": [
+      "即时通信"
+    ],
+    "usphone": "ˈɪnstənt ˈmesɪdʒɪŋ",
+    "ukphone": "ˈɪnstənt ˈmesɪdʒɪŋ"
+  },
+  {
+    "name": "be addicted to",
+    "trans": [
+      "对……上瘾"
+    ],
+    "usphone": "ˈbiː əˈdɪktɪd tə",
+    "ukphone": "ˈbiː əˈdɪktɪd tə"
+  },
+  {
+    "name": "labour-saving device",
+    "trans": [
+      "省力的设备"
+    ],
+    "usphone": "ˈleɪbərˌseɪvɪŋ dɪˈvaɪs",
+    "ukphone": "ˈleɪbəˌseɪvɪŋ dɪˈvaɪs"
+  },
+  {
+    "name": "artificial intelligence",
+    "trans": [
+      "人工智能"
+    ],
+    "usphone": "ˌɑːrtɪˈfɪʃl ɪnˈtelɪdʒəns",
+    "ukphone": "ˌɑːtɪˈfɪʃl ɪnˈtelɪdʒəns"
+  },
+  {
+    "name": "replace human workers",
+    "trans": [
+      "取代人工"
+    ],
+    "usphone": "rɪˈpleɪs ˈhjuːmən ˈwɜːrkərz",
+    "ukphone": "rɪˈpleɪs ˈhjuːmən ˈwɜːkəz"
+  },
+  {
+    "name": "invasion of privacy",
+    "trans": [
+      "侵犯隐私"
+    ],
+    "usphone": "ɪnˈveɪʒn əv ˈpraɪvəsi",
+    "ukphone": "ɪnˈveɪʒn əv ˈprɪvəsi"
+  },
+  {
+    "name": "personal data",
+    "trans": [
+      "个人数据"
+    ],
+    "usphone": "ˈpɜːrsənl ˈdeɪtə",
+    "ukphone": "ˈpɜːsənl ˈdeɪtə"
+  },
+  {
+    "name": "space exploration",
+    "trans": [
+      "太空探索"
+    ],
+    "usphone": "ˈspeɪs ˌekspləˈreɪʃn",
+    "ukphone": "ˈspeɪs ˌekspləˈreɪʃn"
+  },
+  {
+    "name": "scientific breakthrough",
+    "trans": [
+      "科学突破"
+    ],
+    "usphone": "ˌsaɪənˈtɪfɪk ˈbreɪkθruː",
+    "ukphone": "ˌsaɪənˈtɪfɪk ˈbreɪkθruː"
+  },
+  {
+    "name": "become obsolete",
+    "trans": [
+      "过时，被淘汰"
+    ],
+    "usphone": "bɪˈkʌm ˌɑːbsəˈliːt",
+    "ukphone": "bɪˈkʌm ˈɒbsəliːt"
+  },
+  {
+    "name": "access to information",
+    "trans": [
+      "获取信息的机会"
+    ],
+    "usphone": "ˈækses tə ˌɪnfərˈmeɪʃn",
+    "ukphone": "ˈækses tə ˌɪnfəˈmeɪʃn"
+  },
+  {
+    "name": "overreliance",
+    "trans": [
+      "n. 过度依赖"
+    ],
+    "usphone": "ˌoʊvərrɪˈlaɪəns",
+    "ukphone": "ˌəʊvərɪˈlaɪəns"
+  },
+  {
+    "name": "convenience",
+    "trans": [
+      "n. 便利"
+    ],
+    "usphone": "kənˈviːniəns",
+    "ukphone": "kənˈviːniəns"
+  },
+  {
+    "name": "revolutionise",
+    "trans": [
+      "v. 彻底改变"
+    ],
+    "usphone": "ˌrevəˈluːʃəˌnaɪz",
+    "ukphone": "ˌrevəˈluːʃəˌnaɪz"
+  },
+  {
+    "name": "healthy lifestyle",
+    "trans": [
+      "健康的生活方式"
+    ],
+    "usphone": "ˈhelθi ˈlaɪfstaɪl",
+    "ukphone": "ˈhelθi ˈlaɪfstaɪl"
+  },
+  {
+    "name": "balanced diet",
+    "trans": [
+      "均衡饮食"
+    ],
+    "usphone": "ˈbælənst ˈdaɪɪt",
+    "ukphone": "ˈbælənst ˈdaɪət"
+  },
+  {
+    "name": "sedentary lifestyle",
+    "trans": [
+      "久坐的生活方式"
+    ],
+    "usphone": "ˈsednteri ˈlaɪfstaɪl",
+    "ukphone": "ˈsedntri ˈlaɪfstaɪl"
+  },
+  {
+    "name": "physical exercise",
+    "trans": [
+      "体育锻炼"
+    ],
+    "usphone": "ˈfɪzɪkl ˈeksərsaɪz",
+    "ukphone": "ˈfɪzɪkl ˈeksəsaɪz"
+  },
+  {
+    "name": "childhood obesity",
+    "trans": [
+      "儿童肥胖"
+    ],
+    "usphone": "ˈtʃaɪldhʊd oʊˈbiːsəti",
+    "ukphone": "ˈtʃaɪldhʊd əʊˈbiːsəti"
+  },
+  {
+    "name": "fast food",
+    "trans": [
+      "快餐"
+    ],
+    "usphone": "ˈfæst ˈfuːd",
+    "ukphone": "ˈfɑːst ˈfuːd"
+  },
+  {
+    "name": "processed food",
+    "trans": [
+      "加工食品"
+    ],
+    "usphone": "pˈrəsest ˈfuːd",
+    "ukphone": "pˈrəsest ˈfuːd"
+  },
+  {
+    "name": "nutritious",
+    "trans": [
+      "adj. 有营养的"
+    ],
+    "usphone": "nʊˈtrɪʃəs",
+    "ukphone": "njuˈtrɪʃəs"
+  },
+  {
+    "name": "mental health",
+    "trans": [
+      "心理健康"
+    ],
+    "usphone": "ˈmentl ˈhelθ",
+    "ukphone": "ˈmentl ˈhelθ"
+  },
+  {
+    "name": "health care",
+    "trans": [
+      "医疗保健"
+    ],
+    "usphone": "ˈhelθ ˈker",
+    "ukphone": "ˈhelθ ˈkeə"
+  },
+  {
+    "name": "public health",
+    "trans": [
+      "公共卫生，公众健康"
+    ],
+    "usphone": "ˈpʌblɪk ˈhelθ",
+    "ukphone": "ˈpʌblɪk ˈhelθ"
+  },
+  {
+    "name": "preventive medicine",
+    "trans": [
+      "预防医学"
+    ],
+    "usphone": "prɪˈventɪv ˈmedɪsn",
+    "ukphone": "prɪˈventɪv ˈmedsn"
+  },
+  {
+    "name": "medical treatment",
+    "trans": [
+      "医疗，治疗"
+    ],
+    "usphone": "ˈmedɪkl ˈtriːtmənt",
+    "ukphone": "ˈmedɪkl ˈtriːtmənt"
+  },
+  {
+    "name": "chronic disease",
+    "trans": [
+      "慢性病"
+    ],
+    "usphone": "ˈkrɑːnɪk dɪˈziːz",
+    "ukphone": "ˈkrɒnɪk dɪˈziːz"
+  },
+  {
+    "name": "infectious disease",
+    "trans": [
+      "传染病"
+    ],
+    "usphone": "ɪnˈfekʃəs dɪˈziːz",
+    "ukphone": "ɪnˈfekʃəs dɪˈziːz"
+  },
+  {
+    "name": "health insurance",
+    "trans": [
+      "健康保险，医保"
+    ],
+    "usphone": "ˈhelθ ɪnˈʃʊrəns",
+    "ukphone": "ˈhelθ ɪnˈʃʊərəns"
+  },
+  {
+    "name": "sugar tax",
+    "trans": [
+      "糖税"
+    ],
+    "usphone": "ˈʃʊɡər ˈtæks",
+    "ukphone": "ˈʃʊɡə ˈtæks"
+  },
+  {
+    "name": "raise awareness of",
+    "trans": [
+      "提高对……的认识"
+    ],
+    "usphone": "ˈreɪz əˈwernəs əv",
+    "ukphone": "ˈreɪz əˈweənəs əv"
+  },
+  {
+    "name": "life-threatening",
+    "trans": [
+      "adj. 危及生命的"
+    ],
+    "usphone": "ˈθretnɪŋ",
+    "ukphone": "laɪf"
+  },
+  {
+    "name": "alternative medicine",
+    "trans": [
+      "替代疗法（草药、针灸等）"
+    ],
+    "usphone": "ɔːlˈtɜːrnətɪv ˈmedɪsn",
+    "ukphone": "ɔːlˈtɜːnətɪv ˈmedsn"
+  },
+  {
+    "name": "environmental protection",
+    "trans": [
+      "环境保护"
+    ],
+    "usphone": "ɪnˌvaɪrənˈmentl prəˈtekʃn",
+    "ukphone": "ɪnˌvaɪrənˈmentl prəˈtekʃn"
+  },
+  {
+    "name": "air pollution",
+    "trans": [
+      "空气污染"
+    ],
+    "usphone": "ˈer pəˈluːʃn",
+    "ukphone": "ˈeə pəˈluːʃən"
+  },
+  {
+    "name": "exhaust fumes",
+    "trans": [
+      "（汽车）尾气"
+    ],
+    "usphone": "ɪɡˈzɔːst ˈfjuːmz",
+    "ukphone": "ɪɡˈzɔːst ˈfjuːmz"
+  },
+  {
+    "name": "greenhouse gas emissions",
+    "trans": [
+      "温室气体排放"
+    ],
+    "usphone": "ˈɡriːnhaʊs ˈɡæs ɪˈmɪʃənz",
+    "ukphone": "ˈɡriːnhaʊs ˈɡæs ɪˈmɪʃənz"
+  },
+  {
+    "name": "global warming",
+    "trans": [
+      "全球变暖"
+    ],
+    "usphone": "ˈɡloʊbl ˈwɔːrmɪŋ",
+    "ukphone": "ˈɡləʊbl ˈwɔːmɪŋ"
+  },
+  {
+    "name": "fossil fuels",
+    "trans": [
+      "化石燃料"
+    ],
+    "usphone": "ˈfɑːsl ˈfjuəlz",
+    "ukphone": "ˈfɒsl ˈfjuːəlz"
+  },
+  {
+    "name": "renewable energy source",
+    "trans": [
+      "可再生能源"
+    ],
+    "usphone": "rɪˈnuːəbl ˈenərdʒi ˈsɔːrs",
+    "ukphone": "rɪˈnjuːəbl ˈenədʒi ˈsɔːs"
+  },
+  {
+    "name": "natural resources",
+    "trans": [
+      "自然资源"
+    ],
+    "usphone": "ˈnætʃrəl ˈriːsɔːrsɪz",
+    "ukphone": "ˈnætʃrəl rɪˈsɔːsɪz"
+  },
+  {
+    "name": "endangered species",
+    "trans": [
+      "濒危物种"
+    ],
+    "usphone": "ɪnˈdeɪndʒərd ˈspiːʃiːz",
+    "ukphone": "ɪnˈdeɪndʒəd ˈspiːʃiːz"
+  },
+  {
+    "name": "wildlife conservation",
+    "trans": [
+      "野生动物保护"
+    ],
+    "usphone": "ˈwaɪldlaɪf ˌkɑːnsərˈveɪʃn",
+    "ukphone": "ˈwaɪldlaɪf ˌkɒnsəˈveɪʃn"
+  },
+  {
+    "name": "natural habitat",
+    "trans": [
+      "自然栖息地"
+    ],
+    "usphone": "ˈnætʃrəl ˈhæbɪtæt",
+    "ukphone": "ˈnætʃrəl ˈhæbɪtæt"
+  },
+  {
+    "name": "ecological balance",
+    "trans": [
+      "生态平衡"
+    ],
+    "usphone": "ˌiːkəˈlɑːdʒɪkl ˈbæləns",
+    "ukphone": "ˌiːkəˈlɒdʒɪkl ˈbæləns"
+  },
+  {
+    "name": "household waste",
+    "trans": [
+      "生活垃圾"
+    ],
+    "usphone": "ˈhaʊshoʊld ˈweɪst",
+    "ukphone": "ˈhaʊshəʊld ˈweɪst"
+  },
+  {
+    "name": "single-use plastic",
+    "trans": [
+      "一次性塑料制品"
+    ],
+    "usphone": "ˌsɪŋɡlˈjuːs ˈplæstɪk",
+    "ukphone": "ˌsɪŋɡlˈjuːs ˈplæstɪk"
+  },
+  {
+    "name": "throwaway society",
+    "trans": [
+      "用完即扔的社会"
+    ],
+    "usphone": "ˈθroʊəweɪ səˈsaɪɪti",
+    "ukphone": "ˈθrəʊəweɪ səˈsaɪəti"
+  },
+  {
+    "name": "disposable",
+    "trans": [
+      "adj. 一次性的"
+    ],
+    "usphone": "dɪˈspoʊzəbl",
+    "ukphone": "dɪˈspəʊzəbl"
+  },
+  {
+    "name": "environmentally friendly",
+    "trans": [
+      "环保的"
+    ],
+    "usphone": "ɪnˌvaɪrənˈmentəli ˈfrendli",
+    "ukphone": "ɪnˌvaɪrənˈmentəli ˈfrendli"
+  },
+  {
+    "name": "carbon tax",
+    "trans": [
+      "碳税"
+    ],
+    "usphone": "ˈkɑːrbən ˈtæks",
+    "ukphone": "ˈkɑːbən ˈtæks"
+  },
+  {
+    "name": "contaminate",
+    "trans": [
+      "v. 污染"
+    ],
+    "usphone": "kənˈtæmɪneɪt",
+    "ukphone": "kənˈtæmɪneɪt"
+  },
+  {
+    "name": "irreversible",
+    "trans": [
+      "adj. 不可逆转的"
+    ],
+    "usphone": "ˌɪrɪˈvɜːrsəbl",
+    "ukphone": "ˌɪrɪˈvɜːsəbl"
+  },
+  {
+    "name": "take effective measures",
+    "trans": [
+      "采取有效措施"
+    ],
+    "usphone": "ˈteɪk ɪˈfektɪv ˈmeʒərz",
+    "ukphone": "ˈteɪk ɪˈfektɪv ˈmeʒəz"
+  },
+  {
+    "name": "future generations",
+    "trans": [
+      "子孙后代"
+    ],
+    "usphone": "ˈfjuːtʃər ˌdʒenəˈreɪʃnz",
+    "ukphone": "ˈfjuːtʃə ˌdʒenəˈreɪʃnz"
+  },
+  {
+    "name": "public spending",
+    "trans": [
+      "公共开支"
+    ],
+    "usphone": "ˈpʌblɪk ˈspendɪŋ",
+    "ukphone": "ˈpʌblɪk ˈspendɪŋ"
+  },
+  {
+    "name": "taxpayers' money",
+    "trans": [
+      "纳税人的钱"
+    ],
+    "usphone": "ˈtækspeɪərz ˈmʌni",
+    "ukphone": "ˈtækspeɪəz ˈmʌni"
+  },
+  {
+    "name": "allocate",
+    "trans": [
+      "v. 分配，拨给"
+    ],
+    "usphone": "ˈæləkeɪt",
+    "ukphone": "ˈæləkeɪt"
+  },
+  {
+    "name": "public services",
+    "trans": [
+      "公共服务"
+    ],
+    "usphone": "ˈpʌblɪk ˈsɜːrvɪsɪz",
+    "ukphone": "ˈpʌblɪk ˈsɜːvɪsɪz"
+  },
+  {
+    "name": "government funding",
+    "trans": [
+      "政府资助"
+    ],
+    "usphone": "ˈɡʌvərnmənt ˈfʌndɪŋ",
+    "ukphone": "ˈɡʌvənmənt ˈfʌndɪŋ"
+  },
+  {
+    "name": "social welfare",
+    "trans": [
+      "社会福利"
+    ],
+    "usphone": "ˈsoʊʃl ˈwelfer",
+    "ukphone": "ˈsəʊʃl ˈwelfeə"
+  },
+  {
+    "name": "top priority",
+    "trans": [
+      "首要任务，最优先的事"
+    ],
+    "usphone": "ˈtɑːp praɪˈɔːrəti",
+    "ukphone": "ˈtɒp praɪˈɒrəti"
+  },
+  {
+    "name": "impose a ban on",
+    "trans": [
+      "禁止，对……下禁令"
+    ],
+    "usphone": "ɪmˈpoʊz ə ˈbæn ˈɑːn",
+    "ukphone": "ɪmˈpəʊz ə ˈbæn ˈɒn"
+  },
+  {
+    "name": "introduce a law",
+    "trans": [
+      "出台法律"
+    ],
+    "usphone": "ˌɪntrəˈduːs ə ˈlɔː",
+    "ukphone": "ˌɪntrəˈdjuːs ə ˈlɔː"
+  },
+  {
+    "name": "policy maker",
+    "trans": [
+      "政策制定者"
+    ],
+    "usphone": "ˈpɑːləsi ˈmeɪkər",
+    "ukphone": "ˈpɒləsi ˈmeɪkə"
+  },
+  {
+    "name": "local authority",
+    "trans": [
+      "地方当局"
+    ],
+    "usphone": "ˈloʊkl əˈθɔːrəti",
+    "ukphone": "ˈləʊkl ɔːˈθɒrəti"
+  },
+  {
+    "name": "income tax",
+    "trans": [
+      "所得税"
+    ],
+    "usphone": "ˈɪnkʌm ˈtæks",
+    "ukphone": "ˈɪnkʌm ˈtæks"
+  },
+  {
+    "name": "heavy burden",
+    "trans": [
+      "沉重的负担"
+    ],
+    "usphone": "ˈhevi ˈbɜːrdn",
+    "ukphone": "ˈhevi ˈbɜːdn"
+  },
+  {
+    "name": "economic growth",
+    "trans": [
+      "经济增长"
+    ],
+    "usphone": "ˌiːkəˈnɑːmɪk ˈɡroʊθ",
+    "ukphone": "ˌiːkəˈnɒmɪk ˈɡrəʊθ"
+  },
+  {
+    "name": "allocation",
+    "trans": [
+      "n. 分配"
+    ],
+    "usphone": "ˌæləˈkeɪʃn",
+    "ukphone": "ˌæləˈkeɪʃn"
+  },
+  {
+    "name": "financial support",
+    "trans": [
+      "经济支持"
+    ],
+    "usphone": "faɪˈnænʃl səˈpɔːrt",
+    "ukphone": "faɪˈnænʃl səˈpɔːt"
+  },
+  {
+    "name": "nuclear family",
+    "trans": [
+      "核心家庭（只有父母和孩子）"
+    ],
+    "usphone": "ˈnuːkliər ˈfæməli",
+    "ukphone": "ˈnjuːkliə ˈfæməli"
+  },
+  {
+    "name": "extended family",
+    "trans": [
+      "大家庭（几代同住或往来）"
+    ],
+    "usphone": "ɪkˈstendɪd ˈfæməli",
+    "ukphone": "ɪkˈstendɪd ˈfæməli"
+  },
+  {
+    "name": "generation gap",
+    "trans": [
+      "代沟"
+    ],
+    "usphone": "ˌdʒenəˈreɪʃn ˈɡæp",
+    "ukphone": "ˌdʒenəˈreɪʃn ˈɡæp"
+  },
+  {
+    "name": "single-parent family",
+    "trans": [
+      "单亲家庭"
+    ],
+    "usphone": "ˌsɪŋɡlˈperənt ˈfæməli",
+    "ukphone": "ˌsɪŋɡlˈpeərənt ˈfæməli"
+  },
+  {
+    "name": "working mother",
+    "trans": [
+      "职场妈妈"
+    ],
+    "usphone": "ˈwɜːrkɪŋ ˈmʌðər",
+    "ukphone": "ˈwɜːkɪŋ ˈmʌðə"
+  },
+  {
+    "name": "upbringing",
+    "trans": [
+      "n. 抚养，教养"
+    ],
+    "usphone": "ˈʌpbrɪŋɪŋ",
+    "ukphone": "ˈʌpbrɪŋɪŋ"
+  },
+  {
+    "name": "role model",
+    "trans": [
+      "榜样"
+    ],
+    "usphone": "ˈroʊl ˈmɑːdl",
+    "ukphone": "ˈrəʊl ˈmɒdl"
+  },
+  {
+    "name": "ageing society",
+    "trans": [
+      "老龄化社会"
+    ],
+    "usphone": "ˈeɪdʒɪŋ səˈsaɪɪti",
+    "ukphone": "ˈeɪdʒɪŋ səˈsaɪəti"
+  },
+  {
+    "name": "retirement age",
+    "trans": [
+      "退休年龄"
+    ],
+    "usphone": "rɪˈtaɪərmənt ˈeɪdʒ",
+    "ukphone": "rɪˈtaɪəmənt ˈeɪdʒ"
+  },
+  {
+    "name": "nursing home",
+    "trans": [
+      "养老院"
+    ],
+    "usphone": "ˈnɜːrsɪŋ ˈhoʊm",
+    "ukphone": "ˈnɜːsɪŋ ˈhəʊm"
+  },
+  {
+    "name": "elderly",
+    "trans": [
+      "adj. 年老的"
+    ],
+    "usphone": "ˈeldərli",
+    "ukphone": "ˈeldəli"
+  },
+  {
+    "name": "gender equality",
+    "trans": [
+      "性别平等"
+    ],
+    "usphone": "ˈdʒendər iˈkwɑːləti",
+    "ukphone": "ˈdʒendə iˈkwɒləti"
+  },
+  {
+    "name": "gender stereotype",
+    "trans": [
+      "性别刻板印象"
+    ],
+    "usphone": "ˈdʒendər ˈsteriətaɪp",
+    "ukphone": "ˈdʒendə ˈsteriətaɪp"
+  },
+  {
+    "name": "wealth gap",
+    "trans": [
+      "贫富差距"
+    ],
+    "usphone": "ˈwelθ ˈɡæp",
+    "ukphone": "ˈwelθ ˈɡæp"
+  },
+  {
+    "name": "underprivileged",
+    "trans": [
+      "adj. 贫困的，弱势的"
+    ],
+    "usphone": "ˌʌndərˈprɪvəlɪdʒd",
+    "ukphone": "ˌʌndəˈprɪvəlɪdʒd"
+  },
+  {
+    "name": "homelessness",
+    "trans": [
+      "n. 无家可归"
+    ],
+    "usphone": "ˈhoʊmləsnəs",
+    "ukphone": "ˈhəʊmləsnəs"
+  },
+  {
+    "name": "social isolation",
+    "trans": [
+      "社会孤立，与人隔绝"
+    ],
+    "usphone": "ˈsoʊʃl ˌaɪsəˈleɪʃn",
+    "ukphone": "ˈsəʊʃl ˌaɪsəˈleɪʃn"
+  },
+  {
+    "name": "sense of community",
+    "trans": [
+      "社区归属感"
+    ],
+    "usphone": "ˈsens əv kəˈmjuːnəti",
+    "ukphone": "ˈsens əv kəˈmjuːnəti"
+  },
+  {
+    "name": "moral values",
+    "trans": [
+      "道德观念"
+    ],
+    "usphone": "ˈmɔːrəl ˈvæljʊz",
+    "ukphone": "ˈmɒrəl ˈvæljʊz"
+  },
+  {
+    "name": "consumerism",
+    "trans": [
+      "n. 消费主义"
+    ],
+    "usphone": "kənˈsjuːmərˌɪzəm",
+    "ukphone": "kənˈsjuːmərɪzəm"
+  },
+  {
+    "name": "social norm",
+    "trans": [
+      "社会规范"
+    ],
+    "usphone": "ˈsoʊʃl ˈnɔːrm",
+    "ukphone": "ˈsəʊʃl ˈnɔːm"
+  },
+  {
+    "name": "voluntary work",
+    "trans": [
+      "志愿工作"
+    ],
+    "usphone": "ˈvɑːlənteri ˈwɜːrk",
+    "ukphone": "ˈvɒləntri ˈwɜːk"
+  },
+  {
+    "name": "juvenile",
+    "trans": [
+      "adj. 青少年的"
+    ],
+    "usphone": "ˈdʒuːvənl",
+    "ukphone": "ˈdʒuːvənaɪl"
+  },
+  {
+    "name": "job satisfaction",
+    "trans": [
+      "工作满意度"
+    ],
+    "usphone": "ˈdʒɑːb ˌsætɪsˈfækʃn",
+    "ukphone": "ˈdʒɒb ˌsætɪsˈfækʃn"
+  },
+  {
+    "name": "job security",
+    "trans": [
+      "工作稳定性"
+    ],
+    "usphone": "ˈdʒɑːb sɪˈkjʊrəti",
+    "ukphone": "ˈdʒɒb sɪˈkjʊərəti"
+  },
+  {
+    "name": "work-life balance",
+    "trans": [
+      "工作与生活的平衡"
+    ],
+    "usphone": "ˌwɜːrkˈlaɪf ˈbæləns",
+    "ukphone": "ˌwɜːkˈlaɪf ˈbæləns"
+  },
+  {
+    "name": "flexible working hours",
+    "trans": [
+      "弹性工作时间"
+    ],
+    "usphone": "ˈfleksəbl ˈwɜːrkɪŋ ˈaʊərz",
+    "ukphone": "ˈfleksəbl ˈwɜːkɪŋ ˈaʊəz"
+  },
+  {
+    "name": "remote work",
+    "trans": [
+      "远程工作"
+    ],
+    "usphone": "rɪˈmoʊt ˈwɜːrk",
+    "ukphone": "rɪˈməʊt ˈwɜːk"
+  },
+  {
+    "name": "work from home",
+    "trans": [
+      "在家工作"
+    ],
+    "usphone": "ˈwɜːrk frʌm ˈhoʊm",
+    "ukphone": "ˈwɜːk frɒm ˈhəʊm"
+  },
+  {
+    "name": "career prospects",
+    "trans": [
+      "职业前景"
+    ],
+    "usphone": "kəˈrɪr ˈprɑːspekts",
+    "ukphone": "kəˈrɪə ˈprɒspekts"
+  },
+  {
+    "name": "job market",
+    "trans": [
+      "就业市场"
+    ],
+    "usphone": "ˈdʒɑːb ˈmɑːrkɪt",
+    "ukphone": "ˈdʒɒb ˈmɑːkɪt"
+  },
+  {
+    "name": "unemployment rate",
+    "trans": [
+      "失业率"
+    ],
+    "usphone": "ˌʌnɪmˈplɔɪmənt ˈreɪt",
+    "ukphone": "ˌʌnɪmˈplɔɪmənt ˈreɪt"
+  },
+  {
+    "name": "self-employed",
+    "trans": [
+      "adj. 自己经营的，自雇的"
+    ],
+    "usphone": "ˌselfemˈplɔɪd",
+    "ukphone": "ˌselfemˈplɔɪd"
+  },
+  {
+    "name": "skilled worker",
+    "trans": [
+      "技术工人"
+    ],
+    "usphone": "ˈskɪld ˈwɜːrkər",
+    "ukphone": "ˈskɪld ˈwɜːkə"
+  },
+  {
+    "name": "labour shortage",
+    "trans": [
+      "劳动力短缺"
+    ],
+    "usphone": "ˈleɪbər ˈʃɔːrtɪdʒ",
+    "ukphone": "ˈleɪbə ˈʃɔːtɪdʒ"
+  },
+  {
+    "name": "heavy workload",
+    "trans": [
+      "繁重的工作量"
+    ],
+    "usphone": "ˈhevi ˈwɜːrkloʊd",
+    "ukphone": "ˈhevi ˈwɜːkləʊd"
+  },
+  {
+    "name": "burnout",
+    "trans": [
+      "n. 过度劳累，倦怠"
+    ],
+    "usphone": "ˈbɜːrnaʊt",
+    "ukphone": "ˈbɜːnaʊt"
+  },
+  {
+    "name": "change career",
+    "trans": [
+      "转行"
+    ],
+    "usphone": "ˈtʃeɪndʒ kəˈrɪr",
+    "ukphone": "ˈtʃeɪndʒ kəˈrɪə"
+  },
+  {
+    "name": "interpersonal skills",
+    "trans": [
+      "人际交往能力"
+    ],
+    "usphone": "ˌɪntərˈpɜːrsənl ˈskɪlz",
+    "ukphone": "ˌɪntəˈpɜːsənl ˈskɪlz"
+  },
+  {
+    "name": "earn a living",
+    "trans": [
+      "谋生"
+    ],
+    "usphone": "ˈɜːrn ə ˈlɪvɪŋ",
+    "ukphone": "ˈɜːn ə ˈlɪvɪŋ"
+  },
+  {
+    "name": "gain experience",
+    "trans": [
+      "积累经验"
+    ],
+    "usphone": "ˈɡeɪn ɪkˈspɪriəns",
+    "ukphone": "ˈɡeɪn ɪkˈspɪəriəns"
+  },
+  {
+    "name": "pay rise",
+    "trans": [
+      "加薪"
+    ],
+    "usphone": "ˈpeɪ ˈraɪz",
+    "ukphone": "ˈpeɪ ˈraɪz"
+  },
+  {
+    "name": "commit a crime",
+    "trans": [
+      "犯罪"
+    ],
+    "usphone": "kəˈmɪt ə ˈkraɪm",
+    "ukphone": "kəˈmɪt ə ˈkraɪm"
+  },
+  {
+    "name": "crime rate",
+    "trans": [
+      "犯罪率"
+    ],
+    "usphone": "ˈkraɪm ˈreɪt",
+    "ukphone": "ˈkraɪm ˈreɪt"
+  },
+  {
+    "name": "juvenile delinquency",
+    "trans": [
+      "青少年犯罪"
+    ],
+    "usphone": "ˈdʒuːvənl dɪˈlɪŋkwənsi",
+    "ukphone": "ˈdʒuːvənaɪl dɪˈlɪŋkwənsi"
+  },
+  {
+    "name": "petty crime",
+    "trans": [
+      "轻微犯罪"
+    ],
+    "usphone": "ˈpeti ˈkraɪm",
+    "ukphone": "ˈpeti ˈkraɪm"
+  },
+  {
+    "name": "serious offence",
+    "trans": [
+      "严重罪行"
+    ],
+    "usphone": "ˈsɪriəs əˈfens",
+    "ukphone": "ˈsɪəriəs əˈfens"
+  },
+  {
+    "name": "offender",
+    "trans": [
+      "n. 违法者，罪犯"
+    ],
+    "usphone": "əˈfendər",
+    "ukphone": "əˈfendə"
+  },
+  {
+    "name": "prison sentence",
+    "trans": [
+      "徒刑，刑期"
+    ],
+    "usphone": "ˈprɪzn ˈsentəns",
+    "ukphone": "ˈprɪzn ˈsentəns"
+  },
+  {
+    "name": "community service",
+    "trans": [
+      "社区服务（代替坐牢的处罚）"
+    ],
+    "usphone": "kəˈmjuːnəti ˈsɜːrvɪs",
+    "ukphone": "kəˈmjuːnəti ˈsɜːvɪs"
+  },
+  {
+    "name": "capital punishment",
+    "trans": [
+      "死刑"
+    ],
+    "usphone": "ˈkæpɪtl ˈpʌnɪʃmənt",
+    "ukphone": "ˈkæpɪtl ˈpʌnɪʃmənt"
+  },
+  {
+    "name": "deterrent",
+    "trans": [
+      "n. 威慑（力量）"
+    ],
+    "usphone": "dɪˈtɜːrənt",
+    "ukphone": "dɪˈterənt"
+  },
+  {
+    "name": "rehabilitation",
+    "trans": [
+      "n. （罪犯的）改造，重返社会"
+    ],
+    "usphone": "ˌriːəˌbɪlɪˈteɪʃn",
+    "ukphone": "ˌriːəˌbɪlɪˈteɪʃn"
+  },
+  {
+    "name": "reoffend",
+    "trans": [
+      "v. 再次犯罪"
+    ],
+    "usphone": "ˌriːəˈfend",
+    "ukphone": "ˌriːəˈfend"
+  },
+  {
+    "name": "obey the law",
+    "trans": [
+      "守法"
+    ],
+    "usphone": "əˈbeɪ ðə ˈlɔː",
+    "ukphone": "əˈbeɪ ðə ˈlɔː"
+  },
+  {
+    "name": "break the law",
+    "trans": [
+      "违法"
+    ],
+    "usphone": "ˈbreɪk ðə ˈlɔː",
+    "ukphone": "ˈbreɪk ðə ˈlɔː"
+  },
+  {
+    "name": "law enforcement",
+    "trans": [
+      "执法"
+    ],
+    "usphone": "ˈlɔː ɪnˈfɔːrsmənt",
+    "ukphone": "ˈlɔː ɪnˈfɔːsmənt"
+  },
+  {
+    "name": "victim",
+    "trans": [
+      "n. 受害者"
+    ],
+    "usphone": "ˈvɪktɪm",
+    "ukphone": "ˈvɪktɪm"
+  },
+  {
+    "name": "security camera",
+    "trans": [
+      "监控摄像头"
+    ],
+    "usphone": "sɪˈkjʊrəti ˈkæmərə",
+    "ukphone": "sɪˈkjʊərəti ˈkæmərə"
+  },
+  {
+    "name": "severe punishment",
+    "trans": [
+      "严厉的惩罚"
+    ],
+    "usphone": "səˈvɪr ˈpʌnɪʃmənt",
+    "ukphone": "sɪˈvɪə ˈpʌnɪʃmənt"
+  },
+  {
+    "name": "gun control",
+    "trans": [
+      "枪支管制"
+    ],
+    "usphone": "ˈɡʌn kənˈtroʊl",
+    "ukphone": "ˈɡʌn kənˈtrəʊl"
+  },
+  {
+    "name": "mass media",
+    "trans": [
+      "大众传媒"
+    ],
+    "usphone": "ˈmæs ˈmiːdiə",
+    "ukphone": "ˈmæs ˈmiːdiə"
+  },
+  {
+    "name": "news coverage",
+    "trans": [
+      "新闻报道"
+    ],
+    "usphone": "ˈnuːz ˈkʌvərɪdʒ",
+    "ukphone": "ˈnjuːz ˈkʌvərɪdʒ"
+  },
+  {
+    "name": "fake news",
+    "trans": [
+      "假新闻"
+    ],
+    "usphone": "ˈfeɪk ˈnuːz",
+    "ukphone": "ˈfeɪk ˈnjuːz"
+  },
+  {
+    "name": "misleading",
+    "trans": [
+      "adj. 误导人的"
+    ],
+    "usphone": "ˌmɪsˈliːdɪŋ",
+    "ukphone": "ˌmɪsˈliːdɪŋ"
+  },
+  {
+    "name": "reliable source",
+    "trans": [
+      "可靠的来源"
+    ],
+    "usphone": "rɪˈlaɪəbl ˈsɔːrs",
+    "ukphone": "rɪˈlaɪəbl ˈsɔːs"
+  },
+  {
+    "name": "biased",
+    "trans": [
+      "adj. 有偏见的"
+    ],
+    "usphone": "ˈbaɪəst",
+    "ukphone": "ˈbaɪəst"
+  },
+  {
+    "name": "freedom of speech",
+    "trans": [
+      "言论自由"
+    ],
+    "usphone": "ˈfriːdəm əv ˈspiːtʃ",
+    "ukphone": "ˈfriːdəm əv ˈspiːtʃ"
+  },
+  {
+    "name": "freedom of the press",
+    "trans": [
+      "新闻自由"
+    ],
+    "usphone": "ˈfriːdəm əv ðə ˈpres",
+    "ukphone": "ˈfriːdəm əv ðə ˈpres"
+  },
+  {
+    "name": "censorship",
+    "trans": [
+      "n. 审查制度"
+    ],
+    "usphone": "ˈsensərʃɪp",
+    "ukphone": "ˈsensəʃɪp"
+  },
+  {
+    "name": "public opinion",
+    "trans": [
+      "公众舆论"
+    ],
+    "usphone": "ˈpʌblɪk əˈpɪnjən",
+    "ukphone": "ˈpʌblɪk əˈpɪnjən"
+  },
+  {
+    "name": "advertising campaign",
+    "trans": [
+      "广告宣传活动"
+    ],
+    "usphone": "ˈædvərtaɪzɪŋ kæmˈpeɪn",
+    "ukphone": "ˈædvətaɪzɪŋ kæmˈpeɪn"
+  },
+  {
+    "name": "target audience",
+    "trans": [
+      "目标受众"
+    ],
+    "usphone": "ˈtɑːrɡɪt ˈɔːdiəns",
+    "ukphone": "ˈtɑːɡɪt ˈɔːdiəns"
+  },
+  {
+    "name": "impulse buying",
+    "trans": [
+      "冲动消费"
+    ],
+    "usphone": "ˈɪmpʌls ˈbaɪɪŋ",
+    "ukphone": "ˈɪmpʌls ˈbaɪɪŋ"
+  },
+  {
+    "name": "celebrity endorsement",
+    "trans": [
+      "名人代言"
+    ],
+    "usphone": "səˈlebrəti ɪnˈdɔːrsmənt",
+    "ukphone": "səˈlebrəti ɪnˈdɔːsmənt"
+  },
+  {
+    "name": "violent content",
+    "trans": [
+      "暴力内容"
+    ],
+    "usphone": "ˈvaiələnt ˈkɑːntent",
+    "ukphone": "ˈvaɪələnt ˈkɒntent"
+  },
+  {
+    "name": "exert an influence on",
+    "trans": [
+      "对……产生影响"
+    ],
+    "usphone": "ɪɡˈzɜːrt æn ˈɪnfluəns ˈɑːn",
+    "ukphone": "ɪɡˈzɜːt æn ˈɪnfluəns ˈɒn"
+  },
+  {
+    "name": "invade one's privacy",
+    "trans": [
+      "侵犯某人的隐私"
+    ],
+    "usphone": "ɪnˈveɪd ˈwʌnz ˈpraɪvəsi",
+    "ukphone": "ɪnˈveɪd ˈwʌnz ˈprɪvəsi"
+  },
+  {
+    "name": "cultural heritage",
+    "trans": [
+      "文化遗产"
+    ],
+    "usphone": "ˈkʌltʃərəl ˈherɪtɪdʒ",
+    "ukphone": "ˈkʌltʃərəl ˈherɪtɪdʒ"
+  },
+  {
+    "name": "cultural identity",
+    "trans": [
+      "文化认同"
+    ],
+    "usphone": "ˈkʌltʃərəl aɪˈdentəti",
+    "ukphone": "ˈkʌltʃərəl aɪˈdentəti"
+  },
+  {
+    "name": "cultural exchange",
+    "trans": [
+      "文化交流"
+    ],
+    "usphone": "ˈkʌltʃərəl ɪksˈtʃeɪndʒ",
+    "ukphone": "ˈkʌltʃərəl ɪksˈtʃeɪndʒ"
+  },
+  {
+    "name": "local customs",
+    "trans": [
+      "当地风俗"
+    ],
+    "usphone": "ˈloʊkl ˈkʌstəmz",
+    "ukphone": "ˈləʊkl ˈkʌstəmz"
+  },
+  {
+    "name": "traditional craft",
+    "trans": [
+      "传统手工艺"
+    ],
+    "usphone": "trəˈdɪʃənl ˈkræft",
+    "ukphone": "trəˈdɪʃənl ˈkrɑːft"
+  },
+  {
+    "name": "endangered language",
+    "trans": [
+      "濒危语言"
+    ],
+    "usphone": "ɪnˈdeɪndʒərd ˈlæŋɡwɪdʒ",
+    "ukphone": "ɪnˈdeɪndʒəd ˈlæŋɡwɪdʒ"
+  },
+  {
+    "name": "minority language",
+    "trans": [
+      "少数民族语言"
+    ],
+    "usphone": "maɪˈnɔːrəti ˈlæŋɡwɪdʒ",
+    "ukphone": "maɪˈnɒrəti ˈlæŋɡwɪdʒ"
+  },
+  {
+    "name": "performing arts",
+    "trans": [
+      "表演艺术"
+    ],
+    "usphone": "pəˈfɔːmɪŋ ˈaːts",
+    "ukphone": "pəˈfɔːmɪŋ ˈaːts"
+  },
+  {
+    "name": "artistic creativity",
+    "trans": [
+      "艺术创造力"
+    ],
+    "usphone": "ɑːrˈtɪstɪk ˌkriːeɪˈtɪvəti",
+    "ukphone": "ɑːˈtɪstɪk ˌkriːeɪˈtɪvəti"
+  },
+  {
+    "name": "admission fee",
+    "trans": [
+      "入场费"
+    ],
+    "usphone": "ədˈmɪʃn ˈfiː",
+    "ukphone": "ədˈmɪʃn ˈfiː"
+  },
+  {
+    "name": "historic building",
+    "trans": [
+      "历史建筑"
+    ],
+    "usphone": "hɪˈstɔːrɪk ˈbɪldɪŋ",
+    "ukphone": "hɪˈstɒrɪk ˈbɪldɪŋ"
+  },
+  {
+    "name": "tourist attraction",
+    "trans": [
+      "旅游景点"
+    ],
+    "usphone": "ˈtʊrɪst əˈtrækʃn",
+    "ukphone": "ˈtʊərɪst əˈtrækʃn"
+  },
+  {
+    "name": "mass tourism",
+    "trans": [
+      "大众旅游"
+    ],
+    "usphone": "ˈmæs ˈtʊrɪzəm",
+    "ukphone": "ˈmæs ˈtʊərɪzəm"
+  },
+  {
+    "name": "overtourism",
+    "trans": [
+      "n. 过度旅游，游客过多"
+    ],
+    "usphone": "ˌoʊvərˈtʊrɪzəm",
+    "ukphone": "ˌəʊvəˈtʊərɪzəm"
+  },
+  {
+    "name": "source of income",
+    "trans": [
+      "收入来源"
+    ],
+    "usphone": "ˈsɔːrs əv ˈɪnkʌm",
+    "ukphone": "ˈsɔːs əv ˈɪnkʌm"
+  },
+  {
+    "name": "culture shock",
+    "trans": [
+      "文化冲击"
+    ],
+    "usphone": "ˈkʌltʃər ˈʃɑːk",
+    "ukphone": "ˈkʌltʃə ˈʃɒk"
+  },
+  {
+    "name": "first-hand experience",
+    "trans": [
+      "亲身经历"
+    ],
+    "usphone": "ˌfɜːrstˈhænd ɪkˈspɪriəns",
+    "ukphone": "ˌfɜːstˈhænd ɪkˈspɪəriəns"
+  },
+  {
+    "name": "national pride",
+    "trans": [
+      "民族自豪感"
+    ],
+    "usphone": "ˈnæʃnl ˈpraɪd",
+    "ukphone": "ˈnæʃənl ˈpraɪd"
+  },
+  {
+    "name": "preserve traditions",
+    "trans": [
+      "保留传统"
+    ],
+    "usphone": "prɪˈzɜːrv trəˈdɪʃnz",
+    "ukphone": "prɪˈzɜːv trəˈdɪʃnz"
+  },
+  {
+    "name": "urban area",
+    "trans": [
+      "城区"
+    ],
+    "usphone": "ˈɜːrbən ˈeriə",
+    "ukphone": "ˈɜːbən ˈeəriə"
+  },
+  {
+    "name": "rural area",
+    "trans": [
+      "农村地区"
+    ],
+    "usphone": "ˈrʊrəl ˈeriə",
+    "ukphone": "ˈrʊərəl ˈeəriə"
+  },
+  {
+    "name": "rapid urbanisation",
+    "trans": [
+      "快速城市化"
+    ],
+    "usphone": "ˈræpɪd ˌɜːrbənəˈzeɪʃn",
+    "ukphone": "ˈræpɪd ˌɜːbənaɪˈzeɪʃn"
+  },
+  {
+    "name": "housing shortage",
+    "trans": [
+      "住房短缺"
+    ],
+    "usphone": "ˈhaʊzɪŋ ˈʃɔːrtɪdʒ",
+    "ukphone": "ˈhaʊzɪŋ ˈʃɔːtɪdʒ"
+  },
+  {
+    "name": "affordable housing",
+    "trans": [
+      "买得起的住房，经济适用房"
+    ],
+    "usphone": "əˈfɔːrdəbl ˈhaʊzɪŋ",
+    "ukphone": "əˈfɔːdəbl ˈhaʊzɪŋ"
+  },
+  {
+    "name": "high-rise building",
+    "trans": [
+      "高层建筑"
+    ],
+    "usphone": "ˈhaɪraɪz ˈbɪldɪŋ",
+    "ukphone": "ˈhaɪraɪz ˈbɪldɪŋ"
+  },
+  {
+    "name": "green space",
+    "trans": [
+      "绿地"
+    ],
+    "usphone": "ˈɡriːn ˈspeɪs",
+    "ukphone": "ˈɡriːn ˈspeɪs"
+  },
+  {
+    "name": "public transport",
+    "trans": [
+      "公共交通"
+    ],
+    "usphone": "ˈpʌblɪk ˈtrænspɔːrt",
+    "ukphone": "ˈpʌblɪk ˈtrænspɔːt"
+  },
+  {
+    "name": "traffic jam",
+    "trans": [
+      "堵车"
+    ],
+    "usphone": "ˈtræfɪk ˈdʒæm",
+    "ukphone": "ˈtræfɪk ˈdʒæm"
+  },
+  {
+    "name": "rush hour",
+    "trans": [
+      "（上下班）高峰时间"
+    ],
+    "usphone": "ˈrʌʃ ˈaʊər",
+    "ukphone": "ˈrʌʃ ˈaʊə"
+  },
+  {
+    "name": "private car",
+    "trans": [
+      "私家车"
+    ],
+    "usphone": "ˈpraɪvət ˈkɑːr",
+    "ukphone": "ˈpraɪvət ˈkɑː"
+  },
+  {
+    "name": "congestion charge",
+    "trans": [
+      "交通拥堵费"
+    ],
+    "usphone": "kənˈdʒestʃən ˈtʃɑːrdʒ",
+    "ukphone": "kənˈdʒestʃən ˈtʃɑːdʒ"
+  },
+  {
+    "name": "cycle lane",
+    "trans": [
+      "自行车道"
+    ],
+    "usphone": "ˈsaɪkl ˈleɪn",
+    "ukphone": "ˈsaɪkl ˈleɪn"
+  },
+  {
+    "name": "road safety",
+    "trans": [
+      "道路安全"
+    ],
+    "usphone": "ˈroʊd ˈseɪfti",
+    "ukphone": "ˈrəʊd ˈseɪfti"
+  },
+  {
+    "name": "speed limit",
+    "trans": [
+      "限速"
+    ],
+    "usphone": "ˈspiːd ˈlɪmɪt",
+    "ukphone": "ˈspiːd ˈlɪmɪt"
+  },
+  {
+    "name": "commuter",
+    "trans": [
+      "n. 通勤者"
+    ],
+    "usphone": "kəˈmjuːtər",
+    "ukphone": "kəˈmjuːtə"
+  },
+  {
+    "name": "hustle and bustle",
+    "trans": [
+      "熙熙攘攘，喧闹"
+    ],
+    "usphone": "ˈhʌsl ən ˈbʌsl",
+    "ukphone": "ˈhʌsl ən ˈbʌsl"
+  },
+  {
+    "name": "pace of life",
+    "trans": [
+      "生活节奏"
+    ],
+    "usphone": "ˈpeɪs əv ˈlaɪf",
+    "ukphone": "ˈpeɪs əv ˈlaɪf"
+  },
+  {
+    "name": "noise pollution",
+    "trans": [
+      "噪声污染"
+    ],
+    "usphone": "ˈnɔɪz pəˈluːʃn",
+    "ukphone": "ˈnɔɪz pəˈluːʃən"
+  },
+  {
+    "name": "cost of living",
+    "trans": [
+      "生活成本"
+    ],
+    "usphone": "ˈkɔːst əv ˈlɪvɪŋ",
+    "ukphone": "ˈkɒst əv ˈlɪvɪŋ"
+  },
+  {
+    "name": "globalisation",
+    "trans": [
+      "n. 全球化"
+    ],
+    "usphone": "ˌɡloʊbələˈzeɪʃn",
+    "ukphone": "ˌɡləʊbəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "developed country",
+    "trans": [
+      "发达国家"
+    ],
+    "usphone": "dɪˈveləpt ˈkʌntri",
+    "ukphone": "dɪˈveləpt ˈkʌntri"
+  },
+  {
+    "name": "developing country",
+    "trans": [
+      "发展中国家"
+    ],
+    "usphone": "dɪˈveləpɪŋ ˈkʌntri",
+    "ukphone": "dɪˈveləpɪŋ ˈkʌntri"
+  },
+  {
+    "name": "foreign aid",
+    "trans": [
+      "对外援助"
+    ],
+    "usphone": "ˈfɔːrən ˈeɪd",
+    "ukphone": "ˈfɒrən ˈeɪd"
+  },
+  {
+    "name": "international cooperation",
+    "trans": [
+      "国际合作"
+    ],
+    "usphone": "ˌɪntərˈnæʃnl koʊˌɑːpəˈreɪʃn",
+    "ukphone": "ˌɪntəˈnæʃnl kəʊˌɒpəˈreɪʃn"
+  },
+  {
+    "name": "economic downturn",
+    "trans": [
+      "经济下滑"
+    ],
+    "usphone": "ˌiːkəˈnɑːmɪk ˈdaʊntɜːrn",
+    "ukphone": "ˌiːkəˈnɒmɪk ˈdaʊntɜːn"
+  },
+  {
+    "name": "standard of living",
+    "trans": [
+      "生活水平"
+    ],
+    "usphone": "ˈstændərd əv ˈlɪvɪŋ",
+    "ukphone": "ˈstændəd əv ˈlɪvɪŋ"
+  },
+  {
+    "name": "free trade",
+    "trans": [
+      "自由贸易"
+    ],
+    "usphone": "ˈfriː ˈtreɪd",
+    "ukphone": "ˈfriː ˈtreɪd"
+  },
+  {
+    "name": "multinational company",
+    "trans": [
+      "跨国公司"
+    ],
+    "usphone": "ˌmʌltiˈnæʃnl ˈkʌmpəni",
+    "ukphone": "ˌmʌltiˈnæʃnl ˈkʌmpəni"
+  },
+  {
+    "name": "local business",
+    "trans": [
+      "本地企业"
+    ],
+    "usphone": "ˈloʊkl ˈbɪznəs",
+    "ukphone": "ˈləʊkl ˈbɪznəs"
+  },
+  {
+    "name": "global village",
+    "trans": [
+      "地球村"
+    ],
+    "usphone": "ˈɡloʊbl ˈvɪlɪdʒ",
+    "ukphone": "ˈɡləʊbl ˈvɪlɪdʒ"
+  },
+  {
+    "name": "alleviate poverty",
+    "trans": [
+      "减轻贫困"
+    ],
+    "usphone": "əˈliːvieɪt ˈpɑːvərti",
+    "ukphone": "əˈliːvieɪt ˈpɒvəti"
+  },
+  {
+    "name": "interdependent",
+    "trans": [
+      "adj. 相互依存的"
+    ],
+    "usphone": "ˌɪntərdɪˈpendənt",
+    "ukphone": "ˌɪntədɪˈpendənt"
+  },
+  {
+    "name": "cheap labour",
+    "trans": [
+      "廉价劳动力"
+    ],
+    "usphone": "ˈtʃiːp ˈleɪbər",
+    "ukphone": "ˈtʃiːp ˈleɪbə"
+  },
+  {
+    "name": "purchasing power",
+    "trans": [
+      "购买力"
+    ],
+    "usphone": "ˈpɜːrtʃəsɪŋ ˈpaʊər",
+    "ukphone": "ˈpɜːtʃəsɪŋ ˈpaʊə"
+  },
+  {
+    "name": "controversial issue",
+    "trans": [
+      "有争议的问题"
+    ],
+    "usphone": "ˌkɑːntrəˈvɜːrʃl ˈɪʃuː",
+    "ukphone": "ˌkɒntrəˈvɜːʃl ˈɪʃuː"
+  },
+  {
+    "name": "heated debate",
+    "trans": [
+      "激烈的争论"
+    ],
+    "usphone": "ˈhiːtɪd dɪˈbeɪt",
+    "ukphone": "ˈhiːtɪd dɪˈbeɪt"
+  },
+  {
+    "name": "from my perspective",
+    "trans": [
+      "在我看来"
+    ],
+    "usphone": "frʌm ˈmaɪ pərˈspektɪv",
+    "ukphone": "frɒm ˈmaɪ pəˈspektɪv"
+  },
+  {
+    "name": "it is argued that",
+    "trans": [
+      "有人认为"
+    ],
+    "usphone": "ˈɪt ˈɪz ˈɑːrɡjuːd ˈðæt",
+    "ukphone": "ˈɪt ˈɪz ˈɑːɡjuːd ˈðæt"
+  },
+  {
+    "name": "to some extent",
+    "trans": [
+      "在某种程度上"
+    ],
+    "usphone": "tə ˈsʌm ɪkˈstent",
+    "ukphone": "tə ˈsʌm ɪkˈstent"
+  },
+  {
+    "name": "a growing number of",
+    "trans": [
+      "越来越多的"
+    ],
+    "usphone": "ə ˈɡroʊɪŋ ˈnʌmbər əv",
+    "ukphone": "ə ˈɡrəʊɪŋ ˈnʌmbə əv"
+  },
+  {
+    "name": "play a vital role in",
+    "trans": [
+      "在……中起重要作用"
+    ],
+    "usphone": "ˈpleɪ ə ˈvaɪtl ˈroʊl ˈɪn",
+    "ukphone": "ˈpleɪ ə ˈvaɪtl ˈrəʊl ˈɪn"
+  },
+  {
+    "name": "have a detrimental effect on",
+    "trans": [
+      "对……有害"
+    ],
+    "usphone": "ˈhæv ə ˌdetrɪˈmentl ɪˈfekt ˈɑːn",
+    "ukphone": "ˈhæv ə ˌdetrɪˈmentl ɪˈfekt ˈɒn"
+  },
+  {
+    "name": "have a positive impact on",
+    "trans": [
+      "对……有积极影响"
+    ],
+    "usphone": "ˈhæv ə ˈpɑːzətɪv ˈɪmpækt ˈɑːn",
+    "ukphone": "ˈhæv ə ˈpɒzətɪv ˈɪmpækt ˈɒn"
+  },
+  {
+    "name": "be beneficial to",
+    "trans": [
+      "对……有益"
+    ],
+    "usphone": "ˈbiː ˌbenɪˈfɪʃl tə",
+    "ukphone": "ˈbiː ˌbenɪˈfɪʃl tə"
+  },
+  {
+    "name": "be responsible for",
+    "trans": [
+      "对……负责"
+    ],
+    "usphone": "ˈbiː rɪˈspɑːnsəbl fər",
+    "ukphone": "ˈbiː rɪˈspɒnsəbl fə"
+  },
+  {
+    "name": "result in",
+    "trans": [
+      "导致，造成"
+    ],
+    "usphone": "rɪˈzʌlt ˈɪn",
+    "ukphone": "rɪˈzʌlt ˈɪn"
+  },
+  {
+    "name": "stem from",
+    "trans": [
+      "源于"
+    ],
+    "usphone": "ˈstem frʌm",
+    "ukphone": "ˈstem frɒm"
+  },
+  {
+    "name": "tackle the problem",
+    "trans": [
+      "解决问题"
+    ],
+    "usphone": "ˈtækl ðə ˈprɑːbləm",
+    "ukphone": "ˈtækl ðə ˈprɒbləm"
+  },
+  {
+    "name": "root cause",
+    "trans": [
+      "根本原因，根源"
+    ],
+    "usphone": "ˈruːt ˈkɔːz",
+    "ukphone": "ˈruːt ˈkɔːz"
+  },
+  {
+    "name": "long-term solution",
+    "trans": [
+      "长远的解决办法"
+    ],
+    "usphone": "ˌlɔːŋˈtɜːrm səˈluːʃn",
+    "ukphone": "ˌlɒŋˈtɜːm səˈluːʃn"
+  },
+  {
+    "name": "viable alternative",
+    "trans": [
+      "可行的替代方案"
+    ],
+    "usphone": "ˈvaiəbl ɔːlˈtɜːrnətɪv",
+    "ukphone": "ˈvaɪəbl ɔːlˈtɜːnətɪv"
+  },
+  {
+    "name": "outweigh the disadvantages",
+    "trans": [
+      "利大于弊"
+    ],
+    "usphone": "ˌaʊtˈweɪ ðə ˌdɪsədˈvæntɪdʒɪz",
+    "ukphone": "ˌaʊtˈweɪ ðə ˌdɪsədˈvɑːntɪdʒɪz"
+  },
+  {
+    "name": "pros and cons",
+    "trans": [
+      "利弊"
+    ],
+    "usphone": "ˈproʊz ən ˈkɑːnz",
+    "ukphone": "ˈprəʊz ən ˈkɒnz"
+  },
+  {
+    "name": "on the grounds that",
+    "trans": [
+      "理由是，因为"
+    ],
+    "usphone": "ɑːn ðə ˈɡraʊndz ˈðæt",
+    "ukphone": "ɒn ðə ˈɡraʊndz ˈðæt"
+  },
+  {
+    "name": "in contrast",
+    "trans": [
+      "相比之下"
+    ],
+    "usphone": "ɪn ˈkɑːntræst",
+    "ukphone": "ɪn ˈkɒntrɑːst"
+  },
+  {
+    "name": "nevertheless",
+    "trans": [
+      "adv. 尽管如此，不过"
+    ],
+    "usphone": "ˌnevərðəˈles",
+    "ukphone": "ˌnevəðəˈles"
+  },
+  {
+    "name": "furthermore",
+    "trans": [
+      "adv. 此外，而且"
+    ],
+    "usphone": "ˌfɜːrðərˈmɔːr",
+    "ukphone": "ˌfɜːðəˈmɔː"
+  },
+  {
+    "name": "consequently",
+    "trans": [
+      "adv. 因此，所以"
+    ],
+    "usphone": "ˈkɑːnsɪkwentli",
+    "ukphone": "ˈkɒnsɪkwəntli"
+  },
+  {
+    "name": "take into account",
+    "trans": [
+      "考虑到"
+    ],
+    "usphone": "ˈteɪk ˈɪntə əˈkaʊnt",
+    "ukphone": "ˈteɪk ˈɪntə əˈkaʊnt"
+  },
+  {
+    "name": "line graph",
+    "trans": [
+      "折线图"
+    ],
+    "usphone": "ˈlaɪn ˈɡræf",
+    "ukphone": "ˈlaɪn ˈɡrɑːf"
+  },
+  {
+    "name": "bar chart",
+    "trans": [
+      "柱状图"
+    ],
+    "usphone": "ˈbɑːr ˈtʃɑːrt",
+    "ukphone": "ˈbɑː ˈtʃɑːt"
+  },
+  {
+    "name": "pie chart",
+    "trans": [
+      "饼图"
+    ],
+    "usphone": "ˈpaɪ ˈtʃɑːrt",
+    "ukphone": "ˈpaɪ ˈtʃɑːt"
+  },
+  {
+    "name": "increase dramatically",
+    "trans": [
+      "大幅增加"
+    ],
+    "usphone": "ˈɪnkriːs drəˈmætɪkli",
+    "ukphone": "ˈɪnkriːs drəˈmætɪkli"
+  },
+  {
+    "name": "rise steadily",
+    "trans": [
+      "稳步上升"
+    ],
+    "usphone": "ˈraɪz ˈstedəli",
+    "ukphone": "ˈraɪz ˈstedəli"
+  },
+  {
+    "name": "decline sharply",
+    "trans": [
+      "急剧下降"
+    ],
+    "usphone": "dɪˈklaɪn ˈʃɑːrpli",
+    "ukphone": "dɪˈklaɪn ˈʃɑːpli"
+  },
+  {
+    "name": "fall slightly",
+    "trans": [
+      "略微下降"
+    ],
+    "usphone": "ˈfɔːl ˈslaɪtli",
+    "ukphone": "ˈfɔːl ˈslaɪtli"
+  },
+  {
+    "name": "remain stable",
+    "trans": [
+      "保持稳定"
+    ],
+    "usphone": "rɪˈmeɪn ˈsteɪbl",
+    "ukphone": "rɪˈmeɪn ˈsteɪbl"
+  },
+  {
+    "name": "fluctuate",
+    "trans": [
+      "v. 波动"
+    ],
+    "usphone": "ˈflʌktʃueɪt",
+    "ukphone": "ˈflʌktʃueɪt"
+  },
+  {
+    "name": "reach a peak",
+    "trans": [
+      "达到顶峰"
+    ],
+    "usphone": "ˈriːtʃ ə ˈpiːk",
+    "ukphone": "ˈriːtʃ ə ˈpiːk"
+  },
+  {
+    "name": "level off",
+    "trans": [
+      "趋于平稳"
+    ],
+    "usphone": "ˈlevl ˈɔːf",
+    "ukphone": "ˈlevl ˈɒf"
+  },
+  {
+    "name": "upward trend",
+    "trans": [
+      "上升趋势"
+    ],
+    "usphone": "ˈʌpwərd ˈtrend",
+    "ukphone": "ˈʌpwəd ˈtrend"
+  },
+  {
+    "name": "downward trend",
+    "trans": [
+      "下降趋势"
+    ],
+    "usphone": "ˈdaʊnwərd ˈtrend",
+    "ukphone": "ˈdaʊnwəd ˈtrend"
+  },
+  {
+    "name": "account for",
+    "trans": [
+      "占（比例）"
+    ],
+    "usphone": "əˈkaʊnt fər",
+    "ukphone": "əˈkaʊnt fə"
+  },
+  {
+    "name": "proportion",
+    "trans": [
+      "n. 比例"
+    ],
+    "usphone": "prəˈpɔːrʃn",
+    "ukphone": "prəˈpɔːʃn"
+  },
+  {
+    "name": "the vast majority of",
+    "trans": [
+      "绝大多数"
+    ],
+    "usphone": "ðə ˈvæst məˈdʒɔːrəti əv",
+    "ukphone": "ðə ˈvɑːst məˈdʒɒrəti əv"
+  },
+  {
+    "name": "approximately",
+    "trans": [
+      "adv. 大约"
+    ],
+    "usphone": "əˈprɑːksɪmətli",
+    "ukphone": "əˈprɒksɪmətli"
+  },
+  {
+    "name": "double",
+    "trans": [
+      "v. 翻倍，增加一倍"
+    ],
+    "usphone": "ˈdʌbl",
+    "ukphone": "ˈdʌbl"
+  },
+  {
+    "name": "respectively",
+    "trans": [
+      "adv. 分别，依次"
+    ],
+    "usphone": "rɪˈspektɪvli",
+    "ukphone": "rɪˈspektɪvli"
+  },
+  {
+    "name": "overtake",
+    "trans": [
+      "v. 超过，赶超"
+    ],
+    "usphone": "ˌoʊvərˈteɪk",
+    "ukphone": "ˌəʊvəˈteɪk"
+  }
+]

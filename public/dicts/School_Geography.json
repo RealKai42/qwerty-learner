@@ -250,7 +250,7 @@
   {
     "name": "hypothesis",
     "trans": [
-      "n. 假设"
+      "n. （待检验的）假设"
     ],
     "usphone": "haɪˈpɑːθəsɪs",
     "ukphone": "haɪˈpɒθəsɪs"
@@ -690,7 +690,7 @@
   {
     "name": "levee",
     "trans": [
-      "n. 天然堤；防洪堤（也写作 levée）"
+      "n. 天然堤；防洪堤"
     ],
     "usphone": "ˈlevi",
     "ukphone": "ˈlevi"
@@ -768,6 +768,22 @@
     "ukphone": "ˈkəʊstlaɪn"
   },
   {
+    "name": "concordant coastline",
+    "trans": [
+      "整合海岸线（岩层与海岸平行）"
+    ],
+    "usphone": "kənˈkɔːrdənt ˈkoʊstlaɪn",
+    "ukphone": "kənˈkɔːdənt ˈkəʊstlaɪn"
+  },
+  {
+    "name": "discordant coastline",
+    "trans": [
+      "不整合海岸线（岩层与海岸垂直）"
+    ],
+    "usphone": "dɪsˈkɔːrdənt ˈkoʊstlaɪn",
+    "ukphone": "dɪsˈkɔːdənt ˈkəʊstlaɪn"
+  },
+  {
     "name": "fetch",
     "trans": [
       "n. 风区长度（风吹过海面的距离）"
@@ -838,6 +854,14 @@
     ],
     "usphone": "beɪ",
     "ukphone": "beɪ"
+  },
+  {
+    "name": "beach",
+    "trans": [
+      "n. 海滩"
+    ],
+    "usphone": "biːtʃ",
+    "ukphone": "biːtʃ"
   },
   {
     "name": "cliff",
@@ -1178,7 +1202,7 @@
   {
     "name": "El Nino",
     "trans": [
-      "厄尔尼诺（太平洋海水异常变暖，也写作 El Niño）"
+      "厄尔尼诺（太平洋海水异常变暖）"
     ],
     "usphone": "ˈel ˈniːnjoʊ",
     "ukphone": "ˈel ˈniːnjəʊ"
@@ -1298,7 +1322,7 @@
   {
     "name": "adaptation",
     "trans": [
-      "n. 适应"
+      "n. 适应（为气候变化的影响做准备）"
     ],
     "usphone": "ˌædæpˈteɪʃn",
     "ukphone": "ˌædæpˈteɪʃn"
@@ -1458,7 +1482,7 @@
   {
     "name": "subduction zone",
     "trans": [
-      "俯冲带"
+      "俯冲带（板块插入另一板块下方的地方）"
     ],
     "usphone": "səbˈdʌkʃən ˈzoʊn",
     "ukphone": "səbˈdʌkʃən ˈzəʊn"
@@ -1701,7 +1725,7 @@
       "n. 火山泥流"
     ],
     "usphone": "ˈlɑːhɑːr",
-    "ukphone": "ˈlɒhɑː"
+    "ukphone": "ˈlɑːhɑː"
   },
   {
     "name": "hot spot",
@@ -1866,10 +1890,18 @@
   {
     "name": "mudflow",
     "trans": [
-      "n. 泥石流"
+      "n. 泥流"
     ],
     "usphone": "ˈmʌdfloʊ",
     "ukphone": "ˈmʌdfləʊ"
+  },
+  {
+    "name": "debris flow",
+    "trans": [
+      "泥石流"
+    ],
+    "usphone": "dəˈbriː ˈfloʊ",
+    "ukphone": "ˈdebriː ˈfləʊ"
   },
   {
     "name": "mass movement",
@@ -1946,7 +1978,7 @@
   {
     "name": "ecosystem",
     "trans": [
-      "n. 生态系统"
+      "n. 生态系统（生物和它们的环境）"
     ],
     "usphone": "ˈiːkoʊsɪstəm",
     "ukphone": "ˈiːkəʊsɪstəm"
@@ -1954,7 +1986,7 @@
   {
     "name": "biome",
     "trans": [
-      "n. 生物群系"
+      "n. （大范围的）生物群系"
     ],
     "usphone": "ˈbaɪoʊm",
     "ukphone": "ˈbaɪəʊm"
@@ -1978,7 +2010,7 @@
   {
     "name": "flora",
     "trans": [
-      "n. 植物群"
+      "n. （某地的）植物群"
     ],
     "usphone": "ˈflɔːrə",
     "ukphone": "ˈflɔːrə"
@@ -2026,7 +2058,7 @@
   {
     "name": "savanna",
     "trans": [
-      "n. 热带稀树草原（也写作 savannah）"
+      "n. 热带稀树草原"
     ],
     "usphone": "səˈvænə",
     "ukphone": "səˈvænə"
@@ -2426,7 +2458,7 @@
   {
     "name": "green belt",
     "trans": [
-      "绿化带（限制城市扩张）"
+      "绿带（城市外围限制建房的绿地）"
     ],
     "usphone": "ˈɡriːn ˈbelt",
     "ukphone": "ˈɡriːn ˈbelt"
@@ -2634,7 +2666,7 @@
   {
     "name": "raw material",
     "trans": [
-      "原材料"
+      "（工业）原材料"
     ],
     "usphone": "ˈrɔː məˈtɪriəl",
     "ukphone": "ˈrɔː məˈtɪəriəl"

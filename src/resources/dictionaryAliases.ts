@@ -93,6 +93,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['新东方'], text: /xdf/i },
   { words: ['何琼'], ids: ['heqiong'] },
   { words: ['刘洪波'], ids: ['ielts-leonwang-22', 'IELTSVocabularyBible', 'ielts-reading-test-points', 'ielts-reading-topics'] },
+  { words: ['雅思写作', '雅思作文', '雅思大作文', '雅思口语', '话题词', 'IELTS writing'], ids: ['ielts-writing-topics'] },
   { words: ['538', '雅思538', '考点词真经', '阅读考点词'], ids: ['ielts-reading-topics', 'ielts-reading-test-points'] },
   { words: ['刘晓艳', '刘晓燕'], ids: ['cet4-word-families'] },
   { words: ['托福', 'TOEFL', 'tuofu'], ids: ['toefl'], tags: ['TOEFL'] },
