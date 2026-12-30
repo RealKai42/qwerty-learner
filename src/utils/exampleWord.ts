@@ -56,8 +56,18 @@ export function splitAtWord(sentence: string, form: string | string[]): Sentence
   return parts
 }
 
-/** How a word is looked for in its sentence when the example has no `form`: a German noun without its article, which changes. */
-export const toForm = (word: string, lang?: string) => (lang === 'de' ? word.replace(/^(?:der|die|das) /, '') : word).toLowerCase()
+/** The articles that the dictionaries put before a noun. */
+const ARTICLES: Record<string, RegExp> = {
+  de: /^(?:der|die|das) /,
+  fr: /^(?:(?:le|la|les) |l')/,
+  es: /^(?:el|la|los|las) /,
+}
+
+/** How a word is looked for in its sentence when the example has no `form`: a noun without its article, which changes. */
+export const toForm = (word: string, lang?: string) => {
+  const article = lang === undefined ? undefined : ARTICLES[lang]
+  return (article ? word.replace(article, '') : word).toLowerCase()
+}
 
 /**
  * The words to type that have the word of a sentence in them, in lower case. They go from space to space, without the

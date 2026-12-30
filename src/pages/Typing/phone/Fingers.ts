@@ -21,6 +21,8 @@ export type Press = {
   start?: { x: number; y: number }
   /** From a keyboard that is connected to the phone. */
   isHardware?: boolean
+  /** The key has the accent on it, as é on a French keyboard. */
+  isAccented?: boolean
 }
 
 type FingerOptions = {

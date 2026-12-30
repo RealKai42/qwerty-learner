@@ -152,16 +152,21 @@ const LONG_SENTENCE = 12
 /**
  * The words to hide in a sentence: the ones that the user had trouble with, and long ones, but no names.
  * In the text of a chapter, they are the words of the chapter instead of the long ones. A text that has moved to another
- * chapter has none, and is as any other article.
+ * chapter has none, and is as any other article. `isFull`: most words of the text are words of the chapters.
  */
-export function pickBlanks(text: string, missed: string[], chapterWords?: string[]): string[] {
-  const words = text.split(' ').map((word) => word.replace(/^[^a-z]+|[^a-z]+$/gi, ''))
-  if (chapterWords?.length)
-    return words.map((word) => word.toLowerCase()).filter((word) => chapterWords.includes(word) || missed.includes(word))
+export function pickBlanks(text: string, missed: string[], chapterWords?: string[], isFull = false): string[] {
+  const words = text.split(' ').map((word) => word.replace(/^[^\p{L}]+|[^\p{L}]+$/gu, ''))
   const count = words.length > LONG_SENTENCE ? 2 : 1
+  // German nouns have a capital, as English names do, and a Korean word has few letters.
+  const isLong = isFull ? /^(?:[\p{L}'-]{4,}|[\uac00-\ud7a3]{3})$/u : /^[a-z][a-z'-]{3,}$/
+  if (chapterWords?.length) {
+    const found = words.map((word) => word.toLowerCase()).filter((word) => chapterWords.includes(word) || missed.includes(word))
+    if (!isFull) return found
+    return found.sort((a, b) => Number(missed.includes(b)) - Number(missed.includes(a)) || b.length - a.length).slice(0, count)
+  }
   const known = words.filter((word) => missed.includes(word.toLowerCase()))
   const long = words
-    .filter((word) => /^[a-z][a-z'-]{3,}$/.test(word) && !missed.includes(word))
+    .filter((word) => isLong.test(word) && !missed.includes(word))
     .sort((a, b) => b.length - a.length)
     .slice(0, Math.max(0, count - known.length))
   return [...known, ...long].map((word) => word.toLowerCase())

@@ -18,7 +18,9 @@ type LanguageSwitchProps = {
 
 /** A key for each language, which stays down while the dictionaries below are of that language. */
 export default function LanguageSwitch({ value, onChange }: LanguageSwitchProps) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
+  // Seven English names need all of the width, each as much as it is long.
+  const isLong = i18n.language === 'en'
   const isPhone = useIsPhone()
 
   return (
@@ -28,8 +30,10 @@ export default function LanguageSwitch({ value, onChange }: LanguageSwitchProps)
       aria-label={t('gallery.languages')}
       className="mb-4 flex items-start justify-between gap-4 phone:mb-3 phone:block"
     >
-      <div className="flex gap-2 lg:gap-4 phone:grid phone:auto-cols-fr phone:grid-flow-col phone:gap-0">
-        {languageShelves.map(({ id, name, letter }) => (
+      <div
+        className={`flex gap-2 lg:gap-4 phone:grid phone:grid-flow-col phone:gap-0 ${isLong ? 'phone:auto-cols-auto' : 'phone:auto-cols-fr'}`}
+      >
+        {languageShelves.map(({ id, name, shortName, letter }) => (
           <RadioGroup.Item key={id} value={id} className="group flex cursor-pointer flex-col items-center gap-1.5 focus:outline-hidden">
             <span
               aria-hidden
@@ -38,8 +42,12 @@ export default function LanguageSwitch({ value, onChange }: LanguageSwitchProps)
             >
               {letter ?? <IconWorld className="h-5 w-5" />}
             </span>
-            <span className="text-[13px] leading-5 text-muted-foreground transition-colors group-hover:text-foreground group-data-[state=checked]:font-medium group-data-[state=checked]:text-foreground">
-              {getShelfText(name)}
+            <span
+              className={`text-[13px] leading-5 text-muted-foreground transition-colors group-hover:text-foreground group-data-[state=checked]:font-medium group-data-[state=checked]:text-foreground ${
+                isLong ? 'phone:text-[11px] phone:tracking-tight' : ''
+              }`}
+            >
+              {getShelfText((isPhone && shortName) || name)}
             </span>
           </RadioGroup.Item>
         ))}

@@ -1,4 +1,5 @@
 import { getSpokenWords } from './spokenWords'
+import type { LanguageType } from '@/typings'
 
 /** The sound of one word from Youdao. */
 type Clip = {
@@ -17,6 +18,13 @@ const MAX_CLIPS = 48
 const RETRY_AFTER = 5000
 /** In milliseconds. Youdao's sounds begin with some silence, in which the word before can end. */
 const OVERLAP = 300
+
+/** In English there are two accents instead. */
+let language: LanguageType = 'en'
+export function setWordLanguage(next: LanguageType) {
+  language = next
+}
+const getSpoken = (word: string) => getSpokenWords(word, language)
 
 /** The word that was used last is at the end. */
 const clips = new Map<string, Clip>()
@@ -50,7 +58,8 @@ function release({ key, audio }: Clip) {
 }
 
 function getClip(word: string, isBritish: boolean): Clip {
-  const key = `${isBritish ? 1 : 2}:${word}`
+  const voice = language !== 'en' ? `le=${language}` : `type=${isBritish ? 1 : 2}`
+  const key = `${voice}:${word}`
   const old = clips.get(key)
   if (old && !(old.isLoaded === false && Date.now() - old.failedAt > RETRY_AFTER)) {
     clips.delete(key)
@@ -77,7 +86,7 @@ function getClip(word: string, isBritish: boolean): Clip {
     if (waiting?.clip === clip) waiting.onSettled()
   }
   audio.preload = 'auto'
-  audio.src = `${API}${encodeURIComponent(word)}&type=${isBritish ? 1 : 2}`
+  audio.src = `${API}${encodeURIComponent(word)}&${voice}`
   audio.load()
   clips.set(key, clip)
   Array.from(clips.values()).slice(0, -MAX_CLIPS).forEach(release)
@@ -86,7 +95,7 @@ function getClip(word: string, isBritish: boolean): Clip {
 
 /** Loads the words of a sentence, so that each of them plays without a delay. */
 export function preloadWords(sentence: string, isBritish: boolean) {
-  sentence.split(/\s+/).forEach((word) => getSpokenWords(word).forEach((part) => getClip(part, isBritish)))
+  sentence.split(/\s+/).forEach((word) => getSpoken(word).forEach((part) => getClip(part, isBritish)))
 }
 
 export const hasLoadedWords = () => Array.from(clips.values()).some(({ isLoaded }) => isLoaded)
@@ -113,7 +122,7 @@ export function stopWord() {
 
 /** Plays a word of a sentence. The word before gets a moment to end. `onSettled` tells whether Youdao has the word. */
 export function playWord(word: string, options: PlayOptions, onSettled: (hasSound: boolean) => void) {
-  playParts(getSpokenWords(word), options, onSettled)
+  playParts(getSpoken(word), options, onSettled)
 }
 
 /** Plays all words of a text. `onEnd` tells whether Youdao has any of them, unless something else was played before the end. */
@@ -122,7 +131,7 @@ export function playText(text: string, options: PlayOptions, onEnd: (hasSound: b
   const onSettled = (hasSound: boolean) => {
     hasAny ||= hasSound
   }
-  playParts(text.split(/\s+/).flatMap(getSpokenWords), options, onSettled, () => onEnd(hasAny))
+  playParts(text.split(/\s+/).flatMap(getSpoken), options, onSettled, () => onEnd(hasAny))
 }
 
 function playParts(parts: string[], { volume, rate, isBritish }: PlayOptions, onSettled: (hasSound: boolean) => void, onEnd?: () => void) {

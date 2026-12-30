@@ -3,6 +3,7 @@ import { getTotals } from '../Sentence/totals'
 import type { Article, Outcome, Results } from './article'
 import { findUntyped, preloadArticle, toRecord } from './article'
 import { readKind } from './articleState'
+import type { Meaning } from './meanings'
 import type { LibraryArticle } from '@/resources/articles'
 import { libraryArticles, needsCredit } from '@/resources/articles'
 import { getChapterTextName } from '@/utils/chapterTexts'
@@ -66,6 +67,13 @@ export function useArticleResults(props: ArticleResultsProps) {
     }
   }, [article])
 
+  /** Another language than English has the meanings with the text. */
+  const findMeaning = (text: string): Meaning | undefined => {
+    const { dict, forms } = library?.chapterText ?? {}
+    const form = forms?.[text.toLowerCase()]
+    return dict && form ? { word: { name: form[0], trans: [form[1]], usphone: '', ukphone: '' }, dict } : undefined
+  }
+
   const getName = ({ title, titleZh }: LibraryArticle) => (i18n.language === 'en' ? title : titleZh)
   const shareSource = useMemo(
     () => ({
@@ -124,7 +132,7 @@ export function useArticleResults(props: ArticleResultsProps) {
           {
             text: t(
               mode === 'copy'
-                ? library?.chapterText?.words.length
+                ? library?.chapterText?.words.length && !library.chapterText.language
                   ? 'chapterText.againCloze'
                   : 'article.result.againCloze'
                 : 'article.result.again',
@@ -138,6 +146,7 @@ export function useArticleResults(props: ArticleResultsProps) {
 
   return {
     title,
+    findMeaning,
     place: `${library?.chapterText ? `${getChapterTextName(library.id)}${t('common.comma')}` : ''}${(library ? getName(library) : text?.name) ?? ''}${
       hasSkipped ? t('article.result.skippedSome', { total: untyped.length }) : ''
     }`,

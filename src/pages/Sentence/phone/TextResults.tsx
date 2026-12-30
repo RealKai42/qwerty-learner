@@ -2,6 +2,7 @@ import { SaveButton } from '../../Articles/components/TroubleWordCard'
 import type { Meaning } from '../../Articles/meanings'
 import { useMeaning } from '../../Articles/useMeaning'
 import type { TroubleWord } from '../session'
+import { useTextLanguage } from '../textLanguage'
 import ShareResultButton from '@/components/ShareCard/ShareResultButton'
 import SupportButton from '@/components/phone/SupportButton'
 import { PHONE_BUTTON, PHONE_ICON_BUTTON, PHONE_PRIMARY_BUTTON, TYPED, UNTYPED } from '@/components/phone/styles'
@@ -116,13 +117,14 @@ export default function TextResults(props: TextResultsProps) {
 
 function TroubleWordRow({ word, count, isPeeked, known }: TroubleWord & { known?: Meaning }) {
   const { t } = useTranslation()
+  const language = useTextLanguage()
   const found = useMeaning(word, known)
   return (
     <li className="flex items-center gap-1 py-2.5">
       <div className="min-w-0 flex-1">
         <div className="flex flex-wrap items-baseline gap-x-2.5">
           <p
-            lang="en"
+            lang={language}
             translate="no"
             className={`min-w-0 font-mono text-[17px] leading-snug wrap-break-word ${count > 0 ? UNTYPED : TYPED}`}
           >

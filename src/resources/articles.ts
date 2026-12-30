@@ -1,3 +1,5 @@
+import type { LanguageType } from '@/typings'
+
 export type ArticleKind = 'fable' | 'life' | 'classic' | 'poem' | 'speech' | 'tech' | 'story' | 'nonfiction' | 'science'
 
 /** What was changed in a text that is used under a license. The license asks to say it. */
@@ -34,7 +36,16 @@ export type LibraryArticle = {
   licenseUrl?: string
   changes?: ArticleChange[]
   /** Only for a text that goes with a chapter of a dictionary, which is not in the library. */
-  chapterText?: { dict: string; chapter: number; words: string[] }
+  chapterText?: {
+    dict: string
+    chapter: number
+    /** As they are in the text, in small letters. */
+    words: string[]
+    /** Missing for English. */
+    language?: LanguageType
+    /** For other languages: the word of the dictionary for a word of the text, with its meaning. */
+    forms?: Record<string, [name: string, meaning: string] | undefined>
+  }
 }
 
 /** The author as the user calls them, with the year. */
