@@ -1,9 +1,13 @@
 import { CurrentWordContext, TypingContext, getAccuracy } from '../store'
 import KeyRow from '@/components/phone/KeyRow'
 import { formatDuration } from '@/utils'
+import { getPhrases } from '@/utils/getPhrases'
 import type { ReactNode } from 'react'
 import { useContext } from 'react'
 import { useTranslation } from 'react-i18next'
+
+/** In characters. A phrase of this length stays in one piece, and there are still no more than two lines above the keys. */
+const SHORT_PHRASE = 8
 
 type ChapterNumbersProps = {
   actions: ReactNode
@@ -35,7 +39,15 @@ export default function ChapterNumbers({ actions, tip, toast }: ChapterNumbersPr
       }
     >
       <div className="min-w-0 text-right text-[13px] leading-[17px] text-balance text-muted-foreground">
-        <div role="status">{tip}</div>
+        <div role="status">
+          {typeof tip === 'string'
+            ? getPhrases(tip).map((phrase, i) => (
+                <span key={i} className={phrase.length <= SHORT_PHRASE ? 'min-[350px]:inline-block' : undefined}>
+                  {phrase}
+                </span>
+              ))
+            : tip}
+        </div>
         {!tip && (
           <p data-testid="chapter-numbers" className="whitespace-nowrap tabular-nums [@media(max-width:359px)]:[&:lang(en)]:hidden">
             {isTyping ? (

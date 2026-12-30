@@ -1,5 +1,5 @@
 import { listDictionaries } from '../../scripts/dictionaries'
-import { PHONE_OPTIONS, emulatePhone, openMenu, readPhoneWord } from './phone-helpers'
+import { PHONE_OPTIONS, emulateFinger, emulatePhone, openMenu, readPhoneWord } from './phone-helpers'
 import { type Page, expect, readWord, test } from './setup'
 import type { Locator } from '@playwright/test'
 
@@ -275,7 +275,7 @@ test('the lines of the dictionaries stay in their column, however many there are
   await page.goto('/about/')
   const groups = page.locator('#dictionaries ul.shelves > li')
   await expect(groups.locator('svg path').first()).toHaveAttribute('d', /^M/)
-  for (const width of [1440, 1024, 820, 768, 390]) {
+  for (const width of [1440, 1200, 1024, 820, 768, 390]) {
     await page.setViewportSize({ width, height: 900 })
     const sizes = await groups.evaluateAll((items) =>
       items.map((item) => {
@@ -291,6 +291,9 @@ test('the lines of the dictionaries stay in their column, however many there are
       expect(lines, `at ${width}`).toBeGreaterThan(0)
       expect(lines, `at ${width}`).toBeLessThanOrEqual(column + 0.5)
     }
+    // The names stay on one line.
+    for (const name of await groups.locator('b + span').all())
+      expect(await name.evaluate((item) => item.getClientRects().length), `at ${width}`).toBe(1)
   }
 })
 
@@ -584,7 +587,11 @@ test('a browser from before 2023 shows the introduction, also when the demo is f
   await page.keyboard.press('z')
   await expect(page.getByText('轮到你了')).toBeVisible()
   await page.waitForTimeout(700)
-  await page.keyboard.type('governanalyseremotediscouragekettle', { delay: 60 })
+  // On a slow machine, the demo has gone on to its second word before the visitor takes over.
+  const words = ['govern', 'analyse', 'remote', 'discourage', 'kettle']
+  const start = words.indexOf(((await demo(page).locator('p.font-mono').textContent()) ?? '').trim())
+  expect(start).toBeGreaterThanOrEqual(0)
+  await page.keyboard.type(words.slice(start).join(''), { delay: 60 })
   await expect(page.getByText(/^打完了，正确率/)).toBeVisible()
   await expect(heading(page)).toBeVisible()
 })
@@ -636,6 +643,9 @@ test('each amount of the introduction opens the invitation with it, and closing 
 test.describe('on a phone', () => {
   test.use({ viewport: { width: 320, height: 640 }, hasTouch: true, isMobile: true, permissions: ['clipboard-read', 'clipboard-write'] })
   test.skip(({ browserName }) => browserName !== 'chromium', 'Only Chromium emulates a phone with a clipboard.')
+  // While another page loads, Chromium takes the finger back from the page that is still there. That would then be a narrow window
+  // of a computer, which goes to the introduction. A real phone keeps its finger.
+  test.beforeEach(({ page }) => emulateFinger(page))
 
   test('the button to pay is in view at once, with the amount that was chosen', async ({ page }) => {
     // An iPhone SE while Safari shows its bars.

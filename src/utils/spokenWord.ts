@@ -42,8 +42,11 @@ function spokenWord(word: string): string {
     .trim()
 }
 
+/** Languages with words that Youdao does not have, whose sounds are on this site instead. */
+export const SITE_SOUND_LANGUAGES: ReadonlySet<PronunciationType> = new Set<PronunciationType>(['de', 'fr', 'es', 'it', 'pt', 'id'])
+
 /**
- * The German, French and Spanish words that Youdao does not have are on this site, see public/sounds. A capital and a letter with
+ * The name of a sound in public/sounds, for a word that Youdao does not have. A capital and a letter with
  * an accent have their code in the name: "der Tisch" is der_w_2cisch.
  */
 export const toSoundFile = (spoken: string) => `${spoken.replace(/[^a-z0-9]/g, (char) => `_${char.charCodeAt(0).toString(36)}`)}.mp3`

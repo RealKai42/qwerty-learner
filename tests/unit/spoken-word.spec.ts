@@ -1,4 +1,5 @@
 import { toSoundFile, toSpoken } from '@/utils/spokenWord'
+import { getSpokenWords } from '@/utils/spokenWords'
 import { expect, test } from '@playwright/test'
 import { existsSync, readdirSync } from 'node:fs'
 
@@ -21,4 +22,16 @@ test('the name of a German sound tells capitals and umlauts apart in any file sy
 test('the sound of a French or Spanish word has its article', () => {
   expect(toSpoken("l'œil", 'fr')).toBe("l'œil")
   expect(toSoundFile(toSpoken('el niño', 'es'))).toBe('el_wni_6po.mp3')
+})
+
+test('the sounds of Italian, Portuguese and Indonesian words are on this site', () => {
+  expect(existsSync(`public/sounds/it/${toSoundFile("l'amico")}`)).toBe(true)
+  expect(existsSync(`public/sounds/pt/${toSoundFile('o comboio')}`)).toBe(true)
+  expect(existsSync(`public/sounds/id/${toSoundFile('selamat siang')}`)).toBe(true)
+})
+
+test('an Italian word is read without the short one before it', () => {
+  expect(getSpokenWords("Dov'è", 'it')).toEqual(['è'])
+  expect(getSpokenWords("dell'acqua.", 'it')).toEqual(['acqua'])
+  expect(getSpokenWords("po'", 'it')).toEqual(['po'])
 })

@@ -21,6 +21,35 @@ const records = async (page: Page) =>
   (await readTable(page, 'wordRecords')).map(({ word, wrongCount, mistakes }) => ({ word, wrongCount, mistakes }))
 const countSwitch = (page: Page) => page.getByRole('switch', { name: '显示字母个数' })
 
+/** Fingers that do not wait for the page. On a slow machine, `touchKeys` can take half a second for two letters. */
+async function touchKeysFast(page: Page, letters: string) {
+  const places: { x: number; y: number }[] = []
+  for (const letter of letters) {
+    const box = await getKey(page, letter).boundingBox()
+    if (!box) throw new Error(`There is no key for ${letter}`)
+    places.push({ x: box.x + box.width / 2, y: box.y + box.height / 2 })
+  }
+  await Promise.all(places.map(({ x, y }) => page.touchscreen.tap(x, y)))
+}
+
+/**
+ * The page is busy around the first of these keys, and handles all of them late. Their time stamps still say when they went down,
+ * and the ones after the first are a slow finger's.
+ */
+async function typeWhileBusy(page: Page, letters: string) {
+  await page.evaluate(async (letters) => {
+    const start = performance.now()
+    while (performance.now() < start + 700);
+    for (const [index, key] of Array.from(letters).entries()) {
+      const event = new KeyboardEvent('keydown', { key, code: `Key${key.toUpperCase()}`, bubbles: true, cancelable: true })
+      Object.defineProperty(event, 'timeStamp', { value: start + index * 350 })
+      document.body.dispatchEvent(event)
+      await new Promise((resolve) => setTimeout(resolve, 50))
+      while (index === 0 && performance.now() < start + 1500);
+    }
+  }, letters)
+}
+
 async function openComputer(page: Page, words: string[], storage: Record<string, unknown> = HIDDEN) {
   await setBefore(page, storage)
   await page.addInitScript(() => localStorage.setItem('currentDict', '"cet6"'))
@@ -142,7 +171,9 @@ test.describe('on a computer', () => {
   test('letters after the end of the word are no mistake in the next one, also not a Space', async ({ page }) => {
     await openComputer(page, ['kind', 'remote', 'govern'])
     await start(page)
-    await page.keyboard.type('kindly', { delay: 60 })
+    // Without a delay, a slow machine is not much slower than the half second that these letters have.
+    await page.keyboard.type('kin', { delay: 60 })
+    await page.keyboard.type('dly')
     await expect(meaning(page, 'remote')).toBeVisible()
     expect(await readWord(page)).toBe('')
     await page.waitForTimeout(700)
@@ -156,6 +187,17 @@ test.describe('on a computer', () => {
     await page.waitForTimeout(400)
     await page.keyboard.type('govern', { delay: 20 })
     await expect.poll(() => records(page)).toMatchObject([{ wrongCount: 0 }, { wrongCount: 0 }, { wrongCount: 1, mistakes: { 0: ['x'] } }])
+  })
+
+  test('they are none either when the page is busy at the end of the word', async ({ page }) => {
+    await openComputer(page, ['kind', 'remote', 'govern'])
+    await start(page)
+    await page.keyboard.type('kin', { delay: 60 })
+    await typeWhileBusy(page, 'dly')
+    await expect(meaning(page, 'remote')).toBeVisible()
+    await page.waitForTimeout(700)
+    await page.keyboard.type('remote', { delay: 20 })
+    await expect.poll(() => records(page)).toMatchObject([{ wrongCount: 0 }, { wrongCount: 0 }])
   })
 
   test('whoever types on without a break has begun the next word, and its mistakes count', async ({ page }) => {
@@ -369,7 +411,18 @@ test.describe('on a phone', () => {
   test('letters after the end of the word are no mistake in the next one', async ({ page }) => {
     await openWords(page, ['kind', 'remote', 'govern'], { ...HIDDEN, hasPeekedOnPhone: true })
     await expect(getKey(page, 'k')).toBeVisible()
-    await touchKeys(page, 'kindly')
+    await touchKeysFast(page, 'kindl')
+    await expect(phoneMeaning(page, 'remote')).toBeVisible()
+    await page.waitForTimeout(700)
+    await touchKeys(page, 'remote')
+    await expect.poll(() => records(page)).toMatchObject([{ wrongCount: 0 }, { wrongCount: 0 }])
+  })
+
+  test('they are none either when the phone is busy at the end of the word', async ({ page }) => {
+    await openWords(page, ['kind', 'remote', 'govern'], { ...HIDDEN, hasPeekedOnPhone: true })
+    await expect(getKey(page, 'k')).toBeVisible()
+    await touchKeys(page, 'kin')
+    await typeWhileBusy(page, 'dly')
     await expect(phoneMeaning(page, 'remote')).toBeVisible()
     await page.waitForTimeout(700)
     await touchKeys(page, 'remote')
@@ -379,7 +432,7 @@ test.describe('on a phone', () => {
   test('an extra letter that begins the next word can be typed again, and more than three are its mistakes', async ({ page }) => {
     await openWords(page, ['cat', 'show', 'govern'], { ...HIDDEN, hasPeekedOnPhone: true })
     await expect(getKey(page, 'k')).toBeVisible()
-    await touchKeys(page, 'cats')
+    await touchKeysFast(page, 'cats')
     await expect.poll(() => readPhoneWord(page)).toBe('s')
     await page.waitForTimeout(700)
     await touchKeys(page, 'showqqqq')

@@ -1,0 +1,5684 @@
+[
+  {
+    "name": "meski",
+    "trans": [
+      "连. 虽然，尽管"
+    ]
+  },
+  {
+    "name": "lantaran",
+    "trans": [
+      "连. 由于，就因为"
+    ]
+  },
+  {
+    "name": "akibatnya",
+    "trans": [
+      "副. 结果，因此（后面接不好的结果）"
+    ]
+  },
+  {
+    "name": "di samping itu",
+    "trans": [
+      "短语. 此外，除此之外"
+    ]
+  },
+  {
+    "name": "dalam rangka",
+    "trans": [
+      "短语. 为了（某个活动、纪念日）"
+    ]
+  },
+  {
+    "name": "berkaitan dengan",
+    "trans": [
+      "短语. 和……有关"
+    ]
+  },
+  {
+    "name": "sehubungan dengan",
+    "trans": [
+      "短语. 鉴于，因……之事（公文、通知用）"
+    ]
+  },
+  {
+    "name": "melainkan",
+    "trans": [
+      "连. 而是（用在否定的前半句后面）"
+    ]
+  },
+  {
+    "name": "bukan hanya melainkan juga",
+    "trans": [
+      "连. 不仅……而且……（两部分分开放，多接名词）"
+    ]
+  },
+  {
+    "name": "tidak hanya tetapi juga",
+    "trans": [
+      "连. 不但……还……（后面多接动词、形容词）"
+    ]
+  },
+  {
+    "name": "baik maupun",
+    "trans": [
+      "连. 无论……还是……，……和……都"
+    ]
+  },
+  {
+    "name": "entah",
+    "trans": [
+      "副. 不知道，说不准"
+    ]
+  },
+  {
+    "name": "ketimbang",
+    "trans": [
+      "介. 与……相比，比起（较随意）"
+    ]
+  },
+  {
+    "name": "sekalipun",
+    "trans": [
+      "连. 即使，哪怕；副. 哪怕一次（也没有）"
+    ]
+  },
+  {
+    "name": "kalaupun",
+    "trans": [
+      "连. 就算，即便"
+    ]
+  },
+  {
+    "name": "andai",
+    "trans": [
+      "连. 要是……就好了"
+    ]
+  },
+  {
+    "name": "seakan-akan",
+    "trans": [
+      "连. 好像，仿佛（其实不是）"
+    ]
+  },
+  {
+    "name": "bagaikan",
+    "trans": [
+      "介. 宛如，好比（文学味）"
+    ]
+  },
+  {
+    "name": "sebagaimana",
+    "trans": [
+      "连. 正如，像……那样（正式）"
+    ]
+  },
+  {
+    "name": "seiring",
+    "trans": [
+      "介. 随着"
+    ]
+  },
+  {
+    "name": "semenjak",
+    "trans": [
+      "连. 自从"
+    ]
+  },
+  {
+    "name": "selagi",
+    "trans": [
+      "连. 趁着；当……的时候"
+    ]
+  },
+  {
+    "name": "seusai",
+    "trans": [
+      "介. 在……结束之后"
+    ]
+  },
+  {
+    "name": "usai",
+    "trans": [
+      "形. 完了，结束了"
+    ]
+  },
+  {
+    "name": "sembari",
+    "trans": [
+      "连. 一边……一边（书面和口语都见）"
+    ]
+  },
+  {
+    "name": "lantas",
+    "trans": [
+      "副. 于是，接着就；那么"
+    ]
+  },
+  {
+    "name": "tak lama kemudian",
+    "trans": [
+      "短语. 没过多久"
+    ]
+  },
+  {
+    "name": "sampai-sampai",
+    "trans": [
+      "连. 以至于，……到……的地步"
+    ]
+  },
+  {
+    "name": "terlebih lagi",
+    "trans": [
+      "短语. 更何况，尤其是"
+    ]
+  },
+  {
+    "name": "dengan demikian",
+    "trans": [
+      "短语. 这样一来，由此（正式）"
+    ]
+  },
+  {
+    "name": "dengan kata lain",
+    "trans": [
+      "短语. 换句话说"
+    ]
+  },
+  {
+    "name": "antara lain",
+    "trans": [
+      "短语. 其中包括，例如有"
+    ]
+  },
+  {
+    "name": "dan sebagainya",
+    "trans": [
+      "短语. 等等（列举之后用）"
+    ]
+  },
+  {
+    "name": "dan lain-lain",
+    "trans": [
+      "短语. 以及其他（列举之后用）"
+    ]
+  },
+  {
+    "name": "singkatnya",
+    "trans": [
+      "副. 简而言之，总之"
+    ]
+  },
+  {
+    "name": "pada akhirnya",
+    "trans": [
+      "短语. 到头来，最终"
+    ]
+  },
+  {
+    "name": "pada dasarnya",
+    "trans": [
+      "短语. 基本上，从根本上说"
+    ]
+  },
+  {
+    "name": "pada umumnya",
+    "trans": [
+      "短语. 一般来说"
+    ]
+  },
+  {
+    "name": "khususnya",
+    "trans": [
+      "副. 特别是，尤其"
+    ]
+  },
+  {
+    "name": "sebetulnya",
+    "trans": [
+      "副. 其实，说实在的"
+    ]
+  },
+  {
+    "name": "sesungguhnya",
+    "trans": [
+      "副. 实际上，说真的（较正式）"
+    ]
+  },
+  {
+    "name": "sejujurnya",
+    "trans": [
+      "副. 坦白说"
+    ]
+  },
+  {
+    "name": "kelihatannya",
+    "trans": [
+      "副. 看样子，看起来"
+    ]
+  },
+  {
+    "name": "kemungkinan besar",
+    "trans": [
+      "短语. 很可能"
+    ]
+  },
+  {
+    "name": "paling tidak",
+    "trans": [
+      "短语. 至少，起码"
+    ]
+  },
+  {
+    "name": "sebisa mungkin",
+    "trans": [
+      "短语. 尽可能"
+    ]
+  },
+  {
+    "name": "semestinya",
+    "trans": [
+      "副. 照理应该"
+    ]
+  },
+  {
+    "name": "mau tidak mau",
+    "trans": [
+      "短语. 不得不，不管愿不愿意"
+    ]
+  },
+  {
+    "name": "hanya saja",
+    "trans": [
+      "连. 只不过，只是"
+    ]
+  },
+  {
+    "name": "nyaris",
+    "trans": [
+      "副. 差点儿，险些"
+    ]
+  },
+  {
+    "name": "sekadar",
+    "trans": [
+      "副. 仅仅，只是为了"
+    ]
+  },
+  {
+    "name": "semata-mata",
+    "trans": [
+      "副. 纯粹，完全只是"
+    ]
+  },
+  {
+    "name": "sesekali",
+    "trans": [
+      "副. 偶尔"
+    ]
+  },
+  {
+    "name": "kerap",
+    "trans": [
+      "副. 经常（书面）"
+    ]
+  },
+  {
+    "name": "senantiasa",
+    "trans": [
+      "副. 始终，一直（正式）"
+    ]
+  },
+  {
+    "name": "kian",
+    "trans": [
+      "副. 越来越，日益（书面）"
+    ]
+  },
+  {
+    "name": "seketika",
+    "trans": [
+      "副. 顿时，立刻"
+    ]
+  },
+  {
+    "name": "sekejap",
+    "trans": [
+      "名. 一眨眼的工夫"
+    ]
+  },
+  {
+    "name": "perlahan-lahan",
+    "trans": [
+      "副. 慢慢地，逐渐"
+    ]
+  },
+  {
+    "name": "sepenuhnya",
+    "trans": [
+      "副. 完全，全部"
+    ]
+  },
+  {
+    "name": "betul-betul",
+    "trans": [
+      "副. 真的，确实"
+    ]
+  },
+  {
+    "name": "relatif",
+    "trans": [
+      "副. 相对来说，比较"
+    ]
+  },
+  {
+    "name": "sekilas",
+    "trans": [
+      "副. 乍一看；粗略地"
+    ]
+  },
+  {
+    "name": "tepatnya",
+    "trans": [
+      "副. 准确地说"
+    ]
+  },
+  {
+    "name": "di antaranya",
+    "trans": [
+      "短语. 其中，当中有"
+    ]
+  },
+  {
+    "name": "di balik",
+    "trans": [
+      "短语. 在……背后"
+    ]
+  },
+  {
+    "name": "perihal",
+    "trans": [
+      "介. 关于（公文标题常用）"
+    ]
+  },
+  {
+    "name": "berbagai",
+    "trans": [
+      "形. 各种各样的"
+    ]
+  },
+  {
+    "name": "sejenis",
+    "trans": [
+      "形. 同一类的"
+    ]
+  },
+  {
+    "name": "tersendiri",
+    "trans": [
+      "形. 独有的，单独的"
+    ]
+  },
+  {
+    "name": "setara",
+    "trans": [
+      "形. 同等的，相当的"
+    ]
+  },
+  {
+    "name": "segenap",
+    "trans": [
+      "形. 全体，整个（正式）"
+    ]
+  },
+  {
+    "name": "keduanya",
+    "trans": [
+      "代. 两者，他们俩都"
+    ]
+  },
+  {
+    "name": "sang",
+    "trans": [
+      "冠. 用在名字、称号前，表示尊敬或文学色彩"
+    ]
+  },
+  {
+    "name": "kaum",
+    "trans": [
+      "名. 群体，人群（后接妇女、青年等）"
+    ]
+  },
+  {
+    "name": "ialah",
+    "trans": [
+      "动. 是，即（下定义用，较正式）"
+    ]
+  },
+  {
+    "name": "via",
+    "trans": [
+      "介. 经由，通过（方式、路线）"
+    ]
+  },
+  {
+    "name": "biarpun",
+    "trans": [
+      "连. 纵使，哪怕……也（较随意）"
+    ]
+  },
+  {
+    "name": "sama sekali",
+    "trans": [
+      "副. 完全，根本（多和否定词连用）"
+    ]
+  },
+  {
+    "name": "satu-satunya",
+    "trans": [
+      "形. 唯一的"
+    ]
+  },
+  {
+    "name": "belum tentu",
+    "trans": [
+      "短语. 不一定，未必"
+    ]
+  },
+  {
+    "name": "kalau begitu",
+    "trans": [
+      "短语. 既然这样，那么"
+    ]
+  },
+  {
+    "name": "meskipun begitu",
+    "trans": [
+      "短语. 尽管如此"
+    ]
+  },
+  {
+    "name": "maka dari itu",
+    "trans": [
+      "短语. 正因如此，所以"
+    ]
+  },
+  {
+    "name": "bukannya",
+    "trans": [
+      "副. 不但不……（反而），非但没有"
+    ]
+  },
+  {
+    "name": "alih-alih",
+    "trans": [
+      "连. 没有……而是……，与其……不如……"
+    ]
+  },
+  {
+    "name": "begitu saja",
+    "trans": [
+      "短语. 就那样，随随便便地"
+    ]
+  },
+  {
+    "name": "jauh lebih",
+    "trans": [
+      "短语. ……得多"
+    ]
+  },
+  {
+    "name": "nyatanya",
+    "trans": [
+      "副. 事实上，结果却是"
+    ]
+  },
+  {
+    "name": "konon",
+    "trans": [
+      "副. 据说，相传"
+    ]
+  },
+  {
+    "name": "katanya",
+    "trans": [
+      "副. 听说，据他说"
+    ]
+  },
+  {
+    "name": "awalnya",
+    "trans": [
+      "副. 最初，开头的时候"
+    ]
+  },
+  {
+    "name": "sampai sekarang",
+    "trans": [
+      "短语. 至今，直到现在"
+    ]
+  },
+  {
+    "name": "kelak",
+    "trans": [
+      "副. 将来，日后（较书面）"
+    ]
+  },
+  {
+    "name": "esok",
+    "trans": [
+      "名. 明天；未来的日子（较书面）"
+    ]
+  },
+  {
+    "name": "keesokan harinya",
+    "trans": [
+      "短语. 第二天（叙述过去的事）"
+    ]
+  },
+  {
+    "name": "setiap saat",
+    "trans": [
+      "短语. 时时刻刻，任何时候"
+    ]
+  },
+  {
+    "name": "sewaktu-waktu",
+    "trans": [
+      "副. 随时（可能发生）"
+    ]
+  },
+  {
+    "name": "sepanjang hari",
+    "trans": [
+      "短语. 整天，一天到晚"
+    ]
+  },
+  {
+    "name": "semalaman",
+    "trans": [
+      "副. 整夜，一个通宵"
+    ]
+  },
+  {
+    "name": "berjam-jam",
+    "trans": [
+      "副. 好几个小时"
+    ]
+  },
+  {
+    "name": "berhari-hari",
+    "trans": [
+      "副. 好些天，连日"
+    ]
+  },
+  {
+    "name": "bertahun-tahun",
+    "trans": [
+      "副. 好多年，多年来"
+    ]
+  },
+  {
+    "name": "pekan",
+    "trans": [
+      "名. 周，星期（书面、新闻）"
+    ]
+  },
+  {
+    "name": "dekade",
+    "trans": [
+      "名. 十年"
+    ]
+  },
+  {
+    "name": "generasi",
+    "trans": [
+      "名. 一代人；世代"
+    ]
+  },
+  {
+    "name": "periode",
+    "trans": [
+      "名. 任期，届；时期，阶段"
+    ]
+  },
+  {
+    "name": "jangka panjang",
+    "trans": [
+      "名. 长期"
+    ]
+  },
+  {
+    "name": "sedini mungkin",
+    "trans": [
+      "短语. 越早越好，尽早"
+    ]
+  },
+  {
+    "name": "mengakhiri",
+    "trans": [
+      "动. 结束，终止"
+    ]
+  },
+  {
+    "name": "berakhir",
+    "trans": [
+      "动. 结束，告终"
+    ]
+  },
+  {
+    "name": "berlanjut",
+    "trans": [
+      "动. 继续下去，延续"
+    ]
+  },
+  {
+    "name": "sepertiga",
+    "trans": [
+      "数. 三分之一"
+    ]
+  },
+  {
+    "name": "puluhan",
+    "trans": [
+      "数. 几十"
+    ]
+  },
+  {
+    "name": "jutaan",
+    "trans": [
+      "数. 几百万，数以百万计"
+    ]
+  },
+  {
+    "name": "sekelompok",
+    "trans": [
+      "数. 一群，一组"
+    ]
+  },
+  {
+    "name": "sedikit pun",
+    "trans": [
+      "短语. 一点儿也（不）"
+    ]
+  },
+  {
+    "name": "satu pun",
+    "trans": [
+      "短语. 一个也（没有）"
+    ]
+  },
+  {
+    "name": "sebatang",
+    "trans": [
+      "数. 一根，一支，一棵"
+    ]
+  },
+  {
+    "name": "sehelai",
+    "trans": [
+      "数. 一张，一片，一条（薄的东西）"
+    ]
+  },
+  {
+    "name": "segelas",
+    "trans": [
+      "数. 一杯（水、牛奶等，用玻璃杯装）"
+    ]
+  },
+  {
+    "name": "secangkir",
+    "trans": [
+      "数. 一杯（咖啡、茶等，用带把的杯子装）"
+    ]
+  },
+  {
+    "name": "setumpuk",
+    "trans": [
+      "数. 一摞，一大堆"
+    ]
+  },
+  {
+    "name": "ganda",
+    "trans": [
+      "形. 双重的，成倍的"
+    ]
+  },
+  {
+    "name": "berturut-turut",
+    "trans": [
+      "副. 接连，连续"
+    ]
+  },
+  {
+    "name": "berulang kali",
+    "trans": [
+      "短语. 一再，反复多次"
+    ]
+  },
+  {
+    "name": "segi",
+    "trans": [
+      "名. 方面，角度"
+    ]
+  },
+  {
+    "name": "aspek",
+    "trans": [
+      "名. 方面（一件事的一个部分）"
+    ]
+  },
+  {
+    "name": "faktor",
+    "trans": [
+      "名. 因素"
+    ]
+  },
+  {
+    "name": "ciri",
+    "trans": [
+      "名. 特征，特点"
+    ]
+  },
+  {
+    "name": "ciri khas",
+    "trans": [
+      "名. 独特之处，标志性的特色"
+    ]
+  },
+  {
+    "name": "golongan",
+    "trans": [
+      "名. （血）型，类别；阶层"
+    ]
+  },
+  {
+    "name": "tingkat",
+    "trans": [
+      "名. 层次，级别；（楼）层"
+    ]
+  },
+  {
+    "name": "bidang",
+    "trans": [
+      "名. 领域，方面"
+    ]
+  },
+  {
+    "name": "segala sesuatu",
+    "trans": [
+      "代. 一切事物"
+    ]
+  },
+  {
+    "name": "lebih suka",
+    "trans": [
+      "短语. 更喜欢，宁愿"
+    ]
+  },
+  {
+    "name": "gemar",
+    "trans": [
+      "动. 爱好，喜欢做（某事）"
+    ]
+  },
+  {
+    "name": "kegemaran",
+    "trans": [
+      "名. 爱好，嗜好；最爱的"
+    ]
+  },
+  {
+    "name": "kesukaan",
+    "trans": [
+      "名. 最喜欢的东西"
+    ]
+  },
+  {
+    "name": "kesayangan",
+    "trans": [
+      "形. 心爱的，宠爱的"
+    ]
+  },
+  {
+    "name": "menyayangi",
+    "trans": [
+      "动. 疼爱，爱护"
+    ]
+  },
+  {
+    "name": "kasih sayang",
+    "trans": [
+      "名. 关爱，疼爱之情"
+    ]
+  },
+  {
+    "name": "merindukan",
+    "trans": [
+      "动. 想念，思念"
+    ]
+  },
+  {
+    "name": "kekasih",
+    "trans": [
+      "名. 恋人，心上人（比日常说法文雅）"
+    ]
+  },
+  {
+    "name": "tergila-gila",
+    "trans": [
+      "动. 迷得神魂颠倒"
+    ]
+  },
+  {
+    "name": "kecanduan",
+    "trans": [
+      "动. 上瘾，沉迷；名. 瘾"
+    ]
+  },
+  {
+    "name": "tergoda",
+    "trans": [
+      "动. 动心，忍不住被诱惑"
+    ]
+  },
+  {
+    "name": "menggoda",
+    "trans": [
+      "动. 逗弄；引诱；形. 诱人的"
+    ]
+  },
+  {
+    "name": "mengagumi",
+    "trans": [
+      "动. 钦佩，欣赏"
+    ]
+  },
+  {
+    "name": "mengagumkan",
+    "trans": [
+      "形. 令人钦佩的"
+    ]
+  },
+  {
+    "name": "menakjubkan",
+    "trans": [
+      "形. 令人惊叹的，奇妙的"
+    ]
+  },
+  {
+    "name": "mengesankan",
+    "trans": [
+      "形. 给人印象深刻的"
+    ]
+  },
+  {
+    "name": "terkesan",
+    "trans": [
+      "动. 留下深刻印象，被打动；显得"
+    ]
+  },
+  {
+    "name": "berkesan",
+    "trans": [
+      "形. 令人难忘的"
+    ]
+  },
+  {
+    "name": "terpesona",
+    "trans": [
+      "动. 着迷，看呆了"
+    ]
+  },
+  {
+    "name": "mengharukan",
+    "trans": [
+      "形. 感人的"
+    ]
+  },
+  {
+    "name": "membahagiakan",
+    "trans": [
+      "动. 使人幸福"
+    ]
+  },
+  {
+    "name": "membanggakan",
+    "trans": [
+      "形. 令人自豪的；动. 以……为荣"
+    ]
+  },
+  {
+    "name": "kebanggaan",
+    "trans": [
+      "名. 骄傲，引以为荣的人或事物"
+    ]
+  },
+  {
+    "name": "memuaskan",
+    "trans": [
+      "形. 令人满意的"
+    ]
+  },
+  {
+    "name": "menghibur",
+    "trans": [
+      "动. 安慰；逗乐，供人消遣"
+    ]
+  },
+  {
+    "name": "menenangkan",
+    "trans": [
+      "动. 使平静，安抚"
+    ]
+  },
+  {
+    "name": "ketenangan",
+    "trans": [
+      "名. 宁静，平静"
+    ]
+  },
+  {
+    "name": "optimistis",
+    "trans": [
+      "形. 乐观的"
+    ]
+  },
+  {
+    "name": "pesimistis",
+    "trans": [
+      "形. 悲观的"
+    ]
+  },
+  {
+    "name": "antusias",
+    "trans": [
+      "形. 热情高涨的，积极的"
+    ]
+  },
+  {
+    "name": "niat",
+    "trans": [
+      "名. 打算，意图"
+    ]
+  },
+  {
+    "name": "berniat",
+    "trans": [
+      "动. 打算，存心"
+    ]
+  },
+  {
+    "name": "bermaksud",
+    "trans": [
+      "动. 有意，想要（较正式）"
+    ]
+  },
+  {
+    "name": "tekad",
+    "trans": [
+      "名. 决心"
+    ]
+  },
+  {
+    "name": "bertekad",
+    "trans": [
+      "动. 下定决心"
+    ]
+  },
+  {
+    "name": "tulus",
+    "trans": [
+      "形. 真诚的，发自内心的"
+    ]
+  },
+  {
+    "name": "kesedihan",
+    "trans": [
+      "名. 悲伤"
+    ]
+  },
+  {
+    "name": "menderita",
+    "trans": [
+      "动. 受苦；患（病）"
+    ]
+  },
+  {
+    "name": "penderitaan",
+    "trans": [
+      "名. 痛苦，苦难"
+    ]
+  },
+  {
+    "name": "kemarahan",
+    "trans": [
+      "名. 愤怒，怒火"
+    ]
+  },
+  {
+    "name": "mengamuk",
+    "trans": [
+      "动. 大发雷霆，发狂"
+    ]
+  },
+  {
+    "name": "jengkel",
+    "trans": [
+      "形. 恼火的，气不打一处来的"
+    ]
+  },
+  {
+    "name": "membenci",
+    "trans": [
+      "动. 恨，讨厌"
+    ]
+  },
+  {
+    "name": "kebencian",
+    "trans": [
+      "名. 仇恨"
+    ]
+  },
+  {
+    "name": "muak",
+    "trans": [
+      "形. 厌烦透了，反感"
+    ]
+  },
+  {
+    "name": "menjijikkan",
+    "trans": [
+      "形. 令人恶心的"
+    ]
+  },
+  {
+    "name": "dendam",
+    "trans": [
+      "名. 怨恨，仇"
+    ]
+  },
+  {
+    "name": "balas dendam",
+    "trans": [
+      "名. 报仇，报复"
+    ]
+  },
+  {
+    "name": "mengecewakan",
+    "trans": [
+      "形. 令人失望的；动. 使失望"
+    ]
+  },
+  {
+    "name": "penyesalan",
+    "trans": [
+      "名. 后悔，悔意"
+    ]
+  },
+  {
+    "name": "frustrasi",
+    "trans": [
+      "形. 沮丧的，受挫的"
+    ]
+  },
+  {
+    "name": "kekhawatiran",
+    "trans": [
+      "名. 担忧，顾虑"
+    ]
+  },
+  {
+    "name": "mengkhawatirkan",
+    "trans": [
+      "动. 担心（某人某事）；形. 令人担忧的"
+    ]
+  },
+  {
+    "name": "mengejutkan",
+    "trans": [
+      "形. 令人吃惊的；动. 使吃惊"
+    ]
+  },
+  {
+    "name": "membingungkan",
+    "trans": [
+      "形. 令人糊涂的，难懂的"
+    ]
+  },
+  {
+    "name": "kebingungan",
+    "trans": [
+      "动. 不知所措；名. 困惑"
+    ]
+  },
+  {
+    "name": "melelahkan",
+    "trans": [
+      "形. 累人的"
+    ]
+  },
+  {
+    "name": "canggung",
+    "trans": [
+      "形. 不自在的，拘束的；笨拙的"
+    ]
+  },
+  {
+    "name": "segan",
+    "trans": [
+      "形. 不好意思，有所顾忌"
+    ]
+  },
+  {
+    "name": "enggan",
+    "trans": [
+      "形. 不情愿的"
+    ]
+  },
+  {
+    "name": "curiga",
+    "trans": [
+      "动. 怀疑，起疑心"
+    ]
+  },
+  {
+    "name": "mencurigakan",
+    "trans": [
+      "形. 可疑的"
+    ]
+  },
+  {
+    "name": "prasangka",
+    "trans": [
+      "名. 偏见，成见"
+    ]
+  },
+  {
+    "name": "meyakinkan",
+    "trans": [
+      "动. 使相信，说服；形. 有说服力的"
+    ]
+  },
+  {
+    "name": "keyakinan",
+    "trans": [
+      "名. 信念，信心"
+    ]
+  },
+  {
+    "name": "keraguan",
+    "trans": [
+      "名. 疑虑，犹豫"
+    ]
+  },
+  {
+    "name": "meragukan",
+    "trans": [
+      "动. 对……有疑问；形. 靠不住的"
+    ]
+  },
+  {
+    "name": "mengasihani",
+    "trans": [
+      "动. 怜悯，可怜"
+    ]
+  },
+  {
+    "name": "belas kasihan",
+    "trans": [
+      "名. 怜悯心"
+    ]
+  },
+  {
+    "name": "simpati",
+    "trans": [
+      "名. 同情；好感"
+    ]
+  },
+  {
+    "name": "rasa",
+    "trans": [
+      "名. 感觉，滋味；味道"
+    ]
+  },
+  {
+    "name": "rasa ingin tahu",
+    "trans": [
+      "名. 好奇心"
+    ]
+  },
+  {
+    "name": "rasa bersalah",
+    "trans": [
+      "名. 负罪感，内疚"
+    ]
+  },
+  {
+    "name": "suasana hati",
+    "trans": [
+      "名. 心情，情绪"
+    ]
+  },
+  {
+    "name": "tidak tahan",
+    "trans": [
+      "短语. 受不了，忍不住"
+    ]
+  },
+  {
+    "name": "menyesali",
+    "trans": [
+      "动. 对（做过的事）感到后悔"
+    ]
+  },
+  {
+    "name": "kepribadian",
+    "trans": [
+      "名. 性格，个性"
+    ]
+  },
+  {
+    "name": "karakter",
+    "trans": [
+      "名. 品格，个性；（影视、游戏里的）人物"
+    ]
+  },
+  {
+    "name": "watak",
+    "trans": [
+      "名. 秉性，天性"
+    ]
+  },
+  {
+    "name": "perilaku",
+    "trans": [
+      "名. 行为，举止"
+    ]
+  },
+  {
+    "name": "tingkah laku",
+    "trans": [
+      "名. 举动，言行表现"
+    ]
+  },
+  {
+    "name": "perbuatan",
+    "trans": [
+      "名. 所作所为"
+    ]
+  },
+  {
+    "name": "berbuat",
+    "trans": [
+      "动. 做（好事、坏事），作为"
+    ]
+  },
+  {
+    "name": "bersikap",
+    "trans": [
+      "动. 采取……的态度"
+    ]
+  },
+  {
+    "name": "keberanian",
+    "trans": [
+      "名. 勇气"
+    ]
+  },
+  {
+    "name": "pemberani",
+    "trans": [
+      "名. 勇敢的人"
+    ]
+  },
+  {
+    "name": "pengecut",
+    "trans": [
+      "名. 胆小鬼，懦夫"
+    ]
+  },
+  {
+    "name": "penyabar",
+    "trans": [
+      "名. 有耐心的人"
+    ]
+  },
+  {
+    "name": "kesabaran",
+    "trans": [
+      "名. 耐心"
+    ]
+  },
+  {
+    "name": "bersabar",
+    "trans": [
+      "动. 耐心等候，忍耐"
+    ]
+  },
+  {
+    "name": "kejujuran",
+    "trans": [
+      "名. 诚实"
+    ]
+  },
+  {
+    "name": "kesetiaan",
+    "trans": [
+      "名. 忠诚"
+    ]
+  },
+  {
+    "name": "kecerdasan",
+    "trans": [
+      "名. 智力，聪明"
+    ]
+  },
+  {
+    "name": "keahlian",
+    "trans": [
+      "名. 专长，本领"
+    ]
+  },
+  {
+    "name": "bijak",
+    "trans": [
+      "形. 明智的"
+    ]
+  },
+  {
+    "name": "cerdik",
+    "trans": [
+      "形. 机灵的，足智多谋的"
+    ]
+  },
+  {
+    "name": "pandai",
+    "trans": [
+      "形. 聪明的，擅长的"
+    ]
+  },
+  {
+    "name": "mahir",
+    "trans": [
+      "形. 熟练的，精通的"
+    ]
+  },
+  {
+    "name": "tekun",
+    "trans": [
+      "形. 勤奋专心的，有恒心的"
+    ]
+  },
+  {
+    "name": "ulet",
+    "trans": [
+      "形. 坚韧不拔的，肯吃苦的"
+    ]
+  },
+  {
+    "name": "gigih",
+    "trans": [
+      "形. 顽强的，不懈的"
+    ]
+  },
+  {
+    "name": "tangguh",
+    "trans": [
+      "形. 坚强的，强悍的"
+    ]
+  },
+  {
+    "name": "tabah",
+    "trans": [
+      "形. 坚忍的（面对不幸）"
+    ]
+  },
+  {
+    "name": "cermat",
+    "trans": [
+      "形. 细致的，仔细的"
+    ]
+  },
+  {
+    "name": "gagah",
+    "trans": [
+      "形. 威武的，英姿飒爽的"
+    ]
+  },
+  {
+    "name": "anggun",
+    "trans": [
+      "形. 优雅的，端庄的"
+    ]
+  },
+  {
+    "name": "lincah",
+    "trans": [
+      "形. 敏捷的，活泼好动的"
+    ]
+  },
+  {
+    "name": "humoris",
+    "trans": [
+      "形. 幽默的，风趣的"
+    ]
+  },
+  {
+    "name": "dermawan",
+    "trans": [
+      "形. 乐善好施的，慷慨的"
+    ]
+  },
+  {
+    "name": "patuh",
+    "trans": [
+      "形. 听话的，服从的"
+    ]
+  },
+  {
+    "name": "taat",
+    "trans": [
+      "形. 守规矩的；虔诚的"
+    ]
+  },
+  {
+    "name": "serakah",
+    "trans": [
+      "形. 贪心的"
+    ]
+  },
+  {
+    "name": "rakus",
+    "trans": [
+      "形. 贪吃的，贪得无厌的"
+    ]
+  },
+  {
+    "name": "munafik",
+    "trans": [
+      "形. 虚伪的；名. 伪君子"
+    ]
+  },
+  {
+    "name": "pembohong",
+    "trans": [
+      "名. 爱说谎的人，骗子"
+    ]
+  },
+  {
+    "name": "penipu",
+    "trans": [
+      "名. 骗子（骗钱骗物的）"
+    ]
+  },
+  {
+    "name": "pecundang",
+    "trans": [
+      "名. 失败者，窝囊废（骂人）"
+    ]
+  },
+  {
+    "name": "bajingan",
+    "trans": [
+      "名. 流氓，混蛋（粗话）"
+    ]
+  },
+  {
+    "name": "sialan",
+    "trans": [
+      "感. 该死，可恶（粗话）"
+    ]
+  },
+  {
+    "name": "brengsek",
+    "trans": [
+      "形. 混账的（骂人的粗话）"
+    ]
+  },
+  {
+    "name": "gegabah",
+    "trans": [
+      "形. 轻率的，冒失的"
+    ]
+  },
+  {
+    "name": "acuh tak acuh",
+    "trans": [
+      "形. 漠不关心的"
+    ]
+  },
+  {
+    "name": "lugu",
+    "trans": [
+      "形. 单纯朴实的，不懂世故的"
+    ]
+  },
+  {
+    "name": "iseng",
+    "trans": [
+      "形. 闲着没事的，恶作剧的"
+    ]
+  },
+  {
+    "name": "sok",
+    "trans": [
+      "副. 装作，自以为（很……）"
+    ]
+  },
+  {
+    "name": "curang",
+    "trans": [
+      "形. 作弊的，耍赖的"
+    ]
+  },
+  {
+    "name": "waras",
+    "trans": [
+      "形. 神志正常的"
+    ]
+  },
+  {
+    "name": "lengah",
+    "trans": [
+      "形. 松懈的，大意的"
+    ]
+  },
+  {
+    "name": "ambisius",
+    "trans": [
+      "形. 有野心的，雄心勃勃的"
+    ]
+  },
+  {
+    "name": "agresif",
+    "trans": [
+      "形. 好斗的，咄咄逼人的"
+    ]
+  },
+  {
+    "name": "menyebalkan",
+    "trans": [
+      "形. 讨厌的，烦人的"
+    ]
+  },
+  {
+    "name": "rupa",
+    "trans": [
+      "名. 外貌，模样；样子"
+    ]
+  },
+  {
+    "name": "pesona",
+    "trans": [
+      "名. 魅力"
+    ]
+  },
+  {
+    "name": "berambut",
+    "trans": [
+      "动. 留着……的头发"
+    ]
+  },
+  {
+    "name": "berbau",
+    "trans": [
+      "动. 有……气味；发臭"
+    ]
+  },
+  {
+    "name": "berwarna",
+    "trans": [
+      "动. ……颜色的；彩色的"
+    ]
+  },
+  {
+    "name": "bersifat",
+    "trans": [
+      "动. 具有……的性质"
+    ]
+  },
+  {
+    "name": "terkemuka",
+    "trans": [
+      "形. 著名的，一流的"
+    ]
+  },
+  {
+    "name": "misterius",
+    "trans": [
+      "形. 神秘的"
+    ]
+  },
+  {
+    "name": "mengagetkan",
+    "trans": [
+      "动. 吓人一跳"
+    ]
+  },
+  {
+    "name": "sakit hati",
+    "trans": [
+      "形. 伤心的，心里受伤的"
+    ]
+  },
+  {
+    "name": "kebodohan",
+    "trans": [
+      "名. 愚蠢，傻事"
+    ]
+  },
+  {
+    "name": "keramahan",
+    "trans": [
+      "名. 热情好客"
+    ]
+  },
+  {
+    "name": "karier",
+    "trans": [
+      "名. 职业生涯，事业"
+    ]
+  },
+  {
+    "name": "profesi",
+    "trans": [
+      "名. 职业（多指专业性的）"
+    ]
+  },
+  {
+    "name": "pangkat",
+    "trans": [
+      "名. 军衔，等级"
+    ]
+  },
+  {
+    "name": "lamaran",
+    "trans": [
+      "名. 求职申请；求婚"
+    ]
+  },
+  {
+    "name": "riwayat hidup",
+    "trans": [
+      "名. 简历"
+    ]
+  },
+  {
+    "name": "mewawancarai",
+    "trans": [
+      "动. 采访；面试"
+    ]
+  },
+  {
+    "name": "paruh waktu",
+    "trans": [
+      "形. 兼职的，非全日的"
+    ]
+  },
+  {
+    "name": "penuh waktu",
+    "trans": [
+      "形. 全职的"
+    ]
+  },
+  {
+    "name": "kerja keras",
+    "trans": [
+      "名. 辛勤努力"
+    ]
+  },
+  {
+    "name": "kesibukan",
+    "trans": [
+      "名. 忙碌；手头的事"
+    ]
+  },
+  {
+    "name": "majikan",
+    "trans": [
+      "名. 雇主，东家"
+    ]
+  },
+  {
+    "name": "pensiun",
+    "trans": [
+      "动. 退休"
+    ]
+  },
+  {
+    "name": "pengangguran",
+    "trans": [
+      "名. 失业；失业者"
+    ]
+  },
+  {
+    "name": "nafkah",
+    "trans": [
+      "名. 养家的钱，生计"
+    ]
+  },
+  {
+    "name": "pendapatan",
+    "trans": [
+      "名. 收入"
+    ]
+  },
+  {
+    "name": "memperoleh",
+    "trans": [
+      "动. 获得，取得（正式）"
+    ]
+  },
+  {
+    "name": "meraih",
+    "trans": [
+      "动. 夺得，赢得；伸手够"
+    ]
+  },
+  {
+    "name": "prestasi",
+    "trans": [
+      "名. 成绩，成就"
+    ]
+  },
+  {
+    "name": "kemajuan",
+    "trans": [
+      "名. 进步，进展"
+    ]
+  },
+  {
+    "name": "kegagalan",
+    "trans": [
+      "名. 失败"
+    ]
+  },
+  {
+    "name": "tantangan",
+    "trans": [
+      "名. 挑战"
+    ]
+  },
+  {
+    "name": "menantang",
+    "trans": [
+      "动. 向……挑战；形. 有挑战性的"
+    ]
+  },
+  {
+    "name": "peluang",
+    "trans": [
+      "名. 机遇，机会"
+    ]
+  },
+  {
+    "name": "bersaing",
+    "trans": [
+      "动. 竞争"
+    ]
+  },
+  {
+    "name": "persaingan",
+    "trans": [
+      "名. 竞争（名词）"
+    ]
+  },
+  {
+    "name": "ketat",
+    "trans": [
+      "形. 严格的，严密的；紧身的"
+    ]
+  },
+  {
+    "name": "swasta",
+    "trans": [
+      "形. 私营的，民办的"
+    ]
+  },
+  {
+    "name": "motivasi",
+    "trans": [
+      "名. 动力，动机"
+    ]
+  },
+  {
+    "name": "profesional",
+    "trans": [
+      "形. 专业的，职业的"
+    ]
+  },
+  {
+    "name": "arsitek",
+    "trans": [
+      "名. 建筑师"
+    ]
+  },
+  {
+    "name": "merancang",
+    "trans": [
+      "动. 设计"
+    ]
+  },
+  {
+    "name": "pakar",
+    "trans": [
+      "名. 专家，权威"
+    ]
+  },
+  {
+    "name": "ahli",
+    "trans": [
+      "名. 行家，专门人才；形. 精通的"
+    ]
+  },
+  {
+    "name": "doktor",
+    "trans": [
+      "名. 博士"
+    ]
+  },
+  {
+    "name": "sarjana",
+    "trans": [
+      "名. 大学毕业生，学士"
+    ]
+  },
+  {
+    "name": "fotografer",
+    "trans": [
+      "名. 摄影师"
+    ]
+  },
+  {
+    "name": "relawan",
+    "trans": [
+      "名. 志愿者"
+    ]
+  },
+  {
+    "name": "sukarela",
+    "trans": [
+      "形. 自愿的，义务的"
+    ]
+  },
+  {
+    "name": "perguruan tinggi",
+    "trans": [
+      "名. 高等院校"
+    ]
+  },
+  {
+    "name": "fakultas",
+    "trans": [
+      "名. 学院，系"
+    ]
+  },
+  {
+    "name": "SMA",
+    "trans": [
+      "名. 高中（缩写）"
+    ]
+  },
+  {
+    "name": "SMP",
+    "trans": [
+      "名. 初中（缩写）"
+    ]
+  },
+  {
+    "name": "SD",
+    "trans": [
+      "名. 小学（缩写）"
+    ]
+  },
+  {
+    "name": "TK",
+    "trans": [
+      "名. 幼儿园（缩写）"
+    ]
+  },
+  {
+    "name": "bersekolah",
+    "trans": [
+      "动. 上学"
+    ]
+  },
+  {
+    "name": "lulusan",
+    "trans": [
+      "名. 毕业生（某校或某级的）"
+    ]
+  },
+  {
+    "name": "kursus",
+    "trans": [
+      "名. 培训班，课程"
+    ]
+  },
+  {
+    "name": "seminar",
+    "trans": [
+      "名. 研讨会，专题讲座"
+    ]
+  },
+  {
+    "name": "presentasi",
+    "trans": [
+      "名. 演示，课堂报告"
+    ]
+  },
+  {
+    "name": "makalah",
+    "trans": [
+      "名. 论文，课程报告"
+    ]
+  },
+  {
+    "name": "karangan",
+    "trans": [
+      "名. 作文；作品"
+    ]
+  },
+  {
+    "name": "naskah",
+    "trans": [
+      "名. 稿子，剧本"
+    ]
+  },
+  {
+    "name": "pidato",
+    "trans": [
+      "名. 演讲，讲话"
+    ]
+  },
+  {
+    "name": "paragraf",
+    "trans": [
+      "名. 段落"
+    ]
+  },
+  {
+    "name": "halaman depan",
+    "trans": [
+      "名. 首页，头版；前院"
+    ]
+  },
+  {
+    "name": "bab",
+    "trans": [
+      "名. 章"
+    ]
+  },
+  {
+    "name": "artikel",
+    "trans": [
+      "名. 文章"
+    ]
+  },
+  {
+    "name": "teks",
+    "trans": [
+      "名. 文本，课文"
+    ]
+  },
+  {
+    "name": "kesimpulan",
+    "trans": [
+      "名. 结论"
+    ]
+  },
+  {
+    "name": "menyimpulkan",
+    "trans": [
+      "动. 得出结论，归纳"
+    ]
+  },
+  {
+    "name": "rumus",
+    "trans": [
+      "名. 公式"
+    ]
+  },
+  {
+    "name": "ungkapan",
+    "trans": [
+      "名. 表达方式，说法"
+    ]
+  },
+  {
+    "name": "peribahasa",
+    "trans": [
+      "名. 谚语"
+    ]
+  },
+  {
+    "name": "makna",
+    "trans": [
+      "名. 含义，意味"
+    ]
+  },
+  {
+    "name": "ejaan",
+    "trans": [
+      "名. 拼写"
+    ]
+  },
+  {
+    "name": "logat",
+    "trans": [
+      "名. 口音"
+    ]
+  },
+  {
+    "name": "bahasa daerah",
+    "trans": [
+      "名. 地方语言，方言"
+    ]
+  },
+  {
+    "name": "bahasa asing",
+    "trans": [
+      "名. 外语"
+    ]
+  },
+  {
+    "name": "bahasa ibu",
+    "trans": [
+      "名. 母语"
+    ]
+  },
+  {
+    "name": "sastra",
+    "trans": [
+      "名. 文学"
+    ]
+  },
+  {
+    "name": "kesenian",
+    "trans": [
+      "名. 艺术（多指传统表演艺术）"
+    ]
+  },
+  {
+    "name": "menuntut ilmu",
+    "trans": [
+      "动. 求学"
+    ]
+  },
+  {
+    "name": "merantau",
+    "trans": [
+      "动. 离开家乡去外地谋生、求学"
+    ]
+  },
+  {
+    "name": "bimbingan",
+    "trans": [
+      "名. 指导，辅导"
+    ]
+  },
+  {
+    "name": "pembimbing",
+    "trans": [
+      "名. 导师，指导者"
+    ]
+  },
+  {
+    "name": "konsentrasi",
+    "trans": [
+      "名. 专心，注意力"
+    ]
+  },
+  {
+    "name": "berkonsentrasi",
+    "trans": [
+      "动. 集中精神"
+    ]
+  },
+  {
+    "name": "menyontek",
+    "trans": [
+      "动. 考试作弊，抄别人的"
+    ]
+  },
+  {
+    "name": "les",
+    "trans": [
+      "名. 课外补习，私人课"
+    ]
+  },
+  {
+    "name": "teladan",
+    "trans": [
+      "名. 榜样"
+    ]
+  },
+  {
+    "name": "petualangan",
+    "trans": [
+      "名. 冒险，历险"
+    ]
+  },
+  {
+    "name": "menjelajahi",
+    "trans": [
+      "动. 探索，走遍"
+    ]
+  },
+  {
+    "name": "berkeliling",
+    "trans": [
+      "动. 四处转，环游"
+    ]
+  },
+  {
+    "name": "melihat-lihat",
+    "trans": [
+      "动. 随便看看，参观"
+    ]
+  },
+  {
+    "name": "mampir",
+    "trans": [
+      "动. 顺路去一下"
+    ]
+  },
+  {
+    "name": "menempuh",
+    "trans": [
+      "动. 走完（路程）；经历"
+    ]
+  },
+  {
+    "name": "melintasi",
+    "trans": [
+      "动. 穿越，横过"
+    ]
+  },
+  {
+    "name": "menyusuri",
+    "trans": [
+      "动. 沿着……走"
+    ]
+  },
+  {
+    "name": "menyeberangi",
+    "trans": [
+      "动. 渡过，越过（河、路、海）"
+    ]
+  },
+  {
+    "name": "melangkah",
+    "trans": [
+      "动. 迈步"
+    ]
+  },
+  {
+    "name": "bergegas",
+    "trans": [
+      "动. 急忙（去做）"
+    ]
+  },
+  {
+    "name": "terburu-buru",
+    "trans": [
+      "形. 匆匆忙忙的"
+    ]
+  },
+  {
+    "name": "berputar",
+    "trans": [
+      "动. 转动，旋转"
+    ]
+  },
+  {
+    "name": "mengelilingi",
+    "trans": [
+      "动. 环绕，围着"
+    ]
+  },
+  {
+    "name": "berbalik",
+    "trans": [
+      "动. 转身，掉头"
+    ]
+  },
+  {
+    "name": "melambaikan",
+    "trans": [
+      "动. 挥动（手、旗）"
+    ]
+  },
+  {
+    "name": "merangkak",
+    "trans": [
+      "动. 爬行"
+    ]
+  },
+  {
+    "name": "berbaring",
+    "trans": [
+      "动. 躺着"
+    ]
+  },
+  {
+    "name": "berlutut",
+    "trans": [
+      "动. 跪下"
+    ]
+  },
+  {
+    "name": "membungkuk",
+    "trans": [
+      "动. 弯腰，鞠躬"
+    ]
+  },
+  {
+    "name": "menoleh",
+    "trans": [
+      "动. 回头，转过头"
+    ]
+  },
+  {
+    "name": "melirik",
+    "trans": [
+      "动. 瞟，用眼角看"
+    ]
+  },
+  {
+    "name": "mengintip",
+    "trans": [
+      "动. 偷看"
+    ]
+  },
+  {
+    "name": "mengamati",
+    "trans": [
+      "动. 观察"
+    ]
+  },
+  {
+    "name": "memandang",
+    "trans": [
+      "动. 望着，注视"
+    ]
+  },
+  {
+    "name": "menyaksikan",
+    "trans": [
+      "动. 观看；目睹"
+    ]
+  },
+  {
+    "name": "tampak",
+    "trans": [
+      "动. 看得见；显得"
+    ]
+  },
+  {
+    "name": "muncul",
+    "trans": [
+      "动. 出现，露面"
+    ]
+  },
+  {
+    "name": "lenyap",
+    "trans": [
+      "动. 消失，不见踪影"
+    ]
+  },
+  {
+    "name": "mengapung",
+    "trans": [
+      "动. 漂浮"
+    ]
+  },
+  {
+    "name": "hanyut",
+    "trans": [
+      "动. 被水冲走"
+    ]
+  },
+  {
+    "name": "melayang",
+    "trans": [
+      "动. 飘浮，在空中飞舞"
+    ]
+  },
+  {
+    "name": "tergelincir",
+    "trans": [
+      "动. 滑倒，滑出"
+    ]
+  },
+  {
+    "name": "terjebak",
+    "trans": [
+      "动. 被困住；中圈套"
+    ]
+  },
+  {
+    "name": "bermalam",
+    "trans": [
+      "动. 过夜"
+    ]
+  },
+  {
+    "name": "tenda",
+    "trans": [
+      "名. 帐篷"
+    ]
+  },
+  {
+    "name": "ransel",
+    "trans": [
+      "名. 双肩背包"
+    ]
+  },
+  {
+    "name": "bekal",
+    "trans": [
+      "名. 自带的饭；路上带的吃用"
+    ]
+  },
+  {
+    "name": "api unggun",
+    "trans": [
+      "名. 篝火"
+    ]
+  },
+  {
+    "name": "kompas",
+    "trans": [
+      "名. 指南针"
+    ]
+  },
+  {
+    "name": "jurang",
+    "trans": [
+      "名. 悬崖，深谷"
+    ]
+  },
+  {
+    "name": "rawa",
+    "trans": [
+      "名. 沼泽"
+    ]
+  },
+  {
+    "name": "sumur",
+    "trans": [
+      "名. 水井"
+    ]
+  },
+  {
+    "name": "teluk",
+    "trans": [
+      "名. 海湾"
+    ]
+  },
+  {
+    "name": "muara",
+    "trans": [
+      "名. 河口"
+    ]
+  },
+  {
+    "name": "selat",
+    "trans": [
+      "名. 海峡"
+    ]
+  },
+  {
+    "name": "pesisir",
+    "trans": [
+      "名. 沿海地带"
+    ]
+  },
+  {
+    "name": "kepulauan",
+    "trans": [
+      "名. 群岛"
+    ]
+  },
+  {
+    "name": "daratan",
+    "trans": [
+      "名. 陆地"
+    ]
+  },
+  {
+    "name": "dataran tinggi",
+    "trans": [
+      "名. 高原"
+    ]
+  },
+  {
+    "name": "kutub",
+    "trans": [
+      "名. （南、北）极"
+    ]
+  },
+  {
+    "name": "khatulistiwa",
+    "trans": [
+      "名. 赤道"
+    ]
+  },
+  {
+    "name": "iklim",
+    "trans": [
+      "名. 气候"
+    ]
+  },
+  {
+    "name": "kekeringan",
+    "trans": [
+      "名. 干旱"
+    ]
+  },
+  {
+    "name": "panen",
+    "trans": [
+      "名. 收成，收获"
+    ]
+  },
+  {
+    "name": "ladang",
+    "trans": [
+      "名. 旱地，田地"
+    ]
+  },
+  {
+    "name": "peternakan",
+    "trans": [
+      "名. 养殖场，牧场"
+    ]
+  },
+  {
+    "name": "ternak",
+    "trans": [
+      "名. 牲畜"
+    ]
+  },
+  {
+    "name": "kandang",
+    "trans": [
+      "名. 牲口棚，笼子"
+    ]
+  },
+  {
+    "name": "domba",
+    "trans": [
+      "名. 绵羊"
+    ]
+  },
+  {
+    "name": "rubah",
+    "trans": [
+      "名. 狐狸"
+    ]
+  },
+  {
+    "name": "elang",
+    "trans": [
+      "名. 鹰"
+    ]
+  },
+  {
+    "name": "merpati",
+    "trans": [
+      "名. 鸽子"
+    ]
+  },
+  {
+    "name": "angsa",
+    "trans": [
+      "名. 鹅；天鹅"
+    ]
+  },
+  {
+    "name": "kelelawar",
+    "trans": [
+      "名. 蝙蝠"
+    ]
+  },
+  {
+    "name": "tupai",
+    "trans": [
+      "名. 松鼠"
+    ]
+  },
+  {
+    "name": "penguin",
+    "trans": [
+      "名. 企鹅"
+    ]
+  },
+  {
+    "name": "mangsa",
+    "trans": [
+      "名. 猎物"
+    ]
+  },
+  {
+    "name": "buas",
+    "trans": [
+      "形. 凶猛的，野性的"
+    ]
+  },
+  {
+    "name": "jantan",
+    "trans": [
+      "形. 雄性的，公的；有男子气概的"
+    ]
+  },
+  {
+    "name": "betina",
+    "trans": [
+      "形. 雌性的，母的"
+    ]
+  },
+  {
+    "name": "berburu",
+    "trans": [
+      "动. 打猎，捕猎"
+    ]
+  },
+  {
+    "name": "jinak",
+    "trans": [
+      "形. 温驯的"
+    ]
+  },
+  {
+    "name": "bertelur",
+    "trans": [
+      "动. 下蛋，产卵"
+    ]
+  },
+  {
+    "name": "menetas",
+    "trans": [
+      "动. 孵化，破壳"
+    ]
+  },
+  {
+    "name": "punah",
+    "trans": [
+      "形. 灭绝的"
+    ]
+  },
+  {
+    "name": "melestarikan",
+    "trans": [
+      "动. 保护，使延续下去（自然、文化）"
+    ]
+  },
+  {
+    "name": "mekar",
+    "trans": [
+      "动. （花）开放"
+    ]
+  },
+  {
+    "name": "benih",
+    "trans": [
+      "名. 种子（留种播种用的）"
+    ]
+  },
+  {
+    "name": "ranting",
+    "trans": [
+      "名. 小树枝"
+    ]
+  },
+  {
+    "name": "pepohonan",
+    "trans": [
+      "名. 树木，树丛"
+    ]
+  },
+  {
+    "name": "semak",
+    "trans": [
+      "名. 灌木丛"
+    ]
+  },
+  {
+    "name": "gerhana",
+    "trans": [
+      "名. 日食，月食"
+    ]
+  },
+  {
+    "name": "purnama",
+    "trans": [
+      "名. 满月，月圆"
+    ]
+  },
+  {
+    "name": "kilat",
+    "trans": [
+      "名. 闪电；形. 快速的"
+    ]
+  },
+  {
+    "name": "guntur",
+    "trans": [
+      "名. 雷声"
+    ]
+  },
+  {
+    "name": "embun",
+    "trans": [
+      "名. 露水"
+    ]
+  },
+  {
+    "name": "beku",
+    "trans": [
+      "形. 冻住的，冷冻的"
+    ]
+  },
+  {
+    "name": "adegan",
+    "trans": [
+      "名. （影视、戏剧的）一场戏，镜头"
+    ]
+  },
+  {
+    "name": "alur",
+    "trans": [
+      "名. 情节，故事线"
+    ]
+  },
+  {
+    "name": "tokoh utama",
+    "trans": [
+      "名. 主角"
+    ]
+  },
+  {
+    "name": "kisah nyata",
+    "trans": [
+      "名. 真人真事"
+    ]
+  },
+  {
+    "name": "fiksi",
+    "trans": [
+      "名. 虚构作品"
+    ]
+  },
+  {
+    "name": "imajinasi",
+    "trans": [
+      "名. 想象力"
+    ]
+  },
+  {
+    "name": "berkhayal",
+    "trans": [
+      "动. 幻想，空想"
+    ]
+  },
+  {
+    "name": "legenda",
+    "trans": [
+      "名. 传说；传奇人物"
+    ]
+  },
+  {
+    "name": "cerita rakyat",
+    "trans": [
+      "名. 民间故事"
+    ]
+  },
+  {
+    "name": "dahulu kala",
+    "trans": [
+      "短语. 很久很久以前"
+    ]
+  },
+  {
+    "name": "kaisar",
+    "trans": [
+      "名. 皇帝"
+    ]
+  },
+  {
+    "name": "bangsawan",
+    "trans": [
+      "名. 贵族"
+    ]
+  },
+  {
+    "name": "budak",
+    "trans": [
+      "名. 奴隶"
+    ]
+  },
+  {
+    "name": "mahkota",
+    "trans": [
+      "名. 王冠"
+    ]
+  },
+  {
+    "name": "harta karun",
+    "trans": [
+      "名. 宝藏"
+    ]
+  },
+  {
+    "name": "harta",
+    "trans": [
+      "名. 财产，财富"
+    ]
+  },
+  {
+    "name": "kekayaan",
+    "trans": [
+      "名. 财富；丰富的资源"
+    ]
+  },
+  {
+    "name": "kemiskinan",
+    "trans": [
+      "名. 贫穷"
+    ]
+  },
+  {
+    "name": "dewa",
+    "trans": [
+      "名. 神，男神"
+    ]
+  },
+  {
+    "name": "dewi",
+    "trans": [
+      "名. 女神"
+    ]
+  },
+  {
+    "name": "mengabulkan",
+    "trans": [
+      "动. 满足（愿望、请求）"
+    ]
+  },
+  {
+    "name": "penyihir",
+    "trans": [
+      "名. 巫师，女巫"
+    ]
+  },
+  {
+    "name": "sihir",
+    "trans": [
+      "名. 魔法"
+    ]
+  },
+  {
+    "name": "mantra",
+    "trans": [
+      "名. 咒语"
+    ]
+  },
+  {
+    "name": "kutukan",
+    "trans": [
+      "名. 诅咒"
+    ]
+  },
+  {
+    "name": "ajaib",
+    "trans": [
+      "形. 神奇的"
+    ]
+  },
+  {
+    "name": "iblis",
+    "trans": [
+      "名. 魔鬼"
+    ]
+  },
+  {
+    "name": "roh",
+    "trans": [
+      "名. 灵魂，鬼魂"
+    ]
+  },
+  {
+    "name": "menyeramkan",
+    "trans": [
+      "形. 吓人的，恐怖的"
+    ]
+  },
+  {
+    "name": "kuburan",
+    "trans": [
+      "名. 坟墓，坟地"
+    ]
+  },
+  {
+    "name": "mengubur",
+    "trans": [
+      "动. 埋葬，掩埋"
+    ]
+  },
+  {
+    "name": "mayat",
+    "trans": [
+      "名. 尸体"
+    ]
+  },
+  {
+    "name": "berduka",
+    "trans": [
+      "动. 哀悼，悲痛"
+    ]
+  },
+  {
+    "name": "sekarat",
+    "trans": [
+      "形. 垂死的，奄奄一息的"
+    ]
+  },
+  {
+    "name": "racun",
+    "trans": [
+      "名. 毒药，毒素"
+    ]
+  },
+  {
+    "name": "takdir",
+    "trans": [
+      "名. 命运，天命"
+    ]
+  },
+  {
+    "name": "ramalan",
+    "trans": [
+      "名. 预言，占卜的结果；预报"
+    ]
+  },
+  {
+    "name": "pertanda",
+    "trans": [
+      "名. 预兆，征兆"
+    ]
+  },
+  {
+    "name": "alien",
+    "trans": [
+      "名. 外星人"
+    ]
+  },
+  {
+    "name": "detektif",
+    "trans": [
+      "名. 侦探"
+    ]
+  },
+  {
+    "name": "menyelidiki",
+    "trans": [
+      "动. 调查，侦查"
+    ]
+  },
+  {
+    "name": "melacak",
+    "trans": [
+      "动. 追踪"
+    ]
+  },
+  {
+    "name": "tersangka",
+    "trans": [
+      "名. 嫌疑人"
+    ]
+  },
+  {
+    "name": "buronan",
+    "trans": [
+      "名. 逃犯，通缉犯"
+    ]
+  },
+  {
+    "name": "memburu",
+    "trans": [
+      "动. 追捕；捕猎"
+    ]
+  },
+  {
+    "name": "merampok",
+    "trans": [
+      "动. 抢劫"
+    ]
+  },
+  {
+    "name": "perampok",
+    "trans": [
+      "名. 劫匪"
+    ]
+  },
+  {
+    "name": "menculik",
+    "trans": [
+      "动. 绑架"
+    ]
+  },
+  {
+    "name": "sandera",
+    "trans": [
+      "名. 人质"
+    ]
+  },
+  {
+    "name": "mengancam",
+    "trans": [
+      "动. 威胁"
+    ]
+  },
+  {
+    "name": "ancaman",
+    "trans": [
+      "名. 威胁（名词）"
+    ]
+  },
+  {
+    "name": "menyiksa",
+    "trans": [
+      "动. 折磨，虐待"
+    ]
+  },
+  {
+    "name": "menampar",
+    "trans": [
+      "动. 打耳光"
+    ]
+  },
+  {
+    "name": "bertarung",
+    "trans": [
+      "动. 搏斗，较量"
+    ]
+  },
+  {
+    "name": "pertempuran",
+    "trans": [
+      "名. 战斗，战役"
+    ]
+  },
+  {
+    "name": "gugur",
+    "trans": [
+      "动. 阵亡，牺牲；凋落"
+    ]
+  },
+  {
+    "name": "pasukan",
+    "trans": [
+      "名. 部队"
+    ]
+  },
+  {
+    "name": "prajurit",
+    "trans": [
+      "名. 士兵"
+    ]
+  },
+  {
+    "name": "jenderal",
+    "trans": [
+      "名. 将军"
+    ]
+  },
+  {
+    "name": "perompak",
+    "trans": [
+      "名. 海盗"
+    ]
+  },
+  {
+    "name": "misi",
+    "trans": [
+      "名. 任务，使命"
+    ]
+  },
+  {
+    "name": "peluru",
+    "trans": [
+      "名. 子弹"
+    ]
+  },
+  {
+    "name": "senapan",
+    "trans": [
+      "名. 步枪，长枪"
+    ]
+  },
+  {
+    "name": "kapak",
+    "trans": [
+      "名. 斧头"
+    ]
+  },
+  {
+    "name": "benteng",
+    "trans": [
+      "名. 堡垒，要塞"
+    ]
+  },
+  {
+    "name": "menyamar",
+    "trans": [
+      "动. 乔装，假扮"
+    ]
+  },
+  {
+    "name": "menyelinap",
+    "trans": [
+      "动. 溜进，偷偷潜入"
+    ]
+  },
+  {
+    "name": "menjebak",
+    "trans": [
+      "动. 设圈套陷害；诱捕"
+    ]
+  },
+  {
+    "name": "perangkap",
+    "trans": [
+      "名. 陷阱，捕兽夹"
+    ]
+  },
+  {
+    "name": "umpan",
+    "trans": [
+      "名. 鱼饵，诱饵"
+    ]
+  },
+  {
+    "name": "terowongan",
+    "trans": [
+      "名. 隧道，地道"
+    ]
+  },
+  {
+    "name": "borgol",
+    "trans": [
+      "名. 手铐"
+    ]
+  },
+  {
+    "name": "membebaskan",
+    "trans": [
+      "动. 释放，解放"
+    ]
+  },
+  {
+    "name": "sangkar",
+    "trans": [
+      "名. 鸟笼"
+    ]
+  },
+  {
+    "name": "kebebasan",
+    "trans": [
+      "名. 自由"
+    ]
+  },
+  {
+    "name": "mengkhianati",
+    "trans": [
+      "动. 背叛"
+    ]
+  },
+  {
+    "name": "pengkhianat",
+    "trans": [
+      "名. 叛徒"
+    ]
+  },
+  {
+    "name": "bersumpah",
+    "trans": [
+      "动. 发誓"
+    ]
+  },
+  {
+    "name": "kejahatan",
+    "trans": [
+      "名. 犯罪，罪行"
+    ]
+  },
+  {
+    "name": "kekerasan",
+    "trans": [
+      "名. 暴力"
+    ]
+  },
+  {
+    "name": "bertahan hidup",
+    "trans": [
+      "动. 活下来，求生"
+    ]
+  },
+  {
+    "name": "menaklukkan",
+    "trans": [
+      "动. 征服，战胜"
+    ]
+  },
+  {
+    "name": "rumah tangga",
+    "trans": [
+      "名. 家庭（夫妻过日子）；家务"
+    ]
+  },
+  {
+    "name": "ibu rumah tangga",
+    "trans": [
+      "名. 家庭主妇"
+    ]
+  },
+  {
+    "name": "kerabat",
+    "trans": [
+      "名. 亲戚"
+    ]
+  },
+  {
+    "name": "saudari",
+    "trans": [
+      "名. 姐妹"
+    ]
+  },
+  {
+    "name": "saudara kandung",
+    "trans": [
+      "名. 亲兄弟姐妹"
+    ]
+  },
+  {
+    "name": "anak tunggal",
+    "trans": [
+      "名. 独生子女"
+    ]
+  },
+  {
+    "name": "anak angkat",
+    "trans": [
+      "名. 养子，养女"
+    ]
+  },
+  {
+    "name": "mengadopsi",
+    "trans": [
+      "动. 收养；采用"
+    ]
+  },
+  {
+    "name": "yatim piatu",
+    "trans": [
+      "形. 父母双亡的"
+    ]
+  },
+  {
+    "name": "panti asuhan",
+    "trans": [
+      "名. 孤儿院"
+    ]
+  },
+  {
+    "name": "ibu tiri",
+    "trans": [
+      "名. 继母"
+    ]
+  },
+  {
+    "name": "duda",
+    "trans": [
+      "名. 离异或丧偶的单身男人"
+    ]
+  },
+  {
+    "name": "lajang",
+    "trans": [
+      "形. 单身的，未婚的"
+    ]
+  },
+  {
+    "name": "jodoh",
+    "trans": [
+      "名. 命中注定的伴侣，姻缘"
+    ]
+  },
+  {
+    "name": "berpacaran",
+    "trans": [
+      "动. 谈恋爱"
+    ]
+  },
+  {
+    "name": "berkencan",
+    "trans": [
+      "动. 约会"
+    ]
+  },
+  {
+    "name": "bertunangan",
+    "trans": [
+      "动. 订婚"
+    ]
+  },
+  {
+    "name": "tunangan",
+    "trans": [
+      "名. 未婚夫，未婚妻；订婚"
+    ]
+  },
+  {
+    "name": "menikahi",
+    "trans": [
+      "动. 娶，嫁给"
+    ]
+  },
+  {
+    "name": "bulan madu",
+    "trans": [
+      "名. 蜜月"
+    ]
+  },
+  {
+    "name": "perceraian",
+    "trans": [
+      "名. 离婚"
+    ]
+  },
+  {
+    "name": "pertengkaran",
+    "trans": [
+      "名. 争吵"
+    ]
+  },
+  {
+    "name": "rukun",
+    "trans": [
+      "形. 和睦的"
+    ]
+  },
+  {
+    "name": "berbaikan",
+    "trans": [
+      "动. 和好"
+    ]
+  },
+  {
+    "name": "mengasuh",
+    "trans": [
+      "动. 照料，抚养（孩子）"
+    ]
+  },
+  {
+    "name": "pengasuh",
+    "trans": [
+      "名. 保姆，照看孩子的人"
+    ]
+  },
+  {
+    "name": "memanjakan",
+    "trans": [
+      "动. 娇惯，宠"
+    ]
+  },
+  {
+    "name": "menyuapi",
+    "trans": [
+      "动. 喂饭"
+    ]
+  },
+  {
+    "name": "lansia",
+    "trans": [
+      "名. 老年人（缩写）"
+    ]
+  },
+  {
+    "name": "sebaya",
+    "trans": [
+      "形. 年纪相仿的"
+    ]
+  },
+  {
+    "name": "masa muda",
+    "trans": [
+      "名. 青春，年轻时候"
+    ]
+  },
+  {
+    "name": "kampung halaman",
+    "trans": [
+      "名. 家乡，老家"
+    ]
+  },
+  {
+    "name": "nenek moyang",
+    "trans": [
+      "名. 祖先"
+    ]
+  },
+  {
+    "name": "warisan",
+    "trans": [
+      "名. 遗产"
+    ]
+  },
+  {
+    "name": "mewarisi",
+    "trans": [
+      "动. 继承；遗传到"
+    ]
+  },
+  {
+    "name": "berpamitan",
+    "trans": [
+      "动. 告辞，道别"
+    ]
+  },
+  {
+    "name": "melepas rindu",
+    "trans": [
+      "动. （久别重逢）一解思念"
+    ]
+  },
+  {
+    "name": "perabotan",
+    "trans": [
+      "名. 家具，家用器具"
+    ]
+  },
+  {
+    "name": "ranjang",
+    "trans": [
+      "名. 床，床架"
+    ]
+  },
+  {
+    "name": "vas",
+    "trans": [
+      "名. 花瓶"
+    ]
+  },
+  {
+    "name": "bingkai",
+    "trans": [
+      "名. 框，相框"
+    ]
+  },
+  {
+    "name": "langit-langit",
+    "trans": [
+      "名. 天花板"
+    ]
+  },
+  {
+    "name": "loteng",
+    "trans": [
+      "名. 阁楼"
+    ]
+  },
+  {
+    "name": "ruang bawah tanah",
+    "trans": [
+      "名. 地下室"
+    ]
+  },
+  {
+    "name": "pagar",
+    "trans": [
+      "名. 围栏，篱笆"
+    ]
+  },
+  {
+    "name": "beranda",
+    "trans": [
+      "名. 门廊，前廊"
+    ]
+  },
+  {
+    "name": "koridor",
+    "trans": [
+      "名. 走廊"
+    ]
+  },
+  {
+    "name": "aula",
+    "trans": [
+      "名. 礼堂"
+    ]
+  },
+  {
+    "name": "membereskan",
+    "trans": [
+      "动. 收拾，整理好；解决"
+    ]
+  },
+  {
+    "name": "menata",
+    "trans": [
+      "动. 摆放整齐，布置"
+    ]
+  },
+  {
+    "name": "hiasan",
+    "trans": [
+      "名. 装饰品"
+    ]
+  },
+  {
+    "name": "menghias",
+    "trans": [
+      "动. 装饰，打扮"
+    ]
+  },
+  {
+    "name": "celengan",
+    "trans": [
+      "名. 存钱罐"
+    ]
+  },
+  {
+    "name": "sisir",
+    "trans": [
+      "名. 梳子"
+    ]
+  },
+  {
+    "name": "menyisir",
+    "trans": [
+      "动. 梳（头发）"
+    ]
+  },
+  {
+    "name": "bercermin",
+    "trans": [
+      "动. 照镜子"
+    ]
+  },
+  {
+    "name": "berdandan",
+    "trans": [
+      "动. 化妆打扮"
+    ]
+  },
+  {
+    "name": "bercukur",
+    "trans": [
+      "动. 刮胡子"
+    ]
+  },
+  {
+    "name": "wangi",
+    "trans": [
+      "形. 香的，好闻的"
+    ]
+  },
+  {
+    "name": "parfum",
+    "trans": [
+      "名. 香水"
+    ]
+  },
+  {
+    "name": "lipstik",
+    "trans": [
+      "名. 口红"
+    ]
+  },
+  {
+    "name": "gelang",
+    "trans": [
+      "名. 手镯，手链"
+    ]
+  },
+  {
+    "name": "anting",
+    "trans": [
+      "名. 耳环"
+    ]
+  },
+  {
+    "name": "perhiasan",
+    "trans": [
+      "名. 首饰"
+    ]
+  },
+  {
+    "name": "berlian",
+    "trans": [
+      "名. 钻石"
+    ]
+  },
+  {
+    "name": "mutiara",
+    "trans": [
+      "名. 珍珠"
+    ]
+  },
+  {
+    "name": "mantel",
+    "trans": [
+      "名. 大衣"
+    ]
+  },
+  {
+    "name": "ikat pinggang",
+    "trans": [
+      "名. 腰带"
+    ]
+  },
+  {
+    "name": "motif",
+    "trans": [
+      "名. 花纹，图案；动机"
+    ]
+  },
+  {
+    "name": "berbelanja",
+    "trans": [
+      "动. 购物，采购"
+    ]
+  },
+  {
+    "name": "tawar-menawar",
+    "trans": [
+      "动. 讨价还价"
+    ]
+  },
+  {
+    "name": "barang bekas",
+    "trans": [
+      "名. 二手货"
+    ]
+  },
+  {
+    "name": "laku",
+    "trans": [
+      "形. 卖得出去的，销路好的"
+    ]
+  },
+  {
+    "name": "dagangan",
+    "trans": [
+      "名. 要卖的货物"
+    ]
+  },
+  {
+    "name": "obral",
+    "trans": [
+      "名. 清仓大减价"
+    ]
+  },
+  {
+    "name": "selera",
+    "trans": [
+      "名. 口味，品味；胃口"
+    ]
+  },
+  {
+    "name": "kantong plastik",
+    "trans": [
+      "名. 塑料袋"
+    ]
+  },
+  {
+    "name": "berlangganan",
+    "trans": [
+      "动. 订阅，长期订购"
+    ]
+  },
+  {
+    "name": "kebutuhan sehari-hari",
+    "trans": [
+      "名. 日用品，日常所需"
+    ]
+  },
+  {
+    "name": "waktu luang",
+    "trans": [
+      "名. 空闲时间"
+    ]
+  },
+  {
+    "name": "meluangkan waktu",
+    "trans": [
+      "动. 抽出时间"
+    ]
+  },
+  {
+    "name": "berkebun",
+    "trans": [
+      "动. 种花种菜，做园艺"
+    ]
+  },
+  {
+    "name": "merajut",
+    "trans": [
+      "动. 编织，织毛线"
+    ]
+  },
+  {
+    "name": "mengoleksi",
+    "trans": [
+      "动. 收藏"
+    ]
+  },
+  {
+    "name": "koleksi",
+    "trans": [
+      "名. 收藏品"
+    ]
+  },
+  {
+    "name": "berfoto",
+    "trans": [
+      "动. 合影，照相"
+    ]
+  },
+  {
+    "name": "piknik",
+    "trans": [
+      "名. 野餐，郊游"
+    ]
+  },
+  {
+    "name": "berjemur",
+    "trans": [
+      "动. 晒太阳"
+    ]
+  },
+  {
+    "name": "berdansa",
+    "trans": [
+      "动. 跳舞（多指双人舞）"
+    ]
+  },
+  {
+    "name": "berolahraga",
+    "trans": [
+      "动. 锻炼，做运动"
+    ]
+  },
+  {
+    "name": "senam",
+    "trans": [
+      "名. 体操，健身操"
+    ]
+  },
+  {
+    "name": "atlet",
+    "trans": [
+      "名. 运动员"
+    ]
+  },
+  {
+    "name": "wasit",
+    "trans": [
+      "名. 裁判"
+    ]
+  },
+  {
+    "name": "skor",
+    "trans": [
+      "名. 比分，得分"
+    ]
+  },
+  {
+    "name": "babak",
+    "trans": [
+      "名. （比赛的）半场，一局；（戏）幕"
+    ]
+  },
+  {
+    "name": "final",
+    "trans": [
+      "名. 决赛"
+    ]
+  },
+  {
+    "name": "lawan",
+    "trans": [
+      "名. 对手；动. 对抗"
+    ]
+  },
+  {
+    "name": "klub",
+    "trans": [
+      "名. 俱乐部"
+    ]
+  },
+  {
+    "name": "kejuaraan",
+    "trans": [
+      "名. 锦标赛"
+    ]
+  },
+  {
+    "name": "seri",
+    "trans": [
+      "形. 打平的；名. 系列"
+    ]
+  },
+  {
+    "name": "medali",
+    "trans": [
+      "名. 奖牌"
+    ]
+  },
+  {
+    "name": "penghargaan",
+    "trans": [
+      "名. 奖项；敬重"
+    ]
+  },
+  {
+    "name": "rekor",
+    "trans": [
+      "名. 纪录"
+    ]
+  },
+  {
+    "name": "bersorak",
+    "trans": [
+      "动. 欢呼"
+    ]
+  },
+  {
+    "name": "bertepuk tangan",
+    "trans": [
+      "动. 鼓掌"
+    ]
+  },
+  {
+    "name": "alat musik",
+    "trans": [
+      "名. 乐器"
+    ]
+  },
+  {
+    "name": "piano",
+    "trans": [
+      "名. 钢琴"
+    ]
+  },
+  {
+    "name": "biola",
+    "trans": [
+      "名. 小提琴"
+    ]
+  },
+  {
+    "name": "seruling",
+    "trans": [
+      "名. 笛子"
+    ]
+  },
+  {
+    "name": "band",
+    "trans": [
+      "名. 乐队"
+    ]
+  },
+  {
+    "name": "album",
+    "trans": [
+      "名. 专辑；相册"
+    ]
+  },
+  {
+    "name": "lirik",
+    "trans": [
+      "名. 歌词"
+    ]
+  },
+  {
+    "name": "nada",
+    "trans": [
+      "名. 音调；语气"
+    ]
+  },
+  {
+    "name": "irama",
+    "trans": [
+      "名. 节奏，韵律"
+    ]
+  },
+  {
+    "name": "panggung",
+    "trans": [
+      "名. 舞台"
+    ]
+  },
+  {
+    "name": "tampil",
+    "trans": [
+      "动. 登台，亮相"
+    ]
+  },
+  {
+    "name": "teater",
+    "trans": [
+      "名. 戏剧；剧场"
+    ]
+  },
+  {
+    "name": "drama",
+    "trans": [
+      "名. 戏剧，（电视）剧"
+    ]
+  },
+  {
+    "name": "komedi",
+    "trans": [
+      "名. 喜剧"
+    ]
+  },
+  {
+    "name": "film horor",
+    "trans": [
+      "名. 恐怖片"
+    ]
+  },
+  {
+    "name": "film dokumenter",
+    "trans": [
+      "名. 纪录片"
+    ]
+  },
+  {
+    "name": "kartun",
+    "trans": [
+      "名. 动画片，卡通"
+    ]
+  },
+  {
+    "name": "peran",
+    "trans": [
+      "名. 角色；作用"
+    ]
+  },
+  {
+    "name": "berperan",
+    "trans": [
+      "动. 扮演；发挥作用"
+    ]
+  },
+  {
+    "name": "akting",
+    "trans": [
+      "名. 演技，表演"
+    ]
+  },
+  {
+    "name": "syuting",
+    "trans": [
+      "动. 拍摄（影视）"
+    ]
+  },
+  {
+    "name": "teks terjemahan",
+    "trans": [
+      "名. 字幕"
+    ]
+  },
+  {
+    "name": "radio",
+    "trans": [
+      "名. 广播，收音机"
+    ]
+  },
+  {
+    "name": "penyiar",
+    "trans": [
+      "名. 播音员"
+    ]
+  },
+  {
+    "name": "menyiarkan",
+    "trans": [
+      "动. 播送，播出"
+    ]
+  },
+  {
+    "name": "siaran langsung",
+    "trans": [
+      "名. 直播"
+    ]
+  },
+  {
+    "name": "saluran TV",
+    "trans": [
+      "名. 电视频道"
+    ]
+  },
+  {
+    "name": "menayangkan",
+    "trans": [
+      "动. 播放（节目、影片）"
+    ]
+  },
+  {
+    "name": "pemirsa",
+    "trans": [
+      "名. 电视观众"
+    ]
+  },
+  {
+    "name": "pembawa acara",
+    "trans": [
+      "名. 主持人"
+    ]
+  },
+  {
+    "name": "kuis",
+    "trans": [
+      "名. 问答比赛，小测验"
+    ]
+  },
+  {
+    "name": "surat kabar",
+    "trans": [
+      "名. 报纸（正式说法）"
+    ]
+  },
+  {
+    "name": "meliput",
+    "trans": [
+      "动. 采访报道（现场新闻）"
+    ]
+  },
+  {
+    "name": "terbit",
+    "trans": [
+      "动. 出版；（日、月）升起"
+    ]
+  },
+  {
+    "name": "menerbitkan",
+    "trans": [
+      "动. 发行，把……付印"
+    ]
+  },
+  {
+    "name": "penerbit",
+    "trans": [
+      "名. 出版社"
+    ]
+  },
+  {
+    "name": "edisi",
+    "trans": [
+      "名. 版，（刊物的）一期"
+    ]
+  },
+  {
+    "name": "tema",
+    "trans": [
+      "名. 主题"
+    ]
+  },
+  {
+    "name": "rumor",
+    "trans": [
+      "名. 传闻，谣言"
+    ]
+  },
+  {
+    "name": "heboh",
+    "trans": [
+      "形. 轰动的，闹得沸沸扬扬的"
+    ]
+  },
+  {
+    "name": "komentar",
+    "trans": [
+      "名. 评论，留言"
+    ]
+  },
+  {
+    "name": "berkomentar",
+    "trans": [
+      "动. 发表看法，评论"
+    ]
+  },
+  {
+    "name": "harian",
+    "trans": [
+      "形. 每日的；名. 日报"
+    ]
+  },
+  {
+    "name": "mingguan",
+    "trans": [
+      "形. 每周的"
+    ]
+  },
+  {
+    "name": "bulanan",
+    "trans": [
+      "形. 每月的"
+    ]
+  },
+  {
+    "name": "tahunan",
+    "trans": [
+      "形. 每年的，年度的"
+    ]
+  },
+  {
+    "name": "buku harian",
+    "trans": [
+      "名. 日记本"
+    ]
+  },
+  {
+    "name": "sampul",
+    "trans": [
+      "名. 封面"
+    ]
+  },
+  {
+    "name": "perayaan",
+    "trans": [
+      "名. 庆祝活动"
+    ]
+  },
+  {
+    "name": "kembang api",
+    "trans": [
+      "名. 烟花"
+    ]
+  },
+  {
+    "name": "meriah",
+    "trans": [
+      "形. 热闹的，隆重的"
+    ]
+  },
+  {
+    "name": "kerajinan",
+    "trans": [
+      "名. 手工艺（品）"
+    ]
+  },
+  {
+    "name": "karya",
+    "trans": [
+      "名. 作品"
+    ]
+  },
+  {
+    "name": "inspirasi",
+    "trans": [
+      "名. 灵感"
+    ]
+  },
+  {
+    "name": "menginspirasi",
+    "trans": [
+      "动. 激励，启发"
+    ]
+  },
+  {
+    "name": "upaya",
+    "trans": [
+      "名. 努力，办法"
+    ]
+  },
+  {
+    "name": "berupaya",
+    "trans": [
+      "动. 尽力，设法"
+    ]
+  },
+  {
+    "name": "mewujudkan",
+    "trans": [
+      "动. 实现"
+    ]
+  },
+  {
+    "name": "terwujud",
+    "trans": [
+      "动. 成真，得以实现"
+    ]
+  },
+  {
+    "name": "meningkatkan",
+    "trans": [
+      "动. 提高，提升"
+    ]
+  },
+  {
+    "name": "bersikeras",
+    "trans": [
+      "动. 坚持（自己的主张）"
+    ]
+  },
+  {
+    "name": "berpegang",
+    "trans": [
+      "动. 抓住，扶住；信守"
+    ]
+  },
+  {
+    "name": "menepati",
+    "trans": [
+      "动. 履行（诺言）"
+    ]
+  },
+  {
+    "name": "mengutamakan",
+    "trans": [
+      "动. 优先考虑，以……为重"
+    ]
+  },
+  {
+    "name": "mempertimbangkan",
+    "trans": [
+      "动. 考虑，权衡"
+    ]
+  },
+  {
+    "name": "menyetujui",
+    "trans": [
+      "动. 同意，批准"
+    ]
+  },
+  {
+    "name": "menentang",
+    "trans": [
+      "动. 反对"
+    ]
+  },
+  {
+    "name": "dukungan",
+    "trans": [
+      "名. 支持（名词）"
+    ]
+  },
+  {
+    "name": "pendukung",
+    "trans": [
+      "名. 支持者，拥护者"
+    ]
+  },
+  {
+    "name": "membela",
+    "trans": [
+      "动. 维护，替……辩护"
+    ]
+  },
+  {
+    "name": "berdebat",
+    "trans": [
+      "动. 争辩，辩论"
+    ]
+  },
+  {
+    "name": "konflik",
+    "trans": [
+      "名. 冲突，矛盾"
+    ]
+  },
+  {
+    "name": "kesalahpahaman",
+    "trans": [
+      "名. 误会"
+    ]
+  },
+  {
+    "name": "bertentangan",
+    "trans": [
+      "动. 相冲突，相违背"
+    ]
+  },
+  {
+    "name": "persoalan",
+    "trans": [
+      "名. 问题，事情"
+    ]
+  },
+  {
+    "name": "menghambat",
+    "trans": [
+      "动. 妨碍，拖慢"
+    ]
+  },
+  {
+    "name": "halangan",
+    "trans": [
+      "名. 临时有事，来不了的原因；障碍物"
+    ]
+  },
+  {
+    "name": "menangani",
+    "trans": [
+      "动. 处理，应对"
+    ]
+  },
+  {
+    "name": "menyingkirkan",
+    "trans": [
+      "动. 清除，挪开"
+    ]
+  },
+  {
+    "name": "mengabaikan",
+    "trans": [
+      "动. 忽视，不理会"
+    ]
+  },
+  {
+    "name": "meremehkan",
+    "trans": [
+      "动. 小看，轻视"
+    ]
+  },
+  {
+    "name": "mengandalkan",
+    "trans": [
+      "动. 依靠，指望"
+    ]
+  },
+  {
+    "name": "memanfaatkan",
+    "trans": [
+      "动. 利用"
+    ]
+  },
+  {
+    "name": "bermanfaat",
+    "trans": [
+      "动. 有益处，有用"
+    ]
+  },
+  {
+    "name": "berfungsi",
+    "trans": [
+      "动. 起作用，（机器）能正常工作"
+    ]
+  },
+  {
+    "name": "fungsi",
+    "trans": [
+      "名. 功能，用途"
+    ]
+  },
+  {
+    "name": "mengaktifkan",
+    "trans": [
+      "动. 启用，打开（功能）"
+    ]
+  },
+  {
+    "name": "praktis",
+    "trans": [
+      "形. 实用方便的"
+    ]
+  },
+  {
+    "name": "memungkinkan",
+    "trans": [
+      "动. 使……成为可能"
+    ]
+  },
+  {
+    "name": "menimbulkan",
+    "trans": [
+      "动. 引起，造成"
+    ]
+  },
+  {
+    "name": "mengakibatkan",
+    "trans": [
+      "动. 导致（严重后果）"
+    ]
+  },
+  {
+    "name": "memengaruhi",
+    "trans": [
+      "动. 影响（动词）"
+    ]
+  },
+  {
+    "name": "berpengaruh",
+    "trans": [
+      "形. 有影响力的"
+    ]
+  },
+  {
+    "name": "terpengaruh",
+    "trans": [
+      "动. 受影响"
+    ]
+  },
+  {
+    "name": "melibatkan",
+    "trans": [
+      "动. 牵涉，让……参与"
+    ]
+  },
+  {
+    "name": "terlibat",
+    "trans": [
+      "动. 参与，牵连进去"
+    ]
+  },
+  {
+    "name": "menyangkut",
+    "trans": [
+      "动. 关系到，涉及"
+    ]
+  },
+  {
+    "name": "mengarahkan",
+    "trans": [
+      "动. 把……对准；引导"
+    ]
+  },
+  {
+    "name": "mengendalikan",
+    "trans": [
+      "动. 控制，驾驭"
+    ]
+  },
+  {
+    "name": "terkendali",
+    "trans": [
+      "形. 受控的，在掌握之中的"
+    ]
+  },
+  {
+    "name": "menempatkan",
+    "trans": [
+      "动. 安置，安排在（某处）"
+    ]
+  },
+  {
+    "name": "barisan",
+    "trans": [
+      "名. 队列，排"
+    ]
+  },
+  {
+    "name": "berbaris",
+    "trans": [
+      "动. 排队，列队"
+    ]
+  },
+  {
+    "name": "tersembunyi",
+    "trans": [
+      "形. 隐藏的，隐蔽的"
+    ]
+  },
+  {
+    "name": "tersisa",
+    "trans": [
+      "动. 剩下"
+    ]
+  },
+  {
+    "name": "tersebar",
+    "trans": [
+      "动. 散布，分布在各处"
+    ]
+  },
+  {
+    "name": "berisi",
+    "trans": [
+      "动. 装有，内含"
+    ]
+  },
+  {
+    "name": "mengandung",
+    "trans": [
+      "动. 含有；怀孕"
+    ]
+  },
+  {
+    "name": "memenuhi",
+    "trans": [
+      "动. 满足（要求）；挤满"
+    ]
+  },
+  {
+    "name": "berhak",
+    "trans": [
+      "动. 有权"
+    ]
+  },
+  {
+    "name": "mengakui",
+    "trans": [
+      "动. 承认"
+    ]
+  },
+  {
+    "name": "mengungkapkan",
+    "trans": [
+      "动. 表达，说出，揭示"
+    ]
+  },
+  {
+    "name": "terungkap",
+    "trans": [
+      "动. 被揭开，真相大白"
+    ]
+  },
+  {
+    "name": "menggambarkan",
+    "trans": [
+      "动. 描绘，描述"
+    ]
+  },
+  {
+    "name": "terbukti",
+    "trans": [
+      "动. 被证明，证实"
+    ]
+  },
+  {
+    "name": "percobaan",
+    "trans": [
+      "名. 试验，尝试"
+    ]
+  },
+  {
+    "name": "reaksi",
+    "trans": [
+      "名. 反应"
+    ]
+  },
+  {
+    "name": "bereaksi",
+    "trans": [
+      "动. 作出反应"
+    ]
+  },
+  {
+    "name": "aksi",
+    "trans": [
+      "名. 动作（片）；行动"
+    ]
+  },
+  {
+    "name": "berpura-pura",
+    "trans": [
+      "动. 装作，假装"
+    ]
+  },
+  {
+    "name": "beradaptasi",
+    "trans": [
+      "动. 适应"
+    ]
+  },
+  {
+    "name": "menyesuaikan diri",
+    "trans": [
+      "动. 调整自己去适应"
+    ]
+  },
+  {
+    "name": "bergaul",
+    "trans": [
+      "动. 交往，和人打交道"
+    ]
+  },
+  {
+    "name": "persahabatan",
+    "trans": [
+      "名. 友谊"
+    ]
+  },
+  {
+    "name": "berurusan",
+    "trans": [
+      "动. 打交道，牵扯"
+    ]
+  },
+  {
+    "name": "berkomunikasi",
+    "trans": [
+      "动. 沟通，交流"
+    ]
+  },
+  {
+    "name": "bertukar",
+    "trans": [
+      "动. 互换"
+    ]
+  },
+  {
+    "name": "menertawakan",
+    "trans": [
+      "动. 嘲笑"
+    ]
+  },
+  {
+    "name": "mengejek",
+    "trans": [
+      "动. 取笑，奚落"
+    ]
+  },
+  {
+    "name": "mengkritik",
+    "trans": [
+      "动. 批评"
+    ]
+  },
+  {
+    "name": "kritik",
+    "trans": [
+      "名. 批评意见"
+    ]
+  },
+  {
+    "name": "menjerit",
+    "trans": [
+      "动. 尖叫"
+    ]
+  },
+  {
+    "name": "teriakan",
+    "trans": [
+      "名. 喊叫声"
+    ]
+  },
+  {
+    "name": "keributan",
+    "trans": [
+      "名. 吵闹，骚动"
+    ]
+  },
+  {
+    "name": "ribut",
+    "trans": [
+      "形. 吵吵嚷嚷的"
+    ]
+  },
+  {
+    "name": "kekacauan",
+    "trans": [
+      "名. 混乱"
+    ]
+  },
+  {
+    "name": "mengacaukan",
+    "trans": [
+      "动. 搅乱，打乱"
+    ]
+  },
+  {
+    "name": "terganggu",
+    "trans": [
+      "动. 受打扰，受干扰"
+    ]
+  },
+  {
+    "name": "mengusir",
+    "trans": [
+      "动. 赶走"
+    ]
+  },
+  {
+    "name": "berkeliaran",
+    "trans": [
+      "动. 四处游荡，乱跑"
+    ]
+  },
+  {
+    "name": "sunyi",
+    "trans": [
+      "形. 寂静的"
+    ]
+  },
+  {
+    "name": "berkorban",
+    "trans": [
+      "动. 作出牺牲，付出"
+    ]
+  },
+  {
+    "name": "pengorbanan",
+    "trans": [
+      "名. 牺牲，付出（名词）"
+    ]
+  },
+  {
+    "name": "bangkit",
+    "trans": [
+      "动. 站起来，重新振作"
+    ]
+  },
+  {
+    "name": "menyembuhkan",
+    "trans": [
+      "动. 治好"
+    ]
+  },
+  {
+    "name": "berjumpa",
+    "trans": [
+      "动. 相遇，见面（较文雅）"
+    ]
+  },
+  {
+    "name": "impian",
+    "trans": [
+      "名. 梦想，理想"
+    ]
+  },
+  {
+    "name": "bercita-cita",
+    "trans": [
+      "动. 立志，志在"
+    ]
+  },
+  {
+    "name": "terkabul",
+    "trans": [
+      "动. （愿望）实现，如愿"
+    ]
+  },
+  {
+    "name": "kemauan",
+    "trans": [
+      "名. 意愿，上进的决心"
+    ]
+  },
+  {
+    "name": "berandai-andai",
+    "trans": [
+      "动. 假想，空想（如果……就好了）"
+    ]
+  },
+  {
+    "name": "beralasan",
+    "trans": [
+      "动. 以……为借口；有理由"
+    ]
+  },
+  {
+    "name": "menargetkan",
+    "trans": [
+      "动. 以……为目标"
+    ]
+  },
+  {
+    "name": "beralih",
+    "trans": [
+      "动. 转向，改换"
+    ]
+  },
+  {
+    "name": "berpartisipasi",
+    "trans": [
+      "动. 参加，参与（正式）"
+    ]
+  },
+  {
+    "name": "berpendapat",
+    "trans": [
+      "动. 认为，持……看法"
+    ]
+  },
+  {
+    "name": "meyakini",
+    "trans": [
+      "动. 深信，坚信"
+    ]
+  },
+  {
+    "name": "mendiskusikan",
+    "trans": [
+      "动. 讨论（某事）"
+    ]
+  },
+  {
+    "name": "bercakap-cakap",
+    "trans": [
+      "动. 谈话，闲聊"
+    ]
+  },
+  {
+    "name": "ucapan",
+    "trans": [
+      "名. 祝词；说的话"
+    ]
+  },
+  {
+    "name": "perkataan",
+    "trans": [
+      "名. 话语，言辞"
+    ]
+  },
+  {
+    "name": "pujian",
+    "trans": [
+      "名. 赞美，表扬"
+    ]
+  },
+  {
+    "name": "membujuk",
+    "trans": [
+      "动. 劝说，哄"
+    ]
+  },
+  {
+    "name": "membantah",
+    "trans": [
+      "动. 反驳，否认；顶嘴"
+    ]
+  },
+  {
+    "name": "kebohongan",
+    "trans": [
+      "名. 谎言"
+    ]
+  },
+  {
+    "name": "menyangkal",
+    "trans": [
+      "动. 不承认，抵赖"
+    ]
+  },
+  {
+    "name": "menuduh",
+    "trans": [
+      "动. 指责，诬指"
+    ]
+  },
+  {
+    "name": "merahasiakan",
+    "trans": [
+      "动. 保密，隐瞒"
+    ]
+  },
+  {
+    "name": "mempermalukan",
+    "trans": [
+      "动. 让……丢脸"
+    ]
+  },
+  {
+    "name": "menakut-nakuti",
+    "trans": [
+      "动. 吓唬"
+    ]
+  },
+  {
+    "name": "merepotkan",
+    "trans": [
+      "动. 给人添麻烦；形. 麻烦的"
+    ]
+  },
+  {
+    "name": "ketidaknyamanan",
+    "trans": [
+      "名. 不便，不舒适"
+    ]
+  },
+  {
+    "name": "mengadukan",
+    "trans": [
+      "动. 投诉，告状"
+    ]
+  },
+  {
+    "name": "menghukum",
+    "trans": [
+      "动. 惩罚"
+    ]
+  },
+  {
+    "name": "pengecualian",
+    "trans": [
+      "名. 例外"
+    ]
+  },
+  {
+    "name": "prinsip",
+    "trans": [
+      "名. 原则"
+    ]
+  },
+  {
+    "name": "layak",
+    "trans": [
+      "形. 值得的，配得上的；像样的"
+    ]
+  },
+  {
+    "name": "sepadan",
+    "trans": [
+      "形. 相称的，值得的"
+    ]
+  },
+  {
+    "name": "imbalan",
+    "trans": [
+      "名. 报酬，回报"
+    ]
+  },
+  {
+    "name": "bertaruh",
+    "trans": [
+      "动. 打赌"
+    ]
+  },
+  {
+    "name": "berjudi",
+    "trans": [
+      "动. 赌博"
+    ]
+  },
+  {
+    "name": "ulah",
+    "trans": [
+      "名. （不好的）行为，搞的鬼"
+    ]
+  },
+  {
+    "name": "bertingkah",
+    "trans": [
+      "动. 举动（怪、顽皮），闹"
+    ]
+  },
+  {
+    "name": "kekanak-kanakan",
+    "trans": [
+      "形. 幼稚的，孩子气的"
+    ]
+  },
+  {
+    "name": "tega",
+    "trans": [
+      "形. 狠得下心的"
+    ]
+  },
+  {
+    "name": "prihatin",
+    "trans": [
+      "形. 担忧同情的，关切的"
+    ]
+  },
+  {
+    "name": "sengsara",
+    "trans": [
+      "形. 困苦的，悲惨的"
+    ]
+  },
+  {
+    "name": "asyik",
+    "trans": [
+      "形. 有趣带劲的；入迷的"
+    ]
+  },
+  {
+    "name": "nikmat",
+    "trans": [
+      "形. 可口的，享受的"
+    ]
+  },
+  {
+    "name": "lezat",
+    "trans": [
+      "形. 美味的（比日常说法文雅）"
+    ]
+  },
+  {
+    "name": "aroma",
+    "trans": [
+      "名. 香味，气味"
+    ]
+  },
+  {
+    "name": "hidangan",
+    "trans": [
+      "名. 端上桌的菜肴"
+    ]
+  },
+  {
+    "name": "mengunyah",
+    "trans": [
+      "动. 嚼"
+    ]
+  },
+  {
+    "name": "bersulang",
+    "trans": [
+      "动. 干杯，碰杯"
+    ]
+  },
+  {
+    "name": "koki",
+    "trans": [
+      "名. 厨师"
+    ]
+  },
+  {
+    "name": "rokok",
+    "trans": [
+      "名. 香烟"
+    ]
+  },
+  {
+    "name": "senyuman",
+    "trans": [
+      "名. 笑容（文学味）"
+    ]
+  },
+  {
+    "name": "tawa",
+    "trans": [
+      "名. 笑声"
+    ]
+  },
+  {
+    "name": "tatapan",
+    "trans": [
+      "名. 目光，眼神"
+    ]
+  },
+  {
+    "name": "ekspresi",
+    "trans": [
+      "名. 表情"
+    ]
+  },
+  {
+    "name": "telapak tangan",
+    "trans": [
+      "名. 手掌"
+    ]
+  },
+  {
+    "name": "berkeringat",
+    "trans": [
+      "动. 出汗"
+    ]
+  },
+  {
+    "name": "gemetar",
+    "trans": [
+      "动. （因害怕、紧张）颤抖"
+    ]
+  },
+  {
+    "name": "mengangguk",
+    "trans": [
+      "动. 点头"
+    ]
+  },
+  {
+    "name": "menggeleng",
+    "trans": [
+      "动. 摇头"
+    ]
+  },
+  {
+    "name": "menunduk",
+    "trans": [
+      "动. 低头"
+    ]
+  },
+  {
+    "name": "menepuk",
+    "trans": [
+      "动. 轻拍"
+    ]
+  },
+  {
+    "name": "mencubit",
+    "trans": [
+      "动. 掐，捏"
+    ]
+  },
+  {
+    "name": "mengelus",
+    "trans": [
+      "动. 抚摸"
+    ]
+  },
+  {
+    "name": "menggenggam",
+    "trans": [
+      "动. 紧握"
+    ]
+  },
+  {
+    "name": "erat",
+    "trans": [
+      "形. 紧紧的；亲密的"
+    ]
+  },
+  {
+    "name": "pelukan",
+    "trans": [
+      "名. 拥抱（名词）"
+    ]
+  },
+  {
+    "name": "ciuman",
+    "trans": [
+      "名. 吻，亲吻（名词）"
+    ]
+  },
+  {
+    "name": "mencakar",
+    "trans": [
+      "动. 用爪子抓"
+    ]
+  },
+  {
+    "name": "merobek",
+    "trans": [
+      "动. 撕破，撕碎"
+    ]
+  },
+  {
+    "name": "menyeret",
+    "trans": [
+      "动. 拖，拽"
+    ]
+  },
+  {
+    "name": "melukai",
+    "trans": [
+      "动. 弄伤，伤害"
+    ]
+  },
+  {
+    "name": "menghindar",
+    "trans": [
+      "动. 躲开，闪避"
+    ]
+  },
+  {
+    "name": "berebut",
+    "trans": [
+      "动. 争抢"
+    ]
+  },
+  {
+    "name": "mengendarai",
+    "trans": [
+      "动. 骑，驾驶（车）"
+    ]
+  },
+  {
+    "name": "meluncur",
+    "trans": [
+      "动. 滑行，快速驶出"
+    ]
+  },
+  {
+    "name": "berdering",
+    "trans": [
+      "动. （铃）响"
+    ]
+  },
+  {
+    "name": "berbunyi",
+    "trans": [
+      "动. 发出声音，响；内容写着"
+    ]
+  },
+  {
+    "name": "bersinar",
+    "trans": [
+      "动. 发光，照耀"
+    ]
+  },
+  {
+    "name": "berkilau",
+    "trans": [
+      "动. 闪闪发亮"
+    ]
+  },
+  {
+    "name": "ia",
+    "trans": [
+      "代. 他，她，它（书面，主要作主语）"
+    ]
+  },
+  {
+    "name": "engkau",
+    "trans": [
+      "代. 你（诗歌、祷告、旧式说法）"
+    ]
+  },
+  {
+    "name": "kau",
+    "trans": [
+      "代. 你（亲近或歌词、对白里用）"
+    ]
+  },
+  {
+    "name": "terkadang",
+    "trans": [
+      "副. 有时"
+    ]
+  },
+  {
+    "name": "lekas",
+    "trans": [
+      "副. 快点，赶快"
+    ]
+  },
+  {
+    "name": "macam-macam",
+    "trans": [
+      "形. 五花八门的；动. 乱来"
+    ]
+  },
+  {
+    "name": "akal",
+    "trans": [
+      "名. 理智，头脑；点子"
+    ]
+  },
+  {
+    "name": "kesamaan",
+    "trans": [
+      "名. 相同之处"
+    ]
+  },
+  {
+    "name": "keseimbangan",
+    "trans": [
+      "名. 平衡"
+    ]
+  },
+  {
+    "name": "kenyamanan",
+    "trans": [
+      "名. 舒适"
+    ]
+  },
+  {
+    "name": "pengertian",
+    "trans": [
+      "名. 体谅；概念"
+    ]
+  },
+  {
+    "name": "minat",
+    "trans": [
+      "名. 兴趣"
+    ]
+  },
+  {
+    "name": "cenderung",
+    "trans": [
+      "动. 倾向于，往往"
+    ]
+  },
+  {
+    "name": "datar",
+    "trans": [
+      "形. 平坦的；平淡的"
+    ]
+  },
+  {
+    "name": "rapuh",
+    "trans": [
+      "形. 脆弱的，易碎的"
+    ]
+  },
+  {
+    "name": "lunak",
+    "trans": [
+      "形. 软的，松软的"
+    ]
+  },
+  {
+    "name": "usang",
+    "trans": [
+      "形. 陈旧的，过时的"
+    ]
+  },
+  {
+    "name": "suram",
+    "trans": [
+      "形. 昏暗的，阴郁的，黯淡的"
+    ]
+  },
+  {
+    "name": "mencolok",
+    "trans": [
+      "形. 显眼的，扎眼的"
+    ]
+  },
+  {
+    "name": "cemerlang",
+    "trans": [
+      "形. 出色的，光辉的"
+    ]
+  },
+  {
+    "name": "spesial",
+    "trans": [
+      "形. 特别的（口语多用）"
+    ]
+  },
+  {
+    "name": "spesifik",
+    "trans": [
+      "形. 具体的，明确的"
+    ]
+  },
+  {
+    "name": "permanen",
+    "trans": [
+      "形. 永久的"
+    ]
+  },
+  {
+    "name": "tragis",
+    "trans": [
+      "形. 悲惨的，不幸的"
+    ]
+  },
+  {
+    "name": "emosional",
+    "trans": [
+      "形. 情绪化的，动感情的"
+    ]
+  },
+  {
+    "name": "terpencil",
+    "trans": [
+      "形. 偏远的"
+    ]
+  },
+  {
+    "name": "buatan",
+    "trans": [
+      "名. ……制造的，……做的"
+    ]
+  },
+  {
+    "name": "tersangkut",
+    "trans": [
+      "动. 被挂住，卡住"
+    ]
+  },
+  {
+    "name": "terkena",
+    "trans": [
+      "动. 碰到，遭受（雨、病等）"
+    ]
+  },
+  {
+    "name": "membahayakan",
+    "trans": [
+      "动. 危及，对……有危险"
+    ]
+  },
+  {
+    "name": "memburuk",
+    "trans": [
+      "动. 恶化，变坏"
+    ]
+  },
+  {
+    "name": "memicu",
+    "trans": [
+      "动. 触发，引爆"
+    ]
+  },
+  {
+    "name": "membangkitkan",
+    "trans": [
+      "动. 唤起，激发"
+    ]
+  },
+  {
+    "name": "menyerap",
+    "trans": [
+      "动. 吸收"
+    ]
+  },
+  {
+    "name": "mencair",
+    "trans": [
+      "动. 融化"
+    ]
+  },
+  {
+    "name": "menyatu",
+    "trans": [
+      "动. 融为一体"
+    ]
+  },
+  {
+    "name": "bubar",
+    "trans": [
+      "动. 散场，解散"
+    ]
+  },
+  {
+    "name": "kerumunan",
+    "trans": [
+      "名. 围聚的人群"
+    ]
+  },
+  {
+    "name": "komunitas",
+    "trans": [
+      "名. 社群，团体"
+    ]
+  },
+  {
+    "name": "organisasi",
+    "trans": [
+      "名. 组织，团体（正式）"
+    ]
+  },
+  {
+    "name": "program",
+    "trans": [
+      "名. 计划，项目；程序"
+    ]
+  },
+  {
+    "name": "aktivitas",
+    "trans": [
+      "名. 活动（常指日常做的事）"
+    ]
+  },
+  {
+    "name": "tes",
+    "trans": [
+      "名. 测试，考试"
+    ]
+  },
+  {
+    "name": "alam semesta",
+    "trans": [
+      "名. 宇宙"
+    ]
+  },
+  {
+    "name": "galaksi",
+    "trans": [
+      "名. 星系"
+    ]
+  },
+  {
+    "name": "astronaut",
+    "trans": [
+      "名. 宇航员"
+    ]
+  },
+  {
+    "name": "roket",
+    "trans": [
+      "名. 火箭"
+    ]
+  },
+  {
+    "name": "satelit",
+    "trans": [
+      "名. 卫星"
+    ]
+  },
+  {
+    "name": "helikopter",
+    "trans": [
+      "名. 直升机"
+    ]
+  },
+  {
+    "name": "transportasi",
+    "trans": [
+      "名. 交通，运输"
+    ]
+  },
+  {
+    "name": "terbatas",
+    "trans": [
+      "形. 有限的"
+    ]
+  },
+  {
+    "name": "daftar",
+    "trans": [
+      "名. 名单，清单；动. 报名（口语）"
+    ]
+  },
+  {
+    "name": "mendaftar",
+    "trans": [
+      "动. 报名，注册"
+    ]
+  },
+  {
+    "name": "peserta",
+    "trans": [
+      "名. 参加者，学员"
+    ]
+  },
+  {
+    "name": "galeri",
+    "trans": [
+      "名. 画廊，美术馆"
+    ]
+  },
+  {
+    "name": "bangku",
+    "trans": [
+      "名. 长凳，长椅"
+    ]
+  },
+  {
+    "name": "selokan",
+    "trans": [
+      "名. 水沟，排水沟"
+    ]
+  },
+  {
+    "name": "bubuk",
+    "trans": [
+      "名. 粉末"
+    ]
+  },
+  {
+    "name": "berkemas",
+    "trans": [
+      "动. 收拾行李"
+    ]
+  },
+  {
+    "name": "mengungsi",
+    "trans": [
+      "动. 逃难，避灾转移"
+    ]
+  },
+  {
+    "name": "pengungsi",
+    "trans": [
+      "名. 难民，避灾的人"
+    ]
+  },
+  {
+    "name": "meletus",
+    "trans": [
+      "动. 爆发，喷发；爆裂"
+    ]
+  },
+  {
+    "name": "wabah",
+    "trans": [
+      "名. 流行病，疫情"
+    ]
+  },
+  {
+    "name": "virus",
+    "trans": [
+      "名. 病毒"
+    ]
+  },
+  {
+    "name": "gelandangan",
+    "trans": [
+      "名. 流浪汉"
+    ]
+  },
+  {
+    "name": "pengemis",
+    "trans": [
+      "名. 乞丐"
+    ]
+  },
+  {
+    "name": "badut",
+    "trans": [
+      "名. 小丑"
+    ]
+  },
+  {
+    "name": "sirkus",
+    "trans": [
+      "名. 马戏团"
+    ]
+  },
+  {
+    "name": "pesulap",
+    "trans": [
+      "名. 魔术师"
+    ]
+  },
+  {
+    "name": "topeng",
+    "trans": [
+      "名. 面具"
+    ]
+  },
+  {
+    "name": "lonceng",
+    "trans": [
+      "名. 钟，铃铛"
+    ]
+  },
+  {
+    "name": "fajar",
+    "trans": [
+      "名. 黎明，破晓"
+    ]
+  },
+  {
+    "name": "identitas",
+    "trans": [
+      "名. 身份"
+    ]
+  },
+  {
+    "name": "privasi",
+    "trans": [
+      "名. 隐私"
+    ]
+  },
+  {
+    "name": "bersuara",
+    "trans": [
+      "动. 出声，发表意见"
+    ]
+  },
+  {
+    "name": "menyegarkan",
+    "trans": [
+      "形. 清爽提神的"
+    ]
+  },
+  {
+    "name": "coba-coba",
+    "trans": [
+      "动. 随便试试"
+    ]
+  },
+  {
+    "name": "berarti",
+    "trans": [
+      "动. 意思是，意味着"
+    ]
+  },
+  {
+    "name": "calon",
+    "trans": [
+      "名. 候选人，未来的……"
+    ]
+  },
+  {
+    "name": "teknik",
+    "trans": [
+      "名. 技术，技巧；工程（学科）"
+    ]
+  },
+  {
+    "name": "metode",
+    "trans": [
+      "名. 方法（较正式）"
+    ]
+  },
+  {
+    "name": "lembaga",
+    "trans": [
+      "名. 机构"
+    ]
+  },
+  {
+    "name": "industri",
+    "trans": [
+      "名. 工业，产业"
+    ]
+  },
+  {
+    "name": "keuangan",
+    "trans": [
+      "名. 财务，经济状况"
+    ]
+  },
+  {
+    "name": "manajemen",
+    "trans": [
+      "名. 管理；管理层"
+    ]
+  },
+  {
+    "name": "materi",
+    "trans": [
+      "名. 内容，材料（上课、考试用）"
+    ]
+  },
+  {
+    "name": "sektor",
+    "trans": [
+      "名. 领域，部门（经济）"
+    ]
+  },
+  {
+    "name": "struktur",
+    "trans": [
+      "名. 结构"
+    ]
+  }
+]

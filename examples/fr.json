@@ -52334,5 +52334,893 @@
     "text": "Il a ôté son chapeau en entrant dans l'église.",
     "zh": "他走进教堂时脱下了帽子。",
     "form": "ôté"
+  },
+  "la parité": {
+    "text": "Le parti respecte la parité entre hommes et femmes.",
+    "zh": "这个政党遵守男女人数对等的原则。"
+  },
+  "le quota": {
+    "text": "La loi fixe un quota de femmes dans les conseils.",
+    "zh": "法律规定了董事会里的女性配额。"
+  },
+  "la législation": {
+    "text": "La législation sur les armes est plus stricte ici.",
+    "zh": "这里关于枪支的法规更严格。"
+  },
+  "le stéréotype": {
+    "text": "Ce film se moque des stéréotypes sur les Parisiens.",
+    "zh": "这部电影拿人们对巴黎人的刻板印象开玩笑。",
+    "form": "stéréotypes"
+  },
+  "la réinsertion": {
+    "text": "L'association aide à la réinsertion des anciens détenus.",
+    "zh": "这个协会帮助刑满释放的人重返社会。"
+  },
+  "l'entraide": {
+    "text": "Entre voisins, l'entraide est très forte.",
+    "zh": "邻里之间互助的风气很浓。"
+  },
+  "la collecte": {
+    "text": "Une collecte de vêtements aura lieu samedi.",
+    "zh": "星期六会有一次衣物募集活动。"
+  },
+  "solidaire": {
+    "text": "Nous sommes solidaires des salariés en grève.",
+    "zh": "我们声援罢工的员工。",
+    "form": "solidaires"
+  },
+  "sociétal": {
+    "text": "Le vieillissement est un enjeu sociétal majeur.",
+    "zh": "老龄化是一个重大的社会课题。"
+  },
+  "l'émancipation": {
+    "text": "Le droit de vote a marqué l'émancipation des femmes.",
+    "zh": "选举权标志着女性的解放。"
+  },
+  "émanciper": {
+    "text": "L'éducation émancipe les jeunes filles.",
+    "zh": "教育使女孩们获得独立。",
+    "form": "émancipe"
+  },
+  "la mixité": {
+    "text": "Le quartier mise sur la mixité sociale.",
+    "zh": "这个街区看重不同阶层混住。"
+  },
+  "le communautarisme": {
+    "text": "Le débat sur le communautarisme divise les élus.",
+    "zh": "关于社群主义的争论使议员们意见不一。"
+  },
+  "le lobbying": {
+    "text": "Le lobbying des industriels a retardé la loi.",
+    "zh": "实业家的游说拖延了这部法律。"
+  },
+  "la mondialisation": {
+    "text": "La mondialisation a transformé cette petite ville.",
+    "zh": "全球化改变了这座小城。"
+  },
+  "la délocalisation": {
+    "text": "Les ouvriers manifestent contre la délocalisation de l'usine.",
+    "zh": "工人们示威反对工厂外迁。"
+  },
+  "la surconsommation": {
+    "text": "Les soldes encouragent la surconsommation.",
+    "zh": "打折季助长过度消费。"
+  },
+  "la mobilité douce": {
+    "text": "La mairie investit dans la mobilité douce.",
+    "zh": "市政府在绿色出行上投入资金。"
+  },
+  "l'infox": {
+    "text": "Avant de partager, vérifie que ce n'est pas une infox.",
+    "zh": "转发之前，先查一查是不是假新闻。"
+  },
+  "la désinformation": {
+    "text": "La désinformation circule vite sur les réseaux.",
+    "zh": "虚假信息在社交网络上传得很快。"
+  },
+  "relayer": {
+    "text": "Les médias ont relayé l'appel des associations.",
+    "zh": "媒体转发了这些协会的呼吁。",
+    "form": "relayé"
+  },
+  "l'auditeur": {
+    "text": "Un auditeur a posé sa question en direct.",
+    "zh": "一位听众在直播中提了问题。"
+  },
+  "la vidéosurveillance": {
+    "text": "La gare est équipée d'un système de vidéosurveillance.",
+    "zh": "火车站装有监控系统。"
+  },
+  "la cybercriminalité": {
+    "text": "La police recrute contre la cybercriminalité.",
+    "zh": "警方招人打击网络犯罪。"
+  },
+  "l'influenceur": {
+    "text": "Un influenceur a fait la promotion de cette marque.",
+    "zh": "一位网红推广了这个牌子。"
+  },
+  "le cyberharcèlement": {
+    "text": "Le collège organise une réunion sur le cyberharcèlement.",
+    "zh": "这所初中开会讨论网络霸凌。"
+  },
+  "l'illectronisme": {
+    "text": "L'illectronisme touche surtout les personnes âgées.",
+    "zh": "不会用数字工具的多是老年人。"
+  },
+  "la fracture numérique": {
+    "text": "La fracture numérique isole certains villages.",
+    "zh": "数字鸿沟让一些村庄与外界隔绝。"
+  },
+  "l'agglomération": {
+    "text": "Le tramway dessert toute l'agglomération.",
+    "zh": "有轨电车通到整个城区。"
+  },
+  "l'infrastructure": {
+    "text": "Le pays manque d'infrastructures routières.",
+    "zh": "这个国家缺少公路基础设施。",
+    "form": "infrastructures"
+  },
+  "l'urbaniste": {
+    "text": "L'urbaniste propose de fermer le centre aux voitures.",
+    "zh": "城市规划师建议市中心禁止汽车通行。"
+  },
+  "l'usager": {
+    "text": "Les usagers du métro se plaignent des retards.",
+    "zh": "地铁乘客抱怨晚点。",
+    "form": "usagers"
+  },
+  "l'écosystème": {
+    "text": "Le barrage menace l'écosystème de la rivière.",
+    "zh": "水坝威胁着这条河的生态系统。"
+  },
+  "l'extinction": {
+    "text": "Cette tortue est en voie d'extinction.",
+    "zh": "这种海龟濒临灭绝。"
+  },
+  "la surpêche": {
+    "text": "La surpêche vide les océans.",
+    "zh": "过度捕捞正在掏空海洋。"
+  },
+  "écoresponsable": {
+    "text": "Ce festival se veut écoresponsable.",
+    "zh": "这个艺术节力求环保。"
+  },
+  "l'éco-anxiété": {
+    "text": "L'éco-anxiété touche de plus en plus de lycéens.",
+    "zh": "越来越多的高中生为环境恶化感到焦虑。"
+  },
+  "la sobriété": {
+    "text": "Le gouvernement appelle à la sobriété énergétique.",
+    "zh": "政府呼吁节约用能。"
+  },
+  "l'économie circulaire": {
+    "text": "La réparation est au cœur de l'économie circulaire.",
+    "zh": "维修是循环经济的核心。"
+  },
+  "le mal-logement": {
+    "text": "Une campagne dénonce le mal-logement en ville.",
+    "zh": "一场宣传活动谴责城市里的住房困难问题。"
+  },
+  "la sensibilisation": {
+    "text": "La sensibilisation au tri commence à la maternelle.",
+    "zh": "垃圾分类的教育从幼儿园就开始。"
+  },
+  "le service civique": {
+    "text": "Il fait son service civique dans une bibliothèque.",
+    "zh": "他在一家图书馆做公益服务。"
+  },
+  "les classes populaires": {
+    "text": "La hausse des prix touche d'abord les classes populaires.",
+    "zh": "物价上涨首先影响到平民阶层。"
+  },
+  "le tissu associatif": {
+    "text": "Le tissu associatif du quartier est très riche.",
+    "zh": "这个街区的民间团体非常多。"
+  },
+  "le tri sélectif": {
+    "text": "Le tri sélectif est obligatoire dans la commune.",
+    "zh": "本镇必须进行垃圾分类。"
+  },
+  "l'espèce protégée": {
+    "text": "Le loup est une espèce protégée.",
+    "zh": "狼是受保护的物种。"
+  },
+  "la chaîne alimentaire": {
+    "text": "Le plastique entre dans la chaîne alimentaire.",
+    "zh": "塑料进入了食物链。"
+  },
+  "l'élevage intensif": {
+    "text": "L'élevage intensif pollue les rivières.",
+    "zh": "集约化养殖污染河流。"
+  },
+  "la gestion des déchets": {
+    "text": "La gestion des déchets coûte cher à la ville.",
+    "zh": "垃圾处理让市里花费很大。"
+  },
+  "le logiciel malveillant": {
+    "text": "Un logiciel malveillant a bloqué l'hôpital.",
+    "zh": "恶意软件使医院的系统瘫痪。"
+  },
+  "la liberté d'expression": {
+    "text": "Le journal défend la liberté d'expression.",
+    "zh": "这家报纸捍卫言论自由。"
+  },
+  "le lanceur d'alerte": {
+    "text": "Le lanceur d'alerte a perdu son emploi.",
+    "zh": "吹哨人丢了工作。"
+  },
+  "la voiture électrique": {
+    "text": "La voiture électrique coûte encore trop cher.",
+    "zh": "电动汽车还是太贵。"
+  },
+  "la zone piétonne": {
+    "text": "La rue principale devient une zone piétonne.",
+    "zh": "主街改成了步行区。"
+  },
+  "la récupération": {
+    "text": "Ces meubles sont faits avec du bois de récupération.",
+    "zh": "这些家具是用回收的木头做的。"
+  },
+  "l'audiovisuel": {
+    "text": "Le budget de l'audiovisuel public a baissé.",
+    "zh": "公共广播影视业的预算减少了。"
+  },
+  "l'abattoir": {
+    "text": "L'abattoir le plus proche est à cent kilomètres.",
+    "zh": "最近的屠宰场在一百公里外。"
+  },
+  "la reconversion": {
+    "text": "Après vingt ans de banque, il a réussi sa reconversion.",
+    "zh": "在银行干了二十年后，他成功转了行。"
+  },
+  "se reconvertir": {
+    "text": "Elle s'est reconvertie dans la boulangerie.",
+    "zh": "她改行做了面包师。",
+    "form": "reconvertie"
+  },
+  "l'aptitude": {
+    "text": "Ce test mesure votre aptitude à diriger une équipe.",
+    "zh": "这个测试衡量您带团队的能力。"
+  },
+  "la rentabilité": {
+    "text": "Le patron ne pense qu'à la rentabilité.",
+    "zh": "老板只想着赚不赚钱。"
+  },
+  "la productivité": {
+    "text": "Le télétravail n'a pas réduit la productivité.",
+    "zh": "远程办公并没有降低工作效率。"
+  },
+  "l'automatisation": {
+    "text": "L'automatisation a supprimé cent postes.",
+    "zh": "自动化取消了一百个岗位。"
+  },
+  "fidéliser": {
+    "text": "Une carte de réduction permet de fidéliser les clients.",
+    "zh": "优惠卡能留住顾客。"
+  },
+  "le fondateur": {
+    "text": "Le fondateur a vendu ses parts l'an dernier.",
+    "zh": "创始人去年卖掉了自己的股份。"
+  },
+  "l'artisanat": {
+    "text": "La région vit de l'artisanat et du tourisme.",
+    "zh": "这个地区靠手工业和旅游业为生。"
+  },
+  "stimulant": {
+    "text": "Je cherche un travail plus stimulant.",
+    "zh": "我在找一份更能激发干劲的工作。"
+  },
+  "le management": {
+    "text": "Son management repose sur la confiance.",
+    "zh": "他的管理方式以信任为基础。"
+  },
+  "le mentorat": {
+    "text": "Le mentorat aide les nouveaux à s'intégrer.",
+    "zh": "以老带新能帮助新人融入。"
+  },
+  "l'entrepreneuriat": {
+    "text": "L'école propose un cours d'entrepreneuriat.",
+    "zh": "学校开了一门创业课。"
+  },
+  "le travailleur indépendant": {
+    "text": "Un travailleur indépendant paie lui-même ses cotisations.",
+    "zh": "个体经营者要自己缴纳社保费。"
+  },
+  "hybride": {
+    "text": "Nous sommes passés au travail hybride : deux jours au bureau.",
+    "zh": "我们改成了混合办公，两天在办公室。"
+  },
+  "le tremplin": {
+    "text": "Ce stage a été un tremplin pour ma carrière.",
+    "zh": "这次实习是我职业生涯的跳板。"
+  },
+  "l'insertion professionnelle": {
+    "text": "L'alternance facilite l'insertion professionnelle.",
+    "zh": "半工半读有助于年轻人进入职场。"
+  },
+  "la pénurie de main-d'œuvre": {
+    "text": "Les restaurants souffrent d'une pénurie de main-d'œuvre.",
+    "zh": "餐馆正苦于人手短缺。"
+  },
+  "le droit à la déconnexion": {
+    "text": "Le droit à la déconnexion figure dans l'accord.",
+    "zh": "协议里写明了下班后可以不处理工作信息。"
+  },
+  "l'épuisement professionnel": {
+    "text": "Il est en arrêt pour épuisement professionnel.",
+    "zh": "他因职业倦怠在休病假。"
+  },
+  "la discrimination à l'embauche": {
+    "text": "Le CV anonyme réduit la discrimination à l'embauche.",
+    "zh": "匿名简历能减少招聘歧视。"
+  },
+  "le bénévolat": {
+    "text": "Elle fait du bénévolat dans un refuge.",
+    "zh": "她在一家收容所做志愿工作。"
+  },
+  "l'esprit d'équipe": {
+    "text": "Ce poste demande de l'esprit d'équipe.",
+    "zh": "这个岗位要求有团队精神。"
+  },
+  "le travail temporaire": {
+    "text": "Le travail temporaire ne garantit aucun revenu fixe.",
+    "zh": "临时工作不能保证固定收入。"
+  },
+  "l'écart salarial": {
+    "text": "L'écart salarial diminue lentement.",
+    "zh": "工资差距在慢慢缩小。"
+  },
+  "le nomade numérique": {
+    "text": "Ce nomade numérique travaille depuis la plage.",
+    "zh": "这位数字游民在海滩上办公。"
+  },
+  "l'espace de coworking": {
+    "text": "Je loue une table dans un espace de coworking.",
+    "zh": "我在共享办公空间租了一张桌子。"
+  },
+  "le retraité": {
+    "text": "Un retraité forme les jeunes apprentis.",
+    "zh": "一位退休师傅带年轻学徒。"
+  },
+  "le détachement": {
+    "text": "Elle est en détachement à Bruxelles pour deux ans.",
+    "zh": "她被外派到布鲁塞尔两年。"
+  },
+  "végétalien": {
+    "text": "Avez-vous un dessert végétalien ?",
+    "zh": "你们有纯素的甜点吗？"
+  },
+  "le végétarisme": {
+    "text": "Le végétarisme progresse chez les jeunes.",
+    "zh": "吃素的年轻人越来越多。"
+  },
+  "appétissant": {
+    "text": "Ce gratin a l'air très appétissant.",
+    "zh": "这份焗菜看着就让人有食欲。"
+  },
+  "le nutritionniste": {
+    "text": "Le nutritionniste m'a conseillé de manger plus de fibres.",
+    "zh": "营养师建议我多吃膳食纤维。"
+  },
+  "l'agroalimentaire": {
+    "text": "La Bretagne vit beaucoup de l'agroalimentaire.",
+    "zh": "布列塔尼很大程度上靠食品工业。"
+  },
+  "le circuit court": {
+    "text": "J'achète mes légumes en circuit court.",
+    "zh": "我买的蔬菜是产地直销的。"
+  },
+  "la malbouffe": {
+    "text": "Le cuisinier fait la guerre à la malbouffe.",
+    "zh": "这位厨师向垃圾食品宣战。"
+  },
+  "le plat préparé": {
+    "text": "Les plats préparés contiennent souvent trop de sel.",
+    "zh": "即食菜里的盐往往太多。",
+    "form": "plats préparés"
+  },
+  "l'additif": {
+    "text": "Ce jambon ne contient aucun additif.",
+    "zh": "这种火腿不含任何添加剂。"
+  },
+  "le terroir": {
+    "text": "Ce restaurant met en valeur les produits du terroir.",
+    "zh": "这家餐厅主打本地特产。"
+  },
+  "le poisson pané": {
+    "text": "Les enfants réclament du poisson pané.",
+    "zh": "孩子们吵着要吃炸鱼排。"
+  },
+  "le handicap": {
+    "text": "L'école accueille des enfants en situation de handicap.",
+    "zh": "这所学校接收残障儿童。"
+  },
+  "le syndrome": {
+    "text": "Ce syndrome touche un enfant sur mille.",
+    "zh": "这种综合征每千名儿童中有一例。"
+  },
+  "cardiovasculaire": {
+    "text": "Le tabac augmente le risque cardiovasculaire.",
+    "zh": "吸烟会增加心血管疾病的风险。"
+  },
+  "l'antidépresseur": {
+    "text": "Il prend un antidépresseur depuis six mois.",
+    "zh": "他吃抗抑郁药已经六个月了。"
+  },
+  "la télémédecine": {
+    "text": "La télémédecine aide les villages sans médecin.",
+    "zh": "远程医疗帮了没有医生的村庄。"
+  },
+  "la dépendance": {
+    "text": "La dépendance au sucre existe-t-elle vraiment ?",
+    "zh": "对糖上瘾这回事真的存在吗？"
+  },
+  "addictif": {
+    "text": "Ce jeu est vraiment addictif.",
+    "zh": "这个游戏真的让人上瘾。"
+  },
+  "le mal-être": {
+    "text": "Il cache son mal-être derrière des blagues.",
+    "zh": "他用玩笑掩饰内心的苦闷。"
+  },
+  "la sédentarité": {
+    "text": "La sédentarité est mauvaise pour le cœur.",
+    "zh": "久坐少动对心脏不好。"
+  },
+  "le surpoids": {
+    "text": "Un adulte sur deux est en surpoids.",
+    "zh": "每两个成年人就有一个超重。"
+  },
+  "le trouble alimentaire": {
+    "text": "Un trouble alimentaire se soigne avec du temps.",
+    "zh": "进食障碍需要时间来治疗。"
+  },
+  "nocif": {
+    "text": "La fumée est nocive, même pour les voisins.",
+    "zh": "烟雾有害，对周围的人也一样。",
+    "form": "nocive"
+  },
+  "le manque de sommeil": {
+    "text": "Pendant les examens, je souffre d'un manque de sommeil.",
+    "zh": "考试期间我睡眠不足。"
+  },
+  "la pédagogie": {
+    "text": "Ce professeur a une excellente pédagogie.",
+    "zh": "这位老师教学很有方法。"
+  },
+  "le pédagogue": {
+    "text": "C'est un savant, mais pas un bon pédagogue.",
+    "zh": "他学问很好，但不善于教。"
+  },
+  "l'absentéisme": {
+    "text": "L'absentéisme augmente avant les vacances.",
+    "zh": "放假前旷课的人就多起来。"
+  },
+  "scolariser": {
+    "text": "Tous les enfants doivent être scolarisés dès trois ans.",
+    "zh": "所有孩子满三岁都必须入学。",
+    "form": "scolarisés"
+  },
+  "le proviseur": {
+    "text": "Le proviseur a convoqué ses parents.",
+    "zh": "高中校长约了他的父母谈话。"
+  },
+  "les neurosciences": {
+    "text": "Les neurosciences expliquent comment on apprend.",
+    "zh": "神经科学能解释人是怎样学习的。"
+  },
+  "innovant": {
+    "text": "L'école teste des méthodes innovantes.",
+    "zh": "学校在试用创新的教学方法。",
+    "form": "innovantes"
+  },
+  "l'innovation": {
+    "text": "L'innovation demande du temps et de l'argent.",
+    "zh": "创新需要时间和金钱。"
+  },
+  "l'indicateur": {
+    "text": "Le taux de réussite n'est qu'un indicateur parmi d'autres.",
+    "zh": "通过率只是众多指标中的一个。"
+  },
+  "le lexique": {
+    "text": "Vous trouverez un lexique à la fin du manuel.",
+    "zh": "课本最后有一个词汇表。"
+  },
+  "la probabilité": {
+    "text": "La probabilité de gagner est très faible.",
+    "zh": "中奖的概率很低。"
+  },
+  "caractériser": {
+    "text": "La franchise caractérise toute son œuvre.",
+    "zh": "坦率是他全部作品的特点。",
+    "form": "caractérise"
+  },
+  "désapprouver": {
+    "text": "Ses parents désapprouvent son choix.",
+    "zh": "他的父母不赞成他的选择。",
+    "form": "désapprouvent"
+  },
+  "la créativité": {
+    "text": "Le dessin développe la créativité des enfants.",
+    "zh": "画画能培养孩子的创造力。"
+  },
+  "l'esprit critique": {
+    "text": "La philosophie forme l'esprit critique.",
+    "zh": "哲学培养批判性思维。"
+  },
+  "le séjour linguistique": {
+    "text": "Mon séjour linguistique a duré trois semaines.",
+    "zh": "我的语言游学持续了三个星期。"
+  },
+  "le jumelage": {
+    "text": "Le jumelage avec une ville allemande date de 1965.",
+    "zh": "与一座德国城市结为姊妹城是 1965 年的事。"
+  },
+  "le conseiller d'orientation": {
+    "text": "Le conseiller d'orientation m'a parlé de cette filière.",
+    "zh": "升学就业顾问向我介绍了这个专业方向。"
+  },
+  "le soutien scolaire": {
+    "text": "Des étudiants donnent du soutien scolaire gratuit.",
+    "zh": "大学生提供免费的课业辅导。"
+  },
+  "la culture générale": {
+    "text": "Le concours comporte une épreuve de culture générale.",
+    "zh": "选拔考试里有一门综合知识。"
+  },
+  "faire une concession": {
+    "text": "Il fait une concession avant de défendre son avis.",
+    "zh": "他先让一步，再为自己的看法辩护。",
+    "form": "fait une concession"
+  },
+  "émettre une hypothèse": {
+    "text": "Les chercheurs ont émis une hypothèse nouvelle.",
+    "zh": "研究者提出了一个新的假设。",
+    "form": "émis une hypothèse"
+  },
+  "le camping-car": {
+    "text": "Ils ont traversé l'Italie en camping-car.",
+    "zh": "他们开房车穿越了意大利。"
+  },
+  "ferroviaire": {
+    "text": "Le trafic ferroviaire est perturbé ce matin.",
+    "zh": "今天早上铁路运行受到影响。"
+  },
+  "fluvial": {
+    "text": "Le tourisme fluvial attire les retraités.",
+    "zh": "内河旅游吸引退休的人。"
+  },
+  "la mobilité réduite": {
+    "text": "L'hôtel est accessible aux personnes à mobilité réduite.",
+    "zh": "这家酒店方便行动不便的人出入。"
+  },
+  "le tourisme de masse": {
+    "text": "Venise souffre du tourisme de masse.",
+    "zh": "威尼斯饱受游客泛滥之苦。"
+  },
+  "l'afflux": {
+    "text": "L'afflux de touristes fait monter les loyers.",
+    "zh": "游客涌入抬高了房租。"
+  },
+  "la basse saison": {
+    "text": "Les prix baissent de moitié en basse saison.",
+    "zh": "淡季价格会降一半。"
+  },
+  "dépaysant": {
+    "text": "Une semaine au désert, c'est très dépaysant.",
+    "zh": "在沙漠待一周，整个人都换了心境。"
+  },
+  "la trottinette électrique": {
+    "text": "Il a loué une trottinette électrique pour visiter la ville.",
+    "zh": "他租了一辆电动滑板车逛城市。"
+  },
+  "le carnet de voyage": {
+    "text": "Elle dessine tout dans son carnet de voyage.",
+    "zh": "她把一切都画进旅行手账里。"
+  },
+  "le tourisme durable": {
+    "text": "Le parc mise sur le tourisme durable.",
+    "zh": "这个公园主打可持续旅游。"
+  },
+  "le senior": {
+    "text": "La piscine propose des cours pour les seniors.",
+    "zh": "游泳馆开设老年人课程。",
+    "form": "seniors"
+  },
+  "convivial": {
+    "text": "Le dîner était simple et convivial.",
+    "zh": "晚饭简单又融洽。"
+  },
+  "la frustration": {
+    "text": "Il a crié de frustration après sa défaite.",
+    "zh": "输了之后他沮丧得大喊。"
+  },
+  "la mentalité": {
+    "text": "Les mentalités évoluent lentement.",
+    "zh": "人们的观念变化很慢。",
+    "form": "mentalités"
+  },
+  "intergénérationnel": {
+    "text": "Ils vivent en colocation intergénérationnelle.",
+    "zh": "他们老少合租在一起。",
+    "form": "intergénérationnelle"
+  },
+  "s'entraider": {
+    "text": "Dans ce village, tout le monde s'entraide.",
+    "zh": "在这个村子里，大家都互相帮助。",
+    "form": "entraide"
+  },
+  "l'appartenance": {
+    "text": "Le maillot donne un sentiment d'appartenance.",
+    "zh": "球衣让人有一种归属感。"
+  },
+  "la famille recomposée": {
+    "text": "Il a grandi dans une famille recomposée.",
+    "zh": "他在重组家庭里长大。"
+  },
+  "la famille monoparentale": {
+    "text": "Cette aide est destinée aux familles monoparentales.",
+    "zh": "这项补助面向单亲家庭。",
+    "form": "familles monoparentales"
+  },
+  "le mobilier": {
+    "text": "Le mobilier de l'appartement est compris dans le loyer.",
+    "zh": "公寓的家具包含在房租里。"
+  },
+  "imposant": {
+    "text": "Une imposante statue domine la place.",
+    "zh": "一座高大的雕像俯视着广场。",
+    "form": "imposante"
+  },
+  "la captivité": {
+    "text": "Cet ours est né en captivité.",
+    "zh": "这头熊是在圈养中出生的。"
+  },
+  "l'élevage": {
+    "text": "Mon oncle possède un élevage de chèvres.",
+    "zh": "我叔叔有一个养羊场。"
+  },
+  "l'habitat": {
+    "text": "Les routes détruisent l'habitat des hérissons.",
+    "zh": "公路破坏了刺猬的栖息地。"
+  },
+  "la maltraitance": {
+    "text": "Un numéro gratuit permet de signaler la maltraitance.",
+    "zh": "可以拨打免费电话举报虐待。"
+  },
+  "le bien-être animal": {
+    "text": "Ce label garantit le bien-être animal.",
+    "zh": "这个标志保证动物福利。"
+  },
+  "la console": {
+    "text": "Il a reçu une console pour son anniversaire.",
+    "zh": "他生日收到了一台游戏机。"
+  },
+  "la plateforme": {
+    "text": "Cette plateforme propose des milliers de films.",
+    "zh": "这个平台提供几千部电影。"
+  },
+  "le smartphone": {
+    "text": "Pose ton smartphone pendant le repas.",
+    "zh": "吃饭的时候把手机放下。"
+  },
+  "la liseuse": {
+    "text": "Ma liseuse contient toute ma bibliothèque.",
+    "zh": "我的阅读器里装着我所有的书。"
+  },
+  "coder": {
+    "text": "Elle apprend à coder avec des jeux.",
+    "zh": "她通过游戏学编程。"
+  },
+  "la capture d'écran": {
+    "text": "Envoie-moi une capture d'écran du message.",
+    "zh": "把那条消息截个屏发给我。"
+  },
+  "la mise à jour": {
+    "text": "La mise à jour a duré une heure.",
+    "zh": "更新花了一个小时。"
+  },
+  "le visionnage": {
+    "text": "Le visionnage en ligne remplace la télé.",
+    "zh": "在线观看正在取代电视。"
+  },
+  "le tuto": {
+    "text": "J'ai réparé le vélo grâce à un tuto.",
+    "zh": "我看教程视频修好了自行车。"
+  },
+  "jetable": {
+    "text": "Évitez les gobelets jetables.",
+    "zh": "尽量别用一次性杯子。",
+    "form": "jetables"
+  },
+  "démodé": {
+    "text": "Ce manteau est un peu démodé, mais chaud.",
+    "zh": "这件大衣有点过时，但暖和。"
+  },
+  "unisexe": {
+    "text": "Ce parfum est unisexe.",
+    "zh": "这款香水男女都能用。"
+  },
+  "le textile": {
+    "text": "Le textile faisait vivre toute la vallée.",
+    "zh": "从前整个山谷都靠纺织业生活。"
+  },
+  "le piercing": {
+    "text": "Son père déteste son piercing au nez.",
+    "zh": "她父亲讨厌她的鼻环。"
+  },
+  "la seconde main": {
+    "text": "La seconde main est à la mode.",
+    "zh": "买二手很流行。"
+  },
+  "la revente": {
+    "text": "La revente de billets est interdite.",
+    "zh": "禁止转卖门票。"
+  },
+  "le bienfait": {
+    "text": "On connaît les bienfaits de la marche.",
+    "zh": "大家都知道走路的好处。",
+    "form": "bienfaits"
+  },
+  "la chorale": {
+    "text": "La chorale répète le jeudi soir.",
+    "zh": "合唱团星期四晚上排练。"
+  },
+  "le faussaire": {
+    "text": "Le faussaire a trompé plusieurs musées.",
+    "zh": "这个造假者骗过了好几家博物馆。"
+  },
+  "l'adaptation": {
+    "text": "L'adaptation du roman a déçu ses lecteurs.",
+    "zh": "小说的改编作品让读者失望。"
+  },
+  "participatif": {
+    "text": "La ville a lancé un budget participatif.",
+    "zh": "市里推出了市民参与的预算。"
+  },
+  "la chorégraphie": {
+    "text": "Elle a créé la chorégraphie du spectacle.",
+    "zh": "这场演出由她编舞。"
+  },
+  "le vernissage": {
+    "text": "Le vernissage a lieu jeudi à dix-huit heures.",
+    "zh": "开幕酒会星期四下午六点举行。"
+  },
+  "le court métrage": {
+    "text": "Son court métrage a gagné un prix à Cannes.",
+    "zh": "他的短片在戛纳得了奖。"
+  },
+  "le long métrage": {
+    "text": "C'est son premier long métrage.",
+    "zh": "这是她的第一部长片。"
+  },
+  "le sponsor": {
+    "text": "Le club cherche un nouveau sponsor.",
+    "zh": "俱乐部在找新的赞助商。"
+  },
+  "le podium": {
+    "text": "Elle est montée trois fois sur le podium.",
+    "zh": "她三次登上领奖台。"
+  },
+  "le golf": {
+    "text": "Le golf n'est plus réservé aux riches.",
+    "zh": "高尔夫不再是富人的专利。"
+  },
+  "le sport de haut niveau": {
+    "text": "Le sport de haut niveau abîme souvent le corps.",
+    "zh": "竞技体育常常损伤身体。"
+  },
+  "le vivre-ensemble": {
+    "text": "La fête des voisins favorise le vivre-ensemble.",
+    "zh": "邻居节有助于大家和睦共处。"
+  },
+  "le bouddhisme": {
+    "text": "Elle s'intéresse au bouddhisme depuis son voyage.",
+    "zh": "旅行回来后她对佛教产生了兴趣。"
+  },
+  "la mosquée": {
+    "text": "La mosquée est ouverte aux visiteurs le matin.",
+    "zh": "清真寺上午对游客开放。"
+  },
+  "la synagogue": {
+    "text": "La synagogue date du XIXe siècle.",
+    "zh": "这座犹太会堂建于十九世纪。"
+  },
+  "la Bible": {
+    "text": "Ma grand-mère lisait la Bible chaque soir.",
+    "zh": "我奶奶每天晚上读《圣经》。"
+  },
+  "athée": {
+    "text": "Mes parents sont athées, mais nous fêtons Noël.",
+    "zh": "我父母不信神，但我们过圣诞节。",
+    "form": "athées"
+  },
+  "le collectionneur": {
+    "text": "Un collectionneur a acheté le tableau.",
+    "zh": "一位收藏家买下了这幅画。"
+  },
+  "le compositeur": {
+    "text": "Le compositeur dirige lui-même l'orchestre.",
+    "zh": "作曲家亲自指挥乐团。"
+  },
+  "la trompette": {
+    "text": "Mon voisin joue de la trompette à minuit.",
+    "zh": "我邻居半夜吹小号。"
+  },
+  "l'égoïsme": {
+    "text": "Son égoïsme a fini par lasser ses amis.",
+    "zh": "他的自私最后让朋友们受不了了。"
+  },
+  "se perdre de vue": {
+    "text": "Nous nous sommes perdus de vue après le lycée.",
+    "zh": "高中毕业后我们就失去了联系。",
+    "form": "perdus de vue"
+  },
+  "créer du lien": {
+    "text": "Le jardin partagé crée du lien entre voisins.",
+    "zh": "共享菜园拉近了邻居之间的关系。",
+    "form": "crée du lien"
+  },
+  "donner de son temps": {
+    "text": "Il donne de son temps à une association.",
+    "zh": "他抽出时间为一个协会出力。",
+    "form": "donne de son temps"
+  },
+  "le passe-temps": {
+    "text": "Son passe-temps préféré, c'est la pêche.",
+    "zh": "他最喜欢的消遣是钓鱼。"
+  },
+  "le tir à l'arc": {
+    "text": "Le tir à l'arc demande beaucoup de calme.",
+    "zh": "射箭需要非常沉着。"
+  },
+  "le sport extrême": {
+    "text": "L'escalade sans corde est un sport extrême.",
+    "zh": "无绳攀岩是一种极限运动。"
+  },
+  "le patrimoine culturel": {
+    "text": "La recette fait partie du patrimoine culturel.",
+    "zh": "这个菜谱是文化遗产的一部分。"
+  },
+  "les arts plastiques": {
+    "text": "Elle enseigne les arts plastiques au collège.",
+    "zh": "她在初中教美术。"
+  },
+  "l'assistant vocal": {
+    "text": "L'assistant vocal n'a pas compris ma question.",
+    "zh": "语音助手没听懂我的问题。"
+  },
+  "l'abonné": {
+    "text": "Sa chaîne compte dix mille abonnés.",
+    "zh": "他的频道有一万个关注者。",
+    "form": "abonnés"
+  },
+  "le mode de vie": {
+    "text": "Son mode de vie est très simple.",
+    "zh": "他的生活方式非常简单。"
+  },
+  "le PACS": {
+    "text": "Ils ont signé un PACS avant de se marier.",
+    "zh": "他们结婚前先登记了民事结合。"
+  },
+  "la mise en scène": {
+    "text": "La mise en scène était sobre et efficace.",
+    "zh": "舞台调度简洁有力。"
+  },
+  "l'œuvre d'art": {
+    "text": "Cette œuvre d'art appartient à l'État.",
+    "zh": "这件艺术品归国家所有。"
+  },
+  "l'application": {
+    "text": "Cette application reconnaît les plantes en photo.",
+    "zh": "这个应用能认出照片里的植物。"
+  },
+  "le vétérinaire": {
+    "text": "Le vétérinaire a vacciné le chiot.",
+    "zh": "兽医给小狗打了疫苗。"
+  },
+  "à l'étranger": {
+    "text": "Elle rêve d'un poste à l'étranger.",
+    "zh": "她梦想在国外找一份工作。"
   }
 }
