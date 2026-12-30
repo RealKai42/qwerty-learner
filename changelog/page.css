@@ -65,7 +65,7 @@ body {
   background: var(--page);
   color: var(--ink);
   font:
-    16px/1.65 -apple-system,
+    15px/1.65 -apple-system,
     BlinkMacSystemFont,
     'PingFang SC',
     'Hiragino Sans GB',
@@ -171,7 +171,7 @@ button {
 figcaption {
   margin-top: 12px;
   color: var(--faint);
-  font-size: 13.5px;
+  font-size: 14px;
   text-wrap: balance;
 }
 
@@ -213,7 +213,7 @@ figcaption {
   max-width: 44em;
   margin: 16px auto 0;
   color: var(--soft);
-  font-size: clamp(16px, 1.6vw, 20px);
+  font-size: clamp(17px, 1.6vw, 20px);
 }
 .stack {
   --width: max(290px, min(720px, (100svh - 372px) * 1.24));
@@ -262,7 +262,7 @@ figcaption {
 .screen-texts b {
   display: block;
   color: var(--ink);
-  font-size: 19px;
+  font-size: 20px;
   font-weight: 600;
 }
 .screen-texts b span {
@@ -395,7 +395,7 @@ html:not(.js) .screen-texts {
   max-width: 27em;
   margin-top: 22px;
   color: var(--soft);
-  font-size: 18px;
+  font-size: 17px;
   line-height: 1.75;
   text-wrap: balance;
 }
@@ -512,7 +512,7 @@ summary {
   gap: 6px;
   min-height: 44px;
   color: var(--brand-text);
-  font-size: 14.5px;
+  font-size: 14px;
   cursor: pointer;
   list-style: none;
 }
@@ -591,7 +591,7 @@ footer {
   margin-top: 110px;
   border-top: 1px solid var(--line);
   color: var(--faint);
-  font-size: 13px;
+  font-size: 14px;
 }
 footer .wrap {
   display: flex;
@@ -641,7 +641,7 @@ footer a:hover {
     --width: calc(100vw - 36px);
   }
   .ticks button {
-    font-size: 13px;
+    font-size: 14px;
   }
   .years .wrap {
     gap: 0;
@@ -653,7 +653,7 @@ footer a:hover {
   }
   .years button {
     margin-right: 0;
-    font-size: 13px;
+    font-size: 14px;
   }
   .year,
   .years + .year {
@@ -707,7 +707,7 @@ footer a:hover {
   }
   .lead {
     margin-top: 6px;
-    font-size: 16px;
+    font-size: 17px;
   }
   .stack {
     --width: max(290px, min(720px, (100svh - 278px) * 1.24));
