@@ -81,6 +81,27 @@
 .pressedKey .bubble {
   opacity: 1;
 }
+.key[data-next]:not(.pressedKey) {
+  --cap: var(--primary);
+  --cap-ink: var(--primary-foreground);
+}
+/* A ㄲ takes its key twice. The dots say so, and which of the two is done. */
+.key[data-twice] .cap::after {
+  --first: color-mix(in srgb, currentColor 40%, transparent);
+  content: '';
+  position: absolute;
+  bottom: 5px;
+  left: 50%;
+  width: 12px;
+  height: 4px;
+  margin-left: -6px;
+  background:
+    radial-gradient(circle at 2px 2px, var(--first) 1.9px, transparent 2.1px),
+    radial-gradient(circle at 10px 2px, color-mix(in srgb, currentColor 40%, transparent) 1.9px, transparent 2.1px);
+}
+.key[data-twice='again'] .cap::after {
+  --first: currentColor;
+}
 .wrongKey {
   --cap: #dc2626 !important;
   --cap-ink: #fff !important;
@@ -98,11 +119,28 @@
   min-width: 0.6em;
   margin-right: 0.05em;
 }
+/* The line for a hidden syllable, and the letters of it so far, are as wide as the syllable. */
+.hangul {
+  display: inline-grid;
+  justify-items: center;
+}
+.hangul::after {
+  content: '가';
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+}
 .typed {
   color: #16a34a;
 }
 :global(html.dark) .typed {
   color: #4ade80;
+}
+.half {
+  color: color-mix(in srgb, #16a34a 50%, transparent);
+}
+:global(html.dark) .half {
+  color: color-mix(in srgb, #4ade80 50%, transparent);
 }
 .wrong {
   color: #dc2626;

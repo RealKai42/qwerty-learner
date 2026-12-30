@@ -2,6 +2,7 @@ import { canBeExtraLetter, noteWordEnd, takeExtraLetter } from '../extraLetters'
 import { useSkippedChapters } from '../hooks/useKnownChapters'
 import { useMarkedWord } from '../hooks/useMarkedWord'
 import { useMovedOn } from '../hooks/useMovedOn'
+import { useLetterTip } from '../letterTip'
 import { LISTENING_PAUSE, MISTAKES_TO_MEANING, useLateSound, useListeningRepeat } from '../listening'
 import { isReviewJustStarted } from '../reviewStart'
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '../store'
@@ -48,6 +49,7 @@ import {
 import { hasPeekedOnPhoneAtom } from '@/store/phoneAtom'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import type { Word } from '@/typings'
+import { HANGUL_KEYS } from '@/utils/hangul'
 import { getPlainWord, getWrittenWord, hasOwnWriting } from '@/utils/writtenWord'
 import { useAtom, useAtomValue } from 'jotai'
 import { useContext, useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react'
@@ -117,7 +119,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const [later] = useState(() => new AfterPaint())
   const attempts = useWordAttempts(later)
   const [rhythm] = useState(createRhythm)
-  const openAttempt = (place: number) => attempts.open(words[place], { practiceId, dictation, isListening, isTyping, rhythm })
+  const openAttempt = (place: number) => attempts.open(words[place], { practiceId, language, dictation, isListening, isTyping, rhythm })
   // The word on show can be ahead of the state of the chapter, which follows once the word is painted.
   const attemptRef = useRef<WordAttempt>()
   attemptRef.current ??= openAttempt(index)
@@ -140,6 +142,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
 
   const keyboardRef = useRef<KeyboardRef>(null)
   const { areaRef, layout, width, noteTouch, learn } = usePhoneKeyboard()
+  const { getLetterTip, noteLetter, noteMissedLetter } = useLetterTip(language)
 
   /** The first letter of the word when it came right after the end of the last one. */
   const doubtfulLetterRef = useRef<string>()
@@ -147,6 +150,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const showWord = (place: number) => {
     placeRef.current = place
     attemptRef.current = openAttempt(place)
+    noteMissedLetter(undefined)
     // A finger that stays down asked for the last word, not for this one.
     setIsPeeking(false)
     doubtfulLetterRef.current = undefined
@@ -316,13 +320,14 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     if (!attempt) return
     const { typing } = attempt
     const { due } = typing
-    if (chapterReview && placeRef.current === 0 && typing.times.length === 0 && press.letter !== due && isReviewJustStarted()) return
+    const isExpected = press.letter !== null && typing.canTake(press.letter)
+    if (chapterReview && placeRef.current === 0 && typing.times.length === 0 && !isExpected && isReviewJustStarted()) return
     // The s of `cats` for `cat` can also be the first letter of the next word, which is then typed from its beginning.
     const doubtfulLetter = doubtfulLetterRef.current
     doubtfulLetterRef.current = undefined
-    if (press.letter && press.letter !== due && press.letter === doubtfulLetter) return
+    if (press.letter && !isExpected && press.letter === doubtfulLetter) return
     if (isLetterCountHidden && press.letter && typing.times.length === 0 && typing.wrongCount === 0) {
-      if (press.letter !== due && takeExtraLetter(attempt.word)) return
+      if (!isExpected && takeExtraLetter(attempt.word)) return
       if (canBeExtraLetter(attempt.word)) doubtfulLetterRef.current = press.letter
     }
     if (!press.isHardware) attempt.isTouched = true
@@ -337,6 +342,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     if ('isDone' in result) {
       if (press.start && due) noteTouch(due, press.start)
       if (wrong) clearWrong()
+      const letter = typing.text[result.from]
+      if (typing.isDone || typing.at > result.from) later.add(() => noteLetter(letter))
       if (result.isDone) finishWord(attempt)
       else draw()
       return
@@ -346,6 +353,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     showMistake(result, press.key)
     if (result.kind !== 'wrong') return
     const { at, letter } = result
+    if (typing.isLetterShown(at)) noteMissedLetter(typing.text[at])
     later.add(() => {
       playWrongSound()
       if (canAutoPlay && (isListening || isAutoPlayAfterMistake)) soundRef.current?.playAgain()
@@ -458,6 +466,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const isWaitingToHear =
     isListening && !isTyping && typing.times.length === 0 && !typing.isShown && !typing.isPeeked && !hasNoSound && !hasHeard
   const isRevealed = isDictation && typing.isShown
+  const dueHangul = typing.isLetterShown(typing.at) ? typing.dueHangul : null
+  const letterTip = getLetterTip(typing.text, (at) => typing.isLetterShown(at), typing.isDone)
   const movedOn = useMovedOn()
   const skippedChapters = useSkippedChapters()
   const isFirstRecall = isDictation && !hasPeeked
@@ -481,11 +491,13 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
         ? t('listening.noSound')
         : isWaitingToHear
           ? t('listening.startOnPhone')
-          : !isTyping && !movedOn && (resumedIndex === index || (index > 0 && !hasBegunRef.current))
-            ? t('phone.resumed', { number: index + 1 })
-            : isFirstRecall && !toast
-              ? t(isListening ? 'listening.tipOnPhone' : 'phone.recallTip')
-              : null
+          : letterTip
+            ? letterTip
+            : !isTyping && !movedOn && (resumedIndex === index || (index > 0 && !hasBegunRef.current))
+              ? t('phone.resumed', { number: index + 1 })
+              : isFirstRecall && !toast
+                ? t(isListening ? 'listening.tipOnPhone' : 'phone.recallTip')
+                : null
 
   return (
     <div
@@ -513,6 +525,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
             )}
             <PhoneWord
               typing={typing}
+              lang={typing.isHangul ? 'ko' : language === 'de' ? 'de' : 'en'}
               version={version}
               width={wordWidth}
               scale={wordScale}
@@ -552,6 +565,10 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
       </div>
       <Keyboard
         ref={keyboardRef}
+        labels={typing.isHangul ? HANGUL_KEYS : undefined}
+        nextKey={typing.isHangul && typing.isLetterShown(typing.at) ? typing.due : undefined}
+        nextLabel={dueHangul?.letter}
+        twice={dueHangul?.isTwice ? (dueHangul.isAgain ? 'again' : 'first') : undefined}
         layout={layout}
         getWord={() => (attemptRef.current as WordAttempt).typing}
         onPress={onPress}

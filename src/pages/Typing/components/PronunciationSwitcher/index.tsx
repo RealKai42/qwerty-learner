@@ -3,7 +3,8 @@ import ToolPopover from '../ToolPopover'
 import AccentRow from './AccentRow'
 import { SettingGroup, SettingSwitch } from '@/components/ui/setting-row'
 import { TOOL_ICON } from '@/components/ui/styles'
-import { hotkeyConfigAtom, phoneticConfigAtom, pronunciationConfigAtom } from '@/store'
+import { LANG_PRON_MAP } from '@/resources/soundResource'
+import { currentDictInfoAtom, hotkeyConfigAtom, phoneticConfigAtom, pronunciationConfigAtom } from '@/store'
 import { formatHotkey } from '@/utils/hotkeys'
 import { useAtom, useAtomValue } from 'jotai'
 import { useTranslation } from 'react-i18next'
@@ -17,6 +18,8 @@ const PronunciationSwitcher = () => {
   const [phoneticConfig, setPhoneticConfig] = useAtom(phoneticConfigAtom)
 
   useCorrectAccent()
+  // Only English words have phonetics.
+  const hasPhonetic = LANG_PRON_MAP[useAtomValue(currentDictInfoAtom).language].pronunciation.some(({ pron }) => pron === 'us')
 
   return (
     <ToolPopover
@@ -33,11 +36,13 @@ const PronunciationSwitcher = () => {
       }
     >
       <SettingGroup>
-        <SettingSwitch
-          label={t('pronunciation.togglePhonetic')}
-          checked={phoneticConfig.isOpen}
-          onChange={(isOpen) => setPhoneticConfig((old) => ({ ...old, isOpen }))}
-        />
+        {hasPhonetic && (
+          <SettingSwitch
+            label={t('pronunciation.togglePhonetic')}
+            checked={phoneticConfig.isOpen}
+            onChange={(isOpen) => setPhoneticConfig((old) => ({ ...old, isOpen }))}
+          />
+        )}
         <SettingSwitch
           label={t('pronunciation.toggleWord')}
           description={

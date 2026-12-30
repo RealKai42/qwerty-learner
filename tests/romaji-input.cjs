@@ -110,4 +110,40 @@ assert.equal(matchRomajiInput('jou', 'JYOU', false), null)
 assert.equal(matchRomajiInput('jou', 'jyuu'), null)
 assert.equal(matchRomajiInput('jou', 'jyyou'), null)
 assert.equal(matchRomajiInput('kyo', 'ksho'), null)
+// The keys of a Japanese input method, for words whose kana are known.
+for (const [target, notation, spelling] of [
+  ['karee', 'カレー', 'kare-'],
+  ['karee', 'カレー', 'karee'],
+  ['ko-hi-', 'コーヒー', 'koohii'],
+  ['koohii', 'コーヒー', 'ko-hi-'],
+  ['koohii', 'コーヒー', 'ko-hii'],
+  ['paatii', 'パーティー', 'pa-ti-'],
+  ['uootaa', 'ウォーター', 'uootaa'],
+  ['hanaji', '鼻血(はなぢ)', 'hanadi'],
+  ['hanaji', '鼻血(はなぢ)', 'hanazi'],
+  ['tsuzuku', '続(つづ)く', 'tuduku'],
+  ['chijimeru', '縮(ちぢ)める', 'tidimeru'],
+  ['kinyoubi', '金曜日(きんようび)', 'kinnyoubi'],
+  ['kinyoubi', '金曜日(きんようび)', 'kinyoubi'],
+  ['renai', '恋愛(れんあい)', 'rennai'],
+  ['shinya', '深夜(しんや)', 'sinnya'],
+  ['tenin', '店員(てんいん)', 'tennin'],
+  ['nanyoubi', '何曜日(なんようび)', 'nannyoubi'],
+  ['minna', 'みんな', 'minnna'],
+]) {
+  for (let i = 1; i <= spelling.length; i++) {
+    const result = matchRomajiInput(target, spelling.slice(0, i), true, notation)
+    assert.ok(result?.startsWith(spelling.slice(0, i)), `${target}: prefix ${spelling.slice(0, i)}`)
+    assert.equal(result.length === i, i === spelling.length)
+  }
+}
+// They stay wrong where the kana are others.
+assert.equal(matchRomajiInput('ookii', 'o-', true, '大(おお)きい'), null)
+assert.equal(matchRomajiInput('gakkou', 'gakko-', true, '学校(がっこう)'), null)
+assert.equal(matchRomajiInput('jikan', 'd', true, '時間(じかん)'), null)
+assert.equal(matchRomajiInput('mizu', 'mid', true, '水(みず)'), null)
+assert.equal(matchRomajiInput('karee', 'kare-'), null)
+assert.equal(matchRomajiInput('kinyuu', 'kinny', true, '記入(きにゅう)'), null)
+assert.equal(matchRomajiInput('kanai', 'kann', true, '家内(かない)'), null)
+assert.equal(matchRomajiInput('kinyoubi', 'kinn'), null)
 console.log('Romaji compatibility checks passed')

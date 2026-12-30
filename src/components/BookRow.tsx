@@ -2,10 +2,11 @@ import Tooltip from '@/components/Tooltip'
 import WrittenWord from '@/components/WrittenWord'
 import { FOCUS_RING, ICON_BUTTON, ROW_ICON_BUTTON } from '@/components/ui/styles'
 import { useIsPhone } from '@/hooks/useIsPhone'
-import { generateWordSoundSrc } from '@/hooks/usePronunciation'
+import { generateWordSoundSrc, prepareVoice, speakWord } from '@/hooks/usePronunciation'
 import { LANG_PRON_MAP } from '@/resources/soundResource'
 import { pronunciationConfigAtom } from '@/store'
 import type { LanguageType } from '@/typings'
+import { stopSpeaking } from '@/utils/systemVoice'
 import { getPlainWord } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
 import type { ReactNode } from 'react'
@@ -35,12 +36,13 @@ type BookRowProps = {
 let audio: HTMLAudioElement | undefined
 
 /** Plays the first of the sounds that the service has. Safari lets only the element that a click has started play another one later. */
-function playFirst(player: HTMLAudioElement, [src, ...others]: string[], rate: number) {
+function playFirst(player: HTMLAudioElement, [src, ...others]: string[], rate: number, speak: () => boolean) {
   player.src = src
   // A new source sets it back.
   player.playbackRate = rate
   player.play().catch((error) => {
-    if (audio === player && error.name === 'NotSupportedError' && others.length > 0) playFirst(player, others, rate)
+    if (audio === player && error.name === 'NotSupportedError' && others.length > 0) playFirst(player, others, rate, speak)
+    else if (audio === player && error.name === 'NotSupportedError' && speak()) return
     else console.error('Failed to play the word:', error)
   })
 }
@@ -63,9 +65,11 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
     const found = Array.from(new Set(sources)).filter(Boolean)
     if (found.length === 0) return
     audio?.pause()
+    stopSpeaking()
+    prepareVoice(pron)
     audio = new Audio()
     audio.volume = volume
-    playFirst(audio, found, rate)
+    playFirst(audio, found, rate, () => speakWord(sound.text, pron, { volume, rate }))
   }
 
   const { language } = sound

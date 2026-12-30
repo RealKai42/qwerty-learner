@@ -94,6 +94,12 @@ export const isShowPrevAndNextWordAtom = atomWithSafeStorage('isShowPrevAndNextW
 /** The translation of the word in practice. `activeTransVisibleAtom` is what applies to the current practice. */
 export const isTransVisibleAtom = atomWithSafeStorage('isTransVisible', readStoredValue('isTransVisible', true))
 
+/** For a language with letters of its own, the keyboard under the word that shows where they are. */
+export const isShowKeyboardAtom = atomWithSafeStorage('isShowKeyboard', readStoredValue('isShowKeyboard', true))
+
+/** The German letters that the user has typed on a usual keyboard, and needs no tip for any more. */
+export const knownLetterKeysAtom = atomWithSafeStorage<string[]>('knownLetterKeys', readStoredValue<string[]>('knownLetterKeys', []))
+
 /** An example sentence under the translation. */
 export const isShowExampleAtom = atomWithSafeStorage('isShowExample', readStoredValue('isShowExample', true))
 
@@ -183,7 +189,7 @@ export const chapterReviewAtom = atom<{
 } | null>(null)
 
 /** The languages whose words are read aloud as they are spelled, and typed with letters. */
-const LISTENING_LANGUAGES = ['en', 'de', 'id', 'romaji']
+const LISTENING_LANGUAGES = ['en', 'de', 'ko', 'id', 'romaji']
 
 /** The daily review asks for the meaning. A word that is only heard does not show that the user knows it. */
 export const canListenAtom = atom(

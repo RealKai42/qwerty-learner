@@ -2,6 +2,7 @@ import type { WordTyping } from './WordTyping'
 import { isKeyLetter } from './WordTyping'
 import style from './index.module.css'
 import { canMove } from '@/components/ui/motion'
+import { hasHangul, isHangul } from '@/utils/hangul'
 import { memo, useLayoutEffect, useRef } from 'react'
 
 const MAX_SIZE = 46
@@ -13,12 +14,20 @@ const MIN_SIZE = 10
 const LONG_TEXT_LENGTH = 40
 /** The width of a letter with its gap, for a font size of 1. */
 const LETTER_WIDTH = 0.66
+/** The same for a Korean syllable. */
+const HANGUL_WIDTH = 1.05
 const SIDE = 14
 
 /** One line has the same height for every word, so that nothing below it moves. */
-function toSize(text: string, width: number, scale: number, isOneLine: boolean): { fontSize: number; lineHeight: string | number } {
+function toSize(
+  text: string,
+  width: number,
+  scale: number,
+  isOneLine: boolean,
+  isHangul = hasHangul(text),
+): { fontSize: number; lineHeight: string | number } {
   const room = width - SIDE * 2
-  const toFit = (length: number) => room / (length * LETTER_WIDTH)
+  const toFit = (length: number) => room / (length * (isHangul ? HANGUL_WIDTH : LETTER_WIDTH))
   const single = toFit(text.length)
   if (isOneLine || single >= MIN_SINGLE_LINE_SIZE)
     return { fontSize: Math.min(MAX_SIZE * scale, Math.max(MIN_SIZE, single)), lineHeight: `${MAX_SIZE * scale * 1.25}px` }
@@ -31,10 +40,14 @@ const splitAtSpaces = (text: string) => text.match(/[^ ]* ?/g)?.filter(Boolean) 
 
 /** The line is ten letters wide, whatever the word, and gets longer once there are more. The room at its end says that there can be more. */
 const LINE_LENGTH = 10
+/** As many Korean syllables take the same width. */
+const HANGUL_LINE_LENGTH = 6
 const LINE = { minWidth: `${LINE_LENGTH * LETTER_WIDTH}em`, paddingRight: `${LETTER_WIDTH}em` }
 
 type PhoneWordProps = {
   typing: WordTyping
+  /** The language of the word, for the browser. */
+  lang?: string
   /** Another number after every key that changed something. */
   version: number
   width: number
@@ -52,7 +65,18 @@ type PhoneWordProps = {
   onPeek: (isPeeking: boolean) => void
 }
 
-function PhoneWord({ typing, width, scale, isOneLine = false, isPeeking, isLetterCountHidden, wrong, shakeCount, onPeek }: PhoneWordProps) {
+function PhoneWord({
+  typing,
+  lang = 'en',
+  width,
+  scale,
+  isOneLine = false,
+  isPeeking,
+  isLetterCountHidden,
+  wrong,
+  shakeCount,
+  onPeek,
+}: PhoneWordProps) {
   const { text, at } = typing
   const ref = useRef<HTMLDivElement>(null)
 
@@ -65,19 +89,28 @@ function PhoneWord({ typing, width, scale, isOneLine = false, isPeeking, isLette
   }, [shakeCount])
 
   const isOnLine = isLetterCountHidden && !typing.isShown && !typing.isDone && !isPeeking
-  const drawnText = isOnLine ? text.slice(0, wrong ? wrong.at + 1 : at) : text
+  const drawnText = isOnLine ? text.slice(0, wrong ? wrong.at + 1 : at + (typing.isHalf && typing.drawn ? 1 : 0)) : text
   let start = 0
   return (
     <div
       ref={ref}
-      lang="en"
+      lang={lang}
       translate="no"
       data-testid="phone-word"
       data-keep-clear
       className={`shrink-0 font-mono text-secondary-foreground ${isOnLine ? `${isOneLine ? 'mx-3' : 'mx-auto'} w-fit max-w-[calc(100%-1.5rem)] text-left ${style.line}` : 'mx-3 text-center'}`}
       style={
         isOnLine
-          ? { ...toSize(`${drawnText}_`.padEnd(LINE_LENGTH, '_'), width, scale, isOneLine), ...LINE }
+          ? {
+              ...toSize(
+                `${drawnText}_`.padEnd(typing.isHangul ? HANGUL_LINE_LENGTH : LINE_LENGTH, '_'),
+                width,
+                scale,
+                isOneLine,
+                typing.isHangul,
+              ),
+              ...LINE,
+            }
           : toSize(text, width, scale, isOneLine)
       }
       onPointerDown={() => onPeek(true)}
@@ -96,10 +129,11 @@ function PhoneWord({ typing, width, scale, isOneLine = false, isPeeking, isLette
               const isTyped = index < (wrong?.at ?? at)
               const isVisible = typing.isLetterShown(index) || isPeeking || isTyped || !isKeyLetter(char)
               // From memory, the letter that was typed. A shown word keeps its own.
-              const letter = isWrong && !isVisible ? wrong.letter : isVisible ? char : '_'
-              const look = isWrong ? style.wrong : isTyped ? style.typed : ''
+              const isHalf = !wrong && typing.isHalf && index === at
+              const letter = isWrong && !isVisible ? wrong.letter : isVisible ? char : (isHalf && typing.drawn) || '_'
+              const look = isWrong ? style.wrong : isTyped ? style.typed : isHalf && (isVisible || typing.drawn) ? style.half : ''
               return (
-                <span key={index} data-index={index} className={`${style.letter} ${look}`}>
+                <span key={index} data-index={index} className={`${style.letter} ${isHangul(char) ? style.hangul : ''} ${look}`}>
                   {letter === ' ' ? '\u00a0' : letter}
                 </span>
               )
