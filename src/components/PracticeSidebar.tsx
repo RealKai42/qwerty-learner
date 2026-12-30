@@ -1,6 +1,6 @@
 import SidebarMark from './SidebarMark'
 import { SURFACE } from '@/components/ui/styles'
-import { useNextPageState, usePracticePath } from '@/hooks/useBackToPractice'
+import { useGalleryState, useNextPageState, usePracticePath } from '@/hooks/useBackToPractice'
 import { useLeaveArticle } from '@/hooks/useLeaveArticle'
 import { useYearReview } from '@/hooks/useYearReview'
 import {
@@ -8,6 +8,7 @@ import {
   ArticlesPage,
   DailyWordsPage,
   ErrorBookPage,
+  GalleryPage,
   MemorizePage,
   SentencePage,
   WordBookPage,
@@ -21,6 +22,7 @@ import { useTranslation } from 'react-i18next'
 import { Link, useLocation } from 'react-router-dom'
 import IconSentences from '~icons/tabler/align-left'
 import IconBookmarks from '~icons/tabler/bookmarks'
+import IconGallery from '~icons/tabler/books'
 import IconYear from '~icons/tabler/calendar-star'
 import IconMemorize from '~icons/tabler/cards'
 import IconChartBar from '~icons/tabler/chart-bar'
@@ -30,7 +32,8 @@ import IconNotebook from '~icons/tabler/notebook'
 import IconDailyWords from '~icons/tabler/puzzle'
 
 const ITEM =
-  'relative flex h-[52px] w-full shrink-0 flex-col items-center justify-center gap-1 rounded-lg text-[11px] leading-none transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring max-lg:[&:lang(en)]:text-[10px] lg:text-xs lg:leading-none'
+  // In a low window, all of them still fit.
+  'relative flex h-[52px] [@media(min-height:725.02px)_and_(max-height:790px)]:h-[46px] [@media(max-height:725px)]:h-10 w-full shrink-0 flex-col items-center justify-center gap-1 rounded-lg text-[11px] leading-none transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring max-lg:[&:lang(en)]:text-[10px] lg:text-xs lg:leading-none'
 const ITEM_OFF = `text-muted-foreground hover:text-foreground ${SURFACE}`
 const ITEM_ON = 'font-semibold text-foreground'
 const ICON = 'h-5 w-5 shrink-0'
@@ -70,7 +73,10 @@ const PAGES = [
 ] as const
 
 /** Pages that belong to the practice they were opened from, which stays marked. */
-const PRACTICE_SUBPAGES = ['/gallery', '/import-dict', '/own-dict', '/known-words']
+const PRACTICE_SUBPAGES = ['/known-words']
+
+/** Pages that were opened from the gallery, or show a part of it. */
+const GALLERY_SUBPAGES = ['/import-dict', '/own-dict']
 
 /**
  * What there is to practice, and the pages beside it. It is in the same place on all of them. It lies over the empty
@@ -84,12 +90,14 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
   const leaveArticle = useLeaveArticle()
   const practicePath = usePracticePath()
   const nextPageState = useNextPageState()
+  const galleryState = useGalleryState()
   const hasYearReview = useYearReview()
+  const isAtGallery = pathname === '/gallery'
   const isAtMemorize = pathname === '/memorize'
   const isAtDailyWords = pathname === '/daily-words'
 
   return (
-    <div className="absolute inset-y-0 left-0 z-20 flex w-12 scrollbar-none flex-col items-center gap-1 overflow-y-auto px-0.5 pt-2 lg:w-[76px] lg:px-2 max-lg:[&:lang(en)]:w-14">
+    <div className="absolute inset-y-0 left-0 z-20 flex w-12 scrollbar-none flex-col items-center gap-1 overflow-y-auto scroll-fade px-0.5 pt-2 pb-6 lg:w-[76px] lg:px-2 max-lg:[&:lang(en)]:w-14">
       <nav aria-label={t('sentence.switch.label')} className="flex w-full shrink-0 flex-col gap-1">
         {PRACTICES.map(({ name, path, Icon, preload }) => (
           <SidebarLink
@@ -110,6 +118,15 @@ export default function PracticeSidebar({ children }: { children?: ReactNode }) 
             onClick={isInArticle && path === '/articles' ? leaveArticle : undefined}
           />
         ))}
+        {/* What to practice them with. */}
+        <SidebarLink
+          to="/gallery"
+          Icon={IconGallery}
+          text={t('sidebar.gallery')}
+          current={isAtGallery ? 'page' : GALLERY_SUBPAGES.includes(pathname) ? 'true' : undefined}
+          state={isAtGallery ? state : galleryState}
+          preload={GalleryPage.preload}
+        />
       </nav>
       <span aria-hidden="true" className={SEPARATOR} />
       {/* The words to remember, over all chapters. It leads back to the practice, as the pages below do. */}
@@ -199,10 +216,14 @@ function SidebarLink({ to, Icon, text, label, current, state, preload, onClick }
     >
       {current && <SidebarMark path={to} />}
       <Icon className={`${ICON} ${current ? 'text-brand' : ''}`} />
-      {/* Four characters in bold are as wide as the narrow bar. */}
-      <span className={text.length > 3 ? 'whitespace-nowrap max-lg:text-[10px]' : ''}>{text}</span>
+      <SidebarText text={text} />
     </Link>
   )
+}
+
+/** Four characters in bold are as wide as the narrow bar. */
+function SidebarText({ text }: { text: string }) {
+  return <span className={text.length > 3 ? 'whitespace-nowrap max-lg:text-[10px]' : ''}>{text}</span>
 }
 
 type SidebarButtonProps = {
@@ -217,7 +238,7 @@ export function SidebarButton({ Icon, text, label, onClick }: SidebarButtonProps
   return (
     <button type="button" aria-label={label} onClick={onClick} className={`${ITEM} ${ITEM_OFF}`}>
       <Icon className={ICON} />
-      <span>{text}</span>
+      <SidebarText text={text} />
     </button>
   )
 }

@@ -20,6 +20,7 @@ import { canAutoReviewAtom, isAutoReviewAtom } from '@/store/autoReviewAtom'
 import { clueGuessRoundsAtom } from '@/store/clueGuessAtom'
 import { sentenceConfigAtom } from '@/store/sentenceAtom'
 import { recordAnalysisAction, recordErrorBookAction } from '@/utils'
+import { getChangelogUrl } from '@/utils/changelog'
 import { ROUND_LENGTH, getDay } from '@/utils/clueGuess/rounds'
 import { INTRODUCTION_URL } from '@/utils/introduction'
 import { recordAutoReviewSwitch } from '@/utils/mixpanel'
@@ -172,6 +173,7 @@ function Content({ onClose, onOpenWords, onStartReview, isText = false }: Conten
           )}
           <Row text={t('phone.allSettings')} onClick={open('/settings')} />
           {openComputerPage && <Row text={t('phone.computerPage')} onClick={openComputerPage} />}
+          <Row text={t('footer.links.changelog')} onClick={() => window.location.replace(getChangelogUrl())} />
           <Row text={t('phone.about')} onClick={() => window.location.replace(INTRODUCTION_URL)} />
         </SettingGroup>
       </div>

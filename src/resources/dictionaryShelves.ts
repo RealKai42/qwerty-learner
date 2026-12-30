@@ -58,6 +58,7 @@ export const dictionaryTabs: DictionaryTab[] = [
         accepts: textbook(/[一二三四五六]年级(?!起点)|小学/),
         hint: TEXTBOOK_HINT,
         items: [
+          'kebiao-2022-primary',
           {
             name: '人教版 新教材',
             note: '三年级起点',
@@ -213,6 +214,62 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['guangzhou-2024-liu1', '六上'],
             ],
           },
+          {
+            name: '陕旅版 新教材',
+            note: '三年级起点',
+            next: 'volume',
+            gapsBefore: ['shanlv-2024-liu1'],
+            volumes: [
+              ['shanlv-2024-san1', '三上'],
+              ['shanlv-2024-san2', '三下'],
+              ['shanlv-2024-si1', '四上'],
+              ['shanlv-2024-si2', '四下'],
+              ['shanlv-2024-wu1', '五上'],
+              ['shanlv-2024-liu1', '六上'],
+            ],
+          },
+          {
+            name: '川教版 新教材',
+            note: '三年级起点',
+            next: 'volume',
+            gapsBefore: ['chuanjiao-2024-liu1'],
+            volumes: [
+              ['chuanjiao-2024-san1', '三上'],
+              ['chuanjiao-2024-san2', '三下'],
+              ['chuanjiao-2024-si1', '四上'],
+              ['chuanjiao-2024-si2', '四下'],
+              ['chuanjiao-2024-wu1', '五上'],
+              ['chuanjiao-2024-liu1', '六上'],
+            ],
+          },
+          {
+            name: '科普版 新教材',
+            note: '三年级起点',
+            next: 'volume',
+            gapsBefore: ['kepu-2024-liu1'],
+            volumes: [
+              ['kepu-2024-san1', '三上'],
+              ['kepu-2024-san2', '三下'],
+              ['kepu-2024-si1', '四上'],
+              ['kepu-2024-si2', '四下'],
+              ['kepu-2024-wu1', '五上'],
+              ['kepu-2024-liu1', '六上'],
+            ],
+          },
+          {
+            name: '湘鲁版 新教材',
+            note: '三年级起点',
+            next: 'volume',
+            gapsBefore: ['xianglu-2024-liu1'],
+            volumes: [
+              ['xianglu-2024-san1', '三上'],
+              ['xianglu-2024-san2', '三下'],
+              ['xianglu-2024-si1', '四上'],
+              ['xianglu-2024-si2', '四下'],
+              ['xianglu-2024-wu1', '五上'],
+              ['xianglu-2024-liu1', '六上'],
+            ],
+          },
           { name: '译林版 旧版', volumes: [['Yilin4_2', '四下']] },
           {
             name: '人教版 旧版',
@@ -305,6 +362,7 @@ export const dictionaryTabs: DictionaryTab[] = [
         accepts: textbook(/[七八九]年级|初中|中考/),
         hint: TEXTBOOK_HINT,
         items: [
+          'kebiao-2022-junior',
           {
             name: '人教版 新教材',
             next: 'volume',
@@ -514,6 +572,7 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['bnu-2019-xuanbi1', '选必 1'],
               ['bnu-2019-xuanbi2', '选必 2'],
               ['bnu-2019-xuanbi3', '选必 3'],
+              ['bnu-2019-xuanbi4', '选必 4'],
             ],
           },
           {
@@ -526,6 +585,20 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['shangjiao-2020-xuanbi1', '选必 1'],
               ['shangjiao-2020-xuanbi2', '选必 2'],
               ['shangjiao-2020-xuanbi3', '选必 3'],
+              ['shangjiao-2020-xuanbi4', '选必 4'],
+            ],
+          },
+          {
+            name: '沪外教版 新教材',
+            next: 'volume',
+            volumes: [
+              ['huwai-2020-bixiu1', '必修 1'],
+              ['huwai-2020-bixiu2', '必修 2'],
+              ['huwai-2020-bixiu3', '必修 3'],
+              ['huwai-2020-xuanbi1', '选必 1'],
+              ['huwai-2020-xuanbi2', '选必 2'],
+              ['huwai-2020-xuanbi3', '选必 3'],
+              ['huwai-2020-xuanbi4', '选必 4'],
             ],
           },
           {
@@ -1399,12 +1472,21 @@ export const dictionaryTabs: DictionaryTab[] = [
       {
         name: '德语',
         accepts: (dict) => dict.languageCategory === 'de',
-        items: ['NewGenerationCollegeGerman1', 'NewGenerationCollegeGerman2', 'german2en', 'en2german'],
+        items: [
+          'german-gaozhong',
+          'goethe-a1',
+          'goethe-a2',
+          'NewGenerationCollegeGerman1',
+          'NewGenerationCollegeGerman2',
+          'german2en',
+          'en2german',
+        ],
       },
       {
         name: '韩语',
         accepts: (dict) => dict.languageCategory === 'ko',
         items: [
+          'topik-1',
           {
             name: '延世韩国语',
             next: 'volume',
@@ -1419,6 +1501,8 @@ export const dictionaryTabs: DictionaryTab[] = [
           },
         ],
       },
+      { name: '法语', accepts: (dict) => dict.languageCategory === 'fr', items: ['french-gaozhong'] },
+      { name: '西班牙语', accepts: (dict) => dict.languageCategory === 'es', items: ['spanish-gaozhong'] },
       {
         name: '哈萨克语',
         accepts: (dict) => dict.languageCategory === 'kk',

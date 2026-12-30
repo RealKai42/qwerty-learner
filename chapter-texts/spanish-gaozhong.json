@@ -1,0 +1,4450 @@
+[
+  {
+    "id": "es-abuela-aprende",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "el abuelo",
+    "to": "el pueblo",
+    "title": "La abuela aprende a escribir mensajes",
+    "titleZh": "奶奶学发短信",
+    "words": {
+      "el abuelo": "爷爷，外公（阴性 -a）",
+      "ochenta": "八十",
+      "un": "一个（阴性 -a）；一",
+      "el pueblo": "村镇；人民",
+      "el cumpleaños": "生日（复数同形）",
+      "la familia": "家庭，家人",
+      "regalar": "赠送",
+      "con": "和……一起；用；带有",
+      "esto": "这，这件事",
+      "nosotros": "我们（阴性词尾 -as）",
+      "el hermano": "兄弟（阴性 -a）",
+      "explicar": "解释（变位时拼写有变化）",
+      "escribir": "写（过去分词不规则）",
+      "el mensaje": "信息，短信；口信",
+      "la letra": "字母；字迹；歌词",
+      "despacio": "慢慢地",
+      "ser": "是（不规则）；生物，存在（阳性）",
+      "difícil": "难的，困难的",
+      "la sonrisa": "微笑",
+      "hola": "你好",
+      "haber": "有（无人称）；（构成完成时的助动词）（不规则）",
+      "el tío": "叔叔，舅舅，姑父，姨父（阴性 -a）；（口语）家伙",
+      "el primo": "表兄弟，堂兄弟（阴性 -a）",
+      "mismo": "同样的，同一个；自己；同一个人或事物",
+      "ahora": "现在",
+      "nos": "我们（宾语）；我们自己",
+      "anoche": "昨晚",
+      "a": "向，到；在（……点）",
+      "la mamá": "妈妈",
+      "no": "不，没有",
+      "el sueño": "梦，梦想；睡意",
+      "el momento": "时刻，一会儿",
+      "estar": "在；处于（某种状态）（不规则）"
+    },
+    "text": [
+      [
+        {
+          "en": "Mi abuela tiene ochenta años y vive sola en un pueblo pequeño.",
+          "zh": "我奶奶八十岁，一个人住在一个小村子里。"
+        },
+        {
+          "en": "Para su cumpleaños, toda la familia le regala un teléfono nuevo.",
+          "zh": "过生日时，全家人送给她一部新手机。"
+        },
+        {
+          "en": "\"¿Y qué hago yo con esto?\", pregunta ella.",
+          "zh": "“我要这个做什么？”她问。"
+        },
+        {
+          "en": "\"Abuela, así puedes hablar con nosotros todos los días\", le digo.",
+          "zh": "“奶奶，这样您每天都能跟我们说话了。”我说。"
+        }
+      ],
+      [
+        {
+          "en": "Mi hermano mayor le explica cómo escribir un mensaje.",
+          "zh": "我哥哥教她怎么写短信。"
+        },
+        {
+          "en": "Primero, ella busca las letras muy despacio.",
+          "zh": "开始时，她很慢很慢地找字母。"
+        },
+        {
+          "en": "\"Es más difícil que hacer una paella\", dice con una sonrisa.",
+          "zh": "“这比做海鲜饭还难。”她笑着说。"
+        }
+      ],
+      [
+        {
+          "en": "Una semana después, recibo su primer mensaje: \"Hola\".",
+          "zh": "一个星期后，我收到她的第一条短信：“你好”。"
+        },
+        {
+          "en": "Al día siguiente recibo otro: \"Hola, hijo. ¿Has comido?\"",
+          "zh": "第二天又收到一条：“你好，孩子。你吃饭了吗？”"
+        },
+        {
+          "en": "Mis padres, mis tíos y mis primos reciben lo mismo.",
+          "zh": "我爸妈、叔叔和表兄弟都收到了一样的。"
+        }
+      ],
+      [
+        {
+          "en": "Ahora la abuela nos escribe por la mañana, por la tarde y por la noche.",
+          "zh": "现在奶奶早上、下午、晚上都给我们写短信。"
+        },
+        {
+          "en": "Anoche, a las doce, mi padre la llamó.",
+          "zh": "昨晚十二点，爸爸给她打了电话。"
+        },
+        {
+          "en": "\"Mamá, ya es muy tarde. ¿No tienes sueño?\"",
+          "zh": "“妈，已经很晚了。您不困吗？”"
+        },
+        {
+          "en": "\"Espera un momento, hijo. Estoy hablando con mis amigas.\"",
+          "zh": "“等一下，孩子。我正跟朋友们聊天呢。”"
+        }
+      ]
+    ],
+    "forms": {
+      "abuela": "el abuelo",
+      "ochenta": "ochenta",
+      "un": "un",
+      "pueblo": "el pueblo",
+      "cumpleaños": "el cumpleaños",
+      "familia": "la familia",
+      "regala": "regalar",
+      "con": "con",
+      "esto": "esto",
+      "nosotros": "nosotros",
+      "hermano": "el hermano",
+      "explica": "explicar",
+      "escribir": "escribir",
+      "mensaje": "el mensaje",
+      "letras": "la letra",
+      "despacio": "despacio",
+      "es": "ser",
+      "difícil": "difícil",
+      "una": "un",
+      "sonrisa": "la sonrisa",
+      "hola": "hola",
+      "has": "haber",
+      "tíos": "el tío",
+      "primos": "el primo",
+      "mismo": "mismo",
+      "ahora": "ahora",
+      "nos": "nos",
+      "escribe": "escribir",
+      "anoche": "anoche",
+      "a": "a",
+      "mamá": "la mamá",
+      "no": "no",
+      "sueño": "el sueño",
+      "momento": "el momento",
+      "estoy": "estar"
+    }
+  },
+  {
+    "id": "es-piso-compartido",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "la habitación",
+    "to": "arriba",
+    "title": "El piso compartido",
+    "titleZh": "合租的房子",
+    "words": {
+      "la habitación": "房间",
+      "el": "这个，那个（用于阳性单数名词前；阴性 la；复数 los、las）",
+      "la universidad": "大学",
+      "visitar": "参观；拜访",
+      "el piso": "公寓，套房；楼层",
+      "el baño": "卫生间；洗澡",
+      "le": "给他，给她，给您",
+      "el chico": "男孩，小伙子（阴性 -a）",
+      "el pelo": "头发；毛",
+      "bienvenido": "受欢迎的；欢迎",
+      "el salón": "客厅；大厅（复数 -es，不带重音符号）",
+      "decir": "说，告诉（不规则）",
+      "el sofá": "沙发",
+      "viejo": "老的，旧的；老人",
+      "redondo": "圆的",
+      "la silla": "椅子",
+      "la planta": "植物；楼层；工厂",
+      "limpio": "干净的",
+      "porque": "因为",
+      "pequeño": "小的；年幼的",
+      "tener": "有；（+ que + 动词）必须（不规则）",
+      "cuánto": "多少；多少，多么",
+      "costar": "价格为；费力（现在时 o 变 ue）",
+      "el mes": "月（复数 -es）",
+      "el agua": "水（阴性）",
+      "el problema": "问题，难题",
+      "hacia": "朝，向；大约",
+      "el techo": "天花板；屋顶",
+      "arriba": "在上面，在楼上",
+      "el violín": "小提琴（复数 -es，不带重音符号）",
+      "sonreír": "微笑（不规则）",
+      "importar": "要紧，有关系；进口",
+      "me": "我（宾语）；我自己"
+    },
+    "text": [
+      [
+        {
+          "en": "Ana busca una habitación cerca de la universidad.",
+          "zh": "安娜在大学附近找房间。"
+        },
+        {
+          "en": "Hoy visita un piso con tres dormitorios, una cocina y un baño.",
+          "zh": "今天她去看一套有三间卧室、一个厨房和一个浴室的房子。"
+        },
+        {
+          "en": "Le abre la puerta un chico alto con el pelo rizado.",
+          "zh": "给她开门的是一个卷头发的高个子男生。"
+        }
+      ],
+      [
+        {
+          "en": "\"Bienvenida. Este es el salón\", dice Diego.",
+          "zh": "“欢迎。这是客厅。”迭戈说。"
+        },
+        {
+          "en": "Hay un sofá viejo, una mesa redonda, cuatro sillas y muchas plantas.",
+          "zh": "里面有一张旧沙发、一张圆桌、四把椅子和很多植物。"
+        },
+        {
+          "en": "\"La cocina está limpia porque nadie cocina\", explica él.",
+          "zh": "“厨房很干净，因为没人做饭。”他解释说。"
+        },
+        {
+          "en": "La habitación es pequeña, pero tiene una ventana grande y mucha luz.",
+          "zh": "房间很小，但有一扇大窗户，光线很好。"
+        }
+      ],
+      [
+        {
+          "en": "\"¿Cuánto cuesta al mes?\"",
+          "zh": "“每个月多少钱？”"
+        },
+        {
+          "en": "\"Trescientos euros, con el agua y la electricidad.\"",
+          "zh": "“三百欧元，包水电。”"
+        },
+        {
+          "en": "\"¿Y hay algún problema con los vecinos?\"",
+          "zh": "“跟邻居有什么问题吗？”"
+        },
+        {
+          "en": "Diego mira hacia el techo. \"El vecino de arriba toca el violín a las siete de la mañana.\"",
+          "zh": "迭戈看了看天花板：“楼上的邻居早上七点拉小提琴。”"
+        }
+      ],
+      [
+        {
+          "en": "Ana piensa un poco y sonríe.",
+          "zh": "安娜想了想，笑了。"
+        },
+        {
+          "en": "\"No importa. Yo siempre me levanto a las seis para tocar la trompeta.\"",
+          "zh": "“没关系。我总是六点起床吹小号。”"
+        }
+      ]
+    ],
+    "forms": {
+      "habitación": "la habitación",
+      "la": "el",
+      "universidad": "la universidad",
+      "visita": "visitar",
+      "piso": "el piso",
+      "baño": "el baño",
+      "le": "le",
+      "chico": "el chico",
+      "el": "el",
+      "pelo": "el pelo",
+      "bienvenida": "bienvenido",
+      "salón": "el salón",
+      "dice": "decir",
+      "sofá": "el sofá",
+      "viejo": "viejo",
+      "redonda": "redondo",
+      "sillas": "la silla",
+      "plantas": "la planta",
+      "limpia": "limpio",
+      "porque": "porque",
+      "pequeña": "pequeño",
+      "tiene": "tener",
+      "cuánto": "cuánto",
+      "cuesta": "costar",
+      "mes": "el mes",
+      "agua": "el agua",
+      "problema": "el problema",
+      "los": "el",
+      "hacia": "hacia",
+      "techo": "el techo",
+      "arriba": "arriba",
+      "violín": "el violín",
+      "las": "el",
+      "sonríe": "sonreír",
+      "importa": "importar",
+      "me": "me"
+    }
+  },
+  {
+    "id": "es-tortilla",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "la tortilla",
+    "to": "llegar",
+    "title": "La primera tortilla",
+    "titleZh": "第一个土豆饼",
+    "words": {
+      "y": "和（i- 或 hi- 开头的词前改用 e）",
+      "querer": "想要；爱（不规则）",
+      "el compañero": "同学；同事，伙伴（阴性 -a）",
+      "enseñar": "教；给……看",
+      "la tortilla": "煎蛋饼；（墨西哥）玉米薄饼",
+      "de": "……的；从……来",
+      "la patata": "土豆",
+      "el huevo": "蛋，鸡蛋",
+      "el kilo": "公斤",
+      "el aceite": "油",
+      "la sal": "盐",
+      "lavar": "洗",
+      "cortar": "切，剪；切断",
+      "el cuidado": "小心；照顾",
+      "encender": "打开（灯、电器）；点燃（现在时 e 变 ie）",
+      "el fuego": "火",
+      "llorar": "哭",
+      "eso": "那，那件事",
+      "normal": "正常的，普通的",
+      "la cocina": "厨房；烹饪；炉灶",
+      "después": "以后，然后（+ de）",
+      "llegar": "到达（+ a）（变位时拼写有变化）",
+      "el plato": "盘子；菜，一道菜",
+      "encima": "在上面（+ de）",
+      "dos": "二",
+      "la mitad": "一半",
+      "el suelo": "地面，地板；土地",
+      "reír": "笑（不规则）",
+      "delicioso": "美味的",
+      "qué": "什么；多么",
+      "el resto": "其余，剩余；（复数）剩饭",
+      "el gato": "猫（阴性 -a）",
+      "ya": "已经；马上",
+      "cenar": "吃晚饭"
+    },
+    "text": [
+      [
+        {
+          "en": "Zhang Wei estudia en Salamanca y quiere aprender a cocinar.",
+          "zh": "张伟在萨拉曼卡读书，想学做饭。"
+        },
+        {
+          "en": "Su compañera Lucía le enseña a hacer una tortilla de patatas.",
+          "zh": "同学露西娅教他做土豆鸡蛋饼。"
+        },
+        {
+          "en": "\"Necesitamos seis huevos, un kilo de patatas, una cebolla, aceite y sal.\"",
+          "zh": "“我们需要六个鸡蛋、一公斤土豆、一个洋葱、油和盐。”"
+        }
+      ],
+      [
+        {
+          "en": "Zhang Wei lava las patatas y las corta con cuidado.",
+          "zh": "张伟洗好土豆，小心地切开。"
+        },
+        {
+          "en": "Lucía pone el aceite en la sartén y enciende el fuego.",
+          "zh": "露西娅把油倒进平底锅，点上火。"
+        },
+        {
+          "en": "\"La cebolla me hace llorar\", dice él.",
+          "zh": "“洋葱把我弄哭了。”他说。"
+        },
+        {
+          "en": "\"Eso es normal. Aquí todos lloramos en la cocina.\"",
+          "zh": "“这很正常。在这儿，大家在厨房里都会流泪。”"
+        }
+      ],
+      [
+        {
+          "en": "Después de veinte minutos llega el momento más difícil: hay que dar la vuelta a la tortilla.",
+          "zh": "二十分钟后，最难的时刻来了：要给鸡蛋饼翻面。"
+        },
+        {
+          "en": "\"Pon un plato encima. ¡Uno, dos y tres!\"",
+          "zh": "“上面盖一个盘子。一，二，三！”"
+        },
+        {
+          "en": "La mitad cae en el plato y la otra mitad cae al suelo.",
+          "zh": "一半落在盘子里，另一半掉在地上。"
+        }
+      ],
+      [
+        {
+          "en": "Se quedan en silencio. De pronto, los dos se ríen.",
+          "zh": "两人都不说话。突然，他们都笑了。"
+        },
+        {
+          "en": "\"Está deliciosa\", dice Zhang Wei al probarla. \"¿Qué hacemos con el resto?\"",
+          "zh": "“真好吃。”张伟尝了一口说，“剩下的怎么办？”"
+        },
+        {
+          "en": "\"No te preocupes. El gato ya está cenando.\"",
+          "zh": "“别担心，猫已经在吃晚饭了。”"
+        }
+      ]
+    ],
+    "forms": {
+      "y": "y",
+      "quiere": "querer",
+      "compañera": "el compañero",
+      "enseña": "enseñar",
+      "tortilla": "la tortilla",
+      "de": "de",
+      "patatas": "la patata",
+      "huevos": "el huevo",
+      "kilo": "el kilo",
+      "aceite": "el aceite",
+      "sal": "la sal",
+      "lava": "lavar",
+      "corta": "cortar",
+      "cuidado": "el cuidado",
+      "enciende": "encender",
+      "fuego": "el fuego",
+      "llorar": "llorar",
+      "eso": "eso",
+      "normal": "normal",
+      "lloramos": "llorar",
+      "cocina": "la cocina",
+      "después": "después",
+      "llega": "llegar",
+      "plato": "el plato",
+      "encima": "encima",
+      "dos": "dos",
+      "mitad": "la mitad",
+      "suelo": "el suelo",
+      "ríen": "reír",
+      "deliciosa": "delicioso",
+      "qué": "qué",
+      "resto": "el resto",
+      "gato": "el gato",
+      "ya": "ya",
+      "cenando": "cenar"
+    }
+  },
+  {
+    "id": "es-fecha-equivocada",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "el jueves",
+    "to": "libre",
+    "title": "La fecha equivocada",
+    "titleZh": "记错的日期",
+    "words": {
+      "la entrevista": "面试；采访",
+      "el jueves": "星期四（复数同形）",
+      "marzo": "三月（阳性）",
+      "medio": "一半的；平均的；半，有点",
+      "en": "在……里，在……上",
+      "el calendario": "日历",
+      "rojo": "红色的；红色（阳性）",
+      "el miércoles": "星期三（复数同形）",
+      "preparar": "准备",
+      "la ropa": "衣服",
+      "poner": "放；打开（电器）；（自复）穿上，变得（不规则）",
+      "mañana": "明天；早上，上午（阴性）",
+      "rápido": "快的；快",
+      "temprano": "早的；早",
+      "la oficina": "办公室",
+      "el cuarto": "房间；四分之一，一刻钟",
+      "la sala": "厅，房间",
+      "la cita": "约会，预约；引文",
+      "el director": "经理，校长；导演（阴性 -a）",
+      "el secretario": "秘书（阴性 -a）",
+      "mirar": "看，瞧",
+      "la agenda": "日程本；议程",
+      "el señor": "先生（阴性 -a）",
+      "su": "他的，她的，您的，他们的（用于名词前）（复数 -s）",
+      "abril": "四月（阳性）",
+      "poco": "少的；很少的人或物；不多，不怎么",
+      "pronto": "很快；早",
+      "el candidato": "候选人；应聘者（阴性 -a）",
+      "muy": "很，非常",
+      "puntual": "准时的",
+      "el reloj": "钟，表（复数 -es）",
+      "pues": "那么；嗯；因为",
+      "libre": "空着的，空闲的；自由的"
+    },
+    "text": [
+      [
+        {
+          "en": "Pablo tiene una entrevista el jueves cinco de marzo, a las nueve y media.",
+          "zh": "巴勃罗三月五日星期四九点半有个面试。"
+        },
+        {
+          "en": "La escribe en el calendario con un bolígrafo rojo.",
+          "zh": "他用红笔把它写在日历上。"
+        },
+        {
+          "en": "El miércoles por la noche prepara la ropa y pone el despertador a las siete.",
+          "zh": "星期三晚上，他准备好衣服，把闹钟定在七点。"
+        }
+      ],
+      [
+        {
+          "en": "Por la mañana desayuna rápido y sale de casa temprano.",
+          "zh": "早上他很快吃完早饭，早早出了门。"
+        },
+        {
+          "en": "Llega a la oficina a las nueve y cuarto. No hay nadie en la sala.",
+          "zh": "他九点一刻到了办公室。大厅里一个人也没有。"
+        },
+        {
+          "en": "\"Buenos días. Tengo una cita con la directora\", dice en la recepción.",
+          "zh": "“早上好。我和经理有约。”他在前台说。"
+        },
+        {
+          "en": "La secretaria mira la agenda. \"¿Cómo se llama usted?\"",
+          "zh": "秘书看了看日程本：“您叫什么名字？”"
+        },
+        {
+          "en": "\"Pablo Ruiz.\"",
+          "zh": "“巴勃罗·鲁伊斯。”"
+        }
+      ],
+      [
+        {
+          "en": "\"Lo siento, señor Ruiz. Su cita es el cinco de abril.\"",
+          "zh": "“很抱歉，鲁伊斯先生。您的约会是四月五日。”"
+        },
+        {
+          "en": "Pablo se pone rojo. \"Entonces, llego un poco pronto.\"",
+          "zh": "巴勃罗脸红了：“那我来得早了一点。”"
+        },
+        {
+          "en": "\"Un mes\", dice la secretaria, y los dos se ríen.",
+          "zh": "“早了一个月。”秘书说，两个人都笑了。"
+        }
+      ],
+      [
+        {
+          "en": "En ese momento sale la directora. \"¿Quién es este joven?\"",
+          "zh": "这时经理走了出来：“这个年轻人是谁？”"
+        },
+        {
+          "en": "\"Un candidato muy puntual\", contesta la secretaria.",
+          "zh": "“一位非常准时的求职者。”秘书回答。"
+        },
+        {
+          "en": "La directora mira su reloj. \"Pues pase, por favor. Hoy tengo diez minutos libres.\"",
+          "zh": "经理看了看手表：“那请进吧。我今天正好有十分钟空闲。”"
+        }
+      ]
+    ],
+    "forms": {
+      "entrevista": "la entrevista",
+      "jueves": "el jueves",
+      "marzo": "marzo",
+      "media": "medio",
+      "en": "en",
+      "calendario": "el calendario",
+      "rojo": "rojo",
+      "miércoles": "el miércoles",
+      "prepara": "preparar",
+      "ropa": "la ropa",
+      "pone": "poner",
+      "mañana": "mañana",
+      "rápido": "rápido",
+      "temprano": "temprano",
+      "oficina": "la oficina",
+      "cuarto": "el cuarto",
+      "sala": "la sala",
+      "cita": "la cita",
+      "directora": "el director",
+      "secretaria": "el secretario",
+      "mira": "mirar",
+      "agenda": "la agenda",
+      "señor": "el señor",
+      "su": "su",
+      "abril": "abril",
+      "poco": "poco",
+      "pronto": "pronto",
+      "candidato": "el candidato",
+      "muy": "muy",
+      "puntual": "puntual",
+      "reloj": "el reloj",
+      "pues": "pues",
+      "libres": "libre"
+    }
+  },
+  {
+    "id": "es-taxi-en-madrid",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "el turista",
+    "to": "cincuenta",
+    "title": "Un taxi en Madrid",
+    "titleZh": "马德里的出租车",
+    "words": {
+      "el turista": "游客（阳性，阴性同形）",
+      "subir": "上去，登上；上升",
+      "el taxi": "出租车",
+      "el aeropuerto": "机场",
+      "el centro": "中心；市中心",
+      "el hotel": "酒店，旅馆",
+      "bien": "好",
+      "primero": "第一的（阳性单数名词前去掉词尾 -o）；首先",
+      "que": "（引出从句）；那个……的；比",
+      "el día": "天，日子；白天",
+      "todo": "所有的，整个的；一切",
+      "conducir": "开车；通向（现在时 c 变 zc；过去时不规则）",
+      "la derecha": "右边；右手",
+      "el museo": "博物馆",
+      "la izquierda": "左边；左翼",
+      "el parque": "公园",
+      "el edificio": "楼，建筑物",
+      "la plaza": "广场；座位，名额",
+      "se": "自己；彼此；（代替 le、les）他，她，您",
+      "celebrar": "庆祝；举行",
+      "la victoria": "胜利",
+      "el tráfico": "交通，车流；贩运",
+      "señalar": "指，指出",
+      "estrecho": "窄的；密切的；海峡（阳性）",
+      "el fondo": "底部；尽里面；背景；（复数）资金",
+      "la ciudad": "城市",
+      "lo": "他，它（宾语）；（用于形容词前）……的事",
+      "apuntar": "记下；瞄准，指向",
+      "ella": "她；它（阴性）",
+      "cincuenta": "五十",
+      "quedar": "剩下；约见；（自复）留下",
+      "el cambio": "改变；零钱；兑换"
+    },
+    "text": [
+      [
+        {
+          "en": "Una turista sube a un taxi en el aeropuerto de Madrid.",
+          "zh": "一位女游客在马德里机场上了一辆出租车。"
+        },
+        {
+          "en": "\"Al centro, por favor. Al hotel Sol, en la calle Mayor.\"",
+          "zh": "“请去市中心，马约尔街的太阳酒店。”"
+        },
+        {
+          "en": "\"Muy bien. ¿Es la primera vez que viene a España?\"",
+          "zh": "“好的。您是第一次来西班牙吗？”"
+        },
+        {
+          "en": "\"Sí. Solo tengo dos días y quiero verlo todo.\"",
+          "zh": "“对。我只有两天，想什么都看一看。”"
+        }
+      ],
+      [
+        {
+          "en": "El taxista conduce despacio y habla mucho.",
+          "zh": "司机开得很慢，话很多。"
+        },
+        {
+          "en": "\"A la derecha está el museo del Prado. A la izquierda, el parque del Retiro.\"",
+          "zh": "“右边是普拉多博物馆，左边是丽池公园。”"
+        },
+        {
+          "en": "\"¿Y ese edificio blanco?\"",
+          "zh": "“那座白色的建筑呢？”"
+        },
+        {
+          "en": "\"Es el ayuntamiento. En la plaza de enfrente se celebran las victorias del fútbol.\"",
+          "zh": "“是市政府。对面的广场是庆祝足球胜利的地方。”"
+        }
+      ],
+      [
+        {
+          "en": "Hay mucho tráfico, y el semáforo está en rojo.",
+          "zh": "路上很堵，又是红灯。"
+        },
+        {
+          "en": "El taxista señala una calle estrecha.",
+          "zh": "司机指着一条窄街。"
+        },
+        {
+          "en": "\"Allí al fondo está la mejor chocolatería de la ciudad.\"",
+          "zh": "“那边尽头是全城最好的巧克力店。”"
+        },
+        {
+          "en": "La turista lo apunta todo en un cuaderno.",
+          "zh": "女游客把这些都记在本子上。"
+        }
+      ],
+      [
+        {
+          "en": "Por fin llegan al hotel. \"Son treinta euros\", dice el taxista.",
+          "zh": "终于到酒店了。“三十欧元。”司机说。"
+        },
+        {
+          "en": "Ella le da cincuenta. \"Quédese con el cambio. Ya he visto toda la ciudad.\"",
+          "zh": "她给了五十：“不用找了。我已经把整座城市看完了。”"
+        }
+      ]
+    ],
+    "forms": {
+      "turista": "el turista",
+      "sube": "subir",
+      "taxi": "el taxi",
+      "aeropuerto": "el aeropuerto",
+      "centro": "el centro",
+      "hotel": "el hotel",
+      "bien": "bien",
+      "primera": "primero",
+      "que": "que",
+      "días": "el día",
+      "todo": "todo",
+      "conduce": "conducir",
+      "derecha": "la derecha",
+      "museo": "el museo",
+      "izquierda": "la izquierda",
+      "parque": "el parque",
+      "edificio": "el edificio",
+      "plaza": "la plaza",
+      "se": "se",
+      "celebran": "celebrar",
+      "victorias": "la victoria",
+      "tráfico": "el tráfico",
+      "señala": "señalar",
+      "estrecha": "estrecho",
+      "fondo": "el fondo",
+      "ciudad": "la ciudad",
+      "lo": "lo",
+      "apunta": "apuntar",
+      "ella": "ella",
+      "cincuenta": "cincuenta",
+      "quédese": "quedar",
+      "cambio": "el cambio",
+      "toda": "todo"
+    }
+  },
+  {
+    "id": "es-examen-de-historia",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "el examen",
+    "to": "cruzar",
+    "title": "El examen de historia",
+    "titleZh": "历史考试",
+    "words": {
+      "el examen": "考试；检查（复数词尾 -ámenes）",
+      "nervioso": "紧张的",
+      "el libro": "书",
+      "olvidar": "忘记",
+      "la fecha": "日期",
+      "enseguida": "马上，立刻",
+      "por": "因为；经过；被；每",
+      "estudiar": "学习",
+      "el amigo": "朋友（阴性 -a）",
+      "sentarse": "坐下（现在时 e 变 ie）",
+      "la biblioteca": "图书馆",
+      "el diccionario": "词典",
+      "la idea": "主意，想法",
+      "como": "像，如同；因为；作为",
+      "si": "如果；是否",
+      "la película": "电影；胶卷",
+      "hacer": "做（不规则）",
+      "la reina": "女王，王后",
+      "tres": "三",
+      "para": "为了；给；往",
+      "cruzar": "穿过（马路等）；交叉（变位时拼写有变化）",
+      "el océano": "大洋",
+      "cuándo": "什么时候",
+      "noventa": "九十",
+      "equivocarse": "弄错（+ de）（变位时拼写有变化）",
+      "les": "给他们，给你们（尊称）",
+      "siguiente": "下一个的，接下来的",
+      "preguntar": "问，询问",
+      "recordar": "记得；提醒（现在时 o 变 ue）",
+      "la palabra": "词；话",
+      "nueve": "九",
+      "la enhorabuena": "祝贺，恭喜",
+      "guapo": "漂亮的，帅的"
+    },
+    "text": [
+      [
+        {
+          "en": "Mañana hay un examen de historia, y Marta está muy nerviosa.",
+          "zh": "明天有历史考试，玛尔塔很紧张。"
+        },
+        {
+          "en": "Ha leído el libro dos veces, pero olvida las fechas enseguida.",
+          "zh": "她把书读了两遍，可是日期转眼就忘。"
+        },
+        {
+          "en": "\"¿Por qué no estudiamos juntas?\", propone su amiga Elena.",
+          "zh": "“我们为什么不一起学呢？”朋友埃莱娜提议。"
+        }
+      ],
+      [
+        {
+          "en": "Se sientan en una mesa de la biblioteca con los apuntes y un diccionario.",
+          "zh": "她们带着笔记和一本词典，在图书馆的桌子旁坐下。"
+        },
+        {
+          "en": "\"Tengo una idea\", dice Elena. \"Vamos a contar la historia como si fuera una película.\"",
+          "zh": "“我有个主意，”埃莱娜说，“我们把历史当成电影来讲。”"
+        },
+        {
+          "en": "Marta hace de reina, y Elena hace de marinero.",
+          "zh": "玛尔塔演女王，埃莱娜演水手。"
+        },
+        {
+          "en": "\"Majestad, necesito tres barcos para cruzar el océano.\"",
+          "zh": "“陛下，我需要三条船横渡大洋。”"
+        },
+        {
+          "en": "\"¿Y cuándo vuelve usted?\"",
+          "zh": "“那您什么时候回来？”"
+        },
+        {
+          "en": "\"En mil cuatrocientos noventa y tres, si no me equivoco.\"",
+          "zh": "“1493 年，如果我没弄错的话。”"
+        }
+      ],
+      [
+        {
+          "en": "La gente las mira, y la bibliotecaria les pide silencio.",
+          "zh": "大家看着她们，图书管理员请她们安静。"
+        },
+        {
+          "en": "Al día siguiente, Marta lee la primera pregunta y casi se ríe.",
+          "zh": "第二天，玛尔塔看到第一题，差点笑出来。"
+        },
+        {
+          "en": "Recuerda cada año, cada nombre y cada palabra de la reina.",
+          "zh": "她记得每一个年份、每一个名字和女王说的每一句话。"
+        }
+      ],
+      [
+        {
+          "en": "\"Has sacado un nueve. ¡Enhorabuena!\", le dice el profesor.",
+          "zh": "“你得了九分，恭喜！”老师对她说。"
+        },
+        {
+          "en": "\"Pero, dime, ¿por qué has escrito que el marinero era muy guapo?\"",
+          "zh": "“不过你告诉我，你为什么写那个水手很帅？”"
+        }
+      ]
+    ],
+    "forms": {
+      "examen": "el examen",
+      "nerviosa": "nervioso",
+      "libro": "el libro",
+      "olvida": "olvidar",
+      "fechas": "la fecha",
+      "enseguida": "enseguida",
+      "por": "por",
+      "estudiamos": "estudiar",
+      "amiga": "el amigo",
+      "sientan": "sentarse",
+      "biblioteca": "la biblioteca",
+      "diccionario": "el diccionario",
+      "idea": "la idea",
+      "como": "como",
+      "si": "si",
+      "película": "la película",
+      "hace": "hacer",
+      "reina": "la reina",
+      "tres": "tres",
+      "para": "para",
+      "cruzar": "cruzar",
+      "océano": "el océano",
+      "cuándo": "cuándo",
+      "noventa": "noventa",
+      "equivoco": "equivocarse",
+      "les": "les",
+      "siguiente": "siguiente",
+      "pregunta": "preguntar",
+      "recuerda": "recordar",
+      "palabra": "la palabra",
+      "nueve": "nueve",
+      "enhorabuena": "la enhorabuena",
+      "guapo": "guapo"
+    }
+  },
+  {
+    "id": "es-dolor-de-muelas",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "doler",
+    "to": "la playa",
+    "title": "El dolor de muelas",
+    "titleZh": "牙疼",
+    "words": {
+      "don": "先生（用在名字前）（阳性，不加冠词）",
+      "doler": "使感到疼（现在时 o 变 ue）",
+      "poder": "能，可以（不规则）；权力（阳性）",
+      "comer": "吃；吃午饭",
+      "duro": "硬的；艰苦的",
+      "ni": "也不；连……都不",
+      "beber": "喝",
+      "frío": "冷的；冷（阳性）",
+      "ir": "去（+ a）；（+ a + 动词）将要（不规则）",
+      "la mujer": "女人；妻子",
+      "contestar": "回答（+ a）",
+      "él": "他",
+      "la cara": "脸；面",
+      "la verdad": "真话，事实",
+      "tomar": "喝，吃；拿；乘坐",
+      "el remedio": "办法；药方，疗法",
+      "la noche": "夜晚",
+      "el dolor": "疼痛；痛苦",
+      "tan": "这么，那么",
+      "fuerte": "强壮的；强烈的",
+      "temblar": "发抖（现在时 e 变 ie）",
+      "la consulta": "诊室；咨询，查阅",
+      "la boca": "嘴",
+      "el doctor": "医生；博士（阴性 -a）",
+      "la voz": "声音，嗓音（复数词尾 -ces）",
+      "tranquilo": "安静的，平静的",
+      "cerrar": "关上；关门（现在时 e 变 ie）",
+      "el ojo": "眼睛",
+      "la playa": "海滩",
+      "el daño": "伤害，损失",
+      "curar": "治好，治疗",
+      "usted": "您（复数 -es）",
+      "la hora": "小时；时间，钟点"
+    },
+    "text": [
+      [
+        {
+          "en": "A don Ramón le duele una muela desde el lunes.",
+          "zh": "拉蒙先生从星期一起就牙疼。"
+        },
+        {
+          "en": "No puede comer nada duro ni beber agua fría.",
+          "zh": "他不能吃硬的东西，也不能喝凉水。"
+        },
+        {
+          "en": "\"Tienes que ir al dentista\", le dice su mujer.",
+          "zh": "“你得去看牙医。”妻子对他说。"
+        },
+        {
+          "en": "\"No hace falta. Ya me siento mejor\", contesta él, con la mano en la cara.",
+          "zh": "“不用，我已经好多了。”他捂着脸回答。"
+        }
+      ],
+      [
+        {
+          "en": "La verdad es que don Ramón tiene miedo a los dentistas.",
+          "zh": "其实，拉蒙先生怕牙医。"
+        },
+        {
+          "en": "Primero toma una pastilla. Después prueba un remedio de su abuela.",
+          "zh": "他先吃了一片药，然后试了奶奶的偏方。"
+        },
+        {
+          "en": "Por la noche, el dolor es tan fuerte que no puede dormir.",
+          "zh": "夜里疼得厉害，他睡不着。"
+        }
+      ],
+      [
+        {
+          "en": "A la mañana siguiente, entra temblando en la consulta.",
+          "zh": "第二天早上，他发抖着走进诊室。"
+        },
+        {
+          "en": "\"Siéntese y abra la boca\", dice la doctora con una voz tranquila.",
+          "zh": "“请坐，张开嘴。”女医生用平静的声音说。"
+        },
+        {
+          "en": "Don Ramón cierra los ojos y piensa en la playa, en el sol y en el mar.",
+          "zh": "拉蒙先生闭上眼睛，想着海滩、太阳和大海。"
+        }
+      ],
+      [
+        {
+          "en": "\"Ya está\", dice la doctora.",
+          "zh": "“好了。”医生说。"
+        },
+        {
+          "en": "\"¿Ya? ¿No me va a hacer daño?\"",
+          "zh": "“好了？您不会弄疼我吗？”"
+        },
+        {
+          "en": "\"Ya le he curado la muela. Se ha quedado usted dormido durante media hora.\"",
+          "zh": "“牙已经治好了。您睡着了半个小时。”"
+        }
+      ]
+    ],
+    "forms": {
+      "don": "don",
+      "duele": "doler",
+      "puede": "poder",
+      "comer": "comer",
+      "duro": "duro",
+      "ni": "ni",
+      "beber": "beber",
+      "fría": "frío",
+      "ir": "ir",
+      "mujer": "la mujer",
+      "contesta": "contestar",
+      "él": "él",
+      "cara": "la cara",
+      "verdad": "la verdad",
+      "toma": "tomar",
+      "remedio": "el remedio",
+      "noche": "la noche",
+      "dolor": "el dolor",
+      "tan": "tan",
+      "fuerte": "fuerte",
+      "temblando": "temblar",
+      "consulta": "la consulta",
+      "boca": "la boca",
+      "doctora": "el doctor",
+      "voz": "la voz",
+      "tranquila": "tranquilo",
+      "cierra": "cerrar",
+      "ojos": "el ojo",
+      "playa": "la playa",
+      "va": "ir",
+      "daño": "el daño",
+      "curado": "curar",
+      "usted": "usted",
+      "hora": "la hora"
+    }
+  },
+  {
+    "id": "es-abrigo-del-abuelo",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "el abrigo",
+    "to": "la entrada",
+    "title": "El abrigo del abuelo",
+    "titleZh": "爷爷的大衣",
+    "words": {
+      "el armario": "衣柜，柜子",
+      "el abrigo": "大衣",
+      "largo": "长的",
+      "el color": "颜色",
+      "grande": "大的（单数名词前去掉 -de）",
+      "el bolsillo": "口袋",
+      "profundo": "深的，深刻的",
+      "el cuello": "脖子；领子",
+      "pasado": "过去的，上一个的；过去（阳性）",
+      "la moda": "时尚，流行",
+      "tirar": "扔，扔掉；拉（+ de）",
+      "yo": "我（主语）",
+      "probar": "尝；试；证明（现在时 o 变 ue）",
+      "el espejo": "镜子",
+      "pero": "但是",
+      "gustar": "使喜欢",
+      "llevar": "带去，带走；穿，戴；花（时间）",
+      "el instituto": "中学；研究所",
+      "parecer": "好像；使觉得；（自复）相像（+ a）；看法（阳性）（现在时 c 变 zc）",
+      "encantar": "使非常喜欢",
+      "la tienda": "商店；帐篷",
+      "exclusivo": "独有的，专用的",
+      "solo": "独自的，单独的；只，仅仅",
+      "el invierno": "冬天",
+      "dentro": "在里面（+ de）",
+      "doblar": "拐弯；折叠；配音",
+      "la entrada": "入口；门票",
+      "el cine": "电影院；电影",
+      "mil": "一千",
+      "llenar": "装满",
+      "la lágrima": "眼泪",
+      "aquel": "那个（较远；阴性 -la；阳性复数 -los）；那个"
+    },
+    "text": [
+      [
+        {
+          "en": "En el armario de mi abuelo hay un abrigo largo de color marrón.",
+          "zh": "爷爷的衣柜里有一件棕色的长大衣。"
+        },
+        {
+          "en": "Tiene los botones grandes, los bolsillos profundos y un cuello de lana.",
+          "zh": "它有大大的扣子、深深的口袋和羊毛领子。"
+        },
+        {
+          "en": "\"Está pasado de moda\", dice mi madre. \"Vamos a tirarlo.\"",
+          "zh": "“过时了，”妈妈说，“我们扔了吧。”"
+        }
+      ],
+      [
+        {
+          "en": "Yo me lo pruebo delante del espejo. Me queda un poco ancho, pero me gusta.",
+          "zh": "我在镜子前试了试，有点宽，但我喜欢。"
+        },
+        {
+          "en": "\"Mamá, no lo tires. Me lo llevo.\"",
+          "zh": "“妈妈，别扔，我要带走。”"
+        },
+        {
+          "en": "Al día siguiente voy al instituto con el abrigo.",
+          "zh": "第二天我穿着大衣去学校。"
+        },
+        {
+          "en": "Unos compañeros se ríen: \"¡Pareces un detective de una película antigua!\"",
+          "zh": "几个同学笑我：“你看着像老电影里的侦探！”"
+        }
+      ],
+      [
+        {
+          "en": "Pero a mi amiga Sara le encanta. \"¿En qué tienda lo has comprado?\"",
+          "zh": "可是朋友萨拉非常喜欢：“你在哪家店买的？”"
+        },
+        {
+          "en": "\"En una muy exclusiva. Solo tenían uno\", contesto.",
+          "zh": "“一家很特别的店，只有一件。”我回答。"
+        }
+      ],
+      [
+        {
+          "en": "En invierno, dentro de un bolsillo encuentro un papel doblado.",
+          "zh": "冬天，我在一个口袋里发现一张折着的纸。"
+        },
+        {
+          "en": "Es una entrada de cine de mil novecientos sesenta y dos.",
+          "zh": "是一张 1962 年的电影票。"
+        },
+        {
+          "en": "Mi abuelo la mira y se le llenan los ojos de lágrimas.",
+          "zh": "爷爷看着它，眼睛里充满了泪水。"
+        },
+        {
+          "en": "\"Aquella noche conocí a tu abuela\", dice. \"Y ella también se rio de mi abrigo.\"",
+          "zh": "“那天晚上我认识了你奶奶，”他说，“她也笑话我的大衣来着。”"
+        }
+      ]
+    ],
+    "forms": {
+      "armario": "el armario",
+      "abrigo": "el abrigo",
+      "largo": "largo",
+      "color": "el color",
+      "grandes": "grande",
+      "bolsillos": "el bolsillo",
+      "profundos": "profundo",
+      "cuello": "el cuello",
+      "pasado": "pasado",
+      "moda": "la moda",
+      "tirarlo": "tirar",
+      "yo": "yo",
+      "pruebo": "probar",
+      "espejo": "el espejo",
+      "pero": "pero",
+      "gusta": "gustar",
+      "tires": "tirar",
+      "llevo": "llevar",
+      "instituto": "el instituto",
+      "pareces": "parecer",
+      "encanta": "encantar",
+      "tienda": "la tienda",
+      "exclusiva": "exclusivo",
+      "solo": "solo",
+      "invierno": "el invierno",
+      "dentro": "dentro",
+      "bolsillo": "el bolsillo",
+      "doblado": "doblar",
+      "entrada": "la entrada",
+      "cine": "el cine",
+      "mil": "mil",
+      "llenan": "llenar",
+      "lágrimas": "la lágrima",
+      "aquella": "aquel"
+    }
+  },
+  {
+    "id": "es-tormenta",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "el sol",
+    "to": "cerca",
+    "title": "La tormenta",
+    "titleZh": "暴风雨",
+    "words": {
+      "las vacaciones": "假期（复数）",
+      "la casa": "房子；家",
+      "el sol": "太阳（复数 -es）",
+      "el río": "河",
+      "el cielo": "天空",
+      "gris": "灰色的；灰色（阳性）",
+      "empezar": "开始（+ a）（现在时 e 变 ie；变位时拼写有变化）",
+      "el viento": "风",
+      "la tormenta": "暴风雨",
+      "cerca": "近（+ de）",
+      "la lluvia": "雨",
+      "golpear": "敲打，撞击",
+      "el árbol": "树",
+      "mover": "移动，挪动（现在时 o 变 ue）",
+      "loco": "疯的；疯子（阴性 -a）",
+      "el miedo": "害怕，恐惧",
+      "más": "更，更多；再",
+      "la vela": "蜡烛；帆",
+      "cantar": "唱歌",
+      "la canción": "歌曲",
+      "antiguo": "古老的，旧的",
+      "la historia": "历史；故事",
+      "el fantasma": "鬼",
+      "la vez": "次，回（复数词尾 -ces）",
+      "mucho": "很多的；很多人，很多东西；很，非常",
+      "nadie": "没有人",
+      "el móvil": "手机；动机；可移动的",
+      "llover": "下雨（无人称，现在时 o 变 ue）",
+      "la televisión": "电视",
+      "apagar": "关（灯、电器）；熄灭（变位时拼写有变化）",
+      "la lámpara": "灯",
+      "otro": "另外的，别的；另一个"
+    },
+    "text": [
+      [
+        {
+          "en": "Los Romero pasan las vacaciones en una casa de campo.",
+          "zh": "罗梅罗一家在乡下的房子里度假。"
+        },
+        {
+          "en": "Por la mañana hace sol, y los niños juegan en el río.",
+          "zh": "早上阳光很好，孩子们在河里玩。"
+        },
+        {
+          "en": "Pero después de comer, el cielo se pone gris y empieza a soplar el viento.",
+          "zh": "可是午饭后，天变灰了，开始刮风。"
+        }
+      ],
+      [
+        {
+          "en": "\"Va a haber tormenta\", dice la madre. \"¡Todos a casa!\"",
+          "zh": "“要下暴雨了，”妈妈说，“大家都回屋！”"
+        },
+        {
+          "en": "De repente cae un rayo muy cerca, y se va la luz.",
+          "zh": "突然附近打了一道闪电，停电了。"
+        },
+        {
+          "en": "La lluvia golpea las ventanas, y los árboles se mueven como locos.",
+          "zh": "雨点敲打着窗户，树疯了一样摇晃。"
+        },
+        {
+          "en": "\"Tengo miedo\", dice Carlitos, el más pequeño.",
+          "zh": "“我害怕。”最小的卡利托斯说。"
+        }
+      ],
+      [
+        {
+          "en": "El padre enciende unas velas y saca una guitarra.",
+          "zh": "爸爸点上几支蜡烛，拿出吉他。"
+        },
+        {
+          "en": "Cantan canciones antiguas y cuentan historias de fantasmas.",
+          "zh": "他们唱老歌，讲鬼故事。"
+        },
+        {
+          "en": "Por primera vez en muchos meses, nadie mira el móvil.",
+          "zh": "好几个月以来第一次，没有人看手机。"
+        }
+      ],
+      [
+        {
+          "en": "A las diez deja de llover y vuelve la luz.",
+          "zh": "十点，雨停了，电也来了。"
+        },
+        {
+          "en": "\"¡Qué bien!\", dice el padre. \"Ya podemos ver la televisión.\"",
+          "zh": "“太好了！”爸爸说，“我们可以看电视了。”"
+        },
+        {
+          "en": "Carlitos se levanta y apaga la lámpara.",
+          "zh": "卡利托斯站起来，把灯关了。"
+        },
+        {
+          "en": "\"No, papá. ¿Puede haber otra tormenta mañana?\"",
+          "zh": "“不要，爸爸。明天能再来一场暴风雨吗？”"
+        }
+      ]
+    ],
+    "forms": {
+      "vacaciones": "las vacaciones",
+      "casa": "la casa",
+      "sol": "el sol",
+      "río": "el río",
+      "cielo": "el cielo",
+      "gris": "gris",
+      "empieza": "empezar",
+      "viento": "el viento",
+      "tormenta": "la tormenta",
+      "cerca": "cerca",
+      "lluvia": "la lluvia",
+      "golpea": "golpear",
+      "árboles": "el árbol",
+      "mueven": "mover",
+      "locos": "loco",
+      "miedo": "el miedo",
+      "más": "más",
+      "velas": "la vela",
+      "cantan": "cantar",
+      "canciones": "la canción",
+      "antiguas": "antiguo",
+      "historias": "la historia",
+      "fantasmas": "el fantasma",
+      "vez": "la vez",
+      "muchos": "mucho",
+      "nadie": "nadie",
+      "móvil": "el móvil",
+      "llover": "llover",
+      "televisión": "la televisión",
+      "apaga": "apagar",
+      "lámpara": "la lámpara",
+      "otra": "otro"
+    }
+  },
+  {
+    "id": "es-entradas-del-concierto",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "bailar",
+    "to": "atrás",
+    "title": "Las entradas del concierto",
+    "titleZh": "音乐会门票",
+    "words": {
+      "el grupo": "组，群；乐队",
+      "favorito": "最喜欢的",
+      "el sábado": "星期六",
+      "vender": "卖",
+      "diez": "十",
+      "el minuto": "分钟",
+      "ninguno": "没有一个（阳性单数名词前去掉词尾 -o，加重音符号）；没有一个",
+      "triste": "悲伤的",
+      "ahorrar": "存（钱）；节省",
+      "la esperanza": "希望",
+      "siempre": "总是",
+      "la solución": "解决办法；答案",
+      "el bocadillo": "（长棍面包）三明治",
+      "la puerta": "门",
+      "la cola": "尾巴；排的队；胶水",
+      "la parte": "部分；地方，方面",
+      "atrás": "在后面，向后",
+      "el jardín": "花园（复数 -es，不带重音符号）",
+      "la tranquilidad": "安静，平静",
+      "oír": "听见（不规则）",
+      "bailar": "跳舞",
+      "bajo": "矮的；低的；在……下面",
+      "la estrella": "星星；明星",
+      "el concierto": "音乐会",
+      "abrir": "打开；开门（过去分词不规则）",
+      "salir": "出去，离开（不规则）",
+      "el cantante": "歌手（阳性，阴性同形）",
+      "el aire": "空气",
+      "sorprendido": "感到惊讶的",
+      "mi": "我的（用于名词前）（复数 -s）",
+      "mejor": "更好的，最好的；更好",
+      "público": "公共的；公开的；公众，观众（阳性）"
+    },
+    "text": [
+      [
+        {
+          "en": "El grupo favorito de Irene toca el sábado en Sevilla.",
+          "zh": "伊雷内最喜欢的乐队星期六在塞维利亚演出。"
+        },
+        {
+          "en": "Las entradas se venden por Internet a partir de las diez.",
+          "zh": "门票十点起在网上出售。"
+        },
+        {
+          "en": "A las diez y un minuto ya no queda ninguna.",
+          "zh": "十点零一分，就一张也不剩了。"
+        }
+      ],
+      [
+        {
+          "en": "Irene está muy triste. \"He ahorrado durante tres meses\", le cuenta a su primo Javi.",
+          "zh": "伊雷内很难过。“我存了三个月的钱。”她对表哥哈维说。"
+        },
+        {
+          "en": "\"No pierdas la esperanza\", dice él. \"Siempre hay una solución.\"",
+          "zh": "“别灰心，”他说，“总会有办法的。”"
+        },
+        {
+          "en": "El sábado, los dos van al estadio con una botella de agua y unos bocadillos.",
+          "zh": "星期六，两个人带着一瓶水和几个夹肉面包去了体育场。"
+        },
+        {
+          "en": "En la puerta hay miles de personas haciendo cola.",
+          "zh": "门口有几千人在排队。"
+        }
+      ],
+      [
+        {
+          "en": "\"No podemos entrar. ¿Qué hacemos aquí?\", pregunta Irene.",
+          "zh": "“我们又进不去，来这儿干什么？”伊雷内问。"
+        },
+        {
+          "en": "\"Confía en mí\", dice Javi, y la lleva a la parte de atrás.",
+          "zh": "“相信我。”哈维说着，带她到后面。"
+        },
+        {
+          "en": "Allí hay un pequeño jardín con bancos y mucha tranquilidad.",
+          "zh": "那里有个小花园，有长椅，很安静。"
+        },
+        {
+          "en": "A las nueve empieza la música, y se oye perfectamente.",
+          "zh": "九点音乐开始了，听得清清楚楚。"
+        }
+      ],
+      [
+        {
+          "en": "Irene canta y baila bajo las estrellas.",
+          "zh": "伊雷内在星空下唱啊跳啊。"
+        },
+        {
+          "en": "Después del concierto se abre una puerta, y sale el cantante a tomar el aire.",
+          "zh": "音乐会后，一扇门开了，主唱出来透透气。"
+        },
+        {
+          "en": "\"¡Vaya!\", dice sorprendido. \"Aquí está mi mejor público.\"",
+          "zh": "“哇！”他惊讶地说，“我最好的观众在这儿呢。”"
+        }
+      ]
+    ],
+    "forms": {
+      "grupo": "el grupo",
+      "favorito": "favorito",
+      "sábado": "el sábado",
+      "venden": "vender",
+      "diez": "diez",
+      "minuto": "el minuto",
+      "ninguna": "ninguno",
+      "triste": "triste",
+      "ahorrado": "ahorrar",
+      "esperanza": "la esperanza",
+      "siempre": "siempre",
+      "solución": "la solución",
+      "bocadillos": "el bocadillo",
+      "puerta": "la puerta",
+      "cola": "la cola",
+      "parte": "la parte",
+      "atrás": "atrás",
+      "jardín": "el jardín",
+      "tranquilidad": "la tranquilidad",
+      "oye": "oír",
+      "baila": "bailar",
+      "bajo": "bajo",
+      "estrellas": "la estrella",
+      "concierto": "el concierto",
+      "abre": "abrir",
+      "sale": "salir",
+      "cantante": "el cantante",
+      "aire": "el aire",
+      "sorprendido": "sorprendido",
+      "mi": "mi",
+      "mejor": "mejor",
+      "público": "público"
+    }
+  },
+  {
+    "id": "es-primer-sueldo",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "trabajar",
+    "to": "el viaje",
+    "title": "El primer sueldo",
+    "titleZh": "第一份工资",
+    "words": {
+      "este": "这个（阴性词尾 -a；阳性复数词尾 -os）；这个",
+      "el verano": "夏天",
+      "trabajar": "工作",
+      "el camarero": "服务员（阴性 -a）",
+      "el restaurante": "餐馆",
+      "la costa": "海岸，沿海",
+      "el vaso": "玻璃杯，杯子",
+      "confundir": "弄错，混淆；使糊涂",
+      "el jefe": "上司，老板（阴性词尾 -a）",
+      "así": "这样",
+      "seis": "六",
+      "final": "最后的；结局（阳性）；决赛（阴性）",
+      "dar": "给（不规则）",
+      "aquí": "这里",
+      "tu": "你的（用于名词前）（复数 -s）",
+      "el sueldo": "工资",
+      "la cuenta": "账单；账户",
+      "el billete": "票；钞票",
+      "tanto": "这么多的；这么，如此",
+      "el dinero": "钱",
+      "pensar": "想，思考（+ en）；打算（现在时 e 变 ie）",
+      "la marca": "牌子；标记",
+      "el ordenador": "电脑",
+      "el viaje": "旅行",
+      "el domingo": "星期天",
+      "el padre": "父亲；（复数）父母",
+      "caro": "贵的",
+      "el papá": "爸爸",
+      "el papel": "纸；角色；作用",
+      "la mesa": "桌子",
+      "trabajador": "勤劳的（阴性 -a）；工人，劳动者"
+    },
+    "text": [
+      [
+        {
+          "en": "Este verano, Raúl trabaja de camarero en un restaurante de la costa.",
+          "zh": "今年夏天，劳尔在海边一家餐馆当服务员。"
+        },
+        {
+          "en": "El primer día rompe dos vasos y confunde los pedidos.",
+          "zh": "第一天，他打碎了两个杯子，还弄混了客人点的菜。"
+        },
+        {
+          "en": "\"Tranquilo\", le dice la jefa. \"Todos hemos empezado así.\"",
+          "zh": "“别紧张，”老板娘对他说，“我们大家都是这样开始的。”"
+        }
+      ],
+      [
+        {
+          "en": "Poco a poco aprende a llevar cuatro platos a la vez.",
+          "zh": "渐渐地，他学会了一次端四个盘子。"
+        },
+        {
+          "en": "Trabaja de lunes a sábado, desde las doce hasta las seis.",
+          "zh": "他从星期一到星期六，十二点到六点上班。"
+        },
+        {
+          "en": "Al final del mes, la jefa le da un sobre. \"Aquí tienes tu sueldo.\"",
+          "zh": "月底，老板娘给他一个信封：“这是你的工资。”"
+        },
+        {
+          "en": "Raúl cuenta los billetes tres veces. ¡Nunca ha tenido tanto dinero!",
+          "zh": "劳尔把钞票数了三遍。他从来没有过这么多钱！"
+        }
+      ],
+      [
+        {
+          "en": "Piensa en unas zapatillas de marca, en un ordenador y en un viaje.",
+          "zh": "他想到名牌运动鞋、电脑，还想到旅行。"
+        },
+        {
+          "en": "El domingo invita a sus padres a cenar en el mismo restaurante.",
+          "zh": "星期天，他请父母在同一家餐馆吃晚饭。"
+        },
+        {
+          "en": "Su padre mira la carta. \"Es un poco caro, hijo.\"",
+          "zh": "爸爸看着菜单：“有点贵啊，儿子。”"
+        },
+        {
+          "en": "\"No importa, papá. Hoy pago yo.\"",
+          "zh": "“没关系，爸爸。今天我付钱。”"
+        }
+      ],
+      [
+        {
+          "en": "Al final piden la cuenta. El camarero deja un papel en la mesa.",
+          "zh": "最后他们要结账。服务员在桌上放了一张纸。"
+        },
+        {
+          "en": "Solo pone: \"La familia de un buen trabajador no paga\".",
+          "zh": "上面只写着：“好员工的家人不用付钱。”"
+        }
+      ]
+    ],
+    "forms": {
+      "este": "este",
+      "verano": "el verano",
+      "trabaja": "trabajar",
+      "camarero": "el camarero",
+      "restaurante": "el restaurante",
+      "costa": "la costa",
+      "vasos": "el vaso",
+      "confunde": "confundir",
+      "jefa": "el jefe",
+      "así": "así",
+      "seis": "seis",
+      "final": "final",
+      "da": "dar",
+      "aquí": "aquí",
+      "tu": "tu",
+      "sueldo": "el sueldo",
+      "cuenta": "la cuenta",
+      "billetes": "el billete",
+      "tanto": "tanto",
+      "dinero": "el dinero",
+      "piensa": "pensar",
+      "marca": "la marca",
+      "ordenador": "el ordenador",
+      "viaje": "el viaje",
+      "domingo": "el domingo",
+      "padres": "el padre",
+      "padre": "el padre",
+      "caro": "caro",
+      "papá": "el papá",
+      "papel": "el papel",
+      "mesa": "la mesa",
+      "trabajador": "trabajador"
+    }
+  },
+  {
+    "id": "es-perdon-por-la-ventana",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "llamar",
+    "to": "el barrio",
+    "title": "Una nota en la ventana",
+    "titleZh": "窗户上的纸条",
+    "words": {
+      "jugar": "玩；打（球）（+ a）（现在时 u 变 ue；变位时拼写有变化）",
+      "el fútbol": "足球",
+      "romper": "打破，弄坏（过去分词不规则）",
+      "la ventana": "窗户",
+      "la señora": "女士，夫人",
+      "serio": "严肃的，认真的；严重的",
+      "el barrio": "街区",
+      "correr": "跑",
+      "llamar": "打电话（+ a）；叫；（自复）名叫",
+      "entonces": "那么；那时",
+      "la nota": "分数；笔记，便条；音符",
+      "sin": "没有，不",
+      "el número": "数字，号码",
+      "ocho": "八",
+      "pagar": "付钱（变位时拼写有变化）",
+      "pasar": "经过；度过；发生；递",
+      "preocupar": "使担心；（自复）担心（+ por）",
+      "sonar": "响；听起来（现在时 o 变 ue）",
+      "el teléfono": "电话",
+      "sí": "是，是的；自己（用于介词后）",
+      "el hijo": "儿子（阴性 -a）；（复数）子女",
+      "la madre": "母亲",
+      "esconder": "藏",
+      "debajo": "在下面（+ de）",
+      "colgar": "挂；挂断电话（现在时 o 变 ue；变位时拼写有变化）",
+      "el cariño": "亲情，喜爱；亲爱的",
+      "el año": "年；岁",
+      "enfadado": "生气的（+ con）",
+      "pedir": "请求，要；点（菜）（现在时 e 变 i）",
+      "el perdón": "原谅（复数 -es，不带重音符号）；对不起",
+      "te": "你（宾语）；你自己",
+      "invitar": "邀请；请客"
+    },
+    "text": [
+      [
+        {
+          "en": "Jugando al fútbol en la calle, Mateo ha roto una ventana.",
+          "zh": "在街上踢球时，马特奥打破了一扇窗户。"
+        },
+        {
+          "en": "Es la ventana de la señora Gómez, la vecina más seria del barrio.",
+          "zh": "那是戈麦斯太太家的窗户，她是街区里最严肃的邻居。"
+        },
+        {
+          "en": "Sus amigos salen corriendo, pero él se queda.",
+          "zh": "朋友们都跑了，他却留了下来。"
+        }
+      ],
+      [
+        {
+          "en": "Llama al timbre. No contesta nadie.",
+          "zh": "他按了门铃，没人应。"
+        },
+        {
+          "en": "Entonces escribe una nota: \"Perdone. He roto su ventana sin querer.",
+          "zh": "于是他写了一张纸条：“对不起，我不小心打破了您的窗户。"
+        },
+        {
+          "en": "Me llamo Mateo y vivo en el número ocho. Voy a pagarla con mi paga.\"",
+          "zh": "我叫马特奥，住在八号。我会用零花钱赔。”"
+        },
+        {
+          "en": "Pasa toda la tarde preocupado y no se lo dice a sus padres.",
+          "zh": "他担心了一下午，也没告诉父母。"
+        }
+      ],
+      [
+        {
+          "en": "A las ocho suena el teléfono.",
+          "zh": "八点，电话响了。"
+        },
+        {
+          "en": "\"¿Diga? Sí, es mi hijo\", responde su madre. \"¿Que ha hecho qué?\"",
+          "zh": "“喂？对，是我儿子，”妈妈回答，“他做了什么？”"
+        },
+        {
+          "en": "Mateo quiere esconderse debajo de la mesa.",
+          "zh": "马特奥真想躲到桌子底下。"
+        }
+      ],
+      [
+        {
+          "en": "Su madre cuelga y lo mira con cariño.",
+          "zh": "妈妈挂了电话，慈爱地看着他。"
+        },
+        {
+          "en": "\"Era la señora Gómez. Dice que en veinte años le han roto cinco ventanas.\"",
+          "zh": "“是戈麦斯太太。她说二十年里窗户被打破了五次。”"
+        },
+        {
+          "en": "\"¿Y está muy enfadada?\"",
+          "zh": "“她很生气吗？”"
+        },
+        {
+          "en": "\"No. Dice que eres el primero que pide perdón, y te invita a merendar.\"",
+          "zh": "“没有。她说你是第一个道歉的，还请你去吃下午茶点。”"
+        }
+      ]
+    ],
+    "forms": {
+      "jugando": "jugar",
+      "fútbol": "el fútbol",
+      "roto": "romper",
+      "ventana": "la ventana",
+      "señora": "la señora",
+      "seria": "serio",
+      "barrio": "el barrio",
+      "corriendo": "correr",
+      "llama": "llamar",
+      "entonces": "entonces",
+      "nota": "la nota",
+      "sin": "sin",
+      "llamo": "llamar",
+      "número": "el número",
+      "ocho": "ocho",
+      "pagarla": "pagar",
+      "paga": "pagar",
+      "pasa": "pasar",
+      "preocupado": "preocupar",
+      "suena": "sonar",
+      "teléfono": "el teléfono",
+      "sí": "sí",
+      "hijo": "el hijo",
+      "madre": "la madre",
+      "esconderse": "esconder",
+      "debajo": "debajo",
+      "cuelga": "colgar",
+      "cariño": "el cariño",
+      "años": "el año",
+      "ventanas": "la ventana",
+      "enfadada": "enfadado",
+      "pide": "pedir",
+      "perdón": "el perdón",
+      "te": "te",
+      "invita": "invitar"
+    }
+  },
+  {
+    "id": "es-viaje-en-autobus",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "el autobús",
+    "to": "durante",
+    "title": "El asiento número doce",
+    "titleZh": "十二号座位",
+    "words": {
+      "el autobús": "公共汽车（复数 -es，不带重音符号）",
+      "tardar": "花（时间）；耽搁（+ en）",
+      "el asiento": "座位",
+      "doce": "十二",
+      "junto": "一起的；（+ a）在旁边",
+      "el lado": "边，侧；旁边",
+      "mayor": "更大的，年长的；成年人，老人（阳性，阴性同形）",
+      "el sombrero": "帽子（有帽檐的）",
+      "molestar": "打扰；使不舒服",
+      "el pájaro": "鸟",
+      "la educación": "教育；教养",
+      "cómo": "怎么，怎样",
+      "hablar": "说话，谈（+ de）",
+      "cuando": "当……的时候",
+      "durante": "在……期间",
+      "la montaña": "山",
+      "el campo": "田野，乡下；场地；领域",
+      "blanco": "白色的；白色（阳性）",
+      "conocer": "认识；了解（变位时 c 变 zc）",
+      "el nieto": "孙子，外孙（阴性 -a）",
+      "quién": "谁（复数 -es）",
+      "la galleta": "饼干",
+      "compartir": "分享，合用",
+      "el camino": "路，道路",
+      "la estación": "车站；季节",
+      "el bebé": "婴儿",
+      "el brazo": "手臂，胳膊",
+      "la emoción": "激动，感情",
+      "gritar": "喊叫"
+    },
+    "text": [
+      [
+        {
+          "en": "El autobús de Granada a Valencia tarda ocho horas.",
+          "zh": "从格拉纳达到巴伦西亚的大巴要开八个小时。"
+        },
+        {
+          "en": "Julia tiene el asiento número doce, junto a la ventanilla.",
+          "zh": "胡利娅的座位是十二号，靠窗。"
+        },
+        {
+          "en": "A su lado se sienta un señor mayor con un sombrero de paja y una jaula.",
+          "zh": "她旁边坐下一位戴草帽、提着鸟笼的老先生。"
+        }
+      ],
+      [
+        {
+          "en": "\"¿No le molesta el pájaro?\", pregunta él con educación.",
+          "zh": "“这只鸟不会打扰您吧？”他很有礼貌地问。"
+        },
+        {
+          "en": "\"No, para nada. ¿Cómo se llama?\"",
+          "zh": "“一点也不。它叫什么名字？”"
+        },
+        {
+          "en": "\"Se llama Capitán. Habla mucho, pero solo cuando quiere.\"",
+          "zh": "“叫船长。它很能说，不过只在它愿意的时候说。”"
+        },
+        {
+          "en": "Durante el viaje pasan por montañas, campos de olivos y pueblos blancos.",
+          "zh": "一路上，他们经过高山、橄榄园和白色的村庄。"
+        }
+      ],
+      [
+        {
+          "en": "El señor le cuenta que va a conocer a su primera nieta.",
+          "zh": "老先生告诉她，他要去看第一个孙女。"
+        },
+        {
+          "en": "\"Le regalo a Capitán. Así la niña siempre tendrá con quién hablar.\"",
+          "zh": "“我把船长送给她。这样小姑娘就总有人陪她说话了。”"
+        },
+        {
+          "en": "Julia saca unas galletas y las comparte con él.",
+          "zh": "胡利娅拿出饼干和他一起吃。"
+        },
+        {
+          "en": "El pájaro no dice ni una palabra en todo el camino.",
+          "zh": "那只鸟一路上一个字也没说。"
+        }
+      ],
+      [
+        {
+          "en": "Cuando llegan a la estación, una mujer joven los espera con un bebé en brazos.",
+          "zh": "到站时，一个年轻女人抱着婴儿在等他们。"
+        },
+        {
+          "en": "El señor levanta la jaula con emoción.",
+          "zh": "老先生激动地举起鸟笼。"
+        },
+        {
+          "en": "Capitán mira a la niña, abre el pico y grita: \"¡Billetes, por favor!\"",
+          "zh": "船长看着小姑娘，张开嘴叫道：“请出示车票！”"
+        }
+      ]
+    ],
+    "forms": {
+      "autobús": "el autobús",
+      "tarda": "tardar",
+      "asiento": "el asiento",
+      "doce": "doce",
+      "junto": "junto",
+      "lado": "el lado",
+      "mayor": "mayor",
+      "sombrero": "el sombrero",
+      "molesta": "molestar",
+      "pájaro": "el pájaro",
+      "educación": "la educación",
+      "cómo": "cómo",
+      "habla": "hablar",
+      "cuando": "cuando",
+      "durante": "durante",
+      "montañas": "la montaña",
+      "campos": "el campo",
+      "blancos": "blanco",
+      "conocer": "conocer",
+      "nieta": "el nieto",
+      "quién": "quién",
+      "hablar": "hablar",
+      "galletas": "la galleta",
+      "comparte": "compartir",
+      "camino": "el camino",
+      "estación": "la estación",
+      "bebé": "el bebé",
+      "brazos": "el brazo",
+      "emoción": "la emoción",
+      "grita": "gritar"
+    }
+  },
+  {
+    "id": "es-dos-hermanas",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "hermoso",
+    "to": "el chiste",
+    "title": "Dos hermanas y un secreto",
+    "titleZh": "两姐妹和一个秘密",
+    "words": {
+      "diferente": "不同的",
+      "alegre": "快乐的",
+      "tímido": "害羞的",
+      "preferir": "更喜欢，宁愿（现在时 e 变 ie）",
+      "escuchar": "听",
+      "discutir": "争论，争吵；讨论",
+      "vivir": "住，生活；活着",
+      "el cuaderno": "本子，练习本",
+      "la cama": "床",
+      "el poema": "（一首）诗",
+      "hermoso": "美丽的",
+      "sentir": "感到；遗憾，抱歉（现在时 e 变 ie）",
+      "la vergüenza": "羞耻，难为情",
+      "también": "也",
+      "el orgullo": "骄傲，自豪",
+      "nada": "什么也没有；一点也不",
+      "enviar": "寄，发送（现在时 i 变 í）",
+      "el concurso": "比赛，竞赛",
+      "el nombre": "名字",
+      "la tarde": "下午，傍晚；晚，迟",
+      "la carta": "信；菜单；纸牌",
+      "ganar": "赢；挣（钱）",
+      "el premio": "奖，奖品",
+      "pálido": "苍白的",
+      "confesar": "承认，坦白（现在时 e 变 ie）",
+      "perdonar": "原谅",
+      "o": "或者，还是",
+      "abrazar": "拥抱（变位时拼写有变化）",
+      "alguien": "某人，有人",
+      "ti": "你（用于介词后）"
+    },
+    "text": [
+      [
+        {
+          "en": "Las hermanas Vega son muy diferentes.",
+          "zh": "维加家的两姐妹很不一样。"
+        },
+        {
+          "en": "Rocío es alegre y habladora. Teresa es tímida y prefiere escuchar.",
+          "zh": "罗西奥开朗爱说话，特雷莎腼腆，更喜欢听。"
+        },
+        {
+          "en": "A veces discuten, pero no pueden vivir la una sin la otra.",
+          "zh": "她们有时吵架，但谁也离不开谁。"
+        }
+      ],
+      [
+        {
+          "en": "Un día, Rocío encuentra un cuaderno debajo de la cama de su hermana.",
+          "zh": "一天，罗西奥在姐姐的床底下发现一个本子。"
+        },
+        {
+          "en": "Son poemas. Son tristes, sinceros y muy hermosos.",
+          "zh": "里面是诗，忧伤、真诚，非常美。"
+        },
+        {
+          "en": "Rocío siente vergüenza por haberlos leído, pero también siente orgullo.",
+          "zh": "罗西奥为偷看感到羞愧，但也感到自豪。"
+        },
+        {
+          "en": "\"Si le pregunto, se va a enfadar\", piensa.",
+          "zh": "“我要是问她，她会生气的。”她想。"
+        }
+      ],
+      [
+        {
+          "en": "Sin decir nada, envía un poema a un concurso con el nombre de Teresa.",
+          "zh": "她什么也没说，用特雷莎的名字把一首诗寄去参加比赛。"
+        },
+        {
+          "en": "Dos meses más tarde llega una carta: Teresa ha ganado el primer premio.",
+          "zh": "两个月后来了一封信：特雷莎得了一等奖。"
+        },
+        {
+          "en": "Teresa se queda pálida. \"¿Quién ha hecho esto?\"",
+          "zh": "特雷莎脸色发白：“这是谁干的？”"
+        },
+        {
+          "en": "\"He sido yo\", confiesa Rocío. \"Perdóname.\"",
+          "zh": "“是我，”罗西奥承认，“原谅我吧。”"
+        }
+      ],
+      [
+        {
+          "en": "Teresa no sabe si llorar o reír.",
+          "zh": "特雷莎不知道该哭还是该笑。"
+        },
+        {
+          "en": "Al final, la abraza muy fuerte. \"Eres insoportable.\"",
+          "zh": "最后，她紧紧地抱住妹妹：“你真让人受不了。”"
+        },
+        {
+          "en": "\"Lo sé. Pero alguien tiene que hablar por ti.\"",
+          "zh": "“我知道。可总得有人替你说话呀。”"
+        }
+      ]
+    ],
+    "forms": {
+      "diferentes": "diferente",
+      "alegre": "alegre",
+      "tímida": "tímido",
+      "prefiere": "preferir",
+      "escuchar": "escuchar",
+      "discuten": "discutir",
+      "vivir": "vivir",
+      "cuaderno": "el cuaderno",
+      "cama": "la cama",
+      "poemas": "el poema",
+      "hermosos": "hermoso",
+      "siente": "sentir",
+      "vergüenza": "la vergüenza",
+      "también": "también",
+      "orgullo": "el orgullo",
+      "nada": "nada",
+      "envía": "enviar",
+      "poema": "el poema",
+      "concurso": "el concurso",
+      "nombre": "el nombre",
+      "tarde": "la tarde",
+      "carta": "la carta",
+      "ganado": "ganar",
+      "premio": "el premio",
+      "pálida": "pálido",
+      "confiesa": "confesar",
+      "perdóname": "perdonar",
+      "o": "o",
+      "abraza": "abrazar",
+      "alguien": "alguien",
+      "ti": "ti"
+    }
+  },
+  {
+    "id": "es-huerto-del-instituto",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "el terreno",
+    "to": "el lugar",
+    "title": "El huerto del instituto",
+    "titleZh": "学校的菜园",
+    "words": {
+      "detrás": "在后面（+ de）",
+      "nuestro": "我们的；我们的（东西）",
+      "el terreno": "土地，地皮",
+      "abandonar": "离开；抛弃，放弃",
+      "la ciencia": "科学",
+      "el proyecto": "计划，项目",
+      "convertirse": "变成（+ en）（现在时 e 变 ie）",
+      "el lugar": "地方",
+      "la semana": "星期，周",
+      "recoger": "收拾；捡起；接（人）（变位时拼写有变化）",
+      "plástico": "塑料的；造型的；塑料（阳性）",
+      "el cristal": "玻璃",
+      "la tierra": "土地；（大写）地球；家乡",
+      "el tomate": "西红柿",
+      "crecer": "长大，增长（变位时 c 变 zc）",
+      "perder": "丢失；输；错过（现在时 e 变 ie）",
+      "la paciencia": "耐心",
+      "aparecer": "出现（变位时 c 变 zc）",
+      "la hoja": "叶子；（一张）纸",
+      "verde": "绿色的；没熟的；绿色（阳性）",
+      "la flor": "花",
+      "la mariposa": "蝴蝶",
+      "el conejo": "兔子（阴性 -a）",
+      "la naturaleza": "大自然；本性",
+      "aprobar": "考试通过；批准（现在时 o 变 ue）",
+      "junio": "六月（阳性）",
+      "la ensalada": "沙拉",
+      "nunca": "从不"
+    },
+    "text": [
+      [
+        {
+          "en": "Detrás de nuestro instituto había un terreno abandonado, lleno de basura.",
+          "zh": "我们学校后面有一块荒地，堆满了垃圾。"
+        },
+        {
+          "en": "Un día, la profesora de ciencias nos propuso un proyecto.",
+          "zh": "一天，科学老师给我们提了一个项目。"
+        },
+        {
+          "en": "\"Vamos a convertir este lugar en un huerto.\"",
+          "zh": "“我们把这个地方变成菜园。”"
+        }
+      ],
+      [
+        {
+          "en": "Durante dos semanas recogimos plásticos, latas y cristales.",
+          "zh": "两个星期里，我们捡走塑料、罐头盒和玻璃。"
+        },
+        {
+          "en": "Luego preparamos la tierra y sembramos tomates, lechugas y zanahorias.",
+          "zh": "然后我们整好地，种上西红柿、生菜和胡萝卜。"
+        },
+        {
+          "en": "Cada grupo regaba las plantas un día de la semana.",
+          "zh": "每个小组每周浇一天水。"
+        },
+        {
+          "en": "Al principio no crecía nada, y algunos perdieron la paciencia.",
+          "zh": "一开始什么也没长出来，有些人失去了耐心。"
+        }
+      ],
+      [
+        {
+          "en": "Una mañana de abril aparecieron las primeras hojas verdes.",
+          "zh": "四月的一个早上，第一批绿叶冒了出来。"
+        },
+        {
+          "en": "Después llegaron las flores, las abejas y las mariposas.",
+          "zh": "后来有了花、蜜蜂和蝴蝶。"
+        },
+        {
+          "en": "Pero también llegaron los conejos, y una noche se comieron todas las lechugas.",
+          "zh": "可是兔子也来了，一个晚上就把生菜全吃光了。"
+        }
+      ],
+      [
+        {
+          "en": "\"Es la naturaleza\", dijo la profesora. \"Ella también quiere aprobar.\"",
+          "zh": "“这就是大自然，”老师说，“它也想及格呢。”"
+        },
+        {
+          "en": "En junio hicimos una gran ensalada para todo el instituto.",
+          "zh": "六月，我们给全校做了一大份沙拉。"
+        },
+        {
+          "en": "Era de tomate y zanahoria, sin lechuga, pero nunca he comido nada mejor.",
+          "zh": "里面只有西红柿和胡萝卜，没有生菜，但我从来没吃过比这更好吃的。"
+        }
+      ]
+    ],
+    "forms": {
+      "detrás": "detrás",
+      "nuestro": "nuestro",
+      "terreno": "el terreno",
+      "abandonado": "abandonar",
+      "ciencias": "la ciencia",
+      "proyecto": "el proyecto",
+      "convertir": "convertirse",
+      "lugar": "el lugar",
+      "semanas": "la semana",
+      "recogimos": "recoger",
+      "plásticos": "plástico",
+      "cristales": "el cristal",
+      "tierra": "la tierra",
+      "tomates": "el tomate",
+      "semana": "la semana",
+      "crecía": "crecer",
+      "perdieron": "perder",
+      "paciencia": "la paciencia",
+      "aparecieron": "aparecer",
+      "hojas": "la hoja",
+      "verdes": "verde",
+      "flores": "la flor",
+      "mariposas": "la mariposa",
+      "conejos": "el conejo",
+      "naturaleza": "la naturaleza",
+      "aprobar": "aprobar",
+      "junio": "junio",
+      "ensalada": "la ensalada",
+      "tomate": "el tomate",
+      "nunca": "nunca"
+    }
+  },
+  {
+    "id": "es-error-del-banco",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "comprar",
+    "to": "la esquina",
+    "title": "El error del banco",
+    "titleZh": "银行的错误",
+    "words": {
+      "casi": "几乎，差不多",
+      "caerse": "摔倒，掉下（不规则）",
+      "el millón": "百万（复数 -es，不带重音符号）",
+      "ayer": "昨天",
+      "imposible": "不可能的",
+      "la página": "页",
+      "volver": "回来，返回；（+ a + 动词）再次（过去分词不规则，现在时 o 变 ue）",
+      "seguir": "继续；跟随（现在时 e 变 i；变位时拼写有变化）",
+      "allí": "那里",
+      "soñar": "做梦，梦见（+ con）（现在时 o 变 ue）",
+      "comprar": "买",
+      "deportivo": "体育的，运动的",
+      "el barco": "船",
+      "ese": "那个（阴性词尾 -a；阳性复数词尾 -os）；那个",
+      "el banco": "银行；长椅",
+      "la esquina": "拐角，街角",
+      "devolver": "归还；退货（现在时 o 变 ue；过去分词不规则）",
+      "el empleado": "雇员，职员（阴性 -a）",
+      "la cabeza": "头",
+      "revisar": "检查，复查",
+      "el dato": "数据，资料",
+      "descubrir": "发现（过去分词不规则）",
+      "el error": "错误",
+      "el sistema": "系统，体系",
+      "el hombre": "男人；人，人类",
+      "ofrecer": "提供，主动给（现在时 c 变 zc）",
+      "el regalo": "礼物",
+      "entregar": "交，递交（变位时拼写有变化）",
+      "el bolígrafo": "圆珠笔",
+      "azul": "蓝色的；蓝色（阳性）"
+    },
+    "text": [
+      [
+        {
+          "en": "Una mañana, Andrés mira su cuenta en el ordenador y casi se cae de la silla.",
+          "zh": "一天早上，安德烈斯在电脑上看账户，差点从椅子上摔下来。"
+        },
+        {
+          "en": "Tiene un millón de euros más que ayer.",
+          "zh": "账户里比昨天多了一百万欧元。"
+        },
+        {
+          "en": "\"Esto es imposible\", dice. Cierra la página y la vuelve a abrir. El dinero sigue allí.",
+          "zh": "“这不可能。”他说。他关掉页面又打开，钱还在那儿。"
+        }
+      ],
+      [
+        {
+          "en": "Durante una hora sueña con lo que podría comprar.",
+          "zh": "整整一个小时，他想象着能买些什么。"
+        },
+        {
+          "en": "Una casa con piscina, un coche deportivo, un barco...",
+          "zh": "带游泳池的房子、跑车、游艇……"
+        },
+        {
+          "en": "Después piensa en la persona que ha perdido ese dinero.",
+          "zh": "然后他想到了丢了这笔钱的那个人。"
+        },
+        {
+          "en": "Se pone la chaqueta y va al banco de la esquina.",
+          "zh": "他穿上外套，去了街角的银行。"
+        }
+      ],
+      [
+        {
+          "en": "\"Buenos días. Quiero devolver un millón de euros.\"",
+          "zh": "“早上好。我想退回一百万欧元。”"
+        },
+        {
+          "en": "El empleado levanta la cabeza. \"¿Perdón?\"",
+          "zh": "职员抬起头：“您说什么？”"
+        },
+        {
+          "en": "Llaman al director, revisan los datos y descubren un error del sistema.",
+          "zh": "他们叫来经理，核对数据，发现是系统出了错。"
+        },
+        {
+          "en": "\"Es usted un hombre honrado\", dice el director, y le da la mano.",
+          "zh": "“您是个诚实的人。”经理说着，和他握了握手。"
+        }
+      ],
+      [
+        {
+          "en": "\"En nombre del banco, queremos ofrecerle un regalo.\"",
+          "zh": "“我们代表银行，想送您一份礼物。”"
+        },
+        {
+          "en": "Andrés sonríe y espera.",
+          "zh": "安德烈斯微笑着等待。"
+        },
+        {
+          "en": "El director abre un cajón y le entrega un bolígrafo azul.",
+          "zh": "经理打开抽屉，递给他一支蓝色圆珠笔。"
+        }
+      ]
+    ],
+    "forms": {
+      "casi": "casi",
+      "cae": "caerse",
+      "millón": "el millón",
+      "ayer": "ayer",
+      "imposible": "imposible",
+      "página": "la página",
+      "vuelve": "volver",
+      "sigue": "seguir",
+      "allí": "allí",
+      "sueña": "soñar",
+      "comprar": "comprar",
+      "deportivo": "deportivo",
+      "barco": "el barco",
+      "ese": "ese",
+      "banco": "el banco",
+      "esquina": "la esquina",
+      "devolver": "devolver",
+      "empleado": "el empleado",
+      "cabeza": "la cabeza",
+      "revisan": "revisar",
+      "datos": "el dato",
+      "descubren": "descubrir",
+      "error": "el error",
+      "sistema": "el sistema",
+      "hombre": "el hombre",
+      "ofrecerle": "ofrecer",
+      "regalo": "el regalo",
+      "entrega": "entregar",
+      "bolígrafo": "el bolígrafo",
+      "azul": "azul"
+    }
+  },
+  {
+    "id": "es-debate-en-clase",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "la clase",
+    "to": "el mapa",
+    "title": "El debate",
+    "titleZh": "课堂辩论",
+    "words": {
+      "deber": "应该，必须；欠；（复数）作业（阳性）",
+      "la clase": "课；班级；教室；种类",
+      "el tema": "主题，话题",
+      "el debate": "辩论，讨论",
+      "dividir": "分开；除",
+      "la mano": "手",
+      "defender": "保护，捍卫（现在时 e 变 ie）",
+      "protestar": "抗议；抱怨",
+      "aprender": "学习，学会（+ a）",
+      "comprender": "理解，懂",
+      "la opinión": "意见，看法",
+      "buscar": "寻找（变位时拼写有变化）",
+      "el artículo": "文章；商品；冠词",
+      "la encuesta": "民意调查，问卷",
+      "leer": "读，看（书）（变位时 i 变 y）",
+      "el cerebro": "大脑",
+      "necesitar": "需要",
+      "varios": "好几个的（阴性词尾 -as）；各种各样的",
+      "concentrarse": "集中注意力（+ en）",
+      "el argumento": "论据，理由；情节",
+      "claro": "清楚的；浅色的；当然",
+      "tratar": "对待；试图（+ de）；涉及（+ de）",
+      "la tecnología": "科技",
+      "sino": "而是",
+      "saber": "知道；会；有……味道（+ a）（不规则）",
+      "usar": "使用",
+      "la razón": "道理；理由，原因（复数 -es，不带重音符号）",
+      "el mapa": "地图",
+      "la seguridad": "安全；把握",
+      "el voto": "选票，投票",
+      "cambiar": "改变；换（+ de）"
+    },
+    "text": [
+      [
+        {
+          "en": "\"¿Deberían estar prohibidos los móviles en clase?\" Ese era el tema del debate.",
+          "zh": "“课堂上应该禁止手机吗？”这就是辩论的题目。"
+        },
+        {
+          "en": "El profesor dividió la clase en dos equipos.",
+          "zh": "老师把全班分成两队。"
+        },
+        {
+          "en": "A Nuria, que siempre lleva el móvil en la mano, le tocó defender la prohibición.",
+          "zh": "总是手机不离手的努丽娅，却被分到支持禁止的一方。"
+        }
+      ],
+      [
+        {
+          "en": "\"Es injusto\", protestó. \"Yo pienso exactamente lo contrario.\"",
+          "zh": "“这不公平，”她抗议道，“我的想法正好相反。”"
+        },
+        {
+          "en": "\"Mejor\", respondió el profesor. \"Así aprenderás a comprender otras opiniones.\"",
+          "zh": "“那更好，”老师回答，“这样你就能学会理解别人的观点。”"
+        },
+        {
+          "en": "Durante una semana, Nuria buscó datos, artículos y encuestas.",
+          "zh": "整整一星期，努丽娅查找数据、文章和调查。"
+        },
+        {
+          "en": "Leyó que, después de mirar el móvil, el cerebro necesita varios minutos para concentrarse de nuevo.",
+          "zh": "她读到，看过手机以后，大脑需要好几分钟才能重新集中注意力。"
+        }
+      ],
+      [
+        {
+          "en": "El viernes habló con calma y con argumentos claros.",
+          "zh": "星期五，她讲得很从容，论据清楚。"
+        },
+        {
+          "en": "\"No se trata de tener miedo a la tecnología, sino de saber cuándo usarla.\"",
+          "zh": "“问题不是害怕科技，而是要知道什么时候用。”"
+        },
+        {
+          "en": "El otro equipo también tenía buenas razones: los diccionarios, los mapas, la seguridad.",
+          "zh": "另一队也有很好的理由：词典、地图、安全。"
+        }
+      ],
+      [
+        {
+          "en": "Al final votó todo el grupo. Ganó Nuria por un solo voto.",
+          "zh": "最后全班投票，努丽娅只以一票获胜。"
+        },
+        {
+          "en": "\"¿Has cambiado de opinión?\", le preguntó una compañera al salir.",
+          "zh": "“你改变看法了吗？”出来时一个同学问她。"
+        },
+        {
+          "en": "\"Creo que sí\", contestó. Y buscó el móvil en la mochila para contárselo a todos.",
+          "zh": "“我想是的。”她回答，然后从书包里掏出手机，要把这事告诉所有人。"
+        }
+      ]
+    ],
+    "forms": {
+      "deberían": "deber",
+      "clase": "la clase",
+      "tema": "el tema",
+      "debate": "el debate",
+      "dividió": "dividir",
+      "mano": "la mano",
+      "defender": "defender",
+      "protestó": "protestar",
+      "aprenderás": "aprender",
+      "comprender": "comprender",
+      "opiniones": "la opinión",
+      "buscó": "buscar",
+      "artículos": "el artículo",
+      "encuestas": "la encuesta",
+      "leyó": "leer",
+      "cerebro": "el cerebro",
+      "necesita": "necesitar",
+      "varios": "varios",
+      "concentrarse": "concentrarse",
+      "argumentos": "el argumento",
+      "claros": "claro",
+      "trata": "tratar",
+      "tecnología": "la tecnología",
+      "sino": "sino",
+      "saber": "saber",
+      "usarla": "usar",
+      "razones": "la razón",
+      "mapas": "el mapa",
+      "seguridad": "la seguridad",
+      "voto": "el voto",
+      "cambiado": "cambiar",
+      "opinión": "la opinión"
+    }
+  },
+  {
+    "id": "es-medico-de-la-isla",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "la medicina",
+    "to": "quince",
+    "title": "La médica de la isla",
+    "titleZh": "岛上的医生",
+    "words": {
+      "acabar": "结束，做完；（+ de）刚刚",
+      "la carrera": "大学专业，学业；赛跑；职业生涯",
+      "la medicina": "医学；药",
+      "el puesto": "职位；摊位；名次",
+      "la isla": "岛",
+      "la persona": "人",
+      "el hospital": "医院",
+      "el principio": "开始，开头；原则",
+      "el habitante": "居民（阳性，阴性同形）",
+      "confiar": "信任（+ en）（现在时 i 变 í）",
+      "joven": "年轻的；年轻人（复数词尾 -óvenes）",
+      "doña": "女士（用在名字前）（阴性，不加冠词）",
+      "el anciano": "老人（阴性 -a）",
+      "contrario": "相反的；对方的",
+      "enfermo": "生病的；病人",
+      "la fiebre": "发烧",
+      "alto": "高的；（声音）大的",
+      "respirar": "呼吸",
+      "la dificultad": "困难",
+      "demasiado": "太，过于；太多的",
+      "dormir": "睡觉（现在时 o 变 ue）",
+      "el niño": "孩子，男孩（阴性 -a）",
+      "el helado": "冰激凌；冰冷的",
+      "el chocolate": "巧克力；热巧克力",
+      "desde": "从，自从",
+      "paciente": "有耐心的；病人（阳性，阴性同形）",
+      "la espalda": "背",
+      "servir": "有用（+ para）；端上，倒（现在时 e 变 i）",
+      "quince": "十五"
+    },
+    "text": [
+      [
+        {
+          "en": "Carmen acababa de terminar la carrera de Medicina cuando le ofrecieron un puesto en una isla.",
+          "zh": "卡门刚读完医学院，就有人请她去一座小岛工作。"
+        },
+        {
+          "en": "Allí vivían trescientas personas y no había hospital.",
+          "zh": "那里住着三百人，没有医院。"
+        },
+        {
+          "en": "\"Será solo un año\", dijo a su familia.",
+          "zh": "“就一年。”她对家人说。"
+        }
+      ],
+      [
+        {
+          "en": "Al principio, los habitantes no confiaban en ella porque era muy joven.",
+          "zh": "起初，居民们不信任她，因为她太年轻了。"
+        },
+        {
+          "en": "Preferían las hierbas de doña Pilar, una anciana de noventa años.",
+          "zh": "他们更喜欢九十岁的皮拉尔老太太的草药。"
+        },
+        {
+          "en": "Carmen no se ofendió. Al contrario, fue a visitarla para aprender.",
+          "zh": "卡门没有生气，反而去拜访她，向她学习。"
+        }
+      ],
+      [
+        {
+          "en": "Una noche de invierno, el hijo de un pescador se puso muy enfermo.",
+          "zh": "一个冬夜，一个渔夫的儿子病得很重。"
+        },
+        {
+          "en": "Tenía fiebre alta y respiraba con dificultad. El mar estaba demasiado agitado para llevarlo a la ciudad.",
+          "zh": "他发高烧，呼吸困难。海浪太大，没法把他送进城。"
+        },
+        {
+          "en": "Carmen pasó tres noches sin dormir junto a su cama.",
+          "zh": "卡门三个晚上没合眼，守在床边。"
+        },
+        {
+          "en": "Al cuarto día, el niño pidió un helado de chocolate.",
+          "zh": "第四天，孩子要吃巧克力冰淇淋。"
+        }
+      ],
+      [
+        {
+          "en": "Desde entonces, la consulta siempre estuvo llena.",
+          "zh": "从那以后，诊所里总是坐满了人。"
+        },
+        {
+          "en": "La primera paciente de aquella semana fue doña Pilar.",
+          "zh": "那个星期的第一个病人就是皮拉尔老太太。"
+        },
+        {
+          "en": "\"Me duele la espalda\", dijo. \"Y mis hierbas, entre nosotras, no sirven para nada.\"",
+          "zh": "“我背疼，”她说，“我那些草药，咱们私下说，一点用也没有。”"
+        }
+      ],
+      [
+        {
+          "en": "Han pasado quince años. Carmen todavía sigue en la isla.",
+          "zh": "十五年过去了，卡门还在岛上。"
+        }
+      ]
+    ],
+    "forms": {
+      "acababa": "acabar",
+      "carrera": "la carrera",
+      "medicina": "la medicina",
+      "puesto": "el puesto",
+      "isla": "la isla",
+      "personas": "la persona",
+      "hospital": "el hospital",
+      "principio": "el principio",
+      "habitantes": "el habitante",
+      "confiaban": "confiar",
+      "joven": "joven",
+      "doña": "doña",
+      "anciana": "el anciano",
+      "contrario": "contrario",
+      "enfermo": "enfermo",
+      "fiebre": "la fiebre",
+      "alta": "alto",
+      "respiraba": "respirar",
+      "dificultad": "la dificultad",
+      "demasiado": "demasiado",
+      "dormir": "dormir",
+      "niño": "el niño",
+      "helado": "el helado",
+      "chocolate": "el chocolate",
+      "desde": "desde",
+      "paciente": "paciente",
+      "espalda": "la espalda",
+      "sirven": "servir",
+      "quince": "quince"
+    }
+  },
+  {
+    "id": "es-camino-de-santiago",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "el kilómetro",
+    "to": "quinto",
+    "title": "Cien kilómetros a pie",
+    "titleZh": "步行一百公里",
+    "words": {
+      "el empleo": "工作，职位；使用",
+      "la mochila": "背包，书包",
+      "enorme": "巨大的",
+      "el par": "双，对；几个",
+      "el zapato": "鞋",
+      "caminar": "走路",
+      "veinte": "二十",
+      "el kilómetro": "公里",
+      "terminar": "结束，完成",
+      "el pie": "脚（复数 -s）",
+      "alemán": "德国的（阴性 -a，不带重音符号）；德语（阳性）",
+      "setenta": "七十",
+      "ahí": "那里",
+      "la cosa": "东西；事情",
+      "responder": "回答（+ a）",
+      "el peso": "重量，体重；比索",
+      "dejar": "留下；让；借给；停止（+ de）",
+      "atravesar": "穿过（现在时 e 变 ie）",
+      "el bosque": "树林，森林",
+      "el puente": "桥；连休",
+      "donde": "……的地方",
+      "el tiempo": "时间；天气",
+      "detener": "拦住，使停下；逮捕（不规则）",
+      "el silencio": "安静，沉默",
+      "suficiente": "足够的",
+      "quinto": "第五的；五分之一（阳性）",
+      "ver": "看见；看（不规则）",
+      "la torre": "塔",
+      "esperar": "等待；希望",
+      "la alegría": "快乐"
+    },
+    "text": [
+      [
+        {
+          "en": "Después de perder su empleo, Jorge decidió hacer el Camino de Santiago.",
+          "zh": "丢了工作以后，豪尔赫决定去走圣地亚哥朝圣之路。"
+        },
+        {
+          "en": "Llevaba una mochila enorme, con tres libros, un ordenador y dos pares de zapatos.",
+          "zh": "他背着一个巨大的背包，里面有三本书、一台电脑和两双鞋。"
+        },
+        {
+          "en": "El primer día caminó veinte kilómetros y terminó con los pies destrozados.",
+          "zh": "第一天他走了二十公里，脚都磨坏了。"
+        }
+      ],
+      [
+        {
+          "en": "En el albergue conoció a Ingrid, una alemana de setenta años que hacía el camino por cuarta vez.",
+          "zh": "在旅舍，他认识了英格丽德，一位七十岁的德国女士，她是第四次走这条路。"
+        },
+        {
+          "en": "\"¿Qué llevas ahí dentro? ¿Piedras?\", le preguntó al levantar la mochila.",
+          "zh": "“你里面装的什么？石头吗？”她提了提背包，问道。"
+        },
+        {
+          "en": "\"Llevo cosas por si acaso\", respondió él.",
+          "zh": "“都是以防万一的东西。”他回答。"
+        },
+        {
+          "en": "\"El que camina con miedo carga con mucho peso\", dijo ella.",
+          "zh": "“心里害怕的人，背的东西就重。”她说。"
+        }
+      ],
+      [
+        {
+          "en": "Al día siguiente, Jorge dejó los libros en el albergue y envió el ordenador a casa.",
+          "zh": "第二天，豪尔赫把书留在旅舍，把电脑寄回了家。"
+        },
+        {
+          "en": "Atravesaron bosques, puentes romanos y aldeas donde el tiempo parecía haberse detenido.",
+          "zh": "他们穿过森林、罗马古桥和时间仿佛停住的小村庄。"
+        },
+        {
+          "en": "Hablaban poco. A veces, el silencio era suficiente.",
+          "zh": "他们话不多。有时候，沉默就够了。"
+        }
+      ],
+      [
+        {
+          "en": "El quinto día vieron por fin las torres de la catedral.",
+          "zh": "第五天，他们终于看到了大教堂的塔楼。"
+        },
+        {
+          "en": "Jorge esperaba sentir una gran alegría, pero sintió algo más tranquilo.",
+          "zh": "豪尔赫以为会欣喜若狂，感到的却是一种更平静的东西。"
+        },
+        {
+          "en": "\"¿Y ahora qué vas a hacer?\", preguntó Ingrid.",
+          "zh": "“现在你打算做什么？”英格丽德问。"
+        },
+        {
+          "en": "\"No lo sé\", dijo él. \"Pero lo haré con una mochila pequeña.\"",
+          "zh": "“不知道，”他说，“不过我会背个小背包去做。”"
+        }
+      ]
+    ],
+    "forms": {
+      "empleo": "el empleo",
+      "mochila": "la mochila",
+      "enorme": "enorme",
+      "pares": "el par",
+      "zapatos": "el zapato",
+      "caminó": "caminar",
+      "veinte": "veinte",
+      "kilómetros": "el kilómetro",
+      "terminó": "terminar",
+      "pies": "el pie",
+      "alemana": "alemán",
+      "setenta": "setenta",
+      "ahí": "ahí",
+      "cosas": "la cosa",
+      "respondió": "responder",
+      "camina": "caminar",
+      "peso": "el peso",
+      "dejó": "dejar",
+      "atravesaron": "atravesar",
+      "bosques": "el bosque",
+      "puentes": "el puente",
+      "donde": "donde",
+      "tiempo": "el tiempo",
+      "detenido": "detener",
+      "silencio": "el silencio",
+      "suficiente": "suficiente",
+      "quinto": "quinto",
+      "vieron": "ver",
+      "torres": "la torre",
+      "esperaba": "esperar",
+      "alegría": "la alegría"
+    }
+  },
+  {
+    "id": "es-tienda-de-discos",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "el disco",
+    "to": "la calle",
+    "title": "La última tienda de discos",
+    "titleZh": "最后一家唱片店",
+    "words": {
+      "la calle": "街，街道",
+      "el disco": "唱片；磁盘",
+      "el dueño": "主人，老板（阴性 -a）",
+      "recomendar": "推荐，建议（现在时 e 变 ie）",
+      "la música": "音乐",
+      "según": "根据，按照",
+      "el cliente": "顾客，客户（阳性，阴性同形）",
+      "tú": "你（主语）",
+      "hoy": "今天",
+      "convenir": "适合，对……有好处（不规则）",
+      "el cartel": "海报；牌子",
+      "el cierre": "关闭；关门",
+      "la noticia": "消息；新闻",
+      "extender": "铺开；扩展（现在时 e 变 ie）",
+      "último": "最后的；最新的",
+      "delante": "在前面（+ de）",
+      "doscientos": "二百（阴性词尾 -as）",
+      "cada": "每个，每（没有变化）",
+      "traer": "带来，拿来（不规则）",
+      "enamorarse": "爱上（+ de）",
+      "la oposición": "反对；反对党；（复数）公务员考试",
+      "añadir": "添加；补充说",
+      "la pista": "跑道，场地；线索",
+      "contemplar": "凝视，观赏；考虑到",
+      "la escena": "场景，一幕",
+      "húmedo": "潮湿的",
+      "mí": "我（用于介词后）",
+      "el lunes": "星期一（复数同形）"
+    },
+    "text": [
+      [
+        {
+          "en": "En la calle del Pez había una tienda de discos que nunca cambiaba.",
+          "zh": "在鱼街上，有一家从来没变过的唱片店。"
+        },
+        {
+          "en": "Su dueño, don Emilio, recomendaba música según la cara de sus clientes.",
+          "zh": "老板埃米利奥先生会看着顾客的脸色推荐音乐。"
+        },
+        {
+          "en": "\"Tú necesitas un bolero\", decía. O bien: \"Hoy te conviene un poco de jazz\".",
+          "zh": "“你需要一首博莱罗。”他会说。或者：“今天你适合听点爵士。”"
+        }
+      ],
+      [
+        {
+          "en": "Con los años, la gente dejó de comprar discos.",
+          "zh": "随着时间过去，人们不再买唱片了。"
+        },
+        {
+          "en": "Un día apareció un cartel en la puerta: \"Cierre por jubilación\".",
+          "zh": "一天，门上出现了一张告示：“店主退休，本店关门”。"
+        },
+        {
+          "en": "La noticia se extendió por todo el barrio.",
+          "zh": "消息传遍了整个街区。"
+        }
+      ],
+      [
+        {
+          "en": "El último sábado, don Emilio abrió la puerta a las diez, como siempre.",
+          "zh": "最后一个星期六，埃米利奥先生像往常一样十点开门。"
+        },
+        {
+          "en": "Delante de la tienda esperaban más de doscientas personas.",
+          "zh": "店门前有两百多人在等着。"
+        },
+        {
+          "en": "Cada una traía un disco que había comprado allí.",
+          "zh": "每个人都带着一张在这里买过的唱片。"
+        },
+        {
+          "en": "\"Con esta canción me enamoré\", dijo una mujer.",
+          "zh": "“听着这首歌，我坠入了爱河。”一位女士说。"
+        },
+        {
+          "en": "\"Con esta aprobé las oposiciones\", añadió un señor con corbata.",
+          "zh": "“听着这首，我考上了公务员。”一位打领带的先生补充说。"
+        }
+      ],
+      [
+        {
+          "en": "Alguien encendió un viejo tocadiscos, y la calle se convirtió en una pista de baile.",
+          "zh": "有人打开一台老唱机，整条街变成了舞池。"
+        },
+        {
+          "en": "Don Emilio contemplaba la escena con los ojos húmedos.",
+          "zh": "埃米利奥先生含着泪看着这一切。"
+        },
+        {
+          "en": "Una niña le tiró de la manga. \"¿Y para mí qué me recomienda?\"",
+          "zh": "一个小女孩拉了拉他的袖子：“那您给我推荐什么？”"
+        },
+        {
+          "en": "El lunes, la tienda volvió a abrir.",
+          "zh": "星期一，店又开门了。"
+        }
+      ]
+    ],
+    "forms": {
+      "calle": "la calle",
+      "discos": "el disco",
+      "dueño": "el dueño",
+      "recomendaba": "recomendar",
+      "música": "la música",
+      "según": "según",
+      "clientes": "el cliente",
+      "tú": "tú",
+      "hoy": "hoy",
+      "conviene": "convenir",
+      "cartel": "el cartel",
+      "cierre": "el cierre",
+      "noticia": "la noticia",
+      "extendió": "extender",
+      "último": "último",
+      "delante": "delante",
+      "doscientas": "doscientos",
+      "cada": "cada",
+      "traía": "traer",
+      "disco": "el disco",
+      "enamoré": "enamorarse",
+      "oposiciones": "la oposición",
+      "añadió": "añadir",
+      "pista": "la pista",
+      "contemplaba": "contemplar",
+      "escena": "la escena",
+      "húmedos": "húmedo",
+      "mí": "mí",
+      "recomienda": "recomendar",
+      "lunes": "el lunes"
+    }
+  },
+  {
+    "id": "es-elecciones-del-pueblo",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "la elección",
+    "to": "local",
+    "title": "Las elecciones del pueblo",
+    "titleZh": "小镇选举",
+    "words": {
+      "ciento": "一百（后面直接跟名词时去掉 -to）",
+      "la elección": "选择；（复数）选举",
+      "el asunto": "事情，事务",
+      "el alcalde": "市长，镇长（阴性 -sa）",
+      "actual": "现在的，目前的",
+      "prometer": "答应，许诺",
+      "nuevo": "新的",
+      "municipal": "市的，市立的",
+      "el gobierno": "政府",
+      "el detalle": "细节；小心意",
+      "repartir": "分发，分配",
+      "el pan": "面包（复数 -es）",
+      "el vecino": "邻居（阴性 -a）；邻近的",
+      "la escuela": "学校，小学",
+      "la falta": "缺少；错误；犯规",
+      "faltar": "缺少；缺席；还差",
+      "contar": "讲述；数（现在时 o 变 ue）",
+      "cuarenta": "四十",
+      "mío": "我的（用于名词后）；我的（东西）",
+      "absoluto": "绝对的，完全的",
+      "mientras": "当……时候，一边；同时",
+      "introducir": "放入，插入；引进（现在时 c 变 zc；过去时不规则）",
+      "elegir": "选择；选举（现在时 e 变 i；变位时拼写有变化）",
+      "el periodista": "记者（阳性，阴性同形）",
+      "local": "当地的；店面，场所（阳性）",
+      "el ruido": "噪音，响声",
+      "la siesta": "午睡"
+    },
+    "text": [
+      [
+        {
+          "en": "En Villaseca solo viven ciento veinte personas, y las elecciones son un asunto muy serio.",
+          "zh": "比利亚塞卡只住着一百二十个人，选举可是件大事。"
+        },
+        {
+          "en": "Este año se presentan dos candidatos: Ramiro, el alcalde actual, y Leonor, la panadera.",
+          "zh": "今年有两位候选人：现任镇长拉米罗和面包师莱昂诺尔。"
+        },
+        {
+          "en": "El alcalde promete una carretera nueva, una piscina municipal y hasta un aeropuerto.",
+          "zh": "镇长许诺修新公路、建市立游泳池，甚至还要建机场。"
+        }
+      ],
+      [
+        {
+          "en": "\"¿Y de dónde saldrá el dinero?\", pregunta un anciano.",
+          "zh": "“钱从哪儿来？”一位老人问。"
+        },
+        {
+          "en": "\"Del gobierno\", contesta Ramiro sin dar más detalles.",
+          "zh": "“政府给。”拉米罗回答，没有多说细节。"
+        },
+        {
+          "en": "Leonor, en cambio, reparte pan y escucha las quejas de los vecinos.",
+          "zh": "莱昂诺尔却一边分面包，一边听大家的抱怨。"
+        },
+        {
+          "en": "\"El autobús solo pasa una vez por semana\", dice uno.",
+          "zh": "“公交车一星期才来一趟。”一个人说。"
+        },
+        {
+          "en": "\"La escuela está a punto de cerrar por falta de alumnos\", dice otra.",
+          "zh": "“学校因为学生不够快要关门了。”另一个人说。"
+        }
+      ],
+      [
+        {
+          "en": "El día de la votación, todo el mundo se pone su mejor ropa.",
+          "zh": "投票那天，每个人都穿上最好的衣服。"
+        },
+        {
+          "en": "A las ocho se cuentan los votos: cuarenta y seis para Ramiro, cuarenta y seis para Leonor.",
+          "zh": "八点开始计票：拉米罗四十六票，莱昂诺尔四十六票。"
+        },
+        {
+          "en": "Falta un voto. \"¡Es el mío!\", grita don Fermín, que se había quedado dormido.",
+          "zh": "还差一票。“是我的！”睡着了的费尔明先生喊道。"
+        }
+      ],
+      [
+        {
+          "en": "Hay un silencio absoluto mientras introduce el papel en la urna.",
+          "zh": "他把选票投进票箱时，一片寂静。"
+        },
+        {
+          "en": "\"Leonor\", lee el secretario.",
+          "zh": "“莱昂诺尔。”秘书念道。"
+        },
+        {
+          "en": "\"¿Por qué la ha elegido?\", le pregunta un periodista local.",
+          "zh": "“您为什么选她？”当地一位记者问。"
+        },
+        {
+          "en": "\"Porque el aeropuerto haría mucho ruido\", responde él. \"Y yo necesito dormir la siesta.\"",
+          "zh": "“因为机场太吵了，”他回答，“我可要睡午觉的。”"
+        }
+      ]
+    ],
+    "forms": {
+      "ciento": "ciento",
+      "elecciones": "la elección",
+      "asunto": "el asunto",
+      "alcalde": "el alcalde",
+      "actual": "actual",
+      "promete": "prometer",
+      "nueva": "nuevo",
+      "municipal": "municipal",
+      "gobierno": "el gobierno",
+      "detalles": "el detalle",
+      "reparte": "repartir",
+      "pan": "el pan",
+      "vecinos": "el vecino",
+      "escuela": "la escuela",
+      "cuentan": "contar",
+      "cuarenta": "cuarenta",
+      "mío": "mío",
+      "absoluto": "absoluto",
+      "mientras": "mientras",
+      "introduce": "introducir",
+      "elegido": "elegir",
+      "periodista": "el periodista",
+      "local": "local",
+      "ruido": "el ruido",
+      "siesta": "la siesta"
+    }
+  },
+  {
+    "id": "es-inventora",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "entender",
+    "to": "la vuelta",
+    "title": "La inventora del barrio",
+    "titleZh": "街区里的发明家",
+    "words": {
+      "el aparato": "器具，仪器",
+      "encontrar": "找到；遇见（现在时 o 变 ue）",
+      "la radio": "收音机，广播；（作阳性名词时指半径）",
+      "entender": "懂，理解（现在时 e 变 ie）",
+      "funcionar": "运转，起作用",
+      "justificar": "说明理由，证明……合理（变位时拼写有变化）",
+      "dieciséis": "十六",
+      "notar": "注意到，觉察",
+      "ciego": "失明的；盲人",
+      "la obra": "作品；工程，工地",
+      "detectar": "发现，检测出",
+      "encerrar": "关起来（现在时 e 变 ie）",
+      "fabricar": "制造（变位时拼写有变化）",
+      "acercarse": "靠近（+ a）（变位时拼写有变化）",
+      "el obstáculo": "障碍",
+      "el modelo": "样式，型号；榜样；模特（指人时阳性，阴性同形）",
+      "la pared": "墙，墙壁",
+      "el fracaso": "失败",
+      "la información": "信息；问讯处",
+      "repetir": "重复（现在时 e 变 i）",
+      "la vuelta": "返回；一圈；找回的零钱",
+      "la ayuda": "帮助",
+      "la empresa": "企业，公司",
+      "la cantidad": "数量",
+      "aceptar": "接受",
+      "la pieza": "件；零件"
+    },
+    "text": [
+      [
+        {
+          "en": "Desde pequeña, Alba desmontaba todos los aparatos que encontraba en casa.",
+          "zh": "阿尔瓦从小就把家里找到的机器都拆开。"
+        },
+        {
+          "en": "Su padre perdió así dos relojes, una radio y una aspiradora.",
+          "zh": "她爸爸就这样失去了两块表、一台收音机和一台吸尘器。"
+        },
+        {
+          "en": "\"Quiero entender cómo funcionan\", se justificaba ella.",
+          "zh": "“我想弄明白它们是怎么工作的。”她解释说。"
+        }
+      ],
+      [
+        {
+          "en": "A los dieciséis años notó que su vecino Tomás, que era ciego, tropezaba a menudo en la calle.",
+          "zh": "十六岁时，她注意到盲人邻居托马斯常常在街上绊倒。"
+        },
+        {
+          "en": "Las obras cambiaban de sitio cada semana, y su bastón no las detectaba a tiempo.",
+          "zh": "施工的地方每周都换，他的手杖不能及时发现。"
+        },
+        {
+          "en": "Alba se encerró en su cuarto durante tres meses.",
+          "zh": "阿尔瓦把自己关在房间里三个月。"
+        },
+        {
+          "en": "Fabricó un pequeño aparato que vibraba al acercarse a un obstáculo.",
+          "zh": "她做出了一个小装置，靠近障碍物时就会震动。"
+        }
+      ],
+      [
+        {
+          "en": "El primer modelo pesaba demasiado. El segundo se quemó.",
+          "zh": "第一个样品太重，第二个烧坏了。"
+        },
+        {
+          "en": "El tercero confundía las paredes con los perros.",
+          "zh": "第三个把墙和狗弄混了。"
+        },
+        {
+          "en": "\"El fracaso también es información\", se repetía.",
+          "zh": "“失败也是信息。”她一遍遍对自己说。"
+        },
+        {
+          "en": "El séptimo, por fin, funcionó.",
+          "zh": "第七个终于成功了。"
+        }
+      ],
+      [
+        {
+          "en": "Tomás lo probó un domingo y dio la vuelta a la plaza sin ayuda.",
+          "zh": "一个星期天，托马斯试用了它，没人帮忙就绕广场走了一圈。"
+        },
+        {
+          "en": "Una empresa quiso comprar el invento por una gran cantidad de dinero.",
+          "zh": "一家公司想花大价钱买下这项发明。"
+        },
+        {
+          "en": "Alba aceptó con una sola condición: que fuera gratuito para las personas ciegas.",
+          "zh": "阿尔瓦同意了，只提出一个条件：盲人要免费使用。"
+        },
+        {
+          "en": "\"Y que me devuelvas las piezas de la aspiradora\", añadió su padre.",
+          "zh": "“还有，把吸尘器的零件还给我。”她爸爸补充说。"
+        }
+      ]
+    ],
+    "forms": {
+      "aparatos": "el aparato",
+      "encontraba": "encontrar",
+      "radio": "la radio",
+      "entender": "entender",
+      "funcionan": "funcionar",
+      "justificaba": "justificar",
+      "dieciséis": "dieciséis",
+      "notó": "notar",
+      "ciego": "ciego",
+      "obras": "la obra",
+      "detectaba": "detectar",
+      "encerró": "encerrar",
+      "fabricó": "fabricar",
+      "aparato": "el aparato",
+      "acercarse": "acercarse",
+      "obstáculo": "el obstáculo",
+      "modelo": "el modelo",
+      "paredes": "la pared",
+      "fracaso": "el fracaso",
+      "información": "la información",
+      "repetía": "repetir",
+      "funcionó": "funcionar",
+      "vuelta": "la vuelta",
+      "ayuda": "la ayuda",
+      "empresa": "la empresa",
+      "cantidad": "la cantidad",
+      "aceptó": "aceptar",
+      "ciegas": "ciego",
+      "piezas": "la pieza"
+    }
+  },
+  {
+    "id": "es-emigrantes",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "italiano",
+    "to": "regresar",
+    "title": "La maleta de cartón",
+    "titleZh": "纸板箱子",
+    "words": {
+      "sesenta": "六十",
+      "cinco": "五",
+      "la maleta": "手提箱，行李箱",
+      "la fábrica": "工厂",
+      "el coche": "汽车",
+      "el idioma": "语言",
+      "viajar": "旅行",
+      "el tren": "火车（复数 -es）",
+      "el obrero": "工人（阴性 -a）",
+      "italiano": "意大利的；意大利语（阳性）",
+      "portugués": "葡萄牙的（阴性 -a，不带重音符号）；葡萄牙语（阳性）",
+      "entre": "在……之间",
+      "inventar": "发明；编造",
+      "propio": "自己的",
+      "mezclar": "混合",
+      "el gesto": "手势，表情",
+      "el salario": "工资",
+      "antes": "以前；（+ de）在……之前",
+      "regresar": "回来，返回",
+      "el ahorro": "节省；（复数）积蓄",
+      "el bar": "酒吧，小酒馆",
+      "entrar": "进入（+ en）",
+      "la bolsa": "袋子；股市",
+      "el trabajo": "工作；作业，论文",
+      "luego": "然后；待会儿",
+      "tampoco": "也不"
+    },
+    "text": [
+      [
+        {
+          "en": "En mil novecientos sesenta y cinco, Manuel salió de Galicia con una maleta de cartón.",
+          "zh": "1965 年，曼努埃尔提着一只纸板箱子离开了加利西亚。"
+        },
+        {
+          "en": "Iba a Alemania para trabajar en una fábrica de coches.",
+          "zh": "他要去德国的一家汽车厂工作。"
+        },
+        {
+          "en": "No conocía el idioma y nunca había viajado en tren.",
+          "zh": "他不懂那里的语言，也从来没坐过火车。"
+        }
+      ],
+      [
+        {
+          "en": "Compartía un cuarto con otros cinco obreros: dos italianos, un turco y dos portugueses.",
+          "zh": "他和另外五个工人合住一个房间：两个意大利人、一个土耳其人和两个葡萄牙人。"
+        },
+        {
+          "en": "Entre todos inventaron una lengua propia, mezclando palabras y gestos.",
+          "zh": "他们把词语和手势混在一起，发明了自己的语言。"
+        },
+        {
+          "en": "Cada mes enviaba a casa la mayor parte de su salario.",
+          "zh": "每个月，他把大部分工资寄回家。"
+        },
+        {
+          "en": "\"Volveré pronto\", escribía en todas las cartas.",
+          "zh": "“我很快就回来。”他在每封信里都这样写。"
+        }
+      ],
+      [
+        {
+          "en": "Pasaron veinte años antes de que regresara para siempre.",
+          "zh": "过了二十年，他才回来定居。"
+        },
+        {
+          "en": "Con sus ahorros abrió un bar y colgó la maleta en la pared.",
+          "zh": "他用积蓄开了一家酒吧，把箱子挂在墙上。"
+        },
+        {
+          "en": "\"¿Por qué no la tira?\", le preguntaban los clientes.",
+          "zh": "“您怎么不把它扔了？”客人们问他。"
+        },
+        {
+          "en": "\"Para no olvidar\", contestaba.",
+          "zh": "“为了不忘记。”他回答。"
+        }
+      ],
+      [
+        {
+          "en": "Hace poco entró en el bar un joven africano que acababa de llegar.",
+          "zh": "不久前，一个刚来的非洲年轻人走进酒吧。"
+        },
+        {
+          "en": "Traía una bolsa de plástico y buscaba trabajo.",
+          "zh": "他提着一个塑料袋，在找工作。"
+        },
+        {
+          "en": "Manuel miró la bolsa y luego miró la maleta.",
+          "zh": "曼努埃尔看了看袋子，又看了看箱子。"
+        },
+        {
+          "en": "\"¿Sabes hacer café?\", le preguntó. \"No importa. Yo tampoco sabía nada.\"",
+          "zh": "“你会煮咖啡吗？”他问，“没关系，我当年也什么都不会。”"
+        }
+      ]
+    ],
+    "forms": {
+      "sesenta": "sesenta",
+      "cinco": "cinco",
+      "maleta": "la maleta",
+      "fábrica": "la fábrica",
+      "coches": "el coche",
+      "idioma": "el idioma",
+      "viajado": "viajar",
+      "tren": "el tren",
+      "obreros": "el obrero",
+      "italianos": "italiano",
+      "portugueses": "portugués",
+      "entre": "entre",
+      "inventaron": "inventar",
+      "propia": "propio",
+      "mezclando": "mezclar",
+      "gestos": "el gesto",
+      "salario": "el salario",
+      "antes": "antes",
+      "regresara": "regresar",
+      "ahorros": "el ahorro",
+      "bar": "el bar",
+      "entró": "entrar",
+      "bolsa": "la bolsa",
+      "trabajo": "el trabajo",
+      "luego": "luego",
+      "tampoco": "tampoco"
+    }
+  },
+  {
+    "id": "es-restaurante-secreto",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "el hambre",
+    "to": "el sitio",
+    "title": "La crítica gastronómica",
+    "titleZh": "美食评论家",
+    "words": {
+      "temer": "害怕，担心",
+      "el país": "国家（复数 -es）",
+      "malo": "坏的，不好的（阳性单数名词前去掉词尾 -o）；生病的（与 estar 连用）",
+      "suyo": "他的，她的，您的，他们的（用于名词后）；他的、她的等（东西）",
+      "cualquier": "任何一个（用于单数名词前）",
+      "reservar": "预订；保留",
+      "falso": "假的，错误的",
+      "la carretera": "公路",
+      "secundario": "次要的；中等的；中学教育（阴性 -a）",
+      "hasta": "直到，到；甚至",
+      "la luz": "光；灯；电（复数词尾 -ces）",
+      "encendido": "（灯、电器）开着的",
+      "cerrado": "关着的",
+      "el hambre": "饥饿（阴性）",
+      "la verdura": "蔬菜",
+      "el queso": "奶酪",
+      "el sabor": "味道",
+      "exacto": "准确的",
+      "cuál": "哪一个，什么（复数 -es）",
+      "secreto": "秘密的；秘密（阳性）",
+      "el lector": "读者（阴性 -a）",
+      "el texto": "文章，课文",
+      "corto": "短的",
+      "dónde": "哪里",
+      "el sitio": "地方；位置"
+    },
+    "text": [
+      [
+        {
+          "en": "Rosa Marín era la crítica de cocina más temida del país.",
+          "zh": "罗莎·马林是全国最让人害怕的美食评论家。"
+        },
+        {
+          "en": "Una mala reseña suya podía arruinar cualquier restaurante.",
+          "zh": "她的一篇差评就能毁掉任何一家餐馆。"
+        },
+        {
+          "en": "Por eso, siempre reservaba mesa con un nombre falso.",
+          "zh": "所以，她总是用假名字订位子。"
+        }
+      ],
+      [
+        {
+          "en": "Una noche, su coche se averió en una carretera secundaria.",
+          "zh": "一天晚上，她的车在一条小路上坏了。"
+        },
+        {
+          "en": "Caminó bajo la lluvia hasta encontrar una venta con las luces encendidas.",
+          "zh": "她冒雨走着，直到看见一家还亮着灯的路边小店。"
+        },
+        {
+          "en": "\"La cocina está cerrada\", le dijo la dueña. \"Pero no la voy a dejar con hambre.\"",
+          "zh": "“厨房已经关了，”老板娘说，“不过我不会让您饿着肚子。”"
+        },
+        {
+          "en": "Le sirvió un plato de lentejas con verduras, pan casero y un trozo de queso.",
+          "zh": "她给罗莎端上一盘蔬菜炖小扁豆、自家做的面包和一块奶酪。"
+        }
+      ],
+      [
+        {
+          "en": "Rosa probó la primera cucharada y se quedó inmóvil.",
+          "zh": "罗莎尝了第一口，愣住了。"
+        },
+        {
+          "en": "Era el sabor exacto de la cocina de su madre, que había muerto hacía años.",
+          "zh": "这正是她已去世多年的母亲做的味道。"
+        },
+        {
+          "en": "Se terminó el plato en silencio y pidió otro.",
+          "zh": "她默默吃完，又要了一盘。"
+        },
+        {
+          "en": "\"¿Qué lleva? ¿Cuál es el secreto?\", preguntó.",
+          "zh": "“里面放了什么？秘诀是什么？”她问。"
+        },
+        {
+          "en": "\"Tiempo\", respondió la mujer. \"Nada más que tiempo.\"",
+          "zh": "“时间，”那女人回答，“只有时间。”"
+        }
+      ],
+      [
+        {
+          "en": "Al mes siguiente, sus lectores esperaban la nueva reseña.",
+          "zh": "下个月，读者们都在等她的新评论。"
+        },
+        {
+          "en": "Esta vez el texto era muy corto: \"He comido las mejores lentejas de mi vida.",
+          "zh": "这一次文章很短：“我吃到了这辈子最好吃的炖扁豆。"
+        },
+        {
+          "en": "No pienso decir dónde. Hay sitios que no deben llenarse\".",
+          "zh": "我不打算说在哪里。有些地方，不该挤满人。”"
+        }
+      ]
+    ],
+    "forms": {
+      "temida": "temer",
+      "país": "el país",
+      "mala": "malo",
+      "suya": "suyo",
+      "cualquier": "cualquier",
+      "reservaba": "reservar",
+      "falso": "falso",
+      "carretera": "la carretera",
+      "secundaria": "secundario",
+      "hasta": "hasta",
+      "luces": "la luz",
+      "encendidas": "encendido",
+      "cerrada": "cerrado",
+      "hambre": "el hambre",
+      "verduras": "la verdura",
+      "queso": "el queso",
+      "sabor": "el sabor",
+      "exacto": "exacto",
+      "cuál": "cuál",
+      "secreto": "secreto",
+      "lectores": "el lector",
+      "texto": "el texto",
+      "corto": "corto",
+      "dónde": "dónde",
+      "sitios": "el sitio"
+    }
+  },
+  {
+    "id": "es-incendio",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "el monte",
+    "to": "acudir",
+    "title": "El incendio",
+    "titleZh": "火灾",
+    "words": {
+      "agosto": "八月（阳性）",
+      "el monte": "山；树林",
+      "seco": "干的",
+      "el cigarrillo": "香烟",
+      "menos": "更少，较少；差（几分）；除了",
+      "la llama": "火焰；（动物）美洲驼",
+      "alcanzar": "够到；追上；达到（变位时拼写有变化）",
+      "la altura": "高度；身高",
+      "el bombero": "消防员（阴性 -a）",
+      "el camión": "卡车（复数 -es，不带重音符号）",
+      "ordenar": "整理；命令",
+      "la foto": "照片",
+      "la boda": "婚礼",
+      "negar": "否认；拒绝（现在时 e 变 ie；变位时拼写有变化）",
+      "la oveja": "绵羊",
+      "formar": "组成，形成；培养",
+      "la cadena": "链子；连锁；电视频道",
+      "salvar": "救，拯救",
+      "el animal": "动物",
+      "controlar": "控制；检查",
+      "negro": "黑色的；黑色（阳性）",
+      "la cumbre": "山顶；峰会",
+      "muerto": "死的；死者",
+      "el otoño": "秋天",
+      "voluntario": "自愿的；志愿者（阴性 -a）",
+      "acudir": "前往，赶到（+ a）",
+      "ellos": "他们（阴性词尾 -as）"
+    },
+    "text": [
+      [
+        {
+          "en": "Aquel agosto no había llovido en dos meses, y el monte estaba completamente seco.",
+          "zh": "那年八月，两个月没下雨，山林干透了。"
+        },
+        {
+          "en": "Un turista tiró un cigarrillo por la ventanilla del coche.",
+          "zh": "一个游客从车窗扔出一个烟头。"
+        },
+        {
+          "en": "En menos de una hora, las llamas alcanzaron la altura de los pinos.",
+          "zh": "不到一小时，火焰就有松树那么高了。"
+        }
+      ],
+      [
+        {
+          "en": "Los bomberos llegaron con camiones y helicópteros.",
+          "zh": "消防员开着卡车和直升机赶来。"
+        },
+        {
+          "en": "La policía ordenó evacuar el valle inmediatamente.",
+          "zh": "警察命令立即疏散整个山谷。"
+        },
+        {
+          "en": "\"Coged solo lo imprescindible\", gritaban por el altavoz.",
+          "zh": "“只带最必要的东西！”他们用扩音器喊着。"
+        },
+        {
+          "en": "Una señora salió con las fotos de su boda. Un pastor se negaba a abandonar sus ovejas.",
+          "zh": "一位太太带着结婚照出来了，一个牧羊人不肯丢下他的羊。"
+        }
+      ],
+      [
+        {
+          "en": "Los jóvenes del pueblo formaron una cadena para salvar a los animales.",
+          "zh": "村里的年轻人排成一条长龙，救出牲畜。"
+        },
+        {
+          "en": "Tardaron tres días en controlar el fuego.",
+          "zh": "大火三天才被控制住。"
+        },
+        {
+          "en": "Cuando los vecinos volvieron, todo estaba negro, desde el río hasta la cumbre.",
+          "zh": "居民们回来时，从河边到山顶，一切都是黑的。"
+        },
+        {
+          "en": "Nadie había muerto, pero muchos lloraban.",
+          "zh": "没有人死，但是很多人哭了。"
+        }
+      ],
+      [
+        {
+          "en": "En otoño, cientos de voluntarios acudieron a plantar árboles.",
+          "zh": "秋天，几百名志愿者来种树。"
+        },
+        {
+          "en": "Entre ellos había un hombre que apenas hablaba y trabajaba más que nadie.",
+          "zh": "其中有个人几乎不说话，干得比谁都多。"
+        },
+        {
+          "en": "Solo el pastor lo reconoció. Era el turista del cigarrillo.",
+          "zh": "只有牧羊人认出了他，就是那个扔烟头的游客。"
+        },
+        {
+          "en": "Se acercó a él y, sin decir nada, le ofreció agua.",
+          "zh": "他走过去，什么也没说，递给他一瓶水。"
+        }
+      ]
+    ],
+    "forms": {
+      "agosto": "agosto",
+      "monte": "el monte",
+      "seco": "seco",
+      "cigarrillo": "el cigarrillo",
+      "menos": "menos",
+      "llamas": "la llama",
+      "alcanzaron": "alcanzar",
+      "altura": "la altura",
+      "bomberos": "el bombero",
+      "camiones": "el camión",
+      "ordenó": "ordenar",
+      "fotos": "la foto",
+      "boda": "la boda",
+      "negaba": "negar",
+      "ovejas": "la oveja",
+      "formaron": "formar",
+      "cadena": "la cadena",
+      "salvar": "salvar",
+      "animales": "el animal",
+      "controlar": "controlar",
+      "negro": "negro",
+      "cumbre": "la cumbre",
+      "muerto": "muerto",
+      "otoño": "el otoño",
+      "voluntarios": "voluntario",
+      "acudieron": "acudir",
+      "ellos": "ellos"
+    }
+  },
+  {
+    "id": "es-partido-sin-arbitro",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "el equipo",
+    "to": "la línea",
+    "title": "Un partido sin árbitro",
+    "titleZh": "没有裁判的比赛",
+    "words": {
+      "enfrentarse": "面对；对抗（+ a）",
+      "el equipo": "队；团队；设备",
+      "el rival": "对手（阳性，阴性同形）",
+      "lleno": "满的（+ de）；吃饱的",
+      "la policía": "警方；（阳性，阴性同形）警察",
+      "vigilar": "看管，监视",
+      "el comienzo": "开始，开头",
+      "el accidente": "事故",
+      "leve": "轻微的",
+      "venir": "来（不规则）",
+      "el partido": "比赛；政党",
+      "exigir": "要求（变位时拼写有变化）",
+      "proponer": "提议，建议（不规则）",
+      "cometer": "犯（错误、罪）",
+      "la gente": "人们（单数）",
+      "absurdo": "荒谬的",
+      "ocurrir": "发生",
+      "algo": "某事，某物；有点儿",
+      "extraordinario": "非凡的，特别的",
+      "reconocer": "认出；承认（现在时 c 变 zc）",
+      "comenzar": "开始（+ a）（现在时 e 变 ie；变位时拼写有变化）",
+      "aplaudir": "鼓掌",
+      "el resultado": "结果",
+      "la línea": "线；线路；行",
+      "la derrota": "失败"
+    },
+    "text": [
+      [
+        {
+          "en": "El domingo se enfrentaban los dos equipos rivales de la comarca.",
+          "zh": "星期天，当地的两支死对头球队要比赛。"
+        },
+        {
+          "en": "El campo estaba lleno y la policía vigilaba la entrada.",
+          "zh": "球场坐满了人，警察守着入口。"
+        },
+        {
+          "en": "Cinco minutos antes del comienzo llegó una mala noticia: el árbitro había tenido un accidente leve y no podía venir.",
+          "zh": "开场前五分钟传来坏消息：裁判出了点小事故，来不了了。"
+        }
+      ],
+      [
+        {
+          "en": "Los entrenadores discutieron. Unos querían aplazar el partido, otros exigían jugar.",
+          "zh": "教练们争论起来。有的想推迟比赛，有的要求照常踢。"
+        },
+        {
+          "en": "\"Podemos jugar sin árbitro\", propuso Lola, la portera del equipo local.",
+          "zh": "“我们可以不要裁判踢。”主队守门员洛拉提议。"
+        },
+        {
+          "en": "\"Cada una dirá la verdad cuando cometa una falta.\"",
+          "zh": "“谁犯了规，就自己说实话。”"
+        },
+        {
+          "en": "La gente se rio. Era una idea absurda.",
+          "zh": "大家都笑了。这主意太荒唐了。"
+        }
+      ],
+      [
+        {
+          "en": "Pero el partido empezó, y ocurrió algo extraordinario.",
+          "zh": "可是比赛开始了，发生了不寻常的事。"
+        },
+        {
+          "en": "\"Ha sido mano mía\", dijo una delantera, y entregó el balón.",
+          "zh": "“我手球了。”一名前锋说着，交出了球。"
+        },
+        {
+          "en": "\"No fue penalti. Me he caído sola\", reconoció otra.",
+          "zh": "“不是点球，是我自己摔的。”另一名队员承认。"
+        },
+        {
+          "en": "Poco a poco, el público dejó de insultar y comenzó a aplaudir.",
+          "zh": "渐渐地，观众不再骂人，开始鼓掌。"
+        }
+      ],
+      [
+        {
+          "en": "El resultado fue de dos a dos.",
+          "zh": "比赛结果二比二。"
+        },
+        {
+          "en": "En el último minuto, el balón rozó la línea de la portería de Lola.",
+          "zh": "最后一分钟，球擦到了洛拉的球门线。"
+        },
+        {
+          "en": "Solo ella pudo verlo. Todos la miraban.",
+          "zh": "只有她能看清。所有人都看着她。"
+        },
+        {
+          "en": "\"Ha entrado\", dijo, y su equipo perdió.",
+          "zh": "“进了。”她说。她的球队输了。"
+        },
+        {
+          "en": "Nunca una derrota fue tan aplaudida.",
+          "zh": "从来没有一场失败得到过这么多掌声。"
+        }
+      ]
+    ],
+    "forms": {
+      "enfrentaban": "enfrentarse",
+      "equipos": "el equipo",
+      "rivales": "el rival",
+      "lleno": "lleno",
+      "policía": "la policía",
+      "vigilaba": "vigilar",
+      "comienzo": "el comienzo",
+      "accidente": "el accidente",
+      "leve": "leve",
+      "venir": "venir",
+      "partido": "el partido",
+      "exigían": "exigir",
+      "propuso": "proponer",
+      "equipo": "el equipo",
+      "cometa": "cometer",
+      "gente": "la gente",
+      "absurda": "absurdo",
+      "ocurrió": "ocurrir",
+      "algo": "algo",
+      "extraordinario": "extraordinario",
+      "reconoció": "reconocer",
+      "comenzó": "comenzar",
+      "aplaudir": "aplaudir",
+      "resultado": "el resultado",
+      "línea": "la línea",
+      "derrota": "la derrota",
+      "aplaudida": "aplaudir"
+    }
+  },
+  {
+    "id": "es-carta-al-ayuntamiento",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "presentar",
+    "to": "la zona",
+    "title": "Carta al ayuntamiento",
+    "titleZh": "给市政府的信",
+    "words": {
+      "estimar": "估计；敬重",
+      "once": "十一",
+      "presentar": "介绍；提交",
+      "quejarse": "抱怨（+ de）",
+      "la propuesta": "提议，建议",
+      "prohibido": "禁止的",
+      "pisar": "踩",
+      "montar": "骑；组装；创办",
+      "la bicicleta": "自行车",
+      "permitir": "允许",
+      "treinta": "三十",
+      "el ejemplo": "例子；榜样",
+      "saludar": "打招呼，问候",
+      "el perro": "狗（阴性 -a）",
+      "la zona": "地区，区域",
+      "la nube": "云",
+      "el dibujo": "图画",
+      "el presupuesto": "预算；报价",
+      "calcular": "计算；估计",
+      "siete": "七",
+      "oficial": "官方的；军官（阳性，阴性同形）",
+      "la señorita": "小姐",
+      "la petición": "请求",
+      "colocar": "放置，摆放（变位时拼写有变化）",
+      "asistir": "出席，参加（+ a）",
+      "posible": "可能的"
+    },
+    "text": [
+      [
+        {
+          "en": "Estimado señor alcalde:",
+          "zh": "尊敬的市长先生："
+        },
+        {
+          "en": "Me llamo Inés Molina, tengo once años y vivo en el barrio de San José.",
+          "zh": "我叫伊内斯·莫利纳，十一岁，住在圣何塞区。"
+        },
+        {
+          "en": "Le escribo para presentarle una queja y una propuesta.",
+          "zh": "我写信给您，是要提一个意见和一个建议。"
+        }
+      ],
+      [
+        {
+          "en": "En nuestro parque hay seis carteles.",
+          "zh": "我们公园里有六块牌子。"
+        },
+        {
+          "en": "Dicen: \"Prohibido jugar al balón\", \"Prohibido pisar el césped\", \"Prohibido montar en bicicleta\"...",
+          "zh": "上面写着：“禁止踢球”“禁止踩草坪”“禁止骑自行车”……"
+        },
+        {
+          "en": "En cambio, no hay ningún cartel que diga lo que está permitido.",
+          "zh": "可是没有一块牌子写着可以做什么。"
+        },
+        {
+          "en": "He preguntado a treinta y dos niños. El noventa por ciento se aburre.",
+          "zh": "我问了三十二个孩子，百分之九十都觉得无聊。"
+        }
+      ],
+      [
+        {
+          "en": "Por eso propongo cambiar los carteles.",
+          "zh": "所以我建议换掉这些牌子。"
+        },
+        {
+          "en": "Por ejemplo: \"Se permite reír\", \"Se ruega saludar a los perros\", \"Zona para tumbarse a mirar las nubes\".",
+          "zh": "比如：“允许大笑”“请跟小狗打招呼”“躺着看云专区”。"
+        },
+        {
+          "en": "Adjunto un dibujo y el presupuesto. He calculado que cuesta cuarenta y siete euros.",
+          "zh": "随信附上一张图和预算。我算过，要花四十七欧元。"
+        },
+        {
+          "en": "Espero su respuesta. Atentamente, Inés.",
+          "zh": "期待您的回复。此致，伊内斯。"
+        }
+      ],
+      [
+        {
+          "en": "Tres semanas después llegó un sobre oficial.",
+          "zh": "三个星期后，来了一个公家的信封。"
+        },
+        {
+          "en": "\"Estimada señorita Molina: Su petición ha sido aprobada por unanimidad.",
+          "zh": "“尊敬的莫利纳小姐：您的请求已获一致通过。"
+        },
+        {
+          "en": "El primer cartel se colocará el lunes. Le rogamos que asista con sus amigos y, si es posible, con un balón.\"",
+          "zh": "第一块牌子将于星期一安装。请您和朋友们一起来参加，可能的话，带上一个球。”"
+        }
+      ]
+    ],
+    "forms": {
+      "estimado": "estimar",
+      "once": "once",
+      "presentarle": "presentar",
+      "queja": "quejarse",
+      "propuesta": "la propuesta",
+      "prohibido": "prohibido",
+      "pisar": "pisar",
+      "montar": "montar",
+      "bicicleta": "la bicicleta",
+      "permitido": "permitir",
+      "treinta": "treinta",
+      "ejemplo": "el ejemplo",
+      "permite": "permitir",
+      "saludar": "saludar",
+      "perros": "el perro",
+      "zona": "la zona",
+      "nubes": "la nube",
+      "dibujo": "el dibujo",
+      "presupuesto": "el presupuesto",
+      "calculado": "calcular",
+      "siete": "siete",
+      "oficial": "oficial",
+      "estimada": "estimar",
+      "señorita": "la señorita",
+      "petición": "la petición",
+      "colocará": "colocar",
+      "asista": "asistir",
+      "posible": "posible"
+    }
+  },
+  {
+    "id": "es-prejuicio",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "el golpe",
+    "to": "la convicción",
+    "title": "El hombre del tatuaje",
+    "titleZh": "有文身的男人",
+    "words": {
+      "la llave": "钥匙",
+      "la barba": "胡子（下巴上）",
+      "seguro": "安全的；确定的；保险（阳性）",
+      "la cárcel": "监狱",
+      "comentar": "谈论，评论",
+      "extraño": "奇怪的",
+      "el golpe": "击，打，撞",
+      "el paso": "脚步，步；通过",
+      "la máquina": "机器",
+      "sospechar": "怀疑，猜想",
+      "peor": "更坏的，最坏的；更糟",
+      "la compra": "购买，买菜",
+      "la escalera": "楼梯；梯子",
+      "la naranja": "橙子；橙色的",
+      "rodar": "滚动；拍摄（现在时 o 变 ue）",
+      "el enfermero": "护士（阴性 -a）",
+      "suave": "柔软的；温和的",
+      "atreverse": "敢（+ a）",
+      "coser": "缝",
+      "el elefante": "大象（阴性词尾 -a）",
+      "la tela": "布，布料",
+      "la oreja": "耳朵",
+      "las gafas": "眼镜（阴性复数）",
+      "examinar": "检查；考查",
+      "mal": "不好，糟糕；坏事，害处（阳性）"
+    },
+    "text": [
+      [
+        {
+          "en": "Doña Berta vio subir al nuevo inquilino y cerró la puerta con llave.",
+          "zh": "贝尔塔太太看见新房客上楼，就把门锁上了。"
+        },
+        {
+          "en": "Era un hombre enorme, calvo, con barba y los brazos cubiertos de tatuajes.",
+          "zh": "那人身材高大，光头，留着胡子，手臂上全是文身。"
+        },
+        {
+          "en": "\"Seguro que ha estado en la cárcel\", comentó a su amiga por teléfono.",
+          "zh": "“他肯定坐过牢。”她在电话里对朋友说。"
+        }
+      ],
+      [
+        {
+          "en": "Cada noche oía ruidos extraños: golpes, pasos y una máquina.",
+          "zh": "每天晚上她都听到奇怪的声音：敲打声、脚步声，还有机器声。"
+        },
+        {
+          "en": "Doña Berta sospechaba lo peor y apenas dormía.",
+          "zh": "贝尔塔太太往最坏处想，几乎睡不着。"
+        },
+        {
+          "en": "Una tarde, al volver de la compra, resbaló en la escalera.",
+          "zh": "一天下午，她买东西回来，在楼梯上滑倒了。"
+        },
+        {
+          "en": "Las naranjas rodaron hasta el portal, y ella no podía levantarse.",
+          "zh": "橙子一直滚到大门口，她站不起来。"
+        }
+      ],
+      [
+        {
+          "en": "Unos brazos tatuados la recogieron con sumo cuidado.",
+          "zh": "一双布满文身的手臂小心翼翼地把她扶了起来。"
+        },
+        {
+          "en": "\"No se mueva, señora. Soy enfermero\", dijo el hombre con una voz suave.",
+          "zh": "“别动，太太，我是护士。”男人用温和的声音说。"
+        },
+        {
+          "en": "Le vendó el tobillo, le preparó una tila y recogió las naranjas una por una.",
+          "zh": "他给她包扎脚踝，泡了椴树花茶，又把橙子一个个捡起来。"
+        }
+      ],
+      [
+        {
+          "en": "\"¿Y esos ruidos por la noche?\", se atrevió a preguntar ella.",
+          "zh": "“那晚上的声音是怎么回事？”她鼓起勇气问。"
+        },
+        {
+          "en": "Él se sonrojó. \"Coso. Hago muñecos para los niños del hospital.\"",
+          "zh": "他脸红了：“我在缝东西。给医院的孩子们做布娃娃。”"
+        },
+        {
+          "en": "Le enseñó un elefante de tela, con una oreja más grande que la otra.",
+          "zh": "他给她看一只布做的大象，一只耳朵比另一只大。"
+        },
+        {
+          "en": "Doña Berta se puso las gafas y lo examinó.",
+          "zh": "贝尔塔太太戴上眼镜仔细看了看。"
+        },
+        {
+          "en": "\"Muy mal cosido\", dijo. \"Mañana suba a las cinco. Yo le enseño.\"",
+          "zh": "“缝得太差了，”她说，“明天五点上来，我教您。”"
+        }
+      ]
+    ],
+    "forms": {
+      "llave": "la llave",
+      "barba": "la barba",
+      "seguro": "seguro",
+      "cárcel": "la cárcel",
+      "comentó": "comentar",
+      "extraños": "extraño",
+      "golpes": "el golpe",
+      "pasos": "el paso",
+      "máquina": "la máquina",
+      "sospechaba": "sospechar",
+      "peor": "peor",
+      "compra": "la compra",
+      "escalera": "la escalera",
+      "naranjas": "la naranja",
+      "rodaron": "rodar",
+      "enfermero": "el enfermero",
+      "suave": "suave",
+      "atrevió": "atreverse",
+      "coso": "coser",
+      "elefante": "el elefante",
+      "tela": "la tela",
+      "oreja": "la oreja",
+      "gafas": "las gafas",
+      "examinó": "examinar",
+      "mal": "mal",
+      "cosido": "coser"
+    }
+  },
+  {
+    "id": "es-pueblo-vacio",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "la chimenea",
+    "to": "la campana",
+    "title": "El pueblo que no quería morir",
+    "titleZh": "不想消失的村子",
+    "words": {
+      "la chimenea": "壁炉；烟囱",
+      "la piedra": "石头",
+      "el tejado": "屋顶",
+      "cubrir": "覆盖，盖住（过去分词不规则）",
+      "la hierba": "草",
+      "marchar": "进展，运转；（自复）离开",
+      "menor": "更小的，年幼的；未成年人（阳性，阴性同形）",
+      "la edad": "年龄",
+      "el anuncio": "广告；通知",
+      "imprescindible": "必不可少的",
+      "el humor": "心情；幽默",
+      "creer": "认为；相信（变位时 i 变 y）",
+      "la pareja": "一对；伴侣",
+      "la distancia": "距离",
+      "portátil": "便携的；笔记本电脑（阳性）",
+      "arreglar": "修理；整理",
+      "pintar": "画；粉刷",
+      "alguno": "某个，一些（阳性单数名词前用 -ún）；某个",
+      "rendirse": "投降，放弃（现在时 e 变 i）",
+      "la mayoría": "大多数",
+      "septiembre": "九月（阳性）",
+      "el alumno": "学生（阴性 -a）",
+      "la campana": "钟，铃",
+      "tocar": "摸，碰；弹奏（乐器）；轮到（+ a）（变位时拼写有变化）",
+      "el valle": "山谷"
+    },
+    "text": [
+      [
+        {
+          "en": "En invierno, en Valdehermoso solo se encendían cuatro chimeneas.",
+          "zh": "冬天，在巴尔德埃莫索只有四个烟囱冒烟。"
+        },
+        {
+          "en": "Las casas de piedra se caían, y los tejados estaban cubiertos de hierba.",
+          "zh": "石头房子一座座倒塌，屋顶上长满了草。"
+        },
+        {
+          "en": "Los jóvenes se habían marchado a la ciudad en busca de trabajo.",
+          "zh": "年轻人都进城找工作去了。"
+        }
+      ],
+      [
+        {
+          "en": "Matilde, la vecina de menor edad, tenía setenta y un años.",
+          "zh": "最年轻的居民马蒂尔德也七十一岁了。"
+        },
+        {
+          "en": "Un día colgó un anuncio en Internet: \"Se regalan casas. Imprescindible: manos fuertes y buen humor\".",
+          "zh": "一天，她在网上发了一则启事：“免费送房子。条件：有力气，脾气好。”"
+        },
+        {
+          "en": "Creyó que nadie contestaría. Recibió cuatro mil mensajes.",
+          "zh": "她以为没人会回复，结果收到了四千条消息。"
+        }
+      ],
+      [
+        {
+          "en": "La primera pareja vino de Barcelona con dos hijos y un gato.",
+          "zh": "第一对夫妻从巴塞罗那来，带着两个孩子和一只猫。"
+        },
+        {
+          "en": "Él era carpintero, y ella podía trabajar a distancia con su portátil.",
+          "zh": "丈夫是木匠，妻子可以用笔记本电脑远程工作。"
+        },
+        {
+          "en": "Arreglaron el tejado, pintaron las paredes y plantaron un huerto.",
+          "zh": "他们修好屋顶，刷了墙，种了菜园。"
+        },
+        {
+          "en": "Más tarde llegaron una ceramista, un músico y una familia venezolana.",
+          "zh": "后来又来了一位陶艺师、一位音乐家和一个委内瑞拉家庭。"
+        }
+      ],
+      [
+        {
+          "en": "Hubo dificultades: el invierno era largo y la conexión, malísima.",
+          "zh": "困难也有：冬天很长，网络信号糟透了。"
+        },
+        {
+          "en": "Algunos se rindieron. La mayoría se quedó.",
+          "zh": "有些人放弃了，大多数人留了下来。"
+        },
+        {
+          "en": "Este septiembre, después de treinta años, ha vuelto a abrir la escuela.",
+          "zh": "今年九月，时隔三十年，学校又开门了。"
+        },
+        {
+          "en": "Tiene siete alumnos y una campana nueva.",
+          "zh": "学校有七个学生和一口新钟。"
+        },
+        {
+          "en": "La primera mañana la tocó Matilde. Dicen que se oyó en todo el valle.",
+          "zh": "第一天早上，是马蒂尔德敲的钟。据说整个山谷都听得见。"
+        }
+      ]
+    ],
+    "forms": {
+      "chimeneas": "la chimenea",
+      "piedra": "la piedra",
+      "tejados": "el tejado",
+      "cubiertos": "cubrir",
+      "hierba": "la hierba",
+      "marchado": "marchar",
+      "menor": "menor",
+      "edad": "la edad",
+      "anuncio": "el anuncio",
+      "imprescindible": "imprescindible",
+      "humor": "el humor",
+      "creyó": "creer",
+      "pareja": "la pareja",
+      "distancia": "la distancia",
+      "portátil": "portátil",
+      "arreglaron": "arreglar",
+      "tejado": "el tejado",
+      "pintaron": "pintar",
+      "algunos": "alguno",
+      "rindieron": "rendirse",
+      "mayoría": "la mayoría",
+      "septiembre": "septiembre",
+      "alumnos": "el alumno",
+      "campana": "la campana",
+      "tocó": "tocar",
+      "valle": "el valle"
+    }
+  },
+  {
+    "id": "es-cuadro-falso",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "el retrato",
+    "to": "el visitante",
+    "title": "El cuadro falso",
+    "titleZh": "假画",
+    "words": {
+      "la adquisición": "购得，获得",
+      "el retrato": "肖像",
+      "el siglo": "世纪",
+      "el experto": "专家（阴性 -a）；熟练的",
+      "confirmar": "确认，证实",
+      "la prensa": "报刊；新闻界",
+      "el visitante": "参观者，访客（阳性，阴性同形）",
+      "la fila": "排，队",
+      "admirar": "钦佩；欣赏",
+      "único": "唯一的；独特的",
+      "dudar": "怀疑；犹豫",
+      "el cuadro": "画；方格",
+      "el especialista": "专家，专科医生（阳性，阴性同形）",
+      "el arte": "艺术（复数用作阴性）",
+      "limpiar": "打扫，弄干净",
+      "el collar": "项链；（狗的）项圈",
+      "quitar": "拿走，去掉；（自复）脱掉",
+      "el análisis": "分析；化验（复数同形）",
+      "químico": "化学的；化学家（阴性 -a）；（作阴性名词时）化学",
+      "demostrar": "证明；表现出（现在时 o 变 ue）",
+      "la pintura": "绘画；颜料，油漆",
+      "apenas": "几乎不；刚刚",
+      "el escándalo": "丑闻；吵闹",
+      "rechazar": "拒绝（变位时拼写有变化）",
+      "el despacho": "办公室；书房"
+    },
+    "text": [
+      [
+        {
+          "en": "El museo estaba orgulloso de su nueva adquisición: un retrato del siglo diecisiete.",
+          "zh": "博物馆为新买到的藏品感到自豪：一幅十七世纪的肖像画。"
+        },
+        {
+          "en": "Los expertos habían confirmado su autenticidad, y la prensa lo elogiaba.",
+          "zh": "专家确认过它是真品，报纸也大加赞扬。"
+        },
+        {
+          "en": "Miles de visitantes hacían fila para admirarlo.",
+          "zh": "成千上万的参观者排队来欣赏。"
+        }
+      ],
+      [
+        {
+          "en": "La única que dudaba era Paquita, la señora de la limpieza.",
+          "zh": "唯一怀疑它的，是清洁工帕基塔。"
+        },
+        {
+          "en": "\"Ese cuadro no es antiguo\", le dijo al director.",
+          "zh": "“那幅画不是古画。”她对馆长说。"
+        },
+        {
+          "en": "\"¿Es usted especialista en arte?\", preguntó él con ironía.",
+          "zh": "“您是艺术专家吗？”他讽刺地问。"
+        },
+        {
+          "en": "\"No. Pero llevo treinta años limpiando esta sala.\"",
+          "zh": "“不是，可我在这个展厅打扫了三十年。”"
+        }
+      ],
+      [
+        {
+          "en": "Paquita señaló una esquina del lienzo.",
+          "zh": "帕基塔指了指画布的一角。"
+        },
+        {
+          "en": "\"Mire el gato. Lleva un collar con un cascabel de plástico.\"",
+          "zh": "“您看这只猫，它的项圈上有个塑料铃铛。”"
+        },
+        {
+          "en": "El director se acercó, se quitó las gafas y se las volvió a poner.",
+          "zh": "馆长走近，摘下眼镜，又戴上。"
+        },
+        {
+          "en": "Un análisis químico demostró que la pintura tenía apenas diez años.",
+          "zh": "化学分析证明，这幅画画了才不过十年。"
+        }
+      ],
+      [
+        {
+          "en": "El escándalo fue enorme, y los expertos no sabían dónde esconderse.",
+          "zh": "丑闻闹得很大，专家们恨不得找个地方躲起来。"
+        },
+        {
+          "en": "El museo ofreció a Paquita una recompensa y un ascenso.",
+          "zh": "博物馆给帕基塔发奖金，还要给她升职。"
+        },
+        {
+          "en": "Ella aceptó la recompensa y rechazó el ascenso.",
+          "zh": "她收下了奖金，拒绝了升职。"
+        },
+        {
+          "en": "\"¿Por qué?\", quiso saber el director.",
+          "zh": "“为什么？”馆长想知道。"
+        },
+        {
+          "en": "\"Porque desde un despacho\", contestó, \"no se ven los gatos\".",
+          "zh": "“因为坐在办公室里，”她回答，“是看不见猫的。”"
+        }
+      ]
+    ],
+    "forms": {
+      "adquisición": "la adquisición",
+      "retrato": "el retrato",
+      "siglo": "el siglo",
+      "expertos": "el experto",
+      "confirmado": "confirmar",
+      "prensa": "la prensa",
+      "visitantes": "el visitante",
+      "fila": "la fila",
+      "admirarlo": "admirar",
+      "única": "único",
+      "dudaba": "dudar",
+      "cuadro": "el cuadro",
+      "especialista": "el especialista",
+      "arte": "el arte",
+      "limpiando": "limpiar",
+      "collar": "el collar",
+      "quitó": "quitar",
+      "análisis": "el análisis",
+      "químico": "químico",
+      "demostró": "demostrar",
+      "pintura": "la pintura",
+      "apenas": "apenas",
+      "escándalo": "el escándalo",
+      "rechazó": "rechazar",
+      "despacho": "el despacho"
+    }
+  },
+  {
+    "id": "es-huelga-de-mama",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "el dormitorio",
+    "to": "volar",
+    "title": "La huelga de mamá",
+    "titleZh": "妈妈罢工了",
+    "words": {
+      "el café": "咖啡；咖啡馆",
+      "el periódico": "报纸；定期的",
+      "la camisa": "衬衫",
+      "el dormitorio": "卧室",
+      "el desayuno": "早饭",
+      "la huelga": "罢工",
+      "la lista": "名单，清单",
+      "la condición": "条件；状况",
+      "segundo": "第二的；秒（阳性）",
+      "volar": "飞；坐飞机（现在时 o 变 ue）",
+      "tercero": "第三的（阳性单数名词前去掉词尾 -o）；第三者（阳性）",
+      "la gracia": "风趣；优雅；（复数）谢谢",
+      "el martes": "星期二（复数同形）",
+      "quemar": "烧，烫",
+      "el arroz": "米，米饭（复数词尾 -ces）",
+      "la rosa": "玫瑰；粉红色的；粉红色（阳性）",
+      "conseguir": "获得；做到（现在时 e 变 i；变位时拼写有变化）",
+      "agotado": "精疲力竭的；卖光的",
+      "el viernes": "星期五（复数同形）",
+      "negociar": "谈判，洽谈",
+      "sacar": "取出，拿出；取得（分数）（变位时拼写有变化）",
+      "la basura": "垃圾；垃圾桶",
+      "firmar": "签字",
+      "el acuerdo": "协议；同意",
+      "cuatro": "四"
+    },
+    "text": [
+      [
+        {
+          "en": "Un lunes por la mañana, mi madre se sentó en el sofá con un café y un periódico.",
+          "zh": "一个星期一早上，妈妈端着咖啡，拿着报纸，坐到了沙发上。"
+        },
+        {
+          "en": "\"¿Dónde está mi camisa blanca?\", gritó mi padre desde el dormitorio.",
+          "zh": "“我的白衬衫在哪儿？”爸爸在卧室里喊。"
+        },
+        {
+          "en": "\"¿Y mi desayuno?\", pregunté yo.",
+          "zh": "“我的早饭呢？”我问。"
+        },
+        {
+          "en": "Ella pasó la página tranquilamente. \"Estoy en huelga.\"",
+          "zh": "她平静地翻过一页：“我罢工了。”"
+        }
+      ],
+      [
+        {
+          "en": "En la nevera había una lista con sus condiciones.",
+          "zh": "冰箱上贴着一张单子，写着她的条件。"
+        },
+        {
+          "en": "Primero: el trabajo de casa es de todos. Segundo: los calcetines no vuelan solos hasta la lavadora.",
+          "zh": "第一：家务是大家的。第二：袜子不会自己飞进洗衣机。"
+        },
+        {
+          "en": "Tercero: \"gracias\" es una palabra gratuita.",
+          "zh": "第三：“谢谢”这个词不要钱。"
+        }
+      ],
+      [
+        {
+          "en": "El martes, mi padre quemó el arroz. El miércoles, yo teñí de rosa toda la ropa.",
+          "zh": "星期二，爸爸把米饭烧焦了。星期三，我把所有衣服都染成了粉红色。"
+        },
+        {
+          "en": "El jueves ya no quedaban platos limpios, y cenamos cereales en una olla.",
+          "zh": "星期四，干净盘子用光了，我们用锅吃麦片当晚饭。"
+        },
+        {
+          "en": "\"¿Cómo consigue hacerlo todo ella?\", se preguntaba mi padre, agotado.",
+          "zh": "“她是怎么做到什么都干完的？”筋疲力尽的爸爸自言自语。"
+        }
+      ],
+      [
+        {
+          "en": "El viernes nos sentamos a negociar.",
+          "zh": "星期五，我们坐下来谈判。"
+        },
+        {
+          "en": "Mi hermana lava, mi padre cocina, yo plancho y saco la basura.",
+          "zh": "妹妹洗衣服，爸爸做饭，我熨衣服、倒垃圾。"
+        },
+        {
+          "en": "Firmamos el acuerdo los cuatro, y mamá lo guardó en un cajón.",
+          "zh": "我们四个人都签了协议，妈妈把它收进了抽屉。"
+        },
+        {
+          "en": "\"¿Y tú qué harás?\", le pregunté.",
+          "zh": "“那你做什么呢？”我问她。"
+        },
+        {
+          "en": "\"Yo seré la inspectora\", dijo, y volvió a abrir el periódico.",
+          "zh": "“我当检查员。”她说着，又打开了报纸。"
+        }
+      ]
+    ],
+    "forms": {
+      "café": "el café",
+      "periódico": "el periódico",
+      "camisa": "la camisa",
+      "dormitorio": "el dormitorio",
+      "desayuno": "el desayuno",
+      "huelga": "la huelga",
+      "lista": "la lista",
+      "condiciones": "la condición",
+      "segundo": "segundo",
+      "vuelan": "volar",
+      "tercero": "tercero",
+      "gracias": "la gracia",
+      "martes": "el martes",
+      "quemó": "quemar",
+      "arroz": "el arroz",
+      "rosa": "la rosa",
+      "consigue": "conseguir",
+      "agotado": "agotado",
+      "viernes": "el viernes",
+      "negociar": "negociar",
+      "saco": "sacar",
+      "basura": "la basura",
+      "firmamos": "firmar",
+      "acuerdo": "el acuerdo",
+      "cuatro": "cuatro"
+    }
+  },
+  {
+    "id": "es-mensaje-en-la-botella",
+    "language": "es",
+    "dict": "spanish-gaozhong",
+    "from": "ancho",
+    "to": "parar",
+    "title": "El mensaje en la botella",
+    "titleZh": "漂流瓶",
+    "words": {
+      "lanzar": "扔，投；推出（变位时拼写有变化）",
+      "el mar": "海",
+      "la botella": "瓶子",
+      "ancho": "宽的",
+      "la respuesta": "回答，答案",
+      "casarse": "结婚（+ con）",
+      "la costumbre": "习惯，习俗",
+      "aunque": "虽然；即使",
+      "rodeado": "被围绕的（+ de）",
+      "recibir": "收到；接待",
+      "desconocido": "不认识的，陌生的；陌生人",
+      "querido": "亲爱的",
+      "español": "西班牙的（阴性 -a）；西班牙语（阳性）",
+      "guardar": "保存，收起来",
+      "el tesoro": "宝藏，珍宝",
+      "la lengua": "语言；舌头",
+      "el profesor": "老师，教授（阴性 -a）",
+      "continuar": "继续（现在时 u 变 ú）",
+      "decidir": "决定",
+      "la vida": "生活；生命",
+      "el retraso": "晚点，延误",
+      "todavía": "还，仍然",
+      "coger": "拿，抓；乘坐（变位时拼写有变化；拉美多用别的词）",
+      "parar": "停，停止"
+    },
+    "text": [
+      [
+        {
+          "en": "De niño, Óscar lanzó al mar una botella con un mensaje.",
+          "zh": "小时候，奥斯卡把一个装着信的瓶子扔进了大海。"
+        },
+        {
+          "en": "\"Me llamo Óscar. Tengo diez años y quiero un amigo. Vivo en Cádiz, en la calle Ancha, número seis.\"",
+          "zh": "“我叫奥斯卡，十岁，想交一个朋友。我住在加的斯宽街六号。”"
+        },
+        {
+          "en": "Durante semanas corrió al buzón cada mañana, pero no llegó ninguna respuesta.",
+          "zh": "好几个星期，他每天早上都跑去看信箱，却没有等到回信。"
+        }
+      ],
+      [
+        {
+          "en": "Pasó el tiempo. Óscar estudió Derecho, se casó, se divorció y perdió la costumbre de esperar.",
+          "zh": "时间过去了。奥斯卡学了法律，结了婚，离了婚，不再习惯等待。"
+        },
+        {
+          "en": "A los cuarenta años se sentía solo, aunque estaba rodeado de gente.",
+          "zh": "四十岁时，他虽然身边都是人，却觉得孤单。"
+        },
+        {
+          "en": "Una tarde de abril, en casa de sus padres, recibió un sobre con sellos desconocidos.",
+          "zh": "四月的一个下午，他在父母家收到一个贴着陌生邮票的信封。"
+        }
+      ],
+      [
+        {
+          "en": "\"Querido Óscar: Mi nombre es Amina y vivo en Marruecos.",
+          "zh": "“亲爱的奥斯卡：我叫阿米娜，住在摩洛哥。"
+        },
+        {
+          "en": "Mi padre encontró tu botella hace treinta años, pero nadie en casa sabía español.",
+          "zh": "三十年前我爸爸捡到了你的瓶子，可是家里没人懂西班牙语。"
+        },
+        {
+          "en": "La guardó como un tesoro. Yo aprendí tu lengua para poder leerla.\"",
+          "zh": "他把它当宝贝收着。我学了你的语言，就是为了能读懂它。”"
+        }
+      ],
+      [
+        {
+          "en": "A Óscar le temblaban las manos.",
+          "zh": "奥斯卡的手在发抖。"
+        },
+        {
+          "en": "\"Ahora soy profesora de español\", continuaba la carta. \"Tu botella decidió mi vida.\"",
+          "zh": "“现在我是西班牙语老师，”信里接着写道，“你的瓶子决定了我的一生。”"
+        },
+        {
+          "en": "\"Perdona el retraso. Si todavía buscas un amigo, contesta.\"",
+          "zh": "“请原谅我回信晚了。如果你还在找朋友，就给我回信吧。”"
+        }
+      ],
+      [
+        {
+          "en": "Óscar cogió un bolígrafo. Hacía años que no escribía a mano.",
+          "zh": "奥斯卡拿起笔。他已经很多年没有用手写字了。"
+        },
+        {
+          "en": "\"Querida Amina\", empezó. Y ya no supo parar.",
+          "zh": "“亲爱的阿米娜。”他写道，然后就停不下来了。"
+        }
+      ]
+    ],
+    "forms": {
+      "lanzó": "lanzar",
+      "mar": "el mar",
+      "botella": "la botella",
+      "ancha": "ancho",
+      "respuesta": "la respuesta",
+      "casó": "casarse",
+      "costumbre": "la costumbre",
+      "aunque": "aunque",
+      "rodeado": "rodeado",
+      "recibió": "recibir",
+      "desconocidos": "desconocido",
+      "querido": "querido",
+      "español": "español",
+      "guardó": "guardar",
+      "tesoro": "el tesoro",
+      "lengua": "la lengua",
+      "profesora": "el profesor",
+      "continuaba": "continuar",
+      "decidió": "decidir",
+      "vida": "la vida",
+      "retraso": "el retraso",
+      "todavía": "todavía",
+      "cogió": "coger",
+      "querida": "querido",
+      "parar": "parar"
+    }
+  }
+]

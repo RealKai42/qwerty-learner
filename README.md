@@ -123,7 +123,7 @@ docker compose up -d
 
 ### 词库 & 导入自定义词库
 
-内置 **700+ 本词典、69 万+ 词条**，从中小学课本、四六级、考研到雅思、托福、GRE，也有程序员常用词、编程语言 API 和日语、德语、韩语等其他语言，[完整范围见下方](#-词库概览与-api-词库)。搜「红宝书」「人教版三年级」这样的叫法也能找到。
+内置 **700+ 本词典、70 万+ 词条**，从中小学课本、四六级、考研到雅思、托福、GRE，也有程序员常用词、编程语言 API 和日语、德语、韩语等其他语言，[完整范围见下方](#-词库概览与-api-词库)。搜「红宝书」「人教版三年级」这样的叫法也能找到。
 
 没有你要的词典，可以粘贴文字，或拖入 Excel、CSV、TXT、Markdown 文件，导入自己的词库，也非常欢迎社区贡献更多的词库。
 
@@ -239,6 +239,10 @@ yarn build         # 生产环境构建（输出至 build/）
 
 > 备注：此脚本依赖于 `homebrew`，请确保自己电脑上可以执行 `brew` 命令。
 
+## 📜 更新日志
+
+从 2021 年 1 月的第一个提交到今天，每一年更新了什么、是谁做的，都在[更新日志](https://qwerty.kaiyi.cool/changelog/)里。
+
 ## 🏆 荣誉
 
 - GitHub 打字练习类开源项目 Star 数第一（24,000+ Stars）
@@ -254,7 +258,7 @@ yarn build         # 生产环境构建（输出至 build/）
 
 ## 📕 词库概览与 API 词库
 
-目前内置 **700+ 本词典、69 万+ 词条**，完整列表可在网站「词库」页按分类浏览与搜索：
+目前内置 **700+ 本词典、70 万+ 词条**，完整列表可在网站「词库」页按分类浏览与搜索：
 
 | 分类              | 收录范围                                                                                                                                                        |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -345,6 +349,8 @@ yarn build         # 生产环境构建（输出至 build/）
 CEFR C1、C2 词汇选自 Octanove Learning Inc. 的 [Octanove Vocabulary Profile C1/C2 1.0](https://github.com/openlanguageprofiles/olp-en-cefrj)，按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 使用：去掉了一部分词，改了几处拼写，释义和音标是另外配的。这两本词典也按同样的协议提供。
 
 「延世韩国语」六本词典的单词和词性来自 Open Yonsei Korean Vocabulary contributors 的 [Open Yonsei Korean Vocabulary dataset 0.1.0](https://github.com/Amulopapa67/open-yonsei-korean-vocabulary)，按 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 使用：去掉了单词里的标记，合并了同一册里重复的词，拆开了写在一起的词，改了一些错字和词性。原数据的词性参考过韩国国立国语院《韩国语基础词典》。中文释义是我们自己写的，没有照搬原数据的释义，写完后只和它比对过，用来找错误。这些词典与延世大学无关。这六本词典也按同样的协议提供。
+
+「TOPIK 初级」词典的单词和标了《韩国语基础词典》的韩语例句，来自韩国国立国语院的[《韩国语基础词典》](https://krdict.korean.go.kr)，按 [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/) 使用，改动过的例句标了「有改动」。中文由 AI 翻译，标了出处的例句和它们的中文按同样的协议提供。「歌德 A1」「歌德 A2」和「TOPIK 初级」词典与歌德学院、TOPIK 主办方无关。
 
 部分德语单词的读音（`public/sounds/de`）是预先合成的：用 [Piper](https://github.com/OHF-Voice/piper1-gpl) 的 [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) 音色生成，录音由 Thorsten Müller 以 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) 发布。部分西班牙语、法语单词的读音（`public/sounds/es`、`public/sounds/fr`）也这样合成：西班牙语用 [davefx](https://github.com/OHF-Voice/voice-datasets) 音色（[CC0](https://creativecommons.org/publicdomain/zero/1.0/)），法语用以 [SIWIS](https://datashare.is.ed.ac.uk/handle/10283/2353) 录音训练的音色（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。
 

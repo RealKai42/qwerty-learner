@@ -85,7 +85,9 @@ const isFormOf = (form, name, language) => {
 }
 
 /** The words of a text as they are written there, each with the word of the dictionary that it is a form of. */
-const findForms = ({ language, words, text }) => {
+const findForms = ({ language, words, text, forms: given }) => {
+  // The start of a word is only a guess: "passe" is no form of "pas", and "isst" is one of "essen".
+  if (given) return Object.fromEntries(Object.entries(given).map(([form, name]) => [form, [name, words[name]]]))
   const forms = {}
   const tokens = text.flat().flatMap(({ en }) => en.match(/[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu) ?? [])
   tokens.forEach((token) => {

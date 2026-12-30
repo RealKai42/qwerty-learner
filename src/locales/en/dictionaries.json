@@ -41,6 +41,10 @@
     "人教精通版": "PEP Jingtong",
     "北京版": "Beijing edition",
     "教科版（广州）": "Guangzhou edition",
+    "陕旅版": "Shaanxi edition",
+    "川教版": "Sichuan edition",
+    "科普版": "Popular Science edition",
+    "湘鲁版": "Hunan–Shandong edition",
     "AI": "AI",
     "云原生": "Cloud-native",
     "职场实战": "Workplace",
@@ -1038,6 +1042,14 @@
       "name": "Zhongkao core words",
       "description": "Core words for China's senior high entrance exam (Zhongkao)"
     },
+    "kebiao-2022-primary": {
+      "name": "Primary curriculum words (2022)",
+      "description": "The 505 primary school words of China's 2022 English curriculum, with numbers, months and days"
+    },
+    "kebiao-2022-junior": {
+      "name": "Junior high curriculum words (2022)",
+      "description": "The 1,600 junior high words of China's 2022 English curriculum, with numbers, months, countries and festivals"
+    },
     "nce1": {
       "name": "New Concept English 1",
       "description": "New Concept English, Book 1"
@@ -1870,6 +1882,102 @@
       "name": "Guangzhou Grade 6 Vol. 1 (new)",
       "description": "Guangzhou edition Grade 6 Volume 1, new edition from autumn 2026"
     },
+    "shanlv-2024-san1": {
+      "name": "Shaanxi Grade 3 Vol. 1 (new)",
+      "description": "Shaanxi edition Grade 3 Volume 1, new edition from autumn 2024"
+    },
+    "shanlv-2024-san2": {
+      "name": "Shaanxi Grade 3 Vol. 2 (new)",
+      "description": "Shaanxi edition Grade 3 Volume 2, new edition from spring 2025"
+    },
+    "shanlv-2024-si1": {
+      "name": "Shaanxi Grade 4 Vol. 1 (new)",
+      "description": "Shaanxi edition Grade 4 Volume 1, new edition from autumn 2025"
+    },
+    "shanlv-2024-si2": {
+      "name": "Shaanxi Grade 4 Vol. 2 (new)",
+      "description": "Shaanxi edition Grade 4 Volume 2, new edition from spring 2026"
+    },
+    "shanlv-2024-wu1": {
+      "name": "Shaanxi Grade 5 Vol. 1 (new)",
+      "description": "Shaanxi edition Grade 5 Volume 1, new edition from autumn 2026"
+    },
+    "shanlv-2024-liu1": {
+      "name": "Shaanxi Grade 6 Vol. 1 (new)",
+      "description": "Shaanxi edition Grade 6 Volume 1, new edition from autumn 2026"
+    },
+    "chuanjiao-2024-san1": {
+      "name": "Sichuan Grade 3 Vol. 1 (new)",
+      "description": "Sichuan edition Grade 3 Volume 1, new edition from autumn 2024"
+    },
+    "chuanjiao-2024-san2": {
+      "name": "Sichuan Grade 3 Vol. 2 (new)",
+      "description": "Sichuan edition Grade 3 Volume 2, new edition from spring 2025"
+    },
+    "chuanjiao-2024-si1": {
+      "name": "Sichuan Grade 4 Vol. 1 (new)",
+      "description": "Sichuan edition Grade 4 Volume 1, new edition from autumn 2025"
+    },
+    "chuanjiao-2024-si2": {
+      "name": "Sichuan Grade 4 Vol. 2 (new)",
+      "description": "Sichuan edition Grade 4 Volume 2, new edition from spring 2026"
+    },
+    "chuanjiao-2024-wu1": {
+      "name": "Sichuan Grade 5 Vol. 1 (new)",
+      "description": "Sichuan edition Grade 5 Volume 1, new edition from autumn 2026"
+    },
+    "chuanjiao-2024-liu1": {
+      "name": "Sichuan Grade 6 Vol. 1 (new)",
+      "description": "Sichuan edition Grade 6 Volume 1, new edition from autumn 2026"
+    },
+    "kepu-2024-san1": {
+      "name": "Popular Science Grade 3 Vol. 1 (new)",
+      "description": "Popular Science edition Grade 3 Volume 1, new edition from autumn 2024"
+    },
+    "kepu-2024-san2": {
+      "name": "Popular Science Grade 3 Vol. 2 (new)",
+      "description": "Popular Science edition Grade 3 Volume 2, new edition from spring 2025"
+    },
+    "kepu-2024-si1": {
+      "name": "Popular Science Grade 4 Vol. 1 (new)",
+      "description": "Popular Science edition Grade 4 Volume 1, new edition from autumn 2025"
+    },
+    "kepu-2024-si2": {
+      "name": "Popular Science Grade 4 Vol. 2 (new)",
+      "description": "Popular Science edition Grade 4 Volume 2, new edition from spring 2026"
+    },
+    "kepu-2024-wu1": {
+      "name": "Popular Science Grade 5 Vol. 1 (new)",
+      "description": "Popular Science edition Grade 5 Volume 1, new edition from autumn 2026"
+    },
+    "kepu-2024-liu1": {
+      "name": "Popular Science Grade 6 Vol. 1 (new)",
+      "description": "Popular Science edition Grade 6 Volume 1, new edition from autumn 2026"
+    },
+    "xianglu-2024-san1": {
+      "name": "Hunan–Shandong Grade 3 Vol. 1 (new)",
+      "description": "Hunan–Shandong edition Grade 3 Volume 1, new edition from autumn 2024"
+    },
+    "xianglu-2024-san2": {
+      "name": "Hunan–Shandong Grade 3 Vol. 2 (new)",
+      "description": "Hunan–Shandong edition Grade 3 Volume 2, new edition from spring 2025"
+    },
+    "xianglu-2024-si1": {
+      "name": "Hunan–Shandong Grade 4 Vol. 1 (new)",
+      "description": "Hunan–Shandong edition Grade 4 Volume 1, new edition from autumn 2025"
+    },
+    "xianglu-2024-si2": {
+      "name": "Hunan–Shandong Grade 4 Vol. 2 (new)",
+      "description": "Hunan–Shandong edition Grade 4 Volume 2, new edition from spring 2026"
+    },
+    "xianglu-2024-wu1": {
+      "name": "Hunan–Shandong Grade 5 Vol. 1 (new)",
+      "description": "Hunan–Shandong edition Grade 5 Volume 1, new edition from autumn 2026"
+    },
+    "xianglu-2024-liu1": {
+      "name": "Hunan–Shandong Grade 6 Vol. 1 (new)",
+      "description": "Hunan–Shandong edition Grade 6 Volume 1, new edition from autumn 2026"
+    },
     "fltrp-2024-san1": {
       "name": "FLTRP Grade 3 Vol. 1 (new)",
       "description": "FLTRP (editor Sun Youzhong) Grade 3 Vol. 1, new edition from autumn 2024"
@@ -1965,6 +2073,10 @@
     "bnu-2019-xuanbi3": {
       "name": "High Elective Compulsory 3 (new)",
       "description": "BNU Senior High Elective Compulsory 3, 2019 edition"
+    },
+    "bnu-2019-xuanbi4": {
+      "name": "High Elective Compulsory 4 (new)",
+      "description": "BNU Senior High Elective Compulsory 4, 2019 edition"
     },
     "jijiao1": {
       "name": "Jijiao Grade 3 Vol. 1",
@@ -2382,6 +2494,30 @@
       "name": "English to German",
       "description": "English words with German translations"
     },
+    "goethe-a1": {
+      "name": "Goethe A1",
+      "description": "Words for the German A1 exam by topic, with Chinese translations"
+    },
+    "goethe-a2": {
+      "name": "Goethe A2",
+      "description": "Words that the German A2 exam adds to A1, by topic, with Chinese translations"
+    },
+    "german-gaozhong": {
+      "name": "German for High School",
+      "description": "Words that the German curriculum of Chinese high schools requires, by topic, with Chinese translations"
+    },
+    "french-gaozhong": {
+      "name": "French for High School",
+      "description": "Words that the French curriculum of Chinese high schools requires, by topic, with Chinese translations"
+    },
+    "spanish-gaozhong": {
+      "name": "Spanish for High School",
+      "description": "Words that the Spanish curriculum of Chinese high schools requires, by topic, with Chinese translations"
+    },
+    "topik-1": {
+      "name": "TOPIK Beginner (levels 1–2)",
+      "description": "Words for the beginner level of the Korean proficiency test by topic, with Chinese translations"
+    },
     "NewGenerationCollegeGerman1": {
       "name": "New College German 1",
       "description": "New Generation College German 1, with Chinese translations"
@@ -2476,6 +2612,38 @@
     "shangjiao-2020-xuanbi3": {
       "name": "Shanghai Education Senior High Selective 3 (new)",
       "description": "Shanghai Educational Publishing House Senior High selective compulsory book 3, 2020 edition"
+    },
+    "shangjiao-2020-xuanbi4": {
+      "name": "Shanghai Education Senior High Selective 4 (new)",
+      "description": "Shanghai Educational Publishing House Senior High selective compulsory book 4, 2020 edition"
+    },
+    "huwai-2020-bixiu1": {
+      "name": "Shanghai Foreign Language Senior High Compulsory 1 (new)",
+      "description": "Shanghai Foreign Language Education Press Senior High compulsory book 1, 2020 edition"
+    },
+    "huwai-2020-bixiu2": {
+      "name": "Shanghai Foreign Language Senior High Compulsory 2 (new)",
+      "description": "Shanghai Foreign Language Education Press Senior High compulsory book 2, 2020 edition"
+    },
+    "huwai-2020-bixiu3": {
+      "name": "Shanghai Foreign Language Senior High Compulsory 3 (new)",
+      "description": "Shanghai Foreign Language Education Press Senior High compulsory book 3, 2020 edition"
+    },
+    "huwai-2020-xuanbi1": {
+      "name": "Shanghai Foreign Language Senior High Selective 1 (new)",
+      "description": "Shanghai Foreign Language Education Press Senior High selective compulsory book 1, 2020 edition"
+    },
+    "huwai-2020-xuanbi2": {
+      "name": "Shanghai Foreign Language Senior High Selective 2 (new)",
+      "description": "Shanghai Foreign Language Education Press Senior High selective compulsory book 2, 2020 edition"
+    },
+    "huwai-2020-xuanbi3": {
+      "name": "Shanghai Foreign Language Senior High Selective 3 (new)",
+      "description": "Shanghai Foreign Language Education Press Senior High selective compulsory book 3, 2020 edition"
+    },
+    "huwai-2020-xuanbi4": {
+      "name": "Shanghai Foreign Language Senior High Selective 4 (new)",
+      "description": "Shanghai Foreign Language Education Press Senior High selective compulsory book 4, 2020 edition"
     },
     "error-book": {
       "name": "Mistake book",
@@ -2864,6 +3032,8 @@
     "英文释义": "English meanings",
     "其他语言": "Other languages",
     "德语": "German",
+    "法语": "French",
+    "西班牙语": "Spanish",
     "哈萨克语": "Kazakh",
     "韩语": "Korean",
     "延世韩国语": "Yonsei Korean",
@@ -2906,6 +3076,10 @@
     "人教精通版 新教材": "PEP Jingtong, new edition",
     "北京版 新教材": "Beijing, new edition",
     "教科版（广州） 新教材": "Guangzhou, new edition",
+    "陕旅版 新教材": "Shaanxi, new edition",
+    "川教版 新教材": "Sichuan, new edition",
+    "科普版 新教材": "Popular Science, new edition",
+    "湘鲁版 新教材": "Hunan–Shandong, new edition",
     "动词变化 · 拼写 · 短语 · 句型": "Verb forms, spelling, phrases & sentences",
     "生活 · 场景": "Everyday scenes"
   }
