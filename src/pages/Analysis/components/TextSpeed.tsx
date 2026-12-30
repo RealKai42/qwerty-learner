@@ -35,7 +35,8 @@ export default function TextSpeed({ weeks, from, today }: TextSpeedProps) {
     <Columns>
       <Figure
         title={t('analysis.textSpeed.title')}
-        note={`${t('analysis.textSpeed.note')}${from ? t(from === 'phone' ? 'analysis.speed.onPhone' : 'analysis.speed.onComputer') : ''}`}
+        note={from && t(from === 'phone' ? 'analysis.speed.onPhone' : 'analysis.speed.onComputer').trim()}
+        info={t('analysis.textSpeed.note')}
       >
         <LineChart
           label={t('analysis.textSpeed.title')}
@@ -45,7 +46,7 @@ export default function TextSpeed({ weeks, from, today }: TextSpeedProps) {
           names={names}
         />
       </Figure>
-      <Figure title={t('analysis.textSpeed.accuracy')} note={t('analysis.textSpeed.accuracyNote')}>
+      <Figure title={t('analysis.textSpeed.accuracy')} info={t('analysis.textSpeed.accuracyNote')}>
         <LineChart
           label={t('analysis.textSpeed.accuracy')}
           range={[Math.max(0, Math.min(0.95, Math.floor(Math.min(...accuracies) * 20) / 20)), 1]}

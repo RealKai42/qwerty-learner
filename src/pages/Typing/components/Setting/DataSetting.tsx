@@ -96,7 +96,7 @@ export default function DataSetting() {
           <p className="text-[13px] text-muted-foreground">
             {folder.status === 'on'
               ? t('autoSave.on', { folder: folder.folderName })
-              : `${t('settings.data.onlyHere')} · ${
+              : `${t('settings.data.onlyHere')}${t('common.comma')}${
                   backupDays === undefined
                     ? t('settings.data.neverBackedUp')
                     : backupDays <= 0

@@ -37,7 +37,7 @@ const DictSearchResults = forwardRef<HTMLDivElement, DictSearchResultsProps>(fun
     const tag = isTagShown ? tags.find((item) => !VAGUE_TAGS.includes(item)) : undefined
     const label = tag ? getTagName(tag) : languageCategory === 'en' ? '' : t(`language.${languageCategory}`)
     const isKnown = `${getDictionaryName(dictionary)} ${description}`.toLowerCase().includes(label.toLowerCase())
-    return [isKnown ? '' : label, description].filter(Boolean).join(' · ')
+    return [isKnown ? '' : label, description].filter(Boolean).join(t('common.comma'))
   }
 
   const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {

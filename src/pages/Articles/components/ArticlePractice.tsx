@@ -40,7 +40,7 @@ export default function ArticlePractice(props: ArticlePracticeProps) {
     return (
       <>
         <span className="shrink-0 font-medium text-success">{t('article.partDone', { number: end.number })}</span>
-        <span className="truncate">{`${end.wpm} WPM · ${end.accuracy}%`}</span>
+        <span className="truncate">{`${end.wpm} WPM${t('common.comma')}${end.accuracy}%`}</span>
         {end.words.length > 0 && (
           <span className="truncate">
             {t('article.stuck')}{' '}

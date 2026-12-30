@@ -40,7 +40,7 @@ export function WordDialog<T>({ item, getName, getLabel, onClose, children }: Wo
           <>
             <SheetHeader
               title={getName(shown)}
-              titleClassName="select-text py-1.5 font-mono text-[26px] leading-8 wrap-break-word"
+              titleClassName="select-text py-1.5 font-mono text-[28px] leading-9 wrap-break-word"
               onClose={onClose}
             />
             <SheetBody>{children(shown)}</SheetBody>

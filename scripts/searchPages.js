@@ -16,7 +16,7 @@ const APP_PAGES = {
   gallery: {
     title: `${texts.gallery.tabTitle} · Qwerty Learner`,
     description:
-      '600 多本词典，免费：四级、六级、考研、专四专八、雅思、托福、GRE，中小学课本，程序员和各行业词汇。选一本就能打字练习，带音标、发音和例句，也可以导入自己的词库。',
+      '650 多本词典，免费：四级、六级、考研、专四专八、雅思、托福、GRE，中小学课本，程序员和各行业词汇。选一本就能打字练习，带音标、发音和例句，也可以导入自己的词库。',
   },
   articles: {
     title: `${texts.article.tabTitle} · Qwerty Learner`,

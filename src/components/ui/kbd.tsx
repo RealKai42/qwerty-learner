@@ -2,7 +2,7 @@ import { cn } from '@/utils/ui'
 import type { HTMLAttributes } from 'react'
 
 type KbdProps = HTMLAttributes<HTMLElement> & {
-  /** On a button in a color of its own, the key takes the color of the text. */
+  /** On a button in the color of the site, or in a tooltip. The key is darker than the button, so that its small letters stay clear. */
   isOnColor?: boolean
 }
 
@@ -15,7 +15,9 @@ export function Kbd({ isOnColor = false, className, ...props }: KbdProps) {
     <kbd
       className={cn(
         'pointer-events-none inline-flex h-5 min-w-5 shrink-0 items-center justify-center rounded-[5px] px-1.5 pb-px font-sans text-[11px] leading-none font-medium',
-        isOnColor ? 'bg-white/15 text-current shadow-[inset_0_-1.5px_0_rgb(0_0_0/0.16)]' : 'key-cap text-muted-foreground',
+        isOnColor
+          ? 'bg-black/20 text-white shadow-[inset_0_-1.5px_0_rgb(0_0_0/0.16)] in-[.tooltip]:bg-white/15 in-[.tooltip]:text-current'
+          : 'key-cap text-muted-foreground',
         className,
       )}
       {...props}

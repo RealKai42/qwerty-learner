@@ -222,7 +222,7 @@ test('10 words come at most, and Enter opens the next chapter with other ones', 
   await expect(page.getByText('第 2 章的新词打完了，接着复习 10 个词，看中文打出来。')).toBeVisible()
   await page.getByRole('button', { name: /单词列表/ }).click()
   const list = page.getByRole('dialog')
-  await expect(list.getByText('CET-6 第 2 章 · 复习')).toBeVisible()
+  await expect(list.getByText('CET-6 第 2 章，复习')).toBeVisible()
   await expect(list.getByRole('listitem')).toHaveCount(10)
   // The list does not give the words away.
   await expect(list.getByText('banner', { exact: true })).toBeHidden()

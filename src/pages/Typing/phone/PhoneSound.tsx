@@ -12,10 +12,14 @@ import { useTranslation } from 'react-i18next'
 type PhoneSoundProps = {
   word: Word
   canAutoPlay: boolean
+  /** While the practice stands still. */
+  isPaused: boolean
   /** The phonetic gives away much of the spelling. */
   isPhoneticHidden: boolean
   /** Told when the word cannot be read aloud, and when it can after all. Stays the same function. */
   onFailedChange: (hasFailed: boolean) => void
+  /** The user asks for the sound. */
+  onAsk: () => void
 }
 
 export type PhoneSoundRef = {
@@ -27,54 +31,63 @@ export type PhoneSoundRef = {
 }
 
 /** How the word sounds. One large button, because it is the one that the thumb goes to most. */
-const PhoneSound = forwardRef<PhoneSoundRef, PhoneSoundProps>(({ word, canAutoPlay, isPhoneticHidden, onFailedChange }, ref) => {
-  const { t } = useTranslation()
-  const { language } = useAtomValue(currentDictInfoAtom)
-  const phoneticConfig = useAtomValue(phoneticConfigAtom)
-  const isOpen = useAtomValue(pronunciationIsOpenAtom)
-  const { play, playAgain, stop, isPlaying, isLoaded, hasFailed, reload, isReady } = usePronunciationSound(
-    isOpen ? getPronunciationText(word, language) : '',
-    undefined,
-    word.notation,
-    true,
-  )
+const PhoneSound = forwardRef<PhoneSoundRef, PhoneSoundProps>(
+  ({ word, canAutoPlay, isPaused, isPhoneticHidden, onFailedChange, onAsk }, ref) => {
+    const { t } = useTranslation()
+    const { language } = useAtomValue(currentDictInfoAtom)
+    const phoneticConfig = useAtomValue(phoneticConfigAtom)
+    const isOpen = useAtomValue(pronunciationIsOpenAtom)
+    const { play, playUnlessPlaying, playAgain, stop, isPlaying, isLoaded, hasFailed, reload, isReady } = usePronunciationSound(
+      isOpen ? getPronunciationText(word, language) : '',
+      undefined,
+      word.notation,
+      true,
+      language === 'en',
+      isPaused,
+    )
 
-  useImperativeHandle(ref, () => ({ play, playAgain, isPlaying: () => isPlaying, isLoaded }), [play, playAgain, isPlaying, isLoaded])
-  useEffect(() => onFailedChange(hasFailed), [hasFailed, onFailedChange])
+    useImperativeHandle(ref, () => ({ play, playAgain, isPlaying: () => isPlaying, isLoaded }), [play, playAgain, isPlaying, isLoaded])
+    useEffect(() => onFailedChange(hasFailed), [hasFailed, onFailedChange])
 
-  useEffect(() => stop, [word, stop])
-  useEffect(() => {
-    if (isReady && canAutoPlay) play()
-  }, [isReady, canAutoPlay, play])
+    useEffect(() => stop, [word, stop])
+    useEffect(() => {
+      if (isReady && canAutoPlay) playUnlessPlaying()
+    }, [isReady, canAutoPlay, playUnlessPlaying])
 
-  const phonetic =
-    phoneticConfig.isOpen && !isPhoneticHidden && stripPhoneticMarks(phoneticConfig.type === 'uk' ? word.ukphone : word.usphone)
-  const text = (
-    <span className="truncate">
-      {phonetic ? `${t(phoneticConfig.type === 'uk' ? 'phonetic.uk' : 'phonetic.us')} [${phonetic}]` : isOpen ? t('phone.listenAgain') : ''}
-    </span>
-  )
-  const look =
-    'flex h-11 min-w-0 items-center justify-center gap-2 rounded-lg px-3 text-base text-muted-foreground max-[340px]:gap-1.5 max-[340px]:px-1.5 max-[340px]:text-sm'
-  if (!isOpen) return <p className={look}>{text}</p>
+    const phonetic =
+      phoneticConfig.isOpen && !isPhoneticHidden && stripPhoneticMarks(phoneticConfig.type === 'uk' ? word.ukphone : word.usphone)
+    const text = (
+      <span className="truncate">
+        {phonetic
+          ? `${t(phoneticConfig.type === 'uk' ? 'phonetic.uk' : 'phonetic.us')} [${phonetic}]`
+          : isOpen
+            ? t('phone.listenAgain')
+            : ''}
+      </span>
+    )
+    const look =
+      'flex h-11 min-w-0 items-center justify-center gap-2 rounded-lg px-3 text-base text-muted-foreground max-[340px]:gap-1.5 max-[340px]:px-1.5 max-[340px]:text-sm'
+    if (!isOpen) return <p className={look}>{text}</p>
 
-  return (
-    <button
-      type="button"
-      aria-label={t('common.playPronunciation')}
-      aria-description={hasFailed ? t('common.pronunciationFailed') : undefined}
-      className={`${look} active:bg-accent ${FOCUS_RING}`}
-      onClick={() => {
-        stop()
-        if (hasFailed) reload()
-        play()
-      }}
-    >
-      {text}
-      <SoundPicture animated={isPlaying} error={hasFailed ? t('common.pronunciationFailed') : undefined} className="h-5 w-5 shrink-0" />
-    </button>
-  )
-})
+    return (
+      <button
+        type="button"
+        aria-label={t('common.playPronunciation')}
+        aria-description={hasFailed ? t('common.pronunciationFailed') : undefined}
+        className={`${look} active:bg-accent ${FOCUS_RING}`}
+        onClick={() => {
+          onAsk()
+          stop()
+          if (hasFailed) reload()
+          play()
+        }}
+      >
+        {text}
+        <SoundPicture animated={isPlaying} error={hasFailed ? t('common.pronunciationFailed') : undefined} className="h-5 w-5 shrink-0" />
+      </button>
+    )
+  },
+)
 
 PhoneSound.displayName = 'PhoneSound'
 

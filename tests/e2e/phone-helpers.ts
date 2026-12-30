@@ -26,7 +26,12 @@ export async function setBefore(page: Page, storage: Record<string, unknown>) {
 }
 
 /** Opens the practice with only these words. */
-export async function openWords(page: Page, names: string[], storage: Record<string, unknown> = {}) {
+export async function openWords(
+  page: Page,
+  names: string[],
+  storage: Record<string, unknown> = {},
+  waitUntil: 'load' | 'domcontentloaded' = 'load',
+) {
   await emulatePhone(page)
   await setBefore(page, { hasStartedOnPhone: true, currentDict: 'cet6', ...storage })
   // The fixture sets CET-4 on every load.
@@ -34,7 +39,7 @@ export async function openWords(page: Page, names: string[], storage: Record<str
   await page.route('**/dicts/CET6_T.json', (route) =>
     route.fulfill({ json: names.map((name) => ({ name, trans: [`${name} 的释义`], usphone: '', ukphone: '' })) }),
   )
-  await page.goto('/')
+  await page.goto('/', { waitUntil })
 }
 
 const phoneWord = (page: Page) => page.getByTestId('phone-word')

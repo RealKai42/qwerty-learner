@@ -1,12 +1,15 @@
 import { Segmented } from '@/components/ui/segmented'
+import { useIsPhone } from '@/hooks/useIsPhone'
 import { Slider, Switch } from 'radix-ui'
 import type { ReactNode } from 'react'
 
 /** A titled list of settings, separated by thin lines. */
 export function SettingGroup({ title, children }: { title?: string; children: ReactNode }) {
+  // Below the title of the dialog, or right below the one of the page on a phone.
+  const Heading = useIsPhone() ? 'h2' : 'h3'
   return (
     <section className="w-full text-left">
-      {title && <h4 className="pb-1 text-[13px] font-medium text-muted-foreground">{title}</h4>}
+      {title && <Heading className="pb-1 text-[13px] font-medium text-muted-foreground">{title}</Heading>}
       <div className="divide-y divide-border">{children}</div>
     </section>
   )

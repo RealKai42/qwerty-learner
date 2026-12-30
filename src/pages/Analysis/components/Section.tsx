@@ -1,18 +1,22 @@
 import type { PosterKind } from '../share/posters'
+import InfoTip from './InfoTip'
 import ShareButton from './ShareButton'
 import NumberTicker from '@/components/magicui/number-ticker'
 import type { ReactNode } from 'react'
 
 type HeadingProps = {
   title: string
+  /** What the numbers say. What the chart shows anyway needs no words. */
   note?: string
+  /** How the numbers are counted, behind a small button. */
+  info?: string
   actions?: ReactNode
   /** The share picture that says the same as the title. Its button is only there while the picture is. */
   share?: PosterKind
 }
 
 /** One of the groups of the page. */
-export function Section({ id, title, note, actions, share, children }: HeadingProps & { id: string; children?: ReactNode }) {
+export function Section({ id, title, note, info, actions, share, children }: HeadingProps & { id: string; children?: ReactNode }) {
   return (
     // One pixel further than its top, so that the line over it does not stop right below the line of the page.
     <section id={id} aria-label={title} className="-scroll-mt-px py-8">
@@ -21,6 +25,7 @@ export function Section({ id, title, note, actions, share, children }: HeadingPr
           <div className="flex items-start">
             <h2 className="text-xl leading-7 font-semibold text-foreground">{title}</h2>
             {share && <ShareButton kind={share} title={title} />}
+            {info && <InfoTip title={title} text={info} className="phone:-my-2" />}
           </div>
           {note && <p className="mt-0.5 text-sm text-muted-foreground">{note}</p>}
         </div>
@@ -32,7 +37,7 @@ export function Section({ id, title, note, actions, share, children }: HeadingPr
 }
 
 /** One chart in a group. */
-export function Figure({ title, note, actions, share, children }: HeadingProps & { children: ReactNode }) {
+export function Figure({ title, note, info, actions, share, children }: HeadingProps & { children: ReactNode }) {
   return (
     <div className="min-w-0">
       <div className="flex items-start gap-4">
@@ -40,6 +45,7 @@ export function Figure({ title, note, actions, share, children }: HeadingProps &
           <div className="flex items-start">
             <h3 className="text-[15px] leading-6 font-semibold text-foreground">{title}</h3>
             {share && <ShareButton kind={share} title={title} className="-my-0.5" />}
+            {info && <InfoTip title={title} text={info} className="-my-0.5 phone:-my-2.5" />}
           </div>
           {note && <p className="text-sm text-muted-foreground">{note}</p>}
         </div>

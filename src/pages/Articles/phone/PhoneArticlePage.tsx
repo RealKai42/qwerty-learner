@@ -198,8 +198,8 @@ function Practice({ later, action, notice, onListen, ...props }: PracticeProps) 
             <>
               <span className="shrink-0 font-medium text-success">{t('article.partDone', { number: end.number })}</span>
               <span className="truncate">
-                {`${end.wpm} WPM · ${end.accuracy}%`}
-                {end.words.length > 0 && ` · ${t('article.stuck')} `}
+                {`${end.wpm} WPM${t('common.comma')}${end.accuracy}%`}
+                {end.words.length > 0 && `${t('common.comma')}${t('article.stuck')} `}
                 <span lang="en" translate="no" className="font-mono">
                   {end.words.join(', ')}
                 </span>
