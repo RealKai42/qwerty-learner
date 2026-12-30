@@ -1,0 +1,393 @@
+[
+  {
+    "id": "es-coloquial-dos-filas-delante",
+    "language": "es",
+    "dict": "spanish-colloquial",
+    "from": "venga",
+    "to": "el caradura",
+    "title": "Dos filas delante",
+    "titleZh": "前面两排",
+    "words": {
+      "dónde andas": "你在哪儿呢",
+      "las mates": "数学（阴性复数）",
+      "hacer pellas": "逃课（学生用）",
+      "anda ya": "得了吧，不信",
+      "el empollón": "书呆子，死用功的人（略带嘲讽）（阴性 -a，不带重音符号）（复数 -es，不带重音符号）",
+      "es que": "是因为，其实是（用来解释或找借口）",
+      "empollar": "死记硬背，猛学（学生用）",
+      "sabes": "你懂吧，你明白吗（放在句尾）",
+      "pues": "那，嗯（用来接话）",
+      "el profe": "老师（阳性，阴性同形）",
+      "ya": "嗯，我知道（用来附和）",
+      "no me digas": "真的吗，不会吧（表示惊讶）",
+      "qué fuerte": "太惊人了，真没想到",
+      "la bronca": "痛骂，争吵",
+      "qué va": "哪儿啊，才不是（用来否认）",
+      "el insti": "中学（年轻人用得多）",
+      "qué morro": "脸皮真厚",
+      "el caradura": "厚脸皮的人（阳性，阴性同形）",
+      "ni fu ni fa": "一般般，没感觉",
+      "cuenta conmigo": "算上我，包在我身上"
+    },
+    "text": [
+      [
+        {
+          "en": "Rocío: ¿Dónde andas? Hoy no estabas en mates.",
+          "zh": "罗西奥：你在哪儿呢？今天数学课你不在。"
+        },
+        {
+          "en": "Álex: He hecho pellas para ir al cine.",
+          "zh": "阿莱克斯：我逃课去看电影了。"
+        },
+        {
+          "en": "Rocío: ¡Anda ya! ¿Tú, el empollón de la clase?",
+          "zh": "罗西奥：得了吧！就你，班里的书呆子？"
+        },
+        {
+          "en": "Álex: Es que estaba harto de empollar, ¿sabes?",
+          "zh": "阿莱克斯：其实是我死记硬背背烦了，你懂吧？"
+        },
+        {
+          "en": "Rocío: Pues tranquilo, el profe no ha venido.",
+          "zh": "罗西奥：那你放心，老师没来。"
+        }
+      ],
+      [
+        {
+          "en": "Álex: Ya, estaba en el cine, dos filas delante de mí.",
+          "zh": "阿莱克斯：嗯，我知道，他在电影院，就在我前面两排。"
+        },
+        {
+          "en": "Rocío: ¡No me digas! ¡Qué fuerte! ¿Te ha visto?",
+          "zh": "罗西奥：不会吧！太炸裂了！他看见你了吗？"
+        },
+        {
+          "en": "Álex: Sí, y se ha puesto rojo como un tomate.",
+          "zh": "阿莱克斯：看见了，脸红得像个番茄。"
+        },
+        {
+          "en": "Rocío: ¿Y te ha echado la bronca?",
+          "zh": "罗西奥：那他骂你了吗？"
+        },
+        {
+          "en": "Álex: Qué va, me ha comprado unas palomitas.",
+          "zh": "阿莱克斯：哪儿啊，他给我买了爆米花。"
+        }
+      ],
+      [
+        {
+          "en": "Rocío: En el insti dicen que está malo. ¡Qué morro!",
+          "zh": "罗西奥：学校里都说他病了。脸皮真厚！"
+        },
+        {
+          "en": "Álex: Tenemos un trato: yo no lo he visto y él tampoco a mí.",
+          "zh": "阿莱克斯：我们说好了：我没看见他，他也没看见我。"
+        },
+        {
+          "en": "Rocío: ¡Qué caradura! ¿Y la película?",
+          "zh": "罗西奥：真是个厚脸皮！那电影呢？"
+        },
+        {
+          "en": "Álex: Ni fu ni fa, él se ha dormido.",
+          "zh": "阿莱克斯：一般般，他都睡着了。"
+        },
+        {
+          "en": "Rocío: Pues la próxima vez, ¡cuenta conmigo!",
+          "zh": "罗西奥：那下次算上我！"
+        }
+      ]
+    ],
+    "forms": {
+      "dónde": "dónde andas",
+      "andas": "dónde andas",
+      "mates": "las mates",
+      "hecho": "hacer pellas",
+      "pellas": "hacer pellas",
+      "anda": "anda ya",
+      "empollón": "el empollón",
+      "empollar": "empollar",
+      "sabes": "sabes",
+      "pues": "pues",
+      "profe": "el profe",
+      "ya": "ya",
+      "digas": "no me digas",
+      "fuerte": "qué fuerte",
+      "bronca": "la bronca",
+      "insti": "el insti",
+      "morro": "qué morro",
+      "caradura": "el caradura",
+      "cuenta": "cuenta conmigo",
+      "conmigo": "cuenta conmigo"
+    }
+  },
+  {
+    "id": "es-coloquial-una-sorpresa-para-nico",
+    "language": "es",
+    "dict": "spanish-colloquial",
+    "from": "que te mejores",
+    "to": "porfa",
+    "title": "Una sorpresa para Nico",
+    "titleZh": "给尼科的惊喜",
+    "words": {
+      "buenas": "你好（全天都能用）",
+      "el finde": "周末",
+      "el cumple": "生日，生日聚会",
+      "quedamos": "我们约，我们碰头",
+      "qué guay": "太棒了",
+      "me apunto": "算我一个",
+      "tb": "也（手机聊天缩写，很随意）",
+      "pelado": "没钱的，身无分文的",
+      "tranqui": "别急，放松（很随意，朋友之间）",
+      "en plan": "类似于，就像……那样（年轻人用得多）",
+      "el bocata": "长棍三明治",
+      "la peli": "电影（阴性）",
+      "ni de broma": "绝不，想都别想",
+      "hortera": "俗气的，土气的（阴阳同形）",
+      "la bici": "自行车（阴性）",
+      "el trasto": "破烂，没用的东西",
+      "el pastón": "一大笔钱（复数 -es，不带重音符号）",
+      "vale": "好，行",
+      "enterarse": "听明白，得知",
+      "eh": "喂，啊（叫人或加强语气）",
+      "jajaja": "哈哈哈（手机聊天用，很随意）",
+      "me parto": "笑死我了（很随意，朋友之间）",
+      "el grupo": "聊天群",
+      "ostras": "天哪，糟了（说着不难听）",
+      "tierra trágame": "真想找个地缝钻进去",
+      "no pasa nada": "没事，没关系",
+      "porfa": "拜托"
+    },
+    "text": [
+      [
+        {
+          "en": "Nerea: ¡Buenas! El finde es el cumple de Nico, ¿quedamos?",
+          "zh": "内蕾娅：嗨大家好！周末是尼科生日，咱们约一个？"
+        },
+        {
+          "en": "Leo: ¡Qué guay, me apunto!",
+          "zh": "莱奥：太棒了，算我一个！"
+        },
+        {
+          "en": "Sara: Yo tb, pero estoy pelada hasta el lunes.",
+          "zh": "萨拉：我也来，不过我星期一之前都没钱。"
+        },
+        {
+          "en": "Leo: Tranqui, cenamos en mi casa, en plan bocatas y una peli.",
+          "zh": "莱奥：别慌，就在我家吃，类似三明治配个电影那种。"
+        }
+      ],
+      [
+        {
+          "en": "Nerea: ¿Y el regalo? He visto una camisa de flores.",
+          "zh": "内蕾娅：那礼物呢？我看到一件花衬衫。"
+        },
+        {
+          "en": "Sara: Ni de broma, es muy hortera.",
+          "zh": "萨拉：想都别想，太土了。"
+        },
+        {
+          "en": "Leo: ¿Y una bici? La suya es un trasto.",
+          "zh": "莱奥：要不送辆自行车？他那辆就是个破烂。"
+        },
+        {
+          "en": "Sara: Nueva cuesta un pastón, pero mi primo vende una.",
+          "zh": "萨拉：新的要花一大笔钱，不过我表哥有一辆要卖。"
+        },
+        {
+          "en": "Nerea: ¡Vale! Pero que no se entere Nico, ¿eh?",
+          "zh": "内蕾娅：行！但是别让尼科知道，听见没？"
+        },
+        {
+          "en": "Leo: Claro, es una sorpresa.",
+          "zh": "莱奥：那当然，这可是惊喜。"
+        }
+      ],
+      [
+        {
+          "en": "Nico: Jajaja, me parto.",
+          "zh": "尼科：哈哈哈，笑死我了。"
+        },
+        {
+          "en": "Nico: Chicos, yo también estoy en este grupo.",
+          "zh": "尼科：各位，我也在这个群里啊。"
+        },
+        {
+          "en": "Nerea: ¡Ostras! ¡Tierra trágame!",
+          "zh": "内蕾娅：天哪！真想找个地缝钻进去！"
+        },
+        {
+          "en": "Nico: No pasa nada, el sábado pongo cara de sorpresa.",
+          "zh": "尼科：没事，星期六我会装出惊喜的样子。"
+        },
+        {
+          "en": "Nico: Pero la quiero azul, porfa.",
+          "zh": "尼科：不过我想要蓝色的，拜托啦。"
+        }
+      ]
+    ],
+    "forms": {
+      "buenas": "buenas",
+      "finde": "el finde",
+      "cumple": "el cumple",
+      "quedamos": "quedamos",
+      "qué": "qué guay",
+      "guay": "qué guay",
+      "apunto": "me apunto",
+      "tb": "tb",
+      "pelada": "pelado",
+      "tranqui": "tranqui",
+      "plan": "en plan",
+      "bocatas": "el bocata",
+      "peli": "la peli",
+      "broma": "ni de broma",
+      "hortera": "hortera",
+      "bici": "la bici",
+      "trasto": "el trasto",
+      "pastón": "el pastón",
+      "vale": "vale",
+      "entere": "enterarse",
+      "eh": "eh",
+      "jajaja": "jajaja",
+      "parto": "me parto",
+      "grupo": "el grupo",
+      "ostras": "ostras",
+      "tierra": "tierra trágame",
+      "trágame": "tierra trágame",
+      "pasa": "no pasa nada",
+      "nada": "no pasa nada",
+      "porfa": "porfa"
+    }
+  },
+  {
+    "id": "es-coloquial-el-chico-del-gimnasio",
+    "language": "es",
+    "dict": "spanish-colloquial",
+    "from": "plasta",
+    "to": "enhorabuena",
+    "title": "El chico del gimnasio",
+    "titleZh": "健身房的那个男生",
+    "words": {
+      "la tía": "姐们，那个女的（很随意，朋友之间）",
+      "el audio": "语音消息",
+      "flipar": "惊呆，非常着迷（年轻人用得多）",
+      "liarla": "闯祸，惹麻烦",
+      "la verdad": "说实话",
+      "la pereza": "懒劲，不想动",
+      "el dineral": "一大笔钱，巨款",
+      "petado": "挤满人的（很随意，年轻人用）",
+      "ni idea": "完全不知道",
+      "borde": "态度生硬的，没好气的（阴阳同形）",
+      "pasar de": "懒得理，不想管",
+      "mono": "可爱的，好看的",
+      "a lo mejor": "说不定，也许",
+      "a tope": "开足马力，全力以赴，爆满",
+      "te lo juro": "我发誓，真的",
+      "oye": "喂，哎（用来叫熟人）",
+      "madre mía": "我的天哪",
+      "un montón": "很多，非常",
+      "tomar algo": "喝点东西，坐坐",
+      "molido": "累坏了的，浑身酸痛的",
+      "bueno": "好吧，那么（用来接话或转话题）",
+      "te llamo luego": "回头打给你",
+      "el curro": "工作",
+      "un beso": "亲一个（对亲友结尾用）"
+    },
+    "text": [
+      [
+        {
+          "en": "Tía, perdona este audio tan largo, pero vas a flipar.",
+          "zh": "姐们，抱歉这条语音这么长，但你听了绝对会惊呆。"
+        },
+        {
+          "en": "Ayer fui al gimnasio por primera vez y la lié.",
+          "zh": "昨天我第一次去健身房，结果闯祸了。"
+        },
+        {
+          "en": "La verdad, me daba pereza, pero ya había pagado un dineral.",
+          "zh": "说实话，我懒得去，可我已经交了一大笔钱。"
+        },
+        {
+          "en": "Estaba petado y yo no tenía ni idea de máquinas.",
+          "zh": "里面挤满了人，而我对器械完全不懂。"
+        },
+        {
+          "en": "La monitora era muy borde, así que pasé de preguntarle.",
+          "zh": "女教练态度特别冲，我就懒得问她了。"
+        }
+      ],
+      [
+        {
+          "en": "Entonces vi a un chico muy mono con una máquina.",
+          "zh": "然后我看见一个长得好可爱的男生，正在弄一台器械。"
+        },
+        {
+          "en": "Levantaba una pieza, la giraba y la dejaba en el suelo.",
+          "zh": "他举起一个零件，转一转，再放到地上。"
+        },
+        {
+          "en": "Pensé: \"A lo mejor es un ejercicio nuevo.\"",
+          "zh": "我心想：“说不定这是什么新动作。”"
+        },
+        {
+          "en": "Cogí otra pieza y lo copié a tope diez minutos.",
+          "zh": "我拿起另一个零件，铆足了劲跟着他练了十分钟。"
+        },
+        {
+          "en": "Él me miraba y yo, te lo juro, estaba encantada.",
+          "zh": "他看着我，而我呢，我发誓，心里美滋滋的。"
+        }
+      ],
+      [
+        {
+          "en": "Al final me dijo: \"Oye, ¿me das esa pieza? Es la última.\"",
+          "zh": "最后他对我说：“哎，那个零件能给我吗？就差这一个了。”"
+        },
+        {
+          "en": "¡Madre mía, era el técnico y estaba arreglando la máquina!",
+          "zh": "我的天哪，他是维修师傅，正在修那台器械！"
+        },
+        {
+          "en": "Nos reímos un montón y el viernes vamos a tomar algo.",
+          "zh": "我们俩笑了好久，星期五要一起去喝点东西。"
+        },
+        {
+          "en": "Eso sí, hoy estoy molida.",
+          "zh": "不过话说回来，我今天累瘫了。"
+        },
+        {
+          "en": "Bueno, te llamo luego, que entro en el curro. ¡Un beso!",
+          "zh": "好啦，回头打给你，我要进去上班了。亲一个！"
+        }
+      ]
+    ],
+    "forms": {
+      "tía": "la tía",
+      "audio": "el audio",
+      "flipar": "flipar",
+      "lié": "liarla",
+      "verdad": "la verdad",
+      "pereza": "la pereza",
+      "dineral": "el dineral",
+      "petado": "petado",
+      "idea": "ni idea",
+      "borde": "borde",
+      "pasé": "pasar de",
+      "mono": "mono",
+      "mejor": "a lo mejor",
+      "tope": "a tope",
+      "juro": "te lo juro",
+      "oye": "oye",
+      "madre": "madre mía",
+      "mía": "madre mía",
+      "montón": "un montón",
+      "tomar": "tomar algo",
+      "algo": "tomar algo",
+      "molida": "molido",
+      "bueno": "bueno",
+      "llamo": "te llamo luego",
+      "luego": "te llamo luego",
+      "curro": "el curro",
+      "beso": "un beso"
+    }
+  }
+]

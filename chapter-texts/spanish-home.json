@@ -1,0 +1,395 @@
+[
+  {
+    "id": "es-hogar-el-robot-de-leo",
+    "language": "es",
+    "dict": "spanish-home",
+    "from": "la puerta",
+    "to": "el pósit",
+    "title": "El robot de Leo",
+    "titleZh": "莱奥的机器人",
+    "words": {
+      "fregar los platos": "洗碗（现在时 e 变 ie；变位时拼写有变化）",
+      "hacer la colada": "洗衣服（不规则；拉美说 lavar la ropa）",
+      "barrer": "扫（地）",
+      "quitar el polvo": "擦灰，掸灰",
+      "sacar la basura": "倒垃圾（变位时拼写有变化）",
+      "el robot aspirador": "扫地机器人（复数两个词都变）",
+      "la escoba": "扫帚",
+      "la fregona": "拖把（拉美说 el trapeador 等）",
+      "el sofá": "沙发",
+      "el pasillo": "走廊，过道",
+      "la pared": "墙，墙壁",
+      "la cocina": "厨房；烹饪；炉灶",
+      "el comedero": "（宠物的）食盆",
+      "el pienso": "（猫狗等的）干粮，饲料",
+      "la nevera": "冰箱（也说 el frigorífico）",
+      "el jarrón": "花瓶（复数 -es，不带重音符号）",
+      "la maceta": "花盆",
+      "el suelo": "地面，地板；土地",
+      "la alfombra": "地毯",
+      "atascado": "堵住的，卡住的",
+      "la silla": "椅子",
+      "el recogedor": "簸箕（复数 -es；拉美多说 la pala）",
+      "el cubo": "水桶，桶（拉美多说 el balde、la cubeta）",
+      "el trapo": "抹布，旧布",
+      "el pósit": "便利贴（复数 -s）"
+    },
+    "text": [
+      [
+        {
+          "en": "Los sábados limpiamos la casa entre los tres: Marta, Leo y yo.",
+          "zh": "每个星期六，我们三个人一起打扫屋子：玛尔塔、莱奥和我。"
+        },
+        {
+          "en": "Marta friega los platos y yo hago la colada.",
+          "zh": "玛尔塔洗碗，我洗衣服。"
+        },
+        {
+          "en": "A Leo le toca barrer, quitar el polvo y sacar la basura.",
+          "zh": "莱奥负责扫地、擦灰和倒垃圾。"
+        },
+        {
+          "en": "Pero hoy llega con una sorpresa: ha comprado un robot aspirador.",
+          "zh": "可是今天他带来一个惊喜：他买了一台扫地机器人。"
+        },
+        {
+          "en": "\"Adiós a la escoba y a la fregona\", dice desde el sofá.",
+          "zh": "“扫帚和拖把，再见了。”他躺在沙发上说。"
+        }
+      ],
+      [
+        {
+          "en": "El robot sale al pasillo, choca con la pared y entra en la cocina.",
+          "zh": "机器人开进走廊，撞上墙，又进了厨房。"
+        },
+        {
+          "en": "Allí vuelca el comedero del gato, y el pienso llega hasta la nevera.",
+          "zh": "它在那里撞翻了猫的食盆，猫粮一直撒到冰箱边上。"
+        },
+        {
+          "en": "El gato salta del susto y tira un jarrón y dos macetas.",
+          "zh": "猫吓得跳起来，碰倒了一个花瓶和两个花盆。"
+        },
+        {
+          "en": "Hay agua en el suelo y tierra en la alfombra.",
+          "zh": "地板上是水，地毯上是土。"
+        },
+        {
+          "en": "El robot se queda atascado debajo de una silla y pide ayuda.",
+          "zh": "机器人卡在一把椅子底下，喊人帮忙。"
+        }
+      ],
+      [
+        {
+          "en": "Leo busca el recogedor, un cubo y un trapo.",
+          "zh": "莱奥去找簸箕、水桶和抹布。"
+        },
+        {
+          "en": "Limpia durante dos horas, más que nunca.",
+          "zh": "他打扫了两个小时，从来没打扫过这么久。"
+        },
+        {
+          "en": "Por la noche, Marta pega un pósit en el robot.",
+          "zh": "晚上，玛尔塔在机器人身上贴了一张便利贴。"
+        },
+        {
+          "en": "Dice: \"Gracias, pero no nos ayudes más\".",
+          "zh": "上面写着：“谢谢，不过别再帮我们了。”"
+        }
+      ]
+    ],
+    "forms": {
+      "friega": "fregar los platos",
+      "platos": "fregar los platos",
+      "hago": "hacer la colada",
+      "colada": "hacer la colada",
+      "barrer": "barrer",
+      "quitar": "quitar el polvo",
+      "polvo": "quitar el polvo",
+      "sacar": "sacar la basura",
+      "basura": "sacar la basura",
+      "aspirador": "el robot aspirador",
+      "escoba": "la escoba",
+      "fregona": "la fregona",
+      "sofá": "el sofá",
+      "pasillo": "el pasillo",
+      "pared": "la pared",
+      "cocina": "la cocina",
+      "comedero": "el comedero",
+      "pienso": "el pienso",
+      "nevera": "la nevera",
+      "jarrón": "el jarrón",
+      "macetas": "la maceta",
+      "suelo": "el suelo",
+      "alfombra": "la alfombra",
+      "atascado": "atascado",
+      "silla": "la silla",
+      "recogedor": "el recogedor",
+      "cubo": "el cubo",
+      "trapo": "el trapo",
+      "pósit": "el pósit"
+    }
+  },
+  {
+    "id": "es-hogar-el-grifo-del-domingo",
+    "language": "es",
+    "dict": "spanish-home",
+    "from": "los cubiertos",
+    "to": "arrugado",
+    "title": "El grifo del domingo",
+    "titleZh": "星期天的水龙头",
+    "words": {
+      "el grifo": "水龙头（拉美多说 la llave、la canilla）",
+      "el lavabo": "洗手池；洗手间",
+      "gotear": "滴水，漏水",
+      "el baño": "卫生间；洗澡",
+      "la caja de herramientas": "工具箱",
+      "la llave inglesa": "活动扳手",
+      "la tuerca": "螺母",
+      "el tornillo": "螺丝",
+      "el techo": "天花板；屋顶",
+      "el espejo": "镜子",
+      "la báscula": "体重秤；秤",
+      "el papel higiénico": "卫生纸",
+      "la toalla": "毛巾",
+      "la esponja": "海绵；沐浴球",
+      "el albornoz": "浴袍（复数词尾 -ces；拉美多说 la bata de baño）",
+      "el enchufe": "插座；插头",
+      "la luz": "光；灯；电（复数词尾 -ces）",
+      "la linterna": "手电筒",
+      "el cajón": "抽屉（复数 -es，不带重音符号）",
+      "la pila": "电池（干电池）；一堆",
+      "el salón": "客厅；大厅（复数 -es，不带重音符号）",
+      "los alicates": "钳子（也用单数）",
+      "el destornillador": "螺丝刀（复数 -es）",
+      "el cuadro eléctrico": "配电箱，电闸箱"
+    },
+    "text": [
+      [
+        {
+          "en": "El grifo del lavabo gotea desde el lunes, y mi padre no puede dormir.",
+          "zh": "洗手池的水龙头从星期一就开始滴水，我爸爸睡不着觉。"
+        },
+        {
+          "en": "\"Lo arreglo yo\", dice el domingo.",
+          "zh": "“我来修。”他星期天说。"
+        },
+        {
+          "en": "Lleva al baño la caja de herramientas.",
+          "zh": "他把工具箱拿进卫生间。"
+        },
+        {
+          "en": "Con la llave inglesa quita una tuerca, y luego dos tornillos.",
+          "zh": "他用活动扳手拆下一个螺母，接着又拆下两颗螺丝。"
+        }
+      ],
+      [
+        {
+          "en": "De repente, el agua sale con fuerza y llega hasta el techo.",
+          "zh": "突然水猛地喷出来，一直喷到天花板。"
+        },
+        {
+          "en": "Moja el espejo, la báscula y todo el papel higiénico.",
+          "zh": "镜子、体重秤和所有的卫生纸都湿了。"
+        },
+        {
+          "en": "Mi madre trae las toallas, una esponja y hasta su albornoz.",
+          "zh": "我妈妈拿来毛巾、一块海绵，连自己的浴袍都拿来了。"
+        },
+        {
+          "en": "Después se moja un enchufe, y se va la luz.",
+          "zh": "接着一个插座进了水，停电了。"
+        },
+        {
+          "en": "Mi padre busca una linterna en el cajón, pero no tiene pilas.",
+          "zh": "爸爸从抽屉里找手电筒，可是里面没有电池。"
+        }
+      ],
+      [
+        {
+          "en": "Entonces mi abuela viene despacio desde el salón.",
+          "zh": "这时奶奶慢悠悠地从客厅走过来。"
+        },
+        {
+          "en": "Cierra el agua y arregla el grifo con alicates y destornillador.",
+          "zh": "她关掉水闸，用钳子和螺丝刀把水龙头修好了。"
+        },
+        {
+          "en": "Luego seca el enchufe, va al cuadro eléctrico y vuelve la luz.",
+          "zh": "然后她擦干插座，走到配电箱那里，电就来了。"
+        },
+        {
+          "en": "\"Mamá, ¿por qué no has dicho nada antes?\", pregunta mi padre.",
+          "zh": "“妈，你怎么不早说？”爸爸问。"
+        },
+        {
+          "en": "\"Porque en la tele no había nada mejor\", contesta ella.",
+          "zh": "“因为电视上没有更好看的。”她回答。"
+        }
+      ]
+    ],
+    "forms": {
+      "grifo": "el grifo",
+      "lavabo": "el lavabo",
+      "gotea": "gotear",
+      "baño": "el baño",
+      "caja": "la caja de herramientas",
+      "herramientas": "la caja de herramientas",
+      "llave": "la llave inglesa",
+      "inglesa": "la llave inglesa",
+      "tuerca": "la tuerca",
+      "tornillos": "el tornillo",
+      "techo": "el techo",
+      "espejo": "el espejo",
+      "báscula": "la báscula",
+      "papel": "el papel higiénico",
+      "higiénico": "el papel higiénico",
+      "toallas": "la toalla",
+      "esponja": "la esponja",
+      "albornoz": "el albornoz",
+      "enchufe": "el enchufe",
+      "luz": "la luz",
+      "linterna": "la linterna",
+      "cajón": "el cajón",
+      "pilas": "la pila",
+      "salón": "el salón",
+      "alicates": "los alicates",
+      "destornillador": "el destornillador",
+      "cuadro": "el cuadro eléctrico",
+      "eléctrico": "el cuadro eléctrico"
+    }
+  },
+  {
+    "id": "es-hogar-el-canguro-novato",
+    "language": "es",
+    "dict": "spanish-home",
+    "from": "encoger",
+    "to": "cargar el móvil",
+    "title": "El canguro novato",
+    "titleZh": "新手保姆",
+    "words": {
+      "el canguro": "（临时照看孩子的）保姆（阳性，阴性同形；拉美多说 la niñera）；袋鼠",
+      "la libreta": "小本子，笔记本",
+      "el biberón": "奶瓶（复数 -es，不带重音符号；拉美说法不同，如 la mamadera）",
+      "el chupete": "安抚奶嘴",
+      "la cuna": "婴儿床，摇篮",
+      "la cera": "蜡笔；蜡（拉美多说 la crayola、el crayón）",
+      "cambiar el pañal": "换尿布",
+      "remangarse": "卷起袖子（变位时拼写有变化）",
+      "la toallita húmeda": "湿巾",
+      "el body": "（婴儿）连体衣",
+      "del revés": "里外反着；上下颠倒",
+      "el sillón": "单人沙发，扶手椅（复数 -es，不带重音符号）",
+      "el babero": "围兜，口水巾",
+      "la pasta de dientes": "牙膏",
+      "la manga": "袖子",
+      "recoger los juguetes": "收拾玩具（变位时拼写有变化）",
+      "el puzle": "拼图（复数 -s；拉美多说 el rompecabezas）",
+      "los bloques de construcción": "积木",
+      "la plastilina": "橡皮泥",
+      "la cama": "床",
+      "contar un cuento": "讲故事（现在时 o 变 ue）",
+      "el recibidor": "门厅，玄关（复数 -es）",
+      "la manta": "毯子（拉美多说 la cobija、la frazada）",
+      "el peluche": "毛绒玩具"
+    },
+    "text": [
+      [
+        {
+          "en": "Esta noche Óscar es el canguro de sus sobrinos.",
+          "zh": "今晚奥斯卡给外甥和外甥女当保姆。"
+        },
+        {
+          "en": "Su hermana le deja una libreta, dos biberones y el chupete.",
+          "zh": "他姐姐给他留下一个小本子、两个奶瓶和安抚奶嘴。"
+        },
+        {
+          "en": "El bebé duerme en la cuna y Carla, de cinco años, pinta con ceras.",
+          "zh": "宝宝睡在婴儿床里，五岁的卡拉在用蜡笔画画。"
+        },
+        {
+          "en": "\"Tío, tranquilo, yo te ayudo\", le dice.",
+          "zh": "“舅舅，别紧张，我来帮你。”她对他说。"
+        }
+      ],
+      [
+        {
+          "en": "A las ocho el bebé llora y hay que cambiar el pañal.",
+          "zh": "八点钟宝宝哭了，得换尿布。"
+        },
+        {
+          "en": "Óscar se remanga y saca las toallitas húmedas.",
+          "zh": "奥斯卡卷起袖子，拿出湿巾。"
+        },
+        {
+          "en": "Luego le pone un body limpio.",
+          "zh": "然后他给宝宝穿上一件干净的连体衣。"
+        },
+        {
+          "en": "\"Está del revés\", dice Carla.",
+          "zh": "“穿反了。”卡拉说。"
+        },
+        {
+          "en": "Después, el bebé cena en el sillón, con su babero, y se duerme.",
+          "zh": "然后宝宝戴着围兜，在单人沙发上吃了晚饭，睡着了。"
+        },
+        {
+          "en": "Carla se lava los dientes y mancha de pasta la manga de Óscar.",
+          "zh": "卡拉刷牙，把牙膏蹭到了奥斯卡的袖子上。"
+        }
+      ],
+      [
+        {
+          "en": "Los dos recogen los juguetes: el puzle, los bloques y la plastilina.",
+          "zh": "两个人收拾玩具：拼图、积木和橡皮泥。"
+        },
+        {
+          "en": "Luego Óscar se tumba en la cama y le cuenta un cuento.",
+          "zh": "然后奥斯卡躺到床上，给她讲故事。"
+        },
+        {
+          "en": "A medianoche vuelve la madre y encuentra a Carla en el recibidor.",
+          "zh": "半夜妈妈回来，发现卡拉在门厅里。"
+        },
+        {
+          "en": "\"No hagas ruido\", dice la niña.",
+          "zh": "“别出声。”小女孩说。"
+        },
+        {
+          "en": "\"El tío ya duerme: tiene su manta y su peluche\".",
+          "zh": "“舅舅已经睡着了，毯子和毛绒玩具都给他了。”"
+        }
+      ]
+    ],
+    "forms": {
+      "canguro": "el canguro",
+      "libreta": "la libreta",
+      "biberones": "el biberón",
+      "chupete": "el chupete",
+      "cuna": "la cuna",
+      "ceras": "la cera",
+      "cambiar": "cambiar el pañal",
+      "pañal": "cambiar el pañal",
+      "remanga": "remangarse",
+      "toallitas": "la toallita húmeda",
+      "húmedas": "la toallita húmeda",
+      "body": "el body",
+      "revés": "del revés",
+      "sillón": "el sillón",
+      "babero": "el babero",
+      "pasta": "la pasta de dientes",
+      "manga": "la manga",
+      "recogen": "recoger los juguetes",
+      "juguetes": "recoger los juguetes",
+      "puzle": "el puzle",
+      "bloques": "los bloques de construcción",
+      "plastilina": "la plastilina",
+      "cama": "la cama",
+      "cuenta": "contar un cuento",
+      "cuento": "contar un cuento",
+      "recibidor": "el recibidor",
+      "manta": "la manta",
+      "peluche": "el peluche"
+    }
+  }
+]

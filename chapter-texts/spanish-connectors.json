@@ -1,0 +1,355 @@
+[
+  {
+    "id": "es-conectores-carta-al-vecino-de-la-trompeta",
+    "language": "es",
+    "dict": "spanish-connectors",
+    "from": "hoy en día",
+    "to": "lo más importante es",
+    "title": "Carta al vecino de la trompeta",
+    "titleZh": "给吹小号的邻居的信",
+    "words": {
+      "ante todo": "首先，最重要的是",
+      "de hecho": "事实上（用事实证实或加强前一句）",
+      "sin embargo": "然而，可是",
+      "es cierto que": "的确，诚然（+ 陈述式；后文常接 pero）",
+      "porque": "因为",
+      "por lo visto": "看样子，听说（口语；消息来自别人或迹象）",
+      "no cabe duda": "毫无疑问（+ de que + 陈述式）",
+      "ahora bien": "不过，但话说回来（先承认，再提出保留）",
+      "cada vez que": "每次，每当（说将来的事 + 虚拟式）",
+      "además": "此外，而且",
+      "por eso": "所以，因此（口语和书面都行）",
+      "siempre y cuando": "只要，前提是（+ 虚拟式；条件意味更强）",
+      "por si": "以防，万一（多 + 陈述式）",
+      "eso sí": "不过有一点（补充一个限制，多用于口语）",
+      "en fin": "总之，好了（口语；收尾或表示无奈）",
+      "lo más importante es": "最重要的是（+ 动词原形，或 que）",
+      "por cierto": "对了，顺便说一句（插入新话题，多用于口语）"
+    },
+    "text": [
+      [
+        {
+          "en": "Querido Julián: ante todo, quiero decirte que me encanta la música.",
+          "zh": "亲爱的胡利安：首先，我想告诉你，我很喜欢音乐。"
+        },
+        {
+          "en": "De hecho, yo tocaba el piano cuando era joven.",
+          "zh": "事实上，我年轻时弹过钢琴。"
+        },
+        {
+          "en": "Sin embargo, una trompeta a las siete de la mañana es otra cosa.",
+          "zh": "然而，早上七点的小号就是另一回事了。"
+        }
+      ],
+      [
+        {
+          "en": "Es cierto que necesitas practicar, porque pronto tienes un concierto.",
+          "zh": "的确，你需要练习，因为你很快就有一场音乐会。"
+        },
+        {
+          "en": "Por lo visto, tu profesora está contenta, y no cabe duda de que tienes pulmones de acero.",
+          "zh": "听说你的老师挺满意，而且毫无疑问，你有一副铁打的肺。"
+        },
+        {
+          "en": "Ahora bien, mi nieto se despierta y llora cada vez que empiezas.",
+          "zh": "不过话说回来，每次你一开始吹，我的小孙子就会醒来大哭。"
+        },
+        {
+          "en": "Además, el perro del segundo canta contigo, y canta fatal.",
+          "zh": "此外，三楼的狗还跟着你一起唱，唱得难听极了。"
+        }
+      ],
+      [
+        {
+          "en": "Por eso te propongo un trato.",
+          "zh": "所以我提议咱们做个约定。"
+        },
+        {
+          "en": "Puedes tocar por la tarde, siempre y cuando termines antes de las nueve.",
+          "zh": "你可以下午吹，只要九点以前结束就行。"
+        },
+        {
+          "en": "También te dejo las llaves de mi garaje, por si quieres tocar más fuerte.",
+          "zh": "我还可以把我车库的钥匙借给你，以防你想吹得更响。"
+        },
+        {
+          "en": "Eso sí, el perro va contigo.",
+          "zh": "不过有一点，那条狗得跟你一起去。"
+        }
+      ],
+      [
+        {
+          "en": "En fin, lo más importante es seguir siendo amigos.",
+          "zh": "总之，最重要的是继续做朋友。"
+        },
+        {
+          "en": "Por cierto, mi hija se casa en mayo y todavía no tenemos músicos.",
+          "zh": "对了，我女儿五月结婚，我们还没找到乐手。"
+        },
+        {
+          "en": "¿Conoces a alguien que toque la trompeta?",
+          "zh": "你认识会吹小号的人吗？"
+        }
+      ]
+    ],
+    "forms": {
+      "ante": "ante todo",
+      "todo": "ante todo",
+      "hecho": "de hecho",
+      "embargo": "sin embargo",
+      "porque": "porque",
+      "visto": "por lo visto",
+      "cabe": "no cabe duda",
+      "duda": "no cabe duda",
+      "ahora": "ahora bien",
+      "bien": "ahora bien",
+      "cada": "cada vez que",
+      "vez": "cada vez que",
+      "además": "además",
+      "siempre": "siempre y cuando",
+      "fin": "en fin",
+      "importante": "lo más importante es"
+    }
+  },
+  {
+    "id": "es-conectores-la-caja-de-los-moviles",
+    "language": "es",
+    "dict": "spanish-connectors",
+    "from": "pero",
+    "to": "al fin y al cabo",
+    "title": "La caja de los móviles",
+    "titleZh": "装手机的盒子",
+    "words": {
+      "en los últimos años": "近年来（动词常用现在完成时）",
+      "la mayoría de": "大多数（+ 冠词 + 复数名词；动词多用复数）",
+      "por lo tanto": "因此（多用于正式场合和推理）",
+      "con el fin de": "目的是，为了（+ 动词原形；接句子用 de que + 虚拟式）",
+      "a primera vista": "乍一看（后文常有转折）",
+      "por su parte": "至于他（那一方），他那边（引出另一方）",
+      "en caso de": "如遇，万一发生（+ 名词或动词原形）",
+      "aunque": "虽然（+ 陈述式）；即使（+ 虚拟式）",
+      "es decir": "也就是说，即",
+      "a medida que": "随着，逐渐（+ 陈述式；说将来的事 + 虚拟式）",
+      "incluso": "甚至，连",
+      "no creo que": "我不认为（+ 虚拟式）",
+      "pero": "但是",
+      "al fin y al cabo": "毕竟，说到底（给出理由）",
+      "a pesar de": "尽管，不顾（+ 名词或动词原形）",
+      "sino": "而是（前面必须有否定；后接名词、动词原形等）",
+      "desde entonces": "从那时起"
+    },
+    "text": [
+      [
+        {
+          "en": "En los últimos años, las cenas de mi familia se han vuelto silenciosas.",
+          "zh": "近年来，我们家的晚饭变得很安静。"
+        },
+        {
+          "en": "La mayoría de nosotros mirábamos la pantalla.",
+          "zh": "我们大多数人都看着屏幕。"
+        },
+        {
+          "en": "Por lo tanto, hace dos meses puse una caja con el fin de guardar los móviles.",
+          "zh": "因此，两个月前我放了一个盒子，用来收手机。"
+        }
+      ],
+      [
+        {
+          "en": "A primera vista, era una idea perfecta.",
+          "zh": "乍一看，这是个完美的主意。"
+        },
+        {
+          "en": "Mi hijo Leo, por su parte, no estaba contento.",
+          "zh": "至于我儿子莱奥，他并不高兴。"
+        },
+        {
+          "en": "\"¿Y en caso de emergencia?\", preguntó, aunque sus únicas emergencias son los videojuegos.",
+          "zh": "“那万一有急事呢？”他问，虽然他唯一的急事就是电子游戏。"
+        },
+        {
+          "en": "Los primeros días fueron difíciles, es decir, solo se oían las cucharas.",
+          "zh": "头几天很难熬，也就是说，只听得见勺子的声音。"
+        },
+        {
+          "en": "A medida que pasaban las semanas, empezamos a contar historias.",
+          "zh": "随着时间一周周过去，我们开始讲故事。"
+        },
+        {
+          "en": "Incluso Leo nos habló de una chica.",
+          "zh": "连莱奥都跟我们说起了一个女孩。"
+        }
+      ],
+      [
+        {
+          "en": "No creo que los móviles sean malos, pero en la mesa sobran.",
+          "zh": "我不认为手机是坏东西，但它在餐桌上是多余的。"
+        },
+        {
+          "en": "Al fin y al cabo, la sopa no necesita fotos.",
+          "zh": "毕竟，汤不需要拍照。"
+        }
+      ],
+      [
+        {
+          "en": "A pesar de mis bonitas palabras, debo confesar una cosa.",
+          "zh": "尽管我说得好听，我还得坦白一件事。"
+        },
+        {
+          "en": "La semana pasada sonó un móvil que no estaba en la caja, sino en mi bolsillo.",
+          "zh": "上星期有一部手机响了，它不在盒子里，而是在我的口袋里。"
+        },
+        {
+          "en": "Desde entonces, Leo me registra antes de cenar.",
+          "zh": "从那时起，莱奥每次吃晚饭前都要搜我的身。"
+        }
+      ]
+    ],
+    "forms": {
+      "últimos": "en los últimos años",
+      "años": "en los últimos años",
+      "mayoría": "la mayoría de",
+      "tanto": "por lo tanto",
+      "primera": "a primera vista",
+      "vista": "a primera vista",
+      "parte": "por su parte",
+      "caso": "en caso de",
+      "aunque": "aunque",
+      "decir": "es decir",
+      "medida": "a medida que",
+      "incluso": "incluso",
+      "creo": "no creo que",
+      "pero": "pero",
+      "cabo": "al fin y al cabo",
+      "pesar": "a pesar de",
+      "sino": "sino",
+      "desde": "desde entonces",
+      "entonces": "desde entonces"
+    }
+  },
+  {
+    "id": "es-conectores-en-defensa-de-la-siesta",
+    "language": "es",
+    "dict": "spanish-connectors",
+    "from": "como mínimo",
+    "to": "por todo ello",
+    "title": "En defensa de la siesta",
+    "titleZh": "为午睡辩护",
+    "words": {
+      "hoy en día": "如今，现在（常用于开头引题）",
+      "según": "根据，按照；据……说（后接“我、你”时用 yo、tú）",
+      "uno de cada tres": "每三个里有一个（数字可换；阴性第一个词变 una）",
+      "en mi opinión": "在我看来，我认为",
+      "en primer lugar": "首先，第一（列举理由的第一条）",
+      "en segundo lugar": "其次，第二（用于列举）",
+      "prácticamente": "几乎，差不多",
+      "por último": "最后（列举的最后一条）",
+      "mientras": "当……的时候（+ 陈述式）；只要（+ 虚拟式）；同时",
+      "por supuesto": "当然",
+      "en contra de": "反对；与……相反（+ 名词或动词原形）",
+      "sostener": "坚持认为，主张；支撑（不规则）",
+      "en parte": "部分地，有一部分是",
+      "tener razón": "有道理，说得对",
+      "no obstante": "然而，不过（书面语）",
+      "en vez de": "而不是，不……反而（+ 名词或动词原形）",
+      "gracias a": "多亏，由于（+ 名词；用于好结果）",
+      "sumamente": "极其，非常（书面语）",
+      "en resumen": "概括地说，总之（简要重述前文）",
+      "sino": "而是（前面必须有否定；后接名词、动词原形等）",
+      "ya que": "既然，因为（+ 陈述式；原因多是对方已知的）",
+      "de momento": "目前，暂时（以后可能会变）"
+    },
+    "text": [
+      [
+        {
+          "en": "Compañeros, hoy en día todos dormimos poco y tomamos demasiado café.",
+          "zh": "各位同事，如今我们大家都睡得太少，咖啡喝得太多。"
+        },
+        {
+          "en": "Según mis cuentas, uno de cada tres empleados bosteza en las reuniones.",
+          "zh": "根据我的统计，每三个员工里就有一个在开会时打哈欠。"
+        },
+        {
+          "en": "En mi opinión, esta oficina necesita una sala para la siesta.",
+          "zh": "在我看来，这个办公室需要一间午睡室。"
+        }
+      ],
+      [
+        {
+          "en": "En primer lugar, una persona descansada comete menos errores.",
+          "zh": "首先，休息好的人犯的错更少。"
+        },
+        {
+          "en": "En segundo lugar, un sofá viejo no cuesta prácticamente nada.",
+          "zh": "其次，一张旧沙发几乎不花什么钱。"
+        },
+        {
+          "en": "Por último, nadie dice tonterías mientras duerme.",
+          "zh": "最后，没有人会在睡觉的时候说蠢话。"
+        }
+      ],
+      [
+        {
+          "en": "Por supuesto, hay gente en contra de mi propuesta.",
+          "zh": "当然，也有人反对我的提议。"
+        },
+        {
+          "en": "El director sostiene que aquí venimos a trabajar, y en parte tiene razón.",
+          "zh": "主任坚持认为，我们来这里是工作的，他说得也有一部分道理。"
+        },
+        {
+          "en": "No obstante, ayer lo encontré en su despacho con los ojos cerrados.",
+          "zh": "不过，昨天我发现他在自己的办公室里闭着眼睛。"
+        },
+        {
+          "en": "En vez de despertarlo, le puse una manta.",
+          "zh": "我没有叫醒他，而是给他盖了条毯子。"
+        },
+        {
+          "en": "Gracias a esa siesta, por la tarde estuvo sumamente amable con todos.",
+          "zh": "多亏那次午睡，他下午对所有人都极其和气。"
+        }
+      ],
+      [
+        {
+          "en": "En resumen, descansar no es perder el tiempo, sino ganarlo.",
+          "zh": "总之，休息不是浪费时间，而是赢得时间。"
+        },
+        {
+          "en": "¿No me creéis?",
+          "zh": "你们不相信我？"
+        },
+        {
+          "en": "Pues preguntad al director, pero más tarde, ya que de momento está dormido en la última fila.",
+          "zh": "那就去问主任吧，不过得晚一点，因为他目前正在最后一排睡着呢。"
+        }
+      ]
+    ],
+    "forms": {
+      "hoy": "hoy en día",
+      "día": "hoy en día",
+      "según": "según",
+      "uno": "uno de cada tres",
+      "cada": "uno de cada tres",
+      "tres": "uno de cada tres",
+      "opinión": "en mi opinión",
+      "primer": "en primer lugar",
+      "segundo": "en segundo lugar",
+      "prácticamente": "prácticamente",
+      "último": "por último",
+      "mientras": "mientras",
+      "supuesto": "por supuesto",
+      "contra": "en contra de",
+      "sostiene": "sostener",
+      "parte": "en parte",
+      "tiene": "tener razón",
+      "razón": "tener razón",
+      "obstante": "no obstante",
+      "vez": "en vez de",
+      "gracias": "gracias a",
+      "sumamente": "sumamente",
+      "resumen": "en resumen",
+      "sino": "sino",
+      "momento": "de momento"
+    }
+  }
+]

@@ -1,0 +1,396 @@
+[
+  {
+    "id": "fr-prepositions-le-perroquet-de-mme-colin",
+    "language": "fr",
+    "dict": "french-verb-prepositions",
+    "from": "s'habituer à",
+    "to": "s'occuper de",
+    "title": "Le perroquet de Mme Colin",
+    "titleZh": "科兰太太的鹦鹉",
+    "words": {
+      "quitter": "离开；与……分手（直接带宾语，不加介词）",
+      "ravi de": "非常高兴，乐意（+ 名词或动词不定式）",
+      "s'occuper de": "照顾；负责（+ 名词或人）",
+      "faire attention à": "注意，当心（+ 名词）",
+      "risquer de": "有可能会（坏事）（+ 动词不定式）",
+      "compter sur": "指望，依靠（+ 人或名词）",
+      "s'attendre à": "料到，预计会（+ 名词或动词不定式）",
+      "avoir peur de": "害怕（+ 名词或动词不定式）",
+      "empêcher de": "阻止，使不能（人放前面作宾语，+ 动词不定式）",
+      "avoir du mal à": "很难做到，做起来吃力（+ 动词不定式）",
+      "décider de": "决定（+ 动词不定式）",
+      "téléphoner à": "给……打电话（+ 人）",
+      "se plaindre de": "抱怨（+ 名词或人）（不规则）",
+      "manquer de": "缺少，不够（+ 不带冠词的名词）",
+      "sensible à": "对……敏感，容易被……打动（+ 名词）",
+      "jouer de": "演奏（+ 乐器）",
+      "arrêter de": "停止，不再（+ 动词不定式）",
+      "se mettre à": "开始，着手（突然或正式）（+ 动词不定式）（不规则）",
+      "s'habituer à": "习惯，适应（+ 名词或动词不定式）",
+      "finir par": "最后终于，到头来（+ 动词不定式）",
+      "revenir de": "从……回来（+ 地点）（不规则）",
+      "remercier de": "感谢（人放前面作宾语，+ 名词或动词不定式）",
+      "être sur le point de": "即将，正要（+ 动词不定式）",
+      "avoir honte de": "为……感到羞耻（+ 名词或动词不定式）"
+    },
+    "text": [
+      [
+        {
+          "en": "Mme Colin, ma voisine, quitte la ville pour une semaine.",
+          "zh": "我的邻居科兰太太要离开这座城市一个星期。"
+        },
+        {
+          "en": "Je suis ravi de m'occuper de Victor, son perroquet.",
+          "zh": "我很乐意照顾她的鹦鹉维克托。"
+        },
+        {
+          "en": "\"Faites attention à vos paroles\", dit-elle, \"il risque de tout répéter.\"",
+          "zh": "“您说话要当心，”她说，“它可能什么都会学舌。”"
+        },
+        {
+          "en": "\"Vous pouvez compter sur moi\", dis-je.",
+          "zh": "“您可以放心交给我。”我说。"
+        }
+      ],
+      [
+        {
+          "en": "Je m'attends à une semaine tranquille, mais Victor a peur du noir.",
+          "zh": "我以为会过上安静的一周，可是维克托怕黑。"
+        },
+        {
+          "en": "Ses cris m'empêchent de dormir, et j'ai du mal à travailler.",
+          "zh": "它的叫声吵得我没法睡觉，我很难工作。"
+        },
+        {
+          "en": "Je décide de téléphoner à ma mère pour me plaindre de lui.",
+          "zh": "我决定给妈妈打电话抱怨它。"
+        },
+        {
+          "en": "\"Il manque de compagnie. Les perroquets sont sensibles à la musique.\"",
+          "zh": "“它缺少陪伴。鹦鹉很容易被音乐打动。”"
+        }
+      ],
+      [
+        {
+          "en": "Je joue de la guitare : il arrête de crier et se met à danser.",
+          "zh": "我弹起吉他：它不再叫了，还跳起舞来。"
+        },
+        {
+          "en": "Je m'habitue à sa présence et finis par l'aimer.",
+          "zh": "我习惯了有它在，最后喜欢上了它。"
+        }
+      ],
+      [
+        {
+          "en": "Dimanche, Mme Colin revient de la plage et me remercie de mon aide.",
+          "zh": "星期天，科兰太太从海边回来，感谢我的帮助。"
+        },
+        {
+          "en": "Je suis sur le point de partir quand Victor crie avec ma voix.",
+          "zh": "我正要走，维克托突然用我的声音喊了起来。"
+        },
+        {
+          "en": "\"Maman, cet oiseau est horrible !\"",
+          "zh": "“妈妈，这只鸟太可怕了！”"
+        },
+        {
+          "en": "J'ai honte de mes paroles, mais Mme Colin rit : \"Avec ma voix, il dit bien pire !\"",
+          "zh": "我为自己说过的话感到羞愧，科兰太太却笑了：“用我的声音，它说的话难听多了！”"
+        }
+      ]
+    ],
+    "forms": {
+      "quitte": "quitter",
+      "ravi": "ravi de",
+      "m'occuper": "s'occuper de",
+      "faites": "faire attention à",
+      "attention": "faire attention à",
+      "risque": "risquer de",
+      "compter": "compter sur",
+      "m'attends": "s'attendre à",
+      "peur": "avoir peur de",
+      "m'empêchent": "empêcher de",
+      "mal": "avoir du mal à",
+      "décide": "décider de",
+      "téléphoner": "téléphoner à",
+      "plaindre": "se plaindre de",
+      "manque": "manquer de",
+      "sensibles": "sensible à",
+      "joue": "jouer de",
+      "arrête": "arrêter de",
+      "met": "se mettre à",
+      "m'habitue": "s'habituer à",
+      "finis": "finir par",
+      "revient": "revenir de",
+      "remercie": "remercier de",
+      "point": "être sur le point de",
+      "honte": "avoir honte de"
+    }
+  },
+  {
+    "id": "fr-prepositions-le-role-de-l-arbre",
+    "language": "fr",
+    "dict": "french-verb-prepositions",
+    "from": "s'occuper à",
+    "to": "sûr de",
+    "title": "Le rôle de l'arbre",
+    "titleZh": "演一棵树",
+    "words": {
+      "rêver de": "梦想，渴望；梦见（+ 名词或动词不定式）",
+      "s'inscrire à": "报名参加（+ 课程、活动）（不规则）",
+      "proche de": "离……近，与……亲近（+ 名词或人）",
+      "espérer": "希望（直接加动词不定式，不加介词）（变位时拼写有变化）",
+      "sévère avec": "对……严厉（+ 人）",
+      "déçu de": "对……失望（+ 名词或动词不定式）",
+      "faire semblant de": "假装（+ 动词不定式）",
+      "s'entraîner à": "练习，训练（+ 动词不定式）",
+      "essayer de": "试着，尽量（+ 动词不定式）（变位时拼写有变化）",
+      "s'amuser à": "以……取乐，闹着玩地做（+ 动词不定式）",
+      "accepter de": "同意，愿意（+ 动词不定式）",
+      "couvert de": "覆盖着（+ 名词）",
+      "plein de": "充满，满是（+ 不带冠词的名词）",
+      "cesser de": "停下来不做（较正式）（+ 动词不定式）",
+      "commencer à": "开始（+ 动词不定式）（变位时拼写有变化）",
+      "avoir l'air de": "看上去像，好像（+ 动词不定式）",
+      "chercher": "找，寻找（直接带宾语，不加介词）",
+      "oser": "敢，敢于（直接加动词不定式，不加介词）",
+      "se mettre à": "开始，着手（突然或正式）（+ 动词不定式）（不规则）",
+      "parler de": "谈到，说起（+ 话题）",
+      "se souvenir de": "记得，想起（+ 名词或人）（不规则）",
+      "tenir à": "珍视；一定要（+ 名词或动词不定式）（不规则）",
+      "féliciter": "向……祝贺（直接带宾语，不加介词）",
+      "fier de": "为……自豪（+ 名词、人或动词不定式）"
+    },
+    "text": [
+      [
+        {
+          "en": "Basile rêve de devenir acteur.",
+          "zh": "巴西勒梦想成为演员。"
+        },
+        {
+          "en": "Il s'inscrit à un cours de théâtre proche de chez lui.",
+          "zh": "他报名参加了一个离家很近的戏剧班。"
+        },
+        {
+          "en": "Il espère jouer le prince, mais Mme Roche est sévère avec ses élèves.",
+          "zh": "他希望演王子，可是罗什老师对学生很严厉。"
+        },
+        {
+          "en": "\"Toi, tu seras l'arbre\", dit-elle.",
+          "zh": "“你，你演树。”她说。"
+        },
+        {
+          "en": "Basile est déçu de ce choix, mais fait semblant de sourire.",
+          "zh": "巴西勒对这个安排很失望，但装出微笑的样子。"
+        }
+      ],
+      [
+        {
+          "en": "Chaque soir, il s'entraîne à rester immobile.",
+          "zh": "每天晚上，他练习一动不动。"
+        },
+        {
+          "en": "Son chat essaie de grimper sur lui, et son frère s'amuse à l'arroser.",
+          "zh": "他的猫试着爬到他身上，他的兄弟给他浇水闹着玩。"
+        },
+        {
+          "en": "Sa mère accepte de lui coudre un costume couvert de feuilles.",
+          "zh": "他妈妈同意给他缝一套缀满叶子的戏服。"
+        }
+      ],
+      [
+        {
+          "en": "Le grand soir, la salle est pleine de monde.",
+          "zh": "演出那晚，大厅里坐满了人。"
+        },
+        {
+          "en": "Soudain, le prince cesse de parler et commence à trembler.",
+          "zh": "突然，王子不说话了，开始发抖。"
+        },
+        {
+          "en": "Il a l'air de chercher ses mots, et personne n'ose bouger.",
+          "zh": "他好像在想词，谁也不敢动。"
+        },
+        {
+          "en": "L'arbre se met à parler : \"Mon prince, vous me parliez de la princesse ?\"",
+          "zh": "那棵树开口说话了：“我的王子，您刚才在跟我说公主的事吧？”"
+        }
+      ],
+      [
+        {
+          "en": "Le prince se souvient de son texte.",
+          "zh": "王子想起了台词。"
+        },
+        {
+          "en": "Après le spectacle, Mme Roche tient à féliciter Basile.",
+          "zh": "演出结束后，罗什老师一定要向巴西勒道贺。"
+        },
+        {
+          "en": "\"Je suis fière de toi. L'an prochain, tu auras un plus grand rôle : la forêt.\"",
+          "zh": "“我为你感到自豪。明年，你会有一个更大的角色：森林。”"
+        }
+      ]
+    ],
+    "forms": {
+      "rêve": "rêver de",
+      "s'inscrit": "s'inscrire à",
+      "proche": "proche de",
+      "espère": "espérer",
+      "sévère": "sévère avec",
+      "déçu": "déçu de",
+      "fait": "faire semblant de",
+      "semblant": "faire semblant de",
+      "s'entraîne": "s'entraîner à",
+      "essaie": "essayer de",
+      "s'amuse": "s'amuser à",
+      "accepte": "accepter de",
+      "couvert": "couvert de",
+      "pleine": "plein de",
+      "cesse": "cesser de",
+      "commence": "commencer à",
+      "l'air": "avoir l'air de",
+      "chercher": "chercher",
+      "n'ose": "oser",
+      "met": "se mettre à",
+      "parliez": "parler de",
+      "souvient": "se souvenir de",
+      "tient": "tenir à",
+      "féliciter": "féliciter",
+      "fière": "fier de"
+    }
+  },
+  {
+    "id": "fr-prepositions-des-cours-d-italien",
+    "language": "fr",
+    "dict": "french-verb-prepositions",
+    "from": "conscient de",
+    "to": "égal à",
+    "title": "Des cours d'italien",
+    "titleZh": "意大利语课",
+    "words": {
+      "amoureux de": "爱上，喜欢（+ 人）",
+      "penser à": "想着，惦记；想到（+ 名词或人）",
+      "encourager à": "鼓励（人放前面作宾语，+ 动词不定式）（变位时拼写有变化）",
+      "venir de": "来自（+ 地点）；刚刚（+ 动词不定式）（不规则）",
+      "nul en": "（学科）很差，一窍不通（口语）（+ 学科）",
+      "décidé à": "决心已定的（+ 动词不定式）",
+      "suivre": "跟着；上（课）（直接带宾语，不加介词）（不规则）",
+      "apprendre à": "学习做；教（+ 人）（+ 动词不定式）（不规则）",
+      "se priver de": "舍弃，克制自己不享用（+ 名词）",
+      "éviter de": "避免，尽量不（+ 动词不定式）",
+      "s'approcher de": "靠近，走近（+ 名词或人）",
+      "inviter à": "邀请，请（人放前面作宾语，+ 名词或动词不定式）",
+      "regarder": "看，注视（直接带宾语，不加介词）",
+      "répondre à": "回答，回复（+ 人或问题）",
+      "désolé de": "抱歉（+ 动词不定式）",
+      "originaire de": "原籍，出生于（+ 地点）",
+      "fou de": "为……着迷（+ 名词或人）",
+      "avoir envie de": "想要，想做（+ 名词或动词不定式）",
+      "curieux de": "很想知道（+ 动词不定式或名词）",
+      "aider à": "帮（人放前面作宾语，+ 动词不定式）",
+      "visiter": "参观（只用于地方）（直接带宾语，不加介词）",
+      "heureux de": "很高兴，为……感到幸福（+ 名词或动词不定式）",
+      "sûr de": "确信，对……有把握（+ 名词或动词不定式）",
+      "demander": "要，请求（东西）（直接带宾语，不加介词）"
+    },
+    "text": [
+      [
+        {
+          "en": "Simon est amoureux de Giulia, sa collègue à la bibliothèque.",
+          "zh": "西蒙爱上了图书馆的同事朱莉娅。"
+        },
+        {
+          "en": "Il pense à elle toute la journée.",
+          "zh": "他整天都想着她。"
+        },
+        {
+          "en": "Son ami Malik l'encourage à parler : \"Elle vient d'Italie, c'est sûr !\"",
+          "zh": "他的朋友马利克鼓励他开口：“她肯定是意大利人！”"
+        },
+        {
+          "en": "Simon est nul en langues, mais décidé à réussir.",
+          "zh": "西蒙学语言一窍不通，但决心要成功。"
+        }
+      ],
+      [
+        {
+          "en": "Pendant six mois, il suit un cours et apprend à parler avec les mains.",
+          "zh": "整整六个月，他去上课，还学着用手势说话。"
+        },
+        {
+          "en": "Il se prive de télévision et évite de sortir le soir.",
+          "zh": "他不看电视，晚上也尽量不出门。"
+        }
+      ],
+      [
+        {
+          "en": "Enfin, il s'approche du bureau de Giulia et l'invite à dîner, en italien.",
+          "zh": "终于，他走近朱莉娅的办公桌，用意大利语请她吃晚饭。"
+        },
+        {
+          "en": "Elle le regarde longtemps avant de répondre à sa question.",
+          "zh": "她看了他很久，才回答他的问题。"
+        },
+        {
+          "en": "\"Je suis désolée de te décevoir, mais je n'ai rien compris.\"",
+          "zh": "“很抱歉让你失望，可是我一个字也没听懂。”"
+        },
+        {
+          "en": "\"Je suis originaire de Lille. Mes parents sont fous d'opéra, c'est tout !\"",
+          "zh": "“我是里尔人。我父母只是痴迷歌剧罢了！”"
+        }
+      ],
+      [
+        {
+          "en": "Simon a envie de disparaître, mais Giulia sourit.",
+          "zh": "西蒙真想消失，朱莉娅却微微一笑。"
+        },
+        {
+          "en": "\"Je suis curieuse d'apprendre. Tu peux m'aider à commencer ?\"",
+          "zh": "“我倒很想学学。你能帮我入门吗？”"
+        },
+        {
+          "en": "Un an plus tard, ils visitent Rome, heureux d'être ensemble.",
+          "zh": "一年后，他们游览罗马，很高兴能在一起。"
+        },
+        {
+          "en": "Sûr de lui, Simon demande un café en italien.",
+          "zh": "西蒙信心十足地用意大利语要了一杯咖啡。"
+        },
+        {
+          "en": "Le serveur lui répond en français.",
+          "zh": "服务员用法语回答了他。"
+        }
+      ]
+    ],
+    "forms": {
+      "amoureux": "amoureux de",
+      "pense": "penser à",
+      "l'encourage": "encourager à",
+      "vient": "venir de",
+      "d'italie": "venir de",
+      "nul": "nul en",
+      "décidé": "décidé à",
+      "suit": "suivre",
+      "apprend": "apprendre à",
+      "prive": "se priver de",
+      "évite": "éviter de",
+      "s'approche": "s'approcher de",
+      "l'invite": "inviter à",
+      "regarde": "regarder",
+      "répondre": "répondre à",
+      "désolée": "désolé de",
+      "originaire": "originaire de",
+      "fous": "fou de",
+      "d'opéra": "fou de",
+      "envie": "avoir envie de",
+      "curieuse": "curieux de",
+      "d'apprendre": "curieux de",
+      "m'aider": "aider à",
+      "visitent": "visiter",
+      "heureux": "heureux de",
+      "d'être": "heureux de",
+      "demande": "demander"
+    }
+  }
+]
