@@ -1708,8 +1708,8 @@
     {"pos":"v.","zh":"鼓励；支撑","en":"Her friends' support buoyed her up during the hard exam season.","enZh":"朋友们的支持在艰难的考试季里鼓舞着她。","form":"buoyed"}
   ],
   "buoyant": [
-    {"pos":"adj.","zh":"轻快；欢快"},
-    {"pos":"adj.","zh":"有浮力的","en":"Wood is buoyant, so it floats on water.","enZh":"木头有浮力，所以能浮在水面上。"}
+    {"pos":"adj.","zh":"有浮力的"},
+    {"pos":"adj.","zh":"轻快；欢快","en":"The buoyant mood in the room was contagious.","enZh":"房间里轻松欢快的气氛很有感染力。"}
   ],
   "burden": [
     {"pos":"n.","zh":"负担；重担"},
@@ -2368,8 +2368,8 @@
     {"pos":"n.","zh":"氛围；风气","en":"Our team works in a friendly climate.","enZh":"我们团队在融洽的氛围中工作。"}
   ],
   "cling": [
-    {"pos":"v.","zh":"坚持；抱有"},
-    {"pos":"v.","zh":"紧紧抓住；贴紧","en":"The little boy clung to his mother's hand in the crowd.","enZh":"小男孩在人群中紧紧抓着妈妈的手。","form":"clung"}
+    {"pos":"v.","zh":"紧紧抓住；贴紧"},
+    {"pos":"v.","zh":"坚持；抱有","en":"She still clings to the hope that he is alive.","enZh":"她仍然抱着他还活着的希望。","form":"clings"}
   ],
   "clinical": [
     {"pos":"adj.","zh":"临床的"},
@@ -4019,8 +4019,8 @@
     {"pos":"n.","zh":"回报；好处","en":"Learning a language early pays dividends later in life.","enZh":"早学一门外语，将来会带来很多好处。","form":"dividends"}
   ],
   "divine": [
-    {"pos":"adj.","zh":"神圣的；神授的","en":"Ancient people believed the rain was a divine gift.","enZh":"古代人相信雨水是神的恩赐。"},
-    {"pos":"adj.","zh":"极好的；非凡的"}
+    {"pos":"adj.","zh":"神圣的；神授的"},
+    {"pos":"adj.","zh":"极好的；非凡的","en":"That meal was simply divine.","enZh":"那顿饭简直好极了。"}
   ],
   "division": [
     {"pos":"n.","zh":"除法"},
@@ -4210,8 +4210,8 @@
     {"pos":"v.","zh":"有节奏地敲击","en":"He drummed his fingers on the desk.","enZh":"他用手指在桌上有节奏地敲着。","form":"drummed"}
   ],
   "dry": [
-    {"pos":"v.","zh":"弄干；擦干"},
-    {"pos":"adj.","zh":"干燥的；干的","en":"Keep the flour in a dry place.","enZh":"把面粉放在干燥的地方。"},
+    {"pos":"adj.","zh":"干燥的；干的"},
+    {"pos":"v.","zh":"弄干；擦干","en":"He dried himself with a towel.","enZh":"他用毛巾把自己擦干。","form":"dried"},
     {"pos":"adj.","zh":"枯燥的；乏味的","en":"The history lesson was very dry and boring.","enZh":"那节历史课非常枯燥乏味。"}
   ],
   "dub": [
@@ -8053,8 +8053,8 @@
     {"pos":"adj.","zh":"荒僻的；人迹稀少的","en":"We drove along a lonesome road at night.","enZh":"我们晚上开车走在一条人迹稀少的路上。"}
   ],
   "long": [
-    {"pos":"adj.","zh":"长的","en":"This road is very long, so let's take a break.","enZh":"这条路很长，我们休息一下吧。"},
-    {"pos":"adv.","zh":"长时间；多久"}
+    {"pos":"adj.","zh":"长的"},
+    {"pos":"adv.","zh":"长时间；多久","en":"How long will it take to get there?","enZh":"到那儿需要多长时间？"}
   ],
   "look": [
     {"pos":"v.","zh":"看；注视"},
@@ -15519,8 +15519,8 @@
     {"pos":"n.","zh":"礼拜；礼拜仪式","en":"The church holds worship every Sunday morning.","enZh":"这座教堂每个周日早上都举行礼拜。"}
   ],
   "worst": [
-    {"pos":"n.","zh":"最坏的情况"},
-    {"pos":"adj.","zh":"最差的；最糟的","en":"It was the worst day of my life.","enZh":"那是我一生中最糟糕的一天。"}
+    {"pos":"adj.","zh":"最差的；最糟的"},
+    {"pos":"n.","zh":"最坏的情况","en":"You should prepare for the worst.","enZh":"你应该做好最坏的打算。"}
   ],
   "worth": [
     {"pos":"adj.","zh":"值得的"},
