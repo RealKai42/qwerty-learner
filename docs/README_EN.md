@@ -129,7 +129,7 @@ Pick a dictionary and type through its chapters. The words you have typed come b
 
 ### Dictionaries & Custom Import
 
-**700+ built-in dictionaries (690,000+ entries)**, from school textbooks and Chinese college exams to IELTS, TOEFL and GRE, plus words for developers, programming APIs, Japanese, German, Korean and other languages. See [the full range below](#-dictionaries--api-thesaurus).
+**700+ built-in dictionaries (700,000+ entries)**, from school textbooks and Chinese college exams to IELTS, TOEFL and GRE, plus words for developers, programming APIs, Japanese, German, Korean and other languages. See [the full range below](#-dictionaries--api-thesaurus).
 
 If yours is missing, import your own list by pasting text or dragging in an Excel, CSV, TXT or Markdown file. Contributions of more dictionaries are always welcome.
 
@@ -196,6 +196,10 @@ Environment check & one-click install scripts:
 - Environment check: [scripts/pre-check.ps1](../scripts/pre-check.ps1) (Windows) / [scripts/pre-check.sh](../scripts/pre-check.sh) (macOS)
 - Install & start: [scripts/install.ps1](../scripts/install.ps1) (Windows 10 1709+ with `winget`) / [scripts/install.sh](../scripts/install.sh) (macOS with `homebrew`)
 
+## 📜 Changelog
+
+The [changelog](https://qwerty.kaiyi.cool/changelog/en/) has every year of updates since the first commit in January 2021, and the people who made them.
+
 ## 🏆 Honors
 
 - #1 Most-Starred Open-Source Typing Practice Project on GitHub (24,000+ Stars)
@@ -211,7 +215,7 @@ Environment check & one-click install scripts:
 
 ## 📕 Dictionaries & API Thesaurus
 
-Browse all **700+ dictionaries (690,000+ entries)** directly on the site's Dictionary Gallery:
+Browse all **700+ dictionaries (700,000+ entries)** directly on the site's Dictionary Gallery:
 
 | Category                 | Coverage                                                                                                                         |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
@@ -287,6 +291,8 @@ This project is inspired by many other excellent works.
 - **Example Sentences**: Attributed sentences come from [Tatoeba](https://tatoeba.org) contributors under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/); the rest are AI-generated. Full provenance and edits are listed in [examples/README.md](../examples/README.md).
 - **CEFR C1 & C2 Dictionaries**: Word lists are adapted from Octanove Learning Inc.'s [Octanove Vocabulary Profile C1/C2 1.0](https://github.com/openlanguageprofiles/olp-en-cefrj) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (some entries removed, minor spelling edits, definitions and phonetics supplied separately) and are provided under the same license.
 - **Yonsei Korean Dictionaries**: Words and parts of speech are adapted from the [Open Yonsei Korean Vocabulary dataset 0.1.0](https://github.com/Amulopapa67/open-yonsei-korean-vocabulary) by Open Yonsei Korean Vocabulary contributors under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (marks removed from the words, repeated words of a volume merged, words written together split, some typos and parts of speech corrected). The dataset consulted the Basic Korean Dictionary of the National Institute of Korean Language for parts of speech. The Chinese definitions are written by us rather than copied from the dataset, and were compared with it afterwards only to find mistakes. The dictionaries are provided under the same license and are not affiliated with Yonsei University.
+
+- **TOPIK and Goethe Dictionaries**: The words of the TOPIK dictionary and the Korean sentences that name it as their source come from the [Basic Korean Dictionary](https://krdict.korean.go.kr) of the National Institute of Korean Language, under [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/). Sentences that were changed are marked. The Chinese is translated by AI, and these sentences and their translations are provided under the same license. The TOPIK and Goethe dictionaries are not affiliated with the organizers of TOPIK or with the Goethe-Institut.
 
 The sounds of some German words (`public/sounds/de`) are synthetic. They were made with [Piper](https://github.com/OHF-Voice/piper1-gpl) and the [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) voice, whose recordings Thorsten Müller has released under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Those of some Spanish and French words (`public/sounds/es`, `public/sounds/fr`) were made in the same way, with the [davefx](https://github.com/OHF-Voice/voice-datasets) voice ([CC0](https://creativecommons.org/publicdomain/zero/1.0/)) and with a voice trained on the [SIWIS](https://datashare.is.ed.ac.uk/handle/10283/2353) French Speech Synthesis Database ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 

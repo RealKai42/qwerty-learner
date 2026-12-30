@@ -1,3 +1,4 @@
+import ChangelogLink from './ChangelogLink'
 import PayOnPhone from './PayOnPhone'
 import Story from './Story'
 import Thanks from './Thanks'
@@ -218,6 +219,7 @@ function ComputerDonation({ source, scene, amount: chosenAmount, stats, isOpen, 
 
                 {isTouchDevice ? <PayOnPhone amount={amount} codes={codes} onAction={record} /> : <div className="mt-5">{codes}</div>}
                 <p className="mt-3 text-[13px] leading-5 text-muted-foreground">{t('donate.hint')}</p>
+                <ChangelogLink className="mt-1.5" />
 
                 {/* It stays in view too, except on a phone on its side, where it would cover the button to pay. */}
                 <div

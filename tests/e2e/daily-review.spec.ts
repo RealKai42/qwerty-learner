@@ -251,6 +251,10 @@ for (const language of ['zh', 'en']) {
       })
       expect(overlaps, `at ${width}`).toEqual([])
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width)
+      // The name of the dictionary is the way to the others, and is no use as "C…".
+      const name = page.locator('header a[href="/gallery"]').getByText('CET-4', { exact: true })
+      if (width >= 1024)
+        expect(await name.evaluate((element) => element.scrollWidth - element.clientWidth), `at ${width}`).toBeLessThanOrEqual(0)
     }
   })
 }

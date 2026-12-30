@@ -6,7 +6,7 @@ import { FOCUS_RING, ICON_BUTTON, TEXT_LINK } from '@/components/ui/styles'
 import { fontSizeConfigAtom, hotkeyConfigAtom, isTextSelectableAtom } from '@/store'
 import type { PracticeWord } from '@/store/wordBookAtom'
 import type { Word, WordExample, WordNote } from '@/typings'
-import { splitAtWord } from '@/utils/exampleWord'
+import { splitAtWord, toForm } from '@/utils/exampleWord'
 import { formatHotkey } from '@/utils/hotkeys'
 import { examplesFetcher, getExampleUrl, getNotesUrl, getWordLookupKey, notesFetcher } from '@/utils/wordListFetcher'
 import { useAtomValue } from 'jotai'
@@ -57,6 +57,17 @@ export function useDictNote(dictId: string | undefined, wordName: string | undef
   return { notesUrl, notesLoaded: notes !== undefined, isLoading, note }
 }
 
+/** The languages whose sentences say how their word is written there. */
+const LANGUAGES_WITH_FORMS = ['de', 'ko', 'fr', 'es']
+
+/** The sentence in parts, with its word apart. The word of a sentence in Japanese or in code is not looked for. */
+const splitExample = ({ en, text, lang, form }: WordExample, word: string) =>
+  en || (text && lang && LANGUAGES_WITH_FORMS.includes(lang)) ? splitAtWord(en || (text ?? ''), form ?? toForm(word, lang)) : undefined
+
+/** Whether the sentence can be shown in dictation, with a line in place of the word. English sentences have been checked for it. */
+export const canHideWord = (example: WordExample, word: string) =>
+  Boolean(example.en || splitExample(example, word)?.some(({ isWord }) => isWord))
+
 export function useExample(word: Word) {
   const { id } = useWordSource(word)
   return useDictExample(id, word.name, word.notation)
@@ -95,8 +106,7 @@ function Example({ word, words, showTrans, isWordHidden, onHide, onLook }: Examp
 
   // The place is kept while the examples load, and for the words of a mixed list, so that the word does not move.
   const hasExamples = exampleUrl || words.some((item) => getExampleUrl((item as Partial<PracticeWord>).dict ?? ''))
-  const plainExampleText = example && !example.en ? example.ja || example.text : undefined
-  const showSentence = Boolean(example && !(isWordHidden && plainExampleText))
+  const showSentence = Boolean(example && !(isWordHidden && !canHideWord(example, word.name)))
 
   if (!hasExamples && !notesUrl) return null
 
@@ -168,9 +178,8 @@ export function ExampleText({
   action,
 }: ExampleTextProps) {
   const { t } = useTranslation()
-  // In dictation, non-English/code sentences cannot be safely masked by English Latin word splitting.
   const plainText = !example.en ? example.ja || example.text : undefined
-  if (isWordHidden && plainText) return null
+  if (isWordHidden && !canHideWord(example, word)) return null
 
   const hasNotesDict = Boolean(dictId && getNotesUrl(dictId))
   const textLang = example.ja ? 'ja' : example.lang && example.lang !== 'code' ? example.lang : undefined
@@ -187,7 +196,7 @@ export function ExampleText({
             isCodeExample ? 'font-mono text-[calc(16em/18)] phone:text-[0.92em]' : 'text-[calc(17em/18)] phone:text-[1em]'
           }`}
         >
-          {plainText}
+          <Sentence example={example} word={word} isWordHidden={isWordHidden} />
         </p>
       ) : (
         /* The translator of a browser puts its own elements in place of the text. React then fails to change a part of the sentence, so another sentence is another element. */
@@ -226,10 +235,11 @@ export function ExampleText({
 }
 
 function Sentence({ example, word, isWordHidden }: { example: WordExample; word: string; isWordHidden: boolean }) {
-  const form = example.form ?? word.toLowerCase()
+  const parts = splitExample(example, word)
+  if (!parts) return <>{example.ja || example.text}</>
   return (
     <>
-      {splitAtWord(example.en, form).map(({ text, isWord }, index) => {
+      {parts.map(({ text, isWord }, index) => {
         if (!isWord) return text
         if (isWordHidden)
           return (
@@ -245,14 +255,16 @@ function Sentence({ example, word, isWordHidden }: { example: WordExample; word:
   )
 }
 
-function Source({ example: { tatoeba } }: { example: WordExample }) {
+function Source({ example: { tatoeba, krdict } }: { example: WordExample }) {
   const { t } = useTranslation()
   return (
     <Tooltip
       content={
         tatoeba
           ? t(tatoeba.edited ? 'example.tatoebaEdited' : 'example.tatoeba', { author: tatoeba.author, zhAuthor: tatoeba.zhAuthor })
-          : t('example.aiDetail')
+          : krdict
+            ? t(krdict.edited ? 'example.krdictEdited' : 'example.krdict')
+            : t('example.aiDetail')
       }
       placement="bottom"
       className="inline-block text-xs whitespace-nowrap phone:text-[12px]!"
@@ -260,6 +272,15 @@ function Source({ example: { tatoeba } }: { example: WordExample }) {
       {tatoeba ? (
         <a href={`https://tatoeba.org/zh-cn/sentences/show/${tatoeba.id}`} target="_blank" rel="noreferrer" className={TEXT_LINK}>
           {`Tatoeba · ${tatoeba.author}`}
+        </a>
+      ) : krdict ? (
+        <a
+          href={`https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=${krdict.id}`}
+          target="_blank"
+          rel="noreferrer"
+          className={TEXT_LINK}
+        >
+          {t(krdict.edited ? 'example.krdictNameEdited' : 'example.krdictName')}
         </a>
       ) : (
         <span>{t('example.ai')}</span>

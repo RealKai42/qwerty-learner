@@ -6,6 +6,9 @@ const { listDictionaries, loadResource, readJson, readWords } = require('./dicti
 const {
   CODE_LIBRARY,
   DE_LIBRARY,
+  KO_LIBRARY,
+  FR_LIBRARY,
+  ES_LIBRARY,
   ID_LIBRARY,
   JA_LIBRARY,
   KK_LIBRARY,
@@ -19,6 +22,9 @@ const {
   listCodeDictionaries,
   listEnglishDictionaries,
   listGermanDictionaries,
+  listKoreanDictionaries,
+  listFrenchDictionaries,
+  listSpanishDictionaries,
   listIndonesianDictionaries,
   listJapaneseDictionaries,
   listKazakhDictionaries,
@@ -27,7 +33,7 @@ const {
   pickNote,
 } = require('./examples')
 
-const { FOLDER, listChapters, matchTexts, readTexts } = require('./chapterTexts')
+const { FOLDER, listChapters, matchTexts, placeTexts, readTexts } = require('./chapterTexts')
 
 const root = path.join(__dirname, '..')
 const entries = listDictionaries()
@@ -132,9 +138,9 @@ entries
 
 /** Whether the sentence has the word, found as src/utils/exampleWord.ts finds it. */
 const hasWord = (sentence, form) => {
-  if (/^[a-z]+(?:-[a-z]+)*$/.test(form)) return sentence.split(/([A-Za-z]+(?:-[A-Za-z]+)*)/).some((part) => part.toLowerCase() === form)
+  if (/^\p{L}+(?:-\p{L}+)*$/u.test(form)) return sentence.split(/(\p{L}+(?:-\p{L}+)*)/u).some((part) => part.toLowerCase() === form)
   const lower = sentence.toLowerCase()
-  const isLetter = (character) => character !== undefined && /[a-z]/.test(character)
+  const isLetter = (character) => character !== undefined && /\p{L}/u.test(character)
   for (let at = lower.indexOf(form); form && at >= 0; at = lower.indexOf(form, at + 1)) {
     if (!isLetter(lower[at - 1]) && !isLetter(lower[at + form.length])) return true
   }
@@ -218,7 +224,7 @@ Object.entries(readJson(OTHER_MEANINGS)).forEach(([name, others]) => {
 
 /** Whether a sentence contains all parts of a phrase form (string or ordered string[]) at word/hyphen boundaries. */
 const hasPhraseForm = (sentence, form) => {
-  const isWordChar = (character) => character !== undefined && /[a-z-]/.test(character)
+  const isWordChar = (character) => character !== undefined && /[\p{L}-]/u.test(character)
   const parts = Array.isArray(form) ? form : [form]
   if (parts.length === 0) return false
   const lower = sentence.toLowerCase()
@@ -523,6 +529,9 @@ const checkTranslations = (relativePath, definitions) => {
 const trimmedName = ({ name }) => name.trim()
 checkTranslations(JA_LIBRARY, definitionsOf(listJapaneseDictionaries(), jaWordKey))
 checkTranslations(DE_LIBRARY, definitionsOf(listGermanDictionaries(), trimmedName))
+checkTranslations(KO_LIBRARY, definitionsOf(listKoreanDictionaries(), trimmedName))
+checkTranslations(FR_LIBRARY, definitionsOf(listFrenchDictionaries(), trimmedName))
+checkTranslations(ES_LIBRARY, definitionsOf(listSpanishDictionaries(), trimmedName))
 checkTranslations(ID_LIBRARY, definitionsOf(listIndonesianDictionaries(), trimmedName))
 checkTranslations(KK_LIBRARY, definitionsOf(listKazakhDictionaries(), trimmedName))
 
@@ -568,6 +577,39 @@ listGermanDictionaries().forEach(({ url }) =>
   }),
 )
 checkSimpleLibrary(DE_LIBRARY, deWordKeys, 'German', definitionsOf(listGermanDictionaries(), trimmedName))
+
+const koWordKeys = new Set()
+listKoreanDictionaries().forEach(({ url }) =>
+  readWords(url).forEach(({ name }) => {
+    if (typeof name === 'string' && name.trim()) koWordKeys.add(name.trim())
+  }),
+)
+checkSimpleLibrary(KO_LIBRARY, koWordKeys, 'Korean', definitionsOf(listKoreanDictionaries(), trimmedName))
+
+// In French and Spanish the article of a noun changes in a sentence, as in toForm.
+const EXAMPLE_ARTICLES = { [FR_LIBRARY]: /^(?:(?:le|la|les) |l')/, [ES_LIBRARY]: /^(?:el|la|los|las) / }
+;[
+  [FR_LIBRARY, listFrenchDictionaries(), 'French'],
+  [ES_LIBRARY, listSpanishDictionaries(), 'Spanish'],
+].forEach(([relativePath, dictionaries, label]) => {
+  const definitions = definitionsOf(dictionaries, trimmedName)
+  checkSimpleLibrary(relativePath, new Set(definitions.keys()), label, definitions)
+})
+
+// All Korean, French and Spanish sentences, and the German ones with a `form`, show their word apart, and leave it out in dictation.
+;[DE_LIBRARY, KO_LIBRARY, FR_LIBRARY, ES_LIBRARY].forEach((relativePath) =>
+  Object.entries(readJson(relativePath)).forEach(([key, entry]) =>
+    [entry, ...(entry.other ?? [])].forEach(({ text, form, krdict }) => {
+      const position = `the example of ${key} in ${relativePath}`
+      if (text && (form || relativePath !== DE_LIBRARY)) {
+        const parts = form ?? key.replace(EXAMPLE_ARTICLES[relativePath] ?? /^$/, '').toLowerCase()
+        if (!(Array.isArray(parts) || /\s/.test(parts) ? hasPhraseForm : hasWord)(text, parts))
+          errors.push(`${position} does not contain ${JSON.stringify(parts)}`)
+      }
+      if (krdict && !(Number.isInteger(krdict.id) && krdict.id > 0)) errors.push(`${position} has no complete source`)
+    }),
+  ),
+)
 
 const idWordKeys = new Set()
 listIndonesianDictionaries().forEach(({ url }) =>
@@ -711,16 +753,29 @@ readTexts().forEach(({ id, title, titleZh, words, text, ...rest }) => {
   })
 })
 // A chapter whose words have moved can lose its text. It then needs another one, or the text can go.
-const cet4 = entries.find(({ id }) => id === 'cet4')
-const cet4Chapters = listChapters(cet4, readWords(cet4.url))
-const withText = Object.keys(
-  matchTexts(
-    readTexts().filter(({ language }) => !language),
-    cet4Chapters,
-  ),
-).length
-const textCount = readJson(`${FOLDER}/cet4.json`).length
-if (withText < textCount) errors.push(`chapter texts: cet4 has ${textCount} texts, but only ${withText} chapters find one`)
+// A file of texts has the id of the dictionary that they were written for.
+const chapterTexts = readTexts()
+fs.readdirSync(path.join(root, FOLDER))
+  .filter((file) => file.endsWith('.json'))
+  .forEach((file) => {
+    const dictionary = entries.find(({ id }) => id === path.basename(file, '.json'))
+    if (!dictionary) return errors.push(`${FOLDER}/${file} is not named after a dictionary`)
+    const chapters = listChapters(dictionary, readWords(dictionary.url))
+    const found =
+      dictionary.language === 'en'
+        ? matchTexts(
+            chapterTexts.filter(({ language }) => !language),
+            chapters,
+          )
+        : placeTexts(
+            chapterTexts.filter(({ dict }) => dict === dictionary.id),
+            chapters,
+          )
+    const offered = new Set(Object.values(found).map(({ id }) => id))
+    readJson(path.join(FOLDER, file)).forEach(({ id }) => {
+      if (!offered.has(id)) errors.push(`${FOLDER}/${file}: no chapter of ${dictionary.id} finds the text ${id}`)
+    })
+  })
 
 // The irregular forms of the words, as strings that the card shows. Alternatives have a slash between them.
 Object.entries(readJson('examples/forms.json')).forEach(([name, { v, n, a, m, ...rest }]) => {

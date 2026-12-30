@@ -283,6 +283,8 @@ test('Enter and Space for the results do not close an invitation, and the keyboa
   await page.keyboard.press('Tab')
   await expect(dialog.getByRole('radio', { name: '12' })).toBeFocused()
   await page.keyboard.press('Tab')
+  await expect(dialog.getByRole('link', { name: '看看这些年做了什么' })).toBeFocused()
+  await page.keyboard.press('Tab')
   await expect(dialog.getByRole('button', { name: '下次再说' })).toBeFocused()
   await page.keyboard.press('Enter')
   await expect(dialog).toHaveCount(0)

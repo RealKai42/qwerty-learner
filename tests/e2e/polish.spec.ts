@@ -237,7 +237,7 @@ test('the buttons of the results fit a low window', async ({ page }) => {
   await expect.poll(() => readWord(page)).not.toBe('')
   await page.keyboard.press('Enter')
   await expect(page.getByText('按任意键开始')).toBeHidden()
-  const button = page.getByRole('button', { name: '选择其他词典' })
+  const button = page.getByRole('button', { name: '换词典' })
   for (let i = 0; i < 20 && !(await button.isVisible()); i += 1) {
     const word = await readWord(page)
     await type(page, word)

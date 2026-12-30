@@ -135932,7 +135932,7 @@
     "c": [
       [
         "first cousin",
-        "亲堂"
+        "堂（表）亲"
       ],
       [
         "distant cousin",
@@ -277254,10 +277254,6 @@
     "k": "use",
     "m": "指鞋用复数；作定语用high-heeled。"
   },
-  "high jump": {
-    "k": "use",
-    "m": "俚语 be for the high jump：要挨重罚。"
-  },
   "high lined forehead": {
     "k": "use",
     "m": "lined forehead 指有皱纹的额头"
@@ -322329,10 +322325,6 @@
   },
   "january 14": {
     "none": "直观短语"
-  },
-  "japan": {
-    "k": "use",
-    "m": "小写 japan 指日本漆。"
   },
   "japan meteorological agency[intensity] scale, jma [intensity] scale": {
     "k": "use",
@@ -588628,10 +588620,6 @@
     "k": "use",
     "m": "指伦敦西区剧院区，可类比纽约百老汇。"
   },
-  "the west lake": {
-    "k": "use",
-    "m": "中国西湖常说the West Lake，首字母大写"
-  },
   "the western regions": {
     "k": "use",
     "m": "历史专名“西域”：加the，用复数Regions"
@@ -645783,10 +645771,6 @@
     "k": "use",
     "m": "历史国名（1949–1990），两词首字母均大写。"
   },
-  "west lake": {
-    "k": "use",
-    "m": "湖名首字母大写，通常不加the"
-  },
   "west park road": {
     "k": "use",
     "m": "路名首字母大写，Road 缩写为 Rd。"
@@ -667091,5 +667075,455 @@
     ],
     "k": "spell",
     "m": "结尾是 c，加 -ing 前先加 k"
+  },
+  "WTO": {
+    "c": [
+      [
+        "join the WTO",
+        "加入世贸组织"
+      ],
+      [
+        "a WTO member",
+        "世贸组织成员"
+      ],
+      [
+        "WTO rules",
+        "世贸组织规则"
+      ]
+    ]
+  },
+  "qipao": {
+    "c": [
+      [
+        "a silk qipao",
+        "丝绸旗袍"
+      ],
+      [
+        "wear a qipao",
+        "穿旗袍"
+      ],
+      [
+        "a red qipao",
+        "红色旗袍"
+      ]
+    ]
+  },
+  "Putonghua": {
+    "c": [
+      [
+        "speak Putonghua",
+        "说普通话"
+      ],
+      [
+        "standard Putonghua",
+        "标准普通话"
+      ]
+    ]
+  },
+  "Taijiquan": {
+    "c": [
+      [
+        "practice Taijiquan",
+        "打太极拳"
+      ]
+    ]
+  },
+  "coming-of-age": {
+    "c": [
+      [
+        "a coming-of-age ceremony",
+        "成人礼"
+      ],
+      [
+        "a coming-of-age story",
+        "成长故事"
+      ]
+    ]
+  },
+  "crossbar": {
+    "c": [
+      [
+        "hit the crossbar",
+        "击中横梁"
+      ]
+    ]
+  },
+  "drive-through": {
+    "c": [
+      [
+        "a drive-through window",
+        "免下车窗口"
+      ],
+      [
+        "a drive-through bank",
+        "免下车银行"
+      ]
+    ],
+    "k": "spell",
+    "m": "美式也写作 drive-thru"
+  },
+  "easy-care": {
+    "c": [
+      [
+        "easy-care fabric",
+        "易打理的面料"
+      ]
+    ]
+  },
+  "fearfully": {
+    "c": [
+      [
+        "look fearfully at",
+        "害怕地看着"
+      ],
+      [
+        "wait fearfully",
+        "提心吊胆地等"
+      ]
+    ]
+  },
+  "herd-boy": {
+    "c": [
+      [
+        "a young herd-boy",
+        "小牧童"
+      ]
+    ]
+  },
+  "inlay": {
+    "c": [
+      [
+        "be inlaid with gold",
+        "镶有金子"
+      ],
+      [
+        "gold inlay",
+        "金饰镶嵌"
+      ]
+    ],
+    "k": "use",
+    "m": "过去式和过去分词都是 inlaid"
+  },
+  "poo": {
+    "c": [
+      [
+        "dog poo",
+        "狗的粪便"
+      ]
+    ],
+    "k": "use",
+    "m": "儿童用语，比较随便"
+  },
+  "sanitiser": {
+    "c": [
+      [
+        "hand sanitiser",
+        "手部消毒剂"
+      ]
+    ],
+    "k": "spell",
+    "m": "美式拼写是 sanitizer"
+  },
+  "shortcake": {
+    "c": [
+      [
+        "strawberry shortcake",
+        "草莓酥饼"
+      ]
+    ]
+  },
+  "skydive": {
+    "c": [
+      [
+        "go skydiving",
+        "去跳伞"
+      ]
+    ]
+  },
+  "slideshow": {
+    "c": [
+      [
+        "a photo slideshow",
+        "照片幻灯片"
+      ]
+    ]
+  },
+  "space-age": {
+    "c": [
+      [
+        "space-age technology",
+        "尖端技术"
+      ],
+      [
+        "a space-age design",
+        "极现代的设计"
+      ]
+    ]
+  },
+  "sparkly": {
+    "c": [
+      [
+        "a sparkly dress",
+        "闪亮的裙子"
+      ],
+      [
+        "sparkly shoes",
+        "闪亮的鞋子"
+      ]
+    ]
+  },
+  "tear-stained": {
+    "c": [
+      [
+        "a tear-stained face",
+        "满是泪痕的脸"
+      ],
+      [
+        "a tear-stained letter",
+        "沾满泪水的信"
+      ]
+    ]
+  },
+  "telesurgery": {
+    "c": [
+      [
+        "carry out telesurgery",
+        "实施远程手术"
+      ]
+    ],
+    "k": "split",
+    "m": "tele-（远距离）+ surgery（手术）"
+  },
+  "trilithon": {
+    "c": [
+      [
+        "a stone trilithon",
+        "三石塔"
+      ]
+    ],
+    "k": "split",
+    "m": "tri-（三）+ lith（石头）"
+  },
+  "undying": {
+    "c": [
+      [
+        "undying love",
+        "永恒的爱"
+      ],
+      [
+        "undying gratitude",
+        "永远的感激"
+      ]
+    ]
+  },
+  "unscripted": {
+    "c": [
+      [
+        "an unscripted speech",
+        "即兴演讲"
+      ],
+      [
+        "unscripted television",
+        "无剧本电视节目"
+      ]
+    ],
+    "k": "split",
+    "m": "un-（不）+ script（剧本）+ -ed"
+  },
+  "upwind": {
+    "c": [
+      [
+        "move upwind",
+        "往上风处走"
+      ],
+      [
+        "stay upwind of",
+        "待在……的上风处"
+      ]
+    ],
+    "k": "use",
+    "m": "反义词是 downwind"
+  },
+  "vodcast": {
+    "c": [
+      [
+        "record a vodcast",
+        "录制视频播客"
+      ]
+    ],
+    "k": "split",
+    "m": "video（视频）+ podcast（播客）"
+  },
+  "throwing": {
+    "c": [
+      [
+        "throwing events",
+        "投掷项目"
+      ]
+    ]
+  },
+  "audiobook": {
+    "c": [
+      [
+        "listen to an audiobook",
+        "听有声书"
+      ]
+    ]
+  },
+  "greener": {
+    "c": [
+      [
+        "a greener city",
+        "更环保的城市"
+      ]
+    ]
+  },
+  "listened": {
+    "c": [
+      [
+        "listened to music",
+        "听了音乐"
+      ]
+    ]
+  },
+  "helped": {
+    "c": [
+      [
+        "helped each other",
+        "互相帮助"
+      ]
+    ]
+  },
+  "talked": {
+    "c": [
+      [
+        "talked with",
+        "和……交谈"
+      ]
+    ]
+  },
+  "practised": {
+    "c": [
+      [
+        "practised speaking English",
+        "练习说英语"
+      ]
+    ]
+  },
+  "asked": {
+    "c": [
+      [
+        "asked for help",
+        "请求帮助"
+      ]
+    ]
+  },
+  "answered": {
+    "c": [
+      [
+        "answered the phone",
+        "接了电话"
+      ]
+    ]
+  },
+  "looked": {
+    "c": [
+      [
+        "looked at",
+        "看了"
+      ],
+      [
+        "looked for",
+        "找了"
+      ]
+    ]
+  },
+  "reviewed": {
+    "c": [
+      [
+        "reviewed the lesson",
+        "复习了功课"
+      ]
+    ]
+  },
+  "solved": {
+    "c": [
+      [
+        "solved the puzzle",
+        "解开了谜题"
+      ]
+    ]
+  },
+  "worked": {
+    "c": [
+      [
+        "worked hard",
+        "努力工作"
+      ]
+    ]
+  },
+  "shouted": {
+    "c": [
+      [
+        "shouted for help",
+        "大声呼救"
+      ]
+    ]
+  },
+  "showed": {
+    "c": [
+      [
+        "showed me the way",
+        "给我指了路"
+      ]
+    ]
+  },
+  "lived": {
+    "c": [
+      [
+        "lived with",
+        "和……一起住"
+      ]
+    ]
+  },
+  "believed": {
+    "c": [
+      [
+        "believed in",
+        "相信；信任"
+      ]
+    ]
+  },
+  "dreamily": {
+    "c": [
+      [
+        "smile dreamily",
+        "出神地微笑"
+      ]
+    ]
+  },
+  "cared": {
+    "c": [
+      [
+        "cared for",
+        "照顾"
+      ]
+    ]
+  },
+  "saved": {
+    "c": [
+      [
+        "saved money",
+        "存了钱"
+      ]
+    ]
+  },
+  "poorer": {
+    "c": [
+      [
+        "poorer families",
+        "更贫困的家庭"
+      ]
+    ]
   }
 }

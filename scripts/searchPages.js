@@ -1,7 +1,8 @@
 // What search engines need besides the app: the list pages with a title and an address of their own, the pages of the
-// dictionaries, and the sitemap. See wordListPage.js for the dictionaries.
+// dictionaries, the changelog, and the sitemap. See wordListPage.js for the dictionaries and changelogPage.js for the changelog.
 const fs = require('fs')
 const path = require('path')
+const { CHANGELOG_PAGES, createChangelogPage, readChangelog } = require('./changelogPage')
 const { readJson } = require('./dictionaries')
 const { SITE, WORD_LISTS, createWordListIndex, createWordListPage } = require('./wordListPage')
 
@@ -60,9 +61,13 @@ const createSitemap = () => {
     'wordlist/',
     ...Object.keys(WORD_LISTS).map((address) => `wordlist/${address}/`),
   ]
+  const latest = readChangelog().entries[0].date
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${addresses.map((address) => `  <url><loc>${SITE}${address}</loc></url>`).join('\n')}
+${Object.values(CHANGELOG_PAGES)
+  .map(({ address }) => `  <url><loc>${SITE}${address}</loc><lastmod>${latest}</lastmod></url>`)
+  .join('\n')}
 </urlset>
 `
 }
@@ -76,6 +81,13 @@ const searchPagesPlugin = () => {
     },
     configureServer: ({ middlewares }) => {
       middlewares.use((request, response, next) => {
+        const changelog = Object.keys(CHANGELOG_PAGES).find(
+          (language) => request.url.split('?')[0] === `/${CHANGELOG_PAGES[language].address}`,
+        )
+        if (changelog) {
+          response.setHeader('Content-Type', 'text/html; charset=utf-8')
+          return response.end(createChangelogPage(changelog))
+        }
         const match = request.url.match(/^\/wordlist\/(?:([^/?]+)\/)?(?=$|\?)/)
         if (!match || (match[1] && !Object.hasOwn(WORD_LISTS, match[1]))) return next()
         response.setHeader('Content-Type', 'text/html; charset=utf-8')
@@ -91,6 +103,7 @@ const searchPagesPlugin = () => {
       Object.keys(APP_PAGES).forEach((name) => write(`${name}.html`, createAppPage(indexHtml, name)))
       Object.keys(WORD_LISTS).forEach((address) => write(`wordlist/${address}/index.html`, createWordListPage(address)))
       write('wordlist/index.html', createWordListIndex())
+      Object.entries(CHANGELOG_PAGES).forEach(([language, { address }]) => write(`${address}index.html`, createChangelogPage(language)))
       write('sitemap.xml', createSitemap())
     },
   }

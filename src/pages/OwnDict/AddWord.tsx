@@ -4,7 +4,7 @@ import { findBlockingIssue } from './WordRow'
 import { Button } from '@/components/ui/button'
 import { FIELD } from '@/components/ui/styles'
 import { showNotice } from '@/store/noticeAtom'
-import { addCustomWord } from '@/utils/db/custom-dicts'
+import { addCustomWord, toNameKey } from '@/utils/db/custom-dicts'
 import { lookUpWord } from '@/utils/wordLibrary'
 import type { FormEvent } from 'react'
 import { useRef, useState } from 'react'
@@ -25,41 +25,54 @@ export default function AddWord({ dictId, wordCount, isTaken }: AddWordProps) {
   const { t } = useTranslation()
   const [name, setName] = useState('')
   const [trans, setTrans] = useState('')
-  const [isAdding, setIsAdding] = useState(false)
+  /** Words that are looked up or saved right now, by their keys. They are not in the list yet. */
+  const [pending, setPending] = useState<string[]>([])
+  const lastSaveRef = useRef<Promise<unknown>>(Promise.resolve())
   const nameRef = useRef<HTMLInputElement>(null)
   const fieldsRef = useRef({ name, trans })
   fieldsRef.current = { name, trans }
 
-  const issue = name.trim() ? findBlockingIssue(name, isTaken(name)) : undefined
-  const isFull = wordCount >= MAX_WORDS
-  const canAdd = name.trim() !== '' && !issue && !isFull && !isAdding
+  const issue = name.trim() ? findBlockingIssue(name, isTaken(name) || pending.includes(toNameKey(name))) : undefined
+  const isFull = wordCount + pending.length >= MAX_WORDS
+  const canAdd = name.trim() !== '' && !issue && !isFull
 
   const add = async (event: FormEvent) => {
     event.preventDefault()
     if (!canAdd) return
-    setIsAdding(true)
+    const clean = normalizeName(name)
+    const key = toNameKey(name)
+    setPending((others) => [...others, key])
     // At once, because the user can go on with the next word while this one is looked up.
     setName('')
     setTrans('')
     nameRef.current?.focus()
-    try {
-      const clean = normalizeName(name)
-      const found = await Promise.race([lookUpWord(clean).catch(() => undefined), wait(LOOK_UP_TIMEOUT)])
-      const own = trans.trim()
+    const lookUp = Promise.race([lookUpWord(clean).catch(() => undefined), wait(LOOK_UP_TIMEOUT)])
+    const own = trans.trim()
+    // The words keep the order in which they were typed, whichever is found first.
+    const save = lastSaveRef.current.then(async () => {
+      const found = await lookUp
       await addCustomWord(dictId, {
         name: clean,
         trans: own ? [own] : (found?.word.trans ?? []),
         usphone: found && !found.from ? found.word.usphone : '',
         ukphone: found && !found.from ? found.word.ukphone : '',
       })
+    })
+    lastSaveRef.current = save.catch(() => undefined)
+    try {
+      await save
     } catch {
-      showNotice(t('ownDict.saveFailed'))
       const now = fieldsRef.current
-      if (now.name || now.trans) return
+      if (now.name || now.trans) {
+        showNotice(t('ownDict.wordNotSaved', { word: clean }))
+        return
+      }
+      showNotice(t('ownDict.saveFailed'))
+      fieldsRef.current = { name, trans }
       setName(name)
       setTrans(trans)
     } finally {
-      setIsAdding(false)
+      setPending((others) => others.filter((other) => other !== key))
     }
   }
 

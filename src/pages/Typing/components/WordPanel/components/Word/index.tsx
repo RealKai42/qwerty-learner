@@ -25,6 +25,7 @@ import { useLetterTip } from '@/pages/Typing/letterTip'
 import { isRepeatSpacePending } from '@/pages/Typing/repeatSpace'
 import { isReviewJustStarted } from '@/pages/Typing/reviewStart'
 import { takeShown } from '@/pages/Typing/shownWords'
+import { forgetStartClick, isLeftFromStart } from '@/pages/Typing/startClick'
 import { CurrentWordContext, TypingDispatchContext, TypingStateActionType } from '@/pages/Typing/store'
 import {
   activeDictationConfigAtom,
@@ -1017,8 +1018,11 @@ export default function WordComponent({ word, willRepeat, onFinish, onMarkedKnow
           data-tip={hotkeyConfig.peek ? t('practice.showWord', { key: formatHotkey(hotkeyConfig.peek) }) : t('practice.showWordOnHover')}
         >
           <div
-            onMouseEnter={() => handleHoverWord(true)}
-            onMouseLeave={() => handleHoverWord(false)}
+            onMouseEnter={(event) => !isLeftFromStart(event) && handleHoverWord(true)}
+            onMouseLeave={() => {
+              forgetStartClick()
+              handleHoverWord(false)
+            }}
             className={`flex flex-wrap items-center ${isTextSelectable && 'select-all'} ${isOnLine ? style.line : 'justify-center'} ${
               wordState.hasWrong ? style.wrong : ''
             }`}
