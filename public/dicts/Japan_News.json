@@ -1,0 +1,3390 @@
+[
+  {
+    "name": "yoyatou",
+    "trans": [
+      "名 执政党和在野党，朝野各党"
+    ],
+    "notation": "与野党(よやとう)"
+  },
+  {
+    "name": "renritsuseiken",
+    "trans": [
+      "名 联合政权，多党联合执政"
+    ],
+    "notation": "連立政権(れんりつせいけん)"
+  },
+  {
+    "name": "shousuuyotou",
+    "trans": [
+      "名 （议席不过半数的）少数执政党"
+    ],
+    "notation": "少数与党(しょうすうよとう)"
+  },
+  {
+    "name": "kakugaikyouryoku",
+    "trans": [
+      "名 阁外合作（支持政府但不派人入阁）"
+    ],
+    "notation": "閣外協力(かくがいきょうりょく)"
+  },
+  {
+    "name": "tsuujoukokkai",
+    "trans": [
+      "名 例行国会（每年一次，一月召开）"
+    ],
+    "notation": "通常国会(つうじょうこっかい)"
+  },
+  {
+    "name": "rinjikokkai",
+    "trans": [
+      "名 临时国会"
+    ],
+    "notation": "臨時国会(りんじこっかい)"
+  },
+  {
+    "name": "shoushuu",
+    "trans": [
+      "名·他动3 召集（国会、会议等）"
+    ],
+    "notation": "召集(しょうしゅう)"
+  },
+  {
+    "name": "shuuin",
+    "trans": [
+      "名 众议院（「衆議院」的简称）"
+    ],
+    "notation": "衆院(しゅういん)"
+  },
+  {
+    "name": "shiseihoushin'enzetsu",
+    "trans": [
+      "名 （首相每年初的）施政方针演说"
+    ],
+    "notation": "施政方針演説(しせいほうしんえんぜつ)"
+  },
+  {
+    "name": "daihyoushitsumon",
+    "trans": [
+      "名 （各党代表对首相演说的）代表质询"
+    ],
+    "notation": "代表質問(だいひょうしつもん)"
+  },
+  {
+    "name": "touben",
+    "trans": [
+      "名·自动3 （在议会上）答复，答辩"
+    ],
+    "notation": "答弁(とうべん)"
+  },
+  {
+    "name": "shingiiri",
+    "trans": [
+      "名·自动3 （法案）开始审议"
+    ],
+    "notation": "審議入(しんぎい)り"
+  },
+  {
+    "name": "keizokushingi",
+    "trans": [
+      "名 （法案留到下次会期）继续审议"
+    ],
+    "notation": "継続審議(けいぞくしんぎ)"
+  },
+  {
+    "name": "haian",
+    "trans": [
+      "名 （议案）未获通过而作废"
+    ],
+    "notation": "廃案(はいあん)"
+  },
+  {
+    "name": "futaiketsugi",
+    "trans": [
+      "名 附带决议"
+    ],
+    "notation": "付帯決議(ふたいけつぎ)"
+  },
+  {
+    "name": "tougikousoku",
+    "trans": [
+      "名 （投票须服从本党决定的）党纪约束"
+    ],
+    "notation": "党議拘束(とうぎこうそく)"
+  },
+  {
+    "name": "zouhan",
+    "trans": [
+      "名·自动3 （党内）反水，不服从本党决定"
+    ],
+    "notation": "造反(ぞうはん)"
+  },
+  {
+    "name": "kyoukousaiketsu",
+    "trans": [
+      "名·他动3 强行表决"
+    ],
+    "notation": "強行採決(きょうこうさいけつ)"
+  },
+  {
+    "name": "honenuki",
+    "trans": [
+      "名 （法案、计划）被抽掉关键内容，有名无实"
+    ],
+    "notation": "骨抜(ほねぬ)き"
+  },
+  {
+    "name": "fushinnin'an",
+    "trans": [
+      "名 不信任案"
+    ],
+    "notation": "不信任案(ふしんにんあん)"
+  },
+  {
+    "name": "shouninkanmon",
+    "trans": [
+      "名·他动3 （国会）传唤证人作证"
+    ],
+    "notation": "証人喚問(しょうにんかんもん)"
+  },
+  {
+    "name": "kantei",
+    "trans": [
+      "名 （首相等的）官邸，办公的地方"
+    ],
+    "notation": "官邸(かんてい)"
+  },
+  {
+    "name": "kanbouchoukan",
+    "trans": [
+      "名 （内阁）官房长官"
+    ],
+    "notation": "官房長官(かんぼうちょうかん)"
+  },
+  {
+    "name": "kakuryou",
+    "trans": [
+      "名 内阁成员，大臣"
+    ],
+    "notation": "閣僚(かくりょう)"
+  },
+  {
+    "name": "sokaku",
+    "trans": [
+      "名·自动3 组阁"
+    ],
+    "notation": "組閣(そかく)"
+  },
+  {
+    "name": "naikakukaizou",
+    "trans": [
+      "名 内阁改组"
+    ],
+    "notation": "内閣改造(ないかくかいぞう)"
+  },
+  {
+    "name": "kakugikettei",
+    "trans": [
+      "名·他动3 内阁会议正式决定"
+    ],
+    "notation": "閣議決定(かくぎけってい)"
+  },
+  {
+    "name": "jimujikan",
+    "trans": [
+      "名 事务次官（各省职业官僚的最高职位）"
+    ],
+    "notation": "事務次官(じむじかん)"
+  },
+  {
+    "name": "shouchou",
+    "trans": [
+      "名 （中央政府的）各省厅，各部委"
+    ],
+    "notation": "省庁(しょうちょう)"
+  },
+  {
+    "name": "kasumigaseki",
+    "trans": [
+      "名 霞关（中央省厅集中地）；日本官僚机构"
+    ],
+    "notation": "霞(かすみ)が関(せき)"
+  },
+  {
+    "name": "nagatachou",
+    "trans": [
+      "名 永田町（国会所在地）；日本政界"
+    ],
+    "notation": "永田町(ながたちょう)"
+  },
+  {
+    "name": "yuushikishakaigi",
+    "trans": [
+      "名 （政府召集的）专家会议"
+    ],
+    "notation": "有識者会議(ゆうしきしゃかいぎ)"
+  },
+  {
+    "name": "toushin",
+    "trans": [
+      "名·他动3 （咨询机构向政府提交的）答复意见"
+    ],
+    "notation": "答申(とうしん)"
+  },
+  {
+    "name": "amakudari",
+    "trans": [
+      "名·自动3 （官员退休后）空降到相关企业、团体任职"
+    ],
+    "notation": "天下(あまくだ)り"
+  },
+  {
+    "name": "tatewari",
+    "trans": [
+      "名 （部门）条块分割，各管各的"
+    ],
+    "notation": "縦割(たてわ)り"
+  },
+  {
+    "name": "hoseiyosan",
+    "trans": [
+      "名 补充预算，追加预算"
+    ],
+    "notation": "補正予算(ほせいよさん)"
+  },
+  {
+    "name": "gaisan'youkyuu",
+    "trans": [
+      "名 （各省厅向财务省提出的）预算申请"
+    ],
+    "notation": "概算要求(がいさんようきゅう)"
+  },
+  {
+    "name": "saishutsu",
+    "trans": [
+      "名 （国家、地方一年的）财政支出"
+    ],
+    "notation": "歳出(さいしゅつ)"
+  },
+  {
+    "name": "baramaki",
+    "trans": [
+      "名 撒钱（指没有重点地发补贴）"
+    ],
+    "notation": "ばらまき"
+  },
+  {
+    "name": "kouji",
+    "trans": [
+      "名·他动3 （国政选举）公布日期；公示"
+    ],
+    "notation": "公示(こうじ)"
+  },
+  {
+    "name": "shutsuba",
+    "trans": [
+      "名·自动3 参选，出来竞选"
+    ],
+    "notation": "出馬(しゅつば)"
+  },
+  {
+    "name": "youritsu",
+    "trans": [
+      "名·他动3 推举（候选人）"
+    ],
+    "notation": "擁立(ようりつ)"
+  },
+  {
+    "name": "ipponka",
+    "trans": [
+      "名·他动3 统一为一个，合而为一"
+    ],
+    "notation": "一本化(いっぽんか)"
+  },
+  {
+    "name": "kuragae",
+    "trans": [
+      "名·自动3 改换（选区、议院、门路）"
+    ],
+    "notation": "くら替(が)え"
+  },
+  {
+    "name": "genshoku",
+    "trans": [
+      "名 现任（官员、议员）"
+    ],
+    "notation": "現職(げんしょく)"
+  },
+  {
+    "name": "shousenkyoku",
+    "trans": [
+      "名 （选一人的）小选举区"
+    ],
+    "notation": "小選挙区(しょうせんきょく)"
+  },
+  {
+    "name": "hireidaihyou",
+    "trans": [
+      "名 （按政党得票分配席位的）比例代表"
+    ],
+    "notation": "比例代表(ひれいだいひょう)"
+  },
+  {
+    "name": "hireifukkatsu",
+    "trans": [
+      "名·自动3 （小选区落选后）靠比例席位当选"
+    ],
+    "notation": "比例復活(ひれいふっかつ)"
+  },
+  {
+    "name": "ippyounokakusa",
+    "trans": [
+      "连语 （各选区之间）一票分量的差距，选票价值不均"
+    ],
+    "notation": "一票(いっぴょう)の格差(かくさ)"
+  },
+  {
+    "name": "kijitsuzentouhyou",
+    "trans": [
+      "名 提前投票"
+    ],
+    "notation": "期日前投票(きじつぜんとうひょう)"
+  },
+  {
+    "name": "toukaihyou",
+    "trans": [
+      "名·他动3 投票和计票"
+    ],
+    "notation": "投開票(とうかいひょう)"
+  },
+  {
+    "name": "deguchichousa",
+    "trans": [
+      "名 出口民调（在投票站外询问选民）"
+    ],
+    "notation": "出口調査(でぐちちょうさ)"
+  },
+  {
+    "name": "toukaku",
+    "trans": [
+      "名 当选已定（「当選確実」的简称）"
+    ],
+    "notation": "当確(とうかく)"
+  },
+  {
+    "name": "mutouhasou",
+    "trans": [
+      "名 无党派选民，没有固定支持政党的人"
+    ],
+    "notation": "無党派層(むとうはそう)"
+  },
+  {
+    "name": "hosen",
+    "trans": [
+      "名 （议员缺额时的）补选"
+    ],
+    "notation": "補選(ほせん)"
+  },
+  {
+    "name": "kahansuuware",
+    "trans": [
+      "名 （议席）跌破半数"
+    ],
+    "notation": "過半数割(かはんすうわ)れ"
+  },
+  {
+    "name": "jisuberitekishouri",
+    "trans": [
+      "连语 压倒性胜利，大胜"
+    ],
+    "notation": "地滑(じすべ)り的勝利(てきしょうり)"
+  },
+  {
+    "name": "yuuzei",
+    "trans": [
+      "名·自动3 （政治家）到各地演说拉票"
+    ],
+    "notation": "遊説(ゆうぜい)"
+  },
+  {
+    "name": "kanjichou",
+    "trans": [
+      "名 （政党）干事长"
+    ],
+    "notation": "幹事長(かんじちょう)"
+  },
+  {
+    "name": "sousaisen",
+    "trans": [
+      "名 （政党）总裁选举"
+    ],
+    "notation": "総裁選(そうさいせん)"
+  },
+  {
+    "name": "shikkoubu",
+    "trans": [
+      "名 （政党、工会等的）领导层"
+    ],
+    "notation": "執行部(しっこうぶ)"
+  },
+  {
+    "name": "habatsu",
+    "trans": [
+      "名 党内派系"
+    ],
+    "notation": "派閥(はばつ)"
+  },
+  {
+    "name": "ritou",
+    "trans": [
+      "名·自动3 退党，脱党"
+    ],
+    "notation": "離党(りとう)"
+  },
+  {
+    "name": "seikyoku",
+    "trans": [
+      "名 政局；（争权引起的）政治动荡"
+    ],
+    "notation": "政局(せいきょく)"
+  },
+  {
+    "name": "kyuushinryoku",
+    "trans": [
+      "名 （领导人的）凝聚力，号召力"
+    ],
+    "notation": "求心力(きゅうしんりょく)"
+  },
+  {
+    "name": "shijiritsu",
+    "trans": [
+      "名 支持率"
+    ],
+    "notation": "支持率(しじりつ)"
+  },
+  {
+    "name": "yoronchousa",
+    "trans": [
+      "名 民意调查，舆论调查"
+    ],
+    "notation": "世論調査(よろんちょうさ)"
+  },
+  {
+    "name": "zokutou",
+    "trans": [
+      "名·自动3 继续留任，连任"
+    ],
+    "notation": "続投(ぞくとう)"
+  },
+  {
+    "name": "shintai",
+    "trans": [
+      "名 去留（辞不辞职）；进退"
+    ],
+    "notation": "進退(しんたい)"
+  },
+  {
+    "name": "koutetsu",
+    "trans": [
+      "名·他动3 撤换（担任要职的人）"
+    ],
+    "notation": "更迭(こうてつ)"
+  },
+  {
+    "name": "ninmeisekinin",
+    "trans": [
+      "名 用人不当的责任"
+    ],
+    "notation": "任命責任(にんめいせきにん)"
+  },
+  {
+    "name": "setsumeisekinin",
+    "trans": [
+      "名 向公众作出说明的责任"
+    ],
+    "notation": "説明責任(せつめいせきにん)"
+  },
+  {
+    "name": "seijishikin",
+    "trans": [
+      "名 政治资金"
+    ],
+    "notation": "政治資金(せいじしきん)"
+  },
+  {
+    "name": "uragane",
+    "trans": [
+      "名 黑钱，账外资金"
+    ],
+    "notation": "裏金(うらがね)"
+  },
+  {
+    "name": "fukisai",
+    "trans": [
+      "名 （应记录而）未记载，漏报"
+    ],
+    "notation": "不記載(ふきさい)"
+  },
+  {
+    "name": "shitsugen",
+    "trans": [
+      "名·自动3 失言，说错话"
+    ],
+    "notation": "失言(しつげん)"
+  },
+  {
+    "name": "kuronuri",
+    "trans": [
+      "名 涂黑（遮盖文件内容）"
+    ],
+    "notation": "黒塗(くろぬ)り"
+  },
+  {
+    "name": "sontaku",
+    "trans": [
+      "名·他动3 揣摩上意，看人脸色行事"
+    ],
+    "notation": "忖度(そんたく)"
+  },
+  {
+    "name": "tatakidai",
+    "trans": [
+      "名 （供讨论修改的）草案，初稿"
+    ],
+    "notation": "たたき台(だい)"
+  },
+  {
+    "name": "otoshidokoro",
+    "trans": [
+      "名 双方都能接受的折中点"
+    ],
+    "notation": "落(お)としどころ"
+  },
+  {
+    "name": "burasagari",
+    "trans": [
+      "名 （记者围着政要的）站立采访"
+    ],
+    "notation": "ぶら下(さ)がり"
+  },
+  {
+    "name": "shuchou",
+    "trans": [
+      "名 地方政府首长（知事、市长等）"
+    ],
+    "notation": "首長(しゅちょう)"
+  },
+  {
+    "name": "jichitai",
+    "trans": [
+      "名 地方政府（都道府县、市区町村）"
+    ],
+    "notation": "自治体(じちたい)"
+  },
+  {
+    "name": "kaiken",
+    "trans": [
+      "名·自动3 修改宪法，修宪"
+    ],
+    "notation": "改憲(かいけん)"
+  },
+  {
+    "name": "nikkeiheikin",
+    "trans": [
+      "名 日经平均指数"
+    ],
+    "notation": "日経平均(にっけいへいきん)"
+  },
+  {
+    "name": "yoritsuki",
+    "trans": [
+      "名 开盘，开盘交易"
+    ],
+    "notation": "寄(よ)り付(つ)き"
+  },
+  {
+    "name": "oobike",
+    "trans": [
+      "名 （交易所一天的）收盘"
+    ],
+    "notation": "大引(おおび)け"
+  },
+  {
+    "name": "goba",
+    "trans": [
+      "名 （股市）下午盘"
+    ],
+    "notation": "後場(ごば)"
+  },
+  {
+    "name": "owarine",
+    "trans": [
+      "名 收盘价"
+    ],
+    "notation": "終値(おわりね)"
+  },
+  {
+    "name": "takane",
+    "trans": [
+      "名 高价，（行情）高点"
+    ],
+    "notation": "高値(たかね)"
+  },
+  {
+    "name": "nenshoraitakane",
+    "trans": [
+      "名 年内最高价，今年以来新高"
+    ],
+    "notation": "年初来高値(ねんしょらいたかね)"
+  },
+  {
+    "name": "zokushin",
+    "trans": [
+      "名·自动3 （行情）继续上涨，连涨"
+    ],
+    "notation": "続伸(ぞくしん)"
+  },
+  {
+    "name": "zokuraku",
+    "trans": [
+      "名·自动3 （行情）继续下跌，连跌"
+    ],
+    "notation": "続落(ぞくらく)"
+  },
+  {
+    "name": "hanpatsu",
+    "trans": [
+      "名·自动3 （行情）跌后回升，反弹；反对，抵触"
+    ],
+    "notation": "反発(はんぱつ)"
+  },
+  {
+    "name": "hanraku",
+    "trans": [
+      "名·自动3 （行情）涨后转跌"
+    ],
+    "notation": "反落(はんらく)"
+  },
+  {
+    "name": "zenmen'yasu",
+    "trans": [
+      "名 （股市）全线下跌"
+    ],
+    "notation": "全面安(ぜんめんやす)"
+  },
+  {
+    "name": "sutoppudaka",
+    "trans": [
+      "名 （个股）涨停"
+    ],
+    "notation": "ストップ高(だか)"
+  },
+  {
+    "name": "rankouge",
+    "trans": [
+      "名·自动3 （行情）剧烈波动，大起大落"
+    ],
+    "notation": "乱高下(らんこうげ)"
+  },
+  {
+    "name": "momiai",
+    "trans": [
+      "名 （行情）小幅拉锯；推搡"
+    ],
+    "notation": "もみ合(あ)い"
+  },
+  {
+    "name": "riekikakuteiuri",
+    "trans": [
+      "名 获利了结的抛售"
+    ],
+    "notation": "利益確定売(りえきかくていう)り"
+  },
+  {
+    "name": "yousumi",
+    "trans": [
+      "名 观望"
+    ],
+    "notation": "様子見(ようすみ)"
+  },
+  {
+    "name": "orikomu",
+    "trans": [
+      "他动1 （价格）提前反映，消化（消息）；编入"
+    ],
+    "notation": "織(お)り込(こ)む"
+  },
+  {
+    "name": "kenki",
+    "trans": [
+      "名·他动3 （投资者）不看好，因担忧而抛售"
+    ],
+    "notation": "嫌気(けんき)"
+  },
+  {
+    "name": "sokogatai",
+    "trans": [
+      "イ形 （行情、需求）底部稳固，不易下跌"
+    ],
+    "notation": "底堅(そこがた)い"
+  },
+  {
+    "name": "kenchou",
+    "trans": [
+      "ナ形 （行情、需求）坚挺，稳中有升"
+    ],
+    "notation": "堅調(けんちょう)"
+  },
+  {
+    "name": "ippuku",
+    "trans": [
+      "名·自动3 （涨势、势头）暂歇，告一段落；歇一会儿"
+    ],
+    "notation": "一服(いっぷく)"
+  },
+  {
+    "name": "nichigin",
+    "trans": [
+      "名 日本银行，日本央行"
+    ],
+    "notation": "日銀(にちぎん)"
+  },
+  {
+    "name": "seisakukinri",
+    "trans": [
+      "名 政策利率"
+    ],
+    "notation": "政策金利(せいさくきんり)"
+  },
+  {
+    "name": "riage",
+    "trans": [
+      "名·自动3 加息"
+    ],
+    "notation": "利上(りあ)げ"
+  },
+  {
+    "name": "sueoki",
+    "trans": [
+      "名 维持不变，不作调整"
+    ],
+    "notation": "据(す)え置(お)き"
+  },
+  {
+    "name": "choukikinri",
+    "trans": [
+      "名 长期利率"
+    ],
+    "notation": "長期金利(ちょうききんり)"
+  },
+  {
+    "name": "rimawari",
+    "trans": [
+      "名 （投资）收益率"
+    ],
+    "notation": "利回(りまわ)り"
+  },
+  {
+    "name": "kin'yuukanwa",
+    "trans": [
+      "名 货币宽松，放松银根"
+    ],
+    "notation": "金融緩和(きんゆうかんわ)"
+  },
+  {
+    "name": "kawasekainyuu",
+    "trans": [
+      "名 汇市干预"
+    ],
+    "notation": "為替介入(かわせかいにゅう)"
+  },
+  {
+    "name": "keijoushuushi",
+    "trans": [
+      "名 经常收支，经常项目差额"
+    ],
+    "notation": "経常収支(けいじょうしゅうし)"
+  },
+  {
+    "name": "tankan",
+    "trans": [
+      "名 （日本央行的）企业短期经济调查"
+    ],
+    "notation": "短観(たんかん)"
+  },
+  {
+    "name": "keikyoukan",
+    "trans": [
+      "名 （企业对经济的）景气感受"
+    ],
+    "notation": "景況感(けいきょうかん)"
+  },
+  {
+    "name": "keikikoutai",
+    "trans": [
+      "名 经济衰退"
+    ],
+    "notation": "景気後退(けいきこうたい)"
+  },
+  {
+    "name": "odoriba",
+    "trans": [
+      "名 （经济、增长的）停滞阶段；楼梯平台"
+    ],
+    "notation": "踊(おど)り場(ば)"
+  },
+  {
+    "name": "koshiore",
+    "trans": [
+      "名·自动3 （经济回升等）中途受挫"
+    ],
+    "notation": "腰折(こしお)れ"
+  },
+  {
+    "name": "sokouchi",
+    "trans": [
+      "名·自动3 触底，见底"
+    ],
+    "notation": "底打(そこう)ち"
+  },
+  {
+    "name": "sagedomari",
+    "trans": [
+      "名 止跌"
+    ],
+    "notation": "下(さ)げ止(ど)まり"
+  },
+  {
+    "name": "yokobai",
+    "trans": [
+      "名 持平，没有明显涨落"
+    ],
+    "notation": "横(よこ)ばい"
+  },
+  {
+    "name": "atamauchi",
+    "trans": [
+      "名 到顶，涨不上去"
+    ],
+    "notation": "頭打(あたまう)ち"
+  },
+  {
+    "name": "takadomari",
+    "trans": [
+      "名·自动3 居高不下"
+    ],
+    "notation": "高止(たかど)まり"
+  },
+  {
+    "name": "donka",
+    "trans": [
+      "名·自动3 放缓，趋缓"
+    ],
+    "notation": "鈍化(どんか)"
+  },
+  {
+    "name": "shitazasae",
+    "trans": [
+      "名·他动3 支撑，托底"
+    ],
+    "notation": "下支(したざさ)え"
+  },
+  {
+    "name": "kaibikae",
+    "trans": [
+      "名 （消费者）持币观望，减少购买"
+    ],
+    "notation": "買(か)い控(びか)え"
+  },
+  {
+    "name": "kakekomijuyou",
+    "trans": [
+      "名 （涨价、增税前的）抢购需求"
+    ],
+    "notation": "駆(か)け込(こ)み需要(じゅよう)"
+  },
+  {
+    "name": "shouhishabukkashisuu",
+    "trans": [
+      "名 消费者物价指数（CPI）"
+    ],
+    "notation": "消費者物価指数(しょうひしゃぶっかしすう)"
+  },
+  {
+    "name": "zennendougetsuhi",
+    "trans": [
+      "名 和去年同月相比，同比"
+    ],
+    "notation": "前年同月比(ぜんねんどうげつひ)"
+  },
+  {
+    "name": "jisshitsuchingin",
+    "trans": [
+      "名 实际工资（扣除物价因素）"
+    ],
+    "notation": "実質賃金(じっしつちんぎん)"
+  },
+  {
+    "name": "bukkadaka",
+    "trans": [
+      "名 物价高，物价上涨"
+    ],
+    "notation": "物価高(ぶっかだか)"
+  },
+  {
+    "name": "defuredakkyaku",
+    "trans": [
+      "名 摆脱通货紧缩"
+    ],
+    "notation": "デフレ脱却(だっきゃく)"
+  },
+  {
+    "name": "jukyuu",
+    "trans": [
+      "名 供需"
+    ],
+    "notation": "需給(じゅきゅう)"
+  },
+  {
+    "name": "hippaku",
+    "trans": [
+      "名·自动3 紧张，吃紧（供需、资金、医疗等）"
+    ],
+    "notation": "逼迫(ひっぱく)"
+  },
+  {
+    "name": "kyoukyuumou",
+    "trans": [
+      "名 供应链"
+    ],
+    "notation": "供給網(きょうきゅうもう)"
+  },
+  {
+    "name": "bichikumai",
+    "trans": [
+      "名 （政府的）储备米"
+    ],
+    "notation": "備蓄米(びちくまい)"
+  },
+  {
+    "name": "tsuuki",
+    "trans": [
+      "名 全年度（财务），整个财年"
+    ],
+    "notation": "通期(つうき)"
+  },
+  {
+    "name": "zoushuu",
+    "trans": [
+      "名 营收增加，收入增加"
+    ],
+    "notation": "増収(ぞうしゅう)"
+  },
+  {
+    "name": "genshuu",
+    "trans": [
+      "名 收入减少，营业额减少"
+    ],
+    "notation": "減収(げんしゅう)"
+  },
+  {
+    "name": "eigyourieki",
+    "trans": [
+      "名 营业利润"
+    ],
+    "notation": "営業利益(えいぎょうりえき)"
+  },
+  {
+    "name": "zoueki",
+    "trans": [
+      "名 利润增加"
+    ],
+    "notation": "増益(ぞうえき)"
+  },
+  {
+    "name": "kurojitenkan",
+    "trans": [
+      "名·自动3 扭亏为盈"
+    ],
+    "notation": "黒字転換(くろじてんかん)"
+  },
+  {
+    "name": "genson",
+    "trans": [
+      "名·他动3 （资产）减值"
+    ],
+    "notation": "減損(げんそん)"
+  },
+  {
+    "name": "kahoushuusei",
+    "trans": [
+      "名·他动3 （把预测、预期）下调"
+    ],
+    "notation": "下方修正(かほうしゅうせい)"
+  },
+  {
+    "name": "uwabure",
+    "trans": [
+      "名·自动3 高于预期"
+    ],
+    "notation": "上振(うわぶ)れ"
+  },
+  {
+    "name": "saimuchouka",
+    "trans": [
+      "名 资不抵债"
+    ],
+    "notation": "債務超過(さいむちょうか)"
+  },
+  {
+    "name": "shikinguri",
+    "trans": [
+      "名 资金周转"
+    ],
+    "notation": "資金繰(しきんぐ)り"
+  },
+  {
+    "name": "keieihatan",
+    "trans": [
+      "名·自动3 （企业）破产，经营不下去"
+    ],
+    "notation": "経営破綻(けいえいはたん)"
+  },
+  {
+    "name": "minjisaiseihou",
+    "trans": [
+      "名 民事再生法（企业重整的法律）"
+    ],
+    "notation": "民事再生法(みんじさいせいほう)"
+  },
+  {
+    "name": "baishuu",
+    "trans": [
+      "名·他动3 收购；收买"
+    ],
+    "notation": "買収(ばいしゅう)"
+  },
+  {
+    "name": "keieitougou",
+    "trans": [
+      "名·自动3 （企业）经营整合，合并经营"
+    ],
+    "notation": "経営統合(けいえいとうごう)"
+  },
+  {
+    "name": "kabushikikoukaikaitsuke",
+    "trans": [
+      "名 公开要约收购（TOB）"
+    ],
+    "notation": "株式公開買(かぶしきこうか)い付(かいつ)け"
+  },
+  {
+    "name": "jishakabugai",
+    "trans": [
+      "名 回购本公司股票"
+    ],
+    "notation": "自社株買(じしゃかぶが)い"
+  },
+  {
+    "name": "naiburyuuho",
+    "trans": [
+      "名 （企业的）留存收益"
+    ],
+    "notation": "内部留保(ないぶりゅうほ)"
+  },
+  {
+    "name": "kiboutaishoku",
+    "trans": [
+      "名 自愿离职（公司招募的）"
+    ],
+    "notation": "希望退職(きぼうたいしょく)"
+  },
+  {
+    "name": "kakakutenka",
+    "trans": [
+      "名·自动3 （把成本上涨）转嫁到售价上"
+    ],
+    "notation": "価格転嫁(かかくてんか)"
+  },
+  {
+    "name": "shuntou",
+    "trans": [
+      "名 春斗（每年春天的劳资涨薪谈判）"
+    ],
+    "notation": "春闘(しゅんとう)"
+  },
+  {
+    "name": "bea",
+    "trans": [
+      "名 （全员）提高基本工资"
+    ],
+    "notation": "ベア"
+  },
+  {
+    "name": "mangakukaitou",
+    "trans": [
+      "名 （资方）全额答应涨薪要求"
+    ],
+    "notation": "満額回答(まんがくかいとう)"
+  },
+  {
+    "name": "dangou",
+    "trans": [
+      "名·自动3 串通投标，围标"
+    ],
+    "notation": "談合(だんごう)"
+  },
+  {
+    "name": "koutorii",
+    "trans": [
+      "名 公正交易委员会（简称）"
+    ],
+    "notation": "公取委(こうとりい)"
+  },
+  {
+    "name": "kachoukin",
+    "trans": [
+      "名 （行政机关收的）罚款，课征金"
+    ],
+    "notation": "課徴金(かちょうきん)"
+  },
+  {
+    "name": "shunoukaidan",
+    "trans": [
+      "名 首脑会谈"
+    ],
+    "notation": "首脳会談(しゅのうかいだん)"
+  },
+  {
+    "name": "gaishoukaidan",
+    "trans": [
+      "名 外长会谈"
+    ],
+    "notation": "外相会談(がいしょうかいだん)"
+  },
+  {
+    "name": "rekihou",
+    "trans": [
+      "名·他动3 历访，接连访问（多国）"
+    ],
+    "notation": "歴訪(れきほう)"
+  },
+  {
+    "name": "gaiyuu",
+    "trans": [
+      "名·自动3 （政要）出访"
+    ],
+    "notation": "外遊(がいゆう)"
+  },
+  {
+    "name": "hounichi",
+    "trans": [
+      "名·自动3 访日，来日本"
+    ],
+    "notation": "訪日(ほうにち)"
+  },
+  {
+    "name": "hyoukeihoumon",
+    "trans": [
+      "名·他动3 礼节性拜访"
+    ],
+    "notation": "表敬訪問(ひょうけいほうもん)"
+  },
+  {
+    "name": "houdoukan",
+    "trans": [
+      "名 （政府的）发言人"
+    ],
+    "notation": "報道官(ほうどうかん)"
+  },
+  {
+    "name": "seifusuji",
+    "trans": [
+      "名 政府方面的消息人士"
+    ],
+    "notation": "政府筋(せいふすじ)"
+  },
+  {
+    "name": "shoukan",
+    "trans": [
+      "名·他动3 召回（大使等）"
+    ],
+    "notation": "召還(しょうかん)"
+  },
+  {
+    "name": "kokkouseijouka",
+    "trans": [
+      "名·自动3 邦交正常化"
+    ],
+    "notation": "国交正常化(こっこうせいじょうか)"
+  },
+  {
+    "name": "kyoudouseimei",
+    "trans": [
+      "名 联合声明"
+    ],
+    "notation": "共同声明(きょうどうせいめい)"
+  },
+  {
+    "name": "takokukan",
+    "trans": [
+      "名 多边，多国之间"
+    ],
+    "notation": "多国間(たこくかん)"
+  },
+  {
+    "name": "wakugumi",
+    "trans": [
+      "名 框架，机制"
+    ],
+    "notation": "枠組(わくぐ)み"
+  },
+  {
+    "name": "jitsumushakyougi",
+    "trans": [
+      "名 工作层磋商"
+    ],
+    "notation": "実務者協議(じつむしゃきょうぎ)"
+  },
+  {
+    "name": "oosujigoui",
+    "trans": [
+      "名·自动3 基本达成一致"
+    ],
+    "notation": "大筋合意(おおすじごうい)"
+  },
+  {
+    "name": "hakkou",
+    "trans": [
+      "名·自动3 （条约、协议）生效"
+    ],
+    "notation": "発効(はっこう)"
+  },
+  {
+    "name": "hijun",
+    "trans": [
+      "名·他动3 （国家）批准（条约）"
+    ],
+    "notation": "批准(ひじゅん)"
+  },
+  {
+    "name": "ridatsu",
+    "trans": [
+      "名·自动3 退出（组织、协议）；脱离"
+    ],
+    "notation": "離脱(りだつ)"
+  },
+  {
+    "name": "ketsuretsu",
+    "trans": [
+      "名·自动3 （谈判）破裂"
+    ],
+    "notation": "決裂(けつれつ)"
+  },
+  {
+    "name": "chuukai",
+    "trans": [
+      "名·他动3 调停，斡旋；中介"
+    ],
+    "notation": "仲介(ちゅうかい)"
+  },
+  {
+    "name": "anpori",
+    "trans": [
+      "名 （联合国）安理会"
+    ],
+    "notation": "安保理(あんぽり)"
+  },
+  {
+    "name": "kyohiken",
+    "trans": [
+      "名 否决权"
+    ],
+    "notation": "拒否権(きょひけん)"
+  },
+  {
+    "name": "ketsugian",
+    "trans": [
+      "名 决议草案"
+    ],
+    "notation": "決議案(けつぎあん)"
+  },
+  {
+    "name": "keizaiseisai",
+    "trans": [
+      "名 经济制裁"
+    ],
+    "notation": "経済制裁(けいざいせいさい)"
+  },
+  {
+    "name": "houfukukanzei",
+    "trans": [
+      "名 报复性关税"
+    ],
+    "notation": "報復関税(ほうふくかんぜい)"
+  },
+  {
+    "name": "taikousochi",
+    "trans": [
+      "名 反制措施"
+    ],
+    "notation": "対抗措置(たいこうそち)"
+  },
+  {
+    "name": "teisen",
+    "trans": [
+      "名·自动3 停战，停火"
+    ],
+    "notation": "停戦(ていせん)"
+  },
+  {
+    "name": "shinkou",
+    "trans": [
+      "名·自动3 （军队）进攻，入侵"
+    ],
+    "notation": "侵攻(しんこう)"
+  },
+  {
+    "name": "geigeki",
+    "trans": [
+      "名·他动3 拦截（导弹、飞机），迎击"
+    ],
+    "notation": "迎撃(げいげき)"
+  },
+  {
+    "name": "dandoumisairu",
+    "trans": [
+      "名 弹道导弹"
+    ],
+    "notation": "弾道(だんどう)ミサイル"
+  },
+  {
+    "name": "chuuryuu",
+    "trans": [
+      "名·自动3 （军队）驻扎"
+    ],
+    "notation": "駐留(ちゅうりゅう)"
+  },
+  {
+    "name": "tettai",
+    "trans": [
+      "名·自动3 撤军；（企业等）退出"
+    ],
+    "notation": "撤退(てったい)"
+  },
+  {
+    "name": "oushuu",
+    "trans": [
+      "名·自动3 你来我往（地攻击、争辩）"
+    ],
+    "notation": "応酬(おうしゅう)"
+  },
+  {
+    "name": "chouhatsu",
+    "trans": [
+      "名·他动3 挑衅"
+    ],
+    "notation": "挑発(ちょうはつ)"
+  },
+  {
+    "name": "minkanjin",
+    "trans": [
+      "名 平民；民间人士"
+    ],
+    "notation": "民間人(みんかんじん)"
+  },
+  {
+    "name": "busouseiryoku",
+    "trans": [
+      "名 武装力量，武装组织"
+    ],
+    "notation": "武装勢力(ぶそうせいりょく)"
+  },
+  {
+    "name": "jindoushien",
+    "trans": [
+      "名 人道主义援助"
+    ],
+    "notation": "人道支援(じんどうしえん)"
+  },
+  {
+    "name": "hinanmin",
+    "trans": [
+      "名 （因战乱、灾害）逃难的人"
+    ],
+    "notation": "避難民(ひなんみん)"
+  },
+  {
+    "name": "kinpaku",
+    "trans": [
+      "名·自动3 紧张，形势一触即发"
+    ],
+    "notation": "緊迫(きんぱく)"
+  },
+  {
+    "name": "kouchaku",
+    "trans": [
+      "名·自动3 僵持，胶着"
+    ],
+    "notation": "膠着(こうちゃく)"
+  },
+  {
+    "name": "doronumaka",
+    "trans": [
+      "名·自动3 陷入泥潭，难以收场"
+    ],
+    "notation": "泥沼化(どろぬまか)"
+  },
+  {
+    "name": "yukidoke",
+    "trans": [
+      "名 （关系）解冻，缓和；积雪融化"
+    ],
+    "notation": "雪解(ゆきど)け"
+  },
+  {
+    "name": "hidane",
+    "trans": [
+      "名 隐患，（争端的）导火索；火种"
+    ],
+    "notation": "火種(ひだね)"
+  },
+  {
+    "name": "yodanwoyurusanai",
+    "trans": [
+      "连语 难以预料，不容乐观"
+    ],
+    "notation": "予断(よだん)を許(ゆる)さない"
+  },
+  {
+    "name": "jikkoushihai",
+    "trans": [
+      "名·他动3 实际控制"
+    ],
+    "notation": "実効支配(じっこうしはい)"
+  },
+  {
+    "name": "ryouyuuken",
+    "trans": [
+      "名 领土主权，所有权"
+    ],
+    "notation": "領有権(りょうゆうけん)"
+  },
+  {
+    "name": "haitatekikeizaisuiiki",
+    "trans": [
+      "名 专属经济区"
+    ],
+    "notation": "排他的経済水域(はいたてきけいざいすいいき)"
+  },
+  {
+    "name": "kensei",
+    "trans": [
+      "名·他动3 牵制，用言行施压制约"
+    ],
+    "notation": "牽制(けんせい)"
+  },
+  {
+    "name": "yokushiryoku",
+    "trans": [
+      "名 威慑力，遏制力"
+    ],
+    "notation": "抑止力(よくしりょく)"
+  },
+  {
+    "name": "hikakuka",
+    "trans": [
+      "名·他动3 无核化"
+    ],
+    "notation": "非核化(ひかくか)"
+  },
+  {
+    "name": "kaigenrei",
+    "trans": [
+      "名 戒严令"
+    ],
+    "notation": "戒厳令(かいげんれい)"
+  },
+  {
+    "name": "kyouken",
+    "trans": [
+      "名 强权，高压手段"
+    ],
+    "notation": "強権(きょうけん)"
+  },
+  {
+    "name": "dan'atsu",
+    "trans": [
+      "名·他动3 镇压，打压"
+    ],
+    "notation": "弾圧(だんあつ)"
+  },
+  {
+    "name": "daitouryourei",
+    "trans": [
+      "名 总统行政令，总统令"
+    ],
+    "notation": "大統領令(だいとうりょうれい)"
+  },
+  {
+    "name": "chuukansenkyo",
+    "trans": [
+      "名 （美国）中期选举"
+    ],
+    "notation": "中間選挙(ちゅうかんせんきょ)"
+  },
+  {
+    "name": "bundan",
+    "trans": [
+      "名·他动3 分裂，割裂"
+    ],
+    "notation": "分断(ぶんだん)"
+  },
+  {
+    "name": "jikokudaiichishugi",
+    "trans": [
+      "名 本国优先主义"
+    ],
+    "notation": "自国第一主義(じこくだいいちしゅぎ)"
+  },
+  {
+    "name": "guroobarusausu",
+    "trans": [
+      "名 全球南方（新兴国家和发展中国家）"
+    ],
+    "notation": "グローバルサウス"
+  },
+  {
+    "name": "zairyuuhoujin",
+    "trans": [
+      "名 侨居国外的日本人"
+    ],
+    "notation": "在留邦人(ざいりゅうほうじん)"
+  },
+  {
+    "name": "keizaianzenhoshou",
+    "trans": [
+      "名 经济安全"
+    ],
+    "notation": "経済安全保障(けいざいあんぜんほしょう)"
+  },
+  {
+    "name": "chiseigakurisuku",
+    "trans": [
+      "名 地缘政治风险"
+    ],
+    "notation": "地政学(ちせいがく)リスク"
+  },
+  {
+    "name": "datsutanso",
+    "trans": [
+      "名 脱碳，去碳化"
+    ],
+    "notation": "脱炭素(だつたんそ)"
+  },
+  {
+    "name": "taihojou",
+    "trans": [
+      "名 逮捕令，逮捕证"
+    ],
+    "notation": "逮捕状(たいほじょう)"
+  },
+  {
+    "name": "shimeitehai",
+    "trans": [
+      "名·他动3 通缉"
+    ],
+    "notation": "指名手配(しめいてはい)"
+  },
+  {
+    "name": "genkouhan",
+    "trans": [
+      "名 现行犯"
+    ],
+    "notation": "現行犯(げんこうはん)"
+  },
+  {
+    "name": "migarakousoku",
+    "trans": [
+      "名·他动3 限制人身自由，拘押"
+    ],
+    "notation": "身柄拘束(みがらこうそく)"
+  },
+  {
+    "name": "souken",
+    "trans": [
+      "名·他动3 移送检察机关"
+    ],
+    "notation": "送検(そうけん)"
+  },
+  {
+    "name": "shoruisouken",
+    "trans": [
+      "名·他动3 不羁押本人，只把案卷移送检察机关"
+    ],
+    "notation": "書類送検(しょるいそうけん)"
+  },
+  {
+    "name": "nin'idoukou",
+    "trans": [
+      "名·自动3 （应警方要求）自愿跟去警署"
+    ],
+    "notation": "任意同行(にんいどうこう)"
+  },
+  {
+    "name": "jijouchoushu",
+    "trans": [
+      "名·自动3 （警方等）找人询问情况"
+    ],
+    "notation": "事情聴取(じじょうちょうしゅ)"
+  },
+  {
+    "name": "shokumushitsumon",
+    "trans": [
+      "名·自动3 （警察在街头的）盘问，盘查"
+    ],
+    "notation": "職務質問(しょくむしつもん)"
+  },
+  {
+    "name": "torishirabe",
+    "trans": [
+      "名 审讯，讯问"
+    ],
+    "notation": "取(と)り調(しら)べ"
+  },
+  {
+    "name": "kyoujutsu",
+    "trans": [
+      "名·他动3 （向警方等）供述，交代"
+    ],
+    "notation": "供述(きょうじゅつ)"
+  },
+  {
+    "name": "mokuhi",
+    "trans": [
+      "名·自动3 保持沉默，拒不开口"
+    ],
+    "notation": "黙秘(もくひ)"
+  },
+  {
+    "name": "hinin",
+    "trans": [
+      "名·他动3 否认"
+    ],
+    "notation": "否認(ひにん)"
+  },
+  {
+    "name": "katakusousaku",
+    "trans": [
+      "名·他动3 搜查住宅或办公地点"
+    ],
+    "notation": "家宅捜索(かたくそうさく)"
+  },
+  {
+    "name": "kyouseisousa",
+    "trans": [
+      "名 强制侦查（搜查、逮捕等）"
+    ],
+    "notation": "強制捜査(きょうせいそうさ)"
+  },
+  {
+    "name": "tachiirikensa",
+    "trans": [
+      "名·自动3 进入现场检查"
+    ],
+    "notation": "立(た)ち入(い)り検査(けんさ)"
+  },
+  {
+    "name": "oushuu",
+    "trans": [
+      "名·他动3 扣押，查扣"
+    ],
+    "notation": "押収(おうしゅう)"
+  },
+  {
+    "name": "tekihatsu",
+    "trans": [
+      "名·他动3 查处，查获"
+    ],
+    "notation": "摘発(てきはつ)"
+  },
+  {
+    "name": "rikken",
+    "trans": [
+      "名·他动3 （侦查机关）认定为刑事案件并办理"
+    ],
+    "notation": "立件(りっけん)"
+  },
+  {
+    "name": "saitaiho",
+    "trans": [
+      "名·他动3 再次逮捕"
+    ],
+    "notation": "再逮捕(さいたいほ)"
+  },
+  {
+    "name": "yozai",
+    "trans": [
+      "名 （尚未查清的）其他罪行"
+    ],
+    "notation": "余罪(よざい)"
+  },
+  {
+    "name": "sousahonbu",
+    "trans": [
+      "名 专案组"
+    ],
+    "notation": "捜査本部(そうさほんぶ)"
+  },
+  {
+    "name": "kiseisen",
+    "trans": [
+      "名 警戒线，封锁线"
+    ],
+    "notation": "規制線(きせいせん)"
+  },
+  {
+    "name": "bouhankamera",
+    "trans": [
+      "名 监控摄像头"
+    ],
+    "notation": "防犯(ぼうはん)カメラ"
+  },
+  {
+    "name": "shoukoinmetsu",
+    "trans": [
+      "名·他动3 毁灭证据"
+    ],
+    "notation": "証拠隠滅(しょうこいんめつ)"
+  },
+  {
+    "name": "kuchiuraawase",
+    "trans": [
+      "名·自动3 串供，统一口径"
+    ],
+    "notation": "口裏合(くちうらあ)わせ"
+  },
+  {
+    "name": "jishou",
+    "trans": [
+      "名·自动3 自称"
+    ],
+    "notation": "自称(じしょう)"
+  },
+  {
+    "name": "toorima",
+    "trans": [
+      "名 随机伤人的歹徒"
+    ],
+    "notation": "通(とお)り魔(ま)"
+  },
+  {
+    "name": "tatekomori",
+    "trans": [
+      "名 据守不出，负隅顽抗"
+    ],
+    "notation": "立(た)てこもり"
+  },
+  {
+    "name": "minoshirokin",
+    "trans": [
+      "名 赎金"
+    ],
+    "notation": "身代金(みのしろきん)"
+  },
+  {
+    "name": "fushinbi",
+    "trans": [
+      "名 原因可疑的火灾，疑似纵火"
+    ],
+    "notation": "不審火(ふしんび)"
+  },
+  {
+    "name": "shinpaiteishi",
+    "trans": [
+      "名 心跳呼吸停止"
+    ],
+    "notation": "心肺停止(しんぱいていし)"
+  },
+  {
+    "name": "hansou",
+    "trans": [
+      "名·他动3 送医，运送"
+    ],
+    "notation": "搬送(はんそう)"
+  },
+  {
+    "name": "inochinibetsujouhanai",
+    "trans": [
+      "连语 没有生命危险"
+    ],
+    "notation": "命(いのち)に別条(べつじょう)はない"
+  },
+  {
+    "name": "zenshinwotsuyokuutsu",
+    "trans": [
+      "连语 全身受到猛烈撞击，伤势极重"
+    ],
+    "notation": "全身(ぜんしん)を強(つよ)く打(う)つ"
+  },
+  {
+    "name": "shihoukaibou",
+    "trans": [
+      "名·他动3 司法解剖，法医尸检"
+    ],
+    "notation": "司法解剖(しほうかいぼう)"
+  },
+  {
+    "name": "itai",
+    "trans": [
+      "名 遗体"
+    ],
+    "notation": "遺体(いたい)"
+  },
+  {
+    "name": "shitaiiki",
+    "trans": [
+      "名 抛尸，遗弃尸体（罪）"
+    ],
+    "notation": "死体遺棄(したいいき)"
+  },
+  {
+    "name": "hikinige",
+    "trans": [
+      "名·他动3 肇事逃逸"
+    ],
+    "notation": "ひき逃(に)げ"
+  },
+  {
+    "name": "aoriunten",
+    "trans": [
+      "名 恶意逼车，路怒驾驶"
+    ],
+    "notation": "あおり運転(うんてん)"
+  },
+  {
+    "name": "shukiobiunten",
+    "trans": [
+      "名 酒后驾驶"
+    ],
+    "notation": "酒気帯(しゅきお)び運転(うんてん)"
+  },
+  {
+    "name": "chakufuku",
+    "trans": [
+      "名·他动3 私吞，侵吞（公款）"
+    ],
+    "notation": "着服(ちゃくふく)"
+  },
+  {
+    "name": "hainin",
+    "trans": [
+      "名 背信，违背职责使单位受损（罪）"
+    ],
+    "notation": "背任(はいにん)"
+  },
+  {
+    "name": "zoushuuwai",
+    "trans": [
+      "名 行贿受贿"
+    ],
+    "notation": "贈収賄(ぞうしゅうわい)"
+  },
+  {
+    "name": "tokushusagi",
+    "trans": [
+      "名 电信诈骗等不见面的诈骗"
+    ],
+    "notation": "特殊詐欺(とくしゅさぎ)"
+  },
+  {
+    "name": "ukeko",
+    "trans": [
+      "名 （诈骗团伙里）上门取钱取卡的人"
+    ],
+    "notation": "受(う)け子(こ)"
+  },
+  {
+    "name": "yamibaito",
+    "trans": [
+      "名 网上招募的违法兼职"
+    ],
+    "notation": "闇(やみ)バイト"
+  },
+  {
+    "name": "tokuryuu",
+    "trans": [
+      "名 匿名、流动型犯罪团伙"
+    ],
+    "notation": "トクリュウ"
+  },
+  {
+    "name": "tousatsu",
+    "trans": [
+      "名·他动3 偷拍"
+    ],
+    "notation": "盗撮(とうさつ)"
+  },
+  {
+    "name": "hibouchuushou",
+    "trans": [
+      "名·他动3 诽谤中伤，恶意攻击"
+    ],
+    "notation": "誹謗中傷(ひぼうちゅうしょう)"
+  },
+  {
+    "name": "meiyokison",
+    "trans": [
+      "名 名誉侵权，损害名誉"
+    ],
+    "notation": "名誉毀損(めいよきそん)"
+  },
+  {
+    "name": "kaijiseikyuu",
+    "trans": [
+      "名·他动3 申请公开（文件、发帖人信息）"
+    ],
+    "notation": "開示請求(かいじせいきゅう)"
+  },
+  {
+    "name": "keijikokuhatsu",
+    "trans": [
+      "名·他动3 （第三方）向司法机关举报，要求追究刑责"
+    ],
+    "notation": "刑事告発(けいじこくはつ)"
+  },
+  {
+    "name": "tokusoubu",
+    "trans": [
+      "名 （检察厅的）特别侦查部"
+    ],
+    "notation": "特捜部(とくそうぶ)"
+  },
+  {
+    "name": "kouryuu",
+    "trans": [
+      "名·他动3 （起诉前后的）羁押"
+    ],
+    "notation": "勾留(こうりゅう)"
+  },
+  {
+    "name": "shakuhou",
+    "trans": [
+      "名·他动3 释放"
+    ],
+    "notation": "釈放(しゃくほう)"
+  },
+  {
+    "name": "fukiso",
+    "trans": [
+      "名 不起诉"
+    ],
+    "notation": "不起訴(ふきそ)"
+  },
+  {
+    "name": "kisoyuuyo",
+    "trans": [
+      "名 （有犯罪嫌疑但）酌情不起诉"
+    ],
+    "notation": "起訴猶予(きそゆうよ)"
+  },
+  {
+    "name": "kensatsushinsakai",
+    "trans": [
+      "名 检察审查会（由市民审查不起诉决定）"
+    ],
+    "notation": "検察審査会(けんさつしんさかい)"
+  },
+  {
+    "name": "zaitakukiso",
+    "trans": [
+      "名·他动3 不羁押而起诉"
+    ],
+    "notation": "在宅起訴(ざいたくきそ)"
+  },
+  {
+    "name": "chisai",
+    "trans": [
+      "名 地方法院"
+    ],
+    "notation": "地裁(ちさい)"
+  },
+  {
+    "name": "saiban'in",
+    "trans": [
+      "名 裁判员（从市民中选出、和法官一起审案的人）"
+    ],
+    "notation": "裁判員(さいばんいん)"
+  },
+  {
+    "name": "kouhan",
+    "trans": [
+      "名 （刑事案件的）开庭审理"
+    ],
+    "notation": "公判(こうはん)"
+  },
+  {
+    "name": "kisonaiyou",
+    "trans": [
+      "名 起诉书指控的事实"
+    ],
+    "notation": "起訴内容(きそないよう)"
+  },
+  {
+    "name": "boutouchinjutsu",
+    "trans": [
+      "名 （检方等在庭审开头的）开场陈述"
+    ],
+    "notation": "冒頭陳述(ぼうとうちんじゅつ)"
+  },
+  {
+    "name": "sekininnouryoku",
+    "trans": [
+      "名 刑事责任能力"
+    ],
+    "notation": "責任能力(せきにんのうりょく)"
+  },
+  {
+    "name": "kyuukei",
+    "trans": [
+      "名·他动3 （检方）提出量刑建议"
+    ],
+    "notation": "求刑(きゅうけい)"
+  },
+  {
+    "name": "kesshin",
+    "trans": [
+      "名·自动3 审理结束（等待宣判）"
+    ],
+    "notation": "結審(けっしん)"
+  },
+  {
+    "name": "koukinkei",
+    "trans": [
+      "名 拘禁刑（监禁刑罚）"
+    ],
+    "notation": "拘禁刑(こうきんけい)"
+  },
+  {
+    "name": "jikkei",
+    "trans": [
+      "名 （不缓刑、要坐牢的）实刑"
+    ],
+    "notation": "実刑(じっけい)"
+  },
+  {
+    "name": "shikkouyuuyo",
+    "trans": [
+      "名 缓刑"
+    ],
+    "notation": "執行猶予(しっこうゆうよ)"
+  },
+  {
+    "name": "kousoshin",
+    "trans": [
+      "名 二审，上诉审"
+    ],
+    "notation": "控訴審(こうそしん)"
+  },
+  {
+    "name": "kikyaku",
+    "trans": [
+      "名·他动3 驳回"
+    ],
+    "notation": "棄却(ききゃく)"
+  },
+  {
+    "name": "sashimodosu",
+    "trans": [
+      "他动1 发回重审；退回"
+    ],
+    "notation": "差(さ)し戻(もど)す"
+  },
+  {
+    "name": "teiso",
+    "trans": [
+      "名·他动3 提起诉讼，起诉"
+    ],
+    "notation": "提訴(ていそ)"
+  },
+  {
+    "name": "haiso",
+    "trans": [
+      "名·自动3 败诉"
+    ],
+    "notation": "敗訴(はいそ)"
+  },
+  {
+    "name": "karishobun",
+    "trans": [
+      "名 （诉讼结果出来前的）临时禁令，保全措施"
+    ],
+    "notation": "仮処分(かりしょぶん)"
+  },
+  {
+    "name": "sashitome",
+    "trans": [
+      "名 责令停止，禁止（发行、运行等）"
+    ],
+    "notation": "差(さ)し止(と)め"
+  },
+  {
+    "name": "iken",
+    "trans": [
+      "名 违宪"
+    ],
+    "notation": "違憲(いけん)"
+  },
+  {
+    "name": "wakai",
+    "trans": [
+      "名·自动3 和解"
+    ],
+    "notation": "和解(わかい)"
+  },
+  {
+    "name": "saishin",
+    "trans": [
+      "名·他动3 再审，重新审理"
+    ],
+    "notation": "再審(さいしん)"
+  },
+  {
+    "name": "enzai",
+    "trans": [
+      "名 冤案，冤罪"
+    ],
+    "notation": "冤罪(えんざい)"
+  },
+  {
+    "name": "jikou",
+    "trans": [
+      "名 （法律）时效"
+    ],
+    "notation": "時効(じこう)"
+  },
+  {
+    "name": "karishakuhou",
+    "trans": [
+      "名·他动3 假释"
+    ],
+    "notation": "仮釈放(かりしゃくほう)"
+  },
+  {
+    "name": "tokuteishounen",
+    "trans": [
+      "名 （日本少年法上的）18、19岁的少年"
+    ],
+    "notation": "特定少年(とくていしょうねん)"
+  },
+  {
+    "name": "hodou",
+    "trans": [
+      "名·他动3 （警察对夜游等未成年人的）管教劝导"
+    ],
+    "notation": "補導(ほどう)"
+  },
+  {
+    "name": "chuuihou",
+    "trans": [
+      "名 注意报，提醒级预警"
+    ],
+    "notation": "注意報(ちゅういほう)"
+  },
+  {
+    "name": "keihou",
+    "trans": [
+      "名 警报（大雨、泛滥等为3级，老人等应开始撤离）"
+    ],
+    "notation": "警報(けいほう)"
+  },
+  {
+    "name": "kikenkeihou",
+    "trans": [
+      "名 危险警报（4级，仅次于特别警报）"
+    ],
+    "notation": "危険警報(きけんけいほう)"
+  },
+  {
+    "name": "tokubetsukeihou",
+    "trans": [
+      "名 特别警报（最高级）"
+    ],
+    "notation": "特別警報(とくべつけいほう)"
+  },
+  {
+    "name": "hinanshiji",
+    "trans": [
+      "名 避难指示，要求撤离的指示"
+    ],
+    "notation": "避難指示(ひなんしじ)"
+  },
+  {
+    "name": "kinkyuuanzenkakuho",
+    "trans": [
+      "名 紧急确保安全（5级避难信息）"
+    ],
+    "notation": "緊急安全確保(きんきゅうあんぜんかくほ)"
+  },
+  {
+    "name": "inochiwomamorukoudou",
+    "trans": [
+      "连语 保命的行动"
+    ],
+    "notation": "命(いのち)を守(まも)る行動(こうどう)"
+  },
+  {
+    "name": "suichokuhinan",
+    "trans": [
+      "名·自动3 垂直避难，往楼上躲"
+    ],
+    "notation": "垂直避難(すいちょくひなん)"
+  },
+  {
+    "name": "senjoukousuitai",
+    "trans": [
+      "名 线状雨带（积雨云连成一线，久下暴雨）"
+    ],
+    "notation": "線状降水帯(せんじょうこうすいたい)"
+  },
+  {
+    "name": "taikinojoutaigafuantei",
+    "trans": [
+      "连语 大气层结不稳定（易有雷雨）"
+    ],
+    "notation": "大気(たいき)の状態(じょうたい)が不安定(ふあんてい)"
+  },
+  {
+    "name": "kyokuchiteki",
+    "trans": [
+      "ナ形 局部地区的"
+    ],
+    "notation": "局地的(きょくちてき)"
+  },
+  {
+    "name": "geriragouu",
+    "trans": [
+      "名 突发性局地暴雨"
+    ],
+    "notation": "ゲリラ豪雨(ごうう)"
+  },
+  {
+    "name": "essui",
+    "trans": [
+      "名·自动3 （水）漫过堤坝"
+    ],
+    "notation": "越水(えっすい)"
+  },
+  {
+    "name": "kekkai",
+    "trans": [
+      "名·自动3 （堤坝）决口"
+    ],
+    "notation": "決壊(けっかい)"
+  },
+  {
+    "name": "naisuihanran",
+    "trans": [
+      "名 内涝"
+    ],
+    "notation": "内水氾濫(ないすいはんらん)"
+  },
+  {
+    "name": "kansui",
+    "trans": [
+      "名·自动3 （道路、农田）被水淹"
+    ],
+    "notation": "冠水(かんすい)"
+  },
+  {
+    "name": "yukaueshinsui",
+    "trans": [
+      "名 （房屋）进水漫过地板"
+    ],
+    "notation": "床上浸水(ゆかうえしんすい)"
+  },
+  {
+    "name": "doshakuzure",
+    "trans": [
+      "名 山体滑坡，塌方"
+    ],
+    "notation": "土砂崩(どしゃくず)れ"
+  },
+  {
+    "name": "dosekiryuu",
+    "trans": [
+      "名 泥石流"
+    ],
+    "notation": "土石流(どせきりゅう)"
+  },
+  {
+    "name": "jisuberi",
+    "trans": [
+      "名 （大片地面的）缓慢滑坡"
+    ],
+    "notation": "地滑(じすべ)り"
+  },
+  {
+    "name": "koritsushuuraku",
+    "trans": [
+      "名 与外界隔绝的村落"
+    ],
+    "notation": "孤立集落(こりつしゅうらく)"
+  },
+  {
+    "name": "baiuzensen",
+    "trans": [
+      "名 梅雨锋"
+    ],
+    "notation": "梅雨前線(ばいうぜんせん)"
+  },
+  {
+    "name": "karatsuyu",
+    "trans": [
+      "名 空梅，梅雨期少雨"
+    ],
+    "notation": "空梅雨(からつゆ)"
+  },
+  {
+    "name": "shusuiseigen",
+    "trans": [
+      "名 限制取水"
+    ],
+    "notation": "取水制限(しゅすいせいげん)"
+  },
+  {
+    "name": "heinennami",
+    "trans": [
+      "名 和常年差不多"
+    ],
+    "notation": "平年並(へいねんな)み"
+  },
+  {
+    "name": "moushobi",
+    "trans": [
+      "名 高温日（最高气温35度以上）"
+    ],
+    "notation": "猛暑日(もうしょび)"
+  },
+  {
+    "name": "kokushobi",
+    "trans": [
+      "名 酷热日（最高气温40度以上）"
+    ],
+    "notation": "酷暑日(こくしょび)"
+  },
+  {
+    "name": "nettaiya",
+    "trans": [
+      "名 热带夜（夜间最低气温25度以上）"
+    ],
+    "notation": "熱帯夜(ねったいや)"
+  },
+  {
+    "name": "necchuushoukeikaiaraato",
+    "trans": [
+      "名 中暑警戒预警"
+    ],
+    "notation": "熱中症警戒(ねっちゅうしょうけいかい)アラート"
+  },
+  {
+    "name": "oogatadetsuyoi",
+    "trans": [
+      "连语 （台风）范围大、强度强"
+    ],
+    "notation": "大型(おおがた)で強(つよ)い"
+  },
+  {
+    "name": "boufuuiki",
+    "trans": [
+      "名 暴风圈（平均风速25米以上的范围）"
+    ],
+    "notation": "暴風域(ぼうふういき)"
+  },
+  {
+    "name": "ontaiteikiatsu",
+    "trans": [
+      "名 温带气旋，温带低气压"
+    ],
+    "notation": "温帯低気圧(おんたいていきあつ)"
+  },
+  {
+    "name": "keikakuunkyuu",
+    "trans": [
+      "名 （因台风等）提前公布的停运"
+    ],
+    "notation": "計画運休(けいかくうんきゅう)"
+  },
+  {
+    "name": "kitakukonnansha",
+    "trans": [
+      "名 （灾害时）无法回家的人"
+    ],
+    "notation": "帰宅困難者(きたくこんなんしゃ)"
+  },
+  {
+    "name": "takashio",
+    "trans": [
+      "名 风暴潮"
+    ],
+    "notation": "高潮(たかしお)"
+  },
+  {
+    "name": "shike",
+    "trans": [
+      "名 海上风浪大"
+    ],
+    "notation": "しけ"
+  },
+  {
+    "name": "toppuu",
+    "trans": [
+      "名 突如其来的大风，阵风"
+    ],
+    "notation": "突風(とっぷう)"
+  },
+  {
+    "name": "hyou",
+    "trans": [
+      "名 冰雹"
+    ],
+    "notation": "ひょう"
+  },
+  {
+    "name": "kousa",
+    "trans": [
+      "名 沙尘，浮尘"
+    ],
+    "notation": "黄砂(こうさ)"
+  },
+  {
+    "name": "kannomodori",
+    "trans": [
+      "名 倒春寒"
+    ],
+    "notation": "寒(かん)の戻(もど)り"
+  },
+  {
+    "name": "dokayuki",
+    "trans": [
+      "名 （短时间内下的）暴雪"
+    ],
+    "notation": "ドカ雪(ゆき)"
+  },
+  {
+    "name": "hatsukansetsu",
+    "trans": [
+      "名 （入冬后山顶的）首次积雪"
+    ],
+    "notation": "初冠雪(はつかんせつ)"
+  },
+  {
+    "name": "kansokushijou",
+    "trans": [
+      "连语 有观测记录以来"
+    ],
+    "notation": "観測史上(かんそくしじょう)"
+  },
+  {
+    "name": "saidaishindo",
+    "trans": [
+      "名 最大震度（各地摇晃程度的最高值）"
+    ],
+    "notation": "最大震度(さいだいしんど)"
+  },
+  {
+    "name": "ekijouka",
+    "trans": [
+      "名·自动3 （地震时地基）液化"
+    ],
+    "notation": "液状化(えきじょうか)"
+  },
+  {
+    "name": "nankaitorafu",
+    "trans": [
+      "名 南海海槽"
+    ],
+    "notation": "南海(なんかい)トラフ"
+  },
+  {
+    "name": "kasairyuu",
+    "trans": [
+      "名 火山碎屑流"
+    ],
+    "notation": "火砕流(かさいりゅう)"
+  },
+  {
+    "name": "nyuuzankisei",
+    "trans": [
+      "名 限制进山"
+    ],
+    "notation": "入山規制(にゅうざんきせい)"
+  },
+  {
+    "name": "shukka",
+    "trans": [
+      "名·自动3 起火，失火"
+    ],
+    "notation": "出火(しゅっか)"
+  },
+  {
+    "name": "enshou",
+    "trans": [
+      "名·自动3 火势蔓延"
+    ],
+    "notation": "延焼(えんしょう)"
+  },
+  {
+    "name": "zenshou",
+    "trans": [
+      "名·自动3 全部烧毁"
+    ],
+    "notation": "全焼(ぜんしょう)"
+  },
+  {
+    "name": "chinka",
+    "trans": [
+      "名·自动3 （火灾）扑灭，火熄了"
+    ],
+    "notation": "鎮火(ちんか)"
+  },
+  {
+    "name": "toukai",
+    "trans": [
+      "名·自动3 （建筑物）倒塌"
+    ],
+    "notation": "倒壊(とうかい)"
+  },
+  {
+    "name": "zenkai",
+    "trans": [
+      "名·自动3 （房屋）完全损毁"
+    ],
+    "notation": "全壊(ぜんかい)"
+  },
+  {
+    "name": "anpi",
+    "trans": [
+      "名 是否平安"
+    ],
+    "notation": "安否(あんぴ)"
+  },
+  {
+    "name": "saigaihaken",
+    "trans": [
+      "名·他动3 （自卫队的）救灾派遣"
+    ],
+    "notation": "災害派遣(さいがいはけん)"
+  },
+  {
+    "name": "gekijinsaigai",
+    "trans": [
+      "名 重大灾害（国家认定的）"
+    ],
+    "notation": "激甚災害(げきじんさいがい)"
+  },
+  {
+    "name": "kasetsujuutaku",
+    "trans": [
+      "名 （灾后的）临时安置房"
+    ],
+    "notation": "仮設住宅(かせつじゅうたく)"
+  },
+  {
+    "name": "shachuuhaku",
+    "trans": [
+      "名·自动3 在车里过夜"
+    ],
+    "notation": "車中泊(しゃちゅうはく)"
+  },
+  {
+    "name": "saigaikanrenshi",
+    "trans": [
+      "名 灾害关联死亡"
+    ],
+    "notation": "災害関連死(さいがいかんれんし)"
+  },
+  {
+    "name": "gienkin",
+    "trans": [
+      "名 （分给灾民的）赈灾捐款"
+    ],
+    "notation": "義援金(ぎえんきん)"
+  },
+  {
+    "name": "nijisaigai",
+    "trans": [
+      "名 次生灾害"
+    ],
+    "notation": "二次災害(にじさいがい)"
+  },
+  {
+    "name": "fuuhyouhigai",
+    "trans": [
+      "名 不实传闻造成的损失"
+    ],
+    "notation": "風評被害(ふうひょうひがい)"
+  },
+  {
+    "name": "tsumeato",
+    "trans": [
+      "名 （灾害、战争留下的）创伤，痕迹"
+    ],
+    "notation": "爪痕(つめあと)"
+  },
+  {
+    "name": "shusshouritsu",
+    "trans": [
+      "名 出生率，生育率"
+    ],
+    "notation": "出生率(しゅっしょうりつ)"
+  },
+  {
+    "name": "genkaishuuraku",
+    "trans": [
+      "名 极限村落（老人过半、难以维持的村落）"
+    ],
+    "notation": "限界集落(げんかいしゅうらく)"
+  },
+  {
+    "name": "ninaite",
+    "trans": [
+      "名 承担者，接班的人"
+    ],
+    "notation": "担(にな)い手(て)"
+  },
+  {
+    "name": "haigyou",
+    "trans": [
+      "名·自动3 停业，歇业"
+    ],
+    "notation": "廃業(はいぎょう)"
+  },
+  {
+    "name": "touhaigou",
+    "trans": [
+      "名·他动3 撤并，合并裁撤"
+    ],
+    "notation": "統廃合(とうはいごう)"
+  },
+  {
+    "name": "haisen",
+    "trans": [
+      "名 （铁路）停运撤线"
+    ],
+    "notation": "廃線(はいせん)"
+  },
+  {
+    "name": "akiya",
+    "trans": [
+      "名 空房，没人住的房子"
+    ],
+    "notation": "空(あ)き家(や)"
+  },
+  {
+    "name": "gomiyashiki",
+    "trans": [
+      "名 堆满垃圾的房子"
+    ],
+    "notation": "ごみ屋敷(やしき)"
+  },
+  {
+    "name": "roukyuuka",
+    "trans": [
+      "名·自动3 老化，年久失修"
+    ],
+    "notation": "老朽化(ろうきゅうか)"
+  },
+  {
+    "name": "kanbotsu",
+    "trans": [
+      "名·自动3 塌陷"
+    ],
+    "notation": "陥没(かんぼつ)"
+  },
+  {
+    "name": "kaimononanmin",
+    "trans": [
+      "名 购物困难的人"
+    ],
+    "notation": "買(か)い物難民(ものなんみん)"
+  },
+  {
+    "name": "menkyohennou",
+    "trans": [
+      "名 （老人等）主动交回驾照"
+    ],
+    "notation": "免許返納(めんきょへんのう)"
+  },
+  {
+    "name": "gyakusou",
+    "trans": [
+      "名·自动3 逆行"
+    ],
+    "notation": "逆走(ぎゃくそう)"
+  },
+  {
+    "name": "mimamori",
+    "trans": [
+      "名 （对老人、儿童的）关照，看护"
+    ],
+    "notation": "見守(みまも)り"
+  },
+  {
+    "name": "youkaigo",
+    "trans": [
+      "名 需要护理（日本长期护理保险的等级）"
+    ],
+    "notation": "要介護(ようかいご)"
+  },
+  {
+    "name": "tokuyou",
+    "trans": [
+      "名 特别养护老人院"
+    ],
+    "notation": "特養(とくよう)"
+  },
+  {
+    "name": "rouroukaigo",
+    "trans": [
+      "名 老人照顾老人"
+    ],
+    "notation": "老老介護(ろうろうかいご)"
+  },
+  {
+    "name": "kaigorishoku",
+    "trans": [
+      "名·自动3 因照顾家人而辞职"
+    ],
+    "notation": "介護離職(かいごりしょく)"
+  },
+  {
+    "name": "yangukearaa",
+    "trans": [
+      "名 照顾家人的未成年人"
+    ],
+    "notation": "ヤングケアラー"
+  },
+  {
+    "name": "kodokushi",
+    "trans": [
+      "名·自动3 独居者无人知晓地死去"
+    ],
+    "notation": "孤独死(こどくし)"
+  },
+  {
+    "name": "seikatsuhogo",
+    "trans": [
+      "名 低保，生活救助"
+    ],
+    "notation": "生活保護(せいかつほご)"
+  },
+  {
+    "name": "hitorioya",
+    "trans": [
+      "名 单亲（父亲或母亲）"
+    ],
+    "notation": "ひとり親(おや)"
+  },
+  {
+    "name": "kodomoshokudou",
+    "trans": [
+      "名 （民间办的）儿童公益食堂"
+    ],
+    "notation": "こども食堂(しょくどう)"
+  },
+  {
+    "name": "taikijidou",
+    "trans": [
+      "名 排队等入托的儿童"
+    ],
+    "notation": "待機児童(たいきじどう)"
+  },
+  {
+    "name": "ikukyuu",
+    "trans": [
+      "名 育儿假"
+    ],
+    "notation": "育休(いくきゅう)"
+  },
+  {
+    "name": "funinchiryou",
+    "trans": [
+      "名 不孕不育治疗"
+    ],
+    "notation": "不妊治療(ふにんちりょう)"
+  },
+  {
+    "name": "kyoudoushinken",
+    "trans": [
+      "名 共同亲权（离婚后父母共同行使抚养、决定权）"
+    ],
+    "notation": "共同親権(きょうどうしんけん)"
+  },
+  {
+    "name": "fuufubessei",
+    "trans": [
+      "名 夫妻不同姓"
+    ],
+    "notation": "夫婦別姓(ふうふべっせい)"
+  },
+  {
+    "name": "jisou",
+    "trans": [
+      "名 儿童咨询所（「児童相談所」的简称）"
+    ],
+    "notation": "児相(じそう)"
+  },
+  {
+    "name": "satooya",
+    "trans": [
+      "名 寄养父母"
+    ],
+    "notation": "里親(さとおや)"
+  },
+  {
+    "name": "futoukou",
+    "trans": [
+      "名 （长期）不上学"
+    ],
+    "notation": "不登校(ふとうこう)"
+  },
+  {
+    "name": "daisanshaiinkai",
+    "trans": [
+      "名 第三方调查委员会"
+    ],
+    "notation": "第三者委員会(だいさんしゃいいんかい)"
+  },
+  {
+    "name": "hiseiki",
+    "trans": [
+      "名 非正式员工，非正规雇佣"
+    ],
+    "notation": "非正規(ひせいき)"
+  },
+  {
+    "name": "yatoidome",
+    "trans": [
+      "名 （合同到期）不再续聘"
+    ],
+    "notation": "雇(やと)い止(ど)め"
+  },
+  {
+    "name": "nenshuunokabe",
+    "trans": [
+      "连语 年收入门槛（超过就要多缴税费）"
+    ],
+    "notation": "年収(ねんしゅう)の壁(かべ)"
+  },
+  {
+    "name": "karoushi",
+    "trans": [
+      "名·自动3 过劳死"
+    ],
+    "notation": "過労死(かろうし)"
+  },
+  {
+    "name": "rousai",
+    "trans": [
+      "名 工伤；工伤保险"
+    ],
+    "notation": "労災(ろうさい)"
+  },
+  {
+    "name": "roukisho",
+    "trans": [
+      "名 劳动基准监督署"
+    ],
+    "notation": "労基署(ろうきしょ)"
+  },
+  {
+    "name": "matahara",
+    "trans": [
+      "名 对怀孕、生育女职工的刁难"
+    ],
+    "notation": "マタハラ"
+  },
+  {
+    "name": "ginoujisshuu",
+    "trans": [
+      "名 （外国人）技能实习"
+    ],
+    "notation": "技能実習(ぎのうじっしゅう)"
+  },
+  {
+    "name": "oobaatsuurizumu",
+    "trans": [
+      "名 过度旅游，游客过多"
+    ],
+    "notation": "オーバーツーリズム"
+  },
+  {
+    "name": "fuhou",
+    "trans": [
+      "名 讣告，去世的消息"
+    ],
+    "notation": "訃報(ふほう)"
+  },
+  {
+    "name": "kyuusei",
+    "trans": [
+      "名·自动3 突然去世，猝逝"
+    ],
+    "notation": "急逝(きゅうせい)"
+  },
+  {
+    "name": "moshu",
+    "trans": [
+      "名 丧主，主持丧事的家属"
+    ],
+    "notation": "喪主(もしゅ)"
+  },
+  {
+    "name": "mokutou",
+    "trans": [
+      "名·自动3 默哀"
+    ],
+    "notation": "黙(もく)とう"
+  },
+  {
+    "name": "kataribe",
+    "trans": [
+      "名 （灾害、战争经历的）讲述者"
+    ],
+    "notation": "語(かた)り部(べ)"
+  },
+  {
+    "name": "kaizan",
+    "trans": [
+      "名·他动3 篡改"
+    ],
+    "notation": "改(かい)ざん"
+  },
+  {
+    "name": "zusan",
+    "trans": [
+      "ナ形 马虎，漏洞百出"
+    ],
+    "notation": "ずさん"
+  },
+  {
+    "name": "jishukaishuu",
+    "trans": [
+      "名·他动3 （厂家）主动召回"
+    ],
+    "notation": "自主回収(じしゅかいしゅう)"
+  },
+  {
+    "name": "choukaimenshoku",
+    "trans": [
+      "名 （公务员）开除公职"
+    ],
+    "notation": "懲戒免職(ちょうかいめんしょく)"
+  },
+  {
+    "name": "jouhourouei",
+    "trans": [
+      "名 信息泄露"
+    ],
+    "notation": "情報漏(じょうほうろう)えい"
+  },
+  {
+    "name": "nisejouhou",
+    "trans": [
+      "名 虚假信息"
+    ],
+    "notation": "偽情報(にせじょうほう)"
+  },
+  {
+    "name": "narisumashi",
+    "trans": [
+      "名 冒充他人，冒名"
+    ],
+    "notation": "なりすまし"
+  },
+  {
+    "name": "enjou",
+    "trans": [
+      "名·自动3 起火燃烧；（网上）被群起指责"
+    ],
+    "notation": "炎上(えんじょう)"
+  },
+  {
+    "name": "tenbai",
+    "trans": [
+      "名·他动3 倒卖，转手卖出"
+    ],
+    "notation": "転売(てんばい)"
+  },
+  {
+    "name": "shutsubotsu",
+    "trans": [
+      "名·自动3 出没"
+    ],
+    "notation": "出没(しゅつぼつ)"
+  },
+  {
+    "name": "ryouyuukai",
+    "trans": [
+      "名 （地方）猎人协会"
+    ],
+    "notation": "猟友会(りょうゆうかい)"
+  },
+  {
+    "name": "satsushobun",
+    "trans": [
+      "名·他动3 扑杀"
+    ],
+    "notation": "殺処分(さつしょぶん)"
+  },
+  {
+    "name": "taraimawashi",
+    "trans": [
+      "名·他动3 （互相推诿）踢皮球"
+    ],
+    "notation": "たらい回(まわ)し"
+  },
+  {
+    "name": "he",
+    "trans": [
+      "连语 （标题句尾）将要，即将"
+    ],
+    "notation": "～へ"
+  },
+  {
+    "name": "ka",
+    "trans": [
+      "连语 （标题句尾）疑似，可能"
+    ],
+    "notation": "～か"
+  },
+  {
+    "name": "tomirareru",
+    "trans": [
+      "连语 据信，据推测"
+    ],
+    "notation": "～とみられる"
+  },
+  {
+    "name": "hanmei",
+    "trans": [
+      "名·自动3 查明，弄清"
+    ],
+    "notation": "判明(はんめい)"
+  },
+  {
+    "name": "fujou",
+    "trans": [
+      "名·自动3 （问题、人选等）浮现，冒出来"
+    ],
+    "notation": "浮上(ふじょう)"
+  },
+  {
+    "name": "ukibori",
+    "trans": [
+      "名 凸显，清楚暴露"
+    ],
+    "notation": "浮(う)き彫(ぼ)り"
+  },
+  {
+    "name": "aitsuide",
+    "trans": [
+      "副 接连，一个接一个"
+    ],
+    "notation": "相次(あいつ)いで"
+  },
+  {
+    "name": "atowotatanai",
+    "trans": [
+      "连语 层出不穷，屡禁不止"
+    ],
+    "notation": "後(あと)を絶(た)たない"
+  },
+  {
+    "name": "kakosaita",
+    "trans": [
+      "名 历来最多，创新高"
+    ],
+    "notation": "過去最多(かこさいた)"
+  },
+  {
+    "name": "chokugeki",
+    "trans": [
+      "名·他动3 直接冲击；（台风等）正面袭击；（记者）突击采访"
+    ],
+    "notation": "直撃(ちょくげき)"
+  },
+  {
+    "name": "hamon",
+    "trans": [
+      "名 （事情引起的）反响，风波；水面的波纹"
+    ],
+    "notation": "波紋(はもん)"
+  },
+  {
+    "name": "butsugiwokamosu",
+    "trans": [
+      "连语 引起争议，惹来非议"
+    ],
+    "notation": "物議(ぶつぎ)を醸(かも)す"
+  },
+  {
+    "name": "yaomotenitatsu",
+    "trans": [
+      "连语 首当其冲，承受批评"
+    ],
+    "notation": "矢面(やおもて)に立(た)つ"
+  },
+  {
+    "name": "kachuu",
+    "trans": [
+      "名 漩涡之中，风波中心"
+    ],
+    "notation": "渦中(かちゅう)"
+  },
+  {
+    "name": "shakumei",
+    "trans": [
+      "名·他动3 （受指责后）解释，辩解"
+    ],
+    "notation": "釈明(しゃくめい)"
+  },
+  {
+    "name": "chinsha",
+    "trans": [
+      "名·他动3 （公开）道歉"
+    ],
+    "notation": "陳謝(ちんしゃ)"
+  },
+  {
+    "name": "kugenwoteisuru",
+    "trans": [
+      "连语 直言批评，进逆耳忠言"
+    ],
+    "notation": "苦言(くげん)を呈(てい)する"
+  },
+  {
+    "name": "kugiwosasu",
+    "trans": [
+      "连语 事先叮嘱，警告在先"
+    ],
+    "notation": "釘(くぎ)を刺(さ)す"
+  },
+  {
+    "name": "irei",
+    "trans": [
+      "ナ形 破例，没有先例"
+    ],
+    "notation": "異例(いれい)"
+  },
+  {
+    "name": "miokuri",
+    "trans": [
+      "名 搁置，这次不做"
+    ],
+    "notation": "見送(みおく)り"
+  },
+  {
+    "name": "maedaoshi",
+    "trans": [
+      "名·他动3 提前（进行）"
+    ],
+    "notation": "前倒(まえだお)し"
+  },
+  {
+    "name": "hakushitekkai",
+    "trans": [
+      "名·他动3 全盘撤回，推倒重来"
+    ],
+    "notation": "白紙撤回(はくしてっかい)"
+  },
+  {
+    "name": "tonza",
+    "trans": [
+      "名·自动3 中途受挫，搁浅"
+    ],
+    "notation": "頓挫(とんざ)"
+  },
+  {
+    "name": "suimenka",
+    "trans": [
+      "名 暗中，私下（进行）"
+    ],
+    "notation": "水面下(すいめんか)"
+  },
+  {
+    "name": "oozume",
+    "trans": [
+      "名 最后阶段，尾声"
+    ],
+    "notation": "大詰(おおづ)め"
+  },
+  {
+    "name": "shounenba",
+    "trans": [
+      "名 关键时刻，紧要关头"
+    ],
+    "notation": "正念場(しょうねんば)"
+  },
+  {
+    "name": "yamaba",
+    "trans": [
+      "名 关键阶段，高潮"
+    ],
+    "notation": "山場(やまば)"
+  },
+  {
+    "name": "ayumiyori",
+    "trans": [
+      "名 互相让步，妥协"
+    ],
+    "notation": "歩(あゆ)み寄(よ)り"
+  },
+  {
+    "name": "monowakare",
+    "trans": [
+      "名 谈不拢，不欢而散"
+    ],
+    "notation": "物別(ものわか)れ"
+  },
+  {
+    "name": "shikirinaoshi",
+    "trans": [
+      "名 重新来过，从头再来"
+    ],
+    "notation": "仕切(しき)り直(なお)し"
+  },
+  {
+    "name": "ashikase",
+    "trans": [
+      "名 束缚，绊脚石"
+    ],
+    "notation": "足(あし)かせ"
+  },
+  {
+    "name": "ashinami",
+    "trans": [
+      "名 步调"
+    ],
+    "notation": "足並(あしな)み"
+  },
+  {
+    "name": "ondosa",
+    "trans": [
+      "名 （态度、热情的）差距"
+    ],
+    "notation": "温度差(おんどさ)"
+  },
+  {
+    "name": "tekoire",
+    "trans": [
+      "名·他动3 采取措施扶持、加强"
+    ],
+    "notation": "てこ入(い)れ"
+  },
+  {
+    "name": "medama",
+    "trans": [
+      "名 最大的看点，重点项目；眼珠"
+    ],
+    "notation": "目玉(めだま)"
+  },
+  {
+    "name": "kibakuzai",
+    "trans": [
+      "名 （带动局面的）催化剂，助推器"
+    ],
+    "notation": "起爆剤(きばくざい)"
+  },
+  {
+    "name": "kawakiri",
+    "trans": [
+      "名 开端，第一个"
+    ],
+    "notation": "皮切(かわき)り"
+  },
+  {
+    "name": "ukezara",
+    "trans": [
+      "名 接收、承接的地方或机构"
+    ],
+    "notation": "受(う)け皿(ざら)"
+  },
+  {
+    "name": "hongoshi",
+    "trans": [
+      "名 真下功夫，动真格"
+    ],
+    "notation": "本腰(ほんごし)"
+  },
+  {
+    "name": "oonatawofuruu",
+    "trans": [
+      "连语 大刀阔斧地削减、整顿"
+    ],
+    "notation": "大(おお)なたを振(ふ)るう"
+  },
+  {
+    "name": "osumitsuki",
+    "trans": [
+      "名 （权威的）认可，背书"
+    ],
+    "notation": "お墨付(すみつ)き"
+  },
+  {
+    "name": "shikinseki",
+    "trans": [
+      "名 试金石，检验的标准"
+    ],
+    "notation": "試金石(しきんせき)"
+  },
+  {
+    "name": "mattanashi",
+    "trans": [
+      "名 刻不容缓，不能再等"
+    ],
+    "notation": "待(ま)ったなし"
+  },
+  {
+    "name": "yoginakusareru",
+    "trans": [
+      "连语 被迫，不得不"
+    ],
+    "notation": "余儀(よぎ)なくされる"
+  },
+  {
+    "name": "oyobigoshi",
+    "trans": [
+      "名 态度犹豫，畏首畏尾"
+    ],
+    "notation": "及(およ)び腰(ごし)"
+  },
+  {
+    "name": "tamamushiiro",
+    "trans": [
+      "名 模棱两可，怎么解释都行"
+    ],
+    "notation": "玉虫色(たまむしいろ)"
+  },
+  {
+    "name": "itachigokko",
+    "trans": [
+      "名 没完没了的猫鼠游戏"
+    ],
+    "notation": "いたちごっこ"
+  },
+  {
+    "name": "fuuka",
+    "trans": [
+      "名·自动3 （记忆）淡化，被遗忘；（岩石）风化"
+    ],
+    "notation": "風化(ふうか)"
+  },
+  {
+    "name": "kaikin",
+    "trans": [
+      "名·他动3 解除禁令，开禁"
+    ],
+    "notation": "解禁(かいきん)"
+  }
+]

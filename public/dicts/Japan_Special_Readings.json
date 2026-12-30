@@ -1,0 +1,919 @@
+[
+  {
+    "name": "otona",
+    "trans": [
+      "名 大人，成年人"
+    ],
+    "notation": "大人(おとな)"
+  },
+  {
+    "name": "kyou",
+    "trans": [
+      "名·副 今天"
+    ],
+    "notation": "今日(きょう)"
+  },
+  {
+    "name": "kinou",
+    "trans": [
+      "名·副 昨天"
+    ],
+    "notation": "昨日(きのう)"
+  },
+  {
+    "name": "asu",
+    "trans": [
+      "名·副 明天"
+    ],
+    "notation": "明日(あす)"
+  },
+  {
+    "name": "kesa",
+    "trans": [
+      "名·副 今天早上"
+    ],
+    "notation": "今朝(けさ)"
+  },
+  {
+    "name": "kotoshi",
+    "trans": [
+      "名·副 今年"
+    ],
+    "notation": "今年(ことし)"
+  },
+  {
+    "name": "hitori",
+    "trans": [
+      "名·副 一个人；独自"
+    ],
+    "notation": "一人(ひとり)"
+  },
+  {
+    "name": "futari",
+    "trans": [
+      "名 两个人"
+    ],
+    "notation": "二人(ふたり)"
+  },
+  {
+    "name": "tsuitachi",
+    "trans": [
+      "名 一号（每月第一天）"
+    ],
+    "notation": "一日(ついたち)"
+  },
+  {
+    "name": "futsuka",
+    "trans": [
+      "名 二号；两天"
+    ],
+    "notation": "二日(ふつか)"
+  },
+  {
+    "name": "hatsuka",
+    "trans": [
+      "名 二十号；二十天"
+    ],
+    "notation": "二十日(はつか)"
+  },
+  {
+    "name": "hatachi",
+    "trans": [
+      "名 二十岁"
+    ],
+    "notation": "二十歳(はたち)"
+  },
+  {
+    "name": "jouzu",
+    "trans": [
+      "ナ形·名 擅长，做得好"
+    ],
+    "notation": "上手(じょうず)"
+  },
+  {
+    "name": "heta",
+    "trans": [
+      "ナ形·名 不擅长，笨拙"
+    ],
+    "notation": "下手(へた)"
+  },
+  {
+    "name": "tomodachi",
+    "trans": [
+      "名 朋友"
+    ],
+    "notation": "友達(ともだち)"
+  },
+  {
+    "name": "heya",
+    "trans": [
+      "名 房间"
+    ],
+    "notation": "部屋(へや)"
+  },
+  {
+    "name": "tokei",
+    "trans": [
+      "名 钟，表"
+    ],
+    "notation": "時計(とけい)"
+  },
+  {
+    "name": "megane",
+    "trans": [
+      "名 眼镜"
+    ],
+    "notation": "眼鏡(めがね)"
+  },
+  {
+    "name": "kudamono",
+    "trans": [
+      "名 水果"
+    ],
+    "notation": "果物(くだもの)"
+  },
+  {
+    "name": "yaoya",
+    "trans": [
+      "名 蔬菜店，菜铺"
+    ],
+    "notation": "八百屋(やおや)"
+  },
+  {
+    "name": "tetsudau",
+    "trans": [
+      "他动1 帮忙"
+    ],
+    "notation": "手伝(てつだ)う"
+  },
+  {
+    "name": "kaasan",
+    "trans": [
+      "名 妈，妈妈"
+    ],
+    "notation": "母(かあ)さん"
+  },
+  {
+    "name": "tousan",
+    "trans": [
+      "名 爸，爸爸"
+    ],
+    "notation": "父(とう)さん"
+  },
+  {
+    "name": "niisan",
+    "trans": [
+      "名 哥，哥哥"
+    ],
+    "notation": "兄(にい)さん"
+  },
+  {
+    "name": "neesan",
+    "trans": [
+      "名 姐，姐姐"
+    ],
+    "notation": "姉(ねえ)さん"
+  },
+  {
+    "name": "kaze",
+    "trans": [
+      "名 感冒"
+    ],
+    "notation": "風邪(かぜ)"
+  },
+  {
+    "name": "majime",
+    "trans": [
+      "ナ形 认真，老实"
+    ],
+    "notation": "真面目(まじめ)"
+  },
+  {
+    "name": "makka",
+    "trans": [
+      "ナ形 通红，鲜红"
+    ],
+    "notation": "真(ま)っ赤(か)"
+  },
+  {
+    "name": "massao",
+    "trans": [
+      "ナ形 湛蓝；（脸色）惨白"
+    ],
+    "notation": "真(ま)っ青(さお)"
+  },
+  {
+    "name": "musuko",
+    "trans": [
+      "名 儿子"
+    ],
+    "notation": "息子(むすこ)"
+  },
+  {
+    "name": "keshiki",
+    "trans": [
+      "名 景色，风景"
+    ],
+    "notation": "景色(けしき)"
+  },
+  {
+    "name": "miyage",
+    "trans": [
+      "名 （旅行带回的）特产，伴手礼"
+    ],
+    "notation": "土産(みやげ)"
+  },
+  {
+    "name": "egao",
+    "trans": [
+      "名 笑脸，笑容"
+    ],
+    "notation": "笑顔(えがお)"
+  },
+  {
+    "name": "inaka",
+    "trans": [
+      "名 乡下；老家"
+    ],
+    "notation": "田舎(いなか)"
+  },
+  {
+    "name": "maigo",
+    "trans": [
+      "名 迷路（的孩子），走失"
+    ],
+    "notation": "迷子(まいご)"
+  },
+  {
+    "name": "omawarisan",
+    "trans": [
+      "名 警察（口语叫法）"
+    ],
+    "notation": "お巡(まわ)りさん"
+  },
+  {
+    "name": "yukata",
+    "trans": [
+      "名 浴衣（夏天穿的单层和服）"
+    ],
+    "notation": "浴衣(ゆかた)"
+  },
+  {
+    "name": "tsuyu",
+    "trans": [
+      "名 梅雨，梅雨季"
+    ],
+    "notation": "梅雨(つゆ)"
+  },
+  {
+    "name": "nadare",
+    "trans": [
+      "名 雪崩"
+    ],
+    "notation": "雪崩(なだれ)"
+  },
+  {
+    "name": "fubuki",
+    "trans": [
+      "名 暴风雪"
+    ],
+    "notation": "吹雪(ふぶき)"
+  },
+  {
+    "name": "momiji",
+    "trans": [
+      "名 枫树；红叶"
+    ],
+    "notation": "紅葉(もみじ)"
+  },
+  {
+    "name": "tanabata",
+    "trans": [
+      "名 七夕"
+    ],
+    "notation": "七夕(たなばた)"
+  },
+  {
+    "name": "shibafu",
+    "trans": [
+      "名 草坪"
+    ],
+    "notation": "芝生(しばふ)"
+  },
+  {
+    "name": "sumou",
+    "trans": [
+      "名 相扑"
+    ],
+    "notation": "相撲(すもう)"
+  },
+  {
+    "name": "shiraga",
+    "trans": [
+      "名 白头发"
+    ],
+    "notation": "白髪(しらが)"
+  },
+  {
+    "name": "shippo",
+    "trans": [
+      "名 尾巴"
+    ],
+    "notation": "尻尾(しっぽ)"
+  },
+  {
+    "name": "uwaki",
+    "trans": [
+      "名·自动3 出轨，花心"
+    ],
+    "notation": "浮気(うわき)"
+  },
+  {
+    "name": "dekoboko",
+    "trans": [
+      "ナ形·名·自动3 坑坑洼洼，高低不平"
+    ],
+    "notation": "凸凹(でこぼこ)"
+  },
+  {
+    "name": "jari",
+    "trans": [
+      "名 碎石子"
+    ],
+    "notation": "砂利(じゃり)"
+  },
+  {
+    "name": "azuki",
+    "trans": [
+      "名 红豆"
+    ],
+    "notation": "小豆(あずき)"
+  },
+  {
+    "name": "moyori",
+    "trans": [
+      "名 最近的，离得最近"
+    ],
+    "notation": "最寄(もよ)り"
+  },
+  {
+    "name": "yukue",
+    "trans": [
+      "名 下落，去向"
+    ],
+    "notation": "行方(ゆくえ)"
+  },
+  {
+    "name": "oji",
+    "trans": [
+      "名 叔叔，舅舅等（比父母年纪小）"
+    ],
+    "notation": "叔父(おじ)"
+  },
+  {
+    "name": "oji",
+    "trans": [
+      "名 伯父，舅舅等（比父母年纪大）"
+    ],
+    "notation": "伯父(おじ)"
+  },
+  {
+    "name": "oba",
+    "trans": [
+      "名 姑姑，姨妈等（比父母年纪小）"
+    ],
+    "notation": "叔母(おば)"
+  },
+  {
+    "name": "oba",
+    "trans": [
+      "名 姑妈，姨妈等（比父母年纪大）"
+    ],
+    "notation": "伯母(おば)"
+  },
+  {
+    "name": "sashitsukaeru",
+    "trans": [
+      "自动2 妨碍，影响"
+    ],
+    "notation": "差(さ)し支(つか)える"
+  },
+  {
+    "name": "kokochi",
+    "trans": [
+      "名 感觉，心情"
+    ],
+    "notation": "心地(ここち)"
+  },
+  {
+    "name": "shirouto",
+    "trans": [
+      "名 外行，门外汉"
+    ],
+    "notation": "素人(しろうと)"
+  },
+  {
+    "name": "kurouto",
+    "trans": [
+      "名 内行，行家"
+    ],
+    "notation": "玄人(くろうと)"
+  },
+  {
+    "name": "shinise",
+    "trans": [
+      "名 老字号，老店"
+    ],
+    "notation": "老舗(しにせ)"
+  },
+  {
+    "name": "kawase",
+    "trans": [
+      "名 汇率，外汇；汇兑"
+    ],
+    "notation": "為替(かわせ)"
+  },
+  {
+    "name": "kana",
+    "trans": [
+      "名 假名"
+    ],
+    "notation": "仮名(かな)"
+  },
+  {
+    "name": "hakase",
+    "trans": [
+      "名 博士；万事通"
+    ],
+    "notation": "博士(はかせ)"
+  },
+  {
+    "name": "ikuji",
+    "trans": [
+      "名 志气，胆量"
+    ],
+    "notation": "意気地(いくじ)"
+  },
+  {
+    "name": "momen",
+    "trans": [
+      "名 棉布，棉"
+    ],
+    "notation": "木綿(もめん)"
+  },
+  {
+    "name": "kawara",
+    "trans": [
+      "名 河滩（也写「川原」）"
+    ],
+    "notation": "河原(かわら)"
+  },
+  {
+    "name": "shimizu",
+    "trans": [
+      "名 清泉，泉水"
+    ],
+    "notation": "清水(しみず)"
+  },
+  {
+    "name": "nagori",
+    "trans": [
+      "名 痕迹；惜别之情"
+    ],
+    "notation": "名残(なごり)"
+  },
+  {
+    "name": "tachinoku",
+    "trans": [
+      "自动1 搬离，迁出"
+    ],
+    "notation": "立(た)ち退(の)く"
+  },
+  {
+    "name": "iou",
+    "trans": [
+      "名 硫磺"
+    ],
+    "notation": "硫黄(いおう)"
+  },
+  {
+    "name": "otome",
+    "trans": [
+      "名 少女，姑娘"
+    ],
+    "notation": "乙女(おとめ)"
+  },
+  {
+    "name": "ibuki",
+    "trans": [
+      "名 气息，生机"
+    ],
+    "notation": "息吹(いぶき)"
+  },
+  {
+    "name": "uwatsuku",
+    "trans": [
+      "自动1 心浮气躁，不踏实"
+    ],
+    "notation": "浮(うわ)つく"
+  },
+  {
+    "name": "yaochou",
+    "trans": [
+      "名 打假赛，事先串通"
+    ],
+    "notation": "八百長(やおちょう)"
+  },
+  {
+    "name": "mosa",
+    "trans": [
+      "名 高手，猛将"
+    ],
+    "notation": "猛者(もさ)"
+  },
+  {
+    "name": "hiyori",
+    "trans": [
+      "名 天气；好天气"
+    ],
+    "notation": "日和(ひより)"
+  },
+  {
+    "name": "shiwasu",
+    "trans": [
+      "名 腊月，十二月"
+    ],
+    "notation": "師走(しわす)"
+  },
+  {
+    "name": "nora",
+    "trans": [
+      "名 流浪的（猫狗）；田地"
+    ],
+    "notation": "野良(のら)"
+  },
+  {
+    "name": "shinai",
+    "trans": [
+      "名 竹剑（剑道用）"
+    ],
+    "notation": "竹刀(しない)"
+  },
+  {
+    "name": "zouri",
+    "trans": [
+      "名 草履（夹趾平底鞋）"
+    ],
+    "notation": "草履(ぞうり)"
+  },
+  {
+    "name": "tabi",
+    "trans": [
+      "名 足袋（分趾布袜）"
+    ],
+    "notation": "足袋(たび)"
+  },
+  {
+    "name": "shamisen",
+    "trans": [
+      "名 三味线（三弦琴）"
+    ],
+    "notation": "三味線(しゃみせん)"
+  },
+  {
+    "name": "nakoudo",
+    "trans": [
+      "名 媒人，证婚人"
+    ],
+    "notation": "仲人(なこうど)"
+  },
+  {
+    "name": "wakoudo",
+    "trans": [
+      "名 年轻人（书面语）"
+    ],
+    "notation": "若人(わこうど)"
+  },
+  {
+    "name": "yose",
+    "trans": [
+      "名 曲艺场（听落语等）"
+    ],
+    "notation": "寄席(よせ)"
+  },
+  {
+    "name": "juzu",
+    "trans": [
+      "名 念珠，佛珠"
+    ],
+    "notation": "数珠(じゅず)"
+  },
+  {
+    "name": "katazu",
+    "trans": [
+      "名 （紧张时含在嘴里的）唾沫"
+    ],
+    "notation": "固唾(かたず)"
+  },
+  {
+    "name": "zako",
+    "trans": [
+      "名 小杂鱼；小角色"
+    ],
+    "notation": "雑魚(ざこ)"
+  },
+  {
+    "name": "unabara",
+    "trans": [
+      "名 大海，海面"
+    ],
+    "notation": "海原(うなばら)"
+  },
+  {
+    "name": "tachi",
+    "trans": [
+      "名 （古代的）长刀"
+    ],
+    "notation": "太刀(たち)"
+  },
+  {
+    "name": "yamato",
+    "trans": [
+      "名 大和（奈良旧称；日本古称）"
+    ],
+    "notation": "大和(やまと)"
+  },
+  {
+    "name": "yayoi",
+    "trans": [
+      "名 弥生（时代）；旧历三月"
+    ],
+    "notation": "弥生(やよい)"
+  },
+  {
+    "name": "satsuki",
+    "trans": [
+      "名 旧历五月（五月的旧称）"
+    ],
+    "notation": "五月(さつき)"
+  },
+  {
+    "name": "samidare",
+    "trans": [
+      "名 梅雨（旧历五月的雨）"
+    ],
+    "notation": "五月雨(さみだれ)"
+  },
+  {
+    "name": "shigure",
+    "trans": [
+      "名 （秋末冬初的）阵雨"
+    ],
+    "notation": "時雨(しぐれ)"
+  },
+  {
+    "name": "kashi",
+    "trans": [
+      "名 河边的鱼市；（喝酒的）地方"
+    ],
+    "notation": "河岸(かし)"
+  },
+  {
+    "name": "ama",
+    "trans": [
+      "名 海女（潜水采贝的女性）"
+    ],
+    "notation": "海女(あま)"
+  },
+  {
+    "name": "dashi",
+    "trans": [
+      "名 （祭典的）花车，彩车"
+    ],
+    "notation": "山車(だし)"
+  },
+  {
+    "name": "kagura",
+    "trans": [
+      "名 神乐（祭神的歌舞）"
+    ],
+    "notation": "神楽(かぐら)"
+  },
+  {
+    "name": "omiki",
+    "trans": [
+      "名 供神的酒"
+    ],
+    "notation": "お神酒(みき)"
+  },
+  {
+    "name": "omoya",
+    "trans": [
+      "名 主屋，正房（也写「母家」）"
+    ],
+    "notation": "母屋(おもや)"
+  },
+  {
+    "name": "kaji",
+    "trans": [
+      "名 打铁，锻造"
+    ],
+    "notation": "鍛冶(かじ)"
+  },
+  {
+    "name": "sajiki",
+    "trans": [
+      "名 （搭高的）看台，包厢座"
+    ],
+    "notation": "桟敷(さじき)"
+  },
+  {
+    "name": "kaya",
+    "trans": [
+      "名 蚊帐"
+    ],
+    "notation": "蚊帳(かや)"
+  },
+  {
+    "name": "hatoba",
+    "trans": [
+      "名 码头"
+    ],
+    "notation": "波止場(はとば)"
+  },
+  {
+    "name": "oosaka",
+    "trans": [
+      "名 大阪（府）"
+    ],
+    "notation": "大阪(おおさか)"
+  },
+  {
+    "name": "kanagawa",
+    "trans": [
+      "名 神奈川（县）"
+    ],
+    "notation": "神奈川(かながわ)"
+  },
+  {
+    "name": "nara",
+    "trans": [
+      "名 奈良（县）"
+    ],
+    "notation": "奈良(なら)"
+  },
+  {
+    "name": "miyagi",
+    "trans": [
+      "名 宫城（县）"
+    ],
+    "notation": "宮城(みやぎ)"
+  },
+  {
+    "name": "ibaraki",
+    "trans": [
+      "名 茨城（县）"
+    ],
+    "notation": "茨城(いばらき)"
+  },
+  {
+    "name": "ooita",
+    "trans": [
+      "名 大分（县）"
+    ],
+    "notation": "大分(おおいた)"
+  },
+  {
+    "name": "kagoshima",
+    "trans": [
+      "名 鹿儿岛（县）"
+    ],
+    "notation": "鹿児島(かごしま)"
+  },
+  {
+    "name": "toyama",
+    "trans": [
+      "名 富山（县）"
+    ],
+    "notation": "富山(とやま)"
+  },
+  {
+    "name": "gifu",
+    "trans": [
+      "名 岐阜（县）"
+    ],
+    "notation": "岐阜(ぎふ)"
+  },
+  {
+    "name": "shiga",
+    "trans": [
+      "名 滋贺（县）"
+    ],
+    "notation": "滋賀(しが)"
+  },
+  {
+    "name": "ehime",
+    "trans": [
+      "名 爱媛（县）"
+    ],
+    "notation": "愛媛(えひめ)"
+  },
+  {
+    "name": "tottori",
+    "trans": [
+      "名 鸟取（县）"
+    ],
+    "notation": "鳥取(とっとり)"
+  },
+  {
+    "name": "dokyou",
+    "trans": [
+      "名·自动3 念经，诵经"
+    ],
+    "notation": "読経(どきょう)"
+  },
+  {
+    "name": "norito",
+    "trans": [
+      "名 祝词（神道祷文）"
+    ],
+    "notation": "祝詞(のりと)"
+  },
+  {
+    "name": "chigo",
+    "trans": [
+      "名 （祭典中盛装游行的）儿童"
+    ],
+    "notation": "稚児(ちご)"
+  },
+  {
+    "name": "sukiya",
+    "trans": [
+      "名 茶室（也写「数奇屋」）"
+    ],
+    "notation": "数寄屋(すきや)"
+  },
+  {
+    "name": "tsukiyama",
+    "trans": [
+      "名 （庭园里的）假山，土丘"
+    ],
+    "notation": "築山(つきやま)"
+  },
+  {
+    "name": "uba",
+    "trans": [
+      "名 奶妈，乳母"
+    ],
+    "notation": "乳母(うば)"
+  },
+  {
+    "name": "koji",
+    "trans": [
+      "名 居士（在家信佛的男子；戒名用字）"
+    ],
+    "notation": "居士(こじ)"
+  },
+  {
+    "name": "toami",
+    "trans": [
+      "名 撒网，投网"
+    ],
+    "notation": "投網(とあみ)"
+  },
+  {
+    "name": "ama",
+    "trans": [
+      "名 （潜水采贝的）男渔民"
+    ],
+    "notation": "海士(あま)"
+  },
+  {
+    "name": "sanae",
+    "trans": [
+      "名 稻秧"
+    ],
+    "notation": "早苗(さなえ)"
+  },
+  {
+    "name": "saotome",
+    "trans": [
+      "名 插秧的姑娘"
+    ],
+    "notation": "早乙女(さおとめ)"
+  },
+  {
+    "name": "tenmasen",
+    "trans": [
+      "名 （运货用的）小木船"
+    ],
+    "notation": "伝馬船(てんません)"
+  },
+  {
+    "name": "toehatae",
+    "trans": [
+      "名 重重，里三层外三层"
+    ],
+    "notation": "十重二十重(とえはたえ)"
+  }
+]

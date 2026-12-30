@@ -1,0 +1,3338 @@
+[
+  {
+    "name": "skin type",
+    "trans": [
+      "肤质"
+    ],
+    "usphone": "ˈskɪn ˈtaɪp",
+    "ukphone": "ˈskɪn ˈtaɪp"
+  },
+  {
+    "name": "oily skin",
+    "trans": [
+      "油性皮肤"
+    ],
+    "usphone": "ˈɔɪli ˈskɪn",
+    "ukphone": "ˈɔɪli ˈskɪn"
+  },
+  {
+    "name": "dry skin",
+    "trans": [
+      "干性皮肤"
+    ],
+    "usphone": "ˈdraɪ ˈskɪn",
+    "ukphone": "ˈdraɪ ˈskɪn"
+  },
+  {
+    "name": "combination skin",
+    "trans": [
+      "混合性皮肤"
+    ],
+    "usphone": "ˌkɑːmbɪˈneɪʃn ˈskɪn",
+    "ukphone": "ˌkɒmbɪˈneɪʃn ˈskɪn"
+  },
+  {
+    "name": "sensitive skin",
+    "trans": [
+      "敏感皮肤"
+    ],
+    "usphone": "ˈsensətɪv ˈskɪn",
+    "ukphone": "ˈsensətɪv ˈskɪn"
+  },
+  {
+    "name": "T-zone",
+    "trans": [
+      "n. T 区（额头、鼻子和下巴）"
+    ],
+    "usphone": "ˈtiːzoʊn",
+    "ukphone": "ˈtiːzəʊn"
+  },
+  {
+    "name": "skin barrier",
+    "trans": [
+      "皮肤屏障"
+    ],
+    "usphone": "ˈskɪn ˈbæriər",
+    "ukphone": "ˈskɪn ˈbæriə"
+  },
+  {
+    "name": "complexion",
+    "trans": [
+      "n. 面色，肤色状态"
+    ],
+    "usphone": "kəmˈplekʃn",
+    "ukphone": "kəmˈplekʃn"
+  },
+  {
+    "name": "skin tone",
+    "trans": [
+      "肤色"
+    ],
+    "usphone": "ˈskɪn ˈtoʊn",
+    "ukphone": "ˈskɪn ˈtəʊn"
+  },
+  {
+    "name": "undertone",
+    "trans": [
+      "n. 肤色底调（偏冷、偏暖或中性）"
+    ],
+    "usphone": "ˈʌndərtoʊn",
+    "ukphone": "ˈʌndətəʊn"
+  },
+  {
+    "name": "pore",
+    "trans": [
+      "n. 毛孔"
+    ],
+    "usphone": "pɔːr",
+    "ukphone": "pɔː"
+  },
+  {
+    "name": "blackhead",
+    "trans": [
+      "n. 黑头"
+    ],
+    "usphone": "ˈblækhed",
+    "ukphone": "ˈblækhed"
+  },
+  {
+    "name": "whitehead",
+    "trans": [
+      "n. 白头，闭口"
+    ],
+    "usphone": "ˈwaɪthed",
+    "ukphone": "ˈwaɪthed"
+  },
+  {
+    "name": "pimple",
+    "trans": [
+      "n. 痘痘"
+    ],
+    "usphone": "ˈpɪmpl",
+    "ukphone": "ˈpɪmpl"
+  },
+  {
+    "name": "break out",
+    "trans": [
+      "（皮肤）爆痘"
+    ],
+    "usphone": "ˈbreɪk ˈaʊt",
+    "ukphone": "ˈbreɪk ˈaʊt"
+  },
+  {
+    "name": "blemish",
+    "trans": [
+      "n. 瑕疵（痘、斑、印子的统称）"
+    ],
+    "usphone": "ˈblemɪʃ",
+    "ukphone": "ˈblemɪʃ"
+  },
+  {
+    "name": "acne-prone",
+    "trans": [
+      "adj. 容易长痘的"
+    ],
+    "usphone": "ˈækniproʊn",
+    "ukphone": "ˈækniprəʊn"
+  },
+  {
+    "name": "redness",
+    "trans": [
+      "n. 泛红"
+    ],
+    "usphone": "ˈrednəs",
+    "ukphone": "ˈrednəs"
+  },
+  {
+    "name": "flaky",
+    "trans": [
+      "adj. 起皮的，脱屑的"
+    ],
+    "usphone": "ˈfleɪki",
+    "ukphone": "ˈfleɪki"
+  },
+  {
+    "name": "dark spot",
+    "trans": [
+      "色斑，深色印子"
+    ],
+    "usphone": "ˈdɑːrk ˈspɑːt",
+    "ukphone": "ˈdɑːk ˈspɒt"
+  },
+  {
+    "name": "uneven",
+    "trans": [
+      "adj. （肤色、肤质）不均匀的"
+    ],
+    "usphone": "ʌnˈiːvn",
+    "ukphone": "ʌnˈiːvn"
+  },
+  {
+    "name": "fine lines",
+    "trans": [
+      "细纹"
+    ],
+    "usphone": "ˈfaɪn ˈlaɪnz",
+    "ukphone": "ˈfaɪn ˈlaɪnz"
+  },
+  {
+    "name": "crow's feet",
+    "trans": [
+      "鱼尾纹（眼角的皱纹）"
+    ],
+    "usphone": "ˈkroʊz ˈfiːt",
+    "ukphone": "ˈkrəʊz ˈfiːt"
+  },
+  {
+    "name": "dark circles",
+    "trans": [
+      "黑眼圈"
+    ],
+    "usphone": "ˈdɑːrk ˈsɜːrklz",
+    "ukphone": "ˈdɑːk ˈsɜːklz"
+  },
+  {
+    "name": "eye bags",
+    "trans": [
+      "眼袋"
+    ],
+    "usphone": "ˈaɪ ˈbæɡz",
+    "ukphone": "ˈaɪ ˈbæɡz"
+  },
+  {
+    "name": "puffiness",
+    "trans": [
+      "n. 浮肿"
+    ],
+    "usphone": "ˈpʌfinəs",
+    "ukphone": "ˈpʌfinəs"
+  },
+  {
+    "name": "freckle",
+    "trans": [
+      "n. 雀斑"
+    ],
+    "usphone": "ˈfrekl",
+    "ukphone": "ˈfrekl"
+  },
+  {
+    "name": "cleanser",
+    "trans": [
+      "n. 洁面产品"
+    ],
+    "usphone": "ˈklenzər",
+    "ukphone": "ˈklenzə"
+  },
+  {
+    "name": "micellar water",
+    "trans": [
+      "卸妆水，胶束水"
+    ],
+    "usphone": "maɪˈselər ˈwɔːtər",
+    "ukphone": "maɪˈselə ˈwɔːtə"
+  },
+  {
+    "name": "cleansing oil",
+    "trans": [
+      "卸妆油"
+    ],
+    "usphone": "ˈklenzɪŋ ˈɔɪl",
+    "ukphone": "ˈklenzɪŋ ˈɔɪl"
+  },
+  {
+    "name": "cleansing balm",
+    "trans": [
+      "卸妆膏"
+    ],
+    "usphone": "ˈklenzɪŋ ˈbɑːm",
+    "ukphone": "ˈklenzɪŋ ˈbɑːm"
+  },
+  {
+    "name": "make-up remover",
+    "trans": [
+      "卸妆产品"
+    ],
+    "usphone": "ˈmeɪkʌp rɪˈmuːvər",
+    "ukphone": "ˈmeɪkʌp rɪˈmuːvə"
+  },
+  {
+    "name": "double cleanse",
+    "trans": [
+      "双重清洁（先卸妆再洗脸）"
+    ],
+    "usphone": "ˈdʌbl ˈklenz",
+    "ukphone": "ˈdʌbl ˈklenz"
+  },
+  {
+    "name": "cotton pad",
+    "trans": [
+      "化妆棉"
+    ],
+    "usphone": "ˈkɑːtn ˈpæd",
+    "ukphone": "ˈkɒtn ˈpæd"
+  },
+  {
+    "name": "lather",
+    "trans": [
+      "n. 泡沫；v. 起泡"
+    ],
+    "usphone": "ˈlæðər",
+    "ukphone": "ˈlɑːðə"
+  },
+  {
+    "name": "residue",
+    "trans": [
+      "n. 残留物"
+    ],
+    "usphone": "ˈrezɪduː",
+    "ukphone": "ˈrezɪdjuː"
+  },
+  {
+    "name": "pat dry",
+    "trans": [
+      "轻轻按干"
+    ],
+    "usphone": "ˈpæt ˈdraɪ",
+    "ukphone": "ˈpæt ˈdraɪ"
+  },
+  {
+    "name": "exfoliate",
+    "trans": [
+      "v. 去角质"
+    ],
+    "usphone": "eksˈfoʊlieɪt",
+    "ukphone": "eksˈfəʊlieɪt"
+  },
+  {
+    "name": "exfoliator",
+    "trans": [
+      "n. 去角质产品"
+    ],
+    "usphone": "eksˈfoʊlieɪtər",
+    "ukphone": "eksˈfəʊlieɪtə"
+  },
+  {
+    "name": "dead skin cells",
+    "trans": [
+      "死皮，老废角质"
+    ],
+    "usphone": "ˈded ˈskɪn ˈselz",
+    "ukphone": "ˈded ˈskɪn ˈselz"
+  },
+  {
+    "name": "strip",
+    "trans": [
+      "v. （清洁过度）洗掉油脂"
+    ],
+    "usphone": "strɪp",
+    "ukphone": "strɪp"
+  },
+  {
+    "name": "clay mask",
+    "trans": [
+      "泥膜"
+    ],
+    "usphone": "ˈkleɪ ˈmæsk",
+    "ukphone": "ˈkleɪ ˈmɑːsk"
+  },
+  {
+    "name": "nose strip",
+    "trans": [
+      "鼻贴"
+    ],
+    "usphone": "ˈnoʊz ˈstrɪp",
+    "ukphone": "ˈnəʊz ˈstrɪp"
+  },
+  {
+    "name": "blotting paper",
+    "trans": [
+      "吸油纸"
+    ],
+    "usphone": "ˈblɑːtɪŋ ˈpeɪpər",
+    "ukphone": "ˈblɒtɪŋ ˈpeɪpə"
+  },
+  {
+    "name": "skincare routine",
+    "trans": [
+      "护肤流程"
+    ],
+    "usphone": "ˈskɪnker ruːˈtiːn",
+    "ukphone": "ˈskɪnkeə ruːˈtiːn"
+  },
+  {
+    "name": "toner",
+    "trans": [
+      "n. 爽肤水，化妆水"
+    ],
+    "usphone": "ˈtoʊnər",
+    "ukphone": "ˈtəʊnə"
+  },
+  {
+    "name": "essence",
+    "trans": [
+      "n. 精华水（比精华更稀）"
+    ],
+    "usphone": "ˈesns",
+    "ukphone": "ˈesns"
+  },
+  {
+    "name": "serum",
+    "trans": [
+      "n. 精华"
+    ],
+    "usphone": "ˈsɪrəm",
+    "ukphone": "ˈsɪərəm"
+  },
+  {
+    "name": "ampoule",
+    "trans": [
+      "n. 安瓶（小瓶装浓缩精华）"
+    ],
+    "usphone": "ˈæmpjuːl",
+    "ukphone": "ˈæmpjuːl"
+  },
+  {
+    "name": "eye cream",
+    "trans": [
+      "眼霜"
+    ],
+    "usphone": "ˈaɪ ˈkriːm",
+    "ukphone": "ˈaɪ ˈkriːm"
+  },
+  {
+    "name": "sheet mask",
+    "trans": [
+      "片状面膜，面膜贴"
+    ],
+    "usphone": "ˈʃiːt ˈmæsk",
+    "ukphone": "ˈʃiːt ˈmɑːsk"
+  },
+  {
+    "name": "spot treatment",
+    "trans": [
+      "点涂产品（只涂在痘痘上）"
+    ],
+    "usphone": "ˈspɑːt ˈtriːtmənt",
+    "ukphone": "ˈspɒt ˈtriːtmənt"
+  },
+  {
+    "name": "lotion",
+    "trans": [
+      "n. 乳液，身体乳"
+    ],
+    "usphone": "ˈloʊʃn",
+    "ukphone": "ˈləʊʃn"
+  },
+  {
+    "name": "petroleum jelly",
+    "trans": [
+      "凡士林（矿脂）"
+    ],
+    "usphone": "pəˈtroʊliəm ˈdʒeli",
+    "ukphone": "pəˈtrəʊliəm ˈdʒeli"
+  },
+  {
+    "name": "texture",
+    "trans": [
+      "n. 质地（护肤品的手感）"
+    ],
+    "usphone": "ˈtekstʃər",
+    "ukphone": "ˈtekstʃə"
+  },
+  {
+    "name": "lightweight",
+    "trans": [
+      "adj. 轻薄的"
+    ],
+    "usphone": "ˈlaɪtweɪt",
+    "ukphone": "ˈlaɪtweɪt"
+  },
+  {
+    "name": "rich",
+    "trans": [
+      "adj. （面霜）厚重滋润的"
+    ],
+    "usphone": "rɪtʃ",
+    "ukphone": "rɪtʃ"
+  },
+  {
+    "name": "greasy",
+    "trans": [
+      "adj. 油腻的（皮肤、面霜）"
+    ],
+    "usphone": "ˈɡriːsi",
+    "ukphone": "ˈɡriːsi"
+  },
+  {
+    "name": "sticky",
+    "trans": [
+      "adj. 黏腻的"
+    ],
+    "usphone": "ˈstɪki",
+    "ukphone": "ˈstɪki"
+  },
+  {
+    "name": "absorb",
+    "trans": [
+      "v. 吸收（皮肤吸收护肤品）"
+    ],
+    "usphone": "əbˈzɔːrb",
+    "ukphone": "əbˈzɔːb"
+  },
+  {
+    "name": "sink in",
+    "trans": [
+      "（护肤品）慢慢吸收进去"
+    ],
+    "usphone": "ˈsɪŋk ˈɪn",
+    "ukphone": "ˈsɪŋk ˈɪn"
+  },
+  {
+    "name": "layer",
+    "trans": [
+      "v. 叠涂；n. 一层"
+    ],
+    "usphone": "ˈleɪər",
+    "ukphone": "ˈleɪə"
+  },
+  {
+    "name": "pilling",
+    "trans": [
+      "n. 搓泥"
+    ],
+    "usphone": "ˈpɪlɪŋ",
+    "ukphone": "ˈpɪlɪŋ"
+  },
+  {
+    "name": "pea-sized amount",
+    "trans": [
+      "豌豆大小的量"
+    ],
+    "usphone": "ˈpiːsaɪzd əˈmaʊnt",
+    "ukphone": "ˈpiːsaɪzd əˈmaʊnt"
+  },
+  {
+    "name": "hydrating",
+    "trans": [
+      "adj. 补水的"
+    ],
+    "usphone": "ˈhaɪdreɪtɪŋ",
+    "ukphone": "haɪˈdreɪtɪŋ"
+  },
+  {
+    "name": "nourishing",
+    "trans": [
+      "adj. 滋养的"
+    ],
+    "usphone": "ˈnɜːrɪʃɪŋ",
+    "ukphone": "ˈnʌrɪʃɪŋ"
+  },
+  {
+    "name": "soothing",
+    "trans": [
+      "adj. 舒缓的"
+    ],
+    "usphone": "ˈsuːðɪŋ",
+    "ukphone": "ˈsuːðɪŋ"
+  },
+  {
+    "name": "plump",
+    "trans": [
+      "adj. 饱满的，水润的"
+    ],
+    "usphone": "plʌmp",
+    "ukphone": "plʌmp"
+  },
+  {
+    "name": "active ingredient",
+    "trans": [
+      "活性成分，有效成分"
+    ],
+    "usphone": "ˈæktɪv ɪnˈɡriːdiənt",
+    "ukphone": "ˈæktɪv ɪnˈɡriːdiənt"
+  },
+  {
+    "name": "hyaluronic acid",
+    "trans": [
+      "透明质酸，玻尿酸（保湿成分）"
+    ],
+    "usphone": "ˌhaɪəlʊˈrɑːnɪk ˈæsɪd",
+    "ukphone": "ˌhaɪəljʊˈrɒnɪk ˈæsɪd"
+  },
+  {
+    "name": "niacinamide",
+    "trans": [
+      "n. 烟酰胺（维生素 B3 的一种）"
+    ],
+    "usphone": "ˌnaɪəˈsɪnəmaɪd",
+    "ukphone": "ˌnaɪəˈsɪnəmaɪd"
+  },
+  {
+    "name": "retinol",
+    "trans": [
+      "n. 视黄醇，A 醇"
+    ],
+    "usphone": "ˈretɪnɔːl",
+    "ukphone": "ˈretɪnɒl"
+  },
+  {
+    "name": "salicylic acid",
+    "trans": [
+      "水杨酸"
+    ],
+    "usphone": "ˌsælɪˈsɪlɪk ˈæsɪd",
+    "ukphone": "ˌsælɪˈsɪlɪk ˈæsɪd"
+  },
+  {
+    "name": "glycolic acid",
+    "trans": [
+      "甘醇酸，果酸的一种"
+    ],
+    "usphone": "ɡlaɪˈkɑːlɪk ˈæsɪd",
+    "ukphone": "ɡlaɪˈkɒlɪk ˈæsɪd"
+  },
+  {
+    "name": "lactic acid",
+    "trans": [
+      "乳酸（去角质成分）"
+    ],
+    "usphone": "ˈlæktɪk ˈæsɪd",
+    "ukphone": "ˈlæktɪk ˈæsɪd"
+  },
+  {
+    "name": "vitamin C",
+    "trans": [
+      "维生素 C"
+    ],
+    "usphone": "ˈvaɪtəmɪn ˈsiː",
+    "ukphone": "ˈvɪtəmɪn ˈsiː"
+  },
+  {
+    "name": "ceramide",
+    "trans": [
+      "n. 神经酰胺（皮肤屏障里本来就有）"
+    ],
+    "usphone": "ˈserəmaɪd",
+    "ukphone": "ˈserəˌmaɪd"
+  },
+  {
+    "name": "peptide",
+    "trans": [
+      "n. 肽，胜肽"
+    ],
+    "usphone": "ˈpeptaɪd",
+    "ukphone": "ˈpeptaɪd"
+  },
+  {
+    "name": "collagen",
+    "trans": [
+      "n. 胶原蛋白"
+    ],
+    "usphone": "ˈkɑːlədʒən",
+    "ukphone": "ˈkɒlədʒən"
+  },
+  {
+    "name": "glycerin",
+    "trans": [
+      "n. 甘油（保湿成分）"
+    ],
+    "usphone": "ˈɡlɪsərɪn",
+    "ukphone": "ˈɡlɪsərɪn"
+  },
+  {
+    "name": "squalane",
+    "trans": [
+      "n. 角鲨烷（清爽的护肤油）"
+    ],
+    "usphone": "ˈskweɪleɪn",
+    "ukphone": "ˈskweɪleɪn"
+  },
+  {
+    "name": "shea butter",
+    "trans": [
+      "乳木果油"
+    ],
+    "usphone": "ˈʃeɪ ˈbʌtər",
+    "ukphone": "ˈʃeɪ ˈbʌtə"
+  },
+  {
+    "name": "aloe vera",
+    "trans": [
+      "芦荟"
+    ],
+    "usphone": "ˈæloʊ ˈvɪrə",
+    "ukphone": "ˈæləʊ ˈvɪərə"
+  },
+  {
+    "name": "tea tree oil",
+    "trans": [
+      "茶树精油"
+    ],
+    "usphone": "ˈtiː ˈtriː ˈɔɪl",
+    "ukphone": "ˈtiː ˈtriː ˈɔɪl"
+  },
+  {
+    "name": "centella asiatica",
+    "trans": [
+      "积雪草"
+    ],
+    "usphone": "senˈtelə ˌeɪʒiˈætɪkə",
+    "ukphone": "senˈtelə ˌeɪʒiˈætɪkə"
+  },
+  {
+    "name": "antioxidant",
+    "trans": [
+      "n. 抗氧化成分"
+    ],
+    "usphone": "ˌæntiˈɑːksɪdənt",
+    "ukphone": "ˌæntiˈɒksɪdənt"
+  },
+  {
+    "name": "humectant",
+    "trans": [
+      "n. 保湿剂（吸住水分的成分）"
+    ],
+    "usphone": "hjuːˈmektənt",
+    "ukphone": "hjuːˈmektənt"
+  },
+  {
+    "name": "emollient",
+    "trans": [
+      "n. 润肤剂（让皮肤柔滑的成分）"
+    ],
+    "usphone": "ɪˈmɑːliənt",
+    "ukphone": "ɪˈmɒliənt"
+  },
+  {
+    "name": "occlusive",
+    "trans": [
+      "n. 封闭剂（锁住水分的成分）"
+    ],
+    "usphone": "əˈkluːsɪv",
+    "ukphone": "əˈkluːsɪv"
+  },
+  {
+    "name": "surfactant",
+    "trans": [
+      "n. 表面活性剂（起清洁作用）"
+    ],
+    "usphone": "sɜːrˈfæktənt",
+    "ukphone": "sɜːˈfæktənt"
+  },
+  {
+    "name": "silicone",
+    "trans": [
+      "n. 硅，硅油（让产品顺滑）"
+    ],
+    "usphone": "ˈsɪlɪkoʊn",
+    "ukphone": "ˈsɪlɪkəʊn"
+  },
+  {
+    "name": "paraben",
+    "trans": [
+      "n. 对羟基苯甲酸酯（一类防腐剂）"
+    ],
+    "usphone": "ˈpærəben",
+    "ukphone": "ˈpærəben"
+  },
+  {
+    "name": "preservative",
+    "trans": [
+      "n. 防腐剂（化妆品里的）"
+    ],
+    "usphone": "prɪˈzɜːrvətɪv",
+    "ukphone": "prɪˈzɜːvətɪv"
+  },
+  {
+    "name": "essential oil",
+    "trans": [
+      "精油"
+    ],
+    "usphone": "ɪˈsenʃl ˈɔɪl",
+    "ukphone": "ɪˈsenʃl ˈɔɪl"
+  },
+  {
+    "name": "ingredient list",
+    "trans": [
+      "成分表"
+    ],
+    "usphone": "ɪnˈɡriːdiənt ˈlɪst",
+    "ukphone": "ɪnˈɡriːdiənt ˈlɪst"
+  },
+  {
+    "name": "in descending order",
+    "trans": [
+      "按从多到少的顺序"
+    ],
+    "usphone": "ɪn dɪˈsendɪŋ ˈɔːrdər",
+    "ukphone": "ɪn dɪˈsendɪŋ ˈɔːdə"
+  },
+  {
+    "name": "concentration",
+    "trans": [
+      "n. 浓度（有效成分）"
+    ],
+    "usphone": "ˌkɑːnsnˈtreɪʃn",
+    "ukphone": "ˌkɒnsənˈtreɪʃən"
+  },
+  {
+    "name": "formula",
+    "trans": [
+      "n. 配方"
+    ],
+    "usphone": "ˈfɔːrmjələ",
+    "ukphone": "ˈfɔːmjələ"
+  },
+  {
+    "name": "patch test",
+    "trans": [
+      "（先在小块皮肤上）试用，过敏测试"
+    ],
+    "usphone": "ˈpætʃ ˈtest",
+    "ukphone": "ˈpætʃ ˈtest"
+  },
+  {
+    "name": "irritation",
+    "trans": [
+      "n. 刺激，不适"
+    ],
+    "usphone": "ˌɪrɪˈteɪʃn",
+    "ukphone": "ˌɪrɪˈteɪʃn"
+  },
+  {
+    "name": "allergic reaction",
+    "trans": [
+      "过敏反应"
+    ],
+    "usphone": "əˈlɜːrdʒɪk riˈækʃn",
+    "ukphone": "əˈlɜːdʒɪk riˈækʃn"
+  },
+  {
+    "name": "hypoallergenic",
+    "trans": [
+      "adj. 低致敏的"
+    ],
+    "usphone": "ˌhaɪpoʊˌælərˈdʒenɪk",
+    "ukphone": "ˌhaɪpəʊˌæləˈdʒenɪk"
+  },
+  {
+    "name": "fragrance-free",
+    "trans": [
+      "adj. 不添加香料的"
+    ],
+    "usphone": "ˈfreɪɡrənsˌfriː",
+    "ukphone": "ˈfreɪɡrənsˌfriː"
+  },
+  {
+    "name": "unscented",
+    "trans": [
+      "adj. 无香味的，闻不出味的"
+    ],
+    "usphone": "ʌnˈsentɪd",
+    "ukphone": "ʌnˈsentɪd"
+  },
+  {
+    "name": "non-comedogenic",
+    "trans": [
+      "adj. 不易堵塞毛孔的"
+    ],
+    "usphone": "ˌnɑːnˌkɑːmɪdoʊˈdʒenɪk",
+    "ukphone": "ˌnɒnˌkɒmɪdəʊˈdʒenɪk"
+  },
+  {
+    "name": "dermatologist-tested",
+    "trans": [
+      "adj. 经皮肤科医生测试的"
+    ],
+    "usphone": "ˌdɜːrməˈtɑːlədʒɪstˌtestɪd",
+    "ukphone": "ˌdɜːməˈtɒlədʒɪstˌtestɪd"
+  },
+  {
+    "name": "cruelty-free",
+    "trans": [
+      "adj. 不做动物实验的"
+    ],
+    "usphone": "ˌkruːəltiˈfriː",
+    "ukphone": "ˌkruːəltiˈfriː"
+  },
+  {
+    "name": "vegan",
+    "trans": [
+      "adj. 不含动物成分的"
+    ],
+    "usphone": "ˈviːɡən",
+    "ukphone": "ˈviːɡən"
+  },
+  {
+    "name": "for external use only",
+    "trans": [
+      "仅供外用"
+    ],
+    "usphone": "fər ɪkˈstɜːrnl ˈjuːs ˈoʊnli",
+    "ukphone": "fə ɪkˈstɜːnl ˈjuːs ˈəʊnli"
+  },
+  {
+    "name": "avoid contact with eyes",
+    "trans": [
+      "避免接触眼睛"
+    ],
+    "usphone": "əˈvɔɪd ˈkɑːntækt wɪð ˈaɪz",
+    "ukphone": "əˈvɔɪd ˈkɒntækt wɪð ˈaɪz"
+  },
+  {
+    "name": "discontinue use",
+    "trans": [
+      "停止使用"
+    ],
+    "usphone": "ˌdɪskənˈtɪnjuː ˈjuːs",
+    "ukphone": "ˌdɪskənˈtɪnjuː ˈjuːs"
+  },
+  {
+    "name": "apply liberally",
+    "trans": [
+      "大量涂抹，涂足量"
+    ],
+    "usphone": "əˈplaɪ ˈlɪbərəli",
+    "ukphone": "əˈplaɪ ˈlɪbərəli"
+  },
+  {
+    "name": "apply sparingly",
+    "trans": [
+      "少量涂抹"
+    ],
+    "usphone": "əˈplaɪ ˈsperɪŋli",
+    "ukphone": "əˈplaɪ ˈspeərɪŋli"
+  },
+  {
+    "name": "leave-on",
+    "trans": [
+      "adj. 免洗的，留在皮肤上的"
+    ],
+    "usphone": "ˈliːvɑːn",
+    "ukphone": "ˈliːvɒn"
+  },
+  {
+    "name": "rinse-off",
+    "trans": [
+      "adj. 需冲洗的"
+    ],
+    "usphone": "ˈrɪnsɔːf",
+    "ukphone": "ˈrɪnsɒf"
+  },
+  {
+    "name": "period after opening",
+    "trans": [
+      "开封后使用期限"
+    ],
+    "usphone": "ˈpɪriəd ˈæftər ˈoʊpənɪŋ",
+    "ukphone": "ˈpɪəriəd ˈɑːftə ˈəʊpənɪŋ"
+  },
+  {
+    "name": "shelf life",
+    "trans": [
+      "保质期"
+    ],
+    "usphone": "ˈʃelf ˈlaɪf",
+    "ukphone": "ˈʃelf ˈlaɪf"
+  },
+  {
+    "name": "batch code",
+    "trans": [
+      "批号"
+    ],
+    "usphone": "ˈbætʃ ˈkoʊd",
+    "ukphone": "ˈbætʃ ˈkəʊd"
+  },
+  {
+    "name": "net contents",
+    "trans": [
+      "净含量"
+    ],
+    "usphone": "ˈnet ˈkɑːntents",
+    "ukphone": "ˈnet ˈkɒntents"
+  },
+  {
+    "name": "fluid ounce",
+    "trans": [
+      "液体盎司（约 30 毫升）"
+    ],
+    "usphone": "ˈfluːɪd ˈaʊns",
+    "ukphone": "ˈfluːɪd ˈaʊns"
+  },
+  {
+    "name": "travel size",
+    "trans": [
+      "旅行装，小样装"
+    ],
+    "usphone": "ˈtrævl ˈsaɪz",
+    "ukphone": "ˈtrævl ˈsaɪz"
+  },
+  {
+    "name": "pump bottle",
+    "trans": [
+      "按压瓶"
+    ],
+    "usphone": "ˈpʌmp ˈbɑːtl",
+    "ukphone": "ˈpʌmp ˈbɒtl"
+  },
+  {
+    "name": "dropper",
+    "trans": [
+      "n. 滴管"
+    ],
+    "usphone": "ˈdrɑːpər",
+    "ukphone": "ˈdrɒpə"
+  },
+  {
+    "name": "SPF",
+    "trans": [
+      "abbr. 防晒系数（主要针对晒伤）"
+    ],
+    "usphone": "ˌespiːˈef",
+    "ukphone": "ˌespiːˈef"
+  },
+  {
+    "name": "UVA",
+    "trans": [
+      "abbr. 长波紫外线（和晒老有关）"
+    ],
+    "usphone": "ˌjuːviːˈeɪ",
+    "ukphone": "ˌjuːviːˈeɪ"
+  },
+  {
+    "name": "UVB",
+    "trans": [
+      "abbr. 中波紫外线（主要造成晒伤）"
+    ],
+    "usphone": "ˌjuːviːˈbiː",
+    "ukphone": "ˌjuːviːˈbiː"
+  },
+  {
+    "name": "broad-spectrum",
+    "trans": [
+      "adj. 广谱的（两种紫外线都防）"
+    ],
+    "usphone": "ˌbrɔːdˈspektrəm",
+    "ukphone": "ˌbrɔːdˈspektrəm"
+  },
+  {
+    "name": "mineral sunscreen",
+    "trans": [
+      "物理防晒"
+    ],
+    "usphone": "ˈmɪnərəl ˈsʌnskriːn",
+    "ukphone": "ˈmɪnərəl ˈsʌnskriːn"
+  },
+  {
+    "name": "chemical sunscreen",
+    "trans": [
+      "化学防晒"
+    ],
+    "usphone": "ˈkemɪkl ˈsʌnskriːn",
+    "ukphone": "ˈkemɪkl ˈsʌnskriːn"
+  },
+  {
+    "name": "zinc oxide",
+    "trans": [
+      "氧化锌"
+    ],
+    "usphone": "ˈzɪŋk ˈɑːksaɪd",
+    "ukphone": "ˈzɪŋk ˈɒksaɪd"
+  },
+  {
+    "name": "white cast",
+    "trans": [
+      "泛白，假白"
+    ],
+    "usphone": "ˈwaɪt ˈkæst",
+    "ukphone": "ˈwaɪt ˈkɑːst"
+  },
+  {
+    "name": "water-resistant",
+    "trans": [
+      "adj. 抗水的（有时间限制）"
+    ],
+    "usphone": "ˈwɔːtərrɪˌzɪstənt",
+    "ukphone": "ˈwɔːtərɪˌzɪstənt"
+  },
+  {
+    "name": "reapply",
+    "trans": [
+      "v. 补涂"
+    ],
+    "usphone": "ˌriːəˈplaɪ",
+    "ukphone": "ˌriːəˈplaɪ"
+  },
+  {
+    "name": "sunburn",
+    "trans": [
+      "n. 晒伤"
+    ],
+    "usphone": "ˈsʌnbɜːrn",
+    "ukphone": "ˈsʌnbɜːn"
+  },
+  {
+    "name": "peel off",
+    "trans": [
+      "脱皮；揭下"
+    ],
+    "usphone": "ˈpiːl ˈɔːf",
+    "ukphone": "ˈpiːl ˈɒf"
+  },
+  {
+    "name": "tan",
+    "trans": [
+      "n. 晒黑的肤色；v. 晒黑"
+    ],
+    "usphone": "tæn",
+    "ukphone": "tæn"
+  },
+  {
+    "name": "self-tanner",
+    "trans": [
+      "n. 仿晒霜，美黑霜"
+    ],
+    "usphone": "ˌselfˈtænər",
+    "ukphone": "ˌselfˈtænə"
+  },
+  {
+    "name": "after-sun",
+    "trans": [
+      "n. 晒后修护产品"
+    ],
+    "usphone": "ˈæftərsʌn",
+    "ukphone": "ˈɑːftəsʌn"
+  },
+  {
+    "name": "primer",
+    "trans": [
+      "n. 妆前乳，打底"
+    ],
+    "usphone": "ˈpraɪmər",
+    "ukphone": "ˈpraɪmə"
+  },
+  {
+    "name": "foundation",
+    "trans": [
+      "n. 粉底"
+    ],
+    "usphone": "faʊnˈdeɪʃn",
+    "ukphone": "faʊnˈdeɪʃn"
+  },
+  {
+    "name": "tinted moisturiser",
+    "trans": [
+      "有色面霜（带一点遮盖）"
+    ],
+    "usphone": "ˈtɪntɪd ˈmɔɪstʃəraɪzər",
+    "ukphone": "ˈtɪntɪd ˈmɔɪstʃəraɪzə"
+  },
+  {
+    "name": "cushion compact",
+    "trans": [
+      "气垫粉底"
+    ],
+    "usphone": "ˈkʊʃn ˈkɑːmpækt",
+    "ukphone": "ˈkʊʃn ˈkɒmpækt"
+  },
+  {
+    "name": "colour corrector",
+    "trans": [
+      "修色膏（盖泛红、黑眼圈）"
+    ],
+    "usphone": "ˈkʌlər kəˈrektər",
+    "ukphone": "ˈkʌlə kəˈrektə"
+  },
+  {
+    "name": "concealer",
+    "trans": [
+      "n. 遮瑕膏"
+    ],
+    "usphone": "kənˈsiːlər",
+    "ukphone": "kənˈsiːlə"
+  },
+  {
+    "name": "setting powder",
+    "trans": [
+      "定妆粉，散粉"
+    ],
+    "usphone": "ˈsetɪŋ ˈpaʊdər",
+    "ukphone": "ˈsetɪŋ ˈpaʊdə"
+  },
+  {
+    "name": "loose powder",
+    "trans": [
+      "散粉（粉末状）"
+    ],
+    "usphone": "ˈluːs ˈpaʊdər",
+    "ukphone": "ˈluːs ˈpaʊdə"
+  },
+  {
+    "name": "pressed powder",
+    "trans": [
+      "粉饼"
+    ],
+    "usphone": "ˈprest ˈpaʊdər",
+    "ukphone": "ˈprest ˈpaʊdə"
+  },
+  {
+    "name": "setting spray",
+    "trans": [
+      "定妆喷雾"
+    ],
+    "usphone": "ˈsetɪŋ ˈspreɪ",
+    "ukphone": "ˈsetɪŋ ˈspreɪ"
+  },
+  {
+    "name": "blusher",
+    "trans": [
+      "n. 腮红"
+    ],
+    "usphone": "ˈblʌʃər",
+    "ukphone": "ˈblʌʃə"
+  },
+  {
+    "name": "bronzer",
+    "trans": [
+      "n. 古铜粉（给肤色添暖意）"
+    ],
+    "usphone": "ˈbrɑːnzər",
+    "ukphone": "ˈbrɒnzə"
+  },
+  {
+    "name": "contour",
+    "trans": [
+      "v. 修容；n. 修容产品"
+    ],
+    "usphone": "ˈkɑːntʊr",
+    "ukphone": "ˈkɒntʊə"
+  },
+  {
+    "name": "highlighter",
+    "trans": [
+      "n. 高光"
+    ],
+    "usphone": "ˈhaɪlaɪtər",
+    "ukphone": "ˈhaɪlaɪtə"
+  },
+  {
+    "name": "coverage",
+    "trans": [
+      "n. 遮盖力"
+    ],
+    "usphone": "ˈkʌvərɪdʒ",
+    "ukphone": "ˈkʌvərɪdʒ"
+  },
+  {
+    "name": "sheer",
+    "trans": [
+      "adj. 轻透的，薄透的"
+    ],
+    "usphone": "ʃɪr",
+    "ukphone": "ʃɪə"
+  },
+  {
+    "name": "buildable",
+    "trans": [
+      "adj. 可叠加的（越涂越明显）"
+    ],
+    "usphone": "ˈbɪldəbl",
+    "ukphone": "ˈbɪldəbl"
+  },
+  {
+    "name": "matte",
+    "trans": [
+      "adj. 哑光的"
+    ],
+    "usphone": "mæt",
+    "ukphone": "mæt"
+  },
+  {
+    "name": "dewy",
+    "trans": [
+      "adj. 水光的，水润有光泽的"
+    ],
+    "usphone": "ˈduːi",
+    "ukphone": "ˈdjuːi"
+  },
+  {
+    "name": "blend",
+    "trans": [
+      "v. 晕开，推匀"
+    ],
+    "usphone": "blend",
+    "ukphone": "blend"
+  },
+  {
+    "name": "cakey",
+    "trans": [
+      "adj. 卡粉的，粉感厚重的"
+    ],
+    "usphone": "ˈkeɪki",
+    "ukphone": "ˈkeɪki"
+  },
+  {
+    "name": "oxidise",
+    "trans": [
+      "v. （粉底）氧化变暗"
+    ],
+    "usphone": "ˈɑːksɪdaɪz",
+    "ukphone": "ˈɒksɪdaɪz"
+  },
+  {
+    "name": "crease",
+    "trans": [
+      "v. （遮瑕、眼影）卡纹"
+    ],
+    "usphone": "kriːs",
+    "ukphone": "kriːs"
+  },
+  {
+    "name": "smudge",
+    "trans": [
+      "v. 晕染，蹭花"
+    ],
+    "usphone": "smʌdʒ",
+    "ukphone": "smʌdʒ"
+  },
+  {
+    "name": "touch up",
+    "trans": [
+      "补妆"
+    ],
+    "usphone": "ˈtʌtʃ ˈʌp",
+    "ukphone": "ˈtʌtʃ ˈʌp"
+  },
+  {
+    "name": "baking",
+    "trans": [
+      "n. 烘焙定妆（厚铺散粉再扫掉）"
+    ],
+    "usphone": "ˈbeɪkɪŋ",
+    "ukphone": "ˈbeɪkɪŋ"
+  },
+  {
+    "name": "eyeshadow",
+    "trans": [
+      "n. 眼影"
+    ],
+    "usphone": "ˈaɪʃædoʊ",
+    "ukphone": "ˈaɪʃædəʊ"
+  },
+  {
+    "name": "eyeshadow palette",
+    "trans": [
+      "眼影盘"
+    ],
+    "usphone": "ˈaɪʃædoʊ ˈpælət",
+    "ukphone": "ˈaɪʃædəʊ ˈpælət"
+  },
+  {
+    "name": "eyeliner",
+    "trans": [
+      "n. 眼线笔，眼线液"
+    ],
+    "usphone": "ˈaɪlaɪnər",
+    "ukphone": "ˈaɪlaɪnə"
+  },
+  {
+    "name": "winged eyeliner",
+    "trans": [
+      "上扬眼线"
+    ],
+    "usphone": "ˈwɪŋd ˈaɪlaɪnər",
+    "ukphone": "ˈwɪŋd ˈaɪlaɪnə"
+  },
+  {
+    "name": "mascara",
+    "trans": [
+      "n. 睫毛膏"
+    ],
+    "usphone": "mæˈskærə",
+    "ukphone": "mæˈskɑːrə"
+  },
+  {
+    "name": "false lashes",
+    "trans": [
+      "假睫毛"
+    ],
+    "usphone": "ˈfɔːls ˈlæʃɪz",
+    "ukphone": "ˈfɔːls ˈlæʃɪz"
+  },
+  {
+    "name": "lash glue",
+    "trans": [
+      "睫毛胶"
+    ],
+    "usphone": "ˈlæʃ ˈɡluː",
+    "ukphone": "ˈlæʃ ˈɡluː"
+  },
+  {
+    "name": "lash extensions",
+    "trans": [
+      "嫁接睫毛"
+    ],
+    "usphone": "ˈlæʃ ɪkˈstenʃnz",
+    "ukphone": "ˈlæʃ ɪkˈstenʃnz"
+  },
+  {
+    "name": "upper lash line",
+    "trans": [
+      "上睫毛根部"
+    ],
+    "usphone": "ˈʌpər ˈlæʃ ˈlaɪn",
+    "ukphone": "ˈʌpə ˈlæʃ ˈlaɪn"
+  },
+  {
+    "name": "waterline",
+    "trans": [
+      "n. 内眼线位置（睫毛内侧）"
+    ],
+    "usphone": "ˈwɔːtərlaɪn",
+    "ukphone": "ˈwɔːtəlaɪn"
+  },
+  {
+    "name": "eyelid crease",
+    "trans": [
+      "双眼皮褶皱"
+    ],
+    "usphone": "ˈaɪlɪd ˈkriːs",
+    "ukphone": "ˈaɪlɪd ˈkriːs"
+  },
+  {
+    "name": "double eyelid tape",
+    "trans": [
+      "双眼皮贴"
+    ],
+    "usphone": "ˈdʌbl ˈaɪlɪd ˈteɪp",
+    "ukphone": "ˈdʌbl ˈaɪlɪd ˈteɪp"
+  },
+  {
+    "name": "monolid",
+    "trans": [
+      "n. 单眼皮"
+    ],
+    "usphone": "ˈmɑːnoʊlɪd",
+    "ukphone": "ˈmɒnəʊlɪd"
+  },
+  {
+    "name": "smoky eye",
+    "trans": [
+      "烟熏妆"
+    ],
+    "usphone": "ˈsmoʊki ˈaɪ",
+    "ukphone": "ˈsməʊki ˈaɪ"
+  },
+  {
+    "name": "eyebrow pencil",
+    "trans": [
+      "眉笔"
+    ],
+    "usphone": "ˈaɪbraʊ ˈpensl",
+    "ukphone": "ˈaɪbraʊ ˈpensl"
+  },
+  {
+    "name": "brow gel",
+    "trans": [
+      "染眉膏，眉胶"
+    ],
+    "usphone": "ˈbraʊ ˈdʒel",
+    "ukphone": "ˈbraʊ ˈdʒel"
+  },
+  {
+    "name": "fill in",
+    "trans": [
+      "填补，描满（眉毛、唇部）"
+    ],
+    "usphone": "ˈfɪl ˈɪn",
+    "ukphone": "ˈfɪl ˈɪn"
+  },
+  {
+    "name": "shimmer",
+    "trans": [
+      "n. 珠光，微闪"
+    ],
+    "usphone": "ˈʃɪmər",
+    "ukphone": "ˈʃɪmə"
+  },
+  {
+    "name": "glitter",
+    "trans": [
+      "n. 亮片，闪粉"
+    ],
+    "usphone": "ˈɡlɪtər",
+    "ukphone": "ˈɡlɪtə"
+  },
+  {
+    "name": "pigmented",
+    "trans": [
+      "adj. 显色的"
+    ],
+    "usphone": "ˈpɪɡmentɪd",
+    "ukphone": "ˈpɪɡmentɪd"
+  },
+  {
+    "name": "fallout",
+    "trans": [
+      "n. （眼影）飞粉"
+    ],
+    "usphone": "ˈfɔːlaʊt",
+    "ukphone": "ˈfɔːlaʊt"
+  },
+  {
+    "name": "panda eyes",
+    "trans": [
+      "熊猫眼（眼妆晕到眼下）"
+    ],
+    "usphone": "ˈpændə ˈaɪz",
+    "ukphone": "ˈpændə ˈaɪz"
+  },
+  {
+    "name": "lip balm",
+    "trans": [
+      "润唇膏"
+    ],
+    "usphone": "ˈlɪp ˈbɑːm",
+    "ukphone": "ˈlɪp ˈbɑːm"
+  },
+  {
+    "name": "lipstick",
+    "trans": [
+      "n. 口红"
+    ],
+    "usphone": "ˈlɪpstɪk",
+    "ukphone": "ˈlɪpstɪk"
+  },
+  {
+    "name": "lip gloss",
+    "trans": [
+      "唇蜜，唇彩"
+    ],
+    "usphone": "ˈlɪp ˈɡlɑːs",
+    "ukphone": "ˈlɪp ˈɡlɒs"
+  },
+  {
+    "name": "lip tint",
+    "trans": [
+      "染唇液"
+    ],
+    "usphone": "ˈlɪp ˈtɪnt",
+    "ukphone": "ˈlɪp ˈtɪnt"
+  },
+  {
+    "name": "lip liner",
+    "trans": [
+      "唇线笔"
+    ],
+    "usphone": "ˈlɪp ˈlaɪnər",
+    "ukphone": "ˈlɪp ˈlaɪnə"
+  },
+  {
+    "name": "liquid lipstick",
+    "trans": [
+      "唇釉，液体口红"
+    ],
+    "usphone": "ˈlɪkwɪd ˈlɪpstɪk",
+    "ukphone": "ˈlɪkwɪd ˈlɪpstɪk"
+  },
+  {
+    "name": "chapped lips",
+    "trans": [
+      "嘴唇干裂"
+    ],
+    "usphone": "ˈtʃæpt ˈlɪps",
+    "ukphone": "ˈtʃæpt ˈlɪps"
+  },
+  {
+    "name": "Cupid's bow",
+    "trans": [
+      "唇峰（上唇中间的弓形）"
+    ],
+    "usphone": "ˈkjuːpɪdz ˈboʊ",
+    "ukphone": "ˈkjuːpɪdz ˈbəʊ"
+  },
+  {
+    "name": "overline",
+    "trans": [
+      "v. 画出唇线外（显得唇厚）"
+    ],
+    "usphone": "ˌoʊvərˈlaɪn",
+    "ukphone": "ˌəʊvəˈlaɪn"
+  },
+  {
+    "name": "nude",
+    "trans": [
+      "adj. 裸色的，接近肤色的"
+    ],
+    "usphone": "nuːd",
+    "ukphone": "njuːd"
+  },
+  {
+    "name": "coral",
+    "trans": [
+      "adj. 珊瑚色的"
+    ],
+    "usphone": "ˈkɔːrəl",
+    "ukphone": "ˈkɒrəl"
+  },
+  {
+    "name": "burgundy",
+    "trans": [
+      "adj. 酒红色的"
+    ],
+    "usphone": "ˈbɜːrɡəndi",
+    "ukphone": "ˈbɜːɡəndi"
+  },
+  {
+    "name": "mauve",
+    "trans": [
+      "adj. 灰紫粉色的"
+    ],
+    "usphone": "moʊv",
+    "ukphone": "məʊv"
+  },
+  {
+    "name": "transfer-proof",
+    "trans": [
+      "adj. 不沾杯的，不脱色的"
+    ],
+    "usphone": "ˈtrænsfɜːrpruːf",
+    "ukphone": "ˈtrænsfɜːpruːf"
+  },
+  {
+    "name": "long-wearing",
+    "trans": [
+      "adj. 持久的（不容易掉妆）"
+    ],
+    "usphone": "ˌlɔːŋˈwerɪŋ",
+    "ukphone": "ˌlɒŋˈweərɪŋ"
+  },
+  {
+    "name": "drying",
+    "trans": [
+      "adj. 拔干的，让人觉得干的"
+    ],
+    "usphone": "ˈdraɪɪŋ",
+    "ukphone": "ˈdraɪɪŋ"
+  },
+  {
+    "name": "swatch",
+    "trans": [
+      "n. 试色；v. 试色"
+    ],
+    "usphone": "swɑːtʃ",
+    "ukphone": "swɒtʃ"
+  },
+  {
+    "name": "shade",
+    "trans": [
+      "n. 色号"
+    ],
+    "usphone": "ʃeɪd",
+    "ukphone": "ʃeɪd"
+  },
+  {
+    "name": "make-up brush",
+    "trans": [
+      "化妆刷"
+    ],
+    "usphone": "ˈmeɪkʌp ˈbrʌʃ",
+    "ukphone": "ˈmeɪkʌp ˈbrʌʃ"
+  },
+  {
+    "name": "make-up sponge",
+    "trans": [
+      "美妆蛋，化妆海绵"
+    ],
+    "usphone": "ˈmeɪkʌp ˈspʌndʒ",
+    "ukphone": "ˈmeɪkʌp ˈspʌndʒ"
+  },
+  {
+    "name": "powder puff",
+    "trans": [
+      "粉扑"
+    ],
+    "usphone": "ˈpaʊdər ˈpʌf",
+    "ukphone": "ˈpaʊdə ˈpʌf"
+  },
+  {
+    "name": "bristle",
+    "trans": [
+      "n. 刷毛"
+    ],
+    "usphone": "ˈbrɪsl",
+    "ukphone": "ˈbrɪsl"
+  },
+  {
+    "name": "spoolie",
+    "trans": [
+      "n. 螺旋刷，眉梳"
+    ],
+    "usphone": "ˈspuːli",
+    "ukphone": "ˈspuːli"
+  },
+  {
+    "name": "applicator",
+    "trans": [
+      "n. 涂抹头，上妆棒"
+    ],
+    "usphone": "ˈæplɪkeɪtər",
+    "ukphone": "ˈæplɪkeɪtə"
+  },
+  {
+    "name": "eyelash curler",
+    "trans": [
+      "睫毛夹"
+    ],
+    "usphone": "ˈaɪlæʃ ˈkɜːrlər",
+    "ukphone": "ˈaɪlæʃ ˈkɜːlə"
+  },
+  {
+    "name": "headband",
+    "trans": [
+      "n. 发带，洗脸束发带"
+    ],
+    "usphone": "ˈhedˌbænd",
+    "ukphone": "ˈhedbænd"
+  },
+  {
+    "name": "jade roller",
+    "trans": [
+      "玉石滚轮"
+    ],
+    "usphone": "ˈdʒeɪd ˈroʊlər",
+    "ukphone": "ˈdʒeɪd ˈrəʊlə"
+  },
+  {
+    "name": "gua sha",
+    "trans": [
+      "刮痧，刮痧板"
+    ],
+    "usphone": "ˈɡwɑː ˈʃɑː",
+    "ukphone": "ˈɡwɑː ˈʃɑː"
+  },
+  {
+    "name": "scalp",
+    "trans": [
+      "n. 头皮"
+    ],
+    "usphone": "skælp",
+    "ukphone": "skælp"
+  },
+  {
+    "name": "dandruff",
+    "trans": [
+      "n. 头皮屑"
+    ],
+    "usphone": "ˈdændrəf",
+    "ukphone": "ˈdændrʌf"
+  },
+  {
+    "name": "split ends",
+    "trans": [
+      "头发分叉"
+    ],
+    "usphone": "ˈsplɪt ˈendz",
+    "ukphone": "ˈsplɪt ˈendz"
+  },
+  {
+    "name": "frizzy",
+    "trans": [
+      "adj. 毛躁的"
+    ],
+    "usphone": "ˈfrɪzi",
+    "ukphone": "ˈfrɪzi"
+  },
+  {
+    "name": "hair loss",
+    "trans": [
+      "脱发"
+    ],
+    "usphone": "ˈher ˈlɔːs",
+    "ukphone": "ˈheə ˈlɒs"
+  },
+  {
+    "name": "hairline",
+    "trans": [
+      "n. 发际线"
+    ],
+    "usphone": "ˈherlaɪn",
+    "ukphone": "ˈheəlaɪn"
+  },
+  {
+    "name": "sulphate-free",
+    "trans": [
+      "adj. 不含硫酸盐的"
+    ],
+    "usphone": "ˈsʌlfeɪtˌfriː",
+    "ukphone": "ˈsʌlfeɪtˌfriː"
+  },
+  {
+    "name": "dry shampoo",
+    "trans": [
+      "干洗喷雾"
+    ],
+    "usphone": "ˈdraɪ ʃæmˈpuː",
+    "ukphone": "ˈdraɪ ʃæmˈpuː"
+  },
+  {
+    "name": "hair mask",
+    "trans": [
+      "发膜"
+    ],
+    "usphone": "ˈher ˈmæsk",
+    "ukphone": "ˈheə ˈmɑːsk"
+  },
+  {
+    "name": "leave-in conditioner",
+    "trans": [
+      "免洗护发素"
+    ],
+    "usphone": "ˈliːvɪn kənˈdɪʃənər",
+    "ukphone": "ˈliːvɪn kənˈdɪʃənə"
+  },
+  {
+    "name": "detangle",
+    "trans": [
+      "v. 梳开（打结的头发）"
+    ],
+    "usphone": "ˌdiːˈtæŋɡl",
+    "ukphone": "ˌdiːˈtæŋɡl"
+  },
+  {
+    "name": "heat protectant",
+    "trans": [
+      "隔热护发喷雾"
+    ],
+    "usphone": "ˈhiːt prəˈtektənt",
+    "ukphone": "ˈhiːt prəˈtektənt"
+  },
+  {
+    "name": "straightener",
+    "trans": [
+      "n. 直发夹，直板夹"
+    ],
+    "usphone": "ˈstreɪtnər",
+    "ukphone": "ˈstreɪtnə"
+  },
+  {
+    "name": "curling iron",
+    "trans": [
+      "卷发棒"
+    ],
+    "usphone": "ˈkɜːrlɪŋ ˈaɪərn",
+    "ukphone": "ˈkɜːlɪŋ ˈaɪən"
+  },
+  {
+    "name": "blow-dry",
+    "trans": [
+      "v. 吹干，吹造型"
+    ],
+    "usphone": "ˈbloʊdraɪ",
+    "ukphone": "ˈbləʊdraɪ"
+  },
+  {
+    "name": "fringe",
+    "trans": [
+      "n. 刘海"
+    ],
+    "usphone": "frɪndʒ",
+    "ukphone": "frɪndʒ"
+  },
+  {
+    "name": "parting",
+    "trans": [
+      "n. 头发分缝"
+    ],
+    "usphone": "ˈpɑːrtɪŋ",
+    "ukphone": "ˈpɑːtɪŋ"
+  },
+  {
+    "name": "layers",
+    "trans": [
+      "n. （剪发）层次"
+    ],
+    "usphone": "ˈleɪərz",
+    "ukphone": "ˈleɪəz"
+  },
+  {
+    "name": "perm",
+    "trans": [
+      "n. 烫发"
+    ],
+    "usphone": "pɜːrm",
+    "ukphone": "pɜːm"
+  },
+  {
+    "name": "bleach",
+    "trans": [
+      "v. 漂发"
+    ],
+    "usphone": "bliːtʃ",
+    "ukphone": "bliːtʃ"
+  },
+  {
+    "name": "hair dye",
+    "trans": [
+      "染发剂"
+    ],
+    "usphone": "ˈher ˈdaɪ",
+    "ukphone": "ˈheə ˈdaɪ"
+  },
+  {
+    "name": "highlights",
+    "trans": [
+      "n. 挑染（局部染浅）"
+    ],
+    "usphone": "ˈhaɪlaɪts",
+    "ukphone": "ˈhaɪlaɪts"
+  },
+  {
+    "name": "bun",
+    "trans": [
+      "n. 丸子头，发髻"
+    ],
+    "usphone": "bʌn",
+    "ukphone": "bʌn"
+  },
+  {
+    "name": "hair tie",
+    "trans": [
+      "发圈，皮筋"
+    ],
+    "usphone": "ˈher ˈtaɪ",
+    "ukphone": "ˈheə ˈtaɪ"
+  },
+  {
+    "name": "claw clip",
+    "trans": [
+      "抓夹，鲨鱼夹"
+    ],
+    "usphone": "ˈklɔː ˈklɪp",
+    "ukphone": "ˈklɔː ˈklɪp"
+  },
+  {
+    "name": "manicure",
+    "trans": [
+      "n. 手部美甲"
+    ],
+    "usphone": "ˈmænɪkjʊr",
+    "ukphone": "ˈmænɪkjʊə"
+  },
+  {
+    "name": "pedicure",
+    "trans": [
+      "n. 足部护理，脚部美甲"
+    ],
+    "usphone": "ˈpedɪkjʊr",
+    "ukphone": "ˈpedɪkjʊə"
+  },
+  {
+    "name": "nail polish",
+    "trans": [
+      "指甲油"
+    ],
+    "usphone": "ˈneɪl ˈpoʊlɪʃ",
+    "ukphone": "ˈneɪl ˈpəʊlɪʃ"
+  },
+  {
+    "name": "nail polish remover",
+    "trans": [
+      "洗甲水"
+    ],
+    "usphone": "ˈneɪl ˈpoʊlɪʃ rɪˈmuːvər",
+    "ukphone": "ˈneɪl ˈpəʊlɪʃ rɪˈmuːvə"
+  },
+  {
+    "name": "gel nails",
+    "trans": [
+      "光疗甲，甲油胶美甲"
+    ],
+    "usphone": "ˈdʒel ˈneɪlz",
+    "ukphone": "ˈdʒel ˈneɪlz"
+  },
+  {
+    "name": "press-on nails",
+    "trans": [
+      "穿戴甲"
+    ],
+    "usphone": "ˈpresɑːn ˈneɪlz",
+    "ukphone": "ˈpresɒn ˈneɪlz"
+  },
+  {
+    "name": "base coat",
+    "trans": [
+      "底油"
+    ],
+    "usphone": "ˈbeɪs ˈkoʊt",
+    "ukphone": "ˈbeɪs ˈkəʊt"
+  },
+  {
+    "name": "top coat",
+    "trans": [
+      "封层，亮油"
+    ],
+    "usphone": "ˈtɑːp ˈkoʊt",
+    "ukphone": "ˈtɒp ˈkəʊt"
+  },
+  {
+    "name": "cuticle",
+    "trans": [
+      "n. 指甲边缘的皮，甲小皮"
+    ],
+    "usphone": "ˈkjuːtɪkl",
+    "ukphone": "ˈkjuːtɪkl"
+  },
+  {
+    "name": "nail file",
+    "trans": [
+      "指甲锉"
+    ],
+    "usphone": "ˈneɪl ˈfaɪl",
+    "ukphone": "ˈneɪl ˈfaɪl"
+  },
+  {
+    "name": "hangnail",
+    "trans": [
+      "n. 倒刺"
+    ],
+    "usphone": "ˈhæŋneɪl",
+    "ukphone": "ˈhæŋneɪl"
+  },
+  {
+    "name": "chip",
+    "trans": [
+      "v. （指甲油）掉漆，剥落"
+    ],
+    "usphone": "tʃɪp",
+    "ukphone": "tʃɪp"
+  },
+  {
+    "name": "perfume",
+    "trans": [
+      "n. 香水（喷在身上的）"
+    ],
+    "usphone": "pərˈfjuːm",
+    "ukphone": "ˈpɜːfjuːm"
+  },
+  {
+    "name": "eau de toilette",
+    "trans": [
+      "淡香水"
+    ],
+    "usphone": "ˌoʊ də twɑːˈlet",
+    "ukphone": "ˌəʊ də twɑːˈlet"
+  },
+  {
+    "name": "eau de parfum",
+    "trans": [
+      "浓香水"
+    ],
+    "usphone": "ˌoʊ də pɑːrˈfʌm",
+    "ukphone": "ˌəʊ də pɑːˈfʌm"
+  },
+  {
+    "name": "scent",
+    "trans": [
+      "n. 香味（香水、蜡烛的）"
+    ],
+    "usphone": "sent",
+    "ukphone": "sent"
+  },
+  {
+    "name": "top note",
+    "trans": [
+      "前调（刚喷时的味道）"
+    ],
+    "usphone": "ˈtɑːp ˈnoʊt",
+    "ukphone": "ˈtɒp ˈnəʊt"
+  },
+  {
+    "name": "heart note",
+    "trans": [
+      "中调"
+    ],
+    "usphone": "ˈhɑːrt ˈnoʊt",
+    "ukphone": "ˈhɑːt ˈnəʊt"
+  },
+  {
+    "name": "base note",
+    "trans": [
+      "尾调，后调"
+    ],
+    "usphone": "ˈbeɪs ˈnoʊt",
+    "ukphone": "ˈbeɪs ˈnəʊt"
+  },
+  {
+    "name": "woody",
+    "trans": [
+      "adj. 木质调的"
+    ],
+    "usphone": "ˈwʊdi",
+    "ukphone": "ˈwʊdi"
+  },
+  {
+    "name": "musky",
+    "trans": [
+      "adj. 麝香味的"
+    ],
+    "usphone": "ˈmʌski",
+    "ukphone": "ˈmʌski"
+  },
+  {
+    "name": "citrus",
+    "trans": [
+      "adj. 柑橘调的"
+    ],
+    "usphone": "ˈsɪtrəs",
+    "ukphone": "ˈsɪtrəs"
+  },
+  {
+    "name": "sillage",
+    "trans": [
+      "n. 扩香（人走过留下的香气）"
+    ],
+    "usphone": "siːˈjɑːʒ",
+    "ukphone": "siːˈjɑːʒ"
+  },
+  {
+    "name": "deodorant",
+    "trans": [
+      "n. 止汗除味剂，腋下香体膏"
+    ],
+    "usphone": "diːˈoʊdərənt",
+    "ukphone": "diːˈəʊdərənt"
+  },
+  {
+    "name": "outfit",
+    "trans": [
+      "n. 一套穿搭"
+    ],
+    "usphone": "ˈaʊtfɪt",
+    "ukphone": "ˈaʊtfɪt"
+  },
+  {
+    "name": "wardrobe staple",
+    "trans": [
+      "衣橱必备单品"
+    ],
+    "usphone": "ˈwɔːrdroʊb ˈsteɪpl",
+    "ukphone": "ˈwɔːdrəʊb ˈsteɪpl"
+  },
+  {
+    "name": "capsule wardrobe",
+    "trans": [
+      "胶囊衣橱（少而百搭的一套衣服）"
+    ],
+    "usphone": "ˈkæpsl ˈwɔːrdroʊb",
+    "ukphone": "ˈkæpsjuːl ˈwɔːdrəʊb"
+  },
+  {
+    "name": "mix and match",
+    "trans": [
+      "混搭，随意搭配"
+    ],
+    "usphone": "ˈmɪks ən ˈmætʃ",
+    "ukphone": "ˈmɪks ən ˈmætʃ"
+  },
+  {
+    "name": "dress down",
+    "trans": [
+      "穿得随意些"
+    ],
+    "usphone": "ˈdres ˈdaʊn",
+    "ukphone": "ˈdres ˈdaʊn"
+  },
+  {
+    "name": "dress code",
+    "trans": [
+      "着装要求"
+    ],
+    "usphone": "ˈdres ˈkoʊd",
+    "ukphone": "ˈdres ˈkəʊd"
+  },
+  {
+    "name": "smart casual",
+    "trans": [
+      "半正式休闲风"
+    ],
+    "usphone": "ˈsmɑːrt ˈkæʒuəl",
+    "ukphone": "ˈsmɑːt ˈkæʒuəl"
+  },
+  {
+    "name": "streetwear",
+    "trans": [
+      "n. 街头风服装"
+    ],
+    "usphone": "ˈstriːtwer",
+    "ukphone": "ˈstriːtweə"
+  },
+  {
+    "name": "vintage",
+    "trans": [
+      "adj. 复古的，古着的"
+    ],
+    "usphone": "ˈvɪntɪdʒ",
+    "ukphone": "ˈvɪntɪdʒ"
+  },
+  {
+    "name": "go with",
+    "trans": [
+      "和……相配"
+    ],
+    "usphone": "ˈɡoʊ wɪð",
+    "ukphone": "ˈɡəʊ wɪð"
+  },
+  {
+    "name": "clash",
+    "trans": [
+      "v. （颜色）不搭，冲突"
+    ],
+    "usphone": "klæʃ",
+    "ukphone": "klæʃ"
+  },
+  {
+    "name": "statement piece",
+    "trans": [
+      "亮眼单品"
+    ],
+    "usphone": "ˈsteɪtmənt ˈpiːs",
+    "ukphone": "ˈsteɪtmənt ˈpiːs"
+  },
+  {
+    "name": "neutral colours",
+    "trans": [
+      "中性色（黑白灰、米色等）"
+    ],
+    "usphone": "ˈnuːtrəl ˈkʌlərz",
+    "ukphone": "ˈnjuːtrəl ˈkʌləz"
+  },
+  {
+    "name": "flattering",
+    "trans": [
+      "adj. 显好看的，衬人的"
+    ],
+    "usphone": "ˈflætərɪŋ",
+    "ukphone": "ˈflætərɪŋ"
+  },
+  {
+    "name": "crossbody bag",
+    "trans": [
+      "斜挎包"
+    ],
+    "usphone": "ˈkrɔːsbɑːdi ˈbæɡ",
+    "ukphone": "ˈkrɒsbɒdi ˈbæɡ"
+  },
+  {
+    "name": "shoulder bag",
+    "trans": [
+      "单肩包"
+    ],
+    "usphone": "ˈʃoʊldər ˈbæɡ",
+    "ukphone": "ˈʃəʊldə ˈbæɡ"
+  },
+  {
+    "name": "clutch",
+    "trans": [
+      "n. 手拿包"
+    ],
+    "usphone": "klʌtʃ",
+    "ukphone": "klʌtʃ"
+  },
+  {
+    "name": "strap",
+    "trans": [
+      "n. 包带，肩带"
+    ],
+    "usphone": "stræp",
+    "ukphone": "stræp"
+  },
+  {
+    "name": "clasp",
+    "trans": [
+      "n. 搭扣"
+    ],
+    "usphone": "klæsp",
+    "ukphone": "klɑːsp"
+  },
+  {
+    "name": "genuine leather",
+    "trans": [
+      "真皮"
+    ],
+    "usphone": "ˈdʒenjuɪn ˈleðər",
+    "ukphone": "ˈdʒenjuɪn ˈleðə"
+  },
+  {
+    "name": "faux leather",
+    "trans": [
+      "人造革，仿皮"
+    ],
+    "usphone": "ˈfoʊ ˈleðər",
+    "ukphone": "ˈfəʊ ˈleðə"
+  },
+  {
+    "name": "ankle boots",
+    "trans": [
+      "短靴，踝靴"
+    ],
+    "usphone": "ˈæŋkl ˈbuːts",
+    "ukphone": "ˈæŋkl ˈbuːts"
+  },
+  {
+    "name": "knee-high boots",
+    "trans": [
+      "及膝长靴"
+    ],
+    "usphone": "ˌniːˈhaɪ ˈbuːts",
+    "ukphone": "ˌniːˈhaɪ ˈbuːts"
+  },
+  {
+    "name": "mules",
+    "trans": [
+      "n. 穆勒鞋（无后跟包裹的拖鞋式鞋）"
+    ],
+    "usphone": "mjuːlz",
+    "ukphone": "mjuːlz"
+  },
+  {
+    "name": "ballet flats",
+    "trans": [
+      "芭蕾平底鞋"
+    ],
+    "usphone": "bæˈleɪ ˈflæts",
+    "ukphone": "ˈbæleɪ ˈflæts"
+  },
+  {
+    "name": "platform shoes",
+    "trans": [
+      "厚底鞋，松糕鞋"
+    ],
+    "usphone": "ˈplætfɔːrm ˈʃuːz",
+    "ukphone": "ˈplætfɔːm ˈʃuːz"
+  },
+  {
+    "name": "stilettos",
+    "trans": [
+      "n. 细高跟鞋"
+    ],
+    "usphone": "stɪˈletoʊz",
+    "ukphone": "stɪˈletəʊz"
+  },
+  {
+    "name": "arch support",
+    "trans": [
+      "足弓支撑"
+    ],
+    "usphone": "ˈɑːrtʃ səˈpɔːrt",
+    "ukphone": "ˈɑːtʃ səˈpɔːt"
+  },
+  {
+    "name": "break in",
+    "trans": [
+      "（把新鞋）穿软，磨合"
+    ],
+    "usphone": "ˈbreɪk ˈɪn",
+    "ukphone": "ˈbreɪk ˈɪn"
+  },
+  {
+    "name": "blister",
+    "trans": [
+      "n. 水泡"
+    ],
+    "usphone": "ˈblɪstər",
+    "ukphone": "ˈblɪstə"
+  },
+  {
+    "name": "bracelet",
+    "trans": [
+      "n. 手链，手镯"
+    ],
+    "usphone": "ˈbreɪslət",
+    "ukphone": "ˈbreɪslət"
+  },
+  {
+    "name": "pendant",
+    "trans": [
+      "n. 吊坠"
+    ],
+    "usphone": "ˈpendənt",
+    "ukphone": "ˈpendənt"
+  },
+  {
+    "name": "hoop earrings",
+    "trans": [
+      "圈形耳环"
+    ],
+    "usphone": "ˈhuːp ˈɪrɪŋz",
+    "ukphone": "ˈhuːp ˈɪərɪŋz"
+  },
+  {
+    "name": "stud earrings",
+    "trans": [
+      "耳钉"
+    ],
+    "usphone": "ˈstʌd ˈɪrɪŋz",
+    "ukphone": "ˈstʌd ˈɪərɪŋz"
+  },
+  {
+    "name": "clip-on earrings",
+    "trans": [
+      "耳夹"
+    ],
+    "usphone": "ˈklɪpɑːn ˈɪrɪŋz",
+    "ukphone": "ˈklɪpɒn ˈɪərɪŋz"
+  },
+  {
+    "name": "brooch",
+    "trans": [
+      "n. 胸针"
+    ],
+    "usphone": "broʊtʃ",
+    "ukphone": "brəʊtʃ"
+  },
+  {
+    "name": "sterling silver",
+    "trans": [
+      "925 银"
+    ],
+    "usphone": "ˈstɜːrlɪŋ ˈsɪlvər",
+    "ukphone": "ˈstɜːlɪŋ ˈsɪlvə"
+  },
+  {
+    "name": "gold-plated",
+    "trans": [
+      "adj. 镀金的"
+    ],
+    "usphone": "ˌɡoʊldˈpleɪtɪd",
+    "ukphone": "ˌɡəʊldˈpleɪtɪd"
+  },
+  {
+    "name": "tarnish",
+    "trans": [
+      "v. （金属）变暗，发黑"
+    ],
+    "usphone": "ˈtɑːrnɪʃ",
+    "ukphone": "ˈtɑːnɪʃ"
+  },
+  {
+    "name": "scrunchie",
+    "trans": [
+      "n. 大肠发圈"
+    ],
+    "usphone": "ˈskrʌntʃi",
+    "ukphone": "ˈskrʌntʃi"
+  },
+  {
+    "name": "size chart",
+    "trans": [
+      "尺码表"
+    ],
+    "usphone": "ˈsaɪz ˈtʃɑːrt",
+    "ukphone": "ˈsaɪz ˈtʃɑːt"
+  },
+  {
+    "name": "true to size",
+    "trans": [
+      "尺码标准，按平时的码买"
+    ],
+    "usphone": "ˈtruː tə ˈsaɪz",
+    "ukphone": "ˈtruː tə ˈsaɪz"
+  },
+  {
+    "name": "run small",
+    "trans": [
+      "尺码偏小"
+    ],
+    "usphone": "ˈrʌn ˈsmɔːl",
+    "ukphone": "ˈrʌn ˈsmɔːl"
+  },
+  {
+    "name": "run large",
+    "trans": [
+      "尺码偏大"
+    ],
+    "usphone": "ˈrʌn ˈlɑːrdʒ",
+    "ukphone": "ˈrʌn ˈlɑːdʒ"
+  },
+  {
+    "name": "size up",
+    "trans": [
+      "买大一码"
+    ],
+    "usphone": "ˈsaɪz ˈʌp",
+    "ukphone": "ˈsaɪz ˈʌp"
+  },
+  {
+    "name": "size down",
+    "trans": [
+      "买小一码"
+    ],
+    "usphone": "ˈsaɪz ˈdaʊn",
+    "ukphone": "ˈsaɪz ˈdaʊn"
+  },
+  {
+    "name": "between sizes",
+    "trans": [
+      "介于两个码之间"
+    ],
+    "usphone": "bɪˈtwiːn ˈsaɪzɪz",
+    "ukphone": "bɪˈtwiːn ˈsaɪzɪz"
+  },
+  {
+    "name": "one size fits all",
+    "trans": [
+      "均码"
+    ],
+    "usphone": "ˈwʌn ˈsaɪz ˈfɪts ˈɔːl",
+    "ukphone": "ˈwʌn ˈsaɪz ˈfɪts ˈɔːl"
+  },
+  {
+    "name": "petite",
+    "trans": [
+      "adj. 小个子版的"
+    ],
+    "usphone": "pəˈtiːt",
+    "ukphone": "pəˈtiːt"
+  },
+  {
+    "name": "plus size",
+    "trans": [
+      "大码"
+    ],
+    "usphone": "ˈplʌs ˈsaɪz",
+    "ukphone": "ˈplʌs ˈsaɪz"
+  },
+  {
+    "name": "measurements",
+    "trans": [
+      "n. 身体尺寸，三围"
+    ],
+    "usphone": "ˈmeʒərmənts",
+    "ukphone": "ˈmeʒəmənts"
+  },
+  {
+    "name": "inseam",
+    "trans": [
+      "n. 裤内长（裆到裤脚）"
+    ],
+    "usphone": "ˈɪnsiːm",
+    "ukphone": "ˈɪnsiːm"
+  },
+  {
+    "name": "high-waisted",
+    "trans": [
+      "adj. 高腰的"
+    ],
+    "usphone": "ˌhaɪˈweɪstɪd",
+    "ukphone": "ˌhaɪˈweɪstɪd"
+  },
+  {
+    "name": "low-rise",
+    "trans": [
+      "adj. 低腰的"
+    ],
+    "usphone": "ˌloʊˈraɪz",
+    "ukphone": "ˌləʊˈraɪz"
+  },
+  {
+    "name": "wide-leg",
+    "trans": [
+      "adj. 阔腿的"
+    ],
+    "usphone": "ˈwaɪdleɡ",
+    "ukphone": "ˈwaɪdleɡ"
+  },
+  {
+    "name": "bootcut",
+    "trans": [
+      "adj. 微喇的"
+    ],
+    "usphone": "ˈbuːtkʌt",
+    "ukphone": "ˈbuːtkʌt"
+  },
+  {
+    "name": "cropped",
+    "trans": [
+      "adj. 短款的，九分的"
+    ],
+    "usphone": "krɑːpt",
+    "ukphone": "krɒpt"
+  },
+  {
+    "name": "oversized",
+    "trans": [
+      "adj. 宽松超大版的"
+    ],
+    "usphone": "ˈoʊvərsaɪzd",
+    "ukphone": "ˈəʊvəsaɪzd"
+  },
+  {
+    "name": "fitted",
+    "trans": [
+      "adj. 修身的"
+    ],
+    "usphone": "ˈfɪtɪd",
+    "ukphone": "ˈfɪtɪd"
+  },
+  {
+    "name": "A-line skirt",
+    "trans": [
+      "A 字裙"
+    ],
+    "usphone": "ˈeɪlaɪn ˈskɜːrt",
+    "ukphone": "ˈeɪlaɪn ˈskɜːt"
+  },
+  {
+    "name": "midi skirt",
+    "trans": [
+      "中长裙（到小腿）"
+    ],
+    "usphone": "ˈmɪdi ˈskɜːrt",
+    "ukphone": "ˈmɪdi ˈskɜːt"
+  },
+  {
+    "name": "maxi dress",
+    "trans": [
+      "及踝长裙"
+    ],
+    "usphone": "ˈmæksi ˈdres",
+    "ukphone": "ˈmæksi ˈdres"
+  },
+  {
+    "name": "V-neck",
+    "trans": [
+      "n. V 领"
+    ],
+    "usphone": "ˈviːnek",
+    "ukphone": "ˈviːnek"
+  },
+  {
+    "name": "off-the-shoulder",
+    "trans": [
+      "adj. 露肩的"
+    ],
+    "usphone": "ˌɔːfðəˈʃoʊldər",
+    "ukphone": "ˌɒfðəˈʃəʊldə"
+  },
+  {
+    "name": "puff sleeve",
+    "trans": [
+      "泡泡袖"
+    ],
+    "usphone": "ˈpʌf ˈsliːv",
+    "ukphone": "ˈpʌf ˈsliːv"
+  },
+  {
+    "name": "see-through",
+    "trans": [
+      "adj. 透的，透视的"
+    ],
+    "usphone": "ˈsiːθruː",
+    "ukphone": "ˈsiːθruː"
+  },
+  {
+    "name": "shopping cart",
+    "trans": [
+      "购物车（网店里的）"
+    ],
+    "usphone": "ˈʃɑːpɪŋ ˈkɑːrt",
+    "ukphone": "ˈʃɒpɪŋ ˈkɑːt"
+  },
+  {
+    "name": "sold out",
+    "trans": [
+      "售罄，卖完了"
+    ],
+    "usphone": "ˈsoʊld ˈaʊt",
+    "ukphone": "ˈsəʊld ˈaʊt"
+  },
+  {
+    "name": "back in stock",
+    "trans": [
+      "到货，重新有货"
+    ],
+    "usphone": "ˈbæk ɪn ˈstɑːk",
+    "ukphone": "ˈbæk ɪn ˈstɒk"
+  },
+  {
+    "name": "restock",
+    "trans": [
+      "v. 补货"
+    ],
+    "usphone": "ˌriːˈstɑːk",
+    "ukphone": "ˌriːˈstɒk"
+  },
+  {
+    "name": "pre-order",
+    "trans": [
+      "v. 预订，预购；n. 预购"
+    ],
+    "usphone": "ˌpriːˈɔːrdər",
+    "ukphone": "ˌpriːˈɔːdə"
+  },
+  {
+    "name": "limited edition",
+    "trans": [
+      "限量版"
+    ],
+    "usphone": "ˈlɪmɪtɪd ɪˈdɪʃn",
+    "ukphone": "ˈlɪmɪtɪd ɪˈdɪʃən"
+  },
+  {
+    "name": "guest checkout",
+    "trans": [
+      "免注册结账"
+    ],
+    "usphone": "ˈɡest ˈtʃekaʊt",
+    "ukphone": "ˈɡest ˈtʃekaʊt"
+  },
+  {
+    "name": "place your order",
+    "trans": [
+      "提交订单，下单"
+    ],
+    "usphone": "ˈpleɪs jər ˈɔːrdər",
+    "ukphone": "ˈpleɪs jə ˈɔːdə"
+  },
+  {
+    "name": "subtotal",
+    "trans": [
+      "n. 小计（未含运费和税）"
+    ],
+    "usphone": "ˈsʌbˌtoʊtl",
+    "ukphone": "ˈsʌbˌtəʊtl"
+  },
+  {
+    "name": "billing address",
+    "trans": [
+      "账单地址"
+    ],
+    "usphone": "ˈbɪlɪŋ əˈdres",
+    "ukphone": "ˈbɪlɪŋ əˈdres"
+  },
+  {
+    "name": "shipping address",
+    "trans": [
+      "收货地址"
+    ],
+    "usphone": "ˈʃɪpɪŋ əˈdres",
+    "ukphone": "ˈʃɪpɪŋ əˈdres"
+  },
+  {
+    "name": "security code",
+    "trans": [
+      "（银行卡）安全码"
+    ],
+    "usphone": "sɪˈkjʊrəti ˈkoʊd",
+    "ukphone": "sɪˈkjʊərəti ˈkəʊd"
+  },
+  {
+    "name": "opt out",
+    "trans": [
+      "选择不接收，退出"
+    ],
+    "usphone": "ˈɑːpt ˈaʊt",
+    "ukphone": "ˈɒpt ˈaʊt"
+  },
+  {
+    "name": "knock-off",
+    "trans": [
+      "n. 山寨货，仿品"
+    ],
+    "usphone": "ˈnɑːkɔːf",
+    "ukphone": "ˈnɒkɒf"
+  },
+  {
+    "name": "third-party seller",
+    "trans": [
+      "第三方卖家"
+    ],
+    "usphone": "ˌθɜːrdˈpɑːrti ˈselər",
+    "ukphone": "ˌθɜːdˈpɑːti ˈselə"
+  },
+  {
+    "name": "discount code",
+    "trans": [
+      "折扣码"
+    ],
+    "usphone": "ˈdɪskaʊnt ˈkoʊd",
+    "ukphone": "ˈdɪskaʊnt ˈkəʊd"
+  },
+  {
+    "name": "clearance sale",
+    "trans": [
+      "清仓特卖"
+    ],
+    "usphone": "ˈklɪrəns ˈseɪl",
+    "ukphone": "ˈklɪərəns ˈseɪl"
+  },
+  {
+    "name": "bargain",
+    "trans": [
+      "n. 划算的东西，便宜货"
+    ],
+    "usphone": "ˈbɑːrɡən",
+    "ukphone": "ˈbɑːɡən"
+  },
+  {
+    "name": "rip-off",
+    "trans": [
+      "n. 宰人的价钱，坑钱货"
+    ],
+    "usphone": "ˈrɪpɔːf",
+    "ukphone": "ˈrɪpɒf"
+  },
+  {
+    "name": "splurge",
+    "trans": [
+      "v. 狠心花大钱"
+    ],
+    "usphone": "splɜːrdʒ",
+    "ukphone": "splɜːdʒ"
+  },
+  {
+    "name": "buy one get one free",
+    "trans": [
+      "买一送一"
+    ],
+    "usphone": "ˈbaɪ ˈwʌn ˈɡet ˈwʌn ˈfriː",
+    "ukphone": "ˈbaɪ ˈwʌn ˈɡet ˈwʌn ˈfriː"
+  },
+  {
+    "name": "gift with purchase",
+    "trans": [
+      "满额赠品"
+    ],
+    "usphone": "ˈɡɪft wɪð ˈpɜːrtʃəs",
+    "ukphone": "ˈɡɪft wɪð ˈpɜːtʃəs"
+  },
+  {
+    "name": "minimum spend",
+    "trans": [
+      "最低消费额"
+    ],
+    "usphone": "ˈmɪnɪməm ˈspend",
+    "ukphone": "ˈmɪnɪməm ˈspend"
+  },
+  {
+    "name": "redeem",
+    "trans": [
+      "v. 兑换，使用（券、积分）"
+    ],
+    "usphone": "rɪˈdiːm",
+    "ukphone": "rɪˈdiːm"
+  },
+  {
+    "name": "valid until",
+    "trans": [
+      "有效期至"
+    ],
+    "usphone": "ˈvælɪd ənˈtɪl",
+    "ukphone": "ˈvælɪd ənˈtɪl"
+  },
+  {
+    "name": "exclusions apply",
+    "trans": [
+      "部分商品不参加"
+    ],
+    "usphone": "ɪkˈskluːʒnz əˈplaɪ",
+    "ukphone": "ɪkˈskluːʒnz əˈplaɪ"
+  },
+  {
+    "name": "cannot be combined",
+    "trans": [
+      "不能叠加使用"
+    ],
+    "usphone": "ˈkænɑːt ˈbiː kəmˈbaɪnd",
+    "ukphone": "ˈkænɒt ˈbiː kəmˈbaɪnd"
+  },
+  {
+    "name": "while stocks last",
+    "trans": [
+      "售完即止"
+    ],
+    "usphone": "ˈwaɪl ˈstɑːks ˈlæst",
+    "ukphone": "ˈwaɪl ˈstɒks ˈlɑːst"
+  },
+  {
+    "name": "cashback",
+    "trans": [
+      "n. 返现"
+    ],
+    "usphone": "ˈkæʃbæk",
+    "ukphone": "ˈkæʃbæk"
+  },
+  {
+    "name": "in instalments",
+    "trans": [
+      "分期（付款）"
+    ],
+    "usphone": "ɪn ɪnˈstɔːlmənts",
+    "ukphone": "ɪn ɪnˈstɔːlmənts"
+  },
+  {
+    "name": "final sale",
+    "trans": [
+      "特价商品，不退不换"
+    ],
+    "usphone": "ˈfaɪnl ˈseɪl",
+    "ukphone": "ˈfaɪnl ˈseɪl"
+  },
+  {
+    "name": "stock up on",
+    "trans": [
+      "囤货"
+    ],
+    "usphone": "ˈstɑːk ˈʌp ˈɑːn",
+    "ukphone": "ˈstɒk ˈʌp ˈɒn"
+  },
+  {
+    "name": "standard delivery",
+    "trans": [
+      "标准配送，普通快递"
+    ],
+    "usphone": "ˈstændərd dɪˈlɪvəri",
+    "ukphone": "ˈstændəd dɪˈlɪvəri"
+  },
+  {
+    "name": "next-day delivery",
+    "trans": [
+      "次日达"
+    ],
+    "usphone": "ˌnekstˈdeɪ dɪˈlɪvəri",
+    "ukphone": "ˌnekstˈdeɪ dɪˈlɪvəri"
+  },
+  {
+    "name": "estimated delivery",
+    "trans": [
+      "预计送达时间"
+    ],
+    "usphone": "ˈestɪmeɪtɪd dɪˈlɪvəri",
+    "ukphone": "ˈestɪmeɪtɪd dɪˈlɪvəri"
+  },
+  {
+    "name": "business day",
+    "trans": [
+      "工作日"
+    ],
+    "usphone": "ˈbɪznəs ˈdeɪ",
+    "ukphone": "ˈbɪznəs ˈdeɪ"
+  },
+  {
+    "name": "dispatch",
+    "trans": [
+      "v. 发货，寄出"
+    ],
+    "usphone": "dɪˈspætʃ",
+    "ukphone": "dɪˈspætʃ"
+  },
+  {
+    "name": "ship internationally",
+    "trans": [
+      "可寄往海外"
+    ],
+    "usphone": "ˈʃɪp ˌɪntərˈnæʃnəli",
+    "ukphone": "ˈʃɪp ˌɪntəˈnæʃnəli"
+  },
+  {
+    "name": "parcel forwarding",
+    "trans": [
+      "转运"
+    ],
+    "usphone": "ˈpɑːrsl ˈfɔːrwərdɪŋ",
+    "ukphone": "ˈpɑːsl ˈfɔːwədɪŋ"
+  },
+  {
+    "name": "customs duty",
+    "trans": [
+      "关税"
+    ],
+    "usphone": "ˈkʌstəmz ˈduːti",
+    "ukphone": "ˈkʌstəmz ˈdjuːti"
+  },
+  {
+    "name": "track your order",
+    "trans": [
+      "查询物流"
+    ],
+    "usphone": "ˈtræk jər ˈɔːrdər",
+    "ukphone": "ˈtræk jə ˈɔːdə"
+  },
+  {
+    "name": "out for delivery",
+    "trans": [
+      "派送中"
+    ],
+    "usphone": "ˈaʊt fər dɪˈlɪvəri",
+    "ukphone": "ˈaʊt fə dɪˈlɪvəri"
+  },
+  {
+    "name": "attempted delivery",
+    "trans": [
+      "派送未成功（没人签收）"
+    ],
+    "usphone": "əˈtemptɪd dɪˈlɪvəri",
+    "ukphone": "əˈtemptɪd dɪˈlɪvəri"
+  },
+  {
+    "name": "sign for",
+    "trans": [
+      "签收"
+    ],
+    "usphone": "ˈsaɪn fər",
+    "ukphone": "ˈsaɪn fə"
+  },
+  {
+    "name": "safe place",
+    "trans": [
+      "（放包裹的）指定安全位置"
+    ],
+    "usphone": "ˈseɪf ˈpleɪs",
+    "ukphone": "ˈseɪf ˈpleɪs"
+  },
+  {
+    "name": "pick-up point",
+    "trans": [
+      "自提点"
+    ],
+    "usphone": "ˈpɪkʌp ˈpɔɪnt",
+    "ukphone": "ˈpɪkʌp ˈpɔɪnt"
+  },
+  {
+    "name": "click and collect",
+    "trans": [
+      "网上下单、门店自取"
+    ],
+    "usphone": "ˈklɪk ən kəˈlekt",
+    "ukphone": "ˈklɪk ən kəˈlekt"
+  },
+  {
+    "name": "split shipment",
+    "trans": [
+      "分批发货，拆单发货"
+    ],
+    "usphone": "ˈsplɪt ˈʃɪpmənt",
+    "ukphone": "ˈsplɪt ˈʃɪpmənt"
+  },
+  {
+    "name": "tamper-evident",
+    "trans": [
+      "adj. 防拆的（拆过看得出来）"
+    ],
+    "usphone": "ˌtæmpərˈevɪdənt",
+    "ukphone": "ˌtæmpəˈevɪdənt"
+  },
+  {
+    "name": "return policy",
+    "trans": [
+      "退货政策"
+    ],
+    "usphone": "rɪˈtɜːrn ˈpɑːləsi",
+    "ukphone": "rɪˈtɜːn ˈpɒləsi"
+  },
+  {
+    "name": "exchange",
+    "trans": [
+      "v. 换货，调换"
+    ],
+    "usphone": "ɪksˈtʃeɪndʒ",
+    "ukphone": "ɪksˈtʃeɪndʒ"
+  },
+  {
+    "name": "full refund",
+    "trans": [
+      "全额退款"
+    ],
+    "usphone": "ˈfʊl ˈriːfʌnd",
+    "ukphone": "ˈfʊl ˈriːfʌnd"
+  },
+  {
+    "name": "cooling-off period",
+    "trans": [
+      "冷静期（可无理由退货的期限）"
+    ],
+    "usphone": "ˌkuːlɪŋˈɔːf ˈpɪriəd",
+    "ukphone": "ˌkuːlɪŋˈɒf ˈpɪəriəd"
+  },
+  {
+    "name": "return label",
+    "trans": [
+      "退货面单"
+    ],
+    "usphone": "rɪˈtɜːrn ˈleɪbl",
+    "ukphone": "rɪˈtɜːn ˈleɪbl"
+  },
+  {
+    "name": "return postage",
+    "trans": [
+      "退货运费"
+    ],
+    "usphone": "rɪˈtɜːrn ˈpoʊstɪdʒ",
+    "ukphone": "rɪˈtɜːn ˈpəʊstɪdʒ"
+  },
+  {
+    "name": "drop off",
+    "trans": [
+      "送到（寄件点）"
+    ],
+    "usphone": "ˈdrɑːp ˈɔːf",
+    "ukphone": "ˈdrɒp ˈɒf"
+  },
+  {
+    "name": "unworn",
+    "trans": [
+      "adj. 没穿过的"
+    ],
+    "usphone": "ˌʌnˈwɔːrn",
+    "ukphone": "ˌʌnˈwɔːn"
+  },
+  {
+    "name": "tags attached",
+    "trans": [
+      "吊牌未拆"
+    ],
+    "usphone": "ˈtæɡz əˈtætʃt",
+    "ukphone": "ˈtæɡz əˈtætʃt"
+  },
+  {
+    "name": "hygiene seal",
+    "trans": [
+      "卫生封条"
+    ],
+    "usphone": "ˈhaɪdʒiːn ˈsiːl",
+    "ukphone": "ˈhaɪdʒiːn ˈsiːl"
+  },
+  {
+    "name": "non-returnable",
+    "trans": [
+      "adj. 不可退货的"
+    ],
+    "usphone": "ˌnɑːnrɪˈtɜːrnəbl",
+    "ukphone": "ˌnɒnrɪˈtɜːnəbl"
+  },
+  {
+    "name": "faulty",
+    "trans": [
+      "adj. 有质量问题的"
+    ],
+    "usphone": "ˈfɔːlti",
+    "ukphone": "ˈfɔːlti"
+  },
+  {
+    "name": "proof of purchase",
+    "trans": [
+      "购买凭证"
+    ],
+    "usphone": "ˈpruːf əv ˈpɜːrtʃəs",
+    "ukphone": "ˈpruːf əv ˈpɜːtʃəs"
+  },
+  {
+    "name": "customer service",
+    "trans": [
+      "客服"
+    ],
+    "usphone": "ˈkʌstəmər ˈsɜːrvɪs",
+    "ukphone": "ˈkʌstəmə ˈsɜːvɪs"
+  },
+  {
+    "name": "speak to a real person",
+    "trans": [
+      "转人工，和真人说话"
+    ],
+    "usphone": "ˈspiːk tə ə ˈriːəl ˈpɜːrsn",
+    "ukphone": "ˈspiːk tə ə ˈriːəl ˈpɜːsən"
+  },
+  {
+    "name": "process a refund",
+    "trans": [
+      "处理退款"
+    ],
+    "usphone": "ˈprɑːses ə ˈriːfʌnd",
+    "ukphone": "ˈprəʊses ə ˈriːfʌnd"
+  },
+  {
+    "name": "sponsored",
+    "trans": [
+      "adj. 有赞助的，商单的"
+    ],
+    "usphone": "ˈspɑːnsərd",
+    "ukphone": "ˈspɒnsəd"
+  },
+  {
+    "name": "affiliate link",
+    "trans": [
+      "返佣链接"
+    ],
+    "usphone": "əˈfɪliət ˈlɪŋk",
+    "ukphone": "əˈfɪliət ˈlɪŋk"
+  },
+  {
+    "name": "gifted",
+    "trans": [
+      "adj. （品牌）免费送的"
+    ],
+    "usphone": "ˈɡɪftɪd",
+    "ukphone": "ˈɡɪftɪd"
+  },
+  {
+    "name": "wear test",
+    "trans": [
+      "上脸实测（带妆一整天看效果）"
+    ],
+    "usphone": "ˈwer ˈtest",
+    "ukphone": "ˈweə ˈtest"
+  },
+  {
+    "name": "swear by",
+    "trans": [
+      "极力推荐，非常信赖"
+    ],
+    "usphone": "ˈswer baɪ",
+    "ukphone": "ˈsweə baɪ"
+  },
+  {
+    "name": "holy grail",
+    "trans": [
+      "（用过最好的）本命产品"
+    ],
+    "usphone": "ˈhoʊli ˈɡreɪl",
+    "ukphone": "ˈhəʊli ˈɡreɪl"
+  },
+  {
+    "name": "must-have",
+    "trans": [
+      "n. 必备品，必买品"
+    ],
+    "usphone": "ˈmʌsthæv",
+    "ukphone": "ˈmʌsthæv"
+  },
+  {
+    "name": "worth the hype",
+    "trans": [
+      "名副其实，对得起热度"
+    ],
+    "usphone": "ˈwɜːrθ ðə ˈhaɪp",
+    "ukphone": "ˈwɜːθ ðə ˈhaɪp"
+  },
+  {
+    "name": "overrated",
+    "trans": [
+      "adj. 被吹过头的"
+    ],
+    "usphone": "ˌoʊvərˈreɪtɪd",
+    "ukphone": "ˌəʊvəˈreɪtɪd"
+  },
+  {
+    "name": "underrated",
+    "trans": [
+      "adj. 被低估的"
+    ],
+    "usphone": "ˌʌndərˈreɪtɪd",
+    "ukphone": "ˌʌndəˈreɪtɪd"
+  },
+  {
+    "name": "dupe",
+    "trans": [
+      "n. 平替（便宜的相似产品）"
+    ],
+    "usphone": "duːp",
+    "ukphone": "djuːp"
+  },
+  {
+    "name": "high-end",
+    "trans": [
+      "adj. 高端的，贵妇级的"
+    ],
+    "usphone": "ˌhaɪˈend",
+    "ukphone": "ˌhaɪˈend"
+  },
+  {
+    "name": "drugstore",
+    "trans": [
+      "adj. 开架的，平价的（药妆店卖的）"
+    ],
+    "usphone": "ˈdrʌɡstɔːr",
+    "ukphone": "ˈdrʌɡstɔː"
+  },
+  {
+    "name": "value for money",
+    "trans": [
+      "性价比"
+    ],
+    "usphone": "ˈvæljuː fər ˈmʌni",
+    "ukphone": "ˈvæljuː fə ˈmʌni"
+  },
+  {
+    "name": "repurchase",
+    "trans": [
+      "v. 回购"
+    ],
+    "usphone": "riˈpɜːrtʃəs",
+    "ukphone": "riːˈpɜːtʃɪs"
+  },
+  {
+    "name": "hit pan",
+    "trans": [
+      "用到铁皮（粉盘见底）"
+    ],
+    "usphone": "ˈhɪt ˈpæn",
+    "ukphone": "ˈhɪt ˈpæn"
+  },
+  {
+    "name": "empties",
+    "trans": [
+      "n. 空瓶（用完的产品）"
+    ],
+    "usphone": "ˈemptiz",
+    "ukphone": "ˈemptiz"
+  },
+  {
+    "name": "wear off",
+    "trans": [
+      "（妆）慢慢掉，褪掉"
+    ],
+    "usphone": "ˈwer ˈɔːf",
+    "ukphone": "ˈweə ˈɒf"
+  },
+  {
+    "name": "hold up",
+    "trans": [
+      "撑住，持妆"
+    ],
+    "usphone": "ˈhoʊld ˈʌp",
+    "ukphone": "ˈhəʊld ˈʌp"
+  },
+  {
+    "name": "as advertised",
+    "trans": [
+      "和宣传的一样"
+    ],
+    "usphone": "əz ˈædvərˌtaɪzd",
+    "ukphone": "əz ˈædvətaɪzd"
+  },
+  {
+    "name": "a little goes a long way",
+    "trans": [
+      "一点点就够用"
+    ],
+    "usphone": "ə ˈlɪtl ˈɡoʊz ə ˈlɔːŋ ˈweɪ",
+    "ukphone": "ə ˈlɪtl ˈɡəʊz ə ˈlɒŋ ˈweɪ"
+  },
+  {
+    "name": "get ready with me",
+    "trans": [
+      "跟我一起出门准备（视频类型）"
+    ],
+    "usphone": "ˈɡet ˈredi wɪð miː",
+    "ukphone": "ˈɡet ˈredi wɪð miː"
+  },
+  {
+    "name": "haul",
+    "trans": [
+      "n. 购物分享，战利品展示"
+    ],
+    "usphone": "hɔːl",
+    "ukphone": "hɔːl"
+  }
+]

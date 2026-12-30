@@ -289,10 +289,12 @@ ${link('https://beian.miit.gov.cn', '鲁ICP备2022030649号')}
 `
 }
 
-/** The last update with new dictionaries, for the page of the dictionaries. */
+/** The last update with new dictionaries, for the page of the dictionaries. One update can have several entries. */
 const readNewDictionaries = () => {
-  const { dictionaries, place } = readChangelog().entries.find((entry) => entry.dictionaries)
-  return { count: dictionaries, place }
+  const { entries } = readChangelog()
+  const { refs, place } = entries.find((entry) => entry.dictionaries)
+  const together = entries.filter((entry) => entry.refs[0] === refs[0])
+  return { count: together.reduce((sum, { dictionaries = 0 }) => sum + dictionaries, 0), place }
 }
 
 /** The latest of the bigger updates, for the introduction. */
