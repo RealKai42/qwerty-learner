@@ -1,8 +1,19 @@
 import standardTypingHandPosition from '@/assets/standard_typing_hand_position.png'
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog'
+import { SettingSwitch } from '@/components/ui/setting-row'
+import { isShowFingersAtom } from '@/store'
+import { useAtom } from 'jotai'
 import { useTranslation } from 'react-i18next'
 
-export default function HandPositionIllustration({ isOpen, onClose }: { isOpen: boolean; onClose: () => void }) {
+type HandPositionIllustrationProps = {
+  isOpen: boolean
+  onClose: () => void
+  /** Whether the page has the keyboard that shows the same key by key. */
+  canShowFingers: boolean
+}
+
+export default function HandPositionIllustration({ isOpen, onClose, canShowFingers }: HandPositionIllustrationProps) {
+  const [isShowFingers, setIsShowFingers] = useAtom(isShowFingersAtom)
   const { t } = useTranslation()
   return (
     <Dialog open={isOpen} onOpenChange={(isOpen) => !isOpen && onClose()}>
@@ -18,6 +29,11 @@ export default function HandPositionIllustration({ isOpen, onClose }: { isOpen: 
             alt={t('header.finger.picture')}
           />
         </div>
+        {canShowFingers && (
+          <div className="mt-4 max-[560px]:hidden">
+            <SettingSwitch label={t('fingerKeyboard.whileTyping')} checked={isShowFingers} onChange={setIsShowFingers} />
+          </div>
+        )}
       </DialogContent>
     </Dialog>
   )
