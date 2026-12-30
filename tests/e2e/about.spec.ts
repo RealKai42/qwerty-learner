@@ -253,11 +253,11 @@ test('the introduction has all dictionaries of the site, in its numbers too', as
   // The page itself is built in another repository, and does not know about a new dictionary.
   const lengths = listDictionaries().map(({ length }) => length)
   const total = Math.floor((lengths.length - 1) / 10) * 10
-  const entries = Math.round(lengths.reduce((sum, length) => sum + length) / 10000)
+  const entries = Math.floor(lengths.reduce((sum, length) => sum + length) / 10000)
   await page.goto('/about/')
   const section = page.locator('#dictionaries')
   await expect(section.getByRole('heading', { level: 2 })).toHaveText(new RegExp(`^${total}\\s多本词典，总有你要的$`))
-  await expect(section).toContainText(new RegExp(`加起来约\\s*${entries}\\s*万个词条`))
+  await expect(section).toContainText(new RegExp(`加起来\\s*${entries}\\s*万多个词条`))
   await expect
     .poll(async () => (await section.locator('ul.shelves b').allInnerTexts()).reduce((sum, text) => sum + Number.parseInt(text), 0))
     .toBe(lengths.length)
