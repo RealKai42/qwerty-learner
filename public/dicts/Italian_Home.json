@@ -1,0 +1,1730 @@
+[
+  {
+    "name": "l'agenzia immobiliare",
+    "trans": [
+      "名. 房产中介"
+    ]
+  },
+  {
+    "name": "l'agente immobiliare",
+    "trans": [
+      "名. 房产经纪人（阴阳同形）"
+    ]
+  },
+  {
+    "name": "l'annuncio di affitto",
+    "trans": [
+      "名. 租房广告"
+    ]
+  },
+  {
+    "name": "affittasi",
+    "trans": [
+      "动. 出租（招租告示用语）"
+    ]
+  },
+  {
+    "name": "vendesi",
+    "trans": [
+      "动. 出售（告示用语）"
+    ]
+  },
+  {
+    "name": "da privato",
+    "trans": [
+      "短语. 房东直租（不经中介）"
+    ]
+  },
+  {
+    "name": "astenersi agenzie",
+    "trans": [
+      "短语. 中介勿扰（广告用语）"
+    ]
+  },
+  {
+    "name": "il bilocale",
+    "trans": [
+      "名. 一室一厅（两间）"
+    ]
+  },
+  {
+    "name": "il trilocale",
+    "trans": [
+      "名. 两室一厅（三间）"
+    ]
+  },
+  {
+    "name": "il seminterrato",
+    "trans": [
+      "名. 半地下室"
+    ]
+  },
+  {
+    "name": "il piano rialzato",
+    "trans": [
+      "名. 高出地面的一楼"
+    ]
+  },
+  {
+    "name": "l'attico",
+    "trans": [
+      "名. 顶层公寓"
+    ]
+  },
+  {
+    "name": "la villetta",
+    "trans": [
+      "名. 小别墅"
+    ]
+  },
+  {
+    "name": "la stanza singola",
+    "trans": [
+      "名. 单人间"
+    ]
+  },
+  {
+    "name": "la stanza doppia",
+    "trans": [
+      "名. 双人间（合住）"
+    ]
+  },
+  {
+    "name": "il posto letto",
+    "trans": [
+      "名. 床位"
+    ]
+  },
+  {
+    "name": "il coinquilino",
+    "trans": [
+      "名. 室友，合租者（阴性 -a）"
+    ]
+  },
+  {
+    "name": "la convivenza",
+    "trans": [
+      "名. 同住，同居"
+    ]
+  },
+  {
+    "name": "i doppi servizi",
+    "trans": [
+      "名. 两个卫生间（复数）"
+    ]
+  },
+  {
+    "name": "l'angolo cottura",
+    "trans": [
+      "名. 开放式小厨房"
+    ]
+  },
+  {
+    "name": "la cucina abitabile",
+    "trans": [
+      "名. 可吃饭的大厨房"
+    ]
+  },
+  {
+    "name": "il ripostiglio",
+    "trans": [
+      "名. 储物间"
+    ]
+  },
+  {
+    "name": "il disimpegno",
+    "trans": [
+      "名. 过道（连接各房间）"
+    ]
+  },
+  {
+    "name": "l'esposizione a sud",
+    "trans": [
+      "名. 朝南"
+    ]
+  },
+  {
+    "name": "la metratura",
+    "trans": [
+      "名. 面积（平方米数）"
+    ]
+  },
+  {
+    "name": "il metro quadro",
+    "trans": [
+      "名. 平方米"
+    ]
+  },
+  {
+    "name": "ristrutturato",
+    "trans": [
+      "形. 翻新过的"
+    ]
+  },
+  {
+    "name": "la ristrutturazione",
+    "trans": [
+      "名. 翻新，装修"
+    ]
+  },
+  {
+    "name": "da ristrutturare",
+    "trans": [
+      "短语. 需要翻新的"
+    ]
+  },
+  {
+    "name": "semiarredato",
+    "trans": [
+      "形. 部分带家具的"
+    ]
+  },
+  {
+    "name": "non arredato",
+    "trans": [
+      "短语. 不带家具的"
+    ]
+  },
+  {
+    "name": "subito disponibile",
+    "trans": [
+      "短语. 可立即入住的"
+    ]
+  },
+  {
+    "name": "il canone mensile",
+    "trans": [
+      "名. 月租"
+    ]
+  },
+  {
+    "name": "la caparra",
+    "trans": [
+      "名. 定金，押金"
+    ]
+  },
+  {
+    "name": "il deposito cauzionale",
+    "trans": [
+      "名. 租房押金"
+    ]
+  },
+  {
+    "name": "restituire la caparra",
+    "trans": [
+      "短语. 退押金"
+    ]
+  },
+  {
+    "name": "la mensilità",
+    "trans": [
+      "名. 一个月租金（或工资）"
+    ]
+  },
+  {
+    "name": "le spese condominiali",
+    "trans": [
+      "名. 物业费（复数）"
+    ]
+  },
+  {
+    "name": "spese incluse",
+    "trans": [
+      "短语. 包杂费"
+    ]
+  },
+  {
+    "name": "spese escluse",
+    "trans": [
+      "短语. 不含杂费"
+    ]
+  },
+  {
+    "name": "il contratto di affitto",
+    "trans": [
+      "名. 租房合同"
+    ]
+  },
+  {
+    "name": "il contratto transitorio",
+    "trans": [
+      "名. 短期租约"
+    ]
+  },
+  {
+    "name": "la registrazione del contratto",
+    "trans": [
+      "名. 合同登记"
+    ]
+  },
+  {
+    "name": "il subaffitto",
+    "trans": [
+      "名. 转租"
+    ]
+  },
+  {
+    "name": "subaffittare",
+    "trans": [
+      "动. 转租"
+    ]
+  },
+  {
+    "name": "lo sfratto",
+    "trans": [
+      "名. 驱逐，勒令搬出"
+    ]
+  },
+  {
+    "name": "sfrattare",
+    "trans": [
+      "动. 赶房客搬走"
+    ]
+  },
+  {
+    "name": "il padrone di casa",
+    "trans": [
+      "名. 房东"
+    ]
+  },
+  {
+    "name": "liberare la casa",
+    "trans": [
+      "短语. 腾空房子"
+    ]
+  },
+  {
+    "name": "l'inventario",
+    "trans": [
+      "名. 物品清单；盘点"
+    ]
+  },
+  {
+    "name": "il sopralluogo",
+    "trans": [
+      "名. 实地查看"
+    ]
+  },
+  {
+    "name": "la consegna delle chiavi",
+    "trans": [
+      "名. 交钥匙"
+    ]
+  },
+  {
+    "name": "la copia delle chiavi",
+    "trans": [
+      "名. 备用钥匙，配的钥匙"
+    ]
+  },
+  {
+    "name": "la ferramenta",
+    "trans": [
+      "名. 五金店"
+    ]
+  },
+  {
+    "name": "il fabbro",
+    "trans": [
+      "名. 锁匠"
+    ]
+  },
+  {
+    "name": "la porta blindata",
+    "trans": [
+      "名. 防盗门"
+    ]
+  },
+  {
+    "name": "lo spioncino",
+    "trans": [
+      "名. 猫眼"
+    ]
+  },
+  {
+    "name": "il portone",
+    "trans": [
+      "名. 大楼大门"
+    ]
+  },
+  {
+    "name": "la targhetta",
+    "trans": [
+      "名. 门牌，名牌"
+    ]
+  },
+  {
+    "name": "l'amministratore di condominio",
+    "trans": [
+      "名. 物业管理员"
+    ]
+  },
+  {
+    "name": "il vicino di sopra",
+    "trans": [
+      "名. 楼上邻居"
+    ]
+  },
+  {
+    "name": "il regolamento condominiale",
+    "trans": [
+      "名. 住户公约"
+    ]
+  },
+  {
+    "name": "l'assemblea di condominio",
+    "trans": [
+      "名. 业主大会"
+    ]
+  },
+  {
+    "name": "fare rumore",
+    "trans": [
+      "短语. 吵闹"
+    ]
+  },
+  {
+    "name": "il disturbo",
+    "trans": [
+      "名. 打扰"
+    ]
+  },
+  {
+    "name": "il bidone",
+    "trans": [
+      "名. 垃圾桶，大桶"
+    ]
+  },
+  {
+    "name": "l'umido",
+    "trans": [
+      "名. 厨余垃圾"
+    ]
+  },
+  {
+    "name": "l'indifferenziata",
+    "trans": [
+      "名. 不可回收垃圾"
+    ]
+  },
+  {
+    "name": "il sacco della spazzatura",
+    "trans": [
+      "名. 垃圾袋"
+    ]
+  },
+  {
+    "name": "il termostato",
+    "trans": [
+      "名. 温控器"
+    ]
+  },
+  {
+    "name": "lo scaldabagno",
+    "trans": [
+      "名. 热水器"
+    ]
+  },
+  {
+    "name": "l'acqua calda",
+    "trans": [
+      "名. 热水"
+    ]
+  },
+  {
+    "name": "la perdita d'acqua",
+    "trans": [
+      "名. 漏水"
+    ]
+  },
+  {
+    "name": "la fuga di gas",
+    "trans": [
+      "名. 煤气泄漏"
+    ]
+  },
+  {
+    "name": "gocciolare",
+    "trans": [
+      "动. 滴水"
+    ]
+  },
+  {
+    "name": "l'infiltrazione",
+    "trans": [
+      "名. 渗水"
+    ]
+  },
+  {
+    "name": "la muffa",
+    "trans": [
+      "名. 霉"
+    ]
+  },
+  {
+    "name": "intasato",
+    "trans": [
+      "形. 堵塞的"
+    ]
+  },
+  {
+    "name": "lo scarico",
+    "trans": [
+      "名. 下水道，排水口"
+    ]
+  },
+  {
+    "name": "sturare",
+    "trans": [
+      "动. 疏通"
+    ]
+  },
+  {
+    "name": "lo sturalavandini",
+    "trans": [
+      "名. 马桶搋子，皮搋"
+    ]
+  },
+  {
+    "name": "il water",
+    "trans": [
+      "名. 马桶"
+    ]
+  },
+  {
+    "name": "lo sciacquone",
+    "trans": [
+      "名. 马桶水箱，冲水装置"
+    ]
+  },
+  {
+    "name": "il bidet",
+    "trans": [
+      "名. 坐浴盆"
+    ]
+  },
+  {
+    "name": "il lavabo",
+    "trans": [
+      "名. 洗脸盆"
+    ]
+  },
+  {
+    "name": "il parquet",
+    "trans": [
+      "名. 木地板"
+    ]
+  },
+  {
+    "name": "la persiana",
+    "trans": [
+      "名. 百叶窗"
+    ]
+  },
+  {
+    "name": "la tenda da sole",
+    "trans": [
+      "名. 遮阳篷"
+    ]
+  },
+  {
+    "name": "la zanzariera",
+    "trans": [
+      "名. 纱窗"
+    ]
+  },
+  {
+    "name": "il doppio vetro",
+    "trans": [
+      "名. 双层玻璃"
+    ]
+  },
+  {
+    "name": "l'impianto elettrico",
+    "trans": [
+      "名. 电路"
+    ]
+  },
+  {
+    "name": "il salvavita",
+    "trans": [
+      "名. 漏电保护开关"
+    ]
+  },
+  {
+    "name": "saltare la luce",
+    "trans": [
+      "短语. 跳闸，停电"
+    ]
+  },
+  {
+    "name": "la corrente",
+    "trans": [
+      "名. 电；（水、气）流"
+    ]
+  },
+  {
+    "name": "la multipresa",
+    "trans": [
+      "名. 排插"
+    ]
+  },
+  {
+    "name": "l'adattatore",
+    "trans": [
+      "名. 转换插头"
+    ]
+  },
+  {
+    "name": "la pinza",
+    "trans": [
+      "名. 钳子"
+    ]
+  },
+  {
+    "name": "la cassetta degli attrezzi",
+    "trans": [
+      "名. 工具箱"
+    ]
+  },
+  {
+    "name": "il nastro adesivo",
+    "trans": [
+      "名. 胶带"
+    ]
+  },
+  {
+    "name": "lo scatolone",
+    "trans": [
+      "名. 大纸箱"
+    ]
+  },
+  {
+    "name": "il metro a nastro",
+    "trans": [
+      "名. 卷尺"
+    ]
+  },
+  {
+    "name": "imbiancare",
+    "trans": [
+      "动. 刷墙（白漆）"
+    ]
+  },
+  {
+    "name": "l'imbianchino",
+    "trans": [
+      "名. 粉刷工"
+    ]
+  },
+  {
+    "name": "montare un mobile",
+    "trans": [
+      "短语. 组装家具"
+    ]
+  },
+  {
+    "name": "il manuale d'istruzioni",
+    "trans": [
+      "名. 说明书"
+    ]
+  },
+  {
+    "name": "l'elettrodomestico",
+    "trans": [
+      "名. 家用电器"
+    ]
+  },
+  {
+    "name": "la classe energetica",
+    "trans": [
+      "名. 能效等级"
+    ]
+  },
+  {
+    "name": "l'asciugatrice",
+    "trans": [
+      "名. 烘干机"
+    ]
+  },
+  {
+    "name": "il frullatore",
+    "trans": [
+      "名. 搅拌机"
+    ]
+  },
+  {
+    "name": "il bollitore",
+    "trans": [
+      "名. 电热水壶"
+    ]
+  },
+  {
+    "name": "il tostapane",
+    "trans": [
+      "名. 烤面包机"
+    ]
+  },
+  {
+    "name": "la moka",
+    "trans": [
+      "名. 摩卡壶"
+    ]
+  },
+  {
+    "name": "il condizionatore",
+    "trans": [
+      "名. 空调机"
+    ]
+  },
+  {
+    "name": "il filtro",
+    "trans": [
+      "名. 过滤网"
+    ]
+  },
+  {
+    "name": "il piano cottura",
+    "trans": [
+      "名. 灶台"
+    ]
+  },
+  {
+    "name": "a induzione",
+    "trans": [
+      "短语. 电磁加热的"
+    ]
+  },
+  {
+    "name": "la bombola del gas",
+    "trans": [
+      "名. 煤气罐"
+    ]
+  },
+  {
+    "name": "l'ammorbidente",
+    "trans": [
+      "名. 柔顺剂"
+    ]
+  },
+  {
+    "name": "la candeggina",
+    "trans": [
+      "名. 漂白水"
+    ]
+  },
+  {
+    "name": "il mocio",
+    "trans": [
+      "名. 拖把"
+    ]
+  },
+  {
+    "name": "fare il bucato",
+    "trans": [
+      "短语. 洗衣服"
+    ]
+  },
+  {
+    "name": "stendere i panni",
+    "trans": [
+      "短语. 晾衣服"
+    ]
+  },
+  {
+    "name": "lo stendino",
+    "trans": [
+      "名. 晾衣架"
+    ]
+  },
+  {
+    "name": "la molletta",
+    "trans": [
+      "名. 衣夹"
+    ]
+  },
+  {
+    "name": "la lavanderia a gettoni",
+    "trans": [
+      "名. 自助洗衣店"
+    ]
+  },
+  {
+    "name": "l'asse da stiro",
+    "trans": [
+      "名. 熨衣板"
+    ]
+  },
+  {
+    "name": "la gruccia",
+    "trans": [
+      "名. 衣架"
+    ]
+  },
+  {
+    "name": "l'appendiabiti",
+    "trans": [
+      "名. 衣帽架"
+    ]
+  },
+  {
+    "name": "la scarpiera",
+    "trans": [
+      "名. 鞋柜"
+    ]
+  },
+  {
+    "name": "il comodino",
+    "trans": [
+      "名. 床头柜"
+    ]
+  },
+  {
+    "name": "la cassettiera",
+    "trans": [
+      "名. 抽屉柜"
+    ]
+  },
+  {
+    "name": "la scrivania",
+    "trans": [
+      "名. 书桌"
+    ]
+  },
+  {
+    "name": "il letto matrimoniale",
+    "trans": [
+      "名. 双人床"
+    ]
+  },
+  {
+    "name": "il letto a castello",
+    "trans": [
+      "名. 上下铺"
+    ]
+  },
+  {
+    "name": "il divano letto",
+    "trans": [
+      "名. 沙发床"
+    ]
+  },
+  {
+    "name": "la federa",
+    "trans": [
+      "名. 枕套"
+    ]
+  },
+  {
+    "name": "il piumone",
+    "trans": [
+      "名. 羽绒被"
+    ]
+  },
+  {
+    "name": "il copriletto",
+    "trans": [
+      "名. 床罩"
+    ]
+  },
+  {
+    "name": "fare il letto",
+    "trans": [
+      "短语. 铺床"
+    ]
+  },
+  {
+    "name": "la biancheria",
+    "trans": [
+      "名. 床单毛巾类；内衣"
+    ]
+  },
+  {
+    "name": "l'arredamento",
+    "trans": [
+      "名. 家具布置"
+    ]
+  },
+  {
+    "name": "la lampada da tavolo",
+    "trans": [
+      "名. 台灯"
+    ]
+  },
+  {
+    "name": "lo zerbino",
+    "trans": [
+      "名. 门垫"
+    ]
+  },
+  {
+    "name": "la mensola",
+    "trans": [
+      "名. 墙上搁板"
+    ]
+  },
+  {
+    "name": "il pensile",
+    "trans": [
+      "名. 吊柜"
+    ]
+  },
+  {
+    "name": "la credenza",
+    "trans": [
+      "名. 餐具柜"
+    ]
+  },
+  {
+    "name": "la pattumiera",
+    "trans": [
+      "名. 垃圾桶（室内）"
+    ]
+  },
+  {
+    "name": "il disordine",
+    "trans": [
+      "名. 凌乱"
+    ]
+  },
+  {
+    "name": "ordinato",
+    "trans": [
+      "形. 整齐的"
+    ]
+  },
+  {
+    "name": "disordinato",
+    "trans": [
+      "形. 凌乱的"
+    ]
+  },
+  {
+    "name": "le pulizie",
+    "trans": [
+      "名. 打扫（复数）"
+    ]
+  },
+  {
+    "name": "fare le pulizie",
+    "trans": [
+      "短语. 打扫卫生"
+    ]
+  },
+  {
+    "name": "il turno delle pulizie",
+    "trans": [
+      "名. 打扫轮值"
+    ]
+  },
+  {
+    "name": "la donna delle pulizie",
+    "trans": [
+      "名. 保洁阿姨"
+    ]
+  },
+  {
+    "name": "il blackout",
+    "trans": [
+      "名. 大面积停电"
+    ]
+  },
+  {
+    "name": "lo scarafaggio",
+    "trans": [
+      "名. 蟑螂"
+    ]
+  },
+  {
+    "name": "la tarma",
+    "trans": [
+      "名. 蛀虫（咬衣服）"
+    ]
+  },
+  {
+    "name": "l'insetticida",
+    "trans": [
+      "名. 杀虫剂"
+    ]
+  },
+  {
+    "name": "la cimice",
+    "trans": [
+      "名. 臭虫；椿象"
+    ]
+  },
+  {
+    "name": "la trappola per topi",
+    "trans": [
+      "名. 捕鼠夹"
+    ]
+  },
+  {
+    "name": "il modem",
+    "trans": [
+      "名. 调制解调器"
+    ]
+  },
+  {
+    "name": "il wifi",
+    "trans": [
+      "名. 无线网"
+    ]
+  },
+  {
+    "name": "la fibra",
+    "trans": [
+      "名. 光纤；纤维"
+    ]
+  },
+  {
+    "name": "la zona universitaria",
+    "trans": [
+      "名. 大学区"
+    ]
+  },
+  {
+    "name": "ben collegato",
+    "trans": [
+      "短语. 交通方便的"
+    ]
+  },
+  {
+    "name": "l'ospitalità",
+    "trans": [
+      "名. 留宿，好客"
+    ]
+  },
+  {
+    "name": "la referenza",
+    "trans": [
+      "名. 推荐信，介绍人"
+    ]
+  },
+  {
+    "name": "trattabile",
+    "trans": [
+      "形. （价格）可议的"
+    ]
+  },
+  {
+    "name": "non trattabile",
+    "trans": [
+      "短语. 不议价"
+    ]
+  },
+  {
+    "name": "anticipare",
+    "trans": [
+      "动. 预付；提前"
+    ]
+  },
+  {
+    "name": "la vista mare",
+    "trans": [
+      "名. 海景"
+    ]
+  },
+  {
+    "name": "la riparazione",
+    "trans": [
+      "名. 修理"
+    ]
+  },
+  {
+    "name": "aggiustare",
+    "trans": [
+      "动. 修好"
+    ]
+  },
+  {
+    "name": "il pezzo di ricambio",
+    "trans": [
+      "名. 零配件"
+    ]
+  },
+  {
+    "name": "il preventivo",
+    "trans": [
+      "名. 报价单"
+    ]
+  },
+  {
+    "name": "la manutenzione ordinaria",
+    "trans": [
+      "名. 日常维护"
+    ]
+  },
+  {
+    "name": "la manutenzione straordinaria",
+    "trans": [
+      "名. 大修"
+    ]
+  },
+  {
+    "name": "spettare",
+    "trans": [
+      "动. 归……负责；应得（后接 a）"
+    ]
+  },
+  {
+    "name": "di sopra",
+    "trans": [
+      "短语. 楼上"
+    ]
+  },
+  {
+    "name": "di sotto",
+    "trans": [
+      "短语. 楼下"
+    ]
+  },
+  {
+    "name": "di fronte",
+    "trans": [
+      "短语. 对面"
+    ]
+  },
+  {
+    "name": "il deposito",
+    "trans": [
+      "名. 押金；存款"
+    ]
+  },
+  {
+    "name": "la camera",
+    "trans": [
+      "名. 卧室，房间"
+    ]
+  },
+  {
+    "name": "la casa",
+    "trans": [
+      "名. 房子，家"
+    ]
+  },
+  {
+    "name": "l'appartamento",
+    "trans": [
+      "名. 公寓（阳性）"
+    ]
+  },
+  {
+    "name": "la stanza",
+    "trans": [
+      "名. 房间"
+    ]
+  },
+  {
+    "name": "la cucina",
+    "trans": [
+      "名. 厨房；烹饪"
+    ]
+  },
+  {
+    "name": "il bagno",
+    "trans": [
+      "名. 浴室，厕所"
+    ]
+  },
+  {
+    "name": "il soggiorno",
+    "trans": [
+      "名. 客厅；逗留"
+    ]
+  },
+  {
+    "name": "il balcone",
+    "trans": [
+      "名. 阳台"
+    ]
+  },
+  {
+    "name": "il terrazzo",
+    "trans": [
+      "名. 露台"
+    ]
+  },
+  {
+    "name": "il giardino",
+    "trans": [
+      "名. 花园"
+    ]
+  },
+  {
+    "name": "la cantina",
+    "trans": [
+      "名. 地下室，酒窖"
+    ]
+  },
+  {
+    "name": "il garage",
+    "trans": [
+      "名. 车库"
+    ]
+  },
+  {
+    "name": "l'ascensore",
+    "trans": [
+      "名. 电梯（阳性）"
+    ]
+  },
+  {
+    "name": "il piano",
+    "trans": [
+      "名. 楼层；计划；钢琴"
+    ]
+  },
+  {
+    "name": "la porta",
+    "trans": [
+      "名. 门"
+    ]
+  },
+  {
+    "name": "la finestra",
+    "trans": [
+      "名. 窗户"
+    ]
+  },
+  {
+    "name": "il muro",
+    "trans": [
+      "名. 墙"
+    ]
+  },
+  {
+    "name": "il pavimento",
+    "trans": [
+      "名. 地板"
+    ]
+  },
+  {
+    "name": "il tetto",
+    "trans": [
+      "名. 屋顶"
+    ]
+  },
+  {
+    "name": "la chiave",
+    "trans": [
+      "名. 钥匙"
+    ]
+  },
+  {
+    "name": "l'affitto",
+    "trans": [
+      "名. 房租；出租（阳性）"
+    ]
+  },
+  {
+    "name": "affittare",
+    "trans": [
+      "动. 租"
+    ]
+  },
+  {
+    "name": "traslocare",
+    "trans": [
+      "动. 搬家"
+    ]
+  },
+  {
+    "name": "il trasloco",
+    "trans": [
+      "名. 搬家"
+    ]
+  },
+  {
+    "name": "il proprietario",
+    "trans": [
+      "名. 房东；业主（阴性 -a）"
+    ]
+  },
+  {
+    "name": "l'inquilino",
+    "trans": [
+      "名. 房客（阴性 -a）"
+    ]
+  },
+  {
+    "name": "il contratto",
+    "trans": [
+      "名. 合同"
+    ]
+  },
+  {
+    "name": "il condominio",
+    "trans": [
+      "名. 公寓楼；业主共有"
+    ]
+  },
+  {
+    "name": "le spese",
+    "trans": [
+      "名. 费用，开销（复数）"
+    ]
+  },
+  {
+    "name": "arredato",
+    "trans": [
+      "形. 带家具的"
+    ]
+  },
+  {
+    "name": "i mobili",
+    "trans": [
+      "名. 家具（复数）"
+    ]
+  },
+  {
+    "name": "il tavolo",
+    "trans": [
+      "名. 桌子"
+    ]
+  },
+  {
+    "name": "la sedia",
+    "trans": [
+      "名. 椅子"
+    ]
+  },
+  {
+    "name": "il letto",
+    "trans": [
+      "名. 床"
+    ]
+  },
+  {
+    "name": "il divano",
+    "trans": [
+      "名. 沙发"
+    ]
+  },
+  {
+    "name": "l'armadio",
+    "trans": [
+      "名. 衣柜（阳性）"
+    ]
+  },
+  {
+    "name": "lo specchio",
+    "trans": [
+      "名. 镜子（复数 -chi）"
+    ]
+  },
+  {
+    "name": "la lampada",
+    "trans": [
+      "名. 灯"
+    ]
+  },
+  {
+    "name": "il materasso",
+    "trans": [
+      "名. 床垫"
+    ]
+  },
+  {
+    "name": "il cuscino",
+    "trans": [
+      "名. 枕头，靠垫"
+    ]
+  },
+  {
+    "name": "la coperta",
+    "trans": [
+      "名. 毯子"
+    ]
+  },
+  {
+    "name": "il lenzuolo",
+    "trans": [
+      "名. 床单（复数常为 le lenzuola）"
+    ]
+  },
+  {
+    "name": "il frigorifero",
+    "trans": [
+      "名. 冰箱"
+    ]
+  },
+  {
+    "name": "il forno",
+    "trans": [
+      "名. 烤箱"
+    ]
+  },
+  {
+    "name": "il microonde",
+    "trans": [
+      "名. 微波炉"
+    ]
+  },
+  {
+    "name": "la lavatrice",
+    "trans": [
+      "名. 洗衣机"
+    ]
+  },
+  {
+    "name": "la lavastoviglie",
+    "trans": [
+      "名. 洗碗机"
+    ]
+  },
+  {
+    "name": "il televisore",
+    "trans": [
+      "名. 电视机"
+    ]
+  },
+  {
+    "name": "la doccia",
+    "trans": [
+      "名. 淋浴（复数 -ce）"
+    ]
+  },
+  {
+    "name": "la vasca",
+    "trans": [
+      "名. 浴缸"
+    ]
+  },
+  {
+    "name": "il lavandino",
+    "trans": [
+      "名. 洗手池，水槽"
+    ]
+  },
+  {
+    "name": "il rubinetto",
+    "trans": [
+      "名. 水龙头"
+    ]
+  },
+  {
+    "name": "il gabinetto",
+    "trans": [
+      "名. 厕所，马桶"
+    ]
+  },
+  {
+    "name": "il riscaldamento",
+    "trans": [
+      "名. 暖气"
+    ]
+  },
+  {
+    "name": "l'aria condizionata",
+    "trans": [
+      "名. 空调，冷气"
+    ]
+  },
+  {
+    "name": "il campanello",
+    "trans": [
+      "名. 门铃"
+    ]
+  },
+  {
+    "name": "la presa",
+    "trans": [
+      "名. 插座"
+    ]
+  },
+  {
+    "name": "la spina",
+    "trans": [
+      "名. 插头；刺"
+    ]
+  },
+  {
+    "name": "la lampadina",
+    "trans": [
+      "名. 灯泡"
+    ]
+  },
+  {
+    "name": "il guasto",
+    "trans": [
+      "名. 故障"
+    ]
+  },
+  {
+    "name": "riparare",
+    "trans": [
+      "动. 修理"
+    ]
+  },
+  {
+    "name": "l'idraulico",
+    "trans": [
+      "名. 水管工"
+    ]
+  },
+  {
+    "name": "l'elettricista",
+    "trans": [
+      "名. 电工（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il falegname",
+    "trans": [
+      "名. 木匠"
+    ]
+  },
+  {
+    "name": "il muratore",
+    "trans": [
+      "名. 泥瓦匠，建筑工人"
+    ]
+  },
+  {
+    "name": "la bolletta",
+    "trans": [
+      "名. 账单（水电费）"
+    ]
+  },
+  {
+    "name": "il contatore",
+    "trans": [
+      "名. （水电）表"
+    ]
+  },
+  {
+    "name": "rumoroso",
+    "trans": [
+      "形. 吵闹的"
+    ]
+  },
+  {
+    "name": "luminoso",
+    "trans": [
+      "形. 明亮的"
+    ]
+  },
+  {
+    "name": "accogliente",
+    "trans": [
+      "形. 温馨的，舒适的"
+    ]
+  },
+  {
+    "name": "il monolocale",
+    "trans": [
+      "名. 单间公寓"
+    ]
+  },
+  {
+    "name": "la mansarda",
+    "trans": [
+      "名. 阁楼房"
+    ]
+  },
+  {
+    "name": "ristrutturare",
+    "trans": [
+      "动. 翻修"
+    ]
+  },
+  {
+    "name": "la serratura",
+    "trans": [
+      "名. 锁"
+    ]
+  },
+  {
+    "name": "il citofono",
+    "trans": [
+      "名. 对讲门铃"
+    ]
+  },
+  {
+    "name": "il cassonetto",
+    "trans": [
+      "名. 街边大垃圾桶"
+    ]
+  },
+  {
+    "name": "la caldaia",
+    "trans": [
+      "名. 锅炉，热水器"
+    ]
+  },
+  {
+    "name": "il termosifone",
+    "trans": [
+      "名. 暖气片"
+    ]
+  },
+  {
+    "name": "il soffitto",
+    "trans": [
+      "名. 天花板"
+    ]
+  },
+  {
+    "name": "la piastrella",
+    "trans": [
+      "名. 瓷砖"
+    ]
+  },
+  {
+    "name": "la tapparella",
+    "trans": [
+      "名. 卷帘窗"
+    ]
+  },
+  {
+    "name": "l'interruttore",
+    "trans": [
+      "名. 开关"
+    ]
+  },
+  {
+    "name": "il trapano",
+    "trans": [
+      "名. 电钻"
+    ]
+  },
+  {
+    "name": "il martello",
+    "trans": [
+      "名. 锤子"
+    ]
+  },
+  {
+    "name": "il chiodo",
+    "trans": [
+      "名. 钉子"
+    ]
+  },
+  {
+    "name": "la vite",
+    "trans": [
+      "名. 螺丝；葡萄藤"
+    ]
+  },
+  {
+    "name": "il cacciavite",
+    "trans": [
+      "名. 螺丝刀"
+    ]
+  },
+  {
+    "name": "la vernice",
+    "trans": [
+      "名. 油漆"
+    ]
+  },
+  {
+    "name": "smontare",
+    "trans": [
+      "动. 拆开"
+    ]
+  },
+  {
+    "name": "il ventilatore",
+    "trans": [
+      "名. 电风扇"
+    ]
+  },
+  {
+    "name": "la stufa",
+    "trans": [
+      "名. 炉子"
+    ]
+  },
+  {
+    "name": "il detersivo",
+    "trans": [
+      "名. 洗涤剂"
+    ]
+  },
+  {
+    "name": "la spugna",
+    "trans": [
+      "名. 海绵"
+    ]
+  },
+  {
+    "name": "il bucato",
+    "trans": [
+      "名. 要洗的衣服，洗衣"
+    ]
+  },
+  {
+    "name": "arredare",
+    "trans": [
+      "动. 布置家具，装修"
+    ]
+  },
+  {
+    "name": "svuotare",
+    "trans": [
+      "动. 倒空"
+    ]
+  },
+  {
+    "name": "pulire",
+    "trans": [
+      "动. 打扫，弄干净（变位带 -isc-）"
+    ]
+  },
+  {
+    "name": "spolverare",
+    "trans": [
+      "动. 掸灰"
+    ]
+  },
+  {
+    "name": "spazzare",
+    "trans": [
+      "动. 扫地"
+    ]
+  },
+  {
+    "name": "l'aspirapolvere",
+    "trans": [
+      "名. 吸尘器"
+    ]
+  },
+  {
+    "name": "la spazzatura",
+    "trans": [
+      "名. 垃圾"
+    ]
+  },
+  {
+    "name": "la raccolta differenziata",
+    "trans": [
+      "名. 垃圾分类"
+    ]
+  },
+  {
+    "name": "il vicino",
+    "trans": [
+      "名. 邻居"
+    ]
+  },
+  {
+    "name": "il quartiere",
+    "trans": [
+      "名. 街区"
+    ]
+  },
+  {
+    "name": "la periferia",
+    "trans": [
+      "名. 郊区"
+    ]
+  },
+  {
+    "name": "il centro",
+    "trans": [
+      "名. 市中心；中心"
+    ]
+  }
+]

@@ -102,7 +102,7 @@ export const isShowFingersAtom = atomWithSafeStorage('isShowFingers', readStored
 
 /** The languages that are typed with the keys of a Latin keyboard. Korean has a keyboard of its own. */
 export const canShowFingersAtom = atom((get) =>
-  ['en', 'code', 'romaji', 'de', 'fr', 'es', 'id'].includes(get(currentDictInfoAtom).language),
+  ['en', 'code', 'romaji', 'de', 'fr', 'es', 'it', 'pt', 'id'].includes(get(currentDictInfoAtom).language),
 )
 export const isShowingFingersAtom = atom((get) => get(isShowFingersAtom) && get(canShowFingersAtom))
 
@@ -201,7 +201,7 @@ export const chapterReviewAtom = atom<{
 } | null>(null)
 
 /** The languages whose words are read aloud as they are spelled, and typed with letters. */
-const LISTENING_LANGUAGES = ['en', 'de', 'fr', 'es', 'ko', 'ru', 'id', 'romaji']
+const LISTENING_LANGUAGES = ['en', 'de', 'fr', 'es', 'it', 'pt', 'ko', 'ru', 'id', 'romaji']
 
 /** The daily review asks for the meaning. A word that is only heard does not show that the user knows it. */
 export const canListenAtom = atom(

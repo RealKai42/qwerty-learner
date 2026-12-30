@@ -546,7 +546,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
             )}
             <PhoneWord
               typing={typing}
-              lang={typing.isHangul ? 'ko' : hasLatinAccents(language) || language === 'ru' ? language : 'en'}
+              lang={typing.isHangul ? 'ko' : hasLatinAccents(language) || language === 'ru' || language === 'id' ? language : 'en'}
               version={version}
               stress={language === 'ru' ? word.notation : undefined}
               width={wordWidth}

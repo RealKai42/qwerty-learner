@@ -1404,7 +1404,7 @@ test.describe('beside the words', () => {
     expect(await readSentence(page)).toBe(SENTENCES[80])
   })
 
-  test('a dictionary of another language says that sentences are for English', async ({ page }) => {
+  test('a dictionary of another language says that only English sentences can be typed', async ({ page }) => {
     await page.addInitScript(() => localStorage.setItem('currentDict', '"japanese001"'))
     await page.goto('/sentences')
     await expect(page.getByText('打句子现在只支持英语')).toBeVisible()

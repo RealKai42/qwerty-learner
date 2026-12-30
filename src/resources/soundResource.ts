@@ -91,6 +91,24 @@ export const LANG_PRON_MAP: LanguagePronunciationMap = {
       },
     ],
   },
+  it: {
+    defaultPronIndex: 0,
+    pronunciation: [
+      {
+        name: '意大利语',
+        pron: 'it',
+      },
+    ],
+  },
+  pt: {
+    defaultPronIndex: 0,
+    pronunciation: [
+      {
+        name: '葡萄牙语',
+        pron: 'pt',
+      },
+    ],
+  },
   romaji: {
     defaultPronIndex: 0,
     pronunciation: [

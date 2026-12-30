@@ -3,7 +3,7 @@ import { pronunciationConfigAtom, pronunciationIsOpenAtom } from '@/store'
 import type { PronunciationType } from '@/typings'
 import { toEnglishAccent } from '@/utils/englishAccent'
 import { kanaReading } from '@/utils/kana'
-import { toSoundFile, toSpoken } from '@/utils/spokenWord'
+import { SITE_SOUND_LANGUAGES, toSoundFile, toSpoken } from '@/utils/spokenWord'
 import { hasVoice, speakText, stopSpeaking, unlockVoice } from '@/utils/systemVoice'
 import { Howl } from 'howler'
 import { useAtomValue } from 'jotai'
@@ -16,6 +16,10 @@ const VOICE_LOCALES: Partial<Record<Exclude<PronunciationType, false>, string>> 
   de: 'de-DE',
   fr: 'fr-FR',
   es: 'es-ES',
+  it: 'it-IT',
+  // The dictionary has the spelling of Portugal. The voices of Brazil sound different.
+  pt: 'pt-PT',
+  id: 'id-ID',
   ko: 'ko-KR',
   ru: 'ru-RU',
 }
@@ -61,6 +65,10 @@ export function generateWordSoundSrc(word: string, pronunciation: Exclude<Pronun
       return `${pronunciationApi}${spoken}&le=fr`
     case 'es':
       return `${pronunciationApi}${spoken}&le=es`
+    case 'it':
+      return `${pronunciationApi}${spoken}&le=it`
+    case 'pt':
+      return `${pronunciationApi}${spoken}&le=pt`
     case 'hapin':
     case 'kk':
       return `${pronunciationApi}${spoken}&le=ru` // 有道不支持哈萨克语, 暂时用俄语发音兜底
@@ -111,7 +119,7 @@ type Sounds = { src: string; fallback: string; replaced?: string }
 /** The sound to begin with, and the one to try when Youdao does not have it. */
 function chooseSounds(word: string, type: PronunciationType, notation?: string): Sounds {
   const src = generateWordSoundSrc(word, type, notation)
-  if ((type === 'de' || type === 'fr' || type === 'es' || type === 'ru') && src) {
+  if (type && SITE_SOUND_LANGUAGES.has(type) && src) {
     const own = `${import.meta.env.BASE_URL}sounds/${type}/${toSoundFile(toSpoken(word, type))}`
     return missingSounds.has(src) ? { src: own, fallback: '', replaced: src } : { src, fallback: own, replaced: src }
   }
