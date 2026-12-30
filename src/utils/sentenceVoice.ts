@@ -67,8 +67,8 @@ export function subscribeToVoiceMode(listener: () => void) {
 export const getVoiceMode = () => mode
 
 /** Another language has other voices, and other sounds of words. */
-export function setVoiceLanguage(language: LanguageType) {
-  const next = LOCALES[language] ?? 'en-US'
+export function setVoiceLanguage(language: LanguageType, isBrazilian = false) {
+  const next = isBrazilian ? 'pt-BR' : (LOCALES[language] ?? 'en-US')
   setWordLanguage(language)
   if (next === locale) return
   stopReading()

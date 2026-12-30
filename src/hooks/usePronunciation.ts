@@ -19,6 +19,7 @@ const VOICE_LOCALES: Partial<Record<Exclude<PronunciationType, false>, string>> 
   it: 'it-IT',
   // The dictionary has the spelling of Portugal. The voices of Brazil sound different.
   pt: 'pt-PT',
+  'pt-br': 'pt-BR',
   id: 'id-ID',
   ko: 'ko-KR',
 }
@@ -41,6 +42,9 @@ export function speakWord(word: string, type: PronunciationType, options: VoiceO
   speakText(toSpoken(word, type), { ...options, locale })
   return true
 }
+
+/** The address of a sound that is on this site. */
+const getOwnSound = (spoken: string, type: string) => `${import.meta.env.BASE_URL}sounds/${type}/${toSoundFile(spoken)}`
 
 export function generateWordSoundSrc(word: string, pronunciation: Exclude<PronunciationType, false>, notation?: string): string {
   const cleaned = toSpoken(word, pronunciation)
@@ -68,6 +72,9 @@ export function generateWordSoundSrc(word: string, pronunciation: Exclude<Pronun
       return `${pronunciationApi}${spoken}&le=it`
     case 'pt':
       return `${pronunciationApi}${spoken}&le=pt`
+    // Youdao only has the accent of Portugal.
+    case 'pt-br':
+      return getOwnSound(spoken, 'pt-br')
     case 'hapin':
     case 'kk':
       return `${pronunciationApi}${spoken}&le=ru` // 有道不支持哈萨克语, 暂时用俄语发音兜底
@@ -117,7 +124,7 @@ type Sounds = { src: string; fallback: string; replaced?: string }
 function chooseSounds(word: string, type: PronunciationType, notation?: string): Sounds {
   const src = generateWordSoundSrc(word, type, notation)
   if (type && SITE_SOUND_LANGUAGES.has(type) && src) {
-    const own = `${import.meta.env.BASE_URL}sounds/${type}/${toSoundFile(toSpoken(word, type))}`
+    const own = getOwnSound(toSpoken(word, type), type)
     return missingSounds.has(src) ? { src: own, fallback: '', replaced: src } : { src, fallback: own, replaced: src }
   }
   // Youdao has らけっと but not ラケット. Retry a rejected notation as romaji.

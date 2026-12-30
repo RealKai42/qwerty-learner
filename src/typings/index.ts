@@ -2,7 +2,8 @@ import type { ChapterStats } from '@/pages/Typing/store/type'
 
 export * from './resource'
 
-export type PronunciationType = 'us' | 'uk' | 'romaji' | 'zh' | 'ja' | 'de' | 'fr' | 'es' | 'it' | 'pt' | 'hapin' | 'kk' | 'id' | 'ko'
+export type PronunciationType =
+  'us' | 'uk' | 'romaji' | 'zh' | 'ja' | 'de' | 'fr' | 'es' | 'it' | 'pt' | 'pt-br' | 'hapin' | 'kk' | 'id' | 'ko'
 export type PhoneticType = 'us' | 'uk' | 'romaji' | 'zh' | 'ja' | 'de' | 'fr' | 'es' | 'it' | 'pt' | 'hapin' | 'kk' | 'id' | 'ko'
 export type LanguageType = 'en' | 'romaji' | 'zh' | 'ja' | 'code' | 'de' | 'fr' | 'es' | 'it' | 'pt' | 'kk' | 'hapin' | 'id' | 'ko'
 export type LanguageCategoryType = 'en' | 'ja' | 'de' | 'fr' | 'es' | 'it' | 'pt' | 'code' | 'kk' | 'id' | 'ko'
@@ -20,6 +21,7 @@ export const PRONUNCIATION_PHONETIC_MAP: Pronunciation2PhoneticMap = {
   es: 'es',
   it: 'it',
   pt: 'pt',
+  'pt-br': 'pt',
   hapin: 'hapin',
   kk: 'kk',
   id: 'id',

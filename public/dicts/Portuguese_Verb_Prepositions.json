@@ -1,0 +1,2390 @@
+[
+  {
+    "name": "gostar de",
+    "trans": [
+      "短语. 喜欢（接人、接事、接动词原形都要带介词）"
+    ]
+  },
+  {
+    "name": "pensar em",
+    "trans": [
+      "短语. 想着，惦记；考虑（接人、事，或想做的事）"
+    ]
+  },
+  {
+    "name": "pensar de",
+    "trans": [
+      "短语. 对人或事有什么看法（多用在问句里）"
+    ]
+  },
+  {
+    "name": "sonhar com",
+    "trans": [
+      "短语. 梦见；梦想得到（接人、事、动词原形）"
+    ]
+  },
+  {
+    "name": "falar com",
+    "trans": [
+      "短语. 跟（某人）说话"
+    ]
+  },
+  {
+    "name": "falar de",
+    "trans": [
+      "短语. 谈到，讲（某人、某事）"
+    ]
+  },
+  {
+    "name": "falar em",
+    "trans": [
+      "短语. 提起（一句带过）；说起打算（做某事）"
+    ]
+  },
+  {
+    "name": "falar sobre",
+    "trans": [
+      "短语. 就（某个题目）发言，讨论（比较正式）"
+    ]
+  },
+  {
+    "name": "contar com",
+    "trans": [
+      "短语. 指望，依靠（接人）；预计会有（接事）"
+    ]
+  },
+  {
+    "name": "contar a",
+    "trans": [
+      "短语. 讲给（某人）听"
+    ]
+  },
+  {
+    "name": "dar a",
+    "trans": [
+      "短语. 把（东西）给（某人）"
+    ]
+  },
+  {
+    "name": "dar com",
+    "trans": [
+      "短语. 碰见，撞见（接人）；找到（接地方）"
+    ]
+  },
+  {
+    "name": "dar para",
+    "trans": [
+      "短语. 够用，可以用来（接人、动词原形）；朝向（接地方）"
+    ]
+  },
+  {
+    "name": "dar por",
+    "trans": [
+      "短语. 察觉到，注意到（接人、事）"
+    ]
+  },
+  {
+    "name": "dar em",
+    "trans": [
+      "短语. 结果变成，落得（常说没有结果）"
+    ]
+  },
+  {
+    "name": "dar-se com",
+    "trans": [
+      "短语. 跟（某人）合得来，有来往"
+    ]
+  },
+  {
+    "name": "dar cabo de",
+    "trans": [
+      "短语. 弄坏，毁掉（口语；接物、事）"
+    ]
+  },
+  {
+    "name": "dar início a",
+    "trans": [
+      "短语. 开始，启动（正式；接活动、会议）"
+    ]
+  },
+  {
+    "name": "acabar de",
+    "trans": [
+      "短语. 刚刚（做完；接动词原形）"
+    ]
+  },
+  {
+    "name": "acabar por",
+    "trans": [
+      "短语. 最后还是（做了；接动词原形）"
+    ]
+  },
+  {
+    "name": "acabar com",
+    "trans": [
+      "短语. 终止，取消（接事）；跟（某人）分手"
+    ]
+  },
+  {
+    "name": "acabar em",
+    "trans": [
+      "短语. 以（某种结局）收场"
+    ]
+  },
+  {
+    "name": "passar a",
+    "trans": [
+      "短语. 从此开始，改成（做某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "passar por",
+    "trans": [
+      "短语. 路过（接地方）；经历（接困难）；被当成（接人、身份）"
+    ]
+  },
+  {
+    "name": "passar para",
+    "trans": [
+      "短语. 转到，挪到（另一处、另一方面、另一天）"
+    ]
+  },
+  {
+    "name": "passar de",
+    "trans": [
+      "短语. 超过（接数量、时间）"
+    ]
+  },
+  {
+    "name": "passar em",
+    "trans": [
+      "短语. 通过（考试；葡萄牙说通过某门课时也用 a）"
+    ]
+  },
+  {
+    "name": "ficar com",
+    "trans": [
+      "短语. 留下，收下，归自己（接物）；开始觉得（冷、饿等）"
+    ]
+  },
+  {
+    "name": "ficar de",
+    "trans": [
+      "短语. 约好，答应（做某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "ficar por",
+    "trans": [
+      "短语. 还没（做），没做成（接动词原形）；停在（某一步）"
+    ]
+  },
+  {
+    "name": "ficar em",
+    "trans": [
+      "短语. 留在，住在（接地方）；位于"
+    ]
+  },
+  {
+    "name": "ficar a",
+    "trans": [
+      "短语. 留下来继续，一直（做某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "ficar para",
+    "trans": [
+      "短语. 推到，留到（以后；接时间）"
+    ]
+  },
+  {
+    "name": "ficar sem",
+    "trans": [
+      "短语. 用光了，丢了（接物）"
+    ]
+  },
+  {
+    "name": "estar a",
+    "trans": [
+      "短语. 正在（做某事；接动词原形；巴西用 -ndo）"
+    ]
+  },
+  {
+    "name": "estar para",
+    "trans": [
+      "短语. 眼看就要，快要（做某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "estar por",
+    "trans": [
+      "短语. 还有待，还没（做；接动词原形）"
+    ]
+  },
+  {
+    "name": "estar com",
+    "trans": [
+      "短语. 感到（冷、饿、急；接名词）；跟（某人）在一起"
+    ]
+  },
+  {
+    "name": "estar de",
+    "trans": [
+      "短语. 处在（休假、值班、病休）中（接名词）"
+    ]
+  },
+  {
+    "name": "andar a",
+    "trans": [
+      "短语. 最近一直在（做某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "andar de",
+    "trans": [
+      "短语. 坐，骑（交通工具）"
+    ]
+  },
+  {
+    "name": "andar com",
+    "trans": [
+      "短语. 随身带着（接物）；跟（某人）来往、谈恋爱"
+    ]
+  },
+  {
+    "name": "ir a",
+    "trans": [
+      "短语. 去（一会儿就回来；接地方；巴西口语用 em）"
+    ]
+  },
+  {
+    "name": "ir para",
+    "trans": [
+      "短语. 去（长住，或去了就不走；接地方）"
+    ]
+  },
+  {
+    "name": "ir de",
+    "trans": [
+      "短语. 坐（某种交通工具）去"
+    ]
+  },
+  {
+    "name": "ir com",
+    "trans": [
+      "短语. 跟（某人）一起去；跟（某物）相配"
+    ]
+  },
+  {
+    "name": "ir ter com",
+    "trans": [
+      "短语. 去找（某人），去跟人会合"
+    ]
+  },
+  {
+    "name": "vir de",
+    "trans": [
+      "短语. 从（某地）来；来自"
+    ]
+  },
+  {
+    "name": "vir a",
+    "trans": [
+      "短语. 后来竟，终于（发生；接动词原形）；来到（接地方）"
+    ]
+  },
+  {
+    "name": "chegar a",
+    "trans": [
+      "短语. 到达（接地方；巴西口语用 em）；甚至到了（做某事的地步）"
+    ]
+  },
+  {
+    "name": "chegar para",
+    "trans": [
+      "短语. 足够（接人、事；常说吃的、钱）"
+    ]
+  },
+  {
+    "name": "partir de",
+    "trans": [
+      "短语. 从（某地）出发"
+    ]
+  },
+  {
+    "name": "partir para",
+    "trans": [
+      "短语. 动身前往（接目的地）"
+    ]
+  },
+  {
+    "name": "sair de",
+    "trans": [
+      "短语. 离开，从（某处）出来（不能直接接地方）"
+    ]
+  },
+  {
+    "name": "sair com",
+    "trans": [
+      "短语. 跟（某人）出去玩，约会"
+    ]
+  },
+  {
+    "name": "sair a",
+    "trans": [
+      "短语. 长得像，脾气像（家里长辈；接人）"
+    ]
+  },
+  {
+    "name": "voltar a",
+    "trans": [
+      "短语. 又一次，重新（做某事；接动词原形）；回到（接地方）"
+    ]
+  },
+  {
+    "name": "voltar de",
+    "trans": [
+      "短语. 从（某地）回来"
+    ]
+  },
+  {
+    "name": "voltar para",
+    "trans": [
+      "短语. 回（家、老家，回去就待着；接地方）"
+    ]
+  },
+  {
+    "name": "deixar de",
+    "trans": [
+      "短语. 不再，戒掉（接动词原形）"
+    ]
+  },
+  {
+    "name": "deixar para",
+    "trans": [
+      "短语. 把（事）留到，拖到（以后；接时间）"
+    ]
+  },
+  {
+    "name": "deixar por",
+    "trans": [
+      "短语. 剩下没（做；主语是人；接动词原形）"
+    ]
+  },
+  {
+    "name": "olhar para",
+    "trans": [
+      "短语. 看，望着（接人、物；不能直接接）"
+    ]
+  },
+  {
+    "name": "olhar por",
+    "trans": [
+      "短语. 照看，看护（接人）"
+    ]
+  },
+  {
+    "name": "tratar de",
+    "trans": [
+      "短语. 办理，处理（接事）；照料（接人、动物）"
+    ]
+  },
+  {
+    "name": "tratar por",
+    "trans": [
+      "短语. 用（某个称呼）称呼"
+    ]
+  },
+  {
+    "name": "tratar-se de",
+    "trans": [
+      "短语. 是，说的是（正式；只用单数第三人称）"
+    ]
+  },
+  {
+    "name": "responder a",
+    "trans": [
+      "短语. 回答，回复（接人、问题、邮件）"
+    ]
+  },
+  {
+    "name": "responder por",
+    "trans": [
+      "短语. 为（某人、某事）负责，担保"
+    ]
+  },
+  {
+    "name": "perguntar a",
+    "trans": [
+      "短语. 问（某人；代词用 lhe）"
+    ]
+  },
+  {
+    "name": "perguntar por",
+    "trans": [
+      "短语. 打听，问起（不在场的人）"
+    ]
+  },
+  {
+    "name": "pedir a",
+    "trans": [
+      "短语. 向（某人）要、请求（代词用 lhe）"
+    ]
+  },
+  {
+    "name": "pedir para",
+    "trans": [
+      "短语. 请求让自己（做某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "servir para",
+    "trans": [
+      "短语. 用来（做某事），有…的用处"
+    ]
+  },
+  {
+    "name": "servir de",
+    "trans": [
+      "短语. 充当，当作（接名词，前面不带冠词）"
+    ]
+  },
+  {
+    "name": "servir-se de",
+    "trans": [
+      "短语. 自己取用（吃的）；利用（工具、人）"
+    ]
+  },
+  {
+    "name": "saber de",
+    "trans": [
+      "短语. 听说，有（某人、某事）的消息"
+    ]
+  },
+  {
+    "name": "saber a",
+    "trans": [
+      "短语. 尝起来有…的味道（接名词）"
+    ]
+  },
+  {
+    "name": "cheirar a",
+    "trans": [
+      "短语. 闻起来有…的气味（接名词）"
+    ]
+  },
+  {
+    "name": "faltar a",
+    "trans": [
+      "短语. 缺席，没去（上课、上班、约会）"
+    ]
+  },
+  {
+    "name": "faltar para",
+    "trans": [
+      "短语. 离（某个时间、某件事）还差多久"
+    ]
+  },
+  {
+    "name": "jogar a",
+    "trans": [
+      "短语. 玩（球、牌、棋；葡萄牙用法，巴西不带介词）"
+    ]
+  },
+  {
+    "name": "brincar com",
+    "trans": [
+      "短语. 跟（某人）玩，玩（玩具）；拿来开玩笑"
+    ]
+  },
+  {
+    "name": "brincar a",
+    "trans": [
+      "短语. 玩（某种儿童游戏；葡萄牙用法）"
+    ]
+  },
+  {
+    "name": "tocar em",
+    "trans": [
+      "短语. 碰，摸（接人、物；演奏乐器时不带介词）"
+    ]
+  },
+  {
+    "name": "tocar a",
+    "trans": [
+      "短语. 轮到（某人）；按响（门铃）"
+    ]
+  },
+  {
+    "name": "bater a",
+    "trans": [
+      "短语. 敲（门、窗）"
+    ]
+  },
+  {
+    "name": "bater em",
+    "trans": [
+      "短语. 打（人）；撞上（东西）"
+    ]
+  },
+  {
+    "name": "bater com",
+    "trans": [
+      "短语. 把（身体某处、东西）磕到、撞到"
+    ]
+  },
+  {
+    "name": "começar a",
+    "trans": [
+      "短语. 开始（做某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "começar por",
+    "trans": [
+      "短语. 先从…做起（接事、动词原形）"
+    ]
+  },
+  {
+    "name": "mudar de",
+    "trans": [
+      "短语. 换（同类的另一个；后面的名词不带冠词）"
+    ]
+  },
+  {
+    "name": "mudar para",
+    "trans": [
+      "短语. 改成，换到；搬到（接新的状态、地方）"
+    ]
+  },
+  {
+    "name": "trocar de",
+    "trans": [
+      "短语. 换（衣服、手机、座位；名词不带冠词）"
+    ]
+  },
+  {
+    "name": "trocar por",
+    "trans": [
+      "短语. 拿（这个）换成（那个）"
+    ]
+  },
+  {
+    "name": "trocar com",
+    "trans": [
+      "短语. 跟（某人）对换"
+    ]
+  },
+  {
+    "name": "parar de",
+    "trans": [
+      "短语. 停下不再（做；接动词原形）"
+    ]
+  },
+  {
+    "name": "parar em",
+    "trans": [
+      "短语. 在（某地）停车，停留"
+    ]
+  },
+  {
+    "name": "importar-se de",
+    "trans": [
+      "短语. 介意（做某事；接动词原形；客气地请人帮忙）"
+    ]
+  },
+  {
+    "name": "importar-se com",
+    "trans": [
+      "短语. 在乎，关心（接人、事）"
+    ]
+  },
+  {
+    "name": "meter-se em",
+    "trans": [
+      "短语. 卷进，惹上（麻烦）；掺和（别人的事）"
+    ]
+  },
+  {
+    "name": "meter-se com",
+    "trans": [
+      "短语. 招惹，逗弄（接人）"
+    ]
+  },
+  {
+    "name": "lembrar-se de",
+    "trans": [
+      "短语. 记得，想起（接人、事、动词原形）"
+    ]
+  },
+  {
+    "name": "esquecer-se de",
+    "trans": [
+      "短语. 忘记（自复，接人、事、动词原形；不自复时不带介词）"
+    ]
+  },
+  {
+    "name": "ter de",
+    "trans": [
+      "短语. 必须，得（接动词原形；口语也用 que）"
+    ]
+  },
+  {
+    "name": "haver de",
+    "trans": [
+      "短语. 总有一天会，一定要（表示决心；接动词原形）"
+    ]
+  },
+  {
+    "name": "precisar de",
+    "trans": [
+      "短语. 需要（接人、物、动词原形；不能直接接）"
+    ]
+  },
+  {
+    "name": "necessitar de",
+    "trans": [
+      "短语. 需要（比较正式，用在通知、公文里）"
+    ]
+  },
+  {
+    "name": "depender de",
+    "trans": [
+      "短语. 取决于，要看；依赖（接人、事）"
+    ]
+  },
+  {
+    "name": "desistir de",
+    "trans": [
+      "短语. 放弃（接事、动词原形；不能直接接）"
+    ]
+  },
+  {
+    "name": "prescindir de",
+    "trans": [
+      "短语. 不需要也行，舍弃（正式；接人、物）"
+    ]
+  },
+  {
+    "name": "duvidar de",
+    "trans": [
+      "短语. 怀疑，不相信（接人、事）"
+    ]
+  },
+  {
+    "name": "desconfiar de",
+    "trans": [
+      "短语. 不信任，起疑心（接人、事）"
+    ]
+  },
+  {
+    "name": "rir-se de",
+    "trans": [
+      "短语. 笑（某人、某事）；取笑"
+    ]
+  },
+  {
+    "name": "queixar-se de",
+    "trans": [
+      "短语. 抱怨；说自己（哪里疼）"
+    ]
+  },
+  {
+    "name": "arrepender-se de",
+    "trans": [
+      "短语. 后悔（接事、动词原形）"
+    ]
+  },
+  {
+    "name": "aperceber-se de",
+    "trans": [
+      "短语. 察觉，意识到（接事）"
+    ]
+  },
+  {
+    "name": "aproveitar-se de",
+    "trans": [
+      "短语. 占便宜，利用（多带贬义；接人、弱点）"
+    ]
+  },
+  {
+    "name": "livrar-se de",
+    "trans": [
+      "短语. 摆脱，扔掉（接人、麻烦、旧东西）"
+    ]
+  },
+  {
+    "name": "despedir-se de",
+    "trans": [
+      "短语. 跟（某人）告别；辞掉（工作）"
+    ]
+  },
+  {
+    "name": "aproximar-se de",
+    "trans": [
+      "短语. 走近，接近（接人、地方）"
+    ]
+  },
+  {
+    "name": "afastar-se de",
+    "trans": [
+      "短语. 离开一段距离，走远；疏远"
+    ]
+  },
+  {
+    "name": "separar-se de",
+    "trans": [
+      "短语. 跟（某人）分开，分居"
+    ]
+  },
+  {
+    "name": "divorciar-se de",
+    "trans": [
+      "短语. 跟（某人）离婚（介词不是 com）"
+    ]
+  },
+  {
+    "name": "orgulhar-se de",
+    "trans": [
+      "短语. 为（某人、某事）感到骄傲"
+    ]
+  },
+  {
+    "name": "encarregar-se de",
+    "trans": [
+      "短语. 负责，揽下（某件事；接事、动词原形）"
+    ]
+  },
+  {
+    "name": "cansar-se de",
+    "trans": [
+      "短语. 厌倦，腻了（接人、事、动词原形）"
+    ]
+  },
+  {
+    "name": "fartar-se de",
+    "trans": [
+      "短语. 受够，烦透（口语；接人、事、动词原形）"
+    ]
+  },
+  {
+    "name": "gabar-se de",
+    "trans": [
+      "短语. 吹嘘，夸耀（接事、动词原形）"
+    ]
+  },
+  {
+    "name": "convencer de",
+    "trans": [
+      "短语. 使（某人）相信（接事；劝人做事时介词用 a）"
+    ]
+  },
+  {
+    "name": "convencer a",
+    "trans": [
+      "短语. 说服（某人做某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "acusar de",
+    "trans": [
+      "短语. 指责，指控（某人做了某事）"
+    ]
+  },
+  {
+    "name": "informar de",
+    "trans": [
+      "短语. 把（消息）通知（某人；人是直接宾语；也可用 sobre）"
+    ]
+  },
+  {
+    "name": "proteger de",
+    "trans": [
+      "短语. 保护（某人、某物）不受（伤害；也可用 contra）"
+    ]
+  },
+  {
+    "name": "defender de",
+    "trans": [
+      "短语. 保卫，使（某人）免受（攻击、危险）"
+    ]
+  },
+  {
+    "name": "salvar de",
+    "trans": [
+      "短语. 把（某人）从（危险）中救出来"
+    ]
+  },
+  {
+    "name": "impedir de",
+    "trans": [
+      "短语. 阻止，使（某人）不能（做某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "proibir de",
+    "trans": [
+      "短语. 禁止（某人做某事；人是直接宾语；接动词原形）"
+    ]
+  },
+  {
+    "name": "encher de",
+    "trans": [
+      "短语. 用（某物）装满（也可用 com）"
+    ]
+  },
+  {
+    "name": "cobrir de",
+    "trans": [
+      "短语. 用（某物）盖满，铺满"
+    ]
+  },
+  {
+    "name": "dispor de",
+    "trans": [
+      "短语. 拥有，有（设备、时间）可用（正式）"
+    ]
+  },
+  {
+    "name": "abusar de",
+    "trans": [
+      "短语. 过量（吃、喝、用）；滥用（信任、权力）"
+    ]
+  },
+  {
+    "name": "gozar de",
+    "trans": [
+      "短语. 享有（名声、健康、权利；正式）"
+    ]
+  },
+  {
+    "name": "gozar com",
+    "trans": [
+      "短语. 取笑，拿（某人）开涮（葡萄牙口语）"
+    ]
+  },
+  {
+    "name": "resultar de",
+    "trans": [
+      "短语. 是由…造成的（接原因）"
+    ]
+  },
+  {
+    "name": "resultar em",
+    "trans": [
+      "短语. 导致，结果是（接结果）"
+    ]
+  },
+  {
+    "name": "nascer de",
+    "trans": [
+      "短语. 源自，由…产生"
+    ]
+  },
+  {
+    "name": "fazer parte de",
+    "trans": [
+      "短语. 属于，是（团体、整体）的一员"
+    ]
+  },
+  {
+    "name": "tomar conta de",
+    "trans": [
+      "短语. 看管，照看（接人、店、东西）"
+    ]
+  },
+  {
+    "name": "cuidar de",
+    "trans": [
+      "短语. 照顾，爱护（接人、动物、物）"
+    ]
+  },
+  {
+    "name": "fazer de",
+    "trans": [
+      "短语. 扮演（角色）；装作（傻、不知道等）"
+    ]
+  },
+  {
+    "name": "sofrer de",
+    "trans": [
+      "短语. 患有（长期的病）"
+    ]
+  },
+  {
+    "name": "morrer de",
+    "trans": [
+      "短语. 死于（病）；（饿、累、怕）得要命"
+    ]
+  },
+  {
+    "name": "morrer por",
+    "trans": [
+      "短语. 极想得到，馋（接物、动词原形；口语）；为…而死"
+    ]
+  },
+  {
+    "name": "recuperar de",
+    "trans": [
+      "短语. 从（病、打击）中恢复过来"
+    ]
+  },
+  {
+    "name": "discordar de",
+    "trans": [
+      "短语. 不同意（接人、意见）"
+    ]
+  },
+  {
+    "name": "concordar com",
+    "trans": [
+      "短语. 同意，赞成（接人、意见）"
+    ]
+  },
+  {
+    "name": "viver de",
+    "trans": [
+      "短语. 靠（工作、收入）过活"
+    ]
+  },
+  {
+    "name": "viver com",
+    "trans": [
+      "短语. 跟（某人）一起住；靠（多少钱）过日子"
+    ]
+  },
+  {
+    "name": "cair de",
+    "trans": [
+      "短语. 从（高处）掉下来"
+    ]
+  },
+  {
+    "name": "cair em",
+    "trans": [
+      "短语. 掉进；上（当）"
+    ]
+  },
+  {
+    "name": "fugir de",
+    "trans": [
+      "短语. 逃离，躲开（接人、地方、危险）"
+    ]
+  },
+  {
+    "name": "fugir a",
+    "trans": [
+      "短语. 逃避（责任、税、问题）"
+    ]
+  },
+  {
+    "name": "aprender a",
+    "trans": [
+      "短语. 学会，学着（做某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "aprender com",
+    "trans": [
+      "短语. 向（某人）学，从（错误）中吸取教训"
+    ]
+  },
+  {
+    "name": "ensinar a",
+    "trans": [
+      "短语. 教（某人做某事；接动词原形）；教给（某人）"
+    ]
+  },
+  {
+    "name": "ajudar a",
+    "trans": [
+      "短语. 帮（某人做某事；接动词原形；人直接接，不带介词）"
+    ]
+  },
+  {
+    "name": "ajudar em",
+    "trans": [
+      "短语. 在（某件事）上帮忙（接事）"
+    ]
+  },
+  {
+    "name": "obrigar a",
+    "trans": [
+      "短语. 强迫，迫使（某人做某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "levar a",
+    "trans": [
+      "短语. 促使，使得（某人做某事）；把（人、物）带到"
+    ]
+  },
+  {
+    "name": "condenar a",
+    "trans": [
+      "短语. 判处（刑罚；接事、动词原形）"
+    ]
+  },
+  {
+    "name": "autorizar a",
+    "trans": [
+      "短语. 准许（某人做某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "atrever-se a",
+    "trans": [
+      "短语. 敢，竟敢（做某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "arriscar-se a",
+    "trans": [
+      "短语. 冒着…的风险（接动词原形、坏结果）"
+    ]
+  },
+  {
+    "name": "recusar-se a",
+    "trans": [
+      "短语. 拒绝，就是不肯（做某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "limitar-se a",
+    "trans": [
+      "短语. 只是，仅仅（做某事；接动词原形、名词）"
+    ]
+  },
+  {
+    "name": "pôr-se a",
+    "trans": [
+      "短语. 忽然动手，一下子开始（做某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "habituar-se a",
+    "trans": [
+      "短语. 习惯，适应（接事、动词原形）"
+    ]
+  },
+  {
+    "name": "acostumar-se a",
+    "trans": [
+      "短语. 习惯，渐渐适应（巴西更常说；也可用 com）"
+    ]
+  },
+  {
+    "name": "adaptar-se a",
+    "trans": [
+      "短语. 适应，融入（新环境、新情况）"
+    ]
+  },
+  {
+    "name": "dedicar-se a",
+    "trans": [
+      "短语. 从事，把时间花在（接工作、爱好、人）"
+    ]
+  },
+  {
+    "name": "candidatar-se a",
+    "trans": [
+      "短语. 申请，应聘（职位、奖学金）；竞选"
+    ]
+  },
+  {
+    "name": "juntar-se a",
+    "trans": [
+      "短语. 加入，跟（某些人）凑到一起"
+    ]
+  },
+  {
+    "name": "referir-se a",
+    "trans": [
+      "短语. 指的是，说的是（接人、事）"
+    ]
+  },
+  {
+    "name": "dirigir-se a",
+    "trans": [
+      "短语. 前往（窗口、柜台）；对（某人）说话（正式）"
+    ]
+  },
+  {
+    "name": "opor-se a",
+    "trans": [
+      "短语. 反对（正式；接事、人）"
+    ]
+  },
+  {
+    "name": "destinar-se a",
+    "trans": [
+      "短语. 专供，面向（接人、用途）"
+    ]
+  },
+  {
+    "name": "assistir a",
+    "trans": [
+      "短语. 观看（演出、比赛），旁听（课；巴西口语直接接）"
+    ]
+  },
+  {
+    "name": "obedecer a",
+    "trans": [
+      "短语. 听从，遵守（接人、规定；不能直接接）"
+    ]
+  },
+  {
+    "name": "pertencer a",
+    "trans": [
+      "短语. 属于，归（某人、某团体）所有"
+    ]
+  },
+  {
+    "name": "resistir a",
+    "trans": [
+      "短语. 抵挡住，忍住（诱惑、压力）；经得起"
+    ]
+  },
+  {
+    "name": "sobreviver a",
+    "trans": [
+      "短语. 从（事故、灾难）中活下来"
+    ]
+  },
+  {
+    "name": "agradar a",
+    "trans": [
+      "短语. 使（某人）满意，讨（某人）喜欢"
+    ]
+  },
+  {
+    "name": "reagir a",
+    "trans": [
+      "短语. 对（事、药、消息）作出反应"
+    ]
+  },
+  {
+    "name": "recorrer a",
+    "trans": [
+      "短语. 求助于，动用（接人、办法、银行）"
+    ]
+  },
+  {
+    "name": "aderir a",
+    "trans": [
+      "短语. 加入（计划、罢工、组织）"
+    ]
+  },
+  {
+    "name": "renunciar a",
+    "trans": [
+      "短语. 放弃，辞去（权利、职位；正式）"
+    ]
+  },
+  {
+    "name": "ceder a",
+    "trans": [
+      "短语. 屈服于（压力、要求）；让给（某人）"
+    ]
+  },
+  {
+    "name": "corresponder a",
+    "trans": [
+      "短语. 与…相符，对应于（接事、期望）"
+    ]
+  },
+  {
+    "name": "equivaler a",
+    "trans": [
+      "短语. 等于，相当于（接数量、事）"
+    ]
+  },
+  {
+    "name": "ligar a",
+    "trans": [
+      "短语. 给（某人）打电话（巴西介词用 para）；理会"
+    ]
+  },
+  {
+    "name": "telefonar a",
+    "trans": [
+      "短语. 给（某人）打电话（比 ligar 正式一点；代词用 lhe）"
+    ]
+  },
+  {
+    "name": "escrever a",
+    "trans": [
+      "短语. 给（某人）写信、写邮件（巴西多用 para）"
+    ]
+  },
+  {
+    "name": "mandar a",
+    "trans": [
+      "短语. 寄给，发给（某人；代词用 lhe）"
+    ]
+  },
+  {
+    "name": "dizer a",
+    "trans": [
+      "短语. 告诉，对（某人）说（代词用 lhe）"
+    ]
+  },
+  {
+    "name": "mostrar a",
+    "trans": [
+      "短语. 给（某人）看（代词用 lhe）"
+    ]
+  },
+  {
+    "name": "explicar a",
+    "trans": [
+      "短语. 给（某人）讲清楚（代词用 lhe）"
+    ]
+  },
+  {
+    "name": "emprestar a",
+    "trans": [
+      "短语. 借给（某人；方向是借出去）"
+    ]
+  },
+  {
+    "name": "oferecer a",
+    "trans": [
+      "短语. 送给（某人；葡萄牙送礼常说）"
+    ]
+  },
+  {
+    "name": "vender a",
+    "trans": [
+      "短语. 卖给（某人）"
+    ]
+  },
+  {
+    "name": "comprar a",
+    "trans": [
+      "短语. 从（某人）那里买；给（某人）买"
+    ]
+  },
+  {
+    "name": "roubar a",
+    "trans": [
+      "短语. 从（某人）那里偷走、抢走（代词用 lhe）"
+    ]
+  },
+  {
+    "name": "pagar a",
+    "trans": [
+      "短语. 付钱给（某人；付的钱、账单直接接）"
+    ]
+  },
+  {
+    "name": "agradecer a",
+    "trans": [
+      "短语. 向（某人）道谢（人不能直接接，谢的事直接接）"
+    ]
+  },
+  {
+    "name": "perdoar a",
+    "trans": [
+      "短语. 原谅（某人；代词用 lhe）"
+    ]
+  },
+  {
+    "name": "mentir a",
+    "trans": [
+      "短语. 对（某人）撒谎"
+    ]
+  },
+  {
+    "name": "interessar a",
+    "trans": [
+      "短语. 跟（某人）有关，对他重要；使（某人）感兴趣"
+    ]
+  },
+  {
+    "name": "interessar-se por",
+    "trans": [
+      "短语. 对（某人、某事）感兴趣"
+    ]
+  },
+  {
+    "name": "apaixonar-se por",
+    "trans": [
+      "短语. 爱上（接人、地方、事；不能用 com）"
+    ]
+  },
+  {
+    "name": "esperar por",
+    "trans": [
+      "短语. 等（接人、车、结果；葡萄牙常带介词）"
+    ]
+  },
+  {
+    "name": "chamar por",
+    "trans": [
+      "短语. 呼唤，喊（某人过来）"
+    ]
+  },
+  {
+    "name": "optar por",
+    "trans": [
+      "短语. 选定（接物、动词原形；比 escolher 正式）"
+    ]
+  },
+  {
+    "name": "lutar por",
+    "trans": [
+      "短语. 为（目标、权利）奋斗"
+    ]
+  },
+  {
+    "name": "lutar contra",
+    "trans": [
+      "短语. 跟（敌人、病、困难）作斗争"
+    ]
+  },
+  {
+    "name": "esforçar-se por",
+    "trans": [
+      "短语. 努力，尽力（做某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "responsabilizar-se por",
+    "trans": [
+      "短语. 对（损失、安全）承担责任"
+    ]
+  },
+  {
+    "name": "substituir por",
+    "trans": [
+      "短语. 用新的代替旧的（旧的先说，介词后接新的）"
+    ]
+  },
+  {
+    "name": "dividir por",
+    "trans": [
+      "短语. 除以；分给（几个人）"
+    ]
+  },
+  {
+    "name": "dividir em",
+    "trans": [
+      "短语. 分成（几份、几部分）"
+    ]
+  },
+  {
+    "name": "multiplicar por",
+    "trans": [
+      "短语. 乘以；翻（几倍）"
+    ]
+  },
+  {
+    "name": "distribuir por",
+    "trans": [
+      "短语. 分发给，分摊到（好几个人、地方）"
+    ]
+  },
+  {
+    "name": "trabalhar para",
+    "trans": [
+      "短语. 为（某人、某公司）干活"
+    ]
+  },
+  {
+    "name": "trabalhar em",
+    "trans": [
+      "短语. 在（某地、某行业）工作；做（某个项目）"
+    ]
+  },
+  {
+    "name": "trabalhar com",
+    "trans": [
+      "短语. 跟（某人）共事；使用（工具、软件）"
+    ]
+  },
+  {
+    "name": "casar com",
+    "trans": [
+      "短语. 跟（某人）结婚（也说自复的 -se）"
+    ]
+  },
+  {
+    "name": "namorar com",
+    "trans": [
+      "短语. 跟（某人）谈恋爱（巴西规范写法直接接）"
+    ]
+  },
+  {
+    "name": "encontrar-se com",
+    "trans": [
+      "短语. 跟（某人）碰面，约见"
+    ]
+  },
+  {
+    "name": "reunir-se com",
+    "trans": [
+      "短语. 跟（某人）开会、会面（正式）"
+    ]
+  },
+  {
+    "name": "zangar-se com",
+    "trans": [
+      "短语. 跟（某人）生气，闹翻"
+    ]
+  },
+  {
+    "name": "preocupar-se com",
+    "trans": [
+      "短语. 担心，操心（接人、事）"
+    ]
+  },
+  {
+    "name": "parecer-se com",
+    "trans": [
+      "短语. 长得像，跟…相似"
+    ]
+  },
+  {
+    "name": "combinar com",
+    "trans": [
+      "短语. 跟（某人）约好、说定；跟（某物）搭配"
+    ]
+  },
+  {
+    "name": "discutir com",
+    "trans": [
+      "短语. 跟（某人）争吵，争论"
+    ]
+  },
+  {
+    "name": "lidar com",
+    "trans": [
+      "短语. 应付，跟（难缠的人、问题）打交道"
+    ]
+  },
+  {
+    "name": "conviver com",
+    "trans": [
+      "短语. 跟（某人）相处、常来往；与（问题）共存"
+    ]
+  },
+  {
+    "name": "romper com",
+    "trans": [
+      "短语. 跟（某人、传统）决裂"
+    ]
+  },
+  {
+    "name": "coincidir com",
+    "trans": [
+      "短语. 跟（某个日期、说法）碰到一起、一致"
+    ]
+  },
+  {
+    "name": "contentar-se com",
+    "trans": [
+      "短语. 满足于，将就（接事物）"
+    ]
+  },
+  {
+    "name": "simpatizar com",
+    "trans": [
+      "短语. 对（某人）有好感（不自复）"
+    ]
+  },
+  {
+    "name": "partilhar com",
+    "trans": [
+      "短语. 跟（某人）合用，分享（巴西多说 compartilhar）"
+    ]
+  },
+  {
+    "name": "comparar com",
+    "trans": [
+      "短语. 跟…比较（也可以用 a）"
+    ]
+  },
+  {
+    "name": "confundir com",
+    "trans": [
+      "短语. 把（甲）错当成（乙）"
+    ]
+  },
+  {
+    "name": "desabafar com",
+    "trans": [
+      "短语. 跟（某人）倾诉心事"
+    ]
+  },
+  {
+    "name": "acreditar em",
+    "trans": [
+      "短语. 相信（接人、事）；信仰"
+    ]
+  },
+  {
+    "name": "confiar em",
+    "trans": [
+      "短语. 信任，信得过（接人、物）"
+    ]
+  },
+  {
+    "name": "insistir em",
+    "trans": [
+      "短语. 坚持要（做某事；接动词原形、名词）"
+    ]
+  },
+  {
+    "name": "participar em",
+    "trans": [
+      "短语. 参加（活动、会议；巴西多用 de）"
+    ]
+  },
+  {
+    "name": "consistir em",
+    "trans": [
+      "短语. 在于，内容就是（不能用 de）"
+    ]
+  },
+  {
+    "name": "reparar em",
+    "trans": [
+      "短语. 留意到（接人、事；没有介词时是修理）"
+    ]
+  },
+  {
+    "name": "mexer em",
+    "trans": [
+      "短语. 动，翻动（别人的东西）"
+    ]
+  },
+  {
+    "name": "pegar em",
+    "trans": [
+      "短语. 拿起（接物；巴西直接接）"
+    ]
+  },
+  {
+    "name": "hesitar em",
+    "trans": [
+      "短语. 犹豫要不要（做某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "demorar a",
+    "trans": [
+      "短语. 迟迟才，花很久才（做某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "entrar em",
+    "trans": [
+      "短语. 走进，进入（接地方、状态；不能直接接）"
+    ]
+  },
+  {
+    "name": "entrar para",
+    "trans": [
+      "短语. 加入，考进（学校、单位、球队）"
+    ]
+  },
+  {
+    "name": "investir em",
+    "trans": [
+      "短语. 往（项目、事业）里投钱、投入"
+    ]
+  },
+  {
+    "name": "gastar em",
+    "trans": [
+      "短语. 把（钱、时间）花在（某物）上"
+    ]
+  },
+  {
+    "name": "concentrar-se em",
+    "trans": [
+      "短语. 把注意力集中到（某事）上"
+    ]
+  },
+  {
+    "name": "inscrever-se em",
+    "trans": [
+      "短语. 报名（课程、比赛）"
+    ]
+  },
+  {
+    "name": "basear-se em",
+    "trans": [
+      "短语. 以（事实、原著）为依据"
+    ]
+  },
+  {
+    "name": "transformar em",
+    "trans": [
+      "短语. 把（甲）变成（乙）"
+    ]
+  },
+  {
+    "name": "traduzir para",
+    "trans": [
+      "短语. 译成（某种语言；从某种语言用 de）"
+    ]
+  },
+  {
+    "name": "especializar-se em",
+    "trans": [
+      "短语. 专攻，成为（某领域）的专家"
+    ]
+  },
+  {
+    "name": "votar em",
+    "trans": [
+      "短语. 投票给（接候选人、政党）"
+    ]
+  },
+  {
+    "name": "tropeçar em",
+    "trans": [
+      "短语. 被（东西）绊到"
+    ]
+  },
+  {
+    "name": "sentar-se em",
+    "trans": [
+      "短语. 坐到（椅子、地上）"
+    ]
+  },
+  {
+    "name": "sentar-se a",
+    "trans": [
+      "短语. 坐到（桌边、电脑前）"
+    ]
+  },
+  {
+    "name": "encostar-se a",
+    "trans": [
+      "短语. 靠到（墙、门）上"
+    ]
+  },
+  {
+    "name": "interferir em",
+    "trans": [
+      "短语. 干涉，插手（别人的事）"
+    ]
+  },
+  {
+    "name": "enganar-se em",
+    "trans": [
+      "短语. 弄错（数、门、地址）"
+    ]
+  },
+  {
+    "name": "contribuir para",
+    "trans": [
+      "短语. 有助于，促成；为…出钱出力"
+    ]
+  },
+  {
+    "name": "convidar para",
+    "trans": [
+      "短语. 邀请（某人）参加（接活动；接动词原形也可用 a）"
+    ]
+  },
+  {
+    "name": "preparar-se para",
+    "trans": [
+      "短语. 为（考试、旅行）做准备"
+    ]
+  },
+  {
+    "name": "apontar para",
+    "trans": [
+      "短语. 指着，指向（接人、物）"
+    ]
+  },
+  {
+    "name": "sorrir para",
+    "trans": [
+      "短语. 朝着（某人）微笑（也可以用 a）"
+    ]
+  },
+  {
+    "name": "adiar para",
+    "trans": [
+      "短语. 推迟到（某个时间）"
+    ]
+  },
+  {
+    "name": "virar-se para",
+    "trans": [
+      "短语. 转身朝向（接人、地方）"
+    ]
+  },
+  {
+    "name": "virar a",
+    "trans": [
+      "短语. 拐向（左、右）"
+    ]
+  },
+  {
+    "name": "protestar contra",
+    "trans": [
+      "短语. 抗议，反对（接事、决定）"
+    ]
+  },
+  {
+    "name": "subir a",
+    "trans": [
+      "短语. 爬上，登上（树、山、台；巴西也用 em）"
+    ]
+  },
+  {
+    "name": "descer de",
+    "trans": [
+      "短语. 从（车、楼上）下来"
+    ]
+  },
+  {
+    "name": "escolher entre",
+    "trans": [
+      "短语. 在（两个、几个）当中选"
+    ]
+  },
+  {
+    "name": "refletir sobre",
+    "trans": [
+      "短语. 仔细思考（某个问题；正式）"
+    ]
+  },
+  {
+    "name": "capaz de",
+    "trans": [
+      "短语. 有能力（做某事；接动词原形）；做得出来"
+    ]
+  },
+  {
+    "name": "incapaz de",
+    "trans": [
+      "短语. 没有能力，做不出（某事；接动词原形）"
+    ]
+  },
+  {
+    "name": "cheio de",
+    "trans": [
+      "短语. 装满，到处是（接名词，不带冠词）"
+    ]
+  },
+  {
+    "name": "coberto de",
+    "trans": [
+      "短语. 盖满，沾满（接名词）"
+    ]
+  },
+  {
+    "name": "farto de",
+    "trans": [
+      "短语. 受够了，烦透了（接人、事、动词原形；口语）"
+    ]
+  },
+  {
+    "name": "cansado de",
+    "trans": [
+      "短语. 厌倦了，累了（接事、动词原形）"
+    ]
+  },
+  {
+    "name": "orgulhoso de",
+    "trans": [
+      "短语. 感到骄傲的（接人、事）"
+    ]
+  },
+  {
+    "name": "certo de",
+    "trans": [
+      "短语. 确信的，有把握的（接事、动词原形）"
+    ]
+  },
+  {
+    "name": "consciente de",
+    "trans": [
+      "短语. 意识到，清楚（后果、风险）的"
+    ]
+  },
+  {
+    "name": "livre de",
+    "trans": [
+      "短语. 没有（债务、危险、负担）的，摆脱了…的"
+    ]
+  },
+  {
+    "name": "culpado de",
+    "trans": [
+      "短语. 有（某种罪、过错）的"
+    ]
+  },
+  {
+    "name": "típico de",
+    "trans": [
+      "短语. 某地、某人特有的"
+    ]
+  },
+  {
+    "name": "natural de",
+    "trans": [
+      "短语. 出生在（某地）的，某地人"
+    ]
+  },
+  {
+    "name": "diferente de",
+    "trans": [
+      "短语. 跟…不一样的"
+    ]
+  },
+  {
+    "name": "independente de",
+    "trans": [
+      "短语. 不依赖…的，不受…支配的"
+    ]
+  },
+  {
+    "name": "dependente de",
+    "trans": [
+      "短语. 依赖…的，离不开…的"
+    ]
+  },
+  {
+    "name": "próximo de",
+    "trans": [
+      "短语. 靠近，接近（接地方、数量）；跟（某人）亲近的"
+    ]
+  },
+  {
+    "name": "longe de",
+    "trans": [
+      "短语. 离（某地）远"
+    ]
+  },
+  {
+    "name": "rodeado de",
+    "trans": [
+      "短语. 周围都是…的，被…围着的（也可用 por）"
+    ]
+  },
+  {
+    "name": "fácil de",
+    "trans": [
+      "短语. 容易（做）的（接动词原形，动词后不再带宾语）"
+    ]
+  },
+  {
+    "name": "difícil de",
+    "trans": [
+      "短语. 难（做）的（接动词原形，动词后不再带宾语）"
+    ]
+  },
+  {
+    "name": "igual a",
+    "trans": [
+      "短语. 跟…一模一样的，等于"
+    ]
+  },
+  {
+    "name": "semelhante a",
+    "trans": [
+      "短语. 跟…相似的（书面一点）"
+    ]
+  },
+  {
+    "name": "parecido com",
+    "trans": [
+      "短语. 长得像，跟…差不多的（口语常用）"
+    ]
+  },
+  {
+    "name": "superior a",
+    "trans": [
+      "短语. 高于，超过；比…更好"
+    ]
+  },
+  {
+    "name": "inferior a",
+    "trans": [
+      "短语. 低于，不到；比…差"
+    ]
+  },
+  {
+    "name": "alérgico a",
+    "trans": [
+      "短语. 对（食物、药）过敏的"
+    ]
+  },
+  {
+    "name": "atento a",
+    "trans": [
+      "短语. 留神的，注意着（某事）的"
+    ]
+  },
+  {
+    "name": "habituado a",
+    "trans": [
+      "短语. 习惯了的（接事、动词原形）"
+    ]
+  },
+  {
+    "name": "disposto a",
+    "trans": [
+      "短语. 愿意（做某事）的（接动词原形）"
+    ]
+  },
+  {
+    "name": "sujeito a",
+    "trans": [
+      "短语. 须经…的，可能受到（影响、变动）的"
+    ]
+  },
+  {
+    "name": "favorável a",
+    "trans": [
+      "短语. 赞成…的；对…有利的"
+    ]
+  },
+  {
+    "name": "contrário a",
+    "trans": [
+      "短语. 违反…的，与…相反的；反对…的"
+    ]
+  },
+  {
+    "name": "relativo a",
+    "trans": [
+      "短语. 关于…的，与…有关的（公文用）"
+    ]
+  },
+  {
+    "name": "prejudicial a",
+    "trans": [
+      "短语. 对…有害的（也可用 para）"
+    ]
+  },
+  {
+    "name": "fiel a",
+    "trans": [
+      "短语. 忠于（人、原则）的"
+    ]
+  },
+  {
+    "name": "sensível a",
+    "trans": [
+      "短语. 对（光、冷、批评）敏感的"
+    ]
+  },
+  {
+    "name": "adequado a",
+    "trans": [
+      "短语. 适合…的（也可用 para）"
+    ]
+  },
+  {
+    "name": "comum a",
+    "trans": [
+      "短语. 共有的，（几方）都有的"
+    ]
+  },
+  {
+    "name": "preparado para",
+    "trans": [
+      "短语. 准备好了的（接事、动词原形）"
+    ]
+  },
+  {
+    "name": "pronto para",
+    "trans": [
+      "短语. 就绪的，可以马上（做）的（接事、动词原形）"
+    ]
+  },
+  {
+    "name": "útil para",
+    "trans": [
+      "短语. 对…有用的（也可用 a）"
+    ]
+  },
+  {
+    "name": "necessário para",
+    "trans": [
+      "短语. 办（某事）必需的"
+    ]
+  },
+  {
+    "name": "importante para",
+    "trans": [
+      "短语. 对（人、事）重要的"
+    ]
+  },
+  {
+    "name": "suficiente para",
+    "trans": [
+      "短语. 够（某人、某事）用的"
+    ]
+  },
+  {
+    "name": "responsável por",
+    "trans": [
+      "短语. 负责（某事）的，对…有责任的"
+    ]
+  },
+  {
+    "name": "apaixonado por",
+    "trans": [
+      "短语. 爱上…的，迷上…的（接人、事）"
+    ]
+  },
+  {
+    "name": "louco por",
+    "trans": [
+      "短语. 迷得不得了的（口语；接人、事）"
+    ]
+  },
+  {
+    "name": "conhecido por",
+    "trans": [
+      "短语. 以…闻名的；被人称作…的"
+    ]
+  },
+  {
+    "name": "ansioso por",
+    "trans": [
+      "短语. 盼着，急着想（接事、动词原形）"
+    ]
+  },
+  {
+    "name": "grato por",
+    "trans": [
+      "短语. 因（某事）感激的（正式；感激某人用 a）"
+    ]
+  },
+  {
+    "name": "contente com",
+    "trans": [
+      "短语. 对（人、结果）满意、高兴的"
+    ]
+  },
+  {
+    "name": "satisfeito com",
+    "trans": [
+      "短语. 对（服务、结果）感到满意的"
+    ]
+  },
+  {
+    "name": "zangado com",
+    "trans": [
+      "短语. 生（某人）气的（巴西常说 bravo）"
+    ]
+  },
+  {
+    "name": "preocupado com",
+    "trans": [
+      "短语. 为（人、事）担心的"
+    ]
+  },
+  {
+    "name": "casado com",
+    "trans": [
+      "短语. 跟（某人）结了婚的（说配偶是谁）"
+    ]
+  },
+  {
+    "name": "relacionado com",
+    "trans": [
+      "短语. 跟…有关的（巴西也用 a）"
+    ]
+  },
+  {
+    "name": "compatível com",
+    "trans": [
+      "短语. 跟…兼容的，合得来的"
+    ]
+  },
+  {
+    "name": "simpático com",
+    "trans": [
+      "短语. 对（某人）和气的"
+    ]
+  },
+  {
+    "name": "interessado em",
+    "trans": [
+      "短语. 有兴趣的，有意（买、做）的（接事、动词原形）"
+    ]
+  },
+  {
+    "name": "especialista em",
+    "trans": [
+      "短语. 在（某方面）是专家的"
+    ]
+  },
+  {
+    "name": "rico em",
+    "trans": [
+      "短语. 富含…的，盛产…的（名词不带冠词）"
+    ]
+  },
+  {
+    "name": "viciado em",
+    "trans": [
+      "短语. 对…上瘾的"
+    ]
+  },
+  {
+    "name": "bom em",
+    "trans": [
+      "短语. 擅长（科目、活动）的（葡萄牙科目常用 a）"
+    ]
+  },
+  {
+    "name": "o medo de",
+    "trans": [
+      "名. 害怕（接人、事、动词原形；常跟 ter 连用）"
+    ]
+  },
+  {
+    "name": "o receio de",
+    "trans": [
+      "名. 担心，顾虑（比 medo 轻、更正式）"
+    ]
+  },
+  {
+    "name": "a vergonha de",
+    "trans": [
+      "名. 不好意思，羞于（接事、动词原形）"
+    ]
+  },
+  {
+    "name": "a vontade de",
+    "trans": [
+      "名. 想要（做某事）的念头（接动词原形）"
+    ]
+  },
+  {
+    "name": "as saudades de",
+    "trans": [
+      "名. 想念，怀念（接人、地方、动词原形）"
+    ]
+  },
+  {
+    "name": "a pena de",
+    "trans": [
+      "名. 可怜，同情（接人）；可惜，遗憾（接动词原形）"
+    ]
+  },
+  {
+    "name": "a inveja de",
+    "trans": [
+      "名. 羡慕，嫉妒（别人有的东西）"
+    ]
+  },
+  {
+    "name": "os ciúmes de",
+    "trans": [
+      "名. 吃醋，嫉妒（怕被别人夺走；接人）"
+    ]
+  },
+  {
+    "name": "a certeza de",
+    "trans": [
+      "名. 确信，把握（接事、动词原形）"
+    ]
+  },
+  {
+    "name": "a culpa de",
+    "trans": [
+      "名. （某人的）错，责任"
+    ]
+  },
+  {
+    "name": "a falta de",
+    "trans": [
+      "名. 缺少，不足（接名词，不带冠词）"
+    ]
+  },
+  {
+    "name": "a necessidade de",
+    "trans": [
+      "名. 必要，需要（接事、动词原形）"
+    ]
+  },
+  {
+    "name": "o hábito de",
+    "trans": [
+      "名. （做某事的）习惯（接动词原形）"
+    ]
+  },
+  {
+    "name": "a intenção de",
+    "trans": [
+      "名. 打算，意图（接动词原形；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a possibilidade de",
+    "trans": [
+      "名. （做某事的）可能，余地（接事、动词原形）"
+    ]
+  },
+  {
+    "name": "o risco de",
+    "trans": [
+      "名. （出事的）危险，风险（接事、动词原形）"
+    ]
+  },
+  {
+    "name": "a causa de",
+    "trans": [
+      "名. 起因，原因（接结果）"
+    ]
+  },
+  {
+    "name": "o aumento de",
+    "trans": [
+      "名. 增长，上涨（接数量、价格）"
+    ]
+  },
+  {
+    "name": "o direito a",
+    "trans": [
+      "名. 享有（假期、补贴）的权利（接名词）"
+    ]
+  },
+  {
+    "name": "o acesso a",
+    "trans": [
+      "名. 进入；使用（网络、服务）的机会"
+    ]
+  },
+  {
+    "name": "a resposta a",
+    "trans": [
+      "名. 对（问题、信）的回答"
+    ]
+  },
+  {
+    "name": "a alergia a",
+    "trans": [
+      "名. 对（食物、药）的过敏"
+    ]
+  },
+  {
+    "name": "o ódio a",
+    "trans": [
+      "名. 对（人、事）的憎恨（也可用 por）"
+    ]
+  },
+  {
+    "name": "a visita a",
+    "trans": [
+      "名. 参观（某地），探望（某人）"
+    ]
+  },
+  {
+    "name": "a candidatura a",
+    "trans": [
+      "名. （职位、奖学金的）申请；竞选"
+    ]
+  },
+  {
+    "name": "o jeito para",
+    "trans": [
+      "名. （做某事的）天分，手巧（接事、动词原形）"
+    ]
+  },
+  {
+    "name": "a tendência para",
+    "trans": [
+      "名. （做某事的）倾向，容易（怎样；接动词原形、名词）"
+    ]
+  },
+  {
+    "name": "a razão para",
+    "trans": [
+      "名. （做某事的）理由（接事、动词原形；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a solução para",
+    "trans": [
+      "名. （问题的）解决办法（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a autorização para",
+    "trans": [
+      "名. （做某事的）许可（接事、动词原形；复数 -ões）"
+    ]
+  },
+  {
+    "name": "o interesse por",
+    "trans": [
+      "名. 对（人、事）的兴趣（也可用 em）"
+    ]
+  },
+  {
+    "name": "o respeito por",
+    "trans": [
+      "名. 对（人、规则）的尊重"
+    ]
+  },
+  {
+    "name": "a paixão por",
+    "trans": [
+      "名. 对（人、事）的热爱（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a relação com",
+    "trans": [
+      "名. 跟（人、事）的关系（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o cuidado com",
+    "trans": [
+      "名. 小心，当心（接人、物；提醒人时常单说）"
+    ]
+  },
+  {
+    "name": "a paciência com",
+    "trans": [
+      "名. 对（某人）的耐心（也可用 para）"
+    ]
+  },
+  {
+    "name": "a confiança em",
+    "trans": [
+      "名. 对（人、事）的信任、信心"
+    ]
+  },
+  {
+    "name": "a dificuldade em",
+    "trans": [
+      "名. （做某事的）困难（接动词原形）"
+    ]
+  },
+  {
+    "name": "a experiência em",
+    "trans": [
+      "名. （某方面的）经验"
+    ]
+  },
+  {
+    "name": "a opinião sobre",
+    "trans": [
+      "名. 对（人、事）的看法（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a dúvida sobre",
+    "trans": [
+      "名. 关于（某事）的疑问"
+    ]
+  }
+]

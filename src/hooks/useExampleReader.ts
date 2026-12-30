@@ -11,6 +11,7 @@ import { useEffect, useState } from 'react'
 /** Reads the example of a word that is on show. Only one of the two can be heard at once. */
 export function useExampleReader(text: string | undefined, wordRef: RefObject<WordPronunciationIconRef>, language: LanguageType = 'en') {
   const { type, volume, rate } = useAtomValue(pronunciationConfigAtom)
+  const isBrazilian = language === 'pt' && type === 'pt-br'
   const [isReading, setIsReading] = useState(false)
   const [hasFailed, setHasFailed] = useState(false)
 
@@ -33,10 +34,10 @@ export function useExampleReader(text: string | undefined, wordRef: RefObject<Wo
   useEffect(() => {
     // That choice is for the typing of sentences. Here, a sentence is always read as a whole.
     setIsWordChosen(false)
-    setVoiceLanguage(language)
+    setVoiceLanguage(language, isBrazilian)
     unlockWordSounds()
     return stopReading
-  }, [language])
+  }, [isBrazilian, language])
   useEffect(() => stop, [text, stop])
   // Another accent has other sounds.
   useEffect(() => unloadSounds, [type])

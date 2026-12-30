@@ -354,7 +354,27 @@ CEFR C1、C2 词汇选自 Octanove Learning Inc. 的 [Octanove Vocabulary Profil
 
 意大利语、葡萄牙语、印尼语的词典（「印尼语高频词汇」除外）按日常场景和难度选词，不是官方考试词表，每个词都有例句。「意大利语驾照理论」的用词对照过公开的练习题。「意大利语歌剧唱词」的例句多取自已进入公版的歌剧剧本，并注明出处。「意大利语口语、习语和手势」里的粗话有标注。葡萄牙语按葡萄牙的写法和读音，巴西的不同说法写在释义里。
 
-部分德语单词的读音（`public/sounds/de`）是预先合成的：用 [Piper](https://github.com/OHF-Voice/piper1-gpl) 的 [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) 音色生成，录音由 Thorsten Müller 以 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) 发布。部分西班牙语、法语单词的读音（`public/sounds/es`、`public/sounds/fr`）也这样合成：西班牙语用 [davefx](https://github.com/OHF-Voice/voice-datasets) 音色（[CC0](https://creativecommons.org/publicdomain/zero/1.0/)），法语用以 [SIWIS](https://datashare.is.ed.ac.uk/handle/10283/2353) 录音训练的音色（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。意大利语、葡萄牙语、印尼语里在线词典没有的单词（`public/sounds/it`、`public/sounds/pt`、`public/sounds/id`）用 [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) 合成，模型按 [OpenRAIL-M](https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE) 发布。
+葡萄牙语另有几点：
+
+- 「巴西日常」「巴西外贸和商务」「巴西电力和汽车厂」三本用巴西的写法、说法和口音，葡萄牙的不同说法写在释义里。
+- A2、B1、B2、C1 可以用来准备 CIPLE、DEPLE、DIPLE、DAPLE，但考试机构没有公布单词表，选词依据是难度、场景和词频。
+- 「澳门法律和行政」的中文用澳门法律和公报里的译法。澳门的公文至今用旧写法（acção、direcção），词典用新写法，不同的地方写在释义里。
+- 中国时政词的译法对照过葡语新闻稿和澳门的双语新闻。
+- 「不规则动词变位」里的时态：
+
+  | 释义里的名字 | 葡萄牙语                   | 什么时候用                                 |
+  | ------------ | -------------------------- | ------------------------------------------ |
+  | 现在时       | presente                   | 现在、经常、马上要做的事                   |
+  | 简单过去时   | pretérito perfeito simples | 已经做完的事                               |
+  | 过去未完成时 | pretérito imperfeito       | 过去的习惯、当时的情况，也用来客气地提要求 |
+  | 条件式       | condicional                | 「会……」，假设或客气                       |
+  | 虚拟式现在时 | presente do conjuntivo     | 希望、要求、怀疑，也用来请您做、叫人别做   |
+  | 虚拟式过去时 | imperfeito do conjuntivo   | 「要是……就」                               |
+  | 虚拟式将来时 | futuro do conjuntivo       | 「等……的时候」「如果将来……」               |
+
+  巴西人说「你」常用 você，动词用「他、她、您」那一种。
+
+部分德语单词的读音（`public/sounds/de`）是预先合成的：用 [Piper](https://github.com/OHF-Voice/piper1-gpl) 的 [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) 音色生成，录音由 Thorsten Müller 以 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) 发布。部分西班牙语、法语单词的读音（`public/sounds/es`、`public/sounds/fr`）也这样合成：西班牙语用 [davefx](https://github.com/OHF-Voice/voice-datasets) 音色（[CC0](https://creativecommons.org/publicdomain/zero/1.0/)），法语用以 [SIWIS](https://datashare.is.ed.ac.uk/handle/10283/2353) 录音训练的音色（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。意大利语、葡萄牙语、印尼语里在线词典没有的单词（`public/sounds/it`、`public/sounds/pt`、`public/sounds/id`）用 [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) 合成，模型按 [OpenRAIL-M](https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE) 发布。巴西那三本词典的读音（`public/sounds/pt-br`）用 Piper 的 [cadu](https://github.com/OHF-Voice/voice-datasets) 音色合成，录音按 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) 发布。
 
 「每日五词」的题目由 AI 编写、另由 AI 审过，单词的难度级别来自 CEFR-J Wordlist 1.5（东京外国语大学投野由纪夫研究室编制，可免费用于研究和商业用途，需注明出处），说明见 [src/resources/clueGuess](./src/resources/clueGuess/README.md)。
 

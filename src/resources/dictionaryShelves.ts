@@ -1648,7 +1648,35 @@ export const dictionaryTabs: DictionaryTab[] = [
     language: 'pt',
     name: '葡萄牙语',
     isOnePage: true,
-    shelves: [{ name: '入门', accepts: (dict) => dict.languageCategory === 'pt', items: ['portuguese-basic'] }],
+    shelves: [
+      { name: '入门', accepts: (dict) => dict.languageCategory === 'pt', items: ['portuguese-basic'] },
+      { name: '考试', items: ['portuguese-a2', 'portuguese-b1', 'portuguese-b2', 'portuguese-c1'] },
+      {
+        name: '常用词和用法',
+        items: [
+          'portuguese-brazil',
+          'portuguese-verb-forms',
+          'portuguese-verb-prepositions',
+          'portuguese-confusing-words',
+          'portuguese-idioms',
+          'portuguese-news',
+        ],
+      },
+      {
+        name: '生活和工作',
+        items: [
+          'portuguese-travel',
+          'portuguese-paperwork',
+          'portuguese-health',
+          'portuguese-trade-brazil',
+          'portuguese-shop',
+          'portuguese-construction',
+          'portuguese-power-cars-brazil',
+          'portuguese-office',
+          'portuguese-law-macau',
+        ],
+      },
+    ],
   },
   {
     language: 'it',

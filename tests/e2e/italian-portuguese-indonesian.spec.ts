@@ -126,3 +126,29 @@ for (const [language, typed] of [
     }
     await context.close()
   })
+
+test('the dictionaries of Brazil have the accent of Brazil, and the others keep that of Portugal', async ({ page }) => {
+  const sounds: string[] = []
+  await page.route('https://dict.youdao.com/**', (route) => {
+    if (route.request().url().includes('le=pt')) sounds.push('Portugal')
+    return route.fulfill({ path: 'public/sounds/correct.wav', contentType: 'audio/wav' })
+  })
+  await page.route('**/sounds/pt-br/*', (route) => {
+    sounds.push('Brazil')
+    return route.fulfill({ path: 'public/sounds/correct.wav', contentType: 'audio/wav' })
+  })
+  await page.addInitScript(() => localStorage.setItem('currentDict', JSON.stringify('portuguese-brazil')))
+  await page.goto('/')
+  await page.waitForFunction(() => document.body.innerText.includes('按任意键'))
+  await page.keyboard.press('Enter')
+  await expect.poll(() => sounds).toContain('Brazil')
+
+  sounds.length = 0
+  await page.addInitScript(() => localStorage.setItem('currentDict', JSON.stringify('portuguese-basic')))
+  await page.goto('/')
+  await page.waitForFunction(() => document.body.innerText.includes('按任意键'))
+  await page.keyboard.press('Enter')
+  await expect.poll(() => sounds).toContain('Portugal')
+  // The accent of the last dictionary is there until the page has started.
+  await expect.poll(() => page.evaluate(() => localStorage.getItem('pronunciation'))).toContain('"type":"pt"')
+})

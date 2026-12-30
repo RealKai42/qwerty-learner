@@ -26,6 +26,8 @@ export type DictionaryResource = {
   chapters?: DictionaryChapter[]
   //override default pronunciation when not undefined
   defaultPronIndex?: number
+  /** The only accent it is read with, for one that is not among those of its language, such as the one of Brazil. */
+  accent?: PronunciationType
 }
 
 export type Dictionary = {
@@ -43,6 +45,8 @@ export type Dictionary = {
   sections?: DictionarySection[]
   //override default pronunciation when not undefined
   defaultPronIndex?: number
+  /** The only accent it is read with, for one that is not among those of its language, such as the one of Brazil. */
+  accent?: PronunciationType
 }
 
 export type PronunciationConfig = {

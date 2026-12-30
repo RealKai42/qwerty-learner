@@ -1,0 +1,4946 @@
+[
+  {
+    "name": "o raciocínio",
+    "trans": [
+      "名. 推理，思路（一步步想的过程）"
+    ]
+  },
+  {
+    "name": "a argumentação",
+    "trans": [
+      "名. 论证，说理（指整套论述，不是单个论据；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a conjetura",
+    "trans": [
+      "名. 猜测，推测（缺少证据；巴西在 t 前多一个 c）"
+    ]
+  },
+  {
+    "name": "a conceção",
+    "trans": [
+      "名. 观念，对事物的理解；构思，设计；受孕（巴西在 ç 前多一个 p，复数 -ões）"
+    ]
+  },
+  {
+    "name": "o corolário",
+    "trans": [
+      "名. 必然的结果，推论（由前面的事自然得出）"
+    ]
+  },
+  {
+    "name": "o enunciado",
+    "trans": [
+      "名. 题目的文字，题干；（语言学）话语"
+    ]
+  },
+  {
+    "name": "a falácia",
+    "trans": [
+      "名. 谬误，似是而非的说法"
+    ]
+  },
+  {
+    "name": "a dicotomia",
+    "trans": [
+      "名. 二分，对立的两方（非此即彼的划分）"
+    ]
+  },
+  {
+    "name": "a dualidade",
+    "trans": [
+      "名. 双重性，两面性（同一事物兼有两面）"
+    ]
+  },
+  {
+    "name": "o dogma",
+    "trans": [
+      "名. 教条，信条（不容置疑的）"
+    ]
+  },
+  {
+    "name": "o paradigma",
+    "trans": [
+      "名. 范式，思维模式；典范"
+    ]
+  },
+  {
+    "name": "a doutrina",
+    "trans": [
+      "名. 学说，教义；（法律）学理"
+    ]
+  },
+  {
+    "name": "a retórica",
+    "trans": [
+      "名. 修辞术；空话，漂亮话（贬义）"
+    ]
+  },
+  {
+    "name": "a analogia",
+    "trans": [
+      "名. 类比，相似之处"
+    ]
+  },
+  {
+    "name": "a antítese",
+    "trans": [
+      "名. 完全相反的人或事物；（修辞）对照"
+    ]
+  },
+  {
+    "name": "o contraponto",
+    "trans": [
+      "名. 对照，互补的另一面；（音乐）对位法"
+    ]
+  },
+  {
+    "name": "a objeção",
+    "trans": [
+      "名. 异议，反对意见（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o desmentido",
+    "trans": [
+      "名. 辟谣，否认的声明"
+    ]
+  },
+  {
+    "name": "o pragmatismo",
+    "trans": [
+      "名. 务实态度；实用主义"
+    ]
+  },
+  {
+    "name": "o ceticismo",
+    "trans": [
+      "名. 怀疑态度；怀疑论"
+    ]
+  },
+  {
+    "name": "a utopia",
+    "trans": [
+      "名. 乌托邦，无法实现的理想"
+    ]
+  },
+  {
+    "name": "o livre-arbítrio",
+    "trans": [
+      "名. 自由意志"
+    ]
+  },
+  {
+    "name": "o âmago",
+    "trans": [
+      "名. 最深处，内核（比 cerne 更文学，也指内心）"
+    ]
+  },
+  {
+    "name": "o fulcro",
+    "trans": [
+      "名. 支点；关键，中心点（书面）"
+    ]
+  },
+  {
+    "name": "a especificidade",
+    "trans": [
+      "名. 独有的特点，特殊性（使它有别于同类）"
+    ]
+  },
+  {
+    "name": "a peculiaridade",
+    "trans": [
+      "名. 特别之处，小特点（往往有点奇特）"
+    ]
+  },
+  {
+    "name": "a faceta",
+    "trans": [
+      "名. （人、事的）一面，侧面"
+    ]
+  },
+  {
+    "name": "a vertente",
+    "trans": [
+      "名. 方面，方向（计划、课程的分支）；山坡"
+    ]
+  },
+  {
+    "name": "a abordagem",
+    "trans": [
+      "名. （处理问题的）方法，角度"
+    ]
+  },
+  {
+    "name": "a ótica",
+    "trans": [
+      "名. 视角，看法；光学；眼镜店"
+    ]
+  },
+  {
+    "name": "o prisma",
+    "trans": [
+      "名. 角度（常说 sob este ~）；棱镜"
+    ]
+  },
+  {
+    "name": "o ponto de vista",
+    "trans": [
+      "名. 观点，立场；看问题的角度"
+    ]
+  },
+  {
+    "name": "o enquadramento",
+    "trans": [
+      "名. （背景、法律的）框架；构图"
+    ]
+  },
+  {
+    "name": "a reflexão",
+    "trans": [
+      "名. 思考，反思；反射（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a ponderação",
+    "trans": [
+      "名. 慎重考虑，权衡（决定之前；复数 -ões）"
+    ]
+  },
+  {
+    "name": "o juízo",
+    "trans": [
+      "名. 判断，评判；理智；法庭"
+    ]
+  },
+  {
+    "name": "o juízo de valor",
+    "trans": [
+      "名. 价值判断（带好坏评价的看法）"
+    ]
+  },
+  {
+    "name": "o discernimento",
+    "trans": [
+      "名. 判断力，辨别是非的能力"
+    ]
+  },
+  {
+    "name": "a sensatez",
+    "trans": [
+      "名. 明智，通情达理"
+    ]
+  },
+  {
+    "name": "o bom senso",
+    "trans": [
+      "名. 判断得当的常识，分寸感"
+    ]
+  },
+  {
+    "name": "o senso comum",
+    "trans": [
+      "名. 大众的普遍看法，常识（未必正确）"
+    ]
+  },
+  {
+    "name": "o intelecto",
+    "trans": [
+      "名. 智力，才智"
+    ]
+  },
+  {
+    "name": "a perspicácia",
+    "trans": [
+      "名. 敏锐，洞察力"
+    ]
+  },
+  {
+    "name": "a abstração",
+    "trans": [
+      "名. 抽象；抽象概念（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a generalização",
+    "trans": [
+      "名. 以偏概全，概括；普及（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a pertinência",
+    "trans": [
+      "名. （问题、意见）切题，中肯"
+    ]
+  },
+  {
+    "name": "a relevância",
+    "trans": [
+      "名. 重要性，意义（对某事而言）"
+    ]
+  },
+  {
+    "name": "a autenticidade",
+    "trans": [
+      "名. 真实性，真品的身份；真诚"
+    ]
+  },
+  {
+    "name": "a imparcialidade",
+    "trans": [
+      "名. 公正，不偏袒（裁判、媒体）"
+    ]
+  },
+  {
+    "name": "a neutralidade",
+    "trans": [
+      "名. 中立"
+    ]
+  },
+  {
+    "name": "a subjetividade",
+    "trans": [
+      "名. 主观性"
+    ]
+  },
+  {
+    "name": "o viés",
+    "trans": [
+      "名. 偏向，偏差（看法、数据；巴西更常用）；斜裁（复数 -eses）"
+    ]
+  },
+  {
+    "name": "a divergência",
+    "trans": [
+      "名. 分歧（意见、立场）"
+    ]
+  },
+  {
+    "name": "a discordância",
+    "trans": [
+      "名. 不同意，不一致（比 divergência 更指表态）"
+    ]
+  },
+  {
+    "name": "a concordância",
+    "trans": [
+      "名. 同意，一致；（语法）性数配合"
+    ]
+  },
+  {
+    "name": "a convergência",
+    "trans": [
+      "名. 趋同，汇合（立场、经济水平）"
+    ]
+  },
+  {
+    "name": "a ambiguidade",
+    "trans": [
+      "名. 含糊，有歧义"
+    ]
+  },
+  {
+    "name": "a incoerência",
+    "trans": [
+      "名. 前后矛盾，不连贯"
+    ]
+  },
+  {
+    "name": "a ênfase",
+    "trans": [
+      "名. 强调，着重（常说 dar ~ a）"
+    ]
+  },
+  {
+    "name": "a menção",
+    "trans": [
+      "名. 提及，提到；（评奖）表扬（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a alusão",
+    "trans": [
+      "名. 暗指，影射（不直说；复数 -ões）"
+    ]
+  },
+  {
+    "name": "o intuito",
+    "trans": [
+      "名. 意图，用意（常说 com o ~ de）"
+    ]
+  },
+  {
+    "name": "o desígnio",
+    "trans": [
+      "名. 宏大的目标，意旨（庄重）"
+    ]
+  },
+  {
+    "name": "a probabilidade",
+    "trans": [
+      "名. 可能性，概率"
+    ]
+  },
+  {
+    "name": "a variável",
+    "trans": [
+      "名. 变量，可变因素（复数 -eis）"
+    ]
+  },
+  {
+    "name": "o parâmetro",
+    "trans": [
+      "名. 参数，衡量的标准"
+    ]
+  },
+  {
+    "name": "a correlação",
+    "trans": [
+      "名. 相关关系（一起变化，未必有因果；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a constatação",
+    "trans": [
+      "名. 确认的事实，发现（经观察得出；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a averiguação",
+    "trans": [
+      "名. 查证，调查（弄清事实；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a validação",
+    "trans": [
+      "名. 验证，认可（有效性；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a precisão",
+    "trans": [
+      "名. 精确，准确（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a exatidão",
+    "trans": [
+      "名. 准确无误，丝毫不差（与事实相符）"
+    ]
+  },
+  {
+    "name": "o prognóstico",
+    "trans": [
+      "名. 预测（比赛、经济）；（病情的）预后"
+    ]
+  },
+  {
+    "name": "a projeção",
+    "trans": [
+      "名. （数据的）推算；投影，放映；知名度（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a anomalia",
+    "trans": [
+      "名. 异常，反常现象"
+    ]
+  },
+  {
+    "name": "a amostragem",
+    "trans": [
+      "名. 抽样（方法、过程）"
+    ]
+  },
+  {
+    "name": "a tipologia",
+    "trans": [
+      "名. 类型划分；户型（T1、T2 等）"
+    ]
+  },
+  {
+    "name": "a bibliografia",
+    "trans": [
+      "名. 参考书目；有关文献"
+    ]
+  },
+  {
+    "name": "a dissertação",
+    "trans": [
+      "名. 学位论文（硕士）；论述文（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a nota de rodapé",
+    "trans": [
+      "名. 脚注"
+    ]
+  },
+  {
+    "name": "o simpósio",
+    "trans": [
+      "名. 专题研讨会（学术，规模较小）"
+    ]
+  },
+  {
+    "name": "o colóquio",
+    "trans": [
+      "名. 学术座谈会，讨论会（比 simpósio 随意些）"
+    ]
+  },
+  {
+    "name": "o orador",
+    "trans": [
+      "名. 演讲人，发言人（复数 -es，阴性 -a）"
+    ]
+  },
+  {
+    "name": "a docência",
+    "trans": [
+      "名. 教学工作，教职"
+    ]
+  },
+  {
+    "name": "a especialização",
+    "trans": [
+      "名. 专门化，专科进修（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o limiar",
+    "trans": [
+      "名. 界限，门槛（数值、贫困线）；开端（复数 -es）"
+    ]
+  },
+  {
+    "name": "o patamar",
+    "trans": [
+      "名. 水平，台阶（发展达到的层次）；楼梯平台（复数 -es）"
+    ]
+  },
+  {
+    "name": "a fasquia",
+    "trans": [
+      "名. （要求的）高度，标准（常说 subir a ~）；横杆"
+    ]
+  },
+  {
+    "name": "a magnitude",
+    "trans": [
+      "名. 规模，重大程度；（地震的）震级"
+    ]
+  },
+  {
+    "name": "a envergadura",
+    "trans": [
+      "名. （项目、人物的）规模，分量；翼展"
+    ]
+  },
+  {
+    "name": "a infinidade",
+    "trans": [
+      "名. 无数，数不清（后接 de）"
+    ]
+  },
+  {
+    "name": "o leque",
+    "trans": [
+      "名. （选择的）范围，一系列；扇子"
+    ]
+  },
+  {
+    "name": "a insuficiência",
+    "trans": [
+      "名. 不足，不够；（器官）功能不全"
+    ]
+  },
+  {
+    "name": "a prevalência",
+    "trans": [
+      "名. （疾病的）患病率，普遍程度；占上风"
+    ]
+  },
+  {
+    "name": "a disparidade",
+    "trans": [
+      "名. 悬殊，不均（工资、地区之间）"
+    ]
+  },
+  {
+    "name": "a contingência",
+    "trans": [
+      "名. 不测，意外情况（多用于应急计划）"
+    ]
+  },
+  {
+    "name": "a metáfora",
+    "trans": [
+      "名. 隐喻，比喻"
+    ]
+  },
+  {
+    "name": "a alegoria",
+    "trans": [
+      "名. 寓言式作品，寓意（整个故事另有所指）"
+    ]
+  },
+  {
+    "name": "o eufemismo",
+    "trans": [
+      "名. 委婉语"
+    ]
+  },
+  {
+    "name": "a figura de estilo",
+    "trans": [
+      "名. 修辞手法（总称）"
+    ]
+  },
+  {
+    "name": "o jogo de palavras",
+    "trans": [
+      "名. 文字游戏，双关"
+    ]
+  },
+  {
+    "name": "o provérbio",
+    "trans": [
+      "名. 谚语"
+    ]
+  },
+  {
+    "name": "o lugar-comum",
+    "trans": [
+      "名. 老生常谈，套话（复数两部分都变，-es、-ns）"
+    ]
+  },
+  {
+    "name": "o chavão",
+    "trans": [
+      "名. 陈词滥调，用滥的说法（比 lugar-comum 更贬，复数 -ões）"
+    ]
+  },
+  {
+    "name": "as entrelinhas",
+    "trans": [
+      "名. 字里行间，言外之意（常说 ler nas ~）"
+    ]
+  },
+  {
+    "name": "o léxico",
+    "trans": [
+      "名. 词汇（一种语言的全部）；词典"
+    ]
+  },
+  {
+    "name": "o vocábulo",
+    "trans": [
+      "名. 词，单词（语言学、词典用语，日常说 palavra）"
+    ]
+  },
+  {
+    "name": "o neologismo",
+    "trans": [
+      "名. 新词，新造词"
+    ]
+  },
+  {
+    "name": "o estrangeirismo",
+    "trans": [
+      "名. 外来词（直接从外语借来的）"
+    ]
+  },
+  {
+    "name": "a aceção",
+    "trans": [
+      "名. （词的）义项，意义（巴西在 ç 前多一个 p，复数 -ões）"
+    ]
+  },
+  {
+    "name": "a conotação",
+    "trans": [
+      "名. 言外的色彩，隐含意义（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a gíria",
+    "trans": [
+      "名. 俚语，行话（年轻人、某个圈子）"
+    ]
+  },
+  {
+    "name": "o calão",
+    "trans": [
+      "名. 粗话，粗俗的话（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o jargão",
+    "trans": [
+      "名. 术语行话（外行听不懂的专业话；复数 -ões）"
+    ]
+  },
+  {
+    "name": "o dialeto",
+    "trans": [
+      "名. 方言"
+    ]
+  },
+  {
+    "name": "a sintaxe",
+    "trans": [
+      "名. 句法"
+    ]
+  },
+  {
+    "name": "a ortografia",
+    "trans": [
+      "名. 拼写规则，正字法"
+    ]
+  },
+  {
+    "name": "a oralidade",
+    "trans": [
+      "名. 口语性，口头表达（与书面相对）"
+    ]
+  },
+  {
+    "name": "a entoação",
+    "trans": [
+      "名. 语调（句子的升降；巴西在 a 前多一个 n，复数 -ões）"
+    ]
+  },
+  {
+    "name": "a cadência",
+    "trans": [
+      "名. 节拍，节奏（步伐、诗句均匀的起落）"
+    ]
+  },
+  {
+    "name": "a sonoridade",
+    "trans": [
+      "名. 音色，悦耳的声音效果"
+    ]
+  },
+  {
+    "name": "a eloquência",
+    "trans": [
+      "名. 口才，雄辩"
+    ]
+  },
+  {
+    "name": "a concisão",
+    "trans": [
+      "名. 简洁，言简意赅"
+    ]
+  },
+  {
+    "name": "a prosa",
+    "trans": [
+      "名. 散文体，非韵文；（口语）闲聊"
+    ]
+  },
+  {
+    "name": "o verso",
+    "trans": [
+      "名. 诗行，诗句；（纸的）背面"
+    ]
+  },
+  {
+    "name": "a rima",
+    "trans": [
+      "名. 韵，押韵"
+    ]
+  },
+  {
+    "name": "a estrofe",
+    "trans": [
+      "名. （诗的）节，段"
+    ]
+  },
+  {
+    "name": "a epopeia",
+    "trans": [
+      "名. 史诗；壮举"
+    ]
+  },
+  {
+    "name": "a novela",
+    "trans": [
+      "名. 电视连续剧；中篇小说（介于 conto 和 romance 之间）"
+    ]
+  },
+  {
+    "name": "a crónica",
+    "trans": [
+      "名. 专栏随笔；编年史（巴西重音符号不同）"
+    ]
+  },
+  {
+    "name": "a antologia",
+    "trans": [
+      "名. 选集（多位作者或精选作品）"
+    ]
+  },
+  {
+    "name": "o manuscrito",
+    "trans": [
+      "名. 手稿，手抄本"
+    ]
+  },
+  {
+    "name": "o prefácio",
+    "trans": [
+      "名. 序言，前言（书前的说明文字）"
+    ]
+  },
+  {
+    "name": "o prólogo",
+    "trans": [
+      "名. （戏剧、小说的）序幕，开场部分"
+    ]
+  },
+  {
+    "name": "o epílogo",
+    "trans": [
+      "名. 尾声（故事结束后的交代）"
+    ]
+  },
+  {
+    "name": "a dedicatória",
+    "trans": [
+      "名. 题献，赠言"
+    ]
+  },
+  {
+    "name": "o excerto",
+    "trans": [
+      "名. 节选（专门挑出来的一段，多用于试题、教材）"
+    ]
+  },
+  {
+    "name": "o trecho",
+    "trans": [
+      "名. 段落，片段；路段（葡萄牙多说 troço）"
+    ]
+  },
+  {
+    "name": "a citação",
+    "trans": [
+      "名. 引文，引用；（法律）传唤（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o plágio",
+    "trans": [
+      "名. 抄袭，剽窃"
+    ]
+  },
+  {
+    "name": "o enredo",
+    "trans": [
+      "名. 情节，故事梗概"
+    ]
+  },
+  {
+    "name": "a trama",
+    "trans": [
+      "名. （错综复杂的）剧情；阴谋"
+    ]
+  },
+  {
+    "name": "o clímax",
+    "trans": [
+      "名. 高潮（故事最紧张处；单复数相同）"
+    ]
+  },
+  {
+    "name": "o desfecho",
+    "trans": [
+      "名. 结局，收场（事件、故事）"
+    ]
+  },
+  {
+    "name": "a peripécia",
+    "trans": [
+      "名. 波折，意外的经历（多用复数）"
+    ]
+  },
+  {
+    "name": "o narrador",
+    "trans": [
+      "名. 叙述者（复数 -es，阴性 -a）"
+    ]
+  },
+  {
+    "name": "o antagonista",
+    "trans": [
+      "名. 对手，反面角色（与主角对立）"
+    ]
+  },
+  {
+    "name": "o monólogo",
+    "trans": [
+      "名. 独白"
+    ]
+  },
+  {
+    "name": "a sátira",
+    "trans": [
+      "名. 讽刺作品"
+    ]
+  },
+  {
+    "name": "a paródia",
+    "trans": [
+      "名. 戏仿，滑稽模仿"
+    ]
+  },
+  {
+    "name": "a encenação",
+    "trans": [
+      "名. （戏的）排演，导演手法；装模作样（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a plateia",
+    "trans": [
+      "名. （剧场的）全体观众；正厅座位"
+    ]
+  },
+  {
+    "name": "os bastidores",
+    "trans": [
+      "名. 后台；幕后（单数少用）"
+    ]
+  },
+  {
+    "name": "a estética",
+    "trans": [
+      "名. 美学，审美风格；美容"
+    ]
+  },
+  {
+    "name": "a vanguarda",
+    "trans": [
+      "名. 前沿，先锋（艺术、技术）；先头部队"
+    ]
+  },
+  {
+    "name": "o modernismo",
+    "trans": [
+      "名. 现代主义（文艺流派）"
+    ]
+  },
+  {
+    "name": "o realismo",
+    "trans": [
+      "名. 现实主义；写实"
+    ]
+  },
+  {
+    "name": "o romantismo",
+    "trans": [
+      "名. 浪漫主义；浪漫情调"
+    ]
+  },
+  {
+    "name": "o barroco",
+    "trans": [
+      "名. 巴洛克风格"
+    ]
+  },
+  {
+    "name": "o iluminismo",
+    "trans": [
+      "名. 启蒙运动，启蒙思想"
+    ]
+  },
+  {
+    "name": "a silhueta",
+    "trans": [
+      "名. 轮廓，剪影"
+    ]
+  },
+  {
+    "name": "o matiz",
+    "trans": [
+      "名. 细微差别；色调，浓淡（复数 -es）"
+    ]
+  },
+  {
+    "name": "a obra-prima",
+    "trans": [
+      "名. 杰作，代表作"
+    ]
+  },
+  {
+    "name": "a mestria",
+    "trans": [
+      "名. 高超技艺，精湛（巴西在 e 前多一个 a）"
+    ]
+  },
+  {
+    "name": "o acervo",
+    "trans": [
+      "名. （博物馆、图书馆的）全部藏品"
+    ]
+  },
+  {
+    "name": "o espólio",
+    "trans": [
+      "名. （作家、死者的）遗物，遗稿；战利品"
+    ]
+  },
+  {
+    "name": "o pseudónimo",
+    "trans": [
+      "名. 笔名，化名（巴西重音符号不同）"
+    ]
+  },
+  {
+    "name": "a tertúlia",
+    "trans": [
+      "名. （文人、朋友的）聚谈，沙龙"
+    ]
+  },
+  {
+    "name": "o imaginário",
+    "trans": [
+      "名. （集体的）想象世界，心目中的形象"
+    ]
+  },
+  {
+    "name": "o apogeu",
+    "trans": [
+      "名. 鼎盛，顶峰（帝国、事业最强盛时）"
+    ]
+  },
+  {
+    "name": "o esplendor",
+    "trans": [
+      "名. 辉煌，光彩（外观华美；复数 -es）"
+    ]
+  },
+  {
+    "name": "a decadência",
+    "trans": [
+      "名. 衰败，没落（多指文明、道德逐渐变坏）"
+    ]
+  },
+  {
+    "name": "os primórdios",
+    "trans": [
+      "名. 初期，最早的阶段"
+    ]
+  },
+  {
+    "name": "o advento",
+    "trans": [
+      "名. （新事物、时代的）到来（书面）；（宗教）降临节"
+    ]
+  },
+  {
+    "name": "a génese",
+    "trans": [
+      "名. 起源，形成过程（巴西重音符号不同）"
+    ]
+  },
+  {
+    "name": "a ascensão",
+    "trans": [
+      "名. 上升，崛起（地位、势力；复数 -ões）"
+    ]
+  },
+  {
+    "name": "o milénio",
+    "trans": [
+      "名. 一千年，千年（巴西重音符号不同）"
+    ]
+  },
+  {
+    "name": "a dinastia",
+    "trans": [
+      "名. 王朝，朝代"
+    ]
+  },
+  {
+    "name": "a monarquia",
+    "trans": [
+      "名. 君主制；君主国"
+    ]
+  },
+  {
+    "name": "o reinado",
+    "trans": [
+      "名. （君主的）在位时期，统治"
+    ]
+  },
+  {
+    "name": "o colonialismo",
+    "trans": [
+      "名. 殖民主义"
+    ]
+  },
+  {
+    "name": "a colonização",
+    "trans": [
+      "名. 殖民，拓殖（过程；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a escravatura",
+    "trans": [
+      "名. 奴隶制（巴西多说 escravidão）"
+    ]
+  },
+  {
+    "name": "a abolição",
+    "trans": [
+      "名. 废除（制度、刑罚；复数 -ões）"
+    ]
+  },
+  {
+    "name": "o exílio",
+    "trans": [
+      "名. 流亡"
+    ]
+  },
+  {
+    "name": "a diáspora",
+    "trans": [
+      "名. 侨居各地的同胞；民族流散"
+    ]
+  },
+  {
+    "name": "o genocídio",
+    "trans": [
+      "名. 种族灭绝"
+    ]
+  },
+  {
+    "name": "a atrocidade",
+    "trans": [
+      "名. 暴行，残暴行为"
+    ]
+  },
+  {
+    "name": "a trégua",
+    "trans": [
+      "名. 休战，停火；喘息（多用复数）"
+    ]
+  },
+  {
+    "name": "a rendição",
+    "trans": [
+      "名. 投降（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a relíquia",
+    "trans": [
+      "名. 珍贵的古物；圣物，圣髑"
+    ]
+  },
+  {
+    "name": "o vestígio",
+    "trans": [
+      "名. 痕迹，遗迹"
+    ]
+  },
+  {
+    "name": "o antepassado",
+    "trans": [
+      "名. 祖先（多用复数）"
+    ]
+  },
+  {
+    "name": "a posteridade",
+    "trans": [
+      "名. 后世，后人"
+    ]
+  },
+  {
+    "name": "a efeméride",
+    "trans": [
+      "名. （值得纪念的）周年纪念日，历史上的今天"
+    ]
+  },
+  {
+    "name": "o centenário",
+    "trans": [
+      "名. 百年纪念"
+    ]
+  },
+  {
+    "name": "a soberania",
+    "trans": [
+      "名. 主权"
+    ]
+  },
+  {
+    "name": "a hegemonia",
+    "trans": [
+      "名. 霸权，主导地位（国家、集团对别人）"
+    ]
+  },
+  {
+    "name": "a primazia",
+    "trans": [
+      "名. 优先，首要地位（排在别的前面）"
+    ]
+  },
+  {
+    "name": "a prerrogativa",
+    "trans": [
+      "名. （职位带来的）特权，专有权限"
+    ]
+  },
+  {
+    "name": "a jurisdição",
+    "trans": [
+      "名. 管辖权，管辖范围（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a jurisprudência",
+    "trans": [
+      "名. 判例（法院过往判决的总和）"
+    ]
+  },
+  {
+    "name": "a alçada",
+    "trans": [
+      "名. 权限范围（常说 sob a ~ de）"
+    ]
+  },
+  {
+    "name": "a instância",
+    "trans": [
+      "名. 审级；机构，层级（常说 em última ~）"
+    ]
+  },
+  {
+    "name": "o Estado de direito",
+    "trans": [
+      "名. 法治国家"
+    ]
+  },
+  {
+    "name": "a separação de poderes",
+    "trans": [
+      "名. 三权分立"
+    ]
+  },
+  {
+    "name": "a liberdade de expressão",
+    "trans": [
+      "名. 言论自由"
+    ]
+  },
+  {
+    "name": "a opinião pública",
+    "trans": [
+      "名. 舆论，公众看法"
+    ]
+  },
+  {
+    "name": "a sociedade civil",
+    "trans": [
+      "名. 民间社会（政府以外的团体和公民）"
+    ]
+  },
+  {
+    "name": "o bem comum",
+    "trans": [
+      "名. 公共利益，大家的福祉"
+    ]
+  },
+  {
+    "name": "o civismo",
+    "trans": [
+      "名. 公德心，公民意识"
+    ]
+  },
+  {
+    "name": "o sufrágio",
+    "trans": [
+      "名. 选举权，投票制度"
+    ]
+  },
+  {
+    "name": "o escrutínio",
+    "trans": [
+      "名. 计票，投票；严格审视"
+    ]
+  },
+  {
+    "name": "a legislatura",
+    "trans": [
+      "名. （议会的）一届任期"
+    ]
+  },
+  {
+    "name": "a moção",
+    "trans": [
+      "名. （会议上的）动议，提案（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o veto",
+    "trans": [
+      "名. 否决，否决权"
+    ]
+  },
+  {
+    "name": "a promulgação",
+    "trans": [
+      "名. （法律的）签署颁布（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a revogação",
+    "trans": [
+      "名. 废止，撤销（法律、决定；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a deliberação",
+    "trans": [
+      "名. （集体的）决议，商议（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o trâmite",
+    "trans": [
+      "名. 手续，程序（多用复数）"
+    ]
+  },
+  {
+    "name": "a vigência",
+    "trans": [
+      "名. 有效期，施行期间（法律、合同）"
+    ]
+  },
+  {
+    "name": "a prossecução",
+    "trans": [
+      "名. 继续推进，追求（目标；公文用语，复数 -ões）"
+    ]
+  },
+  {
+    "name": "a governação",
+    "trans": [
+      "名. 执政，治理（方式；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a democratização",
+    "trans": [
+      "名. 民主化；普及，人人可及（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a ditadura",
+    "trans": [
+      "名. 独裁，专政"
+    ]
+  },
+  {
+    "name": "o autoritarismo",
+    "trans": [
+      "名. 威权主义，专横作风"
+    ]
+  },
+  {
+    "name": "o populismo",
+    "trans": [
+      "名. 民粹主义"
+    ]
+  },
+  {
+    "name": "a demagogia",
+    "trans": [
+      "名. 蛊惑人心的言论，讨好民众的空话"
+    ]
+  },
+  {
+    "name": "o nepotismo",
+    "trans": [
+      "名. 任人唯亲（照顾亲属）"
+    ]
+  },
+  {
+    "name": "o clientelismo",
+    "trans": [
+      "名. （政治上的）利益输送，拉帮结派（以好处换支持）"
+    ]
+  },
+  {
+    "name": "o suborno",
+    "trans": [
+      "名. 贿赂"
+    ]
+  },
+  {
+    "name": "a impunidade",
+    "trans": [
+      "名. 逍遥法外，不受惩罚"
+    ]
+  },
+  {
+    "name": "a integridade",
+    "trans": [
+      "名. 正直，廉洁；完整（领土、身体）"
+    ]
+  },
+  {
+    "name": "a idoneidade",
+    "trans": [
+      "名. 资格可靠，信誉良好（法律、商业）"
+    ]
+  },
+  {
+    "name": "a burguesia",
+    "trans": [
+      "名. 资产阶级"
+    ]
+  },
+  {
+    "name": "a elite",
+    "trans": [
+      "名. 精英阶层"
+    ]
+  },
+  {
+    "name": "a classe média",
+    "trans": [
+      "名. 中产阶级"
+    ]
+  },
+  {
+    "name": "a emancipação",
+    "trans": [
+      "名. 解放，摆脱束缚；（未成年人）提前独立（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a segregação",
+    "trans": [
+      "名. （种族、群体的）隔离（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o estigma",
+    "trans": [
+      "名. 污名，耻辱的烙印"
+    ]
+  },
+  {
+    "name": "o estereótipo",
+    "trans": [
+      "名. 刻板印象"
+    ]
+  },
+  {
+    "name": "a xenofobia",
+    "trans": [
+      "名. 仇外，排外"
+    ]
+  },
+  {
+    "name": "a intolerância",
+    "trans": [
+      "名. 不宽容；（对食物的）不耐受"
+    ]
+  },
+  {
+    "name": "a convivência",
+    "trans": [
+      "名. 共处，朝夕相处（侧重共同生活的状态）"
+    ]
+  },
+  {
+    "name": "a coexistência",
+    "trans": [
+      "名. 并存，共存（不同事物同时存在）"
+    ]
+  },
+  {
+    "name": "a insurreição",
+    "trans": [
+      "名. 武装起义，暴动（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a rebelião",
+    "trans": [
+      "名. 叛乱，造反；（监狱）暴动（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a coação",
+    "trans": [
+      "名. 胁迫，强迫（法律用语，复数 -ões）"
+    ]
+  },
+  {
+    "name": "a submissão",
+    "trans": [
+      "名. 顺从，屈服；提交（文件；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a austeridade",
+    "trans": [
+      "名. 财政紧缩；严厉，朴素"
+    ]
+  },
+  {
+    "name": "a inflação",
+    "trans": [
+      "名. 通货膨胀（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o poder de compra",
+    "trans": [
+      "名. 购买力"
+    ]
+  },
+  {
+    "name": "o padrão de vida",
+    "trans": [
+      "名. 生活水平（富裕程度；葡萄牙也常说 nível）"
+    ]
+  },
+  {
+    "name": "a mão de obra",
+    "trans": [
+      "名. 劳动力，人手；人工（费）"
+    ]
+  },
+  {
+    "name": "a retoma",
+    "trans": [
+      "名. （经济的）回升，恢复（巴西词尾是 -da）"
+    ]
+  },
+  {
+    "name": "a contração",
+    "trans": [
+      "名. 收缩（经济、需求；也指肌肉；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a oscilação",
+    "trans": [
+      "名. 波动，起伏；摆动（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a especulação",
+    "trans": [
+      "名. 投机，炒作；臆测（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o endividamento",
+    "trans": [
+      "名. 负债，举债"
+    ]
+  },
+  {
+    "name": "a insolvência",
+    "trans": [
+      "名. 破产，资不抵债（法律程序）"
+    ]
+  },
+  {
+    "name": "o erário",
+    "trans": [
+      "名. 国库，公款（正式，常说 ~ público）"
+    ]
+  },
+  {
+    "name": "a carga fiscal",
+    "trans": [
+      "名. 税负"
+    ]
+  },
+  {
+    "name": "as contas públicas",
+    "trans": [
+      "名. 公共财政，国家收支"
+    ]
+  },
+  {
+    "name": "a mais-valia",
+    "trans": [
+      "名. 附加价值，优势；（卖房、卖股的）增值收益"
+    ]
+  },
+  {
+    "name": "a balança comercial",
+    "trans": [
+      "名. 贸易差额，进出口收支"
+    ]
+  },
+  {
+    "name": "a privatização",
+    "trans": [
+      "名. 私有化（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o protecionismo",
+    "trans": [
+      "名. 贸易保护主义"
+    ]
+  },
+  {
+    "name": "a precariedade",
+    "trans": [
+      "名. 不稳定，缺乏保障（多指工作）"
+    ]
+  },
+  {
+    "name": "a morosidade",
+    "trans": [
+      "名. 拖延缓慢（多指司法、行政，比 lentidão 正式）"
+    ]
+  },
+  {
+    "name": "a celeridade",
+    "trans": [
+      "名. 迅速，快捷（公文用语）"
+    ]
+  },
+  {
+    "name": "a inércia",
+    "trans": [
+      "名. 惰性，无所作为；惯性"
+    ]
+  },
+  {
+    "name": "a derrapagem",
+    "trans": [
+      "名. （预算、工期）超支，超期；（车辆）打滑"
+    ]
+  },
+  {
+    "name": "a penúria",
+    "trans": [
+      "名. 赤贫，极度匮乏"
+    ]
+  },
+  {
+    "name": "a fartura",
+    "trans": [
+      "名. 丰足，充裕；（油炸）长条甜面点"
+    ]
+  },
+  {
+    "name": "a abundância",
+    "trans": [
+      "名. 丰富，大量"
+    ]
+  },
+  {
+    "name": "a cimeira",
+    "trans": [
+      "名. 峰会（巴西说 cúpula）"
+    ]
+  },
+  {
+    "name": "o embargo",
+    "trans": [
+      "名. 禁运；（法律）查封"
+    ]
+  },
+  {
+    "name": "a retaliação",
+    "trans": [
+      "名. 报复（国家、对手之间；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a represália",
+    "trans": [
+      "名. 报复行动，打击报复（多用复数）"
+    ]
+  },
+  {
+    "name": "a ingerência",
+    "trans": [
+      "名. 干涉（别国内政、别人的事，正式）"
+    ]
+  },
+  {
+    "name": "o litígio",
+    "trans": [
+      "名. （法律上的）纠纷，争讼"
+    ]
+  },
+  {
+    "name": "o embate",
+    "trans": [
+      "名. 交锋，对决；碰撞"
+    ]
+  },
+  {
+    "name": "a clivagem",
+    "trans": [
+      "名. （社会、政党的）裂痕，对立"
+    ]
+  },
+  {
+    "name": "a rutura",
+    "trans": [
+      "名. 破裂，决裂；断货（巴西在 t 前多一个 p）"
+    ]
+  },
+  {
+    "name": "a dissidência",
+    "trans": [
+      "名. 异见；（因意见不同）脱离组织的一派"
+    ]
+  },
+  {
+    "name": "a militância",
+    "trans": [
+      "名. 投身（党派、社会运动）的活动"
+    ]
+  },
+  {
+    "name": "a mobilização",
+    "trans": [
+      "名. 动员，发动（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a conciliação",
+    "trans": [
+      "名. 兼顾；调解，和解（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o consentimento",
+    "trans": [
+      "名. 同意，准许（事先征得，多为正式）"
+    ]
+  },
+  {
+    "name": "o aval",
+    "trans": [
+      "名. 认可，批准（有权者点头）；担保（复数 -ales 或 -ais）"
+    ]
+  },
+  {
+    "name": "a cedência",
+    "trans": [
+      "名. 让步；转让，出让（使用权）"
+    ]
+  },
+  {
+    "name": "a abstenção",
+    "trans": [
+      "名. 弃权，不投票（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a laicidade",
+    "trans": [
+      "名. 政教分离，世俗性"
+    ]
+  },
+  {
+    "name": "o recenseamento",
+    "trans": [
+      "名. 人口普查；选民登记"
+    ]
+  },
+  {
+    "name": "o envelhecimento",
+    "trans": [
+      "名. 老化，变老"
+    ]
+  },
+  {
+    "name": "a desertificação",
+    "trans": [
+      "名. 荒漠化；内陆人口流失（葡萄牙新闻里常见，常加 humana；复数 -ões）"
+    ]
+  },
+  {
+    "name": "o asilo",
+    "trans": [
+      "名. 庇护，避难；养老院（旧称）"
+    ]
+  },
+  {
+    "name": "o acolhimento",
+    "trans": [
+      "名. 接待，收留；欢迎"
+    ]
+  },
+  {
+    "name": "o sigilo",
+    "trans": [
+      "名. 保密（职业、法律上的义务）"
+    ]
+  },
+  {
+    "name": "a desinformação",
+    "trans": [
+      "名. 虚假信息，误导宣传（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a manchete",
+    "trans": [
+      "名. （报纸的）头条大标题"
+    ]
+  },
+  {
+    "name": "o sensacionalismo",
+    "trans": [
+      "名. 哗众取宠，煽情炒作（媒体）"
+    ]
+  },
+  {
+    "name": "a melancolia",
+    "trans": [
+      "名. 忧郁，淡淡的哀愁"
+    ]
+  },
+  {
+    "name": "a nostalgia",
+    "trans": [
+      "名. 怀旧，怀念过去（比 saudade 更指往日时光）"
+    ]
+  },
+  {
+    "name": "a angústia",
+    "trans": [
+      "名. 痛苦焦虑，揪心"
+    ]
+  },
+  {
+    "name": "o desassossego",
+    "trans": [
+      "名. 心神不宁，不得安宁"
+    ]
+  },
+  {
+    "name": "a apreensão",
+    "trans": [
+      "名. 忧虑，担心会出事；没收，查获（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o pavor",
+    "trans": [
+      "名. 极度恐惧（比 medo 强烈，复数 -es）"
+    ]
+  },
+  {
+    "name": "a perplexidade",
+    "trans": [
+      "名. 困惑不解，不知所措"
+    ]
+  },
+  {
+    "name": "o fascínio",
+    "trans": [
+      "名. 着迷；魅力（后接 por）"
+    ]
+  },
+  {
+    "name": "o desencanto",
+    "trans": [
+      "名. 幻灭，心灰意冷（曾经美好的不再吸引人）"
+    ]
+  },
+  {
+    "name": "a deceção",
+    "trans": [
+      "名. 失望，让人失望的事（巴西在 ç 前多一个 p，复数 -ões）"
+    ]
+  },
+  {
+    "name": "o ressentimento",
+    "trans": [
+      "名. 怨恨，积怨（觉得受了委屈）"
+    ]
+  },
+  {
+    "name": "o rancor",
+    "trans": [
+      "名. 记恨，仇怨（长久放在心里，复数 -es）"
+    ]
+  },
+  {
+    "name": "a mágoa",
+    "trans": [
+      "名. 伤心，（被亲近的人伤到的）隐痛"
+    ]
+  },
+  {
+    "name": "o remorso",
+    "trans": [
+      "名. 良心谴责，内疚（做错事后，多用复数）"
+    ]
+  },
+  {
+    "name": "a indignação",
+    "trans": [
+      "名. 愤慨，义愤（面对不公；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a repulsa",
+    "trans": [
+      "名. 厌恶，恶心（强烈排斥）"
+    ]
+  },
+  {
+    "name": "a aversão",
+    "trans": [
+      "名. 反感，讨厌（长期的态度，后接 a；复数 -ões）"
+    ]
+  },
+  {
+    "name": "o repúdio",
+    "trans": [
+      "名. 强烈谴责，断然拒绝（公开表态）"
+    ]
+  },
+  {
+    "name": "o desdém",
+    "trans": [
+      "名. 不屑，瞧不起（写在脸上，复数 -éns）"
+    ]
+  },
+  {
+    "name": "a indiferença",
+    "trans": [
+      "名. 冷漠，漠不关心"
+    ]
+  },
+  {
+    "name": "a apatia",
+    "trans": [
+      "名. 无精打采，麻木（提不起劲）"
+    ]
+  },
+  {
+    "name": "o alento",
+    "trans": [
+      "名. 鼓舞，干劲；气息"
+    ]
+  },
+  {
+    "name": "o ânimo",
+    "trans": [
+      "名. 精神，劲头；情绪"
+    ]
+  },
+  {
+    "name": "o estado de espírito",
+    "trans": [
+      "名. 心情，精神状态（一时的）"
+    ]
+  },
+  {
+    "name": "o êxtase",
+    "trans": [
+      "名. 狂喜，如痴如醉"
+    ]
+  },
+  {
+    "name": "a euforia",
+    "trans": [
+      "名. 兴奋欢腾（一时的狂热）"
+    ]
+  },
+  {
+    "name": "a serenidade",
+    "trans": [
+      "名. 从容，平静（遇事不慌）"
+    ]
+  },
+  {
+    "name": "a compaixão",
+    "trans": [
+      "名. 同情，怜悯（想去帮；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a piedade",
+    "trans": [
+      "名. 可怜，怜悯（对弱者）；虔诚"
+    ]
+  },
+  {
+    "name": "a empatia",
+    "trans": [
+      "名. 共情，设身处地的理解"
+    ]
+  },
+  {
+    "name": "o altruísmo",
+    "trans": [
+      "名. 利他，舍己为人"
+    ]
+  },
+  {
+    "name": "o egoísmo",
+    "trans": [
+      "名. 自私"
+    ]
+  },
+  {
+    "name": "a arrogância",
+    "trans": [
+      "名. 自大，盛气凌人（日常最常用）"
+    ]
+  },
+  {
+    "name": "a humildade",
+    "trans": [
+      "名. 谦逊；虚心"
+    ]
+  },
+  {
+    "name": "o pudor",
+    "trans": [
+      "名. 羞耻心，矜持（复数 -es）"
+    ]
+  },
+  {
+    "name": "o decoro",
+    "trans": [
+      "名. 得体，体统"
+    ]
+  },
+  {
+    "name": "a audácia",
+    "trans": [
+      "名. 胆识，大胆"
+    ]
+  },
+  {
+    "name": "a cobardia",
+    "trans": [
+      "名. 懦弱，胆小怕事（巴西把 b 换成 v）"
+    ]
+  },
+  {
+    "name": "a hesitação",
+    "trans": [
+      "名. 犹豫，迟疑（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a obstinação",
+    "trans": [
+      "名. 固执，执着（可褒可贬；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a teimosia",
+    "trans": [
+      "名. 倔强，牛脾气（日常，多贬义）"
+    ]
+  },
+  {
+    "name": "a perseverança",
+    "trans": [
+      "名. 坚持不懈，毅力"
+    ]
+  },
+  {
+    "name": "o afinco",
+    "trans": [
+      "名. 刻苦，全力以赴（常说 com ~）"
+    ]
+  },
+  {
+    "name": "o zelo",
+    "trans": [
+      "名. 尽心尽责；（过分的）热心"
+    ]
+  },
+  {
+    "name": "o desleixo",
+    "trans": [
+      "名. 邋遢，马虎（不修边幅、不上心）"
+    ]
+  },
+  {
+    "name": "a leviandade",
+    "trans": [
+      "名. 轻率，不负责任"
+    ]
+  },
+  {
+    "name": "a ingenuidade",
+    "trans": [
+      "名. 天真，容易轻信"
+    ]
+  },
+  {
+    "name": "a crueldade",
+    "trans": [
+      "名. 残忍"
+    ]
+  },
+  {
+    "name": "a hipocrisia",
+    "trans": [
+      "名. 虚伪"
+    ]
+  },
+  {
+    "name": "o cinismo",
+    "trans": [
+      "名. 厚颜无耻，冷漠的态度；玩世不恭"
+    ]
+  },
+  {
+    "name": "o sarcasmo",
+    "trans": [
+      "名. 挖苦，尖刻的讽刺（比 ironia 伤人）"
+    ]
+  },
+  {
+    "name": "a cumplicidade",
+    "trans": [
+      "名. 默契，心照不宣；同谋"
+    ]
+  },
+  {
+    "name": "a afinidade",
+    "trans": [
+      "名. 投缘，相近之处；姻亲关系"
+    ]
+  },
+  {
+    "name": "o apego",
+    "trans": [
+      "名. 依恋，舍不得（人、物，后接 a）"
+    ]
+  },
+  {
+    "name": "a ternura",
+    "trans": [
+      "名. 温情，柔情"
+    ]
+  },
+  {
+    "name": "o fervor",
+    "trans": [
+      "名. 热诚，狂热（宗教、政治，复数 -es）"
+    ]
+  },
+  {
+    "name": "o anseio",
+    "trans": [
+      "名. 渴望，热切的愿望（书面）"
+    ]
+  },
+  {
+    "name": "a ânsia",
+    "trans": [
+      "名. 急切，迫不及待；（复数）恶心"
+    ]
+  },
+  {
+    "name": "a cobiça",
+    "trans": [
+      "名. 贪图，垂涎（别人的东西）"
+    ]
+  },
+  {
+    "name": "a ganância",
+    "trans": [
+      "名. 贪婪（对钱、利益不知足）"
+    ]
+  },
+  {
+    "name": "o ímpeto",
+    "trans": [
+      "名. 冲劲，一时冲动"
+    ]
+  },
+  {
+    "name": "o instinto",
+    "trans": [
+      "名. 本能，直觉"
+    ]
+  },
+  {
+    "name": "a índole",
+    "trans": [
+      "名. 天性，本性（人的；也指事的性质）"
+    ]
+  },
+  {
+    "name": "a propensão",
+    "trans": [
+      "名. 倾向，容易（后接 para；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a vocação",
+    "trans": [
+      "名. 志向，天生适合做的事（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a autoestima",
+    "trans": [
+      "名. 自尊，自信心（对自己的评价）"
+    ]
+  },
+  {
+    "name": "a resiliência",
+    "trans": [
+      "名. 韧性，抗压复原的能力"
+    ]
+  },
+  {
+    "name": "a exaustão",
+    "trans": [
+      "名. 筋疲力尽，耗尽"
+    ]
+  },
+  {
+    "name": "o esgotamento",
+    "trans": [
+      "名. 用尽，枯竭；身心俱疲（病）"
+    ]
+  },
+  {
+    "name": "a adversidade",
+    "trans": [
+      "名. 逆境，厄运"
+    ]
+  },
+  {
+    "name": "o flagelo",
+    "trans": [
+      "名. 祸害，灾祸（大范围的）"
+    ]
+  },
+  {
+    "name": "o fardo",
+    "trans": [
+      "名. 重担，包袱；（货物的）捆"
+    ]
+  },
+  {
+    "name": "a viragem",
+    "trans": [
+      "名. 转折，转向（局势、方向）"
+    ]
+  },
+  {
+    "name": "o ponto de viragem",
+    "trans": [
+      "名. 转折点（巴西第三个词是 virada）"
+    ]
+  },
+  {
+    "name": "a reviravolta",
+    "trans": [
+      "名. 突然的大逆转，峰回路转"
+    ]
+  },
+  {
+    "name": "a transformação",
+    "trans": [
+      "名. 转变，改造（彻底变样；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a reestruturação",
+    "trans": [
+      "名. 重组（机构、债务；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a escalada",
+    "trans": [
+      "名. （冲突、价格的）逐步升级，攀升；攀岩"
+    ]
+  },
+  {
+    "name": "a aceleração",
+    "trans": [
+      "名. 加快，加速（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o abrandamento",
+    "trans": [
+      "名. 减速，放缓（经济、车速）"
+    ]
+  },
+  {
+    "name": "o acréscimo",
+    "trans": [
+      "名. 增加的部分，增长"
+    ]
+  },
+  {
+    "name": "o decréscimo",
+    "trans": [
+      "名. 减少，下降（数量）"
+    ]
+  },
+  {
+    "name": "o alargamento",
+    "trans": [
+      "名. 扩大，拓宽（范围、道路、欧盟）"
+    ]
+  },
+  {
+    "name": "a proliferação",
+    "trans": [
+      "名. 激增，扩散（多指不好的；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a banalização",
+    "trans": [
+      "名. 变得稀松平常，不再被当回事（复数 -ões）"
+    ]
+  },
+  {
+    "name": "a polarização",
+    "trans": [
+      "名. 两极分化（立场；复数 -ões）"
+    ]
+  },
+  {
+    "name": "a erosão",
+    "trans": [
+      "名. 侵蚀；（信任、权力的）逐渐削弱（复数 -ões）"
+    ]
+  },
+  {
+    "name": "o colapso",
+    "trans": [
+      "名. 崩溃，垮掉（系统、身体、建筑）"
+    ]
+  },
+  {
+    "name": "a derrocada",
+    "trans": [
+      "名. 崩塌，坍塌；（政权、生意）垮台"
+    ]
+  },
+  {
+    "name": "o descalabro",
+    "trans": [
+      "名. 惨败，一塌糊涂的局面"
+    ]
+  },
+  {
+    "name": "o marasmo",
+    "trans": [
+      "名. 死气沉沉，停滞"
+    ]
+  },
+  {
+    "name": "a turbulência",
+    "trans": [
+      "名. 动荡；（飞行）颠簸，湍流"
+    ]
+  },
+  {
+    "name": "o cúmulo",
+    "trans": [
+      "名. 极点（常带贬义，表示太过分）"
+    ]
+  },
+  {
+    "name": "o entrave",
+    "trans": [
+      "名. 阻碍，绊脚石（使进展变慢，后接 a）"
+    ]
+  },
+  {
+    "name": "o empecilho",
+    "trans": [
+      "名. 累赘，碍事的人或物（比 entrave 口语）"
+    ]
+  },
+  {
+    "name": "o contratempo",
+    "trans": [
+      "名. 小意外，不顺利的小事"
+    ]
+  },
+  {
+    "name": "o revés",
+    "trans": [
+      "名. 挫折，失利（复数 -eses）"
+    ]
+  },
+  {
+    "name": "o fosso",
+    "trans": [
+      "名. 差距，鸿沟（贫富、代际）；护城河"
+    ]
+  },
+  {
+    "name": "o abismo",
+    "trans": [
+      "名. 深渊；天壤之别"
+    ]
+  },
+  {
+    "name": "o hiato",
+    "trans": [
+      "名. 空白期，间断；（语音）元音分读"
+    ]
+  },
+  {
+    "name": "o desfasamento",
+    "trans": [
+      "名. 脱节，不同步（时间、现实之间；巴西说 defasagem）"
+    ]
+  },
+  {
+    "name": "o rumo",
+    "trans": [
+      "名. 方向，走向"
+    ]
+  },
+  {
+    "name": "o decurso",
+    "trans": [
+      "名. （时间、事情的）进行过程（常说 no ~ de）"
+    ]
+  },
+  {
+    "name": "a sequela",
+    "trans": [
+      "名. 后遗症；续集（电影，巴西多说 sequência）"
+    ]
+  },
+  {
+    "name": "a alavanca",
+    "trans": [
+      "名. 杠杆；推动力，助力"
+    ]
+  },
+  {
+    "name": "o trunfo",
+    "trans": [
+      "名. 王牌，优势；（纸牌）主牌"
+    ]
+  },
+  {
+    "name": "o proveito",
+    "trans": [
+      "名. 好处，益处（常说 tirar ~ de）"
+    ]
+  },
+  {
+    "name": "a salvaguarda",
+    "trans": [
+      "名. 保护，保障（权益、遗产）"
+    ]
+  },
+  {
+    "name": "o cunho",
+    "trans": [
+      "名. 印记，特色（常说 de ~ + 形容词）"
+    ]
+  },
+  {
+    "name": "o cariz",
+    "trans": [
+      "名. 性质，倾向（多用于 de ~ + 形容词）"
+    ]
+  },
+  {
+    "name": "o pano de fundo",
+    "trans": [
+      "名. 背景（故事、事件发生的环境）"
+    ]
+  },
+  {
+    "name": "o fio condutor",
+    "trans": [
+      "名. 贯穿始终的主线"
+    ]
+  },
+  {
+    "name": "o bode expiatório",
+    "trans": [
+      "名. 替罪羊"
+    ]
+  },
+  {
+    "name": "o círculo vicioso",
+    "trans": [
+      "名. 恶性循环"
+    ]
+  },
+  {
+    "name": "aferir",
+    "trans": [
+      "动. 检验，评估（水平、结果是否达标；也指校准仪器；不规则）"
+    ]
+  },
+  {
+    "name": "corroborar",
+    "trans": [
+      "动. 证实，佐证（用新的证据支持已有的说法）"
+    ]
+  },
+  {
+    "name": "refutar",
+    "trans": [
+      "动. 驳倒，反驳（拿出论据，比 contestar 更彻底）"
+    ]
+  },
+  {
+    "name": "elucidar",
+    "trans": [
+      "动. 阐明，弄清楚（疑点、问题，比 esclarecer 书面）"
+    ]
+  },
+  {
+    "name": "inferir",
+    "trans": [
+      "动. 推断，推论（从已知事实得出，学术文章常用；不规则）"
+    ]
+  },
+  {
+    "name": "discernir",
+    "trans": [
+      "动. 分辨，看清（真假、是非、细微差别；不规则）"
+    ]
+  },
+  {
+    "name": "vislumbrar",
+    "trans": [
+      "动. 隐约看到；看出（希望、出路的苗头）"
+    ]
+  },
+  {
+    "name": "antever",
+    "trans": [
+      "动. 预见，预料（根据迹象看出将要发生的事）"
+    ]
+  },
+  {
+    "name": "sondar",
+    "trans": [
+      "动. 试探，摸底（想法、意向）；探测（海底、地层）"
+    ]
+  },
+  {
+    "name": "dissecar",
+    "trans": [
+      "动. 细致剖析（作品、问题）；解剖"
+    ]
+  },
+  {
+    "name": "deslindar",
+    "trans": [
+      "动. 理清，查明（错综复杂的事、案件）"
+    ]
+  },
+  {
+    "name": "desvendar",
+    "trans": [
+      "动. 揭开（谜团、秘密）"
+    ]
+  },
+  {
+    "name": "desmistificar",
+    "trans": [
+      "动. 破除神秘感，澄清（错误观念）"
+    ]
+  },
+  {
+    "name": "desconstruir",
+    "trans": [
+      "动. 拆解，解构（成见、话语、理论；不规则）"
+    ]
+  },
+  {
+    "name": "equacionar",
+    "trans": [
+      "动. 考虑，权衡（方案、可能性，新闻常用）"
+    ]
+  },
+  {
+    "name": "extrapolar",
+    "trans": [
+      "动. 推及，外推（把局部的结论用到更大范围）"
+    ]
+  },
+  {
+    "name": "proferir",
+    "trans": [
+      "动. 发表（演讲）；宣布（判决）；说出（话；不规则）"
+    ]
+  },
+  {
+    "name": "aludir",
+    "trans": [
+      "动. 间接提到，影射（不展开说，后接 a）"
+    ]
+  },
+  {
+    "name": "evocar",
+    "trans": [
+      "动. 唤起（回忆），追忆"
+    ]
+  },
+  {
+    "name": "invocar",
+    "trans": [
+      "动. 援引，以……为理由（法律、权利、借口）"
+    ]
+  },
+  {
+    "name": "enumerar",
+    "trans": [
+      "动. 列举，一一说出"
+    ]
+  },
+  {
+    "name": "elencar",
+    "trans": [
+      "动. 列出，罗列（列成清单，报告、公文常用）"
+    ]
+  },
+  {
+    "name": "frisar",
+    "trans": [
+      "动. 着重指出（说话时特意点明，新闻常用）"
+    ]
+  },
+  {
+    "name": "sublinhar",
+    "trans": [
+      "动. 强调；在……下面画线"
+    ]
+  },
+  {
+    "name": "realçar",
+    "trans": [
+      "动. 突出，使显眼；着重指出（优点、作用）"
+    ]
+  },
+  {
+    "name": "reiterar",
+    "trans": [
+      "动. 重申（立场、承诺）"
+    ]
+  },
+  {
+    "name": "ressalvar",
+    "trans": [
+      "动. 补充说明（指出例外或保留意见）"
+    ]
+  },
+  {
+    "name": "contrapor",
+    "trans": [
+      "动. 提出……来对照或反驳（后接 a；不规则）"
+    ]
+  },
+  {
+    "name": "objetar",
+    "trans": [
+      "动. 提出异议，反对说（后接 que 或 a）"
+    ]
+  },
+  {
+    "name": "discorrer",
+    "trans": [
+      "动. 侃侃而谈，论述（后接 sobre）"
+    ]
+  },
+  {
+    "name": "exortar",
+    "trans": [
+      "动. 敦促，号召（郑重地劝人做某事，后接 a）"
+    ]
+  },
+  {
+    "name": "interpelar",
+    "trans": [
+      "动. 当面质询；（警察等）拦下盘问"
+    ]
+  },
+  {
+    "name": "dirimir",
+    "trans": [
+      "动. 解决，裁定（争端、分歧，法律和正式文体）"
+    ]
+  },
+  {
+    "name": "divergir",
+    "trans": [
+      "动. 有分歧，不一致（后接 de、em、sobre；不规则）"
+    ]
+  },
+  {
+    "name": "convergir",
+    "trans": [
+      "动. 汇聚，趋于一致（后接 para、em；不规则）"
+    ]
+  },
+  {
+    "name": "consentir",
+    "trans": [
+      "动. 准许，默许（后接 em；不规则）"
+    ]
+  },
+  {
+    "name": "aceder",
+    "trans": [
+      "动. 登录，进入（系统、资料）；答应（请求；后接 a）"
+    ]
+  },
+  {
+    "name": "acatar",
+    "trans": [
+      "动. 遵从，服从（命令、判决，哪怕不赞成）"
+    ]
+  },
+  {
+    "name": "abdicar",
+    "trans": [
+      "动. 放弃（权利、利益）；退位（后接 de）"
+    ]
+  },
+  {
+    "name": "renunciar",
+    "trans": [
+      "动. 辞去，放弃（职位、权利，后接 a）"
+    ]
+  },
+  {
+    "name": "repudiar",
+    "trans": [
+      "动. 谴责，断然拒斥（表明道义上的反对）"
+    ]
+  },
+  {
+    "name": "interceder",
+    "trans": [
+      "动. 替人说情（后接 por、junto de）"
+    ]
+  },
+  {
+    "name": "apaziguar",
+    "trans": [
+      "动. 平息（怒气、争端），安抚"
+    ]
+  },
+  {
+    "name": "insurgir-se",
+    "trans": [
+      "动. 奋起反对，抗争（后接 contra）"
+    ]
+  },
+  {
+    "name": "equiparar",
+    "trans": [
+      "动. 使等同，同等对待（后接 a）"
+    ]
+  },
+  {
+    "name": "coadunar-se",
+    "trans": [
+      "动. 相符，协调（后接 com，多用于否定）"
+    ]
+  },
+  {
+    "name": "destoar",
+    "trans": [
+      "动. 不协调，格格不入（后接 de）"
+    ]
+  },
+  {
+    "name": "escamotear",
+    "trans": [
+      "动. 掩盖，避而不谈（事实、问题，含贬义）"
+    ]
+  },
+  {
+    "name": "encobrir",
+    "trans": [
+      "动. 隐瞒，包庇（错误、罪行、犯错的人；不规则）"
+    ]
+  },
+  {
+    "name": "mascarar",
+    "trans": [
+      "动. 粉饰，遮掩（用好看的表象盖住问题）"
+    ]
+  },
+  {
+    "name": "dissimular",
+    "trans": [
+      "动. 藏起，不流露（情绪、意图）"
+    ]
+  },
+  {
+    "name": "deturpar",
+    "trans": [
+      "动. 歪曲（别人的话、意思，贬义）"
+    ]
+  },
+  {
+    "name": "desvirtuar",
+    "trans": [
+      "动. 使失去本意，使变质（原则、传统、计划）"
+    ]
+  },
+  {
+    "name": "distorcer",
+    "trans": [
+      "动. 扭曲，使失真（事实、画面、声音）"
+    ]
+  },
+  {
+    "name": "branquear",
+    "trans": [
+      "动. 洗（钱）；美化，洗白（不光彩的过去）"
+    ]
+  },
+  {
+    "name": "eximir-se",
+    "trans": [
+      "动. 推脱，逃避（责任、义务，后接 de）"
+    ]
+  },
+  {
+    "name": "esquivar-se",
+    "trans": [
+      "动. 躲开，回避（问题、拳头、麻烦，后接 a、de）"
+    ]
+  },
+  {
+    "name": "escudar-se",
+    "trans": [
+      "动. 拿……当挡箭牌（后接 em，贬义）"
+    ]
+  },
+  {
+    "name": "imiscuir-se",
+    "trans": [
+      "动. 插手，干涉（别人的事，后接 em，贬义；不规则）"
+    ]
+  },
+  {
+    "name": "denegrir",
+    "trans": [
+      "动. 抹黑，诋毁（名誉、形象；不规则）"
+    ]
+  },
+  {
+    "name": "difamar",
+    "trans": [
+      "动. 诽谤，中伤（散布不实之词，可构成犯罪）"
+    ]
+  },
+  {
+    "name": "relegar",
+    "trans": [
+      "动. 把……降到次要位置，冷落（后接 para、a）"
+    ]
+  },
+  {
+    "name": "banalizar",
+    "trans": [
+      "动. 使变得平常，使人习以为常（多含贬义）"
+    ]
+  },
+  {
+    "name": "instaurar",
+    "trans": [
+      "动. 设立，建立（制度）；启动（诉讼、纪律程序）"
+    ]
+  },
+  {
+    "name": "instituir",
+    "trans": [
+      "动. 设立（奖项、节日、规章；不规则）"
+    ]
+  },
+  {
+    "name": "promulgar",
+    "trans": [
+      "动. 签署颁布（法律，由总统进行）"
+    ]
+  },
+  {
+    "name": "decretar",
+    "trans": [
+      "动. 下令宣布（紧急状态、哀悼日等）"
+    ]
+  },
+  {
+    "name": "abolir",
+    "trans": [
+      "动. 废除（制度、刑罚、边境检查）"
+    ]
+  },
+  {
+    "name": "vedar",
+    "trans": [
+      "动. 禁止（进入、参与，后接 a）；围住，封严"
+    ]
+  },
+  {
+    "name": "cercear",
+    "trans": [
+      "动. 削减，限制（自由、权利，含批评）"
+    ]
+  },
+  {
+    "name": "coagir",
+    "trans": [
+      "动. 胁迫，逼迫（后接 a）"
+    ]
+  },
+  {
+    "name": "destituir",
+    "trans": [
+      "动. 免去……的职务，罢免（后接 de；不规则）"
+    ]
+  },
+  {
+    "name": "exonerar",
+    "trans": [
+      "动. 解除（公职，多用于政府公文）；免除（义务）"
+    ]
+  },
+  {
+    "name": "incumbir",
+    "trans": [
+      "动. 委托，责成（后接 de）；由……负责（后接 a）"
+    ]
+  },
+  {
+    "name": "imputar",
+    "trans": [
+      "动. 归咎于，归罪于（把过错算在某人头上，后接 a）"
+    ]
+  },
+  {
+    "name": "incorrer",
+    "trans": [
+      "动. 招致，陷入（错误、处罚、风险，后接 em）"
+    ]
+  },
+  {
+    "name": "transgredir",
+    "trans": [
+      "动. 违反，逾越（规矩、界限；不规则）"
+    ]
+  },
+  {
+    "name": "deliberar",
+    "trans": [
+      "动. 商议后作出决定（会议、法庭、委员会）"
+    ]
+  },
+  {
+    "name": "nortear",
+    "trans": [
+      "动. 指引，作为……的指导原则"
+    ]
+  },
+  {
+    "name": "pautar",
+    "trans": [
+      "动. 使遵循，以……为准则（常带 -se，后接 por）"
+    ]
+  },
+  {
+    "name": "emergir",
+    "trans": [
+      "动. 浮现，兴起；浮出水面"
+    ]
+  },
+  {
+    "name": "eclodir",
+    "trans": [
+      "动. 爆发（战争、危机、疫情）；孵化"
+    ]
+  },
+  {
+    "name": "irromper",
+    "trans": [
+      "动. 突然闯入，突然出现（后接 em、por）"
+    ]
+  },
+  {
+    "name": "deflagrar",
+    "trans": [
+      "动. （火灾、冲突）突然发生；引爆"
+    ]
+  },
+  {
+    "name": "despontar",
+    "trans": [
+      "动. 初露，崭露头角；（太阳、芽）冒出来"
+    ]
+  },
+  {
+    "name": "advir",
+    "trans": [
+      "动. 由……而来（后果、好处，后接 de；不规则）"
+    ]
+  },
+  {
+    "name": "emanar",
+    "trans": [
+      "动. 发出，出自（权力、命令、气味，后接 de）"
+    ]
+  },
+  {
+    "name": "radicar",
+    "trans": [
+      "动. 根源在于（后接 em）；与 -se 连用：定居"
+    ]
+  },
+  {
+    "name": "remontar",
+    "trans": [
+      "动. 追溯到（某个年代，后接 a）"
+    ]
+  },
+  {
+    "name": "redundar",
+    "trans": [
+      "动. 最终落得（多指不好的结果，后接 em）"
+    ]
+  },
+  {
+    "name": "culminar",
+    "trans": [
+      "动. 达到顶点，以……告终（后接 em、com）"
+    ]
+  },
+  {
+    "name": "desembocar",
+    "trans": [
+      "动. 导向，发展成（后接 em）；（河、街）通到"
+    ]
+  },
+  {
+    "name": "alastrar",
+    "trans": [
+      "动. 蔓延，扩散（火势、疾病、抗议）"
+    ]
+  },
+  {
+    "name": "grassar",
+    "trans": [
+      "动. 肆虐，猖獗（瘟疫、腐败等坏事，书面）"
+    ]
+  },
+  {
+    "name": "proliferar",
+    "trans": [
+      "动. 激增，大量滋生（多指令人担忧的事物）"
+    ]
+  },
+  {
+    "name": "despoletar",
+    "trans": [
+      "动. 触发，引发（葡萄牙报刊常用，有人认为应说 desencadear）"
+    ]
+  },
+  {
+    "name": "pairar",
+    "trans": [
+      "动. 笼罩，悬着（疑云、威胁）；盘旋"
+    ]
+  },
+  {
+    "name": "subsistir",
+    "trans": [
+      "动. 仍然存在（疑问、问题）；维持生计"
+    ]
+  },
+  {
+    "name": "imperar",
+    "trans": [
+      "动. 盛行，主宰一切（氛围、规则、混乱）"
+    ]
+  },
+  {
+    "name": "vingar",
+    "trans": [
+      "动. 站住脚，成功（想法、事业、幼苗）；报仇"
+    ]
+  },
+  {
+    "name": "sucumbir",
+    "trans": [
+      "动. 屈服，抵挡不住；丧命（后接 a）"
+    ]
+  },
+  {
+    "name": "esmorecer",
+    "trans": [
+      "动. 减弱，松懈（热情、力量、希望）"
+    ]
+  },
+  {
+    "name": "definhar",
+    "trans": [
+      "动. 日渐衰弱，凋敝（人、植物、村镇）"
+    ]
+  },
+  {
+    "name": "desmoronar-se",
+    "trans": [
+      "动. 坍塌，瓦解（建筑、帝国、梦想）"
+    ]
+  },
+  {
+    "name": "ruir",
+    "trans": [
+      "动. 倒塌（房屋、桥梁）；彻底失败（计划；不规则）"
+    ]
+  },
+  {
+    "name": "dissipar",
+    "trans": [
+      "动. 消除，驱散（疑虑、误会、雾）"
+    ]
+  },
+  {
+    "name": "desvanecer-se",
+    "trans": [
+      "动. 渐渐消失，淡去（记忆、颜色、希望）"
+    ]
+  },
+  {
+    "name": "carecer",
+    "trans": [
+      "动. 缺乏，需要（后接 de，书面；多指抽象的东西）"
+    ]
+  },
+  {
+    "name": "escassear",
+    "trans": [
+      "动. 日益稀缺，不够用（主语是缺的东西）"
+    ]
+  },
+  {
+    "name": "minar",
+    "trans": [
+      "动. 暗中破坏，逐渐削弱（信任、权威、健康）"
+    ]
+  },
+  {
+    "name": "corroer",
+    "trans": [
+      "动. 侵蚀，腐蚀（金属；也指信任、收入；不规则）"
+    ]
+  },
+  {
+    "name": "abalar",
+    "trans": [
+      "动. 动摇，震动（信念、市场、国家）"
+    ]
+  },
+  {
+    "name": "assolar",
+    "trans": [
+      "动. 席卷，重创（灾害、饥荒、战争）"
+    ]
+  },
+  {
+    "name": "dizimar",
+    "trans": [
+      "动. 使大量死亡，几乎灭绝"
+    ]
+  },
+  {
+    "name": "exacerbar",
+    "trans": [
+      "动. 加剧，激化（矛盾、情绪、疼痛；比 agravar 书面）"
+    ]
+  },
+  {
+    "name": "aguçar",
+    "trans": [
+      "动. 激起（好奇心、胃口），使更敏锐；削尖"
+    ]
+  },
+  {
+    "name": "instigar",
+    "trans": [
+      "动. 怂恿，挑动；激发（后接 a）"
+    ]
+  },
+  {
+    "name": "incitar",
+    "trans": [
+      "动. 煽动，鼓动（公开地，后接 a）"
+    ]
+  },
+  {
+    "name": "fustigar",
+    "trans": [
+      "动. （风雨）猛烈袭击；抨击"
+    ]
+  },
+  {
+    "name": "esbanjar",
+    "trans": [
+      "动. 挥霍，乱花（钱、天赋、时间）"
+    ]
+  },
+  {
+    "name": "arrebatar",
+    "trans": [
+      "动. 夺得（奖项、冠军）；使陶醉"
+    ]
+  },
+  {
+    "name": "ofuscar",
+    "trans": [
+      "动. 使黯然失色；使目眩"
+    ]
+  },
+  {
+    "name": "entravar",
+    "trans": [
+      "动. 阻碍，拖慢（进展、程序）"
+    ]
+  },
+  {
+    "name": "inviabilizar",
+    "trans": [
+      "动. 使行不通，使无法实现"
+    ]
+  },
+  {
+    "name": "protelar",
+    "trans": [
+      "动. 拖延，一再推后（多含批评，adiar 是中性）"
+    ]
+  },
+  {
+    "name": "mitigar",
+    "trans": [
+      "动. 减轻，缓解（影响、风险、痛苦，报告常用）"
+    ]
+  },
+  {
+    "name": "amenizar",
+    "trans": [
+      "动. 缓和，使舒缓（气氛、语气、气温）"
+    ]
+  },
+  {
+    "name": "colmatar",
+    "trans": [
+      "动. 填补（空白、缺口、不足）"
+    ]
+  },
+  {
+    "name": "suprir",
+    "trans": [
+      "动. 满足（需要）；弥补（缺少的东西）"
+    ]
+  },
+  {
+    "name": "sanar",
+    "trans": [
+      "动. 消除，纠正（分歧、缺陷、弊病，正式）"
+    ]
+  },
+  {
+    "name": "viabilizar",
+    "trans": [
+      "动. 使可行，促成（计划、投资）"
+    ]
+  },
+  {
+    "name": "propiciar",
+    "trans": [
+      "动. 促成，为……创造条件"
+    ]
+  },
+  {
+    "name": "alicerçar",
+    "trans": [
+      "动. 使建立在……基础上（后接 em，多用于抽象事物）"
+    ]
+  },
+  {
+    "name": "cimentar",
+    "trans": [
+      "动. 巩固，加深（友谊、地位、联盟）"
+    ]
+  },
+  {
+    "name": "encetar",
+    "trans": [
+      "动. 开始，着手（谈判、对话，比 iniciar 正式）"
+    ]
+  },
+  {
+    "name": "empreender",
+    "trans": [
+      "动. 着手进行（艰巨的事：改革、旅程）；创业"
+    ]
+  },
+  {
+    "name": "granjear",
+    "trans": [
+      "动. 赢得（尊敬、名声、好感）"
+    ]
+  },
+  {
+    "name": "angariar",
+    "trans": [
+      "动. 筹集，招揽（捐款、客户、签名）"
+    ]
+  },
+  {
+    "name": "auferir",
+    "trans": [
+      "动. 领取，获得（收入、工资，公文用语；不规则）"
+    ]
+  },
+  {
+    "name": "almejar",
+    "trans": [
+      "动. 渴望，力求得到（远大的目标，书面）"
+    ]
+  },
+  {
+    "name": "enveredar",
+    "trans": [
+      "动. 走上（某条道路、职业，后接 por）"
+    ]
+  },
+  {
+    "name": "congregar",
+    "trans": [
+      "动. 聚集，把……团结在一起"
+    ]
+  },
+  {
+    "name": "conjugar",
+    "trans": [
+      "动. 使结合，兼顾（后接 com）；变位（动词）"
+    ]
+  },
+  {
+    "name": "aliar",
+    "trans": [
+      "动. 把（两种优点）结合起来（后接 a）；与 -se 连用：结盟"
+    ]
+  },
+  {
+    "name": "forjar",
+    "trans": [
+      "动. 伪造，编造（文件、证据）；锻造"
+    ]
+  },
+  {
+    "name": "tecer",
+    "trans": [
+      "动. 发表（评论、赞扬，常与 críticas、elogios 搭配）；织"
+    ]
+  },
+  {
+    "name": "esboçar",
+    "trans": [
+      "动. 草拟，勾勒；微露（笑容）"
+    ]
+  },
+  {
+    "name": "delinear",
+    "trans": [
+      "动. 拟定，勾画出（计划、战略的轮廓）"
+    ]
+  },
+  {
+    "name": "delimitar",
+    "trans": [
+      "动. 界定，划出界限（主题、区域、权限）"
+    ]
+  },
+  {
+    "name": "cingir-se",
+    "trans": [
+      "动. 只限于，不超出（后接 a，正式）"
+    ]
+  },
+  {
+    "name": "ater-se",
+    "trans": [
+      "动. 严守，紧扣（事实、文本，后接 a；不规则）"
+    ]
+  },
+  {
+    "name": "debruçar-se",
+    "trans": [
+      "动. 深入探讨（后接 sobre）；俯身"
+    ]
+  },
+  {
+    "name": "perpassar",
+    "trans": [
+      "动. 贯穿，弥漫于（主题、情绪）"
+    ]
+  },
+  {
+    "name": "impregnar",
+    "trans": [
+      "动. 浸透，弥漫（气味、思想、氛围）"
+    ]
+  },
+  {
+    "name": "incutir",
+    "trans": [
+      "动. 灌输，使养成（价值观、习惯、恐惧，后接 em）"
+    ]
+  },
+  {
+    "name": "espelhar",
+    "trans": [
+      "动. 反映，体现（现实、感情；像镜子一样）"
+    ]
+  },
+  {
+    "name": "transparecer",
+    "trans": [
+      "动. 流露出来（情绪、态度，常说 deixar ……）"
+    ]
+  },
+  {
+    "name": "denotar",
+    "trans": [
+      "动. 显示出，表明（某种态度、水平）"
+    ]
+  },
+  {
+    "name": "revestir-se",
+    "trans": [
+      "动. 具有（重要性、特殊性质，后接 de；不规则）"
+    ]
+  },
+  {
+    "name": "afigurar-se",
+    "trans": [
+      "动. 看来，显得（书面，比 parecer 正式）"
+    ]
+  },
+  {
+    "name": "sobressair",
+    "trans": [
+      "动. 突出，出众（在同类中显眼；不规则）"
+    ]
+  },
+  {
+    "name": "sobrepor-se",
+    "trans": [
+      "动. 凌驾于……之上，压倒（后接 a；不规则）"
+    ]
+  },
+  {
+    "name": "suplantar",
+    "trans": [
+      "动. 超越并取代，胜过"
+    ]
+  },
+  {
+    "name": "transcender",
+    "trans": [
+      "动. 超越，超出（界限、范围、时代）"
+    ]
+  },
+  {
+    "name": "enaltecer",
+    "trans": [
+      "动. 颂扬，高度赞扬（功绩、品质）"
+    ]
+  },
+  {
+    "name": "perpetuar",
+    "trans": [
+      "动. 使长久延续（偏见、权力、记忆）"
+    ]
+  },
+  {
+    "name": "acautelar",
+    "trans": [
+      "动. 预先保障，防范（利益、风险，正式）"
+    ]
+  },
+  {
+    "name": "dissuadir",
+    "trans": [
+      "动. 劝阻，打消念头（后接 de）"
+    ]
+  },
+  {
+    "name": "subverter",
+    "trans": [
+      "动. 颠覆（秩序、规则、传统）"
+    ]
+  },
+  {
+    "name": "perpetrar",
+    "trans": [
+      "动. 犯下（罪行、暴行，正式）"
+    ]
+  },
+  {
+    "name": "falacioso",
+    "trans": [
+      "形. 似是而非的，站不住脚的（论证、说法，贬义）"
+    ]
+  },
+  {
+    "name": "inequívoco",
+    "trans": [
+      "形. 明确无误的，不容误解的"
+    ]
+  },
+  {
+    "name": "categórico",
+    "trans": [
+      "形. 斩钉截铁的，不留余地的（肯定、否认）"
+    ]
+  },
+  {
+    "name": "cabal",
+    "trans": [
+      "形. 充分的，彻底的（证明、解释；复数 -ais）"
+    ]
+  },
+  {
+    "name": "dúbio",
+    "trans": [
+      "形. 含糊不清的；可疑的，不太正派的"
+    ]
+  },
+  {
+    "name": "ambíguo",
+    "trans": [
+      "形. 有歧义的，模棱两可的（话语、态度）"
+    ]
+  },
+  {
+    "name": "difuso",
+    "trans": [
+      "形. 模糊的，笼统的（感觉、界限）；（光）漫射的"
+    ]
+  },
+  {
+    "name": "hermético",
+    "trans": [
+      "形. 晦涩难懂的（作品、文风）；密封的"
+    ]
+  },
+  {
+    "name": "inteligível",
+    "trans": [
+      "形. 看得懂的，听得清的（复数 -eis；不是「聪明的」）"
+    ]
+  },
+  {
+    "name": "tácito",
+    "trans": [
+      "形. 心照不宣的，默认的（没有说出口）"
+    ]
+  },
+  {
+    "name": "velado",
+    "trans": [
+      "形. 含蓄的，暗中的（批评、威胁）"
+    ]
+  },
+  {
+    "name": "latente",
+    "trans": [
+      "形. 潜在的，潜伏的（冲突、疾病）"
+    ]
+  },
+  {
+    "name": "flagrante",
+    "trans": [
+      "形. 明目张胆的，明摆着的（错误、违法；名词指现行犯案）"
+    ]
+  },
+  {
+    "name": "gritante",
+    "trans": [
+      "形. 刺眼的，极其明显的（差别、不公）"
+    ]
+  },
+  {
+    "name": "ostensivo",
+    "trans": [
+      "形. 故意做给人看的，毫不掩饰的"
+    ]
+  },
+  {
+    "name": "irrefutável",
+    "trans": [
+      "形. 驳不倒的，铁证般的（复数 -eis）"
+    ]
+  },
+  {
+    "name": "inegável",
+    "trans": [
+      "形. 不可否认的（复数 -eis）"
+    ]
+  },
+  {
+    "name": "incontestável",
+    "trans": [
+      "形. 公认的，无可争议的（地位、胜利；复数 -eis）"
+    ]
+  },
+  {
+    "name": "infundado",
+    "trans": [
+      "形. 毫无根据的（谣言、担心、指控）"
+    ]
+  },
+  {
+    "name": "descabido",
+    "trans": [
+      "形. 不得体的，离谱的（提问、要求）"
+    ]
+  },
+  {
+    "name": "contraproducente",
+    "trans": [
+      "形. 适得其反的"
+    ]
+  },
+  {
+    "name": "inócuo",
+    "trans": [
+      "形. 无害的；不起作用的，不痛不痒的"
+    ]
+  },
+  {
+    "name": "empírico",
+    "trans": [
+      "形. 以经验、观察为依据的，实证的"
+    ]
+  },
+  {
+    "name": "especulativo",
+    "trans": [
+      "形. 推测性的，猜想的；投机的"
+    ]
+  },
+  {
+    "name": "intrínseco",
+    "trans": [
+      "形. 内在的，本身固有的"
+    ]
+  },
+  {
+    "name": "indissociável",
+    "trans": [
+      "形. 分不开的（后接 de；复数 -eis）"
+    ]
+  },
+  {
+    "name": "transversal",
+    "trans": [
+      "形. 横跨各领域的，普遍涉及的；横向的（复数 -ais）"
+    ]
+  },
+  {
+    "name": "estrutural",
+    "trans": [
+      "形. 结构性的，深层的（问题、改革；复数 -ais）"
+    ]
+  },
+  {
+    "name": "conjuntural",
+    "trans": [
+      "形. 由一时形势造成的，暂时性的（经济用语；复数 -ais）"
+    ]
+  },
+  {
+    "name": "endémico",
+    "trans": [
+      "形. 在某地长期存在的，地方性的（疾病、弊病；巴西重音符号不同）"
+    ]
+  },
+  {
+    "name": "sistémico",
+    "trans": [
+      "形. 系统性的，波及整体的（巴西重音符号不同）"
+    ]
+  },
+  {
+    "name": "basilar",
+    "trans": [
+      "形. 根本的，奠基性的（原则、著作；复数 -es）"
+    ]
+  },
+  {
+    "name": "fulcral",
+    "trans": [
+      "形. 关键的，居于核心的（葡萄牙报刊常用；复数 -ais）"
+    ]
+  },
+  {
+    "name": "primordial",
+    "trans": [
+      "形. 首要的，头等的；原始的（复数 -ais）"
+    ]
+  },
+  {
+    "name": "preponderante",
+    "trans": [
+      "形. 起主导作用的，举足轻重的"
+    ]
+  },
+  {
+    "name": "premente",
+    "trans": [
+      "形. 紧迫的，迫切的（需要、问题；比 urgente 书面）"
+    ]
+  },
+  {
+    "name": "imperioso",
+    "trans": [
+      "形. 刻不容缓的，必须做到的"
+    ]
+  },
+  {
+    "name": "iminente",
+    "trans": [
+      "形. 即将发生的，迫在眉睫的（多指危险）"
+    ]
+  },
+  {
+    "name": "imprescindível",
+    "trans": [
+      "形. 必不可少的（语气比 necessário 强；复数 -eis）"
+    ]
+  },
+  {
+    "name": "incontornável",
+    "trans": [
+      "形. 绕不开的，不可不提的（人物、作品、问题；复数 -eis）"
+    ]
+  },
+  {
+    "name": "emblemático",
+    "trans": [
+      "形. 标志性的，有代表性的"
+    ]
+  },
+  {
+    "name": "lapidar",
+    "trans": [
+      "形. 精辟的，字字千金的（话语；复数 -es）"
+    ]
+  },
+  {
+    "name": "residual",
+    "trans": [
+      "形. 微乎其微的，残余的（复数 -ais）"
+    ]
+  },
+  {
+    "name": "ínfimo",
+    "trans": [
+      "形. 极小的，微不足道的（数量、程度）"
+    ]
+  },
+  {
+    "name": "irrisório",
+    "trans": [
+      "形. 少得可笑的（金额、工资、罚款）"
+    ]
+  },
+  {
+    "name": "parco",
+    "trans": [
+      "形. 少得可怜的，微薄的；节制的（后接 em）"
+    ]
+  },
+  {
+    "name": "ténue",
+    "trans": [
+      "形. 微弱的，细微的（界线、光、希望；巴西重音符号不同）"
+    ]
+  },
+  {
+    "name": "avultado",
+    "trans": [
+      "形. 数额巨大的（金额、投资、损失）"
+    ]
+  },
+  {
+    "name": "exorbitante",
+    "trans": [
+      "形. 高得离谱的（价格、要求）"
+    ]
+  },
+  {
+    "name": "avassalador",
+    "trans": [
+      "形. 势不可挡的，压倒性的（阴性 -a）"
+    ]
+  },
+  {
+    "name": "esmagador",
+    "trans": [
+      "形. 绝对多数的，压倒性的（常放在 maioria 前；阴性 -a）"
+    ]
+  },
+  {
+    "name": "vertiginoso",
+    "trans": [
+      "形. 飞快的，令人眩晕的（速度、涨跌）"
+    ]
+  },
+  {
+    "name": "galopante",
+    "trans": [
+      "形. 飞速恶化的，失控的（通胀、疾病）"
+    ]
+  },
+  {
+    "name": "abissal",
+    "trans": [
+      "形. 天壤之别的，极深的（差距；复数 -ais）"
+    ]
+  },
+  {
+    "name": "assinalável",
+    "trans": [
+      "形. 显著的，值得一提的（成绩、进步；复数 -eis）"
+    ]
+  },
+  {
+    "name": "oneroso",
+    "trans": [
+      "形. 负担重的，费用高的（正式）"
+    ]
+  },
+  {
+    "name": "moroso",
+    "trans": [
+      "形. 缓慢的，拖沓的（手续、司法程序）"
+    ]
+  },
+  {
+    "name": "célere",
+    "trans": [
+      "形. 迅速的（书面，多指办事、司法）"
+    ]
+  },
+  {
+    "name": "árduo",
+    "trans": [
+      "形. 艰巨的，艰苦的（任务、劳动）"
+    ]
+  },
+  {
+    "name": "inglório",
+    "trans": [
+      "形. 徒劳的，得不到回报的（努力、斗争）"
+    ]
+  },
+  {
+    "name": "profícuo",
+    "trans": [
+      "形. 富有成效的（合作、讨论，书面）"
+    ]
+  },
+  {
+    "name": "fecundo",
+    "trans": [
+      "形. 多产的，丰富的（作家、想象力、时期）"
+    ]
+  },
+  {
+    "name": "nefasto",
+    "trans": [
+      "形. 有害的，灾难性的（影响、后果）"
+    ]
+  },
+  {
+    "name": "nocivo",
+    "trans": [
+      "形. 有害健康或环境的（物质、习惯；后接 a、para）"
+    ]
+  },
+  {
+    "name": "adverso",
+    "trans": [
+      "形. 不利的（条件、天气；药物反应：不良的）"
+    ]
+  },
+  {
+    "name": "inóspito",
+    "trans": [
+      "形. 荒凉的，不适合居住的（地方、气候）"
+    ]
+  },
+  {
+    "name": "árido",
+    "trans": [
+      "形. 干旱贫瘠的；枯燥的（题目、文字）"
+    ]
+  },
+  {
+    "name": "efémero",
+    "trans": [
+      "形. 昙花一现的，短暂的（名声、时尚；巴西重音符号不同）"
+    ]
+  },
+  {
+    "name": "fugaz",
+    "trans": [
+      "形. 转瞬即逝的（一瞥、时刻、幸福；复数 -es）"
+    ]
+  },
+  {
+    "name": "transitório",
+    "trans": [
+      "形. 过渡性的，暂时的（制度、规定、阶段）"
+    ]
+  },
+  {
+    "name": "perene",
+    "trans": [
+      "形. 长久不衰的，永恒的；多年生的（植物）"
+    ]
+  },
+  {
+    "name": "indelével",
+    "trans": [
+      "形. 抹不掉的，难以磨灭的（印记；复数 -eis）"
+    ]
+  },
+  {
+    "name": "irreversível",
+    "trans": [
+      "形. 不可逆转的（变化、过程；复数 -eis）"
+    ]
+  },
+  {
+    "name": "inexorável",
+    "trans": [
+      "形. 无法阻挡的，无情的（时间、衰落；复数 -eis）"
+    ]
+  },
+  {
+    "name": "recorrente",
+    "trans": [
+      "形. 反复出现的（主题、问题、梦）"
+    ]
+  },
+  {
+    "name": "esporádico",
+    "trans": [
+      "形. 零星的，偶发的"
+    ]
+  },
+  {
+    "name": "volátil",
+    "trans": [
+      "形. 动荡不定的（市场、局势）；易挥发的（复数 -eis）"
+    ]
+  },
+  {
+    "name": "incipiente",
+    "trans": [
+      "形. 刚起步的，初期的（不是「无知的」）"
+    ]
+  },
+  {
+    "name": "precoce",
+    "trans": [
+      "形. 早期的（诊断）；过早的，早熟的"
+    ]
+  },
+  {
+    "name": "tardio",
+    "trans": [
+      "形. 迟来的，晚的（时间、反应、作品）"
+    ]
+  },
+  {
+    "name": "vindouro",
+    "trans": [
+      "形. 将来的，后世的（年代、世代，书面）"
+    ]
+  },
+  {
+    "name": "ancestral",
+    "trans": [
+      "形. 祖传的，古老的（习俗、土地；复数 -ais）"
+    ]
+  },
+  {
+    "name": "secular",
+    "trans": [
+      "形. 有几百年历史的；世俗的（与宗教相对；复数 -es）"
+    ]
+  },
+  {
+    "name": "longínquo",
+    "trans": [
+      "形. 遥远的（地方、年代，带文学色彩）"
+    ]
+  },
+  {
+    "name": "anacrónico",
+    "trans": [
+      "形. 与时代不符的，过时的（巴西重音符号不同）"
+    ]
+  },
+  {
+    "name": "retrógrado",
+    "trans": [
+      "形. 倒退的，思想守旧的（贬义）"
+    ]
+  },
+  {
+    "name": "invulgar",
+    "trans": [
+      "形. 不寻常的，少有的（多含欣赏；复数 -es）"
+    ]
+  },
+  {
+    "name": "insólito",
+    "trans": [
+      "形. 离奇的，出人意料的（事件、场面）"
+    ]
+  },
+  {
+    "name": "ímpar",
+    "trans": [
+      "形. 独一无二的，无与伦比的；奇数的（复数 -es）"
+    ]
+  },
+  {
+    "name": "exímio",
+    "trans": [
+      "形. 技艺精湛的，出类拔萃的（放名词前，或后接 em）"
+    ]
+  },
+  {
+    "name": "conceituado",
+    "trans": [
+      "形. 有声望的，受推崇的（专家、机构）"
+    ]
+  },
+  {
+    "name": "versado",
+    "trans": [
+      "形. 精通的，熟谙的（后接 em）"
+    ]
+  },
+  {
+    "name": "erudito",
+    "trans": [
+      "形. 博学的；（音乐）古典的，高雅的"
+    ]
+  },
+  {
+    "name": "idóneo",
+    "trans": [
+      "形. 可靠称职的，有资格的（正式；巴西重音符号不同）"
+    ]
+  },
+  {
+    "name": "íntegro",
+    "trans": [
+      "形. 正直廉洁的（人）；完整的"
+    ]
+  },
+  {
+    "name": "fidedigno",
+    "trans": [
+      "形. 可信的（来源、消息、译文忠实，书面）"
+    ]
+  },
+  {
+    "name": "louvável",
+    "trans": [
+      "形. 值得称赞的（努力、意图；复数 -eis）"
+    ]
+  },
+  {
+    "name": "irrepreensível",
+    "trans": [
+      "形. 无可指摘的（品行、表现；复数 -eis）"
+    ]
+  },
+  {
+    "name": "criterioso",
+    "trans": [
+      "形. 有严格标准的，慎重的（选择、使用）"
+    ]
+  },
+  {
+    "name": "exaustivo",
+    "trans": [
+      "形. 详尽无遗的；令人精疲力竭的"
+    ]
+  },
+  {
+    "name": "meticuloso",
+    "trans": [
+      "形. 一丝不苟的，极其细心的（人、工作）"
+    ]
+  },
+  {
+    "name": "sucinto",
+    "trans": [
+      "形. 简短扼要的（说明、回答）"
+    ]
+  },
+  {
+    "name": "prolixo",
+    "trans": [
+      "形. 啰唆冗长的（人、文风，贬义）"
+    ]
+  },
+  {
+    "name": "eloquente",
+    "trans": [
+      "形. 有口才的，雄辩的；意味深长的"
+    ]
+  },
+  {
+    "name": "incisivo",
+    "trans": [
+      "形. 一针见血的，犀利的（问题、评论）"
+    ]
+  },
+  {
+    "name": "contundente",
+    "trans": [
+      "形. 强有力的，毫不留情的（批评、证据）；钝的（凶器）"
+    ]
+  },
+  {
+    "name": "mordaz",
+    "trans": [
+      "形. 尖酸刻薄的，辛辣的（幽默、讽刺；复数 -es）"
+    ]
+  },
+  {
+    "name": "acérrimo",
+    "trans": [
+      "形. 坚定激烈的（支持者、反对者，放名词前）"
+    ]
+  },
+  {
+    "name": "ferrenho",
+    "trans": [
+      "形. 死忠的，顽固的（球迷、对手；比 acérrimo 口语）"
+    ]
+  },
+  {
+    "name": "intransigente",
+    "trans": [
+      "形. 绝不让步的，不肯妥协的"
+    ]
+  },
+  {
+    "name": "irredutível",
+    "trans": [
+      "形. 坚决不改变主意的，不屈的（复数 -eis）"
+    ]
+  },
+  {
+    "name": "implacável",
+    "trans": [
+      "形. 无情的，毫不手软的（敌人、批评；复数 -eis）"
+    ]
+  },
+  {
+    "name": "obstinado",
+    "trans": [
+      "形. 固执的，锲而不舍的（可褒可贬，teimoso 更口语）"
+    ]
+  },
+  {
+    "name": "conivente",
+    "trans": [
+      "形. 纵容的，同流合污的（知情不报；后接 com）"
+    ]
+  },
+  {
+    "name": "condescendente",
+    "trans": [
+      "形. 居高临下的，屈尊俯就的；迁就的"
+    ]
+  },
+  {
+    "name": "complacente",
+    "trans": [
+      "形. 过分宽容的，姑息的（后接 com）"
+    ]
+  },
+  {
+    "name": "subserviente",
+    "trans": [
+      "形. 低声下气的，一味顺从的（后接 a，贬义）"
+    ]
+  },
+  {
+    "name": "cético",
+    "trans": [
+      "形. 持怀疑态度的（后接 quanto a、em relação a）"
+    ]
+  },
+  {
+    "name": "reticente",
+    "trans": [
+      "形. 有顾虑的，迟疑的（不愿表态；后接 em、quanto a）"
+    ]
+  },
+  {
+    "name": "propenso",
+    "trans": [
+      "形. 易于，有……倾向的（后接 a）"
+    ]
+  },
+  {
+    "name": "avesso",
+    "trans": [
+      "形. 反感的，不喜欢的（后接 a）；名词指反面"
+    ]
+  },
+  {
+    "name": "suscetível",
+    "trans": [
+      "形. 可能会……的（后接 de）；敏感易怒的（复数 -eis）"
+    ]
+  },
+  {
+    "name": "passível",
+    "trans": [
+      "形. 可受（处罚、修改等）的（后接 de，法律公文常用；复数 -eis）"
+    ]
+  },
+  {
+    "name": "permeável",
+    "trans": [
+      "形. 易受影响的（后接 a）；透水的（复数 -eis）"
+    ]
+  },
+  {
+    "name": "imune",
+    "trans": [
+      "形. 不受影响的，免疫的（后接 a）"
+    ]
+  },
+  {
+    "name": "alheio",
+    "trans": [
+      "形. 与己无关的，置身事外的（后接 a）；别人的"
+    ]
+  },
+  {
+    "name": "desprovido",
+    "trans": [
+      "形. 缺少……的，没有……的（后接 de）"
+    ]
+  },
+  {
+    "name": "imbuído",
+    "trans": [
+      "形. 充满（某种精神、信念）的（后接 de）"
+    ]
+  },
+  {
+    "name": "repleto",
+    "trans": [
+      "形. 满是……的，挤满的（后接 de）"
+    ]
+  },
+  {
+    "name": "ávido",
+    "trans": [
+      "形. 渴求的，贪婪的（后接 de、por）"
+    ]
+  },
+  {
+    "name": "díspar",
+    "trans": [
+      "形. 差异很大的，各不相同的（复数 -es）"
+    ]
+  },
+  {
+    "name": "heterogéneo",
+    "trans": [
+      "形. 由不同成分组成的，混杂的（巴西重音符号不同）"
+    ]
+  },
+  {
+    "name": "antagónico",
+    "trans": [
+      "形. 对立的，水火不容的（巴西重音符号不同）"
+    ]
+  },
+  {
+    "name": "equitativo",
+    "trans": [
+      "形. 公平合理的（分配、待遇）"
+    ]
+  },
+  {
+    "name": "imparcial",
+    "trans": [
+      "形. 不偏不倚的（法官、报道；复数 -ais）"
+    ]
+  },
+  {
+    "name": "discricionário",
+    "trans": [
+      "形. 可自行裁量的；任意专断的（权力）"
+    ]
+  },
+  {
+    "name": "subversivo",
+    "trans": [
+      "形. 颠覆性的，有煽动性的"
+    ]
+  },
+  {
+    "name": "atroz",
+    "trans": [
+      "形. 残酷骇人的；剧烈难忍的（疼痛、疑问；复数 -es）"
+    ]
+  },
+  {
+    "name": "hediondo",
+    "trans": [
+      "形. 令人发指的，丑恶的（罪行）"
+    ]
+  },
+  {
+    "name": "pejorativo",
+    "trans": [
+      "形. 带贬义的（词语、说法）"
+    ]
+  },
+  {
+    "name": "insidioso",
+    "trans": [
+      "形. 暗中为害的，不知不觉恶化的（疾病、宣传）"
+    ]
+  },
+  {
+    "name": "taciturno",
+    "trans": [
+      "形. 沉默寡言的，闷闷不乐的（人）"
+    ]
+  },
+  {
+    "name": "austero",
+    "trans": [
+      "形. 清苦朴素的；严厉的，不苟言笑的；紧缩的（开支）"
+    ]
+  },
+  {
+    "name": "sóbrio",
+    "trans": [
+      "形. 朴实简洁的，不张扬的（风格）；没喝醉的"
+    ]
+  },
+  {
+    "name": "sumptuoso",
+    "trans": [
+      "形. 豪华的，奢侈的（宫殿、宴会；巴西把 mp 换成 n）"
+    ]
+  },
+  {
+    "name": "aprazível",
+    "trans": [
+      "形. 宜人的，舒适惬意的（地方；复数 -eis）"
+    ]
+  },
+  {
+    "name": "inabalável",
+    "trans": [
+      "形. 不可动摇的（信念、决心；复数 -eis）"
+    ]
+  },
+  {
+    "name": "coeso",
+    "trans": [
+      "形. 团结紧密的；（文章）衔接连贯的"
+    ]
+  },
+  {
+    "name": "auspicioso",
+    "trans": [
+      "形. 预示成功的，开局良好的"
+    ]
+  },
+  {
+    "name": "fraturante",
+    "trans": [
+      "形. 引起社会分裂的，争议极大的（议题，葡萄牙报刊用语）"
+    ]
+  },
+  {
+    "name": "conturbado",
+    "trans": [
+      "形. 动荡的，不平静的（时期、关系）"
+    ]
+  },
+  {
+    "name": "atribulado",
+    "trans": [
+      "形. 多灾多难的，波折不断的（旅程、生活）"
+    ]
+  },
+  {
+    "name": "intrincado",
+    "trans": [
+      "形. 错综复杂的（情节、网络、案件）"
+    ]
+  },
+  {
+    "name": "elucidativo",
+    "trans": [
+      "形. 能说明问题的，有启发的（例子、数字）"
+    ]
+  },
+  {
+    "name": "sintomático",
+    "trans": [
+      "形. 能反映出问题的，说明……的（后接 de）；有症状的"
+    ]
+  },
+  {
+    "name": "vinculativo",
+    "trans": [
+      "形. 有约束力的（协议、意见；巴西说 vinculante）"
+    ]
+  },
+  {
+    "name": "homólogo",
+    "trans": [
+      "形. 同比的（与上一年同期相比）；对应的，同等的"
+    ]
+  },
+  {
+    "name": "limítrofe",
+    "trans": [
+      "形. 毗邻的，交界的（市镇、国家）"
+    ]
+  },
+  {
+    "name": "exequível",
+    "trans": [
+      "形. 切实可行的，做得到的（计划、期限；复数 -eis）"
+    ]
+  },
+  {
+    "name": "palpável",
+    "trans": [
+      "形. 摸得着的，实实在在的（成果、紧张气氛；复数 -eis）"
+    ]
+  },
+  {
+    "name": "utópico",
+    "trans": [
+      "形. 空想的，乌托邦式的"
+    ]
+  },
+  {
+    "name": "desfavorecido",
+    "trans": [
+      "形. 贫困的，弱势的（群体、街区）"
+    ]
+  },
+  {
+    "name": "abastado",
+    "trans": [
+      "形. 富裕的，家境殷实的（比 rico 书面）"
+    ]
+  },
+  {
+    "name": "consensual",
+    "trans": [
+      "形. 各方都认可的（方案、人选；复数 -ais）"
+    ]
+  },
+  {
+    "name": "impune",
+    "trans": [
+      "形. 不受惩罚的，逍遥法外的"
+    ]
+  },
+  {
+    "name": "outrora",
+    "trans": [
+      "副. 昔日，从前（书面、文学；日常说 antigamente）"
+    ]
+  },
+  {
+    "name": "porventura",
+    "trans": [
+      "副. 或许，也许（书面，常用在疑问句和插入语中）"
+    ]
+  },
+  {
+    "name": "quiçá",
+    "trans": [
+      "副. 说不定，也许（带文学味或玩笑口气）"
+    ]
+  },
+  {
+    "name": "decerto",
+    "trans": [
+      "副. 想必，一定（书面；日常说 com certeza）"
+    ]
+  },
+  {
+    "name": "deveras",
+    "trans": [
+      "副. 着实，确实（加强语气，书面；放形容词前或动词后）"
+    ]
+  },
+  {
+    "name": "amiúde",
+    "trans": [
+      "副. 时常，屡屡（书面；日常说 muitas vezes）"
+    ]
+  },
+  {
+    "name": "sobremaneira",
+    "trans": [
+      "副. 格外，极其（书面，修饰动词）"
+    ]
+  },
+  {
+    "name": "mormente",
+    "trans": [
+      "副. 尤其是（书面，引出最突出的例子）"
+    ]
+  },
+  {
+    "name": "designadamente",
+    "trans": [
+      "副. 具体来说有，即（列举，葡萄牙公文、新闻常用）"
+    ]
+  },
+  {
+    "name": "alegadamente",
+    "trans": [
+      "副. 据称（消息未经证实，新闻常用）"
+    ]
+  },
+  {
+    "name": "paulatinamente",
+    "trans": [
+      "副. 一步步地，慢慢地（书面）"
+    ]
+  },
+  {
+    "name": "deliberadamente",
+    "trans": [
+      "副. 蓄意地，存心地"
+    ]
+  },
+  {
+    "name": "inadvertidamente",
+    "trans": [
+      "副. 无意中，不小心地"
+    ]
+  },
+  {
+    "name": "veementemente",
+    "trans": [
+      "副. 强烈地，激烈地（否认、抗议）"
+    ]
+  },
+  {
+    "name": "meramente",
+    "trans": [
+      "副. 仅仅，纯粹（表示不过如此）"
+    ]
+  },
+  {
+    "name": "estritamente",
+    "trans": [
+      "副. 严格地，仅限于"
+    ]
+  },
+  {
+    "name": "invariavelmente",
+    "trans": [
+      "副. 总是，无一例外地"
+    ]
+  },
+  {
+    "name": "paradoxalmente",
+    "trans": [
+      "副. 看似矛盾的是，说来奇怪"
+    ]
+  },
+  {
+    "name": "reiteradamente",
+    "trans": [
+      "副. 一再地，屡次（重复提出、违反，正式）"
+    ]
+  },
+  {
+    "name": "tampouco",
+    "trans": [
+      "副. 也不（用于又一个否定，书面；葡萄牙写法略有不同）"
+    ]
+  },
+  {
+    "name": "porquanto",
+    "trans": [
+      "连. 因为，鉴于（很书面，法律、论说文用）"
+    ]
+  },
+  {
+    "name": "conquanto",
+    "trans": [
+      "连. 虽然，尽管（很书面，后接虚拟式）"
+    ]
+  },
+  {
+    "name": "na medida em que",
+    "trans": [
+      "连. 因为，就……来说（说明理由或程度；别和 à medida que「随着」混淆）"
+    ]
+  },
+  {
+    "name": "aquando de",
+    "trans": [
+      "介. 在……的时候（葡萄牙新闻常用，后接名词）"
+    ]
+  },
+  {
+    "name": "aquém de",
+    "trans": [
+      "介. 低于，未达到（期望、目标）；在……这一边"
+    ]
+  },
+  {
+    "name": "em detrimento de",
+    "trans": [
+      "介. 以牺牲……为代价，而忽视了"
+    ]
+  },
+  {
+    "name": "à luz de",
+    "trans": [
+      "介. 根据，从……的角度看（新知识、理论、法律）"
+    ]
+  },
+  {
+    "name": "a par de",
+    "trans": [
+      "介. 与……并列，同时还有；了解（情况，与 estar 连用）"
+    ]
+  },
+  {
+    "name": "à mercê de",
+    "trans": [
+      "介. 任凭……摆布，听凭"
+    ]
+  },
+  {
+    "name": "à revelia de",
+    "trans": [
+      "介. 背着，不顾……的意见（擅自）"
+    ]
+  },
+  {
+    "name": "à margem de",
+    "trans": [
+      "介. 在……之外，不参与；在（会议）间隙"
+    ]
+  },
+  {
+    "name": "ao arrepio de",
+    "trans": [
+      "介. 违背，与……背道而驰（规则、潮流、惯例）"
+    ]
+  },
+  {
+    "name": "a despeito de",
+    "trans": [
+      "介. 尽管，不顾（书面；日常说 apesar de）"
+    ]
+  },
+  {
+    "name": "a pretexto de",
+    "trans": [
+      "介. 以……为借口"
+    ]
+  },
+  {
+    "name": "a título de",
+    "trans": [
+      "介. 作为，以……名义（后接名词，不带冠词）"
+    ]
+  },
+  {
+    "name": "em prol de",
+    "trans": [
+      "介. 为了，致力于（公益、事业）"
+    ]
+  },
+  {
+    "name": "na esteira de",
+    "trans": [
+      "介. 紧随……之后，沿着（前人的路子，书面）"
+    ]
+  },
+  {
+    "name": "no rescaldo de",
+    "trans": [
+      "介. 在……的余波中，善后之时（灾难、选举、比赛）"
+    ]
+  },
+  {
+    "name": "no cerne de",
+    "trans": [
+      "介. 在……的核心（问题、争论）"
+    ]
+  },
+  {
+    "name": "no seio de",
+    "trans": [
+      "介. 在……内部（家庭、组织、社会）"
+    ]
+  },
+  {
+    "name": "sob a égide de",
+    "trans": [
+      "介. 在……的主持或庇护下（权威机构）"
+    ]
+  },
+  {
+    "name": "em consonância com",
+    "trans": [
+      "介. 与……一致，相符"
+    ]
+  },
+  {
+    "name": "no que concerne a",
+    "trans": [
+      "介. 就……而言，关于（正式；比 quanto a 书面）"
+    ]
+  },
+  {
+    "name": "na iminência de",
+    "trans": [
+      "介. 眼看就要，濒临（危险、重大变化）"
+    ]
+  },
+  {
+    "name": "em vias de",
+    "trans": [
+      "介. 即将，正处在……过程中（也用来说「发展中」国家）"
+    ]
+  },
+  {
+    "name": "de antemão",
+    "trans": [
+      "短语. 事先，预先"
+    ]
+  },
+  {
+    "name": "de ânimo leve",
+    "trans": [
+      "短语. 轻率地，掉以轻心地（多用于否定）"
+    ]
+  },
+  {
+    "name": "de resto",
+    "trans": [
+      "短语. 况且，再说（补充一个理由）；除此以外"
+    ]
+  },
+  {
+    "name": "em última análise",
+    "trans": [
+      "短语. 归根结底，说到底"
+    ]
+  },
+  {
+    "name": "em última instância",
+    "trans": [
+      "短语. 最终，到了最后一步（别的办法、层级都用尽时）"
+    ]
+  },
+  {
+    "name": "em rigor",
+    "trans": [
+      "短语. 严格地说（纠正不够准确的说法）"
+    ]
+  },
+  {
+    "name": "em abono da verdade",
+    "trans": [
+      "短语. 说句公道话，老实说"
+    ]
+  },
+  {
+    "name": "grosso modo",
+    "trans": [
+      "短语. 大致上，粗略地说（拉丁语）"
+    ]
+  },
+  {
+    "name": "por si só",
+    "trans": [
+      "短语. 单凭自身，光是这一点"
+    ]
+  },
+  {
+    "name": "por seu turno",
+    "trans": [
+      "短语. 至于……，则（换到另一方，比 por sua vez 书面）"
+    ]
+  },
+  {
+    "name": "desde logo",
+    "trans": [
+      "短语. 首先，一开始就（引出最明显的理由）"
+    ]
+  },
+  {
+    "name": "quando muito",
+    "trans": [
+      "短语. 顶多，至多"
+    ]
+  },
+  {
+    "name": "não raro",
+    "trans": [
+      "短语. 不时，常常（书面，放句首或插入）"
+    ]
+  },
+  {
+    "name": "a olhos vistos",
+    "trans": [
+      "短语. 眼看着，明显地（变化快）"
+    ]
+  },
+  {
+    "name": "em uníssono",
+    "trans": [
+      "短语. 齐声，异口同声地"
+    ]
+  },
+  {
+    "name": "sem precedentes",
+    "trans": [
+      "短语. 史无前例的，空前的"
+    ]
+  },
+  {
+    "name": "sui generis",
+    "trans": [
+      "短语. 独特的，自成一格的（拉丁语，有时带调侃）"
+    ]
+  },
+  {
+    "name": "surtir efeito",
+    "trans": [
+      "短语. 见效，起作用（措施、药物）"
+    ]
+  },
+  {
+    "name": "pôr cobro a",
+    "trans": [
+      "短语. 制止，终结（弊端、滥用，正式；不规则）"
+    ]
+  },
+  {
+    "name": "dar azo a",
+    "trans": [
+      "短语. 给……以口实，引起（误解、批评；不规则）"
+    ]
+  },
+  {
+    "name": "fazer jus a",
+    "trans": [
+      "短语. 不负，配得上（名声、奖赏；不规则）"
+    ]
+  },
+  {
+    "name": "levar a cabo",
+    "trans": [
+      "短语. 实施，完成（计划、研究）"
+    ]
+  },
+  {
+    "name": "lançar mão de",
+    "trans": [
+      "短语. 动用，借助（手段、资源）"
+    ]
+  },
+  {
+    "name": "cair por terra",
+    "trans": [
+      "短语. 破灭，不攻自破（计划、论点；不规则）"
+    ]
+  },
+  {
+    "name": "vir à tona",
+    "trans": [
+      "短语. 浮出水面，暴露（真相、丑闻；不规则）"
+    ]
+  },
+  {
+    "name": "tirar ilações",
+    "trans": [
+      "短语. 得出结论，吸取教训（从事件中）"
+    ]
+  },
+  {
+    "name": "primar por",
+    "trans": [
+      "短语. 以……见长，突出之处在于（有时是反话）"
+    ]
+  },
+  {
+    "name": "pecar por",
+    "trans": [
+      "短语. 毛病在于，失之于（缺点）"
+    ]
+  }
+]
