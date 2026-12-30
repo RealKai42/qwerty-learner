@@ -129,7 +129,7 @@ Pick a dictionary and type through its chapters. The words you have typed come b
 
 ### Dictionaries & Custom Import
 
-**650+ built-in dictionaries (about 650,000 entries)**, from school textbooks and Chinese college exams to IELTS, TOEFL and GRE, plus words for developers, programming APIs, Japanese, German and other languages. See [the full range below](#-dictionaries--api-thesaurus).
+**650+ built-in dictionaries (650,000+ entries)**, from school textbooks and Chinese college exams to IELTS, TOEFL and GRE, plus words for developers, programming APIs, Japanese, German and other languages. See [the full range below](#-dictionaries--api-thesaurus).
 
 If yours is missing, import your own list by pasting text or dragging in an Excel, CSV, TXT or Markdown file. Contributions of more dictionaries are always welcome.
 
@@ -211,7 +211,7 @@ Environment check & one-click install scripts:
 
 ## 📕 Dictionaries & API Thesaurus
 
-Browse all **650+ dictionaries (about 650,000 entries)** directly on the site's Dictionary Gallery:
+Browse all **650+ dictionaries (650,000+ entries)** directly on the site's Dictionary Gallery:
 
 | Category                 | Coverage                                                                                                                         |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
