@@ -1,0 +1,2432 @@
+[
+  {
+    "name": "grave",
+    "trans": [
+      "形. 庄板（极慢而沉重）；严重的"
+    ]
+  },
+  {
+    "name": "largo",
+    "trans": [
+      "形. 广板（很慢，宽广）；宽的"
+    ]
+  },
+  {
+    "name": "larghetto",
+    "trans": [
+      "形. 小广板（比 largo 稍快）"
+    ]
+  },
+  {
+    "name": "lento",
+    "trans": [
+      "形. 慢板；慢的"
+    ]
+  },
+  {
+    "name": "adagio",
+    "trans": [
+      "副. 柔板（缓慢从容）；慢慢地"
+    ]
+  },
+  {
+    "name": "adagietto",
+    "trans": [
+      "名. 小柔板（比 adagio 稍快）"
+    ]
+  },
+  {
+    "name": "andante",
+    "trans": [
+      "形. 行板（步行速度）"
+    ]
+  },
+  {
+    "name": "andantino",
+    "trans": [
+      "名. 小行板（多指比 andante 稍快）"
+    ]
+  },
+  {
+    "name": "moderato",
+    "trans": [
+      "形. 中板（速度适中）"
+    ]
+  },
+  {
+    "name": "allegretto",
+    "trans": [
+      "名. 小快板（比 allegro 稍慢）"
+    ]
+  },
+  {
+    "name": "allegro",
+    "trans": [
+      "形. 快板；快乐的"
+    ]
+  },
+  {
+    "name": "vivace",
+    "trans": [
+      "形. 活泼的快板；活泼的"
+    ]
+  },
+  {
+    "name": "vivacissimo",
+    "trans": [
+      "形. 极活泼的，很快的"
+    ]
+  },
+  {
+    "name": "presto",
+    "trans": [
+      "副. 急板（很快）；早"
+    ]
+  },
+  {
+    "name": "prestissimo",
+    "trans": [
+      "副. 最急板（最快）"
+    ]
+  },
+  {
+    "name": "il tempo",
+    "trans": [
+      "名. 速度；拍子；乐章"
+    ]
+  },
+  {
+    "name": "a tempo",
+    "trans": [
+      "短语. 回到原速"
+    ]
+  },
+  {
+    "name": "tempo primo",
+    "trans": [
+      "短语. 恢复最初的速度"
+    ]
+  },
+  {
+    "name": "tempo giusto",
+    "trans": [
+      "短语. 准确适当的速度"
+    ]
+  },
+  {
+    "name": "il rubato",
+    "trans": [
+      "名. 自由速度（伸缩处理）"
+    ]
+  },
+  {
+    "name": "il metronomo",
+    "trans": [
+      "名. 节拍器"
+    ]
+  },
+  {
+    "name": "ritardando",
+    "trans": [
+      "副. 渐慢（缩写 rit.）"
+    ]
+  },
+  {
+    "name": "rallentando",
+    "trans": [
+      "副. 逐渐放慢（缩写 rall.）"
+    ]
+  },
+  {
+    "name": "ritenuto",
+    "trans": [
+      "形. 突然放慢的，收住的"
+    ]
+  },
+  {
+    "name": "allargando",
+    "trans": [
+      "副. 渐宽渐慢（常同时渐强）"
+    ]
+  },
+  {
+    "name": "accelerando",
+    "trans": [
+      "副. 渐快（缩写 accel.）"
+    ]
+  },
+  {
+    "name": "stringendo",
+    "trans": [
+      "副. 逐渐加紧加快"
+    ]
+  },
+  {
+    "name": "più mosso",
+    "trans": [
+      "短语. 更快一些"
+    ]
+  },
+  {
+    "name": "meno mosso",
+    "trans": [
+      "短语. 稍慢一些"
+    ]
+  },
+  {
+    "name": "con moto",
+    "trans": [
+      "短语. 带动感地，稍快"
+    ]
+  },
+  {
+    "name": "ma non troppo",
+    "trans": [
+      "短语. 但不过分"
+    ]
+  },
+  {
+    "name": "ma non tanto",
+    "trans": [
+      "短语. 但不太过"
+    ]
+  },
+  {
+    "name": "assai",
+    "trans": [
+      "副. 非常，很"
+    ]
+  },
+  {
+    "name": "molto",
+    "trans": [
+      "副. 很，非常"
+    ]
+  },
+  {
+    "name": "poco",
+    "trans": [
+      "副. 稍微，一点"
+    ]
+  },
+  {
+    "name": "poco a poco",
+    "trans": [
+      "短语. 逐渐地"
+    ]
+  },
+  {
+    "name": "subito",
+    "trans": [
+      "副. 突然，立刻"
+    ]
+  },
+  {
+    "name": "sempre",
+    "trans": [
+      "副. 始终，一直"
+    ]
+  },
+  {
+    "name": "simile",
+    "trans": [
+      "形. 同样地（照前面的样子继续）"
+    ]
+  },
+  {
+    "name": "come sopra",
+    "trans": [
+      "短语. 同前，如上"
+    ]
+  },
+  {
+    "name": "come prima",
+    "trans": [
+      "短语. 如前，跟开头一样"
+    ]
+  },
+  {
+    "name": "la dinamica",
+    "trans": [
+      "名. 力度"
+    ]
+  },
+  {
+    "name": "pianissimo",
+    "trans": [
+      "副. 很弱（pp）"
+    ]
+  },
+  {
+    "name": "piano",
+    "trans": [
+      "副. 弱（p）；慢慢地"
+    ]
+  },
+  {
+    "name": "mezzo piano",
+    "trans": [
+      "短语. 中弱（mp）"
+    ]
+  },
+  {
+    "name": "mezzo forte",
+    "trans": [
+      "短语. 中强（mf）"
+    ]
+  },
+  {
+    "name": "forte",
+    "trans": [
+      "副. 强（f）；强壮的"
+    ]
+  },
+  {
+    "name": "fortissimo",
+    "trans": [
+      "副. 很强（ff）"
+    ]
+  },
+  {
+    "name": "il crescendo",
+    "trans": [
+      "名. 渐强"
+    ]
+  },
+  {
+    "name": "crescendo",
+    "trans": [
+      "副. 渐强地（缩写 cresc.）"
+    ]
+  },
+  {
+    "name": "il diminuendo",
+    "trans": [
+      "名. 渐弱（缩写 dim.）"
+    ]
+  },
+  {
+    "name": "decrescendo",
+    "trans": [
+      "副. 渐弱地（缩写 decresc.）"
+    ]
+  },
+  {
+    "name": "sforzando",
+    "trans": [
+      "副. 突强，特强（sf、sfz）"
+    ]
+  },
+  {
+    "name": "rinforzando",
+    "trans": [
+      "副. 加强（rf、rfz）"
+    ]
+  },
+  {
+    "name": "fortepiano",
+    "trans": [
+      "副. 强后立即弱（fp）"
+    ]
+  },
+  {
+    "name": "marcato",
+    "trans": [
+      "形. 强调的，着重的"
+    ]
+  },
+  {
+    "name": "l'accento",
+    "trans": [
+      "名. 重音；口音"
+    ]
+  },
+  {
+    "name": "morendo",
+    "trans": [
+      "副. 渐弱渐慢直至消失"
+    ]
+  },
+  {
+    "name": "perdendosi",
+    "trans": [
+      "副. 渐渐消逝"
+    ]
+  },
+  {
+    "name": "smorzando",
+    "trans": [
+      "副. 渐渐减弱消失"
+    ]
+  },
+  {
+    "name": "calando",
+    "trans": [
+      "副. 渐弱渐慢"
+    ]
+  },
+  {
+    "name": "sotto voce",
+    "trans": [
+      "短语. 轻声地，低声"
+    ]
+  },
+  {
+    "name": "a mezza voce",
+    "trans": [
+      "短语. 用半声唱"
+    ]
+  },
+  {
+    "name": "la sfumatura",
+    "trans": [
+      "名. 细微层次，色彩变化"
+    ]
+  },
+  {
+    "name": "dolce",
+    "trans": [
+      "形. 柔和的，甜美的"
+    ]
+  },
+  {
+    "name": "dolcissimo",
+    "trans": [
+      "形. 极柔和的"
+    ]
+  },
+  {
+    "name": "cantabile",
+    "trans": [
+      "形. 如歌的"
+    ]
+  },
+  {
+    "name": "espressivo",
+    "trans": [
+      "形. 富有表情的"
+    ]
+  },
+  {
+    "name": "con espressione",
+    "trans": [
+      "短语. 有表情地"
+    ]
+  },
+  {
+    "name": "con anima",
+    "trans": [
+      "短语. 有感情地，有活力地"
+    ]
+  },
+  {
+    "name": "con brio",
+    "trans": [
+      "短语. 有活力地"
+    ]
+  },
+  {
+    "name": "con fuoco",
+    "trans": [
+      "短语. 热烈地，如火般"
+    ]
+  },
+  {
+    "name": "con spirito",
+    "trans": [
+      "短语. 有精神地"
+    ]
+  },
+  {
+    "name": "con grazia",
+    "trans": [
+      "短语. 优雅地"
+    ]
+  },
+  {
+    "name": "con forza",
+    "trans": [
+      "短语. 有力地"
+    ]
+  },
+  {
+    "name": "con dolore",
+    "trans": [
+      "短语. 悲痛地"
+    ]
+  },
+  {
+    "name": "con passione",
+    "trans": [
+      "短语. 热情地"
+    ]
+  },
+  {
+    "name": "con sentimento",
+    "trans": [
+      "短语. 带感情地"
+    ]
+  },
+  {
+    "name": "agitato",
+    "trans": [
+      "形. 激动不安的"
+    ]
+  },
+  {
+    "name": "animato",
+    "trans": [
+      "形. 生气勃勃的"
+    ]
+  },
+  {
+    "name": "appassionato",
+    "trans": [
+      "形. 热情的"
+    ]
+  },
+  {
+    "name": "maestoso",
+    "trans": [
+      "形. 庄严宏伟的"
+    ]
+  },
+  {
+    "name": "solenne",
+    "trans": [
+      "形. 庄严的"
+    ]
+  },
+  {
+    "name": "nobile",
+    "trans": [
+      "形. 高贵的"
+    ]
+  },
+  {
+    "name": "grazioso",
+    "trans": [
+      "形. 优雅的"
+    ]
+  },
+  {
+    "name": "leggiero",
+    "trans": [
+      "形. 轻巧的（旧拼法）"
+    ]
+  },
+  {
+    "name": "leggero",
+    "trans": [
+      "形. 轻的"
+    ]
+  },
+  {
+    "name": "giocoso",
+    "trans": [
+      "形. 欢快戏谑的"
+    ]
+  },
+  {
+    "name": "scherzando",
+    "trans": [
+      "副. 诙谐地"
+    ]
+  },
+  {
+    "name": "brillante",
+    "trans": [
+      "形. 辉煌的，华丽的"
+    ]
+  },
+  {
+    "name": "risoluto",
+    "trans": [
+      "形. 坚决的"
+    ]
+  },
+  {
+    "name": "energico",
+    "trans": [
+      "形. 有力的，精力充沛的"
+    ]
+  },
+  {
+    "name": "marziale",
+    "trans": [
+      "形. 进行曲风格的，雄壮的"
+    ]
+  },
+  {
+    "name": "mesto",
+    "trans": [
+      "形. 悲伤的"
+    ]
+  },
+  {
+    "name": "lacrimoso",
+    "trans": [
+      "形. 含泪悲哀的"
+    ]
+  },
+  {
+    "name": "doloroso",
+    "trans": [
+      "形. 痛苦的，悲痛的"
+    ]
+  },
+  {
+    "name": "affettuoso",
+    "trans": [
+      "形. 深情的；亲热的"
+    ]
+  },
+  {
+    "name": "amoroso",
+    "trans": [
+      "形. 深情的，爱意的"
+    ]
+  },
+  {
+    "name": "tranquillo",
+    "trans": [
+      "形. 安静的，平静的"
+    ]
+  },
+  {
+    "name": "misterioso",
+    "trans": [
+      "形. 神秘的"
+    ]
+  },
+  {
+    "name": "furioso",
+    "trans": [
+      "形. 狂怒的，狂暴的"
+    ]
+  },
+  {
+    "name": "feroce",
+    "trans": [
+      "形. 凶猛的"
+    ]
+  },
+  {
+    "name": "tenebroso",
+    "trans": [
+      "形. 阴暗的"
+    ]
+  },
+  {
+    "name": "pesante",
+    "trans": [
+      "形. 沉重的"
+    ]
+  },
+  {
+    "name": "semplice",
+    "trans": [
+      "形. 朴素的"
+    ]
+  },
+  {
+    "name": "sostenuto",
+    "trans": [
+      "形. 保持音长的，稍慢的"
+    ]
+  },
+  {
+    "name": "tenuto",
+    "trans": [
+      "形. 保持足时值的（ten.）"
+    ]
+  },
+  {
+    "name": "legato",
+    "trans": [
+      "形. 连奏的，圆滑的"
+    ]
+  },
+  {
+    "name": "staccato",
+    "trans": [
+      "形. 断奏的，跳音的"
+    ]
+  },
+  {
+    "name": "staccatissimo",
+    "trans": [
+      "形. 极短促断奏的"
+    ]
+  },
+  {
+    "name": "non legato",
+    "trans": [
+      "短语. 非连奏"
+    ]
+  },
+  {
+    "name": "portato",
+    "trans": [
+      "形. 半连奏的（音音分开但不断）"
+    ]
+  },
+  {
+    "name": "martellato",
+    "trans": [
+      "形. 锤击般有力的"
+    ]
+  },
+  {
+    "name": "il portamento",
+    "trans": [
+      "名. 滑音（歌唱、弦乐）"
+    ]
+  },
+  {
+    "name": "il glissando",
+    "trans": [
+      "名. 刮奏，滑奏"
+    ]
+  },
+  {
+    "name": "l'arpeggio",
+    "trans": [
+      "名. 琶音"
+    ]
+  },
+  {
+    "name": "il tremolo",
+    "trans": [
+      "名. 震音"
+    ]
+  },
+  {
+    "name": "il trillo",
+    "trans": [
+      "名. 颤音"
+    ]
+  },
+  {
+    "name": "il vibrato",
+    "trans": [
+      "名. 揉弦，颤音（音高微动）"
+    ]
+  },
+  {
+    "name": "l'acciaccatura",
+    "trans": [
+      "名. 短倚音"
+    ]
+  },
+  {
+    "name": "l'appoggiatura",
+    "trans": [
+      "名. 长倚音"
+    ]
+  },
+  {
+    "name": "il mordente",
+    "trans": [
+      "名. 波音"
+    ]
+  },
+  {
+    "name": "il gruppetto",
+    "trans": [
+      "名. 回音"
+    ]
+  },
+  {
+    "name": "l'abbellimento",
+    "trans": [
+      "名. 装饰音"
+    ]
+  },
+  {
+    "name": "la cadenza",
+    "trans": [
+      "名. 华彩段；终止式"
+    ]
+  },
+  {
+    "name": "la corona",
+    "trans": [
+      "名. 延长记号（音符上方的点和弧）"
+    ]
+  },
+  {
+    "name": "la fermata",
+    "trans": [
+      "名. 延长记号（同 corona）；车站"
+    ]
+  },
+  {
+    "name": "lo spartito",
+    "trans": [
+      "名. 乐谱（声乐、钢琴缩谱）"
+    ]
+  },
+  {
+    "name": "la partitura",
+    "trans": [
+      "名. 总谱"
+    ]
+  },
+  {
+    "name": "la parte",
+    "trans": [
+      "名. 分谱；部分"
+    ]
+  },
+  {
+    "name": "il pentagramma",
+    "trans": [
+      "名. 五线谱"
+    ]
+  },
+  {
+    "name": "la riga",
+    "trans": [
+      "名. 线（五线谱）"
+    ]
+  },
+  {
+    "name": "lo spazio",
+    "trans": [
+      "名. 间（五线谱）；空间"
+    ]
+  },
+  {
+    "name": "la chiave di violino",
+    "trans": [
+      "名. 高音谱号"
+    ]
+  },
+  {
+    "name": "la chiave di basso",
+    "trans": [
+      "名. 低音谱号"
+    ]
+  },
+  {
+    "name": "la chiave di contralto",
+    "trans": [
+      "名. 中音谱号"
+    ]
+  },
+  {
+    "name": "la nota",
+    "trans": [
+      "名. 音符；笔记"
+    ]
+  },
+  {
+    "name": "la semibreve",
+    "trans": [
+      "名. 全音符"
+    ]
+  },
+  {
+    "name": "la minima",
+    "trans": [
+      "名. 二分音符"
+    ]
+  },
+  {
+    "name": "la semiminima",
+    "trans": [
+      "名. 四分音符"
+    ]
+  },
+  {
+    "name": "la croma",
+    "trans": [
+      "名. 八分音符"
+    ]
+  },
+  {
+    "name": "la semicroma",
+    "trans": [
+      "名. 十六分音符"
+    ]
+  },
+  {
+    "name": "la biscroma",
+    "trans": [
+      "名. 三十二分音符"
+    ]
+  },
+  {
+    "name": "la pausa",
+    "trans": [
+      "名. 休止；休息"
+    ]
+  },
+  {
+    "name": "il punto",
+    "trans": [
+      "名. 附点；点"
+    ]
+  },
+  {
+    "name": "il punto coronato",
+    "trans": [
+      "名. 延长记号（带弧的点）"
+    ]
+  },
+  {
+    "name": "la legatura",
+    "trans": [
+      "名. 连线"
+    ]
+  },
+  {
+    "name": "la legatura di valore",
+    "trans": [
+      "名. 延音线"
+    ]
+  },
+  {
+    "name": "la legatura di frase",
+    "trans": [
+      "名. 分句线"
+    ]
+  },
+  {
+    "name": "la terzina",
+    "trans": [
+      "名. 三连音"
+    ]
+  },
+  {
+    "name": "la battuta",
+    "trans": [
+      "名. 小节；玩笑话"
+    ]
+  },
+  {
+    "name": "la stanghetta",
+    "trans": [
+      "名. 小节线"
+    ]
+  },
+  {
+    "name": "il ritornello",
+    "trans": [
+      "名. 反复记号；副歌"
+    ]
+  },
+  {
+    "name": "da capo",
+    "trans": [
+      "短语. 从头反复（D.C.）"
+    ]
+  },
+  {
+    "name": "dal segno",
+    "trans": [
+      "短语. 从记号处反复（D.S.）"
+    ]
+  },
+  {
+    "name": "al fine",
+    "trans": [
+      "短语. 到结束处"
+    ]
+  },
+  {
+    "name": "la coda",
+    "trans": [
+      "名. 尾声"
+    ]
+  },
+  {
+    "name": "il diesis",
+    "trans": [
+      "名. 升号"
+    ]
+  },
+  {
+    "name": "il bemolle",
+    "trans": [
+      "名. 降号"
+    ]
+  },
+  {
+    "name": "il bequadro",
+    "trans": [
+      "名. 还原号"
+    ]
+  },
+  {
+    "name": "l'alterazione",
+    "trans": [
+      "名. 变音记号"
+    ]
+  },
+  {
+    "name": "la tonalità",
+    "trans": [
+      "名. 调，调性"
+    ]
+  },
+  {
+    "name": "maggiore",
+    "trans": [
+      "形. 大调的；更大的"
+    ]
+  },
+  {
+    "name": "minore",
+    "trans": [
+      "形. 小调的；更小的"
+    ]
+  },
+  {
+    "name": "l'armatura di chiave",
+    "trans": [
+      "名. 调号"
+    ]
+  },
+  {
+    "name": "la scala",
+    "trans": [
+      "名. 音阶；楼梯"
+    ]
+  },
+  {
+    "name": "la scala maggiore",
+    "trans": [
+      "名. 大调音阶"
+    ]
+  },
+  {
+    "name": "la scala minore",
+    "trans": [
+      "名. 小调音阶"
+    ]
+  },
+  {
+    "name": "cromatico",
+    "trans": [
+      "形. 半音的"
+    ]
+  },
+  {
+    "name": "il semitono",
+    "trans": [
+      "名. 半音"
+    ]
+  },
+  {
+    "name": "il tono",
+    "trans": [
+      "名. 全音；语气"
+    ]
+  },
+  {
+    "name": "l'intervallo",
+    "trans": [
+      "名. 音程；课间休息"
+    ]
+  },
+  {
+    "name": "l'ottava",
+    "trans": [
+      "名. 八度"
+    ]
+  },
+  {
+    "name": "la terza",
+    "trans": [
+      "名. 三度"
+    ]
+  },
+  {
+    "name": "la quinta",
+    "trans": [
+      "名. 五度"
+    ]
+  },
+  {
+    "name": "la settima",
+    "trans": [
+      "名. 七度"
+    ]
+  },
+  {
+    "name": "l'accordo",
+    "trans": [
+      "名. 和弦；协议"
+    ]
+  },
+  {
+    "name": "l'accordo di settima",
+    "trans": [
+      "名. 七和弦"
+    ]
+  },
+  {
+    "name": "la triade",
+    "trans": [
+      "名. 三和弦"
+    ]
+  },
+  {
+    "name": "la tonica",
+    "trans": [
+      "名. 主音"
+    ]
+  },
+  {
+    "name": "la dominante",
+    "trans": [
+      "名. 属音"
+    ]
+  },
+  {
+    "name": "la sottodominante",
+    "trans": [
+      "名. 下属音"
+    ]
+  },
+  {
+    "name": "la modulazione",
+    "trans": [
+      "名. 转调"
+    ]
+  },
+  {
+    "name": "l'armonia",
+    "trans": [
+      "名. 和声"
+    ]
+  },
+  {
+    "name": "la melodia",
+    "trans": [
+      "名. 旋律"
+    ]
+  },
+  {
+    "name": "il ritmo",
+    "trans": [
+      "名. 节奏"
+    ]
+  },
+  {
+    "name": "la sincope",
+    "trans": [
+      "名. 切分音"
+    ]
+  },
+  {
+    "name": "sincopato",
+    "trans": [
+      "形. 切分的"
+    ]
+  },
+  {
+    "name": "il contrattempo",
+    "trans": [
+      "名. 反拍（落在弱拍上）"
+    ]
+  },
+  {
+    "name": "il levare",
+    "trans": [
+      "名. 弱起拍，抬手拍"
+    ]
+  },
+  {
+    "name": "il battere",
+    "trans": [
+      "名. 强拍，下拍"
+    ]
+  },
+  {
+    "name": "il tempo semplice",
+    "trans": [
+      "名. 单拍子"
+    ]
+  },
+  {
+    "name": "il tempo composto",
+    "trans": [
+      "名. 复拍子"
+    ]
+  },
+  {
+    "name": "il tempo di tre quarti",
+    "trans": [
+      "名. 四三拍"
+    ]
+  },
+  {
+    "name": "la frase",
+    "trans": [
+      "名. 乐句；句子"
+    ]
+  },
+  {
+    "name": "il motivo",
+    "trans": [
+      "名. 动机（音乐）；理由"
+    ]
+  },
+  {
+    "name": "il tema",
+    "trans": [
+      "名. 主题"
+    ]
+  },
+  {
+    "name": "il periodo",
+    "trans": [
+      "名. 乐段；时期"
+    ]
+  },
+  {
+    "name": "l'introduzione",
+    "trans": [
+      "名. 引子；介绍"
+    ]
+  },
+  {
+    "name": "l'esposizione",
+    "trans": [
+      "名. 呈示部；展览"
+    ]
+  },
+  {
+    "name": "lo sviluppo",
+    "trans": [
+      "名. 展开部；发展"
+    ]
+  },
+  {
+    "name": "la ripresa",
+    "trans": [
+      "名. 再现部"
+    ]
+  },
+  {
+    "name": "il finale",
+    "trans": [
+      "名. 终曲，末乐章"
+    ]
+  },
+  {
+    "name": "la forma sonata",
+    "trans": [
+      "名. 奏鸣曲式"
+    ]
+  },
+  {
+    "name": "il movimento",
+    "trans": [
+      "名. 乐章；运动"
+    ]
+  },
+  {
+    "name": "la sonata",
+    "trans": [
+      "名. 奏鸣曲"
+    ]
+  },
+  {
+    "name": "la sonatina",
+    "trans": [
+      "名. 小奏鸣曲"
+    ]
+  },
+  {
+    "name": "il concerto",
+    "trans": [
+      "名. 协奏曲；音乐会"
+    ]
+  },
+  {
+    "name": "la sinfonia",
+    "trans": [
+      "名. 交响曲"
+    ]
+  },
+  {
+    "name": "l'ouverture",
+    "trans": [
+      "名. 序曲"
+    ]
+  },
+  {
+    "name": "il preludio",
+    "trans": [
+      "名. 前奏曲"
+    ]
+  },
+  {
+    "name": "la fuga",
+    "trans": [
+      "名. 赋格；逃跑"
+    ]
+  },
+  {
+    "name": "il canone",
+    "trans": [
+      "名. 卡农"
+    ]
+  },
+  {
+    "name": "l'invenzione",
+    "trans": [
+      "名. 创意曲；发明"
+    ]
+  },
+  {
+    "name": "la toccata",
+    "trans": [
+      "名. 托卡塔"
+    ]
+  },
+  {
+    "name": "il notturno",
+    "trans": [
+      "名. 夜曲"
+    ]
+  },
+  {
+    "name": "lo studio",
+    "trans": [
+      "名. 练习曲；学习"
+    ]
+  },
+  {
+    "name": "il valzer",
+    "trans": [
+      "名. 圆舞曲，华尔兹"
+    ]
+  },
+  {
+    "name": "la mazurca",
+    "trans": [
+      "名. 玛祖卡"
+    ]
+  },
+  {
+    "name": "la polacca",
+    "trans": [
+      "名. 波兰舞曲；波兰女人"
+    ]
+  },
+  {
+    "name": "la tarantella",
+    "trans": [
+      "名. 塔兰泰拉舞曲"
+    ]
+  },
+  {
+    "name": "il minuetto",
+    "trans": [
+      "名. 小步舞曲"
+    ]
+  },
+  {
+    "name": "la gavotta",
+    "trans": [
+      "名. 加沃特舞曲"
+    ]
+  },
+  {
+    "name": "la giga",
+    "trans": [
+      "名. 吉格舞曲"
+    ]
+  },
+  {
+    "name": "la sarabanda",
+    "trans": [
+      "名. 萨拉班德舞曲"
+    ]
+  },
+  {
+    "name": "la suite",
+    "trans": [
+      "名. 组曲"
+    ]
+  },
+  {
+    "name": "lo scherzo",
+    "trans": [
+      "名. 谐谑曲；玩笑"
+    ]
+  },
+  {
+    "name": "il trio",
+    "trans": [
+      "名. 三重奏；三声中部"
+    ]
+  },
+  {
+    "name": "la rapsodia",
+    "trans": [
+      "名. 狂想曲"
+    ]
+  },
+  {
+    "name": "il capriccio",
+    "trans": [
+      "名. 随想曲"
+    ]
+  },
+  {
+    "name": "la fantasia",
+    "trans": [
+      "名. 幻想曲；想象"
+    ]
+  },
+  {
+    "name": "la barcarola",
+    "trans": [
+      "名. 船歌"
+    ]
+  },
+  {
+    "name": "la romanza",
+    "trans": [
+      "名. 浪漫曲"
+    ]
+  },
+  {
+    "name": "la variazione",
+    "trans": [
+      "名. 变奏"
+    ]
+  },
+  {
+    "name": "il rondò",
+    "trans": [
+      "名. 回旋曲"
+    ]
+  },
+  {
+    "name": "il pianoforte a coda",
+    "trans": [
+      "名. 三角钢琴"
+    ]
+  },
+  {
+    "name": "la tastiera",
+    "trans": [
+      "名. 键盘（琴的）"
+    ]
+  },
+  {
+    "name": "il tasto",
+    "trans": [
+      "名. 键"
+    ]
+  },
+  {
+    "name": "il pedale",
+    "trans": [
+      "名. 踏板（钢琴等）"
+    ]
+  },
+  {
+    "name": "una corda",
+    "trans": [
+      "短语. 踩弱音踏板"
+    ]
+  },
+  {
+    "name": "tre corde",
+    "trans": [
+      "短语. 放开弱音踏板"
+    ]
+  },
+  {
+    "name": "la mano destra",
+    "trans": [
+      "名. 右手"
+    ]
+  },
+  {
+    "name": "la mano sinistra",
+    "trans": [
+      "名. 左手"
+    ]
+  },
+  {
+    "name": "a quattro mani",
+    "trans": [
+      "短语. 四手联弹"
+    ]
+  },
+  {
+    "name": "la diteggiatura",
+    "trans": [
+      "名. 指法"
+    ]
+  },
+  {
+    "name": "il pollice",
+    "trans": [
+      "名. 拇指"
+    ]
+  },
+  {
+    "name": "il polso",
+    "trans": [
+      "名. 手腕"
+    ]
+  },
+  {
+    "name": "il tocco",
+    "trans": [
+      "名. 触键"
+    ]
+  },
+  {
+    "name": "eseguire",
+    "trans": [
+      "动. 演奏，执行"
+    ]
+  },
+  {
+    "name": "l'esecuzione",
+    "trans": [
+      "名. 演奏"
+    ]
+  },
+  {
+    "name": "l'interpretazione",
+    "trans": [
+      "名. 诠释"
+    ]
+  },
+  {
+    "name": "a prima vista",
+    "trans": [
+      "短语. 视奏，视唱"
+    ]
+  },
+  {
+    "name": "la lettura a prima vista",
+    "trans": [
+      "名. 视奏，视谱"
+    ]
+  },
+  {
+    "name": "il solfeggio",
+    "trans": [
+      "名. 视唱练耳"
+    ]
+  },
+  {
+    "name": "il dettato",
+    "trans": [
+      "名. 听写（音乐）"
+    ]
+  },
+  {
+    "name": "la teoria musicale",
+    "trans": [
+      "名. 乐理"
+    ]
+  },
+  {
+    "name": "l'accompagnamento",
+    "trans": [
+      "名. 伴奏"
+    ]
+  },
+  {
+    "name": "il maestro accompagnatore",
+    "trans": [
+      "名. 伴奏钢琴家"
+    ]
+  },
+  {
+    "name": "il direttore d'orchestra",
+    "trans": [
+      "名. 指挥"
+    ]
+  },
+  {
+    "name": "la bacchetta",
+    "trans": [
+      "名. 指挥棒"
+    ]
+  },
+  {
+    "name": "l'orchestra",
+    "trans": [
+      "名. 管弦乐队"
+    ]
+  },
+  {
+    "name": "l'orchestra da camera",
+    "trans": [
+      "名. 室内乐团"
+    ]
+  },
+  {
+    "name": "la musica da camera",
+    "trans": [
+      "名. 室内乐"
+    ]
+  },
+  {
+    "name": "il quartetto d'archi",
+    "trans": [
+      "名. 弦乐四重奏"
+    ]
+  },
+  {
+    "name": "il quintetto",
+    "trans": [
+      "名. 五重奏"
+    ]
+  },
+  {
+    "name": "gli archi",
+    "trans": [
+      "名. 弦乐器（复数）"
+    ]
+  },
+  {
+    "name": "i fiati",
+    "trans": [
+      "名. 管乐器（复数）"
+    ]
+  },
+  {
+    "name": "i legni",
+    "trans": [
+      "名. 木管乐器（复数）"
+    ]
+  },
+  {
+    "name": "gli ottoni",
+    "trans": [
+      "名. 铜管乐器（复数）"
+    ]
+  },
+  {
+    "name": "le percussioni",
+    "trans": [
+      "名. 打击乐器（复数）"
+    ]
+  },
+  {
+    "name": "la viola",
+    "trans": [
+      "名. 中提琴；紫罗兰"
+    ]
+  },
+  {
+    "name": "il violoncello",
+    "trans": [
+      "名. 大提琴"
+    ]
+  },
+  {
+    "name": "il contrabbasso",
+    "trans": [
+      "名. 低音提琴"
+    ]
+  },
+  {
+    "name": "l'arpa",
+    "trans": [
+      "名. 竖琴"
+    ]
+  },
+  {
+    "name": "la chitarra classica",
+    "trans": [
+      "名. 古典吉他"
+    ]
+  },
+  {
+    "name": "il liuto",
+    "trans": [
+      "名. 琉特琴"
+    ]
+  },
+  {
+    "name": "il flauto traverso",
+    "trans": [
+      "名. 长笛"
+    ]
+  },
+  {
+    "name": "il flauto dolce",
+    "trans": [
+      "名. 竖笛"
+    ]
+  },
+  {
+    "name": "l'ottavino",
+    "trans": [
+      "名. 短笛"
+    ]
+  },
+  {
+    "name": "l'oboe",
+    "trans": [
+      "名. 双簧管"
+    ]
+  },
+  {
+    "name": "il clarinetto",
+    "trans": [
+      "名. 单簧管"
+    ]
+  },
+  {
+    "name": "il fagotto",
+    "trans": [
+      "名. 大管"
+    ]
+  },
+  {
+    "name": "il sassofono",
+    "trans": [
+      "名. 萨克斯"
+    ]
+  },
+  {
+    "name": "la tromba",
+    "trans": [
+      "名. 小号"
+    ]
+  },
+  {
+    "name": "il corno",
+    "trans": [
+      "名. 圆号；角"
+    ]
+  },
+  {
+    "name": "il trombone",
+    "trans": [
+      "名. 长号"
+    ]
+  },
+  {
+    "name": "il timpano",
+    "trans": [
+      "名. 定音鼓"
+    ]
+  },
+  {
+    "name": "i piatti",
+    "trans": [
+      "名. 镲；盘子（复数）"
+    ]
+  },
+  {
+    "name": "il triangolo",
+    "trans": [
+      "名. 三角铁"
+    ]
+  },
+  {
+    "name": "il tamburo",
+    "trans": [
+      "名. 鼓"
+    ]
+  },
+  {
+    "name": "la gran cassa",
+    "trans": [
+      "名. 大鼓"
+    ]
+  },
+  {
+    "name": "l'organo",
+    "trans": [
+      "名. 管风琴；器官"
+    ]
+  },
+  {
+    "name": "il clavicembalo",
+    "trans": [
+      "名. 羽管键琴"
+    ]
+  },
+  {
+    "name": "l'archetto",
+    "trans": [
+      "名. 琴弓"
+    ]
+  },
+  {
+    "name": "l'arcata",
+    "trans": [
+      "名. 弓法，一弓"
+    ]
+  },
+  {
+    "name": "in giù",
+    "trans": [
+      "短语. 下弓；向下"
+    ]
+  },
+  {
+    "name": "in su",
+    "trans": [
+      "短语. 上弓；向上"
+    ]
+  },
+  {
+    "name": "pizzicato",
+    "trans": [
+      "副. 拨弦（pizz.）"
+    ]
+  },
+  {
+    "name": "col legno",
+    "trans": [
+      "短语. 用弓杆击弦"
+    ]
+  },
+  {
+    "name": "sul ponticello",
+    "trans": [
+      "短语. 靠近琴马演奏"
+    ]
+  },
+  {
+    "name": "sulla tastiera",
+    "trans": [
+      "短语. 靠指板演奏"
+    ]
+  },
+  {
+    "name": "con sordino",
+    "trans": [
+      "短语. 加弱音器"
+    ]
+  },
+  {
+    "name": "senza sordino",
+    "trans": [
+      "短语. 去掉弱音器"
+    ]
+  },
+  {
+    "name": "la sordina",
+    "trans": [
+      "名. 弱音器"
+    ]
+  },
+  {
+    "name": "il ponticello",
+    "trans": [
+      "名. 琴马"
+    ]
+  },
+  {
+    "name": "la corda",
+    "trans": [
+      "名. 琴弦；绳子"
+    ]
+  },
+  {
+    "name": "la corda vuota",
+    "trans": [
+      "名. 空弦"
+    ]
+  },
+  {
+    "name": "la doppia corda",
+    "trans": [
+      "名. 双音（同时拉两根弦）"
+    ]
+  },
+  {
+    "name": "l'accordatura",
+    "trans": [
+      "名. 调音，定弦"
+    ]
+  },
+  {
+    "name": "accordare",
+    "trans": [
+      "动. 调音"
+    ]
+  },
+  {
+    "name": "scordato",
+    "trans": [
+      "形. 走音的，没调准的"
+    ]
+  },
+  {
+    "name": "stonare",
+    "trans": [
+      "动. 唱走调"
+    ]
+  },
+  {
+    "name": "intonato",
+    "trans": [
+      "形. 音准的"
+    ]
+  },
+  {
+    "name": "l'intonazione",
+    "trans": [
+      "名. 音准；语调"
+    ]
+  },
+  {
+    "name": "il diapason",
+    "trans": [
+      "名. 音叉；标准音高"
+    ]
+  },
+  {
+    "name": "la voce",
+    "trans": [
+      "名. 声部；嗓音"
+    ]
+  },
+  {
+    "name": "il soprano",
+    "trans": [
+      "名. 女高音"
+    ]
+  },
+  {
+    "name": "il mezzosoprano",
+    "trans": [
+      "名. 女中音"
+    ]
+  },
+  {
+    "name": "il contralto",
+    "trans": [
+      "名. 女低音"
+    ]
+  },
+  {
+    "name": "il tenore",
+    "trans": [
+      "名. 男高音"
+    ]
+  },
+  {
+    "name": "il baritono",
+    "trans": [
+      "名. 男中音"
+    ]
+  },
+  {
+    "name": "il basso",
+    "trans": [
+      "名. 男低音；低音"
+    ]
+  },
+  {
+    "name": "il coro",
+    "trans": [
+      "名. 合唱团"
+    ]
+  },
+  {
+    "name": "a cappella",
+    "trans": [
+      "短语. 无伴奏合唱"
+    ]
+  },
+  {
+    "name": "all'unisono",
+    "trans": [
+      "短语. 齐唱，齐奏"
+    ]
+  },
+  {
+    "name": "il solo",
+    "trans": [
+      "名. 独奏；独唱"
+    ]
+  },
+  {
+    "name": "il solista",
+    "trans": [
+      "名. 独奏者，独唱者（阴阳同形）"
+    ]
+  },
+  {
+    "name": "tutti",
+    "trans": [
+      "代. 全奏（总谱术语）；大家"
+    ]
+  },
+  {
+    "name": "il duetto",
+    "trans": [
+      "名. 二重唱"
+    ]
+  },
+  {
+    "name": "l'aria",
+    "trans": [
+      "名. 咏叹调；空气"
+    ]
+  },
+  {
+    "name": "il recitativo",
+    "trans": [
+      "名. 宣叙调"
+    ]
+  },
+  {
+    "name": "l'arioso",
+    "trans": [
+      "名. 咏叙调"
+    ]
+  },
+  {
+    "name": "la cabaletta",
+    "trans": [
+      "名. 卡巴莱塔（咏叹调的快速段）"
+    ]
+  },
+  {
+    "name": "il libretto",
+    "trans": [
+      "名. 剧本（歌剧）"
+    ]
+  },
+  {
+    "name": "l'atto",
+    "trans": [
+      "名. 幕（戏剧）；行为"
+    ]
+  },
+  {
+    "name": "la scena",
+    "trans": [
+      "名. 场；场景"
+    ]
+  },
+  {
+    "name": "l'intermezzo",
+    "trans": [
+      "名. 间奏曲；幕间剧"
+    ]
+  },
+  {
+    "name": "il bel canto",
+    "trans": [
+      "名. 美声唱法"
+    ]
+  },
+  {
+    "name": "il registro",
+    "trans": [
+      "名. 音区；登记簿"
+    ]
+  },
+  {
+    "name": "il passaggio di registro",
+    "trans": [
+      "名. 换声点"
+    ]
+  },
+  {
+    "name": "il falsetto",
+    "trans": [
+      "名. 假声"
+    ]
+  },
+  {
+    "name": "la coloratura",
+    "trans": [
+      "名. 花腔"
+    ]
+  },
+  {
+    "name": "l'agilità",
+    "trans": [
+      "名. 灵活性，快速音群"
+    ]
+  },
+  {
+    "name": "il vocalizzo",
+    "trans": [
+      "名. 练声曲"
+    ]
+  },
+  {
+    "name": "il fiato",
+    "trans": [
+      "名. 气息；呼吸"
+    ]
+  },
+  {
+    "name": "il respiro",
+    "trans": [
+      "名. 呼吸"
+    ]
+  },
+  {
+    "name": "il diaframma",
+    "trans": [
+      "名. 横膈膜"
+    ]
+  },
+  {
+    "name": "la dizione",
+    "trans": [
+      "名. 咬字吐词"
+    ]
+  },
+  {
+    "name": "acuto",
+    "trans": [
+      "形. 高音的；尖的"
+    ]
+  },
+  {
+    "name": "il timbro",
+    "trans": [
+      "名. 音色；邮戳"
+    ]
+  },
+  {
+    "name": "l'acustica",
+    "trans": [
+      "名. 音响效果，声学"
+    ]
+  },
+  {
+    "name": "il compositore",
+    "trans": [
+      "名. 作曲家"
+    ]
+  },
+  {
+    "name": "comporre",
+    "trans": [
+      "动. 作曲（过去分词 composto）"
+    ]
+  },
+  {
+    "name": "la composizione",
+    "trans": [
+      "名. 作曲；作品"
+    ]
+  },
+  {
+    "name": "l'arrangiamento",
+    "trans": [
+      "名. 编曲"
+    ]
+  },
+  {
+    "name": "la trascrizione",
+    "trans": [
+      "名. 改编，移植"
+    ]
+  },
+  {
+    "name": "trasporre",
+    "trans": [
+      "动. 移调（过去分词 trasposto）"
+    ]
+  },
+  {
+    "name": "il brano",
+    "trans": [
+      "名. 乐曲；段落"
+    ]
+  },
+  {
+    "name": "il pezzo",
+    "trans": [
+      "名. 曲子；块"
+    ]
+  },
+  {
+    "name": "il repertorio",
+    "trans": [
+      "名. 曲目"
+    ]
+  },
+  {
+    "name": "la prova",
+    "trans": [
+      "名. 排练；考试"
+    ]
+  },
+  {
+    "name": "la prova generale",
+    "trans": [
+      "名. 彩排"
+    ]
+  },
+  {
+    "name": "l'audizione",
+    "trans": [
+      "名. 试奏，试唱（选拔）"
+    ]
+  },
+  {
+    "name": "il conservatorio",
+    "trans": [
+      "名. 音乐学院"
+    ]
+  },
+  {
+    "name": "l'insegnante di canto",
+    "trans": [
+      "名. 声乐老师"
+    ]
+  },
+  {
+    "name": "il saggio",
+    "trans": [
+      "名. 学生汇报音乐会；论文"
+    ]
+  },
+  {
+    "name": "il bis",
+    "trans": [
+      "名. 返场曲"
+    ]
+  },
+  {
+    "name": "l'applauso",
+    "trans": [
+      "名. 掌声"
+    ]
+  },
+  {
+    "name": "bravo",
+    "trans": [
+      "感. 好！（称赞男演员；女演员喊 brava，多人喊 bravi）"
+    ]
+  },
+  {
+    "name": "il palcoscenico",
+    "trans": [
+      "名. 舞台"
+    ]
+  },
+  {
+    "name": "il leggio",
+    "trans": [
+      "名. 谱架"
+    ]
+  },
+  {
+    "name": "voltare pagina",
+    "trans": [
+      "短语. 翻谱"
+    ]
+  },
+  {
+    "name": "attacca",
+    "trans": [
+      "动. 紧接下一乐章（attaccare，不停顿）"
+    ]
+  },
+  {
+    "name": "segue",
+    "trans": [
+      "动. 接下页，继续（seguire）"
+    ]
+  },
+  {
+    "name": "volti subito",
+    "trans": [
+      "短语. 快翻页（V.S.）"
+    ]
+  },
+  {
+    "name": "ad libitum",
+    "trans": [
+      "短语. 随意（拉丁语，ad lib.）"
+    ]
+  },
+  {
+    "name": "a piacere",
+    "trans": [
+      "短语. 随意，自由速度"
+    ]
+  },
+  {
+    "name": "senza rigore",
+    "trans": [
+      "短语. 不拘节拍"
+    ]
+  },
+  {
+    "name": "col canto",
+    "trans": [
+      "短语. 跟着歌声（伴奏）"
+    ]
+  },
+  {
+    "name": "colla voce",
+    "trans": [
+      "短语. 跟随声部"
+    ]
+  },
+  {
+    "name": "colla parte",
+    "trans": [
+      "短语. 跟随主奏声部"
+    ]
+  },
+  {
+    "name": "a due",
+    "trans": [
+      "短语. 两人齐奏；二部"
+    ]
+  },
+  {
+    "name": "divisi",
+    "trans": [
+      "形. 分奏（弦乐分声部，div.）"
+    ]
+  },
+  {
+    "name": "ottava alta",
+    "trans": [
+      "短语. 高八度（8va）"
+    ]
+  },
+  {
+    "name": "ottava bassa",
+    "trans": [
+      "短语. 低八度（8vb）"
+    ]
+  },
+  {
+    "name": "l'opera",
+    "trans": [
+      "名. 歌剧；作品（op.）"
+    ]
+  },
+  {
+    "name": "arco",
+    "trans": [
+      "名. 用弓拉（拨弦后恢复，和 pizzicato 相对）"
+    ]
+  },
+  {
+    "name": "tacet",
+    "trans": [
+      "动. 整个乐章不演奏（拉丁语）"
+    ]
+  },
+  {
+    "name": "sforzato",
+    "trans": [
+      "形. 突强的，加重的（sf）"
+    ]
+  },
+  {
+    "name": "il violino",
+    "trans": [
+      "名. 小提琴"
+    ]
+  },
+  {
+    "name": "il pianoforte",
+    "trans": [
+      "名. 钢琴"
+    ]
+  },
+  {
+    "name": "la musica",
+    "trans": [
+      "名. 音乐"
+    ]
+  },
+  {
+    "name": "la canzone",
+    "trans": [
+      "名. 歌曲"
+    ]
+  },
+  {
+    "name": "suonare",
+    "trans": [
+      "动. 演奏；响"
+    ]
+  },
+  {
+    "name": "cantare",
+    "trans": [
+      "动. 唱歌"
+    ]
+  },
+  {
+    "name": "il cantante",
+    "trans": [
+      "名. 歌手（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il musicista",
+    "trans": [
+      "名. 音乐家"
+    ]
+  },
+  {
+    "name": "lo strumento",
+    "trans": [
+      "名. 乐器；工具"
+    ]
+  },
+  {
+    "name": "la chitarra",
+    "trans": [
+      "名. 吉他"
+    ]
+  },
+  {
+    "name": "il palco",
+    "trans": [
+      "名. 舞台；包厢"
+    ]
+  },
+  {
+    "name": "lo spettacolo",
+    "trans": [
+      "名. 演出"
+    ]
+  },
+  {
+    "name": "il pubblico",
+    "trans": [
+      "名. 观众"
+    ]
+  },
+  {
+    "name": "ascoltare",
+    "trans": [
+      "动. 听"
+    ]
+  },
+  {
+    "name": "applaudire",
+    "trans": [
+      "动. 鼓掌"
+    ]
+  },
+  {
+    "name": "il teatro",
+    "trans": [
+      "名. 剧院；戏剧"
+    ]
+  }
+]

@@ -1,0 +1,2990 @@
+[
+  {
+    "name": "accomodarsi",
+    "trans": [
+      "动. 请坐，请进"
+    ]
+  },
+  {
+    "name": "il tavolo libero",
+    "trans": [
+      "名. 空桌"
+    ]
+  },
+  {
+    "name": "il tavolo per due",
+    "trans": [
+      "名. 两人桌"
+    ]
+  },
+  {
+    "name": "il tavolo all'aperto",
+    "trans": [
+      "名. 露天座位"
+    ]
+  },
+  {
+    "name": "la sala interna",
+    "trans": [
+      "名. 店内座位"
+    ]
+  },
+  {
+    "name": "il dehors",
+    "trans": [
+      "名. 露天座区"
+    ]
+  },
+  {
+    "name": "la lista d'attesa",
+    "trans": [
+      "名. 等位名单"
+    ]
+  },
+  {
+    "name": "disdire la prenotazione",
+    "trans": [
+      "短语. 取消订位"
+    ]
+  },
+  {
+    "name": "la comanda",
+    "trans": [
+      "名. 点菜单（给厨房）"
+    ]
+  },
+  {
+    "name": "prendere l'ordine",
+    "trans": [
+      "短语. 接受点菜"
+    ]
+  },
+  {
+    "name": "l'ordinazione",
+    "trans": [
+      "名. 点的菜，点单"
+    ]
+  },
+  {
+    "name": "il menù fisso",
+    "trans": [
+      "名. 套餐"
+    ]
+  },
+  {
+    "name": "il menù degustazione",
+    "trans": [
+      "名. 品尝套餐"
+    ]
+  },
+  {
+    "name": "la carta dei vini",
+    "trans": [
+      "名. 酒单"
+    ]
+  },
+  {
+    "name": "il piatto del giorno",
+    "trans": [
+      "名. 今日特色菜"
+    ]
+  },
+  {
+    "name": "la specialità della casa",
+    "trans": [
+      "名. 招牌菜"
+    ]
+  },
+  {
+    "name": "la porzione",
+    "trans": [
+      "名. 一份（量）"
+    ]
+  },
+  {
+    "name": "mezza porzione",
+    "trans": [
+      "短语. 半份"
+    ]
+  },
+  {
+    "name": "il bis",
+    "trans": [
+      "名. 再来一份"
+    ]
+  },
+  {
+    "name": "da dividere",
+    "trans": [
+      "短语. 分着吃"
+    ]
+  },
+  {
+    "name": "l'acqua naturale",
+    "trans": [
+      "名. 不带气的水"
+    ]
+  },
+  {
+    "name": "gassato",
+    "trans": [
+      "形. 带气的"
+    ]
+  },
+  {
+    "name": "la bottiglietta",
+    "trans": [
+      "名. 小瓶（水）"
+    ]
+  },
+  {
+    "name": "il vino della casa",
+    "trans": [
+      "名. 店酒（散装）"
+    ]
+  },
+  {
+    "name": "il calice",
+    "trans": [
+      "名. 高脚杯；一杯（葡萄酒）"
+    ]
+  },
+  {
+    "name": "il quartino",
+    "trans": [
+      "名. 四分之一升（葡萄酒）"
+    ]
+  },
+  {
+    "name": "stappare",
+    "trans": [
+      "动. 开瓶"
+    ]
+  },
+  {
+    "name": "la birra alla spina",
+    "trans": [
+      "名. 生啤，扎啤"
+    ]
+  },
+  {
+    "name": "il digestivo",
+    "trans": [
+      "名. 餐后酒"
+    ]
+  },
+  {
+    "name": "l'amaro",
+    "trans": [
+      "名. 苦味餐后酒"
+    ]
+  },
+  {
+    "name": "la grappa",
+    "trans": [
+      "名. 格拉巴酒"
+    ]
+  },
+  {
+    "name": "il limoncello",
+    "trans": [
+      "名. 柠檬酒"
+    ]
+  },
+  {
+    "name": "la tovaglietta",
+    "trans": [
+      "名. 餐垫"
+    ]
+  },
+  {
+    "name": "lo stuzzicadenti",
+    "trans": [
+      "名. 牙签"
+    ]
+  },
+  {
+    "name": "il seggiolone",
+    "trans": [
+      "名. 儿童高椅"
+    ]
+  },
+  {
+    "name": "le bacchette",
+    "trans": [
+      "名. 筷子（复数）"
+    ]
+  },
+  {
+    "name": "il cucchiaino",
+    "trans": [
+      "名. 小勺"
+    ]
+  },
+  {
+    "name": "la ciotola",
+    "trans": [
+      "名. 碗"
+    ]
+  },
+  {
+    "name": "il piattino",
+    "trans": [
+      "名. 小碟"
+    ]
+  },
+  {
+    "name": "la zuccheriera",
+    "trans": [
+      "名. 糖罐"
+    ]
+  },
+  {
+    "name": "il macinapepe",
+    "trans": [
+      "名. 胡椒研磨器"
+    ]
+  },
+  {
+    "name": "l'oliera",
+    "trans": [
+      "名. 油醋瓶架"
+    ]
+  },
+  {
+    "name": "lo chef",
+    "trans": [
+      "名. 主厨"
+    ]
+  },
+  {
+    "name": "l'aiuto cuoco",
+    "trans": [
+      "名. 帮厨"
+    ]
+  },
+  {
+    "name": "il lavapiatti",
+    "trans": [
+      "名. 洗碗工（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il pizzaiolo",
+    "trans": [
+      "名. 披萨师傅"
+    ]
+  },
+  {
+    "name": "il barista",
+    "trans": [
+      "名. 咖啡师，酒保（阴阳同形）"
+    ]
+  },
+  {
+    "name": "il cassiere",
+    "trans": [
+      "名. 收银员（阴性 -a）"
+    ]
+  },
+  {
+    "name": "il responsabile di sala",
+    "trans": [
+      "名. 餐厅领班"
+    ]
+  },
+  {
+    "name": "il turno di sera",
+    "trans": [
+      "名. 晚班"
+    ]
+  },
+  {
+    "name": "il giorno di chiusura",
+    "trans": [
+      "名. 店休日"
+    ]
+  },
+  {
+    "name": "part-time",
+    "trans": [
+      "形. 兼职的"
+    ]
+  },
+  {
+    "name": "stagionale",
+    "trans": [
+      "形. 季节性的"
+    ]
+  },
+  {
+    "name": "l'ora di punta",
+    "trans": [
+      "名. 高峰时间"
+    ]
+  },
+  {
+    "name": "sbrigarsi",
+    "trans": [
+      "动. 赶快"
+    ]
+  },
+  {
+    "name": "l'asporto",
+    "trans": [
+      "名. 外带"
+    ]
+  },
+  {
+    "name": "la consegna a domicilio",
+    "trans": [
+      "名. 送外卖"
+    ]
+  },
+  {
+    "name": "il rider",
+    "trans": [
+      "名. 外卖骑手"
+    ]
+  },
+  {
+    "name": "il contenitore",
+    "trans": [
+      "名. 容器，餐盒"
+    ]
+  },
+  {
+    "name": "la vaschetta",
+    "trans": [
+      "名. 小盒（外带、冰激凌）"
+    ]
+  },
+  {
+    "name": "la confezione",
+    "trans": [
+      "名. 包装，一盒"
+    ]
+  },
+  {
+    "name": "pagare alla romana",
+    "trans": [
+      "短语. 平摊，AA 制"
+    ]
+  },
+  {
+    "name": "i conti separati",
+    "trans": [
+      "名. 分开结账（复数）"
+    ]
+  },
+  {
+    "name": "il resto",
+    "trans": [
+      "名. 找零"
+    ]
+  },
+  {
+    "name": "tenere il resto",
+    "trans": [
+      "短语. 不用找了"
+    ]
+  },
+  {
+    "name": "la fattura elettronica",
+    "trans": [
+      "名. 电子发票"
+    ]
+  },
+  {
+    "name": "il buono pasto",
+    "trans": [
+      "名. 餐券"
+    ]
+  },
+  {
+    "name": "offre la casa",
+    "trans": [
+      "短语. 本店请客"
+    ]
+  },
+  {
+    "name": "arrivo subito",
+    "trans": [
+      "短语. 马上来"
+    ]
+  },
+  {
+    "name": "a posto così",
+    "trans": [
+      "短语. 这样就够了"
+    ]
+  },
+  {
+    "name": "gradire",
+    "trans": [
+      "动. 想要（礼貌用语），喜欢"
+    ]
+  },
+  {
+    "name": "da bere",
+    "trans": [
+      "短语. 喝的（东西）"
+    ]
+  },
+  {
+    "name": "per cominciare",
+    "trans": [
+      "短语. 先来（前菜）"
+    ]
+  },
+  {
+    "name": "il soffritto",
+    "trans": [
+      "名. 炒香的洋葱胡萝卜底料"
+    ]
+  },
+  {
+    "name": "soffriggere",
+    "trans": [
+      "动. 小火煸炒（过去分词 soffritto）"
+    ]
+  },
+  {
+    "name": "rosolare",
+    "trans": [
+      "动. 煎至金黄"
+    ]
+  },
+  {
+    "name": "lessare",
+    "trans": [
+      "动. 水煮"
+    ]
+  },
+  {
+    "name": "sbollentare",
+    "trans": [
+      "动. 焯水"
+    ]
+  },
+  {
+    "name": "cuocere a vapore",
+    "trans": [
+      "短语. 蒸"
+    ]
+  },
+  {
+    "name": "grigliare",
+    "trans": [
+      "动. 用烤架烤"
+    ]
+  },
+  {
+    "name": "infornare",
+    "trans": [
+      "动. 放进烤箱"
+    ]
+  },
+  {
+    "name": "sfornare",
+    "trans": [
+      "动. 从烤箱取出"
+    ]
+  },
+  {
+    "name": "gratinare",
+    "trans": [
+      "动. 焗（表面烤黄）"
+    ]
+  },
+  {
+    "name": "marinare",
+    "trans": [
+      "动. 腌制"
+    ]
+  },
+  {
+    "name": "mantecare",
+    "trans": [
+      "动. （关火后）搅拌至奶油状"
+    ]
+  },
+  {
+    "name": "sfumare",
+    "trans": [
+      "动. （烹饪时）加酒收汁"
+    ]
+  },
+  {
+    "name": "insaporire",
+    "trans": [
+      "动. 使入味"
+    ]
+  },
+  {
+    "name": "impanare",
+    "trans": [
+      "动. 裹面包糠"
+    ]
+  },
+  {
+    "name": "lievitare",
+    "trans": [
+      "动. 发酵"
+    ]
+  },
+  {
+    "name": "affettare",
+    "trans": [
+      "动. 切片"
+    ]
+  },
+  {
+    "name": "tritare",
+    "trans": [
+      "动. 剁碎"
+    ]
+  },
+  {
+    "name": "tagliare a dadini",
+    "trans": [
+      "短语. 切丁"
+    ]
+  },
+  {
+    "name": "setacciare",
+    "trans": [
+      "动. 过筛"
+    ]
+  },
+  {
+    "name": "disossare",
+    "trans": [
+      "动. 去骨"
+    ]
+  },
+  {
+    "name": "pulire il pesce",
+    "trans": [
+      "短语. 收拾鱼"
+    ]
+  },
+  {
+    "name": "scongelare",
+    "trans": [
+      "动. 解冻"
+    ]
+  },
+  {
+    "name": "congelare",
+    "trans": [
+      "动. 冷冻"
+    ]
+  },
+  {
+    "name": "riscaldare",
+    "trans": [
+      "动. 加热"
+    ]
+  },
+  {
+    "name": "impiattare",
+    "trans": [
+      "动. 装盘"
+    ]
+  },
+  {
+    "name": "guarnire",
+    "trans": [
+      "动. （菜品）点缀"
+    ]
+  },
+  {
+    "name": "la piastra",
+    "trans": [
+      "名. 铁板，煎炉"
+    ]
+  },
+  {
+    "name": "la griglia",
+    "trans": [
+      "名. 烤架"
+    ]
+  },
+  {
+    "name": "la friggitrice",
+    "trans": [
+      "名. 炸锅"
+    ]
+  },
+  {
+    "name": "l'impastatrice",
+    "trans": [
+      "名. 和面机"
+    ]
+  },
+  {
+    "name": "l'affettatrice",
+    "trans": [
+      "名. 切片机"
+    ]
+  },
+  {
+    "name": "il forno a legna",
+    "trans": [
+      "名. 柴火烤炉"
+    ]
+  },
+  {
+    "name": "la cappa",
+    "trans": [
+      "名. 抽油烟机"
+    ]
+  },
+  {
+    "name": "la cella frigorifera",
+    "trans": [
+      "名. 冷库"
+    ]
+  },
+  {
+    "name": "il tagliere",
+    "trans": [
+      "名. 菜板"
+    ]
+  },
+  {
+    "name": "la schiumarola",
+    "trans": [
+      "名. 漏勺"
+    ]
+  },
+  {
+    "name": "il colino",
+    "trans": [
+      "名. 小滤网"
+    ]
+  },
+  {
+    "name": "lo scolapasta",
+    "trans": [
+      "名. 沥面盆"
+    ]
+  },
+  {
+    "name": "il mattarello",
+    "trans": [
+      "名. 擀面杖"
+    ]
+  },
+  {
+    "name": "la frusta",
+    "trans": [
+      "名. 打蛋器"
+    ]
+  },
+  {
+    "name": "la grattugia",
+    "trans": [
+      "名. 擦丝器"
+    ]
+  },
+  {
+    "name": "il pelapatate",
+    "trans": [
+      "名. 削皮刀"
+    ]
+  },
+  {
+    "name": "la casseruola",
+    "trans": [
+      "名. 炖锅"
+    ]
+  },
+  {
+    "name": "la carta forno",
+    "trans": [
+      "名. 烘焙纸"
+    ]
+  },
+  {
+    "name": "la pellicola",
+    "trans": [
+      "名. 保鲜膜；胶片"
+    ]
+  },
+  {
+    "name": "l'alluminio",
+    "trans": [
+      "名. 铝；铝箔"
+    ]
+  },
+  {
+    "name": "il lavello",
+    "trans": [
+      "名. 水槽"
+    ]
+  },
+  {
+    "name": "il grembiule",
+    "trans": [
+      "名. 围裙"
+    ]
+  },
+  {
+    "name": "la cuffia",
+    "trans": [
+      "名. （厨房）卫生帽；耳机"
+    ]
+  },
+  {
+    "name": "l'igiene",
+    "trans": [
+      "名. 卫生"
+    ]
+  },
+  {
+    "name": "disinfettare",
+    "trans": [
+      "动. 消毒"
+    ]
+  },
+  {
+    "name": "l'HACCP",
+    "trans": [
+      "名. 食品卫生安全培训证"
+    ]
+  },
+  {
+    "name": "l'allergene",
+    "trans": [
+      "名. 过敏原"
+    ]
+  },
+  {
+    "name": "il glutine",
+    "trans": [
+      "名. 麸质"
+    ]
+  },
+  {
+    "name": "celiaco",
+    "trans": [
+      "形. 麸质不耐受的（乳糜泻）"
+    ]
+  },
+  {
+    "name": "il lattosio",
+    "trans": [
+      "名. 乳糖"
+    ]
+  },
+  {
+    "name": "la frutta secca",
+    "trans": [
+      "名. 坚果，干果"
+    ]
+  },
+  {
+    "name": "i crostacei",
+    "trans": [
+      "名. 虾蟹类（复数）"
+    ]
+  },
+  {
+    "name": "la scadenza del cibo",
+    "trans": [
+      "名. 食品保质期"
+    ]
+  },
+  {
+    "name": "l'avanzo",
+    "trans": [
+      "名. 剩菜"
+    ]
+  },
+  {
+    "name": "la scorta",
+    "trans": [
+      "名. 库存，储备"
+    ]
+  },
+  {
+    "name": "la materia prima",
+    "trans": [
+      "名. 原料"
+    ]
+  },
+  {
+    "name": "il porzionamento",
+    "trans": [
+      "名. 分份"
+    ]
+  },
+  {
+    "name": "pronto da servire",
+    "trans": [
+      "短语. 可以上桌的"
+    ]
+  },
+  {
+    "name": "troppo cotto",
+    "trans": [
+      "短语. 煮过头的"
+    ]
+  },
+  {
+    "name": "ben cotto",
+    "trans": [
+      "短语. 全熟的"
+    ]
+  },
+  {
+    "name": "al sangue",
+    "trans": [
+      "短语. 三分熟的"
+    ]
+  },
+  {
+    "name": "a media cottura",
+    "trans": [
+      "短语. 五分熟"
+    ]
+  },
+  {
+    "name": "croccante",
+    "trans": [
+      "形. 脆的"
+    ]
+  },
+  {
+    "name": "cremoso",
+    "trans": [
+      "形. 奶油般浓滑的"
+    ]
+  },
+  {
+    "name": "affumicato",
+    "trans": [
+      "形. 烟熏的"
+    ]
+  },
+  {
+    "name": "ripieno",
+    "trans": [
+      "形. 带馅的"
+    ]
+  },
+  {
+    "name": "di stagione",
+    "trans": [
+      "短语. 应季的"
+    ]
+  },
+  {
+    "name": "a base di",
+    "trans": [
+      "短语. 以……为主料的"
+    ]
+  },
+  {
+    "name": "la bruschetta",
+    "trans": [
+      "名. 蒜香烤面包片"
+    ]
+  },
+  {
+    "name": "il crostino",
+    "trans": [
+      "名. 小块烤面包"
+    ]
+  },
+  {
+    "name": "il tagliere di salumi",
+    "trans": [
+      "名. 冷切肉拼盘"
+    ]
+  },
+  {
+    "name": "la mozzarella",
+    "trans": [
+      "名. 马苏里拉奶酪"
+    ]
+  },
+  {
+    "name": "la burrata",
+    "trans": [
+      "名. 布拉塔奶酪"
+    ]
+  },
+  {
+    "name": "la caprese",
+    "trans": [
+      "名. 番茄奶酪沙拉"
+    ]
+  },
+  {
+    "name": "la bresaola",
+    "trans": [
+      "名. 风干牛肉"
+    ]
+  },
+  {
+    "name": "la mortadella",
+    "trans": [
+      "名. 摩泰台拉香肠（博洛尼亚）"
+    ]
+  },
+  {
+    "name": "lo speck",
+    "trans": [
+      "名. 熏火腿（北方）"
+    ]
+  },
+  {
+    "name": "la pancetta",
+    "trans": [
+      "名. 意式培根"
+    ]
+  },
+  {
+    "name": "il guanciale",
+    "trans": [
+      "名. 猪脸肉（腌制）"
+    ]
+  },
+  {
+    "name": "il carpaccio",
+    "trans": [
+      "名. 生肉薄片"
+    ]
+  },
+  {
+    "name": "il fritto misto",
+    "trans": [
+      "名. 什锦炸物"
+    ]
+  },
+  {
+    "name": "la frittura",
+    "trans": [
+      "名. 油炸食品"
+    ]
+  },
+  {
+    "name": "le olive ascolane",
+    "trans": [
+      "名. 炸肉馅橄榄（复数）"
+    ]
+  },
+  {
+    "name": "l'arancino",
+    "trans": [
+      "名. 炸饭团（西西里）"
+    ]
+  },
+  {
+    "name": "il supplì",
+    "trans": [
+      "名. 炸饭团（罗马）"
+    ]
+  },
+  {
+    "name": "la focaccia",
+    "trans": [
+      "名. 佛卡夏面包"
+    ]
+  },
+  {
+    "name": "la piadina",
+    "trans": [
+      "名. 薄饼（罗马涅）"
+    ]
+  },
+  {
+    "name": "le tagliatelle",
+    "trans": [
+      "名. 宽面条（复数）"
+    ]
+  },
+  {
+    "name": "le pappardelle",
+    "trans": [
+      "名. 特宽面（复数）"
+    ]
+  },
+  {
+    "name": "le fettuccine",
+    "trans": [
+      "名. 扁宽面（罗马一带，复数）"
+    ]
+  },
+  {
+    "name": "le penne",
+    "trans": [
+      "名. 笔管面（复数）"
+    ]
+  },
+  {
+    "name": "i rigatoni",
+    "trans": [
+      "名. 粗管面（复数）"
+    ]
+  },
+  {
+    "name": "i fusilli",
+    "trans": [
+      "名. 螺旋面（复数）"
+    ]
+  },
+  {
+    "name": "le farfalle",
+    "trans": [
+      "名. 蝴蝶面；蝴蝶（复数）"
+    ]
+  },
+  {
+    "name": "le orecchiette",
+    "trans": [
+      "名. 猫耳朵面（普利亚，复数）"
+    ]
+  },
+  {
+    "name": "le linguine",
+    "trans": [
+      "名. 细扁面（复数）"
+    ]
+  },
+  {
+    "name": "i bucatini",
+    "trans": [
+      "名. 空心长面（复数）"
+    ]
+  },
+  {
+    "name": "i ravioli",
+    "trans": [
+      "名. 方饺（复数）"
+    ]
+  },
+  {
+    "name": "i tortellini",
+    "trans": [
+      "名. 小馄饨状面饺（复数）"
+    ]
+  },
+  {
+    "name": "gli agnolotti",
+    "trans": [
+      "名. 肉馅方饺（皮埃蒙特，复数）"
+    ]
+  },
+  {
+    "name": "i cannelloni",
+    "trans": [
+      "名. 粗管填馅面（复数）"
+    ]
+  },
+  {
+    "name": "la pasta al forno",
+    "trans": [
+      "名. 焗意面"
+    ]
+  },
+  {
+    "name": "la pasta e fagioli",
+    "trans": [
+      "名. 豆子意面汤"
+    ]
+  },
+  {
+    "name": "il minestrone",
+    "trans": [
+      "名. 蔬菜浓汤"
+    ]
+  },
+  {
+    "name": "la ribollita",
+    "trans": [
+      "名. 托斯卡纳面包蔬菜汤"
+    ]
+  },
+  {
+    "name": "la polenta",
+    "trans": [
+      "名. 玉米糊"
+    ]
+  },
+  {
+    "name": "la carbonara",
+    "trans": [
+      "名. 蛋黄腌肉面"
+    ]
+  },
+  {
+    "name": "l'amatriciana",
+    "trans": [
+      "名. 番茄腌肉酱面"
+    ]
+  },
+  {
+    "name": "cacio e pepe",
+    "trans": [
+      "短语. 奶酪胡椒（面）"
+    ]
+  },
+  {
+    "name": "il pesto",
+    "trans": [
+      "名. 罗勒青酱"
+    ]
+  },
+  {
+    "name": "aglio e olio",
+    "trans": [
+      "短语. 蒜油（面）"
+    ]
+  },
+  {
+    "name": "la besciamella",
+    "trans": [
+      "名. 白酱"
+    ]
+  },
+  {
+    "name": "la passata",
+    "trans": [
+      "名. 番茄泥"
+    ]
+  },
+  {
+    "name": "i pelati",
+    "trans": [
+      "名. 去皮番茄罐头（复数）"
+    ]
+  },
+  {
+    "name": "il parmigiano",
+    "trans": [
+      "名. 帕尔马干酪"
+    ]
+  },
+  {
+    "name": "il pecorino",
+    "trans": [
+      "名. 羊奶酪"
+    ]
+  },
+  {
+    "name": "il gorgonzola",
+    "trans": [
+      "名. 蓝纹奶酪"
+    ]
+  },
+  {
+    "name": "la ricotta",
+    "trans": [
+      "名. 里科塔奶酪"
+    ]
+  },
+  {
+    "name": "il mascarpone",
+    "trans": [
+      "名. 马斯卡彭奶酪"
+    ]
+  },
+  {
+    "name": "la cotoletta",
+    "trans": [
+      "名. 炸肉排"
+    ]
+  },
+  {
+    "name": "la tagliata",
+    "trans": [
+      "名. 切片牛排"
+    ]
+  },
+  {
+    "name": "la fiorentina",
+    "trans": [
+      "名. 佛罗伦萨大牛排"
+    ]
+  },
+  {
+    "name": "il filetto",
+    "trans": [
+      "名. 里脊；鱼片"
+    ]
+  },
+  {
+    "name": "lo spezzatino",
+    "trans": [
+      "名. 炖肉块"
+    ]
+  },
+  {
+    "name": "l'ossobuco",
+    "trans": [
+      "名. 炖小牛胫骨"
+    ]
+  },
+  {
+    "name": "il saltimbocca",
+    "trans": [
+      "名. 火腿鼠尾草小牛肉片"
+    ]
+  },
+  {
+    "name": "la porchetta",
+    "trans": [
+      "名. 香料烤猪"
+    ]
+  },
+  {
+    "name": "le polpette",
+    "trans": [
+      "名. 肉丸（复数）"
+    ]
+  },
+  {
+    "name": "lo stinco",
+    "trans": [
+      "名. 猪肘，胫肉"
+    ]
+  },
+  {
+    "name": "il cinghiale",
+    "trans": [
+      "名. 野猪"
+    ]
+  },
+  {
+    "name": "la trippa",
+    "trans": [
+      "名. 牛肚"
+    ]
+  },
+  {
+    "name": "le cozze",
+    "trans": [
+      "名. 贻贝（复数）"
+    ]
+  },
+  {
+    "name": "le vongole",
+    "trans": [
+      "名. 蛤蜊（复数）"
+    ]
+  },
+  {
+    "name": "i calamari",
+    "trans": [
+      "名. 鱿鱼（复数）"
+    ]
+  },
+  {
+    "name": "le seppie",
+    "trans": [
+      "名. 墨鱼（复数）"
+    ]
+  },
+  {
+    "name": "i gamberi",
+    "trans": [
+      "名. 大虾（复数）"
+    ]
+  },
+  {
+    "name": "gli scampi",
+    "trans": [
+      "名. 海螯虾（复数）"
+    ]
+  },
+  {
+    "name": "l'aragosta",
+    "trans": [
+      "名. 龙虾"
+    ]
+  },
+  {
+    "name": "il branzino",
+    "trans": [
+      "名. 鲈鱼"
+    ]
+  },
+  {
+    "name": "l'orata",
+    "trans": [
+      "名. 金头鲷"
+    ]
+  },
+  {
+    "name": "il baccalà",
+    "trans": [
+      "名. 腌鳕鱼"
+    ]
+  },
+  {
+    "name": "le acciughe",
+    "trans": [
+      "名. 鳀鱼（复数）"
+    ]
+  },
+  {
+    "name": "il pesce spada",
+    "trans": [
+      "名. 剑鱼"
+    ]
+  },
+  {
+    "name": "la grigliata mista",
+    "trans": [
+      "名. 什锦烤肉"
+    ]
+  },
+  {
+    "name": "la parmigiana di melanzane",
+    "trans": [
+      "名. 焗茄子"
+    ]
+  },
+  {
+    "name": "la caponata",
+    "trans": [
+      "名. 西西里酸甜茄子"
+    ]
+  },
+  {
+    "name": "i carciofi",
+    "trans": [
+      "名. 洋蓟（复数）"
+    ]
+  },
+  {
+    "name": "la rucola",
+    "trans": [
+      "名. 芝麻菜"
+    ]
+  },
+  {
+    "name": "il radicchio",
+    "trans": [
+      "名. 红菊苣"
+    ]
+  },
+  {
+    "name": "i funghi porcini",
+    "trans": [
+      "名. 牛肝菌（复数）"
+    ]
+  },
+  {
+    "name": "il tartufo",
+    "trans": [
+      "名. 松露"
+    ]
+  },
+  {
+    "name": "lo zafferano",
+    "trans": [
+      "名. 藏红花"
+    ]
+  },
+  {
+    "name": "il rosmarino",
+    "trans": [
+      "名. 迷迭香"
+    ]
+  },
+  {
+    "name": "la salvia",
+    "trans": [
+      "名. 鼠尾草"
+    ]
+  },
+  {
+    "name": "l'origano",
+    "trans": [
+      "名. 牛至"
+    ]
+  },
+  {
+    "name": "il peperoncino",
+    "trans": [
+      "名. 辣椒"
+    ]
+  },
+  {
+    "name": "i capperi",
+    "trans": [
+      "名. 刺山柑（复数）"
+    ]
+  },
+  {
+    "name": "la margherita",
+    "trans": [
+      "名. 玛格丽特披萨；雏菊"
+    ]
+  },
+  {
+    "name": "la marinara",
+    "trans": [
+      "名. 番茄蒜披萨（无奶酪）"
+    ]
+  },
+  {
+    "name": "la quattro stagioni",
+    "trans": [
+      "名. 四季披萨"
+    ]
+  },
+  {
+    "name": "la capricciosa",
+    "trans": [
+      "名. 什锦披萨"
+    ]
+  },
+  {
+    "name": "il calzone",
+    "trans": [
+      "名. 披萨饺"
+    ]
+  },
+  {
+    "name": "la pizza al taglio",
+    "trans": [
+      "名. 切块卖的披萨"
+    ]
+  },
+  {
+    "name": "la crosta",
+    "trans": [
+      "名. 外皮，面包皮"
+    ]
+  },
+  {
+    "name": "il tiramisù",
+    "trans": [
+      "名. 提拉米苏"
+    ]
+  },
+  {
+    "name": "la panna cotta",
+    "trans": [
+      "名. 意式奶冻"
+    ]
+  },
+  {
+    "name": "il cannolo",
+    "trans": [
+      "名. 奶酪卷（西西里）"
+    ]
+  },
+  {
+    "name": "la cassata",
+    "trans": [
+      "名. 西西里蛋糕"
+    ]
+  },
+  {
+    "name": "la crostata",
+    "trans": [
+      "名. 果酱塔"
+    ]
+  },
+  {
+    "name": "la brioche",
+    "trans": [
+      "名. 甜面包（早餐，北方也指牛角包）"
+    ]
+  },
+  {
+    "name": "la sfogliatella",
+    "trans": [
+      "名. 那不勒斯千层酥"
+    ]
+  },
+  {
+    "name": "il babà",
+    "trans": [
+      "名. 朗姆酒蛋糕"
+    ]
+  },
+  {
+    "name": "il panettone",
+    "trans": [
+      "名. 圣诞面包"
+    ]
+  },
+  {
+    "name": "la granita",
+    "trans": [
+      "名. 冰沙"
+    ]
+  },
+  {
+    "name": "il sorbetto",
+    "trans": [
+      "名. 雪葩"
+    ]
+  },
+  {
+    "name": "l'affogato",
+    "trans": [
+      "名. 咖啡冰激凌"
+    ]
+  },
+  {
+    "name": "la pallina",
+    "trans": [
+      "名. 一个球（冰激凌）"
+    ]
+  },
+  {
+    "name": "il cono",
+    "trans": [
+      "名. 蛋筒"
+    ]
+  },
+  {
+    "name": "la coppetta",
+    "trans": [
+      "名. 小杯（冰激凌）"
+    ]
+  },
+  {
+    "name": "il caffè macchiato",
+    "trans": [
+      "名. 玛奇朵咖啡"
+    ]
+  },
+  {
+    "name": "il caffè lungo",
+    "trans": [
+      "名. 淡一些的浓缩咖啡"
+    ]
+  },
+  {
+    "name": "il caffè ristretto",
+    "trans": [
+      "名. 特浓咖啡"
+    ]
+  },
+  {
+    "name": "il caffè corretto",
+    "trans": [
+      "名. 加酒咖啡"
+    ]
+  },
+  {
+    "name": "il decaffeinato",
+    "trans": [
+      "名. 低因咖啡"
+    ]
+  },
+  {
+    "name": "il marocchino",
+    "trans": [
+      "名. 可可浓缩咖啡"
+    ]
+  },
+  {
+    "name": "lo spritz",
+    "trans": [
+      "名. 橙色开胃鸡尾酒"
+    ]
+  },
+  {
+    "name": "il negroni",
+    "trans": [
+      "名. 尼格罗尼鸡尾酒"
+    ]
+  },
+  {
+    "name": "gli involtini primavera",
+    "trans": [
+      "名. 春卷（复数）"
+    ]
+  },
+  {
+    "name": "i ravioli al vapore",
+    "trans": [
+      "名. 蒸饺（复数）"
+    ]
+  },
+  {
+    "name": "i ravioli alla griglia",
+    "trans": [
+      "名. 煎饺，锅贴（复数）"
+    ]
+  },
+  {
+    "name": "il riso alla cantonese",
+    "trans": [
+      "名. 扬州炒饭（意大利中餐馆的叫法）"
+    ]
+  },
+  {
+    "name": "il riso bianco",
+    "trans": [
+      "名. 白米饭"
+    ]
+  },
+  {
+    "name": "il riso saltato",
+    "trans": [
+      "名. 炒饭"
+    ]
+  },
+  {
+    "name": "gli spaghetti di soia",
+    "trans": [
+      "名. 粉丝（复数）"
+    ]
+  },
+  {
+    "name": "gli spaghetti di riso",
+    "trans": [
+      "名. 米粉（复数）"
+    ]
+  },
+  {
+    "name": "il pollo alle mandorle",
+    "trans": [
+      "名. 杏仁鸡丁"
+    ]
+  },
+  {
+    "name": "il maiale in agrodolce",
+    "trans": [
+      "名. 糖醋猪肉"
+    ]
+  },
+  {
+    "name": "in agrodolce",
+    "trans": [
+      "短语. 糖醋的"
+    ]
+  },
+  {
+    "name": "la salsa di soia",
+    "trans": [
+      "名. 酱油"
+    ]
+  },
+  {
+    "name": "i germogli di soia",
+    "trans": [
+      "名. 豆芽（复数）"
+    ]
+  },
+  {
+    "name": "il cavolo cinese",
+    "trans": [
+      "名. 大白菜"
+    ]
+  },
+  {
+    "name": "l'anatra alla pechinese",
+    "trans": [
+      "名. 北京烤鸭"
+    ]
+  },
+  {
+    "name": "il tofu",
+    "trans": [
+      "名. 豆腐"
+    ]
+  },
+  {
+    "name": "la zuppa agropiccante",
+    "trans": [
+      "名. 酸辣汤"
+    ]
+  },
+  {
+    "name": "il wok",
+    "trans": [
+      "名. 炒锅"
+    ]
+  },
+  {
+    "name": "saltare in padella",
+    "trans": [
+      "短语. 炒"
+    ]
+  },
+  {
+    "name": "le alghe",
+    "trans": [
+      "名. 海藻，紫菜（复数）"
+    ]
+  },
+  {
+    "name": "lo zenzero",
+    "trans": [
+      "名. 姜"
+    ]
+  },
+  {
+    "name": "il coriandolo",
+    "trans": [
+      "名. 香菜"
+    ]
+  },
+  {
+    "name": "l'olio di sesamo",
+    "trans": [
+      "名. 芝麻油"
+    ]
+  },
+  {
+    "name": "il sesamo",
+    "trans": [
+      "名. 芝麻"
+    ]
+  },
+  {
+    "name": "l'amido di mais",
+    "trans": [
+      "名. 玉米淀粉"
+    ]
+  },
+  {
+    "name": "il glutammato",
+    "trans": [
+      "名. 味精"
+    ]
+  },
+  {
+    "name": "il lievito in polvere",
+    "trans": [
+      "名. 泡打粉"
+    ]
+  },
+  {
+    "name": "all you can eat",
+    "trans": [
+      "短语. 自助畅吃"
+    ]
+  },
+  {
+    "name": "il sushi",
+    "trans": [
+      "名. 寿司"
+    ]
+  },
+  {
+    "name": "al momento",
+    "trans": [
+      "短语. 现做，当场；目前"
+    ]
+  },
+  {
+    "name": "l'antipasto misto",
+    "trans": [
+      "名. 什锦前菜"
+    ]
+  },
+  {
+    "name": "il primo",
+    "trans": [
+      "名. 第一道菜（面、饭、汤）"
+    ]
+  },
+  {
+    "name": "il secondo",
+    "trans": [
+      "名. 第二道菜（肉、鱼）"
+    ]
+  },
+  {
+    "name": "consigliare un piatto",
+    "trans": [
+      "短语. 推荐一道菜"
+    ]
+  },
+  {
+    "name": "senza sale",
+    "trans": [
+      "短语. 不放盐"
+    ]
+  },
+  {
+    "name": "senza ghiaccio",
+    "trans": [
+      "短语. 不加冰"
+    ]
+  },
+  {
+    "name": "senza carne",
+    "trans": [
+      "短语. 不含肉"
+    ]
+  },
+  {
+    "name": "con poco olio",
+    "trans": [
+      "短语. 少油"
+    ]
+  },
+  {
+    "name": "ben caldo",
+    "trans": [
+      "短语. 热一点的"
+    ]
+  },
+  {
+    "name": "da portare via",
+    "trans": [
+      "短语. 打包带走"
+    ]
+  },
+  {
+    "name": "sul posto",
+    "trans": [
+      "短语. 堂食；当场"
+    ]
+  },
+  {
+    "name": "c'è da aspettare",
+    "trans": [
+      "短语. 要等"
+    ]
+  },
+  {
+    "name": "siamo al completo",
+    "trans": [
+      "短语. 客满了"
+    ]
+  },
+  {
+    "name": "la cucina è chiusa",
+    "trans": [
+      "短语. 厨房已停火"
+    ]
+  },
+  {
+    "name": "a nome di",
+    "trans": [
+      "短语. 以……的名义（订位）"
+    ]
+  },
+  {
+    "name": "in quanti",
+    "trans": [
+      "短语. 几个人（一起）"
+    ]
+  },
+  {
+    "name": "aggiungere un posto",
+    "trans": [
+      "短语. 加一个座位"
+    ]
+  },
+  {
+    "name": "unire i tavoli",
+    "trans": [
+      "短语. 拼桌"
+    ]
+  },
+  {
+    "name": "togliere i piatti",
+    "trans": [
+      "短语. 撤盘子"
+    ]
+  },
+  {
+    "name": "c'è un capello",
+    "trans": [
+      "短语. 有根头发"
+    ]
+  },
+  {
+    "name": "non è quello che ho ordinato",
+    "trans": [
+      "短语. 这不是我点的"
+    ]
+  },
+  {
+    "name": "c'è un errore nel conto",
+    "trans": [
+      "短语. 账单有误"
+    ]
+  },
+  {
+    "name": "riportare in cucina",
+    "trans": [
+      "短语. 退回厨房"
+    ]
+  },
+  {
+    "name": "fare lo sconto",
+    "trans": [
+      "短语. 打折"
+    ]
+  },
+  {
+    "name": "servizio compreso",
+    "trans": [
+      "短语. 含服务费"
+    ]
+  },
+  {
+    "name": "in contanti",
+    "trans": [
+      "短语. 用现金"
+    ]
+  },
+  {
+    "name": "il lettore di carte",
+    "trans": [
+      "名. 刷卡机"
+    ]
+  },
+  {
+    "name": "la stella Michelin",
+    "trans": [
+      "名. 米其林星"
+    ]
+  },
+  {
+    "name": "l'osteria",
+    "trans": [
+      "名. 小酒馆"
+    ]
+  },
+  {
+    "name": "la tavola calda",
+    "trans": [
+      "名. 快餐简餐店"
+    ]
+  },
+  {
+    "name": "la rosticceria",
+    "trans": [
+      "名. 熟食店"
+    ]
+  },
+  {
+    "name": "la gastronomia",
+    "trans": [
+      "名. 熟食店；美食"
+    ]
+  },
+  {
+    "name": "la pasticceria",
+    "trans": [
+      "名. 糕点店"
+    ]
+  },
+  {
+    "name": "la paninoteca",
+    "trans": [
+      "名. 三明治店"
+    ]
+  },
+  {
+    "name": "l'enoteca",
+    "trans": [
+      "名. 葡萄酒专卖店，酒吧"
+    ]
+  },
+  {
+    "name": "la braceria",
+    "trans": [
+      "名. 烤肉餐馆"
+    ]
+  },
+  {
+    "name": "il chiosco",
+    "trans": [
+      "名. 小摊亭"
+    ]
+  },
+  {
+    "name": "il prosecco",
+    "trans": [
+      "名. 普洛赛克起泡酒"
+    ]
+  },
+  {
+    "name": "lo spumante",
+    "trans": [
+      "名. 起泡酒"
+    ]
+  },
+  {
+    "name": "il Chianti",
+    "trans": [
+      "名. 基安蒂红酒"
+    ]
+  },
+  {
+    "name": "il Barolo",
+    "trans": [
+      "名. 巴罗洛红酒"
+    ]
+  },
+  {
+    "name": "il vino dolce",
+    "trans": [
+      "名. 甜酒"
+    ]
+  },
+  {
+    "name": "l'annata",
+    "trans": [
+      "名. （葡萄酒）年份"
+    ]
+  },
+  {
+    "name": "il tappo",
+    "trans": [
+      "名. 瓶塞"
+    ]
+  },
+  {
+    "name": "sa di tappo",
+    "trans": [
+      "短语. （酒）有软木塞味"
+    ]
+  },
+  {
+    "name": "assaggiare il vino",
+    "trans": [
+      "短语. 试酒"
+    ]
+  },
+  {
+    "name": "il decanter",
+    "trans": [
+      "名. 醒酒器"
+    ]
+  },
+  {
+    "name": "il boccale",
+    "trans": [
+      "名. 啤酒杯（大）"
+    ]
+  },
+  {
+    "name": "la schiuma",
+    "trans": [
+      "名. 泡沫"
+    ]
+  },
+  {
+    "name": "il bancone",
+    "trans": [
+      "名. 吧台"
+    ]
+  },
+  {
+    "name": "al banco",
+    "trans": [
+      "短语. 站在吧台（喝）"
+    ]
+  },
+  {
+    "name": "la macchina del caffè",
+    "trans": [
+      "名. 咖啡机"
+    ]
+  },
+  {
+    "name": "macinare",
+    "trans": [
+      "动. 磨（咖啡、肉）"
+    ]
+  },
+  {
+    "name": "la cialda",
+    "trans": [
+      "名. 咖啡包；华夫饼"
+    ]
+  },
+  {
+    "name": "la cannuccia",
+    "trans": [
+      "名. 吸管"
+    ]
+  },
+  {
+    "name": "la fettina di limone",
+    "trans": [
+      "名. 柠檬片"
+    ]
+  },
+  {
+    "name": "il chinotto",
+    "trans": [
+      "名. 苦橙汽水"
+    ]
+  },
+  {
+    "name": "la gassosa",
+    "trans": [
+      "名. 柠檬味汽水"
+    ]
+  },
+  {
+    "name": "l'orzo",
+    "trans": [
+      "名. 大麦；大麦咖啡"
+    ]
+  },
+  {
+    "name": "il ginseng",
+    "trans": [
+      "名. 人参咖啡；人参"
+    ]
+  },
+  {
+    "name": "la cioccolata calda",
+    "trans": [
+      "名. 热巧克力"
+    ]
+  },
+  {
+    "name": "fare l'inventario",
+    "trans": [
+      "短语. 盘点"
+    ]
+  },
+  {
+    "name": "la chiusura di cassa",
+    "trans": [
+      "名. 收银结账（打烊时）"
+    ]
+  },
+  {
+    "name": "la licenza",
+    "trans": [
+      "名. 营业执照"
+    ]
+  },
+  {
+    "name": "gli alcolici",
+    "trans": [
+      "名. 酒类（复数）"
+    ]
+  },
+  {
+    "name": "la derattizzazione",
+    "trans": [
+      "名. 灭鼠"
+    ]
+  },
+  {
+    "name": "l'olio esausto",
+    "trans": [
+      "名. 废油"
+    ]
+  },
+  {
+    "name": "gli spaghetti",
+    "trans": [
+      "名. 意大利细长面（复数）"
+    ]
+  },
+  {
+    "name": "il ragù",
+    "trans": [
+      "名. 肉酱"
+    ]
+  },
+  {
+    "name": "le lasagne",
+    "trans": [
+      "名. 千层面（复数）"
+    ]
+  },
+  {
+    "name": "il cappuccino",
+    "trans": [
+      "名. 卡布奇诺"
+    ]
+  },
+  {
+    "name": "l'espresso",
+    "trans": [
+      "名. 浓缩咖啡"
+    ]
+  },
+  {
+    "name": "il caffellatte",
+    "trans": [
+      "名. 拿铁，牛奶咖啡"
+    ]
+  },
+  {
+    "name": "il salmone",
+    "trans": [
+      "名. 三文鱼"
+    ]
+  },
+  {
+    "name": "i salumi",
+    "trans": [
+      "名. 冷切肉，腌肉制品（复数）"
+    ]
+  },
+  {
+    "name": "gli gnocchi",
+    "trans": [
+      "名. 土豆面疙瘩（复数）"
+    ]
+  },
+  {
+    "name": "la minestra",
+    "trans": [
+      "名. 汤（带面或蔬菜）"
+    ]
+  },
+  {
+    "name": "l'arrosto",
+    "trans": [
+      "名. 烤肉"
+    ]
+  },
+  {
+    "name": "le patatine",
+    "trans": [
+      "名. 薯条；薯片（复数）"
+    ]
+  },
+  {
+    "name": "buonasera",
+    "trans": [
+      "感. 晚上好"
+    ]
+  },
+  {
+    "name": "prego",
+    "trans": [
+      "感. 不客气；请"
+    ]
+  },
+  {
+    "name": "il ristorante",
+    "trans": [
+      "名. 餐馆"
+    ]
+  },
+  {
+    "name": "la trattoria",
+    "trans": [
+      "名. 小饭馆"
+    ]
+  },
+  {
+    "name": "il bar",
+    "trans": [
+      "名. 咖啡馆，酒吧（单复数同形）"
+    ]
+  },
+  {
+    "name": "il menù",
+    "trans": [
+      "名. 菜单（单复数同形）"
+    ]
+  },
+  {
+    "name": "il conto",
+    "trans": [
+      "名. 账单；账户"
+    ]
+  },
+  {
+    "name": "ordinare",
+    "trans": [
+      "动. 点（菜）；订购"
+    ]
+  },
+  {
+    "name": "prenotare",
+    "trans": [
+      "动. 预订"
+    ]
+  },
+  {
+    "name": "la prenotazione",
+    "trans": [
+      "名. 预订"
+    ]
+  },
+  {
+    "name": "la mancia",
+    "trans": [
+      "名. 小费（复数 -ce）"
+    ]
+  },
+  {
+    "name": "vegetariano",
+    "trans": [
+      "形. 素食的；名. 素食者"
+    ]
+  },
+  {
+    "name": "il cameriere",
+    "trans": [
+      "名. 服务员"
+    ]
+  },
+  {
+    "name": "il cuoco",
+    "trans": [
+      "名. 厨师（复数 -chi）"
+    ]
+  },
+  {
+    "name": "il cliente",
+    "trans": [
+      "名. 顾客"
+    ]
+  },
+  {
+    "name": "la cassa",
+    "trans": [
+      "名. 收银台；箱子"
+    ]
+  },
+  {
+    "name": "lo scontrino",
+    "trans": [
+      "名. 购物小票"
+    ]
+  },
+  {
+    "name": "i contanti",
+    "trans": [
+      "名. 现金"
+    ]
+  },
+  {
+    "name": "il tavolo",
+    "trans": [
+      "名. 桌子"
+    ]
+  },
+  {
+    "name": "la sedia",
+    "trans": [
+      "名. 椅子"
+    ]
+  },
+  {
+    "name": "il piatto",
+    "trans": [
+      "名. 盘子；一道菜"
+    ]
+  },
+  {
+    "name": "la forchetta",
+    "trans": [
+      "名. 叉子"
+    ]
+  },
+  {
+    "name": "il coltello",
+    "trans": [
+      "名. 刀"
+    ]
+  },
+  {
+    "name": "il cucchiaio",
+    "trans": [
+      "名. 勺子（复数 -ai）"
+    ]
+  },
+  {
+    "name": "il tovagliolo",
+    "trans": [
+      "名. 餐巾"
+    ]
+  },
+  {
+    "name": "la tovaglia",
+    "trans": [
+      "名. 桌布"
+    ]
+  },
+  {
+    "name": "le posate",
+    "trans": [
+      "名. 刀叉勺（复数）"
+    ]
+  },
+  {
+    "name": "il bicchiere",
+    "trans": [
+      "名. 玻璃杯"
+    ]
+  },
+  {
+    "name": "la tazza",
+    "trans": [
+      "名. 杯子（带把的）"
+    ]
+  },
+  {
+    "name": "la bottiglia",
+    "trans": [
+      "名. 瓶子"
+    ]
+  },
+  {
+    "name": "la pentola",
+    "trans": [
+      "名. 锅"
+    ]
+  },
+  {
+    "name": "la padella",
+    "trans": [
+      "名. 平底锅"
+    ]
+  },
+  {
+    "name": "il forno",
+    "trans": [
+      "名. 烤箱"
+    ]
+  },
+  {
+    "name": "il frigorifero",
+    "trans": [
+      "名. 冰箱"
+    ]
+  },
+  {
+    "name": "il congelatore",
+    "trans": [
+      "名. 冷冻柜"
+    ]
+  },
+  {
+    "name": "la lavastoviglie",
+    "trans": [
+      "名. 洗碗机"
+    ]
+  },
+  {
+    "name": "il coperto",
+    "trans": [
+      "名. 餐位费"
+    ]
+  },
+  {
+    "name": "il servizio",
+    "trans": [
+      "名. 服务"
+    ]
+  },
+  {
+    "name": "offrire",
+    "trans": [
+      "动. 请客；提供（过去分词 offerto）"
+    ]
+  },
+  {
+    "name": "portare via",
+    "trans": [
+      "短语. 打包带走；拿走"
+    ]
+  },
+  {
+    "name": "allergico",
+    "trans": [
+      "形. 过敏的（后接 a）"
+    ]
+  },
+  {
+    "name": "gli ingredienti",
+    "trans": [
+      "名. 配料（复数）"
+    ]
+  },
+  {
+    "name": "l'antipasto",
+    "trans": [
+      "名. 开胃菜"
+    ]
+  },
+  {
+    "name": "il contorno",
+    "trans": [
+      "名. 配菜"
+    ]
+  },
+  {
+    "name": "il dolce",
+    "trans": [
+      "名. 甜点"
+    ]
+  },
+  {
+    "name": "il pane",
+    "trans": [
+      "名. 面包"
+    ]
+  },
+  {
+    "name": "l'acqua",
+    "trans": [
+      "名. 水（阴性）"
+    ]
+  },
+  {
+    "name": "il caffè",
+    "trans": [
+      "名. 咖啡；咖啡馆（单复数同形）"
+    ]
+  },
+  {
+    "name": "la birra",
+    "trans": [
+      "名. 啤酒"
+    ]
+  },
+  {
+    "name": "il vino",
+    "trans": [
+      "名. 葡萄酒"
+    ]
+  },
+  {
+    "name": "il ghiaccio",
+    "trans": [
+      "名. 冰"
+    ]
+  },
+  {
+    "name": "l'olio",
+    "trans": [
+      "名. 油（阳性）"
+    ]
+  },
+  {
+    "name": "l'aceto",
+    "trans": [
+      "名. 醋（阳性）"
+    ]
+  },
+  {
+    "name": "il sale",
+    "trans": [
+      "名. 盐"
+    ]
+  },
+  {
+    "name": "il pepe",
+    "trans": [
+      "名. 胡椒"
+    ]
+  },
+  {
+    "name": "l'aglio",
+    "trans": [
+      "名. 大蒜（阳性）"
+    ]
+  },
+  {
+    "name": "la cipolla",
+    "trans": [
+      "名. 洋葱"
+    ]
+  },
+  {
+    "name": "il pomodoro",
+    "trans": [
+      "名. 西红柿"
+    ]
+  },
+  {
+    "name": "il basilico",
+    "trans": [
+      "名. 罗勒"
+    ]
+  },
+  {
+    "name": "la farina",
+    "trans": [
+      "名. 面粉"
+    ]
+  },
+  {
+    "name": "il lievito",
+    "trans": [
+      "名. 酵母"
+    ]
+  },
+  {
+    "name": "il burro",
+    "trans": [
+      "名. 黄油"
+    ]
+  },
+  {
+    "name": "la panna",
+    "trans": [
+      "名. 奶油"
+    ]
+  },
+  {
+    "name": "l'uovo",
+    "trans": [
+      "名. 鸡蛋（阳性，复数为阴性 -a）"
+    ]
+  },
+  {
+    "name": "il pesce",
+    "trans": [
+      "名. 鱼"
+    ]
+  },
+  {
+    "name": "la carne",
+    "trans": [
+      "名. 肉"
+    ]
+  },
+  {
+    "name": "il pollo",
+    "trans": [
+      "名. 鸡肉；鸡"
+    ]
+  },
+  {
+    "name": "il manzo",
+    "trans": [
+      "名. 牛肉"
+    ]
+  },
+  {
+    "name": "il maiale",
+    "trans": [
+      "名. 猪；猪肉"
+    ]
+  },
+  {
+    "name": "la bistecca",
+    "trans": [
+      "名. 牛排"
+    ]
+  },
+  {
+    "name": "i frutti di mare",
+    "trans": [
+      "名. 海鲜，贝类（复数）"
+    ]
+  },
+  {
+    "name": "bollire",
+    "trans": [
+      "动. 沸腾，煮开"
+    ]
+  },
+  {
+    "name": "friggere",
+    "trans": [
+      "动. 油炸（过去分词 fritto）"
+    ]
+  },
+  {
+    "name": "mescolare",
+    "trans": [
+      "动. 搅拌"
+    ]
+  },
+  {
+    "name": "tagliare",
+    "trans": [
+      "动. 切；剪"
+    ]
+  },
+  {
+    "name": "assaggiare",
+    "trans": [
+      "动. 尝"
+    ]
+  },
+  {
+    "name": "crudo",
+    "trans": [
+      "形. 生的"
+    ]
+  },
+  {
+    "name": "cotto",
+    "trans": [
+      "形. 熟的，煮熟的"
+    ]
+  },
+  {
+    "name": "fritto",
+    "trans": [
+      "形. 油炸的"
+    ]
+  },
+  {
+    "name": "alla griglia",
+    "trans": [
+      "短语. 烤的（烤架上）"
+    ]
+  },
+  {
+    "name": "al forno",
+    "trans": [
+      "短语. 烤的（烤箱里）"
+    ]
+  },
+  {
+    "name": "piccante",
+    "trans": [
+      "形. 辣的"
+    ]
+  },
+  {
+    "name": "salato",
+    "trans": [
+      "形. 咸的"
+    ]
+  },
+  {
+    "name": "amaro",
+    "trans": [
+      "形. 苦的"
+    ]
+  },
+  {
+    "name": "caldo",
+    "trans": [
+      "形. 热的；名. 热"
+    ]
+  },
+  {
+    "name": "freddo",
+    "trans": [
+      "形. 冷的；名. 冷"
+    ]
+  },
+  {
+    "name": "fresco",
+    "trans": [
+      "形. 新鲜的；凉爽的（复数 -chi）"
+    ]
+  },
+  {
+    "name": "apparecchiare",
+    "trans": [
+      "动. 摆餐具（后接 la tavola）"
+    ]
+  },
+  {
+    "name": "sparecchiare",
+    "trans": [
+      "动. 收拾餐桌"
+    ]
+  },
+  {
+    "name": "lavare i piatti",
+    "trans": [
+      "短语. 洗碗"
+    ]
+  },
+  {
+    "name": "la fila",
+    "trans": [
+      "名. 队伍；一排"
+    ]
+  },
+  {
+    "name": "il turno",
+    "trans": [
+      "名. 班次；轮到的次序"
+    ]
+  },
+  {
+    "name": "il fornitore",
+    "trans": [
+      "名. 供应商"
+    ]
+  },
+  {
+    "name": "la spremuta",
+    "trans": [
+      "名. 鲜榨果汁"
+    ]
+  },
+  {
+    "name": "frizzante",
+    "trans": [
+      "形. 有气泡的"
+    ]
+  },
+  {
+    "name": "buon appetito",
+    "trans": [
+      "感. 请慢用，祝胃口好"
+    ]
+  },
+  {
+    "name": "il sapore",
+    "trans": [
+      "名. 味道"
+    ]
+  },
+  {
+    "name": "il risotto",
+    "trans": [
+      "名. 烩饭"
+    ]
+  },
+  {
+    "name": "il coperchio",
+    "trans": [
+      "名. 盖子"
+    ]
+  },
+  {
+    "name": "al dente",
+    "trans": [
+      "短语. （面条）有嚼劲的"
+    ]
+  },
+  {
+    "name": "saporito",
+    "trans": [
+      "形. 有滋味的"
+    ]
+  },
+  {
+    "name": "insipido",
+    "trans": [
+      "形. 淡而无味的"
+    ]
+  },
+  {
+    "name": "la pizza",
+    "trans": [
+      "名. 比萨饼"
+    ]
+  },
+  {
+    "name": "il gelato",
+    "trans": [
+      "名. 冰激凌"
+    ]
+  },
+  {
+    "name": "l'insalata",
+    "trans": [
+      "名. 沙拉；生菜（阴性）"
+    ]
+  },
+  {
+    "name": "il formaggio",
+    "trans": [
+      "名. 奶酪"
+    ]
+  },
+  {
+    "name": "il prosciutto",
+    "trans": [
+      "名. 火腿"
+    ]
+  },
+  {
+    "name": "il cornetto",
+    "trans": [
+      "名. 牛角包"
+    ]
+  },
+  {
+    "name": "il tè",
+    "trans": [
+      "名. 茶（单复数同形）"
+    ]
+  },
+  {
+    "name": "il latte",
+    "trans": [
+      "名. 牛奶"
+    ]
+  },
+  {
+    "name": "la verdura",
+    "trans": [
+      "名. 蔬菜"
+    ]
+  },
+  {
+    "name": "la frutta",
+    "trans": [
+      "名. 水果"
+    ]
+  },
+  {
+    "name": "la colazione",
+    "trans": [
+      "名. 早餐"
+    ]
+  },
+  {
+    "name": "il pranzo",
+    "trans": [
+      "名. 午饭"
+    ]
+  },
+  {
+    "name": "la cena",
+    "trans": [
+      "名. 晚饭"
+    ]
+  },
+  {
+    "name": "il panino",
+    "trans": [
+      "名. 三明治，小面包"
+    ]
+  },
+  {
+    "name": "l'aperitivo",
+    "trans": [
+      "名. 餐前酒，晚饭前的小聚"
+    ]
+  },
+  {
+    "name": "il succo",
+    "trans": [
+      "名. 果汁（复数 -chi）"
+    ]
+  },
+  {
+    "name": "il tonno",
+    "trans": [
+      "名. 金枪鱼"
+    ]
+  },
+  {
+    "name": "il gambero",
+    "trans": [
+      "名. 虾"
+    ]
+  },
+  {
+    "name": "il brodo",
+    "trans": [
+      "名. 高汤，肉汤"
+    ]
+  },
+  {
+    "name": "il sugo",
+    "trans": [
+      "名. 酱汁"
+    ]
+  }
+]

@@ -1,0 +1,2672 @@
+[
+  {
+    "name": "salat",
+    "trans": [
+      "动. 做礼拜（一天五次；不少人写成 sh 开头）"
+    ]
+  },
+  {
+    "name": "beribadah",
+    "trans": [
+      "动. 做宗教功课，敬拜（各宗教都用）"
+    ]
+  },
+  {
+    "name": "ibadah",
+    "trans": [
+      "名. 宗教功课，敬拜活动"
+    ]
+  },
+  {
+    "name": "subuh",
+    "trans": [
+      "名. 晨礼（天亮前那次）；黎明"
+    ]
+  },
+  {
+    "name": "zuhur",
+    "trans": [
+      "名. 晌礼（中午十二点左右那次）"
+    ]
+  },
+  {
+    "name": "asar",
+    "trans": [
+      "名. 晡礼（下午三点左右那次）"
+    ]
+  },
+  {
+    "name": "magrib",
+    "trans": [
+      "名. 昏礼（日落时那次）；傍晚"
+    ]
+  },
+  {
+    "name": "isya",
+    "trans": [
+      "名. 宵礼（晚上七点左右那次）"
+    ]
+  },
+  {
+    "name": "waktu salat",
+    "trans": [
+      "名. 礼拜时间"
+    ]
+  },
+  {
+    "name": "jadwal salat",
+    "trans": [
+      "名. 礼拜时刻表（每天、每个城市不同）"
+    ]
+  },
+  {
+    "name": "azan",
+    "trans": [
+      "名. 宣礼，唤礼声（清真寺喇叭里放的）"
+    ]
+  },
+  {
+    "name": "muazin",
+    "trans": [
+      "名. 宣礼员"
+    ]
+  },
+  {
+    "name": "ikamah",
+    "trans": [
+      "名. 开礼词（正式开始礼拜前念的那段）"
+    ]
+  },
+  {
+    "name": "beduk",
+    "trans": [
+      "名. 清真寺的大鼓"
+    ]
+  },
+  {
+    "name": "pengeras suara",
+    "trans": [
+      "名. 扩音器，大喇叭"
+    ]
+  },
+  {
+    "name": "musala",
+    "trans": [
+      "名. 祈祷室，小礼拜堂（商场、公司、加油站都有）"
+    ]
+  },
+  {
+    "name": "masjid raya",
+    "trans": [
+      "名. 大清真寺（一个城市最主要的那座）"
+    ]
+  },
+  {
+    "name": "serambi",
+    "trans": [
+      "名. （清真寺、老房子的）前廊"
+    ]
+  },
+  {
+    "name": "batas suci",
+    "trans": [
+      "名. 脱鞋线（过了这条线不能穿鞋）"
+    ]
+  },
+  {
+    "name": "wudu",
+    "trans": [
+      "名. 小净（礼拜前洗手、脸、脚）"
+    ]
+  },
+  {
+    "name": "tempat wudu",
+    "trans": [
+      "名. 小净池，洗脚洗手的地方"
+    ]
+  },
+  {
+    "name": "berwudu",
+    "trans": [
+      "动. 做小净"
+    ]
+  },
+  {
+    "name": "mandi wajib",
+    "trans": [
+      "名. 大净（按教规必须洗的全身澡）"
+    ]
+  },
+  {
+    "name": "sajadah",
+    "trans": [
+      "名. 礼拜毯"
+    ]
+  },
+  {
+    "name": "mukena",
+    "trans": [
+      "名. 女式礼拜服（从头罩到脚，多为白色）"
+    ]
+  },
+  {
+    "name": "kiblat",
+    "trans": [
+      "名. 礼拜朝向（麦加的方向）"
+    ]
+  },
+  {
+    "name": "imam",
+    "trans": [
+      "名. 领拜人，伊玛目"
+    ]
+  },
+  {
+    "name": "makmum",
+    "trans": [
+      "名. 跟拜的人"
+    ]
+  },
+  {
+    "name": "saf",
+    "trans": [
+      "名. （礼拜时站的）一排，队列"
+    ]
+  },
+  {
+    "name": "rakaat",
+    "trans": [
+      "名. 拜（礼拜的一个完整单位，如“两拜”）"
+    ]
+  },
+  {
+    "name": "sujud",
+    "trans": [
+      "动. 叩头，伏地礼拜"
+    ]
+  },
+  {
+    "name": "khusyuk",
+    "trans": [
+      "形. 虔诚专注的"
+    ]
+  },
+  {
+    "name": "berjemaah",
+    "trans": [
+      "动. 集体礼拜，跟大家一起拜"
+    ]
+  },
+  {
+    "name": "jemaah",
+    "trans": [
+      "名. 参加礼拜的人，会众"
+    ]
+  },
+  {
+    "name": "salat Jumat",
+    "trans": [
+      "名. 主麻日礼拜（周五中午，男性去清真寺）"
+    ]
+  },
+  {
+    "name": "Jumatan",
+    "trans": [
+      "动. 周五中午去清真寺做礼拜（口语）"
+    ]
+  },
+  {
+    "name": "khotbah",
+    "trans": [
+      "名. （清真寺、教堂里的）讲道"
+    ]
+  },
+  {
+    "name": "khatib",
+    "trans": [
+      "名. （周五、节日礼拜的）讲道人"
+    ]
+  },
+  {
+    "name": "ceramah",
+    "trans": [
+      "名. （宗教）演讲，讲课"
+    ]
+  },
+  {
+    "name": "zikir",
+    "trans": [
+      "名. 念赞词，反复赞念真主"
+    ]
+  },
+  {
+    "name": "tasbih",
+    "trans": [
+      "名. 念珠；赞主词"
+    ]
+  },
+  {
+    "name": "kitab suci",
+    "trans": [
+      "名. 圣书，经典（各宗教的）"
+    ]
+  },
+  {
+    "name": "Al-Qur'an",
+    "trans": [
+      "名. 《古兰经》"
+    ]
+  },
+  {
+    "name": "ayat",
+    "trans": [
+      "名. （经书的）一节经文；（法律的）款"
+    ]
+  },
+  {
+    "name": "mengaji",
+    "trans": [
+      "动. 念经，学念经"
+    ]
+  },
+  {
+    "name": "pengajian",
+    "trans": [
+      "名. 讲经会，学经聚会"
+    ]
+  },
+  {
+    "name": "mualaf",
+    "trans": [
+      "名. 新入教的人（改信伊斯兰教的人）"
+    ]
+  },
+  {
+    "name": "syahadat",
+    "trans": [
+      "名. 清真言，作证词（入教时念的）"
+    ]
+  },
+  {
+    "name": "rukun Islam",
+    "trans": [
+      "名. 伊斯兰五功（念、礼、斋、课、朝）"
+    ]
+  },
+  {
+    "name": "umat",
+    "trans": [
+      "名. 信众，教徒（群体）"
+    ]
+  },
+  {
+    "name": "muslim",
+    "trans": [
+      "名. 穆斯林（男性或统称）"
+    ]
+  },
+  {
+    "name": "muslimah",
+    "trans": [
+      "名. 女穆斯林"
+    ]
+  },
+  {
+    "name": "nonmuslim",
+    "trans": [
+      "名. 非穆斯林"
+    ]
+  },
+  {
+    "name": "batal",
+    "trans": [
+      "形. （功课）坏了，作废的；取消的"
+    ]
+  },
+  {
+    "name": "gantian salat",
+    "trans": [
+      "短语. 轮流去做礼拜"
+    ]
+  },
+  {
+    "name": "izin salat",
+    "trans": [
+      "短语. 请个假去做礼拜"
+    ]
+  },
+  {
+    "name": "imsak",
+    "trans": [
+      "名. 停食时刻（晨礼前约十分钟，提醒别再吃）"
+    ]
+  },
+  {
+    "name": "Ramadan",
+    "trans": [
+      "名. 斋月（伊斯兰历九月；也有人把 d 写成 dh）"
+    ]
+  },
+  {
+    "name": "bulan puasa",
+    "trans": [
+      "名. 封斋的那个月（日常说法）"
+    ]
+  },
+  {
+    "name": "berpuasa",
+    "trans": [
+      "动. 封斋（天亮前到日落不吃不喝）"
+    ]
+  },
+  {
+    "name": "tidak puasa",
+    "trans": [
+      "短语. 没封斋（生病、来例假等都可以）"
+    ]
+  },
+  {
+    "name": "selamat berpuasa",
+    "trans": [
+      "短语. 祝你封斋顺利（非穆斯林也能说）"
+    ]
+  },
+  {
+    "name": "sahur",
+    "trans": [
+      "名. 封斋前的早饭（天亮前吃）"
+    ]
+  },
+  {
+    "name": "kesiangan sahur",
+    "trans": [
+      "短语. 睡过了头，没赶上封斋饭"
+    ]
+  },
+  {
+    "name": "buka puasa",
+    "trans": [
+      "动. 开斋（日落后吃第一口）"
+    ]
+  },
+  {
+    "name": "berbuka",
+    "trans": [
+      "动. 开斋（单说，书面和口语都用）"
+    ]
+  },
+  {
+    "name": "waktu berbuka",
+    "trans": [
+      "名. 开斋时间（日落）"
+    ]
+  },
+  {
+    "name": "kurma",
+    "trans": [
+      "名. 椰枣"
+    ]
+  },
+  {
+    "name": "takjil",
+    "trans": [
+      "名. 开斋小食（甜饮、糕点）"
+    ]
+  },
+  {
+    "name": "ngabuburit",
+    "trans": [
+      "动. 傍晚闲逛等开斋（巽他语来的）"
+    ]
+  },
+  {
+    "name": "bukber",
+    "trans": [
+      "名. 开斋聚餐（口语缩写）"
+    ]
+  },
+  {
+    "name": "buka bersama",
+    "trans": [
+      "名. 一起开斋的聚餐（请帖上的全称）"
+    ]
+  },
+  {
+    "name": "menahan lapar",
+    "trans": [
+      "短语. 忍着饿"
+    ]
+  },
+  {
+    "name": "menahan diri",
+    "trans": [
+      "动. 克制自己"
+    ]
+  },
+  {
+    "name": "jam kerja Ramadan",
+    "trans": [
+      "名. 斋月工时（一般会缩短或提前下班）"
+    ]
+  },
+  {
+    "name": "pulang lebih awal",
+    "trans": [
+      "短语. 提早下班"
+    ]
+  },
+  {
+    "name": "tarawih",
+    "trans": [
+      "名. 斋月夜间拜"
+    ]
+  },
+  {
+    "name": "witir",
+    "trans": [
+      "名. 单数拜（夜里最后做的，拜数是奇数）"
+    ]
+  },
+  {
+    "name": "tadarus",
+    "trans": [
+      "名. （斋月里）轮流诵经"
+    ]
+  },
+  {
+    "name": "iktikaf",
+    "trans": [
+      "动. 住寺静修（斋月最后十天常见）"
+    ]
+  },
+  {
+    "name": "Lailatulqadar",
+    "trans": [
+      "名. 盖德尔夜（斋月最尊贵的一夜）"
+    ]
+  },
+  {
+    "name": "sidang isbat",
+    "trans": [
+      "名. 定月会（宗教部开会宣布哪天开始封斋、过节）"
+    ]
+  },
+  {
+    "name": "hilal",
+    "trans": [
+      "名. 新月（看到它才定封斋和过节日期）"
+    ]
+  },
+  {
+    "name": "hari raya",
+    "trans": [
+      "名. （宗教上的）大节日"
+    ]
+  },
+  {
+    "name": "Idulfitri",
+    "trans": [
+      "名. 开斋节（正式名称；常分开写成两个词）"
+    ]
+  },
+  {
+    "name": "selamat Idulfitri",
+    "trans": [
+      "短语. 开斋节快乐（非穆斯林也能说）"
+    ]
+  },
+  {
+    "name": "mohon maaf lahir dan batin",
+    "trans": [
+      "短语. 请原谅我的一切过错（开斋节互相说）"
+    ]
+  },
+  {
+    "name": "minal aidin wal faizin",
+    "trans": [
+      "短语. 开斋节祝词（阿拉伯语，后面常接请求原谅的话）"
+    ]
+  },
+  {
+    "name": "maaf-maafan",
+    "trans": [
+      "动. 互相请求原谅（口语）"
+    ]
+  },
+  {
+    "name": "salat Id",
+    "trans": [
+      "名. 节日会礼（开斋节、宰牲节早上的）"
+    ]
+  },
+  {
+    "name": "takbiran",
+    "trans": [
+      "名. 节前夜的赞主游行、诵念"
+    ]
+  },
+  {
+    "name": "takbir",
+    "trans": [
+      "名. 赞主词（念“真主至大”）"
+    ]
+  },
+  {
+    "name": "halalbihalal",
+    "trans": [
+      "名. 节后团拜会（公司、亲友聚一起互相致歉；常分开写）"
+    ]
+  },
+  {
+    "name": "bersalaman",
+    "trans": [
+      "动. 互相握手"
+    ]
+  },
+  {
+    "name": "sungkem",
+    "trans": [
+      "动. 跪拜长辈求祝福、原谅（爪哇礼）"
+    ]
+  },
+  {
+    "name": "silaturahmi",
+    "trans": [
+      "名. 走亲访友，联络感情"
+    ]
+  },
+  {
+    "name": "bersilaturahmi",
+    "trans": [
+      "动. 走亲戚，串门"
+    ]
+  },
+  {
+    "name": "open house",
+    "trans": [
+      "名. 开放门户（节日在家招待来客）"
+    ]
+  },
+  {
+    "name": "THR",
+    "trans": [
+      "名. 节日津贴（最晚节前七天发）；给孩子的节日红包"
+    ]
+  },
+  {
+    "name": "salam tempel",
+    "trans": [
+      "名. （握手时塞给孩子的）节日红包"
+    ]
+  },
+  {
+    "name": "uang baru",
+    "trans": [
+      "名. 新钞（节前换来发红包）"
+    ]
+  },
+  {
+    "name": "baju Lebaran",
+    "trans": [
+      "名. 过节穿的新衣"
+    ]
+  },
+  {
+    "name": "kue kering",
+    "trans": [
+      "名. 饼干，干点心（过节待客）"
+    ]
+  },
+  {
+    "name": "nastar",
+    "trans": [
+      "名. 凤梨酱小酥饼"
+    ]
+  },
+  {
+    "name": "parsel",
+    "trans": [
+      "名. 礼品篮（过节送客户、亲友）"
+    ]
+  },
+  {
+    "name": "mudik",
+    "trans": [
+      "动. 回老家（特指过开斋节）"
+    ]
+  },
+  {
+    "name": "arus mudik",
+    "trans": [
+      "名. 返乡车流，返乡潮"
+    ]
+  },
+  {
+    "name": "arus balik",
+    "trans": [
+      "名. （节后）返城车流"
+    ]
+  },
+  {
+    "name": "pemudik",
+    "trans": [
+      "名. 返乡过节的人"
+    ]
+  },
+  {
+    "name": "zakat",
+    "trans": [
+      "名. 天课（有能力的穆斯林必须交的施舍）"
+    ]
+  },
+  {
+    "name": "zakat fitrah",
+    "trans": [
+      "名. 开斋捐（节前每人交约两公斤半米或等值的钱）"
+    ]
+  },
+  {
+    "name": "sedekah",
+    "trans": [
+      "名. 施舍，善款（自愿的）"
+    ]
+  },
+  {
+    "name": "infak",
+    "trans": [
+      "名. （捐给清真寺、公益的）捐款"
+    ]
+  },
+  {
+    "name": "wakaf",
+    "trans": [
+      "名. 宗教捐赠产业（捐出的地、房，不能再卖）"
+    ]
+  },
+  {
+    "name": "santunan anak yatim",
+    "trans": [
+      "名. 给孤儿的善款（斋月、公司活动常办）"
+    ]
+  },
+  {
+    "name": "Iduladha",
+    "trans": [
+      "名. 宰牲节（也常分开写成两个词）"
+    ]
+  },
+  {
+    "name": "kurban",
+    "trans": [
+      "名. 宰牲献祭（也有人用 q 开头）"
+    ]
+  },
+  {
+    "name": "berkurban",
+    "trans": [
+      "动. 出钱宰牲献祭"
+    ]
+  },
+  {
+    "name": "hewan kurban",
+    "trans": [
+      "名. 献祭用的牲口（牛、羊）"
+    ]
+  },
+  {
+    "name": "patungan sapi",
+    "trans": [
+      "短语. 合伙买牛献祭（最多七个人）"
+    ]
+  },
+  {
+    "name": "menyembelih",
+    "trans": [
+      "动. 宰杀（按教规）"
+    ]
+  },
+  {
+    "name": "kupon daging",
+    "trans": [
+      "名. 领肉券"
+    ]
+  },
+  {
+    "name": "haji",
+    "trans": [
+      "名. 朝觐；朝觐过的人（称呼）"
+    ]
+  },
+  {
+    "name": "naik haji",
+    "trans": [
+      "动. 去麦加朝觐"
+    ]
+  },
+  {
+    "name": "umrah",
+    "trans": [
+      "名. 副朝（平时去麦加的小朝觐）"
+    ]
+  },
+  {
+    "name": "daftar tunggu",
+    "trans": [
+      "名. 候补名单，排队名单"
+    ]
+  },
+  {
+    "name": "tanah suci",
+    "trans": [
+      "名. 圣地（穆斯林指麦加、麦地那）"
+    ]
+  },
+  {
+    "name": "ihram",
+    "trans": [
+      "名. 受戒（朝觐的状态）；戒衣"
+    ]
+  },
+  {
+    "name": "air zamzam",
+    "trans": [
+      "名. 渗渗泉水（从麦加带回来的）"
+    ]
+  },
+  {
+    "name": "assalamualaikum",
+    "trans": [
+      "感. 愿主赐你平安（穆斯林见面、进门、开会前说；非穆斯林不说也不失礼；词典写法少一个 s）"
+    ]
+  },
+  {
+    "name": "waalaikumsalam",
+    "trans": [
+      "感. 也愿你平安（回应穆斯林问候的话）"
+    ]
+  },
+  {
+    "name": "mengucapkan salam",
+    "trans": [
+      "动. （按穆斯林习惯）问好"
+    ]
+  },
+  {
+    "name": "salam sejahtera",
+    "trans": [
+      "短语. 祝大家平安（基督徒常用，发言开场也用）"
+    ]
+  },
+  {
+    "name": "insyaallah",
+    "trans": [
+      "感. 如果真主愿意（答应事情时说；非穆斯林也有人用；常分开写）"
+    ]
+  },
+  {
+    "name": "alhamdulillah",
+    "trans": [
+      "感. 感谢真主（事情顺利、身体好、吃饱时说）"
+    ]
+  },
+  {
+    "name": "puji Tuhan",
+    "trans": [
+      "感. 感谢主（基督徒常说）"
+    ]
+  },
+  {
+    "name": "bismillah",
+    "trans": [
+      "感. 奉真主之名（开始吃饭、干活、出发前说）"
+    ]
+  },
+  {
+    "name": "masyaallah",
+    "trans": [
+      "感. 真主所愿，真美啊（赞叹时说，也常分开写）"
+    ]
+  },
+  {
+    "name": "subhanallah",
+    "trans": [
+      "感. 赞美真主（看到壮观、神奇的东西时说）"
+    ]
+  },
+  {
+    "name": "astagfirullah",
+    "trans": [
+      "感. 求真主饶恕（受惊、做错事、看到坏事时说）"
+    ]
+  },
+  {
+    "name": "innalillahi",
+    "trans": [
+      "感. 我们都归于真主（穆斯林听到有人去世时说，后面还有半句）"
+    ]
+  },
+  {
+    "name": "Allahuakbar",
+    "trans": [
+      "感. 真主至大（礼拜、唤礼时念，激动时也喊）"
+    ]
+  },
+  {
+    "name": "amin",
+    "trans": [
+      "感. 但愿如此（听完祝福、祷告后说，各宗教都用）"
+    ]
+  },
+  {
+    "name": "demi Allah",
+    "trans": [
+      "感. 我向真主发誓（语气很重，别随便说）"
+    ]
+  },
+  {
+    "name": "kalau Tuhan mengizinkan",
+    "trans": [
+      "短语. 如果老天允许（哪个宗教的人都能说）"
+    ]
+  },
+  {
+    "name": "barakallah",
+    "trans": [
+      "感. 愿真主赐福你（祝贺生日、结婚、升职时说）"
+    ]
+  },
+  {
+    "name": "jazakallah",
+    "trans": [
+      "感. 愿真主回报你（穆斯林之间道谢）"
+    ]
+  },
+  {
+    "name": "memimpin doa",
+    "trans": [
+      "动. 带领大家祈祷（开会、吃饭、开工前）"
+    ]
+  },
+  {
+    "name": "menurut keyakinan masing-masing",
+    "trans": [
+      "短语. 按各自的信仰（请大家一起祈祷时说）"
+    ]
+  },
+  {
+    "name": "halal",
+    "trans": [
+      "形. 教规允许的，清真的"
+    ]
+  },
+  {
+    "name": "haram",
+    "trans": [
+      "形. 教规不允许的"
+    ]
+  },
+  {
+    "name": "sertifikat halal",
+    "trans": [
+      "名. 清真认证证书"
+    ]
+  },
+  {
+    "name": "BPJPH",
+    "trans": [
+      "名. 印尼清真产品保障局（管清真认证的国家机构，缩写）"
+    ]
+  },
+  {
+    "name": "bersertifikat halal",
+    "trans": [
+      "形. 通过清真认证的"
+    ]
+  },
+  {
+    "name": "najis",
+    "trans": [
+      "形. （教规上）不洁的，沾到必须洗净的"
+    ]
+  },
+  {
+    "name": "makruh",
+    "trans": [
+      "形. 不提倡的（没禁止，但最好别做）"
+    ]
+  },
+  {
+    "name": "dosa",
+    "trans": [
+      "名. 罪，罪过"
+    ]
+  },
+  {
+    "name": "pahala",
+    "trans": [
+      "名. 善报，功德"
+    ]
+  },
+  {
+    "name": "minuman keras",
+    "trans": [
+      "名. 烈酒，酒类（正式；口语常说缩写）"
+    ]
+  },
+  {
+    "name": "alat makan terpisah",
+    "trans": [
+      "名. 分开用的餐具（碰过猪肉的不混用）"
+    ]
+  },
+  {
+    "name": "daging babi",
+    "trans": [
+      "名. 猪肉"
+    ]
+  },
+  {
+    "name": "air liur",
+    "trans": [
+      "名. 口水"
+    ]
+  },
+  {
+    "name": "memegang kepala",
+    "trans": [
+      "动. 摸头（对大人很失礼）"
+    ]
+  },
+  {
+    "name": "pakai tangan kanan",
+    "trans": [
+      "短语. 用右手（递东西、吃饭、握手）"
+    ]
+  },
+  {
+    "name": "maaf tangan kiri",
+    "trans": [
+      "短语. 不好意思，用了左手（腾不出右手时说）"
+    ]
+  },
+  {
+    "name": "menunjuk dengan jempol",
+    "trans": [
+      "短语. 用拇指指路（比食指有礼貌，爪哇习惯）"
+    ]
+  },
+  {
+    "name": "bertolak pinggang",
+    "trans": [
+      "动. 双手叉腰（看起来像在发火、摆架子）"
+    ]
+  },
+  {
+    "name": "membungkukkan badan",
+    "trans": [
+      "动. 弯下身子（从坐着的人面前经过时）"
+    ]
+  },
+  {
+    "name": "mengatupkan tangan",
+    "trans": [
+      "动. 双手合十放胸前（代替握手）"
+    ]
+  },
+  {
+    "name": "bukan mahram",
+    "trans": [
+      "短语. 不是（不能结婚的）近亲，所以不握手、不独处"
+    ]
+  },
+  {
+    "name": "berduaan",
+    "trans": [
+      "动. （男女）两人单独待在一起"
+    ]
+  },
+  {
+    "name": "cium tangan",
+    "trans": [
+      "动. 亲吻长辈的手背（问候礼）"
+    ]
+  },
+  {
+    "name": "aurat",
+    "trans": [
+      "名. 羞体（教规要求遮住的部位）"
+    ]
+  },
+  {
+    "name": "berhijab",
+    "trans": [
+      "动. 戴头巾（女穆斯林的装束）"
+    ]
+  },
+  {
+    "name": "kerudung",
+    "trans": [
+      "名. 女用头巾，盖头"
+    ]
+  },
+  {
+    "name": "cadar",
+    "trans": [
+      "名. 面纱（只露眼睛）"
+    ]
+  },
+  {
+    "name": "peci",
+    "trans": [
+      "名. 黑色无边帽（男性礼拜、正式场合戴）"
+    ]
+  },
+  {
+    "name": "sarung",
+    "trans": [
+      "名. 筒裙，纱笼（男人礼拜、在家穿）"
+    ]
+  },
+  {
+    "name": "baju koko",
+    "trans": [
+      "名. 立领长衬衫（男穆斯林礼拜、过节穿）"
+    ]
+  },
+  {
+    "name": "gamis",
+    "trans": [
+      "名. 女式长袍；阿拉伯式长衫"
+    ]
+  },
+  {
+    "name": "ustaz",
+    "trans": [
+      "名. （男）宗教老师（也有人把 z 写成 dz）"
+    ]
+  },
+  {
+    "name": "ustazah",
+    "trans": [
+      "名. 女宗教老师"
+    ]
+  },
+  {
+    "name": "kiai",
+    "trans": [
+      "名. 德高望重的伊斯兰学者（爪哇，多为经学院院长）"
+    ]
+  },
+  {
+    "name": "habib",
+    "trans": [
+      "名. 圣裔（先知后代的尊称）"
+    ]
+  },
+  {
+    "name": "ulama",
+    "trans": [
+      "名. 伊斯兰教学者（统称）"
+    ]
+  },
+  {
+    "name": "MUI",
+    "trans": [
+      "名. 印尼伊斯兰学者理事会（缩写）"
+    ]
+  },
+  {
+    "name": "fatwa",
+    "trans": [
+      "名. 宗教裁定（学者对教规问题的正式意见）"
+    ]
+  },
+  {
+    "name": "pesantren",
+    "trans": [
+      "名. 伊斯兰寄宿学校，经学院"
+    ]
+  },
+  {
+    "name": "santri",
+    "trans": [
+      "名. 经学院学生"
+    ]
+  },
+  {
+    "name": "madrasah",
+    "trans": [
+      "名. 伊斯兰学校（也教普通课程）"
+    ]
+  },
+  {
+    "name": "Pak Haji",
+    "trans": [
+      "名. 对朝觐过的男性的尊称"
+    ]
+  },
+  {
+    "name": "Bu Haji",
+    "trans": [
+      "名. 对朝觐过的女性的尊称"
+    ]
+  },
+  {
+    "name": "sesepuh",
+    "trans": [
+      "名. 村里、族里的老前辈"
+    ]
+  },
+  {
+    "name": "tokoh masyarakat",
+    "trans": [
+      "名. 地方上有威望的人"
+    ]
+  },
+  {
+    "name": "tokoh agama",
+    "trans": [
+      "名. 宗教界有威望的人"
+    ]
+  },
+  {
+    "name": "umat beragama",
+    "trans": [
+      "名. 有宗教信仰的人（统称）"
+    ]
+  },
+  {
+    "name": "toleransi",
+    "trans": [
+      "名. 宽容，互相包容"
+    ]
+  },
+  {
+    "name": "rukun",
+    "trans": [
+      "形. 和睦的"
+    ]
+  },
+  {
+    "name": "menyinggung",
+    "trans": [
+      "动. 冒犯，得罪"
+    ]
+  },
+  {
+    "name": "SARA",
+    "trans": [
+      "名. 族群、宗教、种族、群体（敏感话题的缩写）"
+    ]
+  },
+  {
+    "name": "tabu",
+    "trans": [
+      "形. 忌讳的，不好公开谈的"
+    ]
+  },
+  {
+    "name": "lamaran",
+    "trans": [
+      "名. 提亲，订婚仪式"
+    ]
+  },
+  {
+    "name": "seserahan",
+    "trans": [
+      "名. 男方送给女方的彩礼（装在一个个盒子里）"
+    ]
+  },
+  {
+    "name": "mahar",
+    "trans": [
+      "名. 聘礼（新郎给新娘的，钱、金子或礼拜用品）"
+    ]
+  },
+  {
+    "name": "uang panai",
+    "trans": [
+      "名. 彩礼钱（布吉斯、望加锡人给女方家办婚礼用）"
+    ]
+  },
+  {
+    "name": "tanggal baik",
+    "trans": [
+      "名. 吉日"
+    ]
+  },
+  {
+    "name": "akad nikah",
+    "trans": [
+      "名. 证婚仪式（穆斯林，念完就算正式夫妻）"
+    ]
+  },
+  {
+    "name": "ijab kabul",
+    "trans": [
+      "名. 缔婚誓词（女方家长许嫁、新郎应允）"
+    ]
+  },
+  {
+    "name": "wali nikah",
+    "trans": [
+      "名. 主婚人（新娘的父亲或男性近亲）"
+    ]
+  },
+  {
+    "name": "penghulu",
+    "trans": [
+      "名. 证婚官（宗教事务所派来的）"
+    ]
+  },
+  {
+    "name": "KUA",
+    "trans": [
+      "名. 宗教事务所（穆斯林登记结婚的地方，缩写）"
+    ]
+  },
+  {
+    "name": "nikah siri",
+    "trans": [
+      "名. 未登记的宗教婚姻（没有法律证明）"
+    ]
+  },
+  {
+    "name": "beda agama",
+    "trans": [
+      "形. 信仰不同的"
+    ]
+  },
+  {
+    "name": "pemberkatan",
+    "trans": [
+      "名. （教堂里的）祝福礼，证婚礼"
+    ]
+  },
+  {
+    "name": "mempelai",
+    "trans": [
+      "名. 新人（正式说法）"
+    ]
+  },
+  {
+    "name": "siraman",
+    "trans": [
+      "名. 浴礼（婚前长辈给新人浇水祝福）"
+    ]
+  },
+  {
+    "name": "resepsi",
+    "trans": [
+      "名. 婚宴，喜酒；招待会"
+    ]
+  },
+  {
+    "name": "kondangan",
+    "trans": [
+      "动. 去吃喜酒（口语）"
+    ]
+  },
+  {
+    "name": "hajat",
+    "trans": [
+      "名. 办喜事，家里的大事；心愿"
+    ]
+  },
+  {
+    "name": "walimah",
+    "trans": [
+      "名. （穆斯林的）婚宴"
+    ]
+  },
+  {
+    "name": "pelaminan",
+    "trans": [
+      "名. 新人坐的礼台"
+    ]
+  },
+  {
+    "name": "mengisi buku tamu",
+    "trans": [
+      "动. 在来宾簿上签名"
+    ]
+  },
+  {
+    "name": "amplop",
+    "trans": [
+      "名. （装礼金的）信封；礼金"
+    ]
+  },
+  {
+    "name": "kado",
+    "trans": [
+      "名. 礼物（包装好的）"
+    ]
+  },
+  {
+    "name": "suvenir pernikahan",
+    "trans": [
+      "名. 喜宴回礼（送客人的小礼物）"
+    ]
+  },
+  {
+    "name": "karangan bunga",
+    "trans": [
+      "名. 花牌，花篮（婚礼、丧事、开业都送）"
+    ]
+  },
+  {
+    "name": "turut mengundang",
+    "trans": [
+      "短语. 联名邀请（请帖上列亲戚名字的地方）"
+    ]
+  },
+  {
+    "name": "selamat menempuh hidup baru",
+    "trans": [
+      "短语. 祝新婚快乐（祝你们开始新生活）"
+    ]
+  },
+  {
+    "name": "semoga samawa",
+    "trans": [
+      "短语. 祝你们家庭和美（祝穆斯林新人，缩写）"
+    ]
+  },
+  {
+    "name": "semoga langgeng",
+    "trans": [
+      "短语. 祝你们长长久久"
+    ]
+  },
+  {
+    "name": "kapan nyusul",
+    "trans": [
+      "短语. 你什么时候也结婚（喜酒上常被问的话，口语）"
+    ]
+  },
+  {
+    "name": "dangdut",
+    "trans": [
+      "名. 印尼民间流行音乐（喜事上常唱）"
+    ]
+  },
+  {
+    "name": "tujuh bulanan",
+    "trans": [
+      "名. 怀孕七个月的祈福礼"
+    ]
+  },
+  {
+    "name": "akikah",
+    "trans": [
+      "名. 新生儿宰羊礼（一般第七天，同时取名、剃发）"
+    ]
+  },
+  {
+    "name": "menengok bayi",
+    "trans": [
+      "动. 去看望新生儿"
+    ]
+  },
+  {
+    "name": "nama panggilan",
+    "trans": [
+      "名. 小名，平时叫的名字"
+    ]
+  },
+  {
+    "name": "khitan",
+    "trans": [
+      "名. 割礼（正式说法）"
+    ]
+  },
+  {
+    "name": "khitanan",
+    "trans": [
+      "名. 割礼喜宴"
+    ]
+  },
+  {
+    "name": "baptis",
+    "trans": [
+      "名. 洗礼"
+    ]
+  },
+  {
+    "name": "dibaptis",
+    "trans": [
+      "动. 受洗"
+    ]
+  },
+  {
+    "name": "nama baptis",
+    "trans": [
+      "名. 教名，洗礼名"
+    ]
+  },
+  {
+    "name": "melayat",
+    "trans": [
+      "动. 去吊唁，奔丧"
+    ]
+  },
+  {
+    "name": "takziah",
+    "trans": [
+      "动. 登门慰问丧家"
+    ]
+  },
+  {
+    "name": "belasungkawa",
+    "trans": [
+      "名. 哀悼，慰问（正式）"
+    ]
+  },
+  {
+    "name": "turut berduka",
+    "trans": [
+      "短语. 请节哀（见到丧家时说，各宗教通用）"
+    ]
+  },
+  {
+    "name": "yang sabar ya",
+    "trans": [
+      "短语. 你要想开些（安慰遇到不幸的人）"
+    ]
+  },
+  {
+    "name": "keluarga yang ditinggalkan",
+    "trans": [
+      "名. 逝者的家属"
+    ]
+  },
+  {
+    "name": "semoga husnulkhatimah",
+    "trans": [
+      "短语. 愿他善终，得好归宿（对穆斯林逝者说）"
+    ]
+  },
+  {
+    "name": "beristirahat dalam damai",
+    "trans": [
+      "短语. 安息（多用于基督徒逝者）"
+    ]
+  },
+  {
+    "name": "kabar duka",
+    "trans": [
+      "名. 噩耗，去世的消息"
+    ]
+  },
+  {
+    "name": "tutup usia",
+    "trans": [
+      "动. 去世（婉转、正式）"
+    ]
+  },
+  {
+    "name": "wafat",
+    "trans": [
+      "动. 逝世，归真（用于受尊敬的人）"
+    ]
+  },
+  {
+    "name": "berpulang",
+    "trans": [
+      "动. 走了，辞世（婉转）"
+    ]
+  },
+  {
+    "name": "almarhum",
+    "trans": [
+      "形. 已故的（用于男性）"
+    ]
+  },
+  {
+    "name": "almarhumah",
+    "trans": [
+      "形. 已故的（用于女性）"
+    ]
+  },
+  {
+    "name": "mendiang",
+    "trans": [
+      "形. 已故的（多用于非穆斯林）"
+    ]
+  },
+  {
+    "name": "jenazah",
+    "trans": [
+      "名. 遗体（尊重的说法）"
+    ]
+  },
+  {
+    "name": "memandikan jenazah",
+    "trans": [
+      "动. 给遗体净身"
+    ]
+  },
+  {
+    "name": "kain kafan",
+    "trans": [
+      "名. 裹尸的白布"
+    ]
+  },
+  {
+    "name": "salat jenazah",
+    "trans": [
+      "名. 殡礼（埋葬前集体为逝者礼拜）"
+    ]
+  },
+  {
+    "name": "keranda",
+    "trans": [
+      "名. 抬遗体的架子，灵柩架"
+    ]
+  },
+  {
+    "name": "peti mati",
+    "trans": [
+      "名. 棺材"
+    ]
+  },
+  {
+    "name": "dimakamkan",
+    "trans": [
+      "动. 被安葬"
+    ]
+  },
+  {
+    "name": "pemakaman",
+    "trans": [
+      "名. 葬礼；墓地"
+    ]
+  },
+  {
+    "name": "rumah duka",
+    "trans": [
+      "名. 丧家；殡仪馆"
+    ]
+  },
+  {
+    "name": "bendera kuning",
+    "trans": [
+      "名. 丧事小黄旗（雅加达一带插在路口）"
+    ]
+  },
+  {
+    "name": "uang duka",
+    "trans": [
+      "名. 慰问金，帛金"
+    ]
+  },
+  {
+    "name": "tahlilan",
+    "trans": [
+      "名. 诵经追思会（去世后头七天、第四十天等晚上）"
+    ]
+  },
+  {
+    "name": "hari ketujuh",
+    "trans": [
+      "名. （去世后的）头七"
+    ]
+  },
+  {
+    "name": "ziarah",
+    "trans": [
+      "动. 上坟；拜谒圣墓"
+    ]
+  },
+  {
+    "name": "tabur bunga",
+    "trans": [
+      "动. （在坟上）撒花"
+    ]
+  },
+  {
+    "name": "dikremasi",
+    "trans": [
+      "动. 火化"
+    ]
+  },
+  {
+    "name": "penganut",
+    "trans": [
+      "名. 信徒，信奉者"
+    ]
+  },
+  {
+    "name": "menganut",
+    "trans": [
+      "动. 信奉（某种宗教）"
+    ]
+  },
+  {
+    "name": "rumah ibadah",
+    "trans": [
+      "名. 宗教场所（各宗教统称）"
+    ]
+  },
+  {
+    "name": "Kristen",
+    "trans": [
+      "名. 基督教（多指新教）"
+    ]
+  },
+  {
+    "name": "Protestan",
+    "trans": [
+      "名. 新教"
+    ]
+  },
+  {
+    "name": "Katolik",
+    "trans": [
+      "名. 天主教"
+    ]
+  },
+  {
+    "name": "Hindu",
+    "trans": [
+      "名. 印度教"
+    ]
+  },
+  {
+    "name": "Buddha",
+    "trans": [
+      "名. 佛教；佛陀"
+    ]
+  },
+  {
+    "name": "Khonghucu",
+    "trans": [
+      "名. 孔教（印尼官方承认的宗教之一）"
+    ]
+  },
+  {
+    "name": "penghayat kepercayaan",
+    "trans": [
+      "名. 本土信仰者（不属于六大宗教，身份证上可注明）"
+    ]
+  },
+  {
+    "name": "pindah agama",
+    "trans": [
+      "动. 改信别的宗教"
+    ]
+  },
+  {
+    "name": "agama apa",
+    "trans": [
+      "短语. 信什么教（填表、聊天会问，陌生人别随便问）"
+    ]
+  },
+  {
+    "name": "gereja katedral",
+    "trans": [
+      "名. 主教座堂，大教堂"
+    ]
+  },
+  {
+    "name": "kapel",
+    "trans": [
+      "名. 小教堂（学校、医院里的）"
+    ]
+  },
+  {
+    "name": "pendeta",
+    "trans": [
+      "名. 牧师（新教）"
+    ]
+  },
+  {
+    "name": "pastor",
+    "trans": [
+      "名. 神父（天主教）"
+    ]
+  },
+  {
+    "name": "Romo",
+    "trans": [
+      "名. 神父（称呼，爪哇一带常用）"
+    ]
+  },
+  {
+    "name": "uskup",
+    "trans": [
+      "名. 主教"
+    ]
+  },
+  {
+    "name": "Paus",
+    "trans": [
+      "名. 教宗；（小写）鲸"
+    ]
+  },
+  {
+    "name": "biarawati",
+    "trans": [
+      "名. 修女（正式）"
+    ]
+  },
+  {
+    "name": "Suster",
+    "trans": [
+      "名. 修女（称呼）；护士"
+    ]
+  },
+  {
+    "name": "kebaktian",
+    "trans": [
+      "名. （新教）礼拜，敬拜聚会"
+    ]
+  },
+  {
+    "name": "misa",
+    "trans": [
+      "名. 弥撒（天主教）"
+    ]
+  },
+  {
+    "name": "ke gereja",
+    "trans": [
+      "短语. 去教堂做礼拜"
+    ]
+  },
+  {
+    "name": "persekutuan doa",
+    "trans": [
+      "名. （基督徒的）祷告会"
+    ]
+  },
+  {
+    "name": "Alkitab",
+    "trans": [
+      "名. 《圣经》"
+    ]
+  },
+  {
+    "name": "salib",
+    "trans": [
+      "名. 十字架"
+    ]
+  },
+  {
+    "name": "paduan suara",
+    "trans": [
+      "名. 合唱团，唱诗班"
+    ]
+  },
+  {
+    "name": "Yesus",
+    "trans": [
+      "名. 耶稣"
+    ]
+  },
+  {
+    "name": "malam Natal",
+    "trans": [
+      "名. 平安夜"
+    ]
+  },
+  {
+    "name": "selamat Natal",
+    "trans": [
+      "短语. 圣诞快乐"
+    ]
+  },
+  {
+    "name": "pohon Natal",
+    "trans": [
+      "名. 圣诞树"
+    ]
+  },
+  {
+    "name": "Sinterklas",
+    "trans": [
+      "名. 圣诞老人"
+    ]
+  },
+  {
+    "name": "Nataru",
+    "trans": [
+      "名. 圣诞和新年期间（新闻、交通通知用的缩写）"
+    ]
+  },
+  {
+    "name": "Paskah",
+    "trans": [
+      "名. 复活节"
+    ]
+  },
+  {
+    "name": "Jumat Agung",
+    "trans": [
+      "名. 耶稣受难日（复活节前的星期五）"
+    ]
+  },
+  {
+    "name": "Kenaikan Yesus Kristus",
+    "trans": [
+      "名. 耶稣升天日（公休）"
+    ]
+  },
+  {
+    "name": "bakar batu",
+    "trans": [
+      "名. 石头焖烤宴（巴布亚山区的集体宴）"
+    ]
+  },
+  {
+    "name": "pura",
+    "trans": [
+      "名. 印度教寺庙（巴厘岛）"
+    ]
+  },
+  {
+    "name": "pedanda",
+    "trans": [
+      "名. 印度教高级祭司（巴厘岛）"
+    ]
+  },
+  {
+    "name": "pemangku",
+    "trans": [
+      "名. 庙祝，寺庙祭司（巴厘岛）"
+    ]
+  },
+  {
+    "name": "Nyepi",
+    "trans": [
+      "名. 静居日（巴厘新年，不出门、不点灯）"
+    ]
+  },
+  {
+    "name": "tahun baru Saka",
+    "trans": [
+      "名. 沙卡历新年（印度教历法）"
+    ]
+  },
+  {
+    "name": "Galungan",
+    "trans": [
+      "名. 加隆安节（巴厘岛，庆祝善胜恶，210天一次）"
+    ]
+  },
+  {
+    "name": "Kuningan",
+    "trans": [
+      "名. 古宁安节（加隆安节之后第十天）"
+    ]
+  },
+  {
+    "name": "wihara",
+    "trans": [
+      "名. 佛寺（也有人用 v 开头）"
+    ]
+  },
+  {
+    "name": "biksu",
+    "trans": [
+      "名. 和尚，比丘"
+    ]
+  },
+  {
+    "name": "Waisak",
+    "trans": [
+      "名. 卫塞节，佛诞节"
+    ]
+  },
+  {
+    "name": "melepas lampion",
+    "trans": [
+      "动. 放天灯"
+    ]
+  },
+  {
+    "name": "litang",
+    "trans": [
+      "名. 孔教礼堂（孔教徒集体敬拜的地方）"
+    ]
+  },
+  {
+    "name": "hio",
+    "trans": [
+      "名. （华人庙里点的）香"
+    ]
+  },
+  {
+    "name": "Imlek",
+    "trans": [
+      "名. 春节，农历新年"
+    ]
+  },
+  {
+    "name": "angpau",
+    "trans": [
+      "名. 红包（春节、喜事给的）"
+    ]
+  },
+  {
+    "name": "barongsai",
+    "trans": [
+      "名. 舞狮"
+    ]
+  },
+  {
+    "name": "lampion",
+    "trans": [
+      "名. 灯笼"
+    ]
+  },
+  {
+    "name": "kue keranjang",
+    "trans": [
+      "名. 年糕（华人过年的）"
+    ]
+  },
+  {
+    "name": "Cap Go Meh",
+    "trans": [
+      "名. 元宵节"
+    ]
+  },
+  {
+    "name": "Ceng Beng",
+    "trans": [
+      "名. 清明节（印尼华人的说法）"
+    ]
+  },
+  {
+    "name": "keturunan Tionghoa",
+    "trans": [
+      "名. 华裔"
+    ]
+  },
+  {
+    "name": "tanggal merah",
+    "trans": [
+      "名. 公休日（日历上印红字的日子）"
+    ]
+  },
+  {
+    "name": "hari kejepit",
+    "trans": [
+      "名. 夹在两个假日中间的上班日（口语）"
+    ]
+  },
+  {
+    "name": "Isra Mikraj",
+    "trans": [
+      "名. 先知夜行登霄纪念日"
+    ]
+  },
+  {
+    "name": "Maulid Nabi",
+    "trans": [
+      "名. 先知诞辰，圣纪"
+    ]
+  },
+  {
+    "name": "tahun baru Islam",
+    "trans": [
+      "名. 伊斯兰历新年（一月初一）"
+    ]
+  },
+  {
+    "name": "malam satu Suro",
+    "trans": [
+      "名. 爪哇历新年前夜（爪哇人觉得神秘，忌办喜事）"
+    ]
+  },
+  {
+    "name": "kalender Hijriah",
+    "trans": [
+      "名. 伊斯兰历"
+    ]
+  },
+  {
+    "name": "Nabi Muhammad",
+    "trans": [
+      "名. 先知穆罕默德"
+    ]
+  },
+  {
+    "name": "HUT RI",
+    "trans": [
+      "名. 印尼国庆，独立日（横幅上的缩写）"
+    ]
+  },
+  {
+    "name": "tujuh belasan",
+    "trans": [
+      "名. 八月十七日独立日的庆祝活动（口语）"
+    ]
+  },
+  {
+    "name": "lomba makan kerupuk",
+    "trans": [
+      "名. 吃虾片比赛（虾片吊着，手背在后面）"
+    ]
+  },
+  {
+    "name": "balap karung",
+    "trans": [
+      "名. 套麻袋赛跑"
+    ]
+  },
+  {
+    "name": "panjat pinang",
+    "trans": [
+      "名. 爬油杆（叠人梯抢杆顶奖品）"
+    ]
+  },
+  {
+    "name": "tarik tambang",
+    "trans": [
+      "名. 拔河"
+    ]
+  },
+  {
+    "name": "umbul-umbul",
+    "trans": [
+      "名. 彩色竖旗（节庆插在路边）"
+    ]
+  },
+  {
+    "name": "memasang bendera",
+    "trans": [
+      "动. 挂国旗"
+    ]
+  },
+  {
+    "name": "malam tirakatan",
+    "trans": [
+      "名. 独立日前夜的聚会（祈祷、吃饭、听讲话）"
+    ]
+  },
+  {
+    "name": "Hari Kartini",
+    "trans": [
+      "名. 卡蒂妮日（四月二十一日，纪念女性先驱，穿传统服装）"
+    ]
+  },
+  {
+    "name": "kembang api",
+    "trans": [
+      "名. 烟花"
+    ]
+  },
+  {
+    "name": "petasan",
+    "trans": [
+      "名. 鞭炮"
+    ]
+  },
+  {
+    "name": "syukuran",
+    "trans": [
+      "名. 谢恩宴（搬家、开工、升职时请大家吃饭祈祷）"
+    ]
+  },
+  {
+    "name": "selamatan",
+    "trans": [
+      "名. 祈福宴（爪哇，请邻居念经后分饭；口语里常少读一个音）"
+    ]
+  },
+  {
+    "name": "kenduri",
+    "trans": [
+      "名. （全村人一起的）祭宴，宴席"
+    ]
+  },
+  {
+    "name": "tumpeng",
+    "trans": [
+      "名. 锥形姜黄饭（庆典上由最尊贵的人切顶）"
+    ]
+  },
+  {
+    "name": "potong pita",
+    "trans": [
+      "动. 剪彩"
+    ]
+  },
+  {
+    "name": "peletakan batu pertama",
+    "trans": [
+      "名. 奠基仪式"
+    ]
+  },
+  {
+    "name": "nasi berkat",
+    "trans": [
+      "名. （祈福宴后让客人带回家的）饭盒"
+    ]
+  },
+  {
+    "name": "gotong royong",
+    "trans": [
+      "名. 邻里互助，大家一起出力"
+    ]
+  },
+  {
+    "name": "bergotong royong",
+    "trans": [
+      "动. 一起出力干活"
+    ]
+  },
+  {
+    "name": "musyawarah",
+    "trans": [
+      "名. 协商，商议（大家谈到都同意为止）"
+    ]
+  },
+  {
+    "name": "mufakat",
+    "trans": [
+      "名. 一致同意"
+    ]
+  },
+  {
+    "name": "arisan",
+    "trans": [
+      "名. 轮流得钱的聚会，标会（每人交钱，抽签领走）"
+    ]
+  },
+  {
+    "name": "kocokan",
+    "trans": [
+      "名. （标会的）抽签"
+    ]
+  },
+  {
+    "name": "balai desa",
+    "trans": [
+      "名. 村公所，村民活动中心"
+    ]
+  },
+  {
+    "name": "bersih desa",
+    "trans": [
+      "名. 净村节（爪哇，收成后全村祈福）"
+    ]
+  },
+  {
+    "name": "sedekah bumi",
+    "trans": [
+      "名. 谢地祭（感谢丰收的仪式）"
+    ]
+  },
+  {
+    "name": "sedekah laut",
+    "trans": [
+      "名. 海祭（渔民祈求平安、鱼多）"
+    ]
+  },
+  {
+    "name": "Sekaten",
+    "trans": [
+      "名. 先知诞辰庙会（日惹、梭罗王宫前）"
+    ]
+  },
+  {
+    "name": "pasar malam",
+    "trans": [
+      "名. 夜市，流动游乐场"
+    ]
+  },
+  {
+    "name": "rambu solo",
+    "trans": [
+      "名. 托拉查葬礼（南苏拉威西，杀水牛，办好几天）"
+    ]
+  },
+  {
+    "name": "rumah adat",
+    "trans": [
+      "名. 传统民居（各民族的样式）"
+    ]
+  },
+  {
+    "name": "pakaian adat",
+    "trans": [
+      "名. 民族传统服装"
+    ]
+  },
+  {
+    "name": "ketua adat",
+    "trans": [
+      "名. 习俗长老，部落首领"
+    ]
+  },
+  {
+    "name": "hukum adat",
+    "trans": [
+      "名. 习惯法（当地族群自己的规矩）"
+    ]
+  },
+  {
+    "name": "denda adat",
+    "trans": [
+      "名. 按习俗罚的钱、牲口"
+    ]
+  },
+  {
+    "name": "marga",
+    "trans": [
+      "名. 族姓（巴塔克等族名字后面的姓）"
+    ]
+  },
+  {
+    "name": "ulos",
+    "trans": [
+      "名. 巴塔克披肩布（婚丧时送人、披上）"
+    ]
+  },
+  {
+    "name": "karapan sapi",
+    "trans": [
+      "名. 赛牛（马都拉岛）"
+    ]
+  },
+  {
+    "name": "kuda lumping",
+    "trans": [
+      "名. 编马舞（骑竹编马，舞者会进入恍惚状态）"
+    ]
+  },
+  {
+    "name": "wayang orang",
+    "trans": [
+      "名. 真人戏（演员演皮影戏的故事）"
+    ]
+  },
+  {
+    "name": "semalam suntuk",
+    "trans": [
+      "副. 通宵"
+    ]
+  },
+  {
+    "name": "sinden",
+    "trans": [
+      "名. （爪哇乐队里的）女歌手"
+    ]
+  },
+  {
+    "name": "sambutan",
+    "trans": [
+      "名. （仪式上的）致辞"
+    ]
+  },
+  {
+    "name": "pembawa acara",
+    "trans": [
+      "名. 主持人，司仪"
+    ]
+  },
+  {
+    "name": "bertamu",
+    "trans": [
+      "动. 去别人家做客"
+    ]
+  },
+  {
+    "name": "tuan rumah",
+    "trans": [
+      "名. 主人，东道主"
+    ]
+  },
+  {
+    "name": "menyuguhkan",
+    "trans": [
+      "动. 端出（茶点待客）"
+    ]
+  },
+  {
+    "name": "jangan repot-repot",
+    "trans": [
+      "短语. 别忙活了（对主人客气地说）"
+    ]
+  },
+  {
+    "name": "silakan dicicipi",
+    "trans": [
+      "短语. 请尝尝（主人让客人吃点心）"
+    ]
+  },
+  {
+    "name": "buah tangan",
+    "trans": [
+      "名. 伴手礼（书面、客气）"
+    ]
+  },
+  {
+    "name": "pamit",
+    "trans": [
+      "动. 告辞"
+    ]
+  },
+  {
+    "name": "mohon izin",
+    "trans": [
+      "短语. 请允许我……（对上级、长辈开口前说）"
+    ]
+  },
+  {
+    "name": "numpang lewat",
+    "trans": [
+      "短语. 借过一下（口语）"
+    ]
+  },
+  {
+    "name": "duduk bersila",
+    "trans": [
+      "动. 盘腿坐"
+    ]
+  },
+  {
+    "name": "kulonuwun",
+    "trans": [
+      "感. 有人在家吗（爪哇语，进门前喊）"
+    ]
+  },
+  {
+    "name": "nuwun sewu",
+    "trans": [
+      "感. 打扰一下，借过（爪哇语，很客气）"
+    ]
+  },
+  {
+    "name": "punten",
+    "trans": [
+      "感. 不好意思，借过（巽他语，万隆一带）"
+    ]
+  },
+  {
+    "name": "hatur nuhun",
+    "trans": [
+      "感. 谢谢（巽他语，万隆一带）"
+    ]
+  },
+  {
+    "name": "tabe",
+    "trans": [
+      "感. 不好意思，借过（苏拉威西一带，边说边弯腰伸右手）"
+    ]
+  },
+  {
+    "name": "horas",
+    "trans": [
+      "感. 你好，平安（巴塔克人的问候）"
+    ]
+  },
+  {
+    "name": "Mbah",
+    "trans": [
+      "名. 爷爷，奶奶（爪哇人称呼老人）"
+    ]
+  },
+  {
+    "name": "Pakde",
+    "trans": [
+      "名. 伯伯（爪哇，比父母年长的男性）"
+    ]
+  },
+  {
+    "name": "Bude",
+    "trans": [
+      "名. 伯母，大姨（爪哇，比父母年长的女性）"
+    ]
+  },
+  {
+    "name": "Akang",
+    "trans": [
+      "名. 大哥（巽他人称呼，常只叫后半个音）"
+    ]
+  },
+  {
+    "name": "Teteh",
+    "trans": [
+      "名. 姐姐，大姐（巽他人称呼）"
+    ]
+  },
+  {
+    "name": "Uda",
+    "trans": [
+      "名. 大哥（巴东人称呼，常用来叫饭馆老板）"
+    ]
+  },
+  {
+    "name": "Uni",
+    "trans": [
+      "名. 姐姐，大姐（巴东人称呼）"
+    ]
+  },
+  {
+    "name": "Daeng",
+    "trans": [
+      "名. 大哥，先生（望加锡人称呼）"
+    ]
+  },
+  {
+    "name": "dukun",
+    "trans": [
+      "名. 巫医，法师"
+    ]
+  },
+  {
+    "name": "orang pintar",
+    "trans": [
+      "名. 懂法术的高人（委婉说法）；聪明人"
+    ]
+  },
+  {
+    "name": "paranormal",
+    "trans": [
+      "名. 通灵师，算命大师"
+    ]
+  },
+  {
+    "name": "pawang hujan",
+    "trans": [
+      "名. 祈晴师（办户外活动时请来不让下雨）"
+    ]
+  },
+  {
+    "name": "hantu",
+    "trans": [
+      "名. 鬼"
+    ]
+  },
+  {
+    "name": "pocong",
+    "trans": [
+      "名. 裹尸布鬼（包着白布蹦着走）"
+    ]
+  },
+  {
+    "name": "kuntilanak",
+    "trans": [
+      "名. 长发白衣女鬼（据说笑声很尖）"
+    ]
+  },
+  {
+    "name": "tuyul",
+    "trans": [
+      "名. 小鬼（光头小孩样，据说替人偷钱）"
+    ]
+  },
+  {
+    "name": "genderuwo",
+    "trans": [
+      "名. 毛茸茸的大个子鬼"
+    ]
+  },
+  {
+    "name": "jin",
+    "trans": [
+      "名. 精灵（《古兰经》里提到的无形生灵）"
+    ]
+  },
+  {
+    "name": "makhluk halus",
+    "trans": [
+      "名. 看不见的灵体（统称）"
+    ]
+  },
+  {
+    "name": "arwah",
+    "trans": [
+      "名. 亡灵"
+    ]
+  },
+  {
+    "name": "leluhur",
+    "trans": [
+      "名. 祖先"
+    ]
+  },
+  {
+    "name": "angker",
+    "trans": [
+      "形. 闹鬼的，阴森的"
+    ]
+  },
+  {
+    "name": "penunggu",
+    "trans": [
+      "名. 守在某处的灵"
+    ]
+  },
+  {
+    "name": "kesurupan",
+    "trans": [
+      "动. 被鬼附身"
+    ]
+  },
+  {
+    "name": "santet",
+    "trans": [
+      "名. 害人的巫术，下咒"
+    ]
+  },
+  {
+    "name": "guna-guna",
+    "trans": [
+      "名. 迷惑人的法术，情咒"
+    ]
+  },
+  {
+    "name": "jimat",
+    "trans": [
+      "名. 护身符"
+    ]
+  },
+  {
+    "name": "keris",
+    "trans": [
+      "名. 波纹短剑（爪哇传家宝，据说有灵气）"
+    ]
+  },
+  {
+    "name": "pusaka",
+    "trans": [
+      "名. 传家宝"
+    ]
+  },
+  {
+    "name": "kemenyan",
+    "trans": [
+      "名. 安息香（祭祀时烧的）"
+    ]
+  },
+  {
+    "name": "ritual",
+    "trans": [
+      "名. 仪式（带神秘或信仰色彩的）"
+    ]
+  },
+  {
+    "name": "menanam kepala kerbau",
+    "trans": [
+      "短语. 埋水牛头（一些工程开工时的祈福做法）"
+    ]
+  },
+  {
+    "name": "tumbal",
+    "trans": [
+      "名. （传说中献给鬼神的）活祭品"
+    ]
+  },
+  {
+    "name": "tolak bala",
+    "trans": [
+      "名. 驱灾仪式"
+    ]
+  },
+  {
+    "name": "pamali",
+    "trans": [
+      "形. 犯忌讳的，不吉利的（巽他语来的）"
+    ]
+  },
+  {
+    "name": "kualat",
+    "trans": [
+      "形. 遭报应的（冒犯长辈、圣地后）"
+    ]
+  },
+  {
+    "name": "firasat",
+    "trans": [
+      "名. 预感"
+    ]
+  },
+  {
+    "name": "mitos",
+    "trans": [
+      "名. 民间传说，没有根据的说法"
+    ]
+  },
+  {
+    "name": "takhayul",
+    "trans": [
+      "名. 迷信"
+    ]
+  },
+  {
+    "name": "weton",
+    "trans": [
+      "名. 爪哇生辰（星期几加爪哇五日周，用来合婚、算命）"
+    ]
+  },
+  {
+    "name": "primbon",
+    "trans": [
+      "名. 爪哇通书（查吉日、解梦用）"
+    ]
+  },
+  {
+    "name": "Jumat Kliwon",
+    "trans": [
+      "名. 爪哇历里的灵异日（35天一次的特定周五）"
+    ]
+  },
+  {
+    "name": "Nyi Roro Kidul",
+    "trans": [
+      "名. 南海女王（爪哇南岸传说中的海神）"
+    ]
+  },
+  {
+    "name": "nabi",
+    "trans": [
+      "名. 先知"
+    ]
+  }
+]
