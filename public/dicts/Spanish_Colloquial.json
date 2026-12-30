@@ -1,0 +1,1778 @@
+[
+  {
+    "name": "venga",
+    "trans": [
+      "叹. 好了，走吧，行（用来催人或答应）"
+    ]
+  },
+  {
+    "name": "vale",
+    "trans": [
+      "叹. 好，行"
+    ]
+  },
+  {
+    "name": "hombre",
+    "trans": [
+      "叹. 哎呀，嗨，那当然（对男女都能说）"
+    ]
+  },
+  {
+    "name": "mujer",
+    "trans": [
+      "叹. 哎呀（用来安慰或劝女性朋友）"
+    ]
+  },
+  {
+    "name": "pues",
+    "trans": [
+      "连. 那，嗯（用来接话）"
+    ]
+  },
+  {
+    "name": "pues nada",
+    "trans": [
+      "短语. 那就这样吧（用来收尾）"
+    ]
+  },
+  {
+    "name": "pues eso",
+    "trans": [
+      "短语. 就是我说的那样嘛"
+    ]
+  },
+  {
+    "name": "o sea",
+    "trans": [
+      "短语. 也就是说，我的意思是"
+    ]
+  },
+  {
+    "name": "a ver",
+    "trans": [
+      "短语. 我看看，来（用来开头或引起注意）"
+    ]
+  },
+  {
+    "name": "bueno",
+    "trans": [
+      "叹. 好吧，那么（用来接话或转话题）"
+    ]
+  },
+  {
+    "name": "en plan",
+    "trans": [
+      "短语. 类似于，就像……那样（年轻人用得多）"
+    ]
+  },
+  {
+    "name": "es que",
+    "trans": [
+      "短语. 是因为，其实是（用来解释或找借口）"
+    ]
+  },
+  {
+    "name": "la verdad",
+    "trans": [
+      "短语. 说实话"
+    ]
+  },
+  {
+    "name": "no sé",
+    "trans": [
+      "短语. 说不好，不好说（表示犹豫）"
+    ]
+  },
+  {
+    "name": "yo qué sé",
+    "trans": [
+      "短语. 我哪知道（语气有点冲）"
+    ]
+  },
+  {
+    "name": "y tal",
+    "trans": [
+      "短语. 之类的，等等（放在句尾）"
+    ]
+  },
+  {
+    "name": "y eso",
+    "trans": [
+      "短语. 什么的（放在句尾）"
+    ]
+  },
+  {
+    "name": "total",
+    "trans": [
+      "副. 反正，说到底（用来总结）"
+    ]
+  },
+  {
+    "name": "digo",
+    "trans": [
+      "动. 不对，应该说（用来纠正自己）"
+    ]
+  },
+  {
+    "name": "qué va",
+    "trans": [
+      "短语. 哪儿啊，才不是（用来否认）"
+    ]
+  },
+  {
+    "name": "anda ya",
+    "trans": [
+      "短语. 得了吧，不信"
+    ]
+  },
+  {
+    "name": "anda",
+    "trans": [
+      "叹. 哎哟，拜托（表示惊讶或求人）"
+    ]
+  },
+  {
+    "name": "venga ya",
+    "trans": [
+      "短语. 少来，不会吧（表示不信）"
+    ]
+  },
+  {
+    "name": "no me digas",
+    "trans": [
+      "短语. 真的吗，不会吧（表示惊讶）"
+    ]
+  },
+  {
+    "name": "qué fuerte",
+    "trans": [
+      "短语. 太惊人了，真没想到"
+    ]
+  },
+  {
+    "name": "menos mal",
+    "trans": [
+      "短语. 幸好，还好"
+    ]
+  },
+  {
+    "name": "ni idea",
+    "trans": [
+      "短语. 完全不知道"
+    ]
+  },
+  {
+    "name": "ni de broma",
+    "trans": [
+      "短语. 绝不，想都别想"
+    ]
+  },
+  {
+    "name": "ni hablar",
+    "trans": [
+      "短语. 没门，不行（用来断然拒绝）"
+    ]
+  },
+  {
+    "name": "de eso nada",
+    "trans": [
+      "短语. 没那回事，不行"
+    ]
+  },
+  {
+    "name": "para nada",
+    "trans": [
+      "短语. 一点也不"
+    ]
+  },
+  {
+    "name": "qué más da",
+    "trans": [
+      "短语. 有什么关系，无所谓"
+    ]
+  },
+  {
+    "name": "me da igual",
+    "trans": [
+      "短语. 我无所谓，都行"
+    ]
+  },
+  {
+    "name": "ya te digo",
+    "trans": [
+      "短语. 可不是嘛（表示非常同意）"
+    ]
+  },
+  {
+    "name": "claro que sí",
+    "trans": [
+      "短语. 当然可以，当然是"
+    ]
+  },
+  {
+    "name": "ya",
+    "trans": [
+      "副. 嗯，我知道（用来附和）"
+    ]
+  },
+  {
+    "name": "ya ves",
+    "trans": [
+      "短语. 可不是，你瞧"
+    ]
+  },
+  {
+    "name": "ya veremos",
+    "trans": [
+      "短语. 再说吧，到时候看"
+    ]
+  },
+  {
+    "name": "qué pena",
+    "trans": [
+      "短语. 真可惜"
+    ]
+  },
+  {
+    "name": "qué rollo",
+    "trans": [
+      "短语. 真没劲，真烦人"
+    ]
+  },
+  {
+    "name": "qué guay",
+    "trans": [
+      "短语. 太棒了"
+    ]
+  },
+  {
+    "name": "qué faena",
+    "trans": [
+      "短语. 真倒霉，真麻烦"
+    ]
+  },
+  {
+    "name": "qué morro",
+    "trans": [
+      "短语. 脸皮真厚"
+    ]
+  },
+  {
+    "name": "qué asco",
+    "trans": [
+      "短语. 真恶心，真讨厌"
+    ]
+  },
+  {
+    "name": "qué ilusión",
+    "trans": [
+      "短语. 好期待，好开心"
+    ]
+  },
+  {
+    "name": "vaya",
+    "trans": [
+      "叹. 哎呀，真是（表示惊讶或失望）"
+    ]
+  },
+  {
+    "name": "jolín",
+    "trans": [
+      "叹. 哎呀，真是的（说着不难听）"
+    ]
+  },
+  {
+    "name": "ostras",
+    "trans": [
+      "叹. 天哪，糟了（说着不难听）"
+    ]
+  },
+  {
+    "name": "madre mía",
+    "trans": [
+      "短语. 我的天哪"
+    ]
+  },
+  {
+    "name": "uf",
+    "trans": [
+      "叹. 哎哟，唉（表示累或为难）"
+    ]
+  },
+  {
+    "name": "eh",
+    "trans": [
+      "叹. 喂，啊（叫人或加强语气）"
+    ]
+  },
+  {
+    "name": "oye",
+    "trans": [
+      "叹. 喂，哎（用来叫熟人）"
+    ]
+  },
+  {
+    "name": "mira",
+    "trans": [
+      "叹. 你看，听我说"
+    ]
+  },
+  {
+    "name": "fíjate",
+    "trans": [
+      "叹. 你瞧，想想看"
+    ]
+  },
+  {
+    "name": "te lo juro",
+    "trans": [
+      "短语. 我发誓，真的"
+    ]
+  },
+  {
+    "name": "en serio",
+    "trans": [
+      "短语. 说真的，认真的"
+    ]
+  },
+  {
+    "name": "sabes",
+    "trans": [
+      "动. 你懂吧，你明白吗（放在句尾）"
+    ]
+  },
+  {
+    "name": "no te preocupes",
+    "trans": [
+      "短语. 别担心，没关系"
+    ]
+  },
+  {
+    "name": "no pasa nada",
+    "trans": [
+      "短语. 没事，没关系"
+    ]
+  },
+  {
+    "name": "tranqui",
+    "trans": [
+      "叹. 别急，放松（很随意，朋友之间）"
+    ]
+  },
+  {
+    "name": "qué remedio",
+    "trans": [
+      "短语. 没办法，只好这样"
+    ]
+  },
+  {
+    "name": "ni fu ni fa",
+    "trans": [
+      "短语. 一般般，没感觉"
+    ]
+  },
+  {
+    "name": "por si acaso",
+    "trans": [
+      "短语. 以防万一"
+    ]
+  },
+  {
+    "name": "a lo mejor",
+    "trans": [
+      "短语. 说不定，也许"
+    ]
+  },
+  {
+    "name": "qué tal",
+    "trans": [
+      "短语. 怎么样，你好吗"
+    ]
+  },
+  {
+    "name": "qué pasa",
+    "trans": [
+      "短语. 你好啊，怎么了（很随意，朋友之间）"
+    ]
+  },
+  {
+    "name": "cómo lo llevas",
+    "trans": [
+      "短语. 进展得怎么样，应付得来吗"
+    ]
+  },
+  {
+    "name": "qué te cuentas",
+    "trans": [
+      "短语. 最近有什么新鲜事"
+    ]
+  },
+  {
+    "name": "cuánto tiempo",
+    "trans": [
+      "短语. 好久不见"
+    ]
+  },
+  {
+    "name": "aquí andamos",
+    "trans": [
+      "短语. 就那样，还过得去（用来答问候）"
+    ]
+  },
+  {
+    "name": "tirando",
+    "trans": [
+      "副. 凑合过，还行（用来答问候）"
+    ]
+  },
+  {
+    "name": "te apetece",
+    "trans": [
+      "短语. 你想不想，有兴趣吗"
+    ]
+  },
+  {
+    "name": "quedamos",
+    "trans": [
+      "动. 我们约，我们碰头"
+    ]
+  },
+  {
+    "name": "qué tal si",
+    "trans": [
+      "短语. 要不我们，不如（用来提议）"
+    ]
+  },
+  {
+    "name": "por qué no",
+    "trans": [
+      "短语. 何不，要不（用来提议）"
+    ]
+  },
+  {
+    "name": "te viene bien",
+    "trans": [
+      "短语. 你时间方便吗"
+    ]
+  },
+  {
+    "name": "cómo quedamos",
+    "trans": [
+      "短语. 我们怎么约"
+    ]
+  },
+  {
+    "name": "me apunto",
+    "trans": [
+      "短语. 算我一个"
+    ]
+  },
+  {
+    "name": "cuenta conmigo",
+    "trans": [
+      "短语. 算上我，包在我身上"
+    ]
+  },
+  {
+    "name": "tomar algo",
+    "trans": [
+      "短语. 喝点东西，坐坐"
+    ]
+  },
+  {
+    "name": "picar algo",
+    "trans": [
+      "短语. 随便吃点小东西"
+    ]
+  },
+  {
+    "name": "invito yo",
+    "trans": [
+      "短语. 我请客"
+    ]
+  },
+  {
+    "name": "te toca",
+    "trans": [
+      "短语. 轮到你了"
+    ]
+  },
+  {
+    "name": "no puedo quedar",
+    "trans": [
+      "短语. 我约不了"
+    ]
+  },
+  {
+    "name": "otro día",
+    "trans": [
+      "短语. 改天（用来婉拒邀请）"
+    ]
+  },
+  {
+    "name": "me ha surgido algo",
+    "trans": [
+      "短语. 我临时有点事"
+    ]
+  },
+  {
+    "name": "estoy de camino",
+    "trans": [
+      "短语. 我在路上了"
+    ]
+  },
+  {
+    "name": "dónde andas",
+    "trans": [
+      "短语. 你在哪儿呢"
+    ]
+  },
+  {
+    "name": "me voy yendo",
+    "trans": [
+      "短语. 我得走了"
+    ]
+  },
+  {
+    "name": "nos vemos",
+    "trans": [
+      "短语. 回头见"
+    ]
+  },
+  {
+    "name": "hasta luego",
+    "trans": [
+      "短语. 回头见，再见（不一定真会再见）"
+    ]
+  },
+  {
+    "name": "cuídate",
+    "trans": [
+      "叹. 多保重"
+    ]
+  },
+  {
+    "name": "las mates",
+    "trans": [
+      "名. 数学（阴性复数）"
+    ]
+  },
+  {
+    "name": "hacer pellas",
+    "trans": [
+      "短语. 逃课（学生用）"
+    ]
+  },
+  {
+    "name": "el empollón",
+    "trans": [
+      "名. 书呆子，死用功的人（略带嘲讽）（阴性 -a，不带重音符号）（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "empollar",
+    "trans": [
+      "动. 死记硬背，猛学（学生用）"
+    ]
+  },
+  {
+    "name": "el profe",
+    "trans": [
+      "名. 老师（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "la bronca",
+    "trans": [
+      "名. 痛骂，争吵"
+    ]
+  },
+  {
+    "name": "el insti",
+    "trans": [
+      "名. 中学（年轻人用得多）"
+    ]
+  },
+  {
+    "name": "el caradura",
+    "trans": [
+      "名. 厚脸皮的人（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "que te mejores",
+    "trans": [
+      "短语. 早日康复"
+    ]
+  },
+  {
+    "name": "que aproveche",
+    "trans": [
+      "短语. 请慢用，吃好"
+    ]
+  },
+  {
+    "name": "que lo pases bien",
+    "trans": [
+      "短语. 祝你玩得开心"
+    ]
+  },
+  {
+    "name": "el tío",
+    "trans": [
+      "名. 哥们，家伙（很随意，朋友之间）"
+    ]
+  },
+  {
+    "name": "la tía",
+    "trans": [
+      "名. 姐们，那个女的（很随意，朋友之间）"
+    ]
+  },
+  {
+    "name": "el colega",
+    "trans": [
+      "名. 哥们，朋友（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "el chaval",
+    "trans": [
+      "名. 小伙子，小孩（阴性 -a）"
+    ]
+  },
+  {
+    "name": "el crío",
+    "trans": [
+      "名. 小孩（阴性 -a）"
+    ]
+  },
+  {
+    "name": "el peque",
+    "trans": [
+      "名. 小家伙，小宝宝（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "la peña",
+    "trans": [
+      "名. 一帮人，大伙（很随意，朋友之间）"
+    ]
+  },
+  {
+    "name": "la pandilla",
+    "trans": [
+      "名. 一伙朋友，朋友圈子"
+    ]
+  },
+  {
+    "name": "el pavo",
+    "trans": [
+      "名. 家伙（很随意，年轻人用）（阴性 -a）"
+    ]
+  },
+  {
+    "name": "el tipo",
+    "trans": [
+      "名. 家伙，那人（阴性 -a）"
+    ]
+  },
+  {
+    "name": "el friki",
+    "trans": [
+      "名. 某方面的狂热迷（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "el manitas",
+    "trans": [
+      "名. 手很巧的人（单复数同形，阴性同形）"
+    ]
+  },
+  {
+    "name": "el listillo",
+    "trans": [
+      "名. 自作聪明的人（阴性 -a）"
+    ]
+  },
+  {
+    "name": "el pelota",
+    "trans": [
+      "名. 马屁精（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "el aguafiestas",
+    "trans": [
+      "名. 扫兴的人（单复数同形，阴性同形）"
+    ]
+  },
+  {
+    "name": "el enchufado",
+    "trans": [
+      "名. 走后门进来的人（阴性 -a）"
+    ]
+  },
+  {
+    "name": "el curro",
+    "trans": [
+      "名. 工作"
+    ]
+  },
+  {
+    "name": "currar",
+    "trans": [
+      "动. 干活，上班"
+    ]
+  },
+  {
+    "name": "currárselo",
+    "trans": [
+      "动. 下功夫，用心做"
+    ]
+  },
+  {
+    "name": "el currante",
+    "trans": [
+      "名. 干活的人，打工的（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "la pasta",
+    "trans": [
+      "名. 钱"
+    ]
+  },
+  {
+    "name": "el pastón",
+    "trans": [
+      "名. 一大笔钱（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "el pico",
+    "trans": [
+      "名. 零头，多一点"
+    ]
+  },
+  {
+    "name": "el dineral",
+    "trans": [
+      "名. 一大笔钱，巨款"
+    ]
+  },
+  {
+    "name": "el chollo",
+    "trans": [
+      "名. 便宜好事，超值的东西"
+    ]
+  },
+  {
+    "name": "la clavada",
+    "trans": [
+      "名. 宰客的高价"
+    ]
+  },
+  {
+    "name": "clavar",
+    "trans": [
+      "动. 宰客，多收钱"
+    ]
+  },
+  {
+    "name": "el timo",
+    "trans": [
+      "名. 骗局，坑人的东西"
+    ]
+  },
+  {
+    "name": "por la cara",
+    "trans": [
+      "短语. 白白地，不花钱"
+    ]
+  },
+  {
+    "name": "de gorra",
+    "trans": [
+      "短语. 白吃白喝，蹭"
+    ]
+  },
+  {
+    "name": "agarrado",
+    "trans": [
+      "形. 小气的，抠门的"
+    ]
+  },
+  {
+    "name": "el rata",
+    "trans": [
+      "名. 小气鬼（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "pelado",
+    "trans": [
+      "形. 没钱的，身无分文的"
+    ]
+  },
+  {
+    "name": "el finde",
+    "trans": [
+      "名. 周末"
+    ]
+  },
+  {
+    "name": "la peli",
+    "trans": [
+      "名. 电影（阴性）"
+    ]
+  },
+  {
+    "name": "el cole",
+    "trans": [
+      "名. 小学，学校"
+    ]
+  },
+  {
+    "name": "la uni",
+    "trans": [
+      "名. 大学"
+    ]
+  },
+  {
+    "name": "el compi",
+    "trans": [
+      "名. 同学，同事，室友（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "el boli",
+    "trans": [
+      "名. 圆珠笔"
+    ]
+  },
+  {
+    "name": "la bici",
+    "trans": [
+      "名. 自行车（阴性）"
+    ]
+  },
+  {
+    "name": "la tele",
+    "trans": [
+      "名. 电视（阴性）"
+    ]
+  },
+  {
+    "name": "el súper",
+    "trans": [
+      "名. 超市（复数同形）"
+    ]
+  },
+  {
+    "name": "el cumple",
+    "trans": [
+      "名. 生日，生日聚会"
+    ]
+  },
+  {
+    "name": "la poli",
+    "trans": [
+      "名. 警方，警察（阴性）"
+    ]
+  },
+  {
+    "name": "el garito",
+    "trans": [
+      "名. 酒吧，夜店"
+    ]
+  },
+  {
+    "name": "el botellón",
+    "trans": [
+      "名. 年轻人露天聚众喝酒（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "la caña",
+    "trans": [
+      "名. 一小杯生啤"
+    ]
+  },
+  {
+    "name": "el bocata",
+    "trans": [
+      "名. 长棍三明治"
+    ]
+  },
+  {
+    "name": "la birra",
+    "trans": [
+      "名. 啤酒（很随意，朋友之间）"
+    ]
+  },
+  {
+    "name": "ir de tapas",
+    "trans": [
+      "短语. 挨家吃小吃"
+    ]
+  },
+  {
+    "name": "salir de fiesta",
+    "trans": [
+      "短语. 晚上出去玩，泡夜店"
+    ]
+  },
+  {
+    "name": "la marcha",
+    "trans": [
+      "名. 夜生活，热闹劲"
+    ]
+  },
+  {
+    "name": "de tranquis",
+    "trans": [
+      "短语. 轻轻松松地，不闹腾（很随意，年轻人用）"
+    ]
+  },
+  {
+    "name": "el planazo",
+    "trans": [
+      "名. 特别棒的安排"
+    ]
+  },
+  {
+    "name": "la resaca",
+    "trans": [
+      "名. 宿醉"
+    ]
+  },
+  {
+    "name": "el bajón",
+    "trans": [
+      "名. 情绪低落，没劲（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "el subidón",
+    "trans": [
+      "名. 一阵兴奋（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "el marrón",
+    "trans": [
+      "名. 棘手的麻烦事（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "el follón",
+    "trans": [
+      "名. 混乱，一团糟，麻烦（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "el lío",
+    "trans": [
+      "名. 乱子，麻烦"
+    ]
+  },
+  {
+    "name": "el jaleo",
+    "trans": [
+      "名. 吵闹，嘈杂"
+    ]
+  },
+  {
+    "name": "el rollo",
+    "trans": [
+      "名. 无聊的事，冗长的话"
+    ]
+  },
+  {
+    "name": "el buen rollo",
+    "trans": [
+      "名. 融洽的气氛"
+    ]
+  },
+  {
+    "name": "el mal rollo",
+    "trans": [
+      "名. 让人不舒服的气氛"
+    ]
+  },
+  {
+    "name": "la movida",
+    "trans": [
+      "名. 麻烦事，事情（很随意，朋友之间）"
+    ]
+  },
+  {
+    "name": "la chapuza",
+    "trans": [
+      "名. 粗糙的活儿，马虎的修补"
+    ]
+  },
+  {
+    "name": "el cotilleo",
+    "trans": [
+      "名. 八卦，闲话"
+    ]
+  },
+  {
+    "name": "el chisme",
+    "trans": [
+      "名. 小玩意，闲话"
+    ]
+  },
+  {
+    "name": "el trasto",
+    "trans": [
+      "名. 破烂，没用的东西"
+    ]
+  },
+  {
+    "name": "el cacharro",
+    "trans": [
+      "名. 旧机器，锅碗瓢盆"
+    ]
+  },
+  {
+    "name": "la chorrada",
+    "trans": [
+      "名. 无聊小事，蠢话"
+    ]
+  },
+  {
+    "name": "la pinta",
+    "trans": [
+      "名. 样子，外表"
+    ]
+  },
+  {
+    "name": "las pintas",
+    "trans": [
+      "名. 奇怪的打扮（阴性复数）"
+    ]
+  },
+  {
+    "name": "la pasada",
+    "trans": [
+      "名. 太棒的东西，惊人的事"
+    ]
+  },
+  {
+    "name": "el palo",
+    "trans": [
+      "名. 打击，烦心的事"
+    ]
+  },
+  {
+    "name": "la pereza",
+    "trans": [
+      "名. 懒劲，不想动"
+    ]
+  },
+  {
+    "name": "guay",
+    "trans": [
+      "形. 很酷的，很棒的（阴阳同形）"
+    ]
+  },
+  {
+    "name": "genial",
+    "trans": [
+      "形. 太好了，极好的（阴阳同形）"
+    ]
+  },
+  {
+    "name": "majo",
+    "trans": [
+      "形. 人很好的，亲切的"
+    ]
+  },
+  {
+    "name": "chulo",
+    "trans": [
+      "形. 好看的，漂亮的"
+    ]
+  },
+  {
+    "name": "mono",
+    "trans": [
+      "形. 可爱的，好看的"
+    ]
+  },
+  {
+    "name": "flipante",
+    "trans": [
+      "形. 惊人的，难以置信的（阴阳同形）"
+    ]
+  },
+  {
+    "name": "brutal",
+    "trans": [
+      "形. 棒极了，厉害（年轻人用得多）（阴阳同形）"
+    ]
+  },
+  {
+    "name": "cutre",
+    "trans": [
+      "形. 简陋寒酸的，低劣的（阴阳同形）"
+    ]
+  },
+  {
+    "name": "hortera",
+    "trans": [
+      "形. 俗气的，土气的（阴阳同形）"
+    ]
+  },
+  {
+    "name": "pijo",
+    "trans": [
+      "形. 爱摆阔气的，时髦有钱的（略带嘲讽）"
+    ]
+  },
+  {
+    "name": "chungo",
+    "trans": [
+      "形. 糟糕的，难办的（很随意，朋友之间）"
+    ]
+  },
+  {
+    "name": "borde",
+    "trans": [
+      "形. 态度生硬的，没好气的（阴阳同形）"
+    ]
+  },
+  {
+    "name": "pesado",
+    "trans": [
+      "形. 烦人的，缠人的"
+    ]
+  },
+  {
+    "name": "buenas",
+    "trans": [
+      "叹. 你好（全天都能用）"
+    ]
+  },
+  {
+    "name": "tb",
+    "trans": [
+      "副. 也（手机聊天缩写，很随意）"
+    ]
+  },
+  {
+    "name": "enterarse",
+    "trans": [
+      "动. 听明白，得知"
+    ]
+  },
+  {
+    "name": "jajaja",
+    "trans": [
+      "叹. 哈哈哈（手机聊天用，很随意）"
+    ]
+  },
+  {
+    "name": "me parto",
+    "trans": [
+      "短语. 笑死我了（很随意，朋友之间）"
+    ]
+  },
+  {
+    "name": "el grupo",
+    "trans": [
+      "名. 聊天群"
+    ]
+  },
+  {
+    "name": "tierra trágame",
+    "trans": [
+      "短语. 真想找个地缝钻进去"
+    ]
+  },
+  {
+    "name": "porfa",
+    "trans": [
+      "叹. 拜托"
+    ]
+  },
+  {
+    "name": "plasta",
+    "trans": [
+      "形. 烦人的，啰唆的（阴阳同形）"
+    ]
+  },
+  {
+    "name": "soso",
+    "trans": [
+      "形. 没趣的，味道淡的"
+    ]
+  },
+  {
+    "name": "salado",
+    "trans": [
+      "形. 风趣可爱的"
+    ]
+  },
+  {
+    "name": "cabezota",
+    "trans": [
+      "形. 固执的（阴阳同形）"
+    ]
+  },
+  {
+    "name": "pasota",
+    "trans": [
+      "形. 什么都不在乎的（阴阳同形）"
+    ]
+  },
+  {
+    "name": "patoso",
+    "trans": [
+      "形. 笨手笨脚的"
+    ]
+  },
+  {
+    "name": "empanado",
+    "trans": [
+      "形. 走神的，迷迷糊糊的"
+    ]
+  },
+  {
+    "name": "liado",
+    "trans": [
+      "形. 很忙的，抽不开身的"
+    ]
+  },
+  {
+    "name": "pillado",
+    "trans": [
+      "形. 时间很紧的，迷上某人的"
+    ]
+  },
+  {
+    "name": "pirado",
+    "trans": [
+      "形. 疯疯癫癫的"
+    ]
+  },
+  {
+    "name": "petado",
+    "trans": [
+      "形. 挤满人的（很随意，年轻人用）"
+    ]
+  },
+  {
+    "name": "hecho un asco",
+    "trans": [
+      "短语. 又脏又乱的，状态很差的"
+    ]
+  },
+  {
+    "name": "molido",
+    "trans": [
+      "形. 累坏了的，浑身酸痛的"
+    ]
+  },
+  {
+    "name": "de lujo",
+    "trans": [
+      "短语. 棒极了，非常好"
+    ]
+  },
+  {
+    "name": "de cine",
+    "trans": [
+      "短语. 好极了，特别棒"
+    ]
+  },
+  {
+    "name": "de miedo",
+    "trans": [
+      "短语. 好极了"
+    ]
+  },
+  {
+    "name": "fatal",
+    "trans": [
+      "副. 很糟，很差"
+    ]
+  },
+  {
+    "name": "mogollón",
+    "trans": [
+      "副. 特别多，非常"
+    ]
+  },
+  {
+    "name": "un montón",
+    "trans": [
+      "短语. 很多，非常"
+    ]
+  },
+  {
+    "name": "la tira",
+    "trans": [
+      "短语. 很久，好多"
+    ]
+  },
+  {
+    "name": "a tope",
+    "trans": [
+      "短语. 开足马力，全力以赴，爆满"
+    ]
+  },
+  {
+    "name": "a saco",
+    "trans": [
+      "短语. 猛地，毫无节制地（很随意，朋友之间）"
+    ]
+  },
+  {
+    "name": "un pelín",
+    "trans": [
+      "短语. 一点点，稍微"
+    ]
+  },
+  {
+    "name": "súper",
+    "trans": [
+      "副. 棒极了，特别好"
+    ]
+  },
+  {
+    "name": "en nada",
+    "trans": [
+      "短语. 马上，一会儿就"
+    ]
+  },
+  {
+    "name": "a mi rollo",
+    "trans": [
+      "短语. 自己过自己的，不管别人（很随意，朋友之间）"
+    ]
+  },
+  {
+    "name": "molar",
+    "trans": [
+      "动. 很酷，让人喜欢（年轻人用得多）"
+    ]
+  },
+  {
+    "name": "flipar",
+    "trans": [
+      "动. 惊呆，非常着迷（年轻人用得多）"
+    ]
+  },
+  {
+    "name": "alucinar",
+    "trans": [
+      "动. 惊讶得不敢信"
+    ]
+  },
+  {
+    "name": "quedar",
+    "trans": [
+      "动. 约见面"
+    ]
+  },
+  {
+    "name": "liarse",
+    "trans": [
+      "动. 一不小心待久了，搞糊涂"
+    ]
+  },
+  {
+    "name": "liarla",
+    "trans": [
+      "动. 闯祸，惹麻烦"
+    ]
+  },
+  {
+    "name": "rayarse",
+    "trans": [
+      "动. 想太多，钻牛角尖（很随意，年轻人用）"
+    ]
+  },
+  {
+    "name": "mosquearse",
+    "trans": [
+      "动. 有点生气，起疑心"
+    ]
+  },
+  {
+    "name": "picarse",
+    "trans": [
+      "动. 赌气，较上劲"
+    ]
+  },
+  {
+    "name": "pasar de",
+    "trans": [
+      "短语. 懒得理，不想管"
+    ]
+  },
+  {
+    "name": "pasarse",
+    "trans": [
+      "动. 过分，做过头"
+    ]
+  },
+  {
+    "name": "cortarse",
+    "trans": [
+      "动. 不好意思，放不开"
+    ]
+  },
+  {
+    "name": "pillar",
+    "trans": [
+      "动. 买到，抓住，弄到"
+    ]
+  },
+  {
+    "name": "enrollarse",
+    "trans": [
+      "动. 说个没完"
+    ]
+  },
+  {
+    "name": "engancharse",
+    "trans": [
+      "动. 上瘾，迷上"
+    ]
+  },
+  {
+    "name": "escaquearse",
+    "trans": [
+      "动. 溜号，躲活儿"
+    ]
+  },
+  {
+    "name": "largarse",
+    "trans": [
+      "动. 走人，溜掉（不客气）"
+    ]
+  },
+  {
+    "name": "pirarse",
+    "trans": [
+      "动. 走人，开溜（很随意，朋友之间）"
+    ]
+  },
+  {
+    "name": "apuntarse",
+    "trans": [
+      "动. 参加，加入"
+    ]
+  },
+  {
+    "name": "acoplarse",
+    "trans": [
+      "动. 不请自来，硬凑进来"
+    ]
+  },
+  {
+    "name": "colarse",
+    "trans": [
+      "动. 插队，混进去"
+    ]
+  },
+  {
+    "name": "colar",
+    "trans": [
+      "动. 蒙混过关，有人信（现在时 o 变 ue）"
+    ]
+  },
+  {
+    "name": "cotillear",
+    "trans": [
+      "动. 聊八卦，偷偷打听"
+    ]
+  },
+  {
+    "name": "ligar",
+    "trans": [
+      "动. 搭讪，勾搭（过去时 yo 的词尾 -gué）"
+    ]
+  },
+  {
+    "name": "cortar",
+    "trans": [
+      "动. 分手"
+    ]
+  },
+  {
+    "name": "enrollado",
+    "trans": [
+      "形. 很随和的，好相处的"
+    ]
+  },
+  {
+    "name": "desconectar",
+    "trans": [
+      "动. 彻底放松，不想工作"
+    ]
+  },
+  {
+    "name": "petarlo",
+    "trans": [
+      "动. 大火，大获成功（很随意，年轻人用）"
+    ]
+  },
+  {
+    "name": "chinchar",
+    "trans": [
+      "动. 逗弄，惹恼"
+    ]
+  },
+  {
+    "name": "zampar",
+    "trans": [
+      "动. 狼吞虎咽地吃光"
+    ]
+  },
+  {
+    "name": "catear",
+    "trans": [
+      "动. 考试不及格（学生用）"
+    ]
+  },
+  {
+    "name": "la chuleta",
+    "trans": [
+      "名. 作弊用的小抄（学生用）"
+    ]
+  },
+  {
+    "name": "dar la brasa",
+    "trans": [
+      "短语. 啰唆烦人"
+    ]
+  },
+  {
+    "name": "cortar el rollo",
+    "trans": [
+      "短语. 扫兴，打断别人的兴致"
+    ]
+  },
+  {
+    "name": "estar de broma",
+    "trans": [
+      "短语. 在开玩笑"
+    ]
+  },
+  {
+    "name": "dar grima",
+    "trans": [
+      "短语. 让人起鸡皮疙瘩，难受"
+    ]
+  },
+  {
+    "name": "dar palo",
+    "trans": [
+      "短语. 让人难为情，让人懒得做（很随意，年轻人用）"
+    ]
+  },
+  {
+    "name": "no me suena",
+    "trans": [
+      "短语. 我没印象"
+    ]
+  },
+  {
+    "name": "se me ha ido la olla",
+    "trans": [
+      "短语. 我脑子短路了"
+    ]
+  },
+  {
+    "name": "me muero de ganas",
+    "trans": [
+      "短语. 我等不及了，太想了"
+    ]
+  },
+  {
+    "name": "el wasap",
+    "trans": [
+      "名. 即时聊天消息（复数 -s）"
+    ]
+  },
+  {
+    "name": "el audio",
+    "trans": [
+      "名. 语音消息"
+    ]
+  },
+  {
+    "name": "dejar en visto",
+    "trans": [
+      "短语. 已读不回"
+    ]
+  },
+  {
+    "name": "la ubicación",
+    "trans": [
+      "名. 定位，位置（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "pasar una foto",
+    "trans": [
+      "短语. 发照片"
+    ]
+  },
+  {
+    "name": "la foto de perfil",
+    "trans": [
+      "名. 头像（阴性）"
+    ]
+  },
+  {
+    "name": "hacerse un selfi",
+    "trans": [
+      "短语. 自拍"
+    ]
+  },
+  {
+    "name": "el móvil",
+    "trans": [
+      "名. 手机（拉美说 el celular）"
+    ]
+  },
+  {
+    "name": "sin batería",
+    "trans": [
+      "短语. 没电了"
+    ]
+  },
+  {
+    "name": "no tengo cobertura",
+    "trans": [
+      "短语. 我没信号"
+    ]
+  },
+  {
+    "name": "no me carga",
+    "trans": [
+      "短语. 我这儿加载不出来"
+    ]
+  },
+  {
+    "name": "te llamo luego",
+    "trans": [
+      "短语. 回头打给你"
+    ]
+  },
+  {
+    "name": "me avisas",
+    "trans": [
+      "短语. 到时告诉我一声"
+    ]
+  },
+  {
+    "name": "ya me dices",
+    "trans": [
+      "短语. 你回头告诉我"
+    ]
+  },
+  {
+    "name": "te digo algo",
+    "trans": [
+      "短语. 我回头给你答复"
+    ]
+  },
+  {
+    "name": "hablamos",
+    "trans": [
+      "动. 回头聊（用来结束聊天）"
+    ]
+  },
+  {
+    "name": "perdona que no contestara",
+    "trans": [
+      "短语. 抱歉没回你"
+    ]
+  },
+  {
+    "name": "acabo de verlo",
+    "trans": [
+      "短语. 我刚看到"
+    ]
+  },
+  {
+    "name": "ahora te cuento",
+    "trans": [
+      "短语. 我这就跟你说"
+    ]
+  },
+  {
+    "name": "cuéntame",
+    "trans": [
+      "叹. 快说说"
+    ]
+  },
+  {
+    "name": "no hay prisa",
+    "trans": [
+      "短语. 不着急"
+    ]
+  },
+  {
+    "name": "un beso",
+    "trans": [
+      "短语. 亲一个（对亲友结尾用）"
+    ]
+  },
+  {
+    "name": "un abrazo",
+    "trans": [
+      "短语. 抱抱（对朋友结尾用）"
+    ]
+  },
+  {
+    "name": "besitos",
+    "trans": [
+      "短语. 亲亲（很随意，亲友之间）"
+    ]
+  },
+  {
+    "name": "xq",
+    "trans": [
+      "连. 因为，为什么（手机聊天缩写，很随意）"
+    ]
+  },
+  {
+    "name": "tqm",
+    "trans": [
+      "短语. 我好爱你（手机聊天缩写，很随意）"
+    ]
+  },
+  {
+    "name": "guapa",
+    "trans": [
+      "叹. 亲爱的，美女（熟人或店员对女性说）"
+    ]
+  },
+  {
+    "name": "cariño",
+    "trans": [
+      "名. 亲爱的（对伴侣和孩子说）"
+    ]
+  },
+  {
+    "name": "mi vida",
+    "trans": [
+      "短语. 宝贝，心肝（对伴侣和孩子说）"
+    ]
+  },
+  {
+    "name": "enhorabuena",
+    "trans": [
+      "叹. 恭喜（口语、书面都行）"
+    ]
+  }
+]

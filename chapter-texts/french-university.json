@@ -1,0 +1,403 @@
+[
+  {
+    "id": "fr-universite-midi-cinq",
+    "language": "fr",
+    "dict": "french-university",
+    "from": "suivre un cours",
+    "to": "bien construit",
+    "title": "Midi cinq",
+    "titleZh": "十二点零五分",
+    "words": {
+      "la sociologie": "社会学",
+      "le travail de groupe": "小组作业",
+      "traiter de": "论述，讨论（某个主题）",
+      "la séance": "（一次）课，一场；（电影）场次",
+      "se répartir": "分配，分担（任务）",
+      "la source": "（资料的）来源，出处；泉水",
+      "la mise en page": "排版，版式",
+      "le plan": "提纲；地图；计划",
+      "la transition": "过渡",
+      "la partie": "部分；（比赛的）一局",
+      "la date de remise": "提交日期",
+      "la consigne": "（作业、考试的）要求，指示",
+      "le brouillon": "草稿",
+      "la faute d'orthographe": "拼写错误",
+      "la référence": "参考文献条目，出处；参考",
+      "la police de caractères": "字体",
+      "bosser": "（口语）用功，干活",
+      "mettre au propre": "誊清，抄写清楚（不规则）",
+      "la page de garde": "（论文的）封面页，扉页",
+      "la version finale": "终稿，定稿",
+      "l'étude de cas": "案例分析（阴性）",
+      "concret": "具体的（阴性 -ète）",
+      "avoir la moyenne": "及格，达到平均分（不规则）",
+      "la remarque": "意见，评语，指出的问题",
+      "la marge": "页边距；余地",
+      "bien construit": "结构清楚的，条理好的"
+    },
+    "text": [
+      [
+        {
+          "en": "En sociologie, notre travail de groupe traitait de la ponctualité.",
+          "zh": "社会学课上，我们的小组作业讨论的是守时。"
+        },
+        {
+          "en": "Dès la première séance, nous nous sommes réparti les tâches.",
+          "zh": "从第一次课起，我们就分好了工。"
+        },
+        {
+          "en": "Inès s'occupait des sources, Karim de la mise en page et moi du plan.",
+          "zh": "伊内丝负责资料来源，卡里姆负责排版，我负责提纲。"
+        },
+        {
+          "en": "Paul devait écrire la transition entre les deux parties.",
+          "zh": "保罗要写两个部分之间的过渡。"
+        },
+        {
+          "en": "La date de remise était vendredi midi, et la consigne interdisait tout retard.",
+          "zh": "提交日期是星期五中午，作业要求写明不准迟交。"
+        }
+      ],
+      [
+        {
+          "en": "Jeudi soir, nous n'avions qu'un brouillon plein de fautes d'orthographe.",
+          "zh": "到了星期四晚上，我们只有一份满是拼写错误的草稿。"
+        },
+        {
+          "en": "Inès cherchait une référence, Karim changeait la police de caractères, et Paul dormait.",
+          "zh": "伊内丝在找一条出处，卡里姆在换字体，保罗在睡觉。"
+        },
+        {
+          "en": "Nous avons bossé toute la nuit pour tout mettre au propre.",
+          "zh": "我们干了一整夜，才把全部内容誊清。"
+        }
+      ],
+      [
+        {
+          "en": "À midi moins cinq, il manquait seulement la page de garde.",
+          "zh": "十一点五十五分，就差封面页了。"
+        },
+        {
+          "en": "À midi cinq, la professeure avait enfin la version finale.",
+          "zh": "十二点零五分，老师终于拿到了终稿。"
+        },
+        {
+          "en": "Elle a regardé l'horloge, puis le titre, et a ri.",
+          "zh": "她看了看钟，又看了看标题，笑了。"
+        },
+        {
+          "en": "\"Voilà une étude de cas très concrète\", a-t-elle dit.",
+          "zh": "“这真是一个非常具体的案例分析。”她说。"
+        }
+      ],
+      [
+        {
+          "en": "Nous avons eu la moyenne, avec une seule remarque dans la marge.",
+          "zh": "我们及格了，页边空白处只有一条意见。"
+        },
+        {
+          "en": "\"Travail bien construit, mais trop long de cinq minutes.\"",
+          "zh": "“作业条理清楚，但是长了五分钟。”"
+        }
+      ]
+    ],
+    "forms": {
+      "sociologie": "la sociologie",
+      "groupe": "le travail de groupe",
+      "traitait": "traiter de",
+      "séance": "la séance",
+      "réparti": "se répartir",
+      "sources": "la source",
+      "mise": "la mise en page",
+      "plan": "le plan",
+      "transition": "la transition",
+      "parties": "la partie",
+      "date": "la date de remise",
+      "remise": "la date de remise",
+      "consigne": "la consigne",
+      "brouillon": "le brouillon",
+      "fautes": "la faute d'orthographe",
+      "d'orthographe": "la faute d'orthographe",
+      "référence": "la référence",
+      "police": "la police de caractères",
+      "caractères": "la police de caractères",
+      "bossé": "bosser",
+      "mettre": "mettre au propre",
+      "propre": "mettre au propre",
+      "garde": "la page de garde",
+      "version": "la version finale",
+      "finale": "la version finale",
+      "étude": "l'étude de cas",
+      "cas": "l'étude de cas",
+      "concrète": "concret",
+      "moyenne": "avoir la moyenne",
+      "remarque": "la remarque",
+      "marge": "la marge",
+      "bien": "bien construit",
+      "construit": "bien construit"
+    }
+  },
+  {
+    "id": "fr-universite-la-meilleure-preuve",
+    "language": "fr",
+    "dict": "french-university",
+    "from": "l'ouvrage",
+    "to": "la démonstration",
+    "title": "La meilleure preuve",
+    "titleZh": "最好的证据",
+    "words": {
+      "soutenir": "答辩（论文）；支持，主张（不规则）",
+      "la fiche": "复习卡片；表格，卡片",
+      "la soutenance": "（论文）答辩",
+      "le jury": "评委会，答辩委员会",
+      "la diapositive": "幻灯片",
+      "la démarche": "（研究的）步骤，思路；手续",
+      "l'hypothèse": "假设（阴性）",
+      "s'appuyer sur": "以……为依据（变位时拼写有变化）",
+      "l'entretien": "访谈；面试；保养（阳性）",
+      "l'enquête de terrain": "实地调查，田野调查（阴性）",
+      "le graphique": "图表，曲线图",
+      "le trou de mémoire": "一时想不起来，忘词",
+      "prendre la parole": "发言（不规则）",
+      "la conclusion": "结论，结尾",
+      "poser une question": "提问，问一个问题",
+      "pertinent": "切题的，中肯的",
+      "l'argument": "论据，论点（阳性）",
+      "convaincant": "有说服力的",
+      "vérifier": "验证，核实",
+      "la note": "分数；笔记；注释",
+      "la mention": "（考试、学位的）评语等级；注明",
+      "l'appréciation": "评语；评价（阴性）",
+      "rigoureux": "严谨的（复数同形；阴性词尾 -se）",
+      "la démonstration": "证明，论证；演示"
+    },
+    "text": [
+      [
+        {
+          "en": "Cet après-midi, Hugo soutient son mémoire sur la sieste au travail.",
+          "zh": "今天下午，雨果要答辩，他的毕业论文写的是上班时的午睡。"
+        },
+        {
+          "en": "Il a mis une cravate et relu ses fiches dans le bus.",
+          "zh": "他打了领带，在公交车上又看了一遍卡片。"
+        },
+        {
+          "en": "La soutenance commence à quatorze heures, juste après le déjeuner du jury.",
+          "zh": "答辩下午两点开始，评委们刚吃完午饭。"
+        }
+      ],
+      [
+        {
+          "en": "Hugo montre une première diapositive et explique sa démarche.",
+          "zh": "雨果放出第一张幻灯片，说明自己的研究思路。"
+        },
+        {
+          "en": "Son hypothèse est simple : dormir vingt minutes aide à mieux réfléchir.",
+          "zh": "他的假设很简单：睡二十分钟有助于更好地思考。"
+        },
+        {
+          "en": "Il s'appuie sur dix entretiens et une longue enquête de terrain.",
+          "zh": "他的依据是十次访谈和一次长期的实地调查。"
+        }
+      ],
+      [
+        {
+          "en": "Au milieu d'un graphique, il a un trou de mémoire.",
+          "zh": "一张图表讲到一半，他突然忘词了。"
+        },
+        {
+          "en": "Dans le silence, on entend un petit ronflement : monsieur Leroy dort.",
+          "zh": "一片安静中，传来轻轻的呼噜声：勒鲁瓦先生睡着了。"
+        },
+        {
+          "en": "Les deux autres professeurs n'osent pas prendre la parole.",
+          "zh": "另外两位老师不敢开口。"
+        },
+        {
+          "en": "Alors Hugo continue, tout bas, jusqu'à la conclusion.",
+          "zh": "于是雨果压低声音，一直讲到结论。"
+        }
+      ],
+      [
+        {
+          "en": "Vingt minutes plus tard, monsieur Leroy se réveille et pose une question très pertinente.",
+          "zh": "二十分钟后，勒鲁瓦先生醒了，提了一个非常切题的问题。"
+        },
+        {
+          "en": "\"Votre argument est convaincant, ajoute-t-il, je l'ai vérifié moi-même.\"",
+          "zh": "“您的论点很有说服力，”他补充说，“我亲自验证过了。”"
+        },
+        {
+          "en": "Hugo obtient une excellente note et la mention très bien.",
+          "zh": "雨果得了很高的分数，评语等级是“优秀”。"
+        },
+        {
+          "en": "L'appréciation est courte : \"Travail rigoureux, démonstration réussie.\"",
+          "zh": "评语很短：“研究严谨，论证成功。”"
+        }
+      ]
+    ],
+    "forms": {
+      "soutient": "soutenir",
+      "fiches": "la fiche",
+      "soutenance": "la soutenance",
+      "jury": "le jury",
+      "diapositive": "la diapositive",
+      "démarche": "la démarche",
+      "hypothèse": "l'hypothèse",
+      "s'appuie": "s'appuyer sur",
+      "entretiens": "l'entretien",
+      "enquête": "l'enquête de terrain",
+      "terrain": "l'enquête de terrain",
+      "graphique": "le graphique",
+      "trou": "le trou de mémoire",
+      "prendre": "prendre la parole",
+      "parole": "prendre la parole",
+      "conclusion": "la conclusion",
+      "pose": "poser une question",
+      "question": "poser une question",
+      "pertinente": "pertinent",
+      "argument": "l'argument",
+      "convaincant": "convaincant",
+      "vérifié": "vérifier",
+      "note": "la note",
+      "mention": "la mention",
+      "l'appréciation": "l'appréciation",
+      "rigoureux": "rigoureux",
+      "démonstration": "la démonstration"
+    }
+  },
+  {
+    "id": "fr-universite-un-ficus-dans-les-donnees",
+    "language": "fr",
+    "dict": "french-university",
+    "from": "le domaine",
+    "to": "accorder un délai",
+    "title": "Un ficus dans les données",
+    "titleZh": "数据里的一棵榕树",
+    "words": {
+      "faire le point": "总结一下进展，梳理情况（不规则）",
+      "le mémoire": "（本科高年级、硕士）毕业论文",
+      "porter sur": "涉及，以……为主题",
+      "rédiger": "撰写，写（文章）（变位时拼写有变化）",
+      "l'introduction": "引言，导言；引进（阴性）",
+      "être bloqué": "卡住，没有进展（不规则）",
+      "le chapitre": "章",
+      "recueillir": "收集，采集（不规则）",
+      "le questionnaire": "问卷",
+      "le résultat": "结果，成绩",
+      "montrer": "表明，说明；给……看",
+      "le lien": "联系，关系；链接",
+      "relire": "重读，再检查一遍（不规则）",
+      "les données": "数据（阴性复数）",
+      "remarquer": "注意到，发现",
+      "l'échantillon": "样本；样品（阳性）",
+      "fiable": "可靠的",
+      "le retour": "反馈意见；返回",
+      "la problématique": "（论文的）中心问题，研究问题",
+      "la bibliographie": "参考文献，书目",
+      "accorder un délai": "准许延期，宽限",
+      "la première version": "初稿",
+      "le directeur de mémoire": "论文指导老师，导师",
+      "citer": "引用；列举",
+      "la note de bas de page": "脚注"
+    },
+    "text": [
+      [
+        {
+          "en": "Bonjour Madame, je vous écris pour faire le point sur mon mémoire.",
+          "zh": "老师您好，我写信给您，是想梳理一下我毕业论文的进展。"
+        },
+        {
+          "en": "Comme vous le savez, il porte sur les gens qui parlent à leurs plantes.",
+          "zh": "您知道，论文研究的是那些跟自家植物说话的人。"
+        },
+        {
+          "en": "J'ai rédigé l'introduction, mais je suis bloquée au deuxième chapitre.",
+          "zh": "引言我已经写好了，可是在第二章卡住了。"
+        }
+      ],
+      [
+        {
+          "en": "J'ai recueilli soixante réponses grâce à un questionnaire en ligne.",
+          "zh": "我通过一份网上问卷收集了六十份回答。"
+        },
+        {
+          "en": "Les résultats montrent un lien entre l'âge et cette habitude.",
+          "zh": "结果表明，年龄和这种习惯之间有联系。"
+        },
+        {
+          "en": "Mais en relisant les données, j'ai remarqué une réponse étrange.",
+          "zh": "但是重读数据的时候，我注意到一份奇怪的回答。"
+        },
+        {
+          "en": "À la question sur l'âge, une personne a écrit : \"Trois ans, je suis un ficus.\"",
+          "zh": "在年龄那一题，有人写道：“三岁，我是一棵榕树。”"
+        },
+        {
+          "en": "Puis-je le garder dans mon échantillon, ou n'est-il pas assez fiable ?",
+          "zh": "我可以把它留在样本里吗，还是说它不够可靠？"
+        }
+      ],
+      [
+        {
+          "en": "J'aimerais aussi avoir votre retour sur ma problématique et ma bibliographie.",
+          "zh": "我还想听听您对我的研究问题和参考文献的意见。"
+        },
+        {
+          "en": "Pourriez-vous m'accorder un délai d'une semaine pour la première version ?",
+          "zh": "初稿能不能请您宽限我一个星期？"
+        },
+        {
+          "en": "Bien cordialement, Clara Moreau.",
+          "zh": "此致敬礼，克拉拉·莫罗。"
+        }
+      ],
+      [
+        {
+          "en": "La directrice de mémoire a répondu le soir même.",
+          "zh": "导师当天晚上就回信了。"
+        },
+        {
+          "en": "\"Prenez une semaine, gardez le ficus et citez-le dans une note de bas de page.\"",
+          "zh": "“给您一个星期，把榕树留下，并在脚注里引用它。”"
+        },
+        {
+          "en": "\"Le mien ne répond jamais aux questionnaires.\"",
+          "zh": "“我家那棵从来不填问卷。”"
+        }
+      ]
+    ],
+    "forms": {
+      "faire": "faire le point",
+      "point": "faire le point",
+      "porte": "porter sur",
+      "rédigé": "rédiger",
+      "l'introduction": "l'introduction",
+      "bloquée": "être bloqué",
+      "chapitre": "le chapitre",
+      "recueilli": "recueillir",
+      "questionnaire": "le questionnaire",
+      "résultats": "le résultat",
+      "montrent": "montrer",
+      "lien": "le lien",
+      "relisant": "relire",
+      "données": "les données",
+      "remarqué": "remarquer",
+      "échantillon": "l'échantillon",
+      "fiable": "fiable",
+      "retour": "le retour",
+      "problématique": "la problématique",
+      "bibliographie": "la bibliographie",
+      "m'accorder": "accorder un délai",
+      "délai": "accorder un délai",
+      "première": "la première version",
+      "version": "la première version",
+      "directrice": "le directeur de mémoire",
+      "citez-le": "citer",
+      "note": "la note de bas de page",
+      "bas": "la note de bas de page",
+      "page": "la note de bas de page"
+    }
+  }
+]

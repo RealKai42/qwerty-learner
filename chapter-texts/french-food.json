@@ -1,0 +1,408 @@
+[
+  {
+    "id": "fr-cuisine-les-lunettes-oubliees",
+    "language": "fr",
+    "dict": "french-food",
+    "from": "réserver",
+    "to": "la vanille",
+    "title": "Les lunettes oubliées",
+    "titleZh": "忘带的眼镜",
+    "words": {
+      "réserver": "预订；（做菜时）放在一旁备用",
+      "une table pour deux": "两个人的位子",
+      "le bistrot": "小餐馆，小酒馆",
+      "la carte": "菜单；卡片；地图",
+      "vous avez choisi": "您选好了吗（服务员问）",
+      "le serveur": "（餐馆）服务员（阴性词尾 -se）",
+      "je voudrais": "我想要（礼貌说法）",
+      "la soupe à l'oignon": "洋葱汤",
+      "le canard": "鸭肉；鸭子",
+      "je vais prendre": "我要点……",
+      "le tartare": "生拌牛肉，生拌鱼",
+      "bien cuit": "（肉）全熟的；烤透的",
+      "les frites": "薯条（阴性复数）",
+      "la viande": "肉",
+      "cru": "生的",
+      "le steak": "牛排",
+      "saignant": "（牛排）三分熟的，带血的",
+      "l'ardoise": "（写菜名的）小黑板；石板（阴性）",
+      "le dessert": "甜点",
+      "partager": "分享，分（变位时拼写有变化）",
+      "la crème brûlée": "焦糖布丁",
+      "la boule": "（冰激凌的）一球；球",
+      "la glace": "冰激凌；冰；镜子",
+      "la vanille": "香草（荚，甜点用）",
+      "c'était délicieux": "很好吃（饭后说）",
+      "le chef": "主厨；上司，领导",
+      "l'addition": "账单；加法（阴性）",
+      "le pourboire": "小费"
+    },
+    "text": [
+      [
+        {
+          "en": "Paul a réservé une table pour deux dans un petit bistrot.",
+          "zh": "保罗在一家小餐馆订了两个人的位子。"
+        },
+        {
+          "en": "Il invite Lina, mais il a oublié ses lunettes.",
+          "zh": "他请莉娜吃饭，却忘了带眼镜。"
+        },
+        {
+          "en": "Il n'ose pas le dire et regarde la carte en silence.",
+          "zh": "他不敢说出来，一声不吭地看着菜单。"
+        }
+      ],
+      [
+        {
+          "en": "\"Vous avez choisi ?\" demande le serveur.",
+          "zh": "“您二位选好了吗？”服务员问。"
+        },
+        {
+          "en": "\"Je voudrais la soupe à l'oignon, puis le canard\", dit Lina.",
+          "zh": "“我想要洋葱汤，然后要鸭肉。”莉娜说。"
+        },
+        {
+          "en": "\"Et moi, je vais prendre le tartare bien cuit, avec des frites\", annonce Paul.",
+          "zh": "“我呢，我要全熟的生拌牛肉，配薯条。”保罗宣布。"
+        },
+        {
+          "en": "\"Monsieur, le tartare, c'est de la viande crue\", répond le serveur.",
+          "zh": "“先生，生拌牛肉是生肉。”服务员回答。"
+        },
+        {
+          "en": "Paul rougit : \"Alors, un steak saignant, s'il vous plaît.\"",
+          "zh": "保罗脸红了：“那就来一份三分熟的牛排吧。”"
+        }
+      ],
+      [
+        {
+          "en": "Lina éclate de rire : \"Paul, tu tiens la carte à l'envers !\"",
+          "zh": "莉娜大笑起来：“保罗，你把菜单拿倒了！”"
+        },
+        {
+          "en": "Il avoue tout, et elle lui lit l'ardoise des desserts.",
+          "zh": "他全都承认了，于是她把小黑板上的甜点念给他听。"
+        },
+        {
+          "en": "Ils partagent une crème brûlée et une boule de glace à la vanille.",
+          "zh": "他们分着吃了一份焦糖布丁和一球香草冰激凌。"
+        },
+        {
+          "en": "\"C'était délicieux !\" dit Lina au chef.",
+          "zh": "“很好吃！”莉娜对主厨说。"
+        }
+      ],
+      [
+        {
+          "en": "Paul paie l'addition et laisse un billet en pourboire, sans bien le voir.",
+          "zh": "保罗付了账，留下一张钞票当小费，也没看清是多大面额。"
+        },
+        {
+          "en": "Le serveur sourit : \"Merci, monsieur, oubliez vos lunettes plus souvent !\"",
+          "zh": "服务员笑了：“谢谢先生，请您以后多忘几次眼镜！”"
+        }
+      ]
+    ],
+    "forms": {
+      "réservé": "réserver",
+      "table": "une table pour deux",
+      "deux": "une table pour deux",
+      "bistrot": "le bistrot",
+      "carte": "la carte",
+      "avez": "vous avez choisi",
+      "choisi": "vous avez choisi",
+      "serveur": "le serveur",
+      "voudrais": "je voudrais",
+      "soupe": "la soupe à l'oignon",
+      "l'oignon": "la soupe à l'oignon",
+      "canard": "le canard",
+      "vais": "je vais prendre",
+      "prendre": "je vais prendre",
+      "tartare": "le tartare",
+      "cuit": "bien cuit",
+      "frites": "les frites",
+      "viande": "la viande",
+      "crue": "cru",
+      "steak": "le steak",
+      "saignant": "saignant",
+      "l'ardoise": "l'ardoise",
+      "desserts": "le dessert",
+      "partagent": "partager",
+      "crème": "la crème brûlée",
+      "brûlée": "la crème brûlée",
+      "boule": "la boule",
+      "glace": "la glace",
+      "vanille": "la vanille",
+      "c'était": "c'était délicieux",
+      "délicieux": "c'était délicieux",
+      "chef": "le chef",
+      "l'addition": "l'addition",
+      "pourboire": "le pourboire"
+    }
+  },
+  {
+    "id": "fr-cuisine-juste-un-citron",
+    "language": "fr",
+    "dict": "french-food",
+    "from": "le cabillaud",
+    "to": "le vin blanc",
+    "title": "Juste un citron",
+    "titleZh": "只买一个柠檬",
+    "words": {
+      "le marché": "市场，集市",
+      "le citron": "柠檬",
+      "le saumon": "三文鱼，鲑鱼",
+      "la tranche": "片，薄片",
+      "le melon": "甜瓜",
+      "mûr": "（水果）熟的；成熟的",
+      "la framboise": "覆盆子，树莓",
+      "l'abricot": "杏（阳性）",
+      "la fromagerie": "奶酪店",
+      "le comté": "孔泰奶酪（硬质）",
+      "le fromage de chèvre": "山羊奶酪",
+      "recommander": "推荐",
+      "le pain de campagne": "乡村面包",
+      "la noix": "核桃（复数同形）",
+      "le basilic": "罗勒",
+      "la menthe": "薄荷",
+      "l'épice": "香料（阴性）",
+      "l'aubergine": "茄子（阴性）",
+      "la courgette": "西葫芦",
+      "le poivron": "甜椒，彩椒",
+      "l'ail": "大蒜（阳性）",
+      "la ratatouille": "普罗旺斯炖蔬菜",
+      "l'apéritif": "开胃酒；餐前小聚（阳性）",
+      "le vin blanc": "白葡萄酒（复数两部分都加 -s）"
+    },
+    "text": [
+      [
+        {
+          "en": "Dimanche matin, ma sœur m'envoie au marché : \"Achète juste un citron !\"",
+          "zh": "星期天早上，我姐姐让我去市场：“只买一个柠檬！”"
+        },
+        {
+          "en": "C'est pour le saumon de midi, et je suis en retard.",
+          "zh": "是中午配三文鱼用的，而且我已经晚了。"
+        }
+      ],
+      [
+        {
+          "en": "Mais un marchand me tend une tranche de melon.",
+          "zh": "可是一个摊主递给我一片甜瓜。"
+        },
+        {
+          "en": "Il est bien mûr, alors j'en prends deux, avec des framboises et des abricots.",
+          "zh": "瓜熟得正好，我就买了两个，还买了覆盆子和杏。"
+        },
+        {
+          "en": "Plus loin, à la fromagerie, je goûte un comté et un fromage de chèvre.",
+          "zh": "再往前，我在奶酪店尝了一种孔泰奶酪和一种山羊奶酪。"
+        },
+        {
+          "en": "La vendeuse me recommande aussi un pain de campagne aux noix.",
+          "zh": "女售货员还向我推荐了一种核桃乡村面包。"
+        },
+        {
+          "en": "Ça sent bon le basilic, la menthe et les épices !",
+          "zh": "罗勒、薄荷和香料闻起来真香！"
+        },
+        {
+          "en": "Vite, une aubergine, des courgettes, un poivron et de l'ail pour une ratatouille !",
+          "zh": "快，来一个茄子、几个西葫芦、一个甜椒和一些大蒜，做普罗旺斯炖蔬菜！"
+        }
+      ],
+      [
+        {
+          "en": "Une heure plus tard, je rentre avec trois sacs lourds.",
+          "zh": "一个小时后，我提着三个沉沉的袋子回到家。"
+        },
+        {
+          "en": "Ma sœur cherche au fond des sacs : \"Et mon citron ?\"",
+          "zh": "我姐姐在袋子底下翻找：“我的柠檬呢？”"
+        },
+        {
+          "en": "Je regarde mes chaussures sans répondre.",
+          "zh": "我低头看着自己的鞋，没有回答。"
+        }
+      ],
+      [
+        {
+          "en": "À ce moment-là, notre voisin sonne : il vient pour l'apéritif.",
+          "zh": "就在这时，邻居按响了门铃：他是来喝开胃酒的。"
+        },
+        {
+          "en": "Dans une main, il tient une bouteille de vin blanc.",
+          "zh": "他一只手里拿着一瓶白葡萄酒。"
+        },
+        {
+          "en": "Dans l'autre, il a un grand panier : \"Vous aimez les citrons ?\"",
+          "zh": "另一只手里提着一个大篮子：“你们喜欢柠檬吗？”"
+        }
+      ]
+    ],
+    "forms": {
+      "marché": "le marché",
+      "citron": "le citron",
+      "saumon": "le saumon",
+      "tranche": "la tranche",
+      "melon": "le melon",
+      "mûr": "mûr",
+      "framboises": "la framboise",
+      "abricots": "l'abricot",
+      "fromagerie": "la fromagerie",
+      "comté": "le comté",
+      "fromage": "le fromage de chèvre",
+      "chèvre": "le fromage de chèvre",
+      "recommande": "recommander",
+      "pain": "le pain de campagne",
+      "campagne": "le pain de campagne",
+      "noix": "la noix",
+      "basilic": "le basilic",
+      "menthe": "la menthe",
+      "épices": "l'épice",
+      "aubergine": "l'aubergine",
+      "courgettes": "la courgette",
+      "poivron": "le poivron",
+      "l'ail": "l'ail",
+      "ratatouille": "la ratatouille",
+      "l'apéritif": "l'apéritif",
+      "vin": "le vin blanc",
+      "blanc": "le vin blanc"
+    }
+  },
+  {
+    "id": "fr-cuisine-la-quiche-parfaite",
+    "language": "fr",
+    "dict": "french-food",
+    "from": "le sirop",
+    "to": "je ne mange pas de",
+    "title": "La quiche parfaite",
+    "titleZh": "完美的咸挞",
+    "words": {
+      "la recette": "菜谱，做法",
+      "la quiche": "咸挞（鸡蛋、奶油馅）",
+      "préchauffer": "预热",
+      "le four": "烤箱",
+      "étaler": "擀开，摊开；抹",
+      "la pâte": "面团，面糊；（复数）面食",
+      "le moule": "模具，烤模",
+      "émincer": "切成薄片（变位时拼写有变化）",
+      "l'oignon": "洋葱（阳性）",
+      "le poireau": "韭葱（复数 -x）",
+      "faire revenir": "用油煸炒至上色",
+      "le beurre": "黄油",
+      "les lardons": "咸猪肉丁，培根丁（阳性复数）",
+      "le saladier": "大碗，沙拉盆",
+      "battre": "搅打（蛋等）；打败（不规则）",
+      "l'œuf": "蛋，鸡蛋（阳性）",
+      "la crème fraîche": "（略酸的）鲜奶油",
+      "ajouter": "添加；补充说",
+      "le fromage": "奶酪",
+      "râpé": "擦成丝的",
+      "la pincée": "一小撮",
+      "le sel": "盐",
+      "enfourner": "放进烤箱",
+      "la boulangerie": "面包店",
+      "goûter": "品尝",
+      "la croûte": "（面包、奶酪的）外皮，硬壳",
+      "croustillant": "酥脆的"
+    },
+    "text": [
+      [
+        {
+          "en": "Samedi, Hugo a invité à déjeuner les parents de Léa, sa copine.",
+          "zh": "星期六，雨果请女朋友莱娅的父母来吃午饭。"
+        },
+        {
+          "en": "Il a choisi une recette de quiche facile.",
+          "zh": "他选了一个简单的咸挞菜谱。"
+        }
+      ],
+      [
+        {
+          "en": "D'abord, il a préchauffé le four et étalé la pâte dans un moule.",
+          "zh": "他先预热了烤箱，把面团摊开铺进模具里。"
+        },
+        {
+          "en": "Ensuite, il a émincé un oignon et deux poireaux.",
+          "zh": "接着，他把一个洋葱和两根韭葱切成薄片。"
+        },
+        {
+          "en": "Il les a fait revenir dans du beurre avec des lardons.",
+          "zh": "他用黄油把它们和咸猪肉丁一起煸炒。"
+        },
+        {
+          "en": "Dans un saladier, il a battu trois œufs avec de la crème fraîche.",
+          "zh": "他在大碗里把三个鸡蛋和鲜奶油一起打散。"
+        },
+        {
+          "en": "Il a ajouté du fromage râpé et une pincée de sel.",
+          "zh": "他加了奶酪丝和一小撮盐。"
+        },
+        {
+          "en": "Puis il a enfourné sa quiche et s'est allongé cinq minutes.",
+          "zh": "然后他把咸挞放进烤箱，躺下歇五分钟。"
+        }
+      ],
+      [
+        {
+          "en": "Une heure plus tard, une odeur bizarre l'a réveillé : la quiche était noire !",
+          "zh": "一个小时后，一股怪味把他熏醒了：咸挞全黑了！"
+        },
+        {
+          "en": "Il a couru à la boulangerie d'en bas et en a acheté une autre.",
+          "zh": "他跑到楼下的面包店，另买了一个。"
+        }
+      ],
+      [
+        {
+          "en": "À table, la mère de Léa a goûté sa part et a souri.",
+          "zh": "饭桌上，莱娅的妈妈尝了自己那一块，笑了。"
+        },
+        {
+          "en": "\"Bravo, Hugo, la croûte est bien croustillante.\"",
+          "zh": "“真棒，雨果，外皮很酥脆。”"
+        },
+        {
+          "en": "\"Je la connais bien, cette quiche.\"",
+          "zh": "“这个咸挞我很熟悉。”"
+        },
+        {
+          "en": "\"Depuis lundi, je travaille à la boulangerie d'en bas !\"",
+          "zh": "“从星期一起，我就在楼下的面包店上班！”"
+        }
+      ]
+    ],
+    "forms": {
+      "recette": "la recette",
+      "quiche": "la quiche",
+      "préchauffé": "préchauffer",
+      "four": "le four",
+      "étalé": "étaler",
+      "pâte": "la pâte",
+      "moule": "le moule",
+      "émincé": "émincer",
+      "oignon": "l'oignon",
+      "poireaux": "le poireau",
+      "fait": "faire revenir",
+      "revenir": "faire revenir",
+      "beurre": "le beurre",
+      "lardons": "les lardons",
+      "saladier": "le saladier",
+      "battu": "battre",
+      "œufs": "l'œuf",
+      "crème": "la crème fraîche",
+      "fraîche": "la crème fraîche",
+      "ajouté": "ajouter",
+      "fromage": "le fromage",
+      "râpé": "râpé",
+      "pincée": "la pincée",
+      "sel": "le sel",
+      "enfourné": "enfourner",
+      "boulangerie": "la boulangerie",
+      "goûté": "goûter",
+      "croûte": "la croûte",
+      "croustillante": "croustillant"
+    }
+  }
+]

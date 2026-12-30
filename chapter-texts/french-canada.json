@@ -1,0 +1,391 @@
+[
+  {
+    "id": "fr-canada-la-guerre-du-thermostat",
+    "language": "fr",
+    "dict": "french-canada",
+    "from": "immigrer",
+    "to": "chialer",
+    "title": "La guerre du thermostat",
+    "titleZh": "温控器之战",
+    "words": {
+      "le coloc": "室友，合租的人（口语；阳性，阴性同形）",
+      "le quatre et demie": "两室一厅的公寓（魁北克；四间房加一个浴室）",
+      "chauffé": "含暖气费的；有暖气的",
+      "le duplex": "上下两户的房子（魁北克；法国指复式公寓）（复数同形）",
+      "le loyer": "房租",
+      "le thermostat": "温控器",
+      "les combines": "（冬天贴身穿的）长内衣裤（魁北克口语；阴性复数）",
+      "le chandail": "毛衣，上衣（魁北克；法国说 pull）（复数 -s）",
+      "les bas": "袜子（魁北克；法国说 chaussettes）（阳性复数）",
+      "la sécheuse": "烘干机（魁北克；法国用另一个词）",
+      "les gougounes": "人字拖（魁北克口语；法国说 tongs）（阴性复数）",
+      "le divan": "沙发（魁北克；法国说 canapé）",
+      "la crème glacée": "冰激凌（加拿大；法国只用一个词）",
+      "le dépanneur": "便利店（魁北克；法国指修理工）",
+      "tanné": "受够了的，厌烦的（+ de）（魁北克口语；法国说 en avoir marre）",
+      "la chaufferette": "小型电暖器，暖风机（魁北克）",
+      "dispendieux": "昂贵的（魁北克日常常用；法国说 cher）（阴性词尾 -se；阳性复数同形）",
+      "le bain": "浴缸（魁北克；法国说 baignoire）；洗澡",
+      "barrer la porte": "锁门（魁北克；法国说 fermer à clé）",
+      "niaiseux": "傻的（魁北克口语；阴性词尾 -se；法国说 bête）",
+      "placoter": "闲聊（魁北克口语）",
+      "se chicaner": "吵架（魁北克；法国说 se disputer）（复合过去时用 être）",
+      "présentement": "目前，现在（魁北克；法国说 en ce moment）",
+      "chialer": "抱怨，发牢骚（魁北克口语；法国说 râler）"
+    },
+    "text": [
+      [
+        {
+          "en": "Inès et son coloc Théo louent un quatre et demie chauffé, en haut d'un duplex.",
+          "zh": "伊内丝和室友泰奥租了一套含暖气费的两室一厅，在一栋两户房的楼上。"
+        },
+        {
+          "en": "Le loyer est raisonnable, mais il y a un problème : le thermostat.",
+          "zh": "房租合理，但是有一个问题：温控器。"
+        },
+        {
+          "en": "Inès a froid et le monte.",
+          "zh": "伊内丝觉得冷，就把它调高。"
+        },
+        {
+          "en": "Théo a chaud et le baisse.",
+          "zh": "泰奥觉得热，就把它调低。"
+        }
+      ],
+      [
+        {
+          "en": "Elle porte des combines, un gros chandail et des bas sortis de la sécheuse.",
+          "zh": "她穿着长内衣裤、厚毛衣和刚从烘干机里拿出来的袜子。"
+        },
+        {
+          "en": "Lui, en gougounes sur le divan, il mange de la crème glacée du dépanneur.",
+          "zh": "他呢，穿着人字拖坐在沙发上，吃便利店买的冰激凌。"
+        },
+        {
+          "en": "\"Je suis tannée, je vais acheter une chaufferette !\" crie Inès.",
+          "zh": "“我受够了，我要去买个小暖风机！”伊内丝喊道。"
+        },
+        {
+          "en": "\"C'est dispendieux, prends un bain chaud !\" répond Théo.",
+          "zh": "“那个很贵，去泡个热水澡吧！”泰奥回答。"
+        },
+        {
+          "en": "Un soir, elle barre la porte, puis colle un papier sur le thermostat.",
+          "zh": "一天晚上，她锁好门，然后在温控器上贴了张纸。"
+        },
+        {
+          "en": "Théo lit \"Ne pas toucher !\" et écrit dessous : \"C'est niaiseux !\"",
+          "zh": "泰奥看到“请勿触摸！”，在下面写道：“真傻！”"
+        }
+      ],
+      [
+        {
+          "en": "Le lendemain, la propriétaire monte placoter et voit le papier.",
+          "zh": "第二天，女房东上楼来闲聊，看见了那张纸。"
+        },
+        {
+          "en": "\"Vous vous chicanez pour ça ?\" demande-t-elle en riant.",
+          "zh": "“你们就为这个吵架？”她笑着问。"
+        },
+        {
+          "en": "\"Il ne marche plus depuis cinq ans, je règle tout de chez moi !\"",
+          "zh": "“它五年前就不管用了，全是我在自己家里调的！”"
+        },
+        {
+          "en": "Depuis, la paix est revenue : présentement, ils chialent ensemble contre elle.",
+          "zh": "从那以后，和平恢复了：目前，他们俩一起抱怨她。"
+        }
+      ]
+    ],
+    "forms": {
+      "coloc": "le coloc",
+      "quatre": "le quatre et demie",
+      "demie": "le quatre et demie",
+      "chauffé": "chauffé",
+      "duplex": "le duplex",
+      "loyer": "le loyer",
+      "thermostat": "le thermostat",
+      "combines": "les combines",
+      "chandail": "le chandail",
+      "bas": "les bas",
+      "sécheuse": "la sécheuse",
+      "gougounes": "les gougounes",
+      "divan": "le divan",
+      "crème": "la crème glacée",
+      "glacée": "la crème glacée",
+      "dépanneur": "le dépanneur",
+      "tannée": "tanné",
+      "chaufferette": "la chaufferette",
+      "dispendieux": "dispendieux",
+      "bain": "le bain",
+      "barre": "barrer la porte",
+      "niaiseux": "niaiseux",
+      "placoter": "placoter",
+      "chicanez": "se chicaner",
+      "présentement": "présentement",
+      "chialent": "chialer"
+    }
+  },
+  {
+    "id": "fr-canada-sous-la-neige",
+    "language": "fr",
+    "dict": "french-canada",
+    "from": "le bail",
+    "to": "la glace noire",
+    "title": "Sous la neige",
+    "titleZh": "雪下面的车",
+    "words": {
+      "la bordée de neige": "一场大雪（魁北克）",
+      "déneiger": "清除……上的雪（变位时拼写有变化）",
+      "le char": "汽车（魁北克口语；法国说 voiture）",
+      "le quart de travail": "班次（加拿大）",
+      "le manteau d'hiver": "冬天的厚大衣，羽绒服",
+      "la tuque": "毛线帽（加拿大；法国说 bonnet）",
+      "les mitaines": "连指手套（加拿大；法国说 moufles）（阴性复数）",
+      "les bottes d'hiver": "冬靴，雪地靴（阴性复数）",
+      "le facteur vent": "风寒效应（刮风时更低的体感温度）（加拿大）",
+      "frette": "特别冷的（魁北克口语）",
+      "le banc de neige": "（风吹成或铲成的）雪堆（魁北克；法国说 congère）",
+      "la pelle": "铲子，雪铲",
+      "pelleter": "（用铲子）铲雪（变位时拼写有变化）",
+      "la charrue": "铲雪车（魁北克口语；法国说 chasse-neige）；犁",
+      "l'auto": "汽车（魁北克日常常用）（阴性）",
+      "la galerie": "（房子外面的）门廊，长阳台（魁北克）；画廊",
+      "fin": "和气的，好心的（魁北克；阴性 -e；法国说 gentil）",
+      "gêné": "害羞的，不好意思的（魁北克常用；法国说 timide）",
+      "bienvenue": "不客气（魁北克；法国说 de rien）；欢迎",
+      "la souffleuse": "吹雪机，抛雪车（魁北克；法国说 fraise à neige）",
+      "geler": "冻，很冷；结冰（变位时拼写有变化）",
+      "embarquer": "上车（魁北克；法国说 monter）",
+      "la job": "工作（魁北克口语，阴性；法国作阳性）",
+      "la glace noire": "黑冰（路面上看不见的薄冰）"
+    },
+    "text": [
+      [
+        {
+          "en": "Cette nuit, une bordée de neige est tombée.",
+          "zh": "昨夜下了一场大雪。"
+        },
+        {
+          "en": "À six heures, Hugo doit déneiger son char avant son quart de travail.",
+          "zh": "早上六点，雨果得赶在上班之前清掉车上的雪。"
+        },
+        {
+          "en": "Il met son manteau d'hiver, sa tuque, ses mitaines et ses bottes d'hiver.",
+          "zh": "他穿上冬大衣和雪地靴，戴上毛线帽和连指手套。"
+        },
+        {
+          "en": "Avec le facteur vent, il fait moins trente : c'est frette !",
+          "zh": "算上风寒效应，有零下三十度：真是冷死了！"
+        }
+      ],
+      [
+        {
+          "en": "Dans la rue, Hugo ne voit que des bancs de neige.",
+          "zh": "街上，雨果只看得见一个个雪堆。"
+        },
+        {
+          "en": "Il prend sa pelle et pellette longtemps, mais la charrue passe et remet tout.",
+          "zh": "他拿起雪铲，铲了很久，可是铲雪车一过，又把雪全堆了回来。"
+        },
+        {
+          "en": "Il recommence, et enfin il voit la couleur de l'auto : elle est rouge.",
+          "zh": "他从头再来，终于看见了车的颜色：是红的。"
+        },
+        {
+          "en": "Le char d'Hugo est bleu.",
+          "zh": "雨果的车是蓝的。"
+        }
+      ],
+      [
+        {
+          "en": "Sa voisine sort sur la galerie : \"Merci pour mon auto, tu es fin !\"",
+          "zh": "女邻居走到门廊上：“谢谢你清了我的车，你人真好！”"
+        },
+        {
+          "en": "Hugo est gêné, mais il répond : \"Bienvenue !\"",
+          "zh": "雨果很不好意思，但还是回答：“不客气！”"
+        },
+        {
+          "en": "Elle va chercher sa souffleuse et dégage le char bleu en dix minutes.",
+          "zh": "她去推来自己的吹雪机，十分钟就把蓝车清了出来。"
+        }
+      ],
+      [
+        {
+          "en": "Hélas, il ne part pas : le moteur est gelé.",
+          "zh": "可惜车打不着火：发动机冻住了。"
+        },
+        {
+          "en": "\"Embarque, je te dépose à la job !\" dit-elle.",
+          "zh": "“上车，我送你去上班！”她说。"
+        },
+        {
+          "en": "\"Mais attache-toi bien, il y a de la glace noire.\"",
+          "zh": "“不过系好安全带，路上有黑冰。”"
+        },
+        {
+          "en": "Finalement, Hugo a déneigé la bonne auto !",
+          "zh": "说到底，雨果清的正是该清的那辆车！"
+        }
+      ]
+    ],
+    "forms": {
+      "bordée": "la bordée de neige",
+      "déneiger": "déneiger",
+      "char": "le char",
+      "quart": "le quart de travail",
+      "travail": "le quart de travail",
+      "manteau": "le manteau d'hiver",
+      "tuque": "la tuque",
+      "mitaines": "les mitaines",
+      "bottes": "les bottes d'hiver",
+      "facteur": "le facteur vent",
+      "vent": "le facteur vent",
+      "frette": "frette",
+      "bancs": "le banc de neige",
+      "pelle": "la pelle",
+      "pellette": "pelleter",
+      "charrue": "la charrue",
+      "l'auto": "l'auto",
+      "galerie": "la galerie",
+      "fin": "fin",
+      "gêné": "gêné",
+      "bienvenue": "bienvenue",
+      "souffleuse": "la souffleuse",
+      "gelé": "geler",
+      "embarque": "embarquer",
+      "job": "la job",
+      "glace": "la glace noire",
+      "noire": "la glace noire"
+    }
+  },
+  {
+    "id": "fr-canada-a-quelle-heure-le-diner",
+    "language": "fr",
+    "dict": "french-canada",
+    "from": "l'avis de cotisation",
+    "to": "l'orignal",
+    "title": "À quelle heure, le dîner ?",
+    "titleZh": "dîner 是几点？",
+    "words": {
+      "le nouvel arrivant": "新来的移民（阴性两个词都要变；复数第一个词也要变）",
+      "la francisation": "移民法语课（魁北克）；法语化",
+      "le courriel": "电子邮件（加拿大；法国多说 mail）",
+      "l'organisme communautaire": "社区服务机构（阳性）（法国说 association）",
+      "la fin de semaine": "周末（加拿大；法国用英语词）",
+      "le dîner": "午饭（魁北克、比利时等；法国指晚饭）",
+      "avoir hâte": "迫不及待，盼着（+ de）",
+      "jaser": "聊天（魁北克；法国说 bavarder 或 discuter）",
+      "le Québécois": "魁北克人（阴性 -e；阳性复数同形）",
+      "le bleuet": "蓝莓（加拿大；法国说 myrtille，这个词指矢车菊）",
+      "le bénévole": "义工，志愿者（阳性，阴性同形）",
+      "la vadrouille": "拖把（魁北克；法国说 serpillière 或 balai à franges）",
+      "le déjeuner": "早饭（魁北克、比利时等；法国指午饭）",
+      "le souper": "晚饭（魁北克；法国说 dîner）",
+      "c'est correct": "没关系，可以（魁北克；法国说 ça va 或 pas de problème）",
+      "la chaudière": "桶，水桶（魁北克；法国说 seau，这个词指锅炉）",
+      "le texto": "手机短信",
+      "la gang": "一群朋友（魁北克口语；法国说 bande）",
+      "à soir": "今晚（魁北克口语；法国第一个词用 ce）",
+      "les croustilles": "薯片（魁北克；法国说 chips）（阴性复数）",
+      "la tourtière": "肉馅饼（魁北克，圣诞节常吃）",
+      "le pâté chinois": "肉末玉米土豆泥（魁北克家常菜）",
+      "pas pire": "还不错（魁北克口语；法国说 pas mal）",
+      "pantoute": "一点也不（魁北克口语，多放在句末）"
+    },
+    "text": [
+      [
+        {
+          "en": "Lan, une nouvelle arrivante venue de Chine, suivait un cours de francisation.",
+          "zh": "小兰是从中国来的新移民，在上移民法语课。"
+        },
+        {
+          "en": "Un jour, elle a reçu un courriel d'un organisme communautaire.",
+          "zh": "有一天，她收到一家社区机构的电子邮件。"
+        },
+        {
+          "en": "\"Cette fin de semaine, venez à notre grand dîner !\"",
+          "zh": "“这个周末，来参加我们盛大的 dîner 吧！”"
+        },
+        {
+          "en": "Lan avait hâte de jaser avec des Québécois.",
+          "zh": "小兰盼着跟魁北克人聊聊天。"
+        }
+      ],
+      [
+        {
+          "en": "Samedi, à dix-huit heures, elle est arrivée avec une tarte aux bleuets.",
+          "zh": "星期六下午六点，她带着一个蓝莓挞到了。"
+        },
+        {
+          "en": "La salle était vide, et Gilles, un bénévole, passait la vadrouille.",
+          "zh": "大厅空荡荡的，义工吉勒正在拖地。"
+        },
+        {
+          "en": "\"Ici, le dîner, c'est à midi\", lui a-t-il expliqué.",
+          "zh": "“在这里，dîner 是中午吃的。”他向她解释。"
+        },
+        {
+          "en": "\"Le matin, c'est le déjeuner, et le soir, c'est le souper.\"",
+          "zh": "“早上吃的叫 déjeuner，晚上吃的叫 souper。”"
+        },
+        {
+          "en": "Lan est devenue toute rouge.",
+          "zh": "小兰满脸通红。"
+        }
+      ],
+      [
+        {
+          "en": "\"C'est correct, reste !\" a dit Gilles en posant sa chaudière.",
+          "zh": "“没关系，留下吧！”吉勒放下水桶说。"
+        },
+        {
+          "en": "Il a envoyé un texto à toute la gang : \"On mange ici à soir !\"",
+          "zh": "他给那一大帮朋友发了条短信：“今晚在这儿吃饭！”"
+        },
+        {
+          "en": "Une heure plus tard, il y avait des croustilles, une tourtière et un énorme pâté chinois.",
+          "zh": "一个小时后，有了薯片、肉馅饼，还有一大份“中国馅饼”。"
+        }
+      ],
+      [
+        {
+          "en": "Lan a goûté le pâté, très curieuse.",
+          "zh": "小兰非常好奇，尝了尝这个馅饼。"
+        },
+        {
+          "en": "\"C'est pas pire, a-t-elle dit, mais ce n'est pas chinois pantoute !\"",
+          "zh": "“还不错，”她说，“可是一点也不中国！”"
+        }
+      ]
+    ],
+    "forms": {
+      "nouvelle": "le nouvel arrivant",
+      "arrivante": "le nouvel arrivant",
+      "francisation": "la francisation",
+      "courriel": "le courriel",
+      "organisme": "l'organisme communautaire",
+      "communautaire": "l'organisme communautaire",
+      "fin": "la fin de semaine",
+      "semaine": "la fin de semaine",
+      "dîner": "le dîner",
+      "hâte": "avoir hâte",
+      "jaser": "jaser",
+      "québécois": "le Québécois",
+      "bleuets": "le bleuet",
+      "bénévole": "le bénévole",
+      "vadrouille": "la vadrouille",
+      "déjeuner": "le déjeuner",
+      "souper": "le souper",
+      "correct": "c'est correct",
+      "chaudière": "la chaudière",
+      "texto": "le texto",
+      "gang": "la gang",
+      "croustilles": "les croustilles",
+      "tourtière": "la tourtière",
+      "pire": "pas pire",
+      "pantoute": "pantoute"
+    }
+  }
+]

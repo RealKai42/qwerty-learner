@@ -2734,9 +2734,161 @@
       "name": "German for High School",
       "description": "Words that the German curriculum of Chinese high schools requires, with Chinese translations and an example sentence for each"
     },
+    "french-common": {
+      "name": "Common French Words",
+      "description": "1,888 common French words, with Chinese translations and an example sentence for each"
+    },
+    "french-advanced-1": {
+      "name": "French Words after the Basics 1",
+      "description": "1,538 words to learn after the common ones, the more frequent first, with Chinese translations and an example sentence for each"
+    },
+    "french-advanced-2": {
+      "name": "French Words after the Basics 2",
+      "description": "1,516 words from news and novels, the more frequent first, with Chinese translations and an example sentence for each"
+    },
+    "french-conjugation": {
+      "name": "French Verb Forms",
+      "description": "523 forms of common verbs that are easy to get wrong, grouped by tense, with an example sentence for each"
+    },
+    "french-verb-prepositions": {
+      "name": "French Verbs with Prepositions",
+      "description": "Which verbs take à and which take de: 342 patterns, with an example sentence for each"
+    },
+    "french-connectors": {
+      "name": "French Connectors",
+      "description": "266 words and phrases to link, concede and conclude in essays and talks, with an example sentence for each"
+    },
+    "french-expressions": {
+      "name": "French Idioms",
+      "description": "277 everyday idioms that do not mean what they say, with an example sentence for each"
+    },
+    "french-colloquial": {
+      "name": "Colloquial French",
+      "description": "288 words from chats with friends that textbooks seldom teach, with an example sentence for each"
+    },
+    "french-false-friends": {
+      "name": "French Words That Look English",
+      "description": "258 words that look like English ones but differ in meaning or spelling, with an example sentence for each"
+    },
+    "french-genders": {
+      "name": "French Nouns and Their Genders",
+      "description": "417 nouns grouped by the rules of their endings and the exceptions, typed with their article, with an example sentence for each"
+    },
+    "french-travel": {
+      "name": "French for Travel",
+      "description": "331 words and phrases for airports, trains, hotels, directions and shops, with an example sentence for each"
+    },
+    "french-food": {
+      "name": "French for Food and Cooking",
+      "description": "335 words for menus, ordering, groceries and recipes, with an example sentence for each"
+    },
+    "french-settling": {
+      "name": "Settling in France",
+      "description": "344 words for enrolling, renting, banking and residence permits, with an example sentence for each"
+    },
+    "french-health": {
+      "name": "French for Health",
+      "description": "328 words for the body, symptoms, appointments, tests and medicine, with an example sentence for each"
+    },
+    "french-work": {
+      "name": "French for Work",
+      "description": "367 words for applications, interviews, meetings, e-mails and contracts, with an example sentence for each"
+    },
+    "french-canada": {
+      "name": "French in Canada",
+      "description": "330 words for immigration, work and life in Quebec, with notes on what is different in France and an example sentence for each"
+    },
+    "french-university": {
+      "name": "French for University",
+      "description": "323 words for lectures, discussions, research, theses and defences, with an example sentence for each"
+    },
+    "french-home": {
+      "name": "French around the House",
+      "description": "356 words for furniture, the kitchen, the bathroom, stationery, cleaning and children, with an example sentence for each"
+    },
+    "french-news": {
+      "name": "French in the News",
+      "description": "379 words from news about elections, justice, the economy, the environment and disasters, with an example sentence for each"
+    },
     "french-gaozhong": {
       "name": "French for High School",
       "description": "Words that the French curriculum of Chinese high schools requires, with Chinese translations and an example sentence for each"
+    },
+    "spanish-common": {
+      "name": "Common Spanish Words",
+      "description": "2,864 common Spanish words, with Chinese translations and an example sentence for each"
+    },
+    "spanish-advanced-1": {
+      "name": "Spanish Words after the Basics 1",
+      "description": "1,711 words to learn after the common ones, the more frequent first, with Chinese translations and an example sentence for each"
+    },
+    "spanish-advanced-2": {
+      "name": "Spanish Words after the Basics 2",
+      "description": "1,596 words from news and novels, the more frequent first, with Chinese translations and an example sentence for each"
+    },
+    "spanish-conjugation": {
+      "name": "Spanish Verb Forms",
+      "description": "521 forms of common verbs that are easy to get wrong, grouped by tense, with an example sentence for each"
+    },
+    "spanish-verb-prepositions": {
+      "name": "Spanish Verbs with Prepositions",
+      "description": "Which verbs take a, de, en or con: 354 patterns, with an example sentence for each"
+    },
+    "spanish-connectors": {
+      "name": "Spanish Connectors",
+      "description": "268 words and phrases to link, concede and conclude in essays and talks, with an example sentence for each"
+    },
+    "spanish-expressions": {
+      "name": "Spanish Idioms",
+      "description": "275 everyday idioms that do not mean what they say, with an example sentence for each"
+    },
+    "spanish-colloquial": {
+      "name": "Colloquial Spanish",
+      "description": "296 words from chats with friends in Spain, with an example sentence for each"
+    },
+    "spanish-false-friends": {
+      "name": "Spanish Words That Look English",
+      "description": "259 words that look like English ones but differ in meaning or spelling, with an example sentence for each"
+    },
+    "spanish-genders": {
+      "name": "Spanish Nouns: Genders and Plurals",
+      "description": "333 nouns grouped by the rules of their endings and the exceptions, typed with their article, with an example sentence for each"
+    },
+    "spanish-latin-america": {
+      "name": "Latin American Spanish",
+      "description": "303 words that are different from those in Spain, with notes on where they are used and an example sentence for each"
+    },
+    "spanish-travel": {
+      "name": "Spanish for Travel",
+      "description": "323 words and phrases for airports, trains, hotels, directions and shops, with an example sentence for each"
+    },
+    "spanish-food": {
+      "name": "Spanish for Food and Cooking",
+      "description": "330 words for menus, ordering, groceries and recipes, with an example sentence for each"
+    },
+    "spanish-settling": {
+      "name": "Settling in Spain",
+      "description": "341 words for enrolling, renting, banking and residence permits, with an example sentence for each"
+    },
+    "spanish-health": {
+      "name": "Spanish for Health",
+      "description": "330 words for the body, symptoms, appointments, tests and medicine, with an example sentence for each"
+    },
+    "spanish-business": {
+      "name": "Spanish for Business",
+      "description": "386 words for quotes, orders, shipping, payments, meetings and trade fairs, with an example sentence for each"
+    },
+    "spanish-university": {
+      "name": "Spanish for University",
+      "description": "342 words for lectures, discussions, research, theses and defences, with an example sentence for each"
+    },
+    "spanish-home": {
+      "name": "Spanish around the House",
+      "description": "355 words for furniture, the kitchen, the bathroom, stationery, cleaning and children, with an example sentence for each"
+    },
+    "spanish-news": {
+      "name": "Spanish in the News",
+      "description": "384 words from news about elections, justice, the economy, the environment and disasters, with an example sentence for each"
     },
     "spanish-gaozhong": {
       "name": "Spanish for High School",
@@ -3387,6 +3539,8 @@
     }
   },
   "shelves": {
+    "西班牙语进阶词": "Spanish words after the basics",
+    "法语进阶词": "French words after the basics",
     "生活": "Everyday life",
     "学习和工作": "Study and work",
     "词汇和变化": "Words and forms",

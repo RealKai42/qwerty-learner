@@ -1,0 +1,1016 @@
+[
+  {
+    "id": "es-avanzado1-la-calabaza-de-dona-elvira",
+    "language": "es",
+    "dict": "spanish-advanced-1",
+    "from": "leal",
+    "to": "el trofeo",
+    "title": "La calabaza de doña Elvira",
+    "titleZh": "埃尔薇拉太太的南瓜",
+    "words": {
+      "avergonzado": "羞愧的，难为情的",
+      "el cachorro": "小狗，幼兽（阴性 -a）",
+      "la valla": "围栏，栅栏；（田径）栏架",
+      "arrasar": "夷平，摧毁；大获全胜",
+      "evidentemente": "显然",
+      "la calabaza": "南瓜",
+      "el balón": "（足球、篮球等大的）球（复数 -es，不带重音符号）",
+      "el césped": "草坪",
+      "estrellarse": "（猛烈）撞上，撞毁（+ contra）",
+      "el poste": "杆，柱子；球门柱",
+      "regar": "浇（水），浇灌（现在时 e 变 ie；变位时拼写有变化）",
+      "amoroso": "爱情的；深情的，慈爱的",
+      "descuidado": "粗心的；邋遢的；疏于照管的",
+      "la terraza": "露天座位；露台",
+      "la tele": "（口语）电视",
+      "la reparación": "修理，维修（复数 -es，不带重音符号）",
+      "sembrar": "播种（现在时 e 变 ie）",
+      "la tinta": "墨水",
+      "el cómplice": "同谋，共犯（阳性，阴性同形）；默契的",
+      "la sinceridad": "真诚，坦率",
+      "el aprecio": "敬重，喜爱",
+      "el recado": "口信，留言；跑腿的事",
+      "el fragmento": "片段；碎片",
+      "francamente": "坦率地说，老实说；坦率地",
+      "la creatividad": "创造力",
+      "el trofeo": "奖杯，战利品"
+    },
+    "text": [
+      [
+        {
+          "en": "Estimada doña Elvira: le escribo muy avergonzado.",
+          "zh": "尊敬的埃尔薇拉太太：我十分羞愧地给您写这封信。"
+        },
+        {
+          "en": "Ayer mi cachorro rompió su valla y arrasó su huerto.",
+          "zh": "昨天，我的小狗弄坏了您家的围栏，把您的菜园糟蹋得一塌糊涂。"
+        },
+        {
+          "en": "Evidentemente, confundió la calabaza del concurso con un balón.",
+          "zh": "显然，它把参赛的南瓜当成了球。"
+        },
+        {
+          "en": "La empujó por el césped hasta que se estrelló contra un poste.",
+          "zh": "它推着南瓜滚过草坪，直到南瓜撞上了一根柱子。"
+        },
+        {
+          "en": "Sé que usted la regaba cada día y le decía palabras amorosas.",
+          "zh": "我知道您每天给它浇水，还对它说些充满爱意的话。"
+        }
+      ],
+      [
+        {
+          "en": "Yo fui descuidado: lo dejé solo en la terraza y me puse a ver la tele.",
+          "zh": "是我粗心大意：我把它独自留在露台上，自己看起电视来了。"
+        },
+        {
+          "en": "Pagaré la reparación de la valla y le ayudaré a sembrar otras calabazas.",
+          "zh": "我会付围栏的修理费，还会帮您再种些南瓜。"
+        },
+        {
+          "en": "Junto a mi firma verá una huella de tinta: es la del cómplice.",
+          "zh": "在我的签名旁边，您会看到一个墨水印：那是同伙的爪印。"
+        },
+        {
+          "en": "Él también le pide perdón, aunque sin mucha sinceridad.",
+          "zh": "它也向您道歉，虽然不太真诚。"
+        },
+        {
+          "en": "Con todo mi aprecio, Hugo.",
+          "zh": "怀着我全部的敬意，乌戈。"
+        }
+      ],
+      [
+        {
+          "en": "Posdata: acabo de recibir su recado y no me lo creo.",
+          "zh": "又及：我刚收到您的口信，简直不敢相信。"
+        },
+        {
+          "en": "¿De verdad ha presentado los fragmentos como escultura y ha ganado?",
+          "zh": "您真的把那些碎块当成雕塑拿去参赛，还赢了？"
+        },
+        {
+          "en": "Francamente, admiro su creatividad.",
+          "zh": "说实话，我佩服您的创造力。"
+        },
+        {
+          "en": "Mi perro pregunta cuándo le toca el trofeo.",
+          "zh": "我的狗问，什么时候轮到它捧奖杯。"
+        }
+      ]
+    ],
+    "forms": {
+      "avergonzado": "avergonzado",
+      "cachorro": "el cachorro",
+      "valla": "la valla",
+      "arrasó": "arrasar",
+      "evidentemente": "evidentemente",
+      "calabaza": "la calabaza",
+      "balón": "el balón",
+      "césped": "el césped",
+      "estrelló": "estrellarse",
+      "poste": "el poste",
+      "regaba": "regar",
+      "amorosas": "amoroso",
+      "descuidado": "descuidado",
+      "terraza": "la terraza",
+      "tele": "la tele",
+      "reparación": "la reparación",
+      "sembrar": "sembrar",
+      "tinta": "la tinta",
+      "cómplice": "el cómplice",
+      "sinceridad": "la sinceridad",
+      "aprecio": "el aprecio",
+      "recado": "el recado",
+      "fragmentos": "el fragmento",
+      "francamente": "francamente",
+      "creatividad": "la creatividad",
+      "trofeo": "el trofeo"
+    }
+  },
+  {
+    "id": "es-avanzado1-el-vecino-que-duerme-cabeza-abajo",
+    "language": "es",
+    "dict": "spanish-advanced-1",
+    "from": "la paliza",
+    "to": "acostado",
+    "title": "El vecino que duerme cabeza abajo",
+    "titleZh": "倒挂着睡觉的邻居",
+    "words": {
+      "injusto": "不公平的，不公正的",
+      "el murciélago": "蝙蝠",
+      "peludo": "多毛的，毛茸茸的",
+      "resistente": "有抵抗力的，耐用的（+ a）",
+      "habitualmente": "通常，平时",
+      "la cueva": "洞穴，山洞",
+      "abandonado": "废弃的，被遗弃的",
+      "el insecto": "昆虫",
+      "agudo": "尖锐的；敏锐的；（重音）在末音节的",
+      "la presa": "猎物；水坝",
+      "diminuto": "极小的，微小的",
+      "veloz": "快速的，敏捷的（复数词尾 -ces）",
+      "la hembra": "雌性动物；女性",
+      "la cría": "幼崽；饲养",
+      "la creencia": "信念，看法；信仰",
+      "chupar": "吮，吸，舔",
+      "lamer": "舔",
+      "la objeción": "异议，反对意见（复数 -es，不带重音符号）",
+      "educado": "有礼貌的，有教养的",
+      "mudo": "哑的；沉默的，说不出话的；哑巴（阴性 -a）",
+      "la cortina": "窗帘，帘子",
+      "pegado": "紧挨着的；粘住的（+ a）",
+      "el huésped": "（旅馆或家中的）客人，房客（阳性，阴性同形）",
+      "acostado": "躺在床上的，已睡下的"
+    },
+    "text": [
+      [
+        {
+          "en": "Hoy Nora, de diez años, presenta en clase un animal con fama injusta.",
+          "zh": "今天，十岁的诺拉在班上介绍一种背了坏名声的动物。"
+        },
+        {
+          "en": "\"El murciélago es el único mamífero capaz de volar de verdad\", empieza.",
+          "zh": "“蝙蝠是唯一真正会飞的哺乳动物。”她开了头。"
+        },
+        {
+          "en": "Su cuerpo es peludo, y sus alas son de piel, fina pero resistente.",
+          "zh": "它的身体毛茸茸的，翅膀是一层皮，薄却结实。"
+        },
+        {
+          "en": "Habitualmente descansa cabeza abajo en cuevas, árboles o casas abandonadas.",
+          "zh": "它通常头朝下，在洞穴里、树上或废弃的房子里休息。"
+        }
+      ],
+      [
+        {
+          "en": "La mayoría de las especies salen de noche y comen insectos.",
+          "zh": "大多数种类夜里出来，吃昆虫。"
+        },
+        {
+          "en": "Muchas lanzan gritos muy agudos, casi imposibles de oír para nosotros.",
+          "zh": "许多蝙蝠会发出很尖的叫声，我们几乎听不见。"
+        },
+        {
+          "en": "Gracias al eco localizan presas diminutas y veloces en la oscuridad.",
+          "zh": "靠着回声，它们能在黑暗中找到又小又快的猎物。"
+        },
+        {
+          "en": "La hembra suele tener una sola cría al año.",
+          "zh": "雌蝙蝠通常一年只生一只幼崽。"
+        },
+        {
+          "en": "No son ciegos, aunque esa creencia sea muy popular.",
+          "zh": "它们并不瞎，尽管这种看法很流行。"
+        },
+        {
+          "en": "Solo tres especies beben sangre, y no la chupan: la lamen.",
+          "zh": "只有三种蝙蝠喝血，而且不是吸，是舔。"
+        }
+      ],
+      [
+        {
+          "en": "\"¿Hay alguna objeción?\", pregunta Nora, muy educada.",
+          "zh": "“有人反对吗？”诺拉很有礼貌地问。"
+        },
+        {
+          "en": "El profesor, mudo, mira hacia la cortina.",
+          "zh": "老师说不出话来，望着窗帘。"
+        },
+        {
+          "en": "Allí, pegado a la tela, un pequeño huésped ha escuchado toda la charla.",
+          "zh": "那儿，一位小客人紧贴着布料，听完了整场介绍。"
+        },
+        {
+          "en": "\"Tranquilos\", dice ella, \"todavía está acostado.\"",
+          "zh": "“别慌，”她说，“它还躺着呢。”"
+        }
+      ]
+    ],
+    "forms": {
+      "injusta": "injusto",
+      "murciélago": "el murciélago",
+      "peludo": "peludo",
+      "resistente": "resistente",
+      "habitualmente": "habitualmente",
+      "cuevas": "la cueva",
+      "abandonadas": "abandonado",
+      "insectos": "el insecto",
+      "agudos": "agudo",
+      "presas": "la presa",
+      "diminutas": "diminuto",
+      "veloces": "veloz",
+      "hembra": "la hembra",
+      "cría": "la cría",
+      "creencia": "la creencia",
+      "chupan": "chupar",
+      "lamen": "lamer",
+      "objeción": "la objeción",
+      "educada": "educado",
+      "mudo": "mudo",
+      "cortina": "la cortina",
+      "pegado": "pegado",
+      "huésped": "el huésped",
+      "acostado": "acostado"
+    }
+  },
+  {
+    "id": "es-avanzado1-los-cuervos-en-concierto",
+    "language": "es",
+    "dict": "spanish-advanced-1",
+    "from": "el resumen",
+    "to": "la velada",
+    "title": "Los Cuervos en concierto",
+    "titleZh": "乌鸦乐队开演",
+    "words": {
+      "ensayar": "排练，练习；试验",
+      "el garaje": "车库；修车厂",
+      "el cuervo": "乌鸦",
+      "el porqué": "原因，缘由",
+      "el vestuario": "更衣室；（全部）服装",
+      "la gorra": "鸭舌帽，棒球帽",
+      "el chaleco": "背心，马甲",
+      "el maquillaje": "妆，妆容；化妆品",
+      "el organizador": "组织者，主办者（阴性 -a）",
+      "el tambor": "鼓",
+      "tropezar": "绊到（+ con）；碰上（现在时 e 变 ie；变位时拼写有变化）",
+      "el micrófono": "麦克风，话筒",
+      "la cebolla": "洋葱",
+      "intimidar": "吓住，威吓",
+      "la anécdota": "趣事，轶事",
+      "interminable": "没完没了的，漫长的（阴性同形）",
+      "astuto": "狡猾的，机灵的",
+      "susurrar": "低声说，耳语",
+      "el empeño": "执着的努力，决心",
+      "el aplauso": "掌声，鼓掌",
+      "el brindis": "祝酒，干杯（复数同形）",
+      "la velada": "（愉快的）晚间聚会，夜晚",
+      "el tatuaje": "文身",
+      "felicitar": "祝贺"
+    },
+    "text": [
+      [
+        {
+          "en": "Tras un año de ensayar en un garaje, por fin íbamos a tocar en público.",
+          "zh": "在车库里排练了一年之后，我们终于要当众演出了。"
+        },
+        {
+          "en": "Nos llamábamos Los Cuervos, aunque nadie recordaba el porqué.",
+          "zh": "我们叫“乌鸦”，虽然谁也不记得是为什么。"
+        },
+        {
+          "en": "El vestuario era sencillo: gorra, chaleco y demasiado maquillaje.",
+          "zh": "演出服很简单：鸭舌帽、马甲，还有化得过浓的妆。"
+        },
+        {
+          "en": "El organizador esperaba una hora de música; teníamos cuatro canciones.",
+          "zh": "主办人等着听一个小时的音乐，而我们只有四首歌。"
+        }
+      ],
+      [
+        {
+          "en": "En la primera, Dani rompió el tambor y yo tropecé con un cable.",
+          "zh": "唱第一首时，达尼把鼓敲破了，我被一根电线绊了一下。"
+        },
+        {
+          "en": "El micrófono de Inés olía a cebolla, pero ella no se dejó intimidar.",
+          "zh": "伊内丝的话筒有股洋葱味，但她没有被吓住。"
+        },
+        {
+          "en": "Entre canción y canción contaba una anécdota interminable sobre su abuela.",
+          "zh": "在歌与歌之间，她讲起一段关于她奶奶的没完没了的趣事。"
+        },
+        {
+          "en": "Aun así, a los treinta minutos ya no nos quedaba nada.",
+          "zh": "即便如此，三十分钟后我们还是什么都不剩了。"
+        }
+      ],
+      [
+        {
+          "en": "Entonces Inés, la más astuta del grupo, nos susurró un plan.",
+          "zh": "这时，乐队里最机灵的伊内丝小声对我们说了一个计划。"
+        },
+        {
+          "en": "Repetimos las cuatro canciones con otros títulos y más empeño.",
+          "zh": "我们把那四首歌换了名字，更卖力地又演了一遍。"
+        },
+        {
+          "en": "Nadie protestó; hubo aplausos y hasta un brindis por nosotros.",
+          "zh": "没有人抗议；大家鼓了掌，甚至还为我们干杯。"
+        },
+        {
+          "en": "Al final de la velada, una chica con un tatuaje vino a felicitarnos.",
+          "zh": "晚会结束时，一个有纹身的女孩过来祝贺我们。"
+        },
+        {
+          "en": "\"Las últimas canciones eran mucho mejores que las primeras\", dijo muy seria.",
+          "zh": "“后面几首歌比前面几首好多了。”她很认真地说。"
+        }
+      ]
+    ],
+    "forms": {
+      "ensayar": "ensayar",
+      "garaje": "el garaje",
+      "cuervos": "el cuervo",
+      "porqué": "el porqué",
+      "vestuario": "el vestuario",
+      "gorra": "la gorra",
+      "chaleco": "el chaleco",
+      "maquillaje": "el maquillaje",
+      "organizador": "el organizador",
+      "tambor": "el tambor",
+      "tropecé": "tropezar",
+      "micrófono": "el micrófono",
+      "cebolla": "la cebolla",
+      "intimidar": "intimidar",
+      "anécdota": "la anécdota",
+      "interminable": "interminable",
+      "astuta": "astuto",
+      "susurró": "susurrar",
+      "empeño": "el empeño",
+      "aplausos": "el aplauso",
+      "brindis": "el brindis",
+      "velada": "la velada",
+      "tatuaje": "el tatuaje",
+      "felicitarnos": "felicitar"
+    }
+  },
+  {
+    "id": "es-avanzado1-crimen-en-directo",
+    "language": "es",
+    "dict": "spanish-advanced-1",
+    "from": "frustrado",
+    "to": "la burbuja",
+    "title": "Crimen en directo",
+    "titleZh": "直播中的命案",
+    "words": {
+      "siniestro": "阴森的，险恶的；（书面）事故（阳性）",
+      "la mansión": "豪宅，大宅（复数 -es，不带重音符号）",
+      "difunto": "已故的；逝者（阴性 -a）",
+      "el testamento": "遗嘱",
+      "el villano": "反派，坏人（阴性 -a）",
+      "el horror": "恐怖，恐惧；（口语）糟糕透顶的事",
+      "la coartada": "不在场证明",
+      "delatar": "告发，揭发；暴露",
+      "envenenar": "给……下毒，毒害",
+      "el champán": "香槟（复数 -es，不带重音符号）",
+      "el revólver": "左轮手枪（复数 -es）",
+      "de repente": "突然",
+      "el fallo": "错误，失误；故障；裁决",
+      "el novato": "新手，新来的人（阴性 -a）；没有经验的",
+      "sumamente": "极其，非常（书面）",
+      "feroz": "凶猛的；激烈的（复数词尾 -ces）",
+      "la burbuja": "气泡，泡泡",
+      "el timbre": "门铃",
+      "la poli": "（口语）警方，警察（总称）",
+      "el submarino": "潜艇",
+      "el refuerzo": "援军，增援（常用复数）；加固",
+      "el heredero": "继承人（阴性 -a）"
+    },
+    "text": [
+      [
+        {
+          "en": "Narrador: Es medianoche en la siniestra mansión del difunto señor Valdés.",
+          "zh": "旁白：午夜，已故的巴尔德斯先生那座阴森的宅邸里。"
+        },
+        {
+          "en": "Detective: El testamento ha volado, y el villano está en este salón.",
+          "zh": "侦探：遗嘱不翼而飞，而坏人就在这间客厅里。"
+        },
+        {
+          "en": "Condesa: ¡Qué horror! Yo tengo una coartada.",
+          "zh": "伯爵夫人：太可怕了！我有不在场证明。"
+        },
+        {
+          "en": "Detective: Es falsa, condesa; su mayordomo la ha delatado.",
+          "zh": "侦探：那是假的，伯爵夫人；您的管家已经告发了您。"
+        },
+        {
+          "en": "Mayordomo: Perdone, señora, pero la vi envenenar el champán.",
+          "zh": "管家：请原谅，夫人，可我看见您往香槟里下毒。"
+        },
+        {
+          "en": "Condesa: ¡Canalla! ¡Quietos todos o disparo este revólver!",
+          "zh": "伯爵夫人：混蛋！都别动，不然我就用这把左轮手枪开枪了！"
+        }
+      ],
+      [
+        {
+          "en": "De repente, en la radio se oye una vaca.",
+          "zh": "突然，收音机里传来一声牛叫。"
+        },
+        {
+          "en": "Narrador: Disculpen el fallo; nuestro técnico de sonido es un novato.",
+          "zh": "旁白：抱歉出了差错，我们的音效师是个新手。"
+        },
+        {
+          "en": "Detective: ¡Cuidado, es una vaca sumamente feroz!",
+          "zh": "侦探：小心，这是一头极其凶猛的牛！"
+        },
+        {
+          "en": "Condesa: Exacto, y está cargada.",
+          "zh": "伯爵夫人：没错，而且已经上了膛。"
+        }
+      ],
+      [
+        {
+          "en": "Ahora suenan burbujas y un timbre.",
+          "zh": "这时响起了气泡声和门铃声。"
+        },
+        {
+          "en": "Mayordomo: Será la poli, que llega en submarino.",
+          "zh": "管家：大概是警察，他们坐潜水艇来了。"
+        },
+        {
+          "en": "Detective: Por fin llegan los refuerzos; queda usted detenida, condesa.",
+          "zh": "侦探：增援终于到了；伯爵夫人，您被捕了。"
+        },
+        {
+          "en": "Narrador: ¿Quién será el heredero de la vaca? Mañana, el final.",
+          "zh": "旁白：谁会是这头牛的继承人？结局明天揭晓。"
+        }
+      ]
+    ],
+    "forms": {
+      "siniestra": "siniestro",
+      "mansión": "la mansión",
+      "difunto": "difunto",
+      "testamento": "el testamento",
+      "villano": "el villano",
+      "horror": "el horror",
+      "coartada": "la coartada",
+      "delatado": "delatar",
+      "envenenar": "envenenar",
+      "champán": "el champán",
+      "revólver": "el revólver",
+      "repente": "de repente",
+      "fallo": "el fallo",
+      "novato": "el novato",
+      "sumamente": "sumamente",
+      "feroz": "feroz",
+      "burbujas": "la burbuja",
+      "timbre": "el timbre",
+      "poli": "la poli",
+      "submarino": "el submarino",
+      "refuerzos": "el refuerzo",
+      "heredero": "el heredero"
+    }
+  },
+  {
+    "id": "es-avanzado1-la-senora-del-baston",
+    "language": "es",
+    "dict": "spanish-advanced-1",
+    "from": "la propina",
+    "to": "retomar",
+    "title": "La señora del bastón",
+    "titleZh": "拄拐杖的老太太",
+    "words": {
+      "el folleto": "宣传册，小册子",
+      "el recorrido": "路程，路线；游览",
+      "apto": "适合的，合格的（+ para）",
+      "sudar": "出汗",
+      "el sendero": "（山林）小路，步道",
+      "el arroyo": "小溪",
+      "vertical": "垂直的，竖的（阴性同形）",
+      "el pino": "松树",
+      "prudente": "谨慎的，稳妥的",
+      "el paraguas": "雨伞（单复数同形）",
+      "la almohada": "枕头",
+      "el ajedrez": "国际象棋",
+      "la cadera": "髋部，胯部",
+      "el codo": "肘，手肘",
+      "resbalar": "滑倒，打滑；滑落",
+      "el respiro": "喘息，片刻休息",
+      "murmurar": "低声说，嘟囔；说闲话",
+      "el tronco": "树干；躯干",
+      "el bastón": "手杖，拐杖（复数 -es，不带重音符号）",
+      "silbar": "吹口哨",
+      "retomar": "重新拾起，接着做（搁下的学业、话题）",
+      "la subida": "上坡；上涨",
+      "el pico": "鸟嘴，喙；尖角；山峰",
+      "despejado": "晴朗无云的",
+      "espectacular": "壮观的，精彩的",
+      "el refresco": "冷饮，汽水",
+      "la jugada": "（比赛中的）一次进攻，一步棋；花招"
+    },
+    "text": [
+      [
+        {
+          "en": "El folleto prometía un recorrido fácil, apto para toda la familia.",
+          "zh": "宣传册上说这条路线很轻松，适合全家人走。"
+        },
+        {
+          "en": "A la media hora, Lucía y yo ya sudábamos muchísimo.",
+          "zh": "才过半个小时，我和露西娅就已经汗流浃背了。"
+        },
+        {
+          "en": "El sendero cruzaba un arroyo y luego subía, casi vertical, entre pinos.",
+          "zh": "小路穿过一条小溪，然后在松树间几乎垂直地往上爬。"
+        },
+        {
+          "en": "Yo, siempre prudente, llevaba un paraguas, una almohada y hasta un ajedrez.",
+          "zh": "我一向谨慎，带了雨伞、枕头，甚至还有一副国际象棋。"
+        },
+        {
+          "en": "Me dolían la cadera y el codo, porque había resbalado dos veces.",
+          "zh": "我的胯和胳膊肘都疼，因为我滑倒了两次。"
+        },
+        {
+          "en": "\"Necesito un respiro\", murmuré, y me senté en un tronco.",
+          "zh": "“我得喘口气。”我嘟囔着，坐到了一截树干上。"
+        }
+      ],
+      [
+        {
+          "en": "Entonces nos adelantó una señora de unos ochenta años con un bastón.",
+          "zh": "就在这时，一位八十岁上下的老太太拄着拐杖超过了我们。"
+        },
+        {
+          "en": "Iba silbando y nos saludó sin parar.",
+          "zh": "她吹着口哨，一步不停地跟我们打了个招呼。"
+        },
+        {
+          "en": "Lucía me miró, y retomamos la subida sin decir nada.",
+          "zh": "露西娅看了我一眼，我们一言不发地继续往上爬。"
+        }
+      ],
+      [
+        {
+          "en": "En el pico, el cielo estaba despejado y la vista era espectacular.",
+          "zh": "山顶上天空晴朗，景色壮观极了。"
+        },
+        {
+          "en": "La señora ya estaba allí, tomándose un refresco.",
+          "zh": "老太太已经在那儿了，正喝着汽水。"
+        },
+        {
+          "en": "Para salvar mi honor, saqué el ajedrez y la invité a jugar.",
+          "zh": "为了挽回面子，我拿出国际象棋，请她下一盘。"
+        },
+        {
+          "en": "Me ganó en nueve jugadas.",
+          "zh": "她九步就赢了我。"
+        }
+      ]
+    ],
+    "forms": {
+      "folleto": "el folleto",
+      "recorrido": "el recorrido",
+      "apto": "apto",
+      "sudábamos": "sudar",
+      "sendero": "el sendero",
+      "arroyo": "el arroyo",
+      "vertical": "vertical",
+      "pinos": "el pino",
+      "prudente": "prudente",
+      "paraguas": "el paraguas",
+      "almohada": "la almohada",
+      "ajedrez": "el ajedrez",
+      "cadera": "la cadera",
+      "codo": "el codo",
+      "resbalado": "resbalar",
+      "respiro": "el respiro",
+      "murmuré": "murmurar",
+      "tronco": "el tronco",
+      "bastón": "el bastón",
+      "silbando": "silbar",
+      "retomamos": "retomar",
+      "subida": "la subida",
+      "pico": "el pico",
+      "despejado": "despejado",
+      "espectacular": "espectacular",
+      "refresco": "el refresco",
+      "jugadas": "la jugada"
+    }
+  },
+  {
+    "id": "es-avanzado1-el-sillon-de-mi-suegro",
+    "language": "es",
+    "dict": "spanish-advanced-1",
+    "from": "consentir",
+    "to": "exclamar",
+    "title": "El sillón de mi suegro",
+    "titleZh": "岳父的扶手椅",
+    "words": {
+      "el suegro": "岳父，公公（阴性 -a）",
+      "el sillón": "单人沙发，扶手椅（复数 -es，不带重音符号）",
+      "gigantesco": "巨大的",
+      "el cuñado": "姐夫，妹夫，大伯子，小舅子（阴性 -a）",
+      "optimista": "乐观的（阴性同形）",
+      "la furgoneta": "面包车，小型货车",
+      "el suspiro": "叹息，叹气",
+      "el sudor": "汗，汗水",
+      "el insulto": "辱骂，侮辱人的话",
+      "la curva": "弯道；曲线",
+      "atascado": "堵住的，卡住的",
+      "el centímetro": "厘米",
+      "la patada": "（用脚的）一踢，一脚",
+      "desgraciadamente": "不幸的是",
+      "inmóvil": "一动不动的",
+      "el tobillo": "脚踝",
+      "la bata": "睡袍，家居袍；白大褂",
+      "la zapatilla": "运动鞋；拖鞋",
+      "blando": "软的；心软的，不严厉的",
+      "exclamar": "惊呼，喊道",
+      "la manta": "毯子",
+      "plenamente": "完全地，充分地",
+      "la sugerencia": "建议，提议",
+      "el balcón": "阳台（复数 -es，不带重音符号）",
+      "el remordimiento": "悔恨，内疚（常用复数）",
+      "lamentablemente": "遗憾的是，可惜（较正式）"
+    },
+    "text": [
+      [
+        {
+          "en": "Mi suegro nos regaló su sillón gigantesco con una sonrisa sospechosa.",
+          "zh": "岳父把他那张巨大的扶手椅送给了我们，笑得有点可疑。"
+        },
+        {
+          "en": "Mi cuñado Raúl, siempre optimista, vino a ayudarme con su furgoneta.",
+          "zh": "我的小舅子劳尔一向乐观，开着他的面包车来帮我。"
+        },
+        {
+          "en": "Subimos dos pisos entre suspiros, sudor y algún insulto.",
+          "zh": "我们唉声叹气，流着汗，偶尔骂上一句，爬了两层楼。"
+        },
+        {
+          "en": "En la última curva de la escalera, el sillón se quedó atascado.",
+          "zh": "到了楼梯的最后一个拐弯，扶手椅卡住了。"
+        },
+        {
+          "en": "\"Solo falta un centímetro\", dijo Raúl, y le dio una patada.",
+          "zh": "“就差一厘米。”劳尔说着，踢了它一脚。"
+        },
+        {
+          "en": "Desgraciadamente, el sillón siguió inmóvil y él se hizo daño en el tobillo.",
+          "zh": "不幸的是，扶手椅一动不动，他却伤了脚踝。"
+        }
+      ],
+      [
+        {
+          "en": "La vecina del segundo, que ya no podía pasar, salió en bata y zapatillas.",
+          "zh": "三楼的女邻居这下过不去了，穿着睡袍和拖鞋走了出来。"
+        },
+        {
+          "en": "En vez de enfadarse, se sentó en el sillón para probarlo.",
+          "zh": "她没有生气，而是坐到扶手椅上试了试。"
+        },
+        {
+          "en": "\"¡Es más blando que mi cama!\", exclamó, y nos pidió una manta.",
+          "zh": "“比我的床还软！”她惊叹道，还向我们要了一条毯子。"
+        },
+        {
+          "en": "A los cinco minutos dormía plenamente feliz.",
+          "zh": "五分钟后，她已经心满意足地睡着了。"
+        }
+      ],
+      [
+        {
+          "en": "Llamé a mi suegro para pedirle una sugerencia.",
+          "zh": "我打电话给岳父，请他出个主意。"
+        },
+        {
+          "en": "\"Yo tuve que sacarlo por el balcón\", confesó sin ningún remordimiento.",
+          "zh": "“我当初只能从阳台把它弄出去。”他毫无愧疚地承认了。"
+        },
+        {
+          "en": "Esa tarde lo subimos por allí con cuerdas.",
+          "zh": "那天下午，我们用绳子从阳台把它吊了上去。"
+        },
+        {
+          "en": "A la vecina la despertamos antes, lamentablemente para ella.",
+          "zh": "在那之前我们叫醒了女邻居，对她来说真是遗憾。"
+        }
+      ]
+    ],
+    "forms": {
+      "suegro": "el suegro",
+      "sillón": "el sillón",
+      "gigantesco": "gigantesco",
+      "cuñado": "el cuñado",
+      "optimista": "optimista",
+      "furgoneta": "la furgoneta",
+      "suspiros": "el suspiro",
+      "sudor": "el sudor",
+      "insulto": "el insulto",
+      "curva": "la curva",
+      "atascado": "atascado",
+      "centímetro": "el centímetro",
+      "patada": "la patada",
+      "desgraciadamente": "desgraciadamente",
+      "inmóvil": "inmóvil",
+      "tobillo": "el tobillo",
+      "bata": "la bata",
+      "zapatillas": "la zapatilla",
+      "blando": "blando",
+      "exclamó": "exclamar",
+      "manta": "la manta",
+      "plenamente": "plenamente",
+      "sugerencia": "la sugerencia",
+      "balcón": "el balcón",
+      "remordimiento": "el remordimiento",
+      "lamentablemente": "lamentablemente"
+    }
+  },
+  {
+    "id": "es-avanzado1-diario-del-faro",
+    "language": "es",
+    "dict": "spanish-advanced-1",
+    "from": "recostarse",
+    "to": "el delfín",
+    "title": "Diario del faro",
+    "titleZh": "灯塔日记",
+    "words": {
+      "aislado": "孤立的，与外界隔绝的；个别的",
+      "el faro": "灯塔；（汽车）前灯",
+      "la humedad": "潮湿，湿气",
+      "el calcetín": "袜子（复数 -es，不带重音符号）",
+      "el atardecer": "傍晚，日落时分",
+      "espléndido": "极好的，灿烂的；慷慨的",
+      "el delfín": "海豚（复数 -es，不带重音符号）",
+      "el muelle": "码头，装卸台；弹簧",
+      "el trueno": "雷，雷声",
+      "brutal": "残酷的，猛烈的；超棒的（口语；阴性同形）",
+      "la electricidad": "电，电力",
+      "el foco": "聚光灯，射灯；焦点",
+      "apagado": "关着的，熄灭的；（颜色、人）暗淡的，没精神的",
+      "el buque": "大船，轮船",
+      "el escalón": "台阶，梯级（复数 -es，不带重音符号）",
+      "el pijama": "睡衣",
+      "la linterna": "手电筒",
+      "la palanca": "杠杆，操纵杆",
+      "el generador": "发电机",
+      "la chispa": "火星，火花；风趣",
+      "el alivio": "宽慰，松一口气；减轻",
+      "la marea": "潮汐，潮水",
+      "la brisa": "微风",
+      "cálido": "温暖的；热情的",
+      "el pescador": "渔民；钓鱼的人（阴性 -a）",
+      "el agradecimiento": "感谢，感激",
+      "la navaja": "折刀，小刀",
+      "hambriento": "饥饿的"
+    },
+    "text": [
+      [
+        {
+          "en": "Lunes: sigo aislado en el faro con mi gata y doce latas de sardinas.",
+          "zh": "星期一：我仍然与世隔绝地待在灯塔里，陪着我的是我的猫和十二罐沙丁鱼。"
+        },
+        {
+          "en": "Hay humedad hasta en mis calcetines, pero el atardecer ha sido espléndido.",
+          "zh": "连我的袜子里都是潮气，不过傍晚的景色美极了。"
+        },
+        {
+          "en": "Un delfín ha saltado junto al muelle y casi le aplaudo.",
+          "zh": "一只海豚在码头边跃出水面，我差点给它鼓掌。"
+        }
+      ],
+      [
+        {
+          "en": "Martes: de madrugada me ha despertado un trueno brutal.",
+          "zh": "星期二：凌晨，一声猛烈的雷把我惊醒了。"
+        },
+        {
+          "en": "No había electricidad y el foco estaba apagado.",
+          "zh": "停电了，灯塔的大灯也灭着。"
+        },
+        {
+          "en": "A lo lejos, un buque venía directo hacia las rocas.",
+          "zh": "远处，一艘大船正直直地朝礁石驶来。"
+        },
+        {
+          "en": "He subido cien escalones en pijama, con la linterna entre los dientes.",
+          "zh": "我穿着睡衣，嘴里咬着手电筒，爬了一百级台阶。"
+        },
+        {
+          "en": "He bajado la palanca del generador, pero solo han salido chispas.",
+          "zh": "我扳下发电机的操纵杆，却只冒出了火花。"
+        },
+        {
+          "en": "Al tercer intento ha vuelto la luz, y el barco ha girado a tiempo.",
+          "zh": "试到第三次，灯又亮了，船也及时转了向。"
+        },
+        {
+          "en": "¡Qué alivio!",
+          "zh": "真是松了一口气！"
+        }
+      ],
+      [
+        {
+          "en": "Miércoles: ha bajado la marea y sopla una brisa cálida.",
+          "zh": "星期三：潮水退了，吹着温暖的微风。"
+        },
+        {
+          "en": "Un pescador me ha traído una caja del capitán, en señal de agradecimiento.",
+          "zh": "一位渔夫给我捎来了船长送的一个箱子，以示感谢。"
+        },
+        {
+          "en": "La he abierto con la navaja, hambriento y nervioso.",
+          "zh": "我又饿又紧张，用折刀把它打开了。"
+        },
+        {
+          "en": "Dentro había doce latas de sardinas.",
+          "zh": "里面是十二罐沙丁鱼。"
+        },
+        {
+          "en": "La gata está encantada.",
+          "zh": "猫高兴极了。"
+        }
+      ]
+    ],
+    "forms": {
+      "aislado": "aislado",
+      "faro": "el faro",
+      "humedad": "la humedad",
+      "calcetines": "el calcetín",
+      "atardecer": "el atardecer",
+      "espléndido": "espléndido",
+      "delfín": "el delfín",
+      "muelle": "el muelle",
+      "trueno": "el trueno",
+      "brutal": "brutal",
+      "electricidad": "la electricidad",
+      "foco": "el foco",
+      "apagado": "apagado",
+      "buque": "el buque",
+      "escalones": "el escalón",
+      "pijama": "el pijama",
+      "linterna": "la linterna",
+      "palanca": "la palanca",
+      "generador": "el generador",
+      "chispas": "la chispa",
+      "alivio": "el alivio",
+      "marea": "la marea",
+      "brisa": "la brisa",
+      "cálida": "cálido",
+      "pescador": "el pescador",
+      "agradecimiento": "el agradecimiento",
+      "navaja": "la navaja",
+      "hambriento": "hambriento"
+    }
+  },
+  {
+    "id": "es-avanzado1-un-caballero-que-no-pisa",
+    "language": "es",
+    "dict": "spanish-advanced-1",
+    "from": "la inundación",
+    "to": "esencialmente",
+    "title": "Un caballero que no pisa",
+    "titleZh": "不踩脚的骑士",
+    "words": {
+      "el vigilante": "保安，看守（阳性，阴性同形）",
+      "la ironía": "讽刺，反话",
+      "el veterano": "老手；老兵（阴性 -a）",
+      "el tango": "探戈",
+      "distante": "冷淡的，疏远的；遥远的（阴性同形）",
+      "la nuca": "后颈，脖子后面",
+      "el laberinto": "迷宫",
+      "el dinosaurio": "恐龙",
+      "el intruso": "闯入者，外人（阴性 -a）",
+      "la alucinación": "幻觉（复数 -es，不带重音符号）",
+      "el cansancio": "疲劳，累",
+      "agacharse": "弯腰，蹲下",
+      "la pirámide": "金字塔",
+      "el cartón": "纸板，硬纸（复数 -es，不带重音符号）",
+      "peculiar": "独特的，有点怪的",
+      "suavemente": "轻柔地，平缓地",
+      "la cúpula": "圆顶，穹顶",
+      "convincente": "有说服力的（阴性同形）",
+      "la discreción": "谨慎，守口如瓶（复数 -es，不带重音符号）",
+      "la competición": "比赛，竞赛；竞争（复数 -es，不带重音符号）",
+      "suspirar": "叹气",
+      "el mostrador": "柜台",
+      "admirable": "令人钦佩的",
+      "ofendido": "感到被冒犯的，生气的"
+    },
+    "text": [
+      [
+        {
+          "en": "Era la primera noche de Tomás como vigilante del museo.",
+          "zh": "那是托马斯在博物馆当保安的第一夜。"
+        },
+        {
+          "en": "\"Aquí nunca pasa nada\", le dijo con cierta ironía el veterano que le dio las llaves.",
+          "zh": "“这儿从来不出什么事。”把钥匙交给他的老前辈带着几分讽刺说。"
+        },
+        {
+          "en": "A las dos de la madrugada, oyó un tango distante.",
+          "zh": "凌晨两点，他听见远处传来一首探戈。"
+        },
+        {
+          "en": "Con la nuca helada, cruzó un laberinto de pasillos hasta los dinosaurios.",
+          "zh": "他后颈发凉，穿过迷宫般的走廊，来到恐龙那里。"
+        },
+        {
+          "en": "¿Sería un intruso, una alucinación o simple cansancio?",
+          "zh": "是有人闯进来了，是幻觉，还是单纯太累了？"
+        }
+      ],
+      [
+        {
+          "en": "Se agachó tras una pirámide de cartón y esperó.",
+          "zh": "他蹲在一座纸板做的金字塔后面等着。"
+        },
+        {
+          "en": "Una sombra peculiar daba vueltas suavemente bajo la cúpula.",
+          "zh": "一个奇特的影子在穹顶下轻柔地转来转去。"
+        },
+        {
+          "en": "\"¡Alto!\", gritó con una voz poco convincente.",
+          "zh": "“站住！”他喊道，声音没什么说服力。"
+        },
+        {
+          "en": "Era la directora, que bailaba con una armadura del siglo quince.",
+          "zh": "原来是馆长，她正和一副十五世纪的盔甲跳舞。"
+        },
+        {
+          "en": "Ella le pidió discreción, colorada hasta las orejas.",
+          "zh": "她请他保密，脸一直红到了耳根。"
+        },
+        {
+          "en": "\"El sábado tengo una competición, y él jamás me pisa\", explicó.",
+          "zh": "“星期六我有比赛，而他从来不踩我的脚。”她解释说。"
+        }
+      ],
+      [
+        {
+          "en": "Tomás suspiró, dejó las llaves en el mostrador y le ofreció la mano.",
+          "zh": "托马斯叹了口气，把钥匙放在柜台上，向她伸出了手。"
+        },
+        {
+          "en": "El sábado quedaron terceros, un resultado admirable, aunque él la pisó dos veces.",
+          "zh": "星期六他们得了第三名，成绩令人钦佩，虽然他踩了她两次。"
+        },
+        {
+          "en": "Desde entonces, la armadura parece algo ofendida.",
+          "zh": "从那以后，那副盔甲看上去有点生气。"
+        }
+      ]
+    ],
+    "forms": {
+      "vigilante": "el vigilante",
+      "ironía": "la ironía",
+      "veterano": "el veterano",
+      "tango": "el tango",
+      "distante": "distante",
+      "nuca": "la nuca",
+      "laberinto": "el laberinto",
+      "dinosaurios": "el dinosaurio",
+      "intruso": "el intruso",
+      "alucinación": "la alucinación",
+      "cansancio": "el cansancio",
+      "agachó": "agacharse",
+      "pirámide": "la pirámide",
+      "cartón": "el cartón",
+      "peculiar": "peculiar",
+      "suavemente": "suavemente",
+      "cúpula": "la cúpula",
+      "convincente": "convincente",
+      "discreción": "la discreción",
+      "competición": "la competición",
+      "suspiró": "suspirar",
+      "mostrador": "el mostrador",
+      "admirable": "admirable",
+      "ofendida": "ofendido"
+    }
+  }
+]

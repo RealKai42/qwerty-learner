@@ -1,0 +1,3140 @@
+[
+  {
+    "name": "je suis",
+    "trans": [
+      "动. être 的现在时，je；是；在"
+    ]
+  },
+  {
+    "name": "tu es",
+    "trans": [
+      "动. être 的现在时，tu；是；在"
+    ]
+  },
+  {
+    "name": "il est",
+    "trans": [
+      "动. être 的现在时，il；是；在"
+    ]
+  },
+  {
+    "name": "nous sommes",
+    "trans": [
+      "动. être 的现在时，nous；是；在"
+    ]
+  },
+  {
+    "name": "vous êtes",
+    "trans": [
+      "动. être 的现在时，vous；是；在"
+    ]
+  },
+  {
+    "name": "ils sont",
+    "trans": [
+      "动. être 的现在时，ils；是；在"
+    ]
+  },
+  {
+    "name": "j'ai",
+    "trans": [
+      "动. avoir 的现在时，je；有"
+    ]
+  },
+  {
+    "name": "tu as",
+    "trans": [
+      "动. avoir 的现在时，tu；有"
+    ]
+  },
+  {
+    "name": "il a",
+    "trans": [
+      "动. avoir 的现在时，il；有"
+    ]
+  },
+  {
+    "name": "nous avons",
+    "trans": [
+      "动. avoir 的现在时，nous；有"
+    ]
+  },
+  {
+    "name": "vous avez",
+    "trans": [
+      "动. avoir 的现在时，vous；有"
+    ]
+  },
+  {
+    "name": "ils ont",
+    "trans": [
+      "动. avoir 的现在时，ils；有"
+    ]
+  },
+  {
+    "name": "je vais",
+    "trans": [
+      "动. aller 的现在时，je；去"
+    ]
+  },
+  {
+    "name": "tu vas",
+    "trans": [
+      "动. aller 的现在时，tu；去"
+    ]
+  },
+  {
+    "name": "il va",
+    "trans": [
+      "动. aller 的现在时，il；去"
+    ]
+  },
+  {
+    "name": "nous allons",
+    "trans": [
+      "动. aller 的现在时，nous；去"
+    ]
+  },
+  {
+    "name": "ils vont",
+    "trans": [
+      "动. aller 的现在时，ils；去"
+    ]
+  },
+  {
+    "name": "je fais",
+    "trans": [
+      "动. faire 的现在时，je；做"
+    ]
+  },
+  {
+    "name": "il fait",
+    "trans": [
+      "动. faire 的现在时，il；做"
+    ]
+  },
+  {
+    "name": "nous faisons",
+    "trans": [
+      "动. faire 的现在时，nous；做"
+    ]
+  },
+  {
+    "name": "vous faites",
+    "trans": [
+      "动. faire 的现在时，vous；做"
+    ]
+  },
+  {
+    "name": "ils font",
+    "trans": [
+      "动. faire 的现在时，ils；做"
+    ]
+  },
+  {
+    "name": "je dis",
+    "trans": [
+      "动. dire 的现在时，je；说"
+    ]
+  },
+  {
+    "name": "il dit",
+    "trans": [
+      "动. dire 的现在时，il；说"
+    ]
+  },
+  {
+    "name": "nous disons",
+    "trans": [
+      "动. dire 的现在时，nous；说"
+    ]
+  },
+  {
+    "name": "vous dites",
+    "trans": [
+      "动. dire 的现在时，vous；说"
+    ]
+  },
+  {
+    "name": "ils disent",
+    "trans": [
+      "动. dire 的现在时，ils；说"
+    ]
+  },
+  {
+    "name": "je peux",
+    "trans": [
+      "动. pouvoir 的现在时，je；能，可以"
+    ]
+  },
+  {
+    "name": "il peut",
+    "trans": [
+      "动. pouvoir 的现在时，il；能，可以"
+    ]
+  },
+  {
+    "name": "nous pouvons",
+    "trans": [
+      "动. pouvoir 的现在时，nous；能，可以"
+    ]
+  },
+  {
+    "name": "ils peuvent",
+    "trans": [
+      "动. pouvoir 的现在时，ils；能，可以"
+    ]
+  },
+  {
+    "name": "je veux",
+    "trans": [
+      "动. vouloir 的现在时，je；想要"
+    ]
+  },
+  {
+    "name": "il veut",
+    "trans": [
+      "动. vouloir 的现在时，il；想要"
+    ]
+  },
+  {
+    "name": "nous voulons",
+    "trans": [
+      "动. vouloir 的现在时，nous；想要"
+    ]
+  },
+  {
+    "name": "ils veulent",
+    "trans": [
+      "动. vouloir 的现在时，ils；想要"
+    ]
+  },
+  {
+    "name": "je dois",
+    "trans": [
+      "动. devoir 的现在时，je；应该，必须"
+    ]
+  },
+  {
+    "name": "il doit",
+    "trans": [
+      "动. devoir 的现在时，il；应该，必须"
+    ]
+  },
+  {
+    "name": "nous devons",
+    "trans": [
+      "动. devoir 的现在时，nous；应该，必须"
+    ]
+  },
+  {
+    "name": "ils doivent",
+    "trans": [
+      "动. devoir 的现在时，ils；应该，必须"
+    ]
+  },
+  {
+    "name": "je sais",
+    "trans": [
+      "动. savoir 的现在时，je；知道；会"
+    ]
+  },
+  {
+    "name": "il sait",
+    "trans": [
+      "动. savoir 的现在时，il；知道；会"
+    ]
+  },
+  {
+    "name": "nous savons",
+    "trans": [
+      "动. savoir 的现在时，nous；知道；会"
+    ]
+  },
+  {
+    "name": "ils savent",
+    "trans": [
+      "动. savoir 的现在时，ils；知道；会"
+    ]
+  },
+  {
+    "name": "je connais",
+    "trans": [
+      "动. connaître 的现在时，je；认识，了解"
+    ]
+  },
+  {
+    "name": "il connaît",
+    "trans": [
+      "动. connaître 的现在时，il；认识，了解（新拼写可省去长音符）"
+    ]
+  },
+  {
+    "name": "ils connaissent",
+    "trans": [
+      "动. connaître 的现在时，ils；认识，了解"
+    ]
+  },
+  {
+    "name": "je viens",
+    "trans": [
+      "动. venir 的现在时，je；来"
+    ]
+  },
+  {
+    "name": "il vient",
+    "trans": [
+      "动. venir 的现在时，il；来"
+    ]
+  },
+  {
+    "name": "nous venons",
+    "trans": [
+      "动. venir 的现在时，nous；来"
+    ]
+  },
+  {
+    "name": "ils viennent",
+    "trans": [
+      "动. venir 的现在时，ils；来"
+    ]
+  },
+  {
+    "name": "il devient",
+    "trans": [
+      "动. devenir 的现在时，il；变成，变得"
+    ]
+  },
+  {
+    "name": "je tiens",
+    "trans": [
+      "动. tenir 的现在时，je；拿着，握住"
+    ]
+  },
+  {
+    "name": "ils tiennent",
+    "trans": [
+      "动. tenir 的现在时，ils；拿着，握住"
+    ]
+  },
+  {
+    "name": "il obtient",
+    "trans": [
+      "动. obtenir 的现在时，il；得到，获得"
+    ]
+  },
+  {
+    "name": "il appartient",
+    "trans": [
+      "动. appartenir 的现在时，il；属于（+ à）"
+    ]
+  },
+  {
+    "name": "je prends",
+    "trans": [
+      "动. prendre 的现在时，je；拿；乘坐；吃，喝"
+    ]
+  },
+  {
+    "name": "il prend",
+    "trans": [
+      "动. prendre 的现在时，il；乘坐；拿；吃，喝"
+    ]
+  },
+  {
+    "name": "nous prenons",
+    "trans": [
+      "动. prendre 的现在时，nous；吃，喝；乘坐；拿"
+    ]
+  },
+  {
+    "name": "vous prenez",
+    "trans": [
+      "动. prendre 的现在时，vous；吃，喝；乘坐；拿"
+    ]
+  },
+  {
+    "name": "ils prennent",
+    "trans": [
+      "动. prendre 的现在时，ils；乘坐；拿；吃，喝"
+    ]
+  },
+  {
+    "name": "je comprends",
+    "trans": [
+      "动. comprendre 的现在时，je；懂，理解"
+    ]
+  },
+  {
+    "name": "ils comprennent",
+    "trans": [
+      "动. comprendre 的现在时，ils；懂，理解"
+    ]
+  },
+  {
+    "name": "nous apprenons",
+    "trans": [
+      "动. apprendre 的现在时，nous；学，学习"
+    ]
+  },
+  {
+    "name": "je mets",
+    "trans": [
+      "动. mettre 的现在时，je；放；穿"
+    ]
+  },
+  {
+    "name": "il met",
+    "trans": [
+      "动. mettre 的现在时，il；穿；放"
+    ]
+  },
+  {
+    "name": "ils mettent",
+    "trans": [
+      "动. mettre 的现在时，ils；放；穿"
+    ]
+  },
+  {
+    "name": "je vois",
+    "trans": [
+      "动. voir 的现在时，je；看见"
+    ]
+  },
+  {
+    "name": "il voit",
+    "trans": [
+      "动. voir 的现在时，il；看见"
+    ]
+  },
+  {
+    "name": "nous voyons",
+    "trans": [
+      "动. voir 的现在时，nous；看见"
+    ]
+  },
+  {
+    "name": "ils voient",
+    "trans": [
+      "动. voir 的现在时，ils；看见"
+    ]
+  },
+  {
+    "name": "je crois",
+    "trans": [
+      "动. croire 的现在时，je；相信；认为"
+    ]
+  },
+  {
+    "name": "nous croyons",
+    "trans": [
+      "动. croire 的现在时，nous；相信；认为"
+    ]
+  },
+  {
+    "name": "ils croient",
+    "trans": [
+      "动. croire 的现在时，ils；相信；认为"
+    ]
+  },
+  {
+    "name": "je bois",
+    "trans": [
+      "动. boire 的现在时，je；喝"
+    ]
+  },
+  {
+    "name": "nous buvons",
+    "trans": [
+      "动. boire 的现在时，nous；喝"
+    ]
+  },
+  {
+    "name": "ils boivent",
+    "trans": [
+      "动. boire 的现在时，ils；喝"
+    ]
+  },
+  {
+    "name": "je reçois",
+    "trans": [
+      "动. recevoir 的现在时，je；收到；接待"
+    ]
+  },
+  {
+    "name": "nous recevons",
+    "trans": [
+      "动. recevoir 的现在时，nous；接待；收到"
+    ]
+  },
+  {
+    "name": "ils reçoivent",
+    "trans": [
+      "动. recevoir 的现在时，ils；收到；接待"
+    ]
+  },
+  {
+    "name": "je lis",
+    "trans": [
+      "动. lire 的现在时，je；读"
+    ]
+  },
+  {
+    "name": "il lit",
+    "trans": [
+      "动. lire 的现在时，il；读"
+    ]
+  },
+  {
+    "name": "ils lisent",
+    "trans": [
+      "动. lire 的现在时，ils；读"
+    ]
+  },
+  {
+    "name": "j'écris",
+    "trans": [
+      "动. écrire 的现在时，je；写"
+    ]
+  },
+  {
+    "name": "nous écrivons",
+    "trans": [
+      "动. écrire 的现在时，nous；写"
+    ]
+  },
+  {
+    "name": "ils écrivent",
+    "trans": [
+      "动. écrire 的现在时，ils；写"
+    ]
+  },
+  {
+    "name": "je pars",
+    "trans": [
+      "动. partir 的现在时，je；离开，出发"
+    ]
+  },
+  {
+    "name": "il part",
+    "trans": [
+      "动. partir 的现在时，il；离开，出发"
+    ]
+  },
+  {
+    "name": "nous partons",
+    "trans": [
+      "动. partir 的现在时，nous；离开，出发"
+    ]
+  },
+  {
+    "name": "je sors",
+    "trans": [
+      "动. sortir 的现在时，je；出去"
+    ]
+  },
+  {
+    "name": "ils sortent",
+    "trans": [
+      "动. sortir 的现在时，ils；出去"
+    ]
+  },
+  {
+    "name": "je dors",
+    "trans": [
+      "动. dormir 的现在时，je；睡觉"
+    ]
+  },
+  {
+    "name": "il dort",
+    "trans": [
+      "动. dormir 的现在时，il；睡觉"
+    ]
+  },
+  {
+    "name": "ils dorment",
+    "trans": [
+      "动. dormir 的现在时，ils；睡觉"
+    ]
+  },
+  {
+    "name": "je sens",
+    "trans": [
+      "动. sentir 的现在时，je；感觉到；闻到"
+    ]
+  },
+  {
+    "name": "il sent",
+    "trans": [
+      "动. sentir 的现在时，il；闻起来；感觉到"
+    ]
+  },
+  {
+    "name": "il sert",
+    "trans": [
+      "动. servir 的现在时，il；端上，上菜；有用"
+    ]
+  },
+  {
+    "name": "il ment",
+    "trans": [
+      "动. mentir 的现在时，il；撒谎"
+    ]
+  },
+  {
+    "name": "je cours",
+    "trans": [
+      "动. courir 的现在时，je；跑"
+    ]
+  },
+  {
+    "name": "il court",
+    "trans": [
+      "动. courir 的现在时，il；跑"
+    ]
+  },
+  {
+    "name": "je meurs",
+    "trans": [
+      "动. mourir 的现在时，je；死"
+    ]
+  },
+  {
+    "name": "ils meurent",
+    "trans": [
+      "动. mourir 的现在时，ils；死"
+    ]
+  },
+  {
+    "name": "j'ouvre",
+    "trans": [
+      "动. ouvrir 的现在时，je；打开"
+    ]
+  },
+  {
+    "name": "il offre",
+    "trans": [
+      "动. offrir 的现在时，il；赠送"
+    ]
+  },
+  {
+    "name": "il souffre",
+    "trans": [
+      "动. souffrir 的现在时，il；受苦，疼痛（+ de）"
+    ]
+  },
+  {
+    "name": "ils accueillent",
+    "trans": [
+      "动. accueillir 的现在时，ils；迎接，接待"
+    ]
+  },
+  {
+    "name": "j'attends",
+    "trans": [
+      "动. attendre 的现在时，je；等"
+    ]
+  },
+  {
+    "name": "il attend",
+    "trans": [
+      "动. attendre 的现在时，il；等"
+    ]
+  },
+  {
+    "name": "ils vendent",
+    "trans": [
+      "动. vendre 的现在时，ils；卖"
+    ]
+  },
+  {
+    "name": "il répond",
+    "trans": [
+      "动. répondre 的现在时，il；回答（+ à）"
+    ]
+  },
+  {
+    "name": "je perds",
+    "trans": [
+      "动. perdre 的现在时，je；丢失；输"
+    ]
+  },
+  {
+    "name": "j'entends",
+    "trans": [
+      "动. entendre 的现在时，je；听见"
+    ]
+  },
+  {
+    "name": "je finis",
+    "trans": [
+      "动. finir 的现在时，je；结束，完成"
+    ]
+  },
+  {
+    "name": "il finit",
+    "trans": [
+      "动. finir 的现在时，il；结束，完成"
+    ]
+  },
+  {
+    "name": "nous finissons",
+    "trans": [
+      "动. finir 的现在时，nous；结束，完成"
+    ]
+  },
+  {
+    "name": "ils finissent",
+    "trans": [
+      "动. finir 的现在时，ils；结束，完成"
+    ]
+  },
+  {
+    "name": "vous choisissez",
+    "trans": [
+      "动. choisir 的现在时，vous；选择"
+    ]
+  },
+  {
+    "name": "nous réfléchissons",
+    "trans": [
+      "动. réfléchir 的现在时，nous；思考，考虑（+ à）"
+    ]
+  },
+  {
+    "name": "ils grandissent",
+    "trans": [
+      "动. grandir 的现在时，ils；长大"
+    ]
+  },
+  {
+    "name": "je conduis",
+    "trans": [
+      "动. conduire 的现在时，je；开车"
+    ]
+  },
+  {
+    "name": "il conduit",
+    "trans": [
+      "动. conduire 的现在时，il；开车"
+    ]
+  },
+  {
+    "name": "ils construisent",
+    "trans": [
+      "动. construire 的现在时，ils；建造"
+    ]
+  },
+  {
+    "name": "il traduit",
+    "trans": [
+      "动. traduire 的现在时，il；翻译"
+    ]
+  },
+  {
+    "name": "il produit",
+    "trans": [
+      "动. produire 的现在时，il；生产"
+    ]
+  },
+  {
+    "name": "il suit",
+    "trans": [
+      "动. suivre 的现在时，il；跟着；关注；上（课）"
+    ]
+  },
+  {
+    "name": "ils suivent",
+    "trans": [
+      "动. suivre 的现在时，ils；跟着；关注；上（课）"
+    ]
+  },
+  {
+    "name": "je vis",
+    "trans": [
+      "动. vivre 的现在时，je；生活"
+    ]
+  },
+  {
+    "name": "il vit",
+    "trans": [
+      "动. vivre 的现在时，il；生活"
+    ]
+  },
+  {
+    "name": "ils vivent",
+    "trans": [
+      "动. vivre 的现在时，ils；生活"
+    ]
+  },
+  {
+    "name": "il plaît",
+    "trans": [
+      "动. plaire 的现在时，il；使喜欢，讨人喜欢（+ à）（新拼写可省去长音符）"
+    ]
+  },
+  {
+    "name": "je ris",
+    "trans": [
+      "动. rire 的现在时，je；笑"
+    ]
+  },
+  {
+    "name": "ils rient",
+    "trans": [
+      "动. rire 的现在时，ils；笑"
+    ]
+  },
+  {
+    "name": "il sourit",
+    "trans": [
+      "动. sourire 的现在时，il；微笑"
+    ]
+  },
+  {
+    "name": "je crains",
+    "trans": [
+      "动. craindre 的现在时，je；担心，害怕"
+    ]
+  },
+  {
+    "name": "j'éteins",
+    "trans": [
+      "动. éteindre 的现在时，je；关（灯、电器）"
+    ]
+  },
+  {
+    "name": "vous éteignez",
+    "trans": [
+      "动. éteindre 的现在时，vous；关（灯、电器）"
+    ]
+  },
+  {
+    "name": "il peint",
+    "trans": [
+      "动. peindre 的现在时，il；刷漆；画（颜料画）"
+    ]
+  },
+  {
+    "name": "il rejoint",
+    "trans": [
+      "动. rejoindre 的现在时，il；与……会合"
+    ]
+  },
+  {
+    "name": "il bat",
+    "trans": [
+      "动. battre 的现在时，il；（心脏）跳动；打；打败"
+    ]
+  },
+  {
+    "name": "il interrompt",
+    "trans": [
+      "动. interrompre 的现在时，il；打断"
+    ]
+  },
+  {
+    "name": "il résout",
+    "trans": [
+      "动. résoudre 的现在时，il；解决"
+    ]
+  },
+  {
+    "name": "il convainc",
+    "trans": [
+      "动. convaincre 的现在时，il；说服"
+    ]
+  },
+  {
+    "name": "il fuit",
+    "trans": [
+      "动. fuir 的现在时，il；逃跑，躲避；漏水"
+    ]
+  },
+  {
+    "name": "il faut",
+    "trans": [
+      "动. falloir 的现在时，il；必须，应该；需要（无人称）"
+    ]
+  },
+  {
+    "name": "il vaut",
+    "trans": [
+      "动. valoir 的现在时，il；值"
+    ]
+  },
+  {
+    "name": "il pleut",
+    "trans": [
+      "动. pleuvoir 的现在时，il；下雨（无人称）"
+    ]
+  },
+  {
+    "name": "je m'assieds",
+    "trans": [
+      "动. s'asseoir 的现在时，je；坐下（另有 -oi- 的变法）"
+    ]
+  },
+  {
+    "name": "il s'assied",
+    "trans": [
+      "动. s'asseoir 的现在时，il；坐下（另有 -oi- 的变法）"
+    ]
+  },
+  {
+    "name": "tu travailles",
+    "trans": [
+      "动. travailler 的现在时，tu；工作；学习"
+    ]
+  },
+  {
+    "name": "ils parlent",
+    "trans": [
+      "动. parler 的现在时，ils；说话"
+    ]
+  },
+  {
+    "name": "j'étudie",
+    "trans": [
+      "动. étudier 的现在时，je；学习，研究"
+    ]
+  },
+  {
+    "name": "ils étudient",
+    "trans": [
+      "动. étudier 的现在时，ils；学习，研究"
+    ]
+  },
+  {
+    "name": "je crée",
+    "trans": [
+      "动. créer 的现在时，je；创造，创作"
+    ]
+  },
+  {
+    "name": "nous mangeons",
+    "trans": [
+      "动. manger 的现在时，nous；吃"
+    ]
+  },
+  {
+    "name": "nous voyageons",
+    "trans": [
+      "动. voyager 的现在时，nous；旅行"
+    ]
+  },
+  {
+    "name": "nous changeons",
+    "trans": [
+      "动. changer 的现在时，nous；换；改变（+ de）"
+    ]
+  },
+  {
+    "name": "nous commençons",
+    "trans": [
+      "动. commencer 的现在时，nous；开始"
+    ]
+  },
+  {
+    "name": "nous plaçons",
+    "trans": [
+      "动. placer 的现在时，nous；放置，安放"
+    ]
+  },
+  {
+    "name": "j'achète",
+    "trans": [
+      "动. acheter 的现在时，je；买"
+    ]
+  },
+  {
+    "name": "nous achetons",
+    "trans": [
+      "动. acheter 的现在时，nous；买"
+    ]
+  },
+  {
+    "name": "ils achètent",
+    "trans": [
+      "动. acheter 的现在时，ils；买"
+    ]
+  },
+  {
+    "name": "je me lève",
+    "trans": [
+      "动. se lever 的现在时，je；起床，站起来"
+    ]
+  },
+  {
+    "name": "nous nous levons",
+    "trans": [
+      "动. se lever 的现在时，nous；起床，站起来"
+    ]
+  },
+  {
+    "name": "il pèse",
+    "trans": [
+      "动. peser 的现在时，il；重，称重"
+    ]
+  },
+  {
+    "name": "il gèle",
+    "trans": [
+      "动. geler 的现在时，il；结冰（无人称）；冻"
+    ]
+  },
+  {
+    "name": "j'appelle",
+    "trans": [
+      "动. appeler 的现在时，je；打电话；叫"
+    ]
+  },
+  {
+    "name": "il s'appelle",
+    "trans": [
+      "动. s'appeler 的现在时，il；名叫"
+    ]
+  },
+  {
+    "name": "nous appelons",
+    "trans": [
+      "动. appeler 的现在时，nous；打电话；叫"
+    ]
+  },
+  {
+    "name": "vous vous appelez",
+    "trans": [
+      "动. s'appeler 的现在时，vous；名叫"
+    ]
+  },
+  {
+    "name": "je jette",
+    "trans": [
+      "动. jeter 的现在时，je；扔"
+    ]
+  },
+  {
+    "name": "nous jetons",
+    "trans": [
+      "动. jeter 的现在时，nous；扔"
+    ]
+  },
+  {
+    "name": "je préfère",
+    "trans": [
+      "动. préférer 的现在时，je；更喜欢"
+    ]
+  },
+  {
+    "name": "nous préférons",
+    "trans": [
+      "动. préférer 的现在时，nous；更喜欢"
+    ]
+  },
+  {
+    "name": "j'espère",
+    "trans": [
+      "动. espérer 的现在时，je；希望"
+    ]
+  },
+  {
+    "name": "il répète",
+    "trans": [
+      "动. répéter 的现在时，il；重复；排练"
+    ]
+  },
+  {
+    "name": "je m'inquiète",
+    "trans": [
+      "动. s'inquiéter 的现在时，je；担心"
+    ]
+  },
+  {
+    "name": "nous protégeons",
+    "trans": [
+      "动. protéger 的现在时，nous；保护"
+    ]
+  },
+  {
+    "name": "je paie",
+    "trans": [
+      "动. payer 的现在时，je；付钱（y 也可以不变 i）"
+    ]
+  },
+  {
+    "name": "nous payons",
+    "trans": [
+      "动. payer 的现在时，nous；付钱"
+    ]
+  },
+  {
+    "name": "j'envoie",
+    "trans": [
+      "动. envoyer 的现在时，je；寄，发送"
+    ]
+  },
+  {
+    "name": "nous envoyons",
+    "trans": [
+      "动. envoyer 的现在时，nous；寄，发送"
+    ]
+  },
+  {
+    "name": "ils envoient",
+    "trans": [
+      "动. envoyer 的现在时，ils；寄，发送"
+    ]
+  },
+  {
+    "name": "j'essaie",
+    "trans": [
+      "动. essayer 的现在时，je；试，尝试（+ de）（y 也可以不变 i）"
+    ]
+  },
+  {
+    "name": "il nettoie",
+    "trans": [
+      "动. nettoyer 的现在时，il；打扫，弄干净"
+    ]
+  },
+  {
+    "name": "je m'ennuie",
+    "trans": [
+      "动. s'ennuyer 的现在时，je；感到无聊"
+    ]
+  },
+  {
+    "name": "j'étais",
+    "trans": [
+      "动. être 的未完成过去时，je；是；在"
+    ]
+  },
+  {
+    "name": "tu étais",
+    "trans": [
+      "动. être 的未完成过去时，tu；是；在"
+    ]
+  },
+  {
+    "name": "il était",
+    "trans": [
+      "动. être 的未完成过去时，il；是；在"
+    ]
+  },
+  {
+    "name": "nous étions",
+    "trans": [
+      "动. être 的未完成过去时，nous；是；在"
+    ]
+  },
+  {
+    "name": "vous étiez",
+    "trans": [
+      "动. être 的未完成过去时，vous；是；在"
+    ]
+  },
+  {
+    "name": "ils étaient",
+    "trans": [
+      "动. être 的未完成过去时，ils；是；在"
+    ]
+  },
+  {
+    "name": "j'avais",
+    "trans": [
+      "动. avoir 的未完成过去时，je；有"
+    ]
+  },
+  {
+    "name": "il avait",
+    "trans": [
+      "动. avoir 的未完成过去时，il；有"
+    ]
+  },
+  {
+    "name": "nous avions",
+    "trans": [
+      "动. avoir 的未完成过去时，nous；有"
+    ]
+  },
+  {
+    "name": "ils avaient",
+    "trans": [
+      "动. avoir 的未完成过去时，ils；有"
+    ]
+  },
+  {
+    "name": "j'allais",
+    "trans": [
+      "动. aller 的未完成过去时，je；去"
+    ]
+  },
+  {
+    "name": "nous allions",
+    "trans": [
+      "动. aller 的未完成过去时，nous；去"
+    ]
+  },
+  {
+    "name": "je faisais",
+    "trans": [
+      "动. faire 的未完成过去时，je；做"
+    ]
+  },
+  {
+    "name": "il faisait",
+    "trans": [
+      "动. faire 的未完成过去时，il；（天气）是；做"
+    ]
+  },
+  {
+    "name": "ils faisaient",
+    "trans": [
+      "动. faire 的未完成过去时，ils；做"
+    ]
+  },
+  {
+    "name": "il disait",
+    "trans": [
+      "动. dire 的未完成过去时，il；说"
+    ]
+  },
+  {
+    "name": "je pouvais",
+    "trans": [
+      "动. pouvoir 的未完成过去时，je；能，可以"
+    ]
+  },
+  {
+    "name": "je voulais",
+    "trans": [
+      "动. vouloir 的未完成过去时，je；想要"
+    ]
+  },
+  {
+    "name": "il devait",
+    "trans": [
+      "动. devoir 的未完成过去时，il；应该，必须"
+    ]
+  },
+  {
+    "name": "je savais",
+    "trans": [
+      "动. savoir 的未完成过去时，je；知道；会"
+    ]
+  },
+  {
+    "name": "je connaissais",
+    "trans": [
+      "动. connaître 的未完成过去时，je；认识，了解"
+    ]
+  },
+  {
+    "name": "il venait",
+    "trans": [
+      "动. venir 的未完成过去时，il；来"
+    ]
+  },
+  {
+    "name": "il prenait",
+    "trans": [
+      "动. prendre 的未完成过去时，il；吃，喝；乘坐；拿"
+    ]
+  },
+  {
+    "name": "il mettait",
+    "trans": [
+      "动. mettre 的未完成过去时，il；放；穿"
+    ]
+  },
+  {
+    "name": "il voyait",
+    "trans": [
+      "动. voir 的未完成过去时，il；看见"
+    ]
+  },
+  {
+    "name": "nous croyions",
+    "trans": [
+      "动. croire 的未完成过去时，nous；相信；认为"
+    ]
+  },
+  {
+    "name": "il buvait",
+    "trans": [
+      "动. boire 的未完成过去时，il；喝"
+    ]
+  },
+  {
+    "name": "il lisait",
+    "trans": [
+      "动. lire 的未完成过去时，il；读"
+    ]
+  },
+  {
+    "name": "j'écrivais",
+    "trans": [
+      "动. écrire 的未完成过去时，je；写"
+    ]
+  },
+  {
+    "name": "il dormait",
+    "trans": [
+      "动. dormir 的未完成过去时，il；睡觉"
+    ]
+  },
+  {
+    "name": "il attendait",
+    "trans": [
+      "动. attendre 的未完成过去时，il；等"
+    ]
+  },
+  {
+    "name": "je finissais",
+    "trans": [
+      "动. finir 的未完成过去时，je；结束，完成"
+    ]
+  },
+  {
+    "name": "ils choisissaient",
+    "trans": [
+      "动. choisir 的未完成过去时，ils；选择"
+    ]
+  },
+  {
+    "name": "je conduisais",
+    "trans": [
+      "动. conduire 的未完成过去时，je；开车"
+    ]
+  },
+  {
+    "name": "nous vivions",
+    "trans": [
+      "动. vivre 的未完成过去时，nous；生活"
+    ]
+  },
+  {
+    "name": "nous riions",
+    "trans": [
+      "动. rire 的未完成过去时，nous；笑"
+    ]
+  },
+  {
+    "name": "il fallait",
+    "trans": [
+      "动. falloir 的未完成过去时，il；必须，应该；需要（无人称）"
+    ]
+  },
+  {
+    "name": "il pleuvait",
+    "trans": [
+      "动. pleuvoir 的未完成过去时，il；下雨（无人称）"
+    ]
+  },
+  {
+    "name": "je mangeais",
+    "trans": [
+      "动. manger 的未完成过去时，je；吃"
+    ]
+  },
+  {
+    "name": "nous mangions",
+    "trans": [
+      "动. manger 的未完成过去时，nous；吃"
+    ]
+  },
+  {
+    "name": "je commençais",
+    "trans": [
+      "动. commencer 的未完成过去时，je；开始"
+    ]
+  },
+  {
+    "name": "nous commencions",
+    "trans": [
+      "动. commencer 的未完成过去时，nous；开始"
+    ]
+  },
+  {
+    "name": "nous étudiions",
+    "trans": [
+      "动. étudier 的未完成过去时，nous；学习，研究"
+    ]
+  },
+  {
+    "name": "j'appelais",
+    "trans": [
+      "动. appeler 的未完成过去时，je；打电话；叫"
+    ]
+  },
+  {
+    "name": "il achetait",
+    "trans": [
+      "动. acheter 的未完成过去时，il；买"
+    ]
+  },
+  {
+    "name": "j'essayais",
+    "trans": [
+      "动. essayer 的未完成过去时，je；试，尝试（+ de）"
+    ]
+  },
+  {
+    "name": "je serai",
+    "trans": [
+      "动. être 的简单将来时，je；是；在"
+    ]
+  },
+  {
+    "name": "tu seras",
+    "trans": [
+      "动. être 的简单将来时，tu；是；在"
+    ]
+  },
+  {
+    "name": "il sera",
+    "trans": [
+      "动. être 的简单将来时，il；是；在"
+    ]
+  },
+  {
+    "name": "nous serons",
+    "trans": [
+      "动. être 的简单将来时，nous；是；在"
+    ]
+  },
+  {
+    "name": "ils seront",
+    "trans": [
+      "动. être 的简单将来时，ils；是；在"
+    ]
+  },
+  {
+    "name": "j'aurai",
+    "trans": [
+      "动. avoir 的简单将来时，je；有"
+    ]
+  },
+  {
+    "name": "il aura",
+    "trans": [
+      "动. avoir 的简单将来时，il；有"
+    ]
+  },
+  {
+    "name": "vous aurez",
+    "trans": [
+      "动. avoir 的简单将来时，vous；有"
+    ]
+  },
+  {
+    "name": "ils auront",
+    "trans": [
+      "动. avoir 的简单将来时，ils；有"
+    ]
+  },
+  {
+    "name": "j'irai",
+    "trans": [
+      "动. aller 的简单将来时，je；去"
+    ]
+  },
+  {
+    "name": "il ira",
+    "trans": [
+      "动. aller 的简单将来时，il；去"
+    ]
+  },
+  {
+    "name": "nous irons",
+    "trans": [
+      "动. aller 的简单将来时，nous；去"
+    ]
+  },
+  {
+    "name": "ils iront",
+    "trans": [
+      "动. aller 的简单将来时，ils；去"
+    ]
+  },
+  {
+    "name": "je ferai",
+    "trans": [
+      "动. faire 的简单将来时，je；做"
+    ]
+  },
+  {
+    "name": "il fera",
+    "trans": [
+      "动. faire 的简单将来时，il；（天气）是；做"
+    ]
+  },
+  {
+    "name": "vous ferez",
+    "trans": [
+      "动. faire 的简单将来时，vous；做"
+    ]
+  },
+  {
+    "name": "ils feront",
+    "trans": [
+      "动. faire 的简单将来时，ils；做"
+    ]
+  },
+  {
+    "name": "je dirai",
+    "trans": [
+      "动. dire 的简单将来时，je；说"
+    ]
+  },
+  {
+    "name": "je pourrai",
+    "trans": [
+      "动. pouvoir 的简单将来时，je；能，可以"
+    ]
+  },
+  {
+    "name": "nous pourrons",
+    "trans": [
+      "动. pouvoir 的简单将来时，nous；能，可以"
+    ]
+  },
+  {
+    "name": "ils pourront",
+    "trans": [
+      "动. pouvoir 的简单将来时，ils；能，可以"
+    ]
+  },
+  {
+    "name": "je voudrai",
+    "trans": [
+      "动. vouloir 的简单将来时，je；想要"
+    ]
+  },
+  {
+    "name": "il voudra",
+    "trans": [
+      "动. vouloir 的简单将来时，il；想要"
+    ]
+  },
+  {
+    "name": "je devrai",
+    "trans": [
+      "动. devoir 的简单将来时，je；应该，必须"
+    ]
+  },
+  {
+    "name": "il devra",
+    "trans": [
+      "动. devoir 的简单将来时，il；应该，必须"
+    ]
+  },
+  {
+    "name": "je saurai",
+    "trans": [
+      "动. savoir 的简单将来时，je；知道；会"
+    ]
+  },
+  {
+    "name": "nous saurons",
+    "trans": [
+      "动. savoir 的简单将来时，nous；知道；会"
+    ]
+  },
+  {
+    "name": "je viendrai",
+    "trans": [
+      "动. venir 的简单将来时，je；来"
+    ]
+  },
+  {
+    "name": "il viendra",
+    "trans": [
+      "动. venir 的简单将来时，il；来"
+    ]
+  },
+  {
+    "name": "ils viendront",
+    "trans": [
+      "动. venir 的简单将来时，ils；来"
+    ]
+  },
+  {
+    "name": "il deviendra",
+    "trans": [
+      "动. devenir 的简单将来时，il；变成，变得"
+    ]
+  },
+  {
+    "name": "je me souviendrai",
+    "trans": [
+      "动. se souvenir 的简单将来时，je；记得（+ de）"
+    ]
+  },
+  {
+    "name": "il tiendra",
+    "trans": [
+      "动. tenir 的简单将来时，il；拿着，握住；撑住"
+    ]
+  },
+  {
+    "name": "je verrai",
+    "trans": [
+      "动. voir 的简单将来时，je；看见"
+    ]
+  },
+  {
+    "name": "nous verrons",
+    "trans": [
+      "动. voir 的简单将来时，nous；看见"
+    ]
+  },
+  {
+    "name": "j'enverrai",
+    "trans": [
+      "动. envoyer 的简单将来时，je；寄，发送"
+    ]
+  },
+  {
+    "name": "il enverra",
+    "trans": [
+      "动. envoyer 的简单将来时，il；寄，发送"
+    ]
+  },
+  {
+    "name": "je recevrai",
+    "trans": [
+      "动. recevoir 的简单将来时，je；收到；接待"
+    ]
+  },
+  {
+    "name": "je courrai",
+    "trans": [
+      "动. courir 的简单将来时，je；跑"
+    ]
+  },
+  {
+    "name": "il mourra",
+    "trans": [
+      "动. mourir 的简单将来时，il；死"
+    ]
+  },
+  {
+    "name": "il faudra",
+    "trans": [
+      "动. falloir 的简单将来时，il；必须，应该；需要（无人称）"
+    ]
+  },
+  {
+    "name": "il pleuvra",
+    "trans": [
+      "动. pleuvoir 的简单将来时，il；下雨（无人称）"
+    ]
+  },
+  {
+    "name": "il vaudra",
+    "trans": [
+      "动. valoir 的简单将来时，il；值"
+    ]
+  },
+  {
+    "name": "je prendrai",
+    "trans": [
+      "动. prendre 的简单将来时，je；吃，喝；乘坐；拿"
+    ]
+  },
+  {
+    "name": "il mettra",
+    "trans": [
+      "动. mettre 的简单将来时，il；花（时间）；放；穿"
+    ]
+  },
+  {
+    "name": "je boirai",
+    "trans": [
+      "动. boire 的简单将来时，je；喝"
+    ]
+  },
+  {
+    "name": "j'écrirai",
+    "trans": [
+      "动. écrire 的简单将来时，je；写"
+    ]
+  },
+  {
+    "name": "il connaîtra",
+    "trans": [
+      "动. connaître 的简单将来时，il；认识，了解（新拼写可省去长音符）"
+    ]
+  },
+  {
+    "name": "je partirai",
+    "trans": [
+      "动. partir 的简单将来时，je；离开，出发"
+    ]
+  },
+  {
+    "name": "j'ouvrirai",
+    "trans": [
+      "动. ouvrir 的简单将来时，je；打开"
+    ]
+  },
+  {
+    "name": "j'attendrai",
+    "trans": [
+      "动. attendre 的简单将来时，je；等"
+    ]
+  },
+  {
+    "name": "il perdra",
+    "trans": [
+      "动. perdre 的简单将来时，il；丢失；输"
+    ]
+  },
+  {
+    "name": "nous finirons",
+    "trans": [
+      "动. finir 的简单将来时，nous；结束，完成"
+    ]
+  },
+  {
+    "name": "je conduirai",
+    "trans": [
+      "动. conduire 的简单将来时，je；开车"
+    ]
+  },
+  {
+    "name": "je m'assiérai",
+    "trans": [
+      "动. s'asseoir 的简单将来时，je；坐下（另有 -oi- 的变法）"
+    ]
+  },
+  {
+    "name": "je mangerai",
+    "trans": [
+      "动. manger 的简单将来时，je；吃"
+    ]
+  },
+  {
+    "name": "nous commencerons",
+    "trans": [
+      "动. commencer 的简单将来时，nous；开始"
+    ]
+  },
+  {
+    "name": "j'achèterai",
+    "trans": [
+      "动. acheter 的简单将来时，je；买"
+    ]
+  },
+  {
+    "name": "je me lèverai",
+    "trans": [
+      "动. se lever 的简单将来时，je；起床，站起来"
+    ]
+  },
+  {
+    "name": "j'appellerai",
+    "trans": [
+      "动. appeler 的简单将来时，je；打电话；叫"
+    ]
+  },
+  {
+    "name": "nous appellerons",
+    "trans": [
+      "动. appeler 的简单将来时，nous；打电话；叫"
+    ]
+  },
+  {
+    "name": "je jetterai",
+    "trans": [
+      "动. jeter 的简单将来时，je；扔"
+    ]
+  },
+  {
+    "name": "je paierai",
+    "trans": [
+      "动. payer 的简单将来时，je；付钱（y 也可以不变 i）"
+    ]
+  },
+  {
+    "name": "j'essaierai",
+    "trans": [
+      "动. essayer 的简单将来时，je；试，尝试（+ de）（y 也可以不变 i）"
+    ]
+  },
+  {
+    "name": "il nettoiera",
+    "trans": [
+      "动. nettoyer 的简单将来时，il；打扫，弄干净"
+    ]
+  },
+  {
+    "name": "j'étudierai",
+    "trans": [
+      "动. étudier 的简单将来时，je；学习，研究"
+    ]
+  },
+  {
+    "name": "il jouera",
+    "trans": [
+      "动. jouer 的简单将来时，il；玩；演奏；（体育）打，踢"
+    ]
+  },
+  {
+    "name": "j'oublierai",
+    "trans": [
+      "动. oublier 的简单将来时，je；忘记"
+    ]
+  },
+  {
+    "name": "il remerciera",
+    "trans": [
+      "动. remercier 的简单将来时，il；感谢"
+    ]
+  },
+  {
+    "name": "je serais",
+    "trans": [
+      "动. être 的条件式现在时，je；是；在"
+    ]
+  },
+  {
+    "name": "il serait",
+    "trans": [
+      "动. être 的条件式现在时，il；是；在"
+    ]
+  },
+  {
+    "name": "nous serions",
+    "trans": [
+      "动. être 的条件式现在时，nous；是；在"
+    ]
+  },
+  {
+    "name": "j'aurais",
+    "trans": [
+      "动. avoir 的条件式现在时，je；有"
+    ]
+  },
+  {
+    "name": "tu aurais",
+    "trans": [
+      "动. avoir 的条件式现在时，tu；有"
+    ]
+  },
+  {
+    "name": "il aurait",
+    "trans": [
+      "动. avoir 的条件式现在时，il；有"
+    ]
+  },
+  {
+    "name": "j'irais",
+    "trans": [
+      "动. aller 的条件式现在时，je；去"
+    ]
+  },
+  {
+    "name": "nous irions",
+    "trans": [
+      "动. aller 的条件式现在时，nous；去"
+    ]
+  },
+  {
+    "name": "je ferais",
+    "trans": [
+      "动. faire 的条件式现在时，je；做"
+    ]
+  },
+  {
+    "name": "il ferait",
+    "trans": [
+      "动. faire 的条件式现在时，il；做"
+    ]
+  },
+  {
+    "name": "je dirais",
+    "trans": [
+      "动. dire 的条件式现在时，je；说"
+    ]
+  },
+  {
+    "name": "je pourrais",
+    "trans": [
+      "动. pouvoir 的条件式现在时，je；能，可以"
+    ]
+  },
+  {
+    "name": "tu pourrais",
+    "trans": [
+      "动. pouvoir 的条件式现在时，tu；能，可以"
+    ]
+  },
+  {
+    "name": "nous pourrions",
+    "trans": [
+      "动. pouvoir 的条件式现在时，nous；能，可以"
+    ]
+  },
+  {
+    "name": "vous pourriez",
+    "trans": [
+      "动. pouvoir 的条件式现在时，vous；能，可以"
+    ]
+  },
+  {
+    "name": "je voudrais",
+    "trans": [
+      "动. vouloir 的条件式现在时，je；想要"
+    ]
+  },
+  {
+    "name": "il voudrait",
+    "trans": [
+      "动. vouloir 的条件式现在时，il；想要"
+    ]
+  },
+  {
+    "name": "nous voudrions",
+    "trans": [
+      "动. vouloir 的条件式现在时，nous；想要"
+    ]
+  },
+  {
+    "name": "ils voudraient",
+    "trans": [
+      "动. vouloir 的条件式现在时，ils；想要"
+    ]
+  },
+  {
+    "name": "je devrais",
+    "trans": [
+      "动. devoir 的条件式现在时，je；应该，必须"
+    ]
+  },
+  {
+    "name": "tu devrais",
+    "trans": [
+      "动. devoir 的条件式现在时，tu；应该，必须"
+    ]
+  },
+  {
+    "name": "vous devriez",
+    "trans": [
+      "动. devoir 的条件式现在时，vous；应该，必须"
+    ]
+  },
+  {
+    "name": "je saurais",
+    "trans": [
+      "动. savoir 的条件式现在时，je；知道；会"
+    ]
+  },
+  {
+    "name": "je viendrais",
+    "trans": [
+      "动. venir 的条件式现在时，je；来"
+    ]
+  },
+  {
+    "name": "il viendrait",
+    "trans": [
+      "动. venir 的条件式现在时，il；来"
+    ]
+  },
+  {
+    "name": "il tiendrait",
+    "trans": [
+      "动. tenir 的条件式现在时，il；放得下；拿着，握住"
+    ]
+  },
+  {
+    "name": "je verrais",
+    "trans": [
+      "动. voir 的条件式现在时，je；看见"
+    ]
+  },
+  {
+    "name": "il enverrait",
+    "trans": [
+      "动. envoyer 的条件式现在时，il；寄，发送"
+    ]
+  },
+  {
+    "name": "il faudrait",
+    "trans": [
+      "动. falloir 的条件式现在时，il；必须，应该；需要（无人称）"
+    ]
+  },
+  {
+    "name": "il vaudrait",
+    "trans": [
+      "动. valoir 的条件式现在时，il；值；（与 mieux 连用）最好"
+    ]
+  },
+  {
+    "name": "il pleuvrait",
+    "trans": [
+      "动. pleuvoir 的条件式现在时，il；下雨（无人称）"
+    ]
+  },
+  {
+    "name": "je prendrais",
+    "trans": [
+      "动. prendre 的条件式现在时，je；吃，喝；乘坐；拿"
+    ]
+  },
+  {
+    "name": "il mettrait",
+    "trans": [
+      "动. mettre 的条件式现在时，il；花（时间）；放；穿"
+    ]
+  },
+  {
+    "name": "je partirais",
+    "trans": [
+      "动. partir 的条件式现在时，je；离开，出发"
+    ]
+  },
+  {
+    "name": "nous vivrions",
+    "trans": [
+      "动. vivre 的条件式现在时，nous；生活"
+    ]
+  },
+  {
+    "name": "j'aimerais",
+    "trans": [
+      "动. aimer 的条件式现在时，je；喜欢，愿意"
+    ]
+  },
+  {
+    "name": "nous aimerions",
+    "trans": [
+      "动. aimer 的条件式现在时，nous；喜欢，愿意"
+    ]
+  },
+  {
+    "name": "j'achèterais",
+    "trans": [
+      "动. acheter 的条件式现在时，je；买"
+    ]
+  },
+  {
+    "name": "j'appellerais",
+    "trans": [
+      "动. appeler 的条件式现在时，je；打电话；叫"
+    ]
+  },
+  {
+    "name": "je préférerais",
+    "trans": [
+      "动. préférer 的条件式现在时，je；更喜欢，宁愿（新拼写第二个音符写 è）"
+    ]
+  },
+  {
+    "name": "il paierait",
+    "trans": [
+      "动. payer 的条件式现在时，il；付钱（y 也可以不变 i）"
+    ]
+  },
+  {
+    "name": "que je sois",
+    "trans": [
+      "动. être 的虚拟式现在时，je；是；在"
+    ]
+  },
+  {
+    "name": "que tu sois",
+    "trans": [
+      "动. être 的虚拟式现在时，tu；是；在"
+    ]
+  },
+  {
+    "name": "qu'il soit",
+    "trans": [
+      "动. être 的虚拟式现在时，il；是；在"
+    ]
+  },
+  {
+    "name": "que nous soyons",
+    "trans": [
+      "动. être 的虚拟式现在时，nous；是；在"
+    ]
+  },
+  {
+    "name": "que vous soyez",
+    "trans": [
+      "动. être 的虚拟式现在时，vous；是；在"
+    ]
+  },
+  {
+    "name": "qu'ils soient",
+    "trans": [
+      "动. être 的虚拟式现在时，ils；是；在"
+    ]
+  },
+  {
+    "name": "que j'aie",
+    "trans": [
+      "动. avoir 的虚拟式现在时，je；有"
+    ]
+  },
+  {
+    "name": "que tu aies",
+    "trans": [
+      "动. avoir 的虚拟式现在时，tu；有"
+    ]
+  },
+  {
+    "name": "qu'il ait",
+    "trans": [
+      "动. avoir 的虚拟式现在时，il；有"
+    ]
+  },
+  {
+    "name": "que nous ayons",
+    "trans": [
+      "动. avoir 的虚拟式现在时，nous；有"
+    ]
+  },
+  {
+    "name": "que vous ayez",
+    "trans": [
+      "动. avoir 的虚拟式现在时，vous；有"
+    ]
+  },
+  {
+    "name": "qu'ils aient",
+    "trans": [
+      "动. avoir 的虚拟式现在时，ils；有"
+    ]
+  },
+  {
+    "name": "que j'aille",
+    "trans": [
+      "动. aller 的虚拟式现在时，je；去"
+    ]
+  },
+  {
+    "name": "qu'il aille",
+    "trans": [
+      "动. aller 的虚拟式现在时，il；去"
+    ]
+  },
+  {
+    "name": "que nous allions",
+    "trans": [
+      "动. aller 的虚拟式现在时，nous；去"
+    ]
+  },
+  {
+    "name": "qu'ils aillent",
+    "trans": [
+      "动. aller 的虚拟式现在时，ils；去"
+    ]
+  },
+  {
+    "name": "que je fasse",
+    "trans": [
+      "动. faire 的虚拟式现在时，je；做"
+    ]
+  },
+  {
+    "name": "qu'il fasse",
+    "trans": [
+      "动. faire 的虚拟式现在时，il；（天气）是；做"
+    ]
+  },
+  {
+    "name": "que nous fassions",
+    "trans": [
+      "动. faire 的虚拟式现在时，nous；做"
+    ]
+  },
+  {
+    "name": "que vous fassiez",
+    "trans": [
+      "动. faire 的虚拟式现在时，vous；做"
+    ]
+  },
+  {
+    "name": "qu'ils fassent",
+    "trans": [
+      "动. faire 的虚拟式现在时，ils；做"
+    ]
+  },
+  {
+    "name": "que je puisse",
+    "trans": [
+      "动. pouvoir 的虚拟式现在时，je；能，可以"
+    ]
+  },
+  {
+    "name": "qu'il puisse",
+    "trans": [
+      "动. pouvoir 的虚拟式现在时，il；能，可以"
+    ]
+  },
+  {
+    "name": "que nous puissions",
+    "trans": [
+      "动. pouvoir 的虚拟式现在时，nous；能，可以"
+    ]
+  },
+  {
+    "name": "qu'ils puissent",
+    "trans": [
+      "动. pouvoir 的虚拟式现在时，ils；能，可以"
+    ]
+  },
+  {
+    "name": "que je veuille",
+    "trans": [
+      "动. vouloir 的虚拟式现在时，je；想要"
+    ]
+  },
+  {
+    "name": "qu'il veuille",
+    "trans": [
+      "动. vouloir 的虚拟式现在时，il；想要"
+    ]
+  },
+  {
+    "name": "que je sache",
+    "trans": [
+      "动. savoir 的虚拟式现在时，je；知道；会"
+    ]
+  },
+  {
+    "name": "qu'il sache",
+    "trans": [
+      "动. savoir 的虚拟式现在时，il；知道；会"
+    ]
+  },
+  {
+    "name": "que vous sachiez",
+    "trans": [
+      "动. savoir 的虚拟式现在时，vous；知道；会"
+    ]
+  },
+  {
+    "name": "que je doive",
+    "trans": [
+      "动. devoir 的虚拟式现在时，je；应该，必须"
+    ]
+  },
+  {
+    "name": "que je vienne",
+    "trans": [
+      "动. venir 的虚拟式现在时，je；来"
+    ]
+  },
+  {
+    "name": "que nous venions",
+    "trans": [
+      "动. venir 的虚拟式现在时，nous；来"
+    ]
+  },
+  {
+    "name": "qu'ils viennent",
+    "trans": [
+      "动. venir 的虚拟式现在时，ils；来"
+    ]
+  },
+  {
+    "name": "qu'il tienne",
+    "trans": [
+      "动. tenir 的虚拟式现在时，il；拿着，握住"
+    ]
+  },
+  {
+    "name": "que je prenne",
+    "trans": [
+      "动. prendre 的虚拟式现在时，je；乘坐；拿；吃，喝"
+    ]
+  },
+  {
+    "name": "que nous prenions",
+    "trans": [
+      "动. prendre 的虚拟式现在时，nous；吃，喝；乘坐；拿"
+    ]
+  },
+  {
+    "name": "qu'ils prennent",
+    "trans": [
+      "动. prendre 的虚拟式现在时，ils；乘坐；拿；吃，喝"
+    ]
+  },
+  {
+    "name": "que tu comprennes",
+    "trans": [
+      "动. comprendre 的虚拟式现在时，tu；懂，理解"
+    ]
+  },
+  {
+    "name": "que je mette",
+    "trans": [
+      "动. mettre 的虚拟式现在时，je；放；穿"
+    ]
+  },
+  {
+    "name": "que je dise",
+    "trans": [
+      "动. dire 的虚拟式现在时，je；说"
+    ]
+  },
+  {
+    "name": "que vous disiez",
+    "trans": [
+      "动. dire 的虚拟式现在时，vous；说"
+    ]
+  },
+  {
+    "name": "que je voie",
+    "trans": [
+      "动. voir 的虚拟式现在时，je；看见"
+    ]
+  },
+  {
+    "name": "que nous voyions",
+    "trans": [
+      "动. voir 的虚拟式现在时，nous；看见"
+    ]
+  },
+  {
+    "name": "qu'il croie",
+    "trans": [
+      "动. croire 的虚拟式现在时，il；相信；认为"
+    ]
+  },
+  {
+    "name": "que tu boives",
+    "trans": [
+      "动. boire 的虚拟式现在时，tu；喝"
+    ]
+  },
+  {
+    "name": "que nous buvions",
+    "trans": [
+      "动. boire 的虚拟式现在时，nous；喝"
+    ]
+  },
+  {
+    "name": "que je reçoive",
+    "trans": [
+      "动. recevoir 的虚拟式现在时，je；收到；接待"
+    ]
+  },
+  {
+    "name": "que tu lises",
+    "trans": [
+      "动. lire 的虚拟式现在时，tu；读"
+    ]
+  },
+  {
+    "name": "que tu écrives",
+    "trans": [
+      "动. écrire 的虚拟式现在时，tu；写"
+    ]
+  },
+  {
+    "name": "que nous partions",
+    "trans": [
+      "动. partir 的虚拟式现在时，nous；离开，出发"
+    ]
+  },
+  {
+    "name": "que tu dormes",
+    "trans": [
+      "动. dormir 的虚拟式现在时，tu；睡觉"
+    ]
+  },
+  {
+    "name": "que je finisse",
+    "trans": [
+      "动. finir 的虚拟式现在时，je；结束，完成"
+    ]
+  },
+  {
+    "name": "qu'il finisse",
+    "trans": [
+      "动. finir 的虚拟式现在时，il；结束，完成"
+    ]
+  },
+  {
+    "name": "que nous choisissions",
+    "trans": [
+      "动. choisir 的虚拟式现在时，nous；选择"
+    ]
+  },
+  {
+    "name": "que j'attende",
+    "trans": [
+      "动. attendre 的虚拟式现在时，je；等"
+    ]
+  },
+  {
+    "name": "que tu répondes",
+    "trans": [
+      "动. répondre 的虚拟式现在时，tu；回答（+ à）"
+    ]
+  },
+  {
+    "name": "que tu conduises",
+    "trans": [
+      "动. conduire 的虚拟式现在时，tu；开车"
+    ]
+  },
+  {
+    "name": "qu'il suive",
+    "trans": [
+      "动. suivre 的虚拟式现在时，il；跟着；关注；上（课）"
+    ]
+  },
+  {
+    "name": "qu'il vive",
+    "trans": [
+      "动. vivre 的虚拟式现在时，il；生活"
+    ]
+  },
+  {
+    "name": "qu'il pleuve",
+    "trans": [
+      "动. pleuvoir 的虚拟式现在时，il；下雨（无人称）"
+    ]
+  },
+  {
+    "name": "qu'il faille",
+    "trans": [
+      "动. falloir 的虚拟式现在时，il；必须，应该；需要（无人称）"
+    ]
+  },
+  {
+    "name": "qu'il vaille",
+    "trans": [
+      "动. valoir 的虚拟式现在时，il；值"
+    ]
+  },
+  {
+    "name": "que tu ailles",
+    "trans": [
+      "动. aller 的虚拟式现在时，tu；去"
+    ]
+  },
+  {
+    "name": "que nous mangions",
+    "trans": [
+      "动. manger 的虚拟式现在时，nous；吃"
+    ]
+  },
+  {
+    "name": "que tu achètes",
+    "trans": [
+      "动. acheter 的虚拟式现在时，tu；买"
+    ]
+  },
+  {
+    "name": "que nous étudiions",
+    "trans": [
+      "动. étudier 的虚拟式现在时，nous；学习，研究"
+    ]
+  },
+  {
+    "name": "que tu te lèves",
+    "trans": [
+      "动. se lever 的虚拟式现在时，tu；起床，站起来"
+    ]
+  },
+  {
+    "name": "sois",
+    "trans": [
+      "动. être 的命令式，tu；是；要（表现得）"
+    ]
+  },
+  {
+    "name": "soyons",
+    "trans": [
+      "动. être 的命令式，nous；是；要（表现得）"
+    ]
+  },
+  {
+    "name": "soyez",
+    "trans": [
+      "动. être 的命令式，vous；是；要（表现得）"
+    ]
+  },
+  {
+    "name": "aie",
+    "trans": [
+      "动. avoir 的命令式，tu；有"
+    ]
+  },
+  {
+    "name": "ayez",
+    "trans": [
+      "动. avoir 的命令式，vous；有"
+    ]
+  },
+  {
+    "name": "va",
+    "trans": [
+      "动. aller 的命令式，tu；去"
+    ]
+  },
+  {
+    "name": "allons",
+    "trans": [
+      "动. aller 的命令式，nous；去"
+    ]
+  },
+  {
+    "name": "allez",
+    "trans": [
+      "动. aller 的命令式，vous；去"
+    ]
+  },
+  {
+    "name": "vas-y",
+    "trans": [
+      "动. y aller 的命令式，tu；去吧，开始吧（+ y 时加 -s）"
+    ]
+  },
+  {
+    "name": "fais",
+    "trans": [
+      "动. faire 的命令式，tu；做"
+    ]
+  },
+  {
+    "name": "faites",
+    "trans": [
+      "动. faire 的命令式，vous；做"
+    ]
+  },
+  {
+    "name": "dis",
+    "trans": [
+      "动. dire 的命令式，tu；说"
+    ]
+  },
+  {
+    "name": "dites",
+    "trans": [
+      "动. dire 的命令式，vous；说"
+    ]
+  },
+  {
+    "name": "sache",
+    "trans": [
+      "动. savoir 的命令式，tu；知道"
+    ]
+  },
+  {
+    "name": "sachez",
+    "trans": [
+      "动. savoir 的命令式，vous；知道"
+    ]
+  },
+  {
+    "name": "veuillez",
+    "trans": [
+      "动. vouloir 的命令式，vous；请（+ 动词不定式，正式用语）"
+    ]
+  },
+  {
+    "name": "viens",
+    "trans": [
+      "动. venir 的命令式，tu；来"
+    ]
+  },
+  {
+    "name": "tiens",
+    "trans": [
+      "动. tenir 的命令式，tu；拿着，握住"
+    ]
+  },
+  {
+    "name": "prends",
+    "trans": [
+      "动. prendre 的命令式，tu；拿；乘坐；吃，喝"
+    ]
+  },
+  {
+    "name": "prenez",
+    "trans": [
+      "动. prendre 的命令式，vous；走（路）；乘坐；拿"
+    ]
+  },
+  {
+    "name": "mets",
+    "trans": [
+      "动. mettre 的命令式，tu；穿；放"
+    ]
+  },
+  {
+    "name": "bois",
+    "trans": [
+      "动. boire 的命令式，tu；喝"
+    ]
+  },
+  {
+    "name": "écris",
+    "trans": [
+      "动. écrire 的命令式，tu；写"
+    ]
+  },
+  {
+    "name": "ouvre",
+    "trans": [
+      "动. ouvrir 的命令式，tu；打开（词尾没有 -s）"
+    ]
+  },
+  {
+    "name": "attends",
+    "trans": [
+      "动. attendre 的命令式，tu；等"
+    ]
+  },
+  {
+    "name": "finis",
+    "trans": [
+      "动. finir 的命令式，tu；结束，完成"
+    ]
+  },
+  {
+    "name": "regarde",
+    "trans": [
+      "动. regarder 的命令式，tu；看（词尾没有 -s）"
+    ]
+  },
+  {
+    "name": "écoute",
+    "trans": [
+      "动. écouter 的命令式，tu；听（词尾没有 -s）"
+    ]
+  },
+  {
+    "name": "donne-moi",
+    "trans": [
+      "动. donner 的命令式，tu；给（后接“我”）"
+    ]
+  },
+  {
+    "name": "mangeons",
+    "trans": [
+      "动. manger 的命令式，nous；吃"
+    ]
+  },
+  {
+    "name": "commençons",
+    "trans": [
+      "动. commencer 的命令式，nous；开始"
+    ]
+  },
+  {
+    "name": "appelle",
+    "trans": [
+      "动. appeler 的命令式，tu；打电话；叫"
+    ]
+  },
+  {
+    "name": "lève-toi",
+    "trans": [
+      "动. se lever 的命令式，tu；起床，站起来"
+    ]
+  },
+  {
+    "name": "assieds-toi",
+    "trans": [
+      "动. s'asseoir 的命令式，tu；坐下（另有 -oi- 的变法）"
+    ]
+  },
+  {
+    "name": "asseyez-vous",
+    "trans": [
+      "动. s'asseoir 的命令式，vous；坐下（另有 -oi- 的变法）"
+    ]
+  },
+  {
+    "name": "dépêche-toi",
+    "trans": [
+      "动. se dépêcher 的命令式，tu；赶快"
+    ]
+  },
+  {
+    "name": "été",
+    "trans": [
+      "动. être 的过去分词；是；去过"
+    ]
+  },
+  {
+    "name": "eu",
+    "trans": [
+      "动. avoir 的过去分词；有；得到"
+    ]
+  },
+  {
+    "name": "allé",
+    "trans": [
+      "动. aller 的过去分词；去（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "fait",
+    "trans": [
+      "动. faire 的过去分词；做"
+    ]
+  },
+  {
+    "name": "dit",
+    "trans": [
+      "动. dire 的过去分词；说"
+    ]
+  },
+  {
+    "name": "pu",
+    "trans": [
+      "动. pouvoir 的过去分词；能，可以"
+    ]
+  },
+  {
+    "name": "voulu",
+    "trans": [
+      "动. vouloir 的过去分词；想要"
+    ]
+  },
+  {
+    "name": "dû",
+    "trans": [
+      "动. devoir 的过去分词；应该，必须（阳性单数要写长音符）"
+    ]
+  },
+  {
+    "name": "su",
+    "trans": [
+      "动. savoir 的过去分词；知道；会"
+    ]
+  },
+  {
+    "name": "connu",
+    "trans": [
+      "动. connaître 的过去分词；认识，了解"
+    ]
+  },
+  {
+    "name": "reconnu",
+    "trans": [
+      "动. reconnaître 的过去分词；认出；承认"
+    ]
+  },
+  {
+    "name": "venu",
+    "trans": [
+      "动. venir 的过去分词；来（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "revenu",
+    "trans": [
+      "动. revenir 的过去分词；回来（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "devenu",
+    "trans": [
+      "动. devenir 的过去分词；变成，变得（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "tenu",
+    "trans": [
+      "动. tenir 的过去分词；拿着，握住；遵守（诺言）"
+    ]
+  },
+  {
+    "name": "obtenu",
+    "trans": [
+      "动. obtenir 的过去分词；得到，获得"
+    ]
+  },
+  {
+    "name": "pris",
+    "trans": [
+      "动. prendre 的过去分词；拿；乘坐；吃，喝"
+    ]
+  },
+  {
+    "name": "compris",
+    "trans": [
+      "动. comprendre 的过去分词；懂，理解"
+    ]
+  },
+  {
+    "name": "appris",
+    "trans": [
+      "动. apprendre 的过去分词；学，学习；得知"
+    ]
+  },
+  {
+    "name": "surpris",
+    "trans": [
+      "动. surprendre 的过去分词；使吃惊；撞见"
+    ]
+  },
+  {
+    "name": "mis",
+    "trans": [
+      "动. mettre 的过去分词；放；穿"
+    ]
+  },
+  {
+    "name": "permis",
+    "trans": [
+      "动. permettre 的过去分词；使……成为可能；允许"
+    ]
+  },
+  {
+    "name": "promis",
+    "trans": [
+      "动. promettre 的过去分词；答应，承诺"
+    ]
+  },
+  {
+    "name": "assis",
+    "trans": [
+      "动. s'asseoir 的过去分词；坐下（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "vu",
+    "trans": [
+      "动. voir 的过去分词；看见"
+    ]
+  },
+  {
+    "name": "cru",
+    "trans": [
+      "动. croire 的过去分词；以为，认为；相信"
+    ]
+  },
+  {
+    "name": "bu",
+    "trans": [
+      "动. boire 的过去分词；喝"
+    ]
+  },
+  {
+    "name": "reçu",
+    "trans": [
+      "动. recevoir 的过去分词；收到；接待"
+    ]
+  },
+  {
+    "name": "lu",
+    "trans": [
+      "动. lire 的过去分词；读"
+    ]
+  },
+  {
+    "name": "élu",
+    "trans": [
+      "动. élire 的过去分词；选举，选出"
+    ]
+  },
+  {
+    "name": "écrit",
+    "trans": [
+      "动. écrire 的过去分词；写"
+    ]
+  },
+  {
+    "name": "plu",
+    "trans": [
+      "动. pleuvoir 的过去分词；下雨；（同形）使喜欢（plaire）"
+    ]
+  },
+  {
+    "name": "fallu",
+    "trans": [
+      "动. falloir 的过去分词；必须，应该；需要（无人称）"
+    ]
+  },
+  {
+    "name": "valu",
+    "trans": [
+      "动. valoir 的过去分词；值"
+    ]
+  },
+  {
+    "name": "couru",
+    "trans": [
+      "动. courir 的过去分词；跑"
+    ]
+  },
+  {
+    "name": "perdu",
+    "trans": [
+      "动. perdre 的过去分词；丢失；输"
+    ]
+  },
+  {
+    "name": "rendu",
+    "trans": [
+      "动. rendre 的过去分词；归还；使变得"
+    ]
+  },
+  {
+    "name": "attendu",
+    "trans": [
+      "动. attendre 的过去分词；等"
+    ]
+  },
+  {
+    "name": "descendu",
+    "trans": [
+      "动. descendre 的过去分词；下来，下去（不带宾语时用 être）"
+    ]
+  },
+  {
+    "name": "vécu",
+    "trans": [
+      "动. vivre 的过去分词；生活"
+    ]
+  },
+  {
+    "name": "suivi",
+    "trans": [
+      "动. suivre 的过去分词；跟着；关注；上（课）"
+    ]
+  },
+  {
+    "name": "parti",
+    "trans": [
+      "动. partir 的过去分词；离开，出发（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "sorti",
+    "trans": [
+      "动. sortir 的过去分词；出去（不带宾语时用 être）"
+    ]
+  },
+  {
+    "name": "dormi",
+    "trans": [
+      "动. dormir 的过去分词；睡觉"
+    ]
+  },
+  {
+    "name": "fini",
+    "trans": [
+      "动. finir 的过去分词；结束，完成"
+    ]
+  },
+  {
+    "name": "réussi",
+    "trans": [
+      "动. réussir 的过去分词；成功；考及格（+ à）"
+    ]
+  },
+  {
+    "name": "ri",
+    "trans": [
+      "动. rire 的过去分词；笑"
+    ]
+  },
+  {
+    "name": "ouvert",
+    "trans": [
+      "动. ouvrir 的过去分词；打开"
+    ]
+  },
+  {
+    "name": "offert",
+    "trans": [
+      "动. offrir 的过去分词；赠送"
+    ]
+  },
+  {
+    "name": "découvert",
+    "trans": [
+      "动. découvrir 的过去分词；发现"
+    ]
+  },
+  {
+    "name": "mort",
+    "trans": [
+      "动. mourir 的过去分词；死（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "né",
+    "trans": [
+      "动. naître 的过去分词；出生（复合过去时用 être）"
+    ]
+  },
+  {
+    "name": "conduit",
+    "trans": [
+      "动. conduire 的过去分词；开车；带领"
+    ]
+  },
+  {
+    "name": "construit",
+    "trans": [
+      "动. construire 的过去分词；建造"
+    ]
+  },
+  {
+    "name": "traduit",
+    "trans": [
+      "动. traduire 的过去分词；翻译"
+    ]
+  },
+  {
+    "name": "éteint",
+    "trans": [
+      "动. éteindre 的过去分词；关（灯、电器）"
+    ]
+  },
+  {
+    "name": "peint",
+    "trans": [
+      "动. peindre 的过去分词；画（颜料画）；刷漆"
+    ]
+  },
+  {
+    "name": "rejoint",
+    "trans": [
+      "动. rejoindre 的过去分词；与……会合"
+    ]
+  },
+  {
+    "name": "résolu",
+    "trans": [
+      "动. résoudre 的过去分词；解决"
+    ]
+  },
+  {
+    "name": "convaincu",
+    "trans": [
+      "动. convaincre 的过去分词；说服"
+    ]
+  },
+  {
+    "name": "battu",
+    "trans": [
+      "动. battre 的过去分词；打；打败"
+    ]
+  },
+  {
+    "name": "disparu",
+    "trans": [
+      "动. disparaître 的过去分词；消失，不见"
+    ]
+  },
+  {
+    "name": "payé",
+    "trans": [
+      "动. payer 的过去分词；付钱"
+    ]
+  },
+  {
+    "name": "créé",
+    "trans": [
+      "动. créer 的过去分词；创造，创建"
+    ]
+  },
+  {
+    "name": "étant",
+    "trans": [
+      "动. être 的现在分词；是；在"
+    ]
+  },
+  {
+    "name": "ayant",
+    "trans": [
+      "动. avoir 的现在分词；有"
+    ]
+  },
+  {
+    "name": "sachant",
+    "trans": [
+      "动. savoir 的现在分词；知道；会"
+    ]
+  },
+  {
+    "name": "faisant",
+    "trans": [
+      "动. faire 的现在分词；做"
+    ]
+  },
+  {
+    "name": "allant",
+    "trans": [
+      "动. aller 的现在分词；去"
+    ]
+  },
+  {
+    "name": "venant",
+    "trans": [
+      "动. venir 的现在分词；来"
+    ]
+  },
+  {
+    "name": "prenant",
+    "trans": [
+      "动. prendre 的现在分词；走（路）；乘坐；拿"
+    ]
+  },
+  {
+    "name": "buvant",
+    "trans": [
+      "动. boire 的现在分词；喝"
+    ]
+  },
+  {
+    "name": "voyant",
+    "trans": [
+      "动. voir 的现在分词；看见"
+    ]
+  },
+  {
+    "name": "croyant",
+    "trans": [
+      "动. croire 的现在分词；相信；认为"
+    ]
+  },
+  {
+    "name": "lisant",
+    "trans": [
+      "动. lire 的现在分词；读"
+    ]
+  },
+  {
+    "name": "finissant",
+    "trans": [
+      "动. finir 的现在分词；结束，完成"
+    ]
+  },
+  {
+    "name": "conduisant",
+    "trans": [
+      "动. conduire 的现在分词；开车"
+    ]
+  },
+  {
+    "name": "mangeant",
+    "trans": [
+      "动. manger 的现在分词；吃"
+    ]
+  },
+  {
+    "name": "commençant",
+    "trans": [
+      "动. commencer 的现在分词；开始"
+    ]
+  }
+]

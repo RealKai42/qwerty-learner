@@ -1,0 +1,534 @@
+[
+  {
+    "id": "fr-installation-ne-souriez-pas",
+    "language": "fr",
+    "dict": "french-settling",
+    "from": "la candidature",
+    "to": "le tampon",
+    "title": "Ne souriez pas !",
+    "titleZh": "请不要笑",
+    "words": {
+      "prendre rendez-vous": "预约",
+      "la préfecture": "省政府（办居留的机关）",
+      "renouveler": "续办，更新（变位时拼写有变化）",
+      "le titre de séjour": "居留证，居留许可",
+      "le dossier": "（申请）材料，档案；文件夹",
+      "le passeport": "护照",
+      "la convocation": "（约见、考试的）通知书，传唤",
+      "l'acte de naissance": "出生证明（阳性）",
+      "le justificatif de domicile": "住址证明",
+      "la photocopie": "复印件",
+      "l'original": "原件（阳性，复数词尾 -aux）",
+      "faire la queue": "排队",
+      "se présenter": "到场，前来；自我介绍（复合过去时用 être）",
+      "le guichet": "售票口，窗口",
+      "le formulaire": "表格",
+      "cocher": "打勾，勾选",
+      "la case": "（表格里的）方格",
+      "la signature": "签名",
+      "la photo d'identité": "证件照",
+      "le rez-de-chaussée": "底层，一楼（复数同形）",
+      "les impôts": "税，税款；（口语）税务局（阳性复数）",
+      "le tampon": "公章，印章；卫生棉条",
+      "la demande": "申请，请求",
+      "le récépissé": "（已递交居留申请的）临时凭证；回执",
+      "être en règle": "手续齐全，证件合法"
+    },
+    "text": [
+      [
+        {
+          "en": "Omar avait pris rendez-vous à la préfecture pour renouveler son titre de séjour.",
+          "zh": "奥马尔在省政府约好了时间，要续办居留证。"
+        },
+        {
+          "en": "Son dossier était énorme : passeport, convocation, acte de naissance, justificatif de domicile.",
+          "zh": "他的材料厚厚一沓：护照、通知书、出生证明、住址证明。"
+        },
+        {
+          "en": "Il avait même trois photocopies de chaque original.",
+          "zh": "每份原件他甚至都备了三份复印件。"
+        }
+      ],
+      [
+        {
+          "en": "Il a fait la queue une heure, puis il s'est présenté au guichet.",
+          "zh": "他排了一个小时的队，然后来到窗口前。"
+        },
+        {
+          "en": "L'employée a lu le formulaire, coché une case et vérifié la signature.",
+          "zh": "女职员看了表格，在一个方格里打了勾，核对了签名。"
+        },
+        {
+          "en": "Puis elle a regardé sa photo d'identité et a secoué la tête.",
+          "zh": "然后她看了看他的证件照，摇了摇头。"
+        },
+        {
+          "en": "\"Vous souriez, monsieur, et c'est interdit.\"",
+          "zh": "“您在笑，先生，这是不允许的。”"
+        }
+      ],
+      [
+        {
+          "en": "Omar a couru jusqu'à la machine à photos, au rez-de-chaussée.",
+          "zh": "奥马尔跑到一楼的自助照相机那里。"
+        },
+        {
+          "en": "Il avait presque fini, alors il souriait encore de joie.",
+          "zh": "手续快办完了，所以他还是高兴得直笑。"
+        },
+        {
+          "en": "Pour rester sérieux, il a pensé très fort à ses impôts.",
+          "zh": "为了保持严肃，他使劲去想自己要交的税。"
+        }
+      ],
+      [
+        {
+          "en": "Cette fois, la photo était parfaitement triste.",
+          "zh": "这一次，照片上的表情愁苦得恰到好处。"
+        },
+        {
+          "en": "L'employée a mis un tampon sur la demande et lui a donné un récépissé.",
+          "zh": "女职员在申请上盖了章，给了他一张临时凭证。"
+        },
+        {
+          "en": "\"Vous êtes en règle, vous pouvez sourire maintenant !\"",
+          "zh": "“您的手续齐全了，现在可以笑了！”"
+        },
+        {
+          "en": "Mais Omar pensait encore à ses impôts.",
+          "zh": "可是奥马尔还在想他的税。"
+        }
+      ]
+    ],
+    "forms": {
+      "pris": "prendre rendez-vous",
+      "rendez-vous": "prendre rendez-vous",
+      "préfecture": "la préfecture",
+      "renouveler": "renouveler",
+      "titre": "le titre de séjour",
+      "séjour": "le titre de séjour",
+      "dossier": "le dossier",
+      "passeport": "le passeport",
+      "convocation": "la convocation",
+      "acte": "l'acte de naissance",
+      "naissance": "l'acte de naissance",
+      "justificatif": "le justificatif de domicile",
+      "domicile": "le justificatif de domicile",
+      "photocopies": "la photocopie",
+      "original": "l'original",
+      "fait": "faire la queue",
+      "queue": "faire la queue",
+      "présenté": "se présenter",
+      "guichet": "le guichet",
+      "formulaire": "le formulaire",
+      "coché": "cocher",
+      "case": "la case",
+      "signature": "la signature",
+      "d'identité": "la photo d'identité",
+      "rez-de-chaussée": "le rez-de-chaussée",
+      "impôts": "les impôts",
+      "tampon": "le tampon",
+      "demande": "la demande",
+      "récépissé": "le récépissé",
+      "êtes": "être en règle",
+      "règle": "être en règle"
+    }
+  },
+  {
+    "id": "fr-installation-bon-pour-le-coeur",
+    "language": "fr",
+    "dict": "french-settling",
+    "from": "la date de naissance",
+    "to": "le voisin",
+    "title": "Bon pour le cœur",
+    "titleZh": "对心脏好",
+    "words": {
+      "le logement": "住房，住处",
+      "l'annonce": "（租房、招聘等）启事，广告；宣布（阴性）",
+      "le studio": "单间公寓；录音室，摄影棚",
+      "meublé": "带家具的",
+      "bien situé": "位置好的，地段好的",
+      "le propriétaire": "房东；主人（阳性，阴性同形）",
+      "la visite": "（看房等的）参观；拜访",
+      "l'ascenseur": "电梯（阳性）",
+      "en panne": "坏了，出故障的",
+      "l'évier": "厨房水槽（阳性）",
+      "la fuite": "漏水，泄漏；逃跑",
+      "le radiateur": "暖气片，取暖器",
+      "la moisissure": "霉，霉斑",
+      "la prise": "插座；抓，夺取",
+      "le plombier": "水管工",
+      "réparer": "修理",
+      "le loyer": "房租",
+      "le bail": "租约（复数词尾 -aux）",
+      "signer": "签字",
+      "la caution": "押金；担保",
+      "la clé": "钥匙",
+      "emménager": "搬进，入住（变位时拼写有变化）",
+      "le matelas": "床垫（复数同形）",
+      "le carton": "纸箱；硬纸板",
+      "l'ampoule": "灯泡；水泡（阴性）",
+      "le voisin": "邻居（阴性 -e）"
+    },
+    "text": [
+      [
+        {
+          "en": "Mei cherche un logement, et une annonce lui plaît : \"Studio meublé, bien situé.\"",
+          "zh": "小梅在找住处，有一则启事她很喜欢：“单间公寓，带家具，地段好。”"
+        },
+        {
+          "en": "Le propriétaire, monsieur Blanc, lui propose une visite le soir même.",
+          "zh": "房东布兰先生约她当晚就去看房。"
+        }
+      ],
+      [
+        {
+          "en": "L'ascenseur est en panne, et le studio est au sixième étage.",
+          "zh": "电梯坏了，而公寓在七楼。"
+        },
+        {
+          "en": "\"C'est bon pour le cœur\", dit monsieur Blanc.",
+          "zh": "“这对心脏好。”布兰先生说。"
+        },
+        {
+          "en": "Sous l'évier, Mei remarque une petite fuite.",
+          "zh": "小梅发现厨房水槽下面有点漏水。"
+        },
+        {
+          "en": "\"Le bruit de l'eau est très calmant\", explique-t-il.",
+          "zh": "“水声很能让人放松。”他解释说。"
+        },
+        {
+          "en": "Le radiateur est froid, et il y a de la moisissure près de la prise.",
+          "zh": "暖气片是凉的，插座旁边还有霉斑。"
+        },
+        {
+          "en": "\"Ici, l'été, vous n'aurez jamais trop chaud !\"",
+          "zh": "“在这里，您夏天绝不会太热！”"
+        }
+      ],
+      [
+        {
+          "en": "Mei sourit, car son père est plombier et lui a tout appris.",
+          "zh": "小梅笑了，因为她爸爸是水管工，什么都教过她。"
+        },
+        {
+          "en": "\"Je répare tout, et vous baissez le loyer.\"",
+          "zh": "“我把东西都修好，您把房租降一点。”"
+        },
+        {
+          "en": "Monsieur Blanc réfléchit, puis il sort le bail.",
+          "zh": "布兰先生想了想，然后拿出了租约。"
+        },
+        {
+          "en": "Mei signe, paie la caution et reçoit les clés.",
+          "zh": "小梅签了字，付了押金，拿到了钥匙。"
+        }
+      ],
+      [
+        {
+          "en": "Elle emménage samedi avec un matelas, deux cartons, une ampoule neuve et ses outils.",
+          "zh": "她星期六搬了进来，带着一张床垫、两个纸箱、一个新灯泡和她的工具。"
+        },
+        {
+          "en": "Un mois plus tard, tout marche, sauf l'ascenseur.",
+          "zh": "一个月后，什么都好用了，除了电梯。"
+        },
+        {
+          "en": "\"C'est bon pour le cœur\", dit-elle à ses voisins.",
+          "zh": "“这对心脏好。”她对邻居们说。"
+        }
+      ]
+    ],
+    "forms": {
+      "logement": "le logement",
+      "annonce": "l'annonce",
+      "studio": "le studio",
+      "meublé": "meublé",
+      "bien": "bien situé",
+      "situé": "bien situé",
+      "propriétaire": "le propriétaire",
+      "visite": "la visite",
+      "l'ascenseur": "l'ascenseur",
+      "panne": "en panne",
+      "l'évier": "l'évier",
+      "fuite": "la fuite",
+      "radiateur": "le radiateur",
+      "moisissure": "la moisissure",
+      "prise": "la prise",
+      "plombier": "le plombier",
+      "répare": "réparer",
+      "loyer": "le loyer",
+      "bail": "le bail",
+      "signe": "signer",
+      "caution": "la caution",
+      "clés": "la clé",
+      "emménage": "emménager",
+      "matelas": "le matelas",
+      "cartons": "le carton",
+      "ampoule": "l'ampoule",
+      "voisins": "le voisin"
+    }
+  },
+  {
+    "id": "fr-installation-le-mauvais-amphi",
+    "language": "fr",
+    "dict": "french-settling",
+    "from": "ouvrir un compte",
+    "to": "la convention de stage",
+    "title": "Le mauvais amphi",
+    "titleZh": "走错了阶梯教室",
+    "words": {
+      "la rentrée": "开学；假期后复工",
+      "le cours magistral": "大课，讲授课（复数词尾 -aux）",
+      "l'heure de pointe": "高峰时间（阴性）",
+      "la correspondance": "换乘；通信",
+      "le campus": "校园（复数同形）",
+      "l'amphi": "（口语）阶梯教室，大课教室（阳性）",
+      "l'enseignant": "教师（阳性；阴性 -e）",
+      "la licence": "本科学位；执照",
+      "la scolarité": "（大学）教务处；上学，学业",
+      "la carte d'étudiant": "学生证",
+      "la matière": "科目，学科；材料",
+      "l'option": "选修课；选项（阴性）",
+      "le crédit": "学分；贷款",
+      "facultatif": "选修的，非必须的（阴性词尾 -ve）",
+      "l'assiduité": "出勤；勤奋（阴性）",
+      "obligatoire": "必须的，义务的",
+      "s'inscrire": "注册；报名（+ à）（不规则；复合过去时用 être）",
+      "l'emploi du temps": "课程表，日程表（阳性）",
+      "emprunter": "借（入）（+ à）",
+      "la bibliothèque universitaire": "大学图书馆",
+      "la note": "分数，成绩；笔记",
+      "le partiel": "（大学的）期末考，学期考",
+      "la filière": "专业方向",
+      "le rattrapage": "补考；补课"
+    },
+    "text": [
+      [
+        {
+          "en": "Le jour de la rentrée, Tomás avait un cours magistral de droit à huit heures.",
+          "zh": "开学那天，托马斯八点有一节法律大课。"
+        },
+        {
+          "en": "Mais à l'heure de pointe, il a raté sa correspondance.",
+          "zh": "可是赶上高峰时间，他没赶上换乘的车。"
+        },
+        {
+          "en": "Il a traversé le campus en courant et s'est assis dans le premier amphi.",
+          "zh": "他跑着穿过校园，在第一个阶梯教室里坐了下来。"
+        }
+      ],
+      [
+        {
+          "en": "L'enseignante parlait de volcans, et c'était passionnant.",
+          "zh": "女老师在讲火山，非常吸引人。"
+        },
+        {
+          "en": "Après une heure, il a demandé à sa voisine : \"Et le droit, c'est quand ?\"",
+          "zh": "一个小时后，他问旁边的女生：“那法律什么时候讲？”"
+        },
+        {
+          "en": "\"Jamais, ici, c'est la licence de géologie !\"",
+          "zh": "“永远不讲，这里是地质学本科！”"
+        }
+      ],
+      [
+        {
+          "en": "Tomás est allé à la scolarité avec sa carte d'étudiant.",
+          "zh": "托马斯带着学生证去了教务处。"
+        },
+        {
+          "en": "\"Cette matière existe en option, et elle donne trois crédits.\"",
+          "zh": "“这门课可以作为选修课，有三个学分。”"
+        },
+        {
+          "en": "\"Elle est facultative, mais l'assiduité est obligatoire.\"",
+          "zh": "“课是选修的，但必须出勤。”"
+        },
+        {
+          "en": "Il s'est inscrit, puis il a changé son emploi du temps.",
+          "zh": "他报了名，然后改了自己的课程表。"
+        },
+        {
+          "en": "Le soir, il a emprunté cinq livres à la bibliothèque universitaire.",
+          "zh": "晚上，他在大学图书馆借了五本书。"
+        }
+      ],
+      [
+        {
+          "en": "En janvier, il a eu une excellente note au partiel de géologie.",
+          "zh": "一月份，他的地质学期末考拿了很高的分数。"
+        },
+        {
+          "en": "En droit, sa vraie filière, il est allé au rattrapage.",
+          "zh": "至于法律，他真正的专业，他去参加了补考。"
+        },
+        {
+          "en": "Sa voisine a ri : \"La prochaine fois, trompe-toi aussi de salle d'examen !\"",
+          "zh": "邻座的女生笑了：“下次你把考场也走错吧！”"
+        }
+      ]
+    ],
+    "forms": {
+      "rentrée": "la rentrée",
+      "cours": "le cours magistral",
+      "magistral": "le cours magistral",
+      "l'heure": "l'heure de pointe",
+      "pointe": "l'heure de pointe",
+      "correspondance": "la correspondance",
+      "campus": "le campus",
+      "amphi": "l'amphi",
+      "l'enseignante": "l'enseignant",
+      "licence": "la licence",
+      "scolarité": "la scolarité",
+      "carte": "la carte d'étudiant",
+      "d'étudiant": "la carte d'étudiant",
+      "matière": "la matière",
+      "option": "l'option",
+      "crédits": "le crédit",
+      "facultative": "facultatif",
+      "l'assiduité": "l'assiduité",
+      "obligatoire": "obligatoire",
+      "inscrit": "s'inscrire",
+      "emploi": "l'emploi du temps",
+      "temps": "l'emploi du temps",
+      "emprunté": "emprunter",
+      "bibliothèque": "la bibliothèque universitaire",
+      "universitaire": "la bibliothèque universitaire",
+      "note": "la note",
+      "partiel": "le partiel",
+      "filière": "la filière",
+      "rattrapage": "le rattrapage"
+    }
+  },
+  {
+    "id": "fr-installation-la-boite-sans-nom",
+    "language": "fr",
+    "dict": "french-settling",
+    "from": "la résidence universitaire",
+    "to": "le refus",
+    "title": "La boîte sans nom",
+    "titleZh": "没有名字的信箱",
+    "words": {
+      "ouvrir un compte": "开户",
+      "la carte bancaire": "银行卡",
+      "les espèces": "现金（阴性复数）",
+      "le forfait": "（手机等）套餐，包月",
+      "le réseau": "（手机）信号；网络（复数 -x）",
+      "le message vocal": "语音留言，语音消息",
+      "le conseiller": "（银行等的）客户顾问（阴性词尾 -ère）",
+      "rappeler": "回电话；提醒，使想起（变位时拼写有变化）",
+      "envoyer": "寄，发送（变位时拼写有变化；将来时不规则）",
+      "la lettre recommandée": "挂号信",
+      "l'expéditeur": "寄件人（阳性；阴性词尾 -trice）",
+      "le destinataire": "收件人（阳性，阴性同形）",
+      "le code postal": "邮政编码",
+      "le gardien": "看守人，门卫；守门员（阴性 -ne）",
+      "la boîte aux lettres": "信箱",
+      "le locataire": "房客，租户（阳性，阴性同形）",
+      "le nom de famille": "姓",
+      "le code secret": "（银行卡）密码",
+      "l'avis de passage": "（投递未遇）通知单（阳性）",
+      "le colis": "包裹（复数同形）",
+      "la facture": "账单；发票",
+      "l'électricité": "电，电力（阴性）",
+      "l'assurance habitation": "住房保险（阴性）",
+      "le relevé de compte": "银行对账单"
+    },
+    "text": [
+      [
+        {
+          "en": "Nina a ouvert un compte, et elle attend sa carte bancaire depuis un mois.",
+          "zh": "尼娜开了户，她等银行卡已经等了一个月。"
+        },
+        {
+          "en": "Elle paie tout en espèces, même son forfait.",
+          "zh": "她什么都用现金付，连手机套餐也是。"
+        },
+        {
+          "en": "Dans sa chambre, il n'y a pas de réseau, alors elle téléphone dans la rue.",
+          "zh": "她房间里没有信号，所以她到街上打电话。"
+        },
+        {
+          "en": "Elle laisse un message vocal à son conseiller.",
+          "zh": "她给自己的客户顾问留了一条语音留言。"
+        }
+      ],
+      [
+        {
+          "en": "Il la rappelle le lendemain : \"Nous vous avons envoyé deux lettres recommandées.\"",
+          "zh": "对方第二天给她回了电话：“我们给您寄过两封挂号信。”"
+        },
+        {
+          "en": "\"Elles sont revenues à l'expéditeur, madame : destinataire inconnu !\"",
+          "zh": "“信都退回给寄件人了，女士：查无此收件人！”"
+        },
+        {
+          "en": "Pourtant, l'adresse et le code postal sont corrects.",
+          "zh": "可是，地址和邮政编码都没错。"
+        },
+        {
+          "en": "Nina va voir le gardien, qui comprend tout de suite.",
+          "zh": "尼娜去找门卫，门卫一下子就明白了。"
+        },
+        {
+          "en": "\"Sur votre boîte aux lettres, il y a le nom de l'ancien locataire !\"",
+          "zh": "“您的信箱上写的是以前那个房客的名字！”"
+        }
+      ],
+      [
+        {
+          "en": "Vite, elle écrit son nom de famille en grosses lettres.",
+          "zh": "她赶紧用大大的字写上自己的姓。"
+        },
+        {
+          "en": "Trois jours plus tard, la boîte est pleine.",
+          "zh": "三天后，信箱满了。"
+        },
+        {
+          "en": "Elle trouve la carte, le code secret et un avis de passage pour un colis.",
+          "zh": "她看到了银行卡、密码和一张包裹通知单。"
+        },
+        {
+          "en": "Il y a deux factures d'électricité, l'assurance habitation et un relevé de compte.",
+          "zh": "有两张电费账单、住房保险，还有一份银行对账单。"
+        }
+      ],
+      [
+        {
+          "en": "\"Finalement, dit-elle au gardien, j'étais bien sans nom !\"",
+          "zh": "“说到底，”她对门卫说，“没有名字的时候我过得挺好！”"
+        }
+      ]
+    ],
+    "forms": {
+      "ouvert": "ouvrir un compte",
+      "bancaire": "la carte bancaire",
+      "espèces": "les espèces",
+      "forfait": "le forfait",
+      "réseau": "le réseau",
+      "message": "le message vocal",
+      "vocal": "le message vocal",
+      "conseiller": "le conseiller",
+      "rappelle": "rappeler",
+      "envoyé": "envoyer",
+      "recommandées": "la lettre recommandée",
+      "l'expéditeur": "l'expéditeur",
+      "destinataire": "le destinataire",
+      "postal": "le code postal",
+      "gardien": "le gardien",
+      "locataire": "le locataire",
+      "famille": "le nom de famille",
+      "secret": "le code secret",
+      "avis": "l'avis de passage",
+      "passage": "l'avis de passage",
+      "colis": "le colis",
+      "factures": "la facture",
+      "d'électricité": "l'électricité",
+      "l'assurance": "l'assurance habitation",
+      "habitation": "l'assurance habitation",
+      "relevé": "le relevé de compte"
+    }
+  }
+]

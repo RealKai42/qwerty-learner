@@ -223,15 +223,40 @@ test('a dictionary with a better twin is only listed for those who have practice
   await expect(twin).toHaveCount(1)
 })
 
-test('the descriptions of the exams can be read to their ends', async ({ page }) => {
-  await page.setViewportSize({ width: 1440, height: 900 })
-  await page.goto('/gallery')
-  await expect(page.getByRole('button', { name: /^CET-4 四级/ })).toBeVisible()
-  const cut = await page
-    .locator('main button[aria-current] > span:nth-child(2)')
-    .evaluateAll((all) => all.filter((it) => it.scrollHeight > it.clientHeight + 1).map((it) => it.textContent))
-  expect(cut).toEqual([])
-})
+// 1024 is where a card of the three in a row is the narrowest.
+for (const width of [1440, 1024])
+  test(`the descriptions of all dictionaries can be read to their ends (${width})`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 })
+    await page.goto('/gallery')
+    await page.getByRole('searchbox').waitFor()
+    // Cards out of sight are not laid out, and would have no height.
+    await page.addStyleTag({ content: 'main * { content-visibility: visible !important }' })
+    const cut: string[] = []
+    let total = 0
+    const languages = page.getByRole('radiogroup', { name: '语言' }).getByRole('radio')
+    await expect(languages.first()).toBeVisible()
+    // The last one is for the dictionaries of the user.
+    for (const language of (await languages.all()).slice(0, -1)) {
+      await language.click()
+      const tabs = await page.getByRole('radiogroup', { name: '在学什么' }).getByRole('radio').all()
+      for (const tab of tabs.length > 0 ? tabs : [language]) {
+        await tab.click()
+        const shelves = await page.getByRole('radiogroup', { name: '分类' }).getByRole('radio').all()
+        for (const shelf of shelves.length > 0 ? shelves : [tab]) {
+          await shelf.click()
+          const found = await page.locator('main button .line-clamp-2').evaluateAll((all) => ({
+            count: all.length,
+            cut: all.filter((it) => it.scrollHeight > it.clientHeight + 1).map((it) => it.textContent ?? ''),
+          }))
+          total += found.count
+          cut.push(...found.cut)
+        }
+      }
+    }
+    // The volumes of a set have no description.
+    expect(total).toBeGreaterThan(200)
+    expect(cut).toEqual([])
+  })
 
 for (const language of ['zh', 'en'])
   test(`on the smallest phone, the names of all languages have room in one line (${language})`, async ({ browser }) => {

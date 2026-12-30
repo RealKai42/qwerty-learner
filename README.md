@@ -274,6 +274,7 @@ yarn build         # 生产环境构建（输出至 build/）
 - 王陆雅思王听力语料库 [@Saigyouji_WKKun](https://github.com/ggehuliang)
 - 日语常见词、N1 ～ N5 [@xiaojia](https://github.com/wetery)
 - 标准日本语的单词和课序参考 [smartsl/biaori](https://github.com/smartsl/biaori)（MIT）；高考日语的单词来自教育部《普通高中日语课程标准（2017 年版）》和《义务教育日语课程标准（2022 年版）》的附录
+- 游戏英语（农场经营、方块建造）的单词由项目自己整理，不是任何游戏的官方词表；时政翻译词典的译名参照政府工作报告和外交新闻的官方英文版
 - 哈萨克语基础 3000 词(哈拼版) 来源于 [@Elgar](https://github.com/Elgar17) 由 [@Herbert He](https://github.com/HerbertHe) 通过 [哈拼](https://ha-pin.js.org) 技术支持
 - JavaScript API [@sdu-gyf](https://github.com/sdu-gyf)
 - Node.js API [@chrysalis1215](https://github.com/chrysalis1215)
@@ -353,6 +354,8 @@ CEFR C1、C2 词汇选自 Octanove Learning Inc. 的 [Octanove Vocabulary Profil
 「TOPIK 初级」「TOPIK 中级」「TOPIK 高级」词典的单词，以及标了《韩国语基础词典》的韩语例句，来自韩国国立国语院的[《韩国语基础词典》](https://krdict.korean.go.kr)，按 [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/) 使用，改动过的例句标了「有改动」。中文由 AI 翻译，标了出处的例句和它们的中文按同样的协议提供。「歌德 A1」「歌德 A2」「歌德 B1」和三本 TOPIK 词典与歌德学院、TOPIK 主办方无关。
 
 其余 11 本韩语词典（留学生活、点餐、购物、看病、追剧、论文、职场、惯用语、外来语、汉字词、不规则变化）的写法、分写、词性和汉字，按《韩国语基础词典》和韩国国立国语院的[《우리말샘》](https://opendict.korean.go.kr)核对，两部词典都按 [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/) 使用，惯用语和俗语也选自《韩国语基础词典》。中文释义和例句由 AI 写成。
+
+「法语常用词」和「法语进阶词」的选词和顺序参考 Boris New 和 Christophe Pallier 的 [Lexique 3.83](http://www.lexique.org) 词频，按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 使用；「西班牙语常用词」和「西班牙语进阶词」参考 [spanish_data](https://github.com/doozan/spanish_data) 的词频表，它由 [FrequencyWords](https://github.com/hermitdave/FrequencyWords) 整理而来，按 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 使用。我们去掉了人名、字母和粗话，补了一些词，顺序围着短文调整过；中文释义和例句是另外写的。这六本词典也按同样的协议提供。
 
 部分德语单词的读音（`public/sounds/de`）是预先合成的：用 [Piper](https://github.com/OHF-Voice/piper1-gpl) 的 [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) 音色生成，录音由 Thorsten Müller 以 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) 发布。部分西班牙语、法语单词的读音（`public/sounds/es`、`public/sounds/fr`）也这样合成：西班牙语用 [davefx](https://github.com/OHF-Voice/voice-datasets) 音色（[CC0](https://creativecommons.org/publicdomain/zero/1.0/)），法语用以 [SIWIS](https://datashare.is.ed.ac.uk/handle/10283/2353) 录音训练的音色（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。部分俄语单词的读音（`public/sounds/ru`）用 [dmitri](https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/dmitri/medium) 和 [denis](https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/denis/medium) 音色合成（CC0）。
 
