@@ -8,6 +8,8 @@ const { DARK_MODE, SITE, createBreadcrumbs, escapeHtml } = require('./wordListPa
 const root = path.join(__dirname, '..')
 const REPOSITORY = 'https://github.com/RealKai42/qwerty-learner'
 const FIRST_DAY = '2021-01-23'
+/** The day the site was first online. The donation dialog and the introduction count from it too (PROJECT_START in src/constants). */
+const PROJECT_START = '2021-01-21'
 /** More small changes than this in a month are folded, when the month also has bigger ones. */
 const MOST_SMALL_CHANGES = 6
 /** Accounts that GitHub does not have any more. */
@@ -24,7 +26,7 @@ const PAGES = {
 const formatDate = (date, language, options) =>
   new Intl.DateTimeFormat(language === 'zh' ? 'zh-CN' : 'en-GB', { timeZone: 'UTC', ...options }).format(new Date(`${date}T00:00Z`))
 const toNumbers = (date) => date.split('-').map(Number)
-const countDays = (date) => Math.round((Date.parse(date) - Date.parse(FIRST_DAY)) / 864e5) + 1
+const countDays = (date) => Math.round((Date.parse(date) - Date.parse(PROJECT_START)) / 864e5)
 
 const CHINESE_NUMBERS = '零一二三四五六七八九十'
 const ENGLISH_NUMBERS = 'zero one two three four five six seven eight nine ten'.split(' ')

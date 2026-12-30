@@ -1,6 +1,8 @@
 import { readChangelog } from '../../scripts/changelogPage'
+import { PROJECT_START } from '../../src/constants'
 import { PHONE_OPTIONS, emulatePhone, openMenu, openWords } from './phone-helpers'
 import { type Page, expect, readWord, test } from './setup'
+import { readFileSync } from 'fs'
 
 const { entries } = readChangelog()
 const years = [...new Set(entries.map(({ date }: { date: string }) => date.slice(0, 4)))] as string[]
@@ -10,6 +12,21 @@ const openQuietly = async (page: Page, address: string) => {
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto(address)
 }
+
+test('the days are counted from the same day as on the other pages', async ({ request }) => {
+  const html = await (await request.get('/changelog/')).text()
+  const { screens } = JSON.parse(readFileSync('changelog/years.json', 'utf8')) as { screens: { date: string }[] }
+  const days =
+    (Date.parse(
+      screens
+        .map(({ date }) => date)
+        .sort()
+        .at(-1) as string,
+    ) -
+      Date.parse(PROJECT_START)) /
+    86_400_000
+  expect(html).toContain(`第 ${days} 天`)
+})
 
 test('both pages have every update, and lead to each other', async ({ request }) => {
   for (const { address, language, other, up } of [
