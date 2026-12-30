@@ -95,7 +95,7 @@
   {
     "name": "context",
     "trans": [
-      "n. 环境；上下文；来龙去脉"
+      "n. 上下文；来龙去脉；环境"
     ],
     "usphone": "ˈkɑːntekst",
     "ukphone": "ˈkɒntekst"
@@ -431,8 +431,8 @@
   {
     "name": "respond",
     "trans": [
-      "n. 应答；唱和",
       "vi. 回答；作出反应；承担责任",
+      "n. 应答；唱和",
       "vt. 以…回答"
     ],
     "usphone": "rɪˈspɑːnd",
@@ -477,8 +477,8 @@
   {
     "name": "similar",
     "trans": [
-      "n. 类似物",
-      "adj. 相似的"
+      "adj. 相似的",
+      "n. 类似物"
     ],
     "usphone": "ˈsɪmələr",
     "ukphone": "ˈsɪmələ(r)"
@@ -625,8 +625,8 @@
   {
     "name": "complex",
     "trans": [
-      "n. 复合体；综合设施",
-      "adj. 复杂的；合成的"
+      "adj. 复杂的；合成的",
+      "n. 复合体；综合设施"
     ],
     "usphone": "kəmˈpleks",
     "ukphone": "ˈkɒmpleks"
@@ -653,7 +653,7 @@
   {
     "name": "conduct",
     "trans": [
-      "n. 进行；行为；实施",
+      "n. 行为；进行；实施",
       "vi. 导电；带领",
       "vt. 管理；引导；表现"
     ],
@@ -663,8 +663,8 @@
   {
     "name": "consequent",
     "trans": [
-      "n. 结果",
-      "adj. 随之发生的；作为结果的"
+      "adj. 随之发生的；作为结果的",
+      "n. 结果"
     ],
     "usphone": "ˈkɑːnsɪkwent",
     "ukphone": "ˈkɒnsɪkwənt"
@@ -1002,9 +1002,9 @@
   {
     "name": "select",
     "trans": [
+      "vt. 挑选；选拔",
       "n. 被挑选者；精华",
       "adj. 精选的；挑选出来的；极好的",
-      "vt. 挑选；选拔",
       "vi. 挑选"
     ],
     "usphone": "sɪˈlekt",
@@ -1138,7 +1138,7 @@
   {
     "name": "constrain",
     "trans": [
-      "vt. 驱使；强迫；束缚"
+      "vt. 限制，束缚；强迫；驱使"
     ],
     "usphone": "kənˈstreɪn",
     "ukphone": "kənˈstreɪn"
@@ -1484,8 +1484,8 @@
   {
     "name": "remove",
     "trans": [
+      "vt. 移走，拿走；去掉；移动，迁移；开除；调动",
       "n. 移动；距离；搬家",
-      "vt. 移动，迁移；开除；调动",
       "vi. 移动，迁移；搬家"
     ],
     "usphone": "rɪˈmuːv",
@@ -1557,7 +1557,7 @@
   {
     "name": "technical",
     "trans": [
-      "adj. 工艺的，科技的；技术上的；专门的"
+      "adj. 技术上的；专门的；工艺的，科技的"
     ],
     "usphone": "ˈteknɪkl",
     "ukphone": "ˈteknɪk(ə)l"
@@ -1617,8 +1617,8 @@
   {
     "name": "annual",
     "trans": [
-      "n. 年刊，年鉴；一年生植物",
-      "adj. 年度的；每年的"
+      "adj. 年度的；每年的",
+      "n. 年刊，年鉴；一年生植物"
     ],
     "usphone": "ˈænjuəl",
     "ukphone": "ˈænjuəl"
@@ -1858,10 +1858,10 @@
   {
     "name": "integrate",
     "trans": [
+      "vt. 使…成整体，整合；使…完整；求…的积分；表示…的总和",
       "n. 一体化；集成体",
       "adj. 整合的；完全的",
-      "vi. 求积分；取消隔离；成为一体",
-      "vt. 使…完整；使…成整体；求…的积分；表示…的总和"
+      "vi. 求积分；取消隔离；成为一体"
     ],
     "usphone": "ˈɪntɪɡreɪt",
     "ukphone": "ˈɪntɪɡreɪt"
@@ -1869,8 +1869,8 @@
   {
     "name": "internal",
     "trans": [
-      "n. 内脏；本质",
-      "adj. 内部的；里面的；体内的；（机构）内部的"
+      "adj. 内部的；里面的；体内的；（机构）内部的",
+      "n. 内脏；本质"
     ],
     "usphone": "ɪnˈtɜːrnl",
     "ukphone": "ɪnˈtɜːn(ə)l"
@@ -2046,8 +2046,8 @@
   {
     "name": "resolve",
     "trans": [
+      "vt. 解决；决定；溶解；使…分解；决心要做…",
       "n. 坚决；决定要做的事",
-      "vt. 决定；溶解；使…分解；决心要做…",
       "vi. 解决；决心；分解"
     ],
     "usphone": "rɪˈzɑːlv",
@@ -2249,8 +2249,8 @@
   {
     "name": "discrete",
     "trans": [
-      "n. 分立元件；独立部件",
-      "adj. 离散的，不连续的"
+      "adj. 离散的，不连续的",
+      "n. 分立元件；独立部件"
     ],
     "usphone": "dɪˈskriːt",
     "ukphone": "dɪˈskriːt"
@@ -2336,8 +2336,8 @@
   {
     "name": "external",
     "trans": [
-      "n. 外部；外观；外面",
-      "adj. 外部的；表面的；[药] 外用的；外国的；外面的"
+      "adj. 外部的；表面的；[药] 外用的；外国的；外面的",
+      "n. 外部；外观；外面"
     ],
     "usphone": "ɪkˈstɜːrnl",
     "ukphone": "ɪkˈstɜːn(ə)l"
@@ -2694,8 +2694,8 @@
   {
     "name": "aggregate",
     "trans": [
-      "n. 合计；集合体；总计",
       "adj. 聚合的；集合的；合计的",
+      "n. 合计；集合体；总计",
       "vt. 集合；聚集；合计",
       "vi. 集合；聚集；合计"
     ],
@@ -2968,8 +2968,8 @@
   {
     "name": "initiate",
     "trans": [
-      "n. 开始；新加入者，接受初步知识者",
       "vt. 开始，创始；发起；使初步了解",
+      "n. 开始；新加入者，接受初步知识者",
       "adj. 新加入的；接受初步知识的"
     ],
     "usphone": "ɪˈnɪʃieɪt",
@@ -3102,8 +3102,8 @@
   {
     "name": "rational",
     "trans": [
-      "n. 有理数",
-      "adj. 合理的；理性的"
+      "adj. 合理的；理性的",
+      "n. 有理数"
     ],
     "usphone": "ˈræʃnəl",
     "ukphone": "ˈræʃnəl"
@@ -3121,8 +3121,8 @@
   {
     "name": "reveal",
     "trans": [
-      "n. 揭露；暴露；门侧，窗侧",
-      "vt. 显示；透露；揭露；泄露"
+      "vt. 显示；透露；揭露；泄露",
+      "n. 揭露；暴露；门侧，窗侧"
     ],
     "usphone": "rɪˈviːl",
     "ukphone": "rɪˈviːl"
@@ -3265,8 +3265,8 @@
   {
     "name": "comprehensive",
     "trans": [
-      "n. 综合学校；专业综合测验",
-      "adj. 综合的；广泛的；有理解力的"
+      "adj. 综合的；广泛的；有理解力的",
+      "n. 综合学校；专业综合测验"
     ],
     "usphone": "ˌkɑːmprɪˈhensɪv",
     "ukphone": "ˌkɒmprɪˈhensɪv"
@@ -3328,7 +3328,7 @@
   {
     "name": "definite",
     "trans": [
-      "adj. 一定的；确切的"
+      "adj. 确切的；一定的"
     ],
     "usphone": "ˈdefɪnət",
     "ukphone": "ˈdefɪnət"
@@ -3354,8 +3354,8 @@
   {
     "name": "dispose",
     "trans": [
-      "n. 处置；性情",
       "vi. 处理；安排；（能够）决定",
+      "n. 处置；性情",
       "vt. 处理；处置；安排"
     ],
     "usphone": "dɪˈspoʊz",
@@ -3416,8 +3416,8 @@
   {
     "name": "finite",
     "trans": [
-      "n. 有限之物",
-      "adj. 有限的；限定的"
+      "adj. 有限的；限定的",
+      "n. 有限之物"
     ],
     "usphone": "ˈfaɪnaɪt",
     "ukphone": "ˈfaɪnaɪt"
@@ -3470,8 +3470,8 @@
   {
     "name": "identical",
     "trans": [
-      "n. 完全相同的事物",
-      "adj. 同一的；完全相同的"
+      "adj. 完全相同的；同一的",
+      "n. 完全相同的事物"
     ],
     "usphone": "aɪˈdentɪk(ə)l",
     "ukphone": "aɪˈdentɪk(ə)l"
@@ -3505,8 +3505,8 @@
   {
     "name": "insert",
     "trans": [
-      "n. 插入物；管芯；镶块；[机械]刀片",
-      "vt. 插入；嵌入"
+      "vt. 插入；嵌入",
+      "n. 插入物；管芯；镶块；[机械]刀片"
     ],
     "usphone": "ɪnˈsɜːrt",
     "ukphone": "ɪnˈsɜːt"
@@ -3522,8 +3522,8 @@
   {
     "name": "isolate",
     "trans": [
-      "n. [生物] 隔离种群",
       "vt. 使隔离；使孤立；使绝缘",
+      "n. [生物] 隔离种群",
       "adj. 隔离的；孤立的",
       "vi. 隔离；孤立"
     ],
@@ -3698,8 +3698,8 @@
   {
     "name": "ultimate",
     "trans": [
-      "n. 终极；根本；基本原则",
-      "adj. 最终的；极限的；根本的"
+      "adj. 最终的；极限的；根本的",
+      "n. 终极；根本；基本原则"
     ],
     "usphone": "ˈʌltɪmət",
     "ukphone": "ˈʌltɪmət"
@@ -3707,8 +3707,8 @@
   {
     "name": "unique",
     "trans": [
-      "n. 独一无二的人或物",
-      "adj. 独特的，稀罕的；[数] 唯一的，独一无二的"
+      "adj. 独特的，稀罕的；[数] 唯一的，独一无二的",
+      "n. 独一无二的人或物"
     ],
     "usphone": "juˈniːk",
     "ukphone": "juˈniːk"
@@ -3716,8 +3716,8 @@
   {
     "name": "visible",
     "trans": [
-      "n. 可见物；进出口贸易中的有形项目",
-      "adj. 明显的；看得见的；现有的；可得到的"
+      "adj. 看得见的；明显的；现有的；可得到的",
+      "n. 可见物；进出口贸易中的有形项目"
     ],
     "usphone": "ˈvɪzəbl",
     "ukphone": "ˈvɪzəb(ə)l"
@@ -3725,8 +3725,8 @@
   {
     "name": "voluntary",
     "trans": [
-      "n. 志愿者；自愿行动",
-      "adj. 自愿的；志愿的；自发的；故意的"
+      "adj. 自愿的；志愿的；自发的；故意的",
+      "n. 志愿者；自愿行动"
     ],
     "usphone": "ˈvɑːlənteri",
     "ukphone": "ˈvɒləntri"
@@ -3734,8 +3734,8 @@
   {
     "name": "abandon",
     "trans": [
-      "n. 放任；狂热",
-      "vt. 遗弃；放弃"
+      "vt. 遗弃；放弃",
+      "n. 放任；狂热"
     ],
     "usphone": "əˈbændən",
     "ukphone": "əˈbændən"
@@ -4125,8 +4125,8 @@
   {
     "name": "random",
     "trans": [
-      "n. 随意",
       "adj. [数] 随机的；任意的；胡乱的",
+      "n. 随意",
       "adv. 胡乱地"
     ],
     "usphone": "ˈrændəm",
@@ -4135,8 +4135,8 @@
   {
     "name": "reinforce",
     "trans": [
-      "n. 加强；加固物；加固材料",
       "vt. 加强，加固；强化；补充",
+      "n. 加强；加固物；加固材料",
       "vi. 求援；得到增援；给予更多的支持"
     ],
     "usphone": "ˌriːɪnˈfɔːrs",
@@ -4229,7 +4229,7 @@
   {
     "name": "via",
     "trans": [
-      "prep. 渠道，通过；经由"
+      "prep. 经由；通过"
     ],
     "usphone": "ˈvaɪə",
     "ukphone": "ˈvaɪə"
@@ -4364,8 +4364,8 @@
   {
     "name": "concurrent",
     "trans": [
-      "n. [数] 共点；同时发生的事件",
-      "adj. 并发的；一致的；同时发生的"
+      "adj. 同时发生的；并发的；一致的",
+      "n. [数] 共点；同时发生的事件"
     ],
     "usphone": "kənˈkɜːrənt",
     "ukphone": "kənˈkʌrənt"
@@ -4373,8 +4373,8 @@
   {
     "name": "confine",
     "trans": [
-      "n. 界限，边界；约束；限制",
-      "vt. 限制；禁闭"
+      "vt. 限制；禁闭",
+      "n. 界限，边界；约束；限制"
     ],
     "usphone": "kənˈfaɪn",
     "ukphone": "kənˈfaɪn"
@@ -4496,8 +4496,8 @@
   {
     "name": "integral",
     "trans": [
-      "n. 积分；部分；完整",
-      "adj. 积分的；完整的，整体的；构成整体所必须的"
+      "adj. 构成整体所必须的；完整的，整体的；积分的",
+      "n. 积分；部分；完整"
     ],
     "usphone": "ˈɪntɪɡrəl",
     "ukphone": "ˈɪntɪɡrəl"
@@ -4505,8 +4505,8 @@
   {
     "name": "intermediate",
     "trans": [
-      "n. [化学] 中间物；媒介",
       "adj. 中间的，中级的",
+      "n. [化学] 中间物；媒介",
       "vi. 起媒介作用"
     ],
     "usphone": "ˌɪntərˈmiːdiət",
@@ -4596,8 +4596,8 @@
   {
     "name": "passive",
     "trans": [
-      "n. 被动语态",
-      "adj. 被动的，消极的；被动语态的"
+      "adj. 被动的，消极的；被动语态的",
+      "n. 被动语态"
     ],
     "usphone": "ˈpæsɪv",
     "ukphone": "ˈpæsɪv"
@@ -4691,7 +4691,7 @@
   {
     "name": "scenario",
     "trans": [
-      "n. 方案；情节；剧本；设想"
+      "n. 设想；方案；情节；剧本"
     ],
     "usphone": "səˈnærioʊ",
     "ukphone": "səˈnɑːriəʊ"
@@ -4747,8 +4747,8 @@
   {
     "name": "temporary",
     "trans": [
-      "n. 临时工，临时雇员",
-      "adj. 暂时的，临时的"
+      "adj. 暂时的，临时的",
+      "n. 临时工，临时雇员"
     ],
     "usphone": "ˈtempəreri",
     "ukphone": "ˈtemprəri"
@@ -4885,8 +4885,8 @@
   {
     "name": "forthcoming",
     "trans": [
-      "n. 来临",
-      "adj. 即将来临的"
+      "adj. 即将来临的",
+      "n. 来临"
     ],
     "usphone": "ˌfɔːrθˈkʌmɪŋ",
     "ukphone": "ˌfɔːθˈkʌmɪŋ"

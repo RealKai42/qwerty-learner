@@ -584,8 +584,8 @@
   {
     "name": "inner",
     "trans": [
-      "n. 内部",
-      "adj. 内部的；内心的；精神的"
+      "adj. 内部的；内心的；精神的",
+      "n. 内部"
     ],
     "usphone": "ˈɪnər",
     "ukphone": "ˈɪnə(r)"
@@ -1089,7 +1089,7 @@
   {
     "name": "clinic",
     "trans": [
-      "n. 临床；诊所"
+      "n. 诊所；临床"
     ],
     "usphone": "ˈklɪnɪk",
     "ukphone": "ˈklɪnɪk"
@@ -1202,8 +1202,8 @@
   {
     "name": "passive",
     "trans": [
-      "n. 被动语态",
-      "adj. 被动的，消极的；被动语态的"
+      "adj. 被动的，消极的；被动语态的",
+      "n. 被动语态"
     ],
     "usphone": "ˈpæsɪv",
     "ukphone": "ˈpæsɪv"
@@ -1211,8 +1211,8 @@
   {
     "name": "scared",
     "trans": [
-      "v. 使害怕（scare的过去分词）",
-      "adj. 害怕的"
+      "adj. 害怕的",
+      "v. 使害怕（scare的过去分词）"
     ],
     "usphone": "skerd",
     "ukphone": "skeəd"
@@ -1772,7 +1772,7 @@
   {
     "name": "definitely",
     "trans": [
-      "adv. 清楚地，当然；明确地，肯定地"
+      "adv. 肯定地，明确地；清楚地，当然"
     ],
     "usphone": "ˈdefɪnətli",
     "ukphone": "ˈdefɪnətli"
@@ -2077,8 +2077,8 @@
   {
     "name": "super",
     "trans": [
-      "n. 特级品，特大号；临时雇员",
-      "adj. 特级的；极好的"
+      "adj. 特级的；极好的",
+      "n. 特级品，特大号；临时雇员"
     ],
     "usphone": "ˈsuːpər",
     "ukphone": "ˈsuːpə(r)"
@@ -2456,8 +2456,8 @@
   {
     "name": "determined",
     "trans": [
-      "v. 决定；断定（determine的过去分词）",
-      "adj. 决定了的；坚决的"
+      "adj. 坚决的；决定了的",
+      "v. 决定；断定（determine的过去分词）"
     ],
     "usphone": "dɪˈtɜːrmɪnd",
     "ukphone": "dɪˈtɜːmɪnd"
@@ -2876,8 +2876,8 @@
   {
     "name": "shallow",
     "trans": [
-      "n. [地理] 浅滩",
       "adj. 浅的；肤浅的",
+      "n. [地理] 浅滩",
       "vt. 使变浅",
       "vi. 变浅"
     ],
@@ -3627,9 +3627,9 @@
   {
     "name": "downstairs",
     "trans": [
+      "adv. 在楼下",
       "n. 楼下",
-      "adj. 楼下的",
-      "adv. 在楼下"
+      "adj. 楼下的"
     ],
     "usphone": "ˌdaʊnˈsterz",
     "ukphone": "ˌdaʊnˈsteəz"
