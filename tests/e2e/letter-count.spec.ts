@@ -171,7 +171,9 @@ test.describe('on a computer', () => {
   test('letters after the end of the word are no mistake in the next one, also not a Space', async ({ page }) => {
     await openComputer(page, ['kind', 'remote', 'govern'])
     await start(page)
-    await page.keyboard.type('kindly', { delay: 60 })
+    // Without a delay, a slow machine is not much slower than the half second that these letters have.
+    await page.keyboard.type('kin', { delay: 60 })
+    await page.keyboard.type('dly')
     await expect(meaning(page, 'remote')).toBeVisible()
     expect(await readWord(page)).toBe('')
     await page.waitForTimeout(700)
