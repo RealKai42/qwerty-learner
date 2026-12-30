@@ -1,4 +1,5 @@
 import { listDictionaries, loadResource } from '../../scripts/dictionaries'
+import { emulatePhone } from './phone-helpers'
 import { type Page, closeNewDialog, expect, readWord, test } from './setup'
 
 type ChapterRecord = { dict: string; chapter: number; timeStamp: number }
@@ -231,3 +232,29 @@ test('the descriptions of the exams can be read to their ends', async ({ page })
     .evaluateAll((all) => all.filter((it) => it.scrollHeight > it.clientHeight + 1).map((it) => it.textContent))
   expect(cut).toEqual([])
 })
+
+for (const language of ['zh', 'en'])
+  test(`on the smallest phone, the names of all languages have room in one line (${language})`, async ({ browser }) => {
+    const context = await browser.newContext({ viewport: { width: 320, height: 640 }, hasTouch: true, locale: 'zh-CN' })
+    const page = await context.newPage()
+    await emulatePhone(page)
+    await page.goto(`/gallery?lang=${language}`)
+    const names = page
+      .getByRole('radiogroup', { name: language === 'zh' ? '语言' : 'Language' })
+      .getByRole('radio')
+      .locator('span:last-child')
+    await expect(names).toHaveCount(7)
+    const boxes = await names.evaluateAll((spans) =>
+      spans.map((span) => {
+        const range = document.createRange()
+        range.selectNodeContents(span)
+        const { left, right } = range.getBoundingClientRect()
+        return { left, right, lines: range.getClientRects().length }
+      }),
+    )
+    boxes.forEach(({ left, lines }, index) => {
+      expect(lines).toBe(1)
+      if (index > 0) expect(left).toBeGreaterThan(boxes[index - 1].right)
+    })
+    await context.close()
+  })
