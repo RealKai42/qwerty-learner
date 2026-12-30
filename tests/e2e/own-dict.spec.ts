@@ -218,6 +218,60 @@ test('the next word can be typed while the site is asked about the one before', 
   await expect(name).toHaveValue('')
 })
 
+test('words can be added one after another while the site is still asked about the first', async ({ page }) => {
+  let answer: () => void = () => undefined
+  const isAnswered = new Promise<void>((resolve) => (answer = resolve))
+  await page.route('**/word-library/h.*', async (route) => {
+    await isAnswered
+    await route.continue()
+  })
+  await edit(page)
+  const words = page.getByRole('list', { name: '单词' }).getByRole('listitem')
+  const before = await words.count()
+  const name = page.getByRole('textbox', { name: '新单词' })
+  await name.focus()
+  for (const word of ['hospital', 'patient', 'doctor']) {
+    await page.keyboard.type(word)
+    await page.keyboard.press('Enter')
+    await expect(name).toHaveValue('')
+  }
+  // One that is on its way counts as there.
+  await page.keyboard.type('patient')
+  await expect(page.getByRole('button', { name: '添加' })).toBeDisabled()
+  await name.clear()
+  answer()
+  await expect(words).toHaveCount(before + 3)
+  await expect(meaning(page, 'hospital')).toHaveValue(/医院/)
+  await expect(meaning(page, 'patient')).toHaveValue(/病人/)
+  await expect(meaning(page, 'doctor')).toHaveValue(/医生/)
+  const added = await words
+    .getByRole('textbox', { name: / 的释义$/ })
+    .evaluateAll((fields) => fields.map((field) => field.getAttribute('aria-label')))
+  expect(added.slice(-3)).toEqual(['hospital 的释义', 'patient 的释义', 'doctor 的释义'])
+})
+
+test('a word that could not be saved is named when the next one is already in the field', async ({ page }) => {
+  let answer: () => void = () => undefined
+  const isAnswered = new Promise<void>((resolve) => (answer = resolve))
+  await page.route('**/word-library/**', async (route) => {
+    await isAnswered
+    await route.continue()
+  })
+  await edit(page)
+  await page.evaluate(() => {
+    IDBObjectStore.prototype.add = () => {
+      throw new DOMException('', 'QuotaExceededError')
+    }
+  })
+  const name = page.getByRole('textbox', { name: '新单词' })
+  await name.fill('hospital')
+  await name.press('Enter')
+  await page.keyboard.type('patient')
+  answer()
+  await expect(page.getByText('「hospital」没能保存，请再加一次。')).toBeVisible()
+  await expect(name).toHaveValue('patient')
+})
+
 test('a new word that could not be saved is still there to try again', async ({ page }) => {
   await edit(page)
   await page.evaluate(() => {

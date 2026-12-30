@@ -1574,6 +1574,7 @@
     "toGallery": "去词库页",
     "savedAtOnce": "改动会自动保存",
     "saveFailed": "没能保存，请再试一次。",
+    "wordNotSaved": "「{{word}}」没能保存，请再加一次。",
     "lastWord": "这是最后一个词。不想要这本词库的话，请用「删除词库」。",
     "removed": "已删除 {{word}}",
     "remove": "删除 {{word}}",

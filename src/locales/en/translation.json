@@ -1574,6 +1574,7 @@
     "toGallery": "Go to dictionaries",
     "savedAtOnce": "Changes are saved automatically",
     "saveFailed": "Could not save. Please try again.",
+    "wordNotSaved": "“{{word}}” could not be saved. Please add it again.",
     "lastWord": "This is the last word. To get rid of the dictionary, delete the dictionary.",
     "removed": "Removed {{word}}",
     "remove": "Remove {{word}}",
