@@ -1,122 +1,25 @@
 [
-    {
-        "name": "append()",
-        "trans": [
-            "public StringBuffer append(String s):将指定的字符串追加到此字符序列。"
-        ]
-    },
-    {
-        "name": "reverse()",
-        "trans": [
-            "public StringBuffer reverse():将此字符序列用其反转形式取代。"
-        ]
-    },
-    {
-        "name": "delete()",
-        "trans": [
-            "public delete(int start, int end):移除此序列的子字符串中的字符。"
-        ]
-    },
-    {
-        "name": "insert()",
-        "trans": [
-            "public insert(int offset, int i):将 int 参数的字符串表示形式插入此序列中。"
-        ]
-    },
-    {
-        "name": "replace()",
-        "trans": [
-            "replace(int start, int end, String str):使用给定 String 中的字符替换此序列的子字符串中的字符。"
-        ]
-    },
-    {
-        "name": "capacity()",
-        "trans": [
-            "int capacity():返回当前容量。"
-        ]
-    },
-    {
-        "name": "charAt()",
-        "trans": [
-            "char charAt(int index):返回此序列中指定索引处的 char 值。"
-        ]
-    },
-    {
-        "name": "ensureCapacity()",
-        "trans": [
-            "void ensureCapacity(int minimumCapacity):确保容量至少等于指定的最小值。"
-        ]
-    },
-    {
-        "name": "getChars()",
-        "trans": [
-            "void getChars(int srcBegin, int srcEnd, char[] dst, int dstBegin):将字符从此序列复制到目标字符数组 dst。"
-        ]
-    },
-    {
-        "name": "indexOf()",
-        "trans": [
-            "int indexOf(String str):返回第一次出现的指定子字符串在该字符串中的索引。"
-        ]
-    },
-    {
-        "name": "indexOf()",
-        "trans": [
-            "int indexOf(String str, int fromIndex):从指定的索引处开始，返回第一次出现的指定子字符串在该字符串中的索引。"
-        ]
-    },
-    {
-        "name": "lastIndexOf()",
-        "trans": [
-            "int lastIndexOf(String str):返回最右边出现的指定子字符串在此字符串中的索引。"
-        ]
-    },
-    {
-        "name": "lastIndexOf()",
-        "trans": [
-            "int lastIndexOf(String str, int fromIndex):返回 String 对象中子字符串最后出现的位置。"
-        ]
-    },
-    {
-        "name": "length()",
-        "trans": [
-            "int length():返回长度（字符数）。"
-        ]
-    },
-    {
-        "name": "setCharAt()",
-        "trans": [
-            "void setCharAt(int index, char ch):将给定索引处的字符设置为 ch。"
-        ]
-    },
-    {
-        "name": "setLength()",
-        "trans": [
-            "void setLength(int newLength):设置字符序列的长度。"
-        ]
-    },
-    {
-        "name": "subSequence()",
-        "trans": [
-            "CharSequence subSequence(int start, int end):返回一个新的字符序列，该字符序列是此序列的子序列。"
-        ]
-    },
-    {
-        "name": "substring()",
-        "trans": [
-            "String substring(int start):返回一个新的 String，它包含此字符序列当前所包含的字符子序列。"
-        ]
-    },
-    {
-        "name": "substring()",
-        "trans": [
-            "String substring(int start, int end):返回一个新的 String，它包含此序列当前所包含的字符子序列。"
-        ]
-    },
-    {
-        "name": "toString()",
-        "trans": [
-            "String toString():返回此序列中数据的字符串表示形式。"
-        ]
-    }
+  { "name": "append()", "trans": ["把内容接到末尾，返回自身，可以连着写"] },
+  { "name": "reverse()", "trans": ["就地颠倒所有字符的顺序"] },
+  { "name": "delete()", "trans": ["删除两个下标之间（不含结束）的字符"] },
+  { "name": "insert()", "trans": ["在指定下标处插入内容"] },
+  { "name": "replace()", "trans": ["用新内容换掉两个下标之间（不含结束）的字符"] },
+  { "name": "capacity()", "trans": ["返回当前容量，即不扩容时最多能放多少字符"] },
+  { "name": "charAt()", "trans": ["返回指定下标的字符"] },
+  { "name": "ensureCapacity()", "trans": ["保证容量不小于指定的值，不够时扩容"] },
+  { "name": "getChars()", "trans": ["把一段字符复制到已有的字符数组里"] },
+  { "name": "indexOf()", "trans": ["返回子串第一次出现的下标，没有则返回 -1，可指定从哪里找起"] },
+  { "name": "deleteCharAt()", "trans": ["删除指定下标的一个字符"] },
+  { "name": "lastIndexOf()", "trans": ["返回子串最后一次出现的下标，没有则返回 -1"] },
+  { "name": "appendCodePoint()", "trans": ["按 Unicode 码点在末尾添加一个字符，支持表情"] },
+  { "name": "length()", "trans": ["返回现在有多少个字符"] },
+  { "name": "setCharAt()", "trans": ["把指定下标的字符换成另一个字符，没有返回值"] },
+  { "name": "setLength()", "trans": ["设定字符个数，变短时截断，设为 0 就是清空"] },
+  { "name": "subSequence()", "trans": ["截取一段，返回只读的字符序列，不是字符串类型"] },
+  { "name": "substring()", "trans": ["截取一段，返回新的字符串，自身不变"] },
+  { "name": "trimToSize()", "trans": ["把容量缩小到正好放下现有的字符"] },
+  { "name": "toString()", "trans": ["把现有的内容转换成字符串"] },
+  { "name": "repeat()", "trans": ["在末尾把一段内容重复添加指定的次数（Java 21）"] },
+  { "name": "codePointAt()", "trans": ["返回指定下标处的 Unicode 码点，能正确处理表情"] },
+  { "name": "compareTo()", "trans": ["按字典顺序和另一个同类对象比较，返回负数、0 或正数（Java 11）"] }
 ]

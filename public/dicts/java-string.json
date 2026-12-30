@@ -1,290 +1,52 @@
 [
-    {
-        "name": "charAt()",
-        "trans": [
-            "char charAt(int index):返回指定索引处的 char 值。"
-        ]
-    },
-    {
-        "name": "compareTo()",
-        "trans": [
-            "int compareTo(Object o):把这个字符串和另一个对象比较。"
-        ]
-    },
-    {
-        "name": "compareTo()",
-        "trans": [
-            "int compareTo(String anotherString):按字典顺序比较两个字符串。"
-        ]
-    },
-    {
-        "name": "compareToIgnoreCase()",
-        "trans": [
-            "int compareToIgnoreCase(String str):按字典顺序比较两个字符串，不考虑大小写。"
-        ]
-    },
-    {
-        "name": "concat()",
-        "trans": [
-            "String concat(String str):将指定字符串连接到此字符串的结尾。"
-        ]
-    },
-    {
-        "name": "contentEquals()",
-        "trans": [
-            "boolean contentEquals(StringBuffer sb):当且仅当字符串与指定的StringBuffer有相同顺序的字符时候返回真。"
-        ]
-    },
-    {
-        "name": "copyValueOf()",
-        "trans": [
-            "static String copyValueOf(char[] data):返回指定数组中表示该字符序列的 String。"
-        ]
-    },
-    {
-        "name": "copyValueOf()",
-        "trans": [
-            "static String copyValueOf(char[] data, int offset, int count):返回指定数组中表示该字符序列的 String。"
-        ]
-    },
-    {
-        "name": "endsWith()",
-        "trans": [
-            "boolean endsWith(String suffix):测试此字符串是否以指定的后缀结束。"
-        ]
-    },
-    {
-        "name": "equals()",
-        "trans": [
-            "boolean equals(Object anObject):将此字符串与指定的对象比较。"
-        ]
-    },
-    {
-        "name": "equalsIgnoreCase()",
-        "trans": [
-            "boolean equalsIgnoreCase(String anotherString):将此 String 与另一个 String 比较，不考虑大小写。"
-        ]
-    },
-    {
-        "name": "getBytes()",
-        "trans": [
-            "byte[] getBytes():使用平台的默认字符集将此 String 编码为 byte 序列，并将结果存储到一个新的 byte 数组中。"
-        ]
-    },
-    {
-        "name": "getBytes()",
-        "trans": [
-            "byte[] getBytes(String charsetName):使用指定的字符集将此 String 编码为 byte 序列，并将结果存储到一个新的 byte 数组中。"
-        ]
-    },
-    {
-        "name": "getChars()",
-        "trans": [
-            "void getChars(int srcBegin, int srcEnd, char[] dst, int dstBegin):将字符从此字符串复制到目标字符数组。"
-        ]
-    },
-    {
-        "name": "hashCode()",
-        "trans": [
-            "int hashCode():返回此字符串的哈希码。"
-        ]
-    },
-    {
-        "name": "indexOf()",
-        "trans": [
-            "int indexOf(int ch):返回指定字符在此字符串中第一次出现处的索引。"
-        ]
-    },
-    {
-        "name": "indexOf()",
-        "trans": [
-            "int indexOf(int ch, int fromIndex):返回在此字符串中第一次出现指定字符处的索引，从指定的索引开始搜索。"
-        ]
-    },
-    {
-        "name": "indexOf()",
-        "trans": [
-            "int indexOf(String str):返回指定子字符串在此字符串中第一次出现处的索引。"
-        ]
-    },
-    {
-        "name": "indexOf()",
-        "trans": [
-            "int indexOf(String str, int fromIndex):返回指定子字符串在此字符串中第一次出现处的索引，从指定的索引开始。"
-        ]
-    },
-    {
-        "name": "intern()",
-        "trans": [
-            "String intern():返回字符串对象的规范化表示形式。"
-        ]
-    },
-    {
-        "name": "lastIndexOf()",
-        "trans": [
-            "int lastIndexOf(int ch):返回指定字符在此字符串中最后一次出现处的索引。"
-        ]
-    },
-    {
-        "name": "lastIndexOf()",
-        "trans": [
-            "int lastIndexOf(int ch, int fromIndex):返回指定字符在此字符串中最后一次出现处的索引，从指定的索引处开始进行反向搜索。"
-        ]
-    },
-    {
-        "name": "lastIndexOf()",
-        "trans": [
-            "int lastIndexOf(String str):返回指定子字符串在此字符串中最右边出现处的索引。"
-        ]
-    },
-    {
-        "name": "lastIndexOf()",
-        "trans": [
-            "int lastIndexOf(String str, int fromIndex):返回指定子字符串在此字符串中最后一次出现处的索引，从指定的索引开始反向搜索。"
-        ]
-    },
-    {
-        "name": "length()",
-        "trans": [
-            "int length():返回此字符串的长度。"
-        ]
-    },
-    {
-        "name": "matches()",
-        "trans": [
-            "boolean matches(String regex):告知此字符串是否匹配给定的正则表达式。"
-        ]
-    },
-    {
-        "name": "regionMatches()",
-        "trans": [
-            "boolean regionMatches(boolean ignoreCase, int toffset, String other, int ooffset, int len):测试两个字符串区域是否相等。"
-        ]
-    },
-    {
-        "name": "regionMatches()",
-        "trans": [
-            "boolean regionMatches(int toffset, String other, int ooffset, int len):测试两个字符串区域是否相等。"
-        ]
-    },
-    {
-        "name": "replace()",
-        "trans": [
-            "String replace(char oldChar, char newChar):返回一个新的字符串，它是通过用 newChar 替换此字符串中出现的所有 oldChar 得到的。"
-        ]
-    },
-    {
-        "name": "replaceAll()",
-        "trans": [
-            "String replaceAll(String regex, String replacement):使用给定的 replacement 替换此字符串所有匹配给定的正则表达式的子字符串。"
-        ]
-    },
-    {
-        "name": "replaceFirst()",
-        "trans": [
-            "String replaceFirst(String regex, String replacement):使用给定的 replacement 替换此字符串匹配给定的正则表达式的第一个子字符串。"
-        ]
-    },
-    {
-        "name": "split()",
-        "trans": [
-            "String[] split(String regex):根据给定正则表达式的匹配拆分此字符串。"
-        ]
-    },
-    {
-        "name": "split()",
-        "trans": [
-            "String[] split(String regex, int limit):根据匹配给定的正则表达式来拆分此字符串。"
-        ]
-    },
-    {
-        "name": "startsWith()",
-        "trans": [
-            "boolean startsWith(String prefix):测试此字符串是否以指定的前缀开始。"
-        ]
-    },
-    {
-        "name": "startsWith()",
-        "trans": [
-            "boolean startsWith(String prefix, int toffset):测试此字符串从指定索引开始的子字符串是否以指定前缀开始。"
-        ]
-    },
-    {
-        "name": "subSequence()",
-        "trans": [
-            "CharSequence subSequence(int beginIndex, int endIndex):返回一个新的字符序列，它是此序列的一个子序列。"
-        ]
-    },
-    {
-        "name": "substring()",
-        "trans": [
-            "String substring(int beginIndex):返回一个新的字符串，它是此字符串的一个子字符串。"
-        ]
-    },
-    {
-        "name": "substring()",
-        "trans": [
-            "String substring(int beginIndex, int endIndex):返回一个新字符串，它是此字符串的一个子字符串。"
-        ]
-    },
-    {
-        "name": "toCharArray()",
-        "trans": [
-            "char[] toCharArray():将此字符串转换为一个新的字符数组。"
-        ]
-    },
-    {
-        "name": "toLowerCase()",
-        "trans": [
-            "String toLowerCase():使用默认语言环境的规则将此 String 中的所有字符都转换为小写。"
-        ]
-    },
-    {
-        "name": "toLowerCase()",
-        "trans": [
-            "String toLowerCase(Locale locale):使用给定 Locale 的规则将此 String 中的所有字符都转换为小写。"
-        ]
-    },
-    {
-        "name": "toString()",
-        "trans": [
-            "String toString():返回此对象本身（它已经是一个字符串！）。"
-        ]
-    },
-    {
-        "name": "toUpperCase()",
-        "trans": [
-            "String toUpperCase():使用默认语言环境的规则将此 String 中的所有字符都转换为大写。"
-        ]
-    },
-    {
-        "name": "toUpperCase()",
-        "trans": [
-            "String toUpperCase(Locale locale):使用给定 Locale 的规则将此 String 中的所有字符都转换为大写。"
-        ]
-    },
-    {
-        "name": "trim()",
-        "trans": [
-            "String trim():返回字符串的副本，忽略前导空白和尾部空白。"
-        ]
-    },
-    {
-        "name": "valueOf()",
-        "trans": [
-            "static String valueOf(primitive data type x):返回给定data type类型x参数的字符串表示形式。"
-        ]
-    },
-    {
-        "name": "contains()",
-        "trans": [
-            "contains(CharSequence chars):判断是否包含指定的字符系列。"
-        ]
-    },
-    {
-        "name": "isEmpty()",
-        "trans": [
-            "isEmpty():判断字符串是否为空。"
-        ]
-    }
+  { "name": "charAt()", "trans": ["返回指定下标处的字符"] },
+  { "name": "compareTo()", "trans": ["按字典顺序比较两个字符串，返回负数、0 或正数"] },
+  { "name": "strip()", "trans": ["去掉首尾的空白，能识别全角空格等 Unicode 空白（Java 11）"] },
+  { "name": "compareToIgnoreCase()", "trans": ["按字典顺序比较两个字符串，不区分大小写，返回整数"] },
+  { "name": "concat()", "trans": ["把另一个字符串接到末尾，返回新字符串"] },
+  { "name": "contentEquals()", "trans": ["判断内容是否和另一个字符序列相同，后者可以是 StringBuilder"] },
+  { "name": "copyValueOf()", "trans": ["用字符数组的内容创建字符串，静态方法"] },
+  { "name": "isBlank()", "trans": ["判断是否为空，或者只有空白字符（Java 11）"] },
+  { "name": "endsWith()", "trans": ["判断是否以指定的后缀结束"] },
+  { "name": "equals()", "trans": ["判断内容是否相同，区分大小写"] },
+  { "name": "equalsIgnoreCase()", "trans": ["判断内容是否相同，不区分大小写"] },
+  { "name": "getBytes()", "trans": ["按指定的字符集编码成字节数组，不指定时用默认字符集"] },
+  { "name": "lines()", "trans": ["按换行符拆成一行一行，返回流（Java 11）"] },
+  { "name": "getChars()", "trans": ["把一段字符复制到已有的字符数组里"] },
+  { "name": "hashCode()", "trans": ["返回根据内容算出的哈希值，整数"] },
+  { "name": "indexOf()", "trans": ["返回字符或子串第一次出现的下标，没有则返回 -1"] },
+  { "name": "repeat()", "trans": ["把内容重复指定的次数，连成新字符串（Java 11）"] },
+  { "name": "join()", "trans": ["静态方法：用分隔符把多个字符串连成一个"] },
+  { "name": "format()", "trans": ["静态方法：按 %s、%d 等占位符填入参数，得到新字符串"] },
+  { "name": "intern()", "trans": ["返回字符串池中内容相同的那一个，池里没有就放进去"] },
+  { "name": "lastIndexOf()", "trans": ["返回字符或子串最后一次出现的下标，没有则返回 -1"] },
+  { "name": "formatted()", "trans": ["实例方法：以自身为模板，填入参数得到新字符串（Java 15）"] },
+  { "name": "chars()", "trans": ["返回由各个字符的整数值组成的流"] },
+  { "name": "stripLeading()", "trans": ["只去掉开头的空白，识别 Unicode 空白（Java 11）"] },
+  { "name": "length()", "trans": ["返回字符个数，表情等增补字符算两个"] },
+  { "name": "matches()", "trans": ["判断整个字符串是否匹配正则表达式"] },
+  { "name": "regionMatches()", "trans": ["判断两个字符串中指定的一段是否相同，可忽略大小写"] },
+  { "name": "stripTrailing()", "trans": ["只去掉末尾的空白，识别 Unicode 空白（Java 11）"] },
+  { "name": "replace()", "trans": ["把所有指定的字符或子串换成新的，不使用正则表达式"] },
+  { "name": "replaceAll()", "trans": ["把所有匹配正则表达式的部分换成新的内容"] },
+  { "name": "replaceFirst()", "trans": ["只把第一处匹配正则表达式的部分换成新的内容"] },
+  { "name": "split()", "trans": ["按正则表达式拆分，返回字符串数组，可限制份数"] },
+  { "name": "codePointAt()", "trans": ["返回指定下标处的 Unicode 码点，能正确处理表情"] },
+  { "name": "startsWith()", "trans": ["判断是否以指定的前缀开头，可指定起始下标"] },
+  { "name": "codePoints()", "trans": ["返回由 Unicode 码点组成的流，一个表情只算一个"] },
+  { "name": "subSequence()", "trans": ["截取一段，返回只读的字符序列，不是字符串类型"] },
+  { "name": "substring()", "trans": ["截取从开始下标到结束下标（不含）的一段，返回新字符串"] },
+  { "name": "indent()", "trans": ["给每一行开头增加或减少指定个数的空格（Java 12）"] },
+  { "name": "toCharArray()", "trans": ["把内容转换成新的字符数组"] },
+  { "name": "toLowerCase()", "trans": ["把所有字母转换成小写，可指定地区"] },
+  { "name": "stripIndent()", "trans": ["去掉各行共同的缩进，规则和文本块一样（Java 15）"] },
+  { "name": "toString()", "trans": ["返回对象自身的字符串形式，这里就是它自己"] },
+  { "name": "toUpperCase()", "trans": ["把所有字母转换成大写，可指定地区"] },
+  { "name": "transform()", "trans": ["把自身传给一个函数，返回函数的结果，便于链式调用（Java 12）"] },
+  { "name": "trim()", "trans": ["去掉首尾的空格和控制字符，不识别全角空格"] },
+  { "name": "valueOf()", "trans": ["静态方法：把数字、布尔值或任意对象转换成字符串"] },
+  { "name": "contains()", "trans": ["判断是否包含指定的子串"] },
+  { "name": "isEmpty()", "trans": ["判断长度是否为 0"] },
+  { "name": "codePointCount()", "trans": ["统计指定范围内有多少个 Unicode 码点"] },
+  { "name": "translateEscapes()", "trans": ["把文本里写出的 \\n、\\t 等转义写法变成真正的字符（Java 15）"] }
 ]
