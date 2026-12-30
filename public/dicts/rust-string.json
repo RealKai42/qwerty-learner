@@ -1,146 +1,36 @@
 [
-    {
-        "name": "String::new()",
-        "trans": [
-            "String::new() 方法创建并返回一个新的空字符串。"
-        ]
-    },
-    {
-        "name": "String::from()",
-        "trans": [
-            "String::from() 方法从一个字符串字面量或字符串切片创建一个新的 `String`。"
-        ]
-    },
-    {
-        "name": "String::as_str()",
-        "trans": [
-            "String::as_str() 方法返回一个 `&str` 类型的切片，指向字符串中的内容。"
-        ]
-    },
-    {
-        "name": "String::push()",
-        "trans": [
-            "String::push() 方法将一个单个字符追加到字符串的末尾。"
-        ]
-    },
-    {
-        "name": "String::push_str()",
-        "trans": [
-            "String::push_str() 方法将一个字符串切片追加到当前字符串的末尾。"
-        ]
-    },
-    {
-        "name": "String::pop()",
-        "trans": [
-            "String::pop() 方法移除并返回字符串末尾的一个字符。如果字符串为空，则返回 `None`。"
-        ]
-    },
-    {
-        "name": "String::replace()",
-        "trans": [
-            "String::replace() 方法返回一个新字符串，其中所有匹配的子字符串被另一个子字符串替换。原始字符串不变。"
-        ]
-    },
-    {
-        "name": "String::remove()",
-        "trans": [
-            "String::remove() 方法移除并返回指定字节位置的字符。"
-        ]
-    },
-    {
-        "name": "String::insert()",
-        "trans": [
-            "String::insert() 方法在指定位置插入一个字符。如果索引超出范围，会引发 panic。"
-        ]
-    },
-    {
-        "name": "String::insert_str()",
-        "trans": [
-            "String::insert_str() 方法在指定位置插入一个子字符串。"
-        ]
-    },
-    {
-        "name": "String::truncate()",
-        "trans": [
-            "String::truncate() 方法将字符串截断到指定的长度，丢弃超出部分。"
-        ]
-    },
-    {
-        "name": "String::len()",
-        "trans": [
-            "String::len() 方法返回字符串的字节长度，而不是字符数。对于 UTF-8 编码的字符串，字符数和字节数可能不同。"
-        ]
-    },
-    {
-        "name": "String::find()",
-        "trans": [
-            "String::find() 方法返回指定子字符串首次出现的起始索引，如果未找到，返回 `None`。"
-        ]
-    },
-    {
-        "name": "String::clear()",
-        "trans": [
-            "String::clear() 方法清空字符串的内容，移除所有字符，但不会改变分配的内存。"
-        ]
-    },
-    {
-        "name": "String::to_string()",
-        "trans": [
-            "String::to_string() 方法将任何实现了 `ToString` trait 的类型转换为 `String` 类型。"
-        ]
-    },
-    {
-        "name": "String::to_lowercase()",
-        "trans": [
-            "String::to_lowercase() 方法返回一个新的字符串，将所有字符转换为小写字母。"
-        ]
-    },
-    {
-        "name": "String::to_uppercase()",
-        "trans": [
-            "String::to_uppercase() 方法返回一个新的字符串，将所有字符转换为大写字母。"
-        ]
-    },
-    {
-        "name": "String::replace_range()",
-        "trans": [
-            "String::replace_range() 方法将指定的字符范围替换为新的字符序列。"
-        ]
-    },
-    {
-        "name": "String::trim()",
-        "trans": [
-            "String::trim() 方法返回一个新字符串，去除两端的空白字符。"
-        ]
-    },
-    {
-        "name": "String::split()",
-        "trans": [
-            "String::split() 方法根据指定的分隔符分割字符串，返回一个迭代器。"
-        ]
-    },
-    {
-        "name": "String::retain()",
-        "trans": [
-            "String::retain() 方法通过给定的闭包函数保留符合条件的字符，移除不符合的字符。"
-        ]
-    },
-    {
-        "name": "String::replacen()",
-        "trans": [
-            "String::replacen() 方法替换字符串中最多 `n` 次匹配的子字符串，并返回一个新字符串。"
-        ]
-    },
-    {
-        "name": "String::to_owned()",
-        "trans": [
-            "String::to_owned() 方法从一个 `&str` 类型的切片生成 `String` 的所有权副本。"
-        ]
-    },
-    {
-        "name": "String::as_mut_str()",
-        "trans": [
-            "String::as_mut_str() 方法返回一个可变的 `&mut str` 切片，允许对字符串内容进行修改。"
-        ]
-    }
+  { "name": "String::new()", "trans": ["创建一个空字符串"] },
+  { "name": "String::from()", "trans": ["由字面量等创建可以增长的字符串"] },
+  { "name": "String::as_str()", "trans": ["借出整个内容的不可变切片"] },
+  { "name": "String::push()", "trans": ["在末尾添加一个字符"] },
+  { "name": "String::push_str()", "trans": ["在末尾添加一段字符串"] },
+  { "name": "String::pop()", "trans": ["删除并返回最后一个字符，为空时返回 None"] },
+  { "name": "String::replace()", "trans": ["把所有匹配的内容换成新的，返回新字符串"] },
+  { "name": "String::remove()", "trans": ["删除并返回指定字节位置的字符，后面的向前移"] },
+  { "name": "String::insert()", "trans": ["在指定字节位置插入一个字符"] },
+  { "name": "String::insert_str()", "trans": ["在指定字节位置插入一段字符串"] },
+  { "name": "String::truncate()", "trans": ["截短到指定的字节数，丢掉后面的内容"] },
+  { "name": "String::len()", "trans": ["返回长度，单位是字节，不是字符个数"] },
+  { "name": "String::find()", "trans": ["返回第一处匹配的字节位置，没有则返回 None"] },
+  { "name": "String::clear()", "trans": ["清空内容，保留已分配的内存"] },
+  { "name": "String::to_string()", "trans": ["把实现了 Display 的值转换成文字"] },
+  { "name": "String::to_lowercase()", "trans": ["返回全部转换成小写的新字符串"] },
+  { "name": "String::to_uppercase()", "trans": ["返回全部转换成大写的新字符串"] },
+  { "name": "String::replace_range()", "trans": ["就地把一段字节范围换成新内容"] },
+  { "name": "String::trim()", "trans": ["去掉首尾的空白，返回切片，不分配内存"] },
+  { "name": "String::split()", "trans": ["按分隔符拆分，返回迭代器"] },
+  { "name": "String::retain()", "trans": ["只保留让闭包返回真的字符，其余删除"] },
+  { "name": "String::replacen()", "trans": ["只换掉前 n 处匹配的内容，返回新字符串"] },
+  { "name": "String::to_owned()", "trans": ["由借用的数据复制出一份归自己所有的"] },
+  { "name": "String::as_mut_str()", "trans": ["借出整个内容的可变切片"] },
+  { "name": "String::with_capacity()", "trans": ["创建空字符串，并预先分配指定字节数的内存"] },
+  { "name": "String::is_empty()", "trans": ["判断长度是不是 0"] },
+  { "name": "String::chars()", "trans": ["返回迭代器，逐个给出字符"] },
+  { "name": "String::contains()", "trans": ["判断是否包含指定的内容"] },
+  { "name": "String::starts_with()", "trans": ["判断是否以指定的内容开头"] },
+  { "name": "String::ends_with()", "trans": ["判断是否以指定的内容结尾"] },
+  { "name": "String::lines()", "trans": ["返回迭代器，逐行给出内容，不含换行符"] },
+  { "name": "String::split_whitespace()", "trans": ["按空白拆分，连续的空白当作一处，返回迭代器"] },
+  { "name": "String::parse()", "trans": ["把文字解析成其他类型，返回 Result"] },
+  { "name": "String::as_bytes()", "trans": ["借出字节切片，不分配内存"] }
 ]

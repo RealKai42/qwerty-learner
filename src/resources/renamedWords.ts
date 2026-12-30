@@ -29,6 +29,9 @@ export const renamedWords: Record<string, Record<string, string>> = {
   'Common-Phrases-PTE-Unofficial': {
     'be lack in': 'be lacking in',
   },
+  csharpList: {
+    'item[]': 'Item[]',
+  },
   DuckCircle_IELTS: {
     'alarming system': 'alarm system',
     'bottle water': 'bottled water',
@@ -107,6 +110,13 @@ export const renamedWords: Record<string, Record<string, string>> = {
     cupellation: 'coeducation',
     'San Franciso': 'San Francisco',
     'toll-free numb': 'toll-free number',
+  },
+  jsDate: {
+    'toGMTString()': 'toUTCString()',
+  },
+  jsString: {
+    'trimRight()': 'trimEnd()',
+    'trimLeft()': 'trimStart()',
   },
   Macmillan7000: {
     everthing: 'everything',
@@ -1771,6 +1781,21 @@ export const renamedWords: Record<string, Record<string, string>> = {
   PTE_junior: {
     advertizement: 'advertisement',
   },
+  'python-class': {
+    '__call__(self, args, kwargs)': '__call__(self, *args, **kwargs)',
+    '__init__(self, args)': '__init__(self, *args)',
+    '__nonzero__(self)': '__bool__(self)',
+    '__setattr__(self, name, attr)': '__setattr__(self, name, value)',
+  },
+  'python-file': {
+    'encoding()': 'encoding',
+  },
+  'python-math': {
+    'math.trunc()': 'math.trunc(x)',
+  },
+  'python-string': {
+    swapcase: 'swapcase()',
+  },
   SHjuniormiddleOxford: {
     accordingto: 'according to',
     actionfilm: 'action film',
@@ -2604,9 +2629,6 @@ export const renamedWords: Record<string, Record<string, string>> = {
   },
   'pets3-2023': {
     reservior: 'reservoir',
-  },
-  'python-system': {
-    'check_-interval': 'check_interval',
   },
   qi1: {
     'in.': 'in',

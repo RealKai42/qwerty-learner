@@ -54,7 +54,7 @@ function Details({ currentRowDetail, allRecords }: DetailsProps) {
   const { t } = useTranslation()
 
   const dictInfo = idDictionaryMap[currentRowDetail.dict]
-  const { word, isLoading, hasError } = useGetWord(currentRowDetail.word, dictInfo)
+  const { word, isLoading, hasError, isRemoved } = useGetWord(currentRowDetail.word, dictInfo)
 
   const rowDetailData: RowDetailData = useMemo(() => {
     const time =
@@ -90,7 +90,7 @@ function Details({ currentRowDetail, allRecords }: DetailsProps) {
         word={word}
         dictId={dictInfo?.id}
         language={dictInfo?.language ?? 'en'}
-        fallback={<LoadingWordUI isLoading={isLoading} hasError={hasError} />}
+        fallback={<LoadingWordUI isLoading={isLoading} hasError={hasError} isRemoved={isRemoved} />}
       />
       <dl className="mt-8 grid w-full grid-cols-3 border-t border-border pt-5 phone:mt-5">
         <Metric name={t('word.mistakes')} value={rowDetailData.wrongCount} />
