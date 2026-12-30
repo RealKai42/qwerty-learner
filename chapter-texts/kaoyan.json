@@ -2146,75 +2146,80 @@
     ]
   },
   {
-    "id": "before-the-lions",
-    "title": "Before the Lions",
-    "titleZh": "看狮子之前",
+    "id": "red-dots-on-the-pavement",
+    "title": "Red Dots on the Pavement",
+    "titleZh": "人行道上的红点",
     "words": {
+      "dot": "圆点",
       "pavement": "人行道",
+      "laundry": "洗衣房",
+      "scattered": "分散的",
+      "curve": "曲线",
+      "crime": "犯罪",
       "skip": "略过",
+      "stream": "小河",
       "surround": "环绕",
       "mat": "垫子",
-      "accumulate": "积蓄",
-      "fertiliser": "肥料",
-      "scattered": "分散的",
-      "dot": "点",
-      "leisure": "悠闲",
-      "curve": "弯曲",
-      "dwarf": "矮小的"
+      "brim": "边缘",
+      "leisure": "悠闲"
     },
     "text": [
       [
         {
-          "en": "Agnes, a zoo guide, often stops visitors before they reach a single animal.",
-          "zh": "动物园讲解员艾格尼丝常常在游客还没见到任何动物时，就叫住他们。"
+          "en": "On Monday Agnes found a small red dot on the pavement outside her laundry.",
+          "zh": "星期一，艾格尼丝在自己洗衣房门口的人行道上发现了一个小红点。"
         },
         {
-          "en": "She points to a yellow dandelion in a crack in the pavement.",
-          "zh": "她指着人行道裂缝里长出来的一棵黄色蒲公英。"
+          "en": "The next day there were more, scattered in a long curve that led round the corner.",
+          "zh": "第二天又多了好些，零零散散连成一道长长的弧线，拐过了街角。"
         },
         {
-          "en": "\"Don't skip this one,\" she says, \"because it is not just one flower.\"",
-          "zh": "“别把它略过去，”她说，“因为它可不只是一朵花。”"
+          "en": "\"This looks like a crime,\" said the boy from the bakery next door.",
+          "zh": "“这看着像出了什么案子。”隔壁面包店的男孩说。"
+        },
+        {
+          "en": "He was glad to skip his breakfast and help her.",
+          "zh": "他早饭都不吃了，高高兴兴来帮忙。"
         }
       ],
       [
         {
-          "en": "Each yellow head is a crowd of tiny flowers, often more than a hundred.",
-          "zh": "每个黄色的花头其实是一大群小花，常常有一百多朵。"
+          "en": "They followed the dots along a stream to a garden.",
+          "zh": "他们跟着红点，沿着一条小溪来到一座园子前。"
         },
         {
-          "en": "The leaves curve outward and surround the stem like a mat.",
-          "zh": "叶子弯弯地向外伸展，像一张垫子一样围住花茎。"
+          "en": "Tall bushes seemed to surround the place, so they had to look over the gate.",
+          "zh": "园子四周好像都是高高的灌木，他们只好从大门上方往里看。"
         },
         {
-          "en": "On lawns that are cut often, the plant may stay a dwarf, with very short stems.",
-          "zh": "在经常修剪的草坪上，它可能长得矮矮的，花茎很短。"
+          "en": "An old man was asleep on a mat beside a cart filled to the brim with cherries.",
+          "zh": "一位老人躺在垫子上睡着了，旁边停着一辆小推车，樱桃装得满满当当。"
         },
         {
-          "en": "It needs no fertiliser, and its deep root can accumulate food for the winter.",
-          "zh": "它不需要肥料，深深的根还能为过冬积蓄养分。"
-        },
-        {
-          "en": "Later, white balls appear, and the seeds are scattered by the wind.",
-          "zh": "后来会长出白色的绒球，种子被风吹得四处分散。"
+          "en": "Red juice was running out through a hole in the bottom.",
+          "zh": "红红的果汁正从车底的一个洞里往外漏。"
         }
       ],
       [
         {
-          "en": "The surprise is that many dandelions can make seeds without any help from bees.",
-          "zh": "出人意料的是，很多蒲公英不靠蜜蜂帮忙就能结出种子。"
+          "en": "\"I push it to the market every morning,\" he said when he woke up.",
+          "zh": "老人醒来后说：“我每天早上都推着它去集市。”"
         },
         {
-          "en": "Such a seed grows into an exact copy of its mother.",
-          "zh": "这样的种子长出来，和母株一模一样。"
+          "en": "\"I did wonder why my shoes were always red.\"",
+          "zh": "“我还一直纳闷，鞋子怎么老是红的。”"
         },
         {
-          "en": "So one yellow dot in the grass may have the same genes as the next.",
-          "zh": "所以草地上的一个小黄点，可能和旁边那个黄点基因完全相同。"
+          "en": "He gave them a bowl of cherries each, and they ate at their leisure in the shade.",
+          "zh": "他给了他们每人一碗樱桃，两人坐在树荫下慢慢吃。"
         },
         {
-          "en": "Agnes lets everyone look at their leisure, and then she takes them to the lions.",
-          "zh": "艾格尼丝让大家从从容容地看个够，然后才带他们去看狮子。"
+          "en": "Agnes closed the hole with a piece of thick cloth, and the dots stopped.",
+          "zh": "艾格尼丝用一块厚布堵上了洞，红点从此没有了。"
+        },
+        {
+          "en": "On Friday there was a new red spot at her door: a whole bowl of cherries.",
+          "zh": "到了星期五，她门口又有了一抹红色：满满一碗樱桃。"
         }
       ]
     ]
@@ -6262,21 +6267,21 @@
     "text": [
       [
         {
-          "en": "Gus, people say you run the most profitable business in this dorm.",
+          "en": "Q: Gus, people say you run the most profitable business in this dorm.",
           "zh": "问：格斯，听说你做着这栋宿舍楼里最赚钱的买卖。"
         },
         {
-          "en": "Profitable? I mend bags and jackets, and I have never taken a coin.",
+          "en": "A: Profitable? I mend bags and jackets, and I have never taken a coin.",
           "zh": "答：赚钱？我给人补书包、补外套，一个硬币都没收过。"
         }
       ],
       [
         {
-          "en": "So how did this voluntary service begin?",
+          "en": "Q: So how did this voluntary service begin?",
           "zh": "问：那这项义务服务是怎么开始的？"
         },
         {
-          "en": "I had a misfortune in my first term: my only leather bag split on the stairs.",
+          "en": "A: I had a misfortune in my first term: my only leather bag split on the stairs.",
           "zh": "答：第一学期我倒了个霉，唯一的皮包在楼梯上裂开了。"
         },
         {
@@ -6290,11 +6295,11 @@
       ],
       [
         {
-          "en": "Your neighbors say you were instrumental in keeping two of them from leaving school.",
+          "en": "Q: Your neighbors say you were instrumental in keeping two of them from leaving school.",
           "zh": "问：邻居们说，有两个人没有退学，你起了很大作用。"
         },
         {
-          "en": "A torn bag is rarely the whole problem, and people talk while I sew.",
+          "en": "A: A torn bag is rarely the whole problem, and people talk while I sew.",
           "zh": "答：包破了往往不是全部的烦恼，我缝的时候，他们就聊开了。"
         },
         {
@@ -6304,11 +6309,11 @@
       ],
       [
         {
-          "en": "Anything to add before we conclude?",
+          "en": "Q: Anything to add before we conclude?",
           "zh": "问：结束之前，还有什么要补充的吗？"
         },
         {
-          "en": "Yes. Last summer I found out that my grandmother can't sew at all.",
+          "en": "A: Yes. Last summer I found out that my grandmother can't sew at all.",
           "zh": "答：有。去年夏天我才发现，奶奶根本不会针线活。"
         },
         {
@@ -6803,8 +6808,8 @@
           "zh": "不过有个不起眼的线索：这位船长老是请求准许他晚点睡。"
         },
         {
-          "en": "But Amira, an independent thinker, was not so sure and asked the committee to look again.",
-          "zh": "可阿米拉很有主见，她没那么相信，请委员们再仔细看看。"
+          "en": "Amira, an independent thinker, was not so sure and asked the committee to look again.",
+          "zh": "阿米拉很有主见，她没那么相信，请委员们再仔细看看。"
         },
         {
           "en": "When Mr. Dunn, the chairman, saw it, his face turned red.",
@@ -10090,9 +10095,9 @@
     ]
   },
   {
-    "id": "the-smell-in-the-courtyard",
-    "title": "The Smell in the Courtyard",
-    "titleZh": "院子里的臭味",
+    "id": "something-rotten-at-the-library",
+    "title": "Something Rotten at the Library",
+    "titleZh": "图书馆里什么东西臭了",
     "words": {
       "courtyard": "院子",
       "municipal": "市立的",
@@ -10502,7 +10507,7 @@
           "zh": "后来一位女士也把书退了回来，说她不喜欢书里对碳水化合物的观点。"
         },
         {
-          "en": "A student hoped to reinforce a weak shelf with it, but he brought it back as too thick.",
+          "en": "A student hoped to reinforce a weak shelf with it, but brought it back because it was too thick.",
           "zh": "一个学生想拿它加固一块不结实的搁板，嫌书太厚，又拿了回来。"
         },
         {
@@ -10856,8 +10861,8 @@
       ],
       [
         {
-          "en": "Once, salted fish could even travel abroad.",
-          "zh": "从前，咸鱼还能一路运到国外。"
+          "en": "Long ago, this even let salted fish travel abroad.",
+          "zh": "很久以前，靠这个办法，咸鱼还能一路运到国外。"
         },
         {
           "en": "The method is universal and suits meat and poultry too.",
@@ -11075,7 +11080,7 @@
         },
         {
           "en": "Mrs. Lane, whom we hold in high esteem, will read in Room One from nine to four.",
-          "zh": "九点到四点，我们敬重的朗读者莱恩女士将在一号录音室工作。"
+          "zh": "九点到四点，我们敬重的莱恩女士将在一号录音室朗读。"
         },
         {
           "en": "She reads with great grace, and the microphones hear everything.",
@@ -11093,7 +11098,7 @@
         },
         {
           "en": "Our neighbor has agreed not to start his tractor until four.",
-          "zh": "邻居已经好心答应，四点以前不发动他的拖拉机。"
+          "zh": "邻居已经答应，四点以前不发动他的拖拉机。"
         },
         {
           "en": "If you must cough, leave the room; do not try to suppress it near a microphone.",
@@ -12668,7 +12673,6 @@
       "coherent": "连贯的",
       "ponder": "思索",
       "dwelling": "住宅",
-      "injure": "伤害",
       "strengthen": "加强",
       "objective": "目标",
       "county": "县",
@@ -12701,7 +12705,7 @@
           "zh": "这栋楼早在开酒店之前，是一户人家的住宅。"
         },
         {
-          "en": "The cold night had done nothing to injure him, but she made tea to strengthen him.",
+          "en": "The cold night had not injured him, but she made tea to strengthen him.",
           "zh": "夜里的寒气没伤着他，不过她还是沏了茶给他暖暖身子。"
         },
         {
@@ -13067,8 +13071,8 @@
           "zh": "万一你被雪埋住，同伴就把他们的信标调到搜索状态，循着信号找你。"
         },
         {
-          "en": "Time is brutal here: after about fifteen minutes, the chance of survival falls fast.",
-          "zh": "时间在这里毫不留情：大约十五分钟后，生还机会就急剧下降。"
+          "en": "Time is brutal here: after about ten minutes, the chance of survival falls fast.",
+          "zh": "时间在这里毫不留情：大约十分钟后，生还机会就急剧下降。"
         },
         {
           "en": "The great virtue of a beacon is that people nearby can start at once.",
