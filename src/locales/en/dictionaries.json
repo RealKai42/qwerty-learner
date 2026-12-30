@@ -39,6 +39,8 @@
     "湘少版": "Xiangshao",
     "闽教版": "Minjiao",
     "人教精通版": "PEP Jingtong",
+    "北京版": "Beijing edition",
+    "教科版（广州）": "Guangzhou edition",
     "AI": "AI",
     "云原生": "Cloud-native",
     "职场实战": "Workplace",
@@ -220,6 +222,14 @@
       "name": "Advanced English 2",
       "description": "Advanced English for English majors 2, 3rd edition"
     },
+    "advanced-english4-1": {
+      "name": "Advanced English 1 (4th ed.)",
+      "description": "Advanced English for English majors 1, 4th edition"
+    },
+    "advanced-english4-2": {
+      "name": "Advanced English 2 (4th ed.)",
+      "description": "Advanced English for English majors 2, 4th edition"
+    },
     "advanced-english3-1": {
       "name": "Advanced English 1",
       "description": "Advanced English for English majors 1, 3rd edition"
@@ -251,6 +261,22 @@
     "nsce2-4": {
       "name": "New Standard 4",
       "description": "New Standard College English, integrated course 4, 2nd edition"
+    },
+    "nsce3-1": {
+      "name": "New Standard 1 (3rd ed.)",
+      "description": "New Standard College English, integrated course 1, 3rd edition"
+    },
+    "nsce3-2": {
+      "name": "New Standard 2 (3rd ed.)",
+      "description": "New Standard College English, integrated course 2, 3rd edition"
+    },
+    "nsce3-3": {
+      "name": "New Standard 3 (3rd ed.)",
+      "description": "New Standard College English, integrated course 3, 3rd edition"
+    },
+    "nsce3-4": {
+      "name": "New Standard 4 (3rd ed.)",
+      "description": "New Standard College English, integrated course 4, 3rd edition"
     },
     "nsce2-3": {
       "name": "New Standard 3",
@@ -284,6 +310,22 @@
       "name": "New Horizon 4",
       "description": "New Horizon College English, reading and writing 4, 3rd edition"
     },
+    "nhce4-1": {
+      "name": "New Horizon 1 (4th ed.)",
+      "description": "New Horizon College English, reading and writing 1, 4th edition"
+    },
+    "nhce4-2": {
+      "name": "New Horizon 2 (4th ed.)",
+      "description": "New Horizon College English, reading and writing 2, 4th edition"
+    },
+    "nhce4-3": {
+      "name": "New Horizon 3 (4th ed.)",
+      "description": "New Horizon College English, reading and writing 3, 4th edition"
+    },
+    "nhce4-4": {
+      "name": "New Horizon 4 (4th ed.)",
+      "description": "New Horizon College English, reading and writing 4, 4th edition"
+    },
     "nhce3-3": {
       "name": "New Horizon 3",
       "description": "New Horizon College English, reading and writing 3, 3rd edition"
@@ -311,6 +353,10 @@
     "cet-translation-china": {
       "name": "CET translation: Chinese culture and society",
       "description": "Festivals, food, arts, history, places and social development for the CET translation task, by topic"
+    },
+    "politics-news-translation": {
+      "name": "Chinese politics & news translation",
+      "description": "658 common terms from government work reports and diplomatic news, following official English versions, for CATTI, MTI, and postgraduate exams"
     },
     "cet6-sub": {
       "description": "Vocabulary by Subtraction: CET-6, a short list with the most common words first"
@@ -1424,6 +1470,22 @@
       "name": "BNUP Grade 9 Vol. 1 (new)",
       "description": "BNUP Grade 9 Vol. 1, new edition from autumn 2026"
     },
+    "lujiao-2024-liu1": {
+      "name": "Lujiao Grade 6 Vol. 1 (new)",
+      "description": "Lujiao Grade 6 Vol. 1 (five-four school system), new edition from autumn 2024"
+    },
+    "lujiao-2024-liu2": {
+      "name": "Lujiao Grade 6 Vol. 2 (new)",
+      "description": "Lujiao Grade 6 Vol. 2 (five-four school system), new edition from spring 2025"
+    },
+    "lujiao-2024-qi1": {
+      "name": "Lujiao Grade 7 Vol. 1 (new)",
+      "description": "Lujiao Grade 7 Vol. 1 (five-four school system), new edition from autumn 2025"
+    },
+    "shanghai-2024-liu1": {
+      "name": "Shanghai Grade 6 Vol. 1 (new)",
+      "description": "Shanghai Grade 6 Vol. 1 (five-four school system), new edition from autumn 2024"
+    },
     "huwai-2024-qi1": {
       "name": "Shanghai Foreign Language Grade 7 Vol. 1 (new)",
       "description": "Shanghai Foreign Language Education Press Grade 7 Vol. 1, new edition from autumn 2024"
@@ -1569,8 +1631,16 @@
       "description": "FLTRP New Start Grade 6 Vol. 2"
     },
     "shanghai-6-2word": {
-      "name": "Shanghai (new) G6 Vol. 2",
-      "description": "Shanghai (new edition) Grade 6 Vol. 2"
+      "name": "Shanghai Grade 6 Vol. 2 (new)",
+      "description": "Shanghai Grade 6 Vol. 2 (five-four school system), new edition from spring 2025"
+    },
+    "shanghai-2024-qi1": {
+      "name": "Shanghai Grade 7 Vol. 1 (new)",
+      "description": "Shanghai Grade 7 Vol. 1 (five-four school system), new edition from autumn 2024"
+    },
+    "shanghai-2024-qi2": {
+      "name": "Shanghai Grade 7 Vol. 2 (new)",
+      "description": "Shanghai Grade 7 Vol. 2 (five-four school system), new edition from spring 2025"
     },
     "Yilin1": {
       "name": "High Compulsory 1",
@@ -1751,6 +1821,54 @@
     "jingtong-2024-liu1": {
       "name": "PEP Jingtong Grade 6 Vol. 1 (new)",
       "description": "PEP Jingtong Grade 6 Vol. 1, new edition from autumn 2026"
+    },
+    "beijing-2024-san1": {
+      "name": "Beijing Grade 3 Vol. 1 (new)",
+      "description": "Beijing edition Grade 3 Volume 1, new edition from autumn 2024"
+    },
+    "beijing-2024-san2": {
+      "name": "Beijing Grade 3 Vol. 2 (new)",
+      "description": "Beijing edition Grade 3 Volume 2, new edition from spring 2025"
+    },
+    "beijing-2024-si1": {
+      "name": "Beijing Grade 4 Vol. 1 (new)",
+      "description": "Beijing edition Grade 4 Volume 1, new edition from autumn 2025"
+    },
+    "beijing-2024-si2": {
+      "name": "Beijing Grade 4 Vol. 2 (new)",
+      "description": "Beijing edition Grade 4 Volume 2, new edition from spring 2026"
+    },
+    "beijing-2024-wu1": {
+      "name": "Beijing Grade 5 Vol. 1 (new)",
+      "description": "Beijing edition Grade 5 Volume 1, new edition from autumn 2026"
+    },
+    "beijing-2024-liu1": {
+      "name": "Beijing Grade 6 Vol. 1 (new)",
+      "description": "Beijing edition Grade 6 Volume 1, new edition from autumn 2026"
+    },
+    "guangzhou-2024-san1": {
+      "name": "Guangzhou Grade 3 Vol. 1 (new)",
+      "description": "Guangzhou edition Grade 3 Volume 1, new edition from autumn 2024"
+    },
+    "guangzhou-2024-san2": {
+      "name": "Guangzhou Grade 3 Vol. 2 (new)",
+      "description": "Guangzhou edition Grade 3 Volume 2, new edition from spring 2025"
+    },
+    "guangzhou-2024-si1": {
+      "name": "Guangzhou Grade 4 Vol. 1 (new)",
+      "description": "Guangzhou edition Grade 4 Volume 1, new edition from autumn 2025"
+    },
+    "guangzhou-2024-si2": {
+      "name": "Guangzhou Grade 4 Vol. 2 (new)",
+      "description": "Guangzhou edition Grade 4 Volume 2, new edition from spring 2026"
+    },
+    "guangzhou-2024-wu1": {
+      "name": "Guangzhou Grade 5 Vol. 1 (new)",
+      "description": "Guangzhou edition Grade 5 Volume 1, new edition from autumn 2026"
+    },
+    "guangzhou-2024-liu1": {
+      "name": "Guangzhou Grade 6 Vol. 1 (new)",
+      "description": "Guangzhou edition Grade 6 Volume 1, new edition from autumn 2026"
     },
     "fltrp-2024-san1": {
       "name": "FLTRP Grade 3 Vol. 1 (new)",
@@ -2379,6 +2497,10 @@
       "name": "Irregular verbs",
       "description": "Base form, past simple and past participle typed together, grouped by pattern"
     },
+    "commonly-misspelled-words": {
+      "name": "Commonly misspelled words",
+      "description": "403 words grouped by why they go wrong: double letters, silent letters, ie or ei, -able or -ible, each with a spelling tip"
+    },
     "phrasal-verbs-core": {
       "name": "Essential English phrasal verbs",
       "description": "High-frequency phrasal verbs organized by theme and core verb, with definitions and phonetics"
@@ -2523,6 +2645,26 @@
       "name": "University math, statistics & physics STEM English",
       "description": "289 core STEM terms covering calculus, linear algebra, probability & statistics, mechanics, thermodynamics, electromagnetism, and quantum physics"
     },
+    "intl-mathematics": {
+      "name": "International school mathematics",
+      "description": "323 subject terms for A-Level, IGCSE, and AP students: numbers, algebra, geometry, trigonometry, calculus, and statistics"
+    },
+    "intl-physics": {
+      "name": "International school physics",
+      "description": "298 subject terms for A-Level, IGCSE, and AP students: mechanics, heat, waves, light, electricity, magnetism, quantum, nuclear, and space physics"
+    },
+    "intl-chemistry": {
+      "name": "International school chemistry",
+      "description": "284 subject terms for A-Level, IGCSE, and AP students: bonding, amounts, energetics, kinetics, equilibria, acids, electrochemistry, organic chemistry, and lab equipment"
+    },
+    "intl-biology": {
+      "name": "International school biology",
+      "description": "318 subject terms for A-Level, IGCSE, and AP students: cells, enzymes, genetics, plants, the human body, immunity, evolution, ecology, and gene technology"
+    },
+    "intl-economics": {
+      "name": "International school economics",
+      "description": "256 subject terms for A-Level, IGCSE, and AP students: supply and demand, elasticity, market structures, national income, inflation, policy, and trade"
+    },
     "film-music-art-photography": {
       "name": "Film, photography, music & visual arts English",
       "description": "286 creative-industry terms covering cinematography, editing, camera exposure, color grading, music theory, visual arts, and literary criticism"
@@ -2534,6 +2676,14 @@
     "sports-outdoor-gaming-english": {
       "name": "Sports, outdoor adventures & gaming English",
       "description": "296 everyday interest terms covering basketball/football/F1 commentary, hiking, camping, skiing, esports, and console/PC gaming"
+    },
+    "game-farm-life": {
+      "name": "Game English: farm life",
+      "description": "510 words for farming games: crops, animals, fishing, mining, cooking, and town life; an independent list, not official for any game"
+    },
+    "game-block-building": {
+      "name": "Game English: block building",
+      "description": "525 words for block-building games: terrain, ores, crafting, building, circuits, monsters, and exploring; an independent list, not official for any game"
     },
     "ja-compound-verbs-idioms": {
       "name": "Japanese compound verbs & everyday idioms",
@@ -2588,6 +2738,8 @@
     "北师大版 新教材": "BNU, new edition",
     "上教版 新教材": "Shanghai Education (senior high), new edition",
     "沪外教版 新教材": "Shanghai Foreign Language, new edition",
+    "鲁教版 新教材": "Lujiao, new edition",
+    "五四学制": "Five-four school system",
     "新概念英语 青少版": "New Concept English Junior",
     "入门级 A": "Starter A",
     "入门级 B": "Starter B",
@@ -2625,6 +2777,7 @@
     "全新版": "New edition",
     "第二版": "2nd edition",
     "第三版": "3rd edition",
+    "第四版": "4th edition",
     "雅思 · 托福": "Study abroad",
     "雅思": "IELTS",
     "托福": "TOEFL",
@@ -2639,6 +2792,7 @@
     "xdf 雅思中级直通车": "xdf IELTS intermediate",
     "听力": "Listening",
     "商务 · 托业": "Business · TOEIC",
+    "国际课程": "International schools",
     "多邻国": "Duolingo",
     "多邻国分级词汇": "Duolingo by level",
     "CEFR 词汇": "CEFR words",
@@ -2724,7 +2878,9 @@
     "湘少版 新教材": "Xiangshao, new edition",
     "闽教版 新教材": "Minjiao, new edition",
     "人教精通版 新教材": "PEP Jingtong, new edition",
-    "动词变化 · 短语 · 句型": "Verb forms, phrases & sentences",
+    "北京版 新教材": "Beijing, new edition",
+    "教科版（广州） 新教材": "Guangzhou, new edition",
+    "动词变化 · 拼写 · 短语 · 句型": "Verb forms, spelling, phrases & sentences",
     "生活 · 场景": "Everyday scenes"
   }
 }
