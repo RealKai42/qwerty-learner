@@ -5,11 +5,18 @@ export const PHONE = { width: 390, height: 664 }
 /** For `test.use`. The size of the screen says that this is a phone, also when it is turned. */
 export const PHONE_OPTIONS = { viewport: PHONE, hasTouch: true }
 
-/** Firefox and WebKit on a computer do not say that their pointer is a finger, or have a small screen. */
-export async function emulatePhone(page: Page) {
+/** Firefox and WebKit on a computer do not say that their pointer is a finger. Chromium forgets it while it opens another page. */
+export async function emulateFinger(page: Page) {
   await page.addInitScript(() => {
     const matchMedia = window.matchMedia.bind(window)
     window.matchMedia = (query) => matchMedia(query === '(pointer: coarse)' ? 'all' : query)
+  })
+}
+
+/** A computer does not have a small screen either. */
+export async function emulatePhone(page: Page) {
+  await emulateFinger(page)
+  await page.addInitScript(() => {
     Object.defineProperty(window.screen, 'width', { configurable: true, get: () => 390 })
     Object.defineProperty(window.screen, 'height', { configurable: true, get: () => 844 })
   })

@@ -627,7 +627,7 @@ export default function WordComponent({
         action.event.preventDefault()
         return
       }
-      if (isLetterCountHidden && isWaitingForFirstKey && !isNextLetter(action.value) && takeExtraLetter(word)) {
+      if (isLetterCountHidden && isWaitingForFirstKey && !isNextLetter(action.value) && takeExtraLetter(word, action.event.timeStamp)) {
         action.event.preventDefault()
         return
       }
@@ -660,7 +660,7 @@ export default function WordComponent({
       startLetterRef.current = startLetter
     }
     // The s of `cats` for `cat` can also be the first letter of the next word, which is then typed from its beginning.
-    if (action.type === 'add' && isLetterCountHidden && isWaitingForFirstKey && canBeExtraLetter(word))
+    if (action.type === 'add' && isLetterCountHidden && isWaitingForFirstKey && canBeExtraLetter(word, action.event.timeStamp))
       startLetterRef.current = action.value
     handleUpdateInput(action)
   })

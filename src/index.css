@@ -155,7 +155,8 @@
       color: var(--foreground);
     }
   }
-  [role='radio']:active > & {
+  [role='radio']:active > &,
+  .more-languages:active > & {
     translate: 0 2px !important;
     padding-bottom: 1px;
     box-shadow:
@@ -172,12 +173,43 @@
       inset 0 -1px 0 var(--key-shade);
     color: var(--primary-foreground);
   }
-  [role='radio']:focus-visible > & {
+  [role='radio']:focus-visible > &,
+  .more-languages:focus-visible > & {
     outline: 2px solid var(--ring);
     outline-offset: 2px;
   }
   @media (prefers-reduced-motion: reduce) {
     transition-property: color, background-color;
+  }
+}
+
+/* The second line of languages on a phone. */
+.language-line {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    grid-template-rows 200ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    opacity 160ms,
+    visibility 200ms;
+
+  &[data-open='true'] {
+    grid-template-rows: 1fr;
+    opacity: 1;
+    visibility: visible;
+  }
+  /* Room for the ring of the focus. */
+  > div {
+    overflow: hidden;
+    margin: 0 -4px -4px;
+    padding: 0 4px;
+  }
+  &[data-open='true'] > div {
+    padding-bottom: 4px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
   }
 }
 

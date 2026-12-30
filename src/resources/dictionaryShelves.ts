@@ -20,7 +20,7 @@ export type DictionaryTab = {
 }
 
 export type DictionaryLanguage = {
-  id: 'en' | 'ja' | 'ko' | 'de' | 'fr' | 'es' | 'ru' | 'other'
+  id: 'en' | 'ja' | 'ko' | 'de' | 'fr' | 'es' | 'ru' | 'pt' | 'it' | 'id' | 'other'
   name: string
   /** For a key of a phone, which has no room for four characters. */
   shortName?: string
@@ -30,7 +30,8 @@ export type DictionaryLanguage = {
 
 /**
  * The languages in the switch above the shelves, in its order. To add one, give it a tab with `isOnePage` below, and the same
- * shelves as the others: 入门, 教材, 考试, 常用词和用法, 生活和工作. On a phone, there is room for seven.
+ * shelves as the others: 入门, 教材, 考试, 常用词和用法, 生活和工作. One without a tab is not shown. On a phone, those after
+ * the sixth are behind 更多.
  * The names also need their English texts, and the language an entry in dictionaryAliases.ts, or the search does not know it.
  */
 export const dictionaryLanguages: DictionaryLanguage[] = [
@@ -41,6 +42,9 @@ export const dictionaryLanguages: DictionaryLanguage[] = [
   { id: 'fr', name: '法语', letter: 'Ç' },
   { id: 'es', name: '西班牙语', shortName: '西语', letter: 'Ñ' },
   { id: 'ru', name: '俄语', letter: 'Я' },
+  { id: 'pt', name: '葡萄牙语', shortName: '葡语', letter: 'Ã' },
+  { id: 'it', name: '意大利语', shortName: '意语', letter: 'È' },
+  { id: 'id', name: '印尼语', letter: 'Id' },
   { id: 'other', name: '其他' },
 ]
 
@@ -1835,6 +1839,12 @@ export const dictionaryTabs: DictionaryTab[] = [
     ],
   },
   {
+    language: 'id',
+    name: '印尼语',
+    isOnePage: true,
+    shelves: [{ name: '常用词和用法', accepts: (dict) => dict.languageCategory === 'id', items: ['indonesian_highFrequency_3043'] }],
+  },
+  {
     language: 'other',
     name: '其他语言',
     isOnePage: true,
@@ -1844,7 +1854,6 @@ export const dictionaryTabs: DictionaryTab[] = [
         accepts: (dict) => dict.languageCategory === 'kk',
         items: ['kazakh_basic_3000_arabic_hapin', 'kazakh_basic_3000_cyrillic_hapin'],
       },
-      { name: '印尼语', accepts: (dict) => dict.languageCategory === 'id', items: ['indonesian_highFrequency_3043'] },
     ],
   },
 ]
