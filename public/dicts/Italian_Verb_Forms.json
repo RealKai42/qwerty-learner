@@ -1,0 +1,2834 @@
+[
+  {
+    "name": "sono",
+    "trans": [
+      "动. 是（essere 现在时，我；他们）"
+    ]
+  },
+  {
+    "name": "sei",
+    "trans": [
+      "动. 是（essere 现在时，你）"
+    ]
+  },
+  {
+    "name": "è",
+    "trans": [
+      "动. 是（essere 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "siamo",
+    "trans": [
+      "动. 是（essere 现在时，我们）"
+    ]
+  },
+  {
+    "name": "siete",
+    "trans": [
+      "动. 是（essere 现在时，你们）"
+    ]
+  },
+  {
+    "name": "ho",
+    "trans": [
+      "动. 有（avere 现在时，我）"
+    ]
+  },
+  {
+    "name": "hai",
+    "trans": [
+      "动. 有（avere 现在时，你）"
+    ]
+  },
+  {
+    "name": "ha",
+    "trans": [
+      "动. 有（avere 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "abbiamo",
+    "trans": [
+      "动. 有（avere 现在时，我们）"
+    ]
+  },
+  {
+    "name": "avete",
+    "trans": [
+      "动. 有（avere 现在时，你们）"
+    ]
+  },
+  {
+    "name": "hanno",
+    "trans": [
+      "动. 有（avere 现在时，他们）"
+    ]
+  },
+  {
+    "name": "faccio",
+    "trans": [
+      "动. 做（fare 现在时，我）"
+    ]
+  },
+  {
+    "name": "fai",
+    "trans": [
+      "动. 做（fare 现在时，你；对你的命令）"
+    ]
+  },
+  {
+    "name": "fa",
+    "trans": [
+      "动. 做（fare 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "facciamo",
+    "trans": [
+      "动. 做（fare 现在时，我们；也表示「咱们……吧」）"
+    ]
+  },
+  {
+    "name": "fate",
+    "trans": [
+      "动. 做（fare 现在时，你们）"
+    ]
+  },
+  {
+    "name": "fanno",
+    "trans": [
+      "动. 做（fare 现在时，他们）"
+    ]
+  },
+  {
+    "name": "vado",
+    "trans": [
+      "动. 去（andare 现在时，我）"
+    ]
+  },
+  {
+    "name": "vai",
+    "trans": [
+      "动. 去（andare 现在时，你；对你的命令）"
+    ]
+  },
+  {
+    "name": "va",
+    "trans": [
+      "动. 去（andare 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "andiamo",
+    "trans": [
+      "动. 去（andare 现在时，我们；也表示「咱们……吧」）"
+    ]
+  },
+  {
+    "name": "andate",
+    "trans": [
+      "动. 去（andare 现在时，你们）"
+    ]
+  },
+  {
+    "name": "vanno",
+    "trans": [
+      "动. 去（andare 现在时，他们）"
+    ]
+  },
+  {
+    "name": "vengo",
+    "trans": [
+      "动. 来（venire 现在时，我）"
+    ]
+  },
+  {
+    "name": "vieni",
+    "trans": [
+      "动. 来（venire 现在时，你；对你的命令）"
+    ]
+  },
+  {
+    "name": "viene",
+    "trans": [
+      "动. 来（venire 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "veniamo",
+    "trans": [
+      "动. 来（venire 现在时，我们）"
+    ]
+  },
+  {
+    "name": "vengono",
+    "trans": [
+      "动. 来（venire 现在时，他们）"
+    ]
+  },
+  {
+    "name": "sto",
+    "trans": [
+      "动. 处于；待（stare 现在时，我）"
+    ]
+  },
+  {
+    "name": "stai",
+    "trans": [
+      "动. 处于；待（stare 现在时，你；对你的命令）"
+    ]
+  },
+  {
+    "name": "sta",
+    "trans": [
+      "动. 处于；待（stare 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "stanno",
+    "trans": [
+      "动. 处于；待（stare 现在时，他们）"
+    ]
+  },
+  {
+    "name": "do",
+    "trans": [
+      "动. 给（dare 现在时，我）"
+    ]
+  },
+  {
+    "name": "dai",
+    "trans": [
+      "动. 给（dare 现在时，你；对你的命令）"
+    ]
+  },
+  {
+    "name": "dà",
+    "trans": [
+      "动. 给（dare 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "danno",
+    "trans": [
+      "动. 给（dare 现在时，他们）"
+    ]
+  },
+  {
+    "name": "dico",
+    "trans": [
+      "动. 说（dire 现在时，我）"
+    ]
+  },
+  {
+    "name": "dici",
+    "trans": [
+      "动. 说（dire 现在时，你）"
+    ]
+  },
+  {
+    "name": "dice",
+    "trans": [
+      "动. 说（dire 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "diciamo",
+    "trans": [
+      "动. 说（dire 现在时，我们）"
+    ]
+  },
+  {
+    "name": "dite",
+    "trans": [
+      "动. 说（dire 现在时，你们）"
+    ]
+  },
+  {
+    "name": "dicono",
+    "trans": [
+      "动. 说（dire 现在时，他们）"
+    ]
+  },
+  {
+    "name": "posso",
+    "trans": [
+      "动. 能（potere 现在时，我）"
+    ]
+  },
+  {
+    "name": "puoi",
+    "trans": [
+      "动. 能（potere 现在时，你）"
+    ]
+  },
+  {
+    "name": "può",
+    "trans": [
+      "动. 能（potere 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "possiamo",
+    "trans": [
+      "动. 能（potere 现在时，我们）"
+    ]
+  },
+  {
+    "name": "possono",
+    "trans": [
+      "动. 能（potere 现在时，他们）"
+    ]
+  },
+  {
+    "name": "voglio",
+    "trans": [
+      "动. 想要（volere 现在时，我）"
+    ]
+  },
+  {
+    "name": "vuoi",
+    "trans": [
+      "动. 想要（volere 现在时，你）"
+    ]
+  },
+  {
+    "name": "vuole",
+    "trans": [
+      "动. 想要（volere 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "vogliamo",
+    "trans": [
+      "动. 想要（volere 现在时，我们）"
+    ]
+  },
+  {
+    "name": "vogliono",
+    "trans": [
+      "动. 想要（volere 现在时，他们）"
+    ]
+  },
+  {
+    "name": "devo",
+    "trans": [
+      "动. 必须（dovere 现在时，我）"
+    ]
+  },
+  {
+    "name": "devi",
+    "trans": [
+      "动. 必须（dovere 现在时，你）"
+    ]
+  },
+  {
+    "name": "deve",
+    "trans": [
+      "动. 必须（dovere 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "dobbiamo",
+    "trans": [
+      "动. 必须（dovere 现在时，我们）"
+    ]
+  },
+  {
+    "name": "devono",
+    "trans": [
+      "动. 必须（dovere 现在时，他们）"
+    ]
+  },
+  {
+    "name": "so",
+    "trans": [
+      "动. 知道；会（sapere 现在时，我）"
+    ]
+  },
+  {
+    "name": "sai",
+    "trans": [
+      "动. 知道；会（sapere 现在时，你）"
+    ]
+  },
+  {
+    "name": "sa",
+    "trans": [
+      "动. 知道；会（sapere 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "sappiamo",
+    "trans": [
+      "动. 知道；会（sapere 现在时，我们）"
+    ]
+  },
+  {
+    "name": "sanno",
+    "trans": [
+      "动. 知道；会（sapere 现在时，他们）"
+    ]
+  },
+  {
+    "name": "esco",
+    "trans": [
+      "动. 出门（uscire 现在时，我）"
+    ]
+  },
+  {
+    "name": "esci",
+    "trans": [
+      "动. 出门（uscire 现在时，你；对你的命令）"
+    ]
+  },
+  {
+    "name": "esce",
+    "trans": [
+      "动. 出门（uscire 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "usciamo",
+    "trans": [
+      "动. 出门（uscire 现在时，我们；也表示「咱们……吧」）"
+    ]
+  },
+  {
+    "name": "escono",
+    "trans": [
+      "动. 出门（uscire 现在时，他们）"
+    ]
+  },
+  {
+    "name": "bevo",
+    "trans": [
+      "动. 喝（bere 现在时，我）"
+    ]
+  },
+  {
+    "name": "bevi",
+    "trans": [
+      "动. 喝（bere 现在时，你；对你的命令）"
+    ]
+  },
+  {
+    "name": "beve",
+    "trans": [
+      "动. 喝（bere 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "beviamo",
+    "trans": [
+      "动. 喝（bere 现在时，我们）"
+    ]
+  },
+  {
+    "name": "rimango",
+    "trans": [
+      "动. 留下（rimanere 现在时，我）"
+    ]
+  },
+  {
+    "name": "rimani",
+    "trans": [
+      "动. 留下（rimanere 现在时，你；对你的命令）"
+    ]
+  },
+  {
+    "name": "rimane",
+    "trans": [
+      "动. 留下；剩下（rimanere 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "rimangono",
+    "trans": [
+      "动. 留下；剩下（rimanere 现在时，他们）"
+    ]
+  },
+  {
+    "name": "tengo",
+    "trans": [
+      "动. 拿着；保留（tenere 现在时，我）"
+    ]
+  },
+  {
+    "name": "tieni",
+    "trans": [
+      "动. 拿着；保留（tenere 现在时，你；对你的命令）"
+    ]
+  },
+  {
+    "name": "tiene",
+    "trans": [
+      "动. 拿着；保留（tenere 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "tengono",
+    "trans": [
+      "动. 拿着；保留（tenere 现在时，他们）"
+    ]
+  },
+  {
+    "name": "appartengono",
+    "trans": [
+      "动. 属于（appartenere 现在时，他们）"
+    ]
+  },
+  {
+    "name": "appartiene",
+    "trans": [
+      "动. 属于（appartenere 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "ottengo",
+    "trans": [
+      "动. 得到（ottenere 现在时，我）"
+    ]
+  },
+  {
+    "name": "ottiene",
+    "trans": [
+      "动. 得到（ottenere 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "scelgo",
+    "trans": [
+      "动. 选（scegliere 现在时，我）"
+    ]
+  },
+  {
+    "name": "scegli",
+    "trans": [
+      "动. 选（scegliere 现在时，你；对你的命令）"
+    ]
+  },
+  {
+    "name": "sceglie",
+    "trans": [
+      "动. 选（scegliere 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "scelgono",
+    "trans": [
+      "动. 选（scegliere 现在时，他们）"
+    ]
+  },
+  {
+    "name": "salgo",
+    "trans": [
+      "动. 上（salire 现在时，我）"
+    ]
+  },
+  {
+    "name": "sale",
+    "trans": [
+      "动. 上（salire 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "salgono",
+    "trans": [
+      "动. 上（salire 现在时，他们）"
+    ]
+  },
+  {
+    "name": "muoio",
+    "trans": [
+      "动. 死（morire 现在时，我）"
+    ]
+  },
+  {
+    "name": "muore",
+    "trans": [
+      "动. 死（morire 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "muoiono",
+    "trans": [
+      "动. 死（morire 现在时，他们）"
+    ]
+  },
+  {
+    "name": "siedo",
+    "trans": [
+      "动. 坐（sedere 现在时，我；自反 mi siedo）"
+    ]
+  },
+  {
+    "name": "siede",
+    "trans": [
+      "动. 坐（sedere 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "piace",
+    "trans": [
+      "动. 使喜欢（piacere 现在时，喜欢一样东西）"
+    ]
+  },
+  {
+    "name": "piacciono",
+    "trans": [
+      "动. 使喜欢（piacere 现在时，喜欢多样东西）"
+    ]
+  },
+  {
+    "name": "tolgo",
+    "trans": [
+      "动. 拿掉，脱（togliere 现在时，我）"
+    ]
+  },
+  {
+    "name": "toglie",
+    "trans": [
+      "动. 拿掉，脱（togliere 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "raccolgo",
+    "trans": [
+      "动. 捡；采（raccogliere 现在时，我）"
+    ]
+  },
+  {
+    "name": "raccolgono",
+    "trans": [
+      "动. 捡；采（raccogliere 现在时，他们）"
+    ]
+  },
+  {
+    "name": "spengo",
+    "trans": [
+      "动. 关（灯、机器）（spegnere 现在时，我）"
+    ]
+  },
+  {
+    "name": "spegne",
+    "trans": [
+      "动. 关（灯、机器）（spegnere 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "spengono",
+    "trans": [
+      "动. 关（灯、机器）（spegnere 现在时，他们）"
+    ]
+  },
+  {
+    "name": "propongo",
+    "trans": [
+      "动. 提议（proporre 现在时，我）"
+    ]
+  },
+  {
+    "name": "propone",
+    "trans": [
+      "动. 提议（proporre 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "pongo",
+    "trans": [
+      "动. 提出；放（porre 现在时，我）"
+    ]
+  },
+  {
+    "name": "pone",
+    "trans": [
+      "动. 提出；放（porre 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "traduco",
+    "trans": [
+      "动. 翻译（tradurre 现在时，我）"
+    ]
+  },
+  {
+    "name": "traduce",
+    "trans": [
+      "动. 翻译（tradurre 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "produce",
+    "trans": [
+      "动. 生产（produrre 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "producono",
+    "trans": [
+      "动. 生产（produrre 现在时，他们）"
+    ]
+  },
+  {
+    "name": "finisco",
+    "trans": [
+      "动. 完成（finire 现在时，我）"
+    ]
+  },
+  {
+    "name": "finisci",
+    "trans": [
+      "动. 完成（finire 现在时，你；对你的命令）"
+    ]
+  },
+  {
+    "name": "finisce",
+    "trans": [
+      "动. 完成（finire 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "finiscono",
+    "trans": [
+      "动. 完成（finire 现在时，他们）"
+    ]
+  },
+  {
+    "name": "capisco",
+    "trans": [
+      "动. 懂（capire 现在时，我）"
+    ]
+  },
+  {
+    "name": "capisci",
+    "trans": [
+      "动. 懂（capire 现在时，你）"
+    ]
+  },
+  {
+    "name": "capisce",
+    "trans": [
+      "动. 懂（capire 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "capiscono",
+    "trans": [
+      "动. 懂（capire 现在时，他们）"
+    ]
+  },
+  {
+    "name": "preferisco",
+    "trans": [
+      "动. 更喜欢（preferire 现在时，我）"
+    ]
+  },
+  {
+    "name": "preferisci",
+    "trans": [
+      "动. 更喜欢（preferire 现在时，你）"
+    ]
+  },
+  {
+    "name": "preferisce",
+    "trans": [
+      "动. 更喜欢（preferire 现在时，他、她、您）"
+    ]
+  },
+  {
+    "name": "spedisco",
+    "trans": [
+      "动. 寄（spedire 现在时，我）"
+    ]
+  },
+  {
+    "name": "pulisco",
+    "trans": [
+      "动. 打扫（pulire 现在时，我）"
+    ]
+  },
+  {
+    "name": "costruiscono",
+    "trans": [
+      "动. 建造（costruire 现在时，他们）"
+    ]
+  },
+  {
+    "name": "riesco",
+    "trans": [
+      "动. 做得到（riuscire 现在时，我；后接 a）"
+    ]
+  },
+  {
+    "name": "riesci",
+    "trans": [
+      "动. 做得到（riuscire 现在时，你；后接 a）"
+    ]
+  },
+  {
+    "name": "riesce",
+    "trans": [
+      "动. 做得到（riuscire 现在时，他、她、您；后接 a）"
+    ]
+  },
+  {
+    "name": "stato",
+    "trans": [
+      "动. 是；待（essere、stare 的过去分词，用 essere）"
+    ]
+  },
+  {
+    "name": "avuto",
+    "trans": [
+      "动. 有（avere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "fatto",
+    "trans": [
+      "动. 做（fare 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "detto",
+    "trans": [
+      "动. 说（dire 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "andato",
+    "trans": [
+      "动. 去（andare 的过去分词，用 essere）"
+    ]
+  },
+  {
+    "name": "venuto",
+    "trans": [
+      "动. 来（venire 的过去分词，用 essere）"
+    ]
+  },
+  {
+    "name": "visto",
+    "trans": [
+      "动. 看见（vedere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "letto",
+    "trans": [
+      "动. 读（leggere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "scritto",
+    "trans": [
+      "动. 写（scrivere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "preso",
+    "trans": [
+      "动. 拿；乘（prendere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "messo",
+    "trans": [
+      "动. 放；穿（mettere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "chiuso",
+    "trans": [
+      "动. 关（chiudere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "aperto",
+    "trans": [
+      "动. 打开（aprire 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "chiesto",
+    "trans": [
+      "动. 问；要求（chiedere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "risposto",
+    "trans": [
+      "动. 回答（rispondere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "perso",
+    "trans": [
+      "动. 丢失（perdere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "vinto",
+    "trans": [
+      "动. 赢（vincere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "speso",
+    "trans": [
+      "动. 花钱（spendere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "sceso",
+    "trans": [
+      "动. 下来（scendere 的过去分词，用 essere；带「楼梯」等宾语时用 avere）"
+    ]
+  },
+  {
+    "name": "salito",
+    "trans": [
+      "动. 上去（salire 的过去分词，用 essere；带「楼梯」等宾语时用 avere）"
+    ]
+  },
+  {
+    "name": "nato",
+    "trans": [
+      "动. 出生（nascere 的过去分词，用 essere）"
+    ]
+  },
+  {
+    "name": "morto",
+    "trans": [
+      "动. 死（morire 的过去分词，用 essere）"
+    ]
+  },
+  {
+    "name": "vissuto",
+    "trans": [
+      "动. 生活（vivere 的过去分词，用 avere 或 essere；带宾语时用 avere）"
+    ]
+  },
+  {
+    "name": "rimasto",
+    "trans": [
+      "动. 留下；剩下（rimanere 的过去分词，用 essere）"
+    ]
+  },
+  {
+    "name": "bevuto",
+    "trans": [
+      "动. 喝（bere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "corso",
+    "trans": [
+      "动. 跑（correre 的过去分词；跑步用 avere，跑去某处用 essere）"
+    ]
+  },
+  {
+    "name": "rotto",
+    "trans": [
+      "动. 打破（rompere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "offerto",
+    "trans": [
+      "动. 请客；提供（offrire 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "sofferto",
+    "trans": [
+      "动. 受苦（soffrire 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "coperto",
+    "trans": [
+      "动. 盖住（coprire 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "scoperto",
+    "trans": [
+      "动. 发现（scoprire 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "deciso",
+    "trans": [
+      "动. 决定（decidere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "diviso",
+    "trans": [
+      "动. 分（dividere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "ucciso",
+    "trans": [
+      "动. 杀死（uccidere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "riso",
+    "trans": [
+      "动. 笑（ridere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "sorriso",
+    "trans": [
+      "动. 微笑（sorridere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "acceso",
+    "trans": [
+      "动. 打开（灯、火）（accendere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "spento",
+    "trans": [
+      "动. 关掉（spegnere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "scelto",
+    "trans": [
+      "动. 选（scegliere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "tolto",
+    "trans": [
+      "动. 拿掉（togliere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "raccolto",
+    "trans": [
+      "动. 收集；采（raccogliere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "accolto",
+    "trans": [
+      "动. 接待（accogliere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "proposto",
+    "trans": [
+      "动. 提议（proporre 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "posto",
+    "trans": [
+      "动. 提出；放（porre 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "composto",
+    "trans": [
+      "动. 作曲；组成（comporre 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "esposto",
+    "trans": [
+      "动. 展示（esporre 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "tradotto",
+    "trans": [
+      "动. 翻译（tradurre 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "prodotto",
+    "trans": [
+      "动. 生产（produrre 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "ridotto",
+    "trans": [
+      "动. 减少（ridurre 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "condotto",
+    "trans": [
+      "动. 带领；主持（condurre 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "cotto",
+    "trans": [
+      "动. 煮熟（cuocere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "corretto",
+    "trans": [
+      "动. 改正（correggere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "eletto",
+    "trans": [
+      "动. 选举（eleggere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "protetto",
+    "trans": [
+      "动. 保护（proteggere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "costretto",
+    "trans": [
+      "动. 迫使（costringere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "stretto",
+    "trans": [
+      "动. 握紧（stringere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "spinto",
+    "trans": [
+      "动. 推（spingere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "dipinto",
+    "trans": [
+      "动. 画（dipingere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "pianto",
+    "trans": [
+      "动. 哭（piangere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "aggiunto",
+    "trans": [
+      "动. 加（aggiungere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "raggiunto",
+    "trans": [
+      "动. 到达；赶上（raggiungere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "convinto",
+    "trans": [
+      "动. 说服（convincere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "difeso",
+    "trans": [
+      "动. 保护，辩护（difendere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "offeso",
+    "trans": [
+      "动. 冒犯（offendere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "sospeso",
+    "trans": [
+      "动. 暂停（sospendere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "dipeso",
+    "trans": [
+      "动. 取决于（dipendere 的过去分词，用 essere）"
+    ]
+  },
+  {
+    "name": "reso",
+    "trans": [
+      "动. 归还；使（rendere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "appeso",
+    "trans": [
+      "动. 挂（appendere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "steso",
+    "trans": [
+      "动. 晾；铺开（stendere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "teso",
+    "trans": [
+      "动. 伸；绷紧（tendere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "permesso",
+    "trans": [
+      "动. 允许（permettere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "promesso",
+    "trans": [
+      "动. 答应（promettere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "smesso",
+    "trans": [
+      "动. 停止（smettere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "ammesso",
+    "trans": [
+      "动. 承认；录取（ammettere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "trasmesso",
+    "trans": [
+      "动. 播送；传（trasmettere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "successo",
+    "trans": [
+      "动. 发生（succedere 的过去分词，用 essere）"
+    ]
+  },
+  {
+    "name": "discusso",
+    "trans": [
+      "动. 讨论（discutere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "espresso",
+    "trans": [
+      "动. 表达（esprimere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "mosso",
+    "trans": [
+      "动. 移动（muovere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "commosso",
+    "trans": [
+      "动. 感动（commuovere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "distrutto",
+    "trans": [
+      "动. 毁坏（distruggere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "risolto",
+    "trans": [
+      "动. 解决（risolvere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "assunto",
+    "trans": [
+      "动. 雇用（assumere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "nascosto",
+    "trans": [
+      "动. 藏（nascondere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "confuso",
+    "trans": [
+      "动. 弄混（confondere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "deluso",
+    "trans": [
+      "动. 使失望（deludere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "concluso",
+    "trans": [
+      "动. 结束；达成（concludere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "escluso",
+    "trans": [
+      "动. 排除（escludere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "incluso",
+    "trans": [
+      "动. 包括（includere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "invaso",
+    "trans": [
+      "动. 侵入（invadere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "conosciuto",
+    "trans": [
+      "动. 认识（conoscere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "cresciuto",
+    "trans": [
+      "动. 长大（crescere 的过去分词，用 essere；「养大」用 avere）"
+    ]
+  },
+  {
+    "name": "piaciuto",
+    "trans": [
+      "动. 使喜欢（piacere 的过去分词，用 essere）"
+    ]
+  },
+  {
+    "name": "tenuto",
+    "trans": [
+      "动. 拿着；保留（tenere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "valso",
+    "trans": [
+      "动. 值（valere 的过去分词，用 essere）"
+    ]
+  },
+  {
+    "name": "parso",
+    "trans": [
+      "动. 显得（parere 的过去分词，用 essere）"
+    ]
+  },
+  {
+    "name": "sciolto",
+    "trans": [
+      "动. 融化；解开（sciogliere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "svolto",
+    "trans": [
+      "动. 进行（svolgere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "rivolto",
+    "trans": [
+      "动. 对……说（rivolgere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "sepolto",
+    "trans": [
+      "动. 埋葬（seppellire 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "apparso",
+    "trans": [
+      "动. 出现（apparire 的过去分词，用 essere）"
+    ]
+  },
+  {
+    "name": "scomparso",
+    "trans": [
+      "动. 消失（scomparire 的过去分词，用 essere）"
+    ]
+  },
+  {
+    "name": "immerso",
+    "trans": [
+      "动. 浸入（immergere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "sparso",
+    "trans": [
+      "动. 撒（spargere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "morso",
+    "trans": [
+      "动. 咬（mordere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "scosso",
+    "trans": [
+      "动. 摇动；使震惊（scuotere 的过去分词，用 avere）"
+    ]
+  },
+  {
+    "name": "sarò",
+    "trans": [
+      "动. 是（essere 将来时，我）"
+    ]
+  },
+  {
+    "name": "sarai",
+    "trans": [
+      "动. 是（essere 将来时，你）"
+    ]
+  },
+  {
+    "name": "sarà",
+    "trans": [
+      "动. 是（essere 将来时，他、她、您）"
+    ]
+  },
+  {
+    "name": "saremo",
+    "trans": [
+      "动. 是（essere 将来时，我们）"
+    ]
+  },
+  {
+    "name": "saranno",
+    "trans": [
+      "动. 是（essere 将来时，他们）"
+    ]
+  },
+  {
+    "name": "avrò",
+    "trans": [
+      "动. 有（avere 将来时，我）"
+    ]
+  },
+  {
+    "name": "avrai",
+    "trans": [
+      "动. 有（avere 将来时，你）"
+    ]
+  },
+  {
+    "name": "avrà",
+    "trans": [
+      "动. 有（avere 将来时，他、她、您）"
+    ]
+  },
+  {
+    "name": "avranno",
+    "trans": [
+      "动. 有（avere 将来时，他们）"
+    ]
+  },
+  {
+    "name": "farò",
+    "trans": [
+      "动. 做（fare 将来时，我）"
+    ]
+  },
+  {
+    "name": "farà",
+    "trans": [
+      "动. 做（fare 将来时，他、她、您）"
+    ]
+  },
+  {
+    "name": "faremo",
+    "trans": [
+      "动. 做（fare 将来时，我们）"
+    ]
+  },
+  {
+    "name": "andrò",
+    "trans": [
+      "动. 去（andare 将来时，我）"
+    ]
+  },
+  {
+    "name": "andrà",
+    "trans": [
+      "动. 去（andare 将来时，他、她、您）"
+    ]
+  },
+  {
+    "name": "andremo",
+    "trans": [
+      "动. 去（andare 将来时，我们）"
+    ]
+  },
+  {
+    "name": "verrò",
+    "trans": [
+      "动. 来（venire 将来时，我）"
+    ]
+  },
+  {
+    "name": "verrà",
+    "trans": [
+      "动. 来（venire 将来时，他、她、您）"
+    ]
+  },
+  {
+    "name": "verranno",
+    "trans": [
+      "动. 来（venire 将来时，他们）"
+    ]
+  },
+  {
+    "name": "potrò",
+    "trans": [
+      "动. 能（potere 将来时，我）"
+    ]
+  },
+  {
+    "name": "potrà",
+    "trans": [
+      "动. 能（potere 将来时，他、她、您）"
+    ]
+  },
+  {
+    "name": "potranno",
+    "trans": [
+      "动. 能（potere 将来时，他们）"
+    ]
+  },
+  {
+    "name": "dovrò",
+    "trans": [
+      "动. 必须（dovere 将来时，我）"
+    ]
+  },
+  {
+    "name": "dovrà",
+    "trans": [
+      "动. 必须（dovere 将来时，他、她、您）"
+    ]
+  },
+  {
+    "name": "vorrà",
+    "trans": [
+      "动. 想要（volere 将来时，他、她、您）"
+    ]
+  },
+  {
+    "name": "saprò",
+    "trans": [
+      "动. 知道（sapere 将来时，我）"
+    ]
+  },
+  {
+    "name": "saprà",
+    "trans": [
+      "动. 知道（sapere 将来时，他、她、您）"
+    ]
+  },
+  {
+    "name": "vedrò",
+    "trans": [
+      "动. 看见（vedere 将来时，我）"
+    ]
+  },
+  {
+    "name": "vedrai",
+    "trans": [
+      "动. 看见（vedere 将来时，你）"
+    ]
+  },
+  {
+    "name": "vedremo",
+    "trans": [
+      "动. 看见（vedere 将来时，我们）"
+    ]
+  },
+  {
+    "name": "vivrò",
+    "trans": [
+      "动. 生活（vivere 将来时，我）"
+    ]
+  },
+  {
+    "name": "berrò",
+    "trans": [
+      "动. 喝（bere 将来时，我）"
+    ]
+  },
+  {
+    "name": "rimarrò",
+    "trans": [
+      "动. 留下（rimanere 将来时，我）"
+    ]
+  },
+  {
+    "name": "terrò",
+    "trans": [
+      "动. 拿着；保留（tenere 将来时，我）"
+    ]
+  },
+  {
+    "name": "otterrà",
+    "trans": [
+      "动. 得到（ottenere 将来时，他、她、您）"
+    ]
+  },
+  {
+    "name": "starò",
+    "trans": [
+      "动. 待（stare 将来时，我）"
+    ]
+  },
+  {
+    "name": "darò",
+    "trans": [
+      "动. 给（dare 将来时，我）"
+    ]
+  },
+  {
+    "name": "darà",
+    "trans": [
+      "动. 给（dare 将来时，他、她、您）"
+    ]
+  },
+  {
+    "name": "dirò",
+    "trans": [
+      "动. 说（dire 将来时，我）"
+    ]
+  },
+  {
+    "name": "dirà",
+    "trans": [
+      "动. 说（dire 将来时，他、她、您）"
+    ]
+  },
+  {
+    "name": "cercherò",
+    "trans": [
+      "动. 找；设法（cercare 将来时，我；加 h 保持读音）"
+    ]
+  },
+  {
+    "name": "pagherò",
+    "trans": [
+      "动. 付（pagare 将来时，我；加 h 保持读音）"
+    ]
+  },
+  {
+    "name": "comincerò",
+    "trans": [
+      "动. 开始（cominciare 将来时，我；去掉 i）"
+    ]
+  },
+  {
+    "name": "mangerò",
+    "trans": [
+      "动. 吃（mangiare 将来时，我；去掉 i）"
+    ]
+  },
+  {
+    "name": "vorrei",
+    "trans": [
+      "动. 想要（volere 条件式，我；客气的说法）"
+    ]
+  },
+  {
+    "name": "vorresti",
+    "trans": [
+      "动. 想要（volere 条件式，你）"
+    ]
+  },
+  {
+    "name": "vorrebbe",
+    "trans": [
+      "动. 想要（volere 条件式，他、她、您）"
+    ]
+  },
+  {
+    "name": "vorremmo",
+    "trans": [
+      "动. 想要（volere 条件式，我们）"
+    ]
+  },
+  {
+    "name": "potrei",
+    "trans": [
+      "动. 能（potere 条件式，我；客气的说法）"
+    ]
+  },
+  {
+    "name": "potresti",
+    "trans": [
+      "动. 能（potere 条件式，你）"
+    ]
+  },
+  {
+    "name": "potrebbe",
+    "trans": [
+      "动. 能（potere 条件式，他、她、您）"
+    ]
+  },
+  {
+    "name": "potremmo",
+    "trans": [
+      "动. 能（potere 条件式，我们）"
+    ]
+  },
+  {
+    "name": "dovrei",
+    "trans": [
+      "动. 应该（dovere 条件式，我）"
+    ]
+  },
+  {
+    "name": "dovresti",
+    "trans": [
+      "动. 应该（dovere 条件式，你）"
+    ]
+  },
+  {
+    "name": "dovrebbe",
+    "trans": [
+      "动. 应该（dovere 条件式，他、她、您）"
+    ]
+  },
+  {
+    "name": "dovremmo",
+    "trans": [
+      "动. 应该（dovere 条件式，我们）"
+    ]
+  },
+  {
+    "name": "sarei",
+    "trans": [
+      "动. 是（essere 条件式，我）"
+    ]
+  },
+  {
+    "name": "saresti",
+    "trans": [
+      "动. 是（essere 条件式，你）"
+    ]
+  },
+  {
+    "name": "sarebbe",
+    "trans": [
+      "动. 是（essere 条件式，他、她、您）"
+    ]
+  },
+  {
+    "name": "sarebbero",
+    "trans": [
+      "动. 是（essere 条件式，他们）"
+    ]
+  },
+  {
+    "name": "avrei",
+    "trans": [
+      "动. 有（avere 条件式，我）"
+    ]
+  },
+  {
+    "name": "avresti",
+    "trans": [
+      "动. 有（avere 条件式，你）"
+    ]
+  },
+  {
+    "name": "avrebbe",
+    "trans": [
+      "动. 有（avere 条件式，他、她、您）"
+    ]
+  },
+  {
+    "name": "farei",
+    "trans": [
+      "动. 做（fare 条件式，我）"
+    ]
+  },
+  {
+    "name": "farebbe",
+    "trans": [
+      "动. 做（fare 条件式，他、她、您）"
+    ]
+  },
+  {
+    "name": "andrei",
+    "trans": [
+      "动. 去（andare 条件式，我）"
+    ]
+  },
+  {
+    "name": "verrei",
+    "trans": [
+      "动. 来（venire 条件式，我）"
+    ]
+  },
+  {
+    "name": "saprei",
+    "trans": [
+      "动. 知道；会（sapere 条件式，我）"
+    ]
+  },
+  {
+    "name": "direi",
+    "trans": [
+      "动. 说（dire 条件式，我）"
+    ]
+  },
+  {
+    "name": "piacerebbe",
+    "trans": [
+      "动. 使喜欢（piacere 条件式，愿望）"
+    ]
+  },
+  {
+    "name": "sia",
+    "trans": [
+      "动. 是（essere 虚拟式现在时，我、你、他、她、您；对您的命令）"
+    ]
+  },
+  {
+    "name": "siano",
+    "trans": [
+      "动. 是（essere 虚拟式现在时，他们）"
+    ]
+  },
+  {
+    "name": "abbia",
+    "trans": [
+      "动. 有（avere 虚拟式现在时，我、你、他、她、您；对您的命令）"
+    ]
+  },
+  {
+    "name": "abbiano",
+    "trans": [
+      "动. 有（avere 虚拟式现在时，他们）"
+    ]
+  },
+  {
+    "name": "faccia",
+    "trans": [
+      "动. 做（fare 虚拟式现在时，我、你、他、她、您；对您的命令）"
+    ]
+  },
+  {
+    "name": "facciano",
+    "trans": [
+      "动. 做（fare 虚拟式现在时，他们）"
+    ]
+  },
+  {
+    "name": "vada",
+    "trans": [
+      "动. 去（andare 虚拟式现在时，我、你、他、她、您；对您的命令）"
+    ]
+  },
+  {
+    "name": "vadano",
+    "trans": [
+      "动. 去（andare 虚拟式现在时，他们）"
+    ]
+  },
+  {
+    "name": "venga",
+    "trans": [
+      "动. 来（venire 虚拟式现在时，我、你、他、她、您；对您的命令）"
+    ]
+  },
+  {
+    "name": "vengano",
+    "trans": [
+      "动. 来（venire 虚拟式现在时，他们）"
+    ]
+  },
+  {
+    "name": "possa",
+    "trans": [
+      "动. 能（potere 虚拟式现在时，我、你、他、她、您）"
+    ]
+  },
+  {
+    "name": "possano",
+    "trans": [
+      "动. 能（potere 虚拟式现在时，他们）"
+    ]
+  },
+  {
+    "name": "voglia",
+    "trans": [
+      "动. 想要（volere 虚拟式现在时，我、你、他、她、您）"
+    ]
+  },
+  {
+    "name": "vogliano",
+    "trans": [
+      "动. 想要（volere 虚拟式现在时，他们）"
+    ]
+  },
+  {
+    "name": "debba",
+    "trans": [
+      "动. 必须（dovere 虚拟式现在时，我、你、他、她、您）"
+    ]
+  },
+  {
+    "name": "sappia",
+    "trans": [
+      "动. 知道（sapere 虚拟式现在时，我、你、他、她、您）"
+    ]
+  },
+  {
+    "name": "dica",
+    "trans": [
+      "动. 说（dire 虚拟式现在时，我、你、他、她、您；对您的命令）"
+    ]
+  },
+  {
+    "name": "dia",
+    "trans": [
+      "动. 给（dare 虚拟式现在时，我、你、他、她、您；对您的命令）"
+    ]
+  },
+  {
+    "name": "stia",
+    "trans": [
+      "动. 处于；待（stare 虚拟式现在时，我、你、他、她、您；对您的命令）"
+    ]
+  },
+  {
+    "name": "tenga",
+    "trans": [
+      "动. 拿着（tenere 虚拟式现在时，我、你、他、她、您；对您的命令）"
+    ]
+  },
+  {
+    "name": "esca",
+    "trans": [
+      "动. 出去（uscire 虚拟式现在时，我、你、他、她、您；对您的命令）"
+    ]
+  },
+  {
+    "name": "rimanga",
+    "trans": [
+      "动. 留下（rimanere 虚拟式现在时，我、你、他、她、您；对您的命令）"
+    ]
+  },
+  {
+    "name": "scelga",
+    "trans": [
+      "动. 选（scegliere 虚拟式现在时，我、你、他、她、您；对您的命令）"
+    ]
+  },
+  {
+    "name": "finisca",
+    "trans": [
+      "动. 完成（finire 虚拟式现在时，我、你、他、她、您；对您的命令）"
+    ]
+  },
+  {
+    "name": "capisca",
+    "trans": [
+      "动. 懂（capire 虚拟式现在时，我、你、他、她、您）"
+    ]
+  },
+  {
+    "name": "beva",
+    "trans": [
+      "动. 喝（bere 虚拟式现在时，我、你、他、她、您；对您的命令）"
+    ]
+  },
+  {
+    "name": "fossi",
+    "trans": [
+      "动. 是（essere 虚拟式未完成时，我、你）"
+    ]
+  },
+  {
+    "name": "fosse",
+    "trans": [
+      "动. 是（essere 虚拟式未完成时，他、她、您）"
+    ]
+  },
+  {
+    "name": "fossero",
+    "trans": [
+      "动. 是（essere 虚拟式未完成时，他们）"
+    ]
+  },
+  {
+    "name": "avessi",
+    "trans": [
+      "动. 有（avere 虚拟式未完成时，我、你）"
+    ]
+  },
+  {
+    "name": "avesse",
+    "trans": [
+      "动. 有（avere 虚拟式未完成时，他、她、您）"
+    ]
+  },
+  {
+    "name": "facessi",
+    "trans": [
+      "动. 做（fare 虚拟式未完成时，我、你）"
+    ]
+  },
+  {
+    "name": "facesse",
+    "trans": [
+      "动. 做（fare 虚拟式未完成时，他、她、您）"
+    ]
+  },
+  {
+    "name": "dicessi",
+    "trans": [
+      "动. 说（dire 虚拟式未完成时，我、你）"
+    ]
+  },
+  {
+    "name": "dicesse",
+    "trans": [
+      "动. 说（dire 虚拟式未完成时，他、她、您）"
+    ]
+  },
+  {
+    "name": "potessi",
+    "trans": [
+      "动. 能（potere 虚拟式未完成时，我、你）"
+    ]
+  },
+  {
+    "name": "potesse",
+    "trans": [
+      "动. 能（potere 虚拟式未完成时，他、她、您）"
+    ]
+  },
+  {
+    "name": "volessi",
+    "trans": [
+      "动. 想要（volere 虚拟式未完成时，我、你）"
+    ]
+  },
+  {
+    "name": "sapessi",
+    "trans": [
+      "动. 知道（sapere 虚拟式未完成时，我、你）"
+    ]
+  },
+  {
+    "name": "stessi",
+    "trans": [
+      "动. 处于（stare 虚拟式未完成时，我、你）"
+    ]
+  },
+  {
+    "name": "dessi",
+    "trans": [
+      "动. 给（dare 虚拟式未完成时，我、你）"
+    ]
+  },
+  {
+    "name": "ero",
+    "trans": [
+      "动. 是（essere 未完成过去时，我）"
+    ]
+  },
+  {
+    "name": "eri",
+    "trans": [
+      "动. 是（essere 未完成过去时，你）"
+    ]
+  },
+  {
+    "name": "era",
+    "trans": [
+      "动. 是（essere 未完成过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "eravamo",
+    "trans": [
+      "动. 是（essere 未完成过去时，我们）"
+    ]
+  },
+  {
+    "name": "erano",
+    "trans": [
+      "动. 是（essere 未完成过去时，他们）"
+    ]
+  },
+  {
+    "name": "facevo",
+    "trans": [
+      "动. 做（fare 未完成过去时，我）"
+    ]
+  },
+  {
+    "name": "faceva",
+    "trans": [
+      "动. 做（fare 未完成过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "facevano",
+    "trans": [
+      "动. 做（fare 未完成过去时，他们）"
+    ]
+  },
+  {
+    "name": "dicevo",
+    "trans": [
+      "动. 说（dire 未完成过去时，我）"
+    ]
+  },
+  {
+    "name": "diceva",
+    "trans": [
+      "动. 说（dire 未完成过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "bevevo",
+    "trans": [
+      "动. 喝（bere 未完成过去时，我）"
+    ]
+  },
+  {
+    "name": "traduceva",
+    "trans": [
+      "动. 翻译（tradurre 未完成过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "abbi",
+    "trans": [
+      "动. 有（avere 命令式，你）"
+    ]
+  },
+  {
+    "name": "sii",
+    "trans": [
+      "动. 是（essere 命令式，你）"
+    ]
+  },
+  {
+    "name": "siate",
+    "trans": [
+      "动. 是（essere 命令式，你们）"
+    ]
+  },
+  {
+    "name": "abbiate",
+    "trans": [
+      "动. 有（avere 命令式，你们）"
+    ]
+  },
+  {
+    "name": "dammi",
+    "trans": [
+      "动. 给我（dare 命令式，你）"
+    ]
+  },
+  {
+    "name": "dimmi",
+    "trans": [
+      "动. 告诉我（dire 命令式，你）"
+    ]
+  },
+  {
+    "name": "fammi",
+    "trans": [
+      "动. 让我（fare 命令式，你）"
+    ]
+  },
+  {
+    "name": "stammi",
+    "trans": [
+      "动. 待在我旁边（stare 命令式，你）"
+    ]
+  },
+  {
+    "name": "vattene",
+    "trans": [
+      "动. 走开（andarsene 命令式，你）"
+    ]
+  },
+  {
+    "name": "facendo",
+    "trans": [
+      "动. 做着（fare 的副动词；stare 加它表示正在做）"
+    ]
+  },
+  {
+    "name": "dicendo",
+    "trans": [
+      "动. 说着（dire 的副动词；stare 加它表示正在做）"
+    ]
+  },
+  {
+    "name": "bevendo",
+    "trans": [
+      "动. 喝着（bere 的副动词；stare 加它表示正在做）"
+    ]
+  },
+  {
+    "name": "traducendo",
+    "trans": [
+      "动. 翻译着（tradurre 的副动词；stare 加它表示正在做）"
+    ]
+  },
+  {
+    "name": "proponendo",
+    "trans": [
+      "动. 提议着（proporre 的副动词；stare 加它表示正在做）"
+    ]
+  },
+  {
+    "name": "fui",
+    "trans": [
+      "动. 是（essere 远过去时，我）"
+    ]
+  },
+  {
+    "name": "fu",
+    "trans": [
+      "动. 是（essere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "furono",
+    "trans": [
+      "动. 是（essere 远过去时，他们）"
+    ]
+  },
+  {
+    "name": "ebbi",
+    "trans": [
+      "动. 有（avere 远过去时，我）"
+    ]
+  },
+  {
+    "name": "ebbe",
+    "trans": [
+      "动. 有（avere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "ebbero",
+    "trans": [
+      "动. 有（avere 远过去时，他们）"
+    ]
+  },
+  {
+    "name": "feci",
+    "trans": [
+      "动. 做（fare 远过去时，我）"
+    ]
+  },
+  {
+    "name": "fece",
+    "trans": [
+      "动. 做（fare 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "fecero",
+    "trans": [
+      "动. 做（fare 远过去时，他们）"
+    ]
+  },
+  {
+    "name": "dissi",
+    "trans": [
+      "动. 说（dire 远过去时，我）"
+    ]
+  },
+  {
+    "name": "disse",
+    "trans": [
+      "动. 说（dire 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "dissero",
+    "trans": [
+      "动. 说（dire 远过去时，他们）"
+    ]
+  },
+  {
+    "name": "andò",
+    "trans": [
+      "动. 去（andare 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "venne",
+    "trans": [
+      "动. 来（venire 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "vennero",
+    "trans": [
+      "动. 来（venire 远过去时，他们）"
+    ]
+  },
+  {
+    "name": "vidi",
+    "trans": [
+      "动. 看见（vedere 远过去时，我）"
+    ]
+  },
+  {
+    "name": "vide",
+    "trans": [
+      "动. 看见（vedere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "videro",
+    "trans": [
+      "动. 看见（vedere 远过去时，他们）"
+    ]
+  },
+  {
+    "name": "prese",
+    "trans": [
+      "动. 拿（prendere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "presero",
+    "trans": [
+      "动. 拿（prendere 远过去时，他们）"
+    ]
+  },
+  {
+    "name": "mise",
+    "trans": [
+      "动. 放；穿（mettere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "misero",
+    "trans": [
+      "动. 放；穿（mettere 远过去时，他们）"
+    ]
+  },
+  {
+    "name": "chiese",
+    "trans": [
+      "动. 问；要求（chiedere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "rispose",
+    "trans": [
+      "动. 回答（rispondere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "scrisse",
+    "trans": [
+      "动. 写（scrivere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "lesse",
+    "trans": [
+      "动. 读（leggere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "visse",
+    "trans": [
+      "动. 生活（vivere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "vissero",
+    "trans": [
+      "动. 生活（vivere 远过去时，他们）"
+    ]
+  },
+  {
+    "name": "nacque",
+    "trans": [
+      "动. 出生（nascere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "nacquero",
+    "trans": [
+      "动. 出生（nascere 远过去时，他们）"
+    ]
+  },
+  {
+    "name": "morì",
+    "trans": [
+      "动. 死（morire 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "rimase",
+    "trans": [
+      "动. 留下（rimanere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "rimasero",
+    "trans": [
+      "动. 留下（rimanere 远过去时，他们）"
+    ]
+  },
+  {
+    "name": "volle",
+    "trans": [
+      "动. 想要（volere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "vollero",
+    "trans": [
+      "动. 想要（volere 远过去时，他们）"
+    ]
+  },
+  {
+    "name": "seppe",
+    "trans": [
+      "动. 得知（sapere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "bevve",
+    "trans": [
+      "动. 喝（bere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "diede",
+    "trans": [
+      "动. 给（dare 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "diedero",
+    "trans": [
+      "动. 给（dare 远过去时，他们）"
+    ]
+  },
+  {
+    "name": "stette",
+    "trans": [
+      "动. 处于；待（stare 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "cadde",
+    "trans": [
+      "动. 掉下；跌倒（cadere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "caddero",
+    "trans": [
+      "动. 掉下；跌倒（cadere 远过去时，他们）"
+    ]
+  },
+  {
+    "name": "conobbe",
+    "trans": [
+      "动. 认识（conoscere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "corse",
+    "trans": [
+      "动. 跑（correre 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "decise",
+    "trans": [
+      "动. 决定（decidere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "perse",
+    "trans": [
+      "动. 丢失；输（perdere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "vinse",
+    "trans": [
+      "动. 赢（vincere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "scese",
+    "trans": [
+      "动. 下来（scendere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "ruppe",
+    "trans": [
+      "动. 打破（rompere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "aprì",
+    "trans": [
+      "动. 打开（aprire 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "scoprì",
+    "trans": [
+      "动. 发现（scoprire 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "dipinse",
+    "trans": [
+      "动. 画（dipingere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "giunse",
+    "trans": [
+      "动. 到达（giungere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "pianse",
+    "trans": [
+      "动. 哭（piangere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "rise",
+    "trans": [
+      "动. 笑（ridere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "sorrise",
+    "trans": [
+      "动. 微笑（sorridere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "uccise",
+    "trans": [
+      "动. 杀死（uccidere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "nascose",
+    "trans": [
+      "动. 藏（nascondere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "scelse",
+    "trans": [
+      "动. 选（scegliere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "tolse",
+    "trans": [
+      "动. 拿掉，脱（togliere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "raccolse",
+    "trans": [
+      "动. 捡；采（raccogliere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "crebbe",
+    "trans": [
+      "动. 长大（crescere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "piacque",
+    "trans": [
+      "动. 使喜欢（piacere 远过去时）"
+    ]
+  },
+  {
+    "name": "tenne",
+    "trans": [
+      "动. 拿着（tenere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "ottenne",
+    "trans": [
+      "动. 得到（ottenere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "chiuse",
+    "trans": [
+      "动. 关（chiudere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "accese",
+    "trans": [
+      "动. 点燃（accendere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "spense",
+    "trans": [
+      "动. 熄灭（spegnere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "condusse",
+    "trans": [
+      "动. 带领（condurre 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "propose",
+    "trans": [
+      "动. 提议（proporre 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "mosse",
+    "trans": [
+      "动. 移动（muovere 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "fuggì",
+    "trans": [
+      "动. 逃跑（fuggire 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "partì",
+    "trans": [
+      "动. 出发（partire 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "finì",
+    "trans": [
+      "动. 结束（finire 远过去时，他、她、您）"
+    ]
+  },
+  {
+    "name": "stiamo",
+    "trans": [
+      "动. 处于；待（stare 现在时，我们）"
+    ]
+  },
+  {
+    "name": "state",
+    "trans": [
+      "动. 处于；待（stare 现在时，你们）"
+    ]
+  },
+  {
+    "name": "diamo",
+    "trans": [
+      "动. 给（dare 现在时，我们）"
+    ]
+  },
+  {
+    "name": "date",
+    "trans": [
+      "动. 给（dare 现在时，你们）"
+    ]
+  },
+  {
+    "name": "venite",
+    "trans": [
+      "动. 来（venire 现在时，你们）"
+    ]
+  },
+  {
+    "name": "uscite",
+    "trans": [
+      "动. 出门（uscire 现在时，你们）"
+    ]
+  },
+  {
+    "name": "potete",
+    "trans": [
+      "动. 能（potere 现在时，你们）"
+    ]
+  },
+  {
+    "name": "volete",
+    "trans": [
+      "动. 想要（volere 现在时，你们）"
+    ]
+  },
+  {
+    "name": "dovete",
+    "trans": [
+      "动. 必须（dovere 现在时，你们）"
+    ]
+  },
+  {
+    "name": "sapete",
+    "trans": [
+      "动. 知道；会（sapere 现在时，你们）"
+    ]
+  },
+  {
+    "name": "sarete",
+    "trans": [
+      "动. 是（essere 将来时，你们）"
+    ]
+  },
+  {
+    "name": "avremo",
+    "trans": [
+      "动. 有（avere 将来时，我们）"
+    ]
+  },
+  {
+    "name": "avrete",
+    "trans": [
+      "动. 有（avere 将来时，你们）"
+    ]
+  },
+  {
+    "name": "farai",
+    "trans": [
+      "动. 做（fare 将来时，你）"
+    ]
+  },
+  {
+    "name": "faranno",
+    "trans": [
+      "动. 做（fare 将来时，他们）"
+    ]
+  },
+  {
+    "name": "andrai",
+    "trans": [
+      "动. 去（andare 将来时，你）"
+    ]
+  },
+  {
+    "name": "andranno",
+    "trans": [
+      "动. 去（andare 将来时，他们）"
+    ]
+  },
+  {
+    "name": "verrai",
+    "trans": [
+      "动. 来（venire 将来时，你）"
+    ]
+  },
+  {
+    "name": "potrai",
+    "trans": [
+      "动. 能（potere 将来时，你）"
+    ]
+  },
+  {
+    "name": "dovrai",
+    "trans": [
+      "动. 必须（dovere 将来时，你）"
+    ]
+  },
+  {
+    "name": "vorrò",
+    "trans": [
+      "动. 想要（volere 将来时，我）"
+    ]
+  },
+  {
+    "name": "saremmo",
+    "trans": [
+      "动. 是（essere 条件式，我们）"
+    ]
+  },
+  {
+    "name": "avremmo",
+    "trans": [
+      "动. 有（avere 条件式，我们）"
+    ]
+  },
+  {
+    "name": "avrebbero",
+    "trans": [
+      "动. 有（avere 条件式，他们）"
+    ]
+  },
+  {
+    "name": "potrebbero",
+    "trans": [
+      "动. 能（potere 条件式，他们）"
+    ]
+  },
+  {
+    "name": "dovrebbero",
+    "trans": [
+      "动. 应该（dovere 条件式，他们）"
+    ]
+  },
+  {
+    "name": "vorrebbero",
+    "trans": [
+      "动. 想要（volere 条件式，他们）"
+    ]
+  }
+]

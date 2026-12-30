@@ -133,6 +133,26 @@
     "text": "Hai mangiato abbastanza?",
     "zh": "你吃饱了吗？"
   },
+  "abbi": {
+    "text": "Abbi pazienza!",
+    "zh": "耐心点！"
+  },
+  "abbia": {
+    "text": "Credo che abbia ragione.",
+    "zh": "我想他是对的。"
+  },
+  "abbiamo": {
+    "text": "Abbiamo tempo fino alle sei.",
+    "zh": "我们有时间，到六点。"
+  },
+  "abbiano": {
+    "text": "Spero che abbiano capito.",
+    "zh": "希望他们懂了。"
+  },
+  "abbiate": {
+    "text": "Abbiate fiducia in me.",
+    "zh": "你们相信我吧。"
+  },
   "abbondante": {
     "text": "Con pioggia abbondante si accosta.",
     "zh": "下大雨时靠边停车。"
@@ -195,10 +215,23 @@
     "zh": "把电脑打开。",
     "form": "accendi"
   },
+  "accese": {
+    "text": "Accese una candela.",
+    "zh": "他点燃一支蜡烛。"
+  },
   "acceso": {
     "text": "La luce è ancora accesa.",
     "zh": "灯还亮着。",
-    "form": "accesa"
+    "form": "accesa",
+    "other": [
+      {
+        "for": [
+          "动. 打开（灯、火）（accendere 的过去分词，用 avere）"
+        ],
+        "text": "Ho acceso la luce.",
+        "zh": "我开了灯。"
+      }
+    ]
   },
   "accettare": {
     "text": "Accettate carte di credito?",
@@ -213,6 +246,10 @@
     "text": "Hanno accolto la mia domanda.",
     "zh": "我的申请获批了。",
     "form": "accolto"
+  },
+  "accolto": {
+    "text": "Mi hanno accolto con affetto.",
+    "zh": "他们热情地接待了我。"
   },
   "accomodarsi": {
     "text": "Prego, si accomodi al tavolo.",
@@ -415,6 +452,10 @@
   "aggiungere un posto": {
     "text": "Possiamo aggiungere un posto?",
     "zh": "能加一个座位吗？"
+  },
+  "aggiunto": {
+    "text": "Ho aggiunto un po' di sale.",
+    "zh": "我加了点盐。"
   },
   "agire": {
     "text": "Dobbiamo agire subito.",
@@ -640,7 +681,16 @@
   "ammesso": {
     "text": "I ciclisti non sono ammessi in autostrada.",
     "zh": "自行车不准上高速公路。",
-    "form": "ammessi"
+    "form": "ammessi",
+    "other": [
+      {
+        "for": [
+          "动. 承认；录取（ammettere 的过去分词，用 avere）"
+        ],
+        "text": "Ha ammesso l'errore.",
+        "zh": "他承认了错误。"
+      }
+    ]
   },
   "ammettere": {
     "text": "Devo ammettere che avevi ragione.",
@@ -720,6 +770,46 @@
     "text": "Un biglietto di andata e ritorno.",
     "zh": "一张往返票。"
   },
+  "andate": {
+    "text": "Andate a scuola a piedi?",
+    "zh": "你们走路上学吗？"
+  },
+  "andato": {
+    "text": "Marco è andato a casa.",
+    "zh": "马尔科回家了。"
+  },
+  "andiamo": {
+    "text": "Andiamo al mare domani.",
+    "zh": "我们明天去海边。"
+  },
+  "andrai": {
+    "text": "Con chi andrai in vacanza?",
+    "zh": "你和谁去度假？"
+  },
+  "andranno": {
+    "text": "Andranno a vivere all'estero.",
+    "zh": "他们要去国外生活。"
+  },
+  "andrei": {
+    "text": "Andrei volentieri al mare.",
+    "zh": "我很想去海边。"
+  },
+  "andremo": {
+    "text": "Andremo in treno.",
+    "zh": "我们会坐火车去。"
+  },
+  "andrà": {
+    "text": "Andrà tutto bene.",
+    "zh": "一切都会好的。"
+  },
+  "andrò": {
+    "text": "Quest'estate andrò in Sicilia.",
+    "zh": "今年夏天我去西西里。"
+  },
+  "andò": {
+    "text": "Marco Polo andò in Cina.",
+    "zh": "马可·波罗去了中国。"
+  },
   "animato": {
     "text": "Il tempo diventa animato.",
     "zh": "速度变得生气勃勃。"
@@ -770,16 +860,37 @@
   },
   "aperto": {
     "text": "Il bar è aperto fino a mezzanotte.",
-    "zh": "咖啡馆开到半夜。"
+    "zh": "咖啡馆开到半夜。",
+    "other": [
+      {
+        "for": [
+          "动. 打开（aprire 的过去分词，用 avere）"
+        ],
+        "text": "Chi ha aperto la porta?",
+        "zh": "谁开了门？"
+      }
+    ]
   },
   "apparecchiare": {
     "text": "Puoi apparecchiare la tavola?",
     "zh": "你能摆一下餐具吗？"
   },
+  "apparso": {
+    "text": "Il sole è apparso tra le nuvole.",
+    "zh": "太阳从云间出来了。"
+  },
   "appartenere": {
     "text": "Questa casa appartiene a mio zio.",
     "zh": "这座房子是我叔叔的。",
     "form": "appartiene"
+  },
+  "appartengono": {
+    "text": "Questi libri appartengono alla scuola.",
+    "zh": "这些书属于学校。"
+  },
+  "appartiene": {
+    "text": "A chi appartiene questa giacca?",
+    "zh": "这件外套是谁的？"
   },
   "appassionato": {
     "text": "La sonata è appassionata.",
@@ -794,6 +905,10 @@
     "text": "Appendi la giacca, per favore.",
     "zh": "请把外套挂起来。",
     "form": "appendi"
+  },
+  "appeso": {
+    "text": "Ho appeso il quadro in salotto.",
+    "zh": "我把画挂在客厅。"
   },
   "applaudire": {
     "text": "Tutti applaudono in piedi.",
@@ -835,6 +950,10 @@
   "aprire un conto": {
     "text": "Vorrei aprire un conto.",
     "zh": "我想开户。"
+  },
+  "aprì": {
+    "text": "La vecchia aprì la porta.",
+    "zh": "老妇人打开了门。"
   },
   "arancione": {
     "text": "La zucca è arancione.",
@@ -983,6 +1102,10 @@
     "text": "Il ristorante assume due camerieri.",
     "zh": "这家餐馆要招两名服务员。",
     "form": "assume"
+  },
+  "assunto": {
+    "text": "Hanno assunto due commessi.",
+    "zh": "他们雇了两个店员。"
   },
   "assurdo": {
     "text": "È assurdo pagare così tanto.",
@@ -1142,6 +1265,66 @@
       "di"
     ]
   },
+  "avesse": {
+    "text": "Se lui avesse i soldi, comprerebbe la casa.",
+    "zh": "他要是有钱就买房。"
+  },
+  "avessi": {
+    "text": "Se avessi tempo, verrei.",
+    "zh": "我要是有时间就来。"
+  },
+  "avete": {
+    "text": "Avete fame?",
+    "zh": "你们饿吗？"
+  },
+  "avrai": {
+    "text": "Avrai presto una risposta.",
+    "zh": "你很快会得到答复。"
+  },
+  "avranno": {
+    "text": "I bambini avranno fame.",
+    "zh": "孩子们会饿的。"
+  },
+  "avrebbe": {
+    "text": "Avrebbe una penna?",
+    "zh": "您有笔吗？"
+  },
+  "avrebbero": {
+    "text": "I ragazzi avrebbero fame a quest'ora.",
+    "zh": "孩子们这个时候该饿了。"
+  },
+  "avrei": {
+    "text": "Avrei una domanda.",
+    "zh": "我有个问题。"
+  },
+  "avremmo": {
+    "text": "Avremmo bisogno di aiuto.",
+    "zh": "我们需要帮助。"
+  },
+  "avremo": {
+    "text": "Avremo una casa più grande.",
+    "zh": "我们会有更大的房子。"
+  },
+  "avresti": {
+    "text": "Avresti un attimo?",
+    "zh": "你有空吗？"
+  },
+  "avrete": {
+    "text": "Avrete i risultati lunedì.",
+    "zh": "你们星期一会拿到结果。"
+  },
+  "avrà": {
+    "text": "Avrà trent'anni.",
+    "zh": "他大概三十岁。"
+  },
+  "avrò": {
+    "text": "Domani avrò più tempo.",
+    "zh": "明天我会有更多时间。"
+  },
+  "avuto": {
+    "text": "Ho avuto un'idea.",
+    "zh": "我有了个主意。"
+  },
   "avvertire": {
     "text": "Ti avverto: è pericoloso.",
     "zh": "我提醒你，这很危险。",
@@ -1235,6 +1418,46 @@
     "text": "Che cosa bevi?",
     "zh": "你喝什么？",
     "form": "bevi"
+  },
+  "berrò": {
+    "text": "Stasera berrò solo acqua.",
+    "zh": "今晚我只喝水。"
+  },
+  "beva": {
+    "text": "Beva molta acqua.",
+    "zh": "您要多喝水。"
+  },
+  "beve": {
+    "text": "Mio figlio beve molto latte.",
+    "zh": "我儿子喝很多奶。"
+  },
+  "bevendo": {
+    "text": "Sto bevendo un tè.",
+    "zh": "我正在喝茶。"
+  },
+  "bevevo": {
+    "text": "Prima bevevo molto caffè.",
+    "zh": "以前我喝很多咖啡。"
+  },
+  "bevi": {
+    "text": "Cosa bevi?",
+    "zh": "你喝什么？"
+  },
+  "beviamo": {
+    "text": "Beviamo qualcosa insieme?",
+    "zh": "我们一起喝点什么？"
+  },
+  "bevo": {
+    "text": "Non bevo alcolici.",
+    "zh": "我不喝酒。"
+  },
+  "bevuto": {
+    "text": "Ho bevuto troppo caffè.",
+    "zh": "我咖啡喝太多了。"
+  },
+  "bevve": {
+    "text": "Bevve il veleno.",
+    "zh": "他喝下了毒药。"
   },
   "bianco": {
     "text": "Il cavallo bianco corre veloce.",
@@ -1392,6 +1615,14 @@
     "text": "Un piatto di spaghetti cacio e pepe.",
     "zh": "一份奶酪胡椒意面。"
   },
+  "cadde": {
+    "text": "La mela cadde dall'albero.",
+    "zh": "苹果从树上掉下来。"
+  },
+  "caddero": {
+    "text": "Le foglie caddero in una notte.",
+    "zh": "叶子一夜之间落光了。"
+  },
   "cadere": {
     "text": "Attento a non cadere!",
     "zh": "当心别摔倒！"
@@ -1461,6 +1692,26 @@
     "zh": "我不懂这个词。",
     "form": "capisco"
   },
+  "capisca": {
+    "text": "Spero che lei capisca.",
+    "zh": "希望她能理解。"
+  },
+  "capisce": {
+    "text": "Mio nonno non capisce l'inglese.",
+    "zh": "我爷爷不懂英语。"
+  },
+  "capisci": {
+    "text": "Capisci l'italiano?",
+    "zh": "你懂意大利语吗？"
+  },
+  "capisco": {
+    "text": "Non capisco questa frase.",
+    "zh": "我不懂这句话。"
+  },
+  "capiscono": {
+    "text": "Se parli piano, capiscono.",
+    "zh": "你说慢点他们就懂。"
+  },
   "capovolto": {
     "text": "Il triangolo capovolto indica di dare precedenza.",
     "zh": "倒三角表示让行。"
@@ -1526,6 +1777,10 @@
     "zh": "你在找什么？",
     "form": "cerchi"
   },
+  "cercherò": {
+    "text": "Cercherò di arrivare presto.",
+    "zh": "我会尽量早到。"
+  },
   "certamente": {
     "text": "Certamente, si accomodi.",
     "zh": "当然可以，您请坐。"
@@ -1582,6 +1837,14 @@
     "zh": "问一下价钱。",
     "form": "chiedi"
   },
+  "chiese": {
+    "text": "Il re gli chiese il nome.",
+    "zh": "国王问了他的名字。"
+  },
+  "chiesto": {
+    "text": "Gli ho chiesto il nome.",
+    "zh": "我问了他的名字。"
+  },
   "chiudere": {
     "text": "La banca chiude alle quattro.",
     "zh": "银行四点关门。",
@@ -1609,9 +1872,22 @@
     "text": "Chiunque può partecipare.",
     "zh": "任何人都可以参加。"
   },
+  "chiuse": {
+    "text": "Chiuse gli occhi e dormì.",
+    "zh": "他闭上眼睛睡着了。"
+  },
   "chiuso": {
     "text": "Il museo è chiuso il lunedì.",
-    "zh": "博物馆星期一闭馆。"
+    "zh": "博物馆星期一闭馆。",
+    "other": [
+      {
+        "for": [
+          "动. 关（chiudere 的过去分词，用 avere）"
+        ],
+        "text": "Ho chiuso la finestra.",
+        "zh": "我关了窗。"
+      }
+    ]
   },
   "ciao": {
     "text": "Ciao, Marco! Tutto bene?",
@@ -1739,6 +2015,10 @@
     "text": "La seconda strofa è come sopra.",
     "zh": "第二段歌词同前。"
   },
+  "comincerò": {
+    "text": "Comincerò il corso a settembre.",
+    "zh": "我九月开始上课。"
+  },
   "cominciare": {
     "text": "Il film comincia alle nove.",
     "zh": "电影九点开始。",
@@ -1747,7 +2027,16 @@
   "commosso": {
     "text": "Era commossa dal regalo.",
     "zh": "她被礼物感动了。",
-    "form": "commossa"
+    "form": "commossa",
+    "other": [
+      {
+        "for": [
+          "动. 感动（commuovere 的过去分词，用 avere）"
+        ],
+        "text": "Il film mi ha commosso.",
+        "zh": "这部电影让我感动。"
+      }
+    ]
   },
   "commovente": {
     "text": "È una storia commovente.",
@@ -1807,6 +2096,10 @@
       "si",
       "comportato"
     ]
+  },
+  "composto": {
+    "text": "Ha composto una canzone.",
+    "zh": "他写了一首歌。"
   },
   "comprare": {
     "text": "Ho comprato un libro.",
@@ -1901,6 +2194,10 @@
     "zh": "我们六点结束了会议。",
     "form": "concluso"
   },
+  "concluso": {
+    "text": "Hanno concluso l'affare.",
+    "zh": "他们谈成了生意。"
+  },
   "condannare": {
     "text": "È stato condannato a due anni.",
     "zh": "他被判了两年。",
@@ -1915,6 +2212,14 @@
     "text": "Condivido la stanza con un amico.",
     "zh": "我和朋友合住一间房。",
     "form": "condivido"
+  },
+  "condotto": {
+    "text": "Ha condotto il programma per anni.",
+    "zh": "他主持了多年节目。"
+  },
+  "condusse": {
+    "text": "Il generale condusse le truppe.",
+    "zh": "将军率领部队。"
   },
   "confermare": {
     "text": "Può confermare l'orario?",
@@ -1932,7 +2237,16 @@
   },
   "confuso": {
     "text": "Sono confuso, puoi ripetere?",
-    "zh": "我糊涂了，你能再说一遍吗？"
+    "zh": "我糊涂了，你能再说一遍吗？",
+    "other": [
+      {
+        "for": [
+          "动. 弄混（confondere 的过去分词，用 avere）"
+        ],
+        "text": "Ho confuso i due nomi.",
+        "zh": "我把两个名字弄混了。"
+      }
+    ]
   },
   "congelare": {
     "text": "Non congelare di nuovo il pesce.",
@@ -1942,10 +2256,18 @@
     "text": "Congratulazioni per la laurea!",
     "zh": "恭喜毕业！"
   },
+  "conobbe": {
+    "text": "A Firenze conobbe sua moglie.",
+    "zh": "他在佛罗伦萨认识了妻子。"
+  },
   "conoscere": {
     "text": "Conosci quel ragazzo?",
     "zh": "你认识那个小伙子吗？",
     "form": "conosci"
+  },
+  "conosciuto": {
+    "text": "L'ho conosciuto a Milano.",
+    "zh": "我在米兰认识了他。"
   },
   "conquistare": {
     "text": "I romani hanno conquistato la Grecia.",
@@ -2057,6 +2379,10 @@
     "zh": "我说服不了她。",
     "form": "convincerla"
   },
+  "convinto": {
+    "text": "Mi hai convinto.",
+    "zh": "你说服我了。"
+  },
   "convivere": {
     "text": "Convivono da due anni.",
     "zh": "他们同居两年了。",
@@ -2066,6 +2392,10 @@
     "text": "Mi hanno convocato in questura.",
     "zh": "警察局通知我去一趟。",
     "form": "convocato"
+  },
+  "coperto": {
+    "text": "La neve ha coperto la strada.",
+    "zh": "雪盖住了路。"
   },
   "copiare": {
     "text": "Non copiare dal vicino!",
@@ -2093,7 +2423,24 @@
   "corretto": {
     "text": "La risposta è corretta.",
     "zh": "答案正确。",
-    "form": "corretta"
+    "form": "corretta",
+    "other": [
+      {
+        "for": [
+          "动. 改正（correggere 的过去分词，用 avere）"
+        ],
+        "text": "La professoressa ha corretto il tema.",
+        "zh": "老师改了作文。"
+      }
+    ]
+  },
+  "corse": {
+    "text": "Il ragazzo corse a casa.",
+    "zh": "男孩跑回家。"
+  },
+  "corso": {
+    "text": "Ho corso per un'ora.",
+    "zh": "我跑了一个小时。"
   },
   "corteggiare": {
     "text": "La corteggia da mesi.",
@@ -2118,6 +2465,10 @@
     "text": "È un hotel troppo costoso.",
     "zh": "这家酒店太贵了。"
   },
+  "costretto": {
+    "text": "La pioggia ci ha costretto a tornare.",
+    "zh": "雨逼得我们回去了。"
+  },
   "costringere": {
     "text": "Nessuno ti costringe a venire.",
     "zh": "没人逼你来。",
@@ -2128,6 +2479,10 @@
     "zh": "他们在建一所新医院。",
     "form": "costruiscono"
   },
+  "costruiscono": {
+    "text": "Qui costruiscono un ospedale.",
+    "zh": "这里在建一家医院。"
+  },
   "così": {
     "text": "Non parlare così.",
     "zh": "别这样说话。"
@@ -2135,7 +2490,16 @@
   "cotto": {
     "text": "La pasta non è ancora cotta.",
     "zh": "面还没煮熟。",
-    "form": "cotta"
+    "form": "cotta",
+    "other": [
+      {
+        "for": [
+          "动. 煮熟（cuocere 的过去分词，用 avere）"
+        ],
+        "text": "Hai cotto la pasta?",
+        "zh": "你煮面了吗？"
+      }
+    ]
   },
   "creare": {
     "text": "Abbiamo creato un gruppo di studio.",
@@ -2146,6 +2510,10 @@
     "text": "Cerchiamo persone creative.",
     "zh": "我们在找有创意的人。",
     "form": "creative"
+  },
+  "crebbe": {
+    "text": "Crebbe in campagna.",
+    "zh": "他在乡下长大。"
   },
   "credere": {
     "text": "Non ci credo!",
@@ -2164,6 +2532,10 @@
     "text": "Sono cresciuta a Milano.",
     "zh": "我在米兰长大。",
     "form": "cresciuta"
+  },
+  "cresciuto": {
+    "text": "Come sei cresciuto!",
+    "zh": "你长这么大了！"
   },
   "criticare": {
     "text": "Critica sempre il mio lavoro.",
@@ -2249,6 +2621,10 @@
     "text": "Da un lato mi piace, dall'altro costa troppo.",
     "zh": "一方面我喜欢，另一方面太贵。"
   },
+  "dai": {
+    "text": "Mi dai una mano?",
+    "zh": "你帮我一把好吗？"
+  },
   "dal momento che": {
     "text": "Dal momento che sei qui, aiutami.",
     "zh": "你既然在这儿，就帮帮我。"
@@ -2261,10 +2637,18 @@
     "text": "Mi piace la musica dal vivo.",
     "zh": "我喜欢现场音乐。"
   },
+  "dammi": {
+    "text": "Dammi una mano!",
+    "zh": "帮我一把！"
+  },
   "danneggiare": {
     "text": "L'acqua ha danneggiato il pavimento.",
     "zh": "水泡坏了地板。",
     "form": "danneggiato"
+  },
+  "danno": {
+    "text": "I nonni gli danno troppi dolci.",
+    "zh": "爷爷奶奶给他太多甜食。"
   },
   "dappertutto": {
     "text": "L'ho cercato dappertutto.",
@@ -2312,6 +2696,18 @@
       "strada"
     ]
   },
+  "darà": {
+    "text": "Chi mi darà un consiglio?",
+    "zh": "谁会给我建议？"
+  },
+  "darò": {
+    "text": "Ti darò una risposta domani.",
+    "zh": "我明天给你答复。"
+  },
+  "date": {
+    "text": "Mi date il vostro indirizzo?",
+    "zh": "你们给我地址好吗？"
+  },
   "davanti": {
     "text": "Ti aspetto davanti al cinema.",
     "zh": "我在电影院前面等你。"
@@ -2319,6 +2715,10 @@
   "davvero": {
     "text": "Davvero? Non lo sapevo.",
     "zh": "真的吗？我不知道。"
+  },
+  "debba": {
+    "text": "Credo che debba firmare.",
+    "zh": "我想他得签字。"
   },
   "debole": {
     "text": "Si sente ancora debole.",
@@ -2328,6 +2728,14 @@
     "text": "Abbiamo deciso di restare.",
     "zh": "我们决定留下。",
     "form": "deciso"
+  },
+  "decise": {
+    "text": "Decise di partire subito.",
+    "zh": "他决定立刻出发。"
+  },
+  "deciso": {
+    "text": "Abbiamo deciso di partire.",
+    "zh": "我们决定出发。"
   },
   "decollare": {
     "text": "Il volo decolla in orario.",
@@ -2382,7 +2790,16 @@
   },
   "deluso": {
     "text": "Sono deluso dal film.",
-    "zh": "这部电影让我失望。"
+    "zh": "这部电影让我失望。",
+    "other": [
+      {
+        "for": [
+          "动. 使失望（deludere 的过去分词，用 avere）"
+        ],
+        "text": "Il ristorante ci ha deluso.",
+        "zh": "这家餐厅让我们失望。"
+      }
+    ]
   },
   "dentro": {
     "text": "Entriamo, dentro fa caldo.",
@@ -2407,17 +2824,41 @@
     "zh": "您还要别的吗？",
     "form": "desidera"
   },
+  "dessi": {
+    "text": "Se ti dessi le chiavi, le perderesti.",
+    "zh": "我要是给你钥匙，你会丢。"
+  },
   "detrarre": {
     "text": "Si possono detrarre le spese mediche.",
     "zh": "医疗费用可以抵税。"
+  },
+  "detto": {
+    "text": "Chi te l'ha detto?",
+    "zh": "谁告诉你的？"
+  },
+  "deve": {
+    "text": "Deve firmare qui.",
+    "zh": "您必须在这儿签字。"
   },
   "deve tornare": {
     "text": "Deve tornare con due foto.",
     "zh": "您得带两张照片再来。"
   },
+  "devi": {
+    "text": "Devi riposare un po'.",
+    "zh": "你得休息一下。"
+  },
   "deviare": {
     "text": "I lavori fanno deviare il traffico.",
     "zh": "施工让车流改道。"
+  },
+  "devo": {
+    "text": "Devo studiare.",
+    "zh": "我得学习。"
+  },
+  "devono": {
+    "text": "Gli studenti devono iscriversi.",
+    "zh": "学生必须注册。"
   },
   "di": {
     "text": "È la macchina di Luca.",
@@ -2443,14 +2884,58 @@
     "text": "Usiamo solo verdure di stagione.",
     "zh": "我们只用应季蔬菜。"
   },
+  "dia": {
+    "text": "Mi dia un chilo di mele.",
+    "zh": "请给我一公斤苹果。"
+  },
+  "diamo": {
+    "text": "Diamo da bere alle piante.",
+    "zh": "我们给植物浇水。"
+  },
+  "dica": {
+    "text": "Mi dica, che cosa le serve?",
+    "zh": "您说，您需要什么？"
+  },
+  "dice": {
+    "text": "Il medico dice che è influenza.",
+    "zh": "医生说是流感。"
+  },
   "dicembre": {
     "text": "Natale è a dicembre.",
     "zh": "圣诞节在十二月。"
+  },
+  "dicendo": {
+    "text": "Cosa stai dicendo?",
+    "zh": "你在说什么？"
+  },
+  "dicesse": {
+    "text": "Vorrei che mi dicesse la verità.",
+    "zh": "我希望他对我说实话。"
+  },
+  "dicessi": {
+    "text": "Se lo dicessi, riderebbero.",
+    "zh": "我要是说了，他们会笑。"
+  },
+  "diceva": {
+    "text": "Mia nonna diceva sempre così.",
+    "zh": "我奶奶总这么说。"
+  },
+  "dicevo": {
+    "text": "Te lo dicevo io!",
+    "zh": "我早跟你说了！"
   },
   "dichiarare": {
     "text": "Ha dichiarato di essere innocente.",
     "zh": "他声明自己是无辜的。",
     "form": "dichiarato"
+  },
+  "dici": {
+    "text": "Cosa dici?",
+    "zh": "你说什么？"
+  },
+  "diciamo": {
+    "text": "Non lo diciamo a nessuno.",
+    "zh": "我们不告诉任何人。"
   },
   "diciannove": {
     "text": "Il negozio chiude alle diciannove.",
@@ -2464,9 +2949,25 @@
     "text": "A diciotto anni si può votare.",
     "zh": "十八岁就可以投票。"
   },
+  "dico": {
+    "text": "Ti dico la verità.",
+    "zh": "我跟你说实话。"
+  },
+  "dicono": {
+    "text": "Dicono che domani piove.",
+    "zh": "他们说明天下雨。"
+  },
   "dieci": {
     "text": "Costa dieci euro.",
     "zh": "十欧元。"
+  },
+  "diede": {
+    "text": "La fata le diede un vestito.",
+    "zh": "仙女给了她一条裙子。"
+  },
+  "diedero": {
+    "text": "Gli diedero una borsa d'oro.",
+    "zh": "他们给了他一袋金子。"
   },
   "dietro": {
     "text": "Il parcheggio è dietro l'albergo.",
@@ -2480,6 +2981,10 @@
   "difendersi": {
     "text": "Sa difendersi da solo.",
     "zh": "他能自己保护自己。"
+  },
+  "difeso": {
+    "text": "L'avvocato lo ha difeso bene.",
+    "zh": "律师为他辩护得很好。"
   },
   "difettoso": {
     "text": "Il freno difettoso va riparato.",
@@ -2531,6 +3036,10 @@
     "zh": "居民在减少。",
     "form": "diminuiscono"
   },
+  "dimmi": {
+    "text": "Dimmi tutto.",
+    "zh": "都告诉我吧。"
+  },
   "dimostrare": {
     "text": "Dimostra meno anni di quelli che ha.",
     "zh": "他显得比实际年轻。",
@@ -2541,19 +3050,43 @@
     "zh": "要看天气。",
     "form": "dipende"
   },
+  "dipeso": {
+    "text": "Non è dipeso da me.",
+    "zh": "这不取决于我。"
+  },
   "dipingere": {
     "text": "Dipinge ogni domenica.",
     "zh": "他每个星期天都画画。",
     "form": "dipinge"
+  },
+  "dipinse": {
+    "text": "Leonardo dipinse la Gioconda.",
+    "zh": "达·芬奇画了《蒙娜丽莎》。"
+  },
+  "dipinto": {
+    "text": "Ha dipinto la parete di blu.",
+    "zh": "他把墙刷成了蓝色。"
   },
   "dire": {
     "text": "Dimmi la verità.",
     "zh": "告诉我实话。",
     "form": "dimmi"
   },
+  "direi": {
+    "text": "Direi di sì.",
+    "zh": "我想是的。"
+  },
   "direttamente": {
     "text": "Vengo direttamente dall'ufficio.",
     "zh": "我直接从办公室过来。"
+  },
+  "dirà": {
+    "text": "Cosa dirà la gente?",
+    "zh": "别人会怎么说？"
+  },
+  "dirò": {
+    "text": "Non lo dirò a nessuno.",
+    "zh": "我不会告诉任何人。"
   },
   "disabile": {
     "text": "Il parcheggio è per persone disabili.",
@@ -2568,6 +3101,10 @@
   "disattivare": {
     "text": "Vorrei disattivare il servizio.",
     "zh": "我想停用这项服务。"
+  },
+  "discusso": {
+    "text": "Ne abbiamo discusso ieri.",
+    "zh": "我们昨天讨论过了。"
   },
   "discutere": {
     "text": "Discutono sempre di politica.",
@@ -2633,6 +3170,18 @@
     "text": "Non disprezzare i consigli dei vecchi.",
     "zh": "别看不起老人的忠告。"
   },
+  "disse": {
+    "text": "Il lupo disse alla nonna di aprire.",
+    "zh": "狼叫外婆开门。"
+  },
+  "dissero": {
+    "text": "I vecchi dissero la verità.",
+    "zh": "老人们说了实话。"
+  },
+  "dissi": {
+    "text": "Dissi di no.",
+    "zh": "我说了不。"
+  },
   "distinti saluti": {
     "text": "Resto in attesa, distinti saluti.",
     "zh": "静候回复，此致敬礼。"
@@ -2650,6 +3199,14 @@
     "text": "L'incendio ha distrutto il bosco.",
     "zh": "大火烧毁了树林。",
     "form": "distrutto"
+  },
+  "distrutto": {
+    "text": "Il terremoto ha distrutto il paese.",
+    "zh": "地震毁了村镇。"
+  },
+  "dite": {
+    "text": "Voi dite sempre così.",
+    "zh": "你们总是这么说。"
   },
   "diventare": {
     "text": "Voglio diventare medico.",
@@ -2675,10 +3232,22 @@
     "text": "I violini sono divisi in tre.",
     "zh": "小提琴分成三部。"
   },
+  "diviso": {
+    "text": "Abbiamo diviso il conto.",
+    "zh": "我们分摊了账单。"
+  },
   "divorziare": {
     "text": "I suoi hanno divorziato due anni fa.",
     "zh": "他父母两年前离婚了。",
     "form": "divorziato"
+  },
+  "do": {
+    "text": "Ti do il mio numero.",
+    "zh": "我给你我的号码。"
+  },
+  "dobbiamo": {
+    "text": "Dobbiamo partire presto.",
+    "zh": "我们得早点出发。"
   },
   "dodici": {
     "text": "Un anno ha dodici mesi.",
@@ -2739,6 +3308,42 @@
     "zh": "我得学习。",
     "form": "devo"
   },
+  "dovete": {
+    "text": "Dovete girare a destra.",
+    "zh": "你们得向右拐。"
+  },
+  "dovrai": {
+    "text": "Dovrai alzarti presto.",
+    "zh": "你得早起。"
+  },
+  "dovrebbe": {
+    "text": "Il treno dovrebbe arrivare tra poco.",
+    "zh": "火车应该快到了。"
+  },
+  "dovrebbero": {
+    "text": "Dovrebbero arrivare alle nove.",
+    "zh": "他们应该九点到。"
+  },
+  "dovrei": {
+    "text": "Dovrei studiare di più.",
+    "zh": "我应该多学习。"
+  },
+  "dovremmo": {
+    "text": "Dovremmo chiamare la polizia.",
+    "zh": "我们应该报警。"
+  },
+  "dovresti": {
+    "text": "Dovresti vedere un medico.",
+    "zh": "你应该去看医生。"
+  },
+  "dovrà": {
+    "text": "Dovrà aspettare un'ora.",
+    "zh": "您得等一小时。"
+  },
+  "dovrò": {
+    "text": "Dovrò cambiare treno.",
+    "zh": "我得换车。"
+  },
   "dritto": {
     "text": "Vada sempre dritto.",
     "zh": "请一直往前走。"
@@ -2769,9 +3374,25 @@
     "text": "Il letto è troppo duro.",
     "zh": "床太硬了。"
   },
+  "dà": {
+    "text": "Chi dà da mangiare al cane?",
+    "zh": "谁喂狗？"
+  },
   "e": {
     "text": "Io e Anna siamo amiche.",
     "zh": "我和安娜是朋友。"
+  },
+  "ebbe": {
+    "text": "Il libro ebbe un grande successo.",
+    "zh": "这本书大获成功。"
+  },
+  "ebbero": {
+    "text": "I due ebbero sei figli.",
+    "zh": "两人有六个孩子。"
+  },
+  "ebbi": {
+    "text": "Quel giorno ebbi paura.",
+    "zh": "那天我害怕了。"
   },
   "eccellente": {
     "text": "Il servizio è eccellente.",
@@ -2818,6 +3439,10 @@
     "text": "Abbiamo eletto il nuovo sindaco.",
     "zh": "我们选出了新市长。",
     "form": "eletto"
+  },
+  "eletto": {
+    "text": "Hanno eletto il nuovo sindaco.",
+    "zh": "他们选出了新市长。"
   },
   "elettrico": {
     "text": "Ho comprato una bici elettrica.",
@@ -2880,10 +3505,30 @@
     "text": "È ricco, eppure non è felice.",
     "zh": "他有钱，可是并不快乐。"
   },
+  "era": {
+    "text": "La casa era vuota.",
+    "zh": "房子是空的。"
+  },
+  "erano": {
+    "text": "I negozi erano chiusi.",
+    "zh": "商店都关门了。"
+  },
+  "eravamo": {
+    "text": "Eravamo in tre.",
+    "zh": "我们三个人。"
+  },
   "ereditare": {
     "text": "Ha ereditato il negozio dal padre.",
     "zh": "他从父亲那里继承了店铺。",
     "form": "ereditato"
+  },
+  "eri": {
+    "text": "Dove eri ieri sera?",
+    "zh": "昨晚你在哪儿？"
+  },
+  "ero": {
+    "text": "Da piccolo ero timido.",
+    "zh": "我小时候很害羞。"
   },
   "esagerare": {
     "text": "Non esagerare con il vino.",
@@ -2906,6 +3551,18 @@
     "text": "Dopo la gara era esausto.",
     "zh": "比赛后他筋疲力尽。"
   },
+  "esca": {
+    "text": "Non voglio che esca da sola.",
+    "zh": "我不想她一个人出门。"
+  },
+  "esce": {
+    "text": "Anna esce tardi dal lavoro.",
+    "zh": "安娜下班很晚。"
+  },
+  "esci": {
+    "text": "Con chi esci?",
+    "zh": "你和谁出去？"
+  },
   "escludere": {
     "text": "Non escludo nessuna possibilità.",
     "zh": "我不排除任何可能。",
@@ -2917,7 +3574,24 @@
   },
   "escluso": {
     "text": "Aperto tutti i giorni, escluso il lunedì.",
-    "zh": "每天营业，星期一除外。"
+    "zh": "每天营业，星期一除外。",
+    "other": [
+      {
+        "for": [
+          "动. 排除（escludere 的过去分词，用 avere）"
+        ],
+        "text": "Lo hanno escluso dalla squadra.",
+        "zh": "他们把他排除出队。"
+      }
+    ]
+  },
+  "esco": {
+    "text": "Esco alle otto.",
+    "zh": "我八点出门。"
+  },
+  "escono": {
+    "text": "I gatti escono dalla finestra.",
+    "zh": "猫从窗户出去。"
   },
   "eseguire": {
     "text": "Ha eseguito la sonata a memoria.",
@@ -2953,9 +3627,17 @@
     "zh": "把停车计时盘摆在挡风玻璃下。",
     "form": "esponi"
   },
+  "esposto": {
+    "text": "Il museo ha esposto i disegni.",
+    "zh": "博物馆展出了素描。"
+  },
   "espressivo": {
     "text": "L'adagio è molto espressivo.",
     "zh": "柔板很有表情。"
+  },
+  "espresso": {
+    "text": "Ha espresso la sua opinione.",
+    "zh": "他表达了自己的意见。"
   },
   "esprimere": {
     "text": "Non so esprimere quello che sento.",
@@ -3032,6 +3714,50 @@
     "zh": "少吃油腻的东西。",
     "form": "evita"
   },
+  "fa": {
+    "text": "Mio padre fa il cuoco.",
+    "zh": "我父亲当厨师。"
+  },
+  "faccia": {
+    "text": "Voglio che tu faccia presto.",
+    "zh": "我要你快点。"
+  },
+  "facciamo": {
+    "text": "Facciamo una pausa.",
+    "zh": "我们休息一下。"
+  },
+  "facciano": {
+    "text": "È meglio che facciano una pausa.",
+    "zh": "他们最好休息一下。"
+  },
+  "faccio": {
+    "text": "Faccio la spesa il sabato.",
+    "zh": "我星期六买菜。"
+  },
+  "facendo": {
+    "text": "Che cosa stai facendo?",
+    "zh": "你在干什么？"
+  },
+  "facesse": {
+    "text": "Non sapevo che facesse il medico.",
+    "zh": "我不知道他是医生。"
+  },
+  "facessi": {
+    "text": "Se facessi sport, dormirei meglio.",
+    "zh": "我要是运动就能睡得更好。"
+  },
+  "faceva": {
+    "text": "Ieri faceva freddo.",
+    "zh": "昨天很冷。"
+  },
+  "facevano": {
+    "text": "I vicini facevano rumore.",
+    "zh": "邻居很吵。"
+  },
+  "facevo": {
+    "text": "Da giovane facevo molto sport.",
+    "zh": "年轻时我常运动。"
+  },
   "facile": {
     "text": "L'esame è stato facile.",
     "zh": "考试很容易。"
@@ -3039,6 +3765,10 @@
   "facilmente": {
     "text": "Si trova facilmente su internet.",
     "zh": "网上很容易找到。"
+  },
+  "fai": {
+    "text": "Che cosa fai stasera?",
+    "zh": "你今晚做什么？"
   },
   "fallire": {
     "text": "Se fallisci, riprova.",
@@ -3053,14 +3783,30 @@
     "text": "Il tuo viso mi è familiare.",
     "zh": "你的脸我很眼熟。"
   },
+  "fammi": {
+    "text": "Fammi vedere la foto.",
+    "zh": "让我看看照片。"
+  },
   "famoso": {
     "text": "È un attore famoso.",
     "zh": "他是著名演员。"
+  },
+  "fanno": {
+    "text": "I bambini fanno i compiti.",
+    "zh": "孩子们在做作业。"
   },
   "fantastico": {
     "text": "Che fantastica giornata!",
     "zh": "多么美妙的一天！",
     "form": "fantastica"
+  },
+  "farai": {
+    "text": "Cosa farai dopo la laurea?",
+    "zh": "你毕业后做什么？"
+  },
+  "faranno": {
+    "text": "Faranno una festa in giardino.",
+    "zh": "他们会在花园办聚会。"
   },
   "farcela": {
     "text": "Coraggio, ce la fai!",
@@ -3158,6 +3904,18 @@
       "tardi"
     ]
   },
+  "farebbe": {
+    "text": "Un po' di sport ti farebbe bene.",
+    "zh": "运动一下对你有好处。"
+  },
+  "farei": {
+    "text": "Al tuo posto farei lo stesso.",
+    "zh": "换作我也会这么做。"
+  },
+  "faremo": {
+    "text": "Faremo una gita al lago.",
+    "zh": "我们会去湖边郊游。"
+  },
   "farsi la doccia": {
     "text": "Mi faccio la doccia la sera.",
     "zh": "我晚上洗澡。",
@@ -3177,6 +3935,22 @@
       "male"
     ]
   },
+  "farà": {
+    "text": "Domani farà caldo.",
+    "zh": "明天会热。"
+  },
+  "farò": {
+    "text": "Lo farò domani.",
+    "zh": "我明天做。"
+  },
+  "fate": {
+    "text": "Fate sport?",
+    "zh": "你们做运动吗？"
+  },
+  "fatto": {
+    "text": "Cosa hai fatto ieri?",
+    "zh": "你昨天做了什么？"
+  },
   "fatto in casa": {
     "text": "Il pane è fatto in casa.",
     "zh": "面包是自家做的。"
@@ -3189,6 +3963,18 @@
   "febbraio": {
     "text": "Febbraio ha ventotto giorni.",
     "zh": "二月有二十八天。"
+  },
+  "fece": {
+    "text": "Il re fece costruire un palazzo.",
+    "zh": "国王让人建了一座宫殿。"
+  },
+  "fecero": {
+    "text": "I soldati fecero un ponte.",
+    "zh": "士兵造了一座桥。"
+  },
+  "feci": {
+    "text": "Feci finta di dormire.",
+    "zh": "我假装睡觉。"
   },
   "fedele": {
     "text": "Il cane è un amico fedele.",
@@ -3265,9 +4051,33 @@
     "zh": "你几点下班？",
     "form": "finisci"
   },
+  "finisca": {
+    "text": "Aspetto che finisca la pioggia.",
+    "zh": "我等雨停。"
+  },
+  "finisce": {
+    "text": "Il film finisce tardi.",
+    "zh": "电影结束得很晚。"
+  },
+  "finisci": {
+    "text": "A che ora finisci?",
+    "zh": "你几点结束？"
+  },
+  "finisco": {
+    "text": "Finisco alle sei.",
+    "zh": "我六点结束。"
+  },
+  "finiscono": {
+    "text": "Le lezioni finiscono a giugno.",
+    "zh": "课六月结束。"
+  },
   "fino a": {
     "text": "Lavoro fino a tardi.",
     "zh": "我工作到很晚。"
+  },
+  "finì": {
+    "text": "La guerra finì nel 1945.",
+    "zh": "战争于 1945 年结束。"
   },
   "fiorire": {
     "text": "Il ciliegio fiorisce ad aprile.",
@@ -3347,6 +4157,18 @@
     "text": "Sei proprio fortunato!",
     "zh": "你真幸运！"
   },
+  "fosse": {
+    "text": "Pensavo che fosse lunedì.",
+    "zh": "我以为是星期一。"
+  },
+  "fossero": {
+    "text": "Credevo che fossero a casa.",
+    "zh": "我以为他们在家。"
+  },
+  "fossi": {
+    "text": "Se fossi ricco, viaggerei sempre.",
+    "zh": "我要是有钱就一直旅行。"
+  },
   "fotografare": {
     "text": "Le piace fotografare i fiori.",
     "zh": "她喜欢拍花。"
@@ -3413,10 +4235,22 @@
     "text": "Mi serve la copia fronte e retro.",
     "zh": "我需要正反两面的复印件。"
   },
+  "fu": {
+    "text": "Dante fu un grande poeta.",
+    "zh": "但丁是伟大的诗人。"
+  },
   "fuggire": {
     "text": "Sono fuggiti dalla guerra.",
     "zh": "他们逃离了战争。",
     "form": "fuggiti"
+  },
+  "fuggì": {
+    "text": "Il ladro fuggì nella notte.",
+    "zh": "小偷趁夜逃跑了。"
+  },
+  "fui": {
+    "text": "Fui il primo ad arrivare.",
+    "zh": "我是第一个到的。"
   },
   "fumare": {
     "text": "Qui non si può fumare.",
@@ -3442,6 +4276,10 @@
   "furioso": {
     "text": "Il temporale è furioso nell'orchestra.",
     "zh": "乐队里的暴风雨十分狂暴。"
+  },
+  "furono": {
+    "text": "Furono anni difficili.",
+    "zh": "那是艰难的岁月。"
   },
   "futuro": {
     "text": "Ti presento la mia futura moglie.",
@@ -3538,6 +4376,10 @@
   "giugno": {
     "text": "La scuola finisce a giugno.",
     "zh": "学校六月放假。"
+  },
+  "giunse": {
+    "text": "La notizia giunse a Roma.",
+    "zh": "消息传到罗马。"
   },
   "giurare": {
     "text": "Ho giurato e sono diventato italiano.",
@@ -3782,6 +4624,22 @@
     "text": "Mia nonna guida ancora.",
     "zh": "我奶奶还在开车。",
     "form": "guida"
+  },
+  "ha": {
+    "text": "Marta ha un gatto nero.",
+    "zh": "玛尔塔有只黑猫。"
+  },
+  "hai": {
+    "text": "Hai un ombrello?",
+    "zh": "你有伞吗？"
+  },
+  "hanno": {
+    "text": "I miei vicini hanno tre figli.",
+    "zh": "我的邻居有三个孩子。"
+  },
+  "ho": {
+    "text": "Ho due fratelli.",
+    "zh": "我有两个兄弟。"
   },
   "i baffi": {
     "text": "Mio zio ha i baffi.",
@@ -9013,6 +9871,10 @@
     "text": "Davanti a noi c'è un mare immenso.",
     "zh": "我们面前是一片无边的大海。"
   },
+  "immerso": {
+    "text": "Ha immerso i piedi nell'acqua.",
+    "zh": "他把脚浸在水里。"
+  },
   "immettersi": {
     "text": "Prima di immettersi si guarda lo specchietto.",
     "zh": "汇入前先看后视镜。"
@@ -9268,7 +10130,16 @@
   },
   "incluso": {
     "text": "Il wi-fi è incluso nel prezzo.",
-    "zh": "价格含无线网。"
+    "zh": "价格含无线网。",
+    "other": [
+      {
+        "for": [
+          "动. 包括（includere 的过去分词，用 avere）"
+        ],
+        "text": "Nel prezzo hanno incluso la colazione.",
+        "zh": "他们把早餐算进了价格。"
+      }
+    ]
   },
   "incolonnarsi": {
     "text": "Le auto si incolonnano al semaforo.",
@@ -9592,6 +10463,10 @@
   "invadere": {
     "text": "Non invadere la corsia opposta.",
     "zh": "不要越到对向车道。"
+  },
+  "invaso": {
+    "text": "Le formiche hanno invaso la cucina.",
+    "zh": "蚂蚁占领了厨房。"
   },
   "invecchiare": {
     "text": "I miei genitori invecchiano.",
@@ -16496,6 +17371,14 @@
     "text": "Bisogna lessare le verdure.",
     "zh": "蔬菜要用水煮。"
   },
+  "lesse": {
+    "text": "Lesse la lettera e pianse.",
+    "zh": "他读了信，哭了。"
+  },
+  "letto": {
+    "text": "Ho letto il tuo messaggio.",
+    "zh": "我看了你的消息。"
+  },
   "liberare": {
     "text": "Gli ostaggi sono stati liberati.",
     "zh": "人质已获释。",
@@ -17085,6 +17968,10 @@
     "text": "Ogni mese deve mandare soldi a casa.",
     "zh": "他每月要往家里汇钱。"
   },
+  "mangerò": {
+    "text": "Stasera mangerò fuori.",
+    "zh": "今晚我在外面吃。"
+  },
   "mangiare": {
     "text": "Mangio poca carne.",
     "zh": "我吃肉很少。",
@@ -17189,6 +18076,10 @@
     "text": "Mescola bene lo zucchero.",
     "zh": "把糖搅匀。",
     "form": "mescola"
+  },
+  "messo": {
+    "text": "Dove hai messo il telefono?",
+    "zh": "你把手机放哪儿了？"
   },
   "mesto": {
     "text": "Il canto è mesto e lento.",
@@ -17307,6 +18198,14 @@
     "text": "Il mio telefono è nuovo.",
     "zh": "我的手机是新的。"
   },
+  "mise": {
+    "text": "Mise la lettera in tasca.",
+    "zh": "他把信放进口袋。"
+  },
+  "misero": {
+    "text": "Misero i soldi sotto il letto.",
+    "zh": "他们把钱放在床下。"
+  },
   "misterioso": {
     "text": "Ho ricevuto un biglietto misterioso.",
     "zh": "我收到一张神秘的便条。"
@@ -17381,18 +18280,55 @@
       "fame"
     ]
   },
+  "morso": {
+    "text": "Il cane ha morso il postino.",
+    "zh": "狗咬了邮递员。"
+  },
   "mortale": {
     "text": "È stato un incidente mortale.",
     "zh": "那是一起致命事故。"
   },
   "morto": {
     "text": "Mio nonno è morto da tre anni.",
-    "zh": "我爷爷去世三年了。"
+    "zh": "我爷爷去世三年了。",
+    "other": [
+      {
+        "for": [
+          "动. 死（morire 的过去分词，用 essere）"
+        ],
+        "text": "Il nonno è morto l'anno scorso.",
+        "zh": "爷爷去年去世了。"
+      }
+    ]
+  },
+  "morì": {
+    "text": "Dante morì a Ravenna.",
+    "zh": "但丁死于拉文纳。"
+  },
+  "mosse": {
+    "text": "Mosse lentamente la mano.",
+    "zh": "他慢慢动了动手。"
+  },
+  "mosso": {
+    "text": "Chi ha mosso il tavolo?",
+    "zh": "谁动了桌子？"
   },
   "mostrare": {
     "text": "Mi mostri la foto?",
     "zh": "你给我看看照片好吗？",
     "form": "mostri"
+  },
+  "muoio": {
+    "text": "Muoio di fame.",
+    "zh": "我饿死了。"
+  },
+  "muoiono": {
+    "text": "Senza sole i fiori muoiono.",
+    "zh": "没有阳光花会死。"
+  },
+  "muore": {
+    "text": "La pianta muore senza acqua.",
+    "zh": "植物没有水会死。"
   },
   "muoversi": {
     "text": "Non riesco a muovermi.",
@@ -17417,6 +18353,14 @@
     "text": "È rimasto muto per lo spavento.",
     "zh": "他吓得说不出话。"
   },
+  "nacque": {
+    "text": "Michelangelo nacque nel 1475.",
+    "zh": "米开朗琪罗生于 1475 年。"
+  },
+  "nacquero": {
+    "text": "I gemelli nacquero a Roma.",
+    "zh": "双胞胎生于罗马。"
+  },
   "nascere": {
     "text": "Sono nato nel 2001.",
     "zh": "我出生于 2001 年。",
@@ -17426,6 +18370,18 @@
     "text": "Dove hai nascosto il regalo?",
     "zh": "你把礼物藏在哪儿了？",
     "form": "nascosto"
+  },
+  "nascose": {
+    "text": "Nascose la chiave nel vaso.",
+    "zh": "他把钥匙藏在花瓶里。"
+  },
+  "nascosto": {
+    "text": "Dove hai nascosto il regalo?",
+    "zh": "你把礼物藏哪儿了？"
+  },
+  "nato": {
+    "text": "Sono nato nel duemila.",
+    "zh": "我出生于两千年。"
   },
   "naturalmente": {
     "text": "Naturalmente potete restare.",
@@ -17679,6 +18635,14 @@
       "offeso"
     ]
   },
+  "offerto": {
+    "text": "Mi ha offerto un gelato.",
+    "zh": "他请我吃了冰激凌。"
+  },
+  "offeso": {
+    "text": "Non volevo, ti ho offeso?",
+    "zh": "我不是故意的，冒犯你了吗？"
+  },
   "offre la casa": {
     "text": "Il caffè lo offre la casa.",
     "zh": "咖啡本店请客。"
@@ -17812,6 +18776,22 @@
     "zh": "他拿到了意大利国籍。",
     "form": "ottenuto"
   },
+  "ottengo": {
+    "text": "Se ottengo il visto, parto a marzo.",
+    "zh": "拿到签证的话我三月走。"
+  },
+  "ottenne": {
+    "text": "Ottenne il perdono del papa.",
+    "zh": "他得到了教皇的宽恕。"
+  },
+  "otterrà": {
+    "text": "Otterrà il permesso a maggio.",
+    "zh": "他五月会拿到许可。"
+  },
+  "ottiene": {
+    "text": "Chi si laurea ottiene il titolo.",
+    "zh": "毕业的人获得学位。"
+  },
   "ottimista": {
     "text": "Sono ottimista per il futuro.",
     "zh": "我对未来很乐观。"
@@ -17859,6 +18839,10 @@
       "romana"
     ]
   },
+  "pagherò": {
+    "text": "Pagherò con la carta.",
+    "zh": "我用卡付。"
+  },
   "pallido": {
     "text": "Sei pallido, stai bene?",
     "zh": "你脸色苍白，没事吧？"
@@ -17891,6 +18875,10 @@
     "zh": "你说得太快了。",
     "form": "parli"
   },
+  "parso": {
+    "text": "Mi è parso strano.",
+    "zh": "我觉得很奇怪。"
+  },
   "part-time": {
     "text": "È un lavoro part-time.",
     "zh": "这是份兼职。"
@@ -17917,6 +18905,10 @@
     "text": "Ha partorito due gemelle.",
     "zh": "她生了一对双胞胎女儿。",
     "form": "partorito"
+  },
+  "partì": {
+    "text": "La nave partì all'alba.",
+    "zh": "船在黎明出发。"
   },
   "passare": {
     "text": "Passo le vacanze al mare.",
@@ -18041,16 +19033,33 @@
   },
   "permesso": {
     "text": "Permesso, posso passare?",
-    "zh": "借过，我可以过去吗？"
+    "zh": "借过，我可以过去吗？",
+    "other": [
+      {
+        "for": [
+          "动. 允许（permettere 的过去分词，用 avere）"
+        ],
+        "text": "Mi hanno permesso di uscire.",
+        "zh": "他们允许我出去了。"
+      }
+    ]
   },
   "permettere": {
     "text": "Non permetto questo tono.",
     "zh": "我不允许这种语气。",
     "form": "permetto"
   },
+  "perse": {
+    "text": "Perse l'anello nel fiume.",
+    "zh": "他把戒指丢在河里了。"
+  },
   "persino": {
     "text": "Lo sa persino mia nonna.",
     "zh": "连我奶奶都知道。"
+  },
+  "perso": {
+    "text": "Ho perso il portafoglio.",
+    "zh": "我丢了钱包。"
   },
   "personalmente": {
     "text": "Personalmente preferisco il treno.",
@@ -18108,6 +19117,14 @@
       "pettinata"
     ]
   },
+  "piacciono": {
+    "text": "Mi piacciono i film italiani.",
+    "zh": "我喜欢意大利电影。"
+  },
+  "piace": {
+    "text": "Mi piace la musica.",
+    "zh": "我喜欢音乐。"
+  },
   "piacere": {
     "text": "Piacere, sono Li Na.",
     "zh": "很高兴认识你，我是李娜。"
@@ -18116,6 +19133,18 @@
     "text": "La pizza piace a tutti.",
     "zh": "披萨人人都喜欢。",
     "form": "piace a"
+  },
+  "piacerebbe": {
+    "text": "Mi piacerebbe vivere in campagna.",
+    "zh": "我想住在乡下。"
+  },
+  "piaciuto": {
+    "text": "Ti è piaciuto il film?",
+    "zh": "你喜欢那部电影吗？"
+  },
+  "piacque": {
+    "text": "Il dono piacque alla regina.",
+    "zh": "王后喜欢这件礼物。"
   },
   "piangere": {
     "text": "Non piangere!",
@@ -18138,10 +19167,18 @@
       }
     ]
   },
+  "pianse": {
+    "text": "La regina pianse a lungo.",
+    "zh": "王后哭了很久。"
+  },
   "piantare": {
     "text": "Abbiamo piantato un albero.",
     "zh": "我们种了一棵树。",
     "form": "piantato"
+  },
+  "pianto": {
+    "text": "Il bambino ha pianto tutta la notte.",
+    "zh": "孩子哭了一夜。"
   },
   "piccante": {
     "text": "Ti piace il cibo piccante?",
@@ -18214,6 +19251,14 @@
     "text": "Poiché era tardi, siamo tornati a casa.",
     "zh": "因为晚了，我们就回家了。"
   },
+  "pone": {
+    "text": "Il testo pone un problema serio.",
+    "zh": "文章提出一个严肃的问题。"
+  },
+  "pongo": {
+    "text": "Le pongo una domanda.",
+    "zh": "我向您提个问题。"
+  },
   "popolare": {
     "text": "È una canzone molto popolare.",
     "zh": "这是一首很流行的歌。"
@@ -18241,24 +19286,96 @@
     "zh": "把警示牌放在至少五十米外。",
     "form": "posiziona"
   },
+  "possa": {
+    "text": "Credo che possa aiutarci.",
+    "zh": "我想他能帮我们。"
+  },
+  "possano": {
+    "text": "Non credo che possano entrare.",
+    "zh": "我不认为他们能进。"
+  },
   "possedere": {
     "text": "Possiede tre case.",
     "zh": "他有三套房子。",
     "form": "possiede"
   },
+  "possiamo": {
+    "text": "Possiamo pagare con la carta?",
+    "zh": "我们能刷卡吗？"
+  },
   "possibile": {
     "text": "Non è possibile!",
     "zh": "不可能！"
+  },
+  "posso": {
+    "text": "Posso entrare?",
+    "zh": "我能进来吗？"
+  },
+  "possono": {
+    "text": "I cani non possono entrare.",
+    "zh": "狗不能进。"
   },
   "posteriore": {
     "text": "Le luci posteriori sono rosse.",
     "zh": "后灯是红的。",
     "form": "posteriori"
   },
+  "posto": {
+    "text": "Mi ha posto una domanda difficile.",
+    "zh": "他问了我一个难题。"
+  },
   "potere": {
     "text": "Posso entrare?",
     "zh": "我可以进来吗？",
     "form": "posso"
+  },
+  "potesse": {
+    "text": "Se lui potesse, tornerebbe a casa.",
+    "zh": "他要是能就回家。"
+  },
+  "potessi": {
+    "text": "Se potessi, partirei subito.",
+    "zh": "要是能，我马上走。"
+  },
+  "potete": {
+    "text": "Potete aspettare qui.",
+    "zh": "你们可以在这儿等。"
+  },
+  "potrai": {
+    "text": "Potrai chiamarmi quando vuoi.",
+    "zh": "你随时可以给我打电话。"
+  },
+  "potranno": {
+    "text": "Gli ospiti potranno parcheggiare qui.",
+    "zh": "客人可以在这里停车。"
+  },
+  "potrebbe": {
+    "text": "Potrebbe ripetere, per favore?",
+    "zh": "您能再说一遍吗？"
+  },
+  "potrebbero": {
+    "text": "I prezzi potrebbero salire.",
+    "zh": "价格可能会涨。"
+  },
+  "potrei": {
+    "text": "Potrei avere un bicchiere d'acqua?",
+    "zh": "可以给我一杯水吗？"
+  },
+  "potremmo": {
+    "text": "Potremmo andare al cinema.",
+    "zh": "我们可以去看电影。"
+  },
+  "potresti": {
+    "text": "Potresti abbassare la voce?",
+    "zh": "你能小声点吗？"
+  },
+  "potrà": {
+    "text": "Potrà ritirarlo domani.",
+    "zh": "您明天可以来取。"
+  },
+  "potrò": {
+    "text": "Non potrò venire.",
+    "zh": "我来不了。"
   },
   "povero": {
     "text": "Povero gatto, ha fame.",
@@ -18299,6 +19416,18 @@
     "text": "Preferisco il tè al caffè.",
     "zh": "比起咖啡我更喜欢茶。",
     "form": "preferisco"
+  },
+  "preferisce": {
+    "text": "Preferisce sedersi dentro?",
+    "zh": "您更想坐里面吗？"
+  },
+  "preferisci": {
+    "text": "Preferisci il mare o la montagna?",
+    "zh": "你更喜欢海边还是山里？"
+  },
+  "preferisco": {
+    "text": "Preferisco il tè.",
+    "zh": "我更喜欢茶。"
   },
   "pregare": {
     "text": "Mia nonna prega ogni sera.",
@@ -18378,6 +19507,10 @@
     "zh": "标志规定行驶方向。",
     "form": "prescrive"
   },
+  "prese": {
+    "text": "Prese il cappello e uscì.",
+    "zh": "他拿起帽子出去了。"
+  },
   "presegnalare": {
     "text": "Il triangolo presegnala il veicolo fermo.",
     "zh": "警示牌提醒前方有停住的车辆。",
@@ -18396,6 +19529,14 @@
     "text": "Sono tutti presenti.",
     "zh": "大家都到了。",
     "form": "presenti"
+  },
+  "presero": {
+    "text": "Presero le armi e partirono.",
+    "zh": "他们拿起武器出发了。"
+  },
+  "preso": {
+    "text": "Ho preso le chiavi.",
+    "zh": "我拿了钥匙。"
   },
   "presso": {
     "text": "Lavora presso una banca.",
@@ -18488,6 +19629,18 @@
     "zh": "在窄路处慢慢前进。",
     "form": "procedi"
   },
+  "prodotto": {
+    "text": "Quest'anno hanno prodotto meno olio.",
+    "zh": "今年他们产的油少了。"
+  },
+  "produce": {
+    "text": "La fabbrica produce scarpe.",
+    "zh": "工厂生产鞋。"
+  },
+  "producono": {
+    "text": "In Toscana producono olio e vino.",
+    "zh": "托斯卡纳出产油和酒。"
+  },
   "produrre": {
     "text": "Questa zona produce molto vino.",
     "zh": "这个地区盛产葡萄酒。",
@@ -18509,6 +19662,10 @@
   "proibito": {
     "text": "Fermarsi sul ponte è proibito.",
     "zh": "禁止在桥上停车。"
+  },
+  "promesso": {
+    "text": "Me l'hai promesso!",
+    "zh": "你答应过我的！"
   },
   "promettere": {
     "text": "Ti prometto che torno.",
@@ -18532,10 +19689,30 @@
     "text": "Il primo è pronto da servire.",
     "zh": "第一道菜可以上了。"
   },
+  "propone": {
+    "text": "Il medico propone una cura.",
+    "zh": "医生提出一种治疗。"
+  },
+  "proponendo": {
+    "text": "Ci stanno proponendo un prezzo basso.",
+    "zh": "他们在给我们报低价。"
+  },
+  "propongo": {
+    "text": "Propongo di andare al cinema.",
+    "zh": "我提议去看电影。"
+  },
   "proporre": {
     "text": "Propongo una pizza.",
     "zh": "我提议吃披萨。",
     "form": "propongo"
+  },
+  "propose": {
+    "text": "Garibaldi propose un piano.",
+    "zh": "加里波第提出一个计划。"
+  },
+  "proposto": {
+    "text": "Mi ha proposto un lavoro.",
+    "zh": "他向我提供了一份工作。"
   },
   "proprio": {
     "text": "È proprio quello che cercavo.",
@@ -18565,6 +19742,10 @@
     "text": "Gli studenti protestano in piazza.",
     "zh": "学生们在广场上抗议。",
     "form": "protestano"
+  },
+  "protetto": {
+    "text": "Il casco mi ha protetto.",
+    "zh": "头盔保护了我。"
   },
   "provare": {
     "text": "Posso provare questa giacca?",
@@ -18598,6 +19779,10 @@
     "text": "Sai pulire il pesce?",
     "zh": "你会收拾鱼吗？"
   },
+  "pulisco": {
+    "text": "Pulisco la cucina ogni sera.",
+    "zh": "我每晚打扫厨房。"
+  },
   "pulito": {
     "text": "La camera è pulita.",
     "zh": "房间很干净。",
@@ -18612,6 +19797,10 @@
     "text": "Non punire tutta la classe.",
     "zh": "别惩罚全班。"
   },
+  "puoi": {
+    "text": "Puoi chiudere la porta?",
+    "zh": "你能关门吗？"
+  },
   "purché": {
     "text": "Vengo purché ci sia anche tu.",
     "zh": "只要你也在，我就来。"
@@ -18619,6 +19808,10 @@
   "purtroppo": {
     "text": "Purtroppo non posso venire.",
     "zh": "可惜我来不了。"
+  },
+  "può": {
+    "text": "Mi può aiutare?",
+    "zh": "您能帮我吗？"
   },
   "può ripetere": {
     "text": "Scusi, può ripetere più piano?",
@@ -18706,6 +19899,22 @@
     "zh": "把地上的纸捡起来。",
     "form": "raccogli"
   },
+  "raccolgo": {
+    "text": "Raccolgo i fogli da terra.",
+    "zh": "我捡起地上的纸。"
+  },
+  "raccolgono": {
+    "text": "In autunno raccolgono le olive.",
+    "zh": "秋天他们采橄榄。"
+  },
+  "raccolse": {
+    "text": "Raccolse un fiore per lei.",
+    "zh": "他为她摘了一朵花。"
+  },
+  "raccolto": {
+    "text": "Abbiamo raccolto le castagne.",
+    "zh": "我们捡了栗子。"
+  },
   "raccontare": {
     "text": "La nonna racconta una favola.",
     "zh": "奶奶在讲童话。",
@@ -18728,6 +19937,10 @@
       "un",
       "accordo"
     ]
+  },
+  "raggiunto": {
+    "text": "Abbiamo raggiunto la cima.",
+    "zh": "我们到达了山顶。"
   },
   "rallentando": {
     "text": "Finisci la frase rallentando.",
@@ -18871,6 +20084,10 @@
     "zh": "我抵挡不住巧克力。",
     "form": "resisto"
   },
+  "reso": {
+    "text": "Ho reso il libro alla biblioteca.",
+    "zh": "我把书还给了图书馆。"
+  },
   "respingere": {
     "text": "Hanno respinto la richiesta.",
     "zh": "申请被驳回了。",
@@ -18982,7 +20199,16 @@
   },
   "ridotto": {
     "text": "Un biglietto ridotto, per favore.",
-    "zh": "一张优惠票。"
+    "zh": "一张优惠票。",
+    "other": [
+      {
+        "for": [
+          "动. 减少（ridurre 的过去分词，用 avere）"
+        ],
+        "text": "Hanno ridotto i prezzi.",
+        "zh": "他们降了价。"
+      }
+    ]
   },
   "ridurre": {
     "text": "Dobbiamo ridurre le spese.",
@@ -18997,6 +20223,18 @@
     "text": "Dopo il sorpasso si rientra a destra.",
     "zh": "超车后回到右侧车道。",
     "form": "rientra"
+  },
+  "riesce": {
+    "text": "Lui non riesce a smettere.",
+    "zh": "他戒不掉。"
+  },
+  "riesci": {
+    "text": "Riesci a leggere?",
+    "zh": "你看得清吗？"
+  },
+  "riesco": {
+    "text": "Non riesco a dormire.",
+    "zh": "我睡不着。"
   },
   "riferire": {
     "text": "Riferirò il messaggio al direttore.",
@@ -19037,10 +20275,46 @@
     "zh": "我们把晚饭推到星期六吧。",
     "form": "rimandiamo"
   },
+  "rimane": {
+    "text": "Lui rimane a casa.",
+    "zh": "他留在家里。"
+  },
   "rimanere": {
     "text": "Rimango a casa stasera.",
     "zh": "今晚我待在家。",
     "form": "rimango"
+  },
+  "rimanga": {
+    "text": "È meglio che rimanga a letto.",
+    "zh": "他最好卧床。"
+  },
+  "rimango": {
+    "text": "Rimango a casa stasera.",
+    "zh": "今晚我待在家。"
+  },
+  "rimangono": {
+    "text": "I bambini rimangono dai nonni.",
+    "zh": "孩子们留在爷爷奶奶家。"
+  },
+  "rimani": {
+    "text": "Rimani a cena?",
+    "zh": "你留下吃晚饭吗？"
+  },
+  "rimarrò": {
+    "text": "Rimarrò qui due giorni.",
+    "zh": "我会在这儿待两天。"
+  },
+  "rimase": {
+    "text": "Rimase solo tutta la notte.",
+    "zh": "他独自待了一整夜。"
+  },
+  "rimasero": {
+    "text": "Rimasero in silenzio.",
+    "zh": "他们默不作声。"
+  },
+  "rimasto": {
+    "text": "Sono rimasto a casa.",
+    "zh": "我待在了家里。"
   },
   "rimborsare": {
     "text": "L'azienda rimborsa il viaggio.",
@@ -19146,9 +20420,21 @@
     "text": "Devo riscuotere la pensione.",
     "zh": "我要去领养老金。"
   },
+  "rise": {
+    "text": "Il giullare rise forte.",
+    "zh": "小丑大笑起来。"
+  },
   "riservato": {
     "text": "È un ragazzo riservato, parla poco.",
     "zh": "他是个内向的男孩，话很少。"
+  },
+  "riso": {
+    "text": "Abbiamo riso tutta la sera.",
+    "zh": "我们笑了一晚上。"
+  },
+  "risolto": {
+    "text": "Abbiamo risolto il problema.",
+    "zh": "我们解决了问题。"
   },
   "risoluto": {
     "text": "L'attacco è risoluto.",
@@ -19176,6 +20462,14 @@
     "text": "Rispondi alla domanda.",
     "zh": "回答问题。",
     "form": "rispondi"
+  },
+  "rispose": {
+    "text": "La strega non rispose.",
+    "zh": "女巫没有回答。"
+  },
+  "risposto": {
+    "text": "Non ha risposto al telefono.",
+    "zh": "他没接电话。"
   },
   "ristrutturare": {
     "text": "Stiamo ristrutturando il bagno.",
@@ -19214,6 +20508,10 @@
     "text": "Per i dubbi si rivolga allo sportello.",
     "zh": "有疑问请找窗口。",
     "form": "si rivolga"
+  },
+  "rivolto": {
+    "text": "Non mi ha rivolto la parola.",
+    "zh": "他没跟我说话。"
   },
   "robusto": {
     "text": "È un uomo alto e robusto.",
@@ -19255,7 +20553,16 @@
   },
   "rotto": {
     "text": "L'ascensore è rotto.",
-    "zh": "电梯坏了。"
+    "zh": "电梯坏了。",
+    "other": [
+      {
+        "for": [
+          "动. 打破（rompere 的过去分词，用 avere）"
+        ],
+        "text": "Chi ha rotto il vaso?",
+        "zh": "谁打破了花瓶？"
+      }
+    ]
   },
   "rovinare": {
     "text": "La pioggia ha rovinato la festa.",
@@ -19272,6 +20579,14 @@
     "zh": "这条街晚上也很吵。",
     "form": "rumorosa"
   },
+  "ruppe": {
+    "text": "Il vento ruppe i vetri.",
+    "zh": "风打破了玻璃。"
+  },
+  "sa": {
+    "text": "Nessuno sa la risposta.",
+    "zh": "没人知道答案。"
+  },
   "sa di tappo": {
     "text": "Questo vino sa di tappo.",
     "zh": "这酒有软木塞味。"
@@ -19284,15 +20599,35 @@
     "text": "Mio nonno era un uomo saggio.",
     "zh": "我爷爷是个有智慧的人。"
   },
+  "sai": {
+    "text": "Sai cucinare?",
+    "zh": "你会做饭吗？"
+  },
   "salato": {
     "text": "La zuppa è un po' salata.",
     "zh": "汤有点咸。",
     "form": "salata"
   },
+  "sale": {
+    "text": "La temperatura sale.",
+    "zh": "气温在上升。"
+  },
+  "salgo": {
+    "text": "Salgo a piedi.",
+    "zh": "我走楼梯上去。"
+  },
+  "salgono": {
+    "text": "I passeggeri salgono sull'autobus.",
+    "zh": "乘客上公交车。"
+  },
   "salire": {
     "text": "Salgo sul treno.",
     "zh": "我上火车。",
     "form": "salgo"
+  },
+  "salito": {
+    "text": "Il prezzo è salito.",
+    "zh": "价格涨了。"
   },
   "saltare": {
     "text": "Il gatto è saltato sul tavolo.",
@@ -19335,6 +20670,10 @@
     "zh": "你流鼻血了。",
     "form": "sanguina"
   },
+  "sanno": {
+    "text": "I ragazzi sanno tutto.",
+    "zh": "孩子们什么都知道。"
+  },
   "sano": {
     "text": "Mangiare sano costa poco.",
     "zh": "吃得健康花不了多少钱。"
@@ -19344,9 +20683,81 @@
     "zh": "我不知道。",
     "form": "so"
   },
+  "sapessi": {
+    "text": "Se lo sapessi, te lo direi.",
+    "zh": "我要是知道就告诉你。"
+  },
+  "sapete": {
+    "text": "Sapete dov'è la stazione?",
+    "zh": "你们知道车站在哪儿吗？"
+  },
   "saporito": {
     "text": "Il sugo è molto saporito.",
     "zh": "酱汁很有滋味。"
+  },
+  "sappia": {
+    "text": "Che io sappia, è chiuso.",
+    "zh": "据我所知，关门了。"
+  },
+  "sappiamo": {
+    "text": "Non sappiamo dove andare.",
+    "zh": "我们不知道去哪儿。"
+  },
+  "saprei": {
+    "text": "Non saprei.",
+    "zh": "我说不好。"
+  },
+  "saprà": {
+    "text": "Nessuno lo saprà.",
+    "zh": "没人会知道。"
+  },
+  "saprò": {
+    "text": "Saprò il risultato venerdì.",
+    "zh": "我星期五会知道结果。"
+  },
+  "sarai": {
+    "text": "Sarai stanco dopo il viaggio.",
+    "zh": "旅行之后你会累的。"
+  },
+  "saranno": {
+    "text": "Saranno le tre.",
+    "zh": "大概三点了。"
+  },
+  "sarebbe": {
+    "text": "Sarebbe meglio partire subito.",
+    "zh": "最好马上出发。"
+  },
+  "sarebbero": {
+    "text": "I miei sarebbero contenti.",
+    "zh": "我爸妈会很高兴。"
+  },
+  "sarei": {
+    "text": "Sarei felice di aiutarti.",
+    "zh": "我很乐意帮你。"
+  },
+  "saremmo": {
+    "text": "Senza di te saremmo persi.",
+    "zh": "没有你我们就完了。"
+  },
+  "saremo": {
+    "text": "Saremo in dieci a tavola.",
+    "zh": "我们会有十个人吃饭。"
+  },
+  "saresti": {
+    "text": "Saresti un bravo insegnante.",
+    "zh": "你会是个好老师。"
+  },
+  "sarete": {
+    "text": "Sarete stanchi dopo il volo.",
+    "zh": "坐完飞机你们会累的。"
+  },
+  "sarà": {
+    "text": "Sarà una bella festa.",
+    "zh": "会是个很棒的聚会。"
+  },
+  "sarò": {
+    "text": "Domani sarò a Milano.",
+    "zh": "明天我在米兰。"
   },
   "sbagliare": {
     "text": "Tutti possono sbagliare.",
@@ -19413,15 +20824,51 @@
     "zh": "照明不足。",
     "form": "scarsa"
   },
+  "scegli": {
+    "text": "Quale colore scegli?",
+    "zh": "你选什么颜色？"
+  },
+  "sceglie": {
+    "text": "Lei sceglie sempre lo stesso piatto.",
+    "zh": "她总点同一道菜。"
+  },
   "scegliere": {
     "text": "Scegli il colore che ti piace.",
     "zh": "选你喜欢的颜色。",
     "form": "scegli"
   },
+  "scelga": {
+    "text": "Scelga pure con calma.",
+    "zh": "您慢慢选。"
+  },
+  "scelgo": {
+    "text": "Scelgo quello rosso.",
+    "zh": "我选红的那个。"
+  },
+  "scelgono": {
+    "text": "I turisti scelgono spesso Roma.",
+    "zh": "游客常选罗马。"
+  },
+  "scelse": {
+    "text": "Il re scelse il figlio minore.",
+    "zh": "国王选了小儿子。"
+  },
+  "scelto": {
+    "text": "Ho scelto il vino.",
+    "zh": "我选好酒了。"
+  },
   "scendere": {
     "text": "Scendiamo qui?",
     "zh": "我们在这儿下车吗？",
     "form": "scendiamo"
+  },
+  "scese": {
+    "text": "Scese lentamente le scale.",
+    "zh": "他慢慢走下楼梯。"
+  },
+  "sceso": {
+    "text": "È sceso alla fermata prima.",
+    "zh": "他在前一站下了车。"
   },
   "scherzando": {
     "text": "Il fagotto suona scherzando.",
@@ -19449,6 +20896,10 @@
     "zh": "在平底锅里融化黄油。",
     "form": "sciogli"
   },
+  "sciolto": {
+    "text": "Il sole ha sciolto la neve.",
+    "zh": "太阳融化了雪。"
+  },
   "scivolare": {
     "text": "È scivolata sul ghiaccio.",
     "zh": "她在冰上滑倒了。",
@@ -19467,6 +20918,10 @@
     "text": "La sedia è scomoda.",
     "zh": "椅子坐着不舒服。",
     "form": "scomoda"
+  },
+  "scomparso": {
+    "text": "Il gatto è scomparso da ieri.",
+    "zh": "猫从昨天起不见了。"
   },
   "scongelare": {
     "text": "Scongela la carne in frigo.",
@@ -19489,10 +20944,18 @@
     "text": "È ancora sconvolto per la notizia.",
     "zh": "他还没从那个消息里缓过来。"
   },
+  "scoperto": {
+    "text": "Ho scoperto un bar bellissimo.",
+    "zh": "我发现了一家很棒的咖啡馆。"
+  },
   "scoprire": {
     "text": "Ho scoperto un ristorante buonissimo.",
     "zh": "我发现了一家特别好吃的餐馆。",
     "form": "scoperto"
+  },
+  "scoprì": {
+    "text": "Colombo scoprì l'America.",
+    "zh": "哥伦布发现了美洲。"
   },
   "scoraggiarsi": {
     "text": "Non scoraggiarti al primo errore.",
@@ -19516,6 +20979,10 @@
     "text": "L'impiegata è stata scortese.",
     "zh": "那个办事员很不客气。"
   },
+  "scosso": {
+    "text": "Ha scosso la testa.",
+    "zh": "他摇了摇头。"
+  },
   "scottarsi": {
     "text": "Mi sono scottata con il caffè.",
     "zh": "我被咖啡烫到了。",
@@ -19523,6 +20990,14 @@
       "mi",
       "scottata"
     ]
+  },
+  "scrisse": {
+    "text": "Verdi scrisse molte opere.",
+    "zh": "威尔第写了很多歌剧。"
+  },
+  "scritto": {
+    "text": "Ha scritto un romanzo.",
+    "zh": "他写了一部小说。"
   },
   "scriva in stampatello": {
     "text": "Scriva in stampatello, per favore.",
@@ -19610,7 +21085,16 @@
   },
   "sei": {
     "text": "Mi alzo alle sei.",
-    "zh": "我六点起床。"
+    "zh": "我六点起床。",
+    "other": [
+      {
+        "for": [
+          "动. 是（essere 现在时，你）"
+        ],
+        "text": "Sei pronto?",
+        "zh": "你准备好了吗？"
+      }
+    ]
   },
   "selvatico": {
     "text": "Qui ci sono cavalli selvatici.",
@@ -19702,6 +21186,14 @@
       "si",
       "separati"
     ]
+  },
+  "sepolto": {
+    "text": "Lo hanno sepolto in paese.",
+    "zh": "他们把他葬在了老家。"
+  },
+  "seppe": {
+    "text": "Lo seppe troppo tardi.",
+    "zh": "他知道得太晚了。"
   },
   "sequestrare": {
     "text": "Hanno sequestrato la merce falsa.",
@@ -19815,11 +21307,32 @@
   },
   "sia": {
     "text": "Parla sia inglese sia francese.",
-    "zh": "他既会英语又会法语。"
+    "zh": "他既会英语又会法语。",
+    "other": [
+      {
+        "for": [
+          "动. 是（essere 虚拟式现在时，我、你、他、她、您；对您的命令）"
+        ],
+        "text": "Penso che sia vero.",
+        "zh": "我想这是真的。"
+      }
+    ]
+  },
+  "siamo": {
+    "text": "Siamo in ritardo.",
+    "zh": "我们迟到了。"
   },
   "siamo al completo": {
     "text": "Mi dispiace, stasera siamo al completo.",
     "zh": "抱歉，今晚客满了。"
+  },
+  "siano": {
+    "text": "Credo che siano fratelli.",
+    "zh": "我想他们是兄弟。"
+  },
+  "siate": {
+    "text": "Siate puntuali!",
+    "zh": "你们要准时！"
   },
   "siccome": {
     "text": "Siccome piove, prendo l'autobus.",
@@ -19833,10 +21346,26 @@
     "text": "Sei sicuro?",
     "zh": "你确定吗？"
   },
+  "siede": {
+    "text": "Chi si siede qui?",
+    "zh": "谁坐这儿？"
+  },
+  "siedo": {
+    "text": "Mi siedo vicino alla finestra.",
+    "zh": "我坐在窗边。"
+  },
+  "siete": {
+    "text": "Siete stanchi?",
+    "zh": "你们累吗？"
+  },
   "significare": {
     "text": "Che cosa significa?",
     "zh": "这是什么意思？",
     "form": "significa"
+  },
+  "sii": {
+    "text": "Sii prudente quando guidi.",
+    "zh": "开车时要小心。"
   },
   "silenzioso": {
     "text": "La casa è silenziosa di notte.",
@@ -19903,6 +21432,10 @@
     "zh": "我丢了护照。",
     "form": "smarrito"
   },
+  "smesso": {
+    "text": "Ho smesso di fumare.",
+    "zh": "我戒烟了。"
+  },
   "smettere": {
     "text": "Ha smesso di fumare.",
     "zh": "他戒烟了。",
@@ -19926,6 +21459,10 @@
     "zh": "她每天游泳，身材苗条。",
     "form": "snella"
   },
+  "so": {
+    "text": "Non lo so.",
+    "zh": "我不知道。"
+  },
   "sociale": {
     "text": "Fa l'assistente sociale.",
     "zh": "她是社工。"
@@ -19937,6 +21474,10 @@
   "soddisfatto": {
     "text": "Sono soddisfatto del risultato.",
     "zh": "我对结果很满意。"
+  },
+  "sofferto": {
+    "text": "Ha sofferto molto.",
+    "zh": "他受了很多苦。"
   },
   "soffiare": {
     "text": "Il vento soffia forte.",
@@ -19992,6 +21533,10 @@
     "text": "Ho soltanto cinque minuti.",
     "zh": "我只有五分钟。"
   },
+  "sono": {
+    "text": "Sono di Pechino.",
+    "zh": "我是北京人。"
+  },
   "sopportare": {
     "text": "Non sopporto questo rumore.",
     "zh": "我受不了这噪音。",
@@ -20035,6 +21580,18 @@
     "text": "Il bambino sorride alla mamma.",
     "zh": "孩子对妈妈微笑。",
     "form": "sorride"
+  },
+  "sorrise": {
+    "text": "La donna sorrise e se ne andò.",
+    "zh": "女人笑了笑走了。"
+  },
+  "sorriso": {
+    "text": "La bambina mi ha sorriso.",
+    "zh": "小女孩冲我笑了。"
+  },
+  "sospeso": {
+    "text": "Hanno sospeso i voli.",
+    "zh": "航班暂停了。"
   },
   "sospettare": {
     "text": "Sospettano del cameriere.",
@@ -20098,6 +21655,10 @@
     "zh": "我的钥匙不见了。",
     "form": "sparite"
   },
+  "sparso": {
+    "text": "Hanno sparso il sale sulla strada.",
+    "zh": "他们在路上撒了盐。"
+  },
   "spaventare": {
     "text": "Mi hai spaventato!",
     "zh": "你吓着我了！",
@@ -20128,6 +21689,14 @@
     "text": "Vorrei spedire questo pacco in Cina.",
     "zh": "我想把这个包裹寄到中国。"
   },
+  "spedisco": {
+    "text": "Spedisco il pacco domani.",
+    "zh": "我明天寄包裹。"
+  },
+  "spegne": {
+    "text": "Chi spegne il forno?",
+    "zh": "谁关烤箱？"
+  },
   "spegnere": {
     "text": "Ho spento il telefono.",
     "zh": "我关了手机。",
@@ -20146,14 +21715,39 @@
     "zh": "你花了多少钱？",
     "form": "speso"
   },
+  "spengo": {
+    "text": "Spengo la luce e dormo.",
+    "zh": "我关灯睡觉。"
+  },
+  "spengono": {
+    "text": "I pompieri spengono l'incendio.",
+    "zh": "消防员灭火。"
+  },
+  "spense": {
+    "text": "Spense la luce e uscì.",
+    "zh": "他关灯出去了。"
+  },
   "spento": {
     "text": "Il telefono è spento.",
-    "zh": "手机关机了。"
+    "zh": "手机关机了。",
+    "other": [
+      {
+        "for": [
+          "动. 关掉（spegnere 的过去分词，用 avere）"
+        ],
+        "text": "Hai spento il gas?",
+        "zh": "你关煤气了吗？"
+      }
+    ]
   },
   "sperare": {
     "text": "Spero di rivederti presto.",
     "zh": "我希望很快再见到你。",
     "form": "spero"
+  },
+  "speso": {
+    "text": "Ho speso troppo.",
+    "zh": "我花太多了。"
   },
   "spesso": {
     "text": "Vado spesso a teatro.",
@@ -20168,6 +21762,10 @@
     "text": "Non spingete, c'è posto per tutti.",
     "zh": "别挤，人人都有位子。",
     "form": "spingete"
+  },
+  "spinto": {
+    "text": "Qualcuno mi ha spinto.",
+    "zh": "有人推了我。"
   },
   "spiritoso": {
     "text": "Mio zio è simpatico e spiritoso.",
@@ -20234,6 +21832,10 @@
     "text": "Era tutto squisito!",
     "zh": "全都太好吃了！"
   },
+  "sta": {
+    "text": "La nonna sta meglio.",
+    "zh": "奶奶好些了。"
+  },
   "stabilire": {
     "text": "Dobbiamo stabilire una data.",
     "zh": "我们得定个日期。"
@@ -20252,9 +21854,17 @@
     "zh": "海边招季节工服务员。",
     "form": "stagionali"
   },
+  "stai": {
+    "text": "Come stai?",
+    "zh": "你好吗？"
+  },
   "stamattina": {
     "text": "Stamattina ho perso l'autobus.",
     "zh": "今天早上我没赶上公交车。"
+  },
+  "stammi": {
+    "text": "Stammi vicino.",
+    "zh": "待在我身边。"
   },
   "stampare": {
     "text": "Devo stampare il biglietto.",
@@ -20263,6 +21873,10 @@
   "stanco": {
     "text": "Sono stanco morto.",
     "zh": "我累死了。"
+  },
+  "stanno": {
+    "text": "I bambini stanno dormendo.",
+    "zh": "孩子们正在睡觉。"
   },
   "stanotte": {
     "text": "Stanotte non ho dormito.",
@@ -20299,9 +21913,21 @@
     "zh": "我一到春天就打喷嚏。",
     "form": "starnutisco"
   },
+  "starò": {
+    "text": "Starò a casa tutto il giorno.",
+    "zh": "我会在家待一整天。"
+  },
   "stasera": {
     "text": "Stasera ceniamo fuori.",
     "zh": "今晚我们在外面吃饭。"
+  },
+  "state": {
+    "text": "Come state?",
+    "zh": "你们好吗？"
+  },
+  "stato": {
+    "text": "Sono stato a Venezia.",
+    "zh": "我去过威尼斯。"
   },
   "stavolta": {
     "text": "Stavolta pago io.",
@@ -20322,9 +21948,29 @@
     "zh": "他向左打方向躲开了狗。",
     "form": "sterzato"
   },
+  "steso": {
+    "text": "Ho steso i panni.",
+    "zh": "我晾了衣服。"
+  },
+  "stessi": {
+    "text": "Se stessi bene, uscirei.",
+    "zh": "我要是身体好就出门。"
+  },
   "stesso": {
     "text": "Abbiamo lo stesso insegnante.",
     "zh": "我们的老师是同一位。"
+  },
+  "stette": {
+    "text": "Stette male per una settimana.",
+    "zh": "他病了一个星期。"
+  },
+  "stia": {
+    "text": "Stia tranquillo, è tutto a posto.",
+    "zh": "您放心，一切都好。"
+  },
+  "stiamo": {
+    "text": "Stiamo tutti bene.",
+    "zh": "我们都很好。"
   },
   "stimare": {
     "text": "Tutti stimano il nuovo direttore.",
@@ -20334,6 +21980,10 @@
   "stirare": {
     "text": "Devo stirare tre camicie.",
     "zh": "我得熨三件衬衫。"
+  },
+  "sto": {
+    "text": "Sto bene, grazie.",
+    "zh": "我很好，谢谢。"
   },
   "stonare": {
     "text": "Ha stonato una nota alta.",
@@ -20365,7 +22015,16 @@
   "stretto": {
     "text": "La strada è stretta.",
     "zh": "这条路很窄。",
-    "form": "stretta"
+    "form": "stretta",
+    "other": [
+      {
+        "for": [
+          "动. 握紧（stringere 的过去分词，用 avere）"
+        ],
+        "text": "Mi ha stretto la mano.",
+        "zh": "他和我握了手。"
+      }
+    ]
   },
   "stringendo": {
     "text": "La tensione cresce stringendo.",
@@ -20424,6 +22083,10 @@
     "text": "Scenda alla fermata successiva.",
     "zh": "您在下一站下车。",
     "form": "successiva"
+  },
+  "successo": {
+    "text": "Che cosa è successo?",
+    "zh": "发生什么事了？"
   },
   "suddividere": {
     "text": "La strada è suddivisa in tre corsie.",
@@ -20517,6 +22180,10 @@
     "zh": "过桥后右转。",
     "form": "svolta"
   },
+  "svolto": {
+    "text": "Ha svolto bene il suo lavoro.",
+    "zh": "他把工作做得很好。"
+  },
   "svuotare": {
     "text": "Svuota le tasche, per favore.",
     "zh": "请把口袋掏空。",
@@ -20603,6 +22270,22 @@
       "resto"
     ]
   },
+  "tenga": {
+    "text": "Tenga il resto.",
+    "zh": "不用找了。"
+  },
+  "tengo": {
+    "text": "Tengo io la borsa.",
+    "zh": "包我来拿。"
+  },
+  "tengono": {
+    "text": "Gli occhiali li tengono nel cassetto.",
+    "zh": "他们把眼镜放在抽屉里。"
+  },
+  "tenne": {
+    "text": "Tenne la lettera in mano.",
+    "zh": "他把信拿在手里。"
+  },
   "tentare": {
     "text": "Tentiamo ancora una volta.",
     "zh": "我们再试一次。",
@@ -20611,15 +22294,40 @@
   "tenuto": {
     "text": "La nota è tenuta.",
     "zh": "这个音要保持足时值。",
-    "form": "tenuta"
+    "form": "tenuta",
+    "other": [
+      {
+        "for": [
+          "动. 拿着；保留（tenere 的过去分词，用 avere）"
+        ],
+        "text": "Ho tenuto il biglietto.",
+        "zh": "我留着票。"
+      }
+    ]
   },
   "terribile": {
     "text": "Che tempo terribile!",
     "zh": "天气真糟糕！"
   },
+  "terrò": {
+    "text": "Ti terrò un posto.",
+    "zh": "我给你留个位子。"
+  },
+  "teso": {
+    "text": "Mi ha teso la mano.",
+    "zh": "他向我伸出手。"
+  },
   "testardo": {
     "text": "Mio padre è testardo come un mulo.",
     "zh": "我爸爸像头倔驴。"
+  },
+  "tiene": {
+    "text": "Dove tiene le chiavi?",
+    "zh": "您把钥匙放在哪儿？"
+  },
+  "tieni": {
+    "text": "Tieni le chiavi in tasca?",
+    "zh": "你把钥匙放在口袋里吗？"
   },
   "tiepido": {
     "text": "Lava la maglia in acqua tiepida.",
@@ -20652,6 +22360,10 @@
     "text": "Non toccare, è caldo!",
     "zh": "别碰，烫！"
   },
+  "toglie": {
+    "text": "Il cameriere toglie i piatti.",
+    "zh": "服务员撤盘子。"
+  },
   "togliere": {
     "text": "Togli le scarpe, per favore.",
     "zh": "请把鞋脱掉。",
@@ -20664,6 +22376,18 @@
   "togliere il casco": {
     "text": "Non togliere il casco al motociclista ferito.",
     "zh": "不要给受伤的摩托车手摘头盔。"
+  },
+  "tolgo": {
+    "text": "Tolgo le scarpe in casa.",
+    "zh": "我在家脱鞋。"
+  },
+  "tolse": {
+    "text": "Si tolse il mantello.",
+    "zh": "他脱下斗篷。"
+  },
+  "tolto": {
+    "text": "Ha tolto il cappello.",
+    "zh": "他摘了帽子。"
   },
   "tornare": {
     "text": "Quando torni a casa?",
@@ -20695,6 +22419,26 @@
     "text": "Non tradirei mai un amico.",
     "zh": "我绝不会背叛朋友。",
     "form": "tradirei"
+  },
+  "tradotto": {
+    "text": "Ho tradotto la lettera.",
+    "zh": "我翻译了这封信。"
+  },
+  "traduce": {
+    "text": "Chi traduce il contratto?",
+    "zh": "谁翻译合同？"
+  },
+  "traducendo": {
+    "text": "Sto traducendo un articolo.",
+    "zh": "我在翻译一篇文章。"
+  },
+  "traduceva": {
+    "text": "Lavorava qui e traduceva i contratti.",
+    "zh": "他在这里工作，翻译合同。"
+  },
+  "traduco": {
+    "text": "Traduco dal cinese all'italiano.",
+    "zh": "我从中文译成意大利语。"
   },
   "tradurre": {
     "text": "Traduci questa frase in cinese.",
@@ -20748,6 +22492,10 @@
     "text": "Traslochiamo a fine mese.",
     "zh": "我们月底搬家。",
     "form": "traslochiamo"
+  },
+  "trasmesso": {
+    "text": "La radio ha trasmesso la notizia.",
+    "zh": "电台播了这条消息。"
   },
   "trasparente": {
     "text": "Il parabrezza deve essere pulito e trasparente.",
@@ -20867,6 +22615,14 @@
     "zh": "严寒冻死了植物。",
     "form": "ucciso"
   },
+  "uccise": {
+    "text": "L'eroe uccise il drago.",
+    "zh": "英雄杀死了龙。"
+  },
+  "ucciso": {
+    "text": "Il gatto ha ucciso un topo.",
+    "zh": "猫咬死了一只老鼠。"
+  },
   "ufficiale": {
     "text": "La notizia non è ancora ufficiale.",
     "zh": "消息还没有正式公布。"
@@ -20934,10 +22690,18 @@
     "zh": "这台机器怎么用？",
     "form": "usa"
   },
+  "usciamo": {
+    "text": "Stasera non usciamo.",
+    "zh": "今晚我们不出门。"
+  },
   "uscire": {
     "text": "Stasera esco con Paolo.",
     "zh": "今晚我和保罗出去。",
     "form": "esco"
+  },
+  "uscite": {
+    "text": "Uscite anche stasera?",
+    "zh": "你们今晚也出门吗？"
   },
   "usurato": {
     "text": "Cambia i pneumatici usurati.",
@@ -20952,6 +22716,10 @@
     "text": "Si può utilizzare solo una volta.",
     "zh": "只能用一次。"
   },
+  "va": {
+    "text": "Il treno va a Torino.",
+    "zh": "这趟火车去都灵。"
+  },
   "va bene": {
     "text": "Va bene, ti aspetto qui.",
     "zh": "好的，我在这里等你。"
@@ -20963,6 +22731,22 @@
       "ci",
       "vaccinati"
     ]
+  },
+  "vada": {
+    "text": "Vada sempre dritto.",
+    "zh": "您一直往前走。"
+  },
+  "vadano": {
+    "text": "Bisogna che vadano dal medico.",
+    "zh": "他们得去看医生。"
+  },
+  "vado": {
+    "text": "Vado al lavoro in bici.",
+    "zh": "我骑车上班。"
+  },
+  "vai": {
+    "text": "Dove vai?",
+    "zh": "你去哪儿？"
   },
   "valere la pena": {
     "text": "Vale la pena di provare.",
@@ -20977,6 +22761,15 @@
     "text": "Il documento è valido per cinque anni.",
     "zh": "证件五年有效。"
   },
+  "valso": {
+    "text": "Ne è valsa la pena.",
+    "zh": "这很值得。",
+    "form": "valsa"
+  },
+  "vanno": {
+    "text": "I miei vanno in montagna.",
+    "zh": "我爸妈去山里。"
+  },
   "vantarsi": {
     "text": "Si vanta sempre dei suoi voti.",
     "zh": "他总吹嘘自己的分数。",
@@ -20986,6 +22779,10 @@
     "text": "Ne abbiamo parlato varie volte.",
     "zh": "我们谈过好几次了。",
     "form": "varie"
+  },
+  "vattene": {
+    "text": "Vattene, sono stufo!",
+    "zh": "走开，我受够了！"
   },
   "vecchio": {
     "text": "Questa è una vecchia foto.",
@@ -21001,6 +22798,18 @@
     "text": "Mia zia è vedova da cinque anni.",
     "zh": "我姑姑丧偶五年了。",
     "form": "vedova"
+  },
+  "vedrai": {
+    "text": "Vedrai che ti piace.",
+    "zh": "你会喜欢的，等着瞧。"
+  },
+  "vedremo": {
+    "text": "Vedremo cosa succede.",
+    "zh": "看会发生什么吧。"
+  },
+  "vedrò": {
+    "text": "La vedrò stasera.",
+    "zh": "我今晚会见到她。"
   },
   "vegetariano": {
     "text": "Avete piatti vegetariani?",
@@ -21028,14 +22837,50 @@
     "text": "Venerdì sera usciamo.",
     "zh": "星期五晚上我们出去玩。"
   },
+  "venga": {
+    "text": "Venga, si accomodi.",
+    "zh": "您请进，请坐。"
+  },
+  "vengano": {
+    "text": "Spero che vengano tutti.",
+    "zh": "希望大家都来。"
+  },
+  "vengo": {
+    "text": "Vengo anch'io.",
+    "zh": "我也来。"
+  },
+  "vengono": {
+    "text": "Gli zii vengono a cena.",
+    "zh": "叔叔婶婶来吃晚饭。"
+  },
+  "veniamo": {
+    "text": "Veniamo dalla Cina.",
+    "zh": "我们来自中国。"
+  },
   "venire": {
     "text": "Vieni con noi al cinema?",
     "zh": "你和我们一起去看电影吗？",
     "form": "vieni"
   },
+  "venite": {
+    "text": "A che ora venite?",
+    "zh": "你们几点来？"
+  },
+  "venne": {
+    "text": "Un giorno venne un vecchio.",
+    "zh": "一天来了一位老人。"
+  },
+  "vennero": {
+    "text": "Vennero da tutta l'Europa.",
+    "zh": "他们从全欧洲赶来。"
+  },
   "venti": {
     "text": "Il biglietto costa venti euro.",
     "zh": "票价二十欧元。"
+  },
+  "venuto": {
+    "text": "Perché non sei venuto?",
+    "zh": "你为什么没来？"
   },
   "verde": {
     "text": "Ha gli occhi verdi.",
@@ -21055,6 +22900,26 @@
   "vero": {
     "text": "È vero o falso?",
     "zh": "是真的还是假的？"
+  },
+  "verrai": {
+    "text": "Verrai al mio matrimonio?",
+    "zh": "你会来参加我的婚礼吗？"
+  },
+  "verranno": {
+    "text": "Verranno tutti gli amici.",
+    "zh": "朋友们都会来。"
+  },
+  "verrei": {
+    "text": "Verrei, ma devo lavorare.",
+    "zh": "我想来，但得上班。"
+  },
+  "verrà": {
+    "text": "Verrà anche tua sorella?",
+    "zh": "你妹妹也会来吗？"
+  },
+  "verrò": {
+    "text": "Verrò a trovarti.",
+    "zh": "我会来看你。"
   },
   "versare": {
     "text": "Ho versato cento euro sul conto.",
@@ -21084,6 +22949,26 @@
     "zh": "车站很近。",
     "form": "vicina"
   },
+  "vide": {
+    "text": "La ragazza vide il principe.",
+    "zh": "姑娘看见了王子。"
+  },
+  "videro": {
+    "text": "I marinai videro la terra.",
+    "zh": "水手们看见了陆地。"
+  },
+  "vidi": {
+    "text": "Vidi una luce nel bosco.",
+    "zh": "我在树林里看见一道光。"
+  },
+  "viene": {
+    "text": "Da dove viene Lei?",
+    "zh": "您从哪儿来？"
+  },
+  "vieni": {
+    "text": "Vieni alla festa?",
+    "zh": "你来参加聚会吗？"
+  },
   "vietare": {
     "text": "La legge vieta di fumare qui.",
     "zh": "法律禁止在这里吸烟。",
@@ -21102,6 +22987,14 @@
     "zh": "我们赢了！",
     "form": "vinto"
   },
+  "vinse": {
+    "text": "Vinse il premio due volte.",
+    "zh": "他两次获奖。"
+  },
+  "vinto": {
+    "text": "Chi ha vinto la partita?",
+    "zh": "谁赢了比赛？"
+  },
   "viola": {
     "text": "I fiori viola profumano.",
     "zh": "紫色的花很香。"
@@ -21110,6 +23003,22 @@
     "text": "Visitiamo il Colosseo.",
     "zh": "我们参观斗兽场。",
     "form": "visitiamo"
+  },
+  "visse": {
+    "text": "Leonardo visse a lungo a Milano.",
+    "zh": "达·芬奇在米兰住了很久。"
+  },
+  "vissero": {
+    "text": "E vissero felici e contenti.",
+    "zh": "从此他们过着幸福的生活。"
+  },
+  "vissuto": {
+    "text": "Ho vissuto a Roma due anni.",
+    "zh": "我在罗马住了两年。"
+  },
+  "visto": {
+    "text": "Hai visto le mie chiavi?",
+    "zh": "你看见我的钥匙了吗？"
   },
   "vivace": {
     "text": "È un bambino molto vivace.",
@@ -21138,6 +23047,30 @@
     "zh": "幸好大家都活着。",
     "form": "vivi"
   },
+  "vivrò": {
+    "text": "Vivrò in Italia per un anno.",
+    "zh": "我将在意大利生活一年。"
+  },
+  "voglia": {
+    "text": "Penso che voglia restare.",
+    "zh": "我想他要留下。"
+  },
+  "vogliamo": {
+    "text": "Vogliamo un tavolo fuori.",
+    "zh": "我们想要外面的桌子。"
+  },
+  "vogliano": {
+    "text": "Sembra che vogliano vendere.",
+    "zh": "他们好像想卖。"
+  },
+  "voglio": {
+    "text": "Voglio imparare a nuotare.",
+    "zh": "我想学游泳。"
+  },
+  "vogliono": {
+    "text": "I miei amici vogliono restare.",
+    "zh": "我的朋友们想留下。"
+  },
   "voi": {
     "text": "Voi venite alla festa?",
     "zh": "你们来参加聚会吗？"
@@ -21156,6 +23089,22 @@
     "zh": "你想喝咖啡吗？",
     "form": "vuoi"
   },
+  "volessi": {
+    "text": "Se volessi, potresti farlo.",
+    "zh": "你要是想做就能做到。"
+  },
+  "volete": {
+    "text": "Volete qualcosa da bere?",
+    "zh": "你们想喝点什么吗？"
+  },
+  "volle": {
+    "text": "Il papa volle una nuova chiesa.",
+    "zh": "教皇想要一座新教堂。"
+  },
+  "vollero": {
+    "text": "I cittadini vollero la pace.",
+    "zh": "市民想要和平。"
+  },
   "voltare pagina": {
     "text": "Chi mi aiuta a voltare pagina?",
     "zh": "谁帮我翻谱？"
@@ -21169,6 +23118,34 @@
     "zh": "他吐了一夜。",
     "form": "vomitato"
   },
+  "vorrebbe": {
+    "text": "Mia madre vorrebbe parlarti.",
+    "zh": "我妈妈想和你谈谈。"
+  },
+  "vorrebbero": {
+    "text": "I miei vorrebbero conoscerti.",
+    "zh": "我爸妈想认识你。"
+  },
+  "vorrei": {
+    "text": "Vorrei un biglietto per Roma.",
+    "zh": "我想买一张去罗马的票。"
+  },
+  "vorremmo": {
+    "text": "Vorremmo prenotare una camera.",
+    "zh": "我们想订一间房。"
+  },
+  "vorresti": {
+    "text": "Vorresti uscire con me?",
+    "zh": "你愿意和我出去吗？"
+  },
+  "vorrà": {
+    "text": "Vorrà sapere il prezzo.",
+    "zh": "他会想知道价格。"
+  },
+  "vorrò": {
+    "text": "Quando vorrò un consiglio, ti chiamerò.",
+    "zh": "我想要建议时会给你打电话。"
+  },
   "vostro": {
     "text": "La vostra casa è bellissima.",
     "zh": "你们的家漂亮极了。",
@@ -21178,6 +23155,14 @@
     "text": "Domenica si vota.",
     "zh": "星期天投票。",
     "form": "vota"
+  },
+  "vuoi": {
+    "text": "Vuoi un caffè?",
+    "zh": "你想喝咖啡吗？"
+  },
+  "vuole": {
+    "text": "Vuole lo scontrino?",
+    "zh": "您要小票吗？"
   },
   "vuoto": {
     "text": "Il frigorifero è vuoto.",
@@ -21191,5 +23176,9 @@
     "text": "Zoppica da quando è caduto.",
     "zh": "他摔倒后走路一瘸一拐。",
     "form": "zoppica"
+  },
+  "è": {
+    "text": "Oggi è domenica.",
+    "zh": "今天是星期天。"
   }
 }

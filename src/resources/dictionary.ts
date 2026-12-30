@@ -9990,6 +9990,17 @@ const italianDicts: DictionaryResource[] = [
     languageCategory: 'it',
   },
   {
+    id: 'italian-verb-forms',
+    name: '意大利语动词变化',
+    description: '最常用的动词里要单独记的形式：现在时、过去分词（注明用 essere 还是 avere）、将来时、条件式、虚拟式、远过去时，每个形式有例句',
+    category: '意大利语学习',
+    tags: ['动词变化'],
+    url: '/dicts/Italian_Verb_Forms.json',
+    length: 472,
+    language: 'it',
+    languageCategory: 'it',
+  },
+  {
     id: 'italian-driving',
     name: '意大利语驾照理论',
     description: '备考意大利驾照理论考试：标志、路口、车况、处罚、急救的六百多个词，用公开的练习题核对过用词，每个词有例句',
