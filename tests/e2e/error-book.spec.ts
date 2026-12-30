@@ -324,6 +324,18 @@ test('offers no practice without a word to practice', async ({ page }) => {
   await expect(startButton(page)).toBeDisabled()
 })
 
+test('a word that its dictionary no longer has says so, and one with a new name keeps its records', async ({ page }) => {
+  await openErrorBook(page, [
+    { word: 'Array.observe()', dict: 'jsArray', wrongCount: 2 },
+    { word: 'trimRight()', dict: 'jsString', wrongCount: 1 },
+  ])
+  const removed = page.getByRole('listitem').filter({ hasText: 'Array.observe()' })
+  await expect(removed).toContainText('词典里已经没有这个词')
+  await expect(page.getByRole('listitem').filter({ hasText: 'trimEnd()' })).toContainText('只去掉末尾的空白')
+  await removed.getByRole('button').first().click()
+  await expect(page.getByRole('dialog')).toContainText('词典里已经没有这个词')
+})
+
 test('says so when the browser does not let the page read the mistakes', async ({ page }) => {
   await page.addInitScript(() => {
     IDBFactory.prototype.open = () => {

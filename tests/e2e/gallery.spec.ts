@@ -121,8 +121,8 @@ test('opens a next volume that is finished as well at its first chapter', async 
 })
 
 test('offers no next volume where the set has no order', async ({ page }) => {
-  await setStorage(page, { currentDict: 'jsArray', currentChapter: 1 })
-  await addFinishedChapters(page, chapters('jsArray', 2, 1000))
+  await setStorage(page, { currentDict: 'jsArray', currentChapter: 2 })
+  await addFinishedChapters(page, chapters('jsArray', 3, 1000))
   await expect(recent(page).getByRole('button', { name: 'JavaScript Array 再练一遍' })).toBeVisible()
   await page.getByRole('button', { name: /^JavaScript Array，/ }).click()
   await expect(dialog(page).getByRole('button', { name: '再练一遍' })).toBeVisible()

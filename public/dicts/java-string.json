@@ -34,7 +34,7 @@
   { "name": "codePointAt()", "trans": ["返回指定下标处的 Unicode 码点，能正确处理表情"] },
   { "name": "startsWith()", "trans": ["判断是否以指定的前缀开头，可指定起始下标"] },
   { "name": "codePoints()", "trans": ["返回由 Unicode 码点组成的流，一个表情只算一个"] },
-  { "name": "subSequence()", "trans": ["截取一段，返回字符序列类型 CharSequence"] },
+  { "name": "subSequence()", "trans": ["截取一段，返回只读的字符序列，不是字符串类型"] },
   { "name": "substring()", "trans": ["截取从开始下标到结束下标（不含）的一段，返回新字符串"] },
   { "name": "indent()", "trans": ["给每一行开头增加或减少指定个数的空格（Java 12）"] },
   { "name": "toCharArray()", "trans": ["把内容转换成新的字符数组"] },

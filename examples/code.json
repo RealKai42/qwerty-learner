@@ -25674,6 +25674,22 @@
     "k": "diff",
     "m": "abstract须重写，virtual可重写"
   },
+  "csharpKeywords\tand": {
+    "text": "if (age is >= 13 and <= 19) Console.WriteLine(\"teen\");",
+    "zh": "年龄在 13 到 19 之间时输出",
+    "c": [
+      [
+        "is > 0 and < 10",
+        "两个都符合"
+      ],
+      [
+        "a && b",
+        "普通的布尔运算"
+      ]
+    ],
+    "k": "diff",
+    "m": "用在模式里，不能代替 &&"
+  },
   "csharpKeywords\tas": {
     "text": "var button = sender as Button;",
     "zh": "尝试将 sender 转为 Button，失败得 null",
@@ -25689,6 +25705,38 @@
     ],
     "k": "diff",
     "m": "失败得null不抛异常；强转会抛"
+  },
+  "csharpKeywords\tasync": {
+    "text": "async Task<string> LoadAsync() { return await client.GetStringAsync(url); }",
+    "zh": "定义一个下载网页内容的异步方法",
+    "c": [
+      [
+        "async Task RunAsync()",
+        "没有结果"
+      ],
+      [
+        "async Task<int> GetAsync()",
+        "有结果"
+      ]
+    ],
+    "k": "use",
+    "m": "方法名习惯以 Async 结尾"
+  },
+  "csharpKeywords\tawait": {
+    "text": "string text = await File.ReadAllTextAsync(path);",
+    "zh": "等文件读完，得到全部文字",
+    "c": [
+      [
+        "await task",
+        "等待完成"
+      ],
+      [
+        "await Task.WhenAll(tasks)",
+        "等待全部完成"
+      ]
+    ],
+    "k": "use",
+    "m": "不要用 .Result 代替，可能死锁"
   },
   "csharpKeywords\tbase": {
     "text": "public Dog(string name) : base(name) { }",
@@ -25958,6 +26006,22 @@
     "k": "use",
     "m": "二进制浮点有误差，金额用decimal"
   },
+  "csharpKeywords\tdynamic": {
+    "text": "dynamic item = GetItem(); Console.WriteLine(item.Name);",
+    "zh": "运行时才查找对象有没有这个属性",
+    "c": [
+      [
+        "dynamic x = 1;",
+        "运行时决定"
+      ],
+      [
+        "var x = 1;",
+        "编译时决定"
+      ]
+    ],
+    "k": "diff",
+    "m": "写错成员名，运行时才会报错"
+  },
   "csharpKeywords\telse": {
     "text": "if (score >= 60) Pass(); else Fail();",
     "zh": "及格则调用 Pass，否则调用 Fail",
@@ -26062,6 +26126,38 @@
     "k": "use",
     "m": "0和null不能当false用"
   },
+  "csharpKeywords\tfield": {
+    "text": "public string Name { get; set => field = value.Trim(); }",
+    "zh": "保存前先去掉首尾空白，不用另外声明变量",
+    "c": [
+      [
+        "set => field = value;",
+        "直接保存"
+      ],
+      [
+        "get => field ?? \"\";",
+        "读取时给默认值"
+      ]
+    ],
+    "k": "use",
+    "m": "C# 14 起可用"
+  },
+  "csharpKeywords\tfile": {
+    "text": "file class Helper { }",
+    "zh": "声明只在这个源文件里使用的辅助类",
+    "c": [
+      [
+        "file class A",
+        "只在本文件"
+      ],
+      [
+        "internal class A",
+        "同一个程序集"
+      ]
+    ],
+    "k": "use",
+    "m": "不同文件里可以有同名的类"
+  },
   "csharpKeywords\tfinally": {
     "text": "try { Work(); } finally { stream.Dispose(); }",
     "zh": "无论 Work 是否抛异常，最后都释放流",
@@ -26142,6 +26238,38 @@
     "k": "use",
     "m": "遍历List时增删元素会抛异常"
   },
+  "csharpKeywords\tget": {
+    "text": "public double Area { get { return Width * Height; } }",
+    "zh": "读取面积时，由宽和高算出来",
+    "c": [
+      [
+        "{ get; }",
+        "只读属性"
+      ],
+      [
+        "{ get; private set; }",
+        "外部只读"
+      ]
+    ],
+    "k": "use",
+    "m": "简单的可以写成 => 表达式"
+  },
+  "csharpKeywords\tglobal": {
+    "text": "global using System.Text;",
+    "zh": "让整个项目都能使用这个命名空间",
+    "c": [
+      [
+        "global using System;",
+        "全项目引入"
+      ],
+      [
+        "global::System",
+        "从最外层找"
+      ]
+    ],
+    "k": "use",
+    "m": "要写在文件里其他 using 的前面"
+  },
   "csharpKeywords\tgoto": {
     "text": "switch (n) { case 1: goto case 2; case 2: Run(); break; }",
     "zh": "从 case 1 显式跳转到 case 2 继续执行",
@@ -26213,6 +26341,22 @@
     ],
     "k": "use",
     "m": "多义：遍历、只读引用、逆变、LINQ"
+  },
+  "csharpKeywords\tinit": {
+    "text": "public string Name { get; init; }",
+    "zh": "声明一个创建后不能再改的属性",
+    "c": [
+      [
+        "{ get; init; }",
+        "创建时可赋值"
+      ],
+      [
+        "{ get; set; }",
+        "随时可赋值"
+      ]
+    ],
+    "k": "split",
+    "m": "initialize 初始化的缩写"
   },
   "csharpKeywords\tint": {
     "text": "int count = int.Parse(\"42\");",
@@ -26314,6 +26458,22 @@
     "k": "use",
     "m": "int相乘先溢出，再赋long也没用"
   },
+  "csharpKeywords\tnameof": {
+    "text": "throw new ArgumentNullException(nameof(user));",
+    "zh": "抛出异常，并写明是哪个参数为空",
+    "c": [
+      [
+        "nameof(user)",
+        "得到 \"user\""
+      ],
+      [
+        "nameof(User.Name)",
+        "得到 \"Name\""
+      ]
+    ],
+    "k": "use",
+    "m": "改名时会一起更新，不怕写错"
+  },
   "csharpKeywords\tnamespace": {
     "text": "namespace MyApp.Services;",
     "zh": "用文件范围语法声明当前文件的命名空间",
@@ -26353,6 +26513,22 @@
     ],
     "k": "diff",
     "m": "new隐藏成员无多态，override有"
+  },
+  "csharpKeywords\tnot": {
+    "text": "if (user is not null) Greet(user);",
+    "zh": "用户不为空时才打招呼",
+    "c": [
+      [
+        "is not null",
+        "不为空"
+      ],
+      [
+        "is not string",
+        "不是这个类型"
+      ]
+    ],
+    "k": "use",
+    "m": "判断非空的推荐写法"
   },
   "csharpKeywords\tnull": {
     "text": "string? name = null;",
@@ -26402,6 +26578,22 @@
     "k": "use",
     "m": "重载==应同时重写Equals和哈希"
   },
+  "csharpKeywords\tor": {
+    "text": "if (key is 'y' or 'Y') Save();",
+    "zh": "按下 y，不论大小写，都保存",
+    "c": [
+      [
+        "is 'y' or 'Y'",
+        "符合一个就行"
+      ],
+      [
+        "a || b",
+        "普通的布尔运算"
+      ]
+    ],
+    "k": "diff",
+    "m": "用在模式里，不能代替 ||"
+  },
   "csharpKeywords\tout": {
     "text": "if (int.TryParse(input, out int value)) Use(value);",
     "zh": "解析成功时通过 out 参数取得整数并使用",
@@ -26449,6 +26641,22 @@
     ],
     "k": "use",
     "m": "params须放最后且只能有一个"
+  },
+  "csharpKeywords\tpartial": {
+    "text": "public partial class MainWindow { }",
+    "zh": "声明这个类的一部分，其余写在别的文件",
+    "c": [
+      [
+        "partial class A",
+        "分开写类"
+      ],
+      [
+        "partial void OnLoad();",
+        "分开写方法"
+      ]
+    ],
+    "k": "use",
+    "m": "每个部分都要写上它"
   },
   "csharpKeywords\tprivate": {
     "text": "private int _count;",
@@ -26522,6 +26730,22 @@
     "k": "use",
     "m": "仅引用不可改，列表内容仍可变"
   },
+  "csharpKeywords\trecord": {
+    "text": "public record Person(string Name, int Age);",
+    "zh": "一行声明一个有名字和年龄的数据类型",
+    "c": [
+      [
+        "record struct Point(int X)",
+        "值类型的写法"
+      ],
+      [
+        "p with { Age = 20 }",
+        "复制并修改"
+      ]
+    ],
+    "k": "use",
+    "m": "自动生成比较和输出文字的方法"
+  },
   "csharpKeywords\tref": {
     "text": "void Inc(ref int x) => x++;",
     "zh": "按引用传参，使自增结果影响调用方变量",
@@ -26537,6 +26761,22 @@
     ],
     "k": "diff",
     "m": "ref实参须先赋值，out不需要"
+  },
+  "csharpKeywords\trequired": {
+    "text": "public required string Email { get; init; }",
+    "zh": "创建对象时必须填写邮箱",
+    "c": [
+      [
+        "required string Name",
+        "必须赋值"
+      ],
+      [
+        "[SetsRequiredMembers]",
+        "构造函数已赋值"
+      ]
+    ],
+    "k": "use",
+    "m": "没有赋值就不能通过编译"
   },
   "csharpKeywords\treturn": {
     "text": "int Square(int x) { return x * x; }",
@@ -26585,6 +26825,22 @@
     ],
     "k": "use",
     "m": "修饰成员时须与override连用"
+  },
+  "csharpKeywords\tset": {
+    "text": "public int Age { get => age; set => age = Math.Max(0, value); }",
+    "zh": "赋值时不允许年龄小于 0",
+    "c": [
+      [
+        "{ get; set; }",
+        "可读可写"
+      ],
+      [
+        "{ get; private set; }",
+        "外部只读"
+      ]
+    ],
+    "k": "use",
+    "m": "要赋的值在 value 里"
   },
   "csharpKeywords\tshort": {
     "text": "short port = 8080;",
@@ -26886,6 +27142,22 @@
     "k": "use",
     "m": "using声明到作用域末尾才Dispose"
   },
+  "csharpKeywords\tvalue": {
+    "text": "set { name = value ?? throw new ArgumentNullException(); }",
+    "zh": "传进来的内容为空时抛出异常",
+    "c": [
+      [
+        "set => name = value;",
+        "直接保存"
+      ],
+      [
+        "value.Trim()",
+        "先整理再保存"
+      ]
+    ],
+    "k": "use",
+    "m": "只在 set、init 和事件访问器里有"
+  },
   "csharpKeywords\tvar": {
     "text": "var users = new Dictionary<int, string>();",
     "zh": "由编译器推断 users 为字典类型",
@@ -26950,6 +27222,38 @@
     "k": "use",
     "m": "不保证i++等复合操作原子性"
   },
+  "csharpKeywords\twhen": {
+    "text": "catch (HttpRequestException e) when (e.StatusCode == HttpStatusCode.NotFound) { return null; }",
+    "zh": "只处理 404 的情况，其他异常照常抛出",
+    "c": [
+      [
+        "case int n when n > 0:",
+        "给分支加条件"
+      ],
+      [
+        "catch (E e) when (cond)",
+        "给捕获加条件"
+      ]
+    ],
+    "k": "use",
+    "m": "条件不成立时，继续找下一个分支"
+  },
+  "csharpKeywords\twhere": {
+    "text": "T Create<T>() where T : new() => new T();",
+    "zh": "要求类型有无参数的构造函数",
+    "c": [
+      [
+        "where T : class",
+        "必须是引用类型"
+      ],
+      [
+        "where x > 0",
+        "在查询里筛选"
+      ]
+    ],
+    "k": "use",
+    "m": "几个约束之间用逗号分开"
+  },
   "csharpKeywords\twhile": {
     "text": "while (queue.Count > 0) Process(queue.Dequeue());",
     "zh": "队列非空时持续出队并处理",
@@ -26965,6 +27269,38 @@
     ],
     "k": "diff",
     "m": "do-while至少执行一次，while可零次"
+  },
+  "csharpKeywords\twith": {
+    "text": "var older = person with { Age = person.Age + 1 };",
+    "zh": "复制一份，只把年龄加一",
+    "c": [
+      [
+        "p with { Name = \"Li\" }",
+        "改一个属性"
+      ],
+      [
+        "p with { }",
+        "原样复制"
+      ]
+    ],
+    "k": "use",
+    "m": "用于 record 和结构，原对象不变"
+  },
+  "csharpKeywords\tyield": {
+    "text": "IEnumerable<int> Evens(int max) { for (int i = 0; i <= max; i += 2) yield return i; }",
+    "zh": "逐个给出不超过上限的偶数",
+    "c": [
+      [
+        "yield return x;",
+        "给出一个元素"
+      ],
+      [
+        "yield break;",
+        "提前结束"
+      ]
+    ],
+    "k": "use",
+    "m": "用到下一个时，才继续往下执行"
   },
   "csharpList\tAdd()": {
     "text": "var names = new List<string>(); names.Add(\"Alice\");",
@@ -27125,6 +27461,22 @@
     ],
     "k": "diff",
     "m": "List用Count，数组用Length"
+  },
+  "csharpList\tEnsureCapacity()": {
+    "text": "users.EnsureCapacity(users.Count + batch.Length);",
+    "zh": "添加一批用户之前，先留出足够的空间",
+    "c": [
+      [
+        "EnsureCapacity(1000)",
+        "至少放一千个"
+      ],
+      [
+        "new List<int>(1000)",
+        "创建时指定"
+      ]
+    ],
+    "k": "split",
+    "m": "ensure 保证 + capacity 容量"
   },
   "csharpList\tEquals()": {
     "text": "bool same = listA.Equals(listB);",
@@ -27370,6 +27722,26 @@
     "k": "use",
     "m": "批量插入优于循环Insert"
   },
+  "csharpList\tItem[]": {
+    "text": "var list = new List<int> { 1, 2, 3 }; list[0] = list[2];",
+    "zh": "用索引器读取第三个元素并赋给第一个元素",
+    "c": [
+      [
+        "list[0]",
+        "首个元素"
+      ],
+      [
+        "list[^1]",
+        "末尾元素"
+      ],
+      [
+        "list[i] = v",
+        "修改元素"
+      ]
+    ],
+    "k": "use",
+    "m": "越界抛ArgumentOutOfRangeException"
+  },
   "csharpList\tLastIndexOf()": {
     "text": "int last = numbers.LastIndexOf(3);",
     "zh": "查找数值 3 最后一次出现的索引",
@@ -27385,22 +27757,6 @@
     ],
     "k": "use",
     "m": "倒序查找，返回索引仍从头计"
-  },
-  "csharpList\tMemberwiseClone()": {
-    "text": "public Node Copy() => (Node)this.MemberwiseClone();",
-    "zh": "在类内部创建当前对象的浅表副本",
-    "c": [
-      [
-        "MemberwiseClone()",
-        "浅复制对象"
-      ],
-      [
-        "(T)MemberwiseClone()",
-        "复制后强转"
-      ]
-    ],
-    "k": "use",
-    "m": "protected方法，引用字段仍共享"
   },
   "csharpList\tRemove()": {
     "text": "bool removed = names.Remove(\"Bob\");",
@@ -27434,6 +27790,38 @@
     "k": "use",
     "m": "返回删除个数；勿在foreach中删"
   },
+  "csharpList\tRemoveAt()": {
+    "text": "tasks.RemoveAt(tasks.Count - 1);",
+    "zh": "删除最后一个任务",
+    "c": [
+      [
+        "list.RemoveAt(0)",
+        "按下标删除"
+      ],
+      [
+        "list.Remove(item)",
+        "按内容删除"
+      ]
+    ],
+    "k": "diff",
+    "m": "at 表示位置，参数是下标"
+  },
+  "csharpList\tRemoveRange()": {
+    "text": "history.RemoveRange(0, history.Count - 100);",
+    "zh": "删掉旧的记录，只留最近 100 条",
+    "c": [
+      [
+        "list.RemoveRange(i, count)",
+        "删除一段"
+      ],
+      [
+        "list.RemoveAt(i)",
+        "删除一个"
+      ]
+    ],
+    "k": "use",
+    "m": "第二个参数是个数，不是结束下标"
+  },
   "csharpList\tReverse()": {
     "text": "numbers.Reverse(1, 3);",
     "zh": "原地反转从索引 1 起的 3 个元素",
@@ -27449,6 +27837,22 @@
     ],
     "k": "diff",
     "m": "原地反转返回void；LINQ版返回新序列"
+  },
+  "csharpList\tSlice()": {
+    "text": "var page = items.Slice(20, 10);",
+    "zh": "从第 21 项起取 10 项",
+    "c": [
+      [
+        "list.Slice(i, count)",
+        "取一段"
+      ],
+      [
+        "list[2..5]",
+        "用范围写法"
+      ]
+    ],
+    "k": "use",
+    "m": "有了它，列表才能用 [2..5] 的写法"
   },
   "csharpList\tSort()": {
     "text": "users.Sort((a, b) => a.Age.CompareTo(b.Age));",
@@ -27529,26 +27933,6 @@
     ],
     "k": "use",
     "m": "空列表返回true"
-  },
-  "csharpList\titem[]": {
-    "text": "var list = new List<int> { 1, 2, 3 }; list[0] = list[2];",
-    "zh": "用索引器读取第三个元素并赋给第一个元素",
-    "c": [
-      [
-        "list[0]",
-        "首个元素"
-      ],
-      [
-        "list[^1]",
-        "末尾元素"
-      ],
-      [
-        "list[i] = v",
-        "修改元素"
-      ]
-    ],
-    "k": "use",
-    "m": "越界抛ArgumentOutOfRangeException"
   },
   "csharpString\tClone()": {
     "text": "object copy = text.Clone();",
@@ -27742,21 +28126,21 @@
     "k": "use",
     "m": "默认序号比较，区分大小写"
   },
-  "csharpString\tCopy(string)": {
-    "text": "string copy = string.Copy(original); // obsolete since .NET Core 3.0",
-    "zh": "创建 original 的新副本实例，该方法已过时",
+  "csharpString\tContains(string, StringComparison)": {
+    "text": "if (title.Contains(\"sale\", StringComparison.OrdinalIgnoreCase)) Highlight();",
+    "zh": "标题含有 sale，不论大小写，都突出显示",
     "c": [
       [
-        "string.Copy(s)",
-        "复制字符串"
+        "StringComparison.Ordinal",
+        "按编码值比较"
       ],
       [
-        "string b = s;",
-        "直接赋值"
+        "OrdinalIgnoreCase",
+        "忽略大小写"
       ]
     ],
     "k": "use",
-    "m": "已过时；字符串不可变，直接赋值"
+    "m": "不用先转成小写再比较"
   },
   "csharpString\tCopyTo(int, char[], int, int)": {
     "text": "\"abcdef\".CopyTo(1, buffer, 0, 3);",
@@ -28190,22 +28574,6 @@
     "k": "use",
     "m": "元素自动调用ToString"
   },
-  "csharpString\tJoin<T>(string, IEnumerable<T>, int, int)": {
-    "text": "string s = string.Join<int>(\", \", nums.Skip(1).Take(2));",
-    "zh": "跳过首个元素后取两个，再用分隔符连接",
-    "c": [
-      [
-        "items.Skip(i).Take(n)",
-        "截取子集"
-      ],
-      [
-        "Join(\",\", items.Take(3))",
-        "连接前三"
-      ]
-    ],
-    "k": "use",
-    "m": "标准库无此重载，用Skip和Take"
-  },
   "csharpString\tLastIndexOf(char)": {
     "text": "int dot = \"archive.tar.gz\".LastIndexOf('.');",
     "zh": "查找最后一个点号的索引，结果为 11",
@@ -28350,6 +28718,22 @@
     "k": "use",
     "m": "count 从起点向左计数，越界抛异常"
   },
+  "csharpString\tLength": {
+    "text": "if (password.Length < 8) return \"too short\";",
+    "zh": "密码不到 8 个字符时提示太短",
+    "c": [
+      [
+        "s.Length",
+        "字符个数"
+      ],
+      [
+        "s[^1]",
+        "最后一个字符"
+      ]
+    ],
+    "k": "use",
+    "m": "表情等字符会算成两个"
+  },
   "csharpString\tNormalize()": {
     "text": "bool same = \"e\\u0301\".Normalize() == \"\\u00E9\"; // True",
     "zh": "将组合字符规范化为 C 形式后与预组字符相等",
@@ -28493,6 +28877,22 @@
     ],
     "k": "use",
     "m": "默认区分大小写，旧值为空串抛异常"
+  },
+  "csharpString\tReplaceLineEndings()": {
+    "text": "string text = raw.ReplaceLineEndings(\"\\n\");",
+    "zh": "把各种换行都统一成 \\n",
+    "c": [
+      [
+        "s.ReplaceLineEndings()",
+        "换成系统的写法"
+      ],
+      [
+        "s.ReplaceLineEndings(\" \")",
+        "换行变成空格"
+      ]
+    ],
+    "k": "use",
+    "m": "比较不同系统的文件前先统一"
   },
   "csharpString\tSplit(char[])": {
     "text": "string[] parts = \"a,b;c\".Split(new[] { ',', ';' });",
@@ -34088,36 +34488,6 @@
     "k": "use",
     "m": "无缓冲通道先Wait后接收易死锁"
   },
-  "go_builtin\tComplexType": {
-    "text": "func complex(r, i FloatType) ComplexType",
-    "zh": "complex 的文档签名：由两个浮点数构造复数",
-    "k": "use",
-    "m": "文档占位符，代表complex64/128"
-  },
-  "go_builtin\tFloatType": {
-    "text": "func real(c ComplexType) FloatType",
-    "zh": "real 的文档签名：返回复数的浮点实部",
-    "k": "use",
-    "m": "文档占位符，代表float32/64"
-  },
-  "go_builtin\tIntegerType": {
-    "text": "func make(t Type, size ...IntegerType) Type",
-    "zh": "make 的文档签名：长度和容量可用任意整数类型",
-    "k": "use",
-    "m": "文档占位符；泛型约束用Integer"
-  },
-  "go_builtin\tType": {
-    "text": "func new(Type) *Type",
-    "zh": "内建 new 的文档签名：返回该类型的指针",
-    "k": "use",
-    "m": "文档占位符，代码中不能当类型用"
-  },
-  "go_builtin\tType1": {
-    "text": "func delete(m map[Type]Type1, key Type)",
-    "zh": "delete 的文档签名：Type1 代表值类型",
-    "k": "use",
-    "m": "文档占位符，用来区别于Type"
-  },
   "go_builtin\tany": {
     "text": "func show(v any) { fmt.Printf(\"%T %v\\n\", v, v) }",
     "zh": "接收任意类型的值并打印类型和内容",
@@ -34201,6 +34571,22 @@
     ],
     "k": "use",
     "m": "用于数组、切片、通道，不支持map"
+  },
+  "go_builtin\tclear()": {
+    "text": "clear(cache)",
+    "zh": "清空缓存这个映射",
+    "c": [
+      [
+        "clear(m)",
+        "清空映射"
+      ],
+      [
+        "clear(s)",
+        "切片元素归零"
+      ]
+    ],
+    "k": "use",
+    "m": "用在切片上时，长度不变"
   },
   "go_builtin\tclose": {
     "text": "close(jobs) // for j := range jobs will exit after draining",
@@ -34394,6 +34780,22 @@
     "k": "use",
     "m": "返回虚部系数，不带i"
   },
+  "go_builtin\tinit()": {
+    "text": "func init() { log.SetPrefix(\"[app] \") }",
+    "zh": "程序启动前，先设好日志的前缀",
+    "c": [
+      [
+        "func init() {}",
+        "没有参数和返回值"
+      ],
+      [
+        "import _ \"pkg\"",
+        "只为执行它"
+      ]
+    ],
+    "k": "use",
+    "m": "一个文件里可以写好几个"
+  },
   "go_builtin\tint": {
     "text": "var count int = len(users)",
     "zh": "用 int 保存切片的元素个数",
@@ -34506,6 +34908,22 @@
     "k": "use",
     "m": "字符串返回字节数，非字符数"
   },
+  "go_builtin\tmain()": {
+    "text": "func main() { fmt.Println(\"hello\") }",
+    "zh": "程序启动后输出 hello",
+    "c": [
+      [
+        "package main",
+        "可执行程序的包"
+      ],
+      [
+        "func main() {}",
+        "没有参数和返回值"
+      ]
+    ],
+    "k": "use",
+    "m": "它返回时，其他协程也会一起结束"
+  },
   "go_builtin\tmake": {
     "text": "ch := make(chan int, 8)",
     "zh": "创建缓冲区大小为 8 的整型通道",
@@ -34525,6 +34943,38 @@
     ],
     "k": "diff",
     "m": "只用于切片/map/通道，返回非指针"
+  },
+  "go_builtin\tmax()": {
+    "text": "width := max(len(title), 20)",
+    "zh": "宽度取标题的长度，至少是 20",
+    "c": [
+      [
+        "max(a, b, c)",
+        "几个值里最大的"
+      ],
+      [
+        "slices.Max(s)",
+        "切片里最大的"
+      ]
+    ],
+    "k": "use",
+    "m": "参数不能是切片"
+  },
+  "go_builtin\tmin()": {
+    "text": "end := min(start+size, len(items))",
+    "zh": "结束位置不超过列表的长度",
+    "c": [
+      [
+        "min(a, b, c)",
+        "几个值里最小的"
+      ],
+      [
+        "slices.Min(s)",
+        "切片里最小的"
+      ]
+    ],
+    "k": "use",
+    "m": "参数不能是切片"
   },
   "go_builtin\tnew": {
     "text": "p := new(int); *p = 42",
@@ -40859,6 +41309,134 @@
     "k": "diff",
     "m": "yield给switch值，return退出方法"
   },
+  "javaCharacter\tcharCount()": {
+    "text": "for (int i = 0; i < s.length(); i += Character.charCount(s.codePointAt(i))) n++;",
+    "zh": "按码点逐个往后走，统计字数",
+    "c": [
+      [
+        "Character.charCount(cp)",
+        "1 或 2"
+      ],
+      [
+        "s.codePointAt(i)",
+        "取得码点"
+      ]
+    ],
+    "k": "use",
+    "m": "表情等增补字符返回 2"
+  },
+  "javaCharacter\tcharValue()": {
+    "text": "char c = grade.charValue();",
+    "zh": "从包装对象里取出字符",
+    "c": [
+      [
+        "obj.charValue()",
+        "拆箱"
+      ],
+      [
+        "Character.valueOf(c)",
+        "装箱"
+      ]
+    ],
+    "k": "use",
+    "m": "对象为 null 时抛空指针异常"
+  },
+  "javaCharacter\tcompare()": {
+    "text": "words.sort((a, b) -> Character.compare(a.charAt(0), b.charAt(0)));",
+    "zh": "按首字母给单词排序",
+    "c": [
+      [
+        "Character.compare('a', 'b')",
+        "得到负数"
+      ],
+      [
+        "a - b",
+        "等价的写法"
+      ]
+    ],
+    "k": "use",
+    "m": "比较的是编码值，大写排在小写前"
+  },
+  "javaCharacter\tdigit()": {
+    "text": "int value = Character.digit('f', 16);",
+    "zh": "按十六进制把 f 转成 15",
+    "c": [
+      [
+        "Character.digit(c, 16)",
+        "十六进制"
+      ],
+      [
+        "Character.digit(c, 10)",
+        "十进制"
+      ]
+    ],
+    "k": "diff",
+    "m": "反过来转换用 forDigit"
+  },
+  "javaCharacter\tforDigit()": {
+    "text": "char hex = Character.forDigit(15, 16);",
+    "zh": "把 15 转成十六进制字符 f",
+    "c": [
+      [
+        "Character.forDigit(n, 16)",
+        "整数转字符"
+      ],
+      [
+        "Character.digit(c, 16)",
+        "字符转整数"
+      ]
+    ],
+    "k": "diff",
+    "m": "得到的字母都是小写"
+  },
+  "javaCharacter\tgetName()": {
+    "text": "System.out.println(Character.getName('a'));",
+    "zh": "输出字符 a 的 Unicode 名称",
+    "c": [
+      [
+        "Character.getName(cp)",
+        "查名称"
+      ],
+      [
+        "Character.getType(cp)",
+        "查类别"
+      ]
+    ],
+    "k": "use",
+    "m": "没有指定字符的码点返回 null"
+  },
+  "javaCharacter\tgetNumericValue()": {
+    "text": "int digit = Character.getNumericValue('7');",
+    "zh": "把字符 7 变成整数 7",
+    "c": [
+      [
+        "getNumericValue('7')",
+        "得到 7"
+      ],
+      [
+        "'7' - '0'",
+        "常见写法"
+      ]
+    ],
+    "k": "use",
+    "m": "不代表数值的字符返回 -1"
+  },
+  "javaCharacter\tisAlphabetic()": {
+    "text": "if (Character.isAlphabetic(text.codePointAt(0))) count++;",
+    "zh": "第一个字符是字母类时计数加一",
+    "c": [
+      [
+        "Character.isAlphabetic(cp)",
+        "参数是码点"
+      ],
+      [
+        "Character.isLetter(c)",
+        "不含字母型数字"
+      ]
+    ],
+    "k": "diff",
+    "m": "罗马数字 Ⅳ 用它判断为真"
+  },
   "javaCharacter\tisDigit()": {
     "text": "if (Character.isDigit(s.charAt(0))) count++;",
     "zh": "若首字符是数字则计数加一",
@@ -40874,6 +41452,22 @@
     ],
     "k": "use",
     "m": "全角等Unicode数字也返回true"
+  },
+  "javaCharacter\tisEmoji()": {
+    "text": "boolean hasIcon = text.codePoints().anyMatch(Character::isEmoji);",
+    "zh": "检查文字里有没有表情",
+    "c": [
+      [
+        "Character.isEmoji(cp)",
+        "判断表情"
+      ],
+      [
+        "isEmojiPresentation(cp)",
+        "默认显示成表情"
+      ]
+    ],
+    "k": "use",
+    "m": "数字 0 到 9 和 # 也返回 true"
   },
   "javaCharacter\tisLetter()": {
     "text": "boolean ok = Character.isLetter('A');",
@@ -40891,6 +41485,22 @@
     "k": "use",
     "m": "汉字也算字母，限英文需另判"
   },
+  "javaCharacter\tisLetterOrDigit()": {
+    "text": "boolean ok = name.chars().allMatch(Character::isLetterOrDigit);",
+    "zh": "检查名字是否全由字母和数字组成",
+    "c": [
+      [
+        "Character.isLetterOrDigit(c)",
+        "字母或数字"
+      ],
+      [
+        "Character.isLetter(c)",
+        "只要字母"
+      ]
+    ],
+    "k": "use",
+    "m": "汉字也算字母，下划线不算"
+  },
   "javaCharacter\tisLowerCase()": {
     "text": "if (Character.isLowerCase(c)) c = Character.toUpperCase(c);",
     "zh": "如果是小写字母就转成大写",
@@ -40906,6 +41516,22 @@
     ],
     "k": "use",
     "m": "汉字是字母但无大小写"
+  },
+  "javaCharacter\tisSurrogate()": {
+    "text": "if (Character.isSurrogate(text.charAt(i))) i++;",
+    "zh": "遇到代理字符时多跳过一个位置",
+    "c": [
+      [
+        "isHighSurrogate(c)",
+        "前半个"
+      ],
+      [
+        "isLowSurrogate(c)",
+        "后半个"
+      ]
+    ],
+    "k": "split",
+    "m": "surrogate 代理：两个合成一个字符"
   },
   "javaCharacter\tisUpperCase()": {
     "text": "boolean upper = Character.isUpperCase('Q');",
@@ -40986,6 +41612,22 @@
     ],
     "k": "use",
     "m": "返回新值；无大写形式则原样返回"
+  },
+  "javaCharacter\tvalueOf()": {
+    "text": "Character grade = Character.valueOf('A');",
+    "zh": "把字符 A 包装成对象",
+    "c": [
+      [
+        "Character.valueOf('A')",
+        "装箱"
+      ],
+      [
+        "grade.charValue()",
+        "拆箱"
+      ]
+    ],
+    "k": "use",
+    "m": "平时编译器会自动装箱"
   },
   "javaHashmap\tclear()": {
     "text": "map.clear();",
@@ -41127,6 +41769,22 @@
     "k": "use",
     "m": "是视图非副本，删除会同步原 map"
   },
+  "javaHashmap\tequals()": {
+    "text": "if (!oldConfig.equals(newConfig)) reload();",
+    "zh": "配置有变化时重新加载",
+    "c": [
+      [
+        "a.equals(b)",
+        "比较内容"
+      ],
+      [
+        "a == b",
+        "比较是不是同一个"
+      ]
+    ],
+    "k": "diff",
+    "m": "和存入的先后顺序无关"
+  },
   "javaHashmap\tforEach()": {
     "text": "map.forEach((k, v) -> System.out.println(k + \"=\" + v));",
     "zh": "逐条打印所有键值对",
@@ -41218,6 +41876,22 @@
     ],
     "k": "use",
     "m": "合并函数返回 null 则删除该键"
+  },
+  "javaHashmap\tnewHashMap()": {
+    "text": "Map<String, Integer> ages = HashMap.newHashMap(users.size());",
+    "zh": "按用户人数一次准备好空间",
+    "c": [
+      [
+        "HashMap.newHashMap(100)",
+        "能装 100 对"
+      ],
+      [
+        "new HashMap<>(100)",
+        "75 对就扩容"
+      ]
+    ],
+    "k": "diff",
+    "m": "参数是键值对的个数，不是内部容量"
   },
   "javaHashmap\tput()": {
     "text": "map.put(\"apple\", 3);",
@@ -41346,6 +42020,54 @@
     ],
     "k": "use",
     "m": "返回 Collection 视图，非 List"
+  },
+  "javaLinkedList\tadd()": {
+    "text": "steps.add(1, \"wash\");",
+    "zh": "在第二个位置插入一步",
+    "c": [
+      [
+        "list.add(x)",
+        "加在末尾"
+      ],
+      [
+        "list.add(i, x)",
+        "插入到指定位置"
+      ]
+    ],
+    "k": "use",
+    "m": "按下标插入时要先逐个数到那个位置"
+  },
+  "javaLinkedList\taddFirst()": {
+    "text": "history.addFirst(url);",
+    "zh": "把最新访问的网址放到最前面",
+    "c": [
+      [
+        "list.addFirst(x)",
+        "加在开头"
+      ],
+      [
+        "list.addLast(x)",
+        "加在末尾"
+      ]
+    ],
+    "k": "diff",
+    "m": "offerFirst 作用相同，但返回 true"
+  },
+  "javaLinkedList\taddLast()": {
+    "text": "queue.addLast(task);",
+    "zh": "把任务排到队伍末尾",
+    "c": [
+      [
+        "list.addLast(x)",
+        "加在末尾"
+      ],
+      [
+        "list.addFirst(x)",
+        "加在开头"
+      ]
+    ],
+    "k": "diff",
+    "m": "offerLast 作用相同，但返回 true"
   },
   "javaLinkedList\tclear()": {
     "text": "list.clear();",
@@ -41527,6 +42249,38 @@
     "k": "diff",
     "m": "比 iterator 多回退、增、改"
   },
+  "javaLinkedList\toffer()": {
+    "text": "queue.offer(root); while (!queue.isEmpty()) visit(queue.poll());",
+    "zh": "广度优先遍历：先放入根节点，再逐个取出",
+    "c": [
+      [
+        "queue.offer(x)",
+        "入队"
+      ],
+      [
+        "queue.poll()",
+        "出队"
+      ]
+    ],
+    "k": "use",
+    "m": "和 poll、peek 配成一组使用"
+  },
+  "javaLinkedList\tofferFirst()": {
+    "text": "deque.offerFirst(urgent);",
+    "zh": "把紧急任务插到最前面",
+    "c": [
+      [
+        "d.offerFirst(x)",
+        "加在开头"
+      ],
+      [
+        "d.offerLast(x)",
+        "加在末尾"
+      ]
+    ],
+    "k": "diff",
+    "m": "addFirst 作用相同，但没有返回值"
+  },
   "javaLinkedList\tofferLast()": {
     "text": "boolean ok = list.offerLast(\"task\");",
     "zh": "把 \"task\" 追加到链表尾部，并接收返回结果",
@@ -41607,6 +42361,70 @@
     "k": "diff",
     "m": "空表返回 null，remove() 抛异常"
   },
+  "javaLinkedList\tpollFirst()": {
+    "text": "int left = deque.pollFirst();",
+    "zh": "从左端取出一个数",
+    "c": [
+      [
+        "d.pollFirst()",
+        "从开头取"
+      ],
+      [
+        "d.pollLast()",
+        "从末尾取"
+      ]
+    ],
+    "k": "diff",
+    "m": "removeFirst 为空时会抛异常"
+  },
+  "javaLinkedList\tpollLast()": {
+    "text": "while (!deque.isEmpty() && deque.peekLast() < n) deque.pollLast();",
+    "zh": "单调队列：去掉末尾比 n 小的数",
+    "c": [
+      [
+        "d.pollLast()",
+        "从末尾取"
+      ],
+      [
+        "d.pollFirst()",
+        "从开头取"
+      ]
+    ],
+    "k": "diff",
+    "m": "removeLast 为空时会抛异常"
+  },
+  "javaLinkedList\tpop()": {
+    "text": "Page previous = stack.pop();",
+    "zh": "弹出上一个页面",
+    "c": [
+      [
+        "stack.pop()",
+        "弹出"
+      ],
+      [
+        "stack.push(x)",
+        "压入"
+      ]
+    ],
+    "k": "use",
+    "m": "效果和 removeFirst 一样"
+  },
+  "javaLinkedList\tpush()": {
+    "text": "stack.push(page);",
+    "zh": "把当前页面压入栈",
+    "c": [
+      [
+        "stack.push(x)",
+        "压入"
+      ],
+      [
+        "stack.pop()",
+        "弹出"
+      ]
+    ],
+    "k": "use",
+    "m": "栈顶是链表的开头，不是末尾"
+  },
   "javaLinkedList\tremove()": {
     "text": "boolean removed = list.remove(\"task\");",
     "zh": "删除首个等于 \"task\" 的元素并返回是否成功",
@@ -41643,6 +42461,22 @@
     "k": "diff",
     "m": "空表抛异常，pollFirst 返回 null"
   },
+  "javaLinkedList\tremoveFirstOccurrence()": {
+    "text": "recent.removeFirstOccurrence(id); recent.addFirst(id);",
+    "zh": "把刚打开的项目移到最前面",
+    "c": [
+      [
+        "removeFirstOccurrence(x)",
+        "删最前的一个"
+      ],
+      [
+        "removeLastOccurrence(x)",
+        "删最后的一个"
+      ]
+    ],
+    "k": "spell",
+    "m": "occurrence 出现：双 c、双 r"
+  },
   "javaLinkedList\tremoveLast()": {
     "text": "String tail = list.removeLast();",
     "zh": "删除尾部元素并赋给 tail",
@@ -41658,6 +42492,38 @@
     ],
     "k": "diff",
     "m": "空表抛异常，pollLast 返回 null"
+  },
+  "javaLinkedList\tremoveLastOccurrence()": {
+    "text": "path.removeLastOccurrence(\"home\");",
+    "zh": "删掉路径里最后出现的 home",
+    "c": [
+      [
+        "removeLastOccurrence(x)",
+        "删最后的一个"
+      ],
+      [
+        "removeFirstOccurrence(x)",
+        "删最前的一个"
+      ]
+    ],
+    "k": "spell",
+    "m": "occurrence 出现：双 c、双 r"
+  },
+  "javaLinkedList\treversed()": {
+    "text": "for (Step step : steps.reversed()) step.undo();",
+    "zh": "从最后一步开始，倒着撤销",
+    "c": [
+      [
+        "list.reversed()",
+        "返回倒序视图"
+      ],
+      [
+        "Collections.reverse(list)",
+        "改变原链表"
+      ]
+    ],
+    "k": "diff",
+    "m": "视图和原链表共用同一份数据"
   },
   "javaLinkedList\tset()": {
     "text": "String old = list.set(0, \"new\");",
@@ -42297,7 +43163,7 @@
       ],
       [
         "s.trim()",
-        "只认旧的空白"
+        "不认全角空格"
       ]
     ],
     "k": "diff",
@@ -42313,7 +43179,7 @@
       ],
       [
         "s.indent(-4)",
-        "去掉固定格数"
+        "最多去 4 格"
       ]
     ],
     "k": "diff",
@@ -42493,7 +43359,7 @@
       ]
     ],
     "k": "use",
-    "m": "不处理 Unicode 转义，如 \\u4e2d"
+    "m": "遇到 \\u4e2d 这类 Unicode 转义会抛异常"
   },
   "javaString\ttrim()": {
     "text": "String name = \"  Tom  \".trim(); // \"Tom\"",
@@ -42547,6 +43413,22 @@
     "k": "diff",
     "m": "StringBuffer同步，单线程用Builder"
   },
+  "javaStringBuffer\tappendCodePoint()": {
+    "text": "sb.appendCodePoint(0x1F600);",
+    "zh": "在末尾添加一个笑脸表情",
+    "c": [
+      [
+        "sb.appendCodePoint(cp)",
+        "参数是码点"
+      ],
+      [
+        "sb.append(65)",
+        "添加的是文字 65"
+      ]
+    ],
+    "k": "diff",
+    "m": "append 会把整数当作数字文字"
+  },
   "javaStringBuffer\tcapacity()": {
     "text": "int cap = new StringBuffer().capacity(); // 16",
     "zh": "查看默认初始容量，结果为 16",
@@ -42583,6 +43465,38 @@
     "k": "use",
     "m": "下标须小于length，而非capacity"
   },
+  "javaStringBuffer\tcodePointAt()": {
+    "text": "int first = sb.codePointAt(0);",
+    "zh": "取出开头字符的完整码点",
+    "c": [
+      [
+        "sb.codePointAt(i)",
+        "返回码点"
+      ],
+      [
+        "sb.charAt(i)",
+        "只取一个 char"
+      ]
+    ],
+    "k": "diff",
+    "m": "表情占两个 char，要用它才能取全"
+  },
+  "javaStringBuffer\tcompareTo()": {
+    "text": "boolean same = a.compareTo(b) == 0;",
+    "zh": "判断两份内容是否相同",
+    "c": [
+      [
+        "a.compareTo(b) == 0",
+        "内容相同"
+      ],
+      [
+        "a.equals(b)",
+        "只比是不是同一个"
+      ]
+    ],
+    "k": "diff",
+    "m": "它没有重写 equals，比内容要用这个"
+  },
   "javaStringBuffer\tdelete()": {
     "text": "sb.delete(0, 3);",
     "zh": "删除下标 0 到 3（不含）的字符",
@@ -42602,6 +43516,22 @@
     ],
     "k": "use",
     "m": "左闭右开，end超长则删到末尾"
+  },
+  "javaStringBuffer\tdeleteCharAt()": {
+    "text": "if (sb.length() > 0) sb.deleteCharAt(sb.length() - 1);",
+    "zh": "去掉最后多出来的一个字符",
+    "c": [
+      [
+        "sb.deleteCharAt(i)",
+        "删除一个字符"
+      ],
+      [
+        "sb.delete(i, j)",
+        "删除一段"
+      ]
+    ],
+    "k": "use",
+    "m": "常用来去掉末尾多余的逗号"
   },
   "javaStringBuffer\tensureCapacity()": {
     "text": "sb.ensureCapacity(500);",
@@ -42698,6 +43628,22 @@
     ],
     "k": "diff",
     "m": "length是字符数，不是分配容量"
+  },
+  "javaStringBuffer\trepeat()": {
+    "text": "sb.repeat(\"-\", 20).append('\\n');",
+    "zh": "添加 20 个短横，再换行",
+    "c": [
+      [
+        "sb.repeat(\"ab\", 3)",
+        "添加 ababab"
+      ],
+      [
+        "\"ab\".repeat(3)",
+        "字符串的写法"
+      ]
+    ],
+    "k": "use",
+    "m": "直接加在自身末尾，并返回自身"
   },
   "javaStringBuffer\treplace()": {
     "text": "sb.replace(0, 5, \"Hi\");",
@@ -42810,6 +43756,22 @@
     ],
     "k": "use",
     "m": "StringBuffer未按内容重写equals"
+  },
+  "javaStringBuffer\ttrimToSize()": {
+    "text": "buffer.trimToSize();",
+    "zh": "内容不再增加时，释放多余的空间",
+    "c": [
+      [
+        "sb.trimToSize()",
+        "缩小容量"
+      ],
+      [
+        "sb.ensureCapacity(n)",
+        "扩大容量"
+      ]
+    ],
+    "k": "diff",
+    "m": "不会去掉空格，和 trim 无关"
   },
   "javeArrayList\tadd()": {
     "text": "list.add(0, \"first\");",
@@ -42971,6 +43933,38 @@
     "k": "use",
     "m": "随机访问O(1)，越界抛异常"
   },
+  "javeArrayList\tgetFirst()": {
+    "text": "String latest = messages.getFirst();",
+    "zh": "取出列表里的第一条消息",
+    "c": [
+      [
+        "list.getFirst()",
+        "取第一个"
+      ],
+      [
+        "list.get(0)",
+        "旧写法"
+      ]
+    ],
+    "k": "use",
+    "m": "列表为空时抛 NoSuchElementException"
+  },
+  "javeArrayList\tgetLast()": {
+    "text": "int score = scores.getLast();",
+    "zh": "取出最后一次的分数",
+    "c": [
+      [
+        "list.getLast()",
+        "取最后一个"
+      ],
+      [
+        "list.get(list.size() - 1)",
+        "旧写法"
+      ]
+    ],
+    "k": "use",
+    "m": "不用再计算最后的下标"
+  },
   "javeArrayList\tindexOf()": {
     "text": "int i = list.indexOf(\"Java\");",
     "zh": "查找 Java 首次出现的索引",
@@ -43002,6 +43996,22 @@
     ],
     "k": "use",
     "m": "不能防null，需先判null"
+  },
+  "javeArrayList\titerator()": {
+    "text": "for (var it = list.iterator(); it.hasNext(); ) if (it.next() == null) it.remove();",
+    "zh": "遍历时删掉所有 null",
+    "c": [
+      [
+        "it.hasNext()",
+        "还有没有下一个"
+      ],
+      [
+        "it.next()",
+        "取下一个"
+      ]
+    ],
+    "k": "use",
+    "m": "遍历时直接调用列表的 remove 会抛异常"
   },
   "javeArrayList\tlastIndexOf()": {
     "text": "int last = list.lastIndexOf(\"a\");",
@@ -43071,22 +44081,6 @@
     "k": "use",
     "m": "勿在foreach中直接删，用removeIf"
   },
-  "javeArrayList\tremoveRange()": {
-    "text": "class MyList extends ArrayList<Integer> { void cut() { removeRange(1, 3); } }",
-    "zh": "在子类中删除索引 1 到 2 的元素",
-    "c": [
-      [
-        "removeRange(from, to)",
-        "子类内删区间"
-      ],
-      [
-        "subList(1,3).clear()",
-        "外部删区间"
-      ]
-    ],
-    "k": "use",
-    "m": "protected方法，区间左闭右开"
-  },
   "javeArrayList\treplaceAll()": {
     "text": "list.replaceAll(s -> s.toUpperCase());",
     "zh": "把列表中每个字符串原地替换为大写",
@@ -43118,6 +44112,22 @@
     ],
     "k": "use",
     "m": "改原列表；返回值表示是否有变化"
+  },
+  "javeArrayList\treversed()": {
+    "text": "for (String page : history.reversed()) System.out.println(page);",
+    "zh": "从最近的一页开始，倒着输出浏览记录",
+    "c": [
+      [
+        "list.reversed()",
+        "返回倒序视图"
+      ],
+      [
+        "Collections.reverse(list)",
+        "改变原列表"
+      ]
+    ],
+    "k": "diff",
+    "m": "视图和原列表共用同一份数据"
   },
   "javeArrayList\tset()": {
     "text": "String old = list.set(1, \"Kotlin\");",
@@ -43166,6 +44176,22 @@
     ],
     "k": "use",
     "m": "原地稳定排序，O(n log n)"
+  },
+  "javeArrayList\tstream()": {
+    "text": "List<String> names = users.stream().map(User::name).toList();",
+    "zh": "取出所有用户的名字",
+    "c": [
+      [
+        "list.stream().filter(fn)",
+        "筛选"
+      ],
+      [
+        "list.stream().toList()",
+        "转回列表"
+      ]
+    ],
+    "k": "use",
+    "m": "一个流只能用一次"
   },
   "javeArrayList\tsubList()": {
     "text": "List<String> head = list.subList(0, 3);",
@@ -43251,7 +44277,7 @@
       ]
     ],
     "k": "use",
-    "m": "逐个等待元素，不是并发执行"
+    "m": "2024 年起各浏览器才都支持"
   },
   "jsArray\tArray.isArray()": {
     "text": "const list = Array.isArray(input) ? input : [input];",
@@ -43815,7 +44841,7 @@
       ]
     ],
     "k": "diff",
-    "m": "适合不能直接改数据的场合"
+    "m": "2023 年起各浏览器才都支持"
   },
   "jsArray\ttoSorted()": {
     "text": "const ranked = scores.toSorted((a, b) => b - a);",
@@ -44121,21 +45147,85 @@
     "k": "use",
     "m": "符号相反：东八区返回-480"
   },
-  "jsDate\tgetYear()": {
-    "text": "new Date(2024, 0, 1).getYear(); // 124 (deprecated)",
-    "zh": "废弃方法返回年份减 1900 的值 124",
+  "jsDate\tgetUTCDate()": {
+    "text": "const day = new Date('2026-12-31').getUTCDate();",
+    "zh": "只有日期的字符串按世界时解析，得到 31",
     "c": [
       [
-        "d.getFullYear()",
-        "取完整年份"
+        "d.getUTCDate()",
+        "世界时的几号"
       ],
       [
-        "d.getYear() + 1900",
-        "旧代码换算"
+        "d.getDate()",
+        "本地的几号"
       ]
     ],
     "k": "diff",
-    "m": "已废弃：返回年份减1900，用getFullYear"
+    "m": "读取只含日期的字符串时用它不会错一天"
+  },
+  "jsDate\tgetUTCDay()": {
+    "text": "const isWeekend = [0, 6].includes(date.getUTCDay());",
+    "zh": "按协调世界时判断是不是周末",
+    "c": [
+      [
+        "d.getUTCDay()",
+        "世界时星期几"
+      ],
+      [
+        "d.getUTCDate()",
+        "世界时的几号"
+      ]
+    ],
+    "k": "diff",
+    "m": "day 是星期几，date 是几号"
+  },
+  "jsDate\tgetUTCFullYear()": {
+    "text": "const year = new Date().getUTCFullYear();",
+    "zh": "取出协调世界时的当前年份",
+    "c": [
+      [
+        "d.getUTCFullYear()",
+        "世界时年份"
+      ],
+      [
+        "d.getFullYear()",
+        "本地年份"
+      ]
+    ],
+    "k": "diff",
+    "m": "元旦前后两者可能差一年"
+  },
+  "jsDate\tgetUTCHours()": {
+    "text": "const beijingHour = (new Date().getUTCHours() + 8) % 24;",
+    "zh": "用协调世界时算出北京时间的小时",
+    "c": [
+      [
+        "d.getUTCHours()",
+        "世界时小时"
+      ],
+      [
+        "d.getHours()",
+        "本地小时"
+      ]
+    ],
+    "k": "diff",
+    "m": "北京时间比协调世界时早 8 小时"
+  },
+  "jsDate\tgetUTCMonth()": {
+    "text": "const quarter = Math.floor(date.getUTCMonth() / 3) + 1;",
+    "zh": "按协调世界时算出第几季度",
+    "c": [
+      [
+        "d.getUTCMonth() + 1",
+        "实际的月份"
+      ],
+      [
+        "d.getMonth()",
+        "本地月份"
+      ]
+    ],
+    "k": "use",
+    "m": "从 0 数起，显示时要加 1"
   },
   "jsDate\tsetDate()": {
     "text": "const d = new Date(); d.setDate(d.getDate() + 7);",
@@ -44265,21 +45355,37 @@
     "k": "use",
     "m": "参数是纪元毫秒数，不是秒"
   },
-  "jsDate\tsetYear()": {
-    "text": "const d = new Date(); d.setYear(95); // 1995 (deprecated)",
-    "zh": "废弃方法把两位年份 95 解释为 1995",
+  "jsDate\tsetUTCDate()": {
+    "text": "date.setUTCDate(date.getUTCDate() + 7);",
+    "zh": "把日期往后推一周",
     "c": [
       [
-        "d.setFullYear(1995)",
-        "标准替代"
+        "d.setUTCDate(1)",
+        "设为 1 号"
       ],
       [
-        "d.setYear(95)",
-        "设为1995年"
+        "d.setUTCDate(0)",
+        "上月最后一天"
       ]
     ],
-    "k": "diff",
-    "m": "已废弃：0–99会加1900"
+    "k": "use",
+    "m": "按天加减时不受夏令时影响"
+  },
+  "jsDate\tsetUTCHours()": {
+    "text": "day.setUTCHours(0, 0, 0, 0);",
+    "zh": "把时间归零到协调世界时的当天零点",
+    "c": [
+      [
+        "d.setUTCHours(0, 0, 0, 0)",
+        "归零到零点"
+      ],
+      [
+        "d.setHours(8)",
+        "设置本地小时"
+      ]
+    ],
+    "k": "use",
+    "m": "会直接修改原来的日期对象"
   },
   "jsDate\ttoDateString()": {
     "text": "new Date(2024, 0, 15).toDateString(); // 'Mon Jan 15 2024'",
@@ -44296,22 +45402,6 @@
     ],
     "k": "diff",
     "m": "固定英文格式；本地化用toLocale版"
-  },
-  "jsDate\ttoGMTString()": {
-    "text": "new Date(0).toGMTString(); // 'Thu, 01 Jan 1970 00:00:00 GMT'",
-    "zh": "废弃别名，输出 GMT 格式的纪元时间",
-    "c": [
-      [
-        "d.toUTCString()",
-        "标准替代"
-      ],
-      [
-        "d.toGMTString()",
-        "旧式写法"
-      ]
-    ],
-    "k": "diff",
-    "m": "已废弃，改用toUTCString"
   },
   "jsDate\ttoISOString()": {
     "text": "const ymd = new Date().toISOString().slice(0, 10);",
@@ -44361,22 +45451,6 @@
     "k": "use",
     "m": "随语言环境变化，勿用于存储解析"
   },
-  "jsDate\ttoLocaleFormat()": {
-    "text": "typeof new Date().toLocaleFormat; // 'undefined' in modern engines",
-    "zh": "检测可知现代引擎已不支持该方法",
-    "c": [
-      [
-        "d.toLocaleDateString()",
-        "标准替代"
-      ],
-      [
-        "Intl.DateTimeFormat()",
-        "国际化格式器"
-      ]
-    ],
-    "k": "use",
-    "m": "非标准且已移除，勿用"
-  },
   "jsDate\ttoLocaleString()": {
     "text": "new Date().toLocaleString('en-US', { timeZone: 'Asia/Tokyo' });",
     "zh": "按美式格式显示东京时区的日期时间",
@@ -44413,22 +45487,6 @@
     "k": "diff",
     "m": "只含时间；toLocaleString含日期"
   },
-  "jsDate\ttoSource()": {
-    "text": "typeof new Date().toSource; // 'undefined' in modern engines",
-    "zh": "检测可知现代引擎已不支持该方法",
-    "c": [
-      [
-        "d.toSource()",
-        "旧版源码串"
-      ],
-      [
-        "JSON.stringify(d)",
-        "标准序列化"
-      ]
-    ],
-    "k": "use",
-    "m": "非标准且已移除，勿依赖"
-  },
   "jsDate\ttoString()": {
     "text": "const s = new Date().toString(); // local date, time and zone",
     "zh": "得到含日期、时间和时区的本地字符串",
@@ -44460,6 +45518,102 @@
     ],
     "k": "use",
     "m": "含时区信息，不宜用于解析"
+  },
+  "jsDate\ttoUTCString()": {
+    "text": "headers.set('Expires', expires.toUTCString());",
+    "zh": "把过期时间写成请求头要求的格式",
+    "c": [
+      [
+        "d.toUTCString()",
+        "HTTP 头的格式"
+      ],
+      [
+        "d.toISOString()",
+        "便于存储的格式"
+      ]
+    ],
+    "k": "use",
+    "m": "旧名 toGMTString 已不推荐使用"
+  },
+  "jsDate\tvalueOf()": {
+    "text": "const days = (end.valueOf() - start.valueOf()) / 86400000;",
+    "zh": "算出两个日期相差几天",
+    "c": [
+      [
+        "d.valueOf()",
+        "时间戳"
+      ],
+      [
+        "end - start",
+        "自动转成数字"
+      ]
+    ],
+    "k": "use",
+    "m": "和 getTime 的结果相同"
+  },
+  "jsGlobal\tInfinity": {
+    "text": "let min = Infinity; for (const n of nums) min = Math.min(min, n);",
+    "zh": "用无穷大作初始值，找出最小的数",
+    "c": [
+      [
+        "1 / 0",
+        "得到它"
+      ],
+      [
+        "-Infinity",
+        "负无穷大"
+      ]
+    ],
+    "k": "spell",
+    "m": "in 不 + finit 有限 + y"
+  },
+  "jsGlobal\tNaN": {
+    "text": "console.log(NaN === NaN); // false",
+    "zh": "它和自己比较，结果也是 false",
+    "c": [
+      [
+        "Number('abc')",
+        "得到它"
+      ],
+      [
+        "Number.isNaN(x)",
+        "判断是不是它"
+      ]
+    ],
+    "k": "split",
+    "m": "Not a Number 的缩写，注意大小写"
+  },
+  "jsGlobal\tclearInterval()": {
+    "text": "if (--seconds === 0) clearInterval(timer);",
+    "zh": "倒计时结束时停止定时器",
+    "c": [
+      [
+        "clearInterval(timer)",
+        "停止重复"
+      ],
+      [
+        "clearTimeout(timer)",
+        "取消一次性的"
+      ]
+    ],
+    "k": "use",
+    "m": "离开页面或组件卸载时也要停止"
+  },
+  "jsGlobal\tclearTimeout()": {
+    "text": "clearTimeout(timer); timer = setTimeout(search, 300);",
+    "zh": "重新计时，停止输入 300 毫秒后才搜索",
+    "c": [
+      [
+        "clearTimeout(timer)",
+        "取消定时"
+      ],
+      [
+        "setTimeout(fn, ms)",
+        "设置定时"
+      ]
+    ],
+    "k": "use",
+    "m": "防抖的常用写法"
   },
   "jsGlobal\tdecodeURI()": {
     "text": "decodeURI('https://a.com/a%20b'); // 'https://a.com/a b'",
@@ -44545,6 +45699,38 @@
     "k": "use",
     "m": "勿执行不可信输入，有注入风险"
   },
+  "jsGlobal\tfetch()": {
+    "text": "const data = await fetch('/api/words').then(res => res.json());",
+    "zh": "请求单词数据并解析成对象",
+    "c": [
+      [
+        "fetch(url, options)",
+        "发送数据"
+      ],
+      [
+        "res.ok",
+        "状态码是否成功"
+      ]
+    ],
+    "k": "use",
+    "m": "状态码 404、500 不会失败，要检查 res.ok"
+  },
+  "jsGlobal\tglobalThis": {
+    "text": "if (typeof globalThis.fetch !== 'function') usePolyfill();",
+    "zh": "检查当前环境有没有 fetch",
+    "c": [
+      [
+        "globalThis.name",
+        "访问全局变量"
+      ],
+      [
+        "window / global",
+        "各环境的旧写法"
+      ]
+    ],
+    "k": "use",
+    "m": "不用再区分 window 和 global"
+  },
   "jsGlobal\tisFinite()": {
     "text": "isFinite('42'); // true",
     "zh": "字符串先转为数值 42，再判断为有限数",
@@ -44609,6 +45795,102 @@
     "k": "use",
     "m": "直接传给map会把索引当radix"
   },
+  "jsGlobal\tqueueMicrotask()": {
+    "text": "queueMicrotask(() => console.log('later')); console.log('now');",
+    "zh": "先输出 now，再输出 later",
+    "c": [
+      [
+        "queueMicrotask(fn)",
+        "微任务"
+      ],
+      [
+        "setTimeout(fn, 0)",
+        "宏任务，更晚"
+      ]
+    ],
+    "k": "split",
+    "m": "queue 排队 + micro 微 + task 任务"
+  },
+  "jsGlobal\tsetInterval()": {
+    "text": "const timer = setInterval(updateClock, 1000);",
+    "zh": "每秒更新一次时钟",
+    "c": [
+      [
+        "setInterval(fn, 1000)",
+        "每秒执行"
+      ],
+      [
+        "clearInterval(timer)",
+        "停止"
+      ]
+    ],
+    "k": "use",
+    "m": "不需要时记得停止，否则一直执行"
+  },
+  "jsGlobal\tsetTimeout()": {
+    "text": "const timer = setTimeout(() => showTip(), 1000);",
+    "zh": "一秒后显示提示",
+    "c": [
+      [
+        "setTimeout(fn, 1000)",
+        "一秒后执行"
+      ],
+      [
+        "clearTimeout(timer)",
+        "取消"
+      ]
+    ],
+    "k": "use",
+    "m": "第一个参数传函数本身，不要加括号调用"
+  },
+  "jsGlobal\tstructuredClone()": {
+    "text": "const draft = structuredClone(order); draft.items.pop();",
+    "zh": "修改深拷贝，不影响原来的订单",
+    "c": [
+      [
+        "structuredClone(obj)",
+        "深拷贝"
+      ],
+      [
+        "{ ...obj }",
+        "浅拷贝"
+      ]
+    ],
+    "k": "diff",
+    "m": "不能拷贝函数和 DOM 节点"
+  },
+  "jsGlobal\tundefined": {
+    "text": "if (config.port === undefined) config.port = 3000;",
+    "zh": "没有设置端口时用 3000",
+    "c": [
+      [
+        "typeof x === 'undefined'",
+        "检查变量存在"
+      ],
+      [
+        "x ?? fallback",
+        "没有值时用默认"
+      ]
+    ],
+    "k": "diff",
+    "m": "null 是主动设为空，它是还没有值"
+  },
+  "jsMapSet\tMap.groupBy()": {
+    "text": "const byDay = Map.groupBy(orders, order => order.day);",
+    "zh": "按日期把订单分组",
+    "c": [
+      [
+        "Map.groupBy(arr, fn)",
+        "分组到 Map"
+      ],
+      [
+        "Object.groupBy(arr, fn)",
+        "分组到对象"
+      ]
+    ],
+    "k": "diff",
+    "m": "键是对象时用它，否则用 Object 的"
+  },
   "jsMapSet\tadd()": {
     "text": "const tags = new Set().add('js').add('css').add('js');",
     "zh": "链式添加元素，重复的 js 只保留一份",
@@ -44656,6 +45938,22 @@
     ],
     "k": "use",
     "m": "返回布尔值；对象键按引用匹配"
+  },
+  "jsMapSet\tdifference()": {
+    "text": "const added = current.difference(previous);",
+    "zh": "找出这次新增的内容",
+    "c": [
+      [
+        "a.difference(b)",
+        "a 有 b 没有"
+      ],
+      [
+        "b.difference(a)",
+        "b 有 a 没有"
+      ]
+    ],
+    "k": "use",
+    "m": "两边对调，结果不同"
   },
   "jsMapSet\tentries()": {
     "text": "for (const [k, v] of map.entries()) console.log(k, v);",
@@ -44705,6 +46003,22 @@
     "k": "use",
     "m": "勿用方括号读Map；对象键须同一引用"
   },
+  "jsMapSet\tgetOrInsert()": {
+    "text": "groups.getOrInsert(key, []).push(item);",
+    "zh": "没有这一组就先建空数组，再放进去",
+    "c": [
+      [
+        "m.getOrInsert(k, v)",
+        "没有就存默认值"
+      ],
+      [
+        "m.get(k) ?? v",
+        "不会存进去"
+      ]
+    ],
+    "k": "use",
+    "m": "2026 年才在各浏览器里可用"
+  },
   "jsMapSet\thas()": {
     "text": "if (!cache.has(id)) cache.set(id, load(id));",
     "zh": "缓存中没有该键时才加载并存入",
@@ -44720,6 +46034,70 @@
     ],
     "k": "diff",
     "m": "平均比数组includes线性查找快"
+  },
+  "jsMapSet\tintersection()": {
+    "text": "const common = mine.intersection(yours);",
+    "zh": "找出两个人共同的标签",
+    "c": [
+      [
+        "a.intersection(b)",
+        "交集"
+      ],
+      [
+        "a.union(b)",
+        "并集"
+      ]
+    ],
+    "k": "use",
+    "m": "返回新的 Set，原来的不变"
+  },
+  "jsMapSet\tisDisjointFrom()": {
+    "text": "const isSafe = allergens.isDisjointFrom(ingredients);",
+    "zh": "判断配料里是否没有过敏原",
+    "c": [
+      [
+        "a.isDisjointFrom(b)",
+        "没有交集"
+      ],
+      [
+        "a.intersection(b).size === 0",
+        "意思相同"
+      ]
+    ],
+    "k": "split",
+    "m": "dis 不 + joint 相连：互不相交"
+  },
+  "jsMapSet\tisSubsetOf()": {
+    "text": "if (required.isSubsetOf(granted)) start();",
+    "zh": "需要的权限都有了才开始",
+    "c": [
+      [
+        "a.isSubsetOf(b)",
+        "a 是 b 的子集"
+      ],
+      [
+        "a.isSupersetOf(b)",
+        "a 包含 b"
+      ]
+    ],
+    "k": "diff",
+    "m": "sub 在下，是被包含的一方"
+  },
+  "jsMapSet\tisSupersetOf()": {
+    "text": "if (granted.isSupersetOf(required)) start();",
+    "zh": "已有的权限包含全部所需时开始",
+    "c": [
+      [
+        "a.isSupersetOf(b)",
+        "a 包含 b"
+      ],
+      [
+        "a.isSubsetOf(b)",
+        "a 在 b 里"
+      ]
+    ],
+    "k": "diff",
+    "m": "super 在上，是包含别人的一方"
   },
   "jsMapSet\tkeys()": {
     "text": "const ids = Array.from(map.keys());",
@@ -44753,6 +46131,54 @@
     "k": "use",
     "m": "返回Map本身；同键覆盖旧值"
   },
+  "jsMapSet\tsize": {
+    "text": "if (new Set(emails).size < emails.length) alert('重复');",
+    "zh": "用去重后的个数判断有没有重复的邮箱",
+    "c": [
+      [
+        "map.size",
+        "Map 的项数"
+      ],
+      [
+        "arr.length",
+        "数组的长度"
+      ]
+    ],
+    "k": "diff",
+    "m": "是属性，不加括号，也不能赋值"
+  },
+  "jsMapSet\tsymmetricDifference()": {
+    "text": "const changed = before.symmetricDifference(after);",
+    "zh": "找出增加和去掉的所有内容",
+    "c": [
+      [
+        "a.symmetricDifference(b)",
+        "只在一边的"
+      ],
+      [
+        "a.difference(b)",
+        "只在 a 的"
+      ]
+    ],
+    "k": "split",
+    "m": "symmetric 对称的 + difference 差"
+  },
+  "jsMapSet\tunion()": {
+    "text": "const tags = mine.union(yours);",
+    "zh": "合并两个人的标签，去掉重复的",
+    "c": [
+      [
+        "a.union(b)",
+        "并集"
+      ],
+      [
+        "a.intersection(b)",
+        "交集"
+      ]
+    ],
+    "k": "use",
+    "m": "返回新的 Set，原来的不变"
+  },
   "jsMapSet\tvalues()": {
     "text": "const list = [...map.values()];",
     "zh": "把 Map 的所有值展开成数组",
@@ -44768,6 +46194,54 @@
     ],
     "k": "use",
     "m": "按插入顺序，迭代器只能消费一次"
+  },
+  "jsMath\tMath.E": {
+    "text": "console.log(Math.E.toFixed(3));",
+    "zh": "输出 2.718",
+    "c": [
+      [
+        "Math.E",
+        "约 2.718"
+      ],
+      [
+        "Math.exp(x)",
+        "它的 x 次方"
+      ]
+    ],
+    "k": "use",
+    "m": "算它的乘方时用 Math.exp 更精确"
+  },
+  "jsMath\tMath.LN10": {
+    "text": "const exponent = Math.log(value) / Math.LN10;",
+    "zh": "用换底公式算出以 10 为底的对数",
+    "c": [
+      [
+        "Math.LN10",
+        "约 2.303"
+      ],
+      [
+        "Math.LN2",
+        "约 0.693"
+      ]
+    ],
+    "k": "split",
+    "m": "LN 是自然对数，10 是真数"
+  },
+  "jsMath\tMath.LN2": {
+    "text": "const halfLife = Math.LN2 / decayRate;",
+    "zh": "由衰减率算出半衰期",
+    "c": [
+      [
+        "Math.LN2",
+        "约 0.693"
+      ],
+      [
+        "Math.LN10",
+        "约 2.303"
+      ]
+    ],
+    "k": "split",
+    "m": "LN 是自然对数，2 是真数"
   },
   "jsMath\tMath.PI": {
     "text": "const area = Math.PI * r ** 2;",
@@ -45057,6 +46531,22 @@
     "k": "split",
     "m": "exp+m1(minus 1)；x 近 0 更精确"
   },
+  "jsMath\tMath.f16round()": {
+    "text": "const half = Math.f16round(1.1);",
+    "zh": "看 1.1 存成半精度后变成多少",
+    "c": [
+      [
+        "Math.f16round(x)",
+        "转成半精度"
+      ],
+      [
+        "Math.fround(x)",
+        "转成单精度"
+      ]
+    ],
+    "k": "diff",
+    "m": "数字 16 表示 16 位"
+  },
   "jsMath\tMath.floor()": {
     "text": "const page = Math.floor(index / pageSize);",
     "zh": "根据元素下标计算从零开始的页码",
@@ -45321,6 +46811,22 @@
     "k": "use",
     "m": "负数得 NaN；立方根用 cbrt"
   },
+  "jsMath\tMath.sumPrecise()": {
+    "text": "const total = Math.sumPrecise([0.1, 0.2, 0.3]);",
+    "zh": "得到 0.6，逐个相加会有误差",
+    "c": [
+      [
+        "Math.sumPrecise(list)",
+        "参数是一组数"
+      ],
+      [
+        "list.reduce((a, b) => a + b)",
+        "逐个相加"
+      ]
+    ],
+    "k": "use",
+    "m": "2026 年才在各浏览器里可用"
+  },
   "jsMath\tMath.tan()": {
     "text": "const height = distance * Math.tan(angleRad);",
     "zh": "由水平距离和仰角求物体高度",
@@ -45368,6 +46874,70 @@
     ],
     "k": "diff",
     "m": "trunc 向零，floor 向负无穷"
+  },
+  "jsNumber\tBigInt()": {
+    "text": "const id = BigInt('9007199254740993');",
+    "zh": "把超出安全范围的编号精确地转成大整数",
+    "c": [
+      [
+        "BigInt('123')",
+        "转换字符串"
+      ],
+      [
+        "123n",
+        "直接写大整数"
+      ]
+    ],
+    "k": "use",
+    "m": "不能和普通数字直接混合运算"
+  },
+  "jsNumber\tBigInt.asIntN()": {
+    "text": "const value = BigInt.asIntN(64, sum);",
+    "zh": "把结果限制在 64 位有符号整数里",
+    "c": [
+      [
+        "BigInt.asIntN(64, n)",
+        "有符号"
+      ],
+      [
+        "BigInt.asUintN(64, n)",
+        "无符号"
+      ]
+    ],
+    "k": "diff",
+    "m": "多出的 U 表示无符号"
+  },
+  "jsNumber\tBigInt.asUintN()": {
+    "text": "const hash = BigInt.asUintN(64, a * b);",
+    "zh": "把乘积限制在 64 位无符号整数里",
+    "c": [
+      [
+        "BigInt.asUintN(64, n)",
+        "无符号"
+      ],
+      [
+        "BigInt.asIntN(64, n)",
+        "有符号"
+      ]
+    ],
+    "k": "diff",
+    "m": "U 是 unsigned，结果不会是负数"
+  },
+  "jsNumber\tNumber()": {
+    "text": "const age = Number(input.value);",
+    "zh": "把输入框里的文字转成数字",
+    "c": [
+      [
+        "Number('42')",
+        "得到 42"
+      ],
+      [
+        "Number('')",
+        "得到 0"
+      ]
+    ],
+    "k": "use",
+    "m": "整个字符串都要是数字，否则得到 NaN"
   },
   "jsNumber\tNumber.EPSILON": {
     "text": "const equal = Math.abs(0.1 + 0.2 - 0.3) < Number.EPSILON;",
@@ -45581,18 +47151,6 @@
     "k": "use",
     "m": "map(parseInt) 会把索引当进制"
   },
-  "jsNumber\tNumber.toInteger()": {
-    "text": "typeof Number.toInteger; // 'undefined', use Math.trunc()",
-    "zh": "该方法并不存在，应改用 Math.trunc 取整",
-    "c": [
-      [
-        "Math.trunc(x)",
-        "替代写法"
-      ]
-    ],
-    "k": "use",
-    "m": "早期提案已移除，用 Math.trunc"
-  },
   "jsNumber\ttoExponential()": {
     "text": "(123456).toExponential(2); // '1.23e+5'",
     "zh": "转为保留两位小数的科学计数法字符串",
@@ -45652,22 +47210,6 @@
     ],
     "k": "diff",
     "m": "按有效数字算，toFixed 按小数位"
-  },
-  "jsNumber\ttoSource()": {
-    "text": "typeof (42).toSource; // 'undefined' in modern engines",
-    "zh": "检测可知现代引擎已没有 toSource 方法",
-    "c": [
-      [
-        "String(num)",
-        "标准替代"
-      ],
-      [
-        "JSON.stringify(v)",
-        "序列化"
-      ]
-    ],
-    "k": "use",
-    "m": "非标准且已移除，勿用"
   },
   "jsNumber\ttoString()": {
     "text": "(255).toString(16); // 'ff'",
@@ -45895,7 +47437,7 @@
       ]
     ],
     "k": "use",
-    "m": "返回的对象没有原型，不能调用它的 toString"
+    "m": "2024 年起各浏览器才都支持"
   },
   "jsObject\tObject.hasOwn()": {
     "text": "if (Object.hasOwn(config, 'port')) listen(config.port);",
@@ -46329,6 +47871,22 @@
     "k": "diff",
     "m": "数值运算先 valueOf，模板串先 toString"
   },
+  "jsPromise\tAggregateError": {
+    "text": "Promise.any(mirrors).catch(e => { if (e instanceof AggregateError) log(e.errors); });",
+    "zh": "所有镜像都失败时，记录每一个原因",
+    "c": [
+      [
+        "e.errors",
+        "所有的错误"
+      ],
+      [
+        "e.message",
+        "总的说明"
+      ]
+    ],
+    "k": "use",
+    "m": "Promise.any 全部失败时抛出它"
+  },
   "jsPromise\tPromise.all()": {
     "text": "const [user, posts] = await Promise.all([getUser(), getPosts()]);",
     "zh": "并发执行两个请求，全部成功后解构结果",
@@ -46473,6 +48031,86 @@
     "k": "use",
     "m": "传入原生 Promise 原样返回"
   },
+  "jsPromise\tPromise.try()": {
+    "text": "Promise.try(() => JSON.parse(text)).catch(showError);",
+    "zh": "解析时直接抛出的错误也能统一处理",
+    "c": [
+      [
+        "Promise.try(fn, arg)",
+        "可以传参数"
+      ],
+      [
+        "Promise.resolve(fn())",
+        "接不住同步错误"
+      ]
+    ],
+    "k": "diff",
+    "m": "同步抛出的错误会变成失败"
+  },
+  "jsPromise\tPromise.withResolvers()": {
+    "text": "const { promise, resolve } = Promise.withResolvers();",
+    "zh": "得到一个 Promise 和让它成功的函数",
+    "c": [
+      [
+        "{ promise, resolve, reject }",
+        "返回这三项"
+      ],
+      [
+        "new Promise(executor)",
+        "传统写法"
+      ]
+    ],
+    "k": "use",
+    "m": "适合在别处决定成败的场合"
+  },
+  "jsPromise\tasync": {
+    "text": "async function load() { return (await fetch('/api')).json(); }",
+    "zh": "定义一个请求数据的异步函数",
+    "c": [
+      [
+        "async () => {}",
+        "异步箭头函数"
+      ],
+      [
+        "async function f() {}",
+        "异步函数"
+      ]
+    ],
+    "k": "use",
+    "m": "返回的值会自动包装成 Promise"
+  },
+  "jsPromise\tawait": {
+    "text": "const user = await fetchUser(id);",
+    "zh": "等用户数据取回来",
+    "c": [
+      [
+        "await Promise.all(tasks)",
+        "等全部完成"
+      ],
+      [
+        "try { await task } catch {}",
+        "处理失败"
+      ]
+    ],
+    "k": "use",
+    "m": "只能用在异步函数或模块的最外层"
+  },
+  "jsPromise\tfor await...of": {
+    "text": "async function read(stream) { for await (const chunk of stream) handle(chunk); }",
+    "zh": "逐块读取数据流",
+    "c": [
+      [
+        "for await (const x of it)",
+        "异步遍历"
+      ],
+      [
+        "for (const x of it)",
+        "普通遍历"
+      ]
+    ],
+    "k": "diff",
+    "m": "一项处理完才等下一项"
+  },
   "jsString\tString.fromCharCode()": {
     "text": "String.fromCharCode(72, 105); // 'Hi'",
     "zh": "由 UTF-16 码元生成字符串",
@@ -46520,6 +48158,22 @@
     ],
     "k": "spell",
     "m": "模板串不能以单个反斜杠结尾"
+  },
+  "jsString\tat()": {
+    "text": "const isQuestion = text.at(-1) === '?';",
+    "zh": "判断最后一个字符是不是问号",
+    "c": [
+      [
+        "s.at(-1)",
+        "最后一个字符"
+      ],
+      [
+        "s.charAt(0)",
+        "不支持负数"
+      ]
+    ],
+    "k": "diff",
+    "m": "越界时返回 undefined，不是空字符串"
   },
   "jsString\tcharAt()": {
     "text": "const initial = name.charAt(0).toUpperCase();",
@@ -46633,6 +48287,22 @@
     "k": "use",
     "m": "未找到返回 -1；索引 0 是假值"
   },
+  "jsString\tisWellFormed()": {
+    "text": "if (query.isWellFormed()) search(encodeURIComponent(query));",
+    "zh": "确认文字合法再编码，免得抛出错误",
+    "c": [
+      [
+        "s.isWellFormed()",
+        "检查"
+      ],
+      [
+        "s.toWellFormed()",
+        "修复"
+      ]
+    ],
+    "k": "use",
+    "m": "截断表情时会留下残缺的一半"
+  },
   "jsString\tlastIndexOf()": {
     "text": "const ext = file.slice(file.lastIndexOf('.') + 1);",
     "zh": "截取最后一个点之后的文件扩展名",
@@ -46648,6 +48318,22 @@
     ],
     "k": "use",
     "m": "从后向前找，但索引仍从头计"
+  },
+  "jsString\tlength": {
+    "text": "const isTooLong = title.length > 60;",
+    "zh": "判断标题是否超过 60 个字符",
+    "c": [
+      [
+        "s.length",
+        "字符个数"
+      ],
+      [
+        "[...s].length",
+        "按码点计数"
+      ]
+    ],
+    "k": "use",
+    "m": "它是属性，后面不加括号"
   },
   "jsString\tlocaleCompare()": {
     "text": "names.sort((a, b) => a.localeCompare(b, 'zh-CN'));",
@@ -46776,6 +48462,22 @@
     ],
     "k": "use",
     "m": "字符串模式只替换第一处"
+  },
+  "jsString\treplaceAll()": {
+    "text": "const path = 'a b c'.replaceAll(' ', '-');",
+    "zh": "把所有空格换成短横，得到 a-b-c",
+    "c": [
+      [
+        "s.replaceAll('a', 'b')",
+        "换掉全部"
+      ],
+      [
+        "s.replace('a', 'b')",
+        "只换第一处"
+      ]
+    ],
+    "k": "diff",
+    "m": "用正则时必须带 g 标志"
   },
   "jsString\tsearch()": {
     "text": "const i = 'abc123'.search(/\\d/); // 3",
@@ -46949,6 +48651,22 @@
     "k": "use",
     "m": "个别字符转后变长，如 ß 变 SS"
   },
+  "jsString\ttoWellFormed()": {
+    "text": "const url = '/search?q=' + encodeURIComponent(text.toWellFormed());",
+    "zh": "先修复残缺字符，再放进网址",
+    "c": [
+      [
+        "s.toWellFormed()",
+        "修复"
+      ],
+      [
+        "s.isWellFormed()",
+        "只检查"
+      ]
+    ],
+    "k": "use",
+    "m": "替换用的字符显示为带问号的菱形"
+  },
   "jsString\ttrim()": {
     "text": "const name = input.value.trim();",
     "zh": "去掉输入框内容首尾的空白",
@@ -46969,37 +48687,37 @@
     "k": "use",
     "m": "只处理首尾，中间空白保留"
   },
-  "jsString\ttrimLeft()": {
-    "text": "const s = '   hello'.trimLeft(); // 'hello'",
-    "zh": "去除字符串开头的空格",
+  "jsString\ttrimEnd()": {
+    "text": "const line = 'done   '.trimEnd();",
+    "zh": "去掉行末多余的空格",
     "c": [
       [
-        "str.trimLeft()",
-        "去开头空白"
+        "s.trimEnd()",
+        "只去末尾"
       ],
       [
-        "str.trimStart()",
-        "标准写法"
+        "s.trimStart()",
+        "只去开头"
       ]
     ],
-    "k": "diff",
-    "m": "是 trimStart() 别名，新代码用后者"
+    "k": "use",
+    "m": "旧名 trimRight 已不推荐使用"
   },
-  "jsString\ttrimRight()": {
-    "text": "const line = 'hello   '.trimRight(); // 'hello'",
-    "zh": "去除字符串右端的空格",
+  "jsString\ttrimStart()": {
+    "text": "const code = '    return x'.trimStart();",
+    "zh": "去掉这一行开头的缩进",
     "c": [
       [
-        "str.trimRight()",
-        "去末尾空白"
+        "s.trimStart()",
+        "只去开头"
       ],
       [
-        "str.trimEnd()",
-        "标准写法"
+        "s.trimEnd()",
+        "只去末尾"
       ]
     ],
-    "k": "diff",
-    "m": "是 trimEnd() 别名，新代码用后者"
+    "k": "use",
+    "m": "旧名 trimLeft 已不推荐使用"
   },
   "linuxCommand\tab": {
     "text": "ab -n 1000 -c 50 http://localhost/",
@@ -73357,6 +75075,22 @@
     "k": "use",
     "m": "用数组扩展时类型码必须相同"
   },
+  "python-array\tfrombytes()": {
+    "text": "nums.frombytes(sock.recv(1024))",
+    "zh": "把收到的字节解释成数字，添加到数组",
+    "c": [
+      [
+        "arr.frombytes(b)",
+        "从字节添加"
+      ],
+      [
+        "arr.tobytes()",
+        "转成字节"
+      ]
+    ],
+    "k": "use",
+    "m": "字节数必须是元素大小的整数倍"
+  },
   "python-array\tfromfile()": {
     "text": "with open(\"data.bin\", \"rb\") as f: arr.fromfile(f, 100)",
     "zh": "从二进制文件读取 100 个元素追加到数组",
@@ -73372,6 +75106,22 @@
     ],
     "k": "use",
     "m": "不足n个抛EOFError，已读元素保留"
+  },
+  "python-array\tfromlist()": {
+    "text": "nums.fromlist([4, 5, 6])",
+    "zh": "把列表里的三个数添加到末尾",
+    "c": [
+      [
+        "arr.fromlist(lst)",
+        "从列表添加"
+      ],
+      [
+        "arr.tolist()",
+        "转成列表"
+      ]
+    ],
+    "k": "diff",
+    "m": "有一个元素类型不对，就一个也不添加"
   },
   "python-array\tindex()": {
     "text": "pos = array.array('i', [5, 7, 9]).index(7)",
@@ -73404,6 +75154,22 @@
     ],
     "k": "use",
     "m": "插入点后元素后移，O(n)"
+  },
+  "python-array\titemsize": {
+    "text": "total = len(nums) * nums.itemsize",
+    "zh": "算出数组内容一共占多少字节",
+    "c": [
+      [
+        "arr.itemsize",
+        "单个元素的字节数"
+      ],
+      [
+        "len(arr)",
+        "元素个数"
+      ]
+    ],
+    "k": "split",
+    "m": "item 元素 + size 大小"
   },
   "python-array\tpop()": {
     "text": "last = arr.pop()",
@@ -73453,6 +75219,70 @@
     "k": "use",
     "m": "原地反转返回None，勿赋值回变量"
   },
+  "python-array\ttobytes()": {
+    "text": "sock.sendall(nums.tobytes())",
+    "zh": "把数组转成字节后发送出去",
+    "c": [
+      [
+        "arr.tobytes()",
+        "转成字节"
+      ],
+      [
+        "arr.frombytes(b)",
+        "从字节添加"
+      ]
+    ],
+    "k": "use",
+    "m": "旧名 tostring 已在 3.9 移除"
+  },
+  "python-array\ttofile()": {
+    "text": "with open(\"data.bin\", \"wb\") as f: nums.tofile(f)",
+    "zh": "把数组写进二进制文件",
+    "c": [
+      [
+        "arr.tofile(f)",
+        "写入文件"
+      ],
+      [
+        "arr.fromfile(f, n)",
+        "从文件读取"
+      ]
+    ],
+    "k": "use",
+    "m": "文件要用 \"wb\" 模式打开"
+  },
+  "python-array\ttolist()": {
+    "text": "values = nums.tolist()",
+    "zh": "把数组转成列表",
+    "c": [
+      [
+        "arr.tolist()",
+        "转成列表"
+      ],
+      [
+        "arr.fromlist(lst)",
+        "从列表添加"
+      ]
+    ],
+    "k": "split",
+    "m": "to 到 + list 列表"
+  },
+  "python-array\ttypecode": {
+    "text": "if nums.typecode == \"d\": print(\"double\")",
+    "zh": "数组存的是双精度小数时输出提示",
+    "c": [
+      [
+        "array(\"i\", [1, 2])",
+        "整数数组"
+      ],
+      [
+        "array(\"d\", [0.5])",
+        "小数数组"
+      ]
+    ],
+    "k": "use",
+    "m": "它是属性，后面不加括号"
+  },
   "python-builtin\tabs": {
     "text": "diff = abs(expected - actual)",
     "zh": "计算期望值与实际值的绝对差",
@@ -73469,6 +75299,22 @@
     "k": "use",
     "m": "复数返回模长；自定义类用__abs__"
   },
+  "python-builtin\taiter": {
+    "text": "stream = aiter(client.messages())",
+    "zh": "得到消息流的异步迭代器",
+    "c": [
+      [
+        "aiter(obj)",
+        "异步迭代器"
+      ],
+      [
+        "iter(obj)",
+        "普通迭代器"
+      ]
+    ],
+    "k": "split",
+    "m": "a 表示 async，异步的"
+  },
   "python-builtin\tall": {
     "text": "ok = all(x > 0 for x in nums)",
     "zh": "检查 nums 中的元素是否全为正数",
@@ -73484,6 +75330,22 @@
     ],
     "k": "use",
     "m": "空可迭代对象返回True；遇假即停"
+  },
+  "python-builtin\tanext": {
+    "text": "first = await anext(stream, None)",
+    "zh": "等待第一条消息，没有就得到 None",
+    "c": [
+      [
+        "await anext(it)",
+        "异步取下一个"
+      ],
+      [
+        "next(it)",
+        "普通取下一个"
+      ]
+    ],
+    "k": "split",
+    "m": "a 表示 async，异步的"
   },
   "python-builtin\tany": {
     "text": "has_py = any(f.endswith('.py') for f in files)",
@@ -73628,6 +75490,38 @@
     ],
     "k": "diff",
     "m": "chr与ord互逆；上限0x10FFFF"
+  },
+  "python-builtin\tclassmethod": {
+    "text": "@classmethod\ndef from_json(cls, data): return cls(**data)",
+    "zh": "给类加一个由字典创建对象的方法",
+    "c": [
+      [
+        "@classmethod",
+        "第一个参数是类"
+      ],
+      [
+        "@staticmethod",
+        "没有特殊参数"
+      ]
+    ],
+    "k": "diff",
+    "m": "第一个参数习惯写成 cls"
+  },
+  "python-builtin\tcompile": {
+    "text": "code = compile(\"x + 1\", \"<input>\", \"eval\")",
+    "zh": "把一个表达式编译好，之后可以反复计算",
+    "c": [
+      [
+        "compile(src, name, \"exec\")",
+        "编译多条语句"
+      ],
+      [
+        "compile(src, name, \"eval\")",
+        "编译表达式"
+      ]
+    ],
+    "k": "use",
+    "m": "反复执行同一段代码时更快"
   },
   "python-builtin\tcomplex": {
     "text": "z = complex(3, 4); print(abs(z))  # 5.0",
@@ -74411,6 +76305,22 @@
     "k": "diff",
     "m": "sorted返回新列表；list.sort原地"
   },
+  "python-builtin\tstaticmethod": {
+    "text": "@staticmethod\ndef to_f(c): return c * 9 / 5 + 32",
+    "zh": "把换算函数放在类里，不用创建对象就能调用",
+    "c": [
+      [
+        "@staticmethod",
+        "没有特殊参数"
+      ],
+      [
+        "@classmethod",
+        "第一个参数是类"
+      ]
+    ],
+    "k": "diff",
+    "m": "用不到 self 和 cls 时选它"
+  },
   "python-builtin\tstr": {
     "text": "label = \"ID-\" + str(42)",
     "zh": "将整数转为字符串后拼接成 ID-42",
@@ -74531,7 +76441,39 @@
     "k": "use",
     "m": "默认按最短者截断；strict需3.10+"
   },
-  "python-class\t__call__(self, args, kwargs)": {
+  "python-class\t__add__(self, other)": {
+    "text": "def __add__(self, other): return Vector(self.x + other.x, self.y + other.y)",
+    "zh": "让两个向量可以相加",
+    "c": [
+      [
+        "a + b",
+        "会调用它"
+      ],
+      [
+        "a += b",
+        "也可能用到它"
+      ]
+    ],
+    "k": "use",
+    "m": "返回新对象，不要修改自己"
+  },
+  "python-class\t__bool__(self)": {
+    "text": "def __bool__(self): return len(self.items) > 0",
+    "zh": "有内容时当作真，空的时候当作假",
+    "c": [
+      [
+        "if obj:",
+        "会调用它"
+      ],
+      [
+        "bool(obj)",
+        "会调用它"
+      ]
+    ],
+    "k": "use",
+    "m": "没有定义时改用 __len__，都没有就为真"
+  },
+  "python-class\t__call__(self, *args, **kwargs)": {
     "text": "def __call__(self, *args, **kwargs): return self.func(*args, **kwargs)",
     "zh": "让实例可像函数一样调用，并转发全部参数",
     "c": [
@@ -74543,21 +76485,21 @@
     "k": "use",
     "m": "obj()查类上的__call__，忽略实例属性"
   },
-  "python-class\t__cmp__(self, other)": {
-    "text": "def __cmp__(self, other): return cmp(self.age, other.age)",
-    "zh": "Python 2 中按年龄比较两个对象",
+  "python-class\t__contains__(self, item)": {
+    "text": "def __contains__(self, item): return item in self.items",
+    "zh": "让对象支持 x in obj 的写法",
     "c": [
       [
-        "__eq__ / __lt__",
-        "富比较方法"
+        "x in obj",
+        "会调用它"
       ],
       [
-        "@total_ordering",
-        "补全比较方法"
+        "x not in obj",
+        "也会调用它"
       ]
     ],
     "k": "use",
-    "m": "Python 3已移除__cmp__和cmp()"
+    "m": "没有定义时会逐个遍历来找"
   },
   "python-class\t__del__(self)": {
     "text": "def __del__(self): print('object destroyed')",
@@ -74591,6 +76533,54 @@
     "k": "use",
     "m": "方法内del self.x会无限递归"
   },
+  "python-class\t__enter__(self)": {
+    "text": "def __enter__(self): self.start = perf_counter(); return self",
+    "zh": "进入代码块时开始计时",
+    "c": [
+      [
+        "with obj as x:",
+        "会调用它"
+      ],
+      [
+        "return self",
+        "常见的返回值"
+      ]
+    ],
+    "k": "use",
+    "m": "要和 __exit__ 一起定义"
+  },
+  "python-class\t__eq__(self, other)": {
+    "text": "def __eq__(self, other): return self.id == other.id",
+    "zh": "编号相同就算同一个对象",
+    "c": [
+      [
+        "__eq__",
+        "对应 =="
+      ],
+      [
+        "__ne__",
+        "对应 !="
+      ]
+    ],
+    "k": "split",
+    "m": "eq 是 equal 相等的缩写"
+  },
+  "python-class\t__exit__(self, exc_type, exc_value, traceback)": {
+    "text": "def __exit__(self, exc_type, exc_value, traceback): self.conn.close()",
+    "zh": "离开代码块时关闭连接",
+    "c": [
+      [
+        "exc_type is None",
+        "没有出错"
+      ],
+      [
+        "return True",
+        "吞掉错误"
+      ]
+    ],
+    "k": "use",
+    "m": "三个参数是错误的类型、内容和位置"
+  },
   "python-class\t__getattr__(self, name)": {
     "text": "def __getattr__(self, name): return getattr(self._obj, name)",
     "zh": "将找不到的属性访问委托给内部对象",
@@ -74623,6 +76613,38 @@
     "k": "use",
     "m": "方法内直接访问self.x会无限递归"
   },
+  "python-class\t__getitem__(self, key)": {
+    "text": "def __getitem__(self, key): return self.items[key]",
+    "zh": "让对象可以用 obj[0] 取值",
+    "c": [
+      [
+        "obj[key]",
+        "会调用它"
+      ],
+      [
+        "obj[1:3]",
+        "key 是切片对象"
+      ]
+    ],
+    "k": "split",
+    "m": "get 取 + item 元素"
+  },
+  "python-class\t__hash__(self)": {
+    "text": "def __hash__(self): return hash((self.x, self.y))",
+    "zh": "用两个坐标算出哈希值",
+    "c": [
+      [
+        "hash(obj)",
+        "会调用它"
+      ],
+      [
+        "{obj}",
+        "放进集合时调用"
+      ]
+    ],
+    "k": "use",
+    "m": "只定义 __eq__ 时，对象不能再当键"
+  },
   "python-class\t__index__(self)": {
     "text": "def __index__(self): return self.value",
     "zh": "让对象可直接用作序列索引或切片边界",
@@ -74639,7 +76661,7 @@
     "k": "diff",
     "m": "__index__表无损整数，__int__可截断"
   },
-  "python-class\t__init__(self, args)": {
+  "python-class\t__init__(self, *args)": {
     "text": "def __init__(self, name): self.name = name",
     "zh": "创建实例时用参数初始化 name 属性",
     "c": [
@@ -74654,6 +76676,54 @@
     ],
     "k": "use",
     "m": "只初始化不创建实例，须返回None"
+  },
+  "python-class\t__iter__(self)": {
+    "text": "def __iter__(self): return iter(self.items)",
+    "zh": "遍历对象时，依次给出内部列表的元素",
+    "c": [
+      [
+        "for x in obj:",
+        "会调用它"
+      ],
+      [
+        "list(obj)",
+        "会调用它"
+      ]
+    ],
+    "k": "use",
+    "m": "也可以用 yield 写成生成器"
+  },
+  "python-class\t__len__(self)": {
+    "text": "def __len__(self): return len(self.items)",
+    "zh": "用内部列表的长度作为对象的长度",
+    "c": [
+      [
+        "len(obj)",
+        "会调用它"
+      ],
+      [
+        "if obj:",
+        "也可能用到它"
+      ]
+    ],
+    "k": "use",
+    "m": "返回 0 时，对象在判断里当作假"
+  },
+  "python-class\t__lt__(self, other)": {
+    "text": "def __lt__(self, other): return self.score < other.score",
+    "zh": "按分数比较大小，这样就能直接排序",
+    "c": [
+      [
+        "a < b",
+        "会调用它"
+      ],
+      [
+        "sorted(items)",
+        "也会调用它"
+      ]
+    ],
+    "k": "split",
+    "m": "lt 是 less than 小于的缩写"
   },
   "python-class\t__new__(cls)": {
     "text": "def __new__(cls): return super().__new__(cls)",
@@ -74671,21 +76741,21 @@
     "k": "use",
     "m": "返回非cls实例时不调__init__"
   },
-  "python-class\t__nonzero__(self)": {
-    "text": "def __nonzero__(self): return len(self.items) > 0",
-    "zh": "Python 2 中按是否有元素决定对象真假",
+  "python-class\t__next__(self)": {
+    "text": "def __next__(self): return next(self.rows).strip()",
+    "zh": "每次取出下一行，去掉首尾空白",
     "c": [
       [
-        "__bool__(self)",
-        "现用方法"
+        "next(it)",
+        "会调用它"
       ],
       [
-        "__len__(self)",
-        "真值后备"
+        "raise StopIteration",
+        "表示结束"
       ]
     ],
-    "k": "diff",
-    "m": "Py2用__nonzero__；Py3用__bool__"
+    "k": "use",
+    "m": "和 __iter__ 一起定义才是迭代器"
   },
   "python-class\t__repr__(self)": {
     "text": "def __repr__(self): return f'User({self.name!r})'",
@@ -74703,7 +76773,7 @@
     "k": "use",
     "m": "未定义__str__时str()也用它"
   },
-  "python-class\t__setattr__(self, name, attr)": {
+  "python-class\t__setattr__(self, name, value)": {
     "text": "def __setattr__(self, name, attr): super().__setattr__(name, attr)",
     "zh": "拦截属性赋值，再交给父类实际保存",
     "c": [
@@ -74718,6 +76788,22 @@
     ],
     "k": "use",
     "m": "方法内写self.x=v会无限递归"
+  },
+  "python-class\t__setitem__(self, key, value)": {
+    "text": "def __setitem__(self, key, value): self.items[key] = value",
+    "zh": "让对象可以用 obj[0] = 1 赋值",
+    "c": [
+      [
+        "obj[key] = value",
+        "会调用它"
+      ],
+      [
+        "del obj[key]",
+        "删除元素"
+      ]
+    ],
+    "k": "split",
+    "m": "set 设置 + item 元素"
   },
   "python-class\t__str__(self)": {
     "text": "def __str__(self): return f'User: {self.name}'",
@@ -81695,6 +83781,38 @@
     "k": "spell",
     "m": "两个 %% 才表示一个字面量 %"
   },
+  "python-date\t%A": {
+    "text": "print(day.strftime(\"%A\"))",
+    "zh": "输出这一天是星期几",
+    "c": [
+      [
+        "%A",
+        "星期全称"
+      ],
+      [
+        "%a",
+        "星期简写"
+      ]
+    ],
+    "k": "diff",
+    "m": "大写全称，小写简写"
+  },
+  "python-date\t%B": {
+    "text": "print(day.strftime(\"%B %d, %Y\"))",
+    "zh": "输出 December 31, 2026 这样的日期",
+    "c": [
+      [
+        "%B",
+        "月份全称"
+      ],
+      [
+        "%b",
+        "月份简写"
+      ]
+    ],
+    "k": "diff",
+    "m": "大写全称，小写简写"
+  },
   "python-date\t%H": {
     "text": "print(datetime.now().strftime('%H:%M'))",
     "zh": "按 24 小时制输出当前时和分",
@@ -81727,6 +83845,22 @@
     "k": "use",
     "m": "解析时 %p 须配 %I 才影响小时"
   },
+  "python-date\t%M": {
+    "text": "print(now.strftime(\"%H:%M\"))",
+    "zh": "输出 08:30 这样的时间",
+    "c": [
+      [
+        "%M",
+        "分钟"
+      ],
+      [
+        "%m",
+        "月份"
+      ]
+    ],
+    "k": "diff",
+    "m": "大写是分钟，小写是月份"
+  },
   "python-date\t%S": {
     "text": "stamp = datetime.now().strftime('%H%M%S')",
     "zh": "生成时分秒紧凑时间串",
@@ -81758,6 +83892,22 @@
     ],
     "k": "diff",
     "m": "%U 周日起算；首个周日前为第 00 周"
+  },
+  "python-date\t%Y": {
+    "text": "print(now.strftime(\"%Y-%m-%d\"))",
+    "zh": "输出 2026-12-31 这样的日期",
+    "c": [
+      [
+        "%Y",
+        "四位年份"
+      ],
+      [
+        "%y",
+        "两位年份"
+      ]
+    ],
+    "k": "diff",
+    "m": "大写四位，小写两位"
   },
   "python-date\t%Z": {
     "text": "print(datetime.now(timezone.utc).strftime('%H:%M %Z'))",
@@ -81834,6 +83984,22 @@
     ],
     "k": "diff",
     "m": "%d 是月内日(01-31)，%j 是年内日"
+  },
+  "python-date\t%f": {
+    "text": "print(now.strftime(\"%H:%M:%S.%f\"))",
+    "zh": "输出精确到微秒的时间",
+    "c": [
+      [
+        "%f",
+        "微秒"
+      ],
+      [
+        "%S",
+        "秒"
+      ]
+    ],
+    "k": "use",
+    "m": "只取前三位就是毫秒"
   },
   "python-date\t%j": {
     "text": "print(date(2024, 12, 31).strftime('%j'))",
@@ -81983,22 +84149,6 @@
     "k": "use",
     "m": "naive 对象会被视为系统本地时间"
   },
-  "python-date\tclock()": {
-    "text": "start = time.perf_counter()  # replaces time.clock()",
-    "zh": "用 perf_counter 替代已移除的 clock 计时",
-    "c": [
-      [
-        "time.perf_counter()",
-        "高精度计时"
-      ],
-      [
-        "time.process_time()",
-        "进程CPU时间"
-      ]
-    ],
-    "k": "use",
-    "m": "time.clock() 已在 3.8 移除"
-  },
   "python-date\tctime()": {
     "text": "print(time.ctime(0))",
     "zh": "将纪元起点时间戳转为本地时间字符串",
@@ -82046,6 +84196,22 @@
     ],
     "k": "use",
     "m": "返回 timedelta 或 None，非布尔值"
+  },
+  "python-date\tfromisoformat()": {
+    "text": "start = datetime.fromisoformat(\"2026-12-31T08:00:00\")",
+    "zh": "把标准格式的字符串转成时间",
+    "c": [
+      [
+        "fromisoformat(text)",
+        "字符串转时间"
+      ],
+      [
+        "isoformat()",
+        "时间转字符串"
+      ]
+    ],
+    "k": "split",
+    "m": "from 从 + iso 标准 + format 格式"
   },
   "python-date\tgmtime()": {
     "text": "utc = time.gmtime(0); print(utc.tm_year)",
@@ -82145,6 +84311,38 @@
     "k": "use",
     "m": "按本地时区解释输入，返回浮点数"
   },
+  "python-date\tnow()": {
+    "text": "created = datetime.now(timezone.utc)",
+    "zh": "记下现在的时间，带世界时时区",
+    "c": [
+      [
+        "datetime.now()",
+        "本地时间"
+      ],
+      [
+        "datetime.now(timezone.utc)",
+        "带时区的世界时"
+      ]
+    ],
+    "k": "use",
+    "m": "utcnow 已不推荐，改用带时区的写法"
+  },
+  "python-date\tperf_counter()": {
+    "text": "start = perf_counter(); work(); print(perf_counter() - start)",
+    "zh": "测量一段代码运行了多少秒",
+    "c": [
+      [
+        "time.perf_counter()",
+        "测量用时"
+      ],
+      [
+        "time.time()",
+        "当前时间戳"
+      ]
+    ],
+    "k": "use",
+    "m": "clock 在 3.8 移除，用它代替"
+  },
   "python-date\tsleep()": {
     "text": "time.sleep(0.5)",
     "zh": "让当前线程暂停约 0.5 秒",
@@ -82177,6 +84375,22 @@
     "k": "diff",
     "m": "strftime 转字符串，strptime 解析"
   },
+  "python-date\tstrptime()": {
+    "text": "day = datetime.strptime(\"2026-12-31\", \"%Y-%m-%d\")",
+    "zh": "把字符串解析成日期",
+    "c": [
+      [
+        "strptime(text, fmt)",
+        "字符串转时间"
+      ],
+      [
+        "strftime(fmt)",
+        "时间转字符串"
+      ]
+    ],
+    "k": "diff",
+    "m": "p 是 parse 解析，f 是 format 格式化"
+  },
   "python-date\ttime()": {
     "text": "t = datetime.now().time()",
     "zh": "从当前日期时间中提取时间部分",
@@ -82192,6 +84406,38 @@
     ],
     "k": "use",
     "m": "time() 丢弃 tzinfo，但保留 fold"
+  },
+  "python-date\ttimedelta()": {
+    "text": "tomorrow = date.today() + timedelta(days=1)",
+    "zh": "用今天加一天，得到明天",
+    "c": [
+      [
+        "timedelta(days=7)",
+        "一周"
+      ],
+      [
+        "timedelta(hours=8)",
+        "八小时"
+      ]
+    ],
+    "k": "split",
+    "m": "time 时间 + delta 差"
+  },
+  "python-date\ttimestamp()": {
+    "text": "ms = int(now.timestamp() * 1000)",
+    "zh": "得到毫秒单位的时间戳",
+    "c": [
+      [
+        "dt.timestamp()",
+        "时间转时间戳"
+      ],
+      [
+        "datetime.fromtimestamp(s)",
+        "时间戳转时间"
+      ]
+    ],
+    "k": "split",
+    "m": "time 时间 + stamp 戳"
   },
   "python-date\ttimetuple()": {
     "text": "t = date(2024, 3, 1).timetuple(); print(t.tm_yday)",
@@ -82225,6 +84471,22 @@
     "k": "diff",
     "m": "timetz 保留 tzinfo，time 丢弃"
   },
+  "python-date\ttoday()": {
+    "text": "days_left = (deadline - date.today()).days",
+    "zh": "算出离截止日期还有几天",
+    "c": [
+      [
+        "date.today()",
+        "今天"
+      ],
+      [
+        "datetime.now()",
+        "现在的日期时间"
+      ]
+    ],
+    "k": "diff",
+    "m": "date 的结果只有年月日"
+  },
   "python-date\ttoordinal()": {
     "text": "days = date(2024, 3, 1).toordinal() - date(2024, 1, 1).toordinal()",
     "zh": "用公历序数相减计算两个日期相差天数",
@@ -82240,6 +84502,22 @@
     ],
     "k": "use",
     "m": "公元 1 年 1 月 1 日序数为 1"
+  },
+  "python-date\ttotal_seconds()": {
+    "text": "minutes = (end - start).total_seconds() / 60",
+    "zh": "算出两个时间相差多少分钟",
+    "c": [
+      [
+        "delta.total_seconds()",
+        "总秒数"
+      ],
+      [
+        "delta.seconds",
+        "不含整天的部分"
+      ]
+    ],
+    "k": "diff",
+    "m": "seconds 属性不含整天，容易用错"
   },
   "python-date\ttzname()": {
     "text": "name = datetime.now().astimezone().tzname()",
@@ -82271,6 +84549,22 @@
     "k": "diff",
     "m": "weekday 从 0 起，isoweekday 从 1 起"
   },
+  "python-file\tbuffer": {
+    "text": "data = sys.stdin.buffer.read()",
+    "zh": "从标准输入读取原始字节",
+    "c": [
+      [
+        "sys.stdin.buffer",
+        "读取字节"
+      ],
+      [
+        "sys.stdout.buffer.write(b)",
+        "写出字节"
+      ]
+    ],
+    "k": "use",
+    "m": "只有文本模式打开的文件才有"
+  },
   "python-file\tclose()": {
     "text": "f = open('a.txt'); data = f.read(); f.close()",
     "zh": "打开文件读取内容后关闭",
@@ -82288,8 +84582,8 @@
     "m": "可重复调用；优先用 with 自动关闭"
   },
   "python-file\tclosed": {
-    "text": "with open('a.txt') as f: pass print(f.closed)",
-    "zh": "退出 with 块后检查文件是否已关闭",
+    "text": "f = open('a.txt'); f.close(); print(f.closed)",
+    "zh": "关闭文件后，检查它是否已经关闭",
     "c": [
       [
         "f.closed",
@@ -82303,7 +84597,23 @@
     "k": "use",
     "m": "closed 是只读属性，不加括号"
   },
-  "python-file\tencoding()": {
+  "python-file\tdetach()": {
+    "text": "raw = sys.stdout.detach()",
+    "zh": "取出标准输出底下的二进制流",
+    "c": [
+      [
+        "f.detach()",
+        "分离底层对象"
+      ],
+      [
+        "f.buffer",
+        "只访问，不分离"
+      ]
+    ],
+    "k": "diff",
+    "m": "与 attach（连接）意思相反"
+  },
+  "python-file\tencoding": {
     "text": "print(open('a.txt', encoding='utf-8').encoding)",
     "zh": "查看文本文件对象使用的编码名称",
     "c": [
@@ -82439,22 +84749,6 @@
     "k": "diff",
     "m": "属性 newlines 有 s，open 参数无 s"
   },
-  "python-file\tnext()": {
-    "text": "with open('data.csv') as f: header = next(f)",
-    "zh": "读取文件首行作为表头",
-    "c": [
-      [
-        "next(f)",
-        "读取下一行"
-      ],
-      [
-        "next(f, None)",
-        "到末尾返回默认值"
-      ]
-    ],
-    "k": "diff",
-    "m": "Py3用next(f)，无f.next()"
-  },
   "python-file\tread()": {
     "text": "with open('data.bin', 'rb') as f: head = f.read(16)",
     "zh": "以二进制方式读取文件前 16 字节",
@@ -82470,6 +84764,38 @@
     ],
     "k": "use",
     "m": "文本模式按字符计，二进制按字节"
+  },
+  "python-file\treadable()": {
+    "text": "if f.readable(): text = f.read()",
+    "zh": "文件可以读时才读取内容",
+    "c": [
+      [
+        "f.readable()",
+        "能不能读"
+      ],
+      [
+        "f.writable()",
+        "能不能写"
+      ]
+    ],
+    "k": "split",
+    "m": "read 读 + able 能够"
+  },
+  "python-file\treadinto()": {
+    "text": "size = f.readinto(chunk)",
+    "zh": "把数据读进已有的 bytearray",
+    "c": [
+      [
+        "f.readinto(buf)",
+        "读进已有缓冲区"
+      ],
+      [
+        "f.read(n)",
+        "返回新的字节"
+      ]
+    ],
+    "k": "use",
+    "m": "反复读大文件时不用重新分配内存"
   },
   "python-file\treadline()": {
     "text": "first = f.readline().rstrip('\\n')",
@@ -82519,21 +84845,21 @@
     "k": "use",
     "m": "文本模式不支持非零末尾偏移"
   },
-  "python-file\tsoftspace": {
-    "text": "import sys; sys.stdout.softspace = 0",
-    "zh": "Python 2 中取消下一次 print 前的自动空格",
+  "python-file\tseekable()": {
+    "text": "if f.seekable(): f.seek(0)",
+    "zh": "可以移动位置时回到文件开头",
     "c": [
       [
-        "print 'a',",
-        "Py2软空格"
+        "f.seekable()",
+        "能不能移动位置"
       ],
       [
-        "print(a, end='')",
-        "Py3控制结尾"
+        "f.seek(0)",
+        "回到开头"
       ]
     ],
-    "k": "use",
-    "m": "仅Py2的文件属性，Py3已移除"
+    "k": "split",
+    "m": "seek 移动位置 + able 能够"
   },
   "python-file\ttell()": {
     "text": "f.read(5); pos = f.tell()",
@@ -82567,6 +84893,22 @@
     "k": "use",
     "m": "截断不移动指针，必要时先seek(0)"
   },
+  "python-file\twritable()": {
+    "text": "if not f.writable(): raise OSError(\"read-only file\")",
+    "zh": "文件不能写时抛出错误",
+    "c": [
+      [
+        "f.writable()",
+        "能不能写"
+      ],
+      [
+        "f.readable()",
+        "能不能读"
+      ]
+    ],
+    "k": "spell",
+    "m": "write 去掉 e 再加 able"
+  },
   "python-file\twrite()": {
     "text": "with open('log.txt', 'a') as f: f.write('done\\n')",
     "zh": "以追加模式向日志文件写入一行",
@@ -82598,22 +84940,6 @@
     ],
     "k": "use",
     "m": "名带lines，但不自动加换行符"
-  },
-  "python-file\txreadlines()": {
-    "text": "for line in f.xreadlines(): process(line)",
-    "zh": "Python 2 中逐行惰性读取并处理文件",
-    "c": [
-      [
-        "f.xreadlines()",
-        "Py2惰性读行"
-      ],
-      [
-        "for line in f:",
-        "推荐写法"
-      ]
-    ],
-    "k": "use",
-    "m": "仅Py2且已过时，直接迭代文件"
   },
   "python-math\tmath.acos(x)": {
     "text": "angle = math.acos(dot / (norm_a * norm_b))",
@@ -82743,6 +85069,22 @@
     "k": "use",
     "m": "向正无穷取整，-1.5得-1"
   },
+  "python-math\tmath.comb(n, k)": {
+    "text": "ways = math.comb(5, 2)",
+    "zh": "从 5 个人里选 2 个，有 10 种选法",
+    "c": [
+      [
+        "math.comb(n, k)",
+        "不分先后"
+      ],
+      [
+        "math.perm(n, k)",
+        "分先后"
+      ]
+    ],
+    "k": "split",
+    "m": "combination 组合的缩写"
+  },
   "python-math\tmath.copysign(x,y)": {
     "text": "v = math.copysign(5, -0.0)  # -5.0",
     "zh": "取 5 的数值和 -0.0 的符号，得 -5.0",
@@ -82806,6 +85148,22 @@
     ],
     "k": "use",
     "m": "角度=弧度×180/π"
+  },
+  "python-math\tmath.dist(p, q)": {
+    "text": "length = math.dist((0, 0), (3, 4))",
+    "zh": "算出两点的距离 5.0",
+    "c": [
+      [
+        "math.dist(p, q)",
+        "两点的距离"
+      ],
+      [
+        "math.hypot(x, y)",
+        "到原点的距离"
+      ]
+    ],
+    "k": "split",
+    "m": "distance 距离的缩写"
   },
   "python-math\tmath.e": {
     "text": "amount = principal * math.e ** (rate * years)",
@@ -82935,6 +85293,22 @@
     "k": "diff",
     "m": "fsum跟踪舍入误差，比sum精确"
   },
+  "python-math\tmath.gcd(a, b)": {
+    "text": "d = math.gcd(12, 18)",
+    "zh": "求出 12 和 18 的最大公约数 6",
+    "c": [
+      [
+        "math.gcd(a, b)",
+        "最大公约数"
+      ],
+      [
+        "math.lcm(a, b)",
+        "最小公倍数"
+      ]
+    ],
+    "k": "split",
+    "m": "greatest common divisor"
+  },
   "python-math\tmath.hypot(x,y)": {
     "text": "length = math.hypot(3, 4)  # 5.0",
     "zh": "计算直角边为 3 和 4 的斜边长",
@@ -82950,6 +85324,38 @@
     ],
     "k": "use",
     "m": "避免平方中间溢出，3.8起多维"
+  },
+  "python-math\tmath.inf": {
+    "text": "best = math.inf",
+    "zh": "用无穷大作为最小值的初始值",
+    "c": [
+      [
+        "-math.inf",
+        "负无穷大"
+      ],
+      [
+        "float(\"inf\")",
+        "等价的写法"
+      ]
+    ],
+    "k": "split",
+    "m": "infinity 无穷大的前三个字母"
+  },
+  "python-math\tmath.isclose(a, b)": {
+    "text": "assert math.isclose(0.1 + 0.2, 0.3)",
+    "zh": "确认两个小数在误差范围内相等",
+    "c": [
+      [
+        "rel_tol=1e-9",
+        "相对误差"
+      ],
+      [
+        "abs_tol=1e-9",
+        "绝对误差"
+      ]
+    ],
+    "k": "use",
+    "m": "小数不要用 == 比较；和 0 比要设 abs_tol"
   },
   "python-math\tmath.isinf(x)": {
     "text": "print(math.isinf(float('-inf')))  # True",
@@ -82982,6 +85388,38 @@
     ],
     "k": "use",
     "m": "NaN不等于自身，不能用==判断"
+  },
+  "python-math\tmath.isqrt(n)": {
+    "text": "limit = math.isqrt(n) + 1",
+    "zh": "判断质数时，只要试到平方根为止",
+    "c": [
+      [
+        "math.isqrt(17)",
+        "得到 4"
+      ],
+      [
+        "math.sqrt(17)",
+        "得到 4.123…"
+      ]
+    ],
+    "k": "diff",
+    "m": "i 表示 integer，结果是整数"
+  },
+  "python-math\tmath.lcm(a, b)": {
+    "text": "days = math.lcm(4, 6)",
+    "zh": "一个每 4 天、一个每 6 天，隔 12 天再碰上",
+    "c": [
+      [
+        "math.lcm(a, b)",
+        "最小公倍数"
+      ],
+      [
+        "math.gcd(a, b)",
+        "最大公约数"
+      ]
+    ],
+    "k": "split",
+    "m": "least common multiple"
   },
   "python-math\tmath.ldexp(x,i)": {
     "text": "value = math.ldexp(0.5, 4)  # 8.0",
@@ -83051,6 +85489,22 @@
     "k": "use",
     "m": "x近0时更精确，需x>-1"
   },
+  "python-math\tmath.log2(x)": {
+    "text": "depth = math.ceil(math.log2(count + 1))",
+    "zh": "算出放下这些节点的二叉树最少有几层",
+    "c": [
+      [
+        "math.log2(8)",
+        "得到 3.0"
+      ],
+      [
+        "math.log10(100)",
+        "得到 2.0"
+      ]
+    ],
+    "k": "use",
+    "m": "比传入底数 2 的写法更精确"
+  },
   "python-math\tmath.modf(x)": {
     "text": "frac, whole = math.modf(-3.5)  # (-0.5, -3.0)",
     "zh": "拆分出小数部分和整数部分",
@@ -83066,6 +85520,38 @@
     ],
     "k": "use",
     "m": "小数在前整数在后，均为float"
+  },
+  "python-math\tmath.nan": {
+    "text": "average = total / count if count else math.nan",
+    "zh": "没有数据时，用它表示没有平均值",
+    "c": [
+      [
+        "math.isnan(x)",
+        "判断是不是它"
+      ],
+      [
+        "float(\"nan\")",
+        "等价的写法"
+      ]
+    ],
+    "k": "split",
+    "m": "not a number 的缩写"
+  },
+  "python-math\tmath.perm(n, k)": {
+    "text": "ways = math.perm(5, 2)",
+    "zh": "从 5 个人里选正、副班长，有 20 种选法",
+    "c": [
+      [
+        "math.perm(n, k)",
+        "分先后"
+      ],
+      [
+        "math.comb(n, k)",
+        "不分先后"
+      ]
+    ],
+    "k": "split",
+    "m": "permutation 排列的缩写"
   },
   "python-math\tmath.pi": {
     "text": "area = math.pi * radius ** 2",
@@ -83096,6 +85582,22 @@
     ],
     "k": "diff",
     "m": "math.pow总返回float，**保整数精度"
+  },
+  "python-math\tmath.prod(iterable)": {
+    "text": "area = math.prod([3, 4, 5])",
+    "zh": "把三条边相乘，得到 60",
+    "c": [
+      [
+        "math.prod(nums)",
+        "连乘"
+      ],
+      [
+        "sum(nums)",
+        "连加"
+      ]
+    ],
+    "k": "split",
+    "m": "product 乘积的缩写"
   },
   "python-math\tmath.radians(x)": {
     "text": "rad = math.radians(180)  # 3.141592653589793",
@@ -83193,7 +85695,23 @@
     "k": "use",
     "m": "输出在[-1,1]内，以0为中心"
   },
-  "python-math\tmath.trunc()": {
+  "python-math\tmath.tau": {
+    "text": "angle = math.tau * minute / 60",
+    "zh": "算出分针转过的弧度",
+    "c": [
+      [
+        "math.tau",
+        "一整圈"
+      ],
+      [
+        "math.pi",
+        "半圈"
+      ]
+    ],
+    "k": "use",
+    "m": "希腊字母 τ，读作 tau"
+  },
+  "python-math\tmath.trunc(x)": {
     "text": "n = math.trunc(-3.7)  # -3",
     "zh": "直接截掉小数部分，向零取整",
     "c": [
@@ -83256,6 +85774,54 @@
     ],
     "k": "use",
     "m": "浅拷贝，元素对象仍共享"
+  },
+  "python-set\td | other": {
+    "text": "settings = defaults | custom",
+    "zh": "用自定义的设置覆盖默认设置，得到新字典",
+    "c": [
+      [
+        "a | b",
+        "返回新字典"
+      ],
+      [
+        "a.update(b)",
+        "改变 a"
+      ]
+    ],
+    "k": "diff",
+    "m": "用在集合上就是并集"
+  },
+  "python-set\td |= other": {
+    "text": "config |= {\"debug\": True}",
+    "zh": "在配置里加上调试开关",
+    "c": [
+      [
+        "a |= b",
+        "改变 a"
+      ],
+      [
+        "a | b",
+        "返回新字典"
+      ]
+    ],
+    "k": "diff",
+    "m": "和 update 的作用相同"
+  },
+  "python-set\tdel d[key]": {
+    "text": "if key in cache: del cache[key]",
+    "zh": "缓存里有这个键就删掉",
+    "c": [
+      [
+        "del d[key]",
+        "删除，不返回值"
+      ],
+      [
+        "d.pop(key, None)",
+        "删除并返回值"
+      ]
+    ],
+    "k": "diff",
+    "m": "键可能不存在时用 pop 更方便"
   },
   "python-set\tdifference()": {
     "text": "missing = required.difference(installed)",
@@ -83321,6 +85887,22 @@
     "k": "use",
     "m": "字典方法；可变默认值被各键共享"
   },
+  "python-set\tfrozenset()": {
+    "text": "pairs = {frozenset({\"a\", \"b\"}): 3}",
+    "zh": "用不分先后的一对名字作为键",
+    "c": [
+      [
+        "frozenset(items)",
+        "不能修改"
+      ],
+      [
+        "set(items)",
+        "可以修改"
+      ]
+    ],
+    "k": "split",
+    "m": "frozen 冻结的 + set 集合"
+  },
   "python-set\tget()": {
     "text": "port = config.get('port', 8080)",
     "zh": "读取 port 键，不存在时返回 8080",
@@ -83336,22 +85918,6 @@
     ],
     "k": "use",
     "m": "键存在但值为None时不返回默认值"
-  },
-  "python-set\thas_key()": {
-    "text": "found = 'name' in user  # Python 3 form of user.has_key('name')",
-    "zh": "用 in 判断键是否存在，取代 has_key()",
-    "c": [
-      [
-        "key in d",
-        "判断键存在"
-      ],
-      [
-        "key not in d",
-        "判断键不存在"
-      ]
-    ],
-    "k": "use",
-    "m": "仅Python 2有，3中改用in"
   },
   "python-set\tintersection()": {
     "text": "shared = a.intersection(b, c)",
@@ -83452,38 +86018,6 @@
     ],
     "k": "use",
     "m": "返回动态视图，遍历时勿增删键"
-  },
-  "python-set\titeritems()": {
-    "text": "for k, v in d.items(): print(k, v)  # was d.iteritems() in Python 2",
-    "zh": "Python 3 用 items() 代替 iteritems()",
-    "c": [
-      [
-        "d.iteritems()",
-        "Py2迭代键值"
-      ],
-      [
-        "iter(d.items())",
-        "Py3替代写法"
-      ]
-    ],
-    "k": "use",
-    "m": "Py3已移除，调用抛AttributeError"
-  },
-  "python-set\titerkeys()": {
-    "text": "for k in d: print(k)  # replaces Python 2 d.iterkeys()",
-    "zh": "直接遍历字典即可逐个取得键",
-    "c": [
-      [
-        "d.iterkeys()",
-        "Py2迭代键"
-      ],
-      [
-        "iter(d)",
-        "Py3替代写法"
-      ]
-    ],
-    "k": "use",
-    "m": "仅Python 2有，3中已移除"
   },
   "python-set\tkeys()": {
     "text": "common = a.keys() & b.keys()",
@@ -83693,6 +86227,22 @@
     "k": "use",
     "m": "其余字母会转小写，缩写词注意"
   },
+  "python-string\tcasefold()": {
+    "text": "if name.casefold() == \"admin\": deny()",
+    "zh": "不区分大小写地比较名字",
+    "c": [
+      [
+        "s.casefold()",
+        "用来比较"
+      ],
+      [
+        "s.lower()",
+        "用来显示"
+      ]
+    ],
+    "k": "diff",
+    "m": "能把德语 ß 当作 ss"
+  },
   "python-string\tcenter()": {
     "text": "print(' MENU '.center(30, '='))",
     "zh": "将标题居中，两侧用等号补到 30 宽",
@@ -83885,6 +86435,22 @@
     "k": "diff",
     "m": "'²'为True，但int()会报错"
   },
+  "python-string\tisidentifier()": {
+    "text": "if not field.isidentifier(): raise ValueError(field)",
+    "zh": "字段名不能当变量名时报错",
+    "c": [
+      [
+        "\"a1\".isidentifier()",
+        "True"
+      ],
+      [
+        "\"1a\".isidentifier()",
+        "False"
+      ]
+    ],
+    "k": "use",
+    "m": "关键字也返回 True，要另外检查"
+  },
   "python-string\tislower()": {
     "text": "print('hello 123'.islower())  # True",
     "zh": "判断字母是否全为小写，数字和空格不影响结果",
@@ -84021,6 +86587,22 @@
     "k": "use",
     "m": "参数是字符集合，非前缀"
   },
+  "python-string\tmaketrans()": {
+    "text": "table = str.maketrans(\"，。\", \",.\")",
+    "zh": "生成把中文标点换成英文标点的对照表",
+    "c": [
+      [
+        "str.maketrans(\"ab\", \"xy\")",
+        "逐个对应替换"
+      ],
+      [
+        "s.translate(table)",
+        "按表替换"
+      ]
+    ],
+    "k": "split",
+    "m": "make 制作 + trans 转换"
+  },
   "python-string\tpartition()": {
     "text": "key, sep, val = 'host=db=1'.partition('=')",
     "zh": "在首个等号处切成前、分隔符、后三段",
@@ -84032,6 +86614,38 @@
     ],
     "k": "use",
     "m": "恒返三元组；未找到后两项为空"
+  },
+  "python-string\tremoveprefix()": {
+    "text": "name = \"test_login\".removeprefix(\"test_\")",
+    "zh": "去掉开头的 test_，得到 login",
+    "c": [
+      [
+        "s.removeprefix(\"www.\")",
+        "去掉整段开头"
+      ],
+      [
+        "s.lstrip(\"w.\")",
+        "按单个字符去掉"
+      ]
+    ],
+    "k": "diff",
+    "m": "strip 按字符去，容易多去掉"
+  },
+  "python-string\tremovesuffix()": {
+    "text": "name = \"photo.png\".removesuffix(\".png\")",
+    "zh": "去掉扩展名，得到 photo",
+    "c": [
+      [
+        "s.removesuffix(\".py\")",
+        "去掉整段末尾"
+      ],
+      [
+        "s.rstrip(\".py\")",
+        "按单个字符去掉"
+      ]
+    ],
+    "k": "diff",
+    "m": "strip 按字符去，容易多去掉"
   },
   "python-string\treplace()": {
     "text": "print('a-b-c-d'.replace('-', '_', 2))  # a_b_c-d",
@@ -84209,7 +86823,7 @@
     "k": "use",
     "m": "参数是字符集合，不是整段前后缀"
   },
-  "python-string\tswapcase": {
+  "python-string\tswapcase()": {
     "text": "print('PyThon'.swapcase())  # pYtHON",
     "zh": "把大写转小写、小写转大写",
     "c": [
@@ -84365,22 +86979,6 @@
     "k": "use",
     "m": "值为 little/big；网络序是大端"
   },
-  "python-system\tcheck_interval": {
-    "text": "print(hasattr(sys, \"getcheckinterval\"), sys.getswitchinterval())",
-    "zh": "检查旧检查间隔接口，并读取线程切换间隔",
-    "c": [
-      [
-        "sys.getswitchinterval()",
-        "读取切换间隔"
-      ],
-      [
-        "sys.setswitchinterval(x)",
-        "设置切换间隔"
-      ]
-    ],
-    "k": "use",
-    "m": "3.9 已移除，改用 switchinterval"
-  },
   "python-system\tcurdir": {
     "text": "files = os.listdir(os.curdir)",
     "zh": "列出当前工作目录中的条目",
@@ -84429,6 +87027,22 @@
     "k": "use",
     "m": "POSIX 为 /dev/null，Win 为 nul"
   },
+  "python-system\tenviron": {
+    "text": "key = os.environ.get(\"API_KEY\", \"\")",
+    "zh": "读取环境变量，没有就用空字符串",
+    "c": [
+      [
+        "os.environ[\"HOME\"]",
+        "没有会报错"
+      ],
+      [
+        "os.getenv(\"HOME\")",
+        "没有得到 None"
+      ]
+    ],
+    "k": "split",
+    "m": "environment 环境的缩写"
+  },
   "python-system\texec_prefix": {
     "text": "print(sys.exec_prefix)",
     "zh": "打印平台相关 Python 文件的安装目录前缀",
@@ -84461,21 +87075,21 @@
     "k": "diff",
     "m": "是解释器路径，不是当前脚本路径"
   },
-  "python-system\texitfunc": {
-    "text": "print(hasattr(sys, \"exitfunc\"))  # False on Python 3",
-    "zh": "验证 Python 3 中已没有 sys.exitfunc",
+  "python-system\texit()": {
+    "text": "if not files: sys.exit(\"no input files\")",
+    "zh": "没有输入文件时，输出提示并以失败状态结束",
     "c": [
       [
-        "sys.exitfunc",
-        "Py2退出钩子"
+        "sys.exit(0)",
+        "正常结束"
       ],
       [
-        "atexit.register(f)",
-        "注册退出函数"
+        "sys.exit(1)",
+        "出错结束"
       ]
     ],
     "k": "use",
-    "m": "仅 Py2 有；现用 atexit 模块"
+    "m": "退出时要做的事用 atexit 登记"
   },
   "python-system\textsep": {
     "text": "filename = 'report' + os.extsep + 'csv'",
@@ -84490,6 +87104,54 @@
         "拆出扩展名"
       ]
     ]
+  },
+  "python-system\tgetcwd()": {
+    "text": "print(os.getcwd())",
+    "zh": "输出程序现在的工作目录",
+    "c": [
+      [
+        "os.getcwd()",
+        "查看"
+      ],
+      [
+        "os.chdir(path)",
+        "切换"
+      ]
+    ],
+    "k": "split",
+    "m": "cwd 是当前工作目录的缩写"
+  },
+  "python-system\tgetrecursionlimit()": {
+    "text": "print(sys.getrecursionlimit())",
+    "zh": "输出现在允许的递归层数",
+    "c": [
+      [
+        "getrecursionlimit()",
+        "查看上限"
+      ],
+      [
+        "setrecursionlimit(n)",
+        "修改上限"
+      ]
+    ],
+    "k": "split",
+    "m": "get + recursion 递归 + limit 上限"
+  },
+  "python-system\tgetsizeof()": {
+    "text": "print(sys.getsizeof([1, 2, 3]))",
+    "zh": "输出这个列表本身占多少字节",
+    "c": [
+      [
+        "sys.getsizeof(obj)",
+        "占用的字节"
+      ],
+      [
+        "len(obj)",
+        "元素的个数"
+      ]
+    ],
+    "k": "split",
+    "m": "get 取得 + size of 的大小"
   },
   "python-system\tlinesep": {
     "text": "data = os.linesep.join(['a', 'b']).encode()",
@@ -84506,6 +87168,22 @@
     ],
     "k": "use",
     "m": "文本模式写 \\n 即可，勿写 linesep"
+  },
+  "python-system\tmaxsize": {
+    "text": "is_64bit = sys.maxsize > 2**32",
+    "zh": "判断解释器是不是 64 位的",
+    "c": [
+      [
+        "sys.maxsize",
+        "容器的长度上限"
+      ],
+      [
+        "float(\"inf\")",
+        "真正的无穷大"
+      ]
+    ],
+    "k": "use",
+    "m": "整数本身没有大小上限"
   },
   "python-system\tmodules": {
     "text": "print(\"json\" in sys.modules)",
@@ -84607,6 +87285,22 @@
     "k": "use",
     "m": "拼路径优先用 join，勿手加分隔符"
   },
+  "python-system\tsetrecursionlimit()": {
+    "text": "sys.setrecursionlimit(10_000)",
+    "zh": "把递归上限调到一万层",
+    "c": [
+      [
+        "setrecursionlimit(n)",
+        "修改上限"
+      ],
+      [
+        "getrecursionlimit()",
+        "查看上限"
+      ]
+    ],
+    "k": "use",
+    "m": "设得太大，程序可能直接崩溃"
+  },
   "python-system\tstderr": {
     "text": "print(\"error: file not found\", file=sys.stderr)",
     "zh": "把错误信息输出到标准错误流",
@@ -84662,6 +87356,22 @@
     ],
     "k": "diff",
     "m": "write 不自动换行，且只收字符串"
+  },
+  "python-system\tversion": {
+    "text": "print(sys.version)",
+    "zh": "输出 Python 的完整版本说明",
+    "c": [
+      [
+        "sys.version",
+        "给人看的文字"
+      ],
+      [
+        "sys.version_info",
+        "用来比较"
+      ]
+    ],
+    "k": "diff",
+    "m": "判断版本时不要比较这段文字"
   },
   "python-system\tversion_info": {
     "text": "assert sys.version_info >= (3, 9), \"Python 3.9+ required\"",
@@ -90015,6 +92725,22 @@
     "k": "use",
     "m": "先查再插会哈希两次，改用 entry"
   },
+  "rustHashMap\tHashMap::drain()": {
+    "text": "for (key, value) in cache.drain() { save(key, value); }",
+    "zh": "逐个保存缓存的内容，同时清空缓存",
+    "c": [
+      [
+        "m.drain()",
+        "取走并清空"
+      ],
+      [
+        "m.clear()",
+        "直接清空"
+      ]
+    ],
+    "k": "use",
+    "m": "保留已分配的内存，可以继续用"
+  },
   "rustHashMap\tHashMap::entry()": {
     "text": "*counts.entry(word).or_insert(0) += 1;",
     "zh": "统计词频：不存在则置零，再加一",
@@ -90047,6 +92773,22 @@
     "k": "use",
     "m": "重复键以新值覆盖"
   },
+  "rustHashMap\tHashMap::from()": {
+    "text": "let ages = HashMap::from([(\"Ann\", 20), (\"Bob\", 18)]);",
+    "zh": "一次写好两个人的年龄",
+    "c": [
+      [
+        "HashMap::from([(k, v)])",
+        "由数组创建"
+      ],
+      [
+        "collect::<HashMap<_, _>>()",
+        "由迭代器收集"
+      ]
+    ],
+    "k": "use",
+    "m": "键重复时，后面的值会覆盖前面的"
+  },
   "rustHashMap\tHashMap::get()": {
     "text": "let score: Option<&i32> = scores.get(\"alice\");",
     "zh": "按键 alice 查询分数，返回值的可选引用",
@@ -90062,6 +92804,22 @@
     ],
     "k": "use",
     "m": "返回 Option<&V>，不是值本身"
+  },
+  "rustHashMap\tHashMap::get_key_value()": {
+    "text": "if let Some((name, age)) = ages.get_key_value(\"Ann\") { println!(\"{name} {age}\"); }",
+    "zh": "找到后，同时输出名字和年龄",
+    "c": [
+      [
+        "m.get_key_value(k)",
+        "得到键和值"
+      ],
+      [
+        "m.get(k)",
+        "只得到值"
+      ]
+    ],
+    "k": "use",
+    "m": "想拿到表里保存的那个键时用它"
   },
   "rustHashMap\tHashMap::get_mut()": {
     "text": "if let Some(hp) = players.get_mut(\"bob\") { *hp -= 10; }",
@@ -90115,6 +92873,38 @@
     "k": "use",
     "m": "会移动原映射，之后不可再用"
   },
+  "rustHashMap\tHashMap::into_keys()": {
+    "text": "let names: Vec<String> = ages.into_keys().collect();",
+    "zh": "只留下所有的名字",
+    "c": [
+      [
+        "m.into_keys()",
+        "取走键"
+      ],
+      [
+        "m.keys()",
+        "借用键"
+      ]
+    ],
+    "k": "diff",
+    "m": "用完以后，原来的表不能再用"
+  },
+  "rustHashMap\tHashMap::into_values()": {
+    "text": "let groups: Vec<Vec<i32>> = by_day.into_values().collect();",
+    "zh": "分好组以后，只留下每一组的内容",
+    "c": [
+      [
+        "m.into_values()",
+        "取走值"
+      ],
+      [
+        "m.values()",
+        "借用值"
+      ]
+    ],
+    "k": "diff",
+    "m": "用完以后，原来的表不能再用"
+  },
   "rustHashMap\tHashMap::is_empty()": {
     "text": "if cache.is_empty() { return None; }",
     "zh": "缓存为空时直接返回 None",
@@ -90146,6 +92936,22 @@
     ],
     "k": "use",
     "m": "遍历顺序不定，要有序用 BTreeMap"
+  },
+  "rustHashMap\tHashMap::iter_mut()": {
+    "text": "for (_, score) in scores.iter_mut() { *score += 10; }",
+    "zh": "给每个人的分数加 10",
+    "c": [
+      [
+        "m.iter_mut()",
+        "可以修改值"
+      ],
+      [
+        "m.iter()",
+        "只能读取"
+      ]
+    ],
+    "k": "split",
+    "m": "iter 迭代 + mut 可变"
   },
   "rustHashMap\tHashMap::keys()": {
     "text": "let mut names: Vec<_> = map.keys().cloned().collect(); names.sort();",
@@ -90263,22 +93069,6 @@
     "k": "use",
     "m": "缩后容量未必等于长度"
   },
-  "rustHashMap\tHashMap::swap_remove()": {
-    "text": "let v = index_map.swap_remove(\"a\"); // indexmap::IndexMap",
-    "zh": "在 IndexMap 中用末尾元素填补并删除键 a",
-    "c": [
-      [
-        "map.swap_remove(&k)",
-        "末项补位删除"
-      ],
-      [
-        "map.shift_remove(&k)",
-        "保序删除"
-      ]
-    ],
-    "k": "diff",
-    "m": "属 indexmap；std HashMap 无此法"
-  },
   "rustHashMap\tHashMap::values()": {
     "text": "let total: u32 = inventory.values().sum();",
     "zh": "对库存映射中的所有值求和",
@@ -90326,6 +93116,22 @@
     ],
     "k": "use",
     "m": "实际容量可能更大，len 仍为 0"
+  },
+  "rustKeyword\tSelf": {
+    "text": "impl Point { fn origin() -> Self { Self { x: 0, y: 0 } } }",
+    "zh": "用类型的简称定义一个构造函数",
+    "c": [
+      [
+        "fn new() -> Self",
+        "返回本类型"
+      ],
+      [
+        "fn len(&self)",
+        "小写指实例"
+      ]
+    ],
+    "k": "diff",
+    "m": "大写是类型，小写是实例"
   },
   "rustKeyword\tas": {
     "text": "let n = 3.9_f64 as i32; // 3",
@@ -90507,6 +93313,22 @@
     "k": "use",
     "m": "2024 版外部块须写 unsafe extern"
   },
+  "rustKeyword\tfalse": {
+    "text": "let mut found = false;",
+    "zh": "先假定没有找到",
+    "c": [
+      [
+        "let mut done = false;",
+        "可修改的标记"
+      ],
+      [
+        "!false",
+        "得到真"
+      ]
+    ],
+    "k": "use",
+    "m": "类型是 bool，不能写成 0"
+  },
   "rustKeyword\tfn": {
     "text": "fn add(a: i32, b: i32) -> i32 { a + b }",
     "zh": "定义返回两整数之和的函数",
@@ -90638,6 +93460,22 @@
     ],
     "k": "diff",
     "m": "loop 可经 break 返回值，while 不行"
+  },
+  "rustKeyword\tmacro_rules": {
+    "text": "macro_rules! square { ($x:expr) => { $x * $x }; }",
+    "zh": "定义一个求平方的宏",
+    "c": [
+      [
+        "macro_rules! name { ... }",
+        "定义宏"
+      ],
+      [
+        "name!(args)",
+        "调用宏"
+      ]
+    ],
+    "k": "split",
+    "m": "macro 宏 + rules 规则"
   },
   "rustKeyword\tmatch": {
     "text": "match n { 0 => \"zero\", 1..=9 => \"small\", _ => \"big\" }",
@@ -90847,6 +93685,22 @@
     "k": "use",
     "m": "可有默认方法，不能含字段"
   },
+  "rustKeyword\ttrue": {
+    "text": "let is_ready = true;",
+    "zh": "声明一个值为真的布尔变量",
+    "c": [
+      [
+        "let ok: bool = true;",
+        "声明布尔值"
+      ],
+      [
+        "!true",
+        "得到假"
+      ]
+    ],
+    "k": "use",
+    "m": "类型是 bool，不能写成 1"
+  },
   "rustKeyword\ttype": {
     "text": "type Result<T> = std::result::Result<T, MyError>;",
     "zh": "定义固定错误类型的 Result 别名",
@@ -90862,6 +93716,22 @@
     ],
     "k": "use",
     "m": "别名不产生新类型，区分用newtype"
+  },
+  "rustKeyword\tunion": {
+    "text": "union Bits { int: u32, float: f32 }",
+    "zh": "让整数和浮点数共用同一块内存",
+    "c": [
+      [
+        "union U { a: u32, b: f32 }",
+        "定义联合体"
+      ],
+      [
+        "unsafe { u.a }",
+        "读取字段"
+      ]
+    ],
+    "k": "use",
+    "m": "主要用来和 C 代码交换数据"
   },
   "rustKeyword\tunsafe": {
     "text": "let v = unsafe { *ptr };",
@@ -90935,6 +93805,22 @@
     "k": "diff",
     "m": "loop可break带值；while不可"
   },
+  "rustString\tString::as_bytes()": {
+    "text": "let first = name.as_bytes()[0];",
+    "zh": "取出第一个字节",
+    "c": [
+      [
+        "s.as_bytes()",
+        "借用字节"
+      ],
+      [
+        "s.into_bytes()",
+        "取走字节"
+      ]
+    ],
+    "k": "diff",
+    "m": "as_ 是借用，into_ 会消耗原值"
+  },
   "rustString\tString::as_mut_str()": {
     "text": "let mut s = String::from(\"abc\"); s.as_mut_str().make_ascii_uppercase();",
     "zh": "借出可变切片，原地将内容转为大写 ABC",
@@ -90963,6 +93849,22 @@
     "k": "use",
     "m": "只借用不复制，受原串生命周期限制"
   },
+  "rustString\tString::chars()": {
+    "text": "let count = name.chars().count();",
+    "zh": "统计名字有几个字符",
+    "c": [
+      [
+        "s.chars().count()",
+        "字符个数"
+      ],
+      [
+        "s.chars().rev()",
+        "倒着遍历"
+      ]
+    ],
+    "k": "diff",
+    "m": "一个汉字是一个字符、三个字节"
+  },
   "rustString\tString::clear()": {
     "text": "s.clear();",
     "zh": "清空内容并保留已分配容量",
@@ -90978,6 +93880,38 @@
     ],
     "k": "use",
     "m": "清空内容但保留容量"
+  },
+  "rustString\tString::contains()": {
+    "text": "if line.contains(\"ERROR\") { println!(\"{line}\"); }",
+    "zh": "输出含有 ERROR 的行",
+    "c": [
+      [
+        "s.contains(\"ab\")",
+        "找一段文字"
+      ],
+      [
+        "s.contains('a')",
+        "找一个字符"
+      ]
+    ],
+    "k": "use",
+    "m": "也可以传入判断字符的闭包"
+  },
+  "rustString\tString::ends_with()": {
+    "text": "if file.ends_with(\".rs\") { compile(&file); }",
+    "zh": "扩展名是 .rs 时才编译",
+    "c": [
+      [
+        "s.ends_with(\"yz\")",
+        "判断末尾"
+      ],
+      [
+        "s.starts_with(\"ab\")",
+        "判断开头"
+      ]
+    ],
+    "k": "split",
+    "m": "ends 末尾 + with 带有"
   },
   "rustString\tString::find()": {
     "text": "if let Some(i) = s.find(\"@\") { println!(\"{}\", &s[..i]); }",
@@ -91039,6 +93973,22 @@
     "k": "use",
     "m": "后续字节需后移，O(n)"
   },
+  "rustString\tString::is_empty()": {
+    "text": "if name.is_empty() { return Err(\"name required\"); }",
+    "zh": "名字为空时返回错误",
+    "c": [
+      [
+        "s.is_empty()",
+        "判断为空"
+      ],
+      [
+        "s.trim().is_empty()",
+        "只有空白也算"
+      ]
+    ],
+    "k": "use",
+    "m": "只有空格时返回 false"
+  },
   "rustString\tString::len()": {
     "text": "let n = String::from(\"hi\").len();",
     "zh": "取得字符串的字节长度，结果为 2",
@@ -91055,6 +94005,22 @@
     "k": "use",
     "m": "返回字节数，中文常占3字节"
   },
+  "rustString\tString::lines()": {
+    "text": "for line in text.lines() { println!(\"{line}\"); }",
+    "zh": "逐行输出文本",
+    "c": [
+      [
+        "text.lines().count()",
+        "统计行数"
+      ],
+      [
+        "text.split('\\n')",
+        "会留下 \\r"
+      ]
+    ],
+    "k": "use",
+    "m": "\\n 和 \\r\\n 都能识别"
+  },
   "rustString\tString::new()": {
     "text": "let mut s = String::new();",
     "zh": "创建一个可追加内容的空字符串",
@@ -91070,6 +94036,22 @@
     ],
     "k": "use",
     "m": "new不分配堆内存，写入时才分配"
+  },
+  "rustString\tString::parse()": {
+    "text": "let port: u16 = value.parse()?;",
+    "zh": "把文字解析成端口号，出错时向上返回",
+    "c": [
+      [
+        "s.parse::<i32>()",
+        "指定目标类型"
+      ],
+      [
+        "n.to_string()",
+        "反过来转成文字"
+      ]
+    ],
+    "k": "use",
+    "m": "首尾的空格要先去掉，否则失败"
   },
   "rustString\tString::pop()": {
     "text": "let last: Option<char> = s.pop();",
@@ -91219,6 +94201,38 @@
     "k": "use",
     "m": "惰性迭代；相邻分隔符产生空串"
   },
+  "rustString\tString::split_whitespace()": {
+    "text": "let words: Vec<&str> = text.split_whitespace().collect();",
+    "zh": "把句子拆成单词",
+    "c": [
+      [
+        "s.split_whitespace()",
+        "忽略多余空白"
+      ],
+      [
+        "s.split(' ')",
+        "会得到空字符串"
+      ]
+    ],
+    "k": "diff",
+    "m": "首尾有空白也不会得到空的一项"
+  },
+  "rustString\tString::starts_with()": {
+    "text": "if path.starts_with('/') { println!(\"absolute\"); }",
+    "zh": "以斜杠开头时是绝对路径",
+    "c": [
+      [
+        "s.starts_with(\"ab\")",
+        "判断开头"
+      ],
+      [
+        "s.ends_with(\"yz\")",
+        "判断末尾"
+      ]
+    ],
+    "k": "split",
+    "m": "starts 开头 + with 带有"
+  },
   "rustString\tString::to_lowercase()": {
     "text": "let lower = s.to_lowercase();",
     "zh": "生成全部小写的新字符串",
@@ -91319,6 +94333,38 @@
     "k": "use",
     "m": "超长无操作，切在字符中间会panic"
   },
+  "rustString\tString::with_capacity()": {
+    "text": "let mut html = String::with_capacity(1024);",
+    "zh": "预先分配 1024 字节，减少扩容",
+    "c": [
+      [
+        "String::with_capacity(n)",
+        "预先分配"
+      ],
+      [
+        "String::new()",
+        "不分配内存"
+      ]
+    ],
+    "k": "split",
+    "m": "with 带有 + capacity 容量"
+  },
+  "rustVector\tVec::append()": {
+    "text": "all.append(&mut batch);",
+    "zh": "把这一批全部移进总表，这一批变空",
+    "c": [
+      [
+        "a.append(&mut b)",
+        "b 变成空的"
+      ],
+      [
+        "a.extend(b)",
+        "消耗 b"
+      ]
+    ],
+    "k": "diff",
+    "m": "移动元素，不用复制"
+  },
   "rustVector\tVec::binary_search()": {
     "text": "let r = vec![1, 3, 5, 7].binary_search(&5);",
     "zh": "在有序向量中查找 5，得到 Ok(2)",
@@ -91334,6 +94380,38 @@
     ],
     "k": "use",
     "m": "须先排序；重复值不保证首个"
+  },
+  "rustVector\tVec::capacity()": {
+    "text": "println!(\"{} / {}\", v.len(), v.capacity());",
+    "zh": "输出已有的个数和能放下的个数",
+    "c": [
+      [
+        "v.capacity()",
+        "能放几个"
+      ],
+      [
+        "v.len()",
+        "已有几个"
+      ]
+    ],
+    "k": "diff",
+    "m": "总是大于或等于元素个数"
+  },
+  "rustVector\tVec::chunks()": {
+    "text": "for page in items.chunks(20) { print_page(page); }",
+    "zh": "每 20 项一页，逐页输出",
+    "c": [
+      [
+        "v.chunks(20)",
+        "每 20 个一段"
+      ],
+      [
+        "v.windows(20)",
+        "互相重叠"
+      ]
+    ],
+    "k": "use",
+    "m": "最后一段可能不满"
   },
   "rustVector\tVec::clear()": {
     "text": "let mut buf = vec![1, 2, 3]; buf.clear();",
@@ -91415,6 +94493,22 @@
     "k": "use",
     "m": "闭包a是当前元素，b是前一保留项"
   },
+  "rustVector\tVec::drain()": {
+    "text": "let first: Vec<_> = queue.drain(..10).collect();",
+    "zh": "从队列里取走前 10 个",
+    "c": [
+      [
+        "v.drain(..)",
+        "取走全部"
+      ],
+      [
+        "v.drain(1..3)",
+        "取走一段"
+      ]
+    ],
+    "k": "use",
+    "m": "保留已分配的内存，可以继续用"
+  },
   "rustVector\tVec::extend()": {
     "text": "let mut v = vec![1]; v.extend([2, 3]);",
     "zh": "把数组元素追加到末尾，得到 [1, 2, 3]",
@@ -91430,6 +94524,54 @@
     ],
     "k": "diff",
     "m": "extend消费传入值，append移空源"
+  },
+  "rustVector\tVec::extend_from_slice()": {
+    "text": "buffer.extend_from_slice(&chunk[..n]);",
+    "zh": "把读到的数据添加到缓冲区末尾",
+    "c": [
+      [
+        "v.extend_from_slice(&s)",
+        "复制切片"
+      ],
+      [
+        "v.append(&mut other)",
+        "移走全部元素"
+      ]
+    ],
+    "k": "split",
+    "m": "extend 扩展 + from slice 从切片"
+  },
+  "rustVector\tVec::first()": {
+    "text": "if let Some(top) = scores.first() { println!(\"{top}\"); }",
+    "zh": "有分数时，输出第一个",
+    "c": [
+      [
+        "v.first()",
+        "第一个"
+      ],
+      [
+        "v.last()",
+        "最后一个"
+      ]
+    ],
+    "k": "use",
+    "m": "不会删除元素，空的也不会崩溃"
+  },
+  "rustVector\tVec::from()": {
+    "text": "let v = Vec::from([1, 2, 3]);",
+    "zh": "由固定长度的数组创建动态数组",
+    "c": [
+      [
+        "Vec::from([1, 2])",
+        "由数组创建"
+      ],
+      [
+        "vec![1, 2]",
+        "更常见的写法"
+      ]
+    ],
+    "k": "use",
+    "m": "也能由 VecDeque、String 等转换"
   },
   "rustVector\tVec::get()": {
     "text": "if let Some(x) = v.get(5) { println!(\"{x}\"); }",
@@ -91451,22 +94593,6 @@
     "k": "diff",
     "m": "get越界返回None，v[i]会panic"
   },
-  "rustVector\tVec::index()": {
-    "text": "use std::ops::Index; let x = *vec![7, 8, 9].index(1);",
-    "zh": "通过 Index trait 读取下标 1 的值 8",
-    "c": [
-      [
-        "v[i]",
-        "索引访问"
-      ],
-      [
-        "v.index_mut(i)",
-        "可变索引"
-      ]
-    ],
-    "k": "use",
-    "m": "直接调用需引入Index，越界panic"
-  },
   "rustVector\tVec::insert()": {
     "text": "let mut v = vec![1, 3]; v.insert(1, 2);",
     "zh": "在下标 1 处插入 2，后续元素右移",
@@ -91483,18 +94609,6 @@
     "k": "use",
     "m": "O(n)，下标大于len会panic"
   },
-  "rustVector\tVec::insert_many()": {
-    "text": "let mut v: SmallVec<[i32; 4]> = smallvec![1, 4]; v.insert_many(1, [2, 3]);",
-    "zh": "用 smallvec 库在下标 1 处插入多个元素",
-    "c": [
-      [
-        "v.splice(1..1, [2, 3])",
-        "Vec批量插入"
-      ]
-    ],
-    "k": "diff",
-    "m": "标准库Vec无此方法，改用splice"
-  },
   "rustVector\tVec::into_boxed_slice()": {
     "text": "let b: Box<[i32]> = vec![1, 2, 3].into_boxed_slice();",
     "zh": "将向量转为堆上的定长切片",
@@ -91506,6 +94620,22 @@
     ],
     "k": "use",
     "m": "消费原向量，丢弃多余容量"
+  },
+  "rustVector\tVec::into_iter()": {
+    "text": "let names: Vec<String> = users.into_iter().map(|u| u.name).collect();",
+    "zh": "取走每个用户的名字，不用复制",
+    "c": [
+      [
+        "v.into_iter()",
+        "取走元素"
+      ],
+      [
+        "v.iter()",
+        "借用元素"
+      ]
+    ],
+    "k": "diff",
+    "m": "用完以后，原来的数组不能再用"
   },
   "rustVector\tVec::is_empty()": {
     "text": "if queue.is_empty() { println!(\"no jobs\"); }",
@@ -91522,6 +94652,54 @@
     ],
     "k": "use",
     "m": "Clippy推荐替代len() == 0"
+  },
+  "rustVector\tVec::iter()": {
+    "text": "let total: i32 = prices.iter().sum();",
+    "zh": "把所有价格加起来",
+    "c": [
+      [
+        "v.iter()",
+        "借用元素"
+      ],
+      [
+        "v.into_iter()",
+        "取走元素"
+      ]
+    ],
+    "k": "diff",
+    "m": "用完以后，原来的数组还能用"
+  },
+  "rustVector\tVec::iter_mut()": {
+    "text": "for price in prices.iter_mut() { *price *= 2; }",
+    "zh": "把每个价格都翻倍",
+    "c": [
+      [
+        "v.iter_mut()",
+        "可以修改元素"
+      ],
+      [
+        "v.iter()",
+        "只能读取"
+      ]
+    ],
+    "k": "split",
+    "m": "iter 迭代 + mut 可变"
+  },
+  "rustVector\tVec::last()": {
+    "text": "let newest = messages.last().expect(\"no messages\");",
+    "zh": "查看最后一条消息，没有时报错退出",
+    "c": [
+      [
+        "v.last()",
+        "只查看"
+      ],
+      [
+        "v.pop()",
+        "取出并删除"
+      ]
+    ],
+    "k": "diff",
+    "m": "返回引用，不会改变数组"
   },
   "rustVector\tVec::len()": {
     "text": "let n = vec![10, 20, 30].len();",
@@ -91635,6 +94813,22 @@
     "k": "use",
     "m": "闭包返回 true 表示保留，顺序不变"
   },
+  "rustVector\tVec::reverse()": {
+    "text": "digits.reverse();",
+    "zh": "把各位数字的顺序颠倒",
+    "c": [
+      [
+        "v.reverse()",
+        "改变数组"
+      ],
+      [
+        "v.iter().rev()",
+        "只是倒着遍历"
+      ]
+    ],
+    "k": "diff",
+    "m": "没有返回值，直接改变自己"
+  },
   "rustVector\tVec::shrink_to_fit()": {
     "text": "let mut v = Vec::with_capacity(100); v.push(1); v.shrink_to_fit();",
     "zh": "尝试将多余容量收缩到接近实际长度",
@@ -91683,6 +94877,22 @@
     "k": "use",
     "m": "稳定排序，闭包须返回 Ordering"
   },
+  "rustVector\tVec::sort_by_key()": {
+    "text": "users.sort_by_key(|u| u.age);",
+    "zh": "按年龄从小到大给用户排序",
+    "c": [
+      [
+        "v.sort_by_key(|x| x.id)",
+        "按字段排序"
+      ],
+      [
+        "by_key(|x| Reverse(x.id))",
+        "从大到小"
+      ]
+    ],
+    "k": "diff",
+    "m": "只要给出键，不用写比较过程"
+  },
   "rustVector\tVec::sort_unstable()": {
     "text": "let mut v = vec![5, 2, 4]; v.sort_unstable();",
     "zh": "原地升序排序，不保证相等元素次序",
@@ -91698,6 +94908,22 @@
     ],
     "k": "diff",
     "m": "不保相等元素顺序，不分配内存，常更快"
+  },
+  "rustVector\tVec::splice()": {
+    "text": "let removed: Vec<i32> = v.splice(1..3, [7, 8, 9]).collect();",
+    "zh": "用三个数换掉中间的两个，并取得被换掉的",
+    "c": [
+      [
+        "v.splice(i..i, items)",
+        "插入多个元素"
+      ],
+      [
+        "v.splice(i..j, items)",
+        "换掉一段"
+      ]
+    ],
+    "k": "use",
+    "m": "范围为空时，相当于插入多个元素"
   },
   "rustVector\tVec::split_off()": {
     "text": "let mut a = vec![1, 2, 3, 4]; let b = a.split_off(2);",
@@ -91746,6 +94972,22 @@
     ],
     "k": "use",
     "m": "n 超过长度时无操作，容量不变"
+  },
+  "rustVector\tVec::windows()": {
+    "text": "let rising = temps.windows(2).all(|w| w[0] < w[1]);",
+    "zh": "逐对比较相邻的温度，判断是否一直上升",
+    "c": [
+      [
+        "v.windows(2)",
+        "每次移动一格"
+      ],
+      [
+        "v.chunks(2)",
+        "每次移动一段"
+      ]
+    ],
+    "k": "diff",
+    "m": "这个重叠，chunks 不重叠"
   },
   "rustVector\tVec::with_capacity()": {
     "text": "let mut v: Vec<u8> = Vec::with_capacity(1024);",
@@ -91865,6 +95107,22 @@
     "k": "use",
     "m": "漏写 where 会删掉全部行"
   },
+  "sql-lower-case\tdistinct": {
+    "text": "select distinct country from users;",
+    "zh": "列出用户来自哪些国家，每个只列一次",
+    "c": [
+      [
+        "select distinct city",
+        "去掉重复"
+      ],
+      [
+        "count(distinct city)",
+        "不重复的个数"
+      ]
+    ],
+    "k": "use",
+    "m": "查询多列时，全部相同才算重复"
+  },
   "sql-lower-case\tdrop": {
     "text": "drop table if exists temp_logs;",
     "zh": "若临时日志表存在则删除",
@@ -91880,6 +95138,54 @@
     ],
     "k": "diff",
     "m": "drop 删结构和数据，delete 只删行"
+  },
+  "sql-lower-case\tgroup by": {
+    "text": "select city, count(*) from users group by city;",
+    "zh": "统计每个城市有多少用户",
+    "c": [
+      [
+        "group by city",
+        "按城市分组"
+      ],
+      [
+        "group by year, month",
+        "按两列分组"
+      ]
+    ],
+    "k": "use",
+    "m": "查询的列要么在分组里，要么被统计"
+  },
+  "sql-lower-case\thaving": {
+    "text": "select city from users group by city having count(*) > 100;",
+    "zh": "找出用户超过 100 人的城市",
+    "c": [
+      [
+        "having count(*) > 1",
+        "筛选分组"
+      ],
+      [
+        "where age > 18",
+        "筛选行"
+      ]
+    ],
+    "k": "diff",
+    "m": "写在分组后面"
+  },
+  "sql-lower-case\tinner join": {
+    "text": "select o.id, u.name from orders o inner join users u on o.user_id = u.id;",
+    "zh": "查询每个订单和下单人的名字",
+    "c": [
+      [
+        "inner join b on a.id = b.id",
+        "两边都有才保留"
+      ],
+      [
+        "left join b on ...",
+        "左边全部保留"
+      ]
+    ],
+    "k": "use",
+    "m": "inner 可以省略不写"
   },
   "sql-lower-case\tinsert": {
     "text": "insert into users (id, name) values (1, 'Alice');",
@@ -91912,6 +95218,38 @@
     ],
     "k": "use",
     "m": "列按位置对应，不按名称"
+  },
+  "sql-lower-case\tleft join": {
+    "text": "select u.name, o.id from users u left join orders o on o.user_id = u.id;",
+    "zh": "列出所有用户，没有订单的也在内",
+    "c": [
+      [
+        "left join b on ...",
+        "左边全部保留"
+      ],
+      [
+        "where b.id is null",
+        "找出对不上的"
+      ]
+    ],
+    "k": "diff",
+    "m": "对不上的行，第二张表的列是 null"
+  },
+  "sql-lower-case\torder by": {
+    "text": "select * from orders order by created_at desc;",
+    "zh": "按创建时间从新到旧列出订单",
+    "c": [
+      [
+        "order by price asc",
+        "从小到大"
+      ],
+      [
+        "order by price desc",
+        "从大到小"
+      ]
+    ],
+    "k": "use",
+    "m": "不写排序时，结果的顺序不固定"
   },
   "sql-lower-case\trollback": {
     "text": "begin; delete from users where id = 7; rollback;",
@@ -91949,6 +95287,22 @@
     "k": "use",
     "m": "执行序：from→where→分组→select"
   },
+  "sql-lower-case\tunion": {
+    "text": "select email from users union select email from subscribers;",
+    "zh": "合并用户和订阅者的邮箱，去掉重复",
+    "c": [
+      [
+        "a union b",
+        "去掉重复"
+      ],
+      [
+        "a union all b",
+        "保留重复，更快"
+      ]
+    ],
+    "k": "diff",
+    "m": "两条查询的列数要一样"
+  },
   "sql-lower-case\tupdate": {
     "text": "update products set price = price * 1.1 where category = 'book';",
     "zh": "将图书类商品价格上调 10%",
@@ -91964,6 +95318,22 @@
     ],
     "k": "use",
     "m": "漏写 where 会更新全表"
+  },
+  "sql-lower-case\twhere": {
+    "text": "select name from users where age >= 18;",
+    "zh": "查询成年用户的名字",
+    "c": [
+      [
+        "where age >= 18",
+        "按条件筛选"
+      ],
+      [
+        "having count(*) > 1",
+        "筛选分组"
+      ]
+    ],
+    "k": "diff",
+    "m": "它筛选行，having 筛选分组"
   },
   "sql-upper-case\tALTER TABLE": {
     "text": "ALTER TABLE users ADD COLUMN phone VARCHAR(20);",
@@ -92065,6 +95435,22 @@
     "k": "use",
     "m": "大批量删除宜分批，避免长时间锁表"
   },
+  "sql-upper-case\tDISTINCT": {
+    "text": "SELECT DISTINCT country FROM users;",
+    "zh": "列出用户来自哪些国家，每个只列一次",
+    "c": [
+      [
+        "SELECT DISTINCT city",
+        "去掉重复"
+      ],
+      [
+        "COUNT(DISTINCT city)",
+        "不重复的个数"
+      ]
+    ],
+    "k": "use",
+    "m": "查询多列时，全部相同才算重复"
+  },
   "sql-upper-case\tDROP": {
     "text": "DROP VIEW IF EXISTS active_users;",
     "zh": "若视图存在则删除它",
@@ -92080,6 +95466,54 @@
     ],
     "k": "use",
     "m": "生产环境执行前务必确认备份"
+  },
+  "sql-upper-case\tGROUP BY": {
+    "text": "SELECT city, COUNT(*) FROM users GROUP BY city;",
+    "zh": "统计每个城市有多少用户",
+    "c": [
+      [
+        "GROUP BY city",
+        "按城市分组"
+      ],
+      [
+        "GROUP BY year, month",
+        "按两列分组"
+      ]
+    ],
+    "k": "use",
+    "m": "查询的列要么在分组里，要么被统计"
+  },
+  "sql-upper-case\tHAVING": {
+    "text": "SELECT city FROM users GROUP BY city HAVING COUNT(*) > 100;",
+    "zh": "找出用户超过 100 人的城市",
+    "c": [
+      [
+        "HAVING COUNT(*) > 1",
+        "筛选分组"
+      ],
+      [
+        "WHERE age > 18",
+        "筛选行"
+      ]
+    ],
+    "k": "diff",
+    "m": "写在分组后面"
+  },
+  "sql-upper-case\tINNER JOIN": {
+    "text": "SELECT o.id, u.name FROM orders o INNER JOIN users u ON o.user_id = u.id;",
+    "zh": "查询每个订单和下单人的名字",
+    "c": [
+      [
+        "INNER JOIN b ON a.id = b.id",
+        "两边都有才保留"
+      ],
+      [
+        "LEFT JOIN b ON ...",
+        "左边全部保留"
+      ]
+    ],
+    "k": "use",
+    "m": "INNER 可以省略不写"
   },
   "sql-upper-case\tINSERT": {
     "text": "INSERT INTO products (name, price) VALUES ('Pen', 2.50), ('Pad', 4.00);",
@@ -92113,6 +95547,38 @@
     "k": "use",
     "m": "先单独跑 SELECT 核对再插入"
   },
+  "sql-upper-case\tLEFT JOIN": {
+    "text": "SELECT u.name, o.id FROM users u LEFT JOIN orders o ON o.user_id = u.id;",
+    "zh": "列出所有用户，没有订单的也在内",
+    "c": [
+      [
+        "LEFT JOIN b ON ...",
+        "左边全部保留"
+      ],
+      [
+        "WHERE b.id IS NULL",
+        "找出对不上的"
+      ]
+    ],
+    "k": "diff",
+    "m": "对不上的行，第二张表的列是 NULL"
+  },
+  "sql-upper-case\tORDER BY": {
+    "text": "SELECT * FROM orders ORDER BY created_at DESC;",
+    "zh": "按创建时间从新到旧列出订单",
+    "c": [
+      [
+        "ORDER BY price ASC",
+        "从小到大"
+      ],
+      [
+        "ORDER BY price DESC",
+        "从大到小"
+      ]
+    ],
+    "k": "use",
+    "m": "不写排序时，结果的顺序不固定"
+  },
   "sql-upper-case\tROLLBACK": {
     "text": "BEGIN; UPDATE stock SET qty = 0; ROLLBACK;",
     "zh": "清零库存后回滚，恢复原值",
@@ -92145,6 +95611,22 @@
     "k": "diff",
     "m": "WHERE 过滤行，HAVING 过滤分组"
   },
+  "sql-upper-case\tUNION": {
+    "text": "SELECT email FROM users UNION SELECT email FROM subscribers;",
+    "zh": "合并用户和订阅者的邮箱，去掉重复",
+    "c": [
+      [
+        "a UNION b",
+        "去掉重复"
+      ],
+      [
+        "a UNION ALL b",
+        "保留重复，更快"
+      ]
+    ],
+    "k": "diff",
+    "m": "两条查询的列数要一样"
+  },
   "sql-upper-case\tUPDATE": {
     "text": "UPDATE users SET last_login = CURRENT_TIMESTAMP WHERE id = 42;",
     "zh": "记录 42 号用户的最后登录时间",
@@ -92160,6 +95642,22 @@
     ],
     "k": "use",
     "m": "先确认 WHERE，重要操作放进事务"
+  },
+  "sql-upper-case\tWHERE": {
+    "text": "SELECT name FROM users WHERE age >= 18;",
+    "zh": "查询成年用户的名字",
+    "c": [
+      [
+        "WHERE age >= 18",
+        "按条件筛选"
+      ],
+      [
+        "HAVING COUNT(*) > 1",
+        "筛选分组"
+      ]
+    ],
+    "k": "diff",
+    "m": "它筛选行，HAVING 筛选分组"
   },
   "typescript-react-api\t(state, action) => newState": {
     "text": "const reducer = (state: number, action: number) => state + action;",

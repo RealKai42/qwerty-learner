@@ -26,7 +26,7 @@
   { "name": "Object.hasOwn()", "trans": ["静态方法：判断属性是不是对象自己的，对没有原型的对象也有效"] },
   { "name": "toString()", "trans": ["返回对象的字符串表示，默认是 [object Object]"] },
   { "name": "Reflect.get()", "trans": ["以函数形式读取对象的属性，常用在代理的读取拦截里"] },
-  { "name": "valueOf()", "trans": ["返回对象对应的原始值，参与运算时会自动调用"] },
+  { "name": "valueOf()", "trans": ["默认返回对象自己，可重写成返回原始值，参与运算时会自动调用"] },
   { "name": "Reflect.set()", "trans": ["以函数形式给对象的属性赋值，返回是否成功"] },
   { "name": "Object.seal()", "trans": ["密封对象：不能增加、删除属性，已有的值仍可修改"] },
   { "name": "Object.setPrototypeOf()", "trans": ["更改一个已有对象的原型，影响性能，应尽量避免"] },
