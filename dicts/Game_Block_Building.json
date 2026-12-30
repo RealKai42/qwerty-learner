@@ -1,0 +1,4235 @@
+[
+  {
+    "name": "block",
+    "trans": [
+      "n. 方块，块",
+      "v. 挡住"
+    ],
+    "usphone": "blɑːk",
+    "ukphone": "blɒk"
+  },
+  {
+    "name": "cube",
+    "trans": [
+      "n. 立方体"
+    ],
+    "usphone": "kjuːb",
+    "ukphone": "kjuːb"
+  },
+  {
+    "name": "terrain",
+    "trans": [
+      "n. 地形"
+    ],
+    "usphone": "təˈreɪn",
+    "ukphone": "təˈreɪn"
+  },
+  {
+    "name": "dirt",
+    "trans": [
+      "n. 泥土；污垢"
+    ],
+    "usphone": "dɜːrt",
+    "ukphone": "dɜːt"
+  },
+  {
+    "name": "grass block",
+    "trans": [
+      "草方块"
+    ],
+    "usphone": "ˈɡræs ˈblɑːk",
+    "ukphone": "ˈɡrɑːs ˈblɒk"
+  },
+  {
+    "name": "sand",
+    "trans": [
+      "n. 沙子"
+    ],
+    "usphone": "sænd",
+    "ukphone": "sænd"
+  },
+  {
+    "name": "gravel",
+    "trans": [
+      "n. 砾石，沙砾"
+    ],
+    "usphone": "ˈɡrævl",
+    "ukphone": "ˈɡrævl"
+  },
+  {
+    "name": "clay",
+    "trans": [
+      "n. 黏土"
+    ],
+    "usphone": "kleɪ",
+    "ukphone": "kleɪ"
+  },
+  {
+    "name": "stone",
+    "trans": [
+      "n. 石头"
+    ],
+    "usphone": "stoʊn",
+    "ukphone": "stəʊn"
+  },
+  {
+    "name": "cobblestone",
+    "trans": [
+      "n. 圆石，鹅卵石"
+    ],
+    "usphone": "ˈkɑːblstoʊn",
+    "ukphone": "ˈkɒblstəʊn"
+  },
+  {
+    "name": "bedrock",
+    "trans": [
+      "n. 基岩"
+    ],
+    "usphone": "ˈbedrɑːk",
+    "ukphone": "ˈbedrɒk"
+  },
+  {
+    "name": "sandstone",
+    "trans": [
+      "n. 砂岩"
+    ],
+    "usphone": "ˈsændstoʊn",
+    "ukphone": "ˈsændstəʊn"
+  },
+  {
+    "name": "limestone",
+    "trans": [
+      "n. 石灰岩"
+    ],
+    "usphone": "ˈlaɪmstoʊn",
+    "ukphone": "ˈlaɪmstəʊn"
+  },
+  {
+    "name": "granite",
+    "trans": [
+      "n. 花岗岩"
+    ],
+    "usphone": "ˈɡrænɪt",
+    "ukphone": "ˈɡrænɪt"
+  },
+  {
+    "name": "basalt",
+    "trans": [
+      "n. 玄武岩"
+    ],
+    "usphone": "bəˈsɔːlt",
+    "ukphone": "ˈbæsɔːlt"
+  },
+  {
+    "name": "slate",
+    "trans": [
+      "n. 板岩，石板"
+    ],
+    "usphone": "sleɪt",
+    "ukphone": "sleɪt"
+  },
+  {
+    "name": "marble",
+    "trans": [
+      "n. 大理石"
+    ],
+    "usphone": "ˈmɑːrbl",
+    "ukphone": "ˈmɑːbl"
+  },
+  {
+    "name": "obsidian",
+    "trans": [
+      "n. 黑曜石"
+    ],
+    "usphone": "əbˈsɪdiən",
+    "ukphone": "əbˈsɪdiən"
+  },
+  {
+    "name": "magma",
+    "trans": [
+      "n. 岩浆（地下的）"
+    ],
+    "usphone": "ˈmæɡmə",
+    "ukphone": "ˈmæɡmə"
+  },
+  {
+    "name": "lava",
+    "trans": [
+      "n. 熔岩，岩浆"
+    ],
+    "usphone": "ˈlɑːvə",
+    "ukphone": "ˈlɑːvə"
+  },
+  {
+    "name": "ice",
+    "trans": [
+      "n. 冰"
+    ],
+    "usphone": "aɪs",
+    "ukphone": "aɪs"
+  },
+  {
+    "name": "packed ice",
+    "trans": [
+      "浮冰，压实的冰"
+    ],
+    "usphone": "ˈpækt ˈaɪs",
+    "ukphone": "ˈpækt ˈaɪs"
+  },
+  {
+    "name": "snow layer",
+    "trans": [
+      "积雪层"
+    ],
+    "usphone": "ˈsnoʊ ˈleɪr",
+    "ukphone": "ˈsnəʊ ˈleɪə"
+  },
+  {
+    "name": "mud",
+    "trans": [
+      "n. 泥，泥浆"
+    ],
+    "usphone": "mʌd",
+    "ukphone": "mʌd"
+  },
+  {
+    "name": "surface",
+    "trans": [
+      "n. 地表，表面"
+    ],
+    "usphone": "ˈsɜːrfɪs",
+    "ukphone": "ˈsɜːfɪs"
+  },
+  {
+    "name": "layer",
+    "trans": [
+      "n. 层"
+    ],
+    "usphone": "leɪr",
+    "ukphone": "ˈleɪə"
+  },
+  {
+    "name": "coordinates",
+    "trans": [
+      "n. 坐标"
+    ],
+    "usphone": "koʊˈɔːrdɪnəts",
+    "ukphone": "kəʊˈɔːdɪnəts"
+  },
+  {
+    "name": "altitude",
+    "trans": [
+      "n. 海拔，高度"
+    ],
+    "usphone": "ˈæltɪtuːd",
+    "ukphone": "ˈæltɪtjuːd"
+  },
+  {
+    "name": "chunk",
+    "trans": [
+      "n. 区块；大块"
+    ],
+    "usphone": "tʃʌŋk",
+    "ukphone": "tʃʌŋk"
+  },
+  {
+    "name": "seed",
+    "trans": [
+      "n. （地图）种子；种子"
+    ],
+    "usphone": "siːd",
+    "ukphone": "siːd"
+  },
+  {
+    "name": "biome",
+    "trans": [
+      "n. 生物群系"
+    ],
+    "usphone": "ˈbaɪoʊm",
+    "ukphone": "ˈbaɪəʊm"
+  },
+  {
+    "name": "plains",
+    "trans": [
+      "n. 平原"
+    ],
+    "usphone": "pleɪnz",
+    "ukphone": "pleɪnz"
+  },
+  {
+    "name": "forest",
+    "trans": [
+      "n. 森林"
+    ],
+    "usphone": "ˈfɔːrɪst",
+    "ukphone": "ˈfɒrɪst"
+  },
+  {
+    "name": "birch forest",
+    "trans": [
+      "白桦林"
+    ],
+    "usphone": "ˈbɜːrtʃ ˈfɔːrɪst",
+    "ukphone": "ˈbɜːtʃ ˈfɒrɪst"
+  },
+  {
+    "name": "jungle",
+    "trans": [
+      "n. 丛林"
+    ],
+    "usphone": "ˈdʒʌŋɡl",
+    "ukphone": "ˈdʒʌŋɡl"
+  },
+  {
+    "name": "savanna",
+    "trans": [
+      "n. 热带草原"
+    ],
+    "usphone": "səˈvænə",
+    "ukphone": "səˈvænə"
+  },
+  {
+    "name": "desert",
+    "trans": [
+      "n. 沙漠（地形）"
+    ],
+    "usphone": "ˈdezərt",
+    "ukphone": "ˈdezət"
+  },
+  {
+    "name": "badlands",
+    "trans": [
+      "n. 荒地，恶地"
+    ],
+    "usphone": "ˈbædlændz",
+    "ukphone": "ˈbædlændz"
+  },
+  {
+    "name": "taiga",
+    "trans": [
+      "n. 针叶林"
+    ],
+    "usphone": "ˈtaɪɡə",
+    "ukphone": "ˈtaɪɡə"
+  },
+  {
+    "name": "tundra",
+    "trans": [
+      "n. 苔原，冻原"
+    ],
+    "usphone": "ˈtʌndrə",
+    "ukphone": "ˈtʌndrə"
+  },
+  {
+    "name": "swamp",
+    "trans": [
+      "n. 沼泽"
+    ],
+    "usphone": "swɑːmp",
+    "ukphone": "swɒmp"
+  },
+  {
+    "name": "mangrove",
+    "trans": [
+      "n. 红树林"
+    ],
+    "usphone": "ˈmænˌɡroʊv",
+    "ukphone": "ˈmæŋɡrəʊv"
+  },
+  {
+    "name": "meadow",
+    "trans": [
+      "n. 草甸"
+    ],
+    "usphone": "ˈmedoʊ",
+    "ukphone": "ˈmedəʊ"
+  },
+  {
+    "name": "grove",
+    "trans": [
+      "n. 小树林"
+    ],
+    "usphone": "ɡroʊv",
+    "ukphone": "ɡrəʊv"
+  },
+  {
+    "name": "mountain peak",
+    "trans": [
+      "山峰"
+    ],
+    "usphone": "ˈmaʊntn ˈpiːk",
+    "ukphone": "ˈmaʊntən ˈpiːk"
+  },
+  {
+    "name": "hill",
+    "trans": [
+      "n. 小山"
+    ],
+    "usphone": "hɪl",
+    "ukphone": "hɪl"
+  },
+  {
+    "name": "slope",
+    "trans": [
+      "n. 斜坡"
+    ],
+    "usphone": "sloʊp",
+    "ukphone": "sləʊp"
+  },
+  {
+    "name": "valley",
+    "trans": [
+      "n. 山谷"
+    ],
+    "usphone": "ˈvæli",
+    "ukphone": "ˈvæli"
+  },
+  {
+    "name": "canyon",
+    "trans": [
+      "n. 峡谷"
+    ],
+    "usphone": "ˈkænjən",
+    "ukphone": "ˈkænjən"
+  },
+  {
+    "name": "ravine",
+    "trans": [
+      "n. 沟壑，深谷"
+    ],
+    "usphone": "rəˈviːn",
+    "ukphone": "rəˈviːn"
+  },
+  {
+    "name": "plateau",
+    "trans": [
+      "n. 高原"
+    ],
+    "usphone": "plæˈtoʊ",
+    "ukphone": "ˈplætəʊ"
+  },
+  {
+    "name": "volcano",
+    "trans": [
+      "n. 火山"
+    ],
+    "usphone": "vɑːlˈkeɪnoʊ",
+    "ukphone": "vɒlˈkeɪnəʊ"
+  },
+  {
+    "name": "river",
+    "trans": [
+      "n. 河流"
+    ],
+    "usphone": "ˈrɪvər",
+    "ukphone": "ˈrɪvə"
+  },
+  {
+    "name": "coast",
+    "trans": [
+      "n. 海岸"
+    ],
+    "usphone": "koʊst",
+    "ukphone": "kəʊst"
+  },
+  {
+    "name": "beach",
+    "trans": [
+      "n. 海滩"
+    ],
+    "usphone": "biːtʃ",
+    "ukphone": "biːtʃ"
+  },
+  {
+    "name": "ocean",
+    "trans": [
+      "n. 海洋"
+    ],
+    "usphone": "ˈoʊʃn",
+    "ukphone": "ˈəʊʃn"
+  },
+  {
+    "name": "coral reef",
+    "trans": [
+      "珊瑚礁"
+    ],
+    "usphone": "ˈkɔːrəl ˈriːf",
+    "ukphone": "ˈkɒrəl ˈriːf"
+  },
+  {
+    "name": "island",
+    "trans": [
+      "n. 岛屿"
+    ],
+    "usphone": "ˈaɪlənd",
+    "ukphone": "ˈaɪlənd"
+  },
+  {
+    "name": "glacier",
+    "trans": [
+      "n. 冰川"
+    ],
+    "usphone": "ˈɡleɪʃər",
+    "ukphone": "ˈɡlæsiə"
+  },
+  {
+    "name": "iceberg",
+    "trans": [
+      "n. 冰山"
+    ],
+    "usphone": "ˈaɪsbɜːrɡ",
+    "ukphone": "ˈaɪsbɜːɡ"
+  },
+  {
+    "name": "oasis",
+    "trans": [
+      "n. 绿洲"
+    ],
+    "usphone": "oʊˈeɪsɪs",
+    "ukphone": "əʊˈeɪsɪs"
+  },
+  {
+    "name": "ore",
+    "trans": [
+      "n. 矿石"
+    ],
+    "usphone": "ɔːr",
+    "ukphone": "ɔː"
+  },
+  {
+    "name": "vein",
+    "trans": [
+      "n. 矿脉；静脉"
+    ],
+    "usphone": "veɪn",
+    "ukphone": "veɪn"
+  },
+  {
+    "name": "mineral",
+    "trans": [
+      "n. 矿物"
+    ],
+    "usphone": "ˈmɪnərəl",
+    "ukphone": "ˈmɪnərəl"
+  },
+  {
+    "name": "coal",
+    "trans": [
+      "n. 煤炭"
+    ],
+    "usphone": "koʊl",
+    "ukphone": "kəʊl"
+  },
+  {
+    "name": "copper",
+    "trans": [
+      "n. 铜"
+    ],
+    "usphone": "ˈkɑːpər",
+    "ukphone": "ˈkɒpə"
+  },
+  {
+    "name": "iron",
+    "trans": [
+      "n. 铁"
+    ],
+    "usphone": "ˈaɪərn",
+    "ukphone": "ˈaɪən"
+  },
+  {
+    "name": "raw iron",
+    "trans": [
+      "粗铁"
+    ],
+    "usphone": "ˈrɔː ˈaɪərn",
+    "ukphone": "ˈrɔː ˈaɪən"
+  },
+  {
+    "name": "gold",
+    "trans": [
+      "n. 金子"
+    ],
+    "usphone": "ɡoʊld",
+    "ukphone": "ɡəʊld"
+  },
+  {
+    "name": "gold nugget",
+    "trans": [
+      "金粒，金块"
+    ],
+    "usphone": "ˈɡoʊld ˈnʌɡɪt",
+    "ukphone": "ˈɡəʊld ˈnʌɡɪt"
+  },
+  {
+    "name": "diamond",
+    "trans": [
+      "n. 钻石"
+    ],
+    "usphone": "ˈdaɪmənd",
+    "ukphone": "ˈdaɪmənd"
+  },
+  {
+    "name": "emerald",
+    "trans": [
+      "n. 绿宝石"
+    ],
+    "usphone": "ˈemərəld",
+    "ukphone": "ˈemərəld"
+  },
+  {
+    "name": "lapis lazuli",
+    "trans": [
+      "青金石"
+    ],
+    "usphone": "ˈlæpɪs ˈlæzəli",
+    "ukphone": "ˈlæpɪs ˈlæzjuli"
+  },
+  {
+    "name": "quartz",
+    "trans": [
+      "n. 石英"
+    ],
+    "usphone": "kwɔːrts",
+    "ukphone": "kwɔːts"
+  },
+  {
+    "name": "amethyst",
+    "trans": [
+      "n. 紫水晶"
+    ],
+    "usphone": "ˈæməθɪst",
+    "ukphone": "ˈæməθɪst"
+  },
+  {
+    "name": "flint",
+    "trans": [
+      "n. 燧石，打火石"
+    ],
+    "usphone": "flɪnt",
+    "ukphone": "flɪnt"
+  },
+  {
+    "name": "sulfur",
+    "trans": [
+      "n. 硫磺"
+    ],
+    "usphone": "ˈsʌlfər",
+    "ukphone": "ˈsʌlfə"
+  },
+  {
+    "name": "tin",
+    "trans": [
+      "n. 锡（金属）"
+    ],
+    "usphone": "tɪn",
+    "ukphone": "tɪn"
+  },
+  {
+    "name": "lead",
+    "trans": [
+      "n. 铅"
+    ],
+    "usphone": "led",
+    "ukphone": "led"
+  },
+  {
+    "name": "silver",
+    "trans": [
+      "n. 银"
+    ],
+    "usphone": "ˈsɪlvər",
+    "ukphone": "ˈsɪlvə"
+  },
+  {
+    "name": "crystal",
+    "trans": [
+      "n. 晶体，水晶"
+    ],
+    "usphone": "ˈkrɪstl",
+    "ukphone": "ˈkrɪstl"
+  },
+  {
+    "name": "geode",
+    "trans": [
+      "n. 晶洞"
+    ],
+    "usphone": "ˈdʒiːoʊd",
+    "ukphone": "ˈdʒiːəʊd"
+  },
+  {
+    "name": "ingot",
+    "trans": [
+      "n. 锭"
+    ],
+    "usphone": "ˈɪŋɡət",
+    "ukphone": "ˈɪŋɡət"
+  },
+  {
+    "name": "deposit",
+    "trans": [
+      "n. 矿床，沉积物；押金"
+    ],
+    "usphone": "dɪˈpɑːzɪt",
+    "ukphone": "dɪˈpɒzɪt"
+  },
+  {
+    "name": "abundant",
+    "trans": [
+      "adj. 丰富的"
+    ],
+    "usphone": "əˈbʌndənt",
+    "ukphone": "əˈbʌndənt"
+  },
+  {
+    "name": "scarce",
+    "trans": [
+      "adj. 稀缺的"
+    ],
+    "usphone": "skers",
+    "ukphone": "skeəs"
+  },
+  {
+    "name": "mine",
+    "trans": [
+      "v. 挖矿，开采",
+      "n. 矿井"
+    ],
+    "usphone": "maɪn",
+    "ukphone": "maɪn"
+  },
+  {
+    "name": "mineshaft",
+    "trans": [
+      "n. 矿道，竖井"
+    ],
+    "usphone": "ˈmaɪnʃæft",
+    "ukphone": "ˈmaɪnʃɑːft"
+  },
+  {
+    "name": "cave",
+    "trans": [
+      "n. 洞穴"
+    ],
+    "usphone": "keɪv",
+    "ukphone": "keɪv"
+  },
+  {
+    "name": "cavern",
+    "trans": [
+      "n. 大洞穴"
+    ],
+    "usphone": "ˈkævərn",
+    "ukphone": "ˈkævən"
+  },
+  {
+    "name": "tunnel",
+    "trans": [
+      "n. 隧道，地道"
+    ],
+    "usphone": "ˈtʌnl",
+    "ukphone": "ˈtʌnl"
+  },
+  {
+    "name": "strip mining",
+    "trans": [
+      "条状挖矿，露天开采"
+    ],
+    "usphone": "ˈstrɪp ˈmaɪnɪŋ",
+    "ukphone": "ˈstrɪp ˈmaɪnɪŋ"
+  },
+  {
+    "name": "dig down",
+    "trans": [
+      "往下挖"
+    ],
+    "usphone": "ˈdɪɡ ˈdaʊn",
+    "ukphone": "ˈdɪɡ ˈdaʊn"
+  },
+  {
+    "name": "staircase",
+    "trans": [
+      "n. 楼梯"
+    ],
+    "usphone": "ˈsterkeɪs",
+    "ukphone": "ˈsteəkeɪs"
+  },
+  {
+    "name": "ladder",
+    "trans": [
+      "n. 梯子"
+    ],
+    "usphone": "ˈlædər",
+    "ukphone": "ˈlædə"
+  },
+  {
+    "name": "rail",
+    "trans": [
+      "n. 铁轨，轨道"
+    ],
+    "usphone": "reɪl",
+    "ukphone": "reɪl"
+  },
+  {
+    "name": "minecart",
+    "trans": [
+      "n. 矿车"
+    ],
+    "usphone": "ˈmaɪnkɑːrt",
+    "ukphone": "ˈmaɪnkɑːt"
+  },
+  {
+    "name": "explosion",
+    "trans": [
+      "n. 爆炸"
+    ],
+    "usphone": "ɪkˈsploʊʒn",
+    "ukphone": "ɪkˈspləʊʒən"
+  },
+  {
+    "name": "collapse",
+    "trans": [
+      "v. 坍塌，倒塌"
+    ],
+    "usphone": "kəˈlæps",
+    "ukphone": "kəˈlæps"
+  },
+  {
+    "name": "stalactite",
+    "trans": [
+      "n. 钟乳石（从上往下长）"
+    ],
+    "usphone": "stəˈlæktaɪt",
+    "ukphone": "ˈstæləktaɪt"
+  },
+  {
+    "name": "stalagmite",
+    "trans": [
+      "n. 石笋（从下往上长）"
+    ],
+    "usphone": "stəˈlæɡmaɪt",
+    "ukphone": "ˈstæləɡmaɪt"
+  },
+  {
+    "name": "underground",
+    "trans": [
+      "adj. 地下的",
+      "adv. 在地下"
+    ],
+    "usphone": "ˌʌndərˈɡraʊnd",
+    "ukphone": "ˌʌndəˈɡraʊnd"
+  },
+  {
+    "name": "pitch-black",
+    "trans": [
+      "adj. 漆黑的"
+    ],
+    "usphone": "ˌpɪtʃˈblæk",
+    "ukphone": "ˌpɪtʃˈblæk"
+  },
+  {
+    "name": "dead end",
+    "trans": [
+      "死路，死胡同"
+    ],
+    "usphone": "ˈded ˈend",
+    "ukphone": "ˈded ˈend"
+  },
+  {
+    "name": "light level",
+    "trans": [
+      "亮度等级"
+    ],
+    "usphone": "ˈlaɪt ˈlevl",
+    "ukphone": "ˈlaɪt ˈlevl"
+  },
+  {
+    "name": "lost",
+    "trans": [
+      "adj. 迷路的；丢失的"
+    ],
+    "usphone": "lɔːst",
+    "ukphone": "lɒst"
+  },
+  {
+    "name": "backtrack",
+    "trans": [
+      "v. 原路返回"
+    ],
+    "usphone": "ˈbæktræk",
+    "ukphone": "ˈbæktræk"
+  },
+  {
+    "name": "loot",
+    "trans": [
+      "n. 战利品",
+      "v. 搜刮"
+    ],
+    "usphone": "luːt",
+    "ukphone": "luːt"
+  },
+  {
+    "name": "pickaxe",
+    "trans": [
+      "n. 镐"
+    ],
+    "usphone": "ˈpɪkæks",
+    "ukphone": "ˈpɪkæks"
+  },
+  {
+    "name": "axe",
+    "trans": [
+      "n. 斧子"
+    ],
+    "usphone": "æks",
+    "ukphone": "æks"
+  },
+  {
+    "name": "shovel",
+    "trans": [
+      "n. 锹，铲子"
+    ],
+    "usphone": "ˈʃʌvl",
+    "ukphone": "ˈʃʌvl"
+  },
+  {
+    "name": "hoe",
+    "trans": [
+      "n. 锄头"
+    ],
+    "usphone": "hoʊ",
+    "ukphone": "həʊ"
+  },
+  {
+    "name": "shears",
+    "trans": [
+      "n. 剪刀，大剪刀"
+    ],
+    "usphone": "ʃɪrz",
+    "ukphone": "ʃɪəz"
+  },
+  {
+    "name": "bucket",
+    "trans": [
+      "n. 桶"
+    ],
+    "usphone": "ˈbʌkɪt",
+    "ukphone": "ˈbʌkɪt"
+  },
+  {
+    "name": "fishing rod",
+    "trans": [
+      "钓竿"
+    ],
+    "usphone": "ˈfɪʃɪŋ ˈrɑːd",
+    "ukphone": "ˈfɪʃɪŋ ˈrɒd"
+  },
+  {
+    "name": "flint and steel",
+    "trans": [
+      "打火石，火镰"
+    ],
+    "usphone": "ˈflɪnt ən ˈstiːl",
+    "ukphone": "ˈflɪnt ən ˈstiːl"
+  },
+  {
+    "name": "compass",
+    "trans": [
+      "n. 指南针"
+    ],
+    "usphone": "ˈkʌmpəs",
+    "ukphone": "ˈkʌmpəs"
+  },
+  {
+    "name": "clock",
+    "trans": [
+      "n. 时钟"
+    ],
+    "usphone": "klɑːk",
+    "ukphone": "klɒk"
+  },
+  {
+    "name": "map",
+    "trans": [
+      "n. 地图"
+    ],
+    "usphone": "mæp",
+    "ukphone": "mæp"
+  },
+  {
+    "name": "spyglass",
+    "trans": [
+      "n. 单筒望远镜"
+    ],
+    "usphone": "ˈspaɪɡlæs",
+    "ukphone": "ˈspaɪɡlɑːs"
+  },
+  {
+    "name": "brush",
+    "trans": [
+      "n. 刷子",
+      "v. 刷（土）"
+    ],
+    "usphone": "brʌʃ",
+    "ukphone": "brʌʃ"
+  },
+  {
+    "name": "leash",
+    "trans": [
+      "n. （拴动物的）绳子，牵绳"
+    ],
+    "usphone": "liːʃ",
+    "ukphone": "liːʃ"
+  },
+  {
+    "name": "saddle",
+    "trans": [
+      "n. 马鞍"
+    ],
+    "usphone": "ˈsædl",
+    "ukphone": "ˈsædl"
+  },
+  {
+    "name": "bone meal",
+    "trans": [
+      "骨粉"
+    ],
+    "usphone": "ˈboʊn ˈmiːl",
+    "ukphone": "ˈbəʊn ˈmiːl"
+  },
+  {
+    "name": "name tag",
+    "trans": [
+      "命名牌，姓名牌"
+    ],
+    "usphone": "ˈneɪm ˈtæɡ",
+    "ukphone": "ˈneɪm ˈtæɡ"
+  },
+  {
+    "name": "wooden",
+    "trans": [
+      "adj. 木制的"
+    ],
+    "usphone": "ˈwʊdn",
+    "ukphone": "ˈwʊdn"
+  },
+  {
+    "name": "stone tool",
+    "trans": [
+      "石制工具"
+    ],
+    "usphone": "ˈstoʊn ˈtuːl",
+    "ukphone": "ˈstəʊn ˈtuːl"
+  },
+  {
+    "name": "durability",
+    "trans": [
+      "n. 耐久度"
+    ],
+    "usphone": "ˌdʊrəˈbɪləti",
+    "ukphone": "ˌdjʊərəˈbɪləti"
+  },
+  {
+    "name": "repair",
+    "trans": [
+      "v. 修理"
+    ],
+    "usphone": "rɪˈper",
+    "ukphone": "rɪˈpeə"
+  },
+  {
+    "name": "break",
+    "trans": [
+      "v. 打破，（使）损坏"
+    ],
+    "usphone": "breɪk",
+    "ukphone": "breɪk"
+  },
+  {
+    "name": "wear out",
+    "trans": [
+      "用坏，磨损"
+    ],
+    "usphone": "ˈwer ˈaʊt",
+    "ukphone": "ˈweə ˈaʊt"
+  },
+  {
+    "name": "efficiency",
+    "trans": [
+      "n. 效率"
+    ],
+    "usphone": "ɪˈfɪʃnsi",
+    "ukphone": "ɪˈfɪʃnsi"
+  },
+  {
+    "name": "craft",
+    "trans": [
+      "v. 合成，制作"
+    ],
+    "usphone": "kræft",
+    "ukphone": "krɑːft"
+  },
+  {
+    "name": "crafting table",
+    "trans": [
+      "工作台，合成台"
+    ],
+    "usphone": "ˈkræftɪŋ ˈteɪbl",
+    "ukphone": "ˈkrɑːftɪŋ ˈteɪbl"
+  },
+  {
+    "name": "crafting grid",
+    "trans": [
+      "合成格"
+    ],
+    "usphone": "ˈkræftɪŋ ˈɡrɪd",
+    "ukphone": "ˈkrɑːftɪŋ ˈɡrɪd"
+  },
+  {
+    "name": "recipe",
+    "trans": [
+      "n. 合成配方"
+    ],
+    "usphone": "ˈresəpi",
+    "ukphone": "ˈresəpi"
+  },
+  {
+    "name": "ingredient",
+    "trans": [
+      "n. 原料"
+    ],
+    "usphone": "ɪnˈɡriːdiənt",
+    "ukphone": "ɪnˈɡriːdiənt"
+  },
+  {
+    "name": "material",
+    "trans": [
+      "n. 材料"
+    ],
+    "usphone": "məˈtɪriəl",
+    "ukphone": "məˈtɪəriəl"
+  },
+  {
+    "name": "furnace",
+    "trans": [
+      "n. 熔炉，火炉"
+    ],
+    "usphone": "ˈfɜːrnɪs",
+    "ukphone": "ˈfɜːnɪs"
+  },
+  {
+    "name": "blast furnace",
+    "trans": [
+      "高炉"
+    ],
+    "usphone": "ˈblæst ˈfɜːrnɪs",
+    "ukphone": "ˈblɑːst ˈfɜːnɪs"
+  },
+  {
+    "name": "smoker",
+    "trans": [
+      "n. 烟熏炉；吸烟者"
+    ],
+    "usphone": "ˈsmoʊkər",
+    "ukphone": "ˈsməʊkə"
+  },
+  {
+    "name": "smelt",
+    "trans": [
+      "v. 熔炼"
+    ],
+    "usphone": "smelt",
+    "ukphone": "smelt"
+  },
+  {
+    "name": "fuel",
+    "trans": [
+      "n. 燃料"
+    ],
+    "usphone": "ˈfjuːəl",
+    "ukphone": "ˈfjuːəl"
+  },
+  {
+    "name": "charcoal",
+    "trans": [
+      "n. 木炭"
+    ],
+    "usphone": "ˈtʃɑːrkoʊl",
+    "ukphone": "ˈtʃɑːkəʊl"
+  },
+  {
+    "name": "anvil",
+    "trans": [
+      "n. 铁砧"
+    ],
+    "usphone": "ˈænvɪl",
+    "ukphone": "ˈænvɪl"
+  },
+  {
+    "name": "grindstone",
+    "trans": [
+      "n. 砂轮，磨石"
+    ],
+    "usphone": "ˈɡraɪndstoʊn",
+    "ukphone": "ˈɡraɪndstəʊn"
+  },
+  {
+    "name": "stonecutter",
+    "trans": [
+      "n. 切石机；石匠"
+    ],
+    "usphone": "ˈstoʊnkʌtər",
+    "ukphone": "ˈstəʊnkʌtə"
+  },
+  {
+    "name": "loom",
+    "trans": [
+      "n. 织布机"
+    ],
+    "usphone": "luːm",
+    "ukphone": "luːm"
+  },
+  {
+    "name": "cartography table",
+    "trans": [
+      "制图台"
+    ],
+    "usphone": "kɑːrˈtɑːɡrəfi ˈteɪbl",
+    "ukphone": "kɑːˈtɒɡrəfi ˈteɪbl"
+  },
+  {
+    "name": "barrel",
+    "trans": [
+      "n. 木桶"
+    ],
+    "usphone": "ˈbærəl",
+    "ukphone": "ˈbærəl"
+  },
+  {
+    "name": "chest",
+    "trans": [
+      "n. 箱子；胸部"
+    ],
+    "usphone": "tʃest",
+    "ukphone": "tʃest"
+  },
+  {
+    "name": "storage room",
+    "trans": [
+      "储藏室"
+    ],
+    "usphone": "ˈstɔːrɪdʒ ˈruːm",
+    "ukphone": "ˈstɒrɪdʒ ˈruːm"
+  },
+  {
+    "name": "inventory",
+    "trans": [
+      "n. 物品栏；库存"
+    ],
+    "usphone": "ˈɪnvəntɔːri",
+    "ukphone": "ˈɪnvəntri"
+  },
+  {
+    "name": "slot",
+    "trans": [
+      "n. 格子，槽位"
+    ],
+    "usphone": "slɑːt",
+    "ukphone": "slɒt"
+  },
+  {
+    "name": "hotbar",
+    "trans": [
+      "n. 快捷栏"
+    ],
+    "usphone": "ˈhɑːtbɑːr",
+    "ukphone": "ˈhɒtbɑː"
+  },
+  {
+    "name": "stack",
+    "trans": [
+      "n. 一组，一堆",
+      "v. 堆叠"
+    ],
+    "usphone": "stæk",
+    "ukphone": "stæk"
+  },
+  {
+    "name": "item",
+    "trans": [
+      "n. 物品"
+    ],
+    "usphone": "ˈaɪtəm",
+    "ukphone": "ˈaɪtəm"
+  },
+  {
+    "name": "drop",
+    "trans": [
+      "v. 掉落，丢下",
+      "n. 掉落物"
+    ],
+    "usphone": "drɑːp",
+    "ukphone": "drɒp"
+  },
+  {
+    "name": "pick up",
+    "trans": [
+      "捡起"
+    ],
+    "usphone": "ˈpɪk ˈʌp",
+    "ukphone": "ˈpɪk ˈʌp"
+  },
+  {
+    "name": "combine",
+    "trans": [
+      "v. 组合，合并"
+    ],
+    "usphone": "kəmˈbaɪn",
+    "ukphone": "kəmˈbaɪn"
+  },
+  {
+    "name": "split",
+    "trans": [
+      "v. 拆分，分开"
+    ],
+    "usphone": "splɪt",
+    "ukphone": "splɪt"
+  },
+  {
+    "name": "recycle",
+    "trans": [
+      "v. 回收利用"
+    ],
+    "usphone": "ˌriːˈsaɪkl",
+    "ukphone": "ˌriːˈsaɪkl"
+  },
+  {
+    "name": "oak",
+    "trans": [
+      "n. 橡木，橡树"
+    ],
+    "usphone": "oʊk",
+    "ukphone": "əʊk"
+  },
+  {
+    "name": "spruce",
+    "trans": [
+      "n. 云杉"
+    ],
+    "usphone": "spruːs",
+    "ukphone": "spruːs"
+  },
+  {
+    "name": "birch",
+    "trans": [
+      "n. 白桦，桦木"
+    ],
+    "usphone": "bɜːrtʃ",
+    "ukphone": "bɜːtʃ"
+  },
+  {
+    "name": "acacia",
+    "trans": [
+      "n. 金合欢"
+    ],
+    "usphone": "əˈkeɪʃə",
+    "ukphone": "əˈkeɪʃə"
+  },
+  {
+    "name": "cherry blossom",
+    "trans": [
+      "樱花"
+    ],
+    "usphone": "ˈtʃeri ˈblɑːsəm",
+    "ukphone": "ˈtʃeri ˈblɒsəm"
+  },
+  {
+    "name": "log",
+    "trans": [
+      "n. 原木"
+    ],
+    "usphone": "lɔːɡ",
+    "ukphone": "lɒɡ"
+  },
+  {
+    "name": "plank",
+    "trans": [
+      "n. 木板"
+    ],
+    "usphone": "plæŋk",
+    "ukphone": "plæŋk"
+  },
+  {
+    "name": "stick",
+    "trans": [
+      "n. 木棍",
+      "v. 粘住"
+    ],
+    "usphone": "stɪk",
+    "ukphone": "stɪk"
+  },
+  {
+    "name": "bark",
+    "trans": [
+      "n. 树皮"
+    ],
+    "usphone": "bɑːrk",
+    "ukphone": "bɑːk"
+  },
+  {
+    "name": "leaf",
+    "trans": [
+      "n. 叶子（复数 leaves）"
+    ],
+    "usphone": "liːf",
+    "ukphone": "liːf"
+  },
+  {
+    "name": "sapling",
+    "trans": [
+      "n. 树苗"
+    ],
+    "usphone": "ˈsæplɪŋ",
+    "ukphone": "ˈsæplɪŋ"
+  },
+  {
+    "name": "vine",
+    "trans": [
+      "n. 藤蔓"
+    ],
+    "usphone": "vaɪn",
+    "ukphone": "vaɪn"
+  },
+  {
+    "name": "bamboo",
+    "trans": [
+      "n. 竹子"
+    ],
+    "usphone": "ˌbæmˈbuː",
+    "ukphone": "ˌbæmˈbuː"
+  },
+  {
+    "name": "brick",
+    "trans": [
+      "n. 砖块"
+    ],
+    "usphone": "brɪk",
+    "ukphone": "brɪk"
+  },
+  {
+    "name": "glass pane",
+    "trans": [
+      "玻璃板，窗玻璃"
+    ],
+    "usphone": "ˈɡlæs ˈpeɪn",
+    "ukphone": "ˈɡlɑːs ˈpeɪn"
+  },
+  {
+    "name": "concrete",
+    "trans": [
+      "n. 混凝土",
+      "adj. 具体的"
+    ],
+    "usphone": "ˈkɑːnkriːt",
+    "ukphone": "ˈkɒŋkriːt"
+  },
+  {
+    "name": "concrete powder",
+    "trans": [
+      "混凝土粉末"
+    ],
+    "usphone": "ˈkɑːnkriːt ˈpaʊdər",
+    "ukphone": "ˈkɒŋkriːt ˈpaʊdə"
+  },
+  {
+    "name": "terracotta",
+    "trans": [
+      "n. 陶瓦，赤陶"
+    ],
+    "usphone": "ˌterəˈkɑːtə",
+    "ukphone": "ˌterəˈkɒtə"
+  },
+  {
+    "name": "glaze",
+    "trans": [
+      "n. 釉，釉面"
+    ],
+    "usphone": "ɡleɪz",
+    "ukphone": "ɡleɪz"
+  },
+  {
+    "name": "tile",
+    "trans": [
+      "n. 瓦片，瓷砖"
+    ],
+    "usphone": "taɪl",
+    "ukphone": "taɪl"
+  },
+  {
+    "name": "slab",
+    "trans": [
+      "n. 厚板，石板；（方块游戏里的）半砖"
+    ],
+    "usphone": "slæb",
+    "ukphone": "slæb"
+  },
+  {
+    "name": "stairs",
+    "trans": [
+      "n. 楼梯"
+    ],
+    "usphone": "sterz",
+    "ukphone": "steəz"
+  },
+  {
+    "name": "wool",
+    "trans": [
+      "n. 羊毛"
+    ],
+    "usphone": "wʊl",
+    "ukphone": "wʊl"
+  },
+  {
+    "name": "carpet",
+    "trans": [
+      "n. 地毯"
+    ],
+    "usphone": "ˈkɑːrpɪt",
+    "ukphone": "ˈkɑːpɪt"
+  },
+  {
+    "name": "dye",
+    "trans": [
+      "n. 染料",
+      "v. 染色"
+    ],
+    "usphone": "daɪ",
+    "ukphone": "daɪ"
+  },
+  {
+    "name": "chain",
+    "trans": [
+      "n. 铁链，链条"
+    ],
+    "usphone": "tʃeɪn",
+    "ukphone": "tʃeɪn"
+  },
+  {
+    "name": "iron bars",
+    "trans": [
+      "铁栏杆"
+    ],
+    "usphone": "ˈaɪərn ˈbɑːrz",
+    "ukphone": "ˈaɪən ˈbɑːz"
+  },
+  {
+    "name": "trapdoor",
+    "trans": [
+      "n. 活板门"
+    ],
+    "usphone": "ˈtræpdɔːr",
+    "ukphone": "ˈtræpdɔː"
+  },
+  {
+    "name": "fence gate",
+    "trans": [
+      "栅栏门"
+    ],
+    "usphone": "ˈfens ˈɡeɪt",
+    "ukphone": "ˈfens ˈɡeɪt"
+  },
+  {
+    "name": "scaffolding",
+    "trans": [
+      "n. 脚手架"
+    ],
+    "usphone": "ˈskæfəldɪŋ",
+    "ukphone": "ˈskæfəldɪŋ"
+  },
+  {
+    "name": "build",
+    "trans": [
+      "v. 建造"
+    ],
+    "usphone": "bɪld",
+    "ukphone": "bɪld"
+  },
+  {
+    "name": "shelter",
+    "trans": [
+      "n. 庇护所，住处"
+    ],
+    "usphone": "ˈʃeltər",
+    "ukphone": "ˈʃeltə"
+  },
+  {
+    "name": "hut",
+    "trans": [
+      "n. 小屋"
+    ],
+    "usphone": "hʌt",
+    "ukphone": "hʌt"
+  },
+  {
+    "name": "cottage",
+    "trans": [
+      "n. 村舍，小房子"
+    ],
+    "usphone": "ˈkɑːtɪdʒ",
+    "ukphone": "ˈkɒtɪdʒ"
+  },
+  {
+    "name": "treehouse",
+    "trans": [
+      "n. 树屋"
+    ],
+    "usphone": "ˈtriːhaʊs",
+    "ukphone": "ˈtriːhaʊs"
+  },
+  {
+    "name": "mansion",
+    "trans": [
+      "n. 大宅，府邸"
+    ],
+    "usphone": "ˈmænʃn",
+    "ukphone": "ˈmænʃn"
+  },
+  {
+    "name": "castle",
+    "trans": [
+      "n. 城堡"
+    ],
+    "usphone": "ˈkæsl",
+    "ukphone": "ˈkɑːsl"
+  },
+  {
+    "name": "tower",
+    "trans": [
+      "n. 塔，高塔"
+    ],
+    "usphone": "ˈtaʊər",
+    "ukphone": "ˈtaʊə"
+  },
+  {
+    "name": "bridge",
+    "trans": [
+      "n. 桥梁"
+    ],
+    "usphone": "brɪdʒ",
+    "ukphone": "brɪdʒ"
+  },
+  {
+    "name": "dome",
+    "trans": [
+      "n. 圆顶，穹顶"
+    ],
+    "usphone": "doʊm",
+    "ukphone": "dəʊm"
+  },
+  {
+    "name": "pyramid",
+    "trans": [
+      "n. 金字塔"
+    ],
+    "usphone": "ˈpɪrəmɪd",
+    "ukphone": "ˈpɪrəmɪd"
+  },
+  {
+    "name": "lighthouse",
+    "trans": [
+      "n. 灯塔"
+    ],
+    "usphone": "ˈlaɪthaʊs",
+    "ukphone": "ˈlaɪthaʊs"
+  },
+  {
+    "name": "basement",
+    "trans": [
+      "n. 地下室"
+    ],
+    "usphone": "ˈbeɪsmənt",
+    "ukphone": "ˈbeɪsmənt"
+  },
+  {
+    "name": "balcony",
+    "trans": [
+      "n. 阳台"
+    ],
+    "usphone": "ˈbælkəni",
+    "ukphone": "ˈbælkəni"
+  },
+  {
+    "name": "roof",
+    "trans": [
+      "n. 屋顶"
+    ],
+    "usphone": "ruːf",
+    "ukphone": "ruːf"
+  },
+  {
+    "name": "gable",
+    "trans": [
+      "n. 山墙，人字墙"
+    ],
+    "usphone": "ˈɡeɪbl",
+    "ukphone": "ˈɡeɪbl"
+  },
+  {
+    "name": "wall",
+    "trans": [
+      "n. 墙"
+    ],
+    "usphone": "wɔːl",
+    "ukphone": "wɔːl"
+  },
+  {
+    "name": "floor",
+    "trans": [
+      "n. 地板；楼层"
+    ],
+    "usphone": "flɔːr",
+    "ukphone": "flɔː"
+  },
+  {
+    "name": "ceiling",
+    "trans": [
+      "n. 天花板"
+    ],
+    "usphone": "ˈsiːlɪŋ",
+    "ukphone": "ˈsiːlɪŋ"
+  },
+  {
+    "name": "pillar",
+    "trans": [
+      "n. 柱子"
+    ],
+    "usphone": "ˈpɪlər",
+    "ukphone": "ˈpɪlə"
+  },
+  {
+    "name": "beam",
+    "trans": [
+      "n. 横梁；光束"
+    ],
+    "usphone": "biːm",
+    "ukphone": "biːm"
+  },
+  {
+    "name": "arch",
+    "trans": [
+      "n. 拱，拱门"
+    ],
+    "usphone": "ɑːrtʃ",
+    "ukphone": "ɑːtʃ"
+  },
+  {
+    "name": "column",
+    "trans": [
+      "n. 圆柱；列"
+    ],
+    "usphone": "ˈkɑːləm",
+    "ukphone": "ˈkɒləm"
+  },
+  {
+    "name": "corridor",
+    "trans": [
+      "n. 走廊"
+    ],
+    "usphone": "ˈkɔːrɪdɔːr",
+    "ukphone": "ˈkɒrɪdɔː"
+  },
+  {
+    "name": "doorway",
+    "trans": [
+      "n. 门口"
+    ],
+    "usphone": "ˈdɔːrweɪ",
+    "ukphone": "ˈdɔːweɪ"
+  },
+  {
+    "name": "courtyard",
+    "trans": [
+      "n. 庭院"
+    ],
+    "usphone": "ˈkɔːrtjɑːrd",
+    "ukphone": "ˈkɔːtjɑːd"
+  },
+  {
+    "name": "moat",
+    "trans": [
+      "n. 护城河"
+    ],
+    "usphone": "moʊt",
+    "ukphone": "məʊt"
+  },
+  {
+    "name": "drawbridge",
+    "trans": [
+      "n. 吊桥"
+    ],
+    "usphone": "ˈdrɔːbrɪdʒ",
+    "ukphone": "ˈdrɔːbrɪdʒ"
+  },
+  {
+    "name": "foundation",
+    "trans": [
+      "n. 地基；基础"
+    ],
+    "usphone": "faʊnˈdeɪʃn",
+    "ukphone": "faʊnˈdeɪʃn"
+  },
+  {
+    "name": "frame",
+    "trans": [
+      "n. 框架"
+    ],
+    "usphone": "freɪm",
+    "ukphone": "freɪm"
+  },
+  {
+    "name": "blueprint",
+    "trans": [
+      "n. 设计图，蓝图"
+    ],
+    "usphone": "ˈbluːprɪnt",
+    "ukphone": "ˈbluːprɪnt"
+  },
+  {
+    "name": "symmetry",
+    "trans": [
+      "n. 对称"
+    ],
+    "usphone": "ˈsɪmətri",
+    "ukphone": "ˈsɪmətri"
+  },
+  {
+    "name": "texture",
+    "trans": [
+      "n. 材质，纹理"
+    ],
+    "usphone": "ˈtekstʃər",
+    "ukphone": "ˈtekstʃə"
+  },
+  {
+    "name": "interior",
+    "trans": [
+      "n. 内部，室内"
+    ],
+    "usphone": "ɪnˈtɪriər",
+    "ukphone": "ɪnˈtɪəriə"
+  },
+  {
+    "name": "landscape",
+    "trans": [
+      "n. 地貌，景观"
+    ],
+    "usphone": "ˈlændskeɪp",
+    "ukphone": "ˈlændskeɪp"
+  },
+  {
+    "name": "demolish",
+    "trans": [
+      "v. 拆除，拆毁"
+    ],
+    "usphone": "dɪˈmɑːlɪʃ",
+    "ukphone": "dɪˈmɒlɪʃ"
+  },
+  {
+    "name": "bookshelf",
+    "trans": [
+      "n. 书架"
+    ],
+    "usphone": "ˈbʊkʃelf",
+    "ukphone": "ˈbʊkʃelf"
+  },
+  {
+    "name": "painting",
+    "trans": [
+      "n. 画，挂画"
+    ],
+    "usphone": "ˈpeɪntɪŋ",
+    "ukphone": "ˈpeɪntɪŋ"
+  },
+  {
+    "name": "item frame",
+    "trans": [
+      "物品展示框"
+    ],
+    "usphone": "ˈaɪtəm ˈfreɪm",
+    "ukphone": "ˈaɪtəm ˈfreɪm"
+  },
+  {
+    "name": "armor stand",
+    "trans": [
+      "盔甲架"
+    ],
+    "usphone": "ˈɑːrmər ˈstænd",
+    "ukphone": "ˈɑːmə ˈstænd"
+  },
+  {
+    "name": "flower pot",
+    "trans": [
+      "花盆"
+    ],
+    "usphone": "ˈflaʊər ˈpɑːt",
+    "ukphone": "ˈflaʊə ˈpɒt"
+  },
+  {
+    "name": "banner",
+    "trans": [
+      "n. 旗帜，横幅"
+    ],
+    "usphone": "ˈbænər",
+    "ukphone": "ˈbænə"
+  },
+  {
+    "name": "sign",
+    "trans": [
+      "n. 告示牌，标牌"
+    ],
+    "usphone": "saɪn",
+    "ukphone": "saɪn"
+  },
+  {
+    "name": "candle",
+    "trans": [
+      "n. 蜡烛"
+    ],
+    "usphone": "ˈkændl",
+    "ukphone": "ˈkændl"
+  },
+  {
+    "name": "lantern",
+    "trans": [
+      "n. 灯笼"
+    ],
+    "usphone": "ˈlæntərn",
+    "ukphone": "ˈlæntən"
+  },
+  {
+    "name": "torch",
+    "trans": [
+      "n. 火把，点燃的木棍"
+    ],
+    "usphone": "tɔːrtʃ",
+    "ukphone": "tɔːtʃ"
+  },
+  {
+    "name": "chandelier",
+    "trans": [
+      "n. 枝形吊灯"
+    ],
+    "usphone": "ˌʃændəˈlɪr",
+    "ukphone": "ˌʃændəˈlɪə"
+  },
+  {
+    "name": "campfire",
+    "trans": [
+      "n. 营火，篝火"
+    ],
+    "usphone": "ˈkæmpfaɪər",
+    "ukphone": "ˈkæmpfaɪə"
+  },
+  {
+    "name": "fireplace",
+    "trans": [
+      "n. 壁炉"
+    ],
+    "usphone": "ˈfaɪərpleɪs",
+    "ukphone": "ˈfaɪəpleɪs"
+  },
+  {
+    "name": "bell",
+    "trans": [
+      "n. 钟，铃"
+    ],
+    "usphone": "bel",
+    "ukphone": "bel"
+  },
+  {
+    "name": "jukebox",
+    "trans": [
+      "n. 唱片机，点唱机"
+    ],
+    "usphone": "ˈdʒuːkbɑːks",
+    "ukphone": "ˈdʒuːkbɒks"
+  },
+  {
+    "name": "music disc",
+    "trans": [
+      "唱片"
+    ],
+    "usphone": "ˈmjuːzɪk ˈdɪsk",
+    "ukphone": "ˈmjuːzɪk ˈdɪsk"
+  },
+  {
+    "name": "bed",
+    "trans": [
+      "n. 床"
+    ],
+    "usphone": "bed",
+    "ukphone": "bed"
+  },
+  {
+    "name": "cushion",
+    "trans": [
+      "n. 坐垫，靠垫"
+    ],
+    "usphone": "ˈkʊʃn",
+    "ukphone": "ˈkʊʃn"
+  },
+  {
+    "name": "aquarium",
+    "trans": [
+      "n. 水族箱，水族馆"
+    ],
+    "usphone": "əˈkweriəm",
+    "ukphone": "əˈkweəriəm"
+  },
+  {
+    "name": "statue",
+    "trans": [
+      "n. 雕像"
+    ],
+    "usphone": "ˈstætʃuː",
+    "ukphone": "ˈstætʃuː"
+  },
+  {
+    "name": "fountain",
+    "trans": [
+      "n. 喷泉"
+    ],
+    "usphone": "ˈfaʊntn",
+    "ukphone": "ˈfaʊntən"
+  },
+  {
+    "name": "decorative",
+    "trans": [
+      "adj. 装饰性的"
+    ],
+    "usphone": "ˈdekəreɪtɪv",
+    "ukphone": "ˈdekərətɪv"
+  },
+  {
+    "name": "color scheme",
+    "trans": [
+      "配色方案"
+    ],
+    "usphone": "ˈkʌlər ˈskiːm",
+    "ukphone": "ˈkʌlə ˈskiːm"
+  },
+  {
+    "name": "light source",
+    "trans": [
+      "光源"
+    ],
+    "usphone": "ˈlaɪt ˈsɔːrs",
+    "ukphone": "ˈlaɪt ˈsɔːs"
+  },
+  {
+    "name": "pattern",
+    "trans": [
+      "n. 图案，花纹"
+    ],
+    "usphone": "ˈpætərn",
+    "ukphone": "ˈpætn"
+  },
+  {
+    "name": "circuit",
+    "trans": [
+      "n. 电路"
+    ],
+    "usphone": "ˈsɜːrkɪt",
+    "ukphone": "ˈsɜːkɪt"
+  },
+  {
+    "name": "power source",
+    "trans": [
+      "电源"
+    ],
+    "usphone": "ˈpaʊər ˈsɔːrs",
+    "ukphone": "ˈpaʊə ˈsɔːs"
+  },
+  {
+    "name": "signal",
+    "trans": [
+      "n. 信号"
+    ],
+    "usphone": "ˈsɪɡnl",
+    "ukphone": "ˈsɪɡnl"
+  },
+  {
+    "name": "wire",
+    "trans": [
+      "n. 电线，导线"
+    ],
+    "usphone": "ˈwaɪər",
+    "ukphone": "ˈwaɪə"
+  },
+  {
+    "name": "switch",
+    "trans": [
+      "n. 开关",
+      "v. 切换"
+    ],
+    "usphone": "swɪtʃ",
+    "ukphone": "swɪtʃ"
+  },
+  {
+    "name": "lever",
+    "trans": [
+      "n. 拉杆，杠杆"
+    ],
+    "usphone": "ˈlevər",
+    "ukphone": "ˈliːvə"
+  },
+  {
+    "name": "button",
+    "trans": [
+      "n. 按钮"
+    ],
+    "usphone": "ˈbʌtn",
+    "ukphone": "ˈbʌtn"
+  },
+  {
+    "name": "pressure plate",
+    "trans": [
+      "压力板"
+    ],
+    "usphone": "ˈpreʃər ˈpleɪt",
+    "ukphone": "ˈpreʃə ˈpleɪt"
+  },
+  {
+    "name": "tripwire",
+    "trans": [
+      "n. 绊线"
+    ],
+    "usphone": "ˈtrɪpwaɪər",
+    "ukphone": "ˈtrɪpwaɪə"
+  },
+  {
+    "name": "sensor",
+    "trans": [
+      "n. 传感器"
+    ],
+    "usphone": "ˈsensər",
+    "ukphone": "ˈsensə"
+  },
+  {
+    "name": "repeater",
+    "trans": [
+      "n. 中继器"
+    ],
+    "usphone": "rɪˈpiːtər",
+    "ukphone": "rɪˈpiːtə"
+  },
+  {
+    "name": "comparator",
+    "trans": [
+      "n. 比较器"
+    ],
+    "usphone": "kəmˈpærətər",
+    "ukphone": "kəmˈpærətə"
+  },
+  {
+    "name": "piston",
+    "trans": [
+      "n. 活塞"
+    ],
+    "usphone": "ˈpɪstən",
+    "ukphone": "ˈpɪstən"
+  },
+  {
+    "name": "sticky",
+    "trans": [
+      "adj. 黏的"
+    ],
+    "usphone": "ˈstɪki",
+    "ukphone": "ˈstɪki"
+  },
+  {
+    "name": "dispenser",
+    "trans": [
+      "n. 自动分发器，发射装置"
+    ],
+    "usphone": "dɪˈspensər",
+    "ukphone": "dɪˈspensə"
+  },
+  {
+    "name": "hopper",
+    "trans": [
+      "n. 漏斗"
+    ],
+    "usphone": "ˈhɑːpər",
+    "ukphone": "ˈhɒpə"
+  },
+  {
+    "name": "conveyor belt",
+    "trans": [
+      "传送带"
+    ],
+    "usphone": "kənˈveɪər ˈbelt",
+    "ukphone": "kənˈveɪə ˈbelt"
+  },
+  {
+    "name": "elevator",
+    "trans": [
+      "n. 电梯"
+    ],
+    "usphone": "ˈelɪveɪtər",
+    "ukphone": "ˈelɪveɪtə"
+  },
+  {
+    "name": "trap",
+    "trans": [
+      "n. 陷阱",
+      "v. 困住"
+    ],
+    "usphone": "træp",
+    "ukphone": "træp"
+  },
+  {
+    "name": "automatic",
+    "trans": [
+      "adj. 自动的"
+    ],
+    "usphone": "ˌɔːtəˈmætɪk",
+    "ukphone": "ˌɔːtəˈmætɪk"
+  },
+  {
+    "name": "activate",
+    "trans": [
+      "v. 激活，启动"
+    ],
+    "usphone": "ˈæktɪveɪt",
+    "ukphone": "ˈæktɪveɪt"
+  },
+  {
+    "name": "trigger",
+    "trans": [
+      "v. 触发",
+      "n. 扳机"
+    ],
+    "usphone": "ˈtrɪɡər",
+    "ukphone": "ˈtrɪɡə"
+  },
+  {
+    "name": "delay",
+    "trans": [
+      "n. 延迟",
+      "v. 推迟"
+    ],
+    "usphone": "dɪˈleɪ",
+    "ukphone": "dɪˈleɪ"
+  },
+  {
+    "name": "pulse",
+    "trans": [
+      "n. 脉冲；脉搏"
+    ],
+    "usphone": "pʌls",
+    "ukphone": "pʌls"
+  },
+  {
+    "name": "output",
+    "trans": [
+      "n. 输出"
+    ],
+    "usphone": "ˈaʊtpʊt",
+    "ukphone": "ˈaʊtpʊt"
+  },
+  {
+    "name": "input",
+    "trans": [
+      "n. 输入"
+    ],
+    "usphone": "ˈɪnpʊt",
+    "ukphone": "ˈɪnpʊt"
+  },
+  {
+    "name": "mechanism",
+    "trans": [
+      "n. 机械装置，机制"
+    ],
+    "usphone": "ˈmekənɪzəm",
+    "ukphone": "ˈmekənɪzəm"
+  },
+  {
+    "name": "contraption",
+    "trans": [
+      "n. 奇巧装置，土机器"
+    ],
+    "usphone": "kənˈtræpʃn",
+    "ukphone": "kənˈtræpʃn"
+  },
+  {
+    "name": "command",
+    "trans": [
+      "n. 指令，命令"
+    ],
+    "usphone": "kəˈmænd",
+    "ukphone": "kəˈmɑːnd"
+  },
+  {
+    "name": "logic gate",
+    "trans": [
+      "逻辑门"
+    ],
+    "usphone": "ˈlɑːdʒɪk ˈɡeɪt",
+    "ukphone": "ˈlɒdʒɪk ˈɡeɪt"
+  },
+  {
+    "name": "wheat",
+    "trans": [
+      "n. 小麦"
+    ],
+    "usphone": "wiːt",
+    "ukphone": "wiːt"
+  },
+  {
+    "name": "wheat field",
+    "trans": [
+      "麦田"
+    ],
+    "usphone": "ˈwiːt ˈfiːld",
+    "ukphone": "ˈwiːt ˈfiːld"
+  },
+  {
+    "name": "hay bale",
+    "trans": [
+      "干草捆"
+    ],
+    "usphone": "ˈheɪ ˈbeɪl",
+    "ukphone": "ˈheɪ ˈbeɪl"
+  },
+  {
+    "name": "carrot",
+    "trans": [
+      "n. 胡萝卜"
+    ],
+    "usphone": "ˈkærət",
+    "ukphone": "ˈkærət"
+  },
+  {
+    "name": "beetroot",
+    "trans": [
+      "n. 甜菜根（英式）"
+    ],
+    "usphone": "ˈbiːtruːt",
+    "ukphone": "ˈbiːtruːt"
+  },
+  {
+    "name": "pumpkin",
+    "trans": [
+      "n. 南瓜"
+    ],
+    "usphone": "ˈpʌmpkɪn",
+    "ukphone": "ˈpʌmpkɪn"
+  },
+  {
+    "name": "melon",
+    "trans": [
+      "n. 西瓜，甜瓜"
+    ],
+    "usphone": "ˈmelən",
+    "ukphone": "ˈmelən"
+  },
+  {
+    "name": "sugar cane",
+    "trans": [
+      "甘蔗"
+    ],
+    "usphone": "ˈʃʊɡər ˈkeɪn",
+    "ukphone": "ˈʃʊɡə ˈkeɪn"
+  },
+  {
+    "name": "cactus",
+    "trans": [
+      "n. 仙人掌"
+    ],
+    "usphone": "ˈkæktəs",
+    "ukphone": "ˈkæktəs"
+  },
+  {
+    "name": "cocoa bean",
+    "trans": [
+      "可可豆"
+    ],
+    "usphone": "ˈkoʊkoʊ ˈbiːn",
+    "ukphone": "ˈkəʊkəʊ ˈbiːn"
+  },
+  {
+    "name": "kelp",
+    "trans": [
+      "n. 海带，巨藻"
+    ],
+    "usphone": "kelp",
+    "ukphone": "kelp"
+  },
+  {
+    "name": "lily pad",
+    "trans": [
+      "睡莲叶，荷叶"
+    ],
+    "usphone": "ˈlɪli ˈpæd",
+    "ukphone": "ˈlɪli ˈpæd"
+  },
+  {
+    "name": "irrigate",
+    "trans": [
+      "v. 灌溉"
+    ],
+    "usphone": "ˈɪrɪɡeɪt",
+    "ukphone": "ˈɪrɪɡeɪt"
+  },
+  {
+    "name": "breed",
+    "trans": [
+      "v. 繁殖",
+      "n. 品种"
+    ],
+    "usphone": "briːd",
+    "ukphone": "briːd"
+  },
+  {
+    "name": "tame",
+    "trans": [
+      "v. 驯服",
+      "adj. 温顺的"
+    ],
+    "usphone": "teɪm",
+    "ukphone": "teɪm"
+  },
+  {
+    "name": "wolf",
+    "trans": [
+      "n. 狼"
+    ],
+    "usphone": "wʊlf",
+    "ukphone": "wʊlf"
+  },
+  {
+    "name": "fox",
+    "trans": [
+      "n. 狐狸"
+    ],
+    "usphone": "fɑːks",
+    "ukphone": "fɒks"
+  },
+  {
+    "name": "ocelot",
+    "trans": [
+      "n. 豹猫"
+    ],
+    "usphone": "ˈɑːsəlɑːt",
+    "ukphone": "ˈɒsəlɒt"
+  },
+  {
+    "name": "parrot",
+    "trans": [
+      "n. 鹦鹉"
+    ],
+    "usphone": "ˈpærət",
+    "ukphone": "ˈpærət"
+  },
+  {
+    "name": "polar bear",
+    "trans": [
+      "北极熊"
+    ],
+    "usphone": "ˈpoʊlər ˈber",
+    "ukphone": "ˈpəʊlə ˈbeə"
+  },
+  {
+    "name": "panda",
+    "trans": [
+      "n. 熊猫"
+    ],
+    "usphone": "ˈpændə",
+    "ukphone": "ˈpændə"
+  },
+  {
+    "name": "llama",
+    "trans": [
+      "n. 美洲驼，大羊驼"
+    ],
+    "usphone": "ˈlɑːmə",
+    "ukphone": "ˈlɑːmə"
+  },
+  {
+    "name": "camel",
+    "trans": [
+      "n. 骆驼"
+    ],
+    "usphone": "ˈkæml",
+    "ukphone": "ˈkæml"
+  },
+  {
+    "name": "mule",
+    "trans": [
+      "n. 骡子"
+    ],
+    "usphone": "mjuːl",
+    "ukphone": "mjuːl"
+  },
+  {
+    "name": "bee",
+    "trans": [
+      "n. 蜜蜂"
+    ],
+    "usphone": "biː",
+    "ukphone": "biː"
+  },
+  {
+    "name": "beehive",
+    "trans": [
+      "n. 蜂箱"
+    ],
+    "usphone": "ˈbiːhaɪv",
+    "ukphone": "ˈbiːhaɪv"
+  },
+  {
+    "name": "honeycomb",
+    "trans": [
+      "n. 蜂巢，蜂房"
+    ],
+    "usphone": "ˈhʌnikoʊm",
+    "ukphone": "ˈhʌnikəʊm"
+  },
+  {
+    "name": "turtle",
+    "trans": [
+      "n. 海龟，乌龟"
+    ],
+    "usphone": "ˈtɜːrtl",
+    "ukphone": "ˈtɜːtl"
+  },
+  {
+    "name": "dolphin",
+    "trans": [
+      "n. 海豚"
+    ],
+    "usphone": "ˈdɑːlfɪn",
+    "ukphone": "ˈdɒlfɪn"
+  },
+  {
+    "name": "squid",
+    "trans": [
+      "n. 鱿鱼"
+    ],
+    "usphone": "skwɪd",
+    "ukphone": "skwɪd"
+  },
+  {
+    "name": "tropical fish",
+    "trans": [
+      "热带鱼"
+    ],
+    "usphone": "ˈtrɑːpɪkl ˈfɪʃ",
+    "ukphone": "ˈtrɒpɪkl ˈfɪʃ"
+  },
+  {
+    "name": "pufferfish",
+    "trans": [
+      "n. 河豚"
+    ],
+    "usphone": "ˈpʌfərfɪʃ",
+    "ukphone": "ˈpʌfəfɪʃ"
+  },
+  {
+    "name": "axolotl",
+    "trans": [
+      "n. 美西螈，六角恐龙"
+    ],
+    "usphone": "ˈæksəlɑːtl",
+    "ukphone": "ˈæksəlɒtl"
+  },
+  {
+    "name": "frog",
+    "trans": [
+      "n. 青蛙"
+    ],
+    "usphone": "frɑːɡ",
+    "ukphone": "frɒɡ"
+  },
+  {
+    "name": "bat",
+    "trans": [
+      "n. 蝙蝠"
+    ],
+    "usphone": "bæt",
+    "ukphone": "bæt"
+  },
+  {
+    "name": "monster",
+    "trans": [
+      "n. 怪物"
+    ],
+    "usphone": "ˈmɑːnstər",
+    "ukphone": "ˈmɒnstə"
+  },
+  {
+    "name": "hostile",
+    "trans": [
+      "adj. 敌对的，有敌意的"
+    ],
+    "usphone": "ˈhɑːstl",
+    "ukphone": "ˈhɒstaɪl"
+  },
+  {
+    "name": "neutral",
+    "trans": [
+      "adj. （生物）中立的"
+    ],
+    "usphone": "ˈnuːtrəl",
+    "ukphone": "ˈnjuːtrəl"
+  },
+  {
+    "name": "passive",
+    "trans": [
+      "adj. 被动的，不主动攻击的"
+    ],
+    "usphone": "ˈpæsɪv",
+    "ukphone": "ˈpæsɪv"
+  },
+  {
+    "name": "zombie",
+    "trans": [
+      "n. 僵尸"
+    ],
+    "usphone": "ˈzɑːmbi",
+    "ukphone": "ˈzɒmbi"
+  },
+  {
+    "name": "skeleton",
+    "trans": [
+      "n. 骷髅；骨架"
+    ],
+    "usphone": "ˈskelɪtn",
+    "ukphone": "ˈskelɪtn"
+  },
+  {
+    "name": "spider",
+    "trans": [
+      "n. 蜘蛛"
+    ],
+    "usphone": "ˈspaɪdər",
+    "ukphone": "ˈspaɪdə"
+  },
+  {
+    "name": "cobweb",
+    "trans": [
+      "n. 蜘蛛网"
+    ],
+    "usphone": "ˈkɑːbweb",
+    "ukphone": "ˈkɒbweb"
+  },
+  {
+    "name": "witch",
+    "trans": [
+      "n. 女巫"
+    ],
+    "usphone": "wɪtʃ",
+    "ukphone": "wɪtʃ"
+  },
+  {
+    "name": "ghost",
+    "trans": [
+      "n. 幽灵，鬼"
+    ],
+    "usphone": "ɡoʊst",
+    "ukphone": "ɡəʊst"
+  },
+  {
+    "name": "phantom",
+    "trans": [
+      "n. 幽灵，鬼影"
+    ],
+    "usphone": "ˈfæntəm",
+    "ukphone": "ˈfæntəm"
+  },
+  {
+    "name": "slime",
+    "trans": [
+      "n. 史莱姆，黏液"
+    ],
+    "usphone": "slaɪm",
+    "ukphone": "slaɪm"
+  },
+  {
+    "name": "guardian",
+    "trans": [
+      "n. 守卫者；监护人"
+    ],
+    "usphone": "ˈɡɑːrdiən",
+    "ukphone": "ˈɡɑːdiən"
+  },
+  {
+    "name": "raider",
+    "trans": [
+      "n. 袭击者"
+    ],
+    "usphone": "ˈreɪdər",
+    "ukphone": "ˈreɪdə"
+  },
+  {
+    "name": "raid",
+    "trans": [
+      "n. 突袭，袭击"
+    ],
+    "usphone": "reɪd",
+    "ukphone": "reɪd"
+  },
+  {
+    "name": "horde",
+    "trans": [
+      "n. 一大群"
+    ],
+    "usphone": "hɔːrd",
+    "ukphone": "hɔːd"
+  },
+  {
+    "name": "swarm",
+    "trans": [
+      "n. （昆虫）一大群",
+      "v. 成群移动"
+    ],
+    "usphone": "swɔːrm",
+    "ukphone": "swɔːm"
+  },
+  {
+    "name": "dragon",
+    "trans": [
+      "n. 龙"
+    ],
+    "usphone": "ˈdræɡən",
+    "ukphone": "ˈdræɡən"
+  },
+  {
+    "name": "boss",
+    "trans": [
+      "n. 大怪，首领；老板"
+    ],
+    "usphone": "bɔːs",
+    "ukphone": "bɒs"
+  },
+  {
+    "name": "minion",
+    "trans": [
+      "n. 小兵，手下"
+    ],
+    "usphone": "ˈmɪnjən",
+    "ukphone": "ˈmɪnjən"
+  },
+  {
+    "name": "spawn",
+    "trans": [
+      "v. （怪物、玩家）刷新，生成"
+    ],
+    "usphone": "spɔːn",
+    "ukphone": "spɔːn"
+  },
+  {
+    "name": "respawn",
+    "trans": [
+      "v. 重生，复活"
+    ],
+    "usphone": "ˌriːˈspɔːn",
+    "ukphone": "ˌriːˈspɔːn"
+  },
+  {
+    "name": "lurk",
+    "trans": [
+      "v. 潜伏"
+    ],
+    "usphone": "lɜːrk",
+    "ukphone": "lɜːk"
+  },
+  {
+    "name": "chase",
+    "trans": [
+      "v. 追赶"
+    ],
+    "usphone": "tʃeɪs",
+    "ukphone": "tʃeɪs"
+  },
+  {
+    "name": "growl",
+    "trans": [
+      "v. （动物）低吼"
+    ],
+    "usphone": "ɡraʊl",
+    "ukphone": "ɡraʊl"
+  },
+  {
+    "name": "hiss",
+    "trans": [
+      "v. 发出嘶嘶声"
+    ],
+    "usphone": "hɪs",
+    "ukphone": "hɪs"
+  },
+  {
+    "name": "flee",
+    "trans": [
+      "v. 逃跑"
+    ],
+    "usphone": "fliː",
+    "ukphone": "fliː"
+  },
+  {
+    "name": "explode",
+    "trans": [
+      "v. 爆炸，炸开"
+    ],
+    "usphone": "ɪkˈsploʊd",
+    "ukphone": "ɪkˈspləʊd"
+  },
+  {
+    "name": "burn",
+    "trans": [
+      "v. 燃烧，着火"
+    ],
+    "usphone": "bɜːrn",
+    "ukphone": "bɜːn"
+  },
+  {
+    "name": "drown",
+    "trans": [
+      "v. 淹死，溺水"
+    ],
+    "usphone": "draʊn",
+    "ukphone": "draʊn"
+  },
+  {
+    "name": "weapon",
+    "trans": [
+      "n. 武器"
+    ],
+    "usphone": "ˈwepən",
+    "ukphone": "ˈwepən"
+  },
+  {
+    "name": "sword",
+    "trans": [
+      "n. 剑"
+    ],
+    "usphone": "sɔːrd",
+    "ukphone": "sɔːd"
+  },
+  {
+    "name": "bow",
+    "trans": [
+      "n. 弓；蝴蝶结"
+    ],
+    "usphone": "boʊ",
+    "ukphone": "bəʊ"
+  },
+  {
+    "name": "arrow",
+    "trans": [
+      "n. （弓射的）箭；箭头"
+    ],
+    "usphone": "ˈæroʊ",
+    "ukphone": "ˈærəʊ"
+  },
+  {
+    "name": "crossbow",
+    "trans": [
+      "n. 弩"
+    ],
+    "usphone": "ˈkrɔːsboʊ",
+    "ukphone": "ˈkrɒsbəʊ"
+  },
+  {
+    "name": "trident",
+    "trans": [
+      "n. 三叉戟"
+    ],
+    "usphone": "traɪdnt",
+    "ukphone": "traɪdnt"
+  },
+  {
+    "name": "shield",
+    "trans": [
+      "n. 盾牌",
+      "v. 保护"
+    ],
+    "usphone": "ʃiːld",
+    "ukphone": "ʃiːld"
+  },
+  {
+    "name": "armor",
+    "trans": [
+      "n. 盔甲"
+    ],
+    "usphone": "ˈɑːrmər",
+    "ukphone": "ˈɑːmə"
+  },
+  {
+    "name": "helmet",
+    "trans": [
+      "n. 头盔"
+    ],
+    "usphone": "ˈhelmɪt",
+    "ukphone": "ˈhelmɪt"
+  },
+  {
+    "name": "chestplate",
+    "trans": [
+      "n. 胸甲"
+    ],
+    "usphone": "ˈtʃestpleɪt",
+    "ukphone": "ˈtʃestpleɪt"
+  },
+  {
+    "name": "leggings",
+    "trans": [
+      "n. 护腿；打底裤"
+    ],
+    "usphone": "ˈleɡɪŋz",
+    "ukphone": "ˈleɡɪŋz"
+  },
+  {
+    "name": "boots",
+    "trans": [
+      "n. 靴子"
+    ],
+    "usphone": "buːts",
+    "ukphone": "buːts"
+  },
+  {
+    "name": "leather",
+    "trans": [
+      "n. 皮革"
+    ],
+    "usphone": "ˈleðər",
+    "ukphone": "ˈleðə"
+  },
+  {
+    "name": "quiver",
+    "trans": [
+      "n. 箭袋",
+      "v. 颤抖"
+    ],
+    "usphone": "ˈkwɪvər",
+    "ukphone": "ˈkwɪvə"
+  },
+  {
+    "name": "ammo",
+    "trans": [
+      "n. 弹药"
+    ],
+    "usphone": "ˈæmoʊ",
+    "ukphone": "ˈæməʊ"
+  },
+  {
+    "name": "attack",
+    "trans": [
+      "v. 攻击",
+      "n. 进攻"
+    ],
+    "usphone": "əˈtæk",
+    "ukphone": "əˈtæk"
+  },
+  {
+    "name": "defend",
+    "trans": [
+      "v. 防守，保卫"
+    ],
+    "usphone": "dɪˈfend",
+    "ukphone": "dɪˈfend"
+  },
+  {
+    "name": "block an attack",
+    "trans": [
+      "格挡攻击"
+    ],
+    "usphone": "ˈblɑːk ən əˈtæk",
+    "ukphone": "ˈblɒk ən əˈtæk"
+  },
+  {
+    "name": "dodge",
+    "trans": [
+      "v. 躲开，闪避"
+    ],
+    "usphone": "dɑːdʒ",
+    "ukphone": "dɒdʒ"
+  },
+  {
+    "name": "aim",
+    "trans": [
+      "v. 瞄准",
+      "n. 目标"
+    ],
+    "usphone": "eɪm",
+    "ukphone": "eɪm"
+  },
+  {
+    "name": "damage",
+    "trans": [
+      "n. 伤害，损坏",
+      "v. 损害"
+    ],
+    "usphone": "ˈdæmɪdʒ",
+    "ukphone": "ˈdæmɪdʒ"
+  },
+  {
+    "name": "critical hit",
+    "trans": [
+      "暴击"
+    ],
+    "usphone": "ˈkrɪtɪkl ˈhɪt",
+    "ukphone": "ˈkrɪtɪkl ˈhɪt"
+  },
+  {
+    "name": "knockback",
+    "trans": [
+      "n. 击退（效果）"
+    ],
+    "usphone": "ˈnɑːkbæk",
+    "ukphone": "ˈnɒkbæk"
+  },
+  {
+    "name": "melee",
+    "trans": [
+      "n. 近战；混战"
+    ],
+    "usphone": "ˈmeɪleɪ",
+    "ukphone": "ˈmeleɪ"
+  },
+  {
+    "name": "ranged attack",
+    "trans": [
+      "远程攻击"
+    ],
+    "usphone": "ˈreɪndʒd əˈtæk",
+    "ukphone": "ˈreɪndʒd əˈtæk"
+  },
+  {
+    "name": "ambush",
+    "trans": [
+      "n. 伏击",
+      "v. 埋伏"
+    ],
+    "usphone": "ˈæmbʊʃ",
+    "ukphone": "ˈæmbʊʃ"
+  },
+  {
+    "name": "defeat",
+    "trans": [
+      "v. 击败",
+      "n. 失败"
+    ],
+    "usphone": "dɪˈfiːt",
+    "ukphone": "dɪˈfiːt"
+  },
+  {
+    "name": "survive",
+    "trans": [
+      "v. 存活，幸存"
+    ],
+    "usphone": "sərˈvaɪv",
+    "ukphone": "səˈvaɪv"
+  },
+  {
+    "name": "enchant",
+    "trans": [
+      "v. 附魔，施魔法"
+    ],
+    "usphone": "ɪnˈtʃænt",
+    "ukphone": "ɪnˈtʃɑːnt"
+  },
+  {
+    "name": "enchanting table",
+    "trans": [
+      "附魔台"
+    ],
+    "usphone": "ɪnˈtʃæntɪŋ ˈteɪbl",
+    "ukphone": "ɪnˈtʃɑːntɪŋ ˈteɪbl"
+  },
+  {
+    "name": "enchantment",
+    "trans": [
+      "n. 附魔，魔法"
+    ],
+    "usphone": "ɪnˈtʃæntmənt",
+    "ukphone": "ɪnˈtʃɑːntmənt"
+  },
+  {
+    "name": "spell",
+    "trans": [
+      "n. 咒语",
+      "v. 拼写"
+    ],
+    "usphone": "spel",
+    "ukphone": "spel"
+  },
+  {
+    "name": "curse",
+    "trans": [
+      "n. 诅咒"
+    ],
+    "usphone": "kɜːrs",
+    "ukphone": "kɜːs"
+  },
+  {
+    "name": "totem",
+    "trans": [
+      "n. 图腾"
+    ],
+    "usphone": "ˈtoʊtəm",
+    "ukphone": "ˈtəʊtəm"
+  },
+  {
+    "name": "beacon",
+    "trans": [
+      "n. 信标，灯塔"
+    ],
+    "usphone": "ˈbiːkən",
+    "ukphone": "ˈbiːkən"
+  },
+  {
+    "name": "portal",
+    "trans": [
+      "n. 传送门"
+    ],
+    "usphone": "ˈpɔːrtl",
+    "ukphone": "ˈpɔːtl"
+  },
+  {
+    "name": "teleport",
+    "trans": [
+      "v. 传送，瞬间移动"
+    ],
+    "usphone": "ˈtelɪpɔːrt",
+    "ukphone": "ˈtelɪpɔːt"
+  },
+  {
+    "name": "dimension",
+    "trans": [
+      "n. 维度，次元"
+    ],
+    "usphone": "daɪˈmenʃn",
+    "ukphone": "daɪˈmenʃn"
+  },
+  {
+    "name": "altar",
+    "trans": [
+      "n. 祭坛"
+    ],
+    "usphone": "ˈɔːltər",
+    "ukphone": "ˈɔːltə"
+  },
+  {
+    "name": "potion",
+    "trans": [
+      "n. 药水"
+    ],
+    "usphone": "ˈpoʊʃən",
+    "ukphone": "ˈpəʊʃən"
+  },
+  {
+    "name": "splash potion",
+    "trans": [
+      "喷溅药水"
+    ],
+    "usphone": "ˈsplæʃ ˈpoʊʃən",
+    "ukphone": "ˈsplæʃ ˈpəʊʃən"
+  },
+  {
+    "name": "brew",
+    "trans": [
+      "v. 酿造，熬制"
+    ],
+    "usphone": "bruː",
+    "ukphone": "bruː"
+  },
+  {
+    "name": "cauldron",
+    "trans": [
+      "n. 大锅，炼药锅"
+    ],
+    "usphone": "ˈkɔːldrən",
+    "ukphone": "ˈkɔːldrən"
+  },
+  {
+    "name": "bottle",
+    "trans": [
+      "n. 瓶子"
+    ],
+    "usphone": "ˈbɑːtl",
+    "ukphone": "ˈbɒtl"
+  },
+  {
+    "name": "poison",
+    "trans": [
+      "n. 毒药",
+      "v. 下毒"
+    ],
+    "usphone": "ˈpɔɪzn",
+    "ukphone": "ˈpɔɪzn"
+  },
+  {
+    "name": "antidote",
+    "trans": [
+      "n. 解药"
+    ],
+    "usphone": "ˈæntidoʊt",
+    "ukphone": "ˈæntidəʊt"
+  },
+  {
+    "name": "healing",
+    "trans": [
+      "n. 治疗，恢复"
+    ],
+    "usphone": "ˈhiːlɪŋ",
+    "ukphone": "ˈhiːlɪŋ"
+  },
+  {
+    "name": "regeneration",
+    "trans": [
+      "n. 再生，生命恢复"
+    ],
+    "usphone": "rɪˌdʒenəˈreɪʃn",
+    "ukphone": "rɪˌdʒenəˈreɪʃn"
+  },
+  {
+    "name": "invisibility",
+    "trans": [
+      "n. 隐身，看不见"
+    ],
+    "usphone": "ɪnˌvɪzəˈbɪləti",
+    "ukphone": "ɪnˌvɪzəˈbɪləti"
+  },
+  {
+    "name": "night vision",
+    "trans": [
+      "夜视"
+    ],
+    "usphone": "ˈnaɪt ˈvɪʒn",
+    "ukphone": "ˈnaɪt ˈvɪʒn"
+  },
+  {
+    "name": "slow falling",
+    "trans": [
+      "缓降（缓慢下落）"
+    ],
+    "usphone": "ˈsloʊ ˈfɔːlɪŋ",
+    "ukphone": "ˈsləʊ ˈfɔːlɪŋ"
+  },
+  {
+    "name": "fire resistance",
+    "trans": [
+      "抗火，防火性能"
+    ],
+    "usphone": "ˈfaɪər rɪˈzɪstəns",
+    "ukphone": "ˈfaɪə rɪˈzɪstəns"
+  },
+  {
+    "name": "water breathing",
+    "trans": [
+      "水下呼吸"
+    ],
+    "usphone": "ˈwɔːtər ˈbriːðɪŋ",
+    "ukphone": "ˈwɔːtə ˈbriːðɪŋ"
+  },
+  {
+    "name": "strength",
+    "trans": [
+      "n. 力量"
+    ],
+    "usphone": "streŋθ",
+    "ukphone": "streŋθ"
+  },
+  {
+    "name": "weakness",
+    "trans": [
+      "n. 虚弱；弱点"
+    ],
+    "usphone": "ˈwiːknəs",
+    "ukphone": "ˈwiːknəs"
+  },
+  {
+    "name": "speed",
+    "trans": [
+      "n. 速度"
+    ],
+    "usphone": "spiːd",
+    "ukphone": "spiːd"
+  },
+  {
+    "name": "jump boost",
+    "trans": [
+      "跳跃提升"
+    ],
+    "usphone": "ˈdʒʌmp ˈbuːst",
+    "ukphone": "ˈdʒʌmp ˈbuːst"
+  },
+  {
+    "name": "glowing",
+    "trans": [
+      "adj. 发光的"
+    ],
+    "usphone": "ˈɡloʊɪŋ",
+    "ukphone": "ˈɡləʊɪŋ"
+  },
+  {
+    "name": "experience orb",
+    "trans": [
+      "经验球"
+    ],
+    "usphone": "ɪkˈspɪriəns ˈɔːrb",
+    "ukphone": "ɪkˈspɪəriəns ˈɔːb"
+  },
+  {
+    "name": "survival",
+    "trans": [
+      "n. 生存，存活"
+    ],
+    "usphone": "sərˈvaɪvl",
+    "ukphone": "səˈvaɪvl"
+  },
+  {
+    "name": "health",
+    "trans": [
+      "n. 生命值；健康"
+    ],
+    "usphone": "helθ",
+    "ukphone": "helθ"
+  },
+  {
+    "name": "health bar",
+    "trans": [
+      "血条，生命条"
+    ],
+    "usphone": "ˈhelθ ˈbɑːr",
+    "ukphone": "ˈhelθ ˈbɑː"
+  },
+  {
+    "name": "hunger",
+    "trans": [
+      "n. 饥饿"
+    ],
+    "usphone": "ˈhʌŋɡər",
+    "ukphone": "ˈhʌŋɡə"
+  },
+  {
+    "name": "starve",
+    "trans": [
+      "v. 挨饿，饿死"
+    ],
+    "usphone": "stɑːrv",
+    "ukphone": "stɑːv"
+  },
+  {
+    "name": "raw",
+    "trans": [
+      "adj. 生的，未加工的"
+    ],
+    "usphone": "rɔː",
+    "ukphone": "rɔː"
+  },
+  {
+    "name": "cooked",
+    "trans": [
+      "adj. 熟的，煮熟的"
+    ],
+    "usphone": "kʊkt",
+    "ukphone": "kʊkt"
+  },
+  {
+    "name": "roast chicken",
+    "trans": [
+      "烤鸡"
+    ],
+    "usphone": "ˈroʊst ˈtʃɪkɪn",
+    "ukphone": "ˈrəʊst ˈtʃɪkɪn"
+  },
+  {
+    "name": "steak",
+    "trans": [
+      "n. 牛排"
+    ],
+    "usphone": "steɪk",
+    "ukphone": "steɪk"
+  },
+  {
+    "name": "pork chop",
+    "trans": [
+      "猪排"
+    ],
+    "usphone": "ˈpɔːrk ˈtʃɑːp",
+    "ukphone": "ˈpɔːk ˈtʃɒp"
+  },
+  {
+    "name": "mutton",
+    "trans": [
+      "n. 羊肉"
+    ],
+    "usphone": "ˈmʌtn",
+    "ukphone": "ˈmʌtn"
+  },
+  {
+    "name": "baked potato",
+    "trans": [
+      "烤土豆"
+    ],
+    "usphone": "ˈbeɪkt pəˈteɪtoʊ",
+    "ukphone": "ˈbeɪkt pəˈteɪtəʊ"
+  },
+  {
+    "name": "stew",
+    "trans": [
+      "n. 炖菜"
+    ],
+    "usphone": "stuː",
+    "ukphone": "stjuː"
+  },
+  {
+    "name": "cookie",
+    "trans": [
+      "n. 曲奇，饼干"
+    ],
+    "usphone": "ˈkʊki",
+    "ukphone": "ˈkʊki"
+  },
+  {
+    "name": "rotten",
+    "trans": [
+      "adj. 腐烂的"
+    ],
+    "usphone": "ˈrɑːtn",
+    "ukphone": "ˈrɒtn"
+  },
+  {
+    "name": "edible",
+    "trans": [
+      "adj. 可以吃的"
+    ],
+    "usphone": "ˈedəbl",
+    "ukphone": "ˈedəbl"
+  },
+  {
+    "name": "poisonous",
+    "trans": [
+      "adj. 有毒的"
+    ],
+    "usphone": "ˈpɔɪzənəs",
+    "ukphone": "ˈpɔɪzənəs"
+  },
+  {
+    "name": "fall damage",
+    "trans": [
+      "摔落伤害"
+    ],
+    "usphone": "ˈfɔːl ˈdæmɪdʒ",
+    "ukphone": "ˈfɔːl ˈdæmɪdʒ"
+  },
+  {
+    "name": "suffocate",
+    "trans": [
+      "v. （使）窒息"
+    ],
+    "usphone": "ˈsʌfəkeɪt",
+    "ukphone": "ˈsʌfəkeɪt"
+  },
+  {
+    "name": "freeze",
+    "trans": [
+      "v. 冻结，冻僵"
+    ],
+    "usphone": "friːz",
+    "ukphone": "friːz"
+  },
+  {
+    "name": "heal",
+    "trans": [
+      "v. 治愈，恢复"
+    ],
+    "usphone": "hiːl",
+    "ukphone": "hiːl"
+  },
+  {
+    "name": "bandage",
+    "trans": [
+      "n. 绷带"
+    ],
+    "usphone": "ˈbændɪdʒ",
+    "ukphone": "ˈbændɪdʒ"
+  },
+  {
+    "name": "campsite",
+    "trans": [
+      "n. 营地"
+    ],
+    "usphone": "ˈkæmpsaɪt",
+    "ukphone": "ˈkæmpsaɪt"
+  },
+  {
+    "name": "nightfall",
+    "trans": [
+      "n. 天黑，黄昏"
+    ],
+    "usphone": "ˈnaɪtfɔːl",
+    "ukphone": "ˈnaɪtfɔːl"
+  },
+  {
+    "name": "daylight",
+    "trans": [
+      "n. 日光，白天"
+    ],
+    "usphone": "ˈdeɪlaɪt",
+    "ukphone": "ˈdeɪlaɪt"
+  },
+  {
+    "name": "set up camp",
+    "trans": [
+      "扎营"
+    ],
+    "usphone": "ˈset ˈʌp ˈkæmp",
+    "ukphone": "ˈset ˈʌp ˈkæmp"
+  },
+  {
+    "name": "wake up",
+    "trans": [
+      "醒来"
+    ],
+    "usphone": "ˈweɪk ˈʌp",
+    "ukphone": "ˈweɪk ˈʌp"
+  },
+  {
+    "name": "go hungry",
+    "trans": [
+      "挨饿"
+    ],
+    "usphone": "ˈɡoʊ ˈhʌŋɡri",
+    "ukphone": "ˈɡəʊ ˈhʌŋɡri"
+  },
+  {
+    "name": "keep watch",
+    "trans": [
+      "放哨，守夜"
+    ],
+    "usphone": "ˈkiːp ˈwɑːtʃ",
+    "ukphone": "ˈkiːp ˈwɒtʃ"
+  },
+  {
+    "name": "run out of",
+    "trans": [
+      "用完，耗尽"
+    ],
+    "usphone": "ˈrʌn ˈaʊt əv",
+    "ukphone": "ˈrʌn ˈaʊt əv"
+  },
+  {
+    "name": "explore",
+    "trans": [
+      "v. 探索"
+    ],
+    "usphone": "ɪkˈsplɔːr",
+    "ukphone": "ɪkˈsplɔː"
+  },
+  {
+    "name": "adventure",
+    "trans": [
+      "n. 冒险"
+    ],
+    "usphone": "ədˈventʃər",
+    "ukphone": "ədˈventʃə"
+  },
+  {
+    "name": "expedition",
+    "trans": [
+      "n. 远征，探险"
+    ],
+    "usphone": "ˌekspəˈdɪʃn",
+    "ukphone": "ˌekspəˈdɪʃn"
+  },
+  {
+    "name": "wander",
+    "trans": [
+      "v. 闲逛，漫游"
+    ],
+    "usphone": "ˈwɑːndər",
+    "ukphone": "ˈwɒndə"
+  },
+  {
+    "name": "venture",
+    "trans": [
+      "v. 冒险前往",
+      "n. 风险项目"
+    ],
+    "usphone": "ˈventʃər",
+    "ukphone": "ˈventʃə"
+  },
+  {
+    "name": "boat",
+    "trans": [
+      "n. 小船"
+    ],
+    "usphone": "boʊt",
+    "ukphone": "bəʊt"
+  },
+  {
+    "name": "raft",
+    "trans": [
+      "n. 木筏"
+    ],
+    "usphone": "ræft",
+    "ukphone": "rɑːft"
+  },
+  {
+    "name": "sail",
+    "trans": [
+      "v. 航行",
+      "n. 帆"
+    ],
+    "usphone": "seɪl",
+    "ukphone": "seɪl"
+  },
+  {
+    "name": "shipwreck",
+    "trans": [
+      "n. 沉船"
+    ],
+    "usphone": "ˈʃɪprek",
+    "ukphone": "ˈʃɪprek"
+  },
+  {
+    "name": "sunken",
+    "trans": [
+      "adj. 沉没的"
+    ],
+    "usphone": "ˈsʌŋkən",
+    "ukphone": "ˈsʌŋkən"
+  },
+  {
+    "name": "treasure map",
+    "trans": [
+      "藏宝图"
+    ],
+    "usphone": "ˈtreʒər ˈmæp",
+    "ukphone": "ˈtreʒə ˈmæp"
+  },
+  {
+    "name": "buried treasure",
+    "trans": [
+      "埋藏的宝藏"
+    ],
+    "usphone": "ˈberɪd ˈtreʒər",
+    "ukphone": "ˈberɪd ˈtreʒə"
+  },
+  {
+    "name": "temple",
+    "trans": [
+      "n. 神庙，寺庙"
+    ],
+    "usphone": "ˈtempl",
+    "ukphone": "ˈtempl"
+  },
+  {
+    "name": "ruins",
+    "trans": [
+      "n. 遗迹，废墟"
+    ],
+    "usphone": "ˈruːɪnz",
+    "ukphone": "ˈruːɪnz"
+  },
+  {
+    "name": "dungeon",
+    "trans": [
+      "n. 地牢"
+    ],
+    "usphone": "ˈdʌndʒən",
+    "ukphone": "ˈdʌndʒən"
+  },
+  {
+    "name": "fortress",
+    "trans": [
+      "n. 堡垒，要塞"
+    ],
+    "usphone": "ˈfɔːrtrəs",
+    "ukphone": "ˈfɔːtrəs"
+  },
+  {
+    "name": "stronghold",
+    "trans": [
+      "n. 要塞，据点"
+    ],
+    "usphone": "ˈstrɔːŋhoʊld",
+    "ukphone": "ˈstrɒŋhəʊld"
+  },
+  {
+    "name": "outpost",
+    "trans": [
+      "n. 前哨站"
+    ],
+    "usphone": "ˈaʊtpoʊst",
+    "ukphone": "ˈaʊtpəʊst"
+  },
+  {
+    "name": "tomb",
+    "trans": [
+      "n. 坟墓，陵墓"
+    ],
+    "usphone": "tuːm",
+    "ukphone": "tuːm"
+  },
+  {
+    "name": "crypt",
+    "trans": [
+      "n. 地下墓室"
+    ],
+    "usphone": "krɪpt",
+    "ukphone": "krɪpt"
+  },
+  {
+    "name": "vault",
+    "trans": [
+      "n. 金库，宝库；拱顶"
+    ],
+    "usphone": "vɔːlt",
+    "ukphone": "vɔːlt"
+  },
+  {
+    "name": "key",
+    "trans": [
+      "n. 钥匙；关键"
+    ],
+    "usphone": "kiː",
+    "ukphone": "kiː"
+  },
+  {
+    "name": "abandoned",
+    "trans": [
+      "adj. 废弃的"
+    ],
+    "usphone": "əˈbændənd",
+    "ukphone": "əˈbændənd"
+  },
+  {
+    "name": "ancient",
+    "trans": [
+      "adj. 古老的，远古的"
+    ],
+    "usphone": "ˈeɪnʃənt",
+    "ukphone": "ˈeɪnʃənt"
+  },
+  {
+    "name": "mysterious",
+    "trans": [
+      "adj. 神秘的"
+    ],
+    "usphone": "mɪˈstɪriəs",
+    "ukphone": "mɪˈstɪəriəs"
+  },
+  {
+    "name": "hidden",
+    "trans": [
+      "adj. 隐藏的"
+    ],
+    "usphone": "ˈhɪdn",
+    "ukphone": "ˈhɪdn"
+  },
+  {
+    "name": "landmark",
+    "trans": [
+      "n. 地标"
+    ],
+    "usphone": "ˈlændmɑːrk",
+    "ukphone": "ˈlændmɑːk"
+  },
+  {
+    "name": "waypoint",
+    "trans": [
+      "n. 路径点，航点"
+    ],
+    "usphone": "ˈweɪpɔɪnt",
+    "ukphone": "ˈweɪpɔɪnt"
+  },
+  {
+    "name": "glide",
+    "trans": [
+      "v. 滑翔"
+    ],
+    "usphone": "ɡlaɪd",
+    "ukphone": "ɡlaɪd"
+  },
+  {
+    "name": "wings",
+    "trans": [
+      "n. 翅膀"
+    ],
+    "usphone": "wɪŋz",
+    "ukphone": "wɪŋz"
+  },
+  {
+    "name": "climb",
+    "trans": [
+      "v. 攀爬"
+    ],
+    "usphone": "klaɪm",
+    "ukphone": "klaɪm"
+  },
+  {
+    "name": "swim",
+    "trans": [
+      "v. 游泳"
+    ],
+    "usphone": "swɪm",
+    "ukphone": "swɪm"
+  },
+  {
+    "name": "village",
+    "trans": [
+      "n. 村庄"
+    ],
+    "usphone": "ˈvɪlɪdʒ",
+    "ukphone": "ˈvɪlɪdʒ"
+  },
+  {
+    "name": "villager",
+    "trans": [
+      "n. 村民"
+    ],
+    "usphone": "ˈvɪlɪdʒər",
+    "ukphone": "ˈvɪlɪdʒə"
+  },
+  {
+    "name": "trade",
+    "trans": [
+      "v. 交易，交换",
+      "n. 贸易"
+    ],
+    "usphone": "treɪd",
+    "ukphone": "treɪd"
+  },
+  {
+    "name": "trader",
+    "trans": [
+      "n. 商人，商贩"
+    ],
+    "usphone": "ˈtreɪdər",
+    "ukphone": "ˈtreɪdə"
+  },
+  {
+    "name": "profession",
+    "trans": [
+      "n. 职业"
+    ],
+    "usphone": "prəˈfeʃn",
+    "ukphone": "prəˈfeʃn"
+  },
+  {
+    "name": "farmer",
+    "trans": [
+      "n. 农民"
+    ],
+    "usphone": "ˈfɑːrmər",
+    "ukphone": "ˈfɑːmə"
+  },
+  {
+    "name": "librarian",
+    "trans": [
+      "n. 图书管理员"
+    ],
+    "usphone": "laɪˈbreriən",
+    "ukphone": "laɪˈbreəriən"
+  },
+  {
+    "name": "butcher",
+    "trans": [
+      "n. 屠夫，肉贩"
+    ],
+    "usphone": "ˈbʊtʃər",
+    "ukphone": "ˈbʊtʃə"
+  },
+  {
+    "name": "fletcher",
+    "trans": [
+      "n. 制箭师"
+    ],
+    "usphone": "ˈfletʃər",
+    "ukphone": "ˈfletʃə"
+  },
+  {
+    "name": "mason",
+    "trans": [
+      "n. 石匠"
+    ],
+    "usphone": "ˈmeɪsn",
+    "ukphone": "ˈmeɪsn"
+  },
+  {
+    "name": "shepherd",
+    "trans": [
+      "n. 牧羊人"
+    ],
+    "usphone": "ˈʃepərd",
+    "ukphone": "ˈʃepəd"
+  },
+  {
+    "name": "armorer",
+    "trans": [
+      "n. 盔甲匠"
+    ],
+    "usphone": "ˈɑːrmərər",
+    "ukphone": "ˈɑːmərə"
+  },
+  {
+    "name": "leatherworker",
+    "trans": [
+      "n. 皮匠"
+    ],
+    "usphone": "ˈleðərwɜːrkər",
+    "ukphone": "ˈleðəwɜːkə"
+  },
+  {
+    "name": "cleric",
+    "trans": [
+      "n. 牧师"
+    ],
+    "usphone": "ˈklerɪk",
+    "ukphone": "ˈklerɪk"
+  },
+  {
+    "name": "nomad",
+    "trans": [
+      "n. 游牧者，流浪者"
+    ],
+    "usphone": "ˈnoʊmæd",
+    "ukphone": "ˈnəʊmæd"
+  },
+  {
+    "name": "golem",
+    "trans": [
+      "n. 傀儡，石人（传说里泥土做的人）"
+    ],
+    "usphone": "ˈɡoʊləm",
+    "ukphone": "ˈɡəʊləm"
+  },
+  {
+    "name": "offer",
+    "trans": [
+      "v. 出价，提供",
+      "n. 报价"
+    ],
+    "usphone": "ˈɔːfər",
+    "ukphone": "ˈɒfə"
+  },
+  {
+    "name": "restock",
+    "trans": [
+      "v. 补货"
+    ],
+    "usphone": "ˌriːˈstɑːk",
+    "ukphone": "ˌriːˈstɒk"
+  },
+  {
+    "name": "currency",
+    "trans": [
+      "n. 货币"
+    ],
+    "usphone": "ˈkɜːrənsi",
+    "ukphone": "ˈkʌrənsi"
+  },
+  {
+    "name": "discount",
+    "trans": [
+      "n. 折扣"
+    ],
+    "usphone": "ˈdɪskaʊnt",
+    "ukphone": "ˈdɪskaʊnt"
+  },
+  {
+    "name": "reputation",
+    "trans": [
+      "n. 名声，声望"
+    ],
+    "usphone": "ˌrepjəˈteɪʃən",
+    "ukphone": "ˌrepjuˈteɪʃn"
+  },
+  {
+    "name": "barter",
+    "trans": [
+      "v. 以物易物"
+    ],
+    "usphone": "ˈbɑːrtər",
+    "ukphone": "ˈbɑːtə"
+  },
+  {
+    "name": "creative mode",
+    "trans": [
+      "创造模式"
+    ],
+    "usphone": "kriˈeɪtɪv ˈmoʊd",
+    "ukphone": "kriˈeɪtɪv ˈməʊd"
+  },
+  {
+    "name": "survival mode",
+    "trans": [
+      "生存模式"
+    ],
+    "usphone": "sərˈvaɪvl ˈmoʊd",
+    "ukphone": "səˈvaɪvl ˈməʊd"
+  },
+  {
+    "name": "adventure mode",
+    "trans": [
+      "冒险模式"
+    ],
+    "usphone": "ədˈventʃər ˈmoʊd",
+    "ukphone": "ədˈventʃə ˈməʊd"
+  },
+  {
+    "name": "spectator mode",
+    "trans": [
+      "旁观模式"
+    ],
+    "usphone": "ˈspekteɪtər ˈmoʊd",
+    "ukphone": "spekˈteɪtə ˈməʊd"
+  },
+  {
+    "name": "difficulty level",
+    "trans": [
+      "难度等级"
+    ],
+    "usphone": "ˈdɪfɪkəlti ˈlevl",
+    "ukphone": "ˈdɪfɪkəlti ˈlevl"
+  },
+  {
+    "name": "peaceful",
+    "trans": [
+      "adj. 和平的，宁静的"
+    ],
+    "usphone": "ˈpiːsfl",
+    "ukphone": "ˈpiːsfl"
+  },
+  {
+    "name": "normal",
+    "trans": [
+      "adj. 普通的，正常的"
+    ],
+    "usphone": "ˈnɔːrml",
+    "ukphone": "ˈnɔːml"
+  },
+  {
+    "name": "hardcore",
+    "trans": [
+      "adj. 极限的，硬核的"
+    ],
+    "usphone": "ˈhɑːrdkɔːr",
+    "ukphone": "ˈhɑːdkɔː"
+  },
+  {
+    "name": "single-player",
+    "trans": [
+      "adj. 单人（游戏）的"
+    ],
+    "usphone": "ˌsɪŋɡlˈpleɪər",
+    "ukphone": "ˌsɪŋɡlˈpleɪə"
+  },
+  {
+    "name": "multiplayer",
+    "trans": [
+      "adj. 多人（联机）的"
+    ],
+    "usphone": "ˈmʌltipleɪər",
+    "ukphone": "ˈmʌltipleɪə"
+  },
+  {
+    "name": "server",
+    "trans": [
+      "n. （联机用的）服务器"
+    ],
+    "usphone": "ˈsɜːrvər",
+    "ukphone": "ˈsɜːvə"
+  },
+  {
+    "name": "host",
+    "trans": [
+      "n. 房主，主机",
+      "v. 主持"
+    ],
+    "usphone": "hoʊst",
+    "ukphone": "həʊst"
+  },
+  {
+    "name": "join",
+    "trans": [
+      "v. 加入（世界、队伍）"
+    ],
+    "usphone": "dʒɔɪn",
+    "ukphone": "dʒɔɪn"
+  },
+  {
+    "name": "invite",
+    "trans": [
+      "v. 邀请（玩家）"
+    ],
+    "usphone": "ɪnˈvaɪt",
+    "ukphone": "ɪnˈvaɪt"
+  },
+  {
+    "name": "whitelist",
+    "trans": [
+      "n. 白名单"
+    ],
+    "usphone": "ˈwaɪtlɪst",
+    "ukphone": "ˈwaɪtlɪst"
+  },
+  {
+    "name": "kick",
+    "trans": [
+      "v. 踢出；踢"
+    ],
+    "usphone": "kɪk",
+    "ukphone": "kɪk"
+  },
+  {
+    "name": "ban",
+    "trans": [
+      "v. 封禁，禁止",
+      "n. 禁令"
+    ],
+    "usphone": "bæn",
+    "ukphone": "bæn"
+  },
+  {
+    "name": "griefing",
+    "trans": [
+      "n. 恶意破坏（别人的建筑）"
+    ],
+    "usphone": "ˈɡriːfɪŋ",
+    "ukphone": "ˈɡriːfɪŋ"
+  },
+  {
+    "name": "mod",
+    "trans": [
+      "n. 模组"
+    ],
+    "usphone": "mɑːd",
+    "ukphone": "mɒd"
+  },
+  {
+    "name": "plugin",
+    "trans": [
+      "n. 插件"
+    ],
+    "usphone": "ˈplʌɡɪn",
+    "ukphone": "ˈplʌɡɪn"
+  },
+  {
+    "name": "resource pack",
+    "trans": [
+      "资源包，材质包"
+    ],
+    "usphone": "ˈriːsɔːrs ˈpæk",
+    "ukphone": "rɪˈsɔːs ˈpæk"
+  },
+  {
+    "name": "skin",
+    "trans": [
+      "n. （角色的）皮肤，外观"
+    ],
+    "usphone": "skɪn",
+    "ukphone": "skɪn"
+  },
+  {
+    "name": "version",
+    "trans": [
+      "n. 版本"
+    ],
+    "usphone": "ˈvɜːrʒn",
+    "ukphone": "ˈvɜːʃn"
+  },
+  {
+    "name": "update",
+    "trans": [
+      "n. 更新",
+      "v. 更新"
+    ],
+    "usphone": "ˈʌpdeɪt",
+    "ukphone": "ˈʌpdeɪt"
+  },
+  {
+    "name": "snapshot",
+    "trans": [
+      "n. 快照（测试版）；随手拍"
+    ],
+    "usphone": "ˈsnæpʃɑːt",
+    "ukphone": "ˈsnæpʃɒt"
+  },
+  {
+    "name": "backup",
+    "trans": [
+      "n. 备份"
+    ],
+    "usphone": "ˈbækʌp",
+    "ukphone": "ˈbækʌp"
+  },
+  {
+    "name": "save file",
+    "trans": [
+      "存档"
+    ],
+    "usphone": "ˈseɪv ˈfaɪl",
+    "ukphone": "ˈseɪv ˈfaɪl"
+  },
+  {
+    "name": "load",
+    "trans": [
+      "v. 加载，载入"
+    ],
+    "usphone": "loʊd",
+    "ukphone": "ləʊd"
+  },
+  {
+    "name": "crash",
+    "trans": [
+      "v. 崩溃，闪退；撞毁"
+    ],
+    "usphone": "kræʃ",
+    "ukphone": "kræʃ"
+  },
+  {
+    "name": "lag",
+    "trans": [
+      "n. 卡顿，延迟"
+    ],
+    "usphone": "læɡ",
+    "ukphone": "læɡ"
+  },
+  {
+    "name": "render distance",
+    "trans": [
+      "渲染距离，视野距离"
+    ],
+    "usphone": "ˈrendər ˈdɪstəns",
+    "ukphone": "ˈrendə ˈdɪstəns"
+  },
+  {
+    "name": "first-person view",
+    "trans": [
+      "第一人称视角"
+    ],
+    "usphone": "ˌfɜːrstˈpɜːrsn ˈvjuː",
+    "ukphone": "ˌfɜːstˈpɜːsən ˈvjuː"
+  },
+  {
+    "name": "achievement",
+    "trans": [
+      "n. （游戏）成就，成绩"
+    ],
+    "usphone": "əˈtʃiːvmənt",
+    "ukphone": "əˈtʃiːvmənt"
+  },
+  {
+    "name": "leaderboard",
+    "trans": [
+      "n. 排行榜"
+    ],
+    "usphone": "ˈliːdərbɔːrd",
+    "ukphone": "ˈliːdəbɔːd"
+  }
+]

@@ -1,0 +1,5321 @@
+[
+  {
+    "name": "tedious",
+    "trans": [
+      "adj. 冗长乏味的，使人厌烦的"
+    ],
+    "usphone": "ˈtiːdiəs",
+    "ukphone": "ˈtiːdiəs"
+  },
+  {
+    "name": "oblige",
+    "trans": [
+      "v. 迫使，使不得不；帮……的忙"
+    ],
+    "usphone": "əˈblaɪdʒ",
+    "ukphone": "əˈblaɪdʒ"
+  },
+  {
+    "name": "absorb",
+    "trans": [
+      "v. 使全神贯注；吸收；理解"
+    ],
+    "usphone": "əbˈzɔːrb",
+    "ukphone": "əbˈzɔːb"
+  },
+  {
+    "name": "absorbed",
+    "trans": [
+      "adj. 全神贯注的"
+    ],
+    "usphone": "əbˈzɔːrbd",
+    "ukphone": "əbˈzɔːbd"
+  },
+  {
+    "name": "allergic",
+    "trans": [
+      "adj. 对……过敏的；对……反感的"
+    ],
+    "usphone": "əˈlɜːrdʒɪk",
+    "ukphone": "əˈlɜːdʒɪk"
+  },
+  {
+    "name": "excursion",
+    "trans": [
+      "n. 短途旅行，远足"
+    ],
+    "usphone": "ɪkˈskɜːrʒn",
+    "ukphone": "ɪkˈskɜːʃn"
+  },
+  {
+    "name": "earnest",
+    "trans": [
+      "adj. 认真的，诚恳的"
+    ],
+    "usphone": "ˈɜːrnɪst",
+    "ukphone": "ˈɜːnɪst"
+  },
+  {
+    "name": "exclaim",
+    "trans": [
+      "v. 惊叫，（激动地）大声说"
+    ],
+    "usphone": "ɪkˈskleɪm",
+    "ukphone": "ɪkˈskleɪm"
+  },
+  {
+    "name": "civilization",
+    "trans": [
+      "n. 文明；文明社会"
+    ],
+    "usphone": "ˌsɪvələˈzeɪʃn",
+    "ukphone": "ˌsɪvəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "architecture",
+    "trans": [
+      "n. 建筑风格；建筑学"
+    ],
+    "usphone": "ˈɑːrkɪtektʃər",
+    "ukphone": "ˈɑːkɪtektʃə(r)"
+  },
+  {
+    "name": "capture",
+    "trans": [
+      "v. （用文字、图像等）记录，表达；捕获；吸引（注意力等）"
+    ],
+    "usphone": "ˈkæptʃər",
+    "ukphone": "ˈkæptʃə(r)"
+  },
+  {
+    "name": "condense",
+    "trans": [
+      "v. 压缩，精简；浓缩；（使）冷凝"
+    ],
+    "usphone": "kənˈdens",
+    "ukphone": "kənˈdens"
+  },
+  {
+    "name": "condensed",
+    "trans": [
+      "adj. 精简的，扼要的；浓缩的"
+    ],
+    "usphone": "kənˈdenst",
+    "ukphone": "kənˈdenst"
+  },
+  {
+    "name": "exceed",
+    "trans": [
+      "v. 超过，超出"
+    ],
+    "usphone": "ɪkˈsiːd",
+    "ukphone": "ɪkˈsiːd"
+  },
+  {
+    "name": "distress",
+    "trans": [
+      "n. 忧虑，苦恼；不幸，困境",
+      "v. 使忧虑"
+    ],
+    "usphone": "dɪˈstres",
+    "ukphone": "dɪˈstres"
+  },
+  {
+    "name": "downturn",
+    "trans": [
+      "n. 下滑；（经济）衰退"
+    ],
+    "usphone": "ˈdaʊntɜːrn",
+    "ukphone": "ˈdaʊntɜːn"
+  },
+  {
+    "name": "distinguish",
+    "trans": [
+      "v. 区分，辨别；使杰出"
+    ],
+    "usphone": "dɪˈstɪŋɡwɪʃ",
+    "ukphone": "dɪˈstɪŋɡwɪʃ"
+  },
+  {
+    "name": "complementary",
+    "trans": [
+      "adj. 互补的，补充的"
+    ],
+    "usphone": "ˌkɑːmplɪˈmentri",
+    "ukphone": "ˌkɒmplɪˈmentri"
+  },
+  {
+    "name": "bulk",
+    "trans": [
+      "n. 大部分；（大的）体积；大批",
+      "v. 变得更大"
+    ],
+    "usphone": "bʌlk",
+    "ukphone": "bʌlk"
+  },
+  {
+    "name": "criticism",
+    "trans": [
+      "n. 批评，指责；评论"
+    ],
+    "usphone": "ˈkrɪtɪsɪzəm",
+    "ukphone": "ˈkrɪtɪsɪzəm"
+  },
+  {
+    "name": "deficit",
+    "trans": [
+      "n. 缺乏，不足；赤字，亏损"
+    ],
+    "usphone": "ˈdefɪsɪt",
+    "ukphone": "ˈdefɪsɪt"
+  },
+  {
+    "name": "dumb",
+    "trans": [
+      "adj. 笨的，愚蠢的；哑的，说不出话的"
+    ],
+    "usphone": "dʌm",
+    "ukphone": "dʌm"
+  },
+  {
+    "name": "grocery",
+    "trans": [
+      "n. 食品杂货店；（复数）食品杂货"
+    ],
+    "usphone": "ˈɡroʊsəri",
+    "ukphone": "ˈɡrəʊsəri"
+  },
+  {
+    "name": "stationary",
+    "trans": [
+      "adj. 静止不动的，固定的"
+    ],
+    "usphone": "ˈsteɪʃəneri",
+    "ukphone": "ˈsteɪʃənri"
+  },
+  {
+    "name": "stationery",
+    "trans": [
+      "n. 文具；信纸"
+    ],
+    "usphone": "ˈsteɪʃəneri",
+    "ukphone": "ˈsteɪʃənri"
+  },
+  {
+    "name": "proclaim",
+    "trans": [
+      "v. 声明，宣布；表明"
+    ],
+    "usphone": "prəˈkleɪm",
+    "ukphone": "prəˈkleɪm"
+  },
+  {
+    "name": "scandal",
+    "trans": [
+      "n. 丑事，丑闻；流言蜚语；反感，愤慨"
+    ],
+    "usphone": "ˈskændl",
+    "ukphone": "ˈskændl"
+  },
+  {
+    "name": "proficiency",
+    "trans": [
+      "n. 熟练，精通"
+    ],
+    "usphone": "prəˈfɪʃnsi",
+    "ukphone": "prəˈfɪʃnsi"
+  },
+  {
+    "name": "moreover",
+    "trans": [
+      "adv. 而且，再者，此外"
+    ],
+    "usphone": "mɔːrˈoʊvər",
+    "ukphone": "mɔːˈrəʊvə(r)"
+  },
+  {
+    "name": "vital",
+    "trans": [
+      "adj. 极其重要的，必不可少的；生死攸关的；生命的，有生命力的"
+    ],
+    "usphone": "ˈvaɪtl",
+    "ukphone": "ˈvaɪtl"
+  },
+  {
+    "name": "adequately",
+    "trans": [
+      "adv. 充分地，足够地"
+    ],
+    "usphone": "ˈædɪkwətli",
+    "ukphone": "ˈædɪkwətli"
+  },
+  {
+    "name": "accurate",
+    "trans": [
+      "adj. 准确的，精确的"
+    ],
+    "usphone": "ˈækjərət",
+    "ukphone": "ˈækjərət"
+  },
+  {
+    "name": "competent",
+    "trans": [
+      "adj. 有能力的，能胜任的"
+    ],
+    "usphone": "ˈkɑːmpɪtənt",
+    "ukphone": "ˈkɒmpɪtənt"
+  },
+  {
+    "name": "jerk",
+    "trans": [
+      "n. 猛拉，急动；蠢人",
+      "v. 猛拉；猝然一动"
+    ],
+    "usphone": "dʒɜːrk",
+    "ukphone": "dʒɜːk"
+  },
+  {
+    "name": "jerky",
+    "trans": [
+      "adj. 忽动忽停的，不平稳的",
+      "n. 肉干"
+    ],
+    "usphone": "ˈdʒɜːrki",
+    "ukphone": "ˈdʒɜːki"
+  },
+  {
+    "name": "function",
+    "trans": [
+      "n. 功能，作用；职务；函数",
+      "v. 运转，起作用"
+    ],
+    "usphone": "ˈfʌŋkʃn",
+    "ukphone": "ˈfʌŋkʃn"
+  },
+  {
+    "name": "span",
+    "trans": [
+      "n. 一段时间；跨度",
+      "v. 持续，贯穿；横跨"
+    ],
+    "usphone": "spæn",
+    "ukphone": "spæn"
+  },
+  {
+    "name": "scratch",
+    "trans": [
+      "v. 抓，搔；划破，刮",
+      "n. 划痕，抓痕（from scratch 从头开始）"
+    ],
+    "usphone": "skrætʃ",
+    "ukphone": "skrætʃ"
+  },
+  {
+    "name": "tune",
+    "trans": [
+      "v. 调试（发动机）；为……调音",
+      "n. 曲调，曲子"
+    ],
+    "usphone": "tuːn",
+    "ukphone": "tjuːn"
+  },
+  {
+    "name": "adjust",
+    "trans": [
+      "v. 调整，调节；适应"
+    ],
+    "usphone": "əˈdʒʌst",
+    "ukphone": "əˈdʒʌst"
+  },
+  {
+    "name": "destination",
+    "trans": [
+      "n. 目的地"
+    ],
+    "usphone": "ˌdestɪˈneɪʃn",
+    "ukphone": "ˌdestɪˈneɪʃn"
+  },
+  {
+    "name": "precise",
+    "trans": [
+      "adj. 精确的，准确的；严谨的"
+    ],
+    "usphone": "prɪˈsaɪs",
+    "ukphone": "prɪˈsaɪs"
+  },
+  {
+    "name": "asset",
+    "trans": [
+      "n. 有价值的人（或物），优势；资产"
+    ],
+    "usphone": "ˈæset",
+    "ukphone": "ˈæset"
+  },
+  {
+    "name": "sour",
+    "trans": [
+      "adj. 酸的；馊的；脾气坏的",
+      "v. 变酸；恶化"
+    ],
+    "usphone": "ˈsaʊər",
+    "ukphone": "ˈsaʊə(r)"
+  },
+  {
+    "name": "swell",
+    "trans": [
+      "v. 充满（某种感情）；膨胀，肿胀；增加",
+      "n. 波浪起伏"
+    ],
+    "usphone": "swel",
+    "ukphone": "swel"
+  },
+  {
+    "name": "subjunctive",
+    "trans": [
+      "adj. 虚拟语气的",
+      "n. 虚拟语气"
+    ],
+    "usphone": "səbˈdʒʌŋktɪv",
+    "ukphone": "səbˈdʒʌŋktɪv"
+  },
+  {
+    "name": "be obliged to do sth",
+    "trans": [
+      "不得不做某事"
+    ],
+    "usphone": "ˌbiː əblaɪdʒd tə duː ˈsʌmθɪŋ",
+    "ukphone": "ˌbiː əblaɪdʒd tə duː ˈsʌmθɪŋ"
+  },
+  {
+    "name": "get serious about",
+    "trans": [
+      "认真对待；对……认真起来"
+    ],
+    "usphone": "ˌɡet sɪriəs əˈbaʊt",
+    "ukphone": "ˌɡet sɪəriəs əˈbaʊt"
+  },
+  {
+    "name": "be serious about",
+    "trans": [
+      "对……认真"
+    ],
+    "usphone": "ˌbiː sɪriəs əˈbaʊt",
+    "ukphone": "ˌbiː sɪəriəs əˈbaʊt"
+  },
+  {
+    "name": "run into",
+    "trans": [
+      "偶然遇见某人；撞上某人"
+    ],
+    "usphone": "ˈrʌn ɪntu",
+    "ukphone": "ˈrʌn ɪntuː"
+  },
+  {
+    "name": "fresh from",
+    "trans": [
+      "刚从……出来的；刚离开……的"
+    ],
+    "usphone": "ˌfreʃ ˈfrʌm",
+    "ukphone": "ˌfreʃ ˈfrɒm"
+  },
+  {
+    "name": "distinguish between",
+    "trans": [
+      "区分；辨别"
+    ],
+    "usphone": "dɪˌstɪŋɡwɪʃ bɪˈtwiːn",
+    "ukphone": "dɪˌstɪŋɡwɪʃ bɪˈtwiːn"
+  },
+  {
+    "name": "nail sth down",
+    "trans": [
+      "确定某事；把某物钉牢"
+    ],
+    "usphone": "ˌneɪl sʌmθɪŋ ˈdaʊn",
+    "ukphone": "ˌneɪl sʌmθɪŋ ˈdaʊn"
+  },
+  {
+    "name": "be lost",
+    "trans": [
+      "不知所措；迷路；沉浸在……中"
+    ],
+    "usphone": "ˌbiː ˈlɔːst",
+    "ukphone": "ˌbiː ˈlɒst"
+  },
+  {
+    "name": "become attracted to",
+    "trans": [
+      "（开始）被……吸引"
+    ],
+    "usphone": "bɪˌkʌm əˈtræktɪd tə",
+    "ukphone": "bɪˌkʌm əˈtræktɪd tə"
+  },
+  {
+    "name": "be attracted to",
+    "trans": [
+      "被……吸引"
+    ],
+    "usphone": "ˌbiː əˈtræktɪd tə",
+    "ukphone": "ˌbiː əˈtræktɪd tə"
+  },
+  {
+    "name": "out of curiosity",
+    "trans": [
+      "出于好奇"
+    ],
+    "usphone": "ˌaʊt əv ˌkjʊriˈɑːsəti",
+    "ukphone": "ˌaʊt əv ˌkjʊəriˈɒsəti"
+  },
+  {
+    "name": "look upon ... as",
+    "trans": [
+      "把……看作"
+    ],
+    "usphone": "ˌlʊk əpɑːn ˈæz",
+    "ukphone": "ˌlʊk əpɒn ˈæz"
+  },
+  {
+    "name": "be equipped with",
+    "trans": [
+      "具备；配备有"
+    ],
+    "usphone": "ˌbiː ikwiːpt ˈwɪð",
+    "ukphone": "ˌbiː ikwipt ˈwɪð"
+  },
+  {
+    "name": "mysterious",
+    "trans": [
+      "adj. 神秘的"
+    ],
+    "usphone": "mɪˈstɪriəs",
+    "ukphone": "mɪˈstɪəriəs"
+  },
+  {
+    "name": "mysteriously",
+    "trans": [
+      "adv. 神秘地，难以理解地"
+    ],
+    "usphone": "mɪˈstɪriəsli",
+    "ukphone": "mɪˈstɪəriəsli"
+  },
+  {
+    "name": "assassinate",
+    "trans": [
+      "v. 暗杀，行刺"
+    ],
+    "usphone": "əˈsæsɪneɪt",
+    "ukphone": "əˈsæsɪneɪt"
+  },
+  {
+    "name": "autobiography",
+    "trans": [
+      "n. 自传"
+    ],
+    "usphone": "ˌɔːtəbaɪˈɑːɡrəfi",
+    "ukphone": "ˌɔːtəʊbaɪˈɒɡrəfi"
+  },
+  {
+    "name": "household",
+    "trans": [
+      "n. 家庭，一家人",
+      "adj. 家庭的；家喻户晓的"
+    ],
+    "usphone": "ˈhaʊshoʊld",
+    "ukphone": "ˈhaʊshəʊld"
+  },
+  {
+    "name": "commit",
+    "trans": [
+      "v. 犯（罪、错误等）；承诺；投入（时间、金钱等）"
+    ],
+    "usphone": "kəˈmɪt",
+    "ukphone": "kəˈmɪt"
+  },
+  {
+    "name": "sketch",
+    "trans": [
+      "v. 概述；画……的素描",
+      "n. 素描，速写；概述，梗概"
+    ],
+    "usphone": "sketʃ",
+    "ukphone": "sketʃ"
+  },
+  {
+    "name": "sophisticated",
+    "trans": [
+      "adj. 高级的，精密复杂的；老练的，见多识广的"
+    ],
+    "usphone": "səˈfɪstɪkeɪtɪd",
+    "ukphone": "səˈfɪstɪkeɪtɪd"
+  },
+  {
+    "name": "unsophisticated",
+    "trans": [
+      "adj. 朴实无华的，简单的；不谙世故的"
+    ],
+    "usphone": "ˌʌnsəˈfɪstɪkeɪtɪd",
+    "ukphone": "ˌʌnsəˈfɪstɪkeɪtɪd"
+  },
+  {
+    "name": "bid",
+    "trans": [
+      "n. 努力，尝试；出价，投标",
+      "v. 出价，投标"
+    ],
+    "usphone": "bɪd",
+    "ukphone": "bɪd"
+  },
+  {
+    "name": "desperate",
+    "trans": [
+      "adj. 极需要的，渴望的；绝望的；不顾一切的"
+    ],
+    "usphone": "ˈdespərət",
+    "ukphone": "ˈdespərət"
+  },
+  {
+    "name": "devise",
+    "trans": [
+      "v. 设计，想出"
+    ],
+    "usphone": "dɪˈvaɪz",
+    "ukphone": "dɪˈvaɪz"
+  },
+  {
+    "name": "scheme",
+    "trans": [
+      "n. 计划，方案；阴谋",
+      "v. 密谋"
+    ],
+    "usphone": "skiːm",
+    "ukphone": "skiːm"
+  },
+  {
+    "name": "clue",
+    "trans": [
+      "n. （字谜等的）提示；线索"
+    ],
+    "usphone": "kluː",
+    "ukphone": "kluː"
+  },
+  {
+    "name": "frustrate",
+    "trans": [
+      "v. 使沮丧，使灰心；挫败，阻挠"
+    ],
+    "usphone": "ˈfrʌstreɪt",
+    "ukphone": "frʌˈstreɪt"
+  },
+  {
+    "name": "frustrated",
+    "trans": [
+      "adj. 沮丧的，灰心的"
+    ],
+    "usphone": "ˈfrʌstreɪtɪd",
+    "ukphone": "frʌˈstreɪtɪd"
+  },
+  {
+    "name": "launch",
+    "trans": [
+      "v. 使开始，发动；发射；推出（产品）",
+      "n. 发射；发布"
+    ],
+    "usphone": "lɔːntʃ",
+    "ukphone": "lɔːntʃ"
+  },
+  {
+    "name": "quest",
+    "trans": [
+      "n. 追求，探求，寻找"
+    ],
+    "usphone": "kwest",
+    "ukphone": "kwest"
+  },
+  {
+    "name": "appeal",
+    "trans": [
+      "v. 呼吁，恳求；吸引；上诉",
+      "n. 吸引力；呼吁；上诉"
+    ],
+    "usphone": "əˈpiːl",
+    "ukphone": "əˈpiːl"
+  },
+  {
+    "name": "skim",
+    "trans": [
+      "v. 浏览，略读；掠过；撇去"
+    ],
+    "usphone": "skɪm",
+    "ukphone": "skɪm"
+  },
+  {
+    "name": "negotiate",
+    "trans": [
+      "v. 成功越过，克服（困难）；谈判，协商"
+    ],
+    "usphone": "nɪˈɡoʊʃieɪt",
+    "ukphone": "nɪˈɡəʊʃieɪt"
+  },
+  {
+    "name": "format",
+    "trans": [
+      "n. （书等的）版式，编排；格式",
+      "v. 使格式化"
+    ],
+    "usphone": "ˈfɔːrmæt",
+    "ukphone": "ˈfɔːmæt"
+  },
+  {
+    "name": "moist",
+    "trans": [
+      "adj. 湿润的，潮湿的"
+    ],
+    "usphone": "mɔɪst",
+    "ukphone": "mɔɪst"
+  },
+  {
+    "name": "advisable",
+    "trans": [
+      "adj. 明智的，可取的"
+    ],
+    "usphone": "ədˈvaɪzəbl",
+    "ukphone": "ədˈvaɪzəbl"
+  },
+  {
+    "name": "advisory",
+    "trans": [
+      "adj. 咨询的，顾问的",
+      "n. （天气等的）警报"
+    ],
+    "usphone": "ədˈvaɪzəri",
+    "ukphone": "ədˈvaɪzəri"
+  },
+  {
+    "name": "crude",
+    "trans": [
+      "adj. 粗糙的，简陋的；粗俗的；天然的，未提炼的"
+    ],
+    "usphone": "kruːd",
+    "ukphone": "kruːd"
+  },
+  {
+    "name": "quotation",
+    "trans": [
+      "n. 引文，引语；报价"
+    ],
+    "usphone": "kwoʊˈteɪʃn",
+    "ukphone": "kwəʊˈteɪʃn"
+  },
+  {
+    "name": "quotation mark",
+    "trans": [
+      "（一个）引号"
+    ],
+    "usphone": "kwoʊˌteɪʃn ˈmɑːrk",
+    "ukphone": "kwəʊˌteɪʃn ˈmɑːk"
+  },
+  {
+    "name": "recall",
+    "trans": [
+      "v. 回忆起；召回；使想起",
+      "n. 记忆力；召回"
+    ],
+    "usphone": "rɪˈkɔːl",
+    "ukphone": "rɪˈkɔːl"
+  },
+  {
+    "name": "log",
+    "trans": [
+      "v. 记录",
+      "n. 日志；原木，木料"
+    ],
+    "usphone": "lɔːɡ",
+    "ukphone": "lɒɡ"
+  },
+  {
+    "name": "literacy",
+    "trans": [
+      "n. 素养，某领域的知识；读写能力"
+    ],
+    "usphone": "ˈlɪtərəsi",
+    "ukphone": "ˈlɪtərəsi"
+  },
+  {
+    "name": "depict",
+    "trans": [
+      "v. 描绘，描述"
+    ],
+    "usphone": "dɪˈpɪkt",
+    "ukphone": "dɪˈpɪkt"
+  },
+  {
+    "name": "acquisition",
+    "trans": [
+      "n. 获得，习得；获得物；收购"
+    ],
+    "usphone": "ˌækwɪˈzɪʃn",
+    "ukphone": "ˌækwɪˈzɪʃn"
+  },
+  {
+    "name": "marvellous",
+    "trans": [
+      "adj. 极好的，绝妙的（美式拼写 marvelous）"
+    ],
+    "usphone": "ˈmɑːrvələs",
+    "ukphone": "ˈmɑːvələs"
+  },
+  {
+    "name": "successive",
+    "trans": [
+      "adj. 连续的，接连的"
+    ],
+    "usphone": "səkˈsesɪv",
+    "ukphone": "səkˈsesɪv"
+  },
+  {
+    "name": "confusion",
+    "trans": [
+      "n. 困惑，糊涂；混淆；骚乱"
+    ],
+    "usphone": "kənˈfjuːʒn",
+    "ukphone": "kənˈfjuːʒn"
+  },
+  {
+    "name": "diminish",
+    "trans": [
+      "v. 变少，变小，降低；减少，减小，降低"
+    ],
+    "usphone": "dɪˈmɪnɪʃ",
+    "ukphone": "dɪˈmɪnɪʃ"
+  },
+  {
+    "name": "concentration",
+    "trans": [
+      "n. 专注，专心；集中；浓度"
+    ],
+    "usphone": "ˌkɑːnsənˈtreɪʃn",
+    "ukphone": "ˌkɒnsnˈtreɪʃn"
+  },
+  {
+    "name": "fluent",
+    "trans": [
+      "adj. （语言）流利的"
+    ],
+    "usphone": "ˈfluːənt",
+    "ukphone": "ˈfluːənt"
+  },
+  {
+    "name": "fluently",
+    "trans": [
+      "adv. 流利地，流畅地"
+    ],
+    "usphone": "ˈfluːəntli",
+    "ukphone": "ˈfluːəntli"
+  },
+  {
+    "name": "profound",
+    "trans": [
+      "adj. 深远的，深刻的；知识渊博的；深奥的"
+    ],
+    "usphone": "prəˈfaʊnd",
+    "ukphone": "prəˈfaʊnd"
+  },
+  {
+    "name": "ignorance",
+    "trans": [
+      "n. 无知，愚昧"
+    ],
+    "usphone": "ˈɪɡnərəns",
+    "ukphone": "ˈɪɡnərəns"
+  },
+  {
+    "name": "horizon",
+    "trans": [
+      "n. （复数）眼界，见识；地平线"
+    ],
+    "usphone": "həˈraɪzn",
+    "ukphone": "həˈraɪzn"
+  },
+  {
+    "name": "expand",
+    "trans": [
+      "v. 开阔，扩大；扩张；膨胀"
+    ],
+    "usphone": "ɪkˈspænd",
+    "ukphone": "ɪkˈspænd"
+  },
+  {
+    "name": "in a bid to do sth",
+    "trans": [
+      "试图做某事，为了做某事"
+    ],
+    "usphone": "ˌɪn ə bɪd tə duː ˈsʌmθɪŋ",
+    "ukphone": "ˌɪn ə bɪd tə duː ˈsʌmθɪŋ"
+  },
+  {
+    "name": "turn to",
+    "trans": [
+      "求助于；转向；翻到"
+    ],
+    "usphone": "ˈtɜːrn tuː",
+    "ukphone": "ˈtɜːn tuː"
+  },
+  {
+    "name": "speak of",
+    "trans": [
+      "谈到，说起；表明"
+    ],
+    "usphone": "ˈspiːk əv",
+    "ukphone": "ˈspiːk əv"
+  },
+  {
+    "name": "launch sb on",
+    "trans": [
+      "使某人开始（某项活动）"
+    ],
+    "usphone": "ˌlɔːntʃ sʌmbədi ˈɑːn",
+    "ukphone": "ˌlɔːntʃ sʌmbədi ˈɒn"
+  },
+  {
+    "name": "get hold of",
+    "trans": [
+      "得到，弄到；抓住；与（某人）取得联系"
+    ],
+    "usphone": "ˌɡet ˈhoʊld əv",
+    "ukphone": "ˌɡet ˈhəʊld əv"
+  },
+  {
+    "name": "appeal to sb for",
+    "trans": [
+      "向某人恳求（得到）"
+    ],
+    "usphone": "əˌpiːl tə ˈsʌmbədi fər",
+    "ukphone": "əˌpiːl tə ˈsʌmbədi fə(r)"
+  },
+  {
+    "name": "focus on",
+    "trans": [
+      "集中于，把重点放在"
+    ],
+    "usphone": "ˌfoʊkəs ˈɑːn",
+    "ukphone": "ˌfəʊkəs ˈɒn"
+  },
+  {
+    "name": "focus sth on",
+    "trans": [
+      "把某物集中于"
+    ],
+    "usphone": "ˌfoʊkəs sʌmθɪŋ ˈɑːn",
+    "ukphone": "ˌfəʊkəs sʌmθɪŋ ˈɒn"
+  },
+  {
+    "name": "fairy",
+    "trans": [
+      "n. 仙子，小精灵"
+    ],
+    "usphone": "ˈferi",
+    "ukphone": "ˈfeəri"
+  },
+  {
+    "name": "fairy tale",
+    "trans": [
+      "童话；谎言"
+    ],
+    "usphone": "ˌferi ˈteɪl",
+    "ukphone": "ˌfeəri ˈteɪl"
+  },
+  {
+    "name": "burglary",
+    "trans": [
+      "n. 入室盗窃（罪）"
+    ],
+    "usphone": "ˈbɜːrɡləri",
+    "ukphone": "ˈbɜːɡləri"
+  },
+  {
+    "name": "grab",
+    "trans": [
+      "v. 抓取，抢夺；匆忙地吃（或取）",
+      "n. 抓取"
+    ],
+    "usphone": "ɡræb",
+    "ukphone": "ɡræb"
+  },
+  {
+    "name": "plot",
+    "trans": [
+      "n. 故事情节；密谋；小块土地",
+      "v. 密谋；绘制（图表）"
+    ],
+    "usphone": "plɑːt",
+    "ukphone": "plɒt"
+  },
+  {
+    "name": "passionate",
+    "trans": [
+      "adj. 热爱的，充满激情的"
+    ],
+    "usphone": "ˈpæʃənət",
+    "ukphone": "ˈpæʃənət"
+  },
+  {
+    "name": "version",
+    "trans": [
+      "n. 版本；说法"
+    ],
+    "usphone": "ˈvɜːrʒn",
+    "ukphone": "ˈvɜːʃn"
+  },
+  {
+    "name": "weird",
+    "trans": [
+      "adj. 奇怪的，怪异的"
+    ],
+    "usphone": "wɪrd",
+    "ukphone": "wɪəd"
+  },
+  {
+    "name": "currently",
+    "trans": [
+      "adv. 目前，当前"
+    ],
+    "usphone": "ˈkɜːrəntli",
+    "ukphone": "ˈkʌrəntli"
+  },
+  {
+    "name": "obsess",
+    "trans": [
+      "v. 使着迷，使痴迷；唠叨"
+    ],
+    "usphone": "əbˈses",
+    "ukphone": "əbˈses"
+  },
+  {
+    "name": "magnificence",
+    "trans": [
+      "n. 宏伟，壮丽"
+    ],
+    "usphone": "mæɡˈnɪfɪsns",
+    "ukphone": "mæɡˈnɪfɪsns"
+  },
+  {
+    "name": "massive",
+    "trans": [
+      "adj. 巨大的；大量的，大规模的"
+    ],
+    "usphone": "ˈmæsɪv",
+    "ukphone": "ˈmæsɪv"
+  },
+  {
+    "name": "gaze",
+    "trans": [
+      "v. 凝视，注视",
+      "n. 凝视"
+    ],
+    "usphone": "ɡeɪz",
+    "ukphone": "ɡeɪz"
+  },
+  {
+    "name": "awe",
+    "trans": [
+      "n. 惊叹，敬畏",
+      "v. 使惊叹，使敬畏"
+    ],
+    "usphone": "ɔː",
+    "ukphone": "ɔː"
+  },
+  {
+    "name": "roller coaster",
+    "trans": [
+      "过山车；大起大落的局面"
+    ],
+    "usphone": "ˌroʊlər ˈkoʊstər",
+    "ukphone": "ˌrəʊlə(r) ˈkəʊstə(r)"
+  },
+  {
+    "name": "placement",
+    "trans": [
+      "n. 分班，安置；放置；实习工作"
+    ],
+    "usphone": "ˈpleɪsmənt",
+    "ukphone": "ˈpleɪsmənt"
+  },
+  {
+    "name": "Advanced Placement",
+    "trans": [
+      "（美国高中的）大学先修课程，AP 课程"
+    ],
+    "usphone": "ədˌvænst ˈpleɪsmənt",
+    "ukphone": "ədˌvɑːnst ˈpleɪsmənt"
+  },
+  {
+    "name": "hesitate",
+    "trans": [
+      "v. 犹豫；不愿（做）"
+    ],
+    "usphone": "ˈhezɪteɪt",
+    "ukphone": "ˈhezɪteɪt"
+  },
+  {
+    "name": "semester",
+    "trans": [
+      "n. 学期"
+    ],
+    "usphone": "sɪˈmestər",
+    "ukphone": "sɪˈmestə(r)"
+  },
+  {
+    "name": "introductory",
+    "trans": [
+      "adj. 入门的，介绍性的；引言的"
+    ],
+    "usphone": "ˌɪntrəˈdʌktəri",
+    "ukphone": "ˌɪntrəˈdʌktəri"
+  },
+  {
+    "name": "confirm",
+    "trans": [
+      "v. 证实，确认；批准"
+    ],
+    "usphone": "kənˈfɜːrm",
+    "ukphone": "kənˈfɜːm"
+  },
+  {
+    "name": "par",
+    "trans": [
+      "n. 平均水平，标准；票面价值"
+    ],
+    "usphone": "pɑːr",
+    "ukphone": "pɑː(r)"
+  },
+  {
+    "name": "hatred",
+    "trans": [
+      "n. 憎恨，厌恶"
+    ],
+    "usphone": "ˈheɪtrɪd",
+    "ukphone": "ˈheɪtrɪd"
+  },
+  {
+    "name": "thereafter",
+    "trans": [
+      "adv. 此后，之后"
+    ],
+    "usphone": "ˌðerˈæftər",
+    "ukphone": "ˌðeərˈɑːftə(r)"
+  },
+  {
+    "name": "calculate",
+    "trans": [
+      "v. 计算；估计"
+    ],
+    "usphone": "ˈkælkjuleɪt",
+    "ukphone": "ˈkælkjuleɪt"
+  },
+  {
+    "name": "spectrum",
+    "trans": [
+      "n. 范围，系列；光谱，频谱"
+    ],
+    "usphone": "ˈspektrəm",
+    "ukphone": "ˈspektrəm"
+  },
+  {
+    "name": "artistic",
+    "trans": [
+      "adj. 艺术的；有艺术天赋的"
+    ],
+    "usphone": "ɑːrˈtɪstɪk",
+    "ukphone": "ɑːˈtɪstɪk"
+  },
+  {
+    "name": "browse",
+    "trans": [
+      "v. 浏览；随意看看；（动物）吃草"
+    ],
+    "usphone": "braʊz",
+    "ukphone": "braʊz"
+  },
+  {
+    "name": "option",
+    "trans": [
+      "n. 选择，可选的事物；选修课；选择权"
+    ],
+    "usphone": "ˈɑːpʃn",
+    "ukphone": "ˈɒpʃn"
+  },
+  {
+    "name": "graphic",
+    "trans": [
+      "adj. 图形的，图表的；生动的，形象的"
+    ],
+    "usphone": "ˈɡræfɪk",
+    "ukphone": "ˈɡræfɪk"
+  },
+  {
+    "name": "graphic design",
+    "trans": [
+      "平面设计"
+    ],
+    "usphone": "ˌɡræfɪk dɪˈzaɪn",
+    "ukphone": "ˌɡræfɪk dɪˈzaɪn"
+  },
+  {
+    "name": "sentiment",
+    "trans": [
+      "n. 情绪，感情；意见，观点"
+    ],
+    "usphone": "ˈsentɪmənt",
+    "ukphone": "ˈsentɪmənt"
+  },
+  {
+    "name": "resort",
+    "trans": [
+      "n. 诉诸，凭借的手段；度假胜地",
+      "v. 诉诸，凭借"
+    ],
+    "usphone": "rɪˈzɔːrt",
+    "ukphone": "rɪˈzɔːt"
+  },
+  {
+    "name": "prolong",
+    "trans": [
+      "v. 延长"
+    ],
+    "usphone": "prəˈlɔːŋ",
+    "ukphone": "prəˈlɒŋ"
+  },
+  {
+    "name": "prolonged",
+    "trans": [
+      "adj. 持续很久的，长期的"
+    ],
+    "usphone": "prəˈlɔːŋd",
+    "ukphone": "prəˈlɒŋd"
+  },
+  {
+    "name": "source",
+    "trans": [
+      "n. 来源，出处；根源"
+    ],
+    "usphone": "sɔːrs",
+    "ukphone": "sɔːs"
+  },
+  {
+    "name": "calling",
+    "trans": [
+      "n. 使命，天职；使命感"
+    ],
+    "usphone": "ˈkɔːlɪŋ",
+    "ukphone": "ˈkɔːlɪŋ"
+  },
+  {
+    "name": "proofread",
+    "trans": [
+      "v. 校对，校阅"
+    ],
+    "usphone": "ˈpruːfriːd",
+    "ukphone": "ˈpruːfriːd"
+  },
+  {
+    "name": "release",
+    "trans": [
+      "n. （新闻稿等的）发布；释放；发行",
+      "v. 释放；发布；发行"
+    ],
+    "usphone": "rɪˈliːs",
+    "ukphone": "rɪˈliːs"
+  },
+  {
+    "name": "press release",
+    "trans": [
+      "新闻稿"
+    ],
+    "usphone": "ˌpres rɪˈliːs",
+    "ukphone": "ˌpres rɪˈliːs"
+  },
+  {
+    "name": "provoke",
+    "trans": [
+      "v. 激起，引起；激怒，挑衅"
+    ],
+    "usphone": "prəˈvoʊk",
+    "ukphone": "prəˈvəʊk"
+  },
+  {
+    "name": "thought-provoking",
+    "trans": [
+      "adj. 发人深省的，引人深思的"
+    ],
+    "usphone": "ˈθɔːt prəvoʊkɪŋ",
+    "ukphone": "ˈθɔːt prəvəʊkɪŋ"
+  },
+  {
+    "name": "minor",
+    "trans": [
+      "n. 辅修科目；未成年人",
+      "adj. 较小的，次要的",
+      "v. 辅修"
+    ],
+    "usphone": "ˈmaɪnər",
+    "ukphone": "ˈmaɪnə(r)"
+  },
+  {
+    "name": "reputable",
+    "trans": [
+      "adj. 声誉好的，值得信赖的"
+    ],
+    "usphone": "ˈrepjətəbl",
+    "ukphone": "ˈrepjʊtəbl"
+  },
+  {
+    "name": "aspiration",
+    "trans": [
+      "n. 志向，抱负，渴望"
+    ],
+    "usphone": "ˌæspəˈreɪʃn",
+    "ukphone": "ˌæspəˈreɪʃn"
+  },
+  {
+    "name": "tuition",
+    "trans": [
+      "n. 学费；（尤指小组）教学，指导"
+    ],
+    "usphone": "tuˈɪʃn",
+    "ukphone": "tjuˈɪʃn"
+  },
+  {
+    "name": "be passionate about",
+    "trans": [
+      "热爱，对……充满激情"
+    ],
+    "usphone": "ˌbiː pæʃənət əˈbaʊt",
+    "ukphone": "ˌbiː pæʃənət əˈbaʊt"
+  },
+  {
+    "name": "be obsessed with",
+    "trans": [
+      "对……着迷"
+    ],
+    "usphone": "ˌbiː əbsest ˈwɪð",
+    "ukphone": "ˌbiː əbsest ˈwɪð"
+  },
+  {
+    "name": "in awe",
+    "trans": [
+      "惊叹地，敬畏地"
+    ],
+    "usphone": "ˌɪn ˈɔː",
+    "ukphone": "ˌɪn ˈɔː"
+  },
+  {
+    "name": "not up to par",
+    "trans": [
+      "达不到标准，不够好"
+    ],
+    "usphone": "ˌnɑːt ʌp tə ˈpɑːr",
+    "ukphone": "ˌnɒt ʌp tə ˈpɑː(r)"
+  },
+  {
+    "name": "let sb down",
+    "trans": [
+      "让某人失望"
+    ],
+    "usphone": "ˌlet sʌmbədi ˈdaʊn",
+    "ukphone": "ˌlet sʌmbədi ˈdaʊn"
+  },
+  {
+    "name": "turn out",
+    "trans": [
+      "结果是，证明是；生产；关掉"
+    ],
+    "usphone": "ˌtɜːrn ˈaʊt",
+    "ukphone": "ˌtɜːn ˈaʊt"
+  },
+  {
+    "name": "pick one's brains",
+    "trans": [
+      "（就某事）向某人请教"
+    ],
+    "usphone": "ˌpɪk wʌnz ˈbreɪnz",
+    "ukphone": "ˌpɪk wʌnz ˈbreɪnz"
+  },
+  {
+    "name": "throw sth out",
+    "trans": [
+      "扔掉某物；否决某事"
+    ],
+    "usphone": "ˌθroʊ sʌmθɪŋ ˈaʊt",
+    "ukphone": "ˌθrəʊ sʌmθɪŋ ˈaʊt"
+  },
+  {
+    "name": "major in",
+    "trans": [
+      "主修，以……为专业"
+    ],
+    "usphone": "ˌmeɪdʒər ˈɪn",
+    "ukphone": "ˌmeɪdʒə(r) ˈɪn"
+  },
+  {
+    "name": "accounting",
+    "trans": [
+      "n. 会计，会计学"
+    ],
+    "usphone": "əˈkaʊntɪŋ",
+    "ukphone": "əˈkaʊntɪŋ"
+  },
+  {
+    "name": "boost",
+    "trans": [
+      "v. 提高，增强；促进",
+      "n. 提高；推动，激励"
+    ],
+    "usphone": "buːst",
+    "ukphone": "buːst"
+  },
+  {
+    "name": "prospect",
+    "trans": [
+      "n. 前景，前途；可能性",
+      "v. 勘探"
+    ],
+    "usphone": "ˈprɑːspekt",
+    "ukphone": "ˈprɒspekt"
+  },
+  {
+    "name": "defect",
+    "trans": [
+      "v. 背弃，叛离",
+      "n. 缺点，缺陷"
+    ],
+    "usphone": "dɪˈfekt",
+    "ukphone": "dɪˈfekt"
+  },
+  {
+    "name": "bet",
+    "trans": [
+      "v. 确信，敢说；打赌",
+      "n. 打赌；赌注"
+    ],
+    "usphone": "bet",
+    "ukphone": "bet"
+  },
+  {
+    "name": "persist",
+    "trans": [
+      "v. 持续，继续存在；坚持"
+    ],
+    "usphone": "pərˈsɪst",
+    "ukphone": "pəˈsɪst"
+  },
+  {
+    "name": "accelerate",
+    "trans": [
+      "v. （使）加快，加速"
+    ],
+    "usphone": "əkˈseləreɪt",
+    "ukphone": "əkˈseləreɪt"
+  },
+  {
+    "name": "succession",
+    "trans": [
+      "n. 连续，接连；一连串；继任"
+    ],
+    "usphone": "səkˈseʃn",
+    "ukphone": "səkˈseʃn"
+  },
+  {
+    "name": "liberal",
+    "trans": [
+      "adj. （教育）通识的，人文的；开明的，自由的；慷慨的"
+    ],
+    "usphone": "ˈlɪbərəl",
+    "ukphone": "ˈlɪbərəl"
+  },
+  {
+    "name": "liberal arts",
+    "trans": [
+      "（大学的）文科，人文学科"
+    ],
+    "usphone": "ˌlɪbərəl ˈɑːrts",
+    "ukphone": "ˌlɪbərəl ˈɑːts"
+  },
+  {
+    "name": "logical",
+    "trans": [
+      "adj. 合乎情理的；逻辑的"
+    ],
+    "usphone": "ˈlɑːdʒɪkl",
+    "ukphone": "ˈlɒdʒɪkl"
+  },
+  {
+    "name": "bound",
+    "trans": [
+      "adj. 肯定会的；有义务的",
+      "v. 跳跃着前进",
+      "n. 界限；跳跃"
+    ],
+    "usphone": "baʊnd",
+    "ukphone": "baʊnd"
+  },
+  {
+    "name": "dominant",
+    "trans": [
+      "adj. 占主导地位的；占优势的"
+    ],
+    "usphone": "ˈdɑːmɪnənt",
+    "ukphone": "ˈdɒmɪnənt"
+  },
+  {
+    "name": "pillar",
+    "trans": [
+      "n. 柱子；支柱"
+    ],
+    "usphone": "ˈpɪlər",
+    "ukphone": "ˈpɪlə(r)"
+  },
+  {
+    "name": "vivid",
+    "trans": [
+      "adj. 鲜艳的；生动的，栩栩如生的"
+    ],
+    "usphone": "ˈvɪvɪd",
+    "ukphone": "ˈvɪvɪd"
+  },
+  {
+    "name": "compelling",
+    "trans": [
+      "adj. 引人入胜的；令人信服的；强烈的"
+    ],
+    "usphone": "kəmˈpelɪŋ",
+    "ukphone": "kəmˈpelɪŋ"
+  },
+  {
+    "name": "promote",
+    "trans": [
+      "v. 宣传，推广；促进；提升"
+    ],
+    "usphone": "prəˈmoʊt",
+    "ukphone": "prəˈməʊt"
+  },
+  {
+    "name": "speculate",
+    "trans": [
+      "v. 推测，猜测；投机"
+    ],
+    "usphone": "ˈspekjuleɪt",
+    "ukphone": "ˈspekjuleɪt"
+  },
+  {
+    "name": "destruction",
+    "trans": [
+      "n. 毁灭，破坏"
+    ],
+    "usphone": "dɪˈstrʌkʃn",
+    "ukphone": "dɪˈstrʌkʃn"
+  },
+  {
+    "name": "self-destruction",
+    "trans": [
+      "n. 自我毁灭"
+    ],
+    "usphone": "ˌself dɪˈstrʌkʃn",
+    "ukphone": "ˌself dɪˈstrʌkʃn"
+  },
+  {
+    "name": "conscious",
+    "trans": [
+      "adj. 有意识的；意识到的；神志清醒的"
+    ],
+    "usphone": "ˈkɑːnʃəs",
+    "ukphone": "ˈkɒnʃəs"
+  },
+  {
+    "name": "unconscious",
+    "trans": [
+      "adj. 无意识的；昏迷的"
+    ],
+    "usphone": "ʌnˈkɑːnʃəs",
+    "ukphone": "ʌnˈkɒnʃəs"
+  },
+  {
+    "name": "constructive",
+    "trans": [
+      "adj. 建设性的，有益的"
+    ],
+    "usphone": "kənˈstrʌktɪv",
+    "ukphone": "kənˈstrʌktɪv"
+  },
+  {
+    "name": "philosopher",
+    "trans": [
+      "n. 哲学家"
+    ],
+    "usphone": "fəˈlɑːsəfər",
+    "ukphone": "fəˈlɒsəfə(r)"
+  },
+  {
+    "name": "myth",
+    "trans": [
+      "n. 神话；没有事实根据的看法"
+    ],
+    "usphone": "mɪθ",
+    "ukphone": "mɪθ"
+  },
+  {
+    "name": "landscape",
+    "trans": [
+      "n. 风景画；风景",
+      "v. 美化……的环境"
+    ],
+    "usphone": "ˈlændskeɪp",
+    "ukphone": "ˈlændskeɪp"
+  },
+  {
+    "name": "likewise",
+    "trans": [
+      "adv. 同样地；也"
+    ],
+    "usphone": "ˈlaɪkwaɪz",
+    "ukphone": "ˈlaɪkwaɪz"
+  },
+  {
+    "name": "elegant",
+    "trans": [
+      "adj. 简练而巧妙的；优雅的，高雅的"
+    ],
+    "usphone": "ˈelɪɡənt",
+    "ukphone": "ˈelɪɡənt"
+  },
+  {
+    "name": "spectacular",
+    "trans": [
+      "adj. 令人赞叹的，惊人的；壮观的",
+      "n. 壮观的演出"
+    ],
+    "usphone": "spekˈtækjələr",
+    "ukphone": "spekˈtækjələ(r)"
+  },
+  {
+    "name": "invest",
+    "trans": [
+      "v. 使具有（某种品质）；投资；投入（时间、精力）"
+    ],
+    "usphone": "ɪnˈvest",
+    "ukphone": "ɪnˈvest"
+  },
+  {
+    "name": "insight",
+    "trans": [
+      "n. 洞察力；深刻见解"
+    ],
+    "usphone": "ˈɪnsaɪt",
+    "ukphone": "ˈɪnsaɪt"
+  },
+  {
+    "name": "awareness",
+    "trans": [
+      "n. 意识，认识"
+    ],
+    "usphone": "əˈwernəs",
+    "ukphone": "əˈweənəs"
+  },
+  {
+    "name": "self-awareness",
+    "trans": [
+      "n. 自我意识，自我认识"
+    ],
+    "usphone": "ˌself əˈwernəs",
+    "ukphone": "self əˈweənəs"
+  },
+  {
+    "name": "thereby",
+    "trans": [
+      "adv. 从而，由此"
+    ],
+    "usphone": "ˌðerˈbaɪ",
+    "ukphone": "ˌðeəˈbaɪ"
+  },
+  {
+    "name": "scope",
+    "trans": [
+      "n. 范围；机会，余地"
+    ],
+    "usphone": "skoʊp",
+    "ukphone": "skəʊp"
+  },
+  {
+    "name": "martial",
+    "trans": [
+      "adj. 武术的，格斗的；军事的，战争的"
+    ],
+    "usphone": "ˈmɑːrʃl",
+    "ukphone": "ˈmɑːʃl"
+  },
+  {
+    "name": "undertake",
+    "trans": [
+      "v. 从事，承担；承诺，保证"
+    ],
+    "usphone": "ˌʌndərˈteɪk",
+    "ukphone": "ˌʌndəˈteɪk"
+  },
+  {
+    "name": "candidate",
+    "trans": [
+      "n. 申请人，求职者；候选人；考生"
+    ],
+    "usphone": "ˈkændədeɪt",
+    "ukphone": "ˈkændɪdeɪt"
+  },
+  {
+    "name": "mathematician",
+    "trans": [
+      "n. 数学家"
+    ],
+    "usphone": "ˌmæθəməˈtɪʃn",
+    "ukphone": "ˌmæθəməˈtɪʃn"
+  },
+  {
+    "name": "barrier",
+    "trans": [
+      "n. 障碍，隔阂；栅栏，屏障"
+    ],
+    "usphone": "ˈberɪər",
+    "ukphone": "ˈbæriə(r)"
+  },
+  {
+    "name": "liable",
+    "trans": [
+      "adj. 很可能会……的；有法律责任的"
+    ],
+    "usphone": "ˈlaɪəbl",
+    "ukphone": "ˈlaɪəbl"
+  },
+  {
+    "name": "ideal",
+    "trans": [
+      "n. 理想，典范",
+      "adj. 理想的，完美的"
+    ],
+    "usphone": "aɪˈdiːəl",
+    "ukphone": "aɪˈdiːəl"
+  },
+  {
+    "name": "dean",
+    "trans": [
+      "n. （大学的）学院院长，系主任"
+    ],
+    "usphone": "diːn",
+    "ukphone": "diːn"
+  },
+  {
+    "name": "solely",
+    "trans": [
+      "adv. 仅仅，只；单独地"
+    ],
+    "usphone": "ˈsoʊlli",
+    "ukphone": "ˈsəʊlli"
+  },
+  {
+    "name": "applicant",
+    "trans": [
+      "n. 申请人"
+    ],
+    "usphone": "ˈæplɪkənt",
+    "ukphone": "ˈæplɪkənt"
+  },
+  {
+    "name": "reservoir",
+    "trans": [
+      "n. （知识等的）储藏，宝库；水库，蓄水池"
+    ],
+    "usphone": "ˈrezərvwɑːr",
+    "ukphone": "ˈrezəvwɑː(r)"
+  },
+  {
+    "name": "outstanding",
+    "trans": [
+      "adj. 杰出的，优秀的；未完成的，未偿付的"
+    ],
+    "usphone": "aʊtˈstændɪŋ",
+    "ukphone": "aʊtˈstændɪŋ"
+  },
+  {
+    "name": "stand up for",
+    "trans": [
+      "支持，维护"
+    ],
+    "usphone": "ˌstænd ˈʌp fər",
+    "ukphone": "ˌstænd ˈʌp fə(r)"
+  },
+  {
+    "name": "speculate about",
+    "trans": [
+      "猜测，推测"
+    ],
+    "usphone": "ˌspekjuleɪt əˈbaʊt",
+    "ukphone": "ˌspekjuleɪt əˈbaʊt"
+  },
+  {
+    "name": "capture sb's imagination",
+    "trans": [
+      "激发某人的想象力，引起某人的兴趣"
+    ],
+    "usphone": "ˈkæptʃər ˈsʌmbədiz ɪˌmædʒɪˈneɪʃn",
+    "ukphone": "ˈkæptʃə ˈsʌmbədiz ɪˌmædʒɪˈneɪʃn"
+  },
+  {
+    "name": "in the form of",
+    "trans": [
+      "以……的形式"
+    ],
+    "usphone": "ˌɪn ðə ˈfɔːrm əv",
+    "ukphone": "ˌɪn ðə ˈfɔːm əv"
+  },
+  {
+    "name": "a body of",
+    "trans": [
+      "大量的"
+    ],
+    "usphone": "ə ˈbɑːdi əv",
+    "ukphone": "ə ˈbɒdi əv"
+  },
+  {
+    "name": "invest ... with",
+    "trans": [
+      "使……具有；授予"
+    ],
+    "usphone": "ɪnˈvest wɪð",
+    "ukphone": "ɪnˈvest wɪð"
+  },
+  {
+    "name": "in a ... manner",
+    "trans": [
+      "以……的方式"
+    ],
+    "usphone": "ˌɪn ə ˈmænər",
+    "ukphone": "ˌɪn ə ˈmænə(r)"
+  },
+  {
+    "name": "in favor of",
+    "trans": [
+      "支持，赞同；（舍此而）选择"
+    ],
+    "usphone": "ˌɪn ˈfeɪvər əv",
+    "ukphone": "ˌɪn ˈfeɪvə(r) əv"
+  },
+  {
+    "name": "prepare sb for",
+    "trans": [
+      "使某人为……做好准备"
+    ],
+    "usphone": "prɪˌper ˈsʌmbədi fər",
+    "ukphone": "prɪˌpeə(r) ˈsʌmbədi fə(r)"
+  },
+  {
+    "name": "in the company of",
+    "trans": [
+      "在……的陪伴下，和……在一起"
+    ],
+    "usphone": "ˌɪn ðə ˈkʌmpəni əv",
+    "ukphone": "ˌɪn ðə ˈkʌmpəni əv"
+  },
+  {
+    "name": "Sigmund Freud",
+    "trans": [
+      "西格蒙德·弗洛伊德（奥地利心理学家，精神分析创始人）"
+    ],
+    "usphone": "ˌsɪɡmənd ˈfrɔɪd",
+    "ukphone": "ˌsɪɡmənd ˈfrɔɪd"
+  },
+  {
+    "name": "Bruce Lee",
+    "trans": [
+      "李小龙（武术家、演员）"
+    ],
+    "usphone": "ˌbruːs ˈliː",
+    "ukphone": "ˌbruːs ˈliː"
+  },
+  {
+    "name": "grant",
+    "trans": [
+      "v. 同意；授予",
+      "n. 拨款，补助金（take sth for granted 认为某事理所当然）"
+    ],
+    "usphone": "ɡrænt",
+    "ukphone": "ɡrɑːnt"
+  },
+  {
+    "name": "conduct",
+    "trans": [
+      "v. 进行，开展；指挥；传导",
+      "n. 行为，举止"
+    ],
+    "usphone": "kənˈdʌkt",
+    "ukphone": "kənˈdʌkt"
+  },
+  {
+    "name": "accustomed",
+    "trans": [
+      "adj. 习惯于……的；通常的"
+    ],
+    "usphone": "əˈkʌstəmd",
+    "ukphone": "əˈkʌstəmd"
+  },
+  {
+    "name": "utility",
+    "trans": [
+      "n. （水、电、煤气等）公用事业；实用，效用"
+    ],
+    "usphone": "juːˈtɪləti",
+    "ukphone": "juːˈtɪləti"
+  },
+  {
+    "name": "exaggeration",
+    "trans": [
+      "n. 夸张，夸大"
+    ],
+    "usphone": "ɪɡˌzædʒəˈreɪʃn",
+    "ukphone": "ɪɡˌzædʒəˈreɪʃn"
+  },
+  {
+    "name": "shrug",
+    "trans": [
+      "v. 耸（肩）",
+      "n. 耸肩"
+    ],
+    "usphone": "ʃrʌɡ",
+    "ukphone": "ʃrʌɡ"
+  },
+  {
+    "name": "sector",
+    "trans": [
+      "n. 领域，部门；扇形；防区"
+    ],
+    "usphone": "ˈsektər",
+    "ukphone": "ˈsektə(r)"
+  },
+  {
+    "name": "recruit",
+    "trans": [
+      "v. 招聘，招募",
+      "n. 新成员；新兵"
+    ],
+    "usphone": "rɪˈkruːt",
+    "ukphone": "rɪˈkruːt"
+  },
+  {
+    "name": "employee",
+    "trans": [
+      "n. 受雇者，雇员，雇工"
+    ],
+    "usphone": "ɪmˈplɔɪiː",
+    "ukphone": "ɪmˈplɔɪiː"
+  },
+  {
+    "name": "entrepreneur",
+    "trans": [
+      "n. 企业家"
+    ],
+    "usphone": "ˌɑːntrəprəˈnɜːr",
+    "ukphone": "ˌɒntrəprəˈnɜː(r)"
+  },
+  {
+    "name": "entrepreneurship",
+    "trans": [
+      "n. 创业，创业精神"
+    ],
+    "usphone": "ˌɑːntrəprəˈnɜːrʃɪp",
+    "ukphone": "ˌɒntrəprəˈnɜːʃɪp"
+  },
+  {
+    "name": "persevere",
+    "trans": [
+      "v. 坚持不懈"
+    ],
+    "usphone": "ˌpɜːrsəˈvɪr",
+    "ukphone": "ˌpɜːsəˈvɪə(r)"
+  },
+  {
+    "name": "persevering",
+    "trans": [
+      "adj. 坚持不懈的"
+    ],
+    "usphone": "ˌpɜːrsəˈvɪrɪŋ",
+    "ukphone": "ˌpɜːsəˈvɪərɪŋ"
+  },
+  {
+    "name": "endure",
+    "trans": [
+      "v. 忍受，忍耐；持续，持久"
+    ],
+    "usphone": "ɪnˈdʊr",
+    "ukphone": "ɪnˈdjʊə(r)"
+  },
+  {
+    "name": "internal",
+    "trans": [
+      "adj. 内心的，内在的；内部的；国内的"
+    ],
+    "usphone": "ɪnˈtɜːrnl",
+    "ukphone": "ɪnˈtɜːnl"
+  },
+  {
+    "name": "innovation",
+    "trans": [
+      "n. 新事物，新方法；创新"
+    ],
+    "usphone": "ˌɪnəˈveɪʃn",
+    "ukphone": "ˌɪnəˈveɪʃn"
+  },
+  {
+    "name": "assign",
+    "trans": [
+      "v. 分配，布置（任务等）；指派"
+    ],
+    "usphone": "əˈsaɪn",
+    "ukphone": "əˈsaɪn"
+  },
+  {
+    "name": "feature",
+    "trans": [
+      "n. （产品等的）功能，特色；特征；面貌；特写",
+      "v. 以……为特色；由……主演"
+    ],
+    "usphone": "ˈfiːtʃər",
+    "ukphone": "ˈfiːtʃə(r)"
+  },
+  {
+    "name": "invaluable",
+    "trans": [
+      "adj. 极宝贵的，非常有用的"
+    ],
+    "usphone": "ɪnˈvæljuəbl",
+    "ukphone": "ɪnˈvæljuəbl"
+  },
+  {
+    "name": "furthermore",
+    "trans": [
+      "adv. 而且，此外"
+    ],
+    "usphone": "ˈfɜːrðərmɔːr",
+    "ukphone": "ˌfɜːðəˈmɔː(r)"
+  },
+  {
+    "name": "conventional",
+    "trans": [
+      "adj. 传统的，常规的；因循守旧的"
+    ],
+    "usphone": "kənˈvenʃənl",
+    "ukphone": "kənˈvenʃənl"
+  },
+  {
+    "name": "sufficient",
+    "trans": [
+      "adj. 足够的，充分的"
+    ],
+    "usphone": "səˈfɪʃnt",
+    "ukphone": "səˈfɪʃnt"
+  },
+  {
+    "name": "shift",
+    "trans": [
+      "n. 轮班，班次；转变",
+      "v. 转移；改变"
+    ],
+    "usphone": "ʃɪft",
+    "ukphone": "ʃɪft"
+  },
+  {
+    "name": "schedule",
+    "trans": [
+      "n. 日程安排；时刻表",
+      "v. 安排，预定"
+    ],
+    "usphone": "ˈskedʒuːl",
+    "ukphone": "ˈʃedjuːl"
+  },
+  {
+    "name": "flexible",
+    "trans": [
+      "adj. 易弯曲的，灵活的"
+    ],
+    "usphone": "ˈfleksəbl",
+    "ukphone": "ˈfleksəbl"
+  },
+  {
+    "name": "vigorous",
+    "trans": [
+      "adj. 精力充沛的；有力的"
+    ],
+    "usphone": "ˈvɪɡərəs",
+    "ukphone": "ˈvɪɡərəs"
+  },
+  {
+    "name": "ethic",
+    "trans": [
+      "n. 道德准则，伦理标准"
+    ],
+    "usphone": "ˈeθɪk",
+    "ukphone": "ˈeθɪk"
+  },
+  {
+    "name": "work ethic",
+    "trans": [
+      "职业道德，敬业精神"
+    ],
+    "usphone": "ˌwɜːrk ˈeθɪk",
+    "ukphone": "ˌwɜːk ˈeθɪk"
+  },
+  {
+    "name": "parallel",
+    "trans": [
+      "v. 与……相当，比得上；与……同时发生",
+      "adj. 平行的；类似的",
+      "n. 相似之处；纬线"
+    ],
+    "usphone": "ˈperəˌlel",
+    "ukphone": "ˈpærəlel"
+  },
+  {
+    "name": "exhibit",
+    "trans": [
+      "v. 表现出，显示；展览",
+      "n. 展览品"
+    ],
+    "usphone": "ɪɡˈzɪbɪt",
+    "ukphone": "ɪɡˈzɪbɪt"
+  },
+  {
+    "name": "collective",
+    "trans": [
+      "adj. 共同的，集体的",
+      "n. 集体"
+    ],
+    "usphone": "kəˈlektɪv",
+    "ukphone": "kəˈlektɪv"
+  },
+  {
+    "name": "persistence",
+    "trans": [
+      "n. 坚持不懈，毅力；持续存在"
+    ],
+    "usphone": "pərˈsɪstəns",
+    "ukphone": "pəˈsɪstəns"
+  },
+  {
+    "name": "stunning",
+    "trans": [
+      "adj. 令人惊叹的，极好的；令人震惊的"
+    ],
+    "usphone": "ˈstʌnɪŋ",
+    "ukphone": "ˈstʌnɪŋ"
+  },
+  {
+    "name": "enhance",
+    "trans": [
+      "v. 提高，增强"
+    ],
+    "usphone": "ɪnˈhæns",
+    "ukphone": "ɪnˈhɑːns"
+  },
+  {
+    "name": "strive",
+    "trans": [
+      "v. 努力，奋斗"
+    ],
+    "usphone": "straɪv",
+    "ukphone": "straɪv"
+  },
+  {
+    "name": "stir",
+    "trans": [
+      "v. 打动，激发；搅拌；（使）微动",
+      "n. 骚动；搅拌"
+    ],
+    "usphone": "stɜːr",
+    "ukphone": "stɜː(r)"
+  },
+  {
+    "name": "functionality",
+    "trans": [
+      "n. 功能，功能性"
+    ],
+    "usphone": "ˌfʌŋkʃəˈnæləti",
+    "ukphone": "ˌfʌŋkʃəˈnæləti"
+  },
+  {
+    "name": "seamlessly",
+    "trans": [
+      "adv. 无缝地，天衣无缝地"
+    ],
+    "usphone": "ˈsiːmləsli",
+    "ukphone": "ˈsiːmləsli"
+  },
+  {
+    "name": "weave",
+    "trans": [
+      "v. 编，织；使交织；迂回行进"
+    ],
+    "usphone": "wiːv",
+    "ukphone": "wiːv"
+  },
+  {
+    "name": "fabric",
+    "trans": [
+      "n. （社会等的）结构，组织；织物，布料"
+    ],
+    "usphone": "ˈfæbrɪk",
+    "ukphone": "ˈfæbrɪk"
+  },
+  {
+    "name": "motivate",
+    "trans": [
+      "v. 激励，激发……的积极性；是……的动机"
+    ],
+    "usphone": "ˈmoʊtɪveɪt",
+    "ukphone": "ˈməʊtɪveɪt"
+  },
+  {
+    "name": "retain",
+    "trans": [
+      "v. 留住，保留，保持"
+    ],
+    "usphone": "rɪˈteɪn",
+    "ukphone": "rɪˈteɪn"
+  },
+  {
+    "name": "resourceful",
+    "trans": [
+      "adj. 足智多谋的，善于随机应变的"
+    ],
+    "usphone": "rɪˈsɔːrsfl",
+    "ukphone": "rɪˈsɔːsfl"
+  },
+  {
+    "name": "perceive",
+    "trans": [
+      "v. 意识到，察觉；认为，理解"
+    ],
+    "usphone": "pərˈsiːv",
+    "ukphone": "pəˈsiːv"
+  },
+  {
+    "name": "no exaggeration to say ...",
+    "trans": [
+      "（说……）毫不夸张"
+    ],
+    "usphone": "ˌnoʊ ɪɡzædʒəreɪʃn tə ˈseɪ",
+    "ukphone": "ˌnəʊ ɪɡzædʒəreɪʃn tə ˈseɪ"
+  },
+  {
+    "name": "have a passion for",
+    "trans": [
+      "酷爱，对……有热情"
+    ],
+    "usphone": "ˌhæv ə ˈpæʃn fər",
+    "ukphone": "ˌhæv ə ˈpæʃn fə(r)"
+  },
+  {
+    "name": "for the sake of",
+    "trans": [
+      "为了，为了……的利益"
+    ],
+    "usphone": "fər ðə ˈseɪk əv",
+    "ukphone": "fə(r) ðə ˈseɪk əv"
+  },
+  {
+    "name": "strive for",
+    "trans": [
+      "争取，为……而奋斗"
+    ],
+    "usphone": "ˈstraɪv fɔːr",
+    "ukphone": "ˈstraɪv fɔː(r)"
+  },
+  {
+    "name": "be based on",
+    "trans": [
+      "以……为基础，根据"
+    ],
+    "usphone": "ˌbiː beɪst ˈɑːn",
+    "ukphone": "ˌbiː beɪst ˈɒn"
+  },
+  {
+    "name": "tap into",
+    "trans": [
+      "利用，开发"
+    ],
+    "usphone": "ˈtæp ɪntu",
+    "ukphone": "ˈtæp ɪntuː"
+  },
+  {
+    "name": "artificial",
+    "trans": [
+      "adj. 人工的，人造的；做作的"
+    ],
+    "usphone": "ˌɑːrtɪˈfɪʃl",
+    "ukphone": "ˌɑːtɪˈfɪʃl"
+  },
+  {
+    "name": "intelligence",
+    "trans": [
+      "n. 智能；智力；情报"
+    ],
+    "usphone": "ɪnˈtelɪdʒəns",
+    "ukphone": "ɪnˈtelɪdʒəns"
+  },
+  {
+    "name": "artificial intelligence",
+    "trans": [
+      "人工智能（缩写 AI）"
+    ],
+    "usphone": "ɑːrtɪˌfɪʃl ɪnˈtelɪdʒəns",
+    "ukphone": "ɑːtɪˌfɪʃl ɪnˈtelɪdʒəns"
+  },
+  {
+    "name": "characteristic",
+    "trans": [
+      "n. 特征，特点",
+      "adj. 特有的，典型的"
+    ],
+    "usphone": "ˌkerəktəˈrɪstɪk",
+    "ukphone": "ˌkærəktəˈrɪstɪk"
+  },
+  {
+    "name": "visual",
+    "trans": [
+      "adj. 视觉的，看得见的",
+      "n. 视觉资料"
+    ],
+    "usphone": "ˈvɪʒuəl",
+    "ukphone": "ˈvɪzjʊəl"
+  },
+  {
+    "name": "idealistic",
+    "trans": [
+      "adj. 理想主义的"
+    ],
+    "usphone": "ˌaɪdiəˈlɪstɪk",
+    "ukphone": "ˌaɪdiəˈlɪstɪk"
+  },
+  {
+    "name": "maturity",
+    "trans": [
+      "n. 成熟"
+    ],
+    "usphone": "məˈtʃʊrəti",
+    "ukphone": "məˈtʃʊərəti"
+  },
+  {
+    "name": "valid",
+    "trans": [
+      "adj. 有根据的，合理的；有效的"
+    ],
+    "usphone": "ˈvælɪd",
+    "ukphone": "ˈvælɪd"
+  },
+  {
+    "name": "communicative",
+    "trans": [
+      "adj. 善于沟通的，健谈的；交际的"
+    ],
+    "usphone": "kəˈmjuːnɪkeɪtɪv",
+    "ukphone": "kəˈmjuːnɪkətɪv"
+  },
+  {
+    "name": "proof",
+    "trans": [
+      "n. 证据，证明；校样",
+      "adj. 能防……的"
+    ],
+    "usphone": "pruːf",
+    "ukphone": "pruːf"
+  },
+  {
+    "name": "illustrate",
+    "trans": [
+      "v. 说明，阐明；给（书）配插图"
+    ],
+    "usphone": "ˈɪləstreɪt",
+    "ukphone": "ˈɪləstreɪt"
+  },
+  {
+    "name": "buddy",
+    "trans": [
+      "n. 好朋友，伙伴"
+    ],
+    "usphone": "ˈbʌdi",
+    "ukphone": "ˈbʌdi"
+  },
+  {
+    "name": "evaluation",
+    "trans": [
+      "n. 评价；估计"
+    ],
+    "usphone": "ɪˌvæljuˈeɪʃn",
+    "ukphone": "ɪˌvæljuˈeɪʃn"
+  },
+  {
+    "name": "self-evaluation",
+    "trans": [
+      "n. 自我评价"
+    ],
+    "usphone": "self ɪˌvæljuˈeɪʃn",
+    "ukphone": "ˈselfi"
+  },
+  {
+    "name": "perceptive",
+    "trans": [
+      "adj. 有洞察力的，观察敏锐的；知觉的"
+    ],
+    "usphone": "pərˈseptɪv",
+    "ukphone": "pəˈseptɪv"
+  },
+  {
+    "name": "capability",
+    "trans": [
+      "n. 能力，才能；性能"
+    ],
+    "usphone": "ˌkeɪpəˈbɪləti",
+    "ukphone": "ˌkeɪpəˈbɪləti"
+  },
+  {
+    "name": "renew",
+    "trans": [
+      "v. 重新开始，恢复；更新；延长……的有效期"
+    ],
+    "usphone": "rɪˈnuː",
+    "ukphone": "rɪˈnjuː"
+  },
+  {
+    "name": "kindling",
+    "trans": [
+      "n. 引火柴，引火物"
+    ],
+    "usphone": "ˈkɪndlɪŋ",
+    "ukphone": "ˈkɪndlɪŋ"
+  },
+  {
+    "name": "offend",
+    "trans": [
+      "v. 冒犯，得罪；违反"
+    ],
+    "usphone": "əˈfend",
+    "ukphone": "əˈfend"
+  },
+  {
+    "name": "offended",
+    "trans": [
+      "adj. 感到被冒犯的，生气的"
+    ],
+    "usphone": "əˈfendɪd",
+    "ukphone": "əˈfendɪd"
+  },
+  {
+    "name": "individualism",
+    "trans": [
+      "n. 个人主义；个性"
+    ],
+    "usphone": "ˌɪndɪˈvɪdʒuəlɪzəm",
+    "ukphone": "ˌɪndɪˈvɪdʒuəlɪzəm"
+  },
+  {
+    "name": "condemn",
+    "trans": [
+      "v. 谴责，指责；判……刑，宣告……有罪"
+    ],
+    "usphone": "kənˈdem",
+    "ukphone": "kənˈdem"
+  },
+  {
+    "name": "infer",
+    "trans": [
+      "v. 推断，推论"
+    ],
+    "usphone": "ɪnˈfɜːr",
+    "ukphone": "ɪnˈfɜː(r)"
+  },
+  {
+    "name": "entree",
+    "trans": [
+      "n. （美式）主菜；准入权"
+    ],
+    "usphone": "ˈɑːntreɪ",
+    "ukphone": "ˈɒntreɪ"
+  },
+  {
+    "name": "consequently",
+    "trans": [
+      "adv. 因此，因而，所以"
+    ],
+    "usphone": "ˈkɑːnsɪkwentli",
+    "ukphone": "ˈkɒnsɪkwəntli"
+  },
+  {
+    "name": "cater",
+    "trans": [
+      "v. 承办酒席，提供饮食；满足需要，迎合"
+    ],
+    "usphone": "ˈkeɪtər",
+    "ukphone": "ˈkeɪtə(r)"
+  },
+  {
+    "name": "caterer",
+    "trans": [
+      "n. 承办酒席的人（或公司）"
+    ],
+    "usphone": "ˈkeɪtərər",
+    "ukphone": "ˈkeɪtərə(r)"
+  },
+  {
+    "name": "episode",
+    "trans": [
+      "n. 一段经历，插曲；（连续剧的）一集"
+    ],
+    "usphone": "ˈepɪsoʊd",
+    "ukphone": "ˈepɪsəʊd"
+  },
+  {
+    "name": "incidental",
+    "trans": [
+      "adj. 偶然的；附带的，次要的"
+    ],
+    "usphone": "ˌɪnsɪˈdentl",
+    "ukphone": "ˌɪnsɪˈdentl"
+  },
+  {
+    "name": "impulsive",
+    "trans": [
+      "adj. 冲动的"
+    ],
+    "usphone": "ɪmˈpʌlsɪv",
+    "ukphone": "ɪmˈpʌlsɪv"
+  },
+  {
+    "name": "scale",
+    "trans": [
+      "n. 规模；等级；刻度；比例；天平，磅秤；鱼鳞",
+      "v. 攀登"
+    ],
+    "usphone": "skeɪl",
+    "ukphone": "skeɪl"
+  },
+  {
+    "name": "ironically",
+    "trans": [
+      "adv. 具有讽刺意味的是；讽刺地"
+    ],
+    "usphone": "aɪˈrɑːnɪkli",
+    "ukphone": "aɪˈrɒnɪkli"
+  },
+  {
+    "name": "discrimination",
+    "trans": [
+      "n. 歧视；辨别力"
+    ],
+    "usphone": "dɪˌskrɪmɪˈneɪʃn",
+    "ukphone": "dɪˌskrɪmɪˈneɪʃn"
+  },
+  {
+    "name": "implement",
+    "trans": [
+      "v. 实施，执行",
+      "n. 工具，器具"
+    ],
+    "usphone": "ˈɪmplɪment",
+    "ukphone": "ˈɪmplɪment"
+  },
+  {
+    "name": "somehow",
+    "trans": [
+      "adv. 由于某种原因，不知怎么的；以某种方式"
+    ],
+    "usphone": "ˈsʌmhaʊ",
+    "ukphone": "ˈsʌmhaʊ"
+  },
+  {
+    "name": "elevation",
+    "trans": [
+      "n. 升高，加剧；海拔；高地"
+    ],
+    "usphone": "ˌelɪˈveɪʃn",
+    "ukphone": "ˌelɪˈveɪʃn"
+  },
+  {
+    "name": "automatic",
+    "trans": [
+      "adj. 自然而然的，必然的；自动的；无意识的"
+    ],
+    "usphone": "ˌɔːtəˈmætɪk",
+    "ukphone": "ˌɔːtəˈmætɪk"
+  },
+  {
+    "name": "whereas",
+    "trans": [
+      "conj. 然而，但是，尽管"
+    ],
+    "usphone": "ˌwerˈæz",
+    "ukphone": "ˌweərˈæz"
+  },
+  {
+    "name": "influential",
+    "trans": [
+      "adj. 有影响力的"
+    ],
+    "usphone": "ˌɪnfluˈenʃl",
+    "ukphone": "ˌɪnfluˈenʃl"
+  },
+  {
+    "name": "merit",
+    "trans": [
+      "n. 优点，价值；功绩",
+      "v. 值得"
+    ],
+    "usphone": "ˈmerɪt",
+    "ukphone": "ˈmerɪt"
+  },
+  {
+    "name": "inspirational",
+    "trans": [
+      "adj. 鼓舞人心的，给予灵感的"
+    ],
+    "usphone": "ˌɪnspəˈreɪʃənl",
+    "ukphone": "ˌɪnspəˈreɪʃənl"
+  },
+  {
+    "name": "demonstrate",
+    "trans": [
+      "v. 表现，表露；证明；示范；示威"
+    ],
+    "usphone": "ˈdemənstreɪt",
+    "ukphone": "ˈdemənstreɪt"
+  },
+  {
+    "name": "networking",
+    "trans": [
+      "n. 人际关系网的建立；联网"
+    ],
+    "usphone": "ˈnetwɜːrkɪŋ",
+    "ukphone": "ˈnetwɜːkɪŋ"
+  },
+  {
+    "name": "excel",
+    "trans": [
+      "v. 突出，擅长；胜过"
+    ],
+    "usphone": "ɪkˈsel",
+    "ukphone": "ɪkˈsel"
+  },
+  {
+    "name": "be gifted with",
+    "trans": [
+      "天生具有（某种才能）"
+    ],
+    "usphone": "ˌbiː ɡɪftɪd ˈwɪð",
+    "ukphone": "ˌbiː ɡɪftɪd ˈwɪð"
+  },
+  {
+    "name": "be crazy about",
+    "trans": [
+      "对……着迷，热衷于"
+    ],
+    "usphone": "ˌbiː kreɪzi əˈbaʊt",
+    "ukphone": "ˌbiː kreɪzi əˈbaʊt"
+  },
+  {
+    "name": "be amazed at",
+    "trans": [
+      "对……感到惊奇"
+    ],
+    "usphone": "ˌbiː əˈmeɪzd ət",
+    "ukphone": "ˌbiː əˈmeɪzd ət"
+  },
+  {
+    "name": "whisper sth in one's ear",
+    "trans": [
+      "在某人耳边低声说某事"
+    ],
+    "usphone": "ˌwɪspər sʌmθɪŋ ɪn wʌnz ˈɪr",
+    "ukphone": "ˌwɪspə(r) sʌmθɪŋ ɪn wʌnz ˈɪə(r)"
+  },
+  {
+    "name": "be illustrative of",
+    "trans": [
+      "说明，是……的例证"
+    ],
+    "usphone": "ˌbiː ɪˈlʌstrətɪv əv",
+    "ukphone": "ˌbiː ˈɪləstrətɪv əv"
+  },
+  {
+    "name": "run out",
+    "trans": [
+      "用完；到期；跑出去"
+    ],
+    "usphone": "ˌrʌn ˈaʊt",
+    "ukphone": "ˌrʌn ˈaʊt"
+  },
+  {
+    "name": "run out of",
+    "trans": [
+      "用完，耗尽"
+    ],
+    "usphone": "ˌrʌn ˈaʊt əv",
+    "ukphone": "ˌrʌn ˈaʊt əv"
+  },
+  {
+    "name": "miss out on",
+    "trans": [
+      "错过，失去（机会等）"
+    ],
+    "usphone": "ˌmɪs aʊt ˈɑːn",
+    "ukphone": "ˌmɪs aʊt ˈɒn"
+  },
+  {
+    "name": "on a large scale",
+    "trans": [
+      "大规模地"
+    ],
+    "usphone": "ˌɑːn ə lɑːrdʒ ˈskeɪl",
+    "ukphone": "ˌɒn ə lɑːdʒ ˈskeɪl"
+  },
+  {
+    "name": "be depicted as",
+    "trans": [
+      "被描绘成"
+    ],
+    "usphone": "bi dɪˈpɪktɪd əz",
+    "ukphone": "bi dɪˈpɪktɪd əz"
+  },
+  {
+    "name": "strategic",
+    "trans": [
+      "adj. 战略的，战略性的；关键的"
+    ],
+    "usphone": "strəˈtiːdʒɪk",
+    "ukphone": "strəˈtiːdʒɪk"
+  },
+  {
+    "name": "anniversary",
+    "trans": [
+      "n. 周年纪念（日）"
+    ],
+    "usphone": "ˌænɪˈvɜːrsəri",
+    "ukphone": "ˌænɪˈvɜːsəri"
+  },
+  {
+    "name": "series",
+    "trans": [
+      "n. 一系列，连续；（影视）系列节目"
+    ],
+    "usphone": "ˈsɪriːz",
+    "ukphone": "ˈsɪəriːz"
+  },
+  {
+    "name": "geophysicist",
+    "trans": [
+      "n. 地球物理学家"
+    ],
+    "usphone": "ˌdʒiːoʊˈfɪzɪsɪst",
+    "ukphone": "ˌdʒiːəʊˈfɪzɪsɪst"
+  },
+  {
+    "name": "geophysics",
+    "trans": [
+      "n. 地球物理学"
+    ],
+    "usphone": "ˌdʒiːoʊˈfɪzɪks",
+    "ukphone": "ˌdʒiːəʊˈfɪzɪks"
+  },
+  {
+    "name": "geological",
+    "trans": [
+      "adj. 地质的，地质学的"
+    ],
+    "usphone": "ˌdʒiːəˈlɑːdʒɪkl",
+    "ukphone": "ˌdʒiːəˈlɒdʒɪkl"
+  },
+  {
+    "name": "geology",
+    "trans": [
+      "n. 地质学；地质状况"
+    ],
+    "usphone": "dʒiˈɑːlədʒi",
+    "ukphone": "dʒiˈɒlədʒi"
+  },
+  {
+    "name": "undergraduate",
+    "trans": [
+      "n. 本科生"
+    ],
+    "usphone": "ˌʌndərˈɡrædʒuət",
+    "ukphone": "ˌʌndəˈɡrædʒuət"
+  },
+  {
+    "name": "rejuvenate",
+    "trans": [
+      "v. 使复兴，使恢复活力；使年轻"
+    ],
+    "usphone": "rɪˈdʒuːvəneɪt",
+    "ukphone": "rɪˈdʒuːvəneɪt"
+  },
+  {
+    "name": "alma mater",
+    "trans": [
+      "母校"
+    ],
+    "usphone": "ˌælmə ˈmɑːtər",
+    "ukphone": "ˌælmə ˈmɑːtə"
+  },
+  {
+    "name": "seminar",
+    "trans": [
+      "n. （大学的）研讨课，研讨会"
+    ],
+    "usphone": "ˈsemɪnɑːr",
+    "ukphone": "ˈsemɪnɑː(r)"
+  },
+  {
+    "name": "random",
+    "trans": [
+      "adj. 任意的，随机的"
+    ],
+    "usphone": "ˈrændəm",
+    "ukphone": "ˈrændəm"
+  },
+  {
+    "name": "entrust",
+    "trans": [
+      "v. 委托，托付"
+    ],
+    "usphone": "ɪnˈtrʌst",
+    "ukphone": "ɪnˈtrʌst"
+  },
+  {
+    "name": "discipline",
+    "trans": [
+      "n. 学科；纪律；训练",
+      "v. 训练；惩罚"
+    ],
+    "usphone": "ˈdɪsəplɪn",
+    "ukphone": "ˈdɪsəplɪn"
+  },
+  {
+    "name": "multidiscipline",
+    "trans": [
+      "n. 多学科"
+    ],
+    "usphone": "ˌmʌltiˈdɪsəplɪn",
+    "ukphone": "ˌmʌltiˈdɪsəplɪn"
+  },
+  {
+    "name": "crust",
+    "trans": [
+      "n. 地壳；面包皮；硬外壳"
+    ],
+    "usphone": "krʌst",
+    "ukphone": "krʌst"
+  },
+  {
+    "name": "maximize",
+    "trans": [
+      "v. 使最大化，充分利用"
+    ],
+    "usphone": "ˈmæksɪmaɪz",
+    "ukphone": "ˈmæksɪmaɪz"
+  },
+  {
+    "name": "typical",
+    "trans": [
+      "adj. 典型的，代表性的"
+    ],
+    "usphone": "ˈtɪpɪkl",
+    "ukphone": "ˈtɪpɪkl"
+  },
+  {
+    "name": "typically",
+    "trans": [
+      "adv. 通常，一般；典型地"
+    ],
+    "usphone": "ˈtɪpɪkli",
+    "ukphone": "ˈtɪpɪkli"
+  },
+  {
+    "name": "workaholic",
+    "trans": [
+      "n. 工作狂"
+    ],
+    "usphone": "ˌwɜːrkəˈhɑːlɪk",
+    "ukphone": "ˌwɜːkəˈhɒlɪk"
+  },
+  {
+    "name": "lunatic",
+    "trans": [
+      "n. 疯子，狂人",
+      "adj. 疯狂的，愚蠢的"
+    ],
+    "usphone": "ˈluːnətɪk",
+    "ukphone": "ˈluːnətɪk"
+  },
+  {
+    "name": "explicit",
+    "trans": [
+      "adj. 明确的，直言的；露骨的"
+    ],
+    "usphone": "ɪkˈsplɪsɪt",
+    "ukphone": "ɪkˈsplɪsɪt"
+  },
+  {
+    "name": "resound",
+    "trans": [
+      "v. 回响，回荡"
+    ],
+    "usphone": "rɪˈzaʊnd",
+    "ukphone": "rɪˈzaʊnd"
+  },
+  {
+    "name": "urgent",
+    "trans": [
+      "adj. 紧急的，急迫的"
+    ],
+    "usphone": "ˈɜːrdʒənt",
+    "ukphone": "ˈɜːdʒənt"
+  },
+  {
+    "name": "doctoral",
+    "trans": [
+      "adj. 博士的，博士学位的"
+    ],
+    "usphone": "ˈdɑːktərəl",
+    "ukphone": "ˈdɒktərəl"
+  },
+  {
+    "name": "gap",
+    "trans": [
+      "n. 差距；缺口；间隔"
+    ],
+    "usphone": "ɡæp",
+    "ukphone": "ɡæp"
+  },
+  {
+    "name": "survey",
+    "trans": [
+      "n. 勘测，测量；调查",
+      "v. 调查；勘测；审视"
+    ],
+    "usphone": "ˈsɜːrveɪ",
+    "ukphone": "ˈsɜːveɪ"
+  },
+  {
+    "name": "faint",
+    "trans": [
+      "v. 晕倒，昏厥",
+      "adj. 微弱的，模糊的",
+      "n. 昏厥"
+    ],
+    "usphone": "feɪnt",
+    "ukphone": "feɪnt"
+  },
+  {
+    "name": "tumor",
+    "trans": [
+      "n. 肿瘤（英式拼写 tumour）"
+    ],
+    "usphone": "ˈtuːmər",
+    "ukphone": "ˈtjuːmə(r)"
+  },
+  {
+    "name": "liver",
+    "trans": [
+      "n. 肝"
+    ],
+    "usphone": "ˈlɪvər",
+    "ukphone": "ˈlɪvə(r)"
+  },
+  {
+    "name": "resolute",
+    "trans": [
+      "adj. 坚决的，坚定的"
+    ],
+    "usphone": "ˈrezəluːt",
+    "ukphone": "ˈrezəluːt"
+  },
+  {
+    "name": "resolutely",
+    "trans": [
+      "adv. 坚决地，毅然"
+    ],
+    "usphone": "ˈrezəluːtli",
+    "ukphone": "ˈrezəluːtli"
+  },
+  {
+    "name": "chase",
+    "trans": [
+      "v. 追求；追逐，追赶",
+      "n. 追赶；追求"
+    ],
+    "usphone": "tʃeɪs",
+    "ukphone": "tʃeɪs"
+  },
+  {
+    "name": "patriotism",
+    "trans": [
+      "n. 爱国主义，爱国精神"
+    ],
+    "usphone": "ˈpeɪtriətɪzəm",
+    "ukphone": "ˈpeɪtriətɪzəm"
+  },
+  {
+    "name": "embed",
+    "trans": [
+      "v. 使深深扎根于；把……嵌入"
+    ],
+    "usphone": "ɪmˈbed",
+    "ukphone": "ɪmˈbed"
+  },
+  {
+    "name": "fulfill",
+    "trans": [
+      "v. 实现；履行；满足（英式拼写 fulfil）"
+    ],
+    "usphone": "fʊlˈfɪl",
+    "ukphone": "fʊlˈfɪl"
+  },
+  {
+    "name": "exceptional",
+    "trans": [
+      "adj. 杰出的，非凡的；例外的"
+    ],
+    "usphone": "ɪkˈsepʃənl",
+    "ukphone": "ɪkˈsepʃənl"
+  },
+  {
+    "name": "catch one's eye",
+    "trans": [
+      "引起某人的注意"
+    ],
+    "usphone": "ˌkætʃ wʌnz ˈaɪ",
+    "ukphone": "ˌkætʃ wʌnz ˈaɪ"
+  },
+  {
+    "name": "pass sth down",
+    "trans": [
+      "把某物传下来，流传"
+    ],
+    "usphone": "ˌpæs sʌmθɪŋ ˈdaʊn",
+    "ukphone": "ˌpɑːs sʌmθɪŋ ˈdaʊn"
+  },
+  {
+    "name": "be admitted to",
+    "trans": [
+      "被……录取；获准进入"
+    ],
+    "usphone": "bi ədˈmɪtɪd tə",
+    "ukphone": "bi ədˈmɪtɪd tə"
+  },
+  {
+    "name": "stay on",
+    "trans": [
+      "留下来，继续留任"
+    ],
+    "usphone": "ˌsteɪ ˈɑːn",
+    "ukphone": "ˌsteɪ ˈɒn"
+  },
+  {
+    "name": "remain committed to",
+    "trans": [
+      "始终致力于"
+    ],
+    "usphone": "rɪˌmeɪn kəˈmɪtɪd tə",
+    "ukphone": "rɪˌmeɪn kəˈmɪtɪd tə"
+  },
+  {
+    "name": "be entrusted to do sth",
+    "trans": [
+      "受托做某事"
+    ],
+    "usphone": "bi ɪnˈtrʌstɪd tə duː ˈsʌmθɪŋ",
+    "ukphone": "bi ɪnˈtrʌstɪd tə duː ˈsʌmθɪŋ"
+  },
+  {
+    "name": "hole up",
+    "trans": [
+      "躲藏，（闭门）待在"
+    ],
+    "usphone": "ˌhoʊl ˈʌp",
+    "ukphone": "ˌhəʊl ˈʌp"
+  },
+  {
+    "name": "race against time",
+    "trans": [
+      "争分夺秒，与时间赛跑"
+    ],
+    "usphone": "ˌreɪs əɡenst ˈtaɪm",
+    "ukphone": "ˌreɪs əɡenst ˈtaɪm"
+  },
+  {
+    "name": "in urgent need of",
+    "trans": [
+      "急需"
+    ],
+    "usphone": "ˌɪn ɜːrdʒənt ˈniːd əv",
+    "ukphone": "ˌɪn ɜːdʒənt ˈniːd əv"
+  },
+  {
+    "name": "pay off",
+    "trans": [
+      "取得成功，有回报；还清（债务）"
+    ],
+    "usphone": "ˌpeɪ ˈɔːf",
+    "ukphone": "ˌpeɪ ˈɒf"
+  },
+  {
+    "name": "miss the key window for",
+    "trans": [
+      "错过……的关键时机"
+    ],
+    "usphone": "ˌmɪs ðə kiː ˈwɪndoʊ fər",
+    "ukphone": "ˌmɪs ðə kiː ˈwɪndəʊ fə(r)"
+  },
+  {
+    "name": "be embedded in",
+    "trans": [
+      "深深植根于；嵌入"
+    ],
+    "usphone": "ˌbiː ɪmbedɪd ˈɪn",
+    "ukphone": "ˌbiː ɪmbedɪd ˈɪn"
+  },
+  {
+    "name": "phase",
+    "trans": [
+      "n. 阶段；方面；相，相位"
+    ],
+    "usphone": "feɪz",
+    "ukphone": "feɪz"
+  },
+  {
+    "name": "label",
+    "trans": [
+      "v. 把……称为；贴标签于",
+      "n. 标签"
+    ],
+    "usphone": "ˈleɪbl",
+    "ukphone": "ˈleɪbl"
+  },
+  {
+    "name": "adolescence",
+    "trans": [
+      "n. 青春期"
+    ],
+    "usphone": "ˌædəˈlesns",
+    "ukphone": "ˌædəˈlesns"
+  },
+  {
+    "name": "infant",
+    "trans": [
+      "adj. 婴儿的；幼稚的",
+      "n. 婴儿"
+    ],
+    "usphone": "ˈɪnfənt",
+    "ukphone": "ˈɪnfənt"
+  },
+  {
+    "name": "infancy",
+    "trans": [
+      "n. 婴儿期；初期"
+    ],
+    "usphone": "ˈɪnfənsi",
+    "ukphone": "ˈɪnfənsi"
+  },
+  {
+    "name": "peculiar",
+    "trans": [
+      "adj. 特有的；奇怪的，古怪的"
+    ],
+    "usphone": "pəˈkjuːljər",
+    "ukphone": "pɪˈkjuːliə(r)"
+  },
+  {
+    "name": "acquaint",
+    "trans": [
+      "v. 使了解，使熟悉；使认识"
+    ],
+    "usphone": "əˈkweɪnt",
+    "ukphone": "əˈkweɪnt"
+  },
+  {
+    "name": "previous",
+    "trans": [
+      "adj. 先的，前的；以前的"
+    ],
+    "usphone": "ˈpriːviəs",
+    "ukphone": "ˈpriːviəs"
+  },
+  {
+    "name": "norm",
+    "trans": [
+      "n. 常态；规范，准则"
+    ],
+    "usphone": "nɔːrm",
+    "ukphone": "nɔːm"
+  },
+  {
+    "name": "induction",
+    "trans": [
+      "n. （正式的）进入，入职；归纳；感应"
+    ],
+    "usphone": "ɪnˈdʌkʃn",
+    "ukphone": "ɪnˈdʌkʃn"
+  },
+  {
+    "name": "sensible",
+    "trans": [
+      "adj. 合理的，明智的；切合实际的"
+    ],
+    "usphone": "ˈsensəbl",
+    "ukphone": "ˈsensəbl"
+  },
+  {
+    "name": "equivalent",
+    "trans": [
+      "adj. 相等的，相当的",
+      "n. 相等物，对应物"
+    ],
+    "usphone": "ɪˈkwɪvələnt",
+    "ukphone": "ɪˈkwɪvələnt"
+  },
+  {
+    "name": "radical",
+    "trans": [
+      "adj. 根本的，彻底的；激进的",
+      "n. 激进分子"
+    ],
+    "usphone": "ˈrædɪkl",
+    "ukphone": "ˈrædɪkl"
+  },
+  {
+    "name": "quit",
+    "trans": [
+      "v. 辞（职），离开；停止，放弃"
+    ],
+    "usphone": "kwɪt",
+    "ukphone": "kwɪt"
+  },
+  {
+    "name": "spouse",
+    "trans": [
+      "n. 配偶"
+    ],
+    "usphone": "spaʊs",
+    "ukphone": "spaʊs"
+  },
+  {
+    "name": "stability",
+    "trans": [
+      "n. 稳定，稳固"
+    ],
+    "usphone": "stəˈbɪləti",
+    "ukphone": "stəˈbɪləti"
+  },
+  {
+    "name": "static",
+    "trans": [
+      "adj. 静的，静态的；静止的，停滞的",
+      "n. 静电"
+    ],
+    "usphone": "ˈstætɪk",
+    "ukphone": "ˈstætɪk"
+  },
+  {
+    "name": "proportion",
+    "trans": [
+      "n. 比例；部分，份儿；均衡，相称"
+    ],
+    "usphone": "prəˈpɔːrʃn",
+    "ukphone": "prəˈpɔːʃn"
+  },
+  {
+    "name": "saddle",
+    "trans": [
+      "v. 使承担（重任或债务）；给（马）装鞍",
+      "n. 马鞍，车座"
+    ],
+    "usphone": "ˈsædl",
+    "ukphone": "ˈsædl"
+  },
+  {
+    "name": "heir",
+    "trans": [
+      "n. 继承人"
+    ],
+    "usphone": "er",
+    "ukphone": "eə(r)"
+  },
+  {
+    "name": "resent",
+    "trans": [
+      "v. 怨恨，对……感到愤恨"
+    ],
+    "usphone": "rɪˈzent",
+    "ukphone": "rɪˈzent"
+  },
+  {
+    "name": "fluid",
+    "trans": [
+      "adj. 不稳定的，易变的；流动的",
+      "n. 液体，流体"
+    ],
+    "usphone": "ˈfluːɪd",
+    "ukphone": "ˈfluːɪd"
+  },
+  {
+    "name": "allowance",
+    "trans": [
+      "n. 津贴，补贴；（美式）零用钱；体谅"
+    ],
+    "usphone": "əˈlaʊəns",
+    "ukphone": "əˈlaʊəns"
+  },
+  {
+    "name": "transition",
+    "trans": [
+      "n. 过渡，转变"
+    ],
+    "usphone": "trænˈzɪʃn",
+    "ukphone": "trænˈzɪʃn"
+  },
+  {
+    "name": "predict",
+    "trans": [
+      "v. 预言，预测"
+    ],
+    "usphone": "prɪˈdɪkt",
+    "ukphone": "prɪˈdɪkt"
+  },
+  {
+    "name": "guideline",
+    "trans": [
+      "n. 指导方针，准则"
+    ],
+    "usphone": "ˈɡaɪdlaɪn",
+    "ukphone": "ˈɡaɪdlaɪn"
+  },
+  {
+    "name": "permanent",
+    "trans": [
+      "adj. 永久的，固定的"
+    ],
+    "usphone": "ˈpɜːrmənənt",
+    "ukphone": "ˈpɜːmənənt"
+  },
+  {
+    "name": "status",
+    "trans": [
+      "n. 地位，身份；状况"
+    ],
+    "usphone": "ˈsteɪtəs",
+    "ukphone": "ˈsteɪtəs"
+  },
+  {
+    "name": "conjunction",
+    "trans": [
+      "n. 结合，同时发生；连词"
+    ],
+    "usphone": "kənˈdʒʌŋkʃn",
+    "ukphone": "kənˈdʒʌŋkʃn"
+  },
+  {
+    "name": "incentive",
+    "trans": [
+      "n. 激励，动力"
+    ],
+    "usphone": "ɪnˈsentɪv",
+    "ukphone": "ɪnˈsentɪv"
+  },
+  {
+    "name": "completion",
+    "trans": [
+      "n. 完成，结束"
+    ],
+    "usphone": "kəmˈpliːʃn",
+    "ukphone": "kəmˈpliːʃn"
+  },
+  {
+    "name": "representation",
+    "trans": [
+      "n. 代表，代表权；表现，描绘"
+    ],
+    "usphone": "ˌreprɪzenˈteɪʃn",
+    "ukphone": "ˌreprɪzenˈteɪʃn"
+  },
+  {
+    "name": "implicit",
+    "trans": [
+      "adj. 含蓄的，不明说的；内含的；绝对的"
+    ],
+    "usphone": "ɪmˈplɪsɪt",
+    "ukphone": "ɪmˈplɪsɪt"
+  },
+  {
+    "name": "autonomous",
+    "trans": [
+      "adj. 独立自主的；自治的"
+    ],
+    "usphone": "ɔːˈtɑːnəməs",
+    "ukphone": "ɔːˈtɒnəməs"
+  },
+  {
+    "name": "contemporary",
+    "trans": [
+      "adj. 当代的；同时代的",
+      "n. 同代人"
+    ],
+    "usphone": "kənˈtempəreri",
+    "ukphone": "kənˈtemprəri"
+  },
+  {
+    "name": "witness",
+    "trans": [
+      "v. 见证，经历；目击",
+      "n. 目击者，证人"
+    ],
+    "usphone": "ˈwɪtnəs",
+    "ukphone": "ˈwɪtnəs"
+  },
+  {
+    "name": "deceive",
+    "trans": [
+      "v. 欺骗，蒙蔽，行骗"
+    ],
+    "usphone": "dɪˈsiːv",
+    "ukphone": "dɪˈsiːv"
+  },
+  {
+    "name": "resume",
+    "trans": [
+      "v. 重新开始，继续"
+    ],
+    "usphone": "rɪˈzuːm",
+    "ukphone": "rɪˈzjuːm"
+  },
+  {
+    "name": "reinforce",
+    "trans": [
+      "v. 加强，强化；增援"
+    ],
+    "usphone": "ˌriːɪnˈfɔːrs",
+    "ukphone": "ˌriːɪnˈfɔːs"
+  },
+  {
+    "name": "take a break from",
+    "trans": [
+      "从……中抽身休息"
+    ],
+    "usphone": "ˌteɪk ə ˈbreɪk frəm",
+    "ukphone": "ˌteɪk ə ˈbreɪk frəm"
+  },
+  {
+    "name": "return to",
+    "trans": [
+      "回到；恢复（原来的状态）"
+    ],
+    "usphone": "rɪˈtɜːrn tuː",
+    "ukphone": "rɪˈtɜːn tuː"
+  },
+  {
+    "name": "saddle sb with",
+    "trans": [
+      "使某人承担（重任或债务）"
+    ],
+    "usphone": "ˌsædl sʌmbədi ˈwɪð",
+    "ukphone": "ˌsædl sʌmbədi ˈwɪð"
+  },
+  {
+    "name": "keep a distance from",
+    "trans": [
+      "与……保持距离"
+    ],
+    "usphone": "ˌkiːp ə ˈdɪstəns frəm",
+    "ukphone": "ˌkiːp ə ˈdɪstəns frəm"
+  },
+  {
+    "name": "run away from",
+    "trans": [
+      "逃避；逃离"
+    ],
+    "usphone": "ˌrʌn əˈweɪ frəm",
+    "ukphone": "ˌrʌn əˈweɪ frəm"
+  },
+  {
+    "name": "make allowances for",
+    "trans": [
+      "体谅，考虑到"
+    ],
+    "usphone": "meɪk əˈlaʊənsɪz fər",
+    "ukphone": "meɪk əˈlaʊənsɪz fə"
+  },
+  {
+    "name": "give way to",
+    "trans": [
+      "被……取代；屈服于"
+    ],
+    "usphone": "ˌɡɪv ˈweɪ tə",
+    "ukphone": "ˌɡɪv ˈweɪ tə"
+  },
+  {
+    "name": "have an effect on",
+    "trans": [
+      "对……有影响"
+    ],
+    "usphone": "ˌhæv ən ɪfekt ˈɑːn",
+    "ukphone": "ˌhæv ən ɪfekt ˈɒn"
+  },
+  {
+    "name": "deceive sb into",
+    "trans": [
+      "欺骗某人（做某事）"
+    ],
+    "usphone": "dɪˌsiːv sʌmbədi ˈɪntu",
+    "ukphone": "dɪˌsiːv sʌmbədi ˈɪntuː"
+  },
+  {
+    "name": "back off",
+    "trans": [
+      "退让，不再干涉；后退"
+    ],
+    "usphone": "ˌbæk ˈɔːf",
+    "ukphone": "ˌbæk ˈɒf"
+  },
+  {
+    "name": "wonder at",
+    "trans": [
+      "对……感到惊奇"
+    ],
+    "usphone": "ˈwʌndər æt",
+    "ukphone": "ˈwʌndə(r) æt"
+  },
+  {
+    "name": "dilemma",
+    "trans": [
+      "n. （进退两难的）困境，窘境"
+    ],
+    "usphone": "dɪˈlemə",
+    "ukphone": "dɪˈlemə"
+  },
+  {
+    "name": "manipulate",
+    "trans": [
+      "v. 操纵，控制；操作"
+    ],
+    "usphone": "məˈnɪpjuleɪt",
+    "ukphone": "məˈnɪpjuleɪt"
+  },
+  {
+    "name": "defy",
+    "trans": [
+      "v. 有悖于；违抗，蔑视；使（描述等）几乎不可能"
+    ],
+    "usphone": "dɪˈfaɪ",
+    "ukphone": "dɪˈfaɪ"
+  },
+  {
+    "name": "recession",
+    "trans": [
+      "n. 衰退，衰退期"
+    ],
+    "usphone": "rɪˈseʃn",
+    "ukphone": "rɪˈseʃn"
+  },
+  {
+    "name": "grave",
+    "trans": [
+      "adj. 严重的；严肃的",
+      "n. 坟墓"
+    ],
+    "usphone": "ɡreɪv",
+    "ukphone": "ɡreɪv"
+  },
+  {
+    "name": "penalty",
+    "trans": [
+      "n. 罚款，罚金；处罚；（球赛的）罚球"
+    ],
+    "usphone": "ˈpenəlti",
+    "ukphone": "ˈpenəlti"
+  },
+  {
+    "name": "charming",
+    "trans": [
+      "adj. 迷人的，讨人喜欢的"
+    ],
+    "usphone": "ˈtʃɑːrmɪŋ",
+    "ukphone": "ˈtʃɑːmɪŋ"
+  },
+  {
+    "name": "tone",
+    "trans": [
+      "n. 声调；语气；（颜色的）色调"
+    ],
+    "usphone": "toʊn",
+    "ukphone": "təʊn"
+  },
+  {
+    "name": "odds",
+    "trans": [
+      "n. 可能性，几率；（at odds 不一致，有矛盾）"
+    ],
+    "usphone": "ɑːdz",
+    "ukphone": "ɒdz"
+  },
+  {
+    "name": "permissive",
+    "trans": [
+      "adj. 放任的，纵容的，宽容的"
+    ],
+    "usphone": "pərˈmɪsɪv",
+    "ukphone": "pəˈmɪsɪv"
+  },
+  {
+    "name": "perspective",
+    "trans": [
+      "n. 观点，视角；远景；透视法"
+    ],
+    "usphone": "pərˈspektɪv",
+    "ukphone": "pəˈspektɪv"
+  },
+  {
+    "name": "upright",
+    "trans": [
+      "adj. 正直的，诚实的；直立的",
+      "adv. 挺直着"
+    ],
+    "usphone": "ˈʌpraɪt",
+    "ukphone": "ˈʌpraɪt"
+  },
+  {
+    "name": "urge",
+    "trans": [
+      "v. 敦促，力劝；驱策",
+      "n. 强烈的欲望，冲动"
+    ],
+    "usphone": "ɜːrdʒ",
+    "ukphone": "ɜːdʒ"
+  },
+  {
+    "name": "suspend",
+    "trans": [
+      "v. 暂缓，暂停；悬挂；使停职（停学）"
+    ],
+    "usphone": "səˈspend",
+    "ukphone": "səˈspend"
+  },
+  {
+    "name": "luxury",
+    "trans": [
+      "n. 奢侈；奢侈品"
+    ],
+    "usphone": "ˈlʌkʃəri",
+    "ukphone": "ˈlʌkʃəri"
+  },
+  {
+    "name": "appetite",
+    "trans": [
+      "n. 欲望；食欲，胃口"
+    ],
+    "usphone": "ˈæpɪtaɪt",
+    "ukphone": "ˈæpɪtaɪt"
+  },
+  {
+    "name": "loyalty",
+    "trans": [
+      "n. 忠诚，忠心"
+    ],
+    "usphone": "ˈlɔɪəlti",
+    "ukphone": "ˈlɔɪəlti"
+  },
+  {
+    "name": "disguise",
+    "trans": [
+      "v. 掩饰，掩盖；假扮，伪装",
+      "n. 伪装"
+    ],
+    "usphone": "dɪsˈɡaɪz",
+    "ukphone": "dɪsˈɡaɪz"
+  },
+  {
+    "name": "invade",
+    "trans": [
+      "v. 侵扰，侵入；侵略"
+    ],
+    "usphone": "ɪnˈveɪd",
+    "ukphone": "ɪnˈveɪd"
+  },
+  {
+    "name": "utmost",
+    "trans": [
+      "n. 最大限度，极限",
+      "adj. 极度的，最大的"
+    ],
+    "usphone": "ˈʌtmoʊst",
+    "ukphone": "ˈʌtməʊst"
+  },
+  {
+    "name": "diverse",
+    "trans": [
+      "adj. 各种各样的，不同的"
+    ],
+    "usphone": "daɪˈvɜːrs",
+    "ukphone": "daɪˈvɜːs"
+  },
+  {
+    "name": "cruise",
+    "trans": [
+      "n. 乘船游览，航游",
+      "v. 乘船游览；平稳行驶"
+    ],
+    "usphone": "kruːz",
+    "ukphone": "kruːz"
+  },
+  {
+    "name": "cement",
+    "trans": [
+      "v. 巩固，加强；（用水泥等）黏结",
+      "n. 水泥"
+    ],
+    "usphone": "sɪˈment",
+    "ukphone": "sɪˈment"
+  },
+  {
+    "name": "compact",
+    "trans": [
+      "adj. 小巧的，紧凑的；坚实的",
+      "v. 压紧"
+    ],
+    "usphone": "ˈkɑːmpækt",
+    "ukphone": "ˈkɒmpækt"
+  },
+  {
+    "name": "campaign",
+    "trans": [
+      "n. （宣传）活动，运动；战役",
+      "v. 参加运动；参加竞选"
+    ],
+    "usphone": "kæmˈpeɪn",
+    "ukphone": "kæmˈpeɪn"
+  },
+  {
+    "name": "echo",
+    "trans": [
+      "v. 重复，附和；发出回声",
+      "n. 回声；共鸣"
+    ],
+    "usphone": "ˈekoʊ",
+    "ukphone": "ˈekəʊ"
+  },
+  {
+    "name": "stock",
+    "trans": [
+      "n. 库存；股票；家畜；（take stock of 对……作出评估）",
+      "v. 储备"
+    ],
+    "usphone": "stɑːk",
+    "ukphone": "stɒk"
+  },
+  {
+    "name": "scatter",
+    "trans": [
+      "v. 分散；撒，散播；驱散"
+    ],
+    "usphone": "ˈskætər",
+    "ukphone": "ˈskætə(r)"
+  },
+  {
+    "name": "scattered",
+    "trans": [
+      "adj. 分散的，零散的"
+    ],
+    "usphone": "ˈskætərd",
+    "ukphone": "ˈskætəd"
+  },
+  {
+    "name": "ingredient",
+    "trans": [
+      "n. （食品的）配料，原料；要素"
+    ],
+    "usphone": "ɪnˈɡriːdiənt",
+    "ukphone": "ɪnˈɡriːdiənt"
+  },
+  {
+    "name": "hinder",
+    "trans": [
+      "v. 阻碍，妨碍"
+    ],
+    "usphone": "ˈhɪndər",
+    "ukphone": "ˈhɪndə(r)"
+  },
+  {
+    "name": "prime",
+    "trans": [
+      "adj. 首要的，主要的；最好的",
+      "n. 全盛时期",
+      "v. 使做好准备"
+    ],
+    "usphone": "praɪm",
+    "ukphone": "praɪm"
+  },
+  {
+    "name": "objective",
+    "trans": [
+      "n. 目标，目的",
+      "adj. 客观的，无偏见的"
+    ],
+    "usphone": "əbˈdʒektɪv",
+    "ukphone": "əbˈdʒektɪv"
+  },
+  {
+    "name": "consult",
+    "trans": [
+      "v. 咨询，请教；查阅；商议"
+    ],
+    "usphone": "kənˈsʌlt",
+    "ukphone": "kənˈsʌlt"
+  },
+  {
+    "name": "input",
+    "trans": [
+      "n. 建议，意见；投入；输入",
+      "v. 输入"
+    ],
+    "usphone": "ˈɪnpʊt",
+    "ukphone": "ˈɪnpʊt"
+  },
+  {
+    "name": "budget",
+    "trans": [
+      "n. 预算，预算拨款",
+      "v. 规划，安排；编预算",
+      "adj. 低廉的，收费公道的"
+    ],
+    "usphone": "ˈbʌdʒɪt",
+    "ukphone": "ˈbʌdʒɪt"
+  },
+  {
+    "name": "administration",
+    "trans": [
+      "n. 管理；管理部门，行政机关；（美国）政府"
+    ],
+    "usphone": "ədˌmɪnɪˈstreɪʃn",
+    "ukphone": "ədˌmɪnɪˈstreɪʃn"
+  },
+  {
+    "name": "ego",
+    "trans": [
+      "n. 自尊心，自我"
+    ],
+    "usphone": "ˈiːɡoʊ",
+    "ukphone": "ˈiːɡəʊ"
+  },
+  {
+    "name": "tackle",
+    "trans": [
+      "v. 处理，应付；（足球等中）抢截",
+      "n. 抢截；用具"
+    ],
+    "usphone": "ˈtækl",
+    "ukphone": "ˈtækl"
+  },
+  {
+    "name": "choppy",
+    "trans": [
+      "adj. （水面）波浪起伏的，不平静的"
+    ],
+    "usphone": "ˈtʃɑːpi",
+    "ukphone": "ˈtʃɒpi"
+  },
+  {
+    "name": "get out of",
+    "trans": [
+      "逃避；摆脱；从……出来"
+    ],
+    "usphone": "ˌɡet ˈaʊt əv",
+    "ukphone": "ˌɡet ˈaʊt əv"
+  },
+  {
+    "name": "do one's utmost",
+    "trans": [
+      "竭尽全力"
+    ],
+    "usphone": "ˌduː wʌnz ˈʌtmoʊst",
+    "ukphone": "ˌduː wʌnz ˈʌtməʊst"
+  },
+  {
+    "name": "no shortage of",
+    "trans": [
+      "不缺少，有很多"
+    ],
+    "usphone": "ˌnoʊ ˈʃɔːrtɪdʒ əv",
+    "ukphone": "ˌnəʊ ˈʃɔːtɪdʒ əv"
+  },
+  {
+    "name": "be cemented into",
+    "trans": [
+      "牢牢嵌入"
+    ],
+    "usphone": "bi sɪˈmentɪd ˈɪntə",
+    "ukphone": "bi sɪˈmentɪd ˈɪntə"
+  },
+  {
+    "name": "put sth off",
+    "trans": [
+      "推迟某事"
+    ],
+    "usphone": "ˌpʊt sʌmθɪŋ ˈɔːf",
+    "ukphone": "ˌpʊt sʌmθɪŋ ˈɒf"
+  },
+  {
+    "name": "take sth in",
+    "trans": [
+      "理解，吸收某事物；欺骗；收留"
+    ],
+    "usphone": "ˌteɪk sʌmθɪŋ ˈɪn",
+    "ukphone": "ˌteɪk sʌmθɪŋ ˈɪn"
+  },
+  {
+    "name": "retain control over",
+    "trans": [
+      "保持对……的控制"
+    ],
+    "usphone": "rɪˌteɪn kəntroʊl ˈoʊvər",
+    "ukphone": "rɪˌteɪn kəntrəʊl ˈəʊvə(r)"
+  },
+  {
+    "name": "consult with",
+    "trans": [
+      "与……商量"
+    ],
+    "usphone": "kənˈsʌlt wɪð",
+    "ukphone": "kənˈsʌlt wɪð"
+  },
+  {
+    "name": "stay on track",
+    "trans": [
+      "保持在正轨上，按计划进行"
+    ],
+    "usphone": "ˌsteɪ ɑːn ˈtræk",
+    "ukphone": "ˌsteɪ ɒn ˈtræk"
+  },
+  {
+    "name": "get in one's way",
+    "trans": [
+      "妨碍某人"
+    ],
+    "usphone": "ˌɡet ɪn wʌnz ˈweɪ",
+    "ukphone": "ˌɡet ɪn wʌnz ˈweɪ"
+  },
+  {
+    "name": "spin out of control",
+    "trans": [
+      "（迅速）失控"
+    ],
+    "usphone": "ˌspɪn aʊt əv kənˈtroʊl",
+    "ukphone": "ˌspɪn aʊt əv kənˈtrəʊl"
+  },
+  {
+    "name": "catalog",
+    "trans": [
+      "n. （商品）目录，目录册（英式拼写 catalogue）",
+      "v. 将……编入目录"
+    ],
+    "usphone": "ˈkætəlɔːɡ",
+    "ukphone": "ˈkætəlɒɡ"
+  },
+  {
+    "name": "entitle",
+    "trans": [
+      "v. 给……权利；给……题名"
+    ],
+    "usphone": "ɪnˈtaɪtl",
+    "ukphone": "ɪnˈtaɪtl"
+  },
+  {
+    "name": "scout",
+    "trans": [
+      "v. 查看，侦察，寻找",
+      "n. 侦察员；童子军"
+    ],
+    "usphone": "skaʊt",
+    "ukphone": "skaʊt"
+  },
+  {
+    "name": "issue",
+    "trans": [
+      "v. （正式）发表，发出；发行",
+      "n. 问题；（报刊的）一期；发行"
+    ],
+    "usphone": "ˈɪʃuː",
+    "ukphone": "ˈɪʃuː"
+  },
+  {
+    "name": "filter",
+    "trans": [
+      "v. 过滤，滤除",
+      "n. 过滤器；筛选程序"
+    ],
+    "usphone": "ˈfɪltər",
+    "ukphone": "ˈfɪltə(r)"
+  },
+  {
+    "name": "probe",
+    "trans": [
+      "n. 调查；探针，探测器",
+      "v. 调查；探查"
+    ],
+    "usphone": "proʊb",
+    "ukphone": "prəʊb"
+  },
+  {
+    "name": "sheer",
+    "trans": [
+      "adj. 完全的，十足的；陡峭的；极薄的"
+    ],
+    "usphone": "ʃɪr",
+    "ukphone": "ʃɪə(r)"
+  },
+  {
+    "name": "profile",
+    "trans": [
+      "n. 简介，概况；侧面轮廓",
+      "v. 写……的简介"
+    ],
+    "usphone": "ˈproʊfaɪl",
+    "ukphone": "ˈprəʊfaɪl"
+  },
+  {
+    "name": "submit",
+    "trans": [
+      "v. 提交，呈递；屈服；主张"
+    ],
+    "usphone": "səbˈmɪt",
+    "ukphone": "səbˈmɪt"
+  },
+  {
+    "name": "corporation",
+    "trans": [
+      "n. 公司，企业，社团"
+    ],
+    "usphone": "ˌkɔːrpəˈreɪʃn",
+    "ukphone": "ˌkɔːpəˈreɪʃn"
+  },
+  {
+    "name": "installment",
+    "trans": [
+      "n. （分期付款的）一期付款；（连载的）一期"
+    ],
+    "usphone": "ɪnˈstɔːlmənt",
+    "ukphone": "ɪnˈstɔːlmənt"
+  },
+  {
+    "name": "purchase",
+    "trans": [
+      "n. 购买；购买的东西",
+      "v. 购买"
+    ],
+    "usphone": "ˈpɜːrtʃəs",
+    "ukphone": "ˈpɜːtʃəs"
+  },
+  {
+    "name": "tame",
+    "trans": [
+      "adj. 平淡的，乏味的；驯服的",
+      "v. 驯服；控制"
+    ],
+    "usphone": "teɪm",
+    "ukphone": "teɪm"
+  },
+  {
+    "name": "rod",
+    "trans": [
+      "n. 杆，棒"
+    ],
+    "usphone": "rɑːd",
+    "ukphone": "rɒd"
+  },
+  {
+    "name": "stem",
+    "trans": [
+      "n. 茎，干；词干",
+      "v. （from）起源于；阻止"
+    ],
+    "usphone": "stem",
+    "ukphone": "stem"
+  },
+  {
+    "name": "wardrobe",
+    "trans": [
+      "n. 全部衣物；衣柜"
+    ],
+    "usphone": "ˈwɔːrdroʊb",
+    "ukphone": "ˈwɔːdrəʊb"
+  },
+  {
+    "name": "trifle",
+    "trans": [
+      "n. 琐事，不值钱的东西；少量",
+      "v. 轻视"
+    ],
+    "usphone": "ˈtraɪfl",
+    "ukphone": "ˈtraɪfl"
+  },
+  {
+    "name": "accumulate",
+    "trans": [
+      "v. 积累，积聚"
+    ],
+    "usphone": "əˈkjuːmjəleɪt",
+    "ukphone": "əˈkjuːmjəleɪt"
+  },
+  {
+    "name": "fund",
+    "trans": [
+      "n. 资金；基金",
+      "v. 为……提供资金"
+    ],
+    "usphone": "fʌnd",
+    "ukphone": "fʌnd"
+  },
+  {
+    "name": "barely",
+    "trans": [
+      "adv. 几乎不，仅仅，勉强"
+    ],
+    "usphone": "ˈberli",
+    "ukphone": "ˈbeəli"
+  },
+  {
+    "name": "ongoing",
+    "trans": [
+      "adj. 持续进行的，不断发展的"
+    ],
+    "usphone": "ˈɑːnɡoʊɪŋ",
+    "ukphone": "ˈɒnɡəʊɪŋ"
+  },
+  {
+    "name": "principal",
+    "trans": [
+      "n. 本金；校长",
+      "adj. 最重要的，主要的"
+    ],
+    "usphone": "ˈprɪnsəpl",
+    "ukphone": "ˈprɪnsəpl"
+  },
+  {
+    "name": "sanction",
+    "trans": [
+      "n. 制裁，处罚；批准",
+      "v. 批准；制裁"
+    ],
+    "usphone": "ˈsæŋkʃn",
+    "ukphone": "ˈsæŋkʃn"
+  },
+  {
+    "name": "impose",
+    "trans": [
+      "v. 征收（税款）；强加；强制实行"
+    ],
+    "usphone": "ɪmˈpoʊz",
+    "ukphone": "ɪmˈpəʊz"
+  },
+  {
+    "name": "negative",
+    "trans": [
+      "adj. 消极的，负面的；否定的；负的；阴性的",
+      "n. 否定；底片"
+    ],
+    "usphone": "ˈneɡətɪv",
+    "ukphone": "ˈneɡətɪv"
+  },
+  {
+    "name": "gravity",
+    "trans": [
+      "n. 严重性；重力，引力；严肃"
+    ],
+    "usphone": "ˈɡrævəti",
+    "ukphone": "ˈɡrævəti"
+  },
+  {
+    "name": "specifically",
+    "trans": [
+      "adv. 具体地说；特意，专门"
+    ],
+    "usphone": "spəˈsɪfɪkli",
+    "ukphone": "spəˈsɪfɪkli"
+  },
+  {
+    "name": "vision",
+    "trans": [
+      "n. 想象，憧憬；视力，视觉；远见"
+    ],
+    "usphone": "ˈvɪʒn",
+    "ukphone": "ˈvɪʒn"
+  },
+  {
+    "name": "prohibit",
+    "trans": [
+      "v. 阻止，使不可能；禁止"
+    ],
+    "usphone": "prəˈhɪbɪt",
+    "ukphone": "prəʊˈhɪbɪt"
+  },
+  {
+    "name": "manufacture",
+    "trans": [
+      "v. 编造；制造，生产",
+      "n. 制造，制造业"
+    ],
+    "usphone": "ˌmænjəˈfæktʃər",
+    "ukphone": "ˌmænjuˈfæktʃə(r)"
+  },
+  {
+    "name": "bother",
+    "trans": [
+      "v. 费心，费力；打扰，烦扰",
+      "n. 麻烦"
+    ],
+    "usphone": "ˈbɑːðər",
+    "ukphone": "ˈbɒðə(r)"
+  },
+  {
+    "name": "cripple",
+    "trans": [
+      "v. 严重削弱；使残废",
+      "n. （旧，冒犯）跛子"
+    ],
+    "usphone": "ˈkrɪpl",
+    "ukphone": "ˈkrɪpl"
+  },
+  {
+    "name": "bankrupt",
+    "trans": [
+      "adj. 破产的"
+    ],
+    "usphone": "ˈbæŋkrəpt",
+    "ukphone": "ˈbæŋkrʌpt"
+  },
+  {
+    "name": "heal",
+    "trans": [
+      "v. （使）愈合，治愈；调解"
+    ],
+    "usphone": "hiːl",
+    "ukphone": "hiːl"
+  },
+  {
+    "name": "blend",
+    "trans": [
+      "n. 混合，混合物",
+      "v. 混合，融合"
+    ],
+    "usphone": "blend",
+    "ukphone": "blend"
+  },
+  {
+    "name": "disgust",
+    "trans": [
+      "n. 厌恶，反感",
+      "v. 使厌恶"
+    ],
+    "usphone": "dɪsˈɡʌst",
+    "ukphone": "dɪsˈɡʌst"
+  },
+  {
+    "name": "torture",
+    "trans": [
+      "n. 折磨；拷打，酷刑",
+      "v. 折磨；拷打"
+    ],
+    "usphone": "ˈtɔːrtʃər",
+    "ukphone": "ˈtɔːtʃə(r)"
+  },
+  {
+    "name": "exemplify",
+    "trans": [
+      "v. 是……的典型；举例说明"
+    ],
+    "usphone": "ɪɡˈzemplɪfaɪ",
+    "ukphone": "ɪɡˈzemplɪfaɪ"
+  },
+  {
+    "name": "isolate",
+    "trans": [
+      "v. 使孤立，使隔离"
+    ],
+    "usphone": "ˈaɪsəleɪt",
+    "ukphone": "ˈaɪsəleɪt"
+  },
+  {
+    "name": "isolated",
+    "trans": [
+      "adj. 孤立的，个别的；偏远的"
+    ],
+    "usphone": "ˈaɪsəleɪtɪd",
+    "ukphone": "ˈaɪsəleɪtɪd"
+  },
+  {
+    "name": "chaos",
+    "trans": [
+      "n. 混乱，杂乱"
+    ],
+    "usphone": "ˈkeɪɑːs",
+    "ukphone": "ˈkeɪɒs"
+  },
+  {
+    "name": "tremendous",
+    "trans": [
+      "adj. 巨大的；极好的"
+    ],
+    "usphone": "trəˈmendəs",
+    "ukphone": "trəˈmendəs"
+  },
+  {
+    "name": "remedy",
+    "trans": [
+      "v. 补救，纠正",
+      "n. 补救办法；药品，治疗法"
+    ],
+    "usphone": "ˈremədi",
+    "ukphone": "ˈremədi"
+  },
+  {
+    "name": "severe",
+    "trans": [
+      "adj. 严重的；严厉的，严格的；严峻的，艰难的；朴素的，不加装饰的"
+    ],
+    "usphone": "səˈvɪr",
+    "ukphone": "sɪˈvɪə(r)"
+  },
+  {
+    "name": "illusion",
+    "trans": [
+      "n. 错误的观念，幻想；错觉，幻觉"
+    ],
+    "usphone": "ɪˈluːʒn",
+    "ukphone": "ɪˈluːʒn"
+  },
+  {
+    "name": "stagger",
+    "trans": [
+      "v. 使大吃一惊；摇晃，蹒跚；使错开"
+    ],
+    "usphone": "ˈstæɡər",
+    "ukphone": "ˈstæɡə(r)"
+  },
+  {
+    "name": "staggeringly",
+    "trans": [
+      "adv. 惊人地，令人难以置信地"
+    ],
+    "usphone": "ˈstæɡərɪŋli",
+    "ukphone": "ˈstæɡərɪŋli"
+  },
+  {
+    "name": "pass sth out",
+    "trans": [
+      "分发某物"
+    ],
+    "usphone": "ˌpæs sʌmθɪŋ ˈaʊt",
+    "ukphone": "ˌpɑːs sʌmθɪŋ ˈaʊt"
+  },
+  {
+    "name": "be entitled to",
+    "trans": [
+      "有权享有；有资格获得"
+    ],
+    "usphone": "ˌbiː ɪnˈtaɪtld tə",
+    "ukphone": "ˌbiː ɪnˈtaɪtld tə"
+  },
+  {
+    "name": "be entitled to do sth",
+    "trans": [
+      "有权做某事"
+    ],
+    "usphone": "ˌbiː ɪntaɪtld tə duː ˈsʌmθɪŋ",
+    "ukphone": "ˌbiː ɪntaɪtld tə duː ˈsʌmθɪŋ"
+  },
+  {
+    "name": "urge sb to do sth",
+    "trans": [
+      "敦促某人做某事；力劝某人做某事"
+    ],
+    "usphone": "ˌɜːrdʒ sʌmbədi tə duː ˈsʌmθɪŋ",
+    "ukphone": "ˌɜːdʒ sʌmbədi tə duː ˈsʌmθɪŋ"
+  },
+  {
+    "name": "filter sth out",
+    "trans": [
+      "滤除，过滤掉某物"
+    ],
+    "usphone": "ˌfɪltər sʌmθɪŋ ˈaʊt",
+    "ukphone": "ˌfɪltə(r) sʌmθɪŋ ˈaʊt"
+  },
+  {
+    "name": "in accordance with",
+    "trans": [
+      "依照，根据"
+    ],
+    "usphone": "ˌɪn əkɔːrdns ˈwɪð",
+    "ukphone": "ˌɪn əkɔːdns ˈwɪð"
+  },
+  {
+    "name": "in despair",
+    "trans": [
+      "绝望地"
+    ],
+    "usphone": "ˌɪn dɪˈsper",
+    "ukphone": "ˌɪn dɪˈspeə(r)"
+  },
+  {
+    "name": "shrug sth off",
+    "trans": [
+      "对某事满不在乎，不予理会"
+    ],
+    "usphone": "ˌʃrʌɡ sʌmθɪŋ ˈɔːf",
+    "ukphone": "ˌʃrʌɡ sʌmθɪŋ ˈɒf"
+  },
+  {
+    "name": "hide sth from",
+    "trans": [
+      "把某事瞒着；把某物藏起来不让……发现"
+    ],
+    "usphone": "ˌhaɪd ˈsʌmθɪŋ frəm",
+    "ukphone": "ˌhaɪd ˈsʌmθɪŋ frəm"
+  },
+  {
+    "name": "lose interest in",
+    "trans": [
+      "对……失去兴趣"
+    ],
+    "usphone": "ˌluːz ɪntrəst ˈɪn",
+    "ukphone": "ˌluːz ɪntrəst ˈɪn"
+  },
+  {
+    "name": "tear at",
+    "trans": [
+      "（猛力）撕扯；使（心）痛苦"
+    ],
+    "usphone": "ˈtɪr æt",
+    "ukphone": "ˈtɪə(r) æt"
+  },
+  {
+    "name": "out of the question",
+    "trans": [
+      "不可能；不值得考虑"
+    ],
+    "usphone": "ˌaʊt əv ðə ˈkwestʃn",
+    "ukphone": "ˌaʊt əv ðə ˈkwestʃn"
+  },
+  {
+    "name": "suffer from",
+    "trans": [
+      "患（病）；受……之苦"
+    ],
+    "usphone": "ˌsʌfər ˈfrʌm",
+    "ukphone": "ˌsʌfə(r) ˈfrɒm"
+  },
+  {
+    "name": "rival",
+    "trans": [
+      "adj. 竞争的，对立的",
+      "n. 竞争对手",
+      "v. 与……匹敌，比得上"
+    ],
+    "usphone": "ˈraɪvl",
+    "ukphone": "ˈraɪvl"
+  },
+  {
+    "name": "secondary",
+    "trans": [
+      "adj. 次要的；中等教育的；间接引发的"
+    ],
+    "usphone": "ˈsekənderi",
+    "ukphone": "ˈsekəndəri"
+  },
+  {
+    "name": "imperial",
+    "trans": [
+      "adj. 帝国的，皇帝的"
+    ],
+    "usphone": "ɪmˈpɪriəl",
+    "ukphone": "ɪmˈpɪəriəl"
+  },
+  {
+    "name": "raid",
+    "trans": [
+      "n. 突袭，袭击；突击搜查",
+      "v. 袭击；突击搜查"
+    ],
+    "usphone": "reɪd",
+    "ukphone": "reɪd"
+  },
+  {
+    "name": "territory",
+    "trans": [
+      "n. 领土；（熟悉的）领域"
+    ],
+    "usphone": "ˈterətɔːri",
+    "ukphone": "ˈterətri"
+  },
+  {
+    "name": "opponent",
+    "trans": [
+      "n. 对手，敌手，对抗者"
+    ],
+    "usphone": "əˈpoʊnənt",
+    "ukphone": "əˈpəʊnənt"
+  },
+  {
+    "name": "loyal",
+    "trans": [
+      "adj. 忠诚的，忠心的"
+    ],
+    "usphone": "ˈlɔɪəl",
+    "ukphone": "ˈlɔɪəl"
+  },
+  {
+    "name": "vessel",
+    "trans": [
+      "n. 船，舰；容器；血管"
+    ],
+    "usphone": "ˈvesl",
+    "ukphone": "ˈvesl"
+  },
+  {
+    "name": "genius",
+    "trans": [
+      "n. 天赋，天才；天才人物"
+    ],
+    "usphone": "ˈdʒiːniəs",
+    "ukphone": "ˈdʒiːniəs"
+  },
+  {
+    "name": "conviction",
+    "trans": [
+      "n. 坚定的信念；确信；定罪"
+    ],
+    "usphone": "kənˈvɪkʃn",
+    "ukphone": "kənˈvɪkʃn"
+  },
+  {
+    "name": "validate",
+    "trans": [
+      "v. 证实，验证；使生效"
+    ],
+    "usphone": "ˈvælɪdeɪt",
+    "ukphone": "ˈvælɪdeɪt"
+  },
+  {
+    "name": "veteran",
+    "trans": [
+      "adj. 经验丰富的，资深的",
+      "n. 老手；老兵"
+    ],
+    "usphone": "ˈvetərən",
+    "ukphone": "ˈvetərən"
+  },
+  {
+    "name": "enlightening",
+    "trans": [
+      "adj. 有启发作用的"
+    ],
+    "usphone": "enˈlaɪtənɪŋ",
+    "ukphone": "ɪnˈlaɪtnɪŋ"
+  },
+  {
+    "name": "publication",
+    "trans": [
+      "n. 出版，发行；公布，发表"
+    ],
+    "usphone": "ˌpʌblɪˈkeɪʃn",
+    "ukphone": "ˌpʌblɪˈkeɪʃn"
+  },
+  {
+    "name": "investigation",
+    "trans": [
+      "n. 研究；调查"
+    ],
+    "usphone": "ɪnˌvestɪˈɡeɪʃn",
+    "ukphone": "ɪnˌvestɪˈɡeɪʃn"
+  },
+  {
+    "name": "multiple",
+    "trans": [
+      "adj. 多个的，多种的",
+      "n. 倍数"
+    ],
+    "usphone": "ˈmʌltɪpl",
+    "ukphone": "ˈmʌltɪpl"
+  },
+  {
+    "name": "marshal",
+    "trans": [
+      "v. 集结，调动；整理，安排",
+      "n. 元帅；执法官"
+    ],
+    "usphone": "ˈmɑːrʃl",
+    "ukphone": "ˈmɑːʃl"
+  },
+  {
+    "name": "profit",
+    "trans": [
+      "v. 获益，得益",
+      "n. 利润，收益；益处"
+    ],
+    "usphone": "ˈprɑːfɪt",
+    "ukphone": "ˈprɒfɪt"
+  },
+  {
+    "name": "revolve",
+    "trans": [
+      "v. 旋转"
+    ],
+    "usphone": "rɪˈvɑːlv",
+    "ukphone": "rɪˈvɒlv"
+  },
+  {
+    "name": "eliminate",
+    "trans": [
+      "v. 消灭，消除，排除；淘汰"
+    ],
+    "usphone": "ɪˈlɪmɪneɪt",
+    "ukphone": "ɪˈlɪmɪneɪt"
+  },
+  {
+    "name": "preserve",
+    "trans": [
+      "v. 保留，维持；保护；腌制"
+    ],
+    "usphone": "prɪˈzɜːrv",
+    "ukphone": "prɪˈzɜːv"
+  },
+  {
+    "name": "session",
+    "trans": [
+      "n. 一段（活动）时间；会议；学期"
+    ],
+    "usphone": "ˈseʃn",
+    "ukphone": "ˈseʃn"
+  },
+  {
+    "name": "fluctuate",
+    "trans": [
+      "v. 波动，起伏"
+    ],
+    "usphone": "ˈflʌktʃueɪt",
+    "ukphone": "ˈflʌktʃueɪt"
+  },
+  {
+    "name": "modify",
+    "trans": [
+      "v. 修改，更改；修饰"
+    ],
+    "usphone": "ˈmɑːdɪfaɪ",
+    "ukphone": "ˈmɒdɪfaɪ"
+  },
+  {
+    "name": "element",
+    "trans": [
+      "n. 成分，要素，部分；元素"
+    ],
+    "usphone": "ˈelɪmənt",
+    "ukphone": "ˈelɪmənt"
+  },
+  {
+    "name": "shrink",
+    "trans": [
+      "v. 缩小，收缩；退缩"
+    ],
+    "usphone": "ʃrɪŋk",
+    "ukphone": "ʃrɪŋk"
+  },
+  {
+    "name": "attach",
+    "trans": [
+      "v. 使依恋；附上，贴上；认为有（重要性等）"
+    ],
+    "usphone": "əˈtætʃ",
+    "ukphone": "əˈtætʃ"
+  },
+  {
+    "name": "protest",
+    "trans": [
+      "v. 坚决地表示；抗议，反对",
+      "n. 抗议"
+    ],
+    "usphone": "prəˈtest",
+    "ukphone": "prəˈtest"
+  },
+  {
+    "name": "cling",
+    "trans": [
+      "v. 紧紧抓住；坚持（想法等）；依附"
+    ],
+    "usphone": "klɪŋ",
+    "ukphone": "klɪŋ"
+  },
+  {
+    "name": "maintain",
+    "trans": [
+      "v. 保持，维持；维修；坚持认为；赡养"
+    ],
+    "usphone": "meɪnˈteɪn",
+    "ukphone": "meɪnˈteɪn"
+  },
+  {
+    "name": "underneath",
+    "trans": [
+      "adv. 在下面，在底下",
+      "prep. 在……下面，在……底下",
+      "n. 下部，底部"
+    ],
+    "usphone": "ˌʌndərˈniːθ",
+    "ukphone": "ˌʌndəˈniːθ"
+  },
+  {
+    "name": "temporary",
+    "trans": [
+      "adj. 暂时的，临时的"
+    ],
+    "usphone": "ˈtempəreri",
+    "ukphone": "ˈtemprəri"
+  },
+  {
+    "name": "corresponding",
+    "trans": [
+      "adj. 相应的，相关的"
+    ],
+    "usphone": "ˌkɔːrəˈspɑːndɪŋ",
+    "ukphone": "ˌkɒrəˈspɒndɪŋ"
+  },
+  {
+    "name": "restore",
+    "trans": [
+      "v. 恢复；修复；归还"
+    ],
+    "usphone": "rɪˈstɔːr",
+    "ukphone": "rɪˈstɔː(r)"
+  },
+  {
+    "name": "prohibition",
+    "trans": [
+      "n. 禁止；禁令"
+    ],
+    "usphone": "ˌproʊɪˈbɪʃn",
+    "ukphone": "ˌprəʊhiˈbiʃn"
+  },
+  {
+    "name": "delegate",
+    "trans": [
+      "v. 委派，把……委托给",
+      "n. 代表"
+    ],
+    "usphone": "ˈdelɪɡeɪt",
+    "ukphone": "ˈdelɪɡeɪt"
+  },
+  {
+    "name": "load",
+    "trans": [
+      "n. 负担，工作量；负荷；装载物",
+      "v. 装载"
+    ],
+    "usphone": "loʊd",
+    "ukphone": "ləʊd"
+  },
+  {
+    "name": "committee",
+    "trans": [
+      "n. 委员会，全体委员"
+    ],
+    "usphone": "kəˈmɪti",
+    "ukphone": "kəˈmɪti"
+  },
+  {
+    "name": "prune",
+    "trans": [
+      "v. 删减；修剪（树枝）",
+      "n. 西梅干"
+    ],
+    "usphone": "pruːn",
+    "ukphone": "pruːn"
+  },
+  {
+    "name": "discard",
+    "trans": [
+      "v. 丢弃，抛弃"
+    ],
+    "usphone": "dɪˈskɑːrd",
+    "ukphone": "dɪˈskɑːd"
+  },
+  {
+    "name": "outward",
+    "trans": [
+      "adj. 表面的，外表的；向外的"
+    ],
+    "usphone": "ˈaʊtwərd",
+    "ukphone": "ˈaʊtwəd"
+  },
+  {
+    "name": "prejudice",
+    "trans": [
+      "v. 使有偏见；损害",
+      "n. 偏见，成见"
+    ],
+    "usphone": "ˈpredʒudɪs",
+    "ukphone": "ˈpredʒudɪs"
+  },
+  {
+    "name": "prejudiced",
+    "trans": [
+      "adj. 有偏见的，有成见的"
+    ],
+    "usphone": "ˈpredʒədɪst",
+    "ukphone": "ˈpredʒədɪst"
+  },
+  {
+    "name": "dose",
+    "trans": [
+      "n. 一定量，一份；（药的）一剂，剂量",
+      "v. 给……服药"
+    ],
+    "usphone": "doʊs",
+    "ukphone": "dəʊs"
+  },
+  {
+    "name": "respective",
+    "trans": [
+      "adj. 各自的，各个的，分别的"
+    ],
+    "usphone": "rɪˈspektɪv",
+    "ukphone": "rɪˈspektɪv"
+  },
+  {
+    "name": "go up in flames",
+    "trans": [
+      "被烧毁，付之一炬"
+    ],
+    "usphone": "ˌɡoʊ ʌp ɪn ˈfleɪmz",
+    "ukphone": "ˌɡəʊ ʌp ɪn ˈfleɪmz"
+  },
+  {
+    "name": "an exception to",
+    "trans": [
+      "……的例外"
+    ],
+    "usphone": "ən ɪkˈsepʃn tə",
+    "ukphone": "ən ɪkˈsepʃn tə"
+  },
+  {
+    "name": "be featured in",
+    "trans": [
+      "在……中得到重点介绍；在……中出演"
+    ],
+    "usphone": "ˌbiː fiːtʃəd ˈɪn",
+    "ukphone": "ˌbiː fiːtʃəd ˈɪn"
+  },
+  {
+    "name": "profit from",
+    "trans": [
+      "从……中获益；从……中获利"
+    ],
+    "usphone": "ˌprɑːfɪt ˈfrʌm",
+    "ukphone": "ˌprɒfɪt ˈfrɒm"
+  },
+  {
+    "name": "revolve around",
+    "trans": [
+      "以……为中心；围绕……旋转"
+    ],
+    "usphone": "rɪˌvɑːlv əˈraʊnd",
+    "ukphone": "rɪˌvɒlv əˈraʊnd"
+  },
+  {
+    "name": "be exhausted from",
+    "trans": [
+      "因……而精疲力竭"
+    ],
+    "usphone": "ˌbiː ɪɡˈzɔːstɪd frəm",
+    "ukphone": "ˌbiː ɪɡˈzɔːstɪd frəm"
+  },
+  {
+    "name": "come in handy",
+    "trans": [
+      "派上用场"
+    ],
+    "usphone": "ˌkʌm ɪn ˈhændi",
+    "ukphone": "ˌkʌm ɪn ˈhændi"
+  },
+  {
+    "name": "pay a big price",
+    "trans": [
+      "付出很大代价"
+    ],
+    "usphone": "ˌpeɪ ə bɪɡ ˈpraɪs",
+    "ukphone": "ˌpeɪ ə bɪɡ ˈpraɪs"
+  },
+  {
+    "name": "pay a big price to do sth",
+    "trans": [
+      "为做某事付出巨大代价"
+    ],
+    "usphone": "ˌpeɪ ə bɪɡ praɪs tə duː ˈsʌmθɪŋ",
+    "ukphone": "ˌpeɪ ə bɪɡ praɪs tə duː ˈsʌmθɪŋ"
+  },
+  {
+    "name": "pay a big price for",
+    "trans": [
+      "为……付出很大代价"
+    ],
+    "usphone": "ˌpeɪ ə bɪɡ ˈpraɪs fər",
+    "ukphone": "ˌpeɪ ə bɪɡ ˈpraɪs fə(r)"
+  },
+  {
+    "name": "be measured in",
+    "trans": [
+      "用……来衡量，以……为计量单位"
+    ],
+    "usphone": "ˌbiː meʒərd ˈɪn",
+    "ukphone": "ˌbiː meʒəd ˈɪn"
+  },
+  {
+    "name": "make a ... effort to do sth",
+    "trans": [
+      "作出……的努力去做某事"
+    ],
+    "usphone": "ˌmeɪk ə efərt tə duː ˈsʌmθɪŋ",
+    "ukphone": "ˌmeɪk ə efət tə duː ˈsʌmθɪŋ"
+  },
+  {
+    "name": "in a ... fashion",
+    "trans": [
+      "以……的方式"
+    ],
+    "usphone": "ˌɪn ə ˈfæʃn",
+    "ukphone": "ˌɪn ə ˈfæʃn"
+  },
+  {
+    "name": "MIT",
+    "trans": [
+      "（美国）麻省理工学院（Massachusetts Institute of Technology 的缩写）"
+    ],
+    "usphone": "ˌem aɪ ˈtiː",
+    "ukphone": "ˌem aɪ ˈtiː"
+  },
+  {
+    "name": "venture",
+    "trans": [
+      "v. 小心地说，冒昧地说；敢于去",
+      "n. （有风险的）企业，项目"
+    ],
+    "usphone": "ˈventʃər",
+    "ukphone": "ˈventʃə(r)"
+  },
+  {
+    "name": "acid",
+    "trans": [
+      "adj. 酸的，酸性的",
+      "n. 酸"
+    ],
+    "usphone": "ˈæsɪd",
+    "ukphone": "ˈæsɪd"
+  },
+  {
+    "name": "button",
+    "trans": [
+      "n. 纽扣；按钮",
+      "v. 扣上（纽扣）"
+    ],
+    "usphone": "ˈbʌtn",
+    "ukphone": "ˈbʌtn"
+  },
+  {
+    "name": "hint",
+    "trans": [
+      "v. 暗示，示意",
+      "n. 暗示，示意；细微的迹象；建议"
+    ],
+    "usphone": "hɪnt",
+    "ukphone": "hɪnt"
+  },
+  {
+    "name": "remote",
+    "trans": [
+      "adj. 极小的，微乎其微的；遥远的，偏僻的；远程的"
+    ],
+    "usphone": "rɪˈmoʊt",
+    "ukphone": "rɪˈməʊt"
+  },
+  {
+    "name": "distribute",
+    "trans": [
+      "v. 摆放，分布；分发，分配；分销"
+    ],
+    "usphone": "dɪˈstrɪbjuːt",
+    "ukphone": "dɪˈstrɪbjuːt"
+  },
+  {
+    "name": "convince",
+    "trans": [
+      "v. 使相信，使确信；说服"
+    ],
+    "usphone": "kənˈvɪns",
+    "ukphone": "kənˈvɪns"
+  },
+  {
+    "name": "convinced",
+    "trans": [
+      "adj. 确信的，深信的"
+    ],
+    "usphone": "kənˈvɪnst",
+    "ukphone": "kənˈvɪnst"
+  },
+  {
+    "name": "transaction",
+    "trans": [
+      "n. 交易，业务；办理"
+    ],
+    "usphone": "trænˈzækʃn",
+    "ukphone": "trænˈzækʃn"
+  },
+  {
+    "name": "render",
+    "trans": [
+      "v. 使成为，使变得；提供，给予；翻译"
+    ],
+    "usphone": "ˈrendər",
+    "ukphone": "ˈrendə(r)"
+  },
+  {
+    "name": "wreck",
+    "trans": [
+      "n. 精神（或身体）垮掉的人；残骸；失事船只",
+      "v. 毁坏"
+    ],
+    "usphone": "rek",
+    "ukphone": "rek"
+  },
+  {
+    "name": "category",
+    "trans": [
+      "n. 种类，类，类别"
+    ],
+    "usphone": "ˈkætəɡɔːri",
+    "ukphone": "ˈkætəɡəri"
+  },
+  {
+    "name": "enforce",
+    "trans": [
+      "v. 强制执行，强迫"
+    ],
+    "usphone": "ɪnˈfɔːrs",
+    "ukphone": "ɪnˈfɔːs"
+  },
+  {
+    "name": "enforced",
+    "trans": [
+      "adj. 强制性的，被迫的"
+    ],
+    "usphone": "ɪnˈfɔːrst",
+    "ukphone": "ɪnˈfɔːst"
+  },
+  {
+    "name": "highlight",
+    "trans": [
+      "v. 突出，强调",
+      "n. 最精彩的部分"
+    ],
+    "usphone": "ˈhaɪlaɪt",
+    "ukphone": "ˈhaɪlaɪt"
+  },
+  {
+    "name": "vacant",
+    "trans": [
+      "adj. 空虚的，茫然的；空着的；（职位）空缺的"
+    ],
+    "usphone": "ˈveɪkənt",
+    "ukphone": "ˈveɪkənt"
+  },
+  {
+    "name": "rely",
+    "trans": [
+      "v. 依靠，依赖；信赖，指望"
+    ],
+    "usphone": "rɪˈlaɪ",
+    "ukphone": "rɪˈlaɪ"
+  },
+  {
+    "name": "implication",
+    "trans": [
+      "n. 暗示，含意；（可能的）影响；牵连"
+    ],
+    "usphone": "ˌɪmplɪˈkeɪʃn",
+    "ukphone": "ˌɪmplɪˈkeɪʃn"
+  },
+  {
+    "name": "verify",
+    "trans": [
+      "v. 证实；核实"
+    ],
+    "usphone": "ˈverɪfaɪ",
+    "ukphone": "ˈverɪfaɪ"
+  },
+  {
+    "name": "subtraction",
+    "trans": [
+      "n. 减少；减法"
+    ],
+    "usphone": "səbˈtrækʃn",
+    "ukphone": "səbˈtrækʃn"
+  },
+  {
+    "name": "indicate",
+    "trans": [
+      "v. 表明，显示；指示；示意"
+    ],
+    "usphone": "ˈɪndɪkeɪt",
+    "ukphone": "ˈɪndɪkeɪt"
+  },
+  {
+    "name": "penetrate",
+    "trans": [
+      "v. 渗入，进入；穿透；看透"
+    ],
+    "usphone": "ˈpenətreɪt",
+    "ukphone": "ˈpenətreɪt"
+  },
+  {
+    "name": "penetrating",
+    "trans": [
+      "adj. 有渗透力的；尖锐的，深刻的；（目光）锐利的"
+    ],
+    "usphone": "ˈpenətreɪtɪŋ",
+    "ukphone": "ˈpenətreɪtɪŋ"
+  },
+  {
+    "name": "transfer",
+    "trans": [
+      "v. 转移；调动；转让；转学；换乘",
+      "n. 转移"
+    ],
+    "usphone": "trænsˈfɜːr",
+    "ukphone": "trænsˈfɜː"
+  },
+  {
+    "name": "property",
+    "trans": [
+      "n. 房产，地产；财产；特性"
+    ],
+    "usphone": "ˈprɑːpərti",
+    "ukphone": "ˈprɒpəti"
+  },
+  {
+    "name": "residence",
+    "trans": [
+      "n. 住处，住宅；居住；居住资格"
+    ],
+    "usphone": "ˈrezɪdəns",
+    "ukphone": "ˈrezɪdəns"
+  },
+  {
+    "name": "dominate",
+    "trans": [
+      "v. 支配，控制；在……中占首要地位；俯瞰"
+    ],
+    "usphone": "ˈdɑːmɪneɪt",
+    "ukphone": "ˈdɒmɪneɪt"
+  },
+  {
+    "name": "optimistic",
+    "trans": [
+      "adj. 乐观的，乐观主义的"
+    ],
+    "usphone": "ˌɑːptɪˈmɪstɪk",
+    "ukphone": "ˌɒptɪˈmɪstɪk"
+  },
+  {
+    "name": "lest",
+    "trans": [
+      "conj. 唯恐，以免"
+    ],
+    "usphone": "lest",
+    "ukphone": "lest"
+  },
+  {
+    "name": "overlook",
+    "trans": [
+      "v. 忽视，忽略；俯瞰"
+    ],
+    "usphone": "ˌoʊvərˈlʊk",
+    "ukphone": "ˌəʊvəˈlʊk"
+  },
+  {
+    "name": "accuse",
+    "trans": [
+      "v. 指责；控告"
+    ],
+    "usphone": "əˈkjuːz",
+    "ukphone": "əˈkjuːz"
+  },
+  {
+    "name": "overwhelming",
+    "trans": [
+      "adj. 难以应对的，势不可当的；巨大的"
+    ],
+    "usphone": "ˌoʊvərˈwelmɪŋ",
+    "ukphone": "ˌəʊvəˈwelmɪŋ"
+  },
+  {
+    "name": "controversy",
+    "trans": [
+      "n. 争议，争论"
+    ],
+    "usphone": "ˈkɑːntrəvɜːrsi",
+    "ukphone": "ˈkɒntrəvɜːsi"
+  },
+  {
+    "name": "angle",
+    "trans": [
+      "v. 使倾斜，把……对着",
+      "n. 角；角度，观点"
+    ],
+    "usphone": "ˈæŋɡl",
+    "ukphone": "ˈæŋɡl"
+  },
+  {
+    "name": "prescribe",
+    "trans": [
+      "v. 规定，指示；开（药）"
+    ],
+    "usphone": "prɪˈskraɪb",
+    "ukphone": "prɪˈskraɪb"
+  },
+  {
+    "name": "whatsoever",
+    "trans": [
+      "adv. （用于否定词后）丝毫，任何",
+      "pron. 无论什么"
+    ],
+    "usphone": "ˌwʌtsoʊˈevər",
+    "ukphone": "ˌwɒtsəʊˈevə(r)"
+  },
+  {
+    "name": "rejoice",
+    "trans": [
+      "v. 感到高兴，充满喜悦"
+    ],
+    "usphone": "rɪˈdʒɔɪs",
+    "ukphone": "rɪˈdʒɔɪs"
+  },
+  {
+    "name": "precaution",
+    "trans": [
+      "n. 告诫，提醒；预防措施"
+    ],
+    "usphone": "prɪˈkɔːʃn",
+    "ukphone": "prɪˈkɔːʃn"
+  },
+  {
+    "name": "withstand",
+    "trans": [
+      "v. 顶住，经受住"
+    ],
+    "usphone": "wɪθˈstænd",
+    "ukphone": "wɪðˈstænd"
+  },
+  {
+    "name": "specify",
+    "trans": [
+      "v. 明确说明，具体指定"
+    ],
+    "usphone": "ˈspesɪfaɪ",
+    "ukphone": "ˈspesɪfaɪ"
+  },
+  {
+    "name": "trace",
+    "trans": [
+      "v. 勾画出，描摹；追溯；追踪",
+      "n. 痕迹；微量"
+    ],
+    "usphone": "treɪs",
+    "ukphone": "treɪs"
+  },
+  {
+    "name": "rush into",
+    "trans": [
+      "仓促行事；冲进"
+    ],
+    "usphone": "ˈrʌʃ ɪntu",
+    "ukphone": "ˈrʌʃ ɪntuː"
+  },
+  {
+    "name": "in haste",
+    "trans": [
+      "匆忙地"
+    ],
+    "usphone": "ˌɪn ˈheɪst",
+    "ukphone": "ˌɪn ˈheɪst"
+  },
+  {
+    "name": "try sth on",
+    "trans": [
+      "试穿某物"
+    ],
+    "usphone": "ˌtraɪ sʌmθɪŋ ˈɑːn",
+    "ukphone": "ˌtraɪ sʌmθɪŋ ˈɒn"
+  },
+  {
+    "name": "get out of control",
+    "trans": [
+      "失去控制"
+    ],
+    "usphone": "ˌɡet aʊt əv kənˈtroʊl",
+    "ukphone": "ˌɡet aʊt əv kənˈtrəʊl"
+  },
+  {
+    "name": "fall apart",
+    "trans": [
+      "崩溃；破碎，散架"
+    ],
+    "usphone": "ˌfɔːl əˈpɑːrt",
+    "ukphone": "ˌfɔːl əˈpɑːt"
+  },
+  {
+    "name": "go downhill",
+    "trans": [
+      "走下坡路，恶化"
+    ],
+    "usphone": "ˌɡoʊ ˌdaʊnˈhɪl",
+    "ukphone": "ˌɡəʊ ˌdaʊnˈhɪl"
+  },
+  {
+    "name": "settle for",
+    "trans": [
+      "勉强接受，将就"
+    ],
+    "usphone": "ˈsetl fɔːr",
+    "ukphone": "ˈsetl fɔː(r)"
+  },
+  {
+    "name": "be depressed about",
+    "trans": [
+      "为……感到沮丧"
+    ],
+    "usphone": "ˌbiː dɪprest əˈbaʊt",
+    "ukphone": "ˌbiː dɪprest əˈbaʊt"
+  },
+  {
+    "name": "struggle to do sth",
+    "trans": [
+      "努力做某事，挣扎着做某事"
+    ],
+    "usphone": "ˌstrʌɡl tə duː ˈsʌmθɪŋ",
+    "ukphone": "ˌstrʌɡl tə duː ˈsʌmθɪŋ"
+  }
+]
