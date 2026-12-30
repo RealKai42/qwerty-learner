@@ -56,6 +56,14 @@ test('the rest of a wrong syllable is no further mistake', () => {
   expect(results[0].wrongCount).toBe(1)
 })
 
+test('the keyboard hears of every key of a wrong syllable', () => {
+  const { typer, type } = start('한국', { onMistake: 'continue' })
+  const shown: (string | undefined)[] = []
+  typer.subscribe(() => shown.push(typer.nextKey))
+  type('ㅂㅏㄴㄱ')
+  expect(shown).toEqual(['k', 's', 'r', 'n'])
+})
+
 test('after a wrong key, the letters that the fingers still type are no mistakes', () => {
   const { typer, type } = start('Straße')
   type('stras')

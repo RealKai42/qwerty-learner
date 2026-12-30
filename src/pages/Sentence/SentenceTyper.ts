@@ -467,6 +467,8 @@ export class SentenceTyper implements LineTyper {
     word.keysToPass = isPassed ? word.keysToPass - 1 : 0
     if (isPassed) {
       this.events.onKey?.(true)
+      // The keyboard shows the next one.
+      this.notify()
       return true
     }
 
