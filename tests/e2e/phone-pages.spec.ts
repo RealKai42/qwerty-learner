@@ -337,6 +337,7 @@ for (const width of [320, 390]) {
     await page.goto('/gallery')
     // Otherwise the cards out of view have no layout.
     await page.addStyleTag({ content: '* { content-visibility: visible !important }' })
+    const languages = page.getByRole('radiogroup', { name: '语言' }).getByRole('radio')
     const tabs = page.getByRole('radiogroup', { name: '在学什么' }).getByRole('radio')
     await expect(tabs.first()).toBeVisible()
     const getCutNames = () =>
@@ -354,12 +355,17 @@ for (const width of [320, 390]) {
       )
     for (let tab = 0; tab < (await tabs.count()); tab += 1) {
       await tabs.nth(tab).click()
-      const shelves = page.getByRole('radiogroup').nth(1).getByRole('radio')
+      const shelves = page.getByRole('radiogroup', { name: '分类' }).getByRole('radio')
       const count = Math.max(1, await shelves.count())
       for (let shelf = 0; shelf < count; shelf += 1) {
         if (count > 1) await shelves.nth(shelf).click()
         expect(await getCutNames()).toEqual([])
       }
+    }
+    for (const language of (await languages.all()).slice(1)) {
+      await language.click()
+      expect(await getCutNames()).toEqual([])
+      expect(await language.evaluate((option) => option.getBoundingClientRect().right <= innerWidth)).toBe(true)
     }
   })
 }
@@ -380,13 +386,27 @@ test('an invitation to donate compares a chapter on a phone only with others fro
   await expect(page.getByRole('heading', { name: /打得更快了/ })).toBeVisible()
 })
 
+test('the dictionaries of the user are at the end of the line of the title', async ({ page }) => {
+  await openWords(page, ['cancel'])
+  await page.goto('/gallery')
+  const mine = page.getByRole('button', { name: '我的词库' })
+  await page.getByRole('searchbox').fill('雅思')
+  await expect(page.getByRole('radio', { name: '德语' })).toBeHidden()
+  await mine.click()
+  await expect(page.getByRole('searchbox')).toHaveValue('')
+  await expect(mine).toHaveAttribute('aria-pressed', 'true')
+  await expect(page.getByText('把自己的单词表变成词库')).toBeVisible()
+  await page.getByRole('radio', { name: '德语' }).click()
+  await expect(mine).toHaveAttribute('aria-pressed', 'false')
+  await expect(page.getByRole('radio', { name: '德语' })).toBeChecked()
+})
+
 test('the row of tabs shows the one that is open', async ({ page }) => {
   await openWords(page, ['cancel'])
   await page.goto('/gallery')
-  const mine = page.getByRole('radio', { name: '我的词库' })
-  await mine.click()
-  const isInView = () => mine.evaluate((tab) => tab.getBoundingClientRect().right <= innerWidth)
-  await expect.poll(isInView).toBe(true)
+  const code = page.getByRole('radio', { name: '编程', exact: true })
+  await code.click()
+  await expect.poll(() => code.evaluate((tab) => tab.getBoundingClientRect().right <= innerWidth)).toBe(true)
 })
 
 test('the share picture can be saved on a phone', async ({ page }) => {

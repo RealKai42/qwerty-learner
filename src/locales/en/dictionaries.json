@@ -2629,7 +2629,7 @@
     },
     "german-gaozhong": {
       "name": "German for High School",
-      "description": "Words that the German curriculum of Chinese high schools requires, by topic, with Chinese translations"
+      "description": "Words that the German curriculum of Chinese high schools requires, with Chinese translations"
     },
     "topik-1": {
       "name": "TOPIK Beginner (levels 1–2)",
@@ -2644,7 +2644,7 @@
       "description": "New Generation College German 2, with Chinese translations"
     },
     "topik-2": {
-      "name": "TOPIK Intermediate (levels 3–4)",
+      "name": "TOPIK II Intermediate (levels 3–4)",
       "description": "Words for the intermediate level of the Korean proficiency test, with Chinese translations"
     },
     "yonsei-korean-1": {
@@ -3155,7 +3155,15 @@
     "片假名": "Katakana",
     "中文释义": "Chinese meanings",
     "英文释义": "English meanings",
+    "英语": "English",
+    "其他": "Other",
     "其他语言": "Other languages",
+    "入门": "First steps",
+    "教材": "Textbooks",
+    "考试": "Exams",
+    "常用词和用法": "Common words and usage",
+    "生活和工作": "Life and work",
+    "新一代大学德语": "New College German",
     "德语": "German",
     "哈萨克语": "Kazakh",
     "韩语": "Korean",

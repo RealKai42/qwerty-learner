@@ -9856,7 +9856,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-gaozhong',
     name: '高中德语（课标词汇）',
-    description: '高中德语课程标准要求的词，中文释义，按主题排列',
+    description: '高中德语课程标准要求的词，中文释义，每个词有例句',
     category: '德语学习',
     tags: ['高中课标'],
     url: '/dicts/German_Gaozhong.json',
@@ -9879,7 +9879,7 @@ const germanExam: DictionaryResource[] = [
     id: 'en2german',
     name: '英语 德译',
     description: '英语词汇，德语翻译',
-    category: '德语学习',
+    category: '英语学习',
     tags: ['基础'],
     url: '/dicts/en2german.json',
     length: 5025,
@@ -9926,7 +9926,7 @@ const koreanDicts: DictionaryResource[] = [
   {
     id: 'topik-2',
     name: 'TOPIK 中级（3–4 级）',
-    description: '韩国语能力考试中级的词，中文释义，按主题排列',
+    description: '韩国语能力考试中级的词，中文释义，每个词有例句',
     category: '韩语学习',
     tags: ['TOPIK'],
     url: '/dicts/Topik2.json',
