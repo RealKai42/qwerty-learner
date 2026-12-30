@@ -1,0 +1,2850 @@
+[
+  {
+    "name": "phonetics",
+    "trans": [
+      "n. 语音学（研究语音怎样发出、传播和听到）"
+    ],
+    "usphone": "fəˈnetɪks",
+    "ukphone": "fəˈnetɪks"
+  },
+  {
+    "name": "phonology",
+    "trans": [
+      "n. 音系学（研究一种语言的语音系统）"
+    ],
+    "usphone": "fəˈnɑːlədʒi",
+    "ukphone": "fəˈnɒlədʒi"
+  },
+  {
+    "name": "phoneme",
+    "trans": [
+      "n. 音位（能区别词义的最小语音单位）"
+    ],
+    "usphone": "ˈfoʊniːm",
+    "ukphone": "ˈfəʊniːm"
+  },
+  {
+    "name": "allophone",
+    "trans": [
+      "n. 音位变体"
+    ],
+    "usphone": "ˈæləfoʊn",
+    "ukphone": "ˈæləfəʊn"
+  },
+  {
+    "name": "minimal pair",
+    "trans": [
+      "最小对立体（只差一个音的一对词）"
+    ],
+    "usphone": "ˈmɪnɪml ˈper",
+    "ukphone": "ˈmɪnɪml ˈpeə"
+  },
+  {
+    "name": "complementary distribution",
+    "trans": [
+      "互补分布（变体各占不同位置，从不对立）"
+    ],
+    "usphone": "ˌkɑːmplɪˈmentri ˌdɪstrɪˈbjuːʃn",
+    "ukphone": "ˌkɒmplɪˈmentri ˌdɪstrɪˈbjuːʃn"
+  },
+  {
+    "name": "phonetic transcription",
+    "trans": [
+      "音标标注；标音"
+    ],
+    "usphone": "fəˈnetɪk trænˈskrɪpʃən",
+    "ukphone": "fəˈnetɪk trænˈskrɪpʃn"
+  },
+  {
+    "name": "vowel",
+    "trans": [
+      "n. 元音"
+    ],
+    "usphone": "ˈvaʊəl",
+    "ukphone": "ˈvaʊəl"
+  },
+  {
+    "name": "consonant",
+    "trans": [
+      "n. 辅音"
+    ],
+    "usphone": "ˈkɑːnsənənt",
+    "ukphone": "ˈkɒnsənənt"
+  },
+  {
+    "name": "monophthong",
+    "trans": [
+      "n. 单元音"
+    ],
+    "usphone": "ˈmɑːnəfθɔːŋ",
+    "ukphone": "ˈmɒnəfθɒŋ"
+  },
+  {
+    "name": "diphthong",
+    "trans": [
+      "n. 双元音"
+    ],
+    "usphone": "ˈdɪfθɔːŋ",
+    "ukphone": "ˈdɪfθɒŋ"
+  },
+  {
+    "name": "schwa",
+    "trans": [
+      "n. 中央元音（最常见的弱读元音）"
+    ],
+    "usphone": "ʃwɑː",
+    "ukphone": "ʃwɑː"
+  },
+  {
+    "name": "semi-vowel",
+    "trans": [
+      "n. 半元音"
+    ],
+    "usphone": "ˈsemiˌvaʊəl",
+    "ukphone": "ˈsemiˌvaʊəl"
+  },
+  {
+    "name": "place of articulation",
+    "trans": [
+      "发音部位"
+    ],
+    "usphone": "ˈpleɪs əv ɑːrˌtɪkjuˈleɪʃn",
+    "ukphone": "ˈpleɪs əv ɑːˌtɪkjuˈleɪʃn"
+  },
+  {
+    "name": "manner of articulation",
+    "trans": [
+      "发音方式"
+    ],
+    "usphone": "ˈmænər əv ɑːrˌtɪkjuˈleɪʃn",
+    "ukphone": "ˈmænə əv ɑːˌtɪkjuˈleɪʃn"
+  },
+  {
+    "name": "bilabial",
+    "trans": [
+      "adj. 双唇的（音）"
+    ],
+    "usphone": "ˌbaɪˈleɪbiəl",
+    "ukphone": "ˌbaɪˈleɪbiəl"
+  },
+  {
+    "name": "labiodental",
+    "trans": [
+      "adj. 唇齿的（音）"
+    ],
+    "usphone": "ˌleɪbioʊˈdentl",
+    "ukphone": "ˌleɪbiəʊˈdentl"
+  },
+  {
+    "name": "alveolar",
+    "trans": [
+      "adj. 齿龈的（音）"
+    ],
+    "usphone": "ælˈviːələr",
+    "ukphone": "ælˈviːələ"
+  },
+  {
+    "name": "velar",
+    "trans": [
+      "adj. 软腭的（音）"
+    ],
+    "usphone": "ˈviːlər",
+    "ukphone": "ˈviːlə"
+  },
+  {
+    "name": "glottal",
+    "trans": [
+      "adj. 声门的；喉的（音）"
+    ],
+    "usphone": "ˈɡlɑːtl",
+    "ukphone": "ˈɡlɒtl"
+  },
+  {
+    "name": "plosive",
+    "trans": [
+      "n. 爆破音"
+    ],
+    "usphone": "ˈploʊsɪv",
+    "ukphone": "ˈpləʊsɪv"
+  },
+  {
+    "name": "fricative",
+    "trans": [
+      "n. 摩擦音"
+    ],
+    "usphone": "ˈfrɪkətɪv",
+    "ukphone": "ˈfrɪkətɪv"
+  },
+  {
+    "name": "affricate",
+    "trans": [
+      "n. 塞擦音；破擦音"
+    ],
+    "usphone": "ˈæfrɪkət",
+    "ukphone": "ˈæfrɪkət"
+  },
+  {
+    "name": "nasal",
+    "trans": [
+      "n. 鼻音"
+    ],
+    "usphone": "ˈneɪzl",
+    "ukphone": "ˈneɪzl"
+  },
+  {
+    "name": "voiced",
+    "trans": [
+      "adj. 浊的（声带振动）"
+    ],
+    "usphone": "vɔɪst",
+    "ukphone": "vɔɪst"
+  },
+  {
+    "name": "voiceless",
+    "trans": [
+      "adj. 清的（声带不振动）"
+    ],
+    "usphone": "ˈvɔɪsləs",
+    "ukphone": "ˈvɔɪslɪs"
+  },
+  {
+    "name": "aspirated",
+    "trans": [
+      "adj. 送气的"
+    ],
+    "usphone": "ˈæspəreɪtɪd",
+    "ukphone": "ˈæspəreɪtɪd"
+  },
+  {
+    "name": "rounded",
+    "trans": [
+      "adj. 圆唇的"
+    ],
+    "usphone": "ˈraʊndɪd",
+    "ukphone": "ˈraʊndɪd"
+  },
+  {
+    "name": "syllable",
+    "trans": [
+      "n. 音节"
+    ],
+    "usphone": "ˈsɪləbl",
+    "ukphone": "ˈsɪləbl"
+  },
+  {
+    "name": "consonant cluster",
+    "trans": [
+      "辅音连缀；辅音丛"
+    ],
+    "usphone": "ˈkɑːnsənənt ˈklʌstər",
+    "ukphone": "ˈkɒnsənənt ˈklʌstə"
+  },
+  {
+    "name": "word stress",
+    "trans": [
+      "单词重音"
+    ],
+    "usphone": "ˈwɜːrd ˈstres",
+    "ukphone": "ˈwɜːd ˈstres"
+  },
+  {
+    "name": "primary stress",
+    "trans": [
+      "主重音"
+    ],
+    "usphone": "ˈpraɪmeri ˈstres",
+    "ukphone": "ˈpraɪməri ˈstres"
+  },
+  {
+    "name": "secondary stress",
+    "trans": [
+      "次重音"
+    ],
+    "usphone": "ˈsekənderi ˈstres",
+    "ukphone": "ˈsekəndəri ˈstres"
+  },
+  {
+    "name": "sentence stress",
+    "trans": [
+      "句子重音"
+    ],
+    "usphone": "ˈsentəns ˈstres",
+    "ukphone": "ˈsentəns ˈstres"
+  },
+  {
+    "name": "content word",
+    "trans": [
+      "实词（名词、动词等有实在意义的词）"
+    ],
+    "usphone": "ˈkɑːntent ˈwɜːrd",
+    "ukphone": "ˈkɒntent ˈwɜːd"
+  },
+  {
+    "name": "function word",
+    "trans": [
+      "虚词；功能词（冠词、介词等）"
+    ],
+    "usphone": "ˈfʌŋkʃn ˈwɜːrd",
+    "ukphone": "ˈfʌŋkʃn ˈwɜːd"
+  },
+  {
+    "name": "strong form",
+    "trans": [
+      "强读式"
+    ],
+    "usphone": "ˈstrɔːŋ ˈfɔːrm",
+    "ukphone": "ˈstrɒŋ ˈfɔːm"
+  },
+  {
+    "name": "weak form",
+    "trans": [
+      "弱读式"
+    ],
+    "usphone": "ˈwiːk ˈfɔːrm",
+    "ukphone": "ˈwiːk ˈfɔːm"
+  },
+  {
+    "name": "rhythm",
+    "trans": [
+      "n. 节奏"
+    ],
+    "usphone": "ˈrɪðəm",
+    "ukphone": "ˈrɪðəm"
+  },
+  {
+    "name": "stress-timed",
+    "trans": [
+      "adj. 以重音计时的（节奏）"
+    ],
+    "usphone": "ˈstrestaɪmd",
+    "ukphone": "ˈstrestaɪmd"
+  },
+  {
+    "name": "sense group",
+    "trans": [
+      "意群"
+    ],
+    "usphone": "ˈsens ˈɡruːp",
+    "ukphone": "ˈsens ˈɡruːp"
+  },
+  {
+    "name": "intonation",
+    "trans": [
+      "n. 语调"
+    ],
+    "usphone": "ˌɪntəˈneɪʃn",
+    "ukphone": "ˌɪntəˈneɪʃn"
+  },
+  {
+    "name": "rising tone",
+    "trans": [
+      "升调"
+    ],
+    "usphone": "ˈraɪzɪŋ ˈtoʊn",
+    "ukphone": "ˈraɪzɪŋ ˈtəʊn"
+  },
+  {
+    "name": "falling tone",
+    "trans": [
+      "降调"
+    ],
+    "usphone": "ˈfɔːlɪŋ ˈtoʊn",
+    "ukphone": "ˈfɔːlɪŋ ˈtəʊn"
+  },
+  {
+    "name": "pitch",
+    "trans": [
+      "n. 音高"
+    ],
+    "usphone": "pɪtʃ",
+    "ukphone": "pɪtʃ"
+  },
+  {
+    "name": "linking",
+    "trans": [
+      "n. 连读"
+    ],
+    "usphone": "ˈlɪŋkɪŋ",
+    "ukphone": "ˈlɪŋkɪŋ"
+  },
+  {
+    "name": "incomplete plosion",
+    "trans": [
+      "不完全爆破；失去爆破"
+    ],
+    "usphone": "ˌɪnkəmˈpliːt ˈploʊʒn",
+    "ukphone": "ˌɪnkəmˈpliːt ˈpləʊʒn"
+  },
+  {
+    "name": "elision",
+    "trans": [
+      "n. 省音；音的省略"
+    ],
+    "usphone": "ɪˈlɪʒn",
+    "ukphone": "ɪˈlɪʒn"
+  },
+  {
+    "name": "assimilation",
+    "trans": [
+      "n. 同化（一个音受邻音影响而变）"
+    ],
+    "usphone": "əˌsɪməˈleɪʃn",
+    "ukphone": "əˌsɪməˈleɪʃn"
+  },
+  {
+    "name": "progressive assimilation",
+    "trans": [
+      "顺同化（前音影响后音）"
+    ],
+    "usphone": "prəˈɡresɪv əˌsɪməˈleɪʃn",
+    "ukphone": "prəˈɡresɪv əˌsɪməˈleɪʃn"
+  },
+  {
+    "name": "regressive assimilation",
+    "trans": [
+      "逆同化（后音影响前音）"
+    ],
+    "usphone": "rɪˈɡresɪv əˌsɪməˈleɪʃn",
+    "ukphone": "rɪˈɡresɪv əˌsɪməˈleɪʃn"
+  },
+  {
+    "name": "received pronunciation",
+    "trans": [
+      "标准英音（公认发音）"
+    ],
+    "usphone": "rɪˈsiːvd prəˌnʌnsiˈeɪʃn",
+    "ukphone": "rɪˈsiːvd prəˌnʌnsiˈeɪʃən"
+  },
+  {
+    "name": "morphology",
+    "trans": [
+      "n. 形态学（研究词的内部结构）"
+    ],
+    "usphone": "mɔːrˈfɑːlədʒi",
+    "ukphone": "mɔːˈfɒlədʒi"
+  },
+  {
+    "name": "morpheme",
+    "trans": [
+      "n. 语素；词素（最小的有意义单位）"
+    ],
+    "usphone": "ˈmɔːrfiːm",
+    "ukphone": "ˈmɔːfiːm"
+  },
+  {
+    "name": "free morpheme",
+    "trans": [
+      "自由语素（能独立成词）"
+    ],
+    "usphone": "ˈfriː ˈmɔːrfiːm",
+    "ukphone": "ˈfriː ˈmɔːfiːm"
+  },
+  {
+    "name": "bound morpheme",
+    "trans": [
+      "黏着语素（不能独立成词）"
+    ],
+    "usphone": "ˈbaʊnd ˈmɔːrfiːm",
+    "ukphone": "ˈbaʊnd ˈmɔːfiːm"
+  },
+  {
+    "name": "affix",
+    "trans": [
+      "n. 词缀"
+    ],
+    "usphone": "ˈæfɪks",
+    "ukphone": "ˈæfɪks"
+  },
+  {
+    "name": "prefix",
+    "trans": [
+      "n. 前缀"
+    ],
+    "usphone": "ˈpriːfɪks",
+    "ukphone": "ˈpriːfɪks"
+  },
+  {
+    "name": "suffix",
+    "trans": [
+      "n. 后缀"
+    ],
+    "usphone": "ˈsʌfɪks",
+    "ukphone": "ˈsʌfɪks"
+  },
+  {
+    "name": "word root",
+    "trans": [
+      "词根"
+    ],
+    "usphone": "ˈwɜːrd ˈruːt",
+    "ukphone": "ˈwɜːd ˈruːt"
+  },
+  {
+    "name": "word formation",
+    "trans": [
+      "构词法"
+    ],
+    "usphone": "ˈwɜːrd fɔːrˈmeɪʃn",
+    "ukphone": "ˈwɜːd fɔːˈmeɪʃn"
+  },
+  {
+    "name": "inflection",
+    "trans": [
+      "n. 屈折变化（只变语法形式，不成新词）"
+    ],
+    "usphone": "ɪnˈflekʃən",
+    "ukphone": "ɪnˈflekʃn"
+  },
+  {
+    "name": "derivation",
+    "trans": [
+      "n. 派生法（加词缀构成新词）"
+    ],
+    "usphone": "ˌderɪˈveɪʃn",
+    "ukphone": "ˌderɪˈveɪʃn"
+  },
+  {
+    "name": "compounding",
+    "trans": [
+      "n. 合成法；复合法"
+    ],
+    "usphone": "kəmˈpaʊndɪŋ",
+    "ukphone": "kəmˈpaʊndɪŋ"
+  },
+  {
+    "name": "conversion",
+    "trans": [
+      "n. 转化法（词形不变，词性改变）"
+    ],
+    "usphone": "kənˈvɜːrʒn",
+    "ukphone": "kənˈvɜːʃn"
+  },
+  {
+    "name": "blending",
+    "trans": [
+      "n. 拼缀法（各取一部分拼成新词）"
+    ],
+    "usphone": "ˈblendɪŋ",
+    "ukphone": "ˈblendɪŋ"
+  },
+  {
+    "name": "clipping",
+    "trans": [
+      "n. 截短法"
+    ],
+    "usphone": "ˈklɪpɪŋ",
+    "ukphone": "ˈklɪpɪŋ"
+  },
+  {
+    "name": "back-formation",
+    "trans": [
+      "n. 逆构词法（去掉假想的词缀）"
+    ],
+    "usphone": "ˈbækfɔːrˌmeɪʃn",
+    "ukphone": "ˈbækfɔːˌmeɪʃn"
+  },
+  {
+    "name": "acronym",
+    "trans": [
+      "n. 首字母拼音词（连成一个词读）"
+    ],
+    "usphone": "ˈækrənɪm",
+    "ukphone": "ˈækrənɪm"
+  },
+  {
+    "name": "initialism",
+    "trans": [
+      "n. 首字母缩略词（逐个字母读）"
+    ],
+    "usphone": "ɪˈnɪʃəlɪzəm",
+    "ukphone": "ɪˈnɪʃəlɪzəm"
+  },
+  {
+    "name": "semantics",
+    "trans": [
+      "n. 语义学"
+    ],
+    "usphone": "sɪˈmæntɪks",
+    "ukphone": "sɪˈmæntɪks"
+  },
+  {
+    "name": "conceptual meaning",
+    "trans": [
+      "概念意义（词典里的基本意义）"
+    ],
+    "usphone": "kənˈseptʃuəl ˈmiːnɪŋ",
+    "ukphone": "kənˈseptʃuəl ˈmiːnɪŋ"
+  },
+  {
+    "name": "denotation",
+    "trans": [
+      "n. 外延意义；本义"
+    ],
+    "usphone": "ˌdiːnoʊˈteɪʃən",
+    "ukphone": "ˌdiːnəʊˈteɪʃən"
+  },
+  {
+    "name": "connotation",
+    "trans": [
+      "n. 内涵意义；联想意义"
+    ],
+    "usphone": "ˌkɑːnəˈteɪʃn",
+    "ukphone": "ˌkɒnəˈteɪʃn"
+  },
+  {
+    "name": "collocative meaning",
+    "trans": [
+      "搭配意义"
+    ],
+    "usphone": "ˈkɑːləkeɪtɪv ˈmiːnɪŋ",
+    "ukphone": "ˈkɒləkətɪv ˈmiːnɪŋ"
+  },
+  {
+    "name": "collocation",
+    "trans": [
+      "n. 搭配"
+    ],
+    "usphone": "ˌkɑːləˈkeɪʃn",
+    "ukphone": "ˌkɒləˈkeɪʃən"
+  },
+  {
+    "name": "synonym",
+    "trans": [
+      "n. 同义词"
+    ],
+    "usphone": "ˈsɪnənɪm",
+    "ukphone": "ˈsɪnənɪm"
+  },
+  {
+    "name": "antonym",
+    "trans": [
+      "n. 反义词"
+    ],
+    "usphone": "ˈæntənɪm",
+    "ukphone": "ˈæntənɪm"
+  },
+  {
+    "name": "gradable antonym",
+    "trans": [
+      "等级反义词（中间有过渡，如冷和热）"
+    ],
+    "usphone": "ˈɡreɪdəbl ˈæntənɪm",
+    "ukphone": "ˈɡreɪdəbl ˈæntənɪm"
+  },
+  {
+    "name": "complementary antonym",
+    "trans": [
+      "互补反义词（非此即彼，如死和活）"
+    ],
+    "usphone": "ˌkɑːmplɪˈmentri ˈæntənɪm",
+    "ukphone": "ˌkɒmplɪˈmentri ˈæntənɪm"
+  },
+  {
+    "name": "relational opposite",
+    "trans": [
+      "关系反义词；逆向反义词（如买和卖）"
+    ],
+    "usphone": "rɪˈleɪʃənl ˈɑːpəzɪt",
+    "ukphone": "rɪˈleɪʃənl ˈɒpəzɪt"
+  },
+  {
+    "name": "polysemy",
+    "trans": [
+      "n. 一词多义"
+    ],
+    "usphone": "pəˈlɪsəmi",
+    "ukphone": "pəˈlɪsəmi"
+  },
+  {
+    "name": "homonymy",
+    "trans": [
+      "n. 同音或同形异义关系"
+    ],
+    "usphone": "həˈmɑːnəmi",
+    "ukphone": "həˈmɒnəmi"
+  },
+  {
+    "name": "homophone",
+    "trans": [
+      "n. 同音异义词（音同形不同）"
+    ],
+    "usphone": "ˈhɑːməfoʊn",
+    "ukphone": "ˈhɒməfəʊn"
+  },
+  {
+    "name": "homograph",
+    "trans": [
+      "n. 同形异义词（形同，音可不同）"
+    ],
+    "usphone": "ˈhɑːməɡræf",
+    "ukphone": "ˈhɒməɡrɑːf"
+  },
+  {
+    "name": "hyponymy",
+    "trans": [
+      "n. 上下义关系"
+    ],
+    "usphone": "haɪˈpɑːnəmi",
+    "ukphone": "haɪˈpɒnəmi"
+  },
+  {
+    "name": "hyponym",
+    "trans": [
+      "n. 下义词（意义较具体的词）"
+    ],
+    "usphone": "ˈhaɪpənɪm",
+    "ukphone": "ˈhaɪpənɪm"
+  },
+  {
+    "name": "superordinate",
+    "trans": [
+      "n. 上义词（意义较概括的词）"
+    ],
+    "usphone": "ˌsuːpərˈɔːrdɪnət",
+    "ukphone": "ˌsuːpərˈɔːdɪnət"
+  },
+  {
+    "name": "semantic field",
+    "trans": [
+      "语义场"
+    ],
+    "usphone": "sɪˈmæntɪk ˈfiːld",
+    "ukphone": "sɪˈmæntɪk ˈfiːld"
+  },
+  {
+    "name": "syntax",
+    "trans": [
+      "n. 句法；句法学"
+    ],
+    "usphone": "ˈsɪntæks",
+    "ukphone": "ˈsɪntæks"
+  },
+  {
+    "name": "constituent",
+    "trans": [
+      "n. 成分（构成句子的词或词组单位）"
+    ],
+    "usphone": "kənˈstɪtʃuənt",
+    "ukphone": "kənˈstɪtʃuənt"
+  },
+  {
+    "name": "determiner",
+    "trans": [
+      "n. 限定词"
+    ],
+    "usphone": "dɪˈtɜːrmɪnər",
+    "ukphone": "dɪˈtɜːmɪnə"
+  },
+  {
+    "name": "aspect",
+    "trans": [
+      "n. 体（进行体、完成体）"
+    ],
+    "usphone": "ˈæspekt",
+    "ukphone": "ˈæspekt"
+  },
+  {
+    "name": "passive voice",
+    "trans": [
+      "被动语态"
+    ],
+    "usphone": "ˈpæsɪv ˈvɔɪs",
+    "ukphone": "ˈpæsɪv ˈvɔɪs"
+  },
+  {
+    "name": "subjunctive mood",
+    "trans": [
+      "虚拟语气"
+    ],
+    "usphone": "səbˈdʒʌŋktɪv ˈmuːd",
+    "ukphone": "səbˈdʒʌŋktɪv ˈmuːd"
+  },
+  {
+    "name": "non-finite verb",
+    "trans": [
+      "非谓语动词；非限定动词"
+    ],
+    "usphone": "ˌnɑːnˈfaɪnaɪt ˈvɜːrb",
+    "ukphone": "ˌnɒnˈfaɪnaɪt ˈvɜːb"
+  },
+  {
+    "name": "subject-verb agreement",
+    "trans": [
+      "主谓一致"
+    ],
+    "usphone": "ˌsʌbdʒɪktˈvɜːrb əˈɡriːmənt",
+    "ukphone": "ˌsʌbdʒɪktˈvɜːb əˈɡriːmənt"
+  },
+  {
+    "name": "subordinate clause",
+    "trans": [
+      "从句"
+    ],
+    "usphone": "səˈbɔːrdɪnət ˈklɔːz",
+    "ukphone": "səˈbɔːdɪnət ˈklɔːz"
+  },
+  {
+    "name": "relative clause",
+    "trans": [
+      "定语从句；关系从句"
+    ],
+    "usphone": "ˈrelətɪv ˈklɔːz",
+    "ukphone": "ˈrelətɪv ˈklɔːz"
+  },
+  {
+    "name": "restrictive relative clause",
+    "trans": [
+      "限制性定语从句"
+    ],
+    "usphone": "rɪˈstrɪktɪv ˈrelətɪv ˈklɔːz",
+    "ukphone": "rɪˈstrɪktɪv ˈrelətɪv ˈklɔːz"
+  },
+  {
+    "name": "adverbial clause",
+    "trans": [
+      "状语从句"
+    ],
+    "usphone": "ædˈvɜːrbiəl ˈklɔːz",
+    "ukphone": "ədˈvɜːbiəl ˈklɔːz"
+  },
+  {
+    "name": "nominal clause",
+    "trans": [
+      "名词性从句"
+    ],
+    "usphone": "ˈnɑːmɪnl ˈklɔːz",
+    "ukphone": "ˈnɒmɪnl ˈklɔːz"
+  },
+  {
+    "name": "appositive clause",
+    "trans": [
+      "同位语从句"
+    ],
+    "usphone": "əˈpɑːzətɪv ˈklɔːz",
+    "ukphone": "əˈpɒzətɪv ˈklɔːz"
+  },
+  {
+    "name": "antecedent",
+    "trans": [
+      "n. 先行词"
+    ],
+    "usphone": "ˌæntɪˈsiːdnt",
+    "ukphone": "ˌæntɪˈsiːdnt"
+  },
+  {
+    "name": "inversion",
+    "trans": [
+      "n. 倒装"
+    ],
+    "usphone": "ɪnˈvɜːrʒn",
+    "ukphone": "ɪnˈvɜːʃn"
+  },
+  {
+    "name": "ellipsis",
+    "trans": [
+      "n. 省略（语法上略去重复的词）"
+    ],
+    "usphone": "ɪˈlɪpsɪs",
+    "ukphone": "ɪˈlɪpsɪs"
+  },
+  {
+    "name": "cleft sentence",
+    "trans": [
+      "强调句；分裂句"
+    ],
+    "usphone": "ˈkleft ˈsentəns",
+    "ukphone": "ˈkleft ˈsentəns"
+  },
+  {
+    "name": "discourse",
+    "trans": [
+      "n. 语篇；话语"
+    ],
+    "usphone": "ˈdɪskɔːrs",
+    "ukphone": "ˈdɪskɔːs"
+  },
+  {
+    "name": "discourse marker",
+    "trans": [
+      "话语标记语"
+    ],
+    "usphone": "ˈdɪskɔːrs ˈmɑːrkər",
+    "ukphone": "ˈdɪskɔːs ˈmɑːkə"
+  },
+  {
+    "name": "cohesion",
+    "trans": [
+      "n. 衔接（靠词汇和语法把句子连起来）"
+    ],
+    "usphone": "koʊˈhiːʒn",
+    "ukphone": "kəʊˈhiːʒən"
+  },
+  {
+    "name": "coherence",
+    "trans": [
+      "n. 连贯（意义上前后贯通）"
+    ],
+    "usphone": "koʊˈhɪrəns",
+    "ukphone": "kəʊˈhɪərəns"
+  },
+  {
+    "name": "pragmatics",
+    "trans": [
+      "n. 语用学（研究语言在情境中的使用）"
+    ],
+    "usphone": "præɡˈmætɪks",
+    "ukphone": "præɡˈmætɪks"
+  },
+  {
+    "name": "context",
+    "trans": [
+      "n. 语境；上下文"
+    ],
+    "usphone": "ˈkɑːntekst",
+    "ukphone": "ˈkɒntekst"
+  },
+  {
+    "name": "deixis",
+    "trans": [
+      "n. 指示语（“我、这里、现在”等的指代）"
+    ],
+    "usphone": "ˈdaɪksɪs",
+    "ukphone": "ˈdaɪksɪs"
+  },
+  {
+    "name": "speech act theory",
+    "trans": [
+      "言语行为理论"
+    ],
+    "usphone": "ˈspiːtʃ ˈækt ˈθiːəri",
+    "ukphone": "ˈspiːtʃ ˈækt ˈθɪəri"
+  },
+  {
+    "name": "locutionary act",
+    "trans": [
+      "言内行为（说出字面意思）"
+    ],
+    "usphone": "ləˈkjuːʃəneri ˈækt",
+    "ukphone": "ləˈkjuːʃənəri ˈækt"
+  },
+  {
+    "name": "illocutionary act",
+    "trans": [
+      "言外行为（说话的意图）"
+    ],
+    "usphone": "ˌɪləˈkjuːʃəneri ˈækt",
+    "ukphone": "ˌɪləˈkjuːʃənəri ˈækt"
+  },
+  {
+    "name": "perlocutionary act",
+    "trans": [
+      "言后行为（话语产生的效果）"
+    ],
+    "usphone": "ˌpɜːrləˈkjuːʃəneri ˈækt",
+    "ukphone": "ˌpɜːləˈkjuːʃənəri ˈækt"
+  },
+  {
+    "name": "indirect speech act",
+    "trans": [
+      "间接言语行为"
+    ],
+    "usphone": "ˌɪndəˈrekt ˈspiːtʃ ˈækt",
+    "ukphone": "ˌɪndəˈrekt ˈspiːtʃ ˈækt"
+  },
+  {
+    "name": "cooperative principle",
+    "trans": [
+      "合作原则"
+    ],
+    "usphone": "koʊˈɑːpərətɪv ˈprɪnsəpl",
+    "ukphone": "kəʊˈɒpərətɪv ˈprɪnsəpl"
+  },
+  {
+    "name": "maxim of quantity",
+    "trans": [
+      "数量准则（信息量不多不少）"
+    ],
+    "usphone": "ˈmæksɪm əv ˈkwɑːntəti",
+    "ukphone": "ˈmæksɪm əv ˈkwɒntəti"
+  },
+  {
+    "name": "maxim of quality",
+    "trans": [
+      "质量准则（说真话，有根据）"
+    ],
+    "usphone": "ˈmæksɪm əv ˈkwɑːləti",
+    "ukphone": "ˈmæksɪm əv ˈkwɒləti"
+  },
+  {
+    "name": "maxim of relation",
+    "trans": [
+      "关系准则；关联准则（话要切题）"
+    ],
+    "usphone": "ˈmæksɪm əv rɪˈleɪʃn",
+    "ukphone": "ˈmæksɪm əv rɪˈleɪʃn"
+  },
+  {
+    "name": "maxim of manner",
+    "trans": [
+      "方式准则（清楚、简洁、有条理）"
+    ],
+    "usphone": "ˈmæksɪm əv ˈmænər",
+    "ukphone": "ˈmæksɪm əv ˈmænə"
+  },
+  {
+    "name": "conversational implicature",
+    "trans": [
+      "会话含义（言外之意）"
+    ],
+    "usphone": "ˌkɑːnvərˈseɪʃənl ɪmˈplɪkətʃər",
+    "ukphone": "ˌkɒnvəˈseɪʃənl ɪmˈplɪkətʃə"
+  },
+  {
+    "name": "politeness principle",
+    "trans": [
+      "礼貌原则"
+    ],
+    "usphone": "pəˈlaɪtnəs ˈprɪnsəpl",
+    "ukphone": "pəˈlaɪtnəs ˈprɪnsəpl"
+  },
+  {
+    "name": "presupposition",
+    "trans": [
+      "n. 预设（说话前已假定为真的内容）"
+    ],
+    "usphone": "ˌpriːsʌpəˈzɪʃn",
+    "ukphone": "ˌpriːsʌpəˈzɪʃn"
+  },
+  {
+    "name": "entailment",
+    "trans": [
+      "n. 蕴含（甲真则乙必真）"
+    ],
+    "usphone": "ɪnˈteɪlmənt",
+    "ukphone": "ɪnˈteɪlmənt"
+  },
+  {
+    "name": "register",
+    "trans": [
+      "n. 语域（随场合变化的语言变体）"
+    ],
+    "usphone": "ˈredʒɪstər",
+    "ukphone": "ˈredʒɪstə"
+  },
+  {
+    "name": "dialect",
+    "trans": [
+      "n. 方言"
+    ],
+    "usphone": "ˈdaɪəlekt",
+    "ukphone": "ˈdaɪəlekt"
+  },
+  {
+    "name": "euphemism",
+    "trans": [
+      "n. 委婉语"
+    ],
+    "usphone": "ˈjuːfəmɪzəm",
+    "ukphone": "ˈjuːfəmɪzəm"
+  },
+  {
+    "name": "simile",
+    "trans": [
+      "n. 明喻"
+    ],
+    "usphone": "ˈsɪməli",
+    "ukphone": "ˈsɪməli"
+  },
+  {
+    "name": "metaphor",
+    "trans": [
+      "n. 隐喻；暗喻"
+    ],
+    "usphone": "ˈmetəfər",
+    "ukphone": "ˈmetəfə"
+  },
+  {
+    "name": "metonymy",
+    "trans": [
+      "n. 转喻；借代（用相关事物代替）"
+    ],
+    "usphone": "məˈtɑːnəmi",
+    "ukphone": "məˈtɒnəmi"
+  },
+  {
+    "name": "synecdoche",
+    "trans": [
+      "n. 提喻（以部分代整体或相反）"
+    ],
+    "usphone": "sɪˈnekdəki",
+    "ukphone": "sɪˈnekdəki"
+  },
+  {
+    "name": "oxymoron",
+    "trans": [
+      "n. 矛盾修辞法"
+    ],
+    "usphone": "ˌɑːksɪˈmɔːrɑːn",
+    "ukphone": "ˌɒksɪˈmɔːrɒn"
+  },
+  {
+    "name": "personification",
+    "trans": [
+      "n. 拟人"
+    ],
+    "usphone": "pərˌsɑːnɪfɪˈkeɪʃn",
+    "ukphone": "pəˌsɒnɪfɪˈkeɪʃn"
+  },
+  {
+    "name": "hyperbole",
+    "trans": [
+      "n. 夸张"
+    ],
+    "usphone": "haɪˈpɜːrbəli",
+    "ukphone": "haɪˈpɜːbəli"
+  },
+  {
+    "name": "alliteration",
+    "trans": [
+      "n. 头韵"
+    ],
+    "usphone": "əˌlɪtəˈreɪʃn",
+    "ukphone": "əˌlɪtəˈreɪʃn"
+  },
+  {
+    "name": "approach",
+    "trans": [
+      "n. 教学途径；教学路子（理论层面）"
+    ],
+    "usphone": "əˈproʊtʃ",
+    "ukphone": "əˈprəʊtʃ"
+  },
+  {
+    "name": "grammar-translation method",
+    "trans": [
+      "语法翻译法"
+    ],
+    "usphone": "ˌɡræmərtrænzˈleɪʃn ˈmeθəd",
+    "ukphone": "ˌɡræmətrænzˈleɪʃn ˈmeθəd"
+  },
+  {
+    "name": "direct method",
+    "trans": [
+      "直接法（只用目标语教学）"
+    ],
+    "usphone": "dəˈrekt ˈmeθəd",
+    "ukphone": "dəˈrekt ˈmeθəd"
+  },
+  {
+    "name": "audio-lingual method",
+    "trans": [
+      "听说法（靠模仿和句型操练）"
+    ],
+    "usphone": "ˌɔːdioʊˈlɪŋɡwəl ˈmeθəd",
+    "ukphone": "ˌɔːdiəʊˈlɪŋɡwəl ˈmeθəd"
+  },
+  {
+    "name": "situational approach",
+    "trans": [
+      "情境法"
+    ],
+    "usphone": "ˌsɪtʃuˈeɪʃənl əˈproʊtʃ",
+    "ukphone": "ˌsɪtʃuˈeɪʃənl əˈprəʊtʃ"
+  },
+  {
+    "name": "communicative language teaching",
+    "trans": [
+      "交际语言教学；交际法"
+    ],
+    "usphone": "kəˈmjuːnɪkeɪtɪv ˈlæŋɡwɪdʒ ˈtiːtʃɪŋ",
+    "ukphone": "kəˈmjuːnɪkətɪv ˈlæŋɡwɪdʒ ˈtiːtʃɪŋ"
+  },
+  {
+    "name": "task-based language teaching",
+    "trans": [
+      "任务型语言教学"
+    ],
+    "usphone": "ˈtæskbeɪst ˈlæŋɡwɪdʒ ˈtiːtʃɪŋ",
+    "ukphone": "ˈtɑːskbeɪst ˈlæŋɡwɪdʒ ˈtiːtʃɪŋ"
+  },
+  {
+    "name": "total physical response",
+    "trans": [
+      "全身反应法"
+    ],
+    "usphone": "ˈtoʊtl ˈfɪzɪkl rɪˈspɑːns",
+    "ukphone": "ˈtəʊtl ˈfɪzɪkl rɪˈspɒns"
+  },
+  {
+    "name": "natural approach",
+    "trans": [
+      "自然法"
+    ],
+    "usphone": "ˈnætʃrəl əˈproʊtʃ",
+    "ukphone": "ˈnætʃrəl əˈprəʊtʃ"
+  },
+  {
+    "name": "silent way",
+    "trans": [
+      "沉默法（教师少说，学生多探索）"
+    ],
+    "usphone": "ˈsaɪlənt ˈweɪ",
+    "ukphone": "ˈsaɪlənt ˈweɪ"
+  },
+  {
+    "name": "suggestopedia",
+    "trans": [
+      "n. 暗示法（用音乐和放松促进学习）"
+    ],
+    "usphone": "səˌdʒestəˈpiːdiə",
+    "ukphone": "səˌdʒestəˈpiːdiə"
+  },
+  {
+    "name": "community language learning",
+    "trans": [
+      "社团语言学习法；咨询法"
+    ],
+    "usphone": "kəˈmjuːnəti ˈlæŋɡwɪdʒ ˈlɜːrnɪŋ",
+    "ukphone": "kəˈmjuːnəti ˈlæŋɡwɪdʒ ˈlɜːnɪŋ"
+  },
+  {
+    "name": "cognitive approach",
+    "trans": [
+      "认知法（重理解规则）"
+    ],
+    "usphone": "ˈkɑːɡnətɪv əˈproʊtʃ",
+    "ukphone": "ˈkɒɡnətɪv əˈprəʊtʃ"
+  },
+  {
+    "name": "content-based instruction",
+    "trans": [
+      "内容型教学；依托内容的教学"
+    ],
+    "usphone": "ˈkɑːntentbeɪst ɪnˈstrʌkʃn",
+    "ukphone": "ˈkɒntentbeɪst ɪnˈstrʌkʃn"
+  },
+  {
+    "name": "eclectic approach",
+    "trans": [
+      "折中法（综合各家之长）"
+    ],
+    "usphone": "ɪˈklektɪk əˈproʊtʃ",
+    "ukphone": "ɪˈklektɪk əˈprəʊtʃ"
+  },
+  {
+    "name": "cooperative learning",
+    "trans": [
+      "合作学习"
+    ],
+    "usphone": "koʊˈɑːpərətɪv ˈlɜːrnɪŋ",
+    "ukphone": "kəʊˈɒpərətɪv ˈlɜːnɪŋ"
+  },
+  {
+    "name": "project-based learning",
+    "trans": [
+      "项目式学习"
+    ],
+    "usphone": "ˈprɑːdʒektbeɪst ˈlɜːrnɪŋ",
+    "ukphone": "ˈprɒdʒektbeɪst ˈlɜːnɪŋ"
+  },
+  {
+    "name": "flipped classroom",
+    "trans": [
+      "翻转课堂（课前看课，课上练习）"
+    ],
+    "usphone": "ˈflɪpt ˈklæsruːm",
+    "ukphone": "ˈflɪpt ˈklɑːsruːm"
+  },
+  {
+    "name": "second language acquisition",
+    "trans": [
+      "第二语言习得"
+    ],
+    "usphone": "ˈsekənd ˈlæŋɡwɪdʒ ˌækwɪˈzɪʃn",
+    "ukphone": "ˈsekənd ˈlæŋɡwɪdʒ ˌækwɪˈzɪʃn"
+  },
+  {
+    "name": "structural view",
+    "trans": [
+      "结构主义语言观（语言是结构系统）"
+    ],
+    "usphone": "ˈstrʌktʃərəl ˈvjuː",
+    "ukphone": "ˈstrʌktʃərəl ˈvjuː"
+  },
+  {
+    "name": "functional view",
+    "trans": [
+      "功能主义语言观（语言用来做事）"
+    ],
+    "usphone": "ˈfʌŋkʃənl ˈvjuː",
+    "ukphone": "ˈfʌŋkʃənl ˈvjuː"
+  },
+  {
+    "name": "interactional view",
+    "trans": [
+      "交互主义语言观（语言用来交往）"
+    ],
+    "usphone": "ˌɪntərˈækʃənl ˈvjuː",
+    "ukphone": "ˌɪntərˈækʃənl ˈvjuː"
+  },
+  {
+    "name": "competence",
+    "trans": [
+      "n. 语言能力（头脑中的语言知识）"
+    ],
+    "usphone": "ˈkɑːmpɪtəns",
+    "ukphone": "ˈkɒmpɪtəns"
+  },
+  {
+    "name": "performance",
+    "trans": [
+      "n. 语言运用（实际说出或写出的话）"
+    ],
+    "usphone": "pərˈfɔːrməns",
+    "ukphone": "pəˈfɔːməns"
+  },
+  {
+    "name": "communicative competence",
+    "trans": [
+      "交际能力"
+    ],
+    "usphone": "kəˈmjuːnɪkeɪtɪv ˈkɑːmpɪtəns",
+    "ukphone": "kəˈmjuːnɪkətɪv ˈkɒmpɪtəns"
+  },
+  {
+    "name": "behaviourism",
+    "trans": [
+      "n. 行为主义（刺激、反应、强化）"
+    ],
+    "usphone": "bɪˈheɪvjərɪzəm",
+    "ukphone": "bɪˈheɪvjərɪzəm"
+  },
+  {
+    "name": "constructivism",
+    "trans": [
+      "n. 建构主义"
+    ],
+    "usphone": "kənˈstrʌktɪvɪzəm",
+    "ukphone": "kənˈstrʌktɪvɪzəm"
+  },
+  {
+    "name": "humanism",
+    "trans": [
+      "n. 人本主义"
+    ],
+    "usphone": "ˈhjuːmənɪzəm",
+    "ukphone": "ˈhjuːmənɪzəm"
+  },
+  {
+    "name": "reinforcement",
+    "trans": [
+      "n. 强化"
+    ],
+    "usphone": "ˌriːɪnˈfɔːrsmənt",
+    "ukphone": "ˌriːɪnˈfɔːsmənt"
+  },
+  {
+    "name": "universal grammar",
+    "trans": [
+      "普遍语法"
+    ],
+    "usphone": "ˌjuːnɪˈvɜːrsl ˈɡræmər",
+    "ukphone": "ˌjuːnɪˈvɜːsl ˈɡræmə"
+  },
+  {
+    "name": "language acquisition device",
+    "trans": [
+      "语言习得机制"
+    ],
+    "usphone": "ˈlæŋɡwɪdʒ ˌækwɪˈzɪʃn dɪˈvaɪs",
+    "ukphone": "ˈlæŋɡwɪdʒ ˌækwɪˈzɪʃn dɪˈvaɪs"
+  },
+  {
+    "name": "comprehensible input",
+    "trans": [
+      "可理解性输入"
+    ],
+    "usphone": "ˌkɑːmprɪˈhensəbl ˈɪnpʊt",
+    "ukphone": "ˌkɒmprɪˈhensəbl ˈɪnpʊt"
+  },
+  {
+    "name": "input hypothesis",
+    "trans": [
+      "输入假说（输入应略高于现有水平）"
+    ],
+    "usphone": "ˈɪnpʊt haɪˈpɑːθəsɪs",
+    "ukphone": "ˈɪnpʊt haɪˈpɒθəsɪs"
+  },
+  {
+    "name": "output hypothesis",
+    "trans": [
+      "输出假说"
+    ],
+    "usphone": "ˈaʊtpʊt haɪˈpɑːθəsɪs",
+    "ukphone": "ˈaʊtpʊt haɪˈpɒθəsɪs"
+  },
+  {
+    "name": "affective filter hypothesis",
+    "trans": [
+      "情感过滤假说（焦虑会阻挡输入）"
+    ],
+    "usphone": "əˈfektɪv ˈfɪltər haɪˈpɑːθəsɪs",
+    "ukphone": "əˈfektɪv ˈfɪltə haɪˈpɒθəsɪs"
+  },
+  {
+    "name": "monitor hypothesis",
+    "trans": [
+      "监控假说（学得的规则用来检查输出）"
+    ],
+    "usphone": "ˈmɑːnɪtər haɪˈpɑːθəsɪs",
+    "ukphone": "ˈmɒnɪtə haɪˈpɒθəsɪs"
+  },
+  {
+    "name": "critical period hypothesis",
+    "trans": [
+      "关键期假说（过了某年龄难学好语言）"
+    ],
+    "usphone": "ˈkrɪtɪkl ˈpɪriəd haɪˈpɑːθəsɪs",
+    "ukphone": "ˈkrɪtɪkl ˈpɪəriəd haɪˈpɒθəsɪs"
+  },
+  {
+    "name": "zone of proximal development",
+    "trans": [
+      "最近发展区"
+    ],
+    "usphone": "ˈzoʊn əv ˈprɑːksɪml dɪˈveləpmənt",
+    "ukphone": "ˈzəʊn əv ˈprɒksɪml dɪˈveləpmənt"
+  },
+  {
+    "name": "scaffolding",
+    "trans": [
+      "n. 支架；支架式帮助"
+    ],
+    "usphone": "ˈskæfəldɪŋ",
+    "ukphone": "ˈskæfəldɪŋ"
+  },
+  {
+    "name": "interlanguage",
+    "trans": [
+      "n. 中介语（母语和目标语之间的过渡系统）"
+    ],
+    "usphone": "ˈɪntərˌlæŋɡwɪdʒ",
+    "ukphone": "ˈɪntəˌlæŋɡwɪdʒ"
+  },
+  {
+    "name": "fossilization",
+    "trans": [
+      "n. 石化；僵化（错误固定下来不再进步）"
+    ],
+    "usphone": "ˌfɑːsələˈzeɪʃn",
+    "ukphone": "ˌfɒsəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "positive transfer",
+    "trans": [
+      "正迁移（母语帮助外语学习）"
+    ],
+    "usphone": "ˈpɑːzətɪv ˈtrænsfɜːr",
+    "ukphone": "ˈpɒzətɪv ˈtrænsfɜː"
+  },
+  {
+    "name": "negative transfer",
+    "trans": [
+      "负迁移（母语干扰外语学习）"
+    ],
+    "usphone": "ˈneɡətɪv ˈtrænsfɜːr",
+    "ukphone": "ˈneɡətɪv ˈtrænsfɜː"
+  },
+  {
+    "name": "integrative motivation",
+    "trans": [
+      "融入型动机（想融入该语言群体）"
+    ],
+    "usphone": "ˈɪntɪɡreɪtɪv ˌmoʊtɪˈveɪʃn",
+    "ukphone": "ˈɪntɪɡreɪtɪv ˌməʊtɪˈveɪʃn"
+  },
+  {
+    "name": "instrumental motivation",
+    "trans": [
+      "工具型动机（为考试、工作等而学）"
+    ],
+    "usphone": "ˌɪnstrəˈmentl ˌmoʊtɪˈveɪʃn",
+    "ukphone": "ˌɪnstrəˈmentl ˌməʊtɪˈveɪʃn"
+  },
+  {
+    "name": "intrinsic motivation",
+    "trans": [
+      "内部动机"
+    ],
+    "usphone": "ɪnˈtrɪnzɪk ˌmoʊtɪˈveɪʃn",
+    "ukphone": "ɪnˈtrɪnzɪk ˌməʊtɪˈveɪʃn"
+  },
+  {
+    "name": "extrinsic motivation",
+    "trans": [
+      "外部动机"
+    ],
+    "usphone": "eksˈtrɪnzɪk ˌmoʊtɪˈveɪʃn",
+    "ukphone": "eksˈtrɪnsɪk ˌməʊtɪˈveɪʃn"
+  },
+  {
+    "name": "field-dependent",
+    "trans": [
+      "adj. 场依存型的（重整体，易受环境影响）"
+    ],
+    "usphone": "ˈfiːlddɪˌpendənt",
+    "ukphone": "ˈfiːlddɪˌpendənt"
+  },
+  {
+    "name": "field-independent",
+    "trans": [
+      "adj. 场独立型的（善分析，不受背景干扰）"
+    ],
+    "usphone": "ˈfiːldɪndɪˌpendənt",
+    "ukphone": "ˈfiːldɪndɪˌpendənt"
+  },
+  {
+    "name": "tolerance of ambiguity",
+    "trans": [
+      "歧义容忍度；模糊容忍度"
+    ],
+    "usphone": "ˈtɑːlərəns əv ˌæmbɪˈɡjuːəti",
+    "ukphone": "ˈtɒlərəns əv ˌæmbɪˈɡjuːəti"
+  },
+  {
+    "name": "language aptitude",
+    "trans": [
+      "语言学能；语言天赋"
+    ],
+    "usphone": "ˈlæŋɡwɪdʒ ˈæptɪtuːd",
+    "ukphone": "ˈlæŋɡwɪdʒ ˈæptɪtjuːd"
+  },
+  {
+    "name": "cognitive strategy",
+    "trans": [
+      "认知策略（直接加工所学内容）"
+    ],
+    "usphone": "ˈkɑːɡnətɪv ˈstrætədʒi",
+    "ukphone": "ˈkɒɡnətɪv ˈstrætədʒi"
+  },
+  {
+    "name": "metacognitive strategy",
+    "trans": [
+      "元认知策略（计划、监控、评价学习）"
+    ],
+    "usphone": "ˌmetəˈkɑːɡnətɪv ˈstrætədʒi",
+    "ukphone": "ˌmetəˈkɒɡnətɪv ˈstrætədʒi"
+  },
+  {
+    "name": "affective strategy",
+    "trans": [
+      "情感策略（调节情绪和态度）"
+    ],
+    "usphone": "əˈfektɪv ˈstrætədʒi",
+    "ukphone": "əˈfektɪv ˈstrætədʒi"
+  },
+  {
+    "name": "communicative strategy",
+    "trans": [
+      "交际策略（想办法维持交流）"
+    ],
+    "usphone": "kəˈmjuːnɪkeɪtɪv ˈstrætədʒi",
+    "ukphone": "kəˈmjuːnɪkətɪv ˈstrætədʒi"
+  },
+  {
+    "name": "learner autonomy",
+    "trans": [
+      "学习者自主；自主学习"
+    ],
+    "usphone": "ˈlɜːrnər ɔːˈtɑːnəmi",
+    "ukphone": "ˈlɜːnə ɔːˈtɒnəmi"
+  },
+  {
+    "name": "curriculum standards",
+    "trans": [
+      "课程标准"
+    ],
+    "usphone": "kəˈrɪkjələm ˈstændərdz",
+    "ukphone": "kəˈrɪkjələm ˈstændədz"
+  },
+  {
+    "name": "core competencies",
+    "trans": [
+      "核心素养"
+    ],
+    "usphone": "ˈkɔːr ˈkɑːmpɪtənsiz",
+    "ukphone": "ˈkɔː ˈkɒmpɪtənsiz"
+  },
+  {
+    "name": "language ability",
+    "trans": [
+      "语言能力（英语核心素养之一）"
+    ],
+    "usphone": "ˈlæŋɡwɪdʒ əˈbɪləti",
+    "ukphone": "ˈlæŋɡwɪdʒ əˈbɪləti"
+  },
+  {
+    "name": "cultural awareness",
+    "trans": [
+      "文化意识（英语核心素养之一）"
+    ],
+    "usphone": "ˈkʌltʃərəl əˈwernəs",
+    "ukphone": "ˈkʌltʃərəl əˈweənəs"
+  },
+  {
+    "name": "thinking capacity",
+    "trans": [
+      "思维品质（英语核心素养之一）"
+    ],
+    "usphone": "ˈθɪŋkɪŋ kəˈpæsəti",
+    "ukphone": "ˈθɪŋkɪŋ kəˈpæsəti"
+  },
+  {
+    "name": "learning ability",
+    "trans": [
+      "学习能力（英语核心素养之一）"
+    ],
+    "usphone": "ˈlɜːrnɪŋ əˈbɪləti",
+    "ukphone": "ˈlɜːnɪŋ əˈbɪləti"
+  },
+  {
+    "name": "theme-based unit",
+    "trans": [
+      "主题单元"
+    ],
+    "usphone": "ˈθiːmbeɪst ˈjuːnɪt",
+    "ukphone": "ˈθiːmbeɪst ˈjuːnɪt"
+  },
+  {
+    "name": "syllabus",
+    "trans": [
+      "n. 教学大纲"
+    ],
+    "usphone": "ˈsɪləbəs",
+    "ukphone": "ˈsɪləbəs"
+  },
+  {
+    "name": "structural syllabus",
+    "trans": [
+      "结构型大纲（按语法编排）"
+    ],
+    "usphone": "ˈstrʌktʃərəl ˈsɪləbəs",
+    "ukphone": "ˈstrʌktʃərəl ˈsɪləbəs"
+  },
+  {
+    "name": "notional-functional syllabus",
+    "trans": [
+      "意念功能型大纲（按意念和功能编排）"
+    ],
+    "usphone": "ˌnoʊʃənlˈfʌŋkʃənl ˈsɪləbəs",
+    "ukphone": "ˌnəʊʃənlˈfʌŋkʃənl ˈsɪləbəs"
+  },
+  {
+    "name": "spiral curriculum",
+    "trans": [
+      "螺旋式课程（同一内容逐步加深）"
+    ],
+    "usphone": "ˈspaɪrəl kəˈrɪkjələm",
+    "ukphone": "ˈspaɪrəl kəˈrɪkjələm"
+  },
+  {
+    "name": "inductive method",
+    "trans": [
+      "归纳法（先看例子，再找规则）"
+    ],
+    "usphone": "ɪnˈdʌktɪv ˈmeθəd",
+    "ukphone": "ɪnˈdʌktɪv ˈmeθəd"
+  },
+  {
+    "name": "deductive method",
+    "trans": [
+      "演绎法（先讲规则，再做练习）"
+    ],
+    "usphone": "dɪˈdʌktɪv ˈmeθəd",
+    "ukphone": "dɪˈdʌktɪv ˈmeθəd"
+  },
+  {
+    "name": "guided discovery",
+    "trans": [
+      "引导发现法"
+    ],
+    "usphone": "ˈɡaɪdɪd dɪˈskʌvəri",
+    "ukphone": "ˈɡaɪdɪd dɪˈskʌvəri"
+  },
+  {
+    "name": "form, meaning and use",
+    "trans": [
+      "形式、意义和用法（语法教学三维度）"
+    ],
+    "usphone": "ˈfɔːrm ˈmiːnɪŋ ən ˈjuːs",
+    "ukphone": "ˈfɔːm ˈmiːnɪŋ ən ˈjuːs"
+  },
+  {
+    "name": "receptive vocabulary",
+    "trans": [
+      "接受性词汇；领会式词汇（能认不能用）"
+    ],
+    "usphone": "rɪˈseptɪv vəˈkæbjəleri",
+    "ukphone": "rɪˈseptɪv vəˈkæbjələri"
+  },
+  {
+    "name": "productive vocabulary",
+    "trans": [
+      "产出性词汇；复用式词汇（会说会写）"
+    ],
+    "usphone": "prəˈdʌktɪv vəˈkæbjəleri",
+    "ukphone": "prəˈdʌktɪv vəˈkæbjələri"
+  },
+  {
+    "name": "word map",
+    "trans": [
+      "词汇图；词汇联想图"
+    ],
+    "usphone": "ˈwɜːrd ˈmæp",
+    "ukphone": "ˈwɜːd ˈmæp"
+  },
+  {
+    "name": "mechanical practice",
+    "trans": [
+      "机械性练习（只练形式）"
+    ],
+    "usphone": "məˈkænɪkl ˈpræktɪs",
+    "ukphone": "məˈkænɪkl ˈpræktɪs"
+  },
+  {
+    "name": "meaningful practice",
+    "trans": [
+      "意义性练习（既练形式又顾意义）"
+    ],
+    "usphone": "ˈmiːnɪŋfl ˈpræktɪs",
+    "ukphone": "ˈmiːnɪŋfl ˈpræktɪs"
+  },
+  {
+    "name": "communicative practice",
+    "trans": [
+      "交际性练习"
+    ],
+    "usphone": "kəˈmjuːnɪkeɪtɪv ˈpræktɪs",
+    "ukphone": "kəˈmjuːnɪkətɪv ˈpræktɪs"
+  },
+  {
+    "name": "drill",
+    "trans": [
+      "n. 操练（反复练同一个句型或发音）"
+    ],
+    "usphone": "drɪl",
+    "ukphone": "drɪl"
+  },
+  {
+    "name": "substitution drill",
+    "trans": [
+      "替换练习"
+    ],
+    "usphone": "ˌsʌbstɪˈtuːʃn ˈdrɪl",
+    "ukphone": "ˌsʌbstɪˈtjuːʃn ˈdrɪl"
+  },
+  {
+    "name": "sentence transformation",
+    "trans": [
+      "句型转换"
+    ],
+    "usphone": "ˈsentəns ˌtrænsfərˈmeɪʃn",
+    "ukphone": "ˈsentəns ˌtrænsfəˈmeɪʃn"
+  },
+  {
+    "name": "choral repetition",
+    "trans": [
+      "齐声跟读"
+    ],
+    "usphone": "ˈkɔːrəl ˌrepəˈtɪʃn",
+    "ukphone": "ˈkɔːrəl ˌrepəˈtɪʃn"
+  },
+  {
+    "name": "grammatical competence",
+    "trans": [
+      "语法能力"
+    ],
+    "usphone": "ɡrəˈmætɪkl ˈkɑːmpɪtəns",
+    "ukphone": "ɡrəˈmætɪkl ˈkɒmpɪtəns"
+  },
+  {
+    "name": "phonics",
+    "trans": [
+      "n. 自然拼读法"
+    ],
+    "usphone": "ˈfɑːnɪks",
+    "ukphone": "ˈfɒnɪks"
+  },
+  {
+    "name": "pre-listening",
+    "trans": [
+      "n. 听前（阶段）"
+    ],
+    "usphone": "ˌpriːˈlɪsnɪŋ",
+    "ukphone": "ˌpriːˈlɪsnɪŋ"
+  },
+  {
+    "name": "while-listening",
+    "trans": [
+      "n. 听中（阶段）"
+    ],
+    "usphone": "ˌwaɪlˈlɪsnɪŋ",
+    "ukphone": "ˌwaɪlˈlɪsnɪŋ"
+  },
+  {
+    "name": "post-listening",
+    "trans": [
+      "n. 听后（阶段）"
+    ],
+    "usphone": "ˌpoʊstˈlɪsnɪŋ",
+    "ukphone": "ˌpəʊstˈlɪsnɪŋ"
+  },
+  {
+    "name": "schema",
+    "trans": [
+      "n. 图式（头脑中已有的背景知识）"
+    ],
+    "usphone": "ˈskiːmə",
+    "ukphone": "ˈskiːmə"
+  },
+  {
+    "name": "bottom-up model",
+    "trans": [
+      "自下而上模式（从音、词到意义）"
+    ],
+    "usphone": "ˌbɑːtəmˈʌp ˈmɑːdl",
+    "ukphone": "ˌbɒtəmˈʌp ˈmɒdl"
+  },
+  {
+    "name": "top-down model",
+    "trans": [
+      "自上而下模式（用背景知识推测意义）"
+    ],
+    "usphone": "ˌtɑːpˈdaʊn ˈmɑːdl",
+    "ukphone": "ˌtɒpˈdaʊn ˈmɒdl"
+  },
+  {
+    "name": "interactive model",
+    "trans": [
+      "交互模式（两种加工方向结合）"
+    ],
+    "usphone": "ˌɪntərˈæktɪv ˈmɑːdl",
+    "ukphone": "ˌɪntərˈæktɪv ˈmɒdl"
+  },
+  {
+    "name": "listening for gist",
+    "trans": [
+      "听大意"
+    ],
+    "usphone": "ˈlɪsnɪŋ fər ˈdʒɪst",
+    "ukphone": "ˈlɪsənɪŋ fə ˈdʒɪst"
+  },
+  {
+    "name": "listening for specific information",
+    "trans": [
+      "听取具体信息"
+    ],
+    "usphone": "ˈlɪsnɪŋ fər spəˈsɪfɪk ˌɪnfərˈmeɪʃn",
+    "ukphone": "ˈlɪsənɪŋ fə spəˈsɪfɪk ˌɪnfəˈmeɪʃn"
+  },
+  {
+    "name": "inference",
+    "trans": [
+      "n. 推断"
+    ],
+    "usphone": "ˈɪnfərəns",
+    "ukphone": "ˈɪnfərəns"
+  },
+  {
+    "name": "dictation",
+    "trans": [
+      "n. 听写"
+    ],
+    "usphone": "dɪkˈteɪʃn",
+    "ukphone": "dɪkˈteɪʃən"
+  },
+  {
+    "name": "dictogloss",
+    "trans": [
+      "n. 合作听写（听后合力重建短文）"
+    ],
+    "usphone": "ˈdɪktəɡlɑːs",
+    "ukphone": "ˈdɪktəɡlɒs"
+  },
+  {
+    "name": "accuracy",
+    "trans": [
+      "n. 准确性"
+    ],
+    "usphone": "ˈækjərəsi",
+    "ukphone": "ˈækjərəsi"
+  },
+  {
+    "name": "fluency",
+    "trans": [
+      "n. 流利性"
+    ],
+    "usphone": "ˈfluːənsi",
+    "ukphone": "ˈfluːənsi"
+  },
+  {
+    "name": "information gap",
+    "trans": [
+      "信息差"
+    ],
+    "usphone": "ˌɪnfərˈmeɪʃn ˈɡæp",
+    "ukphone": "ˌɪnfəˈmeɪʃn ˈɡæp"
+  },
+  {
+    "name": "role play",
+    "trans": [
+      "角色扮演"
+    ],
+    "usphone": "ˈroʊl ˈpleɪ",
+    "ukphone": "ˈrəʊl ˈpleɪ"
+  },
+  {
+    "name": "controlled practice",
+    "trans": [
+      "控制性练习"
+    ],
+    "usphone": "kənˈtroʊld ˈpræktɪs",
+    "ukphone": "kənˈtrəʊld ˈpræktɪs"
+  },
+  {
+    "name": "semi-controlled practice",
+    "trans": [
+      "半控制性练习"
+    ],
+    "usphone": "ˌsemikənˈtroʊld ˈpræktɪs",
+    "ukphone": "ˌsemikənˈtrəʊld ˈpræktɪs"
+  },
+  {
+    "name": "free practice",
+    "trans": [
+      "自由练习；开放性练习"
+    ],
+    "usphone": "ˈfriː ˈpræktɪs",
+    "ukphone": "ˈfriː ˈpræktɪs"
+  },
+  {
+    "name": "turn-taking",
+    "trans": [
+      "n. 话轮转换（轮流说话）"
+    ],
+    "usphone": "ˈtɜːrnˌteɪkɪŋ",
+    "ukphone": "ˈtɜːnˌteɪkɪŋ"
+  },
+  {
+    "name": "retell",
+    "trans": [
+      "v. 复述"
+    ],
+    "usphone": "ˌriːˈtel",
+    "ukphone": "ˌriːˈtel"
+  },
+  {
+    "name": "skimming",
+    "trans": [
+      "n. 略读（快速抓大意）"
+    ],
+    "usphone": "ˈskɪmɪŋ",
+    "ukphone": "ˈskɪmɪŋ"
+  },
+  {
+    "name": "scanning",
+    "trans": [
+      "n. 寻读；查读（找具体信息）"
+    ],
+    "usphone": "ˈskænɪŋ",
+    "ukphone": "ˈskænɪŋ"
+  },
+  {
+    "name": "intensive reading",
+    "trans": [
+      "精读"
+    ],
+    "usphone": "ɪnˈtensɪv ˈriːdɪŋ",
+    "ukphone": "ɪnˈtensɪv ˈriːdɪŋ"
+  },
+  {
+    "name": "extensive reading",
+    "trans": [
+      "泛读"
+    ],
+    "usphone": "ɪkˈstensɪv ˈriːdɪŋ",
+    "ukphone": "ɪkˈstensɪv ˈriːdɪŋ"
+  },
+  {
+    "name": "graded reader",
+    "trans": [
+      "分级读物"
+    ],
+    "usphone": "ˈɡreɪdɪd ˈriːdər",
+    "ukphone": "ˈɡreɪdɪd ˈriːdə"
+  },
+  {
+    "name": "read between the lines",
+    "trans": [
+      "读出言外之意"
+    ],
+    "usphone": "ˈriːd bɪˈtwiːn ðə ˈlaɪnz",
+    "ukphone": "ˈriːd bɪˈtwiːn ðə ˈlaɪnz"
+  },
+  {
+    "name": "jigsaw reading",
+    "trans": [
+      "拼图式阅读（各读一部分再交流）"
+    ],
+    "usphone": "ˈdʒɪɡsɔː ˈriːdɪŋ",
+    "ukphone": "ˈdʒɪɡsɔː ˈriːdɪŋ"
+  },
+  {
+    "name": "topic sentence",
+    "trans": [
+      "主题句"
+    ],
+    "usphone": "ˈtɑːpɪk ˈsentəns",
+    "ukphone": "ˈtɒpɪk ˈsentəns"
+  },
+  {
+    "name": "text structure",
+    "trans": [
+      "语篇结构；篇章结构"
+    ],
+    "usphone": "ˈtekst ˈstrʌktʃər",
+    "ukphone": "ˈtekst ˈstrʌktʃə"
+  },
+  {
+    "name": "genre",
+    "trans": [
+      "n. 体裁"
+    ],
+    "usphone": "ˈʒɑːnrə",
+    "ukphone": "ˈʒɒnrə"
+  },
+  {
+    "name": "authentic material",
+    "trans": [
+      "真实材料（非为教学而编）"
+    ],
+    "usphone": "ɔːˈθentɪk məˈtɪriəl",
+    "ukphone": "ɔːˈθentɪk məˈtɪəriəl"
+  },
+  {
+    "name": "sustained silent reading",
+    "trans": [
+      "持续默读"
+    ],
+    "usphone": "səˈsteɪnd ˈsaɪlənt ˈriːdɪŋ",
+    "ukphone": "səˈsteɪnd ˈsaɪlənt ˈriːdɪŋ"
+  },
+  {
+    "name": "product approach",
+    "trans": [
+      "结果教学法（重成品，仿写范文）"
+    ],
+    "usphone": "ˈprɑːdʌkt əˈproʊtʃ",
+    "ukphone": "ˈprɒdʌkt əˈprəʊtʃ"
+  },
+  {
+    "name": "process approach",
+    "trans": [
+      "过程教学法（重写作过程）"
+    ],
+    "usphone": "ˈprɑːses əˈproʊtʃ",
+    "ukphone": "ˈprəʊses əˈprəʊtʃ"
+  },
+  {
+    "name": "genre approach",
+    "trans": [
+      "体裁教学法"
+    ],
+    "usphone": "ˈʒɑːnrə əˈproʊtʃ",
+    "ukphone": "ˈʒɒnrə əˈprəʊtʃ"
+  },
+  {
+    "name": "brainstorm",
+    "trans": [
+      "v. 头脑风暴；集思广益"
+    ],
+    "usphone": "ˈbreɪnstɔːrm",
+    "ukphone": "ˈbreɪnstɔːm"
+  },
+  {
+    "name": "draft",
+    "trans": [
+      "v. 起草；打草稿"
+    ],
+    "usphone": "dræft",
+    "ukphone": "drɑːft"
+  },
+  {
+    "name": "revise",
+    "trans": [
+      "v. 修改（内容和结构）"
+    ],
+    "usphone": "rɪˈvaɪz",
+    "ukphone": "rɪˈvaɪz"
+  },
+  {
+    "name": "proofread",
+    "trans": [
+      "v. 校对（检查拼写和标点）"
+    ],
+    "usphone": "ˈpruːfriːd",
+    "ukphone": "ˈpruːfriːd"
+  },
+  {
+    "name": "mind map",
+    "trans": [
+      "思维导图"
+    ],
+    "usphone": "ˈmaɪnd ˈmæp",
+    "ukphone": "ˈmaɪnd ˈmæp"
+  },
+  {
+    "name": "guided writing",
+    "trans": [
+      "指导性写作（给提示写）"
+    ],
+    "usphone": "ˈɡaɪdɪd ˈraɪtɪŋ",
+    "ukphone": "ˈɡaɪdɪd ˈraɪtɪŋ"
+  },
+  {
+    "name": "free writing",
+    "trans": [
+      "自由写作（不停笔地写）"
+    ],
+    "usphone": "ˈfriː ˈraɪtɪŋ",
+    "ukphone": "ˈfriː ˈraɪtɪŋ"
+  },
+  {
+    "name": "classroom management",
+    "trans": [
+      "课堂管理"
+    ],
+    "usphone": "ˈklæsruːm ˈmænɪdʒmənt",
+    "ukphone": "ˈklɑːsruːm ˈmænɪdʒmənt"
+  },
+  {
+    "name": "classroom instruction",
+    "trans": [
+      "课堂指令"
+    ],
+    "usphone": "ˈklæsruːm ɪnˈstrʌkʃn",
+    "ukphone": "ˈklɑːsruːm ɪnˈstrʌkʃn"
+  },
+  {
+    "name": "teacher talking time",
+    "trans": [
+      "教师话语时间"
+    ],
+    "usphone": "ˈtiːtʃər ˈtɔːkɪŋ ˈtaɪm",
+    "ukphone": "ˈtiːtʃə ˈtɔːkɪŋ ˈtaɪm"
+  },
+  {
+    "name": "seating arrangement",
+    "trans": [
+      "座位安排"
+    ],
+    "usphone": "ˈsiːtɪŋ əˈreɪndʒmənt",
+    "ukphone": "ˈsiːtɪŋ əˈreɪndʒmənt"
+  },
+  {
+    "name": "individual work",
+    "trans": [
+      "个人活动；独立活动"
+    ],
+    "usphone": "ˌɪndɪˈvɪdʒuəl ˈwɜːrk",
+    "ukphone": "ˌɪndɪˈvɪdʒuəl ˈwɜːk"
+  },
+  {
+    "name": "pair work",
+    "trans": [
+      "结对活动"
+    ],
+    "usphone": "ˈper ˈwɜːrk",
+    "ukphone": "ˈpeə ˈwɜːk"
+  },
+  {
+    "name": "group work",
+    "trans": [
+      "小组活动"
+    ],
+    "usphone": "ˈɡruːp ˈwɜːrk",
+    "ukphone": "ˈɡruːp ˈwɜːk"
+  },
+  {
+    "name": "discipline",
+    "trans": [
+      "n. 课堂纪律"
+    ],
+    "usphone": "ˈdɪsəplɪn",
+    "ukphone": "ˈdɪsəplɪn"
+  },
+  {
+    "name": "wait time",
+    "trans": [
+      "等待时间（提问后留给学生思考）"
+    ],
+    "usphone": "ˈweɪt ˈtaɪm",
+    "ukphone": "ˈweɪt ˈtaɪm"
+  },
+  {
+    "name": "controller",
+    "trans": [
+      "n. 控制者（教师角色）"
+    ],
+    "usphone": "kənˈtroʊlər",
+    "ukphone": "kənˈtrəʊlə"
+  },
+  {
+    "name": "organizer",
+    "trans": [
+      "n. 组织者（教师角色）"
+    ],
+    "usphone": "ˈɔːrɡənaɪzər",
+    "ukphone": "ˈɔːɡənaɪzə"
+  },
+  {
+    "name": "prompter",
+    "trans": [
+      "n. 提示者（教师角色）"
+    ],
+    "usphone": "ˈprɑːmptər",
+    "ukphone": "ˈprɒmptə"
+  },
+  {
+    "name": "facilitator",
+    "trans": [
+      "n. 促进者（教师角色）"
+    ],
+    "usphone": "fəˈsɪlɪteɪtər",
+    "ukphone": "fəˈsɪlɪteɪtə"
+  },
+  {
+    "name": "resource provider",
+    "trans": [
+      "资源提供者（教师角色）"
+    ],
+    "usphone": "ˈriːsɔːrs prəˈvaɪdər",
+    "ukphone": "rɪˈsɔːs prəˈvaɪdə"
+  },
+  {
+    "name": "display question",
+    "trans": [
+      "展示性问题（教师已知答案）"
+    ],
+    "usphone": "dɪˈspleɪ ˈkwestʃən",
+    "ukphone": "dɪˈspleɪ ˈkwestʃən"
+  },
+  {
+    "name": "referential question",
+    "trans": [
+      "参考性问题（教师不知道答案）"
+    ],
+    "usphone": "ˌrefəˈrenʃl ˈkwestʃən",
+    "ukphone": "ˌrefəˈrenʃl ˈkwestʃən"
+  },
+  {
+    "name": "closed question",
+    "trans": [
+      "封闭性问题（答案有限）"
+    ],
+    "usphone": "ˈkloʊzd ˈkwestʃən",
+    "ukphone": "ˈkləʊzd ˈkwestʃən"
+  },
+  {
+    "name": "open question",
+    "trans": [
+      "开放性问题"
+    ],
+    "usphone": "ˈoʊpən ˈkwestʃən",
+    "ukphone": "ˈəʊpən ˈkwestʃən"
+  },
+  {
+    "name": "rhetorical question",
+    "trans": [
+      "反问句；修辞性疑问句（不求回答）"
+    ],
+    "usphone": "rɪˈtɔːrɪkl ˈkwestʃən",
+    "ukphone": "rɪˈtɒrɪkl ˈkwestʃən"
+  },
+  {
+    "name": "elicit",
+    "trans": [
+      "v. 引出；启发（让学生自己说出）"
+    ],
+    "usphone": "ɪˈlɪsɪt",
+    "ukphone": "ɪˈlɪsɪt"
+  },
+  {
+    "name": "concept checking question",
+    "trans": [
+      "概念检查问题（查是否真懂）"
+    ],
+    "usphone": "ˈkɑːnsept ˈtʃekɪŋ ˈkwestʃən",
+    "ukphone": "ˈkɒnsept ˈtʃekɪŋ ˈkwestʃən"
+  },
+  {
+    "name": "monitor",
+    "trans": [
+      "v. 巡视监控"
+    ],
+    "usphone": "ˈmɑːnɪtər",
+    "ukphone": "ˈmɒnɪtə"
+  },
+  {
+    "name": "error",
+    "trans": [
+      "n. 错误（因没掌握规则而犯，自己改不了）"
+    ],
+    "usphone": "ˈerər",
+    "ukphone": "ˈerə"
+  },
+  {
+    "name": "mistake",
+    "trans": [
+      "n. 失误（懂规则但一时疏忽）"
+    ],
+    "usphone": "mɪˈsteɪk",
+    "ukphone": "mɪˈsteɪk"
+  },
+  {
+    "name": "slip of the tongue",
+    "trans": [
+      "口误"
+    ],
+    "usphone": "ˈslɪp əv ðə ˈtʌŋ",
+    "ukphone": "ˈslɪp əv ðə ˈtʌŋ"
+  },
+  {
+    "name": "global error",
+    "trans": [
+      "整体性错误（影响理解）"
+    ],
+    "usphone": "ˈɡloʊbl ˈerər",
+    "ukphone": "ˈɡləʊbl ˈerə"
+  },
+  {
+    "name": "local error",
+    "trans": [
+      "局部性错误（不影响理解）"
+    ],
+    "usphone": "ˈloʊkl ˈerər",
+    "ukphone": "ˈləʊkl ˈerə"
+  },
+  {
+    "name": "interlingual error",
+    "trans": [
+      "语际错误（母语干扰造成）"
+    ],
+    "usphone": "ˌɪntərˈlɪŋɡwəl ˈerər",
+    "ukphone": "ˌɪntəˈlɪŋɡwəl ˈerə"
+  },
+  {
+    "name": "intralingual error",
+    "trans": [
+      "语内错误（目标语内部规则混淆）"
+    ],
+    "usphone": "ˌɪntrəˈlɪŋɡwəl ˈerər",
+    "ukphone": "ˌɪntrəˈlɪŋɡwəl ˈerə"
+  },
+  {
+    "name": "overgeneralization",
+    "trans": [
+      "n. 过度概括（把规则用过了头）"
+    ],
+    "usphone": "ˌoʊvərˌdʒenrələˈzeɪʃn",
+    "ukphone": "ˌəʊvəˌdʒenrəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "error analysis",
+    "trans": [
+      "错误分析"
+    ],
+    "usphone": "ˈerər əˈnæləsɪs",
+    "ukphone": "ˈerə əˈnæləsɪs"
+  },
+  {
+    "name": "corrective feedback",
+    "trans": [
+      "纠正性反馈"
+    ],
+    "usphone": "kəˈrektɪv ˈfiːdbæk",
+    "ukphone": "kəˈrektɪv ˈfiːdbæk"
+  },
+  {
+    "name": "explicit correction",
+    "trans": [
+      "明确纠错；直接纠正"
+    ],
+    "usphone": "ɪkˈsplɪsɪt kəˈrekʃn",
+    "ukphone": "ɪkˈsplɪsɪt kəˈrekʃn"
+  },
+  {
+    "name": "recast",
+    "trans": [
+      "n. 重述（不点明错误，用正确形式说一遍）"
+    ],
+    "usphone": "ˈriːkæst",
+    "ukphone": "ˈriːkɑːst"
+  },
+  {
+    "name": "clarification request",
+    "trans": [
+      "请求澄清（请学生再说清楚）"
+    ],
+    "usphone": "ˌklærəfɪˈkeɪʃn rɪˈkwest",
+    "ukphone": "ˌklærəfɪˈkeɪʃn rɪˈkwest"
+  },
+  {
+    "name": "metalinguistic feedback",
+    "trans": [
+      "元语言反馈（用语法术语提示）"
+    ],
+    "usphone": "ˌmetəlɪŋˈɡwɪstɪk ˈfiːdbæk",
+    "ukphone": "ˌmetəlɪŋˈɡwɪstɪk ˈfiːdbæk"
+  },
+  {
+    "name": "self-correction",
+    "trans": [
+      "n. 自我纠正"
+    ],
+    "usphone": "ˌselfkəˈrekʃn",
+    "ukphone": "ˌselfkəˈrekʃn"
+  },
+  {
+    "name": "immediate correction",
+    "trans": [
+      "即时纠正"
+    ],
+    "usphone": "ɪˈmiːdiət kəˈrekʃn",
+    "ukphone": "ɪˈmiːdiət kəˈrekʃn"
+  },
+  {
+    "name": "delayed correction",
+    "trans": [
+      "延时纠正（活动结束后再纠错）"
+    ],
+    "usphone": "dɪˈleɪd kəˈrekʃn",
+    "ukphone": "dɪˈleɪd kəˈrekʃn"
+  },
+  {
+    "name": "formative assessment",
+    "trans": [
+      "形成性评价（学习过程中进行）"
+    ],
+    "usphone": "ˈfɔːrmətɪv əˈsesmənt",
+    "ukphone": "ˈfɔːmətɪv əˈsesmənt"
+  },
+  {
+    "name": "summative assessment",
+    "trans": [
+      "终结性评价（学习结束后进行）"
+    ],
+    "usphone": "ˈsʌmətɪv əˈsesmənt",
+    "ukphone": "ˈsʌmətɪv əˈsesmənt"
+  },
+  {
+    "name": "performance assessment",
+    "trans": [
+      "表现性评价"
+    ],
+    "usphone": "pərˈfɔːrməns əˈsesmənt",
+    "ukphone": "pəˈfɔːməns əˈsesmənt"
+  },
+  {
+    "name": "self-assessment",
+    "trans": [
+      "n. 自我评价"
+    ],
+    "usphone": "ˌselfəˈsesmənt",
+    "ukphone": "ˌselfəˈsesmənt"
+  },
+  {
+    "name": "peer assessment",
+    "trans": [
+      "同伴互评"
+    ],
+    "usphone": "ˈpɪr əˈsesmənt",
+    "ukphone": "ˈpɪə əˈsesmənt"
+  },
+  {
+    "name": "portfolio",
+    "trans": [
+      "n. 学习档案袋"
+    ],
+    "usphone": "pɔːrtˈfoʊlioʊ",
+    "ukphone": "pɔːtˈfəʊliəʊ"
+  },
+  {
+    "name": "placement test",
+    "trans": [
+      "分级测试；分班测试"
+    ],
+    "usphone": "ˈpleɪsmənt ˈtest",
+    "ukphone": "ˈpleɪsmənt ˈtest"
+  },
+  {
+    "name": "diagnostic test",
+    "trans": [
+      "诊断性测试（找出学习困难）"
+    ],
+    "usphone": "ˌdaɪəɡˈnɑːstɪk ˈtest",
+    "ukphone": "ˌdaɪəɡˈnɒstɪk ˈtest"
+  },
+  {
+    "name": "achievement test",
+    "trans": [
+      "成绩测试；学业成就测试（考学过的）"
+    ],
+    "usphone": "əˈtʃiːvmənt ˈtest",
+    "ukphone": "əˈtʃiːvmənt ˈtest"
+  },
+  {
+    "name": "proficiency test",
+    "trans": [
+      "水平测试（不限所学教材）"
+    ],
+    "usphone": "prəˈfɪʃnsi ˈtest",
+    "ukphone": "prəˈfɪʃnsi ˈtest"
+  },
+  {
+    "name": "aptitude test",
+    "trans": [
+      "能力倾向测试；学能测试（预测潜力）"
+    ],
+    "usphone": "ˈæptɪtuːd ˈtest",
+    "ukphone": "ˈæptɪtjuːd ˈtest"
+  },
+  {
+    "name": "norm-referenced test",
+    "trans": [
+      "常模参照测试（与他人比较）"
+    ],
+    "usphone": "ˈnɔːrmˌrefrənst ˈtest",
+    "ukphone": "ˈnɔːmˌrefrənst ˈtest"
+  },
+  {
+    "name": "criterion-referenced test",
+    "trans": [
+      "标准参照测试（与既定标准比较）"
+    ],
+    "usphone": "kraɪˈtɪriənˌrefrənst ˈtest",
+    "ukphone": "kraɪˈtɪəriənˌrefrənst ˈtest"
+  },
+  {
+    "name": "validity",
+    "trans": [
+      "n. 效度（测的是不是想测的）"
+    ],
+    "usphone": "vəˈlɪdəti",
+    "ukphone": "vəˈlɪdəti"
+  },
+  {
+    "name": "face validity",
+    "trans": [
+      "表面效度（看上去像不像在测它）"
+    ],
+    "usphone": "ˈfeɪs vəˈlɪdəti",
+    "ukphone": "ˈfeɪs vəˈlɪdəti"
+  },
+  {
+    "name": "content validity",
+    "trans": [
+      "内容效度（是否覆盖应测内容）"
+    ],
+    "usphone": "ˈkɑːntent vəˈlɪdəti",
+    "ukphone": "ˈkɒntent vəˈlɪdəti"
+  },
+  {
+    "name": "construct validity",
+    "trans": [
+      "构念效度；结构效度（是否符合理论）"
+    ],
+    "usphone": "kənˈstrʌkt vəˈlɪdəti",
+    "ukphone": "kənˈstrʌkt vəˈlɪdəti"
+  },
+  {
+    "name": "reliability",
+    "trans": [
+      "n. 信度（结果是否稳定一致）"
+    ],
+    "usphone": "rɪˌlaɪəˈbɪləti",
+    "ukphone": "rɪˌlaɪəˈbɪləti"
+  },
+  {
+    "name": "backwash effect",
+    "trans": [
+      "反拨作用（考试对教学的影响）"
+    ],
+    "usphone": "ˈbækwɑːʃ ɪˈfekt",
+    "ukphone": "ˈbækwɒʃ ɪˈfekt"
+  },
+  {
+    "name": "discrimination",
+    "trans": [
+      "n. 区分度（区分好坏学生的能力）"
+    ],
+    "usphone": "dɪˌskrɪmɪˈneɪʃn",
+    "ukphone": "dɪˌskrɪmɪˈneɪʃn"
+  },
+  {
+    "name": "multiple-choice question",
+    "trans": [
+      "选择题"
+    ],
+    "usphone": "ˌmʌltɪplˈtʃɔɪs ˈkwestʃən",
+    "ukphone": "ˌmʌltɪplˈtʃɔɪs ˈkwestʃən"
+  },
+  {
+    "name": "distractor",
+    "trans": [
+      "n. 干扰项"
+    ],
+    "usphone": "dɪˈstræktər",
+    "ukphone": "dɪˈstræktə"
+  },
+  {
+    "name": "cloze test",
+    "trans": [
+      "完形填空"
+    ],
+    "usphone": "ˈkloʊz ˈtest",
+    "ukphone": "ˈkləʊz ˈtest"
+  },
+  {
+    "name": "marking criteria",
+    "trans": [
+      "评分标准"
+    ],
+    "usphone": "ˈmɑːrkɪŋ kraɪˈtɪriə",
+    "ukphone": "ˈmɑːkɪŋ kraɪˈtɪəriə"
+  },
+  {
+    "name": "lesson plan",
+    "trans": [
+      "教案"
+    ],
+    "usphone": "ˈlesn ˈplæn",
+    "ukphone": "ˈlesn ˈplæn"
+  },
+  {
+    "name": "learner analysis",
+    "trans": [
+      "学情分析"
+    ],
+    "usphone": "ˈlɜːrnər əˈnæləsɪs",
+    "ukphone": "ˈlɜːnə əˈnæləsɪs"
+  },
+  {
+    "name": "teaching objective",
+    "trans": [
+      "教学目标"
+    ],
+    "usphone": "ˈtiːtʃɪŋ əbˈdʒektɪv",
+    "ukphone": "ˈtiːtʃɪŋ əbˈdʒektɪv"
+  },
+  {
+    "name": "teaching procedure",
+    "trans": [
+      "教学过程；教学步骤"
+    ],
+    "usphone": "ˈtiːtʃɪŋ prəˈsiːdʒər",
+    "ukphone": "ˈtiːtʃɪŋ prəˈsiːdʒə"
+  },
+  {
+    "name": "key point",
+    "trans": [
+      "教学重点"
+    ],
+    "usphone": "ˈkiː ˈpɔɪnt",
+    "ukphone": "ˈkiː ˈpɔɪnt"
+  },
+  {
+    "name": "difficult point",
+    "trans": [
+      "教学难点"
+    ],
+    "usphone": "ˈdɪfɪkəlt ˈpɔɪnt",
+    "ukphone": "ˈdɪfɪkəlt ˈpɔɪnt"
+  },
+  {
+    "name": "warm-up",
+    "trans": [
+      "n. 热身活动（上课开头的）"
+    ],
+    "usphone": "ˈwɔːrmʌp",
+    "ukphone": "ˈwɔːmʌp"
+  },
+  {
+    "name": "lead-in",
+    "trans": [
+      "n. 导入"
+    ],
+    "usphone": "ˈliːdɪn",
+    "ukphone": "ˈliːdɪn"
+  },
+  {
+    "name": "presentation",
+    "trans": [
+      "n. 呈现（讲授新内容的环节）"
+    ],
+    "usphone": "ˌpriːzenˈteɪʃn",
+    "ukphone": "ˌpreznˈteɪʃn"
+  },
+  {
+    "name": "production",
+    "trans": [
+      "n. 产出；输出（自由运用的环节）"
+    ],
+    "usphone": "prəˈdʌkʃn",
+    "ukphone": "prəˈdʌkʃn"
+  },
+  {
+    "name": "PPP",
+    "trans": [
+      "abbr. 呈现、练习、产出（三段式教学模式）"
+    ],
+    "usphone": "ˌpiːpiːˈpiː",
+    "ukphone": "ˌpiːpiːˈpiː"
+  },
+  {
+    "name": "consolidation",
+    "trans": [
+      "n. 巩固"
+    ],
+    "usphone": "kənˌsɑːlɪˈdeɪʃn",
+    "ukphone": "kənˌsɒlɪˈdeɪʃn"
+  },
+  {
+    "name": "summary",
+    "trans": [
+      "n. 课堂小结"
+    ],
+    "usphone": "ˈsʌməri",
+    "ukphone": "ˈsʌməri"
+  },
+  {
+    "name": "assign homework",
+    "trans": [
+      "布置作业"
+    ],
+    "usphone": "əˈsaɪn ˈhoʊmwɜːrk",
+    "ukphone": "əˈsaɪn ˈhəʊmwɜːk"
+  },
+  {
+    "name": "teaching aid",
+    "trans": [
+      "教具；辅助教学手段"
+    ],
+    "usphone": "ˈtiːtʃɪŋ ˈeɪd",
+    "ukphone": "ˈtiːtʃɪŋ ˈeɪd"
+  },
+  {
+    "name": "realia",
+    "trans": [
+      "n. 实物教具"
+    ],
+    "usphone": "riˈeɪliə",
+    "ukphone": "riˈeɪliə"
+  },
+  {
+    "name": "flashcard",
+    "trans": [
+      "n. 单词卡片"
+    ],
+    "usphone": "ˈflæʃˌkɑːrd",
+    "ukphone": "ˈflæʃˌkɑːd"
+  },
+  {
+    "name": "blackboard design",
+    "trans": [
+      "板书设计"
+    ],
+    "usphone": "ˈblækbɔːrd dɪˈzaɪn",
+    "ukphone": "ˈblækbɔːd dɪˈzaɪn"
+  },
+  {
+    "name": "courseware",
+    "trans": [
+      "n. 课件"
+    ],
+    "usphone": "ˈkɔːrswer",
+    "ukphone": "ˈkɔːsweə"
+  },
+  {
+    "name": "time allocation",
+    "trans": [
+      "时间分配"
+    ],
+    "usphone": "ˈtaɪm ˌæləˈkeɪʃn",
+    "ukphone": "ˈtaɪm ˌæləˈkeɪʃn"
+  },
+  {
+    "name": "student-centred",
+    "trans": [
+      "adj. 以学生为中心的"
+    ],
+    "usphone": "ˌstuːdntˈsentərd",
+    "ukphone": "ˌstjuːdntˈsentəd"
+  },
+  {
+    "name": "differentiated instruction",
+    "trans": [
+      "差异化教学；分层教学"
+    ],
+    "usphone": "ˌdɪfəˈrenʃieɪtɪd ɪnˈstrʌkʃn",
+    "ukphone": "ˌdɪfəˈrenʃieɪtɪd ɪnˈstrʌkʃn"
+  },
+  {
+    "name": "adapt",
+    "trans": [
+      "v. 改编（教材）"
+    ],
+    "usphone": "əˈdæpt",
+    "ukphone": "əˈdæpt"
+  },
+  {
+    "name": "teaching reflection",
+    "trans": [
+      "教学反思"
+    ],
+    "usphone": "ˈtiːtʃɪŋ rɪˈflekʃn",
+    "ukphone": "ˈtiːtʃɪŋ rɪˈflekʃn"
+  },
+  {
+    "name": "action research",
+    "trans": [
+      "行动研究（教师研究并改进自己的课堂）"
+    ],
+    "usphone": "ˈækʃn ˈriːsɜːrtʃ",
+    "ukphone": "ˈækʃən rɪˈsɜːtʃ"
+  },
+  {
+    "name": "micro-teaching",
+    "trans": [
+      "n. 微格教学（短时、小班试讲训练）"
+    ],
+    "usphone": "ˈmaɪkroʊˌtiːtʃɪŋ",
+    "ukphone": "ˈmaɪkrəʊˌtiːtʃɪŋ"
+  },
+  {
+    "name": "demo lesson",
+    "trans": [
+      "试讲；示范课"
+    ],
+    "usphone": "ˈdemoʊ ˈlesn",
+    "ukphone": "ˈdeməʊ ˈlesn"
+  },
+  {
+    "name": "class observation",
+    "trans": [
+      "听课；课堂观察"
+    ],
+    "usphone": "ˈklæs ˌɑːbzərˈveɪʃn",
+    "ukphone": "ˈklɑːs ˌɒbzəˈveɪʃn"
+  }
+]

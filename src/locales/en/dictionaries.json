@@ -26,6 +26,7 @@
     "考研": "Kaoyan",
     "自考英语二": "Self-study exam English II",
     "航空": "Aviation",
+    "教师资格证": "Teacher certificate",
     "西里尔字母": "Cyrillic script",
     "译林版": "Yilin",
     "课外词汇": "Extracurricular",
@@ -352,6 +353,10 @@
       "name": "PRETCO levels A and B",
       "description": "Practical English Test for vocational colleges"
     },
+    "english-teacher-certificate": {
+      "name": "English teacher certificate",
+      "description": "356 terms of phonetics, vocabulary, grammar, teaching methods, assessment, and lesson plans, for the teacher certificate in English"
+    },
     "neccs-c": {
       "name": "NECCS level C",
       "description": "Core words for the National English Competition for College Students, level C"
@@ -612,6 +617,10 @@
       "name": "Medical English",
       "description": "Diseases, anatomy, medicines and tests, in alphabetical order"
     },
+    "nursing-english": {
+      "name": "Nursing English",
+      "description": "453 words and phrases for nurses: vital signs, medication, wounds, emergencies, mothers and babies, handover, and talking to patients"
+    },
     "biomedical-terms": {
       "name": "Biomedical English",
       "description": "Biomedical English"
@@ -619,6 +628,10 @@
     "aviation": {
       "name": "Aviation English",
       "description": "Aviation, travel and airport words, covering security, service, customs and quarantine"
+    },
+    "maritime-english": {
+      "name": "Maritime English",
+      "description": "532 terms for seafarers: ships, charts, collision rules, manoeuvring, cargo, engines, safety, emergencies, and radio phrases"
     },
     "IELTS_tinglichangjing": {
       "name": "IELTS Listening scenarios",
@@ -913,6 +926,10 @@
     "ielts-writing-topics": {
       "name": "IELTS writing topics",
       "description": "297 words and phrases for IELTS essays by topic, such as education, technology, the environment, and crime, plus arguments and charts"
+    },
+    "ielts-speaking-topics": {
+      "name": "IELTS speaking topics",
+      "description": "373 spoken phrases and idioms for IELTS speaking by topic, such as home, work, people, hobbies, and memories, plus ways to give opinions and gain time"
     },
     "toefl-writing": {
       "name": "TOEFL Writing words",
@@ -1575,6 +1592,14 @@
     "writing-topic-words": {
       "name": "High school writing topic words",
       "description": "Words and phrases for essays, in 10 topics such as the environment, culture and health"
+    },
+    "gaokao-story-writing": {
+      "name": "Gaokao story writing",
+      "description": "404 words and phrases that describe actions, faces, and feelings, for the story writing task of the Gaokao"
+    },
+    "gaokao-practical-writing": {
+      "name": "Gaokao letters and notices",
+      "description": "322 phrases for the letters, notices, and speeches of the Gaokao, by type"
     },
     "waiyan9": {
       "name": "FLTRP Grade 1 Vol. 1",
@@ -2795,6 +2820,18 @@
       "name": "Kaoyan phrases",
       "description": "Common phrases and collocations in the Kaoyan exam, in alphabetical order"
     },
+    "cet-kaoyan-writing": {
+      "name": "CET and Kaoyan writing",
+      "description": "332 phrases for the essays of CET and the postgraduate exam: pictures, charts, reasons, advice, letters, and common topics"
+    },
+    "kaoyan-interview": {
+      "name": "Kaoyan interview",
+      "description": "301 phrases for the English interview of the postgraduate exam: yourself, your major, thesis, research interests, and plans"
+    },
+    "linguistics-literature": {
+      "name": "Linguistics and literature",
+      "description": "452 terms of linguistics, poetry, fiction, drama, and criticism, for postgraduate exams in English studies"
+    },
     "kaoyan-rare-senses": {
       "name": "Kaoyan lesser-known senses",
       "description": "Common words with the lesser-known senses that the Kaoyan exam tests"
@@ -2855,6 +2892,10 @@
       "name": "Finance & accounting core",
       "description": "545 practical terms covering financial statements, valuation, markets, and risk control"
     },
+    "accounting-audit": {
+      "name": "Accounting and auditing",
+      "description": "456 terms of bookkeeping, statements, consolidation, costing, auditing, and tax"
+    },
     "product-design-growth": {
       "name": "Product design & growth",
       "description": "441 terms for UX research, interaction design, growth experiments, and monetization"
@@ -2862,6 +2903,10 @@
     "legal-contracts-compliance": {
       "name": "Legal contracts & compliance",
       "description": "391 practical terms for contract clauses, IP, data privacy, and corporate compliance"
+    },
+    "legal-english": {
+      "name": "Legal English",
+      "description": "451 terms of courts, crime, the constitution, contracts, torts, property, evidence, wills, arbitration, and legal Latin"
     },
     "ja-travel-survival": {
       "name": "Japan travel survival",
@@ -2882,6 +2927,18 @@
     "home-daily-life": {
       "name": "Home & daily life",
       "description": "560 everyday words for cooking, kitchens, cleaning, laundry, small repairs, and clothes; basic words like fork and pillow are left out"
+    },
+    "food-cooking-menu": {
+      "name": "Food, cooking and menus",
+      "description": "532 words for ingredients, cooking, textures, menus, drinks, allergies, and Chinese dishes"
+    },
+    "beauty-shopping": {
+      "name": "Beauty and online shopping",
+      "description": "417 words for skincare, make-up, hair, nails, sizes, online orders, discounts, returns, and reviews"
+    },
+    "internet-slang": {
+      "name": "Internet slang",
+      "description": "404 chat abbreviations, social media words, and informal phrases of American and British English"
     },
     "study-abroad-campus-life": {
       "name": "Study abroad & campus life",
@@ -2923,6 +2980,14 @@
       "name": "Cross-border e-commerce & DTC",
       "description": "327 practical terms for storefronts, paid ads ROAS, retention, supply chain, Amazon FBA, and global compliance"
     },
+    "foreign-trade-logistics": {
+      "name": "Foreign trade and logistics",
+      "description": "414 terms and email phrases of foreign trade: enquiries, quotations, Incoterms, letters of credit, shipping, customs, insurance, and claims"
+    },
+    "hotel-restaurant-service": {
+      "name": "Hotel and restaurant service",
+      "description": "410 words and phrases for hotel and restaurant staff: bookings, rooms, orders, drinks, banquets, and complaints"
+    },
     "ja-anime-daily-spoken": {
       "name": "Japanese anime, drama & daily life",
       "description": "362 authentic spoken Japanese expressions for reactions, casual talk, renting, clinics, banks, and everyday living"
@@ -2950,6 +3015,14 @@
     "mechanical-automotive": {
       "name": "Mechanical engineering & automotive",
       "description": "514 common terms for parts, machine tools, machining, measuring, drawings, production, and cars"
+    },
+    "electrical-automation": {
+      "name": "Electrical and automation",
+      "description": "438 terms of motors, transformers, power distribution, protection, earthing, PLCs, instruments, drives, safety, and testing"
+    },
+    "construction-site": {
+      "name": "Construction site",
+      "description": "447 terms for building sites: surveying, earthworks, concrete, steel, roads, services, quality, safety, contracts, and handover"
     },
     "biotech-pharma-clinical": {
       "name": "Biotech, pharma & clinical trials",
@@ -3006,6 +3079,10 @@
     "intl-geography": {
       "name": "International school geography",
       "description": "379 subject terms for A-Level and IGCSE students: maps, rivers, coasts, climate, tectonics, ecosystems, population, cities, farming, and energy"
+    },
+    "ap-psychology": {
+      "name": "AP Psychology",
+      "description": "401 terms for AP Psychology: research, the brain, perception, memory, development, learning, social psychology, personality, and mental health"
     },
     "film-music-art-photography": {
       "name": "Film, photography, music & visual arts English",
