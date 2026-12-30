@@ -1,0 +1,1780 @@
+[
+  {
+    "name": "zo",
+    "trans": [
+      "助 （句尾，加强语气）哦，啦"
+    ],
+    "notation": "ぞ"
+  },
+  {
+    "name": "ze",
+    "trans": [
+      "助 （句尾，带点耍帅的男性口气）啦，吧"
+    ],
+    "notation": "ぜ"
+  },
+  {
+    "name": "wa",
+    "trans": [
+      "助 （句尾，柔和的女性口气）呢，啊"
+    ],
+    "notation": "わ"
+  },
+  {
+    "name": "desuwa",
+    "trans": [
+      "助动 （千金小姐口气）是……呢"
+    ],
+    "notation": "ですわ"
+  },
+  {
+    "name": "ssu",
+    "trans": [
+      "助动 （「です」的随便说法）是……"
+    ],
+    "notation": "っす"
+  },
+  {
+    "name": "ja",
+    "trans": [
+      "助动 （老人口气）是……"
+    ],
+    "notation": "じゃ"
+  },
+  {
+    "name": "nou",
+    "trans": [
+      "助 （老人口气的句尾）啊，呢"
+    ],
+    "notation": "のう"
+  },
+  {
+    "name": "degozaru",
+    "trans": [
+      "助动 （武士、忍者口气）是……"
+    ],
+    "notation": "でござる"
+  },
+  {
+    "name": "tamae",
+    "trans": [
+      "助动 （上对下的命令）请……，……吧"
+    ],
+    "notation": "たまえ"
+  },
+  {
+    "name": "kayo",
+    "trans": [
+      "助 （句尾，吃惊或不满）啊，吗"
+    ],
+    "notation": "かよ"
+  },
+  {
+    "name": "tteno",
+    "trans": [
+      "助 （句尾，不耐烦地强调）都说了……"
+    ],
+    "notation": "っての"
+  },
+  {
+    "name": "chimau",
+    "trans": [
+      "助动 ……掉，……完（「てしまう」的粗俗说法）"
+    ],
+    "notation": "ちまう"
+  },
+  {
+    "name": "nu",
+    "trans": [
+      "助动 不……（古风的否定）"
+    ],
+    "notation": "ぬ"
+  },
+  {
+    "name": "bekarazu",
+    "trans": [
+      "助动 不得，禁止（文言）"
+    ],
+    "notation": "べからず"
+  },
+  {
+    "name": "gotoki",
+    "trans": [
+      "接尾 区区……，……这种货色"
+    ],
+    "notation": "ごとき"
+  },
+  {
+    "name": "yokumo",
+    "trans": [
+      "副 竟敢，居然有脸"
+    ],
+    "notation": "よくも"
+  },
+  {
+    "name": "omae",
+    "trans": [
+      "代 你（男性对平辈、晚辈，很随便）"
+    ],
+    "notation": "お前(まえ)"
+  },
+  {
+    "name": "anta",
+    "trans": [
+      "代 你（随便、不客气）"
+    ],
+    "notation": "あんた"
+  },
+  {
+    "name": "koitsu",
+    "trans": [
+      "代 这家伙；这玩意儿"
+    ],
+    "notation": "こいつ"
+  },
+  {
+    "name": "oresama",
+    "trans": [
+      "代 本大爷，老子"
+    ],
+    "notation": "俺様(おれさま)"
+  },
+  {
+    "name": "ware",
+    "trans": [
+      "代 我，吾（古风、庄重）"
+    ],
+    "notation": "我(われ)"
+  },
+  {
+    "name": "washi",
+    "trans": [
+      "代 我，老夫（老人自称）"
+    ],
+    "notation": "わし"
+  },
+  {
+    "name": "wagahai",
+    "trans": [
+      "代 本大人，吾辈（摆架子的自称）"
+    ],
+    "notation": "我輩(わがはい)"
+  },
+  {
+    "name": "sessha",
+    "trans": [
+      "代 在下（武士自称）"
+    ],
+    "notation": "拙者(せっしゃ)"
+  },
+  {
+    "name": "soregashi",
+    "trans": [
+      "代 在下，某（武士自称）"
+    ],
+    "notation": "それがし"
+  },
+  {
+    "name": "warawa",
+    "trans": [
+      "代 本宫，妾身（女性古风自称）"
+    ],
+    "notation": "わらわ"
+  },
+  {
+    "name": "onushi",
+    "trans": [
+      "代 你，阁下（古风）"
+    ],
+    "notation": "お主(ぬし)"
+  },
+  {
+    "name": "sonata",
+    "trans": [
+      "代 你，卿（古风，对下的称呼）"
+    ],
+    "notation": "そなた"
+  },
+  {
+    "name": "nanji",
+    "trans": [
+      "代 汝，你（咒文、神谕里的文言）"
+    ],
+    "notation": "汝(なんじ)"
+  },
+  {
+    "name": "ojousama",
+    "trans": [
+      "名 小姐，千金"
+    ],
+    "notation": "お嬢様(じょうさま)"
+  },
+  {
+    "name": "goshujinsama",
+    "trans": [
+      "名 主人（仆人对主人的称呼）"
+    ],
+    "notation": "ご主人様(しゅじんさま)"
+  },
+  {
+    "name": "denka",
+    "trans": [
+      "名 殿下"
+    ],
+    "notation": "殿下(でんか)"
+  },
+  {
+    "name": "jouchan",
+    "trans": [
+      "名 小姑娘（大叔口气的称呼）"
+    ],
+    "notation": "嬢(じょう)ちゃん"
+  },
+  {
+    "name": "aniki",
+    "trans": [
+      "名 哥，老哥；大哥（对男性前辈）"
+    ],
+    "notation": "兄貴(あにき)"
+  },
+  {
+    "name": "ofukuro",
+    "trans": [
+      "名 老妈，我妈（男性口吻）"
+    ],
+    "notation": "お袋(ふくろ)"
+  },
+  {
+    "name": "shishou",
+    "trans": [
+      "名 师父"
+    ],
+    "notation": "師匠(ししょう)"
+  },
+  {
+    "name": "aibou",
+    "trans": [
+      "名 搭档，伙伴"
+    ],
+    "notation": "相棒(あいぼう)"
+  },
+  {
+    "name": "kozou",
+    "trans": [
+      "名 小子，毛头小子"
+    ],
+    "notation": "小僧(こぞう)"
+  },
+  {
+    "name": "minanomono",
+    "trans": [
+      "名 诸位，众人（上对下）"
+    ],
+    "notation": "皆(みな)の者(もの)"
+  },
+  {
+    "name": "makasero",
+    "trans": [
+      "他动2 交给我吧（命令形）"
+    ],
+    "notation": "任(まか)せろ"
+  },
+  {
+    "name": "doke",
+    "trans": [
+      "自动1 让开，闪开（命令形）"
+    ],
+    "notation": "どけ"
+  },
+  {
+    "name": "fusero",
+    "trans": [
+      "他动2 趴下，卧倒（命令形）"
+    ],
+    "notation": "伏(ふ)せろ"
+  },
+  {
+    "name": "kakattekoi",
+    "trans": [
+      "连语 放马过来"
+    ],
+    "notation": "かかってこい"
+  },
+  {
+    "name": "nozomutokoroda",
+    "trans": [
+      "句子 正合我意，求之不得"
+    ],
+    "notation": "望(のぞ)むところだ"
+  },
+  {
+    "name": "joutouda",
+    "trans": [
+      "句子 好啊，奉陪到底"
+    ],
+    "notation": "上等(じょうとう)だ"
+  },
+  {
+    "name": "nameruna",
+    "trans": [
+      "连语 别小看（我）"
+    ],
+    "notation": "なめるな"
+  },
+  {
+    "name": "choushininoruna",
+    "trans": [
+      "连语 别得意忘形，别蹬鼻子上脸"
+    ],
+    "notation": "調子(ちょうし)に乗(の)るな"
+  },
+  {
+    "name": "iikagennishiro",
+    "trans": [
+      "连语 有完没完，适可而止"
+    ],
+    "notation": "いい加減(かげん)にしろ"
+  },
+  {
+    "name": "shiruka",
+    "trans": [
+      "连语 谁知道啊，关我什么事"
+    ],
+    "notation": "知(し)るか"
+  },
+  {
+    "name": "tottoto",
+    "trans": [
+      "副 赶紧，快点（不客气地催人）"
+    ],
+    "notation": "とっとと"
+  },
+  {
+    "name": "saseruka",
+    "trans": [
+      "句子 休想，不会让你得逞"
+    ],
+    "notation": "させるか"
+  },
+  {
+    "name": "nanimonoda",
+    "trans": [
+      "句子 你是什么人，来者何人"
+    ],
+    "notation": "何者(なにもの)だ"
+  },
+  {
+    "name": "oboetero",
+    "trans": [
+      "连语 你给我记着，走着瞧"
+    ],
+    "notation": "覚(おぼ)えてろ"
+  },
+  {
+    "name": "joudanjanai",
+    "trans": [
+      "连语 开什么玩笑，我才不干"
+    ],
+    "notation": "冗談(じょうだん)じゃない"
+  },
+  {
+    "name": "yokeinaosewa",
+    "trans": [
+      "连语 多管闲事，用不着你管"
+    ],
+    "notation": "余計(よけい)なお世話(せわ)"
+  },
+  {
+    "name": "zuboshi",
+    "trans": [
+      "名 被说中，正中要害"
+    ],
+    "notation": "図星(ずぼし)"
+  },
+  {
+    "name": "gyoi",
+    "trans": [
+      "感叹 遵命"
+    ],
+    "notation": "御意(ぎょい)"
+  },
+  {
+    "name": "katajikenai",
+    "trans": [
+      "イ形 感激不尽，多谢"
+    ],
+    "notation": "かたじけない"
+  },
+  {
+    "name": "tameikiwotsuku",
+    "trans": [
+      "连语 叹气"
+    ],
+    "notation": "ため息(いき)をつく"
+  },
+  {
+    "name": "kubiwokashigeru",
+    "trans": [
+      "连语 歪着头（表示疑惑）；觉得奇怪"
+    ],
+    "notation": "首(くび)を傾(かし)げる"
+  },
+  {
+    "name": "mewosorasu",
+    "trans": [
+      "连语 移开视线；回避"
+    ],
+    "notation": "目(め)を逸(そ)らす"
+  },
+  {
+    "name": "niramitsukeru",
+    "trans": [
+      "他动2 狠狠瞪着"
+    ],
+    "notation": "睨(にら)みつける"
+  },
+  {
+    "name": "mewohosomeru",
+    "trans": [
+      "连语 眯起眼睛；笑眯眯地看着"
+    ],
+    "notation": "目(め)を細(ほそ)める"
+  },
+  {
+    "name": "mayuwohisomeru",
+    "trans": [
+      "连语 皱眉"
+    ],
+    "notation": "眉(まゆ)をひそめる"
+  },
+  {
+    "name": "miken",
+    "trans": [
+      "名 眉心，两眉之间"
+    ],
+    "notation": "眉間(みけん)"
+  },
+  {
+    "name": "nigawarai",
+    "trans": [
+      "名·自动3 苦笑"
+    ],
+    "notation": "苦笑(にがわら)い"
+  },
+  {
+    "name": "shitauchi",
+    "trans": [
+      "名·自动3 咂嘴，发出「啧」的一声"
+    ],
+    "notation": "舌打(したう)ち"
+  },
+  {
+    "name": "katawosukumeru",
+    "trans": [
+      "连语 耸肩；缩起肩膀"
+    ],
+    "notation": "肩(かた)をすくめる"
+  },
+  {
+    "name": "kuchiwotogaraseru",
+    "trans": [
+      "连语 撅起嘴（表示不满）"
+    ],
+    "notation": "口(くち)を尖(とが)らせる"
+  },
+  {
+    "name": "hoowofukuramaseru",
+    "trans": [
+      "连语 鼓起腮帮子"
+    ],
+    "notation": "頬(ほお)を膨(ふく)らませる"
+  },
+  {
+    "name": "soppowomuku",
+    "trans": [
+      "连语 把脸扭向一边；不理睬"
+    ],
+    "notation": "そっぽを向(む)く"
+  },
+  {
+    "name": "uwamezukai",
+    "trans": [
+      "名 （低着头）抬眼看人"
+    ],
+    "notation": "上目遣(うわめづか)い"
+  },
+  {
+    "name": "bucchouzura",
+    "trans": [
+      "名 板着的脸，臭脸"
+    ],
+    "notation": "仏頂面(ぶっちょうづら)"
+  },
+  {
+    "name": "kuchibiruwokamu",
+    "trans": [
+      "连语 咬嘴唇（忍着不甘心）"
+    ],
+    "notation": "唇(くちびる)を噛(か)む"
+  },
+  {
+    "name": "hawokuishibaru",
+    "trans": [
+      "连语 咬紧牙关"
+    ],
+    "notation": "歯(は)を食(く)いしばる"
+  },
+  {
+    "name": "ikiwokorosu",
+    "trans": [
+      "连语 屏住呼吸，不出声"
+    ],
+    "notation": "息(いき)を殺(ころ)す"
+  },
+  {
+    "name": "munewonadeorosu",
+    "trans": [
+      "连语 松一口气，放下心来"
+    ],
+    "notation": "胸(むね)を撫(な)で下(お)ろす"
+  },
+  {
+    "name": "agowoshakuru",
+    "trans": [
+      "连语 用下巴示意"
+    ],
+    "notation": "顎(あご)をしゃくる"
+  },
+  {
+    "name": "warenikaeru",
+    "trans": [
+      "连语 回过神来"
+    ],
+    "notation": "我(われ)に返(かえ)る"
+  },
+  {
+    "name": "nozokikomu",
+    "trans": [
+      "他动1 凑近看；探头往里看"
+    ],
+    "notation": "覗(のぞ)き込(こ)む"
+  },
+  {
+    "name": "tachitsukusu",
+    "trans": [
+      "自动1 呆站着不动"
+    ],
+    "notation": "立(た)ち尽(つ)くす"
+  },
+  {
+    "name": "atozusaru",
+    "trans": [
+      "自动1 （面朝前）往后退"
+    ],
+    "notation": "後(あと)ずさる"
+  },
+  {
+    "name": "kibisuwokaesu",
+    "trans": [
+      "连语 转身往回走"
+    ],
+    "notation": "踵(きびす)を返(かえ)す"
+  },
+  {
+    "name": "hetarikomu",
+    "trans": [
+      "自动1 一屁股瘫坐下来"
+    ],
+    "notation": "へたり込(こ)む"
+  },
+  {
+    "name": "uzukumaru",
+    "trans": [
+      "自动1 蹲下缩成一团"
+    ],
+    "notation": "うずくまる"
+  },
+  {
+    "name": "hizamazuku",
+    "trans": [
+      "自动1 跪下，单膝跪地"
+    ],
+    "notation": "跪(ひざまず)く"
+  },
+  {
+    "name": "dogeza",
+    "trans": [
+      "名·自动3 跪地磕头（谢罪、恳求）"
+    ],
+    "notation": "土下座(どげざ)"
+  },
+  {
+    "name": "tachihadakaru",
+    "trans": [
+      "自动1 挡在面前，拦住去路"
+    ],
+    "notation": "立(た)ちはだかる"
+  },
+  {
+    "name": "migamaeru",
+    "trans": [
+      "自动2 摆好架势，提防"
+    ],
+    "notation": "身構(みがま)える"
+  },
+  {
+    "name": "kuchigomoru",
+    "trans": [
+      "自动1 吞吞吐吐，欲言又止"
+    ],
+    "notation": "口(くち)ごもる"
+  },
+  {
+    "name": "hakisuteru",
+    "trans": [
+      "他动2 不屑地甩出一句；吐掉"
+    ],
+    "notation": "吐(は)き捨(す)てる"
+  },
+  {
+    "name": "zekku",
+    "trans": [
+      "名·自动3 说不出话来"
+    ],
+    "notation": "絶句(ぜっく)"
+  },
+  {
+    "name": "hikitsuru",
+    "trans": [
+      "自动1 （脸）僵住，抽搐；抽筋"
+    ],
+    "notation": "引(ひ)きつる"
+  },
+  {
+    "name": "omomuroni",
+    "trans": [
+      "副 慢慢地，不慌不忙地"
+    ],
+    "notation": "おもむろに"
+  },
+  {
+    "name": "tossani",
+    "trans": [
+      "副 一瞬间，下意识地立刻"
+    ],
+    "notation": "咄嗟(とっさ)に"
+  },
+  {
+    "name": "munasawagi",
+    "trans": [
+      "名 心里七上八下，不祥的预感"
+    ],
+    "notation": "胸騒(むなさわ)ぎ"
+  },
+  {
+    "name": "nouriwoyogiru",
+    "trans": [
+      "连语 在脑海里闪过"
+    ],
+    "notation": "脳裏(のうり)をよぎる"
+  },
+  {
+    "name": "urotaeru",
+    "trans": [
+      "自动2 惊慌失措，乱了阵脚"
+    ],
+    "notation": "うろたえる"
+  },
+  {
+    "name": "warewowasureru",
+    "trans": [
+      "连语 忘我，失去理智"
+    ],
+    "notation": "我(われ)を忘(わす)れる"
+  },
+  {
+    "name": "yatsuatari",
+    "trans": [
+      "名·自动3 迁怒，拿别人撒气"
+    ],
+    "notation": "八(や)つ当(あ)たり"
+  },
+  {
+    "name": "terekakushi",
+    "trans": [
+      "名 掩饰害羞"
+    ],
+    "notation": "照(て)れ隠(かく)し"
+  },
+  {
+    "name": "ijippari",
+    "trans": [
+      "ナ形·名 嘴硬，犟；犟脾气的人"
+    ],
+    "notation": "意地(いじ)っ張(ぱ)り"
+  },
+  {
+    "name": "itatamarenai",
+    "trans": [
+      "イ形 待不下去，无地自容"
+    ],
+    "notation": "いたたまれない"
+  },
+  {
+    "name": "modokashii",
+    "trans": [
+      "イ形 令人着急，干着急"
+    ],
+    "notation": "もどかしい"
+  },
+  {
+    "name": "funiochinai",
+    "trans": [
+      "连语 想不通，觉得说不过去"
+    ],
+    "notation": "腑(ふ)に落(お)ちない"
+  },
+  {
+    "name": "harawokukuru",
+    "trans": [
+      "连语 下定决心，豁出去"
+    ],
+    "notation": "腹(はら)をくくる"
+  },
+  {
+    "name": "hirakinaoru",
+    "trans": [
+      "自动1 索性不管了，反过来理直气壮"
+    ],
+    "notation": "開(ひら)き直(なお)る"
+  },
+  {
+    "name": "fukkireru",
+    "trans": [
+      "自动2 想通了，彻底放下"
+    ],
+    "notation": "吹(ふ)っ切(き)れる"
+  },
+  {
+    "name": "itooshii",
+    "trans": [
+      "イ形 惹人怜爱，心爱"
+    ],
+    "notation": "愛(いと)おしい"
+  },
+  {
+    "name": "waruagaki",
+    "trans": [
+      "名·自动3 垂死挣扎，白费力气"
+    ],
+    "notation": "悪(わる)あがき"
+  },
+  {
+    "name": "houkago",
+    "trans": [
+      "名 放学后"
+    ],
+    "notation": "放課後(ほうかご)"
+  },
+  {
+    "name": "bushitsu",
+    "trans": [
+      "名 社团活动室"
+    ],
+    "notation": "部室(ぶしつ)"
+  },
+  {
+    "name": "seitokai",
+    "trans": [
+      "名 （中学、高中的）学生会"
+    ],
+    "notation": "生徒会(せいとかい)"
+  },
+  {
+    "name": "iinchou",
+    "trans": [
+      "名 班长；委员长"
+    ],
+    "notation": "委員長(いいんちょう)"
+  },
+  {
+    "name": "tenkousei",
+    "trans": [
+      "名 转学生"
+    ],
+    "notation": "転校生(てんこうせい)"
+  },
+  {
+    "name": "sekigae",
+    "trans": [
+      "名·自动3 换座位"
+    ],
+    "notation": "席替(せきが)え"
+  },
+  {
+    "name": "getabako",
+    "trans": [
+      "名 鞋柜"
+    ],
+    "notation": "下駄箱(げたばこ)"
+  },
+  {
+    "name": "nicchoku",
+    "trans": [
+      "名 值日；值日生"
+    ],
+    "notation": "日直(にっちょく)"
+  },
+  {
+    "name": "hokenshitsu",
+    "trans": [
+      "名 （学校的）医务室"
+    ],
+    "notation": "保健室(ほけんしつ)"
+  },
+  {
+    "name": "asaren",
+    "trans": [
+      "名·自动3 （社团的）早训"
+    ],
+    "notation": "朝練(あされん)"
+  },
+  {
+    "name": "gasshuku",
+    "trans": [
+      "名·自动3 集训，集体住宿训练"
+    ],
+    "notation": "合宿(がっしゅく)"
+  },
+  {
+    "name": "akaten",
+    "trans": [
+      "名 不及格的分数"
+    ],
+    "notation": "赤点(あかてん)"
+  },
+  {
+    "name": "tsuishi",
+    "trans": [
+      "名 补考"
+    ],
+    "notation": "追試(ついし)"
+  },
+  {
+    "name": "ichiyazuke",
+    "trans": [
+      "名 临时抱佛脚，考前突击一晚"
+    ],
+    "notation": "一夜漬(いちやづ)け"
+  },
+  {
+    "name": "kitakubu",
+    "trans": [
+      "名 不参加社团、放学就回家的人"
+    ],
+    "notation": "帰宅部(きたくぶ)"
+  },
+  {
+    "name": "aiaigasa",
+    "trans": [
+      "名 （两人）同撑一把伞"
+    ],
+    "notation": "相合傘(あいあいがさ)"
+  },
+  {
+    "name": "kimodameshi",
+    "trans": [
+      "名 试胆游戏"
+    ],
+    "notation": "肝試(きもだめ)し"
+  },
+  {
+    "name": "nanafushigi",
+    "trans": [
+      "名 七大怪谈，七大不可思议"
+    ],
+    "notation": "七不思議(ななふしぎ)"
+  },
+  {
+    "name": "inkya",
+    "trans": [
+      "名 内向阴沉的人，不合群的人"
+    ],
+    "notation": "陰(いん)キャ"
+  },
+  {
+    "name": "takanenohana",
+    "trans": [
+      "连语 高不可攀的人或东西"
+    ],
+    "notation": "高嶺(たかね)の花(はな)"
+  },
+  {
+    "name": "hissatsuwaza",
+    "trans": [
+      "名 必杀技，绝招"
+    ],
+    "notation": "必殺技(ひっさつわざ)"
+  },
+  {
+    "name": "ougi",
+    "trans": [
+      "名 奥义，最深的本领"
+    ],
+    "notation": "奥義(おうぎ)"
+  },
+  {
+    "name": "saya",
+    "trans": [
+      "名 刀鞘，剑鞘"
+    ],
+    "notation": "鞘(さや)"
+  },
+  {
+    "name": "maai",
+    "trans": [
+      "名 （和对手之间的）距离；时机"
+    ],
+    "notation": "間合(まあ)い"
+  },
+  {
+    "name": "kawasu",
+    "trans": [
+      "他动1 躲开，闪避"
+    ],
+    "notation": "躱(かわ)す"
+  },
+  {
+    "name": "tekagen",
+    "trans": [
+      "名·自动3 手下留情"
+    ],
+    "notation": "手加減(てかげん)"
+  },
+  {
+    "name": "gokaku",
+    "trans": [
+      "ナ形·名 势均力敌，不分上下"
+    ],
+    "notation": "互角(ごかく)"
+  },
+  {
+    "name": "ketachigai",
+    "trans": [
+      "ナ形·名 不是一个级别的，天差地别"
+    ],
+    "notation": "桁違(けたちが)い"
+  },
+  {
+    "name": "fuiuchi",
+    "trans": [
+      "名 偷袭，突然袭击"
+    ],
+    "notation": "不意打(ふいう)ち"
+  },
+  {
+    "name": "mukaeutsu",
+    "trans": [
+      "他动1 迎击"
+    ],
+    "notation": "迎(むか)え撃(う)つ"
+  },
+  {
+    "name": "kaeriuchi",
+    "trans": [
+      "名 想打倒对方反被打倒"
+    ],
+    "notation": "返(かえ)り討(う)ち"
+  },
+  {
+    "name": "kyuusho",
+    "trans": [
+      "名 要害，致命处"
+    ],
+    "notation": "急所(きゅうしょ)"
+  },
+  {
+    "name": "kasurikizu",
+    "trans": [
+      "名 擦伤，轻伤"
+    ],
+    "notation": "かすり傷(きず)"
+  },
+  {
+    "name": "futtobu",
+    "trans": [
+      "自动1 被轰飞，飞出去；一下子没了"
+    ],
+    "notation": "吹(ふ)っ飛(と)ぶ"
+  },
+  {
+    "name": "hirumu",
+    "trans": [
+      "自动1 畏缩，胆怯"
+    ],
+    "notation": "怯(ひる)む"
+  },
+  {
+    "name": "ashidematoi",
+    "trans": [
+      "ナ形·名 累赘，拖后腿的人"
+    ],
+    "notation": "足手(あしで)まとい"
+  },
+  {
+    "name": "otori",
+    "trans": [
+      "名 诱饵"
+    ],
+    "notation": "おとり"
+  },
+  {
+    "name": "sakki",
+    "trans": [
+      "名 杀气"
+    ],
+    "notation": "殺気(さっき)"
+  },
+  {
+    "name": "shikaku",
+    "trans": [
+      "名 刺客，杀手"
+    ],
+    "notation": "刺客(しかく)"
+  },
+  {
+    "name": "youjinbou",
+    "trans": [
+      "名 保镖，打手"
+    ],
+    "notation": "用心棒(ようじんぼう)"
+  },
+  {
+    "name": "shuraba",
+    "trans": [
+      "名 惨烈的战场；（感情纠纷的）火爆场面"
+    ],
+    "notation": "修羅場(しゅらば)"
+  },
+  {
+    "name": "katakiwoutsu",
+    "trans": [
+      "连语 报仇"
+    ],
+    "notation": "仇(かたき)を討(う)つ"
+  },
+  {
+    "name": "fuuin",
+    "trans": [
+      "名·他动3 封印"
+    ],
+    "notation": "封印(ふういん)"
+  },
+  {
+    "name": "kekkai",
+    "trans": [
+      "名 结界，挡住外敌的无形屏障"
+    ],
+    "notation": "結界(けっかい)"
+  },
+  {
+    "name": "bousou",
+    "trans": [
+      "名·自动3 失控"
+    ],
+    "notation": "暴走(ぼうそう)"
+  },
+  {
+    "name": "kirifuda",
+    "trans": [
+      "名 王牌，杀手锏"
+    ],
+    "notation": "切(き)り札(ふだ)"
+  },
+  {
+    "name": "shitomeru",
+    "trans": [
+      "他动2 （一下子）打死，击倒"
+    ],
+    "notation": "仕留(しと)める"
+  },
+  {
+    "name": "todomewosasu",
+    "trans": [
+      "连语 给最后一击，彻底了结"
+    ],
+    "notation": "とどめを刺(さ)す"
+  },
+  {
+    "name": "kousan",
+    "trans": [
+      "名·自动3 投降，认输"
+    ],
+    "notation": "降参(こうさん)"
+  },
+  {
+    "name": "isekai",
+    "trans": [
+      "名 异世界，另一个世界"
+    ],
+    "notation": "異世界(いせかい)"
+  },
+  {
+    "name": "tensei",
+    "trans": [
+      "名·自动3 转生，投胎重生"
+    ],
+    "notation": "転生(てんせい)"
+  },
+  {
+    "name": "zense",
+    "trans": [
+      "名 前世，上辈子"
+    ],
+    "notation": "前世(ぜんせ)"
+  },
+  {
+    "name": "shoukan",
+    "trans": [
+      "名·他动3 召唤"
+    ],
+    "notation": "召喚(しょうかん)"
+  },
+  {
+    "name": "yuusha",
+    "trans": [
+      "名 勇者"
+    ],
+    "notation": "勇者(ゆうしゃ)"
+  },
+  {
+    "name": "maou",
+    "trans": [
+      "名 魔王"
+    ],
+    "notation": "魔王(まおう)"
+  },
+  {
+    "name": "boukensha",
+    "trans": [
+      "名 冒险者（作品里的一种职业）"
+    ],
+    "notation": "冒険者(ぼうけんしゃ)"
+  },
+  {
+    "name": "girudo",
+    "trans": [
+      "名 公会，行会"
+    ],
+    "notation": "ギルド"
+  },
+  {
+    "name": "danjon",
+    "trans": [
+      "名 地下城，迷宫"
+    ],
+    "notation": "ダンジョン"
+  },
+  {
+    "name": "keikenchi",
+    "trans": [
+      "名 经验值"
+    ],
+    "notation": "経験値(けいけんち)"
+  },
+  {
+    "name": "chiito",
+    "trans": [
+      "ナ形·名 强得像开挂；（游戏）作弊"
+    ],
+    "notation": "チート"
+  },
+  {
+    "name": "zokusei",
+    "trans": [
+      "名 属性；（角色的）萌点类型"
+    ],
+    "notation": "属性(ぞくせい)"
+  },
+  {
+    "name": "eishou",
+    "trans": [
+      "名·他动3 吟唱（咒文）"
+    ],
+    "notation": "詠唱(えいしょう)"
+  },
+  {
+    "name": "mahoujin",
+    "trans": [
+      "名 魔法阵"
+    ],
+    "notation": "魔法陣(まほうじん)"
+  },
+  {
+    "name": "tsukaima",
+    "trans": [
+      "名 使魔，供魔法师差遣的魔物"
+    ],
+    "notation": "使(つか)い魔(ま)"
+  },
+  {
+    "name": "juujin",
+    "trans": [
+      "名 兽人（有兽耳、尾巴的种族）"
+    ],
+    "notation": "獣人(じゅうじん)"
+  },
+  {
+    "name": "noroi",
+    "trans": [
+      "名 诅咒"
+    ],
+    "notation": "呪(のろ)い"
+  },
+  {
+    "name": "ikenie",
+    "trans": [
+      "名 活祭品"
+    ],
+    "notation": "生贄(いけにえ)"
+  },
+  {
+    "name": "hokora",
+    "trans": [
+      "名 小神龛，小庙"
+    ],
+    "notation": "祠(ほこら)"
+  },
+  {
+    "name": "toritsuku",
+    "trans": [
+      "自动1 （鬼怪）附身，缠上"
+    ],
+    "notation": "取(と)り憑(つ)く"
+  },
+  {
+    "name": "joubutsu",
+    "trans": [
+      "名·自动3 （亡魂）升天，安息"
+    ],
+    "notation": "成仏(じょうぶつ)"
+  },
+  {
+    "name": "kago",
+    "trans": [
+      "名 （神佛的）保佑"
+    ],
+    "notation": "加護(かご)"
+  },
+  {
+    "name": "kenzoku",
+    "trans": [
+      "名 （神、魔物等的）手下，仆从"
+    ],
+    "notation": "眷属(けんぞく)"
+  },
+  {
+    "name": "reijou",
+    "trans": [
+      "名 千金，名门小姐"
+    ],
+    "notation": "令嬢(れいじょう)"
+  },
+  {
+    "name": "shitsuji",
+    "trans": [
+      "名 管家"
+    ],
+    "notation": "執事(しつじ)"
+  },
+  {
+    "name": "kon'yakuhaki",
+    "trans": [
+      "名·自动3 解除婚约，退婚"
+    ],
+    "notation": "婚約破棄(こんやくはき)"
+  },
+  {
+    "name": "iinazuke",
+    "trans": [
+      "名 （从小定下的）未婚夫，未婚妻"
+    ],
+    "notation": "許嫁(いいなずけ)"
+  },
+  {
+    "name": "kajiya",
+    "trans": [
+      "名 铁匠铺；铁匠"
+    ],
+    "notation": "鍛冶屋(かじや)"
+  },
+  {
+    "name": "toubatsu",
+    "trans": [
+      "名·他动3 讨伐，剿灭"
+    ],
+    "notation": "討伐(とうばつ)"
+  },
+  {
+    "name": "okite",
+    "trans": [
+      "名 规矩，戒律"
+    ],
+    "notation": "掟(おきて)"
+  },
+  {
+    "name": "tokihanatsu",
+    "trans": [
+      "他动1 释放，解放"
+    ],
+    "notation": "解(と)き放(はな)つ"
+  },
+  {
+    "name": "maboroshi",
+    "trans": [
+      "名 幻影，虚幻；极罕见的东西"
+    ],
+    "notation": "幻(まぼろし)"
+  },
+  {
+    "name": "koibana",
+    "trans": [
+      "名·自动3 聊恋爱话题"
+    ],
+    "notation": "恋(こい)バナ"
+  },
+  {
+    "name": "tokimeku",
+    "trans": [
+      "自动1 怦然心动"
+    ],
+    "notation": "ときめく"
+  },
+  {
+    "name": "horeru",
+    "trans": [
+      "自动2 迷上，爱上"
+    ],
+    "notation": "惚(ほ)れる"
+  },
+  {
+    "name": "mitoreru",
+    "trans": [
+      "自动2 看得入迷"
+    ],
+    "notation": "見惚(みと)れる"
+  },
+  {
+    "name": "kudoku",
+    "trans": [
+      "他动1 追求，撩；说服"
+    ],
+    "notation": "口説(くど)く"
+  },
+  {
+    "name": "myakuari",
+    "trans": [
+      "ナ形·名 （对方）有意思，有戏"
+    ],
+    "notation": "脈(みゃく)あり"
+  },
+  {
+    "name": "honmei",
+    "trans": [
+      "名 真正喜欢的人；首选"
+    ],
+    "notation": "本命(ほんめい)"
+  },
+  {
+    "name": "koigataki",
+    "trans": [
+      "名 情敌"
+    ],
+    "notation": "恋敵(こいがたき)"
+  },
+  {
+    "name": "kabedon",
+    "trans": [
+      "名·自动3 壁咚"
+    ],
+    "notation": "壁(かべ)ドン"
+  },
+  {
+    "name": "ohimesamadakko",
+    "trans": [
+      "名·他动3 公主抱"
+    ],
+    "notation": "お姫様抱(ひめさまだ)っこ"
+  },
+  {
+    "name": "hizamakura",
+    "trans": [
+      "名·自动3 枕着别人的大腿躺着"
+    ],
+    "notation": "膝枕(ひざまくら)"
+  },
+  {
+    "name": "aan",
+    "trans": [
+      "感叹 （喂人吃东西时说）啊——，张嘴"
+    ],
+    "notation": "あーん"
+  },
+  {
+    "name": "ichatsuku",
+    "trans": [
+      "自动1 卿卿我我，腻歪"
+    ],
+    "notation": "いちゃつく"
+  },
+  {
+    "name": "yandere",
+    "trans": [
+      "名 病娇"
+    ],
+    "notation": "ヤンデレ"
+  },
+  {
+    "name": "futamata",
+    "trans": [
+      "名 脚踏两条船；分岔"
+    ],
+    "notation": "二股(ふたまた)"
+  },
+  {
+    "name": "akaiito",
+    "trans": [
+      "连语 （命中注定的）红线"
+    ],
+    "notation": "赤(あか)い糸(いと)"
+  },
+  {
+    "name": "otaku",
+    "trans": [
+      "名 狂热爱好者，御宅族"
+    ],
+    "notation": "オタク"
+  },
+  {
+    "name": "oshikatsu",
+    "trans": [
+      "名·自动3 追星，支持喜欢的偶像或角色"
+    ],
+    "notation": "推(お)し活(かつ)"
+  },
+  {
+    "name": "fukyou",
+    "trans": [
+      "名·他动3 安利，向人推荐喜欢的作品"
+    ],
+    "notation": "布教(ふきょう)"
+  },
+  {
+    "name": "numaru",
+    "trans": [
+      "自动1 入坑，陷进去出不来"
+    ],
+    "notation": "沼(ぬま)る"
+  },
+  {
+    "name": "ikkimi",
+    "trans": [
+      "名·他动3 一口气看完，刷剧"
+    ],
+    "notation": "一気見(いっきみ)"
+  },
+  {
+    "name": "netabare",
+    "trans": [
+      "名·自动3 剧透"
+    ],
+    "notation": "ネタバレ"
+  },
+  {
+    "name": "fukusen",
+    "trans": [
+      "名 伏笔"
+    ],
+    "notation": "伏線(ふくせん)"
+  },
+  {
+    "name": "furagu",
+    "trans": [
+      "名 （剧情的）预兆，「立 flag」的 flag"
+    ],
+    "notation": "フラグ"
+  },
+  {
+    "name": "mobu",
+    "trans": [
+      "名 路人角色，没名字的配角"
+    ],
+    "notation": "モブ"
+  },
+  {
+    "name": "rasubosu",
+    "trans": [
+      "名 最终 boss，最后的大头目"
+    ],
+    "notation": "ラスボス"
+  },
+  {
+    "name": "oudou",
+    "trans": [
+      "名 经典套路，最正统的路线"
+    ],
+    "notation": "王道(おうどう)"
+  },
+  {
+    "name": "oyakusoku",
+    "trans": [
+      "名 固定桥段，老套路"
+    ],
+    "notation": "お約束(やくそく)"
+  },
+  {
+    "name": "gotsugoushugi",
+    "trans": [
+      "名 剧情硬凑，凡事都那么巧"
+    ],
+    "notation": "ご都合主義(つごうしゅぎ)"
+  },
+  {
+    "name": "tsukkomi",
+    "trans": [
+      "名 吐槽；（漫才里）负责吐槽的人"
+    ],
+    "notation": "ツッコミ"
+  },
+  {
+    "name": "kimezerifu",
+    "trans": [
+      "名 招牌台词"
+    ],
+    "notation": "決(き)め台詞(ぜりふ)"
+  },
+  {
+    "name": "chuunibyou",
+    "trans": [
+      "名 中二病"
+    ],
+    "notation": "中二病(ちゅうにびょう)"
+  },
+  {
+    "name": "kurorekishi",
+    "trans": [
+      "名 黑历史，不想提起的丢脸过去"
+    ],
+    "notation": "黒歴史(くろれきし)"
+  },
+  {
+    "name": "uchikiri",
+    "trans": [
+      "名 （连载、节目）被砍，腰斩"
+    ],
+    "notation": "打(う)ち切(き)り"
+  },
+  {
+    "name": "jisshaka",
+    "trans": [
+      "名·他动3 真人化"
+    ],
+    "notation": "実写化(じっしゃか)"
+  },
+  {
+    "name": "sakugahoukai",
+    "trans": [
+      "名·自动3 作画崩坏，画崩了"
+    ],
+    "notation": "作画崩壊(さくがほうかい)"
+  },
+  {
+    "name": "nakanohito",
+    "trans": [
+      "名 配音演员，声优；幕后的人"
+    ],
+    "notation": "中(なか)の人(ひと)"
+  },
+  {
+    "name": "enban",
+    "trans": [
+      "名 （动画的）光盘，BD、DVD"
+    ],
+    "notation": "円盤(えんばん)"
+  },
+  {
+    "name": "doujinshi",
+    "trans": [
+      "名 同人志，自费出版的刊物"
+    ],
+    "notation": "同人誌(どうじんし)"
+  },
+  {
+    "name": "seichijunrei",
+    "trans": [
+      "名·自动3 圣地巡礼，走访作品取景地"
+    ],
+    "notation": "聖地巡礼(せいちじゅんれい)"
+  },
+  {
+    "name": "tsundoku",
+    "trans": [
+      "名·他动3 买了书堆着不看"
+    ],
+    "notation": "積読(つんどく)"
+  },
+  {
+    "name": "gacha",
+    "trans": [
+      "名 （手游）抽卡；扭蛋"
+    ],
+    "notation": "ガチャ"
+  },
+  {
+    "name": "tsumu",
+    "trans": [
+      "自动1 走投无路，没救了"
+    ],
+    "notation": "詰(つ)む"
+  },
+  {
+    "name": "kusahaeru",
+    "trans": [
+      "连语 笑死，笑出声（网络用语）"
+    ],
+    "notation": "草生(くさは)える"
+  },
+  {
+    "name": "kuso",
+    "trans": [
+      "感叹 可恶，该死"
+    ],
+    "notation": "くそ"
+  },
+  {
+    "name": "chikushou",
+    "trans": [
+      "感叹 可恶，混蛋"
+    ],
+    "notation": "ちくしょう"
+  },
+  {
+    "name": "urusee",
+    "trans": [
+      "イ形 吵死了；少啰唆"
+    ],
+    "notation": "うるせえ"
+  },
+  {
+    "name": "damare",
+    "trans": [
+      "自动1 闭嘴（命令形）"
+    ],
+    "notation": "黙(だま)れ"
+  },
+  {
+    "name": "fuzakeruna",
+    "trans": [
+      "连语 开什么玩笑；别胡闹"
+    ],
+    "notation": "ふざけるな"
+  },
+  {
+    "name": "temee",
+    "trans": [
+      "代 你这混蛋，你小子"
+    ],
+    "notation": "てめえ"
+  },
+  {
+    "name": "kisama",
+    "trans": [
+      "代 你这家伙（带敌意、蔑视）"
+    ],
+    "notation": "貴様(きさま)"
+  },
+  {
+    "name": "konoyarou",
+    "trans": [
+      "连语 你这混蛋"
+    ],
+    "notation": "この野郎(やろう)"
+  },
+  {
+    "name": "bakayarou",
+    "trans": [
+      "名 混账，蠢货"
+    ],
+    "notation": "バカ野郎(やろう)"
+  },
+  {
+    "name": "manuke",
+    "trans": [
+      "ナ形·名 愚蠢；蠢货，呆子"
+    ],
+    "notation": "間抜(まぬ)け"
+  },
+  {
+    "name": "gaki",
+    "trans": [
+      "名 小屁孩，小鬼"
+    ],
+    "notation": "ガキ"
+  },
+  {
+    "name": "yagaru",
+    "trans": [
+      "接尾 竟敢，居然（骂人的语气）"
+    ],
+    "notation": "やがる"
+  },
+  {
+    "name": "zamaamiro",
+    "trans": [
+      "连语 活该"
+    ],
+    "notation": "ざまあみろ"
+  },
+  {
+    "name": "zako",
+    "trans": [
+      "名 小喽啰，弱得不值一提的人；小杂鱼"
+    ],
+    "notation": "雑魚(ざこ)"
+  },
+  {
+    "name": "koshinuke",
+    "trans": [
+      "名 胆小鬼，窝囊废"
+    ],
+    "notation": "腰抜(こしぬ)け"
+  },
+  {
+    "name": "kuzu",
+    "trans": [
+      "名 人渣，废物；碎屑，垃圾"
+    ],
+    "notation": "クズ"
+  },
+  {
+    "name": "gedou",
+    "trans": [
+      "名 畜生，丧尽天良的人"
+    ],
+    "notation": "外道(げどう)"
+  },
+  {
+    "name": "usero",
+    "trans": [
+      "自动2 滚，滚开（命令形）"
+    ],
+    "notation": "失(う)せろ"
+  },
+  {
+    "name": "kutabare",
+    "trans": [
+      "自动1 去死（命令形）"
+    ],
+    "notation": "くたばれ"
+  }
+]

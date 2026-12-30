@@ -1591,6 +1591,13 @@ export const dictionaryTabs: DictionaryTab[] = [
             ],
           },
           {
+            name: '日语留考',
+            volumes: [
+              ['ja-eju-science', '数学和理科'],
+              ['ja-eju-japan-world', '综合科目'],
+            ],
+          },
+          {
             name: '日语高频单词',
             next: 'level',
             volumes: [
@@ -1610,6 +1617,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'japanese001',
           'ja-numbers-counters',
           'ja-special-readings',
+          'ja-transitive-pairs',
           'ja-false-friends',
           'ja-loanwords',
           'ja-jlpt-grammar-connectors',
@@ -1620,7 +1628,15 @@ export const dictionaryTabs: DictionaryTab[] = [
       },
       {
         name: '生活和工作',
-        items: ['ja-travel-survival', 'ja-living-in-japan', 'ja-part-time-job', 'ja-it-workplace', 'ja-anime-daily-spoken'],
+        items: [
+          'ja-travel-survival',
+          'ja-living-in-japan',
+          'ja-part-time-job',
+          'ja-it-workplace',
+          'ja-news',
+          'ja-anime-daily-spoken',
+          'ja-anime-novels',
+        ],
       },
     ],
   },

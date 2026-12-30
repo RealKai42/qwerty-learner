@@ -10,6 +10,7 @@
     "标准日本语": "Standard Japanese (Biaori)",
     "大家的日语": "Minna no Nihongo",
     "高考日语": "Gaokao Japanese",
+    "留考": "EJU",
     "五十音": "Kana",
     "平假名": "Hiragana",
     "片假名": "Katakana",
@@ -3132,6 +3133,26 @@
       "name": "Japanese four-character idioms",
       "description": "250 four-character idioms, grouped by how they differ from Chinese in characters and meaning"
     },
+    "ja-transitive-pairs": {
+      "name": "Japanese transitive and intransitive verbs",
+      "description": "220 verbs in pairs such as 開く and 開ける, grouped by how their endings change"
+    },
+    "ja-anime-novels": {
+      "name": "Japanese in anime and light novels",
+      "description": "254 words and phrases from anime and light novels: pronouns, sentence endings, battles, other worlds, school and fan slang"
+    },
+    "ja-news": {
+      "name": "Japanese for the news",
+      "description": "484 words for the news: politics, the economy, world affairs, crime, disasters, society and the style of headlines"
+    },
+    "ja-eju-science": {
+      "name": "EJU mathematics and science",
+      "description": "554 Japanese terms for mathematics, physics, chemistry and biology in the EJU, by topic, with the words that exam questions use"
+    },
+    "ja-eju-japan-world": {
+      "name": "EJU Japan and the World",
+      "description": "351 Japanese terms for politics, the economy, society, geography and history in the EJU, with the words that exam questions use"
+    },
     "ja-compound-verbs-idioms": {
       "name": "Japanese compound verbs & everyday idioms",
       "description": "312 practical Japanese compound verbs (~komu/~dasu/~kiru/~au) and high-frequency body/daily idioms"
@@ -3330,6 +3351,9 @@
     "九下": "9B",
     "标准日本语": "Standard Japanese (Biaori)",
     "大家的日语": "Minna no Nihongo",
+    "日语留考": "EJU",
+    "数学和理科": "Mathematics and science",
+    "综合科目": "Japan and the World",
     "高考日语": "Gaokao Japanese",
     "初级上": "Elementary 1",
     "初级下": "Elementary 2",
