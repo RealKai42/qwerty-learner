@@ -1,0 +1,3584 @@
+[
+  {
+    "name": "die Pflegefachkraft",
+    "trans": [
+      "名. 持证护士，专业护理人员（男女通用的说法；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Pflegefachmann",
+    "trans": [
+      "名. 护士（男；德国现行三年制护理培训的毕业职称；复数多把词尾换成 -leute；女性把词尾换成 -frau）"
+    ]
+  },
+  {
+    "name": "die Pflegehilfskraft",
+    "trans": [
+      "名. 护理辅助人员，护工（没有三年制证书；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Azubi",
+    "trans": [
+      "名. 学徒，培训生（口语；复数 -s）"
+    ]
+  },
+  {
+    "name": "der Praxisanleiter",
+    "trans": [
+      "名. 带教老师（在病区指导培训生实操的护士；复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Stationsleitung",
+    "trans": [
+      "名. 护士长，病区负责人（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Pflegedienstleitung",
+    "trans": [
+      "名. 护理部主任，护理主管（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Stationsarzt",
+    "trans": [
+      "名. 病区医生，管床医生（复数 -e，元音变音；女性 -in，元音变音）"
+    ]
+  },
+  {
+    "name": "der Oberarzt",
+    "trans": [
+      "名. 高年资主治医师（在德国医院里位于科主任之下，约相当于国内的副主任医师；复数 -e，元音变音；女性 -in，元音变音）"
+    ]
+  },
+  {
+    "name": "der Physiotherapeut",
+    "trans": [
+      "名. 物理治疗师，康复治疗师（第二、三、四格加 -en；复数 -en；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Ergotherapeut",
+    "trans": [
+      "名. 作业治疗师（帮病人重新学会穿衣、吃饭等日常动作；第二、三、四格加 -en；复数 -en；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Logopäde",
+    "trans": [
+      "名. 言语治疗师（也负责检查和训练吞咽；第二、三、四格加 -n；复数 -n；女性 -in，去掉词尾 e）"
+    ]
+  },
+  {
+    "name": "der Sozialdienst",
+    "trans": [
+      "名. （医院里的）社工部，社会服务部（帮忙安排出院后的护理和补助；复数 -e）"
+    ]
+  },
+  {
+    "name": "der Seelsorger",
+    "trans": [
+      "名. （教会派驻医院的）心灵关怀人员，牧师（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Reinigungskraft",
+    "trans": [
+      "名. 保洁员（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Pflegepersonal",
+    "trans": [
+      "名. 护理人员（总称；无复数）"
+    ]
+  },
+  {
+    "name": "der Bewohner",
+    "trans": [
+      "名. （养老院的）住户，入住老人；居民（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Zimmernachbar",
+    "trans": [
+      "名. 同屋病友，隔壁房间的人（第二、三、四格加 -n；复数 -n；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Angehörige",
+    "trans": [
+      "名. 家属，亲属（按形容词变化；女性用 die）"
+    ]
+  },
+  {
+    "name": "die Station",
+    "trans": [
+      "名. 病区，（医院的）科室；车站（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Frühdienst",
+    "trans": [
+      "名. 早班（医院一般早上六点左右开始；复数 -e）"
+    ]
+  },
+  {
+    "name": "die Übergabe",
+    "trans": [
+      "名. 交接班（会）；交付（复数 -n）"
+    ]
+  },
+  {
+    "name": "krankmelden",
+    "trans": [
+      "动. （sich）请病假（可分）"
+    ]
+  },
+  {
+    "name": "unterbesetzt",
+    "trans": [
+      "形. 人手不足的"
+    ]
+  },
+  {
+    "name": "aufnehmen",
+    "trans": [
+      "动. 收治，接收（住院）；录音；拿起（可分；现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "der Rundgang",
+    "trans": [
+      "名. 巡视病房，查看一圈（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Pflegebett",
+    "trans": [
+      "名. 护理床（可以电动升降；复数 -en）"
+    ]
+  },
+  {
+    "name": "der Nachtschrank",
+    "trans": [
+      "名. 床头柜（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Kopfteil",
+    "trans": [
+      "名. （床的）床头部分（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Fernbedienung",
+    "trans": [
+      "名. 遥控器（复数 -en）"
+    ]
+  },
+  {
+    "name": "verstellen",
+    "trans": [
+      "动. 调节（高低、位置）；挡住"
+    ]
+  },
+  {
+    "name": "hochstellen",
+    "trans": [
+      "动. 调高，抬高（可分）"
+    ]
+  },
+  {
+    "name": "die Bremse",
+    "trans": [
+      "名. 刹车，制动器（复数 -n）"
+    ]
+  },
+  {
+    "name": "klingeln",
+    "trans": [
+      "动. 按铃（呼叫护士）；（电话、门铃）响"
+    ]
+  },
+  {
+    "name": "die Bettwäsche",
+    "trans": [
+      "名. 床上用品（被套、床单、枕套；无复数）"
+    ]
+  },
+  {
+    "name": "die Bettdecke",
+    "trans": [
+      "名. 被子（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Kissen",
+    "trans": [
+      "名. 枕头，靠垫（复数同形）"
+    ]
+  },
+  {
+    "name": "beziehen",
+    "trans": [
+      "动. （给床、被子）套上，铺上干净床品；领取（津贴）；（sich）涉及（auf +A）"
+    ]
+  },
+  {
+    "name": "der Wäschesack",
+    "trans": [
+      "名. 脏衣袋，污衣袋（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "desinfizieren",
+    "trans": [
+      "动. 消毒"
+    ]
+  },
+  {
+    "name": "pflegebedürftig",
+    "trans": [
+      "形. 需要（长期）护理的，生活不能自理的"
+    ]
+  },
+  {
+    "name": "die Intensivstation",
+    "trans": [
+      "名. 重症监护室（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Pflegedienst",
+    "trans": [
+      "名. 上门护理服务机构（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Kurzzeitpflege",
+    "trans": [
+      "名. 短期托养（家属休假或病人刚出院时，在养老院住几周；无复数）"
+    ]
+  },
+  {
+    "name": "die Tagespflege",
+    "trans": [
+      "名. 日间照料（老人白天去、晚上回家；一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Dienstplan",
+    "trans": [
+      "名. 排班表，值班表（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Schichtplan",
+    "trans": [
+      "名. 轮班表（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Spätdienst",
+    "trans": [
+      "名. （下午到晚上的）中班，晚班（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Nachtdienst",
+    "trans": [
+      "名. 夜班（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Schichtwechsel",
+    "trans": [
+      "名. 换班，交班的时间（复数同形）"
+    ]
+  },
+  {
+    "name": "übergeben",
+    "trans": [
+      "动. 移交，交接（不可分；现在时 e 变 i；+D +A）；（sich）呕吐"
+    ]
+  },
+  {
+    "name": "einspringen",
+    "trans": [
+      "动. 临时顶班，替班（可分；完成时用 sein；für +A）"
+    ]
+  },
+  {
+    "name": "das Wunschfrei",
+    "trans": [
+      "名. （排班前自己申请的）指定休息日（护理行业用语；无复数）"
+    ]
+  },
+  {
+    "name": "der Kasack",
+    "trans": [
+      "名. 护士服上衣（短袖套头衫；复数 -s）"
+    ]
+  },
+  {
+    "name": "die Rufbereitschaft",
+    "trans": [
+      "名. 在家待命，听班（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Aufnahme",
+    "trans": [
+      "名. 入院，收治；录音，拍摄（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Aufnahmegespräch",
+    "trans": [
+      "名. 入院谈话（护士向新病人了解病史和生活习惯；复数 -e）"
+    ]
+  },
+  {
+    "name": "entlassen",
+    "trans": [
+      "动. 让（病人）出院；解雇（不可分；现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "die Entlassung",
+    "trans": [
+      "名. 出院；解雇（复数 -en）"
+    ]
+  },
+  {
+    "name": "verlegen",
+    "trans": [
+      "动. 把（病人）转到别的科或医院；改期（in +A，auf +A）"
+    ]
+  },
+  {
+    "name": "die Verlegung",
+    "trans": [
+      "名. 转科，转院；改期（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Grundpflege",
+    "trans": [
+      "名. 基础护理（帮助洗漱、进食、活动等；无复数）"
+    ]
+  },
+  {
+    "name": "die Behandlungspflege",
+    "trans": [
+      "名. 治疗性护理，医嘱护理（换药、打针等由医生开单的护理；无复数）"
+    ]
+  },
+  {
+    "name": "die Bezugspflege",
+    "trans": [
+      "名. 责任制护理（每个病人有固定的护士负责；无复数）"
+    ]
+  },
+  {
+    "name": "der Pflegebedarf",
+    "trans": [
+      "名. 护理需求，需要护理的程度（无复数）"
+    ]
+  },
+  {
+    "name": "zuständig",
+    "trans": [
+      "形. 负责的，主管的（für +A）"
+    ]
+  },
+  {
+    "name": "selbstständig",
+    "trans": [
+      "形. 自己能做的，生活自理的；独立的，自雇的"
+    ]
+  },
+  {
+    "name": "die Unterstützung",
+    "trans": [
+      "名. 帮助，协助（一般不用复数）"
+    ]
+  },
+  {
+    "name": "übernehmen",
+    "trans": [
+      "动. 接手，承担（不可分；现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "anleiten",
+    "trans": [
+      "动. 指导，教（怎么做）（可分）"
+    ]
+  },
+  {
+    "name": "das Bettgitter",
+    "trans": [
+      "名. 床栏，护栏（复数同形）"
+    ]
+  },
+  {
+    "name": "der Bettgalgen",
+    "trans": [
+      "名. 床上拉手架（床头上方带三角把手，病人可拉着起身；复数同形）"
+    ]
+  },
+  {
+    "name": "die Matratze",
+    "trans": [
+      "名. 床垫（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Fußteil",
+    "trans": [
+      "名. （床的）床尾部分（复数 -e）"
+    ]
+  },
+  {
+    "name": "herunterfahren",
+    "trans": [
+      "动. 把（床等）降下来；关闭（电脑）（可分；现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "die Klingel",
+    "trans": [
+      "名. 呼叫铃；门铃（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Infusionsständer",
+    "trans": [
+      "名. 输液架，点滴架（复数同形）"
+    ]
+  },
+  {
+    "name": "der Pflegewagen",
+    "trans": [
+      "名. 护理推车（放手套、毛巾、护理用品；复数同形）"
+    ]
+  },
+  {
+    "name": "die Nierenschale",
+    "trans": [
+      "名. 弯盘（腰子形的小盘，放用过的器具或接呕吐物；复数 -n）"
+    ]
+  },
+  {
+    "name": "der Sichtschutz",
+    "trans": [
+      "名. （挡住别人视线的）隔帘，屏风（无复数）"
+    ]
+  },
+  {
+    "name": "der Haltegriff",
+    "trans": [
+      "名. （浴室、厕所墙上的）扶手，抓杆（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Hilfsmittel",
+    "trans": [
+      "名. 辅助器具（拐杖、轮椅等，凭处方可由医保支付；复数同形）"
+    ]
+  },
+  {
+    "name": "das Bettlaken",
+    "trans": [
+      "名. 床单（复数同形）"
+    ]
+  },
+  {
+    "name": "das Spannbettlaken",
+    "trans": [
+      "名. 床笠（四角带松紧的床单；复数同形）"
+    ]
+  },
+  {
+    "name": "das Stecklaken",
+    "trans": [
+      "名. （横铺在臀部位置的）中单（复数同形）"
+    ]
+  },
+  {
+    "name": "abziehen",
+    "trans": [
+      "动. 拆下，揭下（床单等）；扣除（可分）"
+    ]
+  },
+  {
+    "name": "die Händedesinfektion",
+    "trans": [
+      "名. 手部消毒（无复数）"
+    ]
+  },
+  {
+    "name": "das Desinfektionsmittel",
+    "trans": [
+      "名. 消毒液，消毒剂（复数同形）"
+    ]
+  },
+  {
+    "name": "die Einwirkzeit",
+    "trans": [
+      "名. （消毒液等涂上后）需要等待的作用时间（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Einmalhandschuh",
+    "trans": [
+      "名. 一次性手套（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Schutzkittel",
+    "trans": [
+      "名. 隔离衣，防护服（复数同形）"
+    ]
+  },
+  {
+    "name": "der Mundschutz",
+    "trans": [
+      "名. 口罩（复数 -e，一般只用单数）"
+    ]
+  },
+  {
+    "name": "der Keim",
+    "trans": [
+      "名. 病菌；（植物的）芽（复数 -e）"
+    ]
+  },
+  {
+    "name": "isolieren",
+    "trans": [
+      "动. 隔离；使绝缘，保温"
+    ]
+  },
+  {
+    "name": "ansteckend",
+    "trans": [
+      "形. 会传染的"
+    ]
+  },
+  {
+    "name": "entsorgen",
+    "trans": [
+      "动. 丢弃，（按规定）处理（垃圾）"
+    ]
+  },
+  {
+    "name": "die Körperpflege",
+    "trans": [
+      "名. 身体清洁护理，洗漱（无复数）"
+    ]
+  },
+  {
+    "name": "waschen",
+    "trans": [
+      "动. 洗，擦洗（现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "die Ganzkörperwäsche",
+    "trans": [
+      "名. 全身擦浴（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Handtuch",
+    "trans": [
+      "名. 毛巾（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "die Waschschüssel",
+    "trans": [
+      "名. 洗脸盆，擦洗用的水盆（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Waschlappen",
+    "trans": [
+      "名. （手套形的）洗脸巾，擦澡巾（复数同形）"
+    ]
+  },
+  {
+    "name": "lauwarm",
+    "trans": [
+      "形. 温的，不冷不热的"
+    ]
+  },
+  {
+    "name": "die Waschlotion",
+    "trans": [
+      "名. （温和的）沐浴液，洗浴乳（复数 -en）"
+    ]
+  },
+  {
+    "name": "abspülen",
+    "trans": [
+      "动. 冲掉，冲洗干净；洗碗（可分）"
+    ]
+  },
+  {
+    "name": "abtrocknen",
+    "trans": [
+      "动. 擦干（可分）"
+    ]
+  },
+  {
+    "name": "die Hautfalte",
+    "trans": [
+      "名. 皮肤褶皱处（如腋下、腹股沟；复数 -n）"
+    ]
+  },
+  {
+    "name": "eincremen",
+    "trans": [
+      "动. 涂润肤霜，抹油（可分）"
+    ]
+  },
+  {
+    "name": "die Hautpflege",
+    "trans": [
+      "名. 皮肤护理（无复数）"
+    ]
+  },
+  {
+    "name": "duschen",
+    "trans": [
+      "动. 淋浴，洗澡"
+    ]
+  },
+  {
+    "name": "der Duschstuhl",
+    "trans": [
+      "名. 淋浴椅（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "kämmen",
+    "trans": [
+      "动. 梳（头发）"
+    ]
+  },
+  {
+    "name": "rasieren",
+    "trans": [
+      "动. 刮胡子，剃毛"
+    ]
+  },
+  {
+    "name": "die Intimpflege",
+    "trans": [
+      "名. 私处清洁护理（无复数）"
+    ]
+  },
+  {
+    "name": "der Intimbereich",
+    "trans": [
+      "名. 私处，阴部（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Intimsphäre",
+    "trans": [
+      "名. 个人隐私（身体和私生活方面；一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Mundpflege",
+    "trans": [
+      "名. 口腔护理（无复数）"
+    ]
+  },
+  {
+    "name": "die Zahnbürste",
+    "trans": [
+      "名. 牙刷（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Zahnprothese",
+    "trans": [
+      "名. 假牙（正式用语；复数 -n）"
+    ]
+  },
+  {
+    "name": "das Gebiss",
+    "trans": [
+      "名. 整副假牙；（全口）牙齿（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Haftcreme",
+    "trans": [
+      "名. 假牙稳固剂（把假牙粘牢的膏；复数 -s）"
+    ]
+  },
+  {
+    "name": "ausspülen",
+    "trans": [
+      "动. 漱（口）；冲洗干净（可分）"
+    ]
+  },
+  {
+    "name": "der Zahnputzbecher",
+    "trans": [
+      "名. 漱口杯（复数同形）"
+    ]
+  },
+  {
+    "name": "das Hörgerät",
+    "trans": [
+      "名. 助听器（复数 -e）"
+    ]
+  },
+  {
+    "name": "anziehen",
+    "trans": [
+      "动. 穿（衣服）（可分）"
+    ]
+  },
+  {
+    "name": "ausziehen",
+    "trans": [
+      "动. 脱（衣服）（可分）；搬出去（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "das Nachthemd",
+    "trans": [
+      "名. （连身）睡衣，睡裙（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Rollator",
+    "trans": [
+      "名. （四轮带刹车的）助行车（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Gehstock",
+    "trans": [
+      "名. 手杖，拐棍（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "bettlägerig",
+    "trans": [
+      "形. 卧床不起的"
+    ]
+  },
+  {
+    "name": "die Bettkante",
+    "trans": [
+      "名. 床沿（复数 -n）"
+    ]
+  },
+  {
+    "name": "aufsetzen",
+    "trans": [
+      "动. （sich）坐起来；戴上（眼镜、帽子）（可分）"
+    ]
+  },
+  {
+    "name": "aufstehen",
+    "trans": [
+      "动. 起身，站起来；起床（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "umdrehen",
+    "trans": [
+      "动. （sich）翻身，转过身；把……翻过来（可分）"
+    ]
+  },
+  {
+    "name": "begleiten",
+    "trans": [
+      "动. 陪同，陪着去"
+    ]
+  },
+  {
+    "name": "schwindelig",
+    "trans": [
+      "形. 头晕的"
+    ]
+  },
+  {
+    "name": "rutschfest",
+    "trans": [
+      "形. 防滑的"
+    ]
+  },
+  {
+    "name": "der Kompressionsstrumpf",
+    "trans": [
+      "名. （医用）压力袜（腿静脉不好、腿肿的人白天活动时穿；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "durchatmen",
+    "trans": [
+      "动. 深呼吸；松一口气（可分）"
+    ]
+  },
+  {
+    "name": "weglaufen",
+    "trans": [
+      "动. 走失，跑掉（可分；现在时 au 变 äu；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "die Nagelpflege",
+    "trans": [
+      "名. 指甲、趾甲护理（无复数）"
+    ]
+  },
+  {
+    "name": "schwerhörig",
+    "trans": [
+      "形. 听力不好的，耳背的"
+    ]
+  },
+  {
+    "name": "umziehen",
+    "trans": [
+      "动. （sich）换衣服（可分）；搬家（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "das Flügelhemd",
+    "trans": [
+      "名. （背后开口系带的）病号服，检查和手术时穿（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Bademantel",
+    "trans": [
+      "名. 浴袍（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "der Hausschuh",
+    "trans": [
+      "名. 拖鞋，室内鞋（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Ärmel",
+    "trans": [
+      "名. 袖子（复数同形）"
+    ]
+  },
+  {
+    "name": "zuknöpfen",
+    "trans": [
+      "动. 扣上扣子（可分）"
+    ]
+  },
+  {
+    "name": "der Klettverschluss",
+    "trans": [
+      "名. 魔术贴，粘扣（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Rollstuhl",
+    "trans": [
+      "名. 轮椅（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Unterarmgehstütze",
+    "trans": [
+      "名. 肘拐（骨折后用的那种拐杖的正式名称；复数 -n）"
+    ]
+  },
+  {
+    "name": "die Krücke",
+    "trans": [
+      "名. 拐杖（口语常用；复数 -n）"
+    ]
+  },
+  {
+    "name": "die Prothese",
+    "trans": [
+      "名. 假肢，假体；假牙（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Patientenlifter",
+    "trans": [
+      "名. 移位机，吊机（用来把病人从床上吊起、移到轮椅；复数同形）"
+    ]
+  },
+  {
+    "name": "das Rutschbrett",
+    "trans": [
+      "名. （从床移到轮椅用的）滑板，移位板（复数 -er）"
+    ]
+  },
+  {
+    "name": "der Transfer",
+    "trans": [
+      "名. （从床到轮椅等的）移位（复数 -s）"
+    ]
+  },
+  {
+    "name": "rückenschonend",
+    "trans": [
+      "形. 不伤腰的，保护腰背的"
+    ]
+  },
+  {
+    "name": "mobilisieren",
+    "trans": [
+      "动. 帮助（病人）下床活动；动员"
+    ]
+  },
+  {
+    "name": "aufrichten",
+    "trans": [
+      "动. 扶起，使直起身来（可分）"
+    ]
+  },
+  {
+    "name": "hinlegen",
+    "trans": [
+      "动. （sich）躺下；放下（可分）"
+    ]
+  },
+  {
+    "name": "anwinkeln",
+    "trans": [
+      "动. 弯曲（胳膊、腿）（可分）"
+    ]
+  },
+  {
+    "name": "abstützen",
+    "trans": [
+      "动. （sich）撑住；支撑（可分）"
+    ]
+  },
+  {
+    "name": "hochrutschen",
+    "trans": [
+      "动. （在床上）往床头方向挪（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "festhalten",
+    "trans": [
+      "动. （sich）抓住，扶稳（an +D）；记录下来（可分；现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "einhaken",
+    "trans": [
+      "动. （sich）挽住胳膊；钩上（可分；bei +D）"
+    ]
+  },
+  {
+    "name": "das Gleichgewicht",
+    "trans": [
+      "名. 平衡（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Gang",
+    "trans": [
+      "名. 步态，走路的样子；走廊；（菜的）一道（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "stolpern",
+    "trans": [
+      "动. 绊，绊倒（完成时用 sein；über +A）"
+    ]
+  },
+  {
+    "name": "ausrutschen",
+    "trans": [
+      "动. 滑倒（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "stürzen",
+    "trans": [
+      "动. 摔倒，跌倒（完成时用 sein）；冲向"
+    ]
+  },
+  {
+    "name": "der Sturz",
+    "trans": [
+      "名. 摔倒，跌倒（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Sturzgefahr",
+    "trans": [
+      "名. 跌倒风险（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Sturzprophylaxe",
+    "trans": [
+      "名. 预防跌倒（的措施；一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Stolperfalle",
+    "trans": [
+      "名. 容易绊倒人的东西（地毯边、电线等；复数 -n）"
+    ]
+  },
+  {
+    "name": "die Gehübung",
+    "trans": [
+      "名. 行走练习（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Beweglichkeit",
+    "trans": [
+      "名. （关节、身体的）活动能力，灵活度（无复数）"
+    ]
+  },
+  {
+    "name": "die Kontraktur",
+    "trans": [
+      "名. 关节挛缩（长期不动造成关节僵硬、伸不直；复数 -en）"
+    ]
+  },
+  {
+    "name": "durchbewegen",
+    "trans": [
+      "动. （由护士帮助）活动（关节、手脚）（可分）"
+    ]
+  },
+  {
+    "name": "überfordern",
+    "trans": [
+      "动. 使力不从心，要求过高（不可分）"
+    ]
+  },
+  {
+    "name": "lagern",
+    "trans": [
+      "动. 给（病人）摆放体位；存放"
+    ]
+  },
+  {
+    "name": "die Lagerung",
+    "trans": [
+      "名. （病人的）体位摆放；存放（复数 -en）"
+    ]
+  },
+  {
+    "name": "umlagern",
+    "trans": [
+      "动. 给（病人）变换体位，翻身（可分）"
+    ]
+  },
+  {
+    "name": "die Rückenlage",
+    "trans": [
+      "名. 仰卧位，平躺（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Seitenlage",
+    "trans": [
+      "名. 侧卧位（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Bauchlage",
+    "trans": [
+      "名. 俯卧位，趴着（复数 -n）"
+    ]
+  },
+  {
+    "name": "hochlagern",
+    "trans": [
+      "动. 垫高（腿、手臂等）（可分）"
+    ]
+  },
+  {
+    "name": "das Lagerungskissen",
+    "trans": [
+      "名. 体位垫（复数同形）"
+    ]
+  },
+  {
+    "name": "der Dekubitus",
+    "trans": [
+      "名. 压疮，褥疮（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Dekubitusprophylaxe",
+    "trans": [
+      "名. 预防压疮（的措施；一般不用复数）"
+    ]
+  },
+  {
+    "name": "wund",
+    "trans": [
+      "形. （皮肤）破损的，磨破的"
+    ]
+  },
+  {
+    "name": "die Rötung",
+    "trans": [
+      "名. （皮肤）发红（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Druckentlastung",
+    "trans": [
+      "名. 减压（减轻身体某处受到的压迫；一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Wechseldruckmatratze",
+    "trans": [
+      "名. 交替充气的防压疮床垫（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Thromboseprophylaxe",
+    "trans": [
+      "名. 预防血栓（的措施；一般不用复数）"
+    ]
+  },
+  {
+    "name": "abhusten",
+    "trans": [
+      "动. 咳出（痰）（可分）"
+    ]
+  },
+  {
+    "name": "die Nahrungsaufnahme",
+    "trans": [
+      "名. 进食（正式用语；一般不用复数）"
+    ]
+  },
+  {
+    "name": "anreichen",
+    "trans": [
+      "动. （把饭菜、水）递到嘴边，喂（专业用语，比说“喂”更尊重人；可分）"
+    ]
+  },
+  {
+    "name": "die Schluckstörung",
+    "trans": [
+      "名. 吞咽障碍（复数 -en）"
+    ]
+  },
+  {
+    "name": "schlucken",
+    "trans": [
+      "动. 吞，咽"
+    ]
+  },
+  {
+    "name": "verschlucken",
+    "trans": [
+      "动. （sich）呛到，噎着；吞下"
+    ]
+  },
+  {
+    "name": "das Pflegeheim",
+    "trans": [
+      "名. 养老院，护理院（住着需要长期照护的人；复数 -e）"
+    ]
+  },
+  {
+    "name": "kauen",
+    "trans": [
+      "动. 咀嚼"
+    ]
+  },
+  {
+    "name": "andicken",
+    "trans": [
+      "动. 使（饮料、汤）变稠（防止呛咳；可分）"
+    ]
+  },
+  {
+    "name": "püriert",
+    "trans": [
+      "形. 打成泥的，糊状的"
+    ]
+  },
+  {
+    "name": "die Kostform",
+    "trans": [
+      "名. （医院里的）膳食类型（普食、软食、糖尿病餐等；复数 -en）"
+    ]
+  },
+  {
+    "name": "die Schonkost",
+    "trans": [
+      "名. （肠胃不适时吃的）清淡易消化的饮食（无复数）"
+    ]
+  },
+  {
+    "name": "die Unverträglichkeit",
+    "trans": [
+      "名. （对食物、药物的）不耐受（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Zwischenmahlzeit",
+    "trans": [
+      "名. 加餐，两餐之间的点心（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Mangelernährung",
+    "trans": [
+      "名. 营养不良（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Schnabelbecher",
+    "trans": [
+      "名. （带吸嘴的）鸭嘴杯（复数同形）"
+    ]
+  },
+  {
+    "name": "die Trinkmenge",
+    "trans": [
+      "名. 饮水量（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Trinkprotokoll",
+    "trans": [
+      "名. 饮水记录表（记录病人一天喝了多少；复数 -e）"
+    ]
+  },
+  {
+    "name": "austrocknen",
+    "trans": [
+      "动. 脱水；变干（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "die Magensonde",
+    "trans": [
+      "名. 胃管（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Sondenkost",
+    "trans": [
+      "名. 管饲营养液（无复数）"
+    ]
+  },
+  {
+    "name": "die Ausscheidung",
+    "trans": [
+      "名. 排泄；排泄物（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Toilettengang",
+    "trans": [
+      "名. 上厕所（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "Wasser lassen",
+    "trans": [
+      "短. 排尿，小便（对病人说话时礼貌的说法；现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "der Urin",
+    "trans": [
+      "名. 尿，尿液（复数 -e，一般只用单数）"
+    ]
+  },
+  {
+    "name": "der Stuhlgang",
+    "trans": [
+      "名. 大便（询问病人时常用；一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Harndrang",
+    "trans": [
+      "名. 尿意，尿急（无复数）"
+    ]
+  },
+  {
+    "name": "die Verstopfung",
+    "trans": [
+      "名. 便秘；堵塞（复数 -en）"
+    ]
+  },
+  {
+    "name": "abführen",
+    "trans": [
+      "动. 通便，促使排便；带走（可分）"
+    ]
+  },
+  {
+    "name": "dement",
+    "trans": [
+      "形. 失智的，患痴呆症的"
+    ]
+  },
+  {
+    "name": "verwirrt",
+    "trans": [
+      "形. 神志不清的，糊涂的；困惑的"
+    ]
+  },
+  {
+    "name": "die Unruhe",
+    "trans": [
+      "名. 躁动不安；动荡（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Biografiearbeit",
+    "trans": [
+      "名. 生平回顾（了解老人的经历和喜好，用在护理中；无复数）"
+    ]
+  },
+  {
+    "name": "die Betreuungskraft",
+    "trans": [
+      "名. 陪护员（在养老院陪老人聊天、做活动，不做护理；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "einleben",
+    "trans": [
+      "动. （sich）适应新环境，住惯（可分）"
+    ]
+  },
+  {
+    "name": "respektvoll",
+    "trans": [
+      "形. 尊重人的，有礼貌的"
+    ]
+  },
+  {
+    "name": "beruhigen",
+    "trans": [
+      "动. 使平静，安抚；（sich）平静下来"
+    ]
+  },
+  {
+    "name": "zuhören",
+    "trans": [
+      "动. 倾听，听（别人说话）（可分；+D）"
+    ]
+  },
+  {
+    "name": "kümmern",
+    "trans": [
+      "动. （sich）照顾，负责处理（um +A）"
+    ]
+  },
+  {
+    "name": "einfühlsam",
+    "trans": [
+      "形. 体贴的，善解人意的"
+    ]
+  },
+  {
+    "name": "die Geduld",
+    "trans": [
+      "名. 耐心（无复数）"
+    ]
+  },
+  {
+    "name": "ernst nehmen",
+    "trans": [
+      "短. 认真对待，重视（现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "verweigern",
+    "trans": [
+      "动. 拒绝（进食、服药等）"
+    ]
+  },
+  {
+    "name": "keine Sorge",
+    "trans": [
+      "短. 别担心，放心"
+    ]
+  },
+  {
+    "name": "in Ruhe",
+    "trans": [
+      "短. 慢慢地，不慌不忙地；安静地，不受打扰地"
+    ]
+  },
+  {
+    "name": "Schritt für Schritt",
+    "trans": [
+      "短. 一步一步地"
+    ]
+  },
+  {
+    "name": "der Durchfall",
+    "trans": [
+      "名. 腹泻，拉肚子（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Bettpfanne",
+    "trans": [
+      "名. （在床上用的）便盆（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Urinflasche",
+    "trans": [
+      "名. （男病人在床上用的）尿壶（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Toilettenstuhl",
+    "trans": [
+      "名. 坐便椅（放在床边、带便桶的椅子；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Inkontinenz",
+    "trans": [
+      "名. （大小便）失禁（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Inkontinenzmaterial",
+    "trans": [
+      "名. 失禁护理用品（护垫、成人纸尿裤等；复数 -ien）"
+    ]
+  },
+  {
+    "name": "die Einlage",
+    "trans": [
+      "名. （吸尿的）护垫；鞋垫（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Windel",
+    "trans": [
+      "名. 尿布，纸尿裤（婴儿用；对成年病人这样说不尊重；复数 -n）"
+    ]
+  },
+  {
+    "name": "der Blasenkatheter",
+    "trans": [
+      "名. 导尿管（复数同形）"
+    ]
+  },
+  {
+    "name": "der Urinbeutel",
+    "trans": [
+      "名. 尿袋，集尿袋（复数同形）"
+    ]
+  },
+  {
+    "name": "das Stoma",
+    "trans": [
+      "名. 造口（在腹部开的人工排便口；复数 -ta 或 -s）"
+    ]
+  },
+  {
+    "name": "abwischen",
+    "trans": [
+      "动. 擦掉，擦干净（可分）"
+    ]
+  },
+  {
+    "name": "die Altenpflege",
+    "trans": [
+      "名. 老年护理（行业、专业；无复数）"
+    ]
+  },
+  {
+    "name": "der Pflegegrad",
+    "trans": [
+      "名. 护理等级（德国分一到五级，决定能拿多少护理补贴；复数 -e）"
+    ]
+  },
+  {
+    "name": "die Pflegekasse",
+    "trans": [
+      "名. 护理保险机构（设在医保公司下面，护理补贴向它申请；复数 -n）"
+    ]
+  },
+  {
+    "name": "begutachten",
+    "trans": [
+      "动. （由专业人员）评估，鉴定"
+    ]
+  },
+  {
+    "name": "die Demenz",
+    "trans": [
+      "名. 失智症，痴呆（复数 -en）"
+    ]
+  },
+  {
+    "name": "vergesslich",
+    "trans": [
+      "形. 健忘的，记性差的"
+    ]
+  },
+  {
+    "name": "die Validation",
+    "trans": [
+      "名. 确认疗法，认同式沟通（接纳失智老人的感受，不去纠正他；复数 -en）"
+    ]
+  },
+  {
+    "name": "die Bezugsperson",
+    "trans": [
+      "名. 最信任、最亲近的人（失智老人、孩子等依赖的人；复数 -en）"
+    ]
+  },
+  {
+    "name": "das Gedächtnistraining",
+    "trans": [
+      "名. 记忆力训练（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Sitzgymnastik",
+    "trans": [
+      "名. （坐着做的）椅子操（无复数）"
+    ]
+  },
+  {
+    "name": "die Einsamkeit",
+    "trans": [
+      "名. 孤独，寂寞（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Fixierung",
+    "trans": [
+      "名. （对病人的）身体约束，束缚（在德国有严格的法律限制）；固定（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Betreuer",
+    "trans": [
+      "名. （法院指定的）法定照管人（日常简称，一个词）；照料者（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Vorsorgevollmacht",
+    "trans": [
+      "名. 预先授权书（委托信任的人，在自己不能做决定时代为办理；复数 -en）"
+    ]
+  },
+  {
+    "name": "die Patientenverfügung",
+    "trans": [
+      "名. 预先医疗指示（事先写明自己将来无法表达时，同意或拒绝哪些检查和治疗；复数 -en）"
+    ]
+  },
+  {
+    "name": "palliativ",
+    "trans": [
+      "形. 安宁疗护的，姑息的（只减轻痛苦，不再根治）"
+    ]
+  },
+  {
+    "name": "das Hospiz",
+    "trans": [
+      "名. 临终关怀医院，安宁院（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Sterbebegleitung",
+    "trans": [
+      "名. 临终陪伴（复数 -en）"
+    ]
+  },
+  {
+    "name": "versterben",
+    "trans": [
+      "动. 去世（正式用语，护理记录常用；现在时 e 变 i；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "der Verstorbene",
+    "trans": [
+      "名. 逝者（按形容词变化；女性用 die）"
+    ]
+  },
+  {
+    "name": "der Abschied",
+    "trans": [
+      "名. 告别（复数 -e）"
+    ]
+  },
+  {
+    "name": "trauern",
+    "trans": [
+      "动. 哀悼，悲伤（um +A）"
+    ]
+  },
+  {
+    "name": "das Beileid",
+    "trans": [
+      "名. （对死者家属的）慰问，哀悼（无复数）"
+    ]
+  },
+  {
+    "name": "die Würde",
+    "trans": [
+      "名. 尊严（无复数）"
+    ]
+  },
+  {
+    "name": "siezen",
+    "trans": [
+      "动. 用“您”称呼"
+    ]
+  },
+  {
+    "name": "anklopfen",
+    "trans": [
+      "动. 敲门（可分）"
+    ]
+  },
+  {
+    "name": "der Tagesablauf",
+    "trans": [
+      "名. 一天的安排，作息（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Besuchszeit",
+    "trans": [
+      "名. 探视时间（复数 -en）"
+    ]
+  },
+  {
+    "name": "trösten",
+    "trans": [
+      "动. 安慰"
+    ]
+  },
+  {
+    "name": "ermutigen",
+    "trans": [
+      "动. 鼓励（zu +D）"
+    ]
+  },
+  {
+    "name": "Bescheid sagen",
+    "trans": [
+      "短. 告诉一声，通知（+D）"
+    ]
+  },
+  {
+    "name": "ankündigen",
+    "trans": [
+      "动. 预先告知，提前说（可分）"
+    ]
+  },
+  {
+    "name": "die Berührung",
+    "trans": [
+      "名. 触碰，接触（复数 -en）"
+    ]
+  },
+  {
+    "name": "behutsam",
+    "trans": [
+      "形. 小心轻柔的"
+    ]
+  },
+  {
+    "name": "nachvollziehen",
+    "trans": [
+      "动. 理解，体会（别人的想法、感受）（可分）"
+    ]
+  },
+  {
+    "name": "Zeit nehmen",
+    "trans": [
+      "短. （sich）不着急，慢慢来；抽出时间（für +A；现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "das Einverständnis",
+    "trans": [
+      "名. 同意，认可（一般不用复数）"
+    ]
+  },
+  {
+    "name": "loslassen",
+    "trans": [
+      "动. 松手，放开（可分；现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "entspannen",
+    "trans": [
+      "动. 放松（肌肉等）；（sich）放松，休息"
+    ]
+  },
+  {
+    "name": "gute Besserung",
+    "trans": [
+      "短. 祝早日康复（对病人告别时说）"
+    ]
+  },
+  {
+    "name": "hinbekommen",
+    "trans": [
+      "动. 办到，搞定（口语；可分）"
+    ]
+  },
+  {
+    "name": "der Brustkorb",
+    "trans": [
+      "名. 胸廓，胸腔部位（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Oberkörper",
+    "trans": [
+      "名. 上半身（复数同形）"
+    ]
+  },
+  {
+    "name": "der Unterbauch",
+    "trans": [
+      "名. 下腹，小腹（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Leiste",
+    "trans": [
+      "名. 腹股沟；（装修用的）边条（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Gesäß",
+    "trans": [
+      "名. 臀部（正式、专业的说法，记录里用）（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Achselhöhle",
+    "trans": [
+      "名. 腋窝（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Unterarm",
+    "trans": [
+      "名. 前臂，小臂（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Oberarm",
+    "trans": [
+      "名. 上臂（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Handgelenk",
+    "trans": [
+      "名. 手腕（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Oberschenkel",
+    "trans": [
+      "名. 大腿（复数同形）"
+    ]
+  },
+  {
+    "name": "die Wade",
+    "trans": [
+      "名. 小腿肚（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Knöchel",
+    "trans": [
+      "名. 脚踝；指关节（复数同形）"
+    ]
+  },
+  {
+    "name": "die Ferse",
+    "trans": [
+      "名. 脚后跟（久卧容易压伤的部位）（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Steißbein",
+    "trans": [
+      "名. 尾骨（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Wirbelsäule",
+    "trans": [
+      "名. 脊柱（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Becken",
+    "trans": [
+      "名. 骨盆；水池，盆（复数同形）"
+    ]
+  },
+  {
+    "name": "die Hüfte",
+    "trans": [
+      "名. 髋部，胯（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Rippe",
+    "trans": [
+      "名. 肋骨（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Gelenk",
+    "trans": [
+      "名. 关节（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Extremität",
+    "trans": [
+      "名. 四肢（中的一肢），肢体（记录里用的专业词；一般用复数）（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Organ",
+    "trans": [
+      "名. 器官（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Gehirn",
+    "trans": [
+      "名. 大脑，脑（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Nerv",
+    "trans": [
+      "名. 神经（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Lunge",
+    "trans": [
+      "名. 肺（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Luftröhre",
+    "trans": [
+      "名. 气管（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Speiseröhre",
+    "trans": [
+      "名. 食管，食道（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Niere",
+    "trans": [
+      "名. 肾，肾脏（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Vitalzeichen",
+    "trans": [
+      "名. 生命体征（血压、脉搏、呼吸、体温等）（一般只用复数）"
+    ]
+  },
+  {
+    "name": "der Blutdruck",
+    "trans": [
+      "名. 血压（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Blutdruckmessgerät",
+    "trans": [
+      "名. 血压计（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Manschette",
+    "trans": [
+      "名. （血压计的）袖带；（衬衫的）袖口（复数 -n）"
+    ]
+  },
+  {
+    "name": "systolisch",
+    "trans": [
+      "形. 收缩压的（量血压时较高的那个数）"
+    ]
+  },
+  {
+    "name": "der Puls",
+    "trans": [
+      "名. 脉搏（一般不用复数）"
+    ]
+  },
+  {
+    "name": "tasten",
+    "trans": [
+      "动. 触摸，用手指摸（检查用，如摸脉搏）；（nach +D）摸索着找"
+    ]
+  },
+  {
+    "name": "die Sauerstoffsättigung",
+    "trans": [
+      "名. 血氧饱和度（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Körpertemperatur",
+    "trans": [
+      "名. 体温（复数 -en）"
+    ]
+  },
+  {
+    "name": "erhöht",
+    "trans": [
+      "形. （数值）偏高的，升高的"
+    ]
+  },
+  {
+    "name": "absinken",
+    "trans": [
+      "动. （数值）下降，降低（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "das Herzrasen",
+    "trans": [
+      "名. 心慌，心跳得很快（病人自己常用的说法）（无复数）"
+    ]
+  },
+  {
+    "name": "der Allgemeinzustand",
+    "trans": [
+      "名. 全身状况，总体情况（记录里常见的开头）（一般不用复数）"
+    ]
+  },
+  {
+    "name": "orientiert",
+    "trans": [
+      "形. 定向力正常的（清楚自己是谁、在哪儿、今天几号）"
+    ]
+  },
+  {
+    "name": "unruhig",
+    "trans": [
+      "形. 烦躁不安的；（睡眠）不安稳的"
+    ]
+  },
+  {
+    "name": "stabil",
+    "trans": [
+      "形. （病情）稳定的；结实的"
+    ]
+  },
+  {
+    "name": "beschwerdefrei",
+    "trans": [
+      "形. 没有不适的，无症状的"
+    ]
+  },
+  {
+    "name": "unauffällig",
+    "trans": [
+      "形. （检查结果）正常的，未见异常的；不显眼的"
+    ]
+  },
+  {
+    "name": "gerötet",
+    "trans": [
+      "形. （皮肤）发红的"
+    ]
+  },
+  {
+    "name": "zittern",
+    "trans": [
+      "动. 发抖，颤抖"
+    ]
+  },
+  {
+    "name": "der Darm",
+    "trans": [
+      "名. 肠，肠道（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Leber",
+    "trans": [
+      "名. 肝，肝脏（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Gallenblase",
+    "trans": [
+      "名. 胆囊（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Bauchspeicheldrüse",
+    "trans": [
+      "名. 胰腺（对病人说的叫法）（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Pankreas",
+    "trans": [
+      "名. 胰腺（写记录、医生之间用的专业词）（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Milz",
+    "trans": [
+      "名. 脾，脾脏（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Harnblase",
+    "trans": [
+      "名. 膀胱（书面、专业的叫法）（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Schilddrüse",
+    "trans": [
+      "名. 甲状腺（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Gebärmutter",
+    "trans": [
+      "名. 子宫（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "das Gefäß",
+    "trans": [
+      "名. 血管；容器（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Vene",
+    "trans": [
+      "名. 静脉（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Arterie",
+    "trans": [
+      "名. 动脉（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Schleimhaut",
+    "trans": [
+      "名. 黏膜（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "diastolisch",
+    "trans": [
+      "形. 舒张压的（量血压时较低的那个数）"
+    ]
+  },
+  {
+    "name": "die Atemfrequenz",
+    "trans": [
+      "名. 呼吸频率（每分钟呼吸次数）（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Pulsoximeter",
+    "trans": [
+      "名. （夹在手指上的）血氧仪（复数同形）"
+    ]
+  },
+  {
+    "name": "das Fieberthermometer",
+    "trans": [
+      "名. 体温计（复数同形）"
+    ]
+  },
+  {
+    "name": "der Blutzucker",
+    "trans": [
+      "名. 血糖（无复数）"
+    ]
+  },
+  {
+    "name": "der Normwert",
+    "trans": [
+      "名. 正常值，参考值（复数 -e）"
+    ]
+  },
+  {
+    "name": "schwanken",
+    "trans": [
+      "动. （数值）忽高忽低，波动；摇晃"
+    ]
+  },
+  {
+    "name": "ansteigen",
+    "trans": [
+      "动. （数值）上升，升高（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "überwachen",
+    "trans": [
+      "动. 监测，（持续）看护观察；监视（不可分）"
+    ]
+  },
+  {
+    "name": "die Tachykardie",
+    "trans": [
+      "名. 心动过速（记录里用的专业词）（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Bradykardie",
+    "trans": [
+      "名. 心动过缓（记录里用的专业词）（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Hypotonie",
+    "trans": [
+      "名. 低血压（记录里用的专业词）（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Bewusstsein",
+    "trans": [
+      "名. 意识，知觉；（对某事的）认识（无复数）"
+    ]
+  },
+  {
+    "name": "ansprechbar",
+    "trans": [
+      "形. （跟他说话时）有反应的，叫得应的"
+    ]
+  },
+  {
+    "name": "desorientiert",
+    "trans": [
+      "形. 定向障碍的（说不清时间、地点或自己是谁）"
+    ]
+  },
+  {
+    "name": "benommen",
+    "trans": [
+      "形. 昏昏沉沉的，迷迷糊糊的"
+    ]
+  },
+  {
+    "name": "schläfrig",
+    "trans": [
+      "形. 困倦的，想睡的"
+    ]
+  },
+  {
+    "name": "somnolent",
+    "trans": [
+      "形. 嗜睡的（意识障碍的一级，叫得醒但马上又睡着；记录用词）"
+    ]
+  },
+  {
+    "name": "bewusstlos",
+    "trans": [
+      "形. 失去意识的，昏迷的"
+    ]
+  },
+  {
+    "name": "teilnahmslos",
+    "trans": [
+      "形. 对周围毫无反应的，漠然的"
+    ]
+  },
+  {
+    "name": "geschwächt",
+    "trans": [
+      "形. 虚弱的，体力下降的"
+    ]
+  },
+  {
+    "name": "kachektisch",
+    "trans": [
+      "形. 恶病质的，极度消瘦的（因重病；记录用词）"
+    ]
+  },
+  {
+    "name": "adipös",
+    "trans": [
+      "形. 肥胖的（记录用词，不当面对病人说）"
+    ]
+  },
+  {
+    "name": "auffällig",
+    "trans": [
+      "形. 异常的，引起注意的"
+    ]
+  },
+  {
+    "name": "die Hautfarbe",
+    "trans": [
+      "名. 肤色，皮肤颜色（复数 -n）"
+    ]
+  },
+  {
+    "name": "blass",
+    "trans": [
+      "形. 苍白的，脸色不好的"
+    ]
+  },
+  {
+    "name": "zyanotisch",
+    "trans": [
+      "形. 发绀的，（缺氧而）青紫的（记录用词）"
+    ]
+  },
+  {
+    "name": "die Gelbsucht",
+    "trans": [
+      "名. 黄疸（对病人说的叫法）（无复数）"
+    ]
+  },
+  {
+    "name": "der Ikterus",
+    "trans": [
+      "名. 黄疸（记录里用的专业词）（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Schwellung",
+    "trans": [
+      "名. 肿，肿胀（复数 -en）"
+    ]
+  },
+  {
+    "name": "geschwollen",
+    "trans": [
+      "形. 肿的，肿起来的"
+    ]
+  },
+  {
+    "name": "das Ödem",
+    "trans": [
+      "名. 水肿（组织里积水；专业词）（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Bluterguss",
+    "trans": [
+      "名. 淤青，皮下淤血（对病人说的叫法）（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Hämatom",
+    "trans": [
+      "名. 血肿，皮下淤血（记录里用的专业词）（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Hautausschlag",
+    "trans": [
+      "名. 皮疹（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Juckreiz",
+    "trans": [
+      "名. 瘙痒，发痒（复数 -e）"
+    ]
+  },
+  {
+    "name": "kaltschweißig",
+    "trans": [
+      "形. 出冷汗的，皮肤湿冷的（记录和报告病情时用）"
+    ]
+  },
+  {
+    "name": "der Schüttelfrost",
+    "trans": [
+      "名. 寒战，发冷发抖（无复数）"
+    ]
+  },
+  {
+    "name": "die Exsikkose",
+    "trans": [
+      "名. 脱水，体内缺水（老人常见；记录里用的专业词）（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Symptom",
+    "trans": [
+      "名. 症状（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Beschwerden",
+    "trans": [
+      "名. （身体的）不舒服，病痛；投诉（复数形式）"
+    ]
+  },
+  {
+    "name": "äußern",
+    "trans": [
+      "动. 说出，表达（感受、愿望）；（sich）表现为"
+    ]
+  },
+  {
+    "name": "klagen",
+    "trans": [
+      "动. （über +A）诉说（不适），抱怨；起诉"
+    ]
+  },
+  {
+    "name": "stechend",
+    "trans": [
+      "形. 刺痛的，像针扎一样的"
+    ]
+  },
+  {
+    "name": "dumpf",
+    "trans": [
+      "形. （疼痛）隐隐的，钝的；（声音）低沉的"
+    ]
+  },
+  {
+    "name": "brennend",
+    "trans": [
+      "形. 火辣辣的，灼烧般的；燃烧着的"
+    ]
+  },
+  {
+    "name": "die Atemnot",
+    "trans": [
+      "名. 呼吸困难，喘不上气（日常和专业都用）（无复数）"
+    ]
+  },
+  {
+    "name": "ausstrahlen",
+    "trans": [
+      "动. （疼痛）放射，扩散到（in +A）；散发（可分）"
+    ]
+  },
+  {
+    "name": "die Schmerzskala",
+    "trans": [
+      "名. 疼痛评分尺（0 到 10 分，10 分最痛）（复数 -a 变 -en，或直接加 -s）"
+    ]
+  },
+  {
+    "name": "lindern",
+    "trans": [
+      "动. 减轻，缓解（疼痛、症状）"
+    ]
+  },
+  {
+    "name": "die Dyspnoe",
+    "trans": [
+      "名. 呼吸困难（只在记录和医生之间用的专业词）（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Auswurf",
+    "trans": [
+      "名. 咳出的痰（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Sputum",
+    "trans": [
+      "名. 痰，痰液（化验单和记录里用的专业词）（复数 -um 变 -a）"
+    ]
+  },
+  {
+    "name": "die Übelkeit",
+    "trans": [
+      "名. 恶心，想吐（复数 -en）"
+    ]
+  },
+  {
+    "name": "erbrechen",
+    "trans": [
+      "动. 呕吐（也常说 sich）（不可分；现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "der Schwindel",
+    "trans": [
+      "名. 头晕，眩晕；骗局（无复数）"
+    ]
+  },
+  {
+    "name": "taub",
+    "trans": [
+      "形. 麻木的，没有知觉的；耳聋的"
+    ]
+  },
+  {
+    "name": "kribbeln",
+    "trans": [
+      "动. 发麻，像有蚂蚁爬"
+    ]
+  },
+  {
+    "name": "die Lähmung",
+    "trans": [
+      "名. 瘫痪，麻痹（复数 -en）"
+    ]
+  },
+  {
+    "name": "chronisch",
+    "trans": [
+      "形. 慢性的"
+    ]
+  },
+  {
+    "name": "akut",
+    "trans": [
+      "形. 急性的；紧急的"
+    ]
+  },
+  {
+    "name": "die Vorerkrankung",
+    "trans": [
+      "名. 既往病史，以前得过的或已有的病（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Bluthochdruck",
+    "trans": [
+      "名. 高血压（对病人说的叫法）（无复数）"
+    ]
+  },
+  {
+    "name": "die Hypertonie",
+    "trans": [
+      "名. 高血压（写记录、医生之间用的专业词）（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Herzinfarkt",
+    "trans": [
+      "名. 心肌梗死，心梗（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Herzschwäche",
+    "trans": [
+      "名. 心力衰竭，心脏泵血无力（对病人说的叫法）（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Herzinsuffizienz",
+    "trans": [
+      "名. 心力衰竭，心功能不全（记录里用的专业词）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Herzrhythmusstörung",
+    "trans": [
+      "名. 心律失常，心律不齐（一般用复数）（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Vorhofflimmern",
+    "trans": [
+      "名. 房颤，心房颤动（容易引起血栓和中风）（无复数）"
+    ]
+  },
+  {
+    "name": "der Schlaganfall",
+    "trans": [
+      "名. 中风（对病人说的叫法）（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Apoplex",
+    "trans": [
+      "名. 中风，脑卒中（记录里用的专业词）（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Diabetes",
+    "trans": [
+      "名. 糖尿病（无复数）"
+    ]
+  },
+  {
+    "name": "die Entzündung",
+    "trans": [
+      "名. 炎症，发炎（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Diagnose",
+    "trans": [
+      "名. 诊断（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Blutentnahme",
+    "trans": [
+      "名. 抽血，采血（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Stauschlauch",
+    "trans": [
+      "名. （抽血时扎在上臂的）止血带（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Röhrchen",
+    "trans": [
+      "名. 小试管，采血管（复数同形）"
+    ]
+  },
+  {
+    "name": "das Labor",
+    "trans": [
+      "名. 化验室；实验室（复数 -s 或 -e）"
+    ]
+  },
+  {
+    "name": "das EKG",
+    "trans": [
+      "名. 心电图（复数 -s 或同形）"
+    ]
+  },
+  {
+    "name": "der Ultraschall",
+    "trans": [
+      "名. 超声检查，B 超（对病人说的叫法）（一般不用复数）"
+    ]
+  },
+  {
+    "name": "abtasten",
+    "trans": [
+      "动. （用手）触诊，摸着检查（可分）"
+    ]
+  },
+  {
+    "name": "der Befund",
+    "trans": [
+      "名. 检查结果，检查报告（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Infusion",
+    "trans": [
+      "名. 输液，打点滴（复数 -en）"
+    ]
+  },
+  {
+    "name": "anhängen",
+    "trans": [
+      "动. 挂上（输液瓶）；添加（邮件附件）（可分）"
+    ]
+  },
+  {
+    "name": "der Zugang",
+    "trans": [
+      "名. （静脉）留置针，输液通道；入口（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "legen",
+    "trans": [
+      "动. 插，置入（导管、胃管、留置针）；平放"
+    ]
+  },
+  {
+    "name": "die Anordnung",
+    "trans": [
+      "名. 医嘱；指示；排列（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Thrombose",
+    "trans": [
+      "名. 血栓（形成），血管里长血栓（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Lungenembolie",
+    "trans": [
+      "名. 肺栓塞（血栓堵住肺血管，可致命）（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Lungenentzündung",
+    "trans": [
+      "名. 肺炎（对病人说的叫法）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Pneumonie",
+    "trans": [
+      "名. 肺炎（记录里用的专业词）（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Asthma",
+    "trans": [
+      "名. 哮喘（无复数）"
+    ]
+  },
+  {
+    "name": "die Unterzuckerung",
+    "trans": [
+      "名. 低血糖（对病人说的叫法）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Hypoglykämie",
+    "trans": [
+      "名. 低血糖（记录里用的专业词）（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Harnwegsinfekt",
+    "trans": [
+      "名. 尿路感染（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Niereninsuffizienz",
+    "trans": [
+      "名. 肾功能不全，肾衰竭（专业词）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Blinddarmentzündung",
+    "trans": [
+      "名. 阑尾炎（对病人说的叫法）（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Knochenbruch",
+    "trans": [
+      "名. 骨折（对病人说的叫法）（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Fraktur",
+    "trans": [
+      "名. 骨折（记录里用的专业词）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Arthrose",
+    "trans": [
+      "名. 骨关节炎，关节退化磨损（老年人常见）（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Osteoporose",
+    "trans": [
+      "名. 骨质疏松（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Blutarmut",
+    "trans": [
+      "名. 贫血（对病人说的叫法）（无复数）"
+    ]
+  },
+  {
+    "name": "die Anämie",
+    "trans": [
+      "名. 贫血（记录里用的专业词）（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Blutvergiftung",
+    "trans": [
+      "名. 败血症，血液感染（对病人说的叫法）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Sepsis",
+    "trans": [
+      "名. 败血症，脓毒症（记录里用的专业词）（复数 -is 变 -en）"
+    ]
+  },
+  {
+    "name": "der Krebs",
+    "trans": [
+      "名. 癌症（无复数）；螃蟹，虾蟹（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Tumor",
+    "trans": [
+      "名. 肿瘤（有良性也有恶性）（复数 -en）"
+    ]
+  },
+  {
+    "name": "bösartig",
+    "trans": [
+      "形. （肿瘤）恶性的；恶毒的"
+    ]
+  },
+  {
+    "name": "die Metastase",
+    "trans": [
+      "名. （癌细胞的）转移灶（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Epilepsie",
+    "trans": [
+      "名. 癫痫（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Laborwert",
+    "trans": [
+      "名. 化验值（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Blutgruppe",
+    "trans": [
+      "名. 血型（复数 -n）"
+    ]
+  },
+  {
+    "name": "röntgen",
+    "trans": [
+      "动. 拍 X 光片"
+    ]
+  },
+  {
+    "name": "die Sonografie",
+    "trans": [
+      "名. 超声检查（检查单和记录里用的专业词）（复数 -n）"
+    ]
+  },
+  {
+    "name": "das MRT",
+    "trans": [
+      "名. 磁共振检查（俗称核磁共振；复数 -s 或同形）"
+    ]
+  },
+  {
+    "name": "das Kontrastmittel",
+    "trans": [
+      "名. 造影剂（复数同形）"
+    ]
+  },
+  {
+    "name": "die Magenspiegelung",
+    "trans": [
+      "名. 胃镜检查（对病人说的叫法）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Gastroskopie",
+    "trans": [
+      "名. 胃镜检查（检查单和记录里用的专业词）（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Darmspiegelung",
+    "trans": [
+      "名. 肠镜检查（对病人说的叫法）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Koloskopie",
+    "trans": [
+      "名. 肠镜检查（专业词）（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Abstrich",
+    "trans": [
+      "名. （棉签取的）拭子样本（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Biopsie",
+    "trans": [
+      "名. 活检，取组织化验（复数 -n）"
+    ]
+  },
+  {
+    "name": "punktieren",
+    "trans": [
+      "动. 穿刺（用针抽液体或取样本）"
+    ]
+  },
+  {
+    "name": "abhören",
+    "trans": [
+      "动. （用听诊器）听诊（对病人说的叫法）；窃听（可分）"
+    ]
+  },
+  {
+    "name": "auskultieren",
+    "trans": [
+      "动. 听诊（记录里用的专业词）"
+    ]
+  },
+  {
+    "name": "die Kanüle",
+    "trans": [
+      "名. 注射针头；套管（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Tropfgeschwindigkeit",
+    "trans": [
+      "名. （输液的）滴速（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Katheter",
+    "trans": [
+      "名. 导管（插进膀胱、血管等处的软管）（复数同形）"
+    ]
+  },
+  {
+    "name": "die Drainage",
+    "trans": [
+      "名. 引流，引流管（把伤口里的液体引出来）（复数 -n）"
+    ]
+  },
+  {
+    "name": "spülen",
+    "trans": [
+      "动. 冲洗（导管、伤口等）；洗碗；冲厕所"
+    ]
+  },
+  {
+    "name": "die Kochsalzlösung",
+    "trans": [
+      "名. 生理盐水（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Bluttransfusion",
+    "trans": [
+      "名. 输血（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Sauerstoffbrille",
+    "trans": [
+      "名. 鼻导管（插在两个鼻孔里吸氧的细管）（复数 -n）"
+    ]
+  },
+  {
+    "name": "beatmen",
+    "trans": [
+      "动. 给（病人）做人工呼吸，用呼吸机供氧"
+    ]
+  },
+  {
+    "name": "absaugen",
+    "trans": [
+      "动. 吸痰，吸出（分泌物）；用吸尘器吸（可分）"
+    ]
+  },
+  {
+    "name": "inhalieren",
+    "trans": [
+      "动. 做雾化，吸入（药雾、蒸汽）"
+    ]
+  },
+  {
+    "name": "die Dialyse",
+    "trans": [
+      "名. 透析（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Chemotherapie",
+    "trans": [
+      "名. 化疗（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Bestrahlung",
+    "trans": [
+      "名. 放疗；（用光、射线的）照射（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Thrombosestrumpf",
+    "trans": [
+      "名. 防血栓袜，白色弹力长袜（住院卧床时穿）（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "verabreichen",
+    "trans": [
+      "动. 给（药），给（病人）用药（正式用语，记录里常见）"
+    ]
+  },
+  {
+    "name": "stellen",
+    "trans": [
+      "动. 摆药（按医嘱把一天的药分好放进药盒）；竖着放"
+    ]
+  },
+  {
+    "name": "der Medikamentenplan",
+    "trans": [
+      "名. 用药清单（写明药名、剂量、时间）（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Wirkstoff",
+    "trans": [
+      "名. （药里的）有效成分（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Dosis",
+    "trans": [
+      "名. （一次的）剂量，药量（复数 -is 变 -en）"
+    ]
+  },
+  {
+    "name": "die Dosierung",
+    "trans": [
+      "名. 用量，用药剂量的规定（多少、几次）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Bedarfsmedikation",
+    "trans": [
+      "名. 备用药，必要时用药（医生事先写好，病人需要时才给）（复数 -en）"
+    ]
+  },
+  {
+    "name": "oral",
+    "trans": [
+      "形. 口服的，经口的"
+    ]
+  },
+  {
+    "name": "subkutan",
+    "trans": [
+      "形. 皮下的（注射）"
+    ]
+  },
+  {
+    "name": "intramuskulär",
+    "trans": [
+      "形. 肌肉的（注射），打在肌肉里的"
+    ]
+  },
+  {
+    "name": "intravenös",
+    "trans": [
+      "形. 静脉的（注射、输液）"
+    ]
+  },
+  {
+    "name": "das Insulin",
+    "trans": [
+      "名. 胰岛素（复数 -e）"
+    ]
+  },
+  {
+    "name": "injizieren",
+    "trans": [
+      "动. 注射（正式的专业词）"
+    ]
+  },
+  {
+    "name": "die Ampulle",
+    "trans": [
+      "名. 安瓿，小玻璃药瓶（复数 -n）"
+    ]
+  },
+  {
+    "name": "aufziehen",
+    "trans": [
+      "动. 把（药液）抽进针筒；拉开（窗帘）；抚养大（可分）"
+    ]
+  },
+  {
+    "name": "die Einstichstelle",
+    "trans": [
+      "名. 针眼，进针处（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Tupfer",
+    "trans": [
+      "名. （按压、擦拭用的）棉球，小纱布团（复数同形）"
+    ]
+  },
+  {
+    "name": "das Zäpfchen",
+    "trans": [
+      "名. 栓剂（塞肛门用的药）；小舌（复数同形）"
+    ]
+  },
+  {
+    "name": "mörsern",
+    "trans": [
+      "动. 把（药片）研碎，磨成粉"
+    ]
+  },
+  {
+    "name": "absetzen",
+    "trans": [
+      "动. 停（药）；放下；让（人）下车（可分）"
+    ]
+  },
+  {
+    "name": "die Nebenwirkung",
+    "trans": [
+      "名. 副作用（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Wechselwirkung",
+    "trans": [
+      "名. （药物之间的）相互作用（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Allergie",
+    "trans": [
+      "名. 过敏（gegen +A）（复数 -n）"
+    ]
+  },
+  {
+    "name": "vertragen",
+    "trans": [
+      "动. 受得了，适应（药物、食物）；（sich mit +D）合得来（不可分；现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "das Betäubungsmittel",
+    "trans": [
+      "名. 麻醉药品（如吗啡，须锁柜保管、逐笔登记）（复数同形）"
+    ]
+  },
+  {
+    "name": "das Antibiotikum",
+    "trans": [
+      "名. 抗生素（复数 -um 变 -a）"
+    ]
+  },
+  {
+    "name": "der Blutverdünner",
+    "trans": [
+      "名. 抗凝药（防血栓，出血不易止住；口语）（复数同形）"
+    ]
+  },
+  {
+    "name": "die Wundversorgung",
+    "trans": [
+      "名. 伤口处理，伤口护理（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Verbandswechsel",
+    "trans": [
+      "名. 换药，换敷料（复数同形）"
+    ]
+  },
+  {
+    "name": "die Naht",
+    "trans": [
+      "名. 缝合处，缝线；（衣服的）接缝（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Eingriff",
+    "trans": [
+      "名. （较小的）手术；干预（复数 -e）"
+    ]
+  },
+  {
+    "name": "aufklären",
+    "trans": [
+      "动. （医生术前）向（病人）讲清风险；查清（可分）"
+    ]
+  },
+  {
+    "name": "die Einverständniserklärung",
+    "trans": [
+      "名. （手术等的）知情同意书（复数 -en）"
+    ]
+  },
+  {
+    "name": "nüchtern",
+    "trans": [
+      "形. 空腹的，没吃没喝的；没喝醉的；冷静客观的"
+    ]
+  },
+  {
+    "name": "präoperativ",
+    "trans": [
+      "形. 术前的（记录和表格里用的专业词）"
+    ]
+  },
+  {
+    "name": "der Chirurg",
+    "trans": [
+      "名. 外科医生（第二、三、四格加 -en；复数 -en；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Anästhesist",
+    "trans": [
+      "名. 麻醉医生（第二、三、四格加 -en；复数 -en；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Narkose",
+    "trans": [
+      "名. （全身）麻醉（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Operationssaal",
+    "trans": [
+      "名. 手术室（复数 -e，元音变音，并且少写一个 a）"
+    ]
+  },
+  {
+    "name": "der Aufwachraum",
+    "trans": [
+      "名. 麻醉苏醒室（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Komplikation",
+    "trans": [
+      "名. 并发症；麻烦（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Patientenakte",
+    "trans": [
+      "名. 病历，患者档案（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Pflegebericht",
+    "trans": [
+      "名. 护理记录（每班写，记病人情况和变化）（复数 -e）"
+    ]
+  },
+  {
+    "name": "dokumentieren",
+    "trans": [
+      "动. 记录在案（做过的护理和用药必须写下来）"
+    ]
+  },
+  {
+    "name": "wertfrei",
+    "trans": [
+      "形. （描述）客观的，不带评价的（写护理记录的要求）"
+    ]
+  },
+  {
+    "name": "die Visite",
+    "trans": [
+      "名. （医生）查房（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Atemwege",
+    "trans": [
+      "名. 呼吸道，气道（一般只用复数）"
+    ]
+  },
+  {
+    "name": "steril",
+    "trans": [
+      "形. 无菌的；不育的"
+    ]
+  },
+  {
+    "name": "die Kompresse",
+    "trans": [
+      "名. 纱布块，敷布（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Pinzette",
+    "trans": [
+      "名. 镊子（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Mullbinde",
+    "trans": [
+      "名. 纱布绷带（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Wundrand",
+    "trans": [
+      "名. 伤口边缘（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "nässen",
+    "trans": [
+      "动. （伤口）渗液，流水"
+    ]
+  },
+  {
+    "name": "der Eiter",
+    "trans": [
+      "名. 脓（无复数）"
+    ]
+  },
+  {
+    "name": "der Belag",
+    "trans": [
+      "名. （伤口表面的）覆盖物，苔；面包上夹的东西（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Nekrose",
+    "trans": [
+      "名. 坏死组织（常发黑；专业词）（复数 -n）"
+    ]
+  },
+  {
+    "name": "entzünden",
+    "trans": [
+      "动. （sich）（伤口等）发炎；点燃"
+    ]
+  },
+  {
+    "name": "nähen",
+    "trans": [
+      "动. 缝合（伤口）；缝（衣服）"
+    ]
+  },
+  {
+    "name": "die Fäden ziehen",
+    "trans": [
+      "短. 拆线（伤口长好后把缝线抽掉）"
+    ]
+  },
+  {
+    "name": "die Wundheilung",
+    "trans": [
+      "名. 伤口愈合（一般不用复数）"
+    ]
+  },
+  {
+    "name": "abheilen",
+    "trans": [
+      "动. （伤口、皮疹）愈合，长好（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "die Narbe",
+    "trans": [
+      "名. 伤疤，疤痕（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Platzwunde",
+    "trans": [
+      "名. （磕碰造成的）裂伤，皮肤裂口（复数 -n）"
+    ]
+  },
+  {
+    "name": "die örtliche Betäubung",
+    "trans": [
+      "短. 局部麻醉，局麻（病人醒着）"
+    ]
+  },
+  {
+    "name": "postoperativ",
+    "trans": [
+      "形. 术后的（记录和表格里用的专业词）"
+    ]
+  },
+  {
+    "name": "die Nachblutung",
+    "trans": [
+      "名. （术后、拔牙后的）再出血（复数 -en）"
+    ]
+  },
+  {
+    "name": "amputieren",
+    "trans": [
+      "动. 截肢，截去"
+    ]
+  },
+  {
+    "name": "die Anamnese",
+    "trans": [
+      "名. 病史询问，病史（复数 -n）"
+    ]
+  },
+  {
+    "name": "eintragen",
+    "trans": [
+      "动. 填写，登记（in +A）（可分；现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "die Kurve",
+    "trans": [
+      "名. （记录体温、血压、用药的）体温单，护理曲线表；弯道（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Handzeichen",
+    "trans": [
+      "名. 签名缩写（做完后签在表上）；手势（复数同形）"
+    ]
+  },
+  {
+    "name": "die Pflegeplanung",
+    "trans": [
+      "名. 护理计划（问题、目标、措施）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Pflegemaßnahme",
+    "trans": [
+      "名. 护理措施（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Ressource",
+    "trans": [
+      "名. 病人还能自己做的事，尚有的能力（护理计划用语）；资源（复数 -n）"
+    ]
+  },
+  {
+    "name": "anordnen",
+    "trans": [
+      "动. 下医嘱，（医生）吩咐；下令；排列（可分）"
+    ]
+  },
+  {
+    "name": "delegieren",
+    "trans": [
+      "动. 把（任务）交给别人做（an +A；医生交给护士、护士交给助手）"
+    ]
+  },
+  {
+    "name": "überweisen",
+    "trans": [
+      "动. 转诊到（专科医生处）；汇款（不可分）"
+    ]
+  },
+  {
+    "name": "einweisen",
+    "trans": [
+      "动. （医生）让（病人）住院；指导（操作）（可分）"
+    ]
+  },
+  {
+    "name": "der Entlassungsbrief",
+    "trans": [
+      "名. 出院小结（写给后续医生的信）（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Schweigepflicht",
+    "trans": [
+      "名. 保密义务（医护人员不得泄露病人情况，违反可判刑）（无复数）"
+    ]
+  },
+  {
+    "name": "der Datenschutz",
+    "trans": [
+      "名. 个人信息保护（无复数）"
+    ]
+  },
+  {
+    "name": "vertraulich",
+    "trans": [
+      "形. 保密的，不外传的"
+    ]
+  },
+  {
+    "name": "die Auskunft",
+    "trans": [
+      "名. （关于病人情况等的）信息，答复；问讯处（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Einwilligung",
+    "trans": [
+      "名. （本人对治疗、护理的）同意，许可（复数 -en）"
+    ]
+  },
+  {
+    "name": "ablehnen",
+    "trans": [
+      "动. （病人）拒绝（治疗、吃药）；回绝（可分）"
+    ]
+  },
+  {
+    "name": "der rechtliche Betreuer",
+    "trans": [
+      "短. （法院指定的）法定照管人（法律上的全称，两个词；替病人处理事务和做决定；女性 -in）"
+    ]
+  },
+  {
+    "name": "fixieren",
+    "trans": [
+      "动. 约束（病人），用带子固定在床上；固定住"
+    ]
+  },
+  {
+    "name": "haften",
+    "trans": [
+      "动. （für +A）承担赔偿责任；粘住"
+    ]
+  },
+  {
+    "name": "meldepflichtig",
+    "trans": [
+      "形. （传染病）必须上报的"
+    ]
+  },
+  {
+    "name": "die Erste Hilfe",
+    "trans": [
+      "短. 急救（医护人员赶到之前的现场救助）"
+    ]
+  },
+  {
+    "name": "der Notarzt",
+    "trans": [
+      "名. 急救医生（随急救车出诊）（复数 -e，元音变音；女性 -in，元音变音）"
+    ]
+  },
+  {
+    "name": "der Notfallwagen",
+    "trans": [
+      "名. 抢救车（病房里放急救药品和器材的推车）（复数同形）"
+    ]
+  },
+  {
+    "name": "der Herzstillstand",
+    "trans": [
+      "名. 心脏骤停（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Reanimation",
+    "trans": [
+      "名. 心肺复苏，抢救（专业词）（复数 -en）"
+    ]
+  },
+  {
+    "name": "wiederbeleben",
+    "trans": [
+      "动. 做心肺复苏，救活（心跳呼吸停止的人）（日常叫法）；使重新兴起（可分）"
+    ]
+  },
+  {
+    "name": "die Herzdruckmassage",
+    "trans": [
+      "名. 胸外按压（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Defibrillator",
+    "trans": [
+      "名. 除颤器（复数 -en）"
+    ]
+  },
+  {
+    "name": "die stabile Seitenlage",
+    "trans": [
+      "短. 复苏体位，稳定侧卧位（昏迷但有呼吸时这样摆放）"
+    ]
+  },
+  {
+    "name": "ersticken",
+    "trans": [
+      "动. 窒息；使窒息（窒息时完成时用 sein）"
+    ]
+  },
+  {
+    "name": "der Krampfanfall",
+    "trans": [
+      "名. 抽搐发作，惊厥（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Druckverband",
+    "trans": [
+      "名. 加压包扎（止大出血用）（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "kollabieren",
+    "trans": [
+      "动. （因循环衰竭）突然倒下，虚脱（完成时用 sein）"
+    ]
+  },
+  {
+    "name": "der Schock",
+    "trans": [
+      "名. （循环衰竭的）休克；（精神上的）打击，惊吓（复数 -s）"
+    ]
+  },
+  {
+    "name": "lebensbedrohlich",
+    "trans": [
+      "形. 危及生命的"
+    ]
+  }
+]

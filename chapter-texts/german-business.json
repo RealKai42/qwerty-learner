@@ -1,0 +1,638 @@
+[
+  {
+    "id": "de-business-opas-gesicht",
+    "language": "de",
+    "dict": "german-business",
+    "from": "das Familienunternehmen",
+    "to": "die Verkaufszahlen",
+    "title": "Opas Gesicht",
+    "titleZh": "爷爷的表情",
+    "words": {
+      "das Familienunternehmen": "家族企业（复数同形）",
+      "der Umsatz": "营业额，销售额（复数 -e，元音变音）",
+      "der Wettbewerber": "竞争对手，竞争企业（复数同形；女性 -in）",
+      "der Marktanteil": "市场份额（复数 -e）",
+      "gesättigt": "（市场、溶液）饱和的；吃饱的",
+      "die Zielgruppe": "目标群体，目标客户（复数 -n）",
+      "der Inhaber": "所有者，业主；持有人（复数同形；女性 -in）",
+      "der Stammkunde": "老客户，常客（第二、三、四格加 -n；复数 -n；女性 -in，去掉词尾 -e）",
+      "die Werbeagentur": "广告公司（复数 -en）",
+      "die Werbekampagne": "广告宣传活动（复数 -n）",
+      "die Marktforschung": "市场调研（一般不用复数）",
+      "die Marktlücke": "市场空白，尚无人满足的需求（复数 -n）",
+      "die Markteinführung": "（新产品）上市，投放市场（复数 -en）",
+      "die Rabattaktion": "打折促销活动（复数 -en）",
+      "das Werbegeschenk": "宣传小礼品，如印有公司标志的圆珠笔（复数 -e）",
+      "die Verkaufszahlen": "销量，销售数据（只用复数）",
+      "die Pressemitteilung": "新闻稿（复数 -en）",
+      "der Bekanntheitsgrad": "知名度（复数 -e）",
+      "die Nachfrage": "需求；询问（复数 -n）",
+      "der Neukunde": "新客户（第二、三、四格加 -n；复数 -n；女性 -in，去掉词尾 -e）",
+      "das Markenzeichen": "商标，标志；（人或企业的）招牌特征（复数同形）",
+      "das Alleinstellungsmerkmal": "独特卖点，别家没有的优势（复数 -e）"
+    },
+    "text": [
+      [
+        {
+          "en": "Das Familienunternehmen Lindner verkauft seit achtzig Jahren Senf.",
+          "zh": "林德纳家族企业卖芥末酱卖了八十年。"
+        },
+        {
+          "en": "Doch der Umsatz sinkt, und ein großer Wettbewerber gewinnt immer mehr Marktanteile.",
+          "zh": "可是营业额在下降，一家大的竞争对手抢走了越来越多的市场份额。"
+        },
+        {
+          "en": "\"Der Markt ist gesättigt, wir brauchen eine neue Zielgruppe\", sagt Tochter Clara.",
+          "zh": "“市场已经饱和了，我们得找新的目标客户。”女儿克拉拉说。"
+        },
+        {
+          "en": "Ihr Vater, der Inhaber, denkt lieber an seine Stammkunden.",
+          "zh": "她爸爸是老板，他更惦记那些老客户。"
+        }
+      ],
+      [
+        {
+          "en": "Trotzdem plant Clara mit einer Werbeagentur eine Werbekampagne für junge Leute.",
+          "zh": "克拉拉还是和一家广告公司策划了一场面向年轻人的广告宣传。"
+        },
+        {
+          "en": "Nach der Marktforschung hält sie Senf mit Mango für eine Marktlücke.",
+          "zh": "做完市场调研，她认为芒果芥末酱是个市场空白。"
+        },
+        {
+          "en": "Zur Markteinführung gibt es eine Rabattaktion und kleine Gläser als Werbegeschenk.",
+          "zh": "新品上市时，有打折活动，还送小罐装当赠品。"
+        },
+        {
+          "en": "Nach einem Monat sind die Verkaufszahlen aber schlecht.",
+          "zh": "可一个月过去，销量很差。"
+        }
+      ],
+      [
+        {
+          "en": "Dann verschickt Clara eine Pressemitteilung mit einem Foto aus der Küche.",
+          "zh": "后来，克拉拉发了一篇新闻稿，配了一张厨房里的照片。"
+        },
+        {
+          "en": "Zu spät bemerkt sie im Hintergrund ihren Großvater.",
+          "zh": "等她发现爷爷也在背景里，已经晚了。"
+        },
+        {
+          "en": "Er probiert den Mangosenf und macht ein furchtbares Gesicht.",
+          "zh": "他正在尝芒果芥末酱，脸皱成一团。"
+        },
+        {
+          "en": "Das Bild geht durchs Internet, und plötzlich steigen Bekanntheitsgrad und Nachfrage.",
+          "zh": "这张照片在网上传开了，知名度和需求一下子都上来了。"
+        }
+      ],
+      [
+        {
+          "en": "Alle Neukunden wollen wissen, ob der Senf so schlimm schmeckt.",
+          "zh": "新客户都想知道，这芥末酱是不是真有那么难吃。"
+        },
+        {
+          "en": "Heute ist Opas Gesicht das Markenzeichen und steht auf jedem Glas.",
+          "zh": "如今，爷爷的表情成了招牌，印在每个罐子上。"
+        },
+        {
+          "en": "\"Mein Gesicht ist unser Alleinstellungsmerkmal\", sagt er stolz.",
+          "zh": "“我这张脸就是我们的独特卖点。”他得意地说。"
+        }
+      ]
+    ],
+    "forms": {
+      "familienunternehmen": "das Familienunternehmen",
+      "umsatz": "der Umsatz",
+      "wettbewerber": "der Wettbewerber",
+      "marktanteile": "der Marktanteil",
+      "gesättigt": "gesättigt",
+      "zielgruppe": "die Zielgruppe",
+      "inhaber": "der Inhaber",
+      "stammkunden": "der Stammkunde",
+      "werbeagentur": "die Werbeagentur",
+      "werbekampagne": "die Werbekampagne",
+      "marktforschung": "die Marktforschung",
+      "marktlücke": "die Marktlücke",
+      "markteinführung": "die Markteinführung",
+      "rabattaktion": "die Rabattaktion",
+      "werbegeschenk": "das Werbegeschenk",
+      "verkaufszahlen": "die Verkaufszahlen",
+      "pressemitteilung": "die Pressemitteilung",
+      "bekanntheitsgrad": "der Bekanntheitsgrad",
+      "nachfrage": "die Nachfrage",
+      "neukunden": "der Neukunde",
+      "markenzeichen": "das Markenzeichen",
+      "alleinstellungsmerkmal": "das Alleinstellungsmerkmal"
+    }
+  },
+  {
+    "id": "de-business-das-lange-schweigen",
+    "language": "de",
+    "dict": "german-business",
+    "from": "der Kundenstamm",
+    "to": "frei Haus",
+    "title": "Das lange Schweigen",
+    "titleZh": "长长的沉默",
+    "words": {
+      "die Filiale": "分店，分行（复数 -n）",
+      "die Anfrage": "询价（函）；询问，咨询（复数 -n）",
+      "der Lieferant": "供货商；送货人（第二、三、四格加 -en；复数 -en；女性 -in）",
+      "das Angebot": "报价；特价（复数 -e）",
+      "das Muster": "样品；图案；榜样（复数同形）",
+      "der Stückpreis": "单价（复数 -e）",
+      "die Schmerzgrenze": "底线，能承受的极限（复数 -n）",
+      "verhandeln": "谈判，商谈（über +A）；审理（案件）",
+      "der Mengenrabatt": "批量折扣，买得多给的优惠（复数 -e）",
+      "der Verhandlungsspielraum": "谈判余地，还价空间（复数 -e，元音变音）",
+      "der Preisnachlass": "减价，降价优惠（复数 -e，或 -e 加元音变音）",
+      "die Bedenkzeit": "考虑的时间（一般不用复数）",
+      "frei Haus": "送货上门、运费由卖方承担",
+      "nachgeben": "让步，妥协（可分；现在时 e 变 i）",
+      "das Skonto": "提前付款的现金折扣，通常为百分之二到三（复数 -s）",
+      "das Zugeständnis": "让步（复数 -se）",
+      "die Auftragsbestätigung": "订单确认书（复数 -en）",
+      "unterzeichnen": "签署（合同、协议等；正式）",
+      "der Kaufvertrag": "买卖合同，购销合同（复数 -e，元音变音）",
+      "auf Lager": "有库存，有现货",
+      "die Lieferzeit": "交货所需时间，供货周期（复数 -en）",
+      "der Verhandlungspartner": "谈判对手，谈判的对方（复数同形；女性 -in）"
+    },
+    "text": [
+      [
+        {
+          "en": "Frau Özdemir braucht zweihundert Stühle für ihre Filialen.",
+          "zh": "厄兹德米尔女士的几家分店需要两百把椅子。"
+        },
+        {
+          "en": "Auf ihre Anfrage hat ein italienischer Lieferant ein Angebot geschickt.",
+          "zh": "她询价之后，一家意大利供货商发来了报价。"
+        },
+        {
+          "en": "Das Muster gefällt ihr, aber der Stückpreis liegt über ihrer Schmerzgrenze.",
+          "zh": "样品她很满意，可是单价超出了她的底线。"
+        },
+        {
+          "en": "Also ruft sie Herrn Conti an, um zu verhandeln.",
+          "zh": "于是她打电话给孔蒂先生，想谈谈价格。"
+        }
+      ],
+      [
+        {
+          "en": "\"Ist bei dieser Menge ein Mengenrabatt möglich?\", fragt sie.",
+          "zh": "“买这么多，能给批量折扣吗？”她问。"
+        },
+        {
+          "en": "\"Ich habe wenig Verhandlungsspielraum, aber ein kleiner Preisnachlass ist möglich\", sagt er.",
+          "zh": "“我这儿没多少还价余地，不过稍微便宜一点可以。”他说。"
+        },
+        {
+          "en": "Frau Özdemir will zusagen, doch in diesem Moment fällt ihr Mikrofon aus.",
+          "zh": "厄兹德米尔女士正要答应，偏偏这时她的话筒坏了。"
+        }
+      ],
+      [
+        {
+          "en": "Herr Conti hört nur Stille und wird nervös.",
+          "zh": "孔蒂先生那边什么声音都没有，他紧张起来。"
+        },
+        {
+          "en": "\"Brauchen Sie Bedenkzeit, oder soll ich die Stühle frei Haus liefern?\"",
+          "zh": "“您需要时间考虑吗？要不我免运费送货上门？”"
+        },
+        {
+          "en": "Wieder antwortet niemand.",
+          "zh": "还是没有人回答。"
+        },
+        {
+          "en": "\"Na gut, ich gebe nach: Sie bekommen noch Skonto, aber das ist mein letztes Zugeständnis!\"",
+          "zh": "“好吧，我让步：提前付款再给您折扣，但我只能让到这儿了！”"
+        },
+        {
+          "en": "Da funktioniert das Mikrofon wieder, und sie sagt nur: \"Einverstanden.\"",
+          "zh": "这时话筒又好了，她只说了一句：“同意。”"
+        }
+      ],
+      [
+        {
+          "en": "Am nächsten Tag kommt die Auftragsbestätigung, und beide unterzeichnen den Kaufvertrag.",
+          "zh": "第二天，订单确认书来了，双方签了购销合同。"
+        },
+        {
+          "en": "Die Stühle sind auf Lager, deshalb ist die Lieferzeit kurz.",
+          "zh": "椅子有现货，所以交货很快。"
+        },
+        {
+          "en": "\"Sie sind eine harte Verhandlungspartnerin\", schreibt Herr Conti voller Respekt.",
+          "zh": "“您真是个厉害的谈判对手。”孔蒂先生满怀敬意地写道。"
+        }
+      ]
+    ],
+    "forms": {
+      "filialen": "die Filiale",
+      "anfrage": "die Anfrage",
+      "lieferant": "der Lieferant",
+      "angebot": "das Angebot",
+      "muster": "das Muster",
+      "stückpreis": "der Stückpreis",
+      "schmerzgrenze": "die Schmerzgrenze",
+      "verhandeln": "verhandeln",
+      "mengenrabatt": "der Mengenrabatt",
+      "verhandlungsspielraum": "der Verhandlungsspielraum",
+      "preisnachlass": "der Preisnachlass",
+      "bedenkzeit": "die Bedenkzeit",
+      "frei": "frei Haus",
+      "haus": "frei Haus",
+      "gebe": "nachgeben",
+      "skonto": "das Skonto",
+      "zugeständnis": "das Zugeständnis",
+      "auftragsbestätigung": "die Auftragsbestätigung",
+      "unterzeichnen": "unterzeichnen",
+      "kaufvertrag": "der Kaufvertrag",
+      "lager": "auf Lager",
+      "lieferzeit": "die Lieferzeit",
+      "verhandlungspartnerin": "der Verhandlungspartner"
+    }
+  },
+  {
+    "id": "de-business-der-leere-stand",
+    "language": "de",
+    "dict": "german-business",
+    "from": "das Schiedsgericht",
+    "to": "die Anzahlung",
+    "title": "Der leere Stand",
+    "titleZh": "空展位",
+    "words": {
+      "importieren": "进口",
+      "die Messe": "展览会，博览会（复数 -n）",
+      "der Messestand": "展位，展台（复数 -e，元音变音）",
+      "der Container": "集装箱；（装建筑垃圾的）大垃圾箱（复数同形）",
+      "der Zoll": "海关；关税（复数 -e，元音变音）",
+      "die Seefracht": "海运，海运货物；海运费（复数 -en）",
+      "die Zollanmeldung": "报关，报关单（复数 -en）",
+      "die Handelsrechnung": "商业发票，报关用的单据（复数 -en）",
+      "die Zollabfertigung": "清关，海关办理放行手续（复数 -en）",
+      "das Zollamt": "海关办事处，国外寄来的包裹有时要自己去取（复数 -er，元音变音）",
+      "die Packliste": "装箱单；（旅行）行李清单（复数 -n）",
+      "der Frachtbrief": "（公路、铁路、空运的）运单（复数 -e）",
+      "das Ursprungszeugnis": "原产地证明（复数 -se）",
+      "der Exporteur": "出口商（复数 -e；女性 -in）",
+      "der Fachbesucher": "专业观众，业内参观者（复数同形；女性 -in）",
+      "die Messehalle": "展馆，展厅（复数 -n）",
+      "die Palette": "（装货用的）托盘；（产品等的）系列（复数 -n）",
+      "die Neuheit": "新产品，新事物（复数 -en）",
+      "der Aussteller": "参展商；开具人（复数同形；女性 -in）",
+      "die Rechnung": "账单，发票（复数 -en）",
+      "die Spedition": "货运公司，货运代理公司（复数 -en）",
+      "vorführen": "演示，展示（可分）",
+      "die Anzahlung": "预付款，订金（复数 -en）"
+    },
+    "text": [
+      [
+        {
+          "en": "Jan importiert Lampen und will sie morgen auf einer Messe zeigen.",
+          "zh": "扬进口灯具，明天想在展览会上展出。"
+        },
+        {
+          "en": "Doch sein Messestand ist leer, denn der Container steht noch beim Zoll.",
+          "zh": "可他的展位空空的，因为集装箱还停在海关。"
+        },
+        {
+          "en": "Die Seefracht kam pünktlich an, doch bei der Zollanmeldung fehlte die Handelsrechnung.",
+          "zh": "海运货物准时到了，可是报关时少了商业发票。"
+        },
+        {
+          "en": "\"Ohne sie gibt es keine Zollabfertigung\", erklärt man ihm im Zollamt.",
+          "zh": "“没有它就没法清关。”海关办事处的人告诉他。"
+        }
+      ],
+      [
+        {
+          "en": "Packliste, Frachtbrief und Ursprungszeugnis hat Jan dabei, aber das hilft nicht.",
+          "zh": "装箱单、运单和原产地证明，扬都带了，可是没用。"
+        },
+        {
+          "en": "Er schreibt dem Exporteur, doch dort ist es mitten in der Nacht.",
+          "zh": "他给出口商写了信，可那边正是半夜。"
+        }
+      ],
+      [
+        {
+          "en": "Am Morgen kommen die ersten Fachbesucher in die Messehalle.",
+          "zh": "早上，第一批专业观众走进了展馆。"
+        },
+        {
+          "en": "Jan sitzt zwischen weißen Wänden auf einer leeren Palette.",
+          "zh": "扬坐在白墙中间的一个空托盘上。"
+        },
+        {
+          "en": "Verzweifelt schreibt er auf ein Schild: \"Unsere Neuheit: das Nichts.\"",
+          "zh": "走投无路之下，他在牌子上写道：“我们的新品：空无一物。”"
+        },
+        {
+          "en": "Zu seiner Überraschung machen viele Leute Fotos.",
+          "zh": "没想到，很多人来拍照。"
+        },
+        {
+          "en": "\"Endlich ein Aussteller mit Mut!\", ruft eine Hotelbesitzerin.",
+          "zh": "“总算有个有胆量的参展商了！”一位酒店女老板喊道。"
+        }
+      ],
+      [
+        {
+          "en": "Am Nachmittag ist die Rechnung endlich da, und die Spedition bringt die Lampen.",
+          "zh": "下午，发票终于到了，货运公司把灯送了过来。"
+        },
+        {
+          "en": "Jan führt sie vor, und die Hotelbesitzerin bestellt hundert Stück.",
+          "zh": "扬做了演示，酒店女老板订了一百盏。"
+        },
+        {
+          "en": "Die Anzahlung leistet sie sofort.",
+          "zh": "订金她当场就付了。"
+        },
+        {
+          "en": "Dann fragt sie: \"Und was kostet diese schöne Palette?\"",
+          "zh": "然后她问：“这个漂亮的托盘多少钱？”"
+        }
+      ]
+    ],
+    "forms": {
+      "importiert": "importieren",
+      "messe": "die Messe",
+      "messestand": "der Messestand",
+      "container": "der Container",
+      "zoll": "der Zoll",
+      "seefracht": "die Seefracht",
+      "zollanmeldung": "die Zollanmeldung",
+      "handelsrechnung": "die Handelsrechnung",
+      "zollabfertigung": "die Zollabfertigung",
+      "zollamt": "das Zollamt",
+      "packliste": "die Packliste",
+      "frachtbrief": "der Frachtbrief",
+      "ursprungszeugnis": "das Ursprungszeugnis",
+      "exporteur": "der Exporteur",
+      "fachbesucher": "der Fachbesucher",
+      "messehalle": "die Messehalle",
+      "palette": "die Palette",
+      "neuheit": "die Neuheit",
+      "aussteller": "der Aussteller",
+      "rechnung": "die Rechnung",
+      "spedition": "die Spedition",
+      "führt": "vorführen",
+      "anzahlung": "die Anzahlung"
+    }
+  },
+  {
+    "id": "de-business-kunde-kb7",
+    "language": "de",
+    "dict": "german-business",
+    "from": "die Vorführung",
+    "to": "die Kostenstelle",
+    "title": "Der Kunde KB7",
+    "titleZh": "客户KB7",
+    "words": {
+      "der Buchhalter": "会计（人员）（复数同形；女性 -in）",
+      "der Jahresabschluss": "年度决算，年度财务报表（复数 -e，元音变音）",
+      "die Außenstände": "应收未收的款项，外面欠的账（只用复数）",
+      "die Forderung": "债权，应收账款；要求（复数 -en）",
+      "fällig": "到期的",
+      "der Kontoauszug": "银行对账单，流水（复数 -e，元音变音）",
+      "die Zahlungserinnerung": "付款提醒（函），比催款单客气（复数 -en）",
+      "die Mahnung": "催款单；告诫（复数 -en）",
+      "die Verzugszinsen": "逾期利息，滞纳利息（只用复数）",
+      "begleichen": "付清，结清（账单）（正式）",
+      "die Rechnung": "账单，发票（复数 -en）",
+      "die Reklamation": "投诉，（对商品、账单）提出异议（复数 -en）",
+      "der Schuldner": "债务人，欠债的人（复数同形；女性 -in）",
+      "kreditwürdig": "信用良好的，有资格贷款的",
+      "der Verlust": "亏损；失去，损失（复数 -e）",
+      "das Inkassounternehmen": "催收公司，讨债公司（复数同形）",
+      "die Kostenstelle": "成本中心，费用归属的部门编号（复数 -n）",
+      "der Gläubiger": "债权人，债主（复数同形；女性 -in）",
+      "verbuchen": "入账，记账；取得（成绩）",
+      "die Bilanz": "资产负债表；总的结果（复数 -en）",
+      "der Wirtschaftsprüfer": "审计师，注册会计师（复数同形；女性 -in）",
+      "die Kulanz": "（商家出于好意的）通融，额外照顾（无复数）"
+    },
+    "text": [
+      [
+        {
+          "en": "Herr Fink ist Buchhalter und prüft vor dem Jahresabschluss alle Außenstände.",
+          "zh": "芬克先生是会计，年度决算前他要核对所有未收的账款。"
+        },
+        {
+          "en": "Eine Forderung ist seit Monaten fällig, doch auf keinem Kontoauszug findet er eine Zahlung.",
+          "zh": "有一笔应收款几个月前就到期了，可哪张对账单上都找不到付款记录。"
+        },
+        {
+          "en": "Der Kunde heißt in der Liste nur \"KB7\" und hat ein Postfach.",
+          "zh": "名单上，这个客户只写着“KB7”，留了一个邮政信箱。"
+        }
+      ],
+      [
+        {
+          "en": "Zuerst schickt Herr Fink eine Zahlungserinnerung, zwei Wochen später eine Mahnung mit Verzugszinsen.",
+          "zh": "芬克先生先寄了一封付款提醒，两周后又寄了催款单，加上了逾期利息。"
+        },
+        {
+          "en": "Niemand begleicht die Rechnung, und es kommt auch keine Reklamation.",
+          "zh": "没人来付清账单，也没人提出异议。"
+        },
+        {
+          "en": "\"So ein Schuldner ist nicht kreditwürdig!\", schimpft er.",
+          "zh": "“这种欠债的，一点信用都没有！”他骂道。"
+        },
+        {
+          "en": "Er will keinen Verlust machen und sucht schon ein Inkassounternehmen.",
+          "zh": "他不想亏钱，已经在找催收公司了。"
+        }
+      ],
+      [
+        {
+          "en": "Da bringt ihm eine Kollegin seine zwei Briefe zurück.",
+          "zh": "这时，一位女同事把他那两封信拿了回来。"
+        },
+        {
+          "en": "\"Die lagen in unserem alten Postfach\", sagt sie.",
+          "zh": "“这是在我们的旧信箱里发现的。”她说。"
+        },
+        {
+          "en": "Jetzt versteht Herr Fink: KB7 ist eine Kostenstelle, nämlich die Küche im Büro 7.",
+          "zh": "芬克先生这才明白：KB7是个成本中心，就是7号办公室的厨房。"
+        },
+        {
+          "en": "Gläubiger und Schuldner sind dieselbe Firma: Die Küche hatte im eigenen Lager Tassen bestellt.",
+          "zh": "债主和欠债的是同一家公司：厨房从自家仓库订了一批杯子。"
+        }
+      ],
+      [
+        {
+          "en": "Er verbucht alles richtig, und nun stimmt auch die Bilanz.",
+          "zh": "他把账重新记对，这下资产负债表也平了。"
+        },
+        {
+          "en": "Sogar der strenge Wirtschaftsprüfer muss lachen.",
+          "zh": "连一向严厉的审计师都忍不住笑了。"
+        },
+        {
+          "en": "\"Aus Kulanz verzichten wir auf die Verzugszinsen\", sagt die Chefin.",
+          "zh": "“逾期利息嘛，我们就通融一下，不收了。”老板说。"
+        }
+      ]
+    ],
+    "forms": {
+      "buchhalter": "der Buchhalter",
+      "jahresabschluss": "der Jahresabschluss",
+      "außenstände": "die Außenstände",
+      "forderung": "die Forderung",
+      "fällig": "fällig",
+      "kontoauszug": "der Kontoauszug",
+      "zahlungserinnerung": "die Zahlungserinnerung",
+      "mahnung": "die Mahnung",
+      "verzugszinsen": "die Verzugszinsen",
+      "begleicht": "begleichen",
+      "rechnung": "die Rechnung",
+      "reklamation": "die Reklamation",
+      "schuldner": "der Schuldner",
+      "kreditwürdig": "kreditwürdig",
+      "verlust": "der Verlust",
+      "inkassounternehmen": "das Inkassounternehmen",
+      "kostenstelle": "die Kostenstelle",
+      "gläubiger": "der Gläubiger",
+      "verbucht": "verbuchen",
+      "bilanz": "die Bilanz",
+      "wirtschaftsprüfer": "der Wirtschaftsprüfer",
+      "kulanz": "die Kulanz"
+    }
+  },
+  {
+    "id": "de-business-der-ehrliche-berater",
+    "language": "de",
+    "dict": "german-business",
+    "from": "die Aktie",
+    "to": "schwanken",
+    "title": "Der ehrliche Berater",
+    "titleZh": "诚实的顾问",
+    "words": {
+      "die Konjunktur": "经济形势，景气（复数 -en）",
+      "die Auslastung": "（设备、工厂的）利用率，开工率（一般不用复数）",
+      "der Rohstoff": "原材料（复数 -e）",
+      "schwanken": "波动；摇晃；犹豫不决",
+      "stagnieren": "停滞不前",
+      "senken": "降低，使下降",
+      "beauftragen": "委托（mit +D）",
+      "die Schwachstelle": "薄弱环节，弱点（复数 -n）",
+      "die Globalisierung": "全球化（无复数）",
+      "der Strukturwandel": "（经济、产业的）结构转型（一般不用复数）",
+      "der Einkauf": "采购（部门）；购物（复数 -e，元音变音）",
+      "die Fertigung": "生产，制造（也指工厂里的生产部门；复数 -en）",
+      "die Wertschöpfungskette": "价值链，从原料到成品的各个增值环节（复数 -n）",
+      "auslagern": "外包，把（业务、生产）转移出去（可分）",
+      "der Zulieferer": "（给整车厂供零部件的）配套供应商（复数同形）",
+      "der Standort": "所在地，（企业）地点（复数 -e）",
+      "die Nachhaltigkeit": "可持续性（无复数）",
+      "die Produktivität": "生产率，工作效率（无复数）",
+      "der Führungsstil": "领导风格，管理方式（复数 -e）",
+      "rentieren": "（sich）划算，有收益，值得投入",
+      "einsparen": "节省，省下（可分）",
+      "beschaffen": "弄到，置办",
+      "der Aufschwung": "（经济）回升，上行（复数 -e，元音变音）"
+    },
+    "text": [
+      [
+        {
+          "en": "Die Konjunktur ist schwach, und in Frau Roths Möbelfabrik sinkt die Auslastung.",
+          "zh": "经济不景气，罗特女士的家具厂开工率在下降。"
+        },
+        {
+          "en": "Die Preise für Rohstoffe schwanken stark, und der Verkauf stagniert.",
+          "zh": "原材料价格忽高忽低，销售也停滞不前。"
+        },
+        {
+          "en": "Frau Roth muss die Kosten senken, will aber niemanden entlassen.",
+          "zh": "罗特女士必须降低成本，但不想辞退任何人。"
+        },
+        {
+          "en": "Deshalb beauftragt sie einen Berater, der jede Schwachstelle finden soll.",
+          "zh": "所以她请了一位顾问，让他把薄弱环节都找出来。"
+        }
+      ],
+      [
+        {
+          "en": "Herr Klug redet zuerst eine Stunde über Globalisierung und Strukturwandel.",
+          "zh": "克卢格先生先讲了一个小时的全球化和结构转型。"
+        },
+        {
+          "en": "Dann untersucht er Einkauf, Fertigung und die ganze Wertschöpfungskette.",
+          "zh": "然后他把采购、生产和整条价值链都查了一遍。"
+        },
+        {
+          "en": "\"Sie könnten die Produktion auslagern oder billigere Zulieferer suchen\", schlägt er vor.",
+          "zh": "“您可以把生产外包出去，或者找更便宜的配套供应商。”他建议。"
+        },
+        {
+          "en": "Frau Roth lehnt ab, denn Standort und Nachhaltigkeit sind ihr wichtig.",
+          "zh": "罗特女士不同意，因为她看重这个厂址，也看重可持续性。"
+        }
+      ],
+      [
+        {
+          "en": "Nach zwei Monaten bringt Herr Klug seinen Bericht.",
+          "zh": "两个月后，克卢格先生交来了报告。"
+        },
+        {
+          "en": "Er lobt die Produktivität und den ruhigen Führungsstil.",
+          "zh": "他称赞了这里的生产率和沉稳的管理风格。"
+        },
+        {
+          "en": "\"Nur eine Ausgabe rentiert sich nicht\", steht am Ende, \"nämlich mein Honorar.\"",
+          "zh": "“只有一笔开支不划算，”报告最后写着，“那就是我的酬金。”"
+        }
+      ],
+      [
+        {
+          "en": "Frau Roth lacht und beendet sofort den Vertrag.",
+          "zh": "罗特女士笑了，马上结束了合同。"
+        },
+        {
+          "en": "Von dem eingesparten Geld beschafft sie eine neue Säge.",
+          "zh": "她用省下来的钱添置了一台新锯。"
+        },
+        {
+          "en": "Im Herbst beginnt der Aufschwung, und die Fabrik hat wieder genug zu tun.",
+          "zh": "秋天，经济开始回升，厂里又有足够的活儿了。"
+        },
+        {
+          "en": "\"Er war teuer\", sagt sie, \"aber wenigstens ehrlich.\"",
+          "zh": "“他是不便宜，”她说，“不过至少人老实。”"
+        }
+      ]
+    ],
+    "forms": {
+      "konjunktur": "die Konjunktur",
+      "auslastung": "die Auslastung",
+      "rohstoffe": "der Rohstoff",
+      "schwanken": "schwanken",
+      "stagniert": "stagnieren",
+      "senken": "senken",
+      "beauftragt": "beauftragen",
+      "schwachstelle": "die Schwachstelle",
+      "globalisierung": "die Globalisierung",
+      "strukturwandel": "der Strukturwandel",
+      "einkauf": "der Einkauf",
+      "fertigung": "die Fertigung",
+      "wertschöpfungskette": "die Wertschöpfungskette",
+      "auslagern": "auslagern",
+      "zulieferer": "der Zulieferer",
+      "standort": "der Standort",
+      "nachhaltigkeit": "die Nachhaltigkeit",
+      "produktivität": "die Produktivität",
+      "führungsstil": "der Führungsstil",
+      "rentiert": "rentieren",
+      "eingesparten": "einsparen",
+      "beschafft": "beschaffen",
+      "aufschwung": "der Aufschwung"
+    }
+  }
+]

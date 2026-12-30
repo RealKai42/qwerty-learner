@@ -1,0 +1,451 @@
+[
+  {
+    "id": "de-phrases-zwanzig-minuten",
+    "language": "de",
+    "dict": "german-noun-verb-phrases",
+    "from": "zum Ausdruck bringen",
+    "to": "Platz nehmen",
+    "title": "Zwanzig Minuten im Aufzug",
+    "titleZh": "电梯里的二十分钟",
+    "words": {
+      "zum Stillstand kommen": "（机器、交通、发展）完全停下来（书面；完成时用 sein）",
+      "in Ordnung bringen": "整理好，修好；解决好（麻烦）（日常；+A）",
+      "in Kauf nehmen": "（为了达到目的）忍受，甘愿承受（坏处）（+A）",
+      "Platz nehmen": "坐下，就座（礼貌）",
+      "in Verlegenheit bringen": "使（某人）难堪、尴尬（+A 某人）",
+      "in Gang kommen": "（谈话、谈判、发展）活跃起来，开展起来（主语是事情；完成时用 sein）",
+      "zu Wort kommen": "得到发言的机会（完成时用 sein）",
+      "sich Zeit nehmen": "（专门）抽出时间，不着急（反身，用第三格）",
+      "zur Sprache bringen": "（主动）把（问题、话题）提出来谈（+A 某事）",
+      "unter die Lupe nehmen": "仔细检查，认真审视（+A）",
+      "in Angriff nehmen": "着手做（一件费力的任务）（+A）",
+      "zu Hilfe kommen": "（赶来）帮助，救援（+D 某人；完成时用 sein）"
+    },
+    "text": [
+      [
+        {
+          "en": "Der alte Aufzug im Büro kommt plötzlich zum Stillstand.",
+          "zh": "办公楼里的旧电梯突然停住不动了。"
+        },
+        {
+          "en": "Drinnen stehen Frau Yilmaz, die Chefin, und Jonas, der Praktikant.",
+          "zh": "里面站着老板伊尔马兹女士和实习生约纳斯。"
+        },
+        {
+          "en": "Der Hausmeister will den Aufzug schnell in Ordnung bringen.",
+          "zh": "管理员想尽快把电梯修好。"
+        },
+        {
+          "en": "\"Eine halbe Stunde müssen Sie leider in Kauf nehmen\", sagt er am Telefon.",
+          "zh": "“得委屈你们等半个小时。”他在电话里说。"
+        }
+      ],
+      [
+        {
+          "en": "Die beiden müssen auf dem Boden Platz nehmen.",
+          "zh": "两人只好在地上坐下。"
+        },
+        {
+          "en": "Die Stille bringt Jonas in Verlegenheit, aber bald ist ein Gespräch in Gang gekommen.",
+          "zh": "没人说话，约纳斯很不自在，不过两人很快就聊开了。"
+        },
+        {
+          "en": "In den Sitzungen ist er noch nie zu Wort gekommen.",
+          "zh": "开会的时候，他还从来没有机会发言。"
+        },
+        {
+          "en": "Jetzt nimmt sich die Chefin endlich Zeit für ihn.",
+          "zh": "现在，老板终于抽出时间来听他说话了。"
+        }
+      ],
+      [
+        {
+          "en": "Jonas hat den Mut, die langen Sitzungen zur Sprache zu bringen.",
+          "zh": "约纳斯鼓起勇气，提起了会议太长的问题。"
+        },
+        {
+          "en": "\"Zwanzig Minuten reichen doch\", sagt er.",
+          "zh": "“二十分钟就够了嘛。”他说。"
+        },
+        {
+          "en": "Frau Yilmaz will den Vorschlag unter die Lupe nehmen, aber sie findet keinen Fehler.",
+          "zh": "伊尔马兹女士想好好挑挑这个建议的毛病，却一个也没找到。"
+        },
+        {
+          "en": "\"Das nehmen wir gleich morgen in Angriff\", sagt sie.",
+          "zh": "“我们明天就着手办。”她说。"
+        }
+      ],
+      [
+        {
+          "en": "Da geht die Tür auf: Der Hausmeister ist ihnen zu Hilfe gekommen.",
+          "zh": "这时门开了：管理员赶来救他们了。"
+        },
+        {
+          "en": "Die Chefin sieht auf die Uhr: \"Genau zwanzig Minuten.",
+          "zh": "老板看了看表：“正好二十分钟。"
+        },
+        {
+          "en": "Die nächste Sitzung machen wir wieder hier.\"",
+          "zh": "下次会还在这儿开。”"
+        }
+      ]
+    ],
+    "forms": {
+      "kommt": "zum Stillstand kommen",
+      "stillstand": "zum Stillstand kommen",
+      "ordnung": "in Ordnung bringen",
+      "kauf": "in Kauf nehmen",
+      "platz": "Platz nehmen",
+      "bringt": "in Verlegenheit bringen",
+      "verlegenheit": "in Verlegenheit bringen",
+      "gang": "in Gang kommen",
+      "wort": "zu Wort kommen",
+      "nimmt": "sich Zeit nehmen",
+      "zeit": "sich Zeit nehmen",
+      "sprache": "zur Sprache bringen",
+      "lupe": "unter die Lupe nehmen",
+      "angriff": "in Angriff nehmen",
+      "hilfe": "zu Hilfe kommen"
+    }
+  },
+  {
+    "id": "de-phrases-hund-auf-probe",
+    "language": "de",
+    "dict": "german-noun-verb-phrases",
+    "from": "Anstoß nehmen",
+    "to": "eine Ausnahme machen",
+    "title": "Ein Hund auf Probe",
+    "titleZh": "试养一只狗",
+    "words": {
+      "einen Vorschlag machen": "提一个建议（+D 某人）",
+      "eine Bedingung stellen": "提出一个条件",
+      "auf die Probe stellen": "考验（人、耐心、关系）（+A）",
+      "sich Sorgen machen": "担心，发愁（反身，用第三格；再接介词 +A）",
+      "Mut machen": "给（某人）打气，鼓励（+D 某人）",
+      "sich Mühe geben": "努力，下功夫（反身，用第三格；再接介词 +D）",
+      "auf dem Spiel stehen": "（重要的东西）有失去的危险（主语是可能失去的东西）",
+      "eine Ausnahme machen": "破例，例外处理",
+      "eine Entscheidung treffen": "做决定（比单个动词更正式）",
+      "grünes Licht geben": "批准开始，放行（新闻、口语常用；+D；再接介词 +A）",
+      "Vorbereitungen treffen": "做准备工作（较正式；再接介词 +A）"
+    },
+    "text": [
+      [
+        {
+          "en": "Ida ist zehn und hat ihren Eltern einen Vorschlag gemacht: Die Familie braucht einen Hund.",
+          "zh": "伊达十岁，她向父母提了个建议：家里需要一只狗。"
+        },
+        {
+          "en": "Ihr Vater stellt eine Bedingung: Eine Woche lang muss sie um sechs Uhr spazieren gehen.",
+          "zh": "爸爸提了一个条件：她得连续一周六点钟出去散步。"
+        },
+        {
+          "en": "So will er ihre Geduld auf die Probe stellen.",
+          "zh": "他想这样考验一下她的耐心。"
+        }
+      ],
+      [
+        {
+          "en": "Am Montag regnet es stark, und die Mutter macht sich Sorgen.",
+          "zh": "星期一下着大雨，妈妈有些担心。"
+        },
+        {
+          "en": "Aber Ida zieht die Stiefel an und will sich auf den Weg machen.",
+          "zh": "可是伊达穿上靴子，准备出发。"
+        },
+        {
+          "en": "Der Vater kommt mit, denn allein darf sie nicht gehen.",
+          "zh": "爸爸陪着一起去，因为她不能一个人出门。"
+        },
+        {
+          "en": "Er ist müde und jammert, und Ida muss ihm Mut machen.",
+          "zh": "他困得直抱怨，还得伊达给他打气。"
+        },
+        {
+          "en": "Sie gibt sich vier Tage lang große Mühe.",
+          "zh": "整整四天，她都非常努力。"
+        }
+      ],
+      [
+        {
+          "en": "Am Freitag liegt sie mit Fieber im Bett.",
+          "zh": "星期五，她发烧躺在床上。"
+        },
+        {
+          "en": "Nun steht alles auf dem Spiel!",
+          "zh": "这下可能要前功尽弃了！"
+        },
+        {
+          "en": "\"Kannst du eine Ausnahme machen?\", fragt sie ihre Mutter.",
+          "zh": "“能破个例吗？”她问妈妈。"
+        },
+        {
+          "en": "Aber der Vater ist schon draußen und geht allein.",
+          "zh": "可爸爸已经在外面了，一个人在散步。"
+        }
+      ],
+      [
+        {
+          "en": "Am Sonntag treffen die Eltern eine Entscheidung und geben grünes Licht.",
+          "zh": "星期天，父母做了决定，同意养狗。"
+        },
+        {
+          "en": "Der Vater hat heimlich schon Vorbereitungen getroffen: Im Schrank liegen eine Leine und drei Bälle.",
+          "zh": "爸爸早就悄悄做好了准备：柜子里放着一条狗绳和三个球。"
+        }
+      ]
+    ],
+    "forms": {
+      "vorschlag": "einen Vorschlag machen",
+      "gemacht": "einen Vorschlag machen",
+      "stellt": "eine Bedingung stellen",
+      "bedingung": "eine Bedingung stellen",
+      "probe": "auf die Probe stellen",
+      "stellen": "auf die Probe stellen",
+      "macht": "sich Sorgen machen",
+      "sorgen": "sich Sorgen machen",
+      "mut": "Mut machen",
+      "gibt": "sich Mühe geben",
+      "mühe": "sich Mühe geben",
+      "steht": "auf dem Spiel stehen",
+      "spiel": "auf dem Spiel stehen",
+      "ausnahme": "eine Ausnahme machen",
+      "treffen": "eine Entscheidung treffen",
+      "entscheidung": "eine Entscheidung treffen",
+      "geben": "grünes Licht geben",
+      "grünes": "grünes Licht geben",
+      "licht": "grünes Licht geben",
+      "vorbereitungen": "Vorbereitungen treffen",
+      "getroffen": "Vorbereitungen treffen"
+    }
+  },
+  {
+    "id": "de-phrases-raeuber-in-muellsaecken",
+    "language": "de",
+    "dict": "german-noun-verb-phrases",
+    "from": "Regie führen",
+    "to": "ein Ende setzen",
+    "title": "Räuber in Müllsäcken",
+    "titleZh": "穿垃圾袋的强盗",
+    "words": {
+      "Regie führen": "（为电影、戏剧）当导演",
+      "sich ein Ziel setzen": "给自己定一个目标（反身，用第三格）",
+      "auf Widerstand stoßen": "（计划、提议）遭到反对、抵制（完成时用 sein；主语是计划）",
+      "Kritik üben": "提出批评（书面；再接介词 +D）",
+      "auf der Stelle treten": "停滞不前，毫无进展",
+      "in den Streik treten": "开始罢工（完成时用 sein）",
+      "den Eindruck haben": "（主观上）觉得，感到（后面接从句）",
+      "eine Lösung finden": "找到解决办法（再接介词 +A）",
+      "ein Ende setzen": "使……终止，制止（书面；+D 某事）",
+      "eine Rolle spielen": "起作用，很重要（再接介词 +D）",
+      "Anklang finden": "受欢迎，引起好感（书面；再接介词 +D；主语是事物）",
+      "Verwendung finden": "（材料、旧物）被用上，有用处（书面；主语是事物）"
+    },
+    "text": [
+      [
+        {
+          "en": "Im Dorftheater führt Herr Falk zum ersten Mal Regie.",
+          "zh": "在村里的剧团，法尔克先生第一次当导演。"
+        },
+        {
+          "en": "Er hat sich ein klares Ziel gesetzt: Das Stück soll modern werden.",
+          "zh": "他给自己定了个明确的目标：这出戏要有现代感。"
+        },
+        {
+          "en": "Deshalb tragen alle Figuren schwarze Müllsäcke.",
+          "zh": "所以，所有角色都穿黑色垃圾袋。"
+        }
+      ],
+      [
+        {
+          "en": "Diese Idee stößt sofort auf Widerstand.",
+          "zh": "这个主意马上遭到了反对。"
+        },
+        {
+          "en": "Die Schauspieler üben laut Kritik an den Kostümen.",
+          "zh": "演员们大声批评这些戏服。"
+        },
+        {
+          "en": "Seit Tagen treten die Proben auf der Stelle.",
+          "zh": "好几天了，排练一点进展也没有。"
+        },
+        {
+          "en": "Eine Woche vor der Premiere wollen alle in den Streik treten.",
+          "zh": "首演前一周，大家都要罢演。"
+        },
+        {
+          "en": "Endlich hat auch Herr Falk den Eindruck, dass etwas nicht stimmt.",
+          "zh": "法尔克先生终于也觉得有点不对劲了。"
+        },
+        {
+          "en": "Zum Glück hat seine Frau eine Lösung gefunden: Nur die Räuber tragen Müllsäcke.",
+          "zh": "幸好他太太想出了解决办法：只有强盗穿垃圾袋。"
+        },
+        {
+          "en": "Das setzt dem Streit ein Ende.",
+          "zh": "这样，争吵就结束了。"
+        }
+      ],
+      [
+        {
+          "en": "Am Premierenabend spielt dann das Wetter eine wichtige Rolle.",
+          "zh": "首演那晚，天气也来插了一脚，影响还不小。"
+        },
+        {
+          "en": "Die Bühne steht im Freien, es regnet, und nur die Räuber bleiben trocken.",
+          "zh": "舞台是露天的，下着雨，只有强盗们没淋湿。"
+        },
+        {
+          "en": "Plötzlich finden die Müllsäcke beim Publikum großen Anklang.",
+          "zh": "突然间，垃圾袋大受观众欢迎。"
+        },
+        {
+          "en": "In der Pause verkauft Herr Falk vierzig Stück.",
+          "zh": "幕间休息时，法尔克先生卖出了四十个。"
+        },
+        {
+          "en": "So findet auch der letzte Sack noch Verwendung.",
+          "zh": "就这样，连最后一个袋子也派上了用场。"
+        }
+      ]
+    ],
+    "forms": {
+      "führt": "Regie führen",
+      "regie": "Regie führen",
+      "ziel": "sich ein Ziel setzen",
+      "gesetzt": "sich ein Ziel setzen",
+      "stößt": "auf Widerstand stoßen",
+      "widerstand": "auf Widerstand stoßen",
+      "üben": "Kritik üben",
+      "kritik": "Kritik üben",
+      "stelle": "auf der Stelle treten",
+      "streik": "in den Streik treten",
+      "eindruck": "den Eindruck haben",
+      "lösung": "eine Lösung finden",
+      "gefunden": "eine Lösung finden",
+      "setzt": "ein Ende setzen",
+      "ende": "ein Ende setzen",
+      "spielt": "eine Rolle spielen",
+      "wichtige": "eine Rolle spielen",
+      "rolle": "eine Rolle spielen",
+      "finden": "Anklang finden",
+      "anklang": "Anklang finden",
+      "findet": "Verwendung finden",
+      "verwendung": "Verwendung finden"
+    }
+  },
+  {
+    "id": "de-phrases-die-abschiedsrede",
+    "language": "de",
+    "dict": "german-noun-verb-phrases",
+    "from": "Konsequenzen ziehen",
+    "to": "in der Lage sein",
+    "title": "Die Abschiedsrede",
+    "titleZh": "告别讲话",
+    "words": {
+      "in Rente gehen": "退休（完成时用 sein）",
+      "eine Rede halten": "发表讲话，致辞（多在庆典、集会上）",
+      "Wert legen": "看重，重视（再接介词 +A）",
+      "Wort halten": "说话算话，守信用",
+      "in Worte fassen": "用语言表达出来（+A）",
+      "in Panik geraten": "惊慌失措，恐慌起来（完成时用 sein）",
+      "die Flucht ergreifen": "（见势不妙）逃跑，拔腿就跑",
+      "im Stich lassen": "（在困难时）丢下（某人）不管（+A 某人）",
+      "die Initiative ergreifen": "主动采取行动，带头去做",
+      "in der Lage sein": "（有条件、有能力）能够（常接 zu 加动词）",
+      "im Auge behalten": "（持续）留意，盯着（+A）",
+      "der Meinung sein": "认为，觉得（后面接从句）"
+    },
+    "text": [
+      [
+        {
+          "en": "Nach vierzig Jahren geht Frau Ritter in Rente.",
+          "zh": "工作了四十年，里特尔女士要退休了。"
+        },
+        {
+          "en": "Ihr Kollege Paul soll beim Fest eine Rede halten.",
+          "zh": "同事保罗要在欢送会上讲话。"
+        },
+        {
+          "en": "Frau Ritter legt großen Wert auf kurze Reden.",
+          "zh": "里特尔女士很看重一点：讲话要短。"
+        },
+        {
+          "en": "\"Höchstens fünf Minuten\", sagt Paul, \"ich werde Wort halten.\"",
+          "zh": "“最多五分钟，”保罗说，“我说到做到。”"
+        },
+        {
+          "en": "Zu Hause versucht er lange, seinen Dank in Worte zu fassen.",
+          "zh": "在家里，他琢磨了很久，想把感谢的话写出来。"
+        }
+      ],
+      [
+        {
+          "en": "Am Freitag steht er vor achtzig Gästen und gerät in Panik.",
+          "zh": "星期五，他站在八十位客人面前，慌了神。"
+        },
+        {
+          "en": "Sein Zettel ist weg!",
+          "zh": "他的稿子不见了！"
+        },
+        {
+          "en": "Am liebsten würde er die Flucht ergreifen.",
+          "zh": "他恨不得拔腿就跑。"
+        },
+        {
+          "en": "Aber Frau Ritter will ihn nicht im Stich lassen.",
+          "zh": "可是里特尔女士不会丢下他不管。"
+        },
+        {
+          "en": "Sie ergreift die Initiative und erzählt lustig von ihrem ersten Arbeitstag.",
+          "zh": "她主动开口，风趣地讲起自己上班的第一天。"
+        },
+        {
+          "en": "Alle lachen, und plötzlich ist Paul in der Lage, frei zu sprechen.",
+          "zh": "大家都笑了，保罗一下子也能脱稿讲了。"
+        },
+        {
+          "en": "Er behält dabei die Uhr im Auge und hört pünktlich auf.",
+          "zh": "他一边讲一边留意时间，准时讲完了。"
+        }
+      ],
+      [
+        {
+          "en": "Später zieht Frau Ritter seinen Zettel aus der Tasche.",
+          "zh": "后来，里特尔女士从包里掏出了他的稿子。"
+        },
+        {
+          "en": "\"Er lag auf dem Kopierer, und er war furchtbar langweilig.",
+          "zh": "“它落在复印机上了，写得无聊透顶。"
+        },
+        {
+          "en": "Ich bin der Meinung, dass Sie ohne ihn besser sind.\"",
+          "zh": "我觉得您不用它讲得更好。”"
+        }
+      ]
+    ],
+    "forms": {
+      "geht": "in Rente gehen",
+      "rente": "in Rente gehen",
+      "rede": "eine Rede halten",
+      "legt": "Wert legen",
+      "wert": "Wert legen",
+      "wort": "Wort halten",
+      "worte": "in Worte fassen",
+      "fassen": "in Worte fassen",
+      "gerät": "in Panik geraten",
+      "panik": "in Panik geraten",
+      "flucht": "die Flucht ergreifen",
+      "ergreifen": "die Flucht ergreifen",
+      "stich": "im Stich lassen",
+      "lassen": "im Stich lassen",
+      "ergreift": "die Initiative ergreifen",
+      "initiative": "die Initiative ergreifen",
+      "lage": "in der Lage sein",
+      "behält": "im Auge behalten",
+      "auge": "im Auge behalten",
+      "meinung": "der Meinung sein"
+    }
+  }
+]

@@ -1,0 +1,653 @@
+[
+  {
+    "id": "de-work-der-obstkorb",
+    "language": "de",
+    "dict": "german-work",
+    "from": "die Stellenanzeige",
+    "to": "zuverlässig",
+    "title": "Der Obstkorb",
+    "titleZh": "水果篮",
+    "words": {
+      "die Arbeitssuche": "找工作（无复数）",
+      "die Stellenanzeige": "招聘启事，招工广告（复数 -n）",
+      "ab sofort": "即日起，马上就可以开始",
+      "die Teilzeit": "非全日制（工作）（无复数）",
+      "die Stelle": "职位；位置（复数 -n）",
+      "unbefristet": "（合同等）无固定期限的，长期的",
+      "die Berufserfahrung": "工作经验（复数 -en）",
+      "wünschenswert": "值得期望的，理想的",
+      "die Voraussetzung": "前提，条件（复数 -en）",
+      "flache Hierarchien": "层级少，上下级之间沟通直接（招聘启事用语；复数）",
+      "der Obstkorb": "水果篮（办公室里的免费水果，招聘启事常拿它当福利写）（复数 -e，元音变音）",
+      "das Anschreiben": "求职信（附在简历前的一页信）；（公文的）附信（复数同形）",
+      "der Lebenslauf": "简历（复数 -e，元音变音）",
+      "das Bewerbungsportal": "（公司的）网上求职系统（复数 -e）",
+      "hochladen": "上传（可分；现在时 a 变 ä）",
+      "das Bewerbungsfoto": "（贴在简历上的）求职照，在德国不强制（复数 -s）",
+      "die Bewerbung": "申请，求职信（复数 -en）",
+      "die Eingangsbestätigung": "收件确认，证明材料已收到，不代表批准（复数 -en）",
+      "das Vorstellungsgespräch": "面试（复数 -e）",
+      "der Personaler": "人事，HR（口语；复数同形；女性 -in）",
+      "die Lücke": "空隙，空白，漏洞（复数 -n）",
+      "ehrenamtlich": "义务的，志愿的（做公益，不拿工资）",
+      "die Schwäche": "弱点；虚弱（复数 -n）",
+      "zuverlässig": "可靠的"
+    },
+    "text": [
+      [
+        {
+          "en": "Nach vier Monaten Arbeitssuche findet Mei endlich eine passende Stellenanzeige.",
+          "zh": "找了四个月工作，小梅终于看到一则合适的招聘启事。"
+        },
+        {
+          "en": "Eine kleine Firma in Köln sucht ab sofort jemanden in Teilzeit.",
+          "zh": "科隆的一家小公司要招一名非全日制员工，即日起上岗。"
+        },
+        {
+          "en": "Die Stelle ist unbefristet, und Berufserfahrung ist wünschenswert, aber keine Voraussetzung.",
+          "zh": "这个职位是长期的，有工作经验最好，但不是硬性条件。"
+        },
+        {
+          "en": "Außerdem verspricht die Firma flache Hierarchien und täglich einen frischen Obstkorb.",
+          "zh": "公司还承诺层级少、沟通直接，每天有一篮新鲜水果。"
+        }
+      ],
+      [
+        {
+          "en": "Am selben Abend schreibt Mei das Anschreiben und ergänzt ihren Lebenslauf.",
+          "zh": "当天晚上，小梅就写好求职信，把简历也补充完整。"
+        },
+        {
+          "en": "Im Bewerbungsportal kann sie alles hochladen, nur ihr Bewerbungsfoto ist zu groß.",
+          "zh": "在网上求职系统里，材料都能上传，只有求职照太大了。"
+        },
+        {
+          "en": "Also schickt sie die Bewerbung ohne Bild ab und bekommt sofort eine Eingangsbestätigung.",
+          "zh": "于是她没放照片就把申请发了出去，马上收到了收件确认。"
+        },
+        {
+          "en": "Zwei Wochen später ist das Vorstellungsgespräch.",
+          "zh": "两周后，面试的日子到了。"
+        }
+      ],
+      [
+        {
+          "en": "Der Personaler fragt zuerst nach einer Lücke von einem Jahr.",
+          "zh": "人事先问起她简历上空着的那一年。"
+        },
+        {
+          "en": "\"In dem Jahr habe ich ehrenamtlich in einem Tierheim gearbeitet\", erklärt Mei.",
+          "zh": "“那一年我在一家动物收容所做志愿者。”小梅解释说。"
+        },
+        {
+          "en": "\"Und was ist Ihre größte Schwäche?\"",
+          "zh": "“那您最大的缺点是什么？”"
+        },
+        {
+          "en": "\"Ich bin manchmal ungeduldig, aber sehr zuverlässig.\"",
+          "zh": "“我有时候没什么耐心，不过我非常可靠。”"
+        }
+      ],
+      [
+        {
+          "en": "Zum Schluss fragt Mei nach dem Obstkorb.",
+          "zh": "最后，小梅问起了水果篮。"
+        },
+        {
+          "en": "Der Personaler wird rot und legt eine halbe Banane auf den Tisch.",
+          "zh": "人事脸红了，把半根香蕉放到桌上。"
+        },
+        {
+          "en": "\"Den gibt es\", sagt er, \"aber heute war ich leider schneller.\"",
+          "zh": "“有是有，”他说，“可惜今天我下手太快了。”"
+        }
+      ]
+    ],
+    "forms": {
+      "arbeitssuche": "die Arbeitssuche",
+      "stellenanzeige": "die Stellenanzeige",
+      "sofort": "ab sofort",
+      "teilzeit": "die Teilzeit",
+      "stelle": "die Stelle",
+      "unbefristet": "unbefristet",
+      "berufserfahrung": "die Berufserfahrung",
+      "wünschenswert": "wünschenswert",
+      "voraussetzung": "die Voraussetzung",
+      "flache": "flache Hierarchien",
+      "hierarchien": "flache Hierarchien",
+      "obstkorb": "der Obstkorb",
+      "anschreiben": "das Anschreiben",
+      "lebenslauf": "der Lebenslauf",
+      "bewerbungsportal": "das Bewerbungsportal",
+      "hochladen": "hochladen",
+      "bewerbungsfoto": "das Bewerbungsfoto",
+      "bewerbung": "die Bewerbung",
+      "eingangsbestätigung": "die Eingangsbestätigung",
+      "vorstellungsgespräch": "das Vorstellungsgespräch",
+      "personaler": "der Personaler",
+      "lücke": "die Lücke",
+      "ehrenamtlich": "ehrenamtlich",
+      "schwäche": "die Schwäche",
+      "zuverlässig": "zuverlässig"
+    }
+  },
+  {
+    "id": "de-work-das-fleissige-wochenende",
+    "language": "de",
+    "dict": "german-work",
+    "from": "das Empfehlungsschreiben",
+    "to": "das Großraumbüro",
+    "title": "Das fleißige Wochenende",
+    "titleZh": "勤快的周末",
+    "words": {
+      "die Zusage": "录用通知；答应，同意（复数 -n）",
+      "das Familienunternehmen": "家族企业（复数同形）",
+      "der Arbeitsvertrag": "劳动合同（复数 -e，元音变音）",
+      "das Gehalt": "工资（复数 -er，元音变音）",
+      "der Arbeitgeber": "雇主（复数同形；女性 -in）",
+      "die Probezeit": "试用期，一般最长六个月，期间双方都可以很快解约（复数 -en）",
+      "der Empfang": "前台；接待；（信号）接收（复数 -e，元音变音）",
+      "der Mitarbeiterausweis": "工牌，员工证（复数 -e）",
+      "der Teamleiter": "组长，团队负责人（复数同形；女性 -in）",
+      "das Großraumbüro": "开放式大办公室（很多人坐一间）（复数 -s）",
+      "der Arbeitsplatz": "办公的位置，工位；工作岗位（复数 -e，元音变音）",
+      "die Einarbeitung": "入职培训，熟悉新工作的阶段（一般不用复数）",
+      "die Gleitzeit": "弹性工作时间，上下班时间可以自己定（一般不用复数）",
+      "die Kernarbeitszeit": "核心工作时间，弹性工作制下全体都要在岗的时段（复数 -en）",
+      "die Unterweisung": "安全培训，安全交底（上岗前和之后定期要参加并签字；复数 -en）",
+      "die Personalabteilung": "人事部（复数 -en）",
+      "das Arbeitszeitkonto": "工时账户，记录多做或少做了几小时（复数 -o 变 -en）",
+      "die Überstunde": "加班（时间）（复数 -n）",
+      "einstempeln": "上班打卡（可分）",
+      "ausstempeln": "下班打卡（可分）",
+      "die Zeiterfassung": "考勤，工时登记（一般不用复数）",
+      "die Abteilung": "部门（复数 -en）",
+      "engagiert": "积极投入的，热心的",
+      "der Arbeitnehmer": "雇员（复数同形；女性 -in）",
+      "der Bonus": "奖金，业绩奖（复数 -us 变 -i，或 -se）"
+    },
+    "text": [
+      [
+        {
+          "en": "Im März bekam Tarek die Zusage von einem Familienunternehmen.",
+          "zh": "三月份，塔雷克收到一家家族企业的录用通知。"
+        },
+        {
+          "en": "Den Arbeitsvertrag unterschrieb er am selben Tag.",
+          "zh": "当天他就签了劳动合同。"
+        },
+        {
+          "en": "Das Gehalt war besser als bei seinem alten Arbeitgeber, und die Probezeit dauerte sechs Monate.",
+          "zh": "工资比原来的单位高，试用期六个月。"
+        },
+        {
+          "en": "Sein erster Tag war ein Freitag, und am Empfang lag schon sein Mitarbeiterausweis.",
+          "zh": "他第一天上班是个星期五，前台已经放着他的工牌了。"
+        }
+      ],
+      [
+        {
+          "en": "Sein Teamleiter, Herr Vogt, zeigte ihm das Großraumbüro und seinen Arbeitsplatz.",
+          "zh": "组长福格特先生带他看了开放式大办公室和他的工位。"
+        },
+        {
+          "en": "\"Für die Einarbeitung haben Sie sechs Wochen Zeit\", sagte er.",
+          "zh": "“您有六周时间熟悉工作。”他说。"
+        },
+        {
+          "en": "\"Wir haben Gleitzeit, nur die Kernarbeitszeit von zehn bis drei ist fest.\"",
+          "zh": "“我们上下班时间有弹性，只有十点到三点的核心时间是固定的。”"
+        },
+        {
+          "en": "Am Nachmittag gab es noch eine Unterweisung, und um fünf ging Tarek nach Hause.",
+          "zh": "下午还有一场安全培训，五点钟，塔雷克回家了。"
+        }
+      ],
+      [
+        {
+          "en": "Am Montag rief eine Frau aus der Personalabteilung an.",
+          "zh": "星期一，人事部的一位女士打来电话。"
+        },
+        {
+          "en": "\"Auf Ihrem Arbeitszeitkonto stehen über sechzig Überstunden, haben Sie durchgearbeitet?\"",
+          "zh": "“您的工时账户上有六十多个小时的加班，您是一直没停过吗？”"
+        },
+        {
+          "en": "Tarek wurde rot, denn er hatte am Freitag zwar eingestempelt, aber nicht ausgestempelt.",
+          "zh": "塔雷克脸红了，因为星期五他只打了上班卡，没打下班卡。"
+        }
+      ],
+      [
+        {
+          "en": "Die Frau korrigierte die Zeiterfassung, und die ganze Abteilung lachte.",
+          "zh": "那位女士改好了考勤记录，整个部门都笑了。"
+        },
+        {
+          "en": "\"So engagiert war hier noch kein Arbeitnehmer\", sagte Herr Vogt.",
+          "zh": "“我们这儿还没有哪个员工这么卖力呢。”福格特先生说。"
+        },
+        {
+          "en": "\"Einen Bonus bekommen Sie dafür aber nicht.\"",
+          "zh": "“不过，奖金可没有。”"
+        }
+      ]
+    ],
+    "forms": {
+      "zusage": "die Zusage",
+      "familienunternehmen": "das Familienunternehmen",
+      "arbeitsvertrag": "der Arbeitsvertrag",
+      "gehalt": "das Gehalt",
+      "arbeitgeber": "der Arbeitgeber",
+      "probezeit": "die Probezeit",
+      "empfang": "der Empfang",
+      "mitarbeiterausweis": "der Mitarbeiterausweis",
+      "teamleiter": "der Teamleiter",
+      "großraumbüro": "das Großraumbüro",
+      "arbeitsplatz": "der Arbeitsplatz",
+      "einarbeitung": "die Einarbeitung",
+      "gleitzeit": "die Gleitzeit",
+      "kernarbeitszeit": "die Kernarbeitszeit",
+      "unterweisung": "die Unterweisung",
+      "personalabteilung": "die Personalabteilung",
+      "arbeitszeitkonto": "das Arbeitszeitkonto",
+      "überstunden": "die Überstunde",
+      "eingestempelt": "einstempeln",
+      "ausgestempelt": "ausstempeln",
+      "zeiterfassung": "die Zeiterfassung",
+      "abteilung": "die Abteilung",
+      "engagiert": "engagiert",
+      "arbeitnehmer": "der Arbeitnehmer",
+      "bonus": "der Bonus"
+    }
+  },
+  {
+    "id": "de-work-kuchen-an-alle",
+    "language": "de",
+    "dict": "german-work",
+    "from": "der Ersthelfer",
+    "to": "die Folie",
+    "title": "Kuchen an alle",
+    "titleZh": "发给所有人的蛋糕邮件",
+    "words": {
+      "die Besprechung": "会议，讨论（复数 -en）",
+      "die Folie": "（演示文稿的）一页幻灯片；保鲜膜，薄膜（复数 -n）",
+      "der Drucker": "打印机（复数同形）",
+      "der Papierstau": "（打印机、复印机）卡纸（复数 -s 或 -e）",
+      "die Büroklammer": "回形针（复数 -n）",
+      "der Beamer": "投影仪（复数同形）",
+      "der Firmenlaptop": "公司配的笔记本电脑（复数 -s）",
+      "abstürzen": "（电脑、软件）死机，崩溃；坠落（可分；完成时用 sein）",
+      "der Neustart": "（电脑的）重启；重新开始（复数 -s）",
+      "das Benutzerkonto": "用户账户（复数 -o 变 -en）",
+      "sperren": "锁定，冻结（账户、屏幕）；封锁（道路）",
+      "die IT-Abteilung": "（公司的）技术支持部，电脑和网络有问题找他们（复数 -en）",
+      "die Warteschleife": "（打热线时听音乐的）电话排队等候（复数 -n）",
+      "rangehen": "接（电话）（可分；完成时用 sein；口语）",
+      "am Apparat bleiben": "（打电话时）别挂断，稍等",
+      "zurücksetzen": "重置（密码、设备）；往后放，（车）往后倒（可分）",
+      "das Passwort": "密码（复数 -er，元音变音）",
+      "der Betreff": "（信、邮件的）主题行（复数 -e）",
+      "versehentlich": "不小心，误（做）；误做的，无意的",
+      "der Verteiler": "邮件群发名单；分发的人（复数同形）",
+      "die Rundmail": "群发邮件（复数 -s）",
+      "das Homeoffice": "在家办公，居家办公（复数 -s）",
+      "der Posteingang": "收件箱；收到的信件（复数 -e，元音变音）",
+      "der Klebezettel": "便利贴（复数同形）",
+      "die Rückmeldung": "反馈，回复；（大学每学期的）续注册（复数 -en）"
+    },
+    "text": [
+      [
+        {
+          "en": "Vor der Besprechung um elf wollte Nora noch schnell ihre Folien ausdrucken.",
+          "zh": "十一点开会，诺拉想赶在会前把幻灯片打印出来。"
+        },
+        {
+          "en": "Doch der Drucker meldete einen Papierstau, und schuld war eine kleine Büroklammer.",
+          "zh": "可是打印机提示卡纸，罪魁祸首是一枚小小的回形针。"
+        },
+        {
+          "en": "\"Dann nehme ich eben den Beamer\", dachte sie und öffnete ihren Firmenlaptop.",
+          "zh": "“那就用投影仪吧。”她想着，打开了公司的笔记本电脑。"
+        },
+        {
+          "en": "Der stürzte sofort ab, und nach dem Neustart war ihr Benutzerkonto gesperrt.",
+          "zh": "电脑马上就死机了，重启之后，她的用户账户又被锁了。"
+        }
+      ],
+      [
+        {
+          "en": "Nora rief die IT-Abteilung an und landete in der Warteschleife.",
+          "zh": "诺拉给技术支持部打电话，结果只能听着音乐排队等。"
+        },
+        {
+          "en": "Nach zehn Minuten ging endlich ein Kollege ran.",
+          "zh": "十分钟后，终于有个同事接了电话。"
+        },
+        {
+          "en": "\"Bleiben Sie bitte am Apparat, ich setze Ihr Passwort zurück\", sagte er.",
+          "zh": "“请别挂断，我给您重置密码。”他说。"
+        }
+      ],
+      [
+        {
+          "en": "Erleichtert schrieb Nora ihrer Kollegin Eva eine kurze Mail.",
+          "zh": "诺拉松了口气，给同事埃娃写了封短邮件。"
+        },
+        {
+          "en": "\"Kein Drucker, kein Frühstück, ich brauche Kuchen!\", stand im Betreff.",
+          "zh": "主题行里写着：“没打印机，没早饭，我要吃蛋糕！”"
+        },
+        {
+          "en": "Versehentlich wählte sie aber den großen Verteiler, und so wurde daraus eine Rundmail.",
+          "zh": "可她不小心选了那个大的群发名单，这封信就成了群发邮件。"
+        },
+        {
+          "en": "Sogar Kollegen im Homeoffice antworteten, und ihr Posteingang war in Minuten voll.",
+          "zh": "连在家办公的同事都回了信，几分钟她的收件箱就满了。"
+        }
+      ],
+      [
+        {
+          "en": "Um elf betrat Nora mit rotem Kopf den Raum.",
+          "zh": "十一点，诺拉红着脸走进会议室。"
+        },
+        {
+          "en": "Neben dem Beamer stand ein großer Schokoladenkuchen mit einem Klebezettel.",
+          "zh": "投影仪旁边放着一个大巧克力蛋糕，上面贴着一张便利贴。"
+        },
+        {
+          "en": "Darauf stand: \"Unsere Rückmeldung zu Ihrer Mail. Guten Appetit!\"",
+          "zh": "上面写着：“这是我们对您邮件的回复。祝您好胃口！”"
+        }
+      ]
+    ],
+    "forms": {
+      "besprechung": "die Besprechung",
+      "folien": "die Folie",
+      "drucker": "der Drucker",
+      "papierstau": "der Papierstau",
+      "büroklammer": "die Büroklammer",
+      "beamer": "der Beamer",
+      "firmenlaptop": "der Firmenlaptop",
+      "stürzte": "abstürzen",
+      "neustart": "der Neustart",
+      "benutzerkonto": "das Benutzerkonto",
+      "gesperrt": "sperren",
+      "it-abteilung": "die IT-Abteilung",
+      "warteschleife": "die Warteschleife",
+      "ging": "rangehen",
+      "ran": "rangehen",
+      "bleiben": "am Apparat bleiben",
+      "apparat": "am Apparat bleiben",
+      "setze": "zurücksetzen",
+      "passwort": "das Passwort",
+      "zurück": "zurücksetzen",
+      "betreff": "der Betreff",
+      "versehentlich": "versehentlich",
+      "verteiler": "der Verteiler",
+      "rundmail": "die Rundmail",
+      "homeoffice": "das Homeoffice",
+      "posteingang": "der Posteingang",
+      "klebezettel": "der Klebezettel",
+      "rückmeldung": "die Rückmeldung"
+    }
+  },
+  {
+    "id": "de-work-der-brueckentag",
+    "language": "de",
+    "dict": "german-work",
+    "from": "buchstabieren",
+    "to": "der Betriebsurlaub",
+    "title": "Der Brückentag",
+    "titleZh": "夹心工作日",
+    "words": {
+      "der Projektleiter": "项目经理，项目负责人（复数同形；女性 -in）",
+      "der Zeitplan": "时间表，进度安排（复数 -e，元音变音）",
+      "der Rückstand": "落后（的距离、分数）；拖欠，积压（复数 -e，元音变音）",
+      "die Abnahme": "（工程、软件的）验收；减少；购买（复数 -n）",
+      "der Puffer": "（时间、预算上的）余量，缓冲（复数同形）",
+      "die Aufgabenverteilung": "任务分工（复数 -en）",
+      "übernehmen": "接手，承担（现在时 e 变 i，去掉 h，写两个 m）",
+      "die Testphase": "测试阶段（复数 -n）",
+      "die Präsentation": "演示报告；展示（复数 -en）",
+      "der Auftraggeber": "委托方，客户，甲方（复数同形；女性 -in）",
+      "überarbeiten": "修改，修订；（sich）劳累过度（不可分）",
+      "die Checkliste": "核对清单（复数 -n）",
+      "kümmern": "（与 sich um 连用）照顾，关心",
+      "an einem Strang ziehen": "齐心协力，劲往一处使",
+      "die Frist": "期限（复数 -en）",
+      "einhalten": "遵守（可分；现在时 a 变 ä）",
+      "der Einwand": "异议，反对意见（复数 -e，元音变音）",
+      "der Beschluss": "决议，决定（复数 -e，元音变音）",
+      "einstimmig": "全票一致的",
+      "bearbeiten": "处理；修改",
+      "der Urlaubsantrag": "休假申请（复数 -e，元音变音）",
+      "der Brückentag": "（节日和周末之间的）夹心工作日，请一天假就能连休（复数 -e）",
+      "die Urlaubsvertretung": "休假期间代班（的人）（复数 -en）",
+      "der Betriebsurlaub": "（公司、店铺）集体放假，全员休假停业（复数 -e）",
+      "verschieben": "推迟，改期",
+      "genehmigen": "批准，许可"
+    },
+    "text": [
+      [
+        {
+          "en": "Als Projektleiter wollte Ben am Montag nur kurz den Zeitplan besprechen.",
+          "zh": "本是项目负责人，星期一他只想简单说说进度安排。"
+        },
+        {
+          "en": "\"Wir haben zwei Wochen Rückstand, und vor der Abnahme gibt es keinen Puffer mehr\", sagte er.",
+          "zh": "“我们落后了两周，验收之前已经没有余量了。”他说。"
+        },
+        {
+          "en": "Deshalb brauchte das Team schnell eine neue Aufgabenverteilung.",
+          "zh": "所以团队得赶快重新分工。"
+        }
+      ],
+      [
+        {
+          "en": "Olga übernahm die Testphase, und Murat sollte die Präsentation für den Auftraggeber überarbeiten.",
+          "zh": "奥尔加接手测试阶段，穆拉特负责修改给客户看的演示报告。"
+        },
+        {
+          "en": "Um die Checkliste kümmerte sich Ben selbst.",
+          "zh": "核对清单由本自己来弄。"
+        },
+        {
+          "en": "\"Wenn wir an einem Strang ziehen, können wir die Frist noch einhalten\", meinte er.",
+          "zh": "“只要大家劲往一处使，还是能按期完成的。”他说。"
+        },
+        {
+          "en": "Niemand hatte einen Einwand, und der Beschluss war einstimmig.",
+          "zh": "没有人提出异议，决定全票通过。"
+        }
+      ],
+      [
+        {
+          "en": "Eine Stunde später bearbeitete Ben die Urlaubsanträge.",
+          "zh": "一个小时后，本开始处理休假申请。"
+        },
+        {
+          "en": "Das ganze Team wollte am Brückentag freihaben, genau am Tag der Abnahme.",
+          "zh": "整个团队都想在那个夹心工作日休息，偏偏就是验收那天。"
+        },
+        {
+          "en": "Und alle hatten dieselbe Urlaubsvertretung eingetragen, nämlich ihn.",
+          "zh": "而且大家填的代班人都是同一个，就是他。"
+        }
+      ],
+      [
+        {
+          "en": "Ben wollte schon alles ablehnen, da kam eine Mail vom Auftraggeber.",
+          "zh": "本正想全部驳回，这时客户发来一封邮件。"
+        },
+        {
+          "en": "\"Wir haben an dem Tag Betriebsurlaub und müssen die Abnahme leider verschieben.\"",
+          "zh": "“那天我们公司集体放假，很抱歉，验收得改期。”"
+        },
+        {
+          "en": "Zufrieden genehmigte Ben alle Anträge und schrieb danach seinen eigenen.",
+          "zh": "本心满意足地批准了所有申请，然后给自己也写了一份。"
+        }
+      ]
+    ],
+    "forms": {
+      "projektleiter": "der Projektleiter",
+      "zeitplan": "der Zeitplan",
+      "rückstand": "der Rückstand",
+      "abnahme": "die Abnahme",
+      "puffer": "der Puffer",
+      "aufgabenverteilung": "die Aufgabenverteilung",
+      "übernahm": "übernehmen",
+      "testphase": "die Testphase",
+      "präsentation": "die Präsentation",
+      "auftraggeber": "der Auftraggeber",
+      "überarbeiten": "überarbeiten",
+      "checkliste": "die Checkliste",
+      "kümmerte": "kümmern",
+      "strang": "an einem Strang ziehen",
+      "ziehen": "an einem Strang ziehen",
+      "frist": "die Frist",
+      "einhalten": "einhalten",
+      "einwand": "der Einwand",
+      "beschluss": "der Beschluss",
+      "einstimmig": "einstimmig",
+      "bearbeitete": "bearbeiten",
+      "urlaubsanträge": "der Urlaubsantrag",
+      "brückentag": "der Brückentag",
+      "urlaubsvertretung": "die Urlaubsvertretung",
+      "betriebsurlaub": "der Betriebsurlaub",
+      "verschieben": "verschieben",
+      "genehmigte": "genehmigen"
+    }
+  },
+  {
+    "id": "de-work-der-falsche-abschied",
+    "language": "de",
+    "dict": "german-work",
+    "from": "entlasten",
+    "to": "der Ausstand",
+    "title": "Der falsche Abschied",
+    "titleZh": "一场误会的欢送",
+    "words": {
+      "die Kaffeeküche": "茶水间（复数 -n）",
+      "der Flurfunk": "小道消息，同事间私下传的话（口语、幽默；无复数）",
+      "kündigen": "辞职；解约（+D/+A）",
+      "der Ausstand": "离职时请同事吃喝的告别小聚；罢工（复数 -e，元音变音）",
+      "loben": "表扬",
+      "das Feedback": "反馈意见（复数 -s）",
+      "konstruktiv": "建设性的",
+      "der Betriebsausflug": "公司集体出游，团建（复数 -e，元音变音）",
+      "die Weihnachtsfeier": "圣诞聚会，公司、学校十二月办的年终聚餐（复数 -n）",
+      "die Mittagspause": "午休，吃午饭的时间（复数 -n）",
+      "die Kantine": "（单位）食堂（复数 -n）",
+      "die Beförderung": "升职，提拔；运送（复数 -en）",
+      "die Gehaltserhöhung": "加薪，涨工资（复数 -en）",
+      "zusammenlegen": "凑钱，一起出钱（für +A）；叠好；合并（可分）",
+      "der Feierabend": "下班（时间）（复数 -e）",
+      "die Verabschiedung": "告别，欢送；（法律的）通过（复数 -en）",
+      "das Dienstjubiläum": "入职周年纪念（多指满十年、二十五年等）（复数 -um 变 -en）",
+      "das Missverständnis": "误解，误会（复数 -se）",
+      "die Dienstreise": "出差（复数 -n）",
+      "siezen": "用“您”称呼",
+      "das Du anbieten": "提议互相不再用“您”称呼，一般由年长者或上级先提出",
+      "das Betriebsklima": "公司里的气氛，同事关系（复数 -s；一般不用复数）",
+      "die Kündigung": "解雇，辞职；解约（复数 -en）"
+    },
+    "text": [
+      [
+        {
+          "en": "Am Montag erzählte Ayse in der Kaffeeküche, was sie über den Flurfunk gehört hatte.",
+          "zh": "星期一，艾谢在茶水间说起她听来的小道消息。"
+        },
+        {
+          "en": "\"Herr Brandt hat gekündigt, am Freitag gibt er seinen Ausstand.\"",
+          "zh": "“布兰特先生辞职了，星期五请大家吃散伙饭。”"
+        },
+        {
+          "en": "Alle waren traurig, denn er lobte gern, und sein Feedback war konstruktiv.",
+          "zh": "大家都很难过，因为他爱夸人，提的意见也很有建设性。"
+        },
+        {
+          "en": "Auch Betriebsausflug und Weihnachtsfeier organisierte immer er.",
+          "zh": "团建和圣诞聚会也总是他张罗。"
+        }
+      ],
+      [
+        {
+          "en": "In der Mittagspause suchten die Kollegen in der Kantine nach Gründen.",
+          "zh": "午休时，同事们在食堂里猜原因。"
+        },
+        {
+          "en": "\"Er wartet seit Jahren auf eine Beförderung\", sagte Paul.",
+          "zh": "“他等升职都等了好几年了。”保罗说。"
+        },
+        {
+          "en": "\"Oder auf eine Gehaltserhöhung\", meinte Ayse.",
+          "zh": "“要不就是在等涨工资。”艾谢说。"
+        },
+        {
+          "en": "Schließlich legten alle für einen Koffer zusammen.",
+          "zh": "最后，大家凑钱买了一个行李箱。"
+        }
+      ],
+      [
+        {
+          "en": "Am Freitag kam Herr Brandt kurz vor Feierabend mit drei Kuchen.",
+          "zh": "星期五快下班时，布兰特先生带着三个蛋糕来了。"
+        },
+        {
+          "en": "Ayse hielt zur Verabschiedung eine Rede und gab ihm den Koffer.",
+          "zh": "艾谢讲了一番欢送的话，把行李箱送给了他。"
+        },
+        {
+          "en": "\"Aber ich gehe doch nicht, ich feiere mein Dienstjubiläum!\", rief er.",
+          "zh": "“可我没要走啊，我是来庆祝入职周年的！”他喊道。"
+        }
+      ],
+      [
+        {
+          "en": "Über das Missverständnis lachte er am lautesten.",
+          "zh": "对这个误会，笑得最响的就是他。"
+        },
+        {
+          "en": "\"Den Koffer nehme ich auf meine nächste Dienstreise mit\", versprach er.",
+          "zh": "“下次出差，我就带这个箱子。”他保证说。"
+        },
+        {
+          "en": "Bisher hatten sich alle gesiezt, doch nun bot er ihnen das Du an.",
+          "zh": "以前大家一直互相称“您”，现在他提议以后都用“你”。"
+        },
+        {
+          "en": "Das Betriebsklima war nie besser als nach dieser falschen Kündigung.",
+          "zh": "公司里的气氛，从来没有比这场假辞职之后更好过。"
+        }
+      ]
+    ],
+    "forms": {
+      "kaffeeküche": "die Kaffeeküche",
+      "flurfunk": "der Flurfunk",
+      "gekündigt": "kündigen",
+      "ausstand": "der Ausstand",
+      "lobte": "loben",
+      "feedback": "das Feedback",
+      "konstruktiv": "konstruktiv",
+      "betriebsausflug": "der Betriebsausflug",
+      "weihnachtsfeier": "die Weihnachtsfeier",
+      "mittagspause": "die Mittagspause",
+      "kantine": "die Kantine",
+      "beförderung": "die Beförderung",
+      "gehaltserhöhung": "die Gehaltserhöhung",
+      "legten": "zusammenlegen",
+      "zusammen": "zusammenlegen",
+      "feierabend": "der Feierabend",
+      "verabschiedung": "die Verabschiedung",
+      "dienstjubiläum": "das Dienstjubiläum",
+      "missverständnis": "das Missverständnis",
+      "dienstreise": "die Dienstreise",
+      "gesiezt": "siezen",
+      "bot": "das Du anbieten",
+      "betriebsklima": "das Betriebsklima",
+      "kündigung": "die Kündigung"
+    }
+  }
+]

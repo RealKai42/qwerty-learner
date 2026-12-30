@@ -1,0 +1,2762 @@
+[
+  {
+    "name": "die Stellenanzeige",
+    "trans": [
+      "名. 招聘启事，招工广告（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Stellenangebot",
+    "trans": [
+      "名. 招聘信息，空缺职位（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Stelle",
+    "trans": [
+      "名. 职位；位置（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Jobbörse",
+    "trans": [
+      "名. 招聘网站，求职平台（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Arbeitssuche",
+    "trans": [
+      "名. 找工作（无复数）"
+    ]
+  },
+  {
+    "name": "arbeitssuchend",
+    "trans": [
+      "形. 正在找工作的；合同到期前三个月就要去登记这一身份"
+    ]
+  },
+  {
+    "name": "ausschreiben",
+    "trans": [
+      "动. 公开招聘（职位）；公开招标；把（词、数字）写全（可分）"
+    ]
+  },
+  {
+    "name": "der Personalvermittler",
+    "trans": [
+      "名. 职业中介，帮公司找员工的人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Headhunter",
+    "trans": [
+      "名. 猎头（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Zeitarbeit",
+    "trans": [
+      "名. 劳务派遣，由派遣公司雇用、派到别的公司上班的形式（无复数）"
+    ]
+  },
+  {
+    "name": "die Zeitarbeitsfirma",
+    "trans": [
+      "名. 劳务派遣公司（复数 -a 变 -en）"
+    ]
+  },
+  {
+    "name": "das Praktikum",
+    "trans": [
+      "名. 实习（复数 -um 变 -a）"
+    ]
+  },
+  {
+    "name": "das Pflichtpraktikum",
+    "trans": [
+      "名. 必修实习，学校培养方案里规定要做的，不适用最低工资（复数 -um 变 -a）"
+    ]
+  },
+  {
+    "name": "der Werkstudent",
+    "trans": [
+      "名. 在公司做兼职的在校生，学期中每周最多二十小时（第二、三、四格加 -en；复数 -en；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Nebenjob",
+    "trans": [
+      "名. 副业，课余或主业之外的兼职（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Minijob",
+    "trans": [
+      "名. 小额兼职，月收入不超过规定上限、自己基本不用交税和社保的工作（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Festanstellung",
+    "trans": [
+      "名. 正式聘用，正式员工的职位（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Vollzeit",
+    "trans": [
+      "名. 全日制（工作）（无复数）"
+    ]
+  },
+  {
+    "name": "die Teilzeit",
+    "trans": [
+      "名. 非全日制（工作）（无复数）"
+    ]
+  },
+  {
+    "name": "die Jobmesse",
+    "trans": [
+      "名. 招聘会（复数 -n）"
+    ]
+  },
+  {
+    "name": "unbefristet",
+    "trans": [
+      "形. （合同等）无固定期限的，长期的"
+    ]
+  },
+  {
+    "name": "die Voraussetzung",
+    "trans": [
+      "名. 前提，条件（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Berufserfahrung",
+    "trans": [
+      "名. 工作经验（复数 -en）"
+    ]
+  },
+  {
+    "name": "wünschenswert",
+    "trans": [
+      "形. 值得期望的，理想的"
+    ]
+  },
+  {
+    "name": "ab sofort",
+    "trans": [
+      "短. 即日起，马上就可以开始"
+    ]
+  },
+  {
+    "name": "der Obstkorb",
+    "trans": [
+      "名. 水果篮（办公室里的免费水果，招聘启事常拿它当福利写）（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "flache Hierarchien",
+    "trans": [
+      "短. 层级少，上下级之间沟通直接（招聘启事用语；复数）"
+    ]
+  },
+  {
+    "name": "die Bewerbung",
+    "trans": [
+      "名. 申请，求职信（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Anschreiben",
+    "trans": [
+      "名. 求职信（附在简历前的一页信）；（公文的）附信（复数同形）"
+    ]
+  },
+  {
+    "name": "der Lebenslauf",
+    "trans": [
+      "名. 简历（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Bewerbungsfoto",
+    "trans": [
+      "名. （贴在简历上的）求职照，在德国不强制（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Lücke",
+    "trans": [
+      "名. 空隙，空白，漏洞（复数 -n）"
+    ]
+  },
+  {
+    "name": "ehrenamtlich",
+    "trans": [
+      "形. 义务的，志愿的（做公益，不拿工资）"
+    ]
+  },
+  {
+    "name": "das Bewerbungsportal",
+    "trans": [
+      "名. （公司的）网上求职系统（复数 -e）"
+    ]
+  },
+  {
+    "name": "hochladen",
+    "trans": [
+      "动. 上传（可分；现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "die Eingangsbestätigung",
+    "trans": [
+      "名. 收件确认，证明材料已收到，不代表批准（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Vorstellungsgespräch",
+    "trans": [
+      "名. 面试（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Personaler",
+    "trans": [
+      "名. 人事，HR（口语；复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Schwäche",
+    "trans": [
+      "名. 弱点；虚弱（复数 -n）"
+    ]
+  },
+  {
+    "name": "zuverlässig",
+    "trans": [
+      "形. 可靠的"
+    ]
+  },
+  {
+    "name": "befristet",
+    "trans": [
+      "形. （合同等）有期限的，定期的"
+    ]
+  },
+  {
+    "name": "das Anforderungsprofil",
+    "trans": [
+      "名. 岗位要求（启事里列出的应聘者应具备的条件）（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Berufseinsteiger",
+    "trans": [
+      "名. 职场新人，刚毕业参加工作的人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Quereinsteiger",
+    "trans": [
+      "名. 转行的人，没有本行学历、从别的行业转来的人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Hochschulabsolvent",
+    "trans": [
+      "名. 高校毕业生（第二、三、四格加 -en；复数 -en；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Trainee",
+    "trans": [
+      "名. 管理培训生，毕业生进公司后在各部门轮岗的人（复数 -s）"
+    ]
+  },
+  {
+    "name": "abgeschlossen",
+    "trans": [
+      "形. （学业、培训）已完成的，已毕业的；锁着的"
+    ]
+  },
+  {
+    "name": "einschlägig",
+    "trans": [
+      "形. 与本行直接相关的，对口的"
+    ]
+  },
+  {
+    "name": "fundiert",
+    "trans": [
+      "形. 有充分根据的，扎实的"
+    ]
+  },
+  {
+    "name": "von Vorteil",
+    "trans": [
+      "短. （启事里的加分项）有更好，有优势"
+    ]
+  },
+  {
+    "name": "verhandlungssicher",
+    "trans": [
+      "形. （外语）熟练到能用来谈判的，商务流利的"
+    ]
+  },
+  {
+    "name": "fließend",
+    "trans": [
+      "形. 流利的；流动的"
+    ]
+  },
+  {
+    "name": "die Sprachkenntnisse",
+    "trans": [
+      "名. 语言能力，外语水平（只用复数）"
+    ]
+  },
+  {
+    "name": "die Reisebereitschaft",
+    "trans": [
+      "名. 愿意出差（招聘要求里的说法）（无复数）"
+    ]
+  },
+  {
+    "name": "das Aufgabengebiet",
+    "trans": [
+      "名. 工作内容，职责范围（复数 -e）"
+    ]
+  },
+  {
+    "name": "zum nächstmöglichen Zeitpunkt",
+    "trans": [
+      "短. 尽早（到岗），越快越好（招聘启事用语）"
+    ]
+  },
+  {
+    "name": "der Arbeitsort",
+    "trans": [
+      "名. 工作地点（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Vergütung",
+    "trans": [
+      "名. 报酬，酬金（复数 -en；正式用语）"
+    ]
+  },
+  {
+    "name": "die Zusatzleistung",
+    "trans": [
+      "名. （工资以外的）福利待遇（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Dienstwagen",
+    "trans": [
+      "名. 公司配的车，公务用车（复数同形）"
+    ]
+  },
+  {
+    "name": "das Jobticket",
+    "trans": [
+      "名. 公司补贴的公交月票（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Aufstiegschance",
+    "trans": [
+      "名. 晋升机会（复数 -n；多用复数）"
+    ]
+  },
+  {
+    "name": "die Arbeitserlaubnis",
+    "trans": [
+      "名. 工作许可（复数 -se）"
+    ]
+  },
+  {
+    "name": "bewerben",
+    "trans": [
+      "动. （sich）申请，应聘（现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "die Initiativbewerbung",
+    "trans": [
+      "名. 主动投递的求职申请（公司没登启事，自己先投）（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Bewerbungsfrist",
+    "trans": [
+      "名. 申请截止日期（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Bewerbungsunterlagen",
+    "trans": [
+      "名. 求职材料（求职信、简历、证书等一整套）（只用复数）"
+    ]
+  },
+  {
+    "name": "das Motivationsschreiben",
+    "trans": [
+      "名. （说明申请理由的）动机信（复数同形）"
+    ]
+  },
+  {
+    "name": "der Werdegang",
+    "trans": [
+      "名. （个人的）学习和工作经历，成长道路（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "tabellarisch",
+    "trans": [
+      "形. 表格式的，按条目列出的（简历的常见写法）"
+    ]
+  },
+  {
+    "name": "lückenlos",
+    "trans": [
+      "形. 没有空档的，连续完整的"
+    ]
+  },
+  {
+    "name": "die Kenntnisse",
+    "trans": [
+      "名. 知识（多用复数）"
+    ]
+  },
+  {
+    "name": "die Grundkenntnisse",
+    "trans": [
+      "名. 基础知识，初步掌握（只用复数）"
+    ]
+  },
+  {
+    "name": "die EDV-Kenntnisse",
+    "trans": [
+      "名. 电脑操作能力，计算机知识（只用复数）"
+    ]
+  },
+  {
+    "name": "der Studienschwerpunkt",
+    "trans": [
+      "名. （大学里的）主攻方向（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Auslandssemester",
+    "trans": [
+      "名. （大学期间）在国外交换学习的一学期（复数同形）"
+    ]
+  },
+  {
+    "name": "die Abschlussarbeit",
+    "trans": [
+      "名. 毕业论文（也常在公司里做）（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Zeugnis",
+    "trans": [
+      "名. 成绩单；证书（复数 -se）"
+    ]
+  },
+  {
+    "name": "das Abschlusszeugnis",
+    "trans": [
+      "名. 毕业证书，毕业成绩单（复数 -se）"
+    ]
+  },
+  {
+    "name": "die Referenz",
+    "trans": [
+      "名. （求职时的）推荐人，推荐意见；参照（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Empfehlungsschreiben",
+    "trans": [
+      "名. 推荐信（复数同形）"
+    ]
+  },
+  {
+    "name": "der Ansprechpartner",
+    "trans": [
+      "名. 联系人，有问题时该找的人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "beifügen",
+    "trans": [
+      "动. 随信附上（可分）"
+    ]
+  },
+  {
+    "name": "in die engere Auswahl kommen",
+    "trans": [
+      "短. 进入最后几人的候选名单"
+    ]
+  },
+  {
+    "name": "der Bewerber",
+    "trans": [
+      "名. 申请人，应聘者（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "das Assessment-Center",
+    "trans": [
+      "名. 综合测评（用一整天的小组任务、演讲等选人的招聘环节）（复数同形）"
+    ]
+  },
+  {
+    "name": "das Probearbeiten",
+    "trans": [
+      "名. 试工（录用前先去干一天左右）（无复数）"
+    ]
+  },
+  {
+    "name": "die Stärke",
+    "trans": [
+      "名. 力量，强项；淀粉（复数 -n）"
+    ]
+  },
+  {
+    "name": "teamfähig",
+    "trans": [
+      "形. 善于团队合作的"
+    ]
+  },
+  {
+    "name": "belastbar",
+    "trans": [
+      "形. 抗压能力强的，吃得了苦的；能承重的"
+    ]
+  },
+  {
+    "name": "flexibel",
+    "trans": [
+      "形. 灵活的"
+    ]
+  },
+  {
+    "name": "eigenverantwortlich",
+    "trans": [
+      "形. 自己负责的，独立承担责任的"
+    ]
+  },
+  {
+    "name": "die Eigeninitiative",
+    "trans": [
+      "名. 主动性，自觉去做事的劲头（一般不用复数）"
+    ]
+  },
+  {
+    "name": "kontaktfreudig",
+    "trans": [
+      "形. 喜欢与人打交道的，外向的"
+    ]
+  },
+  {
+    "name": "lernbereit",
+    "trans": [
+      "形. 愿意学习的，好学的"
+    ]
+  },
+  {
+    "name": "engagiert",
+    "trans": [
+      "形. 积极投入的，热心的"
+    ]
+  },
+  {
+    "name": "die Zusage",
+    "trans": [
+      "名. 录用通知；答应，同意（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Arbeitsvertrag",
+    "trans": [
+      "名. 劳动合同（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Arbeitgeber",
+    "trans": [
+      "名. 雇主（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Arbeitnehmer",
+    "trans": [
+      "名. 雇员（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Probezeit",
+    "trans": [
+      "名. 试用期，一般最长六个月，期间双方都可以很快解约（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Gleitzeit",
+    "trans": [
+      "名. 弹性工作时间，上下班时间可以自己定（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Kernarbeitszeit",
+    "trans": [
+      "名. 核心工作时间，弹性工作制下全体都要在岗的时段（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Überstunde",
+    "trans": [
+      "名. 加班（时间）（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Arbeitszeitkonto",
+    "trans": [
+      "名. 工时账户，记录多做或少做了几小时（复数 -o 变 -en）"
+    ]
+  },
+  {
+    "name": "das Gehalt",
+    "trans": [
+      "名. 工资（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "der Bonus",
+    "trans": [
+      "名. 奖金，业绩奖（复数 -us 变 -i，或 -se）"
+    ]
+  },
+  {
+    "name": "die Einarbeitung",
+    "trans": [
+      "名. 入职培训，熟悉新工作的阶段（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Unterweisung",
+    "trans": [
+      "名. 安全培训，安全交底（上岗前和之后定期要参加并签字；复数 -en）"
+    ]
+  },
+  {
+    "name": "der Mitarbeiterausweis",
+    "trans": [
+      "名. 工牌，员工证（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Abteilung",
+    "trans": [
+      "名. 部门（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Personalabteilung",
+    "trans": [
+      "名. 人事部（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Teamleiter",
+    "trans": [
+      "名. 组长，团队负责人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "das Familienunternehmen",
+    "trans": [
+      "名. 家族企业（复数同形）"
+    ]
+  },
+  {
+    "name": "der Empfang",
+    "trans": [
+      "名. 前台；接待；（信号）接收（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Zeiterfassung",
+    "trans": [
+      "名. 考勤，工时登记（一般不用复数）"
+    ]
+  },
+  {
+    "name": "einstempeln",
+    "trans": [
+      "动. 上班打卡（可分）"
+    ]
+  },
+  {
+    "name": "ausstempeln",
+    "trans": [
+      "动. 下班打卡（可分）"
+    ]
+  },
+  {
+    "name": "der Arbeitsplatz",
+    "trans": [
+      "名. 办公的位置，工位；工作岗位（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Großraumbüro",
+    "trans": [
+      "名. 开放式大办公室（很多人坐一间）（复数 -s）"
+    ]
+  },
+  {
+    "name": "ehrgeizig",
+    "trans": [
+      "形. 有上进心的，雄心勃勃的"
+    ]
+  },
+  {
+    "name": "strukturiert",
+    "trans": [
+      "形. 有条理的，有系统的"
+    ]
+  },
+  {
+    "name": "die Arbeitsweise",
+    "trans": [
+      "名. 工作方式，做事的方法（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Gehaltsvorstellung",
+    "trans": [
+      "名. 期望薪资，求职信里常要写成税前年薪（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Absage",
+    "trans": [
+      "名. （书面或口头的）拒绝，回绝；取消（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Eintrittstermin",
+    "trans": [
+      "名. 入职日期（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Vertragsverlängerung",
+    "trans": [
+      "名. 合同延期，续签（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Kündigungsfrist",
+    "trans": [
+      "名. 解约要提前的期限；房客退租一般要提前三个月（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Arbeitszeit",
+    "trans": [
+      "名. 工作时间（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Wochenstunde",
+    "trans": [
+      "名. 每周的工作小时数，周工时（复数 -n；多用复数）"
+    ]
+  },
+  {
+    "name": "die Vertrauensarbeitszeit",
+    "trans": [
+      "名. 信任工时制，单位不规定上下班时间、只看工作是否完成（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Rufbereitschaft",
+    "trans": [
+      "名. （下班后）随时可能被叫去上班的待命，多半可以待在家里（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Urlaubsanspruch",
+    "trans": [
+      "名. 应休的假期，法律或合同规定的每年带薪休假天数（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Nebentätigkeit",
+    "trans": [
+      "名. 兼职，主业以外的有偿工作，通常要告知公司（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Verschwiegenheit",
+    "trans": [
+      "名. 保密，不对外透露（公司内情）（无复数）"
+    ]
+  },
+  {
+    "name": "das Bruttogehalt",
+    "trans": [
+      "名. 税前工资，合同上写的是这个数（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "das Nettogehalt",
+    "trans": [
+      "名. 税后工资，实际到手的钱（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "die Gehaltsabrechnung",
+    "trans": [
+      "名. 工资单，租房时常要交最近三个月的（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Stundenlohn",
+    "trans": [
+      "名. 时薪，小时工资（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Mindestlohn",
+    "trans": [
+      "名. （法定）最低工资（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Tarifvertrag",
+    "trans": [
+      "名. （工会与雇主签订的）集体劳资协议（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Steuerklasse",
+    "trans": [
+      "名. 税级，按婚姻状况等分为六级，决定每月扣多少税（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Lohnsteuer",
+    "trans": [
+      "名. 工资税，雇主每月直接从工资里扣（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Kirchensteuer",
+    "trans": [
+      "名. 教会税，登记为天主教、新教等教会成员的人要交（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Sozialabgaben",
+    "trans": [
+      "名. 社保缴费（养老、医疗、失业、护理保险，从工资里扣）（只用复数）"
+    ]
+  },
+  {
+    "name": "die Rentenversicherung",
+    "trans": [
+      "名. 养老保险（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Sozialversicherungsnummer",
+    "trans": [
+      "名. 社保号，第一次工作时发给，一辈子用同一个（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Abzug",
+    "trans": [
+      "名. （从工资里）扣除的款项；（烟气的）排风（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Zuschlag",
+    "trans": [
+      "名. （夜班、节假日上班的）额外补贴；附加费（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Weihnachtsgeld",
+    "trans": [
+      "名. 年终奖，圣诞节前多发的钱，不是每家公司都有（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Urlaubsgeld",
+    "trans": [
+      "名. 休假补贴，夏天额外发的一笔钱，不是每家公司都有（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die betriebliche Altersvorsorge",
+    "trans": [
+      "短. 企业养老金，通过单位存的补充养老（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Lohnsteuerbescheinigung",
+    "trans": [
+      "名. 年度工资税单，年初由雇主发给，报税时照着填（复数 -en）"
+    ]
+  },
+  {
+    "name": "einarbeiten",
+    "trans": [
+      "动. 带（新人）熟悉工作；（sich）熟悉业务（in +A）（可分）"
+    ]
+  },
+  {
+    "name": "das Betriebsgelände",
+    "trans": [
+      "名. 厂区，公司的院子和场地（复数同形）"
+    ]
+  },
+  {
+    "name": "der Vorgesetzte",
+    "trans": [
+      "名. 上司，上级（按形容词变化）"
+    ]
+  },
+  {
+    "name": "der Abteilungsleiter",
+    "trans": [
+      "名. 部门经理，科长（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Sachbearbeiter",
+    "trans": [
+      "名. （机关、公司里的）经办人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Auszubildende",
+    "trans": [
+      "名. 学徒，培训生（正式用语；按形容词变化）"
+    ]
+  },
+  {
+    "name": "der Praktikant",
+    "trans": [
+      "名. 实习生（第二、三、四格加 -en；复数 -en；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Führungskraft",
+    "trans": [
+      "名. 管理人员，（公司、机构的）领导（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Betriebsrat",
+    "trans": [
+      "名. 企业职工委员会；职工委员会委员（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Geschäftsführung",
+    "trans": [
+      "名. 公司管理层；经营管理（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Belegschaft",
+    "trans": [
+      "名. （企业的）全体员工（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Assistenz",
+    "trans": [
+      "名. 助理（职位），协助工作（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Organigramm",
+    "trans": [
+      "名. 组织架构图（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Dienstweg",
+    "trans": [
+      "名. （逐级上报的）正规程序，正式渠道（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Standort",
+    "trans": [
+      "名. 所在地，（企业）地点（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Zentrale",
+    "trans": [
+      "名. 总部；电话总机（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Niederlassung",
+    "trans": [
+      "名. 分公司，分支机构（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Tochtergesellschaft",
+    "trans": [
+      "名. 子公司（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Mittelstand",
+    "trans": [
+      "名. 中小企业（总称）；中产阶层（无复数）"
+    ]
+  },
+  {
+    "name": "das Start-up",
+    "trans": [
+      "名. 初创公司（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Rechtsabteilung",
+    "trans": [
+      "名. 法务部（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Buchhaltung",
+    "trans": [
+      "名. 会计部门；记账，簿记（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Außendienst",
+    "trans": [
+      "名. 外勤，上门拜访客户的销售工作（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Innendienst",
+    "trans": [
+      "名. 内勤，坐办公室的工作（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Poststelle",
+    "trans": [
+      "名. （公司里的）收发室（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Unternehmenskultur",
+    "trans": [
+      "名. 企业文化（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Betriebsvereinbarung",
+    "trans": [
+      "名. 企业内部协议，由公司和职工委员会签订，对员工都有效（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Ersthelfer",
+    "trans": [
+      "名. （公司里受过培训的）急救员（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Sicherheitsbeauftragte",
+    "trans": [
+      "名. 安全员（员工中负责留意安全问题的人）（按形容词变化）"
+    ]
+  },
+  {
+    "name": "das Einzelbüro",
+    "trans": [
+      "名. 单人办公室（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Besprechungsraum",
+    "trans": [
+      "名. 会议室（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Bürostuhl",
+    "trans": [
+      "名. 办公椅（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "höhenverstellbar",
+    "trans": [
+      "形. 可升降的，高度可调的"
+    ]
+  },
+  {
+    "name": "der Drucker",
+    "trans": [
+      "名. 打印机（复数同形）"
+    ]
+  },
+  {
+    "name": "der Toner",
+    "trans": [
+      "名. （激光打印机的）墨粉，碳粉（复数同形）"
+    ]
+  },
+  {
+    "name": "der Papierstau",
+    "trans": [
+      "名. （打印机、复印机）卡纸（复数 -s 或 -e）"
+    ]
+  },
+  {
+    "name": "das Büromaterial",
+    "trans": [
+      "名. 办公用品（复数 -ien）"
+    ]
+  },
+  {
+    "name": "die Ablage",
+    "trans": [
+      "名. 文件归档；放文件、物品的地方（复数 -n）"
+    ]
+  },
+  {
+    "name": "abheften",
+    "trans": [
+      "动. 把（文件打孔后）夹进文件夹里归档（可分）"
+    ]
+  },
+  {
+    "name": "der Aktenordner",
+    "trans": [
+      "名. （带金属夹的硬壳）文件夹（复数同形）"
+    ]
+  },
+  {
+    "name": "die Klarsichthülle",
+    "trans": [
+      "名. 透明文件袋，打好孔的塑料保护套（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Locher",
+    "trans": [
+      "名. 打孔机（复数同形）"
+    ]
+  },
+  {
+    "name": "der Tacker",
+    "trans": [
+      "名. 订书机（复数同形）"
+    ]
+  },
+  {
+    "name": "die Büroklammer",
+    "trans": [
+      "名. 回形针（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Textmarker",
+    "trans": [
+      "名. 荧光笔（复数同形）"
+    ]
+  },
+  {
+    "name": "der Klebezettel",
+    "trans": [
+      "名. 便利贴（复数同形）"
+    ]
+  },
+  {
+    "name": "das Benutzerkonto",
+    "trans": [
+      "名. 用户账户（复数 -o 变 -en）"
+    ]
+  },
+  {
+    "name": "das Passwort",
+    "trans": [
+      "名. 密码（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "zurücksetzen",
+    "trans": [
+      "动. 重置（密码、设备）；往后放，（车）往后倒（可分）"
+    ]
+  },
+  {
+    "name": "sperren",
+    "trans": [
+      "动. 锁定，冻结（账户、屏幕）；封锁（道路）"
+    ]
+  },
+  {
+    "name": "der Firmenlaptop",
+    "trans": [
+      "名. 公司配的笔记本电脑（复数 -s）"
+    ]
+  },
+  {
+    "name": "abstürzen",
+    "trans": [
+      "动. （电脑、软件）死机，崩溃；坠落（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "der Neustart",
+    "trans": [
+      "名. （电脑的）重启；重新开始（复数 -s）"
+    ]
+  },
+  {
+    "name": "die IT-Abteilung",
+    "trans": [
+      "名. （公司的）技术支持部，电脑和网络有问题找他们（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Homeoffice",
+    "trans": [
+      "名. 在家办公，居家办公（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Posteingang",
+    "trans": [
+      "名. 收件箱；收到的信件（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Betreff",
+    "trans": [
+      "名. （信、邮件的）主题行（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Verteiler",
+    "trans": [
+      "名. 邮件群发名单；分发的人（复数同形）"
+    ]
+  },
+  {
+    "name": "die Rundmail",
+    "trans": [
+      "名. 群发邮件（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Rückmeldung",
+    "trans": [
+      "名. 反馈，回复；（大学每学期的）续注册（复数 -en）"
+    ]
+  },
+  {
+    "name": "versehentlich",
+    "trans": [
+      "副. 不小心，误（做）；形. 误做的，无意的"
+    ]
+  },
+  {
+    "name": "rangehen",
+    "trans": [
+      "动. 接（电话）（可分；完成时用 sein；口语）"
+    ]
+  },
+  {
+    "name": "am Apparat bleiben",
+    "trans": [
+      "短. （打电话时）别挂断，稍等"
+    ]
+  },
+  {
+    "name": "die Warteschleife",
+    "trans": [
+      "名. （打热线时听音乐的）电话排队等候（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Besprechung",
+    "trans": [
+      "名. 会议，讨论（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Beamer",
+    "trans": [
+      "名. 投影仪（复数同形）"
+    ]
+  },
+  {
+    "name": "die Folie",
+    "trans": [
+      "名. （演示文稿的）一页幻灯片；保鲜膜，薄膜（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Aktenvernichter",
+    "trans": [
+      "名. 碎纸机（复数同形）"
+    ]
+  },
+  {
+    "name": "die Zugangsdaten",
+    "trans": [
+      "名. 登录信息，用户名和密码（只用复数）"
+    ]
+  },
+  {
+    "name": "die Berechtigung",
+    "trans": [
+      "名. 权限；资格，权利（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Diensthandy",
+    "trans": [
+      "名. 公司配的手机，工作手机（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Bildschirm",
+    "trans": [
+      "名. 屏幕（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Headset",
+    "trans": [
+      "名. 带话筒的耳机（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Steckdosenleiste",
+    "trans": [
+      "名. 插线板（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Netzlaufwerk",
+    "trans": [
+      "名. （公司内网的）共享盘（复数 -e）"
+    ]
+  },
+  {
+    "name": "abspeichern",
+    "trans": [
+      "动. 保存，存盘（可分）"
+    ]
+  },
+  {
+    "name": "einscannen",
+    "trans": [
+      "动. 扫描（成电子文件）（可分）"
+    ]
+  },
+  {
+    "name": "aktualisieren",
+    "trans": [
+      "动. 更新"
+    ]
+  },
+  {
+    "name": "die Datensicherung",
+    "trans": [
+      "名. 数据备份（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Anhang",
+    "trans": [
+      "名. （邮件的）附件；附录（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "im Anhang",
+    "trans": [
+      "短. （邮件用语）见附件，随邮件附上"
+    ]
+  },
+  {
+    "name": "anbei",
+    "trans": [
+      "副. 随信附上，现附上（邮件用语）"
+    ]
+  },
+  {
+    "name": "weiterleiten",
+    "trans": [
+      "动. 转发，转交（可分）"
+    ]
+  },
+  {
+    "name": "in Kopie setzen",
+    "trans": [
+      "短. （发邮件时）抄送给（某人 +A）"
+    ]
+  },
+  {
+    "name": "die Rückfrage",
+    "trans": [
+      "名. （对方回过头来的）追问，进一步询问（复数 -n）"
+    ]
+  },
+  {
+    "name": "im Voraus",
+    "trans": [
+      "短. 提前，预先（邮件里常用来先道谢）"
+    ]
+  },
+  {
+    "name": "wie besprochen",
+    "trans": [
+      "短. 按照我们说好的（邮件常用开头）"
+    ]
+  },
+  {
+    "name": "zeitnah",
+    "trans": [
+      "形. 尽快的，近期内的（职场用语）"
+    ]
+  },
+  {
+    "name": "die Signatur",
+    "trans": [
+      "名. （邮件末尾的）签名档；签名（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Abwesenheitsnotiz",
+    "trans": [
+      "名. （休假时邮箱的）自动回复（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Lesebestätigung",
+    "trans": [
+      "名. （邮件的）已读回执（复数 -en）"
+    ]
+  },
+  {
+    "name": "sehr geehrte Damen und Herren",
+    "trans": [
+      "短. 尊敬的女士们、先生们（正式信件开头，不知道收信人姓名时用）"
+    ]
+  },
+  {
+    "name": "mit freundlichen Grüßen",
+    "trans": [
+      "短. 此致敬礼（正式信件和邮件的结尾）"
+    ]
+  },
+  {
+    "name": "entgegennehmen",
+    "trans": [
+      "动. 接听（电话）；接收，收下（可分；现在时 e 变 i，写两个 m；正式用语）"
+    ]
+  },
+  {
+    "name": "verbinden",
+    "trans": [
+      "动. 接通（电话），转接（mit +D）；连接；包扎"
+    ]
+  },
+  {
+    "name": "durchstellen",
+    "trans": [
+      "动. （把电话）转接过去（可分）"
+    ]
+  },
+  {
+    "name": "die Durchwahl",
+    "trans": [
+      "名. 分机号（复数 -en）"
+    ]
+  },
+  {
+    "name": "besetzt",
+    "trans": [
+      "形. 占线的；有人的"
+    ]
+  },
+  {
+    "name": "außer Haus",
+    "trans": [
+      "短. 外出了，不在公司"
+    ]
+  },
+  {
+    "name": "zu Tisch",
+    "trans": [
+      "短. 吃午饭去了（办公室电话用语）"
+    ]
+  },
+  {
+    "name": "ausrichten",
+    "trans": [
+      "动. 转告（可分；+D）"
+    ]
+  },
+  {
+    "name": "die Telefonnotiz",
+    "trans": [
+      "名. （替同事接电话时写的）来电记录（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Rückruf",
+    "trans": [
+      "名. 回电；（产品的）召回（复数 -e）"
+    ]
+  },
+  {
+    "name": "zurückrufen",
+    "trans": [
+      "动. 回电话（可分）"
+    ]
+  },
+  {
+    "name": "erreichbar",
+    "trans": [
+      "形. 能联系到的；可到达的"
+    ]
+  },
+  {
+    "name": "die Rufumleitung",
+    "trans": [
+      "名. 呼叫转移（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Mailbox",
+    "trans": [
+      "名. 语音信箱（复数 -en）"
+    ]
+  },
+  {
+    "name": "buchstabieren",
+    "trans": [
+      "动. 拼读，逐个字母念"
+    ]
+  },
+  {
+    "name": "verwählen",
+    "trans": [
+      "动. （sich）打错电话，拨错号"
+    ]
+  },
+  {
+    "name": "auflegen",
+    "trans": [
+      "动. 挂断（电话）；铺上，放上（老式电话是把听筒放上去；可分）"
+    ]
+  },
+  {
+    "name": "der Terminvorschlag",
+    "trans": [
+      "名. （约会议时）提议的时间（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "vormerken",
+    "trans": [
+      "动. 先记下，预留（时间、名额）（可分）"
+    ]
+  },
+  {
+    "name": "die Tagesordnung",
+    "trans": [
+      "名. 议程（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Tagesordnungspunkt",
+    "trans": [
+      "名. 议题，议程上的一项（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Protokoll",
+    "trans": [
+      "名. 记录（复数 -e）"
+    ]
+  },
+  {
+    "name": "protokollieren",
+    "trans": [
+      "动. （会议上）做记录"
+    ]
+  },
+  {
+    "name": "moderieren",
+    "trans": [
+      "动. 主持（会议、讨论、节目）"
+    ]
+  },
+  {
+    "name": "die Videokonferenz",
+    "trans": [
+      "名. 视频会议（复数 -en）"
+    ]
+  },
+  {
+    "name": "stummschalten",
+    "trans": [
+      "动. 静音（可分）"
+    ]
+  },
+  {
+    "name": "das Flipchart",
+    "trans": [
+      "名. （开会用的）活动挂图，大白纸写字架（复数 -s）"
+    ]
+  },
+  {
+    "name": "das Whiteboard",
+    "trans": [
+      "名. 白板（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Einwand",
+    "trans": [
+      "名. 异议，反对意见（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "verschieben",
+    "trans": [
+      "动. 推迟，改期"
+    ]
+  },
+  {
+    "name": "der Beschluss",
+    "trans": [
+      "名. 决议，决定（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "einstimmig",
+    "trans": [
+      "形. 全票一致的"
+    ]
+  },
+  {
+    "name": "die Präsentation",
+    "trans": [
+      "名. 演示报告；展示（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Projektleiter",
+    "trans": [
+      "名. 项目经理，项目负责人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Auftraggeber",
+    "trans": [
+      "名. 委托方，客户，甲方（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Zeitplan",
+    "trans": [
+      "名. 时间表，进度安排（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Frist",
+    "trans": [
+      "名. 期限（复数 -en）"
+    ]
+  },
+  {
+    "name": "einhalten",
+    "trans": [
+      "动. 遵守（可分；现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "der Puffer",
+    "trans": [
+      "名. （时间、预算上的）余量，缓冲（复数同形）"
+    ]
+  },
+  {
+    "name": "der Rückstand",
+    "trans": [
+      "名. 落后（的距离、分数）；拖欠，积压（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Testphase",
+    "trans": [
+      "名. 测试阶段（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Abnahme",
+    "trans": [
+      "名. （工程、软件的）验收；减少；购买（复数 -n）"
+    ]
+  },
+  {
+    "name": "übernehmen",
+    "trans": [
+      "动. 接手，承担（现在时 e 变 i，去掉 h，写两个 m）"
+    ]
+  },
+  {
+    "name": "bearbeiten",
+    "trans": [
+      "动. 处理；修改"
+    ]
+  },
+  {
+    "name": "kümmern",
+    "trans": [
+      "动. （与 sich um 连用）照顾，关心"
+    ]
+  },
+  {
+    "name": "überarbeiten",
+    "trans": [
+      "动. 修改，修订；（sich）劳累过度（不可分）"
+    ]
+  },
+  {
+    "name": "an einem Strang ziehen",
+    "trans": [
+      "短. 齐心协力，劲往一处使"
+    ]
+  },
+  {
+    "name": "die Aufgabenverteilung",
+    "trans": [
+      "名. 任务分工（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Checkliste",
+    "trans": [
+      "名. 核对清单（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Urlaubsvertretung",
+    "trans": [
+      "名. 休假期间代班（的人）（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Urlaubsantrag",
+    "trans": [
+      "名. 休假申请（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "genehmigen",
+    "trans": [
+      "动. 批准，许可"
+    ]
+  },
+  {
+    "name": "der Brückentag",
+    "trans": [
+      "名. （节日和周末之间的）夹心工作日，请一天假就能连休（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Betriebsurlaub",
+    "trans": [
+      "名. （公司、店铺）集体放假，全员休假停业（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Wortmeldung",
+    "trans": [
+      "名. （会议上）举手要求发言，发言（复数 -en）"
+    ]
+  },
+  {
+    "name": "zu Wort kommen",
+    "trans": [
+      "短. 得到发言的机会"
+    ]
+  },
+  {
+    "name": "einbringen",
+    "trans": [
+      "动. 提出（建议、想法）；（sich）积极参与（可分）"
+    ]
+  },
+  {
+    "name": "festhalten",
+    "trans": [
+      "动. （用文字）记录下来，写明；抓牢（可分；现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "die Anwesenheitsliste",
+    "trans": [
+      "名. 签到表（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Jour fixe",
+    "trans": [
+      "名. （固定时间的）例会（法语词；复数两个词都加 -s）"
+    ]
+  },
+  {
+    "name": "vorverlegen",
+    "trans": [
+      "动. 把（时间）提前（可分）"
+    ]
+  },
+  {
+    "name": "vertagen",
+    "trans": [
+      "动. 延到下次（再议），（会议）延期（不可分）"
+    ]
+  },
+  {
+    "name": "das Brainstorming",
+    "trans": [
+      "名. 头脑风暴（复数 -s）"
+    ]
+  },
+  {
+    "name": "auf den Punkt kommen",
+    "trans": [
+      "短. 说重点，别绕弯子（完成时用 sein）"
+    ]
+  },
+  {
+    "name": "abschweifen",
+    "trans": [
+      "动. 跑题，（思想）走神（von +D；可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "den Rahmen sprengen",
+    "trans": [
+      "短. 超出（时间、篇幅的）范围，扯得太远"
+    ]
+  },
+  {
+    "name": "überziehen",
+    "trans": [
+      "动. 超时，拖堂；透支（账户）（不可分）"
+    ]
+  },
+  {
+    "name": "der Zwischenstand",
+    "trans": [
+      "名. 目前的进展情况（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "auf dem Laufenden halten",
+    "trans": [
+      "短. 随时告诉（某人）最新情况（+A 某人）"
+    ]
+  },
+  {
+    "name": "die Rücksprache",
+    "trans": [
+      "名. 商量，（向负责人）请示（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Absprache",
+    "trans": [
+      "名. 商定，约定（复数 -n）"
+    ]
+  },
+  {
+    "name": "abstimmen",
+    "trans": [
+      "动. （sich）互相商量，协调好（mit +D）；投票表决（可分）"
+    ]
+  },
+  {
+    "name": "die Vorgehensweise",
+    "trans": [
+      "名. 做法，处理步骤（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Handlungsbedarf",
+    "trans": [
+      "名. 需要采取行动的地方（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Zusammenfassung",
+    "trans": [
+      "名. 摘要，总结（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Projekt",
+    "trans": [
+      "名. 项目（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Anforderung",
+    "trans": [
+      "名. 要求（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Meilenstein",
+    "trans": [
+      "名. 里程碑（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Teilprojekt",
+    "trans": [
+      "名. 子项目（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Deadline",
+    "trans": [
+      "名. 截止时间，最后期限（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Arbeitsaufwand",
+    "trans": [
+      "名. 工作量，要花的人力和时间（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Engpass",
+    "trans": [
+      "名. （人手、供货的）短缺，瓶颈（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Verzug",
+    "trans": [
+      "名. 延误，拖延（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Umsetzung",
+    "trans": [
+      "名. （计划、想法的）落实，实施（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Schnittstelle",
+    "trans": [
+      "名. （电脑、软件）接口；衔接点（复数 -n）"
+    ]
+  },
+  {
+    "name": "reibungslos",
+    "trans": [
+      "形. 顺利的，没出岔子的"
+    ]
+  },
+  {
+    "name": "zuständig",
+    "trans": [
+      "形. 主管的，负责的（für +A）"
+    ]
+  },
+  {
+    "name": "die Zuständigkeit",
+    "trans": [
+      "名. 主管范围，职责（复数 -en）"
+    ]
+  },
+  {
+    "name": "erledigen",
+    "trans": [
+      "动. 办完，处理"
+    ]
+  },
+  {
+    "name": "die Priorität",
+    "trans": [
+      "名. 优先事项，优先地位（复数 -en）"
+    ]
+  },
+  {
+    "name": "priorisieren",
+    "trans": [
+      "动. 排出轻重缓急，优先处理"
+    ]
+  },
+  {
+    "name": "abarbeiten",
+    "trans": [
+      "动. （一项一项地）处理完，做完（可分）"
+    ]
+  },
+  {
+    "name": "delegieren",
+    "trans": [
+      "动. 把（任务）交给别人做，下放（an +A）"
+    ]
+  },
+  {
+    "name": "koordinieren",
+    "trans": [
+      "动. 协调，统筹"
+    ]
+  },
+  {
+    "name": "einbinden",
+    "trans": [
+      "动. 让（某人）参与进来（in +A）（可分）"
+    ]
+  },
+  {
+    "name": "veranlassen",
+    "trans": [
+      "动. 安排（办理）；促使（不可分）"
+    ]
+  },
+  {
+    "name": "ausarbeiten",
+    "trans": [
+      "动. 详细拟定，写出（方案、草稿）（可分）"
+    ]
+  },
+  {
+    "name": "fertigstellen",
+    "trans": [
+      "动. 完成，完工（可分）"
+    ]
+  },
+  {
+    "name": "nachhaken",
+    "trans": [
+      "动. 追问，再催一下（可分）"
+    ]
+  },
+  {
+    "name": "dranbleiben",
+    "trans": [
+      "动. 盯着不放，坚持做下去（可分；完成时用 sein；口语）"
+    ]
+  },
+  {
+    "name": "vorantreiben",
+    "trans": [
+      "动. 推动，推进（可分）"
+    ]
+  },
+  {
+    "name": "einspringen",
+    "trans": [
+      "动. 临时顶替，代班（für +A；可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "die Zusammenarbeit",
+    "trans": [
+      "名. 合作（无复数）"
+    ]
+  },
+  {
+    "name": "der Teamgeist",
+    "trans": [
+      "名. 团队精神（无复数）"
+    ]
+  },
+  {
+    "name": "der Arbeitsablauf",
+    "trans": [
+      "名. 工作流程（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Arbeitsschritt",
+    "trans": [
+      "名. （工作中的）一道工序，一个步骤（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Arbeitsanweisung",
+    "trans": [
+      "名. 作业指导书，操作规定（复数 -en）"
+    ]
+  },
+  {
+    "name": "dringend",
+    "trans": [
+      "形. 紧急的，急迫的"
+    ]
+  },
+  {
+    "name": "gegenlesen",
+    "trans": [
+      "动. （帮别人）再检查一遍稿子（可分；现在时 e 变 ie）"
+    ]
+  },
+  {
+    "name": "absegnen",
+    "trans": [
+      "动. （上级）点头同意，批准（可分；口语）"
+    ]
+  },
+  {
+    "name": "aufschieben",
+    "trans": [
+      "动. 拖着不做，往后推（可分）"
+    ]
+  },
+  {
+    "name": "liegen bleiben",
+    "trans": [
+      "动. （工作）没人处理，搁着；（人）躺着不起来（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "die Arbeitsbelastung",
+    "trans": [
+      "名. 工作负担（复数 -en）"
+    ]
+  },
+  {
+    "name": "überlastet",
+    "trans": [
+      "形. 负担过重的，忙不过来的；（网络、线路）超载的"
+    ]
+  },
+  {
+    "name": "entlasten",
+    "trans": [
+      "动. 减轻……的负担"
+    ]
+  },
+  {
+    "name": "unterstützen",
+    "trans": [
+      "动. 支持，资助"
+    ]
+  },
+  {
+    "name": "unter die Arme greifen",
+    "trans": [
+      "短. 拉一把，帮忙（某人 +D）"
+    ]
+  },
+  {
+    "name": "die Übergabe",
+    "trans": [
+      "名. （工作、资料的）交接；交付（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Urlaubstag",
+    "trans": [
+      "名. （一天）年假（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Resturlaub",
+    "trans": [
+      "名. 没休完的假，剩余年假（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Sonderurlaub",
+    "trans": [
+      "名. （结婚、丧事等的）特别假，不占年假（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Freizeitausgleich",
+    "trans": [
+      "名. 调休，用休息时间抵加班（一般不用复数）"
+    ]
+  },
+  {
+    "name": "krankmelden",
+    "trans": [
+      "动. （sich）请病假（可分）"
+    ]
+  },
+  {
+    "name": "die Krankmeldung",
+    "trans": [
+      "名. （向单位）请病假，病假通知（复数 -en）"
+    ]
+  },
+  {
+    "name": "krankschreiben",
+    "trans": [
+      "动. （医生给人）开病假条（可分）"
+    ]
+  },
+  {
+    "name": "die Arbeitsunfähigkeitsbescheinigung",
+    "trans": [
+      "名. 病假证明（正式用语；复数 -en）"
+    ]
+  },
+  {
+    "name": "arbeitsunfähig",
+    "trans": [
+      "形. （因病）不能上班的（正式用语）"
+    ]
+  },
+  {
+    "name": "die Lohnfortzahlung",
+    "trans": [
+      "名. 病假照发工资，生病时雇主一般最长付六周（一般不用复数）"
+    ]
+  },
+  {
+    "name": "ausfallen",
+    "trans": [
+      "动. （因病等）缺勤，不能来；取消（可分；现在时 a 变 ä；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "die Wiedereingliederung",
+    "trans": [
+      "名. （久病之后）逐步复工，每天先工作几小时（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Arbeitsunfall",
+    "trans": [
+      "名. 工伤（上下班路上出的事也可能算；复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Dienstreise",
+    "trans": [
+      "名. 出差（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Feedback",
+    "trans": [
+      "名. 反馈意见（复数 -s）"
+    ]
+  },
+  {
+    "name": "konstruktiv",
+    "trans": [
+      "形. 建设性的"
+    ]
+  },
+  {
+    "name": "loben",
+    "trans": [
+      "动. 表扬"
+    ]
+  },
+  {
+    "name": "die Gehaltserhöhung",
+    "trans": [
+      "名. 加薪，涨工资（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Beförderung",
+    "trans": [
+      "名. 升职，提拔；运送（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Missverständnis",
+    "trans": [
+      "名. 误解，误会（复数 -se）"
+    ]
+  },
+  {
+    "name": "die Kündigung",
+    "trans": [
+      "名. 解雇，辞职；解约（复数 -en）"
+    ]
+  },
+  {
+    "name": "kündigen",
+    "trans": [
+      "动. 辞职；解约（+D/+A）"
+    ]
+  },
+  {
+    "name": "siezen",
+    "trans": [
+      "动. 用“您”称呼"
+    ]
+  },
+  {
+    "name": "das Du anbieten",
+    "trans": [
+      "短. 提议互相不再用“您”称呼，一般由年长者或上级先提出"
+    ]
+  },
+  {
+    "name": "die Mittagspause",
+    "trans": [
+      "名. 午休，吃午饭的时间（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Kantine",
+    "trans": [
+      "名. （单位）食堂（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Kaffeeküche",
+    "trans": [
+      "名. 茶水间（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Flurfunk",
+    "trans": [
+      "名. 小道消息，同事间私下传的话（口语、幽默；无复数）"
+    ]
+  },
+  {
+    "name": "das Betriebsklima",
+    "trans": [
+      "名. 公司里的气氛，同事关系（复数 -s；一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Feierabend",
+    "trans": [
+      "名. 下班（时间）（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Weihnachtsfeier",
+    "trans": [
+      "名. 圣诞聚会，公司、学校十二月办的年终聚餐（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Betriebsausflug",
+    "trans": [
+      "名. 公司集体出游，团建（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "zusammenlegen",
+    "trans": [
+      "动. 凑钱，一起出钱（für +A）；叠好；合并（可分）"
+    ]
+  },
+  {
+    "name": "das Dienstjubiläum",
+    "trans": [
+      "名. 入职周年纪念（多指满十年、二十五年等）（复数 -um 变 -en）"
+    ]
+  },
+  {
+    "name": "die Verabschiedung",
+    "trans": [
+      "名. 告别，欢送；（法律的）通过（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Ausstand",
+    "trans": [
+      "名. 离职时请同事吃喝的告别小聚；罢工（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Berufsgenossenschaft",
+    "trans": [
+      "名. 行业工伤保险机构，工伤和职业病由它负责（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Mutterschutz",
+    "trans": [
+      "名. 产假，一般从预产期前六周到产后八周（无复数）"
+    ]
+  },
+  {
+    "name": "die Elternzeit",
+    "trans": [
+      "名. 育儿假，父母为带孩子向雇主请的无薪假（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Auslandseinsatz",
+    "trans": [
+      "名. 外派，被单位派到国外工作（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Entsendung",
+    "trans": [
+      "名. （公司把员工）派往国外，外派，派遣（正式用语；复数 -en）"
+    ]
+  },
+  {
+    "name": "die Anreise",
+    "trans": [
+      "名. 去程，前往（目的地）（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Buchungsbestätigung",
+    "trans": [
+      "名. 预订确认单（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Mietwagen",
+    "trans": [
+      "名. 租来的车（复数同形）"
+    ]
+  },
+  {
+    "name": "der Geschäftspartner",
+    "trans": [
+      "名. 生意伙伴，合作方（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "das Geschäftsessen",
+    "trans": [
+      "名. 商务餐，工作应酬饭（复数同形）"
+    ]
+  },
+  {
+    "name": "die Visitenkarte",
+    "trans": [
+      "名. 名片（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Reisekosten",
+    "trans": [
+      "名. 差旅费（只用复数）"
+    ]
+  },
+  {
+    "name": "auslegen",
+    "trans": [
+      "动. 垫付；陈列，摆出（可分）"
+    ]
+  },
+  {
+    "name": "der Beleg",
+    "trans": [
+      "名. 收据，凭证（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Reisekostenabrechnung",
+    "trans": [
+      "名. 差旅报销（单）（复数 -en）"
+    ]
+  },
+  {
+    "name": "einreichen",
+    "trans": [
+      "动. 提交，递交（单据、申请）（可分）"
+    ]
+  },
+  {
+    "name": "erstatten",
+    "trans": [
+      "动. 报销，退还（钱）"
+    ]
+  },
+  {
+    "name": "die Fahrtkosten",
+    "trans": [
+      "名. 路费，交通费（只用复数）"
+    ]
+  },
+  {
+    "name": "die Spesen",
+    "trans": [
+      "名. （出差等的）公务开销，可报销的费用（只用复数）"
+    ]
+  },
+  {
+    "name": "die Verpflegungspauschale",
+    "trans": [
+      "名. 出差伙食补贴，按天数的固定金额，不用交饭费小票（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Firmenkreditkarte",
+    "trans": [
+      "名. 公司信用卡（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Kostenstelle",
+    "trans": [
+      "名. 成本中心，费用归属的部门编号（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Weiterbildung",
+    "trans": [
+      "名. 进修，继续教育（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Schulung",
+    "trans": [
+      "名. （短期的）业务培训（复数 -en）"
+    ]
+  },
+  {
+    "name": "weiterbilden",
+    "trans": [
+      "动. （sich）进修，继续学习（可分）"
+    ]
+  },
+  {
+    "name": "der Bildungsurlaub",
+    "trans": [
+      "名. 进修假，多数联邦州的员工可带薪去上课，要另外申请（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Umschulung",
+    "trans": [
+      "名. 转行培训，学一门新职业（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Zusatzqualifikation",
+    "trans": [
+      "名. 额外的技能或证书（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Mitarbeitergespräch",
+    "trans": [
+      "名. （员工和上司的）定期面谈，通常一年一次，谈表现和目标（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Verbesserungspotenzial",
+    "trans": [
+      "名. 可以改进的地方，提升空间（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Wertschätzung",
+    "trans": [
+      "名. 尊重，重视，认可（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Zielvereinbarung",
+    "trans": [
+      "名. （和上司商定的）年度目标协议，常和奖金挂钩（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Gehaltsverhandlung",
+    "trans": [
+      "名. 谈工资，薪资谈判（复数 -en）"
+    ]
+  },
+  {
+    "name": "befördern",
+    "trans": [
+      "动. 提拔，使晋升；运送"
+    ]
+  },
+  {
+    "name": "aufsteigen",
+    "trans": [
+      "动. 晋升；登上，上升（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "die Führungsposition",
+    "trans": [
+      "名. 领导职位（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Mentor",
+    "trans": [
+      "名. 导师，带新人的前辈（复数 -en；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Beschwerde",
+    "trans": [
+      "名. 投诉，抱怨；（复数）病痛，不适（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Mobbing",
+    "trans": [
+      "名. （学校、职场中的）霸凌，排挤（无复数）"
+    ]
+  },
+  {
+    "name": "die Abmahnung",
+    "trans": [
+      "名. （雇主或律师发出的）书面警告（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Kurzarbeit",
+    "trans": [
+      "名. 短时工作制，活儿少时缩短工时，部分工资损失由就业局补（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Stellenabbau",
+    "trans": [
+      "名. 裁员，削减岗位（无复数）"
+    ]
+  },
+  {
+    "name": "betriebsbedingt",
+    "trans": [
+      "形. （解雇等）因企业经营原因的，不是员工的错"
+    ]
+  },
+  {
+    "name": "fristlos",
+    "trans": [
+      "形. 不必提前通知、立即生效的（解约、解雇）"
+    ]
+  },
+  {
+    "name": "der Kündigungsschutz",
+    "trans": [
+      "名. 解雇保护，雇主不能随意辞退人的法律规定（无复数）"
+    ]
+  },
+  {
+    "name": "die Kündigungsschutzklage",
+    "trans": [
+      "名. 被解雇后提起的诉讼，要在收到书面通知后三周内提出（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Arbeitsgericht",
+    "trans": [
+      "名. 劳动法院（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Aufhebungsvertrag",
+    "trans": [
+      "名. 协商解约协议，双方同意结束工作关系；签了可能一段时间领不到失业金（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Sperrzeit",
+    "trans": [
+      "名. 失业金停发期，例如自己主动辞职又没有重要理由时（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Abfindung",
+    "trans": [
+      "名. 离职补偿金，法律上并非人人都有权拿到（复数 -en）"
+    ]
+  },
+  {
+    "name": "freistellen",
+    "trans": [
+      "动. 让（某人）不用上班；免除（工作）（可分）"
+    ]
+  },
+  {
+    "name": "das Zwischenzeugnis",
+    "trans": [
+      "名. （在职期间开的）中期工作鉴定，例如换上司时可以要（复数 -se）"
+    ]
+  },
+  {
+    "name": "das Arbeitszeugnis",
+    "trans": [
+      "名. （离职时雇主写的）工作鉴定，在德国求职时要附上（复数 -se）"
+    ]
+  },
+  {
+    "name": "die Gewerkschaft",
+    "trans": [
+      "名. 工会（复数 -en）"
+    ]
+  },
+  {
+    "name": "duzen",
+    "trans": [
+      "动. 用“你”称呼"
+    ]
+  },
+  {
+    "name": "der Einstand",
+    "trans": [
+      "名. （新人）入职请同事吃喝的小聚，德国公司的习惯（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Dresscode",
+    "trans": [
+      "名. 着装要求（复数 -s）"
+    ]
+  },
+  {
+    "name": "Mahlzeit",
+    "trans": [
+      "感. 中午好（中午前后在公司碰到同事时的问候；口语）"
+    ]
+  },
+  {
+    "name": "die Fahrgemeinschaft",
+    "trans": [
+      "名. 拼车，几个人合坐一辆车上班（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Betriebsfeier",
+    "trans": [
+      "名. 公司聚会（复数 -n）"
+    ]
+  }
+]
