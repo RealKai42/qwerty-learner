@@ -9508,8 +9508,8 @@
     {"pos":"prep.","zh":"由于","en":"Owing to the rain, the game was cancelled.","enZh":"由于下雨，比赛取消了。"}
   ],
   "own": [
-    {"pos":"v.","zh":"拥有"},
-    {"pos":"adj.","zh":"自己的","en":"She wants her own room in the new house.","enZh":"她想在新房子里有一间属于自己的房间。"}
+    {"pos":"adj.","zh":"自己的"},
+    {"pos":"v.","zh":"拥有","en":"My uncle owns a small shop.","enZh":"我叔叔拥有一家小店。","form":"owns"}
   ],
   "pace": [
     {"pos":"n.","zh":"步速；步伐"},
