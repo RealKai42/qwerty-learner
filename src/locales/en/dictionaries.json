@@ -33,6 +33,7 @@
     "沪外教版": "Shanghai Foreign Language",
     "英语写作": "Writing",
     "CEFR": "CEFR",
+    "剑桥少儿": "Young Learners",
     "湘少版": "Xiangshao",
     "闽教版": "Minjiao",
     "人教精通版": "PEP Jingtong",
@@ -513,7 +514,7 @@
       "description": "Everyday English for study and work"
     },
     "pet-2024": {
-      "description": "Cambridge English, 2024"
+      "description": "B1 Preliminary words: the first 1871 by topic, then the rest of the official 2025 list"
     },
     "gmat": {
       "description": "GMAT vocabulary"
@@ -808,7 +809,19 @@
       "description": "IELTS Listening in 18 days, day 18"
     },
     "ket": {
-      "description": "KET 2021 words"
+      "description": "A2 Key words: the first 1147 by topic, then the rest of the official 2025 list"
+    },
+    "yle-starters": {
+      "name": "Pre A1 Starters",
+      "description": "Cambridge Young Learners Starters word list, with the numbers 1 to 20"
+    },
+    "yle-movers": {
+      "name": "A1 Movers",
+      "description": "Words new in Cambridge Young Learners Movers, with 21 to 100 and fourth to twentieth"
+    },
+    "yle-flyers": {
+      "name": "A2 Flyers",
+      "description": "Words new in Cambridge Young Learners Flyers"
     },
     "act-words": {
       "name": "ACT",
@@ -2574,6 +2587,11 @@
     "多邻国": "Duolingo",
     "多邻国分级词汇": "Duolingo by level",
     "CEFR 词汇": "CEFR words",
+    "剑桥少儿 · KET · PET · FCE": "Cambridge exams",
+    "剑桥少儿英语": "Cambridge Young Learners",
+    "一级 Starters": "Starters",
+    "二级 Movers": "Movers",
+    "三级 Flyers": "Flyers",
     "日常英语": "Everyday English",
     "常用词": "Common words",
     "超频单词": "Very common words",

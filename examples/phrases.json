@@ -5344,6 +5344,16 @@
         "zh": "我们的车在这么长的旅途中很可能会抛锚。",
         "k": "use",
         "m": "主语为车或机器，不用被动"
+      },
+      {
+        "for": [
+          "出故障；（车）抛锚"
+        ],
+        "en": "Our car broke down on the way home.",
+        "zh": "我们的车在回家路上抛锚了。",
+        "form": "broke down",
+        "k": "use",
+        "m": "名词 breakdown 指故障。"
       }
     ]
   },
@@ -5496,7 +5506,7 @@
     "other": [
       {
         "for": [
-          "phr. 分手"
+          "（学校）放假；分手"
         ],
         "en": "Tom and Lucy decided to break up after two years of dating.",
         "zh": "汤姆和露西恋爱两年后决定分手。",
@@ -7418,7 +7428,7 @@
     "other": [
       {
         "for": [
-          "v. 办理登机",
+          "（旅馆）登记入住；（机场）办理登机手续",
           "办理登机手续"
         ],
         "en": "Passengers should check in at the airport two hours before departure.",
@@ -15895,7 +15905,18 @@
   "give way": {
     "en": "The old bridge gave way under the heavy truck.",
     "zh": "那座旧桥在重型卡车的重压下坍塌了。",
-    "form": "gave way"
+    "form": "gave way",
+    "other": [
+      {
+        "for": [
+          "让路；让步"
+        ],
+        "en": "Give way to cars coming from the right.",
+        "zh": "要给右边来的车让路。",
+        "k": "use",
+        "m": "让步接to；交通让行美式多用yield。"
+      }
+    ]
   },
   "give way to": {
     "en": "Steam trains gradually gave way to electric ones.",
@@ -16534,15 +16555,6 @@
     "en": "Do you think this blue tie will go with my gray suit?",
     "zh": "你觉得这条蓝领带和我的灰色西装相配吗？",
     "other": [
-      {
-        "for": [
-          "phr. 陪伴；与...一起"
-        ],
-        "en": "Would you like me to go with you to the hospital?",
-        "zh": "要不要我陪你一起去医院？",
-        "k": "diff",
-        "m": "此处表陪同前往，区别于“与…相配”。"
-      },
       {
         "for": [
           "同…一致；跟…谈恋爱；带有；领会"
@@ -21179,6 +21191,21 @@
     "form": [
       "keep",
       "in"
+    ],
+    "other": [
+      {
+        "for": [
+          "不让外出；把……留在里面"
+        ],
+        "en": "Our teacher kept us in after school.",
+        "zh": "放学后老师把我们留在学校里。",
+        "form": [
+          "kept",
+          "in"
+        ],
+        "k": "diff",
+        "m": "keep in 忍住、留在里面；keep out 挡在外面"
+      }
     ]
   },
   "keep in good health": {
@@ -23042,7 +23069,18 @@
   },
   "look at": {
     "en": "Please look at the budget carefully before you sign it.",
-    "zh": "签字之前请仔细审视一下预算。"
+    "zh": "签字之前请仔细审视一下预算。",
+    "other": [
+      {
+        "for": [
+          "看"
+        ],
+        "en": "Look at the picture on the wall.",
+        "zh": "看墙上的那幅画。",
+        "k": "diff",
+        "m": "look at主动看；see看见；watch看动态"
+      }
+    ]
   },
   "look away": {
     "en": "She had to look away when the nurse took out the needle.",
@@ -23430,7 +23468,18 @@
   },
   "lots of": {
     "en": "We had lots of fun at the beach last weekend.",
-    "zh": "上周末我们在海滩玩得非常开心。"
+    "zh": "上周末我们在海滩玩得非常开心。",
+    "other": [
+      {
+        "for": [
+          "许多；大量"
+        ],
+        "en": "There were lots of people on the beach.",
+        "zh": "沙滩上有许多人。",
+        "k": "use",
+        "m": "可数、不可数均可接；语气偏口语。"
+      }
+    ]
   },
   "lottery ticket": {
     "en": "My uncle bought a lottery ticket and won a small prize.",
@@ -26124,7 +26173,7 @@
     "other": [
       {
         "for": [
-          "phrase. 在船上",
+          "在船上；在飞机（火车）上",
           "在船上；〔美国〕在车上；〈口〉【棒】出垒"
         ],
         "en": "All the sailors were on board when the ship left harbor.",
@@ -28438,6 +28487,16 @@
         "zh": "我五点钟去学校接女儿。",
         "k": "diff",
         "m": "pick up接走，drop off送到"
+      },
+      {
+        "for": [
+          "捡起；拿起",
+          "捡起；（开车）接（人）"
+        ],
+        "en": "Please pick up your toys from the floor.",
+        "zh": "请把地上的玩具捡起来。",
+        "k": "use",
+        "m": "代词放中间：pick it up。"
       }
     ]
   },
@@ -30291,6 +30350,15 @@
         "zh": "趁我还没忘，让我记下你的电话号码。",
         "k": "diff",
         "m": "put down指记下备忘，同write/note down"
+      },
+      {
+        "for": [
+          "放下；写下"
+        ],
+        "en": "Put down your pens and listen, please.",
+        "zh": "请放下笔，听我说。",
+        "k": "use",
+        "m": "代词放中间：put it down。"
       }
     ]
   },
@@ -34070,6 +34138,15 @@
         "zh": "我们必须早点动身，才能在天黑前到达村子。",
         "k": "use",
         "m": "set out to do 表“着手、打算做”"
+      },
+      {
+        "for": [
+          "出发；动身"
+        ],
+        "en": "We set out early in the morning.",
+        "zh": "我们一大早就出发了。",
+        "k": "use",
+        "m": "set out to do 指着手做某事。"
       }
     ]
   },
@@ -37181,6 +37258,15 @@
         "zh": "请在客人到来之前把这些脏盘子拿走。",
         "k": "use",
         "m": "代词作宾语须放中间：take them away"
+      },
+      {
+        "for": [
+          "拿走；（食物）带走"
+        ],
+        "en": "Two burgers to take away, please.",
+        "zh": "请给我两个汉堡，带走。",
+        "k": "use",
+        "m": "名词 takeaway 指外卖。"
       }
     ]
   },
@@ -39858,15 +39944,6 @@
     "other": [
       {
         "for": [
-          "phr. 关闭"
-        ],
-        "en": "Please turn off your phone before the movie starts.",
-        "zh": "电影开始前请关闭你的手机。",
-        "k": "use",
-        "m": "用于电器开关；代词须居中：turn it off"
-      },
-      {
-        "for": [
           "v. 关掉"
         ],
         "en": "Please turn off the television and go to bed.",
@@ -39918,6 +39995,16 @@
         "zh": "睡觉前请把电视关掉。",
         "k": "use",
         "m": "代词居中：turn it off"
+      },
+      {
+        "for": [
+          "关掉（电器等）",
+          "phr. 关闭"
+        ],
+        "en": "Please turn off the lights before you leave.",
+        "zh": "离开前请把灯关掉。",
+        "k": "use",
+        "m": "代词居中：turn it off；反义为 turn on。"
       }
     ]
   },
@@ -41433,6 +41520,16 @@
         "zh": "干得好，你考了全班最高分！",
         "k": "use",
         "m": "用于夸奖已完成的成绩；鼓励尝试用 go on"
+      },
+      {
+        "for": [
+          "做得好",
+          "int. 做得好；干得好"
+        ],
+        "en": "Well done! You got all the answers right.",
+        "zh": "做得好！你全都答对了。",
+        "k": "diff",
+        "m": "牛排well done是全熟；Well done!是干得好"
       }
     ]
   },
@@ -71358,7 +71455,18 @@
   },
   "go together": {
     "en": "If you're heading to the library, we can go together.",
-    "zh": "如果你要去图书馆，我们可以一起去。"
+    "zh": "如果你要去图书馆，我们可以一起去。",
+    "other": [
+      {
+        "for": [
+          "相配；协调"
+        ],
+        "en": "That hat and coat go together really well.",
+        "zh": "那顶帽子和那件大衣很相配。",
+        "k": "use",
+        "m": "go with 后接东西；go together 后不接。"
+      }
+    ]
   },
   "go went gone": {
     "en": "I go today, she went yesterday, and they have gone already.",
@@ -73191,7 +73299,17 @@
   },
   "look at practice": {
     "en": "The report takes a close look at practice in rural schools.",
-    "zh": "这份报告仔细考察了乡村学校的实际做法。"
+    "zh": "这份报告仔细考察了乡村学校的实际做法。",
+    "other": [
+      {
+        "for": [
+          "观看训练；看练习"
+        ],
+        "en": "We went to look at practice before the big match.",
+        "zh": "大赛前我们去看了训练。",
+        "none": "见例句"
+      }
+    ]
   },
   "look at sb. do sth.": {
     "en": "She looked at him cross the finish line and cheered loudly.",
@@ -119875,5 +119993,106 @@
   "Spring Street": {
     "en": "The new bakery on Spring Street opens at seven every day.",
     "zh": "春天大街上的那家新面包店每天七点开门。"
+  },
+  "baseball cap": {
+    "en": "He wore a red baseball cap to the game.",
+    "zh": "他戴着一顶红色棒球帽去看比赛。"
+  },
+  "don't worry": {
+    "en": "Don't worry, we still have plenty of time.",
+    "zh": "别担心，我们还有很多时间。"
+  },
+  "me too": {
+    "en": "\"I love pizza.\" \"Me too!\"",
+    "zh": "“我喜欢吃比萨。”“我也是！”"
+  },
+  "oh dear": {
+    "en": "Oh dear, I've left my keys at home!",
+    "zh": "哎呀，我把钥匙落在家里了！"
+  },
+  "see you": {
+    "en": "See you tomorrow at school!",
+    "zh": "明天学校见！"
+  },
+  "tennis racket": {
+    "en": "She got a new tennis racket for her birthday.",
+    "zh": "她过生日时收到了一副新网球拍。"
+  },
+  "be called": {
+    "en": "Their new puppy is going to be called Lucky.",
+    "zh": "他们的新小狗要取名叫幸运。"
+  },
+  "get undressed": {
+    "en": "He got undressed and went straight to bed.",
+    "zh": "他脱了衣服，直接上床睡觉了。",
+    "form": "got undressed"
+  },
+  "ice skates": {
+    "en": "I need a new pair of ice skates this winter.",
+    "zh": "今年冬天我需要一双新冰鞋。"
+  },
+  "pop star": {
+    "en": "She wants to be a famous pop star one day.",
+    "zh": "她想有一天成为著名的流行歌星。"
+  },
+  "roller skates": {
+    "en": "Put on your roller skates and let's go to the park.",
+    "zh": "穿上你的旱冰鞋，我们去公园吧。"
+  },
+  "by yourself": {
+    "en": "Did you make this cake by yourself?",
+    "zh": "这个蛋糕是你自己一个人做的吗？"
+  },
+  "if you want": {
+    "en": "You can come with us if you want.",
+    "zh": "如果你想的话，可以跟我们一起去。"
+  },
+  "you're welcome": {
+    "en": "\"Thank you for your help.\" \"You're welcome.\"",
+    "zh": "“谢谢你的帮助。”“不客气。”"
+  },
+  "all sorts of": {
+    "en": "The museum has all sorts of old toys.",
+    "zh": "博物馆里有各种各样的旧玩具。"
+  },
+  "business person": {
+    "en": "My aunt is a successful business person.",
+    "zh": "我姑姑是一位成功的商人。"
+  },
+  "poor thing": {
+    "en": "Poor thing! She has been ill all week.",
+    "zh": "真可怜！她病了整整一周。"
+  },
+  "brand new": {
+    "en": "They have just moved into a brand new house.",
+    "zh": "他们刚搬进一栋全新的房子。"
+  },
+  "in ink": {
+    "en": "Please fill in the form in ink, not in pencil.",
+    "zh": "请用墨水填写表格，不要用铅笔。"
+  },
+  "in pencil": {
+    "en": "Write your answers in pencil so you can change them.",
+    "zh": "用铅笔写答案，这样可以修改。"
+  },
+  "made from": {
+    "en": "This soft cheese is made from goat's milk.",
+    "zh": "这种软奶酪是用山羊奶做成的。"
+  },
+  "navy blue": {
+    "en": "All the pupils wear navy blue sweaters.",
+    "zh": "所有学生都穿海军蓝的毛衣。"
+  },
+  "stay behind": {
+    "en": "I had to stay behind after class to finish my work.",
+    "zh": "下课后我得留下来把作业做完。"
+  },
+  "trash can": {
+    "en": "Throw the empty bottle in the trash can.",
+    "zh": "把空瓶子扔进垃圾桶。"
+  },
+  "you know": {
+    "en": "You know, I've never been to the seaside.",
+    "zh": "你知道，我从来没去过海边。"
   }
 }

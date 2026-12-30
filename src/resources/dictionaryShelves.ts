@@ -866,9 +866,18 @@ export const dictionaryTabs: DictionaryTab[] = [
         ],
       },
       {
-        name: 'KET · PET · FCE',
-        accepts: hasTag('KET', 'PET', 'FCE', 'CEFR'),
+        name: '剑桥少儿 · KET · PET · FCE',
+        accepts: hasTag('剑桥少儿', 'KET', 'PET', 'FCE', 'CEFR'),
         items: [
+          {
+            name: '剑桥少儿英语',
+            next: 'level',
+            volumes: [
+              ['yle-starters', '一级 Starters'],
+              ['yle-movers', '二级 Movers'],
+              ['yle-flyers', '三级 Flyers'],
+            ],
+          },
           'ket',
           'pet-2024',
           'fce-words',
