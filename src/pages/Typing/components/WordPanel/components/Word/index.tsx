@@ -55,11 +55,20 @@ import type { IWordRecord } from '@/utils/db/record'
 import type { WordDraft } from '@/utils/db/wordDraft'
 import { createWordDraft } from '@/utils/db/wordDraft'
 import { getCharToPress } from '@/utils/fingers'
-import { keyOfHangul, splitHangul } from '@/utils/hangul'
+import { keyOfHangul } from '@/utils/hangul'
 import { formatHotkey, isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { readImePunctuation } from '@/utils/inputMethod'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
-import { NO_OPEN_KEYS, drawTyped, hasLatinAccents, hasLetterKeys, readLetterKey, readRest, readRestKey } from '@/utils/letterKeys'
+import {
+  NO_OPEN_KEYS,
+  drawTyped,
+  hasLatinAccents,
+  hasLetterKeys,
+  readLetterKey,
+  readRest,
+  readRestKey,
+  splitLetter,
+} from '@/utils/letterKeys'
 import { getThinkingTime } from '@/utils/review/slowRecall'
 import { hasOwnWriting, isWritingHidden } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
@@ -406,6 +415,9 @@ export default function WordComponent({
   /** A key that can still belong to the word before: the e for an umlaut at its end, or the second n for ん. */
   const spareAtEndRef = useRef({ key: '', time: 0 })
 
+  /** The keys of the letter that were right before the mistake on show: the ㅎ and ㅏ of 한, or the o of œ. */
+  const rightKeysRef = useRef(0)
+
   const noteFirstKey = () => {
     if (appearedAtRef.current === undefined) return
     firstKeyTimeRef.current = Math.round(performance.now() - appearedAtRef.current)
@@ -430,6 +442,7 @@ export default function WordComponent({
       return
     }
     const reading = readLetterKey(wordState.displayWord[at], text, wordState.openKeys, isIgnoreCase)
+    if (reading.kind === 'other') rightKeysRef.current = wordState.openKeys.typed.length
     if (reading.kind === 'half' || reading.kind === 'spare') playKeySound()
     if (reading.kind === 'half') {
       noteFirstKey()
@@ -1026,10 +1039,12 @@ export default function WordComponent({
     const letter = wordState.displayWord[at]
     if (letter === undefined || wordState.isFinished || !isLetterGiven(at)) return undefined
     if (letter === EXPLICIT_SPACE) return ' '
-    if (isShowingFingers) return getCharToPress(letter, wordState.openKeys.typed.length, isIgnoreCase)
-    const letters = splitHangul(letter)
-    const next = letters[keysToPass > 0 ? letters.length - keysToPass : wordState.openKeys.typed.length]
-    return keyOfHangul(next ?? '') ?? letter.toLowerCase()
+    const letters = splitLetter(letter)
+    let lettersTyped = wordState.openKeys.typed.length
+    if (keysToPass > 0) lettersTyped = letters.length - keysToPass
+    else if (isMistakeOnShow) lettersTyped = hasKeys ? rightKeysRef.current : 0
+    if (isShowingFingers) return getCharToPress(letter, lettersTyped, isIgnoreCase)
+    return keyOfHangul(letters[lettersTyped] ?? '') ?? letter.toLowerCase()
   }
 
   const letterTip = getLetterTip(wordState.displayWord, isLetterGiven, wordState.isFinished)

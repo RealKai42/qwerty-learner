@@ -1,5 +1,5 @@
 import { toPlainKeys } from './letterKeys'
-import { straightenQuotes, withoutAccent } from './text'
+import { straightenQuotes } from './text'
 
 /** What each finger types, from the left little finger to the right one. The same as in the picture of the hands. */
 const FINGER_KEYS = ['`12qaz', '3wsx', '4edc', '56rfvtgb', '7yhnujm', '8ik,', '9ol.', "0-=p[]\\;'/"]
@@ -34,12 +34,14 @@ export function findKey(char: string | undefined): KeyPlace | undefined {
   return { key, finger, homeKey: HOME_KEYS[finger], isShifted: key !== char }
 }
 
-/** The character to press for a letter of a word, after `typedCount` of its keys: the second s for ß. */
+/** The character to press for a letter of a word, after `typedCount` of its keys: the second s for ß, the e for œ. */
 export function getCharToPress(letter: string, typedCount: number, isIgnoreCase: boolean): string | undefined {
   const keys = toPlainKeys(letter)
   if (keys.length === 0) return straightenQuotes(letter)
   const key = keys[typedCount]
-  return !isIgnoreCase && /^[A-Z]$/.test(withoutAccent(letter)) ? key?.toUpperCase() : key
+  // Only the first key of Œ has to be a capital.
+  const isCapital = typedCount === 0 && letter !== letter.toLowerCase()
+  return !isIgnoreCase && isCapital ? key?.toUpperCase() : key
 }
 
 /** Whether a word takes more than the three rows of letters. */

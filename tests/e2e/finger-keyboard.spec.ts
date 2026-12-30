@@ -124,6 +124,113 @@ test('a capital takes Shift only when the case matters', async ({ page }) => {
   await expect(nextKeys(page)).toHaveText(['O'])
 })
 
+/** The dictionaries of other languages, with words of the test in them. */
+const LANGUAGES = {
+  french: ['french-gaozhong', 'French_Gaozhong'],
+  german: ['NewGenerationCollegeGerman1', 'NewGenerationCollegeGerman1'],
+  korean: ['yonsei-korean-1', 'YonseiKorean1'],
+}
+
+async function openLanguage(page: Page, language: keyof typeof LANGUAGES, words: string[], storage: Record<string, unknown> = {}) {
+  const [id, file] = LANGUAGES[language]
+  await setBefore(page, { ...ON, ...storage })
+  await page.addInitScript((id) => localStorage.setItem('currentDict', JSON.stringify(id)), id)
+  await page.route(`**/dicts/${file}.json*`, (route) => route.fulfill({ json: words.map((name) => ({ name, trans: ['释义'] })) }))
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe(words[0])
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+}
+
+/** What the keyboard shows from now on, each key once. */
+const watchKeys = (page: Page, testId: string) =>
+  page.evaluateHandle((testId) => {
+    const read = () => document.querySelector(`[data-testid="${testId}"] [data-next]`)?.textContent ?? ''
+    const seen = [read()]
+    new MutationObserver(() => read() !== seen[seen.length - 1] && seen.push(read())).observe(document.body, {
+      subtree: true,
+      childList: true,
+      attributes: true,
+    })
+    return seen
+  }, testId)
+
+for (const [language, words, keys] of [
+  ['french', ["l'œil", 'garçon'], ['L', "'", 'O', 'E', 'I', 'L', 'G', 'A', 'R', 'C']],
+  ['german', ['süß', 'Übung'], ['S', 'U', 'S', 'S', 'U', 'B', 'U']],
+] as const) {
+  test(`${language}: a letter without a key of its own shows the plain ones, one by one`, async ({ page }) => {
+    await openLanguage(page, language, [...words])
+    await expect(page.getByTestId('letter-keyboard')).toHaveCount(0)
+    await expect(keyboard(page)).toBeVisible()
+    for (const [index, key] of keys.entries()) {
+      await expect(nextKeys(page), `key ${index}`).toHaveText([key])
+      await page.keyboard.press(key.toLowerCase())
+    }
+  })
+}
+
+test('a mistake that stays in the word moves on to the rest of the letter, and Backspace goes back', async ({ page }) => {
+  await openLanguage(page, 'french', ['œil', 'été'], { errorHandleConfig: { type: 'continue' } })
+  await page.keyboard.press('x')
+  await expect(nextKeys(page)).toHaveText(['E'])
+  await page.keyboard.press('e')
+  await expect(nextKeys(page)).toHaveText(['I'])
+  await page.keyboard.press('Backspace')
+  await expect(nextKeys(page)).toHaveText(['O'])
+  await page.keyboard.press('o')
+  await expect(nextKeys(page)).toHaveText(['E'])
+  await page.keyboard.press('Backspace')
+  await expect(nextKeys(page)).toHaveText(['O'])
+  await page.keyboard.type('oeil')
+  await expect.poll(() => readWord(page)).toBe('été')
+  await expect(nextKeys(page)).toHaveText(['E'])
+})
+
+test('a capital Œ takes Shift for its first key only, when the case matters', async ({ page }) => {
+  await openLanguage(page, 'french', ['Œuf', 'été'], { isIgnoreCase: false })
+  await expect(nextKeys(page)).toHaveText(['O', 'Shift'])
+  await page.keyboard.type('O')
+  await expect(nextKeys(page)).toHaveText(['E'])
+})
+
+test('a mistake in the middle of a letter does not show its first key again before the word starts over', async ({ page }) => {
+  await openLanguage(page, 'french', ['nœud', 'été'])
+  await page.keyboard.type('no')
+  await expect(nextKeys(page)).toHaveText(['E'])
+  const seen = await watchKeys(page, 'finger-keyboard')
+  await page.keyboard.press('x')
+  await expect(nextKeys(page)).toHaveText(['N'])
+  expect(await seen.jsonValue()).toEqual(['E', 'N'])
+})
+
+test('in Korean too, the right key stays after a mistake', async ({ page }) => {
+  await openLanguage(page, 'korean', ['한국', '나'])
+  // ㅎ and ㅏ, with ㄴ to come.
+  await page.keyboard.press('g')
+  await page.keyboard.press('k')
+  const next = page.getByTestId('letter-keyboard').locator('[data-next]')
+  await expect(next).toHaveText(['ㄴS'])
+  const seen = await watchKeys(page, 'letter-keyboard')
+  await page.keyboard.press('q')
+  await expect(next).toHaveText(['ㅎG'])
+  expect(await seen.jsonValue()).toEqual(['ㄴS', 'ㅎG'])
+})
+
+test('a pause and a change of dictionary leave one keyboard, with the right key', async ({ page }) => {
+  await openLanguage(page, 'german', ['süß', 'Übung'])
+  await page.keyboard.type('sues')
+  await expect(nextKeys(page)).toHaveText(['S'])
+  await page.getByRole('button', { name: '暂停' }).click()
+  await expect(page.getByText(/按任意键/)).toBeVisible()
+  await expect(nextKeys(page)).toHaveText(['S'])
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  await page.keyboard.press('s')
+  await expect.poll(() => readWord(page)).toBe('Übung')
+  await expect(nextKeys(page)).toHaveText(['U'])
+})
+
 test('Korean keeps its own keyboard, without a second switch', async ({ page }) => {
   await setBefore(page, ON)
   await page.addInitScript(() => localStorage.setItem('currentDict', '"yonsei-korean-1"'))

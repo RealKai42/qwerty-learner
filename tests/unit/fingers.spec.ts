@@ -28,6 +28,10 @@ test('letters without a key of their own are typed with the plain one', () => {
   expect(getCharToPress('é', 0, true)).toBe('e')
   expect(getCharToPress('ß', 0, true)).toBe('s')
   expect(getCharToPress('ß', 1, true)).toBe('s')
+  expect(getCharToPress('œ', 1, true)).toBe('e')
+  // The first key of Œ gives the capital.
+  expect(getCharToPress('Œ', 0, false)).toBe('O')
+  expect(getCharToPress('Œ', 1, false)).toBe('e')
   expect(getCharToPress('’', 0, true)).toBe("'")
   expect(getCharToPress('T', 0, true)).toBe('t')
   expect(getCharToPress('T', 0, false)).toBe('T')
