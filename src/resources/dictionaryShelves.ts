@@ -29,6 +29,7 @@ export type DictionaryLanguage = {
 /**
  * The languages in the switch above the shelves, in its order. To add one, give it a tab with `isOnePage` below, and the same
  * shelves as the others: 入门, 教材, 考试, 常用词和用法, 生活和工作. On a phone, there is room for seven.
+ * The names also need their English texts, and the language an entry in dictionaryAliases.ts, or the search does not know it.
  */
 export const dictionaryLanguages: DictionaryLanguage[] = [
   { id: 'en', name: '英语', letter: 'A' },

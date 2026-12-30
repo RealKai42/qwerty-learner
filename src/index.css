@@ -176,6 +176,9 @@
     outline: 2px solid var(--ring);
     outline-offset: 2px;
   }
+  @media (prefers-reduced-motion: reduce) {
+    transition-property: color, background-color;
+  }
 }
 
 /* The dictionaries of another language. */

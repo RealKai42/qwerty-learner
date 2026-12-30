@@ -164,6 +164,7 @@ export default function GalleryPage() {
             aria-pressed={position.tab === MY_TAB}
             onClick={() => {
               setSearchText('')
+              setQuery('')
               inputRef.current?.blur()
               setChosenPosition({ tab: MY_TAB, shelf: 0 })
             }}
