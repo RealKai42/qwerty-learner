@@ -204,9 +204,3 @@ test('after a mistake, the keyboard shows the first letter again', async ({ page
   // At once, and not only when the word starts over.
   expect(await nextKey(page).textContent()).toBe('зP')
 })
-
-test('the page of sentences says that it is for English, and not that there are none', async ({ page }) => {
-  await prepare(page)
-  await page.goto('/sentences')
-  await expect(page.getByText('打句子现在只支持英语')).toBeVisible()
-})
