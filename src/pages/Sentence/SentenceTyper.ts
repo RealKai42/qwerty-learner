@@ -48,7 +48,7 @@ export type TyperWord = {
   mistakeCount: number
   /** The keys that were wrong, by the place of the right character. */
   wrongKeys: LetterMistakes
-  /** The characters that are typed, in their order, each with the time since the one before it. */
+  /** The characters that are typed, in their order, each with the time since the key before it, or the time of all its keys. */
   typed: { position: number; gap: number }[]
   isPeeked: boolean
   isFinished: boolean
@@ -181,8 +181,9 @@ export class SentenceTyper implements LineTyper {
   private readonly lines: { correctCount: number; wrongCount: number; time: number; isTyped: boolean }[]
   private readonly listeners = new Set<() => void>()
   private lastKeyTime = 0
-  /** When the last character was typed. One of several keys takes the time of all of them. */
-  private lastTypedTime = 0
+  private lastGap = 0
+  /** The time that the first keys of a letter of several keys took. */
+  private partTime = 0
   /** The usual time between two keys. */
   private rhythm = 150
   private leftover: { until: number; max: number; rest: string[] } | undefined
@@ -345,6 +346,7 @@ export class SentenceTyper implements LineTyper {
     const now = performance.now()
     const gap = now - this.lastKeyTime
     this.lastKeyTime = now
+    this.lastGap = gap
     if (gap < 600) this.rhythm = this.rhythm * 0.8 + gap * 0.2
     if (this.isLeftover(character, gap, now)) return
 
@@ -387,6 +389,7 @@ export class SentenceTyper implements LineTyper {
     let word = this.word
     const { typed } = word.open
     Object.assign(word, { open: NO_OPEN_KEYS, keysToPass: 0 })
+    if (typed.length <= 1 || isWholeWord) this.partTime = 0
     // A syllable goes letter by letter while it is not complete.
     if (typed.length > 0 && !isWholeWord) {
       word.open = { typed: typed.slice(0, -1), spare: '' }
@@ -492,6 +495,8 @@ export class SentenceTyper implements LineTyper {
     if (reading.kind === 'half') {
       this.goToPlace(word, place)
       this.countKey(true)
+      // Taken back or given up, the keys before do not count.
+      this.partTime = word.open.typed.length > 0 ? this.partTime + this.lastGap : this.lastGap
     } else this.events.onKey?.(true)
     word.open = reading.open
     word.version++
@@ -545,9 +550,8 @@ export class SentenceTyper implements LineTyper {
   }
 
   private noteTyped(word: TyperWord, position: number) {
-    const now = this.lastKeyTime
-    word.typed.push({ position, gap: now - this.lastTypedTime })
-    this.lastTypedTime = now
+    word.typed.push({ position, gap: this.partTime + this.lastGap })
+    this.partTime = 0
   }
 
   /** After the last key of a word that has a mistake in it. */
@@ -654,6 +658,7 @@ export class SentenceTyper implements LineTyper {
       return
     }
 
+    this.partTime = 0
     // Before the user sees the mistake, the fingers often type some more letters. These are not further mistakes.
     word.marks[place] = { typed: character === ' ' ? '_' : character }
     const following = this.words.slice(this.current, this.current + 4).map(({ text }) => text)
