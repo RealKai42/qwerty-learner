@@ -122,8 +122,8 @@ test('opens a next volume that is finished as well at its first chapter', async 
 })
 
 test('offers no next volume where the set has no order', async ({ page }) => {
-  await setStorage(page, { currentDict: 'jsArray', currentChapter: 1 })
-  await addFinishedChapters(page, chapters('jsArray', 2, 1000))
+  await setStorage(page, { currentDict: 'jsArray', currentChapter: 2 })
+  await addFinishedChapters(page, chapters('jsArray', 3, 1000))
   await expect(recent(page).getByRole('button', { name: 'JavaScript Array 再练一遍' })).toBeVisible()
   await page.getByRole('button', { name: /^JavaScript Array，/ }).click()
   await expect(dialog(page).getByRole('button', { name: '再练一遍' })).toBeVisible()
@@ -147,7 +147,7 @@ test('shows every dictionary in one of the categories', async ({ page }) => {
   await page.getByRole('searchbox').waitFor()
   const languages = page.getByRole('radiogroup', { name: '语言' }).getByRole('radio')
   // The last one is for the dictionaries of the user, and has none here.
-  await expect(languages).toHaveText([/英语/, /日语/, /韩语/, /德语/, /法语/, /西班牙语/, /俄语/, /印尼语/, /其他/, /我的词库/])
+  await expect(languages).toHaveText([/英语/, /日语/, /韩语/, /德语/, /法语/, /西班牙语/, /俄语/, /其他/, /我的词库/])
   let total = 0
   for (const language of await languages.all()) {
     await language.click()
@@ -242,50 +242,20 @@ for (const language of ['zh', 'en'])
     await page.goto('/gallery')
     const names = page
       .getByRole('radiogroup', { name: language === 'zh' ? '语言' : 'Language' })
-      .locator('[role=radio], [aria-expanded]')
+      .getByRole('radio')
       .locator('span:last-child')
-    await expect(names).toHaveCount(10)
-    await page.getByRole('button', { name: language === 'zh' ? '更多' : 'More', exact: true }).tap()
+    await expect(names).toHaveCount(8)
     const boxes = await names.evaluateAll((spans) =>
       spans.map((span) => {
         const range = document.createRange()
         range.selectNodeContents(span)
-        const { left, right, top } = range.getBoundingClientRect()
-        return { left, right, top, lines: range.getClientRects().length }
+        const { left, right } = range.getBoundingClientRect()
+        return { left, right, lines: range.getClientRects().length }
       }),
     )
-    boxes.forEach(({ left, top, lines }, index) => {
+    boxes.forEach(({ left, lines }, index) => {
       expect(lines).toBe(1)
-      // The names of the second line start again at the left.
-      if (index > 0 && Math.abs(top - boxes[index - 1].top) < 1) expect(left).toBeGreaterThan(boxes[index - 1].right)
+      if (index > 0) expect(left).toBeGreaterThan(boxes[index - 1].right)
     })
     await context.close()
   })
-
-test('on a phone, the languages after the sixth are behind a key, and the chosen one stays on show', async ({ browser }) => {
-  const context = await browser.newContext({ viewport: { width: 390, height: 664 }, hasTouch: true, locale: 'zh-CN' })
-  const page = await context.newPage()
-  await emulatePhone(page)
-  await page.goto('/gallery')
-  const languages = page.getByRole('radiogroup', { name: '语言' })
-  const shown = languages.getByRole('radio')
-  const more = languages.getByRole('button')
-  await expect(shown).toHaveText([/英语/, /日语/, /韩语/, /德语/, /法语/, /西语/])
-  await expect(more).toHaveText('更多')
-  await more.tap()
-  await expect(more).toHaveText('收起')
-  await expect(shown).toHaveText([/英语/, /日语/, /韩语/, /德语/, /法语/, /西语/, /俄语/, /印尼语/, /其他/])
-
-  await languages.getByRole('radio', { name: '印尼语' }).tap()
-  await expect(page.getByRole('heading', { name: '常用词和用法' })).toBeVisible()
-  await more.tap()
-  await expect(shown).toHaveText([/英语/, /日语/, /韩语/, /德语/, /法语/, /印尼语/])
-  await expect(languages.getByRole('radio', { name: '印尼语' })).toBeChecked()
-
-  // Also when the page opens at it.
-  await page.goto('/gallery?language=other')
-  await expect(shown).toHaveText([/英语/, /日语/, /韩语/, /德语/, /法语/, /其他/])
-  await languages.getByRole('radio', { name: '英语' }).tap()
-  await expect(shown).toHaveText([/英语/, /日语/, /韩语/, /德语/, /法语/, /西语/])
-  await context.close()
-})

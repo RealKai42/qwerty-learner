@@ -1,0 +1,3626 @@
+[
+  {
+    "name": "charge nurse",
+    "trans": [
+      "（当班的）护理组长"
+    ],
+    "usphone": "ˈtʃɑːrdʒ ˈnɜːrs",
+    "ukphone": "ˈtʃɑːdʒ ˈnɜːs"
+  },
+  {
+    "name": "nurse manager",
+    "trans": [
+      "护士长（管整个科室）"
+    ],
+    "usphone": "ˈnɜːrs ˈmænɪdʒər",
+    "ukphone": "ˈnɜːs ˈmænɪdʒə"
+  },
+  {
+    "name": "registered nurse",
+    "trans": [
+      "注册护士"
+    ],
+    "usphone": "ˈredʒɪstərd ˈnɜːrs",
+    "ukphone": "ˈredʒɪstəd ˈnɜːs"
+  },
+  {
+    "name": "nursing assistant",
+    "trans": [
+      "护理员，护工"
+    ],
+    "usphone": "ˈnɜːrsɪŋ əˈsɪstənt",
+    "ukphone": "ˈnɜːsɪŋ əˈsɪstənt"
+  },
+  {
+    "name": "attending physician",
+    "trans": [
+      "主治医生（对病人负全责的）"
+    ],
+    "usphone": "əˈtendɪŋ fɪˈzɪʃn",
+    "ukphone": "əˈtendɪŋ fɪˈzɪʃn"
+  },
+  {
+    "name": "resident",
+    "trans": [
+      "n. 住院医生；（养老院的）住户"
+    ],
+    "usphone": "ˈrezɪdənt",
+    "ukphone": "ˈrezɪdənt"
+  },
+  {
+    "name": "hospitalist",
+    "trans": [
+      "n. 住院部专职医生"
+    ],
+    "usphone": "ˈhɑːspɪtəlɪst",
+    "ukphone": "ˈhɒspɪtəlɪst"
+  },
+  {
+    "name": "respiratory therapist",
+    "trans": [
+      "呼吸治疗师"
+    ],
+    "usphone": "ˈrespərətɔːri ˈθerəpɪst",
+    "ukphone": "rəˈspɪrətəri ˈθerəpɪst"
+  },
+  {
+    "name": "social worker",
+    "trans": [
+      "社工"
+    ],
+    "usphone": "ˈsoʊʃl ˈwɜːrkər",
+    "ukphone": "ˈsəʊʃl ˈwɜːkə"
+  },
+  {
+    "name": "next of kin",
+    "trans": [
+      "最近的亲属"
+    ],
+    "usphone": "ˈnekst əv ˈkɪn",
+    "ukphone": "ˈnekst əv ˈkɪn"
+  },
+  {
+    "name": "caregiver",
+    "trans": [
+      "n. 照护者（家人或护工）"
+    ],
+    "usphone": "ˈkerɡɪvər",
+    "ukphone": "ˈkeəɡɪvə"
+  },
+  {
+    "name": "nurses' station",
+    "trans": [
+      "护士站"
+    ],
+    "usphone": "ˈnɜːrsɪz ˈsteɪʃn",
+    "ukphone": "ˈnɜːsɪz ˈsteɪʃən"
+  },
+  {
+    "name": "med-surg unit",
+    "trans": [
+      "内外科病房"
+    ],
+    "usphone": "ˈmedsɜːrdʒ ˈjuːnɪt",
+    "ukphone": "ˈmedsɜːdʒ ˈjuːnɪt"
+  },
+  {
+    "name": "telemetry unit",
+    "trans": [
+      "心电遥测病房（远程监测心电）"
+    ],
+    "usphone": "təˈlemətri ˈjuːnɪt",
+    "ukphone": "təˈlemətri ˈjuːnɪt"
+  },
+  {
+    "name": "labor and delivery",
+    "trans": [
+      "产房，分娩区"
+    ],
+    "usphone": "ˈleɪbər ən dɪˈlɪvəri",
+    "ukphone": "ˈleɪbə ən dɪˈlɪvəri"
+  },
+  {
+    "name": "isolation room",
+    "trans": [
+      "隔离病房"
+    ],
+    "usphone": "ˌaɪsəˈleɪʃn ˈruːm",
+    "ukphone": "ˌaɪsəˈleɪʃn ˈruːm"
+  },
+  {
+    "name": "call light",
+    "trans": [
+      "呼叫灯（病人叫护士用的）"
+    ],
+    "usphone": "ˈkɔːl ˈlaɪt",
+    "ukphone": "ˈkɔːl ˈlaɪt"
+  },
+  {
+    "name": "bed rail",
+    "trans": [
+      "床栏"
+    ],
+    "usphone": "ˈbed ˈreɪl",
+    "ukphone": "ˈbed ˈreɪl"
+  },
+  {
+    "name": "stretcher",
+    "trans": [
+      "n. 担架床，推床"
+    ],
+    "usphone": "ˈstretʃər",
+    "ukphone": "ˈstretʃə"
+  },
+  {
+    "name": "crash cart",
+    "trans": [
+      "急救车（放抢救药品和器械）"
+    ],
+    "usphone": "ˈkræʃ ˈkɑːrt",
+    "ukphone": "ˈkræʃ ˈkɑːt"
+  },
+  {
+    "name": "IV pole",
+    "trans": [
+      "输液架"
+    ],
+    "usphone": "ˌaɪˈviː ˈpoʊl",
+    "ukphone": "ˌaɪˈviː ˈpəʊl"
+  },
+  {
+    "name": "make rounds",
+    "trans": [
+      "查房"
+    ],
+    "usphone": "ˈmeɪk ˈraʊndz",
+    "ukphone": "ˈmeɪk ˈraʊndz"
+  },
+  {
+    "name": "work a double",
+    "trans": [
+      "连上两个班"
+    ],
+    "usphone": "ˈwɜːrk ə ˈdʌbl",
+    "ukphone": "ˈwɜːk ə ˈdʌbl"
+  },
+  {
+    "name": "be on call",
+    "trans": [
+      "（在班外）随叫随到，待命"
+    ],
+    "usphone": "ˈbiː ɑːn ˈkɔːl",
+    "ukphone": "ˈbiː ɒn ˈkɔːl"
+  },
+  {
+    "name": "float",
+    "trans": [
+      "v. （临时）调到别的科室帮忙"
+    ],
+    "usphone": "floʊt",
+    "ukphone": "fləʊt"
+  },
+  {
+    "name": "short-staffed",
+    "trans": [
+      "adj. 人手不足的"
+    ],
+    "usphone": "ˌʃɔːrtˈstæft",
+    "ukphone": "ˌʃɔːtˈstɑːft"
+  },
+  {
+    "name": "take vitals",
+    "trans": [
+      "测生命体征"
+    ],
+    "usphone": "ˈteɪk ˈvaɪtlz",
+    "ukphone": "ˈteɪk ˈvaɪtəlz"
+  },
+  {
+    "name": "baseline",
+    "trans": [
+      "n. 基线（病人平时的水平）"
+    ],
+    "usphone": "ˈbeɪslaɪn",
+    "ukphone": "ˈbeɪslaɪn"
+  },
+  {
+    "name": "systolic pressure",
+    "trans": [
+      "收缩压（高压）"
+    ],
+    "usphone": "sɪˈstɑːlɪk ˈpreʃər",
+    "ukphone": "sɪˈstɒlɪk ˈpreʃə"
+  },
+  {
+    "name": "diastolic pressure",
+    "trans": [
+      "舒张压（低压）"
+    ],
+    "usphone": "ˌdaɪəˈstɑːlɪk ˈpreʃər",
+    "ukphone": "ˌdaɪəˈstɒlɪk ˈpreʃə"
+  },
+  {
+    "name": "blood pressure cuff",
+    "trans": [
+      "血压计袖带"
+    ],
+    "usphone": "ˈblʌd ˈpreʃər ˈkʌf",
+    "ukphone": "ˈblʌd ˈpreʃə ˈkʌf"
+  },
+  {
+    "name": "stethoscope",
+    "trans": [
+      "n. 听诊器"
+    ],
+    "usphone": "ˈsteθəskoʊp",
+    "ukphone": "ˈsteθəskəʊp"
+  },
+  {
+    "name": "apical pulse",
+    "trans": [
+      "心尖搏动（在心尖处听的心率）"
+    ],
+    "usphone": "ˈæpɪkl ˈpʌls",
+    "ukphone": "ˈæpɪkl ˈpʌls"
+  },
+  {
+    "name": "radial pulse",
+    "trans": [
+      "桡动脉脉搏（手腕处）"
+    ],
+    "usphone": "ˈreɪdiəl ˈpʌls",
+    "ukphone": "ˈreɪdiəl ˈpʌls"
+  },
+  {
+    "name": "pedal pulse",
+    "trans": [
+      "足背动脉搏动"
+    ],
+    "usphone": "ˈpedl ˈpʌls",
+    "ukphone": "ˈpedl ˈpʌls"
+  },
+  {
+    "name": "bounding pulse",
+    "trans": [
+      "洪脉（跳得很强的脉搏）"
+    ],
+    "usphone": "ˈbaʊndɪŋ ˈpʌls",
+    "ukphone": "ˈbaʊndɪŋ ˈpʌls"
+  },
+  {
+    "name": "thready pulse",
+    "trans": [
+      "细弱的脉搏"
+    ],
+    "usphone": "ˈθredi ˈpʌls",
+    "ukphone": "ˈθredi ˈpʌls"
+  },
+  {
+    "name": "respiratory rate",
+    "trans": [
+      "呼吸频率"
+    ],
+    "usphone": "ˈrespərətɔːri ˈreɪt",
+    "ukphone": "rəˈspɪrətəri ˈreɪt"
+  },
+  {
+    "name": "oxygen saturation",
+    "trans": [
+      "血氧饱和度"
+    ],
+    "usphone": "ˈɑːksɪdʒən ˌsætʃəˈreɪʃn",
+    "ukphone": "ˈɒksɪdʒən ˌsætʃəˈreɪʃn"
+  },
+  {
+    "name": "pulse oximeter",
+    "trans": [
+      "指夹式血氧仪"
+    ],
+    "usphone": "ˈpʌls ɑːkˈsɪmɪtər",
+    "ukphone": "ˈpʌls ɒkˈsɪmɪtə"
+  },
+  {
+    "name": "axillary",
+    "trans": [
+      "adj. 腋下的"
+    ],
+    "usphone": "ˈæksəˌleri",
+    "ukphone": "ˈæksɪləri"
+  },
+  {
+    "name": "tympanic thermometer",
+    "trans": [
+      "耳温计"
+    ],
+    "usphone": "tɪmˈpænɪk θərˈmɑːmɪtər",
+    "ukphone": "tɪmˈpænɪk θəˈmɒmɪtə"
+  },
+  {
+    "name": "afebrile",
+    "trans": [
+      "adj. 不发热的"
+    ],
+    "usphone": "eɪˈfebraɪl",
+    "ukphone": "eɪˈfebraɪl"
+  },
+  {
+    "name": "spike a fever",
+    "trans": [
+      "突然发高烧"
+    ],
+    "usphone": "ˈspaɪk ə ˈfiːvər",
+    "ukphone": "ˈspaɪk ə ˈfiːvə"
+  },
+  {
+    "name": "bradycardia",
+    "trans": [
+      "n. 心动过缓"
+    ],
+    "usphone": "ˌbrædiˈkɑːrdiə",
+    "ukphone": "ˌbrædiˈkɑːdiə"
+  },
+  {
+    "name": "tachycardia",
+    "trans": [
+      "n. 心动过速"
+    ],
+    "usphone": "ˌtækiˈkɑːrdiə",
+    "ukphone": "ˌtækiˈkɑːdiə"
+  },
+  {
+    "name": "hypotension",
+    "trans": [
+      "n. 低血压"
+    ],
+    "usphone": "ˌhaɪpoʊˈtenʃn",
+    "ukphone": "ˌhaɪpəʊˈtenʃən"
+  },
+  {
+    "name": "orthostatic hypotension",
+    "trans": [
+      "体位性低血压"
+    ],
+    "usphone": "ˌɔːrθəˈstætɪk ˌhaɪpoʊˈtenʃn",
+    "ukphone": "ˌɔːθəˈstætɪk ˌhaɪpəʊˈtenʃən"
+  },
+  {
+    "name": "recheck",
+    "trans": [
+      "v. 复测，再查一次"
+    ],
+    "usphone": "ˌriːˈtʃek",
+    "ukphone": "ˌriːˈtʃek"
+  },
+  {
+    "name": "head-to-toe assessment",
+    "trans": [
+      "从头到脚的全身评估"
+    ],
+    "usphone": "ˌhedtəˈtoʊ əˈsesmənt",
+    "ukphone": "ˌhedtəˈtəʊ əˈsesmənt"
+  },
+  {
+    "name": "auscultate",
+    "trans": [
+      "v. 听诊"
+    ],
+    "usphone": "ˈɔːskəlteɪt",
+    "ukphone": "ˈɔːskəlteɪt"
+  },
+  {
+    "name": "palpate",
+    "trans": [
+      "v. 触诊，用手按压检查"
+    ],
+    "usphone": "pælˈpeɪt",
+    "ukphone": "pælˈpeɪt"
+  },
+  {
+    "name": "percuss",
+    "trans": [
+      "v. 叩诊"
+    ],
+    "usphone": "pərˈkʌs",
+    "ukphone": "pəˈkʌs"
+  },
+  {
+    "name": "bowel sounds",
+    "trans": [
+      "肠鸣音"
+    ],
+    "usphone": "ˈbaʊl ˈsaʊndz",
+    "ukphone": "ˈbaʊəl ˈsaʊndz"
+  },
+  {
+    "name": "crackles",
+    "trans": [
+      "n. 湿啰音（肺里的细碎声）"
+    ],
+    "usphone": "ˈkræklz",
+    "ukphone": "ˈkræklz"
+  },
+  {
+    "name": "stridor",
+    "trans": [
+      "n. 喘鸣，喉鸣（吸气时的尖厉声音）"
+    ],
+    "usphone": "ˈstraɪdər",
+    "ukphone": "ˈstraɪdɔː"
+  },
+  {
+    "name": "labored breathing",
+    "trans": [
+      "呼吸费力"
+    ],
+    "usphone": "ˈleɪbərd ˈbriːðɪŋ",
+    "ukphone": "ˈleɪbəd ˈbriːðɪŋ"
+  },
+  {
+    "name": "dyspnea",
+    "trans": [
+      "n. 呼吸困难"
+    ],
+    "usphone": "dɪspˈniːə",
+    "ukphone": "dɪspˈniːə"
+  },
+  {
+    "name": "cyanosis",
+    "trans": [
+      "n. 发绀，皮肤黏膜发青"
+    ],
+    "usphone": "ˌsaɪəˈnoʊsɪs",
+    "ukphone": "ˌsaɪəˈnəʊsɪs"
+  },
+  {
+    "name": "capillary refill",
+    "trans": [
+      "毛细血管再充盈（按压后回血的速度）"
+    ],
+    "usphone": "ˈkæpəleri ˈriːfɪl",
+    "ukphone": "kəˈpɪləri ˈriːfɪl"
+  },
+  {
+    "name": "pallor",
+    "trans": [
+      "n. 苍白"
+    ],
+    "usphone": "ˈpælər",
+    "ukphone": "ˈpælə"
+  },
+  {
+    "name": "diaphoretic",
+    "trans": [
+      "adj. 大汗淋漓的"
+    ],
+    "usphone": "ˌdaɪəfəˈretɪk",
+    "ukphone": "ˌdaɪəfəˈretɪk"
+  },
+  {
+    "name": "jaundice",
+    "trans": [
+      "n. 黄疸"
+    ],
+    "usphone": "ˈdʒɔːndɪs",
+    "ukphone": "ˈdʒɔːndɪs"
+  },
+  {
+    "name": "edema",
+    "trans": [
+      "n. 水肿"
+    ],
+    "usphone": "ɪˈdiːmə",
+    "ukphone": "ɪˈdiːmə"
+  },
+  {
+    "name": "skin turgor",
+    "trans": [
+      "皮肤弹性（看有无脱水）"
+    ],
+    "usphone": "ˈskɪn ˈtɜːrɡər",
+    "ukphone": "ˈskɪn ˈtɜːɡə"
+  },
+  {
+    "name": "lethargic",
+    "trans": [
+      "adj. 昏昏沉沉的"
+    ],
+    "usphone": "ləˈθɑːrdʒɪk",
+    "ukphone": "ləˈθɑːdʒɪk"
+  },
+  {
+    "name": "altered mental status",
+    "trans": [
+      "神志改变"
+    ],
+    "usphone": "ˈɔːltərd ˈmentl ˈsteɪtəs",
+    "ukphone": "ˈɔːltəd ˈmentl ˈsteɪtəs"
+  },
+  {
+    "name": "alert and oriented",
+    "trans": [
+      "神志清楚、定向力正常"
+    ],
+    "usphone": "əˈlɜːrt ən ˈɔːrientɪd",
+    "ukphone": "əˈlɜːt ən ˈɔːrientɪd"
+  },
+  {
+    "name": "level of consciousness",
+    "trans": [
+      "意识水平"
+    ],
+    "usphone": "ˈlevl əv ˈkɑːnʃəsnəs",
+    "ukphone": "ˈlevl əv ˈkɒnʃəsnəs"
+  },
+  {
+    "name": "unresponsive",
+    "trans": [
+      "adj. 没有反应的"
+    ],
+    "usphone": "ˌʌnrɪˈspɑːnsɪv",
+    "ukphone": "ˌʌnrɪˈspɒnsɪv"
+  },
+  {
+    "name": "pupil",
+    "trans": [
+      "n. 瞳孔"
+    ],
+    "usphone": "ˈpjuːpl",
+    "ukphone": "ˈpjuːpl"
+  },
+  {
+    "name": "facial droop",
+    "trans": [
+      "一侧面部下垂，口角歪斜"
+    ],
+    "usphone": "ˈfeɪʃl ˈdruːp",
+    "ukphone": "ˈfeɪʃl ˈdruːp"
+  },
+  {
+    "name": "slurred speech",
+    "trans": [
+      "说话含糊不清"
+    ],
+    "usphone": "ˈslɜːrd ˈspiːtʃ",
+    "ukphone": "ˈslɜːd ˈspiːtʃ"
+  },
+  {
+    "name": "abdominal distension",
+    "trans": [
+      "腹胀，腹部膨隆"
+    ],
+    "usphone": "æbˈdɑːmɪnl dɪˈstenʃn",
+    "ukphone": "æbˈdɒmɪnl dɪˈstenʃn"
+  },
+  {
+    "name": "tenderness",
+    "trans": [
+      "n. 压痛"
+    ],
+    "usphone": "ˈtendərnəs",
+    "ukphone": "ˈtendənəs"
+  },
+  {
+    "name": "pain scale",
+    "trans": [
+      "疼痛评分表"
+    ],
+    "usphone": "ˈpeɪn ˈskeɪl",
+    "ukphone": "ˈpeɪn ˈskeɪl"
+  },
+  {
+    "name": "radiating pain",
+    "trans": [
+      "放射痛"
+    ],
+    "usphone": "ˈreɪdieɪtɪŋ ˈpeɪn",
+    "ukphone": "ˈreɪdieɪtɪŋ ˈpeɪn"
+  },
+  {
+    "name": "onset",
+    "trans": [
+      "n. （症状的）开始，起病"
+    ],
+    "usphone": "ˈɑːnset",
+    "ukphone": "ˈɒnset"
+  },
+  {
+    "name": "grimace",
+    "trans": [
+      "v. （因疼痛）皱眉，龇牙咧嘴"
+    ],
+    "usphone": "ˈɡrɪməs",
+    "ukphone": "ˈɡrɪməs"
+  },
+  {
+    "name": "rule out",
+    "trans": [
+      "排除（某种病）"
+    ],
+    "usphone": "ˈruːl ˈaʊt",
+    "ukphone": "ˈruːl ˈaʊt"
+  },
+  {
+    "name": "deteriorate",
+    "trans": [
+      "v. （病情）恶化"
+    ],
+    "usphone": "dɪˈtɪriəreɪt",
+    "ukphone": "dɪˈtɪəriəreɪt"
+  },
+  {
+    "name": "activities of daily living",
+    "trans": [
+      "日常生活活动（吃饭、穿衣、洗澡等）"
+    ],
+    "usphone": "ækˈtɪvətiz əv ˈdeɪli ˈlɪvɪŋ",
+    "ukphone": "ækˈtɪvətiz əv ˈdeɪli ˈlɪvɪŋ"
+  },
+  {
+    "name": "bed bath",
+    "trans": [
+      "床上擦浴"
+    ],
+    "usphone": "ˈbed ˈbæθ",
+    "ukphone": "ˈbed ˈbɑːθ"
+  },
+  {
+    "name": "oral care",
+    "trans": [
+      "口腔护理"
+    ],
+    "usphone": "ˈɔːrəl ˈker",
+    "ukphone": "ˈɔːrəl ˈkeə"
+  },
+  {
+    "name": "perineal care",
+    "trans": [
+      "会阴护理"
+    ],
+    "usphone": "ˌperɪˈniːəl ˈker",
+    "ukphone": "ˌperɪˈniːəl ˈkeə"
+  },
+  {
+    "name": "denture",
+    "trans": [
+      "n. 假牙"
+    ],
+    "usphone": "ˈdentʃər",
+    "ukphone": "ˈdentʃə"
+  },
+  {
+    "name": "hospital gown",
+    "trans": [
+      "病号服"
+    ],
+    "usphone": "ˈhɑːspɪtl ˈɡaʊn",
+    "ukphone": "ˈhɒspɪtl ˈɡaʊn"
+  },
+  {
+    "name": "bedpan",
+    "trans": [
+      "n. （床上用的）便盆"
+    ],
+    "usphone": "ˈbedpæn",
+    "ukphone": "ˈbedpæn"
+  },
+  {
+    "name": "urinal",
+    "trans": [
+      "n. 尿壶"
+    ],
+    "usphone": "ˈjʊrənl",
+    "ukphone": "jʊəˈraɪnl"
+  },
+  {
+    "name": "bedside commode",
+    "trans": [
+      "床旁坐便椅"
+    ],
+    "usphone": "ˈbedsaɪd kəˈmoʊd",
+    "ukphone": "ˈbedsaɪd kəˈməʊd"
+  },
+  {
+    "name": "incontinence",
+    "trans": [
+      "n. 失禁"
+    ],
+    "usphone": "ɪnˈkɑːntɪnəns",
+    "ukphone": "ɪnˈkɒntɪnəns"
+  },
+  {
+    "name": "void",
+    "trans": [
+      "v. 排尿"
+    ],
+    "usphone": "vɔɪd",
+    "ukphone": "vɔɪd"
+  },
+  {
+    "name": "bowel movement",
+    "trans": [
+      "排便，大便"
+    ],
+    "usphone": "ˈbaʊl ˈmuːvmənt",
+    "ukphone": "ˈbaʊəl ˈmuːvmənt"
+  },
+  {
+    "name": "stool softener",
+    "trans": [
+      "软便剂"
+    ],
+    "usphone": "ˈstuːl ˈsɔːfnər",
+    "ukphone": "ˈstuːl ˈsɒfnə"
+  },
+  {
+    "name": "enema",
+    "trans": [
+      "n. 灌肠"
+    ],
+    "usphone": "ˈenəmə",
+    "ukphone": "ˈenəmə"
+  },
+  {
+    "name": "turn and reposition",
+    "trans": [
+      "翻身并更换体位"
+    ],
+    "usphone": "ˈtɜːrn ən ˌriːpəˈzɪʃn",
+    "ukphone": "ˈtɜːn ən ˌriːpəˈzɪʃn"
+  },
+  {
+    "name": "draw sheet",
+    "trans": [
+      "（垫在身下移动病人的）中单"
+    ],
+    "usphone": "ˈdrɔː ˈʃiːt",
+    "ukphone": "ˈdrɔː ˈʃiːt"
+  },
+  {
+    "name": "supine",
+    "trans": [
+      "adj. 仰卧的"
+    ],
+    "usphone": "ˈsuːpaɪn",
+    "ukphone": "ˈsuːpaɪn"
+  },
+  {
+    "name": "prone",
+    "trans": [
+      "adj. 俯卧的"
+    ],
+    "usphone": "proʊn",
+    "ukphone": "prəʊn"
+  },
+  {
+    "name": "Fowler's position",
+    "trans": [
+      "半坐卧位（床头抬高的坐位）"
+    ],
+    "usphone": "ˈfaʊlərz pəˈzɪʃn",
+    "ukphone": "ˈfaʊləz pəˈzɪʃn"
+  },
+  {
+    "name": "head of the bed",
+    "trans": [
+      "床头"
+    ],
+    "usphone": "ˈhed əv ðə ˈbed",
+    "ukphone": "ˈhed əv ðə ˈbed"
+  },
+  {
+    "name": "elevate",
+    "trans": [
+      "v. 抬高，垫高"
+    ],
+    "usphone": "ˈelɪveɪt",
+    "ukphone": "ˈelɪveɪt"
+  },
+  {
+    "name": "clear liquid diet",
+    "trans": [
+      "清流质饮食"
+    ],
+    "usphone": "ˈklɪr ˈlɪkwɪd ˈdaɪɪt",
+    "ukphone": "ˈklɪə ˈlɪkwɪd ˈdaɪət"
+  },
+  {
+    "name": "thickened liquids",
+    "trans": [
+      "加稠的液体（防呛咳）"
+    ],
+    "usphone": "ˈθɪkənd ˈlɪkwɪdz",
+    "ukphone": "ˈθɪkənd ˈlɪkwɪdz"
+  },
+  {
+    "name": "swallow evaluation",
+    "trans": [
+      "吞咽功能评估"
+    ],
+    "usphone": "ˈswɑːloʊ ɪˌvæljuˈeɪʃn",
+    "ukphone": "ˈswɒləʊ ɪˌvæljuˈeɪʃn"
+  },
+  {
+    "name": "aspiration",
+    "trans": [
+      "n. 误吸"
+    ],
+    "usphone": "ˌæspəˈreɪʃn",
+    "ukphone": "ˌæspəˈreɪʃn"
+  },
+  {
+    "name": "tube feeding",
+    "trans": [
+      "管饲（用管子喂养）"
+    ],
+    "usphone": "ˈtuːb ˈfiːdɪŋ",
+    "ukphone": "ˈtjuːb ˈfiːdɪŋ"
+  },
+  {
+    "name": "intake and output",
+    "trans": [
+      "出入量（进出身体的液体量）"
+    ],
+    "usphone": "ˈɪnteɪk ən ˈaʊtpʊt",
+    "ukphone": "ˈɪnteɪk ən ˈaʊtpʊt"
+  },
+  {
+    "name": "fluid restriction",
+    "trans": [
+      "限制液体摄入"
+    ],
+    "usphone": "ˈfluːɪd rɪˈstrɪkʃn",
+    "ukphone": "ˈfluːɪd rɪˈstrɪkʃn"
+  },
+  {
+    "name": "cluster care",
+    "trans": [
+      "集中护理（一次做完，少打扰）"
+    ],
+    "usphone": "ˈklʌstər ˈker",
+    "ukphone": "ˈklʌstə ˈkeə"
+  },
+  {
+    "name": "medication administration record",
+    "trans": [
+      "给药记录单"
+    ],
+    "usphone": "ˌmedɪˈkeɪʃn ədˌmɪnɪˈstreɪʃn ˈrekərd",
+    "ukphone": "ˌmedɪˈkeɪʃn ədˌmɪnɪˈstreɪʃn ˈrekɔːd"
+  },
+  {
+    "name": "rights of medication administration",
+    "trans": [
+      "给药核对原则（几个“正确”）"
+    ],
+    "usphone": "ˈraɪts əv ˌmedɪˈkeɪʃn ədˌmɪnɪˈstreɪʃn",
+    "ukphone": "ˈraɪts əv ˌmedɪˈkeɪʃn ədˌmɪnɪˈstreɪʃn"
+  },
+  {
+    "name": "scan the wristband",
+    "trans": [
+      "扫描腕带"
+    ],
+    "usphone": "ˈskæn ðə ˈrɪstbænd",
+    "ukphone": "ˈskæn ðə ˈrɪstbænd"
+  },
+  {
+    "name": "route",
+    "trans": [
+      "n. 给药途径"
+    ],
+    "usphone": "ruːt",
+    "ukphone": "ruːt"
+  },
+  {
+    "name": "orally",
+    "trans": [
+      "adv. 口服地"
+    ],
+    "usphone": "ˈɔːrəli",
+    "ukphone": "ˈɔːrəli"
+  },
+  {
+    "name": "sublingual",
+    "trans": [
+      "adj. 舌下的"
+    ],
+    "usphone": "sʌbˈlɪŋɡwəl",
+    "ukphone": "sʌbˈlɪŋɡwəl"
+  },
+  {
+    "name": "enteric-coated",
+    "trans": [
+      "adj. 肠溶包衣的"
+    ],
+    "usphone": "enˈterɪkˌkoʊtɪd",
+    "ukphone": "enˈterɪkˌkəʊtɪd"
+  },
+  {
+    "name": "extended-release",
+    "trans": [
+      "adj. 缓释的"
+    ],
+    "usphone": "ɪkˈstendɪdrɪˌliːs",
+    "ukphone": "ɪkˈstendɪdrɪˌliːs"
+  },
+  {
+    "name": "crush",
+    "trans": [
+      "v. 压碎，碾碎"
+    ],
+    "usphone": "krʌʃ",
+    "ukphone": "krʌʃ"
+  },
+  {
+    "name": "subcutaneous injection",
+    "trans": [
+      "皮下注射"
+    ],
+    "usphone": "ˌsʌbkjuˈteɪniəs ɪnˈdʒekʃn",
+    "ukphone": "ˌsʌbkjuˈteɪniəs ɪnˈdʒekʃn"
+  },
+  {
+    "name": "intramuscular injection",
+    "trans": [
+      "肌肉注射"
+    ],
+    "usphone": "ˌɪntrəˈmʌskjələr ɪnˈdʒekʃn",
+    "ukphone": "ˌɪntrəˈmʌskjələ ɪnˈdʒekʃn"
+  },
+  {
+    "name": "intradermal",
+    "trans": [
+      "adj. 皮内的"
+    ],
+    "usphone": "ˌɪntrəˈdɜːrml",
+    "ukphone": "ˌɪntrəˈdɜːml"
+  },
+  {
+    "name": "vial",
+    "trans": [
+      "n. 小药瓶（带胶塞）"
+    ],
+    "usphone": "ˈvaɪəl",
+    "ukphone": "ˈvaɪəl"
+  },
+  {
+    "name": "ampule",
+    "trans": [
+      "n. 安瓿（要掰开的玻璃小瓶）"
+    ],
+    "usphone": "ˈæmpjuːl",
+    "ukphone": "ˈæmpjuːl"
+  },
+  {
+    "name": "draw up",
+    "trans": [
+      "抽取（药液）"
+    ],
+    "usphone": "ˈdrɔː ˈʌp",
+    "ukphone": "ˈdrɔː ˈʌp"
+  },
+  {
+    "name": "rotate sites",
+    "trans": [
+      "轮换注射部位"
+    ],
+    "usphone": "ˈroʊteɪt ˈsaɪts",
+    "ukphone": "rəʊˈteɪt ˈsaɪts"
+  },
+  {
+    "name": "transdermal patch",
+    "trans": [
+      "透皮贴剂"
+    ],
+    "usphone": "ˌtrænzˈdɜːrml ˈpætʃ",
+    "ukphone": "ˌtrænzˈdɜːml ˈpætʃ"
+  },
+  {
+    "name": "suppository",
+    "trans": [
+      "n. 栓剂"
+    ],
+    "usphone": "səˈpɑːzətɔːri",
+    "ukphone": "səˈpɒzətri"
+  },
+  {
+    "name": "nebulizer",
+    "trans": [
+      "n. 雾化器"
+    ],
+    "usphone": "ˈnebjəlaɪzər",
+    "ukphone": "ˈnebjəlaɪzə"
+  },
+  {
+    "name": "PRN",
+    "trans": [
+      "abbr. 必要时（按需给药）"
+    ],
+    "usphone": "ˌpiːɑːrˈen",
+    "ukphone": "ˌpiːɑːˈen"
+  },
+  {
+    "name": "stat",
+    "trans": [
+      "adv. 立即，马上"
+    ],
+    "usphone": "stæt",
+    "ukphone": "stæt"
+  },
+  {
+    "name": "standing order",
+    "trans": [
+      "常规医嘱（符合条件就可执行）"
+    ],
+    "usphone": "ˈstændɪŋ ˈɔːrdər",
+    "ukphone": "ˈstændɪŋ ˈɔːdə"
+  },
+  {
+    "name": "high-alert medication",
+    "trans": [
+      "高警示药品"
+    ],
+    "usphone": "ˌhaɪəˈlɜːrt ˌmedɪˈkeɪʃn",
+    "ukphone": "ˌhaɪəˈlɜːt ˌmedɪˈkeɪʃn"
+  },
+  {
+    "name": "independent double check",
+    "trans": [
+      "（两名护士）独立双人核对"
+    ],
+    "usphone": "ˌɪndɪˈpendənt ˈdʌbl ˈtʃek",
+    "ukphone": "ˌɪndɪˈpendənt ˈdʌbl ˈtʃek"
+  },
+  {
+    "name": "controlled substance",
+    "trans": [
+      "管制药品"
+    ],
+    "usphone": "kənˈtroʊld ˈsʌbstəns",
+    "ukphone": "kənˈtrəʊld ˈsʌbstəns"
+  },
+  {
+    "name": "waste a drug",
+    "trans": [
+      "（在见证下）销毁剩余药液"
+    ],
+    "usphone": "ˈweɪst ə ˈdrʌɡ",
+    "ukphone": "ˈweɪst ə ˈdrʌɡ"
+  },
+  {
+    "name": "hold a dose",
+    "trans": [
+      "暂停给药一次"
+    ],
+    "usphone": "ˈhoʊld ə ˈdoʊs",
+    "ukphone": "ˈhəʊld ə ˈdəʊs"
+  },
+  {
+    "name": "medication reconciliation",
+    "trans": [
+      "用药核对（新旧用药对照）"
+    ],
+    "usphone": "ˌmedɪˈkeɪʃn ˌrekənsɪliˈeɪʃn",
+    "ukphone": "ˌmedɪˈkeɪʃn ˌrekənsɪliˈeɪʃn"
+  },
+  {
+    "name": "adverse reaction",
+    "trans": [
+      "不良反应"
+    ],
+    "usphone": "ˈædvɜːrs riˈækʃn",
+    "ukphone": "ˈædvɜːs riˈækʃn"
+  },
+  {
+    "name": "contraindication",
+    "trans": [
+      "n. 禁忌证（不能用某种药的情况）"
+    ],
+    "usphone": "ˌkɑːntrəˌɪndɪˈkeɪʃən",
+    "ukphone": "ˌkɒntrəˌɪndɪˈkeɪʃən"
+  },
+  {
+    "name": "anticoagulant",
+    "trans": [
+      "n. 抗凝药"
+    ],
+    "usphone": "ˌæntikoʊˈæɡjələnt",
+    "ukphone": "ˌæntikəʊˈæɡjələnt"
+  },
+  {
+    "name": "opioid",
+    "trans": [
+      "n. 阿片类药物（强效止痛）"
+    ],
+    "usphone": "ˈoʊpiɔɪd",
+    "ukphone": "ˈəʊpiɔɪd"
+  },
+  {
+    "name": "sedation",
+    "trans": [
+      "n. 镇静"
+    ],
+    "usphone": "sɪˈdeɪʃn",
+    "ukphone": "sɪˈdeɪʃn"
+  },
+  {
+    "name": "peak and trough",
+    "trans": [
+      "（血药浓度的）峰值和谷值"
+    ],
+    "usphone": "ˈpiːk ən ˈtrɔːf",
+    "ukphone": "ˈpiːk ən ˈtrɒf"
+  },
+  {
+    "name": "patient-controlled analgesia",
+    "trans": [
+      "病人自控镇痛（按键给止痛药）"
+    ],
+    "usphone": "ˈpeɪʃntkənˌtroʊld ˌænəlˈdʒiːʒə",
+    "ukphone": "ˈpeɪʃntkənˌtrəʊld ˌænəlˈdʒiːziə"
+  },
+  {
+    "name": "antidote",
+    "trans": [
+      "n. 解毒剂，拮抗药"
+    ],
+    "usphone": "ˈæntidoʊt",
+    "ukphone": "ˈæntidəʊt"
+  },
+  {
+    "name": "start an IV",
+    "trans": [
+      "打留置针，建立静脉通路"
+    ],
+    "usphone": "ˈstɑːrt æn ˌaɪˈviː",
+    "ukphone": "ˈstɑːt æn ˌaɪˈviː"
+  },
+  {
+    "name": "peripheral line",
+    "trans": [
+      "外周静脉通路"
+    ],
+    "usphone": "pəˈrɪfərəl ˈlaɪn",
+    "ukphone": "pəˈrɪfərəl ˈlaɪn"
+  },
+  {
+    "name": "central line",
+    "trans": [
+      "中心静脉导管"
+    ],
+    "usphone": "ˈsentrəl ˈlaɪn",
+    "ukphone": "ˈsentrəl ˈlaɪn"
+  },
+  {
+    "name": "PICC line",
+    "trans": [
+      "经外周置入的中心静脉导管"
+    ],
+    "usphone": "ˈpɪk ˈlaɪn",
+    "ukphone": "ˈpɪk ˈlaɪn"
+  },
+  {
+    "name": "implanted port",
+    "trans": [
+      "植入式输液港"
+    ],
+    "usphone": "ɪmˈplæntɪd ˈpɔːrt",
+    "ukphone": "ɪmˈplɑːntɪd ˈpɔːt"
+  },
+  {
+    "name": "apply a tourniquet",
+    "trans": [
+      "扎止血带"
+    ],
+    "usphone": "əˈplaɪ ə ˈtɜːrnəkət",
+    "ukphone": "əˈplaɪ ə ˈtʊənɪkeɪ"
+  },
+  {
+    "name": "blood return",
+    "trans": [
+      "回血"
+    ],
+    "usphone": "ˈblʌd rɪˈtɜːrn",
+    "ukphone": "ˈblʌd rɪˈtɜːn"
+  },
+  {
+    "name": "saline lock",
+    "trans": [
+      "盐水封管的留置针（不接输液）"
+    ],
+    "usphone": "ˈseɪliːn ˈlɑːk",
+    "ukphone": "ˈseɪlaɪn ˈlɒk"
+  },
+  {
+    "name": "flush the line",
+    "trans": [
+      "冲管"
+    ],
+    "usphone": "ˈflʌʃ ðə ˈlaɪn",
+    "ukphone": "ˈflʌʃ ðə ˈlaɪn"
+  },
+  {
+    "name": "normal saline",
+    "trans": [
+      "生理盐水"
+    ],
+    "usphone": "ˈnɔːrml ˈseɪliːn",
+    "ukphone": "ˈnɔːml ˈseɪlaɪn"
+  },
+  {
+    "name": "infusion pump",
+    "trans": [
+      "输液泵"
+    ],
+    "usphone": "ɪnˈfjuːʒn ˈpʌmp",
+    "ukphone": "ɪnˈfjuːʒn ˈpʌmp"
+  },
+  {
+    "name": "drip chamber",
+    "trans": [
+      "（输液器上的）滴壶"
+    ],
+    "usphone": "ˈdrɪp ˈtʃeɪmbər",
+    "ukphone": "ˈdrɪp ˈtʃeɪmbə"
+  },
+  {
+    "name": "prime the tubing",
+    "trans": [
+      "（给输液管）排气，预充管路"
+    ],
+    "usphone": "ˈpraɪm ðə ˈtuːbɪŋ",
+    "ukphone": "ˈpraɪm ðə ˈtjuːbɪŋ"
+  },
+  {
+    "name": "piggyback",
+    "trans": [
+      "n. 小袋附加输液"
+    ],
+    "usphone": "ˈpɪɡibæk",
+    "ukphone": "ˈpɪɡibæk"
+  },
+  {
+    "name": "bolus",
+    "trans": [
+      "n. （短时间内的）快速推注，冲击量"
+    ],
+    "usphone": "ˈboʊləs",
+    "ukphone": "ˈbəʊləs"
+  },
+  {
+    "name": "IV push",
+    "trans": [
+      "静脉推注"
+    ],
+    "usphone": "ˌaɪˈviː ˈpʊʃ",
+    "ukphone": "ˌaɪˈviː ˈpʊʃ"
+  },
+  {
+    "name": "air embolism",
+    "trans": [
+      "空气栓塞"
+    ],
+    "usphone": "ˈer ˈembəlɪzəm",
+    "ukphone": "ˈeə ˈembəlɪzəm"
+  },
+  {
+    "name": "infiltration",
+    "trans": [
+      "n. （输液）渗出到皮下"
+    ],
+    "usphone": "ˌɪnfɪlˈtreɪʃn",
+    "ukphone": "ˌɪnfɪlˈtreɪʃn"
+  },
+  {
+    "name": "phlebitis",
+    "trans": [
+      "n. 静脉炎"
+    ],
+    "usphone": "fləˈbaɪtɪs",
+    "ukphone": "fləˈbaɪtɪs"
+  },
+  {
+    "name": "extravasation",
+    "trans": [
+      "n. （刺激性药物）外渗"
+    ],
+    "usphone": "ekˌstrævəˈseɪʃən",
+    "ukphone": "ɪkˌstrævəˈseɪʃən"
+  },
+  {
+    "name": "fluid overload",
+    "trans": [
+      "液体负荷过重"
+    ],
+    "usphone": "ˈfluːɪd ˈoʊvərloʊd",
+    "ukphone": "ˈfluːɪd ˈəʊvələʊd"
+  },
+  {
+    "name": "total parenteral nutrition",
+    "trans": [
+      "全肠外营养"
+    ],
+    "usphone": "ˈtoʊtl pəˈrentərəl nuːˈtrɪʃn",
+    "ukphone": "ˈtəʊtl pəˈrentərəl njuˈtrɪʃn"
+  },
+  {
+    "name": "compatible",
+    "trans": [
+      "adj. 可配伍的；（血型）相合的"
+    ],
+    "usphone": "kəmˈpætəbl",
+    "ukphone": "kəmˈpætəbl"
+  },
+  {
+    "name": "crossmatch",
+    "trans": [
+      "n. 交叉配血"
+    ],
+    "usphone": "ˈkrɔːsmætʃ",
+    "ukphone": "ˈkrɒsmætʃ"
+  },
+  {
+    "name": "packed red blood cells",
+    "trans": [
+      "浓缩红细胞"
+    ],
+    "usphone": "ˈpækt ˈred ˈblʌd ˈselz",
+    "ukphone": "ˈpækt ˈred ˈblʌd ˈselz"
+  },
+  {
+    "name": "transfusion reaction",
+    "trans": [
+      "输血反应"
+    ],
+    "usphone": "trænsˈfjuːʒn riˈækʃn",
+    "ukphone": "trænsˈfjuːʒn riˈækʃn"
+  },
+  {
+    "name": "electrolyte imbalance",
+    "trans": [
+      "电解质紊乱"
+    ],
+    "usphone": "ɪˈlektrəlaɪt ɪmˈbæləns",
+    "ukphone": "ɪˈlektrəlaɪt ɪmˈbæləns"
+  },
+  {
+    "name": "pressure injury",
+    "trans": [
+      "压力性损伤（压疮）"
+    ],
+    "usphone": "ˈpreʃər ˈɪndʒəri",
+    "ukphone": "ˈpreʃə ˈɪndʒəri"
+  },
+  {
+    "name": "bony prominence",
+    "trans": [
+      "骨突处"
+    ],
+    "usphone": "ˈboʊni ˈprɑːmɪnəns",
+    "ukphone": "ˈbəʊni ˈprɒmɪnəns"
+  },
+  {
+    "name": "sacrum",
+    "trans": [
+      "n. 骶骨，骶尾部"
+    ],
+    "usphone": "ˈseɪkrəm",
+    "ukphone": "ˈseɪkrəm"
+  },
+  {
+    "name": "non-blanchable redness",
+    "trans": [
+      "压之不褪色的发红"
+    ],
+    "usphone": "ˌnɑːnˈblæntʃəbl ˈrednəs",
+    "ukphone": "ˌnɒnˈblɑːntʃəbl ˈrednəs"
+  },
+  {
+    "name": "skin breakdown",
+    "trans": [
+      "皮肤破损"
+    ],
+    "usphone": "ˈskɪn ˈbreɪkdaʊn",
+    "ukphone": "ˈskɪn ˈbreɪkdaʊn"
+  },
+  {
+    "name": "shear",
+    "trans": [
+      "n. 剪切力（皮肤和骨头错开的力）"
+    ],
+    "usphone": "ʃɪr",
+    "ukphone": "ʃɪə"
+  },
+  {
+    "name": "skin tear",
+    "trans": [
+      "皮肤撕裂伤"
+    ],
+    "usphone": "ˈskɪn ˈter",
+    "ukphone": "ˈskɪn ˈteə"
+  },
+  {
+    "name": "wound bed",
+    "trans": [
+      "伤口床，创面"
+    ],
+    "usphone": "ˈwuːnd ˈbed",
+    "ukphone": "ˈwuːnd ˈbed"
+  },
+  {
+    "name": "granulation tissue",
+    "trans": [
+      "肉芽组织"
+    ],
+    "usphone": "ˌɡrænjəˈleɪʃn ˈtɪʃuː",
+    "ukphone": "ˌɡrænjəˈleɪʃn ˈtɪʃuː"
+  },
+  {
+    "name": "slough",
+    "trans": [
+      "n. 腐肉（黄色软组织）"
+    ],
+    "usphone": "slʌf",
+    "ukphone": "slʌf"
+  },
+  {
+    "name": "eschar",
+    "trans": [
+      "n. 焦痂（黑色硬痂）"
+    ],
+    "usphone": "ˈeskɑːr",
+    "ukphone": "ˈeskɑː"
+  },
+  {
+    "name": "debridement",
+    "trans": [
+      "n. 清创"
+    ],
+    "usphone": "dɪˈbriːdmənt",
+    "ukphone": "dɪˈbriːdmənt"
+  },
+  {
+    "name": "undermining",
+    "trans": [
+      "n. （伤口边缘下的）潜行"
+    ],
+    "usphone": "ˌʌndərˈmaɪnɪŋ",
+    "ukphone": "ˌʌndəˈmaɪnɪŋ"
+  },
+  {
+    "name": "drainage",
+    "trans": [
+      "n. （伤口）引流液，渗液"
+    ],
+    "usphone": "ˈdreɪnɪdʒ",
+    "ukphone": "ˈdreɪnɪdʒ"
+  },
+  {
+    "name": "serous",
+    "trans": [
+      "adj. 浆液性的（清亮的）"
+    ],
+    "usphone": "ˈsɪrəs",
+    "ukphone": "ˈsɪərəs"
+  },
+  {
+    "name": "serosanguineous",
+    "trans": [
+      "adj. 浆液血性的（淡红色的）"
+    ],
+    "usphone": "ˌsɪroʊsæŋˈɡwɪniəs",
+    "ukphone": "ˌsɪərəʊsæŋˈɡwɪniəs"
+  },
+  {
+    "name": "purulent",
+    "trans": [
+      "adj. 脓性的"
+    ],
+    "usphone": "ˈpjʊrələnt",
+    "ukphone": "ˈpjʊərələnt"
+  },
+  {
+    "name": "change the dressing",
+    "trans": [
+      "换药，换敷料"
+    ],
+    "usphone": "ˈtʃeɪndʒ ðə ˈdresɪŋ",
+    "ukphone": "ˈtʃeɪndʒ ðə ˈdresɪŋ"
+  },
+  {
+    "name": "gauze pad",
+    "trans": [
+      "纱布块"
+    ],
+    "usphone": "ˈɡɔːz ˈpæd",
+    "ukphone": "ˈɡɔːz ˈpæd"
+  },
+  {
+    "name": "pack a wound",
+    "trans": [
+      "填塞伤口"
+    ],
+    "usphone": "ˈpæk ə ˈwuːnd",
+    "ukphone": "ˈpæk ə ˈwuːnd"
+  },
+  {
+    "name": "negative pressure wound therapy",
+    "trans": [
+      "伤口负压治疗"
+    ],
+    "usphone": "ˈneɡətɪv ˈpreʃər ˈwuːnd ˈθerəpi",
+    "ukphone": "ˈneɡətɪv ˈpreʃə ˈwuːnd ˈθerəpi"
+  },
+  {
+    "name": "staple",
+    "trans": [
+      "n. （皮肤）缝合钉"
+    ],
+    "usphone": "ˈsteɪpl",
+    "ukphone": "ˈsteɪpl"
+  },
+  {
+    "name": "suture",
+    "trans": [
+      "n. 缝线"
+    ],
+    "usphone": "ˈsuːtʃər",
+    "ukphone": "ˈsuːtʃə"
+  },
+  {
+    "name": "incision site",
+    "trans": [
+      "切口部位"
+    ],
+    "usphone": "ɪnˈsɪʒn ˈsaɪt",
+    "ukphone": "ɪnˈsɪʒən ˈsaɪt"
+  },
+  {
+    "name": "dehiscence",
+    "trans": [
+      "n. 伤口裂开"
+    ],
+    "usphone": "dɪˈhɪsəns",
+    "ukphone": "dɪˈhɪsns"
+  },
+  {
+    "name": "evisceration",
+    "trans": [
+      "n. 内脏脱出（从裂开的伤口）"
+    ],
+    "usphone": "ɪˌvɪsəˈreɪʃn",
+    "ukphone": "ɪˌvɪsəˈreɪʃn"
+  },
+  {
+    "name": "cellulitis",
+    "trans": [
+      "n. 蜂窝织炎"
+    ],
+    "usphone": "ˌseljuˈlaɪtɪs",
+    "ukphone": "ˌseljuˈlaɪtɪs"
+  },
+  {
+    "name": "indwelling catheter",
+    "trans": [
+      "留置导尿管"
+    ],
+    "usphone": "ɪnˈdwelɪŋ ˈkæθətər",
+    "ukphone": "ˌɪnˈdwelɪŋ ˈkæθətə"
+  },
+  {
+    "name": "straight catheter",
+    "trans": [
+      "直导尿管（用完即拔）"
+    ],
+    "usphone": "ˈstreɪt ˈkæθətər",
+    "ukphone": "ˈstreɪt ˈkæθətə"
+  },
+  {
+    "name": "insert a catheter",
+    "trans": [
+      "插导尿管"
+    ],
+    "usphone": "ɪnˈsɜːrt ə ˈkæθətər",
+    "ukphone": "ɪnˈsɜːt ə ˈkæθətə"
+  },
+  {
+    "name": "drainage bag",
+    "trans": [
+      "引流袋，尿袋"
+    ],
+    "usphone": "ˈdreɪnɪdʒ ˈbæɡ",
+    "ukphone": "ˈdreɪnɪdʒ ˈbæɡ"
+  },
+  {
+    "name": "bladder scan",
+    "trans": [
+      "膀胱扫描（超声测尿量）"
+    ],
+    "usphone": "ˈblædər ˈskæn",
+    "ukphone": "ˈblædə ˈskæn"
+  },
+  {
+    "name": "urinary retention",
+    "trans": [
+      "尿潴留"
+    ],
+    "usphone": "ˈjʊrɪneri rɪˈtenʃn",
+    "ukphone": "ˈjʊərɪnəri rɪˈtenʃən"
+  },
+  {
+    "name": "nasogastric tube",
+    "trans": [
+      "鼻胃管，胃管"
+    ],
+    "usphone": "ˌneɪzoʊˈɡæstrɪk ˈtuːb",
+    "ukphone": "ˌneɪzəʊˈɡæstrɪk ˈtjuːb"
+  },
+  {
+    "name": "gastrostomy tube",
+    "trans": [
+      "胃造瘘管"
+    ],
+    "usphone": "ɡæsˈtrɑːstəmi ˈtuːb",
+    "ukphone": "ɡæsˈtrɒstəmi ˈtjuːb"
+  },
+  {
+    "name": "kinked",
+    "trans": [
+      "adj. （管子）打折的，扭结的"
+    ],
+    "usphone": "kɪŋkt",
+    "ukphone": "kɪŋkt"
+  },
+  {
+    "name": "clog",
+    "trans": [
+      "v. 堵塞（管子）"
+    ],
+    "usphone": "klɑːɡ",
+    "ukphone": "klɒɡ"
+  },
+  {
+    "name": "chest tube",
+    "trans": [
+      "胸腔引流管"
+    ],
+    "usphone": "ˈtʃest ˈtuːb",
+    "ukphone": "ˈtʃest ˈtjuːb"
+  },
+  {
+    "name": "surgical drain",
+    "trans": [
+      "术后引流管"
+    ],
+    "usphone": "ˈsɜːrdʒɪkl ˈdreɪn",
+    "ukphone": "ˈsɜːdʒɪkl ˈdreɪn"
+  },
+  {
+    "name": "nasal cannula",
+    "trans": [
+      "鼻导管（吸氧用）"
+    ],
+    "usphone": "ˈneɪzl ˈkænjʊlə",
+    "ukphone": "ˈneɪzl ˈkænjʊlə"
+  },
+  {
+    "name": "non-rebreather mask",
+    "trans": [
+      "非重复呼吸面罩（高浓度吸氧）"
+    ],
+    "usphone": "ˌnɑːnriːˈbriːðər ˈmæsk",
+    "ukphone": "ˌnɒnriːˈbriːðə ˈmɑːsk"
+  },
+  {
+    "name": "wean off",
+    "trans": [
+      "逐步撤掉（氧气、呼吸机）"
+    ],
+    "usphone": "ˈwiːn ˈɔːf",
+    "ukphone": "ˈwiːn ˈɒf"
+  },
+  {
+    "name": "endotracheal tube",
+    "trans": [
+      "气管插管"
+    ],
+    "usphone": "ˌendoʊˈtreɪkiəl ˈtuːb",
+    "ukphone": "ˌendəʊtrəˈkiːəl ˈtjuːb"
+  },
+  {
+    "name": "tracheostomy",
+    "trans": [
+      "n. 气管切开"
+    ],
+    "usphone": "ˌtreɪkiˈɑːstəmi",
+    "ukphone": "ˌtrækiˈɒstəmi"
+  },
+  {
+    "name": "suction",
+    "trans": [
+      "v. 吸痰，抽吸"
+    ],
+    "usphone": "ˈsʌkʃn",
+    "ukphone": "ˈsʌkʃn"
+  },
+  {
+    "name": "colostomy bag",
+    "trans": [
+      "结肠造口袋"
+    ],
+    "usphone": "kəˈlɑːstəmi ˈbæɡ",
+    "ukphone": "kəˈlɒstəmi ˈbæɡ"
+  },
+  {
+    "name": "stoma",
+    "trans": [
+      "n. 造口"
+    ],
+    "usphone": "ˈstoʊmə",
+    "ukphone": "ˈstəʊmə"
+  },
+  {
+    "name": "arteriovenous fistula",
+    "trans": [
+      "动静脉内瘘（透析用）"
+    ],
+    "usphone": "ɑːrˌtɪrioʊˈviːnəs ˈfɪstʃələ",
+    "ukphone": "ɑːˌtɪəriəʊˈviːnəs ˈfɪstjʊlə"
+  },
+  {
+    "name": "hemodialysis",
+    "trans": [
+      "n. 血液透析"
+    ],
+    "usphone": "ˌhemədaɪˈælɪsɪs",
+    "ukphone": "ˌhiːmədaɪˈælɪsɪs"
+  },
+  {
+    "name": "hand hygiene",
+    "trans": [
+      "手卫生"
+    ],
+    "usphone": "ˈhænd ˈhaɪdʒiːn",
+    "ukphone": "ˈhænd ˈhaɪdʒiːn"
+  },
+  {
+    "name": "standard precautions",
+    "trans": [
+      "标准预防（对所有病人都用）"
+    ],
+    "usphone": "ˈstændərd prɪˈkɔːʃnz",
+    "ukphone": "ˈstændəd prɪˈkɔːʃnz"
+  },
+  {
+    "name": "contact precautions",
+    "trans": [
+      "接触隔离措施"
+    ],
+    "usphone": "ˈkɑːntækt prɪˈkɔːʃnz",
+    "ukphone": "ˈkɒntækt prɪˈkɔːʃnz"
+  },
+  {
+    "name": "droplet precautions",
+    "trans": [
+      "飞沫隔离措施"
+    ],
+    "usphone": "ˈdrɑːplət prɪˈkɔːʃnz",
+    "ukphone": "ˈdrɒplət prɪˈkɔːʃnz"
+  },
+  {
+    "name": "airborne precautions",
+    "trans": [
+      "空气隔离措施"
+    ],
+    "usphone": "ˈerbɔːrn prɪˈkɔːʃnz",
+    "ukphone": "ˈeəbɔːn prɪˈkɔːʃnz"
+  },
+  {
+    "name": "personal protective equipment",
+    "trans": [
+      "个人防护用品"
+    ],
+    "usphone": "ˈpɜːrsənl prəˈtektɪv ɪˈkwɪpmənt",
+    "ukphone": "ˈpɜːsənl prəˈtektɪv ɪˈkwɪpmənt"
+  },
+  {
+    "name": "isolation gown",
+    "trans": [
+      "隔离衣"
+    ],
+    "usphone": "ˌaɪsəˈleɪʃn ˈɡaʊn",
+    "ukphone": "ˌaɪsəˈleɪʃn ˈɡaʊn"
+  },
+  {
+    "name": "fit test",
+    "trans": [
+      "（口罩）密合性测试"
+    ],
+    "usphone": "ˈfɪt ˈtest",
+    "ukphone": "ˈfɪt ˈtest"
+  },
+  {
+    "name": "don",
+    "trans": [
+      "v. 穿上，戴上（防护用品）"
+    ],
+    "usphone": "dɑːn",
+    "ukphone": "dɒn"
+  },
+  {
+    "name": "doff",
+    "trans": [
+      "v. 脱下（防护用品）"
+    ],
+    "usphone": "dɔːf",
+    "ukphone": "dɒf"
+  },
+  {
+    "name": "negative pressure room",
+    "trans": [
+      "负压病房"
+    ],
+    "usphone": "ˈneɡətɪv ˈpreʃər ˈruːm",
+    "ukphone": "ˈneɡətɪv ˈpreʃə ˈruːm"
+  },
+  {
+    "name": "sterile field",
+    "trans": [
+      "无菌区"
+    ],
+    "usphone": "ˈsterəl ˈfiːld",
+    "ukphone": "ˈsteraɪl ˈfiːld"
+  },
+  {
+    "name": "aseptic technique",
+    "trans": [
+      "无菌技术"
+    ],
+    "usphone": "ˌeɪˈseptɪk tekˈniːk",
+    "ukphone": "ˌeɪˈseptɪk tekˈniːk"
+  },
+  {
+    "name": "break sterility",
+    "trans": [
+      "破坏无菌状态"
+    ],
+    "usphone": "ˈbreɪk stəˈrɪləti",
+    "ukphone": "ˈbreɪk stəˈrɪləti"
+  },
+  {
+    "name": "contaminated",
+    "trans": [
+      "adj. 被污染的"
+    ],
+    "usphone": "kənˈtæməneɪtɪd",
+    "ukphone": "kənˈtæməneɪtɪd"
+  },
+  {
+    "name": "sharps container",
+    "trans": [
+      "锐器盒"
+    ],
+    "usphone": "ˈʃɑːrps kənˈteɪnər",
+    "ukphone": "ˈʃɑːps kənˈteɪnə"
+  },
+  {
+    "name": "recap a needle",
+    "trans": [
+      "给针头回套针帽"
+    ],
+    "usphone": "ˌriːˈkæp ə ˈniːdl",
+    "ukphone": "ˌriːˈkæp ə ˈniːdl"
+  },
+  {
+    "name": "needlestick injury",
+    "trans": [
+      "针刺伤"
+    ],
+    "usphone": "ˈniːdlstɪk ˈɪndʒəri",
+    "ukphone": "ˈniːdlstɪk ˈɪndʒəri"
+  },
+  {
+    "name": "biohazard bag",
+    "trans": [
+      "生物危险品袋"
+    ],
+    "usphone": "ˈbaɪoʊhæzərd ˈbæɡ",
+    "ukphone": "ˈbaɪəʊhæzəd ˈbæɡ"
+  },
+  {
+    "name": "Clostridioides difficile",
+    "trans": [
+      "艰难梭菌"
+    ],
+    "usphone": "klɑːˌstrɪdiˈɔɪdiːz ˈdɪfɪsɪl",
+    "ukphone": "klɒˌstrɪdiˈɔɪdiːz ˈdɪfɪsɪl"
+  },
+  {
+    "name": "hospital-acquired infection",
+    "trans": [
+      "医院获得性感染"
+    ],
+    "usphone": "ˌhɑːspɪtləˈkwaɪərd ɪnˈfekʃn",
+    "ukphone": "ˌhɒspɪtləˈkwaɪəd ɪnˈfekʃn"
+  },
+  {
+    "name": "immunocompromised",
+    "trans": [
+      "adj. 免疫力低下的"
+    ],
+    "usphone": "ˌɪmjənoʊˈkɑːmprəmaɪzd",
+    "ukphone": "ˌɪmjʊnəʊˈkɒmprəmaɪzd"
+  },
+  {
+    "name": "wound culture",
+    "trans": [
+      "伤口分泌物培养"
+    ],
+    "usphone": "ˈwuːnd ˈkʌltʃər",
+    "ukphone": "ˈwuːnd ˈkʌltʃə"
+  },
+  {
+    "name": "sepsis",
+    "trans": [
+      "n. 脓毒症"
+    ],
+    "usphone": "ˈsepsɪs",
+    "ukphone": "ˈsepsɪs"
+  },
+  {
+    "name": "fall risk",
+    "trans": [
+      "跌倒高风险者"
+    ],
+    "usphone": "ˈfɔːl ˈrɪsk",
+    "ukphone": "ˈfɔːl ˈrɪsk"
+  },
+  {
+    "name": "bed alarm",
+    "trans": [
+      "离床报警器"
+    ],
+    "usphone": "ˈbed əˈlɑːrm",
+    "ukphone": "ˈbed əˈlɑːm"
+  },
+  {
+    "name": "restraint",
+    "trans": [
+      "n. 约束带，约束"
+    ],
+    "usphone": "rɪˈstreɪnt",
+    "ukphone": "rɪˈstreɪnt"
+  },
+  {
+    "name": "seizure precautions",
+    "trans": [
+      "癫痫发作防护措施"
+    ],
+    "usphone": "ˈsiːʒər prɪˈkɔːʃnz",
+    "ukphone": "ˈsiːʒə prɪˈkɔːʃnz"
+  },
+  {
+    "name": "bleeding precautions",
+    "trans": [
+      "出血防护措施"
+    ],
+    "usphone": "ˈbliːdɪŋ prɪˈkɔːʃnz",
+    "ukphone": "ˈbliːdɪŋ prɪˈkɔːʃnz"
+  },
+  {
+    "name": "suicide precautions",
+    "trans": [
+      "防自杀措施"
+    ],
+    "usphone": "ˈsuːɪsaɪd prɪˈkɔːʃnz",
+    "ukphone": "ˈsuːɪsaɪd prɪˈkɔːʃnz"
+  },
+  {
+    "name": "one-to-one observation",
+    "trans": [
+      "一对一看护"
+    ],
+    "usphone": "ˌwʌntəˈwʌn ˌɑːbzərˈveɪʃn",
+    "ukphone": "ˌwʌntəˈwʌn ˌɒbzəˈveɪʃn"
+  },
+  {
+    "name": "patient identifier",
+    "trans": [
+      "病人身份识别信息（姓名、生日等）"
+    ],
+    "usphone": "ˈpeɪʃnt aɪˈdentɪfaɪər",
+    "ukphone": "ˈpeɪʃənt aɪˈdentɪfaɪə"
+  },
+  {
+    "name": "body mechanics",
+    "trans": [
+      "（搬运时的）正确用力姿势"
+    ],
+    "usphone": "ˈbɑːdi məˈkænɪks",
+    "ukphone": "ˈbɒdi məˈkænɪks"
+  },
+  {
+    "name": "incident report",
+    "trans": [
+      "（不良）事件报告"
+    ],
+    "usphone": "ˈɪnsɪdənt rɪˈpɔːrt",
+    "ukphone": "ˈɪnsɪdənt rɪˈpɔːt"
+  },
+  {
+    "name": "near miss",
+    "trans": [
+      "险些发生的差错"
+    ],
+    "usphone": "ˈnɪr ˈmɪs",
+    "ukphone": "ˈnɪə ˈmɪs"
+  },
+  {
+    "name": "medication error",
+    "trans": [
+      "给药错误"
+    ],
+    "usphone": "ˌmedɪˈkeɪʃn ˈerər",
+    "ukphone": "ˌmedɪˈkeɪʃn ˈerə"
+  },
+  {
+    "name": "advance directive",
+    "trans": [
+      "预先医疗指示"
+    ],
+    "usphone": "ədˈvæns dəˈrektɪv",
+    "ukphone": "ədˈvɑːns dəˈrektɪv"
+  },
+  {
+    "name": "informed consent",
+    "trans": [
+      "知情同意"
+    ],
+    "usphone": "ɪnˈfɔːrmd kənˈsent",
+    "ukphone": "ɪnˈfɔːmd kənˈsent"
+  },
+  {
+    "name": "witness a signature",
+    "trans": [
+      "见证签字"
+    ],
+    "usphone": "ˈwɪtnəs ə ˈsɪɡnətʃər",
+    "ukphone": "ˈwɪtnəs ə ˈsɪɡnətʃə"
+  },
+  {
+    "name": "refuse treatment",
+    "trans": [
+      "拒绝治疗"
+    ],
+    "usphone": "rɪˈfjuːz ˈtriːtmənt",
+    "ukphone": "rɪˈfjuːz ˈtriːtmənt"
+  },
+  {
+    "name": "against medical advice",
+    "trans": [
+      "违背医嘱（出院）"
+    ],
+    "usphone": "əˈɡenst ˈmedɪkl ədˈvaɪs",
+    "ukphone": "əˈɡenst ˈmedɪkl ədˈvaɪs"
+  },
+  {
+    "name": "advocate for",
+    "trans": [
+      "为……争取权益"
+    ],
+    "usphone": "ˈædvəkeɪt fər",
+    "ukphone": "ˈædvəkeɪt fə"
+  },
+  {
+    "name": "patient confidentiality",
+    "trans": [
+      "病人隐私保密"
+    ],
+    "usphone": "ˈpeɪʃnt ˌkɑːnfɪˌdenʃiˈæləti",
+    "ukphone": "ˈpeɪʃənt ˌkɒnfɪˌdenʃiˈæləti"
+  },
+  {
+    "name": "mandatory reporter",
+    "trans": [
+      "（虐待案件的）法定报告人"
+    ],
+    "usphone": "ˈmændətɔːri rɪˈpɔːrtər",
+    "ukphone": "ˈmændətəri rɪˈpɔːtə"
+  },
+  {
+    "name": "scope of practice",
+    "trans": [
+      "执业范围"
+    ],
+    "usphone": "ˈskoʊp əv ˈpræktɪs",
+    "ukphone": "ˈskəʊp əv ˈpræktɪs"
+  },
+  {
+    "name": "delegate",
+    "trans": [
+      "v. 把任务交给（下级）去做"
+    ],
+    "usphone": "ˈdelɪɡeɪt",
+    "ukphone": "ˈdelɪɡeɪt"
+  },
+  {
+    "name": "chain of command",
+    "trans": [
+      "（逐级上报的）指挥链"
+    ],
+    "usphone": "ˈtʃeɪn əv kəˈmænd",
+    "ukphone": "ˈtʃeɪn əv kəˈmɑːnd"
+  },
+  {
+    "name": "rapid response team",
+    "trans": [
+      "快速反应小组"
+    ],
+    "usphone": "ˈræpɪd rɪˈspɑːns ˈtiːm",
+    "ukphone": "ˈræpɪd rɪˈspɒns ˈtiːm"
+  },
+  {
+    "name": "code blue",
+    "trans": [
+      "（心跳呼吸骤停）抢救代码"
+    ],
+    "usphone": "ˈkoʊd ˈbluː",
+    "ukphone": "ˈkəʊd ˈbluː"
+  },
+  {
+    "name": "code status",
+    "trans": [
+      "是否抢救的意愿状态"
+    ],
+    "usphone": "ˈkoʊd ˈsteɪtəs",
+    "ukphone": "ˈkəʊd ˈsteɪtəs"
+  },
+  {
+    "name": "do-not-resuscitate order",
+    "trans": [
+      "不施行心肺复苏医嘱"
+    ],
+    "usphone": "ˌduːnɑːtrɪˈsʌsɪteɪt ˈɔːrdər",
+    "ukphone": "ˌduːnɒtrɪˈsʌsɪteɪt ˈɔːdə"
+  },
+  {
+    "name": "cardiac arrest",
+    "trans": [
+      "心脏骤停"
+    ],
+    "usphone": "ˈkɑːrdiæk əˈrest",
+    "ukphone": "ˈkɑːdiæk əˈrest"
+  },
+  {
+    "name": "chest compressions",
+    "trans": [
+      "胸外按压"
+    ],
+    "usphone": "ˈtʃest kəmˈpreʃnz",
+    "ukphone": "ˈtʃest kəmˈpreʃnz"
+  },
+  {
+    "name": "CPR",
+    "trans": [
+      "abbr. 心肺复苏"
+    ],
+    "usphone": "ˌsiːpiːˈɑːr",
+    "ukphone": "ˌsiːpiːˈɑː"
+  },
+  {
+    "name": "defibrillator",
+    "trans": [
+      "n. 除颤器"
+    ],
+    "usphone": "diːˈfɪbrɪleɪtər",
+    "ukphone": "diːˈfɪbrɪleɪtə"
+  },
+  {
+    "name": "stand clear",
+    "trans": [
+      "（除颤时）离开，别碰病人"
+    ],
+    "usphone": "ˈstænd ˈklɪr",
+    "ukphone": "ˈstænd ˈklɪə"
+  },
+  {
+    "name": "bag-valve mask",
+    "trans": [
+      "简易呼吸器（手捏气囊）"
+    ],
+    "usphone": "ˈbæɡvælv ˈmæsk",
+    "ukphone": "ˈbæɡvælv ˈmɑːsk"
+  },
+  {
+    "name": "intubate",
+    "trans": [
+      "v. 气管插管"
+    ],
+    "usphone": "ˈɪntuːbeɪt",
+    "ukphone": "ˈɪntjuːbeɪt"
+  },
+  {
+    "name": "ventilator",
+    "trans": [
+      "n. 呼吸机"
+    ],
+    "usphone": "ˈventɪleɪtər",
+    "ukphone": "ˈventɪleɪtə"
+  },
+  {
+    "name": "recovery position",
+    "trans": [
+      "恢复体位（侧卧防窒息）"
+    ],
+    "usphone": "rɪˈkʌvəri pəˈzɪʃn",
+    "ukphone": "rɪˈkʌvəri pəˈzɪʃn"
+  },
+  {
+    "name": "abdominal thrust",
+    "trans": [
+      "腹部冲击法（海姆立克法）"
+    ],
+    "usphone": "æbˈdɑːmɪnl ˈθrʌst",
+    "ukphone": "æbˈdɒmɪnl ˈθrʌst"
+  },
+  {
+    "name": "anaphylaxis",
+    "trans": [
+      "n. 严重过敏反应，过敏性休克"
+    ],
+    "usphone": "ˌænəfɪˈlæksɪs",
+    "ukphone": "ˌænəfɪˈlæksɪs"
+  },
+  {
+    "name": "epinephrine",
+    "trans": [
+      "n. 肾上腺素"
+    ],
+    "usphone": "ˌepɪˈnefrɪn",
+    "ukphone": "ˌepɪˈnefrɪn"
+  },
+  {
+    "name": "go into shock",
+    "trans": [
+      "休克，进入休克状态"
+    ],
+    "usphone": "ˈɡoʊ ˈɪntə ˈʃɑːk",
+    "ukphone": "ˈɡəʊ ˈɪntə ˈʃɒk"
+  },
+  {
+    "name": "hemorrhage",
+    "trans": [
+      "n. 大出血（要马上止血）"
+    ],
+    "usphone": "ˈhemərɪdʒ",
+    "ukphone": "ˈhemərɪdʒ"
+  },
+  {
+    "name": "last known well",
+    "trans": [
+      "最后正常时间（中风判断用）"
+    ],
+    "usphone": "ˈlæst ˈnoʊn ˈwel",
+    "ukphone": "ˈlɑːst ˈnəʊn ˈwel"
+  },
+  {
+    "name": "seizure",
+    "trans": [
+      "n. 癫痫发作，抽搐"
+    ],
+    "usphone": "ˈsiːʒər",
+    "ukphone": "ˈsiːʒə"
+  },
+  {
+    "name": "hypoglycemia",
+    "trans": [
+      "n. 低血糖"
+    ],
+    "usphone": "ˌhaɪpoʊɡlaɪˈsiːmiə",
+    "ukphone": "ˌhaɪpəʊɡlaɪˈsiːmiə"
+  },
+  {
+    "name": "pulmonary embolism",
+    "trans": [
+      "肺栓塞"
+    ],
+    "usphone": "ˈpʌlməneri ˈembəlɪzəm",
+    "ukphone": "ˈpʌlmənəri ˈembəlɪzəm"
+  },
+  {
+    "name": "apply pressure",
+    "trans": [
+      "按压（止血）"
+    ],
+    "usphone": "əˈplaɪ ˈpreʃər",
+    "ukphone": "əˈplaɪ ˈpreʃə"
+  },
+  {
+    "name": "preoperative checklist",
+    "trans": [
+      "术前核对单"
+    ],
+    "usphone": "priˈɑːpərətɪv ˈtʃeklɪst",
+    "ukphone": "priˈɒpərətɪv ˈtʃeklɪst"
+  },
+  {
+    "name": "nothing by mouth",
+    "trans": [
+      "禁食禁水"
+    ],
+    "usphone": "ˈnʌθɪŋ baɪ ˈmaʊθ",
+    "ukphone": "ˈnʌθɪŋ baɪ ˈmaʊθ"
+  },
+  {
+    "name": "mark the surgical site",
+    "trans": [
+      "标记手术部位"
+    ],
+    "usphone": "ˈmɑːrk ðə ˈsɜːrdʒɪkl ˈsaɪt",
+    "ukphone": "ˈmɑːk ðə ˈsɜːdʒɪkl ˈsaɪt"
+  },
+  {
+    "name": "time-out",
+    "trans": [
+      "n. （开刀前全员停下的）核对"
+    ],
+    "usphone": "ˈtaɪmaʊt",
+    "ukphone": "ˈtaɪmaʊt"
+  },
+  {
+    "name": "circulating nurse",
+    "trans": [
+      "巡回护士"
+    ],
+    "usphone": "ˈsɜːrkjəleɪtɪŋ ˈnɜːrs",
+    "ukphone": "ˈsɜːkjəleɪtɪŋ ˈnɜːs"
+  },
+  {
+    "name": "scrub nurse",
+    "trans": [
+      "器械护士（洗手护士）"
+    ],
+    "usphone": "ˈskrʌb ˈnɜːrs",
+    "ukphone": "ˈskrʌb ˈnɜːs"
+  },
+  {
+    "name": "sponge count",
+    "trans": [
+      "纱布清点"
+    ],
+    "usphone": "ˈspʌndʒ ˈkaʊnt",
+    "ukphone": "ˈspʌndʒ ˈkaʊnt"
+  },
+  {
+    "name": "general anesthesia",
+    "trans": [
+      "全身麻醉"
+    ],
+    "usphone": "ˈdʒenrəl ˌænəsˈθiːʒə",
+    "ukphone": "ˈdʒenərəl ˌænəsˈθiːziə"
+  },
+  {
+    "name": "spinal block",
+    "trans": [
+      "腰麻，椎管内阻滞"
+    ],
+    "usphone": "ˈspaɪnl ˈblɑːk",
+    "ukphone": "ˈspaɪnl ˈblɒk"
+  },
+  {
+    "name": "recovery room",
+    "trans": [
+      "（麻醉）恢复室"
+    ],
+    "usphone": "rɪˈkʌvəri ˈruːm",
+    "ukphone": "rɪˈkʌvəri ˈruːm"
+  },
+  {
+    "name": "come out of anesthesia",
+    "trans": [
+      "从麻醉中醒来"
+    ],
+    "usphone": "ˈkʌm ˈaʊt əv ˌænəsˈθiːʒə",
+    "ukphone": "ˈkʌm ˈaʊt əv ˌænəsˈθiːziə"
+  },
+  {
+    "name": "splint one's incision",
+    "trans": [
+      "（咳嗽时）按住护住切口"
+    ],
+    "usphone": "ˈsplɪnt ˈwʌnz ɪnˈsɪʒn",
+    "ukphone": "ˈsplɪnt ˈwʌnz ɪnˈsɪʒən"
+  },
+  {
+    "name": "incentive spirometer",
+    "trans": [
+      "激励式肺量计（练深吸气的器具）"
+    ],
+    "usphone": "ɪnˈsentɪv spaɪˈrɑːmətər",
+    "ukphone": "ɪnˈsentɪv spaɪˈrɒmɪtə"
+  },
+  {
+    "name": "atelectasis",
+    "trans": [
+      "n. 肺不张（部分肺泡塌陷）"
+    ],
+    "usphone": "ˌætəˈlektəsɪs",
+    "ukphone": "ˌætəˈlektəsɪs"
+  },
+  {
+    "name": "early ambulation",
+    "trans": [
+      "早期下床活动"
+    ],
+    "usphone": "ˈɜːrli ˌæmbjuˈleɪʃn",
+    "ukphone": "ˈɜːli ˌæmbjuˈleɪʃn"
+  },
+  {
+    "name": "compression stockings",
+    "trans": [
+      "弹力袜（防血栓）"
+    ],
+    "usphone": "kəmˈpreʃən ˈstɑːkɪŋz",
+    "ukphone": "kəmˈpreʃən ˈstɒkɪŋz"
+  },
+  {
+    "name": "deep vein thrombosis",
+    "trans": [
+      "深静脉血栓"
+    ],
+    "usphone": "ˈdiːp ˈveɪn θrɑːmˈboʊsɪs",
+    "ukphone": "ˈdiːp ˈveɪn θrɒmˈbəʊsɪs"
+  },
+  {
+    "name": "pass gas",
+    "trans": [
+      "排气，放屁"
+    ],
+    "usphone": "ˈpæs ˈɡæs",
+    "ukphone": "ˈpɑːs ˈɡæs"
+  },
+  {
+    "name": "paralytic ileus",
+    "trans": [
+      "麻痹性肠梗阻"
+    ],
+    "usphone": "ˌpærəˈlɪtɪk ˈɪliəs",
+    "ukphone": "ˌpærəˈlɪtɪk ˈɪliəs"
+  },
+  {
+    "name": "advance the diet",
+    "trans": [
+      "逐步放开饮食"
+    ],
+    "usphone": "ədˈvæns ðə ˈdaɪɪt",
+    "ukphone": "ədˈvɑːns ðə ˈdaɪət"
+  },
+  {
+    "name": "breakthrough pain",
+    "trans": [
+      "突发痛（药效期内冒出的疼痛）"
+    ],
+    "usphone": "ˈbreɪkθruː ˈpeɪn",
+    "ukphone": "ˈbreɪkθruː ˈpeɪn"
+  },
+  {
+    "name": "discharge instructions",
+    "trans": [
+      "出院指导"
+    ],
+    "usphone": "ˈdɪstʃɑːrdʒ ɪnˈstrʌkʃənz",
+    "ukphone": "ˈdɪstʃɑːdʒ ɪnˈstrʌkʃənz"
+  },
+  {
+    "name": "prenatal visit",
+    "trans": [
+      "产前检查"
+    ],
+    "usphone": "ˌpriːˈneɪtl ˈvɪzɪt",
+    "ukphone": "ˌpriːˈneɪtl ˈvɪzɪt"
+  },
+  {
+    "name": "due date",
+    "trans": [
+      "预产期"
+    ],
+    "usphone": "ˈduː ˈdeɪt",
+    "ukphone": "ˈdjuː ˈdeɪt"
+  },
+  {
+    "name": "trimester",
+    "trans": [
+      "n. 孕期（三个月为一期）"
+    ],
+    "usphone": "traɪˈmestər",
+    "ukphone": "traɪˈmestə"
+  },
+  {
+    "name": "preeclampsia",
+    "trans": [
+      "n. 子痫前期（孕期高血压病）"
+    ],
+    "usphone": "ˌpriːɪˈklæmpsiə",
+    "ukphone": "ˌpriːɪˈklæmpsiə"
+  },
+  {
+    "name": "fetal heart rate",
+    "trans": [
+      "胎心率"
+    ],
+    "usphone": "ˈfiːtl ˈhɑːrt ˈreɪt",
+    "ukphone": "ˈfiːtl ˈhɑːt ˈreɪt"
+  },
+  {
+    "name": "contraction",
+    "trans": [
+      "n. 宫缩"
+    ],
+    "usphone": "kənˈtrækʃən",
+    "ukphone": "kənˈtrækʃn"
+  },
+  {
+    "name": "one's water breaks",
+    "trans": [
+      "破水，羊水破了"
+    ],
+    "usphone": "ˈwʌnz ˈwɔːtər ˈbreɪks",
+    "ukphone": "ˈwʌnz ˈwɔːtə ˈbreɪks"
+  },
+  {
+    "name": "dilated",
+    "trans": [
+      "adj. （宫颈）开了的"
+    ],
+    "usphone": "daɪˈleɪtɪd",
+    "ukphone": "daɪˈleɪtɪd"
+  },
+  {
+    "name": "epidural",
+    "trans": [
+      "n. 硬膜外麻醉（无痛分娩）"
+    ],
+    "usphone": "ˌepɪˈdʊrəl",
+    "ukphone": "ˌepɪˈdjʊərəl"
+  },
+  {
+    "name": "push",
+    "trans": [
+      "v. （分娩时）用力"
+    ],
+    "usphone": "pʊʃ",
+    "ukphone": "pʊʃ"
+  },
+  {
+    "name": "cesarean section",
+    "trans": [
+      "剖宫产"
+    ],
+    "usphone": "sɪˈzeriən ˈsekʃn",
+    "ukphone": "sɪˈzeəriən ˈsekʃn"
+  },
+  {
+    "name": "umbilical cord",
+    "trans": [
+      "脐带"
+    ],
+    "usphone": "ʌmˈbɪlɪkl ˈkɔːrd",
+    "ukphone": "ʌmˈbɪlɪkl ˈkɔːd"
+  },
+  {
+    "name": "postpartum hemorrhage",
+    "trans": [
+      "产后出血"
+    ],
+    "usphone": "ˌpoʊstˈpɑːrtəm ˈhemərɪdʒ",
+    "ukphone": "ˌpəʊstˈpɑːtəm ˈhemərɪdʒ"
+  },
+  {
+    "name": "fundal massage",
+    "trans": [
+      "按摩子宫底"
+    ],
+    "usphone": "ˈfʌndl məˈsɑːʒ",
+    "ukphone": "ˈfʌndl ˈmæsɑːʒ"
+  },
+  {
+    "name": "lochia",
+    "trans": [
+      "n. 恶露"
+    ],
+    "usphone": "ˈloʊkiə",
+    "ukphone": "ˈlɒkiə"
+  },
+  {
+    "name": "postpartum depression",
+    "trans": [
+      "产后抑郁"
+    ],
+    "usphone": "ˌpoʊstˈpɑːrtəm dɪˈpreʃn",
+    "ukphone": "ˌpəʊstˈpɑːtəm dɪˈpreʃn"
+  },
+  {
+    "name": "skin-to-skin contact",
+    "trans": [
+      "肌肤接触（袋鼠式抱法）"
+    ],
+    "usphone": "ˌskɪntəˈskɪn ˈkɑːntækt",
+    "ukphone": "ˌskɪntəˈskɪn ˈkɒntækt"
+  },
+  {
+    "name": "Apgar score",
+    "trans": [
+      "阿氏评分（新生儿状况评分）"
+    ],
+    "usphone": "ˈæpɡɑːr ˈskɔːr",
+    "ukphone": "ˈæpɡɑː ˈskɔː"
+  },
+  {
+    "name": "swaddle",
+    "trans": [
+      "v. （用小毯子）包裹婴儿"
+    ],
+    "usphone": "ˈswɑːdl",
+    "ukphone": "ˈswɒdl"
+  },
+  {
+    "name": "fontanelle",
+    "trans": [
+      "n. 囟门"
+    ],
+    "usphone": "ˌfɑːntəˈnel",
+    "ukphone": "ˌfɒntəˈnel"
+  },
+  {
+    "name": "latch on",
+    "trans": [
+      "（宝宝）含住乳头"
+    ],
+    "usphone": "ˈlætʃ ˈɑːn",
+    "ukphone": "ˈlætʃ ˈɒn"
+  },
+  {
+    "name": "breast pump",
+    "trans": [
+      "吸奶器"
+    ],
+    "usphone": "ˈbrest ˈpʌmp",
+    "ukphone": "ˈbrest ˈpʌmp"
+  },
+  {
+    "name": "colostrum",
+    "trans": [
+      "n. 初乳"
+    ],
+    "usphone": "kəˈlɑːstrəm",
+    "ukphone": "kəˈlɒstrəm"
+  },
+  {
+    "name": "burp a baby",
+    "trans": [
+      "给宝宝拍嗝"
+    ],
+    "usphone": "ˈbɜːrp ə ˈbeɪbi",
+    "ukphone": "ˈbɜːp ə ˈbeɪbi"
+  },
+  {
+    "name": "cord care",
+    "trans": [
+      "脐带护理"
+    ],
+    "usphone": "ˈkɔːrd ˈker",
+    "ukphone": "ˈkɔːd ˈkeə"
+  },
+  {
+    "name": "heel stick",
+    "trans": [
+      "足跟采血"
+    ],
+    "usphone": "ˈhiːl ˈstɪk",
+    "ukphone": "ˈhiːl ˈstɪk"
+  },
+  {
+    "name": "phototherapy",
+    "trans": [
+      "n. 光疗（照蓝光）"
+    ],
+    "usphone": "ˌfoʊtoʊˈθerəpi",
+    "ukphone": "ˌfəʊtəʊˈθerəpi"
+  },
+  {
+    "name": "developmental milestone",
+    "trans": [
+      "发育里程碑"
+    ],
+    "usphone": "dɪˌveləpˈmentl ˈmaɪlstoʊn",
+    "ukphone": "dɪˌveləpˈmentl ˈmaɪlstəʊn"
+  },
+  {
+    "name": "walker",
+    "trans": [
+      "n. 助行器"
+    ],
+    "usphone": "ˈwɔːkər",
+    "ukphone": "ˈwɔːkə"
+  },
+  {
+    "name": "crutch",
+    "trans": [
+      "n. 拐杖（腋下用）"
+    ],
+    "usphone": "krʌtʃ",
+    "ukphone": "krʌtʃ"
+  },
+  {
+    "name": "gait belt",
+    "trans": [
+      "步态带（扶病人走路用的腰带）"
+    ],
+    "usphone": "ˈɡeɪt ˈbelt",
+    "ukphone": "ˈɡeɪt ˈbelt"
+  },
+  {
+    "name": "unsteady gait",
+    "trans": [
+      "步态不稳"
+    ],
+    "usphone": "ʌnˈstedi ˈɡeɪt",
+    "ukphone": "ʌnˈstedi ˈɡeɪt"
+  },
+  {
+    "name": "transfer to a wheelchair",
+    "trans": [
+      "转移到轮椅上"
+    ],
+    "usphone": "trænsˈfɜːr tə ə ˈwiːltʃer",
+    "ukphone": "trænsˈfɜː tə ə ˈwiːltʃeə"
+  },
+  {
+    "name": "mechanical lift",
+    "trans": [
+      "机械移位机（吊起病人）"
+    ],
+    "usphone": "məˈkænɪkl ˈlɪft",
+    "ukphone": "məˈkænɪkl ˈlɪft"
+  },
+  {
+    "name": "bear weight",
+    "trans": [
+      "承重，负重"
+    ],
+    "usphone": "ˈber ˈweɪt",
+    "ukphone": "ˈbeə ˈweɪt"
+  },
+  {
+    "name": "bedridden",
+    "trans": [
+      "adj. 卧床不起的"
+    ],
+    "usphone": "ˈbedrɪdn",
+    "ukphone": "ˈbedrɪdn"
+  },
+  {
+    "name": "range-of-motion exercise",
+    "trans": [
+      "关节活动度练习"
+    ],
+    "usphone": "ˌreɪndʒəvˈmoʊʃn ˈeksərsaɪz",
+    "ukphone": "ˌreɪndʒəvˈməʊʃn ˈeksəsaɪz"
+  },
+  {
+    "name": "contracture",
+    "trans": [
+      "n. （关节）挛缩"
+    ],
+    "usphone": "kənˈtræktʃər",
+    "ukphone": "kənˈtræktʃə"
+  },
+  {
+    "name": "physical therapy",
+    "trans": [
+      "物理治疗"
+    ],
+    "usphone": "ˈfɪzɪkl ˈθerəpi",
+    "ukphone": "ˈfɪzɪkl ˈθerəpi"
+  },
+  {
+    "name": "occupational therapy",
+    "trans": [
+      "作业治疗（练习穿衣、做饭等）"
+    ],
+    "usphone": "ˌɑːkjuˈpeɪʃənl ˈθerəpi",
+    "ukphone": "ˌɒkjuˈpeɪʃənl ˈθerəpi"
+  },
+  {
+    "name": "speech therapy",
+    "trans": [
+      "言语治疗"
+    ],
+    "usphone": "ˈspiːtʃ ˈθerəpi",
+    "ukphone": "ˈspiːtʃ ˈθerəpi"
+  },
+  {
+    "name": "weakness on one side",
+    "trans": [
+      "一侧无力，偏侧无力"
+    ],
+    "usphone": "ˈwiːknəs ɑːn ˈwʌn ˈsaɪd",
+    "ukphone": "ˈwiːknəs ɒn ˈwʌn ˈsaɪd"
+  },
+  {
+    "name": "hard of hearing",
+    "trans": [
+      "听力不好的，耳背的"
+    ],
+    "usphone": "ˈhɑːrd əv ˈhɪrɪŋ",
+    "ukphone": "ˈhɑːd əv ˈhɪərɪŋ"
+  },
+  {
+    "name": "dementia",
+    "trans": [
+      "n. 痴呆，失智症"
+    ],
+    "usphone": "dɪˈmenʃə",
+    "ukphone": "dɪˈmenʃə"
+  },
+  {
+    "name": "delirium",
+    "trans": [
+      "n. 谵妄（突然的神志混乱）"
+    ],
+    "usphone": "dɪˈlɪriəm",
+    "ukphone": "dɪˈlɪriəm"
+  },
+  {
+    "name": "sundowning",
+    "trans": [
+      "n. 日落综合征（傍晚起糊涂躁动）"
+    ],
+    "usphone": "ˈsʌndaʊnɪŋ",
+    "ukphone": "ˈsʌndaʊnɪŋ"
+  },
+  {
+    "name": "wander",
+    "trans": [
+      "v. （失智者）乱走，走失"
+    ],
+    "usphone": "ˈwɑːndər",
+    "ukphone": "ˈwɒndə"
+  },
+  {
+    "name": "reorient",
+    "trans": [
+      "v. 帮（病人）重新弄清时间地点"
+    ],
+    "usphone": "riˈɔːrient",
+    "ukphone": "riˈɔːrient"
+  },
+  {
+    "name": "frail",
+    "trans": [
+      "adj. 体弱的，衰弱的"
+    ],
+    "usphone": "freɪl",
+    "ukphone": "freɪl"
+  },
+  {
+    "name": "polypharmacy",
+    "trans": [
+      "n. 多重用药"
+    ],
+    "usphone": "ˌpɑːliˈfɑːrməsi",
+    "ukphone": "ˌpɒliˈfɑːməsi"
+  },
+  {
+    "name": "home health nurse",
+    "trans": [
+      "居家护理护士"
+    ],
+    "usphone": "ˈhoʊm ˈhelθ ˈnɜːrs",
+    "ukphone": "ˈhəʊm ˈhelθ ˈnɜːs"
+  },
+  {
+    "name": "therapeutic communication",
+    "trans": [
+      "治疗性沟通"
+    ],
+    "usphone": "ˌθerəˈpjuːtɪk kəˌmjuːnɪˈkeɪʃn",
+    "ukphone": "ˌθerəˈpjuːtɪk kəˌmjuːnɪˈkeɪʃn"
+  },
+  {
+    "name": "open-ended question",
+    "trans": [
+      "开放式问题"
+    ],
+    "usphone": "ˌoʊpənˈendɪd ˈkwestʃən",
+    "ukphone": "ˌəʊpənˈendɪd ˈkwestʃən"
+  },
+  {
+    "name": "build rapport",
+    "trans": [
+      "建立融洽关系"
+    ],
+    "usphone": "ˈbɪld ræˈpɔːr",
+    "ukphone": "ˈbɪld ræˈpɔː"
+  },
+  {
+    "name": "coping skill",
+    "trans": [
+      "应对方法，应对能力"
+    ],
+    "usphone": "ˈkoʊpɪŋ ˈskɪl",
+    "ukphone": "ˈkəʊpɪŋ ˈskɪl"
+  },
+  {
+    "name": "support system",
+    "trans": [
+      "支持系统（能依靠的亲友）"
+    ],
+    "usphone": "səˈpɔːrt ˈsɪstəm",
+    "ukphone": "səˈpɔːt ˈsɪstəm"
+  },
+  {
+    "name": "panic attack",
+    "trans": [
+      "惊恐发作"
+    ],
+    "usphone": "ˈpænɪk əˈtæk",
+    "ukphone": "ˈpænɪk əˈtæk"
+  },
+  {
+    "name": "hallucination",
+    "trans": [
+      "n. 幻觉"
+    ],
+    "usphone": "həˌluːsɪˈneɪʃn",
+    "ukphone": "həˌluːsɪˈneɪʃn"
+  },
+  {
+    "name": "delusion",
+    "trans": [
+      "n. 妄想"
+    ],
+    "usphone": "dɪˈluːʒn",
+    "ukphone": "dɪˈluːʒn"
+  },
+  {
+    "name": "suicidal ideation",
+    "trans": [
+      "自杀念头"
+    ],
+    "usphone": "ˌsuːɪˈsaɪdl ˌaɪdiˈeɪʃn",
+    "ukphone": "ˌsuːɪˈsaɪdl ˌaɪdiˈeɪʃn"
+  },
+  {
+    "name": "self-harm",
+    "trans": [
+      "n. 自伤行为"
+    ],
+    "usphone": "ˌselfˈhɑːrm",
+    "ukphone": "ˌselfˈhɑːm"
+  },
+  {
+    "name": "agitated",
+    "trans": [
+      "adj. 烦躁不安的"
+    ],
+    "usphone": "ˈædʒɪteɪtɪd",
+    "ukphone": "ˈædʒɪteɪtɪd"
+  },
+  {
+    "name": "de-escalate",
+    "trans": [
+      "v. 缓和（冲突、激动情绪）"
+    ],
+    "usphone": "ˌdiːˈeskəˌleɪt",
+    "ukphone": "ˌdiːˈeskəleɪt"
+  },
+  {
+    "name": "withdrawal",
+    "trans": [
+      "n. 戒断反应（停酒、停药后）"
+    ],
+    "usphone": "wɪðˈdrɔːəl",
+    "ukphone": "wɪðˈdrɔːəl"
+  },
+  {
+    "name": "substance use disorder",
+    "trans": [
+      "物质使用障碍（酒、药成瘾）"
+    ],
+    "usphone": "ˈsʌbstəns ˈjuːs dɪsˈɔːrdər",
+    "ukphone": "ˈsʌbstəns ˈjuːs dɪsˈɔːdə"
+  },
+  {
+    "name": "terminal illness",
+    "trans": [
+      "绝症，终末期疾病"
+    ],
+    "usphone": "ˈtɜːrmɪnl ˈɪlnəs",
+    "ukphone": "ˈtɜːmɪnl ˈɪlnəs"
+  },
+  {
+    "name": "palliative care",
+    "trans": [
+      "缓和医疗，姑息治疗"
+    ],
+    "usphone": "ˈpæliətɪv ˈker",
+    "ukphone": "ˈpæliətɪv ˈkeə"
+  },
+  {
+    "name": "hospice",
+    "trans": [
+      "n. 临终关怀，安宁疗护"
+    ],
+    "usphone": "ˈhɑːspɪs",
+    "ukphone": "ˈhɒspɪs"
+  },
+  {
+    "name": "comfort measures",
+    "trans": [
+      "舒适护理措施"
+    ],
+    "usphone": "ˈkʌmfərt ˈmeʒərz",
+    "ukphone": "ˈkʌmfət ˈmeʒəz"
+  },
+  {
+    "name": "grief",
+    "trans": [
+      "n. 悲痛，哀伤"
+    ],
+    "usphone": "ɡriːf",
+    "ukphone": "ɡriːf"
+  },
+  {
+    "name": "bereavement support",
+    "trans": [
+      "丧亲支持，哀伤辅导"
+    ],
+    "usphone": "bɪˈriːvmənt səˈpɔːrt",
+    "ukphone": "bɪˈriːvmənt səˈpɔːt"
+  },
+  {
+    "name": "pass away",
+    "trans": [
+      "去世（委婉说法）"
+    ],
+    "usphone": "ˈpæs əˈweɪ",
+    "ukphone": "ˈpɑːs əˈweɪ"
+  },
+  {
+    "name": "chaplain",
+    "trans": [
+      "n. （医院的）牧师"
+    ],
+    "usphone": "ˈtʃæplɪn",
+    "ukphone": "ˈtʃæplɪn"
+  },
+  {
+    "name": "postmortem care",
+    "trans": [
+      "遗体护理"
+    ],
+    "usphone": "ˌpoʊstˈmɔːrtəm ˈker",
+    "ukphone": "ˌpəʊstˈmɔːtəm ˈkeə"
+  },
+  {
+    "name": "burnout",
+    "trans": [
+      "n. 职业倦怠"
+    ],
+    "usphone": "ˈbɜːrnaʊt",
+    "ukphone": "ˈbɜːnaʊt"
+  },
+  {
+    "name": "draw blood",
+    "trans": [
+      "抽血"
+    ],
+    "usphone": "ˈdrɔː ˈblʌd",
+    "ukphone": "ˈdrɔː ˈblʌd"
+  },
+  {
+    "name": "fingerstick",
+    "trans": [
+      "n. 指尖采血"
+    ],
+    "usphone": "ˈfɪŋɡərstɪk",
+    "ukphone": "ˈfɪŋɡəstɪk"
+  },
+  {
+    "name": "fasting blood sugar",
+    "trans": [
+      "空腹血糖"
+    ],
+    "usphone": "ˈfæstɪŋ ˈblʌd ˈʃʊɡər",
+    "ukphone": "ˈfɑːstɪŋ ˈblʌd ˈʃʊɡə"
+  },
+  {
+    "name": "clean-catch urine",
+    "trans": [
+      "清洁中段尿"
+    ],
+    "usphone": "ˈkliːnkætʃ ˈjʊrɪn",
+    "ukphone": "ˈkliːnkætʃ ˈjʊərɪn"
+  },
+  {
+    "name": "label at the bedside",
+    "trans": [
+      "在床边贴标签"
+    ],
+    "usphone": "ˈleɪbl ət ðə ˈbedsaɪd",
+    "ukphone": "ˈleɪbl ət ðə ˈbedsaɪd"
+  },
+  {
+    "name": "sputum sample",
+    "trans": [
+      "痰标本"
+    ],
+    "usphone": "ˈspjuːtəm ˈsæmpl",
+    "ukphone": "ˈspjuːtəm ˈsɑːmpl"
+  },
+  {
+    "name": "arterial blood gas",
+    "trans": [
+      "动脉血气分析"
+    ],
+    "usphone": "ɑːrˈtɪriəl ˈblʌd ˈɡæs",
+    "ukphone": "ɑːˈtɪərɪəl ˈblʌd ˈɡæs"
+  },
+  {
+    "name": "blood culture",
+    "trans": [
+      "血培养"
+    ],
+    "usphone": "ˈblʌd ˈkʌltʃər",
+    "ukphone": "ˈblʌd ˈkʌltʃə"
+  },
+  {
+    "name": "electrocardiogram",
+    "trans": [
+      "n. 心电图"
+    ],
+    "usphone": "ɪˌlektroʊˈkɑːrdiəˌɡræm",
+    "ukphone": "ɪˌlektrəʊˈkɑːdiəɡræm"
+  },
+  {
+    "name": "critical value",
+    "trans": [
+      "危急值"
+    ],
+    "usphone": "ˈkrɪtɪkl ˈvæljuː",
+    "ukphone": "ˈkrɪtɪkl ˈvæljuː"
+  },
+  {
+    "name": "within normal limits",
+    "trans": [
+      "在正常范围内"
+    ],
+    "usphone": "wɪˈðɪn ˈnɔːrml ˈlɪmɪts",
+    "ukphone": "wɪˈðɪn ˈnɔːml ˈlɪmɪts"
+  },
+  {
+    "name": "contrast dye",
+    "trans": [
+      "造影剂"
+    ],
+    "usphone": "ˈkɑːntræst ˈdaɪ",
+    "ukphone": "ˈkɒntrɑːst ˈdaɪ"
+  },
+  {
+    "name": "lumbar puncture",
+    "trans": [
+      "腰椎穿刺"
+    ],
+    "usphone": "ˈlʌmbər ˈpʌŋktʃər",
+    "ukphone": "ˈlʌmbə ˈpʌŋktʃə"
+  },
+  {
+    "name": "bowel prep",
+    "trans": [
+      "肠道准备（清空肠道）"
+    ],
+    "usphone": "ˈbaʊl ˈprep",
+    "ukphone": "ˈbaʊəl ˈprep"
+  },
+  {
+    "name": "occult blood",
+    "trans": [
+      "隐血（肉眼看不见的血）"
+    ],
+    "usphone": "əˈkʌlt ˈblʌd",
+    "ukphone": "ˈɒkʌlt ˈblʌd"
+  },
+  {
+    "name": "handoff report",
+    "trans": [
+      "交班报告"
+    ],
+    "usphone": "ˈhændɔːf rɪˈpɔːrt",
+    "ukphone": "ˈhændɒf rɪˈpɔːt"
+  },
+  {
+    "name": "SBAR",
+    "trans": [
+      "abbr. 四步汇报法（现状、背景、评估、建议）"
+    ],
+    "usphone": "ˈesbɑːr",
+    "ukphone": "ˈesbɑː"
+  },
+  {
+    "name": "read back",
+    "trans": [
+      "复述（以核对）"
+    ],
+    "usphone": "ˈriːd ˈbæk",
+    "ukphone": "ˈriːd ˈbæk"
+  },
+  {
+    "name": "verbal order",
+    "trans": [
+      "口头医嘱"
+    ],
+    "usphone": "ˈvɜːrbl ˈɔːrdər",
+    "ukphone": "ˈvɜːbl ˈɔːdə"
+  },
+  {
+    "name": "put in an order",
+    "trans": [
+      "开医嘱"
+    ],
+    "usphone": "ˈpʊt ɪn æn ˈɔːrdər",
+    "ukphone": "ˈpʊt ɪn æn ˈɔːdə"
+  },
+  {
+    "name": "clarify an order",
+    "trans": [
+      "（向医生）核实医嘱"
+    ],
+    "usphone": "ˈklærəfaɪ æn ˈɔːrdər",
+    "ukphone": "ˈklærəfaɪ æn ˈɔːdə"
+  },
+  {
+    "name": "electronic health record",
+    "trans": [
+      "电子健康档案，电子病历"
+    ],
+    "usphone": "ɪˌlekˈtrɑːnɪk ˈhelθ ˈrekərd",
+    "ukphone": "ɪˌlekˈtrɒnɪk ˈhelθ ˈrekɔːd"
+  },
+  {
+    "name": "chart",
+    "trans": [
+      "v. 写护理记录"
+    ],
+    "usphone": "tʃɑːrt",
+    "ukphone": "tʃɑːt"
+  },
+  {
+    "name": "nursing note",
+    "trans": [
+      "护理记录"
+    ],
+    "usphone": "ˈnɜːrsɪŋ ˈnoʊt",
+    "ukphone": "ˈnɜːsɪŋ ˈnəʊt"
+  },
+  {
+    "name": "late entry",
+    "trans": [
+      "补记"
+    ],
+    "usphone": "ˈleɪt ˈentri",
+    "ukphone": "ˈleɪt ˈentri"
+  },
+  {
+    "name": "care plan",
+    "trans": [
+      "护理计划"
+    ],
+    "usphone": "ˈker ˈplæn",
+    "ukphone": "ˈkeə ˈplæn"
+  },
+  {
+    "name": "nursing diagnosis",
+    "trans": [
+      "护理诊断"
+    ],
+    "usphone": "ˈnɜːrsɪŋ ˌdaɪəɡˈnoʊsɪs",
+    "ukphone": "ˈnɜːsɪŋ ˌdaɪəɡˈnəʊsɪs"
+  },
+  {
+    "name": "intervention",
+    "trans": [
+      "n. 护理措施，干预"
+    ],
+    "usphone": "ˌɪntərˈvenʃn",
+    "ukphone": "ˌɪntəˈvenʃn"
+  },
+  {
+    "name": "admit",
+    "trans": [
+      "v. 收住院"
+    ],
+    "usphone": "ədˈmɪt",
+    "ukphone": "ədˈmɪt"
+  },
+  {
+    "name": "discharge planning",
+    "trans": [
+      "出院计划"
+    ],
+    "usphone": "ˈdɪstʃɑːrdʒ ˈplænɪŋ",
+    "ukphone": "ˈdɪstʃɑːdʒ ˈplænɪŋ"
+  },
+  {
+    "name": "continuity of care",
+    "trans": [
+      "护理的连续性"
+    ],
+    "usphone": "ˌkɑːntɪˈnuːəti əv ˈker",
+    "ukphone": "ˌkɒntɪˈnjuːəti əv ˈkeə"
+  },
+  {
+    "name": "no known allergies",
+    "trans": [
+      "无已知过敏史"
+    ],
+    "usphone": "ˈnoʊ ˈnoʊn ˈælərdʒiz",
+    "ukphone": "ˈnəʊ ˈnəʊn ˈælədʒiz"
+  },
+  {
+    "name": "patient acuity",
+    "trans": [
+      "病人病情轻重程度"
+    ],
+    "usphone": "ˈpeɪʃnt əˈkjuːəti",
+    "ukphone": "ˈpeɪʃənt əˈkjuːəti"
+  },
+  {
+    "name": "notify the provider",
+    "trans": [
+      "通知医生"
+    ],
+    "usphone": "ˈnoʊtɪfaɪ ðə prəˈvaɪdər",
+    "ukphone": "ˈnəʊtɪfaɪ ðə prəˈvaɪdə"
+  },
+  {
+    "name": "page a doctor",
+    "trans": [
+      "呼叫医生"
+    ],
+    "usphone": "ˈpeɪdʒ ə ˈdɑːktər",
+    "ukphone": "ˈpeɪdʒ ə ˈdɒktə"
+  },
+  {
+    "name": "take over",
+    "trans": [
+      "接手（病人、工作）"
+    ],
+    "usphone": "ˈteɪk ˈoʊvər",
+    "ukphone": "ˈteɪk ˈəʊvə"
+  },
+  {
+    "name": "military time",
+    "trans": [
+      "二十四小时制时间"
+    ],
+    "usphone": "ˈmɪləteri ˈtaɪm",
+    "ukphone": "ˈmɪlətri ˈtaɪm"
+  },
+  {
+    "name": "how are you feeling",
+    "trans": [
+      "您感觉怎么样？"
+    ],
+    "usphone": "ˈhaʊ ˈɑːr ˈjuː ˈfiːlɪŋ",
+    "ukphone": "ˈhaʊ ˈɑː ˈjuː ˈfiːlɪŋ"
+  },
+  {
+    "name": "what brings you in today",
+    "trans": [
+      "您今天是哪里不舒服来看病？"
+    ],
+    "usphone": "ˈwʌt ˈbrɪŋz ˈjuː ɪn təˈdeɪ",
+    "ukphone": "ˈwɒt ˈbrɪŋz ˈjuː ɪn təˈdeɪ"
+  },
+  {
+    "name": "confirm one's date of birth",
+    "trans": [
+      "核对出生日期"
+    ],
+    "usphone": "kənˈfɜːrm ˈwʌnz ˈdeɪt əv ˈbɜːrθ",
+    "ukphone": "kənˈfɜːm ˈwʌnz ˈdeɪt əv ˈbɜːθ"
+  },
+  {
+    "name": "on a scale of zero to ten",
+    "trans": [
+      "从零分到十分（打分）"
+    ],
+    "usphone": "ɑːn ə ˈskeɪl əv ˈzɪroʊ tə ˈten",
+    "ukphone": "ɒn ə ˈskeɪl əv ˈzɪərəʊ tə ˈten"
+  },
+  {
+    "name": "sharp pain",
+    "trans": [
+      "刺痛，尖锐的痛"
+    ],
+    "usphone": "ˈʃɑːrp ˈpeɪn",
+    "ukphone": "ˈʃɑːp ˈpeɪn"
+  },
+  {
+    "name": "dull ache",
+    "trans": [
+      "隐痛，钝痛"
+    ],
+    "usphone": "ˈdʌl ˈeɪk",
+    "ukphone": "ˈdʌl ˈeɪk"
+  },
+  {
+    "name": "throbbing",
+    "trans": [
+      "adj. 一跳一跳地疼的"
+    ],
+    "usphone": "ˈθrɑːbɪŋ",
+    "ukphone": "ˈθrɒbɪŋ"
+  },
+  {
+    "name": "come and go",
+    "trans": [
+      "时有时无"
+    ],
+    "usphone": "ˈkʌm ən ˈɡoʊ",
+    "ukphone": "ˈkʌm ən ˈɡəʊ"
+  },
+  {
+    "name": "where does it hurt",
+    "trans": [
+      "哪里疼？"
+    ],
+    "usphone": "ˈwer ˈdʌz ˈɪt ˈhɜːrt",
+    "ukphone": "ˈweə ˈdʌz ˈɪt ˈhɜːt"
+  },
+  {
+    "name": "a little pinch",
+    "trans": [
+      "（打针时）像被捏一下的轻微刺痛"
+    ],
+    "usphone": "ə ˈlɪtl ˈpɪntʃ",
+    "ukphone": "ə ˈlɪtl ˈpɪntʃ"
+  },
+  {
+    "name": "make a fist",
+    "trans": [
+      "握拳"
+    ],
+    "usphone": "ˈmeɪk ə ˈfɪst",
+    "ukphone": "ˈmeɪk ə ˈfɪst"
+  },
+  {
+    "name": "hold still",
+    "trans": [
+      "别动，保持不动"
+    ],
+    "usphone": "ˈhoʊld ˈstɪl",
+    "ukphone": "ˈhəʊld ˈstɪl"
+  },
+  {
+    "name": "take a deep breath",
+    "trans": [
+      "深吸一口气（听诊时说）"
+    ],
+    "usphone": "ˈteɪk ə ˈdiːp ˈbreθ",
+    "ukphone": "ˈteɪk ə ˈdiːp ˈbreθ"
+  },
+  {
+    "name": "roll up one's sleeve",
+    "trans": [
+      "卷起袖子"
+    ],
+    "usphone": "ˈroʊl ˈʌp ˈwʌnz ˈsliːv",
+    "ukphone": "ˈrəʊl ˈʌp ˈwʌnz ˈsliːv"
+  },
+  {
+    "name": "roll onto one's side",
+    "trans": [
+      "翻身侧躺"
+    ],
+    "usphone": "ˈroʊl ˈɑːntə ˈwʌnz ˈsaɪd",
+    "ukphone": "ˈrəʊl ˈɒntə ˈwʌnz ˈsaɪd"
+  },
+  {
+    "name": "scoot up",
+    "trans": [
+      "（坐着或躺着）往上挪一挪"
+    ],
+    "usphone": "ˈskuːt ˈʌp",
+    "ukphone": "ˈskuːt ˈʌp"
+  },
+  {
+    "name": "dangle one's legs",
+    "trans": [
+      "（坐在床边）垂下双腿"
+    ],
+    "usphone": "ˈdæŋɡl ˈwʌnz ˈleɡz",
+    "ukphone": "ˈdæŋɡl ˈwʌnz ˈleɡz"
+  },
+  {
+    "name": "feel lightheaded",
+    "trans": [
+      "感到头晕眼花"
+    ],
+    "usphone": "ˈfiːl ˌlaɪtˈhedɪd",
+    "ukphone": "ˈfiːl ˌlaɪtˈhedɪd"
+  },
+  {
+    "name": "feel nauseous",
+    "trans": [
+      "觉得恶心想吐"
+    ],
+    "usphone": "ˈfiːl ˈnɔːʃəs",
+    "ukphone": "ˈfiːl ˈnɔːʃəs"
+  },
+  {
+    "name": "throw up",
+    "trans": [
+      "呕吐（口语）"
+    ],
+    "usphone": "ˈθroʊ ˈʌp",
+    "ukphone": "ˈθrəʊ ˈʌp"
+  },
+  {
+    "name": "how long has this been going on",
+    "trans": [
+      "这种情况有多久了？"
+    ],
+    "usphone": "ˈhaʊ ˈlɔːŋ ˈhæz ˈðɪs ˈbɪn ˈɡoʊɪŋ ˈɑːn",
+    "ukphone": "ˈhaʊ ˈlɒŋ ˈhæz ˈðɪs ˈbiːn ˈɡəʊɪŋ ˈɒn"
+  },
+  {
+    "name": "are you allergic to anything",
+    "trans": [
+      "您对什么东西过敏吗？"
+    ],
+    "usphone": "ˈɑːr ˈjuː əˈlɜːrdʒɪk tə ˈeniˌθɪŋ",
+    "ukphone": "ˈɑː ˈjuː əˈlɜːdʒɪk tə ˈenɪθɪŋ"
+  },
+  {
+    "name": "within reach",
+    "trans": [
+      "伸手够得着"
+    ],
+    "usphone": "wɪˈðɪn ˈriːtʃ",
+    "ukphone": "wɪˈðɪn ˈriːtʃ"
+  },
+  {
+    "name": "I'll be right back",
+    "trans": [
+      "我马上回来。"
+    ],
+    "usphone": "ˈaɪl ˈbiː ˈraɪt ˈbæk",
+    "ukphone": "ˈaɪl ˈbiː ˈraɪt ˈbæk"
+  },
+  {
+    "name": "you're doing great",
+    "trans": [
+      "您做得很好。"
+    ],
+    "usphone": "ˈjʊr ˈduːɪŋ ˈɡreɪt",
+    "ukphone": "ˈjɔː ˈduːɪŋ ˈɡreɪt"
+  },
+  {
+    "name": "teach-back",
+    "trans": [
+      "n. 回授法（让病人复述学到的内容）"
+    ],
+    "usphone": "ˈtiːtʃbæk",
+    "ukphone": "ˈtiːtʃbæk"
+  },
+  {
+    "name": "visiting hours",
+    "trans": [
+      "探视时间"
+    ],
+    "usphone": "ˈvɪzɪtɪŋ ˈaʊərz",
+    "ukphone": "ˈvɪzɪtɪŋ ˈaʊəz"
+  }
+]

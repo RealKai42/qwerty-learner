@@ -1,3 +1,4 @@
+import { readTable } from './backup-helpers'
 import { type Page, expect, readWord, test, typeMistake } from './setup'
 import { devices } from '@playwright/test'
 
@@ -50,6 +51,41 @@ test('from memory, an accent that was left out is pointed out and is not a mista
   await expect(page.getByText('注意 é')).toBeVisible()
 })
 
+for (const isFromMemory of [false, true]) {
+  test(`a Space after every word is no mistake, accents left out or not, ${isFromMemory ? 'from memory' : 'in view'}`, async ({ page }) => {
+    const phrases = ['tout à fait', 'le café', "l'été", 'à côté', 'où'].map((name) => ({ name, trans: [`释义 ${name}`] }))
+    await prepare(page, isFromMemory, phrases)
+    await page.goto('/')
+    await expect.poll(() => readWord(page)).not.toBe('')
+    await page.keyboard.press('Enter')
+    await expect(page.getByText(/按任意键/)).toBeHidden()
+    // After é, the Space also ends the time in which the accent is pointed out. Some press it twice, or late, or type on.
+    await page.keyboard.type('tout a fait le cafe ', { delay: 40 })
+    await page.keyboard.type(' ', { delay: 40 })
+    await page.keyboard.type("l'ete", { delay: 40 })
+    await page.waitForTimeout(1500)
+    await page.keyboard.type(' a coteou ', { delay: 40 })
+    await expect(page.getByRole('region', { name: '练习结果' })).toBeVisible()
+    await expect
+      .poll(async () => (await readTable(page, 'wordRecords')).map(({ word, wrongCount }) => [word, wrongCount]))
+      .toEqual(phrases.map(({ name }) => [name, 0]))
+  })
+}
+
+test('a Space that is missing in a phrase is a mistake', async ({ page }) => {
+  await prepare(page, true, [{ name: 'à côté', trans: ['在旁边'] }])
+  await page.goto('/')
+  await expect.poll(() => readWord(page)).not.toBe('')
+  await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  await page.keyboard.type(' a', { delay: 40 })
+  await typeMistake(page, 'c')
+  await page.keyboard.type('a cote', { delay: 40 })
+  await expect(page.getByText(/注意 .*é/)).toBeVisible()
+  await expect(page.getByRole('region', { name: '练习结果' })).toBeVisible()
+  await expect.poll(async () => (await readTable(page, 'wordRecords')).map(({ wrongCount }) => wrongCount)).toEqual([1])
+})
+
 test('a noun that the service does not have is read by the sound of this site, with its article', async ({ page }) => {
   await page.route('https://dict.youdao.com/**', (route) => route.fulfill({ status: 500 }))
   await page.route('**/sounds/fr/*', (route) => route.fulfill({ path: 'public/sounds/correct.wav', contentType: 'audio/wav' }))
@@ -93,5 +129,37 @@ test('on a phone, the usual keys type French', async ({ browser }) => {
   await expect(shown).toHaveText('garçon')
   await press('garcon')
   await expect(shown).toHaveText(/week-end/)
+  await context.close()
+})
+
+test('on a phone, a phrase from memory needs no Space and no accents', async ({ browser }) => {
+  const context = await browser.newContext({ ...phone, locale: 'zh-CN' })
+  const page = await context.newPage()
+  await prepare(
+    page,
+    true,
+    ['tout à fait', 'à côté', 'où'].map((name) => ({ name, trans: [`释义 ${name}`] })),
+  )
+  await page.addInitScript(() => localStorage.setItem('hasStartedOnPhone', 'true'))
+  await page.goto('/')
+  const keys = page.getByRole('region', { name: '键盘' })
+  const press = async (letters: string) => {
+    for (const letter of letters) await keys.getByRole('button', { name: letter, exact: true }).tap()
+  }
+  // The words beside it have their meanings too, which only a wide phone shows.
+  const meaning = (word: string) => page.getByText(`释义 ${word}`).locator('visible=true')
+  await expect(meaning('tout à fait')).toBeVisible()
+  await press('toutafait')
+  await expect(meaning('à côté')).toBeVisible()
+  await press('acote')
+  await expect(meaning('où')).toBeVisible()
+  await press('ou')
+  await expect(page.getByTestId('phone-results')).toBeVisible()
+  const records = await readTable(page, 'wordRecords')
+  expect(records.map(({ word, wrongCount }) => [word, wrongCount])).toEqual([
+    ['tout à fait', 0],
+    ['à côté', 0],
+    ['où', 0],
+  ])
   await context.close()
 })

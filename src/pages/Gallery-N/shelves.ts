@@ -79,13 +79,11 @@ export function getShelfPosition(dictId: string): ShelfPosition {
 
 export type LanguageShelves = DictionaryLanguage & { tabs: number[] }
 
-/** Each language that has dictionaries, with its tabs, in the order of the switch. */
-export const languageShelves: LanguageShelves[] = dictionaryLanguages
-  .map((language) => ({
-    ...language,
-    tabs: arrangedTabs.flatMap((tab, index) => (tab.language === language.id ? [index] : [])),
-  }))
-  .filter(({ tabs }) => tabs.length > 0)
+/** Each language with its tabs, in the order of the switch. */
+export const languageShelves: LanguageShelves[] = dictionaryLanguages.map((language) => ({
+  ...language,
+  tabs: arrangedTabs.flatMap((tab, index) => (tab.language === language.id ? [index] : [])),
+}))
 
 /** The language in the address, such as /gallery?language=de. */
 export function getLanguagePosition(language: string | undefined): ShelfPosition | undefined {

@@ -57,6 +57,26 @@ async function readMistakes(page: Page): Promise<string[]> {
   )
 }
 
+/** Lets a test keep the database busy with the practice records, as many of them do. */
+async function slowDownRecords(page: Page) {
+  await page.addInitScript(() => {
+    const getAll = IDBObjectStore.prototype.getAll
+    IDBObjectStore.prototype.getAll = function (this: IDBObjectStore, ...args) {
+      if (this.name !== 'wordRecords' || !sessionStorage.getItem('isSlow')) return getAll.apply(this, args)
+      const request = {} as IDBRequest
+      const next = () => {
+        const isSlow = sessionStorage.getItem('isSlow')
+        const step = isSlow ? this.count() : getAll.apply(this, args)
+        step.onsuccess = (event) => (isSlow ? next() : request.onsuccess?.call(request, event))
+      }
+      next()
+      return request
+    }
+  })
+  return (isSlow: boolean) =>
+    page.evaluate((isSlow) => (isSlow ? sessionStorage.setItem('isSlow', 'true') : sessionStorage.removeItem('isSlow')), isSlow)
+}
+
 const startButton = (page: Page) => page.getByRole('button', { name: '开始练习' })
 
 async function startTyping(page: Page, firstWord: string) {
@@ -200,21 +220,7 @@ test('an answer on a card counts like the typing on that day', async ({ page }) 
 })
 
 test('the list does not wait for the words that go last, and does not move under the pointer', async ({ page }) => {
-  // Keeps the database busy with the practice records, as many of them do, until the test lets go.
-  await page.addInitScript(() => {
-    const getAll = IDBObjectStore.prototype.getAll
-    IDBObjectStore.prototype.getAll = function (this: IDBObjectStore, ...args) {
-      if (this.name !== 'wordRecords' || !sessionStorage.getItem('isSlow')) return getAll.apply(this, args)
-      const request = {} as IDBRequest
-      const next = () => {
-        const isSlow = sessionStorage.getItem('isSlow')
-        const step = isSlow ? this.count() : getAll.apply(this, args)
-        step.onsuccess = (event) => (isSlow ? next() : request.onsuccess?.call(request, event))
-      }
-      next()
-      return request
-    }
-  })
+  const setSlow = await slowDownRecords(page)
   const day = (daysAgo: number) => Math.floor(Date.now() / 1000) - daysAgo * 86_400
   const cancel = { word: 'cancel', dict: 'cet4' }
   await openErrorBook(page, [
@@ -224,8 +230,6 @@ test('the list does not wait for the words that go last, and does not move under
     { ...cancel, wrongCount: 0, timeStamp: day(5) },
   ])
   const names = () => page.getByRole('button', { name: /的详细记录$/ }).allTextContents()
-  const setSlow = (isSlow: boolean) =>
-    page.evaluate((isSlow) => (isSlow ? sessionStorage.setItem('isSlow', 'true') : sessionStorage.removeItem('isSlow')), isSlow)
   await expect.poll(names).toEqual(['explosive', 'cancel'])
 
   // Nobody is at the list.
@@ -246,6 +250,47 @@ test('the list does not wait for the words that go last, and does not move under
   expect(await names()).toEqual(['cancel', 'explosive'])
   await page.mouse.move(0, 0)
   await expect.poll(names).toEqual(['explosive', 'cancel'])
+})
+
+test('a click right after the words went last only counts at a row that has not moved', async ({ page }) => {
+  const setSlow = await slowDownRecords(page)
+  const day = (daysAgo: number) => Math.floor(Date.now() / 1000) - daysAgo * 86_400
+  const cancel = { word: 'cancel', dict: 'cet4' }
+  await openErrorBook(page, [
+    { word: 'explosive', dict: 'cet4', wrongCount: 9, timeStamp: day(10) },
+    { ...cancel, wrongCount: 5, timeStamp: day(10) },
+    { ...cancel, wrongCount: 0, timeStamp: day(9) },
+    { ...cancel, wrongCount: 0, timeStamp: day(5) },
+  ])
+  const dialog = page.getByRole('dialog')
+  // The word that goes last is there already. Only the line above it is new, which moves it down.
+  for (const [word, isOpen] of [
+    ['cancel', false],
+    ['explosive', true],
+  ] as const) {
+    await page.mouse.move(0, 0)
+    await setSlow(true)
+    await page.reload()
+    await expect(page.getByRole('listitem')).toHaveCount(2)
+    await page.evaluate((word) => {
+      new MutationObserver((_, observer) => {
+        if (!document.querySelector('li[role=presentation]')) return
+        observer.disconnect()
+        document.querySelector<HTMLElement>(`button[aria-label*=" ${word} "]`)?.click()
+        document.body.dataset.clicked = 'true'
+      }).observe(document.body, { childList: true, subtree: true })
+    }, word)
+    await setSlow(false)
+    await expect(page.locator('body[data-clicked]')).toBeAttached()
+    if (isOpen) await expect(dialog).toContainText(word)
+    else {
+      await page.waitForTimeout(500)
+      await expect(dialog).toBeHidden()
+      // A moment later, it counts there too.
+      await page.getByRole('button', { name: `${word} 的详细记录` }).click()
+      await expect(dialog).toContainText(word)
+    }
+  }
 })
 
 test('splits many mistakes into chapters, and continues after a refresh', async ({ page }) => {
@@ -322,6 +367,18 @@ test('offers no practice without a word to practice', async ({ page }) => {
 
   await openErrorBook(page, [{ word: 'ghost', dict: 'removed-dictionary', wrongCount: 1 }])
   await expect(startButton(page)).toBeDisabled()
+})
+
+test('a word that its dictionary no longer has says so, and one with a new name keeps its records', async ({ page }) => {
+  await openErrorBook(page, [
+    { word: 'Array.observe()', dict: 'jsArray', wrongCount: 2 },
+    { word: 'trimRight()', dict: 'jsString', wrongCount: 1 },
+  ])
+  const removed = page.getByRole('listitem').filter({ hasText: 'Array.observe()' })
+  await expect(removed).toContainText('词典里已经没有这个词')
+  await expect(page.getByRole('listitem').filter({ hasText: 'trimEnd()' })).toContainText('只去掉末尾的空白')
+  await removed.getByRole('button').first().click()
+  await expect(page.getByRole('dialog')).toContainText('词典里已经没有这个词')
 })
 
 test('says so when the browser does not let the page read the mistakes', async ({ page }) => {

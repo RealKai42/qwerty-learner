@@ -60,7 +60,8 @@ export default function PrevAndNextWord({ type }: LastAndNextWordProps) {
               >
                 {isLineOnly ? <span className="inline-block w-[4em] border-b border-current" /> : headWord}
               </p>
-              {isTransVisible && !(type === 'next' && wordDictationConfig.isListening) && (
+              {/* What a typed word means gives nothing away any more, and it is what the user wants to know then. */}
+              {(type === 'prev' || (isTransVisible && !wordDictationConfig.isListening)) && (
                 <p className="line-clamp-1 max-w-full text-sm font-normal">{word.trans.join('；')}</p>
               )}
             </div>

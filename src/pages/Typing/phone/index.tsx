@@ -568,6 +568,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
               onAsk={onAskForSound}
               isPaused={!isTyping}
               isPhoneticHidden={isListening && !isExplained}
+              // On its side, a phone has no room for it.
+              scale={isLow || isTight ? 1 : wordScale}
               onFailedChange={onSoundFailedChange}
             />
           </div>

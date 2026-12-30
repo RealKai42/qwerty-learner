@@ -3,7 +3,7 @@ import { isCyrillic } from '@/utils/cyrillic'
 import type { LetterMistakes } from '@/utils/db/record'
 import type { SentenceMistake, SentenceMode, WordKeys } from '@/utils/db/sentences'
 import { isHangul, keyOfHangul } from '@/utils/hangul'
-import { NO_OPEN_KEYS, readLetterKey, splitLetter } from '@/utils/letterKeys'
+import { NO_OPEN_KEYS, readLetterKey, readRest, readRestKey, splitLetter } from '@/utils/letterKeys'
 import type { OpenKeys } from '@/utils/letterKeys'
 import { straightenQuotes, withoutAccent } from '@/utils/text'
 
@@ -49,7 +49,7 @@ export type TyperWord = {
   mistakeCount: number
   /** The keys that were wrong, by the place of the right character. */
   wrongKeys: LetterMistakes
-  /** The characters that are typed, in their order, each with the time since the key before it. */
+  /** The characters that are typed, in their order, each with the time since the key before it, or the time of all its keys. */
   typed: { position: number; gap: number }[]
   isPeeked: boolean
   isFinished: boolean
@@ -170,6 +170,8 @@ function toWordKeys({ characters, typed, wrongKeys }: TyperWord, isHidden: boole
   }
 }
 
+const hasBegun = ({ position, open }: TyperWord) => position > 0 || open.typed.length > 0
+
 /** What happens with each key, without a page around it. The words tell when they change. */
 export class SentenceTyper implements LineTyper {
   readonly words: TyperWord[]
@@ -181,6 +183,8 @@ export class SentenceTyper implements LineTyper {
   private readonly listeners = new Set<() => void>()
   private lastKeyTime = 0
   private lastGap = 0
+  /** The time that the first keys of a letter of several keys took. */
+  private partTime = 0
   /** The usual time between two keys. */
   private rhythm = 150
   private leftover: { until: number; max: number; rest: string[] } | undefined
@@ -248,7 +252,7 @@ export class SentenceTyper implements LineTyper {
   }
 
   get hasBegunWord(): boolean {
-    return this.word.position > 0
+    return hasBegun(this.word)
   }
 
   /** Whether the current sentence only waits for the space after it. */
@@ -351,7 +355,7 @@ export class SentenceTyper implements LineTyper {
     const word = this.word
     const line = this.lines[word.line]
     const { isStrict } = this.getSettings()
-    const isFirstOfLine = word.position === 0 && this.words[this.current - 1]?.line !== word.line
+    const isFirstOfLine = !hasBegun(word) && this.words[this.current - 1]?.line !== word.line
     if (!isFirstOfLine) {
       if (!line.isTyped) line.time += Math.min(gap, MAX_KEY_GAP)
       word.time += Math.min(gap, MAX_WORD_GAP)
@@ -360,7 +364,7 @@ export class SentenceTyper implements LineTyper {
     if (this.takePart(word, character)) return
 
     // One space too many is not a mistake.
-    if (character === ' ' && word.position === 0 && !this.isComplete(word)) return
+    if (character === ' ' && !hasBegun(word) && !this.isComplete(word)) return
 
     if (this.isComplete(word)) {
       if (character === ' ') this.finishWord()
@@ -387,6 +391,7 @@ export class SentenceTyper implements LineTyper {
     let word = this.word
     const { typed } = word.open
     Object.assign(word, { open: NO_OPEN_KEYS, keysToPass: 0 })
+    if (typed.length <= 1 || isWholeWord) this.partTime = 0
     // A syllable goes letter by letter while it is not complete.
     if (typed.length > 0 && !isWholeWord) {
       word.open = { typed: typed.slice(0, -1), spare: '' }
@@ -465,12 +470,17 @@ export class SentenceTyper implements LineTyper {
 
   /** Takes a key that is right, but gives no letter yet or none any more, and one that completes a letter of more than one key. */
   private takePart(word: TyperWord, key: string): boolean {
-    const isPassed = word.keysToPass > 0 && key !== ' '
-    word.keysToPass = isPassed ? word.keysToPass - 1 : 0
-    if (isPassed) {
-      this.events.onKey?.(true)
+    const rest = word.keysToPass > 0 && key !== ' ' ? readRestKey(word.characters[word.position - 1], key, word.keysToPass) : 'other'
+    if (rest !== 'other') {
+      if (rest === 'right') this.countKey(true)
+      else this.events.onKey?.(true)
+      word.keysToPass--
+      if (word.keysToPass === 0) this.checkWord(word)
+      // The keyboard shows the next one.
+      this.notify()
       return true
     }
+    word.keysToPass = 0
 
     const { isStrict } = this.getSettings()
     const place = isStrict ? word.position : word.characters.findIndex((other, index) => index >= word.position && isLetter(other))
@@ -484,9 +494,14 @@ export class SentenceTyper implements LineTyper {
       word.open = reading.open
       return true
     }
+    if (reading.kind === 'half') {
+      this.goToPlace(word, place)
+      this.countKey(true)
+      // Taken back or given up, the keys before do not count.
+      this.partTime = word.open.typed.length > 0 ? this.partTime + this.lastGap : this.lastGap
+    } else this.events.onKey?.(true)
     word.open = reading.open
     word.version++
-    this.events.onKey?.(true)
     this.notify()
     return true
   }
@@ -510,6 +525,20 @@ export class SentenceTyper implements LineTyper {
     return next < 0 ? position : next
   }
 
+  /**
+   * The place where a wrong key shows. A key beside the hyphen of `well-known` stands for the hyphen, or all of `known` would be
+   * wrong after it. A Korean letter never does.
+   */
+  private findWrongPlace(word: TyperWord, character: string, aim: number): number {
+    const isBefore = word.position < word.start
+    return isBefore || (keyOfHangul(character) !== undefined && isHangul(word.characters[aim])) ? aim : word.position
+  }
+
+  /** The punctuation before a letter can be left out. */
+  private goToPlace(word: TyperWord, place: number) {
+    while (word.position < place) word.marks[word.position++] = 'right'
+  }
+
   private countKey(isRight: boolean) {
     const line = this.lines[this.word.line]
     // The keys after the last letter are not part of the result any more.
@@ -519,17 +548,28 @@ export class SentenceTyper implements LineTyper {
 
   private accept(word: TyperWord, position: number) {
     this.countKey(true)
-    const isStart = word.position === 0
+    const isStart = word.typed.length === 0
     const wasComplete = this.isComplete(word)
-    for (let i = word.position; i <= position; i++) word.marks[i] = 'right'
+    this.goToPlace(word, position + 1)
     word.open = NO_OPEN_KEYS
-    word.typed.push({ position, gap: this.lastGap })
-    word.position = position + 1
+    this.noteTyped(word, position)
     word.version++
     if (isStart) this.events.onStartWord?.(word)
     if (!wasComplete && this.isComplete(word)) this.events.onWordTyped?.(word)
     this.checkLine()
     this.notify()
+  }
+
+  private noteTyped(word: TyperWord, position: number) {
+    word.typed.push({ position, gap: this.partTime + this.lastGap })
+    this.partTime = 0
+  }
+
+  /** After the last key of a word that has a mistake in it. */
+  private checkWord(word: TyperWord) {
+    if (!this.isComplete(word)) return
+    this.events.onWordTyped?.(word)
+    this.checkLine()
   }
 
   private checkLine() {
@@ -600,14 +640,16 @@ export class SentenceTyper implements LineTyper {
   private miss(word: TyperWord, character: string, now: number) {
     this.countKey(false)
     word.mistakeCount++
+    const aim = this.findAim(word, character)
+    const place = this.findWrongPlace(word, character, aim)
+    this.goToPlace(word, place)
     // A space too early is not a key next to the right one. The word counts as wrong all the same.
     if (character !== ' ') {
-      const place = this.findAim(word, character)
-      word.wrongKeys[place] = [...(word.wrongKeys[place] ?? []), character]
+      word.wrongKeys[aim] = [...(word.wrongKeys[aim] ?? []), character]
     }
     if (word.mistakeCount >= MISTAKES_TO_SHOW && this.isHidden(word)) word.isPeeked = true
     this.reportDraft()
-    const typedKeys = word.open.typed.length
+    const { open } = word
     word.open = NO_OPEN_KEYS
 
     if (this.getSettings().onMistake === 'continue') {
@@ -615,24 +657,24 @@ export class SentenceTyper implements LineTyper {
         this.finishWord()
         return
       }
-      const isStart = word.position === 0
-      const expected = word.characters[word.position]
-      if (isHangul(expected)) word.keysToPass = Math.max(0, splitLetter(expected).length - typedKeys - 1)
-      word.marks[word.position] = { typed: character }
-      word.typed.push({ position: word.position, gap: this.lastGap })
+      const isStart = word.typed.length === 0
+      Object.assign(word, readRest(word.characters[place], open))
+      word.marks[place] = { typed: character }
+      this.noteTyped(word, place)
       word.position++
       word.version++
       if (isStart) this.events.onStartWord?.(word)
-      if (this.isComplete(word)) this.events.onWordTyped?.(word)
-      this.checkLine()
+      // The other keys of a wrong syllable are still to come.
+      if (word.keysToPass === 0) this.checkWord(word)
       this.notify()
       return
     }
 
+    this.partTime = 0
     // Before the user sees the mistake, the fingers often type some more letters. These are not further mistakes.
-    word.marks[word.position] = { typed: character === ' ' ? '_' : character }
+    word.marks[place] = { typed: character === ' ' ? '_' : character }
     const following = this.words.slice(this.current, this.current + 4).map(({ text }) => text)
-    const rest = toKeys(Array.from(following.join(' ')).slice(word.position)).slice(typedKeys + 1)
+    const rest = toKeys(Array.from(following.join(' ')).slice(place)).slice(open.typed.length + 1)
     this.leftover = { until: now + CLEAR_DELAY, max: now + MAX_LEFTOVER_TIME, rest }
     word.position++
     word.version++
