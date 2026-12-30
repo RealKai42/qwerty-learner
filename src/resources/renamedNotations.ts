@@ -30,6 +30,7 @@ const japanese002: RenamedNotation[] = [
 ]
 
 const japanese003: RenamedNotation[] = [
+  ['ochiru', '落(おち)る', 'ochiru', '落(お)ちる'],
   ['hyou', '表(ひょう)', 'omote', '表(おもて)'],
   ['rakumu', '楽(らく)む', 'tanoshimu', '楽(たの)しむ'],
   ['juufun', '十(じゅう)分(ふん)', 'juubun', '十分(じゅうぶん)'],
@@ -43,6 +44,8 @@ const japanese003: RenamedNotation[] = [
 ]
 
 const japanese004: RenamedNotation[] = [
+  ['kouri', '氷(こおり)', 'koori', '氷(こおり)'],
+  ['hou', '頬(ほお)', 'hoo', '頬(ほお)'],
   ['shoi', '所為(しょい)', 'sei', '所為(せい)'],
   ['azukeru', '預(あづ)ける', 'azukeru', '預(あず)ける'],
   ['nijuu', '二(に)十(じゅう)', 'hatachi', '二十(はたち)'],
@@ -80,6 +83,7 @@ const japanese004: RenamedNotation[] = [
 ]
 
 const japanese005: RenamedNotation[] = [
+  ['-choutan', '-長短(ちょうたん)', 'choutan', '長短(ちょうたん)'],
   ['jouka', '上下(じょうか)', 'jouge', '上下(じょうげ)'],
   ['hitotoori', '一通り(ひととおり', 'hitotoori', '一通(ひととお)り'],
   ['kazuhide', '和英(かずひで)', 'waei', '和英(わえい)'],
@@ -119,6 +123,7 @@ const japanese005: RenamedNotation[] = [
 ]
 
 const japanese006: RenamedNotation[] = [
+  ['oroka', '疎(おろ)か', 'orosoka', '疎(おろそ)か'],
   ['igamu', '歪(いが)む', 'yugamu', '歪(ゆが)む'],
   ['hatsujou', '発条(はつじょう)', 'bane', '発条(ばね)'],
   ['jouka', '上下(じょうか)', 'jouge', '上下(じょうげ)'],

@@ -5371,7 +5371,7 @@
     {
         "name": "kawase",
         "trans": [
-            "名 汇兑，汇款；汇率"
+            "名 汇率；汇兑，汇款"
         ],
         "notation": "為替(かわせ)"
     },
@@ -9765,11 +9765,11 @@
         "notation": "くどい"
     },
     {
-        "name": "-choutan",
+        "name": "choutan",
         "trans": [
             "名 长短；长处和短处"
         ],
-        "notation": "-長短(ちょうたん)"
+        "notation": "長短(ちょうたん)"
     },
     {
         "name": "matomaru",
@@ -11503,7 +11503,7 @@
     {
         "name": "miseya",
         "trans": [
-            "名 店铺；（叫来的）外卖"
+            "名 店铺"
         ],
         "notation": "店屋(みせや)"
     },

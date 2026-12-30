@@ -2138,6 +2138,7 @@ export const renamedWords: Record<string, Record<string, string>> = {
     ki: 'rai',
     kimi: 'gimi',
     kimu: 'kin',
+    kouri: 'koori',
     kusai: 'nioi',
     nanidemo: 'nandemo',
     nichichuu: 'nicchuu',
@@ -2164,6 +2165,7 @@ export const renamedWords: Record<string, Record<string, string>> = {
     ki: 'rai',
     kimi: 'gimi',
     kimu: 'kin',
+    kouri: 'koori',
     kusai: 'nioi',
     nanidemo: 'nandemo',
     nichichuu: 'nicchuu',
@@ -2178,6 +2180,7 @@ export const renamedWords: Record<string, Record<string, string>> = {
     wareru: 'waru',
   },
   japanese005: {
+    '-choutan': 'choutan',
     ahira: 'ahiru',
     akaki: 'aki',
     furikamei: 'furigana',
@@ -2210,6 +2213,7 @@ export const renamedWords: Record<string, Record<string, string>> = {
     wareru: 'yabureru',
   },
   'japanese005-zh': {
+    '-choutan': 'choutan',
     ahira: 'ahiru',
     akaki: 'aki',
     furikamei: 'furigana',
