@@ -5,7 +5,15 @@ on:
   push:
     branches: [master]
   # For a branch without a pull request. With one, every version is tested anyway.
+  # With `tests`, only those run, for example to find out how often one of them fails.
   workflow_dispatch:
+    inputs:
+      tests:
+        description: 'Only these tests, such as: e2e/phone.spec.ts e2e/gallery.spec.ts:58'
+      browsers:
+        description: 'Only these browsers, such as: webkit'
+      repeat:
+        description: 'How many times to run each of these tests, without another try'
 
 permissions:
   contents: read
@@ -13,7 +21,8 @@ permissions:
   actions: read
 
 concurrency:
-  group: e2e-${{ github.ref }}
+  # A few tests do not end a run of everything on the same branch.
+  group: e2e-${{ github.ref }}${{ inputs.tests && '-chosen' }}
   # Every version of master is tested to the end.
   cancel-in-progress: ${{ github.ref != 'refs/heads/master' }}
 
@@ -33,7 +42,15 @@ jobs:
         id: plan
         env:
           GH_TOKEN: ${{ github.token }}
+          TESTS: ${{ inputs.tests }}
+          BROWSERS: ${{ inputs.browsers }}
+          REPEAT: ${{ inputs.repeat }}
         run: |
+          if [ -n "$TESTS$BROWSERS$REPEAT" ]; then
+            jobs=$(node scripts/e2e-jobs.js)
+            echo "jobs=$jobs" | tee -a "$GITHUB_OUTPUT"
+            exit
+          fi
           note="e2e-passed-$(git rev-parse 'HEAD^{tree}')"
           if [ "$GITHUB_EVENT_NAME" = pull_request ]; then
             git diff --name-only --no-renames HEAD^1 HEAD > "$RUNNER_TEMP/files"
@@ -94,6 +111,7 @@ jobs:
   # Two short ones together, because each machine needs about a minute to get ready.
   dictionaries-and-mirror:
     name: dictionaries and mirror
+    if: ${{ !inputs.tests }}
     runs-on: ubuntu-latest
     container:
       image: mcr.microsoft.com/playwright:v1.65.1-resolute
@@ -123,7 +141,8 @@ jobs:
 
   # One check that says whether everything above has passed.
   all-passed:
-    name: e2e passed
+    # A pull request with the same commit shows this check too, so a few tests must not go by the name of all.
+    name: ${{ inputs.tests && 'chosen tests passed' || 'e2e passed' }}
     if: always()
     needs: [plan, e2e, dictionaries-and-mirror]
     runs-on: ubuntu-latest
@@ -138,7 +157,7 @@ jobs:
         run: |
           echo "plan $PLAN, e2e $E2E, dictionaries and mirror $REST"
           if [ "$JOBS" = '[]' ]; then expected=skipped; else expected=success; fi
-          test "$PLAN $E2E $REST" = "success $expected success"
+          test "$PLAN $E2E $REST" = "success $expected ${{ inputs.tests && 'skipped' || 'success' }}"
       - name: Write down that these files have passed
         if: needs.plan.outputs.note != ''
         run: echo "$GITHUB_SHA" > passed.txt

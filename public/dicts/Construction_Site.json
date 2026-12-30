@@ -1,0 +1,3578 @@
+[
+  {
+    "name": "employer",
+    "trans": [
+      "n. 业主，发包人"
+    ],
+    "usphone": "ɪmˈplɔɪər",
+    "ukphone": "ɪmˈplɔɪə"
+  },
+  {
+    "name": "main contractor",
+    "trans": [
+      "总承包商，总包"
+    ],
+    "usphone": "ˈmeɪn ˈkɑːntræktər",
+    "ukphone": "ˈmeɪn kənˈtræktə"
+  },
+  {
+    "name": "subcontractor",
+    "trans": [
+      "n. 分包商"
+    ],
+    "usphone": "ˈsʌbkɑːntræktər",
+    "ukphone": "ˌsʌbkənˈtræktə"
+  },
+  {
+    "name": "Engineer",
+    "trans": [
+      "n. 工程师（业主聘请、管理合同的一方）"
+    ],
+    "usphone": "ˌendʒɪˈnɪr",
+    "ukphone": "ˌendʒɪˈnɪə"
+  },
+  {
+    "name": "resident engineer",
+    "trans": [
+      "驻地工程师"
+    ],
+    "usphone": "ˈrezɪdənt ˌendʒɪˈnɪr",
+    "ukphone": "ˈrezɪdənt ˌendʒɪˈnɪə"
+  },
+  {
+    "name": "project manager",
+    "trans": [
+      "项目经理"
+    ],
+    "usphone": "ˈprɑːdʒekt ˈmænɪdʒər",
+    "ukphone": "ˈprɒdʒekt ˈmænɪdʒə"
+  },
+  {
+    "name": "site agent",
+    "trans": [
+      "（承包商的）工地负责人，现场经理"
+    ],
+    "usphone": "ˈsaɪt ˈeɪdʒənt",
+    "ukphone": "ˈsaɪt ˈeɪdʒənt"
+  },
+  {
+    "name": "clerk of works",
+    "trans": [
+      "（业主方的）现场监督员"
+    ],
+    "usphone": "ˈklɜːrk əv ˈwɜːrks",
+    "ukphone": "ˈklɑːk əv ˈwɜːks"
+  },
+  {
+    "name": "quantity surveyor",
+    "trans": [
+      "工料测量师，造价工程师"
+    ],
+    "usphone": "ˈkwɑːntəti sərˈveɪər",
+    "ukphone": "ˈkwɒntəti səˈveɪə"
+  },
+  {
+    "name": "land surveyor",
+    "trans": [
+      "测量员，测量工程师"
+    ],
+    "usphone": "ˈlænd sərˈveɪər",
+    "ukphone": "ˈlænd səˈveɪə"
+  },
+  {
+    "name": "safety officer",
+    "trans": [
+      "安全员"
+    ],
+    "usphone": "ˈseɪfti ˈɑːfɪsər",
+    "ukphone": "ˈseɪfti ˈɒfɪsə"
+  },
+  {
+    "name": "steel fixer",
+    "trans": [
+      "钢筋工"
+    ],
+    "usphone": "ˈstiːl ˈfɪksər",
+    "ukphone": "ˈstiːl ˈfɪksə"
+  },
+  {
+    "name": "scaffolder",
+    "trans": [
+      "n. 架子工"
+    ],
+    "usphone": "ˈskæfəldər",
+    "ukphone": "ˈskæfəʊldə"
+  },
+  {
+    "name": "bricklayer",
+    "trans": [
+      "n. 砌筑工，瓦工"
+    ],
+    "usphone": "ˈbrɪkleɪər",
+    "ukphone": "ˈbrɪkleɪə"
+  },
+  {
+    "name": "formwork carpenter",
+    "trans": [
+      "模板工，支模木工"
+    ],
+    "usphone": "ˈfɔːrmwɜːrk ˈkɑːrpəntər",
+    "ukphone": "ˈfɔːmwɜːk ˈkɑːpəntə"
+  },
+  {
+    "name": "plant operator",
+    "trans": [
+      "（工程机械的）操作手，司机"
+    ],
+    "usphone": "ˈplænt ˈɑːpəreɪtər",
+    "ukphone": "ˈplɑːnt ˈɒpəreɪtə"
+  },
+  {
+    "name": "banksman",
+    "trans": [
+      "n. （指挥车辆或吊装的）信号工"
+    ],
+    "usphone": "ˈbæŋksmən",
+    "ukphone": "ˈbæŋksmən"
+  },
+  {
+    "name": "labourer",
+    "trans": [
+      "n. 普工，小工"
+    ],
+    "usphone": "ˈleɪbərər",
+    "ukphone": "ˈleɪbərə"
+  },
+  {
+    "name": "gang",
+    "trans": [
+      "n. 班组，作业队"
+    ],
+    "usphone": "ɡæŋ",
+    "ukphone": "ɡæŋ"
+  },
+  {
+    "name": "site office",
+    "trans": [
+      "现场办公室，项目部"
+    ],
+    "usphone": "ˈsaɪt ˈɔːfɪs",
+    "ukphone": "ˈsaɪt ˈɒfɪs"
+  },
+  {
+    "name": "labour camp",
+    "trans": [
+      "（工人的）生活营地"
+    ],
+    "usphone": "ˈleɪbər ˈkæmp",
+    "ukphone": "ˈleɪbə ˈkæmp"
+  },
+  {
+    "name": "storage yard",
+    "trans": [
+      "材料堆场"
+    ],
+    "usphone": "ˈstɔːrɪdʒ ˈjɑːrd",
+    "ukphone": "ˈstɔːrɪdʒ ˈjɑːd"
+  },
+  {
+    "name": "hoarding",
+    "trans": [
+      "n. （工地的）围挡"
+    ],
+    "usphone": "ˈhɔːrdɪŋ",
+    "ukphone": "ˈhɔːdɪŋ"
+  },
+  {
+    "name": "setting out",
+    "trans": [
+      "放线，定位放样"
+    ],
+    "usphone": "ˈsetɪŋ ˈaʊt",
+    "ukphone": "ˈsetɪŋ ˈaʊt"
+  },
+  {
+    "name": "total station",
+    "trans": [
+      "全站仪"
+    ],
+    "usphone": "ˈtoʊtl ˈsteɪʃn",
+    "ukphone": "ˈtəʊtl ˈsteɪʃən"
+  },
+  {
+    "name": "theodolite",
+    "trans": [
+      "n. 经纬仪"
+    ],
+    "usphone": "θiˈɑːdəlaɪt",
+    "ukphone": "θiˈɒdəlaɪt"
+  },
+  {
+    "name": "levelling staff",
+    "trans": [
+      "水准尺，塔尺"
+    ],
+    "usphone": "ˈlevəlɪŋ ˈstæf",
+    "ukphone": "ˈlevəlɪŋ ˈstɑːf"
+  },
+  {
+    "name": "prism pole",
+    "trans": [
+      "棱镜杆，对中杆"
+    ],
+    "usphone": "ˈprɪzəm ˈpoʊl",
+    "ukphone": "ˈprɪzəm ˈpəʊl"
+  },
+  {
+    "name": "benchmark",
+    "trans": [
+      "n. 水准点"
+    ],
+    "usphone": "ˈbentʃmɑːrk",
+    "ukphone": "ˈbentʃmɑːk"
+  },
+  {
+    "name": "temporary benchmark",
+    "trans": [
+      "临时水准点"
+    ],
+    "usphone": "ˈtempəreri ˈbentʃmɑːrk",
+    "ukphone": "ˈtemprəri ˈbentʃmɑːk"
+  },
+  {
+    "name": "reduced level",
+    "trans": [
+      "标高（相对基准面的高度）"
+    ],
+    "usphone": "rɪˈduːst ˈlevl",
+    "ukphone": "rɪˈdjuːst ˈlevl"
+  },
+  {
+    "name": "invert level",
+    "trans": [
+      "管内底标高"
+    ],
+    "usphone": "ˈɪnvɜːrt ˈlevl",
+    "ukphone": "ˈɪnvɜːt ˈlevl"
+  },
+  {
+    "name": "backsight",
+    "trans": [
+      "n. 后视（读数）"
+    ],
+    "usphone": "ˈbæksaɪt",
+    "ukphone": "ˈbæksaɪt"
+  },
+  {
+    "name": "foresight",
+    "trans": [
+      "n. 前视（读数）"
+    ],
+    "usphone": "ˈfɔːrsaɪt",
+    "ukphone": "ˈfɔːsaɪt"
+  },
+  {
+    "name": "grid line",
+    "trans": [
+      "（图纸上的）轴线"
+    ],
+    "usphone": "ˈɡrɪd ˈlaɪn",
+    "ukphone": "ˈɡrɪd ˈlaɪn"
+  },
+  {
+    "name": "centre line",
+    "trans": [
+      "中心线"
+    ],
+    "usphone": "ˈsentər ˈlaɪn",
+    "ukphone": "ˈsentə ˈlaɪn"
+  },
+  {
+    "name": "offset",
+    "trans": [
+      "n. 偏距，控制线到轴线的距离"
+    ],
+    "usphone": "ˈɔːfset",
+    "ukphone": "ˈɒfset"
+  },
+  {
+    "name": "chainage",
+    "trans": [
+      "n. 桩号，里程"
+    ],
+    "usphone": "ˈtʃeɪnɪdʒ",
+    "ukphone": "ˈtʃeɪnɪdʒ"
+  },
+  {
+    "name": "peg",
+    "trans": [
+      "n. （测量用的）木桩"
+    ],
+    "usphone": "peɡ",
+    "ukphone": "peɡ"
+  },
+  {
+    "name": "profile board",
+    "trans": [
+      "龙门板，放线板"
+    ],
+    "usphone": "ˈproʊfaɪl ˈbɔːrd",
+    "ukphone": "ˈprəʊfaɪl ˈbɔːd"
+  },
+  {
+    "name": "chalk line",
+    "trans": [
+      "墨斗线，弹线"
+    ],
+    "usphone": "ˈtʃɔːk ˈlaɪn",
+    "ukphone": "ˈtʃɔːk ˈlaɪn"
+  },
+  {
+    "name": "plumb bob",
+    "trans": [
+      "线坠，铅锤"
+    ],
+    "usphone": "ˈplʌm ˈbɑːb",
+    "ukphone": "ˈplʌm ˈbɒb"
+  },
+  {
+    "name": "out of plumb",
+    "trans": [
+      "不垂直，倾斜"
+    ],
+    "usphone": "ˈaʊt əv ˈplʌm",
+    "ukphone": "ˈaʊt əv ˈplʌm"
+  },
+  {
+    "name": "tie in",
+    "trans": [
+      "（与已有的点、管线、结构）衔接，接上"
+    ],
+    "usphone": "ˈtaɪ ˈɪn",
+    "ukphone": "ˈtaɪ ˈɪn"
+  },
+  {
+    "name": "site clearance",
+    "trans": [
+      "场地清理"
+    ],
+    "usphone": "ˈsaɪt ˈklɪrəns",
+    "ukphone": "ˈsaɪt ˈklɪərəns"
+  },
+  {
+    "name": "topsoil",
+    "trans": [
+      "n. 表土，耕植土"
+    ],
+    "usphone": "ˈtɑːpsɔɪl",
+    "ukphone": "ˈtɒpsɔɪl"
+  },
+  {
+    "name": "earthworks",
+    "trans": [
+      "n. 土方工程"
+    ],
+    "usphone": "ˈɜːrθwɜːrks",
+    "ukphone": "ˈɜːθwɜːks"
+  },
+  {
+    "name": "excavation",
+    "trans": [
+      "n. 开挖；基坑"
+    ],
+    "usphone": "ˌekskəˈveɪʃn",
+    "ukphone": "ˌekskəˈveɪʃn"
+  },
+  {
+    "name": "cut and fill",
+    "trans": [
+      "挖方和填方"
+    ],
+    "usphone": "ˈkʌt ən ˈfɪl",
+    "ukphone": "ˈkʌt ən ˈfɪl"
+  },
+  {
+    "name": "trench",
+    "trans": [
+      "n. 沟槽，管沟"
+    ],
+    "usphone": "trentʃ",
+    "ukphone": "trentʃ"
+  },
+  {
+    "name": "formation level",
+    "trans": [
+      "（开挖后的）基底标高，路基面标高"
+    ],
+    "usphone": "fɔːrˈmeɪʃn ˈlevl",
+    "ukphone": "fɔːˈmeɪʃn ˈlevl"
+  },
+  {
+    "name": "over-excavate",
+    "trans": [
+      "v. 超挖"
+    ],
+    "usphone": "ˌoʊvərˈekskəveɪt",
+    "ukphone": "ˌəʊvərˈekskəveɪt"
+  },
+  {
+    "name": "spoil heap",
+    "trans": [
+      "弃土堆"
+    ],
+    "usphone": "ˈspɔɪl ˈhiːp",
+    "ukphone": "ˈspɔɪl ˈhiːp"
+  },
+  {
+    "name": "borrow pit",
+    "trans": [
+      "取土场"
+    ],
+    "usphone": "ˈbɔːroʊ ˈpɪt",
+    "ukphone": "ˈbɒrəʊ ˈpɪt"
+  },
+  {
+    "name": "stockpile",
+    "trans": [
+      "n. 料堆"
+    ],
+    "usphone": "ˈstɑːkpaɪl",
+    "ukphone": "ˈstɒkpaɪl"
+  },
+  {
+    "name": "backfill",
+    "trans": [
+      "v. 回填"
+    ],
+    "usphone": "ˈbækfɪl",
+    "ukphone": "ˈbækfɪl"
+  },
+  {
+    "name": "compaction",
+    "trans": [
+      "n. 压实，夯实"
+    ],
+    "usphone": "kəmˈpækʃən",
+    "ukphone": "kəmˈpækʃən"
+  },
+  {
+    "name": "optimum moisture content",
+    "trans": [
+      "最佳含水率"
+    ],
+    "usphone": "ˈɑːptɪməm ˈmɔɪstʃər ˈkɑːntent",
+    "ukphone": "ˈɒptɪməm ˈmɔɪstʃə ˈkɒntent"
+  },
+  {
+    "name": "plate compactor",
+    "trans": [
+      "平板夯"
+    ],
+    "usphone": "ˈpleɪt kəmˈpæktər",
+    "ukphone": "ˈpleɪt kəmˈpæktə"
+  },
+  {
+    "name": "batter",
+    "trans": [
+      "n. 边坡，放坡"
+    ],
+    "usphone": "ˈbætər",
+    "ukphone": "ˈbætə"
+  },
+  {
+    "name": "benching",
+    "trans": [
+      "n. 台阶式放坡"
+    ],
+    "usphone": "ˈbentʃɪŋ",
+    "ukphone": "ˈbentʃɪŋ"
+  },
+  {
+    "name": "shoring",
+    "trans": [
+      "n. （沟槽、基坑的）支撑"
+    ],
+    "usphone": "ˈʃɔːrɪŋ",
+    "ukphone": "ˈʃɔːrɪŋ"
+  },
+  {
+    "name": "trench box",
+    "trans": [
+      "沟槽支护箱"
+    ],
+    "usphone": "ˈtrentʃ ˈbɑːks",
+    "ukphone": "ˈtrentʃ ˈbɒks"
+  },
+  {
+    "name": "sheet pile",
+    "trans": [
+      "钢板桩"
+    ],
+    "usphone": "ˈʃiːt ˈpaɪl",
+    "ukphone": "ˈʃiːt ˈpaɪl"
+  },
+  {
+    "name": "dewatering",
+    "trans": [
+      "n. 降水，排水（降低地下水位）"
+    ],
+    "usphone": "ˌdiːˈwɔːtərɪŋ",
+    "ukphone": "ˌdiːˈwɔːtərɪŋ"
+  },
+  {
+    "name": "groundwater table",
+    "trans": [
+      "地下水位"
+    ],
+    "usphone": "ˈɡraʊndwɔːtər ˈteɪbl",
+    "ukphone": "ˈɡraʊndwɔːtə ˈteɪbl"
+  },
+  {
+    "name": "sump",
+    "trans": [
+      "n. 集水坑，集水井"
+    ],
+    "usphone": "sʌmp",
+    "ukphone": "sʌmp"
+  },
+  {
+    "name": "cave in",
+    "trans": [
+      "塌方，坍塌"
+    ],
+    "usphone": "ˈkeɪv ˈɪn",
+    "ukphone": "ˈkeɪv ˈɪn"
+  },
+  {
+    "name": "ground investigation",
+    "trans": [
+      "地质勘察"
+    ],
+    "usphone": "ˈɡraʊnd ɪnˌvestɪˈɡeɪʃn",
+    "ukphone": "ˈɡraʊnd ɪnˌvestɪˈɡeɪʃn"
+  },
+  {
+    "name": "borehole",
+    "trans": [
+      "n. 钻孔，勘探孔"
+    ],
+    "usphone": "ˈbɔːrhoʊl",
+    "ukphone": "ˈbɔːhəʊl"
+  },
+  {
+    "name": "trial pit",
+    "trans": [
+      "探坑，探槽"
+    ],
+    "usphone": "ˈtraɪəl ˈpɪt",
+    "ukphone": "ˈtraɪəl ˈpɪt"
+  },
+  {
+    "name": "bearing capacity",
+    "trans": [
+      "地基承载力"
+    ],
+    "usphone": "ˈberɪŋ kəˈpæsəti",
+    "ukphone": "ˈbeərɪŋ kəˈpæsəti"
+  },
+  {
+    "name": "settlement",
+    "trans": [
+      "n. 沉降"
+    ],
+    "usphone": "ˈsetlmənt",
+    "ukphone": "ˈsetlmənt"
+  },
+  {
+    "name": "differential settlement",
+    "trans": [
+      "不均匀沉降"
+    ],
+    "usphone": "ˌdɪfəˈrenʃl ˈsetlmənt",
+    "ukphone": "ˌdɪfəˈrenʃl ˈsetlmənt"
+  },
+  {
+    "name": "blinding",
+    "trans": [
+      "n. 混凝土垫层"
+    ],
+    "usphone": "ˈblaɪndɪŋ",
+    "ukphone": "ˈblaɪndɪŋ"
+  },
+  {
+    "name": "hardcore",
+    "trans": [
+      "n. 碎石垫层，碎砖石填料"
+    ],
+    "usphone": "ˈhɑːrdkɔːr",
+    "ukphone": "ˈhɑːdkɔː"
+  },
+  {
+    "name": "pad footing",
+    "trans": [
+      "独立基础"
+    ],
+    "usphone": "ˈpæd ˈfʊtɪŋ",
+    "ukphone": "ˈpæd ˈfʊtɪŋ"
+  },
+  {
+    "name": "strip footing",
+    "trans": [
+      "条形基础"
+    ],
+    "usphone": "ˈstrɪp ˈfʊtɪŋ",
+    "ukphone": "ˈstrɪp ˈfʊtɪŋ"
+  },
+  {
+    "name": "raft foundation",
+    "trans": [
+      "筏板基础"
+    ],
+    "usphone": "ˈræft faʊnˈdeɪʃn",
+    "ukphone": "ˈrɑːft faʊnˈdeɪʃn"
+  },
+  {
+    "name": "bored pile",
+    "trans": [
+      "钻孔灌注桩"
+    ],
+    "usphone": "ˈbɔːrd ˈpaɪl",
+    "ukphone": "ˈbɔːd ˈpaɪl"
+  },
+  {
+    "name": "driven pile",
+    "trans": [
+      "打入桩，预制打入桩"
+    ],
+    "usphone": "ˈdrɪvən ˈpaɪl",
+    "ukphone": "ˈdrɪvn ˈpaɪl"
+  },
+  {
+    "name": "piling rig",
+    "trans": [
+      "桩机，打桩机"
+    ],
+    "usphone": "ˈpaɪlɪŋ ˈrɪɡ",
+    "ukphone": "ˈpaɪlɪŋ ˈrɪɡ"
+  },
+  {
+    "name": "end-bearing pile",
+    "trans": [
+      "端承桩"
+    ],
+    "usphone": "ˈendˌberɪŋ ˈpaɪl",
+    "ukphone": "ˈendˌbeərɪŋ ˈpaɪl"
+  },
+  {
+    "name": "friction pile",
+    "trans": [
+      "摩擦桩"
+    ],
+    "usphone": "ˈfrɪkʃn ˈpaɪl",
+    "ukphone": "ˈfrɪkʃn ˈpaɪl"
+  },
+  {
+    "name": "pile cap",
+    "trans": [
+      "桩承台"
+    ],
+    "usphone": "ˈpaɪl ˈkæp",
+    "ukphone": "ˈpaɪl ˈkæp"
+  },
+  {
+    "name": "cut-off level",
+    "trans": [
+      "桩顶设计标高"
+    ],
+    "usphone": "ˈkʌtɔːf ˈlevl",
+    "ukphone": "ˈkʌtɒf ˈlevl"
+  },
+  {
+    "name": "bentonite slurry",
+    "trans": [
+      "膨润土泥浆"
+    ],
+    "usphone": "ˈbentənaɪt ˈslɜːri",
+    "ukphone": "ˈbentənaɪt ˈslʌri"
+  },
+  {
+    "name": "tremie pipe",
+    "trans": [
+      "（水下灌注用的）导管"
+    ],
+    "usphone": "ˈtremi ˈpaɪp",
+    "ukphone": "ˈtremi ˈpaɪp"
+  },
+  {
+    "name": "ground anchor",
+    "trans": [
+      "地锚，土层锚杆"
+    ],
+    "usphone": "ˈɡraʊnd ˈæŋkər",
+    "ukphone": "ˈɡraʊnd ˈæŋkə"
+  },
+  {
+    "name": "diaphragm wall",
+    "trans": [
+      "地下连续墙"
+    ],
+    "usphone": "ˈdaɪəfræm ˈwɔːl",
+    "ukphone": "ˈdaɪəfræm ˈwɔːl"
+  },
+  {
+    "name": "pile load test",
+    "trans": [
+      "桩基静载试验"
+    ],
+    "usphone": "ˈpaɪl ˈloʊd ˈtest",
+    "ukphone": "ˈpaɪl ˈləʊd ˈtest"
+  },
+  {
+    "name": "integrity test",
+    "trans": [
+      "（桩身）完整性检测"
+    ],
+    "usphone": "ɪnˈteɡrəti ˈtest",
+    "ukphone": "ɪnˈteɡrəti ˈtest"
+  },
+  {
+    "name": "grouting",
+    "trans": [
+      "n. 注浆，灌浆"
+    ],
+    "usphone": "ˈɡraʊtɪŋ",
+    "ukphone": "ˈɡraʊtɪŋ"
+  },
+  {
+    "name": "scaffold",
+    "trans": [
+      "n. 脚手架（工人站在上面干活）"
+    ],
+    "usphone": "ˈskæfoʊld",
+    "ukphone": "ˈskæfəʊld"
+  },
+  {
+    "name": "standard",
+    "trans": [
+      "n. （脚手架的）立杆"
+    ],
+    "usphone": "ˈstændərd",
+    "ukphone": "ˈstændəd"
+  },
+  {
+    "name": "ledger",
+    "trans": [
+      "n. （脚手架的）纵向水平杆，大横杆"
+    ],
+    "usphone": "ˈledʒər",
+    "ukphone": "ˈledʒə"
+  },
+  {
+    "name": "transom",
+    "trans": [
+      "n. （脚手架的）横向水平杆，小横杆"
+    ],
+    "usphone": "ˈtrænsəm",
+    "ukphone": "ˈtrænsəm"
+  },
+  {
+    "name": "base plate",
+    "trans": [
+      "（立杆、钢柱的）底座，底板"
+    ],
+    "usphone": "ˈbeɪs ˈpleɪt",
+    "ukphone": "ˈbeɪs ˈpleɪt"
+  },
+  {
+    "name": "sole board",
+    "trans": [
+      "（脚手架底座下的）垫板，垫木"
+    ],
+    "usphone": "ˈsoʊl ˈbɔːrd",
+    "ukphone": "ˈsəʊl ˈbɔːd"
+  },
+  {
+    "name": "brace",
+    "trans": [
+      "n. 斜撑，剪刀撑"
+    ],
+    "usphone": "breɪs",
+    "ukphone": "breɪs"
+  },
+  {
+    "name": "scaffold tie",
+    "trans": [
+      "连墙件"
+    ],
+    "usphone": "ˈskæfoʊld ˈtaɪ",
+    "ukphone": "ˈskæfəʊld ˈtaɪ"
+  },
+  {
+    "name": "coupler",
+    "trans": [
+      "n. （脚手架的）扣件"
+    ],
+    "usphone": "ˈkʌplər",
+    "ukphone": "ˈkʌplə"
+  },
+  {
+    "name": "scaffold board",
+    "trans": [
+      "脚手板"
+    ],
+    "usphone": "ˈskæfoʊld ˈbɔːrd",
+    "ukphone": "ˈskæfəʊld ˈbɔːd"
+  },
+  {
+    "name": "guard rail",
+    "trans": [
+      "防护栏杆"
+    ],
+    "usphone": "ˈɡɑːrd ˈreɪl",
+    "ukphone": "ˈɡɑːd ˈreɪl"
+  },
+  {
+    "name": "toe board",
+    "trans": [
+      "挡脚板"
+    ],
+    "usphone": "ˈtoʊ ˈbɔːrd",
+    "ukphone": "ˈtəʊ ˈbɔːd"
+  },
+  {
+    "name": "mobile tower",
+    "trans": [
+      "移动式脚手架"
+    ],
+    "usphone": "ˈmoʊbl ˈtaʊər",
+    "ukphone": "ˈməʊbaɪl ˈtaʊə"
+  },
+  {
+    "name": "scaffold tag",
+    "trans": [
+      "脚手架检查牌"
+    ],
+    "usphone": "ˈskæfoʊld ˈtæɡ",
+    "ukphone": "ˈskæfəʊld ˈtæɡ"
+  },
+  {
+    "name": "formwork",
+    "trans": [
+      "n. 模板（工程）"
+    ],
+    "usphone": "ˈfɔːrmwɜːrk",
+    "ukphone": "ˈfɔːmwɜːk"
+  },
+  {
+    "name": "falsework",
+    "trans": [
+      "n. （模板下面的）支撑架，满堂架"
+    ],
+    "usphone": "ˈfɔːlswɜːrk",
+    "ukphone": "ˈfɔːlswɜːk"
+  },
+  {
+    "name": "shuttering",
+    "trans": [
+      "n. 模板，支模用的板"
+    ],
+    "usphone": "ˈʃʌtərɪŋ",
+    "ukphone": "ˈʃʌtərɪŋ"
+  },
+  {
+    "name": "prop",
+    "trans": [
+      "n. （可调）钢支撑，顶撑"
+    ],
+    "usphone": "prɑːp",
+    "ukphone": "prɒp"
+  },
+  {
+    "name": "back-propping",
+    "trans": [
+      "n. 回顶（下层楼板的临时支撑）"
+    ],
+    "usphone": "ˈbækprɑːpɪŋ",
+    "ukphone": "ˈbækprɒpɪŋ"
+  },
+  {
+    "name": "tie rod",
+    "trans": [
+      "对拉螺栓，穿墙螺杆"
+    ],
+    "usphone": "ˈtaɪ ˈrɑːd",
+    "ukphone": "ˈtaɪ ˈrɒd"
+  },
+  {
+    "name": "release agent",
+    "trans": [
+      "脱模剂"
+    ],
+    "usphone": "rɪˈliːs ˈeɪdʒənt",
+    "ukphone": "rɪˈliːs ˈeɪdʒənt"
+  },
+  {
+    "name": "kicker",
+    "trans": [
+      "n. （柱墙根部的）导墙，混凝土小台"
+    ],
+    "usphone": "ˈkɪkər",
+    "ukphone": "ˈkɪkə"
+  },
+  {
+    "name": "strike",
+    "trans": [
+      "v. 拆除（模板、支架）"
+    ],
+    "usphone": "straɪk",
+    "ukphone": "straɪk"
+  },
+  {
+    "name": "climbing formwork",
+    "trans": [
+      "爬模"
+    ],
+    "usphone": "ˈklaɪmɪŋ ˈfɔːrmwɜːrk",
+    "ukphone": "ˈklaɪmɪŋ ˈfɔːmwɜːk"
+  },
+  {
+    "name": "reinforcement",
+    "trans": [
+      "n. 钢筋，配筋"
+    ],
+    "usphone": "ˌriːɪnˈfɔːrsmənt",
+    "ukphone": "ˌriːɪnˈfɔːsmənt"
+  },
+  {
+    "name": "rebar",
+    "trans": [
+      "n. 钢筋（单根）"
+    ],
+    "usphone": "ˈriːbɑːr",
+    "ukphone": "ˈriːbɑː"
+  },
+  {
+    "name": "deformed bar",
+    "trans": [
+      "带肋钢筋，螺纹钢"
+    ],
+    "usphone": "dɪˈfɔːrmd ˈbɑːr",
+    "ukphone": "dɪˈfɔːmd ˈbɑː"
+  },
+  {
+    "name": "plain bar",
+    "trans": [
+      "光圆钢筋"
+    ],
+    "usphone": "ˈpleɪn ˈbɑːr",
+    "ukphone": "ˈpleɪn ˈbɑː"
+  },
+  {
+    "name": "bar bending schedule",
+    "trans": [
+      "钢筋下料表，钢筋明细表"
+    ],
+    "usphone": "ˈbɑːr ˈbendɪŋ ˈskedʒuːl",
+    "ukphone": "ˈbɑː ˈbendɪŋ ˈʃedjuːl"
+  },
+  {
+    "name": "bar mark",
+    "trans": [
+      "钢筋编号"
+    ],
+    "usphone": "ˈbɑːr ˈmɑːrk",
+    "ukphone": "ˈbɑː ˈmɑːk"
+  },
+  {
+    "name": "bar bender",
+    "trans": [
+      "钢筋弯曲机"
+    ],
+    "usphone": "ˈbɑːr ˈbendər",
+    "ukphone": "ˈbɑː ˈbendə"
+  },
+  {
+    "name": "link",
+    "trans": [
+      "n. （梁、柱的）箍筋"
+    ],
+    "usphone": "lɪŋk",
+    "ukphone": "lɪŋk"
+  },
+  {
+    "name": "stirrup",
+    "trans": [
+      "n. （梁的）箍筋"
+    ],
+    "usphone": "ˈstɪrəp",
+    "ukphone": "ˈstɪrəp"
+  },
+  {
+    "name": "welded mesh",
+    "trans": [
+      "焊接钢筋网片"
+    ],
+    "usphone": "ˈweldɪd ˈmeʃ",
+    "ukphone": "ˈweldɪd ˈmeʃ"
+  },
+  {
+    "name": "spacing",
+    "trans": [
+      "n. 间距"
+    ],
+    "usphone": "ˈspeɪsɪŋ",
+    "ukphone": "ˈspeɪsɪŋ"
+  },
+  {
+    "name": "starter bar",
+    "trans": [
+      "预留插筋"
+    ],
+    "usphone": "ˈstɑːrtər ˈbɑːr",
+    "ukphone": "ˈstɑːtə ˈbɑː"
+  },
+  {
+    "name": "lap length",
+    "trans": [
+      "（钢筋）搭接长度"
+    ],
+    "usphone": "ˈlæp ˈleŋθ",
+    "ukphone": "ˈlæp ˈleŋθ"
+  },
+  {
+    "name": "anchorage length",
+    "trans": [
+      "锚固长度"
+    ],
+    "usphone": "ˈæŋkərɪdʒ ˈleŋθ",
+    "ukphone": "ˈæŋkərɪdʒ ˈleŋθ"
+  },
+  {
+    "name": "mechanical coupler",
+    "trans": [
+      "（钢筋）机械连接套筒"
+    ],
+    "usphone": "məˈkænɪkl ˈkʌplər",
+    "ukphone": "məˈkænɪkl ˈkʌplə"
+  },
+  {
+    "name": "concrete cover",
+    "trans": [
+      "混凝土保护层"
+    ],
+    "usphone": "ˈkɑːnkriːt ˈkʌvər",
+    "ukphone": "ˈkɒŋkriːt ˈkʌvə"
+  },
+  {
+    "name": "spacer",
+    "trans": [
+      "n. （钢筋）保护层垫块"
+    ],
+    "usphone": "ˈspeɪsər",
+    "ukphone": "ˈspeɪsə"
+  },
+  {
+    "name": "chair",
+    "trans": [
+      "n. 马凳筋，钢筋支架"
+    ],
+    "usphone": "tʃer",
+    "ukphone": "tʃeə"
+  },
+  {
+    "name": "tying wire",
+    "trans": [
+      "扎丝，绑扎钢丝"
+    ],
+    "usphone": "ˈtaɪɪŋ ˈwaɪər",
+    "ukphone": "ˈtaɪɪŋ ˈwaɪə"
+  },
+  {
+    "name": "tying hook",
+    "trans": [
+      "（绑钢筋的）扎钩"
+    ],
+    "usphone": "ˈtaɪɪŋ ˈhʊk",
+    "ukphone": "ˈtaɪɪŋ ˈhʊk"
+  },
+  {
+    "name": "prestressing tendon",
+    "trans": [
+      "预应力筋"
+    ],
+    "usphone": "ˌpriːˈstresɪŋ ˈtendən",
+    "ukphone": "ˌpriːˈstresɪŋ ˈtendən"
+  },
+  {
+    "name": "batching plant",
+    "trans": [
+      "混凝土搅拌站"
+    ],
+    "usphone": "ˈbætʃɪŋ ˈplænt",
+    "ukphone": "ˈbætʃɪŋ ˈplɑːnt"
+  },
+  {
+    "name": "ready-mixed concrete",
+    "trans": [
+      "商品混凝土，预拌混凝土"
+    ],
+    "usphone": "ˌrediˈmɪkst ˈkɑːnkriːt",
+    "ukphone": "ˌrediˈmɪkst ˈkɒŋkriːt"
+  },
+  {
+    "name": "truck mixer",
+    "trans": [
+      "混凝土搅拌运输车，罐车"
+    ],
+    "usphone": "ˈtrʌk ˈmɪksər",
+    "ukphone": "ˈtrʌk ˈmɪksə"
+  },
+  {
+    "name": "delivery ticket",
+    "trans": [
+      "送货单，发货单"
+    ],
+    "usphone": "dɪˈlɪvəri ˈtɪkɪt",
+    "ukphone": "dɪˈlɪvəri ˈtɪkɪt"
+  },
+  {
+    "name": "concrete pump",
+    "trans": [
+      "混凝土泵（车）"
+    ],
+    "usphone": "ˈkɑːnkriːt ˈpʌmp",
+    "ukphone": "ˈkɒŋkriːt ˈpʌmp"
+  },
+  {
+    "name": "mix design",
+    "trans": [
+      "配合比（设计）"
+    ],
+    "usphone": "ˈmɪks dɪˈzaɪn",
+    "ukphone": "ˈmɪks dɪˈzaɪn"
+  },
+  {
+    "name": "water-cement ratio",
+    "trans": [
+      "水灰比"
+    ],
+    "usphone": "ˌwɔːtərsɪˈment ˈreɪʃioʊ",
+    "ukphone": "ˌwɔːtəsɪˈment ˈreɪʃiəʊ"
+  },
+  {
+    "name": "admixture",
+    "trans": [
+      "n. （混凝土）外加剂"
+    ],
+    "usphone": "ədˈmɪkstʃər",
+    "ukphone": "ədˈmɪkstʃə"
+  },
+  {
+    "name": "superplasticiser",
+    "trans": [
+      "n. 高效减水剂"
+    ],
+    "usphone": "ˌsuːpərˈplæstɪsaɪzər",
+    "ukphone": "ˌsuːpəˈplæstɪsaɪzə"
+  },
+  {
+    "name": "fly ash",
+    "trans": [
+      "粉煤灰"
+    ],
+    "usphone": "ˈflaɪ ˈæʃ",
+    "ukphone": "ˈflaɪ ˈæʃ"
+  },
+  {
+    "name": "grade",
+    "trans": [
+      "n. （混凝土、钢材的）强度等级"
+    ],
+    "usphone": "ɡreɪd",
+    "ukphone": "ɡreɪd"
+  },
+  {
+    "name": "workability",
+    "trans": [
+      "n. 和易性，工作性"
+    ],
+    "usphone": "ˌwɜːrkəˈbɪləti",
+    "ukphone": "ˌwɜːkəˈbɪləti"
+  },
+  {
+    "name": "pour",
+    "trans": [
+      "v. 浇筑（混凝土）"
+    ],
+    "usphone": "pɔːr",
+    "ukphone": "pɔː"
+  },
+  {
+    "name": "cast in situ",
+    "trans": [
+      "现浇的"
+    ],
+    "usphone": "ˈkæst ɪn ˈsaɪtuː",
+    "ukphone": "ˈkɑːst ɪn ˈsɪtjuː"
+  },
+  {
+    "name": "precast concrete",
+    "trans": [
+      "预制混凝土"
+    ],
+    "usphone": "ˌpriːˈkæst ˈkɑːnkriːt",
+    "ukphone": "ˌpriːˈkɑːst ˈkɒŋkriːt"
+  },
+  {
+    "name": "poker vibrator",
+    "trans": [
+      "插入式振捣棒"
+    ],
+    "usphone": "ˈpoʊkər ˈvaɪbreɪtər",
+    "ukphone": "ˈpəʊkə vaɪˈbreɪtə"
+  },
+  {
+    "name": "vibrate",
+    "trans": [
+      "v. 振捣"
+    ],
+    "usphone": "ˈvaɪbreɪt",
+    "ukphone": "vaɪˈbreɪt"
+  },
+  {
+    "name": "screed",
+    "trans": [
+      "v. （用刮杠）刮平"
+    ],
+    "usphone": "skriːd",
+    "ukphone": "skriːd"
+  },
+  {
+    "name": "power float",
+    "trans": [
+      "（用抹光机）机械抹光，抹平"
+    ],
+    "usphone": "ˈpaʊər ˈfloʊt",
+    "ukphone": "ˈpaʊə ˈfləʊt"
+  },
+  {
+    "name": "initial set",
+    "trans": [
+      "初凝"
+    ],
+    "usphone": "ɪˈnɪʃl ˈset",
+    "ukphone": "ɪˈnɪʃl ˈset"
+  },
+  {
+    "name": "bleeding",
+    "trans": [
+      "n. （混凝土）泌水"
+    ],
+    "usphone": "ˈbliːdɪŋ",
+    "ukphone": "ˈbliːdɪŋ"
+  },
+  {
+    "name": "curing",
+    "trans": [
+      "n. 养护"
+    ],
+    "usphone": "ˈkjʊrɪŋ",
+    "ukphone": "ˈkjʊərɪŋ"
+  },
+  {
+    "name": "curing compound",
+    "trans": [
+      "养护剂"
+    ],
+    "usphone": "ˈkjʊrɪŋ ˈkɑːmpaʊnd",
+    "ukphone": "ˈkjʊərɪŋ ˈkɒmpaʊnd"
+  },
+  {
+    "name": "hessian",
+    "trans": [
+      "n. 麻布，麻袋布（养护用）"
+    ],
+    "usphone": "ˈheʃən",
+    "ukphone": "ˈhesiən"
+  },
+  {
+    "name": "construction joint",
+    "trans": [
+      "施工缝"
+    ],
+    "usphone": "kənˈstrʌkʃn ˈdʒɔɪnt",
+    "ukphone": "kənˈstrʌkʃn ˈdʒɔɪnt"
+  },
+  {
+    "name": "expansion joint",
+    "trans": [
+      "伸缩缝，胀缝"
+    ],
+    "usphone": "ɪkˈspænʃn ˈdʒɔɪnt",
+    "ukphone": "ɪkˈspænʃən ˈdʒɔɪnt"
+  },
+  {
+    "name": "contraction joint",
+    "trans": [
+      "缩缝"
+    ],
+    "usphone": "kənˈtrækʃən ˈdʒɔɪnt",
+    "ukphone": "kənˈtrækʃn ˈdʒɔɪnt"
+  },
+  {
+    "name": "waterstop",
+    "trans": [
+      "n. 止水带"
+    ],
+    "usphone": "ˈwɔːtərstɑːp",
+    "ukphone": "ˈwɔːtəstɒp"
+  },
+  {
+    "name": "cold joint",
+    "trans": [
+      "冷缝（浇筑中断形成的接缝）"
+    ],
+    "usphone": "ˈkoʊld ˈdʒɔɪnt",
+    "ukphone": "ˈkəʊld ˈdʒɔɪnt"
+  },
+  {
+    "name": "honeycombing",
+    "trans": [
+      "n. 蜂窝（混凝土缺陷）"
+    ],
+    "usphone": "ˈhʌnikoʊmɪŋ",
+    "ukphone": "ˈhʌnikəʊmɪŋ"
+  },
+  {
+    "name": "laitance",
+    "trans": [
+      "n. （混凝土表面的）浮浆"
+    ],
+    "usphone": "ˈleɪtəns",
+    "ukphone": "ˈleɪtəns"
+  },
+  {
+    "name": "spalling",
+    "trans": [
+      "n. （混凝土表面）剥落"
+    ],
+    "usphone": "ˈspɔːlɪŋ",
+    "ukphone": "ˈspɔːlɪŋ"
+  },
+  {
+    "name": "non-shrink grout",
+    "trans": [
+      "无收缩灌浆料"
+    ],
+    "usphone": "ˌnɑːnˈʃrɪŋk ˈɡraʊt",
+    "ukphone": "ˌnɒnˈʃrɪŋk ˈɡraʊt"
+  },
+  {
+    "name": "topping",
+    "trans": [
+      "n. （预制板上的）现浇面层，叠合层"
+    ],
+    "usphone": "ˈtɑːpɪŋ",
+    "ukphone": "ˈtɒpɪŋ"
+  },
+  {
+    "name": "blockwork",
+    "trans": [
+      "n. 砌块墙，砌块工程"
+    ],
+    "usphone": "ˈblɑːkwɜːrk",
+    "ukphone": "ˈblɒkwɜːk"
+  },
+  {
+    "name": "course",
+    "trans": [
+      "n. （砖、砌块的）一皮，一层"
+    ],
+    "usphone": "kɔːrs",
+    "ukphone": "kɔːs"
+  },
+  {
+    "name": "damp-proof course",
+    "trans": [
+      "（墙身）防潮层"
+    ],
+    "usphone": "ˈdæmppruːf ˈkɔːrs",
+    "ukphone": "ˈdæmppruːf ˈkɔːs"
+  },
+  {
+    "name": "wall tie",
+    "trans": [
+      "（空心墙的）拉结件"
+    ],
+    "usphone": "ˈwɔːl ˈtaɪ",
+    "ukphone": "ˈwɔːl ˈtaɪ"
+  },
+  {
+    "name": "pointing",
+    "trans": [
+      "n. 勾缝"
+    ],
+    "usphone": "ˈpɔɪntɪŋ",
+    "ukphone": "ˈpɔɪntɪŋ"
+  },
+  {
+    "name": "trowel",
+    "trans": [
+      "n. 抹子，瓦刀"
+    ],
+    "usphone": "ˈtraʊəl",
+    "ukphone": "ˈtraʊəl"
+  },
+  {
+    "name": "chase",
+    "trans": [
+      "n. （墙上的）线槽，管槽"
+    ],
+    "usphone": "tʃeɪs",
+    "ukphone": "tʃeɪs"
+  },
+  {
+    "name": "render",
+    "trans": [
+      "n. （外墙）抹灰层"
+    ],
+    "usphone": "ˈrendər",
+    "ukphone": "ˈrendə"
+  },
+  {
+    "name": "skim coat",
+    "trans": [
+      "（墙面的）薄抹灰层，批灰"
+    ],
+    "usphone": "ˈskɪm ˈkoʊt",
+    "ukphone": "ˈskɪm ˈkəʊt"
+  },
+  {
+    "name": "plasterboard",
+    "trans": [
+      "n. 石膏板"
+    ],
+    "usphone": "ˈplæstərbɔːrd",
+    "ukphone": "ˈplɑːstəbɔːd"
+  },
+  {
+    "name": "suspended ceiling",
+    "trans": [
+      "吊顶"
+    ],
+    "usphone": "səˈspendɪd ˈsiːlɪŋ",
+    "ukphone": "səˈspendɪd ˈsiːlɪŋ"
+  },
+  {
+    "name": "floor screed",
+    "trans": [
+      "地面找平层"
+    ],
+    "usphone": "ˈflɔːr ˈskriːd",
+    "ukphone": "ˈflɔː ˈskriːd"
+  },
+  {
+    "name": "skirting",
+    "trans": [
+      "n. 踢脚线"
+    ],
+    "usphone": "ˈskɜːrtɪŋ",
+    "ukphone": "ˈskɜːtɪŋ"
+  },
+  {
+    "name": "waterproofing membrane",
+    "trans": [
+      "防水卷材，防水膜"
+    ],
+    "usphone": "ˈwɔːtərpruːfɪŋ ˈmembreɪn",
+    "ukphone": "ˈwɔːtəpruːfɪŋ ˈmembreɪn"
+  },
+  {
+    "name": "ponding test",
+    "trans": [
+      "蓄水试验"
+    ],
+    "usphone": "ˈpɑːndɪŋ ˈtest",
+    "ukphone": "ˈpɒndɪŋ ˈtest"
+  },
+  {
+    "name": "sealant",
+    "trans": [
+      "n. 密封胶"
+    ],
+    "usphone": "ˈsiːlənt",
+    "ukphone": "ˈsiːlənt"
+  },
+  {
+    "name": "cladding",
+    "trans": [
+      "n. （建筑的）外墙挂板，外围护层"
+    ],
+    "usphone": "ˈklædɪŋ",
+    "ukphone": "ˈklædɪŋ"
+  },
+  {
+    "name": "glazing",
+    "trans": [
+      "n. 玻璃安装；门窗玻璃"
+    ],
+    "usphone": "ˈɡleɪzɪŋ",
+    "ukphone": "ˈɡleɪzɪŋ"
+  },
+  {
+    "name": "making good",
+    "trans": [
+      "（开洞、安装后的）修补，收口"
+    ],
+    "usphone": "ˈmeɪkɪŋ ˈɡʊd",
+    "ukphone": "ˈmeɪkɪŋ ˈɡʊd"
+  },
+  {
+    "name": "first fix",
+    "trans": [
+      "（装修）一次安装，隐蔽阶段安装"
+    ],
+    "usphone": "ˈfɜːrst ˈfɪks",
+    "ukphone": "ˈfɜːst ˈfɪks"
+  },
+  {
+    "name": "second fix",
+    "trans": [
+      "（装修）二次安装，末端安装"
+    ],
+    "usphone": "ˈsekənd ˈfɪks",
+    "ukphone": "ˈsekənd ˈfɪks"
+  },
+  {
+    "name": "structural steelwork",
+    "trans": [
+      "钢结构（工程）"
+    ],
+    "usphone": "ˈstrʌktʃərəl ˈstiːlwɜːrk",
+    "ukphone": "ˈstrʌktʃərəl ˈstiːlwɜːk"
+  },
+  {
+    "name": "hollow section",
+    "trans": [
+      "（方、圆）空心型钢，钢管"
+    ],
+    "usphone": "ˈhɑːloʊ ˈsekʃn",
+    "ukphone": "ˈhɒləʊ ˈsekʃn"
+  },
+  {
+    "name": "purlin",
+    "trans": [
+      "n. 檩条"
+    ],
+    "usphone": "ˈpɜːrlɪn",
+    "ukphone": "ˈpɜːlɪn"
+  },
+  {
+    "name": "bracing",
+    "trans": [
+      "n. （钢结构的）支撑系统"
+    ],
+    "usphone": "ˈbreɪsɪŋ",
+    "ukphone": "ˈbreɪsɪŋ"
+  },
+  {
+    "name": "gusset plate",
+    "trans": [
+      "节点板"
+    ],
+    "usphone": "ˈɡʌsɪt ˈpleɪt",
+    "ukphone": "ˈɡʌsɪt ˈpleɪt"
+  },
+  {
+    "name": "stiffener",
+    "trans": [
+      "n. 加劲肋"
+    ],
+    "usphone": "ˈstɪfnər",
+    "ukphone": "ˈstɪfnə"
+  },
+  {
+    "name": "anchor bolt",
+    "trans": [
+      "地脚螺栓，锚栓"
+    ],
+    "usphone": "ˈæŋkər ˈboʊlt",
+    "ukphone": "ˈæŋkə ˈbəʊlt"
+  },
+  {
+    "name": "high-strength bolt",
+    "trans": [
+      "高强度螺栓"
+    ],
+    "usphone": "ˌhaɪˈstreŋθ ˈboʊlt",
+    "ukphone": "ˌhaɪˈstreŋθ ˈbəʊlt"
+  },
+  {
+    "name": "snug tight",
+    "trans": [
+      "（螺栓）拧到板件贴紧的，初拧到位的"
+    ],
+    "usphone": "ˈsnʌɡ ˈtaɪt",
+    "ukphone": "ˈsnʌɡ ˈtaɪt"
+  },
+  {
+    "name": "shim",
+    "trans": [
+      "n. 薄垫片，垫铁"
+    ],
+    "usphone": "ʃɪm",
+    "ukphone": "ʃɪm"
+  },
+  {
+    "name": "shop drawing",
+    "trans": [
+      "加工详图，深化图"
+    ],
+    "usphone": "ˈʃɑːp ˈdrɔːɪŋ",
+    "ukphone": "ˈʃɒp ˈdrɔːɪŋ"
+  },
+  {
+    "name": "steel erection",
+    "trans": [
+      "钢结构安装"
+    ],
+    "usphone": "ˈstiːl ɪˈrekʃən",
+    "ukphone": "ˈstiːl ɪˈrekʃən"
+  },
+  {
+    "name": "tag line",
+    "trans": [
+      "（吊装用的）溜绳，牵引绳"
+    ],
+    "usphone": "ˈtæɡ ˈlaɪn",
+    "ukphone": "ˈtæɡ ˈlaɪn"
+  },
+  {
+    "name": "shear stud",
+    "trans": [
+      "（组合楼板的）栓钉，剪力钉"
+    ],
+    "usphone": "ˈʃɪr ˈstʌd",
+    "ukphone": "ˈʃɪə ˈstʌd"
+  },
+  {
+    "name": "metal decking",
+    "trans": [
+      "压型钢板（楼承板）"
+    ],
+    "usphone": "ˈmetl ˈdekɪŋ",
+    "ukphone": "ˈmetl ˈdekɪŋ"
+  },
+  {
+    "name": "site weld",
+    "trans": [
+      "现场焊接（的焊缝）"
+    ],
+    "usphone": "ˈsaɪt ˈweld",
+    "ukphone": "ˈsaɪt ˈweld"
+  },
+  {
+    "name": "fillet weld",
+    "trans": [
+      "角焊缝"
+    ],
+    "usphone": "ˈfɪlɪt ˈweld",
+    "ukphone": "ˈfɪlɪt ˈweld"
+  },
+  {
+    "name": "butt weld",
+    "trans": [
+      "对接焊缝"
+    ],
+    "usphone": "ˈbʌt ˈweld",
+    "ukphone": "ˈbʌt ˈweld"
+  },
+  {
+    "name": "fireproofing",
+    "trans": [
+      "n. 防火涂料，防火保护层"
+    ],
+    "usphone": "ˈfaɪərpruːfɪŋ",
+    "ukphone": "ˈfaɪəpruːfɪŋ"
+  },
+  {
+    "name": "touch-up paint",
+    "trans": [
+      "补漆，修补用漆"
+    ],
+    "usphone": "ˈtʌtʃʌp ˈpeɪnt",
+    "ukphone": "ˈtʌtʃʌp ˈpeɪnt"
+  },
+  {
+    "name": "subgrade",
+    "trans": [
+      "n. 路基，路床"
+    ],
+    "usphone": "ˈsʌbɡreɪd",
+    "ukphone": "ˈsʌbɡreɪd"
+  },
+  {
+    "name": "embankment",
+    "trans": [
+      "n. 路堤"
+    ],
+    "usphone": "ɪmˈbæŋkmənt",
+    "ukphone": "ɪmˈbæŋkmənt"
+  },
+  {
+    "name": "cutting",
+    "trans": [
+      "n. 路堑（挖低地面修的路段）"
+    ],
+    "usphone": "ˈkʌtɪŋ",
+    "ukphone": "ˈkʌtɪŋ"
+  },
+  {
+    "name": "sub-base",
+    "trans": [
+      "n. 底基层"
+    ],
+    "usphone": "ˈsʌbbeɪs",
+    "ukphone": "ˈsʌbbeɪs"
+  },
+  {
+    "name": "road base",
+    "trans": [
+      "（路面的）基层"
+    ],
+    "usphone": "ˈroʊd ˈbeɪs",
+    "ukphone": "ˈrəʊd ˈbeɪs"
+  },
+  {
+    "name": "binder course",
+    "trans": [
+      "（沥青路面的）中下面层，联结层"
+    ],
+    "usphone": "ˈbaɪndər ˈkɔːrs",
+    "ukphone": "ˈbaɪndə ˈkɔːs"
+  },
+  {
+    "name": "wearing course",
+    "trans": [
+      "（路面的）磨耗层，上面层"
+    ],
+    "usphone": "ˈwerɪŋ ˈkɔːrs",
+    "ukphone": "ˈweərɪŋ ˈkɔːs"
+  },
+  {
+    "name": "tack coat",
+    "trans": [
+      "粘层油"
+    ],
+    "usphone": "ˈtæk ˈkoʊt",
+    "ukphone": "ˈtæk ˈkəʊt"
+  },
+  {
+    "name": "prime coat",
+    "trans": [
+      "透层油"
+    ],
+    "usphone": "ˈpraɪm ˈkoʊt",
+    "ukphone": "ˈpraɪm ˈkəʊt"
+  },
+  {
+    "name": "bitumen",
+    "trans": [
+      "n. 沥青（胶结料）"
+    ],
+    "usphone": "bɪˈtuːmən",
+    "ukphone": "ˈbɪtʃəmən"
+  },
+  {
+    "name": "asphalt",
+    "trans": [
+      "n. 沥青混合料"
+    ],
+    "usphone": "ˈæsfɔːlt",
+    "ukphone": "ˈæsfælt"
+  },
+  {
+    "name": "paver",
+    "trans": [
+      "n. 摊铺机"
+    ],
+    "usphone": "ˈpeɪvər",
+    "ukphone": "ˈpeɪvə"
+  },
+  {
+    "name": "cold milling machine",
+    "trans": [
+      "（路面）铣刨机"
+    ],
+    "usphone": "ˈkoʊld ˈmɪlɪŋ məˈʃiːn",
+    "ukphone": "ˈkəʊld ˈmɪlɪŋ məˈʃiːn"
+  },
+  {
+    "name": "rutting",
+    "trans": [
+      "n. 车辙（路面的凹痕）"
+    ],
+    "usphone": "ˈrʌtɪŋ",
+    "ukphone": "ˈrʌtɪŋ"
+  },
+  {
+    "name": "kerb",
+    "trans": [
+      "n. 路缘石"
+    ],
+    "usphone": "kɜːrb",
+    "ukphone": "kɜːb"
+  },
+  {
+    "name": "crossfall",
+    "trans": [
+      "n. （路面）横坡"
+    ],
+    "usphone": "ˈkrɔːsfɔːl",
+    "ukphone": "ˈkrɒsfɔːl"
+  },
+  {
+    "name": "superelevation",
+    "trans": [
+      "n. （弯道）超高"
+    ],
+    "usphone": "ˌsuːpərˌelɪˈveɪʃn",
+    "ukphone": "ˌsuːpəˌelɪˈveɪʃn"
+  },
+  {
+    "name": "carriageway",
+    "trans": [
+      "n. 行车道，车行道"
+    ],
+    "usphone": "ˈkærɪdʒweɪ",
+    "ukphone": "ˈkærɪdʒweɪ"
+  },
+  {
+    "name": "diversion",
+    "trans": [
+      "n. （施工期间的）绕行路线，便道"
+    ],
+    "usphone": "daɪˈvɜːrʒn",
+    "ukphone": "daɪˈvɜːʃn"
+  },
+  {
+    "name": "culvert",
+    "trans": [
+      "n. 涵洞"
+    ],
+    "usphone": "ˈkʌlvərt",
+    "ukphone": "ˈkʌlvət"
+  },
+  {
+    "name": "abutment",
+    "trans": [
+      "n. 桥台"
+    ],
+    "usphone": "əˈbʌtmənt",
+    "ukphone": "əˈbʌtmənt"
+  },
+  {
+    "name": "pier",
+    "trans": [
+      "n. 桥墩"
+    ],
+    "usphone": "pɪr",
+    "ukphone": "pɪə"
+  },
+  {
+    "name": "girder",
+    "trans": [
+      "n. 大梁，主梁"
+    ],
+    "usphone": "ˈɡɜːrdər",
+    "ukphone": "ˈɡɜːdə"
+  },
+  {
+    "name": "bridge bearing",
+    "trans": [
+      "桥梁支座"
+    ],
+    "usphone": "ˈbrɪdʒ ˈberɪŋ",
+    "ukphone": "ˈbrɪdʒ ˈbeərɪŋ"
+  },
+  {
+    "name": "cofferdam",
+    "trans": [
+      "n. 围堰"
+    ],
+    "usphone": "ˈkɔːfərdæm",
+    "ukphone": "ˈkɒfədæm"
+  },
+  {
+    "name": "parapet",
+    "trans": [
+      "n. （桥边的）防撞墙，护墙"
+    ],
+    "usphone": "ˈpærəpet",
+    "ukphone": "ˈpærəpɪt"
+  },
+  {
+    "name": "pipe bedding",
+    "trans": [
+      "管道垫层，管基"
+    ],
+    "usphone": "ˈpaɪp ˈbedɪŋ",
+    "ukphone": "ˈpaɪp ˈbedɪŋ"
+  },
+  {
+    "name": "gradient",
+    "trans": [
+      "n. （管道、道路的）坡度"
+    ],
+    "usphone": "ˈɡreɪdiənt",
+    "ukphone": "ˈɡreɪdiənt"
+  },
+  {
+    "name": "ductile iron pipe",
+    "trans": [
+      "球墨铸铁管"
+    ],
+    "usphone": "ˈdʌktaɪl ˈaɪərn ˈpaɪp",
+    "ukphone": "ˈdʌktaɪl ˈaɪən ˈpaɪp"
+  },
+  {
+    "name": "pipe spool",
+    "trans": [
+      "预制管段"
+    ],
+    "usphone": "ˈpaɪp ˈspuːl",
+    "ukphone": "ˈpaɪp ˈspuːl"
+  },
+  {
+    "name": "elbow",
+    "trans": [
+      "n. （管道）弯头"
+    ],
+    "usphone": "ˈelboʊ",
+    "ukphone": "ˈelbəʊ"
+  },
+  {
+    "name": "reducer",
+    "trans": [
+      "n. 大小头，异径管"
+    ],
+    "usphone": "rɪˈduːsər",
+    "ukphone": "rɪˈdjuːsə"
+  },
+  {
+    "name": "gate valve",
+    "trans": [
+      "闸阀"
+    ],
+    "usphone": "ˈɡeɪt ˈvælv",
+    "ukphone": "ˈɡeɪt ˈvælv"
+  },
+  {
+    "name": "butterfly valve",
+    "trans": [
+      "蝶阀"
+    ],
+    "usphone": "ˈbʌtərflaɪ ˈvælv",
+    "ukphone": "ˈbʌtəflaɪ ˈvælv"
+  },
+  {
+    "name": "thrust block",
+    "trans": [
+      "（管道弯头处的）止推墩"
+    ],
+    "usphone": "ˈθrʌst ˈblɑːk",
+    "ukphone": "ˈθrʌst ˈblɒk"
+  },
+  {
+    "name": "manhole",
+    "trans": [
+      "n. 检查井，人孔"
+    ],
+    "usphone": "ˈmænhoʊl",
+    "ukphone": "ˈmænhəʊl"
+  },
+  {
+    "name": "manhole cover",
+    "trans": [
+      "井盖"
+    ],
+    "usphone": "ˈmænhoʊl ˈkʌvər",
+    "ukphone": "ˈmænhəʊl ˈkʌvə"
+  },
+  {
+    "name": "gully",
+    "trans": [
+      "n. 雨水口"
+    ],
+    "usphone": "ˈɡʌli",
+    "ukphone": "ˈɡʌli"
+  },
+  {
+    "name": "stormwater",
+    "trans": [
+      "n. 雨水（地表径流）"
+    ],
+    "usphone": "ˈstɔːrmwɔːtər",
+    "ukphone": "ˈstɔːmwɔːtə"
+  },
+  {
+    "name": "foul sewer",
+    "trans": [
+      "污水管（道）"
+    ],
+    "usphone": "ˈfaʊl ˈsuːər",
+    "ukphone": "ˈfaʊl ˈsuːə"
+  },
+  {
+    "name": "septic tank",
+    "trans": [
+      "化粪池"
+    ],
+    "usphone": "ˈseptɪk ˈtæŋk",
+    "ukphone": "ˈseptɪk ˈtæŋk"
+  },
+  {
+    "name": "water main",
+    "trans": [
+      "供水干管"
+    ],
+    "usphone": "ˈwɔːtər ˈmeɪn",
+    "ukphone": "ˈwɔːtə ˈmeɪn"
+  },
+  {
+    "name": "downpipe",
+    "trans": [
+      "n. （屋面的）雨水立管，落水管"
+    ],
+    "usphone": "ˈdaʊnpaɪp",
+    "ukphone": "ˈdaʊnpaɪp"
+  },
+  {
+    "name": "water hammer",
+    "trans": [
+      "水锤（水流突停的冲击）"
+    ],
+    "usphone": "ˈwɔːtər ˈhæmər",
+    "ukphone": "ˈwɔːtə ˈhæmə"
+  },
+  {
+    "name": "hydrostatic test",
+    "trans": [
+      "水压试验"
+    ],
+    "usphone": "ˌhaɪdrəˈstætɪk ˈtest",
+    "ukphone": "ˌhaɪdrəˈstætɪk ˈtest"
+  },
+  {
+    "name": "blank flange",
+    "trans": [
+      "盲板，法兰盖"
+    ],
+    "usphone": "ˈblæŋk ˈflændʒ",
+    "ukphone": "ˈblæŋk ˈflændʒ"
+  },
+  {
+    "name": "flushing",
+    "trans": [
+      "n. （管道）冲洗"
+    ],
+    "usphone": "ˈflʌʃɪŋ",
+    "ukphone": "ˈflʌʃɪŋ"
+  },
+  {
+    "name": "building services",
+    "trans": [
+      "建筑机电（水、电、暖、消防）"
+    ],
+    "usphone": "ˈbɪldɪŋ ˈsɜːrvɪsɪz",
+    "ukphone": "ˈbɪldɪŋ ˈsɜːvɪsɪz"
+  },
+  {
+    "name": "embedded conduit",
+    "trans": [
+      "预埋线管"
+    ],
+    "usphone": "ɪmˈbedɪd ˈkɑːnduɪt",
+    "ukphone": "ɪmˈbedɪd ˈkɒndjuɪt"
+  },
+  {
+    "name": "back box",
+    "trans": [
+      "（开关、插座的）底盒，暗盒"
+    ],
+    "usphone": "ˈbæk ˈbɑːks",
+    "ukphone": "ˈbæk ˈbɒks"
+  },
+  {
+    "name": "builder's work",
+    "trans": [
+      "（为机电做的）土建配合工作"
+    ],
+    "usphone": "ˈbɪldərz ˈwɜːrk",
+    "ukphone": "ˈbɪldəz ˈwɜːk"
+  },
+  {
+    "name": "riser",
+    "trans": [
+      "n. （管道、电缆的）立管，竖井"
+    ],
+    "usphone": "ˈraɪzər",
+    "ukphone": "ˈraɪzə"
+  },
+  {
+    "name": "plant room",
+    "trans": [
+      "设备机房，设备间"
+    ],
+    "usphone": "ˈplænt ˈruːm",
+    "ukphone": "ˈplɑːnt ˈruːm"
+  },
+  {
+    "name": "ductwork",
+    "trans": [
+      "n. 风管（系统）"
+    ],
+    "usphone": "ˈdʌktwɜːrk",
+    "ukphone": "ˈdʌktwɜːk"
+  },
+  {
+    "name": "fire damper",
+    "trans": [
+      "防火阀"
+    ],
+    "usphone": "ˈfaɪər ˈdæmpər",
+    "ukphone": "ˈfaɪə ˈdæmpə"
+  },
+  {
+    "name": "diffuser",
+    "trans": [
+      "n. 散流器，出风口"
+    ],
+    "usphone": "dɪˈfjuːzər",
+    "ukphone": "dɪˈfjuːzə"
+  },
+  {
+    "name": "air handling unit",
+    "trans": [
+      "空气处理机组，组合式空调箱"
+    ],
+    "usphone": "ˈer ˈhændlɪŋ ˈjuːnɪt",
+    "ukphone": "ˈeə ˈhændlɪŋ ˈjuːnɪt"
+  },
+  {
+    "name": "chiller",
+    "trans": [
+      "n. 冷水机组"
+    ],
+    "usphone": "ˈtʃɪlər",
+    "ukphone": "ˈtʃɪlə"
+  },
+  {
+    "name": "sprinkler head",
+    "trans": [
+      "（消防）喷淋头"
+    ],
+    "usphone": "ˈsprɪŋklər ˈhed",
+    "ukphone": "ˈsprɪŋklə ˈhed"
+  },
+  {
+    "name": "fire stopping",
+    "trans": [
+      "防火封堵"
+    ],
+    "usphone": "ˈfaɪər ˈstɑːpɪŋ",
+    "ukphone": "ˈfaɪə ˈstɒpɪŋ"
+  },
+  {
+    "name": "lift shaft",
+    "trans": [
+      "电梯井"
+    ],
+    "usphone": "ˈlɪft ˈʃæft",
+    "ukphone": "ˈlɪft ˈʃɑːft"
+  },
+  {
+    "name": "lightning protection",
+    "trans": [
+      "防雷（系统）"
+    ],
+    "usphone": "ˈlaɪtnɪŋ prəˈtekʃn",
+    "ukphone": "ˈlaɪtnɪŋ prəˈtekʃn"
+  },
+  {
+    "name": "floodlight",
+    "trans": [
+      "n. 泛光灯，投光灯"
+    ],
+    "usphone": "ˈflʌdlaɪt",
+    "ukphone": "ˈflʌdlaɪt"
+  },
+  {
+    "name": "temporary power supply",
+    "trans": [
+      "临时用电"
+    ],
+    "usphone": "ˈtempəreri ˈpaʊər səˈplaɪ",
+    "ukphone": "ˈtemprəri ˈpaʊə səˈplaɪ"
+  },
+  {
+    "name": "balancing",
+    "trans": [
+      "n. （风、水系统的）平衡调试"
+    ],
+    "usphone": "ˈbælənsɪŋ",
+    "ukphone": "ˈbælənsɪŋ"
+  },
+  {
+    "name": "coordination drawing",
+    "trans": [
+      "（各专业的）综合管线图"
+    ],
+    "usphone": "koʊˌɔːrdɪˈneɪʃn ˈdrɔːɪŋ",
+    "ukphone": "kəʊˌɔːdɪˈneɪʃn ˈdrɔːɪŋ"
+  },
+  {
+    "name": "excavator",
+    "trans": [
+      "n. 挖掘机"
+    ],
+    "usphone": "ˈekskəveɪtər",
+    "ukphone": "ˈekskəveɪtə"
+  },
+  {
+    "name": "backhoe loader",
+    "trans": [
+      "挖掘装载机，两头忙"
+    ],
+    "usphone": "ˈbækhoʊ ˈloʊdər",
+    "ukphone": "ˈbækhəʊ ˈləʊdə"
+  },
+  {
+    "name": "wheel loader",
+    "trans": [
+      "轮式装载机，铲车"
+    ],
+    "usphone": "ˈwiːl ˈloʊdər",
+    "ukphone": "ˈwiːl ˈləʊdə"
+  },
+  {
+    "name": "motor grader",
+    "trans": [
+      "平地机"
+    ],
+    "usphone": "ˈmoʊtər ˈɡreɪdər",
+    "ukphone": "ˈməʊtə ˈɡreɪdə"
+  },
+  {
+    "name": "road roller",
+    "trans": [
+      "压路机"
+    ],
+    "usphone": "ˈroʊd ˈroʊlər",
+    "ukphone": "ˈrəʊd ˈrəʊlə"
+  },
+  {
+    "name": "dumper",
+    "trans": [
+      "n. （小型）自卸翻斗车"
+    ],
+    "usphone": "ˈdʌmpər",
+    "ukphone": "ˈdʌmpə"
+  },
+  {
+    "name": "tipper truck",
+    "trans": [
+      "自卸卡车"
+    ],
+    "usphone": "ˈtɪpər ˈtrʌk",
+    "ukphone": "ˈtɪpə ˈtrʌk"
+  },
+  {
+    "name": "tower crane",
+    "trans": [
+      "塔式起重机，塔吊"
+    ],
+    "usphone": "ˈtaʊər ˈkreɪn",
+    "ukphone": "ˈtaʊə ˈkreɪn"
+  },
+  {
+    "name": "mobile crane",
+    "trans": [
+      "汽车吊，流动式起重机"
+    ],
+    "usphone": "ˈmoʊbl ˈkreɪn",
+    "ukphone": "ˈməʊbaɪl ˈkreɪn"
+  },
+  {
+    "name": "jib",
+    "trans": [
+      "n. （起重机的）吊臂，起重臂"
+    ],
+    "usphone": "dʒɪb",
+    "ukphone": "dʒɪb"
+  },
+  {
+    "name": "outrigger",
+    "trans": [
+      "n. （起重机、泵车的）支腿"
+    ],
+    "usphone": "ˈaʊtrɪɡər",
+    "ukphone": "ˈaʊtrɪɡə"
+  },
+  {
+    "name": "hook block",
+    "trans": [
+      "吊钩（滑轮组）"
+    ],
+    "usphone": "ˈhʊk ˈblɑːk",
+    "ukphone": "ˈhʊk ˈblɒk"
+  },
+  {
+    "name": "safe working load",
+    "trans": [
+      "安全工作荷载"
+    ],
+    "usphone": "ˈseɪf ˈwɜːrkɪŋ ˈloʊd",
+    "ukphone": "ˈseɪf ˈwɜːkɪŋ ˈləʊd"
+  },
+  {
+    "name": "load chart",
+    "trans": [
+      "（起重机的）起重性能表"
+    ],
+    "usphone": "ˈloʊd ˈtʃɑːrt",
+    "ukphone": "ˈləʊd ˈtʃɑːt"
+  },
+  {
+    "name": "lifting plan",
+    "trans": [
+      "吊装方案"
+    ],
+    "usphone": "ˈlɪftɪŋ ˈplæn",
+    "ukphone": "ˈlɪftɪŋ ˈplæn"
+  },
+  {
+    "name": "webbing sling",
+    "trans": [
+      "吊装带"
+    ],
+    "usphone": "ˈwebɪŋ ˈslɪŋ",
+    "ukphone": "ˈwebɪŋ ˈslɪŋ"
+  },
+  {
+    "name": "wire rope",
+    "trans": [
+      "钢丝绳"
+    ],
+    "usphone": "ˈwaɪər ˈroʊp",
+    "ukphone": "ˈwaɪə ˈrəʊp"
+  },
+  {
+    "name": "shackle",
+    "trans": [
+      "n. 卸扣，卡环"
+    ],
+    "usphone": "ˈʃækl",
+    "ukphone": "ˈʃækl"
+  },
+  {
+    "name": "rigger",
+    "trans": [
+      "n. 起重工，司索工"
+    ],
+    "usphone": "ˈrɪɡər",
+    "ukphone": "ˈrɪɡə"
+  },
+  {
+    "name": "passenger hoist",
+    "trans": [
+      "施工升降机（载人电梯）"
+    ],
+    "usphone": "ˈpæsɪndʒər ˈhɔɪst",
+    "ukphone": "ˈpæsɪndʒə ˈhɔɪst"
+  },
+  {
+    "name": "telehandler",
+    "trans": [
+      "n. 伸缩臂叉装车"
+    ],
+    "usphone": "ˈtelihændlər",
+    "ukphone": "ˈtelihændlə"
+  },
+  {
+    "name": "blind spot",
+    "trans": [
+      "（车辆、机械的）盲区"
+    ],
+    "usphone": "ˈblaɪnd ˈspɑːt",
+    "ukphone": "ˈblaɪnd ˈspɒt"
+  },
+  {
+    "name": "wheelbarrow",
+    "trans": [
+      "n. 手推车，独轮车"
+    ],
+    "usphone": "ˈwiːlbæroʊ",
+    "ukphone": "ˈwiːlbærəʊ"
+  },
+  {
+    "name": "hammer drill",
+    "trans": [
+      "冲击钻"
+    ],
+    "usphone": "ˈhæmər ˈdrɪl",
+    "ukphone": "ˈhæmə ˈdrɪl"
+  },
+  {
+    "name": "breaker",
+    "trans": [
+      "n. （破碎用的）电镐，风镐"
+    ],
+    "usphone": "ˈbreɪkər",
+    "ukphone": "ˈbreɪkə"
+  },
+  {
+    "name": "spanner",
+    "trans": [
+      "n. 扳手"
+    ],
+    "usphone": "ˈspænər",
+    "ukphone": "ˈspænə"
+  },
+  {
+    "name": "laser level",
+    "trans": [
+      "激光水平仪，激光水准仪"
+    ],
+    "usphone": "ˈleɪzər ˈlevl",
+    "ukphone": "ˈleɪzə ˈlevl"
+  },
+  {
+    "name": "straight edge",
+    "trans": [
+      "靠尺，刮尺"
+    ],
+    "usphone": "ˈstreɪt ˈedʒ",
+    "ukphone": "ˈstreɪt ˈedʒ"
+  },
+  {
+    "name": "submersible pump",
+    "trans": [
+      "潜水泵"
+    ],
+    "usphone": "səbˈmɜːrsəbl ˈpʌmp",
+    "ukphone": "səbˈmɜːsəbl ˈpʌmp"
+  },
+  {
+    "name": "tarpaulin",
+    "trans": [
+      "n. 防雨布，油布"
+    ],
+    "usphone": "tɑːrˈpɔːlɪn",
+    "ukphone": "tɑːˈpɔːlɪn"
+  },
+  {
+    "name": "procurement",
+    "trans": [
+      "n. 采购（材料、设备）"
+    ],
+    "usphone": "prəˈkjʊrmənt",
+    "ukphone": "prəˈkjʊəmənt"
+  },
+  {
+    "name": "purchase order",
+    "trans": [
+      "采购订单（发给供应商）"
+    ],
+    "usphone": "ˈpɜːrtʃəs ˈɔːrdər",
+    "ukphone": "ˈpɜːtʃəs ˈɔːdə"
+  },
+  {
+    "name": "lead time",
+    "trans": [
+      "（订货到交货的）供货周期"
+    ],
+    "usphone": "ˈliːd ˈtaɪm",
+    "ukphone": "ˈliːd ˈtaɪm"
+  },
+  {
+    "name": "long-lead item",
+    "trans": [
+      "采购周期长的设备或材料"
+    ],
+    "usphone": "ˌlɔːŋˈliːd ˈaɪtəm",
+    "ukphone": "ˌlɒŋˈliːd ˈaɪtəm"
+  },
+  {
+    "name": "material submittal",
+    "trans": [
+      "材料报审"
+    ],
+    "usphone": "məˈtɪriəl səbˈmɪtl",
+    "ukphone": "məˈtɪəriəl səbˈmɪtl"
+  },
+  {
+    "name": "or equivalent",
+    "trans": [
+      "或同等产品"
+    ],
+    "usphone": "ˈɔːr ɪˈkwɪvələnt",
+    "ukphone": "ˈɔː ɪˈkwɪvələnt"
+  },
+  {
+    "name": "mill certificate",
+    "trans": [
+      "（钢材的）质量证明书，材质单"
+    ],
+    "usphone": "ˈmɪl sərˈtɪfɪkət",
+    "ukphone": "ˈmɪl səˈtɪfɪkət"
+  },
+  {
+    "name": "batch number",
+    "trans": [
+      "批号"
+    ],
+    "usphone": "ˈbætʃ ˈnʌmbər",
+    "ukphone": "ˈbætʃ ˈnʌmbə"
+  },
+  {
+    "name": "offload",
+    "trans": [
+      "v. 卸货，卸车"
+    ],
+    "usphone": "ˌɔːfˈloʊd",
+    "ukphone": "ˌɒfˈləʊd"
+  },
+  {
+    "name": "laydown area",
+    "trans": [
+      "材料堆放区，预拼区"
+    ],
+    "usphone": "ˈleɪdaʊn ˈeriə",
+    "ukphone": "ˈleɪdaʊn ˈeəriə"
+  },
+  {
+    "name": "goods received note",
+    "trans": [
+      "入库单，收货单"
+    ],
+    "usphone": "ˈɡʊdz rɪˈsiːvd ˈnoʊt",
+    "ukphone": "ˈɡʊdz rɪˈsiːvd ˈnəʊt"
+  },
+  {
+    "name": "wastage",
+    "trans": [
+      "n. （材料）损耗"
+    ],
+    "usphone": "ˈweɪstɪdʒ",
+    "ukphone": "ˈweɪstɪdʒ"
+  },
+  {
+    "name": "free-issue material",
+    "trans": [
+      "甲供材料"
+    ],
+    "usphone": "ˌfriːˈɪʃuː məˈtɪriəl",
+    "ukphone": "ˌfriːˈɪʃuː məˈtɪəriəl"
+  },
+  {
+    "name": "off-cut",
+    "trans": [
+      "n. 边角料，下脚料"
+    ],
+    "usphone": "ˈɔːfkʌt",
+    "ukphone": "ˈɒfkʌt"
+  },
+  {
+    "name": "sharp sand",
+    "trans": [
+      "粗砂（棱角砂）"
+    ],
+    "usphone": "ˈʃɑːrp ˈsænd",
+    "ukphone": "ˈʃɑːp ˈsænd"
+  },
+  {
+    "name": "programme",
+    "trans": [
+      "n. 进度计划"
+    ],
+    "usphone": "ˈproʊɡræm",
+    "ukphone": "ˈprəʊɡræm"
+  },
+  {
+    "name": "baseline programme",
+    "trans": [
+      "基准进度计划"
+    ],
+    "usphone": "ˈbeɪslaɪn ˈproʊɡræm",
+    "ukphone": "ˈbeɪslaɪn ˈprəʊɡræm"
+  },
+  {
+    "name": "Gantt chart",
+    "trans": [
+      "横道图，甘特图"
+    ],
+    "usphone": "ˈɡænt ˈtʃɑːrt",
+    "ukphone": "ˈɡænt ˈtʃɑːt"
+  },
+  {
+    "name": "critical path",
+    "trans": [
+      "关键线路"
+    ],
+    "usphone": "ˈkrɪtɪkl ˈpæθ",
+    "ukphone": "ˈkrɪtɪkl ˈpɑːθ"
+  },
+  {
+    "name": "milestone",
+    "trans": [
+      "n. （进度）里程碑，关键节点"
+    ],
+    "usphone": "ˈmaɪlstoʊn",
+    "ukphone": "ˈmaɪlstəʊn"
+  },
+  {
+    "name": "float",
+    "trans": [
+      "n. （工序的）时差，机动时间"
+    ],
+    "usphone": "floʊt",
+    "ukphone": "fləʊt"
+  },
+  {
+    "name": "lookahead programme",
+    "trans": [
+      "（未来几周的）滚动计划，短期计划"
+    ],
+    "usphone": "ˈlʊkəhed ˈproʊɡræm",
+    "ukphone": "ˈlʊkəhed ˈprəʊɡræm"
+  },
+  {
+    "name": "mobilisation",
+    "trans": [
+      "n. 进场，动员（人员机械到位）"
+    ],
+    "usphone": "ˌmoʊbələˈzeɪʃn",
+    "ukphone": "ˌməʊbəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "demobilisation",
+    "trans": [
+      "n. 退场，撤场"
+    ],
+    "usphone": "diːˌmoʊbələˈzeɪʃn",
+    "ukphone": "diːˌməʊbəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "Commencement Date",
+    "trans": [
+      "（合同规定的）开工日期"
+    ],
+    "usphone": "kəˈmensmənt ˈdeɪt",
+    "ukphone": "kəˈmensmənt ˈdeɪt"
+  },
+  {
+    "name": "Time for Completion",
+    "trans": [
+      "竣工时间，合同工期"
+    ],
+    "usphone": "ˈtaɪm fər kəmˈpliːʃn",
+    "ukphone": "ˈtaɪm fə kəmˈpliːʃn"
+  },
+  {
+    "name": "site diary",
+    "trans": [
+      "施工日志"
+    ],
+    "usphone": "ˈsaɪt ˈdaɪəri",
+    "ukphone": "ˈsaɪt ˈdaɪəri"
+  },
+  {
+    "name": "fall behind",
+    "trans": [
+      "（进度）落后"
+    ],
+    "usphone": "ˈfɔːl bɪˈhaɪnd",
+    "ukphone": "ˈfɔːl bɪˈhaɪnd"
+  },
+  {
+    "name": "acceleration",
+    "trans": [
+      "n. 赶工，加快进度"
+    ],
+    "usphone": "əkˌseləˈreɪʃn",
+    "ukphone": "əkˌseləˈreɪʃn"
+  },
+  {
+    "name": "sequence of work",
+    "trans": [
+      "施工顺序"
+    ],
+    "usphone": "ˈsiːkwəns əv ˈwɜːrk",
+    "ukphone": "ˈsiːkwəns əv ˈwɜːk"
+  },
+  {
+    "name": "topping out",
+    "trans": [
+      "（主体结构）封顶"
+    ],
+    "usphone": "ˈtɑːpɪŋ ˈaʊt",
+    "ukphone": "ˈtɒpɪŋ ˈaʊt"
+  },
+  {
+    "name": "quality assurance",
+    "trans": [
+      "质量保证（体系）"
+    ],
+    "usphone": "ˈkwɑːləti əˈʃʊrəns",
+    "ukphone": "ˈkwɒləti əˈʃʊərəns"
+  },
+  {
+    "name": "inspection and test plan",
+    "trans": [
+      "检验试验计划"
+    ],
+    "usphone": "ɪnˈspekʃn ən ˈtest ˈplæn",
+    "ukphone": "ɪnˈspekʃn ən ˈtest ˈplæn"
+  },
+  {
+    "name": "hold point",
+    "trans": [
+      "停工待检点"
+    ],
+    "usphone": "ˈhoʊld ˈpɔɪnt",
+    "ukphone": "ˈhəʊld ˈpɔɪnt"
+  },
+  {
+    "name": "witness point",
+    "trans": [
+      "见证点（通知对方到场，可继续）"
+    ],
+    "usphone": "ˈwɪtnəs ˈpɔɪnt",
+    "ukphone": "ˈwɪtnəs ˈpɔɪnt"
+  },
+  {
+    "name": "inspection request",
+    "trans": [
+      "报验单，验收申请"
+    ],
+    "usphone": "ɪnˈspekʃn rɪˈkwest",
+    "ukphone": "ɪnˈspekʃn rɪˈkwest"
+  },
+  {
+    "name": "non-conformance report",
+    "trans": [
+      "不符合项报告"
+    ],
+    "usphone": "ˌnɑːnkənˈfɔːrməns rɪˈpɔːrt",
+    "ukphone": "ˌnɒnkənˈfɔːməns rɪˈpɔːt"
+  },
+  {
+    "name": "corrective action",
+    "trans": [
+      "纠正措施"
+    ],
+    "usphone": "kəˈrektɪv ˈækʃn",
+    "ukphone": "kəˈrektɪv ˈækʃən"
+  },
+  {
+    "name": "workmanship",
+    "trans": [
+      "n. 施工工艺，做工"
+    ],
+    "usphone": "ˈwɜːrkmənʃɪp",
+    "ukphone": "ˈwɜːkmənʃɪp"
+  },
+  {
+    "name": "mock-up",
+    "trans": [
+      "n. 样板（间、段）"
+    ],
+    "usphone": "ˈmɑːkʌp",
+    "ukphone": "ˈmɒkʌp"
+  },
+  {
+    "name": "method statement",
+    "trans": [
+      "施工方案"
+    ],
+    "usphone": "ˈmeθəd ˈsteɪtmənt",
+    "ukphone": "ˈmeθəd ˈsteɪtmənt"
+  },
+  {
+    "name": "slump test",
+    "trans": [
+      "坍落度试验"
+    ],
+    "usphone": "ˈslʌmp ˈtest",
+    "ukphone": "ˈslʌmp ˈtest"
+  },
+  {
+    "name": "test cube",
+    "trans": [
+      "（混凝土）试块"
+    ],
+    "usphone": "ˈtest ˈkjuːb",
+    "ukphone": "ˈtest ˈkjuːb"
+  },
+  {
+    "name": "compressive strength",
+    "trans": [
+      "抗压强度"
+    ],
+    "usphone": "kəmˈpresɪv ˈstreŋθ",
+    "ukphone": "kəmˈpresɪv ˈstreŋθ"
+  },
+  {
+    "name": "core sample",
+    "trans": [
+      "（钻取的）芯样"
+    ],
+    "usphone": "ˈkɔːr ˈsæmpl",
+    "ukphone": "ˈkɔː ˈsɑːmpl"
+  },
+  {
+    "name": "rebound hammer",
+    "trans": [
+      "回弹仪"
+    ],
+    "usphone": "rɪˈbaʊnd ˈhæmər",
+    "ukphone": "rɪˈbaʊnd ˈhæmə"
+  },
+  {
+    "name": "sieve analysis",
+    "trans": [
+      "筛分试验，颗粒级配分析"
+    ],
+    "usphone": "ˈsɪv əˈnæləsɪs",
+    "ukphone": "ˈsɪv əˈnæləsɪs"
+  },
+  {
+    "name": "ultrasonic testing",
+    "trans": [
+      "超声波检测"
+    ],
+    "usphone": "ˌʌltrəˈsɑːnɪk ˈtestɪŋ",
+    "ukphone": "ˌʌltrəˈsɒnɪk ˈtestɪŋ"
+  },
+  {
+    "name": "pull-out test",
+    "trans": [
+      "（锚栓的）拉拔试验"
+    ],
+    "usphone": "ˈpʊlaʊt ˈtest",
+    "ukphone": "ˈpʊlaʊt ˈtest"
+  },
+  {
+    "name": "holiday detection",
+    "trans": [
+      "（防腐层的）漏点检测，电火花检测"
+    ],
+    "usphone": "ˈhɑːlədeɪ dɪˈtekʃn",
+    "ukphone": "ˈhɒlədeɪ dɪˈtekʃn"
+  },
+  {
+    "name": "calibration certificate",
+    "trans": [
+      "（仪器的）校准证书"
+    ],
+    "usphone": "ˌkælɪˈbreɪʃn sərˈtɪfɪkət",
+    "ukphone": "ˌkælɪˈbreɪʃn səˈtɪfɪkət"
+  },
+  {
+    "name": "within tolerance",
+    "trans": [
+      "在允许偏差以内"
+    ],
+    "usphone": "wɪˈðɪn ˈtɑːlərəns",
+    "ukphone": "wɪˈðɪn ˈtɒlərəns"
+  },
+  {
+    "name": "remedial work",
+    "trans": [
+      "修补工作，整改工作"
+    ],
+    "usphone": "rɪˈmiːdiəl ˈwɜːrk",
+    "ukphone": "rɪˈmiːdiəl ˈwɜːk"
+  },
+  {
+    "name": "site induction",
+    "trans": [
+      "入场安全教育"
+    ],
+    "usphone": "ˈsaɪt ɪnˈdʌkʃn",
+    "ukphone": "ˈsaɪt ɪnˈdʌkʃn"
+  },
+  {
+    "name": "toolbox talk",
+    "trans": [
+      "班前安全讲话"
+    ],
+    "usphone": "ˈtuːlbɑːks ˈtɔːk",
+    "ukphone": "ˈtuːlbɒks ˈtɔːk"
+  },
+  {
+    "name": "risk assessment",
+    "trans": [
+      "风险评估（开工、吊装前）"
+    ],
+    "usphone": "ˈrɪsk əˈsesmənt",
+    "ukphone": "ˈrɪsk əˈsesmənt"
+  },
+  {
+    "name": "personal protective equipment",
+    "trans": [
+      "个人防护用品"
+    ],
+    "usphone": "ˈpɜːrsənl prəˈtektɪv ɪˈkwɪpmənt",
+    "ukphone": "ˈpɜːsənl prəˈtektɪv ɪˈkwɪpmənt"
+  },
+  {
+    "name": "near miss",
+    "trans": [
+      "未遂事故，险情"
+    ],
+    "usphone": "ˈnɪr ˈmɪs",
+    "ukphone": "ˈnɪə ˈmɪs"
+  },
+  {
+    "name": "safety helmet",
+    "trans": [
+      "安全帽"
+    ],
+    "usphone": "ˈseɪfti ˈhelmɪt",
+    "ukphone": "ˈseɪfti ˈhelmɪt"
+  },
+  {
+    "name": "hi-vis vest",
+    "trans": [
+      "反光背心"
+    ],
+    "usphone": "ˌhaɪˈvɪz ˈvest",
+    "ukphone": "ˌhaɪˈvɪz ˈvest"
+  },
+  {
+    "name": "ear defenders",
+    "trans": [
+      "（耳罩式）护耳器"
+    ],
+    "usphone": "ˈɪr dɪˈfendərz",
+    "ukphone": "ˈɪə dɪˈfendəz"
+  },
+  {
+    "name": "full-body harness",
+    "trans": [
+      "全身式安全带"
+    ],
+    "usphone": "ˌfʊlˈbɑːdi ˈhɑːrnɪs",
+    "ukphone": "ˌfʊlˈbɒdi ˈhɑːnɪs"
+  },
+  {
+    "name": "lanyard",
+    "trans": [
+      "n. （安全带的）系绳，安全绳"
+    ],
+    "usphone": "ˈlænjərd",
+    "ukphone": "ˈlænjɑːd"
+  },
+  {
+    "name": "clip on",
+    "trans": [
+      "（把安全带）挂好，扣上"
+    ],
+    "usphone": "ˈklɪp ˈɑːn",
+    "ukphone": "ˈklɪp ˈɒn"
+  },
+  {
+    "name": "lifeline",
+    "trans": [
+      "n. 生命线（挂安全带的绳索）"
+    ],
+    "usphone": "ˈlaɪflaɪn",
+    "ukphone": "ˈlaɪflaɪn"
+  },
+  {
+    "name": "working at height",
+    "trans": [
+      "高处作业"
+    ],
+    "usphone": "ˈwɜːrkɪŋ ət ˈhaɪt",
+    "ukphone": "ˈwɜːkɪŋ ət ˈhaɪt"
+  },
+  {
+    "name": "edge protection",
+    "trans": [
+      "临边防护"
+    ],
+    "usphone": "ˈedʒ prəˈtekʃn",
+    "ukphone": "ˈedʒ prəˈtekʃn"
+  },
+  {
+    "name": "exclusion zone",
+    "trans": [
+      "禁入区，警戒区"
+    ],
+    "usphone": "ɪkˈskluːʒn ˈzoʊn",
+    "ukphone": "ɪkˈskluːʒən ˈzəʊn"
+  },
+  {
+    "name": "confined space",
+    "trans": [
+      "有限空间，密闭空间"
+    ],
+    "usphone": "kənˈfaɪnd ˈspeɪs",
+    "ukphone": "kənˈfaɪnd ˈspeɪs"
+  },
+  {
+    "name": "gas detector",
+    "trans": [
+      "气体检测仪"
+    ],
+    "usphone": "ˈɡæs dɪˈtektər",
+    "ukphone": "ˈɡæs dɪˈtektə"
+  },
+  {
+    "name": "hot work permit",
+    "trans": [
+      "动火作业票，动火证"
+    ],
+    "usphone": "ˈhɑːt ˈwɜːrk ˈpɜːrmɪt",
+    "ukphone": "ˈhɒt ˈwɜːk ˈpɜːmɪt"
+  },
+  {
+    "name": "fire watch",
+    "trans": [
+      "看火人，动火监护"
+    ],
+    "usphone": "ˈfaɪər ˈwɑːtʃ",
+    "ukphone": "ˈfaɪə ˈwɒtʃ"
+  },
+  {
+    "name": "underground services",
+    "trans": [
+      "地下管线"
+    ],
+    "usphone": "ˌʌndərˈɡraʊnd ˈsɜːrvɪsɪz",
+    "ukphone": "ˌʌndəˈɡraʊnd ˈsɜːvɪsɪz"
+  },
+  {
+    "name": "first aider",
+    "trans": [
+      "急救员"
+    ],
+    "usphone": "ˈfɜːrst ˈeɪdər",
+    "ukphone": "ˈfɜːst ˈeɪdə"
+  },
+  {
+    "name": "assembly point",
+    "trans": [
+      "（紧急）集合点"
+    ],
+    "usphone": "əˈsembli ˈpɔɪnt",
+    "ukphone": "əˈsembli ˈpɔɪnt"
+  },
+  {
+    "name": "heat stroke",
+    "trans": [
+      "热射病，严重中暑"
+    ],
+    "usphone": "ˈhiːt ˈstroʊk",
+    "ukphone": "ˈhiːt ˈstrəʊk"
+  },
+  {
+    "name": "housekeeping",
+    "trans": [
+      "n. 现场整洁，文明施工"
+    ],
+    "usphone": "ˈhaʊskiːpɪŋ",
+    "ukphone": "ˈhaʊskiːpɪŋ"
+  },
+  {
+    "name": "tender",
+    "trans": [
+      "n. 投标（书），标书"
+    ],
+    "usphone": "ˈtendər",
+    "ukphone": "ˈtendə"
+  },
+  {
+    "name": "Letter of Acceptance",
+    "trans": [
+      "中标通知书"
+    ],
+    "usphone": "ˈletər əv əkˈseptəns",
+    "ukphone": "ˈletə əv əkˈseptəns"
+  },
+  {
+    "name": "conditions of contract",
+    "trans": [
+      "合同条件，合同条款"
+    ],
+    "usphone": "kənˈdɪʃənz əv ˈkɑːntrækt",
+    "ukphone": "kənˈdɪʃənz əv ˈkɒntrækt"
+  },
+  {
+    "name": "Bill of Quantities",
+    "trans": [
+      "工程量清单"
+    ],
+    "usphone": "ˈbɪl əv ˈkwɑːntətiz",
+    "ukphone": "ˈbɪl əv ˈkwɒntətiz"
+  },
+  {
+    "name": "unit rate",
+    "trans": [
+      "综合单价，单价"
+    ],
+    "usphone": "ˈjuːnɪt ˈreɪt",
+    "ukphone": "ˈjuːnɪt ˈreɪt"
+  },
+  {
+    "name": "lump sum",
+    "trans": [
+      "总价，包干价"
+    ],
+    "usphone": "ˈlʌmp ˈsʌm",
+    "ukphone": "ˈlʌmp ˈsʌm"
+  },
+  {
+    "name": "remeasurement",
+    "trans": [
+      "n. 重新计量（按实际完成量结算）"
+    ],
+    "usphone": "ˌriːˈmeʒərmənt",
+    "ukphone": "ˌriːˈmeʒəmənt"
+  },
+  {
+    "name": "Provisional Sum",
+    "trans": [
+      "暂列金额"
+    ],
+    "usphone": "prəˈvɪʒənl ˈsʌm",
+    "ukphone": "prəˈvɪʒənl ˈsʌm"
+  },
+  {
+    "name": "daywork",
+    "trans": [
+      "n. 计日工，点工"
+    ],
+    "usphone": "ˈdeɪwɜːrk",
+    "ukphone": "ˈdeɪwɜːk"
+  },
+  {
+    "name": "preliminaries",
+    "trans": [
+      "n. （清单里的）开办费，措施费"
+    ],
+    "usphone": "prɪˈlɪmɪneriz",
+    "ukphone": "prɪˈlɪmɪnəriz"
+  },
+  {
+    "name": "performance bond",
+    "trans": [
+      "履约保函"
+    ],
+    "usphone": "pərˈfɔːrməns ˈbɑːnd",
+    "ukphone": "pəˈfɔːməns ˈbɒnd"
+  },
+  {
+    "name": "advance payment",
+    "trans": [
+      "预付款"
+    ],
+    "usphone": "ədˈvæns ˈpeɪmənt",
+    "ukphone": "ədˈvɑːns ˈpeɪmənt"
+  },
+  {
+    "name": "payment application",
+    "trans": [
+      "付款申请，请款单"
+    ],
+    "usphone": "ˈpeɪmənt ˌæplɪˈkeɪʃn",
+    "ukphone": "ˈpeɪmənt ˌæplɪˈkeɪʃn"
+  },
+  {
+    "name": "Interim Payment Certificate",
+    "trans": [
+      "期中付款证书"
+    ],
+    "usphone": "ˈɪntərɪm ˈpeɪmənt sərˈtɪfɪkət",
+    "ukphone": "ˈɪntərɪm ˈpeɪmənt səˈtɪfɪkət"
+  },
+  {
+    "name": "retention money",
+    "trans": [
+      "保留金，质保金"
+    ],
+    "usphone": "rɪˈtenʃn ˈmʌni",
+    "ukphone": "rɪˈtenʃən ˈmʌni"
+  },
+  {
+    "name": "variation order",
+    "trans": [
+      "变更令，工程变更通知"
+    ],
+    "usphone": "ˌveriˈeɪʃn ˈɔːrdər",
+    "ukphone": "ˌveəriˈeɪʃn ˈɔːdə"
+  },
+  {
+    "name": "site instruction",
+    "trans": [
+      "现场指令"
+    ],
+    "usphone": "ˈsaɪt ɪnˈstrʌkʃn",
+    "ukphone": "ˈsaɪt ɪnˈstrʌkʃn"
+  },
+  {
+    "name": "scope of works",
+    "trans": [
+      "工作范围，施工范围"
+    ],
+    "usphone": "ˈskoʊp əv ˈwɜːrks",
+    "ukphone": "ˈskəʊp əv ˈwɜːks"
+  },
+  {
+    "name": "notice of claim",
+    "trans": [
+      "索赔通知"
+    ],
+    "usphone": "ˈnoʊtɪs əv ˈkleɪm",
+    "ukphone": "ˈnəʊtɪs əv ˈkleɪm"
+  },
+  {
+    "name": "extension of time",
+    "trans": [
+      "工期延长，工期顺延"
+    ],
+    "usphone": "ɪkˈstenʃn əv ˈtaɪm",
+    "ukphone": "ɪkˈstenʃn əv ˈtaɪm"
+  },
+  {
+    "name": "delay damages",
+    "trans": [
+      "误期赔偿费"
+    ],
+    "usphone": "dɪˈleɪ ˈdæmɪdʒɪz",
+    "ukphone": "dɪˈleɪ ˈdæmɪdʒɪz"
+  },
+  {
+    "name": "idle time",
+    "trans": [
+      "（人员、机械的）窝工时间"
+    ],
+    "usphone": "ˈaɪdl ˈtaɪm",
+    "ukphone": "ˈaɪdl ˈtaɪm"
+  },
+  {
+    "name": "contemporary records",
+    "trans": [
+      "同期记录（索赔证据）"
+    ],
+    "usphone": "kənˈtempəreri ˈrekərdz",
+    "ukphone": "kənˈtemprəri ˈrekɔːdz"
+  },
+  {
+    "name": "unforeseeable",
+    "trans": [
+      "adj. 不可预见的"
+    ],
+    "usphone": "ˌʌnfɔːrˈsiːəbl",
+    "ukphone": "ˌʌnfɔːˈsiːəbl"
+  },
+  {
+    "name": "final account",
+    "trans": [
+      "竣工结算，最终结算"
+    ],
+    "usphone": "ˈfaɪnl əˈkaʊnt",
+    "ukphone": "ˈfaɪnl əˈkaʊnt"
+  },
+  {
+    "name": "back charge",
+    "trans": [
+      "反扣款，向分包扣款"
+    ],
+    "usphone": "ˈbæk ˈtʃɑːrdʒ",
+    "ukphone": "ˈbæk ˈtʃɑːdʒ"
+  },
+  {
+    "name": "practical completion",
+    "trans": [
+      "实际竣工（可投入使用）"
+    ],
+    "usphone": "ˈpræktɪkl kəmˈpliːʃn",
+    "ukphone": "ˈpræktɪkl kəmˈpliːʃn"
+  },
+  {
+    "name": "Tests on Completion",
+    "trans": [
+      "竣工试验"
+    ],
+    "usphone": "ˈtests ɑːn kəmˈpliːʃn",
+    "ukphone": "ˈtests ɒn kəmˈpliːʃn"
+  },
+  {
+    "name": "pre-commissioning",
+    "trans": [
+      "n. 预调试，单机试运前检查"
+    ],
+    "usphone": "ˌpriːkəˈmɪʃənɪŋ",
+    "ukphone": "ˌpriːkəˈmɪʃənɪŋ"
+  },
+  {
+    "name": "Taking-Over Certificate",
+    "trans": [
+      "接收证书，工程移交证书"
+    ],
+    "usphone": "ˌteɪkɪŋˈoʊvər sərˈtɪfɪkət",
+    "ukphone": "ˌteɪkɪŋˈəʊvə səˈtɪfɪkət"
+  },
+  {
+    "name": "snag list",
+    "trans": [
+      "（验收时的）缺陷清单，尾项清单"
+    ],
+    "usphone": "ˈsnæɡ ˈlɪst",
+    "ukphone": "ˈsnæɡ ˈlɪst"
+  },
+  {
+    "name": "snagging",
+    "trans": [
+      "n. （移交前）查找并整改小毛病"
+    ],
+    "usphone": "ˈsnæɡɪŋ",
+    "ukphone": "ˈsnæɡɪŋ"
+  },
+  {
+    "name": "outstanding work",
+    "trans": [
+      "未完成的工作，尾工"
+    ],
+    "usphone": "aʊtˈstændɪŋ ˈwɜːrk",
+    "ukphone": "aʊtˈstændɪŋ ˈwɜːk"
+  },
+  {
+    "name": "concealed work",
+    "trans": [
+      "隐蔽工程"
+    ],
+    "usphone": "kənˈsiːld ˈwɜːrk",
+    "ukphone": "kənˈsiːld ˈwɜːk"
+  },
+  {
+    "name": "as-built",
+    "trans": [
+      "adj. 竣工的，反映实际施工的"
+    ],
+    "usphone": "ˌæzˈbɪlt",
+    "ukphone": "ˌæzˈbɪlt"
+  },
+  {
+    "name": "operation and maintenance manual",
+    "trans": [
+      "操作和维护手册"
+    ],
+    "usphone": "ˌɑːpəˈreɪʃn ən ˈmeɪntənəns ˈmænjuəl",
+    "ukphone": "ˌɒpəˈreɪʃən ən ˈmeɪntənəns ˈmænjuəl"
+  },
+  {
+    "name": "Defects Notification Period",
+    "trans": [
+      "缺陷通知期限，缺陷责任期"
+    ],
+    "usphone": "ˈdiːfekts ˌnoʊtɪfɪˈkeɪʃn ˈpɪriəd",
+    "ukphone": "ˈdiːfekts ˌnəʊtɪfɪˈkeɪʃn ˈpɪəriəd"
+  },
+  {
+    "name": "latent defect",
+    "trans": [
+      "潜在缺陷，隐蔽缺陷"
+    ],
+    "usphone": "ˈleɪtnt ˈdiːfekt",
+    "ukphone": "ˈleɪtənt ˈdiːfekt"
+  },
+  {
+    "name": "Performance Certificate",
+    "trans": [
+      "履约证书"
+    ],
+    "usphone": "pərˈfɔːrməns sərˈtɪfɪkət",
+    "ukphone": "pəˈfɔːməns səˈtɪfɪkət"
+  },
+  {
+    "name": "occupancy permit",
+    "trans": [
+      "使用许可证，入住许可"
+    ],
+    "usphone": "ˈɑːkjəpənsi ˈpɜːrmɪt",
+    "ukphone": "ˈɒkjəpənsi ˈpɜːmɪt"
+  },
+  {
+    "name": "close out",
+    "trans": [
+      "（把整改项、合同）关闭，了结"
+    ],
+    "usphone": "ˈkloʊz ˈaʊt",
+    "ukphone": "ˈkləʊz ˈaʊt"
+  },
+  {
+    "name": "sign off",
+    "trans": [
+      "签字认可，签字验收"
+    ],
+    "usphone": "ˈsaɪn ˈɔːf",
+    "ukphone": "ˈsaɪn ˈɒf"
+  },
+  {
+    "name": "minutes of meeting",
+    "trans": [
+      "会议纪要"
+    ],
+    "usphone": "ˈmɪnɪts əv ˈmiːtɪŋ",
+    "ukphone": "ˈmɪnɪts əv ˈmiːtɪŋ"
+  },
+  {
+    "name": "request for information",
+    "trans": [
+      "技术澄清单，工程联系单"
+    ],
+    "usphone": "rɪˈkwest fər ˌɪnfərˈmeɪʃn",
+    "ukphone": "rɪˈkwest fə ˌɪnfəˈmeɪʃn"
+  },
+  {
+    "name": "transmittal",
+    "trans": [
+      "n. 文件传送单"
+    ],
+    "usphone": "trænzˈmɪtl",
+    "ukphone": "trænzˈmɪtl"
+  },
+  {
+    "name": "latest revision",
+    "trans": [
+      "（图纸的）最新版"
+    ],
+    "usphone": "ˈleɪtɪst rɪˈvɪʒn",
+    "ukphone": "ˈleɪtɪst rɪˈvɪʒn"
+  },
+  {
+    "name": "approved for construction",
+    "trans": [
+      "批准用于施工的"
+    ],
+    "usphone": "əˈpruːvd fər kənˈstrʌkʃn",
+    "ukphone": "əˈpruːvd fə kənˈstrʌkʃn"
+  },
+  {
+    "name": "discrepancy",
+    "trans": [
+      "n. （图纸、数据之间）不一致，矛盾"
+    ],
+    "usphone": "dɪˈskrepənsi",
+    "ukphone": "dɪˈskrepənsi"
+  },
+  {
+    "name": "scale off",
+    "trans": [
+      "（在图上）按比例量取"
+    ],
+    "usphone": "ˈskeɪl ˈɔːf",
+    "ukphone": "ˈskeɪl ˈɒf"
+  },
+  {
+    "name": "not to scale",
+    "trans": [
+      "不按比例的"
+    ],
+    "usphone": "ˈnɑːt tə ˈskeɪl",
+    "ukphone": "ˈnɒt tə ˈskeɪl"
+  },
+  {
+    "name": "walkie-talkie",
+    "trans": [
+      "n. 对讲机"
+    ],
+    "usphone": "ˌwɔːkiˈtɔːki",
+    "ukphone": "ˌwɔːkiˈtɔːki"
+  },
+  {
+    "name": "hand signal",
+    "trans": [
+      "手势信号"
+    ],
+    "usphone": "ˈhænd ˈsɪɡnl",
+    "ukphone": "ˈhænd ˈsɪɡnl"
+  },
+  {
+    "name": "slew left",
+    "trans": [
+      "（吊臂）向左转"
+    ],
+    "usphone": "ˈsluː ˈleft",
+    "ukphone": "ˈsluː ˈleft"
+  },
+  {
+    "name": "hold on",
+    "trans": [
+      "稍等，先别动"
+    ],
+    "usphone": "ˈhoʊld ˈɑːn",
+    "ukphone": "ˈhəʊld ˈɒn"
+  },
+  {
+    "name": "all clear",
+    "trans": [
+      "（确认安全）可以了，没有障碍"
+    ],
+    "usphone": "ˈɔːl ˈklɪr",
+    "ukphone": "ˈɔːl ˈklɪə"
+  },
+  {
+    "name": "watch your head",
+    "trans": [
+      "小心碰头"
+    ],
+    "usphone": "ˈwɑːtʃ jər ˈhed",
+    "ukphone": "ˈwɒtʃ jə ˈhed"
+  },
+  {
+    "name": "give me a hand",
+    "trans": [
+      "帮我一把，搭把手"
+    ],
+    "usphone": "ˈɡɪv miː ə ˈhænd",
+    "ukphone": "ˈɡɪv miː ə ˈhænd"
+  },
+  {
+    "name": "knock off",
+    "trans": [
+      "收工，下班"
+    ],
+    "usphone": "ˈnɑːk ˈɔːf",
+    "ukphone": "ˈnɒk ˈɒf"
+  },
+  {
+    "name": "timesheet",
+    "trans": [
+      "n. 工时表，考勤表"
+    ],
+    "usphone": "ˈtaɪmʃiːt",
+    "ukphone": "ˈtaɪmʃiːt"
+  },
+  {
+    "name": "hold up",
+    "trans": [
+      "耽误，使停滞"
+    ],
+    "usphone": "ˈhoʊld ˈʌp",
+    "ukphone": "ˈhəʊld ˈʌp"
+  },
+  {
+    "name": "redo",
+    "trans": [
+      "v. 返工，重做"
+    ],
+    "usphone": "ˌriːˈduː",
+    "ukphone": "ˌriːˈduː"
+  }
+]

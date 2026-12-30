@@ -146,11 +146,13 @@ test('on a phone, a phrase from memory needs no Space and no accents', async ({ 
   const press = async (letters: string) => {
     for (const letter of letters) await keys.getByRole('button', { name: letter, exact: true }).tap()
   }
-  await expect(page.getByText('释义 tout à fait')).toBeVisible()
+  // The words beside it have their meanings too, which only a wide phone shows.
+  const meaning = (word: string) => page.getByText(`释义 ${word}`).locator('visible=true')
+  await expect(meaning('tout à fait')).toBeVisible()
   await press('toutafait')
-  await expect(page.getByText('释义 à côté')).toBeVisible()
+  await expect(meaning('à côté')).toBeVisible()
   await press('acote')
-  await expect(page.getByText('释义 où')).toBeVisible()
+  await expect(meaning('où')).toBeVisible()
   await press('ou')
   await expect(page.getByTestId('phone-results')).toBeVisible()
   const records = await readTable(page, 'wordRecords')
