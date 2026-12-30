@@ -968,7 +968,8 @@ export default function WordComponent({
   useLayoutEffect(() => {
     if (!wordState.isFinished) return
 
-    if (isKeyboardShown && !isKeyboardExplained) {
+    // From memory, no key is lit and the tip does not show.
+    if (isKeyboardShown && !isKeyboardExplained && !wordDictationConfig.isOpen) {
       wordsWithKeyboard++
       if (wordsWithKeyboard >= WORDS_TO_KNOW_KEYBOARD) setIsKeyboardExplained(true)
     }
