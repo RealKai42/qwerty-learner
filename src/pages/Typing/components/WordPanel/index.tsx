@@ -266,7 +266,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
  or the keyboard need the place. */}
         <div
           role="status"
-          className={`z-20 -translate-y-4 ${hasKeyboard ? '[@media(max-height:740px)]:-translate-y-2! [@media(max-height:800px)]:translate-y-0' : ''} ${isLooking ? '[@media(max-height:760px)]:invisible' : ''}`}
+          className={`z-20 -translate-y-4 ${hasKeyboard ? '[@media(max-height:740px)]:-translate-y-2! [@media(max-height:900px)]:translate-y-0' : ''} ${isLooking ? '[@media(max-height:760px)]:invisible' : ''}`}
         >
           {markedWord && (
             <UndoToast text={t('knownWords.added', { word: getPlainWord(markedWord, currentLanguage) })} onUndo={undoMarked} />

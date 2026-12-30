@@ -195,7 +195,7 @@ test('the picture of the hands has the same switch', async ({ page }) => {
   await expect(keyboard(page)).toBeVisible()
 })
 
-for (const height of [800, 600]) {
+for (const height of [901, 900, 801, 800, 600]) {
   test(`the way back from a known word lies on neither the keyboard nor the progress, ${height} high`, async ({ page }) => {
     await page.setViewportSize({ width: 1280, height })
     await open(page, ['cancel', 'be', 'cat'])
