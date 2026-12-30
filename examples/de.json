@@ -38276,7 +38276,7 @@
   },
   "Wahrheit": {
     "text": "Du solltest deinen Eltern endlich die Wahrheit sagen.",
-    "zh": "你应该终于对父母说实话了。",
+    "zh": "你该对父母说实话了。",
     "c": [
       [
         "die Wahrheit sagen",
@@ -42678,7 +42678,7 @@
   },
   "amtlich": {
     "text": "Das Wahlergebnis ist seit heute Morgen amtlich.",
-    "zh": "选举结果从今天早上起正式生效公布。",
+    "zh": "选举结果从今天早上起正式确认。",
     "c": [
       [
         "amtliches Dokument",
@@ -46722,7 +46722,7 @@
     "other": [
       {
         "for": [
-          "动. 脱下；搬出去（可分）"
+          "动. 脱下；搬出去（可分；作「搬出去」时完成时用 sein）"
         ],
         "text": "Bitte ziehen Sie die Schuhe aus.",
         "zh": "请脱鞋。",
@@ -49046,8 +49046,8 @@
     "form": "beschwert"
   },
   "beschädigen": {
-    "text": "Der Sturm konnte das Dach leicht beschädigen.",
-    "zh": "这场风暴可能轻微损坏屋顶。",
+    "text": "Der Sturm hat das Dach leicht beschädigt.",
+    "zh": "暴风雨轻微损坏了屋顶。",
     "c": [
       [
         "Eigentum beschädigen",
@@ -49059,7 +49059,8 @@
       ]
     ],
     "k": "diff",
-    "m": "beschädigen损物；schaden+D害"
+    "m": "beschädigen损物；schaden+D害",
+    "form": "beschädigt"
   },
   "beschädigt": {
     "text": "Das Paket kam leider stark beschädigt bei mir an.",
@@ -56207,7 +56208,7 @@
     "other": [
       {
         "for": [
-          "名. 博物馆（复数 Museen）"
+          "名. 博物馆（复数 -um 变 -en）"
         ],
         "text": "Das Museum ist montags geschlossen.",
         "zh": "博物馆周一闭馆。"
@@ -99933,7 +99934,7 @@
     "other": [
       {
         "for": [
-          "代. 你们；她的，他们的；她（第三格）；（大写 Ihr）您的"
+          "代. 你们；她的，他们的；她（第三格）；您的（首字母大写）"
         ],
         "text": "Kommt ihr morgen auch?",
         "zh": "你们明天也来吗？"
@@ -113110,7 +113111,7 @@
   },
   "regieren": {
     "text": "Die Partei regiert das Land seit acht Jahren.",
-    "zh": "该党执政这个国家已有八年。",
+    "zh": "该党已经执政八年。",
     "c": [
       [
         "ein Land regieren",
@@ -116804,7 +116805,7 @@
     "other": [
       {
         "for": [
-          "动. 是（不规则；完成时用 sein）；代. 他的，它的"
+          "动. 是（不规则）；代. 他的，它的"
         ],
         "text": "Wir sind Studenten aus China.",
         "zh": "我们是从中国来的大学生。",
@@ -130864,8 +130865,8 @@
     "m": "ihr werdet，注意区别du wirst"
   },
   "werfen": {
-    "text": "Die Kinder werfen sich gegenseitig den Ball zu.",
-    "zh": "孩子们互相抛球。",
+    "text": "Die Kinder werfen den Ball hoch in die Luft.",
+    "zh": "孩子们把球高高抛向空中。",
     "c": [
       [
         "einen Blick werfen",
@@ -132671,8 +132672,8 @@
     "m": "zerreißen的第二分词，可作形容词"
   },
   "zerstören": {
-    "text": "Das Feuer konnte das ganze Gebäude zerstören.",
-    "zh": "大火足以毁掉整栋建筑。",
+    "text": "Das Feuer hat das ganze Gebäude zerstört.",
+    "zh": "大火烧毁了整栋建筑。",
     "c": [
       [
         "völlig zerstören",
@@ -132684,7 +132685,8 @@
       ]
     ],
     "k": "use",
-    "m": "zer-不可分，分词zerstört无ge-"
+    "m": "zer-不可分，分词zerstört无ge-",
+    "form": "zerstört"
   },
   "zerstörerisch": {
     "text": "Der Sturm hatte eine zerstörerische Kraft.",
@@ -133392,7 +133394,7 @@
   },
   "zunehmen": {
     "text": "Im Winter habe ich leider drei Kilo zugenommen.",
-    "zh": "冬天我很遗憾长了三公斤。",
+    "zh": "可惜我冬天胖了三公斤。",
     "c": [
       [
         "an Bedeutung zunehmen",
