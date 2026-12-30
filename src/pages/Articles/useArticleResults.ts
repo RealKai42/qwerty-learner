@@ -15,7 +15,7 @@ const QUOTE_SENTENCES = 2
 
 /** The next article of the library that was never finished, of the kind that the user has chosen. */
 async function findNext({ library }: Article): Promise<LibraryArticle | undefined> {
-  if (!library) return undefined
+  if (!library || library.chapterText) return undefined
   const finished = new Set((await readAllProgress()).filter(({ finishCount }) => finishCount > 0).map(({ id }) => id))
   const place = libraryArticles.indexOf(library)
   const others = [...libraryArticles.slice(place + 1), ...libraryArticles.slice(0, place)].filter(({ id }) => !finished.has(id))
@@ -85,16 +85,18 @@ export function useArticleResults(props: ArticleResultsProps) {
       ? count > 0
         ? [t('article.result.typeRest', { total: untyped.length }), onGoOn]
         : [t('article.restart'), () => onRestart()]
-      : next
-        ? [t('article.result.next', { name: getName(next) }), () => onOpen(next.id)]
-        : [t('article.back'), onLeave]
+      : library?.chapterText
+        ? [t('result.next'), onLeave]
+        : next
+          ? [t('article.result.next', { name: getName(next) }), () => onOpen(next.id)]
+          : [t('article.back'), onLeave]
   const isReady = kind === 'open' || next !== undefined
 
   const title =
     kind === 'exercise'
       ? t(count > 0 ? 'article.result.exercise' : 'article.result.skipped')
       : kind === 'finished'
-        ? t('article.result.finished')
+        ? t(library?.chapterText ? 'chapterText.finished' : 'article.result.finished')
         : count > 0
           ? t('article.result.open', { total: untyped.length })
           : t('article.result.skipped')
@@ -118,17 +120,19 @@ export function useArticleResults(props: ArticleResultsProps) {
     ...(kind === 'finished'
       ? [
           {
-            text: t(mode === 'copy' ? 'article.result.againCloze' : 'article.result.again'),
+            text: t(
+              mode === 'copy' ? (library?.chapterText ? 'chapterText.againCloze' : 'article.result.againCloze') : 'article.result.again',
+            ),
             onClick: () => onRestart(mode === 'copy' ? 'cloze' : mode),
           },
         ]
       : []),
-    ...(kind === 'open' || next ? [{ text: t('article.back'), onClick: onLeave }] : []),
+    ...(kind === 'open' || next ? [{ text: t(library?.chapterText ? 'result.next' : 'article.back'), onClick: onLeave }] : []),
   ]
 
   return {
     title,
-    place: `${(library ? getName(library) : text?.name) ?? ''}${
+    place: `${library?.chapterText ? t('chapterText.place', { number: library.chapterText.chapter + 1 }) : ''}${(library ? getName(library) : text?.name) ?? ''}${
       hasSkipped ? t('article.result.skippedSome', { total: untyped.length }) : ''
     }`,
     facts: count > 0 ? facts : [],

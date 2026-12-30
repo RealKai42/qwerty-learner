@@ -73,6 +73,21 @@ export default function PhoneResults() {
               {t('dailyReview.today', { total: results.reviewResult.todayCount, days: results.reviewResult.streak })}
             </p>
           )}
+          {results.chapterText && (
+            <div className="mt-4 flex min-h-11 items-center justify-between gap-3">
+              <p className="min-w-0 text-[15px] leading-snug text-secondary-foreground">
+                <Phrases
+                  text={t('chapterText.offer', {
+                    name: results.chapterText.titleZh,
+                    total: results.chapterText.chapterText.targets.length,
+                  })}
+                />
+              </p>
+              <RowButton onClick={results.typeChapterText} className="flex shrink-0">
+                {t('chapterText.start')}
+              </RowButton>
+            </div>
+          )}
           {listedWords.length > 0 && (
             <div className="mt-4 flex h-11 items-center justify-between gap-3">
               <h3 className="min-w-0 truncate text-[15px] font-semibold text-foreground">{t('sentence.result.trouble')}</h3>

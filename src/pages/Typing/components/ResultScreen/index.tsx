@@ -23,6 +23,7 @@ import { useEffect, useRef } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
 import { useTranslation } from 'react-i18next'
 import IconDonationHouse from '~icons/my-icons/donation-house'
+import IconText from '~icons/tabler/article'
 import IconReview from '~icons/tabler/calendar-repeat'
 import IconDownload from '~icons/tabler/download'
 import IconX from '~icons/tabler/x'
@@ -74,6 +75,8 @@ const ResultScreen = () => {
     summary,
     canRepeat,
     canPracticeMissed,
+    chapterText,
+    typeChapterText,
     exportWords,
     repeat,
     dictate,
@@ -111,6 +114,15 @@ const ResultScreen = () => {
         practiceMissed()
         return
       }
+      const isT = event.key.toLowerCase() === 't' || (event.key === 'Process' && event.code === 'KeyT')
+      if (isT && chapterText && !isDialogOpen()) {
+        event.preventDefault()
+        event.stopImmediatePropagation()
+        if (Date.now() - shownAtRef.current < GRACE_TIME) return
+        ignoreUntilKeyUp(event.code)
+        typeChapterText()
+        return
+      }
       if (event.key !== ' ' && event.code !== 'Space') return
       if (isDialogOpen()) return
 
@@ -125,7 +137,7 @@ const ResultScreen = () => {
 
     window.addEventListener('keydown', onKeyDown, true)
     return () => window.removeEventListener('keydown', onKeyDown, true)
-  }, [canPracticeMissed, practiceMissed, repeat])
+  }, [canPracticeMissed, practiceMissed, repeat, chapterText, typeChapterText])
 
   useHotkeys(
     'shift+enter',
@@ -219,6 +231,20 @@ const ResultScreen = () => {
                   <IconReview className="h-5 w-5 shrink-0 text-brand" />
                   {chapterReview.text}
                 </p>
+              )}
+              {chapterText && (
+                <div className="flex shrink-0 items-center gap-3 border-t border-indigo-200 py-2 pr-2.5 pl-5 text-[15px] text-secondary-foreground dark:border-indigo-400/20">
+                  <p className="flex min-w-0 flex-1 items-center gap-2">
+                    <IconText className="h-5 w-5 shrink-0 text-brand" />
+                    <span className="truncate">
+                      {t('chapterText.offer', { name: chapterText.titleZh, total: chapterText.chapterText.targets.length })}
+                    </span>
+                  </p>
+                  <Button variant="outline" className="gap-2" type="button" onClick={typeChapterText}>
+                    {t('chapterText.start')}
+                    <Kbd>T</Kbd>
+                  </Button>
+                </div>
               )}
               <div className="flex min-h-12 shrink-0 items-center gap-3 bg-indigo-200 py-2 pr-2.5 pl-5 text-[15px] font-medium text-foreground dark:bg-indigo-500/30">
                 <p className="flex min-w-0 flex-1 items-center gap-2">

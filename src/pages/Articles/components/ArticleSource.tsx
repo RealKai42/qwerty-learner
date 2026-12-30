@@ -6,6 +6,7 @@ import { useTranslation } from 'react-i18next'
 /** Who wrote an article, where the text is from, and what was changed. */
 export default function ArticleSource({ library, className = '' }: { library: LibraryArticle; className?: string }) {
   const { t, i18n } = useTranslation()
+  if (library.chapterText) return <p className={`text-[13px] text-muted-foreground ${className}`}>{t('chapterText.source')}</p>
   return (
     <p className={`text-[13px] text-muted-foreground ${className}`}>
       {t('article.result.source', { by: getByline(library, i18n.language === 'en') })}{' '}

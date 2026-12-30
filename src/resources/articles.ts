@@ -33,6 +33,8 @@ export type LibraryArticle = {
   /** The text of the license. A text in the public domain has none. */
   licenseUrl?: string
   changes?: ArticleChange[]
+  /** Only for a text that goes with a chapter of a dictionary, which is not in the library. */
+  chapterText?: { dict: string; chapter: number; targets: string[] }
 }
 
 /** The author as the user calls them, with the year. */

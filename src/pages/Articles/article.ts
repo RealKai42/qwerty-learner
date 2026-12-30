@@ -3,6 +3,7 @@ import { countWords } from './cleanText'
 import { findPart, splitParts } from './parts'
 import type { LibraryArticle } from '@/resources/articles'
 import { libraryArticles } from '@/resources/articles'
+import { findChapterTextById } from '@/resources/chapterTexts'
 import type { ArticleLine, ArticleScore, IArticleProgress, IArticleRecord, IArticleText } from '@/utils/db/articles'
 import { createRoundId, readPastedArticle, readProgress, readRound, savePastedArticle } from '@/utils/db/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
@@ -19,13 +20,15 @@ export type Article = {
   starts: number[]
 }
 
-export const findLibraryArticle = (id: string) => libraryArticles.find((article) => article.id === id)
+export const findLibraryArticle = (id: string) => libraryArticles.find((article) => article.id === id) ?? findChapterTextById(id)
 
 /** The texts of the library that were downloaded since the page was opened. */
 const downloads = new Map<string, Promise<Article>>()
 
 async function download(library: LibraryArticle): Promise<Article> {
-  const paragraphs = await fetchJson<{ en: string; zh: string }[][]>(`/article-texts/${library.id}.json`)
+  const paragraphs = await fetchJson<{ en: string; zh: string }[][]>(
+    `/${library.chapterText ? 'chapter-texts' : 'article-texts'}/${library.id}.json`,
+  )
   const lines = paragraphs
     .flatMap((rows, paragraph) => rows.map(({ en, zh }) => ({ text: en, zh, paragraph })))
     .map((line, id) => ({ ...line, id }))
@@ -142,8 +145,9 @@ export type Outcome = {
 const LONG_SENTENCE = 12
 
 /** The words to hide in a sentence: the ones that the user had trouble with, and long ones, but no names. */
-export function pickBlanks(text: string, missed: string[]): string[] {
+export function pickBlanks(text: string, missed: string[], targets?: string[]): string[] {
   const words = text.split(' ').map((word) => word.replace(/^[^a-z]+|[^a-z]+$/gi, ''))
+  if (targets) return words.map((word) => word.toLowerCase()).filter((word) => targets.includes(word) || missed.includes(word))
   const count = words.length > LONG_SENTENCE ? 2 : 1
   const known = words.filter((word) => missed.includes(word.toLowerCase()))
   const long = words

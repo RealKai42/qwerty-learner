@@ -59,7 +59,7 @@ export default function PhoneArticlePage({ id }: { id: string }) {
   const place = !article
     ? undefined
     : !isTyping
-      ? { detail: t('article.others') }
+      ? { detail: t(article.library?.chapterText ? 'chapterText.name' : 'article.others') }
       : !isWhole
         ? { detail: practice?.label }
         : hasParts
@@ -78,7 +78,7 @@ export default function PhoneArticlePage({ id }: { id: string }) {
       {page.hasSaveFailed ? <SaveFailed text={t('article.saveFailed')} onRetry={page.saveAgain} /> : <SaveFailureNotice />}
       <header className="shrink-0">
         <PracticeHeader
-          tab="articles"
+          tab={article?.library?.chapterText ? 'words' : 'articles'}
           place={{ name, ...place }}
           onPlace={isTyping ? () => open('parts') : () => leave()}
           onTab={() => {
@@ -177,7 +177,13 @@ function Practice({ later, action, notice, onListen, ...props }: PracticeProps) 
             <h1 translate="no" className="text-[17px] leading-snug font-semibold wrap-break-word text-foreground">
               {heading}
             </h1>
-            {library && <p className="text-[13px] text-muted-foreground">{getByline(library, i18n.language === 'en')}</p>}
+            {library && (
+              <p className="text-[13px] text-muted-foreground">
+                {library.chapterText
+                  ? `${library.titleZh}${t('common.comma')}${t('chapterText.byAI')}`
+                  : getByline(library, i18n.language === 'en')}
+              </p>
+            )}
           </>
         )
       }
@@ -193,6 +199,7 @@ function Practice({ later, action, notice, onListen, ...props }: PracticeProps) 
           zh: isTranslationShown || mode === 'translation' ? zh : undefined,
           part: number > 0 ? t('article.part', { number }) : undefined,
           isParagraph: isWhole && index > 0 && lines[index - 1].paragraph !== paragraph,
+          targets: library?.chapterText?.targets,
           isPast: results.has(id),
           note: end && (
             <>

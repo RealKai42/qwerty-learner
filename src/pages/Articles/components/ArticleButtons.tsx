@@ -16,7 +16,7 @@ export function ArticleNameButton({ article, onLeave }: { article: Article; onLe
   const { library, text } = article
   const name = library ? (i18n.language === 'en' ? library.title : library.titleZh) : text?.name
   return (
-    <Tooltip content={t('article.others')} hotkey="esc" placement="bottom" className="min-w-0">
+    <Tooltip content={t(library?.chapterText ? 'chapterText.leave' : 'article.others')} hotkey="esc" placement="bottom" className="min-w-0">
       <button
         type="button"
         className={`${CHIP} min-w-0`}

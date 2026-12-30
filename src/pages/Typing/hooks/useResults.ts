@@ -7,6 +7,8 @@ import { useRepeatChapter } from './useRepeatChapter'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useListPractice } from '@/hooks/useListPractice'
 import { getDictionaryName } from '@/i18n/dictionary'
+import { getArticleUrl } from '@/pages/Articles/articleState'
+import { findChapterText } from '@/resources/chapterTexts'
 import {
   currentChapterAtom,
   currentDictIdAtom,
@@ -158,6 +160,11 @@ export function useResults() {
   }
 
   const canRepeat = isChapter && !isMissedPractice
+  /** The text that uses the words of this chapter, once they were typed. */
+  const chapterText = canRepeat && practicedCount > 0 ? findChapterText(currentDictInfo.id, currentChapter) : undefined
+  const typeChapterText = useCallback(() => {
+    if (chapterText) navigate(getArticleUrl(chapterText.id))
+  }, [chapterText, navigate])
   const canPracticeMissed = missedWords.length > 0
   const repeatChapter = useRepeatChapter()
   const chapterReview = useChapterReviewSummary(state.review, state.isSavingRecord, listedWords)
@@ -281,6 +288,8 @@ export function useResults() {
     summary: missedSummary || reviewSummary || summary,
     canRepeat,
     canPracticeMissed,
+    chapterText,
+    typeChapterText,
     exportWords,
     repeat: repeatButtonHandler,
     dictate: dictationButtonHandler,

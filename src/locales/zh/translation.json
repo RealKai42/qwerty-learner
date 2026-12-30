@@ -1292,6 +1292,17 @@
     "playWord": "播放第 {{number}} 个词的发音",
     "showWord": "显示第 {{number}} 个单词"
   },
+  "chapterText": {
+    "name": "本章短文",
+    "offer": "短文《{{name}}》，用到这章的 {{total}} 个词",
+    "start": "打短文",
+    "byAI": "AI 写的短文",
+    "source": "短文和中文翻译由 AI 生成",
+    "leave": "去下一章",
+    "finished": "短文打完了",
+    "place": "第 {{number}} 章的短文，",
+    "againCloze": "挖掉这章的词再打一遍"
+  },
   "article": {
     "tabTitle": "英语文章打字练习：中英对照",
     "intro": "从文章库中选一篇，或粘贴自己的英文。",
