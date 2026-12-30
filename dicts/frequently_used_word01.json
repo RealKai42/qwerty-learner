@@ -503,8 +503,8 @@
   {
     "name": "back",
     "trans": [
-      "adv.在后",
-      "adv.向后 n.背后"
+      "n.背后 adv.向后",
+      "adv.在后"
     ],
     "pron": "[bæ k]",
     "usphone": "bæk",
@@ -1374,7 +1374,7 @@
   {
     "name": "deal",
     "trans": [
-      "n.交易 vi.处理"
+      "vi.处理 n.交易"
     ],
     "pron": "[di:l]",
     "usphone": "diːl",
@@ -2023,7 +2023,7 @@
   {
     "name": "fly",
     "trans": [
-      "n.苍蝇 vi.飞行"
+      "vi.飞行 n.苍蝇"
     ],
     "pron": "[flai]",
     "usphone": "flaɪ",
@@ -2130,8 +2130,8 @@
   {
     "name": "each",
     "trans": [
-      "pron.各",
-      "pron.各自 adj. & adv.每个"
+      "adj. & adv.每个 pron.各自",
+      "pron.各"
     ],
     "pron": "[i:tʃ]",
     "usphone": "iːtʃ",
@@ -2976,7 +2976,7 @@
   {
     "name": "kind",
     "trans": [
-      "adj.仁慈的，友好的 n.种类"
+      "n.种类 adj.仁慈的，友好的"
     ],
     "pron": "[kaind]",
     "usphone": "kaɪnd",
@@ -3003,8 +3003,8 @@
   {
     "name": "land",
     "trans": [
-      "n.陆地",
-      "n.土地vi.着陆"
+      "n.土地 vi.着陆",
+      "n.陆地"
     ],
     "pron": "[læ nd]",
     "usphone": "lænd",
@@ -3465,8 +3465,8 @@
   {
     "name": "match",
     "trans": [
-      "vi.相称",
-      "v.匹配 n.比赛;匹配;火柴"
+      "n.比赛;匹配;火柴 v.匹配",
+      "vi.相称"
     ],
     "pron": "[mæ tʃ]",
     "usphone": "mætʃ",
@@ -3664,8 +3664,8 @@
   {
     "name": "most",
     "trans": [
-      "adj.最多的；大多数的adv.最",
-      "adv.很n.大多数"
+      "n.大多数 adv.很",
+      "adj.最多的；大多数的adv.最"
     ],
     "pron": "[mәust]",
     "usphone": "moʊst",
@@ -3719,8 +3719,8 @@
   {
     "name": "much",
     "trans": [
-      "adv.非常",
-      "adv.很adj.许多的n.多，大量"
+      "adj.许多的 adv.很 n.多，大量",
+      "adv.非常"
     ],
     "pron": "[mʌtʃ]",
     "usphone": "mʌtʃ",
@@ -4424,8 +4424,8 @@
   {
     "name": "press",
     "trans": [
-      "vi.压",
-      "v.按vt.压；压榨n.印刷;新闻，报刊；出版社"
+      "v.按 vt.压；压榨 n.印刷；新闻，报刊；出版社",
+      "vi.压"
     ],
     "pron": "[pres]",
     "usphone": "pres",
@@ -4826,7 +4826,7 @@
   {
     "name": "rule",
     "trans": [
-      "vt.统治，支配 n.统治;规定"
+      "n.统治;规定 vt.统治，支配"
     ],
     "pron": "[ru:l]",
     "usphone": "ruːl",
@@ -4900,7 +4900,7 @@
   {
     "name": "second",
     "trans": [
-      "n.秒 num.第二 adj.另一个"
+      "num.第二 n.秒 adj.另一个"
     ],
     "pron": "['sekәnd]",
     "usphone": "ˈsekənd",
@@ -5358,8 +5358,8 @@
   {
     "name": "start",
     "trans": [
-      "vi.出发",
-      "v.开始;吃惊 vt.开始；发动，创办n.  开端；吃惊"
+      "v.开始;吃惊 vt.开始；发动，创办 n.开端；吃惊",
+      "vi.出发"
     ],
     "pron": "[sta:t]",
     "usphone": "stɑrt",
@@ -6063,8 +6063,8 @@
   {
     "name": "very",
     "trans": [
-      "adv.很",
-      "adv.非常adj.正是那个"
+      "adv.非常 adj.正是那个",
+      "adv.很"
     ],
     "pron": "['veri]",
     "usphone": "ˈveri",
@@ -6368,8 +6368,8 @@
   {
     "name": "win",
     "trans": [
-      "vi.获胜",
-      "v.赢vt.赢得"
+      "v.赢 vt.赢得",
+      "vi.获胜"
     ],
     "pron": "[win]",
     "usphone": "wɪn",

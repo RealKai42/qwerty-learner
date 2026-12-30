@@ -257,7 +257,7 @@
   {
     "name": "advertise",
     "trans": [
-      "vt.通知 vi.登广告"
+      "vi.登广告 vt.通知"
     ],
     "pron": "['æ dvәtaiz]",
     "usphone": "ˈædvərtaɪz",
@@ -1365,7 +1365,7 @@
   {
     "name": "besides",
     "trans": [
-      "adv.而且 prep.除…之外"
+      "prep.除…之外 adv.而且"
     ],
     "pron": "[bi'saidz]",
     "usphone": "bɪˈsaɪdz",
@@ -1640,7 +1640,7 @@
   {
     "name": "breed",
     "trans": [
-      "n.品种 vt.使繁殖"
+      "vt.使繁殖 n.品种"
     ],
     "pron": "[bri:d]",
     "usphone": "brid",
@@ -1775,8 +1775,8 @@
   {
     "name": "button",
     "trans": [
-      "n.扣子",
-      "n.按钮 vt.扣紧"
+      "n.按钮 vt.扣紧",
+      "n.扣子"
     ],
     "pron": "['bʌtn]",
     "usphone": "ˈbʌtn",
@@ -3150,8 +3150,8 @@
   {
     "name": "convict",
     "trans": [
-      "n. 囚犯",
-      "n. 罪犯 vt. 宣告有罪"
+      "vt. 宣告有罪 n. 罪犯",
+      "n. 囚犯"
     ],
     "pron": "[kәn'vikt, 'kɔnvikt]",
     "usphone": "kənˈvɪkt",
@@ -3576,7 +3576,7 @@
   {
     "name": "deal",
     "trans": [
-      "n.交易 vi.处理"
+      "vi.处理 n.交易"
     ],
     "pron": "[di:l]",
     "usphone": "diːl",
@@ -5363,8 +5363,8 @@
   {
     "name": "freeze",
     "trans": [
-      "vi.冻",
-      "v.结冻 vt.使结冰"
+      "v.结冻 vt.使结冰",
+      "vi.冻"
     ],
     "pron": "[fri:z]",
     "usphone": "friːz",
@@ -5641,7 +5641,7 @@
   {
     "name": "glance",
     "trans": [
-      "vi.看一下 n.一瞥"
+      "n.一瞥 vi.看一下"
     ],
     "pron": "[gla:ns]",
     "usphone": "ɡlæns",
@@ -6561,7 +6561,7 @@
   {
     "name": "intellectual",
     "trans": [
-      "n.知识分子 adj.智力的"
+      "adj.智力的 n.知识分子"
     ],
     "pron": "[inti'lektjuәl]",
     "usphone": "ˌɪntəˈlektʃuəl",
@@ -7214,8 +7214,8 @@
   {
     "name": "light",
     "trans": [
-      "vt.点燃",
-      "v.照亮adj.轻的;浅的n.光线;灯"
+      "n.光线;灯 v.照亮 adj.轻的;浅的",
+      "vt.点燃"
     ],
     "pron": "[lait]",
     "usphone": "laɪt",
@@ -8352,7 +8352,7 @@
   {
     "name": "objective",
     "trans": [
-      "adj.客观的n.目的，目标"
+      "n.目的，目标 adj.客观的"
     ],
     "pron": "[ɔb'dʒektiv]",
     "usphone": "əbˈdʒektɪv",
@@ -10246,7 +10246,7 @@
   {
     "name": "relative",
     "trans": [
-      "adj.有关系的；相对的n.亲戚，亲属"
+      "n.亲戚，亲属 adj.有关系的；相对的"
     ],
     "pron": "['relәtiv]",
     "usphone": "ˈrelətɪv",
@@ -10356,7 +10356,7 @@
   {
     "name": "renew",
     "trans": [
-      "vt.续借vi.更新"
+      "vi.更新 vt.续借"
     ],
     "pron": "[ri'nju:]",
     "usphone": "rɪˈnuː",
@@ -10415,7 +10415,7 @@
   {
     "name": "resign",
     "trans": [
-      "vt.放弃 vi.辞职"
+      "vi.辞职 vt.放弃"
     ],
     "pron": "[ri'zain]",
     "usphone": "rɪˈzaɪn",
@@ -10634,7 +10634,7 @@
   {
     "name": "ring",
     "trans": [
-      "vi.鸣;按铃，敲钟vt.打电话给；按铃，敲钟n.铃声；戒指，环"
+      "n.铃声；戒指，环 vi.鸣;按铃，敲钟 vt.打电话给；按铃，敲钟"
     ],
     "pron": "[riŋ]",
     "usphone": "rɪŋ",
@@ -10762,7 +10762,7 @@
   {
     "name": "ruling",
     "trans": [
-      "adj. 统治的，主要的 n.裁决，判决"
+      "n. 裁决，判决 adj. 统治的，主要的"
     ],
     "pron": "['ru:liŋ]",
     "usphone": "ˈruːlɪŋ",
@@ -10829,7 +10829,7 @@
   {
     "name": "sail",
     "trans": [
-      "n.帆；航行 vi.航行vt.驾驶"
+      "vi.航行 n.帆；航行 vt.驾驶"
     ],
     "pron": "[seil]",
     "usphone": "seɪl",
@@ -11598,7 +11598,7 @@
   {
     "name": "spare",
     "trans": [
-      "vt.节约 ；抽出；饶恕adj.多余的;空闲的"
+      "adj.多余的;空闲的 vt.节约；抽出；饶恕"
     ],
     "pron": "[spɛә]",
     "usphone": "sper",
@@ -11774,7 +11774,7 @@
   {
     "name": "stamp",
     "trans": [
-      "vi.跺脚vt.盖章；跺脚n.戳子;邮票"
+      "n.戳子;邮票 vi.跺脚 vt.盖章；跺脚"
     ],
     "pron": "[stæ mp]",
     "usphone": "stæmp",
@@ -11991,8 +11991,8 @@
   {
     "name": "strip",
     "trans": [
-      "vt.剥",
-      "v.夺去；脱衣服n.条带"
+      "n.条带 v.夺去；脱衣服",
+      "vt.剥"
     ],
     "pron": "[strip]",
     "usphone": "strɪp",
@@ -12001,8 +12001,8 @@
   {
     "name": "stroke",
     "trans": [
-      "vt.打",
-      "v.击;抚摩 n.敲击；中风；抚摸"
+      "n.中风；敲击；抚摸 v.击;抚摩",
+      "vt.打"
     ],
     "pron": "[strәuk]",
     "usphone": "strok",
@@ -12254,8 +12254,8 @@
   {
     "name": "swing",
     "trans": [
-      "vi.摇摆",
-      "v.回转n.摇摆;秋千"
+      "n.摇摆;秋千 v.回转",
+      "vi.摇摆"
     ],
     "pron": "[swiŋ]",
     "usphone": "swɪŋ",
@@ -12612,7 +12612,7 @@
   {
     "name": "tip",
     "trans": [
-      "vt.轻击vi.给小费n.小费"
+      "n.小费 vt.轻击 vi.给小费"
     ],
     "pron": "[tip]",
     "usphone": "tɪp",
@@ -12865,8 +12865,8 @@
   {
     "name": "triumph",
     "trans": [
-      "n.凯旋",
-      "n.胜利vi.成功"
+      "n.胜利 vi.成功",
+      "n.凯旋"
     ],
     "pron": "['traiәmf]",
     "usphone": "ˈtraɪʌmf",
@@ -13070,7 +13070,7 @@
   {
     "name": "uniform",
     "trans": [
-      "adj.一样的n.制服"
+      "n.制服 adj.一样的"
     ],
     "pron": "['ju:nifɔ:m]",
     "usphone": "ˈjuːnɪfɔːrm",
@@ -13749,8 +13749,8 @@
   {
     "name": "wrap",
     "trans": [
-      "vt.裹",
-      "v.包 n.披肩"
+      "v.包 n.披肩",
+      "vt.裹"
     ],
     "pron": "[ræp]",
     "usphone": "ræp",
