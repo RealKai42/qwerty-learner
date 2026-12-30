@@ -2,6 +2,7 @@ import type { WordTyping } from './WordTyping'
 import { isKeyLetter } from './WordTyping'
 import style from './index.module.css'
 import { canMove } from '@/components/ui/motion'
+import { STRESS, findStress } from '@/utils/cyrillic'
 import { hasHangul, isHangul } from '@/utils/hangul'
 import { memo, useLayoutEffect, useRef } from 'react'
 
@@ -48,6 +49,8 @@ type PhoneWordProps = {
   typing: WordTyping
   /** The language of the word, for the browser. */
   lang?: string
+  /** The Russian word with its stress. */
+  stress?: string
   /** Another number after every key that changed something. */
   version: number
   width: number
@@ -68,6 +71,7 @@ type PhoneWordProps = {
 function PhoneWord({
   typing,
   lang = 'en',
+  stress,
   width,
   scale,
   isOneLine = false,
@@ -78,6 +82,7 @@ function PhoneWord({
   onPeek,
 }: PhoneWordProps) {
   const { text, at } = typing
+  const stressed = findStress(stress)
   const ref = useRef<HTMLDivElement>(null)
 
   useLayoutEffect(() => {
@@ -143,7 +148,7 @@ function PhoneWord({
                       : ''
               return (
                 <span key={index} data-index={index} className={`${style.letter} ${isHangul(char) ? style.hangul : ''} ${look}`}>
-                  {letter === ' ' ? '\u00a0' : letter}
+                  {letter === ' ' ? '\u00a0' : letter === char && stressed.includes(index) ? letter + STRESS : letter}
                 </span>
               )
             })}

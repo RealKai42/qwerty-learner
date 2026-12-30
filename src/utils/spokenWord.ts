@@ -43,7 +43,7 @@ function spokenWord(word: string): string {
 }
 
 /** Languages with words that Youdao does not have, whose sounds are on this site instead. */
-export const SITE_SOUND_LANGUAGES: ReadonlySet<PronunciationType> = new Set<PronunciationType>(['de', 'fr', 'es', 'it', 'pt', 'id'])
+export const SITE_SOUND_LANGUAGES: ReadonlySet<PronunciationType> = new Set<PronunciationType>(['de', 'fr', 'es', 'it', 'pt', 'ru', 'id'])
 
 /**
  * The name of a sound in public/sounds, for a word that Youdao does not have. A capital and a letter with

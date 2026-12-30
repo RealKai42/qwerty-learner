@@ -58,7 +58,7 @@ export function useDictNote(dictId: string | undefined, wordName: string | undef
 }
 
 /** The languages whose sentences say how their word is written there. */
-const LANGUAGES_WITH_FORMS = ['de', 'ko', 'fr', 'es', 'it', 'pt', 'id']
+const LANGUAGES_WITH_FORMS = ['de', 'ko', 'fr', 'es', 'ru', 'it', 'pt', 'id']
 
 /** The sentence in parts, with its word apart. The word of a sentence in Japanese or in code is not looked for. */
 const splitExample = ({ en, text, lang, form }: WordExample, word: string) =>

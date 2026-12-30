@@ -104,8 +104,10 @@ const ResultScreen = () => {
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
-      // A Chinese input method that is still on hides the letter.
-      const isR = event.key.toLowerCase() === 'r' || (event.key === 'Process' && event.code === 'KeyR')
+      // A Chinese input method that is still on hides the letter, and a Russian or Korean keyboard gives another one.
+      const hasLatinLetter = /^[a-z]$/i.test(event.key)
+      const isKey = (letter: string) => (hasLatinLetter ? event.key.toUpperCase() === letter : event.code === `Key${letter}`)
+      const isR = isKey('R')
       if (isR && canPracticeMissed && !isDialogOpen()) {
         event.preventDefault()
         event.stopImmediatePropagation()
@@ -115,7 +117,7 @@ const ResultScreen = () => {
         practiceMissed()
         return
       }
-      const isT = event.key.toLowerCase() === 't' || (event.key === 'Process' && event.code === 'KeyT')
+      const isT = isKey('T')
       if (isT && chapterText && !isDialogOpen()) {
         event.preventDefault()
         event.stopImmediatePropagation()

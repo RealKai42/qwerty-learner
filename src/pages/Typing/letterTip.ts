@@ -1,6 +1,6 @@
 import { knownLetterKeysAtom } from '@/store'
 import type { LanguageType } from '@/typings'
-import { hasLatinAccents, toPlainKeys } from '@/utils/letterKeys'
+import { hasLetterKeys, toPlainKeys } from '@/utils/letterKeys'
 import { useAtom } from 'jotai'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -18,7 +18,7 @@ export function useLetterTip(language: LanguageType) {
 
   const toLetter = (char: string | undefined) => {
     const letter = char?.toLowerCase()
-    if (!letter || !hasLatinAccents(language) || known.includes(letter)) return undefined
+    if (!letter || !hasLetterKeys(language) || language === 'ko' || known.includes(letter)) return undefined
     return toPlainKeys(letter).length > 0 && toKeys(letter) !== letter ? letter : undefined
   }
 

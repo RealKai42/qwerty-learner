@@ -65,7 +65,7 @@ function WordPanel({ skippedCount }: WordPanelProps) {
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
   const isShowKeyboard = useAtomValue(isShowKeyboardAtom)
   const isShowingFingers = useAtomValue(isShowingFingersAtom)
-  const hasKeyboard = isShowingFingers || (currentLanguage === 'ko' && isShowKeyboard)
+  const hasKeyboard = isShowingFingers || ((currentLanguage === 'ko' || currentLanguage === 'ru') && isShowKeyboard)
   // For all words of the chapter, so that the keyboard keeps its size.
   const isIgnoreCase = useAtomValue(isIgnoreCaseAtom)
   const isFullKeyboard = useMemo(

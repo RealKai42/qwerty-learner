@@ -1,10 +1,12 @@
 import { Fingers } from './Fingers'
 import type { Press } from './Fingers'
 import type { WordTyping } from './WordTyping'
+import { toKeyLetter } from './WordTyping'
 import style from './index.module.css'
 import type { KeyboardLayout } from './keyLayout'
-import { ROWS } from './keyLayout'
+import { ROW_COUNT } from './keyLayout'
 import { useStableCallback } from '@/hooks/useStableCallback'
+import { readRussianKey } from '@/utils/cyrillic'
 import { keyOfHangul, readHangulKey } from '@/utils/hangul'
 import { hasAccent, toPlainKeys } from '@/utils/letterKeys'
 import { forwardRef, memo, useEffect, useImperativeHandle, useLayoutEffect, useRef } from 'react'
@@ -17,7 +19,13 @@ function readLetter(key: string): string | undefined {
   return keys.length > 1 ? key.toLowerCase() : keys[0]
 }
 
-const LETTERS = ROWS.join('').split('')
+/** The letter over such a key would be cut off at the side of the screen. */
+const getEdge = (rows: string[], letter: string) =>
+  rows.some((row) => row.length === rows[0].length && row[0] === letter)
+    ? 'left'
+    : rows.some((row) => row.length === rows[0].length && row[row.length - 1] === letter)
+      ? 'right'
+      : undefined
 /** How long a key stays pressed after a very short tap, so that it is seen, in milliseconds. */
 const RELEASE_TIME = 45
 /** A finger does not hide a key that is wider than this. */
@@ -71,13 +79,17 @@ const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(
     }
     const handlersRef = useRef(handlers)
 
-    const getKey = (letter: string) => padRef.current?.children[LETTERS.indexOf(letter)]
+    const getKey = (letter: string) => padRef.current?.children[layoutRef.current.rows.join('').indexOf(letter)]
 
     useImperativeHandle(ref, () => {
       let timer = 0
       return {
         showWrong(letter) {
-          const clear = () => LETTERS.forEach((other) => getKey(other)?.classList.remove(style.wrongKey))
+          const clear = () =>
+            layoutRef.current.rows
+              .join('')
+              .split('')
+              .forEach((other) => getKey(other)?.classList.remove(style.wrongKey))
           clear()
           window.clearTimeout(timer)
           getKey(letter)?.classList.add(style.wrongKey)
@@ -167,7 +179,8 @@ const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(
         if (isInControl) return
         // The labels are for the places of the keys. Shift gives another letter there.
         const hangul = hasLabelsRef.current ? readHangulKey(event) : undefined
-        const letter = hangul ? keyOfHangul(hangul) : readLetter(event.key)
+        const russian = layoutRef.current.alphabet === 'russian' ? readRussianKey(event)?.toLowerCase() : undefined
+        const letter = hangul ? keyOfHangul(hangul) : russian ? toKeyLetter(russian) : readLetter(event.key)
         if (!letter) return
         handlersRef.current.onTouch(event.timeStamp)
         handlersRef.current.onPress(
@@ -177,7 +190,7 @@ const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(
             isFacing: false,
             isRescued: false,
             isHardware: true,
-            isAccented: !hangul && hasAccent(event.key),
+            isAccented: !hangul && (russian ? russian !== letter : hasAccent(event.key)),
           },
           event.timeStamp,
         )
@@ -187,39 +200,43 @@ const Keyboard = forwardRef<KeyboardRef, KeyboardProps>(
       return () => window.removeEventListener('keydown', onKeyDown)
     }, [])
 
-    const { unit, rowHeight, keys } = layout
+    const { unit, rowHeight, keys, rows } = layout
     return (
       <section
         ref={areaRef}
         aria-label={t('phone.keyboard')}
         className={`${style.keyboard} ${unit > MAX_COVERED_UNIT ? style.largeKeys : ''}`}
       >
-        <div ref={padRef} className="relative" style={{ height: rowHeight * ROWS.length }}>
-          {LETTERS.map((letter) => {
-            const label = (letter === nextKey && nextLabel) || (labels?.[letter] ?? letter)
-            return (
-              <div
-                key={letter}
-                role="button"
-                aria-label={label}
-                data-next={letter === nextKey || undefined}
-                data-twice={letter === nextKey ? twice : undefined}
-                className={style.key}
-                style={{ left: keys[letter].x - unit / 2, top: keys[letter].y - rowHeight / 2, width: unit, height: rowHeight }}
-                onClick={({ timeStamp }) => {
-                  if (performance.now() - lastTouchRef.current < CLICK_TIME) return
-                  handlersRef.current.onTouch(timeStamp)
-                  handlersRef.current.onPress({ letter, key: letter, isFacing: false, isRescued: false }, timeStamp)
-                  handlersRef.current.onRelease()
-                }}
-              >
-                <span className={style.cap}>{label}</span>
-                <span className={style.bubble} aria-hidden="true">
-                  {label}
-                </span>
-              </div>
-            )
-          })}
+        <div ref={padRef} className="relative" style={{ height: rowHeight * ROW_COUNT }}>
+          {rows
+            .join('')
+            .split('')
+            .map((letter) => {
+              const label = (letter === nextKey && nextLabel) || (labels?.[letter] ?? letter)
+              return (
+                <div
+                  key={letter}
+                  role="button"
+                  aria-label={label}
+                  data-next={letter === nextKey || undefined}
+                  data-edge={getEdge(rows, letter)}
+                  data-twice={letter === nextKey ? twice : undefined}
+                  className={style.key}
+                  style={{ left: keys[letter].x - unit / 2, top: keys[letter].y - rowHeight / 2, width: unit, height: rowHeight }}
+                  onClick={({ timeStamp }) => {
+                    if (performance.now() - lastTouchRef.current < CLICK_TIME) return
+                    handlersRef.current.onTouch(timeStamp)
+                    handlersRef.current.onPress({ letter, key: letter, isFacing: false, isRescued: false }, timeStamp)
+                    handlersRef.current.onRelease()
+                  }}
+                >
+                  <span className={style.cap}>{label}</span>
+                  <span className={style.bubble} aria-hidden="true">
+                    {label}
+                  </span>
+                </div>
+              )
+            })}
         </div>
       </section>
     )
