@@ -583,3 +583,17 @@ test('a few words a week on a phone do not hide the speed on the computer', asyn
   await expect(page.getByRole('heading', { name: '最近的速度是 20 WPM' })).toBeVisible()
   await expect(page.getByText('只算在电脑上打的。')).toBeVisible()
 })
+
+for (const width of [320, 390]) {
+  test(`six volumes are in two lines of three on a screen of ${width}`, async ({ page }) => {
+    await emulatePhone(page)
+    await page.setViewportSize({ width, height: 664 })
+    await page.goto('/gallery?language=ko')
+    const volumes = page.getByRole('group', { name: '延世韩国语' }).getByRole('button')
+    await expect(volumes).toHaveCount(6)
+    const tops = await volumes.evaluateAll((all) => all.map((it) => Math.round(it.getBoundingClientRect().top)))
+    expect(tops.slice(0, 3)).toEqual(Array(3).fill(tops[0]))
+    expect(tops.slice(3)).toEqual(Array(3).fill(tops[3]))
+    expect(tops[3]).toBeGreaterThan(tops[0])
+  })
+}

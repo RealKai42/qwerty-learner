@@ -20,6 +20,17 @@ type DictionarySetRowProps = {
 const getWidth = (name: string) =>
   Array.from(name).reduce((sum, char) => sum + (char > '\u2e7f' ? 14.5 : /[A-Z&mw]/.test(char) ? 11 : 8), 12)
 const CHECK_WIDTH = 18
+const GAP = 8
+
+/** As many columns as have room. Six volumes are in one line, or in two of three, but not five and a lone one. */
+function getPhoneColumns(count: number, minWidth: number) {
+  // Three of these have room on every phone.
+  const isInHalves = count === 6 && minWidth <= 88
+  const third = `calc((100% - ${2 * GAP}px) / 3 - 1px)`
+  // Below the width of six, the middle one is far too large, and above it negative.
+  const width = isInHalves ? `clamp(${minWidth}px, (${6 * minWidth + 5 * GAP}px - 100%) * 999, ${third})` : `${minWidth}px`
+  return `repeat(auto-fill, minmax(${width}, 1fr))`
+}
 
 /** The volumes of a set. They take one stop of the Tab key, and the arrow keys move between them. */
 export default function DictionarySetRow({ set, practices, currentDictId, onOpen }: DictionarySetRowProps) {
@@ -59,7 +70,7 @@ export default function DictionarySetRow({ set, practices, currentDictId, onOpen
         aria-labelledby={headingId}
         onKeyDown={onKeyDown}
         // On a phone, there is no pointer that shows the rest of a name.
-        style={isPhone ? { gridTemplateColumns: `repeat(auto-fill, minmax(${minWidth}px, 1fr))` } : undefined}
+        style={isPhone ? { gridTemplateColumns: getPhoneColumns(set.volumes.length, minWidth) } : undefined}
         className="grid grid-cols-5 gap-2 sm:grid-cols-6 md:grid-cols-7 lg:grid-cols-8 [&:lang(en)]:grid-cols-4 lg:[&:lang(en)]:grid-cols-6"
       >
         {set.volumes.map(([id, name], index) => {
