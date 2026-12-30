@@ -2,8 +2,8 @@
   {
     "name": "abandon",
     "trans": [
-      "n. 放任；狂热",
-      "vt. 遗弃；放弃"
+      "vt. 遗弃；放弃",
+      "n. 放任；狂热"
     ],
     "usphone": "əˈbændən",
     "ukphone": "əˈbændən"
@@ -142,8 +142,8 @@
   {
     "name": "absolute",
     "trans": [
-      "n. 绝对；绝对事物",
-      "adj. 绝对的；完全的；专制的"
+      "adj. 绝对的；完全的；专制的",
+      "n. 绝对；绝对事物"
     ],
     "usphone": "ˈæbsəluːt",
     "ukphone": "ˈæbsəluːt"
@@ -191,8 +191,8 @@
   {
     "name": "absurd",
     "trans": [
-      "n. 荒诞；荒诞作品",
-      "adj. 荒谬的；可笑的"
+      "adj. 荒谬的；可笑的",
+      "n. 荒诞；荒诞作品"
     ],
     "usphone": "əbˈsɜːrd",
     "ukphone": "əbˈsɜːd"
@@ -746,8 +746,8 @@
   {
     "name": "aggregate",
     "trans": [
-      "n. 合计；集合体；总计",
       "adj. 聚合的；集合的；合计的",
+      "n. 合计；集合体；总计",
       "vt. 集合；聚集；合计",
       "vi. 集合；聚集；合计"
     ],
@@ -2026,8 +2026,8 @@
   {
     "name": "auditory",
     "trans": [
-      "n. 听众；礼堂",
-      "adj. 听觉的；耳朵的"
+      "adj. 听觉的；耳朵的",
+      "n. 听众；礼堂"
     ],
     "usphone": "ˈɔːdətɔːri",
     "ukphone": "ˈɔːdətri"
@@ -2118,8 +2118,8 @@
   {
     "name": "auxiliary",
     "trans": [
-      "n. 助动词；辅助者，辅助物；附属机构",
-      "adj. 辅助的；副的；附加的"
+      "adj. 辅助的；副的；附加的",
+      "n. 助动词；辅助者，辅助物；附属机构"
     ],
     "usphone": "ɔːɡˈzɪliəri",
     "ukphone": "ɔːɡˈzɪliəri"
@@ -2321,8 +2321,8 @@
   {
     "name": "bankrupt",
     "trans": [
-      "n. [经] 破产者",
       "adj. 破产的",
+      "n. [经] 破产者",
       "vt. 使破产"
     ],
     "usphone": "ˈbæŋkrʌpt",
@@ -3510,8 +3510,8 @@
   {
     "name": "calm",
     "trans": [
-      "n. 风平浪静",
       "adj. 静的，平静的；沉着的",
+      "n. 风平浪静",
       "vt. 使平静；使镇定",
       "vi. 平静下来；镇定下来"
     ],
@@ -4950,8 +4950,8 @@
   {
     "name": "comprehensive",
     "trans": [
-      "n. 综合学校；专业综合测验",
-      "adj. 综合的；广泛的；有理解力的"
+      "adj. 综合的；广泛的；有理解力的",
+      "n. 综合学校；专业综合测验"
     ],
     "usphone": "ˌkɑːmprɪˈhensɪv",
     "ukphone": "ˌkɒmprɪˈhensɪv"
@@ -5157,8 +5157,8 @@
   {
     "name": "concurrent",
     "trans": [
-      "n. [数] 共点；同时发生的事件",
-      "adj. 并发的；一致的；同时发生的"
+      "adj. 同时发生的；并发的；一致的",
+      "n. [数] 共点；同时发生的事件"
     ],
     "usphone": "kənˈkɜːrənt",
     "ukphone": "kənˈkʌrənt"
@@ -5258,8 +5258,8 @@
   {
     "name": "confine",
     "trans": [
-      "n. 界限，边界；约束；限制",
-      "vt. 限制；禁闭"
+      "vt. 限制；禁闭",
+      "n. 界限，边界；约束；限制"
     ],
     "usphone": "kənˈfaɪn",
     "ukphone": "kənˈfaɪn"
@@ -6570,8 +6570,8 @@
   {
     "name": "crude",
     "trans": [
-      "n. 原油；天然的物质",
-      "adj. 粗糙的；天然的，未加工的；粗鲁的"
+      "adj. 粗糙的；天然的，未加工的；粗鲁的",
+      "n. 原油；天然的物质"
     ],
     "usphone": "kruːd",
     "ukphone": "kruːd"
@@ -6681,8 +6681,8 @@
   {
     "name": "cunning",
     "trans": [
-      "n. 狡猾",
-      "adj. 狡猾的；巧妙的；可爱的"
+      "adj. 狡猾的；巧妙的；可爱的",
+      "n. 狡猾"
     ],
     "usphone": "ˈkʌnɪŋ",
     "ukphone": "ˈkʌnɪŋ"
@@ -6830,8 +6830,8 @@
   {
     "name": "damp",
     "trans": [
-      "n. 潮湿，湿气",
       "adj. 潮湿的",
+      "n. 潮湿，湿气",
       "vt. 使潮湿；使阻尼；使沮丧，抑制",
       "vi. 减幅，阻尼；变潮湿"
     ],
@@ -7462,9 +7462,9 @@
   {
     "name": "degenerate",
     "trans": [
+      "vi. 退化；堕落",
       "n. 堕落的人",
       "adj. 退化的；堕落的",
-      "vi. 退化；堕落",
       "vt. 使退化；恶化"
     ],
     "usphone": "dɪˈdʒenəreɪt",
@@ -8961,8 +8961,8 @@
   {
     "name": "dispose",
     "trans": [
-      "n. 处置；性情",
       "vi. 处理；安排；（能够）决定",
+      "n. 处置；性情",
       "vt. 处理；处置；安排"
     ],
     "usphone": "dɪˈspoʊz",
@@ -9221,8 +9221,8 @@
   {
     "name": "diverge",
     "trans": [
-      "vt. 使偏离；使分叉",
-      "vi. 分歧；偏离；分叉；离题"
+      "vi. 分歧；偏离；分叉；离题",
+      "vt. 使偏离；使分叉"
     ],
     "usphone": "daɪˈvɜːrdʒ",
     "ukphone": "daɪˈvɜːdʒ"
@@ -9524,8 +9524,8 @@
   {
     "name": "dual",
     "trans": [
-      "n. 双数；双数词",
-      "adj. 双的；双重的"
+      "adj. 双的；双重的",
+      "n. 双数；双数词"
     ],
     "usphone": "ˈduːəl",
     "ukphone": "ˈdjuːəl"
@@ -9575,8 +9575,8 @@
   {
     "name": "durable",
     "trans": [
-      "n. 耐用品",
-      "adj. 耐用的，持久的"
+      "adj. 耐用的，持久的",
+      "n. 耐用品"
     ],
     "usphone": "ˈdʊrəbl",
     "ukphone": "ˈdjʊərəb(ə)l"
@@ -9610,8 +9610,8 @@
   {
     "name": "earnest",
     "trans": [
-      "n. 认真；定金；诚挚",
-      "adj. 认真的，热心的；重要的"
+      "adj. 认真的，热心的；重要的",
+      "n. 认真；定金；诚挚"
     ],
     "usphone": "ˈɜːrnɪst",
     "ukphone": "ˈɜːnɪst"
@@ -9636,8 +9636,8 @@
   {
     "name": "eccentric",
     "trans": [
-      "n. 古怪的人",
-      "adj. 古怪的，反常的"
+      "adj. 古怪的，反常的",
+      "n. 古怪的人"
     ],
     "usphone": "ɪkˈsentrɪk",
     "ukphone": "ɪkˈsentrɪk"
@@ -9718,8 +9718,8 @@
   {
     "name": "edible",
     "trans": [
-      "n. 食品；食物",
-      "adj. 可食用的"
+      "adj. 可食用的",
+      "n. 食品；食物"
     ],
     "usphone": "ˈedəbl",
     "ukphone": "ˈedəb(ə)l"
@@ -9887,8 +9887,8 @@
   {
     "name": "elated",
     "trans": [
-      "v. 使兴奋（elate的过去式和过去分词）",
-      "adj. 兴高采烈的；得意洋洋的"
+      "adj. 兴高采烈的；得意洋洋的",
+      "v. 使兴奋（elate的过去式和过去分词）"
     ],
     "usphone": "ɪˈleɪtɪd",
     "ukphone": "ɪˈleɪtɪd"
@@ -9928,8 +9928,8 @@
   {
     "name": "eligible",
     "trans": [
-      "n. 合格者；适任者；有资格者",
-      "adj. 合格的，合适的；符合条件的；有资格当选的"
+      "adj. 合格的，合适的；符合条件的；有资格当选的",
+      "n. 合格者；适任者；有资格者"
     ],
     "usphone": "ˈelɪdʒəbl",
     "ukphone": "ˈelɪdʒəb(ə)l"
@@ -10899,8 +10899,8 @@
   {
     "name": "ethical",
     "trans": [
-      "n. 处方药",
-      "adj. 伦理的；道德的；凭处方出售的"
+      "adj. 伦理的；道德的；凭处方出售的",
+      "n. 处方药"
     ],
     "usphone": "ˈeθɪkl",
     "ukphone": "ˈeθɪk(ə)l"
@@ -11463,8 +11463,8 @@
   {
     "name": "external",
     "trans": [
-      "n. 外部；外观；外面",
-      "adj. 外部的；表面的；[药] 外用的；外国的；外面的"
+      "adj. 外部的；表面的；[药] 外用的；外国的；外面的",
+      "n. 外部；外观；外面"
     ],
     "usphone": "ɪkˈstɜːrnl",
     "ukphone": "ɪkˈstɜːn(ə)l"
@@ -11678,8 +11678,8 @@
   {
     "name": "faint",
     "trans": [
-      "n. [中医] 昏厥，昏倒",
       "adj. 模糊的；头晕的；虚弱的；衰弱的",
+      "n. [中医] 昏厥，昏倒",
       "vi. 昏倒；变得微弱；变得没气力"
     ],
     "usphone": "feɪnt",
@@ -12641,8 +12641,8 @@
   {
     "name": "foul",
     "trans": [
+      "adj. 难闻的，污秽的；犯规的；邪恶的；淤塞的",
       "n. 犯规；缠绕",
-      "adj. 犯规的；邪恶的；污秽的；淤塞的",
       "vt. 犯规；弄脏；淤塞；缠住，妨害",
       "adv. 违反规则地，不正当地",
       "vi. 犯规；腐烂；缠结"
@@ -13665,8 +13665,8 @@
   {
     "name": "groundbreaking",
     "trans": [
-      "n. 动工",
-      "adj. 开创性的"
+      "adj. 开创性的",
+      "n. 动工"
     ],
     "usphone": "ˈɡraʊndbreɪkɪŋ",
     "ukphone": "ˈɡraʊndbreɪkɪŋ"
@@ -14149,8 +14149,8 @@
   {
     "name": "hostile",
     "trans": [
-      "n. 敌对",
-      "adj. 敌对的，敌方的；怀敌意的"
+      "adj. 敌对的，敌方的；怀敌意的",
+      "n. 敌对"
     ],
     "usphone": "ˈhɑːstl",
     "ukphone": "ˈhɒstaɪl"
@@ -14325,8 +14325,8 @@
   {
     "name": "identical",
     "trans": [
-      "n. 完全相同的事物",
-      "adj. 同一的；完全相同的"
+      "adj. 完全相同的；同一的",
+      "n. 完全相同的事物"
     ],
     "usphone": "aɪˈdentɪk(ə)l",
     "ukphone": "aɪˈdentɪk(ə)l"
@@ -14631,7 +14631,7 @@
   {
     "name": "impatient",
     "trans": [
-      "adj. 焦躁的；不耐心的"
+      "adj. 不耐烦的；焦躁的"
     ],
     "usphone": "ɪmˈpeɪʃnt",
     "ukphone": "ɪmˈpeɪʃ(ə)nt"
@@ -14672,8 +14672,8 @@
   {
     "name": "imperative",
     "trans": [
-      "n. 必要的事；命令；需要；规则；[语]祈使语气",
-      "adj. 必要的，不可避免的；紧急的；命令的，专横的；势在必行的；[语]祈使的"
+      "adj. 必要的，不可避免的；紧急的；命令的，专横的；势在必行的；[语]祈使的",
+      "n. 必要的事；命令；需要；规则；[语]祈使语气"
     ],
     "usphone": "ɪmˈperətɪv",
     "ukphone": "ɪmˈperətɪv"
@@ -14836,9 +14836,9 @@
   {
     "name": "impress",
     "trans": [
+      "vt. 给予某人深刻印象；盖印；强征；传送",
       "n. 印象，印记；特征，痕迹",
-      "vi. 给人印象",
-      "vt. 盖印；强征；传送；给予某人深刻印象"
+      "vi. 给人印象"
     ],
     "usphone": "ɪmˈpres",
     "ukphone": "ɪmˈpres"
@@ -14862,8 +14862,8 @@
   {
     "name": "impromptu",
     "trans": [
-      "n. 即兴曲；即席演出",
       "adj. 即席的",
+      "n. 即兴曲；即席演出",
       "adv. 即席地"
     ],
     "usphone": "ɪmˈprɑːmptuː",
@@ -15406,8 +15406,8 @@
   {
     "name": "indispensable",
     "trans": [
-      "n. 不可缺少之物；必不可少的人",
-      "adj. 不可缺少的；绝对必要的；责无旁贷的"
+      "adj. 不可缺少的；绝对必要的；责无旁贷的",
+      "n. 不可缺少之物；必不可少的人"
     ],
     "usphone": "ˌɪndɪˈspensəbl",
     "ukphone": "ˌɪndɪˈspensəbl"
@@ -15900,8 +15900,8 @@
   {
     "name": "inseparable",
     "trans": [
-      "n. 不可分离的事物；形影不离的朋友",
-      "adj. [数] 不可分割的；不能分离的"
+      "adj. [数] 不可分割的；不能分离的",
+      "n. 不可分离的事物；形影不离的朋友"
     ],
     "usphone": "ɪnˈseprəbl",
     "ukphone": "ɪnˈseprəbl"
@@ -16115,10 +16115,10 @@
   {
     "name": "integrate",
     "trans": [
+      "vt. 使…完整；使…成整体；求…的积分；表示…的总和",
       "n. 一体化；集成体",
       "adj. 整合的；完全的",
-      "vi. 求积分；取消隔离；成为一体",
-      "vt. 使…完整；使…成整体；求…的积分；表示…的总和"
+      "vi. 求积分；取消隔离；成为一体"
     ],
     "usphone": "ˈɪntɪɡreɪt",
     "ukphone": "ˈɪntɪɡreɪt"
@@ -16379,8 +16379,8 @@
   {
     "name": "irrational",
     "trans": [
-      "n. [数] 无理数",
-      "adj. 不合理的；无理性的；荒谬的"
+      "adj. 不合理的；无理性的；荒谬的",
+      "n. [数] 无理数"
     ],
     "usphone": "ɪˈræʃənl",
     "ukphone": "ɪˈræʃən(ə)l"
@@ -16461,8 +16461,8 @@
   {
     "name": "isolate",
     "trans": [
-      "n. [生物] 隔离种群",
       "vt. 使隔离；使孤立；使绝缘",
+      "n. [生物] 隔离种群",
       "adj. 隔离的；孤立的",
       "vi. 隔离；孤立"
     ],
@@ -19572,8 +19572,8 @@
   {
     "name": "paramount",
     "trans": [
-      "n. 最高统治者",
-      "adj. 最重要的，主要的；至高无上的"
+      "adj. 最重要的，主要的；至高无上的",
+      "n. 最高统治者"
     ],
     "usphone": "ˈpærəmaʊnt",
     "ukphone": "ˈpærəmaʊnt"
@@ -20069,8 +20069,8 @@
   {
     "name": "perpendicular",
     "trans": [
-      "n. 垂线；垂直的位置",
-      "adj. 垂直的，正交的；直立的；陡峭的"
+      "adj. 垂直的，正交的；直立的；陡峭的",
+      "n. 垂线；垂直的位置"
     ],
     "usphone": "ˌpɜːrpənˈdɪkjələr",
     "ukphone": "ˌpɜːpənˈdɪkjələ(r)"
@@ -20427,8 +20427,8 @@
   {
     "name": "pivotal",
     "trans": [
-      "n. 关键事物；中心事物",
-      "adj. 关键的；中枢的；枢轴的"
+      "adj. 关键的；中枢的；枢轴的",
+      "n. 关键事物；中心事物"
     ],
     "usphone": "ˈpɪvətl",
     "ukphone": "ˈpɪvət(ə)l"
@@ -20634,8 +20634,8 @@
   {
     "name": "polar",
     "trans": [
-      "n. 极面；极线",
-      "adj. 极地的；两极的；正好相反的"
+      "adj. 极地的；两极的；正好相反的",
+      "n. 极面；极线"
     ],
     "usphone": "ˈpoʊlər",
     "ukphone": "ˈpəʊlə(r)"
@@ -20721,8 +20721,8 @@
   {
     "name": "portable",
     "trans": [
-      "n. 手提式打字机",
-      "adj. 手提的，便携式的；轻便的"
+      "adj. 手提的，便携式的；轻便的",
+      "n. 手提式打字机"
     ],
     "usphone": "ˈpɔːrtəbl",
     "ukphone": "ˈpɔːtəb(ə)l"
@@ -21095,8 +21095,8 @@
   {
     "name": "premature",
     "trans": [
-      "n. 早产儿；过早发生的事物",
-      "adj. 早产的；不成熟的；比预期早的"
+      "adj. 过早的，比预期早的；早产的；不成熟的",
+      "n. 早产儿；过早发生的事物"
     ],
     "usphone": "ˌpriːməˈtʃʊr",
     "ukphone": "ˈpremətʃə(r)"
@@ -21327,8 +21327,8 @@
   {
     "name": "primitive",
     "trans": [
-      "n. 原始人",
-      "adj. 原始的，远古的；简单的，粗糙的"
+      "adj. 原始的，远古的；简单的，粗糙的",
+      "n. 原始人"
     ],
     "usphone": "ˈprɪmətɪv",
     "ukphone": "ˈprɪmətɪv"
@@ -22276,8 +22276,8 @@
   {
     "name": "random",
     "trans": [
-      "n. 随意",
       "adj. [数] 随机的；任意的；胡乱的",
+      "n. 随意",
       "adv. 胡乱地"
     ],
     "usphone": "ˈrændəm",
@@ -23044,8 +23044,8 @@
   {
     "name": "reinforce",
     "trans": [
-      "n. 加强；加固物；加固材料",
       "vt. 加强，加固；强化；补充",
+      "n. 加强；加固物；加固材料",
       "vi. 求援；得到增援；给予更多的支持"
     ],
     "usphone": "ˌriːɪnˈfɔːrs",
@@ -23115,8 +23115,8 @@
   {
     "name": "reliable",
     "trans": [
-      "n. 可靠的人",
-      "adj. 可靠的；可信赖的"
+      "adj. 可靠的；可信赖的",
+      "n. 可靠的人"
     ],
     "usphone": "rɪˈlaɪəbl",
     "ukphone": "rɪˈlaɪəb(ə)l"
@@ -23258,8 +23258,8 @@
   {
     "name": "remote",
     "trans": [
-      "n. 远程",
-      "adj. 遥远的；偏僻的；疏远的"
+      "adj. 遥远的；偏僻的；疏远的",
+      "n. 远程"
     ],
     "usphone": "rɪˈmoʊt",
     "ukphone": "rɪˈməʊt"
@@ -23676,8 +23676,8 @@
   {
     "name": "residual",
     "trans": [
-      "n. 剩余；残渣",
-      "adj. 剩余的；残留的"
+      "adj. 剩余的；残留的",
+      "n. 剩余；残渣"
     ],
     "usphone": "rɪˈzɪdʒuəl",
     "ukphone": "rɪˈzɪdjuəl"
@@ -23713,8 +23713,8 @@
   {
     "name": "resistant",
     "trans": [
-      "n. 抵抗者",
-      "adj. 抵抗的，反抗的；顽固的"
+      "adj. 抵抗的，反抗的；顽固的",
+      "n. 抵抗者"
     ],
     "usphone": "rɪˈzɪstənt",
     "ukphone": "rɪˈzɪstənt"
@@ -23772,8 +23772,8 @@
   {
     "name": "respond",
     "trans": [
-      "n. 应答；唱和",
       "vi. 回答；作出反应；承担责任",
+      "n. 应答；唱和",
       "vt. 以…回答"
     ],
     "usphone": "rɪˈspɑːnd",
@@ -23840,8 +23840,8 @@
   {
     "name": "restricted",
     "trans": [
-      "v. 限制（restrict的过去式和过去分词）",
-      "adj. 受限制的；保密的"
+      "adj. 受限制的；保密的",
+      "v. 限制（restrict的过去式和过去分词）"
     ],
     "usphone": "rɪˈstrɪktɪd",
     "ukphone": "rɪˈstrɪktɪd"
@@ -24044,8 +24044,8 @@
   {
     "name": "reveal",
     "trans": [
-      "n. 揭露；暴露；门侧，窗侧",
-      "vt. 显示；透露；揭露；泄露"
+      "vt. 显示；透露；揭露；泄露",
+      "n. 揭露；暴露；门侧，窗侧"
     ],
     "usphone": "rɪˈviːl",
     "ukphone": "rɪˈviːl"
@@ -25180,8 +25180,8 @@
   {
     "name": "simultaneous",
     "trans": [
-      "n. 同时译员",
-      "adj. 同时的；联立的；同时发生的"
+      "adj. 同时的；同时发生的；联立的",
+      "n. 同时译员"
     ],
     "usphone": "ˌsaɪmlˈteɪniəs",
     "ukphone": "ˌsɪm(ə)lˈteɪniəs"
@@ -25624,9 +25624,9 @@
   {
     "name": "spare",
     "trans": [
+      "adj. 多余的；瘦的；少量的",
       "n. 剩余；备用零件",
       "vt. 节约，吝惜；饶恕；分出，分让",
-      "adj. 多余的；瘦的；少量的",
       "vi. 饶恕，宽恕；节约"
     ],
     "usphone": "sper",
@@ -25863,8 +25863,8 @@
   {
     "name": "sour",
     "trans": [
-      "n. 酸味；苦事",
       "adj. 酸的；发酵的；刺耳的；酸臭的；讨厌的",
+      "n. 酸味；苦事",
       "vt. 使变酸；使失望",
       "vi. 发酵；变酸；厌烦"
     ],
@@ -26096,8 +26096,8 @@
   {
     "name": "static",
     "trans": [
-      "n. 静电；静电干扰",
-      "adj. 静态的；静电的；静力的"
+      "adj. 静态的；静电的；静力的",
+      "n. 静电；静电干扰"
     ],
     "usphone": "ˈstætɪk",
     "ukphone": "ˈstætɪk"
@@ -26105,8 +26105,8 @@
   {
     "name": "stationary",
     "trans": [
-      "n. 不动的人；驻军",
-      "adj. 固定的；静止的；定居的；常备军的"
+      "adj. 静止的；固定的；定居的；常备军的",
+      "n. 不动的人；驻军"
     ],
     "usphone": "ˈsteɪʃəneri",
     "ukphone": "ˈsteɪʃənri"
@@ -26466,8 +26466,8 @@
   {
     "name": "subconscious",
     "trans": [
-      "n. 潜在意识；下意识心理活动",
-      "adj. 潜意识的；下意识的"
+      "adj. 潜意识的；下意识的",
+      "n. 潜在意识；下意识心理活动"
     ],
     "usphone": "ˌsʌbˈkɑːnʃəs",
     "ukphone": "ˌsʌbˈkɒnʃəs"
@@ -26945,8 +26945,8 @@
   {
     "name": "supreme",
     "trans": [
-      "n. 至高；霸权",
-      "adj. 最高的；至高的；最重要的"
+      "adj. 最高的；至高的；最重要的",
+      "n. 至高；霸权"
     ],
     "usphone": "suːˈpriːm",
     "ukphone": "suːˈpriːm"
@@ -27404,8 +27404,8 @@
   {
     "name": "tangible",
     "trans": [
-      "n. 有形资产",
-      "adj. 有形的；切实的；可触摸的"
+      "adj. 有形的；切实的；可触摸的",
+      "n. 有形资产"
     ],
     "usphone": "ˈtændʒəbl",
     "ukphone": "ˈtændʒəb(ə)l"
@@ -27785,8 +27785,8 @@
   {
     "name": "therapeutic",
     "trans": [
-      "n. 治疗剂；治疗学家",
-      "adj. 治疗的；治疗学的；有益于健康的"
+      "adj. 治疗的；治疗学的；有益于健康的",
+      "n. 治疗剂；治疗学家"
     ],
     "usphone": "ˌθerəˈpjuːtɪk",
     "ukphone": "ˌθerəˈpjuːtɪk"
@@ -28163,8 +28163,8 @@
   {
     "name": "transient",
     "trans": [
-      "n. 瞬变现象；过往旅客；候鸟",
-      "adj. 短暂的；路过的"
+      "adj. 短暂的；路过的",
+      "n. 瞬变现象；过往旅客；候鸟"
     ],
     "usphone": "ˈtrænʃnt",
     "ukphone": "ˈtrænziənt"
@@ -28592,8 +28592,8 @@
   {
     "name": "ultimate",
     "trans": [
-      "n. 终极；根本；基本原则",
-      "adj. 最终的；极限的；根本的"
+      "adj. 最终的；极限的；根本的",
+      "n. 终极；根本；基本原则"
     ],
     "usphone": "ˈʌltɪmət",
     "ukphone": "ˈʌltɪmət"
@@ -28990,8 +28990,8 @@
   {
     "name": "unruffled",
     "trans": [
-      "v. 使平整；变得平静（unruffle的过去分词）",
-      "adj. 平静的；不骚动的；镇定的"
+      "adj. 平静的；不骚动的；镇定的",
+      "v. 使平整；变得平静（unruffle的过去分词）"
     ],
     "usphone": "ʌnˈrʌfld",
     "ukphone": "ʌnˈrʌfld"
@@ -29209,8 +29209,8 @@
   {
     "name": "upright",
     "trans": [
-      "n. 垂直；竖立",
-      "adj. 正直的，诚实的；垂直的，直立的；笔直的；合乎正道的"
+      "adj. 垂直的，直立的；笔直的；正直的，诚实的；合乎正道的",
+      "n. 垂直；竖立"
     ],
     "usphone": "ˈʌpraɪt",
     "ukphone": "ˈʌpraɪt"
@@ -29392,8 +29392,8 @@
   {
     "name": "valiant",
     "trans": [
-      "n. 勇士；勇敢的人",
-      "adj. 英勇的，勇敢的"
+      "adj. 英勇的，勇敢的",
+      "n. 勇士；勇敢的人"
     ],
     "usphone": "ˈvæliənt",
     "ukphone": "ˈvæliənt"
@@ -29425,8 +29425,8 @@
   {
     "name": "valuable",
     "trans": [
-      "n. 贵重物品",
-      "adj. 有价值的；贵重的；可估价的"
+      "adj. 有价值的；贵重的；可估价的",
+      "n. 贵重物品"
     ],
     "usphone": "ˈvæljuəbl",
     "ukphone": "ˈvæljuəbl"
@@ -29608,8 +29608,8 @@
   {
     "name": "vertical",
     "trans": [
-      "n. 垂直线，垂直面",
-      "adj. 垂直的，直立的；[解剖] 头顶的，顶点的"
+      "adj. 垂直的，直立的；[解剖] 头顶的，顶点的",
+      "n. 垂直线，垂直面"
     ],
     "usphone": "ˈvɜːrtɪkl",
     "ukphone": "ˈvɜːtɪk(ə)l"
@@ -29823,8 +29823,8 @@
   {
     "name": "visible",
     "trans": [
-      "n. 可见物；进出口贸易中的有形项目",
-      "adj. 明显的；看得见的；现有的；可得到的"
+      "adj. 看得见的；明显的；现有的；可得到的",
+      "n. 可见物；进出口贸易中的有形项目"
     ],
     "usphone": "ˈvɪzəb(ə)l",
     "ukphone": "ˈvɪzəb(ə)l"
@@ -29884,8 +29884,8 @@
   {
     "name": "void",
     "trans": [
+      "adj. 无效的；空的；无人的",
       "n. 空虚；空间；空隙",
-      "adj. 空的；无效的；无人的",
       "vt. 使无效；排放"
     ],
     "usphone": "vɔɪd",

@@ -388,8 +388,8 @@
   {
     "name": "respectable",
     "trans": [
-      "n. 可敬的人",
-      "adj. 值得尊敬的；人格高尚的；相当数量的"
+      "adj. 值得尊敬的；人格高尚的；相当数量的",
+      "n. 可敬的人"
     ],
     "usphone": "rɪˈspektəbl",
     "ukphone": "rɪˈspektəbl"
@@ -936,7 +936,7 @@
   {
     "name": "cab",
     "trans": [
-      "n. 驾驶室；出租汽车；出租马车",
+      "n. 出租汽车；驾驶室；出租马车",
       "vi. 乘出租马车（或汽车）"
     ],
     "usphone": "kæb",
@@ -1091,7 +1091,7 @@
   {
     "name": "neighborhood",
     "trans": [
-      "n. 附近；街坊；接近；街区"
+      "n. 街区；街坊；附近；接近"
     ],
     "usphone": "ˈneɪbərhʊd",
     "ukphone": "ˈneɪbəhʊd"
@@ -1247,8 +1247,8 @@
   {
     "name": "absolute",
     "trans": [
-      "n. 绝对；绝对事物",
-      "adj. 绝对的；完全的；专制的"
+      "adj. 绝对的；完全的；专制的",
+      "n. 绝对；绝对事物"
     ],
     "usphone": "ˈæbsəluːt",
     "ukphone": "ˈæbsəluːt"
@@ -1982,8 +1982,8 @@
   {
     "name": "informed",
     "trans": [
-      "v. 通知；使了解；提供资料（inform的过去分词）",
-      "adj. 消息灵通的；见多识广的"
+      "adj. 消息灵通的；见多识广的",
+      "v. 通知；使了解；提供资料（inform的过去分词）"
     ],
     "usphone": "ɪnˈfɔːrmd",
     "ukphone": "ɪnˈfɔːmd"
@@ -2512,8 +2512,8 @@
   {
     "name": "gradual",
     "trans": [
-      "n. 弥撒升阶圣歌集",
-      "adj. 逐渐的；平缓的"
+      "adj. 逐渐的；平缓的",
+      "n. 弥撒升阶圣歌集"
     ],
     "usphone": "ˈɡrædʒuəl",
     "ukphone": "ˈɡrædʒuəl"
@@ -2549,8 +2549,8 @@
   {
     "name": "random",
     "trans": [
-      "n. 随意",
       "adj. 随机的；任意的；胡乱的",
+      "n. 随意",
       "adv. 胡乱地"
     ],
     "usphone": "ˈrændəm",
@@ -2778,8 +2778,8 @@
   {
     "name": "weekly",
     "trans": [
-      "n. 周刊",
       "adj. 每周的；周刊的；一周一次的",
+      "n. 周刊",
       "adv. 每周一次；逐周"
     ],
     "usphone": "ˈwiːkli",
@@ -2951,12 +2951,12 @@
   {
     "name": "damn",
     "trans": [
+      "int. 讨厌",
       "n. 一点；诅咒",
       "vt. 谴责；罚…下地狱",
       "adj. 可恶的",
       "adv. 非常",
-      "vi. 谴责",
-      "int. 讨厌"
+      "vi. 谴责"
     ],
     "usphone": "dæm",
     "ukphone": "dæm"
@@ -3098,8 +3098,8 @@
   {
     "name": "abandon",
     "trans": [
-      "n. 放任；狂热",
-      "vt. 遗弃；放弃"
+      "vt. 遗弃；放弃",
+      "n. 放任；狂热"
     ],
     "usphone": "əˈbændən",
     "ukphone": "əˈbændən"
@@ -3323,8 +3323,8 @@
   {
     "name": "illegal",
     "trans": [
-      "n. 非法移民，非法劳工",
-      "adj. 非法的；违法的；违反规则的"
+      "adj. 非法的；违法的；违反规则的",
+      "n. 非法移民，非法劳工"
     ],
     "usphone": "ɪˈliːɡl",
     "ukphone": "ɪˈliːɡl"
@@ -3408,8 +3408,8 @@
   {
     "name": "temporary",
     "trans": [
-      "n. 临时工，临时雇员",
-      "adj. 暂时的，临时的"
+      "adj. 暂时的，临时的",
+      "n. 临时工，临时雇员"
     ],
     "usphone": "ˈtempəreri",
     "ukphone": "ˈtemprəri"
@@ -3574,9 +3574,9 @@
   {
     "name": "impress",
     "trans": [
+      "vt. 给予某人深刻印象；盖印；强征；传送",
       "n. 印象，印记；特征，痕迹",
-      "vi. 给人印象",
-      "vt. 盖印；强征；传送；给予某人深刻印象"
+      "vi. 给人印象"
     ],
     "usphone": "ɪmˈpres",
     "ukphone": "ɪmˈpres"
@@ -3875,8 +3875,8 @@
   {
     "name": "beloved",
     "trans": [
-      "n. 心爱的人；亲爱的教友",
-      "adj. 心爱的；挚爱的"
+      "adj. 心爱的；挚爱的",
+      "n. 心爱的人；亲爱的教友"
     ],
     "usphone": "bɪˈlʌvɪd",
     "ukphone": "bɪˈlʌvɪd"
@@ -4043,8 +4043,8 @@
   {
     "name": "bitter",
     "trans": [
-      "n. 苦味；苦啤酒",
       "adj. 苦的；痛苦的；尖刻的；充满仇恨的",
+      "n. 苦味；苦啤酒",
       "vt. 使变苦",
       "adv. 激烈地；严寒刺骨地"
     ],
@@ -4431,8 +4431,8 @@
   {
     "name": "reliable",
     "trans": [
-      "n. 可靠的人",
-      "adj. 可靠的；可信赖的"
+      "adj. 可靠的；可信赖的",
+      "n. 可靠的人"
     ],
     "usphone": "rɪˈlaɪəbl",
     "ukphone": "rɪˈlaɪəbl"
@@ -4736,8 +4736,8 @@
   {
     "name": "provocative",
     "trans": [
-      "n. 刺激物，挑拨物；兴奋剂",
-      "adj. 刺激的，挑拨的；气人的"
+      "adj. 刺激的，挑拨的；气人的",
+      "n. 刺激物，挑拨物；兴奋剂"
     ],
     "usphone": "prəˈvɑːkətɪv",
     "ukphone": "prəˈvɒkətɪv"
@@ -5119,7 +5119,7 @@
   {
     "name": "relief",
     "trans": [
-      "n. 救济；减轻，解除；安慰；浮雕"
+      "n. 减轻，解除；安慰；救济；浮雕"
     ],
     "usphone": "rɪˈliːf",
     "ukphone": "rɪˈliːf"
@@ -5252,8 +5252,8 @@
   {
     "name": "surround",
     "trans": [
-      "n. 围绕物",
       "vt. 围绕；包围",
+      "n. 围绕物",
       "adj. 环绕立体声的"
     ],
     "usphone": "səˈraʊnd",
@@ -5315,8 +5315,8 @@
   {
     "name": "reveal",
     "trans": [
-      "n. 揭露；暴露；门侧，窗侧",
-      "vt. 显示；透露；揭露；泄露"
+      "vt. 显示；透露；揭露；泄露",
+      "n. 揭露；暴露；门侧，窗侧"
     ],
     "usphone": "rɪˈviːl",
     "ukphone": "rɪˈviːl"
@@ -5349,8 +5349,8 @@
   {
     "name": "dominant",
     "trans": [
-      "n. 显性",
-      "adj. 显性的；占优势的；支配的，统治的"
+      "adj. 占优势的；支配的，统治的；显性的",
+      "n. 显性"
     ],
     "usphone": "ˈdɑːmɪnənt",
     "ukphone": "ˈdɒmɪnənt"
@@ -5423,8 +5423,8 @@
   {
     "name": "blank",
     "trans": [
-      "n. 空白；空虚；空白表格",
       "adj. 空白的；空虚的；单调的",
+      "n. 空白；空虚；空白表格",
       "vt. 使…无效；使…模糊；封锁",
       "vi. 消失；成为空白"
     ],
@@ -6496,8 +6496,8 @@
   {
     "name": "industrial",
     "trans": [
-      "n. 工业股票；工业工人",
-      "adj. 工业的，产业的；从事工业的；供工业用的"
+      "adj. 工业的，产业的；从事工业的；供工业用的",
+      "n. 工业股票；工业工人"
     ],
     "usphone": "ɪnˈdʌstriəl",
     "ukphone": "ɪnˈdʌstriəl"
@@ -6576,8 +6576,8 @@
   {
     "name": "portable",
     "trans": [
-      "n. 手提式打字机",
-      "adj. 手提的，便携式的；轻便的"
+      "adj. 手提的，便携式的；轻便的",
+      "n. 手提式打字机"
     ],
     "usphone": "ˈpɔːrtəbl",
     "ukphone": "ˈpɔːtəb(ə)l"
@@ -7139,8 +7139,8 @@
   {
     "name": "ultimate",
     "trans": [
-      "n. 终极；根本；基本原则",
-      "adj. 最终的；极限的；根本的"
+      "adj. 最终的；极限的；根本的",
+      "n. 终极；根本；基本原则"
     ],
     "usphone": "ˈʌltɪmət",
     "ukphone": "ˈʌltɪmət"

@@ -48320,6 +48320,21 @@
   "divine": [
     {
       "for": [
+        "to foretell (something), especially by the use of divination"
+      ],
+      "en": "The old woman claimed to divine the future.",
+      "zh": "那位老妇人自称能预知未来。",
+      "c": [
+        [
+          "divine the future",
+          "预知未来"
+        ]
+      ],
+      "k": "use",
+      "m": "更常作形容词：神的，神圣的。"
+    },
+    {
+      "for": [
         "神圣的，预言 (adj., vt.)"
       ],
       "en": "Many ancient cultures believed that the king had divine powers.",
@@ -93092,6 +93107,37 @@
   "long": [
     {
       "for": [
+        "adv. 长期地，长久地；vi. 渴望；adj. 长的；长时间的，长期的；n. 长时间， 长时期",
+        "adv. 长久地；adj. 长的；v. 渴望"
+      ],
+      "en": "How long will it take to get there?",
+      "zh": "到那儿需要多长时间？",
+      "tatoeba": {
+        "id": 50865,
+        "author": "CK",
+        "zhId": 528872,
+        "zhAuthor": "GlossaMatik",
+        "edited": true
+      },
+      "c": [
+        [
+          "for long",
+          "长时间"
+        ],
+        [
+          "as long as",
+          "只要"
+        ],
+        [
+          "in the long run",
+          "从长远来看"
+        ]
+      ],
+      "k": "use",
+      "m": "作动词意为“渴望”：long for / to do。"
+    },
+    {
+      "for": [
         "vi. 渴望【搭配】long for 渴望",
         "v. 渴望（for）"
       ],
@@ -134665,6 +134711,31 @@
     }
   ],
   "resolve": [
+    {
+      "for": [
+        "n. & v. 决心",
+        "n. 决心；v. 决定",
+        "n. 决心；v. 决心， 决定"
+      ],
+      "en": "The setback only strengthened her resolve.",
+      "zh": "这次挫折反而坚定了她的决心。",
+      "c": [
+        [
+          "strengthen one's resolve",
+          "坚定决心"
+        ],
+        [
+          "resolve a conflict",
+          "解决冲突"
+        ],
+        [
+          "resolve to do sth.",
+          "决心做某事"
+        ]
+      ],
+      "k": "use",
+      "m": "作名词指决心；作动词指解决或下决心。"
+    },
     {
       "for": [
         "v. 解决(问题/冲突)；解析(域名/依赖)；决定；n. 决心"
@@ -213128,6 +213199,38 @@
   "dry": [
     {
       "for": [
+        "To dry is to remove moisture or liquid from something, making it no longer wet.",
+        "v. 使…干；弄干；擦干 adj. 干的；干燥的"
+      ],
+      "en": "He dried himself with a towel.",
+      "zh": "他用毛巾把自己擦干。",
+      "form": "dried",
+      "tatoeba": {
+        "id": 291602,
+        "author": "CK",
+        "zhId": 6822542,
+        "zhAuthor": "basilhan",
+        "edited": true
+      },
+      "c": [
+        [
+          "run dry",
+          "干涸；耗尽"
+        ],
+        [
+          "dry season",
+          "旱季"
+        ],
+        [
+          "dry clean",
+          "干洗"
+        ]
+      ],
+      "k": "spell",
+      "m": "过去式 dried，y 变 i 再加 ed。"
+    },
+    {
+      "for": [
         "adj. 干的；干燥的",
         "adj. 干的；v. 使变干"
       ],
@@ -232620,6 +232723,29 @@
     }
   ],
   "worse": [
+    {
+      "for": [
+        "adv. (badly的比较级) 更严重地; 更厉害地"
+      ],
+      "en": "She sang worse than usual because of her cold.",
+      "zh": "她因为感冒，唱得比平时差。",
+      "c": [
+        [
+          "get worse",
+          "变得更糟"
+        ],
+        [
+          "make things worse",
+          "使情况恶化"
+        ],
+        [
+          "worse than",
+          "比……更糟"
+        ]
+      ],
+      "k": "use",
+      "m": "bad/ill 的比较级，不可说 more worse。"
+    },
     {
       "for": [
         "adj. 更坏的，更差的；adv. 更坏，更差"
@@ -257042,6 +257168,84 @@
       "en": "Lithium evens out mood swings in bipolar disorder.",
       "zh": "锂盐能稳定双相障碍患者的情绪波动。",
       "none": "沿用默认的不合适"
+    }
+  ],
+  "western": [
+    {
+      "for": [
+        "n. 西部片",
+        "n. 西部片, 西部小说"
+      ],
+      "en": "My grandfather loves old westerns.",
+      "zh": "我爷爷爱看老西部片。",
+      "form": "westerns",
+      "c": [
+        [
+          "a classic western",
+          "经典西部片"
+        ],
+        [
+          "Western countries",
+          "西方国家"
+        ],
+        [
+          "Western food",
+          "西餐"
+        ]
+      ],
+      "k": "use",
+      "m": "指文化政治上的“西方”时常大写 W。"
+    }
+  ],
+  "wild": [
+    {
+      "for": [
+        "n. 荒野",
+        "n. 野外"
+      ],
+      "en": "Few tigers still live in the wild.",
+      "zh": "如今还生活在野外的老虎已经不多了。",
+      "c": [
+        [
+          "in the wild",
+          "在野外"
+        ],
+        [
+          "wild animals",
+          "野生动物"
+        ],
+        [
+          "go wild",
+          "狂热；发狂"
+        ]
+      ],
+      "k": "use",
+      "m": "a wild guess 指“瞎猜”"
+    }
+  ],
+  "eccentric": [
+    {
+      "for": [
+        "n.(行为)古怪的人"
+      ],
+      "en": "My uncle is a harmless eccentric.",
+      "zh": "我叔叔是个古怪但没有恶意的人。",
+      "c": [
+        [
+          "a harmless eccentric",
+          "无害的怪人"
+        ],
+        [
+          "eccentric behavior",
+          "古怪的行为"
+        ],
+        [
+          "a bit eccentric",
+          "有点古怪"
+        ]
+      ],
+      "k": "split",
+      "m": "ec（离开）+ centr（中心）：偏离常规。"
     }
   ]
 }

@@ -11,8 +11,8 @@
   {
     "name": "cooperative",
     "trans": [
-      "n. 合作社",
-      "adj. 合作的；合作社的"
+      "adj. 合作的；合作社的",
+      "n. 合作社"
     ],
     "usphone": "koʊˈɑːpərətɪv",
     "ukphone": "kəʊˈɒpərətɪv"
@@ -45,9 +45,9 @@
   {
     "name": "impress",
     "trans": [
+      "vt. 给予某人深刻印象；盖印；强征；传送",
       "n. 印象，印记；特征，痕迹",
-      "vi. 给人印象",
-      "vt. 盖印；强征；传送；给予某人深刻印象"
+      "vi. 给人印象"
     ],
     "usphone": "ɪmˈpres",
     "ukphone": "ɪmˈpres"
@@ -558,8 +558,8 @@
   {
     "name": "prospective",
     "trans": [
-      "n. 预期；展望",
-      "adj. 未来的；预期的"
+      "adj. 未来的；预期的",
+      "n. 预期；展望"
     ],
     "usphone": "prəˈspektɪv",
     "ukphone": "prəˈspektɪv"
@@ -1167,8 +1167,8 @@
   {
     "name": "earnest",
     "trans": [
-      "n. 认真；定金；诚挚",
-      "adj. 认真的，热心的；重要的"
+      "adj. 认真的，热心的；重要的",
+      "n. 认真；定金；诚挚"
     ],
     "usphone": "ˈɜːrnɪst",
     "ukphone": "ˈɜːnɪst"
@@ -1557,7 +1557,7 @@
   {
     "name": "container",
     "trans": [
-      "n. 集装箱；容器"
+      "n. 容器；集装箱"
     ],
     "usphone": "kənˈteɪnər",
     "ukphone": "kənˈteɪnə(r)"
@@ -1694,8 +1694,8 @@
   {
     "name": "digital",
     "trans": [
-      "n. 数字；键",
-      "adj. 数字的；手指的"
+      "adj. 数字的；手指的",
+      "n. 数字；键"
     ],
     "usphone": "ˈdɪdʒɪtl",
     "ukphone": "ˈdɪdʒɪt(ə)l"
@@ -2293,8 +2293,8 @@
   {
     "name": "similar",
     "trans": [
-      "n. 类似物",
-      "adj. 相似的"
+      "adj. 相似的",
+      "n. 类似物"
     ],
     "usphone": "ˈsɪmələr",
     "ukphone": "ˈsɪmələ(r)"
@@ -2334,8 +2334,8 @@
   {
     "name": "insert",
     "trans": [
-      "n. 插入物；管芯；镶块；刀片",
-      "vt. 插入；嵌入"
+      "vt. 插入；嵌入",
+      "n. 插入物；管芯；镶块；刀片"
     ],
     "usphone": "ɪnˈsɜːrt",
     "ukphone": "ɪnˈsɜːt"
@@ -2589,8 +2589,8 @@
   {
     "name": "imperative",
     "trans": [
-      "n. 必要的事；命令；需要；规则；祈使语气",
-      "adj. 必要的，不可避免的；紧急的；命令的，专横的；势在必行的；祈使的"
+      "adj. 必要的，不可避免的；紧急的；命令的，专横的；势在必行的；祈使的",
+      "n. 必要的事；命令；需要；规则；祈使语气"
     ],
     "usphone": "ɪmˈperətɪv",
     "ukphone": "ɪmˈperətɪv"
@@ -2898,7 +2898,7 @@
   {
     "name": "circle",
     "trans": [
-      "n. 循环，周期；圆；圈子；圆形物",
+      "n. 圆；圈子；循环，周期；圆形物",
       "vt. 画圆圈；环绕…移动",
       "vi. 盘旋，旋转；环行"
     ],
@@ -3015,8 +3015,8 @@
   {
     "name": "polar",
     "trans": [
-      "n. 极面；极线",
-      "adj. 极地的；两极的；正好相反的"
+      "adj. 极地的；两极的；正好相反的",
+      "n. 极面；极线"
     ],
     "usphone": "ˈpoʊlər",
     "ukphone": "ˈpəʊlə(r)"
@@ -3244,8 +3244,8 @@
   {
     "name": "abandon",
     "trans": [
-      "n. 放任；狂热",
-      "vt. 遗弃；放弃"
+      "vt. 遗弃；放弃",
+      "n. 放任；狂热"
     ],
     "usphone": "əˈbændən",
     "ukphone": "əˈbændən"
@@ -4018,8 +4018,8 @@
   {
     "name": "unpredictable",
     "trans": [
-      "n. 不可预言的事",
-      "adj. 不可预知的；不定的；出乎意料的"
+      "adj. 不可预知的；不定的；出乎意料的",
+      "n. 不可预言的事"
     ],
     "usphone": "ˌʌnprɪˈdɪktəbl",
     "ukphone": "ˌʌnprɪˈdɪktəbl"
@@ -4407,9 +4407,9 @@
   {
     "name": "select",
     "trans": [
+      "vt. 挑选；选拔",
       "n. 被挑选者；精华",
       "adj. 精选的；挑选出来的；极好的",
-      "vt. 挑选；选拔",
       "vi. 挑选"
     ],
     "usphone": "sɪˈlekt",
@@ -4468,10 +4468,10 @@
   {
     "name": "integrate",
     "trans": [
+      "vt. 使…完整；使…成整体；求…的积分；表示…的总和",
       "n. 一体化；集成体",
       "adj. 整合的；完全的",
-      "vi. 求积分；取消隔离；成为一体",
-      "vt. 使…完整；使…成整体；求…的积分；表示…的总和"
+      "vi. 求积分；取消隔离；成为一体"
     ],
     "usphone": "ˈɪntɪɡreɪt",
     "ukphone": "ˈɪntɪɡreɪt"
@@ -4505,9 +4505,9 @@
   {
     "name": "abroad",
     "trans": [
+      "adv. 在国外；到海外",
       "n. 海外；异国",
-      "adj. 往国外的",
-      "adv. 在国外；到海外"
+      "adj. 往国外的"
     ],
     "usphone": "əˈbrɔːd",
     "ukphone": "əˈbrɔːd"
@@ -5606,9 +5606,9 @@
   {
     "name": "upstairs",
     "trans": [
+      "adv. 在楼上，向楼上；上楼；往楼上",
       "n. 楼上",
-      "adj. 楼上的",
-      "adv. 在楼上，向楼上；上楼；往楼上"
+      "adj. 楼上的"
     ],
     "usphone": "ˌʌpˈsterz",
     "ukphone": "ˌʌpˈsteəz"
@@ -6042,8 +6042,8 @@
   {
     "name": "identical",
     "trans": [
-      "n. 完全相同的事物",
-      "adj. 同一的；完全相同的"
+      "adj. 完全相同的；同一的",
+      "n. 完全相同的事物"
     ],
     "usphone": "aɪˈdentɪk(ə)l",
     "ukphone": "aɪˈdentɪk(ə)l"

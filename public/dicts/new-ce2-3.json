@@ -99,8 +99,8 @@
   {
     "name": "detrimental",
     "trans": [
-      "n. 有害的人（或物）；不受欢迎的求婚者",
-      "adj. 不利的；有害的"
+      "adj. 不利的；有害的",
+      "n. 有害的人（或物）；不受欢迎的求婚者"
     ],
     "usphone": "ˌdetrɪˈmentl",
     "ukphone": "ˌdetrɪˈment(ə)l"
@@ -215,8 +215,8 @@
   {
     "name": "isolate",
     "trans": [
-      "n. 隔离种群",
       "vt. 使隔离；使孤立；使绝缘",
+      "n. 隔离种群",
       "adj. 隔离的；孤立的",
       "vi. 隔离；孤立"
     ],
@@ -483,8 +483,8 @@
   {
     "name": "confine",
     "trans": [
-      "n. 界限，边界；约束；限制",
-      "vt. 限制；禁闭"
+      "vt. 限制；禁闭",
+      "n. 界限，边界；约束；限制"
     ],
     "usphone": "kənˈfaɪn",
     "ukphone": "kənˈfaɪn"
@@ -492,8 +492,8 @@
   {
     "name": "convinced",
     "trans": [
-      "v. 使确信（convince的过去分词）；说服",
-      "adj. 确信的；深信的"
+      "adj. 确信的；深信的",
+      "v. 使确信（convince的过去分词）；说服"
     ],
     "usphone": "kənˈvɪnst",
     "ukphone": "kənˈvɪnst"
@@ -707,8 +707,8 @@
   {
     "name": "reassuring",
     "trans": [
-      "v. 使放心（reassure的ing形式）",
-      "adj. 安心的；可靠的；鼓气的"
+      "adj. 安心的；可靠的；鼓气的",
+      "v. 使放心（reassure的ing形式）"
     ],
     "usphone": "ˌriːəˈʃʊrɪŋ",
     "ukphone": "ˌriːəˈʃʊərɪŋ"
@@ -758,8 +758,8 @@
   {
     "name": "temporary",
     "trans": [
-      "n. 临时工，临时雇员",
-      "adj. 暂时的，临时的"
+      "adj. 暂时的，临时的",
+      "n. 临时工，临时雇员"
     ],
     "usphone": "ˈtempəreri",
     "ukphone": "ˈtemprəri"
@@ -931,9 +931,9 @@
   {
     "name": "impress",
     "trans": [
+      "vt. 给予某人深刻印象；盖印；强征；传送",
       "n. 印象，印记；特征，痕迹",
-      "vi. 给人印象",
-      "vt. 盖印；强征；传送；给予某人深刻印象"
+      "vi. 给人印象"
     ],
     "usphone": "ɪmˈpres",
     "ukphone": "ɪmˈpres"
@@ -941,8 +941,8 @@
   {
     "name": "inclined",
     "trans": [
-      "v. 使…倾向（incline的过去分词）",
-      "adj. 趋向于…的"
+      "adj. 趋向于…的",
+      "v. 使…倾向（incline的过去分词）"
     ],
     "usphone": "ɪnˈklaɪnd",
     "ukphone": "ɪnˈklaɪnd"
@@ -950,8 +950,8 @@
   {
     "name": "incompetent",
     "trans": [
-      "n. 无能力者",
-      "adj. 无能力的，不胜任的；不合适的；不适当的；无力的"
+      "adj. 无能力的，不胜任的；不合适的；不适当的；无力的",
+      "n. 无能力者"
     ],
     "usphone": "ɪnˈkɑːmpɪtənt",
     "ukphone": "ɪnˈkɒmpɪtənt"
@@ -1145,8 +1145,8 @@
   {
     "name": "cunning",
     "trans": [
-      "n. 狡猾",
-      "adj. 狡猾的；巧妙的；可爱的"
+      "adj. 狡猾的；巧妙的；可爱的",
+      "n. 狡猾"
     ],
     "usphone": "ˈkʌnɪŋ",
     "ukphone": "ˈkʌnɪŋ"
@@ -1502,8 +1502,8 @@
   {
     "name": "accustomed",
     "trans": [
-      "v. 使习惯于（accustom的过去分词）",
-      "adj. 习惯的；通常的；独有的"
+      "adj. 习惯的；通常的；独有的",
+      "v. 使习惯于（accustom的过去分词）"
     ],
     "usphone": "əˈkʌstəmd",
     "ukphone": "əˈkʌstəmd"
@@ -2056,8 +2056,8 @@
   {
     "name": "divine",
     "trans": [
-      "n. 牧师；神学家",
       "adj. 神圣的；非凡的；天赐的；极好的",
+      "n. 牧师；神学家",
       "vt. 占卜；预言；用占卜勘探",
       "vi. 占卜；预言；使用占卜勘探矿"
     ],
@@ -2904,8 +2904,8 @@
   {
     "name": "void",
     "trans": [
+      "adj. 无效的；空的；无人的",
       "n. 空虚；空间；空隙",
-      "adj. 空的；无效的；无人的",
       "vt. 使无效；排放"
     ],
     "usphone": "vɔɪd",
@@ -3092,10 +3092,10 @@
   {
     "name": "integrate",
     "trans": [
+      "vt. 使…完整；使…成整体；求…的积分；表示…的总和",
       "n. 一体化；集成体",
       "adj. 整合的；完全的",
-      "vi. 求积分；取消隔离；成为一体",
-      "vt. 使…完整；使…成整体；求…的积分；表示…的总和"
+      "vi. 求积分；取消隔离；成为一体"
     ],
     "usphone": "ˈɪntɪɡreɪt",
     "ukphone": "ˈɪntɪɡreɪt"
@@ -3318,12 +3318,12 @@
   {
     "name": "damn",
     "trans": [
+      "int. 讨厌",
       "n. 一点；诅咒",
       "vt. 谴责；罚…下地狱",
       "adj. 可恶的",
       "adv. 非常",
-      "vi. 谴责",
-      "int. 讨厌"
+      "vi. 谴责"
     ],
     "usphone": "dæm",
     "ukphone": "dæm"
@@ -3748,8 +3748,8 @@
   {
     "name": "defensive",
     "trans": [
-      "n. 防御；守势",
-      "adj. 自卫的；防御用的"
+      "adj. 自卫的；防御用的",
+      "n. 防御；守势"
     ],
     "usphone": "dɪˈfensɪv",
     "ukphone": "dɪˈfensɪv"
@@ -3766,8 +3766,8 @@
   {
     "name": "dominant",
     "trans": [
-      "n. 显性",
-      "adj. 显性的；占优势的；支配的，统治的"
+      "adj. 占优势的；支配的，统治的；显性的",
+      "n. 显性"
     ],
     "usphone": "ˈdɑːmɪnənt",
     "ukphone": "ˈdɒmɪnənt"
@@ -3960,8 +3960,8 @@
   {
     "name": "probable",
     "trans": [
-      "n. 很可能的事；大有希望的候选者",
-      "adj. 很可能的；可信的"
+      "adj. 很可能的；可信的",
+      "n. 很可能的事；大有希望的候选者"
     ],
     "usphone": "ˈprɑːbəbl",
     "ukphone": "ˈprɒbəbl"
@@ -4336,9 +4336,9 @@
   {
     "name": "select",
     "trans": [
+      "vt. 挑选；选拔",
       "n. 被挑选者；精华",
       "adj. 精选的；挑选出来的；极好的",
-      "vt. 挑选；选拔",
       "vi. 挑选"
     ],
     "usphone": "sɪˈlekt",
@@ -4574,8 +4574,8 @@
   {
     "name": "cooperative",
     "trans": [
-      "n. 合作社",
-      "adj. 合作的；合作社的"
+      "adj. 合作的；合作社的",
+      "n. 合作社"
     ],
     "usphone": "koʊˈɑːpərətɪv",
     "ukphone": "kəʊˈɒpərətɪv"
@@ -4923,8 +4923,8 @@
   {
     "name": "tangible",
     "trans": [
-      "n. 有形资产",
-      "adj. 有形的；切实的；可触摸的"
+      "adj. 有形的；切实的；可触摸的",
+      "n. 有形资产"
     ],
     "usphone": "ˈtændʒəbl",
     "ukphone": "ˈtændʒəb(ə)l"
@@ -6194,8 +6194,8 @@
   {
     "name": "remote",
     "trans": [
-      "n. 远程",
-      "adj. 遥远的；偏僻的；疏远的"
+      "adj. 遥远的；偏僻的；疏远的",
+      "n. 远程"
     ],
     "usphone": "rɪˈmoʊt",
     "ukphone": "rɪˈməʊt"
@@ -6643,8 +6643,8 @@
   {
     "name": "illegal",
     "trans": [
-      "n. 非法移民，非法劳工",
-      "adj. 非法的；违法的；违反规则的"
+      "adj. 非法的；违法的；违反规则的",
+      "n. 非法移民，非法劳工"
     ],
     "usphone": "ɪˈliːɡl",
     "ukphone": "ɪˈliːɡl"
@@ -7613,8 +7613,8 @@
   {
     "name": "demanding",
     "trans": [
-      "v. 要求；查问（demand的ing形式）",
-      "adj. 苛求的；要求高的；吃力的"
+      "adj. 要求高的；苛求的；吃力的",
+      "v. 要求；查问（demand的ing形式）"
     ],
     "usphone": "dɪˈmændɪŋ",
     "ukphone": "dɪˈmɑːndɪŋ"
@@ -7781,8 +7781,8 @@
   {
     "name": "shallow",
     "trans": [
-      "n. 浅滩",
       "adj. 浅的；肤浅的",
+      "n. 浅滩",
       "vt. 使变浅",
       "vi. 变浅"
     ],
@@ -7999,8 +7999,8 @@
   {
     "name": "identical",
     "trans": [
-      "n. 完全相同的事物",
-      "adj. 同一的；完全相同的"
+      "adj. 完全相同的；同一的",
+      "n. 完全相同的事物"
     ],
     "usphone": "aɪˈdentɪk(ə)l",
     "ukphone": "aɪˈdentɪk(ə)l"
@@ -8392,8 +8392,8 @@
   {
     "name": "intensive",
     "trans": [
-      "n. 加强器",
-      "adj. 加强的；集中的；透彻的；加强语气的"
+      "adj. 加强的；集中的；透彻的；加强语气的",
+      "n. 加强器"
     ],
     "usphone": "ɪnˈtensɪv",
     "ukphone": "ɪnˈtensɪv"
@@ -9249,8 +9249,8 @@
   {
     "name": "faint",
     "trans": [
-      "n. 昏厥，昏倒",
       "adj. 模糊的；头晕的；虚弱的；衰弱的",
+      "n. 昏厥，昏倒",
       "vi. 昏倒；变得微弱；变得没气力"
     ],
     "usphone": "feɪnt",
@@ -9603,8 +9603,8 @@
   {
     "name": "absolute",
     "trans": [
-      "n. 绝对；绝对事物",
-      "adj. 绝对的；完全的；专制的"
+      "adj. 绝对的；完全的；专制的",
+      "n. 绝对；绝对事物"
     ],
     "usphone": "ˈæbsəluːt",
     "ukphone": "ˈæbsəluːt"
@@ -9712,8 +9712,8 @@
   {
     "name": "infinite",
     "trans": [
-      "n. 无限；无穷大；无限的东西（如空间，时间）",
-      "adj. 无限的，无穷的；无数的；极大的"
+      "adj. 无限的，无穷的；无数的；极大的",
+      "n. 无限；无穷大；无限的东西（如空间，时间）"
     ],
     "usphone": "ˈɪnfɪnət",
     "ukphone": "ˈɪnfɪnət"
