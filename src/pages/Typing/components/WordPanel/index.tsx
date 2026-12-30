@@ -29,6 +29,7 @@ import {
 import type { Word } from '@/typings'
 import { isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { usesTextArea } from '@/utils/inputMethod'
+import { getPlainWord } from '@/utils/writtenWord'
 import { useAtom, useAtomValue } from 'jotai'
 import { memo, useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -235,7 +236,9 @@ function WordPanel({ skippedCount }: WordPanelProps) {
         )}
         {/* A little higher than this row, so that it does not stand on the progress bar. In a low window, the notes need the place. */}
         <div role="status" className={`z-20 -translate-y-4 ${isLooking ? '[@media(max-height:760px)]:invisible' : ''}`}>
-          {markedWord && <UndoToast text={t('knownWords.added', { word: markedWord.name })} onUndo={undoMarked} />}
+          {markedWord && (
+            <UndoToast text={t('knownWords.added', { word: getPlainWord(markedWord, currentLanguage) })} onUndo={undoMarked} />
+          )}
           {isExampleJustHidden && <UndoToast text={t('example.hidden')} onUndo={() => toggleExample(true)} />}
         </div>
       </div>

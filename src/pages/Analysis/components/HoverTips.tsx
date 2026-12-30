@@ -1,6 +1,6 @@
 import { useSentenceText } from '../hooks/useSentenceText'
-import { useWordTranslation } from '../hooks/useWordTranslation'
-import type { WordSchedule } from '@/utils/review/schedule'
+import type { NamedWord } from '../hooks/useWordInfo'
+import { useWordInfo } from '../hooks/useWordInfo'
 import type { FocusEvent, PointerEvent, ReactNode } from 'react'
 import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
@@ -8,8 +8,8 @@ import { createPortal } from 'react-dom'
 export type Tip = {
   title: string
   detail?: string
-  /** Shows the translation of the word below its name. */
-  word?: WordSchedule
+  /** Shows the translation of the word below its name, and how it is written before it. */
+  word?: NamedWord
   /** Shows the example sentence of the word in place of the title. */
   sentence?: { word: string; dict: string }
 }
@@ -120,7 +120,7 @@ export default function HoverTips({ children }: { children: ReactNode }) {
 }
 
 function TipBox({ x, y, tip: { title, detail, word, sentence } }: { x: number; y: number; tip: Tip }) {
-  const translation = useWordTranslation(word)
+  const info = useWordInfo(word)
   const text = useSentenceText(sentence)
   const ref = useRef<HTMLDivElement>(null)
 
@@ -129,7 +129,7 @@ function TipBox({ x, y, tip: { title, detail, word, sentence } }: { x: number; y
     const { offsetWidth: width, offsetHeight: height } = ref.current
     ref.current.style.left = `${Math.max(8, Math.min(window.innerWidth - width - 8, x - width / 2))}px`
     ref.current.style.top = `${y - height - 14 < 8 ? y + 20 : y - height - 14}px`
-  }, [x, y, title, detail, translation, text])
+  }, [x, y, title, detail, info, text])
 
   return (
     <div
@@ -137,8 +137,17 @@ function TipBox({ x, y, tip: { title, detail, word, sentence } }: { x: number; y
       role="tooltip"
       className="pointer-events-none fixed z-50 max-w-[20rem] rounded-md bg-tip px-2.5 py-1.5 text-[13px] leading-5 text-tip-foreground shadow-lg"
     >
-      {(text || title) && <p className="font-medium">{text?.en ?? title}</p>}
-      {translation && <p className="line-clamp-2">{translation}</p>}
+      {(text || title) && (
+        <p className="font-medium">
+          {info?.written && (
+            <span lang={info.lang} className="mr-2">
+              {info.written}
+            </span>
+          )}
+          {text?.en ?? title}
+        </p>
+      )}
+      {info && <p className="line-clamp-2">{info.translation}</p>}
       {text && <p>{text.zh}</p>}
       {detail && <p className={`whitespace-pre-line ${title ? 'text-tip-foreground/75' : ''}`}>{detail}</p>}
     </div>

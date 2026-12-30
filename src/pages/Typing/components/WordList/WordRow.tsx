@@ -5,10 +5,11 @@ import type { WordPronunciationIconRef } from '@/components/WordPronunciationIco
 import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { currentDictInfoAtom, isKunreiShikiEnabledAtom, phoneticConfigAtom } from '@/store'
-import type { LanguageType, Word, WordWithIndex } from '@/typings'
+import type { WordWithIndex } from '@/typings'
 import { useToggleWordBook } from '@/utils/db/word-book'
 import { hepburnToKunreiShiki } from '@/utils/kana'
 import { stripPhoneticMarks } from '@/utils/phonetic'
+import { getPlainWord, getTextLang, getWrittenWord } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
 import type { MouseEvent, ReactNode } from 'react'
 import { Fragment, forwardRef, memo, useRef, useState } from 'react'
@@ -20,11 +21,6 @@ const MAX_MEANING_LINES = 3
 /** The tools of a row come with the pointer or the focus. Without a pointer that hovers they are always there. */
 const ON_HOVER =
   'opacity-0 focus-visible:opacity-100 group-focus-within:opacity-100 group-hover:opacity-100 [@media(hover:none)]:opacity-100'
-
-/** The word as it is written, and not as it is typed. */
-export function getWrittenWord(word: Word, language: LanguageType) {
-  return (['romaji', 'hapin'].includes(language) && word.notation) || word.name
-}
 
 type WordRowProps = {
   word: WordWithIndex
@@ -104,7 +100,10 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
           onShow={() => onShowWord(word)}
         >
           <div className={isStacked ? 'flex items-baseline gap-2.5' : ''}>
-            <p className="font-mono text-[17px] leading-6 wrap-break-word text-foreground phone:max-w-full phone:shrink-0">
+            <p
+              lang={getTextLang(language)}
+              className="font-mono text-[17px] leading-6 wrap-break-word text-foreground phone:max-w-full phone:shrink-0"
+            >
               {isNotation ? <NotationText notation={writtenWord} className="[&_rt]:text-[11px]" /> : typedWord}
             </p>
             {reading && <p className="text-[13px] leading-5 wrap-break-word text-muted-foreground phone:truncate">{reading}</p>}
@@ -141,7 +140,9 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
             className={ICON_BUTTON}
             iconClassName="h-[18px] w-[18px]"
             // The name must not give the word away.
-            label={isWordCovered ? t('wordList.playWord', { number: index + 1 }) : t('wordBook.playWord', { word: writtenWord })}
+            label={
+              isWordCovered ? t('wordList.playWord', { number: index + 1 }) : t('wordBook.playWord', { word: getPlainWord(word, language) })
+            }
             ref={wordPronunciationIconRef}
           />
         </span>

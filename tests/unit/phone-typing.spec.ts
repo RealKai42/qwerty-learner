@@ -499,3 +499,10 @@ test('the second press of a double Korean letter is told apart from the first', 
   typing.type('r', 1200)
   expect(typing.dueHangul).toEqual({ letter: 'ㅗ', isTwice: false, isAgain: false })
 })
+
+test('the first letter of any spelling can begin a word, and other letters cannot', () => {
+  const chika = new WordTyping('chika', false, undefined, undefined, undefined, (input) => matchRomajiInput('chika', input))
+  expect(['c', 't', 'k'].map((letter) => chika.canTake(letter))).toEqual([true, true, false])
+  const kkot = new WordTyping('꽃', false)
+  expect(['r', 'R', 'g'].map((letter) => kkot.canTake(letter))).toEqual([true, true, false])
+})

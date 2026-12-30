@@ -25,6 +25,7 @@ import { isCustomDictId } from '@/utils/db/custom-dict-db'
 import range from '@/utils/range'
 import { cn } from '@/utils/ui'
 import { wordListFetcher } from '@/utils/wordListFetcher'
+import { getPlainWord, getTextLang } from '@/utils/writtenWord'
 import { useCallback, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
@@ -249,12 +250,12 @@ function PhoneChapters({ dictionary, current, onOpen }: PhoneChaptersProps) {
 }
 
 /** Tells how hard the words are, and in which order they come. The practice loads the same file. */
-function FirstWords({ dictionary: { url } }: { dictionary: Dictionary }) {
+function FirstWords({ dictionary: { url, language } }: { dictionary: Dictionary }) {
   const { t } = useTranslation()
   const { data: words } = useSWR(url, wordListFetcher)
   const text = words
     ?.slice(0, 8)
-    .map(({ name, notation }) => notation || name)
+    .map((word) => getPlainWord(word, language))
     .join(t('gallery.wordSeparator'))
 
   return (
@@ -262,7 +263,7 @@ function FirstWords({ dictionary: { url } }: { dictionary: Dictionary }) {
       {text && (
         <>
           <span className="text-muted-foreground">{t('gallery.firstWords')}</span>
-          {text}
+          <span lang={getTextLang(language)}>{text}</span>
         </>
       )}
     </p>

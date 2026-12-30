@@ -1,0 +1,47 @@
+import { withoutReadings } from './kana'
+import type { LanguageType, Word } from '@/typings'
+
+/** Languages whose words are typed in Latin letters, and are written in their own ones. */
+export const hasOwnWriting = (language: LanguageType) => language === 'romaji' || language === 'hapin'
+
+/** The word as it is written, with the readings of its characters in parentheses, and not as it is typed. */
+export function getWrittenWord(word: Pick<Word, 'name' | 'notation'>, language: LanguageType): string {
+  return (hasOwnWriting(language) && word.notation) || word.name
+}
+
+/** The word as it is written, for a place with room for one line of text only: 男の子, and not 男(おとこ)の子(こ). */
+export function getPlainWord(word: Pick<Word, 'name' | 'notation'>, language: LanguageType): string {
+  const written = getWrittenWord(word, language)
+  return written === word.name ? written : withoutReadings(written) || written
+}
+
+/**
+ * The language of the written words, for the `lang` of an element. Without it, a browser shows the characters of a Japanese
+ * word in their Chinese shapes.
+ */
+export function getTextLang(language: LanguageType): string | undefined {
+  if (language === 'romaji') return 'ja'
+  if (language === 'hapin') return 'kk'
+  return language === 'code' ? undefined : language
+}
+
+/**
+ * Finds the word of a record, which only has the name. In romaji, several words can have the same one: "hana" is 花 and 鼻.
+ * Nobody knows which of them it was, so all of them are in `notation` and `trans`. `word` is the first one.
+ */
+export function findByName(words: Word[], name: string): { word: Word; notation?: string; trans: string[] } | undefined {
+  const [word, ...others] = words.filter((item) => item.name === name)
+  if (!word) return undefined
+  // Of two words with one spelling, the first one counts.
+  if (!word.notation) return { word, trans: word.trans }
+  const homophones = [word]
+  others.forEach((item) => {
+    if (item.notation && homophones.every(({ notation }) => notation !== item.notation)) homophones.push(item)
+  })
+  if (homophones.length === 1) return { word, notation: word.notation, trans: word.trans }
+  return {
+    word,
+    notation: homophones.map(({ notation }) => notation).join(' / '),
+    trans: homophones.map(({ trans }) => trans.join('；')),
+  }
+}

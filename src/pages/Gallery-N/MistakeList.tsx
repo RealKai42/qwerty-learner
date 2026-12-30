@@ -3,7 +3,7 @@ import BookRow from '@/components/BookRow'
 import { LoadingUI } from '@/components/Loading'
 import { getPronunciationText } from '@/components/WordPronunciationIcon'
 import type { Dictionary } from '@/typings'
-import { toTransList } from '@/utils/wordListFetcher'
+import { getPlainWord } from '@/utils/writtenWord'
 import { useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -30,16 +30,17 @@ export default function MistakeList({ dictionary, words, isLoading, error, onDel
 
   return (
     <ul className="customized-scrollbar -mx-2.5 h-full overflow-y-auto select-text not-phone:scroll-fade not-phone:pb-6 phone:mx-0 phone:h-auto phone:overflow-visible">
-      {sorted.map(({ word, originData, errorCount, errorChar }) => (
+      {sorted.map(({ word, originData, notation, trans, errorCount, errorChar }) => (
         <BookRow
           key={word}
           word={word}
+          notation={notation}
           sound={{
             text: getPronunciationText(originData, dictionary.language),
             language: dictionary.language,
             notation: originData.notation,
           }}
-          meaning={toTransList(originData.trans).join('；')}
+          meaning={trans.join('；')}
           note={
             errorChar.length > 0 && (
               <span title={t('gallery.mistypedLetters')}>
@@ -48,7 +49,11 @@ export default function MistakeList({ dictionary, words, isLoading, error, onDel
             )
           }
           value={t('errorBook.mistakeCount', { count: errorCount })}
-          remove={{ label: t('errorBook.deleteWord', { word }), title: t('errorBook.delete'), onClick: () => onDelete(word) }}
+          remove={{
+            label: t('errorBook.deleteWord', { word: getPlainWord({ name: word, notation }, dictionary.language) }),
+            title: t('errorBook.delete'),
+            onClick: () => onDelete(word),
+          }}
         />
       ))}
     </ul>
