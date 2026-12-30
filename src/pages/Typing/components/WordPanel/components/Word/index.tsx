@@ -560,6 +560,7 @@ export default function WordComponent({
   )
 
   const lastKeyTimeRef = useRef(0)
+  const lastKeyDownRef = useRef(0)
   /** Set from a mistake to the first break. The keys until then were meant for the letters after the mistake. */
   const isRunningOnRef = useRef(false)
   useLayoutEffect(() => {
@@ -576,11 +577,12 @@ export default function WordComponent({
       const now = Date.now()
       if (now - lastKeyTimeRef.current > MAX_RUN_ON_GAP) isRunningOnRef.current = false
       lastKeyTimeRef.current = now
+      lastKeyDownRef.current = action.event.timeStamp
       if (isReviewing && wordIndex === 0 && wordState.inputWord.length === 0 && isReviewJustStarted() && !isNextLetter(action.value)) {
         action.event.preventDefault()
         return
       }
-      if (isLetterCountHidden && isWaitingForFirstKey && !isNextLetter(action.value) && takeExtraLetter(word)) {
+      if (isLetterCountHidden && isWaitingForFirstKey && !isNextLetter(action.value) && takeExtraLetter(word, action.event.timeStamp)) {
         action.event.preventDefault()
         return
       }
@@ -613,7 +615,7 @@ export default function WordComponent({
       startLetterRef.current = startLetter
     }
     // The s of `cats` for `cat` can also be the first letter of the next word, which is then typed from its beginning.
-    if (action.type === 'add' && isLetterCountHidden && isWaitingForFirstKey && canBeExtraLetter(word))
+    if (action.type === 'add' && isLetterCountHidden && isWaitingForFirstKey && canBeExtraLetter(word, action.event.timeStamp))
       startLetterRef.current = action.value
     handleUpdateInput(action)
   })
@@ -921,7 +923,7 @@ export default function WordComponent({
   useLayoutEffect(() => {
     if (!wordState.isFinished) return
 
-    noteWordEnd(word)
+    noteWordEnd(word, lastKeyDownRef.current)
     dispatch({ type: TypingStateActionType.SET_IS_SAVING_RECORD, payload: true })
     const pending = pendingRecordRef.current
     if (!pending.saved) {

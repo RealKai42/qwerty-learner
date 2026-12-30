@@ -561,7 +561,11 @@ test('a browser from before 2023 shows the introduction, also when the demo is f
   await page.keyboard.press('z')
   await expect(page.getByText('轮到你了')).toBeVisible()
   await page.waitForTimeout(700)
-  await page.keyboard.type('governanalyseremotediscouragekettle', { delay: 60 })
+  // On a slow machine, the demo has gone on to its second word before the visitor takes over.
+  const words = ['govern', 'analyse', 'remote', 'discourage', 'kettle']
+  const start = words.indexOf(((await demo(page).locator('p.font-mono').textContent()) ?? '').trim())
+  expect(start).toBeGreaterThanOrEqual(0)
+  await page.keyboard.type(words.slice(start).join(''), { delay: 60 })
   await expect(page.getByText(/^打完了，正确率/)).toBeVisible()
   await expect(heading(page)).toBeVisible()
 })

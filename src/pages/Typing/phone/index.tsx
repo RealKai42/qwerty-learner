@@ -255,8 +255,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [settle, attempts, dispatch])
 
-  const finishWord = (attempt: WordAttempt) => {
-    noteWordEnd(attempt.word)
+  const finishWord = (attempt: WordAttempt, now: number) => {
+    noteWordEnd(attempt.word, now)
     const isLoop = loopCountRef.current < loopTimes - 1
     const place = placeRef.current
     const isLast = place >= words.length - 1
@@ -342,8 +342,8 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
     doubtfulLetterRef.current = undefined
     if (press.letter && !isExpected && press.letter === doubtfulLetter) return
     if (isLetterCountHidden && press.letter && typing.times.length === 0 && typing.wrongCount === 0) {
-      if (!isExpected && takeExtraLetter(attempt.word)) return
-      if (canBeExtraLetter(attempt.word)) doubtfulLetterRef.current = press.letter
+      if (!isExpected && takeExtraLetter(attempt.word, now)) return
+      if (canBeExtraLetter(attempt.word, now)) doubtfulLetterRef.current = press.letter
     }
     if (!press.isHardware) attempt.isTouched = true
     const result = typing.type(press.letter, now, press)
@@ -359,7 +359,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
       if (wrong) clearWrong()
       const letter = typing.text[result.from]
       if (typing.isDone || typing.at > result.from) later.add(() => noteLetter(letter))
-      if (result.isDone) finishWord(attempt)
+      if (result.isDone) finishWord(attempt, now)
       else draw()
       return
     }
