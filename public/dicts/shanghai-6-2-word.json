@@ -2,7 +2,7 @@
   {
     "name": "different",
     "trans": [
-      "adj. 不平常；与众不同的；有区别的"
+      "adj. 不同的；与众不同的"
     ],
     "usphone": "ˈdɪfrənt",
     "ukphone": "ˈdɪfrənt"
@@ -27,7 +27,7 @@
   {
     "name": "partner",
     "trans": [
-      "n. 搭配；同伴"
+      "n. 搭档；同伴"
     ],
     "usphone": "ˈpɑːrtnər",
     "ukphone": "ˈpɑːtnə(r)"
@@ -61,7 +61,7 @@
     "trans": [
       "adj. 直的"
     ],
-    "usphone": "stret",
+    "usphone": "streɪt",
     "ukphone": "streɪt"
   },
   {
@@ -75,7 +75,7 @@
   {
     "name": "jeans",
     "trans": [
-      "n. (pl.) 牛仔裤"
+      "n. 牛仔裤"
     ],
     "usphone": "dʒiːnz",
     "ukphone": "dʒiːnz"
@@ -125,8 +125,8 @@
     "trans": [
       "prep. 比"
     ],
-    "usphone": "ðæn",
-    "ukphone": "ðæn"
+    "usphone": "ðən",
+    "ukphone": "ðən"
   },
   {
     "name": "fair",
@@ -134,7 +134,7 @@
       "adj. （头发或皮肤）浅色的；白皙的"
     ],
     "usphone": "fer",
-    "ukphone": "feə"
+    "ukphone": "feə(r)"
   },
   {
     "name": "talent",
@@ -248,7 +248,7 @@
       "n. 人；个人"
     ],
     "usphone": "ˈpɜːrsn",
-    "ukphone": "ˈpɜːs(ə)n"
+    "ukphone": "ˈpɜːsn"
   },
   {
     "name": "hobby",
@@ -368,7 +368,7 @@
       "adj. 颜色鲜艳的；五彩缤纷的"
     ],
     "usphone": "ˈkʌlərfl",
-    "ukphone": "ˈkʌləf(ə)l"
+    "ukphone": "ˈkʌləfl"
   },
   {
     "name": "future",
@@ -415,13 +415,13 @@
     "trans": [
       "n. 布告栏；布告板"
     ],
-    "usphone": "ˈnoʊtɪsbɔrd",
+    "usphone": "ˈnoʊtɪsbɔːrd",
     "ukphone": "ˈnəʊtɪsbɔːd"
   },
   {
     "name": "would",
     "trans": [
-      " v. （客气地建议或邀请）将；将会"
+      "v. 将；将会；（客气地建议或邀请）愿意"
     ],
     "usphone": "wʊd",
     "ukphone": "wʊd"
@@ -439,15 +439,15 @@
     "trans": [
       "n. 地铁；地下铁路系统"
     ],
-    "usphone": "ˌʌndərˈɡraʊnd",
-    "ukphone": "ˌʌndəˈɡraʊnd"
+    "usphone": "ˈʌndərɡraʊnd",
+    "ukphone": "ˈʌndəɡraʊnd"
   },
   {
     "name": "lean",
     "trans": [
       "v. 倚靠；倾斜"
     ],
-    "usphone": "lin",
+    "usphone": "liːn",
     "ukphone": "liːn"
   },
   {
@@ -465,7 +465,7 @@
       "n. 缺口；间隙"
     ],
     "usphone": "ɡæp",
-    "ukphone": "gæp"
+    "ukphone": "ɡæp"
   },
   {
     "name": "else",
@@ -585,7 +585,7 @@
       "n. 手套"
     ],
     "usphone": "ɡlʌv",
-    "ukphone": "glʌv"
+    "ukphone": "ɡlʌv"
   },
   {
     "name": "broken",
@@ -601,7 +601,7 @@
       "n. 容器"
     ],
     "usphone": "kənˈteɪnər",
-    "ukphone": "kənˈteɪnə"
+    "ukphone": "kənˈteɪnə(r)"
   },
   {
     "name": "ready",
@@ -648,7 +648,7 @@
     "trans": [
       "轮流；依次"
     ],
-    "usphone": "ˌteɪk ˈtɝnz",
+    "usphone": "ˌteɪk ˈtɜːrnz",
     "ukphone": "ˌteɪk ˈtɜːnz"
   },
   {
@@ -670,7 +670,7 @@
   {
     "name": "pay",
     "trans": [
-      "v. （与某些名词结合使用，表示将要做或将付出某事物）"
+      "v. 给予（注意等）；付（钱）"
     ],
     "usphone": "peɪ",
     "ukphone": "peɪ"
@@ -686,8 +686,10 @@
   {
     "name": "pay attention to",
     "trans": [
-      "（对某人或某事）注意"
-    ]
+      "注意；关注"
+    ],
+    "usphone": "ˌpeɪ əˈtenʃn tə",
+    "ukphone": "ˌpeɪ əˈtenʃn tə"
   },
   {
     "name": "dream",
@@ -735,7 +737,7 @@
       "n. 文化"
     ],
     "usphone": "ˈkʌltʃər",
-    "ukphone": "ˈkʌltʃə"
+    "ukphone": "ˈkʌltʃə(r)"
   },
   {
     "name": "luck",
@@ -772,7 +774,7 @@
   {
     "name": "click",
     "trans": [
-      "v. (在计算机屏幕上用鼠标)点击，单击"
+      "v. （用鼠标）点击，单击"
     ],
     "usphone": "klɪk",
     "ukphone": "klɪk"
@@ -828,9 +830,9 @@
   {
     "name": "pass on",
     "trans": [
-      "传递；转交；(用后)递给，传给"
+      "传递；转交"
     ],
-    "usphone": "ˌpæs ˈɑn",
+    "usphone": "ˌpæs ˈɑːn",
     "ukphone": "ˌpɑːs ˈɒn"
   },
   {
@@ -876,10 +878,10 @@
   {
     "name": "theatre",
     "trans": [
-      "n. 戏院；剧场；露天剧场 (AmE theater)"
+      "n. 戏院；剧场；露天剧场（美式拼写 theater）"
     ],
     "usphone": "ˈθiːətər",
-    "ukphone": "ˈθɪətə"
+    "ukphone": "ˈθɪətə(r)"
   },
   {
     "name": "firework",
@@ -918,8 +920,8 @@
     "trans": [
       "察看，观察(有趣或有吸引力的人或事物)"
     ],
-    "usphone": "tʃek aʊt",
-    "ukphone": "tʃek aʊt"
+    "usphone": "ˌtʃek ˈaʊt",
+    "ukphone": "ˌtʃek ˈaʊt"
   },
   {
     "name": "information",
@@ -932,7 +934,7 @@
   {
     "name": "since",
     "trans": [
-      "prep. 自......以来；自......以后"
+      "prep. 自……以来；自……以后"
     ],
     "usphone": "sɪns",
     "ukphone": "sɪns"
@@ -992,15 +994,15 @@
       "n. 日历；历法"
     ],
     "usphone": "ˈkælɪndər",
-    "ukphone": "ˈkælɪndə"
+    "ukphone": "ˈkælɪndə(r)"
   },
   {
     "name": "lunar calendar",
     "trans": [
       "农历"
     ],
-    "usphone": "ˌlunɚ ˈkæləndɚ",
-    "ukphone": "ˌluːnə ˈkælɪndə"
+    "usphone": "ˌluːnər ˈkælɪndər",
+    "ukphone": "ˌluːnə ˈkælɪndə(r)"
   },
   {
     "name": "reunion",
@@ -1135,7 +1137,7 @@
     "trans": [
       "adj. 湿的；潮湿的"
     ],
-    "usphone": "wɛt",
+    "usphone": "wet",
     "ukphone": "wet"
   },
   {
@@ -1169,12 +1171,12 @@
       "n. 温度；气温"
     ],
     "usphone": "ˈtemprətʃər",
-    "ukphone": "ˈtemprətʃə"
+    "ukphone": "ˈtemprətʃə(r)"
   },
   {
     "name": "drop",
     "trans": [
-      "v. 降低；减少"
+      "v. 降低；减少；落下"
     ],
     "usphone": "drɑːp",
     "ukphone": "drɒp"
@@ -1242,7 +1244,7 @@
       "n. 雾"
     ],
     "usphone": "fɔːɡ",
-    "ukphone": "fɒg"
+    "ukphone": "fɒɡ"
   },
   {
     "name": "skate",
@@ -1319,7 +1321,7 @@
   {
     "name": "hit",
     "trans": [
-      "v. 达到(某水平)"
+      "v. 达到（某水平）"
     ],
     "usphone": "hɪt",
     "ukphone": "hɪt"
@@ -1416,7 +1418,7 @@
   {
     "name": "leaf",
     "trans": [
-      "n. 叶子 (pl.leaves)"
+      "n. 叶子（复数 leaves）"
     ],
     "usphone": "liːf",
     "ukphone": "liːf"
@@ -1473,7 +1475,7 @@
   {
     "name": "worse",
     "trans": [
-      "adj. (bad的比较级)更差的；更糟的"
+      "adj. 更差的；更糟的（bad 的比较级）"
     ],
     "usphone": "wɜːrs",
     "ukphone": "wɜːs"
@@ -1489,15 +1491,15 @@
   {
     "name": "regards",
     "trans": [
-      "n. (pl.)致意；问候"
+      "n. 致意；问候"
     ],
-    "usphone": "rɪˈɡɑrdz",
-    "ukphone": "ri'ga:dz"
+    "usphone": "rɪˈɡɑːrdz",
+    "ukphone": "rɪˈɡɑːdz"
   },
   {
     "name": "neighbourhood",
     "trans": [
-      "n. 街区；邻近的地方 (AmE neighborhood)"
+      "n. 街区；邻近的地方（美式拼写 neighborhood）"
     ],
     "usphone": "ˈneɪbərhʊd",
     "ukphone": "ˈneɪbəhʊd"
@@ -1540,7 +1542,7 @@
       "n. 瓶子"
     ],
     "usphone": "ˈbɑːtl",
-    "ukphone": "ˈbɒt(ə)l"
+    "ukphone": "ˈbɒtl"
   },
   {
     "name": "repair",
@@ -1548,7 +1550,7 @@
       "v. 修理；修补"
     ],
     "usphone": "rɪˈper",
-    "ukphone": "rɪˈpeə"
+    "ukphone": "rɪˈpeə(r)"
   },
   {
     "name": "item",
@@ -1561,7 +1563,7 @@
   {
     "name": "sort",
     "trans": [
-      "v. 整理；把......分类"
+      "v. 整理；把……分类"
     ],
     "usphone": "sɔːrt",
     "ukphone": "sɔːt"
@@ -1587,8 +1589,8 @@
     "trans": [
       "捡起；拾起"
     ],
-    "usphone": "pɪk ʌp",
-    "ukphone": "pɪk ʌp"
+    "usphone": "ˌpɪk ˈʌp",
+    "ukphone": "ˌpɪk ˈʌp"
   },
   {
     "name": "plastic",
@@ -1635,7 +1637,7 @@
   {
     "name": "tooth",
     "trans": [
-      "n. 牙；齿 (pl. teeth)"
+      "n. 牙；齿（复数 teeth）"
     ],
     "usphone": "tuːθ",
     "ukphone": "tuːθ"
@@ -1678,7 +1680,7 @@
       "n. 商店；店铺"
     ],
     "usphone": "stɔːr",
-    "ukphone": "stɔː"
+    "ukphone": "stɔː(r)"
   },
   {
     "name": "even",
@@ -1686,14 +1688,14 @@
       "adv. (强调出乎意料)甚至，连，即使"
     ],
     "usphone": "ˈiːvn",
-    "ukphone": "ˈiːv(ə)n"
+    "ukphone": "ˈiːvn"
   },
   {
     "name": "huge",
     "trans": [
       "adj. 巨大的；极多的；程度高的"
     ],
-    "usphone": "hjudʒ",
+    "usphone": "hjuːdʒ",
     "ukphone": "hjuːdʒ"
   },
   {
@@ -1723,7 +1725,7 @@
   {
     "name": "transport",
     "trans": [
-      "n. 交通车辆；旅行方式"
+      "n. 交通工具；交通"
     ],
     "usphone": "ˈtrænspɔːrt",
     "ukphone": "ˈtrænspɔːt"
@@ -1773,8 +1775,8 @@
     "trans": [
       "adj. 低能耗的"
     ],
-    "usphone": "ˌloʊ ˈɛnɚdʒi",
-    "ukphone": "ˌləʊ ˈɛnədʒi"
+    "usphone": "ˌloʊ ˈenərdʒi",
+    "ukphone": "ˌləʊ ˈenədʒi"
   },
   {
     "name": "however",
@@ -1822,7 +1824,7 @@
       "n. 改变者；改进者"
     ],
     "usphone": "ˈtʃeɪndʒər",
-    "ukphone": "ˈtʃeɪndʒə"
+    "ukphone": "ˈtʃeɪndʒə(r)"
   },
   {
     "name": "scientist",
@@ -1886,22 +1888,22 @@
       "v. 发现"
     ],
     "usphone": "dɪˈskʌvər",
-    "ukphone": "dɪˈskʌvə"
+    "ukphone": "dɪˈskʌvə(r)"
   },
   {
     "name": "general",
     "trans": [
       "adj. 全体的；普遍的；总的"
     ],
-    "usphone": "ˈdʒenrəl",
-    "ukphone": "ˈdʒenrəl"
+    "usphone": "ˈdʒenərəl",
+    "ukphone": "ˈdʒenərəl"
   },
   {
     "name": "smart",
     "trans": [
       "adj. 聪明的；机敏的"
     ],
-    "usphone": "smɑrt",
+    "usphone": "smɑːrt",
     "ukphone": "smɑːt"
   },
   {
@@ -1926,15 +1928,15 @@
       "n. 电；电力供应"
     ],
     "usphone": "ˈpaʊər",
-    "ukphone": "ˈpaʊə"
+    "ukphone": "ˈpaʊə(r)"
   },
   {
     "name": "power station",
     "trans": [
       "发电站；发电厂"
     ],
-    "usphone": "ˈpaʊɚ ˌsteɪʃən",
-    "ukphone": "ˈpaʊə ˌsteɪʃən"
+    "usphone": "ˈpaʊər steɪʃn",
+    "ukphone": "ˈpaʊə steɪʃn"
   },
   {
     "name": "die",
@@ -1965,7 +1967,7 @@
     "trans": [
       "n. 救助者；救星"
     ],
-    "usphone": "ˈseɪvə(r)",
+    "usphone": "ˈseɪvər",
     "ukphone": "ˈseɪvə(r)"
   },
   {
@@ -1979,16 +1981,17 @@
   {
     "name": "Traditional Chinese Medicine",
     "trans": [
-      "中药",
-      "也作 TCM"
-    ]
+      "中医；中药（缩写 TCM）"
+    ],
+    "usphone": "trəˌdɪʃənl ˌtʃaɪniːz ˈmedɪsn",
+    "ukphone": "trəˌdɪʃənl ˌtʃaɪniːz ˈmedɪsn"
   },
   {
     "name": "spend",
     "trans": [
-      "v. 花(时间);度过"
+      "v. 花（时间）；度过"
     ],
-    "usphone": "spɛnd",
+    "usphone": "spend",
     "ukphone": "spend"
   },
   {
@@ -2029,7 +2032,7 @@
       "v. 钦佩；赞赏；仰慕"
     ],
     "usphone": "ədˈmaɪər",
-    "ukphone": "ədˈmaɪə"
+    "ukphone": "ədˈmaɪə(r)"
   },
   {
     "name": "herb",
@@ -2044,8 +2047,8 @@
     "trans": [
       "int. 请再说一遍"
     ],
-    "usphone": "ˈpɑːrd(ə)n",
-    "ukphone": "ˈpɑːd(ə)n"
+    "usphone": "ˈpɑːrdn",
+    "ukphone": "ˈpɑːdn"
   },
   {
     "name": "pain",
@@ -2067,15 +2070,17 @@
     "name": "beg your pardon",
     "trans": [
       "请原谅；请再说一遍"
-    ]
+    ],
+    "usphone": "ˌbeɡ jər ˈpɑːrdn",
+    "ukphone": "ˌbeɡ jə ˈpɑːdn"
   },
   {
     "name": "storyteller",
     "trans": [
       "n. 讲故事的人"
     ],
-    "usphone": "ˈstɔːriˌtɛlɚ",
-    "ukphone": "ˈstɔ:ritelə(r)"
+    "usphone": "ˈstɔːritelər",
+    "ukphone": "ˈstɔːritelə(r)"
   },
   {
     "name": "poem",
@@ -2124,14 +2129,14 @@
       "n. 角色"
     ],
     "usphone": "ˈkærəktər",
-    "ukphone": "ˈkærəktə"
+    "ukphone": "ˈkærəktə(r)"
   },
   {
     "name": "stage",
     "trans": [
       "n. 舞台"
     ],
-    "usphone": "stedʒ",
+    "usphone": "steɪdʒ",
     "ukphone": "steɪdʒ"
   },
   {
@@ -2170,9 +2175,9 @@
   {
     "name": "until",
     "trans": [
-      "conj. 直到......为止 (=till)"
+      "conj. 直到……为止（也作 till）"
     ],
-    "usphone": "ənˈtɪl",
+    "usphone": "ʌnˈtɪl",
     "ukphone": "ənˈtɪl"
   },
   {
