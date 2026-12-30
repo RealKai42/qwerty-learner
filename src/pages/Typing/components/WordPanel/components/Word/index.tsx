@@ -57,6 +57,7 @@ import { formatHotkey, isControlChosenByKeyboard } from '@/utils/hotkeys'
 import { readImePunctuation } from '@/utils/inputMethod'
 import { hepburnToKunreiShiki, matchRomajiInput } from '@/utils/kana'
 import { NO_OPEN_KEYS, drawTyped, hasLatinAccents, hasLetterKeys, readLetterKey } from '@/utils/letterKeys'
+import { getThinkingTime } from '@/utils/review/slowRecall'
 import { hasOwnWriting, isWritingHidden } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
 import type { MutableRefObject } from 'react'
@@ -471,14 +472,9 @@ export default function WordComponent({
             return
           }
 
-          // Space skips the pause. Pressed a moment late, it is not a mistake in the next word. Without the number of letters, it
-          // can also stand for the end of the word before.
-          if (
-            (completionPauseConfig.isOpen || isLetterCountHidden) &&
-            updateAction.value === ' ' &&
-            wordState.inputWord.length === 0 &&
-            wordState.displayWord[0] !== EXPLICIT_SPACE
-          ) {
+          // Many end a word with a space, as in any text. It belongs to the word before, and is no mistake in this one. Neither is one
+          // that skips the pause of the word before a moment too late.
+          if (updateAction.value === ' ' && wordState.inputWord.length === 0 && wordState.displayWord[0] !== EXPLICIT_SPACE) {
             updateAction.event.preventDefault()
             return
           }
@@ -518,9 +514,7 @@ export default function WordComponent({
     [
       addLetters,
       canCorrectInput,
-      completionPauseConfig.isOpen,
       hearAgain,
-      isLetterCountHidden,
       isListening,
       isWaitingForCorrection,
       playBeepSound,
@@ -930,20 +924,19 @@ export default function WordComponent({
       pending.saved = true
       const isPeeked = takeShown(word, pending.practiceId) || isPeekedRef.current
       if (isPeeked) dispatch({ type: TypingStateActionType.REPORT_PEEKED_WORD })
-      saveWordRecord(
-        pending.createRecord({
-          word: word.name,
-          wrongCount: wordState.wrongCount,
-          letterTimeArray: wordState.letterTimeArray,
-          letterMistake: wordState.letterMistake,
-          isPeeked,
-          dictation: getDictation(),
-          isListening: isListening && !hasNoSound,
-          firstKeyTime: firstKeyTimeRef.current,
-        }),
-        pending.draft ?? createWordDraft(),
-        pending.practiceId,
-      )
+      const record = pending.createRecord({
+        word: word.name,
+        wrongCount: wordState.wrongCount,
+        letterTimeArray: wordState.letterTimeArray,
+        letterMistake: wordState.letterMistake,
+        isPeeked,
+        dictation: getDictation(),
+        isListening: isListening && !hasNoSound,
+        firstKeyTime: firstKeyTimeRef.current,
+      })
+      const thinkingTime = getThinkingTime(record)
+      if (thinkingTime !== undefined) dispatch({ type: TypingStateActionType.REPORT_THINKING_TIME, time: thinkingTime })
+      saveWordRecord(record, pending.draft ?? createWordDraft(), pending.practiceId)
     }
     if (!completionPauseConfig.isOpen) {
       onFinish()
@@ -1081,7 +1074,9 @@ export default function WordComponent({
         </div>
         <div ref={detailsRef} className="flex min-h-8 items-center justify-center gap-1.5">
           {/* The phonetic gives away much of the spelling. */}
-          {phoneticConfig.isOpen && (!isListening || isMeaningDue || isHoveringWord) && <Phonetic word={word} />}
+          {phoneticConfig.isOpen && (!isListening || isMeaningDue || isHoveringWord) && (
+            <Phonetic word={word} wordSize={drawnWord.length > LONG_TEXT_LENGTH ? undefined : foreignFont} />
+          )}
           {pronunciationIsOpen && (
             <WordPronunciationIcon
               word={word}

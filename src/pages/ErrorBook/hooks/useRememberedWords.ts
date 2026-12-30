@@ -26,7 +26,8 @@ export function useRememberedWords() {
   const listRef = useRef<HTMLUListElement | null>(null)
   const waitingRef = useRef<ReadonlySet<string>>()
   const readRef = useRef<Promise<void>>(Promise.resolve())
-  const movedAtRef = useRef(-Infinity)
+  /** Where the rows were before they made room for the words, and when that was. */
+  const beforeRef = useRef<{ time: number; tops: Map<Element, number> }>()
 
   /** Call when the rows change anyway. */
   const apply = useCallback(() => {
@@ -37,7 +38,10 @@ export function useRememberedWords() {
 
   const applyUnlessInUse = useCallback(() => {
     if (!waitingRef.current || isInUse(listRef.current)) return
-    if (listRef.current) movedAtRef.current = performance.now()
+    if (listRef.current) {
+      const rows = Array.from(listRef.current.children) as HTMLElement[]
+      beforeRef.current = { time: performance.now(), tops: new Map(rows.map((row) => [row, row.offsetTop])) }
+    }
     apply()
   }, [apply])
 
@@ -58,7 +62,11 @@ export function useRememberedWords() {
   }, [applyUnlessInUse])
 
   const ignoreLateTap = useCallback((event: MouseEvent) => {
-    if (performance.now() - movedAtRef.current < LATE_TAP) event.stopPropagation()
+    const before = beforeRef.current
+    if (!before || performance.now() - before.time >= LATE_TAP) return
+    const row = Array.from(event.currentTarget.children).find((child) => child.contains(event.target as Node)) as HTMLElement | undefined
+    // Most of the time, no row has moved, or only the ones further down.
+    if (row && before.tops.get(row) !== row.offsetTop) event.stopPropagation()
   }, [])
 
   return { words, load, apply, listRef, listProps: { onMouseLeave: applyUnlessInUse, onClickCapture: ignoreLateTap } }

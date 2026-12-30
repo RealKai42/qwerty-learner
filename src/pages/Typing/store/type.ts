@@ -28,6 +28,8 @@ export type UserInputLog = {
   wrongLetters?: number[]
   /** The answer was looked up during a dictation. */
   isPeeked?: boolean
+  /** How long the user has thought about the word in a dictation, see `getThinkingTime`. */
+  thinkingTime?: number
   /** The word was typed to its end, and not skipped. */
   isFinished?: boolean
 }
