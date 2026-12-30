@@ -16,7 +16,7 @@ export const splitLetter = (letter: string): string[] =>
 export type OpenKeys = {
   /** The keys of a letter that needs more of them: the first `s` of the `ss` for ß, or the `o` of the `oe` for œ, or the ㅎ and ㅏ of 학. */
   typed: string[]
-  /** The `e` of `ue` may still follow, after the `u` has already given the ü. */
+  /** The `e` of `ue` may still follow, after the `u` has already given the ü. As a capital, it can be either. */
   spare: string
 }
 
@@ -30,6 +30,28 @@ export type AccentReading = { open: OpenKeys } & (
   | { kind: 'spare' }
   | { kind: 'other' }
 )
+
+/** The `e` that can come after a letter, as in `ue`. A capital letter can have a small one or a capital. */
+function getSpare(letter: string): string {
+  const spare = GERMAN_SPELLINGS[letter.toLowerCase()]?.[1] ?? ''
+  return letter === letter.toLowerCase() ? spare : spare.toUpperCase()
+}
+
+/** What is still to come after a wrong key when the mistake stays: the rest of a syllable, the second key of ß, or the e of `ue`. */
+export function readRest(expected: string, open: OpenKeys): { keysToPass: number; open: OpenKeys } {
+  return {
+    keysToPass: Math.max(0, splitLetter(expected).length - open.typed.length - 1),
+    open: { typed: [], spare: getSpare(expected) },
+  }
+}
+
+/** Reads a key while some of the wrong letter are still to come. Another key than the right one still belongs to a syllable, but not to ß. */
+export function readRestKey(expected: string, key: string, keysToPass: number): 'right' | 'passed' | 'other' {
+  const letters = splitLetter(expected)
+  const next = letters[letters.length - keysToPass]
+  if (isHangul(expected)) return key === next ? 'right' : 'passed'
+  return key.toLowerCase() === next ? 'right' : 'other'
+}
 
 /** Languages in Latin letters, some of which the usual keyboard does not have. */
 export const hasLatinAccents = (language: LanguageType) => ['de', 'fr', 'es'].includes(language)
@@ -70,23 +92,26 @@ export function readLetterKey(expected: string | undefined, key: string, open: O
   if (expected !== undefined) {
     if (isSame(expected)) {
       // In säen, the first e after a plain a can be either of the two.
-      const spare = open.spare === expected.toLowerCase() ? open.spare : ''
+      const spare = open.spare.toLowerCase() === expected.toLowerCase() ? open.spare : ''
       return { kind: 'letter', letter: expected, isPlain: false, open: { typed: [], spare } }
     }
-    const spelling = GERMAN_SPELLINGS[expected.toLowerCase()]
     const pair = LETTER_PAIRS[expected.toLowerCase()]
     if (pair) {
       const at = open.typed.length
-      if (key.toLowerCase() === pair[at]) {
+      const isCapital = expected !== expected.toLowerCase()
+      // Œ begins with a capital, and goes on with either.
+      if (isCapital ? key.toLowerCase() === pair[at] && (at > 0 || isSame(pair[at].toUpperCase())) : isSame(pair[at])) {
         return at > 0
           ? { kind: 'letter', letter: expected, isPlain: false, open: closed }
           : { kind: 'half', open: { typed: [key], spare: '' } }
       }
     } else if (isSame(withoutAccent(expected))) {
-      return { kind: 'letter', letter: expected, isPlain: true, open: { typed: [], spare: spelling?.[1] ?? '' } }
+      return { kind: 'letter', letter: expected, isPlain: true, open: { typed: [], spare: getSpare(expected) } }
     }
   }
-  if (open.spare && key.toLowerCase() === open.spare) return { kind: 'spare', open: closed }
+  const isEitherCase = isIgnoreCase || open.spare !== open.spare.toLowerCase()
+  if (open.spare && (isEitherCase ? key.toLowerCase() === open.spare.toLowerCase() : key === open.spare))
+    return { kind: 'spare', open: closed }
   return { kind: 'other', open: closed }
 }
 

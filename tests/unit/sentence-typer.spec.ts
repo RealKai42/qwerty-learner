@@ -80,3 +80,128 @@ test('the signs before a Spanish question are typed with the usual ones', () => 
   own.type('¿Qué tal? ¡Bien!')
   expect(own.results).toHaveLength(1)
 })
+
+/** Types with this time between two keys. */
+function typeEvery(typer: SentenceTyper, keys: string, gap: number) {
+  const { now } = performance
+  let time = 1000
+  performance.now = () => time
+  for (const key of keys) {
+    typer.type(key)
+    time += gap
+  }
+  performance.now = now
+}
+
+for (const [text, keys, count] of [
+  ['한국', 'ㅎㅏㄴㄱㅜㄱ', 6],
+  ['Fuß', 'fuss', 4],
+  ['sœur', 'soeur', 5],
+  ['für', 'fur', 3],
+  // As on a phone, the e that may be left out does not count.
+  ['für', 'fuer', 3],
+  ['niño', 'nino', 4],
+  ['"한국"', 'ㅎㅏㄴㄱㅜㄱ', 6],
+] as const) {
+  test(`every key of ${text} counts, and so does its time: ${keys}`, () => {
+    const { typer, results } = start(text)
+    typeEvery(typer, keys, 200)
+    expect(results[0]).toMatchObject({ correctCount: count, wrongCount: 0, time: (keys.length - 1) * 200 })
+  })
+}
+
+test('the time of a syllable is that of all its keys, and the first one starts the word', () => {
+  const { typer, results } = start('한국')
+  expect(typer.hasBegunWord).toBe(false)
+  typer.type('ㅎ')
+  expect(typer.hasBegunWord).toBe(true)
+  typer.deleteBackward(false)
+  expect(typer.hasBegunWord).toBe(false)
+  typeEvery(typer, 'ㅎㅏㄴㄱㅜㄱ', 200)
+  expect(results[0].keys[0]).toMatchObject({ word: '한국', timing: [600] })
+})
+
+test('a syllable in part is behind the quotation mark, which can be left out', () => {
+  const { typer, results, type } = start('"한국"', { onMistake: 'continue' })
+  type('ㅎ')
+  expect(typer.word).toMatchObject({ position: 1, marks: ['right'], open: { typed: ['ㅎ'] } })
+  type('ㅓㄴㄱㅜㄱ')
+  expect(typer.word.marks.slice(0, 3)).toEqual(['right', { typed: 'ㅓ' }, 'right'])
+  expect(typer.word).toMatchObject({ mistakeCount: 1, wrongKeys: { 1: ['ㅓ'] } })
+  expect(results[0]).toMatchObject({ correctCount: 5, wrongCount: 1 })
+})
+
+for (const [text, keys] of [
+  ['"한국"', 'ㅂㅏㄴㄱㅜㄱ'],
+  ['"hello"', 'xello'],
+  ['„Straße“', 'xtrasse'],
+  ['¡Hola!', 'xola'],
+  // The other key of the letter is still to come, however it is typed.
+  ['sœur', 'sxeur'],
+  ['sœur', 'soxur'],
+  ['Straße', 'straxse'],
+  ['Straße', 'strasxe'],
+  ['Fuß', 'fuxs'],
+] as const) {
+  test(`with mistakes that stay, ${keys} for ${text} is one mistake`, () => {
+    const { typer, results, type } = start(text, { onMistake: 'continue' })
+    type(keys)
+    expect(typer.word.mistakeCount).toBe(1)
+    expect(results[0]).toMatchObject({ correctCount: keys.length - 1, wrongCount: 1 })
+  })
+}
+
+test('a wrong letter that goes away is on show in its own place', () => {
+  const { typer, type } = start('"한국"')
+  type('ㅎㅓ')
+  expect(typer.word.marks).toEqual(['right', { typed: 'ㅓ' }])
+})
+
+test('the sentence is typed with the last key of a wrong syllable, or with the space', () => {
+  const { results, type } = start('한국', { onMistake: 'continue' })
+  type('ㅎㅏㄴㅂㅜ')
+  expect(results).toHaveLength(0)
+  type('ㄱ')
+  expect(results[0]).toMatchObject({ correctCount: 5, wrongCount: 1 })
+  const early = start('한국', { onMistake: 'continue' })
+  early.type('ㅎㅏㄴㅂ ')
+  expect(early.results).toHaveLength(1)
+  expect(early.typer.isDone).toBe(true)
+})
+
+test('a space in the middle of a syllable is a mistake, and one too many before it is not', () => {
+  const { typer, type } = start('한국')
+  type(' ')
+  expect(typer.word.mistakeCount).toBe(0)
+  type('ㅎ ')
+  expect(typer.word.mistakeCount).toBe(1)
+})
+
+test('with mistakes that stay, the e of ue may follow a wrong ü, and a key of its own may be wrong too', () => {
+  for (const [text, keys] of [
+    ['für', 'fxer'],
+    ['für', 'fxr'],
+    ['Straße', 'straxe'],
+    ['sœur', 'sxur'],
+  ]) {
+    const { typer, results, type } = start(text, { onMistake: 'continue' })
+    type(keys)
+    expect(typer.word.mistakeCount, keys).toBe(1)
+    expect(results[0], keys).toMatchObject({ wrongCount: 1 })
+  }
+})
+
+test('capital letters count in strict typing, also where two keys give one letter', () => {
+  const count = (text: string, keys: string) => {
+    const { typer, type } = start(text, { isStrict: true })
+    type(keys)
+    return typer.word.mistakeCount
+  }
+  expect(count('Fuß', 'FuSS')).toBe(1)
+  expect(count('Fuß', 'FusS')).toBe(1)
+  expect(count('für', 'fuEr')).toBe(1)
+  expect(count('Œuvre', 'oeuvre')).toBe(1)
+  for (const keys of ['Fuss', 'Fuß']) expect(count('Fuß', keys)).toBe(0)
+  for (const keys of ['Oeuvre', 'OEuvre']) expect(count('Œuvre', keys)).toBe(0)
+  for (const keys of ['Uebung', 'UEbung', 'Ubung']) expect(count('Übung', keys)).toBe(0)
+})
