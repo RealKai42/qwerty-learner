@@ -1116,8 +1116,8 @@
   {
     "name": "steady",
     "trans": [
-      "n. 关系固定的情侣；固定支架",
       "adj. 稳定的；不变的；沉着的",
+      "n. 关系固定的情侣；固定支架",
       "vt. 使稳定；稳固；使坚定",
       "adv. 稳定地；稳固地",
       "vi. 稳固"
@@ -1477,7 +1477,7 @@
   {
     "name": "moderate",
     "trans": [
-      "adj. 稳健的，温和的；适度的，中等的；有节制的",
+      "adj. 适度的，中等的；稳健的，温和的；有节制的",
       "vi. 变缓和，变弱",
       "vt. 节制；减轻"
     ],
@@ -1693,7 +1693,7 @@
   {
     "name": "critical",
     "trans": [
-      "adj. 决定性的；鉴定的；[核] 临界的；批评的，爱挑剔的；危险的；评论的"
+      "adj. 决定性的；批评的，爱挑剔的；危险的；评论的；鉴定的；[核] 临界的"
     ],
     "usphone": "ˈkrɪtɪkl",
     "ukphone": "ˈkrɪtɪkl"
@@ -2563,7 +2563,7 @@
   {
     "name": "technical",
     "trans": [
-      "adj. 工艺的，科技的；技术上的；专门的"
+      "adj. 技术上的；专门的；工艺的，科技的"
     ],
     "usphone": "ˈteknɪkl",
     "ukphone": "ˈteknɪkl"
@@ -3317,7 +3317,7 @@
   {
     "name": "sharp",
     "trans": [
-      "adj. 急剧的；锋利的；强烈的；敏捷的；刺耳的",
+      "adj. 锋利的；急剧的；强烈的；敏捷的；刺耳的",
       "n. 尖头；骗子；内行",
       "vt. 磨快；把音调升高",
       "adv. 急剧地；锐利地；突然地",
@@ -3495,7 +3495,7 @@
   {
     "name": "transmission",
     "trans": [
-      "n. 传动装置，[机] 变速器；传递；传送；播送"
+      "n. 传送；传递；播送；传动装置，[机] 变速器"
     ],
     "usphone": "trænzˈmɪʃn",
     "ukphone": "trænzˈmɪʃn"
@@ -4721,7 +4721,7 @@
   {
     "name": "counterpart",
     "trans": [
-      "n. 副本；配对物；极相似的人或物"
+      "n. 对应的人或物；极相似的人或物；配对物；副本"
     ],
     "usphone": "ˈkaʊntərpɑːrt",
     "ukphone": "ˈkaʊntəpɑːt"
@@ -4839,8 +4839,8 @@
   {
     "name": "complex",
     "trans": [
-      "n. 复合体；综合设施",
-      "adj. 复杂的；合成的"
+      "adj. 复杂的；合成的",
+      "n. 复合体；综合设施"
     ],
     "usphone": "kəmˈpleks",
     "ukphone": "ˈkɒmpleks"
@@ -6003,8 +6003,8 @@
   {
     "name": "susceptible",
     "trans": [
-      "n. 易得病的人",
-      "adj. 易受影响的；易感动的；容许…的"
+      "adj. 易受影响的；易感动的；容许…的",
+      "n. 易得病的人"
     ],
     "usphone": "səˈseptəbl",
     "ukphone": "səˈseptəbl"
@@ -6169,7 +6169,7 @@
   {
     "name": "scenario",
     "trans": [
-      "n. 方案；情节；剧本；设想"
+      "n. 设想；方案；情节；剧本"
     ],
     "usphone": "səˈnærioʊ",
     "ukphone": "səˈnɑːriəʊ"
@@ -6360,7 +6360,7 @@
   {
     "name": "suit",
     "trans": [
-      "n. 诉讼；恳求；套装，西装；一套外衣",
+      "n. 套装，西装；一套外衣；诉讼；恳求",
       "vt. 适合；使适应",
       "vi. 合适；相称"
     ],
@@ -6617,7 +6617,7 @@
   {
     "name": "importance",
     "trans": [
-      "n. 价值；重要；重大；傲慢"
+      "n. 重要，重要性；重大；价值；傲慢"
     ],
     "usphone": "ɪmˈpɔːrtns",
     "ukphone": "ɪmˈpɔːtns"
@@ -7765,7 +7765,7 @@
   {
     "name": "reminder",
     "trans": [
-      "n. 暗示；提醒的人/物；催单"
+      "n. 提醒的人/物；催单；暗示"
     ],
     "usphone": "rɪˈmaɪndər",
     "ukphone": "rɪˈmaɪndə(r)"
@@ -7813,7 +7813,7 @@
   {
     "name": "arrangement",
     "trans": [
-      "n. 布置；整理；准备"
+      "n. 安排；布置；整理；准备"
     ],
     "usphone": "əˈreɪndʒmənt",
     "ukphone": "əˈreɪndʒmənt"
@@ -8121,8 +8121,8 @@
   {
     "name": "affluent",
     "trans": [
-      "n. 支流；富人",
-      "adj. 富裕的；丰富的；流畅的"
+      "adj. 富裕的；丰富的；流畅的",
+      "n. 支流；富人"
     ],
     "usphone": "ˈæfluənt",
     "ukphone": "ˈæfluənt"
@@ -8454,7 +8454,7 @@
   {
     "name": "expansion",
     "trans": [
-      "n. 膨胀；阐述；扩张物"
+      "n. 扩大；膨胀；阐述；扩张物"
     ],
     "usphone": "ɪkˈspænʃən",
     "ukphone": "ɪksˈpænʃᵊn"
@@ -8635,8 +8635,8 @@
   {
     "name": "combine",
     "trans": [
-      "n. 联合收割机；联合企业",
       "vt. 使化合；使联合，使结合",
+      "n. 联合收割机；联合企业",
       "vi. 联合，结合；化合"
     ],
     "usphone": "kəmˈbaɪn",
@@ -8720,7 +8720,7 @@
   {
     "name": "neat",
     "trans": [
-      "adj. 灵巧的；整洁的；优雅的；齐整的；未搀水的；平滑的"
+      "adj. 整洁的；齐整的；灵巧的；优雅的；未搀水的；平滑的"
     ],
     "usphone": "niːt",
     "ukphone": "niːt"
@@ -9139,7 +9139,7 @@
   {
     "name": "context",
     "trans": [
-      "n. 环境；上下文；来龙去脉"
+      "n. 上下文；来龙去脉；环境"
     ],
     "usphone": "ˈkɑːntekst",
     "ukphone": "ˈkɒntekst"
@@ -9584,7 +9584,7 @@
   {
     "name": "stereotype",
     "trans": [
-      "n. 陈腔滥调，老套；铅版",
+      "n. 刻板印象；陈腔滥调，老套；铅版",
       "vt. 使用铅版；套用老套，使一成不变"
     ],
     "usphone": "ˈsteriətaɪp",
@@ -10658,8 +10658,8 @@
   {
     "name": "permanent",
     "trans": [
-      "n. 烫发（等于permanent wave）",
-      "adj. 永久的，永恒的；不变的"
+      "adj. 永久的，永恒的；不变的",
+      "n. 烫发（等于permanent wave）"
     ],
     "usphone": "ˈpɜːrmənənt",
     "ukphone": "ˈpɜːmənənt"
@@ -11212,8 +11212,8 @@
   {
     "name": "academic",
     "trans": [
-      "n. 大学生，大学教师；学者",
-      "adj. 学术的；理论的；学院的"
+      "adj. 学术的；理论的；学院的",
+      "n. 大学生，大学教师；学者"
     ],
     "usphone": "ˌækəˈdemɪk",
     "ukphone": "ˌækəˈdemɪk"
@@ -12613,8 +12613,8 @@
   {
     "name": "desirable",
     "trans": [
-      "n. 合意的人或事物",
-      "adj. 令人满意的；值得要的"
+      "adj. 令人满意的；值得要的",
+      "n. 合意的人或事物"
     ],
     "usphone": "dɪˈzaɪərəbl",
     "ukphone": "dɪˈzaɪərəbl"
@@ -12664,7 +12664,7 @@
   {
     "name": "arena",
     "trans": [
-      "n. 舞台；竞技场"
+      "n. 竞技场；舞台"
     ],
     "usphone": "əˈriːnə",
     "ukphone": "əˈriːnə"
@@ -12723,8 +12723,8 @@
   {
     "name": "familiar",
     "trans": [
-      "n. 常客；密友",
-      "adj. 熟悉的；常见的；亲近的"
+      "adj. 熟悉的；常见的；亲近的",
+      "n. 常客；密友"
     ],
     "usphone": "fəˈmɪliər",
     "ukphone": "fəˈmɪliə"
@@ -13580,7 +13580,7 @@
   {
     "name": "theatre",
     "trans": [
-      "n. 电影院，戏院；戏剧；阶梯式讲堂"
+      "n. 戏院，电影院；戏剧；阶梯式讲堂"
     ],
     "usphone": "ˈθiːətər",
     "ukphone": "ˈθɪətə"
@@ -13624,7 +13624,7 @@
   {
     "name": "resort",
     "trans": [
-      "n. 凭借，手段；度假胜地；常去之地",
+      "n. 度假胜地；常去之地；凭借，手段",
       "vi. 求助，诉诸；常去；采取某手段或方法"
     ],
     "usphone": "rɪˈzɔːrt",
@@ -14369,10 +14369,10 @@
   {
     "name": "hum",
     "trans": [
+      "vi. 发低哼声",
       "vt. 用哼声表示",
       "n. 嗡嗡声；哼声；杂声",
-      "int. 哼；嗯",
-      "vi. 发低哼声"
+      "int. 哼；嗯"
     ],
     "usphone": "hʌm",
     "ukphone": "hʌm"
@@ -14514,8 +14514,8 @@
   {
     "name": "dependent",
     "trans": [
-      "n. 依赖他人者；受赡养者",
-      "adj. 依靠的；从属的；取决于…的"
+      "adj. 依靠的；从属的；取决于…的",
+      "n. 依赖他人者；受赡养者"
     ],
     "usphone": "dɪˈpendənt",
     "ukphone": "dɪˈpendənt"
@@ -15071,9 +15071,9 @@
   {
     "name": "swallow",
     "trans": [
+      "vi. 吞下；咽下",
       "vt. 忍受；吞没",
-      "n. 燕子；一次吞咽的量",
-      "vi. 吞下；咽下"
+      "n. 燕子；一次吞咽的量"
     ],
     "usphone": "ˈswɑːloʊ",
     "ukphone": "ˈswɒləʊ"
@@ -15239,8 +15239,8 @@
   {
     "name": "partisan",
     "trans": [
-      "n. 游击队；虔诚信徒；党羽",
-      "adj. 党派的；效忠的；偏袒的；盲目推崇的"
+      "adj. 党派的；效忠的；偏袒的；盲目推崇的",
+      "n. 游击队；虔诚信徒；党羽"
     ],
     "usphone": "ˈpɑːrtəzn",
     "ukphone": "ˈpɑːtɪzæn"
@@ -15480,8 +15480,8 @@
   {
     "name": "everywhere",
     "trans": [
-      "n. 每个地方",
-      "adv. 到处"
+      "adv. 到处",
+      "n. 每个地方"
     ],
     "usphone": "ˈevriwer",
     "ukphone": "ˈevriweə(r)"
@@ -15497,8 +15497,8 @@
   {
     "name": "sociable",
     "trans": [
-      "n. 联谊会",
-      "adj. 社交的；好交际的；友善的"
+      "adj. 社交的；好交际的；友善的",
+      "n. 联谊会"
     ],
     "usphone": "ˈsoʊʃəbl",
     "ukphone": "ˈsəʊʃəbl"
@@ -16313,7 +16313,7 @@
   {
     "name": "bestow",
     "trans": [
-      "vt. 使用；授予；放置；留宿"
+      "vt. 授予；使用；放置；留宿"
     ],
     "usphone": "bɪˈstoʊ",
     "ukphone": "bɪˈstəʊ"
@@ -16909,8 +16909,8 @@
   {
     "name": "falter",
     "trans": [
-      "n. 踌躇；支吾；颤抖",
       "vi. 支吾；蹒跚地走",
+      "n. 踌躇；支吾；颤抖",
       "vt. 支吾地说；结巴地讲出"
     ],
     "usphone": "ˈfɔːltər",
@@ -17249,7 +17249,7 @@
   {
     "name": "punch",
     "trans": [
-      "vt. 开洞；以拳重击",
+      "vt. 以拳重击；开洞",
       "n. 冲压机；打洞器；钻孔机",
       "vi. 用拳猛击"
     ],
@@ -17377,7 +17377,7 @@
   {
     "name": "delusion",
     "trans": [
-      "n. 迷惑，欺骗；错觉；幻想"
+      "n. 错觉；幻想；迷惑，欺骗"
     ],
     "usphone": "dɪˈluːʒn",
     "ukphone": "dɪˈluːʒn"
@@ -19072,7 +19072,7 @@
   {
     "name": "absence",
     "trans": [
-      "n. 没有；缺乏；缺席；不注意"
+      "n. 缺席；缺乏；没有；不注意"
     ],
     "usphone": "ˈæbsəns",
     "ukphone": "ˈæbsəns"
@@ -20104,7 +20104,7 @@
   {
     "name": "inspection",
     "trans": [
-      "n. 视察，检查"
+      "n. 检查，视察"
     ],
     "usphone": "ɪnˈspekʃn",
     "ukphone": "ɪnˈspekʃn"
@@ -20581,9 +20581,9 @@
   {
     "name": "stipulate",
     "trans": [
+      "vt. 规定；保证",
       "adj. 有托叶的",
-      "vi. 规定；保证",
-      "vt. 规定；保证"
+      "vi. 规定；保证"
     ],
     "usphone": "ˈstɪpjuleɪt",
     "ukphone": "ˈstɪpjuleɪt"
@@ -20807,8 +20807,8 @@
   {
     "name": "exclusive",
     "trans": [
-      "n. 独家新闻；独家经营的项目；排外者",
-      "adj. 独有的；排外的；专一的"
+      "adj. 独有的；排外的；专一的",
+      "n. 独家新闻；独家经营的项目；排外者"
     ],
     "usphone": "ɪkˈskluːsɪv",
     "ukphone": "ɪkˈskluːsɪv"
@@ -20976,7 +20976,7 @@
   {
     "name": "constrain",
     "trans": [
-      "vt. 驱使；强迫；束缚"
+      "vt. 限制，束缚；强迫；驱使"
     ],
     "usphone": "kənˈstreɪn",
     "ukphone": "kənˈstreɪn"
@@ -21026,7 +21026,7 @@
   {
     "name": "assert",
     "trans": [
-      "vt. 维护，坚持；断言；主张；声称"
+      "vt. 断言；声称；主张；维护，坚持"
     ],
     "usphone": "əˈsɜːrt",
     "ukphone": "əˈsɜːt"
@@ -21340,8 +21340,8 @@
   {
     "name": "bombard",
     "trans": [
-      "n. 射石炮",
-      "vt. 轰炸；炮击"
+      "vt. 轰炸；炮击",
+      "n. 射石炮"
     ],
     "usphone": "bɑːmˈbɑːrd",
     "ukphone": "bɒmˈbɑːd"
@@ -21508,8 +21508,8 @@
   {
     "name": "immediately",
     "trans": [
-      "conj. 一…就",
-      "adv. 立即，立刻；直接地"
+      "adv. 立即，立刻；直接地",
+      "conj. 一…就"
     ],
     "usphone": "ɪˈmiːdiətli",
     "ukphone": "ɪˈmiːdiətli"
@@ -25267,7 +25267,7 @@
   {
     "name": "afford",
     "trans": [
-      "vt. 给予，提供；买得起"
+      "vt. 买得起；给予，提供"
     ],
     "usphone": "əˈfɔːrd",
     "ukphone": "əˈfɔːd"
@@ -25319,8 +25319,8 @@
   {
     "name": "incompatible",
     "trans": [
-      "n. 互不相容的人或事物",
-      "adj. 不相容的；矛盾的；不能同时成立的"
+      "adj. 不相容的；矛盾的；不能同时成立的",
+      "n. 互不相容的人或事物"
     ],
     "usphone": "ˌɪnkəmˈpætəbl",
     "ukphone": "ˌɪnkəmˈpætəbl"
@@ -25747,8 +25747,8 @@
   {
     "name": "tentative",
     "trans": [
-      "n. 假设，试验",
-      "adj. 试验性的，暂定的；踌躇的"
+      "adj. 试验性的，暂定的；踌躇的",
+      "n. 假设，试验"
     ],
     "usphone": "ˈtentətɪv",
     "ukphone": "ˈtentətɪv"
@@ -25934,8 +25934,8 @@
   {
     "name": "passive",
     "trans": [
-      "n. 被动语态",
-      "adj. 被动的，消极的；被动语态的"
+      "adj. 被动的，消极的；被动语态的",
+      "n. 被动语态"
     ],
     "usphone": "ˈpæsɪv",
     "ukphone": "ˈpæsɪv"
@@ -26180,7 +26180,7 @@
   {
     "name": "microbe",
     "trans": [
-      "n. 细菌，微生物"
+      "n. 微生物，细菌"
     ],
     "usphone": "ˈmaɪkroʊb",
     "ukphone": "ˈmaɪkrəʊb"
@@ -26188,7 +26188,7 @@
   {
     "name": "homogeneous",
     "trans": [
-      "adj. 均匀的；[数] 齐次的；同种的；同类的，同质的"
+      "adj. 同类的，同质的；同种的；均匀的；[数] 齐次的"
     ],
     "usphone": "ˌhoʊməˈdʒiːniəs",
     "ukphone": "ˌhɒməˈdʒiːniəs"
