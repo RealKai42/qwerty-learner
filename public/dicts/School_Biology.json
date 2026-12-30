@@ -1,0 +1,2228 @@
+[
+  {
+    "name": "organism",
+    "trans": [
+      "n. 生物，生物体"
+    ],
+    "usphone": "ˈɔːrɡənɪzəm",
+    "ukphone": "ˈɔːɡənɪzəm"
+  },
+  {
+    "name": "cell membrane",
+    "trans": [
+      "细胞膜"
+    ],
+    "usphone": "ˈsel ˈmembreɪn",
+    "ukphone": "ˈsel ˈmembreɪn"
+  },
+  {
+    "name": "cell wall",
+    "trans": [
+      "细胞壁"
+    ],
+    "usphone": "ˈsel ˈwɔːl",
+    "ukphone": "ˈsel ˈwɔːl"
+  },
+  {
+    "name": "cytoplasm",
+    "trans": [
+      "n. 细胞质"
+    ],
+    "usphone": "ˈsaɪtoʊplæzəm",
+    "ukphone": "ˈsaɪtəʊplæzəm"
+  },
+  {
+    "name": "nucleus",
+    "trans": [
+      "n. 细胞核；原子核"
+    ],
+    "usphone": "ˈnuːkliəs",
+    "ukphone": "ˈnjuːkliəs"
+  },
+  {
+    "name": "nucleolus",
+    "trans": [
+      "n. 核仁（细胞核里制造核糖体的部分）"
+    ],
+    "usphone": "nuːˈkliːələs",
+    "ukphone": "ˌnjuːkliˈəʊləs"
+  },
+  {
+    "name": "organelle",
+    "trans": [
+      "n. 细胞器"
+    ],
+    "usphone": "ˌɔːrɡəˈnel",
+    "ukphone": "ˌɔːɡəˈnel"
+  },
+  {
+    "name": "mitochondrion",
+    "trans": [
+      "n. 线粒体"
+    ],
+    "usphone": "ˌmaɪtoʊˈkɑːndriən",
+    "ukphone": "ˌmaɪtəʊˈkɒndriən"
+  },
+  {
+    "name": "chloroplast",
+    "trans": [
+      "n. 叶绿体"
+    ],
+    "usphone": "ˈklɔːrəplæst",
+    "ukphone": "ˈklɒrəplɑːst"
+  },
+  {
+    "name": "ribosome",
+    "trans": [
+      "n. 核糖体"
+    ],
+    "usphone": "ˈraɪbəsoʊm",
+    "ukphone": "ˈraɪbəsəʊm"
+  },
+  {
+    "name": "endoplasmic reticulum",
+    "trans": [
+      "内质网"
+    ],
+    "usphone": "ˌendoʊˈplæzmɪk rɪˈtɪkjələm",
+    "ukphone": "ˌendəʊˈplæzmɪk rɪˈtɪkjʊləm"
+  },
+  {
+    "name": "Golgi apparatus",
+    "trans": [
+      "高尔基体"
+    ],
+    "usphone": "ˈɡoʊldʒi ˌæpəˈrætəs",
+    "ukphone": "ˈɡɒldʒi ˌæpəˈreɪtəs"
+  },
+  {
+    "name": "lysosome",
+    "trans": [
+      "n. 溶酶体"
+    ],
+    "usphone": "ˈlaɪsəsoʊm",
+    "ukphone": "ˈlaɪsəsəʊm"
+  },
+  {
+    "name": "vacuole",
+    "trans": [
+      "n. 液泡"
+    ],
+    "usphone": "ˈvækjuoʊl",
+    "ukphone": "ˈvækjuəʊl"
+  },
+  {
+    "name": "vesicle",
+    "trans": [
+      "n. 囊泡"
+    ],
+    "usphone": "ˈvesɪkl",
+    "ukphone": "ˈvesɪkl"
+  },
+  {
+    "name": "cilia",
+    "trans": [
+      "n. 纤毛（复数）"
+    ],
+    "usphone": "ˈsɪliə",
+    "ukphone": "ˈsɪliə"
+  },
+  {
+    "name": "prokaryotic",
+    "trans": [
+      "adj. 原核的"
+    ],
+    "usphone": "ˌproʊˌkæriˈɑːtɪk",
+    "ukphone": "ˌprəʊˌkæriˈɒtɪk"
+  },
+  {
+    "name": "eukaryotic",
+    "trans": [
+      "adj. 真核的"
+    ],
+    "usphone": "ˌjuːˌkæriˈɑːtɪk",
+    "ukphone": "ˌjuːˌkæriˈɒtɪk"
+  },
+  {
+    "name": "tissue",
+    "trans": [
+      "n. 组织（功能相同的一群细胞）"
+    ],
+    "usphone": "ˈtɪʃuː",
+    "ukphone": "ˈtɪʃuː"
+  },
+  {
+    "name": "organ",
+    "trans": [
+      "n. 器官"
+    ],
+    "usphone": "ˈɔːrɡən",
+    "ukphone": "ˈɔːɡən"
+  },
+  {
+    "name": "microscope",
+    "trans": [
+      "n. 显微镜"
+    ],
+    "usphone": "ˈmaɪkrəskoʊp",
+    "ukphone": "ˈmaɪkrəskəʊp"
+  },
+  {
+    "name": "magnification",
+    "trans": [
+      "n. 放大倍数"
+    ],
+    "usphone": "ˌmæɡnɪfɪˈkeɪʃn",
+    "ukphone": "ˌmæɡnɪfɪˈkeɪʃn"
+  },
+  {
+    "name": "resolution",
+    "trans": [
+      "n. 分辨率；决心"
+    ],
+    "usphone": "ˌrezəˈluːʃn",
+    "ukphone": "ˌrezəˈluːʃn"
+  },
+  {
+    "name": "slide",
+    "trans": [
+      "n. 载玻片；滑梯",
+      "v. 滑动"
+    ],
+    "usphone": "slaɪd",
+    "ukphone": "slaɪd"
+  },
+  {
+    "name": "carbohydrate",
+    "trans": [
+      "n. 碳水化合物，糖类"
+    ],
+    "usphone": "ˌkɑːrboʊˈhaɪdreɪt",
+    "ukphone": "ˌkɑːbəʊˈhaɪdreɪt"
+  },
+  {
+    "name": "monosaccharide",
+    "trans": [
+      "n. 单糖"
+    ],
+    "usphone": "ˌmɑːnəˈsækəraɪd",
+    "ukphone": "ˌmɒnəˈsækəraɪd"
+  },
+  {
+    "name": "disaccharide",
+    "trans": [
+      "n. 二糖，双糖"
+    ],
+    "usphone": "daɪˈsækəraɪd",
+    "ukphone": "daɪˈsækəraɪd"
+  },
+  {
+    "name": "polysaccharide",
+    "trans": [
+      "n. 多糖"
+    ],
+    "usphone": "ˌpɑːliˈsækəraɪd",
+    "ukphone": "ˌpɒliˈsækəraɪd"
+  },
+  {
+    "name": "glucose",
+    "trans": [
+      "n. 葡萄糖（一种单糖）"
+    ],
+    "usphone": "ˈɡluːkoʊs",
+    "ukphone": "ˈɡluːkəʊs"
+  },
+  {
+    "name": "starch",
+    "trans": [
+      "n. 淀粉（植物储存的多糖）"
+    ],
+    "usphone": "stɑːrtʃ",
+    "ukphone": "stɑːtʃ"
+  },
+  {
+    "name": "glycogen",
+    "trans": [
+      "n. 糖原"
+    ],
+    "usphone": "ˈɡlaɪkədʒən",
+    "ukphone": "ˈɡlaɪkədʒən"
+  },
+  {
+    "name": "cellulose",
+    "trans": [
+      "n. 纤维素"
+    ],
+    "usphone": "ˈseljuloʊs",
+    "ukphone": "ˈseljuləʊs"
+  },
+  {
+    "name": "lipid",
+    "trans": [
+      "n. 脂质，脂类"
+    ],
+    "usphone": "ˈlɪpɪd",
+    "ukphone": "ˈlɪpɪd"
+  },
+  {
+    "name": "fatty acid",
+    "trans": [
+      "脂肪酸"
+    ],
+    "usphone": "ˈfæti ˈæsɪd",
+    "ukphone": "ˈfæti ˈæsɪd"
+  },
+  {
+    "name": "glycerol",
+    "trans": [
+      "n. 甘油"
+    ],
+    "usphone": "ˈɡlɪsərɔːl",
+    "ukphone": "ˈɡlɪsərɒl"
+  },
+  {
+    "name": "amino acid",
+    "trans": [
+      "氨基酸"
+    ],
+    "usphone": "əˈmiːnoʊ ˈæsɪd",
+    "ukphone": "əˈmiːnəʊ ˈæsɪd"
+  },
+  {
+    "name": "peptide bond",
+    "trans": [
+      "肽键"
+    ],
+    "usphone": "ˈpeptaɪd ˈbɑːnd",
+    "ukphone": "ˈpeptaɪd ˈbɒnd"
+  },
+  {
+    "name": "polypeptide",
+    "trans": [
+      "n. 多肽"
+    ],
+    "usphone": "ˌpɑːliˈpeptaɪd",
+    "ukphone": "ˌpɒliˈpeptaɪd"
+  },
+  {
+    "name": "protein",
+    "trans": [
+      "n. 蛋白质"
+    ],
+    "usphone": "ˈproʊtiːn",
+    "ukphone": "ˈprəʊtiːn"
+  },
+  {
+    "name": "haemoglobin",
+    "trans": [
+      "n. 血红蛋白（美式 hemoglobin）"
+    ],
+    "usphone": "ˈhiːməɡloʊbɪn",
+    "ukphone": "ˌhiːməˈɡləʊbɪn"
+  },
+  {
+    "name": "collagen",
+    "trans": [
+      "n. 胶原蛋白"
+    ],
+    "usphone": "ˈkɑːlədʒən",
+    "ukphone": "ˈkɒlədʒən"
+  },
+  {
+    "name": "Benedict's test",
+    "trans": [
+      "本尼迪克特试验（检验还原糖）"
+    ],
+    "usphone": "ˈbenɪdɪkts ˈtest",
+    "ukphone": "ˈbenɪdɪkts ˈtest"
+  },
+  {
+    "name": "biuret test",
+    "trans": [
+      "双缩脲试验（检验蛋白质）"
+    ],
+    "usphone": "ˌbaɪjuˈret ˈtest",
+    "ukphone": "ˈbaɪjʊret ˈtest"
+  },
+  {
+    "name": "enzyme",
+    "trans": [
+      "n. 酶"
+    ],
+    "usphone": "ˈenzaɪm",
+    "ukphone": "ˈenzaɪm"
+  },
+  {
+    "name": "substrate",
+    "trans": [
+      "n. 底物"
+    ],
+    "usphone": "ˈsʌbstreɪt",
+    "ukphone": "ˈsʌbstreɪt"
+  },
+  {
+    "name": "active site",
+    "trans": [
+      "（酶的）活性部位"
+    ],
+    "usphone": "ˈæktɪv ˈsaɪt",
+    "ukphone": "ˈæktɪv ˈsaɪt"
+  },
+  {
+    "name": "denature",
+    "trans": [
+      "v. （使）变性"
+    ],
+    "usphone": "ˌdiːˈneɪtʃər",
+    "ukphone": "ˌdiːˈneɪtʃə"
+  },
+  {
+    "name": "inhibitor",
+    "trans": [
+      "n. 抑制剂（使酶变慢的物质）"
+    ],
+    "usphone": "ɪnˈhɪbɪtər",
+    "ukphone": "ɪnˈhɪbɪtə"
+  },
+  {
+    "name": "optimum temperature",
+    "trans": [
+      "最适温度"
+    ],
+    "usphone": "ˈɑːptɪməm ˈtemprətʃər",
+    "ukphone": "ˈɒptɪməm ˈtemprətʃə"
+  },
+  {
+    "name": "diffusion",
+    "trans": [
+      "n. 扩散作用"
+    ],
+    "usphone": "dɪˈfjuːʒn",
+    "ukphone": "dɪˈfjuːʒn"
+  },
+  {
+    "name": "osmosis",
+    "trans": [
+      "n. 渗透作用"
+    ],
+    "usphone": "ɑːzˈmoʊsɪs",
+    "ukphone": "ɒzˈməʊsɪs"
+  },
+  {
+    "name": "active transport",
+    "trans": [
+      "主动运输"
+    ],
+    "usphone": "ˈæktɪv ˈtrænspɔːrt",
+    "ukphone": "ˈæktɪv ˈtrænspɔːt"
+  },
+  {
+    "name": "facilitated diffusion",
+    "trans": [
+      "协助扩散，易化扩散"
+    ],
+    "usphone": "fəˈsɪlɪteɪtɪd dɪˈfjuːʒn",
+    "ukphone": "fəˈsɪlɪteɪtɪd dɪˈfjuːʒn"
+  },
+  {
+    "name": "concentration gradient",
+    "trans": [
+      "浓度梯度"
+    ],
+    "usphone": "ˌkɑːnsnˈtreɪʃn ˈɡreɪdiənt",
+    "ukphone": "ˌkɒnsənˈtreɪʃən ˈɡreɪdiənt"
+  },
+  {
+    "name": "water potential",
+    "trans": [
+      "水势"
+    ],
+    "usphone": "ˈwɔːtər pəˈtenʃl",
+    "ukphone": "ˈwɔːtə pəˈtenʃl"
+  },
+  {
+    "name": "partially permeable",
+    "trans": [
+      "半透性的，部分透过的"
+    ],
+    "usphone": "ˈpɑːrʃəli ˈpɜːrmiəbl",
+    "ukphone": "ˈpɑːʃəli ˈpɜːmiəbl"
+  },
+  {
+    "name": "turgid",
+    "trans": [
+      "adj. （细胞）膨胀的，坚挺的"
+    ],
+    "usphone": "ˈtɜːrdʒɪd",
+    "ukphone": "ˈtɜːdʒɪd"
+  },
+  {
+    "name": "flaccid",
+    "trans": [
+      "adj. （细胞）萎软的"
+    ],
+    "usphone": "ˈflæsɪd",
+    "ukphone": "ˈflæsɪd"
+  },
+  {
+    "name": "plasmolysis",
+    "trans": [
+      "n. 质壁分离"
+    ],
+    "usphone": "plæzˈmɑːləsɪs",
+    "ukphone": "plæzˈmɒləsɪs"
+  },
+  {
+    "name": "endocytosis",
+    "trans": [
+      "n. 胞吞作用"
+    ],
+    "usphone": "ˌendoʊsaɪˈtoʊsɪs",
+    "ukphone": "ˌendəʊsaɪˈtəʊsɪs"
+  },
+  {
+    "name": "exocytosis",
+    "trans": [
+      "n. 胞吐作用（细胞向外排出物质）"
+    ],
+    "usphone": "ˌeksoʊsaɪˈtoʊsɪs",
+    "ukphone": "ˌeksəʊsaɪˈtəʊsɪs"
+  },
+  {
+    "name": "phospholipid",
+    "trans": [
+      "n. 磷脂"
+    ],
+    "usphone": "ˌfɑːsfoʊˈlɪpɪd",
+    "ukphone": "ˌfɒsfəˈlɪpɪd"
+  },
+  {
+    "name": "fluid mosaic model",
+    "trans": [
+      "流动镶嵌模型"
+    ],
+    "usphone": "ˈfluːɪd moʊˈzeɪɪk ˈmɑːdl",
+    "ukphone": "ˈfluːɪd məʊˈzeɪɪk ˈmɒdl"
+  },
+  {
+    "name": "chromosome",
+    "trans": [
+      "n. 染色体"
+    ],
+    "usphone": "ˈkroʊməsoʊm",
+    "ukphone": "ˈkrəʊməsəʊm"
+  },
+  {
+    "name": "mitosis",
+    "trans": [
+      "n. 有丝分裂"
+    ],
+    "usphone": "maɪˈtoʊsɪs",
+    "ukphone": "maɪˈtəʊsɪs"
+  },
+  {
+    "name": "meiosis",
+    "trans": [
+      "n. 减数分裂"
+    ],
+    "usphone": "maɪˈoʊsɪs",
+    "ukphone": "maɪˈəʊsɪs"
+  },
+  {
+    "name": "interphase",
+    "trans": [
+      "n. （分裂）间期"
+    ],
+    "usphone": "ˈɪntərfeɪz",
+    "ukphone": "ˈɪntəfeɪz"
+  },
+  {
+    "name": "prophase",
+    "trans": [
+      "n. 前期"
+    ],
+    "usphone": "ˈproʊfeɪz",
+    "ukphone": "ˈprəʊfeɪz"
+  },
+  {
+    "name": "metaphase",
+    "trans": [
+      "n. 中期"
+    ],
+    "usphone": "ˈmetəfeɪz",
+    "ukphone": "ˈmetəfeɪz"
+  },
+  {
+    "name": "anaphase",
+    "trans": [
+      "n. 后期"
+    ],
+    "usphone": "ˈænəfeɪz",
+    "ukphone": "ˈænəfeɪz"
+  },
+  {
+    "name": "telophase",
+    "trans": [
+      "n. 末期"
+    ],
+    "usphone": "ˈteləfeɪz",
+    "ukphone": "ˈteləfeɪz"
+  },
+  {
+    "name": "chromatid",
+    "trans": [
+      "n. 染色单体"
+    ],
+    "usphone": "ˈkroʊmətɪd",
+    "ukphone": "ˈkrəʊmətɪd"
+  },
+  {
+    "name": "centromere",
+    "trans": [
+      "n. 着丝粒（两条染色单体相连的地方）"
+    ],
+    "usphone": "ˈsentrəmɪr",
+    "ukphone": "ˈsentrəmɪə"
+  },
+  {
+    "name": "spindle",
+    "trans": [
+      "n. 纺锤体"
+    ],
+    "usphone": "ˈspɪndl",
+    "ukphone": "ˈspɪndl"
+  },
+  {
+    "name": "cytokinesis",
+    "trans": [
+      "n. 胞质分裂"
+    ],
+    "usphone": "ˌsaɪtoʊkɪˈniːsɪs",
+    "ukphone": "ˌsaɪtəʊkɪˈniːsɪs"
+  },
+  {
+    "name": "stem cell",
+    "trans": [
+      "干细胞"
+    ],
+    "usphone": "ˈstem ˈsel",
+    "ukphone": "ˈstem ˈsel"
+  },
+  {
+    "name": "tumour",
+    "trans": [
+      "n. 肿瘤（美式 tumor）"
+    ],
+    "usphone": "ˈtuːmər",
+    "ukphone": "ˈtjuːmə"
+  },
+  {
+    "name": "nucleotide",
+    "trans": [
+      "n. 核苷酸"
+    ],
+    "usphone": "ˈnuːkliətaɪd",
+    "ukphone": "ˈnjuːkliətaɪd"
+  },
+  {
+    "name": "double helix",
+    "trans": [
+      "双螺旋"
+    ],
+    "usphone": "ˈdʌbl ˈhiːlɪks",
+    "ukphone": "ˈdʌbl ˈhiːlɪks"
+  },
+  {
+    "name": "base pair",
+    "trans": [
+      "碱基对"
+    ],
+    "usphone": "ˈbeɪs ˈper",
+    "ukphone": "ˈbeɪs ˈpeə"
+  },
+  {
+    "name": "replication",
+    "trans": [
+      "n. （DNA 的）复制"
+    ],
+    "usphone": "ˌreplɪˈkeɪʃn",
+    "ukphone": "ˌreplɪˈkeɪʃn"
+  },
+  {
+    "name": "gene",
+    "trans": [
+      "n. 基因"
+    ],
+    "usphone": "dʒiːn",
+    "ukphone": "dʒiːn"
+  },
+  {
+    "name": "transcription",
+    "trans": [
+      "n. 转录（按 DNA 合成信使 RNA）"
+    ],
+    "usphone": "trænˈskrɪpʃən",
+    "ukphone": "trænˈskrɪpʃn"
+  },
+  {
+    "name": "translation",
+    "trans": [
+      "n. （遗传信息的）翻译"
+    ],
+    "usphone": "trænzˈleɪʃn",
+    "ukphone": "trænzˈleɪʃn"
+  },
+  {
+    "name": "messenger RNA",
+    "trans": [
+      "信使 RNA（缩写 mRNA）"
+    ],
+    "usphone": "ˈmesɪndʒər ˌɑːrenˈeɪ",
+    "ukphone": "ˈmesɪndʒə ˌɑːrenˈeɪ"
+  },
+  {
+    "name": "codon",
+    "trans": [
+      "n. 密码子"
+    ],
+    "usphone": "ˈkoʊdɑːn",
+    "ukphone": "ˈkəʊdɒn"
+  },
+  {
+    "name": "genetic code",
+    "trans": [
+      "遗传密码"
+    ],
+    "usphone": "dʒəˈnetɪk ˈkoʊd",
+    "ukphone": "dʒəˈnetɪk ˈkəʊd"
+  },
+  {
+    "name": "mutation",
+    "trans": [
+      "n. 突变"
+    ],
+    "usphone": "mjuːˈteɪʃn",
+    "ukphone": "mjuːˈteɪʃn"
+  },
+  {
+    "name": "photosynthesis",
+    "trans": [
+      "n. 光合作用"
+    ],
+    "usphone": "ˌfoʊtoʊˈsɪnθəsɪs",
+    "ukphone": "ˌfəʊtəʊˈsɪnθəsɪs"
+  },
+  {
+    "name": "chlorophyll",
+    "trans": [
+      "n. 叶绿素"
+    ],
+    "usphone": "ˈklɔːrəfɪl",
+    "ukphone": "ˈklɒrəfɪl"
+  },
+  {
+    "name": "limiting factor",
+    "trans": [
+      "限制因素"
+    ],
+    "usphone": "ˈlɪmɪtɪŋ ˈfæktər",
+    "ukphone": "ˈlɪmɪtɪŋ ˈfæktə"
+  },
+  {
+    "name": "light-dependent reaction",
+    "trans": [
+      "光反应"
+    ],
+    "usphone": "ˌlaɪtdɪˈpendənt riˈækʃn",
+    "ukphone": "ˌlaɪtdɪˈpendənt riˈækʃn"
+  },
+  {
+    "name": "Calvin cycle",
+    "trans": [
+      "卡尔文循环"
+    ],
+    "usphone": "ˈkælvɪn ˈsaɪkl",
+    "ukphone": "ˈkælvɪn ˈsaɪkl"
+  },
+  {
+    "name": "thylakoid",
+    "trans": [
+      "n. 类囊体"
+    ],
+    "usphone": "ˈθaɪləkɔɪd",
+    "ukphone": "ˈθaɪləkɔɪd"
+  },
+  {
+    "name": "stroma",
+    "trans": [
+      "n. （叶绿体的）基质"
+    ],
+    "usphone": "ˈstroʊmə",
+    "ukphone": "ˈstrəʊmə"
+  },
+  {
+    "name": "cuticle",
+    "trans": [
+      "n. （叶片的）角质层；指甲旁的外皮"
+    ],
+    "usphone": "ˈkjuːtɪkl",
+    "ukphone": "ˈkjuːtɪkl"
+  },
+  {
+    "name": "epidermis",
+    "trans": [
+      "n. 表皮（叶子或皮肤的外层）"
+    ],
+    "usphone": "ˌepɪˈdɜːrmɪs",
+    "ukphone": "ˌepɪˈdɜːmɪs"
+  },
+  {
+    "name": "mesophyll",
+    "trans": [
+      "n. 叶肉"
+    ],
+    "usphone": "ˈmezəfɪl",
+    "ukphone": "ˈmesəʊfɪl"
+  },
+  {
+    "name": "stomata",
+    "trans": [
+      "n. 气孔（复数）"
+    ],
+    "usphone": "ˈstoʊmətə",
+    "ukphone": "ˈstəʊmətə"
+  },
+  {
+    "name": "guard cell",
+    "trans": [
+      "保卫细胞"
+    ],
+    "usphone": "ˈɡɑːrd ˈsel",
+    "ukphone": "ˈɡɑːd ˈsel"
+  },
+  {
+    "name": "xylem",
+    "trans": [
+      "n. 木质部"
+    ],
+    "usphone": "ˈzaɪləm",
+    "ukphone": "ˈzaɪləm"
+  },
+  {
+    "name": "phloem",
+    "trans": [
+      "n. 韧皮部"
+    ],
+    "usphone": "ˈfloʊem",
+    "ukphone": "ˈfləʊem"
+  },
+  {
+    "name": "vascular bundle",
+    "trans": [
+      "维管束"
+    ],
+    "usphone": "ˈvæskjələr ˈbʌndl",
+    "ukphone": "ˈvæskjələ ˈbʌndl"
+  },
+  {
+    "name": "root hair cell",
+    "trans": [
+      "根毛细胞"
+    ],
+    "usphone": "ˈruːt ˈher ˈsel",
+    "ukphone": "ˈruːt ˈheə ˈsel"
+  },
+  {
+    "name": "transpiration",
+    "trans": [
+      "n. 蒸腾作用"
+    ],
+    "usphone": "ˌtrænspəˈreɪʃən",
+    "ukphone": "ˌtrænspɪˈreɪʃn"
+  },
+  {
+    "name": "translocation",
+    "trans": [
+      "n. （植物体内养分的）运输"
+    ],
+    "usphone": "ˌtrænzloʊˈkeɪʃən",
+    "ukphone": "ˌtrænzləʊˈkeɪʃən"
+  },
+  {
+    "name": "auxin",
+    "trans": [
+      "n. 生长素"
+    ],
+    "usphone": "ˈɔːksɪn",
+    "ukphone": "ˈɔːksɪn"
+  },
+  {
+    "name": "phototropism",
+    "trans": [
+      "n. 向光性"
+    ],
+    "usphone": "ˌfoʊtoʊˈtroʊpɪzəm",
+    "ukphone": "ˌfəʊtəʊˈtrəʊpɪzəm"
+  },
+  {
+    "name": "gravitropism",
+    "trans": [
+      "n. 向重力性"
+    ],
+    "usphone": "ˌɡrævɪˈtroʊpɪzəm",
+    "ukphone": "ˌɡrævɪˈtrəʊpɪzəm"
+  },
+  {
+    "name": "pollination",
+    "trans": [
+      "n. 传粉，授粉"
+    ],
+    "usphone": "ˌpɑːləˈneɪʃn",
+    "ukphone": "ˌpɒləˈneɪʃn"
+  },
+  {
+    "name": "germination",
+    "trans": [
+      "n. 萌发，发芽"
+    ],
+    "usphone": "ˌdʒɜːrmɪˈneɪʃn",
+    "ukphone": "ˌdʒɜːmɪˈneɪʃn"
+  },
+  {
+    "name": "stamen",
+    "trans": [
+      "n. 雄蕊"
+    ],
+    "usphone": "ˈsteɪmən",
+    "ukphone": "ˈsteɪmən"
+  },
+  {
+    "name": "stigma",
+    "trans": [
+      "n. 柱头；污名"
+    ],
+    "usphone": "ˈstɪɡmə",
+    "ukphone": "ˈstɪɡmə"
+  },
+  {
+    "name": "aerobic respiration",
+    "trans": [
+      "有氧呼吸"
+    ],
+    "usphone": "eˈroʊbɪk ˌrespəˈreɪʃn",
+    "ukphone": "eəˈrəʊbɪk ˌrespəˈreɪʃn"
+  },
+  {
+    "name": "anaerobic respiration",
+    "trans": [
+      "无氧呼吸"
+    ],
+    "usphone": "ˌæneˈroʊbɪk ˌrespəˈreɪʃn",
+    "ukphone": "ˌænəˈrəʊbɪk ˌrespəˈreɪʃn"
+  },
+  {
+    "name": "glycolysis",
+    "trans": [
+      "n. 糖酵解"
+    ],
+    "usphone": "ɡlaɪˈkɑːlɪsɪs",
+    "ukphone": "ɡlaɪˈkɒlɪsɪs"
+  },
+  {
+    "name": "Krebs cycle",
+    "trans": [
+      "三羧酸循环，克雷布斯循环"
+    ],
+    "usphone": "ˈkrebz ˈsaɪkl",
+    "ukphone": "ˈkrebz ˈsaɪkl"
+  },
+  {
+    "name": "oxidative phosphorylation",
+    "trans": [
+      "氧化磷酸化"
+    ],
+    "usphone": "ˈɑːksɪdeɪtɪv ˌfɑːsfərəˈleɪʃn",
+    "ukphone": "ˈɒksɪdeɪtɪv ˌfɒsfərəˈleɪʃn"
+  },
+  {
+    "name": "electron transport chain",
+    "trans": [
+      "电子传递链"
+    ],
+    "usphone": "ɪˈlektrɑːn ˈtrænspɔːrt ˈtʃeɪn",
+    "ukphone": "ɪˈlektrɒn ˈtrænspɔːt ˈtʃeɪn"
+  },
+  {
+    "name": "lactic acid",
+    "trans": [
+      "乳酸"
+    ],
+    "usphone": "ˈlæktɪk ˈæsɪd",
+    "ukphone": "ˈlæktɪk ˈæsɪd"
+  },
+  {
+    "name": "oxygen debt",
+    "trans": [
+      "氧债"
+    ],
+    "usphone": "ˈɑːksɪdʒən ˈdet",
+    "ukphone": "ˈɒksɪdʒən ˈdet"
+  },
+  {
+    "name": "metabolism",
+    "trans": [
+      "n. 新陈代谢"
+    ],
+    "usphone": "məˈtæbəlɪzəm",
+    "ukphone": "məˈtæbəlɪzəm"
+  },
+  {
+    "name": "gas exchange",
+    "trans": [
+      "气体交换"
+    ],
+    "usphone": "ˈɡæs ɪksˈtʃeɪndʒ",
+    "ukphone": "ˈɡæs ɪksˈtʃeɪndʒ"
+  },
+  {
+    "name": "trachea",
+    "trans": [
+      "n. 气管"
+    ],
+    "usphone": "ˈtreɪkiə",
+    "ukphone": "trəˈkiːə"
+  },
+  {
+    "name": "bronchus",
+    "trans": [
+      "n. 支气管"
+    ],
+    "usphone": "ˈbrɑːŋkəs",
+    "ukphone": "ˈbrɒŋkəs"
+  },
+  {
+    "name": "bronchiole",
+    "trans": [
+      "n. 细支气管"
+    ],
+    "usphone": "ˈbrɑːŋkioʊl",
+    "ukphone": "ˈbrɒŋkiəʊl"
+  },
+  {
+    "name": "alveoli",
+    "trans": [
+      "n. 肺泡（复数）"
+    ],
+    "usphone": "ælˈviːəlaɪ",
+    "ukphone": "ælˈviːəlaɪ"
+  },
+  {
+    "name": "diaphragm",
+    "trans": [
+      "n. 膈，横膈膜"
+    ],
+    "usphone": "ˈdaɪəfræm",
+    "ukphone": "ˈdaɪəfræm"
+  },
+  {
+    "name": "circulatory system",
+    "trans": [
+      "循环系统"
+    ],
+    "usphone": "ˈsɜːrkjələtɔːri ˈsɪstəm",
+    "ukphone": "ˌsɜːkjəˈleɪtəri ˈsɪstəm"
+  },
+  {
+    "name": "artery",
+    "trans": [
+      "n. 动脉"
+    ],
+    "usphone": "ˈɑːrtəri",
+    "ukphone": "ˈɑːtəri"
+  },
+  {
+    "name": "vein",
+    "trans": [
+      "n. 静脉；叶脉"
+    ],
+    "usphone": "veɪn",
+    "ukphone": "veɪn"
+  },
+  {
+    "name": "capillary",
+    "trans": [
+      "n. 毛细血管"
+    ],
+    "usphone": "ˈkæpəleri",
+    "ukphone": "kəˈpɪləri"
+  },
+  {
+    "name": "aorta",
+    "trans": [
+      "n. 主动脉"
+    ],
+    "usphone": "eɪˈɔːrtə",
+    "ukphone": "eɪˈɔːtə"
+  },
+  {
+    "name": "atrium",
+    "trans": [
+      "n. 心房；中庭"
+    ],
+    "usphone": "ˈeɪtriəm",
+    "ukphone": "ˈeɪtriəm"
+  },
+  {
+    "name": "ventricle",
+    "trans": [
+      "n. 心室"
+    ],
+    "usphone": "ˈventrɪkl",
+    "ukphone": "ˈventrɪkl"
+  },
+  {
+    "name": "valve",
+    "trans": [
+      "n. 瓣膜；阀门"
+    ],
+    "usphone": "vælv",
+    "ukphone": "vælv"
+  },
+  {
+    "name": "red blood cell",
+    "trans": [
+      "红细胞"
+    ],
+    "usphone": "ˈred ˈblʌd ˈsel",
+    "ukphone": "ˈred ˈblʌd ˈsel"
+  },
+  {
+    "name": "white blood cell",
+    "trans": [
+      "白细胞"
+    ],
+    "usphone": "ˈwaɪt ˈblʌd ˈsel",
+    "ukphone": "ˈwaɪt ˈblʌd ˈsel"
+  },
+  {
+    "name": "platelet",
+    "trans": [
+      "n. 血小板"
+    ],
+    "usphone": "ˈpleɪtlət",
+    "ukphone": "ˈpleɪtlət"
+  },
+  {
+    "name": "plasma",
+    "trans": [
+      "n. 血浆"
+    ],
+    "usphone": "ˈplæzmə",
+    "ukphone": "ˈplæzmə"
+  },
+  {
+    "name": "tissue fluid",
+    "trans": [
+      "组织液"
+    ],
+    "usphone": "ˈtɪʃuː ˈfluːɪd",
+    "ukphone": "ˈtɪʃuː ˈfluːɪd"
+  },
+  {
+    "name": "digestion",
+    "trans": [
+      "n. 消化"
+    ],
+    "usphone": "daɪˈdʒestʃən",
+    "ukphone": "daɪˈdʒestʃən"
+  },
+  {
+    "name": "oesophagus",
+    "trans": [
+      "n. 食管（美式 esophagus）"
+    ],
+    "usphone": "ɪˈsɑːfəɡəs",
+    "ukphone": "ɪˈsɒfəɡəs"
+  },
+  {
+    "name": "stomach",
+    "trans": [
+      "n. 胃（储存和消化食物的器官）"
+    ],
+    "usphone": "ˈstʌmək",
+    "ukphone": "ˈstʌmək"
+  },
+  {
+    "name": "small intestine",
+    "trans": [
+      "小肠"
+    ],
+    "usphone": "ˈsmɔːl ɪnˈtestɪn",
+    "ukphone": "ˈsmɔːl ɪnˈtestɪn"
+  },
+  {
+    "name": "large intestine",
+    "trans": [
+      "大肠"
+    ],
+    "usphone": "ˈlɑːrdʒ ɪnˈtestɪn",
+    "ukphone": "ˈlɑːdʒ ɪnˈtestɪn"
+  },
+  {
+    "name": "villi",
+    "trans": [
+      "n. 绒毛（复数）"
+    ],
+    "usphone": "ˈvɪlaɪ",
+    "ukphone": "ˈvɪlaɪ"
+  },
+  {
+    "name": "liver",
+    "trans": [
+      "n. 肝脏"
+    ],
+    "usphone": "ˈlɪvər",
+    "ukphone": "ˈlɪvə"
+  },
+  {
+    "name": "pancreas",
+    "trans": [
+      "n. 胰腺"
+    ],
+    "usphone": "ˈpæŋkriəs",
+    "ukphone": "ˈpæŋkriəs"
+  },
+  {
+    "name": "gall bladder",
+    "trans": [
+      "胆囊"
+    ],
+    "usphone": "ˈɡɔːl ˈblædər",
+    "ukphone": "ˈɡɔːl ˈblædə"
+  },
+  {
+    "name": "bile",
+    "trans": [
+      "n. 胆汁"
+    ],
+    "usphone": "baɪl",
+    "ukphone": "baɪl"
+  },
+  {
+    "name": "absorption",
+    "trans": [
+      "n. 吸收（养分进入血液）"
+    ],
+    "usphone": "əbˈzɔːrpʃn",
+    "ukphone": "əbˈzɔːpʃn"
+  },
+  {
+    "name": "amylase",
+    "trans": [
+      "n. 淀粉酶"
+    ],
+    "usphone": "ˈæmɪleɪs",
+    "ukphone": "ˈæmɪleɪz"
+  },
+  {
+    "name": "protease",
+    "trans": [
+      "n. 蛋白酶"
+    ],
+    "usphone": "ˈproʊtieɪz",
+    "ukphone": "ˈprəʊtieɪz"
+  },
+  {
+    "name": "lipase",
+    "trans": [
+      "n. 脂肪酶"
+    ],
+    "usphone": "ˈlaɪpeɪs",
+    "ukphone": "ˈlaɪpeɪz"
+  },
+  {
+    "name": "pathogen",
+    "trans": [
+      "n. 病原体"
+    ],
+    "usphone": "ˈpæθədʒən",
+    "ukphone": "ˈpæθədʒən"
+  },
+  {
+    "name": "bacterium",
+    "trans": [
+      "n. 细菌（单数）"
+    ],
+    "usphone": "bækˈtɪriəm",
+    "ukphone": "bækˈtɪəriəm"
+  },
+  {
+    "name": "virus",
+    "trans": [
+      "n. 病毒（只能在细胞内繁殖）"
+    ],
+    "usphone": "ˈvaɪrəs",
+    "ukphone": "ˈvaɪrəs"
+  },
+  {
+    "name": "fungus",
+    "trans": [
+      "n. 真菌"
+    ],
+    "usphone": "ˈfʌŋɡəs",
+    "ukphone": "ˈfʌŋɡəs"
+  },
+  {
+    "name": "infectious disease",
+    "trans": [
+      "传染病"
+    ],
+    "usphone": "ɪnˈfekʃəs dɪˈziːz",
+    "ukphone": "ɪnˈfekʃəs dɪˈziːz"
+  },
+  {
+    "name": "immune system",
+    "trans": [
+      "免疫系统"
+    ],
+    "usphone": "ɪˈmjuːn ˈsɪstəm",
+    "ukphone": "ɪˈmjuːn ˈsɪstəm"
+  },
+  {
+    "name": "antigen",
+    "trans": [
+      "n. 抗原"
+    ],
+    "usphone": "ˈæntɪdʒən",
+    "ukphone": "ˈæntɪdʒən"
+  },
+  {
+    "name": "antibody",
+    "trans": [
+      "n. 抗体"
+    ],
+    "usphone": "ˈæntibɑːdi",
+    "ukphone": "ˈæntibɒdi"
+  },
+  {
+    "name": "antibiotic",
+    "trans": [
+      "n. 抗生素"
+    ],
+    "usphone": "ˌæntibaɪˈɑːtɪk",
+    "ukphone": "ˌæntibaɪˈɒtɪk"
+  },
+  {
+    "name": "vaccine",
+    "trans": [
+      "n. 疫苗"
+    ],
+    "usphone": "vækˈsiːn",
+    "ukphone": "ˈvæksiːn"
+  },
+  {
+    "name": "phagocyte",
+    "trans": [
+      "n. 吞噬细胞"
+    ],
+    "usphone": "ˈfæɡəsaɪt",
+    "ukphone": "ˈfæɡəsaɪt"
+  },
+  {
+    "name": "lymphocyte",
+    "trans": [
+      "n. 淋巴细胞"
+    ],
+    "usphone": "ˈlɪmfəsaɪt",
+    "ukphone": "ˈlɪmfəsaɪt"
+  },
+  {
+    "name": "memory cell",
+    "trans": [
+      "记忆细胞"
+    ],
+    "usphone": "ˈmeməri ˈsel",
+    "ukphone": "ˈmeməri ˈsel"
+  },
+  {
+    "name": "active immunity",
+    "trans": [
+      "主动免疫"
+    ],
+    "usphone": "ˈæktɪv ɪˈmjuːnəti",
+    "ukphone": "ˈæktɪv ɪˈmjuːnəti"
+  },
+  {
+    "name": "passive immunity",
+    "trans": [
+      "被动免疫"
+    ],
+    "usphone": "ˈpæsɪv ɪˈmjuːnəti",
+    "ukphone": "ˈpæsɪv ɪˈmjuːnəti"
+  },
+  {
+    "name": "malaria",
+    "trans": [
+      "n. 疟疾"
+    ],
+    "usphone": "məˈleriə",
+    "ukphone": "məˈleəriə"
+  },
+  {
+    "name": "cholera",
+    "trans": [
+      "n. 霍乱"
+    ],
+    "usphone": "ˈkɑːlərə",
+    "ukphone": "ˈkɒlərə"
+  },
+  {
+    "name": "tuberculosis",
+    "trans": [
+      "n. 结核病（缩写 TB）"
+    ],
+    "usphone": "tuːˌbɜːrkjəˈloʊsɪs",
+    "ukphone": "tjuːˌbɜːkjuˈləʊsɪs"
+  },
+  {
+    "name": "homeostasis",
+    "trans": [
+      "n. 稳态，体内平衡"
+    ],
+    "usphone": "ˌhoʊmiəˈsteɪsɪs",
+    "ukphone": "ˌhəʊmiəˈsteɪsɪs"
+  },
+  {
+    "name": "negative feedback",
+    "trans": [
+      "负反馈"
+    ],
+    "usphone": "ˈneɡətɪv ˈfiːdbæk",
+    "ukphone": "ˈneɡətɪv ˈfiːdbæk"
+  },
+  {
+    "name": "hormone",
+    "trans": [
+      "n. 激素，荷尔蒙"
+    ],
+    "usphone": "ˈhɔːrmoʊn",
+    "ukphone": "ˈhɔːməʊn"
+  },
+  {
+    "name": "insulin",
+    "trans": [
+      "n. 胰岛素"
+    ],
+    "usphone": "ˈɪnsəlɪn",
+    "ukphone": "ˈɪnsjəlɪn"
+  },
+  {
+    "name": "glucagon",
+    "trans": [
+      "n. 胰高血糖素"
+    ],
+    "usphone": "ˈɡluːkəɡɑːn",
+    "ukphone": "ˈɡluːkəɡɒn"
+  },
+  {
+    "name": "adrenaline",
+    "trans": [
+      "n. 肾上腺素（美式也说 epinephrine）"
+    ],
+    "usphone": "əˈdrenəlɪn",
+    "ukphone": "əˈdrenəlɪn"
+  },
+  {
+    "name": "gland",
+    "trans": [
+      "n. 腺，腺体"
+    ],
+    "usphone": "ɡlænd",
+    "ukphone": "ɡlænd"
+  },
+  {
+    "name": "kidney",
+    "trans": [
+      "n. 肾脏（过滤血液的器官）"
+    ],
+    "usphone": "ˈkɪdni",
+    "ukphone": "ˈkɪdni"
+  },
+  {
+    "name": "nephron",
+    "trans": [
+      "n. 肾单位"
+    ],
+    "usphone": "ˈnefrɑːn",
+    "ukphone": "ˈnefrɒn"
+  },
+  {
+    "name": "glomerulus",
+    "trans": [
+      "n. 肾小球"
+    ],
+    "usphone": "ɡləˈmerələs",
+    "ukphone": "ɡləˈmerələs"
+  },
+  {
+    "name": "urea",
+    "trans": [
+      "n. 尿素（肝脏产生的含氮废物）"
+    ],
+    "usphone": "jʊˈriːə",
+    "ukphone": "jʊˈriːə"
+  },
+  {
+    "name": "urine",
+    "trans": [
+      "n. 尿液"
+    ],
+    "usphone": "ˈjʊrɪn",
+    "ukphone": "ˈjʊərɪn"
+  },
+  {
+    "name": "excretion",
+    "trans": [
+      "n. 排泄"
+    ],
+    "usphone": "ɪkˈskriːʃn",
+    "ukphone": "ɪkˈskriːʃn"
+  },
+  {
+    "name": "osmoregulation",
+    "trans": [
+      "n. 渗透调节"
+    ],
+    "usphone": "ˌɑːzmoʊˌreɡjəˈleɪʃn",
+    "ukphone": "ˌɒzməʊˌreɡjəˈleɪʃn"
+  },
+  {
+    "name": "nervous system",
+    "trans": [
+      "神经系统"
+    ],
+    "usphone": "ˈnɜːrvəs ˈsɪstəm",
+    "ukphone": "ˈnɜːvəs ˈsɪstəm"
+  },
+  {
+    "name": "neurone",
+    "trans": [
+      "n. 神经元（美式 neuron）"
+    ],
+    "usphone": "ˈnʊroʊn",
+    "ukphone": "ˈnjʊərəʊn"
+  },
+  {
+    "name": "synapse",
+    "trans": [
+      "n. 突触"
+    ],
+    "usphone": "ˈsaɪnæps",
+    "ukphone": "ˈsaɪnæps"
+  },
+  {
+    "name": "neurotransmitter",
+    "trans": [
+      "n. 神经递质"
+    ],
+    "usphone": "ˈnʊroʊtrænzmɪtər",
+    "ukphone": "ˈnjʊərəʊtrænzmɪtə"
+  },
+  {
+    "name": "reflex action",
+    "trans": [
+      "反射（动作）"
+    ],
+    "usphone": "ˈriːfleks ˈækʃn",
+    "ukphone": "ˈriːfleks ˈækʃən"
+  },
+  {
+    "name": "stimulus",
+    "trans": [
+      "n. 刺激"
+    ],
+    "usphone": "ˈstɪmjələs",
+    "ukphone": "ˈstɪmjələs"
+  },
+  {
+    "name": "receptor",
+    "trans": [
+      "n. 感受器；受体"
+    ],
+    "usphone": "rɪˈseptər",
+    "ukphone": "rɪˈseptə"
+  },
+  {
+    "name": "effector",
+    "trans": [
+      "n. 效应器"
+    ],
+    "usphone": "ɪˈfektər",
+    "ukphone": "ɪˈfektə"
+  },
+  {
+    "name": "action potential",
+    "trans": [
+      "动作电位"
+    ],
+    "usphone": "ˈækʃn pəˈtenʃl",
+    "ukphone": "ˈækʃən pəˈtenʃl"
+  },
+  {
+    "name": "resting potential",
+    "trans": [
+      "静息电位"
+    ],
+    "usphone": "ˈrestɪŋ pəˈtenʃl",
+    "ukphone": "ˈrestɪŋ pəˈtenʃl"
+  },
+  {
+    "name": "myelin sheath",
+    "trans": [
+      "髓鞘"
+    ],
+    "usphone": "ˈmaɪəlɪn ˈʃiːθ",
+    "ukphone": "ˈmaɪəlɪn ˈʃiːθ"
+  },
+  {
+    "name": "retina",
+    "trans": [
+      "n. 视网膜"
+    ],
+    "usphone": "ˈretɪnə",
+    "ukphone": "ˈretɪnə"
+  },
+  {
+    "name": "cornea",
+    "trans": [
+      "n. 角膜"
+    ],
+    "usphone": "ˈkɔːrniə",
+    "ukphone": "ˈkɔːniə"
+  },
+  {
+    "name": "fertilisation",
+    "trans": [
+      "n. 受精（美式 fertilization）"
+    ],
+    "usphone": "ˌfɜːrtələˈzeɪʃn",
+    "ukphone": "ˌfɜːtəlaɪˈzeɪʃn"
+  },
+  {
+    "name": "gamete",
+    "trans": [
+      "n. 配子"
+    ],
+    "usphone": "ˈɡæmiːt",
+    "ukphone": "ˈɡæmiːt"
+  },
+  {
+    "name": "zygote",
+    "trans": [
+      "n. 受精卵，合子"
+    ],
+    "usphone": "ˈzaɪɡoʊt",
+    "ukphone": "ˈzaɪɡəʊt"
+  },
+  {
+    "name": "embryo",
+    "trans": [
+      "n. 胚胎"
+    ],
+    "usphone": "ˈembrioʊ",
+    "ukphone": "ˈembriəʊ"
+  },
+  {
+    "name": "placenta",
+    "trans": [
+      "n. 胎盘"
+    ],
+    "usphone": "pləˈsentə",
+    "ukphone": "pləˈsentə"
+  },
+  {
+    "name": "uterus",
+    "trans": [
+      "n. 子宫"
+    ],
+    "usphone": "ˈjuːtərəs",
+    "ukphone": "ˈjuːtərəs"
+  },
+  {
+    "name": "menstrual cycle",
+    "trans": [
+      "月经周期"
+    ],
+    "usphone": "ˈmenstruəl ˈsaɪkl",
+    "ukphone": "ˈmenstruəl ˈsaɪkl"
+  },
+  {
+    "name": "asexual reproduction",
+    "trans": [
+      "无性生殖"
+    ],
+    "usphone": "ˌeɪˈsekʃuəl ˌriːprəˈdʌkʃn",
+    "ukphone": "ˌeɪˈsekʃuəl ˌriːprəˈdʌkʃn"
+  },
+  {
+    "name": "sexual reproduction",
+    "trans": [
+      "有性生殖"
+    ],
+    "usphone": "ˈsekʃuəl ˌriːprəˈdʌkʃn",
+    "ukphone": "ˈsekʃuəl ˌriːprəˈdʌkʃn"
+  },
+  {
+    "name": "haploid",
+    "trans": [
+      "adj. 单倍体的"
+    ],
+    "usphone": "ˈhæplɔɪd",
+    "ukphone": "ˈhæplɔɪd"
+  },
+  {
+    "name": "diploid",
+    "trans": [
+      "adj. 二倍体的"
+    ],
+    "usphone": "ˈdɪplɔɪd",
+    "ukphone": "ˈdɪplɔɪd"
+  },
+  {
+    "name": "allele",
+    "trans": [
+      "n. 等位基因"
+    ],
+    "usphone": "əˈliːl",
+    "ukphone": "əˈliːl"
+  },
+  {
+    "name": "genotype",
+    "trans": [
+      "n. 基因型"
+    ],
+    "usphone": "ˈdʒenətaɪp",
+    "ukphone": "ˈdʒenətaɪp"
+  },
+  {
+    "name": "phenotype",
+    "trans": [
+      "n. 表现型，表型"
+    ],
+    "usphone": "ˈfiːnətaɪp",
+    "ukphone": "ˈfiːnətaɪp"
+  },
+  {
+    "name": "dominant",
+    "trans": [
+      "adj. 显性的；占优势的"
+    ],
+    "usphone": "ˈdɑːmɪnənt",
+    "ukphone": "ˈdɒmɪnənt"
+  },
+  {
+    "name": "recessive",
+    "trans": [
+      "adj. 隐性的"
+    ],
+    "usphone": "rɪˈsesɪv",
+    "ukphone": "rɪˈsesɪv"
+  },
+  {
+    "name": "homozygous",
+    "trans": [
+      "adj. 纯合的"
+    ],
+    "usphone": "ˌhoʊməˈzaɪɡəs",
+    "ukphone": "ˌhɒməˈzaɪɡəs"
+  },
+  {
+    "name": "heterozygous",
+    "trans": [
+      "adj. 杂合的"
+    ],
+    "usphone": "ˌhetərəˈzaɪɡəs",
+    "ukphone": "ˌhetərəˈzaɪɡəs"
+  },
+  {
+    "name": "inheritance",
+    "trans": [
+      "n. 遗传；继承"
+    ],
+    "usphone": "ɪnˈherɪtəns",
+    "ukphone": "ɪnˈherɪtəns"
+  },
+  {
+    "name": "Punnett square",
+    "trans": [
+      "庞纳特方格（遗传棋盘格）"
+    ],
+    "usphone": "ˈpʌnɪt ˈskwer",
+    "ukphone": "ˈpʌnɪt ˈskweə"
+  },
+  {
+    "name": "codominance",
+    "trans": [
+      "n. 共显性"
+    ],
+    "usphone": "ˌkoʊˈdɑːmɪnəns",
+    "ukphone": "ˌkəʊˈdɒmɪnəns"
+  },
+  {
+    "name": "sex-linked",
+    "trans": [
+      "adj. 伴性的"
+    ],
+    "usphone": "ˈsekslɪŋkt",
+    "ukphone": "ˈsekslɪŋkt"
+  },
+  {
+    "name": "crossing over",
+    "trans": [
+      "（染色体的）交叉互换"
+    ],
+    "usphone": "ˈkrɔːsɪŋ ˈoʊvər",
+    "ukphone": "ˈkrɒsɪŋ ˈəʊvə"
+  },
+  {
+    "name": "evolution",
+    "trans": [
+      "n. 进化，演化"
+    ],
+    "usphone": "ˌiːvəˈluːʃn",
+    "ukphone": "ˌiːvəˈluːʃn"
+  },
+  {
+    "name": "natural selection",
+    "trans": [
+      "自然选择"
+    ],
+    "usphone": "ˈnætʃrəl sɪˈlekʃn",
+    "ukphone": "ˈnætʃrəl sɪˈlekʃn"
+  },
+  {
+    "name": "selective breeding",
+    "trans": [
+      "选择育种，人工选育"
+    ],
+    "usphone": "sɪˈlektɪv ˈbriːdɪŋ",
+    "ukphone": "sɪˈlektɪv ˈbriːdɪŋ"
+  },
+  {
+    "name": "adaptation",
+    "trans": [
+      "n. 适应，适应性特征；改编"
+    ],
+    "usphone": "ˌædæpˈteɪʃn",
+    "ukphone": "ˌædæpˈteɪʃn"
+  },
+  {
+    "name": "variation",
+    "trans": [
+      "n. 变异；变化"
+    ],
+    "usphone": "ˌveriˈeɪʃn",
+    "ukphone": "ˌveəriˈeɪʃn"
+  },
+  {
+    "name": "species",
+    "trans": [
+      "n. 物种（能交配并生下可育后代的一类生物）"
+    ],
+    "usphone": "ˈspiːʃiːz",
+    "ukphone": "ˈspiːʃiːz"
+  },
+  {
+    "name": "speciation",
+    "trans": [
+      "n. 物种形成"
+    ],
+    "usphone": "ˌspiːʃiˈeɪʃn",
+    "ukphone": "ˌspiːʃiˈeɪʃn"
+  },
+  {
+    "name": "gene pool",
+    "trans": [
+      "基因库"
+    ],
+    "usphone": "ˈdʒiːn ˈpuːl",
+    "ukphone": "ˈdʒiːn ˈpuːl"
+  },
+  {
+    "name": "genetic drift",
+    "trans": [
+      "遗传漂变"
+    ],
+    "usphone": "dʒəˈnetɪk ˈdrɪft",
+    "ukphone": "dʒəˈnetɪk ˈdrɪft"
+  },
+  {
+    "name": "classification",
+    "trans": [
+      "n. 分类"
+    ],
+    "usphone": "ˌklæsɪfɪˈkeɪʃn",
+    "ukphone": "ˌklæsɪfɪˈkeɪʃn"
+  },
+  {
+    "name": "taxonomy",
+    "trans": [
+      "n. 分类学"
+    ],
+    "usphone": "tækˈsɑːnəmi",
+    "ukphone": "tækˈsɒnəmi"
+  },
+  {
+    "name": "kingdom",
+    "trans": [
+      "n. （生物分类的）界；王国"
+    ],
+    "usphone": "ˈkɪŋdəm",
+    "ukphone": "ˈkɪŋdəm"
+  },
+  {
+    "name": "phylum",
+    "trans": [
+      "n. （动物分类的）门"
+    ],
+    "usphone": "ˈfaɪləm",
+    "ukphone": "ˈfaɪləm"
+  },
+  {
+    "name": "genus",
+    "trans": [
+      "n. 属"
+    ],
+    "usphone": "ˈdʒiːnəs",
+    "ukphone": "ˈdʒiːnəs"
+  },
+  {
+    "name": "vertebrate",
+    "trans": [
+      "n. 脊椎动物"
+    ],
+    "usphone": "ˈvɜːrtɪbrət",
+    "ukphone": "ˈvɜːtɪbrət"
+  },
+  {
+    "name": "invertebrate",
+    "trans": [
+      "n. 无脊椎动物"
+    ],
+    "usphone": "ɪnˈvɜːrtɪbrət",
+    "ukphone": "ɪnˈvɜːtɪbrət"
+  },
+  {
+    "name": "arthropod",
+    "trans": [
+      "n. 节肢动物"
+    ],
+    "usphone": "ˈɑːrθrəpɑːd",
+    "ukphone": "ˈɑːθrəpɒd"
+  },
+  {
+    "name": "ecosystem",
+    "trans": [
+      "n. 生态系统"
+    ],
+    "usphone": "ˈiːkoʊsɪstəm",
+    "ukphone": "ˈiːkəʊsɪstəm"
+  },
+  {
+    "name": "habitat",
+    "trans": [
+      "n. 栖息地"
+    ],
+    "usphone": "ˈhæbɪtæt",
+    "ukphone": "ˈhæbɪtæt"
+  },
+  {
+    "name": "niche",
+    "trans": [
+      "n. 生态位；合适的位置"
+    ],
+    "usphone": "nɪtʃ",
+    "ukphone": "niːʃ"
+  },
+  {
+    "name": "biodiversity",
+    "trans": [
+      "n. 生物多样性"
+    ],
+    "usphone": "ˌbaɪoʊdaɪˈvɜːrsəti",
+    "ukphone": "ˌbaɪəʊdaɪˈvɜːsəti"
+  },
+  {
+    "name": "population",
+    "trans": [
+      "n. 种群；人口"
+    ],
+    "usphone": "ˌpɑːpjuˈleɪʃn",
+    "ukphone": "ˌpɒpjuˈleɪʃn"
+  },
+  {
+    "name": "community",
+    "trans": [
+      "n. 群落；社区"
+    ],
+    "usphone": "kəˈmjuːnəti",
+    "ukphone": "kəˈmjuːnəti"
+  },
+  {
+    "name": "food chain",
+    "trans": [
+      "食物链"
+    ],
+    "usphone": "ˈfuːd ˈtʃeɪn",
+    "ukphone": "ˈfuːd ˈtʃeɪn"
+  },
+  {
+    "name": "food web",
+    "trans": [
+      "食物网"
+    ],
+    "usphone": "ˈfuːd ˈweb",
+    "ukphone": "ˈfuːd ˈweb"
+  },
+  {
+    "name": "producer",
+    "trans": [
+      "n. 生产者（自己制造养分的生物）"
+    ],
+    "usphone": "prəˈduːsər",
+    "ukphone": "prəˈdjuːsə"
+  },
+  {
+    "name": "consumer",
+    "trans": [
+      "n. 消费者（吃其他生物的生物）"
+    ],
+    "usphone": "kənˈsuːmər",
+    "ukphone": "kənˈsjuːmə"
+  },
+  {
+    "name": "decomposer",
+    "trans": [
+      "n. 分解者"
+    ],
+    "usphone": "ˌdiːkəmˈpoʊzər",
+    "ukphone": "ˌdiːkəmˈpəʊzə"
+  },
+  {
+    "name": "trophic level",
+    "trans": [
+      "营养级"
+    ],
+    "usphone": "ˈtroʊfɪk ˈlevl",
+    "ukphone": "ˈtrɒfɪk ˈlevl"
+  },
+  {
+    "name": "biomass",
+    "trans": [
+      "n. 生物量"
+    ],
+    "usphone": "ˈbaɪoʊmæs",
+    "ukphone": "ˈbaɪəʊmæs"
+  },
+  {
+    "name": "herbivore",
+    "trans": [
+      "n. 食草动物"
+    ],
+    "usphone": "ˈɜːrbɪvɔːr",
+    "ukphone": "ˈhɜːbɪvɔː"
+  },
+  {
+    "name": "carnivore",
+    "trans": [
+      "n. 食肉动物"
+    ],
+    "usphone": "ˈkɑːrnɪvɔːr",
+    "ukphone": "ˈkɑːnɪvɔː"
+  },
+  {
+    "name": "predator",
+    "trans": [
+      "n. 捕食者"
+    ],
+    "usphone": "ˈpredətər",
+    "ukphone": "ˈpredətə"
+  },
+  {
+    "name": "prey",
+    "trans": [
+      "n. 猎物"
+    ],
+    "usphone": "preɪ",
+    "ukphone": "preɪ"
+  },
+  {
+    "name": "carbon cycle",
+    "trans": [
+      "碳循环"
+    ],
+    "usphone": "ˈkɑːrbən ˈsaɪkl",
+    "ukphone": "ˈkɑːbən ˈsaɪkl"
+  },
+  {
+    "name": "nitrogen cycle",
+    "trans": [
+      "氮循环"
+    ],
+    "usphone": "ˈnaɪtrədʒən ˈsaɪkl",
+    "ukphone": "ˈnaɪtrədʒən ˈsaɪkl"
+  },
+  {
+    "name": "nitrogen fixation",
+    "trans": [
+      "固氮作用"
+    ],
+    "usphone": "ˈnaɪtrədʒən fɪkˈseɪʃn",
+    "ukphone": "ˈnaɪtrədʒən fɪkˈseɪʃn"
+  },
+  {
+    "name": "quadrat",
+    "trans": [
+      "n. 样方（框）"
+    ],
+    "usphone": "ˈkwɑːdrət",
+    "ukphone": "ˈkwɒdrət"
+  },
+  {
+    "name": "transect",
+    "trans": [
+      "n. 样线，样带"
+    ],
+    "usphone": "ˈtrænsekt",
+    "ukphone": "ˈtrænsekt"
+  },
+  {
+    "name": "eutrophication",
+    "trans": [
+      "n. 富营养化"
+    ],
+    "usphone": "ˌjuːtrəfɪˈkeɪʃn",
+    "ukphone": "ˌjuːtrəfɪˈkeɪʃn"
+  },
+  {
+    "name": "deforestation",
+    "trans": [
+      "n. 滥伐森林"
+    ],
+    "usphone": "ˌdiːˌfɔːrɪˈsteɪʃn",
+    "ukphone": "ˌdiːˌfɒrɪˈsteɪʃn"
+  },
+  {
+    "name": "conservation",
+    "trans": [
+      "n. （对自然的）保护；守恒"
+    ],
+    "usphone": "ˌkɑːnsərˈveɪʃn",
+    "ukphone": "ˌkɒnsəˈveɪʃn"
+  },
+  {
+    "name": "endangered species",
+    "trans": [
+      "濒危物种"
+    ],
+    "usphone": "ɪnˈdeɪndʒərd ˈspiːʃiːz",
+    "ukphone": "ɪnˈdeɪndʒəd ˈspiːʃiːz"
+  },
+  {
+    "name": "extinction",
+    "trans": [
+      "n. 灭绝"
+    ],
+    "usphone": "ɪkˈstɪŋkʃn",
+    "ukphone": "ɪkˈstɪŋkʃn"
+  },
+  {
+    "name": "invasive species",
+    "trans": [
+      "入侵物种"
+    ],
+    "usphone": "ɪnˈveɪsɪv ˈspiːʃiːz",
+    "ukphone": "ɪnˈveɪsɪv ˈspiːʃiːz"
+  },
+  {
+    "name": "genetic engineering",
+    "trans": [
+      "基因工程"
+    ],
+    "usphone": "dʒəˈnetɪk ˌendʒɪˈnɪrɪŋ",
+    "ukphone": "dʒəˈnetɪk ˌendʒɪˈnɪərɪŋ"
+  },
+  {
+    "name": "genetically modified",
+    "trans": [
+      "转基因的（缩写 GM）"
+    ],
+    "usphone": "dʒəˈnetɪkli ˈmɑːdɪfaɪd",
+    "ukphone": "dʒəˈnetɪkli ˈmɒdɪfaɪd"
+  },
+  {
+    "name": "recombinant DNA",
+    "trans": [
+      "重组 DNA"
+    ],
+    "usphone": "riˈkɑːmbɪnənt ˌdiːenˈeɪ",
+    "ukphone": "riˈkɒmbɪnənt ˌdiːenˈeɪ"
+  },
+  {
+    "name": "restriction enzyme",
+    "trans": [
+      "限制酶"
+    ],
+    "usphone": "rɪˈstrɪkʃn ˈenzaɪm",
+    "ukphone": "rɪˈstrɪkʃn ˈenzaɪm"
+  },
+  {
+    "name": "plasmid",
+    "trans": [
+      "n. 质粒"
+    ],
+    "usphone": "ˈplæzmɪd",
+    "ukphone": "ˈplæzmɪd"
+  },
+  {
+    "name": "polymerase chain reaction",
+    "trans": [
+      "聚合酶链式反应（缩写 PCR）"
+    ],
+    "usphone": "ˈpɑːlɪməreɪs ˈtʃeɪn riˈækʃn",
+    "ukphone": "ˈpɒlɪməreɪs ˈtʃeɪn riˈækʃn"
+  },
+  {
+    "name": "gel electrophoresis",
+    "trans": [
+      "凝胶电泳"
+    ],
+    "usphone": "ˈdʒel ɪˌlektroʊfəˈriːsɪs",
+    "ukphone": "ˈdʒel ɪˌlektrəʊfəˈriːsɪs"
+  },
+  {
+    "name": "gene therapy",
+    "trans": [
+      "基因疗法"
+    ],
+    "usphone": "ˈdʒiːn ˈθerəpi",
+    "ukphone": "ˈdʒiːn ˈθerəpi"
+  },
+  {
+    "name": "genome",
+    "trans": [
+      "n. 基因组"
+    ],
+    "usphone": "ˈdʒiːnoʊm",
+    "ukphone": "ˈdʒiːnəʊm"
+  },
+  {
+    "name": "clone",
+    "trans": [
+      "n. 克隆体",
+      "v. 克隆"
+    ],
+    "usphone": "kloʊn",
+    "ukphone": "kləʊn"
+  }
+]

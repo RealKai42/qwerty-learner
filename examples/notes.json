@@ -664021,5 +664021,220 @@
   },
   "infrared spectroscopy": {
     "none": "直观短语"
+  },
+  "cell membrane": {
+    "none": "直观短语"
+  },
+  "cell wall": {
+    "none": "直观短语"
+  },
+  "endoplasmic reticulum": {
+    "none": "直观短语"
+  },
+  "Golgi apparatus": {
+    "none": "直观短语"
+  },
+  "prokaryotic": {
+    "c": [
+      [
+        "a prokaryotic cell",
+        "原核细胞"
+      ]
+    ],
+    "k": "diff",
+    "m": "prokaryotic 没有细胞核，eukaryotic 有"
+  },
+  "eukaryotic": {
+    "c": [
+      [
+        "a eukaryotic cell",
+        "真核细胞"
+      ]
+    ]
+  },
+  "peptide bond": {
+    "none": "直观短语"
+  },
+  "Benedict's test": {
+    "none": "直观短语"
+  },
+  "biuret test": {
+    "none": "直观短语"
+  },
+  "active site": {
+    "none": "直观短语"
+  },
+  "optimum temperature": {
+    "none": "直观短语"
+  },
+  "active transport": {
+    "none": "直观短语"
+  },
+  "facilitated diffusion": {
+    "none": "直观短语"
+  },
+  "concentration gradient": {
+    "none": "直观短语"
+  },
+  "water potential": {
+    "none": "直观短语"
+  },
+  "partially permeable": {
+    "none": "直观短语"
+  },
+  "fluid mosaic model": {
+    "none": "直观短语"
+  },
+  "double helix": {
+    "none": "直观短语"
+  },
+  "base pair": {
+    "none": "直观短语"
+  },
+  "limiting factor": {
+    "none": "直观短语"
+  },
+  "light-dependent reaction": {
+    "none": "直观短语"
+  },
+  "Calvin cycle": {
+    "none": "直观短语"
+  },
+  "mesophyll": {
+    "c": [
+      [
+        "palisade mesophyll",
+        "栅栏叶肉"
+      ],
+      [
+        "spongy mesophyll",
+        "海绵叶肉"
+      ]
+    ]
+  },
+  "stomata": {
+    "k": "use",
+    "m": "单数是 stoma"
+  },
+  "guard cell": {
+    "none": "直观短语"
+  },
+  "xylem": {
+    "k": "diff",
+    "m": "xylem 运水，phloem 运糖"
+  },
+  "vascular bundle": {
+    "none": "直观短语"
+  },
+  "root hair cell": {
+    "none": "直观短语"
+  },
+  "aerobic respiration": {
+    "none": "直观短语"
+  },
+  "Krebs cycle": {
+    "none": "直观短语"
+  },
+  "oxidative phosphorylation": {
+    "none": "直观短语"
+  },
+  "electron transport chain": {
+    "none": "直观短语"
+  },
+  "lactic acid": {
+    "none": "直观短语"
+  },
+  "oxygen debt": {
+    "none": "直观短语"
+  },
+  "gas exchange": {
+    "none": "直观短语"
+  },
+  "tissue fluid": {
+    "none": "直观短语"
+  },
+  "small intestine": {
+    "none": "直观短语"
+  },
+  "large intestine": {
+    "none": "直观短语"
+  },
+  "villi": {
+    "k": "use",
+    "m": "单数是 villus"
+  },
+  "gall bladder": {
+    "none": "直观短语"
+  },
+  "infectious disease": {
+    "none": "直观短语"
+  },
+  "memory cell": {
+    "none": "直观短语"
+  },
+  "active immunity": {
+    "none": "直观短语"
+  },
+  "passive immunity": {
+    "none": "直观短语"
+  },
+  "negative feedback": {
+    "none": "直观短语"
+  },
+  "nervous system": {
+    "c": [
+      [
+        "the central nervous system",
+        "中枢神经系统"
+      ]
+    ]
+  },
+  "reflex action": {
+    "none": "直观短语"
+  },
+  "resting potential": {
+    "none": "直观短语"
+  },
+  "menstrual cycle": {
+    "none": "直观短语"
+  },
+  "asexual reproduction": {
+    "none": "直观短语"
+  },
+  "sexual reproduction": {
+    "none": "直观短语"
+  },
+  "Punnett square": {
+    "none": "直观短语"
+  },
+  "crossing over": {
+    "none": "直观短语"
+  },
+  "selective breeding": {
+    "none": "直观短语"
+  },
+  "genetic drift": {
+    "none": "直观短语"
+  },
+  "food web": {
+    "none": "直观短语"
+  },
+  "trophic level": {
+    "none": "直观短语"
+  },
+  "nitrogen cycle": {
+    "none": "直观短语"
+  },
+  "nitrogen fixation": {
+    "none": "直观短语"
+  },
+  "genetic engineering": {
+    "none": "直观短语"
+  },
+  "genetically modified": {
+    "none": "直观短语"
+  },
+  "restriction enzyme": {
+    "none": "直观短语"
   }
 }

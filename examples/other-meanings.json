@@ -54226,6 +54226,15 @@
       ],
       "k": "diff",
       "m": "生物分类中genus是属，species才是种。"
+    },
+    {
+      "for": [
+        "n. 属"
+      ],
+      "en": "Dogs and wolves belong to the same genus.",
+      "zh": "狗和狼同属。",
+      "k": "use",
+      "m": "复数是 genera"
     }
   ],
   "geological": [
@@ -63494,6 +63503,14 @@
       ],
       "k": "diff",
       "m": "inheritance 是“是一个”；组合是“有一个”。"
+    },
+    {
+      "for": [
+        "n. 遗传；继承"
+      ],
+      "en": "Mendel studied inheritance in peas.",
+      "zh": "孟德尔研究了豌豆的遗传。",
+      "none": "沿用默认的不合适"
     }
   ],
   "inhibit": [
@@ -81230,6 +81247,14 @@
       ],
       "k": "spell",
       "m": "常读/niːʃ/，也读/nɪtʃ/"
+    },
+    {
+      "for": [
+        "n. 生态位；合适的位置"
+      ],
+      "en": "Two species cannot share exactly the same niche.",
+      "zh": "两个物种不能占据完全相同的生态位。",
+      "none": "沿用默认的不合适"
     }
   ],
   "nickel": [
@@ -93102,6 +93127,14 @@
           "总体均值"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 种群；人口"
+      ],
+      "en": "The population of rabbits is growing.",
+      "zh": "兔子的种群在增长。",
+      "none": "沿用默认的不合适"
     }
   ],
   "pore": [
@@ -95538,6 +95571,14 @@
       ],
       "k": "use",
       "m": "表示捕食某动物要加on：prey on"
+    },
+    {
+      "for": [
+        "n. 猎物"
+      ],
+      "en": "The fox is hunting for its prey.",
+      "zh": "狐狸正在寻找猎物。",
+      "none": "沿用默认的不合适"
     }
   ],
   "prickle": [
@@ -105274,6 +105315,14 @@
           "联合国决议"
         ]
       ]
+    },
+    {
+      "for": [
+        "n. 分辨率；决心"
+      ],
+      "en": "An electron microscope has a higher resolution.",
+      "zh": "电子显微镜的分辨率更高。",
+      "none": "沿用默认的不合适"
     }
   ],
   "resolve": [
@@ -117215,6 +117264,14 @@
       ],
       "k": "spell",
       "m": "过去式和过去分词都是 slid"
+    },
+    {
+      "for": [
+        "n. 载玻片；滑梯 v. 滑动"
+      ],
+      "en": "Put a drop of water on the slide.",
+      "zh": "在载玻片上滴一滴水。",
+      "none": "沿用默认的不合适"
     }
   ],
   "slight": [
@@ -123766,6 +123823,14 @@
       ],
       "k": "use",
       "m": "作动词多用于否定句；ch读/k/"
+    },
+    {
+      "for": [
+        "n. 胃（储存和消化食物的器官）"
+      ],
+      "en": "The stomach makes acid.",
+      "zh": "胃会分泌酸。",
+      "none": "沿用默认的不合适"
     }
   ],
   "stoop": [
@@ -132452,6 +132517,19 @@
       ],
       "k": "use",
       "m": "也可以指生物组织"
+    },
+    {
+      "for": [
+        "n. 组织（功能相同的一群细胞）"
+      ],
+      "en": "Muscle is a kind of tissue.",
+      "zh": "肌肉是一种组织。",
+      "c": [
+        [
+          "plant tissue",
+          "植物组织"
+        ]
+      ]
     }
   ],
   "title": [
@@ -134179,6 +134257,14 @@
       ],
       "en": "The translation moves the shape 3 units right.",
       "zh": "这个平移把图形向右移动 3 个单位。",
+      "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. （遗传信息的）翻译"
+      ],
+      "en": "Translation takes place on the ribosome.",
+      "zh": "翻译在核糖体上进行。",
       "none": "沿用默认的不合适"
     }
   ],
@@ -138105,6 +138191,14 @@
       ],
       "k": "diff",
       "m": "vein 叶脉/静脉；artery 动脉"
+    },
+    {
+      "for": [
+        "n. 静脉；叶脉"
+      ],
+      "en": "A vein carries blood back to the heart.",
+      "zh": "静脉把血液运回心脏。",
+      "none": "沿用默认的不合适"
     }
   ],
   "veneer": [
@@ -143706,6 +143800,19 @@
       ],
       "k": "diff",
       "m": "query 只读数据，mutation 写数据"
+    },
+    {
+      "for": [
+        "n. 突变"
+      ],
+      "en": "A mutation changed the colour of the flower.",
+      "zh": "一次突变改变了花的颜色。",
+      "c": [
+        [
+          "a gene mutation",
+          "基因突变"
+        ]
+      ]
     }
   ],
   "subscription": [
@@ -144905,6 +145012,14 @@
       ],
       "k": "diff",
       "m": "replication同步副本；backup留存备份"
+    },
+    {
+      "for": [
+        "n. （DNA 的）复制"
+      ],
+      "en": "DNA replication happens before the cell divides.",
+      "zh": "细胞分裂前先进行 DNA 复制。",
+      "none": "沿用默认的不合适"
     }
   ],
   "replica": [
@@ -145458,6 +145573,14 @@
       ],
       "k": "split",
       "m": "taxo-（排列）+ -nomy（法则）"
+    },
+    {
+      "for": [
+        "n. 分类学"
+      ],
+      "en": "Taxonomy is the science of naming living things.",
+      "zh": "分类学是给生物命名和归类的科学。",
+      "none": "沿用默认的不合适"
     }
   ],
   "synthesis": [
@@ -150255,6 +150378,19 @@
       ],
       "k": "spell",
       "m": "词尾是-ant，勿拼成dominent。"
+    },
+    {
+      "for": [
+        "adj. 显性的；占优势的"
+      ],
+      "en": "The allele for tall plants is dominant.",
+      "zh": "高茎的等位基因是显性的。",
+      "c": [
+        [
+          "a dominant allele",
+          "显性等位基因"
+        ]
+      ]
     }
   ],
   "reorganize": [
@@ -151366,6 +151502,19 @@
       ],
       "k": "use",
       "m": "表示“某物的抑制剂”常用 inhibitor of。"
+    },
+    {
+      "for": [
+        "n. 抑制剂（使酶变慢的物质）"
+      ],
+      "en": "The inhibitor blocks the active site.",
+      "zh": "抑制剂堵住了活性部位。",
+      "c": [
+        [
+          "a competitive inhibitor",
+          "竞争性抑制剂"
+        ]
+      ]
     }
   ],
   "selectivity": [
@@ -151921,6 +152070,14 @@
       ],
       "k": "diff",
       "m": "phenotype 是表型；genotype 是基因型。"
+    },
+    {
+      "for": [
+        "n. 表现型，表型"
+      ],
+      "en": "The two plants have the same phenotype.",
+      "zh": "这两株植物的表现型相同。",
+      "none": "沿用默认的不合适"
     }
   ],
   "frameshift": [
@@ -154045,6 +154202,14 @@
       ],
       "k": "diff",
       "m": "日常指环境保护；博物馆语境指文物保护修复。"
+    },
+    {
+      "for": [
+        "n. （对自然的）保护；守恒"
+      ],
+      "en": "The park is important for the conservation of birds.",
+      "zh": "这个公园对保护鸟类很重要。",
+      "none": "沿用默认的不合适"
     }
   ],
   "patronage": [
@@ -154145,6 +154310,14 @@
       ],
       "k": "split",
       "m": "bio-（生物）+ mass（物质）"
+    },
+    {
+      "for": [
+        "n. 生物量"
+      ],
+      "en": "The biomass falls at each step of the chain.",
+      "zh": "食物链每上一级，生物量就减少。",
+      "none": "沿用默认的不合适"
     }
   ],
   "curtailment": [
@@ -168214,6 +168387,15 @@
       "zh": "几乎所有质量都集中在原子核里。",
       "k": "use",
       "m": "复数是 nuclei"
+    },
+    {
+      "for": [
+        "n. 细胞核；原子核"
+      ],
+      "en": "The nucleus holds the DNA.",
+      "zh": "细胞核里有 DNA。",
+      "k": "use",
+      "m": "复数是 nuclei"
     }
   ],
   "luminosity": [
@@ -168263,6 +168445,14 @@
       ],
       "en": "The smell spreads across the room by diffusion.",
       "zh": "气味通过扩散传遍整个房间。",
+      "none": "沿用默认的不合适"
+    },
+    {
+      "for": [
+        "n. 扩散作用"
+      ],
+      "en": "Oxygen enters the blood by diffusion.",
+      "zh": "氧气通过扩散进入血液。",
       "none": "沿用默认的不合适"
     }
   ],
@@ -169088,6 +169278,967 @@
       ],
       "en": "Ammonia is used to make fertiliser.",
       "zh": "氨用来生产化肥。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "organism": [
+    {
+      "for": [
+        "n. 生物，生物体"
+      ],
+      "en": "A bacterium is a single-celled organism.",
+      "zh": "细菌是单细胞生物。",
+      "c": [
+        [
+          "a living organism",
+          "生物体"
+        ]
+      ]
+    }
+  ],
+  "nucleolus": [
+    {
+      "for": [
+        "n. 核仁（细胞核里制造核糖体的部分）"
+      ],
+      "en": "The nucleolus is inside the nucleus.",
+      "zh": "核仁在细胞核里面。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "ribosome": [
+    {
+      "for": [
+        "n. 核糖体"
+      ],
+      "en": "Proteins are made on a ribosome.",
+      "zh": "蛋白质在核糖体上合成。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "lysosome": [
+    {
+      "for": [
+        "n. 溶酶体"
+      ],
+      "en": "A lysosome breaks down old parts of the cell.",
+      "zh": "溶酶体分解细胞中衰老的部分。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "vacuole": [
+    {
+      "for": [
+        "n. 液泡"
+      ],
+      "en": "A plant cell has a large vacuole.",
+      "zh": "植物细胞有一个大液泡。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "vesicle": [
+    {
+      "for": [
+        "n. 囊泡"
+      ],
+      "en": "The vesicle joins with the cell membrane.",
+      "zh": "囊泡与细胞膜融合。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "cilia": [
+    {
+      "for": [
+        "n. 纤毛（复数）"
+      ],
+      "en": "Cilia move the mucus out of the lungs.",
+      "zh": "纤毛把黏液送出肺部。",
+      "k": "use",
+      "m": "单数是 cilium，不常用"
+    }
+  ],
+  "monosaccharide": [
+    {
+      "for": [
+        "n. 单糖"
+      ],
+      "en": "Glucose is a monosaccharide.",
+      "zh": "葡萄糖是单糖。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "disaccharide": [
+    {
+      "for": [
+        "n. 二糖，双糖"
+      ],
+      "en": "Sucrose is a disaccharide.",
+      "zh": "蔗糖是二糖。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "polysaccharide": [
+    {
+      "for": [
+        "n. 多糖"
+      ],
+      "en": "Starch is a polysaccharide.",
+      "zh": "淀粉是多糖。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "glucose": [
+    {
+      "for": [
+        "n. 葡萄糖（一种单糖）"
+      ],
+      "en": "Cells use glucose for energy.",
+      "zh": "细胞利用葡萄糖获得能量。",
+      "c": [
+        [
+          "blood glucose",
+          "血糖"
+        ]
+      ]
+    }
+  ],
+  "starch": [
+    {
+      "for": [
+        "n. 淀粉（植物储存的多糖）"
+      ],
+      "en": "Potatoes contain a lot of starch.",
+      "zh": "土豆含有大量淀粉。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "lipid": [
+    {
+      "for": [
+        "n. 脂质，脂类"
+      ],
+      "en": "Fat is a lipid.",
+      "zh": "脂肪是一种脂质。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "polypeptide": [
+    {
+      "for": [
+        "n. 多肽"
+      ],
+      "en": "The polypeptide folds into a special shape.",
+      "zh": "多肽折叠成特定的形状。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "substrate": [
+    {
+      "for": [
+        "n. 底物"
+      ],
+      "en": "The substrate fits into the enzyme.",
+      "zh": "底物与酶相吻合。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "denature": [
+    {
+      "for": [
+        "v. （使）变性"
+      ],
+      "en": "High temperatures denature the enzyme.",
+      "zh": "高温使酶变性。",
+      "k": "use",
+      "m": "指蛋白质失去原来的形状，不是“死”"
+    }
+  ],
+  "turgid": [
+    {
+      "for": [
+        "adj. （细胞）膨胀的，坚挺的"
+      ],
+      "en": "The cells are turgid when they are full of water.",
+      "zh": "细胞吸满水时是坚挺的。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "flaccid": [
+    {
+      "for": [
+        "adj. （细胞）萎软的"
+      ],
+      "en": "Without water, the cells become flaccid.",
+      "zh": "没有水，细胞就会变得萎软。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "endocytosis": [
+    {
+      "for": [
+        "n. 胞吞作用"
+      ],
+      "en": "The cell takes in large molecules by endocytosis.",
+      "zh": "细胞通过胞吞作用摄入大分子。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "exocytosis": [
+    {
+      "for": [
+        "n. 胞吐作用（细胞向外排出物质）"
+      ],
+      "en": "The cell releases the hormone by exocytosis.",
+      "zh": "细胞通过胞吐作用释放激素。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "phospholipid": [
+    {
+      "for": [
+        "n. 磷脂"
+      ],
+      "en": "The membrane has two layers of phospholipid.",
+      "zh": "细胞膜有两层磷脂。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "mitosis": [
+    {
+      "for": [
+        "n. 有丝分裂"
+      ],
+      "en": "Mitosis makes two identical cells.",
+      "zh": "有丝分裂产生两个完全相同的细胞。",
+      "k": "diff",
+      "m": "mitosis 有丝分裂，meiosis 减数分裂"
+    }
+  ],
+  "meiosis": [
+    {
+      "for": [
+        "n. 减数分裂"
+      ],
+      "en": "Meiosis makes sperm and egg cells.",
+      "zh": "减数分裂产生精子和卵细胞。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "interphase": [
+    {
+      "for": [
+        "n. （分裂）间期"
+      ],
+      "en": "DNA is copied during interphase.",
+      "zh": "DNA 在间期复制。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "prophase": [
+    {
+      "for": [
+        "n. 前期"
+      ],
+      "en": "The chromosomes become visible in prophase.",
+      "zh": "前期时染色体变得可见。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "metaphase": [
+    {
+      "for": [
+        "n. 中期"
+      ],
+      "en": "The chromosomes line up in the middle in metaphase.",
+      "zh": "中期时染色体排列在中央。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "anaphase": [
+    {
+      "for": [
+        "n. 后期"
+      ],
+      "en": "The chromatids are pulled apart in anaphase.",
+      "zh": "后期时染色单体被拉开。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "telophase": [
+    {
+      "for": [
+        "n. 末期"
+      ],
+      "en": "Two new nuclei form in telophase.",
+      "zh": "末期时形成两个新的细胞核。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "centromere": [
+    {
+      "for": [
+        "n. 着丝粒（两条染色单体相连的地方）"
+      ],
+      "en": "The two chromatids join at the centromere.",
+      "zh": "两条染色单体在着丝粒处相连。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "cytokinesis": [
+    {
+      "for": [
+        "n. 胞质分裂"
+      ],
+      "en": "Cytokinesis splits the cell in two.",
+      "zh": "胞质分裂把细胞一分为二。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "tumour": [
+    {
+      "for": [
+        "n. 肿瘤（美式 tumor）"
+      ],
+      "en": "A tumour forms when cells divide out of control.",
+      "zh": "细胞分裂失控时，就会形成肿瘤。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "transcription": [
+    {
+      "for": [
+        "n. 转录（按 DNA 合成信使 RNA）"
+      ],
+      "en": "Transcription takes place in the nucleus.",
+      "zh": "转录在细胞核中进行。",
+      "k": "diff",
+      "m": "转录是 DNA 到 RNA，翻译是 RNA 到蛋白质"
+    }
+  ],
+  "stroma": [
+    {
+      "for": [
+        "n. （叶绿体的）基质"
+      ],
+      "en": "The Calvin cycle takes place in the stroma.",
+      "zh": "卡尔文循环在基质中进行。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "cuticle": [
+    {
+      "for": [
+        "n. （叶片的）角质层；指甲旁的外皮"
+      ],
+      "en": "The waxy cuticle keeps water in the leaf.",
+      "zh": "蜡质的角质层能锁住叶片的水分。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "epidermis": [
+    {
+      "for": [
+        "n. 表皮（叶子或皮肤的外层）"
+      ],
+      "en": "The upper epidermis is clear, so light can pass through.",
+      "zh": "上表皮是透明的，光可以穿过。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "translocation": [
+    {
+      "for": [
+        "n. （植物体内养分的）运输"
+      ],
+      "en": "Translocation moves sugar around the plant.",
+      "zh": "植物体内的糖靠韧皮部运输。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "pollination": [
+    {
+      "for": [
+        "n. 传粉，授粉"
+      ],
+      "en": "Bees help with pollination.",
+      "zh": "蜜蜂帮助传粉。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "germination": [
+    {
+      "for": [
+        "n. 萌发，发芽"
+      ],
+      "en": "Seeds need water for germination.",
+      "zh": "种子萌发需要水分。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "stigma": [
+    {
+      "for": [
+        "n. 柱头；污名"
+      ],
+      "en": "Pollen lands on the stigma.",
+      "zh": "花粉落在柱头上。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "glycolysis": [
+    {
+      "for": [
+        "n. 糖酵解"
+      ],
+      "en": "Glycolysis takes place in the cytoplasm.",
+      "zh": "糖酵解在细胞质中进行。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "trachea": [
+    {
+      "for": [
+        "n. 气管"
+      ],
+      "en": "The trachea splits into two tubes.",
+      "zh": "气管分成两支。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "bronchiole": [
+    {
+      "for": [
+        "n. 细支气管"
+      ],
+      "en": "Each bronchiole ends in tiny air sacs.",
+      "zh": "每条细支气管的末端是小气囊。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "alveoli": [
+    {
+      "for": [
+        "n. 肺泡（复数）"
+      ],
+      "en": "Oxygen passes into the blood from the alveoli.",
+      "zh": "氧气从肺泡进入血液。",
+      "k": "use",
+      "m": "单数是 alveolus"
+    }
+  ],
+  "diaphragm": [
+    {
+      "for": [
+        "n. 膈，横膈膜"
+      ],
+      "en": "The diaphragm moves down when you breathe in.",
+      "zh": "吸气时膈向下移动。",
+      "k": "spell",
+      "m": "g 不发音"
+    }
+  ],
+  "capillary": [
+    {
+      "for": [
+        "n. 毛细血管"
+      ],
+      "en": "Each capillary is only one cell thick.",
+      "zh": "毛细血管壁只有一层细胞。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "atrium": [
+    {
+      "for": [
+        "n. 心房；中庭"
+      ],
+      "en": "Blood enters the right atrium first.",
+      "zh": "血液先进入右心房。",
+      "k": "use",
+      "m": "复数是 atria"
+    }
+  ],
+  "ventricle": [
+    {
+      "for": [
+        "n. 心室"
+      ],
+      "en": "The left ventricle pumps blood around the body.",
+      "zh": "左心室把血液泵到全身。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "valve": [
+    {
+      "for": [
+        "n. 瓣膜；阀门"
+      ],
+      "en": "The valve stops blood flowing back.",
+      "zh": "瓣膜防止血液倒流。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "plasma": [
+    {
+      "for": [
+        "n. 血浆"
+      ],
+      "en": "Plasma is the liquid part of the blood.",
+      "zh": "血浆是血液的液体部分。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "absorption": [
+    {
+      "for": [
+        "n. 吸收（养分进入血液）"
+      ],
+      "en": "Absorption of food happens in the small intestine.",
+      "zh": "食物的吸收在小肠中进行。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "amylase": [
+    {
+      "for": [
+        "n. 淀粉酶"
+      ],
+      "en": "Amylase breaks down starch.",
+      "zh": "淀粉酶分解淀粉。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "protease": [
+    {
+      "for": [
+        "n. 蛋白酶"
+      ],
+      "en": "The stomach makes a protease.",
+      "zh": "胃会分泌一种蛋白酶。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "lipase": [
+    {
+      "for": [
+        "n. 脂肪酶"
+      ],
+      "en": "Lipase breaks down fats.",
+      "zh": "脂肪酶分解脂肪。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "bacterium": [
+    {
+      "for": [
+        "n. 细菌（单数）"
+      ],
+      "en": "A bacterium has no nucleus.",
+      "zh": "细菌没有细胞核。",
+      "k": "use",
+      "m": "复数 bacteria 更常见"
+    }
+  ],
+  "virus": [
+    {
+      "for": [
+        "n. 病毒（只能在细胞内繁殖）"
+      ],
+      "en": "A virus can only copy itself inside a cell.",
+      "zh": "病毒只能在细胞内复制自己。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "phagocyte": [
+    {
+      "for": [
+        "n. 吞噬细胞"
+      ],
+      "en": "A phagocyte takes in the bacteria and breaks them down.",
+      "zh": "吞噬细胞吞入细菌并把它们分解。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "lymphocyte": [
+    {
+      "for": [
+        "n. 淋巴细胞"
+      ],
+      "en": "A lymphocyte can make antibodies.",
+      "zh": "淋巴细胞能产生抗体。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "tuberculosis": [
+    {
+      "for": [
+        "n. 结核病（缩写 TB）"
+      ],
+      "en": "Tuberculosis mainly affects the lungs.",
+      "zh": "结核病主要影响肺部。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "homeostasis": [
+    {
+      "for": [
+        "n. 稳态，体内平衡"
+      ],
+      "en": "Sweating is part of homeostasis.",
+      "zh": "出汗是维持稳态的一种方式。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "glucagon": [
+    {
+      "for": [
+        "n. 胰高血糖素"
+      ],
+      "en": "Glucagon raises the level of sugar in the blood.",
+      "zh": "胰高血糖素提高血糖水平。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "adrenaline": [
+    {
+      "for": [
+        "n. 肾上腺素（美式也说 epinephrine）"
+      ],
+      "en": "Adrenaline makes your heart beat faster.",
+      "zh": "肾上腺素使心跳加快。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "gland": [
+    {
+      "for": [
+        "n. 腺，腺体"
+      ],
+      "en": "A gland makes and releases hormones.",
+      "zh": "腺体分泌激素。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "kidney": [
+    {
+      "for": [
+        "n. 肾脏（过滤血液的器官）"
+      ],
+      "en": "The kidney filters the blood.",
+      "zh": "肾脏过滤血液。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "nephron": [
+    {
+      "for": [
+        "n. 肾单位"
+      ],
+      "en": "Each nephron filters a little blood.",
+      "zh": "每个肾单位过滤少量血液。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "glomerulus": [
+    {
+      "for": [
+        "n. 肾小球"
+      ],
+      "en": "Blood is filtered in the glomerulus.",
+      "zh": "血液在肾小球中过滤。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "urea": [
+    {
+      "for": [
+        "n. 尿素（肝脏产生的含氮废物）"
+      ],
+      "en": "The liver makes urea.",
+      "zh": "肝脏产生尿素。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "urine": [
+    {
+      "for": [
+        "n. 尿液"
+      ],
+      "en": "Urine is stored in the bladder.",
+      "zh": "尿液储存在膀胱里。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "excretion": [
+    {
+      "for": [
+        "n. 排泄"
+      ],
+      "en": "Sweating is a form of excretion.",
+      "zh": "出汗是一种排泄。",
+      "k": "diff",
+      "m": "excretion 排代谢废物，egestion 排粪便"
+    }
+  ],
+  "neurone": [
+    {
+      "for": [
+        "n. 神经元（美式 neuron）"
+      ],
+      "en": "A neurone carries electrical signals.",
+      "zh": "神经元传递电信号。",
+      "c": [
+        [
+          "a motor neurone",
+          "运动神经元"
+        ]
+      ]
+    }
+  ],
+  "stimulus": [
+    {
+      "for": [
+        "n. 刺激"
+      ],
+      "en": "Light is a stimulus for the eye.",
+      "zh": "光是对眼睛的一种刺激。",
+      "k": "use",
+      "m": "复数是 stimuli"
+    }
+  ],
+  "effector": [
+    {
+      "for": [
+        "n. 效应器"
+      ],
+      "en": "A muscle is an effector.",
+      "zh": "肌肉是效应器。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "gamete": [
+    {
+      "for": [
+        "n. 配子"
+      ],
+      "en": "A sperm cell is a male gamete.",
+      "zh": "精子是雄配子。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "zygote": [
+    {
+      "for": [
+        "n. 受精卵，合子"
+      ],
+      "en": "The zygote divides many times.",
+      "zh": "受精卵分裂很多次。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "uterus": [
+    {
+      "for": [
+        "n. 子宫"
+      ],
+      "en": "The baby grows inside the uterus.",
+      "zh": "胎儿在子宫里生长。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "haploid": [
+    {
+      "for": [
+        "adj. 单倍体的"
+      ],
+      "en": "An egg cell is haploid.",
+      "zh": "卵细胞是单倍体。",
+      "k": "diff",
+      "m": "haploid 一组染色体，diploid 两组"
+    }
+  ],
+  "diploid": [
+    {
+      "for": [
+        "adj. 二倍体的"
+      ],
+      "en": "Body cells are diploid.",
+      "zh": "体细胞是二倍体。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "homozygous": [
+    {
+      "for": [
+        "adj. 纯合的"
+      ],
+      "en": "The plant is homozygous for this gene.",
+      "zh": "这株植物的这个基因是纯合的。",
+      "k": "diff",
+      "m": "homozygous 纯合，heterozygous 杂合"
+    }
+  ],
+  "evolution": [
+    {
+      "for": [
+        "n. 进化，演化"
+      ],
+      "en": "Darwin wrote about evolution.",
+      "zh": "达尔文写过有关进化的著作。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "adaptation": [
+    {
+      "for": [
+        "n. 适应，适应性特征；改编"
+      ],
+      "en": "Thick fur is an adaptation to the cold.",
+      "zh": "厚厚的皮毛是对寒冷的适应。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "variation": [
+    {
+      "for": [
+        "n. 变异；变化"
+      ],
+      "en": "There is a lot of variation in height.",
+      "zh": "身高的差异很大。",
+      "c": [
+        [
+          "genetic variation",
+          "遗传变异"
+        ]
+      ]
+    }
+  ],
+  "species": [
+    {
+      "for": [
+        "n. 物种（能交配并生下可育后代的一类生物）"
+      ],
+      "en": "Lions and tigers are different species.",
+      "zh": "狮子和老虎是不同的物种。",
+      "k": "use",
+      "m": "单复数同形"
+    }
+  ],
+  "kingdom": [
+    {
+      "for": [
+        "n. （生物分类的）界；王国"
+      ],
+      "en": "Plants form one kingdom.",
+      "zh": "植物是一个界。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "phylum": [
+    {
+      "for": [
+        "n. （动物分类的）门"
+      ],
+      "en": "Insects belong to the largest phylum of animals.",
+      "zh": "昆虫属于动物中最大的门。",
+      "k": "use",
+      "m": "复数是 phyla"
+    }
+  ],
+  "community": [
+    {
+      "for": [
+        "n. 群落；社区"
+      ],
+      "en": "All the living things in the pond form a community.",
+      "zh": "池塘里的所有生物构成一个群落。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "producer": [
+    {
+      "for": [
+        "n. 生产者（自己制造养分的生物）"
+      ],
+      "en": "Grass is a producer.",
+      "zh": "草是生产者。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "consumer": [
+    {
+      "for": [
+        "n. 消费者（吃其他生物的生物）"
+      ],
+      "en": "A rabbit is a primary consumer.",
+      "zh": "兔子是初级消费者。",
+      "c": [
+        [
+          "a primary consumer",
+          "初级消费者"
+        ]
+      ]
+    }
+  ],
+  "decomposer": [
+    {
+      "for": [
+        "n. 分解者"
+      ],
+      "en": "Fungi are important decomposers.",
+      "zh": "真菌是重要的分解者。",
+      "form": "decomposers",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "predator": [
+    {
+      "for": [
+        "n. 捕食者"
+      ],
+      "en": "The owl is a predator of mice.",
+      "zh": "猫头鹰是老鼠的捕食者。",
+      "k": "diff",
+      "m": "predator 捕食者，prey 猎物"
+    }
+  ],
+  "transect": [
+    {
+      "for": [
+        "n. 样线，样带"
+      ],
+      "en": "Lay the transect from the sea to the dunes.",
+      "zh": "从海边到沙丘拉一条样线。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "eutrophication": [
+    {
+      "for": [
+        "n. 富营养化"
+      ],
+      "en": "Fertiliser in the lake causes eutrophication.",
+      "zh": "化肥流入湖里会造成富营养化。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "deforestation": [
+    {
+      "for": [
+        "n. 滥伐森林"
+      ],
+      "en": "Deforestation destroys the homes of many animals.",
+      "zh": "滥伐森林毁掉了许多动物的家园。",
+      "none": "沿用默认的不合适"
+    }
+  ],
+  "clone": [
+    {
+      "for": [
+        "n. 克隆体 v. 克隆"
+      ],
+      "en": "Each plant is a clone of its parent.",
+      "zh": "每株植物都是亲本的克隆体。",
       "none": "沿用默认的不合适"
     }
   ]

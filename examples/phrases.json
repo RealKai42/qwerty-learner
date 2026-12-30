@@ -76934,7 +76934,17 @@
   },
   "recombinant DNA": {
     "en": "Modern insulin is manufactured using recombinant DNA in bacteria.",
-    "zh": "现代胰岛素是在细菌中利用重组脱氧核糖核酸生产的。"
+    "zh": "现代胰岛素是在细菌中利用重组脱氧核糖核酸生产的。",
+    "other": [
+      {
+        "for": [
+          "重组 DNA"
+        ],
+        "en": "The bacteria now carry recombinant DNA.",
+        "zh": "这些细菌现在带有重组后的遗传物质。",
+        "none": "直观短语"
+      }
+    ]
   },
   "single-cell sequencing": {
     "en": "With single-cell sequencing, the team discovered a rare immune population.",
@@ -76942,7 +76952,17 @@
   },
   "messenger RNA": {
     "en": "The vaccine supplies messenger RNA that instructs cells to build antigens.",
-    "zh": "该疫苗提供信使核糖核酸，指导细胞制造抗原。"
+    "zh": "该疫苗提供信使核糖核酸，指导细胞制造抗原。",
+    "other": [
+      {
+        "for": [
+          "信使 RNA（缩写 mRNA）"
+        ],
+        "en": "The messenger RNA leaves the nucleus.",
+        "zh": "这种信使分子离开细胞核。",
+        "none": "直观短语"
+      }
+    ]
   },
   "base editing": {
     "en": "The team applied base editing to swap one letter without cutting.",
@@ -76978,7 +76998,17 @@
   },
   "polymerase chain reaction": {
     "en": "The polymerase chain reaction amplifies tiny amounts of genetic material.",
-    "zh": "聚合酶链式反应可扩增微量遗传物质。"
+    "zh": "聚合酶链式反应可扩增微量遗传物质。",
+    "other": [
+      {
+        "for": [
+          "聚合酶链式反应（缩写 PCR）"
+        ],
+        "en": "The polymerase chain reaction makes many copies of DNA.",
+        "zh": "聚合酶链式反应能大量复制 DNA。",
+        "none": "直观短语"
+      }
+    ]
   },
   "investigational new drug": {
     "en": "The sponsor filed an investigational new drug application before human trials.",
@@ -111041,7 +111071,17 @@
   },
   "circulatory system": {
     "en": "The circulatory system carries oxygen and nutrients around the body.",
-    "zh": "循环系统把氧气和营养物质输送到全身。"
+    "zh": "循环系统把氧气和营养物质输送到全身。",
+    "other": [
+      {
+        "for": [
+          "循环系统"
+        ],
+        "en": "The heart is part of the circulatory system.",
+        "zh": "心脏是循环系统的一部分。",
+        "none": "直观短语"
+      }
+    ]
   },
   "tropical rain forest": {
     "en": "Thousands of insect species live in this tropical rain forest.",
@@ -111057,7 +111097,17 @@
   },
   "anaerobic respiration": {
     "en": "Yeast uses anaerobic respiration when there is little oxygen available.",
-    "zh": "当氧气不足时，酵母菌会进行无氧呼吸。"
+    "zh": "当氧气不足时，酵母菌会进行无氧呼吸。",
+    "other": [
+      {
+        "for": [
+          "无氧呼吸"
+        ],
+        "en": "Muscles use anaerobic respiration in a fast race.",
+        "zh": "快跑时，肌肉进行无氧呼吸。",
+        "none": "直观短语"
+      }
+    ]
   },
   "temperate forest": {
     "en": "In autumn, the temperate forest turns brilliant shades of red and gold.",
@@ -125114,5 +125164,230 @@
   "infrared spectroscopy": {
     "en": "Infrared spectroscopy shows the bonds in a molecule.",
     "zh": "红外光谱法能显示分子中的化学键。"
+  },
+  "cell membrane": {
+    "en": "The cell membrane controls what goes in and out.",
+    "zh": "细胞膜控制物质的进出。"
+  },
+  "cell wall": {
+    "en": "Plant cells have a cell wall.",
+    "zh": "植物细胞有细胞壁。"
+  },
+  "endoplasmic reticulum": {
+    "en": "Ribosomes sit on the rough endoplasmic reticulum.",
+    "zh": "核糖体附着在粗面内质网上。"
+  },
+  "Golgi apparatus": {
+    "en": "The Golgi apparatus packs proteins for export.",
+    "zh": "高尔基体把要运出的蛋白质包装好。"
+  },
+  "peptide bond": {
+    "en": "A peptide bond joins two amino acids.",
+    "zh": "肽键把两个氨基酸连在一起。"
+  },
+  "Benedict's test": {
+    "en": "Sugar gives a red colour in Benedict's test.",
+    "zh": "糖在本尼迪克特试验中呈砖红色。"
+  },
+  "biuret test": {
+    "en": "Protein turns purple in the biuret test.",
+    "zh": "蛋白质在双缩脲试验中变成紫色。"
+  },
+  "active site": {
+    "en": "The substrate binds to the active site.",
+    "zh": "底物与活性部位结合。"
+  },
+  "optimum temperature": {
+    "en": "The optimum temperature of this enzyme is 37 degrees.",
+    "zh": "这种酶的最适温度是 37 度。"
+  },
+  "active transport": {
+    "en": "Active transport needs energy.",
+    "zh": "主动运输需要能量。"
+  },
+  "facilitated diffusion": {
+    "en": "Glucose enters the cell by facilitated diffusion.",
+    "zh": "葡萄糖通过协助扩散进入细胞。"
+  },
+  "concentration gradient": {
+    "en": "Molecules move down the concentration gradient.",
+    "zh": "分子顺着浓度梯度移动。"
+  },
+  "water potential": {
+    "en": "Water moves from high to low water potential.",
+    "zh": "水从水势高处流向水势低处。"
+  },
+  "partially permeable": {
+    "en": "The cell membrane is partially permeable.",
+    "zh": "细胞膜是半透性的。"
+  },
+  "fluid mosaic model": {
+    "en": "The fluid mosaic model describes the cell membrane.",
+    "zh": "流动镶嵌模型描述了细胞膜的结构。"
+  },
+  "double helix": {
+    "en": "DNA has the shape of a double helix.",
+    "zh": "DNA 的形状是双螺旋。"
+  },
+  "base pair": {
+    "en": "Each base pair is held by hydrogen bonds.",
+    "zh": "每个碱基对由氢键连接。"
+  },
+  "limiting factor": {
+    "en": "Light is the limiting factor on a dark day.",
+    "zh": "阴天时，光照是限制因素。"
+  },
+  "light-dependent reaction": {
+    "en": "The light-dependent reaction needs water.",
+    "zh": "光反应需要水。"
+  },
+  "Calvin cycle": {
+    "en": "The Calvin cycle turns carbon dioxide into sugar.",
+    "zh": "卡尔文循环把二氧化碳变成糖。"
+  },
+  "guard cell": {
+    "en": "A pair of guard cells opens the pore.",
+    "zh": "一对保卫细胞使气孔张开。",
+    "form": "guard cells"
+  },
+  "vascular bundle": {
+    "en": "Each vascular bundle has xylem and phloem.",
+    "zh": "每个维管束都有木质部和韧皮部。"
+  },
+  "root hair cell": {
+    "en": "A root hair cell takes in water from the soil.",
+    "zh": "根毛细胞从土壤中吸水。"
+  },
+  "aerobic respiration": {
+    "en": "Aerobic respiration needs oxygen.",
+    "zh": "有氧呼吸需要氧气。"
+  },
+  "Krebs cycle": {
+    "en": "The Krebs cycle takes place in the mitochondria.",
+    "zh": "三羧酸循环在线粒体中进行。"
+  },
+  "oxidative phosphorylation": {
+    "en": "Oxidative phosphorylation makes most of the ATP.",
+    "zh": "大部分 ATP 由氧化磷酸化产生。"
+  },
+  "electron transport chain": {
+    "en": "The electron transport chain needs oxygen at the end.",
+    "zh": "电子传递链的末端需要氧气。"
+  },
+  "lactic acid": {
+    "en": "Lactic acid builds up in tired muscles.",
+    "zh": "疲劳的肌肉里会积累乳酸。"
+  },
+  "oxygen debt": {
+    "en": "You breathe hard to pay back the oxygen debt.",
+    "zh": "你大口喘气是为了偿还氧债。"
+  },
+  "gas exchange": {
+    "en": "Gas exchange takes place in the lungs.",
+    "zh": "气体交换在肺里进行。"
+  },
+  "tissue fluid": {
+    "en": "Tissue fluid surrounds the cells.",
+    "zh": "组织液包围着细胞。"
+  },
+  "small intestine": {
+    "en": "Food is absorbed in the small intestine.",
+    "zh": "食物在小肠被吸收。"
+  },
+  "large intestine": {
+    "en": "The large intestine takes back water.",
+    "zh": "大肠吸收水分。"
+  },
+  "gall bladder": {
+    "en": "The gall bladder stores bile.",
+    "zh": "胆囊储存胆汁。"
+  },
+  "infectious disease": {
+    "en": "Flu is an infectious disease.",
+    "zh": "流感是传染病。"
+  },
+  "memory cell": {
+    "en": "A memory cell helps you fight the same germ again.",
+    "zh": "记忆细胞帮你再次对抗同一种病菌。"
+  },
+  "active immunity": {
+    "en": "A vaccine gives you active immunity.",
+    "zh": "疫苗使你获得主动免疫。"
+  },
+  "passive immunity": {
+    "en": "Breast milk gives a baby passive immunity.",
+    "zh": "母乳使婴儿获得被动免疫。"
+  },
+  "negative feedback": {
+    "en": "Body temperature is controlled by negative feedback.",
+    "zh": "体温由负反馈控制。"
+  },
+  "nervous system": {
+    "en": "The brain is part of the nervous system.",
+    "zh": "大脑是神经系统的一部分。"
+  },
+  "reflex action": {
+    "en": "Pulling your hand from fire is a reflex action.",
+    "zh": "手碰到火就缩回来是反射动作。"
+  },
+  "resting potential": {
+    "en": "The resting potential is about -70 mV.",
+    "zh": "静息电位约为 -70 毫伏。"
+  },
+  "menstrual cycle": {
+    "en": "The menstrual cycle lasts about 28 days.",
+    "zh": "月经周期约为 28 天。"
+  },
+  "asexual reproduction": {
+    "en": "Bacteria multiply by asexual reproduction.",
+    "zh": "细菌通过无性生殖繁殖。"
+  },
+  "sexual reproduction": {
+    "en": "Sexual reproduction needs two parents.",
+    "zh": "有性生殖需要两个亲本。"
+  },
+  "Punnett square": {
+    "en": "Draw a Punnett square for the cross.",
+    "zh": "为这次杂交画出庞纳特方格。"
+  },
+  "crossing over": {
+    "en": "Crossing over mixes the genes.",
+    "zh": "交叉互换使基因重新组合。"
+  },
+  "selective breeding": {
+    "en": "Farmers use selective breeding to get more milk.",
+    "zh": "农民用选择育种来提高产奶量。"
+  },
+  "genetic drift": {
+    "en": "Genetic drift is stronger in small groups.",
+    "zh": "遗传漂变在小种群中更明显。"
+  },
+  "food web": {
+    "en": "A food web joins many food chains.",
+    "zh": "食物网由许多食物链组成。"
+  },
+  "trophic level": {
+    "en": "Energy is lost at each trophic level.",
+    "zh": "每个营养级都会损失能量。"
+  },
+  "nitrogen cycle": {
+    "en": "Bacteria play a key part in the nitrogen cycle.",
+    "zh": "细菌在氮循环中起关键作用。"
+  },
+  "nitrogen fixation": {
+    "en": "Bacteria in the roots carry out nitrogen fixation.",
+    "zh": "根里的细菌进行固氮。"
+  },
+  "genetic engineering": {
+    "en": "Genetic engineering can change a crop.",
+    "zh": "基因工程可以改变农作物。"
+  },
+  "genetically modified": {
+    "en": "This corn is genetically modified.",
+    "zh": "这种玉米是转基因的。"
+  },
+  "restriction enzyme": {
+    "en": "A restriction enzyme cuts DNA at a fixed place.",
+    "zh": "限制酶在特定位置切割 DNA。"
   }
 }
