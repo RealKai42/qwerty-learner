@@ -202,6 +202,10 @@ macOS ユーザーの場合、[install.sh](../scripts/install.sh) スクリプ�
 
 > 注記：このスクリプトは `homebrew` に依存しています。`brew` コマンドが実行できることを確認してください。
 
+## 📜 更新履歴
+
+2021 年 1 月の最初のコミットから今日までの更新内容と貢献者は、[更新履歴（英語）](https://qwerty.kaiyi.cool/changelog/en/)にまとめています。
+
 ## 🏆 栄誉
 
 - GitHub タイピング練習系オープンソースプロジェクト Star 数 1 位（24,000+ Stars）

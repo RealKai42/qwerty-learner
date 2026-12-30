@@ -7,6 +7,7 @@ import { useNextPageState } from '@/hooks/useBackToPractice'
 import { changeInterfaceLanguage } from '@/i18n'
 import { chapterReviewAtom, hintSoundsConfigAtom, isOpenDarkModeAtom, keySoundsConfigAtom } from '@/store'
 import { canAutoReviewAtom, isAutoReviewAtom } from '@/store/autoReviewAtom'
+import { getChangelogUrl } from '@/utils/changelog'
 import { returnFocusIfTabbed } from '@/utils/hotkeys'
 import { openIntroduction } from '@/utils/introduction'
 import { recordAutoReviewSwitch } from '@/utils/mixpanel'
@@ -23,6 +24,7 @@ import IconAutoReview from '~icons/tabler/history'
 import IconInfo from '~icons/tabler/info-circle'
 import IconKeyboard from '~icons/tabler/keyboard'
 import IconMoon from '~icons/tabler/moon'
+import IconNews from '~icons/tabler/news'
 import IconLanguage from '~icons/tabler/world'
 
 /** The settings that change rarely. */
@@ -100,6 +102,10 @@ export default function MoreMenu() {
           <MenuItem lang={nextLanguage.id} onSelect={() => changeInterfaceLanguage(nextLanguage.id)}>
             <IconLanguage className="h-4 w-4 text-muted-foreground" />
             {nextLanguage.label}
+          </MenuItem>
+          <MenuItem onSelect={() => window.location.assign(getChangelogUrl())}>
+            <IconNews className="h-4 w-4 text-muted-foreground" />
+            {t('footer.links.changelog')}
           </MenuItem>
           <MenuItem onSelect={openIntroduction}>
             <IconInfo className="h-4 w-4 text-muted-foreground" />

@@ -196,6 +196,10 @@ Environment check & one-click install scripts:
 - Environment check: [scripts/pre-check.ps1](../scripts/pre-check.ps1) (Windows) / [scripts/pre-check.sh](../scripts/pre-check.sh) (macOS)
 - Install & start: [scripts/install.ps1](../scripts/install.ps1) (Windows 10 1709+ with `winget`) / [scripts/install.sh](../scripts/install.sh) (macOS with `homebrew`)
 
+## 📜 Changelog
+
+The [changelog](https://qwerty.kaiyi.cool/changelog/en/) has every year of updates since the first commit in January 2021, and the people who made them.
+
 ## 🏆 Honors
 
 - #1 Most-Starred Open-Source Typing Practice Project on GitHub (24,000+ Stars)

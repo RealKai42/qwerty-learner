@@ -22,6 +22,7 @@
     "comma": ", "
   },
   "donate": {
+    "changelog": "See what has changed over the years",
     "reasons": {
       "lead": "Qwerty is open source and non-profit.",
       "receipt": {
@@ -169,6 +170,7 @@
     "redBookTitle": "Xiaohongshu community",
     "links": {
       "about": "About Qwerty Learner",
+      "changelog": "Changelog",
       "redBook": "Xiaohongshu",
       "community": "WeChat group",
       "vsc": "VS Code extension",
@@ -605,6 +607,7 @@
     },
     "tabs": "What you learn",
     "shelves": "Category",
+    "newDictionaries": "{{count}} dictionaries added recently",
     "disclaimerTitle": "Sources and copyright of the dictionaries",
     "wordSeparator": ", ",
     "nameWithNote": "{{name}} ({{note}})",

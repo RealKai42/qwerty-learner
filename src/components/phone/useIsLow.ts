@@ -21,3 +21,6 @@ export const useIsTooLow = createHook('(orientation: landscape) and (max-height:
 
 /** Whether an upright phone is so small that a word with two lines needs smaller ones, as the first iPhone SE. */
 export const useIsShort = createHook('(orientation: portrait) and (max-height: 499px)')
+
+/** Whether a sheet or a dialog has room for its buttons only, as on a small phone with the bars of the browser. */
+export const useIsLowDialog = createHook('(max-height: 560px)')

@@ -1,3 +1,4 @@
+import ChangelogLink from '../ChangelogLink'
 import { ReasonWords, StoryTitle } from '../Story'
 import Thanks from '../Thanks'
 import Yuan from '../Yuan'
@@ -203,6 +204,7 @@ export default function PhoneDonation(props: PhoneDonationProps) {
             </div>
           </RadioGroup.Root>
           <p className="pt-2.5 pb-1 text-[15px] leading-6 text-secondary-foreground">{donation.amountText}</p>
+          <ChangelogLink className="-mt-1.5 flex h-11 w-fit items-center" />
         </div>
         <div className={`${FOOTER} ${LOW_FOOTER}`}>
           <div className="flex min-w-0 flex-1 gap-2.5">
