@@ -886,10 +886,10 @@ test('the keys sound after every return', async ({ page }) => {
 
 test('the keys still sound when the phone gets the page of a computer', async ({ page }) => {
   const sound = await useStoppableSound(page)
-  await openWords(page, ['cancel', 'remote'])
-  await expect.poll(() => readPhoneWord(page)).toBe('cancel')
+  await openWords(page, ['responsibility', 'cancel'])
+  await expect.poll(() => readPhoneWord(page)).toBe('responsibility')
   await page.waitForLoadState('networkidle')
-  await touchKeys(page, 'ca')
+  await touchKeys(page, 're')
   await page.setViewportSize({ width: 1200, height: 800 })
   await expect(page.locator('html')).not.toHaveClass(/phone/)
   await expect(page.getByRole('button', { name: '开始', exact: true })).toBeVisible()
@@ -899,11 +899,18 @@ test('the keys still sound when the phone gets the page of a computer', async ({
     await page.keyboard.press('Enter')
     await expect(page.getByRole('button', { name: '暂停', exact: true })).toBeVisible({ timeout: 2000 })
   }).toPass()
-  // That page only starts to load its sounds when it opens, so the first letter can be too early for them.
-  await page.keyboard.press('c')
-  await page.waitForTimeout(500)
+  // That page only starts to load its sounds when it opens, so the first letters can be too early for them.
+  const letters = 'responsibility'
+  let typed = 0
+  const heardOnPhone = await sound.countHeard()
+  const typeAndCount = async () => {
+    await page.keyboard.press(letters[typed++])
+    await page.waitForTimeout(200)
+    return sound.countHeard()
+  }
+  await expect.poll(typeAndCount, { intervals: [300] }).toBeGreaterThan(heardOnPhone)
   const before = await sound.countHeard()
-  await page.keyboard.type('an', { delay: 150 })
+  await page.keyboard.type(letters.slice(typed, typed + 2), { delay: 150 })
   await expect.poll(sound.countHeard).toBe(before + 2)
 })
 
