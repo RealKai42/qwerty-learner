@@ -22,6 +22,7 @@ const VOICE_LOCALES: Partial<Record<Exclude<PronunciationType, false>, string>> 
   'pt-br': 'pt-BR',
   id: 'id-ID',
   ko: 'ko-KR',
+  ru: 'ru-RU',
 }
 
 /** The voice that can read words of this type when Youdao has no sound. */
@@ -78,6 +79,8 @@ export function generateWordSoundSrc(word: string, pronunciation: Exclude<Pronun
     case 'hapin':
     case 'kk':
       return `${pronunciationApi}${spoken}&le=ru` // 有道不支持哈萨克语, 暂时用俄语发音兜底
+    case 'ru':
+      return `${pronunciationApi}${spoken}&le=ru`
     case 'id':
       return `${pronunciationApi}${spoken}&le=id`
     case 'ko':

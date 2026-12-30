@@ -1,6 +1,12 @@
 import { expect, readWord, test, typeMistake } from './setup'
 import type { Page } from '@playwright/test'
 
+/**
+ * After a click, Firefox often never says that a page with sounds has loaded, although all of it is there and works. Everything of
+ * the app has run by the moment that this waits for.
+ */
+const reload = (page: Page) => page.reload({ waitUntil: 'domcontentloaded' })
+
 test.beforeEach(async ({ page }) => {
   await page.goto('/')
   await page.getByRole('button', { name: '单词列表' }).click()
@@ -87,7 +93,7 @@ test('a second mistake after a break is marked too, also in the word on show', a
 
 test('with mistakes that are corrected with Backspace, the letters after a mistake are not marked', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('errorHandleConfig', JSON.stringify({ type: 'continue' })))
-  await page.reload()
+  await reload(page)
   await startTyping(page, 'cancel')
   await page.keyboard.type('cacel', { delay: 60 })
   await page.getByRole('button', { name: '单词列表' }).click()
@@ -101,7 +107,7 @@ test('the mistakes are still marked after a refresh', async ({ page }) => {
   await typeMistake(page, 'x')
   await typeWord(page, 'cancel')
   await expect.poll(() => readWord(page)).toBe('explosive')
-  await page.reload()
+  await reload(page)
   await page.getByRole('button', { name: '单词列表' }).click()
   await expect(row(page, 1)).toContainText('打错了第 1 个字母')
 })
@@ -142,7 +148,7 @@ test('a word that often went wrong on earlier days has a note, and a slip or a b
         }
       }),
   )
-  await page.reload()
+  await reload(page)
   await page.getByRole('button', { name: '单词列表' }).click()
   await expect(row(page, 2)).toContainText('之前常打错，最近 5 次错 3 次')
   await expect(row(page, 6)).toContainText('之前常打错，最近 3 次错 3 次')
@@ -177,11 +183,11 @@ test('a refresh in the middle of a word does not turn its mistake into an earlie
         }
       }),
   )
-  await page.reload()
+  await reload(page)
   await startTyping(page, 'cancel')
   await page.keyboard.type('cax', { delay: 40 })
   await page.waitForTimeout(600)
-  await page.reload()
+  await reload(page)
   await page.getByRole('button', { name: '单词列表' }).click()
   await expect(row(page, 1)).toHaveAttribute('aria-current', 'true')
   await page.waitForTimeout(500)
@@ -190,7 +196,7 @@ test('a refresh in the middle of a word does not turn its mistake into an earlie
 
 test('the mistakes of this practice do not count as earlier ones', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('loopWordConfig', JSON.stringify({ times: 3 })))
-  await page.reload()
+  await reload(page)
   await startTyping(page, 'cancel')
   for (let i = 0; i < 3; i++) {
     await typeMistake(page, 'x')
@@ -265,7 +271,7 @@ test('the keys scroll a list that opened before its words were there', async ({ 
     await isLoaded
     await route.continue()
   })
-  await page.reload()
+  await reload(page)
   await page.getByRole('button', { name: '单词列表' }).click()
   await expect(list(page).getByText('单词还在加载')).toBeVisible()
   await page.waitForTimeout(400)
@@ -285,7 +291,7 @@ test('a key scrolls the list while the earlier mistakes are still being read', a
     await isLoaded
     await route.continue()
   })
-  await page.reload()
+  await reload(page)
   await page.getByRole('button', { name: '单词列表' }).click()
   await expect(list(page).getByText('单词还在加载')).toBeVisible()
   // Writes keep the records busy, and the list gets them right after the key.
@@ -318,7 +324,7 @@ test('a key scrolls the list while the earlier mistakes are still being read', a
 test('says that the words could not be loaded', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('currentDict', '"cet6"'))
   await page.route('**/dicts/CET6_T.json', (route) => route.abort())
-  await page.reload()
+  await reload(page)
   const text = await page.getByRole('alert').locator('p').first().innerText()
   await page.getByRole('button', { name: '单词列表' }).click()
   await expect(list(page).getByText(text)).toBeVisible()
@@ -328,12 +334,12 @@ test('a dictation keeps the words to come covered, and a look at one counts as a
   await page.addInitScript(() =>
     localStorage.setItem('wordDictationConfig', JSON.stringify({ isOpen: true, type: 'hideAll', openBy: 'user' })),
   )
-  await page.reload()
+  await reload(page)
   const type = async (word: string) => {
     await page.keyboard.type(word, { delay: 40 })
     await page.waitForTimeout(300)
   }
-  await page.waitForTimeout(1000)
+  await expect.poll(() => readWord(page)).toBe('______')
   await page.keyboard.press('Enter')
   await type('cancel')
   await page.getByRole('button', { name: '单词列表' }).click()
@@ -396,7 +402,7 @@ test('a click before the service has turned a Japanese word down plays its romaj
     },
   )
   await page.addInitScript(() => localStorage.setItem('currentDict', JSON.stringify('japanese002')))
-  await page.reload()
+  await reload(page)
   await page.getByRole('button', { name: '单词列表' }).click()
   const word = page.getByRole('listitem').filter({ hasText: 'resutoran' })
   await word.hover()

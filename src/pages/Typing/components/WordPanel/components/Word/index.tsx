@@ -37,9 +37,11 @@ import {
   fontSizeConfigAtom,
   hotkeyConfigAtom,
   isIgnoreCaseAtom,
+  isKeyboardExplainedAtom,
   isKunreiShikiEnabledAtom,
   isLetterCountHiddenAtom,
   isShowAnswerOnHoverAtom,
+  isShowKeyboardAtom,
   isShowingFingersAtom,
   isTextSelectableAtom,
   phoneticConfigAtom,
@@ -49,6 +51,7 @@ import {
 } from '@/store'
 import type { Word } from '@/typings'
 import { getUtcStringForMixpanel, isImeText, straightenQuotes, withoutAccent } from '@/utils'
+import { findStress } from '@/utils/cyrillic'
 import { takeBackInterruptedWord, useCreateWordRecord, useSaveWordRecord } from '@/utils/db'
 import { keepInterruptedWord } from '@/utils/db/interruptedWords'
 import type { IWordRecord } from '@/utils/db/record'
@@ -71,7 +74,7 @@ import {
 } from '@/utils/letterKeys'
 import { getThinkingTime } from '@/utils/review/slowRecall'
 import { hasOwnWriting, isWritingHidden } from '@/utils/writtenWord'
-import { useAtomValue } from 'jotai'
+import { useAtom, useAtomValue } from 'jotai'
 import type { MutableRefObject } from 'react'
 import { useCallback, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal, flushSync } from 'react-dom'
@@ -93,16 +96,26 @@ const SPARE_KEY_TIME = 600
 /** In the review after a chapter, a word with this many mistakes is not remembered. Seeing it helps more than guessing on. */
 const MAX_REVIEW_MISTAKES = 2
 
+/** The tip about the keyboard on the screen stays for this many words. The first one can be a single letter. */
+const WORDS_TO_KNOW_KEYBOARD = 3
+
+let wordsWithKeyboard = 0
+
+/** A word longer than this can also break after its hyphen. */
+const LONG_WORD_LENGTH = 20
+
 /** Sentences longer than this use smaller letters, so that they stay within a few lines. */
 const LONG_TEXT_LENGTH = 40
 
-/** Each part keeps the space that follows it. */
-function splitAtSpaces(text: string): { text: string; start: number }[] {
+/** Each part keeps the space or the hyphen that ends it. */
+function splitIntoParts(text: string): { text: string; start: number }[] {
   const parts: { text: string; start: number }[] = []
   let start = 0
   while (start < text.length) {
     const space = text.indexOf(EXPLICIT_SPACE, start)
-    const end = space === -1 ? text.length : space + 1
+    let end = space === -1 ? text.length : space + 1
+    const hyphen = text.indexOf('-', start + 1)
+    if (end - start > LONG_WORD_LENGTH && hyphen !== -1 && hyphen < end - 1) end = hyphen + 1
     parts.push({ text: text.slice(start, end), start })
     start = end
   }
@@ -209,6 +222,9 @@ export default function WordComponent({
   const { foreignFont } = useAtomValue(fontSizeConfigAtom)
 
   const [isOftenWrong, setIsOftenWrong] = useState(false)
+  const hasLetterKeyboard = currentLanguage === 'ko' || currentLanguage === 'ru'
+  const isKeyboardShown = useAtomValue(isShowKeyboardAtom) && hasLetterKeyboard
+  const [isKeyboardExplained, setIsKeyboardExplained] = useAtom(isKeyboardExplainedAtom)
   const { getLetterTip, noteLetter, noteMissedLetter } = useLetterTip(currentLanguage)
   const [showImeTip, setShowImeTip] = useState(false)
   const imeTipTimerRef = useRef<number>()
@@ -952,6 +968,11 @@ export default function WordComponent({
   useLayoutEffect(() => {
     if (!wordState.isFinished) return
 
+    // From memory, no key is lit and the tip does not show.
+    if (isKeyboardShown && !isKeyboardExplained && !wordDictationConfig.isOpen) {
+      wordsWithKeyboard++
+      if (wordsWithKeyboard >= WORDS_TO_KNOW_KEYBOARD) setIsKeyboardExplained(true)
+    }
     noteWordEnd(word)
     dispatch({ type: TypingStateActionType.SET_IS_SAVING_RECORD, payload: true })
     const pending = pendingRecordRef.current
@@ -1047,7 +1068,9 @@ export default function WordComponent({
     return keyOfHangul(letters[lettersTyped] ?? '') ?? letter.toLowerCase()
   }
 
+  const stress = currentLanguage === 'ru' ? findStress(word.notation) : []
   const letterTip = getLetterTip(wordState.displayWord, isLetterGiven, wordState.isFinished)
+  const nextKey = hasLetterKeyboard ? getNextKey() : undefined
   let hint = ''
   if (isWaitingForCorrection) hint = t('practice.correctMistake')
   else if (showImeTip) hint = t('practice.imeTip')
@@ -1056,6 +1079,7 @@ export default function WordComponent({
   } else if (isListening && hasNoSound) hint = t('listening.noSound')
   else if (isAnswerDue && !wordState.isFinished) hint = t('listening.answer')
   else if (letterTip) hint = letterTip
+  else if (isKeyboardShown && !isKeyboardExplained && nextKey) hint = t('practice.keyboardTip')
   // An input method does not change what the keys of these languages mean.
   else if (isOftenWrong && !hasKeys && !wordState.isFinished) hint = t('practice.wrongRepeatedly')
   else if (isListening && wordIndex === 0 && !isMeaningDue) {
@@ -1093,7 +1117,7 @@ export default function WordComponent({
             // The answer takes the same place, so that it does not move away from the pointer that asks for it.
             style={isLetterCountHidden ? getLineSize(foreignFont) : undefined}
           >
-            {splitAtSpaces(drawnWord).map(({ text, start }) => (
+            {splitIntoParts(drawnWord).map(({ text, start }) => (
               // A sentence breaks between its words. One word that is wider than the page breaks inside.
               <span key={start} className="inline-flex max-w-full flex-wrap">
                 {text.split('').map((letter, offset) => {
@@ -1105,6 +1129,7 @@ export default function WordComponent({
                       syllable={letter}
                       visible={getLetterVisible(index) || (index === halfAt && drawnTyped !== '')}
                       state={getLetterState(index)}
+                      isStressed={stress.includes(index)}
                       isSmall={drawnWord.length > LONG_TEXT_LENGTH}
                     />
                   )
@@ -1139,7 +1164,9 @@ export default function WordComponent({
           <KnownWord word={word} isTyping={isTyping} onMarked={onMarkedKnown} />
         </div>
       </div>
-      {currentLanguage === 'ko' && keyboardPlace && createPortal(<LetterKeyboard nextKey={getNextKey()} />, keyboardPlace)}
+      {hasLetterKeyboard &&
+        keyboardPlace &&
+        createPortal(<LetterKeyboard language={currentLanguage} nextKey={nextKey} hint={hint} />, keyboardPlace)}
       {isShowingFingers &&
         keyboardPlace &&
         createPortal(
@@ -1154,7 +1181,7 @@ export default function WordComponent({
           />,
           keyboardPlace,
         )}
-      {hint && (
+      {hint && !isKeyboardShown && (
         // Placed below the translation by the word panel, so that the word does not move. In a low window, the keyboard is there.
         <p
           role="status"

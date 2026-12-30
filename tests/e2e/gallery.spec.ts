@@ -154,6 +154,7 @@ test('shows every dictionary in one of the categories', async ({ page }) => {
     /德语/,
     /法语/,
     /西班牙语/,
+    /俄语/,
     /葡萄牙语/,
     /意大利语/,
     /印尼语/,
@@ -281,7 +282,7 @@ for (const language of ['zh', 'en'])
       .getByRole('radiogroup', { name: language === 'zh' ? '语言' : 'Language' })
       .locator('[role=radio], [aria-expanded]')
       .locator('span:last-child')
-    await expect(names).toHaveCount(11)
+    await expect(names).toHaveCount(12)
     await page.getByRole('button', { name: language === 'zh' ? '更多' : 'More', exact: true }).tap()
     const boxes = await names.evaluateAll((spans) =>
       spans.map((span) => {
@@ -311,7 +312,7 @@ test('on a phone, the languages after the sixth are behind a key, and the chosen
   await expect(more).toHaveText('更多')
   await more.tap()
   await expect(more).toHaveText('收起')
-  await expect(shown).toHaveText([/英语/, /日语/, /韩语/, /德语/, /法语/, /西语/, /葡语/, /意语/, /印尼语/, /其他/])
+  await expect(shown).toHaveText([/英语/, /日语/, /韩语/, /德语/, /法语/, /西语/, /俄语/, /葡语/, /意语/, /印尼语/, /其他/])
 
   await languages.getByRole('radio', { name: '印尼语' }).tap()
   await expect(page.getByRole('heading', { name: '常用词和用法' })).toBeVisible()

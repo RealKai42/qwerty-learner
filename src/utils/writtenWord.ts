@@ -1,3 +1,4 @@
+import { STRESS } from './cyrillic'
 import { withoutReadings } from './kana'
 import type { LanguageType, Word } from '@/typings'
 
@@ -16,10 +17,17 @@ export function getWrittenWord(word: Pick<Word, 'name' | 'notation'>, language: 
 export const isWritingHidden = (word: Pick<Word, 'name' | 'notation' | 'trans'>, language: LanguageType, isListening: boolean) =>
   getWrittenWord(word, language) !== word.name && (isListening || word.trans.some((meaning) => meaning.trim()))
 
+/** The word in a list. Russian words have their stress there. */
+export const getShownWord = (word: Pick<Word, 'name' | 'notation'>, language: LanguageType): string =>
+  (language === 'ru' && word.notation) || word.name
+
+/** The lines for a hidden word, one for each letter. The mark of the stress is no letter, and would tell where it is. */
+export const drawHidden = (written: string) => written.replaceAll(STRESS, '').replace(/./g, '_')
+
 /** The word as it is written, for a place with room for one line of text only: 男の子, and not 男(おとこ)の子(こ). */
 export function getPlainWord(word: Pick<Word, 'name' | 'notation'>, language: LanguageType): string {
   const written = getWrittenWord(word, language)
-  return written === word.name ? written : withoutReadings(written) || written
+  return written === word.name ? getShownWord(word, language) : withoutReadings(written) || written
 }
 
 /**

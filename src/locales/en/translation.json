@@ -631,6 +631,7 @@
     "de": "German",
     "fr": "French",
     "es": "Spanish",
+    "ru": "Russian",
     "it": "Italian",
     "pt": "Portuguese",
     "kk": "Kazakh",
@@ -683,6 +684,7 @@
     "de": "German",
     "fr": "French",
     "es": "Spanish",
+    "ru": "Russian",
     "it": "Italian",
     "pt": "Portuguese",
     "pt-br": "Portuguese (Brazil)",
@@ -1024,7 +1026,8 @@
     "hideKeyboard": "Hide keyboard",
     "showKeyboard": "Show keyboard",
     "accentNote": "Mind the {{letters}}",
-    "letterTip": "For {{letter}}, type {{keys}}"
+    "letterTip": "For {{letter}}, type {{keys}}",
+    "keyboardTip": "No other keyboard needed: type the lit key"
   },
   "hotkeys": {
     "title": "Practice page shortcuts",
@@ -1086,6 +1089,7 @@
       "de": "German",
       "fr": "French",
       "es": "Spanish",
+      "ru": "Russian",
       "it": "Italian",
       "pt": "Portuguese",
       "kk": "Kazakh",

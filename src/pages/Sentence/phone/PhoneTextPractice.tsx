@@ -49,12 +49,14 @@ type DueKeyboardProps = Omit<ComponentProps<typeof Keyboard>, 'labels' | 'nextKe
   keyboardRef: Ref<KeyboardRef>
 }
 
-/** The keys. In a Korean text they show Korean letters, and which one is next, unless the word is hidden. */
+/** The keys. In a Korean or Russian text they show its letters, and which one is next, unless the word is hidden. */
 function DueKeyboard({ typer, keyboardRef, ...props }: DueKeyboardProps) {
-  const isKorean = useTextLanguage() === 'ko'
-  useSyncExternalStore(typer.subscribe, () => (isKorean ? typer.nextKeys : ''))
+  const language = useTextLanguage()
+  const isKorean = language === 'ko'
+  const hasNextKey = isKorean || language === 'ru'
+  useSyncExternalStore(typer.subscribe, () => (hasNextKey ? typer.nextKeys : ''))
   const { due } = typer
-  const isGiven = isKorean && typer.isDueGiven
+  const isGiven = hasNextKey && typer.isDueGiven
   const letter = isGiven ? due.dueHangul : null
   return (
     <Keyboard
@@ -62,7 +64,7 @@ function DueKeyboard({ typer, keyboardRef, ...props }: DueKeyboardProps) {
       ref={keyboardRef}
       labels={isKorean ? HANGUL_KEYS : undefined}
       nextKey={isGiven ? due.due : undefined}
-      nextLabel={letter?.letter}
+      nextLabel={letter?.letter ?? (isGiven ? due.dueRussian : undefined)}
       twice={letter?.isTwice ? (letter.isAgain ? 'again' : 'first') : undefined}
     />
   )
@@ -74,7 +76,7 @@ export default function PhoneTextPractice(props: PhoneTextPracticeProps) {
   const { t } = useTranslation()
   useSyncExternalStore(typer.subscribe, () => typer.place)
   const keyboardRef = useRef<KeyboardRef>(null)
-  const { areaRef, layout, noteTouch, learn } = usePhoneKeyboard()
+  const { areaRef, layout, noteTouch, learn } = usePhoneKeyboard(useTextLanguage() === 'ru' ? 'russian' : 'latin')
   const [playKeySound] = useKeySounds()
   const { isOpen: isKeySoundOpen, isOpenClickSound } = useAtomValue(keySoundsConfigAtom)
   const [hasPeeked, setHasPeeked] = useAtom(hasPeekedOnPhoneAtom)

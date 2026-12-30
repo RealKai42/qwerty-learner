@@ -2894,6 +2894,82 @@
       "name": "Spanish for High School",
       "description": "Words that the Spanish curriculum of Chinese high schools requires, with Chinese translations and an example sentence for each"
     },
+    "russian-gaozhong": {
+      "name": "Russian for High School",
+      "description": "Words that the Russian curriculum of Chinese high schools requires, with their stress, Chinese translations and an example sentence for each. Words from junior high school are not included"
+    },
+    "russian-chuzhong": {
+      "name": "Russian for Junior High School",
+      "description": "Words that the Russian curriculum of Chinese junior high schools requires, with their stress. Also a first dictionary for beginners"
+    },
+    "russian-a1": {
+      "name": "Russian Level A1",
+      "description": "Words for the elementary level of the Russian exam TORFL, by topic, with their stress"
+    },
+    "russian-a2": {
+      "name": "Russian Level A2",
+      "description": "Words that the basic level of the Russian exam TORFL adds to A1"
+    },
+    "russian-b1": {
+      "name": "Russian Level B1",
+      "description": "Words that the first level of the Russian exam TORFL adds to A1 and A2"
+    },
+    "russian-daxue-3": {
+      "name": "University Russian 3 (New Edition)",
+      "description": "New words of the twelve lessons of the third volume, in the order of the lessons, with their stress"
+    },
+    "russian-verbs-aspect": {
+      "name": "Russian Aspect and Verbs of Motion",
+      "description": "Phrases that tell walking from riding, one way from there and back, and once from often"
+    },
+    "russian-cases": {
+      "name": "Russian Verbs and Adjectives with Their Cases",
+      "description": "Type whole phrases to learn which case and which preposition a word takes"
+    },
+    "russian-upper": {
+      "name": "Russian Beyond B1",
+      "description": "Common words to learn after B1, by topics such as thinking, character, work and society"
+    },
+    "russian-idioms": {
+      "name": "Russian Idioms and Proverbs",
+      "description": "Idioms and proverbs that people still use, with what they mean and when to say them"
+    },
+    "russian-travel": {
+      "name": "Travelling in Russia",
+      "description": "What to say, and what the signs say, at the border, in the metro, in restaurants and at ticket offices"
+    },
+    "russian-life": {
+      "name": "Everyday Life in Russian",
+      "description": "Words for renting, the kitchen, the supermarket, repairs, bills and the hairdresser"
+    },
+    "russian-medical": {
+      "name": "Seeing a Doctor in Russian",
+      "description": "Words for appointments, symptoms, tests, medicines and the dentist, in the order of a visit"
+    },
+    "russian-study": {
+      "name": "Studying in Russia",
+      "description": "Words for visas, registration, dormitories, courses and exams, in the order they come up"
+    },
+    "russian-prep-science": {
+      "name": "Russian for Science Students",
+      "description": "Words to follow classes in mathematics, physics, chemistry and computing, by topic"
+    },
+    "russian-business": {
+      "name": "Business and Trade Russian",
+      "description": "Words for quotations, contracts, customs, payment, transport and claims, in the order of a deal"
+    },
+    "russian-engineering": {
+      "name": "Engineering Russian",
+      "description": "Words for building sites, drawings, cranes, machines, electricity, safety and handover, for interpreters on site"
+    },
+    "russian-news": {
+      "name": "Russian in the News",
+      "description": "Words for diplomacy, economy, law and society, with the usual translations of Chinese political terms"
+    },
+    "russian-culture": {
+      "name": "Russia: Places, People and Traditions",
+      "description": "Cities, history, writers and their works, holidays and food that Russian texts mention"
+    },
     "portuguese-basic": {
       "name": "First Portuguese words",
       "description": "About a thousand words of everyday life, as written and spoken in Portugal, with the words that Brazil uses instead"
@@ -3843,6 +3919,7 @@
     "德语": "German",
     "法语": "French",
     "西班牙语": "Spanish",
+    "俄语": "Russian",
     "西语": "Spanish",
     "俄语": "Russian",
     "葡萄牙语": "Portuguese",

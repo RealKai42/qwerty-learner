@@ -6,6 +6,7 @@ import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
 import { ICON_BUTTON } from '@/components/ui/styles'
 import { currentDictInfoAtom, isKunreiShikiEnabledAtom, phoneticConfigAtom } from '@/store'
 import type { WordWithIndex } from '@/typings'
+import { STRESS, findStress } from '@/utils/cyrillic'
 import { useToggleWordBook } from '@/utils/db/word-book'
 import { hepburnToKunreiShiki } from '@/utils/kana'
 import { stripPhoneticMarks } from '@/utils/phonetic'
@@ -68,7 +69,11 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
     phoneticConfig.isOpen &&
     stripPhoneticMarks(phoneticConfig.type === 'uk' ? word.ukphone : phoneticConfig.type === 'us' ? word.usphone : '')
   const typedWord = (
-    <TypedWord text={language === 'romaji' && isKunreiShiki ? hepburnToKunreiShiki(word.name) : word.name} wrongLetters={wrongLetters} />
+    <TypedWord
+      text={language === 'romaji' && isKunreiShiki ? hepburnToKunreiShiki(word.name) : word.name}
+      wrongLetters={wrongLetters}
+      stress={language === 'ru' ? findStress(word.notation) : undefined}
+    />
   )
   const reading = isNotation ? typedWord : phonetic && `[${phonetic}]`
 
@@ -151,14 +156,15 @@ const WordRow = forwardRef<HTMLLIElement, WordRowProps>(function WordRow(
   )
 })
 
-/** The word with the letters that went wrong in red. */
-function TypedWord({ text, wrongLetters = [] }: { text: string; wrongLetters?: number[] }) {
+/** The word with the letters that went wrong in red, and with the stress of a Russian one. */
+function TypedWord({ text, wrongLetters = [], stress = [] }: { text: string; wrongLetters?: number[]; stress?: number[] }) {
   const { t } = useTranslation()
-  if (wrongLetters.length === 0) return <>{text}</>
+  const letters = text.split('').map((letter, index) => (stress.includes(index) ? letter + STRESS : letter))
+  if (wrongLetters.length === 0) return <>{letters.join('')}</>
   const numbers = [...wrongLetters].sort((a, b) => a - b).map((index) => index + 1)
   return (
     <>
-      {text.split('').map((letter, index) =>
+      {letters.map((letter, index) =>
         wrongLetters.includes(index) ? (
           <span key={index} className={`font-bold text-destructive ${letter === ' ' ? 'underline' : ''}`}>
             {letter}
