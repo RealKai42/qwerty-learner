@@ -1,0 +1,4388 @@
+[
+  {
+    "name": "hallo",
+    "trans": [
+      "感. 你好"
+    ]
+  },
+  {
+    "name": "willkommen",
+    "trans": [
+      "形. 受欢迎的"
+    ]
+  },
+  {
+    "name": "heißen",
+    "trans": [
+      "动. 叫做，名叫"
+    ]
+  },
+  {
+    "name": "der Name",
+    "trans": [
+      "名. 名字（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Vorname",
+    "trans": [
+      "名. 名（不含姓）（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Familienname",
+    "trans": [
+      "名. 姓（复数 -n）"
+    ]
+  },
+  {
+    "name": "buchstabieren",
+    "trans": [
+      "动. 拼读，逐个字母念"
+    ]
+  },
+  {
+    "name": "der Buchstabe",
+    "trans": [
+      "名. 字母（复数 -n）"
+    ]
+  },
+  {
+    "name": "kommen",
+    "trans": [
+      "动. 来；来自（完成时用 sein）"
+    ]
+  },
+  {
+    "name": "woher",
+    "trans": [
+      "副. 从哪里"
+    ]
+  },
+  {
+    "name": "wohnen",
+    "trans": [
+      "动. 居住"
+    ]
+  },
+  {
+    "name": "wo",
+    "trans": [
+      "副. 在哪里"
+    ]
+  },
+  {
+    "name": "wer",
+    "trans": [
+      "代. 谁"
+    ]
+  },
+  {
+    "name": "wie",
+    "trans": [
+      "副. 怎样，如何"
+    ]
+  },
+  {
+    "name": "sein",
+    "trans": [
+      "动. 是（不规则）；代. 他的，它的"
+    ]
+  },
+  {
+    "name": "ich",
+    "trans": [
+      "代. 我"
+    ]
+  },
+  {
+    "name": "du",
+    "trans": [
+      "代. 你（熟人之间）"
+    ]
+  },
+  {
+    "name": "Sie",
+    "trans": [
+      "代. 您；你们（尊称）"
+    ]
+  },
+  {
+    "name": "der Herr",
+    "trans": [
+      "名. 先生（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Frau",
+    "trans": [
+      "名. 女士；女人；妻子（复数 -en）"
+    ]
+  },
+  {
+    "name": "kennenlernen",
+    "trans": [
+      "动. 认识，结识（可分）"
+    ]
+  },
+  {
+    "name": "kennen",
+    "trans": [
+      "动. 认识；了解"
+    ]
+  },
+  {
+    "name": "vorstellen",
+    "trans": [
+      "动. 介绍（可分）"
+    ]
+  },
+  {
+    "name": "freuen",
+    "trans": [
+      "动. 使高兴；（与 sich 连用）感到高兴"
+    ]
+  },
+  {
+    "name": "danke",
+    "trans": [
+      "感. 谢谢"
+    ]
+  },
+  {
+    "name": "danken",
+    "trans": [
+      "动. 感谢（+D）"
+    ]
+  },
+  {
+    "name": "der Dank",
+    "trans": [
+      "名. 感谢（无复数）"
+    ]
+  },
+  {
+    "name": "bitte",
+    "trans": [
+      "副. 请；不客气"
+    ]
+  },
+  {
+    "name": "bitten",
+    "trans": [
+      "动. 请求"
+    ]
+  },
+  {
+    "name": "die Bitte",
+    "trans": [
+      "名. 请求（复数 -n）"
+    ]
+  },
+  {
+    "name": "entschuldigen",
+    "trans": [
+      "动. 原谅"
+    ]
+  },
+  {
+    "name": "die Entschuldigung",
+    "trans": [
+      "名. 对不起；道歉（复数 -en）"
+    ]
+  },
+  {
+    "name": "tschüs",
+    "trans": [
+      "感. 再见（熟人之间）"
+    ]
+  },
+  {
+    "name": "das Wiedersehen",
+    "trans": [
+      "名. 再见；重逢（无复数）"
+    ]
+  },
+  {
+    "name": "das Wiederhören",
+    "trans": [
+      "名. （打电话时说的）再见（无复数）"
+    ]
+  },
+  {
+    "name": "ja",
+    "trans": [
+      "副. 是，对"
+    ]
+  },
+  {
+    "name": "nein",
+    "trans": [
+      "副. 不，不是"
+    ]
+  },
+  {
+    "name": "der Gruß",
+    "trans": [
+      "名. 问候（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "herzlich",
+    "trans": [
+      "形. 衷心的，热情的"
+    ]
+  },
+  {
+    "name": "die Adresse",
+    "trans": [
+      "名. 地址（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Straße",
+    "trans": [
+      "名. 街，马路（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Nummer",
+    "trans": [
+      "名. 号码（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Postleitzahl",
+    "trans": [
+      "名. 邮政编码（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Ort",
+    "trans": [
+      "名. 地方，地点（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Alter",
+    "trans": [
+      "名. 年龄（复数同形）"
+    ]
+  },
+  {
+    "name": "alt",
+    "trans": [
+      "形. 年老的；旧的；……岁"
+    ]
+  },
+  {
+    "name": "jung",
+    "trans": [
+      "形. 年轻的"
+    ]
+  },
+  {
+    "name": "der Geburtstag",
+    "trans": [
+      "名. 生日（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Geburtsort",
+    "trans": [
+      "名. 出生地（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Geburtsjahr",
+    "trans": [
+      "名. 出生年份（复数 -e）"
+    ]
+  },
+  {
+    "name": "geboren",
+    "trans": [
+      "形. 出生的"
+    ]
+  },
+  {
+    "name": "der Familienstand",
+    "trans": [
+      "名. 婚姻状况（无复数）"
+    ]
+  },
+  {
+    "name": "ledig",
+    "trans": [
+      "形. 单身的，未婚的"
+    ]
+  },
+  {
+    "name": "verheiratet",
+    "trans": [
+      "形. 已婚的"
+    ]
+  },
+  {
+    "name": "männlich",
+    "trans": [
+      "形. 男性的，阳性的"
+    ]
+  },
+  {
+    "name": "weiblich",
+    "trans": [
+      "形. 女性的，阴性的"
+    ]
+  },
+  {
+    "name": "das Formular",
+    "trans": [
+      "名. 表格（复数 -e）"
+    ]
+  },
+  {
+    "name": "ausfüllen",
+    "trans": [
+      "动. 填写（可分）"
+    ]
+  },
+  {
+    "name": "ankreuzen",
+    "trans": [
+      "动. 打叉，勾选（可分）"
+    ]
+  },
+  {
+    "name": "unterschreiben",
+    "trans": [
+      "动. 签名"
+    ]
+  },
+  {
+    "name": "die Unterschrift",
+    "trans": [
+      "名. 签名（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Ausweis",
+    "trans": [
+      "名. 证件（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Pass",
+    "trans": [
+      "名. 护照（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Papiere",
+    "trans": [
+      "名. 证件（复数形式）"
+    ]
+  },
+  {
+    "name": "gültig",
+    "trans": [
+      "形. 有效的"
+    ]
+  },
+  {
+    "name": "der Beamte",
+    "trans": [
+      "名. 公务员（按形容词变化）"
+    ]
+  },
+  {
+    "name": "anmelden",
+    "trans": [
+      "动. 登记；报名（可分）"
+    ]
+  },
+  {
+    "name": "die Anmeldung",
+    "trans": [
+      "名. 登记；报名（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Anrede",
+    "trans": [
+      "名. 称呼（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Datum",
+    "trans": [
+      "名. 日期（复数 -um 变 -en）"
+    ]
+  },
+  {
+    "name": "die Heimat",
+    "trans": [
+      "名. 家乡；祖国（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Ausländer",
+    "trans": [
+      "名. 外国人（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "ausländisch",
+    "trans": [
+      "形. 外国的"
+    ]
+  },
+  {
+    "name": "das Ausland",
+    "trans": [
+      "名. 外国（无复数）"
+    ]
+  },
+  {
+    "name": "die Familie",
+    "trans": [
+      "名. 家庭，家人（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Eltern",
+    "trans": [
+      "名. 父母（复数形式）"
+    ]
+  },
+  {
+    "name": "der Vater",
+    "trans": [
+      "名. 父亲（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "die Mutter",
+    "trans": [
+      "名. 母亲（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "das Kind",
+    "trans": [
+      "名. 孩子（复数 -er）"
+    ]
+  },
+  {
+    "name": "der Sohn",
+    "trans": [
+      "名. 儿子（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Tochter",
+    "trans": [
+      "名. 女儿（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "die Geschwister",
+    "trans": [
+      "名. 兄弟姐妹（复数形式）"
+    ]
+  },
+  {
+    "name": "der Bruder",
+    "trans": [
+      "名. 兄弟（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "die Schwester",
+    "trans": [
+      "名. 姐妹（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Großeltern",
+    "trans": [
+      "名. 祖父母，外祖父母（复数形式）"
+    ]
+  },
+  {
+    "name": "der Großvater",
+    "trans": [
+      "名. 祖父，外祖父（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "die Großmutter",
+    "trans": [
+      "名. 祖母，外祖母（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "der Opa",
+    "trans": [
+      "名. 爷爷，外公（口语）（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Oma",
+    "trans": [
+      "名. 奶奶，外婆（口语）（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Verwandte",
+    "trans": [
+      "名. 亲戚（按形容词变化）"
+    ]
+  },
+  {
+    "name": "der Mann",
+    "trans": [
+      "名. 男人；丈夫（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "die Ehefrau",
+    "trans": [
+      "名. 妻子（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Hausfrau",
+    "trans": [
+      "名. 家庭主妇（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Junge",
+    "trans": [
+      "名. 男孩（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Mädchen",
+    "trans": [
+      "名. 女孩（复数同形）"
+    ]
+  },
+  {
+    "name": "der Mensch",
+    "trans": [
+      "名. 人（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Leute",
+    "trans": [
+      "名. 人们（复数形式）"
+    ]
+  },
+  {
+    "name": "der Erwachsene",
+    "trans": [
+      "名. 成年人（按形容词变化）"
+    ]
+  },
+  {
+    "name": "der Jugendliche",
+    "trans": [
+      "名. 青少年（按形容词变化）"
+    ]
+  },
+  {
+    "name": "die Dame",
+    "trans": [
+      "名. 女士（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Freund",
+    "trans": [
+      "名. 朋友；男朋友（复数 -e；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Bekannte",
+    "trans": [
+      "名. 熟人（按形容词变化）"
+    ]
+  },
+  {
+    "name": "der Partner",
+    "trans": [
+      "名. 伴侣；搭档（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Gruppe",
+    "trans": [
+      "名. 小组，一群（复数 -n）"
+    ]
+  },
+  {
+    "name": "lieben",
+    "trans": [
+      "动. 爱"
+    ]
+  },
+  {
+    "name": "heiraten",
+    "trans": [
+      "动. 结婚"
+    ]
+  },
+  {
+    "name": "die Hochzeit",
+    "trans": [
+      "名. 婚礼（复数 -en）"
+    ]
+  },
+  {
+    "name": "leben",
+    "trans": [
+      "动. 生活；活着"
+    ]
+  },
+  {
+    "name": "das Leben",
+    "trans": [
+      "名. 生活；生命（复数同形）"
+    ]
+  },
+  {
+    "name": "tot",
+    "trans": [
+      "形. 死的"
+    ]
+  },
+  {
+    "name": "sterben",
+    "trans": [
+      "动. 去世，死（现在时 e 变 i；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "kümmern",
+    "trans": [
+      "动. （与 sich um 连用）照顾，关心"
+    ]
+  },
+  {
+    "name": "er",
+    "trans": [
+      "代. 他；它"
+    ]
+  },
+  {
+    "name": "sie",
+    "trans": [
+      "代. 她；他们；它"
+    ]
+  },
+  {
+    "name": "es",
+    "trans": [
+      "代. 它"
+    ]
+  },
+  {
+    "name": "wir",
+    "trans": [
+      "代. 我们"
+    ]
+  },
+  {
+    "name": "ihr",
+    "trans": [
+      "代. 你们；她的，他们的；她（第三格）；您的（首字母大写）"
+    ]
+  },
+  {
+    "name": "mich",
+    "trans": [
+      "代. 我（第四格）"
+    ]
+  },
+  {
+    "name": "mir",
+    "trans": [
+      "代. 我（第三格）"
+    ]
+  },
+  {
+    "name": "dich",
+    "trans": [
+      "代. 你（第四格）"
+    ]
+  },
+  {
+    "name": "dir",
+    "trans": [
+      "代. 你（第三格）"
+    ]
+  },
+  {
+    "name": "ihn",
+    "trans": [
+      "代. 他（第四格）"
+    ]
+  },
+  {
+    "name": "ihm",
+    "trans": [
+      "代. 他（第三格）"
+    ]
+  },
+  {
+    "name": "uns",
+    "trans": [
+      "代. 我们（第三格和第四格）"
+    ]
+  },
+  {
+    "name": "mein",
+    "trans": [
+      "代. 我的"
+    ]
+  },
+  {
+    "name": "dein",
+    "trans": [
+      "代. 你的"
+    ]
+  },
+  {
+    "name": "unser",
+    "trans": [
+      "代. 我们的"
+    ]
+  },
+  {
+    "name": "euer",
+    "trans": [
+      "代. 你们的"
+    ]
+  },
+  {
+    "name": "was",
+    "trans": [
+      "代. 什么"
+    ]
+  },
+  {
+    "name": "was für ein",
+    "trans": [
+      "短语. 什么样的"
+    ]
+  },
+  {
+    "name": "welcher",
+    "trans": [
+      "代. 哪一个"
+    ]
+  },
+  {
+    "name": "wann",
+    "trans": [
+      "副. 什么时候"
+    ]
+  },
+  {
+    "name": "warum",
+    "trans": [
+      "副. 为什么"
+    ]
+  },
+  {
+    "name": "wohin",
+    "trans": [
+      "副. 去哪里"
+    ]
+  },
+  {
+    "name": "wie viel",
+    "trans": [
+      "短语. 多少"
+    ]
+  },
+  {
+    "name": "fragen",
+    "trans": [
+      "动. 问"
+    ]
+  },
+  {
+    "name": "die Frage",
+    "trans": [
+      "名. 问题（复数 -n）"
+    ]
+  },
+  {
+    "name": "antworten",
+    "trans": [
+      "动. 回答（+D）"
+    ]
+  },
+  {
+    "name": "die Antwort",
+    "trans": [
+      "名. 回答，答案（复数 -en）"
+    ]
+  },
+  {
+    "name": "null",
+    "trans": [
+      "数. 零"
+    ]
+  },
+  {
+    "name": "eins",
+    "trans": [
+      "数. 一"
+    ]
+  },
+  {
+    "name": "zwei",
+    "trans": [
+      "数. 二"
+    ]
+  },
+  {
+    "name": "drei",
+    "trans": [
+      "数. 三"
+    ]
+  },
+  {
+    "name": "vier",
+    "trans": [
+      "数. 四"
+    ]
+  },
+  {
+    "name": "fünf",
+    "trans": [
+      "数. 五"
+    ]
+  },
+  {
+    "name": "sechs",
+    "trans": [
+      "数. 六"
+    ]
+  },
+  {
+    "name": "sieben",
+    "trans": [
+      "数. 七"
+    ]
+  },
+  {
+    "name": "acht",
+    "trans": [
+      "数. 八"
+    ]
+  },
+  {
+    "name": "neun",
+    "trans": [
+      "数. 九"
+    ]
+  },
+  {
+    "name": "zehn",
+    "trans": [
+      "数. 十"
+    ]
+  },
+  {
+    "name": "elf",
+    "trans": [
+      "数. 十一"
+    ]
+  },
+  {
+    "name": "zwölf",
+    "trans": [
+      "数. 十二"
+    ]
+  },
+  {
+    "name": "zwanzig",
+    "trans": [
+      "数. 二十"
+    ]
+  },
+  {
+    "name": "hundert",
+    "trans": [
+      "数. 一百"
+    ]
+  },
+  {
+    "name": "tausend",
+    "trans": [
+      "数. 一千"
+    ]
+  },
+  {
+    "name": "halb",
+    "trans": [
+      "形. 一半的；（钟点）差半小时"
+    ]
+  },
+  {
+    "name": "einmal",
+    "trans": [
+      "副. 一次；曾经"
+    ]
+  },
+  {
+    "name": "kein",
+    "trans": [
+      "代. 没有，不是（一个）"
+    ]
+  },
+  {
+    "name": "viel",
+    "trans": [
+      "代. 许多"
+    ]
+  },
+  {
+    "name": "wenig",
+    "trans": [
+      "代. 少，不多"
+    ]
+  },
+  {
+    "name": "mehr",
+    "trans": [
+      "代. 更多"
+    ]
+  },
+  {
+    "name": "bisschen",
+    "trans": [
+      "代. （与 ein 连用）一点儿"
+    ]
+  },
+  {
+    "name": "beide",
+    "trans": [
+      "代. 两个都"
+    ]
+  },
+  {
+    "name": "alle",
+    "trans": [
+      "代. 所有人；所有的"
+    ]
+  },
+  {
+    "name": "circa",
+    "trans": [
+      "副. 大约"
+    ]
+  },
+  {
+    "name": "der Teil",
+    "trans": [
+      "名. 部分（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Zeit",
+    "trans": [
+      "名. 时间（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Tag",
+    "trans": [
+      "名. 天；白天（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Morgen",
+    "trans": [
+      "名. 早晨（复数同形）"
+    ]
+  },
+  {
+    "name": "der Vormittag",
+    "trans": [
+      "名. 上午（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Mittag",
+    "trans": [
+      "名. 中午（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Nachmittag",
+    "trans": [
+      "名. 下午（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Abend",
+    "trans": [
+      "名. 晚上（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Nacht",
+    "trans": [
+      "名. 夜里（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Woche",
+    "trans": [
+      "名. 星期，周（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Wochenende",
+    "trans": [
+      "名. 周末（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Montag",
+    "trans": [
+      "名. 星期一（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Dienstag",
+    "trans": [
+      "名. 星期二（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Mittwoch",
+    "trans": [
+      "名. 星期三（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Donnerstag",
+    "trans": [
+      "名. 星期四（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Freitag",
+    "trans": [
+      "名. 星期五（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Samstag",
+    "trans": [
+      "名. 星期六（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Sonntag",
+    "trans": [
+      "名. 星期日（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Monat",
+    "trans": [
+      "名. 月（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Januar",
+    "trans": [
+      "名. 一月（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Februar",
+    "trans": [
+      "名. 二月（复数 -e）"
+    ]
+  },
+  {
+    "name": "der März",
+    "trans": [
+      "名. 三月（复数 -e）"
+    ]
+  },
+  {
+    "name": "der April",
+    "trans": [
+      "名. 四月（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Mai",
+    "trans": [
+      "名. 五月（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Juni",
+    "trans": [
+      "名. 六月（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Juli",
+    "trans": [
+      "名. 七月（复数 -s）"
+    ]
+  },
+  {
+    "name": "der August",
+    "trans": [
+      "名. 八月（复数 -e）"
+    ]
+  },
+  {
+    "name": "der September",
+    "trans": [
+      "名. 九月（复数同形）"
+    ]
+  },
+  {
+    "name": "der Oktober",
+    "trans": [
+      "名. 十月（复数同形）"
+    ]
+  },
+  {
+    "name": "der November",
+    "trans": [
+      "名. 十一月（复数同形）"
+    ]
+  },
+  {
+    "name": "der Dezember",
+    "trans": [
+      "名. 十二月（复数同形）"
+    ]
+  },
+  {
+    "name": "das Jahr",
+    "trans": [
+      "名. 年（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Uhr",
+    "trans": [
+      "名. 钟，表；（钟点）点（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Stunde",
+    "trans": [
+      "名. 小时；课时（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Minute",
+    "trans": [
+      "名. 分钟（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Moment",
+    "trans": [
+      "名. 片刻，时刻（复数 -e）"
+    ]
+  },
+  {
+    "name": "heute",
+    "trans": [
+      "副. 今天"
+    ]
+  },
+  {
+    "name": "morgen",
+    "trans": [
+      "副. 明天"
+    ]
+  },
+  {
+    "name": "gestern",
+    "trans": [
+      "副. 昨天"
+    ]
+  },
+  {
+    "name": "jetzt",
+    "trans": [
+      "副. 现在"
+    ]
+  },
+  {
+    "name": "gleich",
+    "trans": [
+      "副. 马上；形. 相同的"
+    ]
+  },
+  {
+    "name": "sofort",
+    "trans": [
+      "副. 立刻"
+    ]
+  },
+  {
+    "name": "bald",
+    "trans": [
+      "副. 不久，很快"
+    ]
+  },
+  {
+    "name": "dann",
+    "trans": [
+      "副. 然后"
+    ]
+  },
+  {
+    "name": "früher",
+    "trans": [
+      "副. 以前；更早"
+    ]
+  },
+  {
+    "name": "spät",
+    "trans": [
+      "形. 晚的"
+    ]
+  },
+  {
+    "name": "später",
+    "trans": [
+      "副. 以后，过一会儿"
+    ]
+  },
+  {
+    "name": "immer",
+    "trans": [
+      "副. 总是"
+    ]
+  },
+  {
+    "name": "oft",
+    "trans": [
+      "副. 经常"
+    ]
+  },
+  {
+    "name": "nie",
+    "trans": [
+      "副. 从不"
+    ]
+  },
+  {
+    "name": "schon",
+    "trans": [
+      "副. 已经"
+    ]
+  },
+  {
+    "name": "noch",
+    "trans": [
+      "副. 还，仍然"
+    ]
+  },
+  {
+    "name": "gerade",
+    "trans": [
+      "副. 正在；刚刚"
+    ]
+  },
+  {
+    "name": "zurzeit",
+    "trans": [
+      "副. 目前"
+    ]
+  },
+  {
+    "name": "dauern",
+    "trans": [
+      "动. 持续"
+    ]
+  },
+  {
+    "name": "lange",
+    "trans": [
+      "副. 很久"
+    ]
+  },
+  {
+    "name": "beginnen",
+    "trans": [
+      "动. 开始"
+    ]
+  },
+  {
+    "name": "anfangen",
+    "trans": [
+      "动. 开始（现在时 a 变 ä；可分）"
+    ]
+  },
+  {
+    "name": "der Anfang",
+    "trans": [
+      "名. 开始（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "enden",
+    "trans": [
+      "动. 结束"
+    ]
+  },
+  {
+    "name": "das Ende",
+    "trans": [
+      "名. 结束；末尾（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Schluss",
+    "trans": [
+      "名. 结尾；结束（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "pünktlich",
+    "trans": [
+      "形. 准时的"
+    ]
+  },
+  {
+    "name": "eilig",
+    "trans": [
+      "形. 着急的"
+    ]
+  },
+  {
+    "name": "der Termin",
+    "trans": [
+      "名. 预约；约定的时间（复数 -e）"
+    ]
+  },
+  {
+    "name": "essen",
+    "trans": [
+      "动. 吃（现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "das Essen",
+    "trans": [
+      "名. 饭菜；吃饭（复数同形）"
+    ]
+  },
+  {
+    "name": "trinken",
+    "trans": [
+      "动. 喝"
+    ]
+  },
+  {
+    "name": "schmecken",
+    "trans": [
+      "动. 好吃，合口味（+D）"
+    ]
+  },
+  {
+    "name": "der Hunger",
+    "trans": [
+      "名. 饥饿（无复数）"
+    ]
+  },
+  {
+    "name": "der Durst",
+    "trans": [
+      "名. 口渴（无复数）"
+    ]
+  },
+  {
+    "name": "der Appetit",
+    "trans": [
+      "名. 胃口，食欲（一般不用复数）"
+    ]
+  },
+  {
+    "name": "frühstücken",
+    "trans": [
+      "动. 吃早饭"
+    ]
+  },
+  {
+    "name": "das Frühstück",
+    "trans": [
+      "名. 早饭（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Lebensmittel",
+    "trans": [
+      "名. 食品（复数形式）"
+    ]
+  },
+  {
+    "name": "das Brot",
+    "trans": [
+      "名. 面包（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Brötchen",
+    "trans": [
+      "名. 小圆面包（复数同形）"
+    ]
+  },
+  {
+    "name": "die Butter",
+    "trans": [
+      "名. 黄油（无复数）"
+    ]
+  },
+  {
+    "name": "das Ei",
+    "trans": [
+      "名. 蛋，鸡蛋（复数 -er）"
+    ]
+  },
+  {
+    "name": "der Schinken",
+    "trans": [
+      "名. 火腿（复数同形）"
+    ]
+  },
+  {
+    "name": "das Fleisch",
+    "trans": [
+      "名. 肉（无复数）"
+    ]
+  },
+  {
+    "name": "das Hähnchen",
+    "trans": [
+      "名. 鸡肉；烤鸡（复数同形）"
+    ]
+  },
+  {
+    "name": "der Fisch",
+    "trans": [
+      "名. 鱼（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Gemüse",
+    "trans": [
+      "名. 蔬菜（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Kartoffel",
+    "trans": [
+      "名. 土豆（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Tomate",
+    "trans": [
+      "名. 番茄（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Salat",
+    "trans": [
+      "名. 沙拉；生菜（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Reis",
+    "trans": [
+      "名. 米，米饭（无复数）"
+    ]
+  },
+  {
+    "name": "die Pommes frites",
+    "trans": [
+      "名. 炸薯条（复数形式）"
+    ]
+  },
+  {
+    "name": "das Obst",
+    "trans": [
+      "名. 水果（无复数）"
+    ]
+  },
+  {
+    "name": "der Apfel",
+    "trans": [
+      "名. 苹果（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "die Banane",
+    "trans": [
+      "名. 香蕉（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Birne",
+    "trans": [
+      "名. 梨（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Kuchen",
+    "trans": [
+      "名. 蛋糕，糕点（复数同形）"
+    ]
+  },
+  {
+    "name": "das Salz",
+    "trans": [
+      "名. 盐（无复数）"
+    ]
+  },
+  {
+    "name": "bitter",
+    "trans": [
+      "形. 苦的"
+    ]
+  },
+  {
+    "name": "das Getränk",
+    "trans": [
+      "名. 饮料（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Wasser",
+    "trans": [
+      "名. 水（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Kaffee",
+    "trans": [
+      "名. 咖啡（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Tee",
+    "trans": [
+      "名. 茶（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Milch",
+    "trans": [
+      "名. 牛奶（无复数）"
+    ]
+  },
+  {
+    "name": "das Bier",
+    "trans": [
+      "名. 啤酒（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Wein",
+    "trans": [
+      "名. 葡萄酒（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Glas",
+    "trans": [
+      "名. 玻璃杯；玻璃（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "die Flasche",
+    "trans": [
+      "名. 瓶子（复数 -n）"
+    ]
+  },
+  {
+    "name": "kochen",
+    "trans": [
+      "动. 做饭；煮"
+    ]
+  },
+  {
+    "name": "grillen",
+    "trans": [
+      "动. 烧烤"
+    ]
+  },
+  {
+    "name": "das Restaurant",
+    "trans": [
+      "名. 餐馆（复数 -s）"
+    ]
+  },
+  {
+    "name": "das Lokal",
+    "trans": [
+      "名. 小餐馆，小酒馆（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Speisekarte",
+    "trans": [
+      "名. 菜单（复数 -n）"
+    ]
+  },
+  {
+    "name": "bestellen",
+    "trans": [
+      "动. 点菜；订购"
+    ]
+  },
+  {
+    "name": "die Rechnung",
+    "trans": [
+      "名. 账单（复数 -en）"
+    ]
+  },
+  {
+    "name": "kaufen",
+    "trans": [
+      "动. 买"
+    ]
+  },
+  {
+    "name": "einkaufen",
+    "trans": [
+      "动. 买东西，购物（可分）"
+    ]
+  },
+  {
+    "name": "verkaufen",
+    "trans": [
+      "动. 卖"
+    ]
+  },
+  {
+    "name": "der Verkäufer",
+    "trans": [
+      "名. 售货员（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Kunde",
+    "trans": [
+      "名. 顾客（复数 -n；女性 -in，去掉词尾 e）"
+    ]
+  },
+  {
+    "name": "das Geschäft",
+    "trans": [
+      "名. 商店；生意（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Laden",
+    "trans": [
+      "名. 商店（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "die Bäckerei",
+    "trans": [
+      "名. 面包店（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Kiosk",
+    "trans": [
+      "名. 报刊亭，小卖部（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Kasse",
+    "trans": [
+      "名. 收银台（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Preis",
+    "trans": [
+      "名. 价格（复数 -e）"
+    ]
+  },
+  {
+    "name": "kosten",
+    "trans": [
+      "动. 花费，值（多少钱）"
+    ]
+  },
+  {
+    "name": "teuer",
+    "trans": [
+      "形. 贵的"
+    ]
+  },
+  {
+    "name": "billig",
+    "trans": [
+      "形. 便宜的"
+    ]
+  },
+  {
+    "name": "günstig",
+    "trans": [
+      "形. 划算的，便宜的"
+    ]
+  },
+  {
+    "name": "das Angebot",
+    "trans": [
+      "名. 特价；报价（复数 -e）"
+    ]
+  },
+  {
+    "name": "bezahlen",
+    "trans": [
+      "动. 付钱"
+    ]
+  },
+  {
+    "name": "das Geld",
+    "trans": [
+      "名. 钱（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Euro",
+    "trans": [
+      "名. 欧元（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Cent",
+    "trans": [
+      "名. 欧分（复数 -s）"
+    ]
+  },
+  {
+    "name": "bar",
+    "trans": [
+      "形. 用现金的"
+    ]
+  },
+  {
+    "name": "die Karte",
+    "trans": [
+      "名. 卡；票；地图（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Kreditkarte",
+    "trans": [
+      "名. 信用卡（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Bank",
+    "trans": [
+      "名. 银行（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Konto",
+    "trans": [
+      "名. 账户（复数 -o 变 -en）"
+    ]
+  },
+  {
+    "name": "überweisen",
+    "trans": [
+      "动. 转账，汇款"
+    ]
+  },
+  {
+    "name": "verdienen",
+    "trans": [
+      "动. 挣（钱）"
+    ]
+  },
+  {
+    "name": "brauchen",
+    "trans": [
+      "动. 需要"
+    ]
+  },
+  {
+    "name": "bekommen",
+    "trans": [
+      "动. 得到，收到"
+    ]
+  },
+  {
+    "name": "kriegen",
+    "trans": [
+      "动. 得到，拿到（口语）"
+    ]
+  },
+  {
+    "name": "das Geschenk",
+    "trans": [
+      "名. 礼物（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Prospekt",
+    "trans": [
+      "名. 宣传册（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Kilo",
+    "trans": [
+      "名. 公斤（复数同形）"
+    ]
+  },
+  {
+    "name": "das Gramm",
+    "trans": [
+      "名. 克（复数同形）"
+    ]
+  },
+  {
+    "name": "der Liter",
+    "trans": [
+      "名. 升（复数同形）"
+    ]
+  },
+  {
+    "name": "das Gewicht",
+    "trans": [
+      "名. 重量（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Zigarette",
+    "trans": [
+      "名. 香烟（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Kleidung",
+    "trans": [
+      "名. 衣服（总称）（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Jacke",
+    "trans": [
+      "名. 外套，夹克（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Schuh",
+    "trans": [
+      "名. 鞋（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Größe",
+    "trans": [
+      "名. 尺码；大小（复数 -n）"
+    ]
+  },
+  {
+    "name": "anziehen",
+    "trans": [
+      "动. 穿上（可分）"
+    ]
+  },
+  {
+    "name": "ausziehen",
+    "trans": [
+      "动. 脱下；搬出去（可分；作「搬出去」时完成时用 sein）"
+    ]
+  },
+  {
+    "name": "waschen",
+    "trans": [
+      "动. 洗（现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "gefallen",
+    "trans": [
+      "动. 使喜欢（现在时 a 变 ä；+D）"
+    ]
+  },
+  {
+    "name": "die Farbe",
+    "trans": [
+      "名. 颜色（复数 -n）"
+    ]
+  },
+  {
+    "name": "weiß",
+    "trans": [
+      "形. 白色的"
+    ]
+  },
+  {
+    "name": "schwarz",
+    "trans": [
+      "形. 黑色的"
+    ]
+  },
+  {
+    "name": "rot",
+    "trans": [
+      "形. 红色的"
+    ]
+  },
+  {
+    "name": "gelb",
+    "trans": [
+      "形. 黄色的"
+    ]
+  },
+  {
+    "name": "blau",
+    "trans": [
+      "形. 蓝色的"
+    ]
+  },
+  {
+    "name": "grün",
+    "trans": [
+      "形. 绿色的"
+    ]
+  },
+  {
+    "name": "braun",
+    "trans": [
+      "形. 棕色的"
+    ]
+  },
+  {
+    "name": "grau",
+    "trans": [
+      "形. 灰色的"
+    ]
+  },
+  {
+    "name": "hell",
+    "trans": [
+      "形. 明亮的；浅色的"
+    ]
+  },
+  {
+    "name": "die Wohnung",
+    "trans": [
+      "名. 住房，公寓（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Haus",
+    "trans": [
+      "名. 房子（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "das Apartment",
+    "trans": [
+      "名. 小公寓（复数 -s）"
+    ]
+  },
+  {
+    "name": "das Zimmer",
+    "trans": [
+      "名. 房间（复数同形）"
+    ]
+  },
+  {
+    "name": "der Raum",
+    "trans": [
+      "名. 房间，空间（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Küche",
+    "trans": [
+      "名. 厨房（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Bad",
+    "trans": [
+      "名. 浴室；洗澡（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "die Toilette",
+    "trans": [
+      "名. 厕所（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Dusche",
+    "trans": [
+      "名. 淋浴（间）（复数 -n）"
+    ]
+  },
+  {
+    "name": "duschen",
+    "trans": [
+      "动. 冲澡"
+    ]
+  },
+  {
+    "name": "baden",
+    "trans": [
+      "动. 泡澡；游泳戏水"
+    ]
+  },
+  {
+    "name": "der Balkon",
+    "trans": [
+      "名. 阳台（复数 -e 或 -s）"
+    ]
+  },
+  {
+    "name": "die Treppe",
+    "trans": [
+      "名. 楼梯（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Aufzug",
+    "trans": [
+      "名. 电梯（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Stock",
+    "trans": [
+      "名. 楼层（复数同形）"
+    ]
+  },
+  {
+    "name": "der Eingang",
+    "trans": [
+      "名. 入口（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Ausgang",
+    "trans": [
+      "名. 出口（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Schlüssel",
+    "trans": [
+      "名. 钥匙（复数同形）"
+    ]
+  },
+  {
+    "name": "die Möbel",
+    "trans": [
+      "名. 家具（复数形式）"
+    ]
+  },
+  {
+    "name": "der Tisch",
+    "trans": [
+      "名. 桌子（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Bett",
+    "trans": [
+      "名. 床（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Schrank",
+    "trans": [
+      "名. 柜子（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Sofa",
+    "trans": [
+      "名. 沙发（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Herd",
+    "trans": [
+      "名. 炉灶（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Kühlschrank",
+    "trans": [
+      "名. 冰箱（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Licht",
+    "trans": [
+      "名. 灯；光（复数 -er）"
+    ]
+  },
+  {
+    "name": "das Bild",
+    "trans": [
+      "名. 图片，画（复数 -er）"
+    ]
+  },
+  {
+    "name": "der Garten",
+    "trans": [
+      "名. 花园（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "die Miete",
+    "trans": [
+      "名. 房租（复数 -n）"
+    ]
+  },
+  {
+    "name": "mieten",
+    "trans": [
+      "动. 租（进来）"
+    ]
+  },
+  {
+    "name": "vermieten",
+    "trans": [
+      "动. 出租"
+    ]
+  },
+  {
+    "name": "der Vermieter",
+    "trans": [
+      "名. 房东（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "umziehen",
+    "trans": [
+      "动. 搬家（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "die Anzeige",
+    "trans": [
+      "名. 广告，启事（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Ordnung",
+    "trans": [
+      "名. 整齐；秩序（一般不用复数）"
+    ]
+  },
+  {
+    "name": "ruhig",
+    "trans": [
+      "形. 安静的"
+    ]
+  },
+  {
+    "name": "laut",
+    "trans": [
+      "形. 吵闹的，大声的"
+    ]
+  },
+  {
+    "name": "leise",
+    "trans": [
+      "形. 小声的，轻的"
+    ]
+  },
+  {
+    "name": "die Maschine",
+    "trans": [
+      "名. 机器（复数 -n）"
+    ]
+  },
+  {
+    "name": "kaputt",
+    "trans": [
+      "形. 坏了的"
+    ]
+  },
+  {
+    "name": "reparieren",
+    "trans": [
+      "动. 修理"
+    ]
+  },
+  {
+    "name": "die Reparatur",
+    "trans": [
+      "名. 修理（复数 -en）"
+    ]
+  },
+  {
+    "name": "schließen",
+    "trans": [
+      "动. 关上；关门"
+    ]
+  },
+  {
+    "name": "geschlossen",
+    "trans": [
+      "形. 关着的"
+    ]
+  },
+  {
+    "name": "öffnen",
+    "trans": [
+      "动. 打开"
+    ]
+  },
+  {
+    "name": "geöffnet",
+    "trans": [
+      "形. 开着的，营业的"
+    ]
+  },
+  {
+    "name": "anmachen",
+    "trans": [
+      "动. 打开（灯、电器）（可分）"
+    ]
+  },
+  {
+    "name": "ausmachen",
+    "trans": [
+      "动. 关掉（灯、电器）（可分）"
+    ]
+  },
+  {
+    "name": "fahren",
+    "trans": [
+      "动. （乘车）去；开车（现在时 a 变 ä；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "abfahren",
+    "trans": [
+      "动. 出发，开走（现在时 a 变 ä；可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "die Abfahrt",
+    "trans": [
+      "名. 出发，发车（复数 -en）"
+    ]
+  },
+  {
+    "name": "ankommen",
+    "trans": [
+      "动. 到达（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "die Ankunft",
+    "trans": [
+      "名. 到达（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Bahnhof",
+    "trans": [
+      "名. 火车站（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Zug",
+    "trans": [
+      "名. 火车（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Bahn",
+    "trans": [
+      "名. 铁路，火车（复数 -en）"
+    ]
+  },
+  {
+    "name": "die S-Bahn",
+    "trans": [
+      "名. 城市快铁（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Straßenbahn",
+    "trans": [
+      "名. 有轨电车（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Bus",
+    "trans": [
+      "名. 公共汽车（复数 -se）"
+    ]
+  },
+  {
+    "name": "das Taxi",
+    "trans": [
+      "名. 出租车（复数 -s）"
+    ]
+  },
+  {
+    "name": "das Auto",
+    "trans": [
+      "名. 汽车（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Lkw",
+    "trans": [
+      "名. 卡车（复数 -s）"
+    ]
+  },
+  {
+    "name": "das Fahrrad",
+    "trans": [
+      "名. 自行车（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "der Fahrer",
+    "trans": [
+      "名. 司机（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "die Fahrkarte",
+    "trans": [
+      "名. 车票（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Ticket",
+    "trans": [
+      "名. 票（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Automat",
+    "trans": [
+      "名. 自动售货机，自动售票机（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Schalter",
+    "trans": [
+      "名. 窗口，柜台；开关（复数同形）"
+    ]
+  },
+  {
+    "name": "der Bahnsteig",
+    "trans": [
+      "名. 站台（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Gleis",
+    "trans": [
+      "名. 轨道，站台（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Haltestelle",
+    "trans": [
+      "名. 车站（公交、电车）（复数 -n）"
+    ]
+  },
+  {
+    "name": "halten",
+    "trans": [
+      "动. 停；拿着（现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "einsteigen",
+    "trans": [
+      "动. 上车（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "aussteigen",
+    "trans": [
+      "动. 下车（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "der Anschluss",
+    "trans": [
+      "名. 换乘的车；连接（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Durchsage",
+    "trans": [
+      "名. 广播通知（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Ansage",
+    "trans": [
+      "名. 广播，播报（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Flugzeug",
+    "trans": [
+      "名. 飞机（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Flughafen",
+    "trans": [
+      "名. 机场（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "fliegen",
+    "trans": [
+      "动. 飞，坐飞机（完成时用 sein）"
+    ]
+  },
+  {
+    "name": "abfliegen",
+    "trans": [
+      "动. 起飞（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "der Abflug",
+    "trans": [
+      "名. 起飞（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Autobahn",
+    "trans": [
+      "名. 高速公路（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Zoll",
+    "trans": [
+      "名. 海关；关税（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Gepäck",
+    "trans": [
+      "名. 行李（无复数）"
+    ]
+  },
+  {
+    "name": "der Koffer",
+    "trans": [
+      "名. 箱子（复数同形）"
+    ]
+  },
+  {
+    "name": "die Tasche",
+    "trans": [
+      "名. 包；口袋（复数 -n）"
+    ]
+  },
+  {
+    "name": "gehen",
+    "trans": [
+      "动. 走，去（完成时用 sein）"
+    ]
+  },
+  {
+    "name": "laufen",
+    "trans": [
+      "动. 跑；走（现在时 au 变 äu；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "bringen",
+    "trans": [
+      "动. 带来；送"
+    ]
+  },
+  {
+    "name": "holen",
+    "trans": [
+      "动. 去拿，去取"
+    ]
+  },
+  {
+    "name": "abholen",
+    "trans": [
+      "动. 接（人）；取（东西）（可分）"
+    ]
+  },
+  {
+    "name": "mitkommen",
+    "trans": [
+      "动. 一起来，一起去（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "mitnehmen",
+    "trans": [
+      "动. 带走，带上（现在时 e 变 i；可分）"
+    ]
+  },
+  {
+    "name": "mitbringen",
+    "trans": [
+      "动. 带来（可分）"
+    ]
+  },
+  {
+    "name": "zurück",
+    "trans": [
+      "副. 回来，返回"
+    ]
+  },
+  {
+    "name": "hier",
+    "trans": [
+      "副. 这里"
+    ]
+  },
+  {
+    "name": "da",
+    "trans": [
+      "副. 那里；在"
+    ]
+  },
+  {
+    "name": "dort",
+    "trans": [
+      "副. 那里"
+    ]
+  },
+  {
+    "name": "links",
+    "trans": [
+      "副. 左边"
+    ]
+  },
+  {
+    "name": "rechts",
+    "trans": [
+      "副. 右边"
+    ]
+  },
+  {
+    "name": "geradeaus",
+    "trans": [
+      "副. 一直向前"
+    ]
+  },
+  {
+    "name": "oben",
+    "trans": [
+      "副. 上面；楼上"
+    ]
+  },
+  {
+    "name": "unten",
+    "trans": [
+      "副. 下面；楼下"
+    ]
+  },
+  {
+    "name": "vorn",
+    "trans": [
+      "副. 前面"
+    ]
+  },
+  {
+    "name": "hinten",
+    "trans": [
+      "副. 后面"
+    ]
+  },
+  {
+    "name": "draußen",
+    "trans": [
+      "副. 外面"
+    ]
+  },
+  {
+    "name": "daneben",
+    "trans": [
+      "副. 旁边"
+    ]
+  },
+  {
+    "name": "die Mitte",
+    "trans": [
+      "名. 中间（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Stadt",
+    "trans": [
+      "名. 城市（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Dorf",
+    "trans": [
+      "名. 村庄（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "das Land",
+    "trans": [
+      "名. 国家；乡下（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "die Welt",
+    "trans": [
+      "名. 世界（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Platz",
+    "trans": [
+      "名. 座位；地方；广场（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Schild",
+    "trans": [
+      "名. 牌子（复数 -er）"
+    ]
+  },
+  {
+    "name": "die Post",
+    "trans": [
+      "名. 邮局；邮件（一般不用复数）"
+    ]
+  },
+  {
+    "name": "die Polizei",
+    "trans": [
+      "名. 警察；警察局（一般不用复数）"
+    ]
+  },
+  {
+    "name": "weit",
+    "trans": [
+      "形. 远的"
+    ]
+  },
+  {
+    "name": "stehen",
+    "trans": [
+      "动. 站着；（竖着）放着"
+    ]
+  },
+  {
+    "name": "liegen",
+    "trans": [
+      "动. 躺着；位于；（平着）放着"
+    ]
+  },
+  {
+    "name": "sitzen",
+    "trans": [
+      "动. 坐着"
+    ]
+  },
+  {
+    "name": "stellen",
+    "trans": [
+      "动. （竖着）放"
+    ]
+  },
+  {
+    "name": "legen",
+    "trans": [
+      "动. （平着）放"
+    ]
+  },
+  {
+    "name": "reisen",
+    "trans": [
+      "动. 旅行（完成时用 sein）"
+    ]
+  },
+  {
+    "name": "die Reise",
+    "trans": [
+      "名. 旅行（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Urlaub",
+    "trans": [
+      "名. 休假，度假（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Reisebüro",
+    "trans": [
+      "名. 旅行社（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Reiseführer",
+    "trans": [
+      "名. 旅行指南；导游（复数同形）"
+    ]
+  },
+  {
+    "name": "das Hotel",
+    "trans": [
+      "名. 酒店，宾馆（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Rezeption",
+    "trans": [
+      "名. 前台（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Einzelzimmer",
+    "trans": [
+      "名. 单人间（复数同形）"
+    ]
+  },
+  {
+    "name": "das Doppelzimmer",
+    "trans": [
+      "名. 双人间（复数同形）"
+    ]
+  },
+  {
+    "name": "die Halbpension",
+    "trans": [
+      "名. 含早晚两餐（一般不用复数）"
+    ]
+  },
+  {
+    "name": "übernachten",
+    "trans": [
+      "动. 过夜，住宿"
+    ]
+  },
+  {
+    "name": "der Gast",
+    "trans": [
+      "名. 客人（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Sehenswürdigkeit",
+    "trans": [
+      "名. 名胜，景点（复数 -en）"
+    ]
+  },
+  {
+    "name": "besichtigen",
+    "trans": [
+      "动. 参观"
+    ]
+  },
+  {
+    "name": "die Führung",
+    "trans": [
+      "名. 导览，讲解（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Ausflug",
+    "trans": [
+      "名. 郊游（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Eintritt",
+    "trans": [
+      "名. 入场（费）（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Meer",
+    "trans": [
+      "名. 海（复数 -e）"
+    ]
+  },
+  {
+    "name": "der See",
+    "trans": [
+      "名. 湖（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Schwimmbad",
+    "trans": [
+      "名. 游泳池（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "das Foto",
+    "trans": [
+      "名. 照片（复数 -s）"
+    ]
+  },
+  {
+    "name": "der Blick",
+    "trans": [
+      "名. 目光；景色，视野（复数 -e）"
+    ]
+  },
+  {
+    "name": "fremd",
+    "trans": [
+      "形. 陌生的；外来的"
+    ]
+  },
+  {
+    "name": "das Wetter",
+    "trans": [
+      "名. 天气（无复数）"
+    ]
+  },
+  {
+    "name": "die Sonne",
+    "trans": [
+      "名. 太阳（复数 -n）"
+    ]
+  },
+  {
+    "name": "scheinen",
+    "trans": [
+      "动. 照耀；看起来"
+    ]
+  },
+  {
+    "name": "der Regen",
+    "trans": [
+      "名. 雨（一般不用复数）"
+    ]
+  },
+  {
+    "name": "regnen",
+    "trans": [
+      "动. 下雨"
+    ]
+  },
+  {
+    "name": "der Wind",
+    "trans": [
+      "名. 风（复数 -e）"
+    ]
+  },
+  {
+    "name": "warm",
+    "trans": [
+      "形. 暖和的，热的"
+    ]
+  },
+  {
+    "name": "kalt",
+    "trans": [
+      "形. 冷的"
+    ]
+  },
+  {
+    "name": "der Grad",
+    "trans": [
+      "名. 度（气温）（复数同形）"
+    ]
+  },
+  {
+    "name": "der Frühling",
+    "trans": [
+      "名. 春天（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Sommer",
+    "trans": [
+      "名. 夏天（复数同形）"
+    ]
+  },
+  {
+    "name": "der Herbst",
+    "trans": [
+      "名. 秋天（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Winter",
+    "trans": [
+      "名. 冬天（复数同形）"
+    ]
+  },
+  {
+    "name": "der Baum",
+    "trans": [
+      "名. 树（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Blume",
+    "trans": [
+      "名. 花（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Hund",
+    "trans": [
+      "名. 狗（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Feuer",
+    "trans": [
+      "名. 火（复数同形）"
+    ]
+  },
+  {
+    "name": "der Kopf",
+    "trans": [
+      "名. 头（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Auge",
+    "trans": [
+      "名. 眼睛（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Mund",
+    "trans": [
+      "名. 嘴（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "der Arm",
+    "trans": [
+      "名. 胳膊（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Hand",
+    "trans": [
+      "名. 手（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Bauch",
+    "trans": [
+      "名. 肚子（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Bein",
+    "trans": [
+      "名. 腿（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Fuß",
+    "trans": [
+      "名. 脚（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "krank",
+    "trans": [
+      "形. 生病的"
+    ]
+  },
+  {
+    "name": "das Fieber",
+    "trans": [
+      "名. 发烧（一般不用复数）"
+    ]
+  },
+  {
+    "name": "wehtun",
+    "trans": [
+      "动. 疼（可分；+D）"
+    ]
+  },
+  {
+    "name": "der Arzt",
+    "trans": [
+      "名. 医生（复数 -e，元音变音；女性 -in，元音变音）"
+    ]
+  },
+  {
+    "name": "der Doktor",
+    "trans": [
+      "名. 医生；博士（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Praxis",
+    "trans": [
+      "名. 诊所（复数 -is 变 -en）"
+    ]
+  },
+  {
+    "name": "die Hilfe",
+    "trans": [
+      "名. 帮助（复数 -n）"
+    ]
+  },
+  {
+    "name": "helfen",
+    "trans": [
+      "动. 帮助（现在时 e 变 i；+D）"
+    ]
+  },
+  {
+    "name": "schlafen",
+    "trans": [
+      "动. 睡觉（现在时 a 变 ä）"
+    ]
+  },
+  {
+    "name": "müde",
+    "trans": [
+      "形. 累的，困的"
+    ]
+  },
+  {
+    "name": "aufstehen",
+    "trans": [
+      "动. 起床；站起来（可分；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "rauchen",
+    "trans": [
+      "动. 抽烟"
+    ]
+  },
+  {
+    "name": "riechen",
+    "trans": [
+      "动. 闻；闻起来"
+    ]
+  },
+  {
+    "name": "glücklich",
+    "trans": [
+      "形. 幸福的，高兴的"
+    ]
+  },
+  {
+    "name": "zufrieden",
+    "trans": [
+      "形. 满意的"
+    ]
+  },
+  {
+    "name": "böse",
+    "trans": [
+      "形. 生气的；坏的"
+    ]
+  },
+  {
+    "name": "die Schule",
+    "trans": [
+      "名. 学校（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Kindergarten",
+    "trans": [
+      "名. 幼儿园（复数只有元音变音）"
+    ]
+  },
+  {
+    "name": "der Schüler",
+    "trans": [
+      "名. （中小学）学生（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Student",
+    "trans": [
+      "名. 大学生（复数 -en；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Lehrer",
+    "trans": [
+      "名. 老师（复数同形；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Unterricht",
+    "trans": [
+      "名. 课，上课（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Kurs",
+    "trans": [
+      "名. 课程，班（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Klasse",
+    "trans": [
+      "名. 班级；年级（复数 -n）"
+    ]
+  },
+  {
+    "name": "lernen",
+    "trans": [
+      "动. 学习"
+    ]
+  },
+  {
+    "name": "studieren",
+    "trans": [
+      "动. 上大学；攻读"
+    ]
+  },
+  {
+    "name": "das Studium",
+    "trans": [
+      "名. 大学学业（复数 -um 变 -en）"
+    ]
+  },
+  {
+    "name": "die Hausaufgabe",
+    "trans": [
+      "名. 家庭作业（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Prüfung",
+    "trans": [
+      "名. 考试（复数 -en）"
+    ]
+  },
+  {
+    "name": "der Test",
+    "trans": [
+      "名. 测验（复数 -s 或 -e）"
+    ]
+  },
+  {
+    "name": "die Lösung",
+    "trans": [
+      "名. 答案；解决办法（复数 -en）"
+    ]
+  },
+  {
+    "name": "das Ergebnis",
+    "trans": [
+      "名. 结果（复数 -se）"
+    ]
+  },
+  {
+    "name": "der Fehler",
+    "trans": [
+      "名. 错误（复数同形）"
+    ]
+  },
+  {
+    "name": "richtig",
+    "trans": [
+      "形. 正确的"
+    ]
+  },
+  {
+    "name": "falsch",
+    "trans": [
+      "形. 错误的"
+    ]
+  },
+  {
+    "name": "das Beispiel",
+    "trans": [
+      "名. 例子（复数 -e）"
+    ]
+  },
+  {
+    "name": "erklären",
+    "trans": [
+      "动. 解释"
+    ]
+  },
+  {
+    "name": "wiederholen",
+    "trans": [
+      "动. 重复；复习"
+    ]
+  },
+  {
+    "name": "verstehen",
+    "trans": [
+      "动. 理解，听懂"
+    ]
+  },
+  {
+    "name": "wissen",
+    "trans": [
+      "动. 知道（不规则）"
+    ]
+  },
+  {
+    "name": "die Sprache",
+    "trans": [
+      "名. 语言（复数 -n）"
+    ]
+  },
+  {
+    "name": "Deutsch",
+    "trans": [
+      "名. 德语（无复数）"
+    ]
+  },
+  {
+    "name": "das Wort",
+    "trans": [
+      "名. 单词，词（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "der Satz",
+    "trans": [
+      "名. 句子（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "der Text",
+    "trans": [
+      "名. 课文，文章（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Buch",
+    "trans": [
+      "名. 书（复数 -er，元音变音）"
+    ]
+  },
+  {
+    "name": "der Bleistift",
+    "trans": [
+      "名. 铅笔（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Kugelschreiber",
+    "trans": [
+      "名. 圆珠笔（复数同形）"
+    ]
+  },
+  {
+    "name": "lesen",
+    "trans": [
+      "动. 读，看书（现在时 e 变 ie）"
+    ]
+  },
+  {
+    "name": "schreiben",
+    "trans": [
+      "动. 写"
+    ]
+  },
+  {
+    "name": "sprechen",
+    "trans": [
+      "动. 说话，讲（现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "hören",
+    "trans": [
+      "动. 听，听见"
+    ]
+  },
+  {
+    "name": "sagen",
+    "trans": [
+      "动. 说"
+    ]
+  },
+  {
+    "name": "erzählen",
+    "trans": [
+      "动. 讲，讲述"
+    ]
+  },
+  {
+    "name": "bedeuten",
+    "trans": [
+      "动. 意思是"
+    ]
+  },
+  {
+    "name": "die Pause",
+    "trans": [
+      "名. 休息（复数 -n）"
+    ]
+  },
+  {
+    "name": "das Thema",
+    "trans": [
+      "名. 主题（复数 -a 变 -en）"
+    ]
+  },
+  {
+    "name": "die Aussage",
+    "trans": [
+      "名. 陈述，说法（复数 -n）"
+    ]
+  },
+  {
+    "name": "die Arbeit",
+    "trans": [
+      "名. 工作（复数 -en）"
+    ]
+  },
+  {
+    "name": "arbeiten",
+    "trans": [
+      "动. 工作"
+    ]
+  },
+  {
+    "name": "der Beruf",
+    "trans": [
+      "名. 职业（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Job",
+    "trans": [
+      "名. 工作；兼职（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Stelle",
+    "trans": [
+      "名. 职位；位置（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Arbeitsplatz",
+    "trans": [
+      "名. 工作岗位；办公的位置（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "die Firma",
+    "trans": [
+      "名. 公司（复数 -a 变 -en）"
+    ]
+  },
+  {
+    "name": "der Chef",
+    "trans": [
+      "名. 老板，上司（复数 -s；女性 -in）"
+    ]
+  },
+  {
+    "name": "der Kollege",
+    "trans": [
+      "名. 同事（复数 -n；女性 -in，去掉词尾 e）"
+    ]
+  },
+  {
+    "name": "arbeitslos",
+    "trans": [
+      "形. 失业的"
+    ]
+  },
+  {
+    "name": "selbstständig",
+    "trans": [
+      "形. 自己开业的；独立的"
+    ]
+  },
+  {
+    "name": "das Praktikum",
+    "trans": [
+      "名. 实习（复数 -um 变 -a）"
+    ]
+  },
+  {
+    "name": "der Verein",
+    "trans": [
+      "名. 协会，俱乐部（复数 -e）"
+    ]
+  },
+  {
+    "name": "machen",
+    "trans": [
+      "动. 做"
+    ]
+  },
+  {
+    "name": "tun",
+    "trans": [
+      "动. 做（不规则）"
+    ]
+  },
+  {
+    "name": "fertig",
+    "trans": [
+      "形. 完成的；准备好的"
+    ]
+  },
+  {
+    "name": "das Telefon",
+    "trans": [
+      "名. 电话（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Handy",
+    "trans": [
+      "名. 手机（复数 -s）"
+    ]
+  },
+  {
+    "name": "anrufen",
+    "trans": [
+      "动. 打电话给（可分）"
+    ]
+  },
+  {
+    "name": "der Anruf",
+    "trans": [
+      "名. （打来的）电话（复数 -e）"
+    ]
+  },
+  {
+    "name": "telefonieren",
+    "trans": [
+      "动. 打电话，通电话"
+    ]
+  },
+  {
+    "name": "der Anrufbeantworter",
+    "trans": [
+      "名. 电话答录机（复数同形）"
+    ]
+  },
+  {
+    "name": "die Vorwahl",
+    "trans": [
+      "名. （电话）区号（复数 -en）"
+    ]
+  },
+  {
+    "name": "besetzt",
+    "trans": [
+      "形. 占线的；有人的"
+    ]
+  },
+  {
+    "name": "der Brief",
+    "trans": [
+      "名. 信（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Briefmarke",
+    "trans": [
+      "名. 邮票（复数 -n）"
+    ]
+  },
+  {
+    "name": "der Absender",
+    "trans": [
+      "名. 寄件人（复数同形）"
+    ]
+  },
+  {
+    "name": "der Empfänger",
+    "trans": [
+      "名. 收件人（复数同形）"
+    ]
+  },
+  {
+    "name": "schicken",
+    "trans": [
+      "动. 寄，发送"
+    ]
+  },
+  {
+    "name": "die E-Mail",
+    "trans": [
+      "名. 电子邮件（复数 -s）"
+    ]
+  },
+  {
+    "name": "das Fax",
+    "trans": [
+      "名. 传真（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Internet",
+    "trans": [
+      "名. 互联网（无复数）"
+    ]
+  },
+  {
+    "name": "der Computer",
+    "trans": [
+      "名. 电脑（复数同形）"
+    ]
+  },
+  {
+    "name": "anklicken",
+    "trans": [
+      "动. 点击（可分）"
+    ]
+  },
+  {
+    "name": "drucken",
+    "trans": [
+      "动. 打印"
+    ]
+  },
+  {
+    "name": "der Drucker",
+    "trans": [
+      "名. 打印机（复数同形）"
+    ]
+  },
+  {
+    "name": "drücken",
+    "trans": [
+      "动. 按，推"
+    ]
+  },
+  {
+    "name": "die Zeitung",
+    "trans": [
+      "名. 报纸（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Information",
+    "trans": [
+      "名. 信息；问讯处（复数 -en）"
+    ]
+  },
+  {
+    "name": "die Auskunft",
+    "trans": [
+      "名. 问讯；信息（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Gespräch",
+    "trans": [
+      "名. 谈话（复数 -e）"
+    ]
+  },
+  {
+    "name": "die Freizeit",
+    "trans": [
+      "名. 空闲时间（无复数）"
+    ]
+  },
+  {
+    "name": "das Hobby",
+    "trans": [
+      "名. 爱好（复数 -s）"
+    ]
+  },
+  {
+    "name": "spielen",
+    "trans": [
+      "动. 玩；演奏；踢（球）"
+    ]
+  },
+  {
+    "name": "der Sport",
+    "trans": [
+      "名. 体育，运动（一般不用复数）"
+    ]
+  },
+  {
+    "name": "der Fußball",
+    "trans": [
+      "名. 足球（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "schwimmen",
+    "trans": [
+      "动. 游泳（完成时用 sein）"
+    ]
+  },
+  {
+    "name": "fernsehen",
+    "trans": [
+      "动. 看电视（现在时 e 变 ie；可分）"
+    ]
+  },
+  {
+    "name": "der Film",
+    "trans": [
+      "名. 电影（复数 -e）"
+    ]
+  },
+  {
+    "name": "das Kino",
+    "trans": [
+      "名. 电影院（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Musik",
+    "trans": [
+      "名. 音乐（一般不用复数）"
+    ]
+  },
+  {
+    "name": "das Lied",
+    "trans": [
+      "名. 歌（复数 -er）"
+    ]
+  },
+  {
+    "name": "tanzen",
+    "trans": [
+      "动. 跳舞"
+    ]
+  },
+  {
+    "name": "die Disco",
+    "trans": [
+      "名. 迪斯科舞厅（复数 -s）"
+    ]
+  },
+  {
+    "name": "die CD",
+    "trans": [
+      "名. CD 光盘（复数 -s）"
+    ]
+  },
+  {
+    "name": "die Party",
+    "trans": [
+      "名. 聚会，派对（复数 -s）"
+    ]
+  },
+  {
+    "name": "feiern",
+    "trans": [
+      "动. 庆祝"
+    ]
+  },
+  {
+    "name": "einladen",
+    "trans": [
+      "动. 邀请（现在时 a 变 ä；可分）"
+    ]
+  },
+  {
+    "name": "die Einladung",
+    "trans": [
+      "名. 邀请（复数 -en）"
+    ]
+  },
+  {
+    "name": "gratulieren",
+    "trans": [
+      "动. 祝贺（+D）"
+    ]
+  },
+  {
+    "name": "der Glückwunsch",
+    "trans": [
+      "名. 祝贺（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "das Glück",
+    "trans": [
+      "名. 运气；幸福（一般不用复数）"
+    ]
+  },
+  {
+    "name": "besuchen",
+    "trans": [
+      "动. 拜访；参观"
+    ]
+  },
+  {
+    "name": "treffen",
+    "trans": [
+      "动. 遇见，碰面（现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "mitmachen",
+    "trans": [
+      "动. 参加，一起做（可分）"
+    ]
+  },
+  {
+    "name": "gewinnen",
+    "trans": [
+      "动. 赢，获胜"
+    ]
+  },
+  {
+    "name": "lustig",
+    "trans": [
+      "形. 好笑的，有趣的"
+    ]
+  },
+  {
+    "name": "kulturell",
+    "trans": [
+      "形. 文化的"
+    ]
+  },
+  {
+    "name": "die Halle",
+    "trans": [
+      "名. 大厅；体育馆（复数 -n）"
+    ]
+  },
+  {
+    "name": "haben",
+    "trans": [
+      "动. 有（不规则）"
+    ]
+  },
+  {
+    "name": "werden",
+    "trans": [
+      "动. 成为，变得（现在时 e 变 i；完成时用 sein）"
+    ]
+  },
+  {
+    "name": "können",
+    "trans": [
+      "动. 能，会（不规则）"
+    ]
+  },
+  {
+    "name": "müssen",
+    "trans": [
+      "动. 必须（不规则）"
+    ]
+  },
+  {
+    "name": "dürfen",
+    "trans": [
+      "动. 可以，允许（不规则）"
+    ]
+  },
+  {
+    "name": "wollen",
+    "trans": [
+      "动. 想要（不规则）"
+    ]
+  },
+  {
+    "name": "sollen",
+    "trans": [
+      "动. 应该（不规则）"
+    ]
+  },
+  {
+    "name": "möchten",
+    "trans": [
+      "动. 想，想要（不规则）"
+    ]
+  },
+  {
+    "name": "mögen",
+    "trans": [
+      "动. 喜欢（不规则）"
+    ]
+  },
+  {
+    "name": "geben",
+    "trans": [
+      "动. 给（现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "nehmen",
+    "trans": [
+      "动. 拿；乘坐；点（现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "finden",
+    "trans": [
+      "动. 找到；觉得"
+    ]
+  },
+  {
+    "name": "suchen",
+    "trans": [
+      "动. 找"
+    ]
+  },
+  {
+    "name": "sehen",
+    "trans": [
+      "动. 看见，看（现在时 e 变 ie）"
+    ]
+  },
+  {
+    "name": "aussehen",
+    "trans": [
+      "动. 看起来（现在时 e 变 ie；可分）"
+    ]
+  },
+  {
+    "name": "bleiben",
+    "trans": [
+      "动. 留下，待（完成时用 sein）"
+    ]
+  },
+  {
+    "name": "warten",
+    "trans": [
+      "动. 等"
+    ]
+  },
+  {
+    "name": "glauben",
+    "trans": [
+      "动. 相信；认为"
+    ]
+  },
+  {
+    "name": "gehören",
+    "trans": [
+      "动. 属于（+D）"
+    ]
+  },
+  {
+    "name": "fehlen",
+    "trans": [
+      "动. 缺少（+D）；缺席"
+    ]
+  },
+  {
+    "name": "benutzen",
+    "trans": [
+      "动. 使用"
+    ]
+  },
+  {
+    "name": "empfehlen",
+    "trans": [
+      "动. 推荐（现在时 e 变 ie）"
+    ]
+  },
+  {
+    "name": "anbieten",
+    "trans": [
+      "动. 提供；请人（吃、喝）（可分）"
+    ]
+  },
+  {
+    "name": "erlauben",
+    "trans": [
+      "动. 允许"
+    ]
+  },
+  {
+    "name": "verboten",
+    "trans": [
+      "形. 禁止的"
+    ]
+  },
+  {
+    "name": "abgeben",
+    "trans": [
+      "动. 交，上交（现在时 e 变 i；可分）"
+    ]
+  },
+  {
+    "name": "gut",
+    "trans": [
+      "形. 好的"
+    ]
+  },
+  {
+    "name": "besser",
+    "trans": [
+      "形. 更好的"
+    ]
+  },
+  {
+    "name": "schlecht",
+    "trans": [
+      "形. 差的，坏的"
+    ]
+  },
+  {
+    "name": "schön",
+    "trans": [
+      "形. 美的；愉快的"
+    ]
+  },
+  {
+    "name": "wunderbar",
+    "trans": [
+      "形. 极好的"
+    ]
+  },
+  {
+    "name": "neu",
+    "trans": [
+      "形. 新的"
+    ]
+  },
+  {
+    "name": "groß",
+    "trans": [
+      "形. 大的；高的"
+    ]
+  },
+  {
+    "name": "klein",
+    "trans": [
+      "形. 小的；矮的"
+    ]
+  },
+  {
+    "name": "lang",
+    "trans": [
+      "形. 长的"
+    ]
+  },
+  {
+    "name": "kurz",
+    "trans": [
+      "形. 短的"
+    ]
+  },
+  {
+    "name": "hoch",
+    "trans": [
+      "形. 高的"
+    ]
+  },
+  {
+    "name": "breit",
+    "trans": [
+      "形. 宽的"
+    ]
+  },
+  {
+    "name": "schnell",
+    "trans": [
+      "形. 快的"
+    ]
+  },
+  {
+    "name": "langsam",
+    "trans": [
+      "形. 慢的"
+    ]
+  },
+  {
+    "name": "einfach",
+    "trans": [
+      "形. 简单的"
+    ]
+  },
+  {
+    "name": "leicht",
+    "trans": [
+      "形. 容易的；轻的"
+    ]
+  },
+  {
+    "name": "schwer",
+    "trans": [
+      "形. 难的；重的"
+    ]
+  },
+  {
+    "name": "wichtig",
+    "trans": [
+      "形. 重要的"
+    ]
+  },
+  {
+    "name": "möglich",
+    "trans": [
+      "形. 可能的"
+    ]
+  },
+  {
+    "name": "bekannt",
+    "trans": [
+      "形. 有名的；熟悉的"
+    ]
+  },
+  {
+    "name": "normal",
+    "trans": [
+      "形. 正常的"
+    ]
+  },
+  {
+    "name": "klar",
+    "trans": [
+      "形. 清楚的；当然"
+    ]
+  },
+  {
+    "name": "frei",
+    "trans": [
+      "形. 空着的；自由的，有空的"
+    ]
+  },
+  {
+    "name": "international",
+    "trans": [
+      "形. 国际的"
+    ]
+  },
+  {
+    "name": "automatisch",
+    "trans": [
+      "形. 自动的"
+    ]
+  },
+  {
+    "name": "allein",
+    "trans": [
+      "形. 独自的"
+    ]
+  },
+  {
+    "name": "zusammen",
+    "trans": [
+      "副. 一起"
+    ]
+  },
+  {
+    "name": "sehr",
+    "trans": [
+      "副. 很，非常"
+    ]
+  },
+  {
+    "name": "gern",
+    "trans": [
+      "副. 喜欢，乐意"
+    ]
+  },
+  {
+    "name": "lieber",
+    "trans": [
+      "副. 更喜欢，宁愿"
+    ]
+  },
+  {
+    "name": "leider",
+    "trans": [
+      "副. 可惜，遗憾"
+    ]
+  },
+  {
+    "name": "vielleicht",
+    "trans": [
+      "副. 也许"
+    ]
+  },
+  {
+    "name": "auch",
+    "trans": [
+      "副. 也"
+    ]
+  },
+  {
+    "name": "nicht",
+    "trans": [
+      "副. 不，没有"
+    ]
+  },
+  {
+    "name": "nichts",
+    "trans": [
+      "代. 什么也没有"
+    ]
+  },
+  {
+    "name": "nur",
+    "trans": [
+      "副. 只，仅仅"
+    ]
+  },
+  {
+    "name": "so",
+    "trans": [
+      "副. 这样；这么"
+    ]
+  },
+  {
+    "name": "weiter",
+    "trans": [
+      "副. 继续；更远"
+    ]
+  },
+  {
+    "name": "Achtung",
+    "trans": [
+      "名. 当心，注意（无复数）"
+    ]
+  },
+  {
+    "name": "die Vorsicht",
+    "trans": [
+      "名. 小心，谨慎（无复数）"
+    ]
+  },
+  {
+    "name": "das Problem",
+    "trans": [
+      "名. 问题，难题（复数 -e）"
+    ]
+  },
+  {
+    "name": "der Plan",
+    "trans": [
+      "名. 计划（复数 -e，元音变音）"
+    ]
+  },
+  {
+    "name": "und",
+    "trans": [
+      "连. 和"
+    ]
+  },
+  {
+    "name": "oder",
+    "trans": [
+      "连. 或者；还是"
+    ]
+  },
+  {
+    "name": "aber",
+    "trans": [
+      "连. 但是"
+    ]
+  },
+  {
+    "name": "denn",
+    "trans": [
+      "连. 因为"
+    ]
+  },
+  {
+    "name": "also",
+    "trans": [
+      "副. 那么；所以"
+    ]
+  },
+  {
+    "name": "in",
+    "trans": [
+      "介. 在……里（+D/+A）"
+    ]
+  },
+  {
+    "name": "an",
+    "trans": [
+      "介. 在……旁；在……（日子）（+D/+A）"
+    ]
+  },
+  {
+    "name": "auf",
+    "trans": [
+      "介. 在……上（+D/+A）"
+    ]
+  },
+  {
+    "name": "unter",
+    "trans": [
+      "介. 在……下（+D/+A）"
+    ]
+  },
+  {
+    "name": "über",
+    "trans": [
+      "介. 在……上方；关于（+D/+A）"
+    ]
+  },
+  {
+    "name": "vor",
+    "trans": [
+      "介. 在……前（+D/+A）"
+    ]
+  },
+  {
+    "name": "zwischen",
+    "trans": [
+      "介. 在……之间（+D/+A）"
+    ]
+  },
+  {
+    "name": "bei",
+    "trans": [
+      "介. 在……附近；在……那里（+D）"
+    ]
+  },
+  {
+    "name": "mit",
+    "trans": [
+      "介. 和……一起；用（+D）"
+    ]
+  },
+  {
+    "name": "nach",
+    "trans": [
+      "介. 去（城市、国家）；在……之后（+D）"
+    ]
+  },
+  {
+    "name": "zu",
+    "trans": [
+      "介. 去，到（+D）"
+    ]
+  },
+  {
+    "name": "von",
+    "trans": [
+      "介. 从；……的（+D）"
+    ]
+  },
+  {
+    "name": "aus",
+    "trans": [
+      "介. 来自；从……出来（+D）"
+    ]
+  },
+  {
+    "name": "seit",
+    "trans": [
+      "介. 自从……以来（+D）"
+    ]
+  },
+  {
+    "name": "für",
+    "trans": [
+      "介. 为了，给（+A）"
+    ]
+  },
+  {
+    "name": "ohne",
+    "trans": [
+      "介. 没有，不带（+A）"
+    ]
+  },
+  {
+    "name": "durch",
+    "trans": [
+      "介. 穿过（+A）"
+    ]
+  },
+  {
+    "name": "gegen",
+    "trans": [
+      "介. 反对；对着；将近（+A）"
+    ]
+  },
+  {
+    "name": "um",
+    "trans": [
+      "介. （钟点）在；围绕（+A）"
+    ]
+  },
+  {
+    "name": "bis",
+    "trans": [
+      "介. 到……为止（+A）"
+    ]
+  },
+  {
+    "name": "man",
+    "trans": [
+      "代. 人们，有人"
+    ]
+  },
+  {
+    "name": "sich",
+    "trans": [
+      "代. 自己"
+    ]
+  },
+  {
+    "name": "dieser",
+    "trans": [
+      "代. 这个"
+    ]
+  },
+  {
+    "name": "jeder",
+    "trans": [
+      "代. 每个"
+    ]
+  },
+  {
+    "name": "nächster",
+    "trans": [
+      "形. 下一个的；最近的"
+    ]
+  },
+  {
+    "name": "letzter",
+    "trans": [
+      "形. 最后的；上一个的"
+    ]
+  },
+  {
+    "name": "anderer",
+    "trans": [
+      "代. 别的，另外的"
+    ]
+  },
+  {
+    "name": "zum Beispiel",
+    "trans": [
+      "短语. 例如"
+    ]
+  }
+]

@@ -19,7 +19,9 @@ import i18n from '@/i18n'
 
 const places = new Map(dictionaries.map(({ id }, place) => [id, place]))
 
-export const books = dictionaries.map(({ id, length }) => ({ id, length, shelf: arrangedTabs[getShelfPosition(id).tab].icon }))
+// The introduction has five groups for English, one for Japanese, and one for all other languages.
+const getGroup = ({ language, icon }) => icon ?? (language === 'ja' ? 'ja' : 'other')
+export const books = dictionaries.map(({ id, length }) => ({ id, length, shelf: getGroup(arrangedTabs[getShelfPosition(id).tab]) }))
 export const getName = (place, language) => {
   i18n.language = language
   return getDictionaryName(dictionaries[place])

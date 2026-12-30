@@ -110,6 +110,8 @@ export const renamedWords: Record<string, Record<string, string>> = {
   },
   Macmillan7000: {
     everthing: 'everything',
+    'true.': 'true',
+    washingmachine: 'washing machine',
   },
   NewGenerationCollegeGerman1: {
     'ab/bauen': 'abbauen',
@@ -1749,6 +1751,9 @@ export const renamedWords: Record<string, Record<string, string>> = {
   Oxford5000: {
     'do 1': 'do',
     'second 1': 'second',
+    'aside-from': 'aside from',
+    'attend-to': 'attend to',
+    'base-on': 'base on',
   },
   'PTE_Advanced_apeuni.json': {
     discreate: 'discrete',
@@ -1878,6 +1883,9 @@ export const renamedWords: Record<string, Record<string, string>> = {
   SoundSfxKey: {
     'dog wild': 'wild dog',
   },
+  TOEFL_ZhangHongYan: {
+    planeroid: 'planetoid',
+  },
   Yilin2: {
     'clear up ': 'clear up',
     devot: 'devote',
@@ -1915,6 +1923,9 @@ export const renamedWords: Record<string, Record<string, string>> = {
   },
   coca_20000: {
     underly: 'underlie',
+  },
+  en2german: {
+    exlosive: 'explosive',
   },
   gaokao3500: {
     'ballpoint = ballpoint pen': 'ballpoint',
@@ -1979,6 +1990,9 @@ export const renamedWords: Record<string, Record<string, string>> = {
     'disjunctive*': 'disjunctive',
     'impostor*': 'impostor',
   },
+  heqiong: {
+    'vigour/': 'vigour',
+  },
   ieltsWang11: {
     'advisor=adviser': 'advisor',
     'evaporation=evapouration': 'evaporation',
@@ -1997,6 +2011,7 @@ export const renamedWords: Record<string, Record<string, string>> = {
     papercutting: 'paper-cutting',
     salution: 'salutation',
     unemloyment: 'unemployment',
+    'o-clock': "o'clock",
   },
   ielts_order: {
     aminoacid: 'amino acid',
@@ -2005,6 +2020,7 @@ export const renamedWords: Record<string, Record<string, string>> = {
     papercutting: 'paper-cutting',
     salution: 'salutation',
     unemloyment: 'unemployment',
+    'o-clock': "o'clock",
   },
   itVocabulary: {
     employe: 'employ',
@@ -2565,6 +2581,7 @@ export const renamedWords: Record<string, Record<string, string>> = {
   },
   nce2: {
     'a ccidentally': 'accidentally',
+    'ex- prefix.(': 'ex-',
   },
   nce3: {
     bargainhunter: 'bargain hunter',
@@ -2638,6 +2655,7 @@ export const renamedWords: Record<string, Record<string, string>> = {
   },
   tingshuokaoshi: {
     'bargain vi': 'bargain',
+    lightening: 'lightning',
     ressing: 'dressing',
   },
   waiyan2: {
@@ -2691,6 +2709,29 @@ export const renamedWords: Record<string, Record<string, string>> = {
   'waiyan6-1': {
     kilomething: 'kilometre',
     'menber state': 'member state',
+    neve: 'never',
+  },
+  'yonsei-korean-1': {
+    싶어하다: '싶어 하다',
+  },
+  'yonsei-korean-2': {
+    '디지털 카메라': '디지털카메라',
+    '운전 면허증': '운전면허증',
+  },
+  'yonsei-korean-3': {
+    '면접 시험': '면접시험',
+    '인스턴트 식품': '인스턴트식품',
+    '자기 소개서': '자기소개서',
+  },
+  'yonsei-korean-4': {
+    마주보다: '마주 보다',
+  },
+  'yonsei-korean-5': {
+    '독거 노인': '독거노인',
+    '주5일 근무제': '주 5일 근무제',
+  },
+  'yonsei-korean-6': {
+    '인사 이동': '인사이동',
   },
   'zhuan-sheng-ben-xue-shi': {
     selter: 'shelter',

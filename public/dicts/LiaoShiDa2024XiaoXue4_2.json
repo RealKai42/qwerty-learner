@@ -1,0 +1,996 @@
+[
+  {
+    "name": "favourite",
+    "trans": [
+      "adj. 最喜欢的"
+    ],
+    "usphone": "ˈfeɪvərɪt",
+    "ukphone": "ˈfeɪvərɪt"
+  },
+  {
+    "name": "festival",
+    "trans": [
+      "n. 节日；（艺术等的）会演"
+    ],
+    "usphone": "ˈfestɪvl",
+    "ukphone": "ˈfestɪvl"
+  },
+  {
+    "name": "Christmas",
+    "trans": [
+      "n. 圣诞节"
+    ],
+    "usphone": "ˈkrɪsməs",
+    "ukphone": "ˈkrɪsməs"
+  },
+  {
+    "name": "party",
+    "trans": [
+      "n. 聚会；派对"
+    ],
+    "usphone": "ˈpɑːrti",
+    "ukphone": "ˈpɑːti"
+  },
+  {
+    "name": "will",
+    "trans": [
+      "v. 将，将要"
+    ],
+    "usphone": "wɪl",
+    "ukphone": "wɪl"
+  },
+  {
+    "name": "tell",
+    "trans": [
+      "v. 告诉；讲述"
+    ],
+    "usphone": "tel",
+    "ukphone": "tel"
+  },
+  {
+    "name": "start",
+    "trans": [
+      "v. 开始",
+      "n. 开始"
+    ],
+    "usphone": "stɑːrt",
+    "ukphone": "stɑːt"
+  },
+  {
+    "name": "visit",
+    "trans": [
+      "v. 参观；拜访；看望",
+      "n. 参观；拜访"
+    ],
+    "usphone": "ˈvɪzɪt",
+    "ukphone": "ˈvɪzɪt"
+  },
+  {
+    "name": "American",
+    "trans": [
+      "adj. 美国的；美洲的",
+      "n. 美国人"
+    ],
+    "usphone": "əˈmerɪkən",
+    "ukphone": "əˈmerɪkən"
+  },
+  {
+    "name": "then",
+    "trans": [
+      "adv. 然后；那么；那时"
+    ],
+    "usphone": "ðen",
+    "ukphone": "ðen"
+  },
+  {
+    "name": "when",
+    "trans": [
+      "adv. 什么时候",
+      "conj. 当……时"
+    ],
+    "usphone": "wen",
+    "ukphone": "wen"
+  },
+  {
+    "name": "near",
+    "trans": [
+      "prep. 在……附近",
+      "adj. 近的"
+    ],
+    "usphone": "nɪr",
+    "ukphone": "nɪə(r)"
+  },
+  {
+    "name": "end",
+    "trans": [
+      "n. 末尾；尽头；结局",
+      "v. 结束，终止"
+    ],
+    "usphone": "end",
+    "ukphone": "end"
+  },
+  {
+    "name": "letter",
+    "trans": [
+      "n. 信；字母"
+    ],
+    "usphone": "ˈletər",
+    "ukphone": "ˈletə(r)"
+  },
+  {
+    "name": "Father Christmas",
+    "trans": [
+      "圣诞老人"
+    ],
+    "usphone": "ˌfɑːðər ˈkrɪsməs",
+    "ukphone": "ˌfɑːðə(r) ˈkrɪsməs"
+  },
+  {
+    "name": "meal",
+    "trans": [
+      "n. 一餐所吃的食物；一餐"
+    ],
+    "usphone": "miːl",
+    "ukphone": "miːl"
+  },
+  {
+    "name": "week",
+    "trans": [
+      "n. 星期；周"
+    ],
+    "usphone": "wiːk",
+    "ukphone": "wiːk"
+  },
+  {
+    "name": "call",
+    "trans": [
+      "v. 打电话；叫作；称呼"
+    ],
+    "usphone": "kɔːl",
+    "ukphone": "kɔːl"
+  },
+  {
+    "name": "plan",
+    "trans": [
+      "n. & v. 计划"
+    ],
+    "usphone": "plæn",
+    "ukphone": "plæn"
+  },
+  {
+    "name": "make a plan",
+    "trans": [
+      "制订计划"
+    ],
+    "usphone": "ˌmeɪk ə ˈplæn",
+    "ukphone": "ˌmeɪk ə ˈplæn"
+  },
+  {
+    "name": "stand",
+    "trans": [
+      "v. 站立"
+    ],
+    "usphone": "stænd",
+    "ukphone": "stænd"
+  },
+  {
+    "name": "in the middle",
+    "trans": [
+      "在中间"
+    ],
+    "usphone": "ɪn ðə ˈmɪdl",
+    "ukphone": "ɪn ðə ˈmɪdl"
+  },
+  {
+    "name": "between",
+    "trans": [
+      "prep. 在（两者）之间",
+      "adv. 在……中间"
+    ],
+    "usphone": "bɪˈtwiːn",
+    "ukphone": "bɪˈtwiːn"
+  },
+  {
+    "name": "cousin",
+    "trans": [
+      "n. 堂（表）兄弟；堂（表）姐妹"
+    ],
+    "usphone": "ˈkʌzn",
+    "ukphone": "ˈkʌzn"
+  },
+  {
+    "name": "candle",
+    "trans": [
+      "n. 蜡烛"
+    ],
+    "usphone": "ˈkændl",
+    "ukphone": "ˈkændl"
+  },
+  {
+    "name": "noodle",
+    "trans": [
+      "n. （常用复数）面条"
+    ],
+    "usphone": "ˈnuːdl",
+    "ukphone": "ˈnuːdl"
+  },
+  {
+    "name": "egg",
+    "trans": [
+      "n. 蛋；鸡蛋"
+    ],
+    "usphone": "eɡ",
+    "ukphone": "eɡ"
+  },
+  {
+    "name": "where",
+    "trans": [
+      "adv. 在哪里；去哪里"
+    ],
+    "usphone": "wer",
+    "ukphone": "weə(r)"
+  },
+  {
+    "name": "wish",
+    "trans": [
+      "n. 愿望；祝愿",
+      "v. 希望；祝愿"
+    ],
+    "usphone": "wɪʃ",
+    "ukphone": "wɪʃ"
+  },
+  {
+    "name": "son",
+    "trans": [
+      "n. 儿子"
+    ],
+    "usphone": "sʌn",
+    "ukphone": "sʌn"
+  },
+  {
+    "name": "cute",
+    "trans": [
+      "adj. 可爱的"
+    ],
+    "usphone": "kjuːt",
+    "ukphone": "kjuːt"
+  },
+  {
+    "name": "grade",
+    "trans": [
+      "n. 年级；等级；成绩"
+    ],
+    "usphone": "ɡreɪd",
+    "ukphone": "ɡreɪd"
+  },
+  {
+    "name": "village",
+    "trans": [
+      "n. 村庄，村子"
+    ],
+    "usphone": "ˈvɪlɪdʒ",
+    "ukphone": "ˈvɪlɪdʒ"
+  },
+  {
+    "name": "come",
+    "trans": [
+      "v. 来"
+    ],
+    "usphone": "kʌm",
+    "ukphone": "kʌm"
+  },
+  {
+    "name": "diet",
+    "trans": [
+      "n. 日常饮食"
+    ],
+    "usphone": "ˈdaɪət",
+    "ukphone": "ˈdaɪət"
+  },
+  {
+    "name": "life",
+    "trans": [
+      "n. 生活；生命"
+    ],
+    "usphone": "laɪf",
+    "ukphone": "laɪf"
+  },
+  {
+    "name": "meat",
+    "trans": [
+      "n. 肉"
+    ],
+    "usphone": "miːt",
+    "ukphone": "miːt"
+  },
+  {
+    "name": "fruit",
+    "trans": [
+      "n. 水果；果实"
+    ],
+    "usphone": "fruːt",
+    "ukphone": "fruːt"
+  },
+  {
+    "name": "vegetable",
+    "trans": [
+      "n. 蔬菜"
+    ],
+    "usphone": "ˈvedʒtəbl",
+    "ukphone": "ˈvedʒtəbl"
+  },
+  {
+    "name": "banana",
+    "trans": [
+      "n. 香蕉"
+    ],
+    "usphone": "bəˈnænə",
+    "ukphone": "bəˈnɑːnə"
+  },
+  {
+    "name": "milk",
+    "trans": [
+      "n. 牛奶；奶"
+    ],
+    "usphone": "mɪlk",
+    "ukphone": "mɪlk"
+  },
+  {
+    "name": "pork",
+    "trans": [
+      "n. 猪肉"
+    ],
+    "usphone": "pɔːrk",
+    "ukphone": "pɔːk"
+  },
+  {
+    "name": "beef",
+    "trans": [
+      "n. 牛肉"
+    ],
+    "usphone": "biːf",
+    "ukphone": "biːf"
+  },
+  {
+    "name": "fish",
+    "trans": [
+      "n. 鱼；鱼肉"
+    ],
+    "usphone": "fɪʃ",
+    "ukphone": "fɪʃ"
+  },
+  {
+    "name": "chicken",
+    "trans": [
+      "n. 鸡；鸡肉"
+    ],
+    "usphone": "ˈtʃɪkɪn",
+    "ukphone": "ˈtʃɪkɪn"
+  },
+  {
+    "name": "dinner",
+    "trans": [
+      "n. 正餐；晚餐"
+    ],
+    "usphone": "ˈdɪnər",
+    "ukphone": "ˈdɪnə(r)"
+  },
+  {
+    "name": "cook",
+    "trans": [
+      "v. 做饭；烹饪",
+      "n. 厨师"
+    ],
+    "usphone": "kʊk",
+    "ukphone": "kʊk"
+  },
+  {
+    "name": "soup",
+    "trans": [
+      "n. 汤"
+    ],
+    "usphone": "suːp",
+    "ukphone": "suːp"
+  },
+  {
+    "name": "cup",
+    "trans": [
+      "n. 杯子；奖杯"
+    ],
+    "usphone": "kʌp",
+    "ukphone": "kʌp"
+  },
+  {
+    "name": "tea",
+    "trans": [
+      "n. 茶；茶叶"
+    ],
+    "usphone": "tiː",
+    "ukphone": "tiː"
+  },
+  {
+    "name": "candy",
+    "trans": [
+      "n. 糖果"
+    ],
+    "usphone": "ˈkændi",
+    "ukphone": "ˈkændi"
+  },
+  {
+    "name": "tooth",
+    "trans": [
+      "n. 牙齿（复数 teeth）"
+    ],
+    "usphone": "tuːθ",
+    "ukphone": "tuːθ"
+  },
+  {
+    "name": "everybody",
+    "trans": [
+      "pron. 每人，人人"
+    ],
+    "usphone": "ˈevribɑːdi",
+    "ukphone": "ˈevribɒdi"
+  },
+  {
+    "name": "police",
+    "trans": [
+      "n. 警察；警方"
+    ],
+    "usphone": "pəˈliːs",
+    "ukphone": "pəˈliːs"
+  },
+  {
+    "name": "officer",
+    "trans": [
+      "n. 官员；军官，警官"
+    ],
+    "usphone": "ˈɑːfɪsər",
+    "ukphone": "ˈɒfɪsə(r)"
+  },
+  {
+    "name": "cool",
+    "trans": [
+      "adj. 很酷的；凉爽的"
+    ],
+    "usphone": "kuːl",
+    "ukphone": "kuːl"
+  },
+  {
+    "name": "worker",
+    "trans": [
+      "n. 工人"
+    ],
+    "usphone": "ˈwɜːrkər",
+    "ukphone": "ˈwɜːkə(r)"
+  },
+  {
+    "name": "build",
+    "trans": [
+      "v. 创建；建造"
+    ],
+    "usphone": "bɪld",
+    "ukphone": "bɪld"
+  },
+  {
+    "name": "man",
+    "trans": [
+      "n. 成年男子；男人"
+    ],
+    "usphone": "mæn",
+    "ukphone": "mæn"
+  },
+  {
+    "name": "farmer",
+    "trans": [
+      "n. 农场主；农民"
+    ],
+    "usphone": "ˈfɑːrmər",
+    "ukphone": "ˈfɑːmə(r)"
+  },
+  {
+    "name": "grow",
+    "trans": [
+      "v. 种植；生长；长大"
+    ],
+    "usphone": "ɡroʊ",
+    "ukphone": "ɡrəʊ"
+  },
+  {
+    "name": "doctor",
+    "trans": [
+      "n. 医生"
+    ],
+    "usphone": "ˈdɑːktər",
+    "ukphone": "ˈdɒktə(r)"
+  },
+  {
+    "name": "nurse",
+    "trans": [
+      "n. 护士"
+    ],
+    "usphone": "nɜːrs",
+    "ukphone": "nɜːs"
+  },
+  {
+    "name": "taxi",
+    "trans": [
+      "n. 出租车"
+    ],
+    "usphone": "ˈtæksi",
+    "ukphone": "ˈtæksi"
+  },
+  {
+    "name": "driver",
+    "trans": [
+      "n. 司机"
+    ],
+    "usphone": "ˈdraɪvər",
+    "ukphone": "ˈdraɪvə(r)"
+  },
+  {
+    "name": "woman",
+    "trans": [
+      "n. 成年女子；妇女"
+    ],
+    "usphone": "ˈwʊmən",
+    "ukphone": "ˈwʊmən"
+  },
+  {
+    "name": "scientist",
+    "trans": [
+      "n. 科学家"
+    ],
+    "usphone": "ˈsaɪəntɪst",
+    "ukphone": "ˈsaɪəntɪst"
+  },
+  {
+    "name": "job",
+    "trans": [
+      "n. 工作；职业；任务"
+    ],
+    "usphone": "dʒɑːb",
+    "ukphone": "dʒɒb"
+  },
+  {
+    "name": "world",
+    "trans": [
+      "n. 世界"
+    ],
+    "usphone": "wɜːrld",
+    "ukphone": "wɜːld"
+  },
+  {
+    "name": "place",
+    "trans": [
+      "n. 地方；场所"
+    ],
+    "usphone": "pleɪs",
+    "ukphone": "pleɪs"
+  },
+  {
+    "name": "future",
+    "trans": [
+      "n. 未来；将来"
+    ],
+    "usphone": "ˈfjuːtʃər",
+    "ukphone": "ˈfjuːtʃə(r)"
+  },
+  {
+    "name": "rise",
+    "trans": [
+      "v. 上升，升高；（河流）发源",
+      "n. 上升，增长"
+    ],
+    "usphone": "raɪz",
+    "ukphone": "raɪz"
+  },
+  {
+    "name": "o'clock",
+    "trans": [
+      "adv. （整点）……点钟"
+    ],
+    "usphone": "əˈklɑːk",
+    "ukphone": "əˈklɒk"
+  },
+  {
+    "name": "Los Angeles",
+    "trans": [
+      "洛杉矶（美国城市）"
+    ],
+    "usphone": "lɔːs ˈændʒələs",
+    "ukphone": "lɒs ˈændʒəliːz"
+  },
+  {
+    "name": "moon",
+    "trans": [
+      "n. 月亮；月球"
+    ],
+    "usphone": "muːn",
+    "ukphone": "muːn"
+  },
+  {
+    "name": "star",
+    "trans": [
+      "n. 星星；明星"
+    ],
+    "usphone": "stɑːr",
+    "ukphone": "stɑː(r)"
+  },
+  {
+    "name": "earth",
+    "trans": [
+      "n. 地球；泥土"
+    ],
+    "usphone": "ɜːrθ",
+    "ukphone": "ɜːθ"
+  },
+  {
+    "name": "night",
+    "trans": [
+      "n. 夜晚；晚上"
+    ],
+    "usphone": "naɪt",
+    "ukphone": "naɪt"
+  },
+  {
+    "name": "move",
+    "trans": [
+      "v. 移动；搬家"
+    ],
+    "usphone": "muːv",
+    "ukphone": "muːv"
+  },
+  {
+    "name": "say",
+    "trans": [
+      "v. 说；讲"
+    ],
+    "usphone": "seɪ",
+    "ukphone": "seɪ"
+  },
+  {
+    "name": "beside",
+    "trans": [
+      "prep. 在……旁边"
+    ],
+    "usphone": "bɪˈsaɪd",
+    "ukphone": "bɪˈsaɪd"
+  },
+  {
+    "name": "east",
+    "trans": [
+      "n. 东方；东面"
+    ],
+    "usphone": "iːst",
+    "ukphone": "iːst"
+  },
+  {
+    "name": "head",
+    "trans": [
+      "n. 头"
+    ],
+    "usphone": "hed",
+    "ukphone": "hed"
+  },
+  {
+    "name": "west",
+    "trans": [
+      "n. 西方；西面"
+    ],
+    "usphone": "west",
+    "ukphone": "west"
+  },
+  {
+    "name": "zoo",
+    "trans": [
+      "n. 动物园"
+    ],
+    "usphone": "zuː",
+    "ukphone": "zuː"
+  },
+  {
+    "name": "animal",
+    "trans": [
+      "n. 动物"
+    ],
+    "usphone": "ˈænɪml",
+    "ukphone": "ˈænɪml"
+  },
+  {
+    "name": "bear",
+    "trans": [
+      "n. 熊"
+    ],
+    "usphone": "ber",
+    "ukphone": "beə(r)"
+  },
+  {
+    "name": "tiger",
+    "trans": [
+      "n. 老虎"
+    ],
+    "usphone": "ˈtaɪɡər",
+    "ukphone": "ˈtaɪɡə(r)"
+  },
+  {
+    "name": "lion",
+    "trans": [
+      "n. 狮子"
+    ],
+    "usphone": "ˈlaɪən",
+    "ukphone": "ˈlaɪən"
+  },
+  {
+    "name": "strong",
+    "trans": [
+      "adj. 强壮的"
+    ],
+    "usphone": "strɔːŋ",
+    "ukphone": "strɒŋ"
+  },
+  {
+    "name": "panda",
+    "trans": [
+      "n. 大熊猫"
+    ],
+    "usphone": "ˈpændə",
+    "ukphone": "ˈpændə"
+  },
+  {
+    "name": "elephant",
+    "trans": [
+      "n. 大象"
+    ],
+    "usphone": "ˈelɪfənt",
+    "ukphone": "ˈelɪfənt"
+  },
+  {
+    "name": "funny",
+    "trans": [
+      "adj. 有趣的；好笑的"
+    ],
+    "usphone": "ˈfʌni",
+    "ukphone": "ˈfʌni"
+  },
+  {
+    "name": "behind",
+    "trans": [
+      "prep. 在……后面"
+    ],
+    "usphone": "bɪˈhaɪnd",
+    "ukphone": "bɪˈhaɪnd"
+  },
+  {
+    "name": "its",
+    "trans": [
+      "adj. 它的"
+    ],
+    "usphone": "ɪts",
+    "ukphone": "ɪts"
+  },
+  {
+    "name": "body",
+    "trans": [
+      "n. 身体"
+    ],
+    "usphone": "ˈbɑːdi",
+    "ukphone": "ˈbɒdi"
+  },
+  {
+    "name": "tail",
+    "trans": [
+      "n. 尾巴"
+    ],
+    "usphone": "teɪl",
+    "ukphone": "teɪl"
+  },
+  {
+    "name": "hill",
+    "trans": [
+      "n. 小山"
+    ],
+    "usphone": "hɪl",
+    "ukphone": "hɪl"
+  },
+  {
+    "name": "arm",
+    "trans": [
+      "n. 手臂；胳膊"
+    ],
+    "usphone": "ɑːrm",
+    "ukphone": "ɑːm"
+  },
+  {
+    "name": "bamboo",
+    "trans": [
+      "n. 竹子"
+    ],
+    "usphone": "ˌbæmˈbuː",
+    "ukphone": "ˌbæmˈbuː"
+  },
+  {
+    "name": "grassland",
+    "trans": [
+      "n. 草原"
+    ],
+    "usphone": "ˈɡræslænd",
+    "ukphone": "ˈɡrɑːslænd"
+  },
+  {
+    "name": "forest",
+    "trans": [
+      "n. 森林"
+    ],
+    "usphone": "ˈfɔːrɪst",
+    "ukphone": "ˈfɒrɪst"
+  },
+  {
+    "name": "Asia",
+    "trans": [
+      "n. 亚洲"
+    ],
+    "usphone": "ˈeɪʒə",
+    "ukphone": "ˈeɪʒə"
+  },
+  {
+    "name": "Africa",
+    "trans": [
+      "n. 非洲"
+    ],
+    "usphone": "ˈæfrɪkə",
+    "ukphone": "ˈæfrɪkə"
+  },
+  {
+    "name": "ear",
+    "trans": [
+      "n. 耳朵"
+    ],
+    "usphone": "ɪr",
+    "ukphone": "ɪə(r)"
+  },
+  {
+    "name": "nose",
+    "trans": [
+      "n. 鼻子"
+    ],
+    "usphone": "noʊz",
+    "ukphone": "nəʊz"
+  },
+  {
+    "name": "cat",
+    "trans": [
+      "n. 猫"
+    ],
+    "usphone": "kæt",
+    "ukphone": "kæt"
+  },
+  {
+    "name": "cow",
+    "trans": [
+      "n. 奶牛；母牛"
+    ],
+    "usphone": "kaʊ",
+    "ukphone": "kaʊ"
+  },
+  {
+    "name": "horse",
+    "trans": [
+      "n. 马"
+    ],
+    "usphone": "hɔːrs",
+    "ukphone": "hɔːs"
+  },
+  {
+    "name": "friend",
+    "trans": [
+      "n. 朋友"
+    ],
+    "usphone": "frend",
+    "ukphone": "frend"
+  },
+  {
+    "name": "Spring Festival",
+    "trans": [
+      "春节"
+    ],
+    "usphone": "ˌsprɪŋ ˈfestɪvl",
+    "ukphone": "ˌsprɪŋ ˈfestɪvl"
+  },
+  {
+    "name": "Chinese New Year",
+    "trans": [
+      "春节，中国新年"
+    ],
+    "usphone": "tʃaɪˌniːz nuː ˈjɪr",
+    "ukphone": "tʃaɪˌniːz njuː ˈjɪə(r)"
+  },
+  {
+    "name": "Lantern Festival",
+    "trans": [
+      "元宵节"
+    ],
+    "usphone": "ˌlæntərn ˈfestɪvl",
+    "ukphone": "ˌlæntn ˈfestɪvl"
+  },
+  {
+    "name": "Tomb-sweeping Day",
+    "trans": [
+      "清明节"
+    ],
+    "usphone": "ˈtuːm swiːpɪŋ deɪ",
+    "ukphone": "ˈtuːm swiːpɪŋ deɪ"
+  },
+  {
+    "name": "Dragon Boat Festival",
+    "trans": [
+      "端午节"
+    ],
+    "usphone": "ˌdræɡən boʊt ˈfestɪvl",
+    "ukphone": "ˌdræɡən bəʊt ˈfestɪvl"
+  },
+  {
+    "name": "Mid-Autumn Festival",
+    "trans": [
+      "中秋节"
+    ],
+    "usphone": "ˌmɪd ˈɔːtəm festɪvl",
+    "ukphone": "ˌmɪd ˈɔːtəm festɪvl"
+  },
+  {
+    "name": "Double Ninth Festival",
+    "trans": [
+      "重阳节"
+    ],
+    "usphone": "ˌdʌbl naɪnθ ˈfestɪvl",
+    "ukphone": "ˌdʌbl naɪnθ ˈfestɪvl"
+  },
+  {
+    "name": "New Year's Day",
+    "trans": [
+      "元旦"
+    ],
+    "usphone": "ˌnuː jɪrz ˈdeɪ",
+    "ukphone": "ˌnjuː jɪəz ˈdeɪ"
+  },
+  {
+    "name": "Women's Day",
+    "trans": [
+      "妇女节"
+    ],
+    "usphone": "ˈwɪmɪnz deɪ",
+    "ukphone": "ˈwɪmɪnz deɪ"
+  },
+  {
+    "name": "Labour Day",
+    "trans": [
+      "劳动节"
+    ],
+    "usphone": "ˌleɪbər ˈdeɪ",
+    "ukphone": "ˌleɪbə(r) ˈdeɪ"
+  },
+  {
+    "name": "Children's Day",
+    "trans": [
+      "儿童节"
+    ],
+    "usphone": "ˌtʃɪldrənz ˈdeɪ",
+    "ukphone": "ˌtʃɪldrənz ˈdeɪ"
+  },
+  {
+    "name": "Teachers' Day",
+    "trans": [
+      "教师节"
+    ],
+    "usphone": "ˈtiːtʃərz deɪ",
+    "ukphone": "ˈtiːtʃəz deɪ"
+  },
+  {
+    "name": "National Day",
+    "trans": [
+      "国庆节"
+    ],
+    "usphone": "ˌnæʃnəl ˈdeɪ",
+    "ukphone": "ˌnæʃnəl ˈdeɪ"
+  }
+]

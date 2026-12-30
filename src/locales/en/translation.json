@@ -1097,6 +1097,10 @@
     "tipUse": "Usage",
     "tatoeba": "From Tatoeba: English by {{author}}, Chinese by {{zhAuthor}} (CC BY 2.0 FR)",
     "tatoebaEdited": "From Tatoeba: English by {{author}}, Chinese by {{zhAuthor}} (CC BY 2.0 FR, modified)",
+    "krdictName": "Basic Korean Dictionary",
+    "krdictNameEdited": "Basic Korean Dictionary, modified",
+    "krdict": "From the Basic Korean Dictionary of the National Institute of Korean Language (CC BY-SA 2.0 KR). The Chinese is translated by AI",
+    "krdictEdited": "From the Basic Korean Dictionary of the National Institute of Korean Language (CC BY-SA 2.0 KR, modified). The Chinese is translated by AI",
     "read": "Read the example aloud",
     "readFailed": "The example cannot be read aloud right now. Check the network, or add an English voice in the system settings."
   },

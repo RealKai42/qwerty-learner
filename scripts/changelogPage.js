@@ -9,7 +9,7 @@ const root = path.join(__dirname, '..')
 const REPOSITORY = 'https://github.com/RealKai42/qwerty-learner'
 const FIRST_DAY = '2021-01-23'
 /** The day this page went online, not that of the first update in it. */
-const PUBLISHED = '2026-12-31'
+const PUBLISHED = '2026-12-30'
 /** The day the site was first online. The donation dialog and the introduction count from it too (PROJECT_START in src/constants). */
 const PROJECT_START = '2021-01-21'
 /** More small changes than this in a month are folded, when the month also has bigger ones. */
