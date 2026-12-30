@@ -105,6 +105,19 @@ test.describe('on a phone', () => {
     expect(right).toBeLessThanOrEqual(568)
   })
 
+  test('on its side, a long phrase beside its own writing is not cut off', async ({ page }) => {
+    await page.setViewportSize({ width: 568, height: 320 })
+    const phrase = { name: 'xozxengxezgye mxumkxendxek byerxengxez', trans: ['给自己机会'], notation: 'өзіңізге мүмкіндік беріңіз' }
+    await openPhone(page, [phrase])
+    const letters = page.getByTestId('phone-word').locator('[data-index]')
+    await expect(letters.first()).toBeVisible()
+    const edges = await letters.evaluateAll((elements) => elements.map((element) => element.getBoundingClientRect().toJSON()))
+    expect(Math.min(...edges.map(({ left }) => left))).toBeGreaterThanOrEqual(0)
+    expect(Math.max(...edges.map(({ right }) => right))).toBeLessThanOrEqual(568)
+    const meaning = page.locator('div').getByText('给自己机会', { exact: true }).and(page.locator('div'))
+    expect(await meaning.evaluate((element) => element.scrollHeight - element.clientHeight)).toBeLessThanOrEqual(1)
+  })
+
   for (const [name, viewport] of [
     ['upright', { width: 320, height: 460 }],
     ['on its side', { width: 667, height: 320 }],

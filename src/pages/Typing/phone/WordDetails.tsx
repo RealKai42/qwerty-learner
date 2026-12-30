@@ -68,7 +68,7 @@ function WordDetails({ word, isDictation, isListening, isTransVisible, scale }: 
     const observer = new ResizeObserver(fit)
     observer.observe(box)
     return () => observer.disconnect()
-  }, [word, example, showExample, isShowExample, translateFont, isDictation, isTransVisible])
+  }, [word, example, showExample, showStandaloneNotes, isShowExample, translateFont, isDictation, isTransVisible])
 
   return (
     <>
