@@ -1,0 +1,2318 @@
+[
+  {
+    "name": "la feria",
+    "trans": [
+      "名. 展销会，交易会；集市"
+    ]
+  },
+  {
+    "name": "el recinto ferial",
+    "trans": [
+      "名. 会展中心，展馆"
+    ]
+  },
+  {
+    "name": "el expositor",
+    "trans": [
+      "名. 参展商（阴性 -a）；展示架"
+    ]
+  },
+  {
+    "name": "el stand",
+    "trans": [
+      "名. 展位，展台（复数 -s）"
+    ]
+  },
+  {
+    "name": "la tarjeta de visita",
+    "trans": [
+      "名. 名片"
+    ]
+  },
+  {
+    "name": "la tarjeta de presentación",
+    "trans": [
+      "名. （拉美）名片"
+    ]
+  },
+  {
+    "name": "el catálogo",
+    "trans": [
+      "名. 产品目录，样本册"
+    ]
+  },
+  {
+    "name": "el producto",
+    "trans": [
+      "名. 产品"
+    ]
+  },
+  {
+    "name": "el folleto",
+    "trans": [
+      "名. 宣传册，小册子"
+    ]
+  },
+  {
+    "name": "el fabricante",
+    "trans": [
+      "名. 制造商，厂家（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "el proveedor",
+    "trans": [
+      "名. 供应商（阴性 -a）"
+    ]
+  },
+  {
+    "name": "el comprador",
+    "trans": [
+      "名. 买家，买方；采购员（阴性 -a）"
+    ]
+  },
+  {
+    "name": "el cliente potencial",
+    "trans": [
+      "名. 潜在客户"
+    ]
+  },
+  {
+    "name": "el cliente",
+    "trans": [
+      "名. 顾客，客户（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "la cartera de clientes",
+    "trans": [
+      "名. 客户群，客户资源"
+    ]
+  },
+  {
+    "name": "captar clientes",
+    "trans": [
+      "短语. 开发客户，拉客户"
+    ]
+  },
+  {
+    "name": "el distribuidor",
+    "trans": [
+      "名. 经销商，分销商（阴性 -a）"
+    ]
+  },
+  {
+    "name": "el mayorista",
+    "trans": [
+      "名. 批发商（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "el minorista",
+    "trans": [
+      "名. 零售商（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "el intermediario",
+    "trans": [
+      "名. 中间商（阴性 -a）"
+    ]
+  },
+  {
+    "name": "el agente comercial",
+    "trans": [
+      "名. 销售代理，业务代表"
+    ]
+  },
+  {
+    "name": "el representante",
+    "trans": [
+      "名. 代表，代理人（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "la rueda de negocios",
+    "trans": [
+      "名. （拉美）商务对接会，洽谈会"
+    ]
+  },
+  {
+    "name": "la demanda",
+    "trans": [
+      "名. 需求；诉讼"
+    ]
+  },
+  {
+    "name": "la competencia",
+    "trans": [
+      "名. 竞争；能力"
+    ]
+  },
+  {
+    "name": "el competidor",
+    "trans": [
+      "名. 竞争对手（阴性 -a）"
+    ]
+  },
+  {
+    "name": "el estudio de mercado",
+    "trans": [
+      "名. 市场调研"
+    ]
+  },
+  {
+    "name": "la cuota de mercado",
+    "trans": [
+      "名. 市场份额"
+    ]
+  },
+  {
+    "name": "el público objetivo",
+    "trans": [
+      "名. 目标客群，目标受众"
+    ]
+  },
+  {
+    "name": "el lanzamiento",
+    "trans": [
+      "名. （产品）上市，推出；发射"
+    ]
+  },
+  {
+    "name": "promocionar",
+    "trans": [
+      "动. 推广，促销"
+    ]
+  },
+  {
+    "name": "la sede",
+    "trans": [
+      "名. 总部，所在地"
+    ]
+  },
+  {
+    "name": "la empresa",
+    "trans": [
+      "名. 企业，公司"
+    ]
+  },
+  {
+    "name": "la casa matriz",
+    "trans": [
+      "名. 母公司，总公司"
+    ]
+  },
+  {
+    "name": "la filial",
+    "trans": [
+      "名. 子公司"
+    ]
+  },
+  {
+    "name": "la sucursal",
+    "trans": [
+      "名. 分公司，分店，分行"
+    ]
+  },
+  {
+    "name": "la multinacional",
+    "trans": [
+      "名. 跨国公司"
+    ]
+  },
+  {
+    "name": "la pyme",
+    "trans": [
+      "名. 中小企业（缩写词）"
+    ]
+  },
+  {
+    "name": "la sociedad anónima",
+    "trans": [
+      "名. 股份有限公司"
+    ]
+  },
+  {
+    "name": "la sociedad limitada",
+    "trans": [
+      "名. 有限责任公司"
+    ]
+  },
+  {
+    "name": "la franquicia",
+    "trans": [
+      "名. 特许经营，加盟店；（保险）免赔额"
+    ]
+  },
+  {
+    "name": "la razón social",
+    "trans": [
+      "名. （公司）注册名称（复数第一个词 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "el socio",
+    "trans": [
+      "名. 合伙人，合作伙伴；会员（阴性 -a）"
+    ]
+  },
+  {
+    "name": "el accionista",
+    "trans": [
+      "名. 股东（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "el departamento",
+    "trans": [
+      "名. 部门，系"
+    ]
+  },
+  {
+    "name": "el departamento de ventas",
+    "trans": [
+      "名. 销售部"
+    ]
+  },
+  {
+    "name": "el departamento de compras",
+    "trans": [
+      "名. 采购部"
+    ]
+  },
+  {
+    "name": "los recursos humanos",
+    "trans": [
+      "名. 人力资源（复数）"
+    ]
+  },
+  {
+    "name": "la atención al cliente",
+    "trans": [
+      "名. 客户服务（复数第一个词 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "el director general",
+    "trans": [
+      "名. 总经理（阴性在第一个词尾加 -a）"
+    ]
+  },
+  {
+    "name": "el gerente",
+    "trans": [
+      "名. 经理（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "el jefe",
+    "trans": [
+      "名. 上司，老板（阴性词尾 -a）"
+    ]
+  },
+  {
+    "name": "el responsable",
+    "trans": [
+      "名. 负责人（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "la junta directiva",
+    "trans": [
+      "名. 董事会，理事会"
+    ]
+  },
+  {
+    "name": "la plantilla",
+    "trans": [
+      "名. 全体员工；模板"
+    ]
+  },
+  {
+    "name": "la fábrica",
+    "trans": [
+      "名. 工厂"
+    ]
+  },
+  {
+    "name": "la capacidad de producción",
+    "trans": [
+      "名. 产能"
+    ]
+  },
+  {
+    "name": "la gama",
+    "trans": [
+      "名. 系列，范围"
+    ]
+  },
+  {
+    "name": "la marca",
+    "trans": [
+      "名. 牌子；标记"
+    ]
+  },
+  {
+    "name": "el modelo",
+    "trans": [
+      "名. 样式，型号；榜样；模特（指人时阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "la ficha técnica",
+    "trans": [
+      "名. 技术参数表，规格表"
+    ]
+  },
+  {
+    "name": "las especificaciones técnicas",
+    "trans": [
+      "名. 技术规格（复数）"
+    ]
+  },
+  {
+    "name": "la materia prima",
+    "trans": [
+      "名. 原材料"
+    ]
+  },
+  {
+    "name": "el acero inoxidable",
+    "trans": [
+      "名. 不锈钢"
+    ]
+  },
+  {
+    "name": "el repuesto",
+    "trans": [
+      "名. 备件，配件"
+    ]
+  },
+  {
+    "name": "la referencia",
+    "trans": [
+      "名. 货号，产品编号；提及；参考"
+    ]
+  },
+  {
+    "name": "el número de serie",
+    "trans": [
+      "名. 序列号"
+    ]
+  },
+  {
+    "name": "el lote",
+    "trans": [
+      "名. 一批（货），批次"
+    ]
+  },
+  {
+    "name": "el código de barras",
+    "trans": [
+      "名. 条形码"
+    ]
+  },
+  {
+    "name": "la etiqueta",
+    "trans": [
+      "名. 标签"
+    ]
+  },
+  {
+    "name": "el manual de instrucciones",
+    "trans": [
+      "名. 说明书"
+    ]
+  },
+  {
+    "name": "el certificado de calidad",
+    "trans": [
+      "名. 质量证书"
+    ]
+  },
+  {
+    "name": "el control de calidad",
+    "trans": [
+      "名. 质量检验，质检"
+    ]
+  },
+  {
+    "name": "el diseño",
+    "trans": [
+      "名. 设计"
+    ]
+  },
+  {
+    "name": "la patente",
+    "trans": [
+      "名. 专利"
+    ]
+  },
+  {
+    "name": "la marca blanca",
+    "trans": [
+      "名. （超市等的）自有品牌"
+    ]
+  },
+  {
+    "name": "a medida",
+    "trans": [
+      "短语. 定做的，按要求做的"
+    ]
+  },
+  {
+    "name": "personalizado",
+    "trans": [
+      "形. 定制的，个性化的"
+    ]
+  },
+  {
+    "name": "resistente",
+    "trans": [
+      "形. 结实的，耐……的（+ a）"
+    ]
+  },
+  {
+    "name": "duradero",
+    "trans": [
+      "形. 耐用的，持久的"
+    ]
+  },
+  {
+    "name": "la vida útil",
+    "trans": [
+      "名. 使用寿命"
+    ]
+  },
+  {
+    "name": "el peso neto",
+    "trans": [
+      "名. 净重"
+    ]
+  },
+  {
+    "name": "el peso bruto",
+    "trans": [
+      "名. 毛重"
+    ]
+  },
+  {
+    "name": "la relación calidad-precio",
+    "trans": [
+      "名. 性价比（复数第一个词 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "la ventaja competitiva",
+    "trans": [
+      "名. 竞争优势"
+    ]
+  },
+  {
+    "name": "solicitar un presupuesto",
+    "trans": [
+      "短语. 要求报价，询价"
+    ]
+  },
+  {
+    "name": "el presupuesto",
+    "trans": [
+      "名. 报价单；预算"
+    ]
+  },
+  {
+    "name": "la cotización",
+    "trans": [
+      "名. （拉美）报价；行情，牌价（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "cotizar",
+    "trans": [
+      "动. （拉美）报价；缴社保（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "la oferta",
+    "trans": [
+      "名. 报价；特价；供应"
+    ]
+  },
+  {
+    "name": "la garantía",
+    "trans": [
+      "名. 保修，保证"
+    ]
+  },
+  {
+    "name": "el precio unitario",
+    "trans": [
+      "名. 单价"
+    ]
+  },
+  {
+    "name": "al por mayor",
+    "trans": [
+      "短语. 批发"
+    ]
+  },
+  {
+    "name": "el descuento por volumen",
+    "trans": [
+      "名. 批量折扣"
+    ]
+  },
+  {
+    "name": "regatear",
+    "trans": [
+      "动. 讨价还价"
+    ]
+  },
+  {
+    "name": "rebajar",
+    "trans": [
+      "动. 降价，减价"
+    ]
+  },
+  {
+    "name": "el pedido mínimo",
+    "trans": [
+      "名. 起订量，最低订购量"
+    ]
+  },
+  {
+    "name": "la muestra",
+    "trans": [
+      "名. 样品；表现"
+    ]
+  },
+  {
+    "name": "el correo electrónico",
+    "trans": [
+      "名. 电子邮件"
+    ]
+  },
+  {
+    "name": "hacer un pedido",
+    "trans": [
+      "短语. 下单，订货"
+    ]
+  },
+  {
+    "name": "el precio",
+    "trans": [
+      "名. 价格"
+    ]
+  },
+  {
+    "name": "la lista de precios",
+    "trans": [
+      "名. 价目表"
+    ]
+  },
+  {
+    "name": "la tarifa",
+    "trans": [
+      "名. 收费标准，价目"
+    ]
+  },
+  {
+    "name": "al por menor",
+    "trans": [
+      "短语. 零售"
+    ]
+  },
+  {
+    "name": "el descuento",
+    "trans": [
+      "名. 折扣"
+    ]
+  },
+  {
+    "name": "el coste",
+    "trans": [
+      "名. 成本，费用（拉美多用词尾 -o）"
+    ]
+  },
+  {
+    "name": "el margen de beneficio",
+    "trans": [
+      "名. 利润率，利润空间"
+    ]
+  },
+  {
+    "name": "competitivo",
+    "trans": [
+      "形. 有竞争力的；竞争激烈的"
+    ]
+  },
+  {
+    "name": "asequible",
+    "trans": [
+      "形. （价格）实惠的，买得起的"
+    ]
+  },
+  {
+    "name": "negociable",
+    "trans": [
+      "形. 可商量的，可议价的"
+    ]
+  },
+  {
+    "name": "la contraoferta",
+    "trans": [
+      "名. 还价，还盘"
+    ]
+  },
+  {
+    "name": "la factura proforma",
+    "trans": [
+      "名. 形式发票"
+    ]
+  },
+  {
+    "name": "el tipo de cambio",
+    "trans": [
+      "名. 汇率"
+    ]
+  },
+  {
+    "name": "la tasa de cambio",
+    "trans": [
+      "名. （拉美）汇率"
+    ]
+  },
+  {
+    "name": "las existencias",
+    "trans": [
+      "名. 库存，现货（复数）"
+    ]
+  },
+  {
+    "name": "en stock",
+    "trans": [
+      "短语. 有现货的"
+    ]
+  },
+  {
+    "name": "la disponibilidad",
+    "trans": [
+      "名. 供货情况；空闲时间"
+    ]
+  },
+  {
+    "name": "aprobar la muestra",
+    "trans": [
+      "短语. 确认样品，样品通过"
+    ]
+  },
+  {
+    "name": "el prototipo",
+    "trans": [
+      "名. 样机，原型"
+    ]
+  },
+  {
+    "name": "el pedido",
+    "trans": [
+      "名. 订单，订货"
+    ]
+  },
+  {
+    "name": "la orden de compra",
+    "trans": [
+      "名. 采购订单"
+    ]
+  },
+  {
+    "name": "el pedido de prueba",
+    "trans": [
+      "名. 试订单"
+    ]
+  },
+  {
+    "name": "tramitar",
+    "trans": [
+      "动. 办理，处理（手续、订单）"
+    ]
+  },
+  {
+    "name": "el plazo de entrega",
+    "trans": [
+      "名. 交货期"
+    ]
+  },
+  {
+    "name": "la fecha de entrega",
+    "trans": [
+      "名. 交货日期"
+    ]
+  },
+  {
+    "name": "anular",
+    "trans": [
+      "动. 取消，作废"
+    ]
+  },
+  {
+    "name": "el contrato",
+    "trans": [
+      "名. 合同"
+    ]
+  },
+  {
+    "name": "redactar",
+    "trans": [
+      "动. 起草，撰写"
+    ]
+  },
+  {
+    "name": "el borrador",
+    "trans": [
+      "名. 草稿，草案；橡皮"
+    ]
+  },
+  {
+    "name": "la cláusula",
+    "trans": [
+      "名. （合同）条款"
+    ]
+  },
+  {
+    "name": "el anexo",
+    "trans": [
+      "名. （合同、文件）附件，附录"
+    ]
+  },
+  {
+    "name": "la letra pequeña",
+    "trans": [
+      "名. （合同里的）小字条款"
+    ]
+  },
+  {
+    "name": "la firma",
+    "trans": [
+      "名. 签名；公司"
+    ]
+  },
+  {
+    "name": "firmar",
+    "trans": [
+      "动. 签字"
+    ]
+  },
+  {
+    "name": "el sello",
+    "trans": [
+      "名. 公章，图章；邮票"
+    ]
+  },
+  {
+    "name": "vigente",
+    "trans": [
+      "形. 现行的，有效的"
+    ]
+  },
+  {
+    "name": "entrar en vigor",
+    "trans": [
+      "短语. 生效"
+    ]
+  },
+  {
+    "name": "prorrogar",
+    "trans": [
+      "动. 延长（期限）（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "incumplir",
+    "trans": [
+      "动. 违反，不履行"
+    ]
+  },
+  {
+    "name": "el incumplimiento",
+    "trans": [
+      "名. 违约，不履行"
+    ]
+  },
+  {
+    "name": "la penalización",
+    "trans": [
+      "名. 违约金，罚金；处罚（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "rescindir",
+    "trans": [
+      "动. 解除（合同）"
+    ]
+  },
+  {
+    "name": "la fuerza mayor",
+    "trans": [
+      "名. 不可抗力"
+    ]
+  },
+  {
+    "name": "el arbitraje",
+    "trans": [
+      "名. 仲裁"
+    ]
+  },
+  {
+    "name": "el acuerdo de confidencialidad",
+    "trans": [
+      "名. 保密协议"
+    ]
+  },
+  {
+    "name": "de mutuo acuerdo",
+    "trans": [
+      "短语. 双方协商一致地"
+    ]
+  },
+  {
+    "name": "la forma de pago",
+    "trans": [
+      "名. 付款方式"
+    ]
+  },
+  {
+    "name": "el pago",
+    "trans": [
+      "名. 付款"
+    ]
+  },
+  {
+    "name": "las condiciones de pago",
+    "trans": [
+      "名. 付款条件（复数）"
+    ]
+  },
+  {
+    "name": "la carta de crédito",
+    "trans": [
+      "名. 信用证"
+    ]
+  },
+  {
+    "name": "la transferencia",
+    "trans": [
+      "名. 转账，汇款"
+    ]
+  },
+  {
+    "name": "el anticipo",
+    "trans": [
+      "名. 预付款；预支工资"
+    ]
+  },
+  {
+    "name": "el pago por adelantado",
+    "trans": [
+      "名. 预付，提前付款"
+    ]
+  },
+  {
+    "name": "el saldo pendiente",
+    "trans": [
+      "名. 尾款，未付余额"
+    ]
+  },
+  {
+    "name": "al contado",
+    "trans": [
+      "短语. 一次付清，用现金"
+    ]
+  },
+  {
+    "name": "pagar a plazos",
+    "trans": [
+      "短语. 分期付款"
+    ]
+  },
+  {
+    "name": "la cuota",
+    "trans": [
+      "名. （分期的）一期付款；会费；份额"
+    ]
+  },
+  {
+    "name": "abonar",
+    "trans": [
+      "动. 支付；施肥"
+    ]
+  },
+  {
+    "name": "la factura",
+    "trans": [
+      "名. 发票，账单"
+    ]
+  },
+  {
+    "name": "facturar",
+    "trans": [
+      "动. 开发票；营业额达到；托运（行李）"
+    ]
+  },
+  {
+    "name": "el vencimiento",
+    "trans": [
+      "名. （付款等）到期，到期日"
+    ]
+  },
+  {
+    "name": "el justificante de pago",
+    "trans": [
+      "名. 付款凭证"
+    ]
+  },
+  {
+    "name": "el comprobante",
+    "trans": [
+      "名. （拉美常用）凭证，收据"
+    ]
+  },
+  {
+    "name": "el recibo",
+    "trans": [
+      "名. 收据；（水电等）账单"
+    ]
+  },
+  {
+    "name": "el beneficiario",
+    "trans": [
+      "名. 收款人，受益人（阴性 -a）"
+    ]
+  },
+  {
+    "name": "la cuenta bancaria",
+    "trans": [
+      "名. 银行账户"
+    ]
+  },
+  {
+    "name": "la comisión",
+    "trans": [
+      "名. 佣金，手续费；委员会（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "la divisa",
+    "trans": [
+      "名. 外币，外汇"
+    ]
+  },
+  {
+    "name": "el cobro",
+    "trans": [
+      "名. 收款，催收"
+    ]
+  },
+  {
+    "name": "moroso",
+    "trans": [
+      "形. 拖欠付款的；名. 欠款人（阴性 -a）"
+    ]
+  },
+  {
+    "name": "el aval",
+    "trans": [
+      "名. 担保，保证"
+    ]
+  },
+  {
+    "name": "contra reembolso",
+    "trans": [
+      "短语. 货到付款"
+    ]
+  },
+  {
+    "name": "el embalaje",
+    "trans": [
+      "名. 包装（运输用）"
+    ]
+  },
+  {
+    "name": "embalar",
+    "trans": [
+      "动. 打包，装箱"
+    ]
+  },
+  {
+    "name": "el envase",
+    "trans": [
+      "名. （直接装产品的）容器，包装"
+    ]
+  },
+  {
+    "name": "la caja de cartón",
+    "trans": [
+      "名. 纸箱"
+    ]
+  },
+  {
+    "name": "el palé",
+    "trans": [
+      "名. 托盘，栈板（复数 -s）"
+    ]
+  },
+  {
+    "name": "la tarima",
+    "trans": [
+      "名. （拉美）托盘，栈板；台子"
+    ]
+  },
+  {
+    "name": "la lista de empaque",
+    "trans": [
+      "名. 装箱单"
+    ]
+  },
+  {
+    "name": "frágil",
+    "trans": [
+      "形. 易碎的；脆弱的"
+    ]
+  },
+  {
+    "name": "la mercancía",
+    "trans": [
+      "名. 货物，商品"
+    ]
+  },
+  {
+    "name": "la mercadería",
+    "trans": [
+      "名. （拉美常用）货物，商品"
+    ]
+  },
+  {
+    "name": "la carga",
+    "trans": [
+      "名. 货物；负担；充电"
+    ]
+  },
+  {
+    "name": "el contenedor",
+    "trans": [
+      "名. 集装箱；大垃圾箱"
+    ]
+  },
+  {
+    "name": "el flete",
+    "trans": [
+      "名. 运费；货运"
+    ]
+  },
+  {
+    "name": "el transporte marítimo",
+    "trans": [
+      "名. 海运"
+    ]
+  },
+  {
+    "name": "estimado",
+    "trans": [
+      "形. （信函开头）尊敬的"
+    ]
+  },
+  {
+    "name": "me dirijo a usted",
+    "trans": [
+      "短语. （信函）谨致函您"
+    ]
+  },
+  {
+    "name": "la entrega",
+    "trans": [
+      "名. 交付，送货；颁发"
+    ]
+  },
+  {
+    "name": "dañado",
+    "trans": [
+      "形. 损坏的，受损的"
+    ]
+  },
+  {
+    "name": "la calidad",
+    "trans": [
+      "名. 质量"
+    ]
+  },
+  {
+    "name": "el defecto",
+    "trans": [
+      "名. 缺陷，毛病"
+    ]
+  },
+  {
+    "name": "adjunto le envío",
+    "trans": [
+      "短语. （信函）随信附上"
+    ]
+  },
+  {
+    "name": "reclamar",
+    "trans": [
+      "动. 投诉；索要，要求"
+    ]
+  },
+  {
+    "name": "el reembolso",
+    "trans": [
+      "名. 退款"
+    ]
+  },
+  {
+    "name": "la propuesta",
+    "trans": [
+      "名. 提议，建议"
+    ]
+  },
+  {
+    "name": "le agradecería",
+    "trans": [
+      "短语. （信函）如蒙……不胜感激（+ que + 虚拟式）"
+    ]
+  },
+  {
+    "name": "lo antes posible",
+    "trans": [
+      "短语. 尽快"
+    ]
+  },
+  {
+    "name": "quedo a la espera",
+    "trans": [
+      "短语. （信函结尾）静候，等待（+ de）"
+    ]
+  },
+  {
+    "name": "un cordial saludo",
+    "trans": [
+      "短语. （信函结尾）此致敬礼，顺颂商祺"
+    ]
+  },
+  {
+    "name": "el flete marítimo",
+    "trans": [
+      "名. 海运费"
+    ]
+  },
+  {
+    "name": "el transporte aéreo",
+    "trans": [
+      "名. 空运"
+    ]
+  },
+  {
+    "name": "el transporte terrestre",
+    "trans": [
+      "名. 陆运"
+    ]
+  },
+  {
+    "name": "el transitario",
+    "trans": [
+      "名. 货运代理（阴性 -a）"
+    ]
+  },
+  {
+    "name": "el agente de carga",
+    "trans": [
+      "名. （拉美）货运代理"
+    ]
+  },
+  {
+    "name": "el conocimiento de embarque",
+    "trans": [
+      "名. 海运提单"
+    ]
+  },
+  {
+    "name": "el transportista",
+    "trans": [
+      "名. 承运人，运输公司；货运司机（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "el embarque",
+    "trans": [
+      "名. 装船，装运；登机"
+    ]
+  },
+  {
+    "name": "embarcar",
+    "trans": [
+      "动. 装船，装运；登机，上船（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "el buque",
+    "trans": [
+      "名. 大船，轮船"
+    ]
+  },
+  {
+    "name": "la naviera",
+    "trans": [
+      "名. 船运公司"
+    ]
+  },
+  {
+    "name": "el puerto",
+    "trans": [
+      "名. 港口"
+    ]
+  },
+  {
+    "name": "el puerto de destino",
+    "trans": [
+      "名. 目的港"
+    ]
+  },
+  {
+    "name": "el muelle",
+    "trans": [
+      "名. 码头，装卸台；弹簧"
+    ]
+  },
+  {
+    "name": "el almacén",
+    "trans": [
+      "名. 仓库；（复数）百货商店"
+    ]
+  },
+  {
+    "name": "la bodega",
+    "trans": [
+      "名. （拉美）仓库；酒窖，酒庄"
+    ]
+  },
+  {
+    "name": "el almacenamiento",
+    "trans": [
+      "名. 仓储，存放"
+    ]
+  },
+  {
+    "name": "cargar",
+    "trans": [
+      "动. 装货；充电（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "descargar",
+    "trans": [
+      "动. 卸货；下载（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "la carretilla elevadora",
+    "trans": [
+      "名. 叉车"
+    ]
+  },
+  {
+    "name": "el montacargas",
+    "trans": [
+      "名. （拉美）叉车；货梯（复数同形）"
+    ]
+  },
+  {
+    "name": "entregar",
+    "trans": [
+      "动. 交货，送交（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "el albarán",
+    "trans": [
+      "名. 送货单（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "el remitente",
+    "trans": [
+      "名. 寄件人，发件人（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "el destinatario",
+    "trans": [
+      "名. 收件人（阴性 -a）"
+    ]
+  },
+  {
+    "name": "el paquete",
+    "trans": [
+      "名. 包裹；包，盒"
+    ]
+  },
+  {
+    "name": "el número de seguimiento",
+    "trans": [
+      "名. 物流单号，追踪号"
+    ]
+  },
+  {
+    "name": "rastrear",
+    "trans": [
+      "动. 追踪，查询（包裹）"
+    ]
+  },
+  {
+    "name": "el retraso",
+    "trans": [
+      "名. 晚点，延误"
+    ]
+  },
+  {
+    "name": "la demora",
+    "trans": [
+      "名. （拉美常用）延误，耽搁"
+    ]
+  },
+  {
+    "name": "la cadena de suministro",
+    "trans": [
+      "名. 供应链"
+    ]
+  },
+  {
+    "name": "la logística",
+    "trans": [
+      "名. 物流"
+    ]
+  },
+  {
+    "name": "puerta a puerta",
+    "trans": [
+      "短语. 门到门"
+    ]
+  },
+  {
+    "name": "la aduana",
+    "trans": [
+      "名. 海关"
+    ]
+  },
+  {
+    "name": "el despacho de aduanas",
+    "trans": [
+      "名. 清关，报关"
+    ]
+  },
+  {
+    "name": "el agente de aduanas",
+    "trans": [
+      "名. 报关员，报关行"
+    ]
+  },
+  {
+    "name": "el trámite",
+    "trans": [
+      "名. 手续"
+    ]
+  },
+  {
+    "name": "importar",
+    "trans": [
+      "动. 进口；要紧，有关系"
+    ]
+  },
+  {
+    "name": "exportar",
+    "trans": [
+      "动. 出口"
+    ]
+  },
+  {
+    "name": "el importador",
+    "trans": [
+      "名. 进口商（阴性 -a）"
+    ]
+  },
+  {
+    "name": "el exportador",
+    "trans": [
+      "名. 出口商（阴性 -a）"
+    ]
+  },
+  {
+    "name": "la importación",
+    "trans": [
+      "名. 进口（贸易）（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "la exportación",
+    "trans": [
+      "名. 出口（贸易）"
+    ]
+  },
+  {
+    "name": "el arancel",
+    "trans": [
+      "名. 关税"
+    ]
+  },
+  {
+    "name": "el certificado de origen",
+    "trans": [
+      "名. 原产地证书"
+    ]
+  },
+  {
+    "name": "la licencia de importación",
+    "trans": [
+      "名. 进口许可证"
+    ]
+  },
+  {
+    "name": "la declaración de aduanas",
+    "trans": [
+      "名. 报关单（复数第一个词 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "el valor declarado",
+    "trans": [
+      "名. 申报价值"
+    ]
+  },
+  {
+    "name": "la inspección",
+    "trans": [
+      "名. 检查，查验（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "retener",
+    "trans": [
+      "动. 扣留；留住（不规则）"
+    ]
+  },
+  {
+    "name": "el impuesto",
+    "trans": [
+      "名. 税"
+    ]
+  },
+  {
+    "name": "el IVA",
+    "trans": [
+      "名. 增值税（缩写）"
+    ]
+  },
+  {
+    "name": "libre de impuestos",
+    "trans": [
+      "短语. 免税的"
+    ]
+  },
+  {
+    "name": "el seguro",
+    "trans": [
+      "名. 保险；形. 安全的；确定的"
+    ]
+  },
+  {
+    "name": "la póliza",
+    "trans": [
+      "名. 保险单"
+    ]
+  },
+  {
+    "name": "la prima",
+    "trans": [
+      "名. 保险费；奖金；表姐妹"
+    ]
+  },
+  {
+    "name": "la aseguradora",
+    "trans": [
+      "名. 保险公司"
+    ]
+  },
+  {
+    "name": "la cobertura",
+    "trans": [
+      "名. 承保范围；（手机）信号"
+    ]
+  },
+  {
+    "name": "a todo riesgo",
+    "trans": [
+      "短语. （保险）全险的"
+    ]
+  },
+  {
+    "name": "la indemnización",
+    "trans": [
+      "名. 赔偿金；遣散费（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "defectuoso",
+    "trans": [
+      "形. 有缺陷的，次品的"
+    ]
+  },
+  {
+    "name": "la reclamación",
+    "trans": [
+      "名. 投诉，索赔（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "el reclamo",
+    "trans": [
+      "名. （拉美）投诉，索赔"
+    ]
+  },
+  {
+    "name": "el servicio posventa",
+    "trans": [
+      "名. 售后服务"
+    ]
+  },
+  {
+    "name": "el servicio técnico",
+    "trans": [
+      "名. 维修服务，技术支持"
+    ]
+  },
+  {
+    "name": "la reparación",
+    "trans": [
+      "名. 修理，维修（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "la devolución",
+    "trans": [
+      "名. 退货，退还（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "solucionar",
+    "trans": [
+      "动. 解决"
+    ]
+  },
+  {
+    "name": "la incidencia",
+    "trans": [
+      "名. （服务中的）问题，故障情况；影响"
+    ]
+  },
+  {
+    "name": "el comercio electrónico",
+    "trans": [
+      "名. 电子商务"
+    ]
+  },
+  {
+    "name": "la tienda en línea",
+    "trans": [
+      "名. 网店"
+    ]
+  },
+  {
+    "name": "la plataforma",
+    "trans": [
+      "名. 平台"
+    ]
+  },
+  {
+    "name": "el carrito",
+    "trans": [
+      "名. 购物车"
+    ]
+  },
+  {
+    "name": "añadir al carrito",
+    "trans": [
+      "短语. 加入购物车"
+    ]
+  },
+  {
+    "name": "finalizar la compra",
+    "trans": [
+      "短语. 结账，完成购买"
+    ]
+  },
+  {
+    "name": "la reseña",
+    "trans": [
+      "名. （买家）评论，评价；书评"
+    ]
+  },
+  {
+    "name": "la valoración",
+    "trans": [
+      "名. 评分，评价；评估（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "el envío",
+    "trans": [
+      "名. 发货，邮寄；寄送的物品"
+    ]
+  },
+  {
+    "name": "el envío gratuito",
+    "trans": [
+      "名. 包邮，免运费"
+    ]
+  },
+  {
+    "name": "el envío exprés",
+    "trans": [
+      "名. 快递，加急配送"
+    ]
+  },
+  {
+    "name": "los gastos de envío",
+    "trans": [
+      "名. 运费，邮费（复数）"
+    ]
+  },
+  {
+    "name": "el código de descuento",
+    "trans": [
+      "名. 折扣码"
+    ]
+  },
+  {
+    "name": "el cupón",
+    "trans": [
+      "名. 优惠券（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "la oferta relámpago",
+    "trans": [
+      "名. 限时抢购，秒杀"
+    ]
+  },
+  {
+    "name": "la liquidación",
+    "trans": [
+      "名. 清仓；结算（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "la pasarela de pago",
+    "trans": [
+      "名. 支付网关，在线支付接口"
+    ]
+  },
+  {
+    "name": "el pago contra entrega",
+    "trans": [
+      "名. （拉美）货到付款"
+    ]
+  },
+  {
+    "name": "el punto de recogida",
+    "trans": [
+      "名. 自提点，取件点"
+    ]
+  },
+  {
+    "name": "el inventario",
+    "trans": [
+      "名. 库存盘点，存货清单；（拉美）库存"
+    ]
+  },
+  {
+    "name": "el buscador",
+    "trans": [
+      "名. 搜索引擎，搜索栏"
+    ]
+  },
+  {
+    "name": "el enlace",
+    "trans": [
+      "名. 链接"
+    ]
+  },
+  {
+    "name": "el consumidor",
+    "trans": [
+      "名. 消费者（阴性 -a）"
+    ]
+  },
+  {
+    "name": "la reunión",
+    "trans": [
+      "名. 会议；聚会"
+    ]
+  },
+  {
+    "name": "convocar",
+    "trans": [
+      "动. 召集，召开（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "el orden del día",
+    "trans": [
+      "名. 会议议程"
+    ]
+  },
+  {
+    "name": "la sala de juntas",
+    "trans": [
+      "名. 会议室"
+    ]
+  },
+  {
+    "name": "la videollamada",
+    "trans": [
+      "名. 视频通话"
+    ]
+  },
+  {
+    "name": "el acta",
+    "trans": [
+      "名. 会议记录；证书（阴性）"
+    ]
+  },
+  {
+    "name": "las pérdidas",
+    "trans": [
+      "名. 亏损；损失（复数）"
+    ]
+  },
+  {
+    "name": "el contador",
+    "trans": [
+      "名. （拉美）会计（阴性 -a）；（水电）表"
+    ]
+  },
+  {
+    "name": "aplazar",
+    "trans": [
+      "动. 推迟，延期（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "posponer",
+    "trans": [
+      "动. （拉美常用）推迟，延后（不规则）"
+    ]
+  },
+  {
+    "name": "confirmar la asistencia",
+    "trans": [
+      "短语. 确认出席"
+    ]
+  },
+  {
+    "name": "de parte de quién",
+    "trans": [
+      "短语. （电话）请问您是哪位"
+    ]
+  },
+  {
+    "name": "dejar un recado",
+    "trans": [
+      "短语. 留口信"
+    ]
+  },
+  {
+    "name": "el buzón de voz",
+    "trans": [
+      "名. 语音信箱（复数第一个词 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "la extensión",
+    "trans": [
+      "名. （电话）分机；面积；延伸（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "el asunto",
+    "trans": [
+      "名. （邮件）主题；事情"
+    ]
+  },
+  {
+    "name": "el archivo adjunto",
+    "trans": [
+      "名. （邮件）附件"
+    ]
+  },
+  {
+    "name": "adjuntar",
+    "trans": [
+      "动. 附上，添加（附件）"
+    ]
+  },
+  {
+    "name": "reenviar",
+    "trans": [
+      "动. 转发；重新发送（现在时 i 变 í）"
+    ]
+  },
+  {
+    "name": "en copia",
+    "trans": [
+      "短语. （邮件）抄送"
+    ]
+  },
+  {
+    "name": "a quien corresponda",
+    "trans": [
+      "短语. （信函开头）敬启者，致有关人士"
+    ]
+  },
+  {
+    "name": "gracias de antemano",
+    "trans": [
+      "短语. 预先致谢"
+    ]
+  },
+  {
+    "name": "quedo a su disposición",
+    "trans": [
+      "短语. （信函结尾）随时为您效劳"
+    ]
+  },
+  {
+    "name": "no dude en contactarnos",
+    "trans": [
+      "短语. 欢迎随时联系我们"
+    ]
+  },
+  {
+    "name": "disculpe las molestias",
+    "trans": [
+      "短语. 抱歉给您带来不便"
+    ]
+  },
+  {
+    "name": "atentamente",
+    "trans": [
+      "副. （信函结尾）谨上，敬上；专心地"
+    ]
+  },
+  {
+    "name": "la negociación",
+    "trans": [
+      "名. 谈判"
+    ]
+  },
+  {
+    "name": "negociar",
+    "trans": [
+      "动. 谈判，洽谈"
+    ]
+  },
+  {
+    "name": "llegar a un acuerdo",
+    "trans": [
+      "短语. 达成协议"
+    ]
+  },
+  {
+    "name": "el acuerdo",
+    "trans": [
+      "名. 协议；同意"
+    ]
+  },
+  {
+    "name": "cerrar un trato",
+    "trans": [
+      "短语. 成交，谈成生意"
+    ]
+  },
+  {
+    "name": "ceder",
+    "trans": [
+      "动. 让步；让"
+    ]
+  },
+  {
+    "name": "estar dispuesto a",
+    "trans": [
+      "短语. 愿意（+ 动词原形）"
+    ]
+  },
+  {
+    "name": "la exclusividad",
+    "trans": [
+      "名. 独家经营权，独家"
+    ]
+  },
+  {
+    "name": "la colaboración",
+    "trans": [
+      "名. 合作"
+    ]
+  },
+  {
+    "name": "a largo plazo",
+    "trans": [
+      "短语. 长期的，从长远看"
+    ]
+  },
+  {
+    "name": "rechazar",
+    "trans": [
+      "动. 拒绝（变位时拼写有变化）"
+    ]
+  },
+  {
+    "name": "la contabilidad",
+    "trans": [
+      "名. 会计，账务"
+    ]
+  },
+  {
+    "name": "el contable",
+    "trans": [
+      "名. 会计（阳性，阴性同形）"
+    ]
+  },
+  {
+    "name": "los ingresos",
+    "trans": [
+      "名. 收入（复数）"
+    ]
+  },
+  {
+    "name": "los gastos",
+    "trans": [
+      "名. 开支，费用（复数）"
+    ]
+  },
+  {
+    "name": "el beneficio neto",
+    "trans": [
+      "名. 净利润"
+    ]
+  },
+  {
+    "name": "la facturación",
+    "trans": [
+      "名. 营业额；开发票；托运行李（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "las ventas",
+    "trans": [
+      "名. 销售额，销量（复数）"
+    ]
+  },
+  {
+    "name": "el estado de cuenta",
+    "trans": [
+      "名. （拉美）对账单，账户明细"
+    ]
+  },
+  {
+    "name": "rentable",
+    "trans": [
+      "形. 盈利的，划算的"
+    ]
+  },
+  {
+    "name": "la rentabilidad",
+    "trans": [
+      "名. 盈利能力，收益率"
+    ]
+  },
+  {
+    "name": "el flujo de caja",
+    "trans": [
+      "名. 现金流"
+    ]
+  },
+  {
+    "name": "la inversión",
+    "trans": [
+      "名. 投资"
+    ]
+  },
+  {
+    "name": "el inversor",
+    "trans": [
+      "名. 投资人（阴性 -a）（拉美多用词尾 -ista）"
+    ]
+  },
+  {
+    "name": "el capital",
+    "trans": [
+      "名. 资本，资金"
+    ]
+  },
+  {
+    "name": "la tasa de interés",
+    "trans": [
+      "名. （拉美）利率"
+    ]
+  },
+  {
+    "name": "el tipo de interés",
+    "trans": [
+      "名. 利率"
+    ]
+  },
+  {
+    "name": "la quiebra",
+    "trans": [
+      "名. 破产，倒闭"
+    ]
+  },
+  {
+    "name": "la auditoría",
+    "trans": [
+      "名. 审计"
+    ]
+  },
+  {
+    "name": "el trimestre",
+    "trans": [
+      "名. 季度；（学校）学期"
+    ]
+  },
+  {
+    "name": "la inflación",
+    "trans": [
+      "名. 通货膨胀（复数 -es，不带重音符号）"
+    ]
+  },
+  {
+    "name": "la oferta de empleo",
+    "trans": [
+      "名. 招聘启事，工作机会"
+    ]
+  },
+  {
+    "name": "la vacante",
+    "trans": [
+      "名. 空缺职位；形. 空缺的"
+    ]
+  },
+  {
+    "name": "el puesto",
+    "trans": [
+      "名. 职位；摊位；名次"
+    ]
+  },
+  {
+    "name": "el candidato",
+    "trans": [
+      "名. 应聘者；候选人（阴性 -a）"
+    ]
+  },
+  {
+    "name": "el currículum",
+    "trans": [
+      "名. 简历（复数 -s）"
+    ]
+  },
+  {
+    "name": "la hoja de vida",
+    "trans": [
+      "名. （拉美）简历"
+    ]
+  },
+  {
+    "name": "la carta de presentación",
+    "trans": [
+      "名. 求职信"
+    ]
+  },
+  {
+    "name": "la entrevista de trabajo",
+    "trans": [
+      "名. 求职面试"
+    ]
+  },
+  {
+    "name": "la experiencia laboral",
+    "trans": [
+      "名. 工作经验"
+    ]
+  },
+  {
+    "name": "contratar",
+    "trans": [
+      "动. 雇用"
+    ]
+  },
+  {
+    "name": "el contrato indefinido",
+    "trans": [
+      "名. 无固定期限合同"
+    ]
+  },
+  {
+    "name": "el contrato temporal",
+    "trans": [
+      "名. 临时合同，短期合同"
+    ]
+  },
+  {
+    "name": "el período de prueba",
+    "trans": [
+      "名. 试用期"
+    ]
+  },
+  {
+    "name": "la jornada completa",
+    "trans": [
+      "名. 全职，全日工作"
+    ]
+  },
+  {
+    "name": "la media jornada",
+    "trans": [
+      "名. 半职，半天工作"
+    ]
+  },
+  {
+    "name": "el turno",
+    "trans": [
+      "名. （上班的）班次；轮到的次序"
+    ]
+  },
+  {
+    "name": "las horas extras",
+    "trans": [
+      "名. 加班（复数）"
+    ]
+  },
+  {
+    "name": "el sueldo",
+    "trans": [
+      "名. 工资"
+    ]
+  },
+  {
+    "name": "bruto",
+    "trans": [
+      "形. 税前的，毛的；粗鲁的"
+    ]
+  },
+  {
+    "name": "neto",
+    "trans": [
+      "形. 税后的，净的"
+    ]
+  },
+  {
+    "name": "la nómina",
+    "trans": [
+      "名. 工资单；在职员工名单"
+    ]
+  },
+  {
+    "name": "el aguinaldo",
+    "trans": [
+      "名. （拉美）年终奖，年底双薪；圣诞赏钱"
+    ]
+  },
+  {
+    "name": "el aumento de sueldo",
+    "trans": [
+      "名. 加薪"
+    ]
+  },
+  {
+    "name": "el ascenso",
+    "trans": [
+      "名. 升职；上升"
+    ]
+  },
+  {
+    "name": "el viaje de negocios",
+    "trans": [
+      "名. 出差，商务旅行"
+    ]
+  },
+  {
+    "name": "las dietas",
+    "trans": [
+      "名. （西班牙）出差补贴；饮食（复数）"
+    ]
+  },
+  {
+    "name": "los viáticos",
+    "trans": [
+      "名. （拉美）出差补贴，差旅费（复数）"
+    ]
+  },
+  {
+    "name": "el teletrabajo",
+    "trans": [
+      "名. 远程办公，居家办公"
+    ]
+  },
+  {
+    "name": "la baja",
+    "trans": [
+      "名. 病假，停职；退出"
+    ]
+  },
+  {
+    "name": "la seguridad social",
+    "trans": [
+      "名. 社会保障，社保"
+    ]
+  },
+  {
+    "name": "el permiso de trabajo",
+    "trans": [
+      "名. 工作许可，工作签证"
+    ]
+  },
+  {
+    "name": "dimitir",
+    "trans": [
+      "动. （多指高层）辞职"
+    ]
+  },
+  {
+    "name": "renunciar",
+    "trans": [
+      "动. 辞职（拉美常用）；放弃（+ a）"
+    ]
+  },
+  {
+    "name": "la renuncia",
+    "trans": [
+      "名. （拉美常用）辞职，辞呈；放弃"
+    ]
+  },
+  {
+    "name": "despedir",
+    "trans": [
+      "动. 解雇，辞退；送别（现在时 e 变 i）"
+    ]
+  },
+  {
+    "name": "el despido",
+    "trans": [
+      "名. 解雇，辞退"
+    ]
+  },
+  {
+    "name": "el finiquito",
+    "trans": [
+      "名. 离职结算款"
+    ]
+  }
+]

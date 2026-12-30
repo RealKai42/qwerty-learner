@@ -1,0 +1,389 @@
+[
+  {
+    "id": "fr-genres-une-nuit-au-musee",
+    "language": "fr",
+    "dict": "french-genders",
+    "from": "un problème",
+    "to": "une radio",
+    "title": "Une nuit au musée",
+    "titleZh": "博物馆一夜",
+    "words": {
+      "un garde": "看守，警卫",
+      "un musée": "博物馆，美术馆",
+      "un château": "城堡，宫殿（复数加 -x）",
+      "une nuit": "夜，夜晚",
+      "un uniforme": "制服，校服",
+      "une clé": "钥匙；关键",
+      "une radio": "广播，收音机；X 光片",
+      "une orange": "橙子",
+      "un orage": "雷雨",
+      "une horloge": "时钟，大钟",
+      "un moment": "一会儿；时刻（这组 -ment 结尾）",
+      "une ombre": "影子；阴凉处",
+      "un escalier": "楼梯",
+      "une main": "手",
+      "une réaction": "反应",
+      "un squelette": "骨骼，骨架",
+      "un cœur": "心，心脏；中心",
+      "une décision": "决定",
+      "un drapeau": "旗，旗帜（复数加 -x）",
+      "un rideau": "窗帘；幕布（复数加 -x）",
+      "un aspirateur": "吸尘器",
+      "un tour": "（一）圈；散步，兜风；轮次",
+      "une absence": "缺席，不在",
+      "un salaire": "工资，薪水"
+    },
+    "text": [
+      [
+        {
+          "en": "Simon était le nouveau garde d'un petit musée, dans un vieux château.",
+          "zh": "西蒙是一家小博物馆新来的看守，博物馆在一座古老的城堡里。"
+        },
+        {
+          "en": "Pour sa première nuit, il portait un uniforme neuf.",
+          "zh": "第一个夜晚，他穿着崭新的制服。"
+        },
+        {
+          "en": "Il avait une grosse clé, une vieille radio et une orange bien mûre.",
+          "zh": "他有一把大钥匙、一台旧收音机和一个熟透的橙子。"
+        },
+        {
+          "en": "Dehors, un violent orage a éclaté, et la vieille horloge a sonné minuit.",
+          "zh": "外面下起了猛烈的雷雨，那座老钟敲响了午夜十二点。"
+        }
+      ],
+      [
+        {
+          "en": "À ce moment précis, une ombre blanche est passée devant le grand escalier.",
+          "zh": "就在这一刻，一个白色的影子从大楼梯前经过。"
+        },
+        {
+          "en": "\"Qui est là ?\" a crié Simon, la main tremblante.",
+          "zh": "“谁在那儿？”西蒙喊道，手直发抖。"
+        },
+        {
+          "en": "Il n'y a eu aucune réaction.",
+          "zh": "没有任何反应。"
+        },
+        {
+          "en": "L'ombre avançait lentement vers un squelette géant de dinosaure.",
+          "zh": "影子慢慢地朝一具巨大的恐龙骨架移动。"
+        }
+      ],
+      [
+        {
+          "en": "Le cœur battant, Simon a pris une décision courageuse.",
+          "zh": "西蒙心怦怦直跳，做出了一个勇敢的决定。"
+        },
+        {
+          "en": "Avec un vieux drapeau, il a touché le fantôme.",
+          "zh": "他用一面旧旗子碰了碰那个幽灵。"
+        },
+        {
+          "en": "Sous un long rideau blanc, il a trouvé un petit aspirateur automatique.",
+          "zh": "在一块长长的白窗帘下面，他发现了一台小小的自动吸尘器。"
+        },
+        {
+          "en": "La machine faisait son tour habituel.",
+          "zh": "这台机器正照常转它的圈。"
+        }
+      ],
+      [
+        {
+          "en": "Le lendemain, la directrice a beaucoup ri.",
+          "zh": "第二天，馆长笑了好久。"
+        },
+        {
+          "en": "\"Gaston est notre meilleur employé de nuit\", a-t-elle dit.",
+          "zh": "“加斯东是我们最好的夜班员工。”她说。"
+        },
+        {
+          "en": "\"Il n'a pas eu une seule absence, et il ne demande aucun salaire !\"",
+          "zh": "“他一次也没缺过勤，还一分工资都不要！”"
+        }
+      ]
+    ],
+    "forms": {
+      "garde": "un garde",
+      "musée": "un musée",
+      "château": "un château",
+      "nuit": "une nuit",
+      "uniforme": "un uniforme",
+      "clé": "une clé",
+      "radio": "une radio",
+      "orange": "une orange",
+      "orage": "un orage",
+      "horloge": "une horloge",
+      "moment": "un moment",
+      "ombre": "une ombre",
+      "escalier": "un escalier",
+      "main": "une main",
+      "réaction": "une réaction",
+      "squelette": "un squelette",
+      "cœur": "un cœur",
+      "décision": "une décision",
+      "drapeau": "un drapeau",
+      "rideau": "un rideau",
+      "aspirateur": "un aspirateur",
+      "tour": "un tour",
+      "absence": "une absence",
+      "salaire": "un salaire"
+    }
+  },
+  {
+    "id": "fr-genres-un-cadeau-enorme",
+    "language": "fr",
+    "dict": "french-genders",
+    "from": "une forêt",
+    "to": "une personne",
+    "title": "Un cadeau énorme",
+    "titleZh": "一份巨大的礼物",
+    "words": {
+      "un mariage": "婚礼；婚姻",
+      "un cadeau": "礼物（复数加 -x）",
+      "un vase": "花瓶",
+      "un oiseau": "鸟（复数加 -x）",
+      "une fleur": "花",
+      "une peur": "害怕，恐惧",
+      "une armoire": "衣柜，大柜子",
+      "un manteau": "大衣，外套（复数加 -x）",
+      "un soir": "傍晚，晚上（这组 -oir 结尾）",
+      "un message": "消息，留言，短信",
+      "une minute": "分钟",
+      "un bureau": "办公室；书桌（复数加 -x；这组 -eau 结尾，有例外）",
+      "un tableau": "画；黑板；表格（复数加 -x）",
+      "une rose": "玫瑰",
+      "un gâteau": "蛋糕，糕点（复数加 -x）",
+      "un chapeau": "帽子（有边的）（复数加 -x）",
+      "un parapluie": "雨伞",
+      "le silence": "寂静，沉默",
+      "une horreur": "极难看或糟糕的东西；恐怖，厌恶",
+      "une idée": "主意，想法（这组 -ée 结尾，有例外）",
+      "une voix": "（人的）声音，嗓音；选票",
+      "un miroir": "镜子",
+      "une erreur": "错误，差错",
+      "une cour": "院子；宫廷；法院",
+      "une souris": "老鼠；鼠标"
+    },
+    "text": [
+      [
+        {
+          "en": "Pour leur mariage, Léa et Karim ont reçu un gros cadeau de tante Suzanne.",
+          "zh": "莱娅和卡里姆结婚时，收到了苏珊姑妈送的一份大礼。"
+        },
+        {
+          "en": "C'était un vase énorme, avec un oiseau doré et une fleur violette.",
+          "zh": "那是一个巨大的花瓶，上面有一只金色的鸟和一朵紫色的花。"
+        },
+        {
+          "en": "\"Cet oiseau me fait une peur terrible\", a dit Karim.",
+          "zh": "“这只鸟把我吓得要命。”卡里姆说。"
+        },
+        {
+          "en": "Ils ont caché le vase dans la grande armoire, derrière un vieux manteau.",
+          "zh": "他们把花瓶藏进大衣柜里，放在一件旧大衣后面。"
+        }
+      ],
+      [
+        {
+          "en": "Un soir, Suzanne a envoyé un court message : \"J'arrive dans une petite minute !\"",
+          "zh": "一天晚上，苏珊发来一条短消息：“我一分钟就到！”"
+        },
+        {
+          "en": "Karim a posé le vase sur le bureau noir, sous un joli tableau.",
+          "zh": "卡里姆把花瓶放到黑色书桌上，在一幅漂亮的画下面。"
+        },
+        {
+          "en": "Léa y a mis une rose blanche et a sorti un bon gâteau.",
+          "zh": "莱娅往里面插了一枝白玫瑰，又拿出一个好吃的蛋糕。"
+        }
+      ],
+      [
+        {
+          "en": "Suzanne est entrée avec un grand chapeau et un parapluie mouillé.",
+          "zh": "苏珊进来了，戴着一顶大帽子，拿着一把湿漉漉的雨伞。"
+        },
+        {
+          "en": "Elle a regardé le vase dans un long silence.",
+          "zh": "她看着花瓶，沉默了很久。"
+        },
+        {
+          "en": "\"Quelle horreur ! Qui a eu cette drôle d'idée ?\"",
+          "zh": "“真难看！谁出的这个怪主意？”"
+        },
+        {
+          "en": "\"C'est ton cadeau\", a répondu Léa d'une petite voix.",
+          "zh": "“这是你送的礼物。”莱娅小声回答。"
+        },
+        {
+          "en": "\"J'avais choisi un beau miroir ! Le magasin a fait une grosse erreur.\"",
+          "zh": "“我选的是一面漂亮的镜子！是商店弄错了，错得离谱。”"
+        }
+      ],
+      [
+        {
+          "en": "Depuis, le vase est dans la cour, et une souris grise y habite.",
+          "zh": "从那以后，花瓶就放在院子里，一只灰老鼠住在里面。"
+        }
+      ]
+    ],
+    "forms": {
+      "mariage": "un mariage",
+      "cadeau": "un cadeau",
+      "vase": "un vase",
+      "oiseau": "un oiseau",
+      "fleur": "une fleur",
+      "peur": "une peur",
+      "armoire": "une armoire",
+      "manteau": "un manteau",
+      "soir": "un soir",
+      "message": "un message",
+      "minute": "une minute",
+      "bureau": "un bureau",
+      "tableau": "un tableau",
+      "rose": "une rose",
+      "gâteau": "un gâteau",
+      "chapeau": "un chapeau",
+      "parapluie": "un parapluie",
+      "silence": "le silence",
+      "horreur": "une horreur",
+      "d'idée": "une idée",
+      "voix": "une voix",
+      "miroir": "un miroir",
+      "erreur": "une erreur",
+      "cour": "une cour",
+      "souris": "une souris"
+    }
+  },
+  {
+    "id": "fr-genres-la-chevre-de-l-ile",
+    "language": "fr",
+    "dict": "french-genders",
+    "from": "une minute",
+    "to": "un mémoire",
+    "title": "La chèvre de l'île",
+    "titleZh": "岛上的山羊",
+    "words": {
+      "un été": "夏天",
+      "la poste": "邮局；邮政",
+      "une île": "岛",
+      "une journée": "一天，白天",
+      "une enveloppe": "信封",
+      "un bout": "末端，尽头；一小块",
+      "un village": "村庄",
+      "une moto": "摩托车",
+      "la mer": "海，大海",
+      "un nuage": "云",
+      "une chèvre": "山羊",
+      "un obstacle": "障碍，阻碍",
+      "une méthode": "方法；教材",
+      "une chanson": "歌曲",
+      "un morceau": "（一）块，片；（音乐）曲子（复数加 -x）",
+      "un visage": "脸，面孔",
+      "un bonheur": "幸福；幸运的事",
+      "un animal": "动物（复数词尾 -aux）",
+      "un génie": "天才；天赋",
+      "un fromage": "奶酪",
+      "une livre": "半公斤，一斤；英镑",
+      "le miel": "蜂蜜",
+      "le lait": "牛奶，奶",
+      "un geste": "手势，动作"
+    },
+    "text": [
+      [
+        {
+          "en": "Un été, Zoé a travaillé à la poste d'une petite île.",
+          "zh": "有一年夏天，佐伊在一座小岛的邮局工作。"
+        },
+        {
+          "en": "Pour sa première journée, elle avait une seule enveloppe blanche à livrer.",
+          "zh": "第一天，她只有一个白色信封要送。"
+        },
+        {
+          "en": "Monsieur Le Goff habitait au bout du village.",
+          "zh": "勒戈夫先生住在村子的尽头。"
+        },
+        {
+          "en": "Zoé est partie sur une vieille moto rouge.",
+          "zh": "佐伊骑着一辆红色的旧摩托车出发了。"
+        }
+      ],
+      [
+        {
+          "en": "La mer était calme, et il n'y avait aucun nuage.",
+          "zh": "大海很平静，一朵云也没有。"
+        },
+        {
+          "en": "Mais une grosse chèvre noire dormait au milieu du chemin.",
+          "zh": "可是一只大黑山羊正睡在路中间。"
+        },
+        {
+          "en": "Devant cet obstacle imprévu, elle a choisi une méthode douce : une petite chanson.",
+          "zh": "面对这个意外的障碍，她选了一个温和的办法：唱一首小曲。"
+        },
+        {
+          "en": "La chèvre a écouté, puis elle a mangé la lettre.",
+          "zh": "山羊听了听，然后把信吃了。"
+        },
+        {
+          "en": "Il restait un petit morceau de papier.",
+          "zh": "只剩下一小块纸。"
+        }
+      ],
+      [
+        {
+          "en": "Le visage tout rouge, Zoé a tout raconté à monsieur Le Goff.",
+          "zh": "佐伊满脸通红，把一切都告诉了勒戈夫先生。"
+        },
+        {
+          "en": "Il a regardé le papier et a souri : \"C'était une facture !\"",
+          "zh": "他看了看那张纸，笑了：“这原来是一张账单！”"
+        },
+        {
+          "en": "\"Quel grand bonheur ! Cet animal est un petit génie !\"",
+          "zh": "“真是太幸福了！这只动物是个小天才！”"
+        }
+      ],
+      [
+        {
+          "en": "Il lui a offert un fromage rond et une livre de bon miel.",
+          "zh": "他送给她一块圆奶酪和一斤好蜂蜜。"
+        },
+        {
+          "en": "\"Le lait vient de ma chèvre\", a-t-il ajouté avec un petit geste fier.",
+          "zh": "“奶是我家山羊产的。”他得意地比了个小手势，补充道。"
+        },
+        {
+          "en": "\"Vous la connaissez déjà.\"",
+          "zh": "“您已经认识它了。”"
+        }
+      ]
+    ],
+    "forms": {
+      "été": "un été",
+      "poste": "la poste",
+      "île": "une île",
+      "journée": "une journée",
+      "enveloppe": "une enveloppe",
+      "bout": "un bout",
+      "village": "un village",
+      "moto": "une moto",
+      "mer": "la mer",
+      "nuage": "un nuage",
+      "chèvre": "une chèvre",
+      "obstacle": "un obstacle",
+      "méthode": "une méthode",
+      "chanson": "une chanson",
+      "morceau": "un morceau",
+      "visage": "un visage",
+      "bonheur": "un bonheur",
+      "animal": "un animal",
+      "génie": "un génie",
+      "fromage": "un fromage",
+      "livre": "une livre",
+      "miel": "le miel",
+      "lait": "le lait",
+      "geste": "un geste"
+    }
+  }
+]

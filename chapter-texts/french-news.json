@@ -1,0 +1,396 @@
+[
+  {
+    "id": "fr-actualite-une-voix-de-moins",
+    "language": "fr",
+    "dict": "french-news",
+    "from": "l'actualité",
+    "to": "la transition énergétique",
+    "title": "Une voix de moins",
+    "titleZh": "少了一票",
+    "words": {
+      "élire": "选举，选出（不规则）",
+      "le maire": "市长，镇长",
+      "le mandat": "任期；授权；汇票",
+      "le scrutin": "投票，选举",
+      "le candidat": "候选人；应试者（阴性 -e）",
+      "la campagne électorale": "竞选活动",
+      "l'environnement": "环境（阳性）",
+      "le panneau solaire": "太阳能板（复数时第一个词加 -x，第二个加 -s）",
+      "l'éolienne": "风力发电机（阴性）",
+      "le sondage": "民意调查",
+      "la tendance": "趋势；倾向",
+      "le taux de participation": "投票率；参与率",
+      "l'électeur": "选民（阳性；阴性词尾 -trice）",
+      "l'urne": "投票箱（阴性）",
+      "la politique": "政治；政策；政治的",
+      "le chiffre": "数字",
+      "la voix": "选票；声音（复数同形）",
+      "le bureau de vote": "投票站",
+      "voter": "投票；表决通过",
+      "la défaite": "失败，战败",
+      "déclarer": "宣布，声明；申报",
+      "le discours": "演讲，讲话（复数同形）",
+      "l'élu": "民选代表，当选者（阳性；阴性 -e）",
+      "la transition énergétique": "能源转型"
+    },
+    "text": [
+      [
+        {
+          "en": "Dimanche, les habitants de Port-Lanvic ont élu leur maire pour un mandat de six ans.",
+          "zh": "星期天，朗维克港的居民选出了镇长，任期六年。"
+        },
+        {
+          "en": "Le scrutin opposait deux candidats : Solène Kerdal, pharmacienne, et Marc Tanguy, pêcheur.",
+          "zh": "这次选举在两名候选人之间展开：药剂师索莱娜·凯尔达尔和渔民马克·唐吉。"
+        },
+        {
+          "en": "Pendant la campagne électorale, ils ont surtout parlé d'environnement.",
+          "zh": "竞选期间，他们谈得最多的是环境。"
+        },
+        {
+          "en": "Elle défendait les panneaux solaires, lui une éolienne près du phare.",
+          "zh": "她主张装太阳能板，他主张在灯塔旁边建一台风力发电机。"
+        }
+      ],
+      [
+        {
+          "en": "Le dernier sondage ne montrait aucune tendance claire.",
+          "zh": "最后一次民意调查没有显示出明显的趋势。"
+        },
+        {
+          "en": "À midi, sous la pluie, le taux de participation était très faible.",
+          "zh": "中午下着雨，投票率很低。"
+        },
+        {
+          "en": "Marc Tanguy a alors conduit des électeurs aux urnes dans son minibus.",
+          "zh": "于是马克·唐吉开着自己的小巴，送选民去投票。"
+        },
+        {
+          "en": "Il a fait douze voyages, sans jamais parler de politique.",
+          "zh": "他跑了十二趟，从没谈过政治。"
+        }
+      ],
+      [
+        {
+          "en": "Le soir, les chiffres sont tombés : Solène Kerdal gagnait d'une seule voix.",
+          "zh": "晚上，数字出来了：索莱娜·凯尔达尔只多一票获胜。"
+        },
+        {
+          "en": "Or, à son dernier retour, le pêcheur avait trouvé le bureau de vote fermé.",
+          "zh": "而渔民最后一趟回来时，投票站已经关门了。"
+        },
+        {
+          "en": "Il n'avait donc pas pu voter.",
+          "zh": "所以他自己没能投票。"
+        }
+      ],
+      [
+        {
+          "en": "\"C'est ma plus belle défaite\", a-t-il déclaré.",
+          "zh": "“这是我输得最漂亮的一次。”他说。"
+        },
+        {
+          "en": "Dans son discours, l'élue lui a confié la transition énergétique du port.",
+          "zh": "当选者在讲话中，把港口的能源转型交给他负责。"
+        },
+        {
+          "en": "Il a accepté, et votera désormais le matin.",
+          "zh": "他答应了，而且以后会一早就去投票。"
+        }
+      ]
+    ],
+    "forms": {
+      "élu": "élire",
+      "maire": "le maire",
+      "mandat": "le mandat",
+      "scrutin": "le scrutin",
+      "candidats": "le candidat",
+      "campagne": "la campagne électorale",
+      "électorale": "la campagne électorale",
+      "d'environnement": "l'environnement",
+      "panneaux": "le panneau solaire",
+      "solaires": "le panneau solaire",
+      "éolienne": "l'éolienne",
+      "sondage": "le sondage",
+      "tendance": "la tendance",
+      "taux": "le taux de participation",
+      "participation": "le taux de participation",
+      "électeurs": "l'électeur",
+      "urnes": "l'urne",
+      "politique": "la politique",
+      "chiffres": "le chiffre",
+      "voix": "la voix",
+      "bureau": "le bureau de vote",
+      "vote": "le bureau de vote",
+      "voter": "voter",
+      "défaite": "la défaite",
+      "déclaré": "déclarer",
+      "discours": "le discours",
+      "l'élue": "l'élu",
+      "transition": "la transition énergétique",
+      "énergétique": "la transition énergétique"
+    }
+  },
+  {
+    "id": "fr-actualite-greve-des-bus-a-saint-orvin",
+    "language": "fr",
+    "dict": "french-news",
+    "from": "le procureur",
+    "to": "l'accord",
+    "title": "Grève des bus à Saint-Orvin",
+    "titleZh": "圣奥尔万公交罢工",
+    "words": {
+      "le conducteur": "司机，驾驶员（阴性词尾 -trice）",
+      "faire grève": "罢工（不规则）",
+      "le syndicat": "工会",
+      "le préavis de grève": "罢工预告",
+      "le mouvement social": "社会运动，工潮（复数时形容词词尾 -aux）",
+      "perturber": "扰乱，干扰",
+      "le manifestant": "游行者，示威者（阴性 -e）",
+      "défiler": "列队行进，游行",
+      "la banderole": "横幅",
+      "le slogan": "口号，标语",
+      "la revendication": "（权利方面的）要求，诉求",
+      "le gréviste": "罢工者（阳性，阴性同形）",
+      "témoigner": "作证，讲述亲身经历",
+      "le communiqué": "公报，声明",
+      "négocier": "谈判，商议",
+      "la négociation": "谈判，协商",
+      "selon une source": "据一位消息人士（说）",
+      "le compromis": "妥协，折中方案（复数同形）",
+      "le salarié": "（领工资的）员工（阴性 -e）",
+      "l'accord": "协议；同意（阳性）",
+      "la majorité": "（议会）多数派；大多数；成年",
+      "le porte-parole": "发言人（阳性，阴性同形；复数同形）",
+      "annoncer": "宣布；预告（变位时拼写有变化）",
+      "la reprise": "复苏；恢复；重播"
+    },
+    "text": [
+      [
+        {
+          "en": "À Saint-Orvin, les conducteurs de bus font grève depuis lundi.",
+          "zh": "圣奥尔万的公交车司机从星期一起罢工。"
+        },
+        {
+          "en": "Leur syndicat avait déposé un préavis de grève la semaine dernière.",
+          "zh": "他们的工会上星期就提交了罢工预告。"
+        },
+        {
+          "en": "Ce mouvement social perturbe la ville : seul un bus sur cinq circule.",
+          "zh": "这次工潮影响了全城：五辆公交车里只有一辆在运行。"
+        }
+      ],
+      [
+        {
+          "en": "Mardi, deux cents manifestants ont défilé derrière une banderole.",
+          "zh": "星期二，两百名示威者跟在一条横幅后面游行。"
+        },
+        {
+          "en": "Leur slogan était simple : \"Moins de retard, plus de pauses !\"",
+          "zh": "他们的口号很简单：“少一点晚点，多一点休息！”"
+        },
+        {
+          "en": "La principale revendication des grévistes concerne les pauses, trop courtes le soir.",
+          "zh": "罢工者的主要诉求是休息时间，晚上的休息太短了。"
+        },
+        {
+          "en": "\"Je les soutiens, mais je marche beaucoup\", témoigne Odile, infirmière.",
+          "zh": "“我支持他们，不过我得走很多路。”护士奥迪勒讲述道。"
+        }
+      ],
+      [
+        {
+          "en": "Dans un bref communiqué, la direction s'est dite prête à négocier.",
+          "zh": "管理层发表简短声明，表示愿意谈判。"
+        },
+        {
+          "en": "La négociation de mercredi a pourtant commencé avec deux heures de retard.",
+          "zh": "然而，星期三的谈判晚了两个小时才开始。"
+        },
+        {
+          "en": "Selon une source interne, le directeur, dont la voiture était en panne, attendait le bus.",
+          "zh": "据一位内部人士说，经理的车坏了，他当时在等公交车。"
+        }
+      ],
+      [
+        {
+          "en": "Arrivé à pied, il a vite accepté un compromis.",
+          "zh": "他走路赶到后，很快接受了一个折中方案。"
+        },
+        {
+          "en": "Les salariés ont approuvé l'accord à une large majorité.",
+          "zh": "员工们以大多数票同意了这份协议。"
+        },
+        {
+          "en": "Le porte-parole du syndicat annonce la reprise du service pour jeudi.",
+          "zh": "工会发言人宣布，公交将在星期四恢复运行。"
+        },
+        {
+          "en": "Le directeur, lui, s'est acheté un vélo.",
+          "zh": "至于经理，他给自己买了一辆自行车。"
+        }
+      ]
+    ],
+    "forms": {
+      "conducteurs": "le conducteur",
+      "font": "faire grève",
+      "syndicat": "le syndicat",
+      "préavis": "le préavis de grève",
+      "mouvement": "le mouvement social",
+      "social": "le mouvement social",
+      "perturbe": "perturber",
+      "manifestants": "le manifestant",
+      "défilé": "défiler",
+      "banderole": "la banderole",
+      "slogan": "le slogan",
+      "revendication": "la revendication",
+      "grévistes": "le gréviste",
+      "témoigne": "témoigner",
+      "communiqué": "le communiqué",
+      "négocier": "négocier",
+      "négociation": "la négociation",
+      "selon": "selon une source",
+      "source": "selon une source",
+      "compromis": "le compromis",
+      "salariés": "le salarié",
+      "l'accord": "l'accord",
+      "majorité": "la majorité",
+      "porte-parole": "le porte-parole",
+      "annonce": "annoncer",
+      "reprise": "la reprise"
+    }
+  },
+  {
+    "id": "fr-actualite-une-vache-a-la-mairie",
+    "language": "fr",
+    "dict": "french-news",
+    "from": "la vaccination",
+    "to": "par habitant",
+    "title": "Une vache à la mairie",
+    "titleZh": "镇政府里的一头奶牛",
+    "words": {
+      "la tempête": "暴风雨，风暴",
+      "l'inondation": "水灾，洪水（阴性）",
+      "l'alerte": "警报（阴性）",
+      "le pompier": "消防员（阴性词尾 -ère）",
+      "évacuer": "疏散，撤离",
+      "le glissement de terrain": "山体滑坡",
+      "les secours": "救援人员，救援队（阳性复数）",
+      "le bilan": "伤亡统计，（损失）总数；总结",
+      "le blessé": "伤者（阴性 -e）",
+      "le disparu": "失踪者（阴性 -e）",
+      "les dégâts": "损失，破坏（阳性复数）",
+      "estimer": "估计；认为；敬重",
+      "le sinistré": "灾民，受灾者（阴性 -e）",
+      "le sauveteur": "救援人员，救生员（阴性词尾 -se）",
+      "être indemne": "安然无恙，没有受伤（不规则）",
+      "déclarer": "宣布，声明；申报",
+      "le maire": "市长，镇长",
+      "la conférence de presse": "记者招待会",
+      "le gros titre": "（报纸的）大标题，头条标题",
+      "le quotidien": "日报；日常生活",
+      "les réseaux sociaux": "社交网络（阳性复数）",
+      "la vigilance": "警惕，警戒",
+      "d'après les autorités": "据当局称",
+      "la reconstruction": "重建"
+    },
+    "text": [
+      [
+        {
+          "en": "La tempête de samedi a provoqué de graves inondations à Belcastre.",
+          "zh": "星期六的暴风雨在贝尔卡斯特引发了严重的洪水。"
+        },
+        {
+          "en": "L'alerte a été donnée à trois heures du matin.",
+          "zh": "警报是凌晨三点发出的。"
+        },
+        {
+          "en": "Les pompiers ont évacué une centaine d'habitants en bateau.",
+          "zh": "消防员用船疏散了一百来名居民。"
+        },
+        {
+          "en": "Un glissement de terrain a coupé la route, ce qui a ralenti les secours.",
+          "zh": "一处山体滑坡阻断了公路，拖慢了救援队的行动。"
+        }
+      ],
+      [
+        {
+          "en": "Le bilan est rassurant : deux blessés légers et aucun disparu.",
+          "zh": "伤亡情况令人安心：两人轻伤，无人失踪。"
+        },
+        {
+          "en": "Mais les dégâts sont estimés à plusieurs millions d'euros.",
+          "zh": "但损失估计达数百万欧元。"
+        },
+        {
+          "en": "Les sinistrés ont passé la nuit à la mairie, située en hauteur.",
+          "zh": "灾民们在地势较高的镇政府过了夜。"
+        }
+      ],
+      [
+        {
+          "en": "Au matin, un sauveteur y a découvert une vache, au premier étage.",
+          "zh": "早上，一名救援人员在那里的二楼发现了一头奶牛。"
+        },
+        {
+          "en": "Elle était indemne et mangeait les fleurs du bureau.",
+          "zh": "它安然无恙，正在吃办公室里的花。"
+        },
+        {
+          "en": "\"Elle est entrée sans rendez-vous\", a déclaré la maire en conférence de presse.",
+          "zh": "“它没有预约就进来了。”镇长在记者招待会上说。"
+        },
+        {
+          "en": "La photo fait les gros titres du quotidien régional et le tour des réseaux sociaux.",
+          "zh": "这张照片上了地方日报的头条，也传遍了社交网络。"
+        }
+      ],
+      [
+        {
+          "en": "Le département reste en vigilance orange jusqu'à mardi.",
+          "zh": "该省的橙色警戒将持续到星期二。"
+        },
+        {
+          "en": "D'après les autorités, la reconstruction de la route prendra trois mois.",
+          "zh": "据当局称，重建公路需要三个月。"
+        },
+        {
+          "en": "Quant à la vache, elle refuse de descendre l'escalier.",
+          "zh": "至于那头奶牛，它不肯下楼梯。"
+        }
+      ]
+    ],
+    "forms": {
+      "tempête": "la tempête",
+      "inondations": "l'inondation",
+      "l'alerte": "l'alerte",
+      "pompiers": "le pompier",
+      "évacué": "évacuer",
+      "glissement": "le glissement de terrain",
+      "terrain": "le glissement de terrain",
+      "secours": "les secours",
+      "bilan": "le bilan",
+      "blessés": "le blessé",
+      "disparu": "le disparu",
+      "dégâts": "les dégâts",
+      "estimés": "estimer",
+      "sinistrés": "le sinistré",
+      "sauveteur": "le sauveteur",
+      "était": "être indemne",
+      "indemne": "être indemne",
+      "déclaré": "déclarer",
+      "maire": "le maire",
+      "conférence": "la conférence de presse",
+      "presse": "la conférence de presse",
+      "gros": "le gros titre",
+      "titres": "le gros titre",
+      "quotidien": "le quotidien",
+      "réseaux": "les réseaux sociaux",
+      "sociaux": "les réseaux sociaux",
+      "vigilance": "la vigilance",
+      "d'après": "d'après les autorités",
+      "autorités": "d'après les autorités",
+      "reconstruction": "la reconstruction"
+    }
+  }
+]

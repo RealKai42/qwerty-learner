@@ -1,0 +1,354 @@
+[
+  {
+    "id": "es-latinoamerica-la-valija-de-vero",
+    "language": "es",
+    "dict": "spanish-latin-america",
+    "from": "el celular",
+    "to": "bárbaro",
+    "title": "La valija de Vero",
+    "titleZh": "薇罗的行李箱",
+    "words": {
+      "el feriado": "公共假日（南美、中美洲；西班牙说 el festivo）",
+      "el auto": "汽车（阿根廷、智利、乌拉圭等；西班牙说 el coche）",
+      "la vereda": "人行道（阿根廷、智利、乌拉圭、秘鲁；西班牙说 la acera）",
+      "la valija": "行李箱（阿根廷、乌拉圭；西班牙说 la maleta）",
+      "che": "喂，哎（叫熟人）（阿根廷、乌拉圭，口语；西班牙说 oye）",
+      "vos": "你（阿根廷、乌拉圭、中美洲等；西班牙说 tú）",
+      "sos": "你是（ser 的第二人称单数）（阿根廷、乌拉圭等；西班牙说 eres）",
+      "la campera": "夹克，外套（阿根廷、乌拉圭；西班牙说 la cazadora）",
+      "la remera": "T 恤（阿根廷、乌拉圭；西班牙说 la camiseta）",
+      "la frazada": "毯子（阿根廷、智利、秘鲁等；西班牙说 la manta）",
+      "la licuadora": "搅拌机（拉美通用；西班牙说 la batidora）",
+      "el baúl": "后备箱（阿根廷、哥伦比亚等；西班牙说 el maletero）（复数 -es，保留重音符号）",
+      "enojarse": "生气（拉美通用；西班牙说 enfadarse）",
+      "dale": "好的，行（阿根廷、乌拉圭等；西班牙说 vale）",
+      "la nafta": "汽油（阿根廷、乌拉圭；西班牙说 la gasolina）",
+      "el almacén": "小杂货店（阿根廷、乌拉圭、智利；在西班牙指仓库）（复数 -es，不带重音符号）",
+      "la cartera": "女式手提包（阿根廷、智利、秘鲁等；西班牙说 el bolso，这个词在那里指钱包）",
+      "la banana": "香蕉（阿根廷、乌拉圭等；西班牙说 el plátano）",
+      "mirá": "你看（命令式）（阿根廷、乌拉圭等；西班牙的重音在前一个音节）",
+      "acá": "这儿，这里（拉美通用，尤其南美；西班牙多说 aquí）",
+      "bárbaro": "太好了，棒极了（阿根廷、乌拉圭，口语；西班牙说 genial）"
+    },
+    "text": [
+      [
+        {
+          "en": "Vivimos en Buenos Aires, y el lunes es feriado.",
+          "zh": "我们住在布宜诺斯艾利斯，星期一是公共假日。"
+        },
+        {
+          "en": "Hoy nos vamos a la costa en auto.",
+          "zh": "今天我们开车去海边。"
+        },
+        {
+          "en": "Mi hermana Vero baja a la vereda con tres valijas.",
+          "zh": "我妹妹薇罗提着三个行李箱下楼，来到人行道上。"
+        },
+        {
+          "en": "\"Che, Vero, ¿vos sos estrella de cine?\", le pregunto.",
+          "zh": "“喂，薇罗，你是电影明星吗？”我问她。"
+        },
+        {
+          "en": "Trae camperas, remeras, una frazada y hasta la licuadora.",
+          "zh": "她带了外套、T 恤、一条毯子，连搅拌机都带上了。"
+        }
+      ],
+      [
+        {
+          "en": "El baúl no cierra, y mamá se enoja.",
+          "zh": "后备箱关不上，妈妈生气了。"
+        },
+        {
+          "en": "\"O se queda la licuadora, o te quedás vos\", le dice.",
+          "zh": "“要么搅拌机留下，要么你留下。”她对薇罗说。"
+        },
+        {
+          "en": "\"Dale, la subo a casa\", contesta Vero, y vuelve con una sonrisa rara.",
+          "zh": "“好吧，我把它拿回楼上。”薇罗回答，回来时脸上带着古怪的笑。"
+        }
+      ],
+      [
+        {
+          "en": "Paramos a cargar nafta y llegamos a la costa muy tarde.",
+          "zh": "我们停下来加了油，很晚才到海边。"
+        },
+        {
+          "en": "Los restaurantes ya cerraron, y también el almacén de la esquina.",
+          "zh": "餐馆都关门了，街角的小杂货店也关了。"
+        },
+        {
+          "en": "Entonces Vero saca de su cartera cuatro bananas y un litro de leche.",
+          "zh": "这时薇罗从手提包里拿出四根香蕉和一升牛奶。"
+        },
+        {
+          "en": "\"Mirá qué tengo acá\", me dice, y abre la valija más grande.",
+          "zh": "“你看我这儿有什么。”她对我说，打开了最大的那个行李箱。"
+        },
+        {
+          "en": "Debajo de la frazada está la licuadora.",
+          "zh": "毯子底下就是那台搅拌机。"
+        },
+        {
+          "en": "\"¡Bárbaro!\", dice mamá, y pide el primer vaso.",
+          "zh": "“太棒了！”妈妈说，还要了第一杯。"
+        }
+      ]
+    ],
+    "forms": {
+      "feriado": "el feriado",
+      "auto": "el auto",
+      "vereda": "la vereda",
+      "valijas": "la valija",
+      "che": "che",
+      "vos": "vos",
+      "sos": "sos",
+      "camperas": "la campera",
+      "remeras": "la remera",
+      "frazada": "la frazada",
+      "licuadora": "la licuadora",
+      "baúl": "el baúl",
+      "enoja": "enojarse",
+      "dale": "dale",
+      "nafta": "la nafta",
+      "almacén": "el almacén",
+      "cartera": "la cartera",
+      "bananas": "la banana",
+      "mirá": "mirá",
+      "acá": "acá",
+      "bárbaro": "bárbaro"
+    }
+  },
+  {
+    "id": "es-latinoamerica-el-papa-de-laura",
+    "language": "es",
+    "dict": "spanish-latin-america",
+    "from": "la pollera",
+    "to": "provocar",
+    "title": "El papá de Laura",
+    "titleZh": "劳拉的爸爸",
+    "words": {
+      "alistarse": "收拾好，准备出门（哥伦比亚、秘鲁、中美洲等；西班牙说 prepararse）",
+      "el saco": "西装上衣（拉美多国；西班牙说 la americana 或 la chaqueta）",
+      "tomar": "乘坐；喝；拿（拉美通用；乘车在西班牙多说 coger）",
+      "qué pena": "不好意思，抱歉（哥伦比亚；在西班牙意思是“真可惜”）",
+      "apurarse": "赶快，抓紧（拉美通用；西班牙说 darse prisa）",
+      "el trancón": "堵车（哥伦比亚；西班牙说 el atasco）（复数 -es，不带重音符号）",
+      "demorarse": "耽搁，花很久（南美等；西班牙说 tardar）",
+      "bravo": "生气的（哥伦比亚、委内瑞拉等；西班牙说 enfadado）",
+      "manejar": "开车（拉美通用；西班牙说 conducir）",
+      "de pronto": "也许，说不定（哥伦比亚；在西班牙意思是“突然”）",
+      "la cuadra": "街区，一段街（拉美通用；西班牙说 la manzana）",
+      "la billetera": "钱包（南美；西班牙说 la cartera）",
+      "la plata": "钱（南美通用，口语；西班牙说 el dinero 或 la pasta）",
+      "parquear": "停车（哥伦比亚、古巴、中美洲；西班牙说 aparcar）",
+      "el parqueadero": "停车场（哥伦比亚；西班牙说 el aparcamiento）",
+      "chévere": "很棒的，真不错的（哥伦比亚、委内瑞拉、秘鲁等，口语；西班牙说 guay）",
+      "provocar": "使想要（吃、喝、做）（哥伦比亚、委内瑞拉、秘鲁；西班牙说 apetecer）（变位时拼写有变化）",
+      "el tinto": "黑咖啡（哥伦比亚；西班牙说 el café solo，这个词在那里指红酒）"
+    },
+    "text": [
+      [
+        {
+          "en": "Esta noche, en Bogotá, Julián conoce a los papás de su novia, Laura.",
+          "zh": "今晚在波哥大，胡利安要去见女朋友劳拉的父母。"
+        },
+        {
+          "en": "Se alista, se pone su mejor saco y toma un taxi.",
+          "zh": "他收拾好，穿上自己最好的西装上衣，坐上了出租车。"
+        },
+        {
+          "en": "\"Qué pena, señor, ¿podemos apurarnos?\", pregunta.",
+          "zh": "“不好意思，先生，我们能快点吗？”他问。"
+        },
+        {
+          "en": "\"Con este trancón nos vamos a demorar\", contesta el taxista.",
+          "zh": "“堵成这样，我们得花不少时间。”出租车司机回答。"
+        }
+      ],
+      [
+        {
+          "en": "Julián está nervioso y habla mucho.",
+          "zh": "胡利安很紧张，话特别多。"
+        },
+        {
+          "en": "\"Dicen que el papá de mi novia se pone bravo por todo\", le cuenta.",
+          "zh": "“听说我女朋友的爸爸动不动就生气。”他告诉司机。"
+        },
+        {
+          "en": "El taxista mira otra vez la dirección y maneja en silencio.",
+          "zh": "出租车司机又看了一眼地址，默默地开车。"
+        },
+        {
+          "en": "\"De pronto es buena persona\", dice tres cuadras después.",
+          "zh": "“说不定他人挺好的。”过了三个街区，他说。"
+        }
+      ],
+      [
+        {
+          "en": "Por fin llegan, y Julián abre la billetera.",
+          "zh": "终于到了，胡利安打开钱包。"
+        },
+        {
+          "en": "\"Guarde la plata\", dice el señor, y parquea en el parqueadero del edificio.",
+          "zh": "“钱收起来吧。”那位先生说，把车停进了这栋楼的停车场。"
+        },
+        {
+          "en": "Los dos suben juntos, y Laura abre la puerta.",
+          "zh": "两个人一起上楼，劳拉打开了门。"
+        },
+        {
+          "en": "\"¡Qué chévere, papá, ya se conocen!\", dice ella.",
+          "zh": "“太好了，爸爸，你们已经认识了！”她说。"
+        },
+        {
+          "en": "Julián se pone rojo como un tomate.",
+          "zh": "胡利安的脸红得像个番茄。"
+        },
+        {
+          "en": "\"¿Le provoca un tinto, o me pongo bravo?\", pregunta el papá.",
+          "zh": "“您想来杯黑咖啡，还是要我生气？”爸爸问。"
+        }
+      ]
+    ],
+    "forms": {
+      "alista": "alistarse",
+      "saco": "el saco",
+      "toma": "tomar",
+      "pena": "qué pena",
+      "apurarnos": "apurarse",
+      "trancón": "el trancón",
+      "demorar": "demorarse",
+      "bravo": "bravo",
+      "maneja": "manejar",
+      "pronto": "de pronto",
+      "cuadras": "la cuadra",
+      "billetera": "la billetera",
+      "plata": "la plata",
+      "parquea": "parquear",
+      "parqueadero": "el parqueadero",
+      "chévere": "chévere",
+      "provoca": "provocar",
+      "tinto": "el tinto"
+    }
+  },
+  {
+    "id": "es-latinoamerica-un-pastel-en-el-camion",
+    "language": "es",
+    "dict": "spanish-latin-america",
+    "from": "prender",
+    "to": "el curro",
+    "title": "Un pastel en el camión",
+    "titleZh": "公交车上的蛋糕",
+    "words": {
+      "festejar": "庆祝（拉美多国；西班牙多说 celebrar）",
+      "el cuate": "哥们儿，好朋友（墨西哥，口语；西班牙说 el colega）（阴性 -a）",
+      "la botana": "下酒小吃，零食（墨西哥；西班牙说 el aperitivo）",
+      "el pastel": "蛋糕（墨西哥、中美洲等；西班牙说 la tarta）",
+      "el carro": "汽车（墨西哥、哥伦比亚、委内瑞拉、秘鲁等；西班牙说 el coche）",
+      "descomponerse": "坏掉，出故障（墨西哥等；西班牙说 estropearse）（不规则）",
+      "ni modo": "没办法，只能这样了（墨西哥、中美洲；西班牙说 qué le vamos a hacer）",
+      "el camión": "公交车（墨西哥；西班牙说 el autobús，这个词在那里只指卡车）（复数 -es，不带重音符号）",
+      "parado": "站着的（拉美通用；西班牙说 de pie）",
+      "el durazno": "桃子（拉美多数国家；西班牙说 el melocotón）",
+      "la crema": "奶油（拉美多国；西班牙说 la nata）",
+      "híjole": "哎呀，天哪（吃惊或为难）（墨西哥，口语；西班牙说 madre mía）",
+      "antojarse": "使突然想吃，使嘴馋（墨西哥等；西班牙多说 apetecer）",
+      "el chofer": "司机（拉美通用，重音在后一个音节；西班牙的写法带重音符号，重音在前）",
+      "chueco": "歪的，斜的（墨西哥、智利等；西班牙说 torcido）",
+      "el elevador": "电梯（墨西哥等；西班牙说 el ascensor）",
+      "no manches": "不会吧，别逗了（墨西哥，口语，熟人之间；西班牙说 no me digas）",
+      "bien": "非常，很（墨西哥等，口语；西班牙说 muy）",
+      "padre": "很棒的，酷的（墨西哥，口语；西班牙说 guay）",
+      "el celular": "手机（拉美通用；西班牙说 el móvil）",
+      "tomar fotos": "拍照（墨西哥等拉美多国；西班牙动词用 hacer）"
+    },
+    "text": [
+      [
+        {
+          "en": "Hoy festejamos en la Ciudad de México el cumpleaños de mi cuate Memo.",
+          "zh": "今天我们在墨西哥城给我的好哥们儿梅莫庆祝生日。"
+        },
+        {
+          "en": "Su prima Lupe lleva la botana y yo llevo el pastel.",
+          "zh": "他表妹卢佩带零食，我带蛋糕。"
+        },
+        {
+          "en": "Mi carro se descompuso ayer; ni modo, voy en camión.",
+          "zh": "我的车昨天坏了，没办法，我坐公交车去。"
+        },
+        {
+          "en": "Viene lleno, así que viajo parado, con el pastel en las manos.",
+          "zh": "车上很挤，所以我一路站着，手里捧着蛋糕。"
+        }
+      ],
+      [
+        {
+          "en": "\"¿De qué es, joven?\", pregunta una señora.",
+          "zh": "“小伙子，是什么味儿的？”一位女士问。"
+        },
+        {
+          "en": "\"De durazno con crema\", le digo.",
+          "zh": "“桃子奶油的。”我告诉她。"
+        },
+        {
+          "en": "\"¡Híjole, ya se me antojó!\", contesta ella.",
+          "zh": "“哎呀，说得我都馋了！”她回答。"
+        },
+        {
+          "en": "En ese momento el chofer frena, y el pastel queda todo chueco.",
+          "zh": "就在这时司机一个刹车，蛋糕整个歪了。"
+        }
+      ],
+      [
+        {
+          "en": "En el edificio de Memo no sirve el elevador, y subo a pie.",
+          "zh": "梅莫那栋楼的电梯坏了，我走楼梯上去。"
+        },
+        {
+          "en": "Él abre la puerta, ve el pastel y se queda callado.",
+          "zh": "他打开门，看见蛋糕，一下子没了声音。"
+        },
+        {
+          "en": "\"¡No manches, es la torre de Pisa!\", grita por fin.",
+          "zh": "“不会吧，这是比萨斜塔！”他终于喊了出来。"
+        },
+        {
+          "en": "Memo es arquitecto y cree que lo hice a propósito.",
+          "zh": "梅莫是建筑师，他以为我是故意做成这样的。"
+        },
+        {
+          "en": "\"Está bien padre\", dice Lupe, y saca el celular para tomar fotos.",
+          "zh": "“太酷了！”卢佩说着，掏出手机来拍照。"
+        },
+        {
+          "en": "Yo sonrío y no les cuento lo del camión.",
+          "zh": "我笑了笑，没跟他们提公交车上的事。"
+        }
+      ]
+    ],
+    "forms": {
+      "festejamos": "festejar",
+      "cuate": "el cuate",
+      "botana": "la botana",
+      "pastel": "el pastel",
+      "carro": "el carro",
+      "descompuso": "descomponerse",
+      "modo": "ni modo",
+      "camión": "el camión",
+      "parado": "parado",
+      "durazno": "el durazno",
+      "crema": "la crema",
+      "híjole": "híjole",
+      "antojó": "antojarse",
+      "chofer": "el chofer",
+      "chueco": "chueco",
+      "elevador": "el elevador",
+      "manches": "no manches",
+      "bien": "bien",
+      "padre": "padre",
+      "celular": "el celular",
+      "tomar": "tomar fotos",
+      "fotos": "tomar fotos"
+    }
+  }
+]
