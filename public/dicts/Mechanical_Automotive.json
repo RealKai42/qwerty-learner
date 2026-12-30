@@ -405,7 +405,7 @@
   {
     "name": "linkage",
     "trans": [
-      "n. 连杆机构"
+      "n. 连杆机构，连杆"
     ],
     "usphone": "ˈlɪŋkɪdʒ",
     "ukphone": "ˈlɪŋkɪdʒ"
@@ -461,7 +461,7 @@
   {
     "name": "torque",
     "trans": [
-      "n. 扭矩，转矩"
+      "n. 扭矩，转矩，扭力"
     ],
     "usphone": "tɔːrk",
     "ukphone": "tɔːk"
@@ -717,6 +717,15 @@
     "ukphone": "ˈwɜːkbentʃ"
   },
   {
+    "name": "machine",
+    "trans": [
+      "n. 机器，机床",
+      "v. （用机床）加工"
+    ],
+    "usphone": "məˈʃiːn",
+    "ukphone": "məˈʃiːn"
+  },
+  {
     "name": "cutting tool",
     "trans": [
       "刀具，切削工具"
@@ -930,6 +939,57 @@
     "ukphone": "ˈhɑːd ˈhæt"
   },
   {
+    "name": "drill",
+    "trans": [
+      "n. 钻，电钻",
+      "v. 钻孔"
+    ],
+    "usphone": "drɪl",
+    "ukphone": "drɪl"
+  },
+  {
+    "name": "saw",
+    "trans": [
+      "n. 锯，锯子",
+      "v. 锯开"
+    ],
+    "usphone": "sɔː",
+    "ukphone": "sɔː"
+  },
+  {
+    "name": "wrench",
+    "trans": [
+      "n. 扳手（英式 spanner）"
+    ],
+    "usphone": "rentʃ",
+    "ukphone": "rentʃ"
+  },
+  {
+    "name": "screwdriver",
+    "trans": [
+      "n. 螺丝刀，改锥"
+    ],
+    "usphone": "ˈskruːdraɪvər",
+    "ukphone": "ˈskruːdraɪvə"
+  },
+  {
+    "name": "pliers",
+    "trans": [
+      "n. 钳子，老虎钳"
+    ],
+    "usphone": "ˈplaɪərz",
+    "ukphone": "ˈplaɪəz"
+  },
+  {
+    "name": "hammer",
+    "trans": [
+      "n. 锤子，榔头",
+      "v. 锤打"
+    ],
+    "usphone": "ˈhæmər",
+    "ukphone": "ˈhæmə"
+  },
+  {
     "name": "caliper",
     "trans": [
       "n. 卡尺；（汽车的）制动钳"
@@ -1089,6 +1149,47 @@
     ],
     "usphone": "ˈmeʒərmənt ˈerər",
     "ukphone": "ˈmeʒəmənt ˈerə"
+  },
+  {
+    "name": "measure",
+    "trans": [
+      "v. 测量，量",
+      "n. 措施"
+    ],
+    "usphone": "ˈmeʒər",
+    "ukphone": "ˈmeʒə"
+  },
+  {
+    "name": "length",
+    "trans": [
+      "n. 长度，长短"
+    ],
+    "usphone": "leŋθ",
+    "ukphone": "leŋθ"
+  },
+  {
+    "name": "width",
+    "trans": [
+      "n. 宽，宽度"
+    ],
+    "usphone": "wɪdθ",
+    "ukphone": "wɪdθ"
+  },
+  {
+    "name": "depth",
+    "trans": [
+      "n. 深度，深浅"
+    ],
+    "usphone": "depθ",
+    "ukphone": "depθ"
+  },
+  {
+    "name": "thickness",
+    "trans": [
+      "n. 厚，厚度"
+    ],
+    "usphone": "ˈθɪknəs",
+    "ukphone": "ˈθɪknəs"
   },
   {
     "name": "machining",
@@ -1519,7 +1620,7 @@
   {
     "name": "annealing",
     "trans": [
-      "n. 退火"
+      "n. 退火（加热后缓慢冷却）"
     ],
     "usphone": "əˈniːlɪŋ",
     "ukphone": "əˈniːlɪŋ"
@@ -1896,6 +1997,47 @@
     ],
     "usphone": "ˈθɜːrml ɪkˈspænʃən",
     "ukphone": "ˈθɜːml ɪkˈspænʃən"
+  },
+  {
+    "name": "metal",
+    "trans": [
+      "n. 金属，金属材料"
+    ],
+    "usphone": "ˈmetl",
+    "ukphone": "ˈmetl"
+  },
+  {
+    "name": "steel",
+    "trans": [
+      "n. 钢，钢材"
+    ],
+    "usphone": "stiːl",
+    "ukphone": "stiːl"
+  },
+  {
+    "name": "iron",
+    "trans": [
+      "n. 铁；熨斗"
+    ],
+    "usphone": "ˈaɪərn",
+    "ukphone": "ˈaɪən"
+  },
+  {
+    "name": "aluminum",
+    "trans": [
+      "n. 铝（英式拼作 aluminium）"
+    ],
+    "usphone": "əˈluːmɪnəm",
+    "ukphone": "əˈluːmɪnəm"
+  },
+  {
+    "name": "plastic",
+    "trans": [
+      "n. 塑料",
+      "adj. 塑料的；可塑的"
+    ],
+    "usphone": "ˈplæstɪk",
+    "ukphone": "ˈplæstɪk"
   },
   {
     "name": "blueprint",
@@ -2391,6 +2533,22 @@
     "ukphone": "ˈfɔːmən"
   },
   {
+    "name": "factory",
+    "trans": [
+      "n. 工厂，厂房"
+    ],
+    "usphone": "ˈfæktri",
+    "ukphone": "ˈfæktri"
+  },
+  {
+    "name": "maintenance",
+    "trans": [
+      "n. 维护，保养"
+    ],
+    "usphone": "ˈmeɪntənəns",
+    "ukphone": "ˈmeɪntənəns"
+  },
+  {
     "name": "hydraulic",
     "trans": [
       "adj. 液压的"
@@ -2639,6 +2797,80 @@
     ],
     "usphone": "ˈtɜːrbaɪn",
     "ukphone": "ˈtɜːbaɪn"
+  },
+  {
+    "name": "motor",
+    "trans": [
+      "n. 电机，马达"
+    ],
+    "usphone": "ˈmoʊtər",
+    "ukphone": "ˈməʊtə"
+  },
+  {
+    "name": "generator",
+    "trans": [
+      "n. 发电机"
+    ],
+    "usphone": "ˈdʒenəreɪtər",
+    "ukphone": "ˈdʒenəreɪtə"
+  },
+  {
+    "name": "pipe",
+    "trans": [
+      "n. 管子，管道，管路"
+    ],
+    "usphone": "paɪp",
+    "ukphone": "paɪp"
+  },
+  {
+    "name": "wire",
+    "trans": [
+      "n. 电线，金属丝"
+    ],
+    "usphone": "ˈwaɪər",
+    "ukphone": "ˈwaɪə"
+  },
+  {
+    "name": "switch",
+    "trans": [
+      "n. 开关",
+      "v. 切换"
+    ],
+    "usphone": "swɪtʃ",
+    "ukphone": "swɪtʃ"
+  },
+  {
+    "name": "fuse",
+    "trans": [
+      "n. 保险丝，熔断器"
+    ],
+    "usphone": "fjuːz",
+    "ukphone": "fjuːz"
+  },
+  {
+    "name": "voltage",
+    "trans": [
+      "n. 电压"
+    ],
+    "usphone": "ˈvoʊltɪdʒ",
+    "ukphone": "ˈvəʊltɪdʒ"
+  },
+  {
+    "name": "current",
+    "trans": [
+      "n. 电流",
+      "adj. 当前的"
+    ],
+    "usphone": "ˈkɜːrənt",
+    "ukphone": "ˈkʌrənt"
+  },
+  {
+    "name": "pressure",
+    "trans": [
+      "n. 压力，压强"
+    ],
+    "usphone": "ˈpreʃər",
+    "ukphone": "ˈpreʃə"
   },
   {
     "name": "engine",
@@ -3173,6 +3405,14 @@
     "ukphone": "ˈɡraʊnd ˈklɪərəns"
   },
   {
+    "name": "wheel",
+    "trans": [
+      "n. 车轮；方向盘"
+    ],
+    "usphone": "wiːl",
+    "ukphone": "wiːl"
+  },
+  {
     "name": "hood",
     "trans": [
       "n. 发动机盖，引擎盖（英式 bonnet）；兜帽"
@@ -3672,6 +3912,23 @@
     ],
     "usphone": "ˈbɑːdi ˈʃɑːp",
     "ukphone": "ˈbɒdi ˈʃɒp"
+  },
+  {
+    "name": "battery",
+    "trans": [
+      "n. 电瓶，电池"
+    ],
+    "usphone": "ˈbætəri",
+    "ukphone": "ˈbætri"
+  },
+  {
+    "name": "grease",
+    "trans": [
+      "n. 润滑脂，黄油",
+      "v. 上润滑脂"
+    ],
+    "usphone": "ɡriːs",
+    "ukphone": "ɡriːs"
   },
   {
     "name": "sedan",

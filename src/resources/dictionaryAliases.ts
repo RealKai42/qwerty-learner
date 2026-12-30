@@ -380,7 +380,7 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['留学生活', '校园英语', '海外租房', '实习求职'], ids: ['study-abroad-campus-life'] },
   { words: ['看病英语', '就医', '健身英语', '诊所', '医保'], ids: ['health-clinic-fitness'] },
   { words: ['机械英语', '机械制造', '机加工', '数控', '机床', '汽车英语', '汽车维修', '汽修', 'CNC'], ids: ['mechanical-automotive'] },
-  { words: ['育儿', '带娃', '母婴', '宝宝', '怀孕', '幼儿园英语', '亲子'], ids: ['parenting-childcare'] },
+  { words: ['育儿', '带娃', '母婴', '宝宝', '怀孕', '亲子'], ids: ['parenting-childcare'] },
   { words: ['办公室英语', '开会', '会议英语', '邮件', '请假', '报销', '人事', '行政', 'HR', '职场英语'], ids: ['office-daily-english'] },
   { words: ['做饭', '厨房', '家务', '家居', '衣服', '穿搭', '日常生活', '生活英语'], ids: ['home-daily-life'] },
   { words: ['外刊', '经济学人', '习语', '播客英语', 'Economist'], ids: ['global-media-idioms'] },

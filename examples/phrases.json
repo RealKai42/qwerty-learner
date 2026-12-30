@@ -43334,6 +43334,21 @@
         ],
         "k": "diff",
         "m": "mass production 量产；batch 分批生产"
+      },
+      {
+        "for": [
+          "大批量生产"
+        ],
+        "en": "Mass production will start next month.",
+        "zh": "下个月开始大批量生产。",
+        "c": [
+          [
+            "go into mass production",
+            "投入量产"
+          ]
+        ],
+        "k": "use",
+        "m": "动词是 mass-produce"
       }
     ]
   },
@@ -57603,7 +57618,24 @@
   },
   "mailing list": {
     "en": "Please add my name to your mailing list.",
-    "zh": "请把我的名字加入你们的邮寄清单。"
+    "zh": "请把我的名字加入你们的邮寄清单。",
+    "other": [
+      {
+        "for": [
+          "邮件列表，群发名单"
+        ],
+        "en": "Please add my name to your mailing list.",
+        "zh": "请把我加进你们的邮件列表。",
+        "c": [
+          [
+            "join a mailing list",
+            "加入邮件列表"
+          ]
+        ],
+        "k": "use",
+        "m": "订阅用 subscribe to，退订用 unsubscribe from"
+      }
+    ]
   },
   "have coffee": {
     "en": "Shall we have coffee after the meeting this afternoon?",
@@ -61266,7 +61298,18 @@
   },
   "time zone": {
     "en": "Beijing and London are in a different time zone.",
-    "zh": "北京和伦敦处于不同的时区。"
+    "zh": "北京和伦敦处于不同的时区。",
+    "other": [
+      {
+        "for": [
+          "时区"
+        ],
+        "en": "Beijing and London are in different time zones.",
+        "zh": "北京和伦敦处于不同的时区。",
+        "form": "time zones",
+        "none": "直观短语"
+      }
+    ]
   },
   "tiny camera": {
     "en": "Doctors used a tiny camera to examine the patient's stomach.",
@@ -63217,7 +63260,18 @@
   },
   "polo shirt": {
     "en": "He wore a blue polo shirt to the casual meeting.",
-    "zh": "他穿着一件蓝色马球衫去参加非正式会议。"
+    "zh": "他穿着一件蓝色马球衫去参加非正式会议。",
+    "other": [
+      {
+        "for": [
+          "有领短袖衫，polo 衫"
+        ],
+        "en": "He wore a blue polo shirt and jeans.",
+        "zh": "他穿了一件蓝色的有领短袖衫，配牛仔裤。",
+        "k": "split",
+        "m": "polo 是马球，这种衫最早是打马球穿的"
+      }
+    ]
   },
   "polytechnic institute": {
     "en": "My cousin studies engineering at a polytechnic institute.",
@@ -69112,7 +69166,24 @@
   },
   "annual leave": {
     "en": "Full-time employees receive twenty days of paid annual leave.",
-    "zh": "全职员工享有二十天带薪年假。"
+    "zh": "全职员工享有二十天带薪年假。",
+    "other": [
+      {
+        "for": [
+          "年假（美式多用 vacation）"
+        ],
+        "en": "I still have five days of annual leave this year.",
+        "zh": "我今年还有五天年假。",
+        "c": [
+          [
+            "take annual leave",
+            "休年假"
+          ]
+        ],
+        "k": "use",
+        "m": "leave 指假期时不可数"
+      }
+    ]
   },
   "annual membership fee": {
     "en": "The gym charges an annual membership fee of two hundred dollars.",
@@ -73155,7 +73226,18 @@
   },
   "department head": {
     "en": "Please ask your department head to sign this form.",
-    "zh": "请让你的部门主管在这张表上签字。"
+    "zh": "请让你的部门主管在这张表上签字。",
+    "other": [
+      {
+        "for": [
+          "部门主管"
+        ],
+        "en": "Please ask your department head to sign this form.",
+        "zh": "请让你的部门主管在这张表上签字。",
+        "k": "use",
+        "m": "也可以说 head of department"
+      }
+    ]
   },
   "departmental address": {
     "en": "Please send your essay to the departmental address before Friday.",
@@ -120803,7 +120885,7 @@
   },
   "best regards": {
     "en": "She ended the email with \"Best regards\" and her name.",
-    "zh": "她在邮件结尾写了“此致”和自己的名字。"
+    "zh": "她在邮件结尾写了“祝好”和自己的名字。"
   },
   "return a call": {
     "en": "I need to return a call from a client.",
@@ -121183,7 +121265,7 @@
   },
   "knee pads": {
     "en": "Put on your knee pads before you skate.",
-    "zh": "滑冰前先戴上护膝。"
+    "zh": "玩轮滑前先戴上护膝。"
   },
   "baby talk": {
     "en": "She uses baby talk with her little brother.",
