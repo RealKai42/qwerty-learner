@@ -9933,7 +9933,7 @@ const germanExam: DictionaryResource[] = [
   {
     id: 'german-verb-families',
     name: '德语同根动词',
-    description: '只差前缀、容易混的动词放在一起比较，中文释义，每个词有例句',
+    description: '多数是学过的动词，练的是分清只差前缀的一组词，中文释义，每个词有例句',
     category: '德语学习',
     tags: ['易混词'],
     url: '/dicts/German_VerbFamilies.json',
