@@ -1,0 +1,538 @@
+[
+  {
+    "name": "ruler",
+    "trans": [
+      "n. 尺子；直尺"
+    ],
+    "usphone": "ˈruːlər",
+    "ukphone": "ˈruːlə(r)"
+  },
+  {
+    "name": "yes",
+    "trans": [
+      "int. 是；对"
+    ],
+    "usphone": "jes",
+    "ukphone": "jes"
+  },
+  {
+    "name": "Chinese",
+    "trans": [
+      "n. 语文；中文",
+      "adj. 中国的；中国人的"
+    ],
+    "usphone": "ˌtʃaɪˈniːz",
+    "ukphone": "ˌtʃaɪˈniːz"
+  },
+  {
+    "name": "English",
+    "trans": [
+      "n. 英语",
+      "adj. 英语的"
+    ],
+    "usphone": "ˈɪŋɡlɪʃ",
+    "ukphone": "ˈɪŋɡlɪʃ"
+  },
+  {
+    "name": "T-shirt",
+    "trans": [
+      "n. T恤衫"
+    ],
+    "usphone": "ˈtiː ʃɜːrt",
+    "ukphone": "ˈtiː ʃɜːt"
+  },
+  {
+    "name": "chocolate",
+    "trans": [
+      "n. 巧克力"
+    ],
+    "usphone": "ˈtʃɔːklət",
+    "ukphone": "ˈtʃɒklət"
+  },
+  {
+    "name": "coffee",
+    "trans": [
+      "n. 咖啡"
+    ],
+    "usphone": "ˈkɔːfi",
+    "ukphone": "ˈkɒfi"
+  },
+  {
+    "name": "jeep",
+    "trans": [
+      "n. 吉普车"
+    ],
+    "usphone": "dʒiːp",
+    "ukphone": "dʒiːp"
+  },
+  {
+    "name": "tank",
+    "trans": [
+      "n. 坦克"
+    ],
+    "usphone": "tæŋk",
+    "ukphone": "tæŋk"
+  },
+  {
+    "name": "tofu",
+    "trans": [
+      "n. 豆腐"
+    ],
+    "usphone": "ˈtoʊfuː",
+    "ukphone": "ˈtəʊfuː"
+  },
+  {
+    "name": "wonton",
+    "trans": [
+      "n. 馄饨"
+    ],
+    "usphone": "ˌwɑːnˈtɑːn",
+    "ukphone": "ˌwɒnˈtɒn"
+  },
+  {
+    "name": "salad",
+    "trans": [
+      "n. 沙拉"
+    ],
+    "usphone": "ˈsæləd",
+    "ukphone": "ˈsæləd"
+  },
+  {
+    "name": "boy",
+    "trans": [
+      "n. 男孩；儿子"
+    ],
+    "usphone": "bɔɪ",
+    "ukphone": "bɔɪ"
+  },
+  {
+    "name": "girl",
+    "trans": [
+      "n. 女孩；女儿"
+    ],
+    "usphone": "ɡɜːrl",
+    "ukphone": "ɡɜːl"
+  },
+  {
+    "name": "hello",
+    "trans": [
+      "int. 你好；喂"
+    ],
+    "usphone": "həˈloʊ",
+    "ukphone": "həˈləʊ"
+  },
+  {
+    "name": "welcome",
+    "trans": [
+      "v. 欢迎"
+    ],
+    "usphone": "ˈwelkəm",
+    "ukphone": "ˈwelkəm"
+  },
+  {
+    "name": "last name",
+    "trans": [
+      "姓"
+    ],
+    "usphone": "ˈlæst neɪm",
+    "ukphone": "ˈlɑːst neɪm"
+  },
+  {
+    "name": "Miss",
+    "trans": [
+      "n. 小姐；（对女教师的称呼）老师"
+    ],
+    "usphone": "mɪs",
+    "ukphone": "mɪs"
+  },
+  {
+    "name": "Mr",
+    "trans": [
+      "n. 先生"
+    ],
+    "usphone": "ˈmɪstər",
+    "ukphone": "ˈmɪstə(r)"
+  },
+  {
+    "name": "Mrs",
+    "trans": [
+      "n. 夫人；太太"
+    ],
+    "usphone": "ˈmɪsɪz",
+    "ukphone": "ˈmɪsɪz"
+  },
+  {
+    "name": "Ms",
+    "trans": [
+      "n. 女士"
+    ],
+    "usphone": "mɪz",
+    "ukphone": "mɪz"
+  },
+  {
+    "name": "good morning",
+    "trans": [
+      "早上好"
+    ],
+    "usphone": "ˌɡʊd ˈmɔːrnɪŋ",
+    "ukphone": "ˌɡʊd ˈmɔːnɪŋ"
+  },
+  {
+    "name": "red",
+    "trans": [
+      "n. 红色",
+      "adj. 红色的"
+    ],
+    "usphone": "red",
+    "ukphone": "red"
+  },
+  {
+    "name": "yellow",
+    "trans": [
+      "n. 黄色",
+      "adj. 黄色的"
+    ],
+    "usphone": "ˈjeloʊ",
+    "ukphone": "ˈjeləʊ"
+  },
+  {
+    "name": "green",
+    "trans": [
+      "n. 绿色",
+      "adj. 绿色的"
+    ],
+    "usphone": "ɡriːn",
+    "ukphone": "ɡriːn"
+  },
+  {
+    "name": "blue",
+    "trans": [
+      "n. 蓝色",
+      "adj. 蓝色的"
+    ],
+    "usphone": "bluː",
+    "ukphone": "bluː"
+  },
+  {
+    "name": "white",
+    "trans": [
+      "n. 白色",
+      "adj. 白色的"
+    ],
+    "usphone": "waɪt",
+    "ukphone": "waɪt"
+  },
+  {
+    "name": "coloured pencil",
+    "trans": [
+      "彩色铅笔"
+    ],
+    "usphone": "ˌkʌlərd ˈpensl",
+    "ukphone": "ˌkʌləd ˈpensl"
+  },
+  {
+    "name": "OK",
+    "trans": [
+      "adj. 可以的；没事的",
+      "int. 好；行"
+    ],
+    "usphone": "ˌoʊˈkeɪ",
+    "ukphone": "əʊˈkeɪ"
+  },
+  {
+    "name": "zero",
+    "trans": [
+      "num. 零"
+    ],
+    "usphone": "ˈzɪroʊ",
+    "ukphone": "ˈzɪərəʊ"
+  },
+  {
+    "name": "one",
+    "trans": [
+      "num. 一"
+    ],
+    "usphone": "wʌn",
+    "ukphone": "wʌn"
+  },
+  {
+    "name": "two",
+    "trans": [
+      "num. 二"
+    ],
+    "usphone": "tuː",
+    "ukphone": "tuː"
+  },
+  {
+    "name": "three",
+    "trans": [
+      "num. 三"
+    ],
+    "usphone": "θriː",
+    "ukphone": "θriː"
+  },
+  {
+    "name": "four",
+    "trans": [
+      "num. 四"
+    ],
+    "usphone": "fɔːr",
+    "ukphone": "fɔː(r)"
+  },
+  {
+    "name": "five",
+    "trans": [
+      "num. 五"
+    ],
+    "usphone": "faɪv",
+    "ukphone": "faɪv"
+  },
+  {
+    "name": "six",
+    "trans": [
+      "num. 六"
+    ],
+    "usphone": "sɪks",
+    "ukphone": "sɪks"
+  },
+  {
+    "name": "seven",
+    "trans": [
+      "num. 七"
+    ],
+    "usphone": "ˈsevn",
+    "ukphone": "ˈsevn"
+  },
+  {
+    "name": "eight",
+    "trans": [
+      "num. 八"
+    ],
+    "usphone": "eɪt",
+    "ukphone": "eɪt"
+  },
+  {
+    "name": "nine",
+    "trans": [
+      "num. 九"
+    ],
+    "usphone": "naɪn",
+    "ukphone": "naɪn"
+  },
+  {
+    "name": "library",
+    "trans": [
+      "n. 图书馆；图书室"
+    ],
+    "usphone": "ˈlaɪbreri",
+    "ukphone": "ˈlaɪbrəri"
+  },
+  {
+    "name": "again",
+    "trans": [
+      "adv. 再一次；又"
+    ],
+    "usphone": "əˈɡen",
+    "ukphone": "əˈɡen"
+  },
+  {
+    "name": "password",
+    "trans": [
+      "n. 密码，口令"
+    ],
+    "usphone": "ˈpæswɜːrd",
+    "ukphone": "ˈpɑːswɜːd"
+  },
+  {
+    "name": "eye",
+    "trans": [
+      "n. 眼睛"
+    ],
+    "usphone": "aɪ",
+    "ukphone": "aɪ"
+  },
+  {
+    "name": "mouth",
+    "trans": [
+      "n. 嘴"
+    ],
+    "usphone": "maʊθ",
+    "ukphone": "maʊθ"
+  },
+  {
+    "name": "its",
+    "trans": [
+      "adj. 它的"
+    ],
+    "usphone": "ɪts",
+    "ukphone": "ɪts"
+  },
+  {
+    "name": "face",
+    "trans": [
+      "n. 脸；面孔"
+    ],
+    "usphone": "feɪs",
+    "ukphone": "feɪs"
+  },
+  {
+    "name": "ear",
+    "trans": [
+      "n. 耳朵"
+    ],
+    "usphone": "ɪr",
+    "ukphone": "ɪə(r)"
+  },
+  {
+    "name": "nose",
+    "trans": [
+      "n. 鼻子"
+    ],
+    "usphone": "noʊz",
+    "ukphone": "nəʊz"
+  },
+  {
+    "name": "body",
+    "trans": [
+      "n. 身体"
+    ],
+    "usphone": "ˈbɑːdi",
+    "ukphone": "ˈbɒdi"
+  },
+  {
+    "name": "face the speaker",
+    "trans": [
+      "面向说话的人"
+    ],
+    "usphone": "ˌfeɪs ðə ˈspiːkər",
+    "ukphone": "ˌfeɪs ðə ˈspiːkə(r)"
+  },
+  {
+    "name": "nod your head",
+    "trans": [
+      "点头"
+    ],
+    "usphone": "ˌnɑːd jər ˈhed",
+    "ukphone": "ˌnɒd jə(r) ˈhed"
+  },
+  {
+    "name": "keep quiet",
+    "trans": [
+      "保持安静"
+    ],
+    "usphone": "ˌkiːp ˈkwaɪət",
+    "ukphone": "ˌkiːp ˈkwaɪət"
+  },
+  {
+    "name": "put up your hand",
+    "trans": [
+      "举手"
+    ],
+    "usphone": "ˌpʊt ʌp jər ˈhænd",
+    "ukphone": "ˌpʊt ʌp jə(r) ˈhænd"
+  },
+  {
+    "name": "wait your turn",
+    "trans": [
+      "等着轮到你"
+    ],
+    "usphone": "ˌweɪt jər ˈtɜːrn",
+    "ukphone": "ˌweɪt jə(r) ˈtɜːn"
+  },
+  {
+    "name": "deer",
+    "trans": [
+      "n. 鹿"
+    ],
+    "usphone": "dɪr",
+    "ukphone": "dɪə(r)"
+  },
+  {
+    "name": "tiger",
+    "trans": [
+      "n. 老虎"
+    ],
+    "usphone": "ˈtaɪɡər",
+    "ukphone": "ˈtaɪɡə(r)"
+  },
+  {
+    "name": "rabbit",
+    "trans": [
+      "n. 兔子"
+    ],
+    "usphone": "ˈræbɪt",
+    "ukphone": "ˈræbɪt"
+  },
+  {
+    "name": "move",
+    "trans": [
+      "n. & v. 移动；动"
+    ],
+    "usphone": "muːv",
+    "ukphone": "muːv"
+  },
+  {
+    "name": "arm",
+    "trans": [
+      "n. 手臂；胳膊"
+    ],
+    "usphone": "ɑːrm",
+    "ukphone": "ɑːm"
+  },
+  {
+    "name": "leg",
+    "trans": [
+      "n. 腿"
+    ],
+    "usphone": "leɡ",
+    "ukphone": "leɡ"
+  },
+  {
+    "name": "seat",
+    "trans": [
+      "n. 座位"
+    ],
+    "usphone": "siːt",
+    "ukphone": "siːt"
+  },
+  {
+    "name": "music show",
+    "trans": [
+      "音乐表演"
+    ],
+    "usphone": "ˌmjuːzɪk ˈʃoʊ",
+    "ukphone": "ˌmjuːzɪk ˈʃəʊ"
+  },
+  {
+    "name": "thank you",
+    "trans": [
+      "谢谢你"
+    ],
+    "usphone": "ˈθæŋk juː",
+    "ukphone": "ˈθæŋk juː"
+  },
+  {
+    "name": "you're welcome",
+    "trans": [
+      "不用谢"
+    ],
+    "usphone": "ˌjʊr ˈwelkəm",
+    "ukphone": "ˌjɔː(r) ˈwelkəm"
+  },
+  {
+    "name": "their",
+    "trans": [
+      "pron. 他们的；她们的；它们的"
+    ],
+    "usphone": "ðer",
+    "ukphone": "ðeə(r)"
+  },
+  {
+    "name": "where",
+    "trans": [
+      "adv. 在哪里；去哪里"
+    ],
+    "usphone": "wer",
+    "ukphone": "weə(r)"
+  }
+]

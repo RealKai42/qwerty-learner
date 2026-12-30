@@ -57,6 +57,11 @@ export function recordFinishedText(type: 'sentences' | 'article') {
   mixpanel.track(type === 'article' ? 'Article' : 'Sentences', { $current_url: window.location.origin + window.location.pathname })
 }
 
+/** The text of a chapter is opened from the results, or typed to its end. As above, not which one. */
+export function recordChapterText(action: 'open' | 'finish') {
+  mixpanel.track('chapter-text', { action, $current_url: window.location.origin + window.location.pathname })
+}
+
 /**
  * One word of the daily words is over: which question, how much help it took, and whether it was guessed. The questions are
  * the same for everyone, and this shows which of them are too hard. It never says who plays.

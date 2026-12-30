@@ -288,6 +288,18 @@ test('the title of a text that the user pasted is never on a picture', async ({ 
   await expect(picture(page)).not.toHaveAttribute('alt', /Private/)
 })
 
+test('the text of a chapter is in the list, but does not count as an article', async ({ page }) => {
+  const id = 'chapter:cet4:0:a-text'
+  await openWithTexts(page, {
+    ...texts,
+    lines: [...(texts.lines ?? []), ...round(id, 'd', 1, 8)],
+    progress: [...(texts.progress ?? []), finished(id, 'd', 8)],
+  })
+  await expect(page.locator('#stats-articles')).toContainText('CET-4 第 1 章的短文')
+  await icon(page, '打完 3 篇文章').click()
+  await expect(picture(page)).toHaveAttribute('alt', /^分享图：3 篇英文文章/)
+})
+
 test('words that are only in a text or a dictionary of the user are never on a picture', async ({ page }) => {
   await recordTexts(page)
   await writeDicts(page, { dicts: [dict()], words: ownWords() })

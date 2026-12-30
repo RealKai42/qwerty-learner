@@ -118,7 +118,13 @@ export default function ArticleFlow(props: ArticleFlowProps) {
               )}
               onClick={isCurrent ? undefined : () => onChoose(line)}
             >
-              <TypedSentence typer={typer} words={wordsByLine[line]} isCurrent={isCurrent} isPaused={isPaused} />
+              <TypedSentence
+                typer={typer}
+                words={wordsByLine[line]}
+                targets={article.library?.chapterText?.words}
+                isCurrent={isCurrent}
+                isPaused={isPaused}
+              />
               {hasTranslation && (
                 <p
                   data-testid="translation"
@@ -164,7 +170,9 @@ function ArticleTitle({ article, isGone }: { article: Article; isGone: boolean }
       </h1>
       {library && (
         <p className="text-[13px] text-muted-foreground">
-          {`${library.titleZh}，${getByline(library, i18n.language === 'en')}`}
+          {library.chapterText
+            ? `${library.titleZh}${t('common.comma')}${t('chapterText.byAI')}`
+            : `${library.titleZh}，${getByline(library, i18n.language === 'en')}`}
           {/* Nobody should take the words for those of a known translation. The end of the article names the license. */}
           {library.authorZh && ` · ${t('article.aiEnglish')}`}
           {!library.authorZh && needsCredit(library) && (

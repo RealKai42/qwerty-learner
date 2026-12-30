@@ -3,6 +3,7 @@ import { countWords } from './cleanText'
 import { findPart, splitParts } from './parts'
 import type { LibraryArticle } from '@/resources/articles'
 import { libraryArticles } from '@/resources/articles'
+import { fetchChapterText, isChapterTextId } from '@/utils/chapterTexts'
 import type { ArticleLine, ArticleScore, IArticleProgress, IArticleRecord, IArticleText } from '@/utils/db/articles'
 import { createRoundId, readPastedArticle, readProgress, readRound, savePastedArticle } from '@/utils/db/articles'
 import type { SentenceMode } from '@/utils/db/sentences'
@@ -22,26 +23,33 @@ export type Article = {
 export const findLibraryArticle = (id: string) => libraryArticles.find((article) => article.id === id)
 
 /** The texts of the library that were downloaded since the page was opened. */
-const downloads = new Map<string, Promise<Article>>()
+const downloads = new Map<string, Promise<Article | undefined>>()
 
-async function download(library: LibraryArticle): Promise<Article> {
-  const paragraphs = await fetchJson<{ en: string; zh: string }[][]>(`/article-texts/${library.id}.json`)
+type Paragraphs = { en: string; zh: string }[][]
+
+function toArticle(library: LibraryArticle, paragraphs: Paragraphs): Article {
   const lines = paragraphs
     .flatMap((rows, paragraph) => rows.map(({ en, zh }) => ({ text: en, zh, paragraph })))
     .map((line, id) => ({ ...line, id }))
   return { id: library.id, library, lines, starts: splitParts(lines) }
 }
 
+async function download(id: string): Promise<Article | undefined> {
+  const library = findLibraryArticle(id)
+  if (library) return toArticle(library, await fetchJson<Paragraphs>(`/article-texts/${id}.json`))
+  const text = await fetchChapterText(id)
+  return text && toArticle(text.library, text.paragraphs)
+}
+
 /** An article with its text, or nothing when it was deleted. Fails without a connection. */
 export async function loadArticle(id: string): Promise<Article | undefined> {
-  const library = findLibraryArticle(id)
-  if (!library) {
+  if (!findLibraryArticle(id) && !isChapterTextId(id)) {
     const pasted = await readPastedArticle(id)
     return pasted && { id, ...pasted, starts: splitParts(pasted.lines) }
   }
   const saved = downloads.get(id)
   if (saved) return saved
-  const article = download(library)
+  const article = download(id)
   downloads.set(id, article)
   article.catch(() => downloads.delete(id))
   return article
@@ -141,9 +149,15 @@ export type Outcome = {
 /** A sentence with more words has two of them hidden. */
 const LONG_SENTENCE = 12
 
-/** The words to hide in a sentence: the ones that the user had trouble with, and long ones, but no names. */
-export function pickBlanks(text: string, missed: string[]): string[] {
+/**
+ * The words to hide in a sentence: the ones that the user had trouble with, and long ones, but no names.
+ * In the text of a chapter, they are the words of the chapter instead of the long ones. A text that has moved to another
+ * chapter has none, and is as any other article.
+ */
+export function pickBlanks(text: string, missed: string[], chapterWords?: string[]): string[] {
   const words = text.split(' ').map((word) => word.replace(/^[^a-z]+|[^a-z]+$/gi, ''))
+  if (chapterWords?.length)
+    return words.map((word) => word.toLowerCase()).filter((word) => chapterWords.includes(word) || missed.includes(word))
   const count = words.length > LONG_SENTENCE ? 2 : 1
   const known = words.filter((word) => missed.includes(word.toLowerCase()))
   const long = words

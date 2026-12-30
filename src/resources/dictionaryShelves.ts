@@ -185,6 +185,34 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['jingtong-2024-liu1', '六上'],
             ],
           },
+          {
+            name: '北京版 新教材',
+            note: '三年级起点',
+            next: 'volume',
+            gapsBefore: ['beijing-2024-liu1'],
+            volumes: [
+              ['beijing-2024-san1', '三上'],
+              ['beijing-2024-san2', '三下'],
+              ['beijing-2024-si1', '四上'],
+              ['beijing-2024-si2', '四下'],
+              ['beijing-2024-wu1', '五上'],
+              ['beijing-2024-liu1', '六上'],
+            ],
+          },
+          {
+            name: '教科版（广州） 新教材',
+            note: '三年级起点',
+            next: 'volume',
+            gapsBefore: ['guangzhou-2024-liu1'],
+            volumes: [
+              ['guangzhou-2024-san1', '三上'],
+              ['guangzhou-2024-san2', '三下'],
+              ['guangzhou-2024-si1', '四上'],
+              ['guangzhou-2024-si2', '四下'],
+              ['guangzhou-2024-wu1', '五上'],
+              ['guangzhou-2024-liu1', '六上'],
+            ],
+          },
           { name: '译林版 旧版', volumes: [['Yilin4_2', '四下']] },
           {
             name: '人教版 旧版',
@@ -363,7 +391,27 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['huwai-2024-qi2', '七下'],
             ],
           },
-          { name: '上海 新教材', volumes: [['shanghai-6-2word', '六下']] },
+          {
+            name: '鲁教版 新教材',
+            note: '五四学制',
+            next: 'volume',
+            volumes: [
+              ['lujiao-2024-liu1', '六上'],
+              ['lujiao-2024-liu2', '六下'],
+              ['lujiao-2024-qi1', '七上'],
+            ],
+          },
+          {
+            name: '上海 新教材',
+            note: '五四学制',
+            next: 'volume',
+            volumes: [
+              ['shanghai-2024-liu1', '六上'],
+              ['shanghai-6-2word', '六下'],
+              ['shanghai-2024-qi1', '七上'],
+              ['shanghai-2024-qi2', '七下'],
+            ],
+          },
           {
             name: '人教版 旧版',
             next: 'volume',
@@ -596,11 +644,22 @@ export const dictionaryTabs: DictionaryTab[] = [
         ],
       },
       { name: '公共英语', items: ['pets1', 'pets2', 'pets3-2023', 'pets3', 'pets4', 'pets5'] },
-      { name: '其他考试', items: ['neccs-c', 'english-ab'] },
+      { name: '其他考试', items: ['neccs-c', 'english-ab', 'politics-news-translation'] },
       {
         name: '大学教材',
         accepts: hasTag('大学教材'),
         items: [
+          {
+            name: '新视野 读写教程',
+            note: '第四版',
+            next: 'volume',
+            volumes: [
+              ['nhce4-1', '第一册'],
+              ['nhce4-2', '第二册'],
+              ['nhce4-3', '第三册'],
+              ['nhce4-4', '第四册'],
+            ],
+          },
           {
             name: '新视野 读写教程',
             note: '第三版',
@@ -625,6 +684,17 @@ export const dictionaryTabs: DictionaryTab[] = [
           },
           {
             name: '新标准 综合教程',
+            note: '第三版',
+            next: 'volume',
+            volumes: [
+              ['nsce3-1', '第一册'],
+              ['nsce3-2', '第二册'],
+              ['nsce3-3', '第三册'],
+              ['nsce3-4', '第四册'],
+            ],
+          },
+          {
+            name: '新标准 综合教程',
             note: '第二版',
             next: 'volume',
             volumes: [
@@ -645,6 +715,15 @@ export const dictionaryTabs: DictionaryTab[] = [
               ['nce-major2-4', '第四册'],
               ['nce-major2-5', '第五册'],
               ['nce-major2-6', '第六册'],
+            ],
+          },
+          {
+            name: '英语专业 高级英语',
+            note: '第四版',
+            next: 'volume',
+            volumes: [
+              ['advanced-english4-1', '第一册'],
+              ['advanced-english4-2', '第二册'],
             ],
           },
           {
@@ -895,6 +974,11 @@ export const dictionaryTabs: DictionaryTab[] = [
         ],
       },
       {
+        name: '国际课程',
+        accepts: hasTag('国际课程'),
+        items: ['intl-mathematics', 'intl-physics', 'intl-chemistry', 'intl-biology', 'intl-economics'],
+      },
+      {
         name: '商务 · 托业',
         accepts: hasTag('BEC', 'TOEIC'),
         items: ['bec3', 'bec2', 'bec-preliminary', 'bec-vantage', 'bec-higher', 'TOEIC', 'toeic-3500'],
@@ -1081,11 +1165,13 @@ export const dictionaryTabs: DictionaryTab[] = [
           'job-interview-career',
           'office-daily-english',
           'sports-outdoor-gaming-english',
+          'game-farm-life',
+          'game-block-building',
         ],
       },
       {
-        name: '动词变化 · 短语 · 句型',
-        items: ['irregular-verbs', 'phrasal-verbs-core', 'golden-collocations', 'global-media-idioms'],
+        name: '动词变化 · 拼写 · 短语 · 句型',
+        items: ['irregular-verbs', 'commonly-misspelled-words', 'phrasal-verbs-core', 'golden-collocations', 'global-media-idioms'],
       },
       {
         name: '词根词缀',

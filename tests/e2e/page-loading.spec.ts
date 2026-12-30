@@ -128,7 +128,7 @@ test('an old browser gets the features it lacks, and a new one does not download
 
 for (const { path, script, content } of [
   { path: '/sentences', script: /\/assets\/useSentencePage-/, content: (page: Page) => page.getByTestId('sentence') },
-  { path: '/articles', script: /\/assets\/articleState-/, content: (page: Page) => page.getByText('狼来了') },
+  { path: '/articles', script: /\/assets\/ArticleSource-/, content: (page: Page) => page.getByText('狼来了') },
 ]) {
   test(`${path}: a click on the sidebar counts when the page comes between the press and the release`, async ({ page }) => {
     let release = () => undefined as void

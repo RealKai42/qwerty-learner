@@ -1,6 +1,6 @@
 import { formatDuration, formatNumber } from '../format'
 import type { Stats } from '../stats/collect'
-import { isFinishedArticle } from '../stats/collectTexts'
+import { isReadArticle } from '../stats/collectTexts'
 import { getDayLevel } from '../stats/levels'
 import { getPracticedDictionaries } from '../stats/summarize'
 import { getPosters } from './getPosters'
@@ -28,7 +28,7 @@ function getYearPoster(stats: Stats, lastDay: number, t: TFunction, dictId?: str
   const seconds = Array.from(stats.days.values()).reduce((sum, day) => sum + day.seconds, 0)
   const { value, unit } = formatDuration(seconds)
   const [words, sentences] = [stats.words.length, stats.texts.sentences.length]
-  const articles = stats.texts.articles.filter(isFinishedArticle).length
+  const articles = stats.texts.articles.filter(isReadArticle).length
   const figures = [
     { value: formatNumber(stats.days.size), unit: t('analysis.share.days.unit', { count: stats.days.size }) },
     ...(words > 0
