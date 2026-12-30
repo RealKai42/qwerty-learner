@@ -11,6 +11,7 @@ import Keyboard from './Keyboard'
 import type { KeyboardRef } from './Keyboard'
 import Neighbours from './Neighbours'
 import PhoneHeader from './PhoneHeader'
+import PhoneNotation, { fitNotation } from './PhoneNotation'
 import PhoneSound from './PhoneSound'
 import type { PhoneSoundRef } from './PhoneSound'
 import PhoneWord from './PhoneWord'
@@ -23,10 +24,10 @@ import { allowSound, useCanPlaySound } from './allowSound'
 import { usePhoneKeyboard } from './usePhoneKeyboard'
 import { useWordAttempts } from './useWordAttempt'
 import type { WordAttempt } from './useWordAttempt'
-import { useWordTop } from './useWordTop'
+import { NOTATION, useWordTop } from './useWordTop'
 import UndoToast from '@/components/UndoToast'
 import { getPronunciationText } from '@/components/WordPronunciationIcon'
-import { useIsLow, useIsTight, useIsTooLow } from '@/components/phone/useIsLow'
+import { useIsLow, useIsShort, useIsTight, useIsTooLow } from '@/components/phone/useIsLow'
 import { defaultFontSizeConfig } from '@/constants'
 import useKeySounds from '@/hooks/useKeySounds'
 import { usePreloadPronunciationSound } from '@/hooks/usePronunciation'
@@ -45,6 +46,7 @@ import {
 import { hasPeekedOnPhoneAtom } from '@/store/phoneAtom'
 import { DAILY_REVIEW_ID } from '@/store/wordBookAtom'
 import type { Word } from '@/typings'
+import { getPlainWord, getWrittenWord, hasOwnWriting } from '@/utils/writtenWord'
 import { useAtom, useAtomValue } from 'jotai'
 import { useContext, useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
@@ -58,6 +60,9 @@ const PEEK_DELAY = 150
 /** On its side, a phone has room for a smaller word only. */
 const LOW_WORD_SCALE = 0.8
 const TIGHT_WORD_SCALE = 0.6
+
+/** The part of the width that the written word may take beside the letters to type. */
+const MAX_BESIDE = 0.4
 
 /** The sizes that a user sets for a computer can be too much for a phone. */
 const toScale = (scale: number) => Math.min(1.4, Math.max(0.7, scale))
@@ -91,10 +96,20 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const soundRef = useRef<PhoneSoundRef>(null)
   const isLow = useIsLow()
   const isTight = useIsTight()
-  const wordScale = toScale(foreignFont / defaultFontSizeConfig.foreignFont) * (isTight ? TIGHT_WORD_SCALE : isLow ? LOW_WORD_SCALE : 1)
+  const hasNotation = hasOwnWriting(language)
+  const isShort = useIsShort() && hasNotation
+  const wordScale =
+    toScale(foreignFont / defaultFontSizeConfig.foreignFont) * (isTight ? TIGHT_WORD_SCALE : isLow || isShort ? LOW_WORD_SCALE : 1)
   const textScale = toScale(translateFont / defaultFontSizeConfig.translateFont)
   const wordAreaRef = useRef<HTMLDivElement>(null)
-  const wordTop = useWordTop({ areaRef: wordAreaRef, isLow, wordScale, textScale, hasExample: useAtomValue(isShowExampleAtom) })
+  const wordTop = useWordTop({
+    areaRef: wordAreaRef,
+    isLow,
+    wordScale,
+    textScale,
+    hasExample: useAtomValue(isShowExampleAtom),
+    hasNotation: hasNotation && !isLow,
+  })
 
   const [later] = useState(() => new AfterPaint())
   const attempts = useWordAttempts(later)
@@ -383,6 +398,10 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   usePreloadPronunciationSound(nextWord && getPronunciationText(nextWord, language), nextWord?.notation, isTyping)
 
   const { word, typing } = attemptRef.current
+  const written = getWrittenWord(word, language)
+  const notation = written === word.name ? undefined : fitNotation(written, width, wordScale)
+  const isNotationBeside = isLow && !!notation && notation.width < width * MAX_BESIDE
+  const wordWidth = isNotationBeside ? width - notation.width : width
   const [silentWord, setSilentWord] = useState<Word>()
   // The meaning stays, even when the sound comes after all.
   const onSoundFailedChange = useStableCallback((hasFailed: boolean) => {
@@ -426,7 +445,7 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
   const skippedChapters = useSkippedChapters()
   const isFirstRecall = isDictation && !hasPeeked
   const toast = markedWord ? (
-    <UndoToast text={t('knownWords.addedShort', { word: markedWord.name })} onUndo={undoMarked} />
+    <UndoToast text={t('knownWords.addedShort', { word: getPlainWord(markedWord, language) })} onUndo={undoMarked} />
   ) : movedOn && !isRevealed ? (
     <UndoToast text={movedOn.text} action={movedOn.back?.text} onUndo={movedOn.back?.goBack} />
   ) : skippedChapters ? (
@@ -464,16 +483,28 @@ export default function PhonePractice({ resumedIndex }: PhonePracticeProps) {
           <div className="relative shrink-0" style={{ height: wordTop }}>
             {!isTyping && !isLow && <TodaysReview room={wordTop} />}
           </div>
-          <PhoneWord
-            typing={typing}
-            version={version}
-            width={width}
-            scale={wordScale}
-            isPeeking={isPeeking}
-            wrong={wrong}
-            shakeCount={shakeCount}
-            onPeek={onPeek}
-          />
+          {/* On its side, a phone is wide enough for both in one line, and too low for two. */}
+          <div className={isNotationBeside ? 'flex shrink-0 items-baseline justify-center' : 'contents'}>
+            {notation && (
+              <PhoneNotation
+                written={written}
+                language={language}
+                fontSize={notation.fontSize}
+                height={isNotationBeside ? 0 : NOTATION * wordScale}
+                isHidden={isListening && !isExplained}
+              />
+            )}
+            <PhoneWord
+              typing={typing}
+              version={version}
+              width={wordWidth}
+              scale={wordScale}
+              isPeeking={isPeeking}
+              wrong={wrong}
+              shakeCount={shakeCount}
+              onPeek={onPeek}
+            />
+          </div>
           <div className="flex shrink-0 justify-center px-gutter low:-my-1.5 tight:-my-2.5">
             <PhoneSound
               ref={soundRef}

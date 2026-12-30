@@ -9,11 +9,14 @@ import { getAccuracy } from '../store'
 import HomeScreenTip from './HomeScreenTip'
 import PhoneHeader from './PhoneHeader'
 import style from './index.module.css'
+import WrittenWord from '@/components/WrittenWord'
 import { RowButton } from '@/components/phone/KeyRow'
 import SupportButton from '@/components/phone/SupportButton'
 import { PHONE_BUTTON, PHONE_ICON_BUTTON, PHONE_PRIMARY_BUTTON, TYPED, UNTYPED } from '@/components/phone/styles'
+import { currentDictInfoAtom } from '@/store'
 import type { WordWithIndex } from '@/typings'
 import { formatDuration } from '@/utils'
+import { useAtomValue } from 'jotai'
 import type { MouseEvent, ReactNode } from 'react'
 import { useRef } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -143,12 +146,15 @@ type WordRowsProps = {
 
 function WordRows({ words, className = 'mt-1' }: WordRowsProps) {
   const { t } = useTranslation()
+  const { language } = useAtomValue(currentDictInfoAtom)
   return (
     <ul className={`divide-y divide-border border-t border-border ${className}`}>
       {words.map(({ word, wrongCount, isPeeked }) => (
-        <li key={word.name} className="py-2.5">
+        <li key={`${word.name}-${word.notation}`} className="py-2.5">
           <div className="flex flex-wrap items-baseline gap-x-2.5">
-            <p className={`min-w-0 font-mono text-[17px] leading-snug wrap-break-word ${wrongCount > 0 ? UNTYPED : TYPED}`}>{word.name}</p>
+            <p className={`min-w-0 font-mono text-[17px] leading-snug wrap-break-word ${wrongCount > 0 ? UNTYPED : TYPED}`}>
+              <WrittenWord name={word.name} notation={word.notation} language={language} />
+            </p>
             {(wrongCount > 0 || isPeeked) && (
               <p className="text-sm text-muted-foreground">
                 {wrongCount > 0 ? t('errorBook.mistakeCount', { count: wrongCount }) : t('sentence.result.peeked')}

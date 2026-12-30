@@ -1,6 +1,7 @@
 import { CurrentWordContext } from '../store'
 import { FOCUS_RING } from '@/components/ui/styles'
-import { activeDictationConfigAtom, isShowPrevAndNextWordAtom } from '@/store'
+import { activeDictationConfigAtom, currentDictInfoAtom, isShowPrevAndNextWordAtom } from '@/store'
+import { getPlainWord, getTextLang } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
 import { memo, useContext } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -31,8 +32,10 @@ function Neighbour({ direction, onStep }: NeighboursProps & { direction: 'prev' 
   const { isOpen: isDictation, isListening } = useAtomValue(activeDictationConfigAtom)
   const isNext = direction === 'next'
   const word = words[index + (isNext ? 1 : -1)]
+  const { language } = useAtomValue(currentDictInfoAtom)
   if (!word) return <span />
 
+  const written = getPlainWord(word, language)
   const Icon = isNext ? IconNext : IconPrev
   return (
     <button
@@ -46,8 +49,8 @@ function Neighbour({ direction, onStep }: NeighboursProps & { direction: 'prev' 
       <Icon className="h-5 w-5 shrink-0" />
       {isNamed && (
         <span className="min-w-0">
-          <span className="block truncate font-mono text-[15px] leading-tight">
-            {isNext && isDictation ? word.name.replace(/./g, '_') : word.name}
+          <span lang={getTextLang(language)} className="block truncate font-mono text-[15px] leading-tight">
+            {isNext && isDictation ? written.replace(/./g, '_') : written}
           </span>
           {/* Half of a phone has no room for a meaning, only for its first words. */}
           {isTransVisible && !(isNext && isListening) && (

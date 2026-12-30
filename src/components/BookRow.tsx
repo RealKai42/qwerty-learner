@@ -1,10 +1,12 @@
 import Tooltip from '@/components/Tooltip'
+import WrittenWord from '@/components/WrittenWord'
 import { FOCUS_RING, ICON_BUTTON, ROW_ICON_BUTTON } from '@/components/ui/styles'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { generateWordSoundSrc } from '@/hooks/usePronunciation'
 import { LANG_PRON_MAP } from '@/resources/soundResource'
 import { pronunciationConfigAtom } from '@/store'
 import type { LanguageType } from '@/typings'
+import { getPlainWord } from '@/utils/writtenWord'
 import { useAtomValue } from 'jotai'
 import type { ReactNode } from 'react'
 import { useState } from 'react'
@@ -14,6 +16,7 @@ import IconVolume from '~icons/tabler/volume'
 
 type BookRowProps = {
   word: string
+  /** How the word is written, when that is not how it is typed. */
   notation?: string
   /** What to read aloud, and in which language. Romaji alone does not tell every Japanese reading. */
   sound: { text: string; language: LanguageType; notation?: string }
@@ -65,12 +68,9 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
     playFirst(audio, found, rate)
   }
 
-  const name = (
-    <>
-      {word}
-      {notation && <span className="ml-2 font-sans text-sm text-muted-foreground">{notation}</span>}
-    </>
-  )
+  const { language } = sound
+  const name = <WrittenWord name={word} notation={notation} language={language} isStacked={!isPhone} />
+  const playLabel = t('wordBook.playWord', { word: getPlainWord({ name: word, notation }, language) })
 
   if (isPhone) {
     return (
@@ -94,12 +94,7 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
           </span>
           {isExpanded && <span className="mt-0.5 block text-[13px] text-muted-foreground">{note}</span>}
         </button>
-        <button
-          type="button"
-          onClick={play}
-          aria-label={t('wordBook.playWord', { word })}
-          className={`mt-1 ${ICON_BUTTON} ${remove ? '' : '-mr-3'}`}
-        >
+        <button type="button" onClick={play} aria-label={playLabel} className={`mt-1 ${ICON_BUTTON} ${remove ? '' : '-mr-3'}`}>
           <IconVolume className="h-5 w-5" />
         </button>
         {remove && (
@@ -132,7 +127,7 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
             <span className="min-w-0 font-mono text-base wrap-break-word text-foreground">{name}</span>
           )}
           <Tooltip content={t('common.playPronunciation')}>
-            <button type="button" onClick={play} aria-label={t('wordBook.playWord', { word })} className={ROW_ICON_BUTTON}>
+            <button type="button" onClick={play} aria-label={playLabel} className={ROW_ICON_BUTTON}>
               <IconVolume className="h-[18px] w-[18px]" />
             </button>
           </Tooltip>

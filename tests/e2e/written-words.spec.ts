@@ -1,0 +1,158 @@
+import { addData, wordRecord } from './backup-helpers'
+import { PHONE_OPTIONS, emulatePhone, phoneResults, setBefore, touchKeys, typePhoneWord, waitForResults } from './phone-helpers'
+import { type Page, expect, test, typeMistake } from './setup'
+import type { Locator } from '@playwright/test'
+import { readFileSync } from 'node:fs'
+import { read, utils } from 'xlsx'
+
+const BOY = { name: 'otokonoko', trans: ['男孩'], notation: '男(おとこ)の子(こ)' }
+const FLOWER = { name: 'hana', trans: ['花'], notation: '花(はな)' }
+const NOSE = { name: 'hana', trans: ['鼻子'], notation: '鼻(はな)' }
+const TAPE = { name: 'teepu', trans: ['磁带'], notation: 'テープ' }
+
+async function openJapanese(page: Page, words: object[], storage: Record<string, unknown> = {}) {
+  await page.route('**/dicts/JapVocabList.N5_zh.json', (route) => route.fulfill({ json: words }))
+  await setBefore(page, storage)
+  // The fixture sets CET-4 on every load.
+  await page.addInitScript(() => localStorage.setItem('currentDict', '"japanese002-zh"'))
+  await page.goto('/')
+}
+
+const mistakes = (words: { name: string }[]) => ({
+  wordRecords: words.map(({ name }, index) =>
+    wordRecord(name, Math.floor(Date.now() / 1000) - 60, { dict: 'japanese002-zh', wrongCount: 9 - index }),
+  ),
+})
+
+/** The text without the readings over it. */
+const readBase = (page: Page, testId: string) =>
+  page.getByTestId(testId).evaluate((element) => {
+    const copy = element.cloneNode(true) as HTMLElement
+    copy.querySelectorAll('rt, rp').forEach((reading) => reading.remove())
+    return copy.textContent
+  })
+
+test.describe('on a phone', () => {
+  test.use(PHONE_OPTIONS)
+
+  const openPhone = async (page: Page, words: object[], storage: Record<string, unknown> = {}) => {
+    await emulatePhone(page)
+    await openJapanese(page, words, { hasStartedOnPhone: true, hasPeekedOnPhone: true, ...storage })
+  }
+  const notation = (page: Page) => page.getByTestId('phone-notation')
+  const neighbour = (page: Page, name: string) => page.getByRole('button', { name }).locator('[lang=ja]')
+
+  test('a Japanese word is over its romaji, and the next one and the results are in Japanese too', async ({ page }) => {
+    await openPhone(page, [BOY, TAPE])
+    await expect(notation(page)).toBeVisible()
+    await expect(notation(page)).toHaveAttribute('lang', 'ja')
+    expect(await readBase(page, 'phone-notation')).toBe('男の子')
+    await expect(notation(page).locator('rt').filter({ hasText: 'おとこ' })).toBeVisible()
+    await expect(neighbour(page, '下一个词')).toHaveText('テープ')
+
+    await touchKeys(page, 'x')
+    await page.waitForTimeout(400)
+    await typePhoneWord(page, 'otokonoko')
+    await expect(notation(page)).toHaveText('テープ')
+    await expect(neighbour(page, '上一个词')).toHaveText('男の子')
+    await typePhoneWord(page, 'teepu')
+    await waitForResults(page)
+    const row = phoneResults(page).getByRole('listitem')
+    await expect(row.locator('ruby')).toContainText('男')
+    await expect(row).toContainText('otokonoko')
+  })
+
+  test('the Japanese word would give the answer away to a user who listens', async ({ page }) => {
+    await openPhone(page, [TAPE, BOY], { isListening: true })
+    await expect(page.getByTestId('phone-word')).toBeVisible()
+    await expect(notation(page)).toBeHidden()
+    await expect(neighbour(page, '下一个词')).toHaveText('___')
+  })
+
+  test('an English word has no line over it', async ({ page }) => {
+    await emulatePhone(page)
+    await setBefore(page, { hasStartedOnPhone: true })
+    await page.goto('/')
+    await expect(page.getByTestId('phone-word')).toBeVisible()
+    await expect(notation(page)).toHaveCount(0)
+  })
+
+  for (const [name, viewport] of [
+    ['upright', { width: 320, height: 460 }],
+    ['on its side', { width: 667, height: 320 }],
+  ] as const) {
+    test(`nothing about the word is cut off on a small phone ${name}`, async ({ page }) => {
+      await page.setViewportSize(viewport)
+      const long = { name: 'nikoshitakotohanai', trans: ['最好是'], notation: 'に越(こ)したことはない' }
+      await openPhone(page, [BOY, long])
+      for (const meaning of ['男孩', '最好是']) {
+        const text = page.getByTestId('phone-practice').locator('div').getByText(meaning, { exact: true }).and(page.locator('div'))
+        await expect(text).toBeVisible()
+        const getEdges = (part: Locator) =>
+          part.evaluate((element) => {
+            const { left, right, top, bottom } = element.getBoundingClientRect()
+            return { left, right, top, bottom, hidden: element.scrollHeight - element.clientHeight }
+          })
+        for (const part of [notation(page), page.getByTestId('phone-word'), text]) {
+          const { left, right } = await getEdges(part)
+          expect(left).toBeGreaterThanOrEqual(0)
+          expect(right).toBeLessThanOrEqual(viewport.width)
+        }
+        const { hidden, bottom } = await getEdges(text)
+        expect(hidden).toBeLessThanOrEqual(1)
+        expect(bottom).toBeLessThanOrEqual((await getEdges(page.getByRole('button', { name: '默写' }))).top + 1)
+        if (meaning === '男孩') await touchKeys(page, 'otokonoko')
+      }
+    })
+  }
+})
+
+test('the results show a missed Japanese word as it is written', async ({ page }) => {
+  await openJapanese(page, [BOY])
+  await expect(page.getByText('按任意键开始')).toBeVisible()
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('按任意键开始')).toBeHidden()
+  await typeMistake(page, 'x')
+  await page.keyboard.type('otokonoko', { delay: 60 })
+  const card = page.getByRole('button', { name: /男の子|otokonoko/ })
+  await expect(card.locator('ruby')).toContainText('男')
+  await expect(card.locator('[lang=ja]')).toBeVisible()
+})
+
+test('the error book shows Japanese words as they are written, and all that share the romaji', async ({ page }) => {
+  await openJapanese(page, [BOY, FLOWER, NOSE])
+  await addData(page, mistakes([BOY, FLOWER]))
+  await page.goto('/error-book')
+  const rows = page.getByRole('listitem')
+  await expect(rows.nth(0).locator('ruby')).toContainText('男')
+  await expect(rows.nth(0)).toContainText('otokonoko')
+  // The record does not say which of the two it was.
+  await expect(rows.nth(1).locator('ruby')).toContainText('花')
+  await expect(rows.nth(1).locator('ruby')).toContainText('鼻')
+  await expect(rows.nth(1)).toContainText('花；鼻子')
+
+  const download = page.waitForEvent('download')
+  await page.getByRole('button', { name: '导出' }).click()
+  await page.getByRole('menuitem', { name: /Excel|xlsx/i }).click()
+  const book = read(readFileSync(await (await download).path()))
+  const [first] = utils.sheet_to_json<Record<string, string>>(book.Sheets[book.SheetNames[0]])
+  expect(first).toMatchObject({ 单词: 'otokonoko', 注音: BOY.notation })
+
+  await page.getByRole('button', { name: '查看 男の子 的详细记录' }).click()
+  await expect(page.getByRole('dialog').locator('ruby')).toContainText('男')
+})
+
+test('the statistics show missed Japanese words as they are written, apart from English ones', async ({ page }) => {
+  const ten = { name: 'ten', trans: ['点'], notation: '点(てん)' }
+  await openJapanese(page, [BOY, ten])
+  const { wordRecords } = mistakes([BOY, ten])
+  await addData(page, { wordRecords: [...wordRecords, { ...wordRecords[1], dict: 'cet4', wrongCount: 1 }] })
+  await page.goto('/analysis')
+  const day = page.getByRole('status').filter({ hasText: '打错过' }).getByRole('listitem')
+  await expect(day).toHaveText(['男の子', '点', 'ten'])
+  await expect(day.first()).toHaveAttribute('lang', 'ja')
+  const chip = page.getByRole('listitem').filter({ hasText: '男の子' }).last()
+  await chip.hover()
+  await expect(page.getByRole('tooltip')).toContainText('otokonoko')
+  await expect(page.getByRole('tooltip')).toContainText('男孩')
+})

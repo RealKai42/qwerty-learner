@@ -1,4 +1,5 @@
 import { formatDay } from '../format'
+import { useWrittenWords } from '../hooks/useWordInfo'
 import type { DayStats } from '../stats/collect'
 import { describeDay } from './describeDay'
 import { getDictionaryName } from '@/i18n/dictionary'
@@ -26,7 +27,9 @@ export default function DayDetail({ day, today, stats, articleNames }: DayDetail
     return [t('analysis.day.chapters', { name, total: numbers.length })]
   })
   const articles = Array.from(stats?.articles.keys() ?? [], (id) => articleNames.get(id) ?? t('analysis.articles.deleted'))
-  const mistakes = Array.from(stats?.mistakes ?? []).sort((a, b) => b[1] - a[1])
+  const mistakes = Array.from(stats?.mistakes.values() ?? []).sort((a, b) => b.count - a.count)
+  const shownMistakes = mistakes.slice(0, MAX_WORDS)
+  const getWritten = useWrittenWords(shownMistakes)
 
   return (
     <div role="status" className="min-h-38 rounded-xl bg-muted/60 px-4 py-3.5 text-sm text-secondary-foreground">
@@ -46,11 +49,18 @@ export default function DayDetail({ day, today, stats, articleNames }: DayDetail
             <>
               <p className="mt-2.5 text-[13px] text-muted-foreground">{t('analysis.day.mistakes')}</p>
               <ul className="mt-1 flex flex-wrap gap-1">
-                {mistakes.slice(0, MAX_WORDS).map(([word]) => (
-                  <li key={word} className="max-w-full truncate rounded-sm bg-segment px-1.5 text-[13px] leading-6">
-                    {word}
-                  </li>
-                ))}
+                {shownMistakes.map((mistake) => {
+                  const { text, lang } = getWritten(mistake)
+                  return (
+                    <li
+                      key={`${mistake.dict} ${mistake.word}`}
+                      lang={lang}
+                      className="max-w-full truncate rounded-sm bg-segment px-1.5 text-[13px] leading-6"
+                    >
+                      {text}
+                    </li>
+                  )
+                })}
               </ul>
             </>
           )}
