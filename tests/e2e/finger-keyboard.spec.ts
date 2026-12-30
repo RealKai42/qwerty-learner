@@ -213,7 +213,10 @@ for (const height of [800, 600]) {
 test('the notes of a word take the place of the keyboard while the key is held', async ({ page }) => {
   await setBefore(page, ON)
   await page.goto('/')
+  await expect.poll(() => readWord(page)).toBe('cancel')
   await page.keyboard.press('Enter')
+  await expect(page.getByText(/按任意键/)).toBeHidden()
+  await expect(page.getByText('用法', { exact: true })).toBeVisible()
   await expect(keyboard(page)).toBeVisible()
   await page.keyboard.down('Tab')
   await expect(page.getByTestId('notes')).toBeVisible()
