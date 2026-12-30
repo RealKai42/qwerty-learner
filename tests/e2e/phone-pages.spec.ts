@@ -589,9 +589,12 @@ for (const width of [320, 390]) {
     await emulatePhone(page)
     await page.setViewportSize({ width, height: 664 })
     await page.goto('/gallery?language=ko')
-    const volumes = page.getByRole('group', { name: '延世韩国语' }).getByRole('button')
-    await expect(volumes).toHaveCount(6)
-    const tops = await volumes.evaluateAll((all) => all.map((it) => Math.round(it.getBoundingClientRect().top)))
+    const group = page.getByRole('group', { name: '延世韩国语' })
+    await expect(group.getByRole('button')).toHaveCount(6)
+    // With evaluateAll on the buttons of the group, the page of the test crashes in Firefox.
+    const tops = await group.evaluate((it) =>
+      Array.from(it.querySelectorAll('button')).map((button) => Math.round(button.getBoundingClientRect().top)),
+    )
     expect(tops.slice(0, 3)).toEqual(Array(3).fill(tops[0]))
     expect(tops.slice(3)).toEqual(Array(3).fill(tops[3]))
     expect(tops[3]).toBeGreaterThan(tops[0])
