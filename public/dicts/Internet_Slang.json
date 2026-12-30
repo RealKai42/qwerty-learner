@@ -1,0 +1,3234 @@
+[
+  {
+    "name": "lol",
+    "trans": [
+      "abbr. 哈哈，笑死（只在聊天里用）"
+    ],
+    "usphone": "ˌeloʊˈel",
+    "ukphone": "ˌeləʊˈel"
+  },
+  {
+    "name": "rofl",
+    "trans": [
+      "abbr. 笑到打滚（只在聊天里用）"
+    ],
+    "usphone": "ˈrɑːfl",
+    "ukphone": "ˈrɒfl"
+  },
+  {
+    "name": "omg",
+    "trans": [
+      "abbr. 天哪（聊天和熟人之间用）"
+    ],
+    "usphone": "ˌoʊemˈdʒiː",
+    "ukphone": "ˌəʊemˈdʒiː"
+  },
+  {
+    "name": "btw",
+    "trans": [
+      "abbr. 对了，顺便说一下（聊天用）"
+    ],
+    "usphone": "ˌbaɪ ðə ˈweɪ",
+    "ukphone": "ˌbaɪ ðə ˈweɪ"
+  },
+  {
+    "name": "tbh",
+    "trans": [
+      "abbr. 说实话（聊天用）"
+    ],
+    "usphone": "tə bi ˈɑːnɪst",
+    "ukphone": "tə bi ˈɒnɪst"
+  },
+  {
+    "name": "ngl",
+    "trans": [
+      "abbr. 不骗你，说真的（聊天用）"
+    ],
+    "usphone": "ˌnɑːt ˌɡɑːnə ˈlaɪ",
+    "ukphone": "ˌnɒt ˌɡɒnə ˈlaɪ"
+  },
+  {
+    "name": "imo",
+    "trans": [
+      "abbr. 在我看来（聊天、发帖用）"
+    ],
+    "usphone": "ɪn ˌmaɪ əˈpɪnjən",
+    "ukphone": "ɪn ˌmaɪ əˈpɪnjən"
+  },
+  {
+    "name": "imho",
+    "trans": [
+      "abbr. 依我拙见（聊天、发帖用）"
+    ],
+    "usphone": "ɪn ˌmaɪ ˌhʌmbl əˈpɪnjən",
+    "ukphone": "ɪn ˌmaɪ ˌhʌmbl əˈpɪnjən"
+  },
+  {
+    "name": "idk",
+    "trans": [
+      "abbr. 我不知道（只在聊天里用）"
+    ],
+    "usphone": "ˌaɪ ˌdoʊnt ˈnoʊ",
+    "ukphone": "ˌaɪ ˌdəʊnt ˈnəʊ"
+  },
+  {
+    "name": "idc",
+    "trans": [
+      "abbr. 我无所谓（语气冷，慎用）"
+    ],
+    "usphone": "ˌaɪ ˌdoʊnt ˈker",
+    "ukphone": "ˌaɪ ˌdəʊnt ˈkeə"
+  },
+  {
+    "name": "ikr",
+    "trans": [
+      "abbr. 就是说嘛，可不是吗（聊天用）"
+    ],
+    "usphone": "ˌaɪ ˌnoʊ ˈraɪt",
+    "ukphone": "ˌaɪ ˌnəʊ ˈraɪt"
+  },
+  {
+    "name": "jk",
+    "trans": [
+      "abbr. 开玩笑的（聊天用）"
+    ],
+    "usphone": "ˌdʒeɪˈkeɪ",
+    "ukphone": "ˌdʒeɪˈkeɪ"
+  },
+  {
+    "name": "np",
+    "trans": [
+      "abbr. 没事，不客气（聊天用）"
+    ],
+    "usphone": "ˌnoʊ ˈprɑːbləm",
+    "ukphone": "ˌnəʊ ˈprɒbləm"
+  },
+  {
+    "name": "nvm",
+    "trans": [
+      "abbr. 算了，当我没说（聊天用）"
+    ],
+    "usphone": "ˌnevər ˈmaɪnd",
+    "ukphone": "ˌnevə ˈmaɪnd"
+  },
+  {
+    "name": "ofc",
+    "trans": [
+      "abbr. 当然（只在聊天里用）"
+    ],
+    "usphone": "əv ˈkɔːrs",
+    "ukphone": "əv ˈkɔːs"
+  },
+  {
+    "name": "thx",
+    "trans": [
+      "abbr. 谢了（聊天用，正式场合要写全）"
+    ],
+    "usphone": "θæŋks",
+    "ukphone": "θæŋks"
+  },
+  {
+    "name": "ty",
+    "trans": [
+      "abbr. 谢谢你（聊天用）"
+    ],
+    "usphone": "ˈθæŋk ju",
+    "ukphone": "ˈθæŋk ju"
+  },
+  {
+    "name": "yw",
+    "trans": [
+      "abbr. 不客气（聊天用）"
+    ],
+    "usphone": "jʊr ˈwelkəm",
+    "ukphone": "jɔː ˈwelkəm"
+  },
+  {
+    "name": "pls",
+    "trans": [
+      "abbr. 请，拜托（聊天用）"
+    ],
+    "usphone": "pliːz",
+    "ukphone": "pliːz"
+  },
+  {
+    "name": "nbd",
+    "trans": [
+      "abbr. 小事一桩（聊天用）"
+    ],
+    "usphone": "ˌnoʊ ˌbɪɡ ˈdiːl",
+    "ukphone": "ˌnəʊ ˌbɪɡ ˈdiːl"
+  },
+  {
+    "name": "smh",
+    "trans": [
+      "abbr. 无语，直摇头（聊天用）"
+    ],
+    "usphone": "ˌʃeɪkɪŋ maɪ ˈhed",
+    "ukphone": "ˌʃeɪkɪŋ maɪ ˈhed"
+  },
+  {
+    "name": "fwiw",
+    "trans": [
+      "abbr. 不知有没有用，仅供参考（聊天用）"
+    ],
+    "usphone": "fər ˌwʌt ɪts ˈwɜːrθ",
+    "ukphone": "fə ˌwɒt ɪts ˈwɜːθ"
+  },
+  {
+    "name": "afaik",
+    "trans": [
+      "abbr. 据我所知（聊天、发帖用）"
+    ],
+    "usphone": "əz ˌfɑːr əz ˌaɪ ˈnoʊ",
+    "ukphone": "əz ˌfɑːr əz ˌaɪ ˈnəʊ"
+  },
+  {
+    "name": "iirc",
+    "trans": [
+      "abbr. 如果我没记错（聊天、发帖用）"
+    ],
+    "usphone": "ɪf ˌaɪ rɪˌmembər kəˈrektli",
+    "ukphone": "ɪf ˌaɪ rɪˌmembə kəˈrektli"
+  },
+  {
+    "name": "tbf",
+    "trans": [
+      "abbr. 说句公道话（聊天用）"
+    ],
+    "usphone": "tə bi ˈfer",
+    "ukphone": "tə bi ˈfeə"
+  },
+  {
+    "name": "istg",
+    "trans": [
+      "abbr. 我发誓（只和熟人用）"
+    ],
+    "usphone": "ˌaɪ ˌswer tə ˈɡɑːd",
+    "ukphone": "ˌaɪ ˌsweə tə ˈɡɒd"
+  },
+  {
+    "name": "kk",
+    "trans": [
+      "abbr. 好的好的（只在聊天里用）"
+    ],
+    "usphone": "ˌkeɪˈkeɪ",
+    "ukphone": "ˌkeɪˈkeɪ"
+  },
+  {
+    "name": "brb",
+    "trans": [
+      "abbr. 离开一下，马上回来（聊天用）"
+    ],
+    "usphone": "ˌbi ˌraɪt ˈbæk",
+    "ukphone": "ˌbi ˌraɪt ˈbæk"
+  },
+  {
+    "name": "gtg",
+    "trans": [
+      "abbr. 我得走了（聊天用）"
+    ],
+    "usphone": "ˌɡɑːt tə ˈɡoʊ",
+    "ukphone": "ˌɡɒt tə ˈɡəʊ"
+  },
+  {
+    "name": "ttyl",
+    "trans": [
+      "abbr. 回头再聊（聊天用）"
+    ],
+    "usphone": "ˌtɔːk tə ju ˈleɪtər",
+    "ukphone": "ˌtɔːk tə ju ˈleɪtə"
+  },
+  {
+    "name": "omw",
+    "trans": [
+      "abbr. 在路上了（聊天用）"
+    ],
+    "usphone": "ˌɑːn maɪ ˈweɪ",
+    "ukphone": "ˌɒn maɪ ˈweɪ"
+  },
+  {
+    "name": "lmk",
+    "trans": [
+      "abbr. 跟我说一声（聊天用）"
+    ],
+    "usphone": "ˌlet mi ˈnoʊ",
+    "ukphone": "ˌlet mi ˈnəʊ"
+  },
+  {
+    "name": "hmu",
+    "trans": [
+      "abbr. 找我，联系我（只和熟人用）"
+    ],
+    "usphone": "ˌhɪt mi ˈʌp",
+    "ukphone": "ˌhɪt mi ˈʌp"
+  },
+  {
+    "name": "wyd",
+    "trans": [
+      "abbr. 在干吗呢（只和熟人用）"
+    ],
+    "usphone": "ˌwʌt ər ju ˈduːɪŋ",
+    "ukphone": "ˌwɒt ə ju ˈduːɪŋ"
+  },
+  {
+    "name": "hbu",
+    "trans": [
+      "abbr. 你呢（聊天用）"
+    ],
+    "usphone": "ˌhaʊ əˌbaʊt ˈjuː",
+    "ukphone": "ˌhaʊ əˌbaʊt ˈjuː"
+  },
+  {
+    "name": "rn",
+    "trans": [
+      "abbr. 现在，这会儿（聊天用）"
+    ],
+    "usphone": "ˌraɪt ˈnaʊ",
+    "ukphone": "ˌraɪt ˈnaʊ"
+  },
+  {
+    "name": "asap",
+    "trans": [
+      "abbr. 尽快（工作邮件里也能用，但显得催人）"
+    ],
+    "usphone": "ˌeɪeseɪˈpiː",
+    "ukphone": "ˌeɪeseɪˈpiː"
+  },
+  {
+    "name": "ETA",
+    "trans": [
+      "abbr. 预计到达时间；还有多久到"
+    ],
+    "usphone": "ˌiːtiːˈeɪ",
+    "ukphone": "ˌiːtiːˈeɪ"
+  },
+  {
+    "name": "afk",
+    "trans": [
+      "abbr. 暂时不在电脑前（打游戏、聊天用）"
+    ],
+    "usphone": "ˌeɪefˈkeɪ",
+    "ukphone": "ˌeɪefˈkeɪ"
+  },
+  {
+    "name": "irl",
+    "trans": [
+      "abbr. 在现实生活中，线下（聊天用）"
+    ],
+    "usphone": "ɪn ˌriːəl ˈlaɪf",
+    "ukphone": "ɪn ˌrɪəl ˈlaɪf"
+  },
+  {
+    "name": "bc",
+    "trans": [
+      "abbr. 因为（只在聊天里用）"
+    ],
+    "usphone": "bɪˈkɔːz",
+    "ukphone": "bɪˈkɒz"
+  },
+  {
+    "name": "tmrw",
+    "trans": [
+      "abbr. 明天（只在聊天里用）"
+    ],
+    "usphone": "təˈmɑːroʊ",
+    "ukphone": "təˈmɒrəʊ"
+  },
+  {
+    "name": "gn",
+    "trans": [
+      "abbr. 晚安（聊天用）"
+    ],
+    "usphone": "ˌɡʊd ˈnaɪt",
+    "ukphone": "ˌɡʊd ˈnaɪt"
+  },
+  {
+    "name": "hbd",
+    "trans": [
+      "abbr. 生日快乐（熟人发消息用）"
+    ],
+    "usphone": "ˌhæpi ˈbɜːrθdeɪ",
+    "ukphone": "ˌhæpi ˈbɜːθdeɪ"
+  },
+  {
+    "name": "ily",
+    "trans": [
+      "abbr. 爱你（对家人、好友、恋人用）"
+    ],
+    "usphone": "ˌaɪ ˈlʌv ju",
+    "ukphone": "ˌaɪ ˈlʌv ju"
+  },
+  {
+    "name": "FYI",
+    "trans": [
+      "abbr. 告诉你一声（语气冲时像在顶嘴）"
+    ],
+    "usphone": "ˌefwaɪˈaɪ",
+    "ukphone": "ˌefwaɪˈaɪ"
+  },
+  {
+    "name": "TBD",
+    "trans": [
+      "abbr. 待定（通知和聊天都能用）"
+    ],
+    "usphone": "ˌtiːbiːˈdiː",
+    "ukphone": "ˌtiːbiːˈdiː"
+  },
+  {
+    "name": "TBA",
+    "trans": [
+      "abbr. 待公布（通知用）"
+    ],
+    "usphone": "ˌtiːbiːˈeɪ",
+    "ukphone": "ˌtiːbiːˈeɪ"
+  },
+  {
+    "name": "icymi",
+    "trans": [
+      "abbr. 怕你没看到，再发一次（发帖用）"
+    ],
+    "usphone": "ɪn ˌkeɪs ju ˈmɪst ɪt",
+    "ukphone": "ɪn ˌkeɪs ju ˈmɪst ɪt"
+  },
+  {
+    "name": "FOMO",
+    "trans": [
+      "n. 错失恐惧，怕别人玩自己没赶上"
+    ],
+    "usphone": "ˈfoʊmoʊ",
+    "ukphone": "ˈfəʊməʊ"
+  },
+  {
+    "name": "YOLO",
+    "trans": [
+      "abbr. 人只活一次（做冲动事时的借口）"
+    ],
+    "usphone": "ˈjoʊloʊ",
+    "ukphone": "ˈjəʊləʊ"
+  },
+  {
+    "name": "TMI",
+    "trans": [
+      "abbr. 说太多了，这个我不想知道"
+    ],
+    "usphone": "ˌtiːemˈaɪ",
+    "ukphone": "ˌtiːemˈaɪ"
+  },
+  {
+    "name": "GOAT",
+    "trans": [
+      "n. 史上最强的人"
+    ],
+    "usphone": "ɡoʊt",
+    "ukphone": "ɡəʊt"
+  },
+  {
+    "name": "POV",
+    "trans": [
+      "abbr. 第一视角（短视频标题常用）"
+    ],
+    "usphone": "ˌpiːoʊˈviː",
+    "ukphone": "ˌpiːəʊˈviː"
+  },
+  {
+    "name": "tl;dr",
+    "trans": [
+      "abbr. 太长不看；一句话总结（发帖用）"
+    ],
+    "usphone": "ˌtiːeldiːˈɑːr",
+    "ukphone": "ˌtiːeldiːˈɑː"
+  },
+  {
+    "name": "iykyk",
+    "trans": [
+      "abbr. 懂的都懂（发帖用）"
+    ],
+    "usphone": "ɪf ju ˈnoʊ ju ˈnoʊ",
+    "ukphone": "ɪf ju ˈnəʊ ju ˈnəʊ"
+  },
+  {
+    "name": "OOTD",
+    "trans": [
+      "abbr. 今日穿搭（晒图用）"
+    ],
+    "usphone": "ˌoʊoʊtiːˈdiː",
+    "ukphone": "ˌəʊəʊtiːˈdiː"
+  },
+  {
+    "name": "NSFW",
+    "trans": [
+      "abbr. 不适合上班时打开（内容警告）"
+    ],
+    "usphone": "ˌenesefˈdʌbljuː",
+    "ukphone": "ˌenesefˈdʌbljuː"
+  },
+  {
+    "name": "gg",
+    "trans": [
+      "abbr. 打得不错（一局游戏结束时说）"
+    ],
+    "usphone": "ˌdʒiːˈdʒiː",
+    "ukphone": "ˌdʒiːˈdʒiː"
+  },
+  {
+    "name": "OG",
+    "trans": [
+      "n. 元老，最早的那一个"
+    ],
+    "usphone": "ˌoʊˈdʒiː",
+    "ukphone": "ˌəʊˈdʒiː"
+  },
+  {
+    "name": "bff",
+    "trans": [
+      "abbr. 最好的朋友，死党"
+    ],
+    "usphone": "ˌbiːefˈef",
+    "ukphone": "ˌbiːefˈef"
+  },
+  {
+    "name": "bf",
+    "trans": [
+      "abbr. 男朋友（聊天、发帖用）"
+    ],
+    "usphone": "ˈbɔɪfrend",
+    "ukphone": "ˈbɔɪfrend"
+  },
+  {
+    "name": "AMA",
+    "trans": [
+      "abbr. 有问必答（发帖用）"
+    ],
+    "usphone": "ˌeɪemˈeɪ",
+    "ukphone": "ˌeɪemˈeɪ"
+  },
+  {
+    "name": "aka",
+    "trans": [
+      "abbr. 又名，也就是"
+    ],
+    "usphone": "ˌeɪkeɪˈeɪ",
+    "ukphone": "ˌeɪkeɪˈeɪ"
+  },
+  {
+    "name": "DM",
+    "trans": [
+      "v. 发私信；n. 私信"
+    ],
+    "usphone": "ˌdiːˈem",
+    "ukphone": "ˌdiːˈem"
+  },
+  {
+    "name": "unfollow",
+    "trans": [
+      "v. 取关"
+    ],
+    "usphone": "ˌʌnˈfɑːloʊ",
+    "ukphone": "ˌʌnˈfɒləʊ"
+  },
+  {
+    "name": "unfriend",
+    "trans": [
+      "v. 删好友"
+    ],
+    "usphone": "ˌʌnˈfrend",
+    "ukphone": "ˌʌnˈfrend"
+  },
+  {
+    "name": "mute",
+    "trans": [
+      "v. 静音，屏蔽（对方不知道）"
+    ],
+    "usphone": "mjuːt",
+    "ukphone": "mjuːt"
+  },
+  {
+    "name": "block",
+    "trans": [
+      "v. 拉黑"
+    ],
+    "usphone": "blɑːk",
+    "ukphone": "blɒk"
+  },
+  {
+    "name": "repost",
+    "trans": [
+      "v. 转发"
+    ],
+    "usphone": "ˌriːˈpoʊst",
+    "ukphone": "ˌriːˈpəʊst"
+  },
+  {
+    "name": "go viral",
+    "trans": [
+      "爆红，疯传"
+    ],
+    "usphone": "ˈɡoʊ ˈvaɪrəl",
+    "ukphone": "ˈɡəʊ ˈvaɪrəl"
+  },
+  {
+    "name": "trending",
+    "trans": [
+      "adj. 正在热门榜上的"
+    ],
+    "usphone": "ˈtrendɪŋ",
+    "ukphone": "ˈtrendɪŋ"
+  },
+  {
+    "name": "hashtag",
+    "trans": [
+      "n. 话题标签"
+    ],
+    "usphone": "ˈhæʃtæɡ",
+    "ukphone": "ˈhæʃtæɡ"
+  },
+  {
+    "name": "handle",
+    "trans": [
+      "n. 账号名（@后面那串）"
+    ],
+    "usphone": "ˈhændl",
+    "ukphone": "ˈhændl"
+  },
+  {
+    "name": "story",
+    "trans": [
+      "n. 限时动态（一天后消失）"
+    ],
+    "usphone": "ˈstɔːri",
+    "ukphone": "ˈstɔːri"
+  },
+  {
+    "name": "feed",
+    "trans": [
+      "n. 信息流，刷到的内容"
+    ],
+    "usphone": "fiːd",
+    "ukphone": "fiːd"
+  },
+  {
+    "name": "scroll",
+    "trans": [
+      "v. 滑手机，刷"
+    ],
+    "usphone": "skroʊl",
+    "ukphone": "skrəʊl"
+  },
+  {
+    "name": "doomscroll",
+    "trans": [
+      "v. 停不下来地刷坏消息"
+    ],
+    "usphone": "ˈduːmskroʊl",
+    "ukphone": "ˈduːmskrəʊl"
+  },
+  {
+    "name": "lurk",
+    "trans": [
+      "v. 潜水（只看不说话）"
+    ],
+    "usphone": "lɜːrk",
+    "ukphone": "lɜːk"
+  },
+  {
+    "name": "troll",
+    "trans": [
+      "n. 网上故意惹事的人；v. 故意惹人生气"
+    ],
+    "usphone": "troʊl",
+    "ukphone": "trɒl"
+  },
+  {
+    "name": "clickbait",
+    "trans": [
+      "n. 标题党"
+    ],
+    "usphone": "ˈklɪkˌbeɪt",
+    "ukphone": "ˈklɪkˌbeɪt"
+  },
+  {
+    "name": "spam",
+    "trans": [
+      "n. 垃圾信息；v. 刷屏"
+    ],
+    "usphone": "spæm",
+    "ukphone": "spæm"
+  },
+  {
+    "name": "screenshot",
+    "trans": [
+      "v. 截图；n. 截图"
+    ],
+    "usphone": "ˈskriːnʃɑːt",
+    "ukphone": "ˈskriːnʃɒt"
+  },
+  {
+    "name": "selfie",
+    "trans": [
+      "n. 自拍"
+    ],
+    "usphone": "ˈselfi",
+    "ukphone": "ˈselfi"
+  },
+  {
+    "name": "group chat",
+    "trans": [
+      "群聊"
+    ],
+    "usphone": "ˈɡruːp ˈtʃæt",
+    "ukphone": "ˈɡruːp ˈtʃæt"
+  },
+  {
+    "name": "leave someone on read",
+    "trans": [
+      "已读不回"
+    ],
+    "usphone": "ˈliːv ˈsʌmwʌn ɑːn ˈred",
+    "ukphone": "ˈliːv ˈsʌmwʌn ɒn ˈred"
+  },
+  {
+    "name": "meme",
+    "trans": [
+      "n. 梗图，网络梗"
+    ],
+    "usphone": "miːm",
+    "ukphone": "miːm"
+  },
+  {
+    "name": "netizen",
+    "trans": [
+      "n. 网民（多见于新闻）"
+    ],
+    "usphone": "ˈnetɪzn",
+    "ukphone": "ˈnetɪzn"
+  },
+  {
+    "name": "throwback",
+    "trans": [
+      "n. 怀旧，晒旧照"
+    ],
+    "usphone": "ˈθroʊbæk",
+    "ukphone": "ˈθrəʊbæk"
+  },
+  {
+    "name": "humblebrag",
+    "trans": [
+      "n. 凡尔赛，明贬暗夸自己"
+    ],
+    "usphone": "ˈhʌmblbræɡ",
+    "ukphone": "ˈhʌmblbræɡ"
+  },
+  {
+    "name": "noob",
+    "trans": [
+      "n. 菜鸟，新手（开玩笑地说）"
+    ],
+    "usphone": "nuːb",
+    "ukphone": "nuːb"
+  },
+  {
+    "name": "influencer",
+    "trans": [
+      "n. 网红，博主"
+    ],
+    "usphone": "ˈɪnfluənsər",
+    "ukphone": "ˈɪnfluənsə"
+  },
+  {
+    "name": "content creator",
+    "trans": [
+      "内容创作者，博主"
+    ],
+    "usphone": "ˈkɑːntent kriˈeɪtər",
+    "ukphone": "ˈkɒntent kriˈeɪtə"
+  },
+  {
+    "name": "vlog",
+    "trans": [
+      "n. 视频日志；v. 拍视频日志"
+    ],
+    "usphone": "vlɑːɡ",
+    "ukphone": "vlɒɡ"
+  },
+  {
+    "name": "unboxing",
+    "trans": [
+      "n. 开箱视频"
+    ],
+    "usphone": "ˌʌnˈbɑːksɪŋ",
+    "ukphone": "ˌʌnˈbɒksɪŋ"
+  },
+  {
+    "name": "haul",
+    "trans": [
+      "n. 购物分享，一次买回的一堆东西"
+    ],
+    "usphone": "hɔːl",
+    "ukphone": "hɔːl"
+  },
+  {
+    "name": "livestream",
+    "trans": [
+      "n. 直播；v. 直播"
+    ],
+    "usphone": "ˈlaɪvˌstriːm",
+    "ukphone": "ˈlaɪvˌstriːm"
+  },
+  {
+    "name": "go live",
+    "trans": [
+      "开播，开始直播"
+    ],
+    "usphone": "ˈɡoʊ ˈlaɪv",
+    "ukphone": "ˈɡəʊ ˈlaɪv"
+  },
+  {
+    "name": "collab",
+    "trans": [
+      "n. 合作，联动"
+    ],
+    "usphone": "ˈkoʊlæb",
+    "ukphone": "ˈkəʊlæb"
+  },
+  {
+    "name": "For You page",
+    "trans": [
+      "推荐页，首页推荐"
+    ],
+    "usphone": "ˈfɔːr ˈjuː ˈpeɪdʒ",
+    "ukphone": "ˈfɔː ˈjuː ˈpeɪdʒ"
+  },
+  {
+    "name": "shadow ban",
+    "trans": [
+      "限流（平台不通知就不给曝光）"
+    ],
+    "usphone": "ˈʃædoʊ ˈbæn",
+    "ukphone": "ˈʃædəʊ ˈbæn"
+  },
+  {
+    "name": "binge-watch",
+    "trans": [
+      "v. 一口气刷剧"
+    ],
+    "usphone": "ˈbɪndʒwɑːtʃ",
+    "ukphone": "ˈbɪndʒwɒtʃ"
+  },
+  {
+    "name": "spoiler",
+    "trans": [
+      "n. 剧透"
+    ],
+    "usphone": "ˈspɔɪlər",
+    "ukphone": "ˈspɔɪlə"
+  },
+  {
+    "name": "cliffhanger",
+    "trans": [
+      "n. 吊人胃口的结尾"
+    ],
+    "usphone": "ˈklɪfˌhæŋər",
+    "ukphone": "ˈklɪfˌhæŋə"
+  },
+  {
+    "name": "plot twist",
+    "trans": [
+      "剧情反转"
+    ],
+    "usphone": "ˈplɑːt ˈtwɪst",
+    "ukphone": "ˈplɒt ˈtwɪst"
+  },
+  {
+    "name": "Easter egg",
+    "trans": [
+      "彩蛋（藏在作品里的小惊喜）"
+    ],
+    "usphone": "ˈiːstər ˈeɡ",
+    "ukphone": "ˈiːstə ˈeɡ"
+  },
+  {
+    "name": "fandom",
+    "trans": [
+      "n. 粉丝圈"
+    ],
+    "usphone": "ˈfændəm",
+    "ukphone": "ˈfændəm"
+  },
+  {
+    "name": "fangirl",
+    "trans": [
+      "v. 像追星一样激动；n. 女粉丝"
+    ],
+    "usphone": "ˈfænɡɜːrl",
+    "ukphone": "ˈfænɡɜːl"
+  },
+  {
+    "name": "stan",
+    "trans": [
+      "v. 狂热追捧；n. 铁粉"
+    ],
+    "usphone": "stæn",
+    "ukphone": "stæn"
+  },
+  {
+    "name": "ship",
+    "trans": [
+      "v. 嗑（两个人的）糖，希望两人在一起"
+    ],
+    "usphone": "ʃɪp",
+    "ukphone": "ʃɪp"
+  },
+  {
+    "name": "deepfake",
+    "trans": [
+      "n. 换脸或造假的音视频"
+    ],
+    "usphone": "ˈdiːpˌfeɪk",
+    "ukphone": "ˈdiːpˌfeɪk"
+  },
+  {
+    "name": "glow-up",
+    "trans": [
+      "n. 大变样，逆袭变美"
+    ],
+    "usphone": "ˈɡloʊʌp",
+    "ukphone": "ˈɡləʊʌp"
+  },
+  {
+    "name": "main character energy",
+    "trans": [
+      "把自己当主角的气场"
+    ],
+    "usphone": "ˈmeɪn ˈkærəktər ˈenərdʒi",
+    "ukphone": "ˈmeɪn ˈkærəktə ˈenədʒi"
+  },
+  {
+    "name": "earworm",
+    "trans": [
+      "n. 洗脑歌"
+    ],
+    "usphone": "ˈɪrwɜːrm",
+    "ukphone": "ˈɪəwɜːm"
+  },
+  {
+    "name": "photobomb",
+    "trans": [
+      "v. 抢镜，乱入别人的照片"
+    ],
+    "usphone": "ˈfoʊtoʊbɑːm",
+    "ukphone": "ˈfəʊtəʊbɒm"
+  },
+  {
+    "name": "emoji",
+    "trans": [
+      "n. 表情符号"
+    ],
+    "usphone": "ɪˈmoʊdʒi",
+    "ukphone": "ɪˈməʊdʒi"
+  },
+  {
+    "name": "thumbs up",
+    "trans": [
+      "竖大拇指，点赞"
+    ],
+    "usphone": "ˈθʌmz ˈʌp",
+    "ukphone": "ˈθʌmz ˈʌp"
+  },
+  {
+    "name": "facepalm",
+    "trans": [
+      "n. 捂脸；v. 捂脸"
+    ],
+    "usphone": "ˈfeɪspɑːm",
+    "ukphone": "ˈfeɪspɑːm"
+  },
+  {
+    "name": "eye roll",
+    "trans": [
+      "翻白眼"
+    ],
+    "usphone": "ˈaɪ ˈroʊl",
+    "ukphone": "ˈaɪ ˈrəʊl"
+  },
+  {
+    "name": "side-eye",
+    "trans": [
+      "n. 斜眼看，鄙视的眼神"
+    ],
+    "usphone": "ˈsaɪdaɪ",
+    "ukphone": "ˈsaɪdaɪ"
+  },
+  {
+    "name": "chef's kiss",
+    "trans": [
+      "绝了（像厨师飞吻，表示完美）"
+    ],
+    "usphone": "ˈʃefs ˈkɪs",
+    "ukphone": "ˈʃefs ˈkɪs"
+  },
+  {
+    "name": "mic drop",
+    "trans": [
+      "说完帅气退场（一句话绝杀）"
+    ],
+    "usphone": "ˈmaɪk ˈdrɑːp",
+    "ukphone": "ˈmaɪk ˈdrɒp"
+  },
+  {
+    "name": "ugh",
+    "trans": [
+      "int. 唉，烦死了（表示厌烦）"
+    ],
+    "usphone": "ʌɡ",
+    "ukphone": "ʌɡ"
+  },
+  {
+    "name": "yikes",
+    "trans": [
+      "int. 哎哟，糟糕（尴尬或吃惊）"
+    ],
+    "usphone": "jaɪks",
+    "ukphone": "jaɪks"
+  },
+  {
+    "name": "oops",
+    "trans": [
+      "int. 哎呀（犯小错时说）"
+    ],
+    "usphone": "uːps",
+    "ukphone": "ʊps"
+  },
+  {
+    "name": "phew",
+    "trans": [
+      "int. 呼，松了口气"
+    ],
+    "usphone": "fjuː",
+    "ukphone": "fjuː"
+  },
+  {
+    "name": "aww",
+    "trans": [
+      "int. 哇，好可爱；好感动"
+    ],
+    "usphone": "ɔː",
+    "ukphone": "ɔː"
+  },
+  {
+    "name": "meh",
+    "trans": [
+      "int. 一般般，没劲"
+    ],
+    "usphone": "me",
+    "ukphone": "me"
+  },
+  {
+    "name": "duh",
+    "trans": [
+      "int. 废话，这还用说（对长辈、上级别用）"
+    ],
+    "usphone": "dʌ",
+    "ukphone": "dɜː"
+  },
+  {
+    "name": "whoa",
+    "trans": [
+      "int. 哇，等等（吃惊或让人停下）"
+    ],
+    "usphone": "woʊ",
+    "ukphone": "wəʊ"
+  },
+  {
+    "name": "jinx",
+    "trans": [
+      "int. 异口同声时抢着喊的话；n. 扫把星"
+    ],
+    "usphone": "dʒɪŋks",
+    "ukphone": "dʒɪŋks"
+  },
+  {
+    "name": "no way",
+    "trans": [
+      "不会吧（表示惊讶）；没门"
+    ],
+    "usphone": "ˈnoʊ ˈweɪ",
+    "ukphone": "ˈnəʊ ˈweɪ"
+  },
+  {
+    "name": "are you kidding me",
+    "trans": [
+      "你逗我呢（吃惊或生气）"
+    ],
+    "usphone": "ˈɑːr ˈjuː ˈkɪdɪŋ miː",
+    "ukphone": "ˈɑː ˈjuː ˈkɪdɪŋ miː"
+  },
+  {
+    "name": "get out of here",
+    "trans": [
+      "少来，不会吧（表示不信）"
+    ],
+    "usphone": "ˈɡet ˈaʊt əv ˈhɪr",
+    "ukphone": "ˈɡet ˈaʊt əv ˈhɪə"
+  },
+  {
+    "name": "knock on wood",
+    "trans": [
+      "老天保佑（怕说了好话不灵）"
+    ],
+    "usphone": "ˈnɑːk ɑːn ˈwʊd",
+    "ukphone": "ˈnɒk ɒn ˈwʊd"
+  },
+  {
+    "name": "bruh",
+    "trans": [
+      "int. 老兄，不是吧（无语时说）"
+    ],
+    "usphone": "brʌ",
+    "ukphone": "brʌ"
+  },
+  {
+    "name": "awesome",
+    "trans": [
+      "adj. 超棒的"
+    ],
+    "usphone": "ˈɔːsəm",
+    "ukphone": "ˈɔːsəm"
+  },
+  {
+    "name": "lit",
+    "trans": [
+      "adj. （气氛）很嗨的，精彩的"
+    ],
+    "usphone": "lɪt",
+    "ukphone": "lɪt"
+  },
+  {
+    "name": "fire",
+    "trans": [
+      "adj. 太绝了，特别好的"
+    ],
+    "usphone": "ˈfaɪər",
+    "ukphone": "ˈfaɪə"
+  },
+  {
+    "name": "slay",
+    "trans": [
+      "v. 表现惊艳，美翻、帅翻"
+    ],
+    "usphone": "sleɪ",
+    "ukphone": "sleɪ"
+  },
+  {
+    "name": "iconic",
+    "trans": [
+      "adj. 经典的，封神的"
+    ],
+    "usphone": "aɪˈkɑːnɪk",
+    "ukphone": "aɪˈkɒnɪk"
+  },
+  {
+    "name": "legit",
+    "trans": [
+      "adv. 真的，确实；adj. 靠谱的"
+    ],
+    "usphone": "lɪˈdʒɪt",
+    "ukphone": "lɪˈdʒɪt"
+  },
+  {
+    "name": "no cap",
+    "trans": [
+      "不骗你，真的（只和同龄人说）"
+    ],
+    "usphone": "ˈnoʊ ˈkæp",
+    "ukphone": "ˈnəʊ ˈkæp"
+  },
+  {
+    "name": "lowkey",
+    "trans": [
+      "adv. 有点，暗暗地"
+    ],
+    "usphone": "ˌloʊˈkiː",
+    "ukphone": "ˌləʊˈkiː"
+  },
+  {
+    "name": "highkey",
+    "trans": [
+      "adv. 非常，毫不掩饰地"
+    ],
+    "usphone": "ˌhaɪˈkiː",
+    "ukphone": "ˌhaɪˈkiː"
+  },
+  {
+    "name": "bussin",
+    "trans": [
+      "adj. 超级好吃的（只和同龄人说）"
+    ],
+    "usphone": "ˈbʌsɪn",
+    "ukphone": "ˈbʌsɪn"
+  },
+  {
+    "name": "hit different",
+    "trans": [
+      "感觉就是不一样（特别好）"
+    ],
+    "usphone": "ˈhɪt ˈdɪfrənt",
+    "ukphone": "ˈhɪt ˈdɪfrənt"
+  },
+  {
+    "name": "on point",
+    "trans": [
+      "恰到好处，很到位"
+    ],
+    "usphone": "ɑːn ˈpɔɪnt",
+    "ukphone": "ɒn ˈpɔɪnt"
+  },
+  {
+    "name": "kudos",
+    "trans": [
+      "n. 佩服，点赞（工作里也能用）"
+    ],
+    "usphone": "ˈkuːdɑːs",
+    "ukphone": "ˈkjuːdɒs"
+  },
+  {
+    "name": "props to",
+    "trans": [
+      "向……致敬，该夸夸"
+    ],
+    "usphone": "ˈprɑːps tə",
+    "ukphone": "ˈprɒps tə"
+  },
+  {
+    "name": "nail it",
+    "trans": [
+      "完美搞定，干得漂亮"
+    ],
+    "usphone": "ˈneɪl ˈɪt",
+    "ukphone": "ˈneɪl ˈɪt"
+  },
+  {
+    "name": "you got this",
+    "trans": [
+      "你能行的（给人打气）"
+    ],
+    "usphone": "ˈjuː ˈɡɑːt ˈðɪs",
+    "ukphone": "ˈjuː ˈɡɒt ˈðɪs"
+  },
+  {
+    "name": "way to go",
+    "trans": [
+      "干得好（夸熟人或小辈）"
+    ],
+    "usphone": "ˈweɪ tə ˈɡoʊ",
+    "ukphone": "ˈweɪ tə ˈɡəʊ"
+  },
+  {
+    "name": "same here",
+    "trans": [
+      "我也是"
+    ],
+    "usphone": "ˈseɪm ˈhɪr",
+    "ukphone": "ˈseɪm ˈhɪə"
+  },
+  {
+    "name": "tell me about it",
+    "trans": [
+      "可不是嘛，我太懂了"
+    ],
+    "usphone": "ˈtel miː əˈbaʊt ˈɪt",
+    "ukphone": "ˈtel miː əˈbaʊt ˈɪt"
+  },
+  {
+    "name": "you can say that again",
+    "trans": [
+      "说得太对了"
+    ],
+    "usphone": "ˈjuː ˈkæn ˈseɪ ˈðæt əˈɡen",
+    "ukphone": "ˈjuː ˈkæn ˈseɪ ˈðæt əˈɡen"
+  },
+  {
+    "name": "hear me out",
+    "trans": [
+      "先听我说完（提奇怪建议前说）"
+    ],
+    "usphone": "ˈhɪr miː ˈaʊt",
+    "ukphone": "ˈhɪə miː ˈaʊt"
+  },
+  {
+    "name": "facts",
+    "trans": [
+      "int. 说得对，事实（附和用）"
+    ],
+    "usphone": "fækts",
+    "ukphone": "fækts"
+  },
+  {
+    "name": "bet",
+    "trans": [
+      "int. 行，没问题（只和同龄人说）"
+    ],
+    "usphone": "bet",
+    "ukphone": "bet"
+  },
+  {
+    "name": "say less",
+    "trans": [
+      "懂了，不用多说（只和同龄人说）"
+    ],
+    "usphone": "ˈseɪ ˈles",
+    "ukphone": "ˈseɪ ˈles"
+  },
+  {
+    "name": "rent-free",
+    "trans": [
+      "adv. （歌、画面）在脑子里赶都赶不走"
+    ],
+    "usphone": "ˌrentˈfriː",
+    "ukphone": "ˌrentˈfriː"
+  },
+  {
+    "name": "understood the assignment",
+    "trans": [
+      "完全懂要求，表现满分"
+    ],
+    "usphone": "ˌʌndərˈstʊd ðə əˈsaɪnmənt",
+    "ukphone": "ˌʌndəˈstʊd ðə əˈsaɪnmənt"
+  },
+  {
+    "name": "drip",
+    "trans": [
+      "n. 时髦的穿搭（只和同龄人说）"
+    ],
+    "usphone": "drɪp",
+    "ukphone": "drɪp"
+  },
+  {
+    "name": "cringe",
+    "trans": [
+      "adj. 尬死人的；v. 尴尬到脚趾抠地"
+    ],
+    "usphone": "krɪndʒ",
+    "ukphone": "krɪndʒ"
+  },
+  {
+    "name": "mid",
+    "trans": [
+      "adj. 平庸，不过如此（只和同龄人说）"
+    ],
+    "usphone": "mɪd",
+    "ukphone": "mɪd"
+  },
+  {
+    "name": "sus",
+    "trans": [
+      "adj. 可疑的（只和同龄人说）"
+    ],
+    "usphone": "sʌs",
+    "ukphone": "sʌs"
+  },
+  {
+    "name": "sketchy",
+    "trans": [
+      "adj. 不靠谱的，有点吓人的"
+    ],
+    "usphone": "ˈsketʃi",
+    "ukphone": "ˈsketʃi"
+  },
+  {
+    "name": "shady",
+    "trans": [
+      "adj. 鬼鬼祟祟的，不老实的"
+    ],
+    "usphone": "ˈʃeɪdi",
+    "ukphone": "ˈʃeɪdi"
+  },
+  {
+    "name": "salty",
+    "trans": [
+      "adj. 不服气的，酸溜溜的"
+    ],
+    "usphone": "ˈsɔːlti",
+    "ukphone": "ˈsɔːlti"
+  },
+  {
+    "name": "petty",
+    "trans": [
+      "adj. 小心眼的"
+    ],
+    "usphone": "ˈpeti",
+    "ukphone": "ˈpeti"
+  },
+  {
+    "name": "extra",
+    "trans": [
+      "adj. 戏太多的，过于夸张的"
+    ],
+    "usphone": "ˈekstrə",
+    "ukphone": "ˈekstrə"
+  },
+  {
+    "name": "cheesy",
+    "trans": [
+      "adj. 俗套肉麻的，土味的"
+    ],
+    "usphone": "ˈtʃiːzi",
+    "ukphone": "ˈtʃiːzi"
+  },
+  {
+    "name": "corny",
+    "trans": [
+      "adj. 老掉牙的，土的"
+    ],
+    "usphone": "ˈkɔːrni",
+    "ukphone": "ˈkɔːni"
+  },
+  {
+    "name": "snarky",
+    "trans": [
+      "adj. 说话带刺的"
+    ],
+    "usphone": "ˈsnɑːrki",
+    "ukphone": "ˈsnɑːki"
+  },
+  {
+    "name": "bummer",
+    "trans": [
+      "n. 扫兴的事，真可惜"
+    ],
+    "usphone": "ˈbʌmər",
+    "ukphone": "ˈbʌmə"
+  },
+  {
+    "name": "fail",
+    "trans": [
+      "n. 翻车，失败"
+    ],
+    "usphone": "feɪl",
+    "ukphone": "feɪl"
+  },
+  {
+    "name": "dumpster fire",
+    "trans": [
+      "一团糟，烂摊子"
+    ],
+    "usphone": "ˈdʌmpstər ˈfaɪər",
+    "ukphone": "ˈdʌmpstə ˈfaɪə"
+  },
+  {
+    "name": "over it",
+    "trans": [
+      "受够了，不在乎了"
+    ],
+    "usphone": "ˈoʊvər ˈɪt",
+    "ukphone": "ˈəʊvə ˈɪt"
+  },
+  {
+    "name": "fed up",
+    "trans": [
+      "受够了，厌倦了"
+    ],
+    "usphone": "ˈfed ˈʌp",
+    "ukphone": "ˈfed ˈʌp"
+  },
+  {
+    "name": "get on someone's nerves",
+    "trans": [
+      "惹人心烦"
+    ],
+    "usphone": "ˈɡet ɑːn ˈsʌmwʌnz ˈnɜːrvz",
+    "ukphone": "ˈɡet ɒn ˈsʌmwʌnz ˈnɜːvz"
+  },
+  {
+    "name": "pet peeve",
+    "trans": [
+      "最受不了的小事"
+    ],
+    "usphone": "ˈpet ˈpiːv",
+    "ukphone": "ˈpet ˈpiːv"
+  },
+  {
+    "name": "throw shade",
+    "trans": [
+      "暗讽，内涵别人"
+    ],
+    "usphone": "ˈθroʊ ˈʃeɪd",
+    "ukphone": "ˈθrəʊ ˈʃeɪd"
+  },
+  {
+    "name": "spill the tea",
+    "trans": [
+      "爆料，说八卦"
+    ],
+    "usphone": "ˈspɪl ðə ˈtiː",
+    "ukphone": "ˈspɪl ðə ˈtiː"
+  },
+  {
+    "name": "clap back",
+    "trans": [
+      "回怼，犀利反击"
+    ],
+    "usphone": "ˈklæp ˈbæk",
+    "ukphone": "ˈklæp ˈbæk"
+  },
+  {
+    "name": "roast",
+    "trans": [
+      "v. （开玩笑地）吐槽，损"
+    ],
+    "usphone": "roʊst",
+    "ukphone": "rəʊst"
+  },
+  {
+    "name": "call someone out",
+    "trans": [
+      "当面指出，公开点名批评"
+    ],
+    "usphone": "ˈkɔːl ˈsʌmwʌn ˈaʊt",
+    "ukphone": "ˈkɔːl ˈsʌmwʌn ˈaʊt"
+  },
+  {
+    "name": "cancel",
+    "trans": [
+      "v. （网友）抵制，封杀"
+    ],
+    "usphone": "ˈkænsl",
+    "ukphone": "ˈkænsl"
+  },
+  {
+    "name": "whatever",
+    "trans": [
+      "int. 随便吧，懒得理你（很没礼貌）"
+    ],
+    "usphone": "wʌtˈevər",
+    "ukphone": "wɒtˈevə"
+  },
+  {
+    "name": "cut it out",
+    "trans": [
+      "别闹了，住手"
+    ],
+    "usphone": "ˈkʌt ˈɪt ˈaʊt",
+    "ukphone": "ˈkʌt ˈɪt ˈaʊt"
+  },
+  {
+    "name": "flex",
+    "trans": [
+      "v. 炫耀；n. 拿来炫的事"
+    ],
+    "usphone": "fleks",
+    "ukphone": "fleks"
+  },
+  {
+    "name": "take the L",
+    "trans": [
+      "认栽，认输"
+    ],
+    "usphone": "ˈteɪk ðə ˈel",
+    "ukphone": "ˈteɪk ðə ˈel"
+  },
+  {
+    "name": "bestie",
+    "trans": [
+      "n. 闺蜜，好姐妹"
+    ],
+    "usphone": "ˈbesti",
+    "ukphone": "ˈbesti"
+  },
+  {
+    "name": "buddy",
+    "trans": [
+      "n. 哥们儿，伙伴（对陌生人说可能有火药味）"
+    ],
+    "usphone": "ˈbʌdi",
+    "ukphone": "ˈbʌdi"
+  },
+  {
+    "name": "bro",
+    "trans": [
+      "n. 兄弟，哥们儿（熟人之间）"
+    ],
+    "usphone": "broʊ",
+    "ukphone": "brəʊ"
+  },
+  {
+    "name": "fam",
+    "trans": [
+      "n. 家人们，自己人"
+    ],
+    "usphone": "fæm",
+    "ukphone": "fæm"
+  },
+  {
+    "name": "hang out",
+    "trans": [
+      "一起玩，待着"
+    ],
+    "usphone": "ˈhæŋ ˈaʊt",
+    "ukphone": "ˈhæŋ ˈaʊt"
+  },
+  {
+    "name": "catch up",
+    "trans": [
+      "叙旧，聊聊近况"
+    ],
+    "usphone": "ˈkætʃ ˈʌp",
+    "ukphone": "ˈkætʃ ˈʌp"
+  },
+  {
+    "name": "click",
+    "trans": [
+      "v. 一见如故，合得来"
+    ],
+    "usphone": "klɪk",
+    "ukphone": "klɪk"
+  },
+  {
+    "name": "have someone's back",
+    "trans": [
+      "挺某人，做后盾"
+    ],
+    "usphone": "ˈhæv ˈsʌmwʌnz ˈbæk",
+    "ukphone": "ˈhæv ˈsʌmwʌnz ˈbæk"
+  },
+  {
+    "name": "ride or die",
+    "trans": [
+      "铁到底的朋友"
+    ],
+    "usphone": "ˈraɪd ˈɔːr ˈdaɪ",
+    "ukphone": "ˈraɪd ˈɔː ˈdaɪ"
+  },
+  {
+    "name": "inside joke",
+    "trans": [
+      "只有自己人懂的笑话"
+    ],
+    "usphone": "ˌɪnˈsaɪd ˈdʒoʊk",
+    "ukphone": "ˌɪnˈsaɪd ˈdʒəʊk"
+  },
+  {
+    "name": "third wheel",
+    "trans": [
+      "电灯泡"
+    ],
+    "usphone": "ˈθɜːrd ˈwiːl",
+    "ukphone": "ˈθɜːd ˈwiːl"
+  },
+  {
+    "name": "plus-one",
+    "trans": [
+      "n. （可以带去的）同伴"
+    ],
+    "usphone": "ˌplʌsˈwʌn",
+    "ukphone": "ˌplʌsˈwʌn"
+  },
+  {
+    "name": "frenemy",
+    "trans": [
+      "n. 亦敌亦友的人"
+    ],
+    "usphone": "ˈfrenəmi",
+    "ukphone": "ˈfrenəmi"
+  },
+  {
+    "name": "flaky",
+    "trans": [
+      "adj. 爱放鸽子的，不靠谱的"
+    ],
+    "usphone": "ˈfleɪki",
+    "ukphone": "ˈfleɪki"
+  },
+  {
+    "name": "bail",
+    "trans": [
+      "v. 临时爽约，先溜"
+    ],
+    "usphone": "beɪl",
+    "ukphone": "beɪl"
+  },
+  {
+    "name": "stand someone up",
+    "trans": [
+      "放鸽子（约好了人没来）"
+    ],
+    "usphone": "ˈstænd ˈsʌmwʌn ˈʌp",
+    "ukphone": "ˈstænd ˈsʌmwʌn ˈʌp"
+  },
+  {
+    "name": "ghost",
+    "trans": [
+      "v. 突然断联，玩消失"
+    ],
+    "usphone": "ɡoʊst",
+    "ukphone": "ɡəʊst"
+  },
+  {
+    "name": "toxic",
+    "trans": [
+      "adj. （人、关系）有毒的，消耗人的"
+    ],
+    "usphone": "ˈtɑːksɪk",
+    "ukphone": "ˈtɒksɪk"
+  },
+  {
+    "name": "drama",
+    "trans": [
+      "n. 狗血是非，闹心事"
+    ],
+    "usphone": "ˈdrɑːmə",
+    "ukphone": "ˈdrɑːmə"
+  },
+  {
+    "name": "drama queen",
+    "trans": [
+      "戏精，小题大做的人"
+    ],
+    "usphone": "ˈdrɑːmə ˈkwiːn",
+    "ukphone": "ˈdrɑːmə ˈkwiːn"
+  },
+  {
+    "name": "gaslight",
+    "trans": [
+      "v. （用谎话让人怀疑自己）精神操控"
+    ],
+    "usphone": "ˈɡæslaɪt",
+    "ukphone": "ˈɡæslaɪt"
+  },
+  {
+    "name": "crush",
+    "trans": [
+      "n. 暗恋，暗恋的人"
+    ],
+    "usphone": "krʌʃ",
+    "ukphone": "krʌʃ"
+  },
+  {
+    "name": "have a thing for",
+    "trans": [
+      "对……有好感，特别喜欢"
+    ],
+    "usphone": "ˈhæv ə ˈθɪŋ fər",
+    "ukphone": "ˈhæv ə ˈθɪŋ fə"
+  },
+  {
+    "name": "flirt",
+    "trans": [
+      "v. 调情，撩"
+    ],
+    "usphone": "flɜːrt",
+    "ukphone": "flɜːt"
+  },
+  {
+    "name": "hit on",
+    "trans": [
+      "搭讪（可能让人反感）"
+    ],
+    "usphone": "ˈhɪt ˈɑːn",
+    "ukphone": "ˈhɪt ˈɒn"
+  },
+  {
+    "name": "pick-up line",
+    "trans": [
+      "搭讪的话，土味情话"
+    ],
+    "usphone": "ˈpɪkʌp ˈlaɪn",
+    "ukphone": "ˈpɪkʌp ˈlaɪn"
+  },
+  {
+    "name": "rizz",
+    "trans": [
+      "n. 撩人的魅力（只和同龄人说）"
+    ],
+    "usphone": "rɪz",
+    "ukphone": "rɪz"
+  },
+  {
+    "name": "ask someone out",
+    "trans": [
+      "约某人（出去约会）"
+    ],
+    "usphone": "ˈæsk ˈsʌmwʌn ˈaʊt",
+    "ukphone": "ˈɑːsk ˈsʌmwʌn ˈaʊt"
+  },
+  {
+    "name": "blind date",
+    "trans": [
+      "相亲，和没见过的人约会"
+    ],
+    "usphone": "ˈblaɪnd ˈdeɪt",
+    "ukphone": "ˈblaɪnd ˈdeɪt"
+  },
+  {
+    "name": "swipe right",
+    "trans": [
+      "向右滑（表示喜欢）"
+    ],
+    "usphone": "ˈswaɪp ˈraɪt",
+    "ukphone": "ˈswaɪp ˈraɪt"
+  },
+  {
+    "name": "catfish",
+    "trans": [
+      "v. 用假照片假身份骗人；n. 网恋骗子"
+    ],
+    "usphone": "ˈkætfɪʃ",
+    "ukphone": "ˈkætfɪʃ"
+  },
+  {
+    "name": "talking stage",
+    "trans": [
+      "暧昧期（聊着但没在一起）"
+    ],
+    "usphone": "ˈtɔːkɪŋ ˈsteɪdʒ",
+    "ukphone": "ˈtɔːkɪŋ ˈsteɪdʒ"
+  },
+  {
+    "name": "situationship",
+    "trans": [
+      "n. 说不清的关系（像恋爱又没确定）"
+    ],
+    "usphone": "ˌsɪtʃuˈeɪʃnʃɪp",
+    "ukphone": "ˌsɪtʃuˈeɪʃnʃɪp"
+  },
+  {
+    "name": "red flag",
+    "trans": [
+      "危险信号（对方有问题）"
+    ],
+    "usphone": "ˈred ˈflæɡ",
+    "ukphone": "ˈred ˈflæɡ"
+  },
+  {
+    "name": "green flag",
+    "trans": [
+      "加分项，靠谱的信号"
+    ],
+    "usphone": "ˈɡriːn ˈflæɡ",
+    "ukphone": "ˈɡriːn ˈflæɡ"
+  },
+  {
+    "name": "ick",
+    "trans": [
+      "n. 突然下头的感觉"
+    ],
+    "usphone": "ɪk",
+    "ukphone": "ɪk"
+  },
+  {
+    "name": "deal-breaker",
+    "trans": [
+      "n. 不能接受的底线问题"
+    ],
+    "usphone": "ˈdiːlˌbreɪkər",
+    "ukphone": "ˈdiːlˌbreɪkə"
+  },
+  {
+    "name": "out of someone's league",
+    "trans": [
+      "高攀不上的"
+    ],
+    "usphone": "ˈaʊt əv ˈsʌmwʌnz ˈliːɡ",
+    "ukphone": "ˈaʊt əv ˈsʌmwʌnz ˈliːɡ"
+  },
+  {
+    "name": "friend zone",
+    "trans": [
+      "只被当朋友（的处境）"
+    ],
+    "usphone": "ˈfrend ˈzoʊn",
+    "ukphone": "ˈfrend ˈzəʊn"
+  },
+  {
+    "name": "play hard to get",
+    "trans": [
+      "欲擒故纵"
+    ],
+    "usphone": "ˈpleɪ ˈhɑːrd tə ˈɡet",
+    "ukphone": "ˈpleɪ ˈhɑːd tə ˈɡet"
+  },
+  {
+    "name": "butterflies",
+    "trans": [
+      "n. 小鹿乱撞，心里紧张"
+    ],
+    "usphone": "ˈbʌtərflaɪz",
+    "ukphone": "ˈbʌtəflaɪz"
+  },
+  {
+    "name": "love bombing",
+    "trans": [
+      "爱意轰炸（用过度的好来控制人）"
+    ],
+    "usphone": "ˈlʌv ˈbɑːmɪŋ",
+    "ukphone": "ˈlʌv ˈbɒmɪŋ"
+  },
+  {
+    "name": "exclusive",
+    "trans": [
+      "adj. 确定关系，只和彼此约会的"
+    ],
+    "usphone": "ɪkˈskluːsɪv",
+    "ukphone": "ɪkˈskluːsɪv"
+  },
+  {
+    "name": "make it official",
+    "trans": [
+      "正式在一起，公开关系"
+    ],
+    "usphone": "ˈmeɪk ˈɪt əˈfɪʃl",
+    "ukphone": "ˈmeɪk ˈɪt əˈfɪʃl"
+  },
+  {
+    "name": "soft launch",
+    "trans": [
+      "暗示有对象（只露手不露脸）"
+    ],
+    "usphone": "ˈsɔːft ˈlɔːntʃ",
+    "ukphone": "ˈsɒft ˈlɔːntʃ"
+  },
+  {
+    "name": "PDA",
+    "trans": [
+      "n. 当众秀恩爱"
+    ],
+    "usphone": "ˌpiːdiːˈeɪ",
+    "ukphone": "ˌpiːdiːˈeɪ"
+  },
+  {
+    "name": "ex",
+    "trans": [
+      "n. 前任"
+    ],
+    "usphone": "eks",
+    "ukphone": "eks"
+  },
+  {
+    "name": "dump",
+    "trans": [
+      "v. 甩（人）"
+    ],
+    "usphone": "dʌmp",
+    "ukphone": "dʌmp"
+  },
+  {
+    "name": "on the rebound",
+    "trans": [
+      "失恋疗伤期（急着找下一个）"
+    ],
+    "usphone": "ɑːn ðə rɪˈbaʊnd",
+    "ukphone": "ɒn ðə rɪˈbaʊnd"
+  },
+  {
+    "name": "OOO",
+    "trans": [
+      "abbr. 休假中，不在办公室"
+    ],
+    "usphone": "ˌoʊoʊˈoʊ",
+    "ukphone": "ˌəʊəʊˈəʊ"
+  },
+  {
+    "name": "WFH",
+    "trans": [
+      "abbr. 在家办公"
+    ],
+    "usphone": "ˌdʌbljuːefˈeɪtʃ",
+    "ukphone": "ˌdʌbljuːefˈeɪtʃ"
+  },
+  {
+    "name": "EOD",
+    "trans": [
+      "abbr. 下班前，今天之内"
+    ],
+    "usphone": "ˌiːoʊˈdiː",
+    "ukphone": "ˌiːəʊˈdiː"
+  },
+  {
+    "name": "side hustle",
+    "trans": [
+      "副业"
+    ],
+    "usphone": "ˈsaɪd ˈhʌsl",
+    "ukphone": "ˈsaɪd ˈhʌsl"
+  },
+  {
+    "name": "nine-to-five",
+    "trans": [
+      "n. 朝九晚五的工作"
+    ],
+    "usphone": "ˌnaɪntəˈfaɪv",
+    "ukphone": "ˌnaɪntəˈfaɪv"
+  },
+  {
+    "name": "burnout",
+    "trans": [
+      "n. 累垮，倦怠"
+    ],
+    "usphone": "ˈbɜːrnaʊt",
+    "ukphone": "ˈbɜːnaʊt"
+  },
+  {
+    "name": "swamped",
+    "trans": [
+      "adj. 忙得不可开交的"
+    ],
+    "usphone": "swɑːmpt",
+    "ukphone": "swɒmpt"
+  },
+  {
+    "name": "crunch time",
+    "trans": [
+      "冲刺期，最忙的关头"
+    ],
+    "usphone": "ˈkrʌntʃ ˈtaɪm",
+    "ukphone": "ˈkrʌntʃ ˈtaɪm"
+  },
+  {
+    "name": "pull an all-nighter",
+    "trans": [
+      "通宵（学习或工作）"
+    ],
+    "usphone": "ˈpʊl æn ˌɔːlˈnaɪtər",
+    "ukphone": "ˈpʊl æn ˌɔːlˈnaɪtə"
+  },
+  {
+    "name": "wing it",
+    "trans": [
+      "临场发挥，没准备就上"
+    ],
+    "usphone": "ˈwɪŋ ˈɪt",
+    "ukphone": "ˈwɪŋ ˈɪt"
+  },
+  {
+    "name": "slack off",
+    "trans": [
+      "偷懒，摸鱼"
+    ],
+    "usphone": "ˈslæk ˈɔːf",
+    "ukphone": "ˈslæk ˈɒf"
+  },
+  {
+    "name": "skive",
+    "trans": [
+      "v. 翘班，逃课（英式）"
+    ],
+    "usphone": "skaɪv",
+    "ukphone": "skaɪv"
+  },
+  {
+    "name": "play hooky",
+    "trans": [
+      "逃学，翘班（美式）"
+    ],
+    "usphone": "ˈpleɪ ˈhʊki",
+    "ukphone": "ˈpleɪ ˈhʊki"
+  },
+  {
+    "name": "quiet quitting",
+    "trans": [
+      "只做分内事，拒绝加班加戏"
+    ],
+    "usphone": "ˈkwaɪət ˈkwɪtɪŋ",
+    "ukphone": "ˈkwaɪət ˈkwɪtɪŋ"
+  },
+  {
+    "name": "call in sick",
+    "trans": [
+      "打电话请病假"
+    ],
+    "usphone": "ˈkɔːl ɪn ˈsɪk",
+    "ukphone": "ˈkɔːl ɪn ˈsɪk"
+  },
+  {
+    "name": "mental health day",
+    "trans": [
+      "心情假（休一天缓缓）"
+    ],
+    "usphone": "ˈmentl ˈhelθ ˈdeɪ",
+    "ukphone": "ˈmentl ˈhelθ ˈdeɪ"
+  },
+  {
+    "name": "call it a day",
+    "trans": [
+      "今天就到这儿，收工"
+    ],
+    "usphone": "ˈkɔːl ˈɪt ə ˈdeɪ",
+    "ukphone": "ˈkɔːl ˈɪt ə ˈdeɪ"
+  },
+  {
+    "name": "get the sack",
+    "trans": [
+      "被炒鱿鱼（英式）"
+    ],
+    "usphone": "ˈɡet ðə ˈsæk",
+    "ukphone": "ˈɡet ðə ˈsæk"
+  },
+  {
+    "name": "nepo baby",
+    "trans": [
+      "靠家里关系的二代"
+    ],
+    "usphone": "ˈnepoʊ ˈbeɪbi",
+    "ukphone": "ˈnepəʊ ˈbeɪbi"
+  },
+  {
+    "name": "adulting",
+    "trans": [
+      "n. 做大人该做的事（带自嘲）"
+    ],
+    "usphone": "əˈdʌltɪŋ",
+    "ukphone": "ˈædʌltɪŋ"
+  },
+  {
+    "name": "life hack",
+    "trans": [
+      "生活小妙招"
+    ],
+    "usphone": "ˈlaɪf ˈhæk",
+    "ukphone": "ˈlaɪf ˈhæk"
+  },
+  {
+    "name": "broke",
+    "trans": [
+      "adj. 没钱的，穷得叮当响"
+    ],
+    "usphone": "broʊk",
+    "ukphone": "brəʊk"
+  },
+  {
+    "name": "buck",
+    "trans": [
+      "n. 一块钱（美元，口语）"
+    ],
+    "usphone": "bʌk",
+    "ukphone": "bʌk"
+  },
+  {
+    "name": "grand",
+    "trans": [
+      "n. 一千块（单复数一样）"
+    ],
+    "usphone": "ɡrænd",
+    "ukphone": "ɡrænd"
+  },
+  {
+    "name": "cost an arm and a leg",
+    "trans": [
+      "（东西）贵得要命"
+    ],
+    "usphone": "ˈkɔːst æn ˈɑːrm ən ə ˈleɡ",
+    "ukphone": "ˈkɒst æn ˈɑːm ən ə ˈleɡ"
+  },
+  {
+    "name": "rip-off",
+    "trans": [
+      "n. 坑钱的东西，宰客"
+    ],
+    "usphone": "ˈrɪpɔːf",
+    "ukphone": "ˈrɪpɒf"
+  },
+  {
+    "name": "steal",
+    "trans": [
+      "n. 超划算的东西，捡漏"
+    ],
+    "usphone": "stiːl",
+    "ukphone": "stiːl"
+  },
+  {
+    "name": "pricey",
+    "trans": [
+      "adj. 有点贵的"
+    ],
+    "usphone": "ˈpraɪsi",
+    "ukphone": "ˈpraɪsi"
+  },
+  {
+    "name": "dirt cheap",
+    "trans": [
+      "便宜得要命"
+    ],
+    "usphone": "ˈdɜːrt ˈtʃiːp",
+    "ukphone": "ˈdɜːt ˈtʃiːp"
+  },
+  {
+    "name": "splurge",
+    "trans": [
+      "v. 狠心花一笔，挥霍"
+    ],
+    "usphone": "splɜːrdʒ",
+    "ukphone": "splɜːdʒ"
+  },
+  {
+    "name": "treat oneself",
+    "trans": [
+      "犒劳自己"
+    ],
+    "usphone": "ˈtriːt wʌnˈself",
+    "ukphone": "ˈtriːt wʌnˈself"
+  },
+  {
+    "name": "my treat",
+    "trans": [
+      "我请客"
+    ],
+    "usphone": "ˈmaɪ ˈtriːt",
+    "ukphone": "ˈmaɪ ˈtriːt"
+  },
+  {
+    "name": "go Dutch",
+    "trans": [
+      "各付各的，AA制"
+    ],
+    "usphone": "ˈɡoʊ ˈdʌtʃ",
+    "ukphone": "ˈɡəʊ ˈdʌtʃ"
+  },
+  {
+    "name": "chip in",
+    "trans": [
+      "凑份子"
+    ],
+    "usphone": "ˈtʃɪp ˈɪn",
+    "ukphone": "ˈtʃɪp ˈɪn"
+  },
+  {
+    "name": "freebie",
+    "trans": [
+      "n. 免费赠品"
+    ],
+    "usphone": "ˈfriːbiː",
+    "ukphone": "ˈfriːbi"
+  },
+  {
+    "name": "cheapskate",
+    "trans": [
+      "n. 小气鬼，铁公鸡"
+    ],
+    "usphone": "ˈtʃiːpskeɪt",
+    "ukphone": "ˈtʃiːpskeɪt"
+  },
+  {
+    "name": "stingy",
+    "trans": [
+      "adj. 小气的"
+    ],
+    "usphone": "ˈstɪndʒi",
+    "ukphone": "ˈstɪndʒi"
+  },
+  {
+    "name": "loaded",
+    "trans": [
+      "adj. 很有钱的"
+    ],
+    "usphone": "ˈloʊdɪd",
+    "ukphone": "ˈləʊdɪd"
+  },
+  {
+    "name": "bougie",
+    "trans": [
+      "adj. 装高级的，讲究排场的"
+    ],
+    "usphone": "ˈbuːʒi",
+    "ukphone": "ˈbuːʒi"
+  },
+  {
+    "name": "foodie",
+    "trans": [
+      "n. 吃货"
+    ],
+    "usphone": "ˈfuːdi",
+    "ukphone": "ˈfuːdi"
+  },
+  {
+    "name": "grab a bite",
+    "trans": [
+      "随便吃点"
+    ],
+    "usphone": "ˈɡræb ə ˈbaɪt",
+    "ukphone": "ˈɡræb ə ˈbaɪt"
+  },
+  {
+    "name": "hangry",
+    "trans": [
+      "adj. 饿到发火的"
+    ],
+    "usphone": "ˈhæŋɡri",
+    "ukphone": "ˈhæŋɡri"
+  },
+  {
+    "name": "stuffed",
+    "trans": [
+      "adj. 吃撑了的"
+    ],
+    "usphone": "stʌft",
+    "ukphone": "stʌft"
+  },
+  {
+    "name": "food coma",
+    "trans": [
+      "饭后犯困，晕碳"
+    ],
+    "usphone": "ˈfuːd ˈkoʊmə",
+    "ukphone": "ˈfuːd ˈkəʊmə"
+  },
+  {
+    "name": "pig out",
+    "trans": [
+      "大吃一顿"
+    ],
+    "usphone": "ˈpɪɡ ˈaʊt",
+    "ukphone": "ˈpɪɡ ˈaʊt"
+  },
+  {
+    "name": "comfort food",
+    "trans": [
+      "吃了暖心的家常菜"
+    ],
+    "usphone": "ˈkʌmfərt ˈfuːd",
+    "ukphone": "ˈkʌmfət ˈfuːd"
+  },
+  {
+    "name": "guilty pleasure",
+    "trans": [
+      "不好意思承认的爱好"
+    ],
+    "usphone": "ˈɡɪlti ˈpleʒər",
+    "ukphone": "ˈɡɪlti ˈpleʒə"
+  },
+  {
+    "name": "BYOB",
+    "trans": [
+      "abbr. 自带酒水（请柬、餐厅用）"
+    ],
+    "usphone": "ˌbiːwaɪoʊˈbiː",
+    "ukphone": "ˌbiːwaɪəʊˈbiː"
+  },
+  {
+    "name": "tipsy",
+    "trans": [
+      "adj. 微醺的"
+    ],
+    "usphone": "ˈtɪpsi",
+    "ukphone": "ˈtɪpsi"
+  },
+  {
+    "name": "hungover",
+    "trans": [
+      "adj. 宿醉难受的"
+    ],
+    "usphone": "ˌhʌŋˈoʊvər",
+    "ukphone": "ˌhʌŋˈəʊvə"
+  },
+  {
+    "name": "designated driver",
+    "trans": [
+      "负责开车、不喝酒的人"
+    ],
+    "usphone": "ˈdezɪɡneɪtɪd ˈdraɪvər",
+    "ukphone": "ˈdezɪɡneɪtɪd ˈdraɪvə"
+  },
+  {
+    "name": "party pooper",
+    "trans": [
+      "扫兴的人"
+    ],
+    "usphone": "ˈpɑːrti ˈpuːpər",
+    "ukphone": "ˈpɑːti ˈpuːpə"
+  },
+  {
+    "name": "night owl",
+    "trans": [
+      "夜猫子"
+    ],
+    "usphone": "ˈnaɪt ˈaʊl",
+    "ukphone": "ˈnaɪt ˈaʊl"
+  },
+  {
+    "name": "couch potato",
+    "trans": [
+      "沙发土豆，老窝着看电视的人"
+    ],
+    "usphone": "ˈkaʊtʃ pəˈteɪtoʊ",
+    "ukphone": "ˈkaʊtʃ pəˈteɪtəʊ"
+  },
+  {
+    "name": "staycation",
+    "trans": [
+      "n. 就近度假，宅家度假"
+    ],
+    "usphone": "ˌsteɪˈkeɪʃn",
+    "ukphone": "ˌsteɪˈkeɪʃn"
+  },
+  {
+    "name": "bucket list",
+    "trans": [
+      "人生必做清单"
+    ],
+    "usphone": "ˈbʌkɪt ˈlɪst",
+    "ukphone": "ˈbʌkɪt ˈlɪst"
+  },
+  {
+    "name": "gym rat",
+    "trans": [
+      "健身狂"
+    ],
+    "usphone": "ˈdʒɪm ˈræt",
+    "ukphone": "ˈdʒɪm ˈræt"
+  },
+  {
+    "name": "chill",
+    "trans": [
+      "v. 放松，待着；adj. 随和的，悠闲的"
+    ],
+    "usphone": "tʃɪl",
+    "ukphone": "tʃɪl"
+  },
+  {
+    "name": "hyped",
+    "trans": [
+      "adj. 超激动的，超期待的"
+    ],
+    "usphone": "haɪpt",
+    "ukphone": "haɪpt"
+  },
+  {
+    "name": "stoked",
+    "trans": [
+      "adj. 特别高兴的"
+    ],
+    "usphone": "stoʊkt",
+    "ukphone": "stəʊkt"
+  },
+  {
+    "name": "over the moon",
+    "trans": [
+      "高兴坏了"
+    ],
+    "usphone": "ˈoʊvər ðə ˈmuːn",
+    "ukphone": "ˈəʊvə ðə ˈmuːn"
+  },
+  {
+    "name": "bummed",
+    "trans": [
+      "adj. 失落的，沮丧的"
+    ],
+    "usphone": "bʌmd",
+    "ukphone": "bʌmd"
+  },
+  {
+    "name": "in one's feelings",
+    "trans": [
+      "多愁善感，情绪上头"
+    ],
+    "usphone": "ɪn ˈwʌnz ˈfiːlɪŋz",
+    "ukphone": "ɪn ˈwʌnz ˈfiːlɪŋz"
+  },
+  {
+    "name": "freak out",
+    "trans": [
+      "慌了，抓狂"
+    ],
+    "usphone": "ˈfriːk ˈaʊt",
+    "ukphone": "ˈfriːk ˈaʊt"
+  },
+  {
+    "name": "lose it",
+    "trans": [
+      "绷不住，失控（大笑或大怒）"
+    ],
+    "usphone": "ˈluːz ˈɪt",
+    "ukphone": "ˈluːz ˈɪt"
+  },
+  {
+    "name": "zone out",
+    "trans": [
+      "走神，发呆"
+    ],
+    "usphone": "ˈzoʊn ˈaʊt",
+    "ukphone": "ˈzəʊn ˈaʊt"
+  },
+  {
+    "name": "brain fog",
+    "trans": [
+      "脑子发懵，转不动"
+    ],
+    "usphone": "ˈbreɪn ˈfɔːɡ",
+    "ukphone": "ˈbreɪn ˈfɒɡ"
+  },
+  {
+    "name": "can't even",
+    "trans": [
+      "无语了，说不出话来"
+    ],
+    "usphone": "ˈkænt ˈiːvn",
+    "ukphone": "ˈkɑːnt ˈiːvən"
+  },
+  {
+    "name": "dead",
+    "trans": [
+      "adj. 笑死了；累死了"
+    ],
+    "usphone": "ded",
+    "ukphone": "ded"
+  },
+  {
+    "name": "shook",
+    "trans": [
+      "adj. 惊呆了的（只和同龄人说）"
+    ],
+    "usphone": "ʃʊk",
+    "ukphone": "ʃʊk"
+  },
+  {
+    "name": "clingy",
+    "trans": [
+      "adj. 黏人的"
+    ],
+    "usphone": "ˈklɪŋi",
+    "ukphone": "ˈklɪŋi"
+  },
+  {
+    "name": "vibe",
+    "trans": [
+      "n. 氛围，感觉；v. 合拍"
+    ],
+    "usphone": "vaɪb",
+    "ukphone": "vaɪb"
+  },
+  {
+    "name": "good vibes",
+    "trans": [
+      "好心情，正能量"
+    ],
+    "usphone": "ˈɡʊd ˈvaɪbz",
+    "ukphone": "ˈɡʊd ˈvaɪbz"
+  },
+  {
+    "name": "touch grass",
+    "trans": [
+      "（别老上网）出门走走"
+    ],
+    "usphone": "ˈtʌtʃ ˈɡræs",
+    "ukphone": "ˈtʌtʃ ˈɡrɑːs"
+  },
+  {
+    "name": "self-care",
+    "trans": [
+      "n. 善待自己，自我照顾"
+    ],
+    "usphone": "ˌselfˈker",
+    "ukphone": "ˌselfˈkeə"
+  },
+  {
+    "name": "gonna",
+    "trans": [
+      "v. 将要，会（口语写法，作文里别用）"
+    ],
+    "usphone": "ˈɡɑːnə",
+    "ukphone": "ˈɡɒnə"
+  },
+  {
+    "name": "wanna",
+    "trans": [
+      "v. 想要（口语写法，作文里别用）"
+    ],
+    "usphone": "ˈwɑːnə",
+    "ukphone": "ˈwɒnə"
+  },
+  {
+    "name": "gotta",
+    "trans": [
+      "v. 得，必须（口语写法）"
+    ],
+    "usphone": "ˈɡɑːtə",
+    "ukphone": "ˈɡɒtə"
+  },
+  {
+    "name": "kinda",
+    "trans": [
+      "adv. 有点儿（口语写法）"
+    ],
+    "usphone": "ˈkaɪndə",
+    "ukphone": "ˈkaɪndə"
+  },
+  {
+    "name": "sorta",
+    "trans": [
+      "adv. 有点，算是（口语写法）"
+    ],
+    "usphone": "ˈsɔːrtə",
+    "ukphone": "ˈsɔːtə"
+  },
+  {
+    "name": "lemme",
+    "trans": [
+      "v. 让我（口语写法）"
+    ],
+    "usphone": "ˈlemi",
+    "ukphone": "ˈlemi"
+  },
+  {
+    "name": "gimme",
+    "trans": [
+      "v. 给我（口语写法，只对熟人说）"
+    ],
+    "usphone": "ˈɡɪmi",
+    "ukphone": "ˈɡɪmi"
+  },
+  {
+    "name": "dunno",
+    "trans": [
+      "v. 不知道（口语写法）"
+    ],
+    "usphone": "dəˈnoʊ",
+    "ukphone": "dəˈnəʊ"
+  },
+  {
+    "name": "ain't",
+    "trans": [
+      "v. 不是，没有（不规范，听得懂就好）"
+    ],
+    "usphone": "eɪnt",
+    "ukphone": "eɪnt"
+  },
+  {
+    "name": "'cause",
+    "trans": [
+      "conj. 因为（口语写法）"
+    ],
+    "usphone": "kəz",
+    "ukphone": "kəz"
+  },
+  {
+    "name": "outta",
+    "trans": [
+      "prep. 出……之外（口语写法）"
+    ],
+    "usphone": "ˈaʊtə",
+    "ukphone": "ˈaʊtə"
+  },
+  {
+    "name": "shoulda",
+    "trans": [
+      "v. 本该（口语写法）"
+    ],
+    "usphone": "ˈʃʊdə",
+    "ukphone": "ˈʃʊdə"
+  },
+  {
+    "name": "tryna",
+    "trans": [
+      "v. 正想，在努力（只在聊天里用）"
+    ],
+    "usphone": "ˈtraɪnə",
+    "ukphone": "ˈtraɪnə"
+  },
+  {
+    "name": "whatcha",
+    "trans": [
+      "pron. 你……什么（口语写法）"
+    ],
+    "usphone": "ˈwʌtʃə",
+    "ukphone": "ˈwɒtʃə"
+  },
+  {
+    "name": "gotcha",
+    "trans": [
+      "int. 明白了；逗你的"
+    ],
+    "usphone": "ˈɡɑːtʃə",
+    "ukphone": "ˈɡɒtʃə"
+  },
+  {
+    "name": "c'mon",
+    "trans": [
+      "int. 快点；拜托，得了吧"
+    ],
+    "usphone": "kəˈmɑːn",
+    "ukphone": "kəˈmɒn"
+  },
+  {
+    "name": "y'all",
+    "trans": [
+      "pron. 你们大家（美国南方起，现在很普遍）"
+    ],
+    "usphone": "jɔːl",
+    "ukphone": "jɔːl"
+  },
+  {
+    "name": "yup",
+    "trans": [
+      "int. 对，嗯（随意，对上级说是的更好）"
+    ],
+    "usphone": "jʌp",
+    "ukphone": "jʌp"
+  },
+  {
+    "name": "nope",
+    "trans": [
+      "int. 不，没有（随意）"
+    ],
+    "usphone": "noʊp",
+    "ukphone": "nəʊp"
+  },
+  {
+    "name": "nah",
+    "trans": [
+      "int. 不了，不用（只和熟人说）"
+    ],
+    "usphone": "nɑː",
+    "ukphone": "nɑː"
+  },
+  {
+    "name": "I'm good",
+    "trans": [
+      "我不用了，谢谢（婉拒）"
+    ],
+    "usphone": "ˈaɪm ˈɡʊd",
+    "ukphone": "ˈaɪm ˈɡʊd"
+  },
+  {
+    "name": "I'm down",
+    "trans": [
+      "我加入，我愿意"
+    ],
+    "usphone": "ˈaɪm ˈdaʊn",
+    "ukphone": "ˈaɪm ˈdaʊn"
+  },
+  {
+    "name": "my bad",
+    "trans": [
+      "怪我，我的错（小错才用）"
+    ],
+    "usphone": "ˈmaɪ ˈbæd",
+    "ukphone": "ˈmaɪ ˈbæd"
+  },
+  {
+    "name": "no worries",
+    "trans": [
+      "没事，别放心上"
+    ],
+    "usphone": "ˈnoʊ ˈwɜːriz",
+    "ukphone": "ˈnəʊ ˈwʌriz"
+  },
+  {
+    "name": "no biggie",
+    "trans": [
+      "没什么大不了的"
+    ],
+    "usphone": "ˈnoʊ ˈbɪɡi",
+    "ukphone": "ˈnəʊ ˈbɪɡi"
+  },
+  {
+    "name": "for real",
+    "trans": [
+      "真的，说真的；真的吗"
+    ],
+    "usphone": "fər ˈriːəl",
+    "ukphone": "fə ˈriːəl"
+  },
+  {
+    "name": "what's up",
+    "trans": [
+      "最近怎么样；怎么了"
+    ],
+    "usphone": "ˈwʌts ˈʌp",
+    "ukphone": "ˈwɒts ˈʌp"
+  },
+  {
+    "name": "long story short",
+    "trans": [
+      "长话短说"
+    ],
+    "usphone": "ˈlɔːŋ ˈstɔːri ˈʃɔːrt",
+    "ukphone": "ˈlɒŋ ˈstɔːri ˈʃɔːt"
+  },
+  {
+    "name": "never mind",
+    "trans": [
+      "算了，没关系"
+    ],
+    "usphone": "ˈnevər ˈmaɪnd",
+    "ukphone": "ˈnevə ˈmaɪnd"
+  },
+  {
+    "name": "it is what it is",
+    "trans": [
+      "就这样吧，没办法的事"
+    ],
+    "usphone": "ˈɪt ˈɪz ˈwʌt ˈɪt ˈɪz",
+    "ukphone": "ˈɪt ˈɪz ˈwɒt ˈɪt ˈɪz"
+  },
+  {
+    "name": "hang in there",
+    "trans": [
+      "撑住，再坚持一下"
+    ],
+    "usphone": "ˈhæŋ ɪn ˈðer",
+    "ukphone": "ˈhæŋ ɪn ˈðeə"
+  },
+  {
+    "name": "heads-up",
+    "trans": [
+      "n. 提前打的招呼，提醒"
+    ],
+    "usphone": "ˈhedzʌp",
+    "ukphone": "ˈhedzʌp"
+  },
+  {
+    "name": "no-brainer",
+    "trans": [
+      "n. 不用想就能决定的事"
+    ],
+    "usphone": "ˌnoʊˈbreɪnər",
+    "ukphone": "ˌnəʊˈbreɪnə"
+  },
+  {
+    "name": "hit the sack",
+    "trans": [
+      "去睡觉"
+    ],
+    "usphone": "ˈhɪt ðə ˈsæk",
+    "ukphone": "ˈhɪt ðə ˈsæk"
+  },
+  {
+    "name": "sleep in",
+    "trans": [
+      "睡懒觉"
+    ],
+    "usphone": "ˈsliːp ˈɪn",
+    "ukphone": "ˈsliːp ˈɪn"
+  },
+  {
+    "name": "dude",
+    "trans": [
+      "n. 哥们儿，老兄（男女熟人都行，上级别用）"
+    ],
+    "usphone": "duːd",
+    "ukphone": "duːd"
+  },
+  {
+    "name": "you guys",
+    "trans": [
+      "你们（男女都行）"
+    ],
+    "usphone": "ˈjuː ˈɡaɪz",
+    "ukphone": "ˈjuː ˈɡaɪz"
+  },
+  {
+    "name": "howdy",
+    "trans": [
+      "int. 你好（美国南部、西部）"
+    ],
+    "usphone": "ˈhaʊdi",
+    "ukphone": "ˈhaʊdi"
+  },
+  {
+    "name": "shoot",
+    "trans": [
+      "int. 糟了；（你）说吧"
+    ],
+    "usphone": "ʃuːt",
+    "ukphone": "ʃuːt"
+  },
+  {
+    "name": "rain check",
+    "trans": [
+      "改天再约（婉拒）"
+    ],
+    "usphone": "ˈreɪn ˈtʃek",
+    "ukphone": "ˈreɪn ˈtʃek"
+  },
+  {
+    "name": "dibs",
+    "trans": [
+      "n. 归我了，我先占的"
+    ],
+    "usphone": "dɪbz",
+    "ukphone": "dɪbz"
+  },
+  {
+    "name": "call shotgun",
+    "trans": [
+      "抢坐副驾驶"
+    ],
+    "usphone": "ˈkɔːl ˈʃɑːtɡʌn",
+    "ukphone": "ˈkɔːl ˈʃɒtɡʌn"
+  },
+  {
+    "name": "hit the road",
+    "trans": [
+      "上路，出发"
+    ],
+    "usphone": "ˈhɪt ðə ˈroʊd",
+    "ukphone": "ˈhɪt ðə ˈrəʊd"
+  },
+  {
+    "name": "hang tight",
+    "trans": [
+      "稍等，别急"
+    ],
+    "usphone": "ˈhæŋ ˈtaɪt",
+    "ukphone": "ˈhæŋ ˈtaɪt"
+  },
+  {
+    "name": "swing by",
+    "trans": [
+      "顺路过来一下"
+    ],
+    "usphone": "ˈswɪŋ baɪ",
+    "ukphone": "ˈswɪŋ baɪ"
+  },
+  {
+    "name": "a ton of",
+    "trans": [
+      "一大堆"
+    ],
+    "usphone": "ə ˈtʌn əv",
+    "ukphone": "ə ˈtʌn əv"
+  },
+  {
+    "name": "hella",
+    "trans": [
+      "adv. 超级，非常（年轻人用，加州起）"
+    ],
+    "usphone": "ˈhelə",
+    "ukphone": "ˈhelə"
+  },
+  {
+    "name": "klutz",
+    "trans": [
+      "n. 笨手笨脚的人"
+    ],
+    "usphone": "klʌts",
+    "ukphone": "klʌts"
+  },
+  {
+    "name": "comfy",
+    "trans": [
+      "adj. 舒服的"
+    ],
+    "usphone": "ˈkʌmfi",
+    "ukphone": "ˈkʌmfi"
+  },
+  {
+    "name": "ballpark figure",
+    "trans": [
+      "大概的数字"
+    ],
+    "usphone": "ˈbɔːlpɑːrk ˈfɪɡjər",
+    "ukphone": "ˈbɔːlpɑːk ˈfɪɡə"
+  },
+  {
+    "name": "hands down",
+    "trans": [
+      "毫无疑问，绝对"
+    ],
+    "usphone": "ˈhændz ˈdaʊn",
+    "ukphone": "ˈhændz ˈdaʊn"
+  },
+  {
+    "name": "ace",
+    "trans": [
+      "v. 考得极好，轻松拿下"
+    ],
+    "usphone": "eɪs",
+    "ukphone": "eɪs"
+  },
+  {
+    "name": "flunk",
+    "trans": [
+      "v. 不及格，挂科"
+    ],
+    "usphone": "flʌŋk",
+    "ukphone": "flʌŋk"
+  },
+  {
+    "name": "to go",
+    "trans": [
+      "打包带走"
+    ],
+    "usphone": "tə ˈɡoʊ",
+    "ukphone": "tə ˈɡəʊ"
+  },
+  {
+    "name": "rock",
+    "trans": [
+      "v. 很棒；穿得很好看"
+    ],
+    "usphone": "rɑːk",
+    "ukphone": "rɒk"
+  },
+  {
+    "name": "mate",
+    "trans": [
+      "n. 哥们儿，朋友（英澳，多为男性之间）"
+    ],
+    "usphone": "meɪt",
+    "ukphone": "meɪt"
+  },
+  {
+    "name": "cheers",
+    "trans": [
+      "int. 谢啦；再见；干杯"
+    ],
+    "usphone": "tʃɪrz",
+    "ukphone": "tʃɪəz"
+  },
+  {
+    "name": "ta",
+    "trans": [
+      "int. 谢啦（很随意）"
+    ],
+    "usphone": "tɑː",
+    "ukphone": "tɑː"
+  },
+  {
+    "name": "hiya",
+    "trans": [
+      "int. 嗨，你好"
+    ],
+    "usphone": "ˈhaɪjə",
+    "ukphone": "ˈhaɪjə"
+  },
+  {
+    "name": "you all right",
+    "trans": [
+      "你好啊，还好吧（打招呼）"
+    ],
+    "usphone": "ˈjuː ˈɔːl ˈraɪt",
+    "ukphone": "ˈjuː ˈɔːl ˈraɪt"
+  },
+  {
+    "name": "innit",
+    "trans": [
+      "int. 对吧，是不是（很随意，工作里别用）"
+    ],
+    "usphone": "ˈɪnɪt",
+    "ukphone": "ˈɪnɪt"
+  },
+  {
+    "name": "bloke",
+    "trans": [
+      "n. 男的，家伙"
+    ],
+    "usphone": "bloʊk",
+    "ukphone": "bləʊk"
+  },
+  {
+    "name": "fancy",
+    "trans": [
+      "v. 想要；喜欢（某人）"
+    ],
+    "usphone": "ˈfænsi",
+    "ukphone": "ˈfænsi"
+  },
+  {
+    "name": "reckon",
+    "trans": [
+      "v. 觉得，估计"
+    ],
+    "usphone": "ˈrekən",
+    "ukphone": "ˈrekən"
+  },
+  {
+    "name": "chuffed",
+    "trans": [
+      "adj. 特别高兴的"
+    ],
+    "usphone": "tʃʌft",
+    "ukphone": "tʃʌft"
+  },
+  {
+    "name": "gutted",
+    "trans": [
+      "adj. 难过死了，大失所望的"
+    ],
+    "usphone": "ˈɡʌtɪd",
+    "ukphone": "ˈɡʌtɪd"
+  },
+  {
+    "name": "knackered",
+    "trans": [
+      "adj. 累坏了的（对上级说 exhausted 更稳妥）"
+    ],
+    "usphone": "ˈnækərd",
+    "ukphone": "ˈnækəd"
+  },
+  {
+    "name": "gobsmacked",
+    "trans": [
+      "adj. 目瞪口呆的"
+    ],
+    "usphone": "ˈɡɑːbsmækt",
+    "ukphone": "ˈɡɒbsmækt"
+  },
+  {
+    "name": "skint",
+    "trans": [
+      "adj. 没钱的"
+    ],
+    "usphone": "skɪnt",
+    "ukphone": "skɪnt"
+  },
+  {
+    "name": "quid",
+    "trans": [
+      "n. 英镑（口语，单复数一样）"
+    ],
+    "usphone": "kwɪd",
+    "ukphone": "kwɪd"
+  },
+  {
+    "name": "tenner",
+    "trans": [
+      "n. 十英镑（钞票）"
+    ],
+    "usphone": "ˈtenər",
+    "ukphone": "ˈtenə"
+  },
+  {
+    "name": "cheeky",
+    "trans": [
+      "adj. 没大没小的；偷偷享受的"
+    ],
+    "usphone": "ˈtʃiːki",
+    "ukphone": "ˈtʃiːki"
+  },
+  {
+    "name": "banter",
+    "trans": [
+      "n. 互相打趣，斗嘴"
+    ],
+    "usphone": "ˈbæntər",
+    "ukphone": "ˈbæntə"
+  },
+  {
+    "name": "take the mickey",
+    "trans": [
+      "拿人开涮"
+    ],
+    "usphone": "ˈteɪk ðə ˈmɪki",
+    "ukphone": "ˈteɪk ðə ˈmɪki"
+  },
+  {
+    "name": "dodgy",
+    "trans": [
+      "adj. 不对劲的，靠不住的"
+    ],
+    "usphone": "ˈdɑːdʒi",
+    "ukphone": "ˈdɒdʒi"
+  },
+  {
+    "name": "naff",
+    "trans": [
+      "adj. 土气的，没品位的"
+    ],
+    "usphone": "næf",
+    "ukphone": "næf"
+  },
+  {
+    "name": "posh",
+    "trans": [
+      "adj. 高档的；上流口音的"
+    ],
+    "usphone": "pɑːʃ",
+    "ukphone": "pɒʃ"
+  },
+  {
+    "name": "cuppa",
+    "trans": [
+      "n. 一杯茶"
+    ],
+    "usphone": "ˈkʌpə",
+    "ukphone": "ˈkʌpə"
+  },
+  {
+    "name": "peckish",
+    "trans": [
+      "adj. 有点饿的"
+    ],
+    "usphone": "ˈpekɪʃ",
+    "ukphone": "ˈpekɪʃ"
+  },
+  {
+    "name": "loo",
+    "trans": [
+      "n. 厕所（日常用，不失礼）"
+    ],
+    "usphone": "luː",
+    "ukphone": "luː"
+  },
+  {
+    "name": "telly",
+    "trans": [
+      "n. 电视"
+    ],
+    "usphone": "ˈteli",
+    "ukphone": "ˈteli"
+  },
+  {
+    "name": "brolly",
+    "trans": [
+      "n. 雨伞"
+    ],
+    "usphone": "ˈbrɑːli",
+    "ukphone": "ˈbrɒli"
+  },
+  {
+    "name": "faff",
+    "trans": [
+      "n. 麻烦事，瞎折腾"
+    ],
+    "usphone": "fæf",
+    "ukphone": "fæf"
+  },
+  {
+    "name": "can't be bothered",
+    "trans": [
+      "懒得（做）"
+    ],
+    "usphone": "ˈkænt ˈbiː ˈbɑːðərd",
+    "ukphone": "ˈkɑːnt ˈbiː ˈbɒðəd"
+  },
+  {
+    "name": "sorted",
+    "trans": [
+      "adj. 搞定了的"
+    ],
+    "usphone": "ˈsɔːrtɪd",
+    "ukphone": "ˈsɔːtɪd"
+  },
+  {
+    "name": "nick",
+    "trans": [
+      "v. 偷，顺走"
+    ],
+    "usphone": "nɪk",
+    "ukphone": "nɪk"
+  },
+  {
+    "name": "wonky",
+    "trans": [
+      "adj. 歪的，不稳的"
+    ],
+    "usphone": "ˈwɑːŋki",
+    "ukphone": "ˈwɒŋki"
+  },
+  {
+    "name": "fair enough",
+    "trans": [
+      "有道理，那好吧"
+    ],
+    "usphone": "ˈfer ɪˈnʌf",
+    "ukphone": "ˈfeə ɪˈnʌf"
+  },
+  {
+    "name": "have a go",
+    "trans": [
+      "试一试"
+    ],
+    "usphone": "ˈhæv ə ˈɡoʊ",
+    "ukphone": "ˈhæv ə ˈɡəʊ"
+  }
+]

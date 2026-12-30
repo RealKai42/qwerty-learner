@@ -1,0 +1,3880 @@
+[
+  {
+    "name": "tenkai",
+    "trans": [
+      "名·他动3 展开（去括号）"
+    ],
+    "notation": "展開(てんかい)"
+  },
+  {
+    "name": "insuubunkai",
+    "trans": [
+      "名·他动3 因式分解；分解因数"
+    ],
+    "notation": "因数分解(いんすうぶんかい)"
+  },
+  {
+    "name": "keisuu",
+    "trans": [
+      "名 系数"
+    ],
+    "notation": "係数(けいすう)"
+  },
+  {
+    "name": "yakubun",
+    "trans": [
+      "名·他动3 约分"
+    ],
+    "notation": "約分(やくぶん)"
+  },
+  {
+    "name": "tsuubun",
+    "trans": [
+      "名·他动3 通分"
+    ],
+    "notation": "通分(つうぶん)"
+  },
+  {
+    "name": "ikou",
+    "trans": [
+      "名·他动3 移项"
+    ],
+    "notation": "移項(いこう)"
+  },
+  {
+    "name": "zettaichi",
+    "trans": [
+      "名 绝对值"
+    ],
+    "notation": "絶対値(ぜったいち)"
+  },
+  {
+    "name": "heihoukon",
+    "trans": [
+      "名 平方根"
+    ],
+    "notation": "平方根(へいほうこん)"
+  },
+  {
+    "name": "yuurika",
+    "trans": [
+      "名·他动3 有理化（去掉分母中的根号）"
+    ],
+    "notation": "有理化(ゆうりか)"
+  },
+  {
+    "name": "heihoukansei",
+    "trans": [
+      "名·他动3 配方（配成完全平方）"
+    ],
+    "notation": "平方完成(へいほうかんせい)"
+  },
+  {
+    "name": "renritsuhouteishiki",
+    "trans": [
+      "名 方程组"
+    ],
+    "notation": "連立方程式(れんりつほうていしき)"
+  },
+  {
+    "name": "youso",
+    "trans": [
+      "名 （集合的）元素"
+    ],
+    "notation": "要素(ようそ)"
+  },
+  {
+    "name": "bubunshuugou",
+    "trans": [
+      "名 子集"
+    ],
+    "notation": "部分集合(ぶぶんしゅうごう)"
+  },
+  {
+    "name": "kyoutsuububun",
+    "trans": [
+      "名 交集；公共部分"
+    ],
+    "notation": "共通部分(きょうつうぶぶん)"
+  },
+  {
+    "name": "washuugou",
+    "trans": [
+      "名 并集"
+    ],
+    "notation": "和集合(わしゅうごう)"
+  },
+  {
+    "name": "hoshuugou",
+    "trans": [
+      "名 补集"
+    ],
+    "notation": "補集合(ほしゅうごう)"
+  },
+  {
+    "name": "hairihou",
+    "trans": [
+      "名 反证法"
+    ],
+    "notation": "背理法(はいりほう)"
+  },
+  {
+    "name": "juubunjouken",
+    "trans": [
+      "名 充分条件"
+    ],
+    "notation": "十分条件(じゅうぶんじょうけん)"
+  },
+  {
+    "name": "taiguu",
+    "trans": [
+      "名 逆否命题"
+    ],
+    "notation": "対偶(たいぐう)"
+  },
+  {
+    "name": "houbutsusen",
+    "trans": [
+      "名 抛物线"
+    ],
+    "notation": "放物線(ほうぶつせん)"
+  },
+  {
+    "name": "chouten",
+    "trans": [
+      "名 顶点"
+    ],
+    "notation": "頂点(ちょうてん)"
+  },
+  {
+    "name": "jiku",
+    "trans": [
+      "名 对称轴；轴"
+    ],
+    "notation": "軸(じく)"
+  },
+  {
+    "name": "uenitotsu",
+    "trans": [
+      "连语 上凸（抛物线开口向下）"
+    ],
+    "notation": "上(うえ)に凸(とつ)"
+  },
+  {
+    "name": "heikouidou",
+    "trans": [
+      "名·他动3 平移"
+    ],
+    "notation": "平行移動(へいこういどう)"
+  },
+  {
+    "name": "chiiki",
+    "trans": [
+      "名 值域"
+    ],
+    "notation": "値域(ちいき)"
+  },
+  {
+    "name": "seppen",
+    "trans": [
+      "名 截距"
+    ],
+    "notation": "切片(せっぺん)"
+  },
+  {
+    "name": "kyouyuuten",
+    "trans": [
+      "名 公共点"
+    ],
+    "notation": "共有点(きょうゆうてん)"
+  },
+  {
+    "name": "hanbetsushiki",
+    "trans": [
+      "名 判别式"
+    ],
+    "notation": "判別式(はんべつしき)"
+  },
+  {
+    "name": "juukai",
+    "trans": [
+      "名 重根（两个相等的根）"
+    ],
+    "notation": "重解(じゅうかい)"
+  },
+  {
+    "name": "seigenteiri",
+    "trans": [
+      "名 正弦定理"
+    ],
+    "notation": "正弦定理(せいげんていり)"
+  },
+  {
+    "name": "seisetsu",
+    "trans": [
+      "名 正切（tan）"
+    ],
+    "notation": "正接(せいせつ)"
+  },
+  {
+    "name": "shahen",
+    "trans": [
+      "名 斜边"
+    ],
+    "notation": "斜辺(しゃへん)"
+  },
+  {
+    "name": "donkaku",
+    "trans": [
+      "名 钝角"
+    ],
+    "notation": "鈍角(どんかく)"
+  },
+  {
+    "name": "suisen",
+    "trans": [
+      "名 垂线"
+    ],
+    "notation": "垂線(すいせん)"
+  },
+  {
+    "name": "nitouhensankakukei",
+    "trans": [
+      "名 等腰三角形"
+    ],
+    "notation": "二等辺三角形(にとうへんさんかくけい)"
+  },
+  {
+    "name": "hishigata",
+    "trans": [
+      "名 菱形"
+    ],
+    "notation": "ひし形(がた)"
+  },
+  {
+    "name": "suichokunitoubunsen",
+    "trans": [
+      "名 垂直平分线，中垂线"
+    ],
+    "notation": "垂直二等分線(すいちょくにとうぶんせん)"
+  },
+  {
+    "name": "naibun",
+    "trans": [
+      "名·他动3 内分（点在线段上分线段）"
+    ],
+    "notation": "内分(ないぶん)"
+  },
+  {
+    "name": "naisetsu",
+    "trans": [
+      "名·自动3 内接"
+    ],
+    "notation": "内接(ないせつ)"
+  },
+  {
+    "name": "enshuukaku",
+    "trans": [
+      "名 圆周角"
+    ],
+    "notation": "円周角(えんしゅうかく)"
+  },
+  {
+    "name": "souji",
+    "trans": [
+      "名·自动3 相似"
+    ],
+    "notation": "相似(そうじ)"
+  },
+  {
+    "name": "goudou",
+    "trans": [
+      "名 全等"
+    ],
+    "notation": "合同(ごうどう)"
+  },
+  {
+    "name": "naishin",
+    "trans": [
+      "名 内心（内切圆的圆心）"
+    ],
+    "notation": "内心(ないしん)"
+  },
+  {
+    "name": "houbekinoteiri",
+    "trans": [
+      "名 圆幂定理"
+    ],
+    "notation": "方(ほう)べきの定理(ていり)"
+  },
+  {
+    "name": "baainokazu",
+    "trans": [
+      "名 情况数，方法总数"
+    ],
+    "notation": "場合(ばあい)の数(かず)"
+  },
+  {
+    "name": "jukeizu",
+    "trans": [
+      "名 树状图"
+    ],
+    "notation": "樹形図(じゅけいず)"
+  },
+  {
+    "name": "kaijou",
+    "trans": [
+      "名 阶乘"
+    ],
+    "notation": "階乗(かいじょう)"
+  },
+  {
+    "name": "junretsu",
+    "trans": [
+      "名 排列"
+    ],
+    "notation": "順列(じゅんれつ)"
+  },
+  {
+    "name": "kumiawase",
+    "trans": [
+      "名 组合"
+    ],
+    "notation": "組合(くみあわ)せ"
+  },
+  {
+    "name": "saikoro",
+    "trans": [
+      "名 骰子"
+    ],
+    "notation": "さいころ"
+  },
+  {
+    "name": "kouka",
+    "trans": [
+      "名 硬币"
+    ],
+    "notation": "硬貨(こうか)"
+  },
+  {
+    "name": "kuji",
+    "trans": [
+      "名 签，抽签"
+    ],
+    "notation": "くじ"
+  },
+  {
+    "name": "toridasu",
+    "trans": [
+      "他动1 取出"
+    ],
+    "notation": "取(と)り出(だ)す"
+  },
+  {
+    "name": "douyounitashikarashii",
+    "trans": [
+      "连语 等可能的"
+    ],
+    "notation": "同様(どうよう)に確(たし)からしい"
+  },
+  {
+    "name": "jishou",
+    "trans": [
+      "名 （概率中的）事件"
+    ],
+    "notation": "事象(じしょう)"
+  },
+  {
+    "name": "yojishou",
+    "trans": [
+      "名 对立事件"
+    ],
+    "notation": "余事象(よじしょう)"
+  },
+  {
+    "name": "haihan",
+    "trans": [
+      "名 互斥"
+    ],
+    "notation": "排反(はいはん)"
+  },
+  {
+    "name": "hanpukushikou",
+    "trans": [
+      "名 独立重复试验"
+    ],
+    "notation": "反復試行(はんぷくしこう)"
+  },
+  {
+    "name": "joukentsukikakuritsu",
+    "trans": [
+      "名 条件概率"
+    ],
+    "notation": "条件付(じょうけんつ)き確率(かくりつ)"
+  },
+  {
+    "name": "kitaichi",
+    "trans": [
+      "名 期望，期望值"
+    ],
+    "notation": "期待値(きたいち)"
+  },
+  {
+    "name": "sosuu",
+    "trans": [
+      "名 素数，质数"
+    ],
+    "notation": "素数(そすう)"
+  },
+  {
+    "name": "soinsuubunkai",
+    "trans": [
+      "名·他动3 分解质因数"
+    ],
+    "notation": "素因数分解(そいんすうぶんかい)"
+  },
+  {
+    "name": "saidaikouyakusuu",
+    "trans": [
+      "名 最大公约数"
+    ],
+    "notation": "最大公約数(さいだいこうやくすう)"
+  },
+  {
+    "name": "saishoukoubaisuu",
+    "trans": [
+      "名 最小公倍数"
+    ],
+    "notation": "最小公倍数(さいしょうこうばいすう)"
+  },
+  {
+    "name": "amari",
+    "trans": [
+      "名 余数"
+    ],
+    "notation": "余(あま)り"
+  },
+  {
+    "name": "warikireru",
+    "trans": [
+      "自动2 能整除，除得尽"
+    ],
+    "notation": "割(わ)り切(き)れる"
+  },
+  {
+    "name": "tagainiso",
+    "trans": [
+      "连语 互质（最大公约数为1）"
+    ],
+    "notation": "互(たが)いに素(そ)"
+  },
+  {
+    "name": "gojohou",
+    "trans": [
+      "名 辗转相除法"
+    ],
+    "notation": "互除法(ごじょほう)"
+  },
+  {
+    "name": "futeihouteishiki",
+    "trans": [
+      "名 不定方程"
+    ],
+    "notation": "不定方程式(ふていほうていしき)"
+  },
+  {
+    "name": "nishinhou",
+    "trans": [
+      "名 二进制"
+    ],
+    "notation": "二進法(にしんほう)"
+  },
+  {
+    "name": "keta",
+    "trans": [
+      "名 位，位数"
+    ],
+    "notation": "桁(けた)"
+  },
+  {
+    "name": "koutoushiki",
+    "trans": [
+      "名 恒等式"
+    ],
+    "notation": "恒等式(こうとうしき)"
+  },
+  {
+    "name": "jouyonoteiri",
+    "trans": [
+      "名 余数定理"
+    ],
+    "notation": "剰余(じょうよ)の定理(ていり)"
+  },
+  {
+    "name": "kaitokeisuunokankei",
+    "trans": [
+      "名 根与系数的关系，韦达定理"
+    ],
+    "notation": "解(かい)と係数(けいすう)の関係(かんけい)"
+  },
+  {
+    "name": "kyouyaku",
+    "trans": [
+      "名 共轭"
+    ],
+    "notation": "共役(きょうやく)"
+  },
+  {
+    "name": "soukaheikin",
+    "trans": [
+      "名 算术平均数"
+    ],
+    "notation": "相加平均(そうかへいきん)"
+  },
+  {
+    "name": "soujouheikin",
+    "trans": [
+      "名 几何平均数"
+    ],
+    "notation": "相乗平均(そうじょうへいきん)"
+  },
+  {
+    "name": "zahyou",
+    "trans": [
+      "名 坐标"
+    ],
+    "notation": "座標(ざひょう)"
+  },
+  {
+    "name": "katamuki",
+    "trans": [
+      "名 斜率"
+    ],
+    "notation": "傾(かたむ)き"
+  },
+  {
+    "name": "chokkou",
+    "trans": [
+      "名·自动3 垂直相交，正交"
+    ],
+    "notation": "直交(ちょっこう)"
+  },
+  {
+    "name": "kiseki",
+    "trans": [
+      "名 轨迹"
+    ],
+    "notation": "軌跡(きせき)"
+  },
+  {
+    "name": "ryouiki",
+    "trans": [
+      "名 （平面）区域"
+    ],
+    "notation": "領域(りょういき)"
+  },
+  {
+    "name": "ruijou",
+    "trans": [
+      "名 乘方，幂"
+    ],
+    "notation": "累乗(るいじょう)"
+  },
+  {
+    "name": "taisuu",
+    "trans": [
+      "名 对数"
+    ],
+    "notation": "対数(たいすう)"
+  },
+  {
+    "name": "tei",
+    "trans": [
+      "名 （指数、对数的）底数；底"
+    ],
+    "notation": "底(てい)"
+  },
+  {
+    "name": "shinsuu",
+    "trans": [
+      "名 真数"
+    ],
+    "notation": "真数(しんすう)"
+  },
+  {
+    "name": "kodohou",
+    "trans": [
+      "名 弧度制"
+    ],
+    "notation": "弧度法(こどほう)"
+  },
+  {
+    "name": "rajian",
+    "trans": [
+      "名·量 弧度"
+    ],
+    "notation": "ラジアン"
+  },
+  {
+    "name": "kahouteiri",
+    "trans": [
+      "名 （三角函数的）和差角公式"
+    ],
+    "notation": "加法定理(かほうていり)"
+  },
+  {
+    "name": "sankakukansuunogousei",
+    "trans": [
+      "名 辅助角公式（化为一个三角函数）"
+    ],
+    "notation": "三角関数(さんかくかんすう)の合成(ごうせい)"
+  },
+  {
+    "name": "tousasuuretsu",
+    "trans": [
+      "名 等差数列"
+    ],
+    "notation": "等差数列(とうさすうれつ)"
+  },
+  {
+    "name": "shokou",
+    "trans": [
+      "名 首项"
+    ],
+    "notation": "初項(しょこう)"
+  },
+  {
+    "name": "ippankou",
+    "trans": [
+      "名 通项"
+    ],
+    "notation": "一般項(いっぱんこう)"
+  },
+  {
+    "name": "kaisasuuretsu",
+    "trans": [
+      "名 差分数列（相邻项之差构成的数列）"
+    ],
+    "notation": "階差数列(かいさすうれつ)"
+  },
+  {
+    "name": "zenkashiki",
+    "trans": [
+      "名 递推公式"
+    ],
+    "notation": "漸化式(ぜんかしき)"
+  },
+  {
+    "name": "suugakutekikinouhou",
+    "trans": [
+      "名 数学归纳法"
+    ],
+    "notation": "数学的帰納法(すうがくてききのうほう)"
+  },
+  {
+    "name": "kakuritsuhensuu",
+    "trans": [
+      "名 随机变量"
+    ],
+    "notation": "確率変数(かくりつへんすう)"
+  },
+  {
+    "name": "bunsan",
+    "trans": [
+      "名 方差"
+    ],
+    "notation": "分散(ぶんさん)"
+  },
+  {
+    "name": "hyoujunhensa",
+    "trans": [
+      "名 标准差"
+    ],
+    "notation": "標準偏差(ひょうじゅんへんさ)"
+  },
+  {
+    "name": "kyoubunsan",
+    "trans": [
+      "名 协方差"
+    ],
+    "notation": "共分散(きょうぶんさん)"
+  },
+  {
+    "name": "soukankeisuu",
+    "trans": [
+      "名 相关系数"
+    ],
+    "notation": "相関係数(そうかんけいすう)"
+  },
+  {
+    "name": "bekutoru",
+    "trans": [
+      "名 向量，矢量"
+    ],
+    "notation": "ベクトル"
+  },
+  {
+    "name": "ichibekutoru",
+    "trans": [
+      "名 位置向量"
+    ],
+    "notation": "位置(いち)ベクトル"
+  },
+  {
+    "name": "nasukaku",
+    "trans": [
+      "连语 夹角"
+    ],
+    "notation": "なす角(かく)"
+  },
+  {
+    "name": "naiseki",
+    "trans": [
+      "名 数量积，内积"
+    ],
+    "notation": "内積(ないせき)"
+  },
+  {
+    "name": "fukusosuuheimen",
+    "trans": [
+      "名 复平面"
+    ],
+    "notation": "複素数平面(ふくそすうへいめん)"
+  },
+  {
+    "name": "kyokukeishiki",
+    "trans": [
+      "名 （复数的）三角形式"
+    ],
+    "notation": "極形式(きょくけいしき)"
+  },
+  {
+    "name": "henkaku",
+    "trans": [
+      "名 辐角"
+    ],
+    "notation": "偏角(へんかく)"
+  },
+  {
+    "name": "daen",
+    "trans": [
+      "名 椭圆"
+    ],
+    "notation": "楕円(だえん)"
+  },
+  {
+    "name": "soukyokusen",
+    "trans": [
+      "名 双曲线"
+    ],
+    "notation": "双曲線(そうきょくせん)"
+  },
+  {
+    "name": "shouten",
+    "trans": [
+      "名 焦点"
+    ],
+    "notation": "焦点(しょうてん)"
+  },
+  {
+    "name": "zenkinsen",
+    "trans": [
+      "名 渐近线"
+    ],
+    "notation": "漸近線(ぜんきんせん)"
+  },
+  {
+    "name": "baikaihensuu",
+    "trans": [
+      "名 参数（参数方程中的变量）"
+    ],
+    "notation": "媒介変数(ばいかいへんすう)"
+  },
+  {
+    "name": "gouseikansuu",
+    "trans": [
+      "名 复合函数"
+    ],
+    "notation": "合成関数(ごうせいかんすう)"
+  },
+  {
+    "name": "kyokugen",
+    "trans": [
+      "名 （数列、函数的）极限"
+    ],
+    "notation": "極限(きょくげん)"
+  },
+  {
+    "name": "shuusoku",
+    "trans": [
+      "名·自动3 收敛"
+    ],
+    "notation": "収束(しゅうそく)"
+  },
+  {
+    "name": "hassan",
+    "trans": [
+      "名·自动3 （极限）发散"
+    ],
+    "notation": "発散(はっさん)"
+  },
+  {
+    "name": "doukansuu",
+    "trans": [
+      "名 导函数，导数"
+    ],
+    "notation": "導関数(どうかんすう)"
+  },
+  {
+    "name": "bibunkeisuu",
+    "trans": [
+      "名 （某点的）导数"
+    ],
+    "notation": "微分係数(びぶんけいすう)"
+  },
+  {
+    "name": "sessen",
+    "trans": [
+      "名 切线"
+    ],
+    "notation": "接線(せっせん)"
+  },
+  {
+    "name": "zougenhyou",
+    "trans": [
+      "名 函数增减表（列出导数符号和单调性的表）"
+    ],
+    "notation": "増減表(ぞうげんひょう)"
+  },
+  {
+    "name": "kyokuchi",
+    "trans": [
+      "名 极值"
+    ],
+    "notation": "極値(きょくち)"
+  },
+  {
+    "name": "henkyokuten",
+    "trans": [
+      "名 拐点"
+    ],
+    "notation": "変曲点(へんきょくてん)"
+  },
+  {
+    "name": "futeisekibun",
+    "trans": [
+      "名 不定积分"
+    ],
+    "notation": "不定積分(ふていせきぶん)"
+  },
+  {
+    "name": "chikansekibun",
+    "trans": [
+      "名 换元积分"
+    ],
+    "notation": "置換積分(ちかんせきぶん)"
+  },
+  {
+    "name": "bubunsekibun",
+    "trans": [
+      "名 分部积分"
+    ],
+    "notation": "部分積分(ぶぶんせきぶん)"
+  },
+  {
+    "name": "kakomareta",
+    "trans": [
+      "连语 围成的"
+    ],
+    "notation": "囲(かこ)まれた"
+  },
+  {
+    "name": "kaitentai",
+    "trans": [
+      "名 旋转体"
+    ],
+    "notation": "回転体(かいてんたい)"
+  },
+  {
+    "name": "womotomeyo",
+    "trans": [
+      "连语 求……"
+    ],
+    "notation": "～を求(もと)めよ"
+  },
+  {
+    "name": "woshimese",
+    "trans": [
+      "连语 证明……；指出……"
+    ],
+    "notation": "～を示(しめ)せ"
+  },
+  {
+    "name": "tosuru",
+    "trans": [
+      "连语 设……为，令"
+    ],
+    "notation": "～とする"
+  },
+  {
+    "name": "womitasu",
+    "trans": [
+      "连语 满足（条件、等式）"
+    ],
+    "notation": "～を満(み)たす"
+  },
+  {
+    "name": "teisuu",
+    "trans": [
+      "名 常数"
+    ],
+    "notation": "定数(ていすう)"
+  },
+  {
+    "name": "dainyuu",
+    "trans": [
+      "名·他动3 代入"
+    ],
+    "notation": "代入(だいにゅう)"
+  },
+  {
+    "name": "ryouhen",
+    "trans": [
+      "名 （等式的）两边"
+    ],
+    "notation": "両辺(りょうへん)"
+  },
+  {
+    "name": "naritatsu",
+    "trans": [
+      "自动1 成立"
+    ],
+    "notation": "成(な)り立(た)つ"
+  },
+  {
+    "name": "baaiwake",
+    "trans": [
+      "名·自动3 分类讨论"
+    ],
+    "notation": "場合分(ばあいわ)け"
+  },
+  {
+    "name": "nin'i",
+    "trans": [
+      "ナ形 任意"
+    ],
+    "notation": "任意(にんい)"
+  },
+  {
+    "name": "sukunakutomo",
+    "trans": [
+      "副 至少"
+    ],
+    "notation": "少(すく)なくとも"
+  },
+  {
+    "name": "toriuruatai",
+    "trans": [
+      "连语 可能取的值，取值"
+    ],
+    "notation": "とり得(う)る値(あたい)"
+  },
+  {
+    "name": "yueni",
+    "trans": [
+      "接续 因此，所以"
+    ],
+    "notation": "ゆえに"
+  },
+  {
+    "name": "tadashi",
+    "trans": [
+      "接续 但是，其中（补充条件）"
+    ],
+    "notation": "ただし"
+  },
+  {
+    "name": "kiyakubunsuu",
+    "trans": [
+      "名 最简分数，既约分数"
+    ],
+    "notation": "既約分数(きやくぶんすう)"
+  },
+  {
+    "name": "kaitouran",
+    "trans": [
+      "名 答题栏"
+    ],
+    "notation": "解答欄(かいとうらん)"
+  },
+  {
+    "name": "atehamaru",
+    "trans": [
+      "自动1 适合，符合（填入）"
+    ],
+    "notation": "当(あ)てはまる"
+  },
+  {
+    "name": "nikanshite",
+    "trans": [
+      "连语 关于……"
+    ],
+    "notation": "～に関(かん)して"
+  },
+  {
+    "name": "hen'i",
+    "trans": [
+      "名 位移"
+    ],
+    "notation": "変位(へんい)"
+  },
+  {
+    "name": "hayasa",
+    "trans": [
+      "名 速率，速度的大小"
+    ],
+    "notation": "速(はや)さ"
+  },
+  {
+    "name": "soutaisokudo",
+    "trans": [
+      "名 相对速度"
+    ],
+    "notation": "相対速度(そうたいそくど)"
+  },
+  {
+    "name": "tousokuchokusen'undou",
+    "trans": [
+      "名 匀速直线运动"
+    ],
+    "notation": "等速直線運動(とうそくちょくせんうんどう)"
+  },
+  {
+    "name": "enchoku",
+    "trans": [
+      "名 竖直，铅垂"
+    ],
+    "notation": "鉛直(えんちょく)"
+  },
+  {
+    "name": "shosokudo",
+    "trans": [
+      "名 初速度"
+    ],
+    "notation": "初速度(しょそくど)"
+  },
+  {
+    "name": "suiheitousha",
+    "trans": [
+      "名·他动3 平抛"
+    ],
+    "notation": "水平投射(すいへいとうしゃ)"
+  },
+  {
+    "name": "shahoutousha",
+    "trans": [
+      "名·他动3 斜抛"
+    ],
+    "notation": "斜方投射(しゃほうとうしゃ)"
+  },
+  {
+    "name": "chouryoku",
+    "trans": [
+      "名 （绳的）张力，拉力"
+    ],
+    "notation": "張力(ちょうりょく)"
+  },
+  {
+    "name": "danseiryoku",
+    "trans": [
+      "名 弹力（弹性力）"
+    ],
+    "notation": "弾性力(だんせいりょく)"
+  },
+  {
+    "name": "furyoku",
+    "trans": [
+      "名 浮力"
+    ],
+    "notation": "浮力(ふりょく)"
+  },
+  {
+    "name": "suichokukouryoku",
+    "trans": [
+      "名 支持力（接触面垂直于面推物体的力）"
+    ],
+    "notation": "垂直抗力(すいちょくこうりょく)"
+  },
+  {
+    "name": "arai",
+    "trans": [
+      "イ形 粗糙的（题目里指有摩擦）"
+    ],
+    "notation": "粗(あら)い"
+  },
+  {
+    "name": "nameraka",
+    "trans": [
+      "ナ形 光滑（题目里指没有摩擦）"
+    ],
+    "notation": "なめらか"
+  },
+  {
+    "name": "seishimasatsuryoku",
+    "trans": [
+      "名 静摩擦力"
+    ],
+    "notation": "静止摩擦力(せいしまさつりょく)"
+  },
+  {
+    "name": "doumasatsuryoku",
+    "trans": [
+      "名 滑动摩擦力"
+    ],
+    "notation": "動摩擦力(どうまさつりょく)"
+  },
+  {
+    "name": "shuutansokudo",
+    "trans": [
+      "名 收尾速度（最终的匀速）"
+    ],
+    "notation": "終端速度(しゅうたんそくど)"
+  },
+  {
+    "name": "omori",
+    "trans": [
+      "名 重物，砝码；摆锤"
+    ],
+    "notation": "おもり"
+  },
+  {
+    "name": "bane",
+    "trans": [
+      "名 弹簧"
+    ],
+    "notation": "ばね"
+  },
+  {
+    "name": "kassha",
+    "trans": [
+      "名 滑轮"
+    ],
+    "notation": "滑車(かっしゃ)"
+  },
+  {
+    "name": "gouryoku",
+    "trans": [
+      "名 合力"
+    ],
+    "notation": "合力(ごうりょく)"
+  },
+  {
+    "name": "tsuriai",
+    "trans": [
+      "名 （力的）平衡"
+    ],
+    "notation": "つり合(あ)い"
+  },
+  {
+    "name": "sayouhansayounohousoku",
+    "trans": [
+      "名 作用力与反作用力定律，牛顿第三定律"
+    ],
+    "notation": "作用反作用(さようはんさよう)の法則(ほうそく)"
+  },
+  {
+    "name": "chikaranomoomento",
+    "trans": [
+      "名 力矩"
+    ],
+    "notation": "力(ちから)のモーメント"
+  },
+  {
+    "name": "guuryoku",
+    "trans": [
+      "名 力偶"
+    ],
+    "notation": "偶力(ぐうりょく)"
+  },
+  {
+    "name": "juushin",
+    "trans": [
+      "名 重心"
+    ],
+    "notation": "重心(じゅうしん)"
+  },
+  {
+    "name": "undouhouteishiki",
+    "trans": [
+      "名 运动方程（ma=F）"
+    ],
+    "notation": "運動方程式(うんどうほうていしき)"
+  },
+  {
+    "name": "shigoto",
+    "trans": [
+      "名 功"
+    ],
+    "notation": "仕事(しごと)"
+  },
+  {
+    "name": "shigotoritsu",
+    "trans": [
+      "名 功率"
+    ],
+    "notation": "仕事率(しごとりつ)"
+  },
+  {
+    "name": "undouenerugii",
+    "trans": [
+      "名 动能"
+    ],
+    "notation": "運動(うんどう)エネルギー"
+  },
+  {
+    "name": "ichienerugii",
+    "trans": [
+      "名 势能"
+    ],
+    "notation": "位置(いち)エネルギー"
+  },
+  {
+    "name": "rikigakutekienerugii",
+    "trans": [
+      "名 机械能"
+    ],
+    "notation": "力学的(りきがくてき)エネルギー"
+  },
+  {
+    "name": "undouryou",
+    "trans": [
+      "名 动量"
+    ],
+    "notation": "運動量(うんどうりょう)"
+  },
+  {
+    "name": "rikiseki",
+    "trans": [
+      "名 冲量"
+    ],
+    "notation": "力積(りきせき)"
+  },
+  {
+    "name": "danseishoutotsu",
+    "trans": [
+      "名·自动3 弹性碰撞"
+    ],
+    "notation": "弾性衝突(だんせいしょうとつ)"
+  },
+  {
+    "name": "hanpatsukeisuu",
+    "trans": [
+      "名 恢复系数"
+    ],
+    "notation": "反発係数(はんぱつけいすう)"
+  },
+  {
+    "name": "gattai",
+    "trans": [
+      "名·自动3 合为一体，粘在一起"
+    ],
+    "notation": "合体(がったい)"
+  },
+  {
+    "name": "tousokuen'undou",
+    "trans": [
+      "名 匀速圆周运动"
+    ],
+    "notation": "等速円運動(とうそくえんうんどう)"
+  },
+  {
+    "name": "kakusokudo",
+    "trans": [
+      "名 角速度"
+    ],
+    "notation": "角速度(かくそくど)"
+  },
+  {
+    "name": "koushinryoku",
+    "trans": [
+      "名 向心力"
+    ],
+    "notation": "向心力(こうしんりょく)"
+  },
+  {
+    "name": "kanseiryoku",
+    "trans": [
+      "名 惯性力"
+    ],
+    "notation": "慣性力(かんせいりょく)"
+  },
+  {
+    "name": "enshinryoku",
+    "trans": [
+      "名 离心力"
+    ],
+    "notation": "遠心力(えんしんりょく)"
+  },
+  {
+    "name": "ban'yuuinryoku",
+    "trans": [
+      "名 万有引力"
+    ],
+    "notation": "万有引力(ばんゆういんりょく)"
+  },
+  {
+    "name": "wakusei",
+    "trans": [
+      "名 行星"
+    ],
+    "notation": "惑星(わくせい)"
+  },
+  {
+    "name": "tanshindou",
+    "trans": [
+      "名·自动3 简谐运动"
+    ],
+    "notation": "単振動(たんしんどう)"
+  },
+  {
+    "name": "fukugenryoku",
+    "trans": [
+      "名 回复力"
+    ],
+    "notation": "復元力(ふくげんりょく)"
+  },
+  {
+    "name": "shinpuku",
+    "trans": [
+      "名 振幅"
+    ],
+    "notation": "振幅(しんぷく)"
+  },
+  {
+    "name": "isou",
+    "trans": [
+      "名 相位"
+    ],
+    "notation": "位相(いそう)"
+  },
+  {
+    "name": "tanfuriko",
+    "trans": [
+      "名 单摆"
+    ],
+    "notation": "単振(たんふ)り子(こ)"
+  },
+  {
+    "name": "hinetsu",
+    "trans": [
+      "名 比热容，比热"
+    ],
+    "notation": "比熱(ひねつ)"
+  },
+  {
+    "name": "netsuyouryou",
+    "trans": [
+      "名 热容，热容量"
+    ],
+    "notation": "熱容量(ねつようりょう)"
+  },
+  {
+    "name": "sennetsu",
+    "trans": [
+      "名 潜热"
+    ],
+    "notation": "潜熱(せんねつ)"
+  },
+  {
+    "name": "naibuenerugii",
+    "trans": [
+      "名 内能"
+    ],
+    "notation": "内部(ないぶ)エネルギー"
+  },
+  {
+    "name": "netsukikan",
+    "trans": [
+      "名 热机"
+    ],
+    "notation": "熱機関(ねつきかん)"
+  },
+  {
+    "name": "netsukouritsu",
+    "trans": [
+      "名 热效率，热机效率"
+    ],
+    "notation": "熱効率(ねつこうりつ)"
+  },
+  {
+    "name": "joutaihouteishiki",
+    "trans": [
+      "名 状态方程"
+    ],
+    "notation": "状態方程式(じょうたいほうていしき)"
+  },
+  {
+    "name": "pisuton",
+    "trans": [
+      "名 活塞"
+    ],
+    "notation": "ピストン"
+  },
+  {
+    "name": "teisekihenka",
+    "trans": [
+      "名 等容变化"
+    ],
+    "notation": "定積変化(ていせきへんか)"
+  },
+  {
+    "name": "teiatsuhenka",
+    "trans": [
+      "名 等压变化"
+    ],
+    "notation": "定圧変化(ていあつへんか)"
+  },
+  {
+    "name": "dannetsuhenka",
+    "trans": [
+      "名 绝热变化"
+    ],
+    "notation": "断熱変化(だんねつへんか)"
+  },
+  {
+    "name": "tangenshibunshi",
+    "trans": [
+      "名 单原子分子"
+    ],
+    "notation": "単原子分子(たんげんしぶんし)"
+  },
+  {
+    "name": "atsuryoku",
+    "trans": [
+      "名 压强；压力"
+    ],
+    "notation": "圧力(あつりょく)"
+  },
+  {
+    "name": "zettaiondo",
+    "trans": [
+      "名 绝对温度，热力学温度"
+    ],
+    "notation": "絶対温度(ぜったいおんど)"
+  },
+  {
+    "name": "netsuheikou",
+    "trans": [
+      "名 热平衡"
+    ],
+    "notation": "熱平衡(ねつへいこう)"
+  },
+  {
+    "name": "baishitsu",
+    "trans": [
+      "名 介质"
+    ],
+    "notation": "媒質(ばいしつ)"
+  },
+  {
+    "name": "yokonami",
+    "trans": [
+      "名 横波"
+    ],
+    "notation": "横波(よこなみ)"
+  },
+  {
+    "name": "tatenami",
+    "trans": [
+      "名 纵波"
+    ],
+    "notation": "縦波(たてなみ)"
+  },
+  {
+    "name": "shindousuu",
+    "trans": [
+      "名 频率（声波、光波等）"
+    ],
+    "notation": "振動数(しんどうすう)"
+  },
+  {
+    "name": "kasaneawasenogenri",
+    "trans": [
+      "名 叠加原理"
+    ],
+    "notation": "重(かさ)ね合(あ)わせの原理(げんり)"
+  },
+  {
+    "name": "tsuyomeau",
+    "trans": [
+      "自动1 （干涉时）互相加强"
+    ],
+    "notation": "強(つよ)め合(あ)う"
+  },
+  {
+    "name": "teizaiha",
+    "trans": [
+      "名 驻波"
+    ],
+    "notation": "定在波(ていざいは)"
+  },
+  {
+    "name": "unari",
+    "trans": [
+      "名 拍（频率相近的两列波叠加时的强弱变化）"
+    ],
+    "notation": "うなり"
+  },
+  {
+    "name": "kaisetsu",
+    "trans": [
+      "名·自动3 衍射"
+    ],
+    "notation": "回折(かいせつ)"
+  },
+  {
+    "name": "kaisetsukoushi",
+    "trans": [
+      "名 衍射光栅"
+    ],
+    "notation": "回折格子(かいせつこうし)"
+  },
+  {
+    "name": "kichuu",
+    "trans": [
+      "名 空气柱，气柱"
+    ],
+    "notation": "気柱(きちゅう)"
+  },
+  {
+    "name": "kyoumei",
+    "trans": [
+      "名·自动3 共鸣（声音的共振）"
+    ],
+    "notation": "共鳴(きょうめい)"
+  },
+  {
+    "name": "doppuraakouka",
+    "trans": [
+      "名 多普勒效应"
+    ],
+    "notation": "ドップラー効果(こうか)"
+  },
+  {
+    "name": "kussetsuritsu",
+    "trans": [
+      "名 折射率"
+    ],
+    "notation": "屈折率(くっせつりつ)"
+  },
+  {
+    "name": "zenhansha",
+    "trans": [
+      "名·自动3 全反射"
+    ],
+    "notation": "全反射(ぜんはんしゃ)"
+  },
+  {
+    "name": "henkou",
+    "trans": [
+      "名 偏振光，偏振"
+    ],
+    "notation": "偏光(へんこう)"
+  },
+  {
+    "name": "totsurenzu",
+    "trans": [
+      "名 凸透镜"
+    ],
+    "notation": "凸(とつ)レンズ"
+  },
+  {
+    "name": "denka",
+    "trans": [
+      "名 电荷"
+    ],
+    "notation": "電荷(でんか)"
+  },
+  {
+    "name": "denba",
+    "trans": [
+      "名 电场"
+    ],
+    "notation": "電場(でんば)"
+  },
+  {
+    "name": "denkirikisen",
+    "trans": [
+      "名 电场线"
+    ],
+    "notation": "電気力線(でんきりきせん)"
+  },
+  {
+    "name": "den'i",
+    "trans": [
+      "名 电势"
+    ],
+    "notation": "電位(でんい)"
+  },
+  {
+    "name": "touden'imen",
+    "trans": [
+      "名 等势面"
+    ],
+    "notation": "等電位面(とうでんいめん)"
+  },
+  {
+    "name": "seiden'yuudou",
+    "trans": [
+      "名 静电感应"
+    ],
+    "notation": "静電誘導(せいでんゆうどう)"
+  },
+  {
+    "name": "seidenshahei",
+    "trans": [
+      "名 静电屏蔽"
+    ],
+    "notation": "静電遮蔽(せいでんしゃへい)"
+  },
+  {
+    "name": "secchi",
+    "trans": [
+      "名·他动3 接地"
+    ],
+    "notation": "接地(せっち)"
+  },
+  {
+    "name": "kondensaa",
+    "trans": [
+      "名 电容器"
+    ],
+    "notation": "コンデンサー"
+  },
+  {
+    "name": "denkiyouryou",
+    "trans": [
+      "名 电容"
+    ],
+    "notation": "電気容量(でんきようりょう)"
+  },
+  {
+    "name": "yuudentai",
+    "trans": [
+      "名 电介质"
+    ],
+    "notation": "誘電体(ゆうでんたい)"
+  },
+  {
+    "name": "kiruhihoffunohousoku",
+    "trans": [
+      "名 基尔霍夫定律"
+    ],
+    "notation": "キルヒホッフの法則(ほうそく)"
+  },
+  {
+    "name": "kidenryoku",
+    "trans": [
+      "名 电动势"
+    ],
+    "notation": "起電力(きでんりょく)"
+  },
+  {
+    "name": "naibuteikou",
+    "trans": [
+      "名 内阻"
+    ],
+    "notation": "内部抵抗(ないぶていこう)"
+  },
+  {
+    "name": "chokuretsu",
+    "trans": [
+      "名 串联"
+    ],
+    "notation": "直列(ちょくれつ)"
+  },
+  {
+    "name": "heiretsu",
+    "trans": [
+      "名 并联"
+    ],
+    "notation": "並列(へいれつ)"
+  },
+  {
+    "name": "juurunetsu",
+    "trans": [
+      "名 焦耳热"
+    ],
+    "notation": "ジュール熱(ねつ)"
+  },
+  {
+    "name": "daioodo",
+    "trans": [
+      "名 二极管"
+    ],
+    "notation": "ダイオード"
+  },
+  {
+    "name": "handoutai",
+    "trans": [
+      "名 半导体"
+    ],
+    "notation": "半導体(はんどうたい)"
+  },
+  {
+    "name": "jiba",
+    "trans": [
+      "名 磁场"
+    ],
+    "notation": "磁場(じば)"
+  },
+  {
+    "name": "jisokumitsudo",
+    "trans": [
+      "名 磁感应强度"
+    ],
+    "notation": "磁束密度(じそくみつど)"
+  },
+  {
+    "name": "jisoku",
+    "trans": [
+      "名 磁通量"
+    ],
+    "notation": "磁束(じそく)"
+  },
+  {
+    "name": "koiru",
+    "trans": [
+      "名 线圈"
+    ],
+    "notation": "コイル"
+  },
+  {
+    "name": "kadenryuushi",
+    "trans": [
+      "名 带电粒子"
+    ],
+    "notation": "荷電粒子(かでんりゅうし)"
+  },
+  {
+    "name": "roorentsuryoku",
+    "trans": [
+      "名 洛伦兹力"
+    ],
+    "notation": "ローレンツ力(りょく)"
+  },
+  {
+    "name": "denjiyuudou",
+    "trans": [
+      "名 电磁感应"
+    ],
+    "notation": "電磁誘導(でんじゆうどう)"
+  },
+  {
+    "name": "rentsunohousoku",
+    "trans": [
+      "名 楞次定律"
+    ],
+    "notation": "レンツの法則(ほうそく)"
+  },
+  {
+    "name": "uzudenryuu",
+    "trans": [
+      "名 涡流"
+    ],
+    "notation": "渦電流(うずでんりゅう)"
+  },
+  {
+    "name": "hen'atsuki",
+    "trans": [
+      "名 变压器"
+    ],
+    "notation": "変圧器(へんあつき)"
+  },
+  {
+    "name": "jikkouchi",
+    "trans": [
+      "名 有效值"
+    ],
+    "notation": "実効値(じっこうち)"
+  },
+  {
+    "name": "shuuhasuu",
+    "trans": [
+      "名 （交流电、电磁波的）频率"
+    ],
+    "notation": "周波数(しゅうはすう)"
+  },
+  {
+    "name": "riakutansu",
+    "trans": [
+      "名 电抗"
+    ],
+    "notation": "リアクタンス"
+  },
+  {
+    "name": "kouryuu",
+    "trans": [
+      "名 交流，交流电"
+    ],
+    "notation": "交流(こうりゅう)"
+  },
+  {
+    "name": "inkyokusen",
+    "trans": [
+      "名 阴极射线"
+    ],
+    "notation": "陰極線(いんきょくせん)"
+  },
+  {
+    "name": "denkisoryou",
+    "trans": [
+      "名 元电荷，基本电荷"
+    ],
+    "notation": "電気素量(でんきそりょう)"
+  },
+  {
+    "name": "koudenkouka",
+    "trans": [
+      "名 光电效应"
+    ],
+    "notation": "光電効果(こうでんこうか)"
+  },
+  {
+    "name": "koushi",
+    "trans": [
+      "名 光子"
+    ],
+    "notation": "光子(こうし)"
+  },
+  {
+    "name": "enerugiijun'i",
+    "trans": [
+      "名 能级"
+    ],
+    "notation": "エネルギー準位(じゅんい)"
+  },
+  {
+    "name": "houkai",
+    "trans": [
+      "名·自动3 （原子核的）衰变"
+    ],
+    "notation": "崩壊(ほうかい)"
+  },
+  {
+    "name": "hangenki",
+    "trans": [
+      "名 半衰期"
+    ],
+    "notation": "半減期(はんげんき)"
+  },
+  {
+    "name": "houshanou",
+    "trans": [
+      "名 放射性，放射性活度"
+    ],
+    "notation": "放射能(ほうしゃのう)"
+  },
+  {
+    "name": "genshikaku",
+    "trans": [
+      "名 原子核"
+    ],
+    "notation": "原子核(げんしかく)"
+  },
+  {
+    "name": "kakuhannou",
+    "trans": [
+      "名·自动3 核反应"
+    ],
+    "notation": "核反応(かくはんのう)"
+  },
+  {
+    "name": "houshasen",
+    "trans": [
+      "名 射线，放射线"
+    ],
+    "notation": "放射線(ほうしゃせん)"
+  },
+  {
+    "name": "mushidekiru",
+    "trans": [
+      "连语 可以忽略，忽略不计"
+    ],
+    "notation": "無視(むし)できる"
+  },
+  {
+    "name": "shizukani",
+    "trans": [
+      "副 轻轻地（松手，不给初速度）"
+    ],
+    "notation": "静(しず)かに"
+  },
+  {
+    "name": "hataraku",
+    "trans": [
+      "自动1 （力）作用"
+    ],
+    "notation": "はたらく"
+  },
+  {
+    "name": "ichiyou",
+    "trans": [
+      "ナ形 均匀的"
+    ],
+    "notation": "一様(いちよう)"
+  },
+  {
+    "name": "muki",
+    "trans": [
+      "名 方向（指向哪一边）"
+    ],
+    "notation": "向(む)き"
+  },
+  {
+    "name": "nihireisuru",
+    "trans": [
+      "连语 与……成正比"
+    ],
+    "notation": "～に比例(ひれい)する"
+  },
+  {
+    "name": "nihanpireisuru",
+    "trans": [
+      "连语 与……成反比"
+    ],
+    "notation": "～に反比例(はんぴれい)する"
+  },
+  {
+    "name": "yuukousuuji",
+    "trans": [
+      "名 有效数字"
+    ],
+    "notation": "有効数字(ゆうこうすうじ)"
+  },
+  {
+    "name": "suiso",
+    "trans": [
+      "名 氢；氢气"
+    ],
+    "notation": "水素(すいそ)"
+  },
+  {
+    "name": "sanso",
+    "trans": [
+      "名 氧；氧气"
+    ],
+    "notation": "酸素(さんそ)"
+  },
+  {
+    "name": "tanso",
+    "trans": [
+      "名 碳"
+    ],
+    "notation": "炭素(たんそ)"
+  },
+  {
+    "name": "chisso",
+    "trans": [
+      "名 氮；氮气"
+    ],
+    "notation": "窒素(ちっそ)"
+  },
+  {
+    "name": "enso",
+    "trans": [
+      "名 氯；氯气"
+    ],
+    "notation": "塩素(えんそ)"
+  },
+  {
+    "name": "fusso",
+    "trans": [
+      "名 氟"
+    ],
+    "notation": "フッ素(そ)"
+  },
+  {
+    "name": "shuuso",
+    "trans": [
+      "名 溴"
+    ],
+    "notation": "臭素(しゅうそ)"
+  },
+  {
+    "name": "youso",
+    "trans": [
+      "名 碘"
+    ],
+    "notation": "ヨウ素(そ)"
+  },
+  {
+    "name": "keiso",
+    "trans": [
+      "名 硅"
+    ],
+    "notation": "ケイ素(そ)"
+  },
+  {
+    "name": "iou",
+    "trans": [
+      "名 硫；硫磺"
+    ],
+    "notation": "硫黄(いおう)"
+  },
+  {
+    "name": "rin",
+    "trans": [
+      "名 磷"
+    ],
+    "notation": "リン"
+  },
+  {
+    "name": "natoriumu",
+    "trans": [
+      "名 钠"
+    ],
+    "notation": "ナトリウム"
+  },
+  {
+    "name": "kariumu",
+    "trans": [
+      "名 钾"
+    ],
+    "notation": "カリウム"
+  },
+  {
+    "name": "richiumu",
+    "trans": [
+      "名 锂"
+    ],
+    "notation": "リチウム"
+  },
+  {
+    "name": "aruminiumu",
+    "trans": [
+      "名 铝"
+    ],
+    "notation": "アルミニウム"
+  },
+  {
+    "name": "aen",
+    "trans": [
+      "名 锌"
+    ],
+    "notation": "亜鉛(あえん)"
+  },
+  {
+    "name": "namari",
+    "trans": [
+      "名 铅"
+    ],
+    "notation": "鉛(なまり)"
+  },
+  {
+    "name": "suzu",
+    "trans": [
+      "名 锡"
+    ],
+    "notation": "スズ"
+  },
+  {
+    "name": "hakkin",
+    "trans": [
+      "名 铂"
+    ],
+    "notation": "白金(はっきん)"
+  },
+  {
+    "name": "mangan",
+    "trans": [
+      "名 锰"
+    ],
+    "notation": "マンガン"
+  },
+  {
+    "name": "kigasu",
+    "trans": [
+      "名 稀有气体"
+    ],
+    "notation": "貴(き)ガス"
+  },
+  {
+    "name": "junbusshitsu",
+    "trans": [
+      "名 纯净物"
+    ],
+    "notation": "純物質(じゅんぶっしつ)"
+  },
+  {
+    "name": "tantai",
+    "trans": [
+      "名 单质"
+    ],
+    "notation": "単体(たんたい)"
+  },
+  {
+    "name": "dousotai",
+    "trans": [
+      "名 同素异形体"
+    ],
+    "notation": "同素体(どうそたい)"
+  },
+  {
+    "name": "jouryuu",
+    "trans": [
+      "名·他动3 蒸馏"
+    ],
+    "notation": "蒸留(じょうりゅう)"
+  },
+  {
+    "name": "enshokuhannou",
+    "trans": [
+      "名 焰色反应"
+    ],
+    "notation": "炎色反応(えんしょくはんのう)"
+  },
+  {
+    "name": "youshi",
+    "trans": [
+      "名 质子"
+    ],
+    "notation": "陽子(ようし)"
+  },
+  {
+    "name": "chuuseishi",
+    "trans": [
+      "名 中子"
+    ],
+    "notation": "中性子(ちゅうせいし)"
+  },
+  {
+    "name": "douitai",
+    "trans": [
+      "名 同位素"
+    ],
+    "notation": "同位体(どういたい)"
+  },
+  {
+    "name": "denshikaku",
+    "trans": [
+      "名 电子层"
+    ],
+    "notation": "電子殻(でんしかく)"
+  },
+  {
+    "name": "kadenshi",
+    "trans": [
+      "名 价电子"
+    ],
+    "notation": "価電子(かでんし)"
+  },
+  {
+    "name": "youion",
+    "trans": [
+      "名 阳离子"
+    ],
+    "notation": "陽(よう)イオン"
+  },
+  {
+    "name": "ionkaenerugii",
+    "trans": [
+      "名 电离能"
+    ],
+    "notation": "イオン化(か)エネルギー"
+  },
+  {
+    "name": "denshishinwaryoku",
+    "trans": [
+      "名 电子亲和能"
+    ],
+    "notation": "電子親和力(でんししんわりょく)"
+  },
+  {
+    "name": "denkiinseido",
+    "trans": [
+      "名 电负性"
+    ],
+    "notation": "電気陰性度(でんきいんせいど)"
+  },
+  {
+    "name": "denkaishitsu",
+    "trans": [
+      "名 电解质"
+    ],
+    "notation": "電解質(でんかいしつ)"
+  },
+  {
+    "name": "kyouyuuketsugou",
+    "trans": [
+      "名·自动3 共价键"
+    ],
+    "notation": "共有結合(きょうゆうけつごう)"
+  },
+  {
+    "name": "haiiketsugou",
+    "trans": [
+      "名·自动3 配位键"
+    ],
+    "notation": "配位結合(はいいけつごう)"
+  },
+  {
+    "name": "hikyouyuudenshitsui",
+    "trans": [
+      "名 孤电子对"
+    ],
+    "notation": "非共有電子対(ひきょうゆうでんしつい)"
+  },
+  {
+    "name": "suisoketsugou",
+    "trans": [
+      "名 氢键"
+    ],
+    "notation": "水素結合(すいそけつごう)"
+  },
+  {
+    "name": "bunshikanryoku",
+    "trans": [
+      "名 分子间作用力"
+    ],
+    "notation": "分子間力(ぶんしかんりょく)"
+  },
+  {
+    "name": "tensei",
+    "trans": [
+      "名 展性（可敲成薄片的性质）"
+    ],
+    "notation": "展性(てんせい)"
+  },
+  {
+    "name": "soseishiki",
+    "trans": [
+      "名 化学式（用最简整数比表示组成）；实验式"
+    ],
+    "notation": "組成式(そせいしき)"
+  },
+  {
+    "name": "busshitsuryou",
+    "trans": [
+      "名 物质的量"
+    ],
+    "notation": "物質量(ぶっしつりょう)"
+  },
+  {
+    "name": "morunoudo",
+    "trans": [
+      "名 物质的量浓度"
+    ],
+    "notation": "モル濃度(のうど)"
+  },
+  {
+    "name": "genshiryou",
+    "trans": [
+      "名 原子量，相对原子质量"
+    ],
+    "notation": "原子量(げんしりょう)"
+  },
+  {
+    "name": "denri",
+    "trans": [
+      "名·自动3 电离"
+    ],
+    "notation": "電離(でんり)"
+  },
+  {
+    "name": "ryuusan",
+    "trans": [
+      "名 硫酸"
+    ],
+    "notation": "硫酸(りゅうさん)"
+  },
+  {
+    "name": "enki",
+    "trans": [
+      "名 碱"
+    ],
+    "notation": "塩基(えんき)"
+  },
+  {
+    "name": "en",
+    "trans": [
+      "名 盐（酸碱中和的产物）"
+    ],
+    "notation": "塩(えん)"
+  },
+  {
+    "name": "kasuu",
+    "trans": [
+      "名 化合价数；元数（酸碱）"
+    ],
+    "notation": "価数(かすう)"
+  },
+  {
+    "name": "chuuwatekitei",
+    "trans": [
+      "名 酸碱中和滴定"
+    ],
+    "notation": "中和滴定(ちゅうわてきてい)"
+  },
+  {
+    "name": "shijiyaku",
+    "trans": [
+      "名 指示剂"
+    ],
+    "notation": "指示薬(しじやく)"
+  },
+  {
+    "name": "byuretto",
+    "trans": [
+      "名 滴定管"
+    ],
+    "notation": "ビュレット"
+  },
+  {
+    "name": "tomoarai",
+    "trans": [
+      "名·他动3 润洗（用待装溶液冲洗仪器）"
+    ],
+    "notation": "共洗(ともあら)い"
+  },
+  {
+    "name": "sankasuu",
+    "trans": [
+      "名 氧化数，化合价"
+    ],
+    "notation": "酸化数(さんかすう)"
+  },
+  {
+    "name": "kangenzai",
+    "trans": [
+      "名 还原剂"
+    ],
+    "notation": "還元剤(かんげんざい)"
+  },
+  {
+    "name": "kamangansankariumu",
+    "trans": [
+      "名 高锰酸钾"
+    ],
+    "notation": "過(か)マンガン酸(さん)カリウム"
+  },
+  {
+    "name": "ionkakeikou",
+    "trans": [
+      "名 （金属的）离子化倾向，活动性"
+    ],
+    "notation": "イオン化傾向(かけいこう)"
+  },
+  {
+    "name": "fudoutai",
+    "trans": [
+      "名 钝化状态，钝态"
+    ],
+    "notation": "不動態(ふどうたい)"
+  },
+  {
+    "name": "gyoushuku",
+    "trans": [
+      "名·自动3 凝结，液化（气体变成液体）"
+    ],
+    "notation": "凝縮(ぎょうしゅく)"
+  },
+  {
+    "name": "joukiatsu",
+    "trans": [
+      "名 蒸气压"
+    ],
+    "notation": "蒸気圧(じょうきあつ)"
+  },
+  {
+    "name": "joutaizu",
+    "trans": [
+      "名 相图"
+    ],
+    "notation": "状態図(じょうたいず)"
+  },
+  {
+    "name": "youbai",
+    "trans": [
+      "名 溶剂"
+    ],
+    "notation": "溶媒(ようばい)"
+  },
+  {
+    "name": "sekishutsu",
+    "trans": [
+      "名·自动3 析出"
+    ],
+    "notation": "析出(せきしゅつ)"
+  },
+  {
+    "name": "saikesshou",
+    "trans": [
+      "名·他动3 重结晶"
+    ],
+    "notation": "再結晶(さいけっしょう)"
+  },
+  {
+    "name": "gyoukotenkouka",
+    "trans": [
+      "名 凝固点降低"
+    ],
+    "notation": "凝固点降下(ぎょうこてんこうか)"
+  },
+  {
+    "name": "kareikyaku",
+    "trans": [
+      "名 过冷（低于凝固点仍不凝固）"
+    ],
+    "notation": "過冷却(かれいきゃく)"
+  },
+  {
+    "name": "shintouatsu",
+    "trans": [
+      "名 渗透压"
+    ],
+    "notation": "浸透圧(しんとうあつ)"
+  },
+  {
+    "name": "koroido",
+    "trans": [
+      "名 胶体"
+    ],
+    "notation": "コロイド"
+  },
+  {
+    "name": "touseki",
+    "trans": [
+      "名·他动3 透析，渗析"
+    ],
+    "notation": "透析(とうせき)"
+  },
+  {
+    "name": "denkieidou",
+    "trans": [
+      "名 电泳"
+    ],
+    "notation": "電気泳動(でんきえいどう)"
+  },
+  {
+    "name": "tan'ikoushi",
+    "trans": [
+      "名 晶胞"
+    ],
+    "notation": "単位格子(たんいこうし)"
+  },
+  {
+    "name": "yuuten",
+    "trans": [
+      "名 熔点"
+    ],
+    "notation": "融点(ゆうてん)"
+  },
+  {
+    "name": "futten",
+    "trans": [
+      "名 沸点"
+    ],
+    "notation": "沸点(ふってん)"
+  },
+  {
+    "name": "yuukainetsu",
+    "trans": [
+      "名 熔化热"
+    ],
+    "notation": "融解熱(ゆうかいねつ)"
+  },
+  {
+    "name": "jouhatsunetsu",
+    "trans": [
+      "名 汽化热"
+    ],
+    "notation": "蒸発熱(じょうはつねつ)"
+  },
+  {
+    "name": "hatsunetsuhannou",
+    "trans": [
+      "名 放热反应"
+    ],
+    "notation": "発熱反応(はつねつはんのう)"
+  },
+  {
+    "name": "entarupii",
+    "trans": [
+      "名 焓"
+    ],
+    "notation": "エンタルピー"
+  },
+  {
+    "name": "ketsugouenerugii",
+    "trans": [
+      "名 键能"
+    ],
+    "notation": "結合(けつごう)エネルギー"
+  },
+  {
+    "name": "hesunohousoku",
+    "trans": [
+      "名 盖斯定律"
+    ],
+    "notation": "ヘスの法則(ほうそく)"
+  },
+  {
+    "name": "fukyoku",
+    "trans": [
+      "名 （电池的）负极"
+    ],
+    "notation": "負極(ふきょく)"
+  },
+  {
+    "name": "namarichikudenchi",
+    "trans": [
+      "名 铅蓄电池"
+    ],
+    "notation": "鉛蓄電池(なまりちくでんち)"
+  },
+  {
+    "name": "denkibunkai",
+    "trans": [
+      "名·他动3 电解"
+    ],
+    "notation": "電気分解(でんきぶんかい)"
+  },
+  {
+    "name": "youkyoku",
+    "trans": [
+      "名 （电解池的）阳极"
+    ],
+    "notation": "陽極(ようきょく)"
+  },
+  {
+    "name": "denkaiseiren",
+    "trans": [
+      "名 电解精炼"
+    ],
+    "notation": "電解精錬(でんかいせいれん)"
+  },
+  {
+    "name": "kasseikaenerugii",
+    "trans": [
+      "名 活化能"
+    ],
+    "notation": "活性化(かっせいか)エネルギー"
+  },
+  {
+    "name": "shokubai",
+    "trans": [
+      "名 催化剂"
+    ],
+    "notation": "触媒(しょくばい)"
+  },
+  {
+    "name": "heikouteisuu",
+    "trans": [
+      "名 平衡常数"
+    ],
+    "notation": "平衡定数(へいこうていすう)"
+  },
+  {
+    "name": "rushatorienogenri",
+    "trans": [
+      "名 勒夏特列原理"
+    ],
+    "notation": "ルシャトリエの原理(げんり)"
+  },
+  {
+    "name": "kasuibunkai",
+    "trans": [
+      "名·自动3·他动3 水解"
+    ],
+    "notation": "加水分解(かすいぶんかい)"
+  },
+  {
+    "name": "kanshoueki",
+    "trans": [
+      "名 缓冲溶液"
+    ],
+    "notation": "緩衝液(かんしょうえき)"
+  },
+  {
+    "name": "youkaidoseki",
+    "trans": [
+      "名 溶度积"
+    ],
+    "notation": "溶解度積(ようかいどせき)"
+  },
+  {
+    "name": "chinden",
+    "trans": [
+      "名·自动3 （溶液中生成的）沉淀"
+    ],
+    "notation": "沈殿(ちんでん)"
+  },
+  {
+    "name": "tenkeigenso",
+    "trans": [
+      "名 主族元素"
+    ],
+    "notation": "典型元素(てんけいげんそ)"
+  },
+  {
+    "name": "sen'igenso",
+    "trans": [
+      "名 过渡元素"
+    ],
+    "notation": "遷移元素(せんいげんそ)"
+  },
+  {
+    "name": "harogen",
+    "trans": [
+      "名 卤素"
+    ],
+    "notation": "ハロゲン"
+  },
+  {
+    "name": "anmonia",
+    "trans": [
+      "名 氨；氨气"
+    ],
+    "notation": "アンモニア"
+  },
+  {
+    "name": "ryuukasuiso",
+    "trans": [
+      "名 硫化氢"
+    ],
+    "notation": "硫化水素(りゅうかすいそ)"
+  },
+  {
+    "name": "sakuion",
+    "trans": [
+      "名 络离子，配离子"
+    ],
+    "notation": "錯(さく)イオン"
+  },
+  {
+    "name": "choukai",
+    "trans": [
+      "名·自动3 潮解"
+    ],
+    "notation": "潮解(ちょうかい)"
+  },
+  {
+    "name": "suijouchikan",
+    "trans": [
+      "名 排水集气法"
+    ],
+    "notation": "水上置換(すいじょうちかん)"
+  },
+  {
+    "name": "kokuen",
+    "trans": [
+      "名 石墨"
+    ],
+    "notation": "黒鉛(こくえん)"
+  },
+  {
+    "name": "sentetsu",
+    "trans": [
+      "名 生铁"
+    ],
+    "notation": "銑鉄(せんてつ)"
+  },
+  {
+    "name": "mekki",
+    "trans": [
+      "名·他动3 镀（金属）；镀层"
+    ],
+    "notation": "めっき"
+  },
+  {
+    "name": "tankasuiso",
+    "trans": [
+      "名 烃"
+    ],
+    "notation": "炭化水素(たんかすいそ)"
+  },
+  {
+    "name": "arukan",
+    "trans": [
+      "名 烷烃"
+    ],
+    "notation": "アルカン"
+  },
+  {
+    "name": "aruken",
+    "trans": [
+      "名 烯烃"
+    ],
+    "notation": "アルケン"
+  },
+  {
+    "name": "echiren",
+    "trans": [
+      "名 乙烯"
+    ],
+    "notation": "エチレン"
+  },
+  {
+    "name": "kannouki",
+    "trans": [
+      "名 官能团"
+    ],
+    "notation": "官能基(かんのうき)"
+  },
+  {
+    "name": "arukooru",
+    "trans": [
+      "名 醇；酒精"
+    ],
+    "notation": "アルコール"
+  },
+  {
+    "name": "hidorokishiki",
+    "trans": [
+      "名 羟基"
+    ],
+    "notation": "ヒドロキシ基(き)"
+  },
+  {
+    "name": "eeteru",
+    "trans": [
+      "名 醚；乙醚"
+    ],
+    "notation": "エーテル"
+  },
+  {
+    "name": "arudehido",
+    "trans": [
+      "名 醛"
+    ],
+    "notation": "アルデヒド"
+  },
+  {
+    "name": "keton",
+    "trans": [
+      "名 酮"
+    ],
+    "notation": "ケトン"
+  },
+  {
+    "name": "karubonsan",
+    "trans": [
+      "名 羧酸"
+    ],
+    "notation": "カルボン酸(さん)"
+  },
+  {
+    "name": "sakusan",
+    "trans": [
+      "名 乙酸，醋酸"
+    ],
+    "notation": "酢酸(さくさん)"
+  },
+  {
+    "name": "esuteru",
+    "trans": [
+      "名 酯"
+    ],
+    "notation": "エステル"
+  },
+  {
+    "name": "kenka",
+    "trans": [
+      "名·他动3 皂化"
+    ],
+    "notation": "けん化(か)"
+  },
+  {
+    "name": "kouzouiseitai",
+    "trans": [
+      "名 构造异构体"
+    ],
+    "notation": "構造異性体(こうぞういせいたい)"
+  },
+  {
+    "name": "kyouzouiseitai",
+    "trans": [
+      "名 对映异构体"
+    ],
+    "notation": "鏡像異性体(きょうぞういせいたい)"
+  },
+  {
+    "name": "fukahannou",
+    "trans": [
+      "名 加成反应"
+    ],
+    "notation": "付加反応(ふかはんのう)"
+  },
+  {
+    "name": "ginkyouhannou",
+    "trans": [
+      "名 银镜反应"
+    ],
+    "notation": "銀鏡反応(ぎんきょうはんのう)"
+  },
+  {
+    "name": "houkouzokukagoubutsu",
+    "trans": [
+      "名 芳香族化合物"
+    ],
+    "notation": "芳香族化合物(ほうこうぞくかごうぶつ)"
+  },
+  {
+    "name": "benzen",
+    "trans": [
+      "名 苯"
+    ],
+    "notation": "ベンゼン"
+  },
+  {
+    "name": "fenooru",
+    "trans": [
+      "名 苯酚；酚"
+    ],
+    "notation": "フェノール"
+  },
+  {
+    "name": "anirin",
+    "trans": [
+      "名 苯胺"
+    ],
+    "notation": "アニリン"
+  },
+  {
+    "name": "sarichirusan",
+    "trans": [
+      "名 水杨酸"
+    ],
+    "notation": "サリチル酸(さん)"
+  },
+  {
+    "name": "jiazoka",
+    "trans": [
+      "名·他动3 重氮化"
+    ],
+    "notation": "ジアゾ化(か)"
+  },
+  {
+    "name": "tanryoutai",
+    "trans": [
+      "名 单体（聚合物的原料）"
+    ],
+    "notation": "単量体(たんりょうたい)"
+  },
+  {
+    "name": "fukajuugou",
+    "trans": [
+      "名·自动3 加聚"
+    ],
+    "notation": "付加重合(ふかじゅうごう)"
+  },
+  {
+    "name": "shukugoujuugou",
+    "trans": [
+      "名·自动3 缩聚"
+    ],
+    "notation": "縮合重合(しゅくごうじゅうごう)"
+  },
+  {
+    "name": "netsukasoseijushi",
+    "trans": [
+      "名 热塑性树脂"
+    ],
+    "notation": "熱可塑性樹脂(ねつかそせいじゅし)"
+  },
+  {
+    "name": "karyuu",
+    "trans": [
+      "名·他动3 硫化（橡胶加硫交联）"
+    ],
+    "notation": "加硫(かりゅう)"
+  },
+  {
+    "name": "gurukoosu",
+    "trans": [
+      "名 葡萄糖"
+    ],
+    "notation": "グルコース"
+  },
+  {
+    "name": "sukuroosu",
+    "trans": [
+      "名 蔗糖"
+    ],
+    "notation": "スクロース"
+  },
+  {
+    "name": "seruroosu",
+    "trans": [
+      "名 纤维素"
+    ],
+    "notation": "セルロース"
+  },
+  {
+    "name": "souseiion",
+    "trans": [
+      "名 两性离子"
+    ],
+    "notation": "双性(そうせい)イオン"
+  },
+  {
+    "name": "pepuchidoketsugou",
+    "trans": [
+      "名 肽键"
+    ],
+    "notation": "ペプチド結合(けつごう)"
+  },
+  {
+    "name": "hensei",
+    "trans": [
+      "名·自动3 （蛋白质）变性"
+    ],
+    "notation": "変性(へんせい)"
+  },
+  {
+    "name": "roka",
+    "trans": [
+      "名·他动3 过滤"
+    ],
+    "notation": "ろ過(か)"
+  },
+  {
+    "name": "tekika",
+    "trans": [
+      "名·他动3 滴加，滴入"
+    ],
+    "notation": "滴下(てきか)"
+  },
+  {
+    "name": "hoshuu",
+    "trans": [
+      "名·他动3 收集（气体）"
+    ],
+    "notation": "捕集(ほしゅう)"
+  },
+  {
+    "name": "kajou",
+    "trans": [
+      "ナ形 过量"
+    ],
+    "notation": "過剰(かじょう)"
+  },
+  {
+    "name": "kanzennenshou",
+    "trans": [
+      "名·自动3 完全燃烧"
+    ],
+    "notation": "完全燃焼(かんぜんねんしょう)"
+  },
+  {
+    "name": "kafusokunaku",
+    "trans": [
+      "连语 恰好（完全反应），不多不少"
+    ],
+    "notation": "過不足(かふそく)なく"
+  },
+  {
+    "name": "genkakuseibutsu",
+    "trans": [
+      "名 原核生物"
+    ],
+    "notation": "原核生物(げんかくせいぶつ)"
+  },
+  {
+    "name": "shianobakuteria",
+    "trans": [
+      "名 蓝细菌，蓝藻"
+    ],
+    "notation": "シアノバクテリア"
+  },
+  {
+    "name": "saibounaikyousei",
+    "trans": [
+      "名 内共生"
+    ],
+    "notation": "細胞内共生(さいぼうないきょうせい)"
+  },
+  {
+    "name": "shizensentaku",
+    "trans": [
+      "名 自然选择"
+    ],
+    "notation": "自然選択(しぜんせんたく)"
+  },
+  {
+    "name": "identekifudou",
+    "trans": [
+      "名 遗传漂变"
+    ],
+    "notation": "遺伝的浮動(いでんてきふどう)"
+  },
+  {
+    "name": "idenshihindo",
+    "trans": [
+      "名 基因频率"
+    ],
+    "notation": "遺伝子頻度(いでんしひんど)"
+  },
+  {
+    "name": "shubunka",
+    "trans": [
+      "名 物种形成"
+    ],
+    "notation": "種分化(しゅぶんか)"
+  },
+  {
+    "name": "seishokutekikakuri",
+    "trans": [
+      "名 生殖隔离"
+    ],
+    "notation": "生殖的隔離(せいしょくてきかくり)"
+  },
+  {
+    "name": "keitouju",
+    "trans": [
+      "名 系统树，进化树"
+    ],
+    "notation": "系統樹(けいとうじゅ)"
+  },
+  {
+    "name": "aakia",
+    "trans": [
+      "名 古菌"
+    ],
+    "notation": "アーキア"
+  },
+  {
+    "name": "saiboushoukikan",
+    "trans": [
+      "名 细胞器"
+    ],
+    "notation": "細胞小器官(さいぼうしょうきかん)"
+  },
+  {
+    "name": "youryokutai",
+    "trans": [
+      "名 叶绿体"
+    ],
+    "notation": "葉緑体(ようりょくたい)"
+  },
+  {
+    "name": "mitokondoria",
+    "trans": [
+      "名 线粒体"
+    ],
+    "notation": "ミトコンドリア"
+  },
+  {
+    "name": "ekihou",
+    "trans": [
+      "名 液泡"
+    ],
+    "notation": "液胞(えきほう)"
+  },
+  {
+    "name": "shouhoutai",
+    "trans": [
+      "名 内质网"
+    ],
+    "notation": "小胞体(しょうほうたい)"
+  },
+  {
+    "name": "saiboukokkaku",
+    "trans": [
+      "名 细胞骨架"
+    ],
+    "notation": "細胞骨格(さいぼうこっかく)"
+  },
+  {
+    "name": "rinshishitsu",
+    "trans": [
+      "名 磷脂"
+    ],
+    "notation": "リン脂質(ししつ)"
+  },
+  {
+    "name": "tanpakushitsu",
+    "trans": [
+      "名 蛋白质"
+    ],
+    "notation": "タンパク質(しつ)"
+  },
+  {
+    "name": "kouso",
+    "trans": [
+      "名 酶"
+    ],
+    "notation": "酵素(こうそ)"
+  },
+  {
+    "name": "kishitsu",
+    "trans": [
+      "名 底物"
+    ],
+    "notation": "基質(きしつ)"
+  },
+  {
+    "name": "kasseibui",
+    "trans": [
+      "名 活性中心，活性部位"
+    ],
+    "notation": "活性部位(かっせいぶい)"
+  },
+  {
+    "name": "shikkatsu",
+    "trans": [
+      "名·自动3 失活"
+    ],
+    "notation": "失活(しっかつ)"
+  },
+  {
+    "name": "noudouyusou",
+    "trans": [
+      "名 主动运输"
+    ],
+    "notation": "能動輸送(のうどうゆそう)"
+  },
+  {
+    "name": "juyoutai",
+    "trans": [
+      "名 受体"
+    ],
+    "notation": "受容体(じゅようたい)"
+  },
+  {
+    "name": "douka",
+    "trans": [
+      "名·他动3 同化，合成代谢"
+    ],
+    "notation": "同化(どうか)"
+  },
+  {
+    "name": "kougousei",
+    "trans": [
+      "名·自动3 光合作用"
+    ],
+    "notation": "光合成(こうごうせい)"
+  },
+  {
+    "name": "chirakoido",
+    "trans": [
+      "名 类囊体"
+    ],
+    "notation": "チラコイド"
+  },
+  {
+    "name": "karubinkairo",
+    "trans": [
+      "名 卡尔文循环"
+    ],
+    "notation": "カルビン回路(かいろ)"
+  },
+  {
+    "name": "kokyuu",
+    "trans": [
+      "名·自动3 细胞呼吸，呼吸"
+    ],
+    "notation": "呼吸(こきゅう)"
+  },
+  {
+    "name": "kaitoukei",
+    "trans": [
+      "名 糖酵解"
+    ],
+    "notation": "解糖系(かいとうけい)"
+  },
+  {
+    "name": "kuensankairo",
+    "trans": [
+      "名 柠檬酸循环，三羧酸循环"
+    ],
+    "notation": "クエン酸回路(さんかいろ)"
+  },
+  {
+    "name": "denshidentatsukei",
+    "trans": [
+      "名 电子传递链"
+    ],
+    "notation": "電子伝達系(でんしでんたつけい)"
+  },
+  {
+    "name": "hakkou",
+    "trans": [
+      "名·自动3 （微生物无氧分解有机物的）发酵"
+    ],
+    "notation": "発酵(はっこう)"
+  },
+  {
+    "name": "senshokutai",
+    "trans": [
+      "名 染色体"
+    ],
+    "notation": "染色体(せんしょくたい)"
+  },
+  {
+    "name": "soudousenshokutai",
+    "trans": [
+      "名 同源染色体"
+    ],
+    "notation": "相同染色体(そうどうせんしょくたい)"
+  },
+  {
+    "name": "idenshiza",
+    "trans": [
+      "名 基因座"
+    ],
+    "notation": "遺伝子座(いでんしざ)"
+  },
+  {
+    "name": "tairitsuidenshi",
+    "trans": [
+      "名 等位基因"
+    ],
+    "notation": "対立遺伝子(たいりついでんし)"
+  },
+  {
+    "name": "idenshigata",
+    "trans": [
+      "名 基因型"
+    ],
+    "notation": "遺伝子型(いでんしがた)"
+  },
+  {
+    "name": "hyougengata",
+    "trans": [
+      "名 表型，表现型"
+    ],
+    "notation": "表現型(ひょうげんがた)"
+  },
+  {
+    "name": "homosetsugoutai",
+    "trans": [
+      "名 纯合子"
+    ],
+    "notation": "ホモ接合体(せつごうたい)"
+  },
+  {
+    "name": "kensei",
+    "trans": [
+      "名 显性"
+    ],
+    "notation": "顕性(けんせい)"
+  },
+  {
+    "name": "gensuubunretsu",
+    "trans": [
+      "名·自动3 减数分裂"
+    ],
+    "notation": "減数分裂(げんすうぶんれつ)"
+  },
+  {
+    "name": "rensa",
+    "trans": [
+      "名·自动3 连锁"
+    ],
+    "notation": "連鎖(れんさ)"
+  },
+  {
+    "name": "kumikae",
+    "trans": [
+      "名 重组"
+    ],
+    "notation": "組換(くみか)え"
+  },
+  {
+    "name": "kenteikouzatsu",
+    "trans": [
+      "名 测交"
+    ],
+    "notation": "検定交雑(けんていこうざつ)"
+  },
+  {
+    "name": "totsuzenhen'i",
+    "trans": [
+      "名·自动3 突变"
+    ],
+    "notation": "突然変異(とつぜんへんい)"
+  },
+  {
+    "name": "kesshitsu",
+    "trans": [
+      "名·自动3 （碱基等的）缺失"
+    ],
+    "notation": "欠失(けっしつ)"
+  },
+  {
+    "name": "nijuurasenkouzou",
+    "trans": [
+      "名 双螺旋结构"
+    ],
+    "notation": "二重(にじゅう)らせん構造(こうぞう)"
+  },
+  {
+    "name": "enkitsui",
+    "trans": [
+      "名·量 碱基对"
+    ],
+    "notation": "塩基対(えんきつい)"
+  },
+  {
+    "name": "souhoteki",
+    "trans": [
+      "ナ形 互补的"
+    ],
+    "notation": "相補的(そうほてき)"
+  },
+  {
+    "name": "hanhozontekifukusei",
+    "trans": [
+      "名 半保留复制"
+    ],
+    "notation": "半保存的複製(はんほぞんてきふくせい)"
+  },
+  {
+    "name": "tensha",
+    "trans": [
+      "名·他动3 转录"
+    ],
+    "notation": "転写(てんしゃ)"
+  },
+  {
+    "name": "supuraishingu",
+    "trans": [
+      "名 剪接"
+    ],
+    "notation": "スプライシング"
+  },
+  {
+    "name": "hon'yaku",
+    "trans": [
+      "名·他动3 （遗传信息的）翻译"
+    ],
+    "notation": "翻訳(ほんやく)"
+  },
+  {
+    "name": "kodon",
+    "trans": [
+      "名 密码子"
+    ],
+    "notation": "コドン"
+  },
+  {
+    "name": "chousetsuidenshi",
+    "trans": [
+      "名 调节基因"
+    ],
+    "notation": "調節遺伝子(ちょうせついでんし)"
+  },
+  {
+    "name": "seigenkouso",
+    "trans": [
+      "名 限制酶"
+    ],
+    "notation": "制限酵素(せいげんこうそ)"
+  },
+  {
+    "name": "purasumido",
+    "trans": [
+      "名 质粒"
+    ],
+    "notation": "プラスミド"
+  },
+  {
+    "name": "rankatsu",
+    "trans": [
+      "名·自动3 卵裂"
+    ],
+    "notation": "卵割(らんかつ)"
+  },
+  {
+    "name": "genchouhai",
+    "trans": [
+      "名 原肠胚"
+    ],
+    "notation": "原腸胚(げんちょうはい)"
+  },
+  {
+    "name": "yuudou",
+    "trans": [
+      "名·他动3 （胚胎发育中的）诱导"
+    ],
+    "notation": "誘導(ゆうどう)"
+  },
+  {
+    "name": "bunka",
+    "trans": [
+      "名·自动3 分化"
+    ],
+    "notation": "分化(ぶんか)"
+  },
+  {
+    "name": "koujousei",
+    "trans": [
+      "名 稳态，内环境稳定"
+    ],
+    "notation": "恒常性(こうじょうせい)"
+  },
+  {
+    "name": "kesshou",
+    "trans": [
+      "名 血浆"
+    ],
+    "notation": "血(けっ)しょう"
+  },
+  {
+    "name": "sekkekkyuu",
+    "trans": [
+      "名 红细胞"
+    ],
+    "notation": "赤血球(せっけっきゅう)"
+  },
+  {
+    "name": "ketsuekigyouko",
+    "trans": [
+      "名 血液凝固，凝血"
+    ],
+    "notation": "血液凝固(けつえきぎょうこ)"
+  },
+  {
+    "name": "kanzou",
+    "trans": [
+      "名 肝脏"
+    ],
+    "notation": "肝臓(かんぞう)"
+  },
+  {
+    "name": "jinzou",
+    "trans": [
+      "名 肾脏"
+    ],
+    "notation": "腎臓(じんぞう)"
+  },
+  {
+    "name": "jiritsushinkei",
+    "trans": [
+      "名 自主神经，植物性神经"
+    ],
+    "notation": "自律神経(じりつしんけい)"
+  },
+  {
+    "name": "naibunpitsusen",
+    "trans": [
+      "名 内分泌腺"
+    ],
+    "notation": "内分泌腺(ないぶんぴつせん)"
+  },
+  {
+    "name": "shishoukabu",
+    "trans": [
+      "名 下丘脑"
+    ],
+    "notation": "視床下部(ししょうかぶ)"
+  },
+  {
+    "name": "noukasuitai",
+    "trans": [
+      "名 垂体"
+    ],
+    "notation": "脳下垂体(のうかすいたい)"
+  },
+  {
+    "name": "kettounoudo",
+    "trans": [
+      "名 血糖浓度，血糖"
+    ],
+    "notation": "血糖濃度(けっとうのうど)"
+  },
+  {
+    "name": "suizou",
+    "trans": [
+      "名 胰脏，胰腺"
+    ],
+    "notation": "すい臓(ぞう)"
+  },
+  {
+    "name": "men'eki",
+    "trans": [
+      "名 免疫"
+    ],
+    "notation": "免疫(めんえき)"
+  },
+  {
+    "name": "shokusayou",
+    "trans": [
+      "名 吞噬作用"
+    ],
+    "notation": "食作用(しょくさよう)"
+  },
+  {
+    "name": "koutai",
+    "trans": [
+      "名 抗体"
+    ],
+    "notation": "抗体(こうたい)"
+  },
+  {
+    "name": "jujousaibou",
+    "trans": [
+      "名 树突状细胞"
+    ],
+    "notation": "樹状細胞(じゅじょうさいぼう)"
+  },
+  {
+    "name": "kyozetsuhannou",
+    "trans": [
+      "名 排斥反应"
+    ],
+    "notation": "拒絶反応(きょぜつはんのう)"
+  },
+  {
+    "name": "juyouki",
+    "trans": [
+      "名 感受器"
+    ],
+    "notation": "受容器(じゅようき)"
+  },
+  {
+    "name": "tekishigeki",
+    "trans": [
+      "名 适宜刺激"
+    ],
+    "notation": "適刺激(てきしげき)"
+  },
+  {
+    "name": "moumaku",
+    "trans": [
+      "名 视网膜"
+    ],
+    "notation": "網膜(もうまく)"
+  },
+  {
+    "name": "nyuuron",
+    "trans": [
+      "名 神经元"
+    ],
+    "notation": "ニューロン"
+  },
+  {
+    "name": "seishiden'i",
+    "trans": [
+      "名 静息电位"
+    ],
+    "notation": "静止電位(せいしでんい)"
+  },
+  {
+    "name": "katsudouden'i",
+    "trans": [
+      "名 动作电位"
+    ],
+    "notation": "活動電位(かつどうでんい)"
+  },
+  {
+    "name": "ikichi",
+    "trans": [
+      "名 阈值"
+    ],
+    "notation": "閾値(いきち)"
+  },
+  {
+    "name": "chouyakudendou",
+    "trans": [
+      "名 跳跃式传导"
+    ],
+    "notation": "跳躍伝導(ちょうやくでんどう)"
+  },
+  {
+    "name": "shinapusu",
+    "trans": [
+      "名 突触"
+    ],
+    "notation": "シナプス"
+  },
+  {
+    "name": "shinkeidentatsubusshitsu",
+    "trans": [
+      "名 神经递质"
+    ],
+    "notation": "神経伝達物質(しんけいでんたつぶっしつ)"
+  },
+  {
+    "name": "dainouhishitsu",
+    "trans": [
+      "名 大脑皮层"
+    ],
+    "notation": "大脳皮質(だいのうひしつ)"
+  },
+  {
+    "name": "sekizui",
+    "trans": [
+      "名 脊髓"
+    ],
+    "notation": "脊髄(せきずい)"
+  },
+  {
+    "name": "hansha",
+    "trans": [
+      "名 反射（不经意识的反应）"
+    ],
+    "notation": "反射(はんしゃ)"
+  },
+  {
+    "name": "kokkakukin",
+    "trans": [
+      "名 骨骼肌"
+    ],
+    "notation": "骨格筋(こっかくきん)"
+  },
+  {
+    "name": "seitokutekikoudou",
+    "trans": [
+      "名 先天性行为，本能行为"
+    ],
+    "notation": "生得的行動(せいとくてきこうどう)"
+  },
+  {
+    "name": "surikomi",
+    "trans": [
+      "名 印记，印随"
+    ],
+    "notation": "刷込(すりこ)み"
+  },
+  {
+    "name": "nare",
+    "trans": [
+      "名 习惯化（对重复刺激不再反应）"
+    ],
+    "notation": "慣(な)れ"
+  },
+  {
+    "name": "juufukujusei",
+    "trans": [
+      "名 双受精"
+    ],
+    "notation": "重複受精(じゅうふくじゅせい)"
+  },
+  {
+    "name": "hishishokubutsu",
+    "trans": [
+      "名 被子植物"
+    ],
+    "notation": "被子植物(ひししょくぶつ)"
+  },
+  {
+    "name": "haishu",
+    "trans": [
+      "名 胚珠"
+    ],
+    "notation": "胚珠(はいしゅ)"
+  },
+  {
+    "name": "hainou",
+    "trans": [
+      "名 胚囊"
+    ],
+    "notation": "胚(はい)のう"
+  },
+  {
+    "name": "hatsuga",
+    "trans": [
+      "名·自动3 萌发，发芽"
+    ],
+    "notation": "発芽(はつが)"
+  },
+  {
+    "name": "ookishin",
+    "trans": [
+      "名 生长素"
+    ],
+    "notation": "オーキシン"
+  },
+  {
+    "name": "jibererin",
+    "trans": [
+      "名 赤霉素"
+    ],
+    "notation": "ジベレリン"
+  },
+  {
+    "name": "kussei",
+    "trans": [
+      "名 向性"
+    ],
+    "notation": "屈性(くっせい)"
+  },
+  {
+    "name": "kikou",
+    "trans": [
+      "名 气孔"
+    ],
+    "notation": "気孔(きこう)"
+  },
+  {
+    "name": "koushuusei",
+    "trans": [
+      "名 光周期现象"
+    ],
+    "notation": "光周性(こうしゅうせい)"
+  },
+  {
+    "name": "tanjitsushokubutsu",
+    "trans": [
+      "名 短日照植物"
+    ],
+    "notation": "短日植物(たんじつしょくぶつ)"
+  },
+  {
+    "name": "kotaigun",
+    "trans": [
+      "名 种群"
+    ],
+    "notation": "個体群(こたいぐん)"
+  },
+  {
+    "name": "nawabari",
+    "trans": [
+      "名 领域（动物占据并防卫的空间）"
+    ],
+    "notation": "縄張(なわば)り"
+  },
+  {
+    "name": "shukankyousou",
+    "trans": [
+      "名 种间竞争"
+    ],
+    "notation": "種間競争(しゅかんきょうそう)"
+  },
+  {
+    "name": "seitaitekichii",
+    "trans": [
+      "名 生态位"
+    ],
+    "notation": "生態的地位(せいたいてきちい)"
+  },
+  {
+    "name": "sourikyousei",
+    "trans": [
+      "名 互利共生"
+    ],
+    "notation": "相利共生(そうりきょうせい)"
+  },
+  {
+    "name": "shokumotsurensa",
+    "trans": [
+      "名 食物链"
+    ],
+    "notation": "食物連鎖(しょくもつれんさ)"
+  },
+  {
+    "name": "eiyoudankai",
+    "trans": [
+      "名 营养级"
+    ],
+    "notation": "栄養段階(えいようだんかい)"
+  },
+  {
+    "name": "chissokotei",
+    "trans": [
+      "名 固氮"
+    ],
+    "notation": "窒素固定(ちっそこてい)"
+  },
+  {
+    "name": "shokusei",
+    "trans": [
+      "名 植被"
+    ],
+    "notation": "植生(しょくせい)"
+  },
+  {
+    "name": "sen'i",
+    "trans": [
+      "名·自动3 演替"
+    ],
+    "notation": "遷移(せんい)"
+  },
+  {
+    "name": "kyokusou",
+    "trans": [
+      "名 顶极群落，演替顶极"
+    ],
+    "notation": "極相(きょくそう)"
+  },
+  {
+    "name": "baioomu",
+    "trans": [
+      "名 生物群系"
+    ],
+    "notation": "バイオーム"
+  },
+  {
+    "name": "fueiyouka",
+    "trans": [
+      "名·自动3 富营养化"
+    ],
+    "notation": "富栄養化(ふえいようか)"
+  },
+  {
+    "name": "gairaiseibutsu",
+    "trans": [
+      "名 外来物种"
+    ],
+    "notation": "外来生物(がいらいせいぶつ)"
+  },
+  {
+    "name": "seibutsunoushuku",
+    "trans": [
+      "名 生物富集"
+    ],
+    "notation": "生物濃縮(せいぶつのうしゅく)"
+  },
+  {
+    "name": "kakuran",
+    "trans": [
+      "名·他动3 （对生态系统的）干扰"
+    ],
+    "notation": "かく乱(らん)"
+  },
+  {
+    "name": "kasenbu",
+    "trans": [
+      "名 画线部分"
+    ],
+    "notation": "下線部(かせんぶ)"
+  },
+  {
+    "name": "kuuran",
+    "trans": [
+      "名 空格，空白处"
+    ],
+    "notation": "空欄(くうらん)"
+  },
+  {
+    "name": "kijutsu",
+    "trans": [
+      "名·他动3 叙述，描述"
+    ],
+    "notation": "記述(きじゅつ)"
+  },
+  {
+    "name": "tekitou",
+    "trans": [
+      "ナ形 恰当，合适"
+    ],
+    "notation": "適当(てきとう)"
+  },
+  {
+    "name": "moshikizu",
+    "trans": [
+      "名 示意图"
+    ],
+    "notation": "模式図(もしきず)"
+  },
+  {
+    "name": "taishoujikken",
+    "trans": [
+      "名 对照实验"
+    ],
+    "notation": "対照実験(たいしょうじっけん)"
+  }
+]
